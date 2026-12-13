@@ -19,12 +19,12 @@ local L = {
     DEBUG = "Within 3 seconds, move the mouse onto a word and hold the lookup key...",
     NO_PIN = "Nothing to pin (show a tooltip or select a UI element first)",
     HELP = {
-        "/wd - open settings",
+        "/wd [word] - open the dictionary window (and look up the word)",
+        "/wd config - open settings",
         "/wd on | off - enable/disable word lookup",
         "/wd mod alt | ctrl | shift | none - lookup key (none = hover only)",
         "/wd source tooltip|quest|chat|nameplate|ui|reader on|off",
         "/wd panel on | off - WoW names next to tooltips",
-        "/wd dict [word] - open the dictionary window",
         "/wd minimap - show/hide the minimap button",
         "/wd pin - copy the current tooltip into the reader window",
         "/wd level 1-10 [dictionary] - only show words of this difficulty and up",
@@ -352,7 +352,9 @@ local function slash(msg)
     local cmd, rest = msg:match("^(%S*)%s*(.-)$")
     cmd = cmd:lower()
     local db = ns.db
-    if cmd == "" or cmd == "config" or cmd == "options" then
+    if cmd == "" then
+        ns.Lookup.Open()
+    elseif cmd == "config" or cmd == "options" or cmd == "settings" then
         ns.Options.Open()
     elseif cmd == "on" then
         ns.SetEnabled(true)
@@ -412,8 +414,11 @@ local function slash(msg)
         ns.Pin()
     elseif cmd == "debug" then
         ns.Debug()
-    else
+    elseif cmd == "help" or cmd == "?" then
         for _, line in ipairs(L.HELP) do ns.Print(line) end
+    else
+        -- Anything else is a word or phrase to look up.
+        ns.Lookup.Open(msg)
     end
 end
 
