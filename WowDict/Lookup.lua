@@ -89,26 +89,25 @@ local function create()
     local close = CreateFrame("Button", nil, f, "UIPanelCloseButton")
     close:SetPoint("TOPRIGHT", 0, 0)
 
-    -- The quest log's yellow settings gear: an atlas present on every client.
+    -- A square standard red button (same style as the close button) with the
+    -- quest log's yellow settings gear on it; the atlas exists on every client.
     local GEAR_ATLAS = "questlog-icon-setting"
-    local settings = CreateFrame("Button", nil, f)
-    settings:SetSize(20, 20)
-    settings:SetPoint("RIGHT", close, "LEFT", -4, 0)
-    local hasAtlas = C_Texture and C_Texture.GetAtlasInfo and C_Texture.GetAtlasInfo(GEAR_ATLAS)
-    for _, kind in ipairs({ "Normal", "Pushed", "Highlight" }) do
-        settings["Set" .. kind .. "Texture"](settings, "Interface\\Icons\\INV_Misc_Gear_01")
-        local tex = settings["Get" .. kind .. "Texture"](settings)
-        if hasAtlas then
-            tex:SetAtlas(GEAR_ATLAS)
-        else
-            tex:SetTexCoord(0.08, 0.92, 0.08, 0.92)
-        end
+    local settings = CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
+    local size = 22
+    settings:SetSize(size, size)
+    settings:SetPoint("RIGHT", close, "LEFT", -2, 0)
+    settings:SetText("")
+    local gear = settings:CreateTexture(nil, "OVERLAY")
+    if C_Texture and C_Texture.GetAtlasInfo and C_Texture.GetAtlasInfo(GEAR_ATLAS) then
+        gear:SetAtlas(GEAR_ATLAS)
+    else
+        gear:SetTexture("Interface\\Icons\\INV_Misc_Gear_01")
+        gear:SetTexCoord(0.08, 0.92, 0.08, 0.92)
     end
-    settings:GetHighlightTexture():SetBlendMode("ADD")
-    local pushed = settings:GetPushedTexture()
-    pushed:ClearAllPoints()
-    pushed:SetPoint("TOPLEFT", 1, -1)
-    pushed:SetPoint("BOTTOMRIGHT", 1, -1)
+    gear:SetSize(size * 0.55, size * 0.55)
+    gear:SetPoint("CENTER")
+    settings:HookScript("OnMouseDown", function() gear:SetPoint("CENTER", 1, -1) end)
+    settings:HookScript("OnMouseUp", function() gear:SetPoint("CENTER") end)
     settings:SetScript("OnClick", function()
         f:Hide()
         ns.Options.Open()
