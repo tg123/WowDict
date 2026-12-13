@@ -50,6 +50,7 @@ local S = {}
 Locale.STRINGS = S
 
 S.enUS = {
+    RELOAD_NOW = "Reload UI now",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "WoW game data",
     NOT_FOUND = "Not in dictionary", COINED = "WoW word", LEARNED = "WoW", GLOSSARY = "WoW",
     KINDS = { n = "NPC", i = "Item", s = "Spell", z = "Zone", f = "Faction", w = "WoW" },
@@ -70,6 +71,7 @@ S.enUS = {
 }
 
 S.zhCN = {
+    RELOAD_NOW = "立即重载界面",
     PACK_ROW = "%s → %s（%s）", WOW_DATA = "魔兽游戏数据",
     NOT_FOUND = "词典中未收录", COINED = "WoW 造词", LEARNED = "WoW 译名", GLOSSARY = "WoW",
     KINDS = { n = "NPC", i = "物品", s = "法术", z = "地区", f = "阵营", w = "WoW" },
@@ -90,6 +92,7 @@ S.zhCN = {
 }
 
 S.zhTW = {
+    RELOAD_NOW = "立即重新載入介面",
     PACK_ROW = "%s → %s（%s）", WOW_DATA = "魔獸遊戲資料",
     NOT_FOUND = "詞典中未收錄", COINED = "WoW 造詞", LEARNED = "WoW 譯名", GLOSSARY = "WoW",
     KINDS = { n = "NPC", i = "物品", s = "法術", z = "地區", f = "陣營", w = "WoW" },
@@ -110,6 +113,7 @@ S.zhTW = {
 }
 
 S.deDE = {
+    RELOAD_NOW = "Oberfläche neu laden",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "WoW-Spieldaten",
     NOT_FOUND = "Nicht im Wörterbuch", COINED = "WoW-Wort", LEARNED = "WoW", GLOSSARY = "WoW",
     KINDS = { n = "NPC", i = "Gegenstand", s = "Zauber", z = "Gebiet", f = "Fraktion", w = "WoW" },
@@ -130,6 +134,7 @@ S.deDE = {
 }
 
 S.frFR = {
+    RELOAD_NOW = "Recharger l'interface",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "données du jeu WoW",
     NOT_FOUND = "Absent du dictionnaire", COINED = "Mot de WoW", LEARNED = "WoW", GLOSSARY = "WoW",
     KINDS = { n = "PNJ", i = "Objet", s = "Sort", z = "Zone", f = "Faction", w = "WoW" },
@@ -150,6 +155,7 @@ S.frFR = {
 }
 
 S.esES = {
+    RELOAD_NOW = "Recargar interfaz",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "datos del juego WoW",
     NOT_FOUND = "No está en el diccionario", COINED = "Palabra de WoW", LEARNED = "WoW", GLOSSARY = "WoW",
     KINDS = { n = "PNJ", i = "Objeto", s = "Hechizo", z = "Zona", f = "Facción", w = "WoW" },
@@ -171,6 +177,7 @@ S.esES = {
 S.esMX = S.esES
 
 S.itIT = {
+    RELOAD_NOW = "Ricarica l'interfaccia",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "dati di gioco WoW",
     NOT_FOUND = "Non presente nel dizionario", COINED = "Parola di WoW", LEARNED = "WoW", GLOSSARY = "WoW",
     KINDS = { n = "PNG", i = "Oggetto", s = "Incantesimo", z = "Zona", f = "Fazione", w = "WoW" },
@@ -191,6 +198,7 @@ S.itIT = {
 }
 
 S.ptBR = {
+    RELOAD_NOW = "Recarregar interface",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "dados do jogo WoW",
     NOT_FOUND = "Não está no dicionário", COINED = "Palavra de WoW", LEARNED = "WoW", GLOSSARY = "WoW",
     KINDS = { n = "PNJ", i = "Item", s = "Feitiço", z = "Zona", f = "Facção", w = "WoW" },
@@ -211,6 +219,7 @@ S.ptBR = {
 }
 
 S.ruRU = {
+    RELOAD_NOW = "Перезагрузить интерфейс",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "игровые данные WoW",
     NOT_FOUND = "Нет в словаре", COINED = "Слово WoW", LEARNED = "WoW", GLOSSARY = "WoW",
     KINDS = { n = "НИП", i = "Предмет", s = "Заклинание", z = "Зона", f = "Фракция", w = "WoW" },
@@ -231,6 +240,7 @@ S.ruRU = {
 }
 
 S.koKR = {
+    RELOAD_NOW = "UI 다시 불러오기",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "WoW 게임 데이터",
     NOT_FOUND = "사전에 없음", COINED = "WoW 고유어", LEARNED = "WoW", GLOSSARY = "WoW",
     KINDS = { n = "NPC", i = "아이템", s = "주문", z = "지역", f = "진영", w = "WoW" },
@@ -264,6 +274,17 @@ end
 -- Name of a language in the current interface language.
 function Locale.LanguageName(locale)
     local names = NAMES[current] or NAMES.enUS
+    for i, l in ipairs(Locale.ALL) do
+        if l == locale then return names[i] end
+    end
+    return locale
+end
+
+-- Name of a language in that language itself (Deutsch, Français, 简体中文),
+-- for language pickers: readable whatever the interface language is.
+function Locale.NativeName(locale)
+    local names = NAMES[locale]
+    if not names then return locale end
     for i, l in ipairs(Locale.ALL) do
         if l == locale then return names[i] end
     end

@@ -185,6 +185,13 @@ T.test("core: settings build with dropdowns and per-dictionary sliders", functio
     ns.Options.Open()
     InputUtil = nil
     T.ok(ns.Options.Window() and ns.Options.Window():IsShown(), "gamepad window")
+    -- Changing a language offers a reload button.
+    local reload
+    for i = before + 1, #Stub.frames do
+        local f = Stub.frames[i]
+        if f._type == "Button" and f._scripts.OnClick and not f:IsShown() and f._w == 160 then reload = f end
+    end
+    T.ok(reload, "reload button exists, hidden until a change")
     ns.Options.Window():Hide()
 end)
 

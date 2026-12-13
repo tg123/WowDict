@@ -194,3 +194,5 @@ end
 function EventRegistry:TriggerEvent(event, ...)
     for _, cb in ipairs(self.callbacks[event] or {}) do cb.func(cb.owner, ...) end
 end
+function ReloadUI() Stub.reloaded = true end
+

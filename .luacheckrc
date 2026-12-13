@@ -43,6 +43,7 @@ read_globals = {
     "IsControlKeyDown",
     "IsShiftKeyDown",
     "LoadAddOn",
+    "ReloadUI",
     "Settings",
     "SmartNavigation",
     "UIParent",

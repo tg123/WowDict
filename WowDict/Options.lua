@@ -197,21 +197,36 @@ local function build(panel)
     heading(T.OPT_LANGUAGE)
     local langs = {}
     for _, t in ipairs(ns.Packs.Targets(ns.SourceLanguage())) do
-        langs[#langs + 1] = { value = t, text = ns.Locale.LanguageName(t) }
+        langs[#langs + 1] = { value = t, text = ns.Locale.NativeName(t) }
     end
+    -- Language changes apply after a UI reload: offer it right here.
+    local reload = CreateFrame("Button", nil, panel, BackdropTemplateMixin and "BackdropTemplate" or nil)
+    reload:SetSize(160, 24)
+    ns.UI.Backdrop(reload, 0.9)
+    local rl = label(reload, T.RELOAD_NOW)
+    rl:SetTextColor(1, 0.82, 0)
+    rl:SetPoint("CENTER")
+    local hl = reload:CreateTexture(nil, "HIGHLIGHT")
+    hl:SetAllPoints()
+    hl:SetColorTexture(1, 1, 1, 0.12)
+    reload:SetScript("OnClick", function() ReloadUI() end)
+    reload:Hide()
+    local function changed() reload:Show() end
+
     place(dropdown(panel, 220, langs, function() return ns.TargetLanguage() end,
-        function(v) db().target = v end), 32)
+        function(v) db().target = v; changed() end), 32)
+    reload:SetPoint("TOPLEFT", 262, y + 26)
     y = y - 6
 
     heading(T.OPT_UI_LANGUAGE)
     local uiLangs = { { value = "AUTO", text = T.UI_SAME } }
     for _, l in ipairs(ns.Locale.ALL) do
         if ns.Locale.STRINGS[l] and l ~= "esMX" then
-            uiLangs[#uiLangs + 1] = { value = l, text = ns.Locale.LanguageName(l) }
+            uiLangs[#uiLangs + 1] = { value = l, text = ns.Locale.NativeName(l) }
         end
     end
     place(dropdown(panel, 220, uiLangs, function() return db().uiLanguage or "AUTO" end,
-        function(v) db().uiLanguage = v end), 32)
+        function(v) db().uiLanguage = v; changed() end), 32)
     y = y - 6
 
     heading(T.OPT_SOURCES)
