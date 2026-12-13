@@ -49,7 +49,7 @@ WowDict finds installed packs, picks the target language (Chinese if installed, 
 | `WowDict_WoW_enUS_zhCN` | Official WoW names, learned WoW words and a hand-written glossary, ~12 MB |
 | `WowDict_zhCN_enUS` | Chinese → English reverse index for the dictionary window (`X-WowDict-Pack: reverse`), ~3 MB |
 
-Data files register their buckets with `local B = WowDict.Pack(...)`; glossaries with `WowDict.AddGlossary(..., { ... })`.
+Pack data reaches WowDict through Blizzard's `EventRegistry` (`EventRegistry:TriggerEvent("WowDict.Pack", addonName, bucket, text)`, glossaries via `"WowDict.Glossary"`), and Bindings.xml uses `"WowDict.Binding"`. WowDict defines no globals except those WoW requires: `WowDictDB` (saved variables), `SLASH_WOWDICT1/2` and `BINDING_*`.
 
 ## Development
 

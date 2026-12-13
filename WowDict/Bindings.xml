@@ -1,7 +1,7 @@
 <Bindings>
-    <Binding name="WOWDICT_TOGGLE" header="WOWDICT" category="ADDONS">WowDict.Toggle()</Binding>
-    <Binding name="WOWDICT_PIN" category="ADDONS">WowDict.Pin()</Binding>
-    <Binding name="WOWDICT_NEXT" category="ADDONS">WowDict.NextWord()</Binding>
-    <Binding name="WOWDICT_PREV" category="ADDONS">WowDict.PrevWord()</Binding>
-    <Binding name="WOWDICT_LOOKUP" category="ADDONS">WowDict.Lookup.Toggle()</Binding>
+    <Binding name="WOWDICT_TOGGLE" header="WOWDICT" category="ADDONS">EventRegistry:TriggerEvent("WowDict.Binding", "TOGGLE")</Binding>
+    <Binding name="WOWDICT_PIN" category="ADDONS">EventRegistry:TriggerEvent("WowDict.Binding", "PIN")</Binding>
+    <Binding name="WOWDICT_NEXT" category="ADDONS">EventRegistry:TriggerEvent("WowDict.Binding", "NEXT")</Binding>
+    <Binding name="WOWDICT_PREV" category="ADDONS">EventRegistry:TriggerEvent("WowDict.Binding", "PREV")</Binding>
+    <Binding name="WOWDICT_LOOKUP" category="ADDONS">EventRegistry:TriggerEvent("WowDict.Binding", "LOOKUP")</Binding>
 </Bindings>

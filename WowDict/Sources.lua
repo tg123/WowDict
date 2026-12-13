@@ -7,7 +7,6 @@ local Sources = {}
 ns.Sources = Sources
 
 Sources.TOOLTIPS = {
-    "WowDictReader",
     "ItemRefTooltip", "ItemRefShoppingTooltip1", "ItemRefShoppingTooltip2",
     "ShoppingTooltip1", "ShoppingTooltip2", "EmbeddedItemTooltip", "GameTooltip",
 }
@@ -31,12 +30,12 @@ end
 function Sources.Classify(frame)
     local f, depth = frame, 0
     while f and depth < 20 do
+        if ns.UI and ns.UI.IsReader(f) then return "reader" end
         local t = f.GetObjectType and f:GetObjectType()
         if t == "GameTooltip" then return "tooltip" end
         if t == "ScrollingMessageFrame" then return "chat" end
         local name = safeName(f)
         if name then
-            if name == "WowDictReader" then return "reader" end
             if name:find("^ChatFrame%d") then return "chat" end
             if name:find("^NamePlate") then return "nameplate" end
             for _, pat in ipairs(QUEST_NAMES) do
@@ -107,26 +106,6 @@ local function collect(frame, cx, cy, out, depth, budget, outside, inScroll)
     end
 end
 
--- Every visible FontString under the cursor below UIParent, ignoring frame
--- bounds. Slow; only for WowDict.Debug().
-function Sources.AllFontStringsAt(cx, cy)
-    local out = {}
-    local budget = 20000
-    local function walk(f)
-        budget = budget - 1
-        if budget <= 0 or forbidden(f) or not f:IsVisible() then return end
-        for _, c in ipairs({ f:GetChildren() }) do walk(c) end
-        for _, r in ipairs({ f:GetRegions() }) do
-            if r.GetObjectType and r:GetObjectType() == "FontString" and not forbidden(r)
-                and r:IsVisible() and cursorIn(r, cx, cy) then
-                out[#out + 1] = r
-            end
-        end
-    end
-    walk(UIParent)
-    return out
-end
-
 local function mouseFoci()
     if GetMouseFoci then
         return GetMouseFoci() or {}
@@ -157,7 +136,7 @@ function Sources.FindAt(cx, cy, enabled)
     for _, name in ipairs(Sources.TOOLTIPS) do
         local tip = _G[name]
         if tip and not forbidden(tip) and tip:IsVisible() and cursorIn(tip, cx, cy) then
-            local kind = name == "WowDictReader" and "reader" or "tooltip"
+            local kind = "tooltip"
             if enabled[kind] ~= false then
                 local hit = hitFrame(tip, cx, cy, kind)
                 if hit then return hit end
@@ -215,14 +194,12 @@ local STRATA = {
     BACKGROUND = 1, LOW = 2, MEDIUM = 3, HIGH = 4, DIALOG = 5,
     FULLSCREEN = 6, FULLSCREEN_DIALOG = 7, TOOLTIP = 8,
 }
-local SKIP = { WowDictPopup = true, WowDictHighlight = true }
 
 function Sources.ScanTopLevel(cx, cy, enabled, seen)
     local top = {}
     for _, f in ipairs({ UIParent:GetChildren() }) do
         if not (seen and seen[f]) and not forbidden(f) and f:IsVisible() then
-            local name = safeName(f)
-            if not (name and SKIP[name]) then
+            if not ns.UI.IsOverlay(f) then
                 top[#top + 1] = f
             end
         end

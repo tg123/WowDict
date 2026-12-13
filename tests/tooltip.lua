@@ -96,7 +96,7 @@ T.test("lookup window: prefix suggestions, details and reverse search", function
     T.eq(#results, 0)
     T.contains(detail, ns.T.NO_RESULTS)
     T.ok(ns.Lookup.IsShown())
-    local gear = WowDictLookupFrame.settingsButton
+    local gear = ns.Lookup.Frame().settingsButton
     T.eq(gear:GetNormalTexture():GetAtlas(), "128-RedButton-Exit", "same art as the close button")
     T.eq(gear:GetWidth(), 24, "same size as the close button")
     ns.Lookup.Toggle()
@@ -107,12 +107,12 @@ T.test("minimap button: toggles and opens the dictionary", function()
     _G.Minimap = Stub.Place(Stub.New("Frame", "Minimap", UIParent), 1800, 1000, 140, 140)
     Minimap.GetCenter = function() return 1870, 930 end
     ns.MinimapButton.SetShown(true)
-    T.ok(WowDictMinimapButton:IsShown())
-    WowDictMinimapButton:GetScript("OnClick")(WowDictMinimapButton, "LeftButton")
+    T.ok(ns.MinimapButton.Button():IsShown())
+    ns.MinimapButton.Button():GetScript("OnClick")(ns.MinimapButton.Button(), "LeftButton")
     T.ok(ns.Lookup.IsShown(), "left-click opens the dictionary")
     ns.Lookup.Toggle()
     ns.MinimapButton.SetShown(false)
-    T.ok(not WowDictMinimapButton:IsShown())
+    T.ok(not ns.MinimapButton.Button():IsShown())
     T.eq(ns.db.minimap.hide, true)
     ns.MinimapButton.SetShown(true)
     _G.Minimap = nil

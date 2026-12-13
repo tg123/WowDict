@@ -6,7 +6,10 @@ local _, ns = ...
 --   ## X-WowDict-Target: zhCN     (language of the translations)
 --   ## X-WowDict-Priority: 10     (lower is consulted and shown first)
 --   ## X-WowDict-Levels: 10       (optional: entries carry difficulty 1..N)
--- Data files call WowDict.Pack(...) / WowDict.AddGlossary(..., table).
+-- Pack data files hand their data over through Blizzard's EventRegistry, so
+-- WowDict needs no global of its own:
+--   EventRegistry:TriggerEvent("WowDict.Pack", addonName, bucket, text)
+--   EventRegistry:TriggerEvent("WowDict.Glossary", addonName, { key = text, ... })
 local Packs = {}
 ns.Packs = Packs
 
@@ -32,7 +35,7 @@ function Packs.Register(info)
     return p
 end
 
--- Called by pack data files: local B = WowDict.Pack(...)
+-- Returns a function storing buckets for pack id (used by the event handler and tests).
 function ns.Pack(id)
     local p = newPack(id)
     return function(bucket, text)
@@ -120,6 +123,17 @@ end
 
 function Packs.Active()
     return active
+end
+
+-- Pack addons load after WowDict (they depend on it), so these are registered
+-- before any pack data arrives.
+if EventRegistry and EventRegistry.RegisterCallback then
+    EventRegistry:RegisterCallback("WowDict.Pack", function(_, id, bucket, text)
+        ns.Pack(id)(bucket, text)
+    end, Packs)
+    EventRegistry:RegisterCallback("WowDict.Glossary", function(_, id, terms)
+        ns.AddGlossary(id, terms)
+    end, Packs)
 end
 
 function Packs.Reset()

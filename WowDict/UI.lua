@@ -33,49 +33,45 @@ UI.COLORS = { GOLD = GOLD, GREY = GREY, GREEN = GREEN, WHITE = WHITE }
 -- The display font follows the target language: English clients have no
 -- Chinese glyphs, so zhCN uses a bundled subset of Noto Sans SC
 -- (tools/build_font.py). Other languages use the game's tooltip font.
-local font
-
-function UI.GetFont()
-    if font then return font end
-    font = CreateFont("WowDictFont")
-    local fallback = _G.GameTooltipText
+-- Fonts are set directly on each FontString/EditBox (no named font objects).
+function UI.ApplyFont(obj, size)
     local path = ns.Locale.FontPath()
     if path then
-        -- SetFont's return value differs between clients; check the result instead.
-        font:SetFont(path, 13, "")
+        obj:SetFont(path, size or 13, "")
     end
-    if not (path and font:GetFont()) and fallback then
-        font:CopyFontObject(fallback)
+    -- SetFont's return value differs between clients; check the result instead.
+    if not (path and obj:GetFont()) and _G.GameTooltipText then
+        obj:SetFontObject(_G.GameTooltipText)
     end
-    font:SetShadowColor(0, 0, 0, 1)
-    font:SetShadowOffset(1, -1)
-    return font
+    if obj.SetShadowOffset then
+        obj:SetShadowColor(0, 0, 0, 1)
+        obj:SetShadowOffset(1, -1)
+    end
+end
+
+-- Esc closes the frame without UISpecialFrames (which needs a global name).
+-- Esc is only consumed out of combat: SetPropagateKeyboardInput is
+-- restricted in combat, where the frame just hides.
+function UI.CloseOnEscape(frame)
+    frame:EnableKeyboard(true)
+    local function propagate(on)
+        if frame.SetPropagateKeyboardInput and not InCombatLockdown() then
+            frame:SetPropagateKeyboardInput(on)
+        end
+    end
+    frame:SetScript("OnKeyDown", function(self, key)
+        if key == "ESCAPE" then
+            propagate(false)
+            self:Hide()
+        else
+            propagate(true)
+        end
+    end)
+    frame:HookScript("OnShow", function() propagate(true) end)
+    propagate(true)
 end
 
 local ORANGE = "|cffff9f40"
-
--- Gold variant of the display font for button labels. Buttons re-apply
--- their normal/highlight/disabled font objects on every state change, so a
--- label font must be set through those, not on the FontString.
-local buttonFont
-function UI.GetButtonFont()
-    if buttonFont then return buttonFont end
-    buttonFont = CreateFont("WowDictButtonFont")
-    buttonFont:CopyFontObject(UI.GetFont())
-    local path = ns.Locale.FontPath()
-    if path then buttonFont:SetFont(path, 12, "") end
-    buttonFont:SetTextColor(1, 0.82, 0)
-    return buttonFont
-end
-
-function UI.StyleButton(button)
-    local f = UI.GetButtonFont()
-    if button.SetNormalFontObject then button:SetNormalFontObject(f) end
-    if button.SetHighlightFontObject then button:SetHighlightFontObject(f) end
-    if button.SetDisabledFontObject then button:SetDisabledFontObject(f) end
-    local fs = button.GetFontString and button:GetFontString()
-    if fs then fs:SetFontObject(f) end
-end
 
 -- Short translation of an entry, for compound parts and the tooltip panel.
 function UI.ShortText(entry)
@@ -132,17 +128,17 @@ function UI.FormatNotFound(word)
     return GOLD .. escape(word) .. "|r\n" .. GREY .. ns.T.NOT_FOUND .. "|r"
 end
 
-local popup, highlight
+local popup, highlight, reader
 
 local function getPopup()
     if popup then return popup end
-    popup = CreateFrame("Frame", "WowDictPopup", UIParent, BackdropTemplateMixin and "BackdropTemplate" or nil)
+    popup = CreateFrame("Frame", nil, UIParent, BackdropTemplateMixin and "BackdropTemplate" or nil)
     popup:SetFrameStrata("TOOLTIP")
     popup:SetClampedToScreen(true)
     popup:EnableMouse(false)
     backdrop(popup)
     popup.text = popup:CreateFontString(nil, "ARTWORK")
-    popup.text:SetFontObject(UI.GetFont())
+    UI.ApplyFont(popup.text)
     popup.text:SetPoint("TOPLEFT", 10, -10)
     popup.text:SetWidth(POPUP_WIDTH - 20)
     popup.text:SetJustifyH("LEFT")
@@ -153,7 +149,7 @@ end
 
 local function getHighlight()
     if highlight then return highlight end
-    highlight = CreateFrame("Frame", "WowDictHighlight", UIParent)
+    highlight = CreateFrame("Frame", nil, UIParent)
     highlight:SetFrameStrata("TOOLTIP")
     highlight:EnableMouse(false)
     local tex = highlight:CreateTexture(nil, "OVERLAY")
@@ -200,17 +196,29 @@ function UI.Hide()
     if highlight then highlight:Hide() end
 end
 
+-- WowDict's own frames, recognised by identity (they have no global names).
+function UI.IsReader(frame)
+    return frame ~= nil and frame == reader
+end
+
+function UI.IsOverlay(frame)
+    return frame ~= nil and (frame == popup or frame == highlight)
+end
+
+function UI.Popup() return popup end
+function UI.Highlight() return highlight end
+function UI.Reader() return reader end
+
 function UI.IsPopupShown()
     return popup and popup:IsShown()
 end
 
 -- Reader --------------------------------------------------------------------
 
-local reader
 
 local function getReader()
     if reader then return reader end
-    local f = CreateFrame("Frame", "WowDictReader", UIParent, BackdropTemplateMixin and "BackdropTemplate" or nil)
+    local f = CreateFrame("Frame", nil, UIParent, BackdropTemplateMixin and "BackdropTemplate" or nil)
     f:SetSize(420, 120)
     f:SetPoint("CENTER", 0, 160)
     f:SetFrameStrata("DIALOG")
@@ -237,7 +245,7 @@ local function getReader()
     f.body:SetJustifyV("TOP")
     if f.body.SetWordWrap then f.body:SetWordWrap(true) end
     f:Hide()
-    if UISpecialFrames then tinsert(UISpecialFrames, "WowDictReader") end
+    UI.CloseOnEscape(f)
     f:SetScript("OnHide", function() UI.Hide() end)
     reader = f
     return f

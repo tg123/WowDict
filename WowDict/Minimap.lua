@@ -24,7 +24,7 @@ local function onDragUpdate()
 end
 
 local function create()
-    local b = CreateFrame("Button", "WowDictMinimapButton", Minimap)
+    local b = CreateFrame("Button", nil, Minimap)
     b:SetSize(31, 31)
     b:SetFrameStrata("MEDIUM")
     b:SetFrameLevel(8)
@@ -80,6 +80,8 @@ function MinimapButton.Update()
     position()
     button:Show()
 end
+
+function MinimapButton.Button() return button end
 
 function MinimapButton.SetShown(on)
     ns.db.minimap.hide = not on

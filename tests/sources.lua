@@ -73,7 +73,6 @@ T.test("sources: text overflowing its frame is still found", function()
     Stub.foci = {}
     hit = Sources.FindAt(1240, 685, {})
     T.ok(hit, "found without focus too")
-    T.eq(#Sources.AllFontStringsAt(1240, 685) >= 1, true)
     tracker:Hide()
 end)
 

@@ -3,7 +3,7 @@
 -- WoW-specific terms, slang and names (Chinese names follow the official zhCN client).
 -- Keys are lowercase; multi-word keys are matched as phrases. Shown before the
 -- general dictionary definition and tagged [WoW].
-WowDict.AddGlossary(..., {
+EventRegistry:TriggerEvent("WowDict.Glossary", ..., {
     -- gameplay & slang
     ["aggro"] = "仇恨；引起怪物攻击（OT=仇恨失控）",
     ["add"] = "（俚）增援怪，额外加入战斗的怪物",

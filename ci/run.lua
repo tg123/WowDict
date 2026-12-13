@@ -34,6 +34,9 @@ local function loadAddon(dir, name, ns)
 end
 
 -- Installed dictionary packs, exposed through the C_AddOns stubs.
+Stub.baseline = {}
+for k in pairs(_G) do Stub.baseline[k] = true end
+Stub.baseline.Stub, Stub.baseline.PACKS = true, true
 local PACKS = { "WowDict_enUS_zhCN", "WowDict_WoW_enUS_zhCN", "WowDict_zhCN_enUS" }
 local packMeta = {}
 for i, id in ipairs(PACKS) do packMeta[i] = tocMeta(root .. "/" .. id .. "/" .. id .. ".toc") end
@@ -57,6 +60,12 @@ end
 local ns = loadAddon("WowDict", "WowDict", {})
 
 Stub.Fire("ADDON_LOADED", "WowDict")
+-- Globals the addon defined while loading (compared with the baseline).
+Stub.addonGlobals = {}
+for k in pairs(_G) do
+    if not Stub.baseline[k] then Stub.addonGlobals[#Stub.addonGlobals + 1] = k end
+end
+table.sort(Stub.addonGlobals)
 
 -- Tiny test framework ---------------------------------------------------------
 local T = { cases = {} }

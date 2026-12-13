@@ -1,9 +1,9 @@
 local ADDON, ns = ...
 
--- Entry point: saved settings, the hover driver, slash commands and key
--- binding handlers. Exposed as the global WowDict for dictionary packs and
--- Bindings.xml.
-_G.WowDict = ns
+-- Entry point: saved settings, the hover driver, slash command and key
+-- binding handlers. WowDict defines no globals beyond what WoW requires
+-- (WowDictDB, SLASH_WOWDICT*, BINDING_*); packs and Bindings.xml reach it
+-- through Blizzard's EventRegistry.
 
 local Dict, Sources, UI, Gamepad = ns.Dict, ns.Sources, ns.UI, ns.Gamepad
 
@@ -14,7 +14,6 @@ local L = {
     NO_PACKS = "No dictionary installed for %s. Install a WowDict dictionary pack (e.g. WowDict_enUS_zhCN).",
     ENABLED = "Word lookup enabled",
     DISABLED = "Word lookup disabled",
-    DEBUG = "Within 3 seconds, move the mouse onto a word and hold the lookup key...",
     NO_PIN = "Nothing to pin (show a tooltip or select a UI element first)",
 }
 ns.L = L
@@ -269,55 +268,6 @@ function ns.LookupText(text)
     return UI.FormatEntry(entry, text, ns.db)
 end
 
--- Prints what the hover driver sees, for diagnosing clients/UI modes.
--- Reports 3 seconds after /run WowDict.Debug() so the mouse can be moved onto a word
--- and the lookup key held first.
-local function debugReport()
-    local db = ns.db or {}
-    local cx, cy = GetCursorPosition()
-    local foci = Sources.MouseFoci()
-    local names = {}
-    for i, f in ipairs(foci) do
-        names[i] = (f.GetName and f:GetName()) or tostring(f)
-    end
-    ns.Print(("enabled=%s modifier=%s altDown=%s gamepadUI=%s dictLoaded=%s"):format(
-        tostring(db.enabled), tostring(db.modifier), tostring(IsAltKeyDown()),
-        tostring(Gamepad.IsGamepadUI()), tostring(Dict.IsLoaded())))
-    ns.Print("font=" .. tostring((UI.GetFont():GetFont())) .. " popupFont="
-        .. tostring(WowDictPopup and (WowDictPopup.text:GetFont())))
-    ns.Print(("cursor=%.0f,%.0f foci=%d [%s] GetMouseFoci=%s"):format(
-        cx or -1, cy or -1, #foci, table.concat(names, ", "), tostring(GetMouseFoci ~= nil)))
-    local ok, hit = pcall(Sources.FindAt, cx, cy, db.sources)
-    if not ok then
-        ns.Print("FindAt error: " .. tostring(hit))
-    elseif hit then
-        ns.Print(("hit source=%s word=%s line=%s"):format(hit.source, hit.tokens[hit.index].text, hit.line))
-    else
-        ns.Print("hit=nil")
-    end
-    -- Every text under the cursor, regardless of frame bounds, and whether the
-    -- word engine finds a word in it.
-    local okAll, all = pcall(Sources.AllFontStringsAt, cx, cy)
-    if okAll then
-        for i = 1, math.min(#all, 5) do
-            local fs = all[i]
-            local parent = fs:GetParent()
-            local pname = parent and parent.GetName and parent:GetName() or "?"
-            local t = fs:GetText()
-            local okHit, h = pcall(ns.Hit.FromFontString, fs, cx, cy)
-            ns.Print(("text[%d] parent=%s word=%s text=%s"):format(i, tostring(pname),
-                okHit and h and h.tokens[h.index].text or (okHit and "nil" or tostring(h)),
-                type(t) == "string" and t:sub(1, 40) or tostring(t)))
-        end
-        ns.Print(("texts under cursor: %d"):format(#all))
-    end
-end
-
-function ns.Debug()
-    ns.Print(L.DEBUG)
-    C_Timer.After(3, debugReport)
-end
-
 -- /wd opens the dictionary window; /wd <text> looks the text up there.
 -- Everything else lives in the settings window and key bindings.
 local function slash(msg)
@@ -335,6 +285,22 @@ BINDING_NAME_WOWDICT_PIN = "Pin tooltip / selected text to the reader"
 BINDING_NAME_WOWDICT_NEXT = "Reader: next word"
 BINDING_NAME_WOWDICT_PREV = "Reader: previous word"
 BINDING_NAME_WOWDICT_LOOKUP = "Open dictionary window"
+
+-- Bindings.xml: EventRegistry:TriggerEvent("WowDict.Binding", action)
+local BINDINGS = {
+    TOGGLE = function() ns.Toggle() end,
+    PIN = function() ns.Pin() end,
+    NEXT = function() ns.NextWord() end,
+    PREV = function() ns.PrevWord() end,
+    LOOKUP = function() ns.Lookup.Toggle() end,
+}
+function ns.RunBinding(action)
+    local f = BINDINGS[action]
+    if f then f() end
+end
+if EventRegistry and EventRegistry.RegisterCallback then
+    EventRegistry:RegisterCallback("WowDict.Binding", function(_, action) ns.RunBinding(action) end, ns)
+end
 
 -- Startup -------------------------------------------------------------------
 

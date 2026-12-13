@@ -10,7 +10,7 @@ ns.Options = Options
 
 local function label(parent, text, size)
     local fs = parent:CreateFontString(nil, "ARTWORK")
-    fs:SetFontObject(ns.UI.GetFont())
+    ns.UI.ApplyFont(fs)
     if size == "title" then fs:SetTextColor(1, 0.82, 0) end
     fs:SetJustifyH("LEFT")
     fs:SetText(text)
@@ -210,7 +210,7 @@ end
 
 local function showWindow()
     if not window then
-        window = CreateFrame("Frame", "WowDictOptionsWindow", UIParent, BackdropTemplateMixin and "BackdropTemplate" or nil)
+        window = CreateFrame("Frame", nil, UIParent, BackdropTemplateMixin and "BackdropTemplate" or nil)
         window:SetPoint("CENTER")
         window:SetFrameStrata("DIALOG")
         window:SetMovable(true)
@@ -230,10 +230,12 @@ local function showWindow()
         close:SetPoint("TOPRIGHT", -4, -4)
         build(window)
         window:SetSize(600, window.contentHeight or 640)
-        if UISpecialFrames then tinsert(UISpecialFrames, "WowDictOptionsWindow") end
+        ns.UI.CloseOnEscape(window)
     end
     window:Show()
 end
+
+function Options.Window() return window end
 
 function Options.Open()
     if ns.Gamepad.IsGamepadUI() or InCombatLockdown() then

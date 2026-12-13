@@ -141,7 +141,6 @@ Stub.Reset()
 UIParent = new("Frame", "UIParent")
 Stub.Place(UIParent, 0, 1000, 2000, 1000)
 WorldFrame = new("Frame", "WorldFrame")
-UISpecialFrames = {}
 
 function CreateFrame(kind, name, parent)
     return new(kind or "Frame", name, parent)
@@ -153,20 +152,6 @@ function IsControlKeyDown() return Stub.keys.CTRL or false end
 function IsShiftKeyDown() return Stub.keys.SHIFT or false end
 function InCombatLockdown() return false end
 function GetLocale() return Stub.locale or "enUS" end
-local FontObject = {}
-FontObject.__index = FontObject
-function FontObject:SetFont(path, size, flags) self.path, self.size, self.flags = path, size, flags return true end
-function FontObject:GetFont() return self.path, self.size, self.flags end
-function FontObject:CopyFontObject() end
-function FontObject:SetShadowColor() end
-function FontObject:SetShadowOffset() end
-function FontObject:SetTextColor() end
-function CreateFont(name)
-    local f = setmetatable({}, FontObject)
-    if name then _G[name] = f end
-    return f
-end
-tinsert = table.insert
 SlashCmdList = {}
 C_Timer = { After = function(_, f) f() end }
 C_AddOns = {
@@ -200,3 +185,12 @@ function CreateFrame(kind, name, parent, template)
     return o
 end
 Stub.closeAtlas = "128-RedButton-Exit"
+-- Blizzard's EventRegistry (CallbackRegistry with undefined events allowed).
+EventRegistry = { callbacks = {} }
+function EventRegistry:RegisterCallback(event, func, owner)
+    self.callbacks[event] = self.callbacks[event] or {}
+    table.insert(self.callbacks[event], { func = func, owner = owner })
+end
+function EventRegistry:TriggerEvent(event, ...)
+    for _, cb in ipairs(self.callbacks[event] or {}) do cb.func(cb.owner, ...) end
+end

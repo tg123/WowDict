@@ -8,7 +8,6 @@ exclude_files = {
 }
 
 globals = {
-    "WowDict",
     "WowDictDB",
     "SLASH_WOWDICT1",
     "SLASH_WOWDICT2",
@@ -27,9 +26,9 @@ read_globals = {
     "C_NamePlate",
     "C_Texture",
     "C_Timer",
-    "CreateFont",
     "CreateFrame",
     "DEFAULT_CHAT_FRAME",
+    "EventRegistry",
     "GameTooltip",
     "GetCursorPosition",
     "Minimap",
@@ -47,22 +46,17 @@ read_globals = {
     "Settings",
     "SmartNavigation",
     "UIParent",
-    "UISpecialFrames",
     "WorldFrame",
-    "WowDictPopup",
-    "WowDictReader",
-    "WowDictHighlight",
     "issecretvalue",
-    "tinsert",
 }
 
 files["ci/**"] = { globals = { "Stub" }, allow_defined_top = true, ignore = { "212" } }
 files["ci/wow_stubs.lua"] = { allow_defined_top = true, globals = {
     "CreateFrame", "GetCursorPosition", "GetMouseFoci", "IsAltKeyDown", "IsControlKeyDown",
-    "IsShiftKeyDown", "InCombatLockdown", "tinsert", "SlashCmdList", "C_Timer",
-    "C_AddOns", "DEFAULT_CHAT_FRAME", "CreateFont", "UIParent", "WorldFrame", "UISpecialFrames",
+    "IsShiftKeyDown", "InCombatLockdown", "SlashCmdList", "C_Timer",
+    "C_AddOns", "DEFAULT_CHAT_FRAME", "EventRegistry", "GetLocale", "UIParent", "WorldFrame",
 } }
 files["tests/**"] = {
     globals = { "issecretvalue", "C_NamePlate", "InputUtil", "SmartNavigation", "GameTooltip", "Minimap" },
-    read_globals = { "Stub", "WowDictOptionsWindow", "WowDictMinimapButton", "WowDictLookupFrame" },
+    read_globals = { "Stub", "EventRegistry" },
 }

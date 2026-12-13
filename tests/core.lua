@@ -17,6 +17,45 @@ local function questText(text)
     return f
 end
 
+T.test("core: no globals beyond what WoW requires", function()
+    T.eq(table.concat(Stub.addonGlobals, " "),
+        "BINDING_HEADER_WOWDICT BINDING_NAME_WOWDICT_LOOKUP BINDING_NAME_WOWDICT_NEXT BINDING_NAME_WOWDICT_PIN "
+        .. "BINDING_NAME_WOWDICT_PREV BINDING_NAME_WOWDICT_TOGGLE SLASH_WOWDICT1 SLASH_WOWDICT2 WowDictDB")
+    T.fixture({ wo = "wolf\t3\twʊlf\tn. 狼\n" })
+    local before = {}
+    for k in pairs(_G) do before[k] = true end
+    ns.Lookup.Open("wolf")
+    ns.UI.ShowReader("wolf")
+    ns.UI.ShowPopup("x")
+    ns.UI.ShowHighlight({ left = 0, right = 1, top = 1, bottom = 0 })
+    InputUtil = { IsGamepadUIEnabled = function() return true end }
+    ns.Options.Open()
+    InputUtil = nil
+    _G.Minimap = Stub.Place(Stub.New("Frame", nil, UIParent), 1800, 1000, 140, 140)
+    ns.MinimapButton.SetShown(true)
+    _G.Minimap = nil
+    local created = {}
+    for k in pairs(_G) do
+        if not before[k] and k ~= "InputUtil" then created[#created + 1] = k end
+    end
+    T.eq(table.concat(created, " "), "", "UI creates no globals")
+    ns.Lookup.Toggle()
+    ns.UI.HideReader()
+    ns.UI.Hide()
+    ns.Options.Window():Hide()
+end)
+
+T.test("core: Esc closes windows; key bindings arrive through EventRegistry", function()
+    T.fixture({ wo = "wolf\t3\twʊlf\tn. 狼\n" })
+    EventRegistry:TriggerEvent("WowDict.Binding", "LOOKUP")
+    T.ok(ns.Lookup.IsShown(), "binding opens the dictionary")
+    local f = ns.Lookup.Frame()
+    f:GetScript("OnKeyDown")(f, "W")
+    T.ok(f:IsShown(), "other keys pass through")
+    f:GetScript("OnKeyDown")(f, "ESCAPE")
+    T.ok(not f:IsShown(), "Esc closes")
+end)
+
 T.test("core: saved variables get defaults", function()
     T.eq(WowDictDB, ns.db)
     T.eq(ns.db.modifier, "ALT")
@@ -38,18 +77,18 @@ T.test("core: hover with the modifier shows the definition", function()
     Stub.keys.ALT = true
     Stub.Tick(1)
     T.ok(ns.UI.IsPopupShown(), "popup shown")
-    local text = WowDictPopup.text:GetText()
+    local text = ns.UI.Popup().text:GetText()
     T.contains(text, "wolves")
     T.contains(text, "→ wolf")
     T.contains(text, "n. 狼")
-    T.ok(WowDictHighlight:IsShown())
+    T.ok(ns.UI.Highlight():IsShown())
     -- The window moves while the cursor stays on the same word: re-anchor.
-    local before = WowDictHighlight._point[5]
+    local before = ns.UI.Highlight()._point[5]
     Stub.Place(f, 0, 810, 400, 100)
     Stub.Place(f:GetRegions(), 0, 810, 400, 20)
     Stub.cursor = { 70, 805 }
     Stub.Tick(1)
-    T.eq(WowDictHighlight._point[5], before + 10, "highlight follows the text")
+    T.eq(ns.UI.Highlight()._point[5], before + 10, "highlight follows the text")
     Stub.keys.ALT = false
     Stub.Tick(1)
     T.ok(not ns.UI.IsPopupShown(), "hidden after releasing modifier")
@@ -80,7 +119,9 @@ T.test("core: unknown words still answer with not found", function()
 end)
 
 T.test("core: popup uses the bundled font", function()
-    T.eq((ns.UI.GetFont():GetFont()), "Interface\\AddOns\\WowDict\\Fonts\\WowDict.ttf")
+    local fs = UIParent:CreateFontString()
+    ns.UI.ApplyFont(fs)
+    T.eq((fs:GetFont()), "Interface\\AddOns\\WowDict\\Fonts\\WowDict.ttf")
     local f = io.open(T.root .. "/WowDict/Fonts/WowDict.ttf", "rb")
     T.ok(f, "font file is shipped")
     f:close()
@@ -114,9 +155,9 @@ T.test("core: reader stepping skips words below the difficulty", function()
     ns.SetPackLevel("T_general", 5)
     ns.UI.ShowReader("the slay the")
     ns.UI.StepReader(1, ns.db)
-    T.contains(WowDictPopup.text:GetText(), "v. 杀", "first word skipped")
+    T.contains(ns.UI.Popup().text:GetText(), "v. 杀", "first word skipped")
     ns.UI.StepReader(1, ns.db)
-    T.contains(WowDictPopup.text:GetText(), "v. 杀", "wraps past the easy words")
+    T.contains(ns.UI.Popup().text:GetText(), "v. 杀", "wraps past the easy words")
     ns.UI.HideReader()
     ns.SetPackLevel("T_general", 1)
 end)
@@ -146,8 +187,8 @@ T.test("core: settings build with dropdowns and per-dictionary sliders", functio
     InputUtil = { IsGamepadUIEnabled = function() return true end }
     ns.Options.Open()
     InputUtil = nil
-    T.ok(WowDictOptionsWindow and WowDictOptionsWindow:IsShown(), "gamepad window")
-    WowDictOptionsWindow:Hide()
+    T.ok(ns.Options.Window() and ns.Options.Window():IsShown(), "gamepad window")
+    ns.Options.Window():Hide()
 end)
 
 T.test("core: whole-line names are looked up for tooltips", function()
@@ -179,14 +220,14 @@ T.test("core: pin tooltip text into the reader and step through words", function
     InputUtil = { IsGamepadUIEnabled = function() return true end }
     ns.Pin()
     T.ok(ns.UI.IsReaderShown())
-    T.contains(WowDictReader.body:GetText(), "|cffffd100Wolf|r")
-    T.contains(WowDictPopup.text:GetText(), "n. 狼")
+    T.contains(ns.UI.Reader().body:GetText(), "|cffffd100Wolf|r")
+    T.contains(ns.UI.Popup().text:GetText(), "n. 狼")
     ns.NextWord()
-    T.contains(WowDictPopup.text:GetText(), "n. 毛皮")
+    T.contains(ns.UI.Popup().text:GetText(), "n. 毛皮")
     ns.NextWord()
-    T.contains(WowDictPopup.text:GetText(), "n. 狼", "wraps around")
+    T.contains(ns.UI.Popup().text:GetText(), "n. 狼", "wraps around")
     ns.PrevWord()
-    T.contains(WowDictPopup.text:GetText(), "n. 毛皮")
+    T.contains(ns.UI.Popup().text:GetText(), "n. 毛皮")
     ns.Pin()
     T.ok(not ns.UI.IsReaderShown(), "pin toggles the reader off")
     InputUtil = nil
@@ -200,10 +241,10 @@ T.test("core: next/previous word open the reader at the first/last word", functi
     tip.NumLines = function() return 1 end
     tip:CreateFontString("GameTooltipTextLeft1"):SetText("Wolf pelt")
     ns.NextWord()
-    T.contains(WowDictPopup.text:GetText(), "n. 狼")
+    T.contains(ns.UI.Popup().text:GetText(), "n. 狼")
     ns.UI.HideReader()
     ns.PrevWord()
-    T.contains(WowDictPopup.text:GetText(), "n. 毛皮")
+    T.contains(ns.UI.Popup().text:GetText(), "n. 毛皮")
     ns.UI.HideReader()
     tip:Hide()
     _G.GameTooltip = nil

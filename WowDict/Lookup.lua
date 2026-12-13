@@ -68,7 +68,7 @@ end
 
 local function create()
     local template = BackdropTemplateMixin and "BackdropTemplate" or nil
-    local f = CreateFrame("Frame", "WowDictLookupFrame", UIParent, template)
+    local f = CreateFrame("Frame", nil, UIParent, template)
     f:SetSize(WIDTH, HEIGHT)
     f:SetPoint("CENTER")
     f:SetFrameStrata("DIALOG")
@@ -81,7 +81,7 @@ local function create()
     UI.Backdrop(f, 0.96)
 
     local title = f:CreateFontString(nil, "ARTWORK")
-    title:SetFontObject(UI.GetFont())
+    UI.ApplyFont(title)
     title:SetTextColor(1, 0.82, 0)
     title:SetPoint("TOPLEFT", 14, -12)
     title:SetText(ns.T.LOOKUP_TITLE)
@@ -151,11 +151,11 @@ local function create()
     settings:SetScript("OnLeave", function() GameTooltip:Hide() end)
     f.settingsButton = settings
 
-    local box = CreateFrame("EditBox", "WowDictLookupBox", f, "InputBoxTemplate")
+    local box = CreateFrame("EditBox", nil, f, "InputBoxTemplate")
     box:SetSize(WIDTH - 40, 24)
     box:SetPoint("TOPLEFT", 20, -34)
     box:SetAutoFocus(false)
-    box:SetFontObject(UI.GetFont())
+    UI.ApplyFont(box)
     -- Search on every change: text committed by an input method (Chinese)
     -- does not count as user input in some clients.
     box:SetScript("OnTextChanged", function(self)
@@ -169,7 +169,7 @@ local function create()
     f.box = box
 
     local hint = f:CreateFontString(nil, "ARTWORK")
-    hint:SetFontObject(UI.GetFont())
+    UI.ApplyFont(hint)
     hint:SetTextColor(0.6, 0.6, 0.6)
     hint:SetPoint("LEFT", box, "LEFT", 4, 0)
     hint:SetText(ns.T.LOOKUP_HINT)
@@ -213,7 +213,7 @@ local function create()
     divider:SetSize(1, ROWS * ROW_HEIGHT)
 
     local detail = f:CreateFontString(nil, "ARTWORK")
-    detail:SetFontObject(UI.GetFont())
+    UI.ApplyFont(detail)
     detail:SetPoint("TOPLEFT", LIST_WIDTH + 30, -68)
     detail:SetWidth(WIDTH - LIST_WIDTH - 46)
     detail:SetJustifyH("LEFT")
@@ -222,7 +222,7 @@ local function create()
     f.detail = detail
 
     f.results, f.offset = {}, 0
-    if UISpecialFrames then tinsert(UISpecialFrames, "WowDictLookupFrame") end
+    UI.CloseOnEscape(f)
     f:Hide()
     return f
 end
@@ -247,6 +247,8 @@ function Lookup.Toggle()
         Lookup.Open()
     end
 end
+
+function Lookup.Frame() return frame end
 
 function Lookup.IsShown()
     return frame and frame:IsShown() or false
