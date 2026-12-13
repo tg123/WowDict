@@ -89,16 +89,22 @@ local function create()
     local close = CreateFrame("Button", nil, f, "UIPanelCloseButton")
     close:SetPoint("TOPRIGHT", 0, 0)
 
-    -- Gear icon (exists on every client since vanilla) instead of a text label.
+    -- The quest log's yellow settings gear: an atlas present on every client.
+    local GEAR_ATLAS = "questlog-icon-setting"
     local settings = CreateFrame("Button", nil, f)
-    settings:SetSize(22, 22)
+    settings:SetSize(20, 20)
     settings:SetPoint("RIGHT", close, "LEFT", -4, 0)
-    settings:SetNormalTexture("Interface\\Icons\\INV_Misc_Gear_01")
-    settings:SetPushedTexture("Interface\\Icons\\INV_Misc_Gear_01")
-    settings:SetHighlightTexture("Interface\\Buttons\\ButtonHilight-Square", "ADD")
-    for _, tex in ipairs({ settings:GetNormalTexture(), settings:GetPushedTexture() }) do
-        tex:SetTexCoord(0.08, 0.92, 0.08, 0.92)
+    local hasAtlas = C_Texture and C_Texture.GetAtlasInfo and C_Texture.GetAtlasInfo(GEAR_ATLAS)
+    for _, kind in ipairs({ "Normal", "Pushed", "Highlight" }) do
+        settings["Set" .. kind .. "Texture"](settings, "Interface\\Icons\\INV_Misc_Gear_01")
+        local tex = settings["Get" .. kind .. "Texture"](settings)
+        if hasAtlas then
+            tex:SetAtlas(GEAR_ATLAS)
+        else
+            tex:SetTexCoord(0.08, 0.92, 0.08, 0.92)
+        end
     end
+    settings:GetHighlightTexture():SetBlendMode("ADD")
     local pushed = settings:GetPushedTexture()
     pushed:ClearAllPoints()
     pushed:SetPoint("TOPLEFT", 1, -1)

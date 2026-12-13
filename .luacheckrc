@@ -25,6 +25,7 @@ read_globals = {
     "BackdropTemplateMixin",
     "C_AddOns",
     "C_NamePlate",
+    "C_Texture",
     "C_Timer",
     "CreateFont",
     "CreateFrame",
