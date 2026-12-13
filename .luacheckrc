@@ -1,0 +1,63 @@
+std = "lua51"
+max_line_length = 140
+
+exclude_files = {
+    "WowDict_Data/**",
+    "tools/.cache/**",
+    ".release/**",
+}
+
+globals = {
+    "WowDict",
+    "WowDictDB",
+    "SLASH_WOWDICT1",
+    "SLASH_WOWDICT2",
+    "BINDING_HEADER_WOWDICT",
+    "BINDING_NAME_WOWDICT_TOGGLE",
+    "BINDING_NAME_WOWDICT_PIN",
+    "BINDING_NAME_WOWDICT_NEXT",
+    "BINDING_NAME_WOWDICT_PREV",
+    SlashCmdList = { fields = { "WOWDICT" } },
+}
+
+read_globals = {
+    "BackdropTemplateMixin",
+    "C_AddOns",
+    "C_NamePlate",
+    "C_Timer",
+    "CreateFrame",
+    "DEFAULT_CHAT_FRAME",
+    "GetCursorPosition",
+    "GetMouseFoci",
+    "GetMouseFocus",
+    "InCombatLockdown",
+    "InputUtil",
+    "InterfaceOptionsFrame_OpenToCategory",
+    "InterfaceOptions_AddCategory",
+    "IsAltKeyDown",
+    "IsControlKeyDown",
+    "IsShiftKeyDown",
+    "LoadAddOn",
+    "Settings",
+    "SmartNavigation",
+    "UIParent",
+    "UISpecialFrames",
+    "WorldFrame",
+    "WowDictPopup",
+    "WowDictReader",
+    "WowDictHighlight",
+    "issecretvalue",
+    "tContains",
+    "tinsert",
+}
+
+files["ci/**"] = { globals = { "Stub" }, allow_defined_top = true, ignore = { "212" } }
+files["ci/wow_stubs.lua"] = { allow_defined_top = true, globals = {
+    "CreateFrame", "GetCursorPosition", "GetMouseFoci", "IsAltKeyDown", "IsControlKeyDown",
+    "IsShiftKeyDown", "InCombatLockdown", "tContains", "tinsert", "SlashCmdList", "C_Timer",
+    "C_AddOns", "DEFAULT_CHAT_FRAME", "UIParent", "WorldFrame", "UISpecialFrames",
+} }
+files["tests/**"] = {
+    globals = { "issecretvalue", "C_NamePlate", "InputUtil", "SmartNavigation", "GameTooltip" },
+    read_globals = { "Stub" },
+}

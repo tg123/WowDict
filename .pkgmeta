@@ -1,0 +1,12 @@
+package-as: WowDict
+enable-nolib-creation: no
+
+move-folders:
+  WowDict/WowDict: WowDict
+  WowDict/WowDict_Data: WowDict_Data
+
+ignore:
+  - README.md
+  - tools
+  - ci
+  - tests

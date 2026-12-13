@@ -1,0 +1,168 @@
+-- Minimal WoW API stubs for running WowDict outside the client.
+-- Frames are plain tables with explicit geometry (set via Stub.Place) and a
+-- monospace font model: every character is size/2 units wide.
+
+Stub = {}
+
+local Object = {}
+-- Fields the addon probes for that must read as absent on stub widgets.
+local ABSENT = { Text = true, text = true, NumLines = true }
+Object.__index = function(self, k)
+    local v = rawget(Object, k)
+    if v ~= nil then return v end
+    if ABSENT[k] or type(k) ~= "string" or not k:find("^[A-Z]") then return nil end
+    -- Unknown widget methods are no-ops.
+    return function() end
+end
+
+Stub.frames = {}
+
+local function new(kind, name, parent)
+    local o = setmetatable({
+        _type = kind, _name = name, _parent = parent, _children = {}, _regions = {},
+        _shown = true, _scale = 1, _scripts = {}, _events = {},
+    }, Object)
+    if parent and kind ~= "FontString" and kind ~= "Texture" then
+        table.insert(parent._children, o)
+    end
+    if name then _G[name] = o end
+    table.insert(Stub.frames, o)
+    return o
+end
+Stub.New = new
+
+function Stub.Fire(event, ...)
+    for _, f in ipairs(Stub.frames) do
+        if f._events[event] and f._scripts.OnEvent then f._scripts.OnEvent(f, event, ...) end
+    end
+end
+
+function Stub.Tick(dt)
+    for _, f in ipairs(Stub.frames) do
+        if f._scripts.OnUpdate then f._scripts.OnUpdate(f, dt or 1) end
+    end
+end
+
+function Object:GetObjectType() return self._type end
+function Object:GetName() return self._name end
+function Object:GetParent() return self._parent end
+function Object:IsForbidden() return self._forbidden or false end
+function Object:Show() self._shown = true end
+function Object:Hide()
+    local was = self._shown
+    self._shown = false
+    if was and self._scripts.OnHide then self._scripts.OnHide(self) end
+end
+function Object:SetShown(v) if v then self:Show() else self:Hide() end end
+function Object:IsShown() return self._shown end
+function Object:IsVisible()
+    if not self._shown then return false end
+    if self._parent then return self._parent:IsVisible() end
+    return true
+end
+function Object:GetEffectiveScale() return self._scale end
+function Object:SetScript(k, f) self._scripts[k] = f end
+function Object:GetScript(k) return self._scripts[k] end
+function Object:RegisterEvent(e) self._events[e] = true end
+function Object:UnregisterEvent(e) self._events[e] = nil end
+function Object:GetChildren() return unpack(self._children) end
+function Object:GetRegions() return unpack(self._regions) end
+function Object:GetLeft() return self._l end
+function Object:GetTop() return self._t end
+function Object:GetRight() return self._l and self._l + self._w end
+function Object:GetBottom() return self._t and self._t - self._h end
+function Object:GetWidth() return self._w or 0 end
+function Object:GetHeight() return self._h or 0 end
+function Object:SetWidth(w) self._w = w end
+function Object:SetHeight(h) self._h = h end
+function Object:SetSize(w, h) self._w, self._h = w, h end
+function Object:SetChecked(v) self._checked = v end
+function Object:GetChecked() return self._checked end
+function Object:SetPoint(...) self._point = { ... } end
+function Object:ClearAllPoints() self._point = nil end
+
+function Object:CreateFontString(name, _, template)
+    local fs = new("FontString", name, self)
+    table.insert(self._regions, fs)
+    fs._font, fs._size, fs._flags = "Fonts\\FRIZQT__.TTF", 12, ""
+    fs._text = nil
+    fs._justifyH, fs._justifyV = "CENTER", "MIDDLE"
+    fs._wrap = true
+    fs._template = template
+    return fs
+end
+function Object:CreateTexture()
+    local t = new("Texture", nil, self)
+    table.insert(self._regions, t)
+    return t
+end
+
+-- FontString
+function Object:SetText(t) self._text = t end
+function Object:GetText() return self._text end
+function Object:SetFont(f, s, fl) self._font, self._size, self._flags = f, s, fl return true end
+function Object:GetFont() return self._font, self._size, self._flags end
+function Object:SetJustifyH(j) self._justifyH = j end
+function Object:SetJustifyV(j) self._justifyV = j end
+function Object:GetJustifyH() return self._justifyH end
+function Object:GetJustifyV() return self._justifyV end
+function Object:SetWordWrap(w) self._wrap = w end
+function Object:CanWordWrap() return self._wrap end
+function Object:GetSpacing() return self._spacing or 0 end
+function Object:GetStringWidth()
+    local t = self._text or ""
+    t = t:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
+    local widest = 0
+    for line in (t .. "\n"):gmatch("(.-)\n") do
+        widest = math.max(widest, #line * (self._size or 12) / 2)
+    end
+    return widest
+end
+function Object:GetStringHeight()
+    local n = 1
+    for _ in (self._text or ""):gmatch("\n") do n = n + 1 end
+    return n * (self._size or 12)
+end
+
+-- Places obj at screen-space left/top with width/height (UI units, scale 1).
+function Stub.Place(obj, l, t, w, h)
+    obj._l, obj._t, obj._w, obj._h = l, t, w, h
+    return obj
+end
+
+function Stub.Reset()
+    Stub.cursor = { 0, 0 }
+    Stub.foci = {}
+    Stub.keys = {}
+    Stub.chat = {}
+end
+Stub.Reset()
+
+UIParent = new("Frame", "UIParent")
+Stub.Place(UIParent, 0, 1000, 2000, 1000)
+WorldFrame = new("Frame", "WorldFrame")
+UISpecialFrames = {}
+
+function CreateFrame(kind, name, parent)
+    return new(kind or "Frame", name, parent)
+end
+function GetCursorPosition() return Stub.cursor[1], Stub.cursor[2] end
+function GetMouseFoci() return Stub.foci end
+function IsAltKeyDown() return Stub.keys.ALT or false end
+function IsControlKeyDown() return Stub.keys.CTRL or false end
+function IsShiftKeyDown() return Stub.keys.SHIFT or false end
+function InCombatLockdown() return false end
+function tContains(t, v)
+    for _, x in ipairs(t) do if x == v then return true end end
+    return false
+end
+tinsert = table.insert
+SlashCmdList = {}
+C_Timer = { After = function(_, f) f() end }
+C_AddOns = {
+    LoadAddOn = function(name)
+        if Stub.loadAddOn then return Stub.loadAddOn(name) end
+        return false, "MISSING"
+    end,
+}
+DEFAULT_CHAT_FRAME = { AddMessage = function(_, msg) table.insert(Stub.chat, msg) end }

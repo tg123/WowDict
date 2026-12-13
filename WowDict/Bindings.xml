@@ -1,0 +1,6 @@
+<Bindings>
+    <Binding name="WOWDICT_TOGGLE" header="WOWDICT" category="ADDONS">WowDict.Toggle()</Binding>
+    <Binding name="WOWDICT_PIN" category="ADDONS">WowDict.Pin()</Binding>
+    <Binding name="WOWDICT_NEXT" category="ADDONS">WowDict.NextWord()</Binding>
+    <Binding name="WOWDICT_PREV" category="ADDONS">WowDict.PrevWord()</Binding>
+</Bindings>
