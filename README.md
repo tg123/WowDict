@@ -31,38 +31,48 @@ Bind **Pin**, **Next word** and **Previous word** to controller buttons (Key Bin
 
 ## Dictionary packs
 
-Dictionaries are separate load-on-demand addons that declare their language pair in the TOC:
+Dictionaries are separate load-on-demand addons named after their data source. Each declares its role and languages in its TOC:
 
 ```
-## X-WowDict-Pack: general | names
-## X-WowDict-Source: enUS      (language of the game text, default: client locale)
-## X-WowDict-Target: zhCN      (language of the translations)
-## X-WowDict-Priority: 10      (lower is consulted and shown first)
+## X-WowDict-Pack: general | reverse | glossary | wow-index | wow-names
+## X-WowDict-Source: enUS      (game text language; comma list or * allowed)
+## X-WowDict-Target: zhCN      (translation language; comma list or * allowed)
+## X-WowDict-Credit: ECDICT    (data source, shown in settings)
+## X-WowDict-License: MIT
 ## X-WowDict-Levels: 10        (optional: entries carry difficulty 1..N)
+## X-WowDict-Priority: 20      (lower is consulted and shown first)
 ```
 
-WowDict finds installed packs, picks the target language (Chinese if installed, else the first available; selectable in settings), and loads only matching packs. The popup, panels and settings switch to the target language's UI strings and font (`WowDict/Locale.lua`); chat messages stay English because chat fonts cannot render every script.
+WowDict picks the source language from the game client, the target in settings (any language with installed packs), and loads only matching packs. The interface follows the target language unless set separately; all eleven client languages are translated, and one bundled font covers every script.
 
-| Pack | |
-|---|---|
-| `WowDict_enUS_zhCN` | General English → Chinese (ECDICT), ~12 MB |
-| `WowDict_WoW_enUS_zhCN` | Official WoW names, learned WoW words and a hand-written glossary, ~12 MB |
-| `WowDict_zhCN_enUS` | Chinese → English reverse index for the dictionary window (`X-WowDict-Pack: reverse`), ~3 MB |
+| Packs | Source | License |
+|---|---|---|
+| `WowDict_ECDICT_enUS_zhCN`, `WowDict_ECDICT_Reverse_enUS_zhCN` | [ECDICT](https://github.com/skywind3000/ECDICT) English ↔ Chinese, with difficulty levels | MIT |
+| `WowDict_CEDICT_zhCN_enUS`, `..._zhTW_enUS` | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) Chinese → English | CC BY-SA 4.0 |
+| `WowDict_HanDeDict_{zhCN,zhTW}_deDE`, `..._deDE_{zhCN,zhTW}` | [HanDeDict](https://github.com/zydeo/HanDeDict) Chinese ↔ German | CC BY-SA |
+| `WowDict_Wiktionary_<lang>_enUS` | [Wiktionary](https://www.wiktionary.org/) via [kaikki.org](https://kaikki.org/): German, French, Spanish, Italian, Portuguese, Russian, Korean → English | CC BY-SA |
+| `WowDict_WoW_<lang>`, `WowDict_WoWNames_<lang>` | Official names of items, spells, NPCs, zones and factions from the game data of every product, for all 11 client languages | Blizzard Entertainment |
+| `WowDict_Glossary_enUS_zhCN` | Hand-written WoW terms | MIT |
+
+WoW names are matched through game IDs: `WowDict_WoW_<source>` maps names to IDs and `WowDict_WoWNames_<target>` maps IDs to names, so any of the 110 language pairs needs just two packs. Words learned from names (Nightsaber → 夜刃豹) are included for Chinese and Korean targets.
 
 Pack data reaches WowDict through Blizzard's `EventRegistry` (`EventRegistry:TriggerEvent("WowDict.Pack", addonName, bucket, text)`, glossaries via `"WowDict.Glossary"`), and Bindings.xml uses `"WowDict.Binding"`. WowDict defines no globals except those WoW requires: `WowDictDB` (saved variables), `SLASH_WOWDICT1/2` and `BINDING_*`.
 
 ## Development
 
+Generated packs and the font are not in git; the release workflow builds them.
+
 ```sh
-luajit ci/run.lua          # or lua5.1 ci/run.lua; optional name filter as first argument
+luajit ci/run.lua            # or lua5.1; data tests run when packs are built
 luacheck .
-python3 tools/build_dict.py                     # ECDICT -> WowDict_enUS_zhCN + WowDict_zhCN_enUS (downloads ecdict.csv)
-python3 tools/build_wow.py [--source enUS --target zhCN]   # game data (wago.tools) -> WowDict_WoW_<source>_<target>
-uv run --with fonttools tools/build_font.py --font NotoSansSC[wght].ttf --latin NotoSans[wdth,wght].ttf
+uv run tools/build_dict.py      # ECDICT
+uv run tools/build_wow.py       # game data for all locales (wago.tools, ~1 GB of downloads)
+uv run tools/build_general.py   # CC-CEDICT, HanDeDict, Wiktionary
+uv run --with fonttools tools/build_font.py --font NotoSansSC.ttf --latin NotoSans.ttf --extra NotoSansTC.ttf --extra NotoSansKR.ttf
+uv run tools/textnorm.py        # after changing normalisation: regenerates WowDict/TextData.lua and test cases
 ```
 
-`build_font.py` subsets the Chinese font to the characters used by every `*_zhCN` pack, so run it after the other two. Releases are built by the BigWigs packager from `v*` tags; `.pkgmeta` moves the addon and both packs to the zip root.
-
+Releases (`v*` tags) build everything, package WowDict with the English → Chinese packs, and attach every other pack to the GitHub release as its own zip.
 ## License
 
-MIT. Dictionary data from ECDICT (MIT) — see LICENSE. WoW names are Blizzard Entertainment's game data. The bundled font is derived from Noto Sans SC and Noto Sans, SIL Open Font License 1.1 — see `WowDict/Fonts/OFL.txt`.
+MIT. Dictionary data: ECDICT (MIT); CC-CEDICT, HanDeDict and Wiktionary (CC BY-SA, so packs built from them are CC BY-SA too) — see LICENSE. WoW names are Blizzard Entertainment's game data. The bundled font is derived from Noto Sans SC and Noto Sans, SIL Open Font License 1.1 — see `WowDict/Fonts/OFL.txt`.

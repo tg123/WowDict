@@ -24,29 +24,9 @@ function Hit.StripEscapes(text)
     return text
 end
 
--- Word tokens of a line: { {s=, e=, text=}, ... }. Byte offsets into line.
--- Letters, digits, apostrophes (incl. ’) and inner hyphens form words.
+-- Word tokens of a line: { {s=, e=, text=}, ... } with byte offsets (see Text.lua).
 function Hit.Tokenize(line)
-    local tokens = {}
-    local i, n = 1, #line
-    while i <= n do
-        local s, e = line:find("[%w'\226\128\153%-]+", i)
-        if not s then break end
-        local text = line:sub(s, e)
-        -- Trim to the first/last ASCII alphanumeric so offsets stay on the
-        -- original bytes; only the lookup text is normalized (’ -> ').
-        local a = text:find("%w")
-        local b = a and #text - text:reverse():find("%w") + 1
-        if a then
-            local raw = text:sub(a, b)
-            local word = raw:gsub("\226\128\153", "'"):gsub("[\128-\255]", "")
-            if word:find("%a") then
-                tokens[#tokens + 1] = { s = s + a - 1, e = s + b - 1, text = word }
-            end
-        end
-        i = e + 1
-    end
-    return tokens
+    return ns.Text.Tokenize(line)
 end
 
 -- Greedy word wrap mirroring the client: break at spaces when the line would
@@ -143,13 +123,39 @@ function Hit.Locate(p, x, y)
         local x2 = left + measure(lineText:sub(1, t.e))
         if x >= x1 and x <= x2 then
             local y1 = top + (row - 1) * (lineH + spacing)
-            return {
+            local hit = {
                 line = lineText, tokens = tokens, index = idx,
                 x1 = x1, x2 = x2, y1 = y1, y2 = y1 + lineH,
             }
+            -- Chinese has no spaces: keep per-character positions so the
+            -- lookup can segment around the character under the cursor.
+            local token = lineText:sub(t.s, t.e)
+            if token:find("[\228-\233]") then
+                local chars, pos = {}, nil
+                for start, ch in ns.Text.Chars(token) do
+                    local b = t.s + start - 1
+                    local cx1 = left + measure(lineText:sub(1, b - 1))
+                    local cx2 = left + measure(lineText:sub(1, b + #ch - 1))
+                    chars[#chars + 1] = { ch = ch, x1 = cx1, x2 = cx2 }
+                    if not pos and x <= cx2 then pos = #chars end
+                end
+                hit.chars, hit.charIndex = chars, pos or #chars
+            end
+            return hit
         end
     end
     return nil
+end
+
+-- Screen rect of characters i..j of a CJK hit (fs-local x/y -> UIParent units).
+function Hit.CharRect(hit, i, j)
+    if not (hit.chars and hit.rect and hit.chars[i] and hit.chars[j]) then return hit.rect end
+    local k = (hit.rect.right - hit.rect.left) / math.max(1e-6, hit.x2 - hit.x1)
+    return {
+        left = hit.rect.left + (hit.chars[i].x1 - hit.x1) * k,
+        right = hit.rect.left + (hit.chars[j].x2 - hit.x1) * k,
+        top = hit.rect.top, bottom = hit.rect.bottom,
+    }
 end
 
 -- In-game adapter ---------------------------------------------------------

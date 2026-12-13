@@ -48,3 +48,7 @@ SOFTWARE.
 ---
 
 WowDict/Fonts/WowDict.ttf is a subset of Noto Sans SC and Noto Sans (Copyright 2014-2021 Adobe, Copyright 2022 The Noto Project Authors), licensed under the SIL Open Font License 1.1; see WowDict/Fonts/OFL.txt.
+
+---
+
+Dictionary packs built from CC-CEDICT (https://www.mdbg.net/chinese/dictionary?page=cc-cedict, CC BY-SA 4.0), HanDeDict (https://github.com/zydeo/HanDeDict, CC BY-SA) and Wiktionary via kaikki.org (https://kaikki.org/, CC BY-SA) are derived works distributed under the same license (CC BY-SA). The bundled font is also derived from Noto Sans TC and Noto Sans KR (SIL Open Font License 1.1).

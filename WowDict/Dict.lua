@@ -93,6 +93,39 @@ local function mergeGeneral(entry, pack, key)
     end
 end
 
+-- Learned-word column in wow-index lines, per target language.
+local LEARN_COL = { zhCN = 3, zhTW = 4, koKR = 5 }
+local target = "zhCN"
+
+function Dict.SetTarget(locale)
+    target = locale or "zhCN"
+    Dict.ClearCache()
+end
+
+-- wow-index line: ids \t flag \t learned zhCN \t learned zhTW \t learned koKR
+-- The name is looked up per ID in the target language's wow-names packs.
+local function mergeIndex(entry, pack, key)
+    if entry.official or entry.wowWord then return end
+    local line = rawLine(pack, key)
+    if not line then return end
+    local p = split(line)
+    for id in (p[1] or ""):gmatch("[^,]+") do
+        for _, np in ipairs(Packs.Active()) do
+            if np.kind == "wow-names" then
+                local name = rawLine(np, id)
+                if name then
+                    entry.official, entry.officialKind = name, id:sub(1, 1)
+                    break
+                end
+            end
+        end
+        if entry.official then break end
+    end
+    local learned = p[LEARN_COL[target] or 0]
+    if learned and learned ~= "" and learned ~= entry.official then entry.wowWord = learned end
+    if p[2] == "w" then entry.coined = true end
+end
+
 local function mergeNames(entry, pack, key)
     if entry.official or entry.wowWord then return end
     local line = rawLine(pack, key)
@@ -116,13 +149,15 @@ local function getUncached(key)
     local filtered = false
     for _, pack in ipairs(Packs.Active()) do
         if not entry.wow and pack.glossary[key] then entry.wow = pack.glossary[key] end
-        if pack.kind == "names" then
+        local kind = pack.kind
+        if kind == "names" then
             mergeNames(entry, pack, key)
-        elseif pack.kind == "reverse" then -- luacheck: ignore 542
-            -- keyed by translations; used by Dict.ReverseLookup only
-        elseif mergeGeneral(entry, pack, key) then
-            filtered = true
+        elseif kind == "wow-index" then
+            mergeIndex(entry, pack, key)
+        elseif kind == "general" then
+            if mergeGeneral(entry, pack, key) then filtered = true end
         end
+        -- reverse, wow-names and glossary packs are not keyed by source words.
     end
     if hasContent(entry) then
         -- Remember that the general dictionary hid this word (difficulty).
@@ -231,6 +266,27 @@ function Dict.LookupAt(words, index)
     return nil, nil, nil, filtered
 end
 
+-- Chinese segmentation at hover time: the longest dictionary word (up to 8
+-- characters) containing character index of chars ({ {ch=}, ... }).
+-- Returns entry, first, last (character indexes); or nil, nil, nil, filtered.
+function Dict.LookupCJK(chars, index)
+    local n = #chars
+    local filtered = false
+    for len = math.min(8, n), 1, -1 do
+        for i = math.max(1, index - len + 1), math.min(index, n - len + 1) do
+            local parts = {}
+            for k = i, i + len - 1 do parts[#parts + 1] = chars[k].ch end
+            local key = lemma().Normalize(table.concat(parts))
+            if key then
+                local e, f = Dict.Get(key)
+                if e then return e, i, i + len - 1 end
+                filtered = filtered or f
+            end
+        end
+    end
+    return nil, nil, nil, filtered
+end
+
 -- Whole-text lookup for names (items, spells, zones, NPCs), e.g. "Molten Core".
 function Dict.LookupPhrase(text)
     if type(text) ~= "string" then return nil end
@@ -250,8 +306,9 @@ function Dict.Suggest(prefix, limit)
     local seen, out = {}, {}
     for _, pack in ipairs(Packs.Active()) do
         local buckets = {}
-        if pack.kind == "reverse" then -- luacheck: ignore 542
-            -- keyed by translations
+        local kind = pack.kind
+        if kind ~= "general" and kind ~= "names" and kind ~= "wow-index" then -- luacheck: ignore 542
+            -- not keyed by source words
         elseif #p >= 2 then
             buckets[1] = pack.buckets[p:sub(1, 2)]
         else
@@ -290,6 +347,31 @@ function Dict.Suggest(prefix, limit)
     return out
 end
 
+-- Source key of a WoW ID (e.g. n2671 -> "mechanical squirrel"), from the
+-- active wow-index packs. Linear scan; used by reverse lookups only.
+local function keyForId(id)
+    for _, pack in ipairs(Packs.Active()) do
+        if pack.kind == "wow-index" then
+            for _, bucket in pairs(pack.buckets) do
+                local init = 1
+                while true do
+                    local pos = bucket:find(id, init, true)
+                    if not pos then break end
+                    local before = bucket:sub(pos - 1, pos - 1)
+                    local after = bucket:sub(pos + #id, pos + #id)
+                    if (before == "\t" or before == ",") and (after == "," or after == "\t" or after == "\n") then
+                        local ls = pos
+                        while ls > 1 and bucket:byte(ls - 1) ~= 10 do ls = ls - 1 end
+                        return bucket:match("^[^\t]*", ls)
+                    end
+                    init = pos + 1
+                end
+            end
+        end
+    end
+    return nil
+end
+
 -- Keys whose translation contains text (substring scan of names, general
 -- and glossary packs). Exact translations first. Slow; a fallback.
 function Dict.ReverseSearch(text, limit)
@@ -317,6 +399,8 @@ function Dict.ReverseSearch(text, limit)
                     local le = bucket:find("\n", pos, true) or (#bucket + 1)
                     local line = bucket:sub(ls, le - 1)
                     local key = line:match("^[^\t]*")
+                    -- wow-names lines are keyed by ID; report the source name.
+                    if pack.kind == "wow-names" then key = key and keyForId(key) end
                     if key and key ~= "" then add(key, line) end
                     init = le
                 end
@@ -352,10 +436,23 @@ function Dict.ReverseLookup(text, limit)
     local active = Packs.Active()
     local needle = "\t" .. text .. "\t"
     for _, pack in ipairs(active) do
-        if pack.kind == "names" then
-            for key, v in pairs(pack.glossary) do
-                if v == text then add(key) end
+        for key, v in pairs(pack.glossary) do
+            if v == text then add(key) end
+        end
+        if pack.kind == "wow-names" then
+            -- id \t name: exact name -> ID -> source key.
+            local exact = "\t" .. text .. "\n"
+            for _, bucket in pairs(pack.buckets) do
+                local pos = bucket:find(exact, 1, true)
+                while pos and #out < limit do
+                    local ls = pos
+                    while ls > 1 and bucket:byte(ls - 1) ~= 10 do ls = ls - 1 end
+                    add(keyForId(bucket:sub(ls, pos - 1)))
+                    pos = bucket:find(exact, pos + 1, true)
+                end
             end
+        end
+        if pack.kind == "names" then
             for _, bucket in pairs(pack.buckets) do
                 local pos = bucket:find(needle, 1, true)
                 while pos and #out < limit do

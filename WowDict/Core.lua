@@ -30,6 +30,7 @@ ns.DEFAULTS = {
     maxLines = 4,
     source = "AUTO", -- language of the game text; AUTO = client locale
     target = "AUTO", -- translation language; AUTO = zhCN if installed, else first available
+    uiLanguage = "AUTO", -- interface language; AUTO = same as target
     sources = { tooltip = true, quest = true, chat = true, nameplate = true, ui = true, reader = true },
 }
 
@@ -81,11 +82,20 @@ function ns.TargetLanguage()
     return targets[1] or ns.PREFERRED_TARGET
 end
 
--- Applies the display language right away; packs load in EnsureDict.
+-- Interface language: follows the translation language unless set.
+function ns.UILanguage()
+    local ui = ns.db and ns.db.uiLanguage
+    if ui and ui ~= "AUTO" then return ui end
+    return ns.TargetLanguage()
+end
+
+-- Applies the languages right away; packs load in EnsureDict.
 function ns.ApplyLanguage()
     ns.Packs.Discover()
     Dict.SetSource(ns.SourceLanguage())
-    ns.Locale.Set(ns.TargetLanguage())
+    local target = ns.TargetLanguage()
+    Dict.SetTarget(target)
+    ns.Locale.Set(ns.UILanguage())
 end
 
 local activated, warned = false, false
@@ -138,7 +148,20 @@ end
 function ns.DescribeHit(hit, db)
     local words = {}
     for i, t in ipairs(hit.tokens) do words[i] = t.text end
-    local entry, i, j, filtered = Dict.LookupAt(words, hit.index)
+    local entry, i, j, filtered, headword
+    if hit.chars then
+        -- Chinese: segment around the character under the cursor.
+        entry, i, j, filtered = Dict.LookupCJK(hit.chars, hit.charIndex)
+        if entry then
+            local cs = {}
+            for k = i, j do cs[#cs + 1] = hit.chars[k].ch end
+            headword = table.concat(cs)
+            hit.span = { i, j }
+        end
+    else
+        entry, i, j, filtered = Dict.LookupAt(words, hit.index)
+        if entry then headword = table.concat(words, " ", i, j) end
+    end
     local parts = {}
     -- Item, spell, zone and NPC names: try the whole line first.
     if hit.source == "tooltip" or hit.source == "nameplate" or (entry == nil) then
@@ -148,7 +171,7 @@ function ns.DescribeHit(hit, db)
         end
     end
     if entry then
-        parts[#parts + 1] = UI.FormatEntry(entry, table.concat(words, " ", i, j), db)
+        parts[#parts + 1] = UI.FormatEntry(entry, headword, db)
     end
     if #parts == 0 then
         -- Too easy for the user's difficulty setting: stay quiet.
@@ -165,13 +188,13 @@ local INTERVAL = 0.05
 local REFRESH = 0.5
 local driver = CreateFrame("Frame")
 local elapsed, sinceRefresh = 0, 0
-local lastX, lastY, lastSig, lastText
+local lastX, lastY, lastSig, lastText, lastSpan
 local hovering = false
 
 local function stopHover()
     if hovering then
         hovering = false
-        lastSig, lastText, lastX, lastY = nil, nil, nil, nil
+        lastSig, lastText, lastX, lastY, lastSpan = nil, nil, nil, nil, nil
         UI.Hide()
     end
 end
@@ -195,7 +218,7 @@ local function onUpdate(_, dt)
         stopHover()
         return
     end
-    local sig = tostring(hit.fontString) .. "\0" .. hit.line .. "\0" .. hit.index
+    local sig = tostring(hit.fontString) .. "\0" .. hit.line .. "\0" .. hit.index .. "\0" .. (hit.charIndex or 0)
     local text = lastText
     if sig ~= lastSig then
         if not ns.EnsureDict() then return end
@@ -204,12 +227,14 @@ local function onUpdate(_, dt)
             stopHover()
             return
         end
-        text, lastText, lastSig = described, described, sig
+        text, lastText, lastSig, lastSpan = described, described, sig, hit.span
     end
     hovering = true
     -- Re-anchor every time: the window, tooltip or nameplate may have moved.
-    UI.ShowHighlight(hit.rect)
-    UI.ShowPopup(text, { rect = hit.rect })
+    -- Chinese: highlight just the segmented word (recomputed: the text may move).
+    local rect = (hit.chars and lastSpan) and ns.Hit.CharRect(hit, lastSpan[1], lastSpan[2]) or hit.rect
+    UI.ShowHighlight(rect)
+    UI.ShowPopup(text, { rect = rect })
 end
 driver:SetScript("OnUpdate", onUpdate)
 

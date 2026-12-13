@@ -98,7 +98,7 @@ function UI.FormatEntry(entry, headword, db)
     if entry.coined then
         head = head .. "  " .. ORANGE .. "[" .. T.COINED .. "]|r"
     elseif #entry.defs > 0 and (entry.official or entry.wowWord or entry.wow) then
-        head = head .. "  " .. GREY .. "[" .. T.ENGLISH .. "]|r"
+        head = head .. "  " .. GREY .. "[" .. ns.Locale.LanguageName(ns.SourceLanguage()) .. "]|r"
     end
     if db.phonetic ~= false and entry.phonetic then
         head = head .. "  " .. GREY .. "[" .. escape(entry.phonetic) .. "]|r"

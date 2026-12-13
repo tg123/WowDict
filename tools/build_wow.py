@@ -1,19 +1,23 @@
 #!/usr/bin/env python3
-"""Build the WoW name dictionary (WowDict_Data/wow_*.lua) from official game data.
+"""Build WoW name packs for every client language from official game data.
 
-Every creature, item, spell, zone and faction has the same ID in the enUS and
-zhCN client data, so pairing the two name columns gives the official Chinese
-name for each English name. Single words are then learned from the names they
-appear in: "Nightsaber" occurs in "Young Nightsaber" (幼年夜刃豹), "Elder
-Nightsaber" (年长的夜刃豹), ... and the Chinese text those names share, 夜刃豹,
-is the word's translation. Words that are not common English (per ECDICT
-frequency/tags) are flagged as WoW coinages.
+Every creature, item, spell, zone and faction has the same ID in every
+locale's client data (wago.tools DB2 exports of all products: Retail, WoW
+Forever and the Classic flavors). Instead of one pack per language pair, each
+language gets two packs and any pair loads two of them:
 
-Data comes from https://wago.tools (DB2 CSV exports of the game client) for
-every product (Retail, WoW Forever, Classic flavors), merged into one list.
+  WowDict_WoW_<loc>       (X-WowDict-Pack: wow-index, Source: <loc>, Target: *)
+      key \t ids \t flag \t learned zhCN \t learned zhTW \t learned koKR
+      key   = name as typed in game, normalised (tools/textnorm.py)
+      ids   = comma list like n2671,i25 (kind letter + ID), best first (at most 2)
+      flag  = w when an English single word is not common English (WoW coinage)
+      learned = translation of a single word learned from the names it
+                appears in (CJK targets only): "Nightsaber" -> 夜刃豹
+  WowDict_WoWNames_<loc>  (X-WowDict-Pack: wow-names, Source: *, Target: <loc>)
+      id \t name
 
 Usage:
-    python tools/build_wow.py --ecdict path/to/ecdict.csv
+    python tools/build_wow.py [--ecdict ecdict.csv] [--locales enUS,zhCN,...]
 Downloads are cached in tools/.cache/wago/.
 """
 
@@ -31,15 +35,19 @@ from collections import Counter, defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_dict  # noqa: E402
 import pack  # noqa: E402
+import textnorm  # noqa: E402
 
 ROOT = build_dict.ROOT
 CACHE = os.path.join(ROOT, "tools", ".cache", "wago")
 UA = {"User-Agent": "WowDict-build (https://github.com/tg123)"}
 
-# Earlier products win ties (WoW Forever first: its names are the classic ones).
+LOCALES = ["enUS", "deDE", "esES", "esMX", "frFR", "itIT", "koKR", "ptBR", "ruRU", "zhCN", "zhTW"]
+LEARN_TARGETS = ["zhCN", "zhTW", "koKR"]  # word learning compares shared substrings
+
+# Earlier products win when an ID's name differs between them.
 PRODUCTS = ["wowf", "wow_classic_era", "wow_anniversary", "wow_classic", "wow_classic_titan", "wow"]
 
-# table -> (name column, kind)
+# table -> (name column, kind letter)
 TABLES = {
     "creature": ("Name_lang", "n"),
     "itemsparse": ("Display_lang", "i"),
@@ -52,12 +60,8 @@ KIND_RANK = {"z": 0, "f": 1, "n": 2, "i": 3, "s": 4}
 JUNK_RE = re.compile(
     r"\b(?:DNT|DND|OLD|UNUSED|Unused|unused|TEST|Test|test|QA|Deprecated|DEPRECATED|PH|NYI|zz|ZZ|Monster)\b"
     r"|[\[\]<>{}()_|\\/=+#@$%^&*~]|^zz|^\d+$")
-CJK_RE = re.compile(r"[\u3400-\u9fff\uac00-\ud7af]")
-CJK_TARGETS = ("zhCN", "zhTW", "koKR")
-LATIN_RE = re.compile(r"[A-Za-z]")
-TOKEN_RE = re.compile(r"[A-Za-z0-9'\u2019\-]+")
-
 MAX_NAME_WORDS = 10
+MAX_IDS = 2
 MIN_WORD_NAMES = 2
 MIN_COVERAGE = 0.5
 
@@ -66,7 +70,7 @@ def fetch(url, path):
     if os.path.exists(path) and os.path.getsize(path) > 0:
         return path
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    for attempt in range(4):
+    for attempt in range(5):
         try:
             req = urllib.request.Request(url, headers=UA)
             with urllib.request.urlopen(req, timeout=300) as r, open(path + ".tmp", "wb") as f:
@@ -88,12 +92,7 @@ def latest_builds():
     fetch("https://wago.tools/api/builds", path)
     with open(path, encoding="utf-8") as f:
         builds = json.load(f)
-    out = {}
-    for product in PRODUCTS:
-        entries = builds.get(product) or []
-        if entries:
-            out[product] = entries[0]["version"]
-    return out
+    return {p: builds[p][0]["version"] for p in PRODUCTS if builds.get(p)}
 
 
 def read_names(product, build, table, locale):
@@ -111,74 +110,39 @@ def read_names(product, build, table, locale):
         if not reader.fieldnames or col not in reader.fieldnames:
             return {}
         for row in reader:
-            v = (row.get(col) or "").strip()
+            v = (row.get(col) or "").strip().replace("\t", " ").replace("\r", " ").replace("\n", " ")
             if v:
                 names[row["ID"]] = v
     return names
 
 
-# Mirror of Lemma.Normalize in WowDict/Lemma.lua.
-def normalize(word):
-    word = word.replace("\u2019", "'").replace("\u2018", "'").replace("`", "'").lower()
-    word = re.sub(r"[\x80-\U0010ffff]", "", word)
-    word = re.sub(r"^[^a-z]+", "", word)
-    word = re.sub(r"[^a-z.]+$", "", word)
-    if not re.search(r"[a-z]\.[a-z]", word):
-        word = re.sub(r"\.+$", "", word)
-    return word or None
-
-
-def name_key(name):
-    """Key as built by Dict.LookupPhrase/LookupAt: normalized words joined by spaces."""
-    words = []
-    for tok in TOKEN_RE.findall(name):
-        w = normalize(tok)
-        if not w:
-            return None
-        words.append(w)
-    return " ".join(words) if words else None
-
-
-def clean_zh(zh):
-    zh = zh.strip().replace("\t", " ").replace("\n", " ").replace("\r", "")
-    return zh
-
-
-def collect(builds, source, target):
-    votes = defaultdict(Counter)  # key -> Counter((zh, kind))
-    first_seen = {}
+def collect(builds, locales):
+    """Returns names[locale][id] and rank[id] (lower = preferred)."""
+    names = {loc: {} for loc in locales}
+    rank = {}
     for pi, (product, build) in enumerate(builds.items()):
         for table, (_, kind) in TABLES.items():
-            print("%s %s %s" % (product, build, table), file=sys.stderr)
-            en = read_names(product, build, table, source)
-            zh = read_names(product, build, table, target)
-            n = 0
-            for id_, en_name in en.items():
-                zh_name = zh.get(id_)
-                if not zh_name or zh_name == en_name or (target in CJK_TARGETS and not CJK_RE.search(zh_name)):
-                    continue
-                if JUNK_RE.search(en_name) or len(en_name) > 60:
-                    continue
-                if len(en_name.split()) > MAX_NAME_WORDS or LATIN_RE.search(zh_name) and len(zh_name) > 30:
-                    continue
-                key = name_key(en_name)
-                if not key:
-                    continue
-                zh_name = clean_zh(zh_name)
-                votes[key][(zh_name, kind)] += 1
-                first_seen.setdefault((key, zh_name), (pi, KIND_RANK[kind]))
-                n += 1
-            print("  pairs: %d" % n, file=sys.stderr)
-    names = {}
-    for key, c in votes.items():
-        best = max(c.items(), key=lambda kv: (kv[1], -first_seen[(key, kv[0][0])][0],
-                                              -first_seen[(key, kv[0][0])][1]))
-        names[key] = best[0]
-    return names
+            en = read_names(product, build, table, "enUS")
+            valid = {i for i, n in en.items()
+                     if not JUNK_RE.search(n) and len(n) <= 60 and len(n.split()) <= MAX_NAME_WORDS}
+            for loc in locales:
+                got = en if loc == "enUS" else read_names(product, build, table, loc)
+                added = 0
+                for id_, name in got.items():
+                    if id_ not in valid:
+                        continue
+                    key = kind + id_
+                    if key not in names[loc]:
+                        names[loc][key] = name
+                        added += 1
+                print("%s %s %s %s: +%d" % (product, build, table, loc, added), file=sys.stderr)
+            for id_ in valid:
+                rank.setdefault(kind + id_, (pi, KIND_RANK[kind], int(id_)))
+    return names, rank
 
 
 def cjk_substrings(s, lo=2, hi=6):
-    s = re.sub(r"[^\u3400-\u9fff]", " ", s)
+    s = re.sub(r"[^\u3400-\u9fff\uac00-\ud7af]", " ", s)
     out = set()
     for part in s.split():
         for n in range(lo, min(hi, len(part)) + 1):
@@ -187,32 +151,41 @@ def cjk_substrings(s, lo=2, hi=6):
     return out
 
 
-def learn_words(names):
-    """token -> zh, learned from the names containing the token."""
+def learn_words(source_names, target_names, locale):
+    """token -> learned translation, from the target names of the IDs whose
+    source name contains the token."""
     by_token = defaultdict(list)
-    for key, (zh, _) in names.items():
-        for tok in set(key.split()):
-            if len(tok) >= 3:
-                by_token[tok].append(zh)
-    total = len(names)
-    df = Counter()
-    for zh, _ in names.values():
-        df.update(cjk_substrings(zh))
-    learned = {}
-    for tok, zhs in by_token.items():
-        if len(zhs) < MIN_WORD_NAMES:
+    target_all = []
+    for id_, name in source_names.items():
+        tgt = target_names.get(id_)
+        if not tgt or tgt == name:
             continue
-        sample = zhs[:400]
+        target_all.append(tgt)
+        key = textnorm.name_key(name, locale)
+        if not key:
+            continue
+        for tok in set(key.split()):
+            if len(tok) >= 3 and not textnorm.is_cjk(tok[0]):
+                by_token[tok].append(tgt)
+    total = max(1, len(target_all))
+    df = Counter()
+    for tgt in set(target_all):
+        df.update(cjk_substrings(tgt))
+    learned = {}
+    for tok, tgts in by_token.items():
+        tgts = sorted(set(tgts))
+        if len(tgts) < MIN_WORD_NAMES:
+            continue
+        sample = tgts[:400]
         cov = Counter()
-        for zh in sample:
-            cov.update(cjk_substrings(zh))
+        for t in sample:
+            cov.update(cjk_substrings(t))
         best, best_score = None, 0.0
         for sub, c in cov.items():
             coverage = c / len(sample)
             if coverage < MIN_COVERAGE:
                 continue
-            # Prefer substrings specific to this token, then longer ones.
-            score = coverage * math.log(total / df[sub]) * (1 + 0.1 * len(sub))
+            score = coverage * math.log(total / max(1, df[sub])) * (1 + 0.1 * len(sub))
             if score > best_score:
                 best, best_score = sub, score
         if best and best_score > 1.0:
@@ -220,29 +193,7 @@ def learn_words(names):
     return learned
 
 
-def write(names, learned, english, out_dir, meta, extra_files):
-    entries = {}
-    for key, (zh, kind) in names.items():
-        coined = english is not None and " " not in key and key not in english
-        entries[key] = [zh, kind, "w" if coined else "", ""]
-    for tok, zh in learned.items():
-        coined = english is not None and tok not in english
-        if tok in entries:
-            # Keep the official name; add the learned word meaning if different.
-            if entries[tok][0] != zh:
-                entries[tok][3] = zh
-        else:
-            entries[tok] = [zh, "w", "w" if coined else "", ""]
-
-    lines = {key: "\t".join(v).rstrip("\t") for key, v in entries.items()}
-    size = pack.write_pack(out_dir, lines, meta, "tools/build_wow.py from game data (wago.tools)",
-                           extra_files=extra_files)
-    print("names: %d, learned words: %d, entries: %d, bytes: %d"
-          % (len(names), len(learned), len(entries), size), file=sys.stderr)
-
-
 def english_words(ecdict_csv):
-    """Common English single words (ECDICT CORE class)."""
     words = set()
     with open(ecdict_csv, encoding="utf-8", newline="") as f:
         for row in csv.DictReader(f):
@@ -251,34 +202,75 @@ def english_words(ecdict_csv):
     return words
 
 
+def write_index(loc, names, rank, learned, english, out_dir, referenced):
+    ids_by_key = defaultdict(list)
+    for id_, name in names[loc].items():
+        key = textnorm.name_key(name, loc)
+        if key:
+            ids_by_key[key].append(id_)
+    lines = {}
+    for key, ids in ids_by_key.items():
+        ids = sorted(set(ids), key=lambda i: rank.get(i, (99, 9, 0)))[:MAX_IDS]
+        referenced.update(ids)
+        coined = english is not None and " " not in key and key not in english
+        cols = [",".join(ids), "w" if coined else ""]
+        cols += [learned.get(t, {}).get(key, "") for t in LEARN_TARGETS]
+        lines[key] = "\t".join(cols).rstrip("\t")
+    # Learned words that are not names themselves (e.g. "nightsaber" only in "young nightsaber").
+    for t in LEARN_TARGETS:
+        for tok in learned.get(t, {}):
+            if tok not in lines:
+                coined = english is not None and tok not in english
+                cols = ["", "w" if coined else ""] + [learned.get(x, {}).get(tok, "") for x in LEARN_TARGETS]
+                lines[tok] = "\t".join(cols).rstrip("\t")
+    size = pack.write_pack(out_dir, lines, {
+        "title": "WowDict WoW names (%s text)" % loc,
+        "notes": "Index of official WoW names in %s for WowDict (game data). Loaded on demand." % loc,
+        "kind": "wow-index", "source": loc, "target": "*", "priority": 10,
+        "credit": "World of Warcraft game data", "license": "Blizzard Entertainment",
+    }, "tools/build_wow.py from game data (wago.tools)")
+    print("index %s: %d keys, %d bytes" % (loc, len(lines), size), file=sys.stderr)
+
+
+def write_names(loc, names, out_dir, referenced):
+    # Only IDs some language's index points to: retail has many IDs per name.
+    lines = {id_: name for id_, name in names[loc].items() if id_ in referenced}
+    size = pack.write_pack(out_dir, lines, {
+        "title": "WowDict WoW names (%s translations)" % loc,
+        "notes": "Official WoW names in %s for WowDict (game data). Loaded on demand." % loc,
+        "kind": "wow-names", "source": "*", "target": loc, "priority": 10,
+        "credit": "World of Warcraft game data", "license": "Blizzard Entertainment",
+    }, "tools/build_wow.py from game data (wago.tools)")
+    print("names %s: %d ids, %d bytes" % (loc, len(lines), size), file=sys.stderr)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--source", default="enUS", help="game locale of the text being read")
-    ap.add_argument("--target", default="zhCN", help="locale of the translations")
-    ap.add_argument("--ecdict", help="ecdict.csv, used to flag WoW coinages (enUS source only)")
-    ap.add_argument("--out", help="pack folder (default WowDict_WoW_<source>_<target>)")
+    ap.add_argument("--locales", default=",".join(LOCALES))
+    ap.add_argument("--ecdict", help="ecdict.csv, to flag WoW coinages in English names")
+    ap.add_argument("--out", default=ROOT, help="directory receiving the pack folders")
     args = ap.parse_args()
-    out = args.out or os.path.join(ROOT, "WowDict_WoW_%s_%s" % (args.source, args.target))
+    locales = args.locales.split(",")
 
-    english = None
-    if args.source == "enUS":
-        ecdict = args.ecdict or os.path.join(ROOT, "tools", ".cache", "ecdict.csv")
-        if not os.path.exists(ecdict):
-            build_dict.download(ecdict)
-        english = english_words(ecdict)
+    ecdict = args.ecdict or os.path.join(ROOT, "tools", ".cache", "ecdict.csv")
+    if "enUS" in locales and not os.path.exists(ecdict):
+        build_dict.download(ecdict)
+    english = english_words(ecdict) if "enUS" in locales else None
 
     builds = latest_builds()
     print("builds:", builds, file=sys.stderr)
-    names = collect(builds, args.source, args.target)
-    # Word learning compares shared CJK substrings, so it needs a CJK target.
-    learned = learn_words(names) if args.target in CJK_TARGETS else {}
-    # Hand-written terms live next to the generated files and are kept as-is.
-    extra = [n for n in ("Glossary.lua",) if os.path.exists(os.path.join(out, n))]
-    write(names, learned, english, out, {
-        "title": "WowDict WoW names %s-%s" % (args.source, args.target),
-        "notes": "Official WoW name translations for WowDict (from game data). Loaded on demand.",
-        "kind": "names", "source": args.source, "target": args.target, "priority": 10,
-    }, extra)
+    names, rank = collect(builds, locales)
+
+    referenced = set()
+    for loc in locales:
+        learned = {}
+        for t in LEARN_TARGETS:
+            if t != loc and t in names:
+                learned[t] = learn_words(names[loc], names[t], loc)
+        write_index(loc, names, rank, learned, english if loc == "enUS" else None,
+                    os.path.join(args.out, "WowDict_WoW_" + loc), referenced)
+    for loc in locales:
+        write_names(loc, names, os.path.join(args.out, "WowDict_WoWNames_" + loc), referenced)
 
 
 if __name__ == "__main__":

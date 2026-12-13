@@ -151,9 +151,10 @@ local function build(panel)
         function(v) ns.MinimapButton.SetShown(v) end))
 
     heading(T.OPT_PACKS)
-    for _, p in ipairs(ns.Packs.ForSource(ns.SourceLanguage())) do
-        local text = (T.PACK_KINDS[p.kind] or p.id) .. "  (" .. ns.Locale.LanguageName(p.source) .. " → "
-            .. ns.Locale.LanguageName(p.target) .. ")"
+    local source, target = ns.SourceLanguage(), ns.TargetLanguage()
+    for _, p in ipairs(ns.Packs.ForPair(source, target)) do
+        -- Named after its data source (X-WowDict-Credit), then its role and languages.
+        local text = (p.credit or p.id) .. " · " .. (T.PACK_KINDS[p.kind] or p.kind)
         place(checkbox(panel, text, function() return not db().disabledPacks[p.id] end,
             function(v) ns.SetPackEnabled(p.id, v) end), 32)
         if p.levels then
@@ -179,6 +180,17 @@ local function build(panel)
     end
     place(dropdown(panel, 220, langs, function() return ns.TargetLanguage() end,
         function(v) db().target = v end), 32)
+    y = y - 6
+
+    heading(T.OPT_UI_LANGUAGE)
+    local uiLangs = { { value = "AUTO", text = T.UI_SAME } }
+    for _, l in ipairs(ns.Locale.ALL) do
+        if ns.Locale.STRINGS[l] and l ~= "esMX" then
+            uiLangs[#uiLangs + 1] = { value = l, text = ns.Locale.LanguageName(l) }
+        end
+    end
+    place(dropdown(panel, 220, uiLangs, function() return db().uiLanguage or "AUTO" end,
+        function(v) db().uiLanguage = v end), 32)
     y = y - 6
 
     heading(T.OPT_SOURCES)

@@ -1,3 +1,8 @@
 .release/
 tools/.cache/
 __pycache__/
+# Generated dictionary packs are built in CI (see .github/workflows/release.yml).
+/WowDict_*/
+!/WowDict_Glossary_enUS_zhCN/
+# The bundled font is generated from the packs' characters.
+/WowDict/Fonts/WowDict.ttf

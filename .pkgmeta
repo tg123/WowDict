@@ -1,11 +1,15 @@
 package-as: WowDict
 enable-nolib-creation: no
 
+# The main download: the addon with English -> Chinese dictionaries.
+# Other packs are attached to the GitHub release separately (release.yml).
 move-folders:
   WowDict/WowDict: WowDict
-  WowDict/WowDict_enUS_zhCN: WowDict_enUS_zhCN
-  WowDict/WowDict_WoW_enUS_zhCN: WowDict_WoW_enUS_zhCN
-  WowDict/WowDict_zhCN_enUS: WowDict_zhCN_enUS
+  WowDict/WowDict_ECDICT_enUS_zhCN: WowDict_ECDICT_enUS_zhCN
+  WowDict/WowDict_ECDICT_Reverse_enUS_zhCN: WowDict_ECDICT_Reverse_enUS_zhCN
+  WowDict/WowDict_Glossary_enUS_zhCN: WowDict_Glossary_enUS_zhCN
+  WowDict/WowDict_WoW_enUS: WowDict_WoW_enUS
+  WowDict/WowDict_WoWNames_zhCN: WowDict_WoWNames_zhCN
 
 ignore:
   - README.md

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the WowDict_enUS_zhCN dictionary pack from ECDICT
+"""Build the WowDict_ECDICT_enUS_zhCN dictionary pack from ECDICT
 (https://github.com/skywind3000/ECDICT, MIT).
 
 Usage:
@@ -311,6 +311,7 @@ def build(csv_path, out_dir, reverse_dir=None):
         "title": "WowDict English-Chinese",
         "notes": "English-Chinese dictionary for WowDict (ECDICT, MIT). Loaded on demand.",
         "kind": "general", "source": "enUS", "target": "zhCN", "priority": 20, "levels": 10,
+        "credit": "ECDICT", "license": "MIT",
     }, "tools/build_dict.py from ECDICT (MIT)")
 
     print("rows read: %d, entries: %d, redirects: %d, bytes: %d"
@@ -366,6 +367,7 @@ def write_reverse(words, out_dir):
         "title": "WowDict Chinese-English (reverse)",
         "notes": "Chinese to English reverse lookup for the WowDict dictionary window (ECDICT, MIT).",
         "kind": "reverse", "source": "enUS", "target": "zhCN", "priority": 30,
+        "credit": "ECDICT", "license": "MIT",
     }, "tools/build_dict.py from ECDICT (MIT)")
     print("reverse terms: %d, bytes: %d" % (len(lines), size), file=sys.stderr)
 
@@ -373,8 +375,8 @@ def write_reverse(words, out_dir):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--csv", help="path to ecdict.csv (downloaded when omitted)")
-    ap.add_argument("--out", default=os.path.join(ROOT, "WowDict_enUS_zhCN"))
-    ap.add_argument("--reverse-out", default=os.path.join(ROOT, "WowDict_zhCN_enUS"),
+    ap.add_argument("--out", default=os.path.join(ROOT, "WowDict_ECDICT_enUS_zhCN"))
+    ap.add_argument("--reverse-out", default=os.path.join(ROOT, "WowDict_ECDICT_Reverse_enUS_zhCN"),
                     help="Chinese -> English reverse pack ('' to skip)")
     args = ap.parse_args()
     csv_path = args.csv or os.path.join(ROOT, "tools", ".cache", "ecdict.csv")

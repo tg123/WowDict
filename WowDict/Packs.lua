@@ -6,6 +6,8 @@ local _, ns = ...
 --   ## X-WowDict-Target: zhCN     (language of the translations)
 --   ## X-WowDict-Priority: 10     (lower is consulted and shown first)
 --   ## X-WowDict-Levels: 10       (optional: entries carry difficulty 1..N)
+--   ## X-WowDict-Credit: ECDICT   (name of the data source, shown in settings)
+--   ## X-WowDict-License: MIT
 -- Pack data files hand their data over through Blizzard's EventRegistry, so
 -- WowDict needs no global of its own:
 --   EventRegistry:TriggerEvent("WowDict.Pack", addonName, bucket, text)
@@ -14,6 +16,13 @@ local Packs = {}
 ns.Packs = Packs
 
 local registry = {} -- id -> pack
+
+-- A pack's Source/Target is a locale, a comma list ("esES,esMX") or "*".
+local function matches(declared, wanted)
+    if declared == nil then return false end
+    return declared == "*" or ("," .. declared .. ","):find("," .. wanted .. ",", 1, true) ~= nil
+end
+Packs.Matches = matches
 local active = {}   -- packs for the current source/target, by priority
 
 local function api(name)
@@ -65,6 +74,8 @@ function Packs.Discover()
                 source = meta(i, "X-WowDict-Source"), target = meta(i, "X-WowDict-Target"),
                 priority = tonumber(meta(i, "X-WowDict-Priority")) or 50,
                 levels = tonumber(meta(i, "X-WowDict-Levels")),
+                credit = meta(i, "X-WowDict-Credit"),
+                license = meta(i, "X-WowDict-License"),
                 installed = true,
             })
         end
@@ -82,25 +93,41 @@ function Packs.All()
 end
 
 -- Target languages available for a source language.
+-- Target languages available for a source language: targets of its own
+-- packs, plus every WoW names language when a WoW index exists for it.
 function Packs.Targets(source)
     local seen, out = {}, {}
-    for _, p in ipairs(Packs.All()) do
-        if p.source == source and p.target and not seen[p.target] then
-            seen[p.target] = true
-            out[#out + 1] = p.target
+    local function add(t)
+        if t and t ~= "*" and t ~= source and not seen[t] then
+            seen[t] = true
+            out[#out + 1] = t
         end
     end
+    local hasIndex = false
+    for _, p in ipairs(Packs.All()) do
+        if p.source ~= "*" and matches(p.source, source) then
+            for t in (p.target or ""):gmatch("[^,]+") do add(t) end
+            hasIndex = hasIndex or p.kind == "wow-index"
+        end
+    end
+    if hasIndex then
+        for _, p in ipairs(Packs.All()) do
+            if p.kind == "wow-names" then add(p.target) end
+        end
+    end
+    table.sort(out)
     return out
 end
 
--- Loads every enabled pack for source -> target. disabled: id -> true.
+-- Loads every enabled pack for source -> target ("*" in a pack's TOC matches
+-- any language). disabled: id -> true.
 -- Returns the active list and a table of id -> failure reason.
 function Packs.Activate(source, target, disabled)
     local load = api("LoadAddOn")
     local failed = {}
     active = {}
     for _, p in ipairs(Packs.All()) do
-        if p.source == source and p.target == target and not (disabled and disabled[p.id]) then
+        if matches(p.source, source) and matches(p.target, target) and not (disabled and disabled[p.id]) then
             if not p.loaded and p.installed and load then
                 local ok, reason = load(p.id)
                 if not ok and not p.loaded then failed[p.id] = reason or "UNKNOWN" end
@@ -112,11 +139,13 @@ function Packs.Activate(source, target, disabled)
     return active, failed
 end
 
--- Packs for a source language (enabled or not), for the settings list.
-function Packs.ForSource(source)
+-- Packs serving source -> target (enabled or not), for the settings list.
+function Packs.ForPair(source, target)
     local out = {}
     for _, p in ipairs(Packs.All()) do
-        if p.source == source then out[#out + 1] = p end
+        if matches(p.source, source) and matches(p.target, target) then
+            out[#out + 1] = p
+        end
     end
     return out
 end

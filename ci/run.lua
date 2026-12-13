@@ -37,7 +37,30 @@ end
 Stub.baseline = {}
 for k in pairs(_G) do Stub.baseline[k] = true end
 Stub.baseline.Stub, Stub.baseline.PACKS = true, true
-local PACKS = { "WowDict_enUS_zhCN", "WowDict_WoW_enUS_zhCN", "WowDict_zhCN_enUS" }
+-- Every WowDict_* pack folder next to the addon (built locally or in CI;
+-- data tests skip when there are none).
+local function listPacks()
+    local out = {}
+    local cmd = package.config:sub(1, 1) == "\\"
+        and ('dir /b /ad "' .. root:gsub("/", "\\") .. '\\WowDict_*" 2>nul')
+        or ('ls -1d "' .. root .. '"/WowDict_*/ 2>/dev/null')
+    local p = io.popen(cmd)
+    if p then
+        for line in p:lines() do
+            local name = line:gsub("[/\\]+$", ""):match("([^/\\]+)$")
+            local toc = name and io.open(root .. "/" .. name .. "/" .. name .. ".toc")
+            if toc then
+                toc:close()
+                out[#out + 1] = name
+            end
+        end
+        p:close()
+    end
+    table.sort(out)
+    return out
+end
+local PACKS = listPacks()
+Stub.packs = PACKS
 local packMeta = {}
 for i, id in ipairs(PACKS) do packMeta[i] = tocMeta(root .. "/" .. id .. "/" .. id .. ".toc") end
 C_AddOns.GetNumAddOns = function() return Stub.installPacks and #PACKS or 0 end
@@ -124,7 +147,7 @@ function T.realPacks()
     return ns.Packs.Activate("enUS", "zhCN")
 end
 
-local files = { "lemma", "dict", "hit", "sources", "core", "tooltip", "data" }
+local files = { "text", "lemma", "dict", "hit", "sources", "core", "tooltip", "data" }
 for _, f in ipairs(files) do
     local chunk = assert(loadfile(root .. "/tests/" .. f .. ".lua"))
     chunk(T)

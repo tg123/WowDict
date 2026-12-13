@@ -99,17 +99,9 @@ function Lemma.Candidates(w)
 end
 
 -- Lemmatizers per source language. Only English has inflection rules so far;
--- other languages are matched as written (lowercased).
-local function genericNormalize(word)
-    if type(word) ~= "string" then return nil end
-    word = word:gsub("\226\128\153", "'"):lower()
-    word = word:gsub("^[%p%s]+", ""):gsub("[%p%s]+$", "")
-    if word == "" then return nil end
-    return word
-end
-
+-- other languages are matched as written (lowercased, see Text.Normalize).
 local GENERIC = {
-    Normalize = genericNormalize,
+    Normalize = function(word) return ns.Text.Normalize(word) end,
     Candidates = function(w) return { w } end,
 }
 local BY_LOCALE = { enUS = Lemma, enGB = Lemma }

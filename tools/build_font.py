@@ -31,13 +31,15 @@ OUT = os.path.join(ROOT, "WowDict", "Fonts", "WowDict.ttf")
 
 def used_characters():
     chars = set(chr(c) for c in range(0x20, 0x7F))
-    # Every pack that translates into Chinese, plus the addon's own strings.
-    paths = glob.glob(os.path.join(ROOT, "WowDict_*_zhCN", "*.lua"))
+    # Every pack plus the addon's own strings.
+    paths = glob.glob(os.path.join(ROOT, "WowDict_*", "*.lua"))
     paths += glob.glob(os.path.join(ROOT, "WowDict", "*.lua"))
     for path in paths:
         with open(path, encoding="utf-8") as f:
             chars.update(f.read())
-    return {c for c in chars if ord(c) >= 0x20}
+    # Basic Multilingual Plane only: the format 4 cmap cannot map beyond U+FFFF,
+    # and supplementary characters (rare CJK extensions, emoji) are negligible.
+    return {c for c in chars if 0x20 <= ord(c) <= 0xFFFF}
 
 
 def add_glyphs(font, donor, chars):
@@ -82,6 +84,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--font", required=True, help="Noto Sans SC variable or static TTF")
     ap.add_argument("--latin", help="Noto Sans TTF, supplies IPA phonetic symbols")
+    ap.add_argument("--extra", action="append", default=[],
+                    help="more donor fonts for missing characters, in order (Noto Sans TC, Noto Sans KR)")
     ap.add_argument("--out", default=OUT)
     args = ap.parse_args()
 
@@ -102,14 +106,19 @@ def main():
     sub.populate(unicodes=[ord(c) for c in chars if ord(c) in cmap])
     sub.subset(font)
 
-    if args.latin and missing:
-        donor = TTFont(args.latin)
+    for path in ([args.latin] if args.latin else []) + args.extra:
+        if not missing:
+            break
+        donor = TTFont(path)
         if "fvar" in donor:
-            donor = instancer.instantiateVariableFont(donor, {"wght": 400, "wdth": 100})
-        added = add_glyphs(font, donor, missing)
+            axes = {a.axisTag: a.defaultValue for a in donor["fvar"].axes}
+            axes["wght"] = 400
+            donor = instancer.instantiateVariableFont(donor, axes)
+        added = set(add_glyphs(font, donor, missing))
         missing = [c for c in missing if c not in added]
+        print("%s: +%d glyphs" % (os.path.basename(path), len(added)), file=sys.stderr)
     if missing:
-        print("not in font (%d): %s" % (len(missing), ascii("".join(missing))), file=sys.stderr)
+        print("not in font (%d): %s" % (len(missing), ascii("".join(missing[:200]))), file=sys.stderr)
 
     os.makedirs(os.path.dirname(args.out), exist_ok=True)
     font.save(args.out)

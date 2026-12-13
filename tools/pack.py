@@ -7,6 +7,8 @@ A pack is a load-on-demand addon whose TOC declares:
     ## X-WowDict-Target: zhCN        (language of the definitions)
     ## X-WowDict-Priority: 10        (lower is shown first)
     ## X-WowDict-Levels: 10          (optional: difficulty 1..N per entry)
+    ## X-WowDict-Credit: ECDICT      (data source name, shown in settings)
+    ## X-WowDict-License: MIT
 
 Data files hand buckets to WowDict through Blizzard's EventRegistry (no
 globals), tagged with the pack's addon name (`...`):
@@ -102,6 +104,10 @@ def write_pack(out_dir, lines, meta, generator, extra_files=()):
         f.write("## X-WowDict-Pack: %s\n" % meta["kind"])
         f.write("## X-WowDict-Source: %s\n" % meta["source"])
         f.write("## X-WowDict-Target: %s\n" % meta["target"])
+        if meta.get("credit"):
+            f.write("## X-WowDict-Credit: %s\n" % meta["credit"])
+        if meta.get("license"):
+            f.write("## X-WowDict-License: %s\n" % meta["license"])
         if meta.get("levels"):
             f.write("## X-WowDict-Levels: %d\n" % meta["levels"])
         f.write("## X-WowDict-Priority: %d\n\n" % meta["priority"])
