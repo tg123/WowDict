@@ -89,15 +89,31 @@ local function create()
     local close = CreateFrame("Button", nil, f, "UIPanelCloseButton")
     close:SetPoint("TOPRIGHT", 0, 0)
 
-    local settings = CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
-    settings:SetSize(72, 22)
-    settings:SetPoint("RIGHT", close, "LEFT", -2, 0)
-    settings:SetText(ns.T.SETTINGS)
-    UI.StyleButton(settings)
+    -- Gear icon (exists on every client since vanilla) instead of a text label.
+    local settings = CreateFrame("Button", nil, f)
+    settings:SetSize(22, 22)
+    settings:SetPoint("RIGHT", close, "LEFT", -4, 0)
+    settings:SetNormalTexture("Interface\\Icons\\INV_Misc_Gear_01")
+    settings:SetPushedTexture("Interface\\Icons\\INV_Misc_Gear_01")
+    settings:SetHighlightTexture("Interface\\Buttons\\ButtonHilight-Square", "ADD")
+    for _, tex in ipairs({ settings:GetNormalTexture(), settings:GetPushedTexture() }) do
+        tex:SetTexCoord(0.08, 0.92, 0.08, 0.92)
+    end
+    local pushed = settings:GetPushedTexture()
+    pushed:ClearAllPoints()
+    pushed:SetPoint("TOPLEFT", 1, -1)
+    pushed:SetPoint("BOTTOMRIGHT", 1, -1)
     settings:SetScript("OnClick", function()
         f:Hide()
         ns.Options.Open()
     end)
+    -- GameTooltip text stays English: its font has no Chinese glyphs.
+    settings:SetScript("OnEnter", function(self)
+        GameTooltip:SetOwner(self, "ANCHOR_TOP")
+        GameTooltip:SetText("Settings")
+        GameTooltip:Show()
+    end)
+    settings:SetScript("OnLeave", function() GameTooltip:Hide() end)
     f.settingsButton = settings
 
     local box = CreateFrame("EditBox", "WowDictLookupBox", f, "InputBoxTemplate")

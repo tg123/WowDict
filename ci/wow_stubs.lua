@@ -184,3 +184,7 @@ DEFAULT_CHAT_FRAME = { AddMessage = function(_, msg) table.insert(Stub.chat, msg
 
 function Object:GetCenter() if not self._l then return nil end return self._l + self._w / 2, self._t - self._h / 2 end
 
+for _, kind in ipairs({ "Normal", "Pushed", "Highlight" }) do
+    Object["Set" .. kind .. "Texture"] = function(self) self["_" .. kind] = self["_" .. kind] or self:CreateTexture() end
+    Object["Get" .. kind .. "Texture"] = function(self) return self["_" .. kind] end
+end
