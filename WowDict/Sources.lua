@@ -108,7 +108,7 @@ local function collect(frame, cx, cy, out, depth, budget, outside, inScroll)
 end
 
 -- Every visible FontString under the cursor below UIParent, ignoring frame
--- bounds. Slow; only for /wd debug.
+-- bounds. Slow; only for WowDict.Debug().
 function Sources.AllFontStringsAt(cx, cy)
     local out = {}
     local budget = 20000

@@ -82,7 +82,7 @@ function UI.ShortText(entry)
     return entry.official or entry.wowWord or entry.wow or entry.defs[1] or ""
 end
 
--- Text block for an entry, used by the popup, the reader and /wd lookup.
+-- Text block for an entry, used by the popup, the reader and the dictionary window.
 function UI.FormatEntry(entry, headword, db)
     db = db or {}
     local T = ns.T

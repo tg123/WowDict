@@ -153,7 +153,6 @@ function IsControlKeyDown() return Stub.keys.CTRL or false end
 function IsShiftKeyDown() return Stub.keys.SHIFT or false end
 function InCombatLockdown() return false end
 function GetLocale() return Stub.locale or "enUS" end
-function GetTime() return os.clock() end
 local FontObject = {}
 FontObject.__index = FontObject
 function FontObject:SetFont(path, size, flags) self.path, self.size, self.flags = path, size, flags return true end
@@ -166,10 +165,6 @@ function CreateFont(name)
     local f = setmetatable({}, FontObject)
     if name then _G[name] = f end
     return f
-end
-function tContains(t, v)
-    for _, x in ipairs(t) do if x == v then return true end end
-    return false
 end
 tinsert = table.insert
 SlashCmdList = {}

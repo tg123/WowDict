@@ -13,7 +13,7 @@ Works on every current client from one package: Retail, WoW Forever (including t
 - Phrases ("look forward to") and whole names ("Thunder Bluff") are matched before single words; inflections are reduced (wolves → wolf, went → go); unknown glued words are split (Thistlefur → thistle + fur).
 - ~210k-entry general English–Chinese dictionary from [ECDICT](https://github.com/skywind3000/ECDICT), each word rated 1 (most common) to 10 (rarest) by corpus frequency.
 - Difficulty is a per-dictionary setting: packs that declare `X-WowDict-Levels` get a slider in settings, and words below the chosen level are not shown.
-- Each dictionary can be turned off in settings (`/wd pack <name> off`); a disabled pack is not loaded.
+- Each dictionary can be turned off in settings; a disabled pack is not loaded.
 - Read-only and taint-free: WowDict uses its own popup and panels and never modifies Blizzard or secure frames.
 
 ## Usage
@@ -22,15 +22,8 @@ Works on every current client from one package: Retail, WoW Forever (including t
 |---|---|
 | Hold Alt + hover | Show the translation of the word under the cursor |
 | `/wd [word]` | Open the dictionary window (and look up the word) |
-| `/wd config` | Open settings |
-| `/wd mod alt\|ctrl\|shift\|none` | Lookup key (`none` = hover only) |
-| `/wd panel on\|off` | WoW names beside tooltips |
-| `/wd source tooltip\|quest\|chat\|nameplate\|ui\|reader on\|off` | Toggle text sources |
-| `/wd minimap` | Show/hide the minimap button |
-| `/wd pin` | Copy the current tooltip into the reader window |
-| `/wd level 1-10 [dictionary]` | Only show words of this difficulty and above |
-| `/wd packs` | List installed dictionaries |
-| `/wd pack <name> on\|off` | Enable or disable a dictionary |
+
+Everything else (lookup key, text sources, tooltip panel, dictionaries and their difficulty, minimap button) is in the settings window: the gear in the dictionary window, or right-click the minimap button. Tooltips disappear when the mouse leaves their owner, so bind **Pin** (Key Bindings → AddOns → WowDict) to copy a tooltip into the reader, where every word can be hovered.
 
 ### Gamepad (WoW Forever)
 

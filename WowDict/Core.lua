@@ -14,24 +14,8 @@ local L = {
     NO_PACKS = "No dictionary installed for %s. Install a WowDict dictionary pack (e.g. WowDict_enUS_zhCN).",
     ENABLED = "Word lookup enabled",
     DISABLED = "Word lookup disabled",
-    MODIFIER = "Lookup key: %s",
-    SOURCE = "Source %s: %s",
     DEBUG = "Within 3 seconds, move the mouse onto a word and hold the lookup key...",
     NO_PIN = "Nothing to pin (show a tooltip or select a UI element first)",
-    HELP = {
-        "/wd [word] - open the dictionary window (and look up the word)",
-        "/wd config - open settings",
-        "/wd on | off - enable/disable word lookup",
-        "/wd mod alt | ctrl | shift | none - lookup key (none = hover only)",
-        "/wd source tooltip|quest|chat|nameplate|ui|reader on|off",
-        "/wd panel on | off - WoW names next to tooltips",
-        "/wd minimap - show/hide the minimap button",
-        "/wd pin - copy the current tooltip into the reader window",
-        "/wd level 1-10 [dictionary] - only show words of this difficulty and up",
-        "/wd packs - list installed dictionaries",
-        "/wd pack <name> on|off - enable/disable a dictionary",
-        "/wd debug - report what is under the mouse after 3 seconds",
-    },
 }
 ns.L = L
 
@@ -285,21 +269,8 @@ function ns.LookupText(text)
     return UI.FormatEntry(entry, text, ns.db)
 end
 
--- Chat cannot render Chinese, so lookups are shown in the popup for a while.
-local lookupShownAt
-function ns.ShowLookup(text)
-    local result = ns.LookupText(text)
-    if not result then return end
-    UI.ShowPopup(result)
-    local shownAt = GetTime()
-    lookupShownAt = shownAt
-    C_Timer.After(8, function()
-        if lookupShownAt == shownAt and not hovering then UI.Hide() end
-    end)
-end
-
 -- Prints what the hover driver sees, for diagnosing clients/UI modes.
--- Reports 3 seconds after /wd debug so the mouse can be moved onto a word
+-- Reports 3 seconds after /run WowDict.Debug() so the mouse can be moved onto a word
 -- and the lookup key held first.
 local function debugReport()
     local db = ns.db or {}
@@ -347,79 +318,10 @@ function ns.Debug()
     C_Timer.After(3, debugReport)
 end
 
+-- /wd opens the dictionary window; /wd <text> looks the text up there.
+-- Everything else lives in the settings window and key bindings.
 local function slash(msg)
-    msg = (msg or ""):gsub("^%s+", ""):gsub("%s+$", "")
-    local cmd, rest = msg:match("^(%S*)%s*(.-)$")
-    cmd = cmd:lower()
-    local db = ns.db
-    if cmd == "" then
-        ns.Lookup.Open()
-    elseif cmd == "config" or cmd == "options" or cmd == "settings" then
-        ns.Options.Open()
-    elseif cmd == "on" then
-        ns.SetEnabled(true)
-    elseif cmd == "off" then
-        ns.SetEnabled(false)
-    elseif cmd == "toggle" then
-        ns.Toggle()
-    elseif cmd == "mod" or cmd == "modifier" then
-        local m = rest:upper()
-        if m == "CONTROL" then m = "CTRL" end
-        if tContains(ns.MODIFIERS, m) then db.modifier = m end
-        ns.Print(L.MODIFIER:format(db.modifier))
-    elseif cmd == "source" then
-        local name, state = rest:lower():match("^(%S+)%s*(%S*)$")
-        if name and db.sources[name] ~= nil then
-            if state == "on" then
-                db.sources[name] = true
-            elseif state == "off" then
-                db.sources[name] = false
-            else
-                db.sources[name] = not db.sources[name]
-            end
-            ns.Print(L.SOURCE:format(name, db.sources[name] and "on" or "off"))
-        else
-            ns.Print(table.concat(ns.SOURCE_NAMES, ", "))
-        end
-    elseif cmd == "lookup" or cmd == "l" or cmd == "dict" then
-        ns.Lookup.Open(rest)
-    elseif cmd == "minimap" then
-        ns.MinimapButton.SetShown(db.minimap.hide)
-    elseif cmd == "panel" then
-        if rest == "on" or rest == "off" then db.tooltipPanel = rest == "on" else db.tooltipPanel = not db.tooltipPanel end
-        ns.Print("tooltip panel: " .. (db.tooltipPanel and "on" or "off"))
-    elseif cmd == "level" then
-        -- /wd level N [pack]: without a pack, applies to every pack with levels.
-        local n, id = rest:match("^(%d+)%s*(%S*)$")
-        for _, p in ipairs(ns.Packs.All()) do
-            if p.levels and (not id or id == "" or id == p.id) then
-                if n then ns.SetPackLevel(p.id, n) end
-                ns.Print(("%s: level %d and up (1 = all, %d = rarest)"):format(p.id, ns.PackLevel(p.id), p.levels))
-            end
-        end
-    elseif cmd == "pack" then
-        local id, state = rest:match("^(%S+)%s*(%S*)$")
-        if id then
-            local on = state == "on" or (state ~= "off" and db.disabledPacks[id] ~= nil)
-            ns.SetPackEnabled(id, on)
-            ns.Print(id .. ": " .. (on and "on" or "off"))
-        end
-    elseif cmd == "packs" then
-        ns.Print(("language: %s -> %s"):format(ns.SourceLanguage(), ns.TargetLanguage()))
-        for _, p in ipairs(ns.Packs.All()) do
-            ns.Print(("%s [%s %s->%s]%s%s"):format(p.id, p.kind, tostring(p.source), tostring(p.target),
-                p.loaded and " loaded" or "", db.disabledPacks[p.id] and " disabled" or ""))
-        end
-    elseif cmd == "pin" then
-        ns.Pin()
-    elseif cmd == "debug" then
-        ns.Debug()
-    elseif cmd == "help" or cmd == "?" then
-        for _, line in ipairs(L.HELP) do ns.Print(line) end
-    else
-        -- Anything else is a word or phrase to look up.
-        ns.Lookup.Open(msg)
-    end
+    ns.Lookup.Open(((msg or ""):gsub("^%s+", ""):gsub("%s+$", "")))
 end
 
 SLASH_WOWDICT1 = "/wowdict"
