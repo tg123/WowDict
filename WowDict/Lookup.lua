@@ -133,6 +133,9 @@ local function create()
     end
     gear:SetSize(size * 0.5, size * 0.5)
     gear:SetPoint("CENTER")
+    -- Same gold as the close button's X, whatever the source colours are.
+    if gear.SetDesaturated then gear:SetDesaturated(true) end
+    gear:SetVertexColor(1, 0.82, 0)
     settings:HookScript("OnMouseDown", function() gear:SetPoint("CENTER", 1, -1) end)
     settings:HookScript("OnMouseUp", function() gear:SetPoint("CENTER") end)
     settings:SetScript("OnClick", function()
