@@ -14,6 +14,7 @@ local CACHE_LIMIT = 4000
 local MIN_PART = 3
 
 local cache, cacheSize = {}, 0
+local FILTERED = {} -- cache marker: known word hidden by difficulty
 local source = "enUS"
 
 function Dict.ClearCache()
@@ -56,21 +57,36 @@ local function split(str)
     end
 end
 
+-- Minimum difficulty level per pack id (packs with X-WowDict-Levels).
+local levelFor = function() return 1 end
+
+function Dict.SetLevelProvider(fn)
+    levelFor = fn
+    Dict.ClearCache()
+end
+
+-- Merges a general pack's line. Returns true when the word exists but is
+-- below the pack's difficulty setting.
 local function mergeGeneral(entry, pack, key)
     if #entry.defs > 0 then return end
     local line = rawLine(pack, key)
+    local lemmaKey
     if line and line:sub(1, 1) == "@" then
-        entry.lemma = line:sub(2)
-        line = rawLine(pack, entry.lemma)
+        lemmaKey = line:sub(2)
+        line = rawLine(pack, lemmaKey)
     end
     if not line then return end
     local parts = split(line)
     local first = 1
+    local level
     -- Optional difficulty level before the phonetic (1 common .. 10 rare).
     if parts[1] and parts[1]:find("^%d+$") then
-        entry.level = entry.level or tonumber(parts[1])
+        level = tonumber(parts[1])
         first = 2
     end
+    if level and level < (levelFor(pack.id) or 1) then return true end
+    entry.lemma = entry.lemma or lemmaKey
+    entry.level = entry.level or level
     entry.phonetic = entry.phonetic or (parts[first] ~= "" and parts[first] or nil)
     for i = first + 1, #parts do
         if parts[i] ~= "" then entry.defs[#entry.defs + 1] = parts[i] end
@@ -97,18 +113,21 @@ end
 
 local function getUncached(key)
     local entry = { key = key, defs = {} }
+    local filtered = false
     for _, pack in ipairs(Packs.Active()) do
         if not entry.wow and pack.glossary[key] then entry.wow = pack.glossary[key] end
         if pack.kind == "names" then
             mergeNames(entry, pack, key)
-        else
-            mergeGeneral(entry, pack, key)
+        elseif mergeGeneral(entry, pack, key) then
+            filtered = true
         end
     end
-    return hasContent(entry) and entry or nil
+    if hasContent(entry) then return entry end
+    return filtered and FILTERED or nil
 end
 
--- Merged entry for an exact normalized key.
+-- Merged entry for an exact normalized key. Returns nil, true when the word
+-- exists only below the difficulty setting of its dictionaries.
 function Dict.Get(key)
     if not key or key == "" then return nil end
     local hit = cache[key]
@@ -118,28 +137,34 @@ function Dict.Get(key)
         cache[key] = hit
         cacheSize = cacheSize + 1
     end
+    if hit == FILTERED then return nil, true end
     return hit or nil
 end
 
 -- Looks up one word token, trying lemmas and hyphen parts.
+-- Returns entry, or nil and whether a match was hidden by difficulty.
 function Dict.LookupWord(token)
     local L = lemma()
     local w = L.Normalize(token)
     if not w then return nil end
+    local filtered = false
     for _, c in ipairs(L.Candidates(w)) do
-        local e = Dict.Get(c)
+        local e, f = Dict.Get(c)
         if e then
             if c ~= w then e = setmetatable({ form = w }, { __index = e }) end
             return e
         end
+        filtered = filtered or f
     end
+    if filtered then return nil, true end
     if w:find("-", 1, true) then
         for part in w:gmatch("[^%-]+") do
-            local e = Dict.LookupWord(part)
+            local e, f = Dict.LookupWord(part)
             if e then return e end
+            filtered = filtered or f
         end
     end
-    return nil
+    return nil, filtered
 end
 
 local function phraseKey(words, i, j)
@@ -177,19 +202,27 @@ function Dict.LookupCompound(token)
 end
 
 -- words: tokens on the line; index: token under the cursor.
--- Returns entry, firstIndex, lastIndex of the matched span.
+-- Returns entry, firstIndex, lastIndex of the matched span; or nil, nil, nil,
+-- filtered when the word is known but below the difficulty setting.
 function Dict.LookupAt(words, index)
     local n = #words
+    local filtered = false
     for len = math.min(MAX_PHRASE, n), 2, -1 do
         for i = math.max(1, index - len + 1), math.min(index, n - len + 1) do
             local key = phraseKey(words, i, i + len - 1)
-            local e = key and Dict.Get(key)
-            if e then return e, i, i + len - 1 end
+            if key then
+                local e, f = Dict.Get(key)
+                if e then return e, i, i + len - 1 end
+                filtered = filtered or f
+            end
         end
     end
-    local e = Dict.LookupWord(words[index]) or Dict.LookupCompound(words[index])
+    local e, f = Dict.LookupWord(words[index])
     if e then return e, index, index end
-    return nil
+    if f then return nil, nil, nil, true end
+    e = Dict.LookupCompound(words[index])
+    if e then return e, index, index end
+    return nil, nil, nil, filtered
 end
 
 -- Whole-text lookup for names (items, spells, zones, NPCs), e.g. "Molten Core".
@@ -201,16 +234,6 @@ function Dict.LookupPhrase(text)
     local key = phraseKey(words, 1, #words)
     return key and Dict.Get(key)
 end
-
--- True when the entry should be shown with the user's difficulty setting:
--- WoW names/words always pass; general words need level >= minLevel.
-function Dict.PassesLevel(entry, minLevel)
-    if not entry then return false end
-    if not minLevel or minLevel <= 1 then return true end
-    if entry.compound or entry.official or entry.wowWord or entry.wow or entry.coined then return true end
-    return (entry.level or 10) >= minLevel
-end
-
 -- True when any pack is active.
 function Dict.IsLoaded()
     return #Packs.Active() > 0

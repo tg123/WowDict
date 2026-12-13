@@ -26,7 +26,7 @@ local L = {
         "/wd panel on | off - WoW names next to tooltips",
         "/wd lookup <word> - look up a word (shown in the popup)",
         "/wd pin - copy the current tooltip into the reader window",
-        "/wd level 1-10 - hide English words easier than this (WoW words always shown)",
+        "/wd level 1-10 [dictionary] - only show words of this difficulty and up",
         "/wd packs - list installed dictionaries",
         "/wd pack <name> on|off - enable/disable a dictionary",
         "/wd debug - report what is under the mouse after 3 seconds",
@@ -40,7 +40,7 @@ ns.DEFAULTS = {
     phonetic = true,
     preload = true,
     tooltipPanel = true,
-    minLevel = 1, -- general words below this difficulty (1 common .. 10 rare) are not shown
+    packLevels = {}, -- pack id -> lowest difficulty shown (packs with X-WowDict-Levels)
     disabledPacks = {}, -- pack id -> true
     maxLines = 4,
     source = "AUTO", -- language of the game text; AUTO = client locale
@@ -132,27 +132,33 @@ function ns.SetPackEnabled(id, on)
     ns.EnsureDict()
 end
 
-function ns.SetMinLevel(level)
-    level = math.floor(tonumber(level) or 1)
-    ns.db.minLevel = math.max(1, math.min(10, level))
-    return ns.db.minLevel
+-- Lowest difficulty shown for a pack (1 = every word).
+function ns.PackLevel(id)
+    return ns.db and ns.db.packLevels[id] or 1
+end
+
+function ns.SetPackLevel(id, level)
+    local p
+    for _, x in ipairs(ns.Packs.All()) do
+        if x.id == id then p = x end
+    end
+    local max = p and p.levels or 10
+    level = math.max(1, math.min(max, math.floor(tonumber(level) or 1)))
+    ns.db.packLevels[id] = level > 1 and level or nil
+    Dict.ClearCache()
+    return level
 end
 
 -- Lookup for a hit from Sources.FindAt. Returns popup text or nil.
 function ns.DescribeHit(hit, db)
     local words = {}
     for i, t in ipairs(hit.tokens) do words[i] = t.text end
-    local entry, i, j = Dict.LookupAt(words, hit.index)
-    local minLevel = db and db.minLevel
-    local filtered = false
-    if entry and not Dict.PassesLevel(entry, minLevel) then
-        entry, filtered = nil, true
-    end
+    local entry, i, j, filtered = Dict.LookupAt(words, hit.index)
     local parts = {}
     -- Item, spell, zone and NPC names: try the whole line first.
     if hit.source == "tooltip" or hit.source == "nameplate" or (entry == nil) then
         local whole = Dict.LookupPhrase(hit.line)
-        if whole and Dict.PassesLevel(whole, minLevel) and (not entry or whole.key ~= entry.key) then
+        if whole and (not entry or whole.key ~= entry.key) then
             parts[#parts + 1] = UI.FormatEntry(whole, hit.line, db)
         end
     end
@@ -377,8 +383,14 @@ local function slash(msg)
         if rest == "on" or rest == "off" then db.tooltipPanel = rest == "on" else db.tooltipPanel = not db.tooltipPanel end
         ns.Print("tooltip panel: " .. (db.tooltipPanel and "on" or "off"))
     elseif cmd == "level" then
-        if rest ~= "" then ns.SetMinLevel(rest) end
-        ns.Print(("difficulty: show English words of level %d and above (1 = all, 10 = rarest)"):format(db.minLevel))
+        -- /wd level N [pack]: without a pack, applies to every pack with levels.
+        local n, id = rest:match("^(%d+)%s*(%S*)$")
+        for _, p in ipairs(ns.Packs.All()) do
+            if p.levels and (not id or id == "" or id == p.id) then
+                if n then ns.SetPackLevel(p.id, n) end
+                ns.Print(("%s: level %d and up (1 = all, %d = rarest)"):format(p.id, ns.PackLevel(p.id), p.levels))
+            end
+        end
     elseif cmd == "pack" then
         local id, state = rest:match("^(%S+)%s*(%S*)$")
         if id then
@@ -421,6 +433,8 @@ events:SetScript("OnEvent", function(self, event, arg1)
     if event == "ADDON_LOADED" and arg1 == ADDON then
         WowDictDB = copyDefaults(type(WowDictDB) == "table" and WowDictDB or {}, ns.DEFAULTS)
         ns.db = WowDictDB
+        ns.db.minLevel = nil -- replaced by per-dictionary packLevels
+        Dict.SetLevelProvider(ns.PackLevel)
         ns.ApplyLanguage()
         local ok, err = pcall(ns.Options.Register)
         if not ok then ns.Print("options: " .. tostring(err)) end

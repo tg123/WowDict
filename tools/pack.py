@@ -6,6 +6,7 @@ A pack is a load-on-demand addon whose TOC declares:
     ## X-WowDict-Source: enUS        (language of the text being read)
     ## X-WowDict-Target: zhCN        (language of the definitions)
     ## X-WowDict-Priority: 10        (lower is shown first)
+    ## X-WowDict-Levels: 10          (optional: difficulty 1..N per entry)
 
 Data files register buckets with the pack named by the addon (`...`):
 
@@ -95,6 +96,8 @@ def write_pack(out_dir, lines, meta, generator, extra_files=()):
         f.write("## X-WowDict-Pack: %s\n" % meta["kind"])
         f.write("## X-WowDict-Source: %s\n" % meta["source"])
         f.write("## X-WowDict-Target: %s\n" % meta["target"])
+        if meta.get("levels"):
+            f.write("## X-WowDict-Levels: %d\n" % meta["levels"])
         f.write("## X-WowDict-Priority: %d\n\n" % meta["priority"])
         for name in list(extra_files) + files:
             f.write(name + "\n")

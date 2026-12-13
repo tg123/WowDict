@@ -91,7 +91,8 @@ T.ns, T.Stub, T.root = ns, Stub, root
 -- general: bucket -> text; names: bucket -> text; glossary: key -> text.
 function T.fixture(general, names, glossary)
     ns.Packs.Reset()
-    ns.Packs.Register({ id = "T_general", kind = "general", source = "enUS", target = "zhCN", priority = 20 })
+    ns.Packs.Register({ id = "T_general", kind = "general", source = "enUS", target = "zhCN", priority = 20,
+        levels = 10 })
     ns.Packs.Register({ id = "T_names", kind = "names", source = "enUS", target = "zhCN", priority = 10 })
     local G, N = ns.Pack("T_general"), ns.Pack("T_names")
     for b, text in pairs(general or {}) do G(b, text) end

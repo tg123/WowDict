@@ -5,6 +5,7 @@ local _, ns = ...
 --   ## X-WowDict-Source: enUS     (language of the game text)
 --   ## X-WowDict-Target: zhCN     (language of the translations)
 --   ## X-WowDict-Priority: 10     (lower is consulted and shown first)
+--   ## X-WowDict-Levels: 10       (optional: entries carry difficulty 1..N)
 -- Data files call WowDict.Pack(...) / WowDict.AddGlossary(..., table).
 local Packs = {}
 ns.Packs = Packs
@@ -60,6 +61,7 @@ function Packs.Discover()
                 id = name, kind = kind,
                 source = meta(i, "X-WowDict-Source"), target = meta(i, "X-WowDict-Target"),
                 priority = tonumber(meta(i, "X-WowDict-Priority")) or 50,
+                levels = tonumber(meta(i, "X-WowDict-Levels")),
                 installed = true,
             })
         end

@@ -279,9 +279,8 @@ function UI.StepReader(delta, db)
     local f = reader
     if not (f and f:IsShown() and f.tokens and #f.tokens > 0) then return false end
     local n = #f.tokens
-    local minLevel = db and db.minLevel
-    -- Step, skipping words below the difficulty setting (at most one lap).
-    local entry, i, j, tok
+    -- Step, skipping words hidden by a dictionary's difficulty (at most one lap).
+    local entry, i, j, tok, filtered
     for _ = 1, n do
         if f.pos < 1 then
             f.pos = delta > 0 and 1 or n
@@ -289,12 +288,12 @@ function UI.StepReader(delta, db)
             f.pos = ((f.pos - 1 + delta) % n) + 1
         end
         tok = f.tokens[f.pos]
-        entry, i, j = Dict.LookupAt(tok.words, tok.index)
-        if not entry or Dict.PassesLevel(entry, minLevel) then break end
+        entry, i, j, filtered = Dict.LookupAt(tok.words, tok.index)
+        if not filtered then break end
     end
     renderReader(f)
     local text
-    if entry and Dict.PassesLevel(entry, minLevel) then
+    if entry then
         text = UI.FormatEntry(entry, table.concat(tok.words, " ", i, j), db)
     else
         text = UI.FormatNotFound(tok.text)

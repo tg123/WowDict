@@ -10,7 +10,8 @@ Works on every current client from one package: Retail, WoW Forever (including t
 - **WoW words vs. English words**: official Chinese names for ~280k items, spells, NPCs, zones and factions (taken from the game's own enUS/zhCN data), translations of WoW-only words learned from those names (Nightsaber → 夜刃豹), and a "WoW 造词" tag on words that are not real English.
 - **Tooltip panel**: a small panel beside tooltips lists the WoW names and WoW-only words they contain, with no hovering needed (works with the gamepad too).
 - Phrases ("look forward to") and whole names ("Thunder Bluff") are matched before single words; inflections are reduced (wolves → wolf, went → go); unknown glued words are split (Thistlefur → thistle + fur).
-- ~210k-entry general English–Chinese dictionary from [ECDICT](https://github.com/skywind3000/ECDICT), each word rated 1 (most common) to 10 (rarest) by corpus frequency. A difficulty filter hides English words below your level; WoW names and words are always shown.
+- ~210k-entry general English–Chinese dictionary from [ECDICT](https://github.com/skywind3000/ECDICT), each word rated 1 (most common) to 10 (rarest) by corpus frequency.
+- Difficulty is a per-dictionary setting: packs that declare `X-WowDict-Levels` get a slider in settings, and words below the chosen level are not shown.
 - Each dictionary can be turned off in settings (`/wd pack <name> off`); a disabled pack is not loaded.
 - Read-only and taint-free: WowDict uses its own popup and panels and never modifies Blizzard or secure frames.
 
@@ -25,7 +26,7 @@ Works on every current client from one package: Retail, WoW Forever (including t
 | `/wd source tooltip\|quest\|chat\|nameplate\|ui\|reader on\|off` | Toggle text sources |
 | `/wd lookup <word>` | Look up a word (shown in the popup) |
 | `/wd pin` | Copy the current tooltip into the reader window |
-| `/wd level 1-10` | Only show English words of this difficulty and above |
+| `/wd level 1-10 [dictionary]` | Only show words of this difficulty and above |
 | `/wd packs` | List installed dictionaries |
 | `/wd pack <name> on\|off` | Enable or disable a dictionary |
 
@@ -42,6 +43,7 @@ Dictionaries are separate load-on-demand addons that declare their language pair
 ## X-WowDict-Source: enUS      (language of the game text, default: client locale)
 ## X-WowDict-Target: zhCN      (language of the translations)
 ## X-WowDict-Priority: 10      (lower is consulted and shown first)
+## X-WowDict-Levels: 10        (optional: entries carry difficulty 1..N)
 ```
 
 WowDict finds installed packs, picks the target language (Chinese if installed, else the first available; selectable in settings), and loads only matching packs. The popup, panels and settings switch to the target language's UI strings and font (`WowDict/Locale.lua`); chat messages stay English because chat fonts cannot render every script.

@@ -86,38 +86,39 @@ T.test("core: popup uses the bundled font", function()
     f:close()
 end)
 
-T.test("core: difficulty filter hides easy English words but never WoW words", function()
+T.test("core: difficulty is set per dictionary; packs without levels are unaffected", function()
     T.fixture({ th = "the\t1\tðə\tart. 那\n", sl = "slay\t6\t\tv. 杀\n" },
         { ni = "nightsaber\t夜刃豹\tn\tw\n" })
     ns.ResetDict()
     local function describe(text)
         return ns.DescribeHit({ tokens = ns.Hit.Tokenize(text), index = 1, line = text, source = "quest" }, ns.db)
     end
-    ns.SetMinLevel(1)
+    ns.SetPackLevel("T_general", 1)
     T.contains(describe("the"), "art. 那")
     T.contains(describe("the"), ns.T.LEVEL:format(1))
-    ns.SetMinLevel(5)
+    ns.SetPackLevel("T_general", 5)
     T.eq(describe("the"), nil, "level 1 word hidden")
     T.contains(describe("slay"), "v. 杀")
-    ns.SetMinLevel(10)
+    ns.SetPackLevel("T_general", 10)
     T.eq(describe("slay"), nil)
-    T.contains(describe("Nightsaber"), "夜刃豹", "WoW words ignore the filter")
+    T.contains(describe("Nightsaber"), "夜刃豹", "names pack has no levels")
     T.contains(describe("Zzqx"), ns.T.NOT_FOUND, "unknown words still answer")
-    T.eq(ns.SetMinLevel(99), 10)
-    ns.SetMinLevel(1)
+    T.eq(ns.SetPackLevel("T_general", 99), 10)
+    ns.SetPackLevel("T_general", 1)
+    T.eq(ns.db.packLevels.T_general, nil, "level 1 is the default")
 end)
 
 T.test("core: reader stepping skips words below the difficulty", function()
     T.fixture({ th = "the\t1\tðə\tart. 那\n", sl = "slay\t6\t\tv. 杀\n" })
     ns.ResetDict()
-    ns.SetMinLevel(5)
+    ns.SetPackLevel("T_general", 5)
     ns.UI.ShowReader("the slay the")
     ns.UI.StepReader(1, ns.db)
     T.contains(WowDictPopup.text:GetText(), "v. 杀", "first word skipped")
     ns.UI.StepReader(1, ns.db)
     T.contains(WowDictPopup.text:GetText(), "v. 杀", "wraps past the easy words")
     ns.UI.HideReader()
-    ns.SetMinLevel(1)
+    ns.SetPackLevel("T_general", 1)
 end)
 
 T.test("core: dictionaries can be turned off", function()
@@ -131,6 +132,22 @@ T.test("core: dictionaries can be turned off", function()
     ns.SetPackEnabled("T_names", true)
     T.eq(ns.Dict.Get("nightsaber").official, "夜刃豹")
     T.eq(ns.db.disabledPacks.T_names, nil)
+end)
+
+T.test("core: settings build with dropdowns and per-dictionary sliders", function()
+    T.fixture({ wo = "wolf\t3\twʊlf\tn. 狼\n" })
+    local before = #Stub.frames
+    ns.Options.Register()
+    local sliders = 0
+    for i = before + 1, #Stub.frames do
+        if Stub.frames[i]._type == "Slider" then sliders = sliders + 1 end
+    end
+    T.eq(sliders, 1, "only the pack with levels gets a slider")
+    InputUtil = { IsGamepadUIEnabled = function() return true end }
+    ns.Options.Open()
+    InputUtil = nil
+    T.ok(WowDictOptionsWindow and WowDictOptionsWindow:IsShown(), "gamepad window")
+    WowDictOptionsWindow:Hide()
 end)
 
 T.test("core: whole-line names are looked up for tooltips", function()

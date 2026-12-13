@@ -26,8 +26,7 @@ Locale.STRINGS = {
         OPT_LANGUAGE = "Translate into (reload to apply)",
         OPT_PACKS = "Dictionaries",
         LEVEL = "Lv%d",
-        OPT_LEVEL = "English difficulty: show words of level %d and above",
-        OPT_LEVEL_NOTE = "1 = every word, 10 = only the rarest. WoW names and words are always shown.",
+        OPT_LEVEL = "Difficulty: level %d and up",
         PACK_KINDS = { general = "General dictionary", names = "WoW names and words" },
         MOD_NONE = "None (hover only)",
         SOURCE_NAMES = {
@@ -54,8 +53,7 @@ Locale.STRINGS = {
         OPT_LANGUAGE = "翻译成（重载界面后生效）",
         OPT_PACKS = "已安装词典",
         LEVEL = "难度%d",
-        OPT_LEVEL = "英语难度过滤：只显示难度 ≥ %d 的单词",
-        OPT_LEVEL_NOTE = "1 = 全部显示，10 = 只显示最生僻的词。魔兽专有词汇不受影响，总是显示。",
+        OPT_LEVEL = "难度：%d 级及以上",
         PACK_KINDS = { general = "通用英语词典", names = "魔兽专有词汇" },
         MOD_NONE = "无（悬停即取词）",
         SOURCE_NAMES = {

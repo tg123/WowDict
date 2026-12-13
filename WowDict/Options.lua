@@ -30,19 +30,96 @@ local function checkbox(parent, text, get, set)
     return cb
 end
 
--- Radio group of checkboxes. options: { {value=, text=}, ... }
-local function radios(parent, place, options, get, set)
-    local group = {}
-    for _, o in ipairs(options) do
-        local cb = checkbox(parent, o.text, function() return get() == o.value end, function()
-            set(o.value)
-            for _, r in ipairs(group) do r:SetChecked(get() == r.value) end
-        end)
-        cb.value = o.value
-        group[#group + 1] = cb
-        place(cb, 32)
+-- Minimal dropdown built from plain frames: the client dropdown APIs differ
+-- between Retail and Classic, and Blizzard menus misbehave on the gamepad UI.
+-- options: { {value=, text=}, ... }
+local function dropdown(parent, width, options, get, set)
+    local template = BackdropTemplateMixin and "BackdropTemplate" or nil
+    local b = CreateFrame("Button", nil, parent, template)
+    b:SetSize(width, 24)
+    ns.UI.Backdrop(b, 0.9)
+    b.text = label(b, "")
+    b.text:SetPoint("LEFT", 8, 0)
+    b.text:SetPoint("RIGHT", -24, 0)
+    local arrow = b:CreateTexture(nil, "ARTWORK")
+    arrow:SetTexture("Interface\\ChatFrame\\UI-ChatIcon-ScrollDown-Up")
+    arrow:SetSize(20, 20)
+    arrow:SetPoint("RIGHT", -2, 0)
+
+    local list = CreateFrame("Frame", nil, b, template)
+    list:SetFrameStrata("FULLSCREEN_DIALOG")
+    list:SetPoint("TOPLEFT", b, "BOTTOMLEFT", 0, -2)
+    list:SetSize(width, #options * 20 + 12)
+    ns.UI.Backdrop(list, 0.97)
+    list:Hide()
+
+    local function textOf(v)
+        for _, o in ipairs(options) do
+            if o.value == v then return o.text end
+        end
+        return tostring(v)
     end
-    return group
+    local function refresh() b.text:SetText(textOf(get())) end
+
+    for i, o in ipairs(options) do
+        local row = CreateFrame("Button", nil, list)
+        row:SetSize(width - 12, 20)
+        row:SetPoint("TOPLEFT", 6, -6 - (i - 1) * 20)
+        local hl = row:CreateTexture(nil, "HIGHLIGHT")
+        hl:SetAllPoints()
+        hl:SetColorTexture(1, 0.82, 0, 0.25)
+        local t = label(row, o.text)
+        t:SetPoint("LEFT", 4, 0)
+        row:SetScript("OnClick", function()
+            set(o.value)
+            list:Hide()
+            refresh()
+        end)
+    end
+
+    b:SetScript("OnClick", function() list:SetShown(not list:IsShown()) end)
+    b:SetScript("OnHide", function() list:Hide() end)
+    parent:HookScript("OnShow", refresh)
+    refresh()
+    return b
+end
+
+-- Horizontal slider built from plain textures: slider templates differ
+-- between clients. text(v) is shown to its right.
+local function slider(parent, min, max, get, set, text)
+    local s = CreateFrame("Slider", nil, parent, BackdropTemplateMixin and "BackdropTemplate" or nil)
+    s:SetOrientation("HORIZONTAL")
+    s:SetSize(200, 17)
+    s:SetMinMaxValues(min, max)
+    s:SetValueStep(1)
+    if s.SetObeyStepOnDrag then s:SetObeyStepOnDrag(true) end
+    s:SetThumbTexture("Interface\\Buttons\\UI-SliderBar-Button-Horizontal")
+    local thumb = s:GetThumbTexture()
+    if thumb then thumb:SetSize(32, 32) end
+    if s.SetBackdrop then
+        s:SetBackdrop({
+            bgFile = "Interface\\Buttons\\UI-SliderBar-Background",
+            edgeFile = "Interface\\Buttons\\UI-SliderBar-Border",
+            tile = true, tileSize = 8, edgeSize = 8,
+            insets = { left = 3, right = 3, top = 6, bottom = 6 },
+        })
+    end
+    s:EnableMouse(true)
+    local value = label(parent, "")
+    value:SetPoint("LEFT", s, "RIGHT", 12, 0)
+    local function refresh()
+        s:SetValue(get())
+        value:SetText(text(get()))
+    end
+    s:SetScript("OnValueChanged", function(_, v)
+        v = math.floor(v + 0.5)
+        if v ~= get() then set(v) end
+        value:SetText(text(v))
+    end)
+    parent:HookScript("OnShow", refresh)
+    refresh()
+    s.label = value
+    return s
 end
 
 local function build(panel)
@@ -77,43 +154,30 @@ local function build(panel)
             .. ns.Locale.LanguageName(p.target) .. ")"
         place(checkbox(panel, text, function() return not db().disabledPacks[p.id] end,
             function(v) ns.SetPackEnabled(p.id, v) end), 32)
+        if p.levels then
+            local s = slider(panel, 1, p.levels, function() return ns.PackLevel(p.id) end,
+                function(v) ns.SetPackLevel(p.id, v) end, function(v) return T.OPT_LEVEL:format(v) end)
+            s:SetPoint("TOPLEFT", 62, y - 4)
+            y = y - 30
+        end
     end
-
-    -- Difficulty: - / + buttons work on every client (slider templates differ).
-    local levelLabel = label(panel, "")
-    local function refreshLevel() levelLabel:SetText(T.OPT_LEVEL:format(db().minLevel)) end
-    for idx, delta in ipairs({ -1, 1 }) do
-        local b = CreateFrame("Button", nil, panel, "UIPanelButtonTemplate")
-        b:SetSize(24, 20)
-        b:SetText(delta < 0 and "-" or "+")
-        b:SetPoint("TOPLEFT", 32 + (idx - 1) * 28, y)
-        b:SetScript("OnClick", function()
-            ns.SetMinLevel(db().minLevel + delta)
-            refreshLevel()
-        end)
-    end
-    levelLabel:SetPoint("TOPLEFT", 92, y - 3)
-    panel:HookScript("OnShow", refreshLevel)
-    refreshLevel()
-    y = y - 24
-    local note = label(panel, T.OPT_LEVEL_NOTE)
-    note:SetTextColor(0.7, 0.7, 0.7)
-    note:SetWidth(520)
-    place(note, 32)
 
     heading(T.OPT_MODIFIER)
     local mods = {}
     for _, m in ipairs(ns.MODIFIERS) do
         mods[#mods + 1] = { value = m, text = m == "NONE" and T.MOD_NONE or (m:sub(1, 1) .. m:sub(2):lower()) }
     end
-    radios(panel, place, mods, function() return db().modifier end, function(v) db().modifier = v end)
+    place(dropdown(panel, 220, mods, function() return db().modifier end, function(v) db().modifier = v end), 32)
+    y = y - 6
 
     heading(T.OPT_LANGUAGE)
     local langs = {}
     for _, t in ipairs(ns.Packs.Targets(ns.SourceLanguage())) do
         langs[#langs + 1] = { value = t, text = ns.Locale.LanguageName(t) }
     end
-    radios(panel, place, langs, function() return ns.TargetLanguage() end, function(v) db().target = v end)
+    place(dropdown(panel, 220, langs, function() return ns.TargetLanguage() end,
+        function(v) db().target = v end), 32)
+    y = y - 6
 
     heading(T.OPT_SOURCES)
     for _, s in ipairs(ns.SOURCE_NAMES) do

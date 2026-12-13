@@ -298,7 +298,7 @@ def build(csv_path, out_dir):
     size = pack.write_pack(out_dir, lines, {
         "title": "WowDict English-Chinese",
         "notes": "English-Chinese dictionary for WowDict (ECDICT, MIT). Loaded on demand.",
-        "kind": "general", "source": "enUS", "target": "zhCN", "priority": 20,
+        "kind": "general", "source": "enUS", "target": "zhCN", "priority": 20, "levels": 10,
     }, "tools/build_dict.py from ECDICT (MIT)")
 
     print("rows read: %d, entries: %d, redirects: %d, bytes: %d"
