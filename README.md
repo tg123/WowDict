@@ -8,7 +8,7 @@ Works on every current client from one package: Retail, WoW Forever (including t
 
 - Word under the cursor in tooltips, quest and gossip text, chat, nameplates and the rest of the UI.
 - **WoW words vs. English words**: official Chinese names for ~280k items, spells, NPCs, zones and factions (taken from the game's own enUS/zhCN data), translations of WoW-only words learned from those names (Nightsaber → 夜刃豹), and a "WoW 造词" tag on words that are not real English.
-- **Dictionary window** (minimap button or `/wd dict`): suggestions as you type, the full entry beside the list, and reverse search from Chinese (夜刃豹 → Nightsaber).
+- **Dictionary window** (minimap button or `/wd dict`): suggestions as you type, the full entry beside the list, and reverse search from Chinese (你 → you, 夜刃豹 → Nightsaber).
 - **Tooltip panel**: a small panel beside tooltips lists the WoW names and WoW-only words they contain, with no hovering needed (works with the gamepad too).
 - Phrases ("look forward to") and whole names ("Thunder Bluff") are matched before single words; inflections are reduced (wolves → wolf, went → go); unknown glued words are split (Thistlefur → thistle + fur).
 - ~210k-entry general English–Chinese dictionary from [ECDICT](https://github.com/skywind3000/ECDICT), each word rated 1 (most common) to 10 (rarest) by corpus frequency.
@@ -54,6 +54,7 @@ WowDict finds installed packs, picks the target language (Chinese if installed, 
 |---|---|
 | `WowDict_enUS_zhCN` | General English → Chinese (ECDICT), ~12 MB |
 | `WowDict_WoW_enUS_zhCN` | Official WoW names, learned WoW words and a hand-written glossary, ~12 MB |
+| `WowDict_zhCN_enUS` | Chinese → English reverse index for the dictionary window (`X-WowDict-Pack: reverse`), ~3 MB |
 
 Data files register their buckets with `local B = WowDict.Pack(...)`; glossaries with `WowDict.AddGlossary(..., { ... })`.
 
@@ -62,7 +63,7 @@ Data files register their buckets with `local B = WowDict.Pack(...)`; glossaries
 ```sh
 luajit ci/run.lua          # or lua5.1 ci/run.lua; optional name filter as first argument
 luacheck .
-python3 tools/build_dict.py                     # ECDICT -> WowDict_enUS_zhCN (downloads ecdict.csv)
+python3 tools/build_dict.py                     # ECDICT -> WowDict_enUS_zhCN + WowDict_zhCN_enUS (downloads ecdict.csv)
 python3 tools/build_wow.py [--source enUS --target zhCN]   # game data (wago.tools) -> WowDict_WoW_<source>_<target>
 uv run --with fonttools tools/build_font.py --font NotoSansSC[wght].ttf --latin NotoSans[wdth,wght].ttf
 ```

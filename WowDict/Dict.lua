@@ -118,6 +118,8 @@ local function getUncached(key)
         if not entry.wow and pack.glossary[key] then entry.wow = pack.glossary[key] end
         if pack.kind == "names" then
             mergeNames(entry, pack, key)
+        elseif pack.kind == "reverse" then -- luacheck: ignore 542
+            -- keyed by translations; used by Dict.ReverseLookup only
         elseif mergeGeneral(entry, pack, key) then
             filtered = true
         end
@@ -248,7 +250,9 @@ function Dict.Suggest(prefix, limit)
     local seen, out = {}, {}
     for _, pack in ipairs(Packs.Active()) do
         local buckets = {}
-        if #p >= 2 then
+        if pack.kind == "reverse" then -- luacheck: ignore 542
+            -- keyed by translations
+        elseif #p >= 2 then
             buckets[1] = pack.buckets[p:sub(1, 2)]
         else
             for name, b in pairs(pack.buckets) do
@@ -286,8 +290,8 @@ function Dict.Suggest(prefix, limit)
     return out
 end
 
--- Keys whose translation contains text (e.g. Chinese 夜刃豹 -> nightsaber),
--- names packs first. Exact translations come first.
+-- Keys whose translation contains text (substring scan of names, general
+-- and glossary packs). Exact translations first. Slow; a fallback.
 function Dict.ReverseSearch(text, limit)
     limit = limit or 30
     if type(text) ~= "string" or #text < 2 then return {} end
@@ -299,21 +303,23 @@ function Dict.ReverseSearch(text, limit)
         if first == text then exact[#exact + 1] = key else partial[#partial + 1] = key end
     end
     for _, pack in ipairs(Packs.Active()) do
-        for key, v in pairs(pack.glossary) do
-            if v:find(text, 1, true) then add(key, key .. "\t" .. v) end
-        end
-        for _, bucket in pairs(pack.buckets) do
-            local init = 1
-            while #exact + #partial < limit * 4 do
-                local pos = bucket:find(text, init, true)
-                if not pos then break end
-                local ls = pos
-                while ls > 1 and bucket:byte(ls - 1) ~= 10 do ls = ls - 1 end
-                local le = bucket:find("\n", pos, true) or (#bucket + 1)
-                local line = bucket:sub(ls, le - 1)
-                local key = line:match("^[^\t]*")
-                if key and key ~= "" then add(key, line) end
-                init = le
+        if pack.kind ~= "reverse" then
+            for key, v in pairs(pack.glossary) do
+                if v:find(text, 1, true) then add(key, key .. "\t" .. v) end
+            end
+            for _, bucket in pairs(pack.buckets) do
+                local init = 1
+                while #exact + #partial < limit * 4 do
+                    local pos = bucket:find(text, init, true)
+                    if not pos then break end
+                    local ls = pos
+                    while ls > 1 and bucket:byte(ls - 1) ~= 10 do ls = ls - 1 end
+                    local le = bucket:find("\n", pos, true) or (#bucket + 1)
+                    local line = bucket:sub(ls, le - 1)
+                    local key = line:match("^[^\t]*")
+                    if key and key ~= "" then add(key, line) end
+                    init = le
+                end
             end
         end
     end
@@ -330,6 +336,60 @@ function Dict.ReverseSearch(text, limit)
     return out
 end
 
+-- Translation -> source words (e.g. 你 -> you, 夜刃豹 -> nightsaber):
+-- official WoW names with exactly this translation, then reverse packs'
+-- exact term, then terms starting with it, then a substring scan.
+function Dict.ReverseLookup(text, limit)
+    limit = limit or 30
+    local out, seen = {}, {}
+    local function add(key)
+        if key and key ~= "" and not seen[key] and #out < limit then
+            seen[key] = true
+            out[#out + 1] = key
+        end
+    end
+    if type(text) ~= "string" or text == "" then return out end
+    local active = Packs.Active()
+    local needle = "\t" .. text .. "\t"
+    for _, pack in ipairs(active) do
+        if pack.kind == "names" then
+            for key, v in pairs(pack.glossary) do
+                if v == text then add(key) end
+            end
+            for _, bucket in pairs(pack.buckets) do
+                local pos = bucket:find(needle, 1, true)
+                while pos and #out < limit do
+                    local ls = pos
+                    while ls > 1 and bucket:byte(ls - 1) ~= 10 do ls = ls - 1 end
+                    -- Only the translation column (right after the key) counts.
+                    if bucket:find("\t", ls, true) == pos then add(bucket:sub(ls, pos - 1)) end
+                    pos = bucket:find(needle, pos + 1, true)
+                end
+            end
+        end
+    end
+    for _, pack in ipairs(active) do
+        if pack.kind == "reverse" then
+            local line = rawLine(pack, text)
+            if line then
+                for w in line:gmatch("[^\t]+") do add(w) end
+            end
+            local bucket = pack.buckets[bucketKey(text)]
+            local pos = bucket and bucket:find("\n" .. text, 1, true)
+            while pos and #out < limit do
+                local tab = bucket:find("\t", pos + 1, true)
+                local le = bucket:find("\n", pos + 1, true) or (#bucket + 1)
+                if not tab or bucket:sub(pos + 1, pos + #text) ~= text then break end
+                for w in bucket:sub(tab + 1, le - 1):gmatch("[^\t]+") do add(w) end
+                pos = le <= #bucket and le or nil
+            end
+        end
+    end
+    if #out == 0 then
+        for _, k in ipairs(Dict.ReverseSearch(text, limit)) do add(k) end
+    end
+    return out
+end
 -- True when any pack is active.
 function Dict.IsLoaded()
     return #Packs.Active() > 0

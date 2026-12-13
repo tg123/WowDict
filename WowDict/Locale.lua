@@ -31,7 +31,8 @@ Locale.STRINGS = {
         LOOKUP_TITLE = "WowDict dictionary",
         LOOKUP_HINT = "Type a word (or a translation to search backwards)",
         NO_RESULTS = "No results",
-        PACK_KINDS = { general = "General dictionary", names = "WoW names and words" },
+        PACK_KINDS = { general = "General dictionary", names = "WoW names and words", reverse = "Reverse lookup" },
+        SETTINGS = "Settings",
         MOD_NONE = "None (hover only)",
         SOURCE_NAMES = {
             tooltip = "Tooltips", quest = "Quest and gossip text", chat = "Chat",
@@ -60,9 +61,10 @@ Locale.STRINGS = {
         OPT_LEVEL = "难度：%d 级及以上",
         OPT_MINIMAP = "显示小地图图标",
         LOOKUP_TITLE = "WowDict 查词",
-        LOOKUP_HINT = "输入英文单词，或输入中文反查",
+        LOOKUP_HINT = "输入英文单词，或输入中文反查英文",
         NO_RESULTS = "没有结果",
-        PACK_KINDS = { general = "通用英语词典", names = "魔兽专有词汇" },
+        PACK_KINDS = { general = "通用英语词典", names = "魔兽专有词汇", reverse = "中文反查英文" },
+        SETTINGS = "设置",
         MOD_NONE = "无（悬停即取词）",
         SOURCE_NAMES = {
             tooltip = "提示框", quest = "任务与对话", chat = "聊天窗口",

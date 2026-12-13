@@ -228,7 +228,7 @@ def download(path):
     urllib.request.urlretrieve(ECDICT_URL, path)
 
 
-def build(csv_path, out_dir):
+def build(csv_path, out_dir, reverse_dir=None):
     entries = {}  # key -> (rank, word, phonetic, defs, exchange)
     phrases = []
     common_words = set()
@@ -316,16 +316,71 @@ def build(csv_path, out_dir):
     print("rows read: %d, entries: %d, redirects: %d, bytes: %d"
           % (total, len(entries), len(redirects), size), file=sys.stderr)
 
+    if reverse_dir:
+        def is_form(key, exchange):
+            base = next((p[2:].strip().lower() for p in exchange.split("/") if p.startswith("0:")), None)
+            return bool(base and base != key and base in entries)
+        write_reverse({k: (v[3], level_of(k, v[5]), is_form(k, v[4])) for k, v in entries.items()}, reverse_dir)
+
+
+# Chinese -> English: every Chinese term in a definition points back to its
+# headword. Terms are what remains after removing part-of-speech labels,
+# [domain] tags and parentheses, split at separators.
+TERM_SPLIT_RE = re.compile(r"[,，;；、/|]")
+POS_RE = re.compile(r"^(?:[a-z]+\.\s*(?:&\s*[a-z]+\.\s*)?)+")
+TERM_RE = re.compile(r"^[\u4e00-\u9fff]{1,8}$")
+MAX_REVERSE_WORDS = 8
+MAX_REVERSE_LEVEL = 9  # skip the rarest words: they swamp common terms
+
+
+def reverse_terms(defs):
+    """Yields (term, line_index, term_index) for a word's definition lines."""
+    for li, line in enumerate(defs):
+        if line.startswith("[网络]"):
+            continue
+        line = POS_RE.sub("", line)
+        line = re.sub(r"\[[^\]]*\]|（[^）]*）|\([^)]*\)|<[^>]*>", "", line)
+        for ti, term in enumerate(TERM_SPLIT_RE.split(line)):
+            term = term.strip()
+            if TERM_RE.match(term):
+                yield term, li, ti
+
+
+def write_reverse(words, out_dir):
+    """words: key -> (defs, level, is_inflected_form). Writes the zhCN -> enUS reverse pack."""
+    index = {}
+    for key, (defs, level, form) in words.items():
+        if level > MAX_REVERSE_LEVEL or "." in key or form:
+            continue
+        for term, li, ti in reverse_terms(defs):
+            # Single words before phrases, then common before rare, then primary meanings.
+            score = (" " in key, level, li, ti, len(key))
+            best = index.setdefault(term, {})
+            if key not in best or score < best[key]:
+                best[key] = score
+    lines = {}
+    for term, cands in index.items():
+        ranked = sorted(cands, key=lambda k: cands[k])[:MAX_REVERSE_WORDS]
+        lines[term] = "\t".join(ranked)
+    size = pack.write_pack(out_dir, lines, {
+        "title": "WowDict Chinese-English (reverse)",
+        "notes": "Chinese to English reverse lookup for the WowDict dictionary window (ECDICT, MIT).",
+        "kind": "reverse", "source": "enUS", "target": "zhCN", "priority": 30,
+    }, "tools/build_dict.py from ECDICT (MIT)")
+    print("reverse terms: %d, bytes: %d" % (len(lines), size), file=sys.stderr)
+
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--csv", help="path to ecdict.csv (downloaded when omitted)")
     ap.add_argument("--out", default=os.path.join(ROOT, "WowDict_enUS_zhCN"))
+    ap.add_argument("--reverse-out", default=os.path.join(ROOT, "WowDict_zhCN_enUS"),
+                    help="Chinese -> English reverse pack ('' to skip)")
     args = ap.parse_args()
     csv_path = args.csv or os.path.join(ROOT, "tools", ".cache", "ecdict.csv")
     if not os.path.exists(csv_path):
         download(csv_path)
-    build(csv_path, args.out)
+    build(csv_path, args.out, args.reverse_out)
 
 
 if __name__ == "__main__":

@@ -5,6 +5,7 @@ move-folders:
   WowDict/WowDict: WowDict
   WowDict/WowDict_enUS_zhCN: WowDict_enUS_zhCN
   WowDict/WowDict_WoW_enUS_zhCN: WowDict_WoW_enUS_zhCN
+  WowDict/WowDict_zhCN_enUS: WowDict_zhCN_enUS
 
 ignore:
   - README.md

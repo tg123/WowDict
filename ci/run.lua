@@ -34,7 +34,7 @@ local function loadAddon(dir, name, ns)
 end
 
 -- Installed dictionary packs, exposed through the C_AddOns stubs.
-local PACKS = { "WowDict_enUS_zhCN", "WowDict_WoW_enUS_zhCN" }
+local PACKS = { "WowDict_enUS_zhCN", "WowDict_WoW_enUS_zhCN", "WowDict_zhCN_enUS" }
 local packMeta = {}
 for i, id in ipairs(PACKS) do packMeta[i] = tocMeta(root .. "/" .. id .. "/" .. id .. ".toc") end
 C_AddOns.GetNumAddOns = function() return Stub.installPacks and #PACKS or 0 end
@@ -89,7 +89,7 @@ T.ns, T.Stub, T.root = ns, Stub, root
 
 -- Replaces all packs with small fixtures: a general and a names pack (enUS -> zhCN).
 -- general: bucket -> text; names: bucket -> text; glossary: key -> text.
-function T.fixture(general, names, glossary)
+function T.fixture(general, names, glossary, reverse)
     ns.Packs.Reset()
     ns.Packs.Register({ id = "T_general", kind = "general", source = "enUS", target = "zhCN", priority = 20,
         levels = 10 })
@@ -100,6 +100,11 @@ function T.fixture(general, names, glossary)
     ns.AddGlossary("T_names", glossary or {
         murloc = "鱼人", ["molten core"] = "熔火之心", ["un'goro crater"] = "安戈洛环形山",
     })
+    if reverse then
+        ns.Packs.Register({ id = "T_reverse", kind = "reverse", source = "enUS", target = "zhCN", priority = 30 })
+        local R = ns.Pack("T_reverse")
+        for b, text in pairs(reverse) do R(b, text) end
+    end
     ns.Packs.Activate("enUS", "zhCN")
 end
 

@@ -73,7 +73,8 @@ T.test("tooltip panel: shown next to a visible tooltip and hidden with it", func
 end)
 
 T.test("lookup window: prefix suggestions, details and reverse search", function()
-    T.fixture(GENERAL, NAMES)
+    local you = "\228\189\160" -- 你
+    T.fixture(GENERAL, NAMES, nil, { ["\228\189"] = you .. "\tyoung\n" .. you .. "\228\187\172\tyoung\n" })
     ns.ResetDict()
     ns.Lookup.Open("sk")
     local results, detail = ns.Lookup.State()
@@ -86,6 +87,10 @@ T.test("lookup window: prefix suggestions, details and reverse search", function
     ns.Lookup.Open("夜刃豹")
     results = ns.Lookup.State()
     T.eq(results[1], "nightsaber", "Chinese searches backwards")
+    ns.Lookup.Open(you)
+    results, detail = ns.Lookup.State()
+    T.eq(results[1], "young", "reverse pack")
+    T.contains(detail, "年轻的")
     ns.Lookup.Open("zzzz")
     results, detail = ns.Lookup.State()
     T.eq(#results, 0)

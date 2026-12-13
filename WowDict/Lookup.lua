@@ -45,7 +45,7 @@ local function search(query)
                 if e then table.insert(frame.results, 1, norm) end
             end
         else
-            frame.results = Dict.ReverseSearch(query, ROWS * 4)
+            frame.results = Dict.ReverseLookup(query, ROWS * 4)
         end
     end
     frame.offset = 0
@@ -89,13 +89,27 @@ local function create()
     local close = CreateFrame("Button", nil, f, "UIPanelCloseButton")
     close:SetPoint("TOPRIGHT", 0, 0)
 
+    local settings = CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
+    settings:SetSize(72, 22)
+    settings:SetPoint("RIGHT", close, "LEFT", -2, 0)
+    settings:SetText(ns.T.SETTINGS)
+    local fs = settings:GetFontString()
+    if fs then fs:SetFontObject(UI.GetFont()) end
+    settings:SetScript("OnClick", function()
+        f:Hide()
+        ns.Options.Open()
+    end)
+    f.settingsButton = settings
+
     local box = CreateFrame("EditBox", "WowDictLookupBox", f, "InputBoxTemplate")
     box:SetSize(WIDTH - 40, 24)
     box:SetPoint("TOPLEFT", 20, -34)
     box:SetAutoFocus(false)
     box:SetFontObject(UI.GetFont())
-    box:SetScript("OnTextChanged", function(self, userInput)
-        if userInput then search(self:GetText()) end
+    -- Search on every change: text committed by an input method (Chinese)
+    -- does not count as user input in some clients.
+    box:SetScript("OnTextChanged", function(self)
+        if not f.settingText then search(self:GetText()) end
     end)
     box:SetScript("OnEnterPressed", function(self)
         search(self:GetText())
@@ -167,7 +181,9 @@ function Lookup.Open(query)
     frame = frame or create()
     frame:Show()
     if query and query ~= "" then
+        frame.settingText = true
         frame.box:SetText(query)
+        frame.settingText = false
         search(query)
     else
         frame.box:SetFocus()
