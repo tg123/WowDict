@@ -1050,7 +1050,7 @@ sanbenito	.sænbә'ni:tәu	n. 悔罪服, 火刑服
 sanborn	'sænbɔ:n	n. 桑伯恩（男子名）
 sanchez		n. 桑切斯（姓氏）
 sanclomycin	,sænklә'maisin	四环素
-sancord	'sænkɔ:d	斑点无鳔
+sancord	'sænkɔ:d	斑点无鳔
 sancta	'sæŋktә	sanctum的复数
 sanctification	.sæŋktifi'keiʃәn	n. 神圣化, 灵化, 认可
 sanctified	'sæŋktifaid	a. 神圣化的, 认可的, 批准的
@@ -3006,7 +3006,7 @@ scolding	'skәuldiŋ	n. 责骂, 叱责
 scoldings	ˈskəʊldɪŋz	n. 责骂, 斥责( scolding的复数形式 )
 scolds	skəuldz	v. 责骂, 斥责( scold的第三人称单数 )
 scoleces	skәj'li:si:z	scolex的复数
-scoleciasis	,skәuli'saiәsis	害病
+scoleciasis	,skәuli'saiәsis	害病
 scoleciform	'skɔlisifɔ:m	头节样的
 scoleco	'skәulikәu	蠕虫
 scolecodont	skәu'li:kә,dɔnt	[古生]虫牙, 蠕虫腭的化石, 蚜
@@ -3686,7 +3686,7 @@ scutellate	'skju:tileit	a. 有小盾板的, 盾形的
 scutellated	'skju:tileitid	a. =scutellate
 scutellerid	skju:'telәrid	盾蝽
 scutellum	skju:'telәm	n. 小盾板, 角质鳞片	[医] 小盾片(昆虫)
-scutibranch	'skju:tibrɑ:ntʃ	鳃类
+scutibranch	'skju:tibrɑ:ntʃ	鳃类
 scutiger	'skju:tidʒә	蚰蜒
 scutoprescutum	,skju:tәpri:'skju:tәm	中胸前盾片
 scutter	'skʌtә	vi. 急跑；疾走
@@ -4235,7 +4235,7 @@ securer	sɪ'kjʊərə	保卫者, 保证者, 把…弄到手的人
 secures	siˈkjuəz	v. 保护( secure的第三人称单数 ); （使）获得; 使安全; 担保
 securiform	si'kju:rifɔ:m	斧形的
 securing		a. 固定住的；作为固定用的
-securinol	si'kju:rinɔl	一叶醇
+securinol	si'kju:rinɔl	一叶醇
 securite	si'kju:rait	n. 安全炸药
 securities	si'kjuәritis	n. 有价证券	[经] 证券
 securitisation	si,kjurətai'zeiʃən	n. 证券化
@@ -14185,7 +14185,7 @@ spigeline	'spidʒilain	驱虫草素
 spigger	'spi^ә	用无头钉钉鞋的机器
 spiggoty	'spi^әti	n. <美俚><贬>美籍西班牙人,在美国讲西班牙语的人
 spignel	'spi^nәl	n. (开芳香性白花的)伞形科植物
-spignet	'spi^net	美木
+spignet	'spi^net	美木
 spigot	'spigәt	n. 栓, 嘴, 龙头, (管子的)插端	[机] 插口
 spigotty	'spi^әti	n. <美俚><贬>美籍西班牙人,在美国讲西班牙语的人
 spik	spik	n. <美俚><贬>美籍西班牙人,在美国讲西班牙语的人
@@ -17015,8 +17015,8 @@ sthenoplastic	,sθenә'plæstik	强壮体型的
 sthenopyra	,sθenә'pairә	(=sthenic fever)实热, 强壮性发热
 stiacciato	stjɑ:t'tʃɑ:tәu	a. (浮雕)极浅的	n. 极浅的浮雕
 stiameter	sti'æmitә	水银电解计量器, 电解计量器
-stibacetin	,sti'bæsitin	乙酰氨基苯酸钠
-stibamine	'stibәmi:n	胺, 对氨基苯酸钠
+stibacetin	,sti'bæsitin	乙酰氨基苯酸钠
+stibamine	'stibәmi:n	胺, 对氨基苯酸钠
 stibarsen	'stibәsin	砷锑矿
 stibarseno	sti'bɑ:sinәu	偶锑砷基
 stibate	'stibeit	锑酸盐
@@ -17041,7 +17041,7 @@ stibnite	'stibnait	辉锑矿
 stibnous	'stibnәs	亚锑的
 stibonium	'stibәniәm	锑(指有机五价锑化合物)
 stibous	'stibәs	亚锑的
-stiburea	,stibjuә'ri:ә	脲, 锑尿素
+stiburea	,stibjuә'ri:ә	脲, 锑尿素
 stich	stik	[诗]诗行, 一首诗
 stichic	'stikik	a. 同韵律的; 诗行的；由诗行组成的
 stichochrome	'stikә,krәum	染色质纹
@@ -17152,7 +17152,7 @@ stigmatizing	ˈstɪgməˌtaɪzɪŋ	v. 使受耻辱, 指责, 污辱( stigmatize�
 stigmator	'sti^mætә	象散校正装置
 stigmatose	'sti^mәtәus	a. 有小斑的
 stilb	stilb	(光学)熙提(亮度单位, 等于每平方公分一烛光的强度)
-stilbamidine	stil'bæmә,di:n	脒
+stilbamidine	stil'bæmә,di:n	脒
 stilbazochrome	stil'bæzәkrәum	偶氮芪变色素
 stilbazole	'stilbәzәul	芪唑, 苯乙烯基吡啶
 stilbellin	,stil'belin	小束梗孢菌素
@@ -17290,7 +17290,7 @@ stir-fry	ˈstɜ:ˌfraɪ	v. 用旺火煸, 用旺火炒	n. 炒出来的菜, 炒菜
 stir-frying	s'tɜ:rfr'aɪɪŋ	v. 用旺火煸, 用旺火炒( stir-fry的现在分词 )
 stirabout	'stә:rәbaut	n. 麦片(或玉米)粥, 吵闹, 活动分子
 stirian	'stirjәn	镍白铁矿
-stiripentol	,stiri'pentɔl	苯并二唑基二甲基戊烯醇
+stiripentol	,stiri'pentɔl	苯并二唑基二甲基戊烯醇
 stirk	stә:k	n. 犊
 stirless	'stә:lis	a. 不动的, 沉静的
 stirling	'stә:liŋ	n. 斯特灵（英国苏格兰中部城市, 中央区首府）
@@ -20171,7 +20171,7 @@ sulfimide	'sʌlfi,maid	硫酰亚胺
 sulfinpyrazone	,sʌlfin'pirәzәjn	n. <美> = sulphinpyrazone
 sulfinuzing	'sʌlfinu:ziŋ	氮硫化(一种钢材盐浴表面硬化法)
 sulfinyl	'sʌlfinil	n. & adj.<美> = sulphinyl
-sulfisoxazole	,sʌlfi'sɔksәzәul	硫代异唑
+sulfisoxazole	,sʌlfi'sɔksәzәul	硫代异唑
 sulfite	'sʌlfait	n. 亚硫酸盐	[化] 亚硫酸盐; 亚硫酸盐或酯、根
 sulfiting	'sʌlfɪtɪŋ	亚硫酸处理
 sulfoacid	'sʌlfәuæsid	n. 磺酸, 硫代酸	[化] 磺酸; 硫代酸
@@ -20228,7 +20228,7 @@ sull	sʌl	vt. 黄化
 sullage	'sʌlidʒ	n. 残渣, 淤泥, 污水	[医] 污水, 污物
 sullen	'sʌlәn	a. 愠怒的, 沉闷的, 阴沉的
 sullenly	'sʌlənlɪ	adv. 不高兴地, 绷着脸, 忧郁地
-sullenness	'sʌlənnis	愠怒, 闷闷不乐, （天气等）阴沉
+sullenness	'sʌlənnis	愠怒, 闷闷不乐, （天气等）阴沉
 sullied	ˈsʌli:d	v. 玷污, 破坏名声( sully的过去式和过去分词 )
 sullies	ˈsʌli:z	v. 玷污, 破坏名声( sully的第三人称单数 )
 sullivan		n. 沙利文, 苏利文（人名）
@@ -22125,7 +22125,7 @@ switch tower		信号塔
 switch-hit	'switʃhit	vi. 左右两边都能击球
 switchable	s'wɪtʃeɪbl	可有开关控制
 switchback	'switʃbæk	n. Z形爬坡路线
-switchbacks	ˈswitʃbæks	n. 在Z形路轨向原来的方向返驶, 改变角度( switchback的复数形式 )
+switchbacks	ˈswitʃbæks	n. 在Z形路轨向原来的方向返驶, 改变角度( switchback的复数形式 )
 switchblade	'switʃbleid	n. 弹簧小折刀（按钮式弹簧开启的, 等于switchblade knife）
 switchboard	'switʃbɒ:d	n. 配电盘, 接线总机	[电] 交换台
 switchboards	s'wɪtʃbɔ:dz	n. 电话总机, 电话交换台( switchboard的复数形式 )
@@ -22641,7 +22641,7 @@ synergel	'sinә,dʒel	琼脂、磷酸铝、果胶混合物
 synergetic	,sinә'dʒetik	a. 协同的,协作的, 协同作用的
 synergia	si'nә:dʒiә	协同, 协作
 synergic	si'nә:dʒik	a. 协作的, 协同的	[计] 协作的; 合作的
-synergies	sɪ'nɚdʒɪd; 'sɪnədʒɪd	n. 协同, 配合, 企业合并后的协力优势或协合作用( synergy的复数形式 )
+synergies	sɪ'nɚdʒɪd; 'sɪnədʒɪd	n. 协同, 配合, 企业合并后的协力优势或协合作用( synergy的复数形式 )
 synergism	'sinәdʒizm	n. 协助作用, 协同	[医] 协同, 协作, 增效, 协作(指药物)
 synergist	'sinәdʒist	n. 合作剂, 增效剂, 协作器	[化] 增效剂
 synergistic		[计] 协同的, 协作的	[医] 协同的, 协作的

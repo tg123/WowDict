@@ -8,19 +8,19 @@ local Options = {}
 ns.Options = Options
 
 local L = {
-    TITLE = "WowDict 屏幕取词",
-    SUBTITLE = "按住取词键并把鼠标移到英文单词上，即可显示中文释义。",
-    ENABLED = "开启屏幕取词",
-    PHONETIC = "显示音标",
-    PRELOAD = "登录后预加载词典（首次取词无卡顿）",
-    MODIFIER = "取词按键",
-    SOURCES = "取词来源",
-    MOD_NAMES = { ALT = "Alt", CTRL = "Ctrl", SHIFT = "Shift", NONE = "无（悬停即取词）" },
+    TITLE = "WowDict",
+    SUBTITLE = "Hold the lookup key and hover an English word to see its Chinese definition.",
+    ENABLED = "Enable word lookup",
+    PHONETIC = "Show phonetic transcription",
+    PRELOAD = "Load the dictionary after login (no delay on the first lookup)",
+    MODIFIER = "Lookup key",
+    SOURCES = "Text sources",
+    MOD_NAMES = { ALT = "Alt", CTRL = "Ctrl", SHIFT = "Shift", NONE = "None (hover only)" },
     SOURCE_NAMES = {
-        tooltip = "提示框（物品/技能/单位）", quest = "任务与对话", chat = "聊天窗口",
-        nameplate = "姓名板", ui = "其他界面文字", reader = "阅读窗口",
+        tooltip = "Tooltips (items, spells, units)", quest = "Quest and gossip text", chat = "Chat",
+        nameplate = "Nameplates", ui = "Other UI text", reader = "Reader window",
     },
-    GAMEPAD = "手柄：在按键设置 > 插件 > WowDict 中绑定“固定文字”和“下一个/上一个单词”。",
+    GAMEPAD = "Gamepad: bind \"Pin\" and \"Reader: next/previous word\" under Key Bindings > AddOns > WowDict.",
 }
 
 local function checkbox(parent, label, get, set)

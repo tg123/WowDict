@@ -27,11 +27,39 @@ local function escape(s)
     return (s:gsub("|", "||"))
 end
 
--- Text block for an entry, used by the popup and /wd lookup.
+-- English clients have no Chinese glyphs, so definitions use a bundled
+-- subset of Noto Sans SC (see tools/build_font.py).
+UI.FONT_PATH = "Interface\\AddOns\\WowDict\\Fonts\\WowDict.ttf"
+local font
+
+function UI.GetFont()
+    if font then return font end
+    font = CreateFont("WowDictFont")
+    local fallback = _G.GameTooltipText
+    if not font:SetFont(UI.FONT_PATH, 13, "") and fallback then
+        font:CopyFontObject(fallback)
+    end
+    font:SetShadowColor(0, 0, 0, 1)
+    font:SetShadowOffset(1, -1)
+    return font
+end
+
+local function firstDef(entry)
+    return entry.wow or entry.defs[1] or ""
+end
+
+-- Text block for an entry, used by the popup, the reader and /wd lookup.
 function UI.FormatEntry(entry, headword, db)
     db = db or {}
     local lines = {}
     local head = GOLD .. escape(headword or entry.key) .. "|r"
+    if entry.compound then
+        lines[1] = head .. GREY .. "  = " .. escape(entry.key) .. "|r"
+        for _, part in ipairs(entry.parts) do
+            lines[#lines + 1] = WHITE .. escape(part[1]) .. ": " .. escape(firstDef(part[2])) .. "|r"
+        end
+        return table.concat(lines, "\n")
+    end
     if entry.from or entry.form then
         head = head .. GREY .. "  → " .. escape(entry.key) .. "|r"
     end
@@ -49,6 +77,10 @@ function UI.FormatEntry(entry, headword, db)
     return table.concat(lines, "\n")
 end
 
+function UI.FormatNotFound(word)
+    return GOLD .. escape(word) .. "|r\n" .. GREY .. ns.L.NOT_FOUND .. "|r"
+end
+
 local popup, highlight
 
 local function getPopup()
@@ -58,7 +90,8 @@ local function getPopup()
     popup:SetClampedToScreen(true)
     popup:EnableMouse(false)
     backdrop(popup)
-    popup.text = popup:CreateFontString(nil, "ARTWORK", "GameTooltipText")
+    popup.text = popup:CreateFontString(nil, "ARTWORK")
+    popup.text:SetFontObject(UI.GetFont())
     popup.text:SetPoint("TOPLEFT", 10, -10)
     popup.text:SetWidth(POPUP_WIDTH - 20)
     popup.text:SetJustifyH("LEFT")
@@ -230,7 +263,7 @@ function UI.StepReader(delta, db)
     if entry then
         text = UI.FormatEntry(entry, table.concat(tok.words, " ", i, j), db)
     else
-        text = GOLD .. escape(tok.text) .. "|r\n" .. GREY .. ns.L.NOT_FOUND .. "|r"
+        text = UI.FormatNotFound(tok.text)
     end
     UI.ShowPopup(text, { frame = f })
     return true

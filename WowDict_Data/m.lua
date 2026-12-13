@@ -3028,7 +3028,7 @@ masturbatory	'mæstәbeitəri,-bә-	a. 手淫的,自淫的
 masty	'mɑ:stɪ	n. 危险的东西, 危险的人	a. 肮脏的, 讨人厌的, 不易解决的
 masud		n. (Masud)人名；(伊朗、巴基、阿塞、土库、哈萨、塔吉、乌兹、吉尔、阿拉伯)马苏德
 masupellol	ma:sju'pelɔl	三甲基亚甲基三环十一烷醇, 钱袋苔醇
-masurium	mә'sjuriәm	n. 钨	[医] (43号元素锝的旧名)
+masurium	mә'sjuriәm	n. 钨	[医] (43号元素锝的旧名)
 masut	mә'zu:t	n. 重油(用作燃料油或润滑油)
 masuyite	'mɑ:sju,ait	水铅铀矿
 mat	mæt	n. 垫, 丛, 衬边	a. 粗糙的, 无光泽的	vi. 纠缠在一起	vt. 铺席于...上, 使无光泽, 使缠结
@@ -4303,7 +4303,7 @@ melia		n. (Melia)人名；(英)米利亚；(意、西)梅利亚	楝属	苦楝皮
 melibiase	,meli'baieis	蜜二糖酶
 melic	'melik	歌的, 诗的
 meligrin	'meli^rin	二甲基氧奎宁与甲基苯基乙酰胺缩合产物
-melinacidin	melinә'saidin	杀菌素
+melinacidin	melinә'saidin	杀菌素
 melinda	mә'lindә	n. 梅林达（女子名）
 melinex	'melineks	聚酯薄膜
 melinite	'melinait	n. 麦宁炸药
@@ -4650,8 +4650,8 @@ mentally handicapped	ˈmentəlɪ ˈhændi:ˌkæpt	弱智的
 mentally ill		精神病患者
 mentation	men'teiʃәn	n. 精神作用, 心理状态	[医] 精神活动, 精神作用
 mentee	menˈti:	n. 聆听教导者
-menthandiol	menθә'daiәul	二醇
-menthane	'menθein	烷, 薄荷烷
+menthandiol	menθә'daiәul	二醇
+menthane	'menθein	烷, 薄荷烷
 menthe	'menθi	薄荷液
 menthene	'menθi:n	n. 薄荷烯	[化] ┮烯; 薄荷烯
 menthol	'menθoul	n. 薄荷醇	[化] 薄荷醇; ┮醇
@@ -4705,7 +4705,7 @@ mercaptalated	mә:'kæptәleitid	缩硫醛化了的
 mercaptalation	mә:,kæptә'leiʃәn	缩硫醛化作用
 mercaptomerin	mә:,kæptә'mә:rin	巯汞林(利尿剂)
 mercaptothiazole	mә:,kæptә'θaiәzәul	巯噻唑
-mercaptotropone	mә:,kæptәu'trɔpәun	巯基酮
+mercaptotropone	mә:,kæptәu'trɔpәun	巯基酮
 mercast	'mә:kɑ:st	[美](政府)对商船(无线电)广播系统
 mercator	mә:'keitɔ:	n. 墨卡托（地理学家, 地图制作家）
 mercedes	'mә:sidi:z	n. 梅塞德斯（人名）；梅赛德斯（公司名）

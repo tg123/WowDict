@@ -914,7 +914,7 @@ tallyclerk	'tæliklɑ:k	(选举的)检票员
 tallyho	tæli'hәu, 'tælihәu	int. 呔嗬!	n. 四匹马拉的马车,追捕的叫声	v. 用吆喝声表示发现(狐狸)
 tallyman	'tælimәn	n. 以分期方式售货的商人, 装卸货计数人
 tallyshop	'tæliʃɔp	n. <英>赊销小商店
-tallywag	'tæliwæ^	锯
+tallywag	'tæliwæ^	锯
 talma	'tælmә	n. 旧式大披肩
 talmas	'tælmə	n. 旧式大披肩；宽大短外衣	n. (Talma)人名；(法、芬)塔尔马
 talmi	'tælmi	gold(用来冒充小饰物金质的)镀金黄铜
@@ -1069,9 +1069,9 @@ tangerine	.tændʒә'ri:n	n. 柑橘
 tangerines	tæn(d)ʒə'riːn	n. 橘子
 tangeritin	,tændʒә'raitin	红桔素, 桔皮黄酮
 tanghan	'tɑ:ŋ^әn, 'tæŋ-	n. (西藏产的)健壮小马
-tanghin	'tæŋ^in	(马达加斯加)海果
-tanghinin	'tæŋ^inin	(马达加斯加)海果素
-tanghinine	tæŋ^i'nain	毒海果碱
+tanghin	'tæŋ^in	(马达加斯加)海果
+tanghinin	'tæŋ^inin	(马达加斯加)海果素
+tanghinine	tæŋ^i'nain	毒海果碱
 tangi	tæŋ'^i:	狭窄的峡谷
 tangibility	.tændʒi'biliti	n. 可触知, 可触觉, 确实
 tangible	'tændʒәbl	n. 可触知的东西, 有形资产	a. 可触摸的, 有实体的, 非相像的, 有形的, 明确的
@@ -2529,7 +2529,7 @@ tellurism	'teljuәrizәm	水土致病, 地气致病
 tellurium	te'ljuәriәm	n. 碲	[化] 碲Te
 tellurnickel	,telju'nikl	碲镍矿
 tellurometer	,telju'rɔmitә	n. 微波测距仪
-telluronium	,telju'rәunjәm	碲
+telluronium	,telju'rәunjәm	碲
 telluryl	'teljuril	氧碲基
 telly	'teli	n. 电视
 telobiosis	,telәbai'әusis	端并生
@@ -3432,7 +3432,7 @@ tetracid	te'træsid	n. 四酸
 tetracol	'tetrәkɔl	四氯化碳
 tetracontane	,tetrә'kɔntein	四十烷
 tetracontyl	,tetrә'kɔntil	四十(烷)基
-tetracor	'tetrәkɔ:	四氢四唑井氮杂草
+tetracor	'tetrәkɔ:	四氢四唑井氮杂草
 tetracoral	,tetrә'kɔrәl	四射珊瑚
 tetracoralla	tetrəkə'rælə	四射珊呵纲
 tetracosane	'tetrәkә,sein	(正)二十四(碳)烷
@@ -4891,7 +4891,7 @@ thiotolene	,θaiәu'tɔli:n	甲基噻吩
 thioureido	,θaiәuju'ri: idәu	硫脲基
 thioureylene	,θaiәuju'ri:ә,li:n	1, 3-亚硫脲基
 thiovanadate	,θaiәu'vænә,deit	硫代钒酸盐
-thioxane	θai'ɔksein	噻烷, 氧硫杂环已烷
+thioxane	θai'ɔksein	噻烷, 氧硫杂环已烷
 thioxanthone	θai'ɔksәnθәun	噻吨酮
 thioxene	θai'ɔksi:n	二甲基噻吩
 thiozon	'θaiәuzɔn	臭硫
@@ -5450,15 +5450,15 @@ thuggery	'θʌ^әri	n. 谋财害命
 thuggish	'θʌ^iʃ	[法] 暗杀的, 杀人的, 暴行的
 thuggism	'θʌ^izm	n. 暗杀
 thugs	θʌgz	n. 暴徒, 恶棍, 流氓( thug的复数形式 )
-thujaketone	,θju:'dʒækitәun	甲酮
-thujane	'θju:dʒein	烷, 1-甲-4-异丙-2,4-桥环己烷
-thujaplicine	θju:'dʒæplisi:n	侧醇
-thujaplicinol	,θju:dʒpli'sinɔl	侧柏酚, 侧柏酚
-thujene	'θju:dʒi:n	烯, 崖柏烯
-thujin	'θju:dʒin	精, 崖柏苷
-thujoid	'θju:dʒɔid	萃, 侧柏浸提物
-thujol	'θju:dʒɔl	醇, 崖柏醇
-thujyl	'θu:dʒil	基
+thujaketone	,θju:'dʒækitәun	甲酮
+thujane	'θju:dʒein	烷, 1-甲-4-异丙-2,4-桥环己烷
+thujaplicine	θju:'dʒæplisi:n	侧醇
+thujaplicinol	,θju:dʒpli'sinɔl	侧柏酚, 侧柏酚
+thujene	'θju:dʒi:n	烯, 崖柏烯
+thujin	'θju:dʒin	精, 崖柏苷
+thujoid	'θju:dʒɔid	萃, 侧柏浸提物
+thujol	'θju:dʒɔl	醇, 崖柏醇
+thujyl	'θu:dʒil	基
 thulite	'θu:lait	锰黝帘石
 thulium	'θju:liәm	n. 铥	[化] 铥Tm
 thumb	θʌm	n. 拇指	vt. 以拇指拨弄, 笨拙地摆弄, 用拇指翻旧, 迅速翻阅, 作搭车手势
@@ -9761,7 +9761,7 @@ trifurcation	traɪfɜ:'keɪʃən	三根分叉部
 trifyl	'traifil	三氟甲磺酰基
 trig	trig	a. 漂亮的, 整洁的, 潇洒的	vt. 使整洁, 修饰, 打扮, 煞住	n. 木垫, 楔子, 垫石
 triga	'tri:^ә, tri^ә	[史]三匹马拉的两轮战车
-trigalloyl	'tri^әlɔil	三(个)酰
+trigalloyl	'tri^әlɔil	三(个)酰
 trigamist	'trigәmist	n. 有三个妻子(或丈夫)的人, 结过三次婚者	[法] 有三夫之妇, 有三妻之夫, 结婚三次者
 trigamma	'trai'^æmә	三叉脉(鳞翅目的翅脉)
 trigamous	'tri^әmәs	a. 结过三次婚的, 有三个妻子的, 有三个丈夫的
@@ -9775,8 +9775,8 @@ trigger warning		内容触及创伤或敏感主题前的提示语
 triggered	'triɡәd	a. 触发的；起动的；有扳机的
 triggerfish	'tri^әfiʃ	n. 热带鱼的一种
 triggerman	'tri^әmæn, mәn	n. 刺客, 保镖
-trigla	'tri^lә	鲂, 黑海鲂
-triglid	'tri^lid	鲂
+trigla	'tri^lә	鲂, 黑海鲂
+triglid	'tri^lid	鲂
 triglist	'tri^,list	三角点成果表
 triglot	'traiglɒt	a. 用三种语言的, 包含三种语言的
 trigly	'tri^li	二氯化三甘醇
@@ -9950,7 +9950,7 @@ trio	'tri:әu	n. 三重唱
 trioctahedral	,trai,ɔktә'hi:drәl	(结晶结构)三八面体的
 trioctahedron	,trai,ɔktә'hi:drɔn	三八面体
 triode	'traiәud	n. 三极管	[化] 三极管
-triodontoid	,traiә'dɔntɔid	三齿鱼
+triodontoid	,traiә'dɔntɔid	三齿鱼
 triole	'triәul	n. [音]三连音符
 triolet	'traiәlit	n. 八行两韵诗
 triomphe		n. （法语）凯旋
@@ -10091,7 +10091,7 @@ tripwires	ˈtripˌwaiəz	n. 绊网( tripwire的复数形式 )
 tripy	'traipi	a. <口>低劣的,废物似的,垃圾般的,无价值的
 tripylean	tripi'li:әn	三孔亚目原生动物
 tripyrrole	trai'pirәul	三吡咯
-triquat	'trikwɔt	二氢二吡啶并二氮杂二溴化物
+triquat	'trikwɔt	二氢二吡啶并二氮杂二溴化物
 triquetra	trai'kwi:trә	n. ( 由三弧线中部相交而各顶端相接所形成的)三角形图案装饰
 triquetrous	trai'kwi:trәs	a. 三角形的, 三边形的	[医] 三角的, 三角形的
 triquetrum	trai'kwetrәm	三棱的
@@ -10802,7 +10802,7 @@ tryptophan	'triptәfæn	n. 色氨酸	[化] 色氨酸; β-吲哚基丙氨酸
 tryptophane	'triptәfæn	n. 色氨酸	[化] 色氨酸; β-吲哚基丙氨酸
 tryptophanuria	,triptәufei'njuәriә	色氨酸尿
 tryptophol	'triptә,fɔ:l	色醇
-tryptose	'triptәus	胰蛋白
+tryptose	'triptәus	胰蛋白
 tryptosol	'triptә,sɔ:l	色氨醇
 trysail	'traiseil	n. 斜桁纵帆
 tryst	trist	n. 约会, 幽会	v. 约会

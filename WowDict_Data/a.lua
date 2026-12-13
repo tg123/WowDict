@@ -1882,7 +1882,7 @@ acetoacetyl	,æsitәuә'si:til	coenzyme A [生化]乙酰乙酰辅酶A
 acetobromamide	,æsitә'brәumәmaid	乙酰溴胺
 acetocaustin	,æsitә'kɔ:stin	三氯乙酸
 acetochloral	,æsitә'klɔ:rәl	三氯乙醛, 氯醛
-acetocopal	,æsitәu'kәupәl	醋酸
+acetocopal	,æsitәu'kәupәl	醋酸
 acetoform	ә'si:tә,fɔ:m	环六亚甲基四胺, 乌洛托品
 acetoglyceride	,æsitәu'^lisә,raid	乙酸甘油酯
 acetoglycocoll	,æsitәu'^likәkɔl	乙酰甘氨酸, 乙酰氨基乙酸
@@ -7157,7 +7157,7 @@ amphithallism	,æmfi'θælizm	同宗异宗配合(现象)
 amphitheater	'æmfi.θiәtә	n. 圆形剧场, 竞技场, 梯形看台
 amphitheatral	,æmfi'θiәtrәl	a. 圆剧场(式)的
 amphitheatre		圆形剧场, 大会堂, 比赛场, 露天竞技场	[医] 手术示教室, 看台式教室
-amphitheatres	ˈæmfθətəz	n. 圆形露天竞技场( amphitheatre的复数形式 )
+amphitheatres	ˈæmfθətəz	n. 圆形露天竞技场( amphitheatre的复数形式 )
 amphitheatric	,æmfiθi'ætrikl	a. 圆剧场(式)的
 amphitheatrical	,æmfiθi'ætrikl	a. 圆剧场式的
 amphitropous	æm'fitrәpәs	a. 植物横生的
@@ -9285,7 +9285,7 @@ aperiodicity	,eipiәriә'disiti	n. 非周期性, 无周期性	[计] 非周期
 aperiodograph	ei,pi:ri'ɔdә^rɑ:f	非周期性线图
 aperistalsis	,æperi'stælsis	蠕动停止
 aperitif	ɑ:peri'ti:f	n. 开胃酒
-aperitifs	əˌperˈti:fs	n. （饭前饮用的）开胃酒( aperitif的复数形式 )
+aperitifs	əˌperˈti:fs	n. （饭前饮用的）开胃酒( aperitif的复数形式 )
 aperitive	ә'peritiv	n. 开胃药, 轻泻剂	a. 开胃的
 apertometer	,æpә'tɔmitә	数值孔径计, 数值口径计, 物镜口径计, 开角机
 apertum	'æpә:tәm	横室
@@ -14368,7 +14368,7 @@ azan	ɑ:'zɑ:n	n. (伊斯兰教国家的)祈祷的召唤(每日五次)
 azande	ə'zændi:	n. 阿赞德人（居住在扎伊尔、苏丹、中非共和国的中非地区民族）；阿赞德语
 azander	ə'zændi:	n. [复数]-de，-des阿赞德人(居住在扎伊尔、苏丹、中非共和国的中非地区民族)
 azane	'æzein	氮烷, 氨
-azanium	'æzәniәm	铵, 氮
+azanium	'æzәniәm	铵, 氮
 azanol	'æzәnɔl	羟胺
 azanyl	'æzәnil	氮烷基, 氨基
 azapetine	,æzә'peti:n	氮佩汀(降压药)
@@ -14469,13 +14469,13 @@ aztec	'æztek	n. 阿兹特克人, 阿兹特克语	a. 阿兹特克人的
 aztecan	'æztekәn	a. 阿兹特克语的；阿兹特克人的
 azuki	ə'zu:ki	小豆（姓, 日本）
 azulejo	,ɑ:θu:'lehәj	(常为蓝色用于摩尔式建筑的)上光花砖
-azulene	'æzjuli:n	甘菊环, , 茂并芳庚
+azulene	'æzjuli:n	甘菊环, , 茂并芳庚
 azulenoid	'æzjuli,nɔid	菌类化合物
 azulfidine	'æzjulfidain	水杨酰偶氮碘胺吡啶
 azulin	'æzjulin	烧苯胺蓝
 azulite	'æzjulait	淡蓝菱锌矿
 azulmin	ә'zʌlmin	(=azulmic acid)氮明酸
-azululanone	,æzju'lulænɔn	烷酮
+azululanone	,æzju'lulænɔn	烷酮
 azure	'æʒә	n. 天蓝色, 碧空	a. 蔚蓝的
 azured	'æʒə; -ʒj(ʊ)ə; 'eɪ-	a. 蔚蓝的	n. 天蓝色；碧空
 azurine	æʒʊ'raɪn	可可碱醋酸钠

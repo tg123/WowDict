@@ -4629,7 +4629,7 @@ benzotriazole	,benzәu,trai'æzәul	苯并三唑, 连三氮茚
 benzotrifluoride	'benzәutrai'fluәraid	三氟甲苯, 苄川三氟
 benzoxazine	'benzɔksәzi:n	苯并恶嗪, 氧氮杂萘
 benzoxazinone	,benzɔksә'zinәun	苯并恶嗪酮, 氧氮杂萘酮
-benzoxazole	,ben'zɔksәzәul	苯并唑
+benzoxazole	,ben'zɔksәzәul	苯并唑
 benzoxy	'benzɔksi	(=benzoyloxy)苯[甲]酸基, 苯酰氧基
 benzoylacetone	,benzɔil'æsitәun	苯甲酰丙酮
 benzoylene	ben'zɔili:n	亚苯甲酰基(最好作为母体命名), 苯(甲)酰撑
@@ -7132,7 +7132,7 @@ black prince		黑太子（英王爱德华）
 black race		黑色人种
 black rod		n. （英国上院的）黑杖侍卫
 black sea		黑海；黑海地区
-black sea bass	blæk si: beis	巨大硬鳞; 巨鲈
+black sea bass	blæk si: beis	巨大硬鳞; 巨鲈
 black september		黑色九月（巴勒斯坦一恐怖组织）
 black sheep		害群之马, 败家子
 black smith		铁匠
@@ -8412,7 +8412,7 @@ bocks	bɒk	n. 一杯啤酒；烈性黑啤酒	n. (Bock)人名；(英、德、西�
 bockscar	'bɔks,kɑ:	n. 博克斯卡（轰炸机名）
 bocky	'bɔki	葫芦(瓢)
 boco	'bɔkәu	杯蟹(中美及南美西岸一种蟹子)
-bocon	'bɔkәn	加勒比海的的一种(尤指印尼常见的一种鲸)
+bocon	'bɔkәn	加勒比海的的一种(尤指印尼常见的一种鲸)
 bod	bɔd	[化] 生化需氧量
 bodacious	bәu'deiʃәs	a. 胆大包天的
 bodden	'bɔden	[德]海湾
@@ -11061,7 +11061,7 @@ bromoderma	'brәumә,dә:mә	溴疹
 bromoemimycin	,brәumәemi'maisin	溴血霉素
 bromoethane	'brәumәu'eθein	溴乙烷
 bromoethylene	'brәumәu'eθili:n	溴乙烯, 溴化乙烯
-bromoformin	'brәumәu'fɔ:min	布鲁马林(药)
+bromoformin	'brәumәu'fɔ:min	布鲁马林(药)
 bromoiodomethane	,brәumә,aiәdә'meθein	溴碘甲烷
 bromoketone	,brәumә'ki:tәun	溴酮
 bromomethane	,brәumә'meθein	溴化甲烷
@@ -12589,7 +12589,7 @@ butyraceous	,bju:tә'reiʃәs	奶油的, 含奶油的, 油性大的
 butyrase	'bjutә,reis	丁酯酶
 butyrate	'bju:tireit	[化] 丁酸盐(酯或根); 丁酸	[医] 丁酸盐
 butyric	bju:'tirik	a. 奶油的, 由奶油中提出的, 丁酸的	[医] 丁酸的; 酪的
-butyrocopal	,bju:tәrәu'kәupl	丁酸
+butyrocopal	,bju:tәrәu'kәupl	丁酸
 butyrolactam	,bju:tәrәu'læktәm	丁内酰胺
 butyrometer	,bju:tә'rɔmitә	n. 测脂器(测定牛奶所含乳脂百分比的仪器)
 butyronitrile	,bju:tәrәu'naitril	丁腈

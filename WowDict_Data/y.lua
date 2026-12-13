@@ -425,7 +425,7 @@ yet again		再一次
 yet another		另外一个,还有一个…
 yet another reason		再有一个理由
 yet once more		再一次
-yetapa	'jetәpә	异尾坝(产于巴西及阿根廷)
+yetapa	'jetәpә	异尾坝(产于巴西及阿根廷)
 yeti	'jeti	n. 雪人
 yetis	'jetɪ	n. 雪人（等于Abominable Snowman）	n. (Yeti)人名；(西)耶蒂
 yetling	'jetliŋ	[苏]普通铸铁锅

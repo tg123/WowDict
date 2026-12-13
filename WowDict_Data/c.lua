@@ -1884,7 +1884,7 @@ carbazide	'kɑ:bә,zaid	(=carbohydrazide)卡巴肼, 卡巴脲, 二肼羰, 均二
 carbazolamine	kɑ:bә'zәulәmain	咔唑胺
 carbazyl	'kɑ:bәzil	卡唑基
 carbecue	'kɑ:bәkju:	n. 热压熔化废旧汽车的装置,熔车装置
-carbenium	kɑ:'biniәm	(=carbonium)碳(离子), 碳正离子
+carbenium	kɑ:'biniәm	(=carbonium)碳(离子), 碳正离子
 carbenzol	'kɑ:bәnzɔl	岩焦油酚
 carbetamide	kɑ:'beitәmaid	长杀草
 carbethoxy	,kɑ:bә'θɔksi	(=ethoxycarbonyl)乙酸基, 乙氧甲酰
@@ -4835,7 +4835,7 @@ challis	'ʃælis; -li:	n. 一种毛/棉的薄织物
 chalmers		n. 查尔莫斯港（新西兰港口）；查尔默斯（姓氏）
 chalmersite	'tʃælmә,zait	方黄铜矿, 针黄铜矿
 chalnicon	'kælnikɔn	硒化镉视象管, 硒化镉光导摄象管
-chalodermia	kә'lɔdәmiә	皮肤松垂
+chalodermia	kә'lɔdәmiә	皮肤松垂
 chalon	'tʃɑ:lɔn	查隆薄呢
 chalumeau	'ʃælju,mәu	芦笛
 chalupa	'tʃælupә	一种秘鲁渔船
@@ -4854,7 +4854,7 @@ chamaeprosopic	kæmiprә'sɔpik	扁脸的
 chamaeprosopy	,kæmә'prɔsәpi	扁脸
 chamaerrhine	'kæmiri:n	(人)扁鼻的, 阔鼻的, 低鼻型的
 chamasite	'kæmәsait	陨铁镍
-chamazulene	'kæmәzuli:n	母菊
+chamazulene	'kæmәzuli:n	母菊
 chamber	'tʃeimbә	n. 室, 房间, 枪膛	vt. 装(弹药), 把...关在室内	a. 室内的
 chamber music		室内音乐
 chamber of commerce	ˈtʃeimbə ɔv ˈkɔmə:s	n. 商会
@@ -5092,7 +5092,7 @@ chaperoning	ˈʃæpərəʊnɪŋ	v. 陪伴, 伴随（未婚少女）( chaperon的
 chaperons	ˈʃæpəˌrəʊnz	n. （在社交场所陪伴未婚少女的）女监护人( chaperon的名词复数 )
 chapess	'tʃæpis	n. [主英国口语、戏谑语]妇女, 女人
 chapfallen	'tʃæp.fɒ:lәn	a. 沮丧的
-chapin	tʃә'pin	箱
+chapin	tʃә'pin	箱
 chapitel	'tʃæpitәl	柱头
 chapiter	'tʃæpitә	n. 柱头
 chaplain	'tʃæplin	n. 牧师
@@ -5730,7 +5730,7 @@ chemoceptor	,kemәu'septә	n. 化学受体, 化学感应器
 chemocin	'kemәsin	水合氧氯化铜
 chemocline	'kemәklain	化变层
 chemocoagulation	,kemә,kәuæ^ju'leiʃәn	化学凝固法
-chemocreep	'kemәkri:p	化学蠕变
+chemocreep	'kemәkri:p	化学蠕变
 chemode	'kemәud	化学刺激器
 chemodiffusional	,kemәudi'fjuʒәnәl	化学扩散的
 chemoevolution	,kemә,i:vә'lu:ʃәn	化学进化
@@ -13827,7 +13827,7 @@ cop out on		逃避, 反悔
 cop shop		警察局；局子
 copacetic	.kәupә'setik	a. 极好的
 copal	'kәupәl	n. 珂巴脂	[医] 骨湃脂, 岩树脂
-copalchi	kәu'pæltʃi	尔奇（解热马钱皮）
+copalchi	kәu'pæltʃi	尔奇（解热马钱皮）
 copane	'kәupein	胡椒烷
 copang	'kәupæŋ	(=coping)[美]科平厚花呢
 coparallel	,kәu'pærәlel	上平行
@@ -18058,7 +18058,7 @@ B("cy", [=[
 cy		abbr. 日历年度（calendar year）
 cyacrin	sai'ækrin	氰阿克林(外科用胶)
 cyaline	'saiәlain	暗蓝色的
-cyamium	'saiæmiәm	单果
+cyamium	'saiæmiәm	单果
 cyan	'saiæn	n. 蓝绿色, 青色	[建] 氰基
 cyanaldehyde	s aiә'nældә,haid	氰基乙醛
 cyanamid	sai'ænәmid	n. 氨基氰, 氨腈	[化] 氰氨基钙; 氰氨基钙肥料; 石灰氮肥料

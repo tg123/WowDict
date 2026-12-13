@@ -156,6 +156,8 @@ function Dict.LookupAt(words, index)
     end
     local e = Dict.LookupWord(words[index])
     if e then return e, index, index end
+    e = Dict.LookupCompound(words[index])
+    if e then return e, index, index end
     return nil
 end
 
@@ -167,4 +169,32 @@ function Dict.LookupPhrase(text)
     if #words < 2 or #words > 6 then return nil end
     local key = phraseKey(words, 1, #words)
     return key and Dict.Get(key)
+end
+
+local MIN_PART = 3
+
+-- WoW names are often two words glued together (Nightsaber, Thistlefur,
+-- Shadowfang). Splits an unknown word into two known parts, preferring the
+-- most balanced split ("nightsaber" -> night + saber, not nights + aber).
+-- Returns a synthetic entry
+-- { key = "night + saber", compound = true, parts = { {word, entry}, {word, entry} } }.
+function Dict.LookupCompound(token)
+    local w = Lemma.Normalize(token)
+    if not w or #w < MIN_PART * 2 or not w:find("^%a+$") then return nil end
+    local best, bestScore
+    for cut = #w - MIN_PART, MIN_PART, -1 do
+        local head, tail = w:sub(1, cut), w:sub(cut + 1)
+        local score = math.min(#head, #tail)
+        if not bestScore or score > bestScore then
+            local h = Dict.Get(head)
+            if h and #h.defs + (h.wow and 1 or 0) > 0 then
+                local t = Dict.LookupWord(tail)
+                if t then
+                    best, bestScore = { { head, h }, { tail, t } }, score
+                end
+            end
+        end
+    end
+    if not best then return nil end
+    return { key = best[1][1] .. " + " .. best[2][1], compound = true, defs = {}, parts = best }
 end

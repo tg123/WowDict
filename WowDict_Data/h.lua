@@ -8174,7 +8174,7 @@ hydroxyquinone	hai,drɔksi'kwinәun	羟基醌
 hydroxyskatol	hai,drɔksi'skætәl	羟基甲基吲哚
 hydroxysodalite	hai,drɔksi'sәudә,lait	羟基方钠石
 hydroxystilbene	hai,drɔksi'stilbi:n	羟基芪
-hydroxytropone	hai,drɔksi'trɔpәun	酚酮
+hydroxytropone	hai,drɔksi'trɔpәun	酚酮
 hydroxytyramine	hai,drɔksi'tirәmi:n	羟酪胺
 hydroxyvaline	hai,drɔksi'væli:n	羟缬氨酸, 羟基尿素
 hydrozing	'haidrәuziŋ	(防止表面氧化的)氢气(圈内)热处理, 氢气保护热处理

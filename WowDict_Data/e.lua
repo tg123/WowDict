@@ -1791,7 +1791,7 @@ eleonorite	,eli'ɔnәrait	簇磷铁矿
 eleoptene	,eli'ɔpti:n	(=elaeopfene)n.轻油精, 挥发油精
 eleostearate	,eli'ɔsti:reit	桐酸酯
 eleothorax	,eliә'θɔræks	(人工)油胸
-elepaio	elә'paiәu	裂纹(产于夏威夷群岛)
+elepaio	elә'paiәu	裂纹(产于夏威夷群岛)
 elephant	'elifәnt	n. 象
 elephant ear	ˈelifənt iə	耳形凸缘
 elephant grass	ˈelifənt ɡrɑ:s	象草
@@ -4486,7 +4486,7 @@ epiloia	,epi'lɔiә	结节性(脑)硬化
 epilymph	epi'limf	(=perilympha)外淋巴
 epimagma	,epә'mæ^mә	[地质]外岩浆
 epimarble	,epi'mɑ:bl	浅成大理岩
-epimatium	,epә'mætiәm	肉质鳞被
+epimatium	,epә'mætiәm	肉质鳞被
 epimembranal	,epә'membrәnәl	壁表的, 膜表的
 epimeric	,epɪ'merɪk	差向异构体的
 epimerization	,epimәri'zeiʃәn	差向[立体]异构(作用)
@@ -5949,7 +5949,7 @@ ethylism	'eθilizәm	乙醇中毒
 ethylize	'eθә,laiz	乙基化, 使成乙基
 ethylizer	'eθilaizә	加铅计量泵
 ethylparaben	,eθil'pærәben	对羟基苯甲酸乙酯
-ethylstibamine	,eθәl'stibә,mi:n	乙胺, 新生
+ethylstibamine	,eθәl'stibә,mi:n	乙胺, 新生
 ethylsulfate	,eθil'sʌlfeit	硫酸乙酯
 ethynylation	e,θainai'leiʃәn	炔化, 乙炔化作用
 ethynylene	,eθә'naili:n	乙炔撑, 次乙炔基

@@ -7,23 +7,25 @@ _G.WowDict = ns
 
 local Dict, Sources, UI, Gamepad = ns.Dict, ns.Sources, ns.UI, ns.Gamepad
 
+-- Chat and Blizzard UI fonts on English clients cannot render Chinese, so
+-- messages are English; Chinese only appears in the popup (bundled font).
 local L = {
-    NOT_FOUND = "未找到释义",
-    LOAD_FAILED = "无法加载词典 WowDict_Data（%s）。请在插件列表中启用它。",
-    ENABLED = "屏幕取词已开启",
-    DISABLED = "屏幕取词已关闭",
-    MODIFIER = "取词按键：%s",
-    SOURCE = "取词来源 %s：%s",
-    DEBUG = "3 秒内把鼠标移到单词上并按住取词键……",
-    NO_PIN = "没有可固定的文字（请先显示提示框或选中一个界面元素）",
+    NOT_FOUND = "Not in dictionary",
+    LOAD_FAILED = "Could not load the dictionary WowDict_Data (%s). Enable it in the AddOns list.",
+    ENABLED = "Word lookup enabled",
+    DISABLED = "Word lookup disabled",
+    MODIFIER = "Lookup key: %s",
+    SOURCE = "Source %s: %s",
+    DEBUG = "Within 3 seconds, move the mouse onto a word and hold the lookup key...",
+    NO_PIN = "Nothing to pin (show a tooltip or select a UI element first)",
     HELP = {
-        "/wd - 打开设置",
-        "/wd on | off - 开启/关闭屏幕取词",
-        "/wd mod alt | ctrl | shift | none - 取词按键（none = 悬停即取词）",
+        "/wd - open settings",
+        "/wd on | off - enable/disable word lookup",
+        "/wd mod alt | ctrl | shift | none - lookup key (none = hover only)",
         "/wd source tooltip|quest|chat|nameplate|ui|reader on|off",
-        "/wd lookup <word> - 查词",
-        "/wd pin - 把当前提示框文字固定到阅读窗口",
-        "/wd debug - 诊断：3 秒后报告鼠标下的取词结果",
+        "/wd lookup <word> - look up a word (shown in the popup)",
+        "/wd pin - copy the current tooltip into the reader window",
+        "/wd debug - report what is under the mouse after 3 seconds",
     },
 }
 ns.L = L
@@ -91,7 +93,10 @@ function ns.DescribeHit(hit, db)
     if entry then
         parts[#parts + 1] = UI.FormatEntry(entry, table.concat(words, " ", i, j), db)
     end
-    if #parts == 0 then return nil end
+    if #parts == 0 then
+        -- Still answer, so the user can tell lookup works but the word is unknown.
+        return UI.FormatNotFound(words[hit.index])
+    end
     return table.concat(parts, "\n\n")
 end
 
@@ -199,9 +204,22 @@ function ns.LookupText(text)
     if not entry then
         local e, i, j = Dict.LookupAt(words, 1)
         if e then return UI.FormatEntry(e, table.concat(words, " ", i, j), ns.db) end
-        return nil
+        return UI.FormatNotFound(text)
     end
     return UI.FormatEntry(entry, text, ns.db)
+end
+
+-- Chat cannot render Chinese, so lookups are shown in the popup for a while.
+local lookupShownAt
+function ns.ShowLookup(text)
+    local result = ns.LookupText(text)
+    if not result then return end
+    UI.ShowPopup(result)
+    local shownAt = GetTime()
+    lookupShownAt = shownAt
+    C_Timer.After(8, function()
+        if lookupShownAt == shownAt and not hovering then UI.Hide() end
+    end)
 end
 
 -- Prints what the hover driver sees, for diagnosing clients/UI modes.
@@ -268,7 +286,7 @@ local function slash(msg)
             ns.Print(table.concat(ns.SOURCE_NAMES, ", "))
         end
     elseif cmd == "lookup" or cmd == "l" then
-        ns.Print(ns.LookupText(rest) or (rest .. ": " .. L.NOT_FOUND))
+        ns.ShowLookup(rest)
     elseif cmd == "pin" then
         ns.Pin()
     elseif cmd == "debug" then
@@ -284,10 +302,10 @@ SlashCmdList.WOWDICT = slash
 ns.Slash = slash
 
 BINDING_HEADER_WOWDICT = "WowDict"
-BINDING_NAME_WOWDICT_TOGGLE = "开启/关闭屏幕取词"
-BINDING_NAME_WOWDICT_PIN = "固定提示框/选中元素文字到阅读窗口"
-BINDING_NAME_WOWDICT_NEXT = "阅读窗口：下一个单词"
-BINDING_NAME_WOWDICT_PREV = "阅读窗口：上一个单词"
+BINDING_NAME_WOWDICT_TOGGLE = "Toggle word lookup"
+BINDING_NAME_WOWDICT_PIN = "Pin tooltip / selected text to the reader"
+BINDING_NAME_WOWDICT_NEXT = "Reader: next word"
+BINDING_NAME_WOWDICT_PREV = "Reader: previous word"
 
 -- Startup -------------------------------------------------------------------
 

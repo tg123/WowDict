@@ -25,7 +25,9 @@ read_globals = {
     "C_AddOns",
     "C_NamePlate",
     "C_Timer",
+    "CreateFont",
     "CreateFrame",
+    "GetTime",
     "DEFAULT_CHAT_FRAME",
     "GetCursorPosition",
     "GetMouseFoci",
@@ -55,7 +57,7 @@ files["ci/**"] = { globals = { "Stub" }, allow_defined_top = true, ignore = { "2
 files["ci/wow_stubs.lua"] = { allow_defined_top = true, globals = {
     "CreateFrame", "GetCursorPosition", "GetMouseFoci", "IsAltKeyDown", "IsControlKeyDown",
     "IsShiftKeyDown", "InCombatLockdown", "tContains", "tinsert", "SlashCmdList", "C_Timer",
-    "C_AddOns", "DEFAULT_CHAT_FRAME", "UIParent", "WorldFrame", "UISpecialFrames",
+    "C_AddOns", "DEFAULT_CHAT_FRAME", "CreateFont", "GetTime", "UIParent", "WorldFrame", "UISpecialFrames",
 } }
 files["tests/**"] = {
     globals = { "issecretvalue", "C_NamePlate", "InputUtil", "SmartNavigation", "GameTooltip" },

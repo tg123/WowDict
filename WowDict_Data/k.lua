@@ -1509,7 +1509,7 @@ kinghood	'kɪŋhʊd	n. 国王的王位
 kinghorn		n. (Kinghorn)人名；(英)金霍恩
 kinging	kɪŋ	n. 国王；最有势力者；王棋	vi. 统治；做国王	vt. 立…为王	a. 主要的, 最重要的, 最大的
 kingite	'kiŋ,ait	白水磷铝石
-kingklip	'kiŋklip	[南非]岬羽鼬
+kingklip	'kiŋklip	[南非]岬羽鼬
 kinglet	'kiŋlit	n. 小国君主, 戴菊鸟	[法] 小国的王, 小王
 kinglike	'kɪŋlaɪk	a. 君王似的, 堂堂的
 kingliness	'kiŋlinis	n. 君王相, 君王的威严
@@ -1565,7 +1565,7 @@ kinoplasm	'kinәplæzәm	(细胞)动质, 动浆
 kinoplasmosome	,kinәu'plæzmәsәm	动质体
 kinoplastikon	,kinә'plæstikәn	有声电影
 kinorhynch	'kinә,riŋk	动吻虫
-kinoscope	'kinәskәup	描记器
+kinoscope	'kinәskәup	描记器
 kinosphere	'kinәsfiә	星体
 kinotoxin	,kainәu'tɔksin	疲劳毒素
 kinovin	'kinәuvәn	(=quinovin)奎诺温, 金鸡纳(皮)苷
@@ -2267,7 +2267,7 @@ kolbeckine	'kәulbe,kain	硫锡矿
 kolbeckite	'kәulbe,kait	水磷硅铍钪石, 硅磷钪石
 kolbingite	'kәulbiŋ,ait	三斜闪石
 koldflo	'kɔldflәu	冷挤压成形法
-kolea	'kәuli:ә	[夏威夷]金斑
+kolea	'kәuli:ә	[夏威夷]金斑
 kolek	'kәulek	马来亚矩形帆帆船
 koleroga	,kәulә'rәu^ә	棕榈树腐烂病
 kolinization	,kɔlinai'zeiʃәn	高岭土化(作用)
@@ -2725,13 +2725,13 @@ kurtzite	'kә:t,zait	钡交沸石
 kurumsakite	kә'rʌmsә,kait	水硅矾锌镍矿
 kurus	ku'ru:ʃ	n. 土耳其的货币单位
 kusa	'kusә	(=kusha)印度画眉草
-kusafugu	,kusә'fju:^ә	星点东方
+kusafugu	,kusә'fju:^ә	星点东方
 kusak	'kusæk	围腰布
 kusakira	,kusә'kirә	哒草醚
 kusam	'ku:sæm	枯沙姆木
 kusamba	ku'sɑ:mbә	玫瑰鸦片浆
 kush	kʌʃ	n. 库什（电影名）
-kusimanse	,ku:sә'mænsә	无纹
+kusimanse	,ku:sә'mænsә	无纹
 kuskite	'kuskait	柱石英二长斑岩
 kuskokwim	ˈkʌskəˌkwɪm	n. 卡斯科奎姆河（美国加拉斯加州南部）
 kussin	'kusin	苦苏树脂
@@ -2744,7 +2744,7 @@ kuvasz	'ku:vɑ:s	白警犬
 kuwait	kә'wait	n. 科威特
 kuwaiti	ku'weiti, kә'waiti	a. 科威特的, 科威特人的	n. 科威特人
 kuwaitis	kuˈweitiz	n. 科威特人( Kuwaiti的复数形式 )
-kuweh	kә'wei	沟
+kuweh	kә'wei	沟
 ]=])
 B("kv", [=[
 kv		[医] 千伏[特]

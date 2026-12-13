@@ -56,12 +56,12 @@ rabboni	rɑ:'bәjnai, -ni	n. 先生(犹太人对学者的尊称)
 rabdoid	'ræbdɔid	棒状体
 rabelais	'ræbә,lei	拉拍雷(①姓氏 ②Francois, 1494?-1533, 法国讽剌作家, 幽默作家)
 rabia	rә'biә	n. (巴基斯坦、 印度等地冬末收获的) 早春作物
-rabic	'ræbik	a. 狂犬病的	[医] 狂犬病的, 咬病的
-rabid	'ræbid	a. 猛烈的, 热烈的, 急进的, 狂怒的, 偏激的, 疯狂的	[医] 狂犬病的, 咬病的
+rabic	'ræbik	a. 狂犬病的	[医] 狂犬病的, 咬病的
+rabid	'ræbid	a. 猛烈的, 热烈的, 急进的, 狂怒的, 偏激的, 疯狂的	[医] 狂犬病的, 咬病的
 rabidity	'ræbiditi	n. 猛烈, 热烈, 急进, 狂怒
 rabidly		狂暴地	偏激地
 rabidness	ræ'bɪdnəs	n. 猛烈顽固, 患狂犬病
-rabies	'reibi:z	n. 狂犬病	[医] 狂犬病, 咬病
+rabies	'reibi:z	n. 狂犬病	[医] 狂犬病, 咬病
 rabin		n. 拉宾（希伯来姓氏）
 rabot	'ræbәt	(用于大理石雕刻磨光的)一种硬木板
 rac		abbr. 英国皇家飞行俱乐部（Royal Aero Club）
@@ -4531,7 +4531,7 @@ renames	ˌri:ˈneɪmz	v. 给…重新取名, 改名( rename的第三人称单数
 renaming		v. 重命名（rename的ing形式）
 renamycin	,renә'maisin	(=lenamycin) 羊毛霉素
 renard	'renəd	n. 狐名；狐狸
-renardine	ri'nɑ:din	肾形(千里光)碱
+renardine	ri'nɑ:din	肾形(千里光)碱
 renascence	ri'næsns	n. 新生, 再生, 复活
 renascent	ri'næsnt	a. 再生的, 复活的
 renastacarcin	,renәstә'kɑ:sin	雷纳抗癌素

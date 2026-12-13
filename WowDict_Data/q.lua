@@ -780,7 +780,7 @@ quinn		n. 奎恩（姓氏）
 quinnat	'kwinæt	salmon [鱼]大鳞大麻哈鱼(亦作quinnat)
 quinoa	ki'nәuә	[植]奎奴亚藜(产于安第斯山脉地区, 印第安人种植, 食用其粟)
 quinobal	'kwinәbәl	司可巴比妥钠, 速可眠钠
-quinocarbonium	,kwinә'kɑ:bәniәm	醌碳
+quinocarbonium	,kwinә'kɑ:bәniәm	醌碳
 quinochloral	,kwinә'klɔ:rәl	奎宁合氯醛
 quinocycline	,kwinә'saiklin	醌环素
 quinogen	'kwinәdʒәn	醌精

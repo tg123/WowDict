@@ -2629,7 +2629,7 @@ oratrix	'ɔrətriks; 'ɔ:-	n. =oratress
 orature	'ɒrətʃər	n. 口头文学
 orb	ɒ:b	n. 球, 天体, 球状物	vt. 成圆形, 成球形
 orbed	ɔ:bd	a. 球状的, 圆形的
-orbenin	'ɔ:bәnin	甲氯苯异唑青霉素
+orbenin	'ɔ:bәnin	甲氯苯异唑青霉素
 orbfish	'ɔ:bfiʃ	圆白鲳
 orbic	'ɔ:bɪk	abbr. orbicular 圆的; 环状的; 完整的; orbicularis 轮匝肌
 orbicular	ɒ:'bikjulә	a. 圆的, 环状的, 完整的, 球形的	[医] 环状的, 轮匝状的
@@ -3804,7 +3804,7 @@ outdoorsy	,ajt'dɔ:zi	a. 户外的,适用于户外(活动者)的,爱好野外活
 outdraw	aut'drɔ:	比...更能吸引人
 outdrawn	,aut'drɔ:n	v. 比…更能吸引人( outdraw的过去分词 )
 outdrew	,aut'dru:	v. 比…更能吸引人( outdraw的过去式 )
-outdrill	'aut,dril	超钻
+outdrill	'aut,dril	超钻
 outdrink	aut'driŋk	vt.喝酒喝得比…多, 比…更会喝酒
 outdrive	aut'draiv	驾车快于, 驾车技术胜过
 outdrop	autˊdrɒp	n. [棒球] 界外
@@ -5377,38 +5377,38 @@ oxalophyte	ɔk'sælә,fait	酸生植物
 oxaluramide	,ɔksә'ljuræmaid	草尿酰胺, 氨基草酰脲
 oxaluria	,ɔksә'ljuәriә	草酸尿
 oxalyl	'ɔksәlil	草酰, 乙二酰
-oxalysine	,ɔksә'laisi:n	溶菌素
+oxalysine	,ɔksә'laisi:n	溶菌素
 oxamethane	ɔksә'meθein	草氨酸乙酯
 oxamicetin	ɔksә'maisitin	氧反菌素
 oxamide	'ɔksәmaid	草酰胺, 乙二酰二胺
 oxamoyl	'ɔksәmɔil	草氨酰, 氨基乙二酰
 oxamycin	,ɔksә'maisin	草霉素
-oxane	'ɔksein	[俗]烷, 氧丙环, 环氧乙烷
+oxane	'ɔksein	[俗]烷, 氧丙环, 环氧乙烷
 oxanilide	,ɔk'sænilaid	草酰替苯胺
 oxanthranol	ɔk'sænθrәnɔl	蒽二酚
 oxanthrone	ɔk'sænθrәun	(=oxanthrol)蒽酚酮
 oxapicene	ɔksә'pisi:n	并吡喃
 oxathiene	ɔk'sæθii:n	氧硫杂环己烯
-oxathietane	,ɔk'sæθiәtein	噻烷, 邻氧硫杂环丁烷
+oxathietane	,ɔk'sæθiәtein	噻烷, 邻氧硫杂环丁烷
 oxathiin	ɔksә'θiin	氧硫杂环己二烯
 oxatyl	'ɔksәtil	羧基
 oxazepan	,ɔksә'zepәn	去甲羟基安定, 舒宁
-oxazinone	ɔk'sæzinәun	嗪酮
-oxazinyl	ɔk'sæzinil	嗪基
-oxazole	'ɔksәzәul	唑, 1,3-氧氮杂茂
-oxazolidine	,ɔksә'zɔlidi:n	唑烷, 1,3-氧氮杂环戊烷
-oxazolidinyl	,ɔksә'zɔlidinil	唑烷基
-oxazolidone	ɔksә'zәulidәun	唑烷酮
-oxazoline	,ɔksæ'zɔlin	唑啉
-oxazolinyl	,ɔksә'zɔlinil	唑啉基
-oxazolone	ɔksә'zәulәun	唑酮
+oxazinone	ɔk'sæzinәun	嗪酮
+oxazinyl	ɔk'sæzinil	嗪基
+oxazole	'ɔksәzәul	唑, 1,3-氧氮杂茂
+oxazolidine	,ɔksә'zɔlidi:n	唑烷, 1,3-氧氮杂环戊烷
+oxazolidinyl	,ɔksә'zɔlidinil	唑烷基
+oxazolidone	ɔksә'zәulidәun	唑烷酮
+oxazoline	,ɔksæ'zɔlin	唑啉
+oxazolinyl	,ɔksә'zɔlinil	唑啉基
+oxazolone	ɔksә'zәulәun	唑酮
 oxblood	'ɒksblʌd	n. 无光泽的深红色, 棕红色
 oxbow	ˈɒksbəʊ	n. 牛轭U字形部分, U字形弯曲	a. 呈U字形弯曲的
 oxbridge	'ɔksbridʒ	n. 牛津和剑桥大学, 牛津或剑桥大学
 oxcart	'ɒkskɑ:t	n. 牛车
 oxcarts	ˈɔkskɑ:ts	n. 牛车( oxcart的复数形式 )
-oxdiazine	ɔksi'daiәzi:n	二嗪, 一氧二氮杂苯
-oxdiazole	,ɔksi'daiәzәul	二唑, 一氧二氮杂茂
+oxdiazine	ɔksi'daiәzi:n	二嗪, 一氧二氮杂苯
+oxdiazole	,ɔksi'daiәzәul	二唑, 一氧二氮杂茂
 oxdizer	'ɔksi,daizә	氧化剂
 oxen	'ɔksәn	牛, 公牛
 oxene	'ɔksi:n	环氧乙烯
@@ -5480,7 +5480,7 @@ oxomonocyanogen	,ɔksәmɔnә,sai'ænәdʒәn	一氧化一氰
 oxon	'ɔksɔn	(=Oxfordshire)牛津郡(英格兰中南部的一郡, 首府Oxford)
 oxonation	,ɔksәu'neiʃәn	羰化反应
 oxone	'ɔksәun	过硫酸氢钾制剂
-oxonio	ɔk'sәuniәu	氧(离子)
+oxonio	ɔk'sәuniәu	氧(离子)
 oxonite	'ɔksәnait	苦味酸的硝酸溶液
 oxoprolinase	ɔksәu'prәulineis	羟 脯氨酸酶
 oxotomycin	,ɔksәtәu'maisin	氧玉米霉素
@@ -5510,7 +5510,7 @@ oxyaustenite	,ɔksi'ɔstә,nait	氧化奥氏体
 oxyazide	,ɔksi'eizaid	羟叠氮化物
 oxybasiophitic	,ɔksi,beisiә'fitik	酸辉绿结构的
 oxybenzoic	,ɔksi,ben'zɔik	羟苯甲酸的
-oxybenzoxazole	,ɔksi,ben'zɔkәzәul	羟苯并唑
+oxybenzoxazole	,ɔksi,ben'zɔkәzәul	羟苯并唑
 oxybicillin	ɔksibi'silin	N, N'-二氧代乙二胺青霉素
 oxybiontic	ɔksibai'ɔntik	需氧的, 需氧生活的
 oxybiosis	'ɔksi'baiәsis	需氧生活现象

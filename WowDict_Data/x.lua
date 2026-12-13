@@ -111,7 +111,7 @@ xanthoxylone	,zæn'θɔksilәun	黄木素
 xanthydrol	'zænθidrɔl	(=9-hydroxyxanthene)吨氢醇, 9-羟基吨
 xanthyl	'zænθil	(=xanthenyl)吨基, 氧(杂)蒽基
 xanthyletin	,zænθә'li:tin	美洲花椒素
-xanthylium	,zæn'θiliәm	吨
+xanthylium	,zæn'θiliәm	吨
 xanthyrone	'zænθirәun	丙烯基吡喃酮
 xantorubin	,zæntә'ru:bin	血清黄色素
 xaser	'zeizә	n. 射线激射器

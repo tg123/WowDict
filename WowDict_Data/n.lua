@@ -331,7 +331,7 @@ naphthaquinone	,næfθәkwi'nәun	萘醌
 naphthathiourea	,næfθәθaiәu'juәriә	a-萘硫脲
 naphthazarin	næf'θæzərɪn	萘茜
 naphthazarine	næfθә'zeәri:n	萘茜, 5, 8-二羟基萘醌
-naphthazulenone	næfθә'zulinәun	萘酮
+naphthazulenone	næfθә'zulinәun	萘酮
 naphthein	'næfθiin, 'næp-	石脑油英
 naphthenate	'næfθәneit	环烷酸盐[脂]
 naphthenic	næf'θi:nik	环烷的, (脂)环烃的
@@ -363,7 +363,7 @@ naphthosultone	,næfθә'sʌltәun	萘-1, 8-磺内酯
 naphthothiazines	,næfθә'θaiәzi:n	三氮杂蒽
 naphthothiazoles	,næfθә'θaiәzәul	萘噻唑
 naphthoxanthene	,næfθә^'zænθi:n	苯并夹氧杂蒽
-naphthoxazine	,næf'θɔksәzi:n	吩嗪
+naphthoxazine	,næf'θɔksәzi:n	吩嗪
 naphthoyl	næfθ'wil	萘酰, 萘甲酰基
 naphthoyloxy	'næfθ,ɔilɔksi	萘甲酸基
 naphthylene	'næfθi,li:n	亚萘基, 萘撑
@@ -2787,7 +2787,7 @@ nitrolignin	,naitrәu'li^nin	硝化木素
 nitromagnesite	naɪtrəʊ'mæɡnesɪt	镁硝石
 nitromesitylene	,naitrә,mesi'tili:n	硝基-1,3,5-三甲苯
 nitronate	'naitrәneit	氮酸酯
-nitronium	ni'trәuniәm	硝离子
+nitronium	ni'trәuniәm	硝离子
 nitrophile	'naitrәfail	适氮植物, 喜氮植物
 nitrophilous	'naitrәfailәs	嗜氮的
 nitrophoska	,naitrәu'fɔskә	硝酸磷酸钾

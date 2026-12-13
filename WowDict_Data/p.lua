@@ -307,7 +307,7 @@ pagodas	pə'ɡəʊdəz	n. 塔, 宝塔( pagoda的复数形式 )
 pagodite	pә'^әudait	宝塔石(一种软质石料, 中国用于雕刻宝塔、偶像等)
 pah	pɑ:	interj. (表示轻蔑、憎恶或不快)呸, (表示轻蔑、憎恶或不快)哼	[医] 对氨基马尿酸
 pahl		n. (Pahl)人名；(英、德、西、瑞典)帕尔
-pahmi	'pɑ:mi	白
+pahmi	'pɑ:mi	白
 pahpoon	pɑ:'pu:n	闪光棉布
 pahutan	pә'hu:tɑ:n	菲律宾芒果
 pai		abbr. 个人事故保险（Personal Accident Insurance）
@@ -4372,7 +4372,7 @@ percipience	pә'sipiәns	n. 知觉, 洞察, 感知能力, 洞察力
 percipient	pә'sipiәnt	a. 知觉的, 有知觉的, 目光敏锐的, 观察深刻的	n. 知觉者, 鉴赏力, 心灵感应者
 percival	'pә:sivәl	n. 珀西瓦尔（男子名）
 percnosome	'pә:knә,sәum	深染粒
-percoid	'pә:kɔid	(鱼)鲈形类(Percomorphi)的(包括鲈, 翻车等)
+percoid	'pә:kɔid	(鱼)鲈形类(Percomorphi)的(包括鲈, 翻车等)
 percolate	'pә:kәleit	vt.vi. 滤, 滤过, 渗开, (使)渗透, (使)渗滤	n. 滤过液, 渗出液	vt. 用渗滤壶煮(咖啡)
 percolated	ˈpɜ:kəˌleɪtid	v. 滤( percolate的过去式和过去分词 ); 渗透; （思想等）渗透; 渗入
 percolates	ˈpɜ:kəˌleɪts	v. 滤( percolate的第三人称单数 ); 渗透; （思想等）渗透; 渗入
@@ -4681,7 +4681,7 @@ periphery	pә'rifәri	n. 外围, 边缘地区, 圆周	[医] 外周, 周围
 periphrase	'perifreiz	vt.vi. 迂回地说
 periphrases	pəˈrɪfrəsɪsiz	n. 拐弯抹角的说法, 迂回曲折的词句( periphrasis的名词复数 )
 periphrasis	pә'rifrәsis	n. 迂回说法, 折绕(语)
-periphrastic	.peri'fræstik	a. 委婉的, 迂回的, 冗长的	[医] 嗦话的, 赘语的
+periphrastic	.peri'fræstik	a. 委婉的, 迂回的, 冗长的	[医] 嗦话的, 赘语的
 periphyton	pә'rifitɔn	n. [生]固着生物, 水生附着生物
 peripileic	pә'ripiliik	(菌幕)盖缘层生的
 periplanatic	,periplә'nætik	全平面的
@@ -4722,7 +4722,7 @@ perishing	'periʃiŋ	a. 使人痛苦的, 致命的, 讨厌的, 糟糕的
 perishingly	'periʃiŋli	adv. 厉害地, 讨厌地
 perisigmoiditis	,peri,si^mɔi'daitis	乙状结肠周炎
 perisinusitis	,peri,sainә'saitis	窦周炎
-perisoxal	,peri'sɔksәl	苯基异唑基六氢吡啶乙醇
+perisoxal	,peri'sɔksәl	苯基异唑基六氢吡啶乙醇
 perispermatitis	,peri,spә:mә'taitis	精索周炎
 perisphere	'perisfiә	[美]正圆球
 perisplanchnitis	,perisplæŋk'naitis	内脏周炎
@@ -5593,7 +5593,7 @@ phalangal	fə'læŋɡəl	a. = phalangeal
 phalange	'fælændʒ	n. 指骨, 趾骨, 跗亚节, 雌蕊束
 phalanger	fә'lændʒә	n. 袋貂
 phalanges	fæ'lændʒi:z	phalanx 的复数
-phalangid	fә'lændʒid	长目的珠形动物
+phalangid	fә'lændʒid	长目的珠形动物
 phalangist	fə'lændʒist	n. (黎巴嫩的)右翼基督教民兵, 长枪党党员, 法朗吉党党员	a. 右翼基督教民兵的
 phalangister	fə'lændʒist	n. (黎巴嫩的)右翼基督教民兵, 长枪党党员, 法朗吉党党员	a. 右翼基督教民兵的
 phalansterian	,fælən'stiəri:ən	a. , n. phalanstery的变形
@@ -5866,11 +5866,11 @@ phenostal	'fi:nә,stæl	草酸二苯酯
 phenosulfazole	,fi:nә'sʌlfәzәul	酚磺胺噻唑
 phenothalin	'fi:nә,θælin	酚酞
 phenothiazinyl	,fi:nә'θaiәzinil	吩噻嗪基
-phenothioxin	,fi:nә,θai'ɔksin	吩噻
+phenothioxin	,fi:nә,θai'ɔksin	吩噻
 phenotype	'fi:nәtaip	n. 表现型, 有共同表现型的生物群体, 遗传环境互应结果	[医] 表型, 显型
 phenotypic	'fi:nә,tipik	[医] 表型的, 显型的
-phenoxarsine	fe'nɔksә:si:n	吩砒
-phenoxazine	fe'nɔksәzi:n	吩嗪
+phenoxarsine	fe'nɔksә:si:n	吩砒
+phenoxazine	fe'nɔksәzi:n	吩嗪
 phenoxetol	,fi'nɔksitɔl	苯氧基乙醇
 phenoxin	'fenɔksin	四氯化碳
 phenyl	'fenil	n. 苯基	[化] 苯基
@@ -6284,9 +6284,9 @@ phosphomolybdate	'fɔsfәu,mә'libdeit	磷钼酸盐
 phosphomutase	,fɔsfәu'mju:teis	磷酸变位酶, 转磷酸酶
 phosphonate	'fɔsfәuneit	膦酸盐, 膦酸酯
 phosphonation	,fɔsfәu'neiʃәn	磷酸化作用
-phosphonia	fɔs'fәuniә	磷杂
+phosphonia	fɔs'fәuniә	磷杂
 phosphonic	fɔs'fɔnik	a. 膦的, 膦酸的
-phosphonio	fɔs'fәuniәu	磷基
+phosphonio	fɔs'fәuniәu	磷基
 phosphonitrogen	,fɔsfә'naitrәdʒәn	磷氮肥
 phosphonitryl	,fɔsfә'naitril	磷氮基
 phosphonoacetone	,fɔsfәnә'æsitәun	二氧磷基丙酮
@@ -7172,7 +7172,7 @@ pica	'pikә	n. 异食癖, 鹊, 12点活字	[医] 异食癖, 异嗜癣
 picacho	pi'kɑ:tʃәu	[西]尖顶山
 picadillo	,pikә'dilәj	n. [烹]什锦肉糜(一种西班牙和拉丁美洲菜肴)
 picador	'pikәdɒ:	n. 骑马斗牛士, 能言善辩者, 机灵的人
-picamar	'pikәmә	丙基焦酚二甲醚
+picamar	'pikәmә	丙基焦酚二甲醚
 picaninny	'pikәnini	n. <英>< 贬> 黑人小孩, 澳大利亚土著小孩
 picara	'pi:kɑ:rɑ:	n. 女无赖, 女流氓
 picard		n. (Picard)人名；(法)皮卡尔；(英、德、葡)皮卡德	皮卡尔
@@ -7956,7 +7956,7 @@ pinolite	'pinә,lait	菱镁片岩
 pinomyricetin	,painәmi'risitin	松杨梅精, 松树杨梅色素
 pinon	'pɪnjən	n. 矮松, 矮松果
 pinone	'pinәun	蒎酮
-pinoquercetin	,pinә'kwә:sitin	西黄松黄酮, 6-甲基皮酮
+pinoquercetin	,pinә'kwә:sitin	西黄松黄酮, 6-甲基皮酮
 pinoresinol	pinә'resinɔl	松脂醇
 pinosome	'pinәsәm	胞饮泡, 吸液小体
 pinostrobin	pinә'strәubin	乔松酮
@@ -11014,7 +11014,7 @@ polythiaether	'pɔli,θaiә'i:θә	(=polythioether)聚硫醚, 多硫醚
 polythionate	'pɔli'θaiәneit	连多硫酸盐
 polythiourea	,pɔliθaiә'juәriә	聚硫脲
 polytocous	pә'litәkәs	a. 一次产多卵的, 多胎的, 一胎产多仔的
-polytomous	'pɒlɪtəʊməs	假羽状的, 多歧的
+polytomous	'pɒlɪtəʊməs	假羽状的, 多歧的
 polytomy	pә'litәmi	分成三分以上, 分成三分以上的状态
 polytonal	,pɔli'tәunәl	a. [音](具有或使用)多调的
 polytonalism	,pɔli'tәjnәlizәm	n. [音]( 作曲中的) 多调法, 多调理论
@@ -14690,7 +14690,7 @@ procurable	prәu'kjurәbl	a. 可得到的, 可实现的
 procuracies	prə'kjʊərəsɪ	n. 代理；代理权；检察院
 procuracy	'prɔkjurәsi	代理(权)
 procural	prә'kjuәrәl	n. 获得, 取得
-procuran	'prәukәrәn	碘化十碳铵, 碘化烃双铵, 碘化十甲
+procuran	'prәukәrәn	碘化十碳铵, 碘化烃双铵, 碘化十甲
 procurance	prә'kjuәrәns	n. 获得, 取得, 实现, 达成, 代理
 procuration	.prɒkju'reiʃәn	n. 获得, 拉皮条, 佣金, 代理	[经] 委任, 取得, 代理(权)
 procurator	'prɒkjureitә	n. 代理人, 行政长官, 检察官	[经] 代理人, 受托人
@@ -15353,7 +15353,7 @@ propensity	prә'pensәti	n. 倾向, 爱好, 习性
 propenyl	prә'penil	丙烯基
 propenylbenzene	prә,penil'benzi:n	丙烯基苯
 propepsin	prәu'pepsin	胃蛋白酶原
-propeptone	prәu'peptәun	半(蛋白), 前蛋白胨
+propeptone	prәu'peptәun	半(蛋白), 前蛋白胨
 proper	'prɒpә	a. 适当的, 固有的, 高尚的, 专属的	adv. 完全地, 彻底地
 proper adjective	ˈprɔpə ˈædʒiktiv	专有形容词
 proper energy		原能
@@ -15661,7 +15661,7 @@ prostacyclin	,prɔstә'saiklin	[化] 前列腺环素
 prostaglandin	,prɔstә'^lændin	[化] 前列腺素	[医] 前列腺素(分F,E,A,B四型)
 prostalia	,prә'steiliә	突出骨片(海绵)
 prostanoid	prә'stænɔid	前列腺素类(化合物)
-prostaphlin	prә'stæflin	苯甲异唑青霉素钠
+prostaphlin	prә'stæflin	苯甲异唑青霉素钠
 prostaptine	prә'stæptin	单孢菌多肽素
 prostate	'prɒsteit	a. 前列腺的	n. 前列腺
 prostate gland	ˈprɔsteit ɡlænd	前列腺
@@ -15969,7 +15969,7 @@ protopope	'prәjtәpәjp	n. [宗](东正教)(主教不在教区时管理教区�
 protoporcelain	,prәutә'pɔ:sәlin	n. 原始瓷器(指我国汉朝由陶器向瓷器过渡阶段的早期瓷器)
 protoprism	,prәutә'prizәm	原棱镜
 protoproduct	,prәutә'prɔdәkt	木材废料制的内燃机燃料
-protoproteose	,prәutә'prәutiәus	原
+protoproteose	,prәutә'prәutiәus	原
 protoptile	prәu'tɔptail	原始羽毛
 protopyramid	,prәutә'pirәmid	原棱锥, 初级棱锥体
 protoquartzite	,prәutәu'kwɔ:tsait	原石英岩, 石英质亚杂砂岩
@@ -17557,7 +17557,7 @@ puroclast	'pairәu,klɑ:st	[地质]火成碎屑
 purocondensation	,paiәrәu,kɔnden'seiʃәn	热缩作用
 puroconductivity	,paiәrәu,kɔndʌk'tiviti	高温导电性
 puroelectric	,paiәrәui'lektrik	a. 热电(学)的	n. 热电物质
-purogallic	,paiәrәu'^ælik	焦性的
+purogallic	,paiәrәu'^ælik	焦性的
 purognostics	,paiәrɔ^'nɔstiks	[pl. ](用吹管测定的)矿物性(如可熔性, 焰色等)
 purography	,paiә'rɔ^rәfi	烙画(法), 烫画(法), 裂解色谱法, 热谱法
 purolator	'pjuәrәleitә	滤油器
@@ -17625,7 +17625,7 @@ purpureous	pә'pjuәriәs	紫色的
 purpurescent	pә:pju'resnt	成紫色的
 purpuric	pә:'pjuәrik	a. 紫癜的	[医] 紫癜的
 purpurite	'pә:pju,rait	紫磷铁锰矿
-purpurogallin	,pә:pjurәu'^ælin	红紫精
+purpurogallin	,pә:pjurәu'^ælin	红紫精
 purpurogenone	,pә:pju'rɔdʒinәun	. 红紫精酮
 purpuromycin	,pә:pjurәu'maisin	绛红霉素
 purpuroxanthin	,pә:pjurәu'zænθin	红紫黄质
@@ -18117,7 +18117,7 @@ pyrazolidinyl	pi,ræzә'lidinil	吡唑烷基
 pyrazolidone	,pairæzә'lidәun	吡唑烷酮
 pyrazolidyl	pi,ræzә'lidil	吡唑烷基
 pyrazoline	pi'ræzәli:n	吡唑啉, 二氢化吡唑, 邻二氮杂环戊烯
-pyrazolinium	pirәzәu'liniәm	二氢化吡唑
+pyrazolinium	pirәzәu'liniәm	二氢化吡唑
 pyrazolinyl	pi,ræzә'linil	吡唑啉基
 pyrazolone	pi'ræzә,lәun	吡唑啉酮
 pyrazolyl	pi'ræzә,lil	吡唑基
@@ -18346,11 +18346,11 @@ pyroxyline	paiˊrɒksilin	n. 硝酸纤维素;绵火药
 pyrrhic	'pirik	n. 出征舞, 抑抑格	a. 出征舞的, 抑抑格的
 pyrrhocorid	pi'rɔkәrid	红蝽
 pyrrholite	'pirә,lait	钙块云母
-pyrrilium	pi'riliәm	吡喃化合物, 吡喃型化合物
+pyrrilium	pi'riliәm	吡喃化合物, 吡喃型化合物
 pyrrobutamine	,pirә'bju:tәmin	吡咯布他明(抗组胺药)
 pyrrodiazole	,pirә'daiәzɔl	三唑, 三氮杂茂
 pyrrolidine	pi'rәuli,di:n	吡咯烷, 氮杂戊环, 四氢化吡咯
-pyrrolidinium	,pirәli'diniәm	吡咯烷(盐)
+pyrrolidinium	,pirәli'diniәm	吡咯烷(盐)
 pyrrolidinyl	pirәu'lidi,nil	吡咯烷基
 pyrroline	pi'rɔlin	吡咯啉
 pyrrolinyl	pi'rәuli,nil	吡咯啉基, 氮(杂)环戊烯

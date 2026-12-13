@@ -162,6 +162,8 @@ def score(row):
 
 def clean_line(line):
     line = line.strip().replace("\t", " ").replace("\r", "")
+    # Private-use code points in ECDICT are lost glyphs from old sources.
+    line = re.sub("[\ue000-\uf8ff]", "", line)
     line = re.sub(r"\s+", " ", line)
     if len(line) > MAX_LINE_CHARS:
         cut = line.rfind("；", 0, MAX_LINE_CHARS)
@@ -185,7 +187,7 @@ def clean_defs(translation):
 
 
 def clean_phonetic(p):
-    p = p.strip().replace("\t", " ")
+    p = re.sub("[\ue000-\uf8ff]", "", p.strip().replace("\t", " "))
     return p if len(p) <= 40 else ""
 
 

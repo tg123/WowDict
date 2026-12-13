@@ -308,12 +308,12 @@ galjoen	^æl'ju:n	双帆鲈
 gall	gɒ:l	n. 胆汁, 五倍子, 苦味, 肿痛, 恼怒, 磨损处	vt. 烦恼, 屈辱, 磨伤	vi. 被磨伤
 gall-bladder	'ɡɔ:lbl'ædər	胆瓶
 gall-stone	'ɡɔ:lst'əʊn	n. 胆结石
-gallacetophenone	,^әlæksitәu'fi:nәun	没食子苯乙酮, 乙酰苯
+gallacetophenone	,^әlæksitәu'fi:nәun	没食子苯乙酮, 乙酰苯
 gallacher		n. (Gallacher)人名；(英)加拉赫
 gallagher		加拉格尔（人名）
-gallamide	'^ælәmaid	酰胺, 3, 4, 5-三羟基苯甲酰胺
+gallamide	'^ælәmaid	酰胺, 3, 4, 5-三羟基苯甲酰胺
 gallane	'^ælein	镓烷
-gallanol	'^ælәnɔl	酚, 3, 4, 5-三羟苯甲酰苯胺
+gallanol	'^ælәnɔl	酚, 3, 4, 5-三羟苯甲酰苯胺
 gallant	'gælәnt	a. 英勇的, 壮丽的, 华丽的
 gallanted	'gæl(ə)nt; gə'lænt	a. 英勇的, 勇敢的；华丽的；雄伟的	n. (Gallant)人名；(法)加朗；(英)加伦特
 gallanting	'gæl(ə)nt; gə'lænt	a. 英勇的, 勇敢的；华丽的；雄伟的	n. (Gallant)人名；(法)加朗；(英)加伦特
@@ -347,7 +347,7 @@ galliardise	'^æljәdi:z	n. 欢乐, 享乐
 galliass	'^æliæs	n. (十六,七世纪时行于地中海之)三桅军舰
 gallic	'gælik	a. 瘿的, 镓的
 gallice	'gælisi:	adv. 用法语
-gallicin	'^ælisin	没食子酸甲酯, 酸甲酯
+gallicin	'^ælisin	没食子酸甲酯, 酸甲酯
 gallicism	'gælisizm	n. 法国语风, 法语里的习惯用语
 gallicization	,ɡælisai'zeiʃən; -si'z-	n. Gallicize, gallicize的变形
 gallicize	'gælisaiz	v. 使法国化, 成法国风格, 带法国语法
@@ -362,7 +362,7 @@ gallinacean	,^æli'neiʃәn	n. 鹑鸡类的鸟
 gallinaceous	.gæli'neiʃәs	a. 鸡形目的, 鸡的	[医] 似家禽的, 鹑鸡类的
 galling	'gɒ:liŋ	a. 擦伤人的, 擦痛人的, 使烦恼的, 使焦躁的, 难堪的	[机] 擦伤
 gallinipper	'gælinipә	n. 咬人的昆虫, 大蚊子
-gallinol	'^ælinɔl	酚, N-3, 4, 5-三羟苯基苯胺
+gallinol	'^ælinɔl	酚, N-3, 4, 5-三羟苯基苯胺
 gallinule	'gælinju:l	n. 秧鸡, 黑水鸡
 galliot	'^æliәt	n. 带帆的小型两排桨船
 gallipoli	ɡə'lipəli	n. 加利波利；盖利博卢半岛（属土耳其）
@@ -381,10 +381,10 @@ gallnut	'gɒ:lnʌt	n. 没食子, 五倍子
 gallo	gæləu	a. 法国的
 gallo-roman	,^ælәj'rәjmәn	n. 高卢罗马人[语]	a. 高卢罗马人[语]的
 gallo-romance	'ɡələʊr'əmæns	n.& adj. 高卢罗曼语（的）
-gallobromol	^ælәu'brәumɔl	二溴酸
-gallocyanin	^ælәu'saiәnin	(=gallocyanine)氰宁, 花青
-galloflavin	^ælәu'flævin	黄素
-galloformin	^ælәu'fɔ:min	三甲酸甘油脂
+gallobromol	^ælәu'brәumɔl	二溴酸
+gallocyanin	^ælәu'saiәnin	(=gallocyanine)氰宁, 花青
+galloflavin	^ælәu'flævin	黄素
+galloformin	^ælәu'fɔ:min	三甲酸甘油脂
 galloglass	'^ælәu,^læs	n. (=gallowglass)武装随员, 保镖
 gallon	'gælәn	n. 加仑	[医] 加仑
 gallonage	'^ælәnidʒ	n. 加仑量, 加仑数
@@ -399,15 +399,15 @@ galloped	ˈɡæləpt	v. （使马）飞奔, 奔驰( gallop的过去式和过去�
 galloper	'^ælәpә	n. 骑马疾驰的人, 飞跑的马, 传令官, 轻野炮, 轻便炮车
 galloping	'^ælәpiŋ	[计] 跃步地	[化] 驰振
 gallops	ˈɡæləps	n. （马等）奔驰, 骑马奔驰( gallop的名词复数 )	v. （使马）飞奔, 奔驰( gallop的第三人称单数 ); 快速做[说]某事
-gallotannin	^ælәu'tænin	没食子丹宁, 丹宁
+gallotannin	^ælәu'tænin	没食子丹宁, 丹宁
 gallow	'ɡælәu	vt. 恐吓；使害怕
 galloway	'gælәwei	n. 盖勒韦马(苏格兰产)
 gallowglass	'^ælәu,^læs	n. 武装随员, 保镖
 gallows	'gælәuz	n. 绞架, 绞刑	[法] 绞刑架, 绞台, 绞刑
 gallows-ripe	'^ælәjzraip	a. 即将受绞刑的, 应判处绞刑的	[法] 应处绞刑的
 gallowses	'^ælәuzәz	n. (裤子)的背带, 吊带
-galloxanthin	,^ælә'zænθin	黄质, 鸡视网膜黄素
-galloyl	'^ælɔil	酰, 3, 4, 5-三羟苯甲酰
+galloxanthin	,^ælә'zænθin	黄质, 鸡视网膜黄素
+galloyl	'^ælɔil	酰, 3, 4, 5-三羟苯甲酰
 galls	gɔ:lz	v. 使…擦痛( gall的第三人称单数 ); 擦伤; 烦扰; 侮辱
 gallsickness	'^ɔ:lsiknis	牛胆病
 gallstone	'^ɔ:lstәun	n. 胆结石	[医] 胆石
@@ -880,7 +880,7 @@ garreting	'ɡæretɪŋ	碎石片嵌缝, 填塞石缝
 garrets	ˈgærɪts	n. 顶楼, 阁楼( garret的复数形式 )
 garrett	'^ærәt	n. 加勒特（男子名）
 garri	'^ɑ:,ri:	n. 加里(非洲尼日利亚人的主食,用木薯粉制成)[土著语]
-garrick	'^ærik	灰吕
+garrick	'^ærik	灰吕
 garrigue	^ɑ:'ri:^	<法>n.=garigue
 garrison	'gærisn	n. 守备队, 驻军, 要塞	vt. 守备, 派兵驻守
 garrisoned	ˈɡærisnd	v. 卫戍部队守备( garrison的过去式和过去分词 ); 派部队驻防
@@ -2107,7 +2107,7 @@ gerald	'dʒerәld	n. 杰拉尔德（男子名, 义为勇敢的战士）
 gerald ford		n. 杰拉尔德·福特（美国第38任总统）
 geraldine	'dʒerәldi:n, -dain	n. 杰拉尔丁（女子名）
 gerallol	'dʒerәlɔl	[商]香茅醇和香叶醇混合物
-geramine	'dʒerәmin	洁尔灭, 氯化烷
+geramine	'dʒerәmin	洁尔灭, 氯化烷
 geramorphism	,dʒerә'mɔ:fizәm	早老形象
 geranene	'dʒerәni:n	香叶烯
 geranium	dʒi'reiniәm	n. 老鹳草属植物, 天竺葵	[化] 老鹳草
@@ -3510,7 +3510,7 @@ globulimeter	,^lɔbju'limitә	血细胞计算器, 血球计算器
 globulin	'glɒbjulin	n. 球蛋白	[化] 球蛋白
 globulite	'^lɔbju,lait	[地质]球雏晶
 globulol	'^lɔbjulɔl	兰桉醇
-globulose	'^lɔbjulәus	球蛋白
+globulose	'^lɔbjulәus	球蛋白
 globulous	'^lɔbjulәs	a. (=globular)球状的, 球形的
 glochid	'^lɔkid	钩毛, 倒刺毛
 glochideous	^lәu'kidiәs	具钩毛的, 具倒刺毛的
@@ -4264,7 +4264,7 @@ gobble	'gɒbl	n. 火鸡叫声	vt. 狼吞虎咽	vi. 贪食, 咯咯叫
 gobbled	ˈgɔbəld	v. 狼吞虎咽地吃( gobble的过去式和过去分词 ); （火鸡）咯咯地叫; 赶快吃; 很快耗掉（尤指金钱）
 gobbledegook	ˈgɒbldigu:k	n. 冗长的官样文章, 冗繁而难解的文字或语言
 gobbledygook	'gɒbldi.guk	n. 官样文章
-gobblefish	'^ɔblfiʃ	短吻丝
+gobblefish	'^ɔblfiʃ	短吻丝
 gobbler	'gɒblә	n. 雄火鸡
 gobblers	gɒblə	n. 雄火鸡；狼吞虎咽的人
 gobbles	ˈgɔbəlz	v. 狼吞虎咽地吃( gobble的第三人称单数 ); （火鸡）咯咯地叫; 赶快吃; 很快耗掉（尤指金钱）

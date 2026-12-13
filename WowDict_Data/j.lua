@@ -364,7 +364,6 @@ jargonelle	dʒɑ:gә'nel	n. 早熟梨
 jargonic	dʒɑ:'ɡɔnik	a. jargon的变形
 jargoning	'dʒɑːg(ə)n	n. 行话, 术语；黄锆石
 jargonistic	,dʒɑ:ɡə'nistik	a. jargon的变形
-jargonization	dʒɑ:ɡənaɪ'zeɪʃn	
 jargonize	'dʒɑ:^әnaiz	vi.vt. 讲难懂的话, 写难懂的文章
 jargoon	dʒɑ:'^u:n	n. 特殊用语,行话,使用专门术语的话,[矿]烟色红锆石,黄锆石
 jarhead	'dʒɑ:hed	n. <美><俚>海军陆战队士兵
@@ -1035,7 +1034,7 @@ joco	d'ʒəʊkəʊ	abbr. jocose 诙谐的
 jocose	dʒә'kәus	a. 开玩笑的, 诙谐的, 戏谑的
 jocosely	d'ʒəʊkəʊslɪ	adv. 说玩笑地, 诙谐地
 jocosity	dʒәu'kɒsәti	n. 开玩笑, 诙谐, 戏谑
-jocu	'dʒәukju	鲈
+jocu	'dʒәukju	鲈
 jocular	'dʒɒkjulә	a. 诙谐的
 jocularity	,dʒɔkju'læriti	n. 诙谐, 幽默
 jocularly	'dʒɔkjuləli	adv. 打趣地; 滑稽地

@@ -208,7 +208,7 @@ validation	.væli'deiʃәn	n. 批准, 确认	[计] 证实, 检验
 validator	'vɑlɪˌdeɪtə	n. 验证器
 validity	vә'liditi	n. 有效性, 正确性	[计] 有效性
 validly	'vælidli	adv. 有根据地, 正当地, 有效验地
-validol	'vælidɔl	(=menthyl valerate)戊酸酯
+validol	'vælidɔl	(=menthyl valerate)戊酸酯
 valinemia	,væli'ni:miә	缬氨酸血症
 valise	vә'li:z, -li:s	n. 旅行袋, 小旅行皮包, 兵士的背囊
 valises	vəˈli:siz	n. <美>旅行小皮包, 旅行袋( valise的复数形式 )
@@ -1584,7 +1584,7 @@ vibrostand	'vaibrәstænd	振动(试验)台
 vibrotactile	,vaibrә'tæktail	a. [生理]震动触觉的
 vibrotaxis	,vaibrә'tæksis	振动趋性
 vibrotechnique	,vaibrәtek'ni:k	振动技术
-viburnitol	vai'bә:nitɔl	荚醇, L-栎醇, 环已五醇
+viburnitol	vai'bә:nitɔl	荚醇, L-栎醇, 环已五醇
 viburnum	vai'bә:nәm	n. 荚莲
 vic	vik	n. 飞机V字队形编队
 vicar	'vikә	n. 教区牧师, 教堂主持, 代理人	[法] 代表, 代理牧师, 代理主教

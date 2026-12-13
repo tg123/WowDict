@@ -271,7 +271,7 @@ lactamidine	,lækt'æmidi:n	乳脒
 lactamine	læk'tæmin	丙氨酸
 lactamize	'læktæmaiz	内酰胺化
 lactanilide	,lækt'ænәlaid	N-乳酰苯胺
-lactarazulene	,læktәrә'zju:li:n	乳菇素
+lactarazulene	,læktәrә'zju:li:n	乳菇素
 lactarioid	læk'tæri,ɔid	乳菇状的
 lactaroviolin	,læktәrә'vaiәlin	乳菇紫素
 lactary	'læktәri	a. 奶的, 奶似的	n. 牛奶房
@@ -1363,7 +1363,7 @@ last-mentioned	'lɑ:st'menʃәnd	a. (列举时)最后提到的
 last-minute	'lɑ:st'minit;'læst-	a. 最后的, 紧急关头的
 lastacross	'lɑ:stә'krɔs;'læst-	n. 最后穿过马路(或铁道)游戏(一种危险的儿童游戏)
 lastage	'læsteɪdʒ	n. （船的）货舱
-lastanox	'læstәnɔks	六丁基二锡烷
+lastanox	'læstәnɔks	六丁基二锡烷
 lastblock	ˊlaːstˊblɒk	上一块
 laster	'lɑ:stә(r);'læstә(r)	n. 持久之人；上鞋楦的人
 lastex	'læsteks	n. 橡皮松紧线
@@ -2693,7 +2693,7 @@ lenience	'li:njәns.-si	n. 仁慈；宽厚
 leniency	'li:njәnsi	n. 宽大, 温和, 慈悲为怀	[法] 宽大, 宽恕, 仁慈
 lenient	'li:njәnt	a. 宽大的, 温和的, 慈悲为怀的	[法] 宽大的, 仁慈的
 leniently		adv. 温和地；宽大地
-lenigallol	'leni^әlɔl	焦酚三乙酸酯
+lenigallol	'leni^әlɔl	焦酚三乙酸酯
 lenin	'lenin	n. 列宁（俄国无产阶级革命领袖）
 leningrad	'lenin^ræd, -^rɑ:d	n. 列宁格勒(前苏联西北部港市)
 leninism	'leninizm	n. 列宁主义
@@ -4111,7 +4111,7 @@ lindelofidine	lindәlәu'fidi:n	长柱琉璃草定
 linden	'lindәn	n. 椴, 菩提树	[医] 椴树(菩提树)
 lindens	ˈlindənz	n. 菩提树( linden的复数形式 )
 linderane	'lindәrein	钓樟素
-linderazulene	lindәrә'zuli:n	钓樟
+linderazulene	lindәrә'zuli:n	钓樟
 linderene	'lindәrәn	钓樟烯
 lindi		n. (Lindi)人名；(意)林迪	林迪
 lindisfarne		林迪斯法恩（Lindisfarne, 地名）
@@ -6597,7 +6597,7 @@ lupomania	,lu:pә'meiniә	狂犬病
 lupous	'lu:pәs	a. 狼疮性的
 lupton		n. (Lupton)人名；(英)勒普顿
 lupulin	'lju:pjulin	蛇麻素,啤酒花苦味素
-lupuline	'lju:pju,lain	(=lupulinous)果状的
+lupuline	'lju:pju,lain	(=lupulinous)果状的
 lupulus	'lu:pjulәs	蛇麻花, 啤酒花
 lupus	'lu:pәs	n. 狼疮, 豺狼座	[医] 狼疮
 lurch	lә:tʃ	n. 惨败, 倾斜, 挫折, 举步蹒跚, 徘徊	vi. 惨败, 倾斜, 徘徊	vt. 击败

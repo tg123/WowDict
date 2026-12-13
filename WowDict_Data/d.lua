@@ -3229,7 +3229,7 @@ denials	diˈnaiəlz	n. 否认( denial的复数形式 ); 否定; 拒绝; 拒绝�
 denickel	di'nikәl	除镍
 denicotinize	di:'nikәtinaiz	vt. 除去尼古丁
 denied		v. 拒绝；拒签（deny的过去式）
-denier	di'naiә	n. 否认者, 法国往昔银币, 一小笔钱	[化] 旦尼尔; 旦; (曾用)
+denier	di'naiә	n. 否认者, 法国往昔银币, 一小笔钱	[化] 旦尼尔; 旦; (曾用)
 denieroscope	'deniәrә,skәup	纤度试验仪, 细度试验仪
 denies	diˈnaiz	v. 拒绝( deny的第三人称单数 ); 拒绝承认; 拒绝…占有; 否认知情
 denigrate	'denigreit	vt. 使变黑, 玷污, 诋毁
@@ -3896,7 +3896,7 @@ dermatoglyphic	,də:mətə'ɡlifik	皮纹的
 dermatoglyphics	,dә:mәtә'^lifiks	肤纹学, 皮纹学
 dermatoid	'dә:mәtɔid	a. 皮状的, 皮样的
 dermatokoniosis	,dә:mәtә,kәuni'әusis	(=dermatoconiosis) 皮肤尘病
-dermatol	'dә:mәtɔl	酸铋
+dermatol	'dә:mәtɔl	酸铋
 dermatologic	,d\\\\:mәtә'lɔdʒik	a. 皮肤病学
 dermatological		a. 皮肤病学
 dermatologist	.dә:mә'tɒlәdʒist	n. 皮肤学者, 皮肤科医生	[医] 皮肤病学家, 皮肤科医师
@@ -5384,7 +5384,7 @@ diazenediyl	daiә'zenәdiil	二氢亚烯基
 diazenyl	daiә'zenil	二氮烯基
 diazepam	daiә'zepәm	[化] 地西泮; 安定
 diazepine	,daiә'zepi:n	二氮杂草
-diazepinone	,daiә'zepi:nәun	二氮杂酮
+diazepinone	,daiә'zepi:nәun	二氮杂酮
 diazete	'daiәzi:t	二氮杂环丁二烯
 diazetine	daiә'zeti:n	二氮杂环丁烯
 diazido	'daiәzi:dәu	二叠氮基
@@ -6199,7 +6199,7 @@ dimness	'dimnis	n. 微暗, 不清楚
 dimolecular	,daimәu'lekjulә	双分子的
 dimonoecious	,daimә'ni:siәs	雌花雄花两性花同株
 dimorph	'dɑimɔ:f	n. (同质)二形之一
-dimorphantis	dai'mɔ:fәntis	木
+dimorphantis	dai'mɔ:fәntis	木
 dimorphemic	,dɑimɔ:'fi:mik	a. [语](含)双词素的
 dimorphic	dɑi'mɔ:fik	a. 双晶的, 同时具有两种特性的, 二形的, 二态的	[化] 双晶的
 dimorphism	dai'mɒ:fizәm	n. 同种二形, 二态性	[化] 双型; 双晶现象
@@ -6479,7 +6479,7 @@ dipleg	'diple^	浸入管
 diplegia	dai'pli:dʒiә	n. 双侧瘫痪	[医] 两侧瘫, 双瘫
 diplegic	-dʒik	a. 对瘫的, 两侧瘫痪的
 dipleiadadiene	dai'pliәdә,daii:n	双环庚并萘
-dipleiapentalene	dai,pliә'pentәli:n	并
+dipleiapentalene	dai,pliә'pentәli:n	并
 dipleurogenesis	dai,plu:rә'dʒenәsis	n. 高等动物身体之左右对称
 diplex	'daipleks	a. 双重通信的, 双重的	[电] 双讯
 diplexing	'daipleksiŋ	双工发送设备, 双工接受设备

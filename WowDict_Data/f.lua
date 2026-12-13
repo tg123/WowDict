@@ -5011,7 +5011,7 @@ fluosolids	,flu:ә'sɔlidz	流(态)化
 fluostannate	fluә'stæneit	氟锡酸盐
 fluotantalate	fluә'tæntәleit	氟钽酸盐
 fluotitanate	fluә'taitәneit	氟钛酸盐
-fluoxetine	flʊaksətən	[医]氟西汀：抗抑郁药, C17H18F3NO
+fluoxetine	flʊaksətən	[医]氟西汀：抗抑郁药, C17H18F3NO
 fluoxymesterone	flu,ɔksi'mestәrәun	氟羚甲基睾丸素
 fluozirconate	fluә'zә:kәneit	氟锆酸盐
 flurosion	fluә'rәuʒәn	河流侵蚀(作用)
@@ -6472,7 +6472,7 @@ forte-piano	,pɔ:tipi:'ænəu	a. & adv. [音乐]强即转弱的(地)
 forted	fɔːt	n. 堡垒；要塞；（美）边界贸易站	vt. 设要塞保卫	vi. 构筑要塞	n. (Fort)人名；(法)福尔；(德、英、西、葡、匈)福特
 fortepiano	fɔ:tipi'ænәj	n. (18世纪末流行的)钢琴
 fortes	ˈfɔ:tisiz	n. 特长, 专长, 强项( forte的复数形式 ); 强音( fortis的复数形式 )
-fortescue	'fɔ:tә,skju:	澳洲鳞
+fortescue	'fɔ:tә,skju:	澳洲鳞
 forth	fɒ:θ	adv. 往前, 以后, 向外
 forthcoming	'fɒ:θ'kʌmɑŋ	a. 即将来临的	n. 来临
 forthfaring	'fɔ:θ'feәriŋ	出发, 启程
@@ -7820,7 +7820,7 @@ fructifying	ˈfrʌktəˌfaɪŋ	v. 结果实( fructify的现在分词 ); 使结�
 fructigenin	'frʌktә,dʒinin	果镰刀菌素
 fructivorous	frʌk'tivәrәs	a. 吃果实为生的
 fructohexokinase	,frʌktә,heksә'kineis	果己糖激酶
-fructone	'frʌktәun	乙酸乙基甲基二茂烷酯(商品名)
+fructone	'frʌktәun	乙酸乙基甲基二茂烷酯(商品名)
 fructosaccharase	,frʌktә'sækәreis	果糖苷酶
 fructosamine	,frʌktә'sæmi:n	果糖胺
 fructosan	'frʌktә,sæn	n. 聚果糖, 聚左旋糖

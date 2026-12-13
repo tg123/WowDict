@@ -2264,7 +2264,7 @@ in range with		和...并列
 in rank		排成一行,排成一列
 in rapid sequence		接二连三地,纷至沓来
 in rapid succession		接二连三,接连不断地
-in re	in'ri:, -'ri	prep. = re
+in re	in'ri:, -'ri	prep. = re
 in real earnest		认真地
 in real time		实时的；及时的；立即
 in reality		实际上, 事实上
@@ -7190,7 +7190,7 @@ isocycloheximide	,aisәu,saiklәu'heksimaid	异环己酰亚胺
 isodarlingianine	,aisәu,dɑ:'lindʒiәni:n	甲基苯基丁二烯基吡咯烷基乙醇
 isodecane	,aisәu'dekein	异癸烷, 2-甲基壬烷
 isodecanol	,aisәu'dekәnɔl	异癸醇
-isodecarine	,aisәu'dekәri:n	甲氧基苯并二唑菲啶酚
+isodecarine	,aisәu'dekәri:n	甲氧基苯并二唑菲啶酚
 isodef	'aisә,def	等少量百分率线
 isodense	'aisә,dens	等密度曲线
 isodensitometer	,aisәu,densi'tɔmitә	等密度计
@@ -7238,7 +7238,7 @@ isoformate	,aisәu'fɔ:meit	异构重整产物
 isofuranodienone	,aisәu,furәnәu'daiinәun	二氢三甲基环癸并呋喃酮
 isogabaculine	,aisәu,^æbә'kjuli:n	氨基环己二烯甲酸
 isogal	'aisә,^æl	等重力线, (重力)等伽线
-isogalloflarin	,aisәu,^ælәu'flærin	异黄素
+isogalloflarin	,aisәu,^ælәu'flærin	异黄素
 isogam	'aisә,^æm	等重(力)线, 等磁场强度线
 isogamic	,aisә'^æmik	同形接合的
 isogams	'aisә,^æmz	等重力线, 重力等差线
@@ -7280,7 +7280,7 @@ isohyle	'aisә,hail	森林线, 森林区划线
 isohypocytosis	,aisә,haipәsai'tәusis	等比例白细胞减少
 isohypse	'aisә,haips	等高线
 isoikete	,aisәu'aikit	等适居性
-isoimerubrine	,aisәu,imә'ru:bri:n	四甲氧基并异喹啉酮
+isoimerubrine	,aisәu,imә'ru:bri:n	四甲氧基并异喹啉酮
 isoimmunization	,aisәu,imjunai'zeiʃәn	同种免疫
 isoimperatorin	,aisәu,impә'rætәrin	异前胡醚
 isoindolyl	,aisәu'indɔlil	异氮(杂)茚基
@@ -7378,7 +7378,7 @@ isonival	,aisәu'naivәl	等雪量的
 isonomalis	,aisәu'nɔmәlis	磁力等差线
 isonomy	ai'sɔnәmi	n. 法律平等, 法律面前人人平等, 政治权利平等
 isonopinone	,aisәu'nɔpinәun	二甲基双环庚酮
-isonorcedrenol	,aisәu,nɔ:'sedrinɔl	六氢三甲基亚甲酚
+isonorcedrenol	,aisәu,nɔ:'sedrinɔl	六氢三甲基亚甲酚
 isonordrimenone	,aisәu'nɔ:'drimәnәun	六氢四甲基萘酮
 isonorin	,aisәu'nɔ:rin	异丙基去甲肾上腺素
 isonoruron	,aisәu'nɔ:rәrɔn	异草完隆
@@ -7610,10 +7610,10 @@ isovols	'aisәvɔlz	等容线, 等容积线
 isovolumetric	,aisәu,vɔlju'metrik	等容的, 定容的
 isowarping	,aisәu'wɔ:piŋ	等挠曲线
 isoxanthopterin	,aisәuzæn'θɔptәrin	异黄蝶呤
-isoxathion	ai,sɔksә'θaiәn	[有化]异唑磷
-isoxazole	ai'sɔksә,zәul	异唑
-isoxazolone	,aisɔksә'zәulәun	异唑酮
-isoxazolyl	ai'sɔksә,zɔlil	异唑基, 1.2-氧氮杂茂
+isoxathion	ai,sɔksә'θaiәn	[有化]异唑磷
+isoxazole	ai'sɔksә,zәul	异唑
+isoxazolone	,aisɔksә'zәulәun	异唑酮
+isoxazolyl	ai'sɔksә,zɔlil	异唑基, 1.2-氧氮杂茂
 isoxime	ai'sɔksi:m	异肟
 isoxylitone	,aisә'ksailitәun	异木酮
 isozeaxanthin	,aisәu,zi:'zænθin	异玉米黄素
