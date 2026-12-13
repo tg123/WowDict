@@ -152,12 +152,33 @@ local function build(panel)
 
     heading(T.OPT_PACKS)
     local source, target = ns.SourceLanguage(), ns.TargetLanguage()
+    -- One row per dictionary: "英 → 汉（ECDICT）". The two WoW name packs
+    -- (source index + target names) form one row; reverse packs show their
+    -- real direction.
+    local rows, wowRow = {}, nil
     for _, p in ipairs(ns.Packs.ForPair(source, target)) do
-        -- Named after its data source (X-WowDict-Credit), then its role and languages.
-        local text = (p.credit or p.id) .. " · " .. (T.PACK_KINDS[p.kind] or p.kind)
-        place(checkbox(panel, text, function() return not db().disabledPacks[p.id] end,
-            function(v) ns.SetPackEnabled(p.id, v) end), 32)
-        if p.levels then
+        if p.kind == "wow-index" or p.kind == "wow-names" then
+            if not wowRow then
+                wowRow = { ids = {}, from = source, to = target, credit = T.WOW_DATA }
+                rows[#rows + 1] = wowRow
+            end
+            wowRow.ids[#wowRow.ids + 1] = p.id
+        else
+            local reverse = p.kind == "reverse"
+            rows[#rows + 1] = {
+                ids = { p.id }, pack = p, from = reverse and target or source, to = reverse and source or target,
+                credit = p.credit or p.id,
+            }
+        end
+    end
+    for _, row in ipairs(rows) do
+        local text = T.PACK_ROW:format(ns.Locale.ShortName(row.from), ns.Locale.ShortName(row.to), row.credit)
+        place(checkbox(panel, text, function() return not db().disabledPacks[row.ids[1]] end,
+            function(v)
+                for _, id in ipairs(row.ids) do ns.SetPackEnabled(id, v) end
+            end), 32)
+        local p = row.pack
+        if p and p.levels then
             local s = slider(panel, 1, p.levels, function() return ns.PackLevel(p.id) end,
                 function(v) ns.SetPackLevel(p.id, v) end, function(v) return T.OPT_LEVEL:format(v) end)
             s:SetPoint("TOPLEFT", 62, y - 4)

@@ -38,10 +38,19 @@ local NAMES = {
 }
 NAMES.esMX = NAMES.esES
 
+-- Short language names for dictionary rows ("英 → 汉").
+local SHORT_CODES = { "EN", "DE", "ES", "MX", "FR", "IT", "KO", "PT", "RU", "ZH", "TW" }
+local SHORT = {
+    zhCN = { "英", "德", "西", "西(墨)", "法", "意", "韩", "葡", "俄", "汉", "繁" },
+    zhTW = { "英", "德", "西", "西(墨)", "法", "義", "韓", "葡", "俄", "簡", "繁" },
+    koKR = { "영", "독", "스", "스(멕)", "프", "이", "한", "포", "러", "중(간)", "중(번)" },
+}
+
 local S = {}
 Locale.STRINGS = S
 
 S.enUS = {
+    PACK_ROW = "%s → %s (%s)", WOW_DATA = "WoW game data",
     NOT_FOUND = "Not in dictionary", COINED = "WoW word", LEARNED = "WoW", GLOSSARY = "WoW",
     KINDS = { n = "NPC", i = "Item", s = "Spell", z = "Zone", f = "Faction", w = "WoW" },
     LEVEL = "Lv%d",
@@ -55,14 +64,13 @@ S.enUS = {
     OPT_PACKS = "Dictionaries", OPT_LEVEL = "Difficulty: level %d and up", OPT_SOURCES = "Text sources",
     SOURCE_NAMES = { tooltip = "Tooltips", quest = "Quest and gossip text", chat = "Chat",
                      nameplate = "Nameplates", ui = "Other UI text", reader = "Reader window" },
-    PACK_KINDS = { general = "dictionary", names = "WoW names", reverse = "reverse lookup", glossary = "WoW glossary",
-                   ["wow-index"] = "WoW names (source)", ["wow-names"] = "WoW names (translations)" },
     LOOKUP_TITLE = "WowDict dictionary", LOOKUP_HINT = "Type a word, or a translation to search backwards",
     NO_RESULTS = "No results",
     OPT_GAMEPAD = "Gamepad: bind \"Pin\" and \"Reader: next/previous word\" under Key Bindings > AddOns > WowDict.",
 }
 
 S.zhCN = {
+    PACK_ROW = "%s → %s（%s）", WOW_DATA = "魔兽游戏数据",
     NOT_FOUND = "词典中未收录", COINED = "WoW 造词", LEARNED = "WoW 译名", GLOSSARY = "WoW",
     KINDS = { n = "NPC", i = "物品", s = "法术", z = "地区", f = "阵营", w = "WoW" },
     LEVEL = "难度%d",
@@ -76,14 +84,13 @@ S.zhCN = {
     OPT_PACKS = "已安装词典", OPT_LEVEL = "难度：%d 级及以上", OPT_SOURCES = "取词来源",
     SOURCE_NAMES = { tooltip = "提示框", quest = "任务与对话", chat = "聊天窗口",
                      nameplate = "姓名板", ui = "其他界面文字", reader = "阅读窗口" },
-    PACK_KINDS = { general = "词典", names = "魔兽名称", reverse = "反查", glossary = "魔兽术语",
-                   ["wow-index"] = "魔兽名称（原文）", ["wow-names"] = "魔兽名称（译名）" },
     LOOKUP_TITLE = "WowDict 查词", LOOKUP_HINT = "输入单词，或输入译文反查",
     NO_RESULTS = "没有结果",
     OPT_GAMEPAD = "手柄：在 按键设置 > 插件 > WowDict 中绑定“固定文字”和“下一个/上一个单词”。",
 }
 
 S.zhTW = {
+    PACK_ROW = "%s → %s（%s）", WOW_DATA = "魔獸遊戲資料",
     NOT_FOUND = "詞典中未收錄", COINED = "WoW 造詞", LEARNED = "WoW 譯名", GLOSSARY = "WoW",
     KINDS = { n = "NPC", i = "物品", s = "法術", z = "地區", f = "陣營", w = "WoW" },
     LEVEL = "難度%d",
@@ -97,14 +104,13 @@ S.zhTW = {
     OPT_PACKS = "已安裝詞典", OPT_LEVEL = "難度：%d 級以上", OPT_SOURCES = "取詞來源",
     SOURCE_NAMES = { tooltip = "提示框", quest = "任務與對話", chat = "聊天視窗",
                      nameplate = "名條", ui = "其他介面文字", reader = "閱讀視窗" },
-    PACK_KINDS = { general = "詞典", names = "魔獸名稱", reverse = "反查", glossary = "魔獸術語",
-                   ["wow-index"] = "魔獸名稱（原文）", ["wow-names"] = "魔獸名稱（譯名）" },
     LOOKUP_TITLE = "WowDict 查詞", LOOKUP_HINT = "輸入單字，或輸入譯文反查",
     NO_RESULTS = "沒有結果",
     OPT_GAMEPAD = "手把：在 按鍵設定 > 插件 > WowDict 中綁定「固定文字」和「下一個/上一個單字」。",
 }
 
 S.deDE = {
+    PACK_ROW = "%s → %s (%s)", WOW_DATA = "WoW-Spieldaten",
     NOT_FOUND = "Nicht im Wörterbuch", COINED = "WoW-Wort", LEARNED = "WoW", GLOSSARY = "WoW",
     KINDS = { n = "NPC", i = "Gegenstand", s = "Zauber", z = "Gebiet", f = "Fraktion", w = "WoW" },
     LEVEL = "Stufe %d",
@@ -118,14 +124,13 @@ S.deDE = {
     OPT_PACKS = "Wörterbücher", OPT_LEVEL = "Schwierigkeit: ab Stufe %d", OPT_SOURCES = "Textquellen",
     SOURCE_NAMES = { tooltip = "Tooltips", quest = "Quest- und Gesprächstext", chat = "Chat",
                      nameplate = "Namensplaketten", ui = "Andere Oberflächentexte", reader = "Lesefenster" },
-    PACK_KINDS = { general = "Wörterbuch", names = "WoW-Namen", reverse = "Rückwärtssuche", glossary = "WoW-Glossar",
-                   ["wow-index"] = "WoW-Namen (Quelle)", ["wow-names"] = "WoW-Namen (Übersetzungen)" },
     LOOKUP_TITLE = "WowDict-Wörterbuch", LOOKUP_HINT = "Wort eingeben oder Übersetzung rückwärts suchen",
     NO_RESULTS = "Keine Treffer",
     OPT_GAMEPAD = "Gamepad: \"Anheften\" und \"Lesefenster: nächstes/vorheriges Wort\" unter Tastenbelegung > AddOns > WowDict belegen.",
 }
 
 S.frFR = {
+    PACK_ROW = "%s → %s (%s)", WOW_DATA = "données du jeu WoW",
     NOT_FOUND = "Absent du dictionnaire", COINED = "Mot de WoW", LEARNED = "WoW", GLOSSARY = "WoW",
     KINDS = { n = "PNJ", i = "Objet", s = "Sort", z = "Zone", f = "Faction", w = "WoW" },
     LEVEL = "Niv. %d",
@@ -139,14 +144,13 @@ S.frFR = {
     OPT_PACKS = "Dictionnaires", OPT_LEVEL = "Difficulté : niveau %d et plus", OPT_SOURCES = "Sources de texte",
     SOURCE_NAMES = { tooltip = "Infobulles", quest = "Quêtes et dialogues", chat = "Discussion",
                      nameplate = "Barres de nom", ui = "Autres textes de l'interface", reader = "Fenêtre de lecture" },
-    PACK_KINDS = { general = "dictionnaire", names = "noms de WoW", reverse = "recherche inverse", glossary = "glossaire WoW",
-                   ["wow-index"] = "noms de WoW (source)", ["wow-names"] = "noms de WoW (traductions)" },
     LOOKUP_TITLE = "Dictionnaire WowDict", LOOKUP_HINT = "Saisissez un mot, ou une traduction pour chercher à l'envers",
     NO_RESULTS = "Aucun résultat",
     OPT_GAMEPAD = "Manette : associez « Épingler » et « Lecture : mot suivant/précédent » dans Raccourcis > AddOns > WowDict.",
 }
 
 S.esES = {
+    PACK_ROW = "%s → %s (%s)", WOW_DATA = "datos del juego WoW",
     NOT_FOUND = "No está en el diccionario", COINED = "Palabra de WoW", LEARNED = "WoW", GLOSSARY = "WoW",
     KINDS = { n = "PNJ", i = "Objeto", s = "Hechizo", z = "Zona", f = "Facción", w = "WoW" },
     LEVEL = "Niv. %d",
@@ -160,8 +164,6 @@ S.esES = {
     OPT_PACKS = "Diccionarios", OPT_LEVEL = "Dificultad: nivel %d o más", OPT_SOURCES = "Fuentes de texto",
     SOURCE_NAMES = { tooltip = "Tooltips", quest = "Misiones y diálogos", chat = "Chat",
                      nameplate = "Placas de nombre", ui = "Otros textos de la interfaz", reader = "Ventana de lectura" },
-    PACK_KINDS = { general = "diccionario", names = "nombres de WoW", reverse = "búsqueda inversa", glossary = "glosario de WoW",
-                   ["wow-index"] = "nombres de WoW (origen)", ["wow-names"] = "nombres de WoW (traducciones)" },
     LOOKUP_TITLE = "Diccionario WowDict", LOOKUP_HINT = "Escribe una palabra, o una traducción para buscar al revés",
     NO_RESULTS = "Sin resultados",
     OPT_GAMEPAD = "Mando: asigna \"Fijar\" y \"Lectura: palabra siguiente/anterior\" en Asignación de teclas > Accesorios > WowDict.",
@@ -169,6 +171,7 @@ S.esES = {
 S.esMX = S.esES
 
 S.itIT = {
+    PACK_ROW = "%s → %s (%s)", WOW_DATA = "dati di gioco WoW",
     NOT_FOUND = "Non presente nel dizionario", COINED = "Parola di WoW", LEARNED = "WoW", GLOSSARY = "WoW",
     KINDS = { n = "PNG", i = "Oggetto", s = "Incantesimo", z = "Zona", f = "Fazione", w = "WoW" },
     LEVEL = "Liv. %d",
@@ -182,14 +185,13 @@ S.itIT = {
     OPT_PACKS = "Dizionari", OPT_LEVEL = "Difficoltà: livello %d e superiori", OPT_SOURCES = "Fonti di testo",
     SOURCE_NAMES = { tooltip = "Tooltip", quest = "Missioni e dialoghi", chat = "Chat",
                      nameplate = "Barre del nome", ui = "Altri testi dell'interfaccia", reader = "Finestra di lettura" },
-    PACK_KINDS = { general = "dizionario", names = "nomi di WoW", reverse = "ricerca inversa", glossary = "glossario di WoW",
-                   ["wow-index"] = "nomi di WoW (origine)", ["wow-names"] = "nomi di WoW (traduzioni)" },
     LOOKUP_TITLE = "Dizionario WowDict", LOOKUP_HINT = "Scrivi una parola, o una traduzione per cercare al contrario",
     NO_RESULTS = "Nessun risultato",
     OPT_GAMEPAD = "Controller: assegna \"Fissa\" e \"Lettura: parola successiva/precedente\" in Comandi > AddOn > WowDict.",
 }
 
 S.ptBR = {
+    PACK_ROW = "%s → %s (%s)", WOW_DATA = "dados do jogo WoW",
     NOT_FOUND = "Não está no dicionário", COINED = "Palavra de WoW", LEARNED = "WoW", GLOSSARY = "WoW",
     KINDS = { n = "PNJ", i = "Item", s = "Feitiço", z = "Zona", f = "Facção", w = "WoW" },
     LEVEL = "Nív. %d",
@@ -203,14 +205,13 @@ S.ptBR = {
     OPT_PACKS = "Dicionários", OPT_LEVEL = "Dificuldade: nível %d ou mais", OPT_SOURCES = "Fontes de texto",
     SOURCE_NAMES = { tooltip = "Dicas", quest = "Missões e diálogos", chat = "Bate-papo",
                      nameplate = "Placas de nome", ui = "Outros textos da interface", reader = "Janela de leitura" },
-    PACK_KINDS = { general = "dicionário", names = "nomes de WoW", reverse = "busca reversa", glossary = "glossário de WoW",
-                   ["wow-index"] = "nomes de WoW (origem)", ["wow-names"] = "nomes de WoW (traduções)" },
     LOOKUP_TITLE = "Dicionário WowDict", LOOKUP_HINT = "Digite uma palavra, ou uma tradução para buscar ao contrário",
     NO_RESULTS = "Nenhum resultado",
     OPT_GAMEPAD = "Controle: atribua \"Fixar\" e \"Leitura: próxima/anterior palavra\" em Teclas de atalho > AddOns > WowDict.",
 }
 
 S.ruRU = {
+    PACK_ROW = "%s → %s (%s)", WOW_DATA = "игровые данные WoW",
     NOT_FOUND = "Нет в словаре", COINED = "Слово WoW", LEARNED = "WoW", GLOSSARY = "WoW",
     KINDS = { n = "НИП", i = "Предмет", s = "Заклинание", z = "Зона", f = "Фракция", w = "WoW" },
     LEVEL = "Ур. %d",
@@ -224,14 +225,13 @@ S.ruRU = {
     OPT_PACKS = "Словари", OPT_LEVEL = "Сложность: уровень %d и выше", OPT_SOURCES = "Источники текста",
     SOURCE_NAMES = { tooltip = "Подсказки", quest = "Задания и диалоги", chat = "Чат",
                      nameplate = "Индикаторы здоровья", ui = "Прочий текст интерфейса", reader = "Окно чтения" },
-    PACK_KINDS = { general = "словарь", names = "названия WoW", reverse = "обратный поиск", glossary = "глоссарий WoW",
-                   ["wow-index"] = "названия WoW (оригинал)", ["wow-names"] = "названия WoW (переводы)" },
     LOOKUP_TITLE = "Словарь WowDict", LOOKUP_HINT = "Введите слово или перевод для обратного поиска",
     NO_RESULTS = "Ничего не найдено",
     OPT_GAMEPAD = "Геймпад: назначьте «Закрепить» и «Чтение: следующее/предыдущее слово» в Назначении клавиш > Модификации > WowDict.",
 }
 
 S.koKR = {
+    PACK_ROW = "%s → %s (%s)", WOW_DATA = "WoW 게임 데이터",
     NOT_FOUND = "사전에 없음", COINED = "WoW 고유어", LEARNED = "WoW", GLOSSARY = "WoW",
     KINDS = { n = "NPC", i = "아이템", s = "주문", z = "지역", f = "진영", w = "WoW" },
     LEVEL = "난이도 %d",
@@ -245,8 +245,6 @@ S.koKR = {
     OPT_PACKS = "사전", OPT_LEVEL = "난이도: %d 이상", OPT_SOURCES = "텍스트 출처",
     SOURCE_NAMES = { tooltip = "툴팁", quest = "퀘스트 및 대화", chat = "대화창",
                      nameplate = "이름표", ui = "기타 인터페이스 텍스트", reader = "읽기 창" },
-    PACK_KINDS = { general = "사전", names = "WoW 이름", reverse = "역검색", glossary = "WoW 용어집",
-                   ["wow-index"] = "WoW 이름 (원문)", ["wow-names"] = "WoW 이름 (번역)" },
     LOOKUP_TITLE = "WowDict 사전", LOOKUP_HINT = "단어를 입력하거나, 번역어로 역검색",
     NO_RESULTS = "결과 없음",
     OPT_GAMEPAD = "게임패드: 단축키 설정 > 애드온 > WowDict에서 \"고정\"과 \"읽기: 다음/이전 단어\"를 지정하세요.",
@@ -266,6 +264,15 @@ end
 -- Name of a language in the current interface language.
 function Locale.LanguageName(locale)
     local names = NAMES[current] or NAMES.enUS
+    for i, l in ipairs(Locale.ALL) do
+        if l == locale then return names[i] end
+    end
+    return locale
+end
+
+-- Short language name for dictionary rows, in the interface language.
+function Locale.ShortName(locale)
+    local names = SHORT[current] or SHORT_CODES
     for i, l in ipairs(Locale.ALL) do
         if l == locale then return names[i] end
     end

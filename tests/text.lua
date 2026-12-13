@@ -68,6 +68,10 @@ T.test("locale: every interface language has every string", function()
     end
     L.Set("deDE")
     T.eq(L.LanguageName("zhCN"), "Vereinfachtes Chinesisch")
+    L.Set("zhCN")
+    T.eq(ns.T.PACK_ROW:format(L.ShortName("enUS"), L.ShortName("zhCN"), "ECDICT"), "英 → 汉（ECDICT）")
+    L.Set("enUS")
+    T.eq(ns.T.PACK_ROW:format(L.ShortName("deDE"), L.ShortName("koKR"), "Wiktionary"), "DE → KO (Wiktionary)")
     L.Set("enUS")
 end)
 
