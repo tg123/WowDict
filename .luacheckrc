@@ -2,7 +2,7 @@ std = "lua51"
 max_line_length = 140
 
 exclude_files = {
-    "WowDict_Data/**",
+    "WowDict_*_*/**",
     "tools/.cache/**",
     ".release/**",
 }
@@ -30,6 +30,7 @@ read_globals = {
     "GetTime",
     "DEFAULT_CHAT_FRAME",
     "GetCursorPosition",
+    "GetLocale",
     "GetMouseFoci",
     "GetMouseFocus",
     "InCombatLockdown",

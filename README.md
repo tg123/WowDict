@@ -1,57 +1,67 @@
 # WowDict
 
-屏幕取词 for World of Warcraft — hold **Alt** and hover any English word in the UI to see its Chinese definition, like 金山词霸.
+屏幕取词 for World of Warcraft — hold **Alt** and hover any word in the UI to see its translation, like 金山词霸. Built first for English → Chinese, with a plug-in dictionary system for other language pairs.
 
 Works on every current client from one package: Retail, WoW Forever (including the gamepad UI), Classic Era / Anniversary and the Classic progression realms.
 
 ## Features
 
 - Word under the cursor in tooltips, quest and gossip text, chat, nameplates and the rest of the UI.
-- Phrases ("look forward to") and whole names ("Molten Core") are matched before single words.
-- Inflections are reduced to the dictionary form (wolves → wolf, stopped → stop, went → go).
-- Unknown glued WoW names are split into known words (Thistlefur → thistle + fur).
-- About 210k entries from [ECDICT](https://github.com/skywind3000/ECDICT), plus a WoW glossary with official zhCN names (Stormwind → 暴风城, aggro → 仇恨).
-- Bundled Chinese font (subset of Noto Sans SC with IPA from Noto Sans), since English clients cannot render Chinese. Chat and settings stay in English for the same reason.
-- Read-only and taint-free: WowDict uses its own popup and never modifies Blizzard or secure frames.
+- **WoW words vs. English words**: official Chinese names for ~280k items, spells, NPCs, zones and factions (taken from the game's own enUS/zhCN data), translations of WoW-only words learned from those names (Nightsaber → 夜刃豹), and a "WoW 造词" tag on words that are not real English.
+- **Tooltip panel**: a small panel beside tooltips lists the WoW names and WoW-only words they contain, with no hovering needed (works with the gamepad too).
+- Phrases ("look forward to") and whole names ("Thunder Bluff") are matched before single words; inflections are reduced (wolves → wolf, went → go); unknown glued words are split (Thistlefur → thistle + fur).
+- ~210k-entry general English–Chinese dictionary from [ECDICT](https://github.com/skywind3000/ECDICT).
+- Read-only and taint-free: WowDict uses its own popup and panels and never modifies Blizzard or secure frames.
 
 ## Usage
 
 | | |
 |---|---|
-| Hold Alt + hover | Show the definition of the word under the cursor |
+| Hold Alt + hover | Show the translation of the word under the cursor |
 | `/wd` | Open settings |
 | `/wd mod alt\|ctrl\|shift\|none` | Lookup key (`none` = hover only) |
+| `/wd panel on\|off` | WoW names beside tooltips |
 | `/wd source tooltip\|quest\|chat\|nameplate\|ui\|reader on\|off` | Toggle text sources |
-| `/wd lookup <word>` | Look up a word in chat |
+| `/wd lookup <word>` | Look up a word (shown in the popup) |
 | `/wd pin` | Copy the current tooltip into the reader window |
-
-Tooltips disappear when the mouse leaves their owner, so bind **Pin** (Key Bindings → AddOns → WowDict) to copy the tooltip into the reader, where every word can be hovered.
+| `/wd packs` | List installed dictionaries |
 
 ### Gamepad (WoW Forever)
 
-The gamepad UI has no mouse cursor. Bind **Pin**, **Next word** and **Previous word** to controller buttons: Pin copies the visible tooltip (or the selected element's text) into the reader, and Next/Previous step through its words with the definition shown below.
+Bind **Pin**, **Next word** and **Previous word** to controller buttons (Key Bindings → AddOns → WowDict): Pin copies the visible tooltip (or the selected element's text) into the reader, and Next/Previous step through its words.
 
-## Layout
+## Dictionary packs
 
-| Path | |
+Dictionaries are separate load-on-demand addons that declare their language pair in the TOC:
+
+```
+## X-WowDict-Pack: general | names
+## X-WowDict-Source: enUS      (language of the game text, default: client locale)
+## X-WowDict-Target: zhCN      (language of the translations)
+## X-WowDict-Priority: 10      (lower is consulted and shown first)
+```
+
+WowDict finds installed packs, picks the target language (Chinese if installed, else the first available; selectable in settings), and loads only matching packs. The popup, panels and settings switch to the target language's UI strings and font (`WowDict/Locale.lua`); chat messages stay English because chat fonts cannot render every script.
+
+| Pack | |
 |---|---|
-| `WowDict/` | The addon (hover engine, lookup, UI, settings) |
-| `WowDict_Data/` | Load-on-demand dictionary, generated (~12 MB). Loaded a few seconds after login, or on first lookup |
-| `tools/build_dict.py` | Regenerates `WowDict_Data` from ECDICT |
-| `tools/build_font.py` | Regenerates `WowDict/Fonts/WowDict.ttf` (run after build_dict) |
-| `ci/`, `tests/` | Offline test harness with WoW API stubs |
+| `WowDict_enUS_zhCN` | General English → Chinese (ECDICT), ~12 MB |
+| `WowDict_WoW_enUS_zhCN` | Official WoW names, learned WoW words and a hand-written glossary, ~12 MB |
+
+Data files register their buckets with `local B = WowDict.Pack(...)`; glossaries with `WowDict.AddGlossary(..., { ... })`.
 
 ## Development
 
 ```sh
 luajit ci/run.lua          # or lua5.1 ci/run.lua; optional name filter as first argument
 luacheck .
-python3 tools/build_dict.py  # downloads ecdict.csv into tools/.cache/ (or pass --csv)
+python3 tools/build_dict.py                     # ECDICT -> WowDict_enUS_zhCN (downloads ecdict.csv)
+python3 tools/build_wow.py [--source enUS --target zhCN]   # game data (wago.tools) -> WowDict_WoW_<source>_<target>
 uv run --with fonttools tools/build_font.py --font NotoSansSC[wght].ttf --latin NotoSans[wdth,wght].ttf
 ```
 
-Releases are built by the BigWigs packager from `v*` tags; `.pkgmeta` moves both addon folders to the zip root.
+`build_font.py` subsets the Chinese font to the characters used by every `*_zhCN` pack, so run it after the other two. Releases are built by the BigWigs packager from `v*` tags; `.pkgmeta` moves the addon and both packs to the zip root.
 
 ## License
 
-MIT. Dictionary data from ECDICT (MIT) — see LICENSE. The bundled font is derived from Noto Sans SC and Noto Sans, SIL Open Font License 1.1 — see `WowDict/Fonts/OFL.txt`.
+MIT. Dictionary data from ECDICT (MIT) — see LICENSE. WoW names are Blizzard Entertainment's game data. The bundled font is derived from Noto Sans SC and Noto Sans, SIL Open Font License 1.1 — see `WowDict/Fonts/OFL.txt`.

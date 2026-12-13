@@ -1,14 +1,28 @@
 local T = ...
 local Dict = T.ns.Dict
 
+local GENERAL = {
+    go = "go\tgəʊ\tv. 去\tn. 尝试\n",
+    we = "went\t@go\n",
+    wo = "wolf\twʊlf\tn. 狼\n",
+    lo = "look\tlʊk\tv. 看\nlook forward to\t\t期望, 盼望\n",
+    fo = "forward\t\tadv. 向前\n",
+    fr = "frost\t\tn. 霜\n",
+    sh = "shadow\t\tn. 阴影\n",
+    sa = "saber\t\tn. 军刀\n",
+    yo = "young\t\tadj. 年轻的\n",
+    st = "strength\t\tn. 力量\n",
+}
+local NAMES = {
+    ni = "nightsaber\t夜刃豹\tn\tw\n",
+    yo = "young nightsaber\t幼年夜刃豹\tn\t\n",
+    te = "teldrassil\t泰达希尔\tz\tw\n",
+    th = "thistlefur\t蓟皮\tw\tw\n",
+    st = "strength\t力量\ts\t\n",
+}
+
 local function fixture()
-    Dict.Reset()
-    T.ns.AddBucket("go", "go\tgəʊ\tv. 去\tn. 尝试\n")
-    T.ns.AddBucket("we", "went\t@go\n")
-    T.ns.AddBucket("wo", "wolf\twʊlf\tn. 狼\n")
-    T.ns.AddBucket("lo", "look\tlʊk\tv. 看\nlook forward to\t\t期望, 盼望\n")
-    T.ns.AddBucket("fo", "forward\t\tadv. 向前\n")
-    T.ns.AddBucket("fr", "frost\t\tn. 霜\n")
+    T.fixture(GENERAL, NAMES)
 end
 
 T.test("dict: exact, redirect and lemma lookups", function()
@@ -19,14 +33,31 @@ T.test("dict: exact, redirect and lemma lookups", function()
     T.eq(e.defs[2], "n. 尝试")
 
     local w = Dict.Get("went")
-    T.eq(w.key, "go")
-    T.eq(w.from, "went")
+    T.eq(w.lemma, "go")
+    T.eq(w.defs[1], "v. 去")
 
     local l = Dict.LookupWord("Wolves,")
     T.eq(l.key, "wolf")
     T.eq(l.form, "wolves")
     T.eq(l.defs[1], "n. 狼")
     T.eq(Dict.LookupWord("zzzz"), nil)
+end)
+
+T.test("dict: names packs add official names and WoW coinage flags", function()
+    fixture()
+    local n = Dict.LookupWord("Nightsabers")
+    T.eq(n.official, "夜刃豹")
+    T.eq(n.officialKind, "n")
+    T.eq(n.coined, true)
+    local s = Dict.Get("strength")
+    T.eq(s.official, "力量")
+    T.eq(s.coined, nil, "real English word")
+    T.eq(s.defs[1], "n. 力量", "general definition merged from the other pack")
+    T.eq(Dict.Get("thistlefur").wowWord, "蓟皮", "learned word")
+    local e, i, j = Dict.LookupAt({ "Young", "Nightsaber", "slain" }, 2)
+    T.eq(e.official, "幼年夜刃豹")
+    T.eq(i, 1)
+    T.eq(j, 2)
 end)
 
 T.test("dict: hyphenated words fall back to their parts", function()
@@ -52,8 +83,6 @@ end)
 
 T.test("dict: unknown glued words split into two known parts", function()
     fixture()
-    T.ns.AddBucket("sh", "shadow\t\tn. 阴影\n")
-    T.ns.AddBucket("sa", "saber\t\tn. 军刀\n")
     local e, i, j = Dict.LookupAt({ "Young", "Shadowsabers" }, 2)
     T.ok(e and e.compound, "compound")
     T.eq(e.key, "shadow + sabers")
@@ -64,11 +93,11 @@ T.test("dict: unknown glued words split into two known parts", function()
     T.eq(Dict.LookupCompound("Shadow-saber"), nil, "only plain letters")
     local text = T.ns.UI.FormatEntry(e, "Shadowsabers")
     T.contains(text, "shadow: n. 阴影")
-    T.contains(text, "sabers: （WoW）", "glossary meaning first")
+    T.contains(text, "sabers: n. 军刀")
 end)
 
-T.test("dict: glossary entries work without the data addon", function()
-    Dict.Reset()
+T.test("dict: glossary entries", function()
+    fixture()
     local e = Dict.LookupWord("Murlocs")
     T.eq(e.wow, "鱼人")
     T.eq(#e.defs, 0)
@@ -77,13 +106,25 @@ T.test("dict: glossary entries work without the data addon", function()
     T.eq(Dict.LookupPhrase("Molten"), nil, "single words are not phrases")
 end)
 
-T.test("dict: load reports a missing data addon", function()
-    Dict.Reset()
-    local saved = T.Stub.loadAddOn
-    T.Stub.loadAddOn = function() return false, "DISABLED" end
-    local ok, reason = Dict.Load()
-    T.Stub.loadAddOn = saved
-    T.eq(ok, false)
-    T.eq(reason, "DISABLED")
-    Dict.Reset()
+T.test("dict: only packs for the active language pair are used", function()
+    fixture()
+    T.ns.Packs.Register({ id = "T_de", kind = "general", source = "deDE", target = "zhCN", priority = 1 })
+    T.ns.Pack("T_de")("wo", "wolf\t\tde-wolf\n")
+    T.ns.Packs.Activate("enUS", "zhCN")
+    T.eq(Dict.Get("wolf").defs[1], "n. 狼")
+    T.ns.Packs.Activate("deDE", "zhCN")
+    T.eq(Dict.Get("wolf").defs[1], "de-wolf")
+    local targets = T.ns.Packs.Targets("enUS")
+    T.eq(#targets, 1)
+    T.eq(targets[1], "zhCN")
+end)
+
+T.test("dict: names format with priority order", function()
+    fixture()
+    local text = T.ns.UI.FormatEntry(Dict.LookupWord("Nightsaber"), "Nightsaber")
+    T.contains(text, "[" .. T.ns.T.COINED .. "]")
+    T.contains(text, "夜刃豹")
+    local s = T.ns.UI.FormatEntry(Dict.Get("strength"), "Strength")
+    T.contains(s, "[" .. T.ns.T.ENGLISH .. "]")
+    T.contains(s, "n. 力量")
 end)

@@ -224,6 +224,26 @@ function Sources.CollectText(frame)
     return table.concat(parts, "\n")
 end
 
+-- Plain text of a tooltip's lines (left and right columns separately).
+function Sources.TooltipLines(tip)
+    local out = {}
+    if not tip or forbidden(tip) or not tip:IsShown() then return out end
+    local name = safeName(tip)
+    if not name or not tip.NumLines then return out end
+    for i = 1, tip:NumLines() do
+        for _, side in ipairs({ "TextLeft", "TextRight" }) do
+            local fs = _G[name .. side .. i]
+            if fs and fs:IsShown() then
+                local t = fs:GetText()
+                if type(t) == "string" and not Hit.IsSecret(t) and t ~= "" then
+                    out[#out + 1] = Hit.StripEscapes(t)
+                end
+            end
+        end
+    end
+    return out
+end
+
 -- Text of a tooltip's lines, left and right columns.
 function Sources.TooltipText(tip)
     if not tip or forbidden(tip) or not tip:IsShown() then return nil end

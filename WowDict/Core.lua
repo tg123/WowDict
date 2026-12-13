@@ -1,17 +1,17 @@
 local ADDON, ns = ...
 
 -- Entry point: saved settings, the hover driver, slash commands and key
--- binding handlers. Exposed as the global WowDict for WowDict_Data and
+-- binding handlers. Exposed as the global WowDict for dictionary packs and
 -- Bindings.xml.
 _G.WowDict = ns
 
 local Dict, Sources, UI, Gamepad = ns.Dict, ns.Sources, ns.UI, ns.Gamepad
 
--- Chat and Blizzard UI fonts on English clients cannot render Chinese, so
--- messages are English; Chinese only appears in the popup (bundled font).
+-- Chat fonts cannot render every script, so chat messages are English;
+-- translations and the settings use the display language (Locale.lua).
 local L = {
-    NOT_FOUND = "Not in dictionary",
-    LOAD_FAILED = "Could not load the dictionary WowDict_Data (%s). Enable it in the AddOns list.",
+    LOAD_FAILED = "Could not load dictionary %s (%s). Enable it in the AddOns list.",
+    NO_PACKS = "No dictionary installed for %s. Install a WowDict dictionary pack (e.g. WowDict_enUS_zhCN).",
     ENABLED = "Word lookup enabled",
     DISABLED = "Word lookup disabled",
     MODIFIER = "Lookup key: %s",
@@ -23,8 +23,10 @@ local L = {
         "/wd on | off - enable/disable word lookup",
         "/wd mod alt | ctrl | shift | none - lookup key (none = hover only)",
         "/wd source tooltip|quest|chat|nameplate|ui|reader on|off",
+        "/wd panel on | off - WoW names next to tooltips",
         "/wd lookup <word> - look up a word (shown in the popup)",
         "/wd pin - copy the current tooltip into the reader window",
+        "/wd packs - list installed dictionaries",
         "/wd debug - report what is under the mouse after 3 seconds",
     },
 }
@@ -35,12 +37,16 @@ ns.DEFAULTS = {
     modifier = "ALT",
     phonetic = true,
     preload = true,
+    tooltipPanel = true,
     maxLines = 4,
+    source = "AUTO", -- language of the game text; AUTO = client locale
+    target = "AUTO", -- translation language; AUTO = zhCN if installed, else first available
     sources = { tooltip = true, quest = true, chat = true, nameplate = true, ui = true, reader = true },
 }
 
 ns.SOURCE_NAMES = { "tooltip", "quest", "chat", "nameplate", "ui", "reader" }
 ns.MODIFIERS = { "ALT", "CTRL", "SHIFT", "NONE" }
+ns.PREFERRED_TARGET = "zhCN"
 
 local function copyDefaults(dst, src)
     for k, v in pairs(src) do
@@ -67,14 +73,51 @@ function ns.IsModifierDown(mod)
     return IsAltKeyDown()
 end
 
-local loadWarned = false
-function ns.EnsureDict()
-    local ok, reason = Dict.Load()
-    if not ok and not loadWarned then
-        loadWarned = true
-        ns.Print(L.LOAD_FAILED:format(tostring(reason)))
+-- Language pair ---------------------------------------------------------------
+
+function ns.SourceLanguage()
+    local s = ns.db and ns.db.source
+    if not s or s == "AUTO" then s = GetLocale and GetLocale() or "enUS" end
+    if s == "enGB" then s = "enUS" end
+    return s
+end
+
+function ns.TargetLanguage()
+    local t = ns.db and ns.db.target
+    local targets = ns.Packs.Targets(ns.SourceLanguage())
+    if t and t ~= "AUTO" then return t end
+    for _, x in ipairs(targets) do
+        if x == ns.PREFERRED_TARGET then return x end
     end
-    return ok
+    return targets[1] or ns.PREFERRED_TARGET
+end
+
+-- Applies the display language right away; packs load in EnsureDict.
+function ns.ApplyLanguage()
+    ns.Packs.Discover()
+    Dict.SetSource(ns.SourceLanguage())
+    ns.Locale.Set(ns.TargetLanguage())
+end
+
+local activated, warned = false, false
+function ns.EnsureDict()
+    if activated then return Dict.IsLoaded() end
+    activated = true
+    local source, target = ns.SourceLanguage(), ns.TargetLanguage()
+    local active, failed = ns.Packs.Activate(source, target)
+    if not warned then
+        warned = true
+        for id, reason in pairs(failed) do ns.Print(L.LOAD_FAILED:format(id, tostring(reason))) end
+        if #active == 0 and not next(failed) then
+            ns.Print(L.NO_PACKS:format(source .. " -> " .. target))
+        end
+    end
+    return #active > 0
+end
+
+-- For tests and language switches.
+function ns.ResetDict()
+    activated, warned = false, false
 end
 
 -- Lookup for a hit from Sources.FindAt. Returns popup text or nil.
@@ -139,7 +182,7 @@ local function onUpdate(_, dt)
     local sig = tostring(hit.fontString) .. "\0" .. hit.line .. "\0" .. hit.index
     local text = lastText
     if sig ~= lastSig then
-        if not ns.EnsureDict() and not ns.Glossary then return end
+        if not ns.EnsureDict() then return end
         local okText, described = pcall(ns.DescribeHit, hit, db)
         if not okText or not described then
             stopHover()
@@ -236,6 +279,8 @@ local function debugReport()
     ns.Print(("enabled=%s modifier=%s altDown=%s gamepadUI=%s dictLoaded=%s"):format(
         tostring(db.enabled), tostring(db.modifier), tostring(IsAltKeyDown()),
         tostring(Gamepad.IsGamepadUI()), tostring(Dict.IsLoaded())))
+    ns.Print("font=" .. tostring((UI.GetFont():GetFont())) .. " popupFont="
+        .. tostring(WowDictPopup and (WowDictPopup.text:GetFont())))
     ns.Print(("cursor=%.0f,%.0f foci=%d [%s] GetMouseFoci=%s"):format(
         cx or -1, cy or -1, #foci, table.concat(names, ", "), tostring(GetMouseFoci ~= nil)))
     local ok, hit = pcall(Sources.FindAt, cx, cy, db.sources)
@@ -287,6 +332,15 @@ local function slash(msg)
         end
     elseif cmd == "lookup" or cmd == "l" then
         ns.ShowLookup(rest)
+    elseif cmd == "panel" then
+        if rest == "on" or rest == "off" then db.tooltipPanel = rest == "on" else db.tooltipPanel = not db.tooltipPanel end
+        ns.Print("tooltip panel: " .. (db.tooltipPanel and "on" or "off"))
+    elseif cmd == "packs" then
+        ns.Print(("language: %s -> %s"):format(ns.SourceLanguage(), ns.TargetLanguage()))
+        for _, p in ipairs(ns.Packs.All()) do
+            ns.Print(("%s [%s %s->%s]%s"):format(p.id, p.kind, tostring(p.source), tostring(p.target),
+                p.loaded and " loaded" or ""))
+        end
     elseif cmd == "pin" then
         ns.Pin()
     elseif cmd == "debug" then
@@ -316,6 +370,7 @@ events:SetScript("OnEvent", function(self, event, arg1)
     if event == "ADDON_LOADED" and arg1 == ADDON then
         WowDictDB = copyDefaults(type(WowDictDB) == "table" and WowDictDB or {}, ns.DEFAULTS)
         ns.db = WowDictDB
+        ns.ApplyLanguage()
         local ok, err = pcall(ns.Options.Register)
         if not ok then ns.Print("options: " .. tostring(err)) end
     elseif event == "PLAYER_LOGIN" or event == "PLAYER_REGEN_ENABLED" then

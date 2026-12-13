@@ -26,17 +26,25 @@ end
 local function escape(s)
     return (s:gsub("|", "||"))
 end
+UI.Escape = escape
+UI.Backdrop = function(frame, alpha) backdrop(frame, alpha) end
+UI.COLORS = { GOLD = GOLD, GREY = GREY, GREEN = GREEN, WHITE = WHITE }
 
--- English clients have no Chinese glyphs, so definitions use a bundled
--- subset of Noto Sans SC (see tools/build_font.py).
-UI.FONT_PATH = "Interface\\AddOns\\WowDict\\Fonts\\WowDict.ttf"
+-- The display font follows the target language: English clients have no
+-- Chinese glyphs, so zhCN uses a bundled subset of Noto Sans SC
+-- (tools/build_font.py). Other languages use the game's tooltip font.
 local font
 
 function UI.GetFont()
     if font then return font end
     font = CreateFont("WowDictFont")
     local fallback = _G.GameTooltipText
-    if not font:SetFont(UI.FONT_PATH, 13, "") and fallback then
+    local path = ns.Locale.FontPath()
+    if path then
+        -- SetFont's return value differs between clients; check the result instead.
+        font:SetFont(path, 13, "")
+    end
+    if not (path and font:GetFont()) and fallback then
         font:CopyFontObject(fallback)
     end
     font:SetShadowColor(0, 0, 0, 1)
@@ -44,31 +52,48 @@ function UI.GetFont()
     return font
 end
 
-local function firstDef(entry)
-    return entry.wow or entry.defs[1] or ""
+local ORANGE = "|cffff9f40"
+
+-- Short translation of an entry, for compound parts and the tooltip panel.
+function UI.ShortText(entry)
+    return entry.official or entry.wowWord or entry.wow or entry.defs[1] or ""
 end
 
 -- Text block for an entry, used by the popup, the reader and /wd lookup.
 function UI.FormatEntry(entry, headword, db)
     db = db or {}
+    local T = ns.T
     local lines = {}
     local head = GOLD .. escape(headword or entry.key) .. "|r"
     if entry.compound then
         lines[1] = head .. GREY .. "  = " .. escape(entry.key) .. "|r"
         for _, part in ipairs(entry.parts) do
-            lines[#lines + 1] = WHITE .. escape(part[1]) .. ": " .. escape(firstDef(part[2])) .. "|r"
+            lines[#lines + 1] = WHITE .. escape(part[1]) .. ": " .. escape(UI.ShortText(part[2])) .. "|r"
         end
         return table.concat(lines, "\n")
     end
-    if entry.from or entry.form then
-        head = head .. GREY .. "  → " .. escape(entry.key) .. "|r"
+    if entry.lemma or entry.form then
+        head = head .. GREY .. "  → " .. escape(entry.lemma or entry.key) .. "|r"
+    end
+    -- Tell WoW coinages from real words: the main question while reading quests.
+    if entry.coined then
+        head = head .. "  " .. ORANGE .. "[" .. T.COINED .. "]|r"
+    elseif #entry.defs > 0 and (entry.official or entry.wowWord or entry.wow) then
+        head = head .. "  " .. GREY .. "[" .. T.ENGLISH .. "]|r"
     end
     if db.phonetic ~= false and entry.phonetic then
         head = head .. "  " .. GREY .. "[" .. escape(entry.phonetic) .. "]|r"
     end
     lines[1] = head
+    if entry.official then
+        local kind = T.KINDS[entry.officialKind] or T.KINDS.w
+        lines[#lines + 1] = GREEN .. "[" .. kind .. "] " .. escape(entry.official) .. "|r"
+    end
+    if entry.wowWord then
+        lines[#lines + 1] = GREEN .. "[" .. T.LEARNED .. "] " .. escape(entry.wowWord) .. "|r"
+    end
     if entry.wow then
-        lines[#lines + 1] = GREEN .. "[WoW] " .. escape(entry.wow) .. "|r"
+        lines[#lines + 1] = GREEN .. "[" .. T.GLOSSARY .. "] " .. escape(entry.wow) .. "|r"
     end
     local max = db.maxLines or 4
     for i = 1, math.min(#entry.defs, max) do
@@ -78,7 +103,7 @@ function UI.FormatEntry(entry, headword, db)
 end
 
 function UI.FormatNotFound(word)
-    return GOLD .. escape(word) .. "|r\n" .. GREY .. ns.L.NOT_FOUND .. "|r"
+    return GOLD .. escape(word) .. "|r\n" .. GREY .. ns.T.NOT_FOUND .. "|r"
 end
 
 local popup, highlight

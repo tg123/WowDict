@@ -2,36 +2,43 @@ local T = ...
 local ns = T.ns
 local Dict = ns.Dict
 
--- Smoke tests against the generated WowDict_Data (loaded via LoadAddOn stub).
-T.test("data: real dictionary loads and resolves common words", function()
-    Dict.Reset()
-    T.ok(Dict.Load(), "WowDict_Data loads")
+-- Smoke tests against the generated packs (loaded via the LoadAddOn stub).
+T.test("data: real packs load and resolve common and WoW words", function()
+    local active, failed = T.realPacks()
+    T.eq(next(failed), nil, "no load failures")
+    T.eq(#active, 2)
+    T.eq(active[1].id, "WowDict_WoW_enUS_zhCN", "names pack has priority")
     T.ok(Dict.Get("the"), "the")
     T.ok(#Dict.LookupWord("abandoned").defs > 0, "abandoned")
     T.contains(Dict.LookupWord("went").defs[1], "go")
     T.eq(Dict.LookupWord("wolves").key, "wolf")
-    T.eq(Dict.LookupWord("Arisen").key, "arise", "irregular redirect")
+    T.eq(Dict.LookupWord("Arisen").lemma, "arise", "irregular redirect")
     T.ok(Dict.LookupWord("a"), "single-letter bucket")
-    local e = Dict.LookupAt({ "we", "look", "forward", "to", "it" }, 3)
-    T.eq(e.key, "look forward to")
-    T.eq(Dict.LookupWord("murlocs").wow, "鱼人")
-    T.eq(Dict.LookupAt({ "Young", "Nightsaber" }, 2).wow, "夜刃豹")
-    local c = Dict.LookupAt({ "Thistlefur" }, 1)
-    T.eq(c and c.key, "thistle + fur")
+    T.eq(Dict.LookupAt({ "we", "look", "forward", "to", "it" }, 3).key, "look forward to")
+
+    local n = Dict.LookupWord("Nightsabers")
+    T.eq(n.official, "夜刃豹")
+    T.eq(n.coined, true)
+    T.eq(Dict.Get("aggro").wow ~= nil, true, "glossary")
+    T.contains(Dict.LookupWord("murlocs").official or Dict.LookupWord("murlocs").wowWord, "鱼人")
+    T.eq(Dict.LookupPhrase("Thunder Bluff").official, "雷霆崖")
+    T.eq(Dict.LookupWord("Teldrassil").official, "泰达希尔")
+    T.ok(not Dict.LookupWord("strength").coined, "real English word is not coined")
 end)
 
 T.test("data: every bucket entry is well formed", function()
-    T.ok(Dict.Load())
     local bad = 0
-    local root = T.root .. "/WowDict_Data/"
-    for line in io.lines(root .. "WowDict_Data.toc") do
-        line = line:gsub("\r", "")
-        if line:find("%.lua$") then
-            local src = assert(io.open(root .. line, "rb")):read("*a")
-            for entry in src:gmatch("\n([^\n]*)") do
-                if entry ~= "" and not entry:find("^B%(") and not entry:find("^%]=*%]%)") and not entry:find("^local ")
-                    and not entry:find("^[%w][^\t]*\t") then
-                    bad = bad + 1
+    for _, id in ipairs({ "WowDict_enUS_zhCN", "WowDict_WoW_enUS_zhCN" }) do
+        local dir = T.root .. "/" .. id .. "/"
+        for line in io.lines(dir .. id .. ".toc") do
+            line = line:gsub("\r", "")
+            if line:find("^%l+%.lua$") and line ~= "Glossary.lua" then
+                local src = assert(io.open(dir .. line, "rb")):read("*a")
+                for entry in src:gmatch("\n([^\n]*)") do
+                    if entry ~= "" and not entry:find("^B%(") and not entry:find("^%]=*%]%)")
+                        and not entry:find("^local ") and not entry:find("^[%w][^\t]*\t") then
+                        bad = bad + 1
+                    end
                 end
             end
         end

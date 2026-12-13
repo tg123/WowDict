@@ -6,12 +6,14 @@
 ## Version: @project-version@
 ## SavedVariables: WowDictDB
 
+Locale.lua
 Lemma.lua
-Glossary.lua
+Packs.lua
 Dict.lua
 Hit.lua
 Sources.lua
 UI.lua
+Tooltip.lua
 Gamepad.lua
 Options.lua
 Core.lua

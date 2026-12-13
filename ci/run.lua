@@ -15,6 +15,15 @@ local function tocFiles(path)
     return files
 end
 
+local function tocMeta(path)
+    local meta = {}
+    for line in io.lines(path) do
+        local k, v = line:gsub("\r", ""):match("^## ([%w%-]+):%s*(.-)%s*$")
+        if k then meta[k] = v end
+    end
+    return meta
+end
+
 local function loadAddon(dir, name, ns)
     for _, file in ipairs(tocFiles(root .. "/" .. dir .. "/" .. name .. ".toc")) do
         local chunk, err = loadfile(root .. "/" .. dir .. "/" .. file)
@@ -24,15 +33,28 @@ local function loadAddon(dir, name, ns)
     return ns
 end
 
-local ns = loadAddon("WowDict", "WowDict", {})
+-- Installed dictionary packs, exposed through the C_AddOns stubs.
+local PACKS = { "WowDict_enUS_zhCN", "WowDict_WoW_enUS_zhCN" }
+local packMeta = {}
+for i, id in ipairs(PACKS) do packMeta[i] = tocMeta(root .. "/" .. id .. "/" .. id .. ".toc") end
+C_AddOns.GetNumAddOns = function() return Stub.installPacks and #PACKS or 0 end
+C_AddOns.GetAddOnInfo = function(i) return PACKS[i] end
+C_AddOns.GetAddOnMetadata = function(i, field) return packMeta[i] and packMeta[i][field] end
+Stub.installPacks = true
 
--- WowDict_Data is loaded through C_AddOns.LoadAddOn like in game.
+-- Packs load through C_AddOns.LoadAddOn like in game.
 Stub.loadAddOn = function(name)
-    if name ~= "WowDict_Data" then return false, "MISSING" end
-    local ok, err = pcall(loadAddon, "WowDict_Data", "WowDict_Data", {})
-    if not ok then return false, err end
-    return true
+    for _, id in ipairs(PACKS) do
+        if id == name then
+            local ok, err = pcall(loadAddon, id, id, {})
+            if not ok then return false, err end
+            return true
+        end
+    end
+    return false, "MISSING"
 end
+
+local ns = loadAddon("WowDict", "WowDict", {})
 
 Stub.Fire("ADDON_LOADED", "WowDict")
 
@@ -65,7 +87,29 @@ end
 
 T.ns, T.Stub, T.root = ns, Stub, root
 
-local files = { "lemma", "dict", "hit", "sources", "core", "data" }
+-- Replaces all packs with small fixtures: a general and a names pack (enUS -> zhCN).
+-- general: bucket -> text; names: bucket -> text; glossary: key -> text.
+function T.fixture(general, names, glossary)
+    ns.Packs.Reset()
+    ns.Packs.Register({ id = "T_general", kind = "general", source = "enUS", target = "zhCN", priority = 20 })
+    ns.Packs.Register({ id = "T_names", kind = "names", source = "enUS", target = "zhCN", priority = 10 })
+    local G, N = ns.Pack("T_general"), ns.Pack("T_names")
+    for b, text in pairs(general or {}) do G(b, text) end
+    for b, text in pairs(names or {}) do N(b, text) end
+    ns.AddGlossary("T_names", glossary or {
+        murloc = "鱼人", ["molten core"] = "熔火之心", ["un'goro crater"] = "安戈洛环形山",
+    })
+    ns.Packs.Activate("enUS", "zhCN")
+end
+
+-- Real packs from the repository (slow: loads every dictionary file).
+function T.realPacks()
+    ns.Packs.Reset()
+    ns.Packs.Discover()
+    return ns.Packs.Activate("enUS", "zhCN")
+end
+
+local files = { "lemma", "dict", "hit", "sources", "core", "tooltip", "data" }
 for _, f in ipairs(files) do
     local chunk = assert(loadfile(root .. "/tests/" .. f .. ".lua"))
     chunk(T)

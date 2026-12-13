@@ -1,90 +1,100 @@
 local _, ns = ...
 
--- Settings panel. Registered with the Settings UI (or the legacy Interface
--- Options on older clients). On the Forever gamepad UI a standalone window is
--- used instead, because opening Blizzard's Settings from addon code runs its
--- secure-only gamepad navigation in a tainted context.
+-- Settings panel, shown in the display language with the display font.
+-- Registered with the Settings UI (or legacy Interface Options). On the
+-- Forever gamepad UI a standalone window is used instead, because opening
+-- Blizzard's Settings from addon code runs its secure-only gamepad navigation
+-- in a tainted context.
 local Options = {}
 ns.Options = Options
 
-local L = {
-    TITLE = "WowDict",
-    SUBTITLE = "Hold the lookup key and hover an English word to see its Chinese definition.",
-    ENABLED = "Enable word lookup",
-    PHONETIC = "Show phonetic transcription",
-    PRELOAD = "Load the dictionary after login (no delay on the first lookup)",
-    MODIFIER = "Lookup key",
-    SOURCES = "Text sources",
-    MOD_NAMES = { ALT = "Alt", CTRL = "Ctrl", SHIFT = "Shift", NONE = "None (hover only)" },
-    SOURCE_NAMES = {
-        tooltip = "Tooltips (items, spells, units)", quest = "Quest and gossip text", chat = "Chat",
-        nameplate = "Nameplates", ui = "Other UI text", reader = "Reader window",
-    },
-    GAMEPAD = "Gamepad: bind \"Pin\" and \"Reader: next/previous word\" under Key Bindings > AddOns > WowDict.",
-}
+local function label(parent, text, size)
+    local fs = parent:CreateFontString(nil, "ARTWORK")
+    fs:SetFontObject(ns.UI.GetFont())
+    if size == "title" then fs:SetTextColor(1, 0.82, 0) end
+    fs:SetJustifyH("LEFT")
+    fs:SetText(text)
+    return fs
+end
 
-local function checkbox(parent, label, get, set)
+local function checkbox(parent, text, get, set)
     local cb = CreateFrame("CheckButton", nil, parent, "UICheckButtonTemplate")
-    local text = cb.Text or cb.text
-    if not text then
-        text = cb:CreateFontString(nil, "ARTWORK", "GameFontHighlight")
-        text:SetPoint("LEFT", cb, "RIGHT", 2, 0)
-    end
-    text:SetText(label)
+    local fs = cb.Text or cb.text
+    if fs then fs:SetText("") end
+    local l = label(parent, text)
+    l:SetPoint("LEFT", cb, "RIGHT", 2, 0)
+    cb.label = l
     cb:SetScript("OnShow", function(self) self:SetChecked(get()) end)
     cb:SetScript("OnClick", function(self) set(self:GetChecked() and true or false) end)
     cb:SetChecked(get())
     return cb
 end
 
-local function build(panel)
-    local title = panel:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge")
-    title:SetPoint("TOPLEFT", 16, -16)
-    title:SetText(L.TITLE)
-    local sub = panel:CreateFontString(nil, "ARTWORK", "GameFontHighlightSmall")
-    sub:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -8)
-    sub:SetText(L.SUBTITLE)
-
-    local y = -64
-    local function place(w, x)
-        w:SetPoint("TOPLEFT", x or 16, y)
-        y = y - 28
-    end
-    local db = function() return ns.db end
-
-    place(checkbox(panel, L.ENABLED, function() return db().enabled end, function(v) ns.SetEnabled(v) end))
-    place(checkbox(panel, L.PHONETIC, function() return db().phonetic end, function(v) db().phonetic = v end))
-    place(checkbox(panel, L.PRELOAD, function() return db().preload end, function(v) db().preload = v end))
-
-    local modLabel = panel:CreateFontString(nil, "ARTWORK", "GameFontNormal")
-    modLabel:SetPoint("TOPLEFT", 16, y - 6)
-    modLabel:SetText(L.MODIFIER)
-    y = y - 28
-    local radios = {}
-    for _, m in ipairs(ns.MODIFIERS) do
-        local cb = checkbox(panel, L.MOD_NAMES[m], function() return db().modifier == m end, function()
-            db().modifier = m
-            for _, r in ipairs(radios) do r:SetChecked(db().modifier == r.value) end
+-- Radio group of checkboxes. options: { {value=, text=}, ... }
+local function radios(parent, place, options, get, set)
+    local group = {}
+    for _, o in ipairs(options) do
+        local cb = checkbox(parent, o.text, function() return get() == o.value end, function()
+            set(o.value)
+            for _, r in ipairs(group) do r:SetChecked(get() == r.value) end
         end)
-        cb.value = m
-        radios[#radios + 1] = cb
+        cb.value = o.value
+        group[#group + 1] = cb
         place(cb, 32)
     end
+    return group
+end
 
-    local srcLabel = panel:CreateFontString(nil, "ARTWORK", "GameFontNormal")
-    srcLabel:SetPoint("TOPLEFT", 16, y - 6)
-    srcLabel:SetText(L.SOURCES)
-    y = y - 28
+local function build(panel)
+    local T = ns.T
+    local db = function() return ns.db end
+    local y = -16
+    local function place(w, x)
+        w:SetPoint("TOPLEFT", x or 16, y)
+        y = y - 26
+    end
+    local function heading(text)
+        local h = label(panel, text, "title")
+        h:SetPoint("TOPLEFT", 16, y - 6)
+        y = y - 30
+    end
+
+    local title = label(panel, "WowDict", "title")
+    place(title)
+    local sub = label(panel, T.OPT_SUBTITLE)
+    sub:SetWidth(560)
+    place(sub)
+
+    place(checkbox(panel, T.OPT_ENABLED, function() return db().enabled end, function(v) ns.SetEnabled(v) end))
+    place(checkbox(panel, T.OPT_TOOLTIP, function() return db().tooltipPanel end,
+        function(v) db().tooltipPanel = v end))
+    place(checkbox(panel, T.OPT_PHONETIC, function() return db().phonetic end, function(v) db().phonetic = v end))
+    place(checkbox(panel, T.OPT_PRELOAD, function() return db().preload end, function(v) db().preload = v end))
+
+    heading(T.OPT_MODIFIER)
+    local mods = {}
+    for _, m in ipairs(ns.MODIFIERS) do
+        mods[#mods + 1] = { value = m, text = m == "NONE" and T.MOD_NONE or (m:sub(1, 1) .. m:sub(2):lower()) }
+    end
+    radios(panel, place, mods, function() return db().modifier end, function(v) db().modifier = v end)
+
+    heading(T.OPT_LANGUAGE)
+    local langs = {}
+    for _, t in ipairs(ns.Packs.Targets(ns.SourceLanguage())) do
+        langs[#langs + 1] = { value = t, text = ns.Locale.LanguageName(t) }
+    end
+    radios(panel, place, langs, function() return ns.TargetLanguage() end, function(v) db().target = v end)
+
+    heading(T.OPT_SOURCES)
     for _, s in ipairs(ns.SOURCE_NAMES) do
-        place(checkbox(panel, L.SOURCE_NAMES[s], function() return db().sources[s] end,
+        place(checkbox(panel, T.SOURCE_NAMES[s], function() return db().sources[s] end,
             function(v) db().sources[s] = v end), 32)
     end
 
-    local pad = panel:CreateFontString(nil, "ARTWORK", "GameFontHighlightSmall")
-    pad:SetPoint("TOPLEFT", 16, y - 8)
+    local pad = label(panel, T.OPT_GAMEPAD)
     pad:SetWidth(560)
-    pad:SetJustifyH("LEFT")
-    pad:SetText(L.GAMEPAD)
+    pad:SetPoint("TOPLEFT", 16, y - 8)
+    panel.contentHeight = -y + 40
 end
 
 local category, legacyPanel, window
@@ -105,7 +115,6 @@ end
 local function showWindow()
     if not window then
         window = CreateFrame("Frame", "WowDictOptionsWindow", UIParent, BackdropTemplateMixin and "BackdropTemplate" or nil)
-        window:SetSize(600, 560)
         window:SetPoint("CENTER")
         window:SetFrameStrata("DIALOG")
         window:SetMovable(true)
@@ -124,6 +133,7 @@ local function showWindow()
         local close = CreateFrame("Button", nil, window, "UIPanelCloseButton")
         close:SetPoint("TOPRIGHT", -4, -4)
         build(window)
+        window:SetSize(600, window.contentHeight or 640)
         if UISpecialFrames then tinsert(UISpecialFrames, "WowDictOptionsWindow") end
     end
     window:Show()

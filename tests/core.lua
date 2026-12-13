@@ -2,9 +2,8 @@ local T = ...
 local ns, Stub = T.ns, T.Stub
 
 local function fixture()
-    ns.Dict.Reset()
-    ns.AddBucket("wo", "wolf\twʊlf\tn. 狼\n")
-    ns.AddBucket("pe", "pelt\tpelt\tn. 毛皮\n")
+    T.fixture({ wo = "wolf\twʊlf\tn. 狼\n", pe = "pelt\tpelt\tn. 毛皮\n" })
+    ns.ResetDict()
 end
 
 local function questText(text)
@@ -77,7 +76,7 @@ T.test("core: unknown words still answer with not found", function()
     fixture()
     local text = ns.DescribeHit({ tokens = ns.Hit.Tokenize("Zzqx"), index = 1, line = "Zzqx", source = "quest" }, ns.db)
     T.contains(text, "Zzqx")
-    T.contains(text, ns.L.NOT_FOUND)
+    T.contains(text, ns.T.NOT_FOUND)
 end)
 
 T.test("core: popup uses the bundled font", function()

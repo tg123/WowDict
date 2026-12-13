@@ -8,7 +8,8 @@ popup and reader use this bundled font.
 Usage:
     uv run --with fonttools tools/build_font.py --font NotoSansSC[wght].ttf --latin NotoSans[wdth,wght].ttf
 
-Run after tools/build_dict.py (the character set comes from WowDict_Data).
+Run after tools/build_dict.py and tools/build_wow.py (the character set comes
+from every *_zhCN pack).
 Noto Sans SC has no IPA symbols, so those glyphs are copied from Noto Sans.
 Sources (both SIL OFL 1.1):
     https://github.com/google/fonts/tree/main/ofl/notosanssc
@@ -30,7 +31,8 @@ OUT = os.path.join(ROOT, "WowDict", "Fonts", "WowDict.ttf")
 
 def used_characters():
     chars = set(chr(c) for c in range(0x20, 0x7F))
-    paths = glob.glob(os.path.join(ROOT, "WowDict_Data", "*.lua"))
+    # Every pack that translates into Chinese, plus the addon's own strings.
+    paths = glob.glob(os.path.join(ROOT, "WowDict_*_zhCN", "*.lua"))
     paths += glob.glob(os.path.join(ROOT, "WowDict", "*.lua"))
     for path in paths:
         with open(path, encoding="utf-8") as f:

@@ -3,7 +3,8 @@ enable-nolib-creation: no
 
 move-folders:
   WowDict/WowDict: WowDict
-  WowDict/WowDict_Data: WowDict_Data
+  WowDict/WowDict_enUS_zhCN: WowDict_enUS_zhCN
+  WowDict/WowDict_WoW_enUS_zhCN: WowDict_WoW_enUS_zhCN
 
 ignore:
   - README.md

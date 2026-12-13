@@ -97,3 +97,23 @@ function Lemma.Candidates(w)
     if endswith(s, "men") then add(s:sub(1, -4) .. "man") end
     return out
 end
+
+-- Lemmatizers per source language. Only English has inflection rules so far;
+-- other languages are matched as written (lowercased).
+local function genericNormalize(word)
+    if type(word) ~= "string" then return nil end
+    word = word:gsub("\226\128\153", "'"):lower()
+    word = word:gsub("^[%p%s]+", ""):gsub("[%p%s]+$", "")
+    if word == "" then return nil end
+    return word
+end
+
+local GENERIC = {
+    Normalize = genericNormalize,
+    Candidates = function(w) return { w } end,
+}
+local BY_LOCALE = { enUS = Lemma, enGB = Lemma }
+
+function Lemma.For(locale)
+    return BY_LOCALE[locale] or GENERIC
+end

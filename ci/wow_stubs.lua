@@ -152,6 +152,7 @@ function IsAltKeyDown() return Stub.keys.ALT or false end
 function IsControlKeyDown() return Stub.keys.CTRL or false end
 function IsShiftKeyDown() return Stub.keys.SHIFT or false end
 function InCombatLockdown() return false end
+function GetLocale() return Stub.locale or "enUS" end
 function GetTime() return os.clock() end
 local FontObject = {}
 FontObject.__index = FontObject
