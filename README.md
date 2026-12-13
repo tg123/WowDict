@@ -50,11 +50,23 @@ WowDict picks the source language from the game client, the target in settings (
 | `WowDict_ECDICT_enUS_zhCN`, `WowDict_ECDICT_Reverse_enUS_zhCN` | [ECDICT](https://github.com/skywind3000/ECDICT) English ↔ Chinese, with difficulty levels | MIT |
 | `WowDict_CEDICT_zhCN_enUS`, `..._zhTW_enUS` | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) Chinese → English | CC BY-SA 4.0 |
 | `WowDict_HanDeDict_{zhCN,zhTW}_deDE`, `..._deDE_{zhCN,zhTW}` | [HanDeDict](https://github.com/zydeo/HanDeDict) Chinese ↔ German | CC BY-SA |
-| `WowDict_Wiktionary_<lang>_enUS` | [Wiktionary](https://www.wiktionary.org/) via [kaikki.org](https://kaikki.org/): German, French, Spanish, Italian, Portuguese, Russian, Korean → English | CC BY-SA |
+| `WowDict_Wiktionary_<source>_<target>` | [Wiktionary](https://www.wiktionary.org/) via [kaikki.org](https://kaikki.org/): German, French, Spanish, Italian, Portuguese, Russian, Korean → English; English → all; other pairs linked through English translation tables | CC BY-SA |
 | `WowDict_WoW_<lang>`, `WowDict_WoWNames_<lang>` | Official names of items, spells, NPCs, zones and factions from the game data of every product, for all 11 client languages | Blizzard Entertainment |
 | `WowDict_Glossary_enUS_zhCN` | Hand-written WoW terms | MIT |
 
-WoW names are matched through game IDs: `WowDict_WoW_<source>` maps names to IDs and `WowDict_WoWNames_<target>` maps IDs to names, so any of the 110 language pairs needs just two packs. Words learned from names (Nightsaber → 夜刃豹) are included for Chinese and Korean targets.
+### Coverage`n`nGeneral dictionaries per language pair (row = game text, column = translation): E = ECDICT, C = CC-CEDICT, H = HanDeDict, W = Wiktionary, w = Wiktionary linked through English translation tables; WoW = official WoW names. Regenerate with `uv run tools/coverage.py`.`n`n| source \ target | enUS | deDE | esES | esMX | frFR | itIT | koKR | ptBR | ruRU | zhCN | zhTW |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **enUS** | — | W WoW | W WoW | W WoW | W WoW | W WoW | W WoW | W WoW | W WoW | E WoW | W WoW |
+| **deDE** | W WoW | — | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | H WoW | H WoW |
+| **esES** | W WoW | w WoW | — | WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW |
+| **esMX** | W WoW | w WoW | WoW | — | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW |
+| **frFR** | W WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW |
+| **itIT** | W WoW | w WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW | w WoW | w WoW | w WoW |
+| **koKR** | W WoW | w WoW | w WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW | w WoW | w WoW |
+| **ptBR** | W WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW | w WoW |
+| **ruRU** | W WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW |
+| **zhCN** | C WoW | H WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | — | WoW |
+| **zhTW** | C WoW | H WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | WoW | — |`n`nWoW names are matched through game IDs: `WowDict_WoW_<source>` maps names to IDs and `WowDict_WoWNames_<target>` maps IDs to names, so any of the 110 language pairs needs just two packs. Words learned from names (Nightsaber → 夜刃豹) are included for Chinese and Korean targets.
 
 Pack data reaches WowDict through Blizzard's `EventRegistry` (`EventRegistry:TriggerEvent("WowDict.Pack", addonName, bucket, text)`, glossaries via `"WowDict.Glossary"`), and Bindings.xml uses `"WowDict.Binding"`. WowDict defines no globals except those WoW requires: `WowDictDB` (saved variables), `SLASH_WOWDICT1/2` and `BINDING_*`.
 
