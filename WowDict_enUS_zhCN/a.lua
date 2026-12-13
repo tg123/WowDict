@@ -16,10 +16,10 @@ a bad life	1		不道德的生活, 活不到平均寿命的人
 a bad lot	1		一个坏蛋
 a bad penny	4		不受欢迎的人,讨厌的家伙
 a bad policy	1		不明智的政策,下策
-a bad shot	2		不准的射击, 猜错, 错误, 失策
+a bad shot	1		不准的射击, 猜错, 错误, 失策
 a bad trip	1		令人烦闷的经历,可怕的经历
 a bad word	1		猥亵话
-a ball bearing	4		滚珠轴承
+a ball bearing	2		滚珠轴承
 a band of	2		一群,一伙,一队…
 a bank of	1		一堆,一层…
 a bank president	1		银行行长
@@ -41,7 +41,7 @@ a big haul	4		一网捕获的许多鱼;一大笔收获
 a big noise	2		要人,大人物 , 耸人听闻的声明
 a big number	1		要人,大亨
 a big pot	3		大人物
-a big shot	2		大人物, 大亨
+a big shot	1		大人物, 大亨
 a big wheel	2		重要人物
 a bird dog	2		捕鸟猎犬;挖掘人才者;战斗机,截击机
 a bit	1		一点儿；有一点儿
@@ -70,12 +70,12 @@ a brick layer	3		砌砖人,瓦工
 a bright spark	4		生气勃勃的人,精力充沛者,精明人,出类拔萃者
 a broad hint	3		明显的暗示
 a broad joke	3		粗俗的笑话
-a broken man	3		潦倒者,心碎的人
+a broken man	1		潦倒者,心碎的人
 a broken reed	5		不可靠的人
 a bull session	4		漫谈,聊天,吹牛
 a bum steer	5		错误的指点
 a bunch of	3		一束,一串,一群
-a burning shame	4		奇耻大辱
+a burning shame	3		奇耻大辱
 a bush nursery	3		临时苗圃
 a business doctor	1		企业顾问
 a business zone	2		商业区
@@ -105,7 +105,7 @@ a close file	2		吝啬鬼,小气鬼
 a close game	1		比分接近的比赛, 难分胜负的比赛
 a close shave	4		剃光头发, 侥幸的脱险
 a close thing	1		侥幸的脱险
-a closed book	3		看不懂的书,天书,专业书
+a closed book	1		看不懂的书,天书,专业书
 a closing quotation	4		收市行情,收盘
 a cluster of	3		一簇,一丛,一群
 a coat of	3		一层
@@ -116,14 +116,14 @@ a cold span	4		寒潮
 a cold spell	3		寒冷气候,寒潮
 a collection of	2		一批,一组
 a colony of	3		一群
-a coming man	4		后来者,后起之秀,前途无量者
+a coming man	1		后来者,后起之秀,前途无量者
 a command post	3		指挥所
 a common soldier	2		列兵, 二等兵
 a common year	1		平年
 a communication net	3		电信网,通讯网络
 a compelling figure	4		引人注目的人物
 a convenient memory	3		只记住对自己有利的事
-a cooked goose	5		不可救药的人或物
+a cooked goose	4		不可救药的人或物
 a cool hundred	2		百镑巨款
 a copper captain	3		冒充有地位的人
 a copy desk	2		编辑部
@@ -135,7 +135,7 @@ a couple of	1		一对..., 三两个...
 a crop of	3		一批,一群,一大堆
 a cross beam	3		大梁
 a crowd of	2		一群
-a crying shame	4		莫大的耻辱
+a crying shame	3		莫大的耻辱
 a cubic yard	5		一立方码
 a cup of	1		一杯…
 a current account	1		往来帐
@@ -162,7 +162,7 @@ a dead rabbit	3		死兔子,不值钱的东西,要不得的东西;暴徒,亡命�
 a dead season	1		淡季
 a dead secret	2		还未泄露的秘密
 a dead set	1		敌对态度
-a dead shot	2		神枪手
+a dead shot	1		神枪手
 a dead stop	1		突然停止,戛然停住
 a deaf nut	3		无仁的坚果;注定要失败的计划,空想,无用物
 a death march	1		向着死亡的进军
@@ -218,11 +218,11 @@ a fierce battle	3		激战
 a financial man	1		财政家,金融家
 a financial member	1		普通会员
 a finish fight	1		决斗,背水一战
-a finishing stroke	5		最后致命的一击, 最后的一笔
+a finishing stroke	3		最后致命的一击, 最后的一笔
 a flat tire	3		爆气的车胎
 a flock of	4		一群
 a flood of	3		一大片,一大批
-a flying visit	3		匆忙的访问, 短时间参观
+a flying visit	1		匆忙的访问, 短时间参观
 a fond	4	ɑ:'fɒŋ	彻底地, 安全地
 a football pro	4		n. 一个职业足球运动员
 a forecast zone	3		(气象)预报地带
@@ -271,7 +271,7 @@ a good many	1		很多
 a good onion	3		讨人喜欢的人,好小子
 a good patch	3		走运的时期,成功的时期
 a good pitch	3		好球,投得好!
-a good shot	2		神枪手;猜得准
+a good shot	1		神枪手;猜得准
 a good sort	1		好人
 a good time	1		一段美好时光
 a good turn	1		有利的举动
@@ -319,7 +319,7 @@ a hot potato	3		棘手的问题
 a hot time	1		紧张时刻,难熬的日子
 a household word	2		人人皆知的词语
 a hundred percent	3		百分之百, 完全
-a hundred times	5	ei ˈhʌndrəd taɪmz	百倍
+a hundred times	1	ei ˈhʌndrəd taɪmz	百倍
 a job interview	1		招工面试
 a job lot	1		整批买卖的杂货
 a kind of	1		一种,一类
@@ -335,8 +335,8 @@ a lawn party	3		游园会
 a lay figure	1		人体模型,模特儿;傀儡
 a lay man	1		俗人,门外汉,外行
 a layer of	3		一层…
-a leading article	2		社论
-a leading card	2		先例, 榜样
+a leading article	1		社论
+a leading card	1		先例, 榜样
 a leap year	3		闰年
 a legal year	1		法定年
 a length of	2		一段
@@ -353,14 +353,14 @@ a live programme	1		实况转播的节目,现场直播
 a live wire	3		通电电线, 有活力的人
 a living hell	2		人间地狱
 a load of	3		大量, 许多
-a loading area	5		装卸区
+a loading area	3		装卸区
 a local speciality	4		地方特产
 a lone wolf	4		不喜欢与人来往的人
 a long dozen	2		十三个
-a long shot	2		不大会成功的尝试
+a long shot	1		不大会成功的尝试
 a long word	1		很长的时间
 a loose fish	3		放荡不羁者
-a lost cause	3		已失败的事业;大势已去
+a lost cause	1		已失败的事业;大势已去
 a lost sheep	3		迷路的羊, 误入歧途的人
 a lot	1		大量, 很, 非常
 a lot of	1		许多的
@@ -384,13 +384,13 @@ a mental case	2		精神病患者
 a mere pose	3		纯粹的姿态,仅仅是做出的样子
 a mile	1		一哩
 a military area	1		军区
-a million times	5		一百万次
+a million times	1		一百万次
 a mind reader	2		能猜出别人心思的人
 a mine layer	3		布雷舰
 a mine zone	2		布雷区
 a minimum of	3		至少,最少,最起码
 a minute	1		一分钟；一会儿
-a missing person	3		失踪人员
+a missing person	1		失踪人员
 a moment ago	1	ə ˈməumənt əˈɡəu	刚才; 将才
 a motor bicycle	4		摩託车
 a mountain of	2		山一样的一大堆,大量的…
@@ -440,7 +440,7 @@ a pile of	3		一堆,一垛…
 a pinch of	5		一小撮…,微量的…
 a pirate listener	5		偷听者,窃听者
 a pity	3		n. 遗憾
-a plain bearing	4		滑动轴承
+a plain bearing	3		滑动轴承
 a play doctor	1		剧本改编者
 a plenty of	2		大量；许多
 a plot of	3		一块
@@ -469,11 +469,11 @@ a punch press	4		冲床,冲孔机,打卡机
 a quantity of	3		一些,若干
 a quarter of	2		四分之一的
 a queue of	4		一队,一行,一长列…
-a racing yacht	5		竞赛用快艇
+a racing yacht	4		竞赛用快艇
 a radio ham	4		无线电业余爱好者
 a radio telephone	2		无线电话
 a rag doll	4		布娃娃
-a ragged school	5		贫民学校,破烂的校学校
+a ragged school	4		贫民学校,破烂的校学校
 a rail advice	2		铁路到货通知书
 a rail fence	3		栅栏,篱笆
 a rain check	2		留待天晴补看的票根;延期举行
@@ -489,7 +489,7 @@ a raw deal	3		不公平的对待
 a raw hand	3		生手,新兵
 a ray of	3		一线…,一丝…,少量…
 a razor blade	5		刀片
-a reading list	2		阅读书目
+a reading list	1		阅读书目
 a real jam	4		上等货,难得的享受
 a real treat	1		真正的享受,真正快乐的事情
 a rear area	4		n. 后方
@@ -498,7 +498,7 @@ a regular pest	4		十足的坏蛋
 a regulation game	2		正式比赛
 a remedy against	3		防治…的药物
 a reminiscent mood	5		n. 怀旧情绪
-a required course	3		必修课
+a required course	1		必修课
 a rescue party	3		抢救组
 a residence zone	3		住宅区
 a rhetorical question	5		反问句
@@ -510,14 +510,14 @@ a roll of	2		一卷
 a roller bearing	4		滚柱轴承
 a rough diamond	3		未加工的天然钻石, 外粗内秀之人
 a row of	2		一排,一行
-a running cold	3		流鼻涕的感冒
+a running cold	1		流鼻涕的感冒
 a running commentary	4		当场连续的评述
-a running fire	3		连发, 一连串的批评指责
+a running fire	1		连发, 一连串的批评指责
 a rural area	2		n. 农村地区
 a sacred cow	3		n. 圣牛,神圣之物
 a sad dog	3		放荡的人, 鲁莽的人
 a sad sack	4		讨厌的女孩;好心办坏事的人,难相处的人
-a sailing boat	4		帆船
+a sailing boat	3		帆船
 a savage lion	5		勐狮
 a saving grace	4		可取之处
 a score of	2		二十,几十,许多…
@@ -537,10 +537,10 @@ a shadow cabinet	2		影子内阁
 a sharp angle	3		n. 锐角
 a sheer fraud	3		彻头彻尾的骗局
 a sheet of	2		一片,一块,一张,一层
-a shopping list	3		购物单
+a shopping list	1		购物单
 a short cut	1		近路, 捷径
 a short time	1		一会儿
-a shot	2		射击	开枪	子弹	射击手
+a shot	1		射击	开枪	子弹	射击手
 a shotgun marriage	4		怀孕所迫的结婚, 强迫的结合
 a shy fish	4		腼腆者,羞羞答答的家伙
 a sick market	2		萧条的市场
@@ -550,7 +550,7 @@ a silver tongue	3		流利的口才
 a simple diet	2		n. 粗茶淡饭
 a single combat	3		n. 两人决斗
 a single woman	1		n. 单身女子,老处女
-a sitting duck	4		易捕获的猎物
+a sitting duck	3		易捕获的猎物
 a slice of	3		一片,一小块,一部分
 a smart few	2		相当多,不少
 a smart guy	2		精明的家伙
@@ -579,9 +579,9 @@ a staff lecture	3		职工讲座,为职工开设的课程
 a staff member	1		一个职员
 a stage pose	3		舞台姿势,亮相
 a stamp mill	3		捣碎机
-a standing army	3		n. 常备军
+a standing army	1		n. 常备军
 a standing joke	3		笑柄, 总被嘲笑
-a startling find	5		惊人的发现
+a startling find	4		惊人的发现
 a steal mill	3		轧钢厂
 a step forward	1		前进一步
 a stiff neck	4		固执
@@ -645,7 +645,7 @@ a vegetable salad	3		生菜沙拉
 a velvet glove	4		表面温和的东西
 a vicious circle	4		n. 恶性循环,循环论证
 a walking dictionary	3		活字典
-a walking library	3		活字典,知识渊博的人
+a walking library	1		活字典,知识渊博的人
 a walking skeleton	4		骨瘦如柴的人
 a war zone	2		战区
 a warm corner	2		激战地区
@@ -769,40 +769,40 @@ abamp	10	'æb,æmp	abbr. absolute ampere (10 amperes) 绝对安培(10安)
 abamurus	10	,æbә'mjurәs	挡土墙, 扶壁, 支墩块
 abandon	3	ә'bændәn	vt. 放弃, 抛弃, 遗弃, 使屈从, 沉溺, 放纵	n. 放任, 无拘束, 狂热
 abandon oneself to	5		沉溺于
-abandoned	4	ә'bændәnd	a. 被抛弃的, 无约束的, 恣意放荡的
+abandoned	3	ә'bændәnd	a. 被抛弃的, 无约束的, 恣意放荡的
 abandonee	10	ә.bændә'ni:	n. 弃物受领人, 被委付人	[经] 受领(或有权受领)被遗弃财物者
 abandoner	10	ә'bændәnә	n. 遗弃者, 委付者	[经] 委付者, 放弃者
-abandoning	9		v. 放弃；屈服（abandon的现在分词）
+abandoning	3		v. 放弃；屈服（abandon的现在分词）	vt. 放弃, 抛弃, 遗弃, 使屈从, 沉溺, 放纵	n. 放任, 无拘束, 狂热
 abandonment	5	ә'bændәmәnt	n. 放弃, 抛弃, 放纵	[经] 委付, 废弃, 放弃(采矿权)
-abandons	10	əˈbændənz	v. 离弃( abandon的第三人称单数 ); 放弃; 遗弃; 陷入
+abandons	3	əˈbændənz	v. 离弃( abandon的第三人称单数 ); 放弃; 遗弃; 陷入
 abaptiston	10	,æbæp'tistәn	n. 圆锯(用于脑部手术)
 abarthrosis	10	,æbɑ:'θrәusis	动关节
 abarticular	10	,æbɑ:'tikulә	非关节的, 关节外的
 abarticulation	10	,æbɑ:tikju:'leiʃәn	动关节
-abas	10	'ɑ:bәs	vt.打倒
+abas	8	'ɑ:bәs	vt.打倒
 abasable	10	ә'beisәbl	a. 可贬黜的, 可降低的
 abase	9	ә'beis	vt. 降低...的地位, 降低...的品格, 贬抑, 使谦卑
-abased	10	'a:bəs	vt. 打倒	n. 诺谟图	n. (Abas)人名；(阿拉伯、印尼、伊朗、哈萨、吉尔、塔吉、乌兹、阿塞、土库、科摩、俄)阿巴斯
+abased	9	'a:bəs	vt. 打倒	n. 诺谟图	n. (Abas)人名；(阿拉伯、印尼、伊朗、哈萨、吉尔、塔吉、乌兹、阿塞、土库、科摩、俄)阿巴斯
 abasement	9	ә'beismәnt	n. 贬抑, 屈辱, 谦卑
-abases	10	əˈbeɪsiz	v. 使谦卑( abase的第三人称单数 ); 使感到羞耻; 使降低（地位、身份等）; <古>降下
+abases	9	əˈbeɪsiz	v. 使谦卑( abase的第三人称单数 ); 使感到羞耻; 使降低（地位、身份等）; <古>降下
 abash	9	ә'bæʃ	vt. 使不安, 使羞愧, 使困窘
 abashed	8	ә'bæʃd	a. 不安的, 窘迫的
-abashes	10	əˈbæʃiz	v. 使羞愧, 使局促, 使窘迫( abash的第三人称单数 )
-abashing	10	ə'bæʃ	vt. 使困窘；使羞愧；使局促不安
+abashes	9	əˈbæʃiz	v. 使羞愧, 使局促, 使窘迫( abash的第三人称单数 )
+abashing	9	ə'bæʃ	vt. 使困窘；使羞愧；使局促不安
 abashment	10	ә'bæʃmәnt	n. 羞愧, 害臊
 abasin	10	ә'beisin	阿巴辛, 乙酰阿大林(乙酰二乙基溴化乙酰脲)
-abasing	10	'a:bəs	vt. 打倒	n. 诺谟图	n. (Abas)人名；(阿拉伯、印尼、伊朗、哈萨、吉尔、塔吉、乌兹、阿塞、土库、科摩、俄)阿巴斯
+abasing	9	'a:bəs	vt. 打倒	n. 诺谟图	n. (Abas)人名；(阿拉伯、印尼、伊朗、哈萨、吉尔、塔吉、乌兹、阿塞、土库、科摩、俄)阿巴斯
 abask	10	ә'bɑ:sk	adv. 在舒适的温暖中, 暖洋洋地
 abate	6	ә'beit	vt. 减少, 减轻, 减弱, 废除, 打折扣	vi. 减轻, 减弱, 减少, 失效, 被废除
-abated	10	ə'beɪt	vt. 减轻；减少；废除	vi. 减轻；失效	n. (Abate)人名；(英、意、法、埃塞)阿巴特
+abated	6	ə'beɪt	vt. 减轻；减少；废除	vi. 减轻；失效	n. (Abate)人名；(英、意、法、埃塞)阿巴特
 abatement	7	ә'beitmәnt	n. 减少, 减轻, 缓和, 折扣, 撤消, 中止	[化] 废料; 失效
-abates	10	əˈbeɪts	v. 减少( abate的第三人称单数 ); 减去; 降价; 撤消（诉讼）
+abates	6	əˈbeɪts	v. 减少( abate的第三人称单数 ); 减去; 降价; 撤消（诉讼）
 abatis	10	'æbәtis	n. 鹿砦, 有刺铁丝网
 abatised	10	'æbətɪs	n. 【军事】；鹿砦
 abattage	10	ɑ:bә'tɑ:ʒ	n. 为防止传染而被屠杀的有病之牲畜
 abattis	10	'æbәtis	n. 鹿砦, 铁丝网
 abattoir	7	'æbәtwɑ:	n. 屠场, 角斗场	[医] 屠宰场
-abattoirs	10	'æbətwɑː	n. 屠宰场；角斗场
+abattoirs	7	'æbətwɑː	n. 屠宰场；角斗场
 abaxial	10	æb'æksiәl	a. 离开轴心的	[化] 离轴的
 abaya	9	ә'beijә	n. 毛织物, (阿拉伯式)长袍
 abb	9	æb	n. 等外羊毛, 纬纱	[计] 积木块阵列
@@ -817,25 +817,25 @@ abbatial	10	ә'beiʃәl	a. 修道院的, 修道院院长的
 abbe	9	'æbei	n. 男修道院院长, 神父
 abbertite	10	'æbә:tait	黑沥青
 abbess	8	'æbes	n. 女修道院院长
-abbesses	10	ˈæbɪsiz	n. 女修道院院长( abbess的复数形式 )
+abbesses	8	ˈæbɪsiz	n. 女修道院院长( abbess的复数形式 )	n. 女修道院院长
 abbeville	9	'æbivil	n. 阿布维尔（法国一城市）
 abbey	3	'æbi	n. 大修道院
-abbeys	10	'æbɪ	n. 大修道院, 大寺院；修道院中全体修士或修女	n. (Abbey)人名；(法)阿贝；(英)阿比(教名Abigail的昵称)
+abbeys	3	'æbɪ	n. 大修道院, 大寺院；修道院中全体修士或修女	n. (Abbey)人名；(法)阿贝；(英)阿比(教名Abigail的昵称)
 abbeystead	10	'æbisted	n. 修道院所在地
 abbie	10	'æbi:	n. 阿比（女子名）
 abbot	5	'æbәt	n. 男修道院院长, 大寺院男住持
 abbotcy	10	ˊæbәtsi	n. 大修道院院长之职;管区等
-abbots	10	ˈæbəts	n. 男修道院院长( abbot的复数形式 ); 隐修院院长; 大寺院男住持; 男修道院院长的职务
+abbots	5	ˈæbəts	n. 男修道院院长( abbot的复数形式 ); 隐修院院长; 大寺院男住持; 男修道院院长的职务
 abbotship	10	ˊæbәtʃip	n. 大修道院院长之职
 abbott	6	'æbət	n. 阿尔伯特（人名）；雅培（公司名）
 abbotts	10	'æbət	n. 雅培（公司名）；阿尔伯特（人名）
 abbr	10	'æbr	abbreviation 缩写
 abbreviate	7	ә'bri:vieit	vt. 缩写, 使...简略, 缩短	vi. 使用缩写词
 abbreviated	7		[计] 缩写的, 短缩的, 简写的, 简略的, 缩略的	[医] 减短的, 缩减的, 省略的
-abbreviates	10	əˈbri:vi:ˌeɪts	v. 使简短( abbreviate的第三人称单数 ); 缩简; 缩略; 使用缩写词
-abbreviating	10	ə'briːvɪeɪt	vt. 缩写, 使省略；使简短	vi. 使用缩写词
+abbreviates	7	əˈbri:vi:ˌeɪts	v. 使简短( abbreviate的第三人称单数 ); 缩简; 缩略; 使用缩写词
+abbreviating	7	ə'briːvɪeɪt	vt. 缩写, 使省略；使简短	vi. 使用缩写词
 abbreviation	6	ә.bri:vi'eiʃәn	n. 缩写词, 缩写, 缩短, 节略
-abbreviations	10	əbri:v'ɪeɪʃnz	n. 缩写( abbreviation的复数形式 ); 缩写词; 略语
+abbreviations	6	əbri:v'ɪeɪʃnz	n. 缩写( abbreviation的复数形式 ); 缩写词; 略语
 abbreviator	10	ә'bri:vieitә	n. 缩写者
 abbroachment	10	ә'brәutʃmәnt	对市场的垄断
 abby	9	'æbi	n. 艾比（女子名）
@@ -850,16 +850,16 @@ abderite	10	'æbdə,rait	n. 愚笨者
 abdicable	10	'æbdikŋbl	a. 可放弃的, 可辞职的
 abdicant	10	'æbdikәnt	n. 退位者	a. 逊位的
 abdicate	7	'æbdikeit	vt. 正式放弃	vi. 退位, 退出, 辞职
-abdicated	10	'æbdɪkeɪt	v. 退位；放弃
-abdicates	10	ˈæbdɪˌkeɪts	v. 放弃（职责、权力等）( abdicate的第三人称单数 ); 退位, 逊位
-abdicating	10	'æbdɪkeɪt	v. 退位；放弃
+abdicated	7	'æbdɪkeɪt	v. 退位；放弃
+abdicates	7	ˈæbdɪˌkeɪts	v. 放弃（职责、权力等）( abdicate的第三人称单数 ); 退位, 逊位
+abdicating	7	'æbdɪkeɪt	v. 退位；放弃
 abdication	7	.æbdi'keiʃәn	n. 逊位, 弃权, 辞职
 abdications	10	,æbdi'keiʃən	n. 辞职；退位
 abdicator	10	'æbdikeitә	n. 放弃者, 让位者	[法] 放弃者, 弃权者
 abdomen	5	'æbdәmen	n. 腹部	[医] 腹[部]
-abdomens	10	ˈæbdəmənz	n. 腹（部）( abdomen的复数形式 )
+abdomens	5	ˈæbdəmənz	n. 腹（部）( abdomen的复数形式 )	n. 腹部	[医] 腹[部]
 abdominal	5	æb'dɒminәl	a. 腹部的, 有腹鳍的	[医] 腹[部]的
-abdominals	10	æb'dɔminəlz	n. 腹肌（abdominal的复数）
+abdominals	5	æb'dɔminəlz	n. 腹肌（abdominal的复数）	a. 腹部的, 有腹鳍的	[医] 腹[部]的
 abdomino	10	æb'dɔminәj	comb. form表示"腹(部)"
 abdominocentesis	10	æb,dɔminәsen'ti:sis	腹腔穿刺术
 abdominoplasty	10	æb'dɔminə,plæsti	n. 腹壁整形术；腹部去脂术；腹壁成形术
@@ -870,13 +870,13 @@ abduced	10	æb'djuːs	vt. 使外展；把…引开
 abducent	10	æb'dju:sәnt	a. 外展的	[医] 外展的, 展
 abducing	10	æb'djuːs	vt. 使外展；把…引开
 abduct	6	æb'dʌkt	vt. 诱拐, 绑架, 使外展	[医] 外展, 展
-abducted	8		[法] 诱拐
+abducted	6		[法] 诱拐
 abductee	8	,æbdʌk'ti:	n. 被绑架者
-abducting	10	əb'dʌkt	vt. 绑架；诱拐；使外展
+abducting	6	əb'dʌkt	vt. 绑架；诱拐；使外展
 abduction	6	æb'dʌkʃәn	n. 诱拐, 绑架, 外展	[医] 外展, 展
-abductions	10	əb'dʌkʃn	n. 诱拐, 绑架；诱导
+abductions	6	əb'dʌkʃn	n. 诱拐, 绑架；诱导
 abductor	7	æb'dʌktә	n. 诱拐者, 绑架者, 外展肌	[医] 展肌, 外展肌
-abducts	10	æbˈdʌkts	v. 劫持, 诱拐( abduct的第三人称单数 ); <生理>使（肢体等）外展
+abducts	6	æbˈdʌkts	v. 劫持, 诱拐( abduct的第三人称单数 ); <生理>使（肢体等）外展
 abdul	6		n. 阿卜杜勒（人名）
 abdul-jabbar	10	æbˌdu:ldʒəˈbɑ:	阿布杜勒-贾霸，卡里姆（（生于 1947） 美国篮球运动员。作为洛杉矶湖人队的中锋(1975-1989年），他在1984年成为美
 abdullah	7	,æb'dʌlə	n. 阿布杜拉（人名）
@@ -916,7 +916,7 @@ aberrant	7	æ'berәnt	a. 偏离正路的, 偏离常轨的, 畸变的	[化] 异�
 aberrated	10	'æbәreitid	a. 异常的
 aberration	6	æbә'reiʃәn	n. 离开正路, 偏离, 畸变, 光行差, 心理失常, 色差	[化] 光行差; 像差
 aberrational	9		离开轨道的, 越轨的, 脱离常规的
-aberrations	10	æbə'reɪʃnz	n. 偏差( aberration的复数形式 ); 差错; 脱离常规; <心理学>心理失常
+aberrations	6	æbə'reɪʃnz	n. 偏差( aberration的复数形式 ); 差错; 脱离常规; <心理学>心理失常
 aberrometer	10	,ɑ:bә'rɔmitә	象差计
 aberystwyth	6	,æbə'ristwiθ	n. 阿伯里斯特威斯（英国威尔士西部自治市）
 abes	10	eib	n. 亚伯（男子名，等于Abraham）
@@ -925,27 +925,27 @@ abet	6	ә'bet	vt. 教唆, 煽动, 怂恿, 帮助, 支持
 abetment	10	ә'betmәnt	n. 唆使, 帮助, 煽动, 怂恿, 支持	[法] 教唆, 唆使, 教唆犯罪
 abett	10	әˊbet	v. 唆使;鼓动;怂恿
 abettal	10	ә'betәl	n. 教唆, 煽动, 帮助, 支持
-abetted	10	ə'bet	vt. 煽动, 教唆；支持	n. (Abet)人名；(意)阿贝特；(匈)奥拜特
+abetted	6	ə'bet	vt. 煽动, 教唆；支持	n. (Abet)人名；(意)阿贝特；(匈)奥拜特
 abetter	10	ә'betә	n. 唆使者, 怂恿者	[法] 教唆者, 唆使者, 煽动者
-abetting	10	ə'bet	vt. 煽动, 教唆；支持	n. (Abet)人名；(意)阿贝特；(匈)奥拜特
+abetting	6	ə'bet	vt. 煽动, 教唆；支持	n. (Abet)人名；(意)阿贝特；(匈)奥拜特
 abettor	10	ә'betә	n. 唆使者, 怂恿者
 abeyance	7	ә'beiәns	n. 中止, 暂搁, 停止, 归属待定	[化] 潜态
 abeyant	10	ә'beiәnt	a. 中止的, 暂时搁置的	[法] 中止的, 未定的, 所有人未定的
 abherent	10	әd'hiәrәnt	n. 信徒, 追随者, 拥护者
 abhominable	10	æb'hɔminəbəl	a. [废语]＝abominable
 abhor	7	әb'hɒ:	vt. 憎恶, 痛恨, 回避, 拒绝
-abhorred	10	əb'hɔː	vt. 痛恨, 憎恶
+abhorred	7	əb'hɔː	vt. 痛恨, 憎恶
 abhorrence	8	әb'hɒrәns	n. 厌恶, 痛恨
 abhorrent	7	әb'hɒrәnt	a. 令人憎恨的, 可恶的, 厌恶的, 相抵触的, 不一致的
-abhors	10	æbˈhɔ:z	v. 憎恶( abhor的第三人称单数 ); （厌恶地）回避; 拒绝; 淘汰
+abhors	7	æbˈhɔ:z	v. 憎恶( abhor的第三人称单数 ); （厌恶地）回避; 拒绝; 淘汰
 abi	8		abbr. 联合商业情报（Allied Business Intelligence）
 abiathar	10	ə'baiəθə	n. 亚比亚他（大卫王统治时期的犹太教大祭司）
 abib	10	'eibib	n. 亚笔月（犹太教历的1月, 犹太民历的7月）
 abidance	10	ә'baidәns	n. 遵守, 持续, 居住	[法] 遵守, 履行, 持续
 abide	5	ә'baid	vi. 停留, 遵守, 居留, 继续下去	vt. 忍受, 经受, 屈从于
 abider	10	ə'baɪd	vi. 停留；逗留；等候：；保持, 继续存在；持续：	vt. [常用于疑问句或否定句, 后接名词、代词或动词不定式]忍受, 容忍, 忍耐：；[古语]顶住；经受住：
-abides	10	əˈbaidz	v. 容忍( abide的第三人称单数 ); 等候; 逗留; 停留
-abiding	6	ә'baidiŋ	a. 永久的, 持久的, 不变的
+abides	5	əˈbaidz	v. 容忍( abide的第三人称单数 ); 等候; 逗留; 停留
+abiding	5	ә'baidiŋ	a. 永久的, 持久的, 不变的
 abidingly	10	ə'baidiŋli	adv. 不变地；永久地
 abidjan	9	,æbi'dʒɑ:n	n. 阿比让（科特迪瓦首都）
 abie	8		n. (Abie)人名；(以)阿比
@@ -986,9 +986,9 @@ abjunction	10	æb'dʒʌŋkʃәn	孢子切落
 abjuration	10	.æbdʒuә'reiʃәn	n. 发誓断绝, 公开放弃	[法] 宣誓放弃
 abjuratory	10	əb'dʒurə,təri	a. abjure的变形
 abjure	8	әb'dʒuә	vt. 发誓断绝, 公开放弃	[法] 誓绝, 弃绝, 公开放弃
-abjured	10	əb'dʒʊə; əb'dʒɔː	vt. 发誓放弃；公开放弃；避免
-abjures	10	æbˈdʒʊəz	v. 发誓放弃( abjure的第三人称单数 ); 郑重放弃（意见）; 宣布撤回（声明等）; 避免
-abjuring	10	əb'dʒʊə; əb'dʒɔː	vt. 发誓放弃；公开放弃；避免
+abjured	8	əb'dʒʊə; əb'dʒɔː	vt. 发誓放弃；公开放弃；避免
+abjures	8	æbˈdʒʊəz	v. 发誓放弃( abjure的第三人称单数 ); 郑重放弃（意见）; 宣布撤回（声明等）; 避免
+abjuring	8	əb'dʒʊə; əb'dʒɔː	vt. 发誓放弃；公开放弃；避免
 abkhaz	10	æbˈkæz, ɑ:bˈkɑ:z	n. 阿伯卡茨人族，阿伯卡茨人，阿伯卡茨语
 abkhazia	8	æb'keiʒə, -zi:ə, -'ka:-, a:b-	n. 阿布哈兹（格鲁吉亚的一个自治地区）
 abkhazian	10	æbˈkeɪʒən, -zi:ən, -ˈkɑ:-, ɑ:b-	n. & adj. 阿布哈西亚人[语]（的）
@@ -1002,8 +1002,8 @@ ablastmycin	10	,æblæst'maisin	除瘟霉素
 ablastous	10	әb'læstәs	无芽的
 ablatant	10	æb'leitәnt	烧蚀材料, 烧蚀层
 ablate	9	æb'leit	v. 切除, 腐蚀, 溶化掉, 烧蚀
-ablated	10	æbˈleitid	v. 融化( ablate的过去式和过去分词 )
-ablates	10	æbˈleits	v. 融化( ablate的第三人称单数 )
+ablated	9	æbˈleitid	v. 融化( ablate的过去式和过去分词 )	v. 切除, 腐蚀, 溶化掉, 烧蚀
+ablates	9	æbˈleits	v. 融化( ablate的第三人称单数 )	v. 切除, 腐蚀, 溶化掉, 烧蚀
 ablation	8	æb'leiʃәn	n. 腐蚀, 切除, 烧蚀	[化] 烧蚀
 ablatitious	10	æblə'tiʃəs	a. 消融的；磨蚀的；切除(术)的；【天体物理学】可烧蚀的(＝ ablative)
 ablatival	10	,æblә'taivәl	a. 离格的
@@ -1018,7 +1018,7 @@ ablebodied	10	ˊeiblˊbɒdid	a. 强壮的,强健的
 abled	10	'eibld	a. [前面往往带副词] (体格)强壮的, 身体(或体格)健全的；无残疾的
 ablegate	10	'æblәgeit	n. 天主教教宗为某特殊任务而派遣外地之特使,罗马教皇特使
 ableism	10	ˈeɪblɪzəm	n. 健全至上（对能力缺失者的歧视或偏见, 尤指针对身体残障人士）
-ablest	10	ˈeɪblɪst	a. 能够…的( able的最高级 ); 得以…的; 有才干的; 有本事的
+ablest	8	ˈeɪblɪst	a. 能够…的( able的最高级 ); 得以…的; 有才干的; 有本事的
 ablins	10	'eiblinz	adv. <苏>也许, 大概
 ablism	10	'eiblizm; 'eibəlizəm	n. =ableism
 abloom	10	ә'blu:m	adv. 开着花	a. 开花的
@@ -1037,16 +1037,16 @@ abmigration	10	,æbmai'^reiʃәn	n. 反常迁徙(指去秋不曾南飞候鸟今�
 abmortal	10	æb'mɔ:tәl	来自损伤部的(电流)
 abn	10	'æbn	abbr. abducent nerve 外展神经; airborne 空降的; 空中的; 机上的
 abnegate	8	'æbnigeit	vt. 放弃, 舍弃, 克制(欲望)
-abnegated	10	'æbnɪgeɪt	vt. 放弃；舍弃；禁忌
-abnegates	10	ˈæbniɡeits	v. 放弃( abnegate的第三人称单数 )
-abnegating	10	'æbnɪgeɪt	vt. 放弃；舍弃；禁忌
+abnegated	8	'æbnɪgeɪt	vt. 放弃；舍弃；禁忌
+abnegates	8	ˈæbniɡeits	v. 放弃( abnegate的第三人称单数 )	vt. 放弃, 舍弃, 克制(欲望)
+abnegating	8	'æbnɪgeɪt	vt. 放弃；舍弃；禁忌
 abnegation	9	.æbni'geiʃәn	n. 放弃, 舍弃, 克制
 abner	10	'æbnə	n. 艾伯纳（男子名）
 abnerval	10	әb'nә:vәl	来自神经的(电流)
 abneural	10	әb'njuәrәl	神经外的
 abnormal	4	æb'nɒ:mәl	a. 反常的, 不规则的, 变态的, 畸形的	n. 畸形的人
 abnormalcy	10	əb'nɔ:məlsɪ	n. 反常，畸形
-abnormalities	10	,æbnɔ:'mælitiz	n. 畸形；异常情况（abnormality的复数形式）
+abnormalities	5	,æbnɔ:'mælitiz	n. 畸形；异常情况（abnormality的复数形式）
 abnormality	5	.æbnɒ:'mæliti	n. 反常, 畸形, 变态	[化] 反常; 非正态性
 abnormalize	10	æbˊnɒːmәlaiz	使反常
 abnormally	6		adv. 不正常, 异常, (贬)不同寻常, 不规则, 变态, 反常
@@ -1056,8 +1056,8 @@ abo	9	'æbәu	[医] ABO分型法(血型)
 aboaclusion	10	,æbɔ'klu:ʒәn	无咬合, 咬合不密
 aboard	4	ә'bɒ:d	adv. 在船上, 在火车上, 在飞机上	prep. 在...之上
 aboardage	10	ә'bɔ:didʒ	n. 两船接近于平行时的相撞
-abode	6	ә'bәud	n. 住所, 住处	abide的过去式和过去分词
-abodes	10	əˈbəʊdz	n. 住所( abode的复数形式 ); 公寓; <古>（在某地的）暂住; 逗留
+abode	5	ә'bәud	n. 住所, 住处	abide的过去式和过去分词
+abodes	5	əˈbəʊdz	n. 住所( abode的复数形式 ); 公寓; <古>（在某地的）暂住; 逗留
 aboding	10	ə'bəʊd	n. 住处；营业所	v. 遵守；停留；忍受（abide的过去分词）
 abogado	10	ə'bɒɡədəʊ	[西]律师，法律顾问
 aboideau	10	,ɑ:bwɑ:'dәu	n. 低地防潮之堤坝, 水闸
@@ -1066,13 +1066,13 @@ aboiteau	10	'æbәtәj	n. 低地防潮之堤坝, 水闸
 abolish	3	ә'bɒliʃ	vt. 废止, 革除, 消灭	[经] 废除, 取消, 裁撤
 abolishable	10	ә'bɒliʃәbl	a. 可废止的, 可废除的	[法] 可废止的, 可废除的, 可撤销的
 abolisher	10	ә'bɒliʃә	n. 废除者	[法] 废除者, 撤销者
-abolishes	10	əˈbɔliʃiz	v. 废除, 废止( abolish的第三人称单数 )
-abolishing	10	ə'bɒlɪʃ	vt. 废除, 废止；取消, 革除
+abolishes	3	əˈbɔliʃiz	v. 废除, 废止( abolish的第三人称单数 )
+abolishing	3	ə'bɒlɪʃ	vt. 废除, 废止；取消, 革除
 abolishment	8	ә'bɒliʃmәnt	n. 废止, 革除, 消灭	[法] 废止, 废除, 取消
 abolition	4	.æbәu'liʃәn	n. 废除, 废奴运动	[医] 禁止, 消失
 abolitionism	9	.æbәu'liʃәnizәm	n. 废除主义, 废奴主义	[医] 活体解剖禁止论
 abolitionist	7	.æbәu'liʃәnist	n. 废除主义者, 废奴主义者
-abolitionists	10	ˌæbəˈlɪʃɵnɪsts	n. 废除主义者, 废奴主义者( abolitionist的复数形式 )
+abolitionists	7	ˌæbəˈlɪʃɵnɪsts	n. 废除主义者, 废奴主义者( abolitionist的复数形式 )
 abolitionize	10	,æbə'liʃə,naiz	vt. [主美国英语] (尤指美国南北战争)使推行废奴主义政策；使信奉废奴主义 (＝ abolitionise)
 abolium	10	ә'bɔliәm	碳氢化物油类
 abomasal	10	,æbəʊ'meɪsəl	皱胃
@@ -1080,11 +1080,11 @@ abomasum	10	,æbә'meisәm	n. 皱胃(反刍动物胃的第四部分)
 abominable	7	ә'bɒminәbl	a. 讨厌的, 令人憎恶的
 abominably	9	ә'bɒminәbli	adv. 可恶地, 讨厌地, 极端地
 abominate	8	ә'bɒmineit	vt. 厌恶, 憎恶
-abominated	10	ə'bɒmɪneɪt	vt. 痛恨；憎恶
-abominates	10	əˈbɔməˌneɪts	v. 憎恶, 厌恶, 不喜欢( abominate的第三人称单数 )
-abominating	10	ə'bɒmɪneɪt	vt. 痛恨；憎恶
+abominated	8	ə'bɒmɪneɪt	vt. 痛恨；憎恶
+abominates	8	əˈbɔməˌneɪts	v. 憎恶, 厌恶, 不喜欢( abominate的第三人称单数 )
+abominating	8	ə'bɒmɪneɪt	vt. 痛恨；憎恶
 abomination	7	ә.bɒmi'neiʃәn	n. 厌恶, 痛恶, 令人厌恶的事物
-abominations	10	əˌbɔməˈneɪʃənz	n. 嫌恶( abomination的复数形式 ); 深恶痛绝; 令人憎恶的人或事物; 可憎恶的或卑劣的习惯或行为
+abominations	7	əˌbɔməˈneɪʃənz	n. 嫌恶( abomination的复数形式 ); 深恶痛绝; 令人憎恶的人或事物; 可憎恶的或卑劣的习惯或行为
 abonement	10	'æbәunmәnt	(电话)用户
 aboon	10	ə'bu:n	adv. , prep. [苏格兰和英格兰方言] ＝ above
 aborad	10	æ'bɔ:ræd	adv. 离口侧, 对口侧
@@ -1093,23 +1093,23 @@ aborally	10	ə'bɔ:rəlɪ	adv. 离口地, 对口地
 aboriginal	5	.æbә'ridʒәnәl	a. 原始的, 土著的	n. 土著居民, 土生生物
 aboriginality	10	,æbәridʒә'næliti	n. 原始状态, 本土性
 aboriginally	10	,æbə'ridʒənli	adv. 从最初；原来
-aboriginals	9		n. 土著居民（aboriginal复数）
+aboriginals	5		n. 土著居民（aboriginal复数）
 aborigine	7		n. 土著, 土著居民, 土人
-aborigines	10	.æbә'ridʒini:z	n. 土著居民, 土生动(植)物群
+aborigines	7	.æbә'ridʒini:z	n. 土著居民, 土生动(植)物群
 aborning	10	ә'bɒ:niŋ	adv. 在诞生的时候	a. 正在产生中的
 abort	6	ә'bɒ:t	vi. 流产, 中途失败	vt. 使流产, 使失败, 使中止
-aborted	7	ә'bɒ:tid	a. 流产的, 中途失败的
+aborted	6	ә'bɒ:tid	a. 流产的, 中途失败的
 aborticide	10	ә'bɒ:tisaid	n. 堕胎, 堕胎药	[医] 堕胎; 堕胎药
 abortifacient	9	ә.bɒ:ti'feiʃәnt	n. 堕胎药	a. 堕胎的
 abortion	2	ә'bɒ:ʃәn	n. 流产, 堕胎, 失败, 夭折, 中止	[医] 流产, 小产; 顿挫
 abortionism	10	ә'bɔ:ʃәnizәm	n. 有权流产主义,对流产权的支持
 abortionist	8	ә'bɒ:ʃәnist	n. 为人堕胎者	[医] 堕胎者
-abortions	10	ə'bɔ:ʃnz	n. 小产( abortion的复数形式 ); 小产胎儿; （计划）等中止或夭折; <生>败育
+abortions	2	ə'bɔ:ʃnz	n. 小产( abortion的复数形式 ); 小产胎儿; （计划）等中止或夭折; <生>败育
 abortive	6	ә'bɒ:tiv	a. 流产的, 堕胎的, 失败的	[医] 流产的; 顿挫的
 abortively	10	ə'bɔ:tivli	adv. 失败地；流产地
-aborts	10	əˈbɔ:ts	v. （使）流产( abort的第三人称单数 ); （使）（某事物）中止; （因故障等而）（使）（飞机、宇宙飞船、导弹等）中断飞
+aborts	6	əˈbɔ:ts	v. （使）流产( abort的第三人称单数 ); （使）（某事物）中止; （因故障等而）（使）（飞机、宇宙飞船、导弹等）中断飞
 abortus	10	ә'bɒ:tәs	n. 流产胎	[医] 流产胎(体重小于500克)
-abought	10	ә'bɔ:t	vbl.abye的过去式及过去分词
+abought	10	ә'bɔ:t	vbl.abye的过去式及过去分词	v. 赎(罪), 偿
 aboukir	10	,ɑ:bu:'kiə	n. 阿布基尔（埃及一座城市）
 aboulia	10	ә'bu:liә	n. 意志力丧失
 aboulic	10	ə'bu:lik	a. aboulia的变形
@@ -1117,8 +1117,8 @@ aboulomania	10	ә,bu:lә'meiniә	意志缺失狂
 abound	5	ә'baund	vi. 大量存在, 富于, 充满
 abound in	5	əˈbaund in	v. 富于; 盛产
 abound with	5		充满,有大量的…,盛产…
-abounded	10	ə'baʊnd	vi. 富于；充满
-abounds	10	əˈbaundz	v. 大量存在, 充满, 富于( abound的第三人称单数 )
+abounded	5	ə'baʊnd	vi. 富于；充满
+abounds	5	əˈbaundz	v. 大量存在, 充满, 富于( abound的第三人称单数 )
 about	1	ә'baut	prep. 在...周围, 大约, 有关, 关于	adv. 大约, 四处, 在附近, 周围
 about clock	3		关于时钟
 about equation editor	3		关于公式编辑器
@@ -1162,8 +1162,8 @@ abrachia	10	ә'breikiә	(=abrachy)无臂(畸形)
 abradability	10	ә,breidә'biliti	耐磨性, 耐磨度, 耐磨能力
 abradant	10	ә'breidәnt	a. 摩擦的	n. 磨料
 abrade	8	ә'breid	vt. 擦伤, 磨损, 磨	[医] 擦除, 擦破; 磨损, 磨除
-abraded	9		a. 刮擦的	v. 磨损；擦掉；擦伤（abrade的过去分词）
-abrades	10	əˈbreɪdz	v. 刮擦( abrade的第三人称单数 ); <喻>（在精神方面）折磨（人）; 消磨（意志、精神等）; 使精疲力尽
+abraded	8		a. 刮擦的	v. 磨损；擦掉；擦伤（abrade的过去分词）
+abrades	8	əˈbreɪdz	v. 刮擦( abrade的第三人称单数 ); <喻>（在精神方面）折磨（人）; 消磨（意志、精神等）; 使精疲力尽
 abradibility	10	ә,breidi'biliti	可研磨性
 abradum	10	ә'breidәm	一种抛光用的氧化铝粉
 abraham	5	'eibrәhæm, -hәm	n. 亚伯拉罕（男子名）
@@ -1179,11 +1179,11 @@ abrash	10	ɑ:ˈbrɑ:ʃ, əˈbrɑ:ʒ	n. 变色（用不同的染料做成的东�
 abrasimeter	10	ә'breisi,mitә	耐磨试验仪
 abrasine	10	'æbrә,si:n	相思子素
 abrasion	7	ә'breiʒәn	n. 磨擦, 磨损, 磨损处	[化] 磨耗; 磨蚀
-abrasions	10	əb'reɪʒnz	n. 磨损( abrasion的复数形式 ); 擦伤处; <喻>摩擦; <地质>磨蚀（作用）
+abrasions	7	əb'reɪʒnz	n. 磨损( abrasion的复数形式 ); 擦伤处; <喻>摩擦; <地质>磨蚀（作用）
 abrasive	6	ә'breisiv	n. 研磨料	a. 有研磨作用的
 abrasively	9		adv. 有磨蚀作用, 使人厌烦, 粗鲁
 abrasiveness	9		[化] 磨损性
-abrasives	10	əb'reɪsɪvz	n. （研）磨料, 磨蚀剂( abrasive的复数形式 ); <地质>磨蚀岩屑
+abrasives	6	əb'reɪsɪvz	n. （研）磨料, 磨蚀剂( abrasive的复数形式 ); <地质>磨蚀岩屑
 abrastol	10	ә'bræstәul	β-萘酚-α-一元磺酸钙
 abration	10	ә'breiʃәn	侵蚀作用
 abraxas	10	ә'bræksәs	n. 古时刻在玉石上避邪的文字, 刻有这种符的玉石
@@ -1208,8 +1208,8 @@ abridgable	10	ə'bridʒəbl	adj. 可以删节的（等于abridgeable）
 abridge	8	ә'bridʒ	vt. 缩短, 删节, 减少, 剥夺	[法] 剥夺; 节略
 abridged	8		a. 删节的；削减的
 abridgement	9	ә'bridʒmәnt	n. 节本, 节略, (权利/自由的)剥夺	[计] 节略, 缩写
-abridges	10	əˈbrɪdʒz	v. 节略( abridge的第三人称单数 ); 减少; 缩短; <古>剥夺（某人的）权利（或特权等）
-abridging	10	ə'brɪdʒ	vt. 删节；缩短；节略
+abridges	8	əˈbrɪdʒz	v. 节略( abridge的第三人称单数 ); 减少; 缩短; <古>剥夺（某人的）权利（或特权等）
+abridging	8	ə'brɪdʒ	vt. 删节；缩短；节略
 abridgment	9	ә'bridʒmәnt	n. 删节, 删节本, 缩短, 限制
 abrim	10	ә'brim	adv. 充满着	a. 充满着的
 abrin	10	'eibrin	(=jequirtin)红豆因, 相思豆毒素(旧名相思豆毒硷)
@@ -1218,9 +1218,9 @@ abroach	10	ә'brәutʃ	adv. 开个口使水流出	a. 开口的
 abroad	3	ә'brɒ:d	adv. 往国外, 到室外, 到处	a. 往国外的, 在室外的, 广泛四散的
 abrogable	10	'æbrəuɡəbl	a. abrogate的变形
 abrogate	7	'æbrәgeit	vt. 废除, 取消	[经] 取消, 废除, 不生效(的法令)
-abrogated	10	'æbrəgeɪt	vt. 废除；取消
-abrogates	10	ˈæbrəˌgeɪts	v. 废除（法律等）( abrogate的第三人称单数 ); 取消; 去掉; 抛开
-abrogating	10	'æbrəgeɪt	vt. 废除；取消
+abrogated	7	'æbrəgeɪt	vt. 废除；取消
+abrogates	7	ˈæbrəˌgeɪts	v. 废除（法律等）( abrogate的第三人称单数 ); 取消; 去掉; 抛开
+abrogating	7	'æbrəgeɪt	vt. 废除；取消
 abrogation	8	.æbrәu'geiʃәn	n. 废除, 取消	[经] 废除, 取消
 abrood	10	ә'bru:d	[英, 方]正在孵化
 abrotanum	10	ә'brɔtәnәm	青蒿(强壮剂)
@@ -1248,21 +1248,21 @@ abscissa	10	æb'sisә	n. 横坐标	[化] 横坐标
 abscission	8	æb'siʒәn	n. 切断, 除去	[医] 切除
 abscissus	10	æb'sisәs	正截, 断片
 abscond	7	әb'skɒnd	vi. 潜逃, 逃匿	[经] (为躲避罪责,债务等)潜逃
-absconded	10	əb'skɒnd; æb-	vi. 逃匿, 潜逃；避债
+absconded	7	əb'skɒnd; æb-	vi. 逃匿, 潜逃；避债
 abscondence	10	әb'skɒndәns	n. 潜逃, 逃匿	[法] 潜逃, 逃亡
-absconding	10	əb'skɔndiŋ	n. 弃保潜逃	v. 潜逃, 逃匿（abscond的现在分词形式）
+absconding	7	əb'skɔndiŋ	n. 弃保潜逃	v. 潜逃, 逃匿（abscond的现在分词形式）
 absconditus	10	әb'skɔnditәs	隐藏的
-absconds	10	æbˈskɔndz	v. （尤指逃避逮捕）潜逃, 逃跑( abscond的第三人称单数 )
+absconds	7	æbˈskɔndz	v. （尤指逃避逮捕）潜逃, 逃跑( abscond的第三人称单数 )
 absconsio	10	'æbskɔnsiәu	[拉]骨窝
 abseil	8	'ɑ:bzail	n. (登山运动中的)沿绳滑下法
-abseiled	10	ˈɑ:bzaild	v. （登山运动中的）沿绳滑下法( abseil的过去式和过去分词 )
-abseiling	10	æb'si:lɪŋ	v. （登山运动中的）沿绳滑下法( abseil的现在分词 )
-abseils	10	ˈɑ:bzailz	v. （登山运动中的）沿绳滑下法( abseil的第三人称单数 )
+abseiled	8	ˈɑ:bzaild	v. （登山运动中的）沿绳滑下法( abseil的过去式和过去分词 )
+abseiling	8	æb'si:lɪŋ	v. （登山运动中的）沿绳滑下法( abseil的现在分词 )
+abseils	8	ˈɑ:bzailz	v. （登山运动中的）沿绳滑下法( abseil的第三人称单数 )
 absence	2	'æbsәns	n. 缺席, 缺乏, 没有	[医] 失神
 absence of mind	2		心不在焉
 absence seizure	5	ˈæbsəns ˈsi:ʒə	失神发作
 absence without notice	2		悄悄熘走,不辞而别
-absences	10	ˈæbsənsiz	n. 缺席( absence的复数形式 ); 离开; 不在场的次数或时间; 缺乏
+absences	2	ˈæbsənsiz	n. 缺席( absence的复数形式 ); 离开; 不在场的次数或时间; 缺乏
 absent	4	'æbsәnt	a. 缺席的, 不在的, 缺乏的, 漫不经心的	vt. 使缺席
 absent from	4		缺席,不在,没到场,没参加
 absent oneself	5		缺席,不在,没到场,没参加
@@ -1270,15 +1270,15 @@ absent oneself from	5		v. 缺席,不到
 absent with leave	4		请假缺席
 absent-minded	10	'æbsәnt'maindid	a. 心不在焉的, 健忘的
 absentation	10	,æbsәn'teiʃәn	n. 缺席
-absented	10	'æbs(ə)nt	a. 缺席的；缺少的；心不在焉的；茫然的	vt. 使缺席
+absented	4	'æbs(ə)nt	a. 缺席的；缺少的；心不在焉的；茫然的	vt. 使缺席
 absentee	6	.æbsәn'ti:	n. 缺席者, 不在者	[经] 缺勤者, 缺席者, 未到工者
 absenteeism	6	æbsәn'ti:iz(ә)m	n. 经常无故缺席, 旷职, 旷工, 旷课	[经] 有计划的怠工, 旷工
-absentees	10	ˌæbsənˈti:z	n. 缺席者( absentee的复数形式 ); 缺勤者; 在外地主; 外住者
-absenting	10	ˈæbsəntɪŋ	v. 缺席, 不参加, 不在( absent的现在分词 )
+absentees	6	ˌæbsənˈti:z	n. 缺席者( absentee的复数形式 ); 缺勤者; 在外地主; 外住者
+absenting	4	ˈæbsəntɪŋ	v. 缺席, 不参加, 不在( absent的现在分词 )
 absently	6	'æbsәntli	adv. 心不在焉地
 absentmindedly	7		adv. 茫然地；精神不集中地
 absentmindedness	10	'æbsənt'maindidnis	n. 恍惚；心不在焉
-absents	10	ˈæbsənts	v. 缺席, 不参加, 不在( absent的第三人称单数 )
+absents	4	ˈæbsənts	v. 缺席, 不参加, 不在( absent的第三人称单数 )
 absinth	10	'æbsinθ	n. 艾酒	[医] 苦艾酒; 苦艾
 absinthe	8	'æbsinθ	n. 艾酒
 absinthin	10	æb'sinθin	n. 苦艾素
@@ -1291,7 +1291,7 @@ absolute music	3		纯音乐
 absolute pitch	3	ˈæbsəlju:t pitʃ	n. 音高辨别力
 absolutely	2	'æbsәlu:tli	adv. 完全地, 绝对地, 确确实实地
 absoluteness	9	'æbsәlu:tnis	n. 绝对, 完全, 无限制
-absolutes	10	ˈæbsəlju:ts	n. 绝对真理（指思想或原理）( absolute的复数形式 )
+absolutes	3	ˈæbsəlju:ts	n. 绝对真理（指思想或原理）( absolute的复数形式 )
 absolution	7	æbsә'lu:ʃәn	n. 免罪, 赦免, 免除	[法] 免罚, 赦免, 免除
 absolutions	10	æbsə'luːʃ(ə)n	n. 赦免；免罪
 absolutism	8	'æbsәlu:tizm	n. 专制主义, 专制政体论, 绝对主义	[法] 专制主义, 专制政治论, 绝对主义
@@ -1303,10 +1303,10 @@ absolutizing	10	'æbsəl(j)uːtaɪz	vt. 使……绝对化
 absolutory	10	æb'sɔljjtәri	a. 给予赦免的, 给予宽恕的
 absolvable	10	æb'zɔlvәbl	a. 可赦免的
 absolve	6	әb'zɒlv	vt. 宣告...无罪, 赦免, 免除	[经] 免偿(债务), 解除
-absolved	10	əb'zɒlv	vt. 免除；赦免；宣告…无罪
+absolved	6	əb'zɒlv	vt. 免除；赦免；宣告…无罪
 absolvent	10	әb'zɒlvәnt	a. 赦免的	[法] 赦免者
-absolves	10	əbˈzɔlvz	v. 宣告…无罪, 赦免…的罪行, 宽恕…的罪行( absolve的第三人称单数 ); 不受责难, 免除责任 [义务]
-absolving	10	əb'zɒlv	vt. 免除；赦免；宣告…无罪
+absolves	6	əbˈzɔlvz	v. 宣告…无罪, 赦免…的罪行, 宽恕…的罪行( absolve的第三人称单数 ); 不受责难, 免除责任 [义务]
+absolving	6	əb'zɒlv	vt. 免除；赦免；宣告…无罪
 absonant	10	'æbsәnәnt	a. 不协调的, 不和谐的
 absorb	3	әb'sɒ:b	vt. 吸收, 使全神贯注, 同化, 买进, 理解, 承受, 忍受, 承担	[医] 吸收
 absorbability	10	әb.sɒ:bә'biliti	n. 可吸收性	[机] 吸收本领, 被吸收性
@@ -1314,15 +1314,15 @@ absorbable	9	әb'sɒ:bәbl	a. 可吸收的, 容易被吸收的	[医] 可吸收�
 absorbance	9	әb'sɒ:bәns	n. 吸光率	[化] 吸光度; 吸收度
 absorbant	10	әb'sɔ:bәnt	a. 能吸收的	n. 吸收剂
 absorbate	10	әb'sɔ:beit	n. 被吸收的物质
-absorbed	7	әb'sɒ:bd	a. 全神贯注的, 一心一意的	[机] 被吸收的
+absorbed	3	әb'sɒ:bd	a. 全神贯注的, 一心一意的	[机] 被吸收的
 absorbedly	10	әb'sɒ:bidli	adv. 入神地, 全神贯注地, 专心一意地
 absorbefacient	10	әb.sɒ:bә'feiʃәnt	a. 吸收性的	n. 吸收剂
 absorbency	9	әb'sɒ:bәnsi	n. 吸收性, 吸光度	[计] 吸墨性
 absorbent	7	әb'sɒ:bәnt	a. 能吸收的	n. 吸收剂
 absorbentia	10	әb'sɔ:bәntiә	[拉]吸收剂
 absorber	7	әb'sɔ:bә	n. 吸收器	[化] 吸收剂; 消振器; 缓冲器; 吸收器; 吸收体
-absorbing	6	әb'sɒ:biŋ	a. 吸引人的, 非常有趣的	[机] 吸收的
-absorbs	10	əbˈsɔ:bz	v. 吸收（液体、气体等）( absorb的第三人称单数 ); 支付; 吞并; 理解
+absorbing	3	әb'sɒ:biŋ	a. 吸引人的, 非常有趣的	[机] 吸收的
+absorbs	3	əbˈsɔ:bz	v. 吸收（液体、气体等）( absorb的第三人称单数 ); 支付; 吞并; 理解
 absorptance	10	әb'sɒ:ptәns	n. 吸收比	[化] 吸收比
 absorptiometer	10	әb,sɔ:pʃi'ɔmitә	n. 吸收计, 吸收测定器, 溶气汁, 调稠器
 absorptiometry	10	әb,sɔ:pʃi'ɔmitri	吸光测定法, 吸收测量学
@@ -1333,14 +1333,14 @@ absorptivity	10	әbsɔ:p'tiviti	n. 吸收性, 吸收率	[计] 吸收性, 吸收�
 absquatulate	10	æb'skwɒtjuleit	vi. 逃走, 溜脱	[法] 逃脱, 逃走, 拐逃
 absquatulation	10	æb,skwɔtjj'leiʃәn	n. 开小差
 abstain	6	әb'stein	vi. 自制, 戒绝, 弃权, 回避
-abstained	10	əb'steɪn	vi. 自制；放弃；避免
+abstained	6	əb'steɪn	vi. 自制；放弃；避免
 abstainer	8	әb'steinә	n. 节制者, 弃权者
-abstains	10	əbˈsteinz	v. 戒（尤指酒）, 戒除( abstain的第三人称单数 ); 弃权（不投票）
+abstains	6	əbˈsteinz	v. 戒（尤指酒）, 戒除( abstain的第三人称单数 ); 弃权（不投票）
 abstemious	9	æb'sti:mjәs	a. 有节制的, 节约的
 abstemiously	10	'əbsti:mɪəslɪ	adv. 适中地; 有节制地; 适度地
 abstention	6	әb'stenʃәn	n. 戒绝, 回避, 弃权
 abstentionism	10	əb'stenʃənizəm	n. 回避政策；不干涉主义
-abstentions	10	æbˈstenʃənz	n. 戒除( abstention的复数形式 ); 避免; 弃权; 戒绝者
+abstentions	6	æbˈstenʃənz	n. 戒除( abstention的复数形式 ); 避免; 弃权; 戒绝者
 abstentious	8	æb'stenʃəs	a. 有节制的
 absterge	10	әb'stә:dʒ	vt. 洗净, 擦去
 abstergent	10	әb'stә:dʒәnt	a. 去垢的	n. 洗洁剂
@@ -1355,17 +1355,17 @@ abstract art	3	ˈæbstrækt ɑ:t	n. 抽象派，抽象主义
 abstract entity	3	ˈæbstrækt ˈentiti	抽象实体
 abstract thought	3	ˈæbstrækt θɔ:t	抽象思考
 abstractable	10	æb'stræktəbl	a. abstract的变形
-abstracted	7	æb'stræktid	a. 心不在焉的, 出神的, 分离出的
+abstracted	3	æb'stræktid	a. 心不在焉的, 出神的, 分离出的
 abstractedly	9		adv. 心不在焉, 抽出了, 分心, 出神
 abstractedness	10	,æb'stræktidnis	出神；发呆
 abstraction	5	æb'strækʃәn	n. 抽象化, 心不在焉, 空想, 提炼, 抽象派作品	[化] 提取; 抽取; 夺取; 夺取反应; 除去
 abstractionism	10	æb'strækʃәnizm	n. 抽象派, 抽象派艺术
 abstractionist	9	æb'strækʃәnist	n. 抽象派艺术家
-abstractions	10	æbˈstrækʃənz	n. 抽象( abstraction的复数形式 ); <逻>抽象; 抽象概念; 抽象化
+abstractions	5	æbˈstrækʃənz	n. 抽象( abstraction的复数形式 ); <逻>抽象; 抽象概念; 抽象化
 abstractive	10	æb'strækәtiv	a. 具有抽象能力的, 摘要式的
 abstractly	8	æb'stræktli	adv. 抽象地；理论上地
 abstractness	9		n. 抽象性
-abstracts	10	ˈæbstrækts	n. 抽象概念( abstract的名词复数 ); 抽象派艺术作品; 摘要
+abstracts	3	ˈæbstrækts	n. 抽象概念( abstract的名词复数 ); 抽象派艺术作品; 摘要
 abstractum	10	æb'stræktәm	[拉]强散剂
 abstruse	8	æb'stru:s	a. 难解的, 深奥的
 abstruseness	10	æb'stru:siti	n. 难解, 深奥
@@ -1373,7 +1373,7 @@ abstrusity	10	æb'stru:sәti	n. 难解, 深奥
 absurd	4	әb'sә:d	a. 荒谬的, 不合理的, 可笑的	n. 荒诞
 absurdism	10	әb'sә:dizәm	n. 荒诞主义
 absurdist	9	әb'sә:dist	n. 荒诞主义者
-absurdities	10	əb'sɜːdɪtɪ	n. 荒谬；谬论；荒谬的言行
+absurdities	6	əb'sɜːdɪtɪ	n. 荒谬；谬论；荒谬的言行
 absurdity	6	әb'sә:diti	n. 荒谬, 悖理, 荒谬的言行
 absurdly	6	әb'sә:dli	adv. 荒谬地, 荒唐地, 愚蠢地
 absurdness	10	әb'sә:dnis	n. 荒谬, 愚蠢
@@ -1388,7 +1388,7 @@ abundant	4	ә'bʌndәnt	a. 丰富的, 充分的, 大量的
 abundantly	6	ә'bʌndәntli	adv. 大量地, 丰富地
 abusage	10	ә'bju:sidʒ	n. 文字的滥用
 abuse	2	ә'bju:s.ә'bju:z	n. 滥用, 虐待, 恶习, 辱骂	vt. 滥用, 辱骂, 虐待
-abused	6		n. 受虐；滥用, 恶习
+abused	2		n. 受虐；滥用, 恶习
 abuser	5		n. 滥用者
 abusive	5	ә'bju:siv	a. 恶言谩骂的, 被滥用的, 腐败的, 虐待的
 abusively	9		adv. 辱骂性, 陋习性, 被滥用, 滥用, 骂人
@@ -1397,13 +1397,13 @@ abustle	10	ә'bʌsl	a. 忙碌的, 熙来攘往的
 abut	7	ә'bʌt	v. 邻接, 毗邻
 abutilon	10	ә'bju:tilәn	n. 苘麻属植物
 abutment	8	ә'bʌtmәnt	n. 邻接, 接界, 桥台	[医] 桥基, 基牙
-abuts	10	əˈbʌts	v. （与…）邻接( abut的第三人称单数 ); （与…）毗连; 接触; 倚靠
+abuts	7	əˈbʌts	v. （与…）邻接( abut的第三人称单数 ); （与…）毗连; 接触; 倚靠
 abutt	10	әˊbʌt	v. 邻接;毗连;贴近;接触;紧靠
 abuttal	10	ә'bʌtl	n. 邻接, 毗连
 abuttals	10	ә'bʌtәls	n. 地界	[法] 地界
-abutted	10	ə'bʌt	v. 邻接；毗邻；紧靠	n. (Abut)人名；(英、土)阿布特
+abutted	7	ə'bʌt	v. 邻接；毗邻；紧靠	n. (Abut)人名；(英、土)阿布特
 abutter	10	ә'bʌtә	n. 毗邻业主	[法] 邻近住户, 相邻业主
-abutting	10	ә'bʌtiŋ	a. 邻接的
+abutting	7	ә'bʌtiŋ	a. 邻接的
 abuzz	10	ә'bʌz	a. 嗡嗡的, 嘈杂的
 abvolt	10	æb'vәult	n. C.G.S(厘米一克一秒)制的电位差单位(等于1亿分之一伏特)
 aby	10	ә'bai	vt. 偿；赎（罪）
@@ -1416,7 +1416,7 @@ abysmally	8	ə'bɪzməlɪ	adv. 极糟地; 可怕地; 完全地; 极端地
 abysmals	10	ə'bɪzm(ə)l	adj. 深不可测的，无底的，(像)深渊的；无法衡量的；极度的
 abyss	6	ә'bis	n. 深渊, 深邃, 地狱
 abyssal	9	ә'bisәl	a. 深不可测的, 深海的	[法] 海底深处的, 深渊的
-abysses	10	əˈbɪsiz	n. 深渊( abyss的复数形式 ); （智力等方面的）深邃; (the ～)地狱; 海洋深处
+abysses	6	əˈbɪsiz	n. 深渊( abyss的复数形式 ); （智力等方面的）深邃; (the ～)地狱; 海洋深处
 abyssinia	8	.æbi'sinjә	n. 阿比西尼亚
 abyssinian	8	.æbi'sinjәn	a. 阿比西尼亚的	n. 阿比西尼亚人, 埃塞俄比亚人
 abyssopelagic	10	ә,bisәjpe'lædʒik	a. [海洋]深渊的
@@ -1444,10 +1444,10 @@ academic term	2		学术术语	学期
 academic year	2		学年
 academical	9	,ækә'demikәl	n. 大学制服
 academically	5	.ækә'demikәli	adv. 学术上；学业上
-academicals	10	.ækә'demiklz	n. 大学服装
+academicals	9	.ækә'demiklz	n. 大学服装
 academician	7	ә.kædә'miʃәn	n. 学会会员, 院士, 学究, 大学生, 学者
 academicism	10	.ækә'demisizәm	n. 艺术上的墨守成规, 学究气
-academics	10	ækə'demɪks	n. 学习, 学术; 学者( academic的复数形式 ); 大学教师; [复数]（院校的）学术活动; [A-]柏拉图哲学信奉
+academics	2	ækə'demɪks	n. 学习, 学术; 学者( academic的复数形式 ); 大学教师; [复数]（院校的）学术活动; [A-]柏拉图哲学信奉
 academism	10	ә'kædәmizәm	n. (=academicism)学院派, 学院风气
 academize	10	ә'kædә,maiz	v. 使...成为刻板传统的
 academy	4	ә'kædәmi	n. 学院, 院校, 学会
@@ -1509,22 +1509,22 @@ acaustophytolith	10	ei,kɔ:stә'faitәliθ	非可燃性植物岩
 acavyl	10	'ækәvil	(=dicumarol)双香豆素
 acc	8		[计] 累加, 累加器, 异步通信控制	[医] 阳极通电收缩
 accede	6	æk'si:d	vi. 同意, 正式加入, 就任, 继任
-acceded	10	ək'siːd	vi. 加入；同意；就任
-accedes	10	ækˈsi:dz	v. （正式）加入( accede的第三人称单数 ); 答应; （通过财产的添附而）增加; 开始任职
-acceding	10	ək'siːd	vi. 加入；同意；就任
+acceded	6	ək'siːd	vi. 加入；同意；就任
+accedes	6	ækˈsi:dz	v. （正式）加入( accede的第三人称单数 ); 答应; （通过财产的添附而）增加; 开始任职
+acceding	6	ək'siːd	vi. 加入；同意；就任
 acceerative	10	æk'selәrәtiv	加[催]速的, 促进的
 accel	10	æk'səl	abbr. accelerando (Italian=accelerating) （意大利语）加速（的）; accelerati
 accelerando	10	æk,selә'rændәu	a. [乐]渐速的	adv. [乐]渐速地	n. [乐]渐速音
 accelerant	9	әk'selәrәnt	n. 促进剂, 加速进程的东西	a. 促进的, 加速的
 accelerate	4	әk'selәreit	v. 加速, 促进
-accelerated	5	әk'selәreitid	a. 加快的	[医] 加速的
-accelerates	10	ækˈseləreits	v. （使）加快, （使）增速( accelerate的第三人称单数 ); 促使…早日发生
-accelerating	6	æk'selәreitiŋ	[计] 加速
+accelerated	4	әk'selәreitid	a. 加快的	[医] 加速的
+accelerates	4	ækˈseləreits	v. （使）加快, （使）增速( accelerate的第三人称单数 ); 促使…早日发生
+accelerating	4	æk'selәreitiŋ	[计] 加速
 acceleration	5	әk.selә'reiʃәn	n. 加速, 促进, 加速度	[化] 加速度
-accelerations	10	ækˌseləˈreɪʃənz	n. 加速( acceleration的复数形式 ); <物>加速度; （车辆）加速能力; （优秀学生的）跳级
+accelerations	5	ækˌseləˈreɪʃənz	n. 加速( acceleration的复数形式 ); <物>加速度; （车辆）加速能力; （优秀学生的）跳级
 accelerative	9	әk'selәrәtiv	a. 加速的, 促进的
 accelerator	5	әk'selәreitә	n. 加速剂, 加速器, 油门	[化] 加速器; 早强剂; 促进剂; 硫化促进剂
-accelerators	10	ək'seləreɪtəz	n. <物>（粒子）加速器( accelerator的复数形式 ); 加速者; <化>加速剂; <英>（二轮或三轮的小型）摩托车
+accelerators	5	ək'seləreɪtəz	n. <物>（粒子）加速器( accelerator的复数形式 ); 加速者; <化>加速剂; <英>（二轮或三轮的小型）摩托车
 acceleratory	10	ək'selərə,tɔri	a. 加速的；催促的（等于accelerative）
 accelerin	10	æk'selәrin	促凝血球蛋白, 第V因子
 accelerogram	10	æk'selәrә^ræm	n. (显示地震中颤动加速度的)加速度图
@@ -1534,15 +1534,15 @@ accend	10	ək'send	vt. [废语]点燃
 accension	10	ək'senʃən	n. accend的变形
 accent	3	'æksәnt	n. 重音, 口音, 特点, 注重点	vt. 重读, 加重音号于, 强调
 accent mark	3		重音符号
-accented	8	ˈæksentɪd	a. 带…腔调的；带…口音的
+accented	3	ˈæksentɪd	a. 带…腔调的；带…口音的
 accentor	10	æk'sentә	n. 鸣禽, 领唱者
-accents	10	ˈæksənts	n. 重音( accent的名词复数 ); 口音; 强调; 读音符号（标在字母上）
+accents	3	ˈæksənts	n. 重音( accent的名词复数 ); 口音; 强调; 读音符号（标在字母上）
 accentuable	10	æk'sentʃu:əbl	a. accent的变形
 accentual	9	æk'sentjuәl	a. 重音的, 根据重音定节奏的
 accentuality	10	æk,sentju'æləti	n. accentual的变形
 accentuate	5	æk'sentjueit	vt. 以重音念, 强调, 重读
-accentuated	9		加重
-accentuates	10	ækˈsentʃu:ˌeɪts	v. 重读( accentuate的第三人称单数 ); 使突出; 使恶化; 加重音符号于
+accentuated	5		加重
+accentuates	5	ækˈsentʃu:ˌeɪts	v. 重读( accentuate的第三人称单数 ); 使突出; 使恶化; 加重音符号于
 accentuation	9	æk.sentju'eiʃәn	n. 重读, 加重音符号, 强调	[医] 增强, 亢进
 accentuator	10	æk'sentjueitә	n. 着重者, 强调者
 accenture	10	'æksentʃəl	n. 埃森哲咨询公司
@@ -1558,33 +1558,33 @@ acceptable	3	әk'septәbl	a. 可接受的, 合意的, 可忍受的
 acceptably	8	әk'septәbli	adv. 可欣然接受地, 承受得住地, 能合人意地
 acceptance	3	әk'septәns	n. 接受, 接纳, 承认, 同意, 赞同, 容忍, 相信	[经] 承兑, 认付, (工程)验收
 acceptance speech	3		总统候选人接受提名演讲
-acceptances	10	əkˈseptənsiz	n. 接受( acceptance的复数形式 ); 接纳; 无怨接受（逆境、困境等）; 赞成
+acceptances	3	əkˈseptənsiz	n. 接受( acceptance的复数形式 ); 接纳; 无怨接受（逆境、困境等）; 赞成
 acceptancy	10	ək'septənsɪ	n. 愿意(或乐意)接受；容易接受；迅速接受；接受；领受；收受；接纳
 acceptant	10	әk'septәnt	a. 接受的, 愿接受的	n. 接受者
 acceptation	10	.æksep'teiʃәn	n. 词的通用意义, 赞同, 承认
-accepted	4	әk'septid	a. 公认的, 一般承认的	[经] 已承兑, 已认付
+accepted	1	әk'septid	a. 公认的, 一般承认的	[经] 已承兑, 已认付
 acceptee	10	'æksep'ti:	n. 被接受的人
 accepter	10	әk'septә(r)	n. 领受人, 承兑人, 受体, 受主	[经] 承兑人, 验收人
 acceptilation	10	әksepti'leiʃәn	[律](苏格兰法律)正式解除债务
-accepting	8	әk'septiŋ	a. 易接受的；赞同的；[商业]承兑的
+accepting	1	әk'septiŋ	a. 易接受的；赞同的；[商业]承兑的
 acceptive	10	әk'septiv	a. 易接纳的, 可领受的
 acceptor	9	әk'septә	n. 接受者, 承兑人, 接收器	[化] 接纳体; 接受体; 受体; 受主; 被诱物
-acceptors	10	ək'septə	n. [金融] 承兑人；接受者；接收器
+acceptors	9	ək'septə	n. [金融] 承兑人；接受者；接收器
 acceretion	10	,æksә'reʃәn	促进生长伐, 重度疏伐
 access	1	'ækses	n. 通路, 入口, 接近, 进入, 使用权, 发作	vt. 访问, 存取, 接近, 使用	[计] 访问, 存取
 access course	1	ˈækses kɔː(r)s	n. （为没有所需学历者而设的）高校入学补习课程
 access program	1		本台自供节目
 access road	1		入境道路;支路,岔路
 accessary	8	әk'sesәri	a. 附属的, 附带的, 从犯的	n. 附件, 同谋, 从犯
-accesses	10	ˈæksesiz	n. 接近( access的名词复数 ); 增加; （感情等的）突发; 入口
+accesses	1	ˈæksesiz	n. 接近( access的名词复数 ); 增加; （感情等的）突发; 入口
 accessibility	5	әk.sesә'biliti	n. 易接近, 可进入	[化] 可及性; 可达性; 可接近性; 吸湿性
 accessible	4	әk'sesәbl	a. 易接近的, 可进入的, 可使用的, 易受影响的, 可理解的
 accessibly	10	әk'sesәbli	adv. 可接近地, 可亲地, 通达情理地
 accession	5	æk'seʃәn	n. 到达, 即位, 增加, 同意, 发作, 正式接受	vt. 登记入册
 accessional	10	æk'seʃənәl	a. 附加的, 另外的
-accessioned	10	ək'seʃ(ə)n	n. 增加；就职；到达	vt. 登记入册
-accessioning	10	ək'seʃ(ə)n	n. 增加；就职；到达	vt. 登记入册
-accessions	10	ækˈseʃənz	n. 增加( accession的名词复数 ); 就职; 增加物; （对同盟、国际条约等的）正式加入
+accessioned	5	ək'seʃ(ə)n	n. 增加；就职；到达	vt. 登记入册
+accessioning	5	ək'seʃ(ə)n	n. 增加；就职；到达	vt. 登记入册
+accessions	5	ækˈseʃənz	n. 增加( accession的名词复数 ); 就职; 增加物; （对同盟、国际条约等的）正式加入
 accessit	10	æk'sesit	n. (英国及法国学校中颁给学生的)二等奖(状)
 accessment	10	əˈsesmənt	n. 通路	[网络] 评估；组织执行力；接近
 accessorial	10	.æksә'sɒ:riәl	a. 附属的, 增加的
@@ -1610,7 +1610,7 @@ accidentalist	10	æksɪ'dentəlɪst	n. 偶然论者	a. 偶然论的
 accidentally	5	.æksi'dentli	adv. 偶然地, 意外地
 accidented	10	'æksidentid	a. 凹凸不平坦的
 accidently	9	.æksi'dentli	adv. 偶然地；意外地
-accidents	8		n. 意外事故；事故（accident的复数）
+accidents	2		n. 意外事故；事故（accident的复数）	n. 意外事件, 机遇, 事故, 次要方面	[化] 意外事故; 事故
 accidie	10	'æksidi	n. 倦怠, 漠然
 accipiter	10	æk'sipitә	n. 鹰属禽鸟, 猛禽	[医] 鹰爪带
 accipiters	10	æk'sipitə	n. 猛禽；鹰类
@@ -1620,12 +1620,12 @@ accipitrine	10	æk'sipitrain; -trin	【鸟类】	a. 鹰的;鹰科 (Accipitridae)
 accite	10	æk'sait	vt. 引用, 引述：；召集；召唤
 acclaim	6	ә'kleim	n. 喝彩, 欢呼, 赞同	v. 欢呼, 喝彩, 称赞
 acclaimed	6	ə'kleɪmd	v. 欢呼（acclaim的过去式及过去分词）	a. 受到赞扬的
-acclaiming	10	əˈkleimɪŋ	v. 向…欢呼( acclaim的现在分词 ); 向…喝彩; 称赞…; 欢呼或拥戴（某人）为…
-acclaims	10	əˈkleimz	v. 向…欢呼( acclaim的第三人称单数 ); 向…喝彩; 称赞…; 欢呼或拥戴（某人）为…
+acclaiming	6	əˈkleimɪŋ	v. 向…欢呼( acclaim的现在分词 ); 向…喝彩; 称赞…; 欢呼或拥戴（某人）为…
+acclaims	6	əˈkleimz	v. 向…欢呼( acclaim的第三人称单数 ); 向…喝彩; 称赞…; 欢呼或拥戴（某人）为…
 acclamation	8	.æklә'meiʃәn	n. 欢呼, 称赞, 喝彩
 acclamatory	10	ә'klæmәtәri	a. 欢呼的, 喝彩的
 acclimate	7	ә'klaimit	vt. 使适应, 使服水土	vi. 服水土, 适应新环境
-acclimated	10	'æklɪmeɪt; ə'klaɪmət	vi. 服水土；适应新环境	vt. 使适应；使服水土
+acclimated	7	'æklɪmeɪt; ə'klaɪmət	vi. 服水土；适应新环境	vt. 使适应；使服水土
 acclimates	10	əˈklaimits	v. 使适应新环境, 使服水土服水土, 适应( acclimate的第三人称单数 )
 acclimating	10	'æklɪmeɪt; ə'klaɪmət	vi. 服水土；适应新环境	vt. 使适应；使服水土
 acclimation	9	.æklai'meiʃәn	n. 服水土, 顺应, 适应环境	[化] 驯化
@@ -1636,20 +1636,20 @@ acclimatization	9	ә,klaimәtai'zeiʃәn	n. 服水土, 顺应, 适应环境	[化
 acclimatize	9	ә'klaimәtaiz	vt. 使适应新环境, 使服水土	vi. 服水土
 acclimatized	9	ə'klaimətaiz	vt. 使适应新环境, 使服水土
 acclimatizes	10	əˈklaɪməˌtaɪziz	v. （使）服水土, （使）适应新气候或环境( acclimatize的第三人称单数 )
-acclimatizing	10	ə'klaimətaiz	vt. 使适应新环境, 使服水土
+acclimatizing	9	ə'klaimətaiz	vt. 使适应新环境, 使服水土
 acclive	10	ә'kliv	倾斜的, 有坡度的
 acclivities	10	ə'klɪvɪtɪ	n. 向上的斜坡；[建] 上斜
 acclivitous	10	ә'klivitәs	a. 上斜的
 acclivity	10	ә'kliviti	n. 上坡
 acclivous	10	ә'klaivәs	a. 倾斜的, 向上斜的
 accolade	6	.ækәu'leid	n. 荣誉, 赞美, 骑士爵位的授予礼, 连谱号
-accolades	10	ˈækəˌleɪdz	n. <音>（连结几行谱表的）连谱号( accolade的复数形式 ); 嘉奖; <建>（窗、门上方的）桃尖拱形线脚; 册封爵士
+accolades	6	ˈækəˌleɪdz	n. <音>（连结几行谱表的）连谱号( accolade的复数形式 ); 嘉奖; <建>（窗、门上方的）桃尖拱形线脚; 册封爵士
 accom-plished	10	ə'kʌmplɪʃt; ə'kɒm-	adj. 完成的；熟练的，有技巧的；有修养的；有学问的
 accommodable	10	ə'kɔmədəbəl	a. 可适应的；可适合的
 accommodate	3	ә'kɒmәdeit	vt. 使适应, 调和, 通融, 容纳, 向...提供	vi. 适应
 accommodate oneself to	5		使自己适应…
-accommodates	10	əˈkɔmədeits	v. 容纳( accommodate的第三人称单数 ); 使适应; 向…提供住处; 帮忙
-accommodating	7	ә'kɒmәdeitiŋ	a. 与人方便的, 肯通融的
+accommodates	3	əˈkɔmədeits	v. 容纳( accommodate的第三人称单数 ); 使适应; 向…提供住处; 帮忙
+accommodating	3	ә'kɒmәdeitiŋ	a. 与人方便的, 肯通融的
 accommodation	3	ә.kɒmә'deiʃәn	n. 膳宿, 预订铺位, 适应性调节, 调和, 贷款	[医] 调节(眼); 适应
 accommodation bridge	3		专用桥梁
 accommodation ladder	4		舷梯
@@ -1657,30 +1657,30 @@ accommodation road	3		专用道路
 accommodation train	3		普通旅客列车
 accommodationism	10	əkɒmə'deɪʃnɪzəm	n. 迁就主义
 accommodationist	8	әkɒmә'deiʃәnist	n. 妥协迁就者	a. 妥协的, 迁就的
-accommodations	8		n. 膳宿；住房, 住宿；居住设施（accommodation的复数）
+accommodations	3		n. 膳宿；住房, 住宿；居住设施（accommodation的复数）
 accommodative	9	ә'kɒmәdeitiv	a. 予以方便的, 肯通融的	[医] 适应的; 调节的
 accommodator	10	ә'kɒmәdeitә	n. 提供方便者, 调和者, 家务佣工	[经] 调停人, 背书担保人
 accommodometer	10	ә,kɔmә'dɔmitә	眼调节(力)计, 调节(测量)仪
 accomodometry	10	ә,kɔmә'dɔmitri	调节测量(学, 术)
-accompanies	10	əˈkʌmpəniz	v. 陪伴( accompany的第三人称单数 ); 陪同; 伴随…同时发生; 伴奏
+accompanies	2	əˈkʌmpəniz	v. 陪伴( accompany的第三人称单数 ); 陪同; 伴随…同时发生; 伴奏
 accompaniment	5	ә'kʌmpәnimәnt	n. 伴随物, 附加物, 伴奏
-accompaniments	10	ə'kʌmpənɪmənts	n. 伴随物( accompaniment的复数形式 ); 伴奏, 伴唱
+accompaniments	5	ə'kʌmpənɪmənts	n. 伴随物( accompaniment的复数形式 ); 伴奏, 伴唱
 accompanist	8	ә'kʌmpәnist	n. 伴奏者
-accompanists	10	əˈkʌmpənists	n. 伴奏者( accompanist的复数形式 )
+accompanists	8	əˈkʌmpənists	n. 伴奏者( accompanist的复数形式 )
 accompany	2	ә'kʌmpәni	vt. 陪伴, 伴随, 补充, 为...伴奏	vi. 伴奏, 伴唱
 accompany with	2	əˈkʌmpəni wið	伴随着，兼带着
-accompanying	4		a. 随同的, 附见的
+accompanying	2		a. 随同的, 附见的
 accompanying vein	4	ə'kʌmpəniiŋ vein	伴行静脉
 accompanyist	10	ә'kʌmpәniist	n. 随伴者, 伴奏者
 accomplice	6	ә'kʌmplis	n. 共犯, 同谋	[医] 协同菌
-accomplices	10	əˈkɔmplisiz	n. 从犯, 帮凶, 同谋( accomplice的复数形式 )
+accomplices	6	əˈkɔmplisiz	n. 从犯, 帮凶, 同谋( accomplice的复数形式 )
 accomplish	3	ә'kʌmpliʃ	vt. 完成, 达到, 实现, 使完美
 accomplish a feat	5		建功立业,完成业绩
 accomplishable	10	ə'kɔmpliʃəbl	a. 可完成的；可达成的
-accomplished	5	ә'kʌmpliʃt	a. 完成的, 实现的, 有造诣的, 熟练的, 善社交的
-accomplishes	10	əˈkɔmpliʃiz	v. 完成( accomplish的第三人称单数 ); 达到（目的）; 走完（路程、距离等）; 使完美
+accomplished	3	ә'kʌmpliʃt	a. 完成的, 实现的, 有造诣的, 熟练的, 善社交的
+accomplishes	3	əˈkɔmpliʃiz	v. 完成( accomplish的第三人称单数 ); 达到（目的）; 走完（路程、距离等）; 使完美
 accomplishment	4	ә'kʌmpliʃmәnt	n. 成就, 完成
-accomplishments	10	ә'kʌmpliʃmәntz	n. 造诣
+accomplishments	4	ә'kʌmpliʃmәntz	n. 造诣
 accompt	10	ә'kajnt	n. ,v.<古>=account
 accord	4	ә'kɒ:d	n. 一致, 调和, 协定	vt. 给与, 使一致	vi. 相符合
 accord against	4		一致反对…
@@ -1689,7 +1689,7 @@ accordable	10	ə'kɔ:dəbl	a. 可一致的
 accordance	5	ә'kɒ:dәns	n. 一致, 和谐
 accordant	10	ә'kɒ:dәnt	a. 一致的, 相符合的, 调和的
 accordatura	10	ɑ:,kɔ:dɑ:'tu:rɑ:	n. 基调
-accorded	10	ə'kɔːd	n. 符合；一致；协议；自愿	vt. 使一致；给予	vi. 符合；一致
+accorded	4	ə'kɔːd	n. 符合；一致；协议；自愿	vt. 使一致；给予	vi. 符合；一致
 according	1	ә'kɒ:diŋ	a. 相符的, 根据...而定的	adv. 相应地
 according as	1	ә'kɔ:diŋ	依据, 按照, 如果
 according to	1		根据, 按照；取决于；据…所说
@@ -1702,13 +1702,13 @@ accordion	6	ә'kɒ:djәn	n. 手风琴	a. 可折叠的
 accordion-folded	10	ə'kɔ:diən,fəuld	vt. 把…折叠；把…折成手风琴式皱褶
 accordioned	10	ə'kɔːdɪən	adj. 可折叠的	n. 手风琴
 accordionist	9	ә'kɒ:djәnist	n. 手风琴师
-accordions	10	əˈkɔ:di:ənz	n. 手风琴( accordion的复数形式 )
-accords	10	əˈkɔ:dz	v. 给予( accord的第三人称单数 ); 使和谐一致; 使符合; 使适合
+accordions	6	əˈkɔ:di:ənz	n. 手风琴( accordion的复数形式 )	n. 手风琴	a. 可折叠的
+accords	4	əˈkɔ:dz	v. 给予( accord的第三人称单数 ); 使和谐一致; 使符合; 使适合
 accost	7	ә'kɒst	vt. 招呼, 搭讪, 勾引	[法] 勾引, 引诱
 accostable	10	ə'kɔstəbl	a. 易接近的
-accosted	10	ə'kɒst	vt. 勾引；引诱；对…说话；搭讪
-accosting	10	ə'kɒst	vt. 勾引；引诱；对…说话；搭讪
-accosts	10	əˈkɔ:sts	v. 走过去跟…讲话( accost的第三人称单数 ); 跟…搭讪; （乞丐等）上前向…乞讨; （妓女等）勾搭
+accosted	7	ə'kɒst	vt. 勾引；引诱；对…说话；搭讪
+accosting	7	ə'kɒst	vt. 勾引；引诱；对…说话；搭讪
+accosts	7	əˈkɔ:sts	v. 走过去跟…讲话( accost的第三人称单数 ); 跟…搭讪; （乞丐等）上前向…乞讨; （妓女等）勾搭
 accouche	10	ә'ku:ʃ	v. 接生
 accouchement	10	ɑ:'ku:ʃmɒŋ	n. 分娩, 生产	[医] 分娩, 生产
 accoucheur	10	ɑ:ku:'ʃә:	n. 男助产士	[医] 助产士(男), 产科医师(男)
@@ -1722,9 +1722,9 @@ accountable	4	ә'kauntәbl	a. 负有责任的, 可说明的, 可解释的	[经] 
 accountably	10	ә'kauntәbli	adv. 可辩解地, 可说明地
 accountancy	4	ә'kauntәnsi	n. 会计工作, 会计学	[经] 会计工作, 会计学术, 会计职业
 accountant	3	ә'kauntәnt	n. 会计人员, 会计师	[经] 会计师, 会计人员
-accountants	8		会计人员
+accountants	3		会计人员
 accountee	10	ә'kaunti:	[会]会计情报利用人, (信用证)开证申请人, 帐户主(由银行代其开信用证者)
-accounting	3	ә'kauntiŋ	n. 会计学, 帐单, 清帐	[计] 帐户处理, 记帐
+accounting	1	ә'kauntiŋ	n. 会计学, 帐单, 清帐	[计] 帐户处理, 记帐
 accountings	10	ə'kaʊntɪŋ	n. 会计，会计学；帐单	v. 解释（account的ing形式）；叙述
 accouplement	10	ә'kʌplmәnt	n. 连接, 结合
 accourt	10	ə'kɔ:t	vt. [古语]款待, 招待
@@ -1737,52 +1737,52 @@ accouters	10	əˈku:təz	v. 供以服装, 供以军用品, 装备( accouter的�
 accoutre	10	ә'ku:tә	vt. 供以服装, 供以军用品, 装备
 accoutred	10	ə'kuːtə	vt. 装备；供以军用品；供以服装
 accoutrement	7	ә'ku:tәmәnt	n. 装备, 配备
-accoutrements	10	ә'ku:tәmәnts	n. 军人的配备, 服装
+accoutrements	7	ә'ku:tәmәnts	n. 军人的配备, 服装
 accoutring	10	ə'kuːtə	vt. 装备；供以军用品；供以服装
 accoy	10	ə'kɔi	vt. [英国古语]使镇定；使平静；抑制
 accra	9	ә'krɑ:	n. 阿克拉(加纳首都)
 accredit	7	ә'kredit	vt. 信托, 确认, 归结于, 委派	[经] 发行信用证, 信托, 委托
 accreditation	5	ә.kredi'teiʃәn	n. 委派, 信托, 鉴定合格	[法] 立案, 备案, 任命
-accredited	7	ә'kreditid	v. 认可（accredit的过去分词形式）
-accrediting	8		n. 本金增值	vt. 认可；相信；归功于（accredit的现在分词）
-accredits	10	əˈkredɪts	v. 相信( accredit的第三人称单数 ); 委托; 委任; 把…归结于
+accredited	7	ә'kreditid	v. 认可（accredit的过去分词形式）	vt. 信托, 确认, 归结于, 委派	[经] 发行信用证, 信托, 委托
+accrediting	7		n. 本金增值	vt. 认可；相信；归功于（accredit的现在分词）
+accredits	7	əˈkredɪts	v. 相信( accredit的第三人称单数 ); 委托; 委任; 把…归结于
 accrescence	10	ə'kresns	n. 添加；成长
 accrescent	10	ә'kresәnt	a. 成长的, 增大的
 accrete	8	æ'kri:t	vi. 连生, 合生, 附依	vt. 使依附, 使连接	a. 合生的
-accreted	10	æˈkri:tid	v. 共生( accrete的过去式和过去分词 ); 合生; 使依附; 使连接
-accretes	10	æˈkri:ts	v. 共生( accrete的第三人称单数 ); 合生; 使依附; 使连接
-accreting	10	æˈkri:tɪŋ	v. 共生( accrete的现在分词 ); 合生; 使依附; 使连接
+accreted	8	æˈkri:tid	v. 共生( accrete的过去式和过去分词 ); 合生; 使依附; 使连接
+accretes	8	æˈkri:ts	v. 共生( accrete的第三人称单数 ); 合生; 使依附; 使连接
+accreting	8	æˈkri:tɪŋ	v. 共生( accrete的现在分词 ); 合生; 使依附; 使连接
 accretion	7	æ'kri:ʃәn	n. 自然增大, 添加, 添加物, 连生	[化] 停滞堆积
-accretions	10	ək'ri:ʃnz	n. 堆积( accretion的复数形式 ); <植>连生; 添加生长; <天>吸积
+accretions	7	ək'ri:ʃnz	n. 堆积( accretion的复数形式 ); <植>连生; 添加生长; <天>吸积
 accrington	8	'ækriŋtən	n. 阿克林顿（英国英格兰西北部一座城镇）
 accroach	10	ə'krəutʃ	vt. 非法占有；强占
 accrual	8	ә'kru:әl	n. 自然增长, 自然增长额	[经] 应计额, 发生额
-accruals	10	ə'kru:əlz	n. 获利( accrual的复数形式 ); 利息; 自然增长; 自然增长物
+accruals	8	ə'kru:əlz	n. 获利( accrual的复数形式 ); 利息; 自然增长; 自然增长物
 accrue	5	ә'kru:	vi. 自然增加, 产生	[经] 应计, 产生, 出现
-accrued	8	ә'krud	a. 应计的；增值的；权责已发生的
+accrued	5	ә'krud	a. 应计的；增值的；权责已发生的
 accruement	10	ә'kru:mәnt	n. 获利, 利息, 自然增长
-accrues	10	əˈkru:z	v. 增加( accrue的第三人称单数 ); （通过自然增长）产生; 获得; （使钱款、债务）积累
+accrues	5	əˈkru:z	v. 增加( accrue的第三人称单数 ); （通过自然增长）产生; 获得; （使钱款、债务）积累
 acculturate	8	ә'kʌltʃәreit	vi. 适应新的文化习俗	vt. 使适应新的文化习俗
-acculturated	10	əˈkʌltʃəˌreitid	v. 适应文化使适应文化( acculturate的过去式和过去分词 )
-acculturates	10	əˈkʌltʃəˌreits	v. 适应文化使适应文化( acculturate的第三人称单数 )
-acculturating	10	əˈkʌltʃəˌreitɪŋ	v. 适应文化使适应文化( acculturate的现在分词 )
+acculturated	8	əˈkʌltʃəˌreitid	v. 适应文化使适应文化( acculturate的过去式和过去分词 )
+acculturates	8	əˈkʌltʃəˌreits	v. 适应文化使适应文化( acculturate的第三人称单数 )
+acculturating	8	əˈkʌltʃəˌreitɪŋ	v. 适应文化使适应文化( acculturate的现在分词 )
 acculturation	6	ә.kʌltʃә'reiʃәn	n. 文化互渗, 文化适应
 acculturative	8		文化适应的
 acculturize	10	ә'kʌltʃәraiz	v. 使...接受外来文化
 accumbency	10	ə'kʌmbənsi	n. accumbent的变形
 accumbent	10	ә'kʌmbәnt	a. 横卧的
 accumulate	4	ә'kju:mjuleit	v. 积聚, 堆积
-accumulated	6		a. 累计的；累积的；达到
-accumulates	10	əˈkju:mjuleits	v. 堆积, 积累( accumulate的第三人称单数 ); （数量）逐渐增加, （质量）渐渐提高
-accumulating	8		[计] 累加
+accumulated	4		a. 累计的；累积的；达到
+accumulates	4	əˈkju:mjuleits	v. 堆积, 积累( accumulate的第三人称单数 ); （数量）逐渐增加, （质量）渐渐提高
+accumulating	4		[计] 累加
 accumulation	4	ә.kju:mju'leiʃәn	n. 积聚, 累积, 积聚物	[医] 蓄积, 累积
 accumulational	10	әkjuːmjuˊleiʃәnәl	a. 堆积的
-accumulations	10	əˌkju:mjəˈleɪʃənz	n. 积累( accumulation的复数形式 ); 堆积物; 累积量; <会计>（利润、息金带来的）资本增益
+accumulations	4	əˌkju:mjəˈleɪʃənz	n. 积累( accumulation的复数形式 ); 堆积物; 累积量; <会计>（利润、息金带来的）资本增益
 accumulative	9	ә'kju:mjulәtiv	a. 积聚而成的, 累积的	[经] 累积的, 累计的
 accumulatively	10	әˊkjuːmjulәtivli	adv. 累积地
 accumulator	6	ә'kju:mjuleitә	n. 积聚者, 蓄能器, 蓄电池	[计] 累加器
 accur	10	ə'kɜ:	abbr. accuratissime (Latin=most accurately) （拉丁语）最精确的
-accuracies	10	ˈækjurəsiz	n. 精确（性）, 准确（性）( accuracy的复数形式 )
+accuracies	3	ˈækjurəsiz	n. 精确（性）, 准确（性）( accuracy的复数形式 )
 accuracy	3	'ækjurәsi	n. 精确, 正确	[计] 准确度
 accurate	3	'ækjurәt	a. 正确的, 精确的	[经] 准确的, 精确的
 accurately	4	'ækjurәtli	adv. 正确地, 精确地
@@ -1797,7 +1797,7 @@ accusable	10	ә'kju:zәbl	a. 可指责的, 可指控的	[法] 可指控的, 可�
 accusal	10	ә'kju:zәl	n. 谴责；控告；罪名（等于accusation）
 accusant	10	ә'kju:sәnt	n. 指控者	[法] 原告, 控告人, 指责者
 accusation	4	ækju:'zeiʃәn	n. 控告, 指控, 指责	[法] 控告, 起诉, 告发
-accusations	10	ˌækju:ˈzeɪʃənz	n. 指责( accusation的复数形式 ); 指控; 控告; （被告发、控告的）罪名
+accusations	4	ˌækju:ˈzeɪʃənz	n. 指责( accusation的复数形式 ); 指控; 控告; （被告发、控告的）罪名
 accusatival	10	ә.kju:zә'taivәl	a. 宾格的
 accusative	10	ә'kju:zәtiv	a. 宾格的	n. 宾格
 accusatives	10	ə'kjuːzətɪv	adj. 宾格的	n. 宾格
@@ -1805,11 +1805,11 @@ accusatorial	10	әkju:zә'tɒ:riәl	a. 控告人一方的
 accusatory	8	ә'kju:zәtәri	a. 控诉的, 指责的	[法] 控诉的, 起诉的, 告发的
 accuse	2	ә'kju:z	vt. 指责, 控告, 归咎于	vi. 指责, 控告
 accuse of	2	əˈkju:z ɔv	指责，控告
-accused	4	ә'kju:zd	n. 被告
+accused	2	ә'kju:zd	n. 被告
 accuser	6	ә'kju:zә	n. 控诉者, 指责者	[法] 原告, 指控人, 控告者
-accusers	10	əˈkju:zəz	n. 原告( accuser的复数形式 )
-accuses	10	əˈkju:ziz	v. 指责, 谴责, 控告( accuse的第三人称单数 )
-accusing	7	ә'kju:ziŋ	a. 指责的, 非难的
+accusers	6	əˈkju:zəz	n. 原告( accuser的复数形式 )	n. 控诉者, 指责者	[法] 原告, 指控人, 控告者
+accuses	2	əˈkju:ziz	v. 指责, 谴责, 控告( accuse的第三人称单数 )
+accusing	2	ә'kju:ziŋ	a. 指责的, 非难的
 accusingly	8	ә'kju:ziŋli	adv. 责难地
 accustom	5	ә'kʌstәm	vt. 使习惯于
 accustom oneself to	5		使自己习惯于…
@@ -1817,7 +1817,7 @@ accustomation	10	ə,kʌstə'meiʃən	n. accustom的变形
 accustomed	4	ә'kʌstәmd	a. 惯常的, 习惯了的
 accustomed to	4	əˈkʌstəmd tu:	习惯于···
 accustoming	10	ə'kʌstəm	vt. 使习惯于
-accustoms	10	əˈkʌstəmz	v. （使）习惯于( accustom的第三人称单数 )
+accustoms	5	əˈkʌstəmz	v. （使）习惯于( accustom的第三人称单数 )
 accutron	10	'ækju:trɒn	n. 阿克特隆电子表
 ace	4	eis	n. 幺点, 好手, 少许, 发球得分	a. 一流的, 杰出的	[计] 应答允许, 自适应计算机试验, 自动呼叫设备, 自动执行控制
 ace-high	10	'eis'hai	a. 受崇敬的, 受喜爱的
@@ -1972,12 +1972,12 @@ achatine	10	,ækә'tainә	(=achatinus)并行色的
 ache	5	eik	n. 疼痛	vi. 痛, 哀怜, 渴望
 ache for	5		渴望,想念
 achean	10	ə'ki:ən	a. ,n. ＝Achaean
-ached	10	eɪkt	疼痛
+ached	5	eɪkt	疼痛
 achene	10	ә'ki:n	n. 瘦果	[医] 瘦果
 achenial	10	ə'ki:niəl	a. achene的变形
 achenocarp	10	æ'kinәukɑ:p	不裂干果
 achenodium	10	æki'nәudiәm	双瘦果
-aches	10	eikiz	n. 疼痛( ache的名词复数 )	v. 渴望( ache的第三人称单数 )
+aches	7	eikiz	n. 疼痛( ache的名词复数 )	v. 渴望( ache的第三人称单数 )
 acheson	8	'ætʃisn	艾奇逊(①姓氏 ②Dean Gooderham, 1893-1971, 于1949-1953年任美国国务卿)
 achiasmate	10	,eikao'æsmeit	无交叉的
 achievability	10	әtʃiːvәˊbiliti	n. 成就感
@@ -1988,10 +1988,10 @@ achieve an end	1		达到目的
 achieve distinction	2		出名,成名,获得荣誉,立功
 achieve fame for	4		因…而出名,因…而闻名遐迩
 achieve the goal	1		达到目的
-achieved	8	ә'tʃi:vd	a. 取得的；完成的
+achieved	1	ә'tʃi:vd	a. 取得的；完成的
 achievement	2	ә'tʃi:vmәnt	n. 完成, 成就, 功业
 achiever	7	ә'tʃi:vә	n. 获得成功的人
-achieves	10	əˈtʃi:vz	v. 取得( achieve的第三人称单数 ); 获得; 实现; 成功
+achieves	1	əˈtʃi:vz	v. 取得( achieve的第三人称单数 ); 获得; 实现; 成功
 achille	9		n. 阿喀琉斯（荷马史诗《伊利亚特》中的英雄）
 achilles	7	ә'kili:z	n. 阿喀琉斯(希腊神话人物)
 achilletin	10	ә'kilitin	蓍草素
@@ -2000,7 +2000,7 @@ achillodynia	10	ә,kilә'diniә	跟腱痛
 achillorrhapy	10	,æki'lɔ:rәpi	跟腱缝术
 achillotenotomy	10	ә,kilәuti'nɔtәmi	(=achillotomy)跟腱切断术
 achilous	10	ә'kailәs	无唇的
-aching	6	'eikiŋ	a. 疼痛的, 使人痛苦的
+aching	5	'eikiŋ	a. 疼痛的, 使人痛苦的
 achingly	8	'ekɪŋli	adv. 极其；痛惜地；非常痛地
 achira	10	ә'tʃirә	姜芋
 achiria	10	ә'kairiә	(=acheria)无手畸形
@@ -2098,7 +2098,7 @@ acidic	6	ә'sidik	a. 成酸的, 尖刻的, 酸性的	[机] 酸性
 acidification	8	ә.sidifi'keiʃәn	n. 使发酸, 酸化, 成酸性	[化] 酸化; 加酸
 acidified	9		[化学] 酸化
 acidifier	10	ә'sidifaiә	n. 成酸剂
-acidifies	10	əˈsidifaiz	v. 使酸化, 使成酸, 变酸( acidify的第三人称单数 )
+acidifies	9	əˈsidifaiz	v. 使酸化, 使成酸, 变酸( acidify的第三人称单数 )
 acidify	9	ә'sidifai	vt. 使变酸, 使成酸	vi. 变酸
 acidimeter	10	.æsi'dimitә	n. 酸比重计	[化] 度计
 acidism	10	'æsi,dizәm	(=acidismus)酸中毒, 酸毒症
@@ -2181,12 +2181,12 @@ ackerman	9		n. (Ackerman)人名；(英、法、西、芬、捷、德、瑞典)�
 ackland	9		n. (Ackland)人名；(英、瑞典)阿克兰
 acknowledge	2	әk'nɒlidʒ	vt. 承认, 告知收悉, 答谢, 报偿	[经] 承认, 答谢, 收到的通知
 acknowledge the corn	3		认错, 认输
-acknowledged	6	әk'nɒlidʒid	a. 公认的
+acknowledged	2	әk'nɒlidʒid	a. 公认的
 acknowledgedly	10	-dʒidli	adv. 公认地
 acknowledgement	4	әk'nɒlidʒmәnt	n. 承认, 确认, 感谢, 收到的通知	[计] 确认; 肯定
-acknowledgements	10	əkˈnɔlidʒmənts	n. 承认( acknowledgement的复数形式 ); 致谢; 确认收到的信等; 鸣谢
+acknowledgements	4	əkˈnɔlidʒmənts	n. 承认( acknowledgement的复数形式 ); 致谢; 确认收到的信等; 鸣谢
 acknowledger	10	әk'nɔlidʒә	n. 认收开关；了望装置
-acknowledges	10	əkˈnɔlidʒz	v. 承认( acknowledge的第三人称单数 ); 鸣谢; 对…打招呼; 告知已收到
+acknowledges	2	əkˈnɔlidʒz	v. 承认( acknowledge的第三人称单数 ); 鸣谢; 对…打招呼; 告知已收到
 acknowledgment	5	әk'nɔlidʒmәnt	n. 承认, 答谢, 认可, 谢礼, 收到的通知, 收到的回音, 谢意	[计] 肯定, 确认认可
 ackroyd	8		n. (Ackroyd)人名；(英)阿克罗伊德
 acladiosis	10	æk,lædi'әusis	皮疡真菌病, 皮疡霉菌病
@@ -2211,7 +2211,7 @@ acnomel	10	'æknәmel	阿克诺默耳(一种含间苯二酚、硫和醇等的软
 acock	10	ә'kɒk	adv. 翻卷着地, 歪斜着
 acold	10	ә'kәjld	a. 寒冷的
 acolyte	7	'ækәulait	n. 侍僧, 助手
-acolytes	10	ˈækəˌlaɪts	n. 助手( acolyte的复数形式 ); 随从; 新手; <宗>（天主教）侍祭
+acolytes	7	ˈækəˌlaɪts	n. 助手( acolyte的复数形式 ); 随从; 新手; <宗>（天主教）侍祭
 acoma	10	'ækəmə	n. 阿科马（美国一印第安人村庄名）
 aconite	9	'ækәnait	n. 乌头	[化] 乌头
 aconitine	10	ә'kɒniti:n	n. 乌头碱	[化] 乌头碱
@@ -2220,7 +2220,7 @@ acontia	10	ə'kɒntʃiːə	n. [复数] 【动物】枪丝
 acontias	10	ə'kɒntʃiːə	n. [复数] 【动物】枪丝
 acopic	10	ә'kɒpic	a. 消除疲乏的
 acorn	6	'eikɒ:n	n. 橡树果实	[机] 浆栎, 浆栎果
-acorns	10	'eɪkɔ:nz	n. 橡子, 栎实( acorn的复数形式 )
+acorns	6	'eɪkɔ:nz	n. 橡子, 栎实( acorn的复数形式 )	n. 橡树果实	[机] 浆栎, 浆栎果
 acosmism	10	ə'kɒzmɪzəm	n. 无宇宙论
 acosmist	10	ə'kɒzmɪst	n. 无宇宙论者
 acotyledon	10	ei.kɒti'li:dәn	n. 无子叶植物
@@ -2233,7 +2233,7 @@ acoustical	8	ә'ku:stikәl	a. 听觉的, 声学的
 acoustically	8	ə'kuːstɪkəlɪ	adv. 听觉上；声学上
 acoustician	9	.æku:'stiʃәn	n. 声学家
 acousticians	10	,ækuː'stɪʃ(ə)n	n. [声] 声学家
-acoustics	10	ә'ku:stiks	n. 音响效果, 声学	[化] 声学
+acoustics	5	ә'ku:stiks	n. 音响效果, 声学	[化] 声学
 acoustooptics	10	ә,ku:stә'ɔptiks	[复]n.[用作单][物]声光学
 acp	8		[计] 存取控制软件包, 解析计算机程序, 辅助控制处理机, 运算控制处理机	[化] 酰基载体蛋白
 acquaalta	10	'ɑ:kkwɑ:'ɑ:ltɑ:	<意>高潮(尤指不时淹没威尼斯历史上有名的中心区的洪水)
@@ -2241,38 +2241,38 @@ acquaint	5	ә'kweint	vt. 使认识, 介绍
 acquaintance	4	ә'kweintәns	n. 认识, 相识者
 acquaintance rape	4		熟人强奸（罪）
 acquaintanced	10	ə'kweɪnt(ə)ns	n. (对某人的)相识,认识;熟(with someone)；熟悉；了解；知道(with)
-acquaintances	10	ək'weɪntənsɪz	n. 相识的人( acquaintance的复数形式 ); 熟人; 对…有了解; （与某人）认识
+acquaintances	4	ək'weɪntənsɪz	n. 相识的人( acquaintance的复数形式 ); 熟人; 对…有了解; （与某人）认识
 acquaintanceship	9	ә'kweintәnsʃip	n. 相识, 认识, 交往关系
-acquainted	8	ә'kweintid	a. 知晓的；有知识的；熟识的
-acquaints	10	əˈkweints	v. 使熟悉( acquaint的第三人称单数 ); 使了解; 通知; 告知
+acquainted	5	ә'kweintid	a. 知晓的；有知识的；熟识的
+acquaints	5	əˈkweints	v. 使熟悉( acquaint的第三人称单数 ); 使了解; 通知; 告知
 acquiesce	6	.ækwi'es	vi. 默许, 默然同意
-acquiesced	10	,ækwɪ'es	vi. 默许；勉强同意
+acquiesced	6	,ækwɪ'es	vi. 默许；勉强同意
 acquiescence	6	.ækwi'esәns	n. 默许, 默认	[法] 默许, 默认
 acquiescent	8	.ækwi'eәsnt	a. 默许的, 默认的, 默从的	[法] 默许的, 默认的, 勉强顺从的
 acquiescently	10	,ækwi'esntli	adv. 默认地；顺从地；默许地
-acquiesces	10	ˌækwi:ˈesiz	v. 默认, 默许( acquiesce的第三人称单数 )
-acquiescing	10	,ækwɪ'es	vi. 默许；勉强同意
+acquiesces	6	ˌækwi:ˈesiz	v. 默认, 默许( acquiesce的第三人称单数 )
+acquiescing	6	,ækwɪ'es	vi. 默许；勉强同意
 acquirability	10	ә,kwaiәrә'bilәti	n. 可得, 可获
 acquirable	10	ә'kwaiәrәbl	a. 可得的, 可获的
 acquire	2	ә'kwaiә	vt. 获得, 学到	[电] 目标锁定
-acquired	6	ә'kwaiәd	a. 获得的, 后天的	[医] 获得的, 后天的
+acquired	2	ә'kwaiәd	a. 获得的, 后天的	[医] 获得的, 后天的
 acquirement	10	ә'kwaiәmәnt	n. 取得, 得到, 获得, 学到的东西	[法] 取得, 获得, 学得
 acquirer	8		[法] 转得人, 取得人, 受让人
-acquires	10	əˈkwaiəz	v. 获得( acquire的第三人称单数 ); （使用探测器）捕获（目标）; 取得; （计算机、机器人等）捕捉
-acquiring	9		n. 瞄准；捕获, 探测；习得
+acquires	2	əˈkwaiəz	v. 获得( acquire的第三人称单数 ); （使用探测器）捕获（目标）; 取得; （计算机、机器人等）捕捉
+acquiring	2		n. 瞄准；捕获, 探测；习得
 acquisition	3	.ækwi'ziʃәn	n. 获得, 获得物	[经] 收购, 招揽, 取得
 acquisition agreement	3		收购协议
-acquisitions	10	ˌækwiˈziʃənz	n. 获得( acquisition的复数形式 ); 获得者; （企业的）合并; （图书馆通过采购、交换赠阅等）图书资料的获得
+acquisitions	3	ˌækwiˈziʃənz	n. 获得( acquisition的复数形式 ); 获得者; （企业的）合并; （图书馆通过采购、交换赠阅等）图书资料的获得
 acquisitive	7	ә'kwizitiv	a. 渴望获得的, 贪婪的	[法] 取得的, 获得的, 贪得无厌的
 acquisitively	10	ə'kwizitivli	adv. 能获得并保留地；贪得无厌地
 acquisitiveness	9	ə,kwi'zitivnis	n. 占有欲
 acquistion	10	ˌækwɪˈzɪʃn	n. 获得	v. 获得
 acquit	5	ә'kwit	vt. 无罪释放, 表现, 使履行	[法] 开释, 释放, 免
 acquitment	10	ə'kwitmənt	n. 释放；开释（等于acquittal）
-acquits	10	əˈkwits	v. 宣判…无罪( acquit的第三人称单数 ); 使（自己）作出某种表现
+acquits	5	əˈkwits	v. 宣判…无罪( acquit的第三人称单数 ); 使（自己）作出某种表现
 acquitt	10	әˊkwit	v. 开释;释放;免除;还清[债务]
 acquittal	6	ә'kwitәl	n. 履行, 无罪开释	[经] (债务的)清偿
-acquittals	10	əˈkwɪtlz	n. 宣告无罪( acquittal的复数形式 ); （义务、职责等的）履行; 尽职; <古>（债务等的）清偿
+acquittals	6	əˈkwɪtlz	n. 宣告无罪( acquittal的复数形式 ); （义务、职责等的）履行; 尽职; <古>（债务等的）清偿
 acquittance	10	ә'kwitәns	n. 债务豁免书, 清偿, 清欠收据	[经] (债务的)清偿, 清欠收据
 acra	10	'ækrә	肢端
 acracholia	10	,ækrә'kәuliә	[希]感情冲动, 多情
@@ -2291,7 +2291,7 @@ acred	10	'eikәd	a. 拥有许多地产的
 acree	10	ә'kri:	岩屑锥
 acrefoot	10	'eikә'fjt	n. 英亩-英尺(灌溉的水量单位)
 acreinch	10	'eikәr'intʃ	n. 英亩-英寸(3630立方英尺或102.79立方米, 相当于1/12英亩-英尺)
-acres	10	'eɪkəs	n. 英亩( acre的复数形式 )
+acres	3	'eɪkəs	n. 英亩( acre的复数形式 )	n. 英亩
 acrid	7	'ækrid	a. 苦味的, 辛辣的, 讥讽的, 刻薄的	[医] 辛辣的
 acridanyl	10	ә'kridәnil	二氢化吖啶基
 acridine	10	'ækridi:n	n. 吖啶	[化] 吖啶
@@ -2319,9 +2319,9 @@ acrobacy	10	æk'rɔbәsi	高级(飞行)特技
 acrobat	7	'ækrәbæt	n. 表演特技者, 杂技演员
 acrobatic	7	.ækrәu'bætik	a. 杂技演员的, 杂技的
 acrobatically	10	,ækrəu'bætik	adv. acrobatic（杂技的）的变形
-acrobatics	8	.ækrәu'bætiks	n. 杂技, 杂技表演
+acrobatics	7	.ækrәu'bætiks	n. 杂技, 杂技表演
 acrobatism	10	'ækrəbætizəm	n. 杂技
-acrobats	10	ˈækrəˌbæts	n. 杂技演员( acrobat的复数形式 ); 立场观点善变的人, 主张、政见等变化无常的人
+acrobats	7	ˈækrəˌbæts	n. 杂技演员( acrobat的复数形式 ); 立场观点善变的人, 主张、政见等变化无常的人
 acroblast	10	'ækrәblɑ:st	原顶体
 acrobrachy	10	'ækrә,bræki	肢端过短(症)
 acrobystia	10	ækrә'bistiә	包皮
@@ -2370,7 +2370,7 @@ acronym	6	'ækrәunim	n. 首字母缩拼词, 首字母组合词	[计] 字首组�
 acronymic	10	ækrə'nɪmɪk	a. 关于首字母缩略字的
 acronymically	10	,ækrə'nimikəli	adv. 用首字母缩拼词表示地
 acronymous	10	'ækrənɪməs	a. 关于首字母缩略字的
-acronyms	10	ˈækrəˌnɪmz	n. 首字母缩略词( acronym的复数形式 )
+acronyms	6	ˈækrəˌnɪmz	n. 首字母缩略词( acronym的复数形式 )
 acronyx	10	'ækrә,niks	嵌甲
 acroosteolysis	10	,ækrә,ɔsti'ɔlisis	肢端骨质溶解
 acropathology	10	,ækrәpә'θɔlәdʒi	(四)肢病理学
@@ -2406,7 +2406,7 @@ acrylaldehyde	10	,ækri'lældәhaid	丙烯醛
 acrylamide	10	ə'krɪləmaɪd	n. [有化] 丙烯酰胺
 acrylate	10	'ækrileit	n. 丙烯酸盐, 丙烯酸树脂	[化] 丙烯酸酯(或盐)
 acrylic	6	ә'krilik	a. 丙烯酸的	[医] 丙烯酸的
-acrylics	10	ә'kriliks	丙烯酸树脂
+acrylics	6	ә'kriliks	丙烯酸树脂
 act	1	ækt	n. 行动, 行为, 幕, 法案	vi. 行动, 表演, 假装, 见效, 表现, 担当	vt. 扮演, 装作	[计] 先进通信技术, 先进计算机工艺, 自动代码翻译技术
 act a lie	1		用行动骗人
 act a part	1		扮演一个角色, 装腔作势
@@ -2440,7 +2440,7 @@ actin	8	'æktin	n. 肌动蛋白	[化] 肌动蛋白
 actinal	10	'æktinәl	a. 有触手的, 口侧的
 actinate	10	'æktineit	肌动蛋白化物
 actinenchyma	10	,ækti'neŋkәmә	星状组织, 放射状组织
-acting	5	'æktiŋ	n. 演戏, 装腔作势	a. 代理的, 演出用的, 起作用的
+acting	1	'æktiŋ	n. 演戏, 装腔作势	a. 代理的, 演出用的, 起作用的
 actinia	10	æk'tiniә	n. 海葵
 actiniae	10	æk'tinii:	n. 海葵
 actinian	10	æk'tiniәn	a. 海葵的,似海葵的
@@ -2530,12 +2530,12 @@ actional	10	'ækʃənəl	adj. 行动的；动态的
 actioner	10	ˈækʃənə(r)	n. 情节剧, 动作片
 actionist	10	'ækʃənɪst	n. 行动主义者（赞成采取行动而不考虑反对意见的人）
 actionless	10	'ækʃәnlis	a. 静止不动的, 不采取行动的
-actions	8		n. 动作；行动（action的复数）
+actions	1		n. 动作；行动（action的复数）	n. 行动, 活动, 动作, 作用, 战斗, 行为, 诉讼	vt. 对...起诉	[计] 方式
 activase	10	ˈæktəˌveɪs	爱克提畏斯（用于组织纤维酶原激活质制剂的商标）
 activate	4	'æktiveit	vt. 使活动, 使激活, 正式建成	vi. 有活力
-activated	7	'æktiveitid	a. 活性化的；活泼的
-activates	10	ˈæktiveits	v. 使活动, 起动, 触发( activate的第三人称单数 )
-activating	9		[计] 启动
+activated	4	'æktiveitid	a. 活性化的；活泼的
+activates	4	ˈæktiveits	v. 使活动, 起动, 触发( activate的第三人称单数 )
+activating	4		[计] 启动
 activation	5	ækti'veiʃәn	n. 活化, 激活	[化] 活化; 活化作用; 激活; 激活作用
 activator	6	'æktiveitә	n. 活化剂, 催化剂, 触媒剂	[化] 助催化剂; 活化剂; 激活剂; 激活剂发光材料
 activatory	10	'æktiveitәri	活化的
@@ -2550,8 +2550,8 @@ activewear	10	'æktiv,wεə	n. 运动服（等于active wear）
 activism	5	'æktivizm	n. 激进主义, 行动主义, 能动论	[法] 激进主义, 行动主义
 activist	3	'æktivist	n. 激进主义分子
 activistic	10	,ækti'vistik	a. 激进的, 激烈的, 强烈的；激进(主义)分子的, 行动主义(分子)的(＝ activist)
-activists	10	'æktɪvɪsts	n. （政治活动的）积极分子, 活动家( activist的复数形式 )
-activities	8		n. （activity复数形式）活动；活动区；活动性
+activists	3	'æktɪvɪsts	n. （政治活动的）积极分子, 活动家( activist的复数形式 )
+activities	1		n. （activity复数形式）活动；活动区；活动性
 activity	1	æk'tiviti	n. 活动, 行动, 活跃, 活力	[计] 活动
 activize	10	'æktivaiz	vt. 使活动, 使激活
 actograph	10	'æktә^rɑ:f	n. (物质、有机体等的)活动变化记录仪
@@ -2563,27 +2563,27 @@ actor	2	'æktә	n. 男演员, 行动者	[医] 作用物, 反应物
 actor-proof	10	'æktәpru:f	a. 有戏剧效果的
 actorish	10	'æktәriʃ	a. 不受演技优劣影响的(角色或剧本)
 actress	3	'æktris	n. 女演员
-actresses	10	'æktrɪsɪz	n. 女演员( actress的复数形式 )
+actresses	3	'æktrɪsɪz	n. 女演员( actress的复数形式 )	n. 女演员
 actressy	10	'æktrɪsɪ	a. 女演员的；像女演员的
 actual	2	'æktʃuәl	a. 真实的, 实际的, 现行的	[医] 实际死亡率
 actual sin	3	ˈæktʃuəl sin	自罪
 actualisation	10	æktjuәlaiˊzeiʃәn	n. 实现;现实化
 actualise	9	'æktjʊəlaɪz	v. 实现, 现实化
-actualised	10	'æktʃuəlaiz	vt. 实行；使成现实；发挥出…的潜力	vi. 成为现实；发挥出潜力（等于actualize）
+actualised	9	'æktʃuəlaiz	vt. 实行；使成现实；发挥出…的潜力	vi. 成为现实；发挥出潜力（等于actualize）
 actualist	10	'æktʃuәlist	n. 现实主义者
 actualistic	10	,æktʃjә'listik	a. 现实主义的
-actualities	10	æktjʊ'ælɪtɪ; -tʃʊ-	n. 现状；现实；事实
+actualities	6	æktjʊ'ælɪtɪ; -tʃʊ-	n. 现状；现实；事实
 actuality	6	.æktʃu'æliti	n. 事实, 现实, 现状
 actualization	8	.æktʃuәlai'zeiʃәn	n. 现实化
 actualize	7	'æktʃuәlaiz	vt. 实行, 使现实化
-actualized	9	ˈæktjuəlaizd	v. 实现, 实施( actualize的过去式和过去分词 )
-actualizes	10	ˈæktjuəlaiziz	v. 实现, 实施( actualize的第三人称单数 )
-actualizing	10	ˈæktjuəlaizɪŋ	v. 实现, 实施( actualize的现在分词 )
+actualized	7	ˈæktjuəlaizd	v. 实现, 实施( actualize的过去式和过去分词 )
+actualizes	7	ˈæktjuəlaiziz	v. 实现, 实施( actualize的第三人称单数 )
+actualizing	7	ˈæktjuəlaizɪŋ	v. 实现, 实施( actualize的现在分词 )
 actually	1	'æktʃuәli	adv. 事实上, 竟然, 如今, 现在
 actuarial	7	.æktju'єәriәl	a. 保险计算员的, 保险计算的	[经] 保险公司计算员的, 保险统计
 actuary	6	'æktjuәri	n. 保险计算员	[医] 保险统计员
 actuate	8	'æktʃueit	vt. 开动, 驱使, 激励
-actuates	10	ˈæktʃu:ˌeɪts	v. 使动作( actuate的第三人称单数 ); 开动; （通常用于被动语态）驱使; 激励
+actuates	8	ˈæktʃu:ˌeɪts	v. 使动作( actuate的第三人称单数 ); 开动; （通常用于被动语态）驱使; 激励
 actuation	8	.æktʃu'eiʃәn	n. 开动, 激励	[医] 激动, 感动
 actuations	10	,æktjʊ'eɪʃən	n. 冲动，驱使；刺激；行动
 actuator	7	'æktʃueitә	n. 开动者, 激励者, 致动器	[计] 传动装置, 驱动器, 激励器
@@ -2704,9 +2704,9 @@ adaptation	4	.ædæp'teiʃәn	n. 适应, 改编, 改编本	[医] 适应[作用]
 adaptational	9		适应的
 adaptationist	10	,ædæp'teɪʃənɪst	适应主义者
 adaptationists	10	,ædæp'teiʃənist	adj. (在进化和遗传中或在政治方面)能动适应的，善于适应的
-adaptations	10	ædæp'teɪʃnz	n. 适应( adaptation的复数形式 ); 适合; 改编; 改编本
+adaptations	4	ædæp'teɪʃnz	n. 适应( adaptation的复数形式 ); 适合; 改编; 改编本
 adaptative	10	ə'dæptətiv	a. 可适应的
-adapted	7		a. 适合的
+adapted	3		a. 适合的
 adapter	6	ә'dæptә	n. 适应者, 改编者, 接合器	[计] 衔接器; 适配器, 适配卡
 adapterization	10	-rai'zeiʃәn	拾声, 拾音
 adaption	8	ә'dæpʃәn	n. 适应, 改编本, 适应性的变化, 适合
@@ -2714,7 +2714,7 @@ adaptitude	10	ә'dæptitjud	特殊适应[适合]性
 adaptive	5	ә'dæptiv	a. 适应的, 能适应的
 adaptogenesis	10	ә,dæptә'dʒenisis	适应性状发生
 adaptor	6	ә'dæptә(r)	n. 改编者, 插座, 转接器, 接合器, 拾音器	[计] 适配器, 转接器
-adaptors	10	əˈdæptəz	n. <美>编剧者, 改编者( adaptor的复数形式 )
+adaptors	6	əˈdæptəz	n. <美>编剧者, 改编者( adaptor的复数形式 )
 adarce	10	ә'dɑ:s	泉渣, 石灰华, 钙华
 adarces	10	ə'da:s	n. [地质] 石灰华，[地质] 钙华
 adarsa	10	ә'dɑ:sә	高级印度薄纱
@@ -2734,30 +2734,30 @@ add up to	1		合计达
 add-in	10	æd in	附加项
 add-up	10	'æd'ʌp	n. （讨论会等的）总结; 要点, 要旨
 addax	10	'ædæks	n. 旋角羚
-added	4	'ædid	a. 额外的；更多的
+added	1	'ædid	a. 额外的；更多的
 addeem	10	ə'di:m	vt. [废语]；把…判给, 把…判归
 addend	10	ә'dend	n. 加数	[计] 加数
 addenda	9	ә'dendә	pl. 补遗, 附加物
 addendum	8	ә'dendәm	n. 补遗, 附加物	[化] 附加物; 齿顶
 addephagia	10	,ædә'feidʒiә	嗜食癖
 adder	8	'ædә	n. 蝰蛇, 猪鼻蛇, 加法器	[计] 加法器
-adders	10	'ædəz	n. 加法器, （欧洲产）蝰蛇（小毒蛇）, （北美产无毒的）猪鼻蛇( adder的复数形式 )
+adders	8	'ædəz	n. 加法器, （欧洲产）蝰蛇（小毒蛇）, （北美产无毒的）猪鼻蛇( adder的复数形式 )
 addible	10	'ædәbl	a. 可添加的
 addict	4	ә'dikt	vt. 使沉溺, 使上瘾	n. 入迷的人, 上瘾者
 addict oneself to	5		v. 沉溺于,使吸毒成瘾
 addict to	4	ˈædikt tu:	耽溺于。。。，热爱。。。
-addicted	7	ә'diktid	a. 沉溺于...的, 无法摆脱(某种嗜好)的	[法] 嗜, 好, 惯于
-addicting	9	'ædɪkt (for n.); əˈdɪkt (for v.)	n. 有瘾的人；入迷的人	vt. 使沉溺；使上瘾
+addicted	4	ә'diktid	a. 沉溺于...的, 无法摆脱(某种嗜好)的	[法] 嗜, 好, 惯于
+addicting	4	'ædɪkt (for n.); əˈdɪkt (for v.)	n. 有瘾的人；入迷的人	vt. 使沉溺；使上瘾
 addiction	4	ә'dikʃәn	n. 入迷, 瘾	[医] 瘾, 癖嗜
-addictions	10	əˈdɪkʃənz	n. 瘾( addiction的复数形式 ); 吸毒成瘾; 沉溺; 癖好
+addictions	4	əˈdɪkʃənz	n. 瘾( addiction的复数形式 ); 吸毒成瘾; 沉溺; 癖好
 addictive	5	ә'diktiv	a. 上瘾的
 addictives	10	ə'dɪktɪv	adj. (使人)入迷的，沉溺的，醉心的；(使人)上瘾的，使吸毒成瘾的
 addictologist	10	ә,dik'tɔlәdʒist	癖嗜学家
 addictology	10	,ædik'tɔlәdʒi	癖嗜学, 瘾学
-addicts	10	ˈædikts	n. 有…瘾的人( addict的名词复数 ); 入迷的人
+addicts	4	ˈædikts	n. 有…瘾的人( addict的名词复数 ); 入迷的人
 addie	10	'ædi	n. 艾迪（女子名, 等于Adelaide）
 addigital	10	æd'didʒitәl	附指羽
-adding	8	'ædiŋ	[计] 加法的
+adding	1	'ædiŋ	[计] 加法的
 addington	9		n. (Addington)人名；(英)阿丁顿
 addio	10	'ædi:əʊ	interj. [意大利语]再见
 addis	7	'ædis	n. 艾缔思（姓氏）
@@ -2778,8 +2778,8 @@ addlebrained	10	'ædl.breind	a. 头脑糊涂的, 愚蠢的
 addled	8	'ædld	a. 头脑混乱的；腐坏的
 addlehead	10	'æblhed	n. 傻瓜, 糊涂虫
 addlepated	10	'ædl.peitid	a. 头脑糊涂
-addles	10	ˈædlz	v. 使糊涂( addle的第三人称单数 ); 使混乱; 使腐臭; 使变质
-addling	10	'æd(ə)l	vt. 使腐坏；使混乱	vi. 变质；变混乱	a. 腐坏的；糊涂的, 昏乱的
+addles	9	ˈædlz	v. 使糊涂( addle的第三人称单数 ); 使混乱; 使腐臭; 使变质
+addling	9	'æd(ə)l	vt. 使腐坏；使混乱	vi. 变质；变混乱	a. 腐坏的；糊涂的, 昏乱的
 addometer	10	ә'dɔmitә	加算器
 addorsal	10	æ'dɔ:sәl	向背的
 address	2	ә'dres	n. 住址, 演说, 举止, 灵巧, 求爱	vt. 发表(演说或讲话), 对付, 写地址	[计] 地址, 寻址
@@ -2790,26 +2790,26 @@ address book	2		通讯录
 address oneself to	5		针对...讲话, 致力于
 address to	2		致（函）; 在（信封和包裹）上写姓名地址; 写信给; 对…说
 addressable	9	ә'dresәbl	a. 可寻址的
-addressed	7		a. 编址的；收信地址；处理
+addressed	2		a. 编址的；收信地址；处理
 addressee	7	.ædre'si:	n. 收件人, 收信人	[经] 台头人, 收信人
-addressees	10	ˌædreˈsi:z	n. 受信人, 收件人( addressee的复数形式 )
+addressees	7	ˌædreˈsi:z	n. 受信人, 收件人( addressee的复数形式 )
 addresser	10	ә'dresә	n. 发信人, 邮件地址印刷机, 发言人
-addresses	10	əˈdresiz	n. 称呼( address的名词复数 ); （在信封、包裹等上）书写（收件人姓名、地址）; （收件人的）姓名和地址; （书面或
+addresses	2	əˈdresiz	n. 称呼( address的名词复数 ); （在信封、包裹等上）书写（收件人姓名、地址）; （收件人的）姓名和地址; （书面或
 addressograph	10	ә'dresә^rɑ:f	n. 印名片机
 addressor	10	ә'dresә(r)	n. 发言人, 发信人	[法] 发件人, 发信人, 发言人
 adduce	7	ә'dju:s	vt. 引证, 举出	[法] 援引, 引证, 提出
 adduceable	10	ә'dju:sәbl	a. 可以引证的, 可以举出例证(或理由,证据)的
-adduced	10	ə'djuːs	vt. 举出；引证
+adduced	7	ə'djuːs	vt. 举出；引证
 adducent	10	ә'dju:snt	a. [生理] 内收的
-adduces	10	əˈdu:siz	v. 引证, 举出（例证、理由等）( adduce的第三人称单数 )
+adduces	7	əˈdu:siz	v. 引证, 举出（例证、理由等）( adduce的第三人称单数 )
 adducible	10	ә'dju:sibl	a. 可引证的, 可举出例证的	[法] 可援引的, 可引证的
-adducing	10	ə'djuːs	vt. 举出；引证
+adducing	7	ə'djuːs	vt. 举出；引证
 adduct	8	ә'dʌkt	vt. 使内收	n. 加合物
-adducted	10	ə'dʌkt	n. [化学] 加合物	vt. 使内收
-adducting	10	ə'dʌkt	n. [化学] 加合物	vt. 使内收
+adducted	8	ə'dʌkt	n. [化学] 加合物	vt. 使内收
+adducting	8	ə'dʌkt	n. [化学] 加合物	vt. 使内收
 adduction	9	ә'dʌkʃәn	n. 引证, 内收	[化] 氧化; 氧化作用; 内收; 内收作用
 adductor	8	ә'dʌktә	n. 内收肌	[医] 收肌, 内收肌
-adducts	10	'ædʌkts	n. 加合物(adduct的复数)	v. 使（肌肉）内收(adduct的第三人称单数)
+adducts	8	'ædʌkts	n. 加合物(adduct的复数)	v. 使（肌肉）内收(adduct的第三人称单数)
 ade	9	eid	[计] 先行数据输入, 自动调试环境, 自动设计工程
 adecticous	10	ә'dektikәs	无关节齿的
 adela	10	ə'delə; 'ædələ	n. 阿德拉（女子名）
@@ -2848,7 +2848,7 @@ adenoid	9	'ædinɒid	a. 腺的, 淋巴组织的	[医] 腺样的
 adenoidal	9	,ædi'nɔidәl	a. 腺样的
 adenoidectomy	8	,ædinɔi'dektәmi	[医] 增殖腺切除术
 adenoiditis	10	,ædinɔi'daitis	增殖腺炎
-adenoids	10	'ædinɒidz	n. 腺样增殖体, 增殖腺	[医] 腺样增殖体, 增殖腺
+adenoids	9	'ædinɒidz	n. 腺样增殖体, 增殖腺	[医] 腺样增殖体, 增殖腺
 adenology	10	,ædi'nɔlәdʒi	n. 腺学(一门研究腺的性质和功能的学科)
 adenoma	7	,ædi'nәumә	n. 腺瘤	[医] 腺瘤
 adenomalacia	10	,ædinәumә'leiʃiә	腺软化
@@ -2877,7 +2877,7 @@ adeptest	10	әˊdeptist	adept的最高级
 adeptism	10	ә'deptizm	重用专家的作风, 用人唯贤
 adeptly	9		老练地	熟练地
 adeptness	9	ə'deptnis	n. 熟练
-adepts	10	əˈdepts	n. 专家, 能手( adept的复数形式 )
+adepts	5	əˈdepts	n. 专家, 能手( adept的复数形式 )	a. 熟练的, 老练的, 巧妙的	n. 能手, 内行
 adequacy	6	'ædikwәsi	n. 适当, 足够
 adequate	3	'ædikwәt	a. 适当的, 足够的	[法] 胜任的, 适当的, 充分的
 adequate to	3		胜任, 适于；适合
@@ -2897,8 +2897,8 @@ adhere	4	әd'hiә	vi. 依附, 粘着, 坚持, 追随, 拥护	vt. 使粘附
 adhere to	4		执着于,坚持,粘附于,信奉…
 adherence	5	әd'hiәrәns	n. 依附, 固执, 坚持	[化] 粘合
 adherent	6	әd'hiәrәnt	n. 信徒, 追随者	a. 附着的, 发生联系的
-adherents	10	əd'hɪərənts	n. 支持者, 拥护者( adherent的复数形式 ); 党羽; 徒子徒孙
-adheres	10	ədˈhiəz	v. 黏附( adhere的第三人称单数 ); 附着; 坚持; 支持
+adherents	6	əd'hɪərənts	n. 支持者, 拥护者( adherent的复数形式 ); 党羽; 徒子徒孙
+adheres	4	ədˈhiəz	v. 黏附( adhere的第三人称单数 ); 附着; 坚持; 支持
 adherography	10	әdhiә'rɔ,^rәfi	胶印法
 adherometer	10	әd,hiә'rɔmitә	粘合[附]计, (橡胶)密着力试验机, 涂粘计
 adheroscope	10	әd'hiәrɔskәup	粘附器
@@ -2969,38 +2969,38 @@ adjectival	8	.ædʒek'taivәl	a. 形容词的
 adjectivally	10	,ædʒik'taivəli	adv. 作形容词用地；形容词般地
 adjective	4	'ædʒiktiv	n. 形容词	a. 形容词的, 从属的
 adjectived	10	'ædʒɪktɪv	n. 【语法学】；形容词[略作adj.]	a. 【语法学】；形容词的；修饰性的
-adjectives	10	'ædʒɪktɪvz	n. 形容词( adjective的复数形式 )
+adjectives	4	'ædʒɪktɪvz	n. 形容词( adjective的复数形式 )	n. 形容词	a. 形容词的, 从属的
 adjectiving	10	'ædʒɪktɪv	n. 【语法学】；形容词[略作adj.]	a. 【语法学】；形容词的；修饰性的
 adjoin	6	ә'dʒɒin	v. 邻接, 毗连
-adjoined	10	ə'dʒɒɪn	v. 毗连, 邻接
+adjoined	6	ə'dʒɒɪn	v. 毗连, 邻接
 adjoining	5	ә'dʒɒiniŋ	a. 邻接的, 毗连的	[机] 联接
-adjoins	10	əˈdʒɔinz	v. 邻近, 毗连( adjoin的第三人称单数 )
+adjoins	6	əˈdʒɔinz	v. 邻近, 毗连( adjoin的第三人称单数 )
 adjourn	5	ә'dʒә:n	vi. 休会, 换地方	vt. 使中止, 推迟
 adjourn a meeting	5		休会
 adjourn to	5		休会到…;转移到…继续谈
 adjournal	10	ә'dʒ\\\\:nәl	n. <废>=adjournment
-adjourned	9		休会
+adjourned	5		休会
 adjournment	7	ә'dʒә:nmәnt	n. 延期, 休会, 休会期间	[法] 休庭, 休会, 延期
-adjournments	10	əˈdʒə:nmənts	n. 休会( adjournment的复数形式 ); 延期; 休会期; 休庭期
-adjourns	10	əˈdʒə:nz	v. （使）休会, （使）休庭( adjourn的第三人称单数 )
+adjournments	7	əˈdʒə:nmənts	n. 休会( adjournment的复数形式 ); 延期; 休会期; 休庭期
+adjourns	5	əˈdʒə:nz	v. （使）休会, （使）休庭( adjourn的第三人称单数 )
 adjudge	7	ә'dʒʌdʒ	vt. 宣判, 判决, 裁定给, 认为	[法] 宣判, 依法判决, 裁决
 adjudgement	10	ә'dʒʌdʒmәnt	n. 判决, 宣告, 审判	[法] 依法判决, 裁决, 判定
 adjudger	10	ə'dʒʌdʒ	vt. .-judging；【法律】审判；依法判决, 判处, 裁决：
-adjudges	10	əˈdʒʌdʒz	v. 判决( adjudge的第三人称单数 ); <古>判处; <罕>想; <律>（常指在有争议时）把…判给
-adjudging	10	ə'dʒʌdʒ	vt. 宣判；判决；认为
+adjudges	7	əˈdʒʌdʒz	v. 判决( adjudge的第三人称单数 ); <古>判处; <罕>想; <律>（常指在有争议时）把…判给
+adjudging	7	ə'dʒʌdʒ	vt. 宣判；判决；认为
 adjudicate	7	ә'dʒu:dikeit	v. 判决, 宣告, 裁定
-adjudicated	10	ə'dʒuːdɪkeɪt	v. 裁定；宣判
-adjudicates	10	əˈdʒu:dɪˌkeɪts	n. 判决, 宣判( adjudicate的名词复数 ); 裁判员)	v. 判决, 宣判( adjudicate的第三人称单数 ); 当…的评判员（或裁判员、仲裁人）
-adjudicating	10	ə'dʒuːdɪkeɪt	v. 裁定；宣判
+adjudicated	7	ə'dʒuːdɪkeɪt	v. 裁定；宣判
+adjudicates	7	əˈdʒu:dɪˌkeɪts	n. 判决, 宣判( adjudicate的名词复数 ); 裁判员)	v. 判决, 宣判( adjudicate的第三人称单数 ); 当…的评判员（或裁判员、仲裁人）
+adjudicating	7	ə'dʒuːdɪkeɪt	v. 裁定；宣判
 adjudication	6	ә.dʒu:di'keiʃәn	n. 判决, 裁定, 宣告	[经] 判决, 裁决
 adjudicative	9	ә'dʒu:dikeitiv	a. 判决的, 宣告的	[法] 判决的, 审判的, 裁定的
 adjudicator	7		n. 评判员	[法] 审判者, 判决者, 裁定者
-adjudicators	10	ə'dʒu:dikeitə	n. 评判员；裁定者
+adjudicators	7	ə'dʒu:dikeitə	n. 评判员；裁定者
 adjudicatory	10	ə'dʒuːdɪkətərɪ	裁决的; 宣告的; 审判的
 adjunct	6	'ædʒʌŋkt	n. 附属物, 附件, 助手, 修饰语	a. 附属的
 adjunction	10	ә'dʒʌŋkʃәn	n. 添加, 附加,附加物
 adjunctive	9	ә'dʒʌŋktiv	a. 附属的, 附加的
-adjuncts	10	'ædʒʌŋkts	n. 附件, 助手( adjunct的复数形式 )
+adjuncts	6	'ædʒʌŋkts	n. 附件, 助手( adjunct的复数形式 )
 adjuration	10	.ædʒuә'reiʃәn	n. 恳请, 祈求	[法] 誓约, 宣誓, 立誓
 adjuratory	10	ә'dʒjәrәtәri	a. 誓言的, 恳求的
 adjure	10	ә'dʒuә	vt. 恳请, 恳求, 命令, 起誓
@@ -3011,21 +3011,21 @@ adjust oneself to	5		使自己适应于
 adjustability	8	ә,dʒʌstә'biliti	n. 适应性
 adjustable	5	ә'dʒʌstәbl	a. 可调节的	[电] 可调整的
 adjustage	10	'ædʒutidʒ	辅助设备, 精整设备
-adjusted	6	ә'dʒʌstid	a. 调整过的	[机] 调节了的
+adjusted	3	ә'dʒʌstid	a. 调整过的	[机] 调节了的
 adjuster	7	ә'dʒʌstә	n. 调整员, 调停者, 调节器	[化] 调节器; 校正器
-adjusters	10	əˈdʒʌstəz	n. 调停者, 调节器( adjuster的复数形式 )
+adjusters	7	əˈdʒʌstəz	n. 调停者, 调节器( adjuster的复数形式 )
 adjustfield	10	әˊdʒʌstˊfiːld	调整域
-adjusting	9	ә'dʒʌstiŋ	[计] 调准
+adjusting	3	ә'dʒʌstiŋ	[计] 调准
 adjustive	10	ә'dʒʌstiv	a. 调整的, 调节的
 adjustment	3	ә'dʒʌstmәnt	n. 调整, 调节, 校正	[化] 调节
 adjustmental	10	ə,dʒʌstmentəl	顺应的; 调整的
-adjustments	10	əˈdʒʌstmənts	n. 调解( adjustment的复数形式 ); <心>调节; 调整; 调节器
+adjustments	3	əˈdʒʌstmənts	n. 调解( adjustment的复数形式 ); <心>调节; 调整; 调节器
 adjustor	9	ә'dʒʌstә	n. 调整者, 调停者, 调节器	[医] 调整体(反射弧上的神经节部分)
-adjusts	10	əˈdʒʌsts	v. （改变…以）适应, 调整, 校正( adjust的第三人称单数 )
+adjusts	3	əˈdʒʌsts	v. （改变…以）适应, 调整, 校正( adjust的第三人称单数 )
 adjutage	10	'ædʒutidʒ	n. 喷射管
 adjutancy	10	'ædʒutәnsi	n. 副官职位
 adjutant	7	'ædʒutәnt	n. 助手, 副官	a. 辅助的
-adjutants	10	'ædʒʊtənts	n. 助手( adjutant的复数形式 ); 助理; 副官; 辅助的东西
+adjutants	7	'ædʒʊtənts	n. 助手( adjutant的复数形式 ); 助理; 副官; 辅助的东西
 adjutantship	10	'ædʒjtәnt -ʃip	n. 副官职位
 adjuvant	8	'ædʒuvәnt	a. 辅助的	n. 佐药, 助手
 adjuvanted	10	'ædʒʊv(ə)nt	adj；辅助的；协助的	n. 辅助者，助手；辅助物；【药物】佐药，佐剂，辅药
@@ -3059,18 +3059,18 @@ administer medicine	3		药品,医药,医学,医术
 administer relief to	3		赈济…
 administer to	3		照顾,给…服药,有助于
 administer upon	3		v. 管理
-administered	8	ədˈministəd	v. 管理( administer的过去式和过去分词 ); 治理（国家）; 给予; 执行
+administered	3	ədˈministəd	v. 管理( administer的过去式和过去分词 ); 治理（国家）; 给予; 执行
 administerial	10	əd,mini'stiəriəl	a. 管理上的；行政上的
-administering	9		[法] 管理, 执行, 实施
-administers	10	ədˈministəz	v. 管理( administer的第三人称单数 ); 治理（国家）; 给予; 执行
+administering	3		[法] 管理, 执行, 实施
+administers	3	ədˈministəz	v. 管理( administer的第三人称单数 ); 治理（国家）; 给予; 执行
 administrable	10	әd'ministrәbl	a. 可管理的, 可处理的
 administrant	10	әd'ministrәnt	n. 管理人, 行政官	a. 管理的
 administrate	9	әd'ministreit	vt. 管理, 支配
-administrated	10	ədˈministreitid	v. 管理, 支配( administrate的过去式和过去分词 )
-administrates	10	ədˈministreits	v. 管理, 支配( administrate的第三人称单数 )
-administrating	10	ədˈministreitɪŋ	v. 管理, 支配( administrate的现在分词 )
+administrated	9	ədˈministreitid	v. 管理, 支配( administrate的过去式和过去分词 )
+administrates	9	ədˈministreits	v. 管理, 支配( administrate的第三人称单数 )
+administrating	9	ədˈministreitɪŋ	v. 管理, 支配( administrate的现在分词 )
 administration	1	әd.mini'streiʃәn	n. 行政, 管理, 政府机关	[化] 给药
-administrations	10	ədmɪnɪst'reɪʃnz	n. 管理( administration的复数形式 ); 实行; （政府）行政机关; （法律、处罚等的）施行
+administrations	1	ədmɪnɪst'reɪʃnz	n. 管理( administration的复数形式 ); 实行; （政府）行政机关; （法律、处罚等的）施行
 administrative	3	әd'ministrәtiv	a. 管理的, 行政的	[法] 行政的, 管理的, 遗产管理的
 administrative domain	3		管理域,(它是主机,路由器和内部连通网络的集合。由专门的管理者集中控制运作)
 administrative unit	3	ædˈmɪnɪˌstreɪtɪv ˈju:nit	行政单位
@@ -3081,19 +3081,19 @@ admirability	10	,ædmərə'biləti	n. admirable的变形
 admirable	5	'ædmәrәbl	a. 可钦佩的, 极好的, 令人惊奇的
 admirably	6	'ædmәrәbli	adv. 极好地, 美好地
 admiral	4	'ædmәrәl	n. 舰队司令, 海军上将, 旗舰
-admirals	10	ˈædmərəlz	n. 海军将领, 舰队司令( admiral的复数形式 )
+admirals	4	ˈædmərəlz	n. 海军将领, 舰队司令( admiral的复数形式 )
 admiralship	10	'ædmәrәlʃip	n. 海军上将之职
-admiralties	10	'ædmərəltɪ	n. 海军部；海事法庭；海军上将的职位
+admiralties	6	'ædmərəltɪ	n. 海军部；海事法庭；海军上将的职位
 admiralty	6	'ædmәrәlti	n. 海军上将的地位(或职权), (1963年前)英国海军部, 海事法庭	[法] 海军上将的职位, 海军部, 海事法
 admiration	4	.ædmә'reiʃәn	n. 赞赏, 钦佩, 引人赞赏的对象
 admirative	10	,ædmə'reitiv	a. admiration的变形
 admire	3	әd'maiә	vt. 赞美, 钦佩, 爱慕	vi. 称赞, 惊奇
 admire the moon	3		赏月
-admired	7	əd'maɪəd	v. 羡慕, 赞美；钦佩（admire的过去分词）	a. 受人钦佩的；感到羡慕的
+admired	3	əd'maɪəd	v. 羡慕, 赞美；钦佩（admire的过去分词）	a. 受人钦佩的；感到羡慕的
 admirer	5	әd'maiәrә	n. 钦佩者, 仰慕者, 求爱者
-admirers	10	ədˈmaɪərəz	n. 赞赏者( admirer的复数形式 ); 羡慕者; 崇拜者; （女子的）爱慕者
-admires	10	ədˈmaiəz	v. 赞赏( admire的第三人称单数 ); 称赞; 欣赏; <美口>想要
-admiring	6	әd'maiәriŋ	a. 赞赏的, 钦佩的, 羡慕的
+admirers	5	ədˈmaɪərəz	n. 赞赏者( admirer的复数形式 ); 羡慕者; 崇拜者; （女子的）爱慕者
+admires	3	ədˈmaiəz	v. 赞赏( admire的第三人称单数 ); 称赞; 欣赏; <美口>想要
+admiring	3	әd'maiәriŋ	a. 赞赏的, 钦佩的, 羡慕的
 admiringly	7	әd'maiәriŋli	adv. 钦佩地, 羡慕地
 admissibility	8	әd.misә'biliti	n. 有入场的资格, 可容许	[法] 可采纳, 可接受, 有资格加入
 admissible	7	әd'misәbl	a. 可进入的, 可容许的
@@ -3104,34 +3104,34 @@ admission day	3		加邦日（庆祝加入联邦节）
 admission fee	3	ədˈmiʃən fi:	入会费; 票价
 admission office	3		入境机构
 admission price	3		门票价格	入场费
-admissions	10	əd'mɪʃnz	n. 准许进入( admission的复数形式 ); 入场费; 入场券; 承认
+admissions	3	əd'mɪʃnz	n. 准许进入( admission的复数形式 ); 入场费; 入场券; 承认
 admissive	10	әd'misiv	a. 许可入场的, 承认的
 admit	1	әd'mit	vt. 承认, 接受, 允许进入, 容许	vi. 开向, 容许, 承认
 admit of	1		承认,坦白
 admit to	1		准许进入
-admits	10	ədˈmits	v. 许可进入( admit的第三人称单数 ); 承认, 供认; 允许; 确认
+admits	1	ədˈmits	v. 许可进入( admit的第三人称单数 ); 承认, 供认; 允许; 确认
 admittable	10	әd'mitәbl	a. 可准许进入的
 admittance	7	әd'mitәns	n. 进入, 进入权, 准许进入	[化] 导纳
 admittatur	10	,ædmi'teitə	n. [美国废语](大学)入学通知书
-admitted	7	әd'mitid	a. 被承认了的, 公认的
+admitted	1	әd'mitid	a. 被承认了的, 公认的
 admittedly	4	әd'mitidli	adv. 公认地, 诚然
 admittees	10	ædmi'ti:; æd'miti:	n. 入场者；被准许入场者
 admittible	10	әd'mitәbl	a. 具有进入的资格的
-admitting	7		v. 承认（admit的ing形式）
+admitting	1		v. 承认（admit的ing形式）
 admittor	10	æd'mitә	复导纳
 admix	10	æd'miks	vt. 使混合	vi. 混合
 admixed	10	ədˈmikst	v. 使混合, 混合( admix的过去式和过去分词 )
-admixing	10	æd'mɪksɪŋ	v. 使混合, 混合( admix的现在分词 )
+admixing	10	æd'mɪksɪŋ	v. 使混合, 混合( admix的现在分词 )	vt. 使混合	vi. 混合
 admixtsure	10	әdˊmikstʃә	混合
 admixture	8	æd'mikstʃә	n. 混合, 混合物	[化] 掺和剂; 混合物; 掺和; 混合
 adml	8		abbr. Admiral
 admonish	6	әd'mɒniʃ	vt. 警告, 劝告, 训诫, 告诫
-admonished	10	əd'mɒnɪʃ	vt. 告诫；劝告
-admonishes	10	ædˈmɔnɪʃiz	n. 劝告( admonish的名词复数 ); 训诫; （温和地）责备; 轻责	v. 劝告( admonish的第三人称单数 ); 训诫; （温和地）责备; 轻责
+admonished	6	əd'mɒnɪʃ	vt. 告诫；劝告
+admonishes	6	ædˈmɔnɪʃiz	n. 劝告( admonish的名词复数 ); 训诫; （温和地）责备; 轻责	v. 劝告( admonish的第三人称单数 ); 训诫; （温和地）责备; 轻责
 admonishment	8	әd'mɔniʃmәnt	n. 训戒；警告（等于admonition）
 admonition	6	.ædmәu'niʃәn	n. 警告, 劝告, 训诫	[法] 警告, 申戒, 劝告
 admonitioner	10	,ædmə'nɪʃ(ə)n	n. 警告；告诫；劝告, 规劝, 忠告, 意见
-admonitions	10	ˌædməˈnɪʃənz	n. 告诫( admonition的复数形式 ); 劝告; 轻责; （温和的）责备
+admonitions	6	ˌædməˈnɪʃənz	n. 告诫( admonition的复数形式 ); 劝告; 轻责; （温和的）责备
 admonitor	10	әd'mɔnitә	n. 劝告者, 训诫者
 admonitorial	10	әd,mɔni'tɔ:riәl	a. 劝告的
 admonitorily	10	əd,mɔni'tɔ:rəli	adv. admonitory的变形
@@ -3163,7 +3163,7 @@ adolesce	10	.ædә'les	vi. 进入青春期
 adolescence	4	.ædәu'lesәns	n. 青春期	[医] 青年期, 青春期
 adolescency	10	.ædәu'lesәnsi	n. 青春期
 adolescent	3	.ædәu'lesәnt	a. 青春期的, 青少年的	n. 青少年
-adolescents	10	ædə'lesnts	n. 青春期的, 青少年的( adolescent的复数形式 )
+adolescents	3	ædə'lesnts	n. 青春期的, 青少年的( adolescent的复数形式 )
 adolf	7	'ædɔif	n. 阿道夫(亦作Adolph) (m.)
 adolfo	9		阿道夫(人名)
 adolph	8		阿道夫（人名）
@@ -3183,17 +3183,17 @@ adopt a bill	2		通过一项法案
 adopt a child	2		收养孩子
 adoptability	10	ә,dɔptә'bilәti	n. 采纳性
 adoptable	9	ә'dɒptәbl	a. 可采用的, 可收养的
-adopted	5	ә'dɒptid	a. 被收养的, 被采用的
+adopted	2	ә'dɒptid	a. 被收养的, 被采用的
 adoptee	7		[法] 被收养者
 adopter	8		[法] 领养人, 收养人, 采用者
 adoptianism	10	ə'dɔpʃənizəm	n. = adoptionism
-adopting	9	ə'dɒpt	vt. 采取；接受；收养；正式通过	vi. 采取；过继
+adopting	2	ə'dɒpt	vt. 采取；接受；收养；正式通过	vi. 采取；过继
 adoption	3	ә'dɒpʃәn	n. 采用, 采纳, 收养	[法] 收养, 采纳, 采用
 adoptionism	10	ә'dɔpʃәnizәm	n. [宗]相信耶稣是上帝义子的学说, 嗣子说
 adoptionist	10	-nist	n. [宗]信仰耶稣是上帝义子学说的人
 adoptious	10	ə'dɔpʃəs	a. [古语]＝ adopted
 adoptive	5	ә'dɒptiv	a. 有收养关系的, 采用的	[法] 收养的, 采用的
-adopts	10	əˈdɔpts	v. 采用( adopt的第三人称单数 ); 收养; 正式接受; 吸收（外来词语）
+adopts	2	əˈdɔpts	v. 采用( adopt的第三人称单数 ); 收养; 正式接受; 吸收（外来词语）
 adorability	10	ə,dɔ:rə'biləti	n. adorable的变形
 adorable	6	ә'dɒ:rәbl	a. 可崇拜的, 值得敬慕的, 可爱的
 adorably	9	ә'dɒ:rәbli	adv. 可崇敬地, 美妙地, 可爱地
@@ -3201,16 +3201,16 @@ adoral	8	ә'dɔ:rәl	[医] 近口的; 向口的
 adoration	7	.ædә'reiʃәn	n. 崇拜, 爱慕
 adorbital	10	ә'dɔ:bitәl	近眶的
 adore	5	ә'dɒ:	vt. 崇拜, 爱慕, 喜爱	vi. 崇拜, 爱慕
-adored	8		崇拜
+adored	5		崇拜
 adorer	10	ә'dɒ:rә	n. 爱慕者, 崇拜者
-adores	10	əˈdɔ:z	v. 爱慕, 崇拜( adore的第三人称单数 ); 非常喜欢
-adoring	7	ә'dɒ:riŋ	a. 崇拜的, 敬慕的
+adores	5	əˈdɔ:z	v. 爱慕, 崇拜( adore的第三人称单数 ); 非常喜欢
+adoring	5	ә'dɒ:riŋ	a. 崇拜的, 敬慕的
 adoringly	8	ə'dɔriŋli	adv. 敬慕地；崇拜地
 adorn	5	ә'dɒ:n	vt. 装饰, 使生色
 adornment	7	ә'dɒ:nmәnt	n. 装饰, 装饰品
-adornments	10	əˈdɔ:nmənts	n. 装饰, 装饰品( adornment的复数形式 )
+adornments	7	əˈdɔ:nmənts	n. 装饰, 装饰品( adornment的复数形式 )
 adorno	7	ə'dɔ:nəu	n. 阿多诺（姓氏）
-adorns	10	əˈdɔ:nz	v. 装饰, 佩带( adorn的第三人称单数 )
+adorns	5	əˈdɔ:nz	v. 装饰, 佩带( adorn的第三人称单数 )
 adowa	10	'ɑ:duwɑ:	= Aduwa
 adown	10	ә'daun	adv. 向下, 朝下	prep. 向下, 朝下
 adoze	10	ә'dәjz	adv. & [一般作表语] adj.在瞌睡中(的)
@@ -3279,7 +3279,7 @@ adsorbed	9		a. 吸附了的
 adsorbent	10	æd'sɒ:bәnt	a. 吸附的	n. 吸附剂
 adsorber	10	æd'sɔ:bә	n. 吸附器	[化] 吸附器; 吸附剂
 adsorbility	10	æd,sɔ:'biliti	吸附力[性]
-adsorbs	10	ədˈsɔ:bz	v. 吸附( adsorb的第三人称单数 )
+adsorbs	9	ədˈsɔ:bz	v. 吸附( adsorb的第三人称单数 )	vt. 吸附	[化] 吸附
 adsorption	8	æd'sɒ:pʃәn	n. 吸附	[化] 吸附
 adsorptive	10	æd'sɒ:ptiv	a. 吸附的	[化] 吸附物; 被吸附物; 吸附的
 adsperse	10	'ædspә:s	(=adspersus)具密点的
@@ -3295,9 +3295,9 @@ adtidal	10	æd'taidәl	潮下的
 adtorsion	10	æd'tɔ:ʃәn	内旋(眼)
 adularzation	10	,ædjulɑ:'zeiʃәn	[地质]冰长石化
 adulate	8	'ædjuleit	vt. 谄媚, 过分称赞
-adulated	10	ˈædʒəˌleɪtid	v. 谄媚, 奉承( adulate的过去式和过去分词 )
-adulates	10	ˈædʒəˌleɪts	v. 谄媚, 奉承( adulate的第三人称单数 )
-adulating	10	ˈædʒəˌleɪtɪŋ	v. 谄媚, 奉承( adulate的现在分词 )
+adulated	8	ˈædʒəˌleɪtid	v. 谄媚, 奉承( adulate的过去式和过去分词 )
+adulates	8	ˈædʒəˌleɪts	v. 谄媚, 奉承( adulate的第三人称单数 )
+adulating	8	ˈædʒəˌleɪtɪŋ	v. 谄媚, 奉承( adulate的现在分词 )
 adulation	7	.ædju'leiʃәn	n. 谄媚, 过分的称赞
 adulator	10	'ædjuleitә	n. 谄媚的人
 adulatory	9	'ædjuleitәri	a. 谄媚的, 过分称赞的
@@ -3311,15 +3311,15 @@ adult-rated	10	'ædʌlt'reitid	adj. 对成人的，面向成人的
 adulter	10	'ædʌlt; ə'dʌlt	a. 充分长成的, 成年的；已成熟的, 老成的	n. 成人, 成年人, 成年男女；达到法定成年年龄的人(一般规定为18岁, 也作21岁)
 adulterant	10	ә'dʌltәrәnt	a. 掺杂用的	n. 掺杂物
 adulterate	8	ә'dʌltәreit	vt. 掺杂	a. 掺假的, 假的, 通奸的
-adulterated	9	ә'dʌltәreitid	a. 掺入次级品的
-adulterates	10	əˈdʌltəˌreɪts	v. （尤指食物）掺假( adulterate的第三人称单数 ); <废>奸污, 诱奸
-adulterating	10	ə'dʌltəreitiŋ	a. 搀加的
+adulterated	8	ә'dʌltәreitid	a. 掺入次级品的
+adulterates	8	əˈdʌltəˌreɪts	v. （尤指食物）掺假( adulterate的第三人称单数 ); <废>奸污, 诱奸
+adulterating	8	ə'dʌltəreitiŋ	a. 搀加的
 adulteration	9	ә.dʌltә'reiʃәn	n. 掺杂, 掺假的东西	[化] 掺杂; 掺加
 adulterator	10	ә'dʌltәreitә(r)	n. 掺假的人, 造假货的人	[法] 伪造者, 搀假者
 adulterer	8	ә'dʌltәrә	n. 奸夫	[法] 奸夫
-adulterers	10	əˈdʌltərəz	n. 奸夫, 通奸者( adulterer的复数形式 )
+adulterers	8	əˈdʌltərəz	n. 奸夫, 通奸者( adulterer的复数形式 )
 adulteress	9	ә'dʌltәris	n. 奸妇	[法] 奸妇
-adulteries	10	ə'dʌlt(ə)rɪ	n. 通奸, 通奸行为
+adulteries	5	ə'dʌlt(ə)rɪ	n. 通奸, 通奸行为
 adulterine	10	ә'dʌltәrain	a. 通奸的, 私通而生的, 伪造的	[法] 通奸的, 私生的, 假的
 adulterous	7	ә'dʌltәrәs	a. 通奸的	[法] 通奸的
 adultery	5	ә'dʌltәri	n. 通奸	[法] 通奸
@@ -3329,13 +3329,13 @@ adultly	10	æ'dʌltlɪ	adv. 少年老成者, 老成持重的
 adultment	10	'ædʌltmәnt	(石油)代用品
 adultness	10	ə'dʌltnis	n. 老成；成熟
 adultoid	10	'ædʌltɔid	n. 未熟成虫
-adults	8		n. 成年人（adult的复数形式）
+adults	1		n. 成年人（adult的复数形式）	n. 成人, 成虫	a. 成年的, 成熟的
 adumbral	10	æd'ʌmbrәl	a. 成荫的
 adumbrant	10	æ'dʌmbrәnt	a. 略显相似轮廓的, 预示的
 adumbrate	8	'ædʌmbreit	vt. 画...的轮廓, 预示
-adumbrated	10	ˈædəmˌbreɪtid	v. 约略显示, 勾画出…的轮廓( adumbrate的过去式和过去分词 )
-adumbrates	10	ˈædəmˌbreɪts	v. 约略显示, 勾画出…的轮廓( adumbrate的第三人称单数 )
-adumbrating	10	ˈædəmˌbreɪtɪŋ	v. 约略显示, 勾画出…的轮廓( adumbrate的现在分词 )
+adumbrated	8	ˈædəmˌbreɪtid	v. 约略显示, 勾画出…的轮廓( adumbrate的过去式和过去分词 )
+adumbrates	8	ˈædəmˌbreɪts	v. 约略显示, 勾画出…的轮廓( adumbrate的第三人称单数 )
+adumbrating	8	ˈædəmˌbreɪtɪŋ	v. 约略显示, 勾画出…的轮廓( adumbrate的现在分词 )
 adumbration	10	.ædʌm'breiʃәn	n. 轮廓, 预示, 阴影
 adumbrative	10	'ædʌmbreitiv	a. 暗示的, 预示的
 adunc	10	ә'dʌŋk	a. 向内弯曲的
@@ -3355,29 +3355,29 @@ advance a proposal	2		提出一项建议
 advance a reason	2		提出一条理由
 advance agency	2		先行商,提倡者
 advance an idea	2		提出设想
-advance booking	4		预订
+advance booking	2		预订
 advance economy	2		把经济搞上去
 advance guard	2		前卫,先锋
 advance into	2		进入,冲进,闯进
 advance man	2		先遣人员
 advance ticket office	2		售预售票处,订票处
-advanced	3	әd'vɑ:nst	a. 在前的, 高级的, 先进的, 年老的	[法] 预付的, 预支的, 垫付的
-advanced degree	3		高级学位
-advanced guard	3		前卫
-advanced level	3		n. 英国GCE考试甲级标准
+advanced	2	әd'vɑ:nst	a. 在前的, 高级的, 先进的, 年老的	[法] 预付的, 预支的, 垫付的
+advanced degree	2		高级学位
+advanced guard	2		前卫
+advanced level	2		n. 英国GCE考试甲级标准
 advanced placement	4	ədˈvɑ:nst ˈpleɪsmənt	跳级（生）
-advanced project	3		先进计划;远景规划
+advanced project	2		先进计划;远景规划
 advancement	4	әd'vɑ:nsmәnt	n. 前进, 进步, 提升	[医] 徙前术
-advancements	10	ædˈvænsmənts	n. （级别的）晋升( advancement的复数形式 ); 前进; 进展; 促进
+advancements	4	ædˈvænsmənts	n. （级别的）晋升( advancement的复数形式 ); 前进; 进展; 促进
 advancer	8	әd'vɑ:nsә	n. 前进者；相位超前补偿器, 进相机
 advancers	10	əd'va:nsə	n. 前进者；相位超前补偿器，进相机
-advancing	5	æd'vɑ:nsiŋ	[计] 导前	[医] 进行的
+advancing	2	æd'vɑ:nsiŋ	[计] 导前	[医] 进行的
 advantage	1	әd'vɑ:ntidʒ	n. 优点, 便利, 好处, 优势	vt. 有助于
-advantaged	8		a. 占有利位置的；得天独厚的；有利的
+advantaged	1		a. 占有利位置的；得天独厚的；有利的
 advantageous	5	.ædvәn'teidʒәs	a. 有利的, 有益的
 advantageously	8	,ædvən'teidʒəsli	adv. 有利地；方便地；有助地
-advantages	8		n. 优势；特点；有利；[经] 利益（advantage的复数）	v. 促进（advantage的三单形式）；有利于
-advantaging	10	əd'vɑːntɪdʒ	n. 优势；利益；有利条件	vi. 获利	vt. 有利于；使处于优势
+advantages	1		n. 优势；特点；有利；[经] 利益（advantage的复数）	v. 促进（advantage的三单形式）；有利于
+advantaging	1	əd'vɑːntɪdʒ	n. 优势；利益；有利条件	vi. 获利	vt. 有利于；使处于优势
 advect	10	æd'vekt	vt. 用平流输送
 advection	10	æd'vekʃәn	n. 平流	[化] 平流; 平流热效
 advene	10	æd'vi:n	来到, 到达, 添加于某物或成为某物的一部分
@@ -3394,14 +3394,14 @@ adventure	3	әd'ventʃә	n. 冒险, 冒险经历	v. 冒险
 adventure a proposal	3		大胆提出一项建议
 adventure game	3		（电脑）涉险游戏, 冒险游戏
 adventure playground	4	ədˈventʃə ˈpleiɡraund	n. 儿童游乐园
-adventured	10	əd'ventʃə	n. 冒险；冒险精神；投机活动	vt. 冒险；大胆说出	vi. 冒险
+adventured	3	əd'ventʃə	n. 冒险；冒险精神；投机活动	vt. 冒险；大胆说出	vi. 冒险
 adventureful	10	əd'ventʃəful	a. 富于惊险事件的；奇遇的
 adventurer	5	әd'ventʃәrә	n. 冒险家, 投机者	[法] 冒险者, 投机者
-adventurers	10	ædˈventʃəəz	n. 探险家( adventurer的复数形式 ); 投机取巧者; 投机商; 女冒险家
-adventures	10	ədˈventʃəz	n. 冒险活动( adventure的名词复数 ); 冒险经历; 奇遇
+adventurers	5	ædˈventʃəəz	n. 探险家( adventurer的复数形式 ); 投机取巧者; 投机商; 女冒险家
+adventures	3	ədˈventʃəz	n. 冒险活动( adventure的名词复数 ); 冒险经历; 奇遇
 adventuresome	8	әd'ventʃәsәm	a. 冒险性的
 adventuress	9	әd'ventʃәris	n. 女冒险家, 女投机家	[法] 女投机者, 女冒险家
-adventuring	10	əd'ventʃə	n. 冒险；冒险精神；投机活动	vt. 冒险；大胆说出	vi. 冒险
+adventuring	3	əd'ventʃə	n. 冒险；冒险精神；投机活动	vt. 冒险；大胆说出	vi. 冒险
 adventurism	8	әd'ventʃәrizm	n. 冒险主义
 adventurist	10	әd'ventʃәrist	n. 冒险主义者
 adventuristic	10	әdventʃә'ristik	a. 冒险主义的
@@ -3412,7 +3412,7 @@ adverb	7	'ædvә:b	n. 副词
 adverbial	8	әd'vә:bjәl	a. 副词的, 状语的	n. 状语
 adverbialize	10	әd'vә:biәlaiz	v. 将一个字或词语变为副词
 adverbially	10	æd'və:biəli	adv. 当副词地
-adverbs	10	'ædvɜ:bz	n. <语>副词( adverb的复数形式 )
+adverbs	7	'ædvɜ:bz	n. <语>副词( adverb的复数形式 )	n. 副词
 adversarial	6	,ædvә'seәriәl	a. 敌手的,对手的,对抗(性)的
 adversary	5	'ædvәsәri	n. 敌手, 对手	a. 敌手的, 敌对的
 adversative	10	әd'vә:sәtiv	a. 表示相反的	n. 反意命题
@@ -3422,23 +3422,23 @@ adversely	5		adv. 不利, 有害, 相反, 逆, 敌对, 逆向
 adversity	6	әd'vә:sәti	n. 逆境, 不幸, 灾祸, 灾难
 advert	4	әd'vә:t	vi. 提出看法, 引起注意, 留意	n. 广告
 advert to	4		谈到…,提到…,提及…
-adverted	10	'ædvɜːt	vi. 注意；谈到	n. 广告	n. (Advert)人名；(法)阿德韦尔
+adverted	4	'ædvɜːt	vi. 注意；谈到	n. 广告	n. (Advert)人名；(法)阿德韦尔
 advertence	10	әd'vә:tәns	n. 注意, 留意
 advertency	10	әd'v\\\\:tәnsi	n. 提及, 留心, 注意, 谈到
 advertent	10	әd'vә:tәnt	a. 注意的, 留意的
 advertently	10	əd'vɜːtəntlɪ	adv. 谨慎地
-adverting	10	'ædvɜːt	vi. 注意；谈到	n. 广告	n. (Advert)人名；(法)阿德韦尔
+adverting	4	'ædvɜːt	vi. 注意；谈到	n. 广告	n. (Advert)人名；(法)阿德韦尔
 advertise	4	'ædvәtaiz	vt. 做广告, 通知, 公布	vi. 做广告
 advertise a reward	4		登广告悬赏
 advertise by	4		通过…作广告
 advertise for	4		为…作广告,登广告招聘…
 advertise oneself	5		自吹自擂
-advertised	7		a. 广告的
+advertised	4		a. 广告的
 advertisement	3	.ædvә'taizmәnt	n. 广告, 启事, 广告宣传	[法] 广告, 公告, 告示
-advertisements	8		n. [经] 广告（advertisement的复数）；宣传
+advertisements	3		n. [经] 广告（advertisement的复数）；宣传
 advertiser	5	'ædvәtaizә	n. 做广告者, 广告客户	[经] 广告商, 广告者
-advertisers	10	ˈædvətaɪzəz	n. 登广告的人( advertiser的复数形式 ); 报幕员
-advertises	10	ˈædvətaiziz	v. 公布( advertise的第三人称单数 ); 宣传; 展现; 宣传（自己的事）
+advertisers	5	ˈædvətaɪzəz	n. 登广告的人( advertiser的复数形式 ); 报幕员
+advertises	4	ˈædvətaiziz	v. 公布( advertise的第三人称单数 ); 宣传; 展现; 宣传（自己的事）
 advertising	3	'ædvәtaiziŋ	n. 广告业, 广告	a. 广告的	[计] 发广告
 advertisings	10	'ædvətaɪzɪŋ	n. 广告；广告业；登广告	adj. 广告的；广告业的	v. 公告；为…做广告（advertise的ing形式）
 advertistics	10	әd'vә:tistiks	广告统计
@@ -3449,7 +3449,7 @@ advertizer	10	'ædvәtaizә	n. 做广告者, 广告客户
 advertizes	10	ˈædvətaiziz	v. 做广告, 通知( advertize的第三人称单数 )
 advertizing	10	'ædvәtaiziŋ	n. 广告业, 广告	a. 广告的
 advertorial	10	,ædvә'tɔ:riәl	n. 社论式广告( 指常作为杂志中心插页的正式广告文字)
-adverts	10	ədˈvə:ts	abbr. advertisements 广告, 做广告	n. 提及( advert的名词复数 )
+adverts	4	ədˈvə:ts	abbr. advertisements 广告, 做广告	n. 提及( advert的名词复数 )
 advice	1	әd'vais	n. 忠告, 劝告, 意见, 报道, 通知	[经] 通知书, 通知, 建议
 advice column	3	ədˈvais ˈkɔləm	n. （报刊上的）答读者问专栏, 答疑解惑专栏
 advice columnist	4		提供咨询的专栏作家
@@ -3462,14 +3462,14 @@ advise	2	әd'vaiz	vt. 劝告, 给...出主意, 通知, 建议	vi. 提意见, 商
 advise about	2		就…对某人提出劝告
 advise against	2		劝告不要…
 advise on	2		就…对某人提出劝告
-advised	10	әd'vaizd	a. 考虑过的, 知情的	[法] 考虑过的, 经过考虑的, 得到消息的
+advised	2	әd'vaizd	a. 考虑过的, 知情的	[法] 考虑过的, 经过考虑的, 得到消息的
 advisedly	9	әd'vaizidli	adv. 经过考虑地, 故意地
 advisee	9	әd'vaizi:. .ædvai'zi:	n. （美）受教授指导选课的学生；受到建议的人
 advisement	8	әd'vaizmәnt	n. 深思熟虑, 周密的考虑, 劝告
 advisements	10	əd'vaɪzmənt	n. 深思熟虑；劝告；（美）磋商
 adviser	3	әd'vaizә	n. 顾问, 劝告者, 指导教师	[法] 顾问, 劝告者
-advisers	10	əd'vaɪzəz	n. 顾问, 劝告者( adviser的复数形式 ); <美>（指导大学新生学科问题等的）指导教授
-advises	10	ədˈvaiziz	v. 劝告, 提建议( advise的第三人称单数 ); （商业）通知, 报告
+advisers	3	əd'vaɪzəz	n. 顾问, 劝告者( adviser的复数形式 ); <美>（指导大学新生学科问题等的）指导教授
+advises	2	ədˈvaiziz	v. 劝告, 提建议( advise的第三人称单数 ); （商业）通知, 报告
 advisor	4	әd'vaizә	n. 顾问, 劝告者, 指导教师
 advisories	10	ædˈvaɪzəri:z	n. （有关进展、动向、建议等的）报告( advisory的复数形式 ); 公告; 通告; 通报
 advisory	4	әd'vaizәri	a. 顾问的, 咨询的, 劝告的	[法] 劝告的, 忠告的, 咨询的
@@ -3481,9 +3481,9 @@ advocacy group	4		宣传组
 advocacy journalism	4		(阐明观点或原因的)偏袒性(或倾向性)新闻报道；鼓吹性新闻；提倡某一事业(或表明某一观点)的报刊
 advocacy journalist	4		倾向性新闻报道者
 advocate	3	'ædvәkeit	n. 提倡者, 拥护者	vt. 主张, 提倡
-advocated	9	'ædvəkeɪt；-ət	vt. 提倡, 主张, 拥护	n. 提倡者；支持者；律师
+advocated	3	'ædvəkeɪt；-ət	vt. 提倡, 主张, 拥护	n. 提倡者；支持者；律师
 advocater	10	'ædvəkeɪt；-ət	vt. 提倡；拥护；主张；鼓吹；为…辩护：	n. 提倡者，倡导者；拥护者；鼓吹者(of)；辩护者，辩护士
-advocates	10	ˈædvəkeits	n. （辩护）律师( advocate的名词复数 ); 提倡者; 辩护律师; [A-]基督	v. 提倡( advocate的第三人称单数 ); 拥护; 鼓吹; 为…辩护
+advocates	3	ˈædvəkeits	n. （辩护）律师( advocate的名词复数 ); 提倡者; 辩护律师; [A-]基督	v. 提倡( advocate的第三人称单数 ); 拥护; 鼓吹; 为…辩护
 advocation	10	.ædvә'keiʃәn	n. 拥护；支持；辩护
 advocator	10	'ædvәkeitә	n. 拥护者, 提倡者
 advocatory	10	æd'vɔkәtәri	a. 拥护者的, 有关拥护者的
@@ -3553,7 +3553,7 @@ aeon	7	'i:әn	n. 永世, 万古, 极长的时期
 aeonian	10	i:'әuniәn	a. 永久的
 aeonic	10	i:'ɔnik	a. ＝aeonian
 aeonite	10	'i:әunait	纤维锌矿
-aeons	10	'iːən	n. 万古, 永世
+aeons	7	'iːən	n. 万古, 永世
 aepression	10	i:'preʃәn	抑制态
 aepyornis	10	,i:pi:'ɔ:nis	n. 隆鸟(一种产于马达加斯加岛的不会飞巨鸟,现已绝种)
 aequilate	10	'i:kwi,leit	等宽的
@@ -3569,8 +3569,8 @@ aerase	10	'eiәreis	需氧菌呼吸酶
 aerasthenia	10	,eiәræs'θi:niә	飞行员精神衰弱
 aerate	8	'eiәreit	vt. 使暴露于空气中, 使充满气体	[化] 曝气; 充气; 吹气
 aerated	8	'eiәreitid	a. 充气的；充入二氧化碳的；同空气混合的
-aerates	10	ˈeiəreits	v. 使暴露于空气中, 使充满气体( aerate的第三人称单数 )
-aerating	10	'eiәreitiŋ	a. 充气的；曝气的
+aerates	8	ˈeiəreits	v. 使暴露于空气中, 使充满气体( aerate的第三人称单数 )
+aerating	8	'eiәreitiŋ	a. 充气的；曝气的
 aeration	7	eiә'reiʃәn	n. 通风	[化] 换气; 曝气
 aerator	8	'eiәreitә(r)	[化] 曝气器; 曝气装置	[医] 曝气池; 充气器, 灌气器
 aerdentalloy	10	,eiә'dentәlɔi	银铝合金
@@ -3581,7 +3581,7 @@ aerialist	9	'єәriәlist	n. 高空杂技演员
 aerialists	10	'eərɪəlɪst	n. 高空杂技演员；空中飞贼
 aeriality	10	,eərɪ'ælɪtɪ	n. 空虚；类似空气的性质
 aerially	10	'єәriәli	adv. 在空中, 象空气一样, 空想地
-aerials	10	'eərɪəlz	n. 天线( aerial的复数形式 )
+aerials	5	'eərɪəlz	n. 天线( aerial的复数形式 )	a. 空中的, 航空的, 空气的, 空想的	n. 天线
 aeriator	10	'eәrieitә	[口]飞行员, 航空员
 aeriductus	10	eәri'dʌktʌs	气门
 aerie	8	'єәri	n. 猛禽的巢, 高处的房子, 高处的城堡
@@ -3609,7 +3609,7 @@ aeroballistic	10	,eәrәjbә'listik	a. 空气弹道学的
 aeroballistics	10	,eәrәubә'listiks	n. 航空弹道学, 空气弹道学
 aerobat	10	,eәrәu'bæt	特技飞行员, 特技飞行, 飞行器, 航空器
 aerobatic	8	,eәrәu'bætik	a. 特技飞行的
-aerobatics	9	.єәrәu'bætiks	n. 特技飞行, 飞行特技
+aerobatics	8	.єәrәu'bætiks	n. 特技飞行, 飞行特技
 aerobation	10	,eәrәu'beiʃәn	飞行特技, 特技飞行
 aerobe	10	'єәrәub	n. 需氧菌	[化] 嗜氧性微生物; 需氧微生物
 aerobee	10	'eәrәbi:	n. 高空探测初期用的一种火箭
@@ -3617,7 +3617,7 @@ aerobian	10	eә'rәubiәn	需氧的, 需氧生物
 aerobic	5	єә'rәubik	a. 需氧的, 需氧菌产生的, 增氧健身法的	[医] 需氧的
 aerobically	8	,eiə'rəubik	adv. aerobic（需氧的, 需气的, 生存于氧气中的）的变形
 aerobicize	10	eə'rəʊbɪsaɪz	vi. 参加体育锻炼
-aerobics	6	.eiә'rәubiks	n. 有氧运动法；增氧健身法
+aerobics	5	.eiә'rәubiks	n. 有氧运动法；增氧健身法
 aerobiological	10	'eәrәj,baiә'lɔdʒikəl	a. 大气生物学的
 aerobiologically	10	'eәrәj,baiә'lɔdʒikəli	adv. 大气生物学地
 aerobiology	10	.єәrәubai'ɒlәdʒi	n. 空气生物学	[医] 空气生物学
@@ -3659,7 +3659,7 @@ aerodontalgia	10	,eәrәudɔn'tældʒiә	n. 牙痛(在高空中气压低所产�
 aerodontia	10	,eәrәu'dɔnʃiә	n. 高空牙科学
 aerodreadnaught	10	,eәrɔ,dre'ædnɔ:t	巨型飞机, 无畏式飞行器, 特大飞行器
 aerodrome	7	'єәrәdrәum	n. 飞机场, 机场
-aerodromes	10	ˈeərəˌdrəʊmz	n. <主英>（小）飞机场( aerodrome的复数形式 )
+aerodromes	7	ˈeərəˌdrəʊmz	n. <主英>（小）飞机场( aerodrome的复数形式 )
 aerodromometer	10	,eәrәudrәu'mɔmitә	空气流速计, 风速表[计]
 aeroduct	10	eәrәu'dʌkt	冲压式喷气发动机, 离子冲压喷气发动机
 aeroductor	10	'eәrәudʌktә	防胎儿窒息器
@@ -3776,7 +3776,7 @@ aerophyte	10	'eәrәfait	n. 附生植物
 aerophytobiont	10	,eәrәu,faitәu'baiɔnt	好气土壤微生物
 aeropiesotherapy	10	,eәrәpai,i:zәu'θerәpi	压缩气疗法
 aeroplane	4	'єәrәplein	n. 飞机	[机] 飞机
-aeroplanes	10	ˈɛərəpleinz	n. 飞机( aeroplane的复数形式 )
+aeroplanes	4	ˈɛərəpleinz	n. 飞机( aeroplane的复数形式 )	n. 飞机	[机] 飞机
 aeroplanist	10	'eәrәpleinist	n. 飞行家
 aeroplankton	10	,eәrәu'plæŋktәn	n. 空气浮游生物
 aeropolitics	10	,eәrәu'pɔlitiks	n. 国际航空政策
@@ -3810,7 +3810,7 @@ aerosolise	10	'εərə,sɔlaiz	vi. [英国英语] ＝ aerosolize
 aerosolize	10	eә'rɔsɔlaiz	使成烟雾状散开
 aerosolized	9		v. 雾化（aerosolize的过去分词）；使…成烟雾状散开
 aerosoloscope	10	'eәrә'sɔ:lә,skәup	空气(中)微粒测量表
-aerosols	10	'eərəsɒlz	n. <化>气溶胶( aerosol的复数形式 ); 喷雾剂; （气体中的）浮粒; 喷雾器
+aerosols	6	'eərəsɒlz	n. <化>气溶胶( aerosol的复数形式 ); 喷雾剂; （气体中的）浮粒; 喷雾器
 aerosome	10	'eәrәsәm	气障
 aerosonator	10	'eәrәzә,neitә	脉冲式喷气发动机
 aerospace	4	'єәrәuspeis	n. 航天空间, 航天技术
@@ -3878,7 +3878,7 @@ aesthesiology	10	i:sθi:si'ɔlәdʒi	感官学, 感觉学
 aesthesiometer	10	es,θi:zi'ɔmitә	触觉计
 aesthesis	10	es'θi:sis	感觉
 aesthete	8	'i:sθi:t	n. 审美家, 唯美主义者
-aesthetes	10	i:s'θi:ts	n. 审美家, 唯美主义者( aesthete的复数形式 )
+aesthetes	8	i:s'θi:ts	n. 审美家, 唯美主义者( aesthete的复数形式 )
 aesthetic	4	i:s'θetik	a. 美学的, 审美的, 有美感的
 aesthetic distance	4	i:sˈθetik ˈdistəns	n. 审美距离
 aesthetical	8	i:s'θetikәl	a. 美学的, 艺术的, 美的, 审美的
@@ -3932,15 +3932,15 @@ affable	7	'æfәbl	a. 和蔼可亲的, 友善的, 亲切的, 慈祥的
 affably	8	'æfәbli	adv. 和蔼地
 affair	1	ә'fєә	n. 事件, 事务, 恋爱事件
 affaire	9	əˈfeə(r)	n. <法>恋爱事件; 风流韵事; 私通； 闹得满城风雨的案件; 社会轶闻
-affairs	8		n. 事务, 事宜；风流韵事
+affairs	1		n. 事务, 事宜；风流韵事
 affec	10	ə'fek	abbr. affectation 假装; 虚饰; affection 友爱; affective 情感的
 affect	1	ә'fekt	vt. 影响, 感动, 假装, 模仿, 爱好, 倾向于	n. 自觉感情
 affectability	10	,æfektә'biliti	感触性, 易感性
 affectation	7	.æfek'teiʃәn	n. 假装, 做作, 矫情	[医] 矫饰, 矫情
-affectations	10	ˌæfekˈteɪʃənz	n. 假装( affectation的复数形式 ); 装模作样; 装模作样的言行; 矫情
-affected	5	ә'fektid	a. 假装的, 做作的, 受影响的
+affectations	7	ˌæfekˈteɪʃənz	n. 假装( affectation的复数形式 ); 装模作样; 装模作样的言行; 矫情
+affected	1	ә'fektid	a. 假装的, 做作的, 受影响的
 affectedly	10	ə'fektidli	adv. 假装地；做作地
-affecting	8	ә'fektiŋ	a. 感人的, 动人的
+affecting	1	ә'fektiŋ	a. 感人的, 动人的
 affectingly	10	ə'fektiŋli	adv. 令人感动地；令人伤心地
 affection	4	ә'fekʃәn	n. 影响, 病, 喜爱, 情感, 倾向	[医] 疾患, 病变, 病; 感情
 affectional	9	ә'fekʃәnәl	a. 感情方面的
@@ -3950,7 +3950,7 @@ affectionately	6	ә'fekʃәnitli	adv. 挚爱地, 亲切地
 affectionateness	10	ə'fekʃnitnis	n. 深情；柔情
 affectioned	10	ə'fekʃənd	a. [古语]有…意向的；倾向于…的 (to)
 affectionless	10	ə'fekʃnles	无情的
-affections	10	əˈfekʃənz	n. 喜爱( affection的复数形式 ); <心>感情喜爱爱慕之情; 病
+affections	4	əˈfekʃənz	n. 喜爱( affection的复数形式 ); <心>感情喜爱爱慕之情; 病
 affective	5	ә'fektiv	a. 情感的, 表达感情的	[医] 感情的, 情感的
 affectively	8		adv. 情感地
 affectivity	10	,æfek'tiviti	n. 情感作用	n. 情感性的
@@ -3969,15 +3969,15 @@ affiche	10	æ'fi:ʃ	n. 公告
 afficionado	10	ә,fiʃiә'nɑ:dәj	n. <西班牙>狂热爱好者, 迷
 afficionados	10	ə,fiʃiə'nɑ:dəu	n. 【复数】-dos ＝ aficionado
 affidavit	5	.æfi'deivit	n. 宣誓书, 书面陈述	[经] 宣誓, 声明
-affidavits	10	ˌæfɪˈdeɪvɪts	n. <律>宣誓书, （经陈述者宣誓在法律上可采作证据的）书面陈述( affidavit的复数形式 )
+affidavits	5	ˌæfɪˈdeɪvɪts	n. <律>宣誓书, （经陈述者宣誓在法律上可采作证据的）书面陈述( affidavit的复数形式 )
 affiliate	4	ә'filieit	vt. 使紧密联系, 使附属, 接纳, 收养	vi. 发生联系, 参加
 affiliate oneself with	5		与…有来往,加入…
 affiliate with	4		v. 交往
-affiliated	7	ә'filieitid	a. 有关连的；附属的
-affiliates	10	əˈfilieits	n. 附属企业( affiliate的名词复数 )	v. 使隶属于, 接纳…为成员( affiliate的第三人称单数 ); 加入, 与…有关, 为…工作
-affiliating	10	ə'fɪlɪeɪt	n. 联号；隶属的机构等	vt. 使附属；接纳；使紧密联系	vi. 参加, 加入；发生联系
+affiliated	4	ә'filieitid	a. 有关连的；附属的
+affiliates	4	əˈfilieits	n. 附属企业( affiliate的名词复数 )	v. 使隶属于, 接纳…为成员( affiliate的第三人称单数 ); 加入, 与…有关, 为…工作
+affiliating	4	ə'fɪlɪeɪt	n. 联号；隶属的机构等	vt. 使附属；接纳；使紧密联系	vi. 参加, 加入；发生联系
 affiliation	4	ә.fili'eiʃәn	n. 联系, 从属关系	[医] 父权(判定私生儿的父亲)
-affiliations	10	əfɪl'ɪeɪʃnz	n. 联系( affiliation的复数形式 ); 附属机构; 亲和性; 接纳
+affiliations	4	əfɪl'ɪeɪʃnz	n. 联系( affiliation的复数形式 ); 附属机构; 亲和性; 接纳
 affiliative	8		有亲和力的
 affinability	10	ә,fainә'biliti	对砂糖的洗净本领, 洗炼能力
 affinage	10	ә'fainidʒ	精炼
@@ -3999,14 +3999,14 @@ affirmable	10	ә'fә:mәbl	a. 可断言的
 affirmance	10	ә'fә:mәns	n. 断言, 确认	[法] 证实, 断言, 确认
 affirmant	10	ә'fә:mәnt	n. 断言者, 确认者	[法] 誓言者, 确认者
 affirmation	5	.æfә'meiʃәn	n. 肯定, 断言, 证实	[医] 肯定, 确认
-affirmations	10	æfə'meɪʃ(ə)n	n. 主张, 肯定；断言
+affirmations	5	æfə'meɪʃ(ə)n	n. 主张, 肯定；断言
 affirmative	4	ә'fә:mәtiv	a. 肯定的, 赞成的, 积极的	n. 肯定语
 affirmative action	4		肯定行动, 平权行动
 affirmatively	8	ə'fə:mə'tivli	adv. 肯定地；断然地
-affirmatives	10	əˈfɜ:mətɪvz	n. 肯定词( affirmative的复数形式 ); 肯定语; 肯定表达法; <逻辑>肯定命题
+affirmatives	4	əˈfɜ:mətɪvz	n. 肯定词( affirmative的复数形式 ); 肯定语; 肯定表达法; <逻辑>肯定命题
 affirmatory	10	ə'fə:mətəri	a. 确定的；承诺的
-affirming	9	ə'fɜːm	vt. 肯定；断言	vi. 确认；断言
-affirms	10	əˈfə:mz	v. 断言, 证实( affirm的第三人称单数 )
+affirming	4	ə'fɜːm	vt. 肯定；断言	vi. 确认；断言
+affirms	4	əˈfə:mz	v. 断言, 证实( affirm的第三人称单数 )
 affix	6	ә'fiks	vt. 使附于, 署名, 粘贴, 盖印于	n. 附加物, 词缀
 affixal	10	'æfɪksəl	词缀的
 affixation	10	,æfik'seiʃәn	n. 词缀法
@@ -4015,12 +4015,12 @@ affixture	10	ә'fikstʃә	n. 粘上, 附加, 贴上	[化] 添加; 添加产物; 
 afflation	10	ə'fleɪʃən	n. ＝ inspiration
 afflatus	10	ә'fleitәs	n. 灵感, 神明启示
 afflict	5	ә'flikt	vt. 使苦恼, 折磨
-afflicted	7		折磨
-afflicting	10	ə'fliktiŋ	a. 痛苦的	v. 使苦恼（afflict的ing形式）
+afflicted	5		折磨
+afflicting	5	ə'fliktiŋ	a. 痛苦的	v. 使苦恼（afflict的ing形式）
 affliction	6	ә'flikʃәn	n. 苦恼, 折磨, 苦恼的事由
-afflictions	10	əˈflɪkʃənz	n. 苦恼( affliction的复数形式 ); 灾难; 苦恼的原因; <天>受克星体
+afflictions	6	əˈflɪkʃənz	n. 苦恼( affliction的复数形式 ); 灾难; 苦恼的原因; <天>受克星体
 afflictive	10	ә'fliktiv	a. 给人痛苦的, 苦恼的, 折磨人的
-afflicts	10	əˈflikts	n. 使受痛苦, 折磨( afflict的名词复数 )	v. 使受痛苦, 折磨( afflict的第三人称单数 )
+afflicts	5	əˈflikts	n. 使受痛苦, 折磨( afflict的名词复数 )	v. 使受痛苦, 折磨( afflict的第三人称单数 )
 afflight	10	ә'flait	近月飞行
 affluence	6	'æfluәns	n. 富裕, 丰富, 流注	[医] 丰富, 流入
 affluency	10	'æfljәnsi	n. <废>=affluence
@@ -4036,13 +4036,13 @@ afford satisfaction to	3		使…满足
 affordability	7	əˌfɔdɚ'bɪlətɪ	n. 支付能力；负担能力；可购性
 affordable	4		[计] 普及型
 affordably	8		adv. 不太昂贵地
-afforded	10	ə'fɔːd	vt. 给予, 提供；买得起	n. (Afford)人名；(英)阿福德
-affording	10	ə'fɔːd	vt. 给予, 提供；买得起	n. (Afford)人名；(英)阿福德
-affords	10	əˈfɔ:dz	v. 买得起( afford的第三人称单数 ); 担负得起; 提供; 给予
+afforded	2	ə'fɔːd	vt. 给予, 提供；买得起	n. (Afford)人名；(英)阿福德
+affording	2	ə'fɔːd	vt. 给予, 提供；买得起	n. (Afford)人名；(英)阿福德
+affords	2	əˈfɔ:dz	v. 买得起( afford的第三人称单数 ); 担负得起; 提供; 给予
 afforest	10	ә'fɒrist	vt. 造林于空地
 afforestation	8	æ.fɒri'steiʃәn	n. 造林	[经] 荒地造林
 afforested	10	æˈfɔristid	v. 造林于( afforest的过去式和过去分词 )
-afforesting	10	'əfɒrɪstɪŋ	v. 造林于( afforest的现在分词 )
+afforesting	10	'əfɒrɪstɪŋ	v. 造林于( afforest的现在分词 )	vt. 造林于空地
 afforests	10	æˈfɔrists	v. 造林于( afforest的第三人称单数 )
 affraid	@affray
 affranchise	10	ә'fræntʃaiz	vt. 恢复自由, 给予公民权
@@ -4052,7 +4052,7 @@ affranchising	10	ə'fræn(t)ʃaɪz	vt. 恢复自由；释放；给予公民权
 affray	7	ә'frei	n. 吵架, 滋事	[法] 吵嘴, 打架, 闹事
 affrayed	10	ə'freɪ	n. 滋事；骚乱；争论
 affrayer	10	ə'freiə	n. 打架者；殴斗者；闹事者
-affrays	10	ə'freɪ	n. 滋事；骚乱；争论
+affrays	7	ə'freɪ	n. 滋事；骚乱；争论
 affreight	10	ә'freit	v. 租船运货
 affreightment	10	ә'freitmәnt	n. 租船运货	[经] 策船运货合同, 提单
 affricate	10	'æfrikәt	n. 塞擦音
@@ -4063,17 +4063,17 @@ affrighted	10	ə'fraɪt	n. 惊吓；恐怖	vt. 惊吓；使…恐怖
 affrighten	10	ə'fraitən	vt. 使惊骇；吓唬, 恐吓
 affrighting	10	ə'fraɪt	n. 惊吓；恐怖	vt. 惊吓；使…恐怖
 affront	6	ә'frʌnt	n. 公开侮辱, 轻蔑	vt. 公开侮辱, 冒犯, 面对
-affronted	9		a. 被冒犯的；被侮辱的
-affronting	10	ə'frʌnt	vt. 冒犯, 有意冒犯；面对；公开侮辱	n. 轻蔑；公开侮辱	n. (Affront)人名；(英)阿弗龙特
+affronted	6		a. 被冒犯的；被侮辱的
+affronting	6	ə'frʌnt	vt. 冒犯, 有意冒犯；面对；公开侮辱	n. 轻蔑；公开侮辱	n. (Affront)人名；(英)阿弗龙特
 affrontive	10	ә'frʌntiv	a. <古>(公开)侮辱的
-affronts	10	əˈfrʌnts	n. （当众）侮辱, （故意）冒犯( affront的名词复数 )	v. 勇敢地面对( affront的第三人称单数 ); <古>相遇
+affronts	6	əˈfrʌnts	n. （当众）侮辱, （故意）冒犯( affront的名词复数 )	v. 勇敢地面对( affront的第三人称单数 ); <古>相遇
 affusion	10	ә'fju:ʒәn	n. 注水	[医] 泼水疗法
 afghan	6	'æfgæn	a. 阿富汗的, 阿富汗人的	n. 阿富汗人, 阿富汗语, 阿富汗毛毯
 afghani	8	æf'^æni	[经] 啊富汗尼
 afghanistan	5	æf'gænistæn	n. 阿富汗
 afghanistani	10	æf'gæni,stæni	n. 阿富汗人
 afghanistans	10	æfˈɡænɪˌstɑːn	n. 阿富汗（国家名称，位于亚洲）
-afghans	10	ˈæfɡænz	n. 阿富汗人, 阿富汗语, 阿富汗毛毯( Afghan的复数形式 )
+afghans	6	ˈæfɡænz	n. 阿富汗人, 阿富汗语, 阿富汗毛毯( Afghan的复数形式 )
 aficionada	10	ә,fisjә'nɑ:dә	<西>n.女爱好者,迷恋于观看斗牛的女人
 aficionado	6	ә.fisjә'nɑ:dәu	n. 狂热爱好者, 迷
 aficot	10	'æfikɔt	起毛工具
@@ -4201,7 +4201,7 @@ aftermost	10	'ɑ:ftәmәust	a. 最后的, 最后部的, 最靠近船尾的
 afternoon	2	'ɑ:ftә'nu:n	n. 午后, 下午
 afternoon tea	2	ˌɑ:ftəˈnu:n ti:	下午茶(4-5点钟)
 afternooner	10	,ɑ:ftә'nu:nә(r)	n. <美>下午报
-afternoons	10	,ɑ:ftә'nu:nz	adv. 每天下午, (在)任何下午
+afternoons	2	,ɑ:ftә'nu:nz	adv. 每天下午, (在)任何下午
 afterpains	10	'ɑ:ftәpeinz	n. 产后痛
 afterpeak	10	'ɑ:ftәpi:k	n. [船]尾尖舱,后尖舱
 afterpiece	10	'ɑ:ftәpi:s	n. 正剧后加演的短喜剧
@@ -4211,7 +4211,7 @@ afterschool	10	'ɑ:ftәsku:l	a. 课外的,供课外活动用的
 aftersensation	10	'ɑ:ftәsen,seiʃən	n. (=afterimage)[心]余像, 余留感觉
 aftershave	7	'ɑːftəʃeɪv	n. 须后水；修脸润肤露
 aftershock	7	'ɑ:ftәʃɒk	n. 余震
-aftershocks	10	'ɑ:ftəʃɒks	n. 余震( aftershock的复数形式 )
+aftershocks	7	'ɑ:ftəʃɒks	n. 余震( aftershock的复数形式 )	n. 余震
 afterski	10	'ɑ:ftәski:	adv. ,adj.& n.=après-ski
 aftersound	10	'ɑ:ftәsajnd	n. 余音,回音
 aftertast	10	ˊaːftәteist	n. 回味,余韵
@@ -4219,7 +4219,7 @@ aftertaste	8	'ɑ:ftәteist	n. 回味, 余韵
 aftertastes	10	'ɑːftəteɪst	n. 回味；余韵
 aftertax	10	'ɑ:ftәtæks	a. 税后余下的
 afterthought	6	'ɑ:ftәθɒ:t	n. 事后的想法
-afterthoughts	10	ˈæftəˌθɔ:ts	n. 事后的考虑或想法( afterthought的复数形式 ); 事后聪明; 事后再想起; 后来添加的东西
+afterthoughts	6	ˈæftəˌθɔ:ts	n. 事后的考虑或想法( afterthought的复数形式 ); 事后聪明; 事后再想起; 后来添加的东西
 aftertime	10	'ɑ:ftәtaim	n. 今后, 将来
 aftertreatment	10	'ɑ:ftə,tri:tmənt, 'æf-	n. 再处理；术后治疗
 afterwar	10	ˊɑːftәˊwɒː	a. 战后的
@@ -4288,7 +4288,7 @@ agarophyte	10	'æ^әrәfait	洋菜植物琼脂
 agarose	8	'ɑ:^әrәjs	[化] 琼脂糖
 agassi	8		阿加西(人名)
 agate	8	'ægәt	n. 玛瑙, 五又二分之一点铅字	[化] 玛瑙149
-agates	10	ˈægɪts	n. 玛瑙( agate的复数形式 ); 玛瑙制（或装有玛瑙的）工具; <美> （小孩玩的）玛瑙纹玩具弹子; <美><印>5。5
+agates	8	ˈægɪts	n. 玛瑙( agate的复数形式 ); 玛瑙制（或装有玛瑙的）工具; <美> （小孩玩的）玛瑙纹玩具弹子; <美><印>5。5
 agateware	10	'ægәtwєә	n. 玛瑙花纹的铁制器皿	[机] 斑纹瓷器, 玛瑙器皿, 搪瓷器皿
 agatha	7	'æ^әθә	n. 阿加莎（女子名）
 agatiferous	10	,æɡə'tifərəs	a. 产玛瑙的；含玛瑙的, 玛瑙质的
@@ -4312,12 +4312,12 @@ age-mate	10	'eɪdʒm'eɪt	年友
 age-old	7	'eidʒәjld	a. 古老的
 age-sex	10	'eidʒseks	n. 年龄性别
 age-specific	10	'eidʒspi'sifik	adj. (在作用或效果方面)限于特定年龄群(或年龄段)的
-aged	3	'eidʒid	a. 老的, 陈的, 有...岁的	[化] 老化的; 老化了的; 陈化的; 陈化了的
+aged	1	'eidʒid	a. 老的, 陈的, 有...岁的	[化] 老化的; 老化了的; 陈化的; 陈化了的
 agedly	10	'eidʒidh	adv. 老年人似地,老态龙钟地
 agedness	10	'eidʒidnis	n. 老年；高龄
 agee	10	ә'dʒi:	adv. 半开地；歪斜地
 agees	10	ə'dʒi:	adv. [一般作表语]	adj. [英国方言]歪(的)，曲(的)，斜(的)[亦作ajee]
-ageing	4	'eidʒiŋ	n. 变老, 成熟	[化] 老化; 陈化; 老成; 熟化; 时效
+ageing	1	'eidʒiŋ	n. 变老, 成熟	[化] 老化; 陈化; 老成; 熟化; 时效
 ageism	8	'eidʒizәm	[法] 年龄歧视
 ageist	8		年龄歧视者
 ageists	10	'eidʒist	adj. 歧视老人的；对老年人抱有偏见的；年龄歧视的	n. 歧视老人[参见gerontophobia,gray power]
@@ -4326,11 +4326,11 @@ agelessness	10	eɪdʒ'ləsnəs	n. 永恒; 永久(ageless的名词形式)
 agelike	10	'eidʒlaik	同辈, 年纪相同的人
 agelong	10	'eidʒlɒŋ	a. 长年的, 持久的, 永续的
 agen	10	ә'ɡen	adv. [诗歌用语]再次（等于again）
-agencies	8		n. 代理；代理处（agency的复数）
+agencies	1		n. 代理；代理处（agency的复数）	n. 代理机构, 经销商, 中介	[化] 办事处
 agency	1	'eidʒәnsi	n. 代理机构, 经销商, 中介	[化] 办事处
 agencys	10	'eɪdʒ(ə)nsɪ	n. 力量；能动作用，使然作用；动原；动作；手段，工具；媒介，中介；斡旋
 agenda	3	ә'dʒendә	pl. 议程, 日常工作事项	[计] 待议事件
-agendas	10	əˈdʒendəz	n. 议事日程( agenda的复数形式 ); 待议诸事项（一览表）; 目的; 日常工作事项
+agendas	3	əˈdʒendəz	n. 议事日程( agenda的复数形式 ); 待议诸事项（一览表）; 目的; 日常工作事项
 agendum	10	ә'dʒendәm	pl. 议程, 日常工作事项
 agenesis	10	ei'dʒenisis	n. 无生殖力, 发育不全	[医] 发育不全; 无生殖力
 agenize	10	'eidʒәnaiz	vt.用埃净(Agene)漂白(面粉)
@@ -4352,9 +4352,9 @@ aggie	6	'æɡi	n. 农业学校；农科大学生
 aggiornamento	9	ә.dʒɒ:nә'mentou	n. 现代化
 agglomerant	10	ә'^lɔmәrәnt	n. 粘结剂, 凝集剂	[计] 粘结剂, 凝结剂
 agglomerate	8	ә'glɒmәreit	n. 大团, 大块	a. 成块的, 聚结的	vt. 使成团, 使成块, 使聚结	vi. 成团, 成块, 聚结
-agglomerates	10	əɡ'lɒməreɪts	附聚物
+agglomerates	8	əɡ'lɒməreɪts	附聚物
 agglomeration	8	ә.glɒmә'reiʃәn	n. 结块, 聚结, 大块	[化] 附聚; 附聚作用; 烧结团聚; 烧结作用; 团聚
-agglomerations	10	əɡlɒmə'reɪʃnz	n. 成团, 结块（agglomeration的复数形式）
+agglomerations	8	əɡlɒmə'reɪʃnz	n. 成团, 结块（agglomeration的复数形式）
 agglomerative	10	ә'glɒmәreitiv	a. 会凝聚的	[机] 附聚的, 烧结的, 凝结的
 agglomerator	10	ә'^lɔmә,reitә	(电气除尘器的)沉降电极
 agglutinability	10	ә,^lu:tinә'bilәti	n. 粘结力,可凝集性
@@ -4373,39 +4373,39 @@ aggradational	10	æɡrə'deɪʃənəl	a. 沉积的
 aggrade	10	ә'^reid	v. 使河床升高
 aggrandise	10	əɡ'rændaɪz	vt. 扩大某人的权力; 提高某人的地位; 夸大; 吹捧
 aggrandize	9	ә'grændaiz	vt. 增加, 夸大
-aggrandized	10	ə'grændaɪz	vt. 增加；夸大；强化
+aggrandized	9	ə'grændaɪz	vt. 增加；夸大；强化
 aggrandizement	8	ә'grændizmәnt	n. 增大, 扩大, 夸大
-aggrandizes	10	əˈgrænˌdaɪziz	v. 扩大某人的权力( aggrandize的第三人称单数 ); 提高某人的地位; 夸大; 吹捧
-aggrandizing	10	ə'grændaɪz	vt. 增加；夸大；强化
+aggrandizes	9	əˈgrænˌdaɪziz	v. 扩大某人的权力( aggrandize的第三人称单数 ); 提高某人的地位; 夸大; 吹捧
+aggrandizing	9	ə'grændaɪz	vt. 增加；夸大；强化
 aggrate	10	ə'ɡreit	vt. [废语]；使高兴；使满足
 aggravate	5	'ægrәveit	vt. 使恶化, 使更严重, 加重
-aggravated	7	'æɡrә.veitid	a. 加重的；恶化的
-aggravates	10	ˈæɡrəveits	v. 使恶化( aggravate的第三人称单数 ); 使更严重; 激怒; 使恼火
-aggravating	8	'ægrәveitiŋ	a. 使恶化的, 加重的, 恼人的
+aggravated	5	'æɡrә.veitid	a. 加重的；恶化的
+aggravates	5	ˈæɡrəveits	v. 使恶化( aggravate的第三人称单数 ); 使更严重; 激怒; 使恼火
+aggravating	5	'ægrәveitiŋ	a. 使恶化的, 加重的, 恼人的
 aggravation	6	ægrә'veiʃәn	n. 恶化, 加重, 恼怒	[法] 加重, 严重
 aggregate	4	'ægrigәt	n. 合计, 总计, 聚集体	a. 合计的, 聚集的	v. 聚集, 集合, 合计达	[计] 聚合体; 聚集
 aggregate fruit	4	ˈæɡriɡit fru:t	聚合果
-aggregated	8		a. 聚合的；合计的
-aggregates	10	ˈæɡriɡits	n. <正>数( aggregate的名词复数 ); 总计; 骨料; 集料（可成混凝土或修路等用的）	v. 总计达…( aggregate的第三人称单数 ); 聚集, 集合; （使）聚集
+aggregated	4		a. 聚合的；合计的
+aggregates	4	ˈæɡriɡits	n. <正>数( aggregate的名词复数 ); 总计; 骨料; 集料（可成混凝土或修路等用的）	v. 总计达…( aggregate的第三人称单数 ); 聚集, 集合; （使）聚集
 aggregation	6	ægri'geiʃәn	n. 集合, 聚合, 集合体	[化] 聚集; 聚集作用
 aggregative	9	'ægrigeitiv	a. 集合的, 聚集的, 作为整体的	[机] 聚集的
 aggregator	9	ˈægrɪgeɪtə(r)	n. 聚合器, 整合者; 汇集者, 聚合
 aggress	9	ә'gres	v. 挑畔, 侵犯, 侵略
-aggressed	10	əˈɡrest	v. 攻击, 侵犯( aggress的过去式和过去分词 )
-aggresses	10	əˈɡresiz	v. 攻击, 侵犯( aggress的第三人称单数 )
-aggressing	10	əˈɡresɪŋ	v. 攻击, 侵犯( aggress的现在分词 )
+aggressed	9	əˈɡrest	v. 攻击, 侵犯( aggress的过去式和过去分词 )
+aggresses	9	əˈɡresiz	v. 攻击, 侵犯( aggress的第三人称单数 )
+aggressing	9	əˈɡresɪŋ	v. 攻击, 侵犯( aggress的现在分词 )
 aggression	4	ә'greʃәn	n. 侵犯, 侵略	[医] 攻击
 aggressive	3	ә'gresiv	a. 侵略的, 挑畔的, 进取的	[法] 侵略的, 爱挑衅的, 行为过火的
 aggressively	4		adv. (贬)侵略, 侵犯, 寻衅, (褒)敢作敢为, 有进取心, (武器)攻击性, 过分, 放肆
 aggressiveness	6		n. (贬)侵略, 侵犯, 寻衅, (褒)敢作敢为, 有进取心, (武器)攻击性, 过分, 放肆
 aggressivity	9		[医] 攻击性, 攻击力
 aggressor	6	ә'gresә	n. 侵略者, 挑畔者	[法] 侵略者, 攻击者
-aggressors	10	əˈgresəz	n. 侵略者, 挑衅者, 侵略国( aggressor的复数形式 )
+aggressors	6	əˈgresəz	n. 侵略者, 挑衅者, 侵略国( aggressor的复数形式 )
 aggrest	10	ə'ɡre	n. [英国俚语]盛气凌人，粗暴；爱挑衅；侵犯行为
 aggrieve	8	ә'gri:v	vt. 使委屈, 使悲痛, 侵害	[法] 侵害, 使悲痛, 使委屈
 aggrieved	6	ә'gri:vd	a. 受委屈的, 权利受到不法侵害的
-aggrieves	10	əˈɡri:vz	v. 令委屈, 令苦恼, 侵害( aggrieve的第三人称单数 )
-aggrieving	10	ə'ɡriːv	vt. 使悲痛；冒犯；侵害…的合法权利
+aggrieves	8	əˈɡri:vz	v. 令委屈, 令苦恼, 侵害( aggrieve的第三人称单数 )
+aggrieving	8	ə'ɡriːv	vt. 使悲痛；冒犯；侵害…的合法权利
 aggro	8	'æ^rәu	n. 暴力行为
 agha	10	'ɑ:^ә	n. 将军, 大官, 宗教领袖
 aghast	6	ә'gɑ:st	a. 惊骇的, 吓呆的
@@ -4433,13 +4433,13 @@ agitable	10	'ædʒiteitəbl	a. agitate的变形
 agitate	6	'ædʒiteit	vt. 使摇动, 搅动, 使激动, 使不安	vi. 鼓动, 煽动
 agitated	6	'ædʒiteitid	a. (表现出)不安/焦虑的, (被)激烈辩论的, (被)热烈讨论的, 颤抖的	[医] 激越的
 agitatedly	9	'ædʒiteitidli	adv. 激动地, 焦虑地
-agitates	10	ˈædʒiteits	v. 搅动( agitate的第三人称单数 ); 激怒; 使焦虑不安; （尤指为法律、社会状况的改变而）激烈争论
+agitates	6	ˈædʒiteits	v. 搅动( agitate的第三人称单数 ); 激怒; 使焦虑不安; （尤指为法律、社会状况的改变而）激烈争论
 agitation	5	.ædʒi'teiʃәn	n. 激动, 焦虑, 煽动, 搅动, 摇动	[化] 搅拌; 搅拌作用
 agitational	10	,ædʒi'teiʃənәl	a. 鼓动性的
 agitative	10	'ædʒiteitiv	a. 引起激动的
 agitato	10	ædʒi'tɑ:tәu	adv. 激动地,兴奋地
 agitator	7	'ædʒiteitә	n. 煽动者	[化] 搅拌器; 搅拌机; 搅抖装置
-agitators	10	ˈædʒɪˌteɪtəz	n. <贬>（尤指政治变革的）鼓动者( agitator的复数形式 ); 煽动者; 搅拌器; 搅拌机
+agitators	7	ˈædʒɪˌteɪtəz	n. <贬>（尤指政治变革的）鼓动者( agitator的复数形式 ); 煽动者; 搅拌器; 搅拌机
 agitprop	9	'ædʒitprɒp	n. 宣传鼓动	a. 宣传鼓动的
 aglare	10	ә'^leә(r)	a. 闪耀的, 耀眼的	adv. 闪耀地
 agleam	10	ә'^li:m	a. 光亮的, 闪亮的
@@ -4468,7 +4468,7 @@ agnomen	10	æ^'nәumen	n. 绰号
 agnon	10	ˈɑ:gˌnɔ:n	阿格农，希穆尔·约瑟夫((1888-1970) 波兰裔以色列作家。用希伯来文写作，其戏剧小说包括<夜晚的客人> (1939年)。
 agnostic	7	æg'nɒstik	n. 不可知论者
 agnosticism	8	æg'nɒstisizәm	n. 不可知论
-agnostics	10	ægˈnɔstɪks	n. 不可知论者( agnostic的复数形式 )
+agnostics	7	ægˈnɔstɪks	n. 不可知论者( agnostic的复数形式 )
 ago	1	ә'gәu	adv. 以前
 agog	8	ә'gɒg	a. 兴奋着的, 急切的	adv. 急切地, 渴望
 agogo	10	ә'^әu^әu	精力充沛的, 活泼的
@@ -4477,7 +4477,7 @@ agonal	10	'ægәnәl	a. 濒死的, 痛苦的	[医] 濒死苦闷的; 末期传染
 agone	10	ә ' ^ɔn	a. 以前的, 过去的	adv. 以前地
 agones	10	ə'ɡɒn	adv. 以前地	a. 以前的；过去的	n. 无磁偏线
 agonic	10	ә'gɒnik	a. 不成角的
-agonies	10	'ægənɪ	n. 苦恼；极大的痛苦；临死的挣扎
+agonies	4	'ægənɪ	n. 苦恼；极大的痛苦；临死的挣扎
 agonise	8	'æ^әnaiz	v. 烦恼, 挣扎
 agonised	7	'æɡənaiz	vt. 挣扎；烦恼	vi. 感到苦闷；挣扎
 agonising	6	'æɡə,naiziŋ	a. 烦恼的；苦闷的
@@ -4489,8 +4489,8 @@ agonistic	9	.ægәu'nistik	a. 竞赛的, 论争的
 agonistical	10	,æɡəu'nistik;-kəl	(尤指古希腊的体育、文艺等)锦标赛的, 体育竞赛的；竞技的
 agonistics	10	,æɡəu'nistik;-kəl	(尤指古希腊的体育、文艺等)锦标赛的, 体育竞赛的；竞技的
 agonize	6	'ægәnaiz	vt. 使极度痛苦, 折磨	vi. 感到痛苦
-agonized	8		a. (感到/表示)极度痛苦的
-agonizes	10	ˈægəˌnaɪziz	v. 使（极度）痛苦, 折磨( agonize的第三人称单数 ); 苦斗; 苦苦思索; 感到极度痛苦
+agonized	6		a. (感到/表示)极度痛苦的
+agonizes	6	ˈægəˌnaɪziz	v. 使（极度）痛苦, 折磨( agonize的第三人称单数 ); 苦斗; 苦苦思索; 感到极度痛苦
 agonizing	6	'ægәnaiziŋ	a. 折磨人的, 痛苦难忍的
 agonizingly	8	'ægənaiziŋli	adv. 使人烦恼地；苦闷地
 agony	4	'ægәni	n. 极大的痛苦, 挣扎	[医] 濒死苦闷; 剧痛
@@ -4501,7 +4501,7 @@ agora	8	'ægәrә	n. 集会, 市场
 agoraphobe	10	æ'ɡərəfəʊb	n. 广场恐惧症, 旷野恐怖症
 agoraphobia	8	.ægәrә'fәubiә	n. 广场恐怖症	[医] 广场恐怖, 旷野恐怖
 agoraphobic	9	,æ^әrә'fәjbik	a. 广场恐怖的, 旷野恐怖的, 恐旷症的, 陌生环境恐怖的
-agoraphobics	10	,æɡərə'fəʊbɪk	a. 恐旷症的；恐惧陌生环境的	n. 恐旷症患者
+agoraphobics	9	,æɡərə'fəʊbɪk	a. 恐旷症的；恐惧陌生环境的	n. 恐旷症患者
 agorot	10	ɒgәˊrout	n. agora的复数形
 agouara	10	æɡu:'ɑ:rə	n. 【动物】浣熊(产于南美洲, 以软体类和甲壳类动物为食) [亦作 crab-eating-raccoon]
 agouta	10	ə'ɡu:tə	n. 【动物】(海地产的一种鼠种)食虫动物(Solenodon paradoxus)
@@ -4527,11 +4527,11 @@ agree with	1		同意…,与…意见一致;适应…
 agreeable	5	ә'griәbl	a. 令人愉快的, 同意的	[医] 佳适的
 agreeableness	9	ə'griəblnəs	n. 适合；一致
 agreeably	7	ә'griәbli	adv. 令人愉快地
-agreed	4	ә'ɡri:d	a. 同意的；通过协议的
+agreed	1	ә'ɡri:d	a. 同意的；通过协议的
 agreed-on	10	ə'ɡri:dɔn; ə'ɡri:də,pɔn	adj. 双方共同议定的，商定的；一致同意的(= agreed)
 agreement	1	ә'gri:mәnt	n. 同意, 合约, 协议	[经] 契约, 协议, 协定
-agreements	10	əɡ'ri:mənts	n. 协定; 协定( agreement的复数形式 ); 同意; 达成协议; （性、数、人称方面与…）一致
-agrees	10	əˈɡri:z	v. 同意, 赞同( agree的第三人称单数 ); [语法学]（在性、数、人称或格方面）一致; 相同; 和睦相处
+agreements	1	əɡ'ri:mənts	n. 协定; 协定( agreement的复数形式 ); 同意; 达成协议; （性、数、人称方面与…）一致
+agrees	1	əˈɡri:z	v. 同意, 赞同( agree的第三人称单数 ); [语法学]（在性、数、人称或格方面）一致; 相同; 和睦相处
 agrestals	10	ə'ɡrestʃəl;-təl	adj. 农田里野生的
 agrestial	10	ә'^restʃәl	a. 农田中野生的
 agrestic	10	ә'grestik	a. 乡土的, 粗俗的
@@ -4550,7 +4550,7 @@ agricultural agent	3	ˌægriˈkʌltʃərəl ˈeidʒənt	n. 农药; 农技师
 agricultural laborer	4		农业工人
 agricultural produce	3		农产品
 agriculturalist	8	,æ^ri'kʌltʃərәlist	n. 农学家
-agriculturalists	10	,æɡrɪ'kʌltʃərəlɪst	n. 农学家（等于agriculturist）
+agriculturalists	8	,æɡrɪ'kʌltʃərəlɪst	n. 农学家（等于agriculturist）
 agriculturally	9		adv. 农业地
 agriculture	3	'ægrikʌltʃә	n. 农业	[机] 农业, 农学
 agriculturist	9	,æ^ri'kʌltʃәrist	n. 农学家
@@ -4601,7 +4601,7 @@ agromicrobiology	10	,æ^rәu,maikrәubai'ɔlәdʒi	农业微生物学
 agronome	10	'æ^rәnәjm	n. 农艺学家, 农学家
 agronomic	8	.ægrә'nɒmik	a. 农艺学的, 农学的
 agronomically	10	,æɡrə'nɔmikəli	农艺
-agronomics	10	,æ^rәu'nɔmiks	n. 农业经济学
+agronomics	8	,æ^rәu'nɔmiks	n. 农业经济学
 agronomist	8	ә'grɒnәmist	n. 农艺师, 农学家
 agronomy	9	ә'grɒnәmi	n. 农艺学, 农学
 agrophilous	10	'æ^rәjfilәs	a. [生态学用语]栖耕地的
@@ -4676,11 +4676,11 @@ aidant	10	'eidәnt	a. 帮助的, 有助益的
 aide	3	eid	n. 助手, 副官	[计] 数据输入的可说明性
 aide-de-camp	10	.eiddә'kɒŋ	n. 副官, 侍从武官
 aide-memoire	10	'eidmem'wɑ:r	n. 帮助记忆的东西, 备忘录
-aided	9	'eidid	a. 辅助的；半自动的
+aided	2	'eidid	a. 辅助的；半自动的
 aidedecamp	10	ˊeiddәˊkaːŋ	n. 副官,侍从武官
 aideed	10	eɪd	n. [美国英语]助手，助理，副手；帮助者；[英国英语]福利工作者的助手
 aider	9		[法] 助手, 帮手, 辅助人
-aides	10	eidz	n. 助手, 副官( aide的复数形式 )
+aides	3	eidz	n. 助手, 副官( aide的复数形式 )	n. 助手, 副官	[计] 数据输入的可说明性
 aides-de-camp	@aide-de-camp
 aidman	10	'eidmæn	n. 救护兵
 aids	2	eidz	n. 爱滋病(获得性免疫缺陷综合征)	[计] 高级综合数据系统, 先进交互调试系统, 自动图解文档编制系统	美国决策学学会, 信息自动显示系统, 自动综合调试系统
@@ -4695,14 +4695,14 @@ aiken	9	'eikәn	n. 艾肯（美国诗人、文学批评家、小说家）
 aikido	9	ai'ki:dәu	<日>合气道(日本的一种徒手自卫术,利用对方的力气取胜)
 aikinite	10	'eikinait	针硫铋铅矿
 ail	6	eil	vt. 使苦恼	vi. 生病, 处境困难	[计] 数组互联逻辑
-ailed	10	eɪl	vt. 使苦恼, 使烦恼	vi. 生病	n. 病痛, 苦恼
+ailed	6	eɪl	vt. 使苦恼, 使烦恼	vi. 生病	n. 病痛, 苦恼
 aileen	8	'eili:n	n. 艾琳（女子名, 等于Alene, Eileen, Helen）
 aileron	8	'eilәrɒn	n. 副翼	[机] 补助翼, 副翼
-ailerons	10	'eɪlərɒnz	n. 副翼( aileron的复数形式 )
+ailerons	8	'eɪlərɒnz	n. 副翼( aileron的复数形式 )	n. 副翼	[机] 补助翼, 副翼
 ailette	10	ei'let	n. (约127～约1350年间武士用的)护肩铁翼
 ailing	5	'eiliŋ	a. 生病的	[医] 患病的, 病痛的
 ailment	5	'eilmәnt	n. 病痛, 疾病	[医] 疾病
-ailments	10	ˈeilmənts	n. 疾病（尤指慢性病）, 不适( ailment的复数形式 )
+ailments	5	ˈeilmənts	n. 疾病（尤指慢性病）, 不适( ailment的复数形式 )
 ailsa	9		n. 艾尔莎（女子名）
 ailurophile	10	ai'ljjәrәfail	n. 极其喜爱猫的人,养猫的行家
 ailurophilia	10	ai,ljjәrә'filiә	n. 爱猫癖
@@ -4835,8 +4835,8 @@ airborne transmission	5		空气传播
 airbrake	8		n. 空气制动器；减速板
 airbrick	10	eərb'rɪk	n. 空心砖, 多孔空心砖
 airbrush	8	'єәbrʌʃ	n. 喷枪
-airbrushed	9	'eəbrʌʃ	n. 喷枪；气笔	vt. 用气笔修（照片等）；用喷枪喷；粉饰
-airbrushes	10	ˈɛəbrʌʃiz	n. 油漆喷雾器( airbrush的名词复数 )	v. 油漆喷雾器( airbrush的第三人称单数 )
+airbrushed	8	'eəbrʌʃ	n. 喷枪；气笔	vt. 用气笔修（照片等）；用喷枪喷；粉饰
+airbrushes	8	ˈɛəbrʌʃiz	n. 油漆喷雾器( airbrush的名词复数 )	v. 油漆喷雾器( airbrush的第三人称单数 )
 airbrushing	10	ˈɛəbrʌʃɪŋ	v. 油漆喷雾器( airbrush的现在分词 )
 airburst	9	'eәb\\\\:st	n. 空中爆炸
 airbus	7	'eәbʌs	空中客车
@@ -4848,7 +4848,7 @@ aircraftman	10	'єәkræftmәn	n. 空军士兵
 aircraftsman	10	'eərkrɑ:ftsmən	n. （英国及英联邦国家的）空军士兵, 空军新兵
 aircrew	8	'єәkru:	n. 空勤组
 aircrewman	10	'eә,kru:mәn	n. (飞机上的)空勤组员
-aircrews	10	'eəkru:z	n. （尤指空军的）机组人员, 空勤人员, 空勤组( aircrew的复数形式 )
+aircrews	8	'eəkru:z	n. （尤指空军的）机组人员, 空勤人员, 空勤组( aircrew的复数形式 )
 aird	9		艾尔德（人名）
 airdash	10	'eәdæʃ	vi.乘飞机急赶,快速飞行,匆匆乘飞机前往(源于并主要用于印度)
 airdate	10	'eәdeit	n. (排定的)广播日期
@@ -4860,7 +4860,7 @@ airdrome	10	'єәdrәum	n. 飞机场, 机场
 airdrop	9	'єәdrɒp	n. 空投	vt. 空投
 airdropp	10	єәdrɒp	v. 空投[粮食等]
 aire	8		n. 亚耳河（英国约克郡西部河流）
-aired	9		通风	夸耀	晾干（air的过去式和过去分词）
+aired	1		通风	夸耀	晾干（air的过去式和过去分词）
 airedale	9	'eәdeil	n. 硬毛杂种狗, 艾尔谷犬
 airer	10	'εәrә	n. 干燥器；晾衣架
 aires	7		n. 白羊座
@@ -4868,7 +4868,7 @@ airey	9		艾雷（人名）
 airfall	10	'εəfɔ:l	n. (火山)尘埃沉降
 airfare	6	'εә.fεә	n. 飞机票价
 airfield	4	'єәfi:ld	n. 飞机场
-airfields	10	ˈeəˌfi:ldz	n. （较小的无建筑的）飞机场( airfield的复数形式 )
+airfields	4	ˈeəˌfi:ldz	n. （较小的无建筑的）飞机场( airfield的复数形式 )
 airflow	7	'єәflәu	n. 空气的流动, 气流
 airfoil	8	'eәfɔil	n. 机翼, 方向舱
 airfoils	10	'eəfɒɪl	n. 机翼；螺旋桨
@@ -4879,41 +4879,41 @@ airfreighter	10	'єәfreitә	n. 货运飞机
 airglow	10	'єәglәu	n. 气辉
 airgraph	10	ˊєәgrɑːf	n. 拍照航空信
 airgun	9	'ɛrɡʌn	n. 气枪；喷雾器（等于airbrush）
-airguns	10	'ɛrɡʌn	n. 气枪；喷雾器（等于airbrush）
+airguns	9	'ɛrɡʌn	n. 气枪；喷雾器（等于airbrush）
 airhead	8	'eәhed	n. 空降物
 airholes	10	'εəhəul	n. 风眼；[矿业] 通风联络孔
 airhop	10	'eәhɔp	n. 短程空中旅行	v. 乘飞机短程旅行
 airhose	10	'εə,həuz	n. [美国俚语]空气袜，隐形袜；(赤脚穿的)新式运动鞋 [亦作 air hose]
 airhouse	10	'eәhajs	n. 充气屋(塑料等制,充气后竖立)
-airier	10	ˈeəri:ə	a. 空气的( airy的比较级 ); 空中的; 轻快的; 通风的
+airier	5	ˈeəri:ə	a. 空气的( airy的比较级 ); 空中的; 轻快的; 通风的
 airily	7	'єәrili	adv. 轻盈地, 快活地
 airiness	9	'єәrinis	n. 通风, 轻快, 轻浮, 虚无缥渺
-airing	6	'єәriŋ	n. 晾, 通风, 兜风	[化] 充气
+airing	1	'єәriŋ	n. 晾, 通风, 兜风	[化] 充气
 airjacket	10	єәˊdʒækit	n. 救生衣
 airland	10	'eәlænd	vt. 机降
 airless	7	'єәlis	a. 无空气的, 不通风的	[机] 无气, 无气式
 airletter	10	eə'letər	n. 航空邮件, 航空信
 airlie	9		n. (Airlie)人名；(英)艾尔利
 airlift	7	'єәlift	n. 空运, 空中补给线, 空运物资	vt. 空运
-airlifted	10	ˈeəˌlɪftid	v. 空运( airlift的过去式和过去分词 )
-airlifting	10	ˈeəˌlɪftɪŋ	v. 空运( airlift的现在分词 )
-airlifts	10	ˈeəˌlɪfts	n. 空运( airlift的名词复数 ); 空运的旅客（或货物）, 空运补给线	v. 空运( airlift的第三人称单数 )
+airlifted	7	ˈeəˌlɪftid	v. 空运( airlift的过去式和过去分词 )
+airlifting	7	ˈeəˌlɪftɪŋ	v. 空运( airlift的现在分词 )	n. 空运, 空中补给线, 空运物资	vt. 空运
+airlifts	7	ˈeəˌlɪfts	n. 空运( airlift的名词复数 ); 空运的旅客（或货物）, 空运补给线	v. 空运( airlift的第三人称单数 )
 airlike	10	'ɛəlaik	a. 似空气的
 airline	3	'єәlain	n. 航线, 航线的设备, 航空公司
 airline business	3		航空业务
 airliner	6	'єәlainә	n. 班机, 大型客机
-airliners	10	ˈeəˌlaɪnəz	n. 客机, 班机( airliner的复数形式 )
+airliners	6	ˈeəˌlaɪnəz	n. 客机, 班机( airliner的复数形式 )
 airload	10	'eәlәjd	n. 飞行时的载重量, 飞机机翼的空气动力负荷
 airlock	6		n. 气塞, 气闸, 气密舱	[化] 风闸; 气封; 气窝(塑料表面的)
-airlocks	10	'ɛrlɑk	n. 气闸；气塞
+airlocks	6	'ɛrlɑk	n. 气闸；气塞
 airlog	10	'eәlɔ^	n. 飞机计程器
 airmail	8	'єәmeil	n. 航空邮件
-airmailed	10	ˈeəˌmeɪld	v. 航空邮寄( airmail的过去式和过去分词 ); <谑>投; 掷; 抛
+airmailed	8	ˈeəˌmeɪld	v. 航空邮寄( airmail的过去式和过去分词 ); <谑>投; 掷; 抛
 airmailer	10	'eəmeɪl	n. 航空邮政[亦作 air mail]；航空邮件	vt. 航空邮寄；[戏谑语]投，掷，抛：	adj. 航空邮政的；航空邮件的
-airmailing	10	ˈeəˌmeɪlɪŋ	v. 航空邮寄( airmail的现在分词 ); <谑>投; 掷; 抛
+airmailing	8	ˈeəˌmeɪlɪŋ	v. 航空邮寄( airmail的现在分词 ); <谑>投; 掷; 抛
 airman	6	'єәmәn	n. 飞行员, 空军士兵
 airmanship	10	'eәmænʃip	n. 飞行技术, 导航技术
-airmen	10	'εәmәn	n. 航空从业员；飞行员（airman的复数）
+airmen	6	'εәmәn	n. 航空从业员；飞行员（airman的复数）	n. 飞行员, 空军士兵
 airmiss	10	ˈeəmɪs	abbr. aircraft-in-flight collision barely missed 几乎不能错过的飞机飞行冲突
 airmobile	10	'eәmәj,bi:l	a. 空中机动部队的
 airpack	10	'εəpæk	n. (消防队员、搜索队员用的)氧气背包
@@ -4921,12 +4921,12 @@ airpark	10	'єәpɑ:k	n. 小型民用飞机场
 airplane	3	'єәplein	n. 飞机	[机] 飞机
 airplane mode	3		飞行模式
 airplane ticket	3		机票
-airplanes	10	ˈɛəpleinz	n. <美>飞机( airplane的复数形式 )
+airplanes	3	ˈɛəpleinz	n. <美>飞机( airplane的复数形式 )
 airplay	8	'eәplei	n. (无线电台上)唱片的播送
 airport	2	'єәpɒ:t	n. 飞机场	[机] 航空站, 机场
 airport fiction	3		机场小说（常指在机场购买的通俗消遣读物）
 airport terminal	4	ˈɛəpɔ:t ˈtə:minəl	机场候机楼
-airports	10	'eəpɔ:ts	n. 航空站, 机场, 航空港( airport的复数形式 )
+airports	2	'eəpɔ:ts	n. 航空站, 机场, 航空港( airport的复数形式 )
 airpost	10	'eәpәjst	n. (=airmail) 航空邮件
 airpower	8	'εəpauə	n. 空中实力；制空权
 airproof	10	'єәpru:f	a. 不透气的, 气密的	vt. 使不透气, 使气密
@@ -4944,12 +4944,12 @@ airsick	9	'єәsik	a. 晕机的
 airsickness	9	'єәsiknis	n. 晕机
 airspace	7	'єәspeis	n. 空域, 空间	[机] 气隙
 airspeed	8	'єәspi:d	n. 空速
-airspeeds	10	ˈɛəspi:dz	n. 空速( airspeed的复数形式 )
+airspeeds	8	ˈɛəspi:dz	n. 空速( airspeed的复数形式 )	n. 空速
 airstop	10	'eәstɔp	n. 直升飞机航空站
 airstream	8	'eәstri:m	n. 气流
 airstrike	7	'er,straik	n. 空袭；空中打击
 airstrip	7	'єәstrip	n. 飞机跑道
-airstrips	10	ˈɛəstrips	n. 飞机跑道( airstrip的复数形式 )
+airstrips	7	ˈɛəstrips	n. 飞机跑道( airstrip的复数形式 )	n. 飞机跑道
 airt	10	eәt	<苏格兰> n.(罗盘上的)方位,方向
 airtel	10	'eәtel	n. 机场内(或附近)的旅馆
 airtight	6	'єәtait	a. 气密的, 不透气的, 无懈可击的	[机] 气密, 不透气
@@ -4969,11 +4969,11 @@ aisle	4	ail	n. 走廊, 侧廊, 过道	[机] 走道
 aisle salmon	4		在通道中逆着人流行走的人，尤指飞机上下客时
 aisle-sitter	10	'ail,sitә(r)	n. 剧评家
 aisled	10	aild	a. 有狭长通路的
-aisles	10	ailz	n. 过道, 通道( aisle的复数形式 )
+aisles	4	ailz	n. 过道, 通道( aisle的复数形式 )	n. 走廊, 侧廊, 过道	[机] 走道
 ait	10	eit	n. 河中的小岛	[计] 属性信息表, 自动信息测试
 aitch	9	eitʃ	n. H, h的字母, h音	a. H形的
 aitchbone	10	'eitʃboun	n. 牛的臀骨, 牛的臀部肉
-aitches	10	eɪtʃ	n. h音；H（h）字母	a. H形的
+aitches	9	eɪtʃ	n. h音；H（h）字母	a. H形的
 aitchison	9		n. (Aitchison)人名；(英)艾奇逊
 aitken	7	'eitkin	n. 埃特金, 艾特肯（姓氏）
 aits	10	eɪt	n. [地理] 河中的小岛	n. (Ait)人名；(法、阿拉伯)艾特
@@ -5091,14 +5091,14 @@ alarm call	3		紧急号
 alarm clock	3		闹钟
 alarm post	3		紧急集合地
 alarmable	10	ə'la:məbl	a. 会被惊恐的
-alarmed	5		a. 受惊的；焦虑的；惊恐的
+alarmed	3		a. 受惊的；焦虑的；惊恐的
 alarmedly	10	ə'lɑ:midli	adv. 惊恐地；惊慌地
-alarming	5	ә'lɑ:miŋ	a. 使人惊恐的, 引起惊恐的
+alarming	3	ә'lɑ:miŋ	a. 使人惊恐的, 引起惊恐的
 alarmingly	6	ə'lɑːmɪŋli	adv. 让人担忧地
 alarmism	9	ә'lɑ:mizәm	n. 危言耸听
 alarmist	7	ә'lɑ:mist	n. 轻事重报者, 杞人忧天者
-alarmists	10	əˈlɑ:mists	n. 大惊小怪者, 杞人忧天者( alarmist的复数形式 )
-alarms	10	əˈlɑ:mz	n. 警钟( alarm的名词复数 )	v. 警告( alarm的第三人称单数 ); 使惊慌; 使惊恐; 给（门等）安装警报器
+alarmists	7	əˈlɑ:mists	n. 大惊小怪者, 杞人忧天者( alarmist的复数形式 )
+alarms	3	əˈlɑ:mz	n. 警钟( alarm的名词复数 )	v. 警告( alarm的第三人称单数 ); 使惊慌; 使惊恐; 给（门等）安装警报器
 alarum	10	ә'leәrәm	n. 惊慌, 警报
 alarums	10	ə'lɑːrəm	n. 警报；惊慌（等于alarm）
 alary	10	'eilәri	a. 翼的, 翼状的
@@ -5107,7 +5107,7 @@ alasdair	9		n. (Alasdair)人名；(英)阿拉斯代尔
 alaska	6	ә'læskә	n. 阿拉斯加州
 alaskaite	10	ә'læskәait	银辉铅铋矿
 alaskan	6	ә'læskәn	a. 阿拉斯加的；阿拉斯加州的
-alaskans	10	ə'læskən	a. 阿拉斯加的；阿拉斯加州的	n. 阿拉斯加人
+alaskans	6	ə'læskən	a. 阿拉斯加的；阿拉斯加州的	n. 阿拉斯加人
 alaskite	10	ә'læskait	白(花)岗岩
 alastair	6	'ælәstә(r),-steә(r)	n. 阿拉斯泰尔(m.)
 alastor	10	ə'læstɔ:	n. 死刑执行者；阿拉斯托耳；复仇神（宙斯作为复仇者时的别称）
@@ -5141,7 +5141,7 @@ albarium	10	æl'beәriәm	古时用大理石粉及石灰混合制成的灰泥(�
 albaspidin	10	æl'bæspidin	三叉蕨素, 白绵马素
 albata	10	æl'beitә	n. 德国银
 albatross	7	'ælbәtrɒs	n. 信天翁, 沉重负担
-albatrosses	10	ˈælbətrɔsiz	n. 信天翁, 沉重负担( albatross的复数形式 )
+albatrosses	7	ˈælbətrɔsiz	n. 信天翁, 沉重负担( albatross的复数形式 )
 albedo	8	æl'bi:dәu	n. 反照率	[化] 反射率; 反射系数
 albedometer	10	,ælbi'dɔmitә	n. 反照率测量仪
 albedowave	10	æl'bi:dәweiv	(地球的)反照波
@@ -5255,7 +5255,7 @@ alchemically	10	æl'kemikəli	adv. 炼丹术地；炼金术地
 alchemist	7	'ælkimist	n. 炼金术士	[化] 炼丹家; 炼金术士
 alchemistic	10	,ælki'mistik	a. 炼金术(士)的
 alchemistical	10	,ælki'm-istikəl	a. 炼金术的；炼金术士的
-alchemists	10	ˈælkimists	n. 炼金术士( alchemist的复数形式 )
+alchemists	7	ˈælkimists	n. 炼金术士( alchemist的复数形式 )
 alchemize	10	'ælkimaiz	vt. 用炼金术使变化
 alchemy	7	'ælkimi	n. 炼金术, 魔力	[化] 炼丹术; 炼金术; 金丹术
 alcheringa	10	,æltʃә'riŋgә	n. (澳大利亚土著神话中的)黄金时代
@@ -5271,7 +5271,7 @@ alcoholase	10	'ælkәhɔleis	醇酶
 alcoholate	10	'ælkәhɔleit	醇化物, 烃氧基金属
 alcoholature	10	ælkә'hɔlәtjuә	醇酊, 酊剂
 alcoholic	5	.ælkә'hɒlik	n. 酒鬼, 酒精中毒者	a. 酒精的
-alcoholics	10	ˌælkəˈhɔliks	n. 嗜酒者, 酒鬼( alcoholic的复数形式 )
+alcoholics	5	ˌælkəˈhɔliks	n. 嗜酒者, 酒鬼( alcoholic的复数形式 )
 alcoholise	10	'ælkəhɔ,laiz	vt. [主英国英语] ＝ alcoholize
 alcoholism	5	'ælkәhɒlizәm	n. 酗酒, 酒精中毒	[化] 酒中毒
 alcoholist	10	'ælkәhɔlist	嗜酒者
@@ -5296,7 +5296,7 @@ alcott	10	'ɔ:lkәt	n. 奥尔科特（姓氏）
 alcotts	10	'ɔ:lkət	奥尔科特(男子名)
 alcove	6	'ælkәuv	n. 凹室, 壁龛, 小亭
 alcoved	10	'ælkəʊv	n. 凹室(如早餐座)；(尤指房间的)角落；壁龛；(墙壁的)凹处
-alcoves	10	ˈælˌkəʊvz	n. 凹室( alcove的复数形式 ); （花园）凉亭; <古>僻静处; 壁龛
+alcoves	6	ˈælˌkəʊvz	n. 凹室( alcove的复数形式 ); （花园）凉亭; <古>僻静处; 壁龛
 alcoxide	10	æl'kɔksaid	烃氧基金属
 alcuin	8	'ælkwin	阿尔昆(姓氏)
 alcyl	10	'ælsil	脂环基
@@ -5322,10 +5322,10 @@ aldermanic	10	.ɒ:ldә'mænik	a. 市议员的, 市府参事的, 市长助理的
 aldermanry	10	'ɔ:ldәmәnri	n. 市府议员或参事之职位(选举区)
 aldermanship	10	'ɔ:ldəmənʃip	n. 高级市政官的职位
 aldermaston	8	'ɔ:ldәmɑ:stәn	奥尔德玛斯顿村(位于英国伯克郡的原子武器研究机构所在地)
-aldermen	10	'ɔ:ldəmən	n. 市参议员（市议会长老议员）
+aldermen	7	'ɔ:ldəmən	n. 市参议员（市议会长老议员）
 alderney	9	'ɔ:ldәni	n. 奥尔德尼乳牛(原产于英国海峡群岛的奥尔德尼岛)
 alderperson	10	'ɔ:ldə,pə:sən	n. [美国英语](美国、加拿大、澳大利亚的)市政委员会委员
-alders	10	ˈɔ:ldəz	n. 桤木( alder的复数形式 )
+alders	7	ˈɔ:ldəz	n. 桤木( alder的复数形式 )	n. 桤木	[机] 赤杨木
 aldershot	7		n. 奥尔德肖特 (英国国会选区)
 alderson	9		n. (Alderson)人名；(英)奥尔德森
 alderton	9		n. (Alderton)人名；(英)奥尔德顿
@@ -5361,7 +5361,7 @@ alec guinness	4		n. 亚历克·吉尼斯
 aleck	10	'ælik	n. [澳俚]傻瓜
 aleconner	10	'eilkɔnә	n. 酒类检查官
 alectryomancy	10	ə'lektərəu,mænsi	n. 雄鸡占卜(将谷料撒在雄鸡周围的字母上, 根据其啄食顺序把字母联起来)
-aled	9		n. (Aled)人名；(英)阿利德
+aled	4		n. (Aled)人名；(英)阿利德
 alee	10	ә'li:	a. 在下风的, 朝下风的	adv. 在下风, 朝下风
 alegar	10	'eiligә	n. 麦醋, 酸麦芽酒
 alegria	10	,ælә'^ri:ә	(美西南部)阿兰格里草, 苋草
@@ -5383,10 +5383,10 @@ aleppo	9	ә'lepәu	[医] 阿勒波(叙利亚的一个城市)
 alerce	10	ә'leәsә	(=alerse)不规则的巴塔戈尼亚的木材树, 山达木
 alerdex	10	'ælәdeks	阿勒德克斯(含麦芽糖、糊精的小儿食品)
 alert	4	ә'lә:t	a. 警觉的, 灵敏的, 留心的	n. 警报	vt. 使警觉, 通知, 使意识到
-alerted	9	ə'lɜːt	vt. 警告；使警觉, 使意识到	a. 警惕的, 警觉的；留心的	n. 警戒, 警惕；警报	n. (Alert)人名；(西)阿莱尔特
+alerted	4	ə'lɜːt	vt. 警告；使警觉, 使意识到	a. 警惕的, 警觉的；留心的	n. 警戒, 警惕；警报	n. (Alert)人名；(西)阿莱尔特
 alertly	8	ә'lә:tli	adv. 警觉地, 留意地
 alertness	7	ә'lә:tnis	n. 警戒, 机敏
-alerts	10	əˈlə:ts	n. 警戒( alert的名词复数 ); 警报期间; 警戒状态; 报警信号	v. 使（某人）保持警觉( alert的第三人称单数 ); 使意识到; 提醒（某人）注意（某事）; 使（部队）处于待命状态
+alerts	4	əˈlə:ts	n. 警戒( alert的名词复数 ); 警报期间; 警戒状态; 报警信号	v. 使（某人）保持警觉( alert的第三人称单数 ); 使意识到; 提醒（某人）注意（某事）; 使（部队）处于待命状态
 alesan	10	'ælә,sæn	牛奶咖啡色, 法国肉色
 alesi	9		n. (Alesi)人名；(法)阿莱西
 alessandra	9	,ælə'sændrə	n. 亚历山德拉（女子名, 等于Alexandra）
@@ -5480,7 +5480,7 @@ algeciras	10	,ældʒi'sirəs	n. 阿尔赫西拉斯（西班牙南部港口城市
 algefacient	10	,ældʒi'feiʃәnt	清凉剂
 algeria	5	æl'dʒiәriә	n. 阿尔及利亚
 algerian	6	æl'dʒiәriәn	a. 阿尔及利亚的	n. 阿尔及利亚人
-algerians	10	ælˈdʒiəriənz	n. 阿尔及利亚人, 阿尔及尔人( Algerian的复数形式 )
+algerians	6	ælˈdʒiəriənz	n. 阿尔及利亚人, 阿尔及尔人( Algerian的复数形式 )
 algerie	10	æl'dʒiəriə	n. 阿尔及利亚
 algerite	10	'ældʒә,rait	柱块云母
 algernon	8	'ældʒәnәn	n. 阿尔杰农(m.)
@@ -5541,7 +5541,7 @@ aliase	9		n. 别名
 aliased	10	ˈeɪliəs	n. 假名；别名；化名；【计算机】	adv. [后接专名]以化名(或亦名)为人所知，别名为，化名为，或称，别称，又叫
 alibi	6	'ælibai	n. 不在犯罪现场, 托辞	v. 为...辩解
 alibility	10	,ælә'bilәti	n. 有营养
-alibis	10	ˈæləˌbaɪz	n. 某人在别处的证据( alibi的名词复数 ); 不在犯罪现场的证人; <美口>借口; 托辞
+alibis	6	ˈæləˌbaɪz	n. 某人在别处的证据( alibi的名词复数 ); 不在犯罪现场的证人; <美口>借口; 托辞
 alible	10	'ælәbl	a. 有营养的	[医] 可食的, 有营养的
 alicante	9	æli'kænti	阿利坎特(西班牙东南部的一个港市)
 alice	3	'ælis	[计] 应用语言接口转换与扩充
@@ -5558,9 +5558,9 @@ alienability	10	.eiljәnә'biliti	n. 可转让性	[法] 可让与性, 可转让�
 alienable	9	'eiljәnәbl	a. 可让与的	[法] 可让与的, 可转让的
 alienage	10	'eiliәnidʒ	n. 外国人的身份
 alienate	5	'eiljәneit	vt. 使疏远, 离间, 转让	[法] 转让, 让与, 疏远
-alienated	7		a. 疏远的；被疏远的
-alienates	10	ˈeiljəneits	v. 使疏远( alienate的第三人称单数 ); 使不友好; 转让; 让渡（财产等）
-alienating	7		使疏远	离间	转让（alienate的现在分词）
+alienated	5		a. 疏远的；被疏远的
+alienates	5	ˈeiljəneits	v. 使疏远( alienate的第三人称单数 ); 使不友好; 转让; 让渡（财产等）
+alienating	5		使疏远	离间	转让（alienate的现在分词）
 alienation	5	.eiljә'neiʃәn	n. 疏远, 离间, 转让	[医] 精神错乱
 alienative	10	'eiljə,neitiv	adj. 离间的；疏离的
 alienator	10	'eiljәneitә	n. 财产让渡人	[经] (财产)转让者
@@ -5569,7 +5569,7 @@ alienism	10	'eiljәnizm	n. 精神病学, 外侨身分	[医] 精神错乱, 精神
 alienist	9	'eiljәnist	n. 精神病医生	[医] 精神病学家
 alienness	9		相异; 性质不同
 alienor	10	'eiljәnә	n. 财产让渡人
-aliens	10	ˈeiljənz	n. 外国人( alien的名词复数 ); 外侨; 局外人; 外星人
+aliens	3	ˈeiljənz	n. 外国人( alien的名词复数 ); 外侨; 局外人; 外星人
 aliethmoid	10	,æli'eθmɔid	翼筛骨
 alif	10	'ɑ:lif	n. 阿拉伯文的第一个字母
 alifer	10	'ælifә	侧翅突
@@ -5578,15 +5578,15 @@ aliferous	10	æ'lifәrәs	具翼的
 aliform	10	'ælifɒ:m	a. 翼状的, 有翼状物的	[医] 翼状的
 alig	10	'əlɪɡ	abbr. allgemein (German=general) （德语）一般的，普通的，综合的
 alight	6	ә'lait	vi. 落下, 偶然发现	a. 点着的
-alighted	10	ə'laɪt	vi. 下来；飞落	a. 烧着的；点亮着的
-alights	10	əˈlaɪts	v. 飞落( alight的第三人称单数 ); 突然注意到, 偶然发现（或想到）
+alighted	6	ə'laɪt	vi. 下来；飞落	a. 烧着的；点亮着的
+alights	6	əˈlaɪts	v. 飞落( alight的第三人称单数 ); 突然注意到, 偶然发现（或想到）
 align	4	ә'lain	vi. 排列, 排成一行, 结盟	vt. 使结盟, 使成一行, 校正
 align with	4		v. 与…结盟
-aligned	9		a. 对齐的；均衡的
+aligned	4		a. 对齐的；均衡的
 aligninum	10	ә'li^ninәm	木纤维敷料
 alignment	5	ә'lainmәnt	n. 队列, 结盟, 校正	[计] 校准; 对齐; 对准
-alignments	10	əˈlaɪnmənts	n. 排成直线( alignment的复数形式 ); （国家、团体间的）结盟
-aligns	10	ə'laɪnz	v. 使成一线( align的第三人称单数 ); 排整齐; 校准; 公开支持（某人、集体或观点）
+alignments	5	əˈlaɪnmənts	n. 排成直线( alignment的复数形式 ); （国家、团体间的）结盟
+aligns	4	ə'laɪnz	v. 使成一线( align的第三人称单数 ); 排整齐; 校准; 公开支持（某人、集体或观点）
 aligrab	10	'æli^ræb	艾利型抓岩机
 aligreek	10	'æli^ri:k	希腊式的格子花或回纹形装饰
 alike	4	ә'laik	a. 相似的, 同样的	adv. 一样, 以同样的方式
@@ -5606,10 +5606,10 @@ aliments	10	ˈælimənts	v. 食物, 滋养品( aliment的第三人称单数 )
 alimony	7	'ælimәni	n. 瞻养费, 生活费	[经] 赡养费, 维持费
 alina	8	ailina	n. 爱丽娜（女子名）
 aline	8	ә'lain	v. 排成直线, 排列
-alined	10	ə'laɪn	v. 排列；排成直线	n. (Aline)人名；(英)艾琳；(法)阿林, 阿琳(女名)
+alined	8	ə'laɪn	v. 排列；排成直线	n. (Aline)人名；(英)艾琳；(法)阿林, 阿琳(女名)
 alinement	10	ә'lainmәnt	n. 排成直线, 排列	[医] 成线法, 排列
 alingual	10	ei'liŋ^wәl	a. 任何语言都说不流利的
-alining	10	ə'laɪn	v. 排列；排成直线	n. (Aline)人名；(英)艾琳；(法)阿林, 阿琳(女名)
+alining	8	ə'laɪn	v. 排列；排成直线	n. (Aline)人名；(英)艾琳；(法)阿林, 阿琳(女名)
 alinotum	10	eili'nәutәm	具翅背板
 aliobar	10	'æliәbɑ:	变压区
 aliomycin	10	,æliә'maisin	棕黄霉素
@@ -5673,7 +5673,7 @@ alkalinization	10	,ælkәlinai'zeiʃәn;-ni'z-	n. 碱化
 alkalion	10	æl'kæliәn	羟离子, 氢氧离子
 alkalipenia	10	,ælkәlai'pi:niә	碱度减少
 alkalipoisoning	10	,ælkәlai'pɔizәniŋ	碱中毒
-alkalis	10	'ælkәlis	n. 碱质, 碱金属
+alkalis	6	'ælkәlis	n. 碱质, 碱金属
 alkaliser	10	'ælkəlaizə	n. alkalise的变形
 alkalitropism	10	,ælkәli'trɔpizm	向碱性
 alkalization	10	.ælkәlai'zeiʃәn	n. 碱化	[化] 碱化
@@ -5741,7 +5741,7 @@ all cut	1	ɔ:l kʌt	以削球为主的战术
 all day	1		整天
 all day long	1		整天
 all flesh	3		众生, 人类
-all found	3		除工资外免费供应的一切,膳宿
+all found	1		除工资外免费供应的一切,膳宿
 all hail	4		别来无恙, 身体好!(您)好!
 all important	1		a. 非常重要的
 all in	1		疲乏到极点
@@ -5779,7 +5779,7 @@ all the time	1		始终
 all the way	1		从远道, 自始至终, 一路上
 all the while	1		一直, 始终
 all the world	1		一切
-all the worse	4		越发糟糕,更加糟糕得多
+all the worse	1		越发糟糕,更加糟糕得多
 all there	1		头脑清醒
 all this	1		所有这一切,以上种种
 all through	1		一直
@@ -5842,35 +5842,35 @@ allard	9		n. (Allard)人名；(英、瑞典、荷)阿拉德；(法)阿拉尔；(
 allargando	10	.ɑ:lɑ:'gɑ:ndәu	a. 渐宽广并渐慢的	adv. 渐宽广并渐慢
 allatectomy	10	,ælә'tektәmi	n. (在昆虫的蜕皮、变态实验中所施的)咽侧体切除
 allay	6	ә'lei	vt. 使平静, 使缓和
-allayed	10	ə'leɪ	vt. 减轻；使缓和；使平静
-allaying	10	ə'leɪ	vt. 减轻；使缓和；使平静
-allays	10	əˈleɪz	v. 减轻, 缓和( allay的第三人称单数 )
+allayed	6	ə'leɪ	vt. 减轻；使缓和；使平静
+allaying	6	ə'leɪ	vt. 减轻；使缓和；使平静
+allays	6	əˈleɪz	v. 减轻, 缓和( allay的第三人称单数 )
 allcomers	10	'ɔːl'kʌməz	n. [复数]全体来者；参加者, 到场者；所有申请者
 alldone	10	ɒːldʌn	所有的都完成
 allecret	10	'æli,kret	n. 半身轻型铠甲
 allee	10	æ'lei	(林荫)小径
 allegation	3	.æli'geiʃәn	n. 断言, 主张, 申辩	[法] 声明, 事实陈述, 断言
-allegations	10	ælɪ'ɡeɪʃnz	n. 陈述( allegation的复数形式 ); 宣称; 陈词; 指控
+allegations	3	ælɪ'ɡeɪʃnz	n. 陈述( allegation的复数形式 ); 宣称; 陈词; 指控
 allege	3	ә'ledʒ	vt. 宣称, 主张, 提出, 断言	[法] 断言, 指称, 指证
 alleged	3	ә'ledʒd	a. 被断言的, 所谓的	[法] 提出而尚未证实的, 声称的, 宣称的
 allegedly	4	ә'ledʒidli	adv. 依其申述
-alleges	10	əˈledʒz	v. 断言, 宣称, 辩解( allege的第三人称单数 )
+alleges	3	əˈledʒz	v. 断言, 宣称, 辩解( allege的第三人称单数 )
 allegiance	4	ә'li:dʒәns	n. 忠贞, 效忠
-allegiances	10	əˈli:dʒənsiz	n. 拥护, 忠诚( allegiance的复数形式 )
+allegiances	4	əˈli:dʒənsiz	n. 拥护, 忠诚( allegiance的复数形式 )
 allegiant	10	ә'li:dʒәnt	a. 忠心的, 忠实的
-alleging	10	ə'ledʒ	vt. 宣称, 断言；提出…作为理由
+alleging	3	ə'ledʒ	vt. 宣称, 断言；提出…作为理由
 allegoric	10	,æli'ɔrik	a. 寓意的, 寓言的
 allegorical	7	.æli'gɒrikl	a. 寓言的, 讽喻的
 allegorically	9	.æli'gɒrikli	adv. 寓言地, 比喻地
-allegories	10	'ælɪg(ə)rɪ	n. 寓言
+allegories	6	'ælɪg(ə)rɪ	n. 寓言
 allegorise	10	'æliɡəraiz	vt., vi. = allegorize
 allegoriser	10	,æliɡə-rai'zeiʃən; -ri'z-	n. allegorise的变形
 allegorist	10	'æligәrist	n. 寓言作家, 讽喻家
 allegoristic	10	,æliɡə'ristik	adj. 写寓言的，用寓言比喻的；寓言的；比喻的
 allegorization	10	,æli^әrai'zeiʃәn;-ri'z-	n. 讽喻手法,讽喻方式的叙述(或阐明)
 allegorize	9	'æli^әraiz	v. 寓言化, 以寓言诠释
-allegorized	10	'ælɪg(ə)raɪz	vt. 使寓言化；以比喻的方式解释
-allegorizing	10	'ælɪg(ə)raɪz	vt. 使寓言化；以比喻的方式解释
+allegorized	9	'ælɪg(ə)raɪz	vt. 使寓言化；以比喻的方式解释
+allegorizing	9	'ælɪg(ə)raɪz	vt. 使寓言化；以比喻的方式解释
 allegory	6	'æligәri	n. 寓言
 allegra	10	ə'ləɡrə	n. 爱兰歌娜（油轮名）
 allegretto	10	.æli'gretәu	adv. 稍快地	n. 小快板
@@ -5910,7 +5910,7 @@ allerion	10	ə'li:riən	n. =alerion
 allerton	8		n. (Allerton)人名；(英)阿勒顿
 alleviant	10	ə'li:vɪeɪnt	n. 缓和剂
 alleviate	5	ә'li:vieit	vt. 减轻, 使缓和
-alleviates	10	əˈli:vieits	n. 减轻, 缓解, 缓和( alleviate的名词复数 )	v. 减轻, 缓解, 缓和( alleviate的第三人称单数 )
+alleviates	5	əˈli:vieits	n. 减轻, 缓解, 缓和( alleviate的名词复数 )	v. 减轻, 缓解, 缓和( alleviate的第三人称单数 )
 alleviation	7	ә.li:vi'eiʃәn	n. 减轻, 缓和, 镇痛物	[医] 减轻, 缓和
 alleviative	10	ә'li:vieitiv	a. 减轻的	n. 缓和剂
 alleviator	10	ә'li:vieitә	n. 缓和剂	[医] 缓和剂
@@ -5922,21 +5922,21 @@ alley-oops	10	,æli'up	int. 吭唷	n. 空中传球
 alleyed	10	'ælɪ	n. (庭院、花园或公园两边有树篱的)小径, 林间小径, 小路；【滚木球戏】
 alleyoop	10	,æli'jp	int. 杭育(举重物等时发出的喊声)
 alleyway	6	'æliwei	n. 小巷, 窄街, 走廊
-alleyways	10	ˈæliweiz	n. 小巷, 窄街, （船上的）通道( alleyway的复数形式 )
+alleyways	6	ˈæliweiz	n. 小巷, 窄街, （船上的）通道( alleyway的复数形式 )
 allgemeine	9		[医] 全身疲劳
 allheal	10	'ɔ:lhi:l	n. 万灵草药(指缬草、夏枯草等)
 alliable	10	ə'laɪəbl	a. 可结盟的；ally的变形
 alliaceous	10	,æli'eiʃәs	a. 葱的, 有葱/蒜的滋味/气味的	[医] 蒜的, 蒜样的
 alliance	3	ә'laiәns	n. 联盟, 联合	[法] 同盟, 联盟, 联姻
-alliances	10	əˈlaiənsiz	n. （国家、政党等的）结盟( alliance的复数形式 ); 同盟国; 结盟的社会; 联姻
+alliances	3	əˈlaiənsiz	n. （国家、政党等的）结盟( alliance的复数形式 ); 同盟国; 结盟的社会; 联姻
 allicinol	10	ә'lisinɔl	蒜醇
-allied	4	ә'laid	a. 联盟的, 联姻的, 联系起来的
-allies	10	'ælaiz, ә'laiz	n. （第一次世界大战时的）协约国；（第二次世界大战时的）同盟国
+allied	3	ә'laid	a. 联盟的, 联姻的, 联系起来的
+allies	3	'ælaiz, ә'laiz	n. （第一次世界大战时的）协约国；（第二次世界大战时的）同盟国
 alligate	10	'æli,ɡeit	vt. 带蛹
 alligator	5	'æligeitә	n. 短吻鳄	[机] 两栖装甲车
 alligatored	10	'ælɪgeɪtə	n. 短吻鳄（产于美国及中国）；短吻鳄皮革；鳄口式工具	vi. 皱裂；裂开	a. 鳄鱼般的；鳄鱼皮革的；鳄鱼皮纹的
 alligatorfish	10	'ælɪɡeɪtəfɪʃ	n. 大西洋产的一种细长型的鱼
-alligators	10	ˈælɪˌgeɪtəz	n. 短吻鳄( alligator的复数形式 )
+alligators	5	ˈælɪˌgeɪtəz	n. 短吻鳄( alligator的复数形式 )	n. 短吻鳄	[机] 两栖装甲车
 alliin	10	'æliin	蒜氨酸, 蒜碱
 alliinase	10	'æliineis	蒜氨酸酶
 allinson	9		n. (Allinson)人名；(英)阿林森
@@ -5945,9 +5945,9 @@ allison	6	'ælisən	n. 艾利森（女子名）
 allisons	10	'ælisən	n. 艾利森（女子名）
 allistatin	10	æli'stætin	蒜制菌素
 alliterate	8	ә'litәreit	v. 用头韵法, 押头韵
-alliterated	10	əˈlitəreitid	v. 用头韵体作, 押头韵( alliterate的过去式和过去分词 )
-alliterates	10	əˈlitəreits	v. 用头韵体作, 押头韵( alliterate的第三人称单数 )
-alliterating	10	əˈlitəreitɪŋ	v. 用头韵体作, 押头韵( alliterate的现在分词 )
+alliterated	8	əˈlitəreitid	v. 用头韵体作, 押头韵( alliterate的过去式和过去分词 )
+alliterates	8	əˈlitəreits	v. 用头韵体作, 押头韵( alliterate的第三人称单数 )
+alliterating	8	əˈlitəreitɪŋ	v. 用头韵体作, 押头韵( alliterate的现在分词 )
 alliteration	8	ә.litә'reiʃәn	n. 头韵	[医] 同音韵错误症
 alliterative	9	ә'litәrәtiv	a. 头韵的, 头韵体的
 allitol	10	'ælitɔl	蒜糖醇
@@ -5960,11 +5960,11 @@ alloa	9		阿洛厄
 alloantiserum	10	,ælә'ænti,siәrәm	同种抗血清
 allocable	10	'ælәjkәbl	a. 可分配的, 可拨出的
 allocate	3	'ælәukeit	vt. 分派, 分配	[计] 分配
-allocated	6		a. 分配的, 指派的
-allocates	10	ˈæləkeits	v. 分配, 分派( allocate的第三人称单数 ); 把…拨给
+allocated	3		a. 分配的, 指派的
+allocates	3	ˈæləkeits	v. 分配, 分派( allocate的第三人称单数 ); 把…拨给
 allocation	3	.ælәu'keiʃәn	n. 配置, 分配, 拨给	[经] 分配, 拨款, 分摊
 allocation unit	3	ˌæləˈkeiʃən ˈju:nit	分配单位
-allocations	10	ˌæləˈkeiʃənz	n. 配给( allocation的复数形式 ); 分配额（或量）; 划拨的款项; 拨给的场地
+allocations	3	ˌæləˈkeiʃənz	n. 配给( allocation的复数形式 ); 分配额（或量）; 划拨的款项; 拨给的场地
 allocative	8		a. 配置的
 allocator	9	'ælәkeitә	[计] 分配符
 allocholane	10	,ælәu'kәulein	别胆烷
@@ -6048,7 +6048,7 @@ allotetraploidy	10	əlɒtet'ræplɔɪdɪ	异源四倍性
 allotheism	10	'ælәθi:izәm	n. 异神崇拜
 allotment	5	ә'lɒtmәnt	n. 分配, 拨款, 命运	[经] 分配, 拨款, 分配额分派认购额
 allotmenteer	10	ә,lɔtmәn'tiә(r)	n. <英>小块园地经营(或租借)者
-allotments	10	əˈlɔtmənts	n. 分配( allotment的复数形式 ); 份额; 份儿; 分配物
+allotments	5	əˈlɔtmənts	n. 分配( allotment的复数形式 ); 份额; 份儿; 分配物
 allotopia	10	ælә'tәupiә	异位, 错位
 allotransplanted	10	,æləʊtræns'plɑːnt	vt. 【外科学】同种异体移植，同种异基因个体移植 —／，æ-ləu'trænsplɑ:nt；-plænt／	n. 同种异体移植物
 allotrope	10	'ælәutrәup	n. 同素异形体	[化] 同素异形体
@@ -6060,9 +6060,9 @@ allotropism	10	æ'lɔtrәpizәm	n. (=allotropy)[化]同素异形(现象)
 allotropize	10	ә'lɔtrәpaiz	同素异形转化
 allotropy	10	ә'lɔtrәpi	n. 同素异形(现象)
 allotrylic	10	ә'lɔtrilik	异物侵入的
-allots	10	əˈlɔts	v. 分配, 拨给, 摊派( allot的第三人称单数 )
+allots	6	əˈlɔts	v. 分配, 拨给, 摊派( allot的第三人称单数 )
 allottava	10	,ɑ:lә'tɑ:vә; ,ɑ:lɔ'tɑ:vɑ:	[音]高或低八度演奏
-allotted	7		a. 专款的；拨出的
+allotted	6		a. 专款的；拨出的
 allottee	9	ә.lɒt'i:	n. 接受分配的人	[经] 接受分派的认购人
 allotype	10	'ælәtaip	n. (同种)异型
 allotypic	10	ələ'tɪpɪk	异型的
@@ -6077,13 +6077,13 @@ allowable	7	ә'lauәbl	a. 允许的, 许可的, 容许的	[经] 允许产量
 allowably	10	ə'lauəbli	adv. 可容许地, 不碍事地
 allowance	3	ә'lauәns	n. 津贴, 零用钱, 限额, 折扣, 允许	vt. 定量供应
 allowance account	3		备抵账户
-allowances	10	əˈlauənsiz	n. 津贴( allowance的名词复数 ); 补助; 1 限额; 定量 2 免税额
-allowancing	10	ə'laʊəns	n. 津贴, 零用钱；允许；限额	vt. 定量供应
+allowances	3	əˈlauənsiz	n. 津贴( allowance的名词复数 ); 补助; 1 限额; 定量 2 免税额
+allowancing	3	ə'laʊəns	n. 津贴, 零用钱；允许；限额	vt. 定量供应
 alloway	10	'æləwei	阿洛韦(英国英格兰埃尔郡村庄，苏格兰诗人彭斯的出生地)
-allowed	8		a. 允许, 容许的
+allowed	1		a. 允许, 容许的
 allowedly	10	ә'lauidli	adv. 公认地, 为人们所许可
 alloy	5	'ælɒi. ә'lɒi	n. 合金	vt. 将...铸成合金, 减低成色	vi. 合铸
-alloying	10	'ælɔiiŋ	炼制合金, 加入合金成分
+alloying	5	'ælɔiiŋ	炼制合金, 加入合金成分
 allpossessed	10	'ɔ:lpә'zest	a. 中了邪似的,着魔的
 allpowerful	10	'ɔ:l'pajәfjl	a. 有无上权力的, 最强大的, 全能的
 allred	10	'ɔ:l'red	a. (旧时商船航线等)全在大英帝国版图内的
@@ -6091,18 +6091,18 @@ allseed	10	'ɒ:lsi:d	n. 多子植物
 allsorts	10	'ɔ:lsɔ:ts	[复]n.<主英>什锦糖, 混合物
 allspice	7	'ɒ:lspais	n. 多香果	[医] 披门他, 玉桂子, 牙买加胡椒
 allude	5	ә'lu:d	vi. 暗指, 提及
-alluded	10	ə'l(j)uːd	vi. 暗指, 转弯抹角地说到；略为提及, 顺便提到
-alludes	10	əˈlu:dz	v. 提及, 暗指( allude的第三人称单数 )
-alluding	10	ə'l(j)uːd	vi. 暗指, 转弯抹角地说到；略为提及, 顺便提到
+alluded	5	ə'l(j)uːd	vi. 暗指, 转弯抹角地说到；略为提及, 顺便提到
+alludes	5	əˈlu:dz	v. 提及, 暗指( allude的第三人称单数 )
+alluding	5	ə'l(j)uːd	vi. 暗指, 转弯抹角地说到；略为提及, 顺便提到
 allumette	10	ɑ:lju:'met	n. [法语]火柴
 allure	6	ә'luә	vt. 引诱, 吸引	n. 魅力, 诱惑力
-allured	10	əˈljuəd	v. 诱引, 吸引( allure的过去式和过去分词 )
+allured	6	əˈljuəd	v. 诱引, 吸引( allure的过去式和过去分词 )
 allurement	9	ә'luәmәnt	n. 引诱, 诱惑
-allures	10	əˈljuəz	v. 诱引, 吸引( allure的第三人称单数 )
+allures	6	əˈljuəz	v. 诱引, 吸引( allure的第三人称单数 )
 alluring	6	ә'luәriŋ	a. 吸引人的, 诱人的, 迷人的
 alluringly	9	ə'ljuəriŋli	adv. 诱人地；妩媚地
 allusion	6	ә'lu:ʒәn	n. 提及, 暗指
-allusions	10	ə'lu:ʒnz	n. 暗指, 间接提到( allusion的复数形式 )
+allusions	6	ə'lu:ʒnz	n. 暗指, 间接提到( allusion的复数形式 )
 allusive	8	ә'lu:siv	a. 暗指的, 引用典故的
 alluvia	10	ә'lu:viә	pl. 冲积层, 淤积层
 alluvial	8	ә'lu:viәl	a. 冲积的	[机] 冲积的
@@ -6112,7 +6112,7 @@ alluviums	10	ə'l(j)uːvɪəm	n. [地质] 冲积层, 冲积土
 ally	3	'ælai. ә'lai	n. 同盟者, 同盟国, 助手	vt. 使联盟, 使联合, 使有关系	vi. 结盟
 ally oneself with	5		与…结盟
 ally with	3		与…结盟
-allying	10	'ælaɪ	n. 同盟国；伙伴；同盟者；助手	vt. 使联盟；使联合	vi. 联合；结盟	n. (Ally)人名；(巴基)阿利；(法)阿利；(英)艾丽(女子教名 Alice 的简称)；(尼日利)阿利
+allying	3	'ælaɪ	n. 同盟国；伙伴；同盟者；助手	vt. 使联盟；使联合	vi. 联合；结盟	n. (Ally)人名；(巴基)阿利；(法)阿利；(英)艾丽(女子教名 Alice 的简称)；(尼日利)阿利
 allylacetone	10	,æli'læsitәun	[有化]烯丙基丙酮
 allylamine	10	,ælәlә'mi:n	丙烯胺
 allylate	10	'ælә,leit	烯丙基化
@@ -6136,7 +6136,7 @@ almamater	10	ˊælmәˊmeitә	n. 母校
 almanac	7	'ɒ:lmәnæk	n. 年历, 历书	[化] 年鉴
 almanack	10	'ɔ:lmәnæk	n. <古>=almanac
 almanacking	10	'ɔlmənæk	n. [古语]= almanac
-almanacs	10	ˈɔ:lməˌnæks	n. 历书( almanac的复数形式 ); 年历; 黄历; 年鉴
+almanacs	7	ˈɔ:lməˌnæks	n. 历书( almanac的复数形式 ); 年历; 黄历; 年鉴
 almanographer	10	'ælmәnә^rɑ:fә	年历编纂者
 almashite	10	'ælmә,ʃait	绿琥珀
 almatol	10	'ælmætɔl	阿马托混合炸药, 硝铵TNT(混合)炸药
@@ -6158,7 +6158,7 @@ almon	10	'ælmәn	奥蒙木
 almond	5	'ɑ:mәnd	n. 杏仁	[化] 杏仁
 almond extract	5		杏仁粹取
 almond tree	5	ˈɑ:mənd tri:	扁桃
-almonds	10	ˈɑ:məndz	n. 杏树( almond的复数形式 ); 杏仁色; 杏仁状的东西; 扁桃仁
+almonds	5	ˈɑ:məndz	n. 杏树( almond的复数形式 ); 杏仁色; 杏仁状的东西; 扁桃仁
 almoner	9	'ɑ:mәnә	n. 施赈人员	[医] 救济员
 almonries	10	'ɑːmənrɪ; 'ælm-	n. 施赈所
 almonry	10	'ɑ:mәnri	n. 施赈所
@@ -6169,7 +6169,7 @@ almsfolk	10	'ɑ:mzfәjk	n. 受救济者, 依赖施舍生活的贫民
 almsgiver	10	'ɑ:mz.givә	n. 布施者
 almsgiving	10	'ɑ:mz.giviŋ	n. 施舍, 救济
 almshouse	8	'ɑ:mzhaus	n. 救济院, 贫民所
-almshouses	10	ˈɑ:mzˌhaʊsiz	n. 贫民所, 救济院( almshouse的复数形式 )
+almshouses	8	ˈɑ:mzˌhaʊsiz	n. 贫民所, 救济院( almshouse的复数形式 )
 almsman	10	'ɑ:mzmәn	n. 受救济者, 受施舍者
 almswoman	10	'ɑ:mz.wumәn	n. 受救济的女人, 受施舍的女人
 almuce	10	'ælmju:s	n. (原为牧师戴的)皮兜帽
@@ -6246,14 +6246,14 @@ alphabetise	10	'ælfəbətaiz	vt. [主英国英语]= alphabetize
 alphabetism	10	,ælfə'bətizəm	n. (作符号的)字母使用(如使用一组字母作为笔名或署名)
 alphabetization	10	,ælfәbeti'zeiʃәn	按照字母顺序排列
 alphabetize	8	'ælfәbәtaiz	vt. 依字母顺序排列, 以字母表示
-alphabetized	9	ˈælfəbitaizd	v. 依字母顺序排列, 以字母表示( alphabetize的过去式和过去分词 )
-alphabetizing	10	ˈælfəbitaizɪŋ	v. 依字母顺序排列, 以字母表示( alphabetize的现在分词 )
+alphabetized	8	ˈælfəbitaizd	v. 依字母顺序排列, 以字母表示( alphabetize的过去式和过去分词 )
+alphabetizing	8	ˈælfəbitaizɪŋ	v. 依字母顺序排列, 以字母表示( alphabetize的现在分词 )
 alphabetography	10	,ælfәbi'tɔlәdʒi	字母学
-alphabets	10	ˈælfəbits	n. 字母表( alphabet的复数形式 )
+alphabets	5	ˈælfəbits	n. 字母表( alphabet的复数形式 )	n. 字母	[计] 字母表
 alphaduct	10	'ælfә,dʌkt	非金属软管
 alphametic	10	ælfә'metik	n. 字母算术
 alphanumeric	8	.ælfәnju:'merik	a. 字母数字的	[计] 字母数字的
-alphas	10	ˈælfəz	n. 透明（度）( Alpha的复数形式 ); [人名] 阿尔法; [地名] [澳大利亚、美国、南非共和国] 阿尔法; 希腊字母
+alphas	4	ˈælfəz	n. 透明（度）( Alpha的复数形式 ); [人名] 阿尔法; [地名] [澳大利亚、美国、南非共和国] 阿尔法; 希腊字母
 alphatron	10	'ælfәtrɔn	α粒子电离压强计, α射线管
 alphelasma	10	,ælfә'plæzmә	粘膜白斑病
 alphonse	9	'ælfɔns	n. 阿方斯(Alphonso的异体)(m.)
@@ -6261,7 +6261,7 @@ alphonsia	10	æl'fәunsiә	三爪取弹钳
 alphorn	10	'ælphɔ:n	n. 山笛
 alpine	5	'ælpain	a. 高山的, 高山生长的
 alpine-style	10	'ælpain'stail	adj., adv. 【登山】负重攀登的(地)
-alpines	10	æl'paɪnz	n. 高山的, 高山上的（尤指阿尔卑斯山）( alpine的复数形式 )
+alpines	5	æl'paɪnz	n. 高山的, 高山上的（尤指阿尔卑斯山）( alpine的复数形式 )
 alpinin	10	æl'pinin	良姜素
 alpinine	10	æl'pinain	高山罂粟宁
 alpinist	9	'ælpinist	n. 登山家, 登阿尔卑斯山者
@@ -6280,7 +6280,7 @@ alsike	10	'ɔ:lsaik	n. 紫苜蓿之一种
 alsimag	10	'ælsimæ^	阿尔西玛格[铝硅镁]合金(高频绝缘材料)
 alsium	10	'ælsiәm	树丛群落
 also	1	'ɒ:lsәu	adv. 也, 并且, 同样地
-also known as	3		又名
+also known as	1		又名
 also-ran	10	'ɔ:lsәj ræn	n. 落选的马, 失败者, 落选者
 alsop	10	'ɔ:lsәp	n. 奥尔索普（姓氏）
 alsorunner	10	'ɔ:lsәj,rʌnә(r)	n. 失败的参赛者(或竞赛人)
@@ -6301,7 +6301,7 @@ altar wine	4	ˈɔ:ltə wain	n. 作弥撒时所用的圣酒
 altar-piece	10	'ɔːltəpiːs; 'ɒl-	n. 祭坛的装饰品
 altarage	10	'ɔːltərɪdʒ	n. 坛上的祭品
 altarpiece	7	'ɔ:ltәpi:s	n. 组塑,祭坛装饰
-altars	10	ˈɔ:ltəz	n. 圣餐桌, 供桌, 祭坛( altar的复数形式 )
+altars	4	ˈɔ:ltəz	n. 圣餐桌, 供桌, 祭坛( altar的复数形式 )
 altarwise	10	'ɔːltə,waɪz	adv. 在祭坛的位置
 altazimuth	9	æl'tæzimәθ	n. 地平经纬仪
 altdorf	8	'ɑ:ltdɔ:f	n. 阿尔道夫（瑞士城镇）
@@ -6318,9 +6318,9 @@ altercate	10	'ɒ:ltәkeit	vi. 争论, 争吵
 altercated	10	'ɔːltəkeɪt; 'ɒl-	vi. 争吵, 发生口角；争论
 altercating	10	'ɔːltəkeɪt; 'ɒl-	vi. 争吵, 发生口角；争论
 altercation	7	.ɒ:ltә'keiʃәn	n. 争论, 争吵
-altercations	10	ˌɔ:ltəˈkeɪʃənz	n. 争辩, 争吵( altercation的复数形式 )
-altered	5	ˈɔ:ltəd	a. [医]改变的	v. 改变, 更改( alter的过去式和过去分词 )
-altering	9		[计] 变更
+altercations	7	ˌɔ:ltəˈkeɪʃənz	n. 争辩, 争吵( altercation的复数形式 )
+altered	3	ˈɔ:ltəd	a. [医]改变的	v. 改变, 更改( alter的过去式和过去分词 )
+altering	3		[计] 变更
 alterity	8		他异性
 altern	10	'ɔ:ltәn	a. [古]轮流的；交错的（等于alternate）
 alternando	10	ɔ:ltә'neindәu	更比定理
@@ -6328,8 +6328,8 @@ alternant	10	ɒ:l'tә:nәnt	a. 交互的, 交替的	n. 交替函数
 alternate	5	'ɒ:ltәnәt	a. 交替的, 轮流的, 间隔的	v. 轮流, (使)交替
 alternate angle	5	ˈɔːltə(r)neɪt ˈæŋɡl	交错角, 错角
 alternately	5	'ɒ:ltәnәtli	adv. 交替地, 间隔地
-alternates	10	ˈɔːltə(r)neɪts	v. 交替( alternate的第三人称单数 ); （使）交替, （使）轮换
-alternating	6		a. 交互的	[医] 交替的
+alternates	5	ˈɔːltə(r)neɪts	v. 交替( alternate的第三人称单数 ); （使）交替, （使）轮换
+alternating	5		a. 交互的	[医] 交替的
 alternation	7	.ɒ:ltә'neiʃәn	n. 交互, 轮流, 间隔	[计] 交替工作
 alternative	2	ɒ:l'tә:nәtiv	n. 两者择一, 供替代的选择	a. 两者择一的, 供选择的	[计] 选择对象
 alternative energy	2	ɔ:lˈtə:nətiv ˈenədʒi	n. 替代能源
@@ -6337,12 +6337,12 @@ alternative fuel	2	ɔ:lˈtə:nətiv fjuəl	代用燃料; 人造液体燃料; 合
 alternative medicine	2	ɔ:lˈtə:nətiv ˈmedisin	（不同于现代西方医学的）另类医疗
 alternative school	2		（美）非传统学校
 alternatively	4	ɒ:l'tә:nәtivli	adv. 非此即彼
-alternatives	10	ɔ:l'tɜ:nətɪvz	n. 选择的余地( alternative的复数形式 ); 可供选择的事物; 取舍; 非传统（或他择性）生活方式的追随者（或鼓吹
+alternatives	2	ɔ:l'tɜ:nətɪvz	n. 选择的余地( alternative的复数形式 ); 可供选择的事物; 取舍; 非传统（或他择性）生活方式的追随者（或鼓吹
 alternator	8	'ɒ:ltәneitә	n. 交流发电机	[化] 交流发电机
-alternators	10	ˈɔ:ltə(:)neitəz	n. 交流发电机( alternator的复数形式 )
+alternators	8	ˈɔ:ltə(:)neitəz	n. 交流发电机( alternator的复数形式 )
 alterne	10	'ɔ:ltә:n	n. (生态学用语)交替群落
 alternizer	10	'ɔ:ltәnaizә	交错化
-alters	10	ˈɔ:ltəz	v. 改变, 更改( alter的第三人称单数 )
+alters	3	ˈɔ:ltəz	v. 改变, 更改( alter的第三人称单数 )
 altherbosa	10	,æθә'bәusә	n. (生态学用语)高草群落
 althing	10	'ælθiŋ	n. 阿尔庭（立法议会名）
 althiomycin	10	æl,θaiә'maisin	异硫霉素
@@ -6354,7 +6354,7 @@ althusser	6		阿尔都塞（人名）
 altichamber	10	,ælti'tʃeimbә	气压检定箱
 altierfen	10	'æltiәfәn	(铁表面的)渗铝法
 altimeter	8	æl'timitә	n. 高度计	[化] 测高仪
-altimeters	10	ˈæltimi:təz	n. 高度计( altimeter的复数形式 )
+altimeters	8	ˈæltimi:təz	n. 高度计( altimeter的复数形式 )	n. 高度计	[化] 测高仪
 altimetry	10	æl'timitri	n. 测高法, 测高学	[机] 高度测量法
 altiplanation	10	ælti,plei'neiʃәn	[地质]高山剥夷作用
 altiplano	8	,ælti'plɑ:nәj	n. 高原
@@ -6364,7 +6364,7 @@ altissimo	10	æl'tisimәj	a. 最高的
 altithermal	10	ælti'θә:mәl	[地物]高热期, 冰后期的
 altitude	4	'æltitju:d	n. 高度, 海拔, 高处	[电] 高度
 altitude flight	4		n. 高空飞行
-altitudes	10	'æltɪtju:dz	n. 高度( altitude的复数形式 ); 海拔; 高处; 高地
+altitudes	4	'æltɪtju:dz	n. 高度( altitude的复数形式 ); 海拔; 高处; 高地
 altitudinal	9	,æltә'tju:dinl	a. 高度的, 标高的
 altitudinous	10	,ælti'tju:dinəs	a. altitude的变形
 altman	8	[ˈɔ:ltmən	奥尔特曼；阿特曼；奥特曼
@@ -6500,12 +6500,12 @@ amalekites	10	ə'mæləkait	n. 亚玛力人
 amalgam	7	ә'mælgәm	n. 汞合金, 汞齐	[化] 汞齐; 汞合金
 amalgamable	10	ә'mæl^әmәbl	a. 可合汞的, 可成合金的, 可以混合的
 amalgamate	6	ә'mælgәmeit	v. 使汞齐化, 合并
-amalgamated	7		合并	混合	（使）汞齐化（ amalgamate的过去式和过去分词 ）
-amalgamates	10	əˈmælgəˌmeɪts	n. （使）（金属）汞齐化( amalgamate的名词复数 ); （使）合并; 联合; 结合	v. （使）（金属）汞齐化( amalgamate的第三人称单数 ); （使）合并; 联合; 结合
+amalgamated	6		合并	混合	（使）汞齐化（ amalgamate的过去式和过去分词 ）
+amalgamates	6	əˈmælgəˌmeɪts	n. （使）（金属）汞齐化( amalgamate的名词复数 ); （使）合并; 联合; 结合	v. （使）（金属）汞齐化( amalgamate的第三人称单数 ); （使）合并; 联合; 结合
 amalgamation	6	ә.mælgә'meiʃәn	n. 汞齐化, 合并	[化] 汞齐化; 汞齐化作用; 混汞法
 amalgamative	10	ә'mælgәmeitiv	a. 合并的, 汞齐的
 amalgamator	10	ә'mælgәmeitә	n. 合并者, 混汞提金器	[化] 拌和机; 混合机; 搅拌机
-amalgams	10	əˈmælgəmz	n. 汞合金( amalgam的复数形式 ); 混合物
+amalgams	7	əˈmælgəmz	n. 汞合金( amalgam的复数形式 ); 混合物
 amalia	10	ə'meiljə	n. 阿玛莉亚（女子名）
 amanda	5	ә'mændә	n. 阿曼达（女子名）
 amandine	10	,ɑːmən'diːn	n. (Amandine)人名；(法)阿芒迪娜	a. 含有杏仁的
@@ -6524,9 +6524,9 @@ amaryllidaceous	10	,æmə,rɪlɪ'deɪʃəs	a. 属石蒜科的
 amaryllis	8	.æmә'rilis	n. 孤挺花
 amasa	10	ə'meisə	n. 亚玛撒（圣经中的人物）
 amass	5	ә'mæs	vt. 积聚, 堆积
-amassed	10	ə'mæs	vt. 积聚, 积累
-amasses	10	əˈmæsiz	v. 积累, 积聚( amass的第三人称单数 )
-amassing	9		n. 积聚；积累
+amassed	5	ə'mæs	vt. 积聚, 积累
+amasses	5	əˈmæsiz	v. 积累, 积聚( amass的第三人称单数 )
+amassing	5		n. 积聚；积累
 amassment	10	ә'mæsmәnt	n. 积蓄, 聚积
 amastia	10	ә'mæstiә	乳腺缺乏, 无乳房(畸形)
 amate	10	ә'meit	vt. [古]使懊恼；使挫折
@@ -6554,7 +6554,7 @@ amazed	4	ә'meizd	a. 吃惊的, 惊奇的
 amazedly	10	ә'meizidli	adv. 吃惊地, 惊奇地
 amazedness	10	ə'meizidnis	n. amazed的变形
 amazement	5	ә'meizmәnt	n. 惊愕, 惊异
-amazes	10	əˈmeiziz	v. 使大为吃惊, 使惊奇( amaze的第三人称单数 )
+amazes	5	əˈmeiziz	v. 使大为吃惊, 使惊奇( amaze的第三人称单数 )
 amazing	3	ә'meiziŋ	a. 令人惊异的
 amazing grace	4		奇异恩典（歌曲名）
 amazingly	5		adv. 令人惊讶地；惊奇地
@@ -6575,7 +6575,7 @@ ambassade	10	,æmbə'seid, 'æmbəseid	n. 大使馆
 ambassador	4	æm'bæsәdә	n. 大使	[法] 大使, 使节, 代理
 ambassador at large	4		无任所大使
 ambassadorial	8	æm.bæsә'dɒ:riәl	a. 大使的, 大使一级的	[法] 大使的, 使节的
-ambassadors	10	æmˈbæsədəz	n. 大使( ambassador的复数形式 ); （派驻联合国等国际组织的）代表; 特使; [比喻]使者
+ambassadors	4	æmˈbæsədəz	n. 大使( ambassador的复数形式 ); （派驻联合国等国际组织的）代表; 特使; [比喻]使者
 ambassadorship	8	æm'bæsәdәʃip	n. 大使的职位
 ambassadorships	10	æm'bæsədəʃip	n. 大使的职位
 ambassadress	10	æm'bæsәdris	n. 大使夫人, 女大使	[法] 女大使, 大使夫人
@@ -6619,7 +6619,7 @@ ambisyllabic	10	,æmbisi'læbik	a. [语]属二音节的,(辅音)与前后元音�
 ambit	7	'æmbit	n. 周围, 范围, 界限, 领域
 ambitendency	10	.æmbi'tendәnsi	n. 矛盾意向	[医] 矛盾意向
 ambition	3	æm'biʃәn	n. 野心, 志向
-ambitions	10	æm'bɪʃənz	n. 抱负( ambition的复数形式 ); 渴望得到的东西; 追求的目标; 夙愿
+ambitions	3	æm'bɪʃənz	n. 抱负( ambition的复数形式 ); 渴望得到的东西; 追求的目标; 夙愿
 ambitious	4	æm'biʃәs	a. 有野心的, 抱负不凡的, 雄心勃勃的
 ambitiously	8		adv. 雄心勃勃地；劲头十足地；热切地
 ambitiousness	10	æm'biʃəs	n. 不凡的抱负
@@ -6629,10 +6629,10 @@ ambivalently	9		adv. 有矛盾感情地
 ambiversion	10	.æmbi'vә:ʒәn	n. 中间性格	[医] 中向人格(介于精神内向和精神外向之间)
 ambivert	10	'æmbivә:t	n. 中间性格者	[医] 中向人格者
 amble	6	'æmbl	n. 马的缓行步态, 缓行漫步	vi. 马缓行, 从容漫步
-ambled	10	'æmb(ə)l	vi. （马）缓行；从容漫步	n. （马的）缓行步态；漫步	n. (Amble)人名；(瑞典、挪)安布勒
+ambled	6	'æmb(ə)l	vi. （马）缓行；从容漫步	n. （马的）缓行步态；漫步	n. (Amble)人名；(瑞典、挪)安布勒
 ambler	10	'æmblә	n. 缓行的马, 慢慢走的人
-ambles	10	ˈæmbəlz	v. （马）缓行( amble的第三人称单数 ); 从容地走, 漫步
-ambling	10	'æmb(ə)l	vi. （马）缓行；从容漫步	n. （马的）缓行步态；漫步	n. (Amble)人名；(瑞典、挪)安布勒
+ambles	6	ˈæmbəlz	v. （马）缓行( amble的第三人称单数 ); 从容地走, 漫步
+ambling	6	'æmb(ə)l	vi. （马）缓行；从容漫步	n. （马的）缓行步态；漫步	n. (Amble)人名；(瑞典、挪)安布勒
 ambloma	10	æm'blәumә	[希](=abortion)流产
 amblosis	10	æm'blәusis	流产
 amblotic	10	æm'blɔtik	使流产的, 堕胎的
@@ -6677,16 +6677,16 @@ ambulance	3	'æmbjulәns	n. 救护车	[医] 救护车
 ambulance corps	4		救护队
 ambulance worker	3		（救护车的）救护人员, 医务辅助人员
 ambulanceman	8	'æmbjʊlənsmæn	n. 救护人员
-ambulances	10	ˈæmbjulənsiz	n. 救护车( ambulance的复数形式 )
+ambulances	3	ˈæmbjulənsiz	n. 救护车( ambulance的复数形式 )	n. 救护车	[医] 救护车
 ambulant	10	'æmbjulәnt	a. 走动的, 流动的	[医] 能走动的, 不卧床的
 ambulante	10	,æmbju'lɑ:nt	n. (法国18世纪用的)移动式茶几
 ambulate	9	'æmbjuleit	vi. 移动, 步行, 走动
-ambulated	10	ˈæmbjuleitid	v. 走动( ambulate的过去式和过去分词 )
-ambulating	10	ˈæmbjuleitɪŋ	v. 走动( ambulate的现在分词 )
+ambulated	9	ˈæmbjuleitid	v. 走动( ambulate的过去式和过去分词 )
+ambulating	9	ˈæmbjuleitɪŋ	v. 走动( ambulate的现在分词 )	vi. 移动, 步行, 走动
 ambulation	8	æmbju'leiʃәn	n. 移动, 步行
 ambulator	10	'æmbjuleitә	(地测)测程轮, 测距计
 ambulatorial	10	,æmbjulə'tɔ:riəl	a. ＝ambulatory
-ambulatories	10	'æmbjʊlət(ə)rɪ	a. 流动的；走动的；非固定的	n. [建] 回廊
+ambulatories	7	'æmbjʊlət(ə)rɪ	a. 流动的；走动的；非固定的	n. [建] 回廊
 ambulatorium	10	,æmbjulei'tɔriәm	流动诊疗所, 门诊所
 ambulatory	7	'æmbjulәtәri	a. 步行的, 走动的, 流动的, 非固定的	n. 回廊
 ambulet	10	'æmbjulit	(长途)流动救护车
@@ -6699,8 +6699,8 @@ ambuscading	10	ˌæmbəsˈkeidɪŋ	v. 埋伏, 伏击( ambuscade的现在分词 )
 ambuscado	10	,æmbəs'keidəu	n. [古语] = ambuscade
 ambuscadoed	10	,æmbəs'keidəu	n. [古语] = ambuscade
 ambush	6	'æmbuʃ	n. 埋伏, 伏兵, 伏击	vt. 埋伏, 伏击	vi. 埋伏
-ambushes	10	ˈæmbʊʃiz	n. 埋伏( ambush的名词复数 ); 伏击; 埋伏着的人; 设埋伏点	v. 埋伏( ambush的第三人称单数 ); 埋伏着
-ambushing	10	'æmbʊʃ	n. 埋伏, 伏击；伏兵	vt. 埋伏, 伏击	vi. 埋伏
+ambushes	6	ˈæmbʊʃiz	n. 埋伏( ambush的名词复数 ); 伏击; 埋伏着的人; 设埋伏点	v. 埋伏( ambush的第三人称单数 ); 埋伏着
+ambushing	6	'æmbʊʃ	n. 埋伏, 伏击；伏兵	vt. 埋伏, 伏击	vi. 埋伏
 ambutyrosin	10	æm'bju:tәrәsin	氨丁酰苷菌素
 amd	9		abbr. 超微半导体公司（Advanced Micro Devices）
 amdahl	8		[计] 阿姆德尔
@@ -6718,9 +6718,9 @@ amelification	10	ә,mi:lifi'keiʃәn	成釉(作用), 釉质化
 ameliorable	10	ә'mi:ljәrәbl	a. 可改善的
 ameliorant	10	ә'mi:ljәrәnt	n. 改良物
 ameliorate	7	ә'mi:ljәreit	v. 改善, 改良, 改进
-ameliorated	10	ə'miːlɪəreɪt	vt. 改善；减轻（痛苦等）；改良	vi. 变得更好
-ameliorates	10	əˈmi:ljəˌreɪts	n. <正, 夸>（使）改善, 改进( ameliorate的名词复数 )	v. <正, 夸>（使）改善, 改进( ameliorate的第三人称单数 )
-ameliorating	8	əˈmi:ljəˌreɪtɪŋ	v. <正, 夸>（使）改善, 改进( ameliorate的现在分词 )
+ameliorated	7	ə'miːlɪəreɪt	vt. 改善；减轻（痛苦等）；改良	vi. 变得更好
+ameliorates	7	əˈmi:ljəˌreɪts	n. <正, 夸>（使）改善, 改进( ameliorate的名词复数 )	v. <正, 夸>（使）改善, 改进( ameliorate的第三人称单数 )
+ameliorating	7	əˈmi:ljəˌreɪtɪŋ	v. <正, 夸>（使）改善, 改进( ameliorate的现在分词 )
 amelioration	7	ә.mi:ljә'reiʃәn	n. 改善, 改良, 改进	[医] 改善, 转佳
 ameliorative	9	ә'mi:ljәrәtiv	a. 起改善作用的
 ameliorator	10	ə'mi:ljəreitə	n. 改良物；改良者
@@ -6737,20 +6737,20 @@ amend	4	ә'mend	vt. 修改, 改善, 改良	vi. 改过自新
 amendable	9	ә'mendәbl	a. 可修正的
 amendatory	10	ә'mendәtәri	a. 起修正作用的, 改正的
 amende	10	æ'mә:nd	n. 道歉, 赔偿
-amended	6		a. 修正的
+amended	4		a. 修正的
 amender	10	ə'mendər	改正者, 修正者
-amending	9		[计] 修改
+amending	4		[计] 修改
 amendment	3	ә'mendmәnt	n. 修订, 改善, 改良, 改正	[化] 调理剂; 修正
-amendments	10	ə'mendmənts	n. （法律、文件的）改动( amendment的复数形式 ); 修正案; 修改; （美国宪法的）修正案
-amends	6	ә'mendz	n. 赔偿	[经] 赔偿
-amenities	5		n. 令人愉快之事物（amenity的复数）
+amendments	3	ə'mendmənts	n. （法律、文件的）改动( amendment的复数形式 ); 修正案; 修改; （美国宪法的）修正案
+amends	4	ә'mendz	n. 赔偿	[经] 赔偿
+amenities	4		n. 令人愉快之事物（amenity的复数）	n. 便利设施, 适意, 礼仪	[法] 舒适, 方便, 优雅
 amenity	4	ә'mi:niti	n. 便利设施, 适意, 礼仪	[法] 舒适, 方便, 优雅
 amenorrhea	9	ei,menә'ri:ә	n. 经闭, 无月经	[医] 经闭, 无月经
 amens	10	ɑː'men; eɪ-	int. （表示衷心赞成）阿门；（祈祷时的结尾语）阿门	n. 祈祷的结束语；赞成	adv. 真实地	n. (Amen)人名；(法)阿芒；(英、罗、阿拉伯)阿门
 ament	10	'eimәnt	n. 柔荑花序, 智力缺陷者	[医] 白痴
 amentia	10	ә'menʃә	n. 智力缺陷	[医] 智力缺陷, 精神发育不全, 精神错乱
 amentiferous	10	,æmәn'tifәrәs	a. 具葇荑花序的
-amer	9		abbr. 美国的（等于American）；美国（等于America）
+amer	2		abbr. 美国的（等于American）；美国（等于America）
 amerasian	9	æmә'reiʃәn	n. (尤指父亲是美国人,母亲是亚洲人的)美亚混血儿	a. 美亚混血的
 amerasians	10	,æmə'reiʒən; -reiʃən	n. 美亚混血儿	美亚混血儿的
 amerce	10	ә'mә:s	vt. 罚款, 罚钱, 惩罚	[法] 罚款, 罚金, 惩罚
@@ -6764,7 +6764,7 @@ america	1	ә'merikә	n. 美洲, 美国
 america online	3		美国在线服务公司
 american	1	ә'merikәn	n. 美国人	a. 美国的, 美洲的
 american beauty	2		n. （美国产）四季开花的红蔷薇
-american broadcasting company	4		美国广播公司
+american broadcasting company	3		美国广播公司
 american buffalo	4		美国野牛；美国水牛（等于American bison）
 american cheese	3		美国干酪
 american chestnut	5		美洲栗
@@ -6828,7 +6828,7 @@ ametaneutrophil	10	ei,metә'nju:trәfil	非偏染的, 正染色的
 amethocaine	10	ә'meθәkein	阿美索卡因, 丁卡因
 amethyst	8	'æmiθist	n. 紫水晶, 紫蓝色宝石	[化] 紫石英; 紫水晶; 紫晶
 amethystine	10	,æmi'θistain	a. 紫水晶质的, 紫色的
-amethysts	10	ˈæməθɪsts	n. 紫蓝色宝石( amethyst的复数形式 ); 紫晶; 紫水晶; 紫色
+amethysts	8	ˈæməθɪsts	n. 紫蓝色宝石( amethyst的复数形式 ); 紫晶; 紫水晶; 紫色
 ametoecious	10	ә,mi:'ti:ʃәs	n. (生态学用语)单主寄生的,不转主寄生的
 ametropia	10	,æmi'trәupiә	n. 屈光异常, 非正视眼
 amfetin	10	'æmfetin	阿姆费廷(一种组织兴奋药)
@@ -6884,7 +6884,7 @@ amie	10	ɑ:'mi:	n. （法）女朋友
 amiens	7	'æmiәnz	亚眠[法国北部城市]
 amiga	8		n. 女性朋友；一种多媒体计算机的商标
 amigo	9	ә'mi:gәu	n. 朋友
-amigos	10	ә'mi:ɡәuz	n. 朋友（amigo的复数形式）
+amigos	9	ә'mi:ɡәuz	n. 朋友（amigo的复数形式）	n. 朋友
 amikacin	10	ә'mikәsin	氨基羟丁基卡那霉素A(即：抗菌素BBK8)
 amil	10	'ɑ:mil	(=aumil)[史](印度)收税员, 税款包收员
 amin	8		n. 阿敏（七十年代乌乾达的独裁者）
@@ -6984,12 +6984,12 @@ amnesia	6	æm'ni:zjә	n. 健忘症, 记忆缺失	[医] 记忆缺失, 遗忘[症]
 amnesiac	8	æm'ni:zi,æk	[医] 遗忘者
 amnesic	10	æm'ni:zik	a. 记忆缺失, 健忘(症)	[医] 遗忘的
 amnestic	10	æm'nestik	a. 记忆缺失, 健忘(症)	[医] 遗忘的, 引起遗忘的
-amnestied	10	'æmnɪstɪ	n. 大赦, 特赦	vt. 对…实行大赦
-amnesties	10	ˈæmnɪsti:z	n. 大赦( amnesty的名词复数 )
+amnestied	4	'æmnɪstɪ	n. 大赦, 特赦	vt. 对…实行大赦
+amnesties	4	ˈæmnɪsti:z	n. 大赦( amnesty的名词复数 )
 amnestrogen	10	æm'nestrәdʒәn	混雌激素(由雌激素或其水溶共轭物所组成的混合物)
 amnesty	4	'æmnisti	n. 大赦, 赦免
 amnesty international	4		国际特赦组织
-amnestying	10	'æmnɪstɪ	n. 大赦, 特赦	vt. 对…实行大赦
+amnestying	4	'æmnɪstɪ	n. 大赦, 特赦	vt. 对…实行大赦
 amnio	9	'æmniəu	abbr. 羊膜穿刺术（amniocentesis）
 amniocentesis	8	.æmniәusen'ti:sis	n. 羊膜穿刺术
 amnion	10	'æmniәn	n. 羊膜	[医] 羊膜
@@ -6999,9 +6999,9 @@ amo	8		abbr. 美国眼力健公司（Advanced Medical Optics）
 amobarbital	10	,æmәu'bɑ:bitɔ:l	n. 异戊巴比妥
 amoco	9		abbr. 美国石油公司（American Oil Company）
 amoeba	8	ә'mi:bә	n. 阿米巴, 变形虫	[医] 阿米巴属, 变形虫属
-amoebae	10	ә'mi:bi:	pl. 阿米巴, 变形虫
+amoebae	8	ә'mi:bi:	pl. 阿米巴, 变形虫
 amoeban	10	ә'mi:bәn	a. 阿米巴的, 阿米巴性的
-amoebas	10	ə'miːbə	n. 阿米巴；变形虫（单细胞生物）
+amoebas	8	ə'miːbə	n. 阿米巴；变形虫（单细胞生物）
 amoebean	10	æmi'bi:әn	a. 对答体的
 amoebic	9	ә'mi:bik	a. 变形虫的, 变形虫状的
 amoebiform	10	ə'mi:bəfɔ:m	a. = amoeboid
@@ -7043,10 +7043,10 @@ amortisation	10	ә,mɔ:tai'zeiʃən;-ti'z-	n. 分期偿还, 摊还
 amortise	9	ә'mɔ:taiz,'æmә-	v. 摊还
 amortization	8	ә,mɔ:ti'zeiʃәn	[计] 分期付款	[化] 缓冲作用
 amortize	8	ә'mɒ:taiz	vt. 摊还, 摊销, 分期偿还	[法] 把不动产让与, 转让, 分期偿还
-amortized	10	'əmɔ:taɪzd	v. <商>分期偿还（债务）( amortize的过去式和过去分词 )
+amortized	8	'əmɔ:taɪzd	v. <商>分期偿还（债务）( amortize的过去式和过去分词 )
 amortizement	10	ә'mɔ:tizmәnt, ,æmә'taiz-	n. 摊还
-amortizes	10	ˈæməˌtaɪziz	v. <商>分期偿还（债务）( amortize的第三人称单数 )
-amortizing	10	ˈæməˌtaɪzɪŋ	v. <商>分期偿还（债务）( amortize的现在分词 )
+amortizes	8	ˈæməˌtaɪziz	v. <商>分期偿还（债务）( amortize的第三人称单数 )
+amortizing	8	ˈæməˌtaɪzɪŋ	v. <商>分期偿还（债务）( amortize的现在分词 )
 amory	9	'eiməri	n. 艾默利（姓氏）
 amos	7	'eimәs	n. 阿摩司(<<圣经>>人物)
 amoss	10	'eimɔs	n. 阿莫斯，艾莫斯(男子名)；【圣经】
@@ -7057,11 +7057,11 @@ amount of money	1	əˈmaunt ɔv ˈmʌni	金额
 amount to blank	4		等于零,毫无意义
 amount to much	1		有了不起
 amount to something	1		成器,成才
-amounted	10	ə'maʊnt	vi. 总计, 合计；相当于；共计；产生…结果	n. 数量；总额, 总数
-amounting	10	ə'maʊnt	vi. 总计, 合计；相当于；共计；产生…结果	n. 数量；总额, 总数
+amounted	1	ə'maʊnt	vi. 总计, 合计；相当于；共计；产生…结果	n. 数量；总额, 总数
+amounting	1	ə'maʊnt	vi. 总计, 合计；相当于；共计；产生…结果	n. 数量；总额, 总数
 amour	8	ә'muә	n. 偷情, 性爱	[法] 奸情, 不正当的男女关系, 恋爱
 amour-propre	10	'æmuә'prɔpr	n. <法>自尊,自爱,自尊心,虚荣心
-amours	10	əˈmuəz	n. 奸情, 恋情( amour的复数形式 )
+amours	8	əˈmuəz	n. 奸情, 恋情( amour的复数形式 )	n. 偷情, 性爱	[法] 奸情, 不正当的男女关系, 恋爱
 amove	10	ə'mu:v	vt. 【法律】开除；把…免职；辞退；把…强行遣送
 amoxicillin	9		[化] 阿莫西林; 羟氨苄青霉素
 amoy	10	ә'mɔi	n. 厦门（中国城市）
@@ -7078,19 +7078,19 @@ ampere-minute	10	æm'peərm'aɪnju:t	安培分钟
 ampere-second	10	æm'peərs'ekənd	安秒
 ampere-turn	10	'æmpeә,tә:n	n. 安匝(数)	[计] 安匝
 amperehour	10	ˊæmpєәrˊauә	n. 安培小时
-amperes	10	ˈæmˌpɪəz	n. <电>安培( ampere的复数形式 )
+amperes	9	ˈæmˌpɪəz	n. <电>安培( ampere的复数形式 )	n. 安培	[化] 安培
 amperite	10	'æmpeәrait	n. 镇流管, 限流器	[电] 限流器
 amperometry	10	,æmpi:'rɔmitri	电流分析, 电流测定法
 ampersand	9	'æmpәsænd	[计] "&"号
 ampherotoky	10	,æmfә'rɔtәki	(=amphitoky)单体两性生殖
 amphetamine	7	æm'fetәmi:n	n. 苯丙胺, 安非他明	[化] 苯丙胺; 苯异丙胺; 安非他民; 1-苯基-2-丙胺
-amphetamines	10	æm'fetəmi:nz	n. 安非他明( amphetamine的复数形式 )
+amphetamines	7	æm'fetəmi:nz	n. 安非他明( amphetamine的复数形式 )
 amphiapomict	10	,æmfi'æpәmikt	有性无性生殖个体, 双性无融合生殖植物
 amphiarthrosis	10	,æmfiɑ:'θrәusis	n. 丛和关节
 amphiaster	10	'æmfiæstә	n. 双星体, 双星型
 amphibia	10	æm'fibiә	n. 两栖类	[医] 两栖类
 amphibian	7	æm'fibiәn	a. 两栖类的, 水陆两用的	n. 两栖动物, 水旱两生植物, 水陆两用飞机
-amphibians	10	æm'fɪbɪənz	n. 两栖动物( amphibian的复数形式 ); 水陆两用车; 水旱两生植物; 水陆两用飞行器
+amphibians	7	æm'fɪbɪənz	n. 两栖动物( amphibian的复数形式 ); 水陆两用车; 水旱两生植物; 水陆两用飞行器
 amphibiology	10	æm,fibi'ɔlәdʒi	n. 两栖动物学
 amphibious	7	æm'fibiәs	a. 水陆两栖的, 能两栖作战的, 陆海空军协同作战的	[医] 两栖的
 amphibioustroops	10	æmˊfibiәstruːps	n. 两栖部队
@@ -7157,7 +7157,7 @@ amphithallism	10	,æmfi'θælizm	同宗异宗配合(现象)
 amphitheater	6	'æmfi.θiәtә	n. 圆形剧场, 竞技场, 梯形看台
 amphitheatral	10	,æmfi'θiәtrәl	a. 圆剧场(式)的
 amphitheatre	7		圆形剧场, 大会堂, 比赛场, 露天竞技场	[医] 手术示教室, 看台式教室
-amphitheatres	10	ˈæmfθətəz	n. 圆形露天竞技场( amphitheatre的复数形式 )
+amphitheatres	7	ˈæmfθətəz	n. 圆形露天竞技场( amphitheatre的复数形式 )
 amphitheatric	10	,æmfiθi'ætrikl	a. 圆剧场(式)的
 amphitheatrical	10	,æmfiθi'ætrikl	a. 圆剧场式的
 amphitropous	10	æm'fitrәpәs	a. 植物横生的
@@ -7180,10 +7180,10 @@ ampliative	10	'æmplieitiv	a. 扩大的, 扩展的
 amplification	6	.æmplifi'keiʃәn	n. 扩大, 放大	[化] 放大; 放大作用
 amplificative	10	,æmpli'fikәtiv	[逻]扩充的, [修]铺陈的, 增强词义的
 amplificatory	10	'æmplifikeitəri	a. 放大的
-amplified	8		v. 放大；详述（amplify的过去分词）
+amplified	5		v. 放大；详述（amplify的过去分词）	vt. 增强, 放大, 扩大, 详述	vi. 引伸
 amplifier	5	'æmplifaiә	n. 扩大的人(物), 放大器, 扩音器	[计] 放大器
-amplifiers	10	'æmplɪfaɪəz	n. 扩音器( amplifier的复数形式 ); 放大器; 扩大的人; 详述者
-amplifies	10	ˈæmplifaiz	v. 放大, 扩大( amplify的第三人称单数 ); 增强; 详述
+amplifiers	5	'æmplɪfaɪəz	n. 扩音器( amplifier的复数形式 ); 放大器; 扩大的人; 详述者
+amplifies	5	ˈæmplifaiz	v. 放大, 扩大( amplify的第三人称单数 ); 增强; 详述
 amplify	5	'æmplifai	vt. 增强, 放大, 扩大, 详述	vi. 引伸
 ampligen	10	'æmpliɡən	n. 安普利近（药物名）
 ampligraf	10	'æmpli^rɑ:f	摆幅仪
@@ -7195,14 +7195,14 @@ amplitrans	10	'æmplitræns	特高频功率放大器(一种磁放大器)
 amplitude	5	'æmplitju:d	n. 广阔, 充足, 幅度	[化] 振幅
 amply	6	'æmpli	adv. 充足地, 充裕地
 ampoule	9	'æmpu:l	n. 安瓿	[化] 安瓿; 针药管; 安瓿剂; 针药; 壶腹
-ampoules	10	ˈæmpu:lz	n. 一次用量的针剂, 安瓿( ampoule的复数形式 )
+ampoules	9	ˈæmpu:lz	n. 一次用量的针剂, 安瓿( ampoule的复数形式 )
 ampul	10	'æmpjl	n. 安瓿(=ampoule)
 ampule	9	'æmpul	n. 安瓿	[医] 安瓿
 ampulla	9	æm'pulә	n. 两耳细颈瓶, (教堂)圣瓶	[医] 安瓿[剂], 壶腹
 ampullaceous	10	,æmpә'leiʃәs	a. 瓶状的
 amputate	7	'æmpjuteit	vt. 切断, 删除
-amputated	8		切断	锯掉	截（肢）（amputate的过去式和过去分词）
-amputates	10	ˈæmpjʊˌteɪts	v. （用外科手术）截（肢等）( amputate的第三人称单数 ); 切断; 砍掉; 删除
+amputated	7		切断	锯掉	截（肢）（amputate的过去式和过去分词）
+amputates	7	ˈæmpjʊˌteɪts	v. （用外科手术）截（肢等）( amputate的第三人称单数 ); 切断; 砍掉; 删除
 amputation	6	.æmpju'teiʃәn	n. 切断, 截肢术	[医] 切断术
 amputator	10	'æmpjuteitә	n. 施行切断手术者, 施行截肢手术者
 amputee	7	.æmpju'ti:	n. 被截肢者	[医] 切肢者
@@ -7210,7 +7210,7 @@ amr	9		abbr. 自动执息路由；美利坚公司美国航空公司；材料提�
 amri	10	'æmri	n. 阿姆里（巴基斯坦一城市）
 amrita	10	әm'ri:tә	n. 长生不老的仙露,甘露
 amritsar	9	,ʌm'ritsә(r)	阿姆利则[印度北部城市](锡克教圣地)
-ams	9		[计] 存取方法服务, 财务管理系统, 行政管理协会, 应用管理服务	应用管理系统, 应用绘图服务, 非对称多处理系统
+ams	2		[计] 存取方法服务, 财务管理系统, 行政管理协会, 应用管理服务	应用管理系统, 应用绘图服务, 非对称多处理系统
 amsterdam	4	.æmstә'dæm	n. 阿姆斯特丹(荷兰首都)
 amsterdams	10	ˈæmstəˈdæm	n. 阿姆斯特丹（荷兰首都）；阿姆斯特丹（美国纽约东部城市）
 amt	10	ɑ:mt	abbr. 数量, 总额（amount）
@@ -7220,7 +7220,7 @@ amtracs	10	'æmtræk	n. 水陆两用车
 amtrak	9	'æmtræk	abbr. 美国铁路公司（American track）
 amuck	10	ә'mʌk	adv. 狂乱地, 杀气腾腾地	a. 嗜杀的
 amulet	7	'æmjulit	n. 护身符
-amulets	10	ˈæmjəlɪts	n. 护身符( amulet的复数形式 )
+amulets	7	ˈæmjəlɪts	n. 护身符( amulet的复数形式 )	n. 护身符
 amundsen	9	'ɑ:mjndsən	Sea 阿蒙森海(南极洲的边缘海,在瑟斯顿岛同达尔特角之间,终年结冰)
 amuse	5	ә'mju:z	vt. 消遣, 娱乐, 使发笑
 amuse-bouche	10	əm'ju:zb'aʊʃ	n. <法>餐前点心，可口小吃
@@ -7229,8 +7229,8 @@ amused	4	ә'mju:zd	a. 愉快的, 被逗乐的
 amusedly	10	ә'mju:zidli	adv. 愉快地, 被逗乐地
 amusement	4	ә'mju:zmәnt	n. 兴味, 娱乐, 消遣	[法] 娱乐, 娱乐活动
 amusement park	4		公共游乐场
-amusements	10	ˌəˈmju:zmənts	n. 娱乐( amusement的复数形式 ); 乐趣; 娱乐活动; 文娱活动
-amuses	10	əˈmju:ziz	v. 使人发笑( amuse的第三人称单数 ); 逗乐; 使消遣; 娱乐
+amusements	4	ˌəˈmju:zmənts	n. 娱乐( amusement的复数形式 ); 乐趣; 娱乐活动; 文娱活动
+amuses	5	əˈmju:ziz	v. 使人发笑( amuse的第三人称单数 ); 逗乐; 使消遣; 娱乐
 amusing	4	ә'mju:ziŋ	a. 有趣的, 引人发笑的
 amusingly	8	ə'mju:zɪŋlɪ	adv. 有趣地, 好笑地
 amusive	10	ә'mju:ziv	a. 有趣的, 令人愉快的
@@ -7397,7 +7397,7 @@ anachlorhydria	10	,ænәklɔ:'haidriә	胃酸缺乏
 anacholia	10	,ænә'kәuliә	胆汁减少[缺乏]
 anachronic	10	,ænә'krɔnik	a. 时代错误的, 年代误植的, 落伍过时的
 anachronism	7	ә'nækrәnizәm	n. 时代错误, 不合潮流的人(物)	[法] 时代错误, 落伍的事物
-anachronisms	10	ə'nækrənɪzəmz	n. 时代错误( anachronism的复数形式 ); 不合时代的事, 过时的事或人
+anachronisms	7	ə'nækrənɪzəmz	n. 时代错误( anachronism的复数形式 ); 不合时代的事, 过时的事或人
 anachronistic	7	ә.nækrә'nistik	a. 时代错误的
 anachronistically	9		adv. anachronistic, anachronistical的变形
 anachronous	10	ә'nækrәnәs	a. 时代错误的, 年代错误的
@@ -7427,14 +7427,14 @@ anaerobion	10	,æneiә'rәubiɔn	嫌气的, 厌气生物, 厌氧菌
 anaesthesia	7	.ænis'θi:zjә	n. 麻木, 麻醉	[医] 感觉缺失, 麻木, 麻醉[法]
 anaesthesiology	10	'ænis,θi:zi'ɔlәdʒi	n. 麻醉学
 anaesthetic	5	.ænis'θetik	n. 麻醉剂, 麻药	a. 麻木的, 麻醉的
-anaesthetics	10	.ænis'θetiks	n. 麻醉学
+anaesthetics	5	.ænis'θetiks	n. 麻醉学
 anaesthetise	8	æ'ni:sθәtaiz,ә'nes-	v. 使麻醉
-anaesthetised	9	æ'ni:sθətaiz, ə'nes-	vt. 使麻醉
+anaesthetised	8	æ'ni:sθətaiz, ə'nes-	vt. 使麻醉
 anaesthetist	8	æ'ni:sθәtist	n. 麻醉师
-anaesthetists	10	əˈnesθɪtɪsts	n. 麻醉师( anaesthetist的复数形式 )
+anaesthetists	8	əˈnesθɪtɪsts	n. 麻醉师( anaesthetist的复数形式 )
 anaesthetization	10	æ,ni:sθiti'zeiʃәn	n. 麻醉, 麻木
 anaesthetize	8	ә'ni:sθәtaiz	vt. 使麻木, 使麻醉
-anaesthetized	10	ˈənesθɪˌtaɪzd	v. 使麻醉, 使麻木( anaesthetize的过去式和过去分词 )
+anaesthetized	8	ˈənesθɪˌtaɪzd	v. 使麻醉, 使麻木( anaesthetize的过去式和过去分词 )
 anaesthetizes	10	ˈənesθɪˌtaɪziz	v. 使麻醉, 使麻木( anaesthetize的第三人称单数 )
 anaesthetizing	10	'əni:sθətaɪzɪŋ	v. 使麻醉, 使麻木( anaesthetize的现在分词 )
 anagalactic	10	,ænә^ә'læktik	银河系外的
@@ -7458,7 +7458,7 @@ anagrammatic	10	,ænəɡrə'mætik	a. 改缀文字的；字谜的
 anagrammatical	10	,ænəɡrə'mætikəl	a. anagram的变形
 anagrammatically	10	,ænəɡrə'mætikəli	adv. anagram的变形
 anagrammatize	10	.ænә'græmәtaiz	vt. 变换字母顺序使成换音词
-anagrams	10	'ænəɡræmz	n. 由颠倒字母顺序而构成的字[短语]( anagram的复数形式 )
+anagrams	8	'ænəɡræmz	n. 由颠倒字母顺序而构成的字[短语]( anagram的复数形式 )
 anagraph	10	'ænә^rɑ:f	处方, 药方
 anaheim	10	'ænәhaim	n. 阿纳海姆（美国加利福尼亚州西南部城市）
 anaheims	10	'ænəhaim	阿纳海姆(美国加利福尼亚州西南部城市)
@@ -7474,7 +7474,7 @@ analepsia	10	,ænә'lepsiә	回苏, 苏醒, 兴奋
 analeptic	10	.ænә'leptik	a. 使强壮的	n. 强壮剂, 兴奋剂
 analgesia	8	.ænæl'dʒi:zjә	n. 止痛, 痛觉缺失	[医] 痛觉缺失, 无痛法, 止痛法
 analgesic	7	.ænæl'dʒi:zik	a. 止痛的, 痛觉缺失的	n. 止痛剂
-analgesics	10	ˌænəl'dʒi:zɪks	n. 止痛剂, 镇痛剂( analgesic的复数形式 )
+analgesics	7	ˌænəl'dʒi:zɪks	n. 止痛剂, 镇痛剂( analgesic的复数形式 )
 anally	10	-nəli	adv. 挑剔枝节地 ; 专注小事地
 analog	5	'ænәlɔ^	[计] 模拟
 analogic	10	,ænә'lɔdʒik	a. 相似的, 类推的, 比拟的	[计] 类推的, 相似的, 比拟的
@@ -7484,14 +7484,14 @@ analogise	10	ә'nælәdʒaiz	v. 以类推来说明, 类推
 analogism	10	ә'nælәdʒizm	n. 类比推理, 类比法
 analogist	10	ә'nælәdʒist	n. 类比推理者
 analogize	8	ә'nælәdʒaiz	vt. 对...作类比, 以类推来说明	vi. 作类比推理
-analogized	10	əˈnælədʒaizd	v. 以类推法表明或解释( analogize的过去式和过去分词 ); 类推
-analogizes	10	əˈnælədʒaiziz	v. 以类推法表明或解释( analogize的第三人称单数 ); 类推
-analogizing	10	əˈnælədʒaizɪŋ	v. 以类推法表明或解释( analogize的现在分词 ); 类推
+analogized	8	əˈnælədʒaizd	v. 以类推法表明或解释( analogize的过去式和过去分词 ); 类推
+analogizes	8	əˈnælədʒaiziz	v. 以类推法表明或解释( analogize的第三人称单数 ); 类推
+analogizing	8	əˈnælədʒaizɪŋ	v. 以类推法表明或解释( analogize的现在分词 ); 类推
 analogous	5	ә'nælәgәs	a. 类似的, 相似的	[医] 类似的, 类同的
 analogously	8	ə'næləgəsli	adv. 类似地；近似地
 analogousness	10	әˊnælәgәsnis	n. 类似;相似
 analogue	6	'ænәlɒg	n. 类似物, 相似情况	[医] 类似物, 同型物, 相似器官, 同功异质体
-analogues	10	'ænəlɒɡz	n. 相似物( analogue的复数形式 ); <化>类似物; 类比; <语>同源词
+analogues	6	'ænəlɒɡz	n. 相似物( analogue的复数形式 ); <化>类似物; 类比; <语>同源词
 analogy	4	ә'nælәdʒi	n. 相似, 类似	[计] 模拟
 analoids	10	ә'nælɔidz	试剂片
 analphabet	10	æn'ælfәbet	n. 文盲,没受过教育的人
@@ -7501,10 +7501,10 @@ analysable	9	'ænәlaizәbl	a. 可分析的, 可解析的, 可分解的
 analysand	9	ә'nælisænd	n. 接受精神分析的人	[医] 受精神分析者
 analyse	3	'ænәlaiz	vt. 分析, 细察, 分解	[经] 分析
 analyse away	3		把…分解掉
-analysed	9		v. 分析（analyse的过去分词）
+analysed	3		v. 分析（analyse的过去分词）	vt. 分析, 细察, 分解	[经] 分析
 analyser	7	'ænәlaizә	[机] 分析器, 检偏振器
 analyses	@analysis
-analysing	10	æ'nəlaɪzɪŋ	v. 分析, 分解, 解释( analyse的现在分词 )
+analysing	3	æ'nəlaɪzɪŋ	v. 分析, 分解, 解释( analyse的现在分词 )
 analysis	1	ә'nælәsis	n. 分析	[计] 分析机; 分析员; 分析; 分析程序
 analysis-based	10	əˈnæləsis beɪst	基于查询; 基于分析
 analyst	2	'ænәlist	n. 分析者, 精神分析学家	[化] 分析员; 化验员
@@ -7513,13 +7513,13 @@ analytic	6	.ænә'litik	a. 分析的, 善于分析的, 解析的	[医] 分析的
 analytical	4	.ænә'litikl	a. 分析的, 善于分析的, 解析的	[机] 分析的
 analytical index	4		分析指数
 analytically	7		[机] 分析上
-analytics	8	.ænә'litiks	n. 分析方法
+analytics	6	.ænә'litiks	n. 分析方法
 analyzable	10	'ænә,laizәbl	a. 可分析的
 analyze	3	'ænәlaiz	vt. 分析, 细察, 分解	[机] 分析
 analyzechart	10	ˊænәlaiztʃaːt	分析表
-analyzed	8		v. 检讨；分析（analyze的过去式和过去分词）
+analyzed	3		v. 检讨；分析（analyze的过去式和过去分词）
 analyzer	7	'ænәlaizә	n. 分析者, 分析器	[计] 分析器
-analyzes	10	ˈænəlaiziz	v. <美>分析( analyze的第三人称单数 ); 分解; 解释; 对…进行心理分析
+analyzes	3	ˈænəlaiziz	v. <美>分析( analyze的第三人称单数 ); 分解; 解释; 对…进行心理分析
 anamer	10	'ænæm	= Annam
 anamnesis	10	.ænæm'ni:sis	n. 回忆, 回想, 既往病历	[医] 记忆力, 既往症, 既往病史
 anamnestic	10	.ænæm'ni:stik	a. 记忆的, 回想的	[医] 记忆的, 既往症的
@@ -7563,7 +7563,7 @@ anarchical	9	æ'nɑ:kikәl	a. 无政府主义的, 不守法的	[法] 不守法�
 anarchism	8	'ænәkizәm	n. 无政府主义	[经] 无政府主义
 anarchist	6	'ænәkist	n. 无政府主义者	[法] 无政府主义者
 anarchistic	9	.ænә'kistik	a. 无政府主义的
-anarchists	10	ˈænəkists	n. 无政府主义者( anarchist的复数形式 )
+anarchists	6	ˈænəkists	n. 无政府主义者( anarchist的复数形式 )
 anarchy	6	'ænәki	n. 无政府状态, 政治混乱	[法] 混乱, 无秩序, 无政府状态
 anarthria	10	æ'nɑ:θriә	n. (因大脑受伤引起的)构音障碍
 anarthrous	10	æn'ɑ:θrәs	a. 不用冠词的, 无关节的	[医] 言语讷吃的, 口吃的, 音节不清的
@@ -7581,7 +7581,7 @@ anastrophe	10	ә'næstrәfi	n. [语]倒置法
 anastylosis	10	,ænəstai'ləusis	原物归位
 anatabine	10	,ænә'tæbain	新烟草碱, 安那他品, 2-[3-吡啶基]-1,2,3,6-四氢吡啶
 anathema	6	ә'næθәmә	n. 令人厌恶的人, 强烈的遣责, 诅咒, 咒逐, 革出教门
-anathemas	10	ə'næθəmə	n. 诅咒；革出教门；被诅咒者；令人厌恶的人
+anathemas	6	ə'næθəmə	n. 诅咒；革出教门；被诅咒者；令人厌恶的人
 anathematic	10	ə,næθə'mætik,-kəl	a. 厌恶的；憎恶的
 anathematical	10	ə,næθə'mætik;-kəl	a. 可憎的, 可恨的, 极其讨厌的, 令人十分厌恶的
 anathematise	10	ə'næθəməˌtaɪz	v. 诅咒, 咒
@@ -7596,10 +7596,10 @@ anatoly	8		n. (Anatoly)人名；(乌克、俄)阿纳托利
 anatomic	8	,ænә'tɔmik	a. 解剖的, 结构上的, 解剖学上的	[医] 解剖学的
 anatomical	6	.ænә'tɒmikl	a. 解剖的, 解剖学的, 构造上的	[医] 解剖学的
 anatomically	7		adv. 解剖, 结构上, 解剖学上
-anatomies	10	ə'nætəmɪ	n. 解剖；解剖学；剖析；骨骼
+anatomies	5	ə'nætəmɪ	n. 解剖；解剖学；剖析；骨骼
 anatomise	10	ә'nætәmaiz	v. 解剖, 解析
 anatomist	8	ә'nætәmist	n. 解剖学家	[医] 解剖学家
-anatomists	10	əˈnætəmists	n. 解剖学家, 剖析者( anatomist的复数形式 )
+anatomists	8	əˈnætəmists	n. 解剖学家, 剖析者( anatomist的复数形式 )
 anatomization	10	ə'nætəmaɪ'zeɪʃən	解剖	仔细分析（动词anatomize 的名词形式）
 anatomize	10	ә'nætәmaiz	vt. 解剖, 仔细分析	[医] 解剖
 anatomized	10	ə'nætəmaɪz	vt. 解剖；仔细分析
@@ -7616,10 +7616,10 @@ anc	4		abbr. 非洲民族会议（African National Council）
 ance	10	eins	n. 状态；性质；情况
 ancestor	4	'ænsestә	n. 祖先, 祖宗
 ancestor worship	4	ˈænsistə ˈwə:ʃip	敬奉祖先, 祭祖
-ancestors	10	'ænsestəz	n. 祖先( ancestor的复数形式 ); 祖宗; 原型; （动物的）原种
+ancestors	4	'ænsestəz	n. 祖先( ancestor的复数形式 ); 祖宗; 原型; （动物的）原种
 ancestral	5	æn'sestrәl	a. 祖先的, 祖传的	[法] 祖先的, 祖传的
 ancestress	9	'ænsestris	n. 女祖先	[法] 女性被继承人, 女性祖先
-ancestries	10	ˈænsistriz	n. 祖先, 世系( ancestry的复数形式 )
+ancestries	5	ˈænsistriz	n. 祖先, 世系( ancestry的复数形式 )
 ancestry	5	'ænsestri	n. 祖先, 世系, 名门出身
 anchithere	10	'æŋkiθiә	n. 化石马
 ancho	8	'ænkəʊ	n. 安蔻椒, 干波布拉诺椒
@@ -7629,12 +7629,12 @@ anchor ice	4		底冰
 anchor rope	4	ˈæŋkə rəup	锚索
 anchor-hold	10	'æŋkәhәjld	n. 锚抓地, 牢固
 anchorage	7	'æŋkәridʒ	n. 下锚, 锚地, 停泊税	[化] 固着; 固定; 锚定
-anchorages	10	ˈæŋkərɪdʒz	n. 抛锚( anchorage的复数形式 ); 停泊处; 停泊税; 固定物
+anchorages	7	ˈæŋkərɪdʒz	n. 抛锚( anchorage的复数形式 ); 停泊处; 停泊税; 固定物
 anchored	8		a. 固定的；抛锚的
 anchoress	10	'æŋkәris	n. 女隐士
 anchoret	10	'æŋkәret	n. 隐者, 隐士
 anchoretic	10	.æŋkә'retik	a. 隐士的, 隐居修道的
-anchoring	8		[机] 吊骨
+anchoring	4		[机] 吊骨
 anchorite	10	'æŋkәrait	n. 隐居修道者, 隐士
 anchoritic	10	,æŋkə'ritik	a. anchorite的变形
 anchoritically	10	'æŋkəli	adv. anchorite的变形
@@ -7644,11 +7644,11 @@ anchormanese	10	,æŋkәmæ'ni:s	n. 新闻节目主持人的语言风格(或用�
 anchorpeople	10	'æŋkә,pi:pl	[复]n.新闻节目主持人们
 anchorperson	10	'æŋkә,p\\\\:sən	n. 新闻节目主持人
 anchorpersons	10	'æŋkəpɜːs(ə)n	n. 新闻节目主持人
-anchors	10	ˈæŋkəz	n. 锚( anchor的名词复数 ); 给人安全感的物（或人）	v. 抛锚( anchor的第三人称单数 ); 担任（电视节目等的）主持人; （把…）系住, （使）固定
+anchors	4	ˈæŋkəz	n. 锚( anchor的名词复数 ); 给人安全感的物（或人）	v. 抛锚( anchor的第三人称单数 ); 担任（电视节目等的）主持人; （把…）系住, （使）固定
 anchorwoman	8	'æŋkə,wumən	n. 广播新闻的女主持人
 anchorwomen	10	'æŋkə,wumən	n. 广播新闻的女主持人
 anchovetta	10	,æntʃəu'vetə	n. 【鱼类】(产于美国太平洋沿岸的)秘鲁鳀(Cetengraulis mysticetus)
-anchovies	10	ˈæntʃəviz	n. 凤尾鱼( anchovy的复数形式 )
+anchovies	6	ˈæntʃəviz	n. 凤尾鱼( anchovy的复数形式 )	n. 凤尾鱼；鳀鱼
 anchovy	6	'æntʃәvi	n. 凤尾鱼；鳀鱼
 anchusa	10	æn'kju:zә	n. 〈植〉牛舌草
 anchylose	10	'æŋkilәuz	v. (=ankylose)使(关节)强硬,使(骨)长合,(因骨粘合而)变僵硬
@@ -7662,7 +7662,7 @@ ancient history	2	ˈeinʃənt ˈhistəri	n. 古代史, <口>刚刚发生但不�
 ancient monument	4	ˈeinʃənt ˈmɔnjumənt	古迹（尤指英国政府认为值得保存的古代建筑物）
 anciently	9	'einʃәntli	adv. 以往, 古代
 ancientry	10	'einʃәntri	n. 古代, 古旧, 古风
-ancients	10	'eɪnʃənts	n. 古代的( ancient的复数形式 ); 古老的; 年老的; 老式的
+ancients	2	'eɪnʃənts	n. 古代的( ancient的复数形式 ); 古老的; 年老的; 老式的
 ancilla	10	æn'silә	n. 附属物, 女仆人
 ancillary	6	æn'silәri	a. 从属的, 辅助的, 副的	[经] 辅助的, 附属的, 助手
 ancipital	10	æn'sipitl	a. 剑形的
@@ -7700,7 +7700,7 @@ andalucia	9		n. (Andalucia)人名；(西)安达卢西亚
 andalusia	8	.ændә'lu:zjә	n. 安达卢西亚(西班牙地名)
 andalusian	8	,ændә'lu:ziәn	安达卢西亚语, 安达卢西亚人, 安达卢西亚鸡
 andante	9	æn'dænti	n. 行板, 行板乐曲	a. 徐缓的	adv. 徐缓地
-andantes	10	ænˈdæntiz	n. 行板, 缓慢的曲子( andante的复数形式 )
+andantes	9	ænˈdæntiz	n. 行板, 缓慢的曲子( andante的复数形式 )
 andantino	10	,ændæn'ti:nәu	n. <意>[音乐]小行板,微急的节拍或曲子	a. 微急的	adv. 微急地
 ande	7		n. 安德（人名）
 andean	6	'ændiәn, æn'di:әn	a. 安第斯山脉的
@@ -7753,7 +7753,7 @@ androgynous	7	æn'drɒdʒinәs	a. 雌雄同体的, 雌雄同序的, 两性畸形
 androgyny	8	æn'drɔdʒini	[医] 两性畸形, 雌雄同体性, 男子女化(男性假两性畸形)
 android	7	'ændrɒid	n. 机器人	[医] 男性样的
 androides	10	æn'drɔidiz	n. =android
-androids	10	ˈændrɔidz	n. 机器人( android的复数形式 ); Google开发的基于Linux平台的开源手机操作系统
+androids	7	ˈændrɔidz	n. 机器人( android的复数形式 ); Google开发的基于Linux平台的开源手机操作系统
 androlepsis	10	,ændrә'lepsis	[希]受孕
 andrology	10	æn'drɒlәdʒi	n. 男科学
 andromeda	9	æn'drɒmidә	n. 安德洛墨达(希腊神话中埃塞俄比亚的公主), 仙女座
@@ -7801,7 +7801,7 @@ anemometric	10	.ænәmәu'metri:k	a. 测定风速风向的, 风速计的
 anemometrical	10	,æniməu'metrik;-kəl	a. 【气象学】风速计的, 风速记录仪的；测定风速风向的
 anemometry	10	.æni'mɒmitri	n. 风速风向测定法	[化] 测速法
 anemone	7	ә'nemәni	n. 银莲花, 海葵	[医] 银莲花属(毛莨科)
-anemones	10	əˈneməniz	n. 银莲花( anemone的复数形式 ); 海葵
+anemones	7	əˈneməniz	n. 银莲花( anemone的复数形式 ); 海葵
 anemophilous	10	.æni'mɒfilәs	a. 风媒的	[医] 风媒的
 anemophily	10	,æni'mɔfili	n. 风媒传粉
 anemorumbometer	10	,ænimәurʌm'bɔmitә	风向风速表
@@ -7821,9 +7821,9 @@ anesthetist	8	æ'ni:sθәtist	n. 麻醉师	[医] 麻醉师
 anesthetists	10	ə'ni:sθətɪsts	n. 麻醉师( anesthetist的复数形式 )
 anesthetization	10	,ænәsθeti'zeiʃәn	n. 麻醉, 麻木	[医] 麻醉法
 anesthetize	8	æ'ni:sθәtaiz	vt. 使麻木, 使麻醉	[医] 使麻醉
-anesthetized	9	æ'niːsθətaɪz	vt. 使麻醉（anaesthetize）；使麻痹
-anesthetizes	10	ˈənesθɪˌtaɪziz	v. 使麻醉, 使麻木( anesthetize的第三人称单数 )
-anesthetizing	10	'əni:sθətaɪzɪŋ	v. 使麻醉, 使麻木( anesthetize的现在分词 )
+anesthetized	8	æ'niːsθətaɪz	vt. 使麻醉（anaesthetize）；使麻痹
+anesthetizes	8	ˈənesθɪˌtaɪziz	v. 使麻醉, 使麻木( anesthetize的第三人称单数 )
+anesthetizing	8	'əni:sθətaɪzɪŋ	v. 使麻醉, 使麻木( anesthetize的现在分词 )
 anetodermia	10	,ænitә'dә:miә	皮肤松垂
 aneuploid	10	'ænjjplɔid	a. 非整倍的
 aneurin	8	ә'naiәrin	[医] 硫胺, 维生素B-1
@@ -7874,15 +7874,15 @@ angelologic	10	,eindʒәlә'lɔdʒik	a. 天使学的
 angelological	10	,eindʒәlә'əɔdʒikəl	a. 天使学的
 angelology	10	eindʒә'lɒlәdʒi	n. 天使学
 angelophany	10	,eindʒә'lɔfәni	n. 天使显现
-angels	10	'eindʒәls	n. 天使投资人；天使（angel的复数形式）
+angels	3	'eindʒәls	n. 天使投资人；天使（angel的复数形式）	n. 天使, 守护神, 善人
 angelus	9	'ændʒilәs	n. 奉告祈祷, 奉告祈祷钟
 anger	3	'æŋgә	n. 忿怒	vt. 激怒, 使发怒	vi. 发怒
 anger-in	10	ˈæŋɡə in	内在的发怒
 anger-out	10	ˈæŋɡə aut	外显的发怒
-angered	9		生气
-angering	10	'æŋgə	n. 怒, 愤怒；忿怒	vt. 使发怒, 激怒；恼火	vi. 发怒；恼火	n. (Anger)人名；(罗)安杰尔；(法)安热；(德、捷、瑞典)安格尔
+angered	3		生气
+angering	3	'æŋgə	n. 怒, 愤怒；忿怒	vt. 使发怒, 激怒；恼火	vi. 发怒；恼火	n. (Anger)人名；(罗)安杰尔；(法)安热；(德、捷、瑞典)安格尔
 angerly	10	'æŋɡəli	adv. 愤怒地
-angers	10	'ændʒәz	v. 激怒（anger的三单形式）
+angers	3	'ændʒәz	v. 激怒（anger的三单形式）
 angevin	8	'ændʒivin	n. 昔时法国安如省人；安如望族一员	a. 昔时法国安如省的；昔时安如望族的
 angevine	10	'ændʒivin	a. [法语]；(法国旧)安茹省的	n. 安茹省人；金雀花王朝一员
 angialgia	10	,ændʒi'ældʒiә	血管痛
@@ -7919,14 +7919,14 @@ angle	3	'æŋgl	n. 角, 角度, 角落	vi. 钓鱼, 谋取, 博取, 斜向移动,
 angle of extinction	4	ˈæŋɡl ɔv ɪkˈstɪŋkʃən	消光角
 angle shot	3	ˈæŋɡl ʃɔt	角度拍摄, 斜侧面照片; 换角度镜头
 angle with	3		用…作诱饵
-angled	6	'æŋ^ld	a. 有角的, 成角度的
+angled	3	'æŋ^ld	a. 有角的, 成角度的
 angledozer	10	'æŋgldәuzә	n. 侧铲推土机	[机] 斜铲推土机
 anglepod	10	'æŋ^lpɔd	n. 角荚植物
 anglepoise	9	'æŋɡl,pɔiz	n. [商标]安格泡(可任意调换位置的灯)
 angler	4	'æŋ^lә	n. 钓鱼, 攫取, 追逐
 anglerfish	10	'ængləfɪʃ	n. 琵琶鱼, 华脐鱼
-anglers	10	ˈæŋɡləz	n. 垂钓者( angler的复数形式 )
-angles	10	'æŋɡlz	n. 角度（angle的复数）
+anglers	4	ˈæŋɡləz	n. 垂钓者( angler的复数形式 )	n. 钓鱼, 攫取, 追逐
+angles	3	'æŋɡlz	n. 角度（angle的复数）	n. 角, 角度, 角落	vi. 钓鱼, 谋取, 博取, 斜向移动, 转变角度	vt. 使转动角度, 在...钓鱼, 获取
 anglesey	7	'æŋgəlsi:	n. 安格尔西岛（英国威尔士西北部一岛）
 anglet	10	'æŋʃlit	白色花边带
 anglewing	10	æŋɡə'lu:ɪŋ	n. 一种翼前有凹痕的蝴蝶
@@ -7940,11 +7940,11 @@ anglicise	9	'æŋglisaiz	vt. 使英国化, 使英语化
 anglicised	9		a. 英国化的	v. 使…英国化；使…英语化（anglicise的过去分词）
 anglicize	9	'æŋglisaiz	vt. 使英国化, 使英语化	[计] 英语化
 anglicized	9		英语化
-anglicizes	10	ˈæŋglɪˌsaɪziz	v. （在风格等方面）使英国化( anglicize的第三人称单数 ); 使程序语言英语化
-anglicizing	10	'æŋɡlisaiz	vt. 使英语化；使英国化	vi. 英语化；英国化
+anglicizes	9	ˈæŋglɪˌsaɪziz	v. （在风格等方面）使英国化( anglicize的第三人称单数 ); 使程序语言英语化
+anglicizing	9	'æŋɡlisaiz	vt. 使英语化；使英国化	vi. 英语化；英国化
 anglified	10	'æŋɡlifai	vt. 使英语化；使英国化
 anglifying	10	'æŋɡlifai	vt. 使英语化；使英国化
-angling	6	'æŋgliŋ	n. 钓鱼, 钓鱼术
+angling	3	'æŋgliŋ	n. 钓鱼, 钓鱼术
 anglo	6	'æŋ^lәj	n. 英国人
 anglo-australian	10	'æŋɡləuɔ:'streiliən	n. 澳洲的英国侨民	adj. 英澳两国人的；英澳两国的
 anglo-canadian	10	'æŋɡləukə'neidiən	a. 英加的；英加两国间的；英国和加拿大的；英裔加拿大人的	n. 英裔加拿大人
@@ -7965,7 +7965,7 @@ angry	2	'æŋgri	a. 生气的, 愤怒的
 angry about	2		对…感到愤怒,因…而生气
 angry red	2		鲜红
 angry wind	2		烈风
-angry wound	3		发炎的伤口
+angry wound	2		发炎的伤口
 angst	6	æŋst	n. 焦虑, 疑惧	[医] 恐怖
 angstrom	8	'æŋstrәm	n. 埃	[医] 埃
 anguiform	10	æŋɡwi,fɔ:m	a. 形状或动作像蛇的
@@ -7975,9 +7975,9 @@ anguilliform	10	æŋ'ɡwilə,fɔ:m	a. 鳗状的
 anguine	10	'æŋgwin	a. 蛇的, 似蛇的
 anguiped	10	'æŋ^wiped	a. 有蛇状足的
 anguish	5	'æŋgwiʃ	n. 剧痛, 痛苦	vt. 使极痛苦	vi. 感到痛苦
-anguished	6	'æŋgwiʃt	a. 极度痛苦的
-anguishes	10	ˈæŋɡwiʃiz	v. （尤指心理上的）极度的痛苦( anguish的第三人称单数 )
-anguishing	9	'æŋgwɪʃ	n. 痛苦；苦恼	vt. 使极度痛苦	vi. 感到极度的痛苦
+anguished	5	'æŋgwiʃt	a. 极度痛苦的
+anguishes	5	ˈæŋɡwiʃiz	v. （尤指心理上的）极度的痛苦( anguish的第三人称单数 )
+anguishing	5	'æŋgwɪʃ	n. 痛苦；苦恼	vt. 使极度痛苦	vi. 感到极度的痛苦
 angular	5	'æŋgjulә	a. 有角的, 消瘦的, 有尖角的, 生硬的	[医] 角的, 角形的
 angularity	9	æŋgju'læriti	n. 有角, 角状, 生硬	[机] 倾斜度
 angulate	10	'æŋgjuleit	a. 有角的	vt. 使有棱角
@@ -8052,24 +8052,24 @@ animality	9	,æni'mæliti	n. 兽性	[医] 动物性
 animalization	10	,ænimәlai'zeiʃәn	n. 动物化, 兽性化
 animalize	10	'ænimәlaiz	vt. 使动物化
 animalized	10	'ænɪm(ə)laɪz	vt. 使动物化；激起…的兽欲
-animals	8		n. 动物, 动物世界；牲畜（animal的复数形式）
+animals	1		n. 动物, 动物世界；牲畜（animal的复数形式）
 animate	6	'ænimeit	vt. 使有生气, 赋予生命	a. 有生命的, 有生气的
 animated	4	'ænimeitid	a. 活生生的, 能活动的, 活泼的, 欢快的
 animated cartoon	4	ˈænəˌmeɪtɪd kɑ:ˈtu:n	卡通片, 动画片
 animated drawing	4		动画
 animatedly	8		adv. 精力旺盛地；活生生地
 animateness	10	'ænimətnis	n. animate的变形
-animates	10	ˈænəˌmeɪts	v. 使有生气( animate的第三人称单数 ); 驱动; 使栩栩如生地动作; 赋予…以生命
+animates	6	ˈænəˌmeɪts	v. 使有生气( animate的第三人称单数 ); 驱动; 使栩栩如生地动作; 赋予…以生命
 animateur	10	,ɑ:nimɑ:'t\\\\:r	<法>n.发起人,倡导者[字面意义：animator]
 animatic	10	.æni'mætik	n. 样片；[广告]有声动画系列广告
-animating	8		a. 有生气的；启发的
+animating	6		a. 有生气的；启发的
 animation	5	.æni'meiʃәn	n. 活泼, 生气, 激励, 卡通制作	[计] 动画
-animations	10	ˌænəˈmeɪʃənz	n. 生气( animation的复数形式 ); 兴奋; 动画片; （指电影、录像、电脑游戏的）动画制作
+animations	5	ˌænəˈmeɪʃənz	n. 生气( animation的复数形式 ); 兴奋; 动画片; （指电影、录像、电脑游戏的）动画制作
 animatism	10	'ænimәtizәm	n. 万物有灵论	[医] 泛灵论
 animative	10	'ænimeitiv	a. 使有生气的；令人鼓舞的
 animato	10	,æni'mɑ:tәj	a. 活跃的, 有精神而快速的	adv. 活跃地
 animator	7	'ænimeitә	n. 赋与生气者, 鼓舞者, 漫画制作者
-animators	10	'ænɪmeɪtəz	n. 动画片绘制者( animator的复数形式 )
+animators	7	'ænɪmeɪtəz	n. 动画片绘制者( animator的复数形式 )
 animatronic	9		电子动物的
 animatronics	9	,ænimə'trɔniks	n. 电子动画学
 anime	8	'ænimei	[医] 硬树脂
@@ -8077,8 +8077,8 @@ animikite	10	ә'nimi,kait	铅银砷镍矿, 锑银矿, 雷弯矿
 animism	9	'ænimizәm	n. 万物有灵论	[医] 灵气说, 泛灵论
 animist	9	'ænimist	n. 万物有灵论者
 animistic	9	æni'mistik	a. 万物有灵论的
-animists	10	'ænimist	n. 万物有灵论者
-animosities	10	,ænɪ'mɒsɪtɪ	n. 憎恶, 仇恨, 敌意
+animists	9	'ænimist	n. 万物有灵论者
+animosities	6	,ænɪ'mɒsɪtɪ	n. 憎恶, 仇恨, 敌意
 animosity	6	.æni'mɒsiti	n. 仇恨, 憎恶, 敌意
 animus	7	'ænimәs	n. 基本态度, 敌意, 意向	[医] 男性意象(精神分析用词)
 anion	8	'ænaiәn	n. 阴离子	[化] 阴离子
@@ -8123,9 +8123,9 @@ anklebone	10	'æŋklbәun	n. 距骨
 anklebones	10	'æŋklbəʊn	n. 踝骨
 ankled	10	'æŋk(ə)l	n. 踝关节, 踝
 ankledeep	10	ɒŋkl'di:p	深及踝部的
-ankles	10	ˈæŋklz	n. 踝, 踝关节( ankle的复数形式 )
+ankles	3	ˈæŋklz	n. 踝, 踝关节( ankle的复数形式 )	n. 踝	[医] 踝, 踝关节
 anklet	8	'æŋklit	n. 短袜, 脚镯, 脚镣
-anklets	10	'æŋklit	n. 短袜；脚镣（anklet的复数）
+anklets	8	'æŋklit	n. 短袜；脚镣（anklet的复数）	n. 短袜, 脚镯, 脚镣
 ankus	10	'æŋkәs	n. (印度的)驯象刺棒
 ankylosaur	10	'æŋkәlәu,sɔ:	n. (白垩纪的古生物)甲龙(因披甲而有"爬行坦克" 之称)
 ankylosaurus	10	'æŋkiləu,sɔ:rəs	n. 甲龙；甲龙属；背甲龙
@@ -8144,7 +8144,7 @@ annal	7	'ænәl	n. 记录；编年史
 annaler	10	'æn(ə)l	n. [古语]记录，(编年史、年鉴或地方志中的)专项记事；年鉴
 annalist	10	'ænәlist	n. 编年史作者
 annalistic	10	,ænә'listik	a. 编年史的
-annals	8	'ænәlz	n. 编年史, 活动年报, 历史
+annals	7	'ænәlz	n. 编年史, 活动年报, 历史
 annamese	8	.ænә'mi:z	a. 安南的, 安南人的, 安南语的	n. 安南人, 安南语
 annamite	10	'ænəmait	a. = Annamese	n. (一个)安南人；安南语
 annan	8	ˈænən]	安南（人名）
@@ -8155,8 +8155,8 @@ annates	10	'æneits	n. (天主教)担任教职第一年的收入(须献予教皇
 anne	3	æn	n. 安妮（女子名）
 anne frank	3		n. 安妮.傅兰克
 anneal	8	ә'ni:l	vt. 使退火	[医] 退火, 炼韧
-annealing	9	æ'ni:liŋ	[计] 调整, 退火	[医] 退火, 炼韧
-anneals	10	əˈni:lz	v. 退火( anneal的第三人称单数 ); 焖火; 锻炼; 磨炼（意志）
+annealing	8	æ'ni:liŋ	[计] 调整, 退火	[医] 退火, 炼韧
+anneals	8	əˈni:lz	v. 退火( anneal的第三人称单数 ); 焖火; 锻炼; 磨炼（意志）
 annectent	10	ә'nektәnt	a. 连接两物的,[生](种间)连接的
 annelid	10	'ænәlid	n. 环节动物	[医] 环节动物
 annelidan	10	ә'nelidәn	a. 环节动物的
@@ -8167,9 +8167,9 @@ annex	6	ә'neks	n. 附加物, 附属建筑物	vt. 附加, 盖(印), 并吞
 annexable	10	әˊneksәbl	a. 可合并[附加] 的
 annexation	6	ænek'seiʃәn	n. 合并, 附加, 附加物	[法] 兼并, 侵吞, 附加物
 annexe	7	'æneks	n. 附加物, 附属建筑
-annexed	9		[法] 附加的, 附属的
-annexes	10	əˈneksiz	n. 并吞( annex的名词复数 ); 兼并; 强占; 并吞（国家、地区等）; 附加物	v. 并吞( annex的第三人称单数 ); 兼并; 强占; 并吞（国家、地区等）
-annexing	10	æˈnɛks; (for n.)ˈænɛks	vt. 附加；获得；并吞	n. 附加物；附属建筑物
+annexed	6		[法] 附加的, 附属的
+annexes	6	əˈneksiz	n. 并吞( annex的名词复数 ); 兼并; 强占; 并吞（国家、地区等）; 附加物	v. 并吞( annex的第三人称单数 ); 兼并; 强占; 并吞（国家、地区等）
+annexing	6	æˈnɛks; (for n.)ˈænɛks	vt. 附加；获得；并吞	n. 附加物；附属建筑物
 annexment	10	ә'neksmәnt	n. (=annexation)附加物
 annexure	10	ә'nekʃә(r)	n. <主英>附加物,附录
 annicut	10	'ænikʌt	n. (印度南方为灌溉而筑的)水坝
@@ -8179,8 +8179,8 @@ annies	10	'æni	n. 安妮（女子名）
 annihilability	10	ә,naiәlә'bilәti	n. 可消灭, 可毁坏
 annihilable	10	ә'naiәlәbl	a. 可消灭的, 可毁坏的
 annihilate	6	ә'naiәleit	vt. 消灭, 废止
-annihilated	10	ə'naiəleitid	a. 废止的	v. 废止（annihilate的过去分词）
-annihilates	10	əˈnaɪəˌleɪts	n. （彻底）消灭( annihilate的名词复数 ); 使无效; 废止; 彻底击溃	v. （彻底）消灭( annihilate的第三人称单数 ); 使无效; 废止; 彻底击溃
+annihilated	6	ə'naiəleitid	a. 废止的	v. 废止（annihilate的过去分词）
+annihilates	6	əˈnaɪəˌleɪts	n. （彻底）消灭( annihilate的名词复数 ); 使无效; 废止; 彻底击溃	v. （彻底）消灭( annihilate的第三人称单数 ); 使无效; 废止; 彻底击溃
 annihilation	6	ә.naiә'leiʃәn	n. 歼灭, 湮灭	[化] 消灭; 湮灭; 湮灭
 annihilative	10	ə'naiə,leitiv	a. 有消灭能力的
 annihilator	10	ә'naiәleitә	n. 歼灭者	[计] 消除器
@@ -8190,7 +8190,7 @@ annomination	10	,ænәumi'neiʃәn	类语重叠
 annona	10	ə'nəunə	n. 番荔枝属；粮食供给
 annotate	7	'ænәuteit	v. 作注解, 注释	[计] 注释
 annotated	7	'ænә.teitid	a. 有注释的；带注解的
-annotates	10	ˈænəʊˌteɪts	v. 注解, 注释( annotate的第三人称单数 )
+annotates	7	ˈænəʊˌteɪts	v. 注解, 注释( annotate的第三人称单数 )
 annotation	7	ænәu'teiʃәn	n. 注解, 评注
 annotator	10	'ænәuteitә	n. 注解者
 annotators	10	'ænəuteitə	n. 注解者
@@ -8198,20 +8198,20 @@ annotatory	10	'ænə,teitəri	a. annotate的变形
 annotinous	10	ə'nɔtinəs, æ'nɔt-	a. 已生长一年的
 announce	1	ә'nauns	vt. 宣布, 声称, 显示, 预告	vi. 当报幕员, 宣布参加竞选
 announce for	1		宣布参加…竞选;宣布支持…
-announced	7		宣布的
+announced	1		宣布的
 announcement	3	ә'naunsmәnt	n. 公告, 发表, 告知	[经] 通告, 布告, 公告
 announcer	5	ә'naunsә	n. 节目报告员, 宣告者
 announcerbooth	10	-,bu:ð	广播(员)室
-announcers	10	ə'naʊnsəz	n. 宣告者( announcer的复数形式 ); 播音员; （戏剧的）报幕员; （比赛的）解说员
-announces	10	əˈnaunsiz	v. 宣布, 宣告, 发表( announce的第三人称单数 ); （尤指通过广播）通知; 通报…到达; 声称
+announcers	5	ə'naʊnsəz	n. 宣告者( announcer的复数形式 ); 播音员; （戏剧的）报幕员; （比赛的）解说员
+announces	1	əˈnaunsiz	v. 宣布, 宣告, 发表( announce的第三人称单数 ); （尤指通过广播）通知; 通报…到达; 声称
 annouuncer	10	әˊnsunsә	n. 广菠员
 annoy	5	ә'nɒi	vt. 使恼怒, 骚扰
 annoyance	5	ә'nɒiәns	n. 烦恼, 打扰, 可厌之事	[法] 使人烦恼的事物, 麻烦事, 讨厌物
-annoyances	10	əˈnɔɪənsiz	n. 恼怒( annoyance的复数形式 ); 烦恼; 打扰; 使人烦恼的事
+annoyances	5	əˈnɔɪənsiz	n. 恼怒( annoyance的复数形式 ); 烦恼; 打扰; 使人烦恼的事
 annoyed	5		a. 恼怒的；烦闷的
 annoying	5	ә'nɒiiŋ	a. 恼人的, 讨厌的
 annoyingly	8	ә'nɒiiŋli	adv. 恼人地, 讨厌地
-annoys	10	əˈnɔiz	v. 打扰( annoy的第三人称单数 ); 干扰; 使烦恼; 使恼怒
+annoys	5	əˈnɔiz	v. 打扰( annoy的第三人称单数 ); 干扰; 使烦恼; 使恼怒
 annual	2	'ænjuәl	n. 年刊, 年报	a. 每年的, 一年一次的, 全年的, 一年生的
 annual contract	2		n. 一年期契约
 annual turnover	3	ˈænjuəl ˈtə:nˌəuvə	年营业额
@@ -8234,11 +8234,11 @@ annule	10	'ænju:l	环带
 annulet	10	'ænjulet	n. 小环	[机] 轮状平缘
 annuli	10	'ænjulai	n. 轮, 环形
 annullable	10	ə'nʌləbl	a. 可废止的；取消的
-annulled	10	ə'nʌld	vt. 取销（废除）
+annulled	7	ə'nʌld	vt. 取销（废除）
 annulment	7	ә'nʌlmәnt	n. 废除, 取消	[法] 废止, 废除, 取消
 annuloid	10	'ænjulɔid	a. 环状的
 annulose	10	'ænjulәus	a. 有环的	[医] 有环的
-annuls	10	əˈnʌlz	v. 宣告无效( annul的第三人称单数 ); 取消; 使消失; 抹去
+annuls	7	əˈnʌlz	v. 宣告无效( annul的第三人称单数 ); 取消; 使消失; 抹去
 annulus	9	'ænjulәs	n. 环, 环形物, 体环	[化] 环形缝; 环隙
 annums	10	'ænəm	n. （拉）年，岁
 annunciate	10	ә'nʌnʃieit	vt. 宣布, 通告
@@ -8257,7 +8257,7 @@ anochlesia	10	,ænә'li:ziә	心神稳定
 anociassociation	10	ә'nәjsiә,sәjsi'eiʃən	n. 创伤性联合反应防止法, 外科休克防止法
 anociated	10	ә'nәusieitid	防止创伤性休克的
 anode	8	'ænәud	n. 阳极	[化] 阳极; 正极
-anodes	10	ˈænˌəʊdz	n. 阳极( anode的复数形式 )
+anodes	8	ˈænˌəʊdz	n. 阳极( anode的复数形式 )	n. 阳极	[化] 阳极; 正极
 anodic	10	ә'nɔdik	a. 阳极, 正极	[计] 阳极
 anodise	10	'ænədaɪs	vi. 对…阳极化处理
 anodized	8		a. 受过阳极化处理的
@@ -8273,11 +8273,11 @@ anoestrous	10	æn'i:strəs	a. 【动物学】不动情期的,动情间期的[亦
 anoestrum	10	æn'estrәm	(=anestrus)[动]非发情期间
 anoestrus	10	ə'nəʊstrəs	不动情期; 非求偶期
 anoint	6	ә'nɒint	vt. 涂油, 施以涂油礼	[医] 涂油膏
-anointed	8		基督, 救世主
+anointed	6		基督, 救世主
 anointest	10	ə'nɒɪnt	vt. (用油、油膏、油类物、药膏、液体等)涂, 抹, 搽；擦；润；在…上擦油(with):；献身(上帝), 侍奉(神灵)
-anointing	9		n. 受膏	v. 涂；擦（anoint的ing形式）
+anointing	6		n. 受膏	v. 涂；擦（anoint的ing形式）
 anointment	9		涂油礼
-anoints	10	əˈnɔɪnts	v. 用油软膏涂抹( anoint的第三人称单数 ); （宗教仪式上）抹油使神圣化; （如奉圣意般地）选定; 指定
+anoints	6	əˈnɔɪnts	v. 用油软膏涂抹( anoint的第三人称单数 ); （宗教仪式上）抹油使神圣化; （如奉圣意般地）选定; 指定
 anole	9	ə'nəuli	n. 变色龙
 anomalism	10	ә'nɔmә,lizәm	n. 变态,反常,畸形物
 anomalist	10	ə'nɔməlist	n. 【语言学】(否定语言自然产生的)应由人定论者[参较 analogist]
@@ -8308,7 +8308,7 @@ anophorite	10	'ænәfә,rait	钠钛闪石
 anopisthograph	10	,ænә'pisә^rɑ:f	n. 单面有字的书(手稿)
 anopla	10	'ænəplə	n. 无刺纲, 无针纲
 anorak	6	'ɑ:nәrɑ:k	n. 风雪短大衣, 带风帽的厚茄克
-anoraks	10	ˈænəræks	n. 皮猴( anorak的复数形式 ); 带风帽的厚夹克
+anoraks	6	ˈænəræks	n. 皮猴( anorak的复数形式 ); 带风帽的厚夹克
 anorectal	9		[医] 肛门直肠的
 anorectics	10	,ænə'rektɪk	adj. 厌食的，食欲缺乏的
 anorectum	10	,einә'rektәm	肛门直肠(部)
@@ -8360,11 +8360,11 @@ answer to	1		与…一致,符合;因…而起作用
 answer up	1		迅速回答
 answerability	10	,ɑːnsərə'bɪlətɪ	负责任
 answerable	6	'ɑ:nsәrәbl	a. 有责任的, 可回答的	[法] 应负责任的, 可驳斥的, 可答覆的
-answered	9		v. 回答；回复（answer的过去式）
+answered	1		v. 回答；回复（answer的过去式）	n. 答案, 回答, 回报, 答辩	vt. 回答, 反驳, 适应, 响应, 符合	vi. 回答, 答应, 负责, 符合, 成功
 answerer	10	'ɑ:nsәrә	n. 回答者, 解答者, 答辩者	[法] 回答者, 答辩者
-answering	4		[计] 应答
-answering machine	4	'ɑ:nsəriŋ	答录机, 录音电话
-answering service	4	ˈɑ:nsərɪŋ ˈsɜːvɪs	营利性的代客接听电话服务所
+answering	1		[计] 应答
+answering machine	1	'ɑ:nsəriŋ	答录机, 录音电话
+answering service	1	ˈɑ:nsərɪŋ ˈsɜːvɪs	营利性的代客接听电话服务所
 answerphone	8	'ænsɚ'fon	n. 电话答录机
 ant	4	ænt	n. 蚂蚁
 ant bear	4		大食蚁兽
@@ -8384,11 +8384,11 @@ antagonist	6	æn'tægәnist	n. 敌手, 对手	[化] 对抗物; 拮抗物; 反协
 antagonistic	6	æn.tægә'nistik	a. 对抗的, 敌对的	[化] 拮抗药
 antagonistical	10	æn,tæ^ә'nistikәl	a. 对抗(性)的, 有反作用的, 敌对(性)的
 antagonistically	10	ænˌtæɡə'nɪstɪklɪ	adv. 敌对地, 对抗性地
-antagonists	10	æn'tæɡənɪsts	n. 对立[对抗] 者, 对手, 敌手( antagonist的复数形式 ); <解>对抗肌; <药>对抗药
+antagonists	6	æn'tæɡənɪsts	n. 对立[对抗] 者, 对手, 敌手( antagonist的复数形式 ); <解>对抗肌; <药>对抗药
 antagonize	7	æn'tægәnaiz	vt. 使对抗, 使敌对, 反对	vi. 引起反抗
-antagonized	10	æn'tæɡənaiz	vt. 使…敌对；使…对抗；对…起反作用	vi. 引起反抗
-antagonizes	10	ænˈtægəˌnaɪziz	v. 使成为敌人( antagonize的第三人称单数 ); 引起…敌对[对抗]; 对…起反作用; 中和
-antagonizing	10	ænˈtægəˌnaɪzɪŋ	v. 使成为敌人( antagonize的现在分词 ); 引起…敌对[对抗]; 对…起反作用; 中和
+antagonized	7	æn'tæɡənaiz	vt. 使…敌对；使…对抗；对…起反作用	vi. 引起反抗
+antagonizes	7	ænˈtægəˌnaɪziz	v. 使成为敌人( antagonize的第三人称单数 ); 引起…敌对[对抗]; 对…起反作用; 中和
+antagonizing	7	ænˈtægəˌnaɪzɪŋ	v. 使成为敌人( antagonize的现在分词 ); 引起…敌对[对抗]; 对…起反作用; 中和
 antalgic	10	æn'tældʒik	n. 镇痛剂	a. 止痛的, 镇痛的
 antalkali	10	ænt'ælkәlai	n. 解碱药, 抗碱剂
 antalkaline	10	ænt'ælkәlain	a. 解碱的,抗碱的
@@ -8414,21 +8414,21 @@ antecedes	10	ˌæntiˈsi:dz	v. 先前, 先行( antecede的第三人称单数 )
 anteceding	10	ˌæntiˈsi:dɪŋ	v. 先前, 先行( antecede的现在分词 )
 antecessor	10	,ænti'sesә	n. 先行者, 先驱者	[法] 地产的故主, 祖先, 发起人
 antechamber	8	'ænti.tʃeimbә	n. 前厅, 候见室	[机] 对燃室
-antechambers	10	ˈæntitʃeimbəz	n. 前厅( antechamber的复数形式 )
+antechambers	8	ˈæntitʃeimbəz	n. 前厅( antechamber的复数形式 )
 antechapel	10	'ænti.tʃæpl	n. 教堂的门厅
 antechoir	10	'æntikwaiә(r)	n. 教堂唱诗班座席入口处
 antedate	9	'ænti,deit	vt. 先于, 前于	[经] 提前日期(比实际毋早的日期)
-antedates	10	ˈæntɪˌdeɪts	v. （在历史上）比…为早( antedate的第三人称单数 ); 先于; 早于; （在信、支票等上）填写比实际日期早的日期
+antedates	9	ˈæntɪˌdeɪts	v. （在历史上）比…为早( antedate的第三人称单数 ); 先于; 早于; （在信、支票等上）填写比实际日期早的日期
 antediluvial	10	,æntidi'lu:viәl	[地质]前洪积世
 antediluvian	9	.æntidi'lu:viәn	a. 大洪水前的, 陈旧的, 过时的	n. 大洪水以前的人, 老迈的人
-anteed	10	'æntɪ	[主美用英语]	n. 【扑克牌戏】(发牌或抽新牌前下的)赌注, 赌金；(需)预付款；预留款；所需(或拨出)的款项；(预付的)股金	vt. 【扑克牌戏】(预或先)下(赌注或赌金) (up)
+anteed	7	'æntɪ	[主美用英语]	n. 【扑克牌戏】(发牌或抽新牌前下的)赌注, 赌金；(需)预付款；预留款；所需(或拨出)的款项；(预付的)股金	vt. 【扑克牌戏】(预或先)下(赌注或赌金) (up)
 antefix	10	'æntifiks	n. 装饰屋瓦,末端装饰
 antefixes	10	'æntɪfɪks	n. 装饰屋瓦；末端装饰
 antehall	10	'æntihɔ:l	n. 前厅
 antehuman	10	,ænti'hju:mәn	a. 在人类以前的
-anteing	10	ˈænti:ɪŋ	v. （尤指赌账）付账( ante的现在分词 ); 付出; 支付分担额; 付款（通常指不愿意的）
+anteing	7	ˈænti:ɪŋ	v. （尤指赌账）付账( ante的现在分词 ); 付出; 支付分担额; 付款（通常指不愿意的）
 antelope	6	'æntilәup	n. 羚羊
-antelopes	10	ˈæntlˌəʊps	n. 羚羊( antelope的复数形式 ); 羚羊皮革
+antelopes	6	ˈæntlˌəʊps	n. 羚羊( antelope的复数形式 ); 羚羊皮革
 antelucan	10	,ænti'lu:kәn	a. 黎明前的
 antemarital	10	,ænti'mæritәl	a. 婚前的
 antemeridian	10	.æntimә'ridiәn	a. 上午的
@@ -8463,9 +8463,9 @@ anterior	6	æn'tiәriә	a. 前面的, 先前的	[医] 前的
 anteriority	10	-'ɔriti	n. 先前, 居先
 anteriorly	9	æn'tiri:əli	adv. 先前地；居先地；在前面, 在以前
 anteroom	7	'æntirum	n. 候见室, 前厅, 休息室	[机] 准备室
-anterooms	10	ˈæntirumz	n. 接待室, 前厅( anteroom的复数形式 )
+anterooms	7	ˈæntirumz	n. 接待室, 前厅( anteroom的复数形式 )
 anteroposterior	9		[医] 前后的
-antes	10	ˈænti:z	n. （赌纸牌下的）赌注( ante的名词复数 ); 已付的金额; 分担额; 预付款	v. （尤指赌账）付账( ante的第三人称单数 ); 付出; 支付分担额; 付款（通常指不愿意的）
+antes	7	ˈænti:z	n. （赌纸牌下的）赌注( ante的名词复数 ); 已付的金额; 分担额; 预付款	v. （尤指赌账）付账( ante的第三人称单数 ); 付出; 支付分担额; 付款（通常指不愿意的）
 antetype	10	'æntitaip	n. 原型
 antewar	10	,ænti'wɔ:	a. 战争前的
 anthea	7	æn'θi:ә	n. 安西娅(f.)
@@ -8476,7 +8476,7 @@ anthelmintic	10	.ænθel'mintik	a. 驱肠虫的	n. 驱肠虫剂
 anthem	5	'ænθәm	n. 圣歌, 赞美诗
 anthemic	9		欢乐的；激发热情的
 anthemion	10	æn'θi:miәn	n. 花状平纹, 叶状平纹
-anthems	10	ˈænθəmz	n. <宗>赞美诗( anthem的复数形式 ); 圣歌; 赞歌; 颂歌
+anthems	5	ˈænθəmz	n. <宗>赞美诗( anthem的复数形式 ); 圣歌; 赞歌; 颂歌
 anther	8	'ænθә	n. 花药	[医] 花粉囊, 花药
 antheral	10	'ænθәrәl	a. 花药的
 antheridial	10	,ænθə'ridiəl	a. antheridium的变形
@@ -8493,11 +8493,11 @@ anthodite	10	'ænθә,dait	[地质]石膏花
 anthodium	10	æn'θәudiәm	n. 集合花, 小头状花序
 anthoinite	10	æn'θɔinait	水钨铝矿
 anthological	10	,ænθə'lɔdʒikəl	a. 选集的, 文选的；[废语]花学的, 花谱的
-anthologies	10	ænˈθɔlədʒi:z	n. （诗、文等的）选集( anthology的复数形式 )
+anthologies	5	ænˈθɔlədʒi:z	n. （诗、文等的）选集( anthology的复数形式 )
 anthologist	9	æn'θɒlәdʒist	n. 选集的编者
 anthologize	9	æn'θɒlәdʒiz	v. 编选集
-anthologized	10	ænˈθɔlədʒaizd	v. 编选集( anthologize的过去式和过去分词 )
-anthologizing	10	ænˈθɔlədʒaizɪŋ	v. 编选集( anthologize的现在分词 )
+anthologized	9	ænˈθɔlədʒaizd	v. 编选集( anthologize的过去式和过去分词 )
+anthologizing	9	ænˈθɔlədʒaizɪŋ	v. 编选集( anthologize的现在分词 )
 anthology	5	æn'θɒlәdʒi	n. 选集, 诗选
 anthomania	10	,ænθә'meiniә	n. 爱花狂, 酷爱花的人
 anthomaniac	10	,ænθә'meiniæk	n. 花痴, 花迷
@@ -8702,7 +8702,7 @@ antibilious	10	.ænti'biljәs	a. 抗胆道疾病的	[医] 抗胆病的
 antibiont	10	'ænti'baiɔnt	对抗生物, 相克生物, 抗生体
 antibiosis	10	.æntibai'әusis	n. 抗生
 antibiotic	4	.æntibai'ɒtik	n. 抗生素	a. 抗生的
-antibiotics	8		n. 抗生学；抗生素
+antibiotics	4		n. 抗生学；抗生素
 antiblack	10	,ænti'blæk	a. 反黑人的
 antibody	4	'æntibɒdi	n. 抗体	[化] 抗体
 antibonding	10	'ænti,bɔndiŋ	反键(作用)
@@ -8724,9 +8724,9 @@ antichrist	8	'æntikraist	n. 反对基督者
 antichristian	10	.ænti'kristjәn	n. 反对基督教者	a. 反对基督的, 反对基督教的
 anticipant	10	æn'tisipәnt	a. 预期的, 期望的	n. 期望者, 预期者
 anticipate	3	æn'tisipeit	vt. 预期, 占先, 加速, 提前使用	[医] 提前出现, 先期发生
-anticipated	5		a. 预期的；期望的
-anticipates	10	ænˈtisipeits	v. 预感( anticipate的第三人称单数 ); 预见; 预料; 先于…行动
-anticipating	10	æn'tɪsɪpeɪtɪŋ	v. 期待；预期（anticipate的ing形式）；使提前发生	a. 预期的；期望的
+anticipated	3		a. 预期的；期望的
+anticipates	3	ænˈtisipeits	v. 预感( anticipate的第三人称单数 ); 预见; 预料; 先于…行动
+anticipating	3	æn'tɪsɪpeɪtɪŋ	v. 期待；预期（anticipate的ing形式）；使提前发生	a. 预期的；期望的
 anticipation	4	æn.tisi'peiʃәn	n. 预期, 预料	[医] 提前出现(如遗传病)
 anticipative	10	æn'tisipeitiv	a. 预期的, 先发制人的, 占先的
 anticipator	10	æn'tisipeitә	n. 期望者, 抢先者	[机] 催促器
@@ -8739,7 +8739,7 @@ anticlericalism	9		n. anticlerical的变形
 anticlimactic	8	'æntiklai'mæktik	a. 突降法的, 虎头蛇尾的
 anticlimactical	10	,æntiklai'mæktik;-kəl	a. 【修辞学】突降法的；(在重要性、兴趣、品质等方面)骤降的, 由精彩出色降至平庸的；虎头蛇尾的
 anticlimax	8	.ænti'klaimæks	n. 突降法, 虎头蛇尾
-anticlimaxes	10	ˌænti:ˈklaɪˌmæksiz	n. 突降法( anticlimax的复数形式 ); 虎头蛇尾; 苍白无力的结尾; 令人扫兴的结尾
+anticlimaxes	8	ˌænti:ˈklaɪˌmæksiz	n. 突降法( anticlimax的复数形式 ); 虎头蛇尾; 苍白无力的结尾; 令人扫兴的结尾
 anticlinal	10	.ænti'klainl	a. 背斜的	[化] 反错(扭转角120度,邻位交叉构象之一)
 anticline	9	'æntiklain	n. 背斜	[机] 背斜
 anticlockwise	9	.ænti'klɒkwaiz	a. 逆时针的	adv. 逆时针地
@@ -8767,7 +8767,7 @@ anticyclone	10	.ænti'saiklәun	n. 反旋风, 高气压	[医] 反气旋
 anticyclones	10	ˌæntiˈsaikləunz	n. 反气旋( anticyclone的复数形式 )
 anticyclonic	10	.æntisai'klɒnik	a. 反旋风的
 antidepressant	7	,æntidi'presәnt	a. 抗抑郁的	n. 抗抑制(药), 抗抑郁剂
-antidepressants	10	ænti:dɪp'resænts	抗抑郁药
+antidepressants	7	ænti:dɪp'resænts	抗抑郁药
 antidetonator	10	'ænti'de:tәuneitә	抗爆剂, 抗震剂, (=antiknocking compound)抗震化合物
 antidiabetic	10	,ænti,daiә'betik	a. & n.抗糖尿病的(药物)
 antidimmer	10	'æntidimә	(镜片)抗朦剂, 保明剂
@@ -8775,7 +8775,7 @@ antidiphtheritic	10	'ænti,difθә'ritik	n. 抗白喉剂	[医] 抗白喉的
 antidiuretic	10	,æntidaiju'retik	a. 制尿	n. 制尿剂
 antidotal	10	'æntidәutl	a. 解毒的	[医] 解毒的
 antidote	6	'æntidәut	n. 解毒剂, 解毒药	[化] 解毒药
-antidotes	10	'æntɪdəʊts	n. 解药( antidote的复数形式 ); 解毒剂; 对抗手段; 除害物
+antidotes	6	'æntɪdəʊts	n. 解药( antidote的复数形式 ); 解毒剂; 对抗手段; 除害物
 antidotical	10	,ænti'dɔtikəl	a. = antidotal
 antidraft	10	.ænti'drɑ:ft	n. 反征兵	[法] 反征兵, 抗拒征兵
 antidromic	10	,ænti'drɔmik	a. 逆行的, 逆向的
@@ -8819,7 +8819,7 @@ antigenemia	10	,æntidʒ'ni:miә	抗原血症
 antigenic	9		a. 抗原	[医] 抗原的
 antigenically	10	,ænti'dʒenikəli	adv. antigen的变形
 antigenicity	10	,æntidʒә'nisiti	n. 抗原性	[化] 抗原性
-antigens	10	ˈæntɪdʒənz	n. 抗原( antigen的复数形式 )
+antigens	5	ˈæntɪdʒənz	n. 抗原( antigen的复数形式 )	n. 抗原	[化] 抗原
 antigone	10	æn'ti^әni	n. [希神]安提戈涅
 antigonus	10	æn'tiɡənəs	Ⅰ安提柯一世(公元前382?～前301)，马其顿国王亚历山大的将领，后为马其顿国王(前306～前301)[称作 Cyclops，
 antigravity	8	.ænti'grævәti	n. 反重力
@@ -8836,7 +8836,7 @@ antiheroine	10	,ænti'herәjin	n. (小说、戏剧等中)不按传统主角品�
 antihidrotic	10	,ænti,hai'drɔtik	止汗的, 止汗药
 antihijacking	10	,ænti'haidʒækiŋ	(=antiskyhacking)防劫持飞机的
 antihistamine	7	.ænti'histәmi:n	n. 抗组胺药
-antihistamines	10	ænti:hɪs'tæmɪnz	n. 抗组织胺药( antihistamine的复数形式 )
+antihistamines	7	ænti:hɪs'tæmɪnz	n. 抗组织胺药( antihistamine的复数形式 )
 antihuman	10	,ænti'hju:mәn	a. 反人类的
 antihydrogen	9	,ænti'hɑidrәdʒәn	n. [核]反氢
 antihypertensive	9	'ænti,hɑipә'tensiv	[化] 抗高血压药	[医] 抗高血压的
@@ -8867,7 +8867,7 @@ antiluetin	10	,æntilu:'etin	抗梅毒剂
 antilymphocyte	10	,ænti'limfәsait	抗淋巴细胞的
 antilysin	10	,ænti'laisin	n. 抗溶菌素	[化] 抗溶素
 antimacassar	9	.æntimә'kæsә	n. 椅背套
-antimacassars	10	,æntɪmə'kæsə	n. 椅子罩子
+antimacassars	9	,æntɪmə'kæsə	n. 椅子罩子
 antimagnetic	10	,æntimæ^'netik	a. 防磁的	[计] 反磁性的
 antimalarial	8	,æntimә'leәriәl	[化] 抗疟的; 抗疟药	[医] 抗疟的, 防治疟疾的
 antimask	10	'æntimɑ:sk	n. 带面具的滑稽戏
@@ -8910,7 +8910,7 @@ antinodal	10	'æntɪnədl	a. （波）腹的
 antinoise	10	'ænti'nɔiz	a. 抗噪音的
 antinomian	9	,ænti'nәumiәn	a. 〈宗〉(基)
 antinomianism	10	,ænti'nәjmiәnizәm	n. [宗](基督教神学)反律法主义, 唯信仰论(指认为基督教徒既蒙上帝救恩即无须遵守摩西律法的学说)
-antinomies	10	æn'tɪnəmɪ	n. 自相矛盾
+antinomies	9	æn'tɪnəmɪ	n. 自相矛盾
 antinomy	9	æn'tinәmi	n. 自相矛盾, 对立, 二律相背
 antinous	10	æn'tinəuəs	n. 安提诺乌斯（古典神话人物）
 antinovel	10	'ænti,nɔvәl	n. 不按传统手法写的小说
@@ -8932,7 +8932,7 @@ antiparticle	9	'ænti.pɑ:tikl	n. 反粒子	[化] 反粒子
 antipasto	8	,æn:ti'pɑ:stәu	n. 开胃食物
 antipathetic	9	.æntipә'θetik	a. 生来厌恶的, 怀有反感的, 引起反感的	[化] 相憎的
 antipathic	10	.ænti'pæθik	a. 生来厌恶的, 怀有反感的, 引起反感的	[医] 反感的, 厌恶的; 相克症状的
-antipathies	10	æn'tɪpəθɪ	n. 反感；厌恶；憎恶；不相容
+antipathies	6	æn'tɪpəθɪ	n. 反感；厌恶；憎恶；不相容
 antipathy	6	æn'tipәθi	n. 厌恶, 反感	[医] 反感, 厌恶; 相克疗法
 antiperistalsis	10	'ænti,peris'tælsis	n. [生理] 逆蠕动
 antipersecution	10	'ænti,pә:si'kju:ʃәn	反迫害
@@ -8956,7 +8956,7 @@ antipneumonic	10	,æntinju:'mɔnik	抗肺炎的
 antipodal	10	æn'tipәdәl	a. 对跖的, 正相对的	[医] 对跖的, 对掌的; 完全相反的
 antipode	9	'æntipәud	n. 正相反的事物	[化] 对映体
 antipodean	8	æn,tipә'di(:)әn	正相反对的
-antipodes	10	æn'tipәdi:z	n. 地球上处于相对地置的地区
+antipodes	9	æn'tipәdi:z	n. 地球上处于相对地置的地区
 antipoet	10	'ænti'pәuit	反传统诗人
 antipoetic	10	,æntipәj'etik	a. 反传统作诗法的,反传统诗体的
 antipoisoning	10	,ænti'pɔizniŋ	消毒, 防毒
@@ -8968,7 +8968,7 @@ antipope	10	'æntipәup	n. 伪教皇, 敌对教皇
 antiporn	10	æntɪ'pɔ:n	abbr. an tipornography 无色情描写; antipornographic 反色情的
 antipoverty	10	'ænti'pɔvәti	a. 反贫穷的,<美>(尤指政府倡议的)反贫穷计划
 antiproton	9	.ænti'prәutɒn	n. 反质子	[化] 反质子; 负质子
-antiprotons	10	æntɪ'prəʊtɒn	n. [高能] 反质子（等于negative proton）；[高能] 负质子
+antiprotons	9	æntɪ'prəʊtɒn	n. [高能] 反质子（等于negative proton）；[高能] 负质子
 antipruritic	10	'æntipru:'ritik	n. 止痒剂	a. 止痒的, 防痒的
 antipsoriatic	10	,æntipsɔ'raiәtik	治牛皮癣的, 治牛皮癣药
 antipsychiatry	10	,æntisai'kaiәtri	n. (试图将存在主义、心理分析及社会学的概念应用于精神病治疗的)反传统精神病学
@@ -8983,20 +8983,20 @@ antiqua	9		n. 安迪瓜（瓜地马拉首都）
 antiquarian	7	.ænti'kwєәriәn	n. 古文物收藏家, 古董商	a. 古文物的, 古文物研究的
 antiquarianism	10	,ænti'kweәriәnizәm	n. 古物研究, 好古癖
 antiquarianize	10	.ænti'kwєәriәnaiz	vi. 收藏古文物
-antiquarians	10	ˌæntiˈkwɛəriənz	n. 古文物研究者, 收集古文物者( antiquarian的复数形式 )
-antiquaries	10	'æntɪkwərɪ	n. 古文物研究者；古董商人；收集古文物者
+antiquarians	7	ˌæntiˈkwɛəriənz	n. 古文物研究者, 收集古文物者( antiquarian的复数形式 )
+antiquaries	8	'æntɪkwərɪ	n. 古文物研究者；古董商人；收集古文物者
 antiquarium	10	,ænti'kweәriәm	古物陈列馆
 antiquark	9	'ænti'kwɑ:k	n. [核]反夸克
 antiquary	8	'æntikwәri	n. 古文物收藏家, 古董商
 antiquate	8	'æntikweit	vt. 使古旧, 废弃
 antiquated	6	'æntikweitid	a. 陈旧的, 过时的, 年老的
-antiquates	10	ˈæntikwits	v. 使古旧, 废弃( antiquate的第三人称单数 )
-antiquating	10	ˈæntikwitɪŋ	v. 使古旧, 废弃( antiquate的现在分词 )
+antiquates	8	ˈæntikwits	v. 使古旧, 废弃( antiquate的第三人称单数 )
+antiquating	8	ˈæntikwitɪŋ	v. 使古旧, 废弃( antiquate的现在分词 )
 antiquation	10	,ænti'kweiʃən	n. antiquate的变形
 antique	4	æn'ti:k	n. 古董, 古物	a. 古老的, 古风的, 旧式的, 过时的
-antiqued	9	æn'tiːkt	a. 仿古的；现仿的
+antiqued	4	æn'tiːkt	a. 仿古的；现仿的
 antiquer	10	æn'ti:kər	n. 古董收藏家
-antiques	10	ænˈti:ks	n. 古玩, 古董, 古物( antique的名词复数 )
+antiques	4	ænˈti:ks	n. 古玩, 古董, 古物( antique的名词复数 )
 antiquing	10	æn'tɪkɪŋ	打光
 antiquity	5	æn'tikwәti	n. 古老, 古代, 古代人, 古物
 antirabic	10	.ænti'ræbik	a. 防治狂犬病的	[医] 防治狂犬病的, 防狂犬病的
@@ -9025,11 +9025,11 @@ antiseptically	10	,ænti'septikəli	adv. 防腐地
 antisepticize	10	,ænti'septisaiz	v. 防腐, 消毒
 antisepticized	10	ˌæntiˈseptisaizd	v. 防腐, 消毒( antisepticize的过去式和过去分词 )
 antisepticizing	10	ˌæntiˈseptisaizɪŋ	v. 防腐, 消毒( antisepticize的现在分词 )
-antiseptics	10	ˌæntɪ'septɪks	n. 防腐剂, 杀菌剂( antiseptic的复数形式 )
+antiseptics	7	ˌæntɪ'septɪks	n. 防腐剂, 杀菌剂( antiseptic的复数形式 )
 antiseptin	10	,ænti'septin	防腐粉
 antisera	8		n. [免疫] 抗血清（antiserum的复数）
 antiserum	8	.ænti'siәrәm	n. 抗血清	[化] (复antisera)抗血清
-antiserums	10	'æntɪ,sɪərəm	n. [免疫] 抗血清
+antiserums	8	'æntɪ,sɪərəm	n. [免疫] 抗血清
 antisex	10	,ænti'seks	a. 反对性行为(尤指以显眼方式发生于公开场合)的, 起抑制性欲作用的
 antisexist	10	,ænti'seksist	a. 反对性别歧视的,反对歧视女性的
 antisexual	10	,ænti'seksjjәl	a. 反对性行为(尤指以显眼方式发生于公开场合)的, 起抑制性欲作用的
@@ -9065,7 +9065,7 @@ antiterrorism	8	,ænti'terәrizәm	n. 反恐怖主义
 antiterrorist	10	,ænti'terәrist	a. 反恐怖主义(活动)的
 antitheism	10	,ænti'θi:izm	n. 无神论
 antitheist	10	-ist	n. 反有神论者
-antitheses	10	æn'tiθisi:z	n. 对比法；对照
+antitheses	6	æn'tiθisi:z	n. 对比法；对照
 antithesis	6	æn'tiθisis	n. 对偶, 对照, 对立面
 antithetical	7	.ænti'θetik.-kәl	a. 对立的, 正相反的
 antithrombotic	10	'ænti,prɔm'bɔtik	a. 抗血栓形成的
@@ -9074,7 +9074,7 @@ antitotalitarian	10	'æntitəu,tælitεəriən	adj. 反极权主义的	n. 反极
 antitoxic	10	.ænti'tɒksik	a. 抗毒素的	[化] 解毒剂; 抗毒素的
 antitoxin	8	.ænti'tɒksin	n. 抗毒素	[医] 抗毒素
 antitoxine	10	,ænti'tɔksin;-si:n; -sin	n. 【生物学、免疫学】；抗毒素
-antitoxins	10	ˈæntiˈtɔksinz	n. 抗毒素( antitoxin的复数形式 )
+antitoxins	8	ˈæntiˈtɔksinz	n. 抗毒素( antitoxin的复数形式 )	n. 抗毒素	[医] 抗毒素
 antitrade	10	.ænti'treid	a. 反贸易风的, 反信风的	n. 反贸易风, 反信风
 antitrades	10	ænti'treids	n. 反信风, 反贸易风
 antitrinitarian	10	'ænti,trini'teәriәn	a. & n.[宗]反对(或抵制) 三位一体说的(人)
@@ -9107,8 +9107,8 @@ antiwhipability	10	,ænti,wipә'biliti	(轴承的)稳定性
 antiwhite	10	,ænti'hwait	a. 反对(或敌视)白(种)人的, 反对白人既成体制的
 antizymotic	10	'æntizai'mɔtik	抗发酵的
 antler	6	'æntlә	n. 鹿角
-antlered	9		带鹿角的	有鹿角的	饰以鹿角的
-antlers	10	'æntləz	n. 鹿角( antler的复数形式 ); 角枝
+antlered	6		带鹿角的	有鹿角的	饰以鹿角的
+antlers	6	'æntləz	n. 鹿角( antler的复数形式 ); 角枝	n. 鹿角
 anto-nia	10	æn'təuniə	n. 安东尼娅（女子名）
 antoine	7	æn'twɑ:n	n. 安托万（男子名, Anthony的异体）
 antoinette	7	,æntwɑ:'net	n. 安托瓦内特(f.)
@@ -9125,7 +9125,7 @@ antony	5		n. 安东尼（男子名）
 antonym	9	'æntәunim	n. 反义词
 antonymic	10	æntəʊ'nɪmɪk	反义词的
 antonymous	10	'ænˌtɒnɪməs	a. 反义的
-antonyms	10	'æntənɪmz	n. 反义词( antonym的复数形式 )
+antonyms	9	'æntənɪmz	n. 反义词( antonym的复数形式 )	n. 反义词
 antonymy	10	'ɑntɒnəmɪ	n. 反义词组
 antophthalmic	10	æntәf'θælmik	抗眼炎的
 antozenic	10	,æntә'zenik	治臭鼻症的, 除鼻臭的
@@ -9144,9 +9144,9 @@ anuresis	10	.ænju'ri:sis	n. 无尿	[医] 尿闭; 无尿
 anuria	10	ә'njuәriә	n. 无尿(症)	[医] 无尿[症]
 anus	7	'einәs	n. 肛门	[医] 肛门
 anvil	7	'ænvil	n. 铁砧	[医] 砧骨; 铁砧
-anvils	10	ˈænvɪlz	n. （铁）砧( anvil的复数形式 ); <解>砧骨
+anvils	7	ˈænvɪlz	n. （铁）砧( anvil的复数形式 ); <解>砧骨
 anwar	8		n. 安瓦尔；艾乃哇尔（一部影片）
-anxieties	10	æŋˈzaiətiz	担心	渴望
+anxieties	3	æŋˈzaiətiz	担心	渴望
 anxiety	3	æŋ'zaiәti	n. 焦虑, 忧虑, 令人焦虑的事	[医] 焦虑
 anxiety disorder	3	ænˈzaiəti disˈɔ:də	焦虑性障碍
 anxiety reaction	3	ænˈzaiəti riˈækʃən	焦虑反应
@@ -9160,7 +9160,7 @@ any	1	'eni	a. 任何的	pron. 任何
 any amount of	1		任何数量的
 any application	1		任何应用程序
 any day	1		随便哪一天, 不论怎样
-any longer	3		再, 仍再
+any longer	1		再, 仍再
 any man alive	2		任何人
 any minute	1		随时,马上,立刻
 any more	1		(不)再
@@ -9195,7 +9195,7 @@ anythings	10	'enɪθɪŋ	pron. 任何事
 anytime	7	'enitaim	adv. 任何时候；无例外地
 anyu	10	ˈɑ:nju:	n. 旱金莲，旱金莲块茎
 anyway	1	'eniwei	adv. 无论如何, 至少
-anyways	10	'eniweiz	adv. 不管怎样, 无论如何
+anyways	1	'eniweiz	adv. 不管怎样, 无论如何
 anywhere	2	'enihwєә	adv. 无论何处
 anywhere near	2		几乎,将近,差不多;那么
 anywhere you go	2		无论走到哪里,到处
@@ -9285,19 +9285,19 @@ aperiodicity	10	,eipiәriә'disiti	n. 非周期性, 无周期性	[计] 非周期
 aperiodograph	10	ei,pi:ri'ɔdә^rɑ:f	非周期性线图
 aperistalsis	10	,æperi'stælsis	蠕动停止
 aperitif	7	ɑ:peri'ti:f	n. 开胃酒
-aperitifs	10	əˌperˈti:fs	n. （饭前饮用的）开胃酒( aperitif的复数形式 )
+aperitifs	7	əˌperˈti:fs	n. （饭前饮用的）开胃酒( aperitif的复数形式 )
 aperitive	10	ә'peritiv	n. 开胃药, 轻泻剂	a. 开胃的
 apertometer	10	,æpә'tɔmitә	数值孔径计, 数值口径计, 物镜口径计, 开角机
 apertum	10	'æpә:tәm	横室
 aperture	6	'æpә.tjuә	n. 孔, 缝隙, 孔径	[计] 窗孔; 小孔
-apertures	10	æ'pətʃəz	n. 孔( aperture的复数形式 ); 隙缝; （照相机的）光圈; 孔径
+apertures	6	æ'pətʃəz	n. 孔( aperture的复数形式 ); 隙缝; （照相机的）光圈; 孔径
 apery	10	'eipәri	n. 学样, 模仿
-apes	8	eips	n. 猿( ape的名词复数 )	v. 模仿( ape的第三人称单数 )
+apes	5	eips	n. 猿( ape的名词复数 )	v. 模仿( ape的第三人称单数 )
 apetalous	10	ei'petәlәs	a. 无花瓣的	[医] 无花瓣的
 apetalousness	10	ei'petəli	n. apetalous的变形
 apex	6	'eipeks	n. 顶, 尖端, 最高潮	[医] 尖, 尖端
 apexcardiogram	10	'eipeks'kɑ:diә^ræm	顶点心电图, 顶点心动描记曲线(图)
-apexes	10	'eɪpeks	n. 顶点；尖端
+apexes	6	'eɪpeks	n. 顶点；尖端
 apfelstrudel	10	'æpfәl,stru:dәl	n. 薄皮苹果卷(一种西点)
 aphacia	10	ә'feisiә	(=aphakia)无晶状体(畸形)
 aphaeresis	10	æ'fiәrisis	n. (=apheresis)非重读字首的省略
@@ -9338,7 +9338,7 @@ aphidilutien	10	ә,fidi'lu:tiin	蚜黄液
 aphidivorous	10	,eifi'divәrәs	食蚜的
 aphidologist	10	,eifi'dɔlәdʒist	蚜虫专家
 aphidozer	10	'eifi,dәuzә	蚜虫采集器
-aphids	10	'eɪfɪdz	n. 蚜虫( aphid的复数形式 )
+aphids	7	'eɪfɪdz	n. 蚜虫( aphid的复数形式 )	n. 蚜虫
 aphilopony	10	,eifi'lɔpәni	工作厌恶
 aphins	10	'eifins	蚜色素
 aphis	10	'eifis	n. 蚜虫属, 蚜虫
@@ -9353,7 +9353,7 @@ aphorism	7	'æfәrizm	n. 格言, 警语
 aphorismatic	10	,æfəriz'mætik	a. aphorism的变形
 aphorismer	10	'æfərɪz(ə)m	n. (对科学原理的)简练叙述；(任何学科中蕴含着普遍原理的)箴言, 原理, 定律
 aphorismic	10	'æfərizəmik	a. aphorism的变形
-aphorisms	10	ˈæfəˌrɪzəmz	n. 格言, 警句( aphorism的复数形式 )
+aphorisms	7	ˈæfəˌrɪzəmz	n. 格言, 警句( aphorism的复数形式 )
 aphorist	10	'æfәrist	n. 警句作家
 aphoristic	9	,æfә'ristik	关于格言/警句的, 格言/警句性的
 aphorize	10	'æfәraiz	v. 用格言说话(写作)
@@ -9369,7 +9369,7 @@ aphrodine	10	'æfrә,di:n	(=yohimbine)阿弗娄丁, 育亨宾硷 (成药, 一种
 aphrodisia	10	,æfrә'dizjә	n. 性欲炽盛
 aphrodisiac	7	,æfrәu'diziæk	n. 摧欲剂, 春药	a. 激发性欲的
 aphrodisiacal	10	,æfrәjdi'zaiәkәl	a. 引起性欲的	n. 壮阳剂,春药
-aphrodisiacs	10	ˌæfrəuˈdiziæks	n. 壮阳剂, 春药( aphrodisiac的复数形式 )
+aphrodisiacs	7	ˌæfrəuˈdiziæks	n. 壮阳剂, 春药( aphrodisiac的复数形式 )
 aphrodisiomania	10	,æfrә,diziә'meinjә	(=erotomania)色情狂
 aphrodite	8	.æfrәu'daiti	n. 阿佛洛狄特(爱与美的女神)	[化] 泡石; 镁泡石
 aphrodites	10	,æfrəu'daiti	n. 阿佛洛狄特（司爱与美之女神）
@@ -9388,7 +9388,7 @@ apiarian	10	.eipi'єәriәn	a. 蜜蜂的, 养蜂的
 apiarist	10	'eipjәrist	n. 养蜂人, 养蜂家
 apiary	9	'eipjәri	n. 养蜂场
 apical	7	'æpikl	a. 顶端的	[医] 尖的, 尖端的
-apices	10	'eipisi:z	pl. 顶, 尖端, 最高潮	[医] 尖, 尖端
+apices	6	'eipisi:z	pl. 顶, 尖端, 最高潮	[医] 尖, 尖端
 apiculate	10	ә'pikjulit	a. 顶端成尖形的
 apiculated	10	ə'pɪkjʊlɪt	a. 【植物学】(叶子)顶部细尖的
 apicultural	10	,eipi'kʌltʃərəl	a. apiculture的变形
@@ -9518,16 +9518,16 @@ apologete	10	ә'pɔlәdʒi:t	n. (基督教)护教学专家
 apologetic	6	ә.pɒlә'dʒetik	a. 道歉的, 急于认错的, 辩护的	[法] 辩护的, 辩解的, 道歉的
 apologetical	10	әpɒlә'dʒetikl	a. 道歉的, 辩解的
 apologetically	7	ә.pɒlә'dʒetikli	adv. 道歉地, 辩解地
-apologetics	9	æpɔlә'dʒetiks	n. 护教学(基督教神学的一部分,研究教条的辨证)
+apologetics	6	æpɔlә'dʒetiks	n. 护教学(基督教神学的一部分,研究教条的辨证)
 apologia	8	.æpә'lәudʒiә	n. 辩解, 自辩	[法] 自辩书, 辩解书
 apologise	4	ә'pɔlәdʒaiz	vi. 道歉（等于apologize）
 apologist	7	ә'pɒlәdʒist	n. 辩护者, 教义辩护文作者	[法] 辩护者, 辩解者
-apologists	10	ə'pɒlədʒɪsts	n. 辩解者, 辩护士( apologist的复数形式 ); 护教论者
+apologists	7	ə'pɒlədʒɪsts	n. 辩解者, 辩护士( apologist的复数形式 ); 护教论者
 apologize	3	ә'pɒlәdʒaiz	vi. 道歉, 辩解
 apologize for	3		因…而道歉
 apologize to	3	əˈpɔlədʒaiz tu:	向某人道歉
 apologizer	10	ə'pɔlədʒaizə	n. 辩护者
-apologizes	10	əˈpɔlədʒaiziz	v. 道歉( apologize的第三人称单数 ); 辩白
+apologizes	3	əˈpɔlədʒaiziz	v. 道歉( apologize的第三人称单数 ); 辩白
 apologue	10	'æpәlɒg	n. 寓言
 apology	4	ә'pɒlәdʒi	n. 道歉, 辩护	[法] 道歉, 谢罪, 辩解者
 apolune	10	'æpәlu:n	n. 远月点
@@ -9621,7 +9621,7 @@ apostasies	10	ə'pɒstəsɪ	n. 变节；脱党；背教
 apostasis	10	ә'pɔstәsis	脓肿
 apostasy	8	ә'pɒstәsi	n. 叛教, 变节, 脱党	[法] 叛教, 背教, 脱党
 apostate	8	ә'pɒsteit	n. 叛教者, 变节者, 脱党者	a. 叛教的, 变节的, 脱党的
-apostates	10	əˈpɔsˌteɪts	n. 放弃原来信仰的人( apostate的复数形式 ); 叛教者; 脱党者; 反叛者
+apostates	8	əˈpɔsˌteɪts	n. 放弃原来信仰的人( apostate的复数形式 ); 叛教者; 脱党者; 反叛者
 apostatic	10	,æpəu'stætik	a. 背信的；变节的；弃教的
 apostatize	10	ә'pɒstәtaiz	vi. 叛教, 脱党, 变节
 apostatized	10	ə'pɒstətaɪz	vi. 变节, 脱党；放弃信仰
@@ -9630,21 +9630,21 @@ apostem	10	'æpә,sti:m	(=apostema)脓肿
 aposteriori	10	'eipɔs,teri'әurai	a. 归纳的, 后天的
 apostilb	10	'æpә,stilb	亚熙提, 阿波熙提(应用于扩散表面的亮度单位)
 apostle	5	ә'pɒsl	n. 基督十二使徒之一, 早期基督教传士
-apostles	10	əˈpɔsəlz	n. (A-)（基督教的）使徒( apostle的复数形式 ); 早期基督教的传教士; 摩门教教会的十二个行政执事之一; （改革
+apostles	5	əˈpɔsəlz	n. (A-)（基督教的）使徒( apostle的复数形式 ); 早期基督教的传教士; 摩门教教会的十二个行政执事之一; （改革
 apostleship	10	ə'pɒslʃɪp	n. 使徒之身分或职务
 apostolate	8	ә'pɒstәulәt	n. 使徒身份, 罗马教皇的职位, 倡导地位
 apostolic	7	,æpәs'tɔlik	a. 使徒的
 apostolical	10	,æpə'stɔlik;-kəl	a. 使者的；使徒的；与使徒有关的
 apostolicism	10	,æpə'stɔlisizəm	n. apostolic, apostolical 的变形
 apostrophe	8	ә'pɒstrәfi	n. 撇号, 呼语法
-apostrophes	10	əˈpɔstrəfi:z	n. 撇号( apostrophe的复数形式 ); 省略符号; 所有格符号; <语>呼语
+apostrophes	8	əˈpɔstrəfi:z	n. 撇号( apostrophe的复数形式 ); 省略符号; 所有格符号; <语>呼语
 apostrophic	10	,æpə'strɔfik	a. 顿呼法的；使用撇号的
 apostrophise	10	ə'pɔstrəfaiz	vi., vt. ＝apostrophize
 apostrophize	10	ә'pɔstrәfaiz	v. 加省略符号, 顿呼
 apotelus	10	,æpә'telәs	趾节
 apothanasia	10	'æpәθә'neiziә	延命术
 apotheca	10	,æpә'θi:kә	藏酒窖
-apothecaries	10	ə'pɒθɪk(ə)rɪ	n. 药剂师；药师；药材商
+apothecaries	7	ə'pɒθɪk(ə)rɪ	n. 药剂师；药师；药材商
 apothecary	7	ә'pɒθәkәri	n. 药剂师, 药房	[医] 药剂员; 药店
 apothegm	8	'æpәθem	n. 格言, 箴言
 apothegmatic	10	,æpəθeɡ'mætik	a. apothegm的变形
@@ -9678,7 +9678,7 @@ appall	6	ә'pɒ:l	vt. 使丧胆, 使惊骇
 appalled	5	ə'pɔ:ld	a. 惊骇的；丧胆的
 appalling	4	ә'pɒ:liŋ	a. 骇人的, 令人震惊的
 appallingly	7	ә'pɔ:liŋli	adv. 令人毛骨悚然地
-appals	10	əˈpɔ:lz	v. 使惊骇, 使充满恐惧( appal的第三人称单数 )
+appals	6	əˈpɔ:lz	v. 使惊骇, 使充满恐惧( appal的第三人称单数 )
 appanage	10	'æpәnidʒ	n. (=apaage)(王,候或家臣的)的封地,封禄
 apparat	9	,æpә'rɑ:t	n. 政治组织, 地下活动组织
 apparatchik	8	,æpə'rætʃɪk	n. 共产党官员；职业政党工作人员
@@ -9688,7 +9688,7 @@ apparel	5	ә'pærәl	n. 衣服, 外表	vt. 使穿衣, 装饰
 appareled	10	əˈpærəld	v. 给…穿衣服（尤指华丽或特殊的服装）( apparel的过去式和过去分词 )
 appareling	10	əˈpærəlɪŋ	v. 给…穿衣服（尤指华丽或特殊的服装）( apparel的现在分词 )
 apparell	10	әˊpærәl	v. 给穿;使装饰
-apparels	10	əˈpærəlz	v. 给…穿衣服（尤指华丽或特殊的服装）( apparel的第三人称单数 )
+apparels	5	əˈpærəlz	v. 给…穿衣服（尤指华丽或特殊的服装）( apparel的第三人称单数 )
 apparency	10	ə'pærənsɪ	n. [古语]；表面现象；清晰可见, 明明白白, 明显(现象)
 apparent	2	ә'pærәnt	a. 清晰可见的, 显然的, 表面上的	[电] 外在的
 apparent horizon	3	əˈpærənt həˈraizən	地平线，视平线
@@ -9697,7 +9697,7 @@ apparent movement	2	əˈpærənt ˈmu:vmənt	似动
 apparent time	2	əˈpærənt taim	太阳时, 视时
 apparently	2	ә'pærәntli	adv. 表面上, 清楚地, 显然地
 apparition	6	.æpә'riʃәn	n. 鬼, 幽灵, 幻影
-apparitions	10	ˌæpəˈrɪʃənz	n. 特异景象( apparition的复数形式 ); 幽灵; 鬼; （特异景象等的）出现
+apparitions	6	ˌæpəˈrɪʃənz	n. 特异景象( apparition的复数形式 ); 幽灵; 鬼; （特异景象等的）出现
 apparitor	10	ә'pæritә	n. 传票送达官, 命令执行官
 appassionata	10	ә,pæsjә'nɑ:tә	a. [音]热情的
 appassionato	10	ә,pɑ:siә'nɑ:tәu	a. 热情的	a. [音]热情的
@@ -9706,7 +9706,7 @@ appeal a decision	1		不服判决而上诉
 appeal for	1	əˈpi:l fɔ:	呼吁; 将
 appeal jury	2		上诉法庭的陪审团
 appealability	10	ә,pi:lә'biliti	可上诉性
-appealing	5	ә'pi:liŋ	a. 有感染力的, 动人的, 恳求的
+appealing	1	ә'pi:liŋ	a. 有感染力的, 动人的, 恳求的
 appealingly	8		adv. 有感染力, 吸引人, 有趣, 哀诉似, 恳求似
 appear	1	ә'piә	vi. 出现, 显得, 来到	[法] 出庭, 到案, 出现
 appear as	1		表现为
@@ -9716,33 +9716,33 @@ appear-ance	10	ə'pɪər(ə)ns	n. 外貌，外观；出现，露面
 appearance	2	ә'piәrәns	n. 出现, 露面, 外观, 外表, 出版	[计] 外观, 版面
 appeasable	10	ә'pi:zәbl	a. 平息得了的, 缓和得了的, 可让步的
 appease	6	ә'pi:z	vt. 抚慰, 缓解, 平息, 姑息	[法] 使和缓, 使满足, 姑息
-appeased	10	əˈpi:zd	v. 安抚, 抚慰( appease的过去式和过去分词 ); 绥靖（满足另一国的要求以避免战争）
+appeased	6	əˈpi:zd	v. 安抚, 抚慰( appease的过去式和过去分词 ); 绥靖（满足另一国的要求以避免战争）
 appeasement	7	ә'pi:zmәnt	n. 抚慰, 缓解, 平息, 姑息	[法] 缓和:缓静, 安抚
 appeaser	9		n. 劝解人
-appeases	10	əˈpi:ziz	v. 安抚, 抚慰( appease的第三人称单数 ); 绥靖（满足另一国的要求以避免战争）
-appeasing	10	ə'piːz	vt. 使平息；使满足；使和缓；对…让步
+appeases	6	əˈpi:ziz	v. 安抚, 抚慰( appease的第三人称单数 ); 绥靖（满足另一国的要求以避免战争）
+appeasing	6	ə'piːz	vt. 使平息；使满足；使和缓；对…让步
 appel	10	ɑ:'pel	n. 垫步
 appellant	5	ә'pelәnt	n. 上诉人	a. 上诉的
-appellants	10	əˈpelənts	n. 上诉人( appellant的复数形式 )
+appellants	5	əˈpelənts	n. 上诉人( appellant的复数形式 )	n. 上诉人	a. 上诉的
 appellate	6	ә'pelit	a. 上诉的, 有权受理上诉的	[法] 受理上诉的, 上诉的, 控诉的
 appellation	7	.æpә'leiʃәn	n. 名称, 称号	[法] 称呼, 名称, 名目
-appellations	10	æpə'leɪʃnz	n. <正>名称, 称号( appellation的复数形式 )
+appellations	7	æpə'leɪʃnz	n. <正>名称, 称号( appellation的复数形式 )
 appellative	10	ә'pelәtiv	a. 名称的, 通称的	n. 名称, 通称名词, 普通名词
 appellee	10	.æpә'li:	n. 被上诉人	[法] 被控诉者, 被上诉人, 被告
 appellor	10	.æpә'lɒ:	n. 上诉人	[法] 控诉人, 上诉人
 append	6	ә'pend	vt. 附加, 增补, 盖章	[计] DOS外部命令:为数据文件(非执行文件)设定一个或多个磁盘路径	当程序执行时, DOS将在所设定的磁盘路径中查找不在当前路径下的文件
 appendage	6	ә'pendidʒ	n. 附加物, 附器	[医] 附件, 附器
-appendages	10	ə'pendɪdʒɪz	n. 附属物( appendage的复数形式 ); 依附的人; <生>附属器官; 附属肢体（如臂、腿、尾等）
+appendages	6	ə'pendɪdʒɪz	n. 附属物( appendage的复数形式 ); 依附的人; <生>附属器官; 附属肢体（如臂、腿、尾等）
 appendant	10	ә'pendәnt	a. 附加的, 附属的	n. 附属物
 appendectomy	8	.æpen'dektәmi	n. 阑尾切除术	[医] 阑尾切除术; 附件切除术
 appendent	10	ә'pendәnt	a. 附加的, 附属的	n. 附属物
-appendices	10	ә'pendisi:z	pl. 附录, 附加物, 阑尾	[医] 附件; 阑尾
+appendices	3	ә'pendisi:z	pl. 附录, 附加物, 阑尾	[医] 附件; 阑尾
 appendicitis	8	ә.pendi'saitis	n. 阑尾炎	[医] 阑尾炎
 appendicle	10	ә'pendikl	n. 小附属物
 appendicular	10	,æpәn'dikjulә	a. 附属物的, 四肢的
 appendiculate	10	,æpen'dikjuleit	a. [生物] 附着的
 appendix	3	ә'pendiks	n. 附录, 附加物, 阑尾	[化] 增补
-appends	10	əˈpendz	v. 附加( append的第三人称单数 ); 添加; 贴上; 签（名）
+appends	6	əˈpendz	v. 附加( append的第三人称单数 ); 添加; 贴上; 签（名）
 appentice	10	ә'pentis	n. 窗前的雨篷
 apperceive	10	,æpә(:)'si:v	v. 感知,认识,洞察,[心](根据以往经验)统觉理解(新观念等)
 apperceived	10	ˌæpəˈsi:vd	v. 感知( apperceive的过去式和过去分词 ); 认识; （根据以往经验）统觉理解（新观念）
@@ -9751,8 +9751,8 @@ apperceiving	10	ˌæpəˈsi:vɪŋ	v. 感知( apperceive的现在分词 ); 认识
 apperception	9	.æpә'sepʃәn	n. 认识, 理解, 统觉	[医] 统觉, 明觉, 感知
 apperceptions	10	æpə'sepʃ(ə)n	n. [心理] 统觉；类化；明觉
 appertain	7	.æpә'tein	vi. 属, 有关系, 相适合
-appertained	10	,æpə'teɪn	vi. 属于；和……有关, 有关系
-appertains	10	ˌæpəˈteinz	v. 属, 有关联( appertain的第三人称单数 )
+appertained	7	,æpə'teɪn	vi. 属于；和……有关, 有关系
+appertains	7	ˌæpəˈteinz	v. 属, 有关联( appertain的第三人称单数 )
 appetence	10	'æpitәns	n. 强烈的欲望, 癖好, 嗜好, 渴望	[医] 欲望, 渴望; 肉欲, 色欲
 appetencies	10	'æpɪt(ə)nsɪ	n. 渴望, 欲望；亲和力；本能
 appetency	10	'æpitәnsi	n. 渴望, 欲望, 本能倾向, 亲和力
@@ -9760,19 +9760,19 @@ appetent	10	'æpitәnt	a. 热望的, 意欲的
 appetiser	9	'æpitaizә(r)	n. 开胃食品, 开胃物
 appetising	9	'æpitaiziŋ	a. 开胃的, 诱人的, 刺激欲望的, 促进食欲的, 鲜美的
 appetite	4	'æpitait	n. 食欲, 欲望, 爱好	[医] 食欲
-appetites	10	ˈæpitaits	n. 欲望( appetite的复数形式 ); 胃口, 食欲
+appetites	4	ˈæpitaits	n. 欲望( appetite的复数形式 ); 胃口, 食欲
 appetitive	9	ә'petitiv	a. 食欲的
 appetizer	5	'æpitaizә	n. 开胃食品, 吊胃口的东西	[医] 开胃剂
-appetizers	10	ˈæpɪˌtaɪzəz	n. 开胃品( appetizer的复数形式 ); 促进食欲的活动; 刺激欲望的东西; 吊胃口的东西
+appetizers	5	ˈæpɪˌtaɪzəz	n. 开胃品( appetizer的复数形式 ); 促进食欲的活动; 刺激欲望的东西; 吊胃口的东西
 appetizing	8	'æpitaiziŋ	a. 开胃的, 促进食欲的, 鲜美可口的
 appian	9		n. (Appian)人名；(希)阿皮安
 appl	10	'æpl	abbr. applied 应用的; appliance 用具; applicable 可适用的; application 请求
 applanation	10	,æplә'neiʃәn	(=[拉]applanatio)扁平(角膜), 变平作用
 applaud	4	ә'plɒ:d	v. 拍手喝彩, 称赞, 赞同
 applaudable	10	ə'plɔ:dəbl	adj,值得鼓掌的
-applauded	8	əˈplɔ:did	v. 鼓掌( applaud的过去式和过去分词 ); 称赞, 赞许
-applauding	10	ə'plɔːd	vt. 赞同；称赞；向…喝采	vi. 喝彩；鼓掌欢迎
-applauds	10	əˈplɔ:dz	v. 鼓掌( applaud的第三人称单数 ); 称赞, 赞许
+applauded	4	əˈplɔ:did	v. 鼓掌( applaud的过去式和过去分词 ); 称赞, 赞许
+applauding	4	ə'plɔːd	vt. 赞同；称赞；向…喝采	vi. 喝彩；鼓掌欢迎
+applauds	4	əˈplɔ:dz	v. 鼓掌( applaud的第三人称单数 ); 称赞, 赞许
 applause	4	ә'plɒ:z	n. 鼓掌, 喝彩, 赞许
 applausive	10	ə'plɔ:ziv	a. 赞赏的；拍手欢呼的
 apple	3	'æpl	n. 苹果, 家伙	[医] 苹果
@@ -9790,7 +9790,7 @@ apple-polisher	10	'æpl,pɔliʃә(r)	n. <美俚>请老师吃苹果以换取关�
 appleby	7	'æpəlbi	n. 阿普比（英国英格兰西北部小镇）
 applecart	9	'æplkɑ:t	n. 苹果小贩手推车
 applejack	9	'æpldʒæk	n. 苹果白兰地
-apples	10	'æplz	n. 苹果（复数）；井架小零件
+apples	3	'æplz	n. 苹果（复数）；井架小零件
 applesauce	7	.æpl'sɒ:s	n. 苹果沙司, 胡说
 appleseeds	10	'æplsi:d	n. 苹果核战记（动画电影名）	n. (Appleseed)人名；(英)阿普尔西德
 applet	8	'æplәt	n. 小型程式；支程序, 小应用程序；程序类型
@@ -9807,18 +9807,18 @@ applicable	4	'æplikәbl	a. 合适的, 可应用的	[法] 适用的, 适应的
 applicableness	10	ˊæplikәblnis	n. 适切性
 applicably	10	'æplikәbli	adv. 可应用地, 适当地
 applicant	3	'æplikәnt	n. 申请者	[经] 申请人, 请求人, 谋事人
-applicants	10	ˈæplikənts	n. 申请人, 求职人( applicant的复数形式 )
+applicants	3	ˈæplikənts	n. 申请人, 求职人( applicant的复数形式 )
 application	1	.æpli'keiʃәn	n. 应用, 申请, 志愿书, 应用程序	[计] 应用, 应用程序
 application data	1		应用程序数据
 applicator	8	'æplikeitә	[医] 声极(超声治疗用); 敷料器, 涂药器
 applicatory	10	'æplikәtәri	a. 可适用的, 实践的
-applied	4	ә'plaid	a. 应用的	[机] 应用的; 应用, 申请
+applied	1	ә'plaid	a. 应用的	[机] 应用的; 应用, 申请
 applied linguistics	4		应用语言学
-applied to	4	əˈplaɪd tu:	施加
+applied to	1	əˈplaɪd tu:	施加
 applier	10	'æplaiә	n. 灌肠器, 填充器
-applies	10	əˈplaiz	v. 应用( apply的第三人称单数 ); [apply oneself]使（自己）致力于; [apply oneself]使
+applies	1	əˈplaiz	v. 应用( apply的第三人称单数 ); [apply oneself]使（自己）致力于; [apply oneself]使
 applique	8	æ'pli:kei	n. 嵌花, 贴花, 加缝刺绣	a. 嵌花的, 贴花的
-appliqued	9		在...上缝上饰物, 贴花（applique的过去式和过去分词）
+appliqued	8		在...上缝上饰物, 贴花（applique的过去式和过去分词）
 apply	1	ә'plai	vt. 涂, 应用	vi. 申请, 适用
 apply a plaster	4		贴膏药
 apply a remedy	3		敷药,施药
@@ -9830,22 +9830,22 @@ apply to all	1		应用于全部
 appoggiatura	10	ә,pɔdʒә'turә	n. 装饰音之一种, 花音
 appoint	2	ә'pɒint	vt. 任命, 指定, 下令	[法] 派, 派任, 任命
 appoint a meeting	2		约定会面日期
-appointed	5	ә'pɔintid	[法] 派任的, 任命的, 指定的
+appointed	2	ә'pɔintid	[法] 派任的, 任命的, 指定的
 appointee	5	ә.pɒin'ti:	n. 被任命者	[法] 被指定的人, 被任命者
-appointees	10	əˌpɔinˈti:z	n. 被任命者, 指定的财产受益人( appointee的复数形式 )
-appointing	9	ə'pɔɪnt	v. 任命；指定；约定；装备（appoint的ing形式）	a. 委任的
+appointees	5	əˌpɔinˈti:z	n. 被任命者, 指定的财产受益人( appointee的复数形式 )
+appointing	2	ə'pɔɪnt	v. 任命；指定；约定；装备（appoint的ing形式）	a. 委任的
 appointive	9	ә'pɒintiv	a. 任命的	[法] 派任的, 任命的
 appointment	2	ә'pɒintmәnt	n. 约会, 委任的职位, 委派	[经] 任命, 派, 指定
 appointment book	2		记事簿；预约簿
-appointments	10	əˈpɔintmənts	n. 约会( appointment的复数形式 ); 任命; 职务; 职位
+appointments	2	əˈpɔintmənts	n. 约会( appointment的复数形式 ); 任命; 职务; 职位
 appointor	10	ә'pɔintә(r)	n. 指定人	[法] 指定人, 任命人
-appoints	10	əˈpɔints	v. 任命( appoint的第三人称单数 ); 确定; 约定; 安排
+appoints	2	əˈpɔints	v. 任命( appoint的第三人称单数 ); 确定; 约定; 安排
 apport	10	ә'pɒ:t	n. (降神会上的)物体显形
 apportion	6	ә'pɒ:ʃәn	vt. 分配, 分摊, 分派	[法] 分派, 分摊, 分配
-apportioned	10	ə'pɔːʃ(ə)n	vt. 分配, 分派；分摊
-apportioning	10	ə'pɔːʃ(ə)n	vt. 分配, 分派；分摊
+apportioned	6	ə'pɔːʃ(ə)n	vt. 分配, 分派；分摊
+apportioning	6	ə'pɔːʃ(ə)n	vt. 分配, 分派；分摊
 apportionment	8	ә'pɒ:ʃәnmәnt	n. 分配, 分摊, 分派	[经] 分派, 分配, 分摊
-apportions	10	əˈpɔ:ʃənz	n. 分摊, 分配( apportion的名词复数 )
+apportions	6	əˈpɔ:ʃənz	n. 分摊, 分配( apportion的名词复数 )
 apposable	10	ә'pәjzәbl	a. 可并置的,(拇指)能曲伸而触及其他四指指尖的
 appose	10	æ'pәuz	vt. 使并列, 放...在近处
 apposed	10	ə'pəʊz	vt. 添；使并列；把…用于；放…在近处
@@ -9859,32 +9859,32 @@ appositive	10	ә'pɒzitiv	a. 同位的	n. 同位语
 appositively	10	ə'pɔzitivli	adv. appositive（并置的, 同位语的）的变形
 appraisable	10	ә'preizәbl	a. 可估价的, 可评价的
 appraisal	4	ә'preizәl	n. 评价, 估价	[经] 评价, 评估
-appraisals	10	əˈpreizəlz	n. 估计, 估量, 评价( appraisal的复数形式 )
+appraisals	4	əˈpreizəlz	n. 估计, 估量, 评价( appraisal的复数形式 )
 appraise	6	ә'preiz	vt. 评价, 估价	[经] 评价, 鉴定
-appraised	8		v. 评估（appraise的过去式形式）；估价
+appraised	6		v. 评估（appraise的过去式形式）；估价	vt. 评价, 估价	[经] 评价, 鉴定
 appraisee	10	ə,preizi:	n. 受评人；接受评核人员
 appraisement	10	ә'preizmәnt	n. 评价, 估价
 appraiser	7	ә'preizә	n. 评价人, 鉴定人, 估价人	[经] 估价者, 鉴定
-appraisers	10	əˈpreizəz	n. 评价者, 鉴定者, 估价官( appraiser的复数形式 )
-appraises	10	əˈpreɪziz	v. 估价( appraise的第三人称单数 ); 估计; 估量; 评价
-appraising	9		v. 鉴定；估价；评价
+appraisers	7	əˈpreizəz	n. 评价者, 鉴定者, 估价官( appraiser的复数形式 )
+appraises	6	əˈpreɪziz	v. 估价( appraise的第三人称单数 ); 估计; 估量; 评价
+appraising	6		v. 鉴定；估价；评价
 appraisingly	9		adv. 以品评或评价的眼光
 appraisive	10	ә'preisiv	a. (语言等)评价性的,有评价意味的
 appreciable	6	ә'pri:ʃiәbl	a. 可感知的, 可评估的
 appreciably	7	ә'pri:ʃiәbli	adv. 可估计地, 相当可观
 appreciate	2	ә'pri:ʃieit	vt. 赏识, 鉴别, 为...而感激, 领会, 欣赏	vi. 增值, 涨价
-appreciated	9	əˈpri:ʃieitid	v. 感激( appreciate的过去式和过去分词 ); 欣赏; （充分）意识到; 对…作（正确）评价
-appreciates	10	əp'ri:ʃɪeɪts	v. 感激( appreciate的第三人称单数 ); 欣赏; （充分）意识到; 对…作（正确）评价
-appreciating	9		v. 欣赏（appreciate的ing形式）；感激；使增值；鉴别
+appreciated	2	əˈpri:ʃieitid	v. 感激( appreciate的过去式和过去分词 ); 欣赏; （充分）意识到; 对…作（正确）评价
+appreciates	2	əp'ri:ʃɪeɪts	v. 感激( appreciate的第三人称单数 ); 欣赏; （充分）意识到; 对…作（正确）评价
+appreciating	2		v. 欣赏（appreciate的ing形式）；感激；使增值；鉴别
 appreciation	4	ә.pri:ʃi'eiʃәn	n. 感激, 赏识, 鉴别	[经] 涨价, 增值
-appreciations	10	əˌpri:ʃi:ˈeɪʃənz	n. 欣赏( appreciation的复数形式 ); 感激; 评定; （尤指土地或财产的）增值
+appreciations	4	əˌpri:ʃi:ˈeɪʃənz	n. 欣赏( appreciation的复数形式 ); 感激; 评定; （尤指土地或财产的）增值
 appreciative	6	ә'pri:ʃiәtiv	a. 有欣赏力的, 感激的
 appreciatively	7	ə'pri:ʃiətivli	adv. 欣赏地, 赞赏地；感激地
 appreciator	9	ә'pri:ʃieitә	n. 欣赏者, 鉴赏者
 appreciatory	10	ә'pri:ʃiәtәri	a. 欣赏力的, 感激的
 apprehend	6	.æpri'hend	vt. 理解, 忧虑, 逮捕	vi. 担心, 理解
-apprehended	10	æprɪ'hend	vt. 理解；逮捕；忧虑	vi. 理解；担心
-apprehends	10	ˌæpriˈhendz	v. 逮捕, 拘押( apprehend的第三人称单数 ); 理解
+apprehended	6	æprɪ'hend	vt. 理解；逮捕；忧虑	vi. 理解；担心
+apprehends	6	ˌæpriˈhendz	v. 逮捕, 拘押( apprehend的第三人称单数 ); 理解
 apprehensibility	10	'æpri,hensә'bilәti	n. 能理解
 apprehensible	10	.æpri'hensәbl	a. 可理解的, 可领会的
 apprehension	5	.æpri'henʃәn	n. 理解, 忧惧, 逮捕	[医] 领会
@@ -9893,11 +9893,11 @@ apprehensively	8		adv. 担心地
 apprehensiveness	10	,æpri'hensivniz	n. 领悟力；忧虑感
 apprentice	4	ә'prentis	n. 学徒, 生手	vt. 使做学徒
 apprentice oneself to	5		当…的学徒
-apprenticed	10	ə'prentɪs	n. 学徒；生手	vt. 使…当学徒	vi. 当学徒
-apprentices	10	əˈprentisiz	n. 学徒, 徒弟( apprentice的名词复数 )	v. 学徒, 徒弟( apprentice的第三人称单数 )
+apprenticed	4	ə'prentɪs	n. 学徒；生手	vt. 使…当学徒	vi. 当学徒
+apprentices	4	əˈprentisiz	n. 学徒, 徒弟( apprentice的名词复数 )	v. 学徒, 徒弟( apprentice的第三人称单数 )
 apprenticeship	5	ә'prentisʃip	n. 学徒身分, 见习(期)	[经] 学徒制, 学徒期
-apprenticeships	10	əˈprentɪʃɪps	n. 学徒身份( apprenticeship的复数形式 ); 学徒资格; 学徒期; 见习期
-apprenticing	10	ə'prentɪs	n. 学徒；生手	vt. 使…当学徒	vi. 当学徒
+apprenticeships	5	əˈprentɪʃɪps	n. 学徒身份( apprenticeship的复数形式 ); 学徒资格; 学徒期; 见习期
+apprenticing	4	ə'prentɪs	n. 学徒；生手	vt. 使…当学徒	vi. 当学徒
 appressed	10	ә'prest	a. 紧贴的, 紧靠的
 apprise	7	ә'prais	vt. 通知
 apprises	10	əˈpraɪziz	v. 告知, 通知( apprise的第三人称单数 ); 评价
@@ -9912,8 +9912,8 @@ approach pattern	1	əˈproʊtʃ ˈpætən	进场（方向）图
 approach to	1	əˈproʊtʃ tu:	接近
 approachability	9	ә.prәutʃә'biliti	n. 可接近性, 可亲近
 approachable	7	ә'prәutʃәbl	a. 可接近的, 可亲近的	[法] 可接近的, 可进入的, 可亲近的
-approaches	8		处理
-approaching	6		v. 进场；侵入；接近（approach的ing形式）
+approaches	1		处理
+approaching	1		v. 进场；侵入；接近（approach的ing形式）
 approbate	10	'æprәubeit	vt. 认可, 许可, 批准	[法] 依法许可, 核准, 通过
 approbated	10	ˈæprəubeitid	v. 许可, 认可, 承认( approbate的过去式和过去分词 )
 approbating	10	ˈæprəubeitɪŋ	v. 许可, 认可, 承认( approbate的现在分词 )
@@ -9927,36 +9927,36 @@ appropriable	10	ә'prәupriәbl	a. 可供专用的
 appropriacy	10	əˈprəʊpriəsi	n. （措词的）准确性, 中肯, 恰到好处
 appropriate	1	ә'prәupriәt	a. 适当的	[经] 适当的, 拨出, 占用
 appropriate to	1	əˈprəupriit tu:	将（某物）分配给…
-appropriated	8		[经] 拨款
+appropriated	1		[经] 拨款
 appropriately	4		adv. 适当的, 恰如其分的, 恰当的, 合适的
 appropriatement	10	әˊproupriitmәnt	n. 适当
 appropriateness	6	ə'prəupriətnis	n. 适当；适合
-appropriates	10	əˈprəupriits	n. 适当的, 恰当的( appropriate的名词复数 ); （不适当地）擅用; 拨出（款项等）; 把…据为己有	v. （不适当地）擅用( appropriate的第三人称单数 ); 拨出（款项等）; 把…据为己有; 顺手牵羊
-appropriating	10	ə'prəʊprɪət	a. 适当的	vt. 占用；拨出
+appropriates	1	əˈprəupriits	n. 适当的, 恰当的( appropriate的名词复数 ); （不适当地）擅用; 拨出（款项等）; 把…据为己有	v. （不适当地）擅用( appropriate的第三人称单数 ); 拨出（款项等）; 把…据为己有; 顺手牵羊
+appropriating	1	ə'prəʊprɪət	a. 适当的	vt. 占用；拨出
 appropriation	4	әprәupri'eiʃәn	n. 拨用, 挪用, 拨款	[经] 拨款, 挪用
-appropriations	10	əprəʊpr'ɪeɪʃnz	n. 挪用（appropriation的复数形式）
+appropriations	4	əprəʊpr'ɪeɪʃnz	n. 挪用（appropriation的复数形式）
 appropriative	10	ә'prәupriәtiv	a. 供专用的, 挪用的
 appropriator	8		n. 拨给者, 盗用者	[法] 盗用者, 侵吞者, 挪用者
 appropriators	10	ə'prəuprieitə	n. 占用者；擅用者
 approvable	10	ә'pru:vәbl	a. 可核准的
 approval	3	ә'pru:vl	n. 赞成, 批准	[化] 核准
 approval from corporate	3		家庭中掌管财务的配偶对大额消费的戏称式审批
-approvals	10	əˈpru:vəlz	n. 赞许( approval的复数形式 ); 批准; 赞成; [复数][商业]包退换商品
+approvals	3	əˈpru:vəlz	n. 赞许( approval的复数形式 ); 批准; 赞成; [复数][商业]包退换商品
 approve	2	ә'pru:v	vt. 赞同, 核准, 为...提供证据	vi. 赞许
 approve a bill	2		批准一项法案
 approve of	2		赞成,批准…
 approve oneself	5		证明自己是…
-approved	4	ә'pru:vd	a. 被认可的；经过检验的
+approved	2	ә'pru:vd	a. 被认可的；经过检验的
 approver	8	ә'pru:vә(r)	n. 批准者, 赞成者	[计] 验证程序
-approves	10	əˈpru:vz	v. 赞成, 同意( approve的第三人称单数 ); 批准; 认可; 核准
-approving	8	әp'ru:viŋ	a. 赞成的
+approves	2	əˈpru:vz	v. 赞成, 同意( approve的第三人称单数 ); 批准; 认可; 核准
+approving	2	әp'ru:viŋ	a. 赞成的
 approvingly	7	әp'ru:viŋli	adv. 赞许地, 满意地
 approx	6	ə'prɒks	abbr. 大约（Approximate）
 approximate	5	ә'prɒksimәt	a. 大约的, 接近的, 近似的	vt. 接近, 使接近, 粗略估计	vi. 接近于
 approximately	3	ә'prɒksimәtli	adv. 大约, 大致, 近于	[经] 大约, 近似
-approximates	10	əˈprɔksimits	v. 近似, 接近( approximate的第三人称单数 ); 近似计算, 概略估算
+approximates	5	əˈprɔksimits	v. 近似, 接近( approximate的第三人称单数 ); 近似计算, 概略估算
 approximation	5	ә.prɒksi'meiʃәn	n. 接近, 近似值	[医] 接近; 近似
-approximations	10	əprɒksɪ'meɪʃnz	n. 接近( approximation的复数形式 ); <数>近似值; 近似额; 粗略估计
+approximations	5	əprɒksɪ'meɪʃnz	n. 接近( approximation的复数形式 ); <数>近似值; 近似额; 粗略估计
 approximative	10	ә'prɔksimәtiv	a. 近似的
 approximator	10	ə'prɒksɪmeɪtə	n. 接近者, 近似者
 appt	10	'æpt	abbr. appoint 约定; 指定（时间, 地点）; appointment 指定
@@ -9964,7 +9964,7 @@ appui	10	æ'pwi:	<法> n.支撑, 支持
 appulse	10	ә'pʌls	n. 趋向, 撞击
 appulsion	10	ә'pʌlʃәn	n. 趋向, 撞击
 appurtenance	9	ә'pә:tinәns	n. 附属物, 附件	[化] 附属设备
-appurtenances	10	ə'pɜ:tnənsɪz	n. 附件; 附属物; 器械; 设备; 附件, 附属物, 从属权利( appurtenance的复数形式 )
+appurtenances	9	ə'pɜ:tnənsɪz	n. 附件; 附属物; 器械; 设备; 附件, 附属物, 从属权利( appurtenance的复数形式 )
 appurtenant	10	ә'pә:tinәnt	a. 附属的, 从属的	n. 附属物
 appy	9		n. (Appy)人名；(法)阿皮	abbr. 附件切除术（appendectomy）
 apr	6		[计] 替换通路再试器
@@ -9972,7 +9972,7 @@ apramycin	10	,æprә'maisin	阿泊拉霉素
 apricate	10	'æprəkeɪt	vi.,vt. [罕用语](使)晒太阳(取暖)
 aprication	10	,eipri'keiʃәn	日光浴
 apricot	5	'eiprikɒt	n. 杏子, 杏树, 杏黄色	a. 杏黄色的
-apricots	10	'eɪprɪkɒts	n. 杏( apricot的复数形式 ); 杏仁; 杏树; 杏黄色
+apricots	5	'eɪprɪkɒts	n. 杏( apricot的复数形式 ); 杏仁; 杏树; 杏黄色
 april	1	'eiprәl	n. 四月
 april fool	3		愚人节中受愚弄者
 april weather	2		乍雨乍晴,变化不定的情绪
@@ -9985,7 +9985,7 @@ apron	5	'eiprәn	n. 围裙	[医] 围裙
 aproned	9	'eɪpr(ə)n	n. 围裙；[航] 停机坪；舞台口	vt. 着围裙于；围绕	n. (Apron)人名；(俄)阿普龙
 apronful	10	'eiprәnful	n. 满满一围裙
 apronfuls	10	'eiprənful	n. 满满一围裙（的数量）
-aprons	10	ˈeiprənz	n. 围裙( apron的复数形式 ); 停机坪, 台口（舞台幕前的部份）
+aprons	5	ˈeiprənz	n. 围裙( apron的复数形式 ); 停机坪, 台口（舞台幕前的部份）
 apropos	8	.æprә'pәu	a. 适当的, 恰好的	adv. 适当地, 恰好地
 aproposity	10	,æprә'pәusiti	n. 恰当, 贴切
 aprosexia	10	,eiprɔ'seksiә	n. 注意力无法集中
@@ -9999,7 +9999,7 @@ apte	10	'æpt	abbr. advance passenger train express (149 mph British turbine-p
 apteral	10	'æptәrәl	a. 无翅的, 无翼的, 无侧柱的
 apterous	10	'æptәrәs	a. 无翅的, 无翼的	[医] 无翅的
 aptitude	6	'æptitju:d	n. 资质, 才能, 自然倾向	[医] 资质, 才能
-aptitudes	10	ˈæptitju:dz	n. （学习方面的）才能, 资质, 天资( aptitude的复数形式 )
+aptitudes	6	ˈæptitju:dz	n. （学习方面的）才能, 资质, 天资( aptitude的复数形式 )
 aptitudinal	10	,æpti'tju:dinəl	a. 聪明的；有倾向的
 aptitudinally	10	,æpti'tju:dinəli	adv. aptitude的变形
 aptly	6	'æptli	adv. 适当地, 适宜地
@@ -10032,7 +10032,7 @@ aqualung	10	'ækwәlʌŋ	n. 水中呼吸器
 aqualungs	10	'ækwəlʌŋ	n. 水中呼吸器；水肺	vi. 使用水中呼吸器潜水
 aquamanile	10	,ækwәmә'naili	n. 中世纪的水罐, 弥撒时洗手的水盆
 aquamarine	8	.ækwәmә'ri:n	n. 海蓝宝石, 浅绿色	[化] 海蓝宝石
-aquamarines	10	ˌækwəməˈri:nz	n. 绿玉, 碧绿色( aquamarine的复数形式 )
+aquamarines	8	ˌækwəməˈri:nz	n. 绿玉, 碧绿色( aquamarine的复数形式 )
 aquamarsh	10	'ækwәmɑ:ʃ	水沼地, 沼泽
 aquametry	10	ә'kwæmitri	滴定测水法
 aquamotrice	10	,ækwә'mәutris	匙斗式挖泥(机)船
@@ -10046,7 +10046,7 @@ aquapulper	10	'ækwә,pʌlpә	水力碎浆机
 aquapuncture	10	,ækwә'pʌŋktʃә	皮下注水法
 aquarelle	10	.ækwә'rel	n. 透明水彩画, 透明水彩画法
 aquarellist	10	,ækwә'relist	透明水彩画家
-aquaria	10	ә'kwєәriә	pl. 养鱼池, 养鱼缸, 水族馆
+aquaria	4	ә'kwєәriә	pl. 养鱼池, 养鱼缸, 水族馆
 aquarian	9	ә'kweәriәn	n. 宝瓶座时段(约1月21日至2月19日)生的人	a. 宝瓶座时代的, 太空时代的
 aquarist	10	ә'kweәrist	n. 水族馆管理人, 水族养殖业余爱好者
 aquarium	4	ә'kwєәriәm	n. 水族馆, 养鱼池, 水草缸	[医] 培养缸
@@ -10059,19 +10059,19 @@ aquatel	10	,ækwә'tel	n. <英>水上旅馆(由停泊在船坞的若干游艇组
 aquathenics	10	,ækwә'θeniks	水上体操
 aquatic	5	ә'kwætik	n. 水生动物, 水生植物	a. 水生的, 水中的, 水上的
 aquatint	8	'ækwәtint	n. 凹板腐蚀制版法
-aquatinted	10	'ækwətɪnt	【印刷】	n. 凹板腐蚀制版法；凹板腐蚀制版法制成的印版	vt.,vi. 用凹板腐蚀法制(版)或蚀刻(图案等)
-aquatinting	10	'ækwətɪnt	【印刷】	n. 凹板腐蚀制版法；凹板腐蚀制版法制成的印版	vt.,vi. 用凹板腐蚀法制(版)或蚀刻(图案等)
-aquatints	10	'ækwətɪnt	n. 凹版腐蚀制版法	v. 用凹板腐蚀法制版
+aquatinted	8	'ækwətɪnt	【印刷】	n. 凹板腐蚀制版法；凹板腐蚀制版法制成的印版	vt.,vi. 用凹板腐蚀法制(版)或蚀刻(图案等)
+aquatinting	8	'ækwətɪnt	【印刷】	n. 凹板腐蚀制版法；凹板腐蚀制版法制成的印版	vt.,vi. 用凹板腐蚀法制(版)或蚀刻(图案等)
+aquatints	8	'ækwətɪnt	n. 凹版腐蚀制版法	v. 用凹板腐蚀法制版
 aquavit	9	'ækwәvit	n. 白兰地, 白兰地烈性酒
 aqueduct	7	'ækwidʌkt	n. 水管, 沟渠, 导管	[医] 水管
-aqueducts	10	'ækwɪdʌkts	n. 沟渠( aqueduct的复数形式 ); 引水渠; 导水管; 高架渠
+aqueducts	7	'ækwɪdʌkts	n. 沟渠( aqueduct的复数形式 ); 引水渠; 导水管; 高架渠
 aqueous	8	'eikwiәs	a. 水的, 似水的, 水成的	[化] 水的; 含水的; 水成的
 aquiclude	10	'ækwi,klu:d	n. 含水土层
 aquicultural	10	,ækwi'kʌltʃәrәl	a. (=aquacultural)溶液培养的, 水栽法的
 aquiculture	10	'ækwi.kʌltʃә	n. 水产养殖
 aquifer	6	'ækwifә	[化] 含水层
 aquiferous	10	æ'kwifәrәs	a. 含水的, 蓄水的
-aquifers	10	æk'waɪfəz	n. 地下蓄水层, 砂石含水层( aquifer的复数形式 )
+aquifers	6	æk'waɪfəz	n. 地下蓄水层, 砂石含水层( aquifer的复数形式 )
 aquiform	10	'eikwifɔ:m	a. 水状的；液体的
 aquifuge	10	'ækwә,fju:dʒ	[地质]不透水层
 aquila	10	'ækwilә	n. 天鹰座；亚桂拉（意大利中部城市）
@@ -10102,7 +10102,7 @@ arabbing	10	'ærəb	n. ☉阿拉伯人；出生(或居住)在阿拉伯的人	adj
 arabella	8	,ærә'belә	n. 阿拉贝拉(f.)
 arabesque	8	.ærә'besk	n. 阿拉伯式花饰
 arabesqued	10	,ærə'besk	n. 蔓藤花纹；阿拉伯式花纹	n. (Arabesque)人名；(法)阿拉贝克；(西)阿拉韦斯克
-arabesques	10	ˌærəˈbesks	n. 阿拉伯式花饰( arabesque的复数形式 ); 错综图饰; 阿拉伯图案; 阿拉贝斯克芭蕾舞姿（独脚站立, 手前伸
+arabesques	8	ˌærəˈbesks	n. 阿拉伯式花饰( arabesque的复数形式 ); 错综图饰; 阿拉伯图案; 阿拉贝斯克芭蕾舞姿（独脚站立, 手前伸
 arabesquitic	10	,ærә'beskitik	花纹(结构)的
 arabia	4	ә'reibiә	n. 阿拉伯半岛
 arabian	6	ә'reibiәn	a. 阿拉伯的, 阿拉伯人的
@@ -10203,22 +10203,22 @@ arbela	10	ɑ:'bi:lə	n. 阿贝拉（古波斯城市）
 arbil	10	'ɑ:bil	n. 埃尔比勒（伊拉克城市，等于Erbil）
 arbite	10	'ɑ:bait	一种安全炸药
 arbiter	6	'ɑ:bitә	n. 仲裁人, 裁决者, 公断人	[计] 判优程序
-arbiters	10	ˈɑ:bɪtəz	n. 仲裁人, 裁决者( arbiter的复数形式 )
+arbiters	6	ˈɑ:bɪtəz	n. 仲裁人, 裁决者( arbiter的复数形式 )
 arbitrable	10	'ɑ:bitrәbl	a. 可仲裁的
 arbitrage	6	.ɑ:bi'trɑ:ʒ	n. 套利, 套汇, 仲裁	[经] 套汇, 套利, 公断
 arbitrageur	9	'ɑ:bitræ'ʒ\\\\:(r)	n. 从事于套利(套汇)之人
-arbitrageurs	10	ɑ:bɪtrɑ:'ʒɜ:rz	套汇人
+arbitrageurs	9	ɑ:bɪtrɑ:'ʒɜ:rz	套汇人
 arbitral	9	'ɑ:bitrәl	a. 仲裁的	[法] 可仲裁的, 仲裁的, 公断的
 arbitrament	10	ɑ:'bitrәmәnt	n. 仲裁, 裁决权, 仲裁结论	[经] 裁决, 判断
 arbitrarily	6	'ɑ:bitrәrili	adv. 任意地, 武断地, 专横地, 反复无常地
 arbitrariness	8	'ɑ:bitrәrinis	n. 任意, 武断, 专断, 反复无常
 arbitrary	4	'ɑ:bitrәri	a. 任意的, 武断的, 专治的, 霸道的
 arbitrate	8	'ɑ:bitreit	vt. 仲裁, 公断	vi. 进行仲裁
-arbitrates	10	ˈɑ:bɪˌtreɪts	v. 仲裁, 公断( arbitrate的第三人称单数 )
-arbitrating	10	'ɑːbɪtreɪt	vt. 仲裁；公断
+arbitrates	8	ˈɑ:bɪˌtreɪts	v. 仲裁, 公断( arbitrate的第三人称单数 )
+arbitrating	8	'ɑːbɪtreɪt	vt. 仲裁；公断
 arbitration	5	.ɑ:bi'treiʃәn	n. 仲裁, 公断	[计] 仲裁
 arbitrator	5	'ɑ:bitreitә	n. 仲裁人, 公断者	[经] 公断人, 仲裁人
-arbitrators	10	'ɑːbɪtreɪtə	n. 公断人, 仲裁人
+arbitrators	5	'ɑːbɪtreɪtə	n. 公断人, 仲裁人
 arbitrement	10	ɑ:'bitrəmənt	n. = arbitrament
 arbitress	10	'ɑ:bitris	n. 女仲裁人
 arbitron	10	'ɑ:bitrɔn	电视节目观看状况设备
@@ -10250,7 +10250,7 @@ arborous	10	'ɑ:bәrәs	a. (=arboreous)树木茂盛的,栖于树上的,树状的
 arborvitae	9	ɑ:bә'vaiti:	n. 金钟柏, 小脑活树
 arbos	10	'ɑːbəʊ	adj. 【病理学】(疾病)由节肢动物(如蚊子等)传播的，虫媒的
 arbour	9	'ɑ:bә	n. 藤架, 凉亭	[机] 心轴
-arbours	10	ˈɑ:bəz	n. 藤架, 凉亭( arbour的复数形式 )
+arbours	9	ˈɑ:bəz	n. 藤架, 凉亭( arbour的复数形式 )	n. 藤架, 凉亭	[机] 心轴
 arbroath	8	ɑ:'brəuθ	n. 阿布罗斯（苏格兰北海海岸的渔港）
 arbuscle	10	'ɑ:bʌsl	灌木, 矮树
 arbuscular	10	ɑ:'bʌskjulә	灌木的
@@ -10268,11 +10268,11 @@ arc-boutant	10	'ɑ:kbaʊt'ænt	飞拱
 arc-second	10	'ɑ:ks'ekənd	角秒
 arca	10	'ɑ:kә	n. 槟榔树或其果实
 arcade	5	ɑ:'keid	n. 拱廊, 拱形建筑物, 有拱廊的街道	[医] 弓形组织, 连拱
-arcaded	9	ɑ:'keidid	a. 有拱廊的, 有拱顶装饰的
-arcades	10	ɑ:ˈkeɪdz	n. 商场( arcade的复数形式 ); 拱形走道（两旁有商店或娱乐设施）; <建>连拱廊; 拱形建筑物
+arcaded	5	ɑ:'keidid	a. 有拱廊的, 有拱顶装饰的
+arcades	5	ɑ:ˈkeɪdz	n. 商场( arcade的复数形式 ); 拱形走道（两旁有商店或娱乐设施）; <建>连拱廊; 拱形建筑物
 arcadia	8	ɑ:'keidiә	n. 世外桃源；阿卡狄亚（古希腊一山区, 人情淳朴, 生活愉快）
 arcadian	8	ɑ:'keidiәn	a. 阿卡迪亚的；田园牧歌式的, 田园的
-arcading	9	ɑ:'keidiŋ	n. 连拱饰	v. 使有拱廊（arcade的ing形式）
+arcading	5	ɑ:'keidiŋ	n. 连拱饰	v. 使有拱廊（arcade的ing形式）
 arcana	8	ɑ:'keinə	n. 奥秘；神秘；深奥的知识（arcanum的复数）
 arcane	6	ɑ:'kein	a. 神秘的, 晦涩难解的
 arcaner	10	aːˊkeinә	不可解的(比较级)
@@ -10285,7 +10285,7 @@ arcate	10	'ɑ:keit	弓形的
 arcature	10	'ɑ:kәtʃә	n. 小拱廊, 假拱廊
 arccos	10	'ɑ:kəʊz	反余弦
 arce	8		n. 阿尔塞（人名）
-arced	10	ɑ:kt	vi. 形成拱状物（arc的过去式与过去分词形式）
+arced	8	ɑ:kt	vi. 形成拱状物（arc的过去式与过去分词形式）
 arch	4	ɑ:tʃ	n. 拱门, 拱形, 足弓	vt. 使成弓形	vi. 拱起, 成弓形	a. 主要的, 调皮的, 傲慢无礼的, 狡猾的
 arch above	4		拱悬于…之上
 arch over	4	ɑ:tʃ ˈəuvə	拱悬于…之上, 把…拱盖起来
@@ -10302,7 +10302,7 @@ archaeologic	10	,ɑ:kiə'lɔdʒik	a. archaeology的变形
 archaeological	4	.ɑ:kiә'lɒdʒikl	a. 考古学的, 考古学上的
 archaeologically	8		从考古学的角度来说（archaeological的副词形式）
 archaeologist	4	.ɑ:ki'ɒlәdʒist	n. 考古学家
-archaeologists	10	ˌɑ:kɪˈɔlədʒɪsts	n. 考古学家( archaeologist的复数形式 )
+archaeologists	4	ˌɑ:kɪˈɔlədʒɪsts	n. 考古学家( archaeologist的复数形式 )
 archaeologize	10	,ɑ:ki'ɔlәdʒaiz	vi.从事考古,研究考古学
 archaeology	5	.ɑ:ki'ɒlәdʒi	n. 考古学
 archaeomagnetism	10	,ɑ:kiә'mæ^nәtizәm	n. 地磁定年术( 指通过测量地磁场对陶器等的磁化程度来确定其年代的一种考古手段)
@@ -10324,25 +10324,25 @@ archaizing	10	'ɑːkeɪaɪz	vi. 仿古, 用古体	vt. 使有古风
 archangel	8	'ɑ:keindʒәl	n. 天使长, 第八级天使
 archangelic	10	,ɑ:kæn'dʒelik	a. 天使长的, 大天使的
 archangelical	10	,ɑ:kæn'dʒelik;-kəl	a. (似)天使长的
-archangels	10	ˈɑ:keindʒəlz	n. 天使长, 大天使( archangel的复数形式 )
+archangels	8	ˈɑ:keindʒəlz	n. 天使长, 大天使( archangel的复数形式 )
 archanthropine	10	ɑ:'kænθrәpain	n. 猿人,(已灭绝的猿与人之间的) 灵长目动物
 archbishop	4	'ɑ:tʃ'biʃәp	n. 大主教
 archbishopric	8	.ɑ:tʃ'biʃәprik	n. 大主教之职(或辖区)
-archbishops	10	ɑ:tʃˈbɪʃəps	n. （基督教会的）大主教( archbishop的复数形式 )
+archbishops	4	ɑ:tʃˈbɪʃəps	n. （基督教会的）大主教( archbishop的复数形式 )
 archcompetitor	10	,ɑ:tʃkəm'petitə	n. 最大的竞争对手，头号竞争者
 archconservative	10	ɑ:tʃkən'sɜ:vətɪv	n. & adj. 极端保守的人（的）
 archdeacon	6	.ɑ:tʃ'di:kәn	n. 领班神父, (英国国教会)会吏总
 archdeaconry	9	.ɑ:tʃ'di:kәnri	n. 会吏总的监察区, 会吏总的职位
 archdiocesan	8	,ɑ:tʃdai'ɔsisən	a. archdiocese的变形
 archdiocese	7	.ɑ:tʃ'daiәsis	n. 大主教之管区
-archdioceses	10	ˈɑ:tʃˈdaiəsisiz	n. 大主教的管区( archdiocese的复数形式 )
+archdioceses	7	ˈɑ:tʃˈdaiəsisiz	n. 大主教的管区( archdiocese的复数形式 )
 archducal	10	'ɑ:tʃ'dju:kl	a. 大公的
 archduchess	10	'ɑ:tʃ'dʌtʃis	n. 大公夫人, 女大公
 archduchy	10	'ɑ:tʃ'dʌtʃi	n. 公国
 archduke	8	'ɑ:tʃ'dju:k	n. 大公
 archdukes	10	'ɑːtʃdjuːk	n. 大公，皇太子
 archecentric	10	,ɑ:ki'sentrik	建筑中心的, 建筑的
-arched	6	ɑ:tʃt	a. 弓形结构的, 拱形的
+arched	4	ɑ:tʃt	a. 弓形结构的, 拱形的
 archedictyon	10	,ɑ:ki'diktiɔn	原脉网
 archegoniate	10	,ɑ:ki'^әjniit	n. 颈卵器植物(如苔藓、蕨类植物等)
 archenemy	8	.ɑ:tʃ'enimi	n. 魔王, 主要敌人
@@ -10366,7 +10366,7 @@ archery	7	'ɑ:tʃәri	n. 射箭术
 archethallus	10	ɑ:ki'θælʌs	古原植体
 archetypal	6	'ɑ:kitaipl	a. 原型的
 archetype	6	'ɑ:tʃtaip	n. 原型
-archetypes	10	'ɑ:kɪtaɪps	n. 典型( archetype的复数形式 ); 原型
+archetypes	6	'ɑ:kɪtaɪps	n. 典型( archetype的复数形式 ); 原型
 archetypical	8	,ɑ:ki'tipikəl	a. 典型的
 archfiend	10	'ɑ:tʃ'fi:nd	n. 大恶魔, (魔王)撒旦
 archiannelida	10	'ɑ:kiə'nelidə	n. [无脊椎] 原环虫纲
@@ -10391,12 +10391,12 @@ archimedean	9	.ɑ:ki'mi:diәn	a. 阿基米德的
 archimedes	8	.ɑ:ki'mi:di:z	n. 阿基米德
 archine	10	ɑ:'ʃi:n	n. 俄尺(俄罗斯长度单位)
 archineuron	10	ɑ:ki'njuәrәn	原始神经元
-arching	8	'ɑ:tʃiŋ	[机] 拱作用, 架拱
+arching	4	'ɑ:tʃiŋ	[机] 拱作用, 架拱
 archipallium	10	ɑ:kɪ'pælɪəm	原皮层
 archipelagic	10	,ɑ:kipә'lædʒik	a. 群岛的, 多岛海的
 archipelago	6	.ɑ:ki'pelәgәu	n. 群岛, 多岛屿的海
 archipelagoes	10	ˌɑ:kəˈpeləˌgəʊz	n. 群岛, 列岛( archipelago的名词复数 ); 多岛屿的海
-archipelagos	10	ˌɑ:kəˈpeləˌgəʊz	n. 群岛, 列岛( archipelago的复数形式 ); 多岛屿的海
+archipelagos	6	ˌɑ:kəˈpeləˌgəʊz	n. 群岛, 列岛( archipelago的复数形式 ); 多岛屿的海
 archipenko	10	ˌɑ:kəˈpeŋkəʊ	阿尔西品科; 亚历山大·波菲利艾维奇((1887-1964) 俄裔美国雕刻家; 以其立体主义及纯抽象主义作品著名; 如<决斗>
 archiphoneme	10	,ɑ:ki'fәuni:m	n. [语]原(始)音位,原(始)音素,超音位(素)
 archiplasm	10	'ɑ:kiplæzәm	原形质
@@ -10404,8 +10404,8 @@ archistome	10	'ɑ:kә,stәum	胚孔
 architect	3	'ɑ:kitekt	n. 建筑师, 设计者, 缔造者
 architected	9	'ɑːkɪtekt	n. 建筑师	缔造者
 architectonic	9	.ɑ:kitek'tɒnik	a. 建筑学上的, 结构严谨合理的, 知识体系化的
-architectonics	10	,ɑ:kitek'tɔniks	n. 建筑学, 建筑原理
-architects	10	ˈɑ:kitekts	n. 建筑师( architect的复数形式 ); 设计师; 缔造者; 创造者
+architectonics	9	,ɑ:kitek'tɔniks	n. 建筑学, 建筑原理
+architects	3	ˈɑ:kitekts	n. 建筑师( architect的复数形式 ); 设计师; 缔造者; 创造者
 architectural	4	.ɑ:ki'tektʃәrәl	a. 有关建筑的, 建筑学的
 architectural engineering	4	ˌɑ:kɪˈtektʃərəl ˌendʒiˈniəriŋ	建筑工程
 architectural ornament	5	ˌɑ:kɪˈtektʃərəl ˈɔ:nəmənt	建筑装饰
@@ -10413,16 +10413,16 @@ architectural plan	4	ˌɑ:kɪˈtektʃərəl plæn	建筑平面图
 architectural style	4	ˌɑ:kɪˈtektʃərəl stail	建筑风格
 architecturally	7		adv. 建筑(学)上, 有一定结构地
 architecture	3	'ɑ:kitektʃә	n. 建筑学, 建筑式样	[计] 体系结构
-architectures	10	'ɑ:kɪtektʃərz	n. 建筑学( architecture的复数形式 ); 建筑风格; 体系结构; （总体、层次）结构
+architectures	3	'ɑ:kɪtektʃərz	n. 建筑学( architecture的复数形式 ); 建筑风格; 体系结构; （总体、层次）结构
 architrave	8	'ɑ:kitreiv	n. 柱顶过梁, 门窗的头线条板
 archival	6	ɑ: 'kaivәl	a. 档案的, 档案中的
 archive	4	'ɑ:kaiv	vt. 把...存档	n. 档案馆, 档案文件	[计] 挡案库, 存档
-archived	8	'ɑ:rkaɪvd	v. 存档( archive的过去式和过去分词 )
-archives	8	'ɑ:kaivz	n. 档案, 档案室	[法] 公文档案, 案卷, 档案保管处
-archiving	9		[计] 归档, 档案存放
+archived	4	'ɑ:rkaɪvd	v. 存档( archive的过去式和过去分词 )
+archives	4	'ɑ:kaivz	n. 档案, 档案室	[法] 公文档案, 案卷, 档案保管处
+archiving	4		[计] 归档, 档案存放
 archivism	10	'ɑ:kivizm	归档的过程, 归档
 archivist	7	'ɑ:kivist	n. 案卷保管员	[法] 档案保管人
-archivists	10	'ɑ:kɪvɪsts	n. 档案保管员( archivist的复数形式 )
+archivists	7	'ɑ:kɪvɪsts	n. 档案保管员( archivist的复数形式 )
 archlute	10	'ɑ:tʃ,lu:t	n. 大型弓形诗琴
 archly	8	'ɑ:tʃli	adv. 狡猾地, 顽皮地, 主要地, 淘气地
 archmonetarist	10	ɑ:k'mʌnitәrist, ɑ:kmɔ'nitærist	极端货币论者, 货币论的热烈拥护者
@@ -10437,11 +10437,11 @@ archpriest	10	'ɑ:tʃ'pri:st	n. 大司祭, 大祭司
 archrival	8	'ɑ:tʃ'rɑɪvəl	n. 主要竞争对手
 archrivals	10	'ɑːtʃ'raɪvəl	主要竞争对手
 archway	6	'ɑ:tʃwei	n. 拱门, 拱道
-archways	10	ˈɑ:tʃweiz	n. 拱门, 拱道( archway的复数形式 )
+archways	6	ˈɑ:tʃweiz	n. 拱门, 拱道( archway的复数形式 )
 archwise	10	'ɑ:tʃwaiz	adv. 拱廊似地, 成弓形地
 archy	10	'ɑ:tʃi	a. 拱形的, 曲线形的
 arciform	10	'ɑ:sifɒ:m	a. 拱状的, 弓形的	[医] 弓形的, 弓状的
-arcing	9		[机] 电弧作用
+arcing	8		[机] 电弧作用
 arcjet	10	'ɑ:kdʒәt	电弧火箭, 电弧加热等离子体射流
 arcked	@arc
 arcking	@arc
@@ -10450,7 +10450,7 @@ arcminute	8		弧分
 arco	9	'ɑ:kәu	a. [音乐]以弓拉的
 arcograph	10	'ɑ:kәgrɑ:f	n. 圆弧规
 arcotron	10	'ɑ:kәtrɔn	显光管
-arcs	10	ɑ:ks	n. 弧, 弧线( arc的名词复数 ); 弧形物
+arcs	4	ɑ:ks	n. 弧, 弧线( arc的名词复数 ); 弧形物
 arcsec	10	'ɑ:ksek	abbr. arcsecant 反正割
 arcsin	10	'ɑ:ksɪn	abbr. arcsine 反正弦
 arcsine	10	,ɑ:k'sain	反正弦
@@ -10483,11 +10483,11 @@ arduously	9		adv. 严酷地；费力地
 arduousness	10	'a:djuəsnis	n. 艰难, 艰苦, 艰辛, 奋斗
 are	8	ɑ:	be的现在时复数或第二人称单数
 area	1	'єәriә	n. 区域, 面积, 范围, 空地	[计] 区域
-area bombing	3	ˈɛəriə ˈbɔmiŋ	n. 区域轰炸
+area bombing	2	ˈɛəriə ˈbɔmiŋ	n. 区域轰炸
 area code	2		分区电话号码
 area unit	1	ˈɛəriə ˈju:nit	区域单位
 areal	8	'εәriәl	a. 地区的；面积的；广大的
-areas	8		n. 区域, 领域；面积（area的复数形式）
+areas	1		n. 区域, 领域；面积（area的复数形式）	n. 区域, 面积, 范围, 空地	[计] 区域
 areaway	10	'eәriәwei	n. 通道
 areawide	8	'eərɪə,waɪd	a. 全区域的；覆盖全区的
 areca	10	'ærikә	n. 槟榔树, 槟榔	[化] 槟榔属
@@ -10527,7 +10527,7 @@ areopycnometer	10	,æriәpik'nɔmitә	稠液比重计
 areosis	10	æ'riәusis	疏松, 稀薄
 areostyle	10	ә'ri:әstail	n. (=araeostyle)疏柱式建筑	a. (=araeostyle)疏柱式的
 arepa	10	əˈreɪpə	n. 阿瑞巴玉米饼（哥伦比亚传统烹制的烤玉米饼或炸玉米饼）
-ares	9	'єәri:z	n. 战神阿瑞斯
+ares	8	'єәri:z	n. 战神阿瑞斯
 arescent	10	ә'resnt	干燥, 变干
 arest	10	ɑː; ə	be的第一、二、三人称复数和第二人称单数, 现在陈述语气[见be]
 aretation	10	,æri'teiʃәn	孔道狭窄
@@ -10552,7 +10552,7 @@ argentina	4	.ɑ:dʒәn'ti:nә	n. 阿根廷
 argentinas	10	,ɑ:dʒən'ti:nə	n. 阿根廷（位于拉丁美洲）
 argentine	6	'ɑ:dʒәntain	n. 银, 银白色金属, 银白色鱼鳞, 阿根廷人	a. 银的, 银色的, 阿根廷的
 argentinean	8	,ɑ:dʒәn'tiniәn	阿根廷的, 阿根廷人的, 阿根廷人
-argentines	10	ˈɑ:dʒəntainz	n. 银( Argentine的复数形式 ); 银色素; 银色工艺材料; 阿根廷人
+argentines	6	ˈɑ:dʒəntainz	n. 银( Argentine的复数形式 ); 银色素; 银色工艺材料; 阿根廷人
 argentinian	6	,a:dʒən'tiniən	n. 阿根廷人	a. 阿根廷的；阿根廷人的
 argentite	10	'ɑ:dʒәntait	n. 辉银矿
 argentocyanide	10	ɑ:,dʒentәu'saiәnaid	银氰化物
@@ -10602,9 +10602,9 @@ argue out	1		把…辩论清楚
 argue over	1		争论…,辩论…
 argue the toss	3		对决定提出异议,反对或抗议已经无法挽回的决定
 argue with	1		和…辩论
-argues	10	ˈɑ:ɡju:z	v. 争吵, 辩论( argue的第三人称单数 ); 坚决主张; 提出理由证明; 说服
+argues	1	ˈɑ:ɡju:z	v. 争吵, 辩论( argue的第三人称单数 ); 坚决主张; 提出理由证明; 说服
 argufy	10	'ɑ:gjufai	v. 争论, 说服
-arguing	9		v. 争辩；争吵（argue的ing形式）
+arguing	1		v. 争辩；争吵（argue的ing形式）
 argument	1	'ɑ:gjumәnt	n. 争论, 论证, 论据, 自变量	[计] 参数
 argumentation	8	.ɑ:gjumen'teiʃәn	n. 争论, 辩论, 论证, 论据	[化] 论证
 argumentative	7	.ɑ:gju'mentәtiv	a. 好辩的, 引起争论的, 论证式的	[法] 争辩的, 辩论的, 有争议的
@@ -10635,7 +10635,7 @@ ariadne	8	,æri'ædni	n. [希神]阿里阿德涅(国王Minos的女儿,曾给情�
 arian	8	'eәriәn	a. 信奉阿里乌斯教的；阿里乌斯派的
 ariane	8	,æri'æn	n. 阿里安（公司名）；阿丽亚娜（火箭名）；艾丽安（女子名）
 arianize	10	'εəriənaiz	vt.,vi. (使)信奉阿里乌教义
-arias	8		n. 阿里亚斯（姓氏）
+arias	6		n. 阿里亚斯（姓氏）
 aricine	10	'ærisi:n	里新(萝芙木叶中的一种生物碱)阿锐素
 aricite	10	'ærisait	水钙沸石
 arid	5	'ærid	a. 干燥的, 不毛的
@@ -10673,13 +10673,13 @@ aristate	10	ә'risteit	a. 有芒的, 有刺的
 aristide	8		n. (Aristide)人名；(法、意、希、罗)阿里斯蒂德
 aristo	8	ә'ristәj	n. <英口>(一个)贵族
 aristocardia	10	ә,ristәu'kɑ:diә	心右偏
-aristocracies	10	,ærɪ'stɒkrəsɪ	n. 贵族；贵族统治；上层社会；贵族政治
+aristocracies	5	,ærɪ'stɒkrəsɪ	n. 贵族；贵族统治；上层社会；贵族政治
 aristocracy	5	.æri'stɒkrәsi	n. 贵族, 上层社会, 知识界杰出分子	[法] 贵族政治, 贵族统治
 aristocrat	6	'æristәkræt	n. 贵族
 aristocratic	5	æristә'krætik	a. 贵族的, 主张贵族统绐的, 有贵族气派的
 aristocratical	10	,æristə'krætik; ə,ristə'k- ;-kəl	a. (属于)贵族的；贵族政治的, 具有贵族政治特性的
 aristocratism	10	,æri'stɔkrәtizәm,ә'ristәkræ-	n. 贵族主义, 贵族
-aristocrats	10	æ'rɪstəkræts	n. 贵族( aristocrat的复数形式 )
+aristocrats	6	æ'rɪstəkræts	n. 贵族( aristocrat的复数形式 )	n. 贵族
 aristogenesis	10	ә,ristә'dʒenisis	芒状发生
 aristogenics	10	ә,ristә'dʒeniks	(=eugenics)优生学
 aristolochine	10	ә,ristә'lәukin	马兜铃碱
@@ -10690,7 +10690,7 @@ aristoquin	10	ә'ristәkwin	碳酸奎宁
 aristos	8		n. 贵族 (aristo的变形)
 aristostigment	10	ә,ristә'sti^mәnt	改进型高斯镜头, 室内照相镜头
 aristotelian	7	.æristɒ'ti:ljәn	a. 亚里士多德的, 亚里士多德哲学的	n. 亚里士多德学派的人
-aristotelians	10	,æristɔ'tiljən	a. 亚里士多德的；亚里士多德哲学的	n. 亚里士多德学派的人；经验主义者（等于Aristotelean）
+aristotelians	7	,æristɔ'tiljən	a. 亚里士多德的；亚里士多德哲学的	n. 亚里士多德学派的人；经验主义者（等于Aristotelean）
 aristotle	5	'æristɒtl	n. 亚里士多德
 aristulate	10	'æristju,leit	具小芒的
 arite	10	'ɑ:rait	砷锑镍矿
@@ -10735,14 +10735,14 @@ arm-twisting	10	'ɑ:m,twistin	n. 压力或影响
 arm-wrestle	10	'ɑ:m,resl	vt.,vi. (与…)扳腕子(比手劲)
 arm-wrestling	10	ˈɑ:mˌresliŋ	n. 扳腕子（比手劲）
 armada	7	ɑ:'mɑ:dә	n. 舰队
-armadas	10	ɑ:ˈmɑ:dəz	n. 舰队( armada的复数形式 ); 大队（行进的东西）; (16世纪西班牙的)无敌舰队; （飞机）机群
+armadas	7	ɑ:ˈmɑ:dəz	n. 舰队( armada的复数形式 ); 大队（行进的东西）; (16世纪西班牙的)无敌舰队; （飞机）机群
 armadillo	7	.ɑ:mә'dilәu	n. 犰狳	[医] 南美犰狳
 armageddon	8	,ɑ:mә'^edn	n. [圣经]哈米吉多顿(世界末日善恶决战的战场)
 armagh	5	a:'ma:	n. 阿尔马（地名, 位于北爱尔兰自治区）
 armagnac	8	'ɑ:mәnjæk	n. [亦作a-]阿马尼亚克酒
 armament	6	'ɑ:mәmәnt	n. 军备, 军队, 武器	[机] 武器
 armamentarium	9	,ɑ:mәmәn'teәriәm	[医] 医疗设备
-armaments	10	'ɑ:məmənts	n. 军备(armament的复数形式); 武器装备
+armaments	6	'ɑ:məmənts	n. 军备(armament的复数形式); 武器装备
 armand	8	'ɑ:mɔnd	n. 阿曼德(Herman的异体)(m.)
 armando	9		阿曼多（人名）
 armands	10	'ɑ:mənd	阿曼德(男子名)[Herman的异体]
@@ -10752,13 +10752,13 @@ armanite	10	ɑ:'mænait	胶体锰酸银
 armature	8	'ɑ:mә.tjuә	n. 防卫器官, 盔甲, 电枢, 电缆的铠装	[计] 衔铁
 armatus	10	'ɑ:mәtәs	有刺的
 armband	8	'ɑ:mbænd	n. 臂章
-armbands	10	ˈɑ:mˌbændz	n. 臂带( armband的复数形式 ); 臂章; <英>救生臂环; 充气臂圈
+armbands	8	ˈɑ:mˌbændz	n. 臂带( armband的复数形式 ); 臂章; <英>救生臂环; 充气臂圈
 armboard	10	'ɑ:mbɔ:d	起纹板, 搓花板
 armchair	4	.ɑ:m'tʃєә	n. 扶手椅
-armchairs	10	'ɑ:mtʃeəz	n. 扶手椅( armchair的复数形式 )
-armed	3	ɑ:md	a. 有扶手的, 武装的, 有防卫器官的	[法] 武装的, 持械的, "F带武器的
-armed forces	3		n. 陆海空三军; 武装; 军队; 部队
-armed service	3		武装部队
+armchairs	4	'ɑ:mtʃeəz	n. 扶手椅( armchair的复数形式 )	n. 扶手椅
+armed	1	ɑ:md	a. 有扶手的, 武装的, 有防卫器官的	[法] 武装的, 持械的, "F带武器的
+armed forces	1		n. 陆海空三军; 武装; 军队; 部队
+armed service	1		武装部队
 armenia	6	ɑ:'mi:njә	n. 亚美尼亚
 armeniaceous	10	,ɑ:mәni'eiʃәs	杏黄色的
 armenian	6	ɑ:'mi:njәn	a. 亚美尼亚的, 亚美尼亚人的	n. 亚美尼亚人, 亚美尼亚语
@@ -10767,11 +10767,11 @@ armentomycin	10	,ɑ:mentәu'maisin	畜群霉素
 armepavine	10	,ɑ:mә'peivi:n	杏黄罂粟碱, 高加索罂粟硷
 armet	10	'ɑ:met	n. 头盔
 armful	7	'ɑ:mful	n. 一抱之量
-armfuls	10	ˈɑ:mˌfʊlz	n. （双臂或单臂的）一抱（之量）( armful的复数形式 )
+armfuls	7	ˈɑ:mˌfʊlz	n. （双臂或单臂的）一抱（之量）( armful的复数形式 )
 armguard	10	ɑ:m'ɡɑ:d	n. 护手
 armhole	9	'ɑ:mhәul	n. 袖孔
-armholes	10	ˈɑ:mhəulz	n. 袖孔( armhole的复数形式 )
-armies	10	ˈɑ:miz	n. 军队( army的复数形式 ); 陆军; 大群; 大批
+armholes	9	ˈɑ:mhəulz	n. 袖孔( armhole的复数形式 )	n. 袖孔
+armies	1	ˈɑ:miz	n. 军队( army的复数形式 ); 陆军; 大群; 大批
 armiger	10	'ɑ:midʒә	n. 有佩纹章资格的人, 替骑士拿盔甲的侍从
 armigeral	10	ɑ:'midʒərəl	a. armiger的变形
 armigerous	10	ɑ:'midʒәrәs	a. 有佩带徽章资格的
@@ -10780,11 +10780,11 @@ armilla	10	ɑ:'milә	(车耳轴的)铁环
 armillarisin	10	ɑ:mi'lærisin	假蜜环菌素
 armillary	10	'ɑ:milәri	a. 似手镯的
 armillate	10	'ɑ:mileit	具环的
-arming	9	'ɑ:miŋ	n. 战斗准备, 装弹
+arming	1	'ɑ:miŋ	n. 战斗准备, 装弹
 armipotence	10	-tәns	n. 兵力强大, 军备充实
 armipotent	10	ɑ:'mipәtәnt	a. 兵力强大的, 军备充实的
 armistice	7	'ɑ:mistis	n. 休战, 停战	[法] 休战, 停战, 停火
-armistices	10	ˈɑ:mɪstɪsiz	n. 停火( armistice的复数形式 ); 停战; 休战协议; 停战协议
+armistices	7	ˈɑ:mɪstɪsiz	n. 停火( armistice的复数形式 ); 停战; 休战协议; 停战协议
 armitage	7		n. (Armitage)人名；(英)阿米蒂奇
 armlak	10	'ɑ:mlæk	电枢用亮漆
 armless	8	'ɑ:mlis	a. 无臂的, 无扶手的, 无武器的
@@ -10807,17 +10807,17 @@ armour	4	'ɑ:mә	n. 甲胄, 装甲, 潜水服
 armour-clad	10	'ɑ:mәklæd	a. 装甲的
 armour-piercing	10	'ɑ:mә,piәsiŋ	a. 穿甲的
 armourbearer	10	'ɑ:mә,beәrә(r)	n. 替骑士拿盔甲者
-armoured	5	'ɑ:mәd	a. 装甲的
+armoured	4	'ɑ:mәd	a. 装甲的
 armourer	9		n. 武器制造者, 军械士
-armouries	10	ˈɑ:məriz	n. 军械库, 武器厂( armoury的复数形式 )
-armouring	10	'ɑ:mәriŋ	装甲, 武器
-armours	10	'ɑːmə	n. 盔甲；装甲；护面	n. (Armour)人名；(英、西、葡)阿穆尔
+armouries	6	ˈɑ:məriz	n. 军械库, 武器厂( armoury的复数形式 )
+armouring	4	'ɑ:mәriŋ	装甲, 武器
+armours	4	'ɑːmə	n. 盔甲；装甲；护面	n. (Armour)人名；(英、西、葡)阿穆尔
 armoury	6	'ɑ:mәri	n. 军械库, 兵工厂
 armpit	6	'ɑ:mpit	n. 腋窝	[医] 腋, 腋窝
 armr	10	'ɑ:mr	abbr. armorer 兵器制造者, 军械修护员
 armrest	7	'ɑ:mrest	n. 扶手, 靠手
-arms	8	ɑ:mz	n. 武器, 军事行动	[机] 武器, 军械, 枪械
-arms race	8		n. 军备竞赛
+arms	1	ɑ:mz	n. 武器, 军事行动	[机] 武器, 军械, 枪械
+arms race	1		n. 军备竞赛
 armstrong	4	'ɑ:mstrɔŋ	[计] 公理
 armstrongs	10	'ɑːmstrɒŋ	n. 阿姆斯特朗（美国宇航员，登月第一人）
 armure	10	'ɑ:mjuә	n. 小卵石纹织物
@@ -10865,7 +10865,7 @@ aroma	5	ә'rәumә	n. 浓香, 香气	[医] 香气, 芳香气
 aromadendral	10	ә,rәumә'dendrәl	桉树属醛
 aromadendrin	10	ә,rәumә'dendrin	香树素, 香树精
 aromadendrol	10	ә,rәumә'dendrәl	香树醇
-aromas	10	əˈrəʊməz	n. 芳香( aroma的复数形式 ); 气味; 风味; 韵味
+aromas	5	əˈrəʊməz	n. 芳香( aroma的复数形式 ); 气味; 风味; 韵味
 aromatherapist	9	ə,rəumə'θerəpist	n. 芳香疗法专家
 aromatherapy	7	ərəʊmə'θerəpɪ	n. 用香料按摩
 aromatic	6	.ærәu'mætik	a. 芬芳的	[医] 芳香的; 芳香剂
@@ -10883,7 +10883,7 @@ arone	10	'ærәun	芳酮
 aroner	10	'ɑ:rən	阿伦(男子名)
 arons	10	'ɑ:rən	n. 阿伦（男子名）
 aronson	9		n. (Aronson)人名；(英、俄)阿伦森；(瑞典)阿龙松
-arose	10	ә'rәuz	arise的过去式
+arose	2	ә'rәuz	arise的过去式	vi. 站立, 出现, 起来
 around	1	ә'raund	prep. 包围, 在...周围, 四处	adv. 兜着圈子, 在附近, 到处
 around the bend	3	əˈraund ðə bend	有精神病的, 疯狂的
 around the clock	3		连续一整天, 连续一昼夜, 二十四小时
@@ -10897,9 +10897,9 @@ arouse awareness	4		唤起意识,提高觉悟
 arouse enthusiasm	4		激起热情
 arouse from	4		v. 唤醒
 arouse interest	4		引起兴趣
-aroused	8		唤醒
-arouses	10	əˈrauziz	v. 引起( arouse的第三人称单数 ); 唤醒; 激起性欲; 使行动起来
-arousing	9		a. 振奋人心的
+aroused	4		唤醒
+arouses	4	əˈrauziz	v. 引起( arouse的第三人称单数 ); 唤醒; 激起性欲; 使行动起来
+arousing	4		a. 振奋人心的
 arow	10	ә'rәu	adv. 成列地, 持续地
 arowana	10	eəra'ʊɑ:nə	n. 金龙鱼
 aroylation	10	,ærәwi'leiʃәn	[有化]芳酰化(作用)
@@ -10919,18 +10919,18 @@ arrack	10	'ærәk	n. 亚力酒	[医] 粕酒
 arrage	10	ɑ:'reidʒ	平巷尖角
 arrah	10	'ærә	啊呀(表示惊愕、愤怒等的声音)
 arraign	7	ә'rein	vt. 提讯, 传讯, 责难	[法] 传讯, 提审, 控告
-arraigning	10	ə'reɪn	vt. 传讯, 控告；责难, 指责
+arraigning	7	ə'reɪn	vt. 传讯, 控告；责难, 指责
 arraignment	7	ә'reinmәnt	n. 提讯, 传讯, 责难	[法] 提审, 讯问, 审问
-arraigns	10	əˈreɪnz	v. 告发( arraign的第三人称单数 ); 控告; 传讯; 指责
+arraigns	7	əˈreɪnz	v. 告发( arraign的第三人称单数 ); 控告; 传讯; 指责
 arran	7		n. 阿蓝岛（古地名）
 arrange	2	ә'reindʒ	v. 安排, 排列, 达成协议	[计] 重排
 arrange all	2		全部重排
 arrange for	2		为…作安排,安排某人做…
 arrange to	2		安排
-arranged	7		a. 安排的
+arranged	2		a. 安排的
 arrangement	2	ә'reindʒmәnt	n. 排列, 整齐, 安排	[计] 排列
 arranger	8		[经] 经办者, 组织者
-arranges	10	əˈreindʒz	v. 安排, 准备( arrange的第三人称单数 ); 把…（系统地）分类; 整理; 改编（剧本等）
+arranges	2	əˈreindʒz	v. 安排, 准备( arrange的第三人称单数 ); 把…（系统地）分类; 整理; 改编（剧本等）
 arrant	9	'ærәnt	a. 声名狼藉的, 极恶的, 完全的
 arrantly	10	'ærəntli	adv. 众目昭彰地；声名狼藉地
 arras	9	'ærәs	n. 花毯, 挂毯
@@ -10938,8 +10938,8 @@ arrastra	10	ɑ:'rɑ:strә	n. 用来磨碎金或银的研磨机
 arrau	10	'ɑ:rәu	南美宽侧颈龟
 array	3	ә'rei	n. 排列, 衣服, 大批, 军队	vt. 布署, 打扮, 排列	[计] 数组; 阵列
 arrayal	10	ә'reiәl	n. 排列
-arrayed	9	ə'reid	a. 排列的；摆好的；准备就序的	v. 排列（array的过去分词）
-arraying	10	ə'reɪ	n. 数组, 阵列；排列, 列阵；大批, 一系列；衣服	vt. 排列, 部署；打扮
+arrayed	3	ə'reid	a. 排列的；摆好的；准备就序的	v. 排列（array的过去分词）
+arraying	3	ə'reɪ	n. 数组, 阵列；排列, 列阵；大批, 一系列；衣服	vt. 排列, 部署；打扮
 arrayment	10	ə'reimənt	n. 排列；服装
 arrear	10	ә'riә	n. 逾期债款, 欠帐, 未做之事, 储备物
 arrearage	10	ә'riәridʒ	n. 拖延, 拖欠, 欠款	[经] 拖欠款项, 未付款, 滞纳金
@@ -10950,16 +10950,16 @@ arrenotoky	10	,ærә'nɔtәki	n. 雄性生殖(单性生殖的一种)
 arrest	3	ә'rest	n. 逮捕, 监禁	vt. 拘捕, 抑制, 吸引, 阻止
 arrestable	8		a. 可逮捕的
 arrestant	10	ә'restәnt	n. 昆虫抑制剂(一种控制虫害蔓延的物质)
-arrested	7		a. 被捕的；逮捕的；被拘留的
+arrested	3		a. 被捕的；逮捕的；被拘留的
 arrestee	8	ә,res'ti:	n. 被逮捕者	[法] 被逮捕者, 被逮捕人
 arrester	10	ә'restә	n. 逮捕者, 制动器, 避雷器	[经] 逮捕者, 财产查封人(没收人)
-arresters	10	ə'restəz	n. 避雷器(arrester的复数); 捕拿者
-arresting	7	ә'restiŋ	a. 引人注意的	[计] 定位
+arresters	10	ə'restəz	n. 避雷器(arrester的复数); 捕拿者	n. 逮捕者, 制动器, 避雷器	[经] 逮捕者, 财产查封人(没收人)
+arresting	3	ә'restiŋ	a. 引人注意的	[计] 定位
 arrestingly	9		adv. arresting的变形
 arrestive	10	ә'restiv	a. 引人注意的
 arrestment	10	ә'restmәnt	n. 逮捕, 拘捕, 阻止	[经] 扣留, 查封
 arrestor	10	ә'restә	n. 逮捕者, 拘捕者	[机] 捕集器, 制动器
-arrests	10	əˈrests	v. 逮捕( arrest的第三人称单数 ); 拘捕; 制止; 阻止
+arrests	3	əˈrests	v. 逮捕( arrest的第三人称单数 ); 拘捕; 制止; 阻止
 arret	10	ә'rei	n. 判决, 逮捕,命令,告示,扣押
 arrhea	10	ә'ri:ә	液流停止, 停流
 arrhenite	10	ә'reinait	铍钽铌矿, 蚀变的褐钇铌矿
@@ -10989,10 +10989,10 @@ arrival time	3	əˈraivəl taim	（粒子）到达时间; 飞到时间
 arrive	1	ә'raiv	vi. 到达, 抵达
 arrive at	1		到达, 达到
 arrive in	1		到达,抵达,来到
-arrived	10	a'raivd	v. 抵达；抵港（arrive的过去式）	a. 已到达的
+arrived	1	a'raivd	v. 抵达；抵港（arrive的过去式）	a. 已到达的
 arrivederci	10	əriːvə'deətʃɪ; ærɪve'dertʃɪ	n. 再见	int. （意）再见
-arrives	10	əˈraivz	v. 到达, 来( arrive的第三人称单数 ); 发生
-arriving	8		到达
+arrives	1	əˈraivz	v. 到达, 来( arrive的第三人称单数 ); 发生
+arriving	1		到达
 arrivisme	10	ɑ:ri:'vi:sm	<法>n.一心想发迹者的行径
 arriviste	9	æri:'vist	n. 暴发户, 野心勃勃的人	[法] 暴发户, 野心家
 arroba	10	ә'rɔ:bә	n. 阿罗瓦(西班牙重量单位)
@@ -11001,9 +11001,9 @@ arrogancy	10	'ærəɡəns,-si	n. 自大；傲慢
 arrogant	5	'ærәɡәnt	a. 自大的, 傲慢的
 arrogantly	8	'ærəgəntli	adv. 傲慢地；自大地
 arrogate	8	'ærәugeit	vt. 没来由地把...归属于, 僭取	[法] 冒称具有, 僭取, 侵占
-arrogated	10	'ærəgeɪt	vt. 冒称；霸占；没来由地将…归属于
-arrogates	10	ˈærəˌgeɪts	v. 冒称, 妄取( arrogate的第三人称单数 ); 没来由地把…归属（于）
-arrogating	10	'ærəgeɪt	vt. 冒称；霸占；没来由地将…归属于
+arrogated	8	'ærəgeɪt	vt. 冒称；霸占；没来由地将…归属于
+arrogates	8	ˈærəˌgeɪts	v. 冒称, 妄取( arrogate的第三人称单数 ); 没来由地把…归属（于）
+arrogating	8	'ærəgeɪt	vt. 冒称；霸占；没来由地将…归属于
 arrogation	10	.ærәu'geiʃәn	n. 诈称, 僭取	[法] 冒称具有, 僭取, 侵占
 arrogative	10	ə'rɔɡətiv	a. arrogate的变形
 arrojadite	10	,ærә'dʒɑ:dait	钠磷锰铁矿
@@ -11015,7 +11015,7 @@ arrow grass	4		un. 水毒冬属植物
 arrow wood	4	'ærəʊwʊd	n. 箭木；荚蓬植物
 arrowhead	7	'ærәuhed	n. 箭头, 镞, 慈菇	[计] 箭头尖
 arrowheaded	10	'ærәj,hedid	a. 箭头形的
-arrowheads	10	ˈærəʊhedz	n. 箭头( arrowhead的复数形式 ); 箭镟; 楔形符号; <植>慈菇
+arrowheads	7	ˈærəʊhedz	n. 箭头( arrowhead的复数形式 ); 箭镟; 楔形符号; <植>慈菇
 arrowroot	9	'ærәuru:t	n. 竹芋	[医] 竹芋, 竹芋淀粉
 arrowsmith	9	'ærəu,smiθ	n. 阿罗史密斯（美国作家辛克莱·刘易斯的长篇小说）
 arrowwood	10	'ærәuwud	n. 箭木
@@ -11023,7 +11023,7 @@ arrowy	10	'ærәui	a. 箭的, 箭状的, 箭般迅速的
 arroyo	7	ә'rɒiәu	n. 干涸沟壑, 旱谷, 小河
 arry	10	'ærɪ	abbr. arrythmia 心律不齐, 心律失常
 arrythmia	10	ə'riðmiə, -mjə	n. 心律失常（等于arrhythmia）；心律不整
-ars	9	ɑ:z	[计] 先进记录系统
+ars	7	ɑ:z	[计] 先进记录系统
 arsabenzol	10	,ɑ:sә'benzɔl	(=arsphenamine)砷酚胺
 arsacetin	10	ɑ:'sæsitin	(=acetyl, atoxyl, aetylarsanilic acid)对乙酰氨基苯胂酸
 arsamin	10	'ɑ:sәmin	对氨基苯胂酸钠(抗梅素药, 驱肠虫药)
@@ -11036,12 +11036,12 @@ arscot	10	'ɑ:skәt	阿斯科毛哔叽(比利时制)
 arse	5	ɑ:s	n. 屁股
 arse-hole	10	'ɑrshol	n. 屁眼儿, 肛门
 arse-licking	10	'ɑ:s,likiŋ	n. &adj. 拍马屁(的)
-arsed	10	ɑ:s	n. 屁股；笨蛋；饭桶	vi. 闲混	n. (Arse)人名；(塞)阿尔塞
+arsed	5	ɑ:s	n. 屁股；笨蛋；饭桶	vi. 闲混	n. (Arse)人名；(塞)阿尔塞
 arsefast	10	'ɑ:sifɑ:st	抗砷的
 arsehole	8	'ɑrshol	n. 屁眼儿, 肛门
-arseholes	10	ˈɑ:sˌhəulz	n. 蠢猪( arsehole的复数形式 ); 肛门, 屁眼
+arseholes	8	ˈɑ:sˌhəulz	n. 蠢猪( arsehole的复数形式 ); 肛门, 屁眼
 arsenal	4	'ɑ:snәl	n. 兵工厂, 军械库	[机] 兵工厂
-arsenals	10	ˈɑ:sənəlz	n. 兵工厂, 军火库( arsenal的复数形式 ); 任何事物的集成
+arsenals	4	ˈɑ:sənəlz	n. 兵工厂, 军火库( arsenal的复数形式 ); 任何事物的集成
 arsenargentite	10	,ɑ:sәn'ɑ:dʒәn,tait	砷辉银矿
 arsenate	9	'ɑ:sinit	[化] 砷酸盐(或酯)	[医] 砷酸盐
 arsenates	10	'ɑːs(ə)neɪt	n. [无化] 砷酸盐；砒酸盐
@@ -11091,11 +11091,11 @@ arsenous	10	'ɑ:sәnәs	a. 砷的, 亚砷的
 arsenoxide	10	,ɑ:si'nɔksaid	氧化砷
 arsenyl	10	'ɑ:sinil	甲基砷酸二钠
 arsepidine	10	,ɑ:'sepidi:n	(=arsenidine)六氢砷吡啶
-arses	10	ɑ:siz	n. 肛门, 屁股( arse的复数形式 ); 强音部, 上拍( arsis的复数形式 )
+arses	5	ɑ:siz	n. 肛门, 屁股( arse的复数形式 ); 强音部, 上拍( arsis的复数形式 )
 arsesmart	10	'ɑ:s,smɑ:t	蓼属植物
 arshinovite	10	,ɑ:ʃi'nɔ:vait	阿申诺夫石
 arsimycin	10	,ɑ:si'maisin	阿尔西霉素
-arsing	10	ɑ:s	n. 屁股；笨蛋；饭桶	vi. 闲混	n. (Arse)人名；(塞)阿尔塞
+arsing	5	ɑ:s	n. 屁股；笨蛋；饭桶	vi. 闲混	n. (Arse)人名；(塞)阿尔塞
 arsinic	10	,ɑ:'sinik	次胂酸
 arsinoline	10	ɑ:'sinәli:n	砷杂萘
 arsis	10	'ɑ:sis	n. 强音节, 弱拍
@@ -11104,7 +11104,7 @@ arson	6	'ɑ:sәn	n. 纵火, 纵火罪	[法] 纵火, 放火
 arsonate	10	'ɑ:sәneit	胂酸盐[酯]
 arsonation	10	,ɑ:sә'neiʃәn	引入胂羧基
 arsonist	8	'ɑ:sәnist	n. 纵火犯	[法] 纵火犯, 放火犯
-arsonists	10	ˈɑ:sənɪsts	n. 纵火犯( arsonist的复数形式 )
+arsonists	8	ˈɑ:sənɪsts	n. 纵火犯( arsonist的复数形式 )	n. 纵火犯	[法] 纵火犯, 放火犯
 arsonite	10	'ɑ:sәnait	n. <罕>=arsonist
 arsonous	10	'ɑ:sәnәs	a. 纵火的, 犯纵火罪的
 arsonylation	10	ɑ:sәni'leiʃәn	(=arsonation)胂酸化(作用)
@@ -11148,7 +11148,7 @@ artaxerxes	10	,ɑ:tə'zə:ksi:z	n. 亚达薛西（圣经人物, 波斯王）
 artbond	10	'ɑ:tbɔnd	粘氯乙烯薄膜钢板
 arte	8		abbr. 海军部反应堆试验研究所（Admiralty Reactor Test Establishment）
 artefact	4	'ɑ:tifækt	n. 人工制品, 制造物, 人为现象, 膺象, 矫作物, 古代文物	[医] 人为现象, 人工产物
-artefacts	10	'ɑ:tɪfækts	n. 人工制品（尤指有考古价值的工具或武器）( artefact的复数形式 )
+artefacts	4	'ɑ:tɪfækts	n. 人工制品（尤指有考古价值的工具或武器）( artefact的复数形式 )
 artefactual	9	,ɑ:ti'fæktʃəl	a. artefact的变形
 artel	10	ɑ:'tel	n. (苏联的)合作社
 artemis	6	'ɑ:timis	n. 阿耳特弥斯(月亮与狩猎的女神)
@@ -11199,7 +11199,7 @@ arthrepsology	10	,æθrep'sɔlәdʒi	营养障碍学
 arthrifuge	10	'ɑ:'θrifjudʒ	治痛风药
 arthritic	7	ɑ:'θritik	a. 关节炎的	[医] 关节炎的; 关节炎患者
 arthritical	10	'ɑ:θritik;-kəl	a. 【病理学】；关节炎的	n. 【病理学】关节炎患者
-arthritics	10	ɑr'θrɪtɪk	a. 关节炎的	n. [外科] 关节炎患者
+arthritics	7	ɑr'θrɪtɪk	a. 关节炎的	n. [外科] 关节炎患者
 arthritis	5	ɑ:'θraitis	n. 关节炎	[医] 关节炎
 arthrocele	10	'ɑ:θrәsi:l	关节肿大
 arthrocentesis	10	,ɑ:θrәsen'ti:sis	关节穿刺术
@@ -11224,7 +11224,7 @@ arthroplasties	10	,ɑ:θrəu'plæsti	n. [外科] 关节成形术；[外科] 关�
 arthroplasty	9	'ɑ:θrә,plæsti	[医] 关节成形术
 arthropod	8	'ɑ:θrәpɒd	n. 节肢动物	[医] 节肢动物
 arthropodization	10	ɑ:θrəpədaɪ'zeɪʃən	节肢动物化
-arthropods	10	'ɑrθrəˌpɑdz	节肢动物
+arthropods	8	'ɑrθrəˌpɑdz	节肢动物
 arthropyosis	10	,ɑ:θrәpai'әusis	关节化脓
 arthrorheumatism	10	,ɑ:θrә'ru:mәtizm	关节风湿病
 arthroscopy	9	ɑ:'θrɔskәpi	[医] 关节[内窥]镜检查
@@ -11241,34 +11241,34 @@ arti	9		abbr. 美国国际搜救队（American Rescue Team International）
 artiad	10	'ɑ:ʃiæd	偶价元素或原子团
 artic	9	'ɑ:tik	n. 汽车列车
 artichoke	6	'ɑ:titʃәuk	n. 朝鲜蓟	[医] 朝鲜蓟
-artichokes	10	'ɑ:tɪtʃəʊks	n. 洋蓟( artichoke的复数形式 )
+artichokes	6	'ɑ:tɪtʃəʊks	n. 洋蓟( artichoke的复数形式 )	n. 朝鲜蓟	[医] 朝鲜蓟
 article	1	'ɑ:tikl	n. 文章, 冠词, 物品, 物件, 条款, 契约	[计] 信件
 article of clothing	3		衣着类商品
 article of faith	2	ˈɑ:tikl ɔv feiθ	n. 信条；信念
-articled	9	'ɑrtɪkld	a. 合同雇用培训的；（学徒）受契约约束的	v. 使受协议条款的约束；指控（article的过去式和过去分词）
-articles	8		n. 文章；冠词；物品；条款（article的复数）
+articled	1	'ɑrtɪkld	a. 合同雇用培训的；（学徒）受契约约束的	v. 使受协议条款的约束；指控（article的过去式和过去分词）
+articles	1		n. 文章；冠词；物品；条款（article的复数）
 articulable	10	ɑ:'tɪkjʊləbl	a. 能被明确表达的
 articulacy	9	ɑ:'tikjjlәsi	n. 口齿清楚的说话能力
 articular	8	ɑ:'tikjulә	a. 关节的	[计] 关节的
 articulata	10	ɑ:'tikjulətə	n. 有绞纲；关节动物
 articulate	4	ɑ:'tikjulit	a. 发音清晰的, 口才好的	vt. 明白地说, 以关节连接, 使成为系统的整体
-articulated	6	ɑ:'tikju:leitid	a. 铰接式的；清晰的；组织缜密的；有关节的
+articulated	4	ɑ:'tikju:leitid	a. 铰接式的；清晰的；组织缜密的；有关节的
 articulately	8		adv. 口齿清楚地; 发音清晰地
 articulateness	9		清晰
-articulates	10	ɑ:ˈtikjulits	v. 清楚地表达( articulate的第三人称单数 ); 形成关节; 与…合成整体
-articulating	10	ɑ:'tɪkjʊleɪt	vt. 清晰地发（音）；明确有力地表达；用关节连接；使相互连贯	vi. 发音；清楚地讲话；用关节连接起来	a. 发音清晰的；口才好的；有关节的
+articulates	4	ɑ:ˈtikjulits	v. 清楚地表达( articulate的第三人称单数 ); 形成关节; 与…合成整体
+articulating	4	ɑ:'tɪkjʊleɪt	vt. 清晰地发（音）；明确有力地表达；用关节连接；使相互连贯	vi. 发音；清楚地讲话；用关节连接起来	a. 发音清晰的；口才好的；有关节的
 articulation	5	ɑ:.tikju'leiʃәn	n. 关节, 接合, 连贯, 发音, 表达	[计] 清晰度
 articulator	9	ɑ:'tikjuleitә	n. 发音器官, 咬合架	[医] 联接器; Ж架, 咬合架
 articulatory	9	ɑ:'ti:kjulәtәri	a. 发音的, 关节的	[医] 发言的, 言语的
 artie	10	'ɑ:ti	n. 阿蒂（男子名）
 arties	10	'ɑːtɪ	adj. 附庸风雅的；装作爱好艺术的
 artifact	4	'ɑ:tifækt	n. 人工制品	[医] 人为现象, 人工产物
-artifacts	8		n. 史前古器物；人工产品
+artifacts	4		n. 史前古器物；人工产品
 artifactual	9	,ɑːtɪ'fæktʃʊəl	a. 人造的, 人工制造的, 加工的
 artifical	10	ɑːtiˊfiʃәl	a. 人造的,虚伪的
 artifice	7	'ɑ:tifis	n. 诡计, 技巧, 巧妙
 artificer	9	ɑ:'tifisә	n. 技工, 发明者	[医] 牙技工
-artifices	10	ˈɑ:təfɪsiz	n. 灵巧( artifice的复数形式 ); 诡计; 巧妙办法; 虚伪行为
+artifices	7	ˈɑ:təfɪsiz	n. 灵巧( artifice的复数形式 ); 诡计; 巧妙办法; 虚伪行为
 artificial	3	.ɑ:ti'fiʃәl	a. 人造的, 假的, 非原地产的	[医] 人工的, 人造的, 伟牟
 artificial blood	3	ˌɑ:tiˈfiʃəl blʌd	人造血液
 artificial flower	3	ˌɑ:tiˈfiʃəl ˈflauə	n. 人造花; 假花
@@ -11292,11 +11292,11 @@ artisan	5	.ɑ:ti'zæn	n. 工匠, 技工	[经] 熟练技术工, 匠人
 artisanal	7		手工艺性的
 artisanate	10	,ɑ:ti'zænәt	n. [总称]工匠,手艺人
 artisanry	10	'ɑ:tizәnri	n. 手艺,工艺,手艺活
-artisans	10	'ɑ:tɪzænz	n. 技工, 工匠( artisan的复数形式 )
+artisans	5	'ɑ:tɪzænz	n. 技工, 工匠( artisan的复数形式 )
 artisanship	10	,ɑ:ti'zænʃip,'ɑ:tizәnʃip	n. 手艺,工艺,手艺活
 artist	1	'ɑ:tist	n. 艺术家, 画家
 artiste	7	ɑ:'ti:st	n. 艺人, 技艺家
-artistes	10	ɑ:ˈti:sts	n. 职业表演者( artiste的复数形式 ); 艺人; <谑>（擅长某手艺的）能手; 大师
+artistes	7	ɑ:ˈti:sts	n. 职业表演者( artiste的复数形式 ); 艺人; <谑>（擅长某手艺的）能手; 大师
 artistic	3	ɑ:'tistik	a. 艺术的, 艺术家的, 富有艺术性的
 artistic creation	3	ɑ:ˈtistik kriˈeiʃən	艺术创作
 artistic director	3		（剧团）艺术总监
@@ -11310,7 +11310,7 @@ artless	8	'ɑ:tlis	a. 无虚饰的, 单纯的, 自然的
 artlessly	9	'ɑ:tlɪslɪ	adv. 天真烂漫地, 淳朴地
 artmobile	10	'ɑ:tmәbi:l	n. <美>流动艺术展览车
 artois	8	'ɑ:twɑ:	n. 阿图瓦（法国北部历史地理区和旧省）
-arts	10	ɑ:ts	n. 文科
+arts	1	ɑ:ts	n. 文科
 artspeak	10	'ɑ:tspi:k	n. 鉴赏用语，(专门说给外行人听的)对艺术品的应酬性评语
 artsy	8	'ɑ:tsi	a. 装艺术的, 艺术家气派的
 artsy-fartsy	10	ˌɑ:tsi ˈfɑ:tsi	a. 假装艺术家的, 装作艺术家的
@@ -11319,7 +11319,7 @@ artur	9	'ɑ:tuə	n. 阿图尔（男子名）
 arturo	9		n. 阿图罗（男子名）
 artware	10	'ɑ:tweә	n. 工艺品
 artwork	4	'ɑ:twә:k	n. 插图, 艺术作品	[计] 原图
-artworks	10	'ɑ:twɜ:ks	n. （书, 杂志等的）插图( artwork的复数形式 ); 艺术作品, 美术作品
+artworks	4	'ɑ:twɜ:ks	n. （书, 杂志等的）插图( artwork的复数形式 ); 艺术作品, 美术作品
 arty	7	'ɑ:ti	a. 装作爱好艺术的, 附庸风雅的
 arty-farty	10	ˌɑ:ti ˈfɑ:ti	a. 附庸风雅的
 aruba	10	ә'ru:bә	n. 阿鲁巴岛（加勒比海）
@@ -11358,8 +11358,8 @@ as a necessity	3		必然地
 as a precaution	4		作为预防,以防万一
 as a result	1		结果
 as a rule	1		通常
-as a setting	2		作为背景
-as a shot	2		作为猜测
+as a setting	1		作为背景
+as a shot	1		作为猜测
 as a whole	1		总体上
 as above	1	æz əˈbʌv	如上，同上
 as always	1	æz ˈɔ:lweiz	一如往常; 一如既往
@@ -11369,7 +11369,7 @@ as before	1	æz biˈfɔ:	如以前; 依旧; 照旧; 如故
 as best	1		n. 石棉
 as early as	1		早在…
 as ever	1		依旧,仍旧,照常
-as expected	3		果真；果不其然；果然；果
+as expected	1		果真；果不其然；果然；果
 as far as	1		远到, 直到, 至于
 as follow	1		如下
 as for	1		至于
@@ -11395,16 +11395,16 @@ as of old	1		依旧
 as often as	1		每当
 as one	1		一致的
 as one man	1		一致地
-as opposed to	4		完全不同, 截然相反, 反对, 对照
+as opposed to	2		完全不同, 截然相反, 反对, 对照
 as people go	1		照一般人讲,按一般人的说法
 as per	1		根据,按照,依照
 as per usual	2		照常
 as regard	1		关于,至于
-as required	3		按需要
-as scheduled	5		按照预定时间
+as required	1		按需要
+as scheduled	3		按照预定时间
 as security	1		作为抵押
 as soon as	1		一...就
-as specified	4		按照说明
+as specified	3		按照说明
 as such	1		照比, 本身
 as sure as	1		肯定无疑
 as thing stand	1		照目前情况,在目前形势下
@@ -11454,27 +11454,27 @@ ascendence	10	ə'sendəns	n. 优势, 权势, 主权
 ascendency	9	ә'sendәnsi	n. 优势, 支配地位
 ascendent	10	ә'sendәnt	n. 支配地位, 优势, 运星	a. 上升的, 占优势的
 ascender	9	ә'sendә	[计] 上行字母, 字母高出部分
-ascending	6	ә'sendiŋ	a. 上升的, 向上的	[计] 递增
-ascends	10	əˈsendz	v. 上升, 攀登( ascend的第三人称单数 )
+ascending	5	ә'sendiŋ	a. 上升的, 向上的	[计] 递增
+ascends	5	əˈsendz	v. 上升, 攀登( ascend的第三人称单数 )
 ascenseur	10	ɑ:sɔŋ's\\\\:r	<法> n.电梯
 ascension	7	ә'senʃәn	n. 上升, 耶稣升天
 ascensionist	10	ə'senʃnɪst	n. 上升者
 ascensive	10	ә'sensiv	a. 上升的, 强调的
 ascensor	10	ә'sensә	竖式缆索铁路
 ascent	5	ә'sent	n. 上升, 提高, 攀登, 上坡路
-ascents	10	əˈsents	n. 上升( ascent的复数形式 ); （身份、地位等的）提高; 上坡路; 攀登
+ascents	5	əˈsents	n. 上升( ascent的复数形式 ); （身份、地位等的）提高; 上坡路; 攀登
 ascertain	4	.æsә'tein	vt. 确定, 查明	[法] 查明, 弄清, 确定
 ascertainable	9		a. 可查明的, 可弄清的
-ascertained	10	æsə'teind	v. 确定（ascertain的过去式）；查明
+ascertained	4	æsə'teind	v. 确定（ascertain的过去式）；查明	vt. 确定, 查明	[法] 查明, 弄清, 确定
 ascertainer	10	,æsə'teɪn	vt. 探知, 发现；弄清, 查明(真相等)；确定：；[古语]把…弄确实
-ascertaining	10	,æsə'teɪn	vt. 确定；查明；探知
+ascertaining	4	,æsə'teɪn	vt. 确定；查明；探知
 ascertainment	9		n. 弄清, 发现, 确定, 查明	[法] 查明, 调查确实
-ascertains	10	ˌæsəˈteinz	v. 弄清, 确定, 查明( ascertain的第三人称单数 )
+ascertains	4	ˌæsəˈteinz	v. 弄清, 确定, 查明( ascertain的第三人称单数 )
 ascesis	10	ә'si:sis	n. 苦行, 禁欲
 ascetic	7	ә'setik	n. 苦行者, 禁欲者, 修道者	a. 苦行的, 禁欲的
 ascetically	10	ə'si:tɪklɪ	苦行地
 asceticism	8	ә'setisizm	n. 禁欲主义, 苦行生涯	[医] 制欲主义
-ascetics	10	əˈsetɪks	n. 苦行者, 禁欲者, 禁欲主义者( ascetic的复数形式 )
+ascetics	7	əˈsetɪks	n. 苦行者, 禁欲者, 禁欲主义者( ascetic的复数形式 )
 ascharite	10	'æskәrait	纤维硼酸镁石
 aschelminth	10	'æstʃelmɪnθ	袋形动物
 ascidean	10	æ'sidiәn	海鞘
@@ -11495,9 +11495,9 @@ ascots	10	'æskɒt	n. 领巾状领带；（大写）英国阿斯科特赛马会	
 ascribable	10	ә'skraibәbl	a. 可归于...的
 ascribe	5	ә'skraib	vt. 归因于, 归咎于	[法] 归咎于
 ascribe to	5		v. 归于
-ascribed	9	əˈskraibd	a. （出生等时）随意取得（或给予）的	v. 把…归于, 认为…是由于( ascribe的过去式和过去分词 ); 认为…具有
-ascribes	10	əsˈkraibz	v. 把…归于, 认为…是由于( ascribe的第三人称单数 ); 认为…具有
-ascribing	10	əsˈkraibɪŋ	v. 把…归于, 认为…是由于( ascribe的现在分词 ); 认为…具有
+ascribed	5	əˈskraibd	a. （出生等时）随意取得（或给予）的	v. 把…归于, 认为…是由于( ascribe的过去式和过去分词 ); 认为…具有
+ascribes	5	əsˈkraibz	v. 把…归于, 认为…是由于( ascribe的第三人称单数 ); 认为…具有
+ascribing	5	əsˈkraibɪŋ	v. 把…归于, 认为…是由于( ascribe的现在分词 ); 认为…具有
 ascription	8	ә'skripʃәn	n. 归属
 ascriptive	9	ə'skriptiv	a. 可归因于…的; 涉及原因（或责任）归属问题的
 ascus	10	'æskәs	n. 子囊	[医] 子囊
@@ -11578,7 +11578,7 @@ ashtabula	10	'æʃtə'bju:lə	n. 阿什塔比拉（美国俄亥俄州东北部�
 ashtaroth	10	ˈæʃtəˌrəʊθ	n. 阿什托雷思（古代叙利亚和腓尼基人的性爱与繁殖女神）
 ashton	5		n. 阿什顿（人名）
 ashtray	6	'æʃtrei	n. 烟灰缸
-ashtrays	10	ˈæʃˌtreɪz	n. 烟灰缸( ashtray的复数形式 )
+ashtrays	6	ˈæʃˌtreɪz	n. 烟灰缸( ashtray的复数形式 )	n. 烟灰缸
 ashtree	10	'æʃtri:	水曲柳
 ashurnasirpal	10	,ɑ:ʃuə'nɑ:ziəpɑ:l	Ⅱ亚述纳齐尔帕二世(?～前859?)，亚述国王(前883～前859)[亦作 Assurnasirapal Ⅱ]
 ashurst	9		阿什赫斯特（地名）
@@ -11598,7 +11598,7 @@ asiatic	7	,eiʃi'ætik	n. 亚洲人
 aside	2	ә'said	n. 小声说的话, 旁白	adv. 在一边, 离开, 另外
 aside from	2		除...以外
 aside of	2		在…旁边
-asides	10	əˈsaidz	n. 旁白, 低声说的话, 离题话( aside的复数形式 )
+asides	2	əˈsaidz	n. 旁白, 低声说的话, 离题话( aside的复数形式 )
 asif	9		n. 阿西夫（男子名）
 asinine	8	'æsinain	a. 驴的, 像驴的, 愚蠢的
 asininely	10	'æsinain	adv. asinine（驴的, 像驴的）的变形
@@ -11631,8 +11631,8 @@ aske	9		[人名] 阿斯克
 asker	10	'ɑ:skә	n. 发问者, 请求者
 askesis	10	ә'ski:sis	n. 苦行, 禁欲
 askew	7	ә'skju:	a. 歪斜的	adv. 歪斜地
-asking	6	'ɑ:skiŋ	n. 请求
-asking price	6		要价；索价
+asking	1	'ɑ:skiŋ	n. 请求
+asking price	1		要价；索价
 aslant	9	ә'slænt	adv. 倾斜地
 asleep	3	ә'sli:p	a. 睡着的, 长眠的, 麻木的	adv. 熟睡地
 aslef	9		abbr. （英国）火车司机与司炉联合会（Associated Society of Locomotive Engineers
@@ -11654,10 +11654,10 @@ aspectant	10	æs'pektənt	a. 面对面的
 aspected	10	'æspekt	n. 外貌, 外表, 面貌, 外观；样子；观点；(事物等的)方面
 aspecting	10	'æspekt	n. 外貌，外表，面貌，外观；样子；观点；(事物等的)方面
 aspection	10	әs'pekʃәn	季相
-aspects	10	'æspekts	n. 方面( aspect的复数形式 ); 面貌; 方位; 样子
+aspects	1	'æspekts	n. 方面( aspect的复数形式 ); 面貌; 方位; 样子
 aspectual	10	æ'spektjjәl	a. [语](动词)体的
 aspen	6	'æspәn	n. 山杨	a. 山杨的, 颤抖的
-aspens	10	ˈæspənz	n. 山杨( aspen的复数形式 )
+aspens	6	ˈæspənz	n. 山杨( aspen的复数形式 )	n. 山杨	a. 山杨的, 颤抖的
 asper	10	'æspә	n. 阿斯皮尔（土耳其和埃及从前的银币名）
 asperate	10	'æspәrit	a. 粗糙的	v. 使粗糙
 asperated	10	'æspə,reɪt	a. 粗糙的	vt. 使粗糙
@@ -11671,7 +11671,7 @@ aspergillum	10	.æspә'dʒilәm	n. 洒水器
 aspergin	10	æs'pә:dʒin	曲菌素
 asperginon	10	æs'pә:dʒinɔn	曲霉酮
 asperifoliate	10	'æsperɪfəʊlɪt	a. 有粗糙叶子的
-asperities	10	æs'perɪtɪz	n. 粗暴( asperity的名词复数 ); （表面的）粗糙; （环境的）艰苦; 严寒的天气
+asperities	9	æs'perɪtɪz	n. 粗暴( asperity的名词复数 ); （表面的）粗糙; （环境的）艰苦; 严寒的天气
 asperity	9	æ'speriti	n. 粗暴, 严酷, 粗糙
 aspermous	10	ә'spә:mәs	a. 无种子的	[医] 无精液的
 asperse	10	ә'spә:s	vt. 中伤, 诽谤, 洒圣水于	[法] 诽谤, 中伤, 破坏
@@ -11682,14 +11682,14 @@ aspersoria	10	,æspə'sɔ:riə	n. aspersorium的变形
 aspersorium	10	,æspә'sɔ:riәm	[宗]圣水盂
 aspersory	10	ә'sp\\\\:sәri	n. 洒水器
 asphalt	5	'æsfælt	n. 柏油	a. 用柏油铺成的	vt. 以柏油铺
-asphalted	10	ˈæsˌfɔ:ltid	v. 铺沥青于, 铺柏油于( asphalt的过去式和过去分词 )
+asphalted	5	ˈæsˌfɔ:ltid	v. 铺沥青于, 铺柏油于( asphalt的过去式和过去分词 )
 asphaltene	10	æs'fælti:n	n. [油气] 沥青质；[油气] 沥青烯
 asphaltic	10	æs'fæltik	a. 柏油的
 asphaltine	10	æs'fælti:n	沥青质
-asphalting	10	'æsfæltɪŋ	v. 铺沥青于, 铺柏油于( asphalt的现在分词 )
+asphalting	5	'æsfæltɪŋ	v. 铺沥青于, 铺柏油于( asphalt的现在分词 )
 asphaltite	10	'æsfɔltait	n. 沥青岩
 asphaltization	10	,æsfɔlti'zeiʃәn	沥青化(作用)
-asphalts	10	ˈæsˌfɔ:lts	v. 铺沥青于, 铺柏油于( asphalt的第三人称单数 )
+asphalts	5	ˈæsˌfɔ:lts	v. 铺沥青于, 铺柏油于( asphalt的第三人称单数 )
 asphaltum	10	æs'fæltәm	n. (=asphalt)沥青, 柏油
 aspherical	10	æz'ferɪkl	a. 非球面的
 asphericity	10	eisfe'risiti	非球面性
@@ -11699,9 +11699,9 @@ asphyxia	9	æs'fiksiә	n. 窒息	[医] 窒息; 无脉, 绝脉(旧名)
 asphyxial	10	æs'fiksiәl	a. 窒息的	[医] 窒息的; 无脉的, 绝脉的
 asphyxiant	10	æs'fiksiәnt	n. 窒息剂, 窒息状态	[医] 发生窒息的
 asphyxiate	8	æs'fiksieit	vi. 窒息	vt. 使窒息
-asphyxiated	10	ˈæspərəntid	v. 渴望的, 有抱负的, 追求名誉或地位的( aspirant的过去式和过去分词 ); 有志向或渴望获得…的人
-asphyxiates	10	æsˈfɪksi:ˌeɪts	n. 使窒息( asphyxiate的名词复数 )
-asphyxiating	10	ˈæspərəntɪŋ	v. 渴望的, 有抱负的, 追求名誉或地位的( aspirant的现在分词 ); 有志向或渴望获得…的人
+asphyxiated	8	ˈæspərəntid	v. 渴望的, 有抱负的, 追求名誉或地位的( aspirant的过去式和过去分词 ); 有志向或渴望获得…的人
+asphyxiates	8	æsˈfɪksi:ˌeɪts	n. 使窒息( asphyxiate的名词复数 )
+asphyxiating	8	ˈæspərəntɪŋ	v. 渴望的, 有抱负的, 追求名誉或地位的( aspirant的现在分词 ); 有志向或渴望获得…的人
 asphyxiation	8	æs.fiksi'eiʃәn	n. 窒息	[医] 窒息
 asphyxiator	10	æs'fiksieitә	n. 窒息剂, 动物窒息器
 asphyxied	10	æs'fiksi	n. = asphyxia
@@ -11711,11 +11711,11 @@ aspiculamycin	10	ә,spikjulә'maisin	(=gougerotin)无穗霉素
 aspidistra	9	.æspi'distrә	n. 蜘蛛抱蛋
 aspidosamine	10	,æspidә'sæmin	白坚木胺(催吐药)
 aspirant	7	ә'spairәnt	n. 怀抱大志者, 野心家	a. 上进的, 有野心的
-aspirants	10	ˈæspərənts	n. 有志向或渴望获得…的人( aspirant的复数形式 )	v. 渴望的, 有抱负的, 追求名誉或地位的( aspirant的第三人称单数 ); 有志向或渴望获得…的人
+aspirants	7	ˈæspərənts	n. 有志向或渴望获得…的人( aspirant的复数形式 )	v. 渴望的, 有抱负的, 追求名誉或地位的( aspirant的第三人称单数 ); 有志向或渴望获得…的人
 aspirate	8	'æspәreit	vt. 送气发音, 以/h/音开始读出, 吸	n. /h/音, 送气音	a. 送气音的, /h/音的
-aspirated	9	'æspәreitid	a. [语]送气音的
-aspirates	10	ˈæspəreits	v. 吸气( aspirate的第三人称单数 )
-aspirating	10	'æspәreitiŋ	n. 除尘；抽气；吸气
+aspirated	8	'æspәreitid	a. [语]送气音的
+aspirates	8	ˈæspəreits	v. 吸气( aspirate的第三人称单数 )	vt. 送气发音, 以/h/音开始读出, 吸	n. /h/音, 送气音	a. 送气音的, /h/音的
+aspirating	8	'æspәreitiŋ	n. 除尘；抽气；吸气
 aspiration	4	.æspә'reiʃәn	n. 热望, 志向, 渴望	[医] 吸入; 吸[引], 吸引术
 aspirational	8	ˌæspəˈreɪʃənl	志同的, 有抱负的
 aspirator	10	'æspәreitә	n. 抽吸装置, 水流抽气机	[化] 吸气器
@@ -11723,9 +11723,9 @@ aspiratory	10	әs'pairәtәri	a. 呼吸的, 吸气的
 aspire	5	ә'spaiә	vi. 渴望, 立志于
 aspire after	5		v. 渴望,追求
 aspire to	5	əsˈpaiə tu:	渴望， 希求
-aspired	10	əsˈpaiəd	v. 渴望, 追求( aspire的过去式和过去分词 )
+aspired	5	əsˈpaiəd	v. 渴望, 追求( aspire的过去式和过去分词 )
 aspirer	10	әs'paiәrә	n. 渴望, 追求
-aspires	10	əsˈpaiəz	v. 渴望, 追求( aspire的第三人称单数 )
+aspires	5	əsˈpaiəz	v. 渴望, 追求( aspire的第三人称单数 )
 aspirin	5	'æspәrin	n. 阿斯匹林	[化] 乙酰水杨酸; 阿司匹灵; 邻乙酸基苯甲酸
 aspiring	5	ә'spaiәriŋ	a. 有抱负的, 有志气的
 aspish	10	'æspiʃ	a. 似毒蛇的
@@ -11746,103 +11746,103 @@ assagai	10	'æsәgai	n. (南非土著所用的)标枪
 assai	10	ә'sai	adv. 甚, 极
 assail	6	ә'seil	vt. 攻击, 质问	[法] 攻击, 袭击, 著手解决
 assailant	6	ә'seilәnt	n. 攻击者	[法] 攻击者, 行凶者
-assailants	10	əˈseɪlənts	n. 攻击者( assailant的复数形式 )
-assailed	10	əˈseɪld	v. 攻击( assail的过去式和过去分词 ); 困扰; 质问; 毅然应对
-assailing	10	əˈseɪlɪŋ	v. 攻击( assail的现在分词 ); 困扰; 质问; 毅然应对
+assailants	6	əˈseɪlənts	n. 攻击者( assailant的复数形式 )	n. 攻击者	[法] 攻击者, 行凶者
+assailed	6	əˈseɪld	v. 攻击( assail的过去式和过去分词 ); 困扰; 质问; 毅然应对
+assailing	6	əˈseɪlɪŋ	v. 攻击( assail的现在分词 ); 困扰; 质问; 毅然应对
 assailment	10	æ'seɪlmənt	n. 攻击, 痛骂
-assails	10	əˈseɪlz	v. 攻击( assail的第三人称单数 ); 困扰; 质问; 毅然应对
+assails	6	əˈseɪlz	v. 攻击( assail的第三人称单数 ); 困扰; 质问; 毅然应对
 assam	8	ә'sæm	n. 阿萨姆邦(印度地名)
 assart	10	æ'sɑ:t	n. 开垦,开垦地	v. 开垦
 assassin	5	ә'sæsin	n. 暗杀者, 刺客	[法] 暗杀者, 行刺者
 assassinate	5	ә'sæsineit	vt. 暗杀, 行刺	[法] 暗杀, 行刺, 中伤
-assassinated	8	ə'sæsɪneɪt	vt. 暗杀；行刺
-assassinates	10	əˈsæsəˌneɪts	v. 暗杀( assassinate的第三人称单数 ); 中伤; 诋毁; 破坏
-assassinating	10	əˈsæsəˌneɪtɪŋ	v. 暗杀( assassinate的现在分词 ); 中伤; 诋毁; 破坏
+assassinated	5	ə'sæsɪneɪt	vt. 暗杀；行刺
+assassinates	5	əˈsæsəˌneɪts	v. 暗杀( assassinate的第三人称单数 ); 中伤; 诋毁; 破坏
+assassinating	5	əˈsæsəˌneɪtɪŋ	v. 暗杀( assassinate的现在分词 ); 中伤; 诋毁; 破坏
 assassination	4	ә.sæsi'neiʃәn	n. 暗杀	[法] 暗杀, 行刺
-assassinations	10	əsæsɪ'neɪʃnz	n. 暗杀( assassination的复数形式 )
+assassinations	4	əsæsɪ'neɪʃnz	n. 暗杀( assassination的复数形式 )
 assassinator	10	ә'sæsineitә	n. 刺客	[法] 暗杀者, 行刺者, 刺客
-assassins	10	ə'sæsɪnz	n. 暗杀者, 行刺者( assassin的复数形式 ); <史>（大写）暗杀十字军的穆斯林秘密团体成员
+assassins	5	ə'sæsɪnz	n. 暗杀者, 行刺者( assassin的复数形式 ); <史>（大写）暗杀十字军的穆斯林秘密团体成员
 assault	3	ә'sɒ:t	n. 攻击, 袭击	vt. 袭击, 攻击	vi. 发动攻击
 assault boat	3	əˈsɔ:lt bəut	n. 突击艇, 登陆艇
 assault course	3	əˈsɔ:lt kɔː(r)s	n. （尤指士兵的）突击训练场, 障碍训练场
 assault gun	3	əˈsɔ:lt ɡʌn	突击炮
 assault rifle	3	əˈsɔ:lt ˈraifl	（自动或半自动）突击步枪
 assaultable	10	ə'sɔ:lteɪbl	a. 可攻击的, 可袭击的
-assaulted	9		v. 强奸（assault的过去分词）；攻击；袭击
+assaulted	3		v. 强奸（assault的过去分词）；攻击；袭击
 assaulters	10	ə'sɔ:ltə	n. 殴打者；攻击者
-assaulting	10	əˈsɔ:ltɪŋ	v. 袭击( assault的现在分词 ); 强暴; 猛烈攻击; 使（感官）难受
+assaulting	3	əˈsɔ:ltɪŋ	v. 袭击( assault的现在分词 ); 强暴; 猛烈攻击; 使（感官）难受
 assaultive	9	ә'sɔ:ltiv	a. 攻击, 强击, 突击, 冲击, 袭击
 assaultiveness	10	ə'sɔ:ltɪvnəs	n. 喜好攻击, 好动武
-assaults	10	əˈsɔ:lts	n. 攻击( assault的名词复数 ); （向困难或危险事物发起的）冲击; 抨击; 侵犯他人身体（罪）	v. 袭击( assault的第三人称单数 ); 强暴; 猛烈攻击; 使（感官）难受
+assaults	3	əˈsɔ:lts	n. 攻击( assault的名词复数 ); （向困难或危险事物发起的）冲击; 抨击; 侵犯他人身体（罪）	v. 袭击( assault的第三人称单数 ); 强暴; 猛烈攻击; 使（感官）难受
 assay	5	ә'sei	n. 试验, 化验, 分析	vt. 化验, 分析, 评价, 尝试	vi. 被验明内含成分
-assayed	10	ə'seɪ; 'æseɪ	n. 化验；试验	vt. 分析；化验；尝试	vi. 鉴定；经检验证明内含成分
+assayed	5	ə'seɪ; 'æseɪ	n. 化验；试验	vt. 分析；化验；尝试	vi. 鉴定；经检验证明内含成分
 assayer	9	ә'seiә	n. 化验者, 分析者	[法] 化验人, 分析人
-assays	10	ˈæsˌeɪz	n. 化验( assay的名词复数 ); 试验; <古>尝试; 试金
+assays	5	ˈæsˌeɪz	n. 化验( assay的名词复数 ); 试验; <古>尝试; 试金
 assegai	10	'æsi,^ai	n. (=assagai)南非土人所用的长矛, (可用以制长矛)南非山茱萸科乔木	v. (=assagai)用标枪刺穿
 assegais	10	'æsəgaɪ	n., vt. = assagai
 assemblage	5	ә'semblidʒ	n. 集合, 装配, 一群人	[法] 配合, 集合, 集合物
-assemblages	10	əˈsemblɪdʒz	n. 装配( assemblage的复数形式 ); 聚集; （聚集在一起的）一堆东西; 组合成的艺术品
+assemblages	5	əˈsemblɪdʒz	n. 装配( assemblage的复数形式 ); 聚集; （聚集在一起的）一堆东西; 组合成的艺术品
 assemblagist	10	ә'semblidʒist	n. 装配艺术家
 assemble	3	ә'sembl	vt. 集合, 收集, 装配	vi. 集合	[计] 汇编
-assembled	6	ә'sembәld	v. 集合；装配（assemble的过去分词）
+assembled	3	ә'sembәld	v. 集合；装配（assemble的过去分词）	vt. 集合, 收集, 装配	vi. 集合	[计] 汇编
 assembler	8	ә'semblә	n. 装配工	[计] 汇编程序
-assemblers	10	əˈsembləz	n. 装配工( assembler的复数形式 ); 汇编程序; 低级编码; 汇编语言
-assembles	10	əˈsemblz	v. 集合, 收集( assemble的第三人称单数 ); 装配, 组合
-assemblies	10	əˈsembliz	n. 集合; 装配; 集会; 集结; 装配( assembly的名词复数 ); 集会; [军事]1)。 集合; [机械学]（供装
-assembling	9		[计] 汇编
+assemblers	8	əˈsembləz	n. 装配工( assembler的复数形式 ); 汇编程序; 低级编码; 汇编语言
+assembles	3	əˈsemblz	v. 集合, 收集( assemble的第三人称单数 ); 装配, 组合
+assemblies	2	əˈsembliz	n. 集合; 装配; 集会; 集结; 装配( assembly的名词复数 ); 集会; [军事]1)。 集合; [机械学]（供装
+assembling	3		[计] 汇编
 assembly	2	ә'sembli	n. 与会者, 集会, 装配, 组件	[化] 装配
 assembly hall	2		会议厅
 assembly line	2		装配线	[经] 装配线, 流水作业线
 assembly room	2		礼堂
 assemblyman	8	ә'semblimәn	n. 议员
-assemblymen	10	ə'semblɪmən; ə'semblɪwʊmən	n. 议员；装配工
+assemblymen	8	ə'semblɪmən; ə'semblɪwʊmən	n. 议员；装配工
 assemblywoman	8	ә'sembli,wjmәn	n. 女议员
 assent	5	ә'sent	n. 赞成	vi. 同意
 assentation	10	.æsen'teiʃәn	n. 同意, 附和
-assented	10	əˈsentid	v. 同意, 赞成( assent的过去式和过去分词 )
+assented	5	əˈsentid	v. 同意, 赞成( assent的过去式和过去分词 )
 assentient	10	ә'senʃәnt	a. 同意的, 赞成的	n. 同意者, 赞成者
-assenting	10	əˈsentɪŋ	v. 同意, 赞成( assent的现在分词 )
+assenting	5	əˈsentɪŋ	v. 同意, 赞成( assent的现在分词 )	n. 赞成	vi. 同意
 assentive	10	ə'sentɪv	（特指盲从式的）同意; 赞成; 听从; 附和
 assentor	10	ә'sentә(r)	n. 同意者, 赞成者	[法] 同意者, 赞成者
-assents	10	əˈsents	n. 同意, 赞同( assent的名词复数 )	v. 同意, 赞成( assent的第三人称单数 )
+assents	5	əˈsents	n. 同意, 赞同( assent的名词复数 )	v. 同意, 赞成( assent的第三人称单数 )
 asser	10	'æsә	n. 阿塞（荷兰法学家和政治家, 曾经获得诺贝尔和平奖）
 assert	3	ә'sә:t	vt. 主张, 坚称, 断言	[法] 宣称, 断言, 维护
 assert oneself	5		坚持自己的权利
 assertable	10	ə'sɜ:təbl	a. 可断言的
 assertative	10	ә's\\\\:tәtiv	a. 断定的, 过分自信的
-asserted	9	ә'sә:tid	a. 声称的；宣称的
+asserted	3	ә'sә:tid	a. 声称的；宣称的
 assertedly	10	ә's\\\\:tidli	adv. 据说
-asserting	10	əˈsə:tɪŋ	v. 声称( assert的现在分词 ); 维护; 坚持自己的主张; 生效
+asserting	3	əˈsə:tɪŋ	v. 声称( assert的现在分词 ); 维护; 坚持自己的主张; 生效
 assertion	4	ә'sә:ʃәn	n. 断言, 主张	[法] 宣称, 断言, 维护
-assertions	10	ə'sɜ:ʃnz	n. 声称( assertion的复数形式 ); 使用; 主张; 明确肯定
+assertions	4	ə'sɜ:ʃnz	n. 声称( assertion的复数形式 ); 使用; 主张; 明确肯定
 assertive	6	ә'sә:tiv	a. 武断的, 过分自信的	[法] 断言的
 assertively	8	ə'sə:tivli	adv. 独断地；断言地
 assertiveness	6	ə'sə:tivnis	n. 魄力, 自信
 assertives	10	ə'sɜːtɪv	adj. 肯定的，断定的，断言的，武断的；过分自信的；有冲劲的；固执己见的
 assertory	10	ə'sɜ:tərɪ	a. 断言的, 确定的
-asserts	10	əˈsə:ts	v. 声称( assert的第三人称单数 ); 维护; 坚持自己的主张; 生效
-asses	10	'æsɪz	n. 屁股, 肛门, 性交; 驴( ass的名词复数 ); 傻瓜; 臀部
+asserts	3	əˈsə:ts	v. 声称( assert的第三人称单数 ); 维护; 坚持自己的主张; 生效
+asses	4	'æsɪz	n. 屁股, 肛门, 性交; 驴( ass的名词复数 ); 傻瓜; 臀部
 assess	2	ә'ses	vt. 估定, 对...征税, 评定	[经] 估计, 估价, 确定(税款罚款等)的金额
 assess upon	2		v. 征收
 assessable	8		a. 可估价的, 可征税的, 可估计的	[法] 可估价的, 可估计的, 可评定的
-assessed	8		v. 对…进行评估（assess过去时形式）
+assessed	2		v. 对…进行评估（assess过去时形式）
 assessee	10	,æse'si:	n. 财产价值(或收入金额)已被估定之人
-assessing	9		v. 评价, 评估（assess的ing形式）
+assessing	2		v. 评价, 评估（assess的ing形式）
 assessment	2	ә'sesmәnt	n. 评估, 估定, 评定的款额	[化] 评估
 assessment center	2	əˈsesmənt ˈsentə	评估中心
 assessment centre	2	əˈsesmənt ˈsentə	评定中心
-assessments	10	əˈsesmənts	n. 评估( assessment的复数形式 ); 评价; （应偿付金额的）估定; （为征税对财产所作的）估价
+assessments	2	əˈsesmənts	n. 评估( assessment的复数形式 ); 评价; （应偿付金额的）估定; （为征税对财产所作的）估价
 assessor	5	ә'sesә	n. 辅佐人, 顾问, 估税员	[经] 财产估价人, 估税员, 财产损失估价人员
-assessors	10	ə'sesəz	n. 技术顾问( assessor的复数形式 ); 评税员; 陪审法官; 鉴定器
+assessors	5	ə'sesəz	n. 技术顾问( assessor的复数形式 ); 评税员; 陪审法官; 鉴定器
 asset	2	'æset	n. 资产, 有益的东西
-assets	10	'æsets	n. 资产	[经] 财产, 资产
+assets	2	'æsets	n. 资产	[经] 财产, 资产
 asseverate	10	ә'sevәreit	vt. 郑重声明, 断言
 asseverated	10	əˈsevəˌreɪtid	v. <正>郑重声明, 断言( asseverate的过去式和过去分词 )
 asseverates	10	əˈsevəˌreɪts	v. <正>郑重声明, 断言( asseverate的第三人称单数 )
 asseverating	10	əˈsevəˌreɪtɪŋ	v. <正>郑重声明, 断言( asseverate的现在分词 )
 asseveration	10	әsevә'reiʃәn	n. 断言, 郑重声明
 asshole	5	'æshәul	n. 屁眼儿, 肛门；令人讨厌的人
-assholes	10	ˈæsˌhəʊlz	n. 屁眼儿( asshole的复数形式 ); 肛门; 白痴; 没人要的东西
+assholes	5	ˈæsˌhəʊlz	n. 屁眼儿( asshole的复数形式 ); 肛门; 白痴; 没人要的东西
 assibilate	10	ә'sibileit	v. 使成咝擦音, 使齿音化
 assibilation	10	ә,sibi'leiʃәn	n. 咝擦音化, 齿音化
 assident	10	ә'sidәnt	随伴的, 附属的
@@ -11858,21 +11858,21 @@ assignability	10	əsaɪnə'bɪlɪtɪ	n. 分配, 交给
 assignable	9	ә'sainәbl	a. 可分配的, 可指定的, 可归属的	[经] 可以过户, 可分配的
 assignat	10	,æsin'jɑ:	n. 法国大革命时期(1789-1796)发行的纸币
 assignation	8	,æsi^'neiʃәn	n. 分配, 转让, 幽会, (美)约会, 指定, 分派	[计] 赋值, 指定, 分派, 指派, 分配
-assignations	10	ˌæsiɡˈneiʃənz	n. 约会( assignation的复数形式 ); 幽会; 分配; 指派
-assigned	6		a. 已分配的；指定的
+assignations	8	ˌæsiɡˈneiʃənz	n. 约会( assignation的复数形式 ); 幽会; 分配; 指派
+assigned	3		a. 已分配的；指定的
 assignee	7	,æsi'ni:	n. 受让人, 受托者, 代理人	[经] 受让人
 assigner	10	ә'sainә	n. 分配人, 指定人, 转让者	[法] 让与人, 转让者, 委派者
-assigning	10	əˈsainɪŋ	v. 分配( assign的现在分词 ); 指派; 指定; （作为说明或原因）提出
+assigning	3	əˈsainɪŋ	v. 分配( assign的现在分词 ); 指派; 指定; （作为说明或原因）提出
 assignment	3	ә'sainmәnt	n. 分配, 功课, 任务, 转让, 归因, 陈述	[计] 赋值
-assignments	8		n. 分配；作业（assignment的复数形式）
+assignments	3		n. 分配；作业（assignment的复数形式）
 assignor	10	ә'sainә	n. 分配人, 指定人, 转让者	[经] 转让人, 让与人
-assigns	10	əˈsainz	v. 分配( assign的第三人称单数 ); 指派; 指定; （作为说明或原因）提出
+assigns	3	əˈsainz	v. 分配( assign的第三人称单数 ); 指派; 指定; （作为说明或原因）提出
 assimilability	10	ә.similә'biliti	n. 可同化性
 assimilable	9	ә'similәbl	a. 可同化的	[医] 能同化的
 assimilado	10	,æsimi'lɑ:dәj	n. 同化民(指原葡萄牙属非洲殖民地人民经批准享有葡萄牙公民身份者)
 assimilate	5	ә'simileit	vt. 使同化, 吸收, 使相拟, 把...比作	vi. 被吸收, 被同化
-assimilated	8		吸收
-assimilates	10	əˈsimileits	n. 吸收, 消化( assimilate的名词复数 ); 同化; 透彻理解; 使吸收	v. 吸收, 消化( assimilate的第三人称单数 ); 同化; 透彻理解; 使吸收
+assimilated	5		吸收
+assimilates	5	əˈsimileits	n. 吸收, 消化( assimilate的名词复数 ); 同化; 透彻理解; 使吸收	v. 吸收, 消化( assimilate的第三人称单数 ); 同化; 透彻理解; 使吸收
 assimilation	5	ә.simi'leiʃәn	n. 同化, 同化作用, 吸收	[化] 同化; 同化作用
 assimilationism	10	əsɪmə'leɪʃənɪzəm	n. 民族同化论
 assimilationist	10	-nist	n. 主张社会同化者
@@ -11891,10 +11891,10 @@ assistance	3	ә'sistәns	n. 协助, 援助	[经] 援助, 帮助
 assistances	10	ə'sɪst(ə)ns	n. 援助，帮助；辅助设备
 assistant	3	ә'sistәnt	n. 助手, 助理, 助教	a. 有帮助的, 辅助的, 助理的
 assistant referee	4	əˈsistənt ˌrefəˈri:	n. 副裁判长
-assistants	10	ə'sɪstənts	n. 助手( assistant的复数形式 ); [化学]（染色的）助剂; 辅助物; 副职
+assistants	3	ə'sɪstənts	n. 助手( assistant的复数形式 ); [化学]（染色的）助剂; 辅助物; 副职
 assistantship	8	ә'sistәnt-ʃip	n. (大学)研究生助教奖学金
-assisted	6	əˈsistid	a. [计]辅助的	v. 帮助, 促进( assist的过去式和过去分词 ); 为…的助手; 为…当帮手; 辅助
-assisting	9		[法] 协助罪
+assisted	3	əˈsistid	a. [计]辅助的	v. 帮助, 促进( assist的过去式和过去分词 ); 为…的助手; 为…当帮手; 辅助
+assisting	3		[法] 协助罪
 assistive	7	ə'sɪstɪv	a. 为残疾人设计的
 assistor	10	ә'sistә(r)	n. 帮助者, 助推器, 加力器
 assiut	10	,æsi'u:t	= Asyut
@@ -11911,8 +11911,8 @@ associate oneself in	5		参加,加入…
 associate oneself with	5		赞同,支持,与…交往
 associate professor	2		副教授
 associate with	2		与…有联系,和…交往
-associated	3		a. 联合的	[计] 关联的; 结合的
-associated with	3		与…有关系；与…相联系
+associated	2		a. 联合的	[计] 关联的; 结合的
+associated with	2		与…有关系；与…相联系
 associateship	9		n. 为准会员；准社员的职位
 association	1	ә.sәuʃә'eiʃәn	n. 协会	[计] 关联
 association area	1	əˌsəuʃiˈeiʃən ˈɛəriə	联合区
@@ -11937,16 +11937,16 @@ assortative	10	ә'sɔ:tәtiv	a. 相配的,相称的,协调的
 assorted	5	ә'sɒ:tid	a. 各种各样的, 分类的
 assortive	10	ә'sɔ:tiv	a. 相配的,相称的,协调的
 assortment	5	ә'sɒ:tmәnt	n. 分类, 各种各样	[医] [遗传]配列
-assortments	10	əˈsɔ:tmənts	n. 分类, 各类物品或同类各种物品的聚集, 混合物( assortment的复数形式 )
+assortments	5	əˈsɔ:tmənts	n. 分类, 各类物品或同类各种物品的聚集, 混合物( assortment的复数形式 )
 assorts	10	əˈsɔ:ts	v. 把…分类( assort的第三人称单数 ); 相配; 相称; 交际
 assot	10	ə'sɔt	vt. [废语]；使糊涂；使迷惑；使醉
 asst	9		abbr. 帮助, 援助（assistant）；助理（assistant）
 assuage	7	ә'sweidʒ	vt. 平息, 缓和, 减轻
-assuaged	10	əˈsweɪdʒd	v. 减轻( assuage的过去式和过去分词 ); 缓和; 平息; 使安静
+assuaged	7	əˈsweɪdʒd	v. 减轻( assuage的过去式和过去分词 ); 缓和; 平息; 使安静
 assuagement	10	ə'sweɪdʒmənt	n. 缓和; 减轻; 缓和物
 assuager	10	əs'weɪdʒər	n. 减轻…的人
-assuages	10	əˈsweɪdʒz	v. 减轻( assuage的第三人称单数 ); 缓和; 平息; 使安静
-assuaging	10	əˈsweɪdʒɪŋ	v. 减轻( assuage的现在分词 ); 缓和; 平息; 使安静
+assuages	7	əˈsweɪdʒz	v. 减轻( assuage的第三人称单数 ); 缓和; 平息; 使安静
+assuaging	7	əˈsweɪdʒɪŋ	v. 减轻( assuage的现在分词 ); 缓和; 平息; 使安静
 assuasive	10	ә'sweisiv	a. 有镇静作用的, 给人与安慰的, 减轻痛苦的
 assuetude	10	'æswitju:d	n. 习惯
 assula	10	'æsjulә	夹板
@@ -11959,28 +11959,28 @@ assume an attitude	1		採取一种态度
 assume leadership	2		担任领导
 assume the defensive	3		採取守势
 assume the offensive	3		进攻
-assumed	6	ә'sju:md	a. 假装的, 装的, 假定的	[法] 设想的, 假定的, 被承担的
+assumed	1	ә'sju:md	a. 假装的, 装的, 假定的	[法] 设想的, 假定的, 被承担的
 assumedly	10	ә'sju:midli	adv. 假装地, 假定地
-assumes	10	əˈsju:mz	v. 取得（权力）( assume的第三人称单数 ); 假设; 假定; 呈现
-assuming	7	ә'sju:miŋ	a. 傲慢的, 僭越的, 不逊的
+assumes	1	əˈsju:mz	v. 取得（权力）( assume的第三人称单数 ); 假设; 假定; 呈现
+assuming	1	ә'sju:miŋ	a. 傲慢的, 僭越的, 不逊的
 assumingly	10	әˊsjuːmiŋli	adv. 僭越地;傲慢地
 assumpsit	10	ә'sʌmpsit	n. 要求赔偿之诉讼, 可据以提起诉讼的书面契约
 assumption	2	ә'sʌmpʃәn	n. 假定, 自负, 担任, 假装	[经] 假定, 承担
 assumption of mary	2		n. 圣母蒙召升天
 assumptionist	10	ə'sʌmpʃənist	n. 把论据建筑于假设上的人；[A-]【天主教】奥古斯丁圣母升天会成员(= Augustinian of the Assumpt
-assumptions	10	ə'sʌmpʃnz	n. 假定, 臆断( assumption的复数形式 ); （责任的）承担; （他人债务的）承继; [the A-][基督教]1
+assumptions	2	ə'sʌmpʃnz	n. 假定, 臆断( assumption的复数形式 ); （责任的）承担; （他人债务的）承继; [the A-][基督教]1
 assumptive	10	ә'sʌmptiv	a. 假定的, 设想的, 傲慢的, 僭越的
 assurable	10	ә'ʃuәrәbl	a. 可保证的
 assurance	3	ә'ʃuәrәns	n. 保证, 把握, 信心, 保险	[经] 保证, 担保, 保险
-assurances	10	əˈʃuərənsiz	n. 保证( assurance的复数形式 ); 担保; 把握; （人寿）保险
+assurances	3	əˈʃuərənsiz	n. 保证( assurance的复数形式 ); 担保; 把握; （人寿）保险
 assure	3	ә'ʃuә	vt. 保证, 使确信, 弄清楚, 担保	[法] 确信, 保证, 保障
-assured	5	ә'ʃuәd	a. 确定的, 自信的	[经] 被保险人, 被保证者, 投保人
+assured	3	ә'ʃuәd	a. 确定的, 自信的	[经] 被保险人, 被保证者, 投保人
 assuredly	7	ә'ʃuәridli	adv. 确实地, 无疑地, 确信地
 assuredness	10	ә'ʃuәridnis	n. 确实, 确信, 自信
-assures	10	əˈʃuəz	v. 使相信, 使确信( assure的第三人称单数 ); 保险
+assures	3	əˈʃuəz	v. 使相信, 使确信( assure的第三人称单数 ); 保险
 assurgency	10	ə'sə:dʒənsi	n. assurgent的变形
 assurgent	10	ә'sә:dʒәnt	a. 上升的, 向上的
-assuring	10	ә'ʃuәriŋ	a. 使人放心的, 使人有自信的
+assuring	3	ә'ʃuәriŋ	a. 使人放心的, 使人有自信的
 assuringly	10	әˊʃuәriŋli	adv. 保证地;确信地
 assuror	10	ә'ʃjәrә(r)	n. 保证人, 保险业者
 assyria	9	ә'siriә	n. 亚述
@@ -12013,9 +12013,9 @@ asterinoid	10	æs'tiәrinɔid	星盾菌状的
 asterion	10	æs'tiәriɔn	星穴, 星点(枕、顶、颞三骨会合处)
 asteriscus	10	æsti'riskәs	星状耳石
 asterisk	7	'æstәrisk	n. 星号	[计] 星号, 星号通配符
-asterisked	10	ˈæstəˌrɪskt	v. 加星号于( asterisk的过去式和过去分词 )
-asterisking	10	ˈæstəˌrɪskɪŋ	v. 加星号于( asterisk的现在分词 )
-asterisks	10	'æstərɪsks	n. 星号, 星状物( asterisk的名词复数 )	v. 加星号于( asterisk的第三人称单数 )
+asterisked	7	ˈæstəˌrɪskt	v. 加星号于( asterisk的过去式和过去分词 )
+asterisking	7	ˈæstəˌrɪskɪŋ	v. 加星号于( asterisk的现在分词 )	n. 星号	[计] 星号, 星号通配符
+asterisks	7	'æstərɪsks	n. 星号, 星状物( asterisk的名词复数 )	v. 加星号于( asterisk的第三人称单数 )
 asterism	8	'æstәrizm	n. 星群, 三星标	[机] 星点
 asterismal	10	,æstə'rizməl	a. asterism的变形
 asterium	10	'æstәriәm	假设存在于最热的星球中的一种元素
@@ -12039,7 +12039,7 @@ astheny	10	æs'θi:ni	n. = asthenia
 asthma	4	'æsmә	n. 哮喘	[医] 气喘
 asthma attack	4		哮喘发作	哮喘发作（歌曲名，Astham Attack）
 asthmatic	7	æs'mætik	a. 气喘的, 患气喘症, 治气喘有效的	[医] 气喘的
-asthmatics	10	æs'mætɪks	n. 气喘患者, 哮喘患者( asthmatic的复数形式 )
+asthmatics	7	æs'mætɪks	n. 气喘患者, 哮喘患者( asthmatic的复数形式 )
 asthmatoid	10	'æsmәtɔid	a. 似气喘的, 气喘性的
 asthore	10	әs'θɔ:	n. <爱尔兰>[用作称呼]亲爱的,我的宝贝
 astictus	10	ә'stiktәs	纯洁的, 无斑点的, 无瑕疵的
@@ -12065,7 +12065,7 @@ aston	5	'æstәn	n. 阿斯顿（姓氏）
 astonied	10	ә'stɔnid	a. 大吃一惊的
 astonish	6	ә'stɒniʃ	vt. 使惊讶
 astonished	5		a. 吃惊的
-astonishes	10	əsˈtɔniʃiz	v. 使惊讶, 使大为吃惊( astonish的第三人称单数 )
+astonishes	6	əsˈtɔniʃiz	v. 使惊讶, 使大为吃惊( astonish的第三人称单数 )
 astonishing	4	ә'stɒniʃiŋ	a. 令人惊讶的
 astonishingly	6	ə'stɔniʃiŋli	adv. 令人惊讶地
 astonishment	5	ә'stɒniʃmәnt	n. 惊异, 惊愕, 使人惊异的事物
@@ -12073,11 +12073,11 @@ astons	10	'æstən	n. 阿斯顿（姓氏）
 astor	8	'æstə	n. 阿斯特（男子名）	abbr. 反潜鱼雷（antisubmarine torpedo）
 astoria	9	æs'tɔ:riə	n. 阿斯托里亚（俄勒冈州西北端的城市）
 astound	6	ә'staund	vt. 使惊骇, 使大惊
-astounded	7	ə'staundid	v. 使惊愕（astound的过去式和过去分词）	a. 受惊骇的；被震惊的
+astounded	6	ə'staundid	v. 使惊愕（astound的过去式和过去分词）	a. 受惊骇的；被震惊的
 astounding	6	ә'staundiŋ	a. 令人惊骇的
 astoundingly	8		adv. 令人惊奇地
 astoundment	10	əs'taʊndmənt	n. 震惊, 惊讶
-astounds	10	əˈstaʊndz	v. 使震惊, 使大吃一惊( astound的第三人称单数 )
+astounds	6	əˈstaʊndz	v. 使震惊, 使大吃一惊( astound的第三人称单数 )
 astra	7		n. 阿斯特拉（英国伏克斯豪尔）；太阳白
 astrachan	10	.æstrә'kæn	n. 阿斯特拉罕羔皮, 俄国羔皮
 astraddle	10	ә'strædl	prep. 跨在...上	adv. 两腿分开着
@@ -12103,7 +12103,7 @@ astringed	10	ə'strɪndʒ	vt. 使……收缩；使……收敛
 astringency	10	ә'strindʒәnsi	n. 收敛性, 涩味, 严厉	[医] 收敛[作用]
 astringent	8	ә'strindʒәnt	n. 收敛剂	a. 收敛性的, 严厉的, 涩的
 astringently	10	əst'rɪndʒəntlɪ	adv. 收敛性地, 压缩地
-astringents	10	əst'rɪndʒənts	n. 收敛剂, 止血药( astringent的复数形式 )
+astringents	8	əst'rɪndʒənts	n. 收敛剂, 止血药( astringent的复数形式 )
 astringer	10	əst'rɪndʒər	n. 驯鹰师
 astringing	10	ə'strɪndʒ	vt. 使……收缩；使……收敛
 astro	10	'æstrәu	comb. 天文的；航天的；宇宙的
@@ -12136,7 +12136,7 @@ astrolater	10	æstrəʊ'leɪtə	n. 天体崇拜者
 astrolatry	10	æ'strɔlәtri	n. 天体崇拜
 astrolithology	10	æstrəlɪ'θəʊlədʒɪ	n. 陨石学
 astrologer	7	ә'strɒlәdʒә	n. 占星家
-astrologers	10	əsˈtrɔlədʒəz	n. 占星家( astrologer的复数形式 )
+astrologers	7	əsˈtrɔlədʒəz	n. 占星家( astrologer的复数形式 )
 astrologian	10	æstrɒləʊd'ʒən	n. 占星家, 占卜师	a. 占星学的
 astrologic	10	,æstrә'lɔdʒik	a. 星占学的, 占星术的
 astrological	8	.æstrә'lɒdʒikl	a. 占星学的, 占星术的
@@ -12156,7 +12156,7 @@ astronautics	8	.æstrә'nɒ:tiks	n. 航天学, 宇宙航行
 astronavigation	10	'æstrәj,nævi'^eiʃәn	n. 天体导航	[法] 太空航行
 astronomer	3	ә'strɒnәmә	n. 天文学家
 astronomer royal	3		皇家天文学家（英国授予皇家格林尼治天文台台长的头衔）
-astronomers	10	əˈstrɔnəməz	n. 天文学者, 天文学家( astronomer的复数形式 )
+astronomers	3	əˈstrɔnəməz	n. 天文学者, 天文学家( astronomer的复数形式 )
 astronomic	9	,æstrə'nɔmikəl,-ik	a. 天文学的；星学的
 astronomical	5	.æstrә'nɒmikl	a. 天文学的, 庞大的
 astronomical telescope	5	ˌæstrəˈnɔmɪkəl ˈteliskəup	n. 天文望远镜
@@ -12194,7 +12194,7 @@ asylee	10	ə'saɪli:	n. （尤指流亡在美国的）寻求政治避难者
 asylees	10	ə'saili:	n. 难民
 asyllabic	10	,eisi'læbik	a. 不成音节的, 非音节的
 asylum	4	ә'sailәm	n. 庇护, 收容所	[医] 养育院
-asylums	10	əˈsailəmz	n. 避难所( asylum的名词复数 ); 庇护; 政治避难; 精神病院
+asylums	4	əˈsailəmz	n. 避难所( asylum的名词复数 ); 庇护; 政治避难; 精神病院
 asymmetric	7	æsi'metrik	a. 不对称的, 偏位的	[计] 非对称的, 不对称的, 不平衡的
 asymmetrical	7		a. 不对称的, 偏位的	[计] 非对称的, 不对称的
 asymmetrically	9	əsi'metrikli	adv. 不对称地（不平衡地）
@@ -12253,7 +12253,7 @@ at all event	1		不管怎样,无论如何
 at all hazard	4		冒着一切危险,不管怎样
 at all hour	1		在任何时间,一直不断地
 at all time	1		总是
-at all times	5		一直
+at all times	1		一直
 at an angle	3		以…的角度
 at an end	1		结束,终止
 at anchor	4		抛锚,停泊
@@ -12270,7 +12270,7 @@ at birth	2		在出生时
 at bottom	2		实际上
 at choice	1		供任选
 at close range	1		接近地
-at closing time	4		结束时,收尾时,关门时
+at closing time	1		结束时,收尾时,关门时
 at command	3		可以自由使用
 at concert pitch	3		处于高效状态
 at cross purpose	2		彼此不合,相互有误解,各怀鬼胎;背道而驰,适得其反
@@ -12341,7 +12341,7 @@ at no period	1		从来没有,从未
 at no time	1		决不
 at noon	3		adv. 在中午
 at nurse	2		由保姆领养中
-at odd times	5		有空的时候, 偶尔
+at odd times	3		有空的时候, 偶尔
 at odds	3		不一致
 at odds with	3	æt ɔdz wið	与…不和，与…争吵
 at once	1		立刻
@@ -12352,11 +12352,11 @@ at one blow	2		一下子
 at one fling	4		一举, 一鼓作气
 at one go	1		一举,一下子
 at one remove	1		相隔一代的
-at one sitting	4		同时,一下子,一口气,一举
+at one sitting	1		同时,一下子,一口气,一举
 at one stroke	3		一笔, 一举
 at one sweep	3		一举,一下子
 at one time	1		同时, 曾经
-at other times	5		在另外的一些场合中
+at other times	1		在另外的一些场合中
 at pain	1		尽力;用心;下苦功
 at pause	3		中止,停顿,暂停,踌躇
 at peace	1		处于和平状态
@@ -12396,7 +12396,7 @@ at that	1		就那样, 就这样, 到此为止, (加强语气)而且, 但是, 然
 at that rate	1		那样的话
 at that time	1		在那时
 at the bar	1		受到公开审问
-at the beginning	2		从头开始
+at the beginning	1		从头开始
 at the best	1		至多, 充其量
 at the bottom	2		根本上,实质上,实际上
 at the breast	2		在吃奶,未断奶,襁褓中的
@@ -12422,7 +12422,7 @@ at this point	1		此时,此地,在这里
 at this rate	1		这样的话
 at this stage	1		眼下, 暂时
 at time	1		adv. 偶而
-at times	5		有时, 不时
+at times	1		有时, 不时
 at top speed	2		全速
 at twice	2		分两次, 在第二次时
 at uniform speed	3		以匀速
@@ -12474,7 +12474,7 @@ ataxite	10	ә'tæksait	镍铁陨石
 ataxonomic	10	ei,tæksә'nɔmik	无分类的
 atc	9		[计] 高级终端控制器, 异步终端控制器, 自动交通管理
 atchafalaya	10	əˌtʃæfəˈlaɪə	阿查法拉亚河（美国路易斯安那州中南部一河流，流程约362公里(225英里），注入阿查法拉亚湾，墨西哥湾的一个入口 )
-ate	10	'eit	eat的过去式	[计] 自动测试设备, 自动测试执行程序
+ate	1	'eit	eat的过去式	[计] 自动测试设备, 自动测试执行程序
 atebrin	10	'ætәbrin	n. (=Atabrine)[药]阿的平(一种治疗疟疾药品的商标名)
 atechnic	10	ә'teknik	n. 无技术知识的人, 无一技之长者	a. 无技术知识的
 atectonic	10	,eitek'tɔnik	[地质]非构造的
@@ -12518,7 +12518,7 @@ atheism	7	'eiθiizm	n. 无神论
 atheist	6	'eiθiist	n. 无神论者
 atheistic	8	.eiθi'istik	a. 无神论的, 无神论者的
 atheistical	10	,eiθi'istikәl	a. 无神论的, 无神论者的
-atheists	10	'eɪθɪɪst	n. 无神论者
+atheists	6	'eɪθɪɪst	n. 无神论者
 atheling	10	'æθiliŋ	n. [英史](盎格鲁-撒克逊人的)贵族, 王子(尤指王储)
 athelstan	4	'æθəlstæn	n. 阿瑟尔斯坦（人名）
 athematic	10	,eiθi'mætik	a. 没有主旋律的
@@ -12553,7 +12553,7 @@ athiaminosis	10	æ,θaiәmi'nәusis	硫胺 缺乏病, 维生素B1缺乏病
 athirst	10	ә'θә:st	a. 渴的, 渴望的
 athlestatin	10	æθ'lestәtin	制强菌素
 athlete	2	'æθli:t	n. 运动员, 运动选手	[医] 运动员
-athletes	10	'æθli:ts	n. 运动员( athlete的复数形式 ); 体育家; 擅长运动的人; 健儿
+athletes	2	'æθli:ts	n. 运动员( athlete的复数形式 ); 体育家; 擅长运动的人; 健儿
 athletic	3	æθ'letik	a. 运动的
 athletic competition	3		体育竞赛
 athletic exchange	3		体育交流
@@ -12640,13 +12640,13 @@ atmos	10	'ætmәs	大气, 空气
 atmoseal	10	'ætmә,si:l	气封(法)
 atmosphere	2	'ætmәsfiә	n. 大气, 空气, 气氛	[医] 大气; 大气压
 atmosphered	10	'ætməsfɪə	n. 气氛；大气；空气
-atmospheres	10	'ætməsfɪəz	n. 大气( atmosphere的复数形式 ); 大气层; 空气; 气氛
+atmospheres	2	'ætməsfɪəz	n. 大气( atmosphere的复数形式 ); 大气层; 空气; 气氛
 atmospheric	4	ætmәs'ferik	a. 大气的	[医] 大气的; 大气压的
 atmospheric condition	4	ˌætməˈsferɪk kənˈdiʃən	大气状况，大气状态
 atmospheric depression	4		气压低
 atmospheric phenomenon	4	ˌætməˈsferɪk fiˈnɔminən	大气现象
 atmospherically	10	ætmәs'ferikli	adv. 大气所致地, 气压所致地, 有艺术氛围
-atmospherics	8	,ætmәs'feriks	n. 天电, 大气干扰	[电] 天电
+atmospherics	4	,ætmәs'feriks	n. 天电, 大气干扰	[电] 天电
 atmospherization	10	æt,mɔsferi'zeiʃn	(血液)大气化
 atmotherapy	10	,ætmә'θerәpi	蒸汽吸入疗法
 atn	10	'eɪtn	abbr. actual test number 实际测试号码; acute tubular necrosis 急性肾小管坏死;
@@ -12655,7 +12655,7 @@ atoke	10	ә'tɔki	无生育
 atole	10	ә'tәulei	玉米粥
 atoll	7	'ætɒl	n. 环状珊瑚岛, 环礁
 atollon	10	'ætәlәn	大环礁圈, 复环礁圈
-atolls	10	ˈætɔlz	n. 环状珊瑚岛( atoll的复数形式 )
+atolls	7	ˈætɔlz	n. 环状珊瑚岛( atoll的复数形式 )	n. 环状珊瑚岛, 环礁
 atom	4	'ætәm	n. 原子, 核能, 微粒, 微量	[计] 原子
 atom bomb	4		原子弹, 用原子弹轰炸
 atom-free	10	'ætәm'fri:	a. 无原子武器的
@@ -12674,7 +12674,7 @@ atomic-powered	10	ə'tɔmik'pauəd	adj. 以原子能为动力的[亦作atom-powe
 atomically	9		adv. 利用原子能地
 atomichron	10	,ætә'mikrɔn	原子钟, 原子小时
 atomicity	10	.ætә'misiti	n. 原子数, 原子价	[化] 原子数
-atomics	10	ә'tɒmiks	n. 原子学	[机] 原子论
+atomics	4	ә'tɒmiks	n. 原子学	[机] 原子论
 atomise	10	'ætәjmaiz	vt.<主英>=atomize
 atomised	9	'ætəumaiz	vt. 使分为原子；使雾化（等于atomize）
 atomism	9	'ætәumizm	n. 原子说, 原子论	[医] 原子论, 原子学说
@@ -12685,10 +12685,10 @@ atomistics	10	,ætә'mistiks	n. 核子物理学
 atomitsuwari	10	,ætәmitsju'wɑ:ri	孕乳儿病(在日本所见)
 atomization	9	.ætәumai'zeiʃәn	n. 粉碎, 以原子弹轰炸, 雾化	[化] 原子化; 雾化
 atomize	8	'ætәumaiz	vt. 使粉碎, 将...喷成雾状	[化] 雾化; 粉化
-atomized	9		a. 原子化的；雾化的
+atomized	8		a. 原子化的；雾化的
 atomizer	9	'ætәumaizә	n. 雾化器	[化] 超微粉碎机; 超雾粉碎机; 雾化喷嘴; 雾化器; 喷雾器; 原子化器
 atomizers	10	'ætəmaɪzə	n. [农机] 喷雾器；香水喷瓶
-atomizes	10	ˈætəmaiziz	v. 使分裂为原子, 将…喷成雾状( atomize的第三人称单数 )
+atomizes	8	ˈætəmaiziz	v. 使分裂为原子, 将…喷成雾状( atomize的第三人称单数 )
 atomless	10	ˊætәmlis	a. 无原子武器的
 atomology	10	ætә'mɔlәdʒi	原子论
 atomry	10	'ætәmri	n. (总称)原子武器
@@ -12703,13 +12703,13 @@ atonalistic	10	ei,tәunә'listik	a. 无调性的, 不成调的
 atonality	9	.eitәu'næliti	n. 无调性
 atone	7	ә'tәun	vi. 补偿, 弥补	[法] 赔偿, 补偿, 偿还
 atoneable	10	ә'tәjnәbl	a. 可补偿的
-atoned	10	əˈtəʊnd	v. 补偿, 赎（罪）( atone的过去式和过去分词 ); 补偿, 弥补, 赎回
+atoned	9	əˈtəʊnd	v. 补偿, 赎（罪）( atone的过去式和过去分词 ); 补偿, 弥补, 赎回
 atonement	7	ә'tәunmәnt	n. 赎罪, 补偿	[法] 补偿, 赎回, 赎罪
 atoneness	10	æt'wʌnnis	和谐的关系
-atones	10	əˈtəʊnz	v. 补偿, 赎（罪）( atone的第三人称单数 ); 补偿, 弥补, 赎回
+atones	7	əˈtəʊnz	v. 补偿, 赎（罪）( atone的第三人称单数 ); 补偿, 弥补, 赎回
 atonia	10	ә'tәuniә	(=atony)张力缺乏, 弛缓
 atonic	10	æ'tɒnik	a. 无重音的, 清音的, 张力缺乏的	[医] 张力缺乏的, 弛缓的
-atoning	10	əˈtəʊnɪŋ	v. 补偿, 赎（罪）( atone的现在分词 ); 补偿, 弥补, 赎回
+atoning	9	əˈtəʊnɪŋ	v. 补偿, 赎（罪）( atone的现在分词 ); 补偿, 弥补, 赎回
 atony	10	'ætәni	n. 弛缓, 张力缺乏, 无重音	[医] 张力缺乏, 弛缓
 atop	4	ә'tɒp	adv. 在顶上	prep. 在...的顶上
 atopen	10	'ætәpәn	特异反应原
@@ -12772,7 +12772,7 @@ atrochalis	10	,ætrә'kælis	无轮的, 无毛轮幼虫
 atrocious	7	ә'trәuʃәs	a. 残暴的, 凶恶的
 atrociously	9	ə'trəuʃəsli	adv. 残酷地
 atrociousness	10	әˊtrouʃәsnis	n. 兇暴;残酷;可怖
-atrocities	10	əˈtrɔsitiz	n. 邪恶, 暴行( atrocity的名词复数 ); 滔天大罪
+atrocities	5	əˈtrɔsitiz	n. 邪恶, 暴行( atrocity的名词复数 ); 滔天大罪
 atrocity	5	ә'trɒsiti	n. 残暴, 凶恶, 暴行	[法] 暴行, 残酷, 残忍
 atrocortex	10	,ætrә'kɔ:teks	(pl.-tices) 暗色皮层
 atromentin	10	,ætrә'mentin	裂盒蕈色素, 黑毛桩菇霉素
@@ -12780,12 +12780,12 @@ atropamine	10	'ætrәpә,mi:n	(=apoatropine)[化]阿托胺, 去水阿托品
 atrophedema	10	ә,trɔfi'di:mә	萎缩性水肿
 atrophia	10	ә'trәufiә	(=atrophy)萎缩, 减缩(现象)
 atrophic	8	æ'trɒfik	a. 萎缩的	[医] 萎缩的
-atrophied	9	ә'trɔfid	a. 萎缩的, 发育不全的, 衰退的	[医] [已]萎缩的
-atrophies	10	ˈætrəfi:z	n. 萎缩, 衰退( atrophy的名词复数 )	v. （使）萎缩, （使）虚脱, （使）衰退( atrophy的第三人称单数 )
+atrophied	7	ә'trɔfid	a. 萎缩的, 发育不全的, 衰退的	[医] [已]萎缩的
+atrophies	7	ˈætrəfi:z	n. 萎缩, 衰退( atrophy的名词复数 )	v. （使）萎缩, （使）虚脱, （使）衰退( atrophy的第三人称单数 )
 atrophoderma	10	ә,trәufәu'dә:mә	皮萎缩
 atropholysis	10	,ætrә'fɔlisis	皮萎缩松解
 atrophy	7	'ætrәfi	n. 萎缩, 萎缩症	[医] 萎缩
-atrophying	10	ˈætrəfi:ɪŋ	v. （使）萎缩, （使）虚脱, （使）衰退( atrophy的现在分词 )
+atrophying	7	ˈætrəfi:ɪŋ	v. （使）萎缩, （使）虚脱, （使）衰退( atrophy的现在分词 )
 atropia	10	ə'trəupiə	n. = atropine
 atropine	9	'ætrәpi:n	n. 阿托平, 颠茄硷	[化] 阿托品
 atropinism	10	'ætrәpinizәm	(=atropism)阿托品中毒
@@ -12813,20 +12813,20 @@ attach oneself to	5		依附, 参与
 attach title	2		加标题
 attachable	10	ә'tætʃәbl	a. 可连接的, 可附上的, 可扣押的	[法] 可拘提的, 可逮捕的, 可查对的
 attache	7	ɑ:tɑ:'ʃei	n. 使馆随员, 外交使团的专员	[法] 外交使节遂员, 专员, 公使
-attached	6	ә'tætʃt	a. 附加的；依恋的, 充满爱心的
-attaches	10	əˈtætʃiz	v. 贴上, 系, 附上( attach的第三人称单数 ); （有时不受欢迎或未受邀请而）参加; 把…固定; 把…归因于
+attached	2	ә'tætʃt	a. 附加的；依恋的, 充满爱心的
+attaches	2	əˈtætʃiz	v. 贴上, 系, 附上( attach的第三人称单数 ); （有时不受欢迎或未受邀请而）参加; 把…固定; 把…归因于
 attachment	4	ә'tʃætʃmәnt	n. 连接, 附属物, 连接物, 爱慕	[计] 附加, 附件
 attachs	10	ə'tætʃ	vt. 结，采；贴；缚，拴，扎牢；装；连接 (to)：；使喜爱；使爱慕，使依恋(to)：	vi. 从属，附属；附着，附加，归属(to)：；伴随而来；联在一起(to， upon)：
 attack	1	ә'tæk	n. 攻击, 抨击	vt. 攻击, 抨击, 动手干	vi. 攻击
 attack a problem	1		着手解决问题
 attack dog	1		军犬
 attack submarine	4		【军事】攻击型潜水艇
-attacked	9		v. 攻击；侵害（attack的过去分词）
+attacked	1		v. 攻击；侵害（attack的过去分词）	n. 攻击, 抨击	vt. 攻击, 抨击, 动手干	vi. 攻击
 attacker	4	ә'tækә	n. 攻击者
-attackers	10	əˈtækəz	n. 攻击者( attacker的复数形式 ); 进攻者; 抨击者; （球类比赛的）攻击手
-attacking	7		v. 进攻；攻击（attack的现在分词）；攻球
+attackers	4	əˈtækəz	n. 攻击者( attacker的复数形式 ); 进攻者; 抨击者; （球类比赛的）攻击手
+attacking	1		v. 进攻；攻击（attack的现在分词）；攻球	n. 攻击, 抨击	vt. 攻击, 抨击, 动手干	vi. 攻击
 attackman	10	ә'tækmæn	n. (长曲棍球等运动中的)攻手
-attacks	8		n. 攻击, 评击（attack的复数形式）
+attacks	1		n. 攻击, 评击（attack的复数形式）	n. 攻击, 抨击	vt. 攻击, 抨击, 动手干	vi. 攻击
 attacolite	10	ә'tækә,lait	红橙石
 attagirl	10	'ætә,^ә:l	int. 好啊, 好棒
 attain	4	ә'tein	vt. 达到, 获得	vi. 达到
@@ -12838,11 +12838,11 @@ attain to power	4		获得权力,掌权
 attainability	10	ә,teinә'bilәti	n. 可达到, 所及
 attainable	7	ә'teinәbl	a. 可到达的, 可得到的
 attainder	8	ә'teindә	n. 被剥夺财产和公民权	[法] 剥夺公权
-attained	9		vt. 取得, 得到, 获得（attain的过去式）
+attained	4		vt. 取得, 得到, 获得（attain的过去式）
 attainer	8		n. attain的变形
-attaining	10	əˈteinɪŋ	v. （通常经过努力）实现( attain的现在分词 ); 达到; 获得; 达到（某年龄、水平、状况）
+attaining	4	əˈteinɪŋ	v. （通常经过努力）实现( attain的现在分词 ); 达到; 获得; 达到（某年龄、水平、状况）
 attainment	4	ә'teinmәnt	n. 达到
-attains	10	əˈteinz	v. （通常经过努力）实现( attain的第三人称单数 ); 达到; 获得; 达到（某年龄、水平、状况）
+attains	4	əˈteinz	v. （通常经过努力）实现( attain的第三人称单数 ); 达到; 获得; 达到（某年龄、水平、状况）
 attaint	10	ә'teint	vt. 剥夺财产和公民权, 侵袭, 玷污	n. 污点, 耻辱, 被剥夺财产和公民权
 attainted	10	əˈteintid	v. 遭受剥夺财产权的处罚( attaint的过去式和过去分词 ); （疾病等）发作; 侵袭; 污辱
 attainting	10	əˈteintɪŋ	v. 遭受剥夺财产权的处罚( attaint的现在分词 ); （疾病等）发作; 侵袭; 污辱
@@ -12859,9 +12859,9 @@ attempering	10	ə'tempə	vt. 调度, 调节；冲淡；使缓和
 attempers	10	ə'tempə	vt. 调度, 调节；冲淡；使缓和
 attempt	1	ә'tempt	n. 尝试, 企图	vt. 尝试, 企图
 attempt to	1	əˈtempt tu:	尝试，企图; 试图做某事
-attempted	4		a. 企图的；未遂的
-attempting	10	əˈtemptɪŋ	v. 试图( attempt的现在分词 ); 尝试; 试图夺取或攻克（堡垒、要塞等）; 试图征服（高山）
-attempts	8		n. 企图, 试图；尝试（attempt的复数）	v. 试图；努力去做（attempt的三单形式）
+attempted	1		a. 企图的；未遂的
+attempting	1	əˈtemptɪŋ	v. 试图( attempt的现在分词 ); 尝试; 试图夺取或攻克（堡垒、要塞等）; 试图征服（高山）
+attempts	1		n. 企图, 试图；尝试（attempt的复数）	v. 试图；努力去做（attempt的三单形式）
 atten-tion	10	ə'tenʃ(ə)n	n. 注意力；关心；立正！（口令）
 attenborough	7		n. (Attenborough)人名；(英)阿滕伯勒
 attend	2	ә'tend	vt. 参加, 照料, 伴随	vi. 专心于, 照顾, 服侍, 出席
@@ -12875,16 +12875,16 @@ attend upon	2		v. 服侍
 attendance	3	ә'tendәns	n. 出席, 出席的人数, 照料	[法] 管理, 照料, 资助
 attendance officer	3	əˈtendəns ˈɔfisə	n. 学校中负责调查旷课的职员
 attendance record	3		出席纪录
-attendances	10	əˈtendənsiz	n. 出席( attendance的复数形式 ); 参加; 出席次数; 出席人数
+attendances	3	əˈtendənsiz	n. 出席( attendance的复数形式 ); 参加; 出席次数; 出席人数
 attendant	4	ә'tendәnt	n. 随从, 侍者, 出席者	a. 侍候的, 伴随的, 出席的, 在场的
-attendants	10	əˈtendənts	n. 服务人员( attendant的复数形式 ); 侍者; 随从; 伴随物
-attended	9		v. 参加；伴随；注意；照料（attend的过去分词）
+attendants	4	əˈtendənts	n. 服务人员( attendant的复数形式 ); 侍者; 随从; 伴随物
+attended	2		v. 参加；伴随；注意；照料（attend的过去分词）
 attendee	6	æten'di:	[计] 出席人, 参加者, 被照顾者, 被服务者
-attendees	10	ˌætenˈdi:z	n. （会议等的）出席者( attendee的复数形式 )
+attendees	6	ˌætenˈdi:z	n. （会议等的）出席者( attendee的复数形式 )
 attender	7	ə'tendə(r)	n. 出席者；按规定常到的人；常客
-attending	8	ә'tendiŋ	a. 主治的
+attending	2	ә'tendiŋ	a. 主治的
 attendings	10	ə'tendɪŋ	adj. 注意的；倾听的；专心的；护理的；侍候的；照料的
-attends	10	əˈtendz	v. 参加( attend的第三人称单数 ); 注意, 听; 照顾; [常用被动语态]（作为结果、情况）伴随
+attends	2	əˈtendz	v. 参加( attend的第三人称单数 ); 注意, 听; 照顾; [常用被动语态]（作为结果、情况）伴随
 attent	8	ә'tent	[古]注意的, 留意的
 attentat	10	әtɑ:n'ta	<法>n.犯罪企图(尤指未遂的政治暴力行动)
 attention	1	ә'tenʃәn	n. 注意, 注意力	[计] 引起注意信号
@@ -12893,7 +12893,7 @@ attention line	1	əˈtenʃən lain	注意线
 attention span	4	əˈtenʃən spæn	注意力持续时间
 attention-getter	10	ə'tenʃən,ɡetə	n. 广告妙语；警示标志；焦点
 attentional	8		a. 保养的；注意的
-attentions	10	ə'tenʃnz	n. 殷勤( attention的复数形式 ); 注意; 考虑; 关心
+attentions	1	ə'tenʃnz	n. 殷勤( attention的复数形式 ); 注意; 考虑; 关心
 attentive	5	ә'tentiv	a. 注意的, 留心的
 attentively	7	ә'tentivli	adv. 注意地, 留心地
 attentiveness	7	ə'tentivnis	n. 注意力；专注
@@ -12901,7 +12901,7 @@ attenuant	10	ә'tenjuәnt	a. 使变稀薄的,稀释的	n. 稀释药
 attenuat	10	әˊtenjueit	a. 使变稀薄的,稀释的<br />vt. 使变稀,使变薄<br />vi. 变稀薄,变细
 attenuate	7	ә'tenjueit	a. 纤细的, 稀薄的, 稀释的	vt. 使减弱, 使纤细	vi. 变稀薄, 变纤细, 减少	[计] 衰减
 attenuated	7	ə'tɛnjuetɪd	a. [生物][物] 衰减的；瘦长的	v. 使减弱；使变细；稀释（attenuate的过去分词）
-attenuates	10	əˈtenju:ˌeɪts	v. （使）变细( attenuate的第三人称单数 ); （使）变薄; （使）变小; 减弱
+attenuates	7	əˈtenju:ˌeɪts	v. （使）变细( attenuate的第三人称单数 ); （使）变薄; （使）变小; 减弱
 attenuation	8	ә.tenju'eiʃәn	n. 变稀薄, 变纤细, 衰减	[计] 衰减
 attenuator	9	ә'tenjjeitә(r)	n. 衰减器	[化] 衰减器; 弱化子
 atter	10	'ætә	溃疡中流出的腐烂物质
@@ -12910,12 +12910,12 @@ attercop	10	'ætə,kɔp	n. 蜘蛛; 易怒的人, 脾气坏的人
 attest	5	ә'test	vi. 证明, 表明, 作证	vt. 为...作证
 attestant	10	ә'testәnt	a. 证明的	n. (契据等的)连署人,证人
 attestation	8	.æte'steiʃәn	n. 证明, 证据, 证词	[经] 证明
-attestations	10	,æte'steɪʃən	n. 证明；证据；证实；宣誓
+attestations	8	,æte'steɪʃən	n. 证明；证据；证实；宣誓
 attestative	10	ә'testәtiv	a. 证明(性质)的, 证据(性质)的, 证词(性质)的
 attestator	10	ә'testeitә(r)	n. 证明者, 证人
-attested	9	ә'testid	a. 证明无病的；经检验证明无病的；经检验证明无菌的
+attested	5	ә'testid	a. 证明无病的；经检验证明无病的；经检验证明无菌的
 attestor	10	ә'testә	n. 证人, 契约的连署人	[法] 证人, 证明者
-attests	10	əˈtests	v. 证明( attest的第三人称单数 ); 证实; 声称…属实; 使宣誓
+attests	5	əˈtests	v. 证明( attest的第三人称单数 ); 证实; 声称…属实; 使宣誓
 attic	5	'ætik	n. 阁楼, 顶楼	[医] 鼓室上隐窝
 attic fan	5	ˈætik fæn	屋顶风扇
 attic salt	5		典雅而意义深刻的妙语
@@ -12923,18 +12923,18 @@ attic wit	5		典雅而意义深刻的妙语
 attica	8	'ætikә	n. 阿提卡（古希腊的一个地方）
 atticism	10	'ætisizm	n. 古雅典希腊语语法, 文雅的言辞, 对雅典的憧憬
 atticize	10	'ætisaiz	vt.,vi. Atticism, atticism的变形
-attics	10	ˈætiks	n. 阁楼( attic的复数形式 )
+attics	5	ˈætiks	n. 阁楼( attic的复数形式 )	n. 阁楼, 顶楼	[医] 鼓室上隐窝
 attila	8	'ætilә	[化] 阿蒂拉热室(法国氟化挥发法核燃料后处理用)
 attire	5	ә'taiә	n. 服装, 盛装	vt. 使穿衣, 打扮
-attired	10	ә'taiәd	a. 用鹿角装饰的
+attired	5	ә'taiәd	a. 用鹿角装饰的
 attirement	10	ə'taɪəmənt	n. 衣服, 装束
-attires	10	əˈtaɪəz	v. 使穿上衣服, 使穿上盛装( attire的第三人称单数 )
-attiring	10	əˈtaɪərɪŋ	v. 使穿上衣服, 使穿上盛装( attire的现在分词 )
+attires	5	əˈtaɪəz	v. 使穿上衣服, 使穿上盛装( attire的第三人称单数 )
+attiring	5	əˈtaɪərɪŋ	v. 使穿上衣服, 使穿上盛装( attire的现在分词 )
 attis	10	ˈætɪs	阿提斯（弗里吉亚人和西布莉的配偶，西布莉出于性妒忌将阿提斯逼疯，阿提斯因此自宫而死）
 attitude	1	'ætitju:d	n. 态度, 看法, 姿势	[医] 体态, 姿势, 态度
 attitude of mind	1		思想方法,观点,态度
 attitude towards	1		态度，看法
-attitudes	10	ˈætitju:dz	n. 态度( attitude的复数形式 ); [戏剧]（表演时的）姿势; 姿态; 倾向
+attitudes	1	ˈætitju:dz	n. 态度( attitude的复数形式 ); [戏剧]（表演时的）姿势; 姿态; 倾向
 attitudinal	6	,æti'tju:dinәl	a. 态度的, 根据(或表示)个人态度的
 attitudinarian	10	,ætitju:di'neәriәn	n. 装模作样者, 装腔作势者
 attitudinise	10	,æti'tju:dinaiz	vi. = attitudinize
@@ -12948,7 +12948,7 @@ attorney	2	ә'tә:ni	n. 代理人, 律师	[经] 律师, 代理人
 attorney at law	2		律师
 attorney general	2		首席检察官, (美国)司法部长
 attorney in fact	2		私人律师,代理人
-attorneys	10	əˈtə:niz	n. 代理人, 律师( attorney的名词复数 )
+attorneys	2	əˈtə:niz	n. 代理人, 律师( attorney的名词复数 )
 attorneyship	10	ә't\\\\:niʃip	n. 代理权	[法] 代理权, 代理人的职务, 身份
 attorning	10	ə'tɜːn	vt. 转让, 让与	vi. 承认新地主
 attorns	10	ə'tɜːn	vt. 转让, 让与	vi. 承认新地主
@@ -12956,19 +12956,19 @@ attract	2	ә'trækt	vt. 吸引, 诱惑	vi. 有吸引力
 attractability	10	ә'træktә'biliti	n. 吸引性
 attractable	10	ә'træktәbl	a. 可被吸引的
 attractant	8	ә'træktәnt	[医] 诱引剂, 吸引剂
-attracted	8	ə'træktɪd	吸引	的兴趣	被吸引的
+attracted	2	ə'træktɪd	吸引	的兴趣	被吸引的
 attracter	10	ə'træktə	n. = attractor
 attractile	10	ət'ræktaɪl	a. 具有吸引力的, 引人注意的
-attracting	6		n. 吸引
+attracting	2		n. 吸引
 attraction	3	ә'trækʃәn	n. 吸引, 吸引人的事物, 吸引力	[医] 吸引
-attractions	10	ət'rækʃnz	n. 吸引( attraction的复数形式 ); 具有吸引力的事物; 有吸引力的特征（或品质、人）; （尤指两性间的）爱慕
+attractions	3	ət'rækʃnz	n. 吸引( attraction的复数形式 ); 具有吸引力的事物; 有吸引力的特征（或品质、人）; （尤指两性间的）爱慕
 attractive	2	ә'træktiv	a. 吸引人的, 有魅力的	[法] 有吸引力的, 有迷惑力的
 attractive nuisance	4		引诱人的妨害
 attractively	6	ә'træktivli	adv. 动人地, 迷人地
 attractiveness	6		[经] 吸引性, 有利可图
 attractivity	10	ə,træk'tɪvətɪ	吸引性
 attractor	8	ә'træktә	n. 引人注意的人	[化] 吸引子
-attracts	10	əˈtrækts	v. 吸引( attract的第三人称单数 ); 使喜爱; 引起…的好感（或爱慕）; 具有吸引力
+attracts	2	əˈtrækts	v. 吸引( attract的第三人称单数 ); 使喜爱; 引起…的好感（或爱慕）; 具有吸引力
 attrahen	10	ә'triәnt, 'ætrәhәnt	吸引的
 attrahens	10	ә'treiәns	向前引的
 attrahent	10	ətre'ɪənt	n. （对昆虫等动物具有诱惑力的）引诱剂, 引诱物	a. 吸引的
@@ -12976,8 +12976,8 @@ attraxin	10	ә'træksin	趋向素
 attributable	5	ә'tribju:tәbl	a. 可归于...的
 attribute	3	ә'tribju:t	n. 属性, 标志, 定语	vt. 把...归于, 认为...属于	[计] 属性
 attribute to	3		v. 归因于
-attributed	10	ə'trɪbjuːtɪd	v. 认为...是( attribute的过去式和过去分词 ); 把...归于; 把...品质归于某人; 认为某事[物]属于某人
-attributing	10	əˈtribju:tɪŋ	v. 认为…是( attribute的现在分词 ); 把…归于; 把…品质归于某人; 认为某事[物]属于某人[物]
+attributed	3	ə'trɪbjuːtɪd	v. 认为...是( attribute的过去式和过去分词 ); 把...归于; 把...品质归于某人; 认为某事[物]属于某人
+attributing	3	əˈtribju:tɪŋ	v. 认为…是( attribute的现在分词 ); 把…归于; 把…品质归于某人; 认为某事[物]属于某人[物]
 attribution	5	әtri'bju:ʃәn	n. 归因	[法] 归因, 归属, 属性
 attributional	8		归因的	归属的
 attributive	8	ә'tribju:tiv	a. 归属的, 属性的, 定语的	n. 定语
@@ -12986,10 +12986,10 @@ attrited	10	ә'traitid	a. 磨损的, 磨坏的
 attrition	6	ә'triʃәn	n. 摩擦, 磨损	[医] 擦除术; 磨耗
 attritor	10	ә'traitә	超微磨碎机, 磨碎[碾磨] 机
 attune	6	ә'tju:n	vt. 为乐器调音, 使协调, 使合拍
-attuned	9	əˈtju:nd	v. 使协调( attune的过去式和过去分词 ); <音>调音
+attuned	6	əˈtju:nd	v. 使协调( attune的过去式和过去分词 ); <音>调音
 attunement	9	ə'tju:nmənt;	n. 协调；调音；调和
-attunes	10	əˈtu:nz	v. 使协调( attune的第三人称单数 ); <音>调音
-attuning	10	əˈtu:nɪŋ	v. 使协调( attune的现在分词 ); <音>调音
+attunes	6	əˈtu:nz	v. 使协调( attune的第三人称单数 ); <音>调音
+attuning	6	əˈtu:nɪŋ	v. 使协调( attune的现在分词 ); <音>调音
 attwood	9		阿特伍德（姓氏）
 atum	10	æ'tʌm	abbr. antitank nonmetallic 对抗战车用的非金属物质
 atwain	10	ә'twein	adv. <古>[诗]成双, 分为二
@@ -13030,10 +13030,10 @@ auction bridge	4	ˈɔ:kʃən bridʒ	n. 拍卖式桥牌
 auction off	4	ˈɔ:kʃən ɔf	把（财产）拍卖掉
 auction pitch	4	ˈɔ:kʃən pitʃ	拍卖式牌戏
 auction sale	4	ˈɔ:kʃən seil	拍卖
-auctioned	10	ˈɔ:kʃənd	v. 拍卖( auction的过去式和过去分词 )
+auctioned	4	ˈɔ:kʃənd	v. 拍卖( auction的过去式和过去分词 )
 auctioneer	6	.ɒ:kʃә'niә	n. 拍卖商	vt. 拍卖
-auctioneers	10	ˌɔ:kʃəˈnɪəz	n. 拍卖人, 拍卖商( auctioneer的名词复数 )
-auctioning	10	ˈɔ:kʃənɪŋ	v. 拍卖( auction的现在分词 )
+auctioneers	6	ˌɔ:kʃəˈnɪəz	n. 拍卖人, 拍卖商( auctioneer的名词复数 )
+auctioning	4	ˈɔ:kʃənɪŋ	v. 拍卖( auction的现在分词 )	n. 拍卖	vt. 拍卖
 auctorial	10	ɒ:k'tɒ:riәl	a. 作者的
 audacious	7	ɒ:'deiʃәs	a. 大胆的, 鲁莽的, 胆大妄为的
 audaciously	9	ɔ:'deiʃəsli	adv. 无畏地；放肆地；大胆创新地；无拘无束地
@@ -13050,7 +13050,7 @@ audiclave	10	'ɔ:dikleiv	助听器
 audie	10	'ɔ:di	奥迪(女子或男子名)
 audience	2	'ɒ:diәns	n. 听众, 观众, 读者	[法] 听讼, 观众, 听众
 audience chamber	3		接见室,会见室
-audiences	10	'ɔ:dɪənsɪz	n. 观众, 听众, 读者( audience的复数形式 )
+audiences	2	'ɔ:dɪənsɪz	n. 观众, 听众, 读者( audience的复数形式 )
 audient	10	'ɒ:diәnt	n. 倾听者	a. 倾听的
 audifier	10	ɔ'difiә	(=audio frequency amplifier)声频[音频, 音响]放大器
 audile	10	'ɒ:dail	a. 听觉的	n. 听觉型的人
@@ -13091,13 +13091,13 @@ audiotape	6	'ɔ:diәuteip	n. 录音磁带
 audiotaping	10	'ɔːdɪəʊteɪp	n. 录了音的磁带，录音带；磁带录音
 audiotyping	10	,ɔ:diәu'taipiŋ	n. 录音打字
 audiovisual	8		a. 视听的, 视听教学的	[计] 视听的
-audiovisuals	10	,ɔ:diәj'vizjjәlz	n. 视听教具
+audiovisuals	8	,ɔ:diәj'vizjjәlz	n. 视听教具
 audiphone	10	'ɒ:difәun	n. 助听器	[医] 助听器
 audit	3	'ɒ:dit	n. 审计, 查帐	vt. 查(帐), 旁听	vi. 查账	[计] 查帐; 审查; 检查
 audit commission	3		审计署
 audit programme	3	ˈɔ:dit ˈprəu-ɡræm	监查程序
-audited	8	ˈɔ:ditid	v. 审计, 查账( audit的过去式和过去分词 )
-auditing	5	'ɔ:ditiŋ	[计] 审查, 审计处理	[经] 查帐, 审计学
+audited	3	ˈɔ:ditid	v. 审计, 查账( audit的过去式和过去分词 )
+auditing	3	'ɔ:ditiŋ	[计] 审查, 审计处理	[经] 查帐, 审计学
 audition	5	ɒ:'diʃәn	n. 听, 听力, 试听	[计] 审计命令
 auditive	10	'ɒ:ditiv	a. 听觉器官的, 听觉的	[医] 听型学习者
 auditognosis	10	,ɔ:ditɔ^'nәusis	听觉
@@ -13105,13 +13105,13 @@ auditor	3	'ɒ:ditә	n. 审计员, 听者, 旁听生	[经] 审计(查帐)员, 审
 auditoria	10	.ɒ:di'tɒ:riә	pl. 听众席, 礼堂
 auditorial	10	.ɒ:di'tɒ:riәl	a. 审计的, 审计员的, 通过听觉的
 auditorium	5	.ɒ:di'tɒ:riәm	n. 听众席, 礼堂	[医] 大讲堂, 大会堂
-auditoriums	10	ɔ:dɪ'tɔ:rɪəmz	n. 观众席( auditorium的复数形式 ); 听众席; 礼堂; 会堂
-auditors	10	'ɔ:dɪtəz	n. 审计员, 稽核员( auditor的复数形式 ); （大学课程的）旁听生
+auditoriums	5	ɔ:dɪ'tɔ:rɪəmz	n. 观众席( auditorium的复数形式 ); 听众席; 礼堂; 会堂
+auditors	3	'ɔ:dɪtəz	n. 审计员, 稽核员( auditor的复数形式 ); （大学课程的）旁听生
 auditorship	10	'o:ditәʃip	n. 审计员之职
 auditory	5	'ɒ:ditәri	a. 听觉的, 听觉器官的	[医] 听[音]的, 听觉的
 auditress	10	'ɔ:ditris	n. 女查帐员, 女听者
 auditron	10	'ɔ:ditrɔn	语音识别机
-audits	10	ˈɔ:dits	n. 审计, 查账( audit的名词复数 )	v. 审计, 查账( audit的第三人称单数 )
+audits	3	ˈɔ:dits	n. 审计, 查账( audit的名词复数 )	v. 审计, 查账( audit的第三人称单数 )
 audivision	10	'ɔ:di,viʒәn	视听传输
 audre	10	'ɔ:dr	abbr. audio response 音频响应; automatic digit recognizer 自动数字识别器
 audrey	5	'ɔ:dri:	n. 奥德丽（女子名）
@@ -13128,7 +13128,7 @@ auge	10	'ɔ:dʒi	n. 奥格（晨光女神，雅典娜的女祭司）
 augen	10	'ɔ:dʒәn	[地质]眼球状体
 augenbrille	10	'ɔ:dʒәnbril	眼片
 auger	7	'ɒ:gә	n. 螺旋钻, 木螺钻	[机] 木螺钻
-augering	10	'ɔ:^әriŋ	钻采机回采[开采], (螺旋)钻采法
+augering	7	'ɔ:^әriŋ	钻采机回采[开采], (螺旋)钻采法
 auget	10	'ɔ:dʒit	[采矿]雷管, 引爆管
 augetron	10	'ɔ:dʒitrɔn	高真空电子倍增管
 aught	8	ɒ:t	n. 任何事物, 零
@@ -13139,17 +13139,17 @@ augitophyre	10	'ɔ:dʒitә,faiә	辉斑玄武岩
 augment	5	ɒ:g'ment	v. 增加, 增长	[计] 增加; 增量; 添加
 augmentation	7	.ɒ:gmen'teiʃәn	n. 增加, 增长, 增加物	[医] 增进, 增加
 augmentative	10	ɔ:^'mentәtiv	n. 用来增强词义的语句	a. 有增加力的, 增大意义的
-augmented	8	ɔ:ɡ'mentid	a. 增音的；扩张的；增广的
-augments	10	ɔ:ɡˈments	n. 增加, 提高, 扩大( augment的名词复数 )
+augmented	5	ɔ:ɡ'mentid	a. 增音的；扩张的；增广的
+augments	5	ɔ:ɡˈments	n. 增加, 提高, 扩大( augment的名词复数 )
 augnathus	10	'ɔ:^nәθәs	双下颌
 augsburg	8	'ɔ:^zb\\\\:^	奥格斯堡[德意志联邦共和国南部城市]
 augsburger	10	'ɔ:ɡzbə:ɡ	奥格斯堡(德国南部城市)
 augur	7	'ɒ:gә	n. 占卜官, 预言者	v. 预示, 预言
 augural	10	'ɒ:gjurәl	a. 占卜者的, 预兆性的
 augured	10	ˈɔ:gəd	v. 预示, 预兆, 预言( augur的过去式和过去分词 ); 成为预兆; 占卜
-auguries	10	ˈɔ:gjəri:z	n. （古罗马）占卜术, 占卜仪式( augury的名词复数 ); 预兆
+auguries	8	ˈɔ:gjəri:z	n. （古罗马）占卜术, 占卜仪式( augury的名词复数 ); 预兆
 auguring	10	ˈɔ:gərɪŋ	v. 预示, 预兆, 预言( augur的现在分词 ); 成为预兆; 占卜
-augurs	10	ˈɔ:gəz	n. （古罗马的）占兆官( augur的名词复数 ); 占卜师, 预言者	v. 预示, 预兆, 预言( augur的第三人称单数 ); 成为预兆; 占卜
+augurs	7	ˈɔ:gəz	n. （古罗马的）占兆官( augur的名词复数 ); 占卜师, 预言者	v. 预示, 预兆, 预言( augur的第三人称单数 ); 成为预兆; 占卜
 augury	8	'ɒ:gjuri	n. 预兆, 占卜
 august	2	ɒ:'gʌst. 'ɒ:gәst	n. 八月	a. 威严的, 令人敬畏的
 augusta	7	ɔ:'^ʌstә	n. 奥古斯塔（美国一城市名）
@@ -13165,7 +13165,7 @@ augustus	5	ɔ:'^ʌstәs	n. 奥古斯都（男子名）
 aujus	10	әj'ʒju:	<法>[烹](肉)带原汁的
 auk	9	ɒ:k	n. 海雀
 auklet	10	'ɒ:klit	n. 小种海雀
-auks	10	ɔ:ks	n. 海雀( auk的复数形式 )
+auks	9	ɔ:ks	n. 海雀( auk的复数形式 )	n. 海雀
 aula	10	'ɔ:lә	第三脑室前端
 aulacogen	10	'ɔ:ləkədʒen	拗拉槽
 aulatela	10	,ɔ:lә'ti:lә	第三脑室前端膜
@@ -13181,8 +13181,8 @@ aunt	3	ɑ:nt	n. 阿姨, 姨妈, 舅妈, 姑妈, 伯母
 aunt sally	4		众矢之的
 aunter	10	ɑːnt	n. 姨母；姑母
 auntie	5	'ɑ:nti	n. 阿姨, 姨妈, 舅妈, 姑妈, 伯母
-aunties	10	ˈænti:z	n. (aunt的昵称)伯母( auntie的复数形式 ); 婶母; 姑母; 姨母
-aunts	10	ɑ:nts	n. 姑母( aunt的复数形式 ); 姨母; 伯母; 阿姨
+aunties	6	ˈænti:z	n. (aunt的昵称)伯母( auntie的复数形式 ); 婶母; 姑母; 姨母
+aunts	3	ɑ:nts	n. 姑母( aunt的复数形式 ); 姨母; 伯母; 阿姨
 auntter	10	ɑːnt	n. 姨母；姑母
 aunty	6	'ɑ:nti	n. 阿姨, 姨妈, 舅妈, 姑妈, 伯母
 aura	5	'ɒ:rә	n. 气氛, 气味	[医] 先兆
@@ -13265,7 +13265,7 @@ aurora	7	ɒ:'rɒ:rә	n. 曙光, 极光, 奥罗拉(曙光女神)	[电] 极光
 aurorae	10	'ɔ:rəʊri:	n. 北极光, 南极光, 黎明; 晨曦( aurora的名词复数 ); 曙光; 朝霞; 北极光
 auroral	9	ɒ:'rɒ:rәl	a. 曙光的, 玫瑰红的, 极光的
 auroraphobia	10	ɔ:,rɔrә'fәubiә	曙光恐怖
-auroras	10	'ɔ:rɔ:rəz	n. 晨曦( aurora的名词复数 ); 曙光; 朝霞; 北极光
+auroras	7	'ɔ:rɔ:rəz	n. 晨曦( aurora的名词复数 ); 曙光; 朝霞; 北极光
 aurore	10	ɔ:'rɔ:	朝霞色的
 aurorean	10	ɔ:'rɔ:ri:ən	a. （似）晓光的, （似）晨曦的
 aurosmiridium	10	ɔ:,rɔzmә'ridiәm	金铱锇矿, 金铱锇合金
@@ -13276,12 +13276,12 @@ aurous	10	'ɒ:rәs	a. 金的, 含金的, 一价金的	[医] 亚金的
 auroxanthin	10	,ɔ:rәu'zænθin	金黄质, 玉黍黄二呋喃素
 aurula	10	'ɔ:rәlә	耳剂, 塞耳剂
 aurum	10	'ɒ:rәm	n. 金	[医] 金(79号元素)
-aus	9		[经] 八月
+aus	7		[经] 八月
 auschwitz	7	'auʃ,vits	n. 奥许维次（波兰城市名）	n. (Auschwitz)人名；(德)奥施维茨
 auscultate	10	'ɒ:skәlteit	v. 听诊
 auscultated	10	ˈɔ:skəlteitid	v. 听诊( auscultate的过去式和过去分词 )
 auscultates	10	ˈɔ:skəlteits	v. 听诊( auscultate的第三人称单数 )
-auscultating	10	ˈɔ:skəlteitɪŋ	v. 听诊( auscultate的现在分词 )
+auscultating	10	ˈɔ:skəlteitɪŋ	v. 听诊( auscultate的现在分词 )	v. 听诊
 auscultation	9	.ɒ:skәl'teiʃәn	n. 听诊	[医] 听诊[法]
 auscultator	10	'ɔ:skәlteitә(r)	n. 听诊器
 auscultatory	10	ɒ:'skʌltәtәri	a. 听诊的	[医] 听诊的
@@ -13312,7 +13312,7 @@ austenize	10	'ɔ:stәnaiz	奥氏体化
 auster	10	'ɔ:stә	n. 奥斯特风；热南风；南风
 austere	6	ɒ'stiә	a. 严峻的, 禁欲的, 简朴的
 austerely	9	ɔ:s'tiəli	adv. 严格地；简朴地
-austerities	10	ɔ:ˈsterɪti:z	n. 严厉( austerity的名词复数 ); 简朴; 苦行; 节衣缩食
+austerities	5	ɔ:ˈsterɪti:z	n. 严厉( austerity的名词复数 ); 简朴; 苦行; 节衣缩食
 austerity	5	ɒ'sterәti	n. 朴素, 苦行, 严格, 严峻
 austerlitz	10	'ɔ:stəlits	n. 奥斯特利茨（捷克斯洛伐克中部一城市）
 austin	5	'ɔ:stin	n. 奥斯丁（人名）；英国制汽车牌名
@@ -13324,14 +13324,14 @@ australasian	9	.ɒstrә'leiʒjәn	a. 澳大拉西亚的	n. 澳大拉西亚人
 australia	2	ɒ'streiljә	n. 澳洲, 澳大利亚
 australia day	2		澳大利亚日；澳洲国庆日
 australian	3	ɒ'streiljәn	n. 澳大利亚人	a. 澳大利亚的, 澳洲的, 澳洲人的
-australian broadcasting company	4		澳大利亚广播公司
-australians	10	ɔ:ˈstreɪljənz	n. 澳大利亚人( Australian的复数形式 )
+australian broadcasting company	3		澳大利亚广播公司
+australians	3	ɔ:ˈstreɪljənz	n. 澳大利亚人( Australian的复数形式 )
 australias	10	ɒ'streɪlɪə	n. 澳大利亚，澳洲
 australopithecine	9	,ɔstrәlәj'piθәsi:n	n. 更新纪灵长动物	a. 更新纪灵长动物的
 australopithecus	10	,ɔstrәlәj'piθәkәs	n. [古生]南(方古)猿
 austria	4	'ɒstriә	n. 奥地利
 austrian	5	'ɒstriәn	n. 奥地利人	a. 奥地利的, 奥地利人的
-austrians	10	ˈɔstrɪənz	n. 奥地利人( Austrian的复数形式 )
+austrians	5	ˈɔstrɪənz	n. 奥地利人( Austrian的复数形式 )	n. 奥地利人	a. 奥地利的, 奥地利人的
 aut	9		abbr. （英国）大学教师协会（Association of University Teachers）
 autacoid	10	'ɒ:tәkɒid	n. 自体有效物质	[医] 自体有效物质
 autacoidal	10	,ɔ:tə'kɔidəl	a. autacoid的变形
@@ -13362,12 +13362,12 @@ auteurists	10	ɔ:'tεərist	n.,adj. [法语] 导演主创论(的)，导演主创
 authentic	4	ɒ:'θentik	a. 可靠的, 可信的, 真正的	[法] 被认证的, 确认的, 可信的
 authentically	7	ɒ:'θentikli	adv. 可靠地, 真正地
 authenticate	7	ɒ:'θentikeit	vt. 证明可信, 证实为真, 使具法律效力	[法] 认证, 鉴定, 证明
-authenticated	8		v. 已认证；已验证（authenticate的过去分词）
-authenticates	10	ɔ:ˈθentɪˌkeɪts	n. 证明是真实的、可靠的或有效的( authenticate的名词复数 ); 鉴定, 使生效	v. 证明是真实的、可靠的或有效的( authenticate的第三人称单数 ); 鉴定, 使生效
-authenticating	10	ɔ:ˈθentɪˌkeɪtɪŋ	v. 证明是真实的、可靠的或有效的( authenticate的现在分词 ); 鉴定, 使生效
+authenticated	7		v. 已认证；已验证（authenticate的过去分词）
+authenticates	7	ɔ:ˈθentɪˌkeɪts	n. 证明是真实的、可靠的或有效的( authenticate的名词复数 ); 鉴定, 使生效	v. 证明是真实的、可靠的或有效的( authenticate的第三人称单数 ); 鉴定, 使生效
+authenticating	7	ɔ:ˈθentɪˌkeɪtɪŋ	v. 证明是真实的、可靠的或有效的( authenticate的现在分词 ); 鉴定, 使生效
 authentication	8	ɒ:θenti'keiʃәn	n. 证明可信, 证实为真, 使具法律效力	[计] 验证
 authenticity	5	.ɒ:θen'tisiti	n. 可靠性, 真实性	[经] 确实性, 真实性
-authentics	10	ɔː'θentɪk	a. 可信(赖)的, 可靠的；有根据的, 来源可靠的；[口语]真诚的
+authentics	4	ɔː'θentɪk	a. 可信(赖)的, 可靠的；有根据的, 来源可靠的；[口语]真诚的
 authentification	10	ɔ:,θentifi'keiʃәn	n. 证实, 认可
 authigene	10	'ɔ:θә,dʒi:n	自生(矿物)
 authigenesis	10	,ɔθә'dʒenisis	自生作用
@@ -13377,16 +13377,16 @@ author ship	2		n. U着作;C原作者
 author's name	3		作者姓名
 authored	10	ˈɔ:θəd	vt. 编写, 创作(author的过去式, 过去分词)
 authoress	9	'ɒ:θәris	n. 女作家
-authoresses	10	ˈɔ:θərisiz	n. 女作家( authoress的复数形式 )
+authoresses	9	ˈɔ:θərisiz	n. 女作家( authoress的复数形式 )	n. 女作家
 authorial	7	ɒ:'θɒ:riәl	a. 著作者的
 authorially	10	ɔ:'θɔ:riəli	adv. author的变形
 authorisation	6	,ɔ:θəraɪ'zeɪʃən	n. 授权；批准
 authorise	4	'ɔ:θәraiz	vt. 授权；批准；允许；委任（等于authorize）
-authorised	5	'ɔ:θəraɪzd	a. 授权的	v. 授权（authorise的过去式）
+authorised	4	'ɔ:θəraɪzd	a. 授权的	v. 授权（authorise的过去式）
 authoritarian	5	ɒ:.θɒri'tєәriәn	a. 独裁的, 独裁主义的
 authoritarian regime	5		威权体制	集权政体	独裁政权
 authoritarianism	6	ə,θɔrə'tɛrɪənɪzəm	n. 独裁主义；权力主义
-authoritarians	10	əˌθɔ:rɪˈteəri:ənz	n. 权力主义者, 专制者, 独裁者( authoritarian的复数形式 )
+authoritarians	5	əˌθɔ:rɪˈteəri:ənz	n. 权力主义者, 专制者, 独裁者( authoritarian的复数形式 )
 authoritative	5	ɒ:'θɒritәtiv	a. 权威性的, 官方的, 命令式的	[法] 官方的, 当局的, 权威的
 authoritative information	5		n. 官方消息
 authoritatively	7	ɒ:'θɒritәtivli	adv. 命令式地, 官方地, 可信地
@@ -13396,11 +13396,11 @@ authoritys	10	ɔː'θɒrɪtɪ	n. ☉权力，权；管辖权；(有这种权力�
 authorizable	10	'ɔ:θәraizәbl	a. 可授权的, 可认定的, 可批准的	[法] 可授权的, 可批准的, 可认定的
 authorization	5	.ɒ:θәrai'zeiʃәn	n. 授权, 许可	[经] 授权, 许可, 批准
 authorize	4	'ɒ:θәraiz	vt. 授权, 批准, 委托	[经] 授权, 委任, 认可
-authorized	6	'ɒ:θәraizd	a. 经认可的, 经授权的	[法] 委任的, 核准的, 许可的
-authorizes	10	ˈɔ:θəraiziz	n. 授权, 批准, 委托( authorize的名词复数 )	v. 授权, 批准, 委托( authorize的第三人称单数 )
-authorizing	9		[计] 授权
+authorized	4	'ɒ:θәraizd	a. 经认可的, 经授权的	[法] 委任的, 核准的, 许可的
+authorizes	4	ˈɔ:θəraiziz	n. 授权, 批准, 委托( authorize的名词复数 )	v. 授权, 批准, 委托( authorize的第三人称单数 )
+authorizing	4		[计] 授权
 authorless	10	'ɔ:θәlis	a. 作者不详的, 匿名的
-authors	10	ˈɔ:θəz	n. 著作家( author的名词复数 ); 作者; 创造者; 发起人
+authors	1	ˈɔ:θəz	n. 著作家( author的名词复数 ); 作者; 创造者; 发起人
 authorship	7	'ɔ:θәʃip	n. 原作者, 根源, 原创造者
 autimorphs	10	'ɔ:timɔ:fs	变形分子
 autipodal	10	ɔ:'tipәdәl	极对的
@@ -13418,7 +13418,7 @@ auto loan	3		汽车贷款
 auto maker	3	'ɔ:təu,meikə	n. 汽车制造商
 auto manufacturer	3		汽车制造商
 auto part	3		汽车零部件
-auto racing	5		= motor racing
+auto racing	3		= motor racing
 auto-changer	10	'ɔ:təʊtʃ'eɪndʒə	n. 自动换片（电）唱机
 auto-da-fe	10	'ɔ:tәudɑ:fei	n. 宗教法庭之宣判及执行, 对异教徒所处的火刑
 auto-destruct	10	,ɔ:təudi'strʌkt	adj. (机械装置、导弹等)能自行毁坏的；具有自毁能力的，自毁的，自行摧毁的 [亦作 autodestructive]	n. 自毁，自行毁灭	vi. (机械装置、导弹等)自毁，自行摧毁；自行消失
@@ -13442,7 +13442,7 @@ autoantitoxin	10	,ɔ:tә'ænti,tɔksin	自体抗毒素
 autoasphyxiation	10	,ɔ:tәuæs,fiksi'eiʃәn	[生理]自身窒息
 autobahn	8	'ɔ:tәubɑ:n	n. (德国的)高速公路
 autobahnen	10	ˊɒːtoubaːnәn	autobahn的复数形
-autobahns	10	'ɔ:təubɑ:n	n. （德国的）高速公路；干线道路
+autobahns	8	'ɔ:təubɑ:n	n. （德国的）高速公路；干线道路
 autobar	10	'ɔ:tә,bɑ:	棒料自动送进装置
 autobasidium	10	,ɔ:tәu'bɑ:sidiәm	单孢担子
 autobike	10	'ɔ:tәubaik	n. 机器脚踏车	[机] 机器脚踏车
@@ -13451,7 +13451,7 @@ autobiog	10	,ɔ:təubai'ɔg	n. [口语] = autobiography
 autobiographer	9	.ɒ:tәubai'ɒgrәfә	n. 自传作者
 autobiographical	6	ɔ:tәjbaiә'^ræfik(ә)l	a. 自传的, 自传体的
 autobiographically	9		adv. autobiographical, autobiographic 的变形
-autobiographies	10	ˌɔ:təubaiˈɔɡrəfiz	n. 自传( autobiography的名词复数 ); 自传文学
+autobiographies	5	ˌɔ:təubaiˈɔɡrəfiz	n. 自传( autobiography的名词复数 ); 自传文学
 autobiography	5	.ɒ:tәubai'ɒgrәfi	n. 自传
 autobiology	10	,ɔ:tәubai'ɔlәdʒi	个体生物学
 autobivalent	10	,ɔ:tәubai'veilәnt	同源二价的, 同源二价染色体
@@ -13507,7 +13507,7 @@ autoconverter	10	,ɔ:tәukәn'vә:tә	n. 自耦变压器
 autocorrelation	9	,ɔ:tәukɔri'leiʃәn	n. 自相关	[计] 自相关
 autocoupler	10	,ɔ:tәu'kʌplә	自动挂钩[连接]器, 自动耦合器
 autocoupling	10	,ɔ:tәu'kʌpliŋ	自动偶合(作用)
-autocracies	10	ɔ:ˈtɔkrəsi:z	n. 独裁( autocracy的名词复数 ); 独裁统治; 独裁政体; 独裁政府
+autocracies	7	ɔ:ˈtɔkrəsi:z	n. 独裁( autocracy的名词复数 ); 独裁统治; 独裁政体; 独裁政府
 autocracy	7	ɒ:'tɒkrәsi	n. 独裁统治, 独裁统治的国家	[法] 独裁政治, 专制政治, 独裁政府
 autocrane	10	'ɔ:tәukrein	汽车吊(机), 汽车起重机
 autocrat	8	'ɒ:tәkræt	n. 独裁者
@@ -13515,7 +13515,7 @@ autocratic	6	.ɒ:tә'krætik	a. 独裁的, 专制的
 autocratical	10	,ɔ:tә'krætikәl	a. 独裁的, 独断独行的, 专制的
 autocratically	9	.ɒ:tә'krætikli	adv. 独裁地, 专制地
 autocratrix	10	ɔ:'tɔkrәtriks	(旧俄的)专制女皇
-autocrats	10	ˈɔ:təˌkræts	n. 独裁统治者( autocrat的复数形式 ); 独断专行的人
+autocrats	8	ˈɔ:təˌkræts	n. 独裁统治者( autocrat的复数形式 ); 独断专行的人
 autocrine	10	ɔ:təʊkren	自分泌
 autocritcal	10	,ɔ:tәj'krætikәl	a. 自我检讨的,自我反省的
 autocriticism	10	,ɔ:tәu'kritisizәm	n. 自评, 自我反省
@@ -13598,14 +13598,14 @@ autognosis	10	,ɔ:tәu^'nәusis	自我认知, 自(己)诊(断)
 autografts	10	'ɔ:təuɡrɑ:ft, -ɡræft	n. [外科] 自身移植物，[外科] 自体移植术
 autogram	10	'ɔ:tә^ræm	压印
 autograph	5	'ɒ:tәugrɑ:f	n. 亲笔, 亲笔签名, 手稿	vt. 亲笔签名于, 亲笔写
-autographed	7		亲笔
+autographed	5		亲笔
 autographic	10	,ɔ:tәj'^ræfik	a. 亲笔的, 手稿的, 亲笔签名的
 autographical	10	'ɔ:təɡræfɪkəl	a. 亲笔的
 autographically	10	ɒːtәˊgræfikәli	adv. 亲笔地
-autographing	10	ˈɔ:təˌgræfɪŋ	v. 在…上亲笔签名( autograph的现在分词 ); 亲笔书写
+autographing	5	ˈɔ:təˌgræfɪŋ	v. 在…上亲笔签名( autograph的现在分词 ); 亲笔书写
 autographism	10	ɔ:'tɔ^rәfizm	(=dermographism)[医]划皮现象, 皮肤划纹症
 autographometer	10	,ɔ:tәu^rә'fɔmitә	地形自动记录仪
-autographs	10	ˈɔ:təˌgræfs	n. 亲笔签名( autograph的名词复数 ); 亲笔稿, 手迹	v. 在…上亲笔签名( autograph的第三人称单数 ); 亲笔书写
+autographs	5	ˈɔ:təˌgræfs	n. 亲笔签名( autograph的名词复数 ); 亲笔稿, 手迹	v. 在…上亲笔签名( autograph的第三人称单数 ); 亲笔书写
 autography	10	ɒ:'tɒgrәfi	n. 亲笔, 亲笔的签名, 真迹复制术
 autogravure	10	.ɒ:tәugrә'vjuә	n. 照相版雕刻法
 autogyration	10	,ɔ:tәu,dʒai'reiʃәn	自旋转
@@ -13672,7 +13672,7 @@ automat	9	'ɒ:tәumæt	n. 自动售货机, 自动贩卖式餐馆	[化] 自动机
 automata	9	ɒ:'tɒmәtә	pl. 自动机, 自动控制	[电] 自动机器
 automate	7	'ɔ:tәmeit	vt.vi. (使)自动化	[计] 自动化
 automated	5		a. 自动化的；机械化的
-automates	10	ˈɔ:təˌmeɪts	v. （使）自动化( automate的第三人称单数 )
+automates	7	ˈɔ:təˌmeɪts	v. （使）自动化( automate的第三人称单数 )
 automati-cally	10	ɔːtə'mætɪklɪ	adv. 自动地；机械地；无意识地	adj. 不经思索的
 automatic	3	.ɒ:tә'mætik	n. 自动手枪, 自动机械	a. 自动的, 机械的, 必然的, 无意识的
 automatic choke	4	ˌɔ:təˈmætik tʃəuk	自动阻气门
@@ -13697,7 +13697,7 @@ automatize	10	ɒ:'tɒmәtaiz	vt. 使自动化
 automatogen	10	,ɔ:tә'mætәdʒen	心自动素原
 automatograph	10	.ɒ:tә'mætәgrɑ:f	n. 自动性运动描记器	[医] 自动性运动描记器
 automaton	7	ɒ:'tɒmәtәn	n. 自动机, 机器人	[计] 自动机
-automatons	10	ɔ:'tɒmətənz	n. 自动机, 机器人( automaton的名词复数 )
+automatons	7	ɔ:'tɒmətənz	n. 自动机, 机器人( automaton的名词复数 )
 automatous	10	ɔ:'tɔmәtәs	a. 机器人(似)的, 自动的, 机械的
 automechanism	10	,ɔ:tәu'mekәnizәm	n. 自动装置
 autometamorphism	10	,ɔ:tәu,metә'mɔ:fizәm	[地质]自变质作用
@@ -13714,7 +13714,7 @@ automobile horn	4		un. 汽车喇叭
 automobile industry	4	ˈɔ:təməbi:l ˈindəstri	汽车工业
 automobile mechanic	4	ˈɔ:təməbi:l miˈkænik	汽车修理工
 automobile tire	4	ˈɔ:təməbi:l ˈtaiə	汽车轮胎
-automobiles	10	'ɔ:təməbi:lz	n. <美>汽车( automobile的复数形式 )
+automobiles	4	'ɔ:təməbi:lz	n. <美>汽车( automobile的复数形式 )
 automobilia	10	,ɔ:tə'məubiliə	n. [复数]汽车收藏品；有关汽车方面值得收藏的物品
 automobiliana	10	,ɔ:tәmәu,bili'ænә	汽车品种汇率
 automobilism	10	,ɔtәmә'bi:lizәm	n. 汽车驾驶, 汽车使用法
@@ -13773,7 +13773,7 @@ autoproportioner	10	,ɔ:tәuprә'pɔ:ʃәnә	自动配料器
 autoprotolysis	10	,ɔ:tәprәu'tɔlisis	质子自递作用, 自体溶解
 autopsic	10	ɔ:'tɔpsik	a. autopsy的变形
 autopsical	10	ɔ:'tɔpsikəl	a. autopsy的变形
-autopsies	10	ˈɔ:ˌtɔpsi:z	n. 尸体解剖( autopsy的复数形式 ); 验尸; 现场验证; 实地观察
+autopsies	5	ˈɔ:ˌtɔpsi:z	n. 尸体解剖( autopsy的复数形式 ); 验尸; 现场验证; 实地观察
 autopsist	10	ɔ:'tɔpsist	尸体解剖家
 autopsy	5	'ɒ:tәpsi	n. 验尸	[医] 尸体解剖, 尸体剖检
 autopsying	10	'ɔːtɒpsɪ; ɔː'tɒpsɪ	n. 验尸；[病理][特医] 尸体解剖；[病理][特医] 尸体剖检
@@ -13951,14 +13951,14 @@ av	6		[计] 数组/向量, 属性值, 有效, 平均值
 ava	9		[医] 卡法根, 麻醉椒(根及根茎)
 avail	6	ә'veil	vi. 有用, 有利	vt. 有利于	n. 效用, 利益
 avail-able	10	ə'veɪləb(ə)l	adj. 有效的，可得的；可利用的；空闲的
-availabilities	10	ə,veɪlə'bɪlətɪ	n. 可用性；有效性；实用性
+availabilities	3	ə,veɪlə'bɪlətɪ	n. 可用性；有效性；实用性
 availability	3	ә.veilә'biliti	n. 有效性, 可利用性, 可利用的人	[计] 有效性; 可用性
 available	1	ә'veilәbl	a. 可利用的, 可获得的, 有效的	[医] 有效的, 可得的
 availably	10	ә'veilәbli	adv. 有效地
 availavility	10	ә,veilәˊbiliti	n. 可用性,有效性,效力;可得性,可得到的东西(或人员)
-availed	10	əˈveild	v. 有用于, 有益于, 有助于( avail的过去式和过去分词 )
-availing	10	əˈveilɪŋ	v. 有用于, 有益于, 有助于( avail的现在分词 )
-avails	10	ә'veils	n. 利益；纯利润；出售资产收入（avail的复数形式）
+availed	6	əˈveild	v. 有用于, 有益于, 有助于( avail的过去式和过去分词 )
+availing	6	əˈveilɪŋ	v. 有用于, 有益于, 有助于( avail的现在分词 )
+avails	6	ә'veils	n. 利益；纯利润；出售资产收入（avail的复数形式）
 avaite	10	'ævәait	铂铱矿
 avalanche	5	'ævәlɑ:ntʃ	n. 雪崩, 山崩, 大量	vi. 崩塌	vt. 大量涌至
 avalanched	10	'ævəlɑːnʃ	n. 雪崩	vt. 雪崩	vi. 崩塌
@@ -14008,10 +14008,10 @@ avenacein	10	ә'vi:nәsi:n	燕麦镰孢菌素
 avenaciolide	10	ә'vi:nә'siәlaid	燕麦曲菌素
 avenex	10	ә'vi:nәks	阿凡纳克斯(从燕麦面粉中提制的抗氧剂)
 avenge	6	ә'vendʒ	vt. 为...报复, 报仇
-avenged	10	əˈvendʒd	v. 为…复仇, 报…之仇( avenge的过去式和过去分词 ); 为…报复
+avenged	6	əˈvendʒd	v. 为…复仇, 报…之仇( avenge的过去式和过去分词 ); 为…报复
 avengement	10	ə'vendʒmənt	n. 报仇, 复仇
 avenger	7	ә'vendʒә	n. 复仇者
-avenges	10	əˈvendʒz	v. 为…复仇, 报…之仇( avenge的第三人称单数 ); 为…报复
+avenges	6	əˈvendʒz	v. 为…复仇, 报…之仇( avenge的第三人称单数 ); 为…报复
 avenging	8	ә'vendʒiŋ	a. 复仇的
 avenin	10	ә'vi:nin	燕麦蛋白, 燕麦麸质, 燕麦朊
 avenolith	10	ә'vi:nәliθ	燕麦性肠结石
@@ -14020,35 +14020,35 @@ aventall	10	'ævinteil	n. ( 中世纪头盔上脸甲下部可上下开合的) �
 aventine	10	ˈævənˌtaɪn, -ˌti:n	阿文丁（古罗马七座山峰之一。于公元前 456年成为平民居住地 ）
 aventurization	10	ә,ventjuri'zeiʃәn	光点闪光, 闪光, 闪烁
 avenue	3	'ævәnju:	n. 大街, 途径, 林荫路
-avenues	10	'ævə,njʊ	n. 林阴道( avenue的复数形式 ); 大街; 途径; 手段
+avenues	3	'ævə,njʊ	n. 林阴道( avenue的复数形式 ); 大街; 途径; 手段
 avenyl	10	'ævinail	大风子油醛制剂
 aver	7	ә'vә:	vt. 断言, 坚称	[法] 立证, 证明, 确证
 average	2	'ævәridʒ	n. 平均, 平均数, 一般水平, 海损	a. 平均的, 中等的, 平常的	vt. 算出...平均数, 平均做, 均分, 使平衡	vi. 平均为, 呈中间色
 average out to	2		平均为…
-averaged	7		v. 平均（average的过去式）
+averaged	2		v. 平均（average的过去式）	n. 平均, 平均数, 一般水平, 海损	a. 平均的, 中等的, 平常的	vt. 算出...平均数, 平均做, 均分, 使平衡
 averagely	9	'ævəridʒli	adv. 平均地；一般地
 averageness	9		平均数；平均水平；平庸
 averager	10	'ævәridʒә	中和器
-averages	10	ˈævəridʒz	n. 平均水平( average的名词复数 ); （速度等的）平均率; 平均估价
-averaging	9	'ævәridʒiŋ	[计] 求平均值
+averages	2	ˈævəridʒz	n. 平均水平( average的名词复数 ); （速度等的）平均率; 平均估价
+averaging	2	'ævәridʒiŋ	[计] 求平均值
 averment	10	ә'vә:mәnt	n. 断言, 坚称, 有实证的陈述
-averred	10	'əvɜ:d	v. <正>断言( aver的过去式和过去分词 ); 证实; <律>证明…属实; 作为事实提出
-avers	10	əˈvɜ:z	v. <正>断言( aver的第三人称单数 ); 证实; <律>证明…属实; 作为事实提出
+averred	7	'əvɜ:d	v. <正>断言( aver的过去式和过去分词 ); 证实; <律>证明…属实; 作为事实提出
+avers	7	əˈvɜ:z	v. <正>断言( aver的第三人称单数 ); 证实; <律>证明…属实; 作为事实提出
 averse	7	ә'vә:s	a. 不愿意的, 反对的
 averseness	10	ə'vɜ:snəs	n. 厌恶, 反对
 aversion	6	ә'vә:ʃәn	n. 厌恶, 讨厌的事, 讨厌的人	[医] 厌恶, 移转, 移位
-aversions	10	əˈvɜ:ʒənz	n. 厌恶( aversion的复数形式 ); 讨厌的人或东西; <废>转变方向; 背离
+aversions	6	əˈvɜ:ʒənz	n. 厌恶( aversion的复数形式 ); 讨厌的人或东西; <废>转变方向; 背离
 aversive	8	ə'və:siv	a. 反感的；嫌恶的
 aversives	10	ə'və:siv	adj. 表示反感(或厌恶)的；【心理学】(某种难受的刺激)促使退避的；厌恶预疗(法)的；厌恶的，反感的
 avert	5	ә'vә:t	vt. 转开, 避免, 防止
 avertable	10	ә'v\\\\:tәbl	a. 可避开的, 可防止的(亦作avertible)
-averted	8	ə'və:tid	v. 避免（avert的过去分词）；转开	a. 转移的；移开的
+averted	5	ə'və:tid	v. 避免（avert的过去分词）；转开	a. 转移的；移开的
 avertence	10	ә'vә:tәns	偏转, 背转, 偏斜
 averter	10	ə'və:tə	n. 避免危险装置；防止者
 avertible	10	ә'v\\\\:tәbl	a. 可避免的, 可防止的
 avertin	10	ә'vә:tin	阿佛丁(一种麻醉剂学名三溴乙醇)
-averting	10	əˈvə:tɪŋ	v. 防止, 避免( avert的现在分词 ); 转移
-averts	10	əˈvə:ts	v. 防止, 避免( avert的第三人称单数 ); 转移
+averting	5	əˈvə:tɪŋ	v. 防止, 避免( avert的现在分词 ); 转移
+averts	5	əˈvə:ts	v. 防止, 避免( avert的第三人称单数 ); 转移
 avery	7	'eivәri	n. 艾弗里（男子名）
 averys	10	'eivəri	艾弗里(男子名)
 aves	10	'eivi:z	n. 鸟纲, 鸟类
@@ -14061,7 +14061,7 @@ avianise	10	'eiviənaiz	vt. =avianize
 avianize	10	'eiviә,naiz	vt.使禽化,通过在鸡胚中重复培养减轻(病毒、微生物)的毒力
 avianized	10	'eiviә,naizd	通过禽胚减毒的, 禽化的
 avians	10	'eɪvɪən	adj. 鸟的；鸟类的	n. 鸟	n. (Avian)人名；(意、英)阿维安
-aviaries	10	ˈeɪvi:ˌeri:z	n. 大鸟笼( aviary的名词复数 ); 鸟舍; 鸟类饲养场; 鸟类饲养者
+aviaries	8	ˈeɪvi:ˌeri:z	n. 大鸟笼( aviary的名词复数 ); 鸟舍; 鸟类饲养场; 鸟类饲养者
 aviarist	10	'eivjәrist	n. 飞禽饲养家
 aviary	8	'eivjәri	n. 大型鸟舍, 鸟类饲养场
 aviate	10	'eivieit	vi. 乘飞机	vt. 驾驶(飞机)
@@ -14071,7 +14071,7 @@ aviating	10	ˈeivieitɪŋ	v. 驾驶飞机, 乘坐飞机( aviate的现在分词 )
 aviation	4	.eivi'eiʃәn	n. 航空, 航空学, 飞行术	[法] 航空, 飞行, 飞行术
 aviation medicine	4	ˌeivi:ˈeiʃən ˈmedisin	n. 航空医学
 aviator	6	'eivieitә	n. 飞行员
-aviators	10	ˈeɪvi:ˌeɪtəz	n. <旧>飞机驾驶员, 飞行员( aviator的复数形式 )
+aviators	6	ˈeɪvi:ˌeɪtəz	n. <旧>飞机驾驶员, 飞行员( aviator的复数形式 )
 aviatress	10	.eivi'eitris	n. 女飞行家
 aviatrix	10	,eivi'eitriks	n. 女飞行员, (飞机)女驾驶员
 avicade	10	'ævi,keid	飞机队, 机群
@@ -14112,7 +14112,7 @@ avizandum	10	,ævi'zændәm	n. [律](苏格兰法)(法官在判案前的 ) 个�
 avo	10	'ævu:	n. 分(澳门辅币名)
 avocado	5	.ævәu'kɑ:dou	n. 鳄梨, 鳄梨树
 avocadoes	10	,ævə'kɑ:dəʊ	n. 鳄梨；鳄梨树
-avocados	10	ˌævəˈkɑ:dəʊz	n. 鳄梨( avocado的复数形式 )
+avocados	5	ˌævəˈkɑ:dəʊz	n. 鳄梨( avocado的复数形式 )	n. 鳄梨, 鳄梨树
 avocat	10	ævə'kæt	n. <法>律师
 avocation	8	.ævәu'keiʃәn	n. 副业, 嗜好	[法] 法院之间诉讼的转移, 职业, 本职
 avocational	9		业余爱好的	副业的
@@ -14124,27 +14124,27 @@ avogram	10	ә'vɔ^ræm	[力]阿伏克
 avoid	1	ә'vɒid	vt. 避免, 防止, 撤消	[法] 避免, 回避, 躲开
 avoidable	7	ә'vɒidәbl	a. 可避免的	[法] 可作为无效的, 可回避的, 可避免的
 avoidance	5	ә'vɒidәns	n. 避免, 避开, 逃避	[经] 回避, 废止, 宣告无效
-avoided	9		v. 避免；回避；避免了；使无效（avoid的过去式）
+avoided	1		v. 避免；回避；避免了；使无效（avoid的过去式）
 avoider	9		躲避
-avoiding	9		n. 避免；回避	v. 避免（avoid的ing形式）；回避；撤销	a. 避免的；回避的
+avoiding	1		n. 避免；回避	v. 避免（avoid的ing形式）；回避；撤销	a. 避免的；回避的
 avoidless	10	ə'vɔɪdles	a. 无法避免的
-avoids	10	əˈvɔidz	v. 避开, 避免, 预防( avoid的第三人称单数 ); [法律]宣布（判决、抗辩等）无效; 使无效; 废止, 撤销
+avoids	1	əˈvɔidz	v. 避开, 避免, 预防( avoid的第三人称单数 ); [法律]宣布（判决、抗辩等）无效; 使无效; 废止, 撤销
 avoirdupois	10	.ævәdә'pɒiz	n. 常衡, 体重, 肥胖	[化] 英国常衡制
 avometer	10	ә'vɔmitә	n. 万用电表	[化] 万用电表; 安伏欧计
 avon	5	'eivɔn	n. 埃文河（英国西南部一河）；雅芳（化妆品品牌）
 avonmouth	9		埃文茅斯
 avouch	8	ә'vautʃ	v. 断言, 主张, 保证, 承认
-avouched	10	əˈvaʊtʃt	v. <古, 文>保证, 断言, 承认( avouch的过去式和过去分词 )
+avouched	8	əˈvaʊtʃt	v. <古, 文>保证, 断言, 承认( avouch的过去式和过去分词 )
 avoucher	10	ə'vaʊtʃ	[古语、书面语]	vt. 担保, 保证, 对…负责：；宣布…为真实的；断言；肯定地说, 有根据地说；确证；主张：	vi. 做出保证(for):
-avouches	10	ə'vaʊtʃ	vt. 断言；保证	vi. 做出保证
-avouching	10	əˈvaʊtʃɪŋ	v. <古, 文>保证, 断言, 承认( avouch的现在分词 )
+avouches	8	ə'vaʊtʃ	vt. 断言；保证	vi. 做出保证
+avouching	8	əˈvaʊtʃɪŋ	v. <古, 文>保证, 断言, 承认( avouch的现在分词 )
 avow	8	ә'vau	vt. 坦率承认, 断言	[法] 公开宣称, 声明, 供认
 avowal	8	ә'vauәl	n. 公开表示, 坦率承认	[法] 声明, 公开宣布, 供认
-avowals	10	ə'vaʊəl	n. 声明, 公开表示；公开宣布
+avowals	8	ə'vaʊəl	n. 声明, 公开表示；公开宣布
 avowed	7	ә'vaud	a. 坦率承认的, 公开宣布的	[法] 公开承认的, 公开宣布的, 公认的
 avowedly	8	ә'vaudli	adv. 公然地
-avowing	10	əˈvaʊɪŋ	v. 公开声明, 承认( avow的现在分词 )
-avows	10	əˈvaʊz	v. 公开声明, 承认( avow的第三人称单数 )
+avowing	8	əˈvaʊɪŋ	v. 公开声明, 承认( avow的现在分词 )	vt. 坦率承认, 断言	[法] 公开宣称, 声明, 供认
+avows	8	əˈvaʊz	v. 公开声明, 承认( avow的第三人称单数 )
 avram	10	'eivrəm	n. 艾弗拉姆（男子名）
 avril	8		n. 艾薇尔（加拿大女歌手）；四月之恋（电影名）
 avris	10	'ævris	边缘, 边侧, 边
@@ -14163,25 +14163,25 @@ awa	9	ә'wɑ:, -'wɔ:	[苏](=away)离开, 远, 那边
 awabi	10	ә'wɑ:bi	大鲍
 awadcharine	10	ә'wɑ:dtʃәrain	东乌头灵
 await	3	ә'weit	vt. 等候	vi. 等待着
-awaited	9	əˈweitid	v. 等候( await的过去式和过去分词 ); 等待; 期待; 将发生在
-awaiting	9		[计] 等待
-awaits	10	əˈweits	v. 等候( await的第三人称单数 ); 等待; 期待; 将发生在
+awaited	3	əˈweitid	v. 等候( await的过去式和过去分词 ); 等待; 期待; 将发生在
+awaiting	3		[计] 等待
+awaits	3	əˈweits	v. 等候( await的第三人称单数 ); 等待; 期待; 将发生在
 awake	4	ә'weik	a. 醒着的	vt. 唤醒, 唤起, 使意识到	vi. 醒来, 被唤起, 意识到
 awake to	4		意识到,察觉到
 awaken	4	ә'weikәn	vt. 唤醒, 唤起, 使意识到	vi. 觉醒, 意识到
 awaken to	4		v. 醒悟
-awakened	9	əˈweɪkənd	v. （使）醒( awaken的过去式和过去分词 ); （使）觉醒; 弄醒; （使）意识到
-awakening	6	ә'weikәniŋ	n. 唤醒, 觉醒, 被唤起	a. 觉醒中的
-awakenings	10	ə'weɪknɪŋz	n. 唤醒的, 激励的( awakening的复数形式 )
-awakens	10	əˈweɪkənz	v. （使）醒( awaken的第三人称单数 ); （使）觉醒; 弄醒; （使）意识到
-awakes	10	əˈweiks	v. 唤醒( awake的第三人称单数 ); 觉悟到; 使觉悟
+awakened	4	əˈweɪkənd	v. （使）醒( awaken的过去式和过去分词 ); （使）觉醒; 弄醒; （使）意识到
+awakening	4	ә'weikәniŋ	n. 唤醒, 觉醒, 被唤起	a. 觉醒中的
+awakenings	4	ə'weɪknɪŋz	n. 唤醒的, 激励的( awakening的复数形式 )
+awakens	4	əˈweɪkənz	v. （使）醒( awaken的第三人称单数 ); （使）觉醒; 弄醒; （使）意识到
+awakes	4	əˈweiks	v. 唤醒( awake的第三人称单数 ); 觉悟到; 使觉悟
 awanting	10	'ɔ:ɒntɪŋ	a. <古>缺乏的, 短少的
 award	1	ә'wɒ:d	n. 奖品, 裁定, 判决	vt. 授予, 给予
 award a degree	1		授学位
 award-winner	10	əˈwɔ:d ˈwɪnə	获奖者
 award-winning	10	əˈwɔ:d ˈwɪnɪŋ	a. 成功的, 优等的, 一流的
 awardees	10	ə,wɔː'diː	n. 受奖者
-awarding	8		vt. 授予, 奖给, 判给（award的现在分词形式）
+awarding	1		vt. 授予, 奖给, 判给（award的现在分词形式）
 aware	1	ә'wєә	a. 知道的, 有觉悟的
 aware of	1		意识到，知道
 awareness	3	ә'weәnis	n. 意识, 认识	[计] 识别, 议定, 明白
@@ -14197,7 +14197,7 @@ awe-inspiring	8	'ɔ:in,spaiәriŋ	a. 使人畏惧的
 awearied	10	ə'wɪərɪ	a. [古语、诗歌用语][通常作表语]厌倦的；疲倦的(of)
 aweary	10	ә'wiәri	a. 疲倦的
 aweather	10	ә'weðә	adv. 迎风, 向风	a. 迎风的, 向风的
-awed	7	ɔ:d	a. 充满敬畏的, 畏怯的
+awed	5	ɔ:d	a. 充满敬畏的, 畏怯的
 aweigh	10	ә'wei	a. 锚刚离开海底的
 aweless	10	'ɒ:lis	a. 不知畏惧的, 大胆的, 无敬畏心的
 awesome	4	'ɒ:sәm	a. 引起敬畏的, 可怕的
@@ -14211,7 +14211,7 @@ awfulness	8	'ɒ:fulnis	n. 庄严, 可怕, 虔敬
 awheel	10	ә'wi:l	a. 骑脚踏车的	adv. 骑脚踏车地
 awhile	5	ә'hwail	adv. 片刻, 一会儿
 awhirl	10	ә'wә:l	a. 旋转着的
-awing	10	ә'wiŋ	a. 飞翔的	adv. 飞翔地
+awing	5	ә'wiŋ	a. 飞翔的	adv. 飞翔地
 awips	10	ə'wɪps	abbr. advanced weather information processing system 高级气象资料处理系统
 awkward	4	'ɒ:kwәd	a. 笨拙的, 棘手的
 awkward age	4		未成熟的青春期
@@ -14229,11 +14229,11 @@ awned	10	'ɔ:nd	有芒的
 awner	10	'ɔ:nә	n. 剪除芒刺的机器
 awning	6	'ɒ:niŋ	n. 遮篷, 雨篷
 awninged	10	'ɔ:nɪŋd	a. 挂有帆布篷的
-awnings	10	'ɔ:nɪŋz	n. 布做的凉篷( awning的复数形式 ); 遮篷; 雨篷; （甲板等上的）天篷
+awnings	6	'ɔ:nɪŋz	n. 布做的凉篷( awning的复数形式 ); 遮篷; 雨篷; （甲板等上的）天篷
 awnlet	10	'ɔ:nlet	小芒
 awny	10	'ɔ:ni	a. 有芒的
-awoke	10	ә'wәuk	awake的过去式和过去分词
-awoken	10	ә'wәukәn	awake的过去分词
+awoke	4	ә'wәuk	awake的过去式和过去分词	a. 醒着的	vt. 唤醒, 唤起, 使意识到	vi. 醒来, 被唤起, 意识到
+awoken	4	ә'wәukәn	awake的过去分词	a. 醒着的	vt. 唤醒, 唤起, 使意识到	vi. 醒来, 被唤起, 意识到
 awol	9	'eiwә:l	absent without leave 擅离职守的
 awols	10	'eiwɔl	abbr. 擅离职守（absent without leave）
 awry	6	ә'rai	a. 歪的, 错误的	adv. 歪斜地, 错地
@@ -14246,13 +14246,13 @@ axa	9	'æksə	abbr. 法国安盛（AXA Financial , Inc）
 axas	10	'æksə	abbr. 法国安盛（AXA Financial ， Inc）
 axe	5		n. 斧, 斧头	vt. 削减(人员、经费、计划、机构等)
 axe-handle	10	æks ˈhændl	柯
-axed	10	ækst	v. （用斧）砍( axe的过去式和过去分词 ); 精简（机构等）; 大量削减（经费等）
+axed	5	ækst	v. （用斧）砍( axe的过去式和过去分词 ); 精简（机构等）; 大量削减（经费等）
 axel	9	'æksәl	n. （花样滑冰）前外一周半跳
 axeman	9	'æksmәn	n. 伐木者
 axenic	10	ei'zenik	a. [争]无异种生物混杂的, 无外来污染的,无菌的
 axerophthene	10	,æksә'rɔfθi:n	(=anhydrovitamin A)抗干眼烯, 脱水维生素 A
 axerophthol	10	,æksә'rɔfθɔl	(Vitamin A)抗干眼醇, 维生素A, 抗眼干燥病维生素
-axes	10	'æksi:z	pl. 斧头, 轴, 轴线	[计] 坐标轴
+axes	6	'æksi:z	pl. 斧头, 轴, 轴线	[计] 坐标轴
 axestone	10	'æksistәun	n. (=axstone)斧形软玉石
 axhammer	10	'æks,hæmә	n. 斧槌
 axial	7	'æksiәl	a. 轴的, 成轴的, 轴向的	[医] 轴的, 中轴的
@@ -14268,13 +14268,13 @@ axile	10	'æksail	a. 轴的, 轴上的	[医] 轴的, 中轴的
 axilemma	10	,æksi'lemә	n. 轴索鞘, 轴索膜
 axilla	9	æk'silә	n. 腋, 腋窝	[医] 腋, 腋窝
 axillare	10	æk'silәri	轴板
-axillaries	10	ækˈsiləriz	n. 腋窝的羽翼( axillary的名词复数 )
+axillaries	8	ækˈsiləriz	n. 腋窝的羽翼( axillary的名词复数 )
 axillaris	10	æk'silәris	腋脉
 axillars	10	'æksɪlə	a. 腋下的	n. [鸟] 腋羽
 axillary	8	'æksilәri	a. 腋窝的, 腋生的	n. 腋羽
 axin	10	'æksin	虫漆脂, 洋虫胶 (一种虫分泌的漆样脂肪, 可以用为软膏基质和用于外伤)
 axine	10	æk'sain	属于或近似于花鹿的
-axing	9		v. 用斧砍断；裁减（axe的ing形式）
+axing	6		v. 用斧砍断；裁减（axe的ing形式）
 axinite	10	'æksinait	n. 斧石	[化] 斧石
 axinitization	10	,æksiniti'zeiʃәn	[地质]斧石化作用
 axinost	10	'æksinɔst	鳍轴骨
@@ -14296,7 +14296,7 @@ axisymmetry	10	,æksi'simətri	n. 轴对称
 axite	10	'æksait	n. 轴索终丝
 axle	6	'æksl	n. 轴, 车轴	[电] 轴
 axlebox	10	'æksl,bɔks	轴箱, 轴套
-axles	10	'ækslz	n. 轮轴, 车轴( axle的复数形式 )
+axles	6	'ækslz	n. 轮轴, 车轴( axle的复数形式 )	n. 轴, 车轴	[电] 轴
 axletree	10	'æksәltri:	n. 轮轴, 车轴
 axman	10	'æksmәn	n. 用斧者, 伐木工
 axmen	10	'æksmen	n. 用斧者, 樵夫( axman的名词复数 )
@@ -14335,8 +14335,8 @@ ayatollah	7	,aɪə'tɒlə	n. 阿亚图拉（对伊朗等国伊斯兰教什叶派
 ayatullah	10	,ɑ:jɑ:'tu:lə	n. = ayatollah
 aye	2	ai	n. 赞成票, 投赞成票者	adv. 永远	interj. (表决时说)赞成
 aye-aye	10	'aiai	n. 狐猴的一种
-ayer	8		n. （西）昨天
-ayers	9		n. (Ayers)人名；(英)艾尔斯
+ayer	7		n. （西）昨天
+ayers	7		n. (Ayers)人名；(英)艾尔斯
 ayfactin	10	ai'fæktin	抗酵母素
 ayfivin	10	ai'fivin	地衣杆菌素, 杆菌肽
 ayin	10	'ɑ:jin	n. 希伯来文之第十六个字母
@@ -14361,7 +14361,7 @@ azafrin	10	'æzәfrin	玄参红酸, 杜鹃红素
 azaindole	10	,æzә'indәul	吖吲哚, 氮杂吲哚
 azalea	6	ә'zeiljә	n. 杜鹃花	[机] 杜鹃花
 azaleamum	10	ә'zeiljәmәm	一种开花多而矮的菊花
-azaleas	10	əˈzeiliəz	n. 杜鹃花( azalea的名词复数 )
+azaleas	6	əˈzeiliəz	n. 杜鹃花( azalea的名词复数 )
 azaleine	10	ә'zeili,i:n	品红, 复红
 azamathonium	10	'æzәmә,θɔniәm	氮杂烃铵
 azan	10	ɑ:'zɑ:n	n. (伊斯兰教国家的)祈祷的召唤(每日五次)

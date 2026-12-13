@@ -23,12 +23,12 @@ ba	5	bɑ:	文学士	[计] 基本汇编程序, 布尔代数, 总线可用
 ba-by	10	'beɪbɪ	n. 婴儿，婴孩；孩子气的人	vt. 纵容，娇纵；把……当婴儿般对待	adj. 婴儿的；幼小的	n. (Baby)人名；(法、葡)巴比；(英)巴比，芭比(女名)；(俄)巴贝
 baa	8	bɑ:	n. 羊叫声	vi. 羊叫
 baa-lamb	10	'bɑ:læm	n. 咩咩羊
-baaed	10	bɑ:d	v. 羊叫( baa的过去式和过去分词 )
-baaing	10	bɑ:ɪŋ	v. 羊叫( baa的现在分词 )
+baaed	8	bɑ:d	v. 羊叫( baa的过去式和过去分词 )	n. 羊叫声	vi. 羊叫
+baaing	8	bɑ:ɪŋ	v. 羊叫( baa的现在分词 )	n. 羊叫声	vi. 羊叫
 baal	9	beiәl	n. 太阳神
 baalism	10	'beiəlizəm	n. （腓尼基人的）太阳神崇拜, 偶像崇拜
 baalite	10	'beiə,lait	n. 邪神(或偶像)的崇拜者
-baas	10	bɑ:s	n. 先生, 老板
+baas	8	bɑ:s	n. 先生, 老板
 baathist	8	'bɑ:θist	n. 叙利亚社会党党员	a. 叙利亚社会党的
 bab	8	bɑ: b	n. 巴布（女子名, 等于Barbara）
 baba	8	'bɑ:bә	n. 兰姆糕
@@ -36,23 +36,23 @@ babar	9	'bɑ:bə	n. 巴巴（电影名, 书名）
 babbage	9	'bæbidʒ	n. 巴贝奇（男子名）
 babbit	10	'bæbɪt	巴比合金，巴氏合金
 babbitt	9	'bæbit	n. 巴比特式人物	[医] 巴比特合金(锡、铜、锑的合金)
-babbitted	10	ˈbæbitid	v. 巴氏合金( babbitt的过去式和过去分词 ); 巴氏合金轴承衬
-babbitting	10	'bæbɪtɪŋ	v. 巴氏合金( babbitt的现在分词 ); 巴氏合金轴承衬
+babbitted	9	ˈbæbitid	v. 巴氏合金( babbitt的过去式和过去分词 ); 巴氏合金轴承衬
+babbitting	9	'bæbɪtɪŋ	v. 巴氏合金( babbitt的现在分词 ); 巴氏合金轴承衬
 babbittry	10	'bæbitri	n. 巴比特式作风
-babbitts	10	ˈbæbits	v. 巴氏合金( babbitt的第三人称单数 ); 巴氏合金轴承衬
+babbitts	9	ˈbæbits	v. 巴氏合金( babbitt的第三人称单数 ); 巴氏合金轴承衬
 babble	6	'bæbl	vi. 牙牙学语, 喋喋不休	vt. 唠叨, 吐露	n. 儿语, 胡言乱语, 嘈杂声	[计] 串音
-babbled	10	ˈbæbəld	v. 喋喋不休( babble的过去式和过去分词 ); 作潺潺声（如流水）; 含糊不清地说话; 泄漏秘密
+babbled	6	ˈbæbəld	v. 喋喋不休( babble的过去式和过去分词 ); 作潺潺声（如流水）; 含糊不清地说话; 泄漏秘密
 babblement	10	bæbl'mənt	模糊不清的言语, 胡说, 潺潺声
 babbler	9	'bæblә(r)	n. 说话模糊不清者, 胡说之人
-babbles	10	ˈbæbəlz	n. 胡言乱语( babble的名词复数 ); 听不清的声音; 乱哄哄的说话声	v. 喋喋不休( babble的第三人称单数 ); 作潺潺声（如流水）; 含糊不清地说话; 泄漏秘密
-babbling	8	'bæbliŋ	n. 胡说；婴儿发出的咿哑声
+babbles	6	ˈbæbəlz	n. 胡言乱语( babble的名词复数 ); 听不清的声音; 乱哄哄的说话声	v. 喋喋不休( babble的第三人称单数 ); 作潺潺声（如流水）; 含糊不清地说话; 泄漏秘密
+babbling	6	'bæbliŋ	n. 胡说；婴儿发出的咿哑声
 babby	9		芭比（女子名）
 babcock	9		n. 巴布科克（美国发明家）；巴高克（美国公司名称）
 babe	5	beib	n. 小孩, 天真幼稚的人
 babee	10	'bɑ:bi:	n. = Babi
 babel	8	'beibl	n. 巴别(基督教<<圣经>>中的城市名)
 babelism	10	'beibәlizәm	n. 混乱
-babes	10	'beɪbz	n. <书>婴儿( babe的复数形式 ); 无助的人; 需要人抱的婴儿; <美俚>姑娘
+babes	5	'beɪbz	n. <书>婴儿( babe的复数形式 ); 无助的人; 需要人抱的婴儿; <美俚>姑娘
 babesia	10	bә'bi:ʒә	n. 巴贝西虫
 babesiasis	10	,bæbi'zaiәsis	n. [兽医](巴倍)焦虫病
 babesiosis	9	bә,bi:zi:'әusis	n. 巴贝西虫病
@@ -71,7 +71,7 @@ babka	10	'bɑ:bkә	n. 巴布卡蛋糕
 baboo	10	'bɑ:bu:	n. 先生
 baboon	6	bә'bu:n	n. 狒狒	[医] 狒狒
 baboonery	10	bæ'bu:nәri	n. 笨拙, 粗鲁的行为或态度
-baboons	10	bəˈbu:nz	n. 狒狒( baboon的复数形式 )
+baboons	6	bəˈbu:nz	n. 狒狒( baboon的复数形式 )	n. 狒狒	[医] 狒狒
 babouche	10	bә'bu:ʃ	n. 巴布什平底软拖鞋
 babu	10	'bɑ:bu:	n. <印> 相当于Mr或Sir的称谓
 babul	10	bә'bu:l	n. 假阿拉伯胶树（产于非洲北部及印度）
@@ -93,7 +93,7 @@ baby grand piano	3	ˈbeibi ɡrænd piˈænəu	平台式钢琴
 baby oil	1	ˈbeibi ɔil	婴儿润肤油
 baby shoe	2		婴儿鞋
 baby shower	3	ˈbeibi ˈʃauə	迎婴派对（在孩子出生前举办的特殊派对）
-baby sitting	4		照看婴儿
+baby sitting	1		照看婴儿
 baby talk	1	ˈbeibi tɔ:k	儿语, 婴儿牙牙学语之声； （成人对婴儿说话时）故意模仿儿语的说话
 baby tooth	2	ˈbeibi tu:θ	n. 乳齿
 baby walker	3	ˈbeibi ˈwɔ:kə	婴儿学步车
@@ -106,7 +106,7 @@ baby-minding	10	'beibi,maindiŋ	n. 充任临时保姆, 看守婴孩
 baby-sat	10	ˈbeibi sæt	v. <美><口>当临时保姆( baby-sit的过去式和过去分词 )
 baby-sit	10	'beibisit	vi. 担任临时保姆, 照顾婴儿
 baby-sitter	8		n. 看顾小孩的人
-baby-sitters	10	'beibi,sitə	n. 临时替人看小孩者
+baby-sitters	8	'beibi,sitə	n. 临时替人看小孩者
 baby-sitting	10	ˈbeibi ˈsitiŋ	v. <美><口>当临时保姆( baby-sit的现在分词 )
 baby-walker	10	'beɪbɪ'wɔ:kə	婴儿学走路的扶车
 babyboom	10	ˈbeibiˌbu:m	n. 生育高峰期
@@ -128,7 +128,7 @@ babysat	10	ˊbeibisæt	v. 临时替人看婴儿
 babysit	7		vi. (代人临时)照看婴孩
 babysiting	10	ˊbeibisitiŋ	v. 临时替人看婴儿
 babysitter	7		n. 临时照顾幼儿者
-babysitting	9		n. 当临时保姆
+babysitting	7		n. 当临时保姆
 babywear	10	-weә	n. <尤英>婴儿装
 bac	9		abbr. 二进制模拟转换（Binary-Analog Conversion）
 bacall	9		巴考尔（姓氏）
@@ -176,7 +176,7 @@ bachelor's hall	4		单身男子的住所
 bachelor-at-arms	10	'bætʃәlәrәt'ɑ:mz	n. 追随其他武士的年轻武士
 bachelorette	8	,bætʃәlә'ret	n. 未婚女子
 bachelorhood	9	'bætʃәlәhud	n. 独身, 独身生活
-bachelors	10	'bætʃələz	n. 学士( bachelor的复数形式 ); （被大雄海豹逐出交配场的）小雄海豹; 单身男子; 尚未交配的幼雄兽
+bachelors	4	'bætʃələz	n. 学士( bachelor的复数形式 ); （被大雄海豹逐出交配场的）小雄海豹; 单身男子; 尚未交配的幼雄兽
 bacher	9		n. 巴彻（姓氏）
 baches	10	bætʃiz	v. 过独身生活, 乡村小屋, 海滨小屋( bach的第三人称单数 )
 baching	10	bætʃɪŋ	v. 过独身生活, 乡村小屋, 海滨小屋( bach的现在分词 )
@@ -231,7 +231,7 @@ back pack	3	bæk pæk	背包
 back passage	2	bæk ˈpæsidʒ	n. 直肠
 back road	1		偏僻的乡间道路
 back room	1		里屋, 密室
-back saw	4	bæk sɔ:	镶边手锯
+back saw	1	bæk sɔ:	镶边手锯
 back seat	1		后座,次要地位,默默无闻的地位
 back seat driver	2		幕后指挥,喧宾夺主者,多管闲事的人
 back side	1	bæk said	里面; 内层; 背面; 反面
@@ -277,13 +277,13 @@ backband	10	'bækbænd	镶边饰
 backbeat	8	'bækbi:t	n. (尤指摇摆舞曲的)基调强节奏
 backbench	7	'bækbentʃ	n. 后座议员席	a. 后座议员的
 backbencher	6	'bækbentʃә	n. 后座议员
-backbenches	10	'bækbentʃɪz	n. （英国下院的）后座（或普通）议员席；（亦总称）后座（或普通）议员
+backbenches	7	'bækbentʃɪz	n. （英国下院的）后座（或普通）议员席；（亦总称）后座（或普通）议员
 backbend	10	'bækbend	n. 卖艺人身体向后仰作弓状的姿势
 backbends	10	'bæk,bend	n. 卖艺人身体向后仰作弓状的姿势
-backbit	9		backbite的过去式
+backbit	9		backbite的过去式	v. 背后诽谤, 背后中伤	n. 背后诽谤, 背后中伤
 backbite	10	'bækbait	v. 背后诽谤, 背后中伤	n. 背后诽谤, 背后中伤
 backbiter	10	'bækbaitә	n. 背后诽谤者
-backbites	10	ˈbækˌbaɪts	v. 中伤( backbite的第三人称单数 )
+backbites	10	ˈbækˌbaɪts	v. 中伤( backbite的第三人称单数 )	v. 背后诽谤, 背后中伤	n. 背后诽谤, 背后中伤
 backbiting	9	'bækbaitiŋ	n. 背后诽谤, 背后中伤
 backbitten	@backbite
 backblast	10	dj:'bækblɑ:st	n. 反向爆炸; 废气冲击
@@ -292,7 +292,7 @@ backboards	10	'bækbɔːd	n. 篮板；背板；后挡板
 backbond	10	bæk'bɒnd	限制财产处理权证书
 backbone	5	'bækbәun	n. 脊椎, 志气, 骨干, 支柱	[计] 主干网, 主干网点
 backboned	10	'bækbәund	a. 有脊骨的, 有脊椎的, 有骨气的
-backbones	10	'bækbəʊnz	n. 骨干( backbone的复数形式 ); 脊骨; 骨气; 脊骨状物
+backbones	5	'bækbəʊnz	n. 骨干( backbone的复数形式 ); 脊骨; 骨气; 脊骨状物
 backbreak	10	'bækbreɪk	超挖
 backbreaker	10	'bæk,breikә(r)	n. 艰苦的工作, 工作勤奋的人
 backbreakers	10	'bæk,breɪkə	n. 艰苦的工作；工作勤奋的人
@@ -308,20 +308,20 @@ backcourtman	10	'bæk,kɔ:tmәn	n. (篮球队的)后卫
 backcourts	10	['bækkɔ:t]	n. 距球门最远处；端线；后场
 backcross	10	'bæk,krɔs	vt.vi. 使回交, (使)逆代杂交
 backdate	8	'bækdeit	vt. 写上比实际早的日期, 回溯
-backdated	10	bækˈdeitid	v. 倒填日期( backdate的过去式和过去分词 ); 使（付款等）在较早的日期开始生效
-backdates	10	bækˈdeits	v. 倒填日期( backdate的第三人称单数 ); 使（付款等）在较早的日期开始生效
-backdating	9		n. 倒填日期	v. 追溯（backdate的ing形式）
+backdated	8	bækˈdeitid	v. 倒填日期( backdate的过去式和过去分词 ); 使（付款等）在较早的日期开始生效
+backdates	8	bækˈdeits	v. 倒填日期( backdate的第三人称单数 ); 使（付款等）在较早的日期开始生效
+backdating	8		n. 倒填日期	v. 追溯（backdate的ing形式）
 backdoor	8	.bæk'dɒ:	a. 秘密的
 backdoors	10	,bæk'dɔː	adj. 后门的；秘密的；欺诈的；鬼鬼祟祟的，偷偷摸摸的；不正当的
 backdown	10	'bækˌdaʊn	n. 收回原来的声明[观点]
 backdrafts	10	'bæk,drɑːft	n. 倒转（回程）；反向气流
 backdrop	4	'bækdrɒp	n. 背景幕, 背景
-backdrops	10	'bækdrɒps	n. <戏>背景幕布( backdrop的复数形式 ); 周围的景物
-backed	8	bækt	a. 有背的；有财力支持的
+backdrops	4	'bækdrɒps	n. <戏>背景幕布( backdrop的复数形式 ); 周围的景物
+backed	1	bækt	a. 有背的；有财力支持的
 backen	10	'bækәn	vi.(风)逆时针方向转变	vt.<方>阻碍…的发展
 backend	10	'bækend	n. 后端
 backer	5	'bækә	n. 援助者, 支持者	[经] 背书人, 支持人
-backers	10	ˈbækəz	n. 支持者, 赞助者( backer的复数形式 )
+backers	5	ˈbækəz	n. 支持者, 赞助者( backer的复数形式 )
 backfall	10	'bækfɔ:l	n. 将对方压制倒地背着垫子以取胜的手法; 滑落
 backfield	7	'bækfiːld	n. 后卫；守卫区
 backfielder	10	'bæk,fi:ldә(r)	n. [橄榄球]后卫
@@ -329,9 +329,9 @@ backfields	10	'bækfiːld	n. 后卫；守卫区
 backfill	9	bækfil	vt. 装填, 回填	n. 装填, 回填
 backfilled	10	ˈbækfild	v. 回填（挖掘的洞穴）( backfill的过去式和过去分词 )
 backfire	5	.bæk'faiә	n. 逆火, 回火, 放火	vi. 放逆火, 预先放火, 发生意外
-backfired	10	ˈbækˌfaɪəd	v. （内燃机等）发生逆火( backfire的过去式和过去分词 ); 发生回火; （枪炮）向后爆发; 发生意外
-backfires	10	ˈbækˌfaɪəz	v. （内燃机等）发生逆火( backfire的第三人称单数 ); 发生回火; （枪炮）向后爆发; 发生意外
-backfiring	10	ˈbækˌfaɪərɪŋ	v. （内燃机等）发生逆火( backfire的现在分词 ); 发生回火; （枪炮）向后爆发; 发生意外
+backfired	5	ˈbækˌfaɪəd	v. （内燃机等）发生逆火( backfire的过去式和过去分词 ); 发生回火; （枪炮）向后爆发; 发生意外
+backfires	5	ˈbækˌfaɪəz	v. （内燃机等）发生逆火( backfire的第三人称单数 ); 发生回火; （枪炮）向后爆发; 发生意外
+backfiring	5	ˈbækˌfaɪərɪŋ	v. （内燃机等）发生逆火( backfire的现在分词 ); 发生回火; （枪炮）向后爆发; 发生意外
 backfisch	10	'bɑ:kfiʃ	n. 年轻少女, 未成年的女学生
 backflip	8	'bæk,flip	n. 后翻式；后滚翻；倒翻筋斗	vi. 后空翻；表演后空翻
 backflow	9		n. 逆流, 回流	[医] 回流, 反流
@@ -345,23 +345,23 @@ backgrounder	9	'bæk,^rajndә(r)	n. 政府官员举行的记者招待会
 backgrounders	10	'bæk,ɡraʊndə	n. 政府官员举行的记者招待会；提供背景资料的简报或报告
 backgroung	10	ˊbækgraund	n. 背景;后台
 backhand	7	'bæk'hænd	n. 手背拍, 反手抽击, 左斜手写体	v. 反手抽击
-backhanded	8	'bæk'hændid	a. 间接的
-backhander	9	'bækhændә(r)	n. 逆打,追加的一杯酒,<英>回扣
-backhanders	10	ˈbækhændəz	n. 反手一击( backhander的复数形式 ); 贿赂
-backhands	10	ˈbækhændz	n. 反手, 反手击球( backhand的名词复数 )
+backhanded	7	'bæk'hændid	a. 间接的
+backhander	7	'bækhændә(r)	n. 逆打,追加的一杯酒,<英>回扣
+backhanders	7	ˈbækhændəz	n. 反手一击( backhander的复数形式 ); 贿赂
+backhands	7	ˈbækhændz	n. 反手, 反手击球( backhand的名词复数 )
 backhaul	10	'bækhɔ:l	n. (货运车的)回程(通常亦载货),回程运费
 backhauling	10	'bækhɔ:liŋ	n. (为了避免空车返回而)回程载货，归途运货，回程运输的货物
 backhoe	7	'bækhәj	n. (有伸缩挖掘装置的)锄耕机
 backhouse	10	'bækhɑjs	n. 后面的小屋, (尤指)厕所
-backing	4	'bækiŋ	n. 后退, 衬背, 后援, 支持者	[化] 衬垫
-backings	10	'bækɪŋz	n. 支持( backing的复数形式 ); 支持者; 背衬; <美口>（独唱或独奏的）伴奏
+backing	1	'bækiŋ	n. 后退, 衬背, 后援, 支持者	[化] 衬垫
+backings	1	'bækɪŋz	n. 支持( backing的复数形式 ); 支持者; 背衬; <美口>（独唱或独奏的）伴奏
 backjoint	10	'bækdʒɔɪnt	n. 石阶踏步背榫; 留槽待填
 backland	9	'bæk,lænd	n. 内地, 腹地	a. 偏僻地区的
 backlash	5	'bæklæʃ	n. 后冲, 强烈反对	[电] 反撞, 逆栅流
 backlashing	10	'bæklæʃ	n. 反冲；强烈抵制	vt. 强烈反对；发生后冲
 backless	8	'bæklis	a. 无靠背的
 backlight	8	'bæk.lait	vt. 从背后照亮
-backlighting	9	'bæklaɪtɪŋ	n. 逆光	v. 背后照明( backlight的现在分词 )
+backlighting	8	'bæklaɪtɪŋ	n. 逆光	v. 背后照明( backlight的现在分词 )
 backlights	10	'bæklaɪt	vt. 从背后照亮	n. 背后照明
 backlining	10	'bæk,lainiŋ	n. (加固书脊的)背衬料
 backlist	10	'bæklist	n. 库存书籍目录, 重版目录, 重版书	vt. 列入重版目录
@@ -369,9 +369,9 @@ backlists	10	'bæklɪst	n. 库存书籍目录；重版书；存书	vt. 列入重
 backlit	7	'bæklit	n. 后面打光；背光式
 backloading	10	'bækləudiŋ	n. 后方运输(在战区内运送物资、军队和伤亡人员等)
 backlog	6	'bæklɔ^	n. 积压待办的事务, 积压而未交付的订货, 积压的工作	vt. 储备, 把...积压起来	[计] 储备, 后备, 积压
-backlogged	9		积压（ backlog的过去式和过去分词 ）
+backlogged	6		积压（ backlog的过去式和过去分词 ）	n. 积压待办的事务, 积压而未交付的订货, 积压的工作	vt. 储备, 把...积压起来	[计] 储备, 后备, 积压
 backlogging	10	ˈbækˌlɔgɪŋ	v. （使）积压( backlog的现在分词 ); 储存; <商>（为日后装运而）登账确认（订货）
-backlogs	10	ˈbækˌlɔgz	n. 积压未办之事( backlog的名词复数 ); 没交付的订货; 备用; 备用物	v. （使）积压( backlog的第三人称单数 ); 储存; <商>（为日后装运而）登账确认（订货）
+backlogs	6	ˈbækˌlɔgz	n. 积压未办之事( backlog的名词复数 ); 没交付的订货; 备用; 备用物	v. （使）积压( backlog的第三人称单数 ); 储存; <商>（为日后装运而）登账确认（订货）
 backlot	10	'bæklɔt	n. (电影制片厂的)外景场地
 backlots	10	'bæklɒt	n. 外景场地
 backmarker	10	'bæk,mɑ:kә(r)	n. <英>(赛跑中)从起点起跑的运动员, 不享有让分优待的参赛者
@@ -382,8 +382,8 @@ backorders	10	ˊbækɒːdәs	待料未付定货
 backpack	4	'bækpæk	n. 远足用的背包；双肩背包, 背包
 backpacked	10	'bækpæk	n. 双肩背包，背包；远足用的背包	vt. 挑运；把…放入背包	vi. 背负简便行李旅行；挑运
 backpacker	7	'bæk.pækә	n. 背包旅行者
-backpacking	8	'bæk,pækɪŋ	n. 徒步旅行
-backpacks	10	ˈbækpæks	n. （指登山者、步行者使用或背小孩时使用的）背包, （有轻金属框的）箱形背包( backpack的复数形式 )
+backpacking	4	'bæk,pækɪŋ	n. 徒步旅行
+backpacks	4	ˈbækpæks	n. （指登山者、步行者使用或背小孩时使用的）背包, （有轻金属框的）箱形背包( backpack的复数形式 )
 backpat	10	'bækpæt	v. 拍(…)肩背以示赞许	n. ( 表示赞许等的)拍肩, 赞许表示
 backpedal	10	.bæk'pedl	vi. 倒踏脚踏板, 后退, 变卦
 backpedaled	10	'bæk,pedl	vi. 倒踏脚踏板；（拳击中的）后退；（意见等的）撤回；变卦
@@ -410,7 +410,7 @@ backsheesh	10	'bækʃi:ʃ	n. (=baksheesh)酒钱, 小费
 backshift	10	ˈbækʃɪft	准备班, 交叉班
 backshish	10	'bækʃi:ʃ	n. 津贴, 小账
 backside	6	.bæk'said	n. 背部, 背后, 后方
-backsides	10	ˈbæksaidz	n. 臀部, 屁股( backside的复数形式 )
+backsides	6	ˈbæksaidz	n. 臀部, 屁股( backside的复数形式 )
 backsight	10	'bæksait	n. 后视, 表尺缺口
 backslap	10	'bækslæp	v. 拍背以示友好
 backslapped	10	ˈbækslæpt	v. 拍背以示友好( backslap的过去式和过去分词 )
@@ -419,12 +419,12 @@ backslappes	10	ˈbækslæps	v. 拍背以示友好( backslap的第三人称单数
 backslapping	10	ˈbækslæpɪŋ	n. 热情赞扬, 热情支持	v. 拍背以示友好( backslap的现在分词 )
 backslidden	@backslide
 backslide	8	.bæk'slaid	vi. 堕落, 退步	n. 堕落, 退步
-backslides	10	ˈbækslaidz	v. 滑坡( backslide的第三人称单数 ); 倒退; 退步; 故态复萌
-backsliding	9	'bækslaɪdɪŋ	v. 倒退；滑坡；故态复萌（backslide的现在分词）
+backslides	8	ˈbækslaidz	v. 滑坡( backslide的第三人称单数 ); 倒退; 退步; 故态复萌
+backsliding	8	'bækslaɪdɪŋ	v. 倒退；滑坡；故态复萌（backslide的现在分词）
 backspace	8	'bækspeis	vi. 退后一格	n. 退格	[计] 退格
-backspaced	10	ˈbækspeist	v. 退格( backspace的过去式和过去分词 )
+backspaced	8	ˈbækspeist	v. 退格( backspace的过去式和过去分词 )
 backspacer	10	'bæk,speisə	n. = backspace key
-backspaces	10	ˈbækspeisiz	v. 退格( backspace的第三人称单数 )
+backspaces	8	ˈbækspeisiz	v. 退格( backspace的第三人称单数 )
 backspin	8	'bækspin	n. (球,轮等的)逆转, 倒旋
 backsplash	8	'bækˌsplæʃ	后挡板, 后防溅板
 backsplashes	10	'bæk,splæʃ	n. [美国英语](电器、炉灶、柜台等的)后挡板；后防溅板
@@ -447,8 +447,8 @@ backstreet	8	'bækstri:t	n. （贫穷地区的）后街小巷	a. 偷偷摸摸的
 backstress	10	'bækstres	n. 【材料学】反应力, 背应力
 backstretch	8	'bækstretʃ	n. <美>(跑道的)非终点直道
 backstroke	8	'bækstrәuk	n. 还击, 反手击球, 仰泳	vi. 还击, 反手击球, 仰泳	vt. 用反手击
-backstroked	10	'bækstrəʊk	n. 仰泳；反手击球	vi. 仰泳；反手击球	vt. 用反手击
-backstroking	10	'bækstrəʊk	n. 仰泳；反手击球	vi. 仰泳；反手击球	vt. 用反手击
+backstroked	8	'bækstrəʊk	n. 仰泳；反手击球	vi. 仰泳；反手击球	vt. 用反手击
+backstroking	8	'bækstrəʊk	n. 仰泳；反手击球	vi. 仰泳；反手击球	vt. 用反手击
 backswept	10	'bækswept	a. 向后倾斜的
 backswimmers	10	'bæk,swimə	n. 【昆虫】仰泳蝽,松藻虫[仰泳蝽科(Notonectidae)水虫][亦作 boat bug]
 backswing	7	'bækswiŋ	[电] 背向摆动
@@ -456,9 +456,9 @@ backswings	10	'bækswiŋ	n. 回复；棍棒挥出前的准备姿态；[物] 反�
 backsword	10	'bæksɒ:d	n. 单刃刀, 木剑
 backtalk	9		[计] 工作联络电话
 backtrack	7	'bæktræk	vi. 返回, 退走, 撤退, 放弃	[化] 回溯
-backtracked	10	ˈbæktrækt	v. 走原路( backtrack的过去式和过去分词 ); 由原路返回; 改变主意; 取消诺言
-backtracking	9		[计] 回溯法
-backtracks	10	ˈbæktræks	n. 走原路( backtrack的名词复数 ); 由原路返回; 改变主意; 取消诺言	v. 走原路( backtrack的第三人称单数 ); 由原路返回; 改变主意; 取消诺言
+backtracked	7	ˈbæktrækt	v. 走原路( backtrack的过去式和过去分词 ); 由原路返回; 改变主意; 取消诺言
+backtracking	7		[计] 回溯法
+backtracks	7	ˈbæktræks	n. 走原路( backtrack的名词复数 ); 由原路返回; 改变主意; 取消诺言	v. 走原路( backtrack的第三人称单数 ); 由原路返回; 改变主意; 取消诺言
 backtrail	10	'bæk,treil	vi., vt. = backtrack
 backup	4	'bækʌp	n. 倒车, 后退, 后援, 支持, 阻塞	vt. 做备份	a. 候补的, 支持的	[计] 备份; DOS外部命令:通常使用于将硬磁盘上指定的文件复制到软盘上
 backup file	4	ˈbækˌʌp fail	备份文件
@@ -469,18 +469,18 @@ backward-looking	10	ˈbækwəd ˈlukiŋ	a. 回顾过去的; 保守的; 退缩的
 backwardation	10	.bækwә'deiʃәn	n. 延期交割费	[经] (证券)交割延期费
 backwardness	7		n. (无比较级)向后, 相反, 倒, 回顾, 倒向, 落后, 进展缓慢, 迟疑, 智力差, 畏缩	[医] 精神[发育]迟缓
 backwards	3	'bækwәdz	adv. 向后
-backwards and forwards	4		来回地
+backwards and forwards	3		来回地
 backwards compatible	4	ˈbækwərdz kəmˈpætəbəl	向后兼容
 backwash	8	'bækwɒʃ	n. (划桨引起的)反流, 激流区, 反响	[机] 逆吹
 backwater	6	'bæk.wɒ:tә	n. 死水, 滞水, 停滞, 回水
-backwaters	10	ˈbækwɔ:təz	n. 死水( backwater的复数形式 ); 滞水; 闭塞的地方; 不受外界事件或新思想影响的地方
+backwaters	6	ˈbækwɔ:təz	n. 死水( backwater的复数形式 ); 滞水; 闭塞的地方; 不受外界事件或新思想影响的地方
 backwood	8	'bækwjd	n. 未开垦地, (偏僻的森林地带)
-backwoods	10	'bækwudz	n. 未开垦地
+backwoods	8	'bækwudz	n. 未开垦地
 backwoodsman	10	'bækwudzmәn	n. 住在边远地区的人
 backwoodsy	10	'bæk,wjdzi	乡土气的, 粗野的
 backwrap	10	'bækræp	n. 背部装拉链的套衫(或裙子)
 backyard	4	'bæk'jɑ:d	n. 后院, 后庭
-backyards	10	'bækjɑ:dz	n. <美>（屋后有草皮的）后院( backyard的复数形式 ); 后花园; <美>被看作自家后院一般的地方; 邻近地区
+backyards	4	'bækjɑ:dz	n. <美>（屋后有草皮的）后院( backyard的复数形式 ); 后花园; <美>被看作自家后院一般的地方; 邻近地区
 bacon	4	'beikәn	n. 熏猪肉	[机] 腌肉
 baconer	10	'beɪkənə	n. 猪, (尤指用作熏咸肉而饲养的)肉猪
 baconian	9	bei'kәunjәn	a. 培根哲学的, 归纳法的	n. 培根主义者
@@ -560,7 +560,7 @@ badder	10	'bædə	a. 的非正式写法
 badderlocks	10	'bædә,lɔks	n. 翅菜(一种棕黑色大海草)
 baddest	10	'bædəst	a. 最坏的
 baddie	9	'bædi	n. 坏人, (尤指电影中之)恶人
-baddies	10	'bæddaɪz	abbr. bad ones 坏人, 坏东西	n. 坏人, （尤指电影中的）恶人( baddie的复数形式 ); 坏人, （尤指电影中的）恶人( baddy的复数形式 )
+baddies	7	'bæddaɪz	abbr. bad ones 坏人, 坏东西	n. 坏人, （尤指电影中的）恶人( baddie的复数形式 ); 坏人, （尤指电影中的）恶人( baddy的复数形式 )
 baddish	10	'bædiʃ	a. 较坏的
 baddy	7	'bædi	n. 坏人, (尤指电影中之)恶人
 bade	@bid
@@ -571,9 +571,9 @@ bader	9		n. 巴德（姓氏名）
 badge	4	bædʒ	n. 徽章, 标记	[计] 标记
 badger	5	'bædʒә	n. 獾, 獾皮毛	vt. 纠缠
 badgerer	10	'bædʒə	n. 【动物】獾(Melinae)；☉獾毛	vt. 折磨；烦扰, 困扰, 骚扰；纠缠；逗弄：
-badgering	9	'bædʒə	n. 獾；獾皮；（大写）獾州人（美国威斯康星州人的别称）；<动><澳>毛鼻袋熊	vt. 纠缠不休；吵着要；烦扰	n. (Badger)人名；(英)巴杰
-badgers	10	ˈbædʒəz	n. 獾( badger的名词复数 ); 獾皮; （大写）獾州人（美国威斯康星州人的别称）; <动><澳>毛鼻袋熊
-badges	10	'bædʒɪz	n. 徽章( badge的复数形式 ); 象征; 证章; [美国俚语]警察
+badgering	5	'bædʒə	n. 獾；獾皮；（大写）獾州人（美国威斯康星州人的别称）；<动><澳>毛鼻袋熊	vt. 纠缠不休；吵着要；烦扰	n. (Badger)人名；(英)巴杰
+badgers	5	ˈbædʒəz	n. 獾( badger的名词复数 ); 獾皮; （大写）獾州人（美国威斯康星州人的别称）; <动><澳>毛鼻袋熊
+badges	4	'bædʒɪz	n. 徽章( badge的复数形式 ); 象征; 证章; [美国俚语]警察
 badinage	9	bædinɑ:ʒ	n. 开玩笑；嘲弄, 揶揄
 badland	9		n. 荒原, 崎岖地
 badlands	7	'bædlændz	n. 崎岖地
@@ -595,12 +595,12 @@ baff	10	bæf	vi. (高尔夫球)以球杆打球下部使之高飞	n. 高飞球的
 baffin	10	'bæfin	n. 巴芬岛（加拿大东北部的一个海岛）
 baffle	6	'bæfl	vt. 困惑, 为难, 使挫折	vi. 徒作挣扎	n. 迷惑, 挡板
 baffle-board	10	'bæflbɔ:d	n. 反射板, 防音板
-baffled	7		a. 带有挡板的
+baffled	6		a. 带有挡板的
 bafflegab	10	'bæfl^æb	n. 冗长而难解的谈话/文章
 bafflement	8		n. 使困惑, 阻碍, 使挫折, 难倒, 迷惑, 用隔音板隔音, 徒作挣扎
 baffleplate	10	'bæflpleit	n. 障板
-baffles	10	ˈbæflz	n. 隔板, 挡板, 反射板( baffle的名词复数 )	v. 使困难, 使为难( baffle的第三人称单数 )
-baffling	7	'bæfliŋ	a. 阻碍的, 使困惑的, 不可理解的	[化] 折流
+baffles	6	ˈbæflz	n. 隔板, 挡板, 反射板( baffle的名词复数 )	v. 使困难, 使为难( baffle的第三人称单数 )
+baffling	6	'bæfliŋ	a. 阻碍的, 使困惑的, 不可理解的	[化] 折流
 baffy	10	'bæfi	n. 木制短高尔夫球棒
 baft	10	'bæft	印度的一种粗棉布
 bafta	9	'bæftə	abbr. （英）电影和电视艺术学院（British Academy of Film and Television Arts）
@@ -615,7 +615,7 @@ bagasse	9	bә'gæs	n. 甘蔗渣	[化] 蔗渣
 bagatelle	9	.bægә'tel	n. 琐事, 小事, 弹球戏
 bagehot	8	ˈbædʒət	白芝浩；巴杰特（人名）
 bagel	6	'beiɡәl	n. 百吉饼（先蒸后烤的发面圈）；[俚]（体育比赛中）零蛋
-bagels	10	ˈbeiɡəlz	n. 硬面包圈( bagel的复数形式 )
+bagels	6	ˈbeiɡəlz	n. 硬面包圈( bagel的复数形式 )	n. 百吉饼（先蒸后烤的发面圈）；[俚]（体育比赛中）零蛋
 bager	10	ˊbægә	装袋工
 bagful	9	'bægful	n. 一袋之量, 满口袋
 baggage	5	'bægidʒ	n. 行李	[经] 行李
@@ -626,11 +626,11 @@ baggage office	5		n. 行李房
 baggage reclaim	5		行李提取处; 领取行李处
 baggagemaster	10	'bægidʒmɑ:stә	n. 行李管理员
 baggager	10	'bægɪdʒ	n. [主美国英语]行李；(旅行时携带的)皮箱, 手提箱；【军事】(军队的)辎重, 军用行李, 携带的装备
-bagged	8	bægd	a. 松弛下垂的
+bagged	2	bægd	a. 松弛下垂的
 bagger	8	'bægә	n. 装袋工, 装袋机	[化] 装水胎机; 装囊机; 装袋机
 baggie	7	'bæɡɪ	垃圾袋
-baggier	10	ˈbægi:ə	a. 宽松下垂的( baggy的比较级 ); 2。膨胀的
-bagging	9	'bægiŋ	n. 装袋, 制袋材料	[经] 袋装, 包装费
+baggier	5	ˈbægi:ə	a. 宽松下垂的( baggy的比较级 ); 2。膨胀的
+bagging	2	'bægiŋ	n. 装袋, 制袋材料	[经] 袋装, 包装费
 baggy	5	'bægi	a. 袋状的, 松垂的
 bagh	10	bɑ:ɡ	n. （巴基斯坦、印度的）花园；孟加拉虎	n. (Bagh)人名；(阿拉伯、法、德、印)巴格
 baghdad	5	'bægdæd	n. 巴格达
@@ -640,7 +640,7 @@ baghdads	10	'bæɡdæd	巴格达(伊拉克首都) [亦作 Bagdad]
 baghouse	10	'bæɡaʊz	大气污染微粒吸收器, 袋滤室, 集尘袋室
 bagley	9		n. (Bagley)人名；(英)巴格利
 bagman	9	'bægmәn	n. 推销员, 中间人
-bagmen	10	'bæɡmən	n. （政治）资金筹集者( bagman的名词复数 ); 游动商人; 收取贿金[赃款] 的人; 背着行李袋的流浪汉
+bagmen	9	'bæɡmən	n. （政治）资金筹集者( bagman的名词复数 ); 游动商人; 收取贿金[赃款] 的人; 背着行李袋的流浪汉
 bagnall	9		n. (Bagnall)人名；(英)巴格诺尔
 bagnio	10	'bɑ:njәu	n. 意大利(或土耳其)的澡堂, 监狱, 牢狱, 妓院	[医] 浴堂, 浴室
 bagnoire	10	bæn'wɑ:r	[地质]冰冠面伸长盆地
@@ -685,7 +685,7 @@ baikal	9	bai'kɑ:l	n. 贝加尔湖
 bail	4	beil	n. 保释, 拎环, 杓, 栅栏	vt. 保释, 舀水
 bail-out	10	'beil,aut	n. 跳伞；以优先股发给股东作为红利之行为
 bailable	10	'beilәbl	a. 可保释的, 可交保的	[法] 保释的, 可交保的, 可保释的
-bailed	10	beild	v. 保释, 帮助脱离困境( bail的过去式和过去分词 )
+bailed	4	beild	v. 保释, 帮助脱离困境( bail的过去式和过去分词 )
 bailee	9	.bei'li:	n. 受托者	[经] 受寄人, 受托人
 bailer	10	'beilә(r)	n. 舀船舱水的人, 戽斗
 bailers	10	'beilə	n. 水斗；舀船舱水的人	n. (Bailer)人名；(德)拜勒；(英)贝勒
@@ -693,14 +693,14 @@ bailey	4	'beili	n. 城郭, 外栅
 bailey bridge	4		活动便桥
 bailie	9	'beili	n. 高级市政官	[法] 高级市政官
 bailiff	6	'beilif	n. 法警, 郡副司法长官, 乡长	[法] 执达员, 法警, 法庭监守官
-bailiffs	10	ˈbeilifs	n. 法警, 法院执行官( bailiff的复数形式 )
+bailiffs	6	ˈbeilifs	n. 法警, 法院执行官( bailiff的复数形式 )
 bailiwick	8	'beiliwik	n. 市政官的辖区, 范围	[法] 法警的职业, 法警管辖范围
 baillie	7		n. (Baillie)人名；(西)拜利耶；(英)贝利
 bailment	10	'beilmәnt	n. 寄托, 保释	[经] 寄(委)托, 寄托买卖
 bailor	10	'beilә	n. 寄托人	[经] 寄托人, 委托人
 bailout	5	'beilaut	跳伞
 bailouts	10	'beɪlaʊt	n. 紧急救助；跳伞
-bails	10	beilz	n. （法庭命令缴付的）保释金( bail的名词复数 ); 三柱门上的横木	v. 保释, 帮助脱离困境( bail的第三人称单数 )
+bails	4	beilz	n. （法庭命令缴付的）保释金( bail的名词复数 ); 三柱门上的横木	v. 保释, 帮助脱离困境( bail的第三人称单数 )
 bailsman	10	'beilzmәn	n. 保释人	[法] 保释人
 baimiao	10	'bai'miao	白描(中国画技法, 源于古代的“白画”, 用墨线勾描物象, 不着颜色, 也有略施淡墨渲染的, 多用于人物、 花卉画)
 bain	7		n. 贝恩（公司名称）
@@ -708,18 +708,18 @@ bainbridge	8		n. (Bainbridge)人名；(英)班布里奇
 baines	8		贝恩斯（人名）
 baird	7		n. 贝尔德（姓氏, 意为很会唱民谣的人）；贝尔德（美国德克萨斯州的一个城市名）
 bairn	7	bєәn	n. 小孩
-bairns	10	bɛənz	n. 小孩( bairn的复数形式 )
+bairns	7	bɛənz	n. 小孩( bairn的复数形式 )	n. 小孩
 baisa	10	'baɪzə	n. = baiza
 bait	4	beit	n. 饵	vt. 以饵引诱, 欺负	vi. 中途休息
 bait a trap	4		在陷阱里投放诱饵,布设圈套
-bait casting	5	beit ˈkæstɪŋ	（钓完）投饵
+bait casting	4	beit ˈkæstɪŋ	（钓完）投饵
 bait-and-switch	10	beit ænd switʃ	a. <美>玩诱饵调包手法的, 引诱顾客购买高价商品的
 baitandswitch	10	'beitәnd'switʃ	a. (以廉价品招徕,诱使顾客上门后再兜售高价同类商品的)"上钩调包"诱售法的
-baited	8	beɪt	vt. 引诱；在…中放诱饵；折磨	n. 饵；诱饵	vi. 中途休息	n. (Bait)人名；(意)巴伊特
+baited	4	beɪt	vt. 引诱；在…中放诱饵；折磨	n. 饵；诱饵	vi. 中途休息	n. (Bait)人名；(意)巴伊特
 baiter	9		n. bait的变形
 baitfish	10	'beɪtfɪʃ	钓饵鱼
-baiting	9		[医] 喂饵(菌)
-baits	10	beits	n. （钓鱼等用的）饵, 诱饵( bait的名词复数 ); 用作诱饵的人（或物）
+baiting	4		[医] 喂饵(菌)
+baits	4	beits	n. （钓鱼等用的）饵, 诱饵( bait的名词复数 ); 用作诱饵的人（或物）
 baiza	10	'baizә	n. 派沙(阿曼辅币名)
 baize	8	beiz	n. 台面呢(台球用)
 baja	9		n. 巴哈（人名）；包姚（匈牙利城市）
@@ -729,9 +729,9 @@ bake	3	beik	vt. 烘焙, 烤	vi. 烤面包	n. 烘焙, 烤
 bake sale	3		烤饼义卖（为学校和慈善事业等募集基金）
 bake-off	10	'beik,ɔf	n. 食品烘烤比赛
 bakeapple	10	'beik,æpl	n. <加拿大>云莓干,云莓(植物云莓的浆果)
-baked	5	'beikid	a. 烘焙的；烤的
-baked goods	5		焙烤食品
-baked potato	5	beɪkt pəˈteitəu	（带皮）烤土豆
+baked	3	'beikid	a. 烘焙的；烤的
+baked goods	3		焙烤食品
+baked potato	3	beɪkt pəˈteitəu	（带皮）烤土豆
 bakehead	10	'beikhed	[俚]火车司炉
 bakehouse	10	'beikhajs	n. 面包点, 面包烘房	[机] 面包铺, 面包烘房
 bakelite	9	'beikәlait	n. 酚醛塑料, 胶木	[化] 酚醛树脂; 胶木
@@ -740,23 +740,23 @@ bakeoff	10	'beik,ɔf	n. 【商标】食品烘烤技术比赛[参较 cookoff]
 baker	3	'beikә	n. 面包师	[医] 烤箱(骨科用)
 baker lake	3		n. 贝克湖
 baker's dozen	3	ˈbeɪkəz	n. 十三
-bakeries	10	ˈbeɪkəri:z	n. 面包房, 面包店( bakery的复数形式 ); 烘烤食品（面包、糕点等的总称）
-bakers	10	ˈbeɪkəz	n. 面包师( baker的复数形式 ); 面包店; 面包店店主; 十三
+bakeries	5	ˈbeɪkəri:z	n. 面包房, 面包店( bakery的复数形式 ); 烘烤食品（面包、糕点等的总称）
+bakers	3	ˈbeɪkəz	n. 面包师( baker的复数形式 ); 面包店; 面包店店主; 十三
 bakers-field	10	'beikəz,fi:ld	n. 贝克尔斯菲市（美国加利福尼亚州中南部城市）
 bakersfield	10	'beikəz,fi:ld	n. 贝克尔斯菲市（美国加利福尼亚州中南部城市）
 bakery	5	'beikәri	n. 面包店
-bakes	10	beiks	v. 烤( bake的第三人称单数 ); 烘焙; （将某物）烤硬; （变得）灼热
+bakes	3	beiks	v. 烤( bake的第三人称单数 ); 烘焙; （将某物）烤硬; （变得）灼热
 bakeshop	9	'beikʃɔp	n. 面包点, 面包烘房	[机] 面包铺, 面包烘房
 bakeware	10	ˊbeikwєә	n. 烘焙用具
 bakewell	8	'beikwel	n. 贝克韦尔（姓氏, 特指男演员威廉·贝克韦尔）；贝克韦尔镇（英国地名）
 bakhtin	8		巴赫金（苏联文学理论家、批评家）
 bakie	10	'beiki	中间包, 中间罐, 中间浇口盘
-baking	4	'beikiŋ	n. 烘焙, 一次烘焙的量	[机] 烘, 焙, 烤干
-baking chocolate	4	ˈbeikiŋ ˈtʃɔkəlit	可可浆
-baking flour	4		= self-raising flour
-baking hot	4		炙热的
-baking sheet	4	ˈbeikiŋ ʃi:t	n. （烘）烤盘
-baking tray	4	ˈbeikiŋ trei	n. 焙烤浅盘
+baking	3	'beikiŋ	n. 烘焙, 一次烘焙的量	[机] 烘, 焙, 烤干
+baking chocolate	3	ˈbeikiŋ ˈtʃɔkəlit	可可浆
+baking flour	3		= self-raising flour
+baking hot	3		炙热的
+baking sheet	3	ˈbeikiŋ ʃi:t	n. （烘）烤盘
+baking tray	3	ˈbeikiŋ trei	n. 焙烤浅盘
 bakisum	10	'bækisәm	巴基森绸
 bakker	9		n. (Bakker)人名；(英、德、芬、荷)巴克
 bakkie	10	'bɑ: ki:	n. ( 南非农民等使用的) 小型厢式轻便货车
@@ -770,7 +770,7 @@ bal	9		[计] 转移与连接, 基本汇编语言	[化] 2,3-二巯丙醇; 2,3-二
 bala	8		n. 巴拉（姓氏）
 balaam	10	'beilæm	n. 巴兰(<<圣经>>中的先知), 补白
 balaclava	7	bælә'klɑ:vә	n. 巴拉克拉法帽
-balaclavas	10	bæləˈklɑ:vəz	n. 巴拉克拉法帽( balaclava的复数形式 )
+balaclavas	7	bæləˈklɑ:vəz	n. 巴拉克拉法帽( balaclava的复数形式 )
 balalaika	9	.bælә'laikә	n. 俄罗斯三角琴
 balance	2	'bælәns	n. 平衡, 差额	vi. 平衡, 相等	vt. 称, 权衡, 比较, 使平衡, 结算, 抵消
 balance of nature	2		生态平衡
@@ -780,16 +780,16 @@ balance out	2	ˈbæləns aut	相抵，平衡
 balance sheet	2		资产负债表	[经] 资产负债表
 balance the budget	2		平衡收支预算
 balanceable	10	'bælənseɪbl	a. 平衡的
-balanced	4	'bælәnst	a. 公平的, 平衡的	[计] 平衡的, 对称的, 均衡的
-balanced sheet	4		资产负债表
+balanced	2	'bælәnst	a. 公平的, 平衡的	[计] 平衡的, 对称的, 均衡的
+balanced sheet	2		资产负债表
 balancer	8	'bælәnsә	n. 起平衡作用的人, 平衡器, 走钢丝者	[化] 平衡器; 均衡器
-balances	10	ˈbælənsiz	n. 平衡( balance的名词复数 ); 天平; 平衡力; （酿酒配料的）均衡	v. （使）平衡( balance的第三人称单数 ); （使）均衡; （使）相抵; 权衡
+balances	2	ˈbælənsiz	n. 平衡( balance的名词复数 ); 天平; 平衡力; （酿酒配料的）均衡	v. （使）平衡( balance的第三人称单数 ); （使）均衡; （使）相抵; 权衡
 balanchine	8	ˈbælənˌtʃi:n	巴兰钦
-balancing	6	'bælәnsiŋ	[计] 平衡, 均衡, 结算	[经] 平衡, 结出余额
+balancing	2	'bælәnsiŋ	[计] 平衡, 均衡, 结算	[经] 平衡, 结出余额
 balanoid	10	'bælənɔɪd	a. 橡实形的
 balanoposthitis	10	,bælәnәupɔs'θaitis	阴茎头包皮炎
 balanus	10	'bælәnәs	阴茎, 龟头
-balas	10	'bælәs	n. 玫红尖晶石
+balas	8	'bælәs	n. 玫红尖晶石
 balata	10	'bælәtә	n. 巴拉塔树胶	[化] 巴拉塔树胶
 balatik	10	bɑ:'lɑ:tik	n. (菲律宾使用的)捕兽机[源自当地土著语]
 balatte	10	bә'læt	石灰石板
@@ -799,20 +799,20 @@ balchanolide	10	bæl'kænәlaid	布加内酯
 balcombe	8		n. (Balcombe)人名；(英)巴尔科姆
 balcon	8		[人名] 鲍尔肯
 balconet	10	bælkә'net	n. 似阳台的窗外栏杆
-balconied	10	'bælkәnid	a. 有阳台的
-balconies	10	ˈbælkəniz	n. 阳台( balcony的名词复数 ); （电影院等的）楼厅, 楼座
+balconied	4	'bælkәnid	a. 有阳台的
+balconies	4	ˈbælkəniz	n. 阳台( balcony的名词复数 ); （电影院等的）楼厅, 楼座
 balcony	4	'bælkәni	n. 阳台, 戏院楼厅
 bald	4	bɒ:ld	a. 秃头的, 光秃的, 单调的, 赤裸的	vi. 变秃
 bald eagle	4		秃鹰,白头鹰
 bald-faced	10	'bɔ:ldfeist	a. 脸白的, 脸上有白斑的, 无掩饰的
 baldachin	10	'bɒ:ldәkin	n. 宝大锦, 织锦, 华盖
-balder	10	'bɔ:ldə	a. 秃头的( bald的比较级 ); 明显的; 简单的; 赤裸裸的
+balder	4	'bɔ:ldə	a. 秃头的( bald的比较级 ); 明显的; 简单的; 赤裸裸的
 balderdash	9	'bɒ:ldәdæʃ	n. 胡言乱语
 baldhead	10	'bɒ:ldhed	n. 秃头的人, 秃头鸽
 baldheaded	10	'bɔ:ld'hedid	a. 秃头的	n. 秃头的人,头顶有白毛的鸟
 baldicoot	10	'bɔ:ldiku:t	n. 秃头之人, 和尚
 baldie	10	'bɔ:ldi	波的舟
-balding	6	'bɔ:ldiŋ	a. 变秃的
+balding	4	'bɔ:ldiŋ	a. 变秃的
 baldinger	10	'bɔːldɪŋ	adj. 变秃的，(头)光秃秃的，在脱发的
 baldish	10	'bɔ:ldiʃ	a. 秃头的, 无草木的
 baldly	8	'bɒ:ldli	adv. 率直地, 露骨地, 无掩饰地
@@ -831,7 +831,7 @@ baldwins	10	'bɔ:ldwin	n. 鲍尔温苹果；鲍尔温（姓氏）
 baldy	8	'bɔ:ldi	n. 秃子	n. (Baldy)人名；(法)巴尔迪	a. 秃的；秃顶的
 bale	6	beil	n. 包, 捆, 货物, 灾难	vt. 打包, 捆包
 balearic	9	,bæli'ærik	n. 巴利阿里群岛；巴利阿里迪斯科（迪斯科乐曲）
-baled	9	beɪl	vt. 将某物打成包或包装成捆	n. 大包, 大捆；货物	n. (Bale)人名；(斐)姆巴莱；(塞)巴莱；(英)贝尔
+baled	6	beɪl	vt. 将某物打成包或包装成捆	n. 大包, 大捆；货物	n. (Bale)人名；(斐)姆巴莱；(塞)巴莱；(英)贝尔
 baleen	9	bә'li:n	n. 鲸须
 balefire	10	'beil.faiә	n. 野外大火, 烽火, 焚化尸体的火
 baleful	7	'beilful	a. 有害的, 恶意的
@@ -839,14 +839,14 @@ balefully	8	'beilfuli	adv. 有害地；灾难地
 balefulness	10	'beifulnis	n. 灾难, 有害
 balenciaga	10	bə,lensi:'a:gə	n. 巴黎世家
 baler	9	'beilә	[化] 打包机
-bales	10	beɪlz	n. （货物）包, 捆( bale的名词复数 )	v. 将某物打成包或包装成捆( bale的第三人称单数 )
+bales	6	beɪlz	n. （货物）包, 捆( bale的名词复数 )	v. 将某物打成包或包装成捆( bale的第三人称单数 )
 balestra	10	bә'lestrә	击剑时冲刺后朝对方的一跃
 balfour	7	'bælfuә	巴尔弗
 balham	9		n. (Balham)人名；(法)巴朗
 bali	7	'bɑ:li	n. 巴厘岛
 balibuntal	10	,bæli'bʌntәl	n. 一种棕榈纤维, 棕榈纤维女帽
 balinese	8	bɑ:li'ni:z	a. 巴厘岛的, 巴厘语的	n. 巴厘语
-baling	9	'beiliŋ	[机] 包装, 打包
+baling	6	'beiliŋ	[机] 包装, 打包
 balinger	10	'beiliŋ	vt. bale的变形	n. 【土木工程】废渣压块法
 balis	10	'bɑ:li	n. （印度尼西亚）巴厘岛
 balistraria	10	,bælә'streәriә	n. (欧洲世纪城堡墙上的)十字形弓箭口
@@ -855,11 +855,11 @@ balkan	6	'bɒ:lkәn	a. 巴尔干的
 balkanization	8	.bɒ:lkәnai'zeiʃәn	n. 分割成小国, 割据
 balkanized	9	'bɔ:lkənaiz	vt. 使分裂成若干对立的小国；使割据	vi. 分割成小国；割据
 balkans	7	'bɔ:lkənz	n. 巴尔干半岛各国；巴尔干半岛地区
-balked	10	'bɔ:kt	v. 畏缩不前, 犹豫( balk的过去式和过去分词 ); （指马）不肯跑
+balked	5	'bɔ:kt	v. 畏缩不前, 犹豫( balk的过去式和过去分词 ); （指马）不肯跑
 balkier	10	ˊbɒːkiә	固执的,不听人言的(比较级)
 balkiest	10	ˊbɒːkist	固执的,不听人言的(最高级)
 balkline	10	'bɔ:klaɪn	田径赛中的起跑线, 运动员脚踏上线（即犯规的线）
-balks	10	'bɔ:ks	v. 畏缩不前, 犹豫( balk的第三人称单数 ); （指马）不肯跑
+balks	5	'bɔ:ks	v. 畏缩不前, 犹豫( balk的第三人称单数 ); （指马）不肯跑
 balkstone	10	'bɔ:lkstәun	含杂质的层状灰岩
 balky	8	'bɒ:ki	a. 停蹄不前的
 ball	1	bɒ:l	n. 球, 舞会, 球状物	v. 捏成球形
@@ -868,7 +868,7 @@ ball and socket	4		n. 球窝
 ball boy	1	bɔ:l bɔi	n. （给打网球的人捡球的）球童
 ball club	1		(职业或业余的)正式棒球队，足球队，橄榄球队，篮球队
 ball field	1		球场
-ball firing	4		n. 实弹射击
+ball firing	1		n. 实弹射击
 ball game	1	bɔ:l ɡeim	n. 球类运动; 棒球; 情况; 局面
 ball girl	1	bɔ:l ɡə:l	n. （给打网球的人捡球的）女球童
 ball gown	4	bɔ:l ɡaun	n. 舞会袍
@@ -893,22 +893,22 @@ balladist	10	'bælәdist	n. 民谣的作者, 唱民谣的人
 balladmonger	10	'bælәd.mʌŋgә	n. 诗歌贩子, 劣等诗人
 balladromic	10	,bælә'drɔmik	(火箭, 导弹的)准确飞向目标的
 balladry	10	'bælәdri	n. 民谣
-ballads	10	'bælədz	n. 民歌, 民谣, 特别指叙述故事的歌( ballad的复数形式 ); 讴
+ballads	5	'bælədz	n. 民歌, 民谣, 特别指叙述故事的歌( ballad的复数形式 ); 讴
 ballantyne	8		n. (Ballantyne)人名；(英、西)巴兰坦
 ballard	8		n. 加拿大巴拉德公司；巴拉德（男子名）
 ballas	10	'bælәs	半刚石(工业用金刚石), 玫红尖晶石
 ballast	6	'bælәst	n. 压载物, 压舱物	[经] 底货, 压舱货
 ballastage	10	'bæləsteɪdʒ	压舱费
-ballasted	10	ˈbæləstid	v. 给某物装上压舱物( ballast的过去式和过去分词 )
-ballasting	10	'bælәstiŋ	n. 压舱材料, 道碴材料
-ballasts	10	ˈbæləsts	n. （保持船身稳定的）压舱物( ballast的名词复数 ); 镇定物; 安定; 压舱材料
+ballasted	6	ˈbæləstid	v. 给某物装上压舱物( ballast的过去式和过去分词 )
+ballasting	6	'bælәstiŋ	n. 压舱材料, 道碴材料
+ballasts	6	ˈbæləsts	n. （保持船身稳定的）压舱物( ballast的名词复数 ); 镇定物; 安定; 压舱材料
 ballater	8	bə'lɑ:tei	n. ballata的变形
 ballcarrier	9	'bɔ:l,kæriә(r)	n. [橄]带球进攻的球员
 ballcarriers	10	'bɔ:l,kæriə	n. 【橄榄球】带球(进攻)的球员
-balled	9		球
+balled	1		球
 baller	10	'bɔ:lә	n. 切边卷取机, 面团揉圆机；搓球机
 ballerina	6	.bælә'ri:nә	n. 芭蕾舞女演员
-ballerinas	10	ˌbæləˈri:nəz	n. （意大利语）芭蕾舞女演员（尤指演主角的）( ballerina的复数形式 )
+ballerinas	6	ˌbæləˈri:nəz	n. （意大利语）芭蕾舞女演员（尤指演主角的）( ballerina的复数形式 )
 ballerine	10	bælәˊriːn	n. 芭蕾舞女
 ballesteros	7		n. (Ballesteros)人名；(西)巴列斯特罗斯
 ballet	4	'bælei	n. 芭蕾舞
@@ -923,7 +923,7 @@ balleting	10	'bæleitiŋ	[力]颠簸运动
 balletomane	10	bæ'letәmein	n. 芭蕾舞迷
 balletomanes	10	'bælɪtəʊ,meɪn	n. 芭蕾舞迷
 balletomania	10	bæ,letә'meinjә	n. 芭蕾舞热狂
-ballets	10	ˈbæleiz	n. 芭蕾舞( ballet的复数形式 ); 芭蕾舞剧; 芭蕾舞团
+ballets	4	ˈbæleiz	n. 芭蕾舞( ballet的复数形式 ); 芭蕾舞剧; 芭蕾舞团
 ballgame	7		n. （美）棒球运动
 ballgames	10	'bɔ:lgeim	n. （美）棒球运动
 ballgown	9	'bɔːlgaʊn	n. 长舞服；长舞裙；女夜礼服；舞会礼服
@@ -935,7 +935,7 @@ ballista	9	bә'listә	n. 发射石块的古代武器
 ballistic	5	bә'listik	a. 弹道的	[医] 射击的, 冲击的
 ballistically	9	bə'listikli	adv. 弹道学地；发射地
 ballistician	10	,bælis'tiʃәn	n. 弹道学家
-ballistics	7	bә'listiks	n. 弹道学, 发射学	[化] 弹道学
+ballistics	5	bә'listiks	n. 弹道学, 发射学	[化] 弹道学
 ballistite	10	'bælistait	n. 无烟火药	[化] 弹道炸药; 波里斯太特(硝棉、硝酸甘油炸药)
 ballistophobia	10	bә,listә'fәubiә	飞弹恐怖, 导弹恐怖
 ballistospore	10	bә'listә,spɔ:	掷孢子
@@ -958,9 +958,9 @@ balloon whisk	4		气球形手动搅拌器, 打蛋器（用弧状细金属丝制�
 ballooner	10	bә'lu:nә	n. 气球驾驶者；三角帆
 ballooners	10	bə'lu:nə	n. 气球驾驶者；三角帆
 balloonfish	10	bә'lu:nfiʃ	n. 河豚
-ballooning	8	bә'lu:niŋ	[医] 气胀术
+ballooning	4	bә'lu:niŋ	[医] 气胀术
 balloonist	8	bә'lu:nist	n. 驾驶/操纵气球的人
-balloons	10	bəˈlu:nz	n. 气球( balloon的名词复数 ); 热气球
+balloons	4	bəˈlu:nz	n. 气球( balloon的名词复数 ); 热气球
 ballospore	10	'bælәspɔ:	掷子囊孢子
 ballot	3	'bælәt	n. 投票, 投票用纸, 抽签	vi. 投票, 抽签	vt. 投票选出, 拉选票
 ballot box	3		投票箱	[法] 投票箱
@@ -970,16 +970,16 @@ ballotage	10	'bælәtɑ:ʒ	n. 决选投票	[法] 决选投票
 balloted	10	ˈbælətid	v. （使）投票表决( ballot的过去式和过去分词 )
 ballotin	10	'bælətin	n. 小包(装)(尤指小包进口高档巧克力)
 balloting	7		投票（ballot的现在分词）
-ballots	10	ˈbæləts	n. 投票表决( ballot的名词复数 ); 选举; 选票; 投票总数	v. （使）投票表决( ballot的第三人称单数 )
+ballots	3	ˈbæləts	n. 投票表决( ballot的名词复数 ); 选举; 选票; 投票总数	v. （使）投票表决( ballot的第三人称单数 )
 ballottement	10	bә'lɒtmәnt	n. 冲击触诊法	[医] 冲击触诊[法]
 ballpark	5	'bɔl.pɑ:k	n. （美）棒球场；活动领域；可变通范围
 ballparks	10	'bɔːlpɑːk	n. （美）棒球场；活动领域；可变通范围	adj. 大约的
 ballplayer	6	'bɔ:l,pleiә(r)	n. 棒球手
 ballpoint	8		n. 圆珠笔
-ballpoints	10	ˈbɔ:lˌpɔɪnts	n. （笔的）圆珠笔( ballpoint的复数形式 )
+ballpoints	8	ˈbɔ:lˌpɔɪnts	n. （笔的）圆珠笔( ballpoint的复数形式 )
 ballproof	10	'bɒ:lpru:f	a. 子弹打不穿的, 防弹的
 ballroom	5	'bɒ:lrum	n. 舞厅, 跳舞场
-ballrooms	10	ˈbɔ:lˌru:mz	n. 舞厅( ballroom的复数形式 )
+ballrooms	5	ˈbɔ:lˌru:mz	n. 舞厅( ballroom的复数形式 )	n. 舞厅, 跳舞场
 balls-up	10	'bɔ:lzʌp	n. 混乱, 一团糟
 ballscrew	10	'bɔ:lskru:	滚珠丝杠
 ballsiness	10	'bɔ:lsinis	n. [美国俚语、粗俗语]胆量, 勇气[亦作 balliness]
@@ -992,8 +992,8 @@ bally	9	'bæli	a. 非常, 极	adv. 非常地, 极
 ballyhack	10	'bælihæk	n. 毁灭, 地狱
 ballyhoo	9	.bæli'hu:	n. 大肆宣传, 大吹大擂, 喧噪	v. 大肆宣传, 大吹大擂
 ballyhooed	8	,bæli'hu:d	a. 大肆宣传的；哗众取宠的
-ballyhooing	10	ˈbæli:ˌhu:ɪŋ	v. （为…）大吹大擂( ballyhoo的现在分词 )
-ballyhoos	10	ˈbæli:ˌhu:z	n. 呐喊( ballyhoo的名词复数 ); 喧闹; 大吹大擂; 假大空的宣传	v. （为…）大吹大擂( ballyhoo的第三人称单数 )
+ballyhooing	9	ˈbæli:ˌhu:ɪŋ	v. （为…）大吹大擂( ballyhoo的现在分词 )
+ballyhoos	9	ˈbæli:ˌhu:z	n. 呐喊( ballyhoo的名词复数 ); 喧闹; 大吹大擂; 假大空的宣传	v. （为…）大吹大擂( ballyhoo的第三人称单数 )
 ballymena	7	,bæli'mi:nə	n. 巴利米纳（北爱尔兰城市）
 ballymoney	8		n. 巴利马尼区
 ballyrag	10	'bæliræ^	v. 恫吓, 欺负
@@ -1004,7 +1004,7 @@ balmacaan	10	,bælmә'kɑ:n	n. 宽身连肩袖大衣
 balmain	9		n. 巴尔曼（姓氏）
 balminess	10	'bɑ:minis	n. 芳香, 爽快
 balmoral	7	bæl'mɔrәl	n. 斜纹呢衬裙, 一种镶花边的鞋
-balms	10	bɑ:mz	n. （治愈或镇痛用的）香脂( balm的复数形式 ); 香膏; 镇痛软膏; 安慰（物）
+balms	6	bɑ:mz	n. （治愈或镇痛用的）香脂( balm的复数形式 ); 香膏; 镇痛软膏; 安慰（物）
 balmusette	10	'bɑ:lmju:'zet	<法>(用手风琴乐队伴奏的)大众化舞厅
 balmy	7	'bɑ:mi	a. 芳香的, 温和的, 止痛的	[化] 香脂气味的
 balneal	10	'bælniәl	a. 沐浴的
@@ -1038,7 +1038,7 @@ baluchistan	9	bə'lu:tʃistɑ:n; -stæn	n. 俾路支
 baluchithere	10	bә'lu:tʃiθiә(r)	n. [古生]俾路支兽(一种已绝种的古代巨兽)
 baluster	8	'bælәstә	n. 栏杆的支柱, 栏杆
 balustrade	7	.bælә'streid	n. 栏杆
-balustrades	10	ˈbæləˌstreɪdz	n. （阳台的）栏杆, 扶手( balustrade的复数形式 )
+balustrades	7	ˈbæləˌstreɪdz	n. （阳台的）栏杆, 扶手( balustrade的复数形式 )
 balzac	9	'bælzæk	n. 巴尔扎克(法国小说家)
 bam	9	bæm	n. 欺骗, 哄骗	vt. 欺骗, 哄骗	[计] 基本存取方法, 基本运算模块, 字块分配映象
 bamber	9		n. (Bamber)人名；(德)班贝尔
@@ -1047,12 +1047,12 @@ bambi	8		n. 小鹿斑比（动画片名）
 bambini	10	bæm'bi:ni:	n. 纯真传说（服装品牌名）
 bambino	10	bæm'bi:nәu	n. 小孩, 婴孩
 bamboo	5	bæm'bu:	n. 竹子	[医] 竹类
-bamboos	10	bæmˈbu:z	n. 竹, 竹竿( bamboo的复数形式 )
+bamboos	5	bæmˈbu:z	n. 竹, 竹竿( bamboo的复数形式 )	n. 竹子	[医] 竹类
 bamboozle	8	bæm'bu:zl	vt. 欺骗, 迷惑
-bamboozled	9		vt. 迷惑；愚弄（bamboozle过去式）
+bamboozled	8		vt. 迷惑；愚弄（bamboozle过去式）
 bamboozlement	10	bæmˊbuːzlmәnt	n. 欺骗;哄骗
-bamboozles	10	bæmˈbu:zəlz	v. <口>欺骗, 使迷惑( bamboozle的第三人称单数 )
-bamboozling	10	bæmˈbu:zəlɪŋ	v. <口>欺骗, 使迷惑( bamboozle的现在分词 )
+bamboozles	8	bæmˈbu:zəlz	v. <口>欺骗, 使迷惑( bamboozle的第三人称单数 )
+bamboozling	8	bæmˈbu:zəlɪŋ	v. <口>欺骗, 使迷惑( bamboozle的现在分词 )
 bamford	8		n. (Bamford)人名；(英、德、芬)班福德
 bampton	9		班普顿
 ban	3	bæn	n. 禁令	vt. 禁止, 取缔
@@ -1075,7 +1075,7 @@ banana seat	4		自行车后面的轻便车座
 banana skin	4	bəˈnɑ:nə skin	n. 香蕉皮; <英><非正>很可能引起麻烦或使人出洋相的事件或情景
 banana split	4	bəˈnɑ:nə split	n. 香蕉半剖条
 bananalander	10	bә'nɑ:nә,lændә(r)	n. <澳口>香蕉乡人( 指澳大利亚东北部昆士兰州人)
-bananas	10	bә'nɑ:nәs	n. 香蕉（banana的复数形式）
+bananas	4	bә'nɑ:nәs	n. 香蕉（banana的复数形式）	n. 香蕉
 bananina	10	bә'nɑ:ninә	香蕉粉
 banatite	10	'bænәtait	正辉英闪长岩
 banausic	10	bә'nɔ:sik	a. 实用的,物质的, 机械式的
@@ -1101,17 +1101,17 @@ band with	2		和…联合
 band-aid	10	'bændeid	a. 补缀的, 权宜的
 banda	8	'bɑ:ndә	n. 茅屋；班达（墨西哥舞曲）
 bandage	5	'bændidʒ	n. 绷带	[化] 帘布筒; 实心轮胎; 紧带; 绷带
-bandaged	7	'bændɪdʒ	n. 绷带	vt. 用绷带包扎
-bandages	10	ˈbændidʒz	n. 绷带( bandage的名词复数 )
-bandaging	9		[医] 绷扎, 包扎
+bandaged	5	'bændɪdʒ	n. 绷带	vt. 用绷带包扎
+bandages	5	ˈbændidʒz	n. 绷带( bandage的名词复数 )
+bandaging	5		[医] 绷扎, 包扎
 bandamycin	10	,bændә'maisin	包扎霉素
 bandana	7	bæn'dænә	n. 大手帕（花色丝质的）
 bandanna	7	bæn'dænә	n. 一各印花大手帕
-bandannas	10	bænˈdænəz	n. 印花大手帕( bandanna的复数形式 )
+bandannas	7	bænˈdænəz	n. 印花大手帕( bandanna的复数形式 )
 bandar	9	'bʌndɑ:	[动]印度狭鼻猴
 bandbox	9	'bændbɒks	n. 硬纸盒
 bandeau	9	'bændәu	n. 带子, 束发带, 调节大小的帽衬
-banded	8	'bændid	a. 有带子的
+banded	2	'bændid	a. 有带子的
 bandelet	10	'bændɪlet	n. 围巾; 细带饰
 bandelier	10	ˌbændəˈlɪə	班德利尔，阿道夫·弗兰西斯·阿方斯((1840-1914) 瑞士裔美籍历史学家、探险家、考古学家和人类学家，尤以其在南美洲和中美
 bander	10	bændə	打捆机, 箍工
@@ -1124,9 +1124,9 @@ bandersnatch	10	'bændәsnætʃ	n. 一种想像中的猛兽, 行动粗鲁者
 bandgap	8	'bændgæp	n. [物]能带隙
 bandh	10	bɑ:nd	n. 停职, 停止工作
 bandicoot	10	'bændiku:t	n. 袋狸	[医] 袋狸
-bandied	10	ˈbændid	v. 吵嘴, 顶嘴( bandy的过去式和过去分词 ); 传播（谣言、消息等）（常为漫不经心地）
+bandied	7	ˈbændid	v. 吵嘴, 顶嘴( bandy的过去式和过去分词 ); 传播（谣言、消息等）（常为漫不经心地）
 bandier	10	ˊbændiә	交换,传布,争吵,膝部向外弯曲的(比较级)
-bandies	10	ˈbændiz	n. 吵嘴, 顶嘴( bandy的名词复数 ); 传播（谣言、消息等）（常为漫不经心地）	v. 吵嘴, 顶嘴( bandy的第三人称单数 ); 传播（谣言、消息等）（常为漫不经心地）
+bandies	7	ˈbændiz	n. 吵嘴, 顶嘴( bandy的名词复数 ); 传播（谣言、消息等）（常为漫不经心地）	v. 吵嘴, 顶嘴( bandy的第三人称单数 ); 传播（谣言、消息等）（常为漫不经心地）
 bandiest	10	ˊbændiist	交换,传布,争吵,膝部向外弯曲的(最高级)
 banding	7	'bændiŋ	[机] 模式带
 bandit	6	'bændit	n. 强盗
@@ -1147,17 +1147,17 @@ bandora	10	bæn'dɔ:; bæn'dɔ:rə	n. [西班牙语] 【乐器】班多拉琴 [�
 bandore	10	bæn'dɔ:, 'bændɔ:	n. 三弦琴
 bandpass	9		[电] 通带
 bandrol	10	'bænd,rəul	n. = banderol
-bands	8	'bændz	n. 法官；乐队
+bands	2	'bændz	n. 法官；乐队
 bandsaw	10	ˈbændsɔ:	n. 带锯, 电动带锯	vt. 用带锯锯
 bandsman	9	'bændzmәn	n. 管乐队队员
-bandsmen	10	'bændzmən	n. 军乐队成员, 铜管乐队队员( bandsman的复数形式 )
+bandsmen	9	'bændzmən	n. 军乐队成员, 铜管乐队队员( bandsman的复数形式 )
 bandstand	7	'bændstænd	n. 音乐台, 乐池
-bandstands	10	ˈbændstændz	n. （有顶盖）室外音乐演奏台( bandstand的复数形式 )
+bandstands	7	ˈbændstændz	n. （有顶盖）室外音乐演奏台( bandstand的复数形式 )
 bandwagon	6	'bænd.wægәn	n. 乐队彩车, 流行
 bandwidth	6	'bændwidθ	n. 频带宽度, 通带宽度	[计] 带宽, 频宽
 bandy	7	'bændi	a. 向外弯曲的	vt. 打来打去, 谈论, 往复投掷
 bandy-legged	10	'bændile^d	a. 两腿向外弯曲的
-bandying	10	ˈbændiŋ	v. 吵嘴, 顶嘴( bandy的现在分词 ); 传播（谣言、消息等）（常为漫不经心地）
+bandying	7	ˈbændiŋ	v. 吵嘴, 顶嘴( bandy的现在分词 ); 传播（谣言、消息等）（常为漫不经心地）
 bane	7	bein	n. 祸根, 毒药, 灭亡的原因, 灭亡	[医] 毒物, 毒, 毒药
 baneberry	10	'beinbәri	n. 类叶升麻属植物, 类叶升麻属植物的浆果
 baneful	9	'beinful	a. 有害的, 致命的
@@ -1179,15 +1179,15 @@ bang-up	10	'bæŋʌp	a. 极好的
 bangalore	9	,bæŋ^ә'lɔ:	n. 炸药桶
 bangboard	10	'bæŋbɔ:d	(收粮食的)边板
 banger	7	'bæŋә	n. 敲打的人, 砰然作响的东西, 香肠, 鞭炮, 旧汽车
-bangers	10	ˈbæŋəz	n. 香肠( banger的复数形式 ); 破旧的汽车; 老爷车; （声音很响的）爆竹
+bangers	7	ˈbæŋəz	n. 香肠( banger的复数形式 ); 破旧的汽车; 老爷车; （声音很响的）爆竹
 banghy	10	'bæŋɡi	n. = bangy
-banging	8	'bæŋiŋ	n. 消音器内爆炸
+banging	4	'bæŋiŋ	n. 消音器内爆炸
 bangkok	5	'bæŋkɒk	n. 曼谷
 bangladesh	5	,bɑ:ŋ^lә'deʃ	n. 孟加拉国	[经] 孟加拉共和国
 bangladeshi	8	-ʃi	n. 孟加拉国人	a. 孟加拉国(人)的
 bangladeshis	9		孟加拉国人, 孟加拉国居民（Bangladeshi的名词复数 ）
 bangle	7	'bæŋgl	n. 手镯, 脚镯
-bangles	10	ˈbæŋɡlz	n. 手镯, 脚镯( bangle的复数形式 )
+bangles	7	ˈbæŋɡlz	n. 手镯, 脚镯( bangle的复数形式 )	n. 手镯, 脚镯
 bango	10	'bæŋ^әu	(=bango reed)东非芦苇, 遮目鱼
 bangor	5	'bæŋɡɔ:	n. 班格尔（北爱尔兰城市名）
 bangtail	10	'bæŋteil	n. <美俚>赛马用的马
@@ -1198,19 +1198,19 @@ bani	10	'bɑ:ni	n. 动员令, 恶骂(ban 的复数)
 bania	10	'bænjә	n. <印英>商人, 零售商
 banis	10	'bɑːnɪ	n. 动员令；恶骂（ban的复数形式）	n. (Bani)人名；(日)番井(姓)；(伊朗、印、意)巴尼；(阿拉伯)贝尼
 banish	5	'bæniʃ	vt. 驱逐, 消除	[法] 驱逐, 流放
-banished	8		v. 驱逐, 流放（banish的过去分词形式）
-banishes	10	ˈbæniʃiz	v. 放逐, 驱逐( banish的第三人称单数 )
-banishing	10	ˈbæniʃɪŋ	v. 放逐, 驱逐( banish的现在分词 )
+banished	5		v. 驱逐, 流放（banish的过去分词形式）	vt. 驱逐, 消除	[法] 驱逐, 流放
+banishes	5	ˈbæniʃiz	v. 放逐, 驱逐( banish的第三人称单数 )
+banishing	5	ˈbæniʃɪŋ	v. 放逐, 驱逐( banish的现在分词 )	vt. 驱逐, 消除	[法] 驱逐, 流放
 banishment	7	'bæniʃmәnt	n. 放逐, 驱逐	[法] 驱逐出境, 放逐, 流利
 banister	7	'bænistә	n. 栏杆的支柱, 楼梯的扶栏
 banistered	10	'bænɪstə	n. 栏杆(小)柱(尤指楼梯边上的细柱)；[常作复数](楼梯、平台、阳台等的)栏杆, 扶手[亦作 bannister]
-banisters	10	'bænɪstəz	n. （楼梯的）栏杆, 扶手( banister的复数形式 ); 槛; 楯; 梐枑
+banisters	7	'bænɪstəz	n. （楼梯的）栏杆, 扶手( banister的复数形式 ); 槛; 楯; 梐枑
 banja	9		n. (Banja)人名；(塞拉)班贾；(塞)巴尼娅 (女名), 巴尼亚
 banjax	10	'bændʒæks	vt.<俚>打,揍, 压倒,胜过
 banjo	7	'bændʒәu	n. 班卓琴
 banjoes	10	ˈbændʒəʊz	n. 班卓琴( banjo的复数形式 )
 banjoist	10	'bændʒәuist	n. 班卓琴师
-banjos	10	ˈbændʒəʊz	n. 班卓琴( banjo的复数形式 )
+banjos	7	ˈbændʒəʊz	n. 班卓琴( banjo的复数形式 )	n. 班卓琴
 banjulele	10	bændʒuˊleili	n. 弦乐器的一种
 bank	1	bæŋk	n. 银行, 堤, 岸	[医] 库
 bank a fire	1		封火,封炉子
@@ -1233,76 +1233,76 @@ bankamericard	10	'bənkə'merikɑ:d	n. 美洲银行信用卡
 bankanweisung	10	:	[德]银行汇票
 bankbook	9	'bæŋkbuk	n. 银行存折
 bankbooks	10	'bæŋk,bʊk	n. 银行存折
-banked	8	bæŋkt	a. 有坡面的；堆积的
+banked	1	bæŋkt	a. 有坡面的；堆积的
 banker	4	'bæŋkә	n. 银行家, 庄家	[经] 银行业者, 银行家
-bankers	10	ˈbæŋkəz	n. 银行家( banker的复数形式 ); 银行主; 银行经理; 庄家
+bankers	4	ˈbæŋkəz	n. 银行家( banker的复数形式 ); 银行主; 银行经理; 庄家
 bankette	10	'bæŋkit	填土
 bankfull	10	ˊbæŋkful	a. 满满的
 bankhead	9		n. 班克赫德（人名）
-banking	3	'bæŋkiŋ	n. 银行业务	[经] 银行业, 银行事务
-banking game	3		赌本游戏
-banking industry	3	ˈbæŋkɪŋ ˈindəstri	银行业
+banking	1	'bæŋkiŋ	n. 银行业务	[经] 银行业, 银行事务
+banking game	1		赌本游戏
+banking industry	1	ˈbæŋkɪŋ ˈindəstri	银行业
 banknote	7	'bæŋknәut	n. 钞票
-banknotes	10	'bæŋknəʊts	n. 钞票, 纸币( banknote的复数形式 )
+banknotes	7	'bæŋknəʊts	n. 钞票, 纸币( banknote的复数形式 )
 bankroll	8	'bæŋkrәul	n. 一卷钞票, 资金	vt. 提供资金
 bankrolled	10	ˈbæŋkrəuld	v. 提供资金( bankroll的过去式和过去分词 )
 bankrolling	10	ˈbæŋkrəulɪŋ	v. 提供资金( bankroll的现在分词 )
-bankrolls	10	ˈbæŋkrəulz	n. 资金( bankroll的名词复数 )	v. 提供资金( bankroll的第三人称单数 )
+bankrolls	8	ˈbæŋkrəulz	n. 资金( bankroll的名词复数 )	v. 提供资金( bankroll的第三人称单数 )
 bankrupt	5	'bæŋkrʌpt	n. 破产者	a. 破产的	vt. 使破产
-bankruptcies	10	ˈbæŋkrʌptsɪz	n. 破产( bankruptcy的名词复数 ); 倒闭; 彻底失败; （名誉等的）完全丧失
+bankruptcies	4	ˈbæŋkrʌptsɪz	n. 破产( bankruptcy的名词复数 ); 倒闭; 彻底失败; （名誉等的）完全丧失
 bankruptcy	4	'bæŋkrәptsi	n. 破产者	[经] 破产, 倒闭
 bankruptcy of reputation	4		声名狼籍,名声扫地
-bankrupted	10	ˈbæŋkrʌptid	v. 使破产, 使枯竭, 使极端贫困( bankrupt的过去式和过去分词 )
-bankrupting	10	ˈbæŋkrʌptɪŋ	v. 使破产, 使枯竭, 使极端贫困( bankrupt的现在分词 )
-bankrupts	10	ˈbæŋkrʌpts	v. 使破产, 使枯竭, 使极端贫困( bankrupt的第三人称单数 )
-banks	5	bæŋks	n. 银行；斜床；岸, 堤（bank的复数形式）
+bankrupted	5	ˈbæŋkrʌptid	v. 使破产, 使枯竭, 使极端贫困( bankrupt的过去式和过去分词 )
+bankrupting	5	ˈbæŋkrʌptɪŋ	v. 使破产, 使枯竭, 使极端贫困( bankrupt的现在分词 )
+bankrupts	5	ˈbæŋkrʌpts	v. 使破产, 使枯竭, 使极端贫困( bankrupt的第三人称单数 )
+banks	1	bæŋks	n. 银行；斜床；岸, 堤（bank的复数形式）	n. 银行, 堤, 岸	[医] 库
 bankside	9		岸边	河岸坡
 banksman	10	'bæŋksmәn	n. 矿坑口的监工
 bankswork	10	,bæŋkswә:k	[采矿]正台阶回采
 bankveld	10	'bæŋkveld	平顶脊地形
 banlieue	10	bɑ:n'ljә	n. 郊区
 bann	9		v. 禁止；咒诅
-banned	6		a. 被禁的
+banned	3		a. 被禁的
 banner	4	'bænә	n. 旗帜	a. 显著的, 特别好的
 banner ad	4	ˈbænə æd	n. 网页上的横幅广告
 banner heading	4		n. 头号标题
 banner headline	4	ˈbænə ˈhedlain	n. 头号大标题
 banner year	4		辉煌的一年
-bannered	10	'bænə	n. 旗帜, 横幅；标语	n. (Banner)人名；(英、德、罗)班纳
+bannered	4	'bænə	n. 旗帜, 横幅；标语	n. (Banner)人名；(英、德、罗)班纳
 banneret	10	,bænә'ret	n. 小旗
 bannerette	10	,bænә'ret	n. 小旗
 bannerline	10	'bænәlain	n. (报纸的)通栏大字标题
 bannerman	10	'bænәmәn	n. 旗手, <美>海军少校
 bannermen	10	ˊbænәmen	n. 八旗子弟
 bannerol	10	'bænәrәul	n. 燕尾旗, 丧旗
-banning	7		[人名] 班宁; [地名] [美国] 班宁
+banning	3		[人名] 班宁; [地名] [美国] 班宁
 bannister	7	'bænistә	n. (=banister)栏干
-bannisters	10	'bænɪstə	n. 栏杆	n. (Bannister)人名；(英)班尼斯特
+bannisters	7	'bænɪstə	n. 栏杆	n. (Bannister)人名；(英)班尼斯特
 bannock	8	'bænәk	n. 燕麦饼
 bannockburn	9	'bænək,bə:n	n. 班诺克本（英国苏格兰中部城镇）
 banns	9	bænz	n. 结婚公告	[法] 结婚仪式预告
 banque	8		n. 麻醉药；宴会; (Banque)人名；(英)班克
 banquet	5	'bæŋkwit	n. 宴会
-banqueted	10	'bæŋkwɪt	n. 宴会, 盛宴；宴请, 款待	vt. 宴请, 设宴款待	vi. 参加宴会	n. (Banquet)人名；(法)邦凯；(西)班克特
+banqueted	5	'bæŋkwɪt	n. 宴会, 盛宴；宴请, 款待	vt. 宴请, 设宴款待	vi. 参加宴会	n. (Banquet)人名；(法)邦凯；(西)班克特
 banqueting	8		设宴
-banquets	10	'bæŋkwɪt	n. 宴会, 盛宴( banquet的名词复数 ); 筵席
+banquets	5	'bæŋkwɪt	n. 宴会, 盛宴( banquet的名词复数 ); 筵席
 banquette	7	bæŋ'ket	n. 射击壕沟, 驾驶后座
 banquetter	10	bæŋ'ket	n. 【军事】(胸墙、壕沟内的)射击踏垛；步行桥, 人行桥
 banquo	9	'bæŋkwәu, 'bæn-	n. 班柯(莎士比亚悲剧《麦克佩斯》中人物, 被麦克佩斯下令杀死,后以鬼魂显灵,使麦克佩斯暴露自己的罪行)
-bans	10	bænz	n. 结婚预告（等于banns）
+bans	3	bænz	n. 结婚预告（等于banns）
 bansalaguin	10	bæn,sælә'^i:n	小叶枪弹木
 banshee	8	bæn'ʃi:	n. （爱尔兰和苏格兰传说中）预告死亡的女妖精
-banshees	10	bænˈʃi:z	n. 女鬼( banshee的复数形式 )
+banshees	8	bænˈʃi:z	n. 女鬼( banshee的复数形式 )	n. （爱尔兰和苏格兰传说中）预告死亡的女妖精
 banshie	10	'bænzhaɪ	n. （爱尔兰民俗中的）女妖精
 bant	10	bænt	vi. 做减肥治疗法	[医] 忌食减瘦
 bantam	8	'bæntәm	n. 矮脚鸡
-bantams	10	ˈbæntəmz	n. 矮脚鸡( bantam的复数形式 ); 矮小而好斗的人
+bantams	8	ˈbæntəmz	n. 矮脚鸡( bantam的复数形式 ); 矮小而好斗的人
 bantamweight	9	'bæntәmweit	n. 最轻量级的拳击选手
 banter	6	'bæntә	n. 戏谑, 嘲弄	v. 戏弄, 开玩笑
-bantered	10	ˈbæntəd	v. 开玩笑, 说笑, 逗乐( banter的过去式和过去分词 ); （善意地）取笑, 逗弄
-bantering	9		a. 开玩笑的
+bantered	6	ˈbæntəd	v. 开玩笑, 说笑, 逗乐( banter的过去式和过去分词 ); （善意地）取笑, 逗弄
+bantering	6		a. 开玩笑的
 banteringly	10	'bæntәriŋli	adv. 嘲弄地, 半开玩笑地, 戏谑地
-banters	10	ˈbæntəz	n. 玩笑, 逗乐( banter的名词复数 )	v. 开玩笑, 说笑, 逗乐( banter的第三人称单数 ); （善意地）取笑, 逗弄
+banters	6	ˈbæntəz	n. 玩笑, 逗乐( banter的名词复数 )	v. 开玩笑, 说笑, 逗乐( banter的第三人称单数 ); （善意地）取笑, 逗弄
 banting	10	'bæntiŋ	n. 班廷式减肥疗法	[医] 忌食减瘦疗法
 bantling	10	'bæntliŋ	n. 婴孩, 小孩
 bantu	9	.bæn'tu:	n. 班图人, 班图语
@@ -1310,29 +1310,29 @@ bantustan	9		班图斯坦
 banty	10	ˈbænti	n. <美><口>矮脚鸡； 矮小而好斗的人	a. 矮的, 小的, 矮小而好斗的
 banxring	10	'bæŋksriŋ	n. 【动物】树鼩(产于东南亚) [亦作 bangsring, tree shrew]
 banyan	8	'bænjәn	n. 印度榕树	[医] 榕树, 孟加拉榕
-banyans	10	'bænjən	n. 菩提树；[林] 印度榕树
+banyans	8	'bænjən	n. 菩提树；[林] 印度榕树
 banzai	9	'bɑ:n'zai	interj. 万岁
 banzaied	10	bæn'zaɪ	[日语]	interj. 万岁!(对天皇的欢呼)；冲啊!杀!(战斗呐喊)	adj. 拼死的，自杀性的；[俚语]吵嚷的，喧闹的
 bao	8	bau	n. 非洲石子游戏棋
 baobab	9	'beiәubæb	n. 猴面包树
 bap	9	bæp	[计] 基本汇编程序
 baptise	7	bæp'taiz	vt. 给...施洗礼, 命名, 使纯化, 洗炼
-baptised	9		vt., vi. baptise的变形
+baptised	7		vt., vi. baptise的变形
 baptism	5	'bæptizm	n. 浸礼, 洗礼
 baptismal	7	bæp'tizmәl	a. 洗礼的
 baptismally	10	bæp'tɪzməlɪ	adv. （尤指教堂中）用作洗礼的地方, 洗礼地, 圣洗地
-baptisms	10	ˈbæpˌtɪzəmz	n. （基督教的）洗礼( baptism的复数形式 ); <喻>洗礼; 初次经历; 火的洗礼
+baptisms	5	ˈbæpˌtɪzəmz	n. （基督教的）洗礼( baptism的复数形式 ); <喻>洗礼; 初次经历; 火的洗礼
 baptist	5	'bæptist	n. 施洗礼者, 浸礼会教友
 baptist church	5		浸礼会
 baptista	10	'bæptistə	n. 巴普蒂斯塔（姓氏或女子名，意思是施洗者）
 baptiste	8		巴普蒂斯特（人名）
 baptistery	9	'bæptistәri	n. 洗礼池, 洗礼用桶
 baptistry	10	'bæptistri	n. 洗礼池
-baptists	10	ˈbæptɪsts	n. 浸礼会教友, 施浸礼者( Baptist的复数形式 ); （圣经）施洗者约翰
+baptists	5	ˈbæptɪsts	n. 浸礼会教友, 施浸礼者( Baptist的复数形式 ); （圣经）施洗者约翰
 baptize	6	bæp'taiz	vt. 施洗礼, 使经受考验, 命名
-baptized	7		a. 受洗礼的	v. 施洗礼；使经受考验；给…名称（baptize的过去分词）
-baptizes	10	bæpˈtaɪziz	n. 给…施洗礼( baptize的名词复数 ); （施洗时）授…以教名; 给…精神上的洗礼; 使经受考验
-baptizing	10	bæpˈtaɪzɪŋ	v. 给…施洗礼( baptize的现在分词 ); （施洗时）授…以教名; 给…精神上的洗礼; 使经受考验
+baptized	6		a. 受洗礼的	v. 施洗礼；使经受考验；给…名称（baptize的过去分词）
+baptizes	6	bæpˈtaɪziz	n. 给…施洗礼( baptize的名词复数 ); （施洗时）授…以教名; 给…精神上的洗礼; 使经受考验
+baptizing	6	bæpˈtaɪzɪŋ	v. 给…施洗礼( baptize的现在分词 ); （施洗时）授…以教名; 给…精神上的洗礼; 使经受考验
 bapu	10	'bɑ:pu	abbr. 嵌段型APU
 bar	1	bɑ:	n. 条, 棒, 酒吧, 栅, 障碍物	vt. 禁止, 阻挡, 妨碍	[计] 棒形图
 bar bit	1	bɑ: bit	小勒衔
@@ -1388,7 +1388,7 @@ barbaric	6	bɑ:'bærik	a. 野蛮的, 粗野的
 barbarisation	10	,bɑ:bərai'zeiʃən; -ri'z-	n. barbarise的变形
 barbarise	10	'bɑ:bәraiz	v. <主英>=barbarize
 barbarism	7	'bɑ:bәrizәm	n. 野蛮, 未开化
-barbarities	10	ˈbɑ:bikju:z	n. 残暴( barbarity的名词复数 ); 暴行; 野蛮; 粗野	v. （通常在户外）在烤架上烧烤( barbecue的第三人称单数 )
+barbarities	8	ˈbɑ:bikju:z	n. 残暴( barbarity的名词复数 ); 暴行; 野蛮; 粗野	v. （通常在户外）在烤架上烧烤( barbecue的第三人称单数 )
 barbarity	8	bɑ:'bæriti	n. 残暴的行为, 残忍, 粗鄙
 barbarization	10	.bɑ:bәrai'zeiʃәn	n. 野蛮化
 barbarize	10	'bɑ:bәraiz	v. 使野蛮
@@ -1404,10 +1404,10 @@ barbator	10	'bɑ:beitә	扩散器
 barbe	10	'bɑ:bi	n. (修女、中世纪妇女用来遮掩颈部的)白麻巾
 barbecue	4	'bɑ:bikju:	n. 烤肉	vt. 烤肉, 烧烤
 barbecue sauce	4	ˈbɑ:bikju: sɔ:s	在全烧（或全烤）时涂抹烤物用的沙司, 烧烤鱼或肉时所用调味液, 烤肉调味酱
-barbecued	7	ˈbɑ:bikju:d	a. 烘烤过的	v. （通常在户外）在烤架上烧烤( barbecue的过去式和过去分词 )
+barbecued	4	ˈbɑ:bikju:d	a. 烘烤过的	v. （通常在户外）在烤架上烧烤( barbecue的过去式和过去分词 )
 barbecuer	10	'bɑ:bɪkju:ər	野餐烤肉的人
-barbecues	10	ˈbɑ:bikju:z	n. （常用于室外的）金属烤架( barbecue的名词复数 ); 烧烤野餐
-barbecuing	10	ˈbɑ:bikju:ɪŋ	v. （通常在户外）在烤架上烧烤( barbecue的现在分词 )
+barbecues	4	ˈbɑ:bikju:z	n. （常用于室外的）金属烤架( barbecue的名词复数 ); 烧烤野餐
+barbecuing	4	ˈbɑ:bikju:ɪŋ	v. （通常在户外）在烤架上烧烤( barbecue的现在分词 )
 barbed	6	bɑ:bd	a. 有倒刺的
 barbed wire	6		[机] 棘铁丝
 barbel	8	'bɑ:bәl	n. 触须
@@ -1419,10 +1419,10 @@ barbequed	10	'bɑːbəkjuː	n., vt., vi. -qued,-quing = barbecue
 barber	5	'bɑ:bә	n. 理发师
 barber-surgeon	10	'bɑ:bә,s\\\\:dʒәn	庸医
 barbera	10	bɑ:'bεərə	n. 巴贝拉（姓氏）
-barbered	10	'bɑːbə	vt. 为…理发；修整	n. 理发师	vi. 当理发师	n. (Barber)人名；(西)巴尔韦尔；(英)巴伯；(罗)巴尔伯
-barbering	10	'bɑ:bәriŋ	(在机床上按靠模加工后进行的)手工修饰工序
+barbered	5	'bɑːbə	vt. 为…理发；修整	n. 理发师	vi. 当理发师	n. (Barber)人名；(西)巴尔韦尔；(英)巴伯；(罗)巴尔伯
+barbering	5	'bɑ:bәriŋ	(在机床上按靠模加工后进行的)手工修饰工序
 barberry	9	'bɑ:bәri	n. 小檗属植物, 小檗属植物的浆果	[医] 刺檗[实]
-barbers	10	ˈbɑ:bəz	n. 理发师( barber的名词复数 ); （男子）理发店
+barbers	5	ˈbɑ:bəz	n. 理发师( barber的名词复数 ); （男子）理发店
 barbershop	7		n. 理发店
 barbershoppers	10	'bɑ:bə,ʃɔpə	n. [美国英语] 【音乐】理发店四重唱成员
 barbertonite	10	'bɑ:bәtәnait	水镁铬矿
@@ -1437,7 +1437,7 @@ barbing	10	'bɑ:biŋ	形成毛刺, 切成倒刺, (针上)开刺
 barbital	10	'bɑ:bitæl	n. 巴比妥	[化] 巴比妥
 barbitone	10	'bɑ:bitәun	n. 巴比妥	[化] 二乙基丙二酰脲; (俗称)巴比通
 barbiturate	8	bɑ:'bitjurәt	n. 巴比土酸盐	[化] 巴比妥类药物
-barbiturates	10	bɑ:'bɪtjʊərɪts	n. 巴比土酸盐, 巴比妥酸盐( barbiturate的复数形式 )
+barbiturates	8	bɑ:'bɪtjʊərɪts	n. 巴比土酸盐, 巴比妥酸盐( barbiturate的复数形式 )
 barbless	9		a. barb的变形
 barbola	10	bɑ:'bәulә	n. 彩色塑料花果装饰
 barbone	10	bɑ:'bәuni	水牛(出血性)败血病, 长须病
@@ -1447,7 +1447,7 @@ barbotine	10	'bɑ:bә,ti:n	n. (涂在陶器表面的)装饰用料浆
 barbour	8		n. 巴伯衫（商标名称）
 barbours	10	'bɑ:bə	n. 巴伯衫（商标名称）
 barbra	8		n. 芭芭拉（人名）	n. (Barbra)人名；(挪)巴尔布拉
-barbs	10	bɑ:bz	n. （箭头、鱼钩等的）倒钩( barb的复数形式 ); 带刺的话; 毕露的锋芒; <植>钩状毛
+barbs	7	bɑ:bz	n. （箭头、鱼钩等的）倒钩( barb的复数形式 ); 带刺的话; 毕露的锋芒; <植>钩状毛
 barbudo	10	bɑ:'bu:dәu	马鲅
 barbula	10	'bɑ:bjulә	(pl. barbulae) 臀侧毛丛(金龟子幼虫)
 barbulation	10	,bɑ:bju'leiʃәn	(鸟)长出小羽枝
@@ -1467,18 +1467,18 @@ barclays	5	ba:'kleiz	n. 巴克莱银行（公司名, 财富500强公司之一, �
 barcode	10	bɑ:'kəʊd	条形码
 bard	6	bɑ:d	n. 吟游诗人, 诗人
 barde	10	bɑ:d	n. 铠甲
-barded	10	bɑːd	n. 吟游诗人	n. (Bard)人名；(瑞典、英)巴德；(法)巴尔；(阿拉伯、德、俄)巴尔德
+barded	6	bɑːd	n. 吟游诗人	n. (Bard)人名；(瑞典、英)巴德；(法)巴尔；(阿拉伯、德、俄)巴尔德
 bardee	10	'bɑ:di	( pl. bardees, -dies)(=bardy) 马甲虫
 barden	9	'bɑ:dәn	高岭土
 bardes	10	bɑ:d	n., vt. = bard
 bardic	9	'bɑ:dɪk	a. 吟游诗人的
 bardiglio	10	bɑ:'di:ljәu	[意]一种用于雕刻的优质大理石(产于意大利), 巴底格里奥岩
-barding	10	'bɑ:diŋ	[常用复]纹章的或铠甲式的马饰
+barding	6	'bɑ:diŋ	[常用复]纹章的或铠甲式的马饰
 bardling	10	'bɑ:dlɪŋ	n. 青年吟游诗人, 末流诗人
 bardolatry	10	bɑ:'dɒlәtri	n. 莎士比亚崇拜
 bardot	8		n. (Bardot)人名；(法)巴多；(匈)鲍尔多特；(德)巴尔多特
 bardraft	10	'bɑ:dræft	拦门沙水深
-bards	10	bɑ:dz	n. 诗人( bard的名词复数 )
+bards	6	bɑ:dz	n. 诗人( bard的名词复数 )
 bare	3	bєә	a. 赤裸的, 缺少的, 无遮蔽的, 坦率的	vt. 使赤裸, 露出
 bare a mystery	3		揭示秘密
 bare bone	3	'bɛə'bəun	n. 准系统；准系统电脑
@@ -1493,7 +1493,7 @@ barebacked	10	'bєәbækt	a. 无鞍的
 barebacking	10	'bεəbækiŋ	n. 不戴套做爱；不戴套性交
 bareboat	10	'beә'bәjt	a. 空船的
 barebones	10	'beә'bәjnz	[复] n.皮包骨的人
-bared	8		n. (Bared)人名；(阿拉伯)巴雷德
+bared	3		n. (Bared)人名；(阿拉伯)巴雷德
 barefaced	9	'bєәfeist	a. 公然的, 无耻的, 无面具的
 barefeet	10	'beəfʊt	adj. 赤脚的	adv. 赤着脚地	n. (Barefoot)人名；(英)贝尔富特
 barefisted	10	'beә,fistid	a. 赤手空拳的	adv. 赤手空拳地
@@ -1508,8 +1508,8 @@ barenboim	10	ˈbærɪnˌbɔɪm	巴伦布瓦姆(人名)
 barenecked	10	b'æeənekt	露着脖子的
 bareness	9	'bєәnis	n. 赤裸, 裸露
 barents	9	'bærәnts	n. 巴伦支海
-barer	10	bɛəə	a. 光秃秃的( bare的比较级 ); （房间、柜子等） 空的; 赤裸的; 刚好够的
-bares	10	bɛəz	v. 使赤裸( bare的第三人称单数 ); 使露出; 揭开; 脱（衣服）
+barer	3	bɛəə	a. 光秃秃的( bare的比较级 ); （房间、柜子等） 空的; 赤裸的; 刚好够的
+bares	3	bɛəz	v. 使赤裸( bare的第三人称单数 ); 使露出; 揭开; 脱（衣服）
 baresark	10	'beәsɑ:k	adv. 不披挂甲胄地
 baresthesia	10	,bæris'θi:ziә	n. 重觉, 压觉
 baresthesiometer	10	,bæris,θi:zi'ɔmitә	压觉计, 压力计
@@ -1518,7 +1518,7 @@ barettite	10	bә'retait	杂水镁蛇纹石
 barf	8	bɑ:f	v. 呕吐
 barfed	10	bɑ:ft	v. 呕吐( barf的过去式和过去分词 )
 barffing	10	'bɑ:fiŋ	蒸汽处理
-barfing	10	bɑ:fɪŋ	v. 呕吐( barf的现在分词 )
+barfing	8	bɑ:fɪŋ	v. 呕吐( barf的现在分词 )	v. 呕吐
 barfly	10	'bɑ:flai	n. 常赴酒吧的人, 酒鬼
 barfs	10	bɑ:fs	v. 呕吐( barf的第三人称单数 )
 bargain	4	'bɑ:gin	n. 交易, 买卖协定, 特价商品	v. 讲价, 交易
@@ -1530,24 +1530,24 @@ bargain out	4		v. 讲价卖掉
 bargain with	4		和…讨价还价
 bargain-basement	10	'bɑ:ɡin,beismənt	a. 极廉价的；很便宜的, 很低廉的; (商品)品质低劣的, 质量极差的；下等的, 劣等的
 bargainbasement	10	bɑ:ɡɪn'beɪsmənt	（设在商店地下室的）廉价部
-bargained	10	ˈbɑ:ɡind	v. 讨价还价, 商谈( bargain的过去式和过去分词 ); 提出条件, 要求得到
+bargained	4	ˈbɑ:ɡind	v. 讨价还价, 商谈( bargain的过去式和过去分词 ); 提出条件, 要求得到
 bargainee	10	bɑ:^i'ni:	n. 买主	[经] 买主
 bargainer	9	'bɑ:ginә	n. 买卖约定者, 交易者	[经] 卖主
-bargainers	10	'ba:ginə	n. 交易者；买卖约定者；讨价还价的人
+bargainers	9	'ba:ginə	n. 交易者；买卖约定者；讨价还价的人
 bargaining	4	'bɑ:giniŋ	n. 讨价还价, 谈判, 交涉	[经] 议价, 讨价还价, 交易
 bargaining chip	4		n. 讨价还价的筹码, 谈判筹码
 bargaining counter	4	ˈbɑ:ɡiniŋ ˈkauntə	n. 特殊的、足以压倒对方的优势
 bargainor	10	'bɑ:ginә	n. 卖方, 出售者	[经] 卖主
 barge	5	bɑ:dʒ	n. 驳船	vt. 用船运输	vi. 蹒跚, 闯入
 bargeboard	10	'bɑ:dʒbɒ:d	n. 山墙封檐板
-barged	10	bɑːdʒ	vi. 蹒跚；闯入	n. 驳船；游艇	vt. 用船运输；蛮不讲理地闯入或打扰某事物	n. (Barge)人名；(英)巴奇；(德)巴格；(西)巴尔赫；(法、葡)巴尔热
+barged	5	bɑːdʒ	vi. 蹒跚；闯入	n. 驳船；游艇	vt. 用船运输；蛮不讲理地闯入或打扰某事物	n. (Barge)人名；(英)巴奇；(德)巴格；(西)巴尔赫；(法、葡)巴尔热
 bargee	9	bɑ:'dʒi	n. 驳船/游艇上的船员
-bargees	10	bɑː'dʒiː	n. 粗鲁无礼之人；驳船船员
+bargees	9	bɑː'dʒiː	n. 粗鲁无礼之人；驳船船员
 bargello	10	bɑ:'dʒelәj	n. 锯齿形针织法[源出意大利佛罗伦萨 Bargello 博物馆收藏的17世纪古椅椅面织绣]
 bargeman	10	'bɑ:dʒmәn	n. 驳船船员, 画舫船夫
 bargemaster	10	'bɑ:dʒ,mɑ:stә(r)	n. 驳船的主人(所有人)
 bargepole	9		驳船钩杆
-barges	10	bɑ:dʒz	n. 驳船( barge的名词复数 )
+barges	5	bɑ:dʒz	n. 驳船( barge的名词复数 )
 bargh	10	bɑ:f	矿山企业
 bargham	10	'bɑ:fәm	[英方]马颈环, 马轭
 barghest	10	'bɑ:^est	n. (英国民间传说中的)犬状妖怪
@@ -1560,7 +1560,7 @@ bariatrician	10	,bæriә'triʃәn	n. 肥胖治疗专家
 bariatrics	10	.bæri'ætriks	n. 肥胖病学
 baric	10	'bærik	a. 含钡的, 钡的, 气压的	[医] 钡的, 含钡的
 barilla	10	bә'rilә	n. 苏打灰	[化] 海草灰苏打; 海草苏打灰
-baring	8	'beәriŋ	[机] 矿层的剥土
+baring	3	'beәriŋ	[机] 矿层的剥土
 barings	10	ba'rɪŋz	截煤粉
 barion	10	'bæriɔn	重子, 激子(激发核子)
 barish	10	'beәriʃ	a. 部分裸露的
@@ -1569,14 +1569,14 @@ barit	10	bә'ri:t	李氏禾
 barite	10	'bєәrait	n. 重晶石	[化] 重晶石
 baritonal	10	,bærɪ'təʊnəl	a. 【音乐】男中音的, 具有男中音歌喉的
 baritone	6	'bæritәun	n. 男中音, 男中音歌手, 低音铜管乐器
-baritones	10	ˈbærɪˌtəʊnz	n. 男中音( baritone的复数形式 ); 上低音部; 上低音乐器
+baritones	6	ˈbærɪˌtəʊnz	n. 男中音( baritone的复数形式 ); 上低音部; 上低音乐器
 baritosis	10	,beәri'tәusis	钡中毒, 钡尘肺
 barium	7	'bєәriәm	n. 钡	[化] 钡Ba
 bark	4	bɑ:k	n. 树皮, 吠声	vi. 吠, 叫骂	vt. 喊出, 剥树皮
 bark away	4		喝走,叫走
 bark beetle	5	bɑ:k ˈbi:tl	n. 树皮甲虫
 bark out	4		v. 大声喊出
-barked	10	bɑ:kt	v. 吠叫( bark的过去式和过去分词 ); 大声喊出; 擦破（或蹭掉）…的皮; 厉声发令
+barked	4	bɑ:kt	v. 吠叫( bark的过去式和过去分词 ); 大声喊出; 擦破（或蹭掉）…的皮; 厉声发令
 barkeep	8	'bɑ:ki:p	n. <美>酒吧间老板, 酒吧间招待
 barkeeper	10	'bɑ:ki:pә	n. 酒吧老板, 酒吧招待
 barkeeps	10	'bɑː,kiːp	n. （美）酒吧间老板；酒吧间招待	vi. （英）开酒吧；在酒吧当侍者
@@ -1587,10 +1587,10 @@ barkevikite	10	'bɑ:kәvikait	棕闪石
 barkey	10	'bɑ:ki	[俗]船
 barkhan	10	bɑ:'kɑ:n	[地质]新月形丘
 barkies	10	'bɑ:kiz	[美口]=talkies
-barking	7	'bɑ:kiŋ	[机] 去皮, 剥皮
+barking	4	'bɑ:kiŋ	[机] 去皮, 剥皮
 barkless	10	'bɑ:klis	a. 无树皮的；无茎皮的；剥去树皮(或茎皮)的
 barkometer	10	bɑ:'kɔmitә	(=tannometer)巴克表, 鞣液比重计
-barks	10	bɑ:ks	v. 吠叫( bark的第三人称单数 ); 大声喊出; 擦破（或蹭掉）…的皮; 厉声发令
+barks	4	bɑ:ks	v. 吠叫( bark的第三人称单数 ); 大声喊出; 擦破（或蹭掉）…的皮; 厉声发令
 barley	5	'bɑ:li	n. 大麦	[医] 大麦
 barley grass	5		大麦草
 barley water	5	ˈbɑ:li ˈwɔ:tə	n. 大麦汤
@@ -1604,13 +1604,13 @@ barling	10	'bɑ:liŋ	脚手杆
 barlow	5	'bɑ:lәu	n. 巴洛刀(一种坚实而廉价的单面小折刀, 亦作 barlow knife)
 barm	10	bɑ:m	n. 酵母	[化] 酵母; 发酵泡沫
 barmaid	7	'bɑ:meid	n. 酒吧女侍, 酒吧女招待
-barmaids	10	ˈbɑ:meidz	n. 酒吧女招待( barmaid的复数形式 )
+barmaids	7	ˈbɑ:meidz	n. 酒吧女招待( barmaid的复数形式 )	n. 酒吧女侍, 酒吧女招待
 barman	5	'bɑ:mәn	n. 酒吧间男招待
 barmaster	10	'bɑ:mɑ:stә	矿长, 矿山经理
 barmatic	10	bɑ:'mætik	棒料自动送料装置
 barmbrack	10	'bɑ:m,bræk	[爱]一种精美的穗醋栗甜点心或穗醋甜饼
 barmecide	10	'bɑ:misaid	n. 答应给人好处而不兑现的人, 口惠而实不至的人	a. 欺骗的, 虚伪的
-barmier	10	ˈbɑ:miə	a. 疯疯癫癫的( barmy的比较级 )
+barmier	7	ˈbɑ:miə	a. 疯疯癫癫的( barmy的比较级 )	a. 发酵的	[机] 酵母的, 泡沫的
 barmkin	10	'bɑ:mkin	n. [古语]；城堡外墙
 barmskin	10	'bɑ:mskin	[英方]皮围裙
 barmy	7	'bɑ:mi	a. 发酵的	[机] 酵母的, 泡沫的
@@ -1625,7 +1625,7 @@ barnabas	8	'bɑ:nəbəs	n. 巴拿巴, 巴纳巴斯；先知
 barnabite	10	'bɑ:nə,bait	n. 【宗教】(罗马天主教)圣保罗教士会会士[亦作 Regular Clerk of St. Paul]
 barnaby	9	'bɑ:nәbi	n. 巴纳比(m.)
 barnacle	7	'bɑ:nәkl	n. 北极雁, 藤壶
-barnacles	10	'bɑ:nәklz	n. 眼镜
+barnacles	7	'bɑ:nәklz	n. 眼镜
 barnard	6	'bɑ:nәd	n. 巴纳德（男子名）
 barnards	10	'bɑ:nəd	巴纳德(男子名)[Bernard的异体]
 barnburner	10	'bɑ:n,bə:nə	n. 破釜沉舟派，极端派(为灭鼠而不惜烧谷仓)，激进派，行为过激的人；[b-][美国方言]木质火柴
@@ -1637,7 +1637,7 @@ barney	6	'bɑ:ni	n. [口]大吵大闹；拉曳器
 barnful	10	'bɑ:nful	一满谷仓
 barnhardtite	10	'bɑ:nhɑ:tait	块黄铜矿
 barnman	10	'bɑ:nmәn	[美]照料奶牛和牛棚并常挤牛奶的人
-barns	10	bɑ:nz	n. 牲口棚( barn的复数形式 ); （公共汽车、卡车等的）车库; 仓房; 简陋的大建筑物
+barns	4	bɑ:nz	n. 牲口棚( barn的复数形式 ); （公共汽车、卡车等的）车库; 仓房; 简陋的大建筑物
 barnsley	5	'bɑ:nzli	巴恩斯利[英国英格兰中北部城市](南约克郡首府)
 barnstable	10	ˈbɑ:nstəbəl	巴恩斯特布（美国马萨诸塞州东南的一个城镇，位于科德角的中部。有许多优良海滩，是旅游胜地。人口30， 898）
 barnstaple	9		n. (Barnstaple)人名；(英)巴恩斯特普尔	巴恩斯特珀尔
@@ -1667,7 +1667,7 @@ barology	10	bә'rɔlәdʒi	n. 重力论, 重力学
 barolos	10	bə'rəuləu	n. (意大利产的)巴罗洛(葡萄)酒
 baroluminescence	10	,bærә,lu:mә'nesәns	高压发光
 barometer	6	bә'rɒmitә	n. 气压计	[化] 气压计
-barometers	10	bə'rɒmɪtəz	n. 气压计, 晴雨表( barometer的复数形式 )
+barometers	6	bə'rɒmɪtəz	n. 气压计, 晴雨表( barometer的复数形式 )
 barometric	8	.bærәu'metrik	a. 气压的	[机] 气压的, 测定气压的
 barometrical	10	,bærәu'metrikәl	a. 气压计的, 测定气压的	[机] 气压的, 测定气压的
 barometrograph	10	,bærә'metrә,^rɑ:f	n. (=barograph)气压记录计
@@ -1685,12 +1685,12 @@ baronetage	10	'bærәnitidʒ	n. 准男爵辈, 准男爵爵位, 准男爵名册
 baronetcy	9	'bærәnitsi	n. 准男爵爵位
 baronetise	10	'bærənitaiz	vt. [主英国英语] ＝baronetize
 baronetize	10	'bærənɪtaɪz	封…为准男爵
-baronets	10	ˈbærənits	n. 准男爵( baronet的复数形式 )
+baronets	7	ˈbærənits	n. 准男爵( baronet的复数形式 )	n. 准男爵
 barong	10	bә'rɔ:ŋ, -'rɔŋ	n. 大而宽的刀(菲律宾土人用)
 baroni	10	bә'rɔni	(=barani)单脚起跳的屈体空翻内转
 baronial	7	bә'rәunjәl	a. 男爵的, 适于男爵身份的, 宏大的
 baronne	10	bɑ:'rɔ:ŋ	<法>n.= baroness
-barons	10	ˈbærənz	n. 男爵( baron的复数形式 ); 巨头; 大王; 大亨
+barons	4	ˈbærənz	n. 男爵( baron的复数形式 ); 巨头; 大王; 大亨
 barony	8	'bærәni	n. 男爵领地, 男爵爵位
 baropacer	10	,bærәu'peisә	血压调节器
 baropathy	10	,bæ'rɔpәθi	气压疾病
@@ -1730,8 +1730,8 @@ barrabora	10	,bærә'bәurә	爱斯基摩人建在地面下的泥土住房
 barracan	10	'bærәkәn	巴拉坎风雨大衣呢(地中海东部沿海地区制)
 barracanite	10	'bærәkә,nait	(=cubanite)方黄铜矿
 barrack	8	'bærәk	n. 兵舍, 军营	vt. 使驻兵营内
-barracked	10	ˈbærəkt	v. 向…提供营房（或棚屋）( barrack的过去式和过去分词 ); 使住入营房（或棚屋）; 大叫; 喝倒彩起哄
-barracking	9	'bærəkiŋ	n. 高喊助威	v. 呐喊助威；住入营房（barrack的现在分词）
+barracked	8	ˈbærəkt	v. 向…提供营房（或棚屋）( barrack的过去式和过去分词 ); 使住入营房（或棚屋）; 大叫; 喝倒彩起哄
+barracking	8	'bærəkiŋ	n. 高喊助威	v. 呐喊助威；住入营房（barrack的现在分词）
 barracks	5		n. 兵营, 营房；简陋的房子；警察所（barrack的复数）
 barracks bag	5	ˈbærəks bæɡ	n. 士兵行军背袋
 barraclough	9		n. (Barraclough)人名；(英)巴勒克拉夫
@@ -1739,11 +1739,11 @@ barracoon	10	.bærә'ku:n	n. 奴隶禁闭营
 barracoons	10	,bærə'kuːn	n. 奴隶禁闭营；奴隶收容所
 barracouta	10	ˌbærəˈku:tə	n. 杖鱼; 小棒面包; 丈鱼
 barracuda	8	,bærә'ku:dә	n. 梭子鱼
-barracudas	10	ˌbærəˈku:dəz	n. 鱼, 梭鱼类( barracuda的复数形式 )
+barracudas	8	ˌbærəˈku:dəz	n. 鱼, 梭鱼类( barracuda的复数形式 )
 barrage	5	'bærɑ:dʒ	n. 弹幕, 掩护炮火	vt. 以密集炮火进攻
-barraged	10	ˈbɑ:rɪdʒd	v. 火力攻击（或阻击）( barrage的过去式和过去分词 ); 以密集火力攻击（或阻击）
-barrages	10	bæ'rɑ:ʒɪz	n. <军>弹幕射击( barrage的名词复数 ); 火力网; 猛烈炮火; 河上的堰坝	v. 火力攻击（或阻击）( barrage的第三人称单数 ); 以密集火力攻击（或阻击）
-barraging	10	ˈbɑ:rɪdʒɪŋ	v. 火力攻击（或阻击）( barrage的现在分词 ); 以密集火力攻击（或阻击）
+barraged	5	ˈbɑ:rɪdʒd	v. 火力攻击（或阻击）( barrage的过去式和过去分词 ); 以密集火力攻击（或阻击）
+barrages	5	bæ'rɑ:ʒɪz	n. <军>弹幕射击( barrage的名词复数 ); 火力网; 猛烈炮火; 河上的堰坝	v. 火力攻击（或阻击）( barrage的第三人称单数 ); 以密集火力攻击（或阻击）
+barraging	5	ˈbɑ:rɪdʒɪŋ	v. 火力攻击（或阻击）( barrage的现在分词 ); 以密集火力攻击（或阻击）
 barranca	10	bә'ræŋkә	n. 峡谷
 barrandite	10	'bærәn,dait	铝红磷铁矿
 barrans	10	'bærәns	小石堆(英国西约克郡)
@@ -1757,14 +1757,14 @@ barratrous	10	'bærәtrәs	a. 教唆诉讼的	[法] 欺诈的, 为非作恶的, 
 barratry	10	'bærәtri	n. 诉讼挑唆	[经] 故意损坏行为, 教唆兴讼
 barratt	8		n. (Barratt)人名；(英)巴勒特；(西)巴拉特
 barre	8	bɑ:r	n. 扶手杠（装在舞蹈演员练功房内墙上）；（箱包的）横档
-barred	7	bɑ:d	a. 上了闩的, 划出线条的, 受阻的, 被禁止的	[计] 遮断式的
+barred	1	bɑ:d	a. 上了闩的, 划出线条的, 受阻的, 被禁止的	[计] 遮断式的
 barrege	10	'bɑ:ridʒ	丝毛纱罗
 barrel	3	'bærәl	n. 桶	vt. 装入桶内
 barrel cuff	4		（男衬衫的）单袖口
 barrel knot	4	ˈbærəl nɔt	桶结
 barrel organ	3		手摇风琴
 barrel race	3		(通常为妇女)绕(3个)桶骑马赛
-barrel racing	5		barrel race的变形
+barrel racing	3		barrel race的变形
 barrel roll	3	ˈbærəl rəul	n. （表演特技飞行中的）滚桶
 barrel vault	5	ˈbærəl vɔ:lt	n. 桶形穹窿
 barrel-chested	10	'bærәl,tʃestid	a. 胸部发达的, 胸围宽大的
@@ -1775,8 +1775,8 @@ barrelful	10	'bærәful	n. 一桶之量；大量
 barrelhead	10	'bærәlhed	n. 桶盖
 barrelhouse	10	'bærәlhajs	n. <美>旧指廉价小酒馆, (一种早期胡敲乱奏的)爵士乐
 barrell	9	'bæril	n. 巴雷尔（姓氏）
-barrelled	10	'bærәld	a. 装了桶的	[机] 装入桶内的
-barrels	10	ˈbærəlz	n. 桶( barrel的名词复数 ); 枪[炮]管; 一桶（的量）; 桶（石油计量单位, 相当于120 到159 升）
+barrelled	3	'bærәld	a. 装了桶的	[机] 装入桶内的
+barrels	3	ˈbærəlz	n. 桶( barrel的名词复数 ); 枪[炮]管; 一桶（的量）; 桶（石油计量单位, 相当于120 到159 升）
 barren	5	'bærәn	a. 不育的, 贫瘠的	n. 荒地
 barrenness	8		n. 贫瘠, 不妊, 不孕, 不生育, 不毛, 荒芜, 思想贫乏, 空洞, 无用, 无聊	[医] 不育症, 不孕症
 barrer	10	'bɑ:rә	在鞋帮需要加固的部分缝上平行线的制鞋工人
@@ -1789,9 +1789,9 @@ barrette	8	bә'ret	n. 条状发夹
 barretts	10	'bærit	巴雷特(男子名) [亦作 Barret]；Elizabeth 巴雷特 (= Browning
 barriada	10	bærә'eidә	城市贫民区(尤指从农村来的贫穷移居者聚居的贫民区)
 barricade	6	.bæri'keid	n. 路障, 障碍	vt. 设路障于, 阻碍
-barricaded	9	,bærɪ'keɪd	n. 街垒；路障；争论之处	vt. 设路障；阻碍
-barricades	10	ˌbæriˈkeidz	n. 路障, 障碍物( barricade的名词复数 )	v. 设路障于, 以障碍物阻塞( barricade的第三人称单数 ); 设路障[防御工事]保卫或固守
-barricading	10	ˌbæriˈkeidɪŋ	v. 设路障于, 以障碍物阻塞( barricade的现在分词 ); 设路障[防御工事]保卫或固守
+barricaded	6	,bærɪ'keɪd	n. 街垒；路障；争论之处	vt. 设路障；阻碍
+barricades	6	ˌbæriˈkeidz	n. 路障, 障碍物( barricade的名词复数 )	v. 设路障于, 以障碍物阻塞( barricade的第三人称单数 ); 设路障[防御工事]保卫或固守
+barricading	6	ˌbæriˈkeidɪŋ	v. 设路障于, 以障碍物阻塞( barricade的现在分词 ); 设路障[防御工事]保卫或固守
 barricado	10	,bærә'keidәu	n. & vt.<古> = barricade
 barricas	10	'bærikәs	[西](=[法]barrique)大酒桶(一桶约等于200barricas250升)
 barrie	7	'bæri	巴里(姓氏, 男子名)
@@ -1801,40 +1801,40 @@ barrier method	3	ˈbæriə ˈmeθəd	柱式开采法
 barrier of speech	3		语言的隔阂
 barrier reef	4	ˈbæriə ri:f	n. 堤礁（珊瑚礁的一种）; 堡礁
 barrier strip	3	ˈbæriə strip	阻挡带
-barriers	10	'bærɪəz	n. 障碍( barrier的复数形式 ); 屏障; 栅栏; 分界线
-barring	6	'bɑ:riŋ	prep. 不包括, 除非
+barriers	3	'bærɪəz	n. 障碍( barrier的复数形式 ); 屏障; 栅栏; 分界线
+barring	1	'bɑ:riŋ	prep. 不包括, 除非
 barringdown	10	'bɑ:riŋ,daun	撬落, 挑顶
 barrington	8		n. (Barrington)人名；(英)巴林顿
 barrio	9	'bɑ:riәu	n. <西> 地方行政区域
 barrios	9	ˈbɑ:riəuz	n. 美国城镇中说西班牙语居民集居的贫民区( barrio的名词复数 )
 barrique	10	'bæri^	200barrique250升左右的法国大酒桶
 barrister	4	'bæristә	n. 出庭律师, 律师	[法] 律师, 专门律师, 大律师
-barristers	10	ˈbærɪstəz	n. （可在高等法院出庭的）大律师, 专门律师( barrister的复数形式 )
+barristers	4	ˈbærɪstəz	n. （可在高等法院出庭的）大律师, 专门律师( barrister的复数形式 )
 barro	8		n. (Barro)人名；(英、法、俄、西、意、布基、基里)巴罗
 barron	7		n. 巴伦周刊（美国专业财经周刊）；巴伦（男子名）
 barroom	7	'bɑ:ru:m	n. 酒吧间
 barrow	6	'bærәu	n. 搬运架, 手推车, 古墓	[机] 矿皮, 弃矿
 barrow-man	10	'bærəʊmən	n. 沿街叫卖之小贩
 barrowman	10	'bærәjmәn	n. 沿街叫卖之小贩
-barrows	10	ˈbærəʊz	n. 独轮车( barrow的复数形式 ); 双轮手推车; 古坟; 阉猪
+barrows	6	ˈbærəʊz	n. 独轮车( barrow的复数形式 ); 双轮手推车; 古坟; 阉猪
 barry	3	'bæri	n. 巴里（男子名）
 barrymore	8	'bærimɔ:	n. 巴里摩尔（姓氏）
 barrymores	10	'bærimɔ:	巴里莫尔(美国戏剧世家)
 barrys	10	'bæri	巴里(男子名)
-bars	10	bɑ:z	n. 马齿龈；（木、金属等的）条；栅栏；酒吧（bar的复数形式）
+bars	1	bɑ:z	n. 马齿龈；（木、金属等的）条；栅栏；酒吧（bar的复数形式）
 barstool	8	'bɑ:stu:l	n. 酒吧高脚凳
 barstools	10	'bɑː,stuːl	n. 酒吧高脚凳
 bart	7	bɑ:t	abbr. 从男爵（Baronet）
 bartacker	10	'bɑ:,tækә	套结缝纫机
 bartend	10	'bɑ:tend	vi.<美口>(尤指从业)当酒吧侍者, 在酒吧掌柜
 bartender	5	'bɑ:.tendә	n. 酒保, 酒吧侍者
-bartenders	10	ˈbɑ:tendəz	n. 酒吧间销售酒精饮料的人, 酒吧间男招待( bartender的复数形式 )
+bartenders	5	ˈbɑ:tendəz	n. 酒吧间销售酒精饮料的人, 酒吧间男招待( bartender的复数形式 )
 bartendress	10	'bɑː,tendres	n. 酒吧间女招待员，酒吧间女侍
 barter	6	'bɑ:tә	n. 物物交换, 实物交易	v. 物物交换, 交换
-bartered	9		v. [贸易] 物物交换（barter的过去式）
+bartered	6		v. [贸易] 物物交换（barter的过去式）	n. 物物交换, 实物交易	v. 物物交换, 交换
 barterers	10	'ba:rtərər	n. 交易商
-bartering	9	ˈbɑ:tərɪŋ	v. 作物物交换, 以货换货( barter的现在分词 )
-barters	10	ˈbɑ:təz	n. 物物交换, 易货( barter的名词复数 )	v. 作物物交换, 以货换货( barter的第三人称单数 )
+bartering	6	ˈbɑ:tərɪŋ	v. 作物物交换, 以货换货( barter的现在分词 )
+barters	6	ˈbɑ:təz	n. 物物交换, 易货( barter的名词复数 )	v. 作物物交换, 以货换货( barter的第三人称单数 )
 barth	7	ba:θ	n. 巴斯（姓氏）；巴斯（德国地名）
 barthes	7		巴尔泰斯（人名）
 barthite	10	'bɑ:θait	砷锌铜矿
@@ -1865,7 +1865,7 @@ barylite	10	'bærәlait	硅钡铍石
 baryodmia	10	,bæri'ɔdmiә	嗅觉迟钝
 baryon	9	'bæriɔn	n. 重子	[化] 重子
 baryonic	10	'bɑ:rjɒnɪk	a. 重子的
-baryons	10	'bærɪɒn	n. [高能] 重子
+baryons	9	'bærɪɒn	n. [高能] 重子
 barysilite	10	,bæri'silait	硅铅矿
 barysphere	10	'bærisfiә	n. 重圈, 地核
 barystrentianite	10	,bæri'strentiәnait	碳酸钡铋矿
@@ -1892,7 +1892,7 @@ basaltic	8	bә'sɒ:ltik	a. 玄武岩的
 basaltiform	10	bə'sɔ:ltɪfɔ:m	a. 状似玄武岩的, 柱石岩状的
 basaltine	10	bә'sɔ:l,tin	玄武岩石
 basaltoid	10	bә'sɔ:tɔid	a. 像玄武岩的
-basalts	10	bæ'sɔ:lts	n. 玄武岩, 黑陶器（似玄武岩的制品）( basalt的复数形式 )
+basalts	7	bæ'sɔ:lts	n. 玄武岩, 黑陶器（似玄武岩的制品）( basalt的复数形式 )
 basan	10	'bæzən	n. 书面羊皮, 栎鞣羊皮革
 basanite	10	'bæsәnait	n. 试金石
 basanitoid	10	bә'sænitɔid	玄武岩类
@@ -1930,8 +1930,8 @@ baseborn	10	'beisbɒ:n	a. 出身微贱的, 私生的
 baseburner	10	'beis,b\\\\:nә(r)	n. 自动添煤之火炉
 basecoat	10	'beis,kəut	n. 最下面的一层
 basecourt	10	'beiskɔ:t	n. (城堡中供仆人住的)外院,(农舍的)后院
-based	5	beist	v. 立基于, 以…为基础（base的过去式和过去分词）
-based on	5		[计] 基准样式
+based	1	beist	v. 立基于, 以…为基础（base的过去式和过去分词）
+based on	1		[计] 基准样式
 basefield	10	ˊbeisfiːld	基域
 basel	8	'bɒzәl	n. 巴塞尔(瑞士城市)
 baselap	10	'beislæp	底超
@@ -1939,32 +1939,32 @@ baselateral	10	'beis,lætәrәl	基侧的
 baseless	8	'beislis	a. 无根据的
 baseline	4	'beislain	n. 基线, 基准	[计] 基线, 基准
 baseliner	10	'beɪslaɪnər	[体]后场球员
-baselines	10	'beɪslaɪnz	n. （网球场的）底线( baseline的复数形式 ); （棒球场的）垒线; 基础; 起点
+baselines	4	'beɪslaɪnz	n. （网球场的）底线( baseline的复数形式 ); （棒球场的）垒线; 基础; 起点
 baseload	10	'beisləud	n. 基本负载，基本荷载
 basely	10	'beisli	adv. 下贱地, 卑鄙地
 baseman	5	'beismәn	n. 守垒员
 basement	3	'beismәnt	n. 地下室, 墙脚	[化] 地下室
 basement membrane	4	ˈbeismənt ˈmemˌbreɪn	基膜, 基底膜
-basements	10	ˈbeismənts	n. 地下室, 地下层( basement的复数形式 )
+basements	3	ˈbeismənts	n. 地下室, 地下层( basement的复数形式 )
 baseness	9	'beisnis	n. 卑鄙, 下贱
 basenjis	10	bə'sendʒi	n. 巴辛吉（一种小猎犬，产于非洲）
 baseplane	10	'beisplein	底平面, 基面, 基准平面
 baseplate	9	'beispleit	n. 底板, 装假牙齿的底板, 支承板	[计] 底权, 基板
 basergin	10	'beisәdʒin	酒石酸麦角新碱
-bases	10	'beisiz	pl. 基础, 军事基地, 主要成分, 根据	[医] 基底, 底
+bases	1	'beisiz	pl. 基础, 军事基地, 主要成分, 根据	[医] 基底, 底
 basetime	10	ˊbeistaim	基时
 basf	9		n. 巴斯夫（德国化学公司名）
 bash	5	bæʃ	v. 猛击, 打坏	n. 猛撞, 猛击
 basha	10	'bɑ:ʃә	n. (印度的)茅顶竹舍
 bashaw	10	bә'ʃɔ:	n. (=pasha)土耳其人对权贵之尊称, 大人物
-bashed	10	bæʃt	v. 痛击, 猛击( bash的过去式和过去分词 ); 严厉批评
+bashed	5	bæʃt	v. 痛击, 猛击( bash的过去式和过去分词 ); 严厉批评
 basher	9	'bæʃә	猛击者, [澳]抢劫罪犯, 散光灯, 小型照明灯
-bashes	10	bæʃiz	n. 重击, 猛撞( bash的名词复数 )	v. 痛击, 猛击( bash的第三人称单数 ); 严厉批评
+bashes	5	bæʃiz	n. 重击, 猛撞( bash的名词复数 )	v. 痛击, 猛击( bash的第三人称单数 ); 严厉批评
 bashful	7	'bæʃful	a. 害羞的
 bashfully	9		adv. 忸怩, 羞怯, 害羞
 bashi-bazouk	10	,bæʃibә'zu:k	n. 19世纪土耳其野蛮的非正规军士兵
 bashibazoukery	10	,bæʃibæ'zu:kәri	残忍的掠夺行为, 蛮行
-bashing	7	'bæʃiŋ	n. [矿]用废矸石充填采空区；猛击, 抨击
+bashing	5	'bæʃiŋ	n. [矿]用废矸石充填采空区；猛击, 抨击
 bashir	8		n. (Bashir)人名；(英、俄、阿富、巴基)巴希尔；(阿拉伯)贝希尔
 bashkir	10	bæʃ'kiə	n. 巴什基尔语；巴什卡尔文
 basho	10	'bɑ:ʃәj	<日>n.[单复同]相扑场(指15场比赛的锦标赛, 日本相扑比赛每年举行两次,分3月场和9月场)
@@ -1980,7 +1980,7 @@ basicole	10	,beisi'kәul	碱土植物
 basiconic	10	,beisi'kɔnik	锥形的
 basicosta	10	,beisi'kɔstә	基内脊, 基缘
 basicoxite	10	,beisi'kɔksait	(=coxmarginale)基缘片
-basics	4		n. 最简单但最重要的部分, 基本, 基础训练
+basics	1		n. 最简单但最重要的部分, 基本, 基础训练
 basidia	10	bә'sidiә	basidium 的复数
 basidial	10	bə'sidiəl	a. 具担子的；担子的
 basidiograph	10	bә'sidiә,^rɑ:f	担孢子长宽比值线
@@ -2012,7 +2012,7 @@ basiled	10	'bæz(ə)l; -zɪl	巴兹尔(男子名)
 basilic	10	bә'zilik	a. 长方形廊柱大厅的, 王室的	[医] 贵要的
 basilica	7	bә'zilikә	n. 长方形廊柱大厅, 长方形教堂
 basilican	10	bə'zilikən; bə'silikən; -'zi-	a. basilica的变形；= basilic [亦作 basilical]
-basilicas	10	bəˈzilikəz	n. 长方形廊柱大厅式基督教堂, 长方形廊柱大厅( basilica的名词复数 )
+basilicas	7	bəˈzilikəz	n. 长方形廊柱大厅式基督教堂, 长方形廊柱大厅( basilica的名词复数 )
 basilicon	10	bә'zilikәn	n. 松脂石蜡软膏
 basiling	10	'bæz(ə)l; -zɪl	巴兹尔(男子名)
 basilisk	9	'bæzilisk	n. 蛇怪
@@ -2020,10 +2020,10 @@ basin	4	'beisn	n. 盆, 盆地	[医] 第三脑室, 骨盆
 basined	10	'beɪsnd	a. 为盆地所围绕的, 位于盆地的
 basinet	10	'bæsinit	n. 轻钢盔
 basinful	10	'beisinful	n. 一满盆
-basing	9		n. 平稳期；固结于基座	v. 为…打基础；以…为根据；置于底座上；拥有基地（base的ing形式）	n. (Basing)人名；(英)贝辛
+basing	1		n. 平稳期；固结于基座	v. 为…打基础；以…为根据；置于底座上；拥有基地（base的ing形式）	n. (Basing)人名；(英)贝辛
 basinger	8		n. (Basinger)人名；(英)贝辛杰
 basingstoke	6	'beiziŋ,stəuk	n. 贝辛斯托克（英国的小镇）
-basins	10	'beɪsnz	n. 盆( basin的复数形式 ); 盆地; 流域; 港池
+basins	4	'beɪsnz	n. 盆( basin的复数形式 ); 盆地; 流域; 港池
 basion	10	'beisiәn	n. 底穴(枕骨大孔缘的中点)
 basionym	10	'beisiәnim	基原异名, 基本异名
 basipalpus	10	,beisi'pælpәs	须基节
@@ -2043,7 +2043,7 @@ basitemporal	10	,beisi'tempәrәl	颞骨底部的
 basitonous	10	,beisi'tɔnәs	贯基的(用于花药)
 basivalvulae	10	,beisi'vælvjuli:	瓣基片
 bask	6	bɑ:sk	vi. 晒太阳, 感到舒适
-basked	10	bæskt	v. 晒太阳, 取暖( bask的过去式和过去分词 ); 对…感到乐趣; 因他人的功绩而出名; 仰仗…的余泽
+basked	6	bæskt	v. 晒太阳, 取暖( bask的过去式和过去分词 ); 对…感到乐趣; 因他人的功绩而出名; 仰仗…的余泽
 baskerville	8	'bæskәvil	n. 巴斯克维尔体(John Baskerville 所设计的古式艺术字体)
 baskervilles	10	'bæskəvil	n. 巴斯克维尔体（活字书体之一种）
 basket	3	'bɑ:skit	n. 篮, 篮子	vt. 装入篮
@@ -2066,8 +2066,8 @@ basketful	9	'bɑ:skitful	n. 满篮
 basketmaking	10	'bɑ:skɪtmeɪkɪŋ	篮子编织
 basketry	8	'bɑ:kitri	n. 篮子编织技艺
 basketwork	9	'bɑ:skitwә:k	n. 编织物品
-basking	9	bæskɪŋ	v. 晒太阳, 取暖( bask的现在分词 ); 对…感到乐趣; 因他人的功绩而出名; 仰仗…的余泽
-basks	10	bæsks	v. 晒太阳, 取暖( bask的第三人称单数 ); 对…感到乐趣; 因他人的功绩而出名; 仰仗…的余泽
+basking	6	bæskɪŋ	v. 晒太阳, 取暖( bask的现在分词 ); 对…感到乐趣; 因他人的功绩而出名; 仰仗…的余泽
+basks	6	bæsks	v. 晒太阳, 取暖( bask的第三人称单数 ); 对…感到乐趣; 因他人的功绩而出名; 仰仗…的余泽
 basle	8	bɑ:l	n. 巴塞尔(瑞士西北部城市,在莱茵河畔)
 basmati	8		印度香米
 basnet	10	'bæsnit	n. 一种轻钢盔
@@ -2096,12 +2096,12 @@ bassano	9		n. (Bassano)人名；(英、法、意)巴萨诺
 bassarisk	10	'bæsərisk	n. = cacomistle
 basse	10	bɑ:s	couture n.非最高级时髦的女装式样
 basser	10	beɪs	n. 【音乐】；男低音域，低音	adj. 男低音的；能唱男低音的
-basses	10	beisiz	n. 低音歌唱家, 低音乐器( bass的名词复数 )
+basses	4	beisiz	n. 低音歌唱家, 低音乐器( bass的名词复数 )
 basset	8	'bæsit	n. 矮脚猎犬, 露出	vi. 露出地表
-basseted	10	'bæsɪt	n. 露出；矮脚长耳猎犬	vi. 露出地表	n. (Basset)人名；(法)巴塞；(英)巴西特；(西、阿拉伯)巴塞特
-basseting	10	'bæsɪt	n. 露出；矮脚长耳猎犬	vi. 露出地表	n. (Basset)人名；(法)巴塞；(英)巴西特；(西、阿拉伯)巴塞特
+basseted	8	'bæsɪt	n. 露出；矮脚长耳猎犬	vi. 露出地表	n. (Basset)人名；(法)巴塞；(英)巴西特；(西、阿拉伯)巴塞特
+basseting	8	'bæsɪt	n. 露出；矮脚长耳猎犬	vi. 露出地表	n. (Basset)人名；(法)巴塞；(英)巴西特；(西、阿拉伯)巴塞特
 bassetite	10	'bæsitait	铁铀云母
-bassets	10	'bæsɪt	n. 露出；矮脚长耳猎犬	vi. 露出地表	n. (Basset)人名；(法)巴塞；(英)巴西特；(西、阿拉伯)巴塞特
+bassets	8	'bæsɪt	n. 露出；矮脚长耳猎犬	vi. 露出地表	n. (Basset)人名；(法)巴塞；(英)巴西特；(西、阿拉伯)巴塞特
 bassett	7		巴西特（人名）	巴西特（地名）
 bassie	10	'beisi	装面粉的木盆, [苏]木碗
 bassine	10	'bæsin	柏辛纤维
@@ -2112,7 +2112,7 @@ basso	8	'bæsәu	n. 最低声部, 男低音歌手
 basso-relievo	10	'bæsәuri'li:vәu	n. (=bas-relief)浮雕, 浅浮雕
 bassoon	8	bә'su:n	n. 低音管, 巴松管
 bassoonist	9	bә'su:nist	n. 巴松管手
-bassoons	10	bəˈsu:nz	n. （一种吹奏乐器）巴松管, 低音管( bassoon的复数形式 ); 巴松管吹奏者
+bassoons	8	bəˈsu:nz	n. （一种吹奏乐器）巴松管, 低音管( bassoon的复数形式 ); 巴松管吹奏者
 basswood	9	'bæswud	n. 椴木	[化] 椴树
 basswoods	10	'bæswʊd	n. 椴木；椴树；菩提树
 bassy	10	'beisi	n. 低音加重
@@ -2129,12 +2129,12 @@ bastardize	9	'bæstәdaiz	vt.vi. 判定/证明...为私生的, 变劣, 变为不
 bastardized	9		v. 腐败, 败坏( bastardize的过去式和过去分词 ); 宣布…为私生
 bastardly	10	'bæstәdli	a. 私生的, 假冒的
 bastardry	10	'bɑ:stәdri,'bæs-	n. <主澳>恶行,暴行
-bastards	10	ˈbæstədz	n. 私生子( bastard的复数形式 ); 坏蛋; 讨厌的事物; 麻烦事 （认为别人走运或不幸时说）家伙
+bastards	3	ˈbæstədz	n. 私生子( bastard的复数形式 ); 坏蛋; 讨厌的事物; 麻烦事 （认为别人走运或不幸时说）家伙
 bastardy	9	'bæstәdi	n. 私生子地位, 私生	[法] 私生子, 非婚生子, 庶出
 baste	7	beist	vt. 用长针脚粗缝, 润以油脂, 狠揍
-basted	10	beɪstid	v. 打( baste的过去式和过去分词 ); 粗缝; 痛斥; （烤肉等时）往上抹[浇]油
+basted	7	beɪstid	v. 打( baste的过去式和过去分词 ); 粗缝; 痛斥; （烤肉等时）往上抹[浇]油
 baster	8	'beistә	n. 用脂油润肉者, 烤肉时淋脂油的管子
-bastes	10	beɪsts	v. 打( baste的第三人称单数 ); 粗缝; 痛斥; （烤肉等时）往上抹[浇]油
+bastes	7	beɪsts	v. 打( baste的第三人称单数 ); 粗缝; 痛斥; （烤肉等时）往上抹[浇]油
 bastide	10	bæs'ti:d	中世纪专为防御而建的法国的乡村(城镇)
 bastile	10	bæsˊtiːl	n. 城堡;牢狱
 bastille	8	bæ'sti:l	n. 城堡；牢狱
@@ -2143,10 +2143,10 @@ bastinado	10	.bæsti'neidәu	n. 棒打, 打脚掌的刑罚, 杖	vt. 打脚掌
 bastinadoed	10	ˌbæstiˈneidəud	v. 对…施笞刑( bastinado的过去式和过去分词 )
 bastinadoes	10	ˌbæstiˈneidəuz	n. （打脚掌的）笞刑( bastinado的名词复数 )
 bastinadoing	10	ˌbæstiˈneidəuɪŋ	v. 对…施笞刑( bastinado的现在分词 )
-basting	9	'beistiŋ	n. 疏缝, 疏缝的针脚, 疏缝用线, 油脂润抹
+basting	7	'beistiŋ	n. 疏缝, 疏缝的针脚, 疏缝用线, 油脂润抹
 bastion	6	'bæstʃәn	n. 棱堡, 阵地工事
 bastioned	10	'bæstʃәnd	a. 具备棱堡的
-bastions	10	ˈbæstiənz	n. 棱堡（要塞之凸处部分）( bastion的复数形式 ); 堡垒; 防御工事; <喻>堡垒
+bastions	6	ˈbæstiənz	n. 棱堡（要塞之凸处部分）( bastion的复数形式 ); 堡垒; 防御工事; <喻>堡垒
 bastis	10	'bʌsti	n. (印度的)贫民窟[亦作 bustee, busti]
 bastogne	10	bæs'təun	n. 巴斯托涅（比利时东南部城镇）；突出部作战（欧美电视剧兄弟连第06集）
 baston	10	'bæstәn	座盘, 凸圆线脚
@@ -2172,7 +2172,7 @@ batboys	10	'bætbɔi	n. 棒球队里做杂事的少年
 batch	4	bætʃ	n. 一次所烘的面包, 一次所制之量, 一组, 批, 成批, 分批	v. 成批, 分批处理	[计] 一批
 batchelor	9		n. (Batchelor)人名；(英)巴彻勒
 batcher	10	'bætʃә	n. 混凝土材料计量器
-batches	10	bætʃiz	n. 一批( batch的名词复数 ); 一炉; （食物、药物等的）一批生产的量; 成批作业
+batches	4	bætʃiz	n. 一批( batch的名词复数 ); 一炉; （食物、药物等的）一批生产的量; 成批作业
 batchy	10	'bætʃi	a. <英俚>疯疯癫癫的,发痴的,神经失常的
 bate	9	beit	vt. 减弱, 减少, 降低, 缓和	n. 鹰的躁动, 大怒
 batea	10	bә'ti:ә	(硝酸钠)晶体收集器
@@ -2198,8 +2198,8 @@ bath water	3	bɑ:θ ˈwɔ:tə	n. 浴水
 bathe	5	beið	vt. 沐浴, 用水洗	vi. 洗澡
 bathe oneself in	5		沐浴在…
 bather	8	'beiðә	n. 入浴者, 游泳者
-bathers	10	ˈbeɪðəz	n. 洗澡者( bather的复数形式 ); <英>游泳者
-bathes	10	beiðz	v. 给…洗澡, 游泳( bathe的第三人称单数 ); 冲洗; 浸; 用水清洗（尤指身体部位）
+bathers	8	ˈbeɪðəz	n. 洗澡者( bather的复数形式 ); <英>游泳者
+bathes	5	beiðz	v. 给…洗澡, 游泳( bathe的第三人称单数 ); 冲洗; 浸; 用水清洗（尤指身体部位）
 bathesthesia	10	,bæθes'θi:ziә	(=bathyesthesia)深部感觉
 bathetic	9	bә'θetik	a. 陈腐的, 突降的
 bathgate	8		巴思盖特（人名）
@@ -2224,14 +2224,14 @@ bathorse	10	'bæthɒ:s	n. 军用驮马
 bathos	9	'beiθɒs	n. 突降法, 陈腐, 虚伪
 bathrobe	6	'bɑ:θrәub	n. 浴衣
 bathrobed	10	'bɑːθrəʊb	n. [美国英语] 浴衣；晨衣，睡袍
-bathrobes	10	ˈbæθˌrəʊbz	n. 浴衣, 浴袍( bathrobe的复数形式 )
+bathrobes	6	ˈbæθˌrəʊbz	n. 浴衣, 浴袍( bathrobe的复数形式 )
 bathroclase	10	'bæθrә,kleis	[地质]水平节理
 bathroom	3	'bɑ:θru:m	n. 浴室, 厕所
 bathroom tissue	3	ˈbɑ:θrum ˈtisju:	n. 草纸，卫生纸
-bathrooms	10	'bæθrums	n. 浴室( bathroom的复数形式 ); 盥洗室; （带抽水马桶的）厕所; 卫生间
+bathrooms	3	'bæθrums	n. 浴室( bathroom的复数形式 ); 盥洗室; （带抽水马桶的）厕所; 卫生间
 bathsheba	7	bæθ'ʃi:bә, 'bæθʃibә	n. 所罗门王
 bathtub	5	'bɑ:θtʌb	n. 浴缸
-bathtubs	10	ˈbɑ:θtʌbz	n. 浴缸, 澡盆( bathtub的复数形式 )
+bathtubs	5	ˈbɑ:θtʌbz	n. 浴缸, 澡盆( bathtub的复数形式 )
 bathurst	9	'bæθә(:)st	n. 巴瑟斯特（澳大利亚新南威尔士州城市）
 bathwater	8	'bɑ:θ,wɔ:tә(r)	n. 浴缸里的水
 bathyal	10	'bæθiәl	半深海(底)的
@@ -2265,20 +2265,20 @@ bathyvessel	10	'bæθi,vesәl	深海潜水器[船]
 bathyxenous	10	bә'θiksәnәs	偶来深底的
 batice	10	'bætais	地层陷落
 batik	8	'bætik	n. 蜡防印花法, 蜡防印花布
-batiks	10	'bəti:ks	n. 蜡染布; 蜡防印花法( batik的复数形式 )
+batiks	8	'bəti:ks	n. 蜡染布; 蜡防印花法( batik的复数形式 )
 batisite	10	'bætisait	硅幅粪石
 batiste	10	bæ'ti:st	n. 细薄亚麻布
 batley	9		n. (Batley)人名；(英)巴特利
 batman	7	'bætmәn	n. 勤务兵
 batmans	10	'bætmən	n. (广播、电视、电影等常出现的)蝙蝠人(美国漫画家鲍勃凯恩笔下一个富有正义感的人物)
-batmen	10	'bætmən	n. （部队中的）勤务兵( batman的名词复数 )
+batmen	7	'bætmən	n. （部队中的）勤务兵( batman的名词复数 )
 batologist	10	bә'tɔlәdʒist	悬钩子植物专家
 baton	5	'bætәn	n. 指挥棒, 接力棒, 警棍
 batonet	10	beitәu'net	假染色体
 batonist	10	bә'tɔnist	n. 指挥者
 batonistic	10	,bætә'nistik	有关指挥棒的, 乐团指挥术的
 batonoma	10	bætә'nәumә	高等菌瘤
-batons	10	bəˈtɔnz	n. （警察武器）警棍( baton的复数形式 ); （乐队指挥用的）指挥棒; 接力棒
+batons	5	bəˈtɔnz	n. （警察武器）警棍( baton的复数形式 ); （乐队指挥用的）指挥棒; 接力棒
 batoon	10	bә'tu:n	n. <古>=baton
 batophobia	10	,bætә'fәubjә	[心理]高物恐怖, 望高恐怖
 batpay	10	'bætpei	[英军俚]战时特 别津贴
@@ -2291,26 +2291,26 @@ batrachotoxin	10	,bætrәu'tɔksin	n. 蟾毒素(一种南美蟾皮抽出物)
 batrachotoxins	10	bə,trækə'tɒksɪn	蟾毒素，南美蟾毒
 batracin	10	'bætrәsin	蛤蟆毒
 batroidal	10	,bætri'ɔidәl	葡萄状的
-bats	10	bæts	a. 疯疯癫癫的, 怪异的
+bats	3	bæts	a. 疯疯癫癫的, 怪异的
 batsman	5	'bætsmәn	n. 击球手
 batt	8	bæt	n. 棉絮	[机] 油页
 batta	10	'bætә	n. 战时津贴
 battailous	10	'bætələs	a. [古语]；已作好战斗准备的
 battalia	10	bə'teiljə	n. 列阵部队, 列成战斗队形的部队；武装部队; 战斗队形, 战斗阵列
 battalion	5	bә'tæljәn	n. 营, 军队, 集团
-battalions	10	bəˈtæljənz	n. （陆军的）一营（大约有一千兵士）( battalion的复数形式 ); 协同作战的部队; 军队; （组织在一起工作的）队伍
+battalions	5	bəˈtæljənz	n. （陆军的）一营（大约有一千兵士）( battalion的复数形式 ); 协同作战的部队; 军队; （组织在一起工作的）队伍
 battambang	10	'bætəmbæŋ	n. 马德望（柬埔寨地名）
 battarism	10	'bætә,rizәm	口吃, 结舌
 batteau	10	bæ'tәu	n. 两端尖的平底小舟
-batted	9		a. 击出的	v. 击打；眨眼；拍（bat的过去分词）
+batted	3		a. 击出的	v. 击打；眨眼；拍（bat的过去分词）
 battel	10	'bætl	n. (牛津大学)膳宿费(帐),膳宿及学杂费(帐)
 battello	10	bә'telәu	一种亚得利亚渔船
 battement	10	'bætmәnt	n. 巴特曼(芭蕾舞基本练习动作, 指动作腿的均匀的运动)
 batten	7	'bætn	n. 板条, 木板	[机] 夹板, 撑条
 battenberg	9	'bætən,bə:ɡ	n. （德）巴腾堡蛋糕
-battened	10	ˈbætənd	v. 用板条或压条固定( batten的过去式和过去分词 ); （损人利己地）养肥自己
-battening	10	ˈbætənɪŋ	v. 用板条或压条固定( batten的现在分词 ); （损人利己地）养肥自己; 打纬
-battens	10	ˈbætənz	n. 板条( batten的名词复数 ); 压条	v. 用板条或压条固定( batten的第三人称单数 ); （损人利己地）养肥自己
+battened	7	ˈbætənd	v. 用板条或压条固定( batten的过去式和过去分词 ); （损人利己地）养肥自己
+battening	7	ˈbætənɪŋ	v. 用板条或压条固定( batten的现在分词 ); （损人利己地）养肥自己; 打纬
+battens	7	ˈbætənz	n. 板条( batten的名词复数 ); 压条	v. 用板条或压条固定( batten的第三人称单数 ); （损人利己地）养肥自己
 batter	5	'bætә	v. 连续猛打（尤其指妇女），猛击	n. 面糊（食物），击球员，打击手
 batter away at	5		勐烈敲打…
 batter down	5		撞倒,冲垮,摧毁
@@ -2320,17 +2320,17 @@ battercake	10	'bætəkeɪk	n. 煎饼
 battered	4	'bætәd	a. 磨损的；弄垮的；破旧的；受到虐待的
 batterer	8	'bætərər	n. 虐妻者; 虐待家属者
 batterie	10	,bætә'ri:	n. (芭蕾舞用语)空中打脚
-battering	7	'bætәriŋ	[机] 打碎, 捶薄, 混合
+battering	5	'bætәriŋ	[机] 打碎, 捶薄, 混合
 battering-ram	10	'bætəriŋ,ræm	破城槌（等于ram）；撞车
 batterings	10	ˈbætəriŋz	n. 用坏, 损坏( battering的复数形式 )
-batters	10	ˈbætəz	n. 面糊（煎料）( batter的名词复数 ); 面糊（用于做糕饼）; （ 棒球） 正在击球的球员; 击球员	v. 连续猛击( batter的第三人称单数 )
+batters	5	ˈbætəz	n. 面糊（煎料）( batter的名词复数 ); 面糊（用于做糕饼）; （ 棒球） 正在击球的球员; 击球员	v. 连续猛击( batter的第三人称单数 )
 battersea	6	'bætəsi	n. 巴特西（伦敦西北区）
 battery	3	'bætәri	n. 电池, 殴打	[化] 蓄电池
 battery farm	3	ˈbætəri fɑ:m	养鸡场
 battery-powered	10	'bætəri:p'aʊəd	电池供电的
-battier	10	ˈbætiə	a. 疯狂的( batty的比较级 )
+battier	6	ˈbætiə	a. 疯狂的( batty的比较级 )	a. 疯癫的, 古怪的, 蝙蝠的
 battik	10	'bætik	n. 蜡染法, 蜡染布
-batting	5	'bætiŋ	n. 击球, 球棒的使用, 棉絮	[机] 棉胎
+batting	3	'bætiŋ	n. 击球, 球棒的使用, 棉絮	[机] 棉胎
 battista	9		n. (Battista)人名；(法、意、捷、英)巴蒂斯塔
 battle	2	'bætl	n. 战役	v. 战斗
 battle against	2		与…作斗争
@@ -2363,20 +2363,20 @@ battledoor	10	'bætldɔ:	n. 板羽球球板；[亦作 battledore and shuttlecock
 battledore	10	'bætldɒ:	n. (板羽球)球板
 battledress	9		战斗服
 battlefield	4	'bætlfi:ld	n. 战场, 沙场
-battlefields	10	ˈbætlˌfi:ldz	n. 战场, 战地( battlefield的复数形式 ); 斗争的领域
+battlefields	4	ˈbætlˌfi:ldz	n. 战场, 战地( battlefield的复数形式 ); 斗争的领域
 battlefront	8	'bætlfrʌnt	n. 前线
 battlefronts	10	'bæt(ə)lfrʌnt	n. 前线
 battleground	6	'bætlgraund	n. 战场, 战地
 battlement	7	'bætlmәnt	n. 城垛, 雉堞墙
-battlemented	9	'bætl,mentɪd	a. 有城垛的
+battlemented	7	'bætl,mentɪd	a. 有城垛的
 battleplan	10	ˊbætlplæn	n. 战斗机
 battleplane	10	'bætlplein	n. 战斗机
 battler	9	'bætlə	n. 战斗者；勇士	n. (Battler)人名；(罗)巴特勒尔
 battleship	6	'bætlʃip	n. 战列舰, 主力舰
-battleships	10	ˈbætlˌʃɪps	n. 战列舰, 主力舰( battleship的复数形式 )
+battleships	6	ˈbætlˌʃɪps	n. 战列舰, 主力舰( battleship的复数形式 )
 battlewagon	10	'bætl.wægәn	n. 装甲车
 battlewagons	10	'bætl,wægən	n. 战舰
-battling	8	'bæt(ə)l	n. 战役；斗争	vi. 斗争；作战	vt. 与…作战	n. (Battle)人名；(英)巴特尔；(法)巴特勒；(西)巴特莱
+battling	2	'bæt(ə)l	n. 战役；斗争	vi. 斗争；作战	vt. 与…作战	n. (Battle)人名；(英)巴特尔；(法)巴特勒；(西)巴特莱
 battologize	10	bә'tɔlәdʒaiz	(写作或谈话时)过分重复(字句)令人厌恶
 battu	10	bɑ:'tju:	<法> adj.打脚的(打脚为芭蕾舞动作,指动作脚快速击打支撑腿的小腿部分)
 battue	10	bæ'tju:	n. <法>用驱赶方法狩猎,大量捕杀,大屠杀
@@ -2388,7 +2388,7 @@ batwings	10	'bætwɪŋ	adj. 状似蝙蝠翼的	n. [航][军] 蝙蝠翼战斗机
 batwoman	10	'bæt,wjmәn	n. (英国军队中的)女勤务兵, 女传令兵
 baubee	10	bɔ:'bi:	n. 半便士, 小事
 bauble	7	'bɒ:bl	n. 美观而无价值的东西, 玩具, 小玩意
-baubles	10	ˈbɔ:bəlz	n. 小玩意( bauble的复数形式 ); 华而不实的小件装饰品; 无价值的东西; 丑角的手杖
+baubles	7	ˈbɔ:bəlz	n. 小玩意( bauble的复数形式 ); 华而不实的小件装饰品; 无价值的东西; 丑角的手杖
 baubling	10	'bɔːb(ə)l	n. 毫无价值的东西；华而不实的东西；小摆设, 小装饰, 花哨的小玩意儿
 baud	9	bɔ:d	[计] 波特
 baudekin	10	'bɔ:dәkin	n. 一种织锦
@@ -2403,10 +2403,10 @@ bauk	10	bɔ:k	n. 障碍, 梁木	v. 妨碍, (马)不肯前进
 baul	10	'bɑ:ul	n. 包尔（孟加拉歌谣）
 bauler	10	'bɑ:ul	n. 【宗教】不信奉国教的孟加拉教派的一员(有精神领袖，但无教义、无礼仪、无宗教机构、无经典)
 baulk	7	bɒ:k	n. 障碍, 错误, 失败	vt. 阻止, 错过, 推诿
-baulked	10	bɔːk	n. 错误；失败；障碍（等于balk）	vt. 阻止；错过；推诿（等于balk）	vi. 犹豫；（马等）突然止步不前（等于balk）
+baulked	7	bɔːk	n. 错误；失败；障碍（等于balk）	vt. 阻止；错过；推诿（等于balk）	vi. 犹豫；（马等）突然止步不前（等于balk）
 baulker	10	bɔːk	n.,vt.,vi. [主英国英语] = balk
-baulking	10	bɔːk	n. 错误；失败；障碍（等于balk）	vt. 阻止；错过；推诿（等于balk）	vi. 犹豫；（马等）突然止步不前（等于balk）
-baulks	10	bɔːk	n. 错误；失败；障碍（等于balk）	vt. 阻止；错过；推诿（等于balk）	vi. 犹豫；（马等）突然止步不前（等于balk）
+baulking	7	bɔːk	n. 错误；失败；障碍（等于balk）	vt. 阻止；错过；推诿（等于balk）	vi. 犹豫；（马等）突然止步不前（等于balk）
+baulks	7	bɔːk	n. 错误；失败；障碍（等于balk）	vt. 阻止；错过；推诿（等于balk）	vi. 犹豫；（马等）突然止步不前（等于balk）
 bauneen	10	'bɑ:ni:n	n. (爱尔兰农业工人穿的)本色粗法兰绒工作服, 淡褐色粗呢
 bauxite	8	'bɒ:ksait	n. 铝矾土, 铝土矿	[化] 铝土矿
 bauxitic	10	bɔ:k'sɪtɪk	a. 铁铝氧石的, 铁矾土的
@@ -2427,10 +2427,10 @@ bawdyhouse	10	'bɔ:dɪhaʊz	n. 妓院
 bawdyly	10	bɒːdili	adv. 淫秽地
 bawdyness	10	bɒːdinis	n. 淫秽
 bawl	6	bɒ:l	n. 大叫声	v. 大叫
-bawled	10	bɔ:ld	v. 大叫, 大喊( bawl的过去式和过去分词 ); 放声大哭; 大声叫出; 叫卖（货物）
+bawled	6	bɔ:ld	v. 大叫, 大喊( bawl的过去式和过去分词 ); 放声大哭; 大声叫出; 叫卖（货物）
 bawley	10	'bɔ:li	[英方]渔船
-bawling	9	bɔːl	vi. 大叫；放声痛哭	vt. 大声叫出；大声宣布；叫卖	n. 叫骂声
-bawls	10	bɔ:lz	v. 大叫, 大喊( bawl的第三人称单数 ); 放声大哭; 大声叫出; 叫卖（货物）
+bawling	6	bɔːl	vi. 大叫；放声痛哭	vt. 大声叫出；大声宣布；叫卖	n. 叫骂声
+bawls	6	bɔ:lz	v. 大叫, 大喊( bawl的第三人称单数 ); 放声大哭; 大声叫出; 叫卖（货物）
 bawn	10	bɔːn	灰色泥炭；围墙
 bawneen	10	'bɑ:ni:n	n. (爱尔兰农业工人穿的)本色粗法兰绒工作服, 淡褐色粗呢
 bawr	10	bɔ:	n. [苏格兰英语]；滑稽事；玩笑
@@ -2462,7 +2462,7 @@ bayeux	9	bai'j\\\\:	Tapestry 贝叶挂毯(可能制成于12世纪,长231英尺,�
 bayfield	9		n. (Bayfield)人名；(英)贝菲尔德
 baygall	10	'bei,^ɔ:l	沼泽地带
 bayhead	10	'bei,hed	湾头
-baying	9	beɪ	n. 海湾；狗吠声	vt. 向…吠叫	vi. 吠叫；大声叫嚷	n. (Bay)人名；(越)七；(英、老)贝；(德、意、罗、捷、土、丹)巴伊；(匈)鲍伊；(瑞典)巴伊
+baying	3	beɪ	n. 海湾；狗吠声	vt. 向…吠叫	vi. 吠叫；大声叫嚷	n. (Bay)人名；(越)七；(英、老)贝；(德、意、罗、捷、土、丹)巴伊；(匈)鲍伊；(瑞典)巴伊
 baylanizing	10	'beilә,naiziŋ	钢丝连续电镀法
 bayle	8	beɪl	n. 贝耳（人名）
 bayley	8		贝利（人名）
@@ -2474,7 +2474,7 @@ bayne	9		n. (Bayne)人名；(英)贝恩
 bayonet	6	'beiәnit	n. 刺刀
 bayoneted	10	ˈbeɪənɪtid	v. 用刺刀刺( bayonet的过去式和过去分词 ); 用刺刀, 劈刺
 bayoneting	10	ˈbeɪənɪtɪŋ	v. 用刺刀刺( bayonet的现在分词 ); 用刺刀, 劈刺
-bayonets	10	ˈbeɪənɪts	n. 刺刀( bayonet的名词复数 )	v. 用刺刀刺( bayonet的第三人称单数 ); 用刺刀, 劈刺
+bayonets	6	ˈbeɪənɪts	n. 刺刀( bayonet的名词复数 )	v. 用刺刀刺( bayonet的第三人称单数 ); 用刺刀, 劈刺
 bayonne	8	bei'jəun	n. 巴约讷（法国西南部城市）；贝永（美国新泽西州东北部海港）
 bayou	7	'baiu:	n. 支流
 bayous	10	ˈbaiju:z	n. 小海湾( bayou的名词复数 ); 支流; 河口; （美国南部水流缓慢、多水草的）河道支流
@@ -2485,11 +2485,11 @@ baywatch	9		海滩游侠（电视剧名）
 baywreath	10	ˊbeiriːθ	n. 月桂冠
 bazaar	6	bә'zɑ:	n. 集市, 市场, 义卖市场
 bazaari	10	bә'zɑ:ri	n. (伊朗的)商人,店主
-bazaars	10	bəˈzɑ:z	n. （东方国家的）市场( bazaar的复数形式 ); 义卖; 义卖市场; （出售花哨商品等的）小商品市场
+bazaars	6	bəˈzɑ:z	n. （东方国家的）市场( bazaar的复数形式 ); 义卖; 义卖市场; （出售花哨商品等的）小商品市场
 bazar	9	bә'zɑ:	n. 市场, 集市, (英)(美)廉价商店, 义卖市场, 百货商店
 bazoo	10	bә'zu:	n. 玩具小笛, 嘴, 鼻, 吹牛
 bazooka	8	bә'zu:kә	n. 自制长号式乐器, 火箭炮	[电] 配阻平衡器
-bazookas	10	bəˈzu:kəz	n. 反坦克火箭筒( bazooka的复数形式 )
+bazookas	8	bəˈzu:kəz	n. 反坦克火箭筒( bazooka的复数形式 )
 bazoom	10	bә'zu:m	n. <美俚>(女人的)乳房,奶子
 bazooms	10	bə'zu:m	n. 奶子，乳房
 bazoongies	10	bә'zu:ndʒiz	[复] n.<美俚>(尤指大而匀称的)乳房,大奶子
@@ -2537,7 +2537,7 @@ be accountable for	4		对…负责,说明…
 be accustomed to	4		习惯于
 be active	2		活跃的；积极主动的
 be adjacent to	4		与…毗邻,靠近….
-be affected with	5		患…,受…影响,与…息息相关
+be affected with	1		患…,受…影响,与…息息相关
 be affluent in	5		丰富
 be afraid for	2		为…担心
 be afraid of	2		害怕
@@ -2558,7 +2558,7 @@ be all jaw	3		全是空谈而已
 be all one	1		都一样
 be all set	1		准备就绪
 be all thumb	3		笨拙的,笨手笨脚的
-be allied to	4		类似,与…联姻
+be allied to	3		类似,与…联姻
 be along	1		来到
 be along to	1		来到…
 be angry at	2		发怒
@@ -2574,7 +2574,7 @@ be ashamed at	4		对…感到害羞
 be ashamed for	4		因…而感到害羞
 be ashamed of	4		感到羞耻, 惭愧
 be asleep to	3		对…漠不关心
-be associated with	3	bi: ə'səuʃi wið	和…联系在一起; 与…有关
+be associated with	2	bi: ə'səuʃi wið	和…联系在一起; 与…有关
 be astonished at	5		对…感到震惊
 be at anchor	4		抛锚, 停泊着
 be at drill	4		在训练,在上操
@@ -2603,7 +2603,7 @@ be better off	1		境况好
 be beyond criticism	2		无可批评
 be big of	1		慷慨,大方,好心
 be big on	1		热衷于,偏爱…
-be binding on	4		对…有约束力
+be binding on	2		对…有约束力
 be bitter about	3		对…不满
 be black with	1		黑压压的满是,到处都是…
 be bold to	3		胆敢,大胆地…
@@ -2613,12 +2613,12 @@ be born	2	bi: bɔ:n	出生于…; 落地; 诞; 下生
 be born of	2		出身于…,出生在…家庭
 be born with	2		生来就有…,有…天赋
 be born yesterday	2		容易受骗上当,无知
-be bound as	3		签约受雇担任…
-be bound for	3		开往
-be bound in	3		在…受到约束,受到…约束,用…装订
-be bound to	3		肯定,必然,注定;保证做某事,有义务做某事
-be busy doing	4		忙于(做)...
-be called	5		被叫做…；被称为…
+be bound as	2		签约受雇担任…
+be bound for	2		开往
+be bound in	2		在…受到约束,受到…约束,用…装订
+be bound to	2		肯定,必然,注定;保证做某事,有义务做某事
+be busy doing	2		忙于(做)...
+be called	1		被叫做…；被称为…
 be capable of	2		能够
 be careful about	2		注意,担心,讲究…
 be careful for	2		挂念,惦记
@@ -2638,9 +2638,9 @@ be clear about	1		对…很清楚
 be clever at	3		擅长
 be close by	1		在...附近
 be close to	1		接近于..., 在...附近, 在...左近
-be combined with	3		与...结合/联合, 与...化合
+be combined with	2		与...结合/联合, 与...化合
 be comfortable with	2		对…感到很舒服
-be committed to	4		受…束缚,致力于,保证…
+be committed to	2		受…束缚,致力于,保证…
 be common to	1		与...共同/共用
 be comparable to	3		与...可比较的, 比得上...的
 be comparable with	3		与...可比较的, 比得上...的
@@ -2670,14 +2670,14 @@ be dead beat	2		精疲力竭
 be dead to	1		对...无感觉
 be deaf to	3		不理睬
 be death on	1		善于;竭力反对
-be dedicated to	4		奉献于,献身于,题献给
+be dedicated to	3		奉献于,献身于,题献给
 be deep in	1		埋头于,深陷于,在…造诣很深
 be delight with	3		高兴
 be delighted with	3		对…感到高兴
 be dependent on	3		依靠, 依赖
 be detached from	5		与…没有联系,脱离…
-be determined about	4		决定,决心
-be determined to	4		决心,决定
+be determined about	1		决定,决心
+be determined to	1		决心,决定
 be different from	1		与…不同,和…不一样
 be different than	1		与…不一样,不同于…
 be difficult of	1		难以,不易…
@@ -2686,9 +2686,9 @@ be disappointed about	3		对…感到失望
 be disappointed at	3		对…感到失望
 be disappointed with	3		对…感到失望
 be distinct from	3		与…不同
-be distinguished by	4		有…的特征,因…而与众不同
-be distinguished for	4		以…而着名
-be distinguished from	4		与…区分开来,和…有区别
+be distinguished by	3		有…的特征,因…而与众不同
+be distinguished for	3		以…而着名
+be distinguished from	3		与…区分开来,和…有区别
 be doubtful of	4		怀疑
 be down for	1		被列入名单
 be down on	1		对...有怨气
@@ -2696,16 +2696,16 @@ be dubious about	4		对…半信半疑
 be dubious of	4		对…半信半疑,在…方面靠不住的
 be due	2	bi: dju:	到期
 be due to	2	bi: dju: tu:	由于; 起因于
-be dying for	4		渴望,极想得到
+be dying for	1		渴望,极想得到
 be eager for	3		渴望
 be earnest about	4		对…认真,认真对待…
-be elevated to	5		被升高到…,被提升为…
+be elevated to	4		被升高到…,被提升为…
 be eligible for	4		适合…,有资格…
 be empty of	2		缺乏
 be enemy to	2		厌恶,痛恨,是…的大敌
 be engage with	2		和…有事,从事
 be equal to	2		胜任, 相等, 合适
-be established in	3		v. 开业于,营业于,立足于
+be established in	1		v. 开业于,营业于,立足于
 be even with	1		跟…算帐,向…报仇
 be excellent in	2		在…方面卓越
 be exclusive of	3		除去,不包括…
@@ -2719,8 +2719,8 @@ be famous for	2		因…而出名,以…着称
 be fast asleep	3		熟睡
 be fatal to	4		对…危害极大
 be fearful of	4		害怕
-be finished	4		完蛋了
-be finished with	4		与…没有关系
+be finished	1		完蛋了
+be finished with	1		与…没有关系
 be firm in	1		坚决, 坚定
 be flush of	4		充足的, 挥霍的
 be fond of	4		喜爱, 爱好
@@ -2734,8 +2734,8 @@ be frightened of	3		害怕…,对…感到恐惧
 be full	1	bi: ful	饱；吃饱
 be full of	1		充满
 be game for	1		高兴…,乐意…
-be gifted with	3		有…的天赋
-be given to	3		喜欢,热中于…
+be gifted with	2		有…的天赋
+be given to	1		喜欢,热中于…
 be going strong	1		繁荣昌盛;健康活跃,矍铄
 be going to	1		将要；打算
 be good at	1		擅长
@@ -2812,18 +2812,18 @@ be independent of	2		独立于...之外, 不受...支配, 与...无关, 不依�
 be indifferent to	5		对…漠不关心
 be indigenous to	3		固有, 土生土长
 be inferior to	4		劣于..., 比...差
-be informed about	5		被告知,了解…
-be informed of	5		被告知..., 接到...的通知
+be informed about	2		被告知,了解…
+be informed of	2		被告知..., 接到...的通知
 be inherent to	4		为...所固有
 be innocent of	3		没有...的, 无...的
 be instinct with	3		充满
 be insufficient for	4		...不足, ...不够
 be insufficient of	4		...不足, ...不够
-be intended for	5		打算为...所用
+be intended for	1		打算为...所用
 be intent on	3		一心想,专心于,坚持要
-be interested in	2		对…很感兴趣
+be interested in	1		对…很感兴趣
 be intimate	4		有亲密关系的
-be involved in	2	bi: ɪnˈvɔlvd in	涉及，专心; 卷入
+be involved in	1	bi: ɪnˈvɔlvd in	涉及，专心; 卷入
 be irresponsible for	5		不负责任
 be it	1		不论,不管;了不起,是个人物,好极了
 be it so	1		好吧,就这样吧!
@@ -2837,19 +2837,19 @@ be keen of	3		在…很敏锐
 be keen on	3		喜爱
 be kin to	4		和…有亲缘关系;近似于…
 be know as	1		以…而闻名,被认为是,被称为
-be known as	3		被认为是
-be known for	3		因...而众所周知
-be known to	3		为...所知
+be known as	1		被认为是
+be known for	1		因...而众所周知
+be known to	1		为...所知
 be left	1		被遗弃
 be liable for	3		有...责任, 有...义务
 be liable to	3		该受(罚), 应遵守..., 有...的倾向, 易于...
 be liberal of	2		乐于...
-be licensed to	5		被许可…
+be licensed to	3		被许可…
 be likely to	1		有可能…,很可能…
 be limited to	2		被限制在...上
-be lost in	3		沉醉于…
-be lost on	3		对...不起作用
-be lost to	3		忘却了…
+be lost in	1		沉醉于…
+be lost on	1		对...不起作用
+be lost to	1		忘却了…
 be loud against	3		竭力反对
 be loyal to	4		忠于...
 be mad about	3		对…着迷,狂热地迷恋…
@@ -2891,14 +2891,14 @@ be on trial	1		在受审
 be on vacation	3		在度假期
 be oneself	5		处于正常状态, 显得自然, 显得真诚, 身心健康
 be open to	1		对...开放, 愿接受...的
-be opposed to	4		反对..., 与...相对
+be opposed to	2		反对..., 与...相对
 be opposite to	3		与...相对/反
 be out for	1		力图要
 be out to	1		企图,决心,很想…
 be over	1		完了, 结束
 be overcome with	3		为...所压倒/制服
-be packed with	5		挤满..., 装满..., 塞满...
-be painted after	4		临摹…
+be packed with	3		挤满..., 装满..., 塞满...
+be painted after	2		临摹…
 be parallel to	3		与...平行, 与...类似
 be parallel with	3		与...同时, 随着..., 与...比较, 与...相应, 与...并联
 be partial to	3		对...偏袒的, 对...过分错爱的
@@ -2911,23 +2911,23 @@ be patient with	1		对...有耐心
 be peculiar to	4		是...所特有的
 be penetrate with	4		充满
 be perfectly it	3		太讨厌了,自高自大
-be pleased at	2		对…感到高兴,喜欢…
+be pleased at	1		对…感到高兴,喜欢…
 be polished	4		喝醉,被灌醉
 be popular with	1		为...所喜欢
 be possible of	1		可能...的
 be preferable to	4		比…更可取
 be preoccupied with	5		一心想着...
-be prepared for	2		为…作好了准备
-be prepared from	2		用…制作
+be prepared for	1		为…作好了准备
+be prepared from	1		用…制作
 be present at	1		出席,参加
 be productive of	3		产生...
 be prone to	4		有...的倾向, 易于
 be proper to	2		...特有的, ...专门的
 be proportional to	4		与...成比例
-be protected against	4		对...作好戒备, 防止...
+be protected against	1		对...作好戒备, 防止...
 be proud of	2		自豪, 高兴
-be qualified as	4		够格做/当...
-be qualified for	4		合格做…,胜任…,有资格…
+be qualified as	3		够格做/当...
+be qualified for	3		合格做…,胜任…,有资格…
 be quick at	2		很快地(做)...
 be quiet	2		保持安静
 be quit of	3		摆脱,脱离,免除,消除,偿清…
@@ -2936,11 +2936,11 @@ be ready against	1		作好防备…的准备
 be ready for	1		为…作好准备
 be ready to	1		准备…
 be reason of	1		由于
-be related to	3		与...有关, 和...有联系, 和...有亲戚关系
+be related to	1		与...有关, 和...有联系, 和...有亲戚关系
 be relative to	3		与...有关, 与...成比例/相应
 be relevant to	2		与...有关
-be relieved against	4		在…的衬託下
-be relieved of	4		被解除,消失
+be relieved against	3		在…的衬託下
+be relieved of	3		被解除,消失
 be reluctant to	3		勉强…,不情愿…
 be remarkable for	3		因…而引人注意
 be renowned as	4		作为…而出名,以…而着称
@@ -2948,21 +2948,21 @@ be renowned for	4		因...而著名, 以...著称
 be representative of	2		代表..., 表现..., 是...的典型
 be resistant to	4		抵抗...的, 对...有耐药力的
 be responsive to	4		对...敏感, 对...有应答
-be restricted to	4		仅限于..., 限制在...
+be restricted to	3		仅限于..., 限制在...
 be rich in	2		富有...的
 be rid of	3		摆脱
 be roasted alive	5		热得要命
-be rolling in	4		沉溺于, 在...中打滚
-be run ragged	5		精疲力竭;用烂了,变得陈旧
+be rolling in	2		沉溺于, 在...中打滚
+be run ragged	4		精疲力竭;用烂了,变得陈旧
 be safe from	2		不会受...
-be said to	5		据说,可以说,被说成
+be said to	1		据说,可以说,被说成
 be satisfied of	3		确信…,对…深信不疑
 be satisfied with	3		对...感到满意
 be scarce of	4		缺少,缺乏…
 be scare of	3		害怕
 be scared of	3		害怕…
 be schedule for	3		定在某一天
-be scheduled for	5		订于…,定于…
+be scheduled for	3		订于…,定于…
 be seasoned with	5		加...的调味/趣味
 be secure against	2		没有…的危险
 be seize of	3		佔有着,拥有
@@ -2978,7 +2978,7 @@ be sharp at	3		在…敏锐,精于…
 be sharp on	3		对待…很苛刻
 be sharp with	3		对待…很苛刻
 be short of	1		缺乏..., ...不足
-be shot down	2		被完全驳倒
+be shot down	1		被完全驳倒
 be shut of	2		摆脱,甩开…
 be shy of	4		畏缩, 迟疑
 be sick	2		恶心, 呕吐
@@ -2991,7 +2991,7 @@ be sick with	2		患...
 be significant of	1		表示
 be silent about	3		对…保持缄默
 be similar to	1		与...相似
-be sitting pretty	4		处于有利地位,过着舒服的生活
+be sitting pretty	1		处于有利地位,过着舒服的生活
 be skilled at	3		擅长...
 be skilled in	3		擅长...
 be slow at	2		不善于...
@@ -3007,9 +3007,9 @@ be strange to	2		对...感到陌生
 be strict about	3		对…严格
 be strict with	3		对...严格, 对...严历
 be strong in	1		长于...
-be stuck for	4		一时想不起来,因缺乏…而停顿下来
-be stuck on	4		迷恋上
-be stuck up	4		自命不凡,夜郎自大
+be stuck for	2		一时想不起来,因缺乏…而停顿下来
+be stuck on	2		迷恋上
+be stuck up	2		自命不凡,夜郎自大
 be subject to	1		受支配, 从属于, 可以...的, 常遭受...
 be subordinate to	4		次于..., 从属于...
 be subsequent to	3		在...之后
@@ -3018,13 +3018,13 @@ be sufficient for	2		对...足够/充分
 be suitable for	2		适合…,适用于…
 be superior to	3		优于…,胜过…,比…更优越;不受…影响,不为…所动
 be suppose to	1		应该,理应
-be supposed to	2		应该, 被期望
+be supposed to	1		应该, 被期望
 be sure about	1		对…有把握
 be sure of	1		确信..., 肯定..., 对...有把握
 be sure that	1		确信..., 肯定...
 be sure to	1		肯定,必定,必然会…
 be susceptible to	4		易患..., 对...敏感
-be suspected of	4		被怀疑患有..., 被怀疑(做)...
+be suspected of	3		被怀疑患有..., 被怀疑(做)...
 be suspicious about	4		对…怀疑,怀疑…
 be suspicious of	4		怀疑
 be sweet on	2		爱上
@@ -3089,7 +3089,7 @@ be weary for	4		渴望,切望,焦躁地等待…
 be weary of	4		厌烦, 不耐烦
 be welcome to	2		欢迎
 be well	1		保重；舒服
-be well fixed	3		手头宽裕,富裕
+be well fixed	2		手头宽裕,富裕
 be well left	1		得到大量遗产
 be well off	1		生活过得好
 be wet through	3		浑身湿透
@@ -3100,7 +3100,7 @@ be with	1		支持,同意;被…雇用,在…工作
 be with child	1		怀孕
 be with it	1	bi: wið it	<美俚>机灵的; 知内情的; 市面灵通的; 时髦的
 be with young	1		怀孕,怀胎
-be worried about	3		为…着急
+be worried about	1		为…着急
 be worth	1		值得(做)的
 be worth it	1		配,值得做
 be worth notice	2		值得注意
@@ -3137,15 +3137,15 @@ beachball	10	'bi:tʃbɔ:l	n. (紧急情况下将宇航员从沿轨道运行的�
 beachboy	10	'bi:tʃbɔɪ	海滨服务员
 beachcomb	10	'bi:tʃkәjm	v. 在海滨求乞或捡破烂为生
 beachcomber	8	'bi:tʃkәjmә(r)	n. 巨浪, 海滩拾荒者, (住在海滩附近的)流浪者
-beachcombers	10	'biːtʃkəʊmə	n. （美）海岸巨浪；（住在海滩附近的）流浪者	n. (Beachcomber)人名；(英)比奇科默
-beached	8	biːtʃ	n. 海滩；湖滨	vt. 将…拖上岸	vi. 搁浅；定居	n. (Beach)人名；(英)比奇
+beachcombers	8	'biːtʃkəʊmə	n. （美）海岸巨浪；（住在海滩附近的）流浪者	n. (Beachcomber)人名；(英)比奇科默
+beached	2	biːtʃ	n. 海滩；湖滨	vt. 将…拖上岸	vi. 搁浅；定居	n. (Beach)人名；(英)比奇
 beacher	10	'bi:tʃә	n. 浪涛
 beachers	10	'bi:tʃə	n. 浪涛	n. (Beacher)人名；(英)比彻
 beachfront	7	'bi:tʃ,frʌnt	n. 海滨地区	a. 靠海滨的
 beachfronts	10	'biːtʃfrʌnt	n. 海滨地区	adj. 靠海滨的
 beachhead	7	'bi:tʃhed	n. 滩头堡
-beachheads	10	ˈbi:tʃhedz	n. 滩头阵地, 滩头堡( beachhead的复数形式 )
-beaching	10	'bi:tʃiŋ	n. 船只搁浅；搁滩；抢滩；滩头系留
+beachheads	7	ˈbi:tʃhedz	n. 滩头阵地, 滩头堡( beachhead的复数形式 )
+beaching	2	'bi:tʃiŋ	n. 船只搁浅；搁滩；抢滩；滩头系留
 beachmaster	10	'bi:tʃmɑ:stә	n. 登陆指挥官
 beachnik	10	'bi:tʃnik	n. 整天在海滨游逛的人
 beachside	10	'bi:tʃsaid	n. 海滨地区	a. 靠海滨的
@@ -3153,16 +3153,16 @@ beachwear	10	'bi:tʃweә(r)	n. 海滩装(包括游泳衣裤,短裤,浴衣等)
 beachy	8	'bi:tʃi	a. 多沙砾的
 beacon	5	'bi:kn	n. 烽火, 灯塔	v. 照亮
 beaconage	10	'bi:kɒneɪdʒ	n. 信号系统, 负责保养信号系统的机构
-beaconed	10	'biːk(ə)n	n. 灯塔, 信号浮标；烽火；指路明灯	vt. 照亮, 指引	vi. 像灯塔般照耀
-beacons	10	ˈbi:kənz	n. 灯塔( beacon的名词复数 ); 烽火; 指路明灯; 无线电台或发射台
+beaconed	5	'biːk(ə)n	n. 灯塔, 信号浮标；烽火；指路明灯	vt. 照亮, 指引	vi. 像灯塔般照耀
+beacons	5	ˈbi:kənz	n. 灯塔( beacon的名词复数 ); 烽火; 指路明灯; 无线电台或发射台
 beaconsfield	9		n. (Beaconsfield)人名；(英)比肯斯菲尔德	比肯斯菲尔德
 bead	4	bi:d	n. 珠子, 滴	vt. 用珠装饰	vi. 形成珠	[计] 珠
 bead tree	4	bi:d tri:	苦楝树（海红豆）
-beaded	6	bi:did	a. 珠状的；饰以珠的
+beaded	4	bi:did	a. 珠状的；饰以珠的
 beader	10	'bi:dә	加珠饰者, 卷边器, 卷边工具, 弯边装置
 beaders	10	'bi:də	n. 联管箱；弯管机；卷边器
 beadhouse	10	'bi:dhaus	n. 感恩赈济所
-beading	8	bi:diŋ	n. 起泡, 泡沫	[机] 圆缘(机)
+beading	4	bi:diŋ	n. 起泡, 泡沫	[机] 圆缘(机)
 beadle	8	'bi:dl	n. 教区执事, 英国大学典礼仪仗官	[法] 牧师助理, 小官吏, (英国大学的)游行领队
 beadledom	10	'bi:dldәm	n. 小官僚习性
 beadsman	10	'bi:dzmәn	n. 替施主祈祷者, 乞丐
@@ -3173,18 +3173,18 @@ beadworking	10	'biːdwɜːk	n. 小珠穿制(或缀有小珠)的装饰品；串�
 beady	7	'bi:di	a. 晶亮如小珠的, 饰有珠子的, 起泡的
 beady-eyed	10	ˈbi:diaid	a. 杏眼的; 机警的, 目光锐利的
 beagle	7	'bi:gl	n. 长耳短腿小猎犬, 间谍, 密探	[法] 侦探, 间谍, 执行官
-beagles	10	ˈbi:ɡlz	n. 猎兔犬( beagle的复数形式 )
-beagling	10	'bi:^liŋ	n. 携猎兔犬打猎
+beagles	7	ˈbi:ɡlz	n. 猎兔犬( beagle的复数形式 )	n. 长耳短腿小猎犬, 间谍, 密探	[法] 侦探, 间谍, 执行官
+beagling	7	'bi:^liŋ	n. 携猎兔犬打猎
 beak	5	bi:k	n. 鸟嘴, 喙	[医] 嘴, 喙
-beaked	9	'bi:kt	a. 有喙的, 鸟嘴状的
+beaked	5	'bi:kt	a. 有喙的, 鸟嘴状的
 beaker	7	'bi:kә	n. 大口酒杯, 烧杯	[化] 烧杯
-beakers	10	ˈbi:kəz	n. 高脚杯( beaker的复数形式 ); 烧杯
+beakers	7	ˈbi:kəz	n. 高脚杯( beaker的复数形式 ); 烧杯
 beakful	10	'biːkfʊl	n. (鸟的)一满喙之量，一嘴之量
 beakhead	10	'bi:k,hed	(舰船的)撞角, (船首楼前的)沟形厕所
 beakie	10	'bi:ki	[美俚]暗中监视工会会员的警察
 beakiron	10	'bi:kairәn	n. 砧,砧子
 beakless	10	'bi:kles	缺嘴的
-beaks	10	bi:ks	n. 鸟嘴( beak的复数形式 ); 鹰钩嘴; 尖鼻子; 掌权者
+beaks	5	bi:ks	n. 鸟嘴( beak的复数形式 ); 鹰钩嘴; 尖鼻子; 掌权者
 beaky	9		a. 像鸟嘴的
 beal	9		比尔（人名）
 beale	8		n. (Beale)人名；(法)贝亚勒；(英)比尔	比尔
@@ -3200,13 +3200,13 @@ beam upon	3		对着…微笑
 beam with joy	3		喜形于色,笑逐颜开
 beam with smile	3		喜形于色,笑容满面
 beam-ends	10	'bi:m,endz	n. 船梁末端
-beamed	8	bi:md	a. 有梁的
+beamed	3	bi:md	a. 有梁的
 beamer	8	'bi:mә	n. 投影机, 整经机
 beamhouse	10	'bi:m,haus	浸灰间(皮革), 准备车间
-beaming	7	'bi:miŋ	a. 光亮的, 喜气洋洋的, 愉快的
+beaming	3	'bi:miŋ	a. 光亮的, 喜气洋洋的, 愉快的
 beamingly	10	'bi:mɪŋlɪ	adv. 发光地, 喜气地
 beamish	8	'bi:miʃ	a. 春风得意的
-beams	10	bi:mz	n. 梁( beam的名词复数 ); 束; 1 光线; （电波的）波束	v. 发出光与热( beam的第三人称单数 ); 面露喜色; 播送; 1 笑容满面, 眉开眼笑 2 发射电波
+beams	3	bi:mz	n. 梁( beam的名词复数 ); 束; 1 光线; （电波的）波束	v. 发出光与热( beam的第三人称单数 ); 面露喜色; 播送; 1 笑容满面, 眉开眼笑 2 发射电波
 beamsplitter	10	bi:m'splitә	分光器, 分光镜, 射束分离器, 光束分离器
 beamster	10	'bi:mstә	推挤工, 刮皮工人, 制革工人
 beamy	9	'bi:mi	a. 光亮的, 象梁一样的, 船身宽大的
@@ -3234,7 +3234,7 @@ beanies	10	'biːnɪ	有大豆腥味的
 beano	9	'bi:nәj	n. 雇主一年一次款待雇工的宴席,<俚>快乐的宴会
 beanpod	10	'bi:npɒd	n. 豆荚
 beanpole	9	ˈbi:npəʊl	n. （插在地上供豆茎攀缘的）支竿, 瘦长的人
-beanpoles	10	ˈbi:nˌpəʊlz	n. （插在地上供豆茎攀缘的）支竿, 瘦长的人( beanpole的复数形式 )
+beanpoles	9	ˈbi:nˌpəʊlz	n. （插在地上供豆茎攀缘的）支竿, 瘦长的人( beanpole的复数形式 )
 beanshooter	10	'bi:n,ʃu:tә(r)	n. 以干豆做子弹之玩具枪
 beanstalk	8	'bi:nstɒ:k	n. 豆茎
 beany	10	'bi:ni	[口]精神旺盛的, 狂妄的
@@ -3295,20 +3295,20 @@ bearcat	10	'beәkæt	n. 熊猫, 勇士
 bearcloth	10	'beәklɔθ	熊皮大衣, 粗毛大衣呢, 粗绒大衣呢
 beard	4	biәd	n. 胡须	vt. 抓住胡须, 公开反对
 beard worm	4		= pogonophoran
-bearded	5	'biәdid	a. 有须的, 有胡子的
+bearded	4	'biәdid	a. 有须的, 有胡子的
 beardeds	10	'bɪədɪd	adj. 有(颏上)胡须的；【植物学】(麦子等)有芒的；具髯毛的
 bearder	10	'biәdә	除壳芒机
-bearding	10	'biәdiŋ	类似胡须的生长物
+bearding	4	'biәdiŋ	类似胡须的生长物
 beardless	8	'biәdlis	a. 无须的, 乳臭未干的
-beards	10	biədz	n. 胡须( beard的名词复数 )
+beards	4	biədz	n. 胡须( beard的名词复数 )
 beardsley	8	'biәdzli	比尔兹利(姓氏)
 beardtongue	10	'bɪəd,tʌŋ	n. [植物] = penstemon
 bearer	5	'bєәrә	n. 带信人, 票据持有人, 搬运者	[经] 持票人, 持有人, 不(无)记名
-bearers	10	ˈbeərəz	n. 送信人( bearer的复数形式 ); （票据、支票等的）持有人; 挑夫; 支撑物
+bearers	5	ˈbeərəz	n. 送信人( bearer的复数形式 ); （票据、支票等的）持有人; 挑夫; 支撑物
 beargarden	10	beər'ɡɑ:dn	n. 喧闹的场面
 bearhug	10	'beәhʌ^	n. 热烈的拥抱
-bearing	4	'bєәriŋ	n. 举止, 轴承, 忍受, 关系, 意义, 方向, 生育	[化] 轴承
-bearing wall	4	ˈbɛəriŋ wɔ:l	承重炉墙，承重墙
+bearing	2	'bєәriŋ	n. 举止, 轴承, 忍受, 关系, 意义, 方向, 生育	[化] 轴承
+bearing wall	2	ˈbɛəriŋ wɔ:l	承重炉墙，承重墙
 bearish	7	'bєәri:ʃ	a. 如熊的, 粗暴的	[经] 熊市
 bearlike	10	'beəlaik	a. 像熊一样的
 bearnaise	9		n. 蛋黄酱（等于Bearnaise sauce）
@@ -3316,7 +3316,7 @@ bearpaw	10	'bεə,pɔ:	n. [加拿大英语]；(多用于陡峭崎岖地带的)�
 bearpaws	10	'bεə,pɔ:	n. [加拿大英语]；(多用于陡峭崎岖地带的)熊爪雪鞋
 bearskin	8	'bєәskin	n. 熊皮, 熊皮衣
 bearskinned	10	'beәskind	a. (英国禁卫军等)戴熊皮高帽的
-bearskins	10	ˈbɛəskinz	n. 熊毛皮( bearskin的复数形式 ); （披肩、膝毯等）熊毛皮制品; 熊皮高帽
+bearskins	8	ˈbɛəskinz	n. 熊毛皮( bearskin的复数形式 ); （披肩、膝毯等）熊毛皮制品; 熊皮高帽
 bearward	10	'bɪəwəd	n. 饲熊者
 bearwood	10	'beәwjd	n. <美>[植]药鼠李
 beasley	9		比斯利（人名）
@@ -3360,31 +3360,31 @@ beatability	10	,bi:tә'biliti	打浆性能
 beatable	9	'bi:təbl	a. 可打的；可击的；经打的（beat的变形）
 beatboxer	10	'bi:tbɔks	n. [口语]；手提式立体声收录机, 噪音盒
 beatdown	10	'bi:tdaun	n. 杀威棒
-beaten	5	'bi:tn	a. 被打败了的, 筋疲力竭的, 敲平的, 踏平的	beat的过去分词
+beaten	2	'bi:tn	a. 被打败了的, 筋疲力竭的, 敲平的, 踏平的	beat的过去分词
 beaten-up	7		a. 破旧的
 beater	7	'bi:tә	n. 打的人, 拍打树丛惊起猎物的人, 搅拌器	[化] 打浆机
-beaters	10	ˈbi:təz	n. 拍打器( beater的复数形式 ); 敲打者; 助猎者; （狩猎中）使猎物从掩蔽处惊起的人
+beaters	7	ˈbi:təz	n. 拍打器( beater的复数形式 ); 敲打者; 助猎者; （狩猎中）使猎物从掩蔽处惊起的人
 beatific	8	.bi:ә'tifik	a. 至福的, 赐福的, 极乐的
 beatifical	10	,bi:ə'tifik;-kəl	a. 使极乐的；使有福的, 赐福的；表示幸福(或快乐)的；极乐的, 有福的, 至福的
 beatifically	9		祝福地	快乐地	慈祥地
 beatification	8	bi:.ætifi'keiʃәn	n. 赐福, 受福, (天主教)宣福
-beatifies	10	bi:ˈætifaiz	n. 宣布…已升入“真福品位”( beatify的名词复数 ); 赐福
+beatifies	9	bi:ˈætifaiz	n. 宣布…已升入“真福品位”( beatify的名词复数 ); 赐福
 beatify	9	bi:'ætifai	vt. 赐福给, 行宣福礼
-beating	4	'bi:tiŋ	n. 打, 挫败, 搏动	[化] 打浆
+beating	2	'bi:tiŋ	n. 打, 挫败, 搏动	[化] 打浆
 beating reed	5		【音乐】(单簧管等乐器上的)拍簧
 beating-up	10	'bi:tiŋ'ʌp	n. 毒打
-beatings	10	ˈbi:tɪŋz	n. 狠打( beating的复数形式 ); <非正>惨败; 被损坏; 难做
+beatings	2	ˈbi:tɪŋz	n. 狠打( beating的复数形式 ); <非正>惨败; 被损坏; 难做
 beatism	10	ˊbiːtizm	n. 披头主义
 beatist	10	ˊbiːtist	n. 披头主义者
 beatitude	8	bi:'ætitju:d	n. 至福, 祝福
 beatle	5	'bi:tl	n. <美俚>小妞,(有男子气概的)独立摩登新女性
 beatles	10	'bi:tlz	n. 披头士合唱（摇滚乐队）
 beatnik	8	'bi:tnik	n. "垮了的一代"的一员
-beatniks	10	'bi:tnɪks	n. 反传统一代成员, （俗称）披头族的人( beatnik的复数形式 )
+beatniks	8	'bi:tnɪks	n. 反传统一代成员, （俗称）披头族的人( beatnik的复数形式 )
 beaton	8		比顿（姓氏）
 beatrice	5	'biәtris	n. 比阿特丽斯（女子名）；碧翠斯（女子名）
 beatrix	7	'biәtriks	n. 比阿特丽克斯(Beatrice的异体)(f.)
-beats	8	bi:ts	n. 音乐节拍；差拍振动；心脏跳动（beat的复数）
+beats	2	bi:ts	n. 音乐节拍；差拍振动；心脏跳动（beat的复数）
 beatster	10	'bi:tstә(r)	n. <美>=beatnik
 beattie	7		n. (Beattie)人名；(英)贝蒂；(意)贝亚蒂耶
 beatty	7		n. (Beatty)人名；(法)贝亚蒂；(英)贝蒂	比蒂
@@ -3408,28 +3408,28 @@ beaumonde	10	mɔnd	[旧]社交界, 上流社会
 beaumont	6	'bәumәnt	n. 博蒙特（姓氏）；博蒙特镇
 beaumontage	10	'bәumɔntidʒ	填孔料(工匠用来填塞木料或金属的孔穴或裂缝)
 beaumonts	10	'bəumɔnt	博蒙特(美国得克萨斯州东南部城市)；博蒙特(男子名)
-beaus	10	bəʊz	n. 喜修饰者( beau的名词复数 ); 纨绔子弟; 情郎; 求爱者
+beaus	6	bəʊz	n. 喜修饰者( beau的名词复数 ); 纨绔子弟; 情郎; 求爱者
 beaut	8	bju:t	n. 漂亮的东西(或人)
 beauteous	9	'bju:tjәs	a. 美丽的
 beauteously	10	ˊbjuːtjәsli	adv. 美地;美丽地
 beauteousness	10	ˊbjuːtjәsnis	n. 美
 beauti-ful	10	'bjuːtɪfʊl; -f(ə)l	adj. 美丽的	出色地	出色的	迷人的
 beautician	8	bju:'tiʃәn	n. 美容师
-beauticians	10	bju:ˈtɪʃənz	n. 美容师( beautician的复数形式 )
+beauticians	8	bju:ˈtɪʃənz	n. 美容师( beautician的复数形式 )
 beautie	10	'bju:tiə	n. 美人儿, 佳人
 beautied	10	'bju:tiə	n. 美人儿, 佳人
 beautification	8	.bju:tifi'keiʃәn	n. 美化
-beautified	10	ˈbju:təˌfaɪd	v. 美化, 装饰( beautify的过去式和过去分词 ); 变美
+beautified	8	ˈbju:təˌfaɪd	v. 美化, 装饰( beautify的过去式和过去分词 ); 变美
 beautifier	10	'bju:tifaiә	n. 美化者
-beautifies	10	ˈbju:təˌfaɪz	v. 美化, 装饰( beautify的第三人称单数 ); 变美
+beautifies	8	ˈbju:təˌfaɪz	v. 美化, 装饰( beautify的第三人称单数 ); 变美
 beautiful	1	'bju:tiful	a. 美丽的
 beautiful people	1	ˈbju:təful ˈpi:pl	上层社会中倡导优美、雅致风尚的有钱时髦人物, 名流
 beautifully	4	'bju:tifuli	adv. 美好地, 漂亮地
 beautifulness	10	ˊbjuːtәfulnis	n. 美丽;好的
 beautify	8	'bju:tifai	vt. 美化, 变美, 修饰
-beautifying	10	ˈbju:təˌfaɪŋ	v. 美化, 装饰( beautify的现在分词 ); 变美
+beautifying	8	ˈbju:təˌfaɪŋ	v. 美化, 装饰( beautify的现在分词 ); 变美
 beautility	10	bju:'tilәti	n. (建筑物、家具等设计中的) 美观实用性
-beauts	10	bju:ts	n. 漂亮的东西或人( beaut的复数形式 )
+beauts	8	bju:ts	n. 漂亮的东西或人( beaut的复数形式 )	n. 漂亮的东西(或人)
 beauty	2	'bju:ti	n. 美, 美人
 beauty contest	3		选美比赛
 beauty culture	2		美容术
@@ -3457,7 +3457,7 @@ beaverbrook	8	'bi:vәbruk	比弗布鲁克(Willian Maxwell Aitken, Lord, 1879-196
 beavercreek	10	ˈbi:vəˌkri:k	比弗克里克（美国俄亥俄州西南部一村庄，代顿的一个居住郊区。人口33， 626）
 beaverette	10	'bi:vәret	n. 人造海狸皮, [军]轻装甲车
 beaverroot	10	'bi:vә,ru:t	香睡莲
-beavers	10	ˈbi:vəz	n. 海狸( beaver的名词复数 ); 海狸皮毛; 棕灰色; 拼命工作的人	v. （海狸似地）拼命工作( beaver的第三人称单数 ); 忙于（某事）, 勤奋工作
+beavers	6	ˈbi:vəz	n. 海狸( beaver的名词复数 ); 海狸皮毛; 棕灰色; 拼命工作的人	v. （海狸似地）拼命工作( beaver的第三人称单数 ); 忙于（某事）, 勤奋工作
 beavertail	10	'bi:vәteil	扇形雷达波束
 beaverteen	10	'bi:vә'ti:n	仿海狸皮绒布, [纺]粗斜纹绒布
 beaverton	10	'bi:vətən	n. 比佛顿（美国俄勒冈州西北部城镇名）
@@ -3473,8 +3473,8 @@ becall	10	bi'kɔl	[古, 口]骂
 becalm	9	bi'kɑ:m	vt. 使安静, 因无风而使停航
 becalmed	8	bi'kɑ:md	a. (帆船)因无风而停止不动的
 becalming	10	biˈkɑ:mɪŋ	v. 使（船等）停住( becalm的现在分词 )
-becalms	10	biˈkɑ:mz	v. 使（船等）停住( becalm的第三人称单数 )
-became	10	bi'keim	become的过去式
+becalms	9	biˈkɑ:mz	v. 使（船等）停住( becalm的第三人称单数 )
+became	1	bi'keim	become的过去式	vi. 变成, 变得	vt. 适合
 becard	10	bei'kɑ:d	伞岛
 becate	10	bi'keit	短环, 短索环
 because	1	bi'kɒ:z	conj. 因为
@@ -3504,9 +3504,9 @@ beckiron	10	'bek,aiәn	(=bick-iron)角砧, 双嘴砧
 beckley	9		n. (Beckley)人名；(英、尼日利)贝克利
 beckman	9		贝克曼（人名）
 beckon	5	'bekәn	v. 招手示意, 召唤, 吸引	n. 表召唤的点头(或手势)
-beckoned	10	ˈbekənd	v. （用头或手的动作）示意, 召唤( beckon的过去式和过去分词 )
-beckoning	8		a. 引诱人的；令人心动的
-beckons	10	ˈbekənz	v. （用头或手的动作）示意, 召唤( beckon的第三人称单数 )
+beckoned	5	ˈbekənd	v. （用头或手的动作）示意, 召唤( beckon的过去式和过去分词 )
+beckoning	5		a. 引诱人的；令人心动的
+beckons	5	ˈbekənz	v. （用头或手的动作）示意, 召唤( beckon的第三人称单数 )
 beckwith	8		n. (Beckwith)人名；(英)贝克威思
 becky	5	'beki	n. [口]上挂钩
 beclamide	10	'beklәmaid	苄氯丙酰胺
@@ -3517,16 +3517,16 @@ beclouds	10	biˈklaudz	v. 使遮暗, 蒙蔽( becloud的第三人称单数 )
 become	1	bi'kʌm	vi. 变成, 变得	vt. 适合
 become aware of	1		v. 知道
 become flat	2	biˈkʌm flæt	泄气
-become interested in	2		对…产生兴趣
-become involved in	2		被卷入…
+become interested in	1		对…产生兴趣
+become involved in	1		被卷入…
 become of	1	biˈkʌm ɔv	发生, 结果是
 become one	1		成为一体, 结合
 become one flesh	3		成为一体
 become one with	1		和….结成一体
 become the mode	3		流行起来,变成时尚
 become used to	1		习惯于...
-becomes	10	biˈkʌmz	v. 变为, 成为( become的第三人称单数 ); 适合; 使（人）显得漂亮; 使好看
-becoming	7	bi'kʌmiŋ	a. 合适的, 适当的
+becomes	1	biˈkʌmz	v. 变为, 成为( become的第三人称单数 ); 适合; 使（人）显得漂亮; 使好看
+becoming	1	bi'kʌmiŋ	a. 合适的, 适当的
 becomingly	10	bi'kʌmiŋli	adv. 合适地, 适当地
 becquerelite	10	,bekә'relait	深黄铀矿
 becrawl	10	bi'krɔ:l	v. 向...爬行, 往...上爬
@@ -3571,20 +3571,20 @@ bedaze	10	bi'deiz	vt. 使眼花缭乱, 使茫然, 使惊呆
 bedazzle	9	bi'dæzl	vt. 使眼花缭乱, 使迷醉
 bedazzled	9	bi'dæzld	a. 眼花缭乱的	v. 使困惑（bedazzle的过去式和过去分词）
 bedazzlement	10	bɪ'dæzlmənt	眼花缭乱
-bedazzles	10	biˈdæzlz	v. 使目眩( bedazzle的第三人称单数 ); 使眼花缭乱; 把（人）弄糊涂; 使（人）迷惑
-bedazzling	10	biˈdæzlɪŋ	v. 使目眩( bedazzle的现在分词 ); 使眼花缭乱; 把（人）弄糊涂; 使（人）迷惑
+bedazzles	9	biˈdæzlz	v. 使目眩( bedazzle的第三人称单数 ); 使眼花缭乱; 把（人）弄糊涂; 使（人）迷惑
+bedazzling	9	biˈdæzlɪŋ	v. 使目眩( bedazzle的现在分词 ); 使眼花缭乱; 把（人）弄糊涂; 使（人）迷惑
 bedbound	10	'bedbajnd	a. 卧床不起的
 bedbug	8	'bedbʌg	n. 臭虫	[医] 臭虫
-bedbugs	10	ˈbedbʌɡz	n. 臭虫, 木虱, 床虱( bedbug的复数形式 )
+bedbugs	8	ˈbedbʌɡz	n. 臭虫, 木虱, 床虱( bedbug的复数形式 )
 bedchamber	8	'bed.tʃeimbә	n. 卧房, 卧室, 寝室
-bedchambers	10	ˈbedtʃeimbəz	n. 卧室( bedchamber的复数形式 ); （君主的）侍寝官
+bedchambers	8	ˈbedtʃeimbəz	n. 卧室( bedchamber的复数形式 ); （君主的）侍寝官
 bedclothes	8	'bedklәuðz	n. 铺盖, 床上用品	[医] 铺盖, 被褥
 bedcover	8	'bed.kʌvә	n. 床罩
 bedcovering	10	'bed,kʌvəriŋ	n. [总称] = bedclothes
 bedcoverings	10	'bed,kʌvəriŋ	n. [总称] = bedclothes
-bedded	8	'bedid	a. [地质]层状的
+bedded	1	'bedid	a. [地质]层状的
 bedder	10	'bedә	n. 管理床铺的人, 供观赏的植物
-bedding	5	'bediŋ	n. 被褥, 寝具, 床上用品, 基床	[机] 褥草, 被褥
+bedding	1	'bediŋ	n. 被褥, 寝具, 床上用品, 基床	[机] 褥草, 被褥
 beddings	8	'bedɪŋ	n. 寝具；（建筑）[建] 基床；（家畜）草垫	a. 适于花坛种植的	vt. 把…栽入苗床（bed的ing形式）	vi. 睡（bed的ing形式）
 beddington	8		n. (Beddington)人名；(英)贝丁顿
 beddo	10	'bedәu	n. 电子床
@@ -3592,9 +3592,9 @@ beddow	8		[人名] [威尔士人姓氏] 贝多来源于古威尔士语, 含义�
 beddy	10	'bedi	a. (石)有天然裂缝而易于裂开的
 bede	6	bi:d	比德(Saint, 673-735, 英国历史学家及神学家)
 bedeck	8	bi'dek	vt. 装饰, 修饰
-bedecked	10	bɪ'dekt	a. 用（旗子或花等）装饰的	v. 装饰, 打扮某物/某人( bedeck的过去式和过去分词 )
-bedecking	10	bɪˈdekɪŋ	v. 装饰, 打扮某物/某人( bedeck的现在分词 )
-bedecks	10	bɪˈdeks	v. 装饰, 打扮某物/某人( bedeck的第三人称单数 )
+bedecked	8	bɪ'dekt	a. 用（旗子或花等）装饰的	v. 装饰, 打扮某物/某人( bedeck的过去式和过去分词 )
+bedecking	8	bɪˈdekɪŋ	v. 装饰, 打扮某物/某人( bedeck的现在分词 )
+bedecks	8	bɪˈdeks	v. 装饰, 打扮某物/某人( bedeck的第三人称单数 )
 beded	10	bedid	pp. 固定
 bedegar	10	'bediɡɑ:	n. 【植物病理学】苔状蔷薇虫瘿, (瘿蜂所致的)针褥瘿
 bedeguar	10	'bedә,^ɑ:	(=bedegar) 苔状蔷薇虫瘿, 针褥瘿
@@ -3608,15 +3608,15 @@ bedeswoman	10	'bi:dz,wjmәn	n. (=beadswoman)救济院受施之女人, 女乞丐
 bedevil	7	bi'devl	vt. 使痛苦, 使苦恼, 虐待
 bedeviled	10	biˈdevəld	v. 折磨( bedevil的过去式和过去分词 ); 使迷惑; 困扰
 bedeviling	10	biˈdevəlɪŋ	v. 折磨( bedevil的现在分词 ); 使迷惑; 困扰
-bedevilled	10	biˈdevəld	v. 折磨( bedevil的过去式和过去分词 ); 使迷惑; 困扰
-bedevilling	10	biˈdevəlɪŋ	v. 折磨( bedevil的现在分词 ); 使迷惑; 困扰
-bedevils	10	biˈdevəlz	v. 折磨( bedevil的第三人称单数 ); 使迷惑; 困扰
+bedevilled	7	biˈdevəld	v. 折磨( bedevil的过去式和过去分词 ); 使迷惑; 困扰
+bedevilling	7	biˈdevəlɪŋ	v. 折磨( bedevil的现在分词 ); 使迷惑; 困扰
+bedevils	7	biˈdevəlz	v. 折磨( bedevil的第三人称单数 ); 使迷惑; 困扰
 bedew	10	bi'dju:	vt. 沾湿
 bedewed	10	'bɪdju:d	a. 为…所沾湿的	v. 沾湿( bedew的过去式和过去分词 )
 bedewer	10	bɪ'djuː	vt. 使被露珠(或泪、汗)沾湿, 润湿：
 bedfast	10	'bedfɑ:st	a. 卧床不起的	[医] 卧床不起的
 bedfellow	7	'bed.felәu	n. 同床者, 伙伴
-bedfellows	10	ˈbedˌfeləuz	n. 同床者( bedfellow的复数形式 ); 共睡者; （尤指在商业或政治上）关系密切的伙伴; 同事
+bedfellows	7	ˈbedˌfeləuz	n. 同床者( bedfellow的复数形式 ); 共睡者; （尤指在商业或政治上）关系密切的伙伴; 同事
 bedford	5	'bedfәd	n. 贝德福德（英格兰一郡及该郡之首府）；贝德福德（美国俄亥俄州城市）；贝德福德（男子名）
 bedford cord	5		n. 坚实的粗条布
 bedfords	10	'bedfəd	贝德福德(英国英格兰贝德福德郡首府)；= Bedfordshire
@@ -3633,9 +3633,9 @@ bedim	10	bi'dim	vt. 使模糊, 使昏暗, 使朦胧
 bedimmed	10	'bɪdɪmd	a. 凝的	v. 使（视力、思想等）模糊不清( bedim的过去式和过去分词 )
 bedimming	10	'bɪdɪmɪŋ	v. 使（视力、思想等）模糊不清( bedim的现在分词 )
 bedizen	8	bi'daizn	vt. 俗丽地打扮(或装饰)
-bedizened	10	biˈdaiznd	v. 华丽而俗气地打扮（装扮）( bedizen的过去式和过去分词 )
-bedizening	10	biˈdaiznɪŋ	v. 华丽而俗气地打扮（装扮）( bedizen的现在分词 )
-bedizens	10	biˈdaiznz	v. 华丽而俗气地打扮（装扮）( bedizen的第三人称单数 )
+bedizened	8	biˈdaiznd	v. 华丽而俗气地打扮（装扮）( bedizen的过去式和过去分词 )
+bedizening	8	biˈdaiznɪŋ	v. 华丽而俗气地打扮（装扮）( bedizen的现在分词 )
+bedizens	8	biˈdaiznz	v. 华丽而俗气地打扮（装扮）( bedizen的第三人称单数 )
 bedjacket	10	ˈbeddʒækɪt	n. 床上穿的短上衣
 bedkey	10	'bedki:	n. 装/拆床架用的板钳
 bedlam	8	'bedlәm	n. 混乱, 喧闹, 疯人院	[医] 精神病院, 精神病
@@ -3651,7 +3651,7 @@ bedmates	10	'bedmeɪt	n. 同床者；夫或妻
 bednorz	10	ˈbednɔ:ts	贝德纳兹; J.格奥尔格（（生于 1950） 德国物理学家; 因其在超导方面首创性的研究; 获1987年诺贝尔奖）
 bedouin	9	'beduin	n. 贝都因人(游牧阿拉伯人)
 bedpan	8	'bedpæn	n. 便盆, 暖床用长柄炭炉	[医] 便盆
-bedpans	10	ˈbedpænz	n. （病人在床上用的）便盆( bedpan的复数形式 )
+bedpans	8	ˈbedpænz	n. （病人在床上用的）便盆( bedpan的复数形式 )
 bedplate	10	'bedpleit	n. 底板, 座板
 bedpost	8	'bedpәust	n. 床柱
 bedquilt	10	'bedkwɪlt	n. 棉被
@@ -3673,7 +3673,7 @@ bedroom furniture	3	ˈbedˌru:m ˈfə:nitʃə	卧室家具
 bedroom suburb	3	ˈbedˌru:m ˈsʌbə:b	<美>城郊宿舍区
 bedroom suite	4		卧室系列家具
 bedroomed	8	'bedruːm; -rʊm	n. 卧室, 寝室；(火车)卧铺单间	a. 与性爱有关的, 男女性爱的；性感的, 色情的, 激起性欲的；卧室(内)的
-beds	8		n. 床上用品, 床组（bed复数）
+beds	1		n. 床上用品, 床组（bed复数）
 bedsettee	10	'bedse'ti:	n. <英>(放下靠背等可变成单人或双人床的)两用沙发椅,沙发床
 bedsheet	7	'bed.ʃi:t	n. 床单
 bedside	5	'bedsaid	n. 床边	a. 床边的, 临床的
@@ -3684,11 +3684,11 @@ bedsonia	10	,bed'sәjniә	n. 衣原体属微生物,贝宗(氏)体属微生物
 bedsore	9	'bedsɒ:	n. 褥疮	[医] 褥疮
 bedspace	10	'bedspeis	n. 可以放床位的空间
 bedspread	7	'bedspred	n. 床单, 床罩
-bedspreads	10	ˈbedˌspredz	n. 床罩( bedspread的复数形式 )
+bedspreads	7	ˈbedˌspredz	n. 床罩( bedspread的复数形式 )	n. 床单, 床罩
 bedspring	8	'bedspriŋ	n. 床垫的弹簧	[电] 床簧
 bedstand	9	'bedstænd	床头柜
 bedstead	8	'bedsted	n. 床架
-bedsteads	10	ˈbedstedz	n. 床架, 床的框架( bedstead的复数形式 )
+bedsteads	8	ˈbedstedz	n. 床架, 床的框架( bedstead的复数形式 )
 bedstock	10	'bedstɒk	<英>床架
 bedstraw	10	'bedstrɒ:	n. 篷子菜
 bedtick	10	'bedtik	n. 褥套
@@ -3719,7 +3719,7 @@ beechcraft	10	'bi:tʃkrɑ:ft; -kræft	n. 【商标】(美国比奇公司制造�
 beechdrops	10	bi:tʃd'rɒps	n. 山毛榉寄生（北美东部的一种一年生褐色植物（美国山毛榉寄生）; 叶子呈鳞状; 发白的管状花上带有褐紫色条纹; 寄生于山毛榉树
 beechen	10	'bi:tʃәn	a. 山毛榉制的
 beecher	9	'bi:tʃә	比彻
-beeches	10	bi:tʃiz	n. 山毛榉( beech的名词复数 ); 山毛榉木材
+beeches	5	bi:tʃiz	n. 山毛榉( beech的名词复数 ); 山毛榉木材
 beechey	9		n. (Beechey)人名；(英)比奇
 beeching	8	biːtʃ	[植物]	a. 山毛榉科或壳斗科 (Fagaceae) 树的；山毛榉木材的	n. 山毛榉, 水青冈[壳斗科水青冈属或山毛榉属 (Fagus) 落叶乔木植物的通称]；柏；山毛榉科 (Fagaceae) 植物
 beechnut	9	'bi:tʃnʌt	n. 山毛榉果实
@@ -3744,18 +3744,18 @@ beefburger	8	'bɛdbɝɡɚ	n. 德式牛排；汉堡包（等于hamburger）
 beefcake	9	'biːfkeɪk	n. 男子健美照片
 beefcakery	10	'bi:f,keikri	n. <俚>(通常为全裸的)展示男性健美的摄影
 beefeater	9	'bi:f.i:tә	n. 吃牛肉者, 壮汉, 守卫
-beefed	10	biːf	n. 牛肉；肌肉；食用牛；牢骚	vi. 抱怨, 告发；发牢骚	vt. 养；加强
+beefed	3	biːf	n. 牛肉；肌肉；食用牛；牢骚	vi. 抱怨, 告发；发牢骚	vt. 养；加强
 beefed-up	10	ˈbi:ftˈʌp	a. 被加强了, 被加大了
 beefer	10	'bi:fә	n. 发牢骚者；告密者
-beefier	10	ˈbi:fi:ə	a. 牛肉似的( beefy的比较级 ); 结实的, 肌肉发达的
-beefing	10	biːf	n. 牛肉；肌肉；食用牛；牢骚	vi. 抱怨, 告发；发牢骚	vt. 养；加强
+beefier	7	ˈbi:fi:ə	a. 牛肉似的( beefy的比较级 ); 结实的, 肌肉发达的
+beefing	3	biːf	n. 牛肉；肌肉；食用牛；牢骚	vi. 抱怨, 告发；发牢骚	vt. 养；加强
 beefmaster	10	'bi:f,mɑ:stə; -mæstə	n. 肉牛王；肉用牛肉牛王
 beefsteak	8	'bi:fsteik	n. 牛排
 beefwood	10	'bi:fwud	n. 木麻黄
 beefy	7	'bi:fi	a. (牛)多肉的, 象牛肉的, 粗壮的, 结实的
 beegerite	10	'bi:^ә,rait	银辉铋铅矿
 beehive	7	'bi:haiv	n. 蜂窝, 蜂箱	[机] 集气架, 蜂巢
-beehives	10	ˈbi:ˌhaɪvz	n. 蜂窝( beehive的复数形式 ); 蜂巢; 蜂箱; 拥挤的地方
+beehives	7	ˈbi:ˌhaɪvz	n. 蜂窝( beehive的复数形式 ); 蜂巢; 蜂箱; 拥挤的地方
 beehouse	10	'bi:hajs	n. 养蜂场
 beekeeper	7	'bi:fki:pә	n. 养蜂人
 beekeeping	8	'bi:,ki:piŋ	n. 养蜂
@@ -3764,13 +3764,13 @@ beeline	7	'bi:lain	n. 笔直线
 beelined	10	'biːlaɪn	n. 直线
 beelzebub	9	bi:'elzibʌb	n. 魔王, 魔鬼
 beemaster	10	'bi:mɑ:stә	n. 养蜂人
-been	10	bi:n	be的过去分词
+been	1	bi:n	be的过去分词	v. 是, 表示, 在	[计] 后端, 总线允许
 beep	6	bi:p	n. 短而尖的声音, 嘟	v. 嘟嘟响
 beep-beep	10	'bi:p,bi:p	n. 喇叭；嘟嘟声
-beeped	10	bi:pt	v. 嘟嘟响( beep的过去式和过去分词 )
+beeped	6	bi:pt	v. 嘟嘟响( beep的过去式和过去分词 )	n. 短而尖的声音, 嘟	v. 嘟嘟响
 beeper	7		n. 驾驶飞机的遥控人员	[计] 报警器, 声信号装置
-beeping	8	bi:pɪŋ	v. 嘟嘟响( beep的现在分词 )
-beeps	10	bi:ps	n. 哔哔声( beep的名词复数 )	v. 嘟嘟响( beep的第三人称单数 )
+beeping	6	bi:pɪŋ	v. 嘟嘟响( beep的现在分词 )	n. 短而尖的声音, 嘟	v. 嘟嘟响
+beeps	6	bi:ps	n. 哔哔声( beep的名词复数 )	v. 嘟嘟响( beep的第三人称单数 )
 beer	2	biә	n. 啤酒	[化] 啤酒
 beer barrel	3	biə ˈbærəl	n. 啤酒桶
 beer belly	3		大肚子
@@ -3797,15 +3797,15 @@ beerless	10	'biәlis	a. 没有(或不供应)啤酒的
 beermat	10	bɪər'meɪt	n. （酒吧里的）啤酒杯垫
 beerslinger	10	'biә,sliŋә(r)	n. <美俚>酒吧侍者
 beery	9	'biәri	a. 啤酒的, 象啤酒的, 喝啤酒喝醉的
-bees	9		n. 蜜蜂（bee的复数）
+bees	4		n. 蜜蜂（bee的复数）	n. 蜜蜂, 聚会
 beeson	9		n. (Beeson)人名；(英)比森
 beesting	10	'bi:stiŋ	n. 蜂螫的肿块
 beestings	10	'bi:stiŋz	n. 牝牛产后的初乳
 beeston	8		n. (Beeston)人名；(英)比斯顿
 beeswax	7	'bi:zwæks	n. 蜂蜡, 蜜蜡	vt. 用蜡上光
-beeswaxed	10	'biːzwæks	n. 蜂蜡(用于制作蜡烛、擦光剂等)；(用蜂蜡制的)黄蜡	vt., vi. 用蜡上光；用蜡擦；用蜡涂；用蜡处理：
-beeswaxes	10	'biːzwæks	vt. 涂蜜蜡	n. 蜂蜡
-beeswaxing	10	'biːzwæks	n. 蜂蜡(用于制作蜡烛、擦光剂等)；(用蜂蜡制的)黄蜡	vt., vi. 用蜡上光；用蜡擦；用蜡涂；用蜡处理：
+beeswaxed	7	'biːzwæks	n. 蜂蜡(用于制作蜡烛、擦光剂等)；(用蜂蜡制的)黄蜡	vt., vi. 用蜡上光；用蜡擦；用蜡涂；用蜡处理：
+beeswaxes	7	'biːzwæks	vt. 涂蜜蜡	n. 蜂蜡
+beeswaxing	7	'biːzwæks	n. 蜂蜡(用于制作蜡烛、擦光剂等)；(用蜂蜡制的)黄蜡	vt., vi. 用蜡上光；用蜡擦；用蜡涂；用蜡处理：
 beeswing	10	'bi:z,wiŋ	n. 陈年葡萄酒表面上的浮薄膜, 有此种浮膜之陈年老酒
 beet	5	bi:t	n. 甜菜(根)	[化] 甜菜
 beethoven	5	'beitәuvәn	n. 贝多芬
@@ -3813,14 +3813,14 @@ beetle	5	'bi:tl	n. 甲虫, 大槌	vi. 快速移动	vt. 捶
 beetle off	5		离开
 beetle-brain	10	'bi:tlbrein	n. 傻瓜
 beetle-crusher	10	'bi:tl,krʌʃә(r)	n. 大脚, 大靴子
-beetled	10	ˈbi:tld	v. 快速移动( beetle的过去式和过去分词 )
+beetled	5	ˈbi:tld	v. 快速移动( beetle的过去式和过去分词 )
 beetlehead	10	'bi:tlhed	n. 笨蛋, 呆子
 beetleheaded	10	'bi:tlhedid	a. 笨的
-beetles	10	'biːt(ə)lz	n. 甲虫( beetle的名词复数 )
-beetling	10	'bi:tliŋ	a. 突出的	[机] 搅打, 捣碎
+beetles	5	'biːt(ə)lz	n. 甲虫( beetle的名词复数 )
+beetling	5	'bi:tliŋ	a. 突出的	[机] 搅打, 捣碎
 beeton	9		比顿（姓氏）
 beetroot	8	'bi:tru:t	n. 甜菜根
-beets	10	bi:ts	n. 甜菜( beet的复数形式 ); <美>甜菜根; （因愤怒、难堪或觉得热而）脸红
+beets	5	bi:ts	n. 甜菜( beet的复数形式 ); <美>甜菜根; （因愤怒、难堪或觉得热而）脸红
 beetsugar	10	ˊbiːtʃuːgә	n. 甜菜糖
 beeturia	10	'bi:tu:riә	甜菜尿(吃甜菜根后尿呈红色)
 beeves	10	bi:vz	pl. 牛肉
@@ -3829,13 +3829,13 @@ bef	9		abbr. 在…以前（before）
 befall	6	bi'fɒ:l	v. 降临(于)
 befallen	@befall
 befalling	10	bɪˈfɔ:lɪŋ	v. 降临到（某人）头上, 发生( befall的现在分词 )
-befalls	10	bɪˈfɔ:lz	v. 降临到（某人）头上, 发生( befall的第三人称单数 )
+befalls	6	bɪˈfɔ:lz	v. 降临到（某人）头上, 发生( befall的第三人称单数 )
 befanamite	10	bi'fænә,mait	钪石
-befell	10	bi'fel	befall的过去式
+befell	6	bi'fel	befall的过去式	v. 降临(于)
 befit	6	bi'fit	vt. 适合于, 适宜于
-befits	10	biˈfits	v. 适合于（某人）, 合适( befit的第三人称单数 )
-befitted	10	'bɪfɪtɪd	v. 适合于（某人）, 合适( befit的过去式和过去分词 )
-befitting	10	bi'fitiŋ	a. 适合的, 适当的, 合适的
+befits	6	biˈfits	v. 适合于（某人）, 合适( befit的第三人称单数 )
+befitted	6	'bɪfɪtɪd	v. 适合于（某人）, 合适( befit的过去式和过去分词 )
+befitting	6	bi'fitiŋ	a. 适合的, 适当的, 合适的
 befittingly	10	bi'fitiŋli	adv. 适当地, 适宜地
 beflower	10	bi'flauə	vt. 洒鲜花于；用鲜花铺盖：
 befog	10	bi'fɒg	vt. 罩入雾中, 使困惑, 使模糊
@@ -3852,7 +3852,7 @@ before day	1		adv. 天亮之前
 before everything	1		首先,当务之急
 before long	1		不久以后
 before the flood	3		洪荒之前,在史前时期
-before the times	5		在时代前头
+before the times	1		在时代前头
 before the wind	2		顺风
 before the world	1		在全世界面前, 公然地
 before this	1		在这以前
@@ -3864,22 +3864,22 @@ befores	10	bɪ'fɔː	prep. 在…之前，先于	adv. 以前；在前	conj. 在�
 beforetime	10	bi'fɒ:taim	adv. 以前, 从前
 beforsite	10	bi'fɔ:sait	镁云碳酸岩
 befoul	9	bi'faul	vt. 弄脏
-befouled	10	biˈfauld	v. 弄臭( befoul的过去式和过去分词 ); 弄脏; 使堕落; 败坏
-befouling	10	biˈfaulɪŋ	v. 弄臭( befoul的现在分词 ); 弄脏; 使堕落; 败坏
-befouls	10	biˈfaulz	v. 弄臭( befoul的第三人称单数 ); 弄脏; 使堕落; 败坏
+befouled	9	biˈfauld	v. 弄臭( befoul的过去式和过去分词 ); 弄脏; 使堕落; 败坏
+befouling	9	biˈfaulɪŋ	v. 弄臭( befoul的现在分词 ); 弄脏; 使堕落; 败坏
+befouls	9	biˈfaulz	v. 弄臭( befoul的第三人称单数 ); 弄脏; 使堕落; 败坏
 befriend	6	bi'frend	vt. 待人如友, 扶助
-befriended	10	bɪˈfrendid	v. 以朋友的方式对待, 照顾( befriend的过去式和过去分词 ); 帮助
+befriended	6	bɪˈfrendid	v. 以朋友的方式对待, 照顾( befriend的过去式和过去分词 ); 帮助
 befriender	10	bɪf'rendər	扶助者, 恩人
-befriending	10	bɪˈfrendɪŋ	v. 以朋友的方式对待, 照顾( befriend的现在分词 ); 帮助
-befriends	10	bɪˈfrendz	v. 以朋友的方式对待, 照顾( befriend的第三人称单数 ); 帮助
+befriending	6	bɪˈfrendɪŋ	v. 以朋友的方式对待, 照顾( befriend的现在分词 ); 帮助
+befriends	6	bɪˈfrendz	v. 以朋友的方式对待, 照顾( befriend的第三人称单数 ); 帮助
 befringe	10	bi'frindʒ	v. 饰以边
 befrogged	10	bi'frɔ^d	a. 饰有盘花钮扣的
 befuddle	8	bi'fʌdl	vt. 使昏沉, 使迷惑, 使糊涂
 befuddled	7	bi'fʌdld	a. 昏沉的, 糊里糊涂的	v. 使…迷惑；使…烂醉（befuddle的过去分词）
 befuddlement	9		[医] 迷惘, 迷糊
 befuddlements	10	bi'fʌdlmənt	n. 迷惑
-befuddles	10	biˈfʌdlz	v. 使烂醉( befuddle的第三人称单数 ); 使迷惑不解
-befuddling	10	biˈfʌdlɪŋ	v. 使烂醉( befuddle的现在分词 ); 使迷惑不解
+befuddles	8	biˈfʌdlz	v. 使烂醉( befuddle的第三人称单数 ); 使迷惑不解
+befuddling	8	biˈfʌdlɪŋ	v. 使烂醉( befuddle的现在分词 ); 使迷惑不解
 befur	10	bi'fə:	vt. 饰以毛皮；为…提供毛皮：
 beg	3	beg	v. 乞求, 乞讨, 请求
 beg for	3		乞求,恳求
@@ -3889,7 +3889,7 @@ beg the question	3		避重就轻,不正面回答问题,回避要害
 beg to differ	3		恕不同意
 beg your pardon	4		请原谅
 begad	10	bi'gæd	interj. 天哪
-began	10	bi'gæn	begin的过去式
+began	1	bi'gæn	begin的过去式	v. 开始	[计] 开始
 begar	10	'bei^ɑ:(r)	<印地>n.强迫劳动,苦役
 begat	9	bi'^æt	v. <废> beget的过去式
 begats	10	bi'^æts	n. 系谱, 宗谱
@@ -3897,9 +3897,9 @@ begem	10	bi'dʒem	vt.用宝石装饰, 使如同镶宝石一般
 begemmed	10	bi'dʒem	-gemmed,-gemming	vt. 用宝石镶饰：；使似镶宝石一样
 begemming	10	bi'dʒem	-gemmed,-gemming	vt. 用宝石镶饰：；使似镶宝石一样
 beget	7	bi'get	vt. 为某人之生父, 招致, 产生, 引起
-begets	10	bɪˈgets	v. <文>为…之生父( beget的第三人称单数 ); 产生, 引起
+begets	7	bɪˈgets	v. <文>为…之生父( beget的第三人称单数 ); 产生, 引起
 begetter	9	bi'getə	n. 生产者；父
-begetting	10	bɪ'ɡetɪŋ	v. <文>为…之生父( beget的现在分词 ); 产生, 引起
+begetting	7	bɪ'ɡetɪŋ	v. <文>为…之生父( beget的现在分词 ); 产生, 引起
 begg	9		贝格
 beggar	5	'begә	n. 乞丐	vt. 使贫穷, 使成乞丐
 beggar's-ticks	10	'begɚstɪks	鬼针
@@ -3907,12 +3907,12 @@ beggar-lice	10	'be^әlais	n. 紫草科各属及其种子
 beggardom	10	'begәdәm	n. 乞丐王国, 乞丐们, 赤贫
 beggared	10	'begə	n. 乞丐；穷人；家伙	vt. 使贫穷；使沦为乞丐
 beggarhood	10	'be^әhjd	n. (=beggardom)乞丐的境遇(身分)
-beggaring	10	'begə	n. 乞丐；穷人；家伙	vt. 使贫穷；使沦为乞丐
+beggaring	5	'begə	n. 乞丐；穷人；家伙	vt. 使贫穷；使沦为乞丐
 beggarliness	10	'begәlinis	n. 贫穷, 赤贫, 卑贱
 beggarly	9	'begәli	a. 象乞丐的, 赤贫的
-beggars	10	ˈbeɡəz	n. 乞丐( beggar的名词复数 ); 家伙
+beggars	5	ˈbeɡəz	n. 乞丐( beggar的名词复数 ); 家伙
 beggary	10	'begәri	n. 赤贫, 行乞
-begging	7		v. 乞讨, 乞求；行乞（beg的现在分词形式）
+begging	3		v. 乞讨, 乞求；行乞（beg的现在分词形式）	v. 乞求, 乞讨, 请求
 beghard	10	'beɡəd; bi'ɡɑ:d	n. (13～14世纪比利时、荷兰、法国、德国等的)贝格哈德男修会修士
 beghards	10	'beɡəd; bi'ɡɑ:d	n. (13～14世纪比利时、荷兰、法国、德国等的)贝格哈德男修会修士
 begin	1	bi'gin	v. 开始	[计] 开始
@@ -3925,10 +3925,10 @@ begin with	1		以…开始,首先
 begin-ning	10	bɪ'gɪnɪŋ	n. 开始；起点	v. 开始；创建（begin的ing形式）
 begining	10	bɪ'gɪn	vi. 开始：；开始存在；开始出现, 呈现；形成；产生；始于, 源于：	vt. 开始, 着手于；开始进行：；作开头部分, 作…的开端, 在…中居首位；在…中最先出现：
 beginner	5	bi'ginә	n. 初学者
-beginners	8		n. 初学者；生手；首创者（beginner的复数）
-beginning	2	bi'giniŋ	n. 开始
-beginnings	10	biˈɡiniŋz	n. 开始( beginning的复数形式 ); 根源; 原始思想; 前兆
-begins	10	bɪ'ɡɪnz	v. 开始( begin的第三人称单数 ); 着手; 创始; 创办
+beginners	5		n. 初学者；生手；首创者（beginner的复数）
+beginning	1	bi'giniŋ	n. 开始
+beginnings	1	biˈɡiniŋz	n. 开始( beginning的复数形式 ); 根源; 原始思想; 前兆
+begins	1	bɪ'ɡɪnz	v. 开始( begin的第三人称单数 ); 着手; 创始; 创办
 begird	10	bi'gә:d	vt. 围绕, 用绳缚
 begirded	10	bed'ʒɜ:dɪd	v. 围绕, 缚, 以带子缠绕( begird的过去式和过去分词 )
 begirt	10	bed'ʒɜ:t	a. 被包围的, 被围的	v. 围绕, 缚, 以带子缠绕( begird的过去式和过去分词 )
@@ -3942,28 +3942,28 @@ begone	10	bi'gɒn	vi. 走开
 begonia	8	bi'gәunjә	n. 秋海棠属植物, 秋海棠
 begore	10	bi'^ɔ:	抹血, 涂血
 begorra	10	bɪˈgɒrə	int. by God! 的爱尔兰形式
-begot	10	bi'gɒt	beget的过去式和过去分词
+begot	7	bi'gɒt	beget的过去式和过去分词	vt. 为某人之生父, 招致, 产生, 引起
 begotten	9	bi'gɒtn	beget的过去分词
 begrime	10	bi'graim	vt. 弄脏
 begrimed	10	bɪ'graɪmd	a. 污秽的	v. 积垢, 弄脏( begrime的过去式和过去分词 )
 begrimer	10	bɪ'graɪm	vt. 以(尘垢、油渍、烟灰等)玷污, 覆盖, 使积灰；弄脏；弄污：；玷污；败坏：
 begrudge	7	bi'grʌdʒ	vt. 嫉妒, 羡慕, 勉强允给, 吝惜
-begrudged	10	bɪˈgrʌdʒd	v. 嫉妒( begrudge的过去式和过去分词 ); 勉强做; 不乐意地付出; 吝惜
-begrudges	10	bɪˈgrʌdʒz	v. 嫉妒( begrudge的第三人称单数 ); 勉强做; 不乐意地付出; 吝惜
-begrudging	10	bɪˈgrʌdʒɪŋ	v. 嫉妒( begrudge的现在分词 ); 勉强做; 不乐意地付出; 吝惜
+begrudged	7	bɪˈgrʌdʒd	v. 嫉妒( begrudge的过去式和过去分词 ); 勉强做; 不乐意地付出; 吝惜
+begrudges	7	bɪˈgrʌdʒz	v. 嫉妒( begrudge的第三人称单数 ); 勉强做; 不乐意地付出; 吝惜
+begrudging	7	bɪˈgrʌdʒɪŋ	v. 嫉妒( begrudge的现在分词 ); 勉强做; 不乐意地付出; 吝惜
 begrudgingly	8		adv. 不乐意, 勉强地
-begs	10	beɡz	v. 乞讨( beg的第三人称单数 ); 乞求; 请求; （狗蹲坐在后腿上将前爪抬起）等食物
+begs	3	beɡz	v. 乞讨( beg的第三人称单数 ); 乞求; 请求; （狗蹲坐在后腿上将前爪抬起）等食物
 beguile	7	bi'gail	vt. 诱骗
-beguiled	10	bɪˈgaɪld	v. 欺骗( beguile的过去式和过去分词 ); 使陶醉; 使高兴; 消磨（时间等）
+beguiled	7	bɪˈgaɪld	v. 欺骗( beguile的过去式和过去分词 ); 使陶醉; 使高兴; 消磨（时间等）
 beguilement	10	bi'gailmәnt	n. 欺骗, 欺瞒, 轻松地消磨(时间)
 beguiler	10	bi'gailә	n. 欺骗者, 消遣者
-beguiles	10	bɪˈgaɪlz	v. 欺骗( beguile的第三人称单数 ); 使陶醉; 使高兴; 消磨（时间等）
+beguiles	7	bɪˈgaɪlz	v. 欺骗( beguile的第三人称单数 ); 使陶醉; 使高兴; 消磨（时间等）
 beguiling	7	bi'gailiŋ	a. 欺骗的, 有趣的
 beguilingly	10	bi'grʌdʒiŋli	adv. 欺骗地；有趣地
 beguin	10	bei'^æn	调戏
 beguine	10	bi'gi:n	n. 比津舞
 begum	8	'beigәm	n. 穆斯林国家的王后(或公主)
-begun	10	bi'gʌn	begin的过去分词
+begun	1	bi'gʌn	begin的过去分词	v. 开始	[计] 开始
 behalf	4	bi'hɑ:f	n. 利益, 方面
 behalves	10	biˈhɑ:fs	n. 方面, 利益, 赞同( behalf的名词复数 )
 behan	9		贝汉（人名）
@@ -3975,9 +3975,9 @@ behave oneself	5		使举止规矩, 使运转正常
 behave well to	3		对某人有礼貌
 behave with	3		对付,对待,与…打交道
 behave yourself	3	biˈheiv jɔ:ˈself	行为规矩些
-behaved	10	biˈheivd	v. （行为或举止）表现( behave的过去式和过去分词 ); 工作; （使）守规矩
-behaves	10	biˈheivz	v. （行为或举止）表现( behave的第三人称单数 ); 工作; （使）守规矩
-behaving	10	biˈheivɪŋ	v. （行为或举止）表现( behave的现在分词 ); 工作; （使）守规矩
+behaved	3	biˈheivd	v. （行为或举止）表现( behave的过去式和过去分词 ); 工作; （使）守规矩
+behaves	3	biˈheivz	v. （行为或举止）表现( behave的第三人称单数 ); 工作; （使）守规矩
+behaving	3	biˈheivɪŋ	v. （行为或举止）表现( behave的现在分词 ); 工作; （使）守规矩
 behavior	1	bi'heivjә	n. 行为, 举止	[医] 行为
 behavior modification	3	bɪˈheɪvjə ˌmɔdəfɪˈkeɪʃən	行为修正
 behavior modification technique	3		行为疗法技术
@@ -3989,7 +3989,7 @@ behaviorism	8	bi'heiviәriz(ә)m	n. 行为主义
 behaviorist	7		n. 行为主义者	[医] 行为主义者
 behavioristic	9	bi.heivjә'ristik	a. 行动主义的
 behaviorists	10	bi'heivjərist	n. 行为主义者
-behaviors	10	bɪheɪ'vi:əʊz	n. 行为( behavior的复数形式 ); 态度; （机器等的）运转状态; （事物的）反应
+behaviors	1	bɪheɪ'vi:əʊz	n. 行为( behavior的复数形式 ); 态度; （机器等的）运转状态; （事物的）反应
 behaviour	1	bi'heivjә	n. 行为, 举止	[计] 特性, 性能, 特点, 行为, 动作, 状态
 behavioural	4	bi'heivjәrәl	a. 行为的
 behaviouralist	10	bi'heivjərəlist	n. ,adj. behaviouralism的变形
@@ -3998,21 +3998,21 @@ behaviourism	8	bi'heivjәrizəm	n. <英>行动主义
 behaviourist	8	-rist	n. 行为主义者
 behaviouristic	10	bi.heivjә'ristik	a. 行动主义的
 behead	7	bi'hed	vt. 斩首, 砍头
-beheaded	9	bi'hedid	a. 身首异处的	v. 砍头（behead的过去分词）
-beheading	8		[法] 斩首
-beheads	10	bɪˈhedz	v. 砍（某人的）头, 砍头处决( behead的第三人称单数 )
+beheaded	7	bi'hedid	a. 身首异处的	v. 砍头（behead的过去分词）
+beheading	7		[法] 斩首
+beheads	7	bɪˈhedz	v. 砍（某人的）头, 砍头处决( behead的第三人称单数 )
 beheld	8	bi'held	behold的过去式和过去分词
 behemoth	6	bi'hi:mɔθ	n. 庞然大物
 behenate	10	bi'heneit	山嵛酸盐[酯]
 behest	7	bi'hest	n. 命令
-behests	10	bɪˈhests	n. <文>命令, 吩咐, 请求( behest的复数形式 )	v. <文>命令, 吩咐, 请求( behest的第三人称单数 )
+behests	7	bɪˈhests	n. <文>命令, 吩咐, 请求( behest的复数形式 )	v. <文>命令, 吩咐, 请求( behest的第三人称单数 )
 behind	1	bi'haind	adv. 在后地	prep. 在...背后
-behind closed door	3		与外界隔绝地;秘密地
+behind closed door	1		与外界隔绝地;秘密地
 behind in	1		误期,落后,耽搁,拖延
 behind schedule	3		落后于预定计划
 behind the curtain	3		幕后, 秘密
 behind the requirement	2		赶不上要求,不能满足要求,供不应求
-behind the times	5		过时
+behind the times	1		过时
 behind time	1		迟了
 behind with	1		落后,拖延,耽搁
 behind-the-scenes	7	bi'haindðә'si:nz	a. 幕后的
@@ -4022,8 +4022,8 @@ behn	9		[人名] 贝恩
 behold	5	bi'hәuld	vt. 看到, 注视	vi. 看
 beholden	7	bi'hәudәn	a. 负有义务的, 受惠的
 beholder	7	bi'hәjldә(r)	n. 观看者
-beholding	10	bɪˈhəʊldɪŋ	v. 看, 注视( behold的现在分词 ); 瞧; 看呀; （叙述中用于引出某人意外的出现）哎哟
-beholds	10	bɪˈhəʊldz	v. 看, 注视( behold的第三人称单数 ); 瞧; 看呀; （叙述中用于引出某人意外的出现）哎哟
+beholding	5	bɪˈhəʊldɪŋ	v. 看, 注视( behold的现在分词 ); 瞧; 看呀; （叙述中用于引出某人意外的出现）哎哟
+beholds	5	bɪˈhəʊldz	v. 看, 注视( behold的第三人称单数 ); 瞧; 看呀; （叙述中用于引出某人意外的出现）哎哟
 behoof	10	bi'hu:f	n. 好处, 利益	[法] 利益, 利润, 用途
 behoove	7	bi'hu:v	vt. 理应, 应该	vi. 理所当然
 behooved	10	biˈhəuvd	v. 适宜( behoove的过去式和过去分词 )
@@ -4039,11 +4039,11 @@ beignet	8	bei'jei	[法]带馅煎饼
 beijing	5	beidʒiŋ	[经] 北京
 beijings	10	'bei'dʒiŋ	n. 北京（等于Peking或Pekin）
 beiner	10	bi:n	adj. [苏格兰英语]；舒适的
-being	2	'bi:iŋ	n. 存在, 性质, 生命, 人, 生物, be的现在分词
-being as	2		既然,由于…
+being	1	'bi:iŋ	n. 存在, 性质, 生命, 人, 生物, be的现在分词
+being as	1		既然,由于…
 being-in-itself	10	ˈbi:ɪŋ in itˈself	自生
 beingless	10	'bi:iŋlis	a. 不存在的
-beings	10	'bi:ɪŋz	n. 人; 生物（ being的复数形式 ）; 存在; 思想感情; 身心
+beings	1	'bi:ɪŋz	n. 人; 生物（ being的复数形式 ）; 存在; 思想感情; 身心
 beirut	5	.bei'ru:t	n. 贝鲁特
 beiruts	10	beiˈru:t	n. 贝鲁特（黎巴嫩一港口）
 beis	10	bei	abbr. 行为事件访谈法（Behavioral Event Interview）	n. (Bei)人名；(越)倍；(葡、意)贝伊
@@ -4069,9 +4069,9 @@ belabor	8	bi'leibә	vt. 痛打	[法] 殴打, 鞭打, 辱骂
 belabored	10	bɪˈleɪbəd	v. 毒打一顿( belabor的过去式和过去分词 ); 责骂; 就…作过度的说明; 向…唠叨
 belaboring	10	bɪˈleɪbərɪŋ	v. 毒打一顿( belabor的现在分词 ); 责骂; 就…作过度的说明; 向…唠叨
 belabour	9	bi'leibә	vt. 痛打
-belaboured	10	bɪˈleɪbəd	v. 痛打, 责骂( belabour的过去式和过去分词 )
-belabouring	10	bɪˈleɪbərɪŋ	v. 痛打, 责骂( belabour的现在分词 )
-belabours	10	bɪˈleɪbəz	v. 痛打, 责骂( belabour的第三人称单数 )
+belaboured	9	bɪˈleɪbəd	v. 痛打, 责骂( belabour的过去式和过去分词 )
+belabouring	9	bɪˈleɪbərɪŋ	v. 痛打, 责骂( belabour的现在分词 )
+belabours	9	bɪˈleɪbəz	v. 痛打, 责骂( belabour的第三人称单数 )
 belah	10	'bi:lә	n. (=belar) ①白木麻黄 ②昆士兰金合欢
 belarusian	9		白俄罗斯的
 belarussian	9		n. 白俄罗斯语；白俄罗斯人	a. 白俄罗斯的
@@ -4082,21 +4082,21 @@ belatedness	9		迟到
 belating	10	bə'lɑ:t	n. 【气象学】皮拉脱风
 belaud	10	bi'lɔ:d	vt. 对...大加赞扬, 过分赞扬
 belay	8	bi'lei	v. 把缆绳拴在系索栓上
-belayed	10	biˈleid	v. 把绳索拴在系绳栓上( belay的过去式和过去分词 )
+belayed	8	biˈleid	v. 把绳索拴在系绳栓上( belay的过去式和过去分词 )
 belayer	10	'bɪleɪər	保护者
-belaying	10	biˈleiŋ	v. 把绳索拴在系绳栓上( belay的现在分词 )
+belaying	8	biˈleiŋ	v. 把绳索拴在系绳栓上( belay的现在分词 )
 belch	7	beltʃ	vi. 打嗝, 喷吐	vt. 打嗝, 吼叫着发出(命令), 喷吐	n. 打嗝, 喷吐
-belched	10	beltʃt	v. 打嗝( belch的过去式和过去分词 ); 喷出, 吐出; 打（嗝）; 嗳（气）
+belched	7	beltʃt	v. 打嗝( belch的过去式和过去分词 ); 喷出, 吐出; 打（嗝）; 嗳（气）
 belcher	9	'beltʃә	n. 彩色围巾
-belches	10	beltʃiz	n. 嗳气( belch的名词复数 ); 喷吐; 喷出物	v. 打嗝( belch的第三人称单数 ); 喷出, 吐出; 打（嗝）; 嗳（气）
+belches	7	beltʃiz	n. 嗳气( belch的名词复数 ); 喷吐; 喷出物	v. 打嗝( belch的第三人称单数 ); 喷出, 吐出; 打（嗝）; 嗳（气）
 beld	10	beld	a. 秃头的
 beldam	10	'beldәm	n. 恶婆, 祖母
 beldame	10	'beldәm	n. 恶婆, 祖母
 beldongrite	10	bil'dɔn^rait	杂硅铁锰矿
 beleaguer	8	bi'li:gә	vt. 围, 围攻
 beleaguered	6	bɪ'liɡɚd	v. 围攻（beleaguer的过去式和过去分词）	a. 围困的；包围的
-beleaguering	10	bɪˈli:gərɪŋ	v. 围攻( beleaguer的现在分词 ); 困扰; 骚扰
-beleaguers	10	bɪˈli:gəz	v. 围攻( beleaguer的第三人称单数 ); 困扰; 骚扰
+beleaguering	8	bɪˈli:gərɪŋ	v. 围攻( beleaguer的现在分词 ); 困扰; 骚扰
+beleaguers	8	bɪˈli:gəz	v. 围攻( beleaguer的第三人称单数 ); 困扰; 骚扰
 belecture	10	bi'lektʃә	v. 谆谆教诲, 时加叱责
 belee	10	bi'li:	v. 置之下风
 beleke	10	bi'li:k	印度熏干鲑鱼片[条]
@@ -4108,12 +4108,12 @@ beletter	10	bi'letә	用缩写的官衔、学衔等附加于(人名)前
 belfast	3	.belfɑ:st	n. 贝尔法斯特
 belford	9		n. (Belford)人名；(英)贝尔福德
 belfried	10	'belfrid	a. 有钟楼的
-belfries	10	ˈbelfriz	n. 钟塔( belfry的复数形式 ); 钟室
+belfries	7	ˈbelfriz	n. 钟塔( belfry的复数形式 ); 钟室	n. 钟楼, 钟塔
 belfry	7	'belfri	n. 钟楼, 钟塔
 belga	10	'belgә	n. 贝尔加(比利时的旧时货币单位)
 belgian	4	'beldʒәn	n. 比利时人	a. 比利时的
 belgian hare	5		n. 比利时兔
-belgians	10	ˈbeldʒənz	n. 比利时人( Belgian的复数形式 )
+belgians	4	ˈbeldʒənz	n. 比利时人( Belgian的复数形式 )	n. 比利时人	a. 比利时的
 belgite	10	'beldʒait	硅锌矿
 belgium	4	'beldʒәm	n. 比利时
 belgrade	6	.bel'greid	n. 贝尔格莱德
@@ -4123,9 +4123,9 @@ belgravia	8	bel'greiviә	n. 贝尔格莱维亚区(伦敦上流住宅区)
 belgravian	10	bel'ɡreiviən	贝尔格莱维亚区的（居民） 伦敦富人时髦阶级的（一分子）
 belibel	10	bi'laibl	v. 谗, 诽谤
 belie	6	bi'lai	vt. 掩饰, 与...不符, 使失望
-belied	10	bɪˈlaɪd	v. 掩饰( belie的过去式和过去分词 ); 证明（或显示）…为虚假; 辜负; <古>就…扯谎
+belied	7	bɪˈlaɪd	v. 掩饰( belie的过去式和过去分词 ); 证明（或显示）…为虚假; 辜负; <古>就…扯谎
 belief	2	bi'li:f	n. 信念, 相信, 信仰
-belies	10	bɪˈlaɪz	v. 掩饰( belie的第三人称单数 ); 证明（或显示）…为虚假; 辜负; <古>就…扯谎
+belies	6	bɪˈlaɪz	v. 掩饰( belie的第三人称单数 ); 证明（或显示）…为虚假; 辜负; <古>就…扯谎
 believability	8	bi.li:vә'bilәti	n. 可信度
 believable	6	bi'li:vәbl	a. 可信的
 believably	9		adv. believable的变形
@@ -4133,17 +4133,17 @@ believe	1	bi'li:v	v. 相信
 believe in	1		信仰, 信任
 believe in religion	2		信仰宗教
 believe me	1		真的
-believed	10	biˈli:vd	v. 相信( believe的过去式和过去分词 ); 认为; 以为; 对…信以为真
+believed	1	biˈli:vd	v. 相信( believe的过去式和过去分词 ); 认为; 以为; 对…信以为真
 believer	4	bi'li:vә	n. 信徒
-believing	8	bi'li:viŋ	a. 信任他人的, 有信仰的
+believing	1	bi'li:viŋ	a. 信任他人的, 有信仰的
 belike	10	bi'laik	adv. 多半, 或许
 belinda	5	bi'lindә	n. 贝琳达(女子名)
 belisand	10	'belisænd	石楠荒漠沙土
 belite	10	'bi:lait	n. 斜硅钙石,B-水泥石(水泥熟料中的矿石成分), 二钙硅酸盐(水泥)
 belittle	6	bi'litl	vt. 轻视, 贬低
-belittled	10	bɪˈlɪtld	v. 使显得微小, 轻视, 贬低( belittle的过去式和过去分词 )
-belittles	10	bɪˈlɪtlz	v. 使显得微小, 轻视, 贬低( belittle的第三人称单数 )
-belittling	9	bɪˈlɪtlɪŋ	v. 使显得微小, 轻视, 贬低( belittle的现在分词 )
+belittled	6	bɪˈlɪtld	v. 使显得微小, 轻视, 贬低( belittle的过去式和过去分词 )
+belittles	6	bɪˈlɪtlz	v. 使显得微小, 轻视, 贬低( belittle的第三人称单数 )
+belittling	6	bɪˈlɪtlɪŋ	v. 使显得微小, 轻视, 贬低( belittle的现在分词 )
 belives	10	bi'laiv	adv. [苏格兰英语]；急切地；迅速地，快
 belize	8	be'li:z	n. 伯利兹城（拉丁美洲国家）
 belizean	9	be'li:ziәn	n. 伯利兹(国)人	a. 伯利兹国(人)的
@@ -4184,12 +4184,12 @@ bellbird	10	'belb\\\\:d	n. 铃鸟
 bellboy	8	'belbɒi	n. 侍者
 bellboys	10	ˈbelˌbɔɪz	n. （旅馆里为客人搬运行李到房间里的）男侍者( bellboy的复数形式 )
 belle	6	bel	n. 美女
-belled	9	'belid	[机] 套接的, 钟形口的
+belled	3	'belid	[机] 套接的, 钟形口的
 bellend	10	'belənd	扩大端
 beller	10	bel	贝尔(女子名)[Bella 的异体]
 belleric	10	bә'lerik	红果榄仁果
 bellerophon	10	be'lerəfən	n. 柏勒罗丰（科林斯英雄）；神螺属
-belles	10	belz	n. 美女( belle的复数形式 ); 最美的美女
+belles	6	belz	n. 美女( belle的复数形式 ); 最美的美女
 belles-lettres	10	'bel'letr	n. 纯文学
 belleter	10	'belitә	铸钟人
 belletrism	10	,bel'letrizm	n. 纯文学至上主义
@@ -4200,18 +4200,18 @@ bellevue	9	ˈbelˌvju:	贝尔维尤
 bellflower	9	'bel.flauә	n. 风铃草
 bellhanger	10	ˊbelhæŋә	n. 装钟匠
 bellhop	8	'belhɔp	n. 旅馆侍者, 旅馆服务员（等于bellboy）
-bellhops	10	'belhɒp	n. 旅馆侍者, 旅馆服务员（等于bellboy）
+bellhops	8	'belhɒp	n. 旅馆侍者, 旅馆服务员（等于bellboy）
 bellhouse	10	'belhaʊz	钟楼
 bellicose	8	'belikәus	a. 好战的, 好斗的	[法] 好战的
 bellicosity	9		[法] 好战, 好斗
-bellied	10	'belid	a. 有腹的, 鼓起的
-bellies	10	ˈbeliz	n. 肚子( belly的名词复数 ); 腹部; （物体的）圆形或凸起部份; 腹部…形的
+bellied	3	'belid	a. 有腹的, 鼓起的
+bellies	3	ˈbeliz	n. 肚子( belly的名词复数 ); 腹部; （物体的）圆形或凸起部份; 腹部…形的
 belligerence	8	bi'lidʒәrәns	n. 交战, 好战性, 斗争性
 belligerency	9	bi'lidʒәrәnsi	n. 交战状态	[法] 交战, 交战状态, 交战国的地位
 belligerent	6	bi'lidʒәrәnt	a. 好战的, 交战的, 交战国的	[法] 交战一方, 交战国, 交战集团
 belligerently	8		adv. 好战地；好斗地
-belligerents	10	bəˈlɪdʒərənts	n. 交战的一方（指国家、集团或个人）( belligerent的复数形式 )
-belling	10	'beliŋ	动物的吼叫, 扩成喇叭形的
+belligerents	6	bəˈlɪdʒərənts	n. 交战的一方（指国家、集团或个人）( belligerent的复数形式 )
+belling	3	'beliŋ	动物的吼叫, 扩成喇叭形的
 bellingerite	10	'beliŋ^ә,rait	水碘铜矿
 bellingham	9	'beliŋhæm	n. 贝灵翰姆（地名, 位于美国华盛顿州北部）
 bellini	9	bə'liːniː	n. 贝里尼（饮料名）
@@ -4227,11 +4227,11 @@ belloc	9	'belɔk	贝洛克 (Hilaire, 1870-1953, 出生于法国的英国评论�
 bellond	10	'belɔnd	牲畜铅中毒
 bellos	10	'bejɔ:	贝约(哥伦比亚中部城市)
 bellow	5	'belәu	v. 怒吼
-bellowed	10	beˈləud	v. 发出吼叫声, 咆哮（尤指因痛苦）( bellow的过去式和过去分词 ); （愤怒地）说出（某事）, 大叫
-bellowing	9	beˈləuɪŋ	v. 发出吼叫声, 咆哮（尤指因痛苦）( bellow的现在分词 ); （愤怒地）说出（某事）, 大叫
-bellows	7	'belәuz	n. 风箱	[化] 手风箱; 皮老虎; 波纹管
+bellowed	5	beˈləud	v. 发出吼叫声, 咆哮（尤指因痛苦）( bellow的过去式和过去分词 ); （愤怒地）说出（某事）, 大叫
+bellowing	5	beˈləuɪŋ	v. 发出吼叫声, 咆哮（尤指因痛苦）( bellow的现在分词 ); （愤怒地）说出（某事）, 大叫
+bellows	5	'belәuz	n. 风箱	[化] 手风箱; 皮老虎; 波纹管
 bellpull	10	'belpul	n. 拉铃索
-bells	10	belz	n. 铃（bell的复数形式）；排钟；喇叭裤
+bells	3	belz	n. 铃（bell的复数形式）；排钟；喇叭裤	n. 铃, 钟	[计] 响铃命令
 bellwarp	10	'belwɔ:p	英国螺旋斜纹呢
 bellwaver	10	'bel,weivә	v. 徘徊不已
 bellwether	8	'bel.weðә	n. 系铃带头羊, 前导, 领导者
@@ -4239,7 +4239,7 @@ bellwort	10	'belwә:t	n. 桔梗科植物, 颚花属
 belly	3	'beli	n. 腹部, 食欲	vt. 使鼓起	vi. 鼓起, 匍匐前进
 belly dance	3	ˈbeli dɑ:ns	n. 肚皮舞
 belly dancer	3	ˈbeli ˈdɑ:nsə	n. 肚皮舞舞女
-belly dancing	4		肚皮舞
+belly dancing	3		肚皮舞
 belly landing	3		n. 以机腹着陆
 belly laugh	3		捧腹大笑
 belly tank	3		n. 机腹油箱
@@ -4282,10 +4282,10 @@ belong outside	2		住在外面,应该在外面
 belong to	2		属于
 belong together	2		属于一个整体,属于同类
 belong with	2		属于…,与…配套,适合…
-belonged	10	bɪ'lɒŋd	v. 属于( belong的过去式和过去分词 ); 是…的成员; 应被放在; 适应
+belonged	2	bɪ'lɒŋd	v. 属于( belong的过去式和过去分词 ); 是…的成员; 应被放在; 适应
 belongingness	10	bi'lɔŋiŋnis	n. 相属关系	[经] 归属性
 belongings	5	bi'lɒŋiŋz	n. 财产, 所有物, 相关事物	[经] 财产, 所有物, 附属物
-belongs	10	biˈlɔŋz	v. 属于( belong的第三人称单数 ); 是…的成员; 应被放在; 适应
+belongs	2	biˈlɔŋz	v. 属于( belong的第三人称单数 ); 是…的成员; 应被放在; 适应
 belonoid	10	'belә,nɔid	针形的, 锥形的, 茎状突起的
 belonoskiascopy	10	,belәnәuskai'æskәpi	针形检影法
 belonospasis	10	,belәnәu'spæsis	针导法
@@ -4296,7 +4296,7 @@ belove	10	bi'lʌv	[通常用于被动语态, 与of、by连用]爱
 beloved	4	bi'lʌvd	a. 心爱的	n. 心爱的人
 belovite	10	bi'lʌvait	锶铈磷灰石
 below	2	bi'lәu	prep. 在下面	adv. 在下面
-below freezing	4		低于冰点,冰点以下…
+below freezing	3		低于冰点,冰点以下…
 below ground	2		埋葬了
 below sea level	2		低于海平面
 below stairs	3		在地下室
@@ -4320,21 +4320,21 @@ belt out	3	belt aut	拉开嗓门唱, 热情演奏
 belt up	3	belt ʌp	安静些, 别讲话了; 系上安全带
 belt-fed	10	'beltf'ed	a. 使用弹药带的
 belt-tightening	10	'belt,taitәniŋ	n. 强制性节约	a. 节约的, 节省开支的
-belted	8	'beltid	a. 束带的, 佩绶带的
+belted	3	'beltid	a. 束带的, 佩绶带的
 belter	9	'beltə	n. 了不起的人或事；嘹亮的歌
 belteroporic	10	,beltәrәu'pɔrik	[地质]晶带状的
-belting	10	'beltiŋ	n. 带料, 带类	[机] 皮带(传动)装置
+belting	3	'beltiŋ	n. 带料, 带类	[机] 皮带(传动)装置
 beltless	9		无带的
 beltline	10	'beltlain	n. 一贯作业生产系统, 腰围
 belton	9		n. (Belton)人名；(英、西)贝尔顿
-belts	8		n. 带子；皮带（belt的复数）
+belts	3		n. 带子；皮带（belt的复数）	n. 带子, 地带	[医] 带, 腰带, 束带, 地带, 区
 beltway	7	'beltwei	n. <美>(环绕城市或某一地区的)环路,环形公路
 beluga	6	bә'lu:gә	n. 大白鳇, 白鲸
 belukar	10	bә'lu:kɑ:	贝鲁卡, 矮灌木林(马来西亚)
 belvedere	8	'belvi.diә	n. 望景楼
 bely	7		n. (Bely)人名；(俄)别雷
 belyankinite	10	,beli'æŋkinait	锆钼钙石
-belying	10	bi'laiiŋ	v. 掩饰（belie的ing形式）
+belying	7	bi'laiiŋ	v. 掩饰（belie的ing形式）
 belzebuth	10	'belzә,bu:θ	长毛蜘蛛猴
 bem	9		abbr. 不列颠帝国勋章（British Empire Medal）
 bema	10	'bi:mә	n. 高座, 讲坛
@@ -4353,9 +4353,9 @@ bemire	10	bi'maiә	vt.使弄得混身泥巴
 bemist	10	bi'mist	v. 笼罩在雾中, 使朦胧
 bemmelenite	10	bi'mi:linait	球菱铁矿
 bemoan	6	bi'mәun	vt. 哀悼, 惋惜, 认为遗憾, 哀叹
-bemoaned	10	bɪˈməʊnd	v. 为（某人或某事）抱怨( bemoan的过去式和过去分词 ); 悲悼; 为…恸哭; 哀叹
-bemoaning	10	bɪˈməʊnɪŋ	v. 为（某人或某事）抱怨( bemoan的现在分词 ); 悲悼; 为…恸哭; 哀叹
-bemoans	10	bɪˈməʊnz	v. 为（某人或某事）抱怨( bemoan的第三人称单数 ); 悲悼; 为…恸哭; 哀叹
+bemoaned	6	bɪˈməʊnd	v. 为（某人或某事）抱怨( bemoan的过去式和过去分词 ); 悲悼; 为…恸哭; 哀叹
+bemoaning	6	bɪˈməʊnɪŋ	v. 为（某人或某事）抱怨( bemoan的现在分词 ); 悲悼; 为…恸哭; 哀叹
+bemoans	6	bɪˈməʊnz	v. 为（某人或某事）抱怨( bemoan的第三人称单数 ); 悲悼; 为…恸哭; 哀叹
 bemock	10	bi'mɒk	vt. 讥笑
 bemoil	10	bɪ'mɒɪl	vt. [英国方言]用尘土(或污泥)把…弄脏, 使沾染泥污(或尘土)
 bemoisten	10	bi'mɔisn	v. 弄湿, 淋湿
@@ -4366,8 +4366,8 @@ bemuse	9	bi'mju:z	vt. 使发呆
 bemused	6	bi'mju:zd	a. 困惑的, 发呆的
 bemusedly	9	bi'mju:zidli	adv. bemused的变形
 bemusement	8	bi'mju:zmənt	n. 困惑
-bemuses	10	biˈmju:ziz	v. 使困惑( bemuse的第三人称单数 )
-bemusing	10	biˈmju:zɪŋ	v. 使困惑( bemuse的现在分词 )
+bemuses	9	biˈmju:ziz	v. 使困惑( bemuse的第三人称单数 )	vt. 使发呆
+bemusing	9	biˈmju:zɪŋ	v. 使困惑( bemuse的现在分词 )	vt. 使发呆
 ben	3	ben	n. 内室	[医] 贝昂(俗名,一般指辣木Moringa oleifera,有时也指一些不同属的植物)
 ben-gal	10	beŋ'ɡɔ:l	n. 孟加拉（位于亚洲）
 bena	10	'bi:nә	带平衡器小艇
@@ -4388,13 +4388,13 @@ bench-pressed	10	'bentʃ,pres	【举重】	vt. 卧推(杠铃等)，用杠铃推�
 bench-presses	10	'bentʃ,pres	【举重】	vt. 卧推(杠铃等)，用杠铃推举	vi. 进行卧推锻炼(或比赛)
 bench-pressing	10	'bentʃ,pres	【举重】	vt. 卧推(杠铃等)，用杠铃推举	vi. 进行卧推锻炼(或比赛)
 bench-table	10	'bentʃt'ɑ:bl	墙基；墙台
-benched	9	'bentʃid	a. 台阶形状的；陡坎的；换下场的
+benched	3	'bentʃid	a. 台阶形状的；陡坎的；换下场的
 bencher	8	'bentʃә	n. 坐凳子的人, 律师协会的主管委员, 划手
-benches	10	bentʃiz	n. 法官( bench的名词复数 ); （木制）长凳; （英国议会的）议员席; 场边的运动员休息区
+benches	3	bentʃiz	n. 法官( bench的名词复数 ); （木制）长凳; （英国议会的）议员席; 场边的运动员休息区
 benching	9	'bentʃiŋ	n. 钳工加工；阶梯式开采；台阶式挖土法	v. 形成阶地；为…设置条凳（bench的ing形式）
 benchman	10	'bentʃmәn	n. 收音机及电视机修理工, 修鞋匠, 在工作台旁工作的人
 benchmark	5		[计] 基准程序; 基准
-benchmarks	10	ˈbentʃˌmɑ:ks	n. 基准( benchmark的复数形式 )
+benchmarks	5	ˈbentʃˌmɑ:ks	n. 基准( benchmark的复数形式 )	[计] 基准程序; 基准
 benchtop	10	'bentʃtɒp	台式
 bend	3	bend	vi. 变弯曲, 屈服	vt. 使弯曲, 使屈服	n. 弯曲
 bend down	3		弯腰,俯身
@@ -4408,9 +4408,9 @@ bendable	9		可弯曲的
 bendalloy	10	'bendælɔi	弯管合金(填塞管子用的易熔合金)
 bended	8	'bendid	a. 弯曲的
 bender	7	'bendә	n. 扭弄物体的人, 六便士银币, 饮酒作乐
-benders	10	ˈbendəz	n. （一段时间）狂饮作乐, 大量吸毒( bender的复数形式 )
+benders	7	ˈbendəz	n. （一段时间）狂饮作乐, 大量吸毒( bender的复数形式 )
 bendier	10	ˈbendiə	a. 易弯曲的, 柔韧的( bendy的比较级 )
-bending	7	'bendiŋ	[化] 弯曲; 弯曲度
+bending	3	'bendiŋ	[化] 弯曲; 弯曲度
 bendix	10	'bendiks	n. 本迪克斯空压机公司
 bendolleer	10	'bendәliә	子弹带
 bendwise	10	'bendwaiz	adv. 【纹章学】斜地, 成对角线地
@@ -4430,31 +4430,31 @@ benedict	5	'benidikt	n. 新婚男人
 benedictine	7	,beni'diktain	n. 本笃会的僧,一种甜酒	a. 本笃的,本笃会的
 benediction	7	.beni'dikʃәn	n. 祝福
 benedictional	10	benɪ'dɪkʃənəl	a. 使人幸福的, 赐福的
-benedictions	10	ˌbenɪˈdɪkʃənz	n. 祝福( benediction的复数形式 ); （礼拜结束时的）赐福祈祷; 恩赐; （大写）（罗马天主教）祈求上帝赐福的仪
+benedictions	7	ˌbenɪˈdɪkʃənz	n. 祝福( benediction的复数形式 ); （礼拜结束时的）赐福祈祷; 恩赐; （大写）（罗马天主教）祈求上帝赐福的仪
 benedictive	10	benɪ'dɪktɪv	a. 赐福的, 祈求式的
 benedictory	10	.beni'diktәri	a. 祝福的, 感谢的
 benedicts	10	'benɪ,dɪkt	n. 本尼迪克特（男子名）
 benefaction	8	.beni'fækʃәn	n. 善行, 施惠助人, 捐赠
 benefactive	10	,beni'fæktiv	a. [语]施益体的
 benefactor	6	'benifæktә	n. 恩人, 捐助者, 施主	[法] 捐赠人, 赠送人
-benefactors	10	'benɪfæktəz	n. 捐助者, 施主( benefactor的复数形式 ); 恩人
+benefactors	6	'benɪfæktəz	n. 捐助者, 施主( benefactor的复数形式 ); 恩人
 benefactress	9	'benifæktris	n. 女施主, 女恩人
 benefactresses	10	'benifæktris	n. 女施主；女恩人
 benefic	10	bi'nefik	a. 有益的,行善的
 benefice	8	'benifis	n. 圣职人员的财产, 圣俸, 有俸圣职
-beneficed	10	'bɪnefɪkd	a. 享有圣俸的
+beneficed	8	'bɪnefɪkd	a. 享有圣俸的
 beneficence	8	bi'nefisәns	n. 慈善, 善行, 赠物	[经] 捐款
 beneficent	7	bi'nefisәnt	a. 仁慈的, 慈善的, 善行的
-benefices	10	'benɪfɪs	n. 圣俸；有俸圣职；僧侣之禄
+benefices	8	'benɪfɪs	n. 圣俸；有俸圣职；僧侣之禄
 beneficial	4	.beni'fiʃәl	a. 有益的, 受益的	[经] 有使用权的, 可享利益的
 beneficial to	4		有益于，有利于
 beneficially	8		adv. 受益地；获利地；有使用权地
 beneficials	10	benɪ'fɪʃ(ə)l	a. 有利的, 有助的, 有益的；得益的, 得利的
-beneficiaries	10	ˌbenəˈfɪʃi:ˌeri:z	n. 受益人(beneficiary的复数形式)
+beneficiaries	4	ˌbenəˈfɪʃi:ˌeri:z	n. 受益人(beneficiary的复数形式)	n. 受惠者, 受益人	a. 受封的
 beneficiary	4	.beni'fiʃәri	n. 受惠者, 受益人	a. 受封的
 beneficiate	10	,beni'fiʃieit	vt.选( 矿),( 冶炼前) 对( 矿石) 进行预处理
 beneficiation	10	beni,fiʃi'eiʃən	n. 选矿；[冶] 富集
-beneficing	10	'benɪfɪs	n. 圣俸；有俸圣职；僧侣之禄
+beneficing	8	'benɪfɪs	n. 圣俸；有俸圣职；僧侣之禄
 benefit	1	'benifit	n. 利益	vt. 有益于	vi. 受益
 benefit album	3	ˈbenifit ˈælbəm	公益唱片
 benefit by	1		得益于…,从…中获得好处
@@ -4464,8 +4464,8 @@ benefit of clergy	4	ˈbenifit ɔv ˈklə:dʒi	n. 神职人员的特典（不受�
 benefit payment	2		抚恤金
 benefit society	1		互济会
 benefit to	1		有利于
-benefiting	9		vt. 有益于, 有助于（benefit的现在分词形式）
-benefits	8		n. 利益, 收益；福利, 效益（benefit的复数形式）
+benefiting	1		vt. 有益于, 有助于（benefit的现在分词形式）
+benefits	1		n. 利益, 收益；福利, 效益（benefit的复数形式）
 benelux	9	'benilʌks	n. 比荷卢经济联盟	[经] 比, 嗬, 卢经济联盟
 benemid	10	'benimid	丙磺舒, 羟苯磺丙胺
 benempt	10	bi'nempt	bename的过去式和过去分词
@@ -4532,7 +4532,7 @@ benoit	9		n. 伯努瓦, 贝努瓦（人名）	n. 伯诺伊特（地名, 在美�
 benorth	10	bi'nɔ:θ	adv. 在...之北
 bensel	10	'bensil	(=bensil)突然的猛烈的活动或行动
 benson	5		n. 班森（男子名）
-bent	6	bent	a. 弯曲的, 决心的	n. 爱好	bend的过去式和过去分词
+bent	3	bent	a. 弯曲的, 决心的	n. 爱好	bend的过去式和过去分词
 bentgrass	9		翦股颖属
 benthal	10	'benθәl	n. 海底, 水底	a. 海底的
 bentham	7	'bentәm, 'benθәm	n. 边沁（英国哲学家）
@@ -4555,8 +4555,8 @@ bentrovato	10	,bentrәu'vɑ:tәu	合乎情理但不真实的
 bentwood	9	'bentwud	a. 弯木制的
 benty	10	'bentɪ	a. 硬草的, 多硬草的
 benumb	9	bi'nʌm	vt. 使失去感觉, 使迟钝, 使麻木
-benumbed	10	bi'nʌmd	a. 麻木的的, 僵的
-benumbing	10	biˈnʌmɪŋ	v. 使麻木( benumb的现在分词 ); 使迟钝; 使瘫痪
+benumbed	9	bi'nʌmd	a. 麻木的的, 僵的
+benumbing	9	biˈnʌmɪŋ	v. 使麻木( benumb的现在分词 ); 使迟钝; 使瘫痪
 benvenuto	9		n. (Benvenuto)人名；(西、意)本韦努托
 benylate	10	'benileit	苯甲酸苄酯
 benz	9	bents	n. 奔驰(汽车)
@@ -4664,19 +4664,19 @@ bepuff	10	bi'pʌf	过分赞扬, 竭力称赞
 bepuzzle	10	bi'pʌzl	v. 使困惑
 bequeath	6	bi'kwi:ð	vt. 遗赠, 遗留	[法] 遗赠, 遗留...给
 bequeathal	10	bi'kwi:ðәl	a. 遗赠的, 遗留的
-bequeathed	10	bɪˈkwi:ðd	v. 将…遗赠给( bequeath的过去式和过去分词 ); 将（知识等）传给（后人）
+bequeathed	6	bɪˈkwi:ðd	v. 将…遗赠给( bequeath的过去式和过去分词 ); 将（知识等）传给（后人）
 bequeather	10	bɪk'wi:ðə	遗赠者
 bequeathing	10	bɪk'wi:ðɪŋ	v. 将…遗赠给( bequeath的现在分词 ); 将（知识等）传给（后人）
-bequeaths	10	bɪˈkwi:ðz	v. 将…遗赠给( bequeath的第三人称单数 ); 将（知识等）传给（后人）
+bequeaths	6	bɪˈkwi:ðz	v. 将…遗赠给( bequeath的第三人称单数 ); 将（知识等）传给（后人）
 bequest	6	bi'kwest	n. 遗赠物, 遗产, 遗赠	[经] 遗产
-bequests	10	bɪˈkwests	n. 遗赠( bequest的复数形式 ); 遗产, 遗赠物
+bequests	6	bɪˈkwests	n. 遗赠( bequest的复数形式 ); 遗产, 遗赠物
 bera	10	'bi:rә	愈疮木
 beraloy	10	'berәlɔi	铍青铜合金
 berascal	10	bi'rɑ:skәl	v. 骂某人是流氓
 berate	6	bi'reit	vt. 严责
-berated	10	bɪˈreɪtid	v. 严厉责备, 痛斥( berate的过去式和过去分词 )
-berates	10	bɪˈreɪts	v. 严厉责备, 痛斥( berate的第三人称单数 )
-berating	10	bɪˈreɪtɪŋ	v. 严厉责备, 痛斥( berate的现在分词 )
+berated	6	bɪˈreɪtid	v. 严厉责备, 痛斥( berate的过去式和过去分词 )
+berates	6	bɪˈreɪts	v. 严厉责备, 痛斥( berate的第三人称单数 )
+berating	6	bɪˈreɪtɪŋ	v. 严厉责备, 痛斥( berate的现在分词 )
 beraunite	10	bә'raunait	簇磷铁矿
 berber	8	'bә:bә	n. 柏柏尔人, 柏柏尔语	a. 柏柏尔人的
 berberastine	10	bә:bә'ræsti:n	5-羟(基)小檗碱
@@ -4692,9 +4692,9 @@ bere	10	biә	n. 大麦的一种
 bereave	8	bi'ri:v	vt. 使孤寂, 使丧失, 使失去
 bereaved	6	bi'ri:vd	a. 丧失亲人的	bereave的过去式和过去分词
 bereavement	5	bi'ri:vmәnt	n. 丧亲, 丧友
-bereavements	10	bɪˈri:vmənts	n. 亲人丧亡, 丧失亲人, 丧亲之痛( bereavement的复数形式 )
-bereaves	10	bɪˈri:vz	v. 使失去（希望、生命等）( bereave的第三人称单数 ); （尤指死亡）使丧失（亲人、朋友等）; 使孤寂; <废>抢走（
-bereaving	10	bɪˈri:vɪŋ	v. 使失去（希望、生命等）( bereave的现在分词 ); （尤指死亡）使丧失（亲人、朋友等）; 使孤寂; <废>抢走（财物
+bereavements	5	bɪˈri:vmənts	n. 亲人丧亡, 丧失亲人, 丧亲之痛( bereavement的复数形式 )
+bereaves	8	bɪˈri:vz	v. 使失去（希望、生命等）( bereave的第三人称单数 ); （尤指死亡）使丧失（亲人、朋友等）; 使孤寂; <废>抢走（
+bereaving	8	bɪˈri:vɪŋ	v. 使失去（希望、生命等）( bereave的现在分词 ); （尤指死亡）使丧失（亲人、朋友等）; 使孤寂; <废>抢走（财物
 bereft	6	bi'reft	a. 缺少的, 丧失的, 失去亲人的	bereave的过去式和过去分词
 berengelite	10	,beriŋ'^eilait	脂光沥青(碳氢化合物)
 berenice	8	,beri'naisi:; ,beri'ni:s	n. 贝蕾妮斯（人名）
@@ -4702,7 +4702,7 @@ berenson	9		n. (Berenson)人名；(英)贝伦森；(俄)贝伦松
 beresford	8		n. (Beresford)人名；(英、西)贝雷斯福德
 beresovite	10	bә'resәvait	(红)铬铅矿
 beret	6	'berei	n. 贝雷帽
-berets	10	ˈbereiz	n. 贝雷帽( beret的复数形式 )
+berets	6	ˈbereiz	n. 贝雷帽( beret的复数形式 )	n. 贝雷帽
 beretta	10	bi'retә	n. (biretta的变体)四角帽, 法冠
 berettas	10	bɪ'retə	n. 四角帽	n. (Beretta)人名；(法、西、意、葡)贝雷塔
 berezovskite	10	,berә'rɔ:fskait	微镁铬铁矿
@@ -4805,11 +4805,11 @@ berondrite	10	'berәndrait	辉闪霞斜岩
 berongaboy	10	be'rɔŋ^әbɔi	[澳]一种独木舟
 berretta	10	bi'retә	n. 四角帽
 berri	9		n. (Berri)人名；(法、意、阿拉伯)贝里
-berried	9	'berid	a. 结浆果的, 浆果状的, 有卵的
+berried	4	'berid	a. 结浆果的, 浆果状的, 有卵的
 berrier	10	'berɪ	n. 【植物学】；聚合果，浆果(如木莓、草莓和黑莓等)	vt. 结出浆果(或聚合果)：；觅摘(或采集)浆果(或聚合果)：
 berrugatee	10	berә'^ɑ:ti	疣鱼
 berry	4	'beri	n. 浆果	vi. 采集浆果
-berrying	10	'berɪ	n. 浆果（葡萄, 番茄等）	vi. 采集浆果	n. (Berry)人名；(法、英、德、意、葡)贝里；(匈)拜里
+berrying	4	'berɪ	n. 浆果（葡萄, 番茄等）	vi. 采集浆果	n. (Berry)人名；(法、英、德、意、葡)贝里；(匈)拜里
 berrys	10	'berɪ	n. 【植物学】；聚合果，浆果(如木莓、草莓和黑莓等)	vt. 结出浆果(或聚合果)：；觅摘(或采集)浆果(或聚合果)：
 berserk	7	bә'sә:k	a. 狂暴的, 疯的	adv. 狂暴地, 疯地
 berserker	9	bә(:)'sә:kә	n. 狂暴的人	adv. 不披挂甲胄地
@@ -4820,11 +4820,11 @@ berth	5	bә:θ	n. 船岸之间的水区, 锚地, 卧铺	vi. 停泊	vt. 使停泊
 bertha	7	'bә:θә	n. 女式上衣的宽领
 berthas	10	'bə:θə	n. 女式上衣的宽领
 berthe	9		n. (Berthe)人名；(德)贝尔特
-berthed	10	bɜ:θt	v. 停泊( berth的过去式和过去分词 ); 占铺位
-berthing	10	'bɜ:θɪŋ	v. 停泊( berth的现在分词 ); 占铺位; 边板
+berthed	5	bɜ:θt	v. 停泊( berth的过去式和过去分词 ); 占铺位
+berthing	5	'bɜ:θɪŋ	v. 停泊( berth的现在分词 ); 占铺位; 边板
 berthollide	10	'bә:θә,laid	贝陀立体, 非定比化合物, 贝陀立合金
 berthonite	10	'bә:θә,nait	车轮矿
-berths	10	bɜ:θs	n. （船、列车等的）卧铺( berth的名词复数 ); （船舶的）停泊位或锚位; <口>差事; 船台vt.	v. 停泊( berth的第三人称单数 ); 占铺位
+berths	5	bɜ:θs	n. （船、列车等的）卧铺( berth的名词复数 ); （船舶的）停泊位或锚位; <口>差事; 船台vt.	v. 停泊( berth的第三人称单数 ); 占铺位
 bertie	7		n. 伯蒂（女子名）
 bertier	10	'bə:ti	珀蒂(女子名)[Bertha 的昵称]
 bertram	8	'bә:trәm	n. 伯特伦（男子名）
@@ -4853,14 +4853,14 @@ bescatter	10	bi'skætә	洒, 撒, 撒在...上
 bescreen	10	bi'skri:n	以屏遮掩
 bescribble	10	bi'skribl	乱写在...上, 潦草地写在...上
 beseech	7	bi'si:tʃ	v. 恳求, 哀求
-beseeches	10	bɪˈsi:tʃiz	v. 恳求, 乞求（某事物）( beseech的第三人称单数 )
-beseeching	9		a. 恳求的, 哀求的
+beseeches	7	bɪˈsi:tʃiz	v. 恳求, 乞求（某事物）( beseech的第三人称单数 )
+beseeching	7		a. 恳求的, 哀求的
 beseechingly	9	bi'si:tʃiŋli	adv. 恳求地
 beseem	10	bi'si:m	v. 适合于
 besel	10	bi'sel	屏
 beset	6	bi'set	vt. 围绕, 使苦恼, 镶嵌
-besets	10	bɪˈsets	v. 困扰( beset的第三人称单数 ); 不断围攻; 镶; 嵌
-besetting	9	bi'setiŋ	a. 不断侵袭的
+besets	6	bɪˈsets	v. 困扰( beset的第三人称单数 ); 不断围攻; 镶; 嵌
+besetting	6	bi'setiŋ	a. 不断侵袭的
 beshmet	10	'beʃmet	葡萄酱
 beshrew	10	bi'ʃru:	vt. 诅咒
 besiclometer	10	,besi'klɔmitә	(眼)镜架宽度计
@@ -4873,10 +4873,10 @@ beside the point	2		离题, 不中肯
 beside the question	2		离题
 besides	3	bi'saidz	prep. 除...之外	adv. 而且, 此外
 besiege	6	bi'si:dʒ	vt. 围攻, 包围
-besieged	7	bɪ'sɪdʒd	v. 包围, 围困, 围攻( besiege的过去式和过去分词 )
+besieged	6	bɪ'sɪdʒd	v. 包围, 围困, 围攻( besiege的过去式和过去分词 )
 besieger	9	bi'si:dʒә	n. 围攻者, 围攻军
-besieges	10	biˈsi:dʒz	v. 包围, 围困, 围攻( besiege的第三人称单数 )
-besieging	9	biˈsi:dʒɪŋ	v. 包围, 围困, 围攻( besiege的现在分词 )
+besieges	6	biˈsi:dʒz	v. 包围, 围困, 围攻( besiege的第三人称单数 )
+besieging	6	biˈsi:dʒɪŋ	v. 包围, 围困, 围攻( besiege的现在分词 )
 besilate	10	'besileit	苯磺酸盐
 beskids	10	ˈbesˌkɪdz, besˈki:dz	贝斯基德山（喀尔巴阡山脉西部的山脉，在波兰和捷克斯洛伐克边境延绵322公里(200英里）; 海拔1; 726米(5， 659英尺
 beslave	10	bi'sleiv	v. 使为奴, 奴役
@@ -4889,9 +4889,9 @@ besmear	10	bi'smiә	vt. 涂抹, 弄脏
 besmeared	10	bɪˈsmɪəd	v. 涂抹( besmear的过去式和过去分词 ); 弄脏; 败坏; 玷污
 besmearing	10	bɪˈsmɪərɪŋ	v. 涂抹( besmear的现在分词 ); 弄脏; 败坏; 玷污
 besmirch	8	bi'smә:tʃ	vt. 弄污
-besmirched	10	bɪˈsmɜ:tʃt	v. 弄脏( besmirch的过去式和过去分词 ); 玷污; 丑化; 糟蹋（名誉等）
-besmirches	10	bɪˈsmɜ:tʃiz	v. 弄脏( besmirch的第三人称单数 ); 玷污; 丑化; 糟蹋（名誉等）
-besmirching	10	bɪˈsmɜ:tʃɪŋ	v. 弄脏( besmirch的现在分词 ); 玷污; 丑化; 糟蹋（名誉等）
+besmirched	8	bɪˈsmɜ:tʃt	v. 弄脏( besmirch的过去式和过去分词 ); 玷污; 丑化; 糟蹋（名誉等）
+besmirches	8	bɪˈsmɜ:tʃiz	v. 弄脏( besmirch的第三人称单数 ); 玷污; 丑化; 糟蹋（名誉等）
+besmirching	8	bɪˈsmɜ:tʃɪŋ	v. 弄脏( besmirch的现在分词 ); 玷污; 丑化; 糟蹋（名誉等）
 besmoke	10	bi:'smәuk	烟污, 以烟熏黑, 以烟充满
 besnow	10	bi'snәu	覆以雪, 使雪白
 besnowed	10	bi'snəu	vt. 覆以雪；使雪白
@@ -4903,7 +4903,7 @@ besot	8	bi'sɒt	vt. 使糊涂, 使痴迷, 使沉醉
 besott	10	biˊsɒt	v. 使煳涂;使醉
 besotted	7	bi'sɒtid	a. 愚蠢的, 糊涂的
 besotting	10	biˈsɔtɪŋ	v. 使烂醉, 使迷糊, 使沉醉( besot的现在分词 )
-besought	10	bi'sɒ:t	beseech的过去式和过去分词
+besought	7	bi'sɒ:t	beseech的过去式和过去分词	v. 恳求, 哀求
 bespake	10	bɪs'peɪk	v. <废>bespeak的过去式
 bespangle	10	bi'spæŋgl	vt. 以小亮片装饰
 bespangled	10	'bɪspæŋɡld	a. 以发光的金属片装饰的
@@ -4911,10 +4911,10 @@ bespangles	10	bɪ'spæŋg(ə)l	vt. 以小亮片装饰
 bespangling	10	bɪ'spæŋg(ə)l	vt. 以小亮片装饰
 bespatter	10	bi'spætә	vt. 点缀, 溅污, 诋毁
 bespattered	10	bɪs'pætəd	a. 溅污的	v. 溅污( bespatter的过去式和过去分词 )
-bespattering	10	biˈspætərɪŋ	v. 溅污( bespatter的现在分词 )
+bespattering	10	biˈspætərɪŋ	v. 溅污( bespatter的现在分词 )	vt. 点缀, 溅污, 诋毁
 bespeak	7	bi'spi:k	vt. 预约, 订, 表示	n. 预约
-bespeaking	10	bɪˈspi:kɪŋ	v. 预定( bespeak的现在分词 ); 订（货）; 证明; 预先请求
-bespeaks	10	bɪˈspi:ks	v. 预定( bespeak的第三人称单数 ); 订（货）; 证明; 预先请求
+bespeaking	7	bɪˈspi:kɪŋ	v. 预定( bespeak的现在分词 ); 订（货）; 证明; 预先请求
+bespeaks	7	bɪˈspi:ks	v. 预定( bespeak的第三人称单数 ); 订（货）; 证明; 预先请求
 bespeckle	10	bi'spekl	在...上加斑点
 bespeckled	10	bɪ'spekl	在…上加斑点
 bespeckling	10	bɪ'spekl	在…上加斑点
@@ -4924,8 +4924,8 @@ bespice	10	bi'spais	用香料调(味), 加香料于
 bespirit	10	bi'spirit	激动, 鼓舞精神
 besplash	10	bi'splæʃ	遍溅, 溅满
 besplashed	10	bi'splæʃ	vt. 遍溅
-bespoke	8	bi'spәuk	bespeak的过去式和过去分词
-bespoken	10	bi'spәukәn	bespeak的过去分词
+bespoke	7	bi'spәuk	bespeak的过去式和过去分词	vt. 预约, 订, 表示	n. 预约
+bespoken	7	bi'spәukәn	bespeak的过去分词	vt. 预约, 订, 表示	n. 预约
 bespot	10	bi'spɔt	使有斑点
 bespread	10	bi'spred	vt. 铺满, 覆盖
 besprent	10	bi'sprent	a. 被撒满的
@@ -4958,7 +4958,7 @@ bestar	10	bi'stɑ:	用星遮蔽[装饰]
 bestarred	10	bɪ'stɑː	vt. 用星星点缀
 bestead	10	bi'sted	vt. 帮助, 裨益
 besteaded	10	biˈstedid	v. 帮助, 裨益( bestead的过去式和过去分词 )
-bested	10	bi'sted	a. 在……境遇的
+bested	1	bi'sted	a. 在……境遇的
 bestest	10	best	a. good的变形；good的最高级,比较级better	adv. well的最高级,比较级better；最好地；最合适地, 最适当地；最有效地	n. [单数复数同] [the best]；全力, 尽力, 极力, 最大努力
 bestial	8	'bestjәl	a. 似野兽的, 残忍的, 卑劣的
 bestialise	10	'bestjəl,aiz	vt. [主英国英语] = bestialize
@@ -4971,16 +4971,16 @@ bestiary	9	'bestiәri	n. 动物寓言集
 besticulture	10	'bestә,kʌltʃә	野生动物的驯养与利用
 bestie	10	bestɪ	〈俚〉最好的朋友; 闺蜜
 bestill	10	bi'stil	使静, 使镇定
-besting	10	bestɪŋ	v. 1。[口]打败, 胜过( best的现在分词 )
+besting	1	bestɪŋ	v. 1。[口]打败, 胜过( best的现在分词 )
 bestir	9	bi'stә:	vt. 激励, 使忙碌
-bestirred	10	biˈstə:d	v. 激励, 使忙碌( bestir的过去式和过去分词 )
-bestirring	10	biˈstə:ɪŋ	v. 激励, 使忙碌( bestir的现在分词 )
+bestirred	9	biˈstə:d	v. 激励, 使忙碌( bestir的过去式和过去分词 )
+bestirring	9	biˈstə:ɪŋ	v. 激励, 使忙碌( bestir的现在分词 )
 bestock	10	bi'stɔk	(粗梳机布的)植针密度
 bestow	5	bi'stәu	vt. 授予, 使用, 贮藏, 留宿
 bestowal	9	bi'stәuәl	n. 赠与, 给与
-bestowed	10	biˈstəud	v. 赠给, 授予( bestow的过去式和过去分词 )
-bestowing	10	bi'stәuiŋ	砖窑中砖堆上层已烧透的砖
-bestows	10	biˈstəuz	v. 赠给, 授予( bestow的第三人称单数 )
+bestowed	5	biˈstəud	v. 赠给, 授予( bestow的过去式和过去分词 )
+bestowing	5	bi'stәuiŋ	砖窑中砖堆上层已烧透的砖
+bestows	5	biˈstəuz	v. 赠给, 授予( bestow的第三人称单数 )
 bestraddle	10	bi'strædl	v. 跨
 bestreak	10	bi'stri:k	加以条纹
 bestrew	10	bi'stru:	vt. 撒满...表面, 使遍布
@@ -4988,10 +4988,10 @@ bestrewing	10	bɪˈstru:ɪŋ	v. 撒在面上, 遍布, 散布在( bestrew的现�
 bestrewn	@bestrew
 bestrews	10	bɪˈstru:z	v. 撒在面上, 遍布, 散布在( bestrew的第三人称单数 )
 bestride	9	bi'straid	vt. 跨骑, 横跨, 跨过, 控制
-bestrides	10	biˈstraidz	v. 骑( bestride的第三人称单数 ); 高踞…之上, 横跨
-bestriding	10	biˈstraidɪŋ	v. 骑( bestride的现在分词 ); 高踞…之上, 横跨
-bestrode	9		bestride的过去式和过去分词
-bests	10	bests	v. 1。[口]打败, 胜过( best的第三人称单数 )
+bestrides	9	biˈstraidz	v. 骑( bestride的第三人称单数 ); 高踞…之上, 横跨
+bestriding	9	biˈstraidɪŋ	v. 骑( bestride的现在分词 ); 高踞…之上, 横跨
+bestrode	9		bestride的过去式和过去分词	vt. 跨骑, 横跨, 跨过, 控制
+bests	1	bests	v. 1。[口]打败, 胜过( best的第三人称单数 )
 bestseller	7		n. 畅销书
 bestsellerdom	10	'best'selədəm	n. [口语]；[总称]
 bestselling	8		a. 畅销的
@@ -5033,7 +5033,7 @@ betalight	10	'bi:tәlait	氚发光器件
 betalysin	10	,bi:tә'laisin	β-溶菌素
 betanidin	10	bi'teinidin	甜菜(苷)配基
 betaquinine	10	'beitә'kwinin	β-奎宁, 奎尼丁
-betas	10	ˈbi:təz	n. 贝塔, 希腊字母中的第二个字母( beta的复数形式 )
+betas	5	ˈbi:təz	n. 贝塔, 希腊字母中的第二个字母( beta的复数形式 )
 betatron	10	'bi:tәtrɔn, 'bei-	n. 电子回旋加速器	[化] 电子感应加速器
 betazole	10	'bi:tәzәul	氨乙吡唑(促胃液分泌药)
 betcha	10	'betʃә	<口> = bet you
@@ -5062,8 +5062,8 @@ bethsaida	10	beθ'seiidə	n. 贝特赛达（以色列北部古城）
 bethumb	10	bi'θʌm	用拇指弄脏或留下痕迹
 bethump	10	bi'θʌmp	痛殴, 毒打
 betide	7	bi'taid	vt. 降临于, 预示	vi. 发生
-betided	10	biˈtaidid	v. 发生( betide的过去式和过去分词 )
-betiding	10	biˈtaidɪŋ	v. 发生( betide的现在分词 )
+betided	7	biˈtaidid	v. 发生( betide的过去式和过去分词 )	vt. 降临于, 预示	vi. 发生
+betiding	7	biˈtaidɪŋ	v. 发生( betide的现在分词 )	vt. 降临于, 预示	vi. 发生
 betilles	10	'betiliz	[瑞]贝蒂利网眼细布
 betimes	10	bi'taimz	adv. 早, 及时
 betis	10	'betis	菲律宾巴因那木
@@ -5071,9 +5071,9 @@ betise	10	bei'ti:z	n. <法>愚蠢, 愚行
 betitle	10	bi'taitl	授以头衔
 betjeman	10	ˈbetʃəmən	贝杰曼; 约翰((1906-1984) 英国诗人和桂冠诗人(1972-1984年); 其赞美英国乡村的作品常有怀旧情绪; 如诗集
 betoken	8	bi'tәukn	vt. 预示
-betokened	10	bɪˈtəʊkənd	v. 预示, 表示( betoken的过去式和过去分词 )
-betokening	10	bɪˈtəʊkənɪŋ	v. 预示, 表示( betoken的现在分词 )
-betokens	10	bɪˈtəʊkənz	v. 预示, 表示( betoken的第三人称单数 )
+betokened	8	bɪˈtəʊkənd	v. 预示, 表示( betoken的过去式和过去分词 )
+betokening	8	bɪˈtəʊkənɪŋ	v. 预示, 表示( betoken的现在分词 )
+betokens	8	bɪˈtəʊkənz	v. 预示, 表示( betoken的第三人称单数 )
 betol	10	'bi:tɔl	比妥耳, 水杨酸 β-萘酯
 beton	10	'betәn	n. <法>混凝土
 betonac	10	bi'tәunæk	金属混凝土(混凝土内含有细粒金属骨料)
@@ -5088,24 +5088,24 @@ betpakdalite	10	bit'pækdәlait	砷钼钙铁矿
 betray	4	bi'trei	vt. 出卖, 背叛, 辜负, 暴露	[法] 出卖, 背叛, 泄漏
 betray oneself	5		暴露本来面目, 原形毕露
 betrayal	5	bi'treiәl	n. 背叛, 辜负	[法] 背叛, 通敌, 背信
-betrayals	10	bɪˈtreɪəlz	n. （被）背叛( betrayal的复数形式 ); 出卖; 泄密; 引诱
-betrayed	7	biˈtreid	v. 对…不忠( betray的过去式和过去分词 ); 背叛; 出卖; 泄露
+betrayals	5	bɪˈtreɪəlz	n. （被）背叛( betrayal的复数形式 ); 出卖; 泄密; 引诱
+betrayed	4	biˈtreid	v. 对…不忠( betray的过去式和过去分词 ); 背叛; 出卖; 泄露
 betrayer	8	bi'treiә	n. 叛徒, 叛国贼	[法] 背信者, 背叛者, 叛逆者
-betraying	9	biˈtreiŋ	v. 对…不忠( betray的现在分词 ); 背叛; 出卖; 泄露
-betrays	10	biˈtreiz	v. 对…不忠( betray的第三人称单数 ); 背叛; 出卖; 泄露
+betraying	4	biˈtreiŋ	v. 对…不忠( betray的现在分词 ); 背叛; 出卖; 泄露
+betrays	4	biˈtreiz	v. 对…不忠( betray的第三人称单数 ); 背叛; 出卖; 泄露
 betrim	10	bɪ'trɪm	vt. 修剪；装饰, 装点
 betroth	8	bi'trәuð	vt. 订婚, 许配	[法] 订婚
 betrothal	8	bi'trәuðәl	n. 婚约	[法] 婚约, 订婚
-betrothals	10	biˈtrəuðlz	n. （古时用语）订婚( betrothal的复数形式 )
+betrothals	8	biˈtrəuðlz	n. （古时用语）订婚( betrothal的复数形式 )
 betrothed	8	bi'trәuðd	n. 已订婚者	a. 订婚了的
-betrothing	10	bɪˈtrəʊðɪŋ	v. 将某人许配给, 订婚( betroth的现在分词 )
-betroths	10	bɪˈtrəʊðz	v. 将某人许配给, 订婚( betroth的第三人称单数 )
+betrothing	8	bɪˈtrəʊðɪŋ	v. 将某人许配给, 订婚( betroth的现在分词 )
+betroths	8	bɪˈtrəʊðz	v. 将某人许配给, 订婚( betroth的第三人称单数 )
 betsi	10	'betsi	n. = Betsey
 betsy	7	'betsi	n. 贝琪（女子名, 等于Elizabeth）
 bett	9	bet	abbr. 英国教育技术展（the British Educational Training and Technology Sh
 betta	10	'betә	n. ［鱼］搏鱼；搏鱼属的鱼
 bette	8		n. 一种地中海帆船；（法）甜菜
-betted	10	'betid	bet的过去式和过去分词
+betted	3	'betid	bet的过去式和过去分词	n. 打赌, 赌注	v. 打赌
 bettedbet	10	ˊbetidbet	=betbet
 bettelheim	10	ˈbetlˌhaɪm	贝特尔海姆，布鲁诺((1903-1990) 奥地利裔美籍心理学家，以其对儿童和教育的研究而著称。作品有<仅有爱是不够的> (19
 better	1	'betә	a. 较好的	adv. 比较好
@@ -5115,15 +5115,15 @@ better off	1	ˈbetə ɔf	比较富裕; 情况好转
 better oneself	5		改善自己,提高自己,自我完善
 better-known	10	'betə'nəun	a. 极著名的；十分熟悉的
 better-to-do	10	'betәtu:'du:	a. 较为富裕的	n. 较为富裕的人
-bettered	10	ˈbetəd	v. 改善, 提高( better的过去式和过去分词 )
-bettering	10	ˈbetərɪŋ	v. 改善, 提高( better的现在分词 )
+bettered	1	ˈbetəd	v. 改善, 提高( better的过去式和过去分词 )
+bettering	1	ˈbetərɪŋ	v. 改善, 提高( better的现在分词 )	a. 较好的	adv. 比较好
 betterment	7	'betәmәnt	n. 改进, 改善, (不动产)增值	[法] 改良, 改善, 地产增值
 bettermost	10	'betәmәust	a. 最好的, 大部分的, 优越的
 betterness	10	'betәnis	金银块超过标准的纯度
 betties	10	'betɪ	n. 贝蒂（女子名）
 bettina	10	be'ti:nə	n. 贝蒂娜（女子名, Elizabeth 的昵称）
-betting	6	'betiŋ	n. 打赌	[法] 打赌, 赌博
-betting shop	6	ˈbetiŋ ʃɔp	n. <英>彩票销售点
+betting	3	'betiŋ	n. 打赌	[法] 打赌, 赌博
+betting shop	3	ˈbetiŋ ʃɔp	n. <英>彩票销售点
 betting-shop	10	'betɪŋʃ'ɒp	n. 彩票销售店, 彩票经营部
 bettor	8	'betә	n. 打赌者	[法] 赌徒, 打赌者
 bettors	10	'betə	n. 赌徒；打赌者
@@ -5141,7 +5141,7 @@ betuloside	10	'betjulәusaid	桦木糖苷, 白桦苷
 betun	10	'betun	一种专利的烟草喷洒药剂
 between	1	bi'twi:n	prep. 在...之间
 between ourselves	2		只限于咱两之间
-between times	5		有时候, 偶尔
+between times	1		有时候, 偶尔
 between while	1		时时,时常
 between-subject	10	biˈtwi:n ˈsʌbdʒikt	组间
 betweencenters	10	bi'twi:nsentәz	中心间(距), 轴间(距)
@@ -5161,13 +5161,13 @@ bevatron	10	'bevәtrɒn	n. 高能质子同步稳相加速器	[医] 质子回旋�
 bevel	8	'bevәl	n. 斜面, 斜角, 斜角规	vi. 成斜角	vt. 使成斜角
 beveled	8		a. 有斜面的
 bevell	10	ˊbevәl	v. 截成斜角;斜切
-bevelled	9		[机] 倾斜的
-bevelling	10	be'vəlɪŋ	v. 把（某物）切成或磨成斜边或斜角( bevel的现在分词 )
+bevelled	8		[机] 倾斜的
+bevelling	8	be'vəlɪŋ	v. 把（某物）切成或磨成斜边或斜角( bevel的现在分词 )
 bevelment	10	'bevəlmənt	对切, 削平
 beveloid	10	'bevә,lɔid	斜面体
-bevels	10	ˈbevəlz	n. 斜边和斜面( bevel的名词复数 ); 斜角规
+bevels	8	ˈbevəlz	n. 斜边和斜面( bevel的名词复数 ); 斜角规
 beverage	4	'bevәridʒ	n. 饮料	[化] 饮料(如牛奶、茶、咖啡、啤酒等)
-beverages	10	be'vərɪdʒɪz	n. 饮料( beverage的复数形式 )
+beverages	4	be'vərɪdʒɪz	n. 饮料( beverage的复数形式 )	n. 饮料	[化] 饮料(如牛奶、茶、咖啡、啤酒等)
 bevered	10	'bi:və	n. [方言](正餐之间的)点心, 小吃
 beveren	10	'bev(ә)rәn	比夫兰兔
 beveridge	6	'bevәridʒ	贝弗里奇(姓氏)
@@ -5176,14 +5176,14 @@ beverly	7	'bevәli	n. 贝弗莉（女子名）
 beverlys	10	'bevəli	贝弗利(美国马萨诸塞州东北部城市)
 bevers	10	'bi:və	n. 毕弗（姓氏）；瑞士格劳宾登州的一个小镇
 bevier	10	'bevɪ	n. (尤指女孩或妇女的)一群；(现主要指鹌鹑、云雀的)一群，鸟群
-bevies	10	ˈbevi:z	n. （尤指少女或妇女的）一群( bevy的名词复数 ); （鸟类的）一群
+bevies	7	ˈbevi:z	n. （尤指少女或妇女的）一群( bevy的名词复数 ); （鸟类的）一群
 bevin	7	'bevin	boy <英>达到服兵役年龄但被选去当矿工的青年
 bevvy	9	ˈbevi	n. 饮料（尤指含酒精饮料）
 bevy	7	'bevi	n. 一群
 bewail	9	bi'weil	v. 悲悼, 哀泣, 哀叹
-bewailed	10	biˈweild	v. 因（某事物）而悲愁, 悲哀( bewail的过去式和过去分词 )
-bewailing	10	biˈweilɪŋ	v. 因（某事物）而悲愁, 悲哀( bewail的现在分词 )
-bewails	10	biˈweilz	v. 因（某事物）而悲愁, 悲哀( bewail的第三人称单数 )
+bewailed	9	biˈweild	v. 因（某事物）而悲愁, 悲哀( bewail的过去式和过去分词 )
+bewailing	9	biˈweilɪŋ	v. 因（某事物）而悲愁, 悲哀( bewail的现在分词 )
+bewails	9	biˈweilz	v. 因（某事物）而悲愁, 悲哀( bewail的第三人称单数 )
 beware	5	bi'wєә	v. 小心, 谨防
 beware of	5		谨访,当心
 bewdley	9		n. 比尤德利
@@ -5201,13 +5201,13 @@ bewilderedly	10	bi'wildədli	adv. bewildered（困惑的）的变形
 bewildering	6	bi'wildәriŋ	a. 令人困惑的, 使人昏乱的
 bewilderingly	9	bi'wildәriŋli	adv. 令人困惑地, 使人昏乱地
 bewilderment	6	bi'wildәmәnt	n. 困惑, 昏乱
-bewilders	10	biˈwildəz	v. 使迷惑, 使难住( bewilder的第三人称单数 )
+bewilders	8	biˈwildəz	v. 使迷惑, 使难住( bewilder的第三人称单数 )
 bewit	10	bi'wit	(=bewet) 在养鹰术中用来将铃拴在鹰腿上的皮滑圈
 bewitch	7	bi'witʃ	vt. 施魔法于, 蛊惑, 使着迷
-bewitched	8	bɪ'wɪtʃt	v. 对（某人）施魔法( bewitch的过去式和过去分词 ); 令（某人）心醉, 入迷; 魂迷魄荡
+bewitched	7	bɪ'wɪtʃt	v. 对（某人）施魔法( bewitch的过去式和过去分词 ); 令（某人）心醉, 入迷; 魂迷魄荡
 bewitchery	10	bi'witʃәri	n. 魔力, 妖术,迷惑力
-bewitches	10	bɪˈwɪtʃiz	v. 对（某人）施魔法( bewitch的第三人称单数 ); 令（某人）心醉, 入迷
-bewitching	9	bi'witʃiŋ	a. 迷人的, 令人销魂的
+bewitches	7	bɪˈwɪtʃiz	v. 对（某人）施魔法( bewitch的第三人称单数 ); 令（某人）心醉, 入迷
+bewitching	7	bi'witʃiŋ	a. 迷人的, 令人销魂的
 bewitchingly	10	bi'witʃiŋli	adv. 迷人地
 bewitchment	9	bi'witʃmәnt	n. 中妖术, 魔力, 妖术, 迷惑
 bewley	9		n. (Bewley)人名；(英)比利
@@ -5221,7 +5221,7 @@ bey	8	bei	n. (奥斯曼帝国,土尔其较小地区的)州长,土耳其对要人
 beylic	10	'beilik	n. 省长辖区(或职责)
 beyond	1	bi'jɒnd	prep. 超过, 在那一边, 迟于	adv. 在远处	n. 更远处
 beyond a doubt	2		无可置疑	毫无疑问
-beyond all bearing	4		使人忍无可忍
+beyond all bearing	2		使人忍无可忍
 beyond all doubt	2		毫无疑问地
 beyond all praise	3		赞美不尽
 beyond all question	1		毫无疑问, 确定无疑, 无可争辩
@@ -5258,7 +5258,7 @@ beyond the grave	3		死后,在阴间
 beyond the limit	2		超出限度,过分
 beyond the sea	1		在海外
 beyond thought	1		想象不到
-beyond understanding	2		超出理解能力,不可理解,难以理解
+beyond understanding	1		超出理解能力,不可理解,难以理解
 beyond word	1		无法用言语形容
 beyrichite	10	'beiritʃait	辉镍矿
 bez	10	bez. beiz	n. 鹿角的第二叉
@@ -5362,11 +5362,11 @@ biarticulate	10	,baiɑ:'tikjulit	有两个关节的, 由两个关节组成的
 bias	3	'baiәs	n. 偏见, 斜纹	a. 偏斜的	adv. 偏斜	vt. 使有偏见
 bias tape	3	ˈbaiəs teip	斜栽带
 biasar	10	bai'æsә	侧面蛇丘, 冰砾堤
-biased	5	'baiәst	a. 有偏见的	[计] 边缘的
+biased	3	'baiәst	a. 有偏见的	[计] 边缘的
 biases	10	ˈbaiəsiz	n. 偏见( bias的名词复数 ); 偏爱; 特殊能力; 斜纹	v. 使倾向于( bias的第三人称单数 )
 biasing	9		[计] 偏置
-biassed	10	'baiәst	a. 有偏见的
-biassing	10	'baɪəssɪŋ	vt. 使倾向于（bias的现在分词形式）
+biassed	3	'baiәst	a. 有偏见的
+biassing	3	'baɪəssɪŋ	vt. 使倾向于（bias的现在分词形式）	n. 偏见, 斜纹	a. 偏斜的	adv. 偏斜
 biathlete	10	bai'æθlit	滑雪射击运动员
 biathletes	10	baɪ'æθliːt	n. 冬季两项选手
 biathlon	8	bai'æθlәn	n. 滑雪射击
@@ -5380,7 +5380,7 @@ bibacious	10	bɪ'beɪʃəs	a. 纵饮的, 纵酒的, 嗜酒的, 爱喝酒的
 bibasic	10	bai'beisik	a. 二元的, 二碱价的	[医] 二硷的, 二元的, 二代的
 bibation	10	bi'beiʃәn	饮
 bibb	9	'bɪb	n. 桅肩加强板, 夹板, 小水龙头
-bibbed	10	bɪbd	a. 有围兜的
+bibbed	7	bɪbd	a. 有围兜的
 bibber	10	'bibә	n. 酒徒, 酒鬼
 bibbler	10	'bɪblər	n. 起泡器
 bibbles	10	'biblz	软含水层, 含水软层
@@ -5411,7 +5411,7 @@ bibliograph	10	'bibliәu^rɑ:f	n. <美> = bibliographer
 bibliographer	9	.bibli'ɒgrәfә	n. 书志学家, 书目编制人
 bibliographic	7	.bibliә'græfik	a. 书目有关的, 书目的
 bibliographical	8	.bibliә'græfikәl	a. 书目有关的, 书目的
-bibliographies	10	ˌbibliˈɔɡrəfiz	n. （有关某一专题或某一作者的著作的）书目( bibliography的名词复数 ); 书志学, 文献学
+bibliographies	5	ˌbibliˈɔɡrəfiz	n. （有关某一专题或某一作者的著作的）书目( bibliography的名词复数 ); 书志学, 文献学
 bibliography	5	.bibli'ɒgrәfi	n. 参考书目	[计] 书目; 文献目录
 biblioklept	10	'bibliәuklept	n. 偷书人, 书贼
 bibliolater	10	.bibli'ɒlәtә	n. 书籍崇拜者, 圣经崇拜者
@@ -5456,7 +5456,7 @@ bibliotics	10	,bibli'ɔtiks	n. 笔迹鉴定学, 文件真伪鉴定学
 biborate	10	bai'bɔ:reit	酸式硼酸盐, 重硼酸盐
 bibracteate	10	bai'brækti:t	具两苞[片]的
 bibromide	10	'baibrɔmaid	二溴化物
-bibs	10	bibz	n. （小儿用的）围嘴( bib的复数形式 ); 围裙的上部
+bibs	7	bibz	n. （小儿用的）围嘴( bib的复数形式 ); 围裙的上部
 bibulosity	10	bibju'lɔsiti	a. 酗酒,酒癖
 bibulous	8	'bibjulәs	a. 饮酒的, 嗜酒的, 吸水的	[医] 吸水的
 bibury	9		n. (Bibury)人名；(英)拜伯里
@@ -5477,7 +5477,7 @@ bicausality	10	baikɔ:'zæliti	双重因果关系
 bice	10	bais	n. 灰蓝色, 灰绿色
 bicellular	10	bai'seljulә	两室的
 bicellulate	10	bai'seljuleit	具二细胞的
-bicentenaries	10	ˌbaɪsenˈtenəri:z	n. 200周年, 200周年纪念( bicentenary的复数形式 )
+bicentenaries	8	ˌbaɪsenˈtenəri:z	n. 200周年, 200周年纪念( bicentenary的复数形式 )
 bicentenary	8	baisen'ti:nәri	a. 二百周年的
 bicentennial	7	baisen'tenjәl	n. 二百年, 每二百年
 bicentric	10	bai'sentrik	a. 有两个起源中心的, 有两个分布中心的
@@ -5498,10 +5498,10 @@ bicipital	10	bai'sipitәl	a. 双头的, 二头肌的	[医] 二头肌的, 二头�
 bicircular	10	bai'sә:kjulә	由两个圆周组成的, 象两个圆周的
 bicirculating	10	bai'sәkjuleitiŋ	偶极流
 bicker	6	'bikә	vi. 斗嘴, 潺潺而流, 闪动	n. 口角, 流水声
-bickered	10	'bɪkə	vi. 闪动；斗嘴；潺潺而流	n. 吵嘴；口角；（水的）潺潺声	n. (Bicker)人名；(德)比克尔
-bickering	7	'bɪkərɪŋ	v. 争吵( bicker的现在分词 ); 口角; （水等）作潺潺声; 闪烁
+bickered	6	'bɪkə	vi. 闪动；斗嘴；潺潺而流	n. 吵嘴；口角；（水的）潺潺声	n. (Bicker)人名；(德)比克尔
+bickering	6	'bɪkərɪŋ	v. 争吵( bicker的现在分词 ); 口角; （水等）作潺潺声; 闪烁
 bickern	10	'bikәn	双嘴砧, 丁字砧
-bickers	10	ˈbɪkəz	v. 争吵( bicker的第三人称单数 ); 口角; （水等）作潺潺声; 闪烁
+bickers	6	ˈbɪkəz	v. 争吵( bicker的第三人称单数 ); 口角; （水等）作潺潺声; 闪烁
 bickiron	10	'bikaiәn	n. 砧,砧子
 bicky	10	'biki	n. <英口>饼干(用作儿语)
 bicoastal	8	bai'kәjstәl	a. <美俚>(活跃在)大西洋和太平洋东西海岸的
@@ -5556,9 +5556,9 @@ bicycle race	4		自行车竞赛
 bicycle rack	4		自行车托架
 bicycle shed	4		自行车棚
 bicycle-clip	10	'baisiklklip	n. (骑自行车用)裤管夹
-bicycles	8		n. 自行车；脚踏车（bicycle的复数）
+bicycles	4		n. 自行车；脚踏车（bicycle的复数）	n. 自行车
 bicyclic	10	bai'saiklik, -'siklik	a. 两个轮子的, 二环的, 两圈的	[机] 二环的
-bicycling	8		[计] 联播
+bicycling	4		[计] 联播
 bicyclist	7	'baisiklist	n. 骑自行车者, 骑脚踏车者
 bicycloheptanol	10	,bai,saiklәu'heptәnɔl	双环庚醇
 bicyclomycin	10	,bai,saiklәu'maisin	双环霉素
@@ -5578,26 +5578,26 @@ bidarka	10	bai'dɑ:kә	n. (爱斯基摩人用的)海豹皮小艇, 皮筏子
 biddability	10	,bidә'bilәti	n. 顺从, 驯良
 biddable	9	'bidәbl	a. 顺从的, 可叫牌的
 bidded	10	bidid	出价,致意,命令,叫牌,招标(过去分词)
-bidden	10	'bidn	bid的过去分词
+bidden	3	'bidn	bid的过去分词	n. 出价	v. 命令, 吩咐, 请求, 表示, 宣布, 投标
 bidder	5	'bidә	n. 出价人, 投标人	[经] 投标人, 出价人, 投标商
-bidders	10	'bɪdəz	n. 出价者, 投标人( bidder的复数形式 )
+bidders	5	'bɪdəz	n. 出价者, 投标人( bidder的复数形式 )
 biddiblack	10	'bidiblæk	比地黑(天然颜料)
-biddies	10	ˈbidiz	n. 小鸡, 母鸡, 女佣人( biddy的复数形式 )
-bidding	5	'bidiŋ	n. 命令, 邀请, 出价	[经] 投标, 招标
+biddies	7	ˈbidiz	n. 小鸡, 母鸡, 女佣人( biddy的复数形式 )
+bidding	3	'bidiŋ	n. 命令, 邀请, 出价	[经] 投标, 招标
 biddix	10	'bidiks	匙头丁字镐
 biddle	9	'bidl	n. 比德尔（姓氏）
 biddy	7	'bidi	n. 小鸡, 母鸡, 下女, 女佣
 bide	7	baid	vt. 等候, 住, 忍耐, 等待
-bided	10	baɪdid	v. 等待, 停留( bide的过去式 ); 居住; 等待; 面临
+bided	7	baɪdid	v. 等待, 停留( bide的过去式 ); 居住; 等待; 面临
 bideford	9		n. 比迪福德
 bident	10	'baidәnt	n. 两尖器
 bidentate	10	bai'denteit	a. 有双齿的
 bidenticulate	10	,baiden'tikjulit	具二小齿的
 bidermoma	10	,bai,dә'mәumә	双胚叶畸胎瘤
-bides	10	baɪdz	v. 等待, 停留( bide的第三人称单数 ); 居住; （过去式用bided）等待; 面临
+bides	7	baɪdz	v. 等待, 停留( bide的第三人称单数 ); 居住; （过去式用bided）等待; 面临
 bidesyl	10	,bai'desil	联二苯乙酮基
 bidet	8	bidet	n. 小浴盆, 坐浴盆	[医] 坐浴盆
-bidets	10	bidɛts	n. <法>坐浴盆, 下身盆( bidet的复数形式 )
+bidets	8	bidɛts	n. <法>坐浴盆, 下身盆( bidet的复数形式 )
 bidi	10	'bi:di	一种印度产两端尖的雪茄烟
 bidialectal	10	bai,daiә'lektәl	a. & n.精通两种方言的(人), 两种方言通的(人)
 bidialectalism	10	'bai,daiә'lektәlizəm	n. 两种方言通
@@ -5605,7 +5605,7 @@ bidialectism	10	bai'daiәlektizәm	n. 两种方言通
 bidigitate	10	bai'didʒiteit	有两个数字的, 二位数的
 bidigitatus	10	,bai,didʒi'teitәs	重对的
 bidimensional	10	baidai'menʃәnәl	二元的, 二维的, 二因次的, 两度空间的
-biding	10	baɪdɪŋ	v. 等待, 停留( bide的现在分词 ); 居住; （过去式用bided）等待; 面临
+biding	7	baɪdɪŋ	v. 等待, 停留( bide的现在分词 ); 居住; （过去式用bided）等待; 面临
 bidirectional	8	,baidi'rekʃәnәl	[计] 双向的
 bidiscoidal	10	,bai,dis'kɔidәl	双盘状的
 bidon	10	bi:'djŋ	<法> n.盛液体的有盖容器(尤指汽油桶)
@@ -5641,10 +5641,10 @@ biferous	10	'baɪfərəs	a. 一年开花或结实两次的
 biferrocene	10	,bai'ferәusi:n	(ferrocenylferrocene)联二茂铁
 biferrocenyl	10	bai'ferәsinil	联二茂铁
 biff	8	bif	n. 一击	vt. 打
-biffed	10	bift	v. 打( biff的过去式和过去分词 )
+biffed	8	bift	v. 打( biff的过去式和过去分词 )	n. 一击	vt. 打
 biffin	10	'bifin	n. 红苹果
-biffing	10	bifɪŋ	v. 打( biff的现在分词 )
-biffs	10	bifs	v. 打( biff的第三人称单数 )
+biffing	8	bifɪŋ	v. 打( biff的现在分词 )	n. 一击	vt. 打
+biffs	8	bifs	v. 打( biff的第三人称单数 )	n. 一击	vt. 打
 bifid	10	'baifid	a. 二分的, 二裂的	[医] 两叉的, 对裂的
 biflaker	10	bai'flækә	高速开卷机
 biflex	10	'baifleks	a. 有两处弯曲的, 朝两个方向弯曲的
@@ -5673,8 +5673,8 @@ bifunctionality	10	,baifʌŋkʃә'næliti	双官能度
 bifuran	10	bai'fjuәrәn	双环呋喃
 bifurcate	8	'baifәkeit	v. (使)分叉	a. 分双叉的
 bifurcated	8	'baɪfɜ:keɪtɪd	a. 分为两部分	v. （指道路、河流、树枝等）分岔, 分成两支( bifurcate的过去式和过去分词 ); 使分枝, 使分叉
-bifurcates	10	ˈbaɪfəˌkeɪts	n. （指道路、河流、树枝等）分岔, 分成两支( bifurcate的名词复数 ); 使分枝, 使分叉; 分叉的	v. （指道路、河流、树枝等）分岔, 分成两支( bifurcate的第三人称单数 ); 使分枝, 使分叉
-bifurcating	10	ˈbaɪfəˌkeɪtɪŋ	v. （指道路、河流、树枝等）分岔, 分成两支( bifurcate的现在分词 ); 使分枝, 使分叉
+bifurcates	8	ˈbaɪfəˌkeɪts	n. （指道路、河流、树枝等）分岔, 分成两支( bifurcate的名词复数 ); 使分枝, 使分叉; 分叉的	v. （指道路、河流、树枝等）分岔, 分成两支( bifurcate的第三人称单数 ); 使分枝, 使分叉
+bifurcating	8	ˈbaɪfəˌkeɪtɪŋ	v. （指道路、河流、树枝等）分岔, 分成两支( bifurcate的现在分词 ); 使分枝, 使分叉
 bifurcation	8	.baifә'keiʃәn	n. 双叉, 分叉, 分歧, 分歧点	[计] 双态; 分叉
 bifurous	10	'baifәrәs	桠杈
 big	1	big	a. 大的, 重要的	adv. 大量地
@@ -5788,9 +5788,9 @@ bighearted	10	'bighɑ:tid	a. 宽大的, 慷慨的
 bighorn	8	'bighɒ:n	n. 加拿大盘羊
 bighorns	10	'bɪghɔːn	n. 大角羊
 bight	9	bait	n. 海湾, 绳圈	vt. 用绳环扣住, 结成绳圈
-bighted	10	baɪt	n. 海湾, 绳圈；曲线
-bighting	10	baɪt	n. 海湾, 绳圈；曲线
-bights	10	baɪt	n. 海湾, 绳圈；曲线
+bighted	9	baɪt	n. 海湾, 绳圈；曲线
+bighting	9	baɪt	n. 海湾, 绳圈；曲线
+bights	9	baɪt	n. 海湾, 绳圈；曲线
 bigit	10	'baidʒit	(=bit)二进位, 位
 biglandular	10	bɪɡ'lændjʊlə	二腺体的
 biglandulous	10	,bai'^lændjulәs	两腺的
@@ -5806,14 +5806,14 @@ bigos	10	'baɪɡəʊz	n. 波兰炖肉（一种波兰炖品，用肉和卷心菜�
 bigot	7	'bigәt	n. 盲从者, 偏执的人
 bigoted	7	'bigәtid	a. 盲从的, 固执己见的, 执迷的, 顽固的
 bigotry	6	'bigәtri	n. 盲从, 偏见, 偏执的行为(或态度)
-bigots	10	ˈbɪgəts	n. 抱偏见的人, 执拗的人, 心胸狭窄的人( bigot的复数形式 )
+bigots	7	ˈbɪgəts	n. 抱偏见的人, 执拗的人, 心胸狭窄的人( bigot的复数形式 )
 bigram	10	'bɪɡræm	二元语法
 bigrid	10	'bi^rid	双栅极, 四极管
 bigticket	10	bɪɡ'tɪkɪt	高价的，昂贵的
 bigtime	10	bigtaim	a. 一流的;大规模的
 biguanide	10	bai'^wɑ:naid	双胍, 缩二胍(降血糖药)
 bigwig	7	'bigwig	n. 要人, 大亨
-bigwigs	10	ˈbiɡwiɡz	n. <口>要人, 有重大影响的人( bigwig的复数形式 ); 显贵; 权贵
+bigwigs	7	ˈbiɡwiɡz	n. <口>要人, 有重大影响的人( bigwig的复数形式 ); 显贵; 权贵
 bigwoodite	10	'bi^wu,dait	钠长微斜正长岩
 bihar	8	bi'hɑ:	n. 比哈尔邦(印度地名)
 bihari	10	bi'hɑ:ri	n. （印度）比哈尔语；印度比哈尔邦的居民
@@ -5834,15 +5834,15 @@ bikarbit	10	bi'kɑ:bit	比卡必特炸药
 bikaverin	10	,bi'kɑ:vәrin	比卡菌素
 bike	3	baik	n. 自行车, 脚踏车
 bike lane	3	baik lein	n. 自行车车道
-biked	10	baikt	v. 自行车( bike的过去式和过去分词 )
+biked	3	baikt	v. 自行车( bike的过去式和过去分词 )	n. 自行车, 脚踏车
 biker	5	'baikә(r)	n. 骑自行车/摩托车的人
-bikes	10	baiks	n. 自行车( bike的名词复数 )	v. 自行车( bike的第三人称单数 )
+bikes	3	baiks	n. 自行车( bike的名词复数 )	v. 自行车( bike的第三人称单数 )
 bikeway	9	'baikwei	n. 自行车车道
 bikh	10	'bɪk	乌头碱
 bikhaconitine	10	,bikә'kɔniti:n	白乌头碱
 biki	10	bɪ'kɪ	abbr. bikini 比基尼（三点式女子泳装），粉刺药
 bikie	10	'baiki	n. <主澳><俚>骑摩托车的人(尤指属某一团伙者)
-biking	9		n. 自行车, 骑单车；踏单车
+biking	3		n. 自行车, 骑单车；踏单车
 bikini	5	bi'ki:ni	n. 大爆炸, 比基尼泳装
 bikinied	10	bɪ'kiːnɪd	a. 穿比基尼泳装的
 bikky	10	'biki	n. <英口>饼干(用作儿语)
@@ -5863,7 +5863,7 @@ bilatriene	10	,bai'lætrii:n	三甲川胆色素, 胆汁三烯
 bilayer	9	,bai'leiә	[机] 双分子层
 bilayered	10	'baɪleɪə	n. 【生物化学】双分子层(膜)	adj. 双分子层膜的
 bilbao	7	bil'bɑ:әu	n. 毕尔巴鄂（地名, 西班牙港口）
-bilberries	10	ˈbilbəriz	n. 越橘( bilberry的名词复数 )
+bilberries	9	ˈbilbəriz	n. 越橘( bilberry的名词复数 )
 bilberry	9	'bilbәri	n. 欧洲越桔	[医] 越橘
 bilbo	10	'bilbәu	n. 好剑, 带枷的铁镣
 bilboa	10	'bilbәj	n. 好剑, 一种铁制之脚镣
@@ -5875,9 +5875,9 @@ bilection	10	bai'lekʃn	n. 凸嵌线
 bilestone	10	'bailstәun	n. 胆石
 bilevel	10	bai'levl	两层平房(第二层入口低于地面), 错落式住宅
 bilge	8	bildʒ	n. 底舱, 舱底污水, 废话	vt. 使船底漏水	vi. 膨胀, 船底漏水
-bilged	10	'bɪldʒd	船底开口或破漏的
+bilged	8	'bɪldʒd	船底开口或破漏的
 bilger	10	bɪldʒ	n. (桶、木桶等的)腹部，桶腰，鼓出部分；【造船】	vt. 【航海学】把(船)舭部凿破；使(船)舭部漏水，使(舱底)进水：	vi. 【航海学】(船)舭部被凿破，舱底(或船底、船舭)破漏：；【航海学】(船)搁浅：
-bilges	10	bildʒz	n. 舱底( bilge的名词复数 ); 无聊的想法, 废话
+bilges	8	bildʒz	n. 舱底( bilge的名词复数 ); 无聊的想法, 废话
 bilgy	10	'bildʒi	a. 舱底水般的, 舱底水般臭味的
 bilharzia	9	bil'hɑ:ziә	n. 血吸虫	[医] 裂体吸虫属, 血吸虫属
 bilharziasis	10	,bilhɑ:'zaiәsis	n. 裂体吸虫病, 血吸虫病
@@ -5917,10 +5917,10 @@ bilith	10	'bailiθ	(bilithon)双石纪念碑
 bility	10	'baɪlɪtɪ	古？克二氏预测系数
 biliuria	10	,bili'ju:riә	胆汁尿
 bilk	8	bilk	vt. 欺骗, 赖帐, 使受挫折	n. 赖帐者, 骗子
-bilked	10	bilkt	v. 蒙骗( bilk的过去式和过去分词 )
+bilked	8	bilkt	v. 蒙骗( bilk的过去式和过去分词 )	vt. 欺骗, 赖帐, 使受挫折	n. 赖帐者, 骗子
 bilker	10	'bilkә	n. 骗子
-bilking	10	bilkɪŋ	v. 蒙骗( bilk的现在分词 )
-bilks	10	bilks	v. 蒙骗( bilk的第三人称单数 )
+bilking	8	bilkɪŋ	v. 蒙骗( bilk的现在分词 )	vt. 欺骗, 赖帐, 使受挫折	n. 赖帐者, 骗子
+bilks	8	bilks	v. 蒙骗( bilk的第三人称单数 )	vt. 欺骗, 赖帐, 使受挫折	n. 赖帐者, 骗子
 bill	1	bil	n. 帐单, 清单, 钞票, 鸟嘴, 广告, 法案, 票据	vt. 开帐单, (用招贴)宣布
 bill clinton	3		n. 比尔·克林顿（美国前总统）
 bill goat	4		n. 公山羊
@@ -5934,8 +5934,8 @@ bill-hook	10	'bɪlh'ʊk	钩镰
 billable	8	'bɪleɪbl	a. bill的变形
 billabong	9	'bilә,bɔŋ	n. 死河, 死水潭
 billboard	5	'bilbɒ:d	n. 广告牌, 布告板	vt. 宣传
-billboards	10	ˈbɪlˌbɔ:dz	n. <主美>广告牌( billboard的复数形式 )
-billed	9	'bɪld	vt. 安排（bill的过去式与过去分词形式）
+billboards	5	ˈbɪlˌbɔ:dz	n. <主美>广告牌( billboard的复数形式 )
+billed	1	'bɪld	vt. 安排（bill的过去式与过去分词形式）	n. 帐单, 清单, 钞票, 鸟嘴, 广告, 法案, 票据	vt. 开帐单, (用招贴)宣布
 billericay	9		n. (Billericay)人名；(英)比勒里基
 billers	10	'bɪlə	n. 开帐单的人；帐单机	n. (Biller)人名；(英、德、罗、捷、瑞典)比勒；(匈)比莱
 billet	7	'bilit	n. 兵舍, 军营, 木柴	[机] 小胚
@@ -5943,9 +5943,9 @@ billet-doux	10	'bilei'du:	n. 情书
 billeted	10	ˈbilitid	v. 给（部队）安排住处( billet的过去式和过去分词 )
 billetee	10	bili'ti:	n. 被指派去投宿者(如士兵、学生、难民等)
 billethead	10	'bilit,hed	卷索柱；雕刻船首饰
-billeting	8	ˈbilitɪŋ	v. 给（部队）安排住处( billet的现在分词 )
+billeting	7	ˈbilitɪŋ	v. 给（部队）安排住处( billet的现在分词 )
 billetor	10	'bilitə	n. 让士兵(或学生、难民等)投宿者
-billets	10	ˈbilits	n. 兵舍, 工作职位( billet的名词复数 )	v. 给（部队）安排住处( billet的第三人称单数 )
+billets	7	ˈbilits	n. 兵舍, 工作职位( billet的名词复数 )	v. 给（部队）安排住处( billet的第三人称单数 )
 billets-doux	10	ˌbɪleɪ ˈdu:z	n. 情书( billet-doux的复数形式 )
 billetwood	10	'bilit,wud	非洲乌木
 billey	10	'bilei	废纺走锭纺纱机
@@ -5961,7 +5961,7 @@ billi-bi	10	'bɪlaɪb'ɪ	n. 贻贝奶油汤
 billian	10	'biljәn	樟科的一种乔木
 billiard	6	'biljәd	a. 台球的
 billiardist	10	'biljәdist	n. 打台球者,打弹子者
-billiards	7	'biljәdz	n. 台球, 桌球
+billiards	6	'biljәdz	n. 台球, 桌球
 billicondenser	10	,bili,kәn'densә	管状微调电容器
 billicycle	10	'bilisaikl	千兆周, 10+[9] 周
 billie	7	'bili	n. 比利（女子名）
@@ -5970,13 +5970,13 @@ billietite	10	'biliә,tait	黄钡铀矿
 billiken	10	'bilikin	n. 吉祥小玩偶
 billing	5	'biliŋ	n. 节目次序, 广告	[经] 开票(发票,帐单)
 billingham	7		n. 白金汉（品牌名）；白金汉（英国一城镇）；比林汉姆（姓氏）
-billings	10	'bɪlɪŋz	比林斯（美国蒙大纳州南部一城市, 位于赫勒拿东南偏东的黄石河河畔。是贸易和制造业中心, 也是该州最大的城市。人口81, 151）
+billings	5	'bɪlɪŋz	比林斯（美国蒙大纳州南部一城市, 位于赫勒拿东南偏东的黄石河河畔。是贸易和制造业中心, 也是该州最大的城市。人口81, 151）
 billingsgate	9	'biliŋz^eit	n. 粗俗话, 下流话
 billingsley	8		n. (Billingsley)人名；(英)比林斯利
 billington	9		n. (Billington)人名；(英)比林顿
 billion	1	'biljәn	num. 十亿, 十亿个
 billionaire	5	.biljә'nєә	n. 亿万富翁
-billionaires	10	biljəˈnɛəz	n. 亿万富翁( billionaire的复数形式 )
+billionaires	5	biljəˈnɛəz	n. 亿万富翁( billionaire的复数形式 )
 billions	10	'bɪljənz	n. 十亿（billion的复数形式）
 billionth	8	'biljәnθ	num. 第十亿个, 十亿分之一
 billis	10	bili	n. [计量] 千兆分之一（忽，毫微）	n. (Billi)人名；(意)比利
@@ -5984,9 +5984,9 @@ billisecond	10	,bili'sekәnd	毫微秒(十亿分之一秒)
 billon	10	'bilәn	n. 比朗金(或银)合金
 billot	10	'bɪlɒt	杆
 billow	6	'bilәu	n. 巨浪	vi. 象巨浪般汹涌, 象巨浪般波动	vt. 使翻腾
-billowed	10	ˈbiləud	v. 在波涛中翻滚( billow的过去式和过去分词 ); 扬起, 鼓起
-billowing	8	ˈbiləuɪŋ	v. 在波涛中翻滚( billow的现在分词 ); 扬起, 鼓起; 潋滟
-billows	8	ˈbiləuz	n. 巨浪, 如波涛滚滚而来之物( billow的名词复数 )	v. 在波涛中翻滚( billow的第三人称单数 ); 扬起, 鼓起
+billowed	6	ˈbiləud	v. 在波涛中翻滚( billow的过去式和过去分词 ); 扬起, 鼓起
+billowing	6	ˈbiləuɪŋ	v. 在波涛中翻滚( billow的现在分词 ); 扬起, 鼓起; 潋滟
+billows	6	ˈbiləuz	n. 巨浪, 如波涛滚滚而来之物( billow的名词复数 )	v. 在波涛中翻滚( billow的第三人称单数 ); 扬起, 鼓起
 billowy	8	'bilәui	a. 巨浪似的, 汹涌的
 billposter	10	'bilpәjstә(r)	n. 张贴广告的人
 billposting	10	'bil,pәjstiŋ	n. 广告(或通告)张贴
@@ -6084,16 +6084,16 @@ bind over	2	baind ˈəuvə	在法庭发誓
 bind together	2		把…束缚在一起,使…结合在一起
 bind up	2		包扎;装订
 binder	6	'baindә	n. 捆缚者, 用以绑缚之物, 活页夹	[化] 粘结剂
-binders	10	'baɪndəz	n. （司机行话）刹车器; （书籍的）装订机( binder的复数形式 ); （购买不动产时包括预付订金在内的）保证书; 割捆机
+binders	6	'baɪndəz	n. （司机行话）刹车器; （书籍的）装订机( binder的复数形式 ); （购买不动产时包括预付订金在内的）保证书; 割捆机
 bindery	10	'baindәri	n. 装订工场	[计] 装订库
 bindheimite	10	'baɪndhaɪmaɪt	水锑铅矿
-binding	4	'baindiŋ	n. 装订	[计] 联编; 汇集; 绑定, 捆绑
-binding theory	4		——见 government and binding theory
-bindings	10	'baɪndɪŋz	n. 捆绑( binding的复数形式 ); （衣服等的）镶边; 粘合剂; 书籍的封面
+binding	2	'baindiŋ	n. 装订	[计] 联编; 汇集; 绑定, 捆绑
+binding theory	2		——见 government and binding theory
+bindings	2	'baɪndɪŋz	n. 捆绑( binding的复数形式 ); （衣服等的）镶边; 粘合剂; 书籍的封面
 bindle	10	'bindl	n. 流浪汉的铺盖卷, 包
 bindles	10	'bɪndl	n. 流浪汉的铺盖卷；包裹
 bindlestiff	10	'bindlstif	n. 流浪者
-binds	10	baindz	v. 约束( bind的第三人称单数 ); 装订; 捆绑; （用长布条）缠绕
+binds	2	baindz	v. 约束( bind的第三人称单数 ); 装订; 捆绑; （用长布条）缠绕
 bindweed	9	'baindwi:d	n. 旋花属植物
 bindwood	10	'baindwud	n. 常春藤
 bine	10	bain	n. 蔓, 藤
@@ -6102,9 +6102,9 @@ binervate	10	baɪ'nɜ:veɪt	二脉的
 bineutron	10	bai'nju:trɔn	双中子
 bing	8	biŋ	n. 堆；材料堆；微软公司的搜索引擎产品
 binge	6	bindʒ	n. 狂闹, 狂欢
-binged	10	bɪndʒd	v. 大吃大喝, 狂欢作乐( binge的过去式和过去分词 )
-bingeing	10	bɪndʒɪŋ	v. 大吃大喝, 狂欢作乐( binge的现在分词 )
-binges	10	bɪndʒz	n. 饮酒作乐( binge的名词复数 ); 狂饮; 狂闹; 狂热	v. 大吃大喝, 狂欢作乐( binge的第三人称单数 )
+binged	6	bɪndʒd	v. 大吃大喝, 狂欢作乐( binge的过去式和过去分词 )
+bingeing	6	bɪndʒɪŋ	v. 大吃大喝, 狂欢作乐( binge的现在分词 )
+binges	6	bɪndʒz	n. 饮酒作乐( binge的名词复数 ); 狂饮; 狂闹; 狂热	v. 大吃大喝, 狂欢作乐( binge的第三人称单数 )
 bingham	6		宾汉（姓氏）
 bingle	10	'biŋgl	n. (棒球)安全打, 平格尔发式(一种妇女短发式)
 bingley	8		宾利
@@ -6118,8 +6118,8 @@ binker	10	biŋk	n. [苏格兰英语]；长凳，条凳，板凳
 binks	9		n. 宾克斯（美国ITW旗下品牌）
 binman	10	'binmәn	n. 垃圾工, 清洁工人
 binnacle	10	'binәkl	n. 罗经柜
-binned	10	bind	v. 扔掉, 丢弃( bin的过去式和过去分词 )
-binning	10	'biniŋ	装箱, 进仓
+binned	4	bind	v. 扔掉, 丢弃( bin的过去式和过去分词 )
+binning	4	'biniŋ	装箱, 进仓
 binnite	10	'binait	炭黝铜矿
 binns	9		n. (Binns)人名；(英)宾斯
 bino	10	'binәu	[西](=beno)(菲律宾的)棕榈烧酒
@@ -6139,7 +6139,7 @@ binovular	10	bai'nәuvjulә	a. 二卵生的, 二卵生双胞胎特有的
 binoxalate	10	bai'nɔksә,leit	草酸氢盐
 binoxide	10	bain'ɔksaid	二氧化物
 binpiler	10	'bin,pailә	堆布池甩布器
-bins	10	binz	n. 箱子；素材屉；工具屉（bin的复数形式）
+bins	4	binz	n. 箱子；素材屉；工具屉（bin的复数形式）	n. (贮存谷物等的)容器, 箱子	[计] 二进制, 商业信息网
 bint	9	bɪnt	n. <英><俚><贬>女孩, 女人
 bintu	10	'bintu	n. = been-to
 binucleate	10	bai'nu:kli:it	([复] bios) n.=biography
@@ -6168,8 +6168,8 @@ bioaeration	10	,baiәuæ'reiʃәn	生物通气, 生物充气, 生物曝气法, �
 bioaerosol	8	bi:ə'ʊeərɒsɒl	生物气溶胶
 bioanalysis	10	,baiәuә'nælәsis	生物分析(法)
 bioassay	9	,baiәu'æsei, -ә'sei	n. 生物鉴定, 活体检定, 生物测定	[化] 生物测定
-bioassayed	10	ˌbaiəuˈæseid	v. 给…作生物测定, 给…作生物鉴定( bioassay的过去式和过去分词 )
-bioassaying	10	ˌbaiəuˈæseiŋ	v. 给…作生物测定, 给…作生物鉴定( bioassay的现在分词 )
+bioassayed	9	ˌbaiəuˈæseid	v. 给…作生物测定, 给…作生物鉴定( bioassay的过去式和过去分词 )
+bioassaying	9	ˌbaiəuˈæseiŋ	v. 给…作生物测定, 给…作生物鉴定( bioassay的现在分词 )
 bioastronautic	10	,baiәu,æstrә'nɔ:tik	a. 生物航天学的
 bioastronautics	10	,baiәu,æstrә'nɔ:tiks	n. 太空医学
 bioautography	10	,baiәjɔ: 'tɔ^rәfi	n. 生物自检法,生物自显影法
@@ -6193,11 +6193,11 @@ bioceramics	10	,baiәusi'ræmiks	生物陶瓷
 biochemic	10	baiәu'kemik	a. 生物化学的
 biochemical	5	.baiәu'kemikl	a. 生物化学的	[机] 生物化学的
 biochemically	9		adv. 由生化反应产生(biochemical的副词形式)
-biochemicals	10	,baiәu'kemikәlz	生化药剂
+biochemicals	5	,baiәu'kemikәlz	生化药剂
 biochemics	10	'baiәu'kemiks	生物化学
 biochemist	7	.baiәu'kemist	n. 生物化学家
 biochemistry	7	.baiәu'kemistri	n. 生物化学	[化] 生物化学; 生化
-biochemists	10	ˈbaɪəʊˈkemɪsts	n. 生物化学家( biochemist的复数形式 )
+biochemists	7	ˈbaɪəʊˈkemɪsts	n. 生物化学家( biochemist的复数形式 )
 biochip	9	'baiәutʃip	[计] 生物芯片	[化] 生物芯片
 biochips	10	'baiəu,tʃip	n. 生物芯片；生物集成电路片
 biochron	10	'baiәu,krɔn	生物年代, 较短时期的化石, 生物时
@@ -6234,7 +6234,7 @@ biodata	10	ˈbaɪəʊdeɪtə	简历资料
 biodegradable	7	.baiәudi'greidәbl	a. 能进行生物降解的
 biodegradation	10	,baiәudi^rei'deiʃәn	生物降解
 biodegrade	9	,baiәudi'^reid	vt. 生物递降分解
-biodegrading	10	baɪəʊdɪɡ'reɪdɪŋ	v. 生物递降分解( biodegrade的现在分词 )
+biodegrading	9	baɪəʊdɪɡ'reɪdɪŋ	v. 生物递降分解( biodegrade的现在分词 )
 biodet	10	baɪə'det	abbr. biodeterioration 生物变质，生物退化，生物腐蚀
 biodeterioration	10	,baiәu,ditiәriә'reiʃәn	生物变质, 生物退化, 生物腐蚀
 biodetritus	10	,baiәudi'traitәs	生物碎屑
@@ -6296,7 +6296,7 @@ biogliph	10	'baiәu,^lif	生物印痕
 biognosis	10	,baiɔ^'nәusis	(pl. -noses) 生命论, 生物论
 biographee	10	bai,ɔ^rә'fi:	n. 传记中的主人公
 biographer	5	bai'ɒgrәfә	n. 传记作者
-biographers	10	baiˈɔɡrəfəz	n. 传记作者( biographer的复数形式 )
+biographers	5	baiˈɔɡrəfəz	n. 传记作者( biographer的复数形式 )
 biographic	9	,baiәj'^ræfik	a. 传记的, 传记体的
 biographical	5	baiәu'græfikәl	a. 传记的
 biographize	10	bai'ɔ^rәfaiz	vt. 为...作传记
@@ -6332,11 +6332,11 @@ biological process	3	ˌbaiəˈlɔdʒikəl ˈprəuses	生化过程
 biological warfare	4		生物战,细菌战
 biological weapon	3	ˌbaiəˈlɔdʒikəl ˈwepən	生物武器
 biologically	6		adv. 生物学, 生态学
-biologics	10	baiә'lɔdʒiks	生物制剂
+biologics	8	baiә'lɔdʒiks	生物制剂
 biologism	10	ba'ɪɒlədʒɪzəm	n. （以生物学观点分析社会形势的）生物学主义
 biologist	4	bai'ɒlәdʒist	n. 生物学家	[医] 生物学家
 biologistic	10	baɪɒləd'ʒɪstɪk	a. （以生物学观点分析社会形势的）生物学主义的
-biologists	10	baɪˈɔlədʒɪsts	n. 生物学家( biologist的复数形式 )
+biologists	4	baɪˈɔlədʒɪsts	n. 生物学家( biologist的复数形式 )
 biology	4	bai'ɒlәdʒi	n. 生物学	[化] 生物; 生物学
 biology laboratory	4	baiˈɔlədʒi ləˈbɔrətəri	生物实验室
 biology of bacteria	4		细菌生物学
@@ -6364,7 +6364,7 @@ biometer	10	bai'ɔmitә	生物计, 微量二氧化碳测定仪
 biometric	7	ˌbaɪəʊˈmetrɪk	计量生物学
 biometrical	10	'baɪɒmɪtrɪkl	生物统计的
 biometrician	10	,baiәumi'triʃәn	n. 生物统计学家
-biometrics	8	baiәu'metriks	n. 生物统计学	[医] 生物统计学, 寿命预测(平均余命算定)
+biometrics	7	baiәu'metriks	n. 生物统计学	[医] 生物统计学, 寿命预测(平均余命算定)
 biometry	10	bai'ɔmitri	n. 寿命测定
 biomicroscope	10	,baiәu'maikrәskәup	活组织(显微)镜
 biomicrosparite	10	,baiәu,maikrәu'spɑ:rait	[采矿]生物微亮晶石灰岩
@@ -6431,7 +6431,7 @@ bioprecipitation	10	baiәupri,sipi'teiʃәn	生物沉淀作用
 biopreparate	10	,baiәupri'pæreit, -rit	生物制剂
 bioprogram	10	'baiәu'prәu^ræm	生物计划
 bioprospecting	9		生物勘探
-biopsies	10	baiˈɔpsiz	n. 活组织检查, 活体检视( biopsy的复数形式 )
+biopsies	4	baiˈɔpsiz	n. 活组织检查, 活体检视( biopsy的复数形式 )
 biopsy	4	'bai.ɒpsi	n. 活组织检查	[医] 活组织检查
 biopsychological	10	'baiəu,saikə'lɔdʒikəl	a. biopsychology的变形
 biopsychology	10	'baiәusai'kɔlәdʒi	生物心理学, 精神生物学
@@ -6579,7 +6579,7 @@ bipectinated	10	baɪ'pektɪneɪtɪd	a. 双栉形的
 biped	9	'baiped	n. 两足动物	a. 有两足的
 bipedal	8	'bai,pedəl,bai'pe-	[医] 两足的
 bipedalism	9	'baɪpedlɪzəm	n. 用两足运动
-bipeds	10	ˈbaipedz	n. 两足动物( biped的复数形式 )
+bipeds	9	ˈbaipedz	n. 两足动物( biped的复数形式 )	n. 两足动物	a. 有两足的
 bipentene	10	,bai'penti:n	双戊烯
 bipetalous	10	bai'petәlәs	a. 具双瓣的
 biphasic	9	bai'feizik	[医] 二相性的
@@ -6602,7 +6602,7 @@ bipinnatisect	10	,baipi'næti,sekt	二回羽状全裂的
 bipitch	10	bai'pitʃ	双螺旋的, 双螺线的, 双节距的, 双头的
 biplanar	10	bai'pleinә	双平面的, 二面的
 biplane	8	'baiplein	n. 双翼飞机
-biplanes	10	ˈbaipleinz	n. 双翼飞机, 复翼飞机( biplane的复数形式 )
+biplanes	8	ˈbaipleinz	n. 双翼飞机, 复翼飞机( biplane的复数形式 )
 biplicate	10	bai'plaikit	双褶的
 bipod	9	'baipɒd	n. 两脚架
 bipods	10	'baɪpɒd	n. 两脚台，两脚架
@@ -6630,10 +6630,10 @@ birameous	10	,bai'ræmiәs	具二枝的, 二支的
 birational	10	,bai'ræʃәnәl	双有理的
 birch	6	bә:tʃ	n. 桦树, 桦木, 桦条	[医] 桦
 birchbark	9	'bɜ:tʃbɑ:k	桦皮舟
-birched	10	bɜːtʃ	n. 桦木；桦树；桦条	vt. 用桦条鞭打	n. (Birch)人名；(英、西)伯奇；(瑞典)比尔克
+birched	6	bɜːtʃ	n. 桦木；桦树；桦条	vt. 用桦条鞭打	n. (Birch)人名；(英、西)伯奇；(瑞典)比尔克
 birchen	10	'bә:tʃәn	a. 桦树的, 桦木制的	[机] 桦木的, 桦(树)的
-birches	10	bɜ:tʃiz	n. 桦树, 桦木( birch的名词复数 ); （鞭打用的）桦条
-birching	10	bɜːtʃ	n. 桦木；桦树；桦条	vt. 用桦条鞭打	n. (Birch)人名；(英、西)伯奇；(瑞典)比尔克
+birches	6	bɜ:tʃiz	n. 桦树, 桦木( birch的名词复数 ); （鞭打用的）桦条
+birching	6	bɜːtʃ	n. 桦木；桦树；桦条	vt. 用桦条鞭打	n. (Birch)人名；(英、西)伯奇；(瑞典)比尔克
 bird	2	bә:d	n. 鸟, 羽毛球	vi. 打鸟
 bird bath	3	bə:d bɑ:θ	鸟浴
 bird brain	2		轻浮无知者,笨蛋
@@ -6678,16 +6678,16 @@ birdbrain	10	'bєәdbrein	n. 笨蛋, 轻佻的人, 轻率浮躁的人
 birdbrained	10	'bə:dbreind	a. 愚蠢的, 傻的, 笨的; 思想不集中(或开小差的); 轻率的, 轻俘的, 浮躁的[亦作 bird-brained]
 birdbrains	10	'bɜːdbreɪn	n. 轻佻的人；轻率浮躁的人；笨蛋
 birdcage	8	'bә:dkeidʒ	n. 鸟笼
-birdcages	10	ˈbɜ:dˌkeɪdʒz	n. 鸟笼( birdcage的复数形式 ); 鸟笼状的东西; 类似鸟笼的场所（如牢房等）
+birdcages	8	ˈbɜ:dˌkeɪdʒz	n. 鸟笼( birdcage的复数形式 ); 鸟笼状的东西; 类似鸟笼的场所（如牢房等）
 birdcall	9	'bә:dkɒ:l	n. 鸟叫声, 模仿的鸟叫
 birder	7	'b\\\\:dә(r)	n. 猎鸟者
 birdfarm	10	'b\\\\:dfɑ:m	n. <美俚>航空母舰
 birdhouse	7	'bә:dhaus	n. 鸟笼, 鸟舍
 birdie	6	'bә:di	n. 小鸟
 birdieback	10	'b\\\\:dibæk	飞机托运载货挂车
-birdied	10	ˈbə:did	v. 小鸟儿( birdie的过去式和过去分词 )
+birdied	7	ˈbə:did	v. 小鸟儿( birdie的过去式和过去分词 )
 birdieing	10	'bɜːdɪ	n. 小鸟；小鸟球（高尔夫中指某洞的杆数低于标准杆一杆）	vt. 高尔夫中以低于标准杆一杆的成绩打进
-birdies	10	ˈbə:diz	n. 小鸟儿( birdie的名词复数 )	v. 小鸟儿( birdie的第三人称单数 )
+birdies	7	ˈbə:diz	n. 小鸟儿( birdie的名词复数 )	v. 小鸟儿( birdie的第三人称单数 )
 birding	9	'bә:diŋ	捕鸟, 玩鸟
 birdlife	9	'bɜ:dlaɪf	鸟类生活, （一地区的）鸟类
 birdlike	8	'bɜ:dlaɪk	似鸟的, 敏捷轻快的
@@ -6697,7 +6697,7 @@ birdlimes	10	'bɜːdlaɪm	n. 粘鸟胶；圈套	vt. 在…上涂粘鸟胶；使�
 birdliming	10	'bɜːdlaɪm	n. 粘鸟胶；圈套	vt. 在…上涂粘鸟胶；使…上圈套
 birdling	10	'bɜːdlɪŋ	幼鸟
 birdman	10	'bә:dmәn	n. 捕鸟者, 鸟类学家, 飞行家
-birds	6		n. 鸟类；禽（bird的复数）
+birds	2		n. 鸟类；禽（bird的复数）	n. 鸟, 羽毛球	vi. 打鸟
 birdsall	9		n. (Birdsall)人名；(英)伯索尔
 birdseed	8	'bә:dsi:d	n. 鸟食
 birdshit	10	'b\\\\:dʃit	n. <美俚>=chickenshit
@@ -6771,20 +6771,20 @@ birthday gift	3	ˈbə:θdei ɡift	生日礼物
 birthday party	3	ˈbə:θdei ˈpɑ:ti	n. 生日宴会
 birthday present	3		生日礼物
 birthday suit	3	ˈbə:θdei sju:t	n. 裸体（非正式用语）
-birthdays	10	ˈbə:θdeiz	n. 生日( birthday的复数形式 )
-birthed	10	bɜːθ	n. 出生；血统，出身；起源
-birthing	8	bɜ:θɪŋ	a. 和生育有关的；在分娩过程中使用的
+birthdays	3	ˈbə:θdeiz	n. 生日( birthday的复数形式 )	n. 生日
+birthed	2	bɜːθ	n. 出生；血统，出身；起源
+birthing	2	bɜ:θɪŋ	a. 和生育有关的；在分娩过程中使用的
 birthless	10	'bɜːθlɪs	a. 卑贱的; 普通的; 出身寒门的; 无成果的
 birthmark	7	'bә:θmɑ:k	n. 胎记, 胎痣	[医] 胎记, 胎痣
-birthmarks	10	ˈbɜ:θˌmɑ:ks	n. 胎记, 胎痣( birthmark的复数形式 )
+birthmarks	7	ˈbɜ:θˌmɑ:ks	n. 胎记, 胎痣( birthmark的复数形式 )
 birthnight	10	'bɜːθ,naɪt	n. 出生之夜；生日(或诞辰)夜晚
 birthparents	10	'b\\\\:θ'peәrənts	[复]n.<婉>(尤指将私生子送人领养的)未婚父母
 birthplace	6	'bә:θpleis	n. 诞生地
-birthplaces	10	ˈbɜ:θˌpleɪsiz	n. 诞生地, 出生地( birthplace的复数形式 )
+birthplaces	6	ˈbɜ:θˌpleɪsiz	n. 诞生地, 出生地( birthplace的复数形式 )
 birthrate	7	'bә:θreit	n. 出生率
 birthright	7	'bә:θrait	n. 生来就有的权利, 长子继承权
-birthrights	10	ˈbɜ:θˌraɪts	n. 与生俱来的权利, 由于出身、国籍等而获得的权利( birthright的复数形式 )
-births	10	bə:θs	n. 出生( birth的名词复数 ); 分娩; 起源; 出身
+birthrights	7	ˈbɜ:θˌraɪts	n. 与生俱来的权利, 由于出身、国籍等而获得的权利( birthright的复数形式 )
+births	2	bə:θs	n. 出生( birth的名词复数 ); 分娩; 起源; 出身
 birthstone	10	'bә:θstәun	n. 诞生石
 birthweights	10	'bə:θ,weit	n. (婴儿)产重
 birthwort	10	'bɜ:θwɜ:t	马兜铃属植物
@@ -6808,18 +6808,18 @@ biscotto	10	bi'skɔtәj	n. ( 茴芹和榛果风味的) 意大利式脆饼
 biscuit	4	'biskit	n. 饼干	[化] 素坯; 饼干
 biscuit barrel	4		饼干罐
 biscuiting	10	'biskitiŋ	素烧
-biscuits	10	'bɪskɪts	n. <英>饼干( biscuit的复数形式 ); <美>软烤饼; 松饼（食用时常佐以肉汁）; 淡黄褐色
+biscuits	4	'bɪskɪts	n. <英>饼干( biscuit的复数形式 ); <美>软烤饼; 松饼（食用时常佐以肉汁）; 淡黄褐色
 biscuity	10	'biskiti	a. (在质地、香味、颜色等上)像饼干的
 bise	10	bi:z	n. (法国东南部等地的)干冷北风
 bisebacate	10	,baisi'bækeit	癸二酸氢盐
 bisecant	10	bai'sekәnt	二度割线
 bisect	7	bai'sekt	v. 分成两部份, 对分
-bisected	10	ˈbaɪˌsektid	v. 把…一分为二, 把…二等分( bisect的过去式 ); 与…相交叉
-bisecting	10	ˈbaɪˌsektɪŋ	v. 把…一分为二, 把…二等分( bisect的现在分词 ); 与…相交叉
+bisected	7	ˈbaɪˌsektid	v. 把…一分为二, 把…二等分( bisect的过去式 ); 与…相交叉
+bisecting	7	ˈbaɪˌsektɪŋ	v. 把…一分为二, 把…二等分( bisect的现在分词 ); 与…相交叉
 bisection	10	.bai'sekʃәn	n. 一分为二, 对分	[医] 对切, 两断
 bisector	10	bai'sektә	n. 二等分物, 二等分线
 bisectrix	10	bai'sektriks	n. 等分角线
-bisects	10	ˈbaɪˌsekts	v. 把…一分为二, 把…二等分( bisect的第三人称单数 ); 与…相交叉
+bisects	7	ˈbaɪˌsekts	v. 把…一分为二, 把…二等分( bisect的第三人称单数 ); 与…相交叉
 bisegment	10	bai'se^mәnt	n. (等分线或等分角的)平分部分之一
 bisegmentation	10	bai-,se^men'teiʃәn	完全或部分地分成两部
 bisemy	10	'baisәmi	双义
@@ -6840,7 +6840,7 @@ bishop	3	'biʃәp	n. 主教, (国际象棋中的)象, 热果子酒
 bishoped	10	'bɪʃəp	n. 主教	象
 bishoping	10	'bɪʃəp	n. 主教	象
 bishopric	7	'biʃәprik	n. 主教的职位, 主教的辖区
-bishops	6	'bɪʃəp	n. [宗教]；[天主教、圣公会、东正教]主教	vt. 任命…为主教(或大祭司、会督等)；[英国方言]烧糊, 煮焦(牛奶等)	vi. 当主教(或大祭司、会督等)；[国际象棋]走象
+bishops	3	'bɪʃəp	n. [宗教]；[天主教、圣公会、东正教]主教	vt. 任命…为主教(或大祭司、会督等)；[英国方言]烧糊, 煮焦(牛奶等)	vi. 当主教(或大祭司、会督等)；[国际象棋]走象
 bishs	10	biʃ	n. [戏谑语]主教；[英国俚语]	vt. [澳大利亚、新西兰俚语]扔，掷
 bishydrazibenzli	10	bishaidrәzi'benzil	联亚肼基甲苯
 bisilicate	10	,bai'silikeit	二硅酸盐, 偏硅酸盐
@@ -6868,7 +6868,7 @@ bisnorfenchone	10	binә'fenkәun	双降小茴香酮
 bisnorsteroids	10	,bisnә'stiәrɔidz	联降甾族化合物
 bisodol	10	bi'sәudɔl	铋索多耳(成药, 一种消化剂)
 bison	5	'baisәn	n. 野牛
-bisons	10	'baisən	n. 【军事】(苏制)“野牛”式轰炸机
+bisons	5	'baisən	n. 【军事】(苏制)“野牛”式轰炸机
 bisphenoid	10	bai'sfi:nɔid	(正交晶的或四方晶的)双榍
 bisphosphonate	9	bɪs'fɒsfəʊneɪt	[医]二碳磷酸盐化合物
 bispinose	10	,bai'spinәus	具两刺的
@@ -6898,7 +6898,7 @@ bistrimate	10	'bistraimeit	三甘氨酸铋钠
 bistrique	10	'bistrik	(磨钻模针用的)磨头
 bistro	6	'bistrәu	n. 小酒馆, 夜总会
 bistroic	10	bis'trəuik	a. bistro的变形
-bistros	10	ˈbistrəuz	n. <俗>小酒馆, 酒吧, 小餐馆( bistro的复数形式 )
+bistros	6	ˈbistrəuz	n. <俗>小酒馆, 酒吧, 小餐馆( bistro的复数形式 )
 bisu	10	'bisju	壁塑, “隐塑”或“影壁”(中国绘画、雕塑合一的形式)
 bisuberate	10	,bai'sju:bәreit	辛二酸氢盐
 bisulcate	10	bai'sʌlkeit	有两沟的
@@ -6921,12 +6921,12 @@ bitch goddess	4		发财,致富,财富女神
 bitch party	4		全由女人参加的宴会
 bitch the pot	4		倒茶
 bitch up	4		破坏,搞糟
-bitched	10	bɪtʃt	v. 埋怨( bitch的过去式 ); 发牢骚; 挖苦; （背后）说坏话
+bitched	4	bɪtʃt	v. 埋怨( bitch的过去式 ); 发牢骚; 挖苦; （背后）说坏话
 bitchery	10	'bitʃәri	n. 贱女人的行为
-bitches	10	bɪtʃiz	n. 母狗( bitch的名词复数 ); 淫妇; 牢骚; 坏女人
+bitches	4	bɪtʃiz	n. 母狗( bitch的名词复数 ); 淫妇; 牢骚; 坏女人
 bitchin	10	'bɪtʃɪn	adj. 优秀的
 bitchiness	9	'bitʃinis	n. 坏脾气
-bitching	9	'bɪtʃɪŋ	v. 埋怨( bitch的现在分词 ); 发牢骚; 挖苦; （背后）说坏话
+bitching	4	'bɪtʃɪŋ	v. 埋怨( bitch的现在分词 ); 发牢骚; 挖苦; （背后）说坏话
 bitchy	8		a. 开下流玩笑的, 好挑剔的
 bite	3	bait	n. 咬, 一口	v. 咬, 刺痛, 穿透
 bite a file	3		白费力
@@ -6948,7 +6948,7 @@ bitermitron	10	bai'tә:mitrɔn	双端管(M型非重 入返波正交场放大管)
 biternate	10	'baitәnit	二回三出的
 bitewing	10	'baitwiŋ	n. 咬翼片(口腔科用的一种X光胶片)
 bithiophene	10	,bai'θaiәufi:n	并噻吩
-biting	6	'baitiŋ	a. 刺痛的, 辛辣的	[医] 咬, 啮
+biting	3	'baitiŋ	a. 刺痛的, 辛辣的	[医] 咬, 啮
 bitingly	9	'baitiŋli	adv. 犀利地, 尖刻地
 bitmap	8		n. 位图	[计] 位图
 bito	10	'bi:tәu	(=bitotree)鱼毒木, 比妥树, 埃及酸叶木
@@ -6977,7 +6977,7 @@ bittern	9	'bitәn	n. 盐卤	[化] 盐卤; 海盐苦卤
 bitterness	4	'bitәnis	n. 苦味, 悲痛, 怨恨
 bitternut	10	'bitәnʌt	n. 心果山核桃
 bitterroot	10	'bitәru:t	n. 苦根琉维草
-bitters	10	'bitәz	n. 苦味剂；苦味药；苦味补药
+bitters	3	'bitәz	n. 苦味剂；苦味药；苦味补药
 bittersweet	6	'bitәswi:t	a. 又苦又甜的, 苦乐参半的	[医] 白英, 蜀羊泉
 bitterweed	10	'bitәwi:d	n. 含有苦素的植物(如豚草等)
 bitterwood	10	'bitə,wud	n. 苦木药; [植物]苦木树
@@ -7021,7 +7021,7 @@ bivitelline	10	,baivai'telin	双卵黄的
 bivouac	8	'bivuæk	n. 野营, 露营, 露营地	vi. 露宿
 bivouacked	10	'bivuækd	bivouac的过去式和过去分词
 bivouacking	10	'bivuækiŋ	bivouac的现在分词
-bivouacs	10	ˈbivu:æks	n. 露营, 野营, 露营地( bivouac的名词复数 )
+bivouacs	8	ˈbivu:æks	n. 露营, 野营, 露营地( bivouac的名词复数 )
 bivvy	10	'bivi	n. <军俚>临时营帐,小帐篷
 bivy	10	'bivi	n. [军队俚语]小帐篷；临时营帐；[英国俚语]	vi. [英国俚语]露宿，露营
 biwa	10	'bi:wɑ:	n. 日本琵琶
@@ -7059,16 +7059,16 @@ bk	9		[医] 锫(97号元素)
 B("bl", [=[
 bla	9		abbr. 文学士（Bachelor of Liberal Arts）
 blab	8	blæb	v. 泄漏, 胡扯
-blabbed	10	blæbd	v. 瞎说乱讲, 泄露秘密( blab的过去式和过去分词 ); 泄漏（秘密）
+blabbed	8	blæbd	v. 瞎说乱讲, 泄露秘密( blab的过去式和过去分词 ); 泄漏（秘密）
 blabber	10	'blæbә	n. 多嘴的人
 blabbered	10	'blæbə	n. 多嘴的人；泄密者；胡言乱语	vi. 胡扯；喋喋不休
 blabbering	10	'blæbə	n. 多嘴的人；泄密者；胡言乱语	vi. 胡扯；喋喋不休
 blabbermouth	9	'blæbәmauθ	n. 长舌者
 blabbermouthed	10	'blæbəmaʊθ	n. 长舌者
 blabbers	10	'blæbə	n. 多嘴的人；泄密者；胡言乱语	vi. 胡扯；喋喋不休
-blabbing	10	blæbɪŋ	v. 瞎说乱讲, 泄露秘密( blab的现在分词 ); 泄漏（秘密）
+blabbing	8	blæbɪŋ	v. 瞎说乱讲, 泄露秘密( blab的现在分词 ); 泄漏（秘密）
 blaber	10	blæb	vt. (因胡说或不慎而)泄露(秘密)：	vi. 泄密，泄漏秘密，漏嘴：；胡说，胡扯，乱说；喋喋不休：	n. [口语]；胡扯，胡说，乱说
-blabs	10	blæbz	v. 瞎说乱讲, 泄露秘密( blab的第三人称单数 ); 泄漏（秘密）
+blabs	8	blæbz	v. 瞎说乱讲, 泄露秘密( blab的第三人称单数 ); 泄漏（秘密）
 black	1	blæk	n. 黑色, 黑颜料	a. 黑色的
 black and blue	1		青肿的, 淤血的
 black and white	1		白纸黑字, 黑白照片	[计] 单色
@@ -7161,19 +7161,19 @@ blackart	10	blækaːt	n. 妖术,魔法
 blackavised	10	'blækәvaizd	[古]脸黝黑的
 blackball	8	'blækbɒ:l	n. 反对票, 黑球	vt. 投票反对, 排斥
 blackballed	10	ˈblækbɔ:ld	v. 投票反对, 排斥( blackball的过去式和过去分词 )
-blackballing	10	ˈblækbɔ:lɪŋ	v. 投票反对, 排斥( blackball的现在分词 )
-blackballs	10	ˈblækbɔ:lz	v. 投票反对, 排斥( blackball的第三人称单数 )
+blackballing	8	ˈblækbɔ:lɪŋ	v. 投票反对, 排斥( blackball的现在分词 )
+blackballs	8	ˈblækbɔ:lz	v. 投票反对, 排斥( blackball的第三人称单数 )
 blackband	10	b'lækbænd	黑矿层
 blackbeard	8	'blækbiəd	n. 海盗黑胡子；黑海盗（电影名）
 blackbeetle	10	.blæk'bi:tl	n. 蟑螂
-blackberries	10	ˈblækbəriz	n. 黑莓( blackberry的复数形式 )
+blackberries	6	ˈblækbəriz	n. 黑莓( blackberry的复数形式 )	n. 刺, 黑莓	[医] 黑果莓
 blackberry	6	'brækbәri	n. 刺, 黑莓	[医] 黑果莓
 blackbird	6	'blækbә:d	n. 黑鸟
 blackbirder	10	b'lækbɜ:dər	黑奴船
 blackbirding	10	ˊblækbәːdiŋ	n. 黑人奴隶诱买卖
-blackbirds	10	b'lækbɜ:dz	n. 黑唱鸫, 黑鹂, 乌鸦( blackbird的复数形式 )
+blackbirds	6	b'lækbɜ:dz	n. 黑唱鸫, 黑鹂, 乌鸦( blackbird的复数形式 )
 blackboard	6	'blækbɒ:d	n. 黑板
-blackboards	10	ˈblækbɔ:dz	n. 黑板( blackboard的复数形式 )
+blackboards	6	ˈblækbɔ:dz	n. 黑板( blackboard的复数形式 )	n. 黑板
 blackbody	9	'blæk'bɔdi	n. [物]黑体(能全部吸收辐射能的物体)
 blackburn	4		n. 布莱克本（英国地名）；布力般流浪（足球球会名称）
 blackburns	10	'blækbə:n	布莱克本(英国英格兰西北部城市)；Mount，布莱克本山(美国阿拉斯加州东南部山脉)
@@ -7181,17 +7181,17 @@ blackcap	10	'blækkæp	n. 黑顶莺, 威式莺
 blackcoat	10	'blækkәut	n. 牧师, 职员
 blackcock	10	'blækkɒk	n. 雄黑琴鸡
 blackcurrant	7	blæk'kʌrәnt	n. 黑醋栗
-blackcurrants	10	blæk'kʌrənts	n. 黑醋栗( blackcurrant的复数形式 )
+blackcurrants	7	blæk'kʌrənts	n. 黑醋栗( blackcurrant的复数形式 )
 blackdamp	10	'blækdæmp	n. 窒息性空气	[医] 乌烟, 窒息毒气(矿内煤源所产生的毒气)
-blacked	10	blækt	v. 弄脏( black的过去式和过去分词 ); 使变黑; 抵制; 把黑油彩抹在（演员）脸上
+blacked	1	blækt	v. 弄脏( black的过去式和过去分词 ); 使变黑; 抵制; 把黑油彩抹在（演员）脸上
 blacked-out	10	'blæktaut	adj. 进行灯火管制的；(门窗等)被遮蔽得不漏光的；一片漆黑的
 blackedged	10	'blæk,edʒd	黑边的(热处理钢带时边缘变黑现象)
 blacken	6	'blækәn	vt. 使变黑, 诽谤	vi. 变黑
 blackened	6	ˈblækənd	a. （食品）涂上辣椒粉和调味品后油炸的, 熏制的	v. （使）变黑, 把…弄黑( blacken的过去式和过去分词 ); 发暗; 败坏（名誉等）, 诋毁
 blackener	10	b'lækənər	给物品上黑色的工人
-blackening	9	'blækәniŋ	n. 致黑	[化] 光密度; 黑度
-blackens	10	ˈblækənz	v. （使）变黑, 把…弄黑( blacken的第三人称单数 ); 发暗; 败坏（名誉等）, 诋毁
-blacker	9	'blækә	n. 擦皮鞋人；[制鞋业]黑色涂饰工
+blackening	6	'blækәniŋ	n. 致黑	[化] 光密度; 黑度
+blackens	6	ˈblækənz	v. （使）变黑, 把…弄黑( blacken的第三人称单数 ); 发暗; 败坏（名誉等）, 诋毁
+blacker	1	'blækә	n. 擦皮鞋人；[制鞋业]黑色涂饰工
 blackett	9	'blækit	布莱克特(姓氏)
 blackface	8	'blækfeis	n. 粗黑体字
 blackfeet	10	'blækfi:t	n. 黑腿（blackfoot的复数）
@@ -7201,49 +7201,49 @@ blackfish	9	'blækfiʃ	n. 黑鲸
 blackfly	9	ˈblækflaɪ	蚋, 墨蚊
 blackford	9		n. (Blackford)人名；(英)布莱克福德
 blackguard	9	'blægɑ:d	n. 无赖, 流氓	vt. 辱骂, 耍无赖	a. 无赖的, 滥骂的
-blackguarded	10	ˈblækɡɑ:did	v. 流氓( blackguard的过去式和过去分词 )
-blackguarding	10	ˈblækɡɑ:dɪŋ	v. 流氓( blackguard的现在分词 )
+blackguarded	9	ˈblækɡɑ:did	v. 流氓( blackguard的过去式和过去分词 )
+blackguarding	9	ˈblækɡɑ:dɪŋ	v. 流氓( blackguard的现在分词 )	n. 无赖, 流氓	vt. 辱骂, 耍无赖	a. 无赖的, 滥骂的
 blackguardly	10	'blægɑ:dli	a. 流氓的, 粗鄙的
 blackhead	9	'blækhed	n. 粉刺	[医] 黑头粉刺, 盲肠肝炎
-blackheads	10	b'lækhedz	n. 黑头粉刺( blackhead的复数形式 )
+blackheads	9	b'lækhedz	n. 黑头粉刺( blackhead的复数形式 )
 blackhearted	10	'blæk'hɑ:tid	a. 黑心的, 邪恶的
 blackhearts	10	'blækhɑːt	n. 黑心病
 blackheath	7		n. 布莱克希思（地名）
 blackie	9	'blæki	n. 黑人
-blacking	10	'blækiŋ	n. 黑色鞋油, 黑色涂料	[机] 涂黑
+blacking	1	'blækiŋ	n. 黑色鞋油, 黑色涂料	[机] 涂黑
 blackish	8	'blækiʃ	a. 带黑色的
 blackjack	7	'blækdʒæk	n. 闪锌矿；扑克牌的二十一点；包革金属棍棒
-blackjacked	10	ˈblækˌdʒækt	v. 以棒打, 胁迫( blackjack的过去式和过去分词 )
-blackjacking	10	ˈblækˌdʒækɪŋ	v. 以棒打, 胁迫( blackjack的现在分词 )
+blackjacked	7	ˈblækˌdʒækt	v. 以棒打, 胁迫( blackjack的过去式和过去分词 )
+blackjacking	7	ˈblækˌdʒækɪŋ	v. 以棒打, 胁迫( blackjack的现在分词 )
 blackland	10	'blæklænd	n. 黑黏土, 黑黏土地带
 blacklead	10	b'lækled	n. 黑铅, 石墨
 blackleg	9	'blækleg	n. 骗子, 破坏罢工的工人	[医] 黑腿病, 气肿性炭疽
 blackleggery	10	'blæk,le^әri	n. 拒绝罢工,破坏罢工
-blacklegs	10	'blækleg	n. 骗子；罢工破坏者；[兽医] 黑腿病
+blacklegs	9	'blækleg	n. 骗子；罢工破坏者；[兽医] 黑腿病
 blacklight	10	'blæklait	trap 利用不可见光的昆虫诱捕器,黑光诱虫灯
 blacklist	8	'blæklist	n. 黑名单
-blacklisted	9	ˈblækˌlɪstid	v. 把（某人）列入黑名单( blacklist的过去式 )
-blacklisting	10	ˈblækˌlɪstɪŋ	v. 把（某人）列入黑名单( blacklist的现在分词 )
-blacklists	10	ˈblækˌlɪsts	v. 把（某人）列入黑名单( blacklist的第三人称单数 )
+blacklisted	8	ˈblækˌlɪstid	v. 把（某人）列入黑名单( blacklist的过去式 )
+blacklisting	8	ˈblækˌlɪstɪŋ	v. 把（某人）列入黑名单( blacklist的现在分词 )
+blacklists	8	ˈblækˌlɪsts	v. 把（某人）列入黑名单( blacklist的第三人称单数 )
 blackly	9	'blækli	adv. 抑郁地；愤怒地；阴险地；黑暗地
 blackmail	6	'blækmeil	n. 勒索	vt. 勒索
-blackmailed	10	ˈblækmeild	v. 胁迫, 尤指以透露他人不体面行为相威胁以勒索钱财( blackmail的过去式 )
+blackmailed	6	ˈblækmeild	v. 胁迫, 尤指以透露他人不体面行为相威胁以勒索钱财( blackmail的过去式 )
 blackmailer	9	'blækmeilә	n. 勒索者, 敲诈者	[法] 敲诈者, 勒索者
-blackmailers	10	ˈblækˌmeɪləz	n. 敲诈者, 勒索者( blackmailer的复数形式 )
-blackmailing	10	b'lækmeɪlɪŋ	v. 胁迫, 尤指以透露他人不体面行为相威胁以勒索钱财( blackmail的现在分词 )
-blackmails	10	ˈblækmeilz	v. 胁迫, 尤指以透露他人不体面行为相威胁以勒索钱财( blackmail的第三人称单数 )
+blackmailers	9	ˈblækˌmeɪləz	n. 敲诈者, 勒索者( blackmailer的复数形式 )
+blackmailing	6	b'lækmeɪlɪŋ	v. 胁迫, 尤指以透露他人不体面行为相威胁以勒索钱财( blackmail的现在分词 )
+blackmails	6	ˈblækmeilz	v. 胁迫, 尤指以透露他人不体面行为相威胁以勒索钱财( blackmail的第三人称单数 )
 blackman	8	blækmæn	n. 黑人	n. (Blackman)人名；(英、西)布莱克曼
 blackmarket	10	'blæk'mɑ:kit	n. 黑市	[法] 做黑市交易, 在黑市上买
 blackmore	8	'blækmɔ:	n. 布莱克默（人名）；布莱克摩尔（英格兰山名）
 blackmun	10	ˈblækmən	布莱克门，哈里·安德鲁（（生于 1908） 美国法官，于1970年被任命为美国联邦最高法院陪审法官）
 blackness	5	'blæknis	n. 黑, 黑色, 邪恶	[化] 黑度
 blackout	6	'blækaut	n. 灯火管制, 暂时的意识丧失, 灯火熄灭, 删除	[计] 电网掉电
-blackouts	10	b'lækaʊts	n. 灯火管制（期）( blackout的复数形式 ); （广播等）停止; 断电; 新闻封锁
+blackouts	6	b'lækaʊts	n. 灯火管制（期）( blackout的复数形式 ); （广播等）停止; 断电; 新闻封锁
 blackpool	4		n. 黑潭（英国城市名）
 blackroot	10	'blæk,ru:t	n. = Culver's root
 blackshirt	9	'blækʃәt	n. 黑衫党党员, 法西斯主义者
 blacksmith	6	'blæksmiθ	n. 铁匠	[机] 铁匠
-blacksmiths	10	ˈblæksmi:θs	n. 铁匠, 锻工( blacksmith的复数形式 )
+blacksmiths	6	ˈblæksmi:θs	n. 铁匠, 锻工( blacksmith的复数形式 )
 blacksnake	10	'blæksneik	n. 黑蛇, 皮鞭
 blacksploitation	10	'blæk,splɔi'teiʃәn	n. <美>对黑人兴趣的利用
 blackspot	8	b'lækspɒt	黑点（镀锡板缺陷）, 黑斑; 盲点; 斑痕
@@ -7265,10 +7265,10 @@ blacky	10	'blæki	n. 黑人,黑色鸟,黑色动物
 blad	10	blæd	vt. （苏格兰）打击；损坏
 bladder	4	'blædә	n. 膀胱, 囊	[医] 囊, 膀胱
 bladder worm	4	ˈblædə wə:m	囊虫; 囊蚴; 囊尾幼虫
-bladdered	10	'blædəd	a. [俚语]醉的
+bladdered	4	'blædəd	a. [俚语]醉的
 bladdering	10	'blædə	n. 【解剖学、动物学】；囊；泡
 bladderpod	10	b'lædəpəʊd	膀胱荚
-bladders	10	ˈblædəz	n. <解>膀胱( bladder的复数形式 ); 囊, 袋
+bladders	4	ˈblædəz	n. <解>膀胱( bladder的复数形式 ); 囊, 袋
 bladderwort	10	'blædәwә:t	n. 狸藻类植物
 bladderworts	10	'blædəwɜːt	n. 狸藻类植物
 bladderwrack	10	'blædəræk	n. 墨角藻
@@ -7278,12 +7278,12 @@ blade apple	3	'bleid,æpl	n. = Barbados gooseberry
 blade bit	3		un. 刮刀钻头
 blade roast	5	bleid rəust	煎颈片肉
 bladebone	10	'bleidbәun	n. 肩胛骨
-bladed	9	'bleɪdɪd	有叶片的, 有刀刃的
+bladed	3	'bleɪdɪd	有叶片的, 有刀刃的
 blademan	10	'bleidmæn	平地机手, 铲刮工
 bladen	10	'bleidәn	四磷酸六乙酯
 blader	9	'blædә	平路机, 推土机
 bladers	10	'bleidər	n. 平路机；推土机；叶片安装工
-blades	9		n. 刀刃；扁叉；刀片（blade的复数）
+blades	3		n. 刀刃；扁叉；刀片（blade的复数）	n. 叶片, 刀锋, 刀口, 剑	[医] 页[片], 叶片, 刀片, 刀刃, 刀口
 bladework	10	'bleidw\\\\:k	n. <主英>划桨方法
 blady	10	'bleɪdɪ	n. (Blady)人名；(法)布拉迪
 blaeberry	10	'bleibәri	n. 覆盆子或其果实
@@ -7313,15 +7313,15 @@ blamable	10	'bleimәbl	a. 可责备的, 有过失的
 blame	2	bleim	n. 过失, 责备	vt. 责备, 归咎于
 blame game	2	bleim ɡeim	推卸责任
 blameable	10	'bleimәbl	a. 可责备的, 有过失的
-blamed	9	'bleimd	a. 该死的, 该受诅咒的
+blamed	2	'bleimd	a. 该死的, 该受诅咒的
 blameful	10	'bleimful	a. 应受责备的, 该受谴责的
 blameless	7	'bleimlis	a. 无可责难的, 无过失的, 清白的
 blamelessly	10	'bleɪmləslɪ	adv. 无可责难地
-blames	10	bleimz	v. 指责, 责怪, 归咎于( blame的第三人称单数 )
+blames	2	bleimz	v. 指责, 责怪, 归咎于( blame的第三人称单数 )
 blamestorm	10	b'leɪmstɔ:m	n. A meeting held in order to come up with a name of a person to
 blamestorming	10	b'leɪmstɔ:mɪŋ	n. Sitting around in a group; discussing why a deadline was miss
 blameworthy	9	'bleimwә:ði	a. 该受责备的, 应受谴责的
-blaming	9		vbl. 归咎；责备；谴责
+blaming	2		vbl. 归咎；责备；谴责
 blanc	7	blæŋk	n. 白
 blanca	9		n. 布兰卡港
 blancard	10	blæŋ'kɑ:d	n. 优质半漂白亚麻布
@@ -7330,17 +7330,17 @@ blanch	7	blɑ:ntʃ	vt. 漂白, 使变白	vi. 发白
 blanchard	9	'blæntʃəd	n. 布兰卡德（男子名）
 blanchards	10	'blæntʃəd	n. 布兰卡德（男子名）
 blanche	4	blɑ:ntʃ	n. 布兰奇（女子名）
-blanched	8	blæntʃt	v. 使变白( blanch的过去式 ); 使（植物）不见阳光而变白; <冶>酸洗（金属）使有光泽; <烹>用沸水烫（杏仁等）以
+blanched	7	blæntʃt	v. 使变白( blanch的过去式 ); 使（植物）不见阳光而变白; <冶>酸洗（金属）使有光泽; <烹>用沸水烫（杏仁等）以
 blancher	10	'blɑ:ntʃә	热烫机, 烫漂器
-blanches	10	blæntʃiz	v. 使变白( blanch的第三人称单数 ); 使（植物）不见阳光而变白; <冶>酸洗（金属）使有光泽; <烹>用沸水烫（杏仁
-blanching	10	'blɑ:ŋtʃiŋ	a. 漂白的, 使变白的	[机] 漂白, 使白
+blanches	7	blæntʃiz	v. 使变白( blanch的第三人称单数 ); 使（植物）不见阳光而变白; <冶>酸洗（金属）使有光泽; <烹>用沸水烫（杏仁
+blanching	7	'blɑ:ŋtʃiŋ	a. 漂白的, 使变白的	[机] 漂白, 使白
 blancmange	9	blә'mɒnʒ	n. 牛奶冻
 blancmanger	10	blə'mɒnʒər	制牛奶冻粉
-blancmanges	10	blə'mɒnʒ; -'mɑːnʒ	n. 牛奶冻
+blancmanges	9	blə'mɒnʒ; -'mɑːnʒ	n. 牛奶冻
 blanco	8	'blæŋkәj	<英> ([复]-cos) n.布兰可擦白剂	vt.用布兰可擦白剂擦
 blancol	10	'blɑ:ŋkɔl	英国军队用来刷白腰带或其它设备的物质
 bland	5	blænd	a. 温和的, 乏味的, 冷漠的	[医] 温和的, 淡的
-blander	10	blændə	a. （食物）淡而无味的( bland的比较级 ); 平和的; 温和的; 无动于衷的
+blander	5	blændə	a. （食物）淡而无味的( bland的比较级 ); 平和的; 温和的; 无动于衷的
 blandiloquence	10	blæn'dilәkwәns	n. 甜言蜜语
 blandish	10	'blændiʃ	v. 谄媚, 奉承, 讨好
 blandished	10	ˈblændɪʃt	v. 奉承, 哄骗, 勾引( blandish的过去式和过去分词 )
@@ -7358,15 +7358,15 @@ blank out	4		消失, 成为空白
 blank shell	4		(滑膛枪、猎枪等用的)空包弹
 blank verse	4		无韵诗,自由诗
 blankbook	10	'blæŋkbuk	n. 空白账簿, 未登录账簿
-blanked	10	blæŋkt	a. 被冷落的；诅咒的；被忽视的
-blanker	10	'blæŋkә	n. 熄灭装置；落料机；空弹；空格
+blanked	4	blæŋkt	a. 被冷落的；诅咒的；被忽视的
+blanker	4	'blæŋkә	n. 熄灭装置；落料机；空弹；空格
 blankest	10	blæŋk	a. ☉(纸等)空白的, 未写过的, 未作过记号(或符号)的, 未印(或写)上东西的, 无字的；[诗歌用语]无韵的	n. (纸等的)空白(尤指表格的空白)；空白表格(或证件)	vt. 取消, 作废；删除(文字等), 除去, 擦掉(字迹等)；使无效(常与out连用):；使变得苍白
 blanket	3	'blæŋkit	n. 毛毯, 毯子	vt. 掩盖, 覆盖	a. 总共的
 blanket chest	3		（存放毯子、被子和衣物的）被橱, 衣柜
 blanket flower	3	ˈblæŋkit ˈflauə	天人菊
 blanket stitch	4	ˈblæŋkit stitʃ	n. 毯边锁缝针迹
-blanketed	9		v. 覆盖；遮掩（blanket的过去分词）
-blankets	10	ˈblæŋkits	n. 毛毯( blanket的名词复数 ); 毯子; 厚层; 厚的覆盖层
+blanketed	3		v. 覆盖；遮掩（blanket的过去分词）	n. 毛毯, 毯子	vt. 掩盖, 覆盖	a. 总共的
+blankets	3	ˈblæŋkits	n. 毛毯( blanket的名词复数 ); 毯子; 厚层; 厚的覆盖层
 blankety	10	'blæŋkәti	a. 可憎的, 毫无道理的	adv. 可恨地, 毫无道理地
 blanketyblank	10	'blæŋkәti'blæŋk	a. 该死的
 blankies	10	'blæŋki	adj., n. [英国英语] = blankety [较blankety少用]
@@ -7379,19 +7379,19 @@ blanquillo	10	blæŋ'kɪljəʊ	白鱼
 blantyre	10	blæn'taiə	n. 布兰太尔（地名，马拉威旧首都）
 blaquets	10	'blæŋkwits	印花机(用)毛毯
 blare	5	blєә	n. 巨响, 吼叫声, 光泽	vi. 高声鸣叫, 大叫	vt. 大声喊出
-blared	10	bleəd	v. （喇叭或其他高音器具）刺耳地大声鸣响( blare的过去式和过去分词 ); 嘟嘟地发出; 高声发出; （音乐）声音响亮
-blares	10	bleəz	n. 嘟嘟声, 响而刺耳的声音( blare的名词复数 ); （颜色等的）光泽	v. （喇叭或其他高音器具）刺耳地大声鸣响( blare的第三人称单数 ); 嘟嘟地发出; 高声发出; （音乐）声音响亮
-blaring	8	bleərɪŋ	v. （喇叭或其他高音器具）刺耳地大声鸣响( blare的现在分词 ); 嘟嘟地发出; 高声发出; （音乐）声音响亮
+blared	5	bleəd	v. （喇叭或其他高音器具）刺耳地大声鸣响( blare的过去式和过去分词 ); 嘟嘟地发出; 高声发出; （音乐）声音响亮
+blares	5	bleəz	n. 嘟嘟声, 响而刺耳的声音( blare的名词复数 ); （颜色等的）光泽	v. （喇叭或其他高音器具）刺耳地大声鸣响( blare的第三人称单数 ); 嘟嘟地发出; 高声发出; （音乐）声音响亮
+blaring	5	bleərɪŋ	v. （喇叭或其他高音器具）刺耳地大声鸣响( blare的现在分词 ); 嘟嘟地发出; 高声发出; （音乐）声音响亮
 blarney	9	'blɑ:ni	n. 奉承话	v. 谄媚, 阿谀
-blarneys	10	'blɑːnɪ	n. 奉承话；谄媚；胡扯	vt. 奉承；哄骗	vi. 拍马屁；用好话劝诱
-blas	10	blɑ:s	放射
+blarneys	9	'blɑːnɪ	n. 奉承话；谄媚；胡扯	vt. 奉承；哄骗	vi. 拍马屁；用好话劝诱
+blas	9	blɑ:s	放射
 blase	8	'blɑ:zei	a. 厌倦享乐的, 玩腻了的
 blaspheme	9	blæs'fi:m	v. 亵渎
-blasphemed	10	blæsˈfi:md	v. 亵渎, 辱骂, 中伤( blaspheme的过去式和过去分词 )
+blasphemed	9	blæsˈfi:md	v. 亵渎, 辱骂, 中伤( blaspheme的过去式和过去分词 )
 blasphemer	9	blæs'fi:mә	n. 亵渎者, 辱骂者
-blasphemes	10	blæsˈfi:mz	v. 亵渎, 辱骂, 中伤( blaspheme的第三人称单数 )
-blasphemies	10	ˈblæsfəmi:z	n. 对上帝的亵渎, 亵渎的言词[行为]( blasphemy的复数形式 ); 侮慢的言词（或行为）
-blaspheming	10	blæsˈfi:mɪŋ	v. 亵渎, 辱骂, 中伤( blaspheme的现在分词 )
+blasphemes	9	blæsˈfi:mz	v. 亵渎, 辱骂, 中伤( blaspheme的第三人称单数 )
+blasphemies	6	ˈblæsfəmi:z	n. 对上帝的亵渎, 亵渎的言词[行为]( blasphemy的复数形式 ); 侮慢的言词（或行为）
+blaspheming	9	blæsˈfi:mɪŋ	v. 亵渎, 辱骂, 中伤( blaspheme的现在分词 )
 blasphemous	7	'blæsfәmәs	a. 亵渎神明的, 不敬神的	[法] 侮辱性的, 诽谤性的
 blasphemously	10	'blæsfəməsli	adv. 诽谤地；亵渎地
 blasphemy	6	'blæsfәmi	n. 亵渎神明, 亵渎神明的言词	[法] 冒秽罪, 侮辱, 亵秽
@@ -7400,7 +7400,7 @@ blast away	4		炸开,爆炸;责骂,痛骂
 blast it	4		该死,见鬼!
 blast off	4		点火起飞
 blast wave	4	blɑ:st weiv	冲击波
-blasted	7	'blæstid	a. 枯萎的, 被破坏的, 被咒的
+blasted	4	'blæstid	a. 枯萎的, 被破坏的, 被咒的
 blastemas	10	blæ'stiːmə	n. [胚] 芽基；胚芽
 blastematic	10	blæ'sti:mik	a. blastema的变形
 blaster	8	'blɑ:stә	[计] 熔固器, 装置
@@ -7410,7 +7410,7 @@ blastic	10	'blɑ:stik	再结晶的
 blasticidin	10	'blæsti,saidin	杀稻瘟菌素
 blastie	10	'blɑ:sti:	n. <苏格兰> 矮子,侏儒, 丑陋的矮人
 blastine	10	'blɑ:stin	轰炸炸药(高氯酸铵、硝酸钠、三硝基甲苯炸药)
-blasting	8	'blɑ:stiŋ	[计] 过载失真
+blasting	4	'blɑ:stiŋ	[计] 过载失真
 blastissimo	10	blɑ:s'tisimәj	a. & adv.<美俚>极强的(地),震耳欲聋的(地)
 blastment	10	'blɑ:stmәnt	枯萎的过程[影响]
 blastmycin	10	,blæst'maisin	抗稻瘟霉素
@@ -7450,7 +7450,7 @@ blastopsephitic	10	,blæstәsi:'fitik	[地质]变余砾状
 blastostyle	10	blɑ:s'təʊstaɪl	胚柱, 子茎
 blastous	10	'blæstәs	a. 胚的, 芽的
 blastproof	10	'blɑ:stpru:f	a. 防爆炸的
-blasts	10	blɑ:sts	n. 爆炸( blast的名词复数 ); 一阵（疾风等）; （吹奏乐器、哨子、汽车喇叭等突然发出的）响声; 突如其来的强劲气流	v. （用炸药）炸毁( blast的第三人称单数 ); 狠打; 发出刺耳的高音; 向…猛吹, （用水）向…喷射
+blasts	4	blɑ:sts	n. 爆炸( blast的名词复数 ); 一阵（疾风等）; （吹奏乐器、哨子、汽车喇叭等突然发出的）响声; 突如其来的强劲气流	v. （用炸药）炸毁( blast的第三人称单数 ); 狠打; 发出刺耳的高音; 向…猛吹, （用水）向…喷射
 blastula	10	'blæstjulә	n. 囊胚
 blastulation	10	,blæstju'leiʃәn	囊胚形成
 blat	9	blæt	v. 咩咩叫, 嚷嚷着说
@@ -7460,15 +7460,15 @@ blatantly	6		adv. 喧闹地；公然地；看穿了地
 blatch	9		n. (Blatch)人名；(英)布拉奇
 blate	10	bleit	a. <苏格兰>羞答答的
 blather	8	'blæðә	vi. 说废话	n. 废话, 胡说
-blathered	10	ˈblæðəd	v. 说蠢话, 胡说( blather的过去式和过去分词 )
-blathering	10	ˈblæðərɪŋ	v. 说蠢话, 胡说( blather的现在分词 )
-blathers	10	ˈblæðəz	v. 说蠢话, 胡说( blather的第三人称单数 )
+blathered	8	ˈblæðəd	v. 说蠢话, 胡说( blather的过去式和过去分词 )
+blathering	8	ˈblæðərɪŋ	v. 说蠢话, 胡说( blather的现在分词 )
+blathers	8	ˈblæðəz	v. 说蠢话, 胡说( blather的第三人称单数 )
 blatherskite	10	'blæðәskait	n. 爱说废话的人
 blatt	10	blæt	v. 叫;喋喋不休
-blatted	10	blɑ:tid	v. （小牛或小羊）叫, 喋喋不休, 不加思索说出( blat的过去式和过去分词 )
+blatted	9	blɑ:tid	v. （小牛或小羊）叫, 喋喋不休, 不加思索说出( blat的过去式和过去分词 )
 blatter	10	'blætә	v. 滔滔不绝地说
 blatterer	10	'blætə	vt. 滔滔不绝地说话, 叽里呱啦地说话：；啪嗒啪嗒作响：	vi. 滔滔不绝地说, 叽里呱啦地说	n. 滔滔不绝的一席话, 叽里呱啦的一席话；啪嗒啪嗒的声音
-blatting	10	blɑ:tɪŋ	v. （小牛或小羊）叫, 喋喋不休, 不加思索说出( blat的现在分词 )
+blatting	9	blɑ:tɪŋ	v. （小牛或小羊）叫, 喋喋不休, 不加思索说出( blat的现在分词 )
 blattnerphone	10	'blætnәfәun	磁带(钢丝)录音机
 blaw	10	blɔ:	v. <苏格兰>=blow
 blaxploitation	9	'blæk,splɔi'teiʃәn	n. <美>对黑人兴趣的利用
@@ -7483,33 +7483,33 @@ blaze off	5		连续发射;大声叫嚷,慷慨激昂地说
 blaze out	5	bleiz aut	燃烧, 燃起
 blaze the trail	5		开辟道路
 blaze up	5		燃烧起来, 发怒
-blazed	10	bleizd	v. 猛烈地燃烧( blaze的过去式和过去分词 ); 发光, 照耀
+blazed	5	bleizd	v. 猛烈地燃烧( blaze的过去式和过去分词 ); 发光, 照耀
 blazer	6	'bleizә	n. 燃烧体, 颜色鲜明的上装, 宣布者
-blazers	10	ˈbleizəz	n. 宽松运动外衣( blazer的复数形式 )
-blazes	10	ˈbleiziz	n. <俚>地狱; 火焰( blaze的名词复数 ); 光辉; 迸发; （光或色彩等的）展现	v. 猛烈地燃烧( blaze的第三人称单数 ); 发光, 照耀
-blazing	6	'bleiziŋ	a. 炽燃的, 强烈的
+blazers	6	ˈbleizəz	n. 宽松运动外衣( blazer的复数形式 )	n. 燃烧体, 颜色鲜明的上装, 宣布者
+blazes	5	ˈbleiziz	n. <俚>地狱; 火焰( blaze的名词复数 ); 光辉; 迸发; （光或色彩等的）展现	v. 猛烈地燃烧( blaze的第三人称单数 ); 发光, 照耀
+blazing	5	'bleiziŋ	a. 炽燃的, 强烈的
 blazingly	9		强烈地
 blazon	9	'bleizәn	vt. 装饰, 宣布	n. 纹章
-blazoned	10	ˈbleiznd	v. 广布( blazon的过去式和过去分词 ); 宣布; 夸示; 装饰
-blazoning	10	ˈbleiznɪŋ	v. 广布( blazon的现在分词 ); 宣布; 夸示; 装饰
+blazoned	9	ˈbleiznd	v. 广布( blazon的过去式和过去分词 ); 宣布; 夸示; 装饰
+blazoning	9	ˈbleiznɪŋ	v. 广布( blazon的现在分词 ); 宣布; 夸示; 装饰
 blazonment	10	'bleizәnmәnt	n. 纹章解说, 纹章装饰, 公布
 blazonry	10	'bleizәnri	解释(绘制)纹章的艺术,炫示
-blazons	10	ˈbleiznz	v. 广布( blazon的第三人称单数 ); 宣布; 夸示; 装饰
+blazons	9	ˈbleiznz	v. 广布( blazon的第三人称单数 ); 宣布; 夸示; 装饰
 bld	10	'bi:'eld'i:	梁式引线掐
 bldg	10	'bi:'eld'i:dʒ'i:	abbr. building 房屋, 建筑物
 bldr	10	'bi:'eld'i:'ɑ:r	abbr. builder 建筑工人
 bleach	6	bli:tʃ	vt. 漂白	vi. 变白	n. 漂白, 漂白剂
 bleachable	10	b'li:tʃeɪbl	可漂白的
-bleached	7	bli:tʃt	a. 漂白的, 晒白的, 颜色变浅的	v. 使（颜色）变淡, 变白, 漂白( bleach的过去式和过去分词 )
+bleached	6	bli:tʃt	a. 漂白的, 晒白的, 颜色变浅的	v. 使（颜色）变淡, 变白, 漂白( bleach的过去式和过去分词 )
 bleacher	9	'bli:tʃә	n. 漂白业者, 漂白剂, 露天看台	[化] 漂白机; 纸浆漂白机
 bleacherite	10	'bli:tʃәrait	n. 露天看台的观众
 bleachers	6	'bli:tʃәz	n. 漂白剂（bleacher的复数形式）；（美）露天看台
 bleachery	10	'bli:tʃәri	n. 漂白工场	[化] 漂白间
-bleaches	10	bli:tʃiz	v. 使（颜色）变淡, 变白, 漂白( bleach的第三人称单数 )
-bleaching	9	'bli:tʃiŋ	a. 漂白(的)	[计] 漂白脱色
+bleaches	6	bli:tʃiz	v. 使（颜色）变淡, 变白, 漂白( bleach的第三人称单数 )
+bleaching	6	'bli:tʃiŋ	a. 漂白(的)	[计] 漂白脱色
 bleak	4	bli:k	a. 萧瑟的, 荒凉的, 阴冷的
 bleak house	4		荒凉山庄（英国作家狄更斯名著）
-bleaker	10	bli:kə	a. 阴冷的( bleak的比较级 ); （状况）无望的; 没有希望的; 光秃的
+bleaker	4	bli:kə	a. 阴冷的( bleak的比较级 ); （状况）无望的; 没有希望的; 光秃的
 bleakly	8		adv. 风吹雨打地；荒凉地；阴郁地
 bleakness	8	'bliknɪs	缺少颜色、缺少植被、缺少友爱的性质和状态
 bleaky	10	'bli:ki	a. = bleak
@@ -7519,19 +7519,19 @@ bleared	10	bliəd	v. 模糊( blear的过去式和过去分词 )
 blearier	10	'bliəri	a. bleary（睡眼惺忪的, 因缺觉而眼睛模糊的）的变形
 bleariest	10	'bliəri	a. bleary（睡眼惺忪的, 因缺觉而眼睛模糊的, 视线模糊的）的变形
 blearily	8	ˈblɪərəli	adv. 模糊地, 朦胧地, 困倦无神地
-blearing	10	bliərɪŋ	v. 模糊( blear的现在分词 )
+blearing	10	bliərɪŋ	v. 模糊( blear的现在分词 )	a. 朦胧的, 模糊的	vt. 使模糊不清
 bleary	8	'bliәri	a. 眼睛模糊的, 朦胧的
 bleary-eyed	10	ˈblɪəri:ˌaɪd	a. 近视的, 目光短浅的, 迟钝的
 bleat	7	bli:t	n. 羊的叫声	vi. 咩咩叫	vt. 以颤抖的声音说
-bleated	10	bli:tid	v. （羊, 小牛）叫( bleat的过去式和过去分词 ); 哭诉; 发出羊叫似的声音; 轻声诉说
-bleating	8	bli:tɪŋ	v. （羊, 小牛）叫( bleat的现在分词 ); 哭诉; 发出羊叫似的声音; 轻声诉说
-bleats	10	bli:ts	v. （羊, 小牛）叫( bleat的第三人称单数 ); 哭诉; 发出羊叫似的声音; 轻声诉说
+bleated	7	bli:tid	v. （羊, 小牛）叫( bleat的过去式和过去分词 ); 哭诉; 发出羊叫似的声音; 轻声诉说
+bleating	7	bli:tɪŋ	v. （羊, 小牛）叫( bleat的现在分词 ); 哭诉; 发出羊叫似的声音; 轻声诉说
+bleats	7	bli:ts	v. （羊, 小牛）叫( bleat的第三人称单数 ); 哭诉; 发出羊叫似的声音; 轻声诉说
 bleb	10	bleb	n. 水泡, 气泡, 疱疹	[医] 疱, 大疱
 blebbed	10	bleb	n. 【医学】(皮肤上的)疱, 大疱, 疱疹；【植物学】(植物上的)泡
 blech	10	blek; bletʃ	n. （德）薄板
 blecher	10	blek; bletʃ	interj. [美国俚语]呸!(表示反感、厌恶等)[亦作 blecch， bletch]
 bleck	10	blek	黑色物质, 黑鞋油, 黑润滑膏
-bled	10	bled	bleed的过去式和过去分词	[机] 削弱的, 减轻的, 减薄的
+bled	4	bled	bleed的过去式和过去分词	[机] 削弱的, 减轻的, 减薄的
 blee	10	bli:	面部肤色
 bleed	4	bli:d	vi. 流血, 悲痛, 渗出	vt. 使出血, 榨取
 bleed for	4		为…流血;为…流血,为…深感悲痛
@@ -7543,33 +7543,33 @@ bleeding edge	4	ˈbli:diŋ edʒ	破图廓
 bleeding heart	4	ˈbli:diŋ hɑ:t	n. 软心肠的, 对社会问题太感伤的人, 假装同情者
 bleeding tooth	4	ˈbli:diŋ tu:θ	血色齿
 bleep	7	bli:p	n. 哔哔声	vi. 发出哔哔声
-bleeped	10	bli:pt	v. 发出哔哔声( bleep的过去式和过去分词 ); 召唤（某人）
+bleeped	7	bli:pt	v. 发出哔哔声( bleep的过去式和过去分词 ); 召唤（某人）
 bleeper	8	'bli:pә	n. 无线电传呼机, BP机
-bleepers	10	ˈbli:pəz	n. 无线电传呼机, BP机( bleeper的复数形式 )
-bleeping	9	bli:pɪŋ	v. 发出哔哔声( bleep的现在分词 ); 召唤（某人）
-bleeps	10	bli:ps	n. 哔哔声( bleep的名词复数 )
+bleepers	8	ˈbli:pəz	n. 无线电传呼机, BP机( bleeper的复数形式 )
+bleeping	7	bli:pɪŋ	v. 发出哔哔声( bleep的现在分词 ); 召唤（某人）
+bleeps	7	bli:ps	n. 哔哔声( bleep的名词复数 )
 blellum	10	'blelәm	n. <苏格兰><古>饶舌的懒鬼
 blemish	7	'blemiʃ	n. 污点, 缺点	vt. 弄脏, 玷污, 损害
-blemished	9	ˈblemɪʃt	v. 有损…的完美, 玷污( blemish的过去式 )
-blemishes	10	ˈblemɪʃiz	n. （身体的）瘢点( blemish的名词复数 ); 伤疤; 瑕疵; 污点
-blemishing	10	ˈblemɪʃɪŋ	v. 有损…的完美, 玷污( blemish的现在分词 )
+blemished	7	ˈblemɪʃt	v. 有损…的完美, 玷污( blemish的过去式 )
+blemishes	7	ˈblemɪʃiz	n. （身体的）瘢点( blemish的名词复数 ); 伤疤; 瑕疵; 污点
+blemishing	7	ˈblemɪʃɪŋ	v. 有损…的完美, 玷污( blemish的现在分词 )
 blemya	10	'blemiә	n. (一种中古时代的)无头雕像
 blench	9	blentʃ	vi. 退缩, 畏缩
-blenched	10	blentʃt	v. （因惊吓而）退缩, 惊悸( blench的过去式和过去分词 ); （使）变白, （使）变苍白
-blenching	10	blentʃɪŋ	v. （因惊吓而）退缩, 惊悸( blench的现在分词 ); （使）变白, （使）变苍白
+blenched	9	blentʃt	v. （因惊吓而）退缩, 惊悸( blench的过去式和过去分词 ); （使）变白, （使）变苍白
+blenching	9	blentʃɪŋ	v. （因惊吓而）退缩, 惊悸( blench的现在分词 ); （使）变白, （使）变苍白
 blend	3	blend	vt. 混合	n. 混合
 blend in	3	blend in	（使）（与…）和谐或协调
 blend in with	3		与…调和
 blend into	3		调合成,融合成…
 blend with	3		把…混合在一起,把…与…溶为一体
 blende	10	blend	n. 闪锌矿	[化] 闪锌矿
-blended	7		blend的过去式和过去分词	[计] 混合的
+blended	3		blend的过去式和过去分词	[计] 混合的
 blender	5	'blendә	n. 混合者, 混合器, 搅拌器	[化] 掺合机; 捏和机; 混合机; 搅拌机; 搅切器; 捣碎器
-blenders	10	ˈblendəz	n. 掺和器, 搅拌机( blender的复数形式 )
-blending	7	'blendiŋ	n. 混合, 混合物, 混成	[化] 掺合; 倒圆
+blenders	5	ˈblendəz	n. 掺和器, 搅拌机( blender的复数形式 )
+blending	3	'blendiŋ	n. 混合, 混合物, 混成	[化] 掺合; 倒圆
 blendings	10	'blendɪŋ	n. 混合；调配；混和物	adj. 混合的	v. 混合；协调（blend的ing形式）
 blendo	10	'blendәj	n. (室内装饰集古典和现代等特征于一体的)混合式
-blends	10	blendz	v. （使）混合( blend的第三人称单数 ); （使）混杂; （使）调和; 协调
+blends	3	blendz	v. （使）混合( blend的第三人称单数 ); （使）混杂; （使）调和; 协调
 blenheim	7	'blenim	n. 布伦海姆（德国西部村庄）；布伦海姆（狗的一种）；布伦海姆（轰炸机）
 blenheims	10	'blenim	n. 布伦海姆（狗的一种）；布伦海姆（德国西部村庄）；布伦海姆（轰炸机）
 blennelytria	10	blene'litriә	阴道粘膜炎
@@ -7596,13 +7596,13 @@ bless	4	bles	vt. 祝福, 祈佑, 使神圣化
 bless me	4		天啊,哎呀,好哇!
 bless you	4		祝福你
 bless your heart	4		南方英语中带讽刺意味的客套话，可委婉表达不满或轻蔑
-blessed	5	'blesid	a. 神圣的, 受祝福的	bless的过去式和过去分词
+blessed	4	'blesid	a. 神圣的, 受祝福的	bless的过去式和过去分词
 blessedly	8	'blesɪdlɪ	adv. 幸福地, 神圣地
 blessedness	9	'blesidnis	n. 幸福
-blesses	10	blesiz	v. 祝圣( bless的第三人称单数 ); 称颂上帝; 求神赐福于; （表示惊奇）
+blesses	4	blesiz	v. 祝圣( bless的第三人称单数 ); 称颂上帝; 求神赐福于; （表示惊奇）
 blessing	4	'blesiŋ	n. 祝福
 blessinger	10	'blesɪŋ	vt. bless的变形	n. 祈神赐福，祈神保佑；祈神赐神(或保佑)的祷告，祈祷
-blessings	10	ˈblesɪŋz	n. （上帝的）祝福( blessing的复数形式 ); 好事; 福分; 因祸得福
+blessings	4	ˈblesɪŋz	n. （上帝的）祝福( blessing的复数形式 ); 好事; 福分; 因祸得福
 blest	9	blest	a. 神圣的, 幸福的	bless的过去式和过去分词
 blet	10	blet	n. 腐烂	vi. 腐烂, 疲倦
 bletch	10	'bletʃ	interj. 讨厌
@@ -7615,7 +7615,7 @@ bletting	10	b'letɪŋ	（果实的）软化
 bleu	8	blә:	a. 有蓝色霉菌花纹的
 bleuderoi	10	'bl\\\\:dә'rwɑ:	<法> n.深蓝色
 bleus	10	blɜː	adj. [法语](奶酪)长有绿色(或蓝色)霉菌花纹的
-blew	10	blu:	blow的过去式和过去分词
+blew	2	blu:	blow的过去式和过去分词	n. 吹, 打击, 殴打, 花开	v. 吹, 风吹, 吹响, 开花
 blewits	10	'blu:its	[复] n.青紫色食用伞菌
 bliabergite	10	'bliә,bә:^ait	块云母
 bliaut	10	'bli:әu	紧身束腰外衣
@@ -7623,11 +7623,11 @@ blibe	10	blaib	小长气泡(玻璃缺陷, 大小为1-5毫米)
 blicker	10	'blikә	平压裁断机, 冲切机
 bligh	9	blai	布莱(姓氏)
 blight	6	blait	n. 枯萎病	vt. 使染上枯萎病, 破坏	vi. 枯萎
-blighted	8		a. 挫折, 枯萎, 摧残, 毁损
+blighted	6		a. 挫折, 枯萎, 摧残, 毁损
 blighter	8	'blaitә	n. 讨厌的人, 可厌的家伙
-blighters	10	ˈblaitəz	n. 可耻[讨厌]的人（尤作为轻蔑、诋毁词语）( blighter的复数形式 )
-blighting	10	blaɪtɪŋ	v. 使凋萎( blight的现在分词 ); 使颓丧; 损害; 妨害
-blights	10	blaɪts	v. 使凋萎( blight的第三人称单数 ); 使颓丧; 损害; 妨害
+blighters	8	ˈblaitəz	n. 可耻[讨厌]的人（尤作为轻蔑、诋毁词语）( blighter的复数形式 )
+blighting	6	blaɪtɪŋ	v. 使凋萎( blight的现在分词 ); 使颓丧; 损害; 妨害
+blights	6	blaɪts	v. 使凋萎( blight的第三人称单数 ); 使颓丧; 损害; 妨害
 blighty	9	'blaiti	n. <英俚>英国本土, 老家
 blik	10	blik	[荷]镀锡铁皮, [俗]马口铁, 白铁皮
 blimey	7	'blaimi	int. 啊呀!
@@ -7655,23 +7655,23 @@ blind test	3	blaind test	（市场调查中测试产品的一种方法）无偏�
 blind tiger	4	blaind ˈtaiɡə	<美俚><废>（禁酒时期）非法卖酒的酒店
 blind transfer	3		电话转接时不查明正确号码，随意转到某个部门或分机
 blindage	10	'blaindidʒ	n. 掩体
-blinded	8	blamd	blind（使变瞎；使失明）的过去式及过去分词
-blinder	10	'blaindә	n. 眼罩
+blinded	3	blamd	blind（使变瞎；使失明）的过去式及过去分词	n. 蒙蔽物, 窗帘	a. 盲目的, 瞎的, 不加思考的	vt. 使失明, 蒙蔽, 遮暗
+blinder	3	'blaindә	n. 眼罩
 blindered	10	'blaɪndə	n. [用复数](马的)眼罩，遮眼罩，障眼物；[英国俚语]
 blinders	8		n. 马眼罩
 blindest	10	ˊblaindist	盲的,盲目的,轻率的,使看不见蒙蔽,帘子,屏风(最高级)
 blindfast	10	'blaindfæst	百页窗的固定器
 blindfold	7	'blaindfәuld	n. 眼罩, 障眼物	vt. 遮眼, 蒙骗	a. 看不清的, 盲目的
-blindfolded	8	ˈblaɪndˌfəʊldid	v. （尤指用布）挡住（某人）的视线( blindfold的过去式 ); 蒙住（某人）的眼睛; 使不理解; 蒙骗
-blindfolding	10	ˈblaɪndˌfəʊldɪŋ	v. （尤指用布）挡住（某人）的视线( blindfold的现在分词 ); 蒙住（某人）的眼睛; 使不理解; 蒙骗
-blindfolds	10	ˈblaɪndˌfəʊldz	n. 蒙眼的绷带[布等]( blindfold的名词复数 ); 障眼物, 蒙蔽人的事物
+blindfolded	7	ˈblaɪndˌfəʊldid	v. （尤指用布）挡住（某人）的视线( blindfold的过去式 ); 蒙住（某人）的眼睛; 使不理解; 蒙骗
+blindfolding	7	ˈblaɪndˌfəʊldɪŋ	v. （尤指用布）挡住（某人）的视线( blindfold的现在分词 ); 蒙住（某人）的眼睛; 使不理解; 蒙骗
+blindfolds	7	ˈblaɪndˌfəʊldz	n. 蒙眼的绷带[布等]( blindfold的名词复数 ); 障眼物, 蒙蔽人的事物
 blindgating	10	'blaind^eitiŋ	过分紧随前车行驶(以致突然遇到阻碍物时来不及闪避)
-blinding	6	'blaindiŋ	a. 使人眩目的, 使人失去判断力的	n. 碎石子
+blinding	3	'blaindiŋ	a. 使人眩目的, 使人失去判断力的	n. 碎石子
 blindingly	8		很；极其
 blindly	6	'blaindli	adv. 轻率地, 盲目地
 blindman	10	'blaindmæn	n. 辨认信件姓名地址的邮务员
 blindness	5	'blaindnis	n. 盲目, 失明, 愚昧	[医] 盲, 视觉缺失
-blinds	8	'blaindz	n. 百叶窗；盲人（常用复数）
+blinds	3	'blaindz	n. 百叶窗；盲人（常用复数）
 blindside	9	ˈblaɪndsaɪd	vt. 攻其不备, 出其不意地袭击; 使遭受意外打击
 blindsided	10	'blaind'said	vt. 攻其不备
 blindsides	10	'blaind'said	vt. 攻其不备
@@ -7689,32 +7689,32 @@ blink at	4		对…眨眼;惊讶地看着…
 blink away	4	bliŋk əˈwei	眨眼以除去
 blink the fact	4		对事实视而不见,不顾事实
 blinkard	10	'bliŋkәd	n. 笨人
-blinked	10	bliŋkt	v. 眨眼睛( blink的过去式 ); 闪亮, 闪烁
+blinked	4	bliŋkt	v. 眨眼睛( blink的过去式 ); 闪亮, 闪烁
 blinker	8	'bliŋkә	n. 眨眼睛的人, 闪光交通灯
 blinkered	8		a. 眨眼睛, 闪亮, 闪烁, 不顾, 不睬, 一瞥, 闪光, 眨眼, 一瞬间
 blinkers	8	'bliŋkәs	n. 护目镜, 马眼罩
 blinkie	10	'bliŋki	n. [美国俚语]装盲的乞丐
-blinking	7	'bliŋkiŋ	a. 可恶的, 该死的	[计] 闪烁
-blinks	10	bliŋks	n. 闪光小鸡草；水生小鸡草；小繁缕；闪光繁缕
+blinking	4	'bliŋkiŋ	a. 可恶的, 该死的	[计] 闪烁
+blinks	4	bliŋks	n. 闪光小鸡草；水生小鸡草；小繁缕；闪光繁缕
 blinky	10	'bliŋki	a. [美国方言](牛奶)酸的
 blintz	10	blints	n. (用乳酪、果酱或水果作馅的) 薄饼卷
 blintze	10	'blintsә	n. (用乳酪、果酱或水果作馅的) 薄饼卷
 blintzes	10	'blintsə, blints	n. 一种薄饼卷
 bliny	10	'blini	blin 的复数
 blip	6	blip	n. 光点, 清脆的短音	[电] 小粒
-blips	10	blips	n. （电机发出的）尖锐而短促的声音, （雷达等屏幕上显示目的物的）光点( blip的复数形式 ); [网络]短小的对话片段。
+blips	6	blips	n. （电机发出的）尖锐而短促的声音, （雷达等屏幕上显示目的物的）光点( blip的复数形式 ); [网络]短小的对话片段。
 bliss	6	blis	n. 福佑, 天赐的福	[计] 实现系统软件的基本语言
 blissed-out	10	'blist,aut	a. 欣喜若狂的, 极乐的, 乐不可支的
-blisses	10	blɪs	n. 极乐；天赐的福	vt. 使欣喜若狂	vi. 狂喜	n. (Bliss)人名；(英、法、德、西)布利斯
+blisses	6	blɪs	n. 极乐；天赐的福	vt. 使欣喜若狂	vi. 狂喜	n. (Bliss)人名；(英、法、德、西)布利斯
 blissful	7	'blisful	a. 充满喜悦的
 blissfully	7	'blɪsfəlɪ	adv. 幸福地, 充满喜悦地
 blissfulness	10	ˊblisfulnis	n. 幸福;喜悦
 blissout	10	'blisajt	n. <美俚>极乐状态,欣喜若狂
 blister	6	'blistә	n. 水疱	[化] 砂眼
-blistered	8	'blɪstəd	a. 水疮状的, 泡状的	v. （使）起水泡( blister的过去式和过去分词 ); （使表皮等）涨破, 爆裂
+blistered	6	'blɪstəd	a. 水疮状的, 泡状的	v. （使）起水泡( blister的过去式和过去分词 ); （使表皮等）涨破, 爆裂
 blistering	6	'blistәriŋ	[计] 起泡, 生泡	[医] 发疱, 发疱的
 blisteringly	9	'blistəriŋli	adv. 极度地；极快地；猛烈地；愤怒地
-blisters	10	ˈblistəz	n. 水疱( blister的名词复数 ); 水肿; 气泡
+blisters	6	ˈblistəz	n. 水疱( blister的名词复数 ); 水肿; 气泡
 blite	10	blait	藜草
 blithe	8	blaið	a. 愉快的, 高兴的
 blithely	7		adv. 欢乐的, 轻率的, 无忧无虑的, 愉快的
@@ -7724,29 +7724,29 @@ blithering	9	'bliðәriŋ	a. 唠叨不已的, 胡扯的
 blithesome	10	'blaiðsәm	a. 愉快的, 高兴的
 blitz	6	blits	n. 闪电战	vt. 以闪电战攻击
 blitze	8	blits	n. 闪电战	v. 闪电战
-blitzed	9	blitst	a. 极累的, 烂醉如泥的	v. 用闪电战攻击( blitz的过去式 )
-blitzes	10	blɪtsiz	n. 闪电战, 大规模空袭( blitz的名词复数 ); 广告战
-blitzing	10	blɪtsɪŋ	v. 用闪电战攻击( blitz的现在分词 )
+blitzed	8	blitst	a. 极累的, 烂醉如泥的	v. 用闪电战攻击( blitz的过去式 )
+blitzes	6	blɪtsiz	n. 闪电战, 大规模空袭( blitz的名词复数 ); 广告战
+blitzing	8	blɪtsɪŋ	v. 用闪电战攻击( blitz的现在分词 )	n. 闪电战	v. 闪电战
 blitzkrieg	8	'blitskri:ɡ	n. （德）闪电战；突然袭击
 blitzkrieged	10	'blɪtskriːg	n. （德）闪电战；突然袭击
 blitzkriegs	10	ˈblɪtsˌkri:gz	n. 闪电战, 闪击战, （尤指）猛烈的空袭( blitzkrieg的复数形式 )
 blivit	10	'blivit	n. <美俚><谑>不必要的东西, 乱七八糟的东西, 恼人的事物
 blix	10	bliks	漂白定影
 blizzard	5	'blizәd	n. 大风雪, 暴风雪
-blizzards	10	ˈblɪzədz	n. 暴风雪( blizzard的复数形式 ); 暴风雪似的一阵, 大量（或大批）
+blizzards	5	ˈblɪzədz	n. 暴风雪( blizzard的复数形式 ); 暴风雪似的一阵, 大量（或大批）
 blluye	10	'bljui:	乌鲂
 bloat	7	blәut	vt. 使膨胀, 腌制, 使自大	vi. 膨胀, 肿起	n. 肿胀病人
 bloated	6	'blәutid	a. 发胀的, 浮肿的, 傲慢的
 bloatedness	10	bləʊ'tɪdnəs	发胖的性质或状态
 bloater	10	'blәutә	n. 腌熏鲱鱼	[化] 熏鱼(多指鲱、鲭鱼)
 bloaters	10	'bləʊtə	n. 腌熏鲱鱼；腌熏过的鲱鱼
-bloating	9		[机] 发肿
+bloating	7		[机] 发肿
 blob	6	blɒb	n. 一滴, 小斑点	vt. 溅污
 blobb	10	blɒb	v. 溅
 blobber-lipped	10	'blɔbәlipt	a. 嘴唇肥厚的
 blobberlipped	10	'blɔbә,lipt	a. 嘴唇肥厚的
 blobby	9	'blɔbi	满是滴状斑点
-blobs	10	blɔbz	n. 一滴, 一团( blob的名词复数 ); （板球）零分
+blobs	6	blɔbz	n. 一滴, 一团( blob的名词复数 ); （板球）零分
 bloc	5	blɒk	n. 集团
 bloch	8	blɔk	n. 布洛赫（人名）
 block	2	blɒk	n. 街区, 木块, 石块, 块	vt. 阻塞, 封锁, 使成块状	[计] 块, 数据块
@@ -7765,42 +7765,42 @@ block vote	2	blɔk vəut	n. 集团投票一个集团投的票
 block-house	10	b'lɒkh'aʊs	堡垒
 block-printed	10	'blɔk,printid	adj. 木版印刷的；刻版印刷的
 blockade	5	blɒ'keid	n. 阻塞	vt. 封锁
-blockaded	10	blɔˈkeɪdid	v. 实行封锁( blockade的过去式 ); 阻塞, 挡住
+blockaded	5	blɔˈkeɪdid	v. 实行封锁( blockade的过去式 ); 阻塞, 挡住
 blockader	10	blɒ'keidә	n. 封锁者, 封港舰	[法] 对锁者, 对港舰
 blockaders	10	blɔ'keidə	n. 封港舰；封锁者
-blockades	10	blɔˈkeɪdz	n. 封锁( blockade的名词复数 ); 障碍物, 阻碍物	v. 实行封锁( blockade的第三人称单数 ); 阻塞, 挡住
-blockading	10	blɔˈkeɪdɪŋ	v. 实行封锁( blockade的现在分词 ); 阻塞, 挡住
+blockades	5	blɔˈkeɪdz	n. 封锁( blockade的名词复数 ); 障碍物, 阻碍物	v. 实行封锁( blockade的第三人称单数 ); 阻塞, 挡住
+blockading	5	blɔˈkeɪdɪŋ	v. 实行封锁( blockade的现在分词 ); 阻塞, 挡住
 blockage	6	'blɒkidʒ	n. 封锁, 妨碍	[化] 堵塞
-blockages	10	ˈblɔkidʒz	n. 堵塞物( blockage的复数形式 ); 堵塞, 阻塞
+blockages	6	ˈblɔkidʒz	n. 堵塞物( blockage的复数形式 ); 堵塞, 阻塞
 blockboard	10	'blɔkbɔ:d	n. 芯块胶合板
 blockbuster	5	'blɒkbʌstә	n. 巨型炸弹
-blockbusters	10	ˈblɔkˌbʌstəz	n. 重磅炸弹, 了不起的人或事( blockbuster的复数形式 ); 大片
+blockbusters	5	ˈblɔkˌbʌstəz	n. 重磅炸弹, 了不起的人或事( blockbuster的复数形式 ); 大片
 blockbusting	10	'blɔk,bʌstiŋ	n. <美>街区房地产跌涨牟利
 blockdiagram	10	'blɔk'daiә^ræm	块状图, 立体图
-blocked	6	blɔkt	a. 堵塞的；被封锁的
+blocked	2	blɔkt	a. 堵塞的；被封锁的
 blocker	6	'blɔkә	[医] 阻滞物, 阻滞剂, 阻滞抗体
-blockers	10	b'lɒkərz	n. 阻断剂; 护航者; 雏形锻模(blocker的复数形式)
+blockers	6	b'lɒkərz	n. 阻断剂; 护航者; 雏形锻模(blocker的复数形式)
 blockfuce	10	'blɔkfju:s	街区面积
 blockgang	10	'blɔk^æŋ	船上的车间
 blockglide	10	'blɔk^laid	块体滑动, 地块滑坍
 blockhead	9	'blɒkhed	n. 笨蛋, 傻子
 blockheaded	10	'blɒk,hedɪd	a. 痴呆的, 愚蠢的
-blockheads	10	ˈblɔkˌhedz	n. 傻瓜, 笨蛋( blockhead的复数形式 )
+blockheads	9	ˈblɔkˌhedz	n. 傻瓜, 笨蛋( blockhead的复数形式 )
 blockhouse	9	'blɒkhaus	n. 碉堡
-blocking	6	'blɔkiŋ	[计] 组成块; 粘连	[化] 封闭
+blocking	2	'blɔkiŋ	[计] 组成块; 粘连	[化] 封闭
 blockish	10	'blɒkiʃ	a. 似木头的, 愚蠢的
 blockman	10	'blɔkmæn	做板块的工匠, 用板块进行工作的人
 blockmilk	10	'blɔkmilk	压块奶粉, 固体奶粉(含40%糖的砖块形浓缩奶, 一般外涂可可脂)
 blocknut	10	'blɔknʌt	保险螺帽, 防松螺帽
 blockout	10	'blɔkaut	部分遮光的复制品(如照相底片或网目版)
 blockprinter	10	'blɔkprintә	木刻版印刷工
-blocks	8	'blɔks	n. 积木；黑金石；街区；[音]双头木鱼；楼群（block的复数）
+blocks	2	'blɔks	n. 积木；黑金石；街区；[音]双头木鱼；楼群（block的复数）
 blockship	10	'blɒkʃip	n. 封锁用船舶
 blockslide	10	'blɔkslaid	块滑坍
 blockwork	9	'blɔkwә:k	砌块墙, 预制砌块体, 大方块
 blocky	8	'blɔki	a. 短而结实的, 斑驳的
 blockyard	10	'blɔkjɑ:d	预制混凝土构件场, 砌块工厂
-blocs	10	blɔks	n. 集团, 联盟( bloc的复数形式 )
+blocs	5	blɔks	n. 集团, 联盟( bloc的复数形式 )	n. 集团
 blodge	10	blɔdʒ	n. 斑点, 污点[拟声]
 bloemfontein	9	'blu:mfәntein	布隆方丹[南非(阿扎尼亚)中部城市]
 blog	5		n. 博客；部落格；网络日志
@@ -7811,12 +7811,12 @@ blogroll	10	'blɒgrəʊl	博客链接
 blogs	10	b'lɒɡz	n. 博客, 网志（网站上记有活动、意见等的个人记录）( blog的名词复数 )
 blois	8	blwa	n. 布洛瓦（法国地名）
 bloke	4	blәuk	n. 小子, 家伙
-blokes	10	bləʊks	n. 人, 家伙( bloke的复数形式 )
+blokes	4	bləʊks	n. 人, 家伙( bloke的复数形式 )	n. 小子, 家伙
 blolly	10	'blɔli	长叶托汝比
 blond	4	blɒnd	a. 金发的	n. 白肤碧眼金发的人
 blonde	4	blɔnd	a. (头发)亚麻色的, 淡色的, 白肤金发碧眼的, 白里透红的, 白皙的, 淡黄色的	n. 肤色白皙的金发女人
 blondel	6	'blɔndel	勃朗德尔(亮度的单位之一)
-blondes	10	blɔndz	n. 白肤金发碧眼女人( blonde的复数形式 )
+blondes	4	blɔndz	n. 白肤金发碧眼女人( blonde的复数形式 )
 blondest	10	ˊblɒndist	淡色的(最高级)
 blondie	10	'blɔndi	n. 白肤金发碧眼的人	n. (Blondie)人名；(法)布隆迪
 blondies	10	'blɔndi	n. [口语]白肤金发碧眼的人；果仁糖浆黄油蛋糕
@@ -7825,7 +7825,7 @@ blondine	10	blɔn'di:n	vt.把(头发)染成亚麻(或金黄)色
 blondinette	10	'blɔndinet	布劳德内特鸽
 blondish	9	'blɒndɪʃ	略带亚麻色的	颜色很浅的	稍具金发碧眼外表的
 blondness	9		n. blond的变形
-blonds	10	blɔndz	n. 肤色白皙的金发女人( blond的复数形式 )
+blonds	4	blɔndz	n. 肤色白皙的金发女人( blond的复数形式 )
 blood	1	blʌd	n. 血, 血统, 流血, 气质, 生命	vt. 使出血, 用血涂
 blood and iron	2		铁血政策
 blood cell	1		血球,血细胞
@@ -7844,7 +7844,7 @@ blood pudding	4		= black pudding
 blood relative	3	blʌd ˈrelətiv	n. 血亲亲戚
 blood sausage	4	blʌd ˈsɔsidʒ	n. 黑香肠（用猪血、乳脂以及谷粒制成）; 血肠
 blood test	1		验血	[法] 验血
-blood testing	3		【病理学】验血
+blood testing	1		【病理学】验血
 blood vessel	3		血管	[医] 血管
 blood-and-guts	10	b'lʌd'ændɡ'ʌts	a. 可怕的, 野蛮的, 涉及切身情况的
 blood-bath	10	blʌd bɑ:θ	n. 大屠杀, 血洗
@@ -7859,15 +7859,15 @@ blood-worm	10	'blʌdwɜːm	n. 红蚯蚓
 bloodbath	7	'blʌdbɑ:θ	n. 大屠杀
 bloodbaths	10	ˈblʌdˌbæθs	n. 大屠杀( bloodbath的复数形式 )
 bloodcurdling	9	'blʌd.kә:dliŋ	a. 恐怖的, 令人毛骨悚然的
-blooded	8	'blʌdid	a. 纯种的, 血统优良的
+blooded	1	'blʌdid	a. 纯种的, 血统优良的
 bloodfin	10	'blʌdfin	n. 血鳍鱼(一种银色南美小鱼,鳍呈深红色)
 bloodflower	10	'blʌd,flauə	n. 【植物】马利筋(Asclepias curassavica,产于南美和南非)
 bloodguilty	10	'blʌd.gilti	a. 杀人的
 bloodhound	8	'blʌdhaund	n. 侦探犬	[法] 血提犬, 侦探
-bloodhounds	10	ˈblʌdˌhaʊndz	n. 猎犬( bloodhound的复数形式 ); 侦探
-bloodied	7	ˈblʌdid	v. 血污的( bloody的过去式和过去分词 ); 流血的; 屠杀的; 残忍的
+bloodhounds	8	ˈblʌdˌhaʊndz	n. 猎犬( bloodhound的复数形式 ); 侦探
+bloodied	2	ˈblʌdid	v. 血污的( bloody的过去式和过去分词 ); 流血的; 屠杀的; 残忍的
 bloodier	10	ˈblʌdiə	a. 血污的( bloody的比较级 ); 流血的; 屠杀的; 残忍的
-bloodies	10	ˈblʌdiz	v. 血污的( bloody的第三人称单数 ); 流血的; 屠杀的; 残忍的
+bloodies	2	ˈblʌdiz	v. 血污的( bloody的第三人称单数 ); 流血的; 屠杀的; 残忍的
 bloodily	9	'blʌdili	adv. 血迹斑斑地, 残忍地
 bloodiness	10	'blʌdinis	n. 残忍, 残酷, 血污
 bloodless	7	'blʌdlis	a. 无血色的, 不流血的, 没精神的	[医] 无血的
@@ -7875,7 +7875,7 @@ bloodletter	10	b'lʌdletə	施行放血术的医生
 bloodletting	8	'blʌd.letiŋ	n. 放血	[医] 放血
 bloodlettings	10	'blʌdletɪŋ	n. 放血；流血
 bloodline	7	'blʌdlain	n. 血统, 种系
-bloodlines	10	ˈblʌdlainz	n. （动物的）血统, 血族( bloodline的复数形式 )
+bloodlines	7	ˈblʌdlainz	n. （动物的）血统, 血族( bloodline的复数形式 )
 bloodlust	8	'blʌdlʌst	n. 杀戮欲
 bloodmobile	10	'blʌdmә.bi:l	n. 巡回采血车
 bloodred	10	b'lʌdred	血红的, 血染的; 猩红
@@ -7887,12 +7887,12 @@ bloodshot	7	'blʌdʃɒt	a. 充血的
 bloodstain	8	'blʌdstein	n. 血迹
 bloodstained	7	'blʌdsteind	a. 血污的, 犯杀人罪的	[法] 犯杀人罪的, 血腥的, 有血痕的
 bloodstaining	10	'blʌdsteɪn	n. 血迹
-bloodstains	10	ˈblʌdsteinz	n. 血迹( bloodstain的复数形式 )
+bloodstains	8	ˈblʌdsteinz	n. 血迹( bloodstain的复数形式 )	n. 血迹
 bloodstock	9	'blʌdstɒk	n. 纯种马
 bloodstone	10	'blʌdstәun	n. 鸡血石, 血滴石	[化] 鸡血石
 bloodstream	6		n. 血流
 bloodsucker	8	'blʌdsʌkә	n. 吸血动物, 水蛭, 剥削他人者	[医] 吸血者
-bloodsuckers	10	:blʌdsʌkəz	n. 吸血生物, 水蛭, 剥削者( bloodsucker的复数形式 )
+bloodsuckers	8	:blʌdsʌkəz	n. 吸血生物, 水蛭, 剥削者( bloodsucker的复数形式 )
 bloodsucking	10	'blʌd,sʌkiŋ	a. 吸血动物的
 bloodthirstier	10	'blʌdθɜːstɪ	a. 嗜血的, 嗜杀的；残忍的, 好杀成性的, 凶残好杀戮的；杀气腾腾的
 bloodthirstiest	10	'blʌdθɜːstɪ	a. 嗜血的, 嗜杀的；残忍的, 好杀成性的, 凶残好杀戮的；杀气腾腾的
@@ -7905,7 +7905,7 @@ bloody murder	2		血腥谋杀
 bloody shirt	2		(用以激发报仇激情的)被害人血衣; 煽动群众报仇的物件(或手段)
 bloody sunday	2		血色星期天（电影名称）
 bloody well	2	ˈblʌdi wel	<英口>当然, 的确
-bloodying	10	ˈblʌdiŋ	v. 血污的( bloody的现在分词 ); 流血的; 屠杀的; 残忍的
+bloodying	2	ˈblʌdiŋ	v. 血污的( bloody的现在分词 ); 流血的; 屠杀的; 残忍的
 blooey	10	'blu:i	a. 故障的
 blooie	10	ˊbluːi	a. 故障的
 bloom	4	blu:m	n. 花, 开花, 青春, 钢块	vi. 开花, 焕发青春, 茂盛	vt. 使茂盛, 把...轧成钢坯
@@ -7913,13 +7913,13 @@ bloom into	4		发育成…,成长为…
 bloom of youth	4	blu:m ɔv ju:θ	青春，风华正茂
 bloom with	4		充满,焕发着…
 bloomary	10	b'lu:mərɪ	精炼炉床, 土法熟铁吹炼炉
-bloomed	10	'blu:md	a. 模糊的；无反射的
+bloomed	4	'blu:md	a. 模糊的；无反射的
 bloomer	8	'blu:mә	布卢默(姓氏)
 bloomers	8	'blu:mәz	n. 灯笼裤
 bloomfield	7	'blu:mfi:ld	n. 布洛姆菲尔德（姓氏, 美国语言学家教育家）
 bloomies	10	'bluːmɪ	adj. (鲜花)盛开的，开花的，开满花的；【植物学】(水果等)有粉衣的；(植物叶面)裹着粉衣的
-blooming	7	'blu:miŋ	a. 盛开的	[化] 喷霜
-blooms	10	blu:mz	n. （常指供观赏的）花( bloom的名词复数 ); 最佳时期; 茂盛时期; 健康有精神的面貌
+blooming	4	'blu:miŋ	a. 盛开的	[化] 喷霜
+blooms	4	blu:mz	n. （常指供观赏的）花( bloom的名词复数 ); 最佳时期; 茂盛时期; 健康有精神的面貌
 bloomsbury	6	'blu:mzbəri	n. 布鲁姆斯伯里（英国中伦敦附近）
 bloomy	10	'blu:mi	a. 盛开的, 有粉衣的
 bloop	9	blu:p	vt. 做蠢事；发出剌耳杂音
@@ -7930,28 +7930,28 @@ blossom forth	4		= blossom out
 blossom into	4		长成…,发展成为…
 blossom out	4	ˈblɔsəm aut	开花; 成长; 发展; 活跃愉快起来
 blossom out into	4		发展成,长成…
-blossomed	10	ˈblɔsəmd	v. （植物）开花( blossom的过去式和过去分词 ); 发展; 长成; 变得更加健康（或自信、成功）
+blossomed	4	ˈblɔsəmd	v. （植物）开花( blossom的过去式和过去分词 ); 发展; 长成; 变得更加健康（或自信、成功）
 blossoming	8	'blɑsəmɪŋ	v. （植物）开花( blossom的现在分词 ); 发展; 长成; 变得更加健康（或自信、成功）
-blossoms	10	ˈblɔsəmz	n. （尤指果树的）花( blossom的名词复数 ); 花丛, 花簇	v. （植物）开花( blossom的第三人称单数 ); 发展; 长成; 变得更加健康（或自信、成功）
+blossoms	4	ˈblɔsəmz	n. （尤指果树的）花( blossom的名词复数 ); 花丛, 花簇	v. （植物）开花( blossom的第三人称单数 ); 发展; 长成; 变得更加健康（或自信、成功）
 blossomy	10	b'lɒsəmɪ	a. 花盛开的
 blot	6	blɒt	n. 污点, 墨水渍	vt. 乱涂, 使模糊, 吸干	vi. 弄上墨渍, 吸墨水
 blotch	7	blɒtʃ	n. 大斑点, 污斑, 疹块	[医] 污点, 斑点
-blotched	9	blɔtʃt	[医]斑点的
-blotches	10	blɔtʃiz	n. （皮肤上的）红斑, 疹块( blotch的名词复数 ); 大滴 [大片]（墨水或颜色的）污渍
+blotched	7	blɔtʃt	[医]斑点的
+blotches	7	blɔtʃiz	n. （皮肤上的）红斑, 疹块( blotch的名词复数 ); 大滴 [大片]（墨水或颜色的）污渍
 blotchy	8	'blɒtʃi	a. 到处有污点的
 bloted	10	blɒt	n. 墨水渍；污渍, 斑渍, 污斑；瑕疵；不雅观的事物；相形见绌的东西；有损整体美的东西	vt. 涂污, 玷污, 沾染, 用(墨水等)弄脏, 把…弄脏：；玷污, 污损(名誉等), 使丢脸, 使蒙受耻辱：	vi. 弄上墨渍(或污渍), (墨水)渗开, 造成污渍；染污：；变污, 被弄上污渍
 bloting	10	blɒt	n. 墨水渍；污渍, 斑渍, 污斑；瑕疵；不雅观的事物；相形见绌的东西；有损整体美的东西	vt. 涂污, 玷污, 沾染, 用(墨水等)弄脏, 把…弄脏：；玷污, 污损(名誉等), 使丢脸, 使蒙受耻辱：	vi. 弄上墨渍(或污渍), (墨水)渗开, 造成污渍；染污：；变污, 被弄上污渍
-blots	10	blɔts	n. 污渍( blot的名词复数 ); 墨水渍; 错事; 污点	v. 涂污( blot的第三人称单数 ); （用吸墨纸）吸干
+blots	6	blɔts	n. 污渍( blot的名词复数 ); 墨水渍; 错事; 污点	v. 涂污( blot的第三人称单数 ); （用吸墨纸）吸干
 blott	10	blɒt	v. 抹;涂掉;吸干;遮盖
-blotted	10	blɔtid	v. 涂污( blot的过去式和过去分词 ); （用吸墨纸）吸干
+blotted	6	blɔtid	v. 涂污( blot的过去式和过去分词 ); （用吸墨纸）吸干
 blotter	7	'blɒtә	n. 吸墨纸, 记事簿	[经] 草帐, 原始帐, 临时记录
-blotters	10	ˈblɔtəz	n. 吸墨纸( blotter的复数形式 ); 临时记录簿, 记事本
+blotters	7	ˈblɔtəz	n. 吸墨纸( blotter的复数形式 ); 临时记录簿, 记事本
 blottesque	10	blɔ'tesk	a. [画]粗笔乱涂的,漫涂的
-blotting	9	'blɔtiŋ	[化] 印迹
+blotting	6	'blɔtiŋ	[化] 印迹
 blotto	10	'blɒtәu	a. 烂醉的
 blount	9		n. (Blount)人名；(英)布朗特
 blouse	4	blauz	n. 宽松的上衣
-blouses	10	blaʊziz	n. （妇女穿的）短上衣, 女衬衫( blouse的复数形式 )
+blouses	4	blaʊziz	n. （妇女穿的）短上衣, 女衬衫( blouse的复数形式 )
 blouson	9	'blu:sɔn	甲克衫,松紧带束腰的女衫
 blousy	10	'blajzi	a. 红脸的,蓬乱的,不整洁的
 bloviate	10	'bləʊvɪeɪt	v. 发表冗长演说
@@ -7983,7 +7983,7 @@ blowball	10	'blәubɒ:l	n. 絮球
 blowby	10	'blәjbai	n. 窜漏(指气缸和活塞之间运动时流体的渗漏)	a. 烧除废气防污染装置的
 blowdown	8	'blәudaun	[化] 排料; 泄料; 放空; 排污; 吹除
 blowdowns	10	'bləudaun	n. 排污；放气；排料
-blowed	10	bləʊd	blow的过去式或过去分词
+blowed	2	bləʊd	blow的过去式或过去分词	n. 吹, 打击, 殴打, 花开	v. 吹, 风吹, 吹响, 开花
 blower	6	'blәuә	n. 吹制工, 鼓风机, 吹风机	[化] (鼓;吹;扇;排)风机
 blowfish	8		n. 河豚
 blowfly	10	'blәuflai	n. 丽蝇	[医] 丽蝇类
@@ -7993,16 +7993,16 @@ blowguns	10	'bləʊgʌn	n. 吹箭筒；喷漆的器具
 blowhard	8	'blәuhɑ:d	n. 吹牛大家
 blowhards	10	'bləʊhɑːd	n. 吹牛大家	adj. 吹牛的；唠唠叨叨的
 blowhole	9	'blәuhәul	n. 喷水孔, 通风孔, 通气孔	[机] 气孔
-blowing	8	'blәuiŋ	[机] 吹制
+blowing	2	'blәuiŋ	[机] 吹制
 blowjob	9	'blәudʒɔb	n. 口交
-blowjobs	10	'bləʊdʒɒb	n. 口交
+blowjobs	9	'bləʊdʒɒb	n. 口交
 blowlamp	10	'blәulæmp	n. 喷灯	[机] 喷灯
 blowmobile	10	ˊbloumәbiːl	n. 雪撬
-blown	7	blәun	a. 吹制的, 喘气的, 开着花的	blow的过去分词
+blown	2	blәun	a. 吹制的, 喘气的, 开着花的	blow的过去分词
 blown-up	10	b'ləʊn'ʌp	a. 放大的, 膨胀的
 blowout	7	'blәuaut	n. 爆裂, 喷出	[经] 井喷
 blowpipe	9	'blәupaip	n. 吹气管	[化] 送风支管; 吹管
-blowpipes	10	'bləʊpaɪp	n. [玻璃] 吹管；吹风管
+blowpipes	9	'bləʊpaɪp	n. [玻璃] 吹管；吹风管
 blowse	10	blauz	n. = blowze
 blowsed	10	blauzd	a. 脸色红的
 blowsiest	10	'blauzi	a. blowsy（ 晒黑的；红脸的；蓬乱的；不整洁的）的变形
@@ -8021,21 +8021,21 @@ blt	10	,bi: el 'ti:	abbr. 培根、生菜、番茄三明治（a bacon , lettuce 
 blts	10	,bi: el 'ti:	abbr. 培根、生菜、番茄三明治（a bacon ， lettuce ， and tomato sandwich）
 blu	9		[计] 基本连接单元
 blub	9	blʌb	vi.哭	vt.哭着说出	n. 一阵哭泣
-blubbed	10	blʌbd	v. 哭哭着说出( blub的过去式和过去分词 )
+blubbed	9	blʌbd	v. 哭哭着说出( blub的过去式和过去分词 )
 blubber	7	'blʌbә	n. 鲸脂, 哭泣	v. 又哭又闹
-blubbered	10	ˈblʌbəd	v. 哭诉( blubber的过去式和过去分词 ); 又哭又闹
+blubbered	7	ˈblʌbəd	v. 哭诉( blubber的过去式和过去分词 ); 又哭又闹
 blubberhead	10	'blʌbәhed	[俚]愚笨的人, 笨蛋
-blubbers	10	ˈblʌbəz	n. 鲸脂( blubber的名词复数 ); 鲸油; 啜泣; 哽咽	v. 哭诉( blubber的第三人称单数 ); 又哭又闹
+blubbers	7	ˈblʌbəz	n. 鲸脂( blubber的名词复数 ); 鲸油; 啜泣; 哽咽	v. 哭诉( blubber的第三人称单数 ); 又哭又闹
 blubbery	9	'blʌbәri	a. 鲸脂的, 多鲸脂的
-blubbing	10	blʌbɪŋ	v. 哭哭着说出( blub的现在分词 )
-blubs	10	blʌbz	v. 哭哭着说出( blub的第三人称单数 )
+blubbing	9	blʌbɪŋ	v. 哭哭着说出( blub的现在分词 )	vi.哭	vt.哭着说出	n. 一阵哭泣
+blubs	9	blʌbz	v. 哭哭着说出( blub的第三人称单数 )	vi.哭	vt.哭着说出	n. 一阵哭泣
 blucher	10	'blu:tʃә	n. 布吕歇尔靴(一种半统皮靴)
 bluder	10	'blu:d	n. [苏格兰英语] = blood
 bludgeon	7	'blʌdʒәn	n. 大头棒	[法] 棍, 棍打
-bludgeoned	10	ˈblʌdʒənd	v. 用大头棒打, 重击( bludgeon的过去式和过去分词 )
+bludgeoned	7	ˈblʌdʒənd	v. 用大头棒打, 重击( bludgeon的过去式和过去分词 )
 bludgeoner	10	,blʌdʒə'niə	n. bludgeon的变形
-bludgeoning	10	ˈblʌdʒənɪŋ	v. 用大头棒打, 重击( bludgeon的现在分词 )
-bludgeons	10	ˈblʌdʒənz	v. 用大头棒打, 重击( bludgeon的第三人称单数 )
+bludgeoning	7	ˈblʌdʒənɪŋ	v. 用大头棒打, 重击( bludgeon的现在分词 )
+bludgeons	7	ˈblʌdʒənz	v. 用大头棒打, 重击( bludgeon的第三人称单数 )
 bludger	10	'blʌdʒә(r)	n. <澳俚>游手好闲的人,二流子
 blue	1	blu:	n. 蓝色	a. 蓝色的, 下流的, 忧郁的	vt. 染成蓝色	vi. 变蓝
 blue alert	4		空袭警报,台风警报
@@ -8102,24 +8102,24 @@ blue-tit	10	'blu:,tit	蓝冠山雀
 blueback	10	'blu:,bæk	非英国海军部出版的海图(背面为蓝色的)
 bluebeard	9	'blu:.biәd	n. 蓝胡子(法国民间故事中连续杀害6个妻子的人)
 bluebell	7	'blu:bel	n. 开蓝色铃状花的植物
-bluebells	10	ˈblu:belz	n. 圆叶风铃草( bluebell的复数形式 )
-blueberries	10	b'lu:berɪz	n. 越橘的一种( blueberry的复数形式 )
+bluebells	7	ˈblu:belz	n. 圆叶风铃草( bluebell的复数形式 )
+blueberries	5	b'lu:berɪz	n. 越橘的一种( blueberry的复数形式 )
 blueberry	5	'blu:bәri	n. 乌饭树
 bluebills	10	'bluːbɪl	n. [美国方言]【鸟类】蓝嘴鸭；(尤指)斑背潜鸭；铃凫(= scaup)
 bluebird	7	'blu:bә:d	n. 蓝色鸣鸟(北美产)
-bluebirds	10	ˈblu:bə:dz	n. 北美洲产的蓝知更鸟( bluebird的复数形式 )
+bluebirds	7	ˈblu:bə:dz	n. 北美洲产的蓝知更鸟( bluebird的复数形式 )
 bluebonnet	8	'blu:bɒnit	n. 矢车菊, 蓝色扁平帽, 苏格兰人
 bluebonnets	10	'bluː,bɒnɪt	n. 蓝色的呢绒帽；矢车菊；苏格兰兵
 bluebook	10	'blu:,buk	n. 蓝皮书（美国二手市场设备价格手册）
 bluebottle	9	'blu:.bɒtl	n. 矢车菊, 反叶丽蝇	[医] 丽蝇类
-bluebottles	10	ˈblu:ˌbɔtlz	n. 矢车菊( bluebottle的复数形式 ); <英口>警察; 反吐丽蝇（腹部蓝色）; <澳> 葡萄牙军舰
+bluebottles	9	ˈblu:ˌbɔtlz	n. 矢车菊( bluebottle的复数形式 ); <英口>警察; 反吐丽蝇（腹部蓝色）; <澳> 葡萄牙军舰
 bluebreast	10	'blu:,brest	n. = bluethroat
 bluebutton	10	'blu:,bʌtәn	n. "蓝徽"(指伦敦证券交易所职员)
 bluecap	10	'blu:kæp	n. 【植物】矢车菊(Centaurea cyanus)；【鸟类】青山雀
 bluecaps	10	'blu:kæp	n. 【植物】矢车菊(Centaurea cyanus)；【鸟类】青山雀
 bluecoat	9	'blu:kәut	n. 警察, 士兵
 bluecollar	10	b'lu:kələr	穿蓝领子工装的，体力劳动的
-blued	9	b'lu:d	变蓝的
+blued	1	b'lu:d	变蓝的
 blueeyed	10	b'lu:eɪd	蓝眼睛的
 bluefields	10	'blu:,fi:ldz	n. 布卢菲尔兹（尼加拉瓜塞拉亚省省会）
 bluefin	8	'blu:fin	n. 金枪鱼
@@ -8149,16 +8149,16 @@ bluepencil	10	bluːpensl	v. 以蓝色铅笔删改,编辑
 bluepoint	10	'blu:pɒint	n. 蓝点牡蛎
 blueprint	5	'blu:'print	n. 蓝图, 设计图, (周详的)计划	vt. 制成蓝图, 计划
 blueprint paper	5	ˈblu:ˈprint ˈpeipə	晒图纸，蓝图纸，蓝晒图纸
-blues	8	blu:z	n. 勃鲁斯乐曲, (非正式)伤感的, 伤心的	[医] 忧闷, 沮丧
+blues	1	blu:z	n. 勃鲁斯乐曲, (非正式)伤感的, 伤心的	[医] 忧闷, 沮丧
 blueshift	10	'blu:ʃift	n. 蓝移；蓝移效应
 blueshifted	10	'blu:ʃift	n. 蓝移；蓝移效应
 bluesman	8	'blu:zmәn	n. 演奏(或演唱)勃鲁斯舞曲(或歌曲) 的人
 bluesrock	10	'blu:z,rɔk	布鲁斯摇摆乐(以摇摆音乐为背景的一种黑人伤感音乐)
-bluest	10	bluː	a. 蓝色的, 天蓝色的, 海蓝色的, 蔚蓝(色)的；(皮肤)青黑色的, 青灰色的, 青紫色的；(脸色)发青的, 发灰的	n. 蓝色；天蓝色, 海蓝色, 蔚蓝色；蓝颜料；蓝染料	vt. 把…染成蓝色；使成蓝色；给…用上蓝剂, 用上蓝剂于, 上蓝于：
+bluest	9	bluː	a. 蓝色的, 天蓝色的, 海蓝色的, 蔚蓝(色)的；(皮肤)青黑色的, 青灰色的, 青紫色的；(脸色)发青的, 发灰的	n. 蓝色；天蓝色, 海蓝色, 蔚蓝色；蓝颜料；蓝染料	vt. 把…染成蓝色；使成蓝色；给…用上蓝剂, 用上蓝剂于, 上蓝于：
 bluestem	9	'blu:stem	须芒草属
 bluestocking	9	'blu:stɒkiŋ	n. 女学者, 装做有学问的女人
 bluestockingism	10	'bluːstɒkɪŋɪzəm	n. 女性的卖弄才学(或学问)
-bluestockings	10	'bluːstɒkɪŋ	n. 女学者；装做有学问的女人
+bluestockings	9	'bluːstɒkɪŋ	n. 女学者；装做有学问的女人
 bluestone	9	'blu:stәun	n. 硫酸铜, 胆矾	[化] 胆矾; 蓝灰砂岩
 bluesy	8	'blu:zi	a. 布鲁斯乐的(一种摇摆乐)
 bluet	10	'blu:it	n. 开蓝花的植物, 矢车菊
@@ -8171,12 +8171,12 @@ bluewings	10	'blu:,wiŋ	n. = bluewinged teal
 bluey	9	'blu:i	(=bluish)带蓝色的, [澳]樵夫的包裹
 bluff	5	blʌf	n. 断崖, 绝壁, 吓唬	a. 直率的	v. 吓唬, 欺骗
 bluff it out	5		蒙混过关
-bluffed	10	blʌft	v. 以假象欺骗, 吹牛( bluff的过去式和过去分词 ); 以虚张声势找出或达成
+bluffed	5	blʌft	v. 以假象欺骗, 吹牛( bluff的过去式和过去分词 ); 以虚张声势找出或达成
 bluffest	10	blʌfist	假冒知道,吹牛,绝壁,恫吓,虚张声势,故弄玄虚(最高级)
 bluffly	10	'blʌfli	adv. 率直地, 粗率地
 bluffness	10	'blʌfnis	n. 直峭, 率直, 坦率
-bluffs	10	blʌfs	n. 恐吓( bluff的名词复数 ); 悬崖; 峭壁	v. 以假象欺骗, 吹牛( bluff的第三人称单数 ); 以虚张声势找出或达成
-bluing	9	'bluiŋ	n. 蓝色漂白剂	[化] 发蓝; 发蓝处理; 烧蓝
+bluffs	5	blʌfs	n. 恐吓( bluff的名词复数 ); 悬崖; 峭壁	v. 以假象欺骗, 吹牛( bluff的第三人称单数 ); 以虚张声势找出或达成
+bluing	1	'bluiŋ	n. 蓝色漂白剂	[化] 发蓝; 发蓝处理; 烧蓝
 bluish	7	'bluiʃ	a. 带蓝色的
 bluish-purple	10	ˈblu:ɪʃ ˈpə:pl	a. 带蓝色的紫色
 bluishness	10	b'lu:ɪʃnəs	发绀病
@@ -8186,46 +8186,46 @@ blums	10	blu:m	n. 布卢姆
 blundell	8		n. (Blundell)人名；(英、法)布伦德尔；(意)布伦代尔
 blunder	6	'blʌndә	n. 大错, 大失策	vi. 失策, 跌跌撞撞地走, 犯错	vt. 做错
 blunderbuss	9	'blʌndәbʌs	n. 老式的大口径短枪, 蠢才
-blundered	10	ˈblʌndəd	v. 犯错误( blunder的过去式和过去分词 ); 踉踉跄跄地走
+blundered	6	ˈblʌndəd	v. 犯错误( blunder的过去式和过去分词 ); 踉踉跄跄地走
 blunderer	10	'blʌndәrә	n. 轻率粗心的人
-blundering	9	'blʌndәriŋ	a. 粗笨的, 易犯错的
+blundering	6	'blʌndәriŋ	a. 粗笨的, 易犯错的
 blunderingly	10	b'lʌndərɪŋlɪ	adv. 浮躁地, 粗笨地
-blunders	10	ˈblʌndəz	n. （因无知、粗心等造成）的错误( blunder的名词复数 )	v. 犯错误( blunder的第三人称单数 ); 踉踉跄跄地走
+blunders	6	ˈblʌndəz	n. （因无知、粗心等造成）的错误( blunder的名词复数 )	v. 犯错误( blunder的第三人称单数 ); 踉踉跄跄地走
 blunge	10	blʌndʒ	vt. 掺水拌
 blunt	5	blʌnt	a. 钝的, 坦率的, 麻痹的
 blunt trauma	5	blʌnt ˈtraʊmə	钝伤
-blunted	8	blʌntid	v. 把…弄钝, 减弱( blunt的过去式和过去分词 )
-blunter	10	blʌntə	a. 率直的( blunt的比较级 ); 直言不讳的; 钝的; 生硬的
-blunting	10	blʌntɪŋ	v. 把…弄钝, 减弱( blunt的现在分词 )
+blunted	5	blʌntid	v. 把…弄钝, 减弱( blunt的过去式和过去分词 )
+blunter	5	blʌntə	a. 率直的( blunt的比较级 ); 直言不讳的; 钝的; 生硬的
+blunting	5	blʌntɪŋ	v. 把…弄钝, 减弱( blunt的现在分词 )
 bluntly	6	'blʌntli	adv. 坦率地, 率直地
 bluntness	8	'blʌntnis	n. 钝, 率直, 迟钝
-blunts	10	blʌnts	v. 把…弄钝, 减弱( blunt的第三人称单数 )
+blunts	5	blʌnts	v. 把…弄钝, 减弱( blunt的第三人称单数 )
 bluppy	10	'blʌpi	n. 黑人"雅皮士",城市职业界黑人
 blur	4	blә:	vt. 使模糊, 弄脏	vi. 弄脏, 模糊
 blurb	7	blә:b	n. 推荐广告	vt. 推荐吹捧
 blurble	10	'blә:bl	大肆吹捧[夸奖]
-blurred	7	'blә:rid. blә:d	a. 模糊不清的；被弄污的
+blurred	4	'blә:rid. blә:d	a. 模糊不清的；被弄污的
 blurriness	9		n. 模糊强度
-blurring	7	'blә:riŋ	[计] 模糊, 混乱, 斑点多
+blurring	4	'blә:riŋ	[计] 模糊, 混乱, 斑点多
 blurry	6	'blә:ri	a. 模糊的, 不清楚的, 污脏的
-blurs	10	blə:z	n. 模糊( blur的名词复数 ); 模糊之物; （移动的）模糊形状; 模糊的记忆	v. （使）变模糊( blur的第三人称单数 ); （使）难以区分
+blurs	4	blə:z	n. 模糊( blur的名词复数 ); 模糊之物; （移动的）模糊形状; 模糊的记忆	v. （使）变模糊( blur的第三人称单数 ); （使）难以区分
 blurt	5	blә:t	vt. 冲口说出, 脱口说出
-blurted	10	blə:tid	v. 突然说出, 脱口而出( blurt的过去式和过去分词 )
-blurting	10	blə:tɪŋ	v. 突然说出, 脱口而出( blurt的现在分词 )
-blurts	10	blə:ts	v. 突然说出, 脱口而出( blurt的第三人称单数 )
+blurted	5	blə:tid	v. 突然说出, 脱口而出( blurt的过去式和过去分词 )
+blurting	5	blə:tɪŋ	v. 突然说出, 脱口而出( blurt的现在分词 )
+blurts	5	blə:ts	v. 突然说出, 脱口而出( blurt的第三人称单数 )
 blush	5	blʌʃ	vi. 脸红, 羞愧	vt. 弄成红色	n. 脸红
-blushed	10	blʌʃt	v. 脸红( blush的过去式和过去分词 )
+blushed	5	blʌʃt	v. 脸红( blush的过去式和过去分词 )	vi. 脸红, 羞愧	vt. 弄成红色	n. 脸红
 blusher	8	'blʌʃә	脸红的人,使脸色红润的化妆品
-blushes	10	blʌʃiz	n. 脸红的人( blush的名词复数 )	v. 脸红( blush的第三人称单数 )
-blushing	8	'blʌʃiŋ	a. 脸红的, 羞愧的	[化] 发白; 涂料发白现象
+blushes	5	blʌʃiz	n. 脸红的人( blush的名词复数 )	v. 脸红( blush的第三人称单数 )
+blushing	5	'blʌʃiŋ	a. 脸红的, 羞愧的	[化] 发白; 涂料发白现象
 blushingly	10	'blʌʃiŋli	adv. 红着脸地, 羞愧地
 blushless	10	'blʌʃlis	a. 不羞愧；无耻的
 blushy	10	b'lʌʃɪ	a. 害羞的
 bluster	7	'blʌstә	vt. 风狂吹, 咆哮, 汹涌	vi. 咆哮着说出, 恐吓	n. 狂风声, 巨浪声, 夸口, 大话
-blustered	10	ˈblʌstəd	v. 外强中干的威吓( bluster的过去式和过去分词 ); 咆哮; （风）呼啸; 狂吹
-blustering	9	'blʌstiŋ	a. 狂风大作的, 狂暴的
+blustered	7	ˈblʌstəd	v. 外强中干的威吓( bluster的过去式和过去分词 ); 咆哮; （风）呼啸; 狂吹
+blustering	7	'blʌstiŋ	a. 狂风大作的, 狂暴的
 blusterous	10	'blʌstәrәs	a. 狂吹的, 叫嚷的, 咆哮的
-blusters	10	ˈblʌstəz	n. 大声的威吓( bluster的名词复数 ); 狂风声, 巨浪声	v. 外强中干的威吓( bluster的第三人称单数 ); 咆哮; （风）呼啸; 狂吹
+blusters	7	ˈblʌstəz	n. 大声的威吓( bluster的名词复数 ); 狂风声, 巨浪声	v. 外强中干的威吓( bluster的第三人称单数 ); 咆哮; （风）呼啸; 狂吹
 blustery	7	'blʌstәri	a. (天气)恶劣的, 狂风暴雨的, 风大的
 blut	10	blʌt	n. （德语）血液（等于blood）
 blutwurst	10	'blʌtv\\\\:st	<德> n.血香肠,黑香肠
@@ -8269,41 +8269,41 @@ board of education	1	bɔ:d ɔv ˌedju:ˈkeiʃən	n. 学校董事会
 board out	1		在外面用膳
 board rule	1	bɔ:d ru:l	板尺，板英尺
 board up	1	bɔ:d ʌp	用木板封住, 用木板隔断
-boarded	8		vbl. 搭乘
+boarded	1		vbl. 搭乘
 boarder	7	'bɒ:dә	n. 寄膳者, 寄膳宿者
-boarders	10	'bɔ:dəz	n. 寄宿生( boarder的复数形式 ); 寄宿者; 登船（或飞机等）的人; 被派强登敌船者
-boarding	5	'bɒ:diŋ	n. 木板	[机] 起纹
-boarding school	5		寄宿学校
+boarders	7	'bɔ:dəz	n. 寄宿生( boarder的复数形式 ); 寄宿者; 登船（或飞机等）的人; 被派强登敌船者
+boarding	1	'bɒ:diŋ	n. 木板	[机] 起纹
+boarding school	1		寄宿学校
 boardinghouse	7	'bɔ:diŋhajs	n. 寄宿处
-boardings	10	'bɔ:dɪŋz	验船条款
+boardings	1	'bɔ:dɪŋz	验船条款
 boardman	8	'bɔ:dmən	n. 搞布景的人	n. (Boardman)人名；(英)博德曼
 boardroom	6	'bɒ:drum	n. 会议室, 证券交换场所
-boardrooms	10	ˈbɔ:dru:mz	n. 会议室, 交换场所( boardroom的复数形式 )
+boardrooms	6	ˈbɔ:dru:mz	n. 会议室, 交换场所( boardroom的复数形式 )
 boardsailing	10	ˈbɔ:dseɪlɪŋ	风帆冲浪运动; 帆板运动
 boardwalk	6	'bɒ:dwɒ:k	n. 木板路, 木板铺成的散步道
-boardwalks	10	'bɔ:dwɔ:ks	n. （常在海滨）用木板铺成的小道( boardwalk的复数形式 )
+boardwalks	6	'bɔ:dwɔ:ks	n. （常在海滨）用木板铺成的小道( boardwalk的复数形式 )
 boardy	10	'bɔ:di	粗硬织物, 僵硬的, 发紧的
 boarhound	10	'bɒ:haund	n. 用以猎野猪的大猎狗
 boarish	10	'bɔ:riʃ	a. 似野猪的, 残忍的
-boars	10	bɔ:z	n. （未阉的）公猪, 野猪( boar的复数形式 )
+boars	5	bɔ:z	n. （未阉的）公猪, 野猪( boar的复数形式 )
 boarwood	10	'bɔ:,wud	小球森佛尼亚
 boast	4	bәust	n. 吹牛	vi. 吹牛, 自夸	vt. 夸口说, 自恃有
 boast about	4		自夸
 boast of	4		吹嘘;引以自豪地拥有
-boasted	10	bəustid	v. 有（引以为荣的事物）( boast的过去式和过去分词 ); 扬言
+boasted	4	bəustid	v. 有（引以为荣的事物）( boast的过去式和过去分词 ); 扬言
 boaster	10	'bәustә	n. 自夸的人
 boastful	8	'bәustful	a. 自夸的, 自负的, 喜夸耀的
 boastfully	9	'bəʊstfəlɪ	adv. 自夸地
 boastfulness	10	ˊboustfulnis	n. 自负;夸大
-boasting	8		v. 吹嘘, 夸耀（boast的ing形式）
-boasts	10	bəusts	v. 有（引以为荣的事物）( boast的第三人称单数 ); 扬言
+boasting	4		v. 吹嘘, 夸耀（boast的ing形式）
+boasts	4	bəusts	v. 有（引以为荣的事物）( boast的第三人称单数 ); 扬言
 boat	2	bәut	n. 船	vi. 乘船	vt. 以船运
 boat deck	3	bəut dek	n. 救生艇甲板; 船板
 boat drill	4		船上的救生演习
 boat hook	3	bəut huk	（船）钩头篙
 boat people	2	bəut ˈpi:pl	n. 船民, 乘船外逃的难民
 boat race	2		赛船
-boat racing	5		划船比赛
+boat racing	2		划船比赛
 boat shoe	2		船用鞋；划船鞋
 boat train	2		配合船班次载运船客的火车
 boat-billed	10	'bəutbild	heron = boatbill
@@ -8314,28 +8314,28 @@ boatable	10	'bәjtәbl	a. 可通行小船的
 boatbill	10	'bәjtbil	n. 苍鹭的一种
 boatbuilder	10	bəʊtb'ju:ldə	n. 造船者；造船厂
 boatbuilding	10	bəʊtb'ju:ldɪŋ	n. 造船术；造船业
-boated	10	bəʊt	n. 小船；轮船	vi. 划船
+boated	2	bəʊt	n. 小船；轮船	vi. 划船
 boatel	10	bәu'tel	n. 汽艇游客旅馆
 boater	6	'bәutә	n. 船工, 硬草帽
-boaters	10	ˈbəutəz	n. 乘船者, 硬草帽( boater的复数形式 )
+boaters	6	ˈbəutəz	n. 乘船者, 硬草帽( boater的复数形式 )
 boatful	10	'bəutful	n. 一船所载的量
 boatfuls	10	'bəutful	n. 一船所载的量
 boatheader	10	'bәut,hedә	船老大(特指站在捕鲸艇尾 部无座板的空位上操纵舵桨并兼 管刺戳被击中的鲸鱼的高级船员)
 boathook	10	'bәuthuk	n. 一端有钩的撑篙
 boathouse	8	'bәuthaus	n. 船库, 艇库
-boathouses	10	ˈbəʊtˌhaʊsiz	n. 船库( boathouse的复数形式 )
+boathouses	8	ˈbəʊtˌhaʊsiz	n. 船库( boathouse的复数形式 )	n. 船库, 艇库
 boatie	10	'bəuti	n. [澳大利亚、新西兰口语]赛艇迷；划船迷
-boating	6	'bәutiŋ	n. 划船
+boating	2	'bәutiŋ	n. 划船
 boatlift	9	'bəʊtlɪft	偷运
 boatload	8	'bәutlәud	n. 船的载货量, 一条船的货物
 boatman	7	'bәutmәn	n. 出租船者, 船夫
 boatmanship	10	'bəʊtmənʃɪp	n. 操船技术; 船艺
-boatmen	8	'bəʊtmən	n. 船夫( boatman的名词复数 )
+boatmen	7	'bəʊtmən	n. 船夫( boatman的名词复数 )
 boatnik	10	'bәutnik	[口]水上人家, 船户
 boatrace	10	'bәutreis	n. 赛舟
 boatsman	10	'bəutsmən	n. 船工, 船夫, 船员
 boatswain	8	'bәutswein	n. 水手长
-boatswains	10	ˈbəutsweinz	n. 水手长( boatswain的复数形式 )
+boatswains	8	ˈbəutsweinz	n. 水手长( boatswain的复数形式 )	n. 水手长
 boatwright	10	'bəut,rait	n. 造木船的匠人	n. (Boatwright)人名；(英)博特赖特
 boatwrights	10	'bəut,rait	n. 造木船的匠人	n. (Boatwright)人名；(英)博特赖特
 boatyard	8	'bәut.jɑ:d	n. 船坞；造船厂
@@ -8347,24 +8347,24 @@ bob-sleigh	10	'bɒbsl'eɪ	n. 雪橇
 bobachee	10	'bɔbәtʃi:	n. <印英>男厨师
 bobak	10	'bəubæk	n. = bobac(k)
 bobatorium	10	bɔbә'tɔ:riәm	[美](=barber's shop)专剪短发型的理发店
-bobbed	9	bɒbd	a. 剪短的
+bobbed	3	bɒbd	a. 剪短的
 bobber	8	'bɒbә	n. 浮子
 bobbers	10	'bɒbə	n. 浮子；钓鱼用的浮标	n. (Bobber)人名；(英)鲍伯
 bobbery	10	'bɒbәri	n. 大骚乱, 骚动
 bobbie	6	'bɔbi	n. 博比（女子名, 等于Barbara, Roberta）；博比（男子名, 等于Bob）
-bobbies	10	ˈbɔbiz	n. <英俚>警察( bobby的复数形式 )
+bobbies	4	ˈbɔbiz	n. <英俚>警察( bobby的复数形式 )	n. 警察
 bobbin	7	'bɒbin	n. 线轴, 缠线板, 缠线管	[电] 卷线轴
 bobbiner	10	'bɔbinә	粗纱机
 bobbinet	10	bɒbi'net	n. 六角网眼纱
-bobbing	8	'bɔbiŋ	[电] 标记干扰性移动
+bobbing	3	'bɔbiŋ	[电] 标记干扰性移动
 bobbinite	10	'bɔbinait	(矿山用)筒管[硫胺]炸药
-bobbins	10	ˈbɔbinz	n. 线轴, 绕线筒( bobbin的复数形式 )
+bobbins	7	ˈbɔbinz	n. 线轴, 绕线筒( bobbin的复数形式 )
 bobbish	10	'bɒbiʃ	a. 高兴的, 快活的, 活泼的
 bobble	8	'bɔbl	n. 在篮圈上跳动, 漏接, 漏踢, 失误
-bobbled	10	ˈbɔbld	v. 漏接, 弄坏( bobble的过去式和过去分词 )
+bobbled	8	ˈbɔbld	v. 漏接, 弄坏( bobble的过去式和过去分词 )
 bobblehead	8		摇头娃娃
-bobbles	10	ˈbɔblz	n. 轻摇, 失误( bobble的名词复数 )	v. 漏接, 弄坏( bobble的第三人称单数 )
-bobbling	10	ˈbɔblɪŋ	v. 漏接, 弄坏( bobble的现在分词 )
+bobbles	8	ˈbɔblz	n. 轻摇, 失误( bobble的名词复数 )	v. 漏接, 弄坏( bobble的第三人称单数 )
+bobbling	8	ˈbɔblɪŋ	v. 漏接, 弄坏( bobble的现在分词 )	n. 在篮圈上跳动, 漏接, 漏踢, 失误
 bobbly	10	'bɔbli	a. <口>跳动的, 不平的, 圆块状的
 bobby	4	'bɒbi	n. 警察
 bobby moore	4		n. 博比·摩尔
@@ -8420,12 +8420,12 @@ boddhisattva	10	,bәjdi'sʌtvә	n. 菩萨
 boddington	9		n. (Boddington)人名；(英)博丁顿
 boddy	8		n. (Boddy)人名；(英、法)博迪
 bode	6	bәud	v. 预示	bide的过去式
-boded	10	bəʊdid	v. 预示, 预告, 预言( bode的过去式和过去分词 ); 等待
+boded	6	bəʊdid	v. 预示, 预告, 预言( bode的过去式和过去分词 ); 等待
 bodeful	10	'bәudful	a. 预兆的, 不祥的
 bodega	8	bәu'di:^ә	n. 酒窖, 酒店
 bodement	10	'bәudmәnt	n. 预兆
 boden	9		n. 博登（人名, 地名）	n. （德语）地面
-bodes	10	bəʊdz	v. 预示, 预告, 预言( bode的第三人称单数 ); 等待
+bodes	6	bəʊdz	v. 预示, 预告, 预言( bode的第三人称单数 ); 等待
 bodge	9	bɒdʒ	v. 修补
 bodger	10	bɔdʒə	撬杆
 bodgie	10	'bɔdʒi	n. <澳新>无赖青年
@@ -8435,8 +8435,8 @@ bodhisattva	9	.bәudi'sʌtvә	n. 菩萨
 bodhisattvas	10	,bɒdɪ'sɑːtvə	n. 菩萨
 bodhran	10	'bɔðræn	n. 宝思兰鼓(爱尔兰的一种山羊皮鼓)
 bodice	7	'bɒdis	n. 女服的紧身上衣
-bodiced	10	'bɒdɪs	n. 【纺织业】；女连衣裙的上身
-bodices	10	ˈbɔdɪsiz	n. 妇女连衣裙的上身, 妇女紧身马甲, 妇女紧身胸衣( bodice的复数形式 )
+bodiced	7	'bɒdɪs	n. 【纺织业】；女连衣裙的上身
+bodices	7	ˈbɔdɪsiz	n. 妇女连衣裙的上身, 妇女紧身马甲, 妇女紧身胸衣( bodice的复数形式 )
 bodie	6		n. (Bodie)人名；(英)博迪	博迪（英格兰人姓氏）	Body的变体
 bodied	9	'bɔdid	a. 有形的；有躯体的
 bodik	10	'bɔdik	马来米酒
@@ -8446,7 +8446,7 @@ bodily fluid	4		体液
 bodily function	4	ˈbɔdli: ˈfʌŋkʃən	n. 人体生理功能；（尤指）人体排泄功能
 bodin	8		博丁（人名）
 bodiness	10	'bɔdinis	加重, 加厚, 增稠
-boding	8	'bәudiŋ	a. 凶兆的, 预兆的	n. 凶兆, 前兆, 预感
+boding	6	'bәudiŋ	a. 凶兆的, 预兆的	n. 凶兆, 前兆, 预感
 bodkin	10	'bɒdkin	n. 大眼粗针, 锥子
 bodkins	10	'bɒdkɪn	n. 锥子, 刺针；长发夹；大眼粗针	n. (Bodkin)人名；(英、意)博德金
 bodleian	8	bɔd'li:әn	n. 牛津大学图书馆	a. 牛津大学图书馆的
@@ -8454,7 +8454,7 @@ bodley	9	'bɔdli	n. <口>=Bodleian
 bodmin	8	'bɔdmin	博德明[英国苏格兰西南部城市](康沃尔郡和锡利群岛的首府)
 bodo	8		[医] 波陀虫属, 胞滴虫属
 bodock	10	'bəudɔk	n. [美国英语]【植物】桑橙 (= Osage orange)[亦作 bodark]
-bods	10	bɔdz	n. 人( bod的复数形式 )
+bods	7	bɔdz	n. 人( bod的复数形式 )	[化] 生化需氧量
 body	1	'bɒdi	n. 身体, 人, 尸体, 主要部分, 团体	vt. 赋以形体	[计] 体
 body and soul	2	ˈbɔdi ænd səul	全心全意
 body armour	4	ˈbɔdi ˈɑ:mə	n. （军人、警察等穿的）防弹衣, 防护服
@@ -8475,7 +8475,7 @@ body search	2	ˈbɔdi sə:tʃ	n. 搜身
 body servant	2		贴身侍女
 body shirt	2	ˈbɔdi ʃə:t	n. 紧身衬衫
 body shop	1	ˈbɔdi ʃɔp	n. 车身修理厂
-body stocking	4	ˈbɔdi ˈstɔkiŋ	n. 上下相连的紧身衣裤
+body stocking	1	ˈbɔdi ˈstɔkiŋ	n. 上下相连的紧身衣裤
 body structure	1		车身结构
 body suit	2		女式紧身衣裤
 body wall	1	ˈbɔdi wɔ:l	体壁
@@ -8491,8 +8491,8 @@ bodybuilding	7		n. 健美
 bodycheck	10	'bɔdi,tʃek	[冰球]	vt. 用身体阻截(对方带冰球者)	vi. 用身体挤人(或贴人)
 bodychecks	10	'bɔdi,tʃek	【冰球】	vt. 用身体阻截(对方带冰球者)	vi. 用身体挤人(或贴人)
 bodyguard	5	'bɒdigɑ:d	n. 保镖, 护卫
-bodyguards	10	ˈbɔdi:ˌgɑ:dz	n. 保镖, 卫士, 警卫员( bodyguard的复数形式 )
-bodying	10	'bɔdiiŋ	加厚, 加重
+bodyguards	5	ˈbɔdi:ˌgɑ:dz	n. 保镖, 卫士, 警卫员( bodyguard的复数形式 )
+bodying	1	'bɔdiiŋ	加厚, 加重
 bodyless	10	'bɒdɪlɪs	a. = bodiless
 bodys	10	'bɒdɪ	n. 【动物学、解剖学】；(人、动物的)身体、躯体 b(人、动物的)躯干，主体(除头、肢、尾外)	vt. 赋…以形体，赋…以物质形式；使具体化(通常与forth连用)：；体现，象征(通常与forth连用)：	adj. 肉体(上)的；身体(方面)的
 bodyshell	9	'bɔdiʃel	n. (汽车的)车身外壳,车架
@@ -8513,7 +8513,7 @@ boetwoodite	10	'bu:twu,dait	水羟硅钾铀矿
 boeuf	9	bəuf	n. （法语）牛肉；牛（丑）	n. (Boeuf)人名；(法)伯夫
 boff	10	bɒf	n. 高声大笑, 为博取大笑的台词, 卖座的戏
 boffin	7	'bɒfin	n. 研究员, 科学工作者
-boffins	10	ˈbɔfinz	n. <英俚>研究员, 科学工作者, 技术专家( boffin的复数形式 )
+boffins	7	ˈbɔfinz	n. <英俚>研究员, 科学工作者, 技术专家( boffin的复数形式 )
 boffo	8	'bɔfәu	a. 受欢迎的, 极成功的
 boffola	10	bә'fәulә	n. 高声笑, 博取笑声的台词, 卖座的戏
 bofors	9	'bәufɔ:z	n. 博福斯式高射炮
@@ -8529,28 +8529,28 @@ bogenfahren	10	'bәu^әnfɑ:rәn	[德](滑雪)制动 滑降
 bogey	6	'bәugi	n. 妖怪, 可怕的人(物)	[电] 标准
 bogey-man	10	'bəʊgɪmæn	n. 可怕的人或物；妖怪（等于bogyman）
 bogeyman	8	'bәj^imæn	n. 可怕(或可憎)的人或物,妖怪,精灵
-bogeys	10	ˈbəuɡiz	n. 妖怪, 可怕的人（物）( bogey的复数形式 )	v. 妖怪, 可怕的人（物）( bogey的第三人称单数 )
+bogeys	6	ˈbəuɡiz	n. 妖怪, 可怕的人（物）( bogey的复数形式 )	v. 妖怪, 可怕的人（物）( bogey的第三人称单数 )
 boggard	10	'bɔɡəd	n. [英国方言] = bogle
 boggart	10	'bɒɡət	n. 幻形怪
 bogged down	1		a. 深陷泥沼的；停滞不前的
 boggier	10	'bɔɡi	a. 沼泽的, 泥沼的；多沼泽的
 boggiest	10	'bɔɡi	a. 沼泽的, 泥沼的；多沼泽的
 bogginess	10	ˊbɒginis	n. 多沼泽;沼泽
-bogging	10	'bɔ^iŋ	陷入, 沉入
+bogging	5	'bɔ^iŋ	陷入, 沉入
 boggle	7	'bɒgl	vi. 犹豫, 踌躇, 吃惊, 搪塞	vt. 搞坏	n. 犹豫, 吃惊
-boggled	10	ˈbɔgəld	v. 迟疑( boggle的过去式和过去分词 ); 退缩; 躲闪; 犹豫
+boggled	7	ˈbɔgəld	v. 迟疑( boggle的过去式和过去分词 ); 退缩; 躲闪; 犹豫
 boggler	10	'bɔɡlə	n. 怀疑者; 畏缩不前的人; 令人惊奇的事物
-boggles	10	ˈbɔgəlz	v. 迟疑( boggle的第三人称单数 ); 退缩; 躲闪; 犹豫
-boggling	10	ˈbɔgəlɪŋ	v. 迟疑( boggle的现在分词 ); 退缩; 躲闪; 犹豫
+boggles	7	ˈbɔgəlz	v. 迟疑( boggle的第三人称单数 ); 退缩; 躲闪; 犹豫
+boggling	7	ˈbɔgəlɪŋ	v. 迟疑( boggle的现在分词 ); 退缩; 躲闪; 犹豫
 boggy	7	'bɒgi	a. 似沼泽的
 bogie	8	'bәugi	n. 妖怪, 可怕的人(物)	[机] 转向架
-bogies	10	'bəʊɡɪz	n. 妖怪, 可怕的人（物）( bogie的名词复数 ); 妖怪, 可怕的人（物）( bogy的名词复数 )
+bogies	8	'bəʊɡɪz	n. 妖怪, 可怕的人（物）( bogie的名词复数 ); 妖怪, 可怕的人（物）( bogy的名词复数 )
 bogland	10	'bɔɡ,lænd	n. 沼泽地；[贬义]爱尔兰的别名
 boglands	10	'bɔɡ,lænd	n. 沼泽地；[贬义]爱尔兰的别名
 bogle	9	'bәugl	n. 妖怪, 可怕的人(物)
 bogler	10	'bəuɡl	n. 鬼怪，恶鬼，妖魔，妖怪，幽灵；☉用以吓唬人的东西
 bogota	8		n. 波哥大（哥伦比亚首都）
-bogs	10	bɔɡz	n. 沼泽, 泥塘( bog的名词复数 ); 厕所	v. （使）陷入泥沼, （使）陷入困境( bog的第三人称单数 ); 妨碍, 阻碍
+bogs	5	bɔɡz	n. 沼泽, 泥塘( bog的名词复数 ); 厕所	v. （使）陷入泥沼, （使）陷入困境( bog的第三人称单数 ); 妨碍, 阻碍
 bogues	10	'bəuɡ	鲍格（男子名）
 bogus	6	'bәugәs	a. 假的, 伪造的	[经] 伪的, 伪造的
 bogwood	8	'bɔ^wjd	n. 埋设在地底下的木材
@@ -8561,7 +8561,7 @@ bohea	10	bәu'hi:	n. 武夷红茶
 bohemia	7	bәu'hi:mjә	n. 波希米亚
 bohemian	6	bәu'hi:mjәn	n. 波希米亚人, 波希米亚语, 放浪者	a. 波希米亚人的, 放浪的, 波希米亚语的
 bohemianism	9	bәj'hi:mjәnizәm	n. 玩世不恭之作风或思想
-bohemians	10	bəuˈhi:mjənz	n. 放荡不羁的文化人( bohemian的复数形式 )
+bohemians	6	bəuˈhi:mjənz	n. 放荡不羁的文化人( bohemian的复数形式 )
 bohr	8	'bәuә	n. 玻尔
 bohrium	10	'bɔriәm	(=nielsbohrium)苏联对105 号元素的命名
 bohunk	10	'bәuhʌŋk	n. 从东欧来的低层工人
@@ -8574,21 +8574,21 @@ boil down to	4		归结为
 boil the pot	4		维持生计,煳口,混饭吃
 boil up	4		(麻烦)到了一触即发的地步
 boilable	10	'bɔiləbl	a. (食物)宜于烹煮的, 适宜于煮食的；(塑料食品袋)可连袋里食品同煮的
-boiled	5	bɔild	a. 煮沸的, (非正式)喝醉的, 烧滚的
+boiled	4	bɔild	a. 煮沸的, (非正式)喝醉的, 烧滚的
 boiled-down	10	bɔɪld daun	adj. 归结的，精简的，凝聚的
 boiler	4	'bɒilә	n. 煮器, 汽锅, 锅炉	[化] 锅炉
 boiler suit	4		连衫裤工作服
 boilermaker	8	ˈbɔɪləmeɪkə(r)	锅炉制造[装配、修理]工
 boilerplate	8	'bɔilәpleit	n. 样板文件
-boilers	10	'bɔɪləz	n. 锅炉, 烧水器, 水壶( boiler的复数形式 )
+boilers	4	'bɔɪləz	n. 锅炉, 烧水器, 水壶( boiler的复数形式 )
 boilery	10	'bɔɪlərɪ	煮物器[处]
-boiling	5	'bɒiliŋ	a. 沸腾的, 激昂的	adv. 沸腾
-boiling hot	5	ˈbɔɪlɪŋ hɔt	滚烫
-boiling water reactor	5	ˈbɔɪlɪŋ ˈwɔ:tə ri:ˈæktə	沸水堆
+boiling	4	'bɒiliŋ	a. 沸腾的, 激昂的	adv. 沸腾
+boiling hot	4	ˈbɔɪlɪŋ hɔt	滚烫
+boiling water reactor	4	ˈbɔɪlɪŋ ˈwɔ:tə ri:ˈæktə	沸水堆
 boilover	10	'bɔil,әjvә(r)	n. <澳>(赛马等体育比赛中)爆冷门的结果
-boils	10	bɔilz	v. （使）沸腾, 开( boil的第三人称单数 ); 用开水煮, 在沸水中煮; 怒火中烧, 异常气愤
+boils	4	bɔilz	v. （使）沸腾, 开( boil的第三人称单数 ); 用开水煮, 在沸水中煮; 怒火中烧, 异常气愤
 boina	10	'bәjinɑ:	n. (西班牙北部地区的)扁平帽
-boing	10	'bәuiŋ	int. 啵嘤（弹簧突然弹开或振动时所发出的声音）
+boing	8	'bәuiŋ	int. 啵嘤（弹簧突然弹开或振动时所发出的声音）
 boink	10	'bɔɪŋk	vt. 性交	vi. 行房事
 bois	8	bwɑ:	n. 木香, 本香
 boise	10	'bɔisi	n. 博伊西（美国爱达荷州首府）
@@ -8612,17 +8612,17 @@ bolan	9	bәj'lɑ:n	Pass 波伦山口[巴基斯坦西部](自古就是中亚、 �
 boland	9		n. (Boland)人名；(英、法、德、西)博兰
 bolar	10	'bәulә	a. 泥土的,粘土的
 bolarious	10	bәu'leәriәs	暗红色的, 砖红色的
-bolas	10	'bəʊləs	n. 流星锤, 套牛绳( bola的名词复数 )
+bolas	9	'bəʊləs	n. 流星锤, 套牛绳( bola的名词复数 )
 bold	3	bәuld	a. 大胆的	n. 粗体	[计] 粗体
 bold face	3	bəuld feis	黑体，粗体
 boldface	8	'bәuldfeis	n. 黑体字, 粗体铅字
-boldfaced	10	'bәuldfeist	a. 厚颜的, 冒失的, 粗体的
+boldfaced	8	'bәuldfeist	a. 厚颜的, 冒失的, 粗体的
 boldly	5	'bәuldli	adv. 大胆地, 显眼地
 boldness	7	'boәldlinis	n. 大胆, 勇敢, 冒失	[计] 醒目程度; 鲜明度
 bole	8	bәul	n. 树干	[医] 胶灰粘土
 bolection	10	bәu'lekʃәn	n. 凸嵌线
 bolero	7	bә'lerәu	n. 波列罗舞, 波列罗舞曲, 女用短上衣
-boleros	10	bəˈlɛərəuz	n. 波列罗舞( bolero的复数形式 ); 波蕾若外套
+boleros	7	bəˈlɛərəuz	n. 波列罗舞( bolero的复数形式 ); 波蕾若外套
 bolete	10	'bәulit	牛肝菌
 boleyn	8	'bulin	,Anne[An]博林(即 Anne Boleyn)
 bolger	8		博尔杰（人名）	包尔哲（人名）
@@ -8640,11 +8640,11 @@ bolix	10	'bɔliks	vt. 搞乱, 弄糟	n. 乱糟糟的一团
 boll	8	bәul	n. 圆荚
 bollandists	10	'bɔləndist	n. (比利时天主教耶稣会)博兰德会成员(从事编印《圣徒行传》)
 bollard	7	'bɒlәd	n. 系船柱
-bollards	10	ˈbɔlɑ:dz	n. （行人安全岛的）短柱, 护柱( bollard的复数形式 ); （船上或码头上的）系船柱
+bollards	7	ˈbɔlɑ:dz	n. （行人安全岛的）短柱, 护柱( bollard的复数形式 ); （船上或码头上的）系船柱
 bollinger	9		n. (Bollinger)人名；(英)博林杰；(德)博林格
 bollo	10	'bɔlәu	豌豆粉油煎饼
 bollock	6	'bɒlək	vt. 臭骂
-bollocks	10	'bɔlәks	胡说
+bollocks	6	'bɔlәks	胡说
 bollworm	9	'bәulwә:m	n. 棉红铃虫, 螟蛉虫
 bolo	8	'bәulәu	n. 大砍刀
 bologna	7	bә'lәunjә	n. 一种大腊肠
@@ -8656,7 +8656,7 @@ bolometric	10	,bəulə'metrik	a. 测辐射热的
 boloney	10	bә'lәuni	n. 废话, 瞎扯
 bols	10	bɔlz	a. 裸体的
 bolshevik	6	'bɒlʃivik	n. 布尔什维克, 激进分子
-bolsheviks	10	ˈbɔlʃiviks	n. 布尔什维克( Bolshevik的复数形式 )
+bolsheviks	6	ˈbɔlʃiviks	n. 布尔什维克( Bolshevik的复数形式 )
 bolshevise	10	'bɔlʃi,vaiz	vt., vi. [主英国英语] =Bolshevize
 bolshevism	8	'bɒlʃivizm	n. 布尔什维克主义, 激进论
 bolshie	9	ˈbɒlʃi	a. 不合作的, 左翼的
@@ -8664,8 +8664,8 @@ bolshy	10	'bɔlʃi	a. 与现行社会秩序格格不入的, 不愿合作的
 bolsover	8	'bɔlsәvә	博尔索弗(姓氏)
 bolster	4	'bәulstә	n. 支持, 长枕	vt. 支持, 支撑
 bolster up	4	ˈbəʊlstə ʌp	支持, 支撑, 巩固; 撑腰
-bolstered	10	ˈbəʊlstəd	v. 支持( bolster的过去式和过去分词 ); 支撑; 给予必要的支持; 援助
-bolsters	10	ˈbəʊlstəz	n. 长枕( bolster的名词复数 ); 垫子; 衬垫; 支持物	v. 支持( bolster的第三人称单数 ); 支撑; 给予必要的支持; 援助
+bolstered	4	ˈbəʊlstəd	v. 支持( bolster的过去式和过去分词 ); 支撑; 给予必要的支持; 援助
+bolsters	4	ˈbəʊlstəz	n. 长枕( bolster的名词复数 ); 垫子; 衬垫; 支持物	v. 支持( bolster的第三人称单数 ); 支撑; 给予必要的支持; 援助
 bolt	4	bәult	n. 门闩, 螺钉, 筛子, 闪电, 意外事件	vt. 闩住, 发射, 脱口而出, 筛, 囫囵吞下	vi. 囫囵吞枣, 射箭, 脱缰, 退出党派	adv. 突然
 bolt cutter	5	bəult ˈkʌtə	螺栓刀具，断线钳
 bolt down	4	bəult daun	用螺栓旋紧; 狼吞虎咽吃（食物）
@@ -8675,17 +8675,17 @@ bolt up	4		关闭…
 bolt upright	4		笔笔直直
 bolt-action	10	bəult ˈækʃən	a. 手动栓式的（步枪）
 boltaction	10	bəʊl'tæktaɪən	（步枪）有用手操作的枪机的
-bolted	9		a. 用螺栓栓的；脱离的, 分开的
+bolted	4		a. 用螺栓栓的；脱离的, 分开的
 boltel	10	'bəʊltel	凸圆线脚
 bolter	10	'bәultә	n. 退出党派的人, 脱缰的马, 筛面粉的机器	[机] 筛
 bolthead	10	'bəʊlthed	螺钉的头, 长颈烧瓶, （枪）机头
 bolthole	10	'bəʊlthəʊl	n. 能躲避危险的地方
-bolting	9	'bәultiŋ	n. 栓位, 逃走, 吞下	[机] 筛选, 螺栓联系
+bolting	4	'bәultiŋ	n. 栓位, 逃走, 吞下	[机] 筛选, 螺栓联系
 bolton	5	'bәultәn	a. 可用螺栓固定的
 boltonia	10	bәjl'tәjniә	n. 波菊属植物
 boltonite	10	'bәultә,nait	镁橄榄石, 假镁榄石, 波尔顿石
 boltoperated	10	'bәjlt'ɔpәreitid	a. (枪械)使用活动枪栓的
-bolts	10	bәults	n. 螺栓；膨胀锚钉；角钢螺丝；螺钉（bolt的复数）；毛边书
+bolts	4	bәults	n. 螺栓；膨胀锚钉；角钢螺丝；螺钉（bolt的复数）；毛边书
 boltwoodite	10	'bәultwu,dait	黄硅钾铀矿
 bolus	8	'bәulәs	n. 小而圆的物块, 大丸药
 boluses	10	ˈbəuləsiz	n. 小而圆的物块, 大丸药( bolus的名词复数 )
@@ -8713,12 +8713,12 @@ bomb-dropping	10	'bɔm'drɔpiŋ	n. 投弹
 bomb-site	10	'bɒms'aɪt	n. 轰炸后的废墟
 bomb-vessel	10	'bɔm'vesəl	n. = bomb ketch
 bombard	6	bɒm'bɑ:d	vt. 炮击, 攻击, 轰击	n. 射石炮
-bombarded	10	bɔmˈbɑ:did	v. 炮击( bombard的过去式和过去分词 ); 轰炸; 连珠炮般地提问; <核>以高能量粒子或放射能冲击
+bombarded	6	bɔmˈbɑ:did	v. 炮击( bombard的过去式和过去分词 ); 轰炸; 连珠炮般地提问; <核>以高能量粒子或放射能冲击
 bombardier	8	.bɒmbә'diә	n. 投弹手, 炮兵军士
 bombardment	6	bɒm'bɑ:dmәnt	n. 炮击	[化] 轰击
-bombardments	10	bɔmˈbɑ:dmənts	n. 炮击, 轰炸( bombardment的复数形式 )
+bombardments	6	bɔmˈbɑ:dmənts	n. 炮击, 轰炸( bombardment的复数形式 )
 bombardon	10	bɒm'bɑ:dәn	n. 低音金管乐器的一种, 具低音簧片的管, 风琴音栓, 低音大号
-bombards	10	bɔmˈbɑ:dz	v. 炮击( bombard的第三人称单数 ); 轰炸; 连珠炮般地提问; <核>以高能量粒子或放射能冲击
+bombards	6	bɔmˈbɑ:dz	v. 炮击( bombard的第三人称单数 ); 轰炸; 连珠炮般地提问; <核>以高能量粒子或放射能冲击
 bombasine	10	'bɔmbәzi:n	n. 丝棉, 毛织的斜纹布
 bombast	8	'bɒmbæst	n. 夸大的言辞
 bombastic	8	bɒm'bæstik	a. 夸大的, 夸夸其谈的
@@ -8728,12 +8728,12 @@ bombay	5	bɒm'bei	n. 孟买
 bombazet	10	,bɔmbә'zet	(bombazette)邦巴塞特呢
 bombazine	10	'bɒmbәzi:n	n. 邦巴辛毛葛(丝经毛纬)
 bombe	10	bәumb	<法>n.(冰淇淋或奶油冻等做的)瓜形(或球形、杯形)甜点心
-bombed	7	bɔmd	a. 遭到轰炸的；[美俚]醉的；被毒品麻醉了的
+bombed	2	bɔmd	a. 遭到轰炸的；[美俚]醉的；被毒品麻醉了的
 bombed-out	10	'bɔmdajt	a. 遭受轰炸而无家可归的
 bombee	10	bɔm'i:	被轰炸的人
 bomber	4	'bɒmә	n. 轰炸机, 投弹手
 bomber jacket	4	ˈbɔmə ˈdʒækit	n. （腰部和袖口有松紧带的）短夹克
-bombers	10	ˈbɔməz	n. 轰炸机( bomber的复数形式 ); 投弹手; 安非他明胶囊; 大麻叶香烟
+bombers	4	ˈbɔməz	n. 轰炸机( bomber的复数形式 ); 投弹手; 安非他明胶囊; 大麻叶香烟
 bombiccite	10	bɔm'bi:tʃait	[地质]晶蜡石
 bombifrons	10	'bɔmbifrɔns	泡额
 bombilate	10	'bɔmbi,leit	vi. [罕用语] = bombinate
@@ -8742,8 +8742,8 @@ bombilla	10	bɔ:m'bi:jɑ:	(喝巴拉圭茶用的)一种带滤网的小管子
 bombinate	10	'bɒmbineit	vi. 发嗡嗡声
 bombination	10	,bɔmbi'neiʃən	n. bombinate的变形
 bombinator	10	'bɔmbi,neitә	铃蟾
-bombing	3	'bɔmiŋ	n. 轰炸, 投弹
-bombing run	3		轰炸航路
+bombing	2	'bɔmiŋ	n. 轰炸, 投弹
+bombing run	2		轰炸航路
 bombiosterol	10	,bɔmbiәu'sterɔl	蚕甾醇, 蚕固醇
 bombita	10	'bɔmbitә	n. <美俚>" 小炸弹"( 指有毒瘾者服用的安非他明丸)
 bomblet	9	'bɔmlit	n. 小炸弹
@@ -8753,7 +8753,7 @@ bombora	10	bɔm'bɔ:rә	n. <澳新>(波浪盖着暗礁的)危险水域[源自澳
 bombous	10	'bɔmbәs	圆筒形的, 凸出的
 bombproof	9	'bɒmpru:f	a. 防弹的, 避弹的
 bombshell	7	'bɒmʃel	n. 炸弹, 突发而惊人的事物
-bombshells	10	ˈbɔmˌʃelz	n. 炸弹( bombshell的复数形式 ); 爆炸性事件; 令人吃惊的事; 性感美女
+bombshells	7	ˈbɔmˌʃelz	n. 炸弹( bombshell的复数形式 ); 爆炸性事件; 令人吃惊的事; 性感美女
 bombsight	9	'bɒmsait	n. 投弹瞄准器
 bombsite	10	'bɒmsait	n. 被炸区域
 bombus	10	'bɔmbәs	熊蜂
@@ -8770,7 +8770,7 @@ bonamine	10	,bәunә'mi:n	波那明, 敏克静(抗组胺药)
 bonampak	10	bəʊˈnɑ:mpɑ:k	波拿蒙派克（今墨西哥南部的图斯特拉-古铁雷斯附近的一座遭毁坏的玛雅城市。其废墟连同寺庙和保存完好的壁画，于1946年被发现）
 bonanza	6	bәu'nænzә	n. 富矿带, 带来好运的事物, 幸运
 bonanzagram	10	bouˊnænzәgræm	n. 填充游戏
-bonanzas	10	bəˈnænzəz	n. （突然的）财源( bonanza的复数形式 ); 意想不到的幸运; 富矿脉; 大矿囊
+bonanzas	6	bəˈnænzəz	n. （突然的）财源( bonanza的复数形式 ); 意想不到的幸运; 富矿脉; 大矿囊
 bonaparte	8	'bәunәpɑ:t	波拿巴(①姓氏, 法国科西嘉岛上的家族 ②Napoleon, 1769-1821, 法国皇帝, 1804-1815在位)
 bonapartean	10	bəunə'pɑ:tiən	a. 法国皇帝拿破仑一世的；波拿巴家族的
 bonapartist	10	ˈbəʊnəˌpɑ:tɪst	波拿巴主义者（拿破仑一世和他的独裁政策及其帝王专断以及波拿巴家族的支持者或追随者）
@@ -8780,37 +8780,37 @@ bonavacantia	10	'bәjnәvә'kæntiә	[复]<拉>[律]无主财物(或货物),无�
 bonaventure	9	,bɔnә'ventʃә	中世纪帆船上第四桅杆上的帆
 bonavist	10	'bɔnəvist	n. = hyacinth bean
 bonbon	8	'bɒnbɒn	n. 夹心软糖, 糖果
-bonbons	10	ˈbɔnbɔnz	n. <法语>小糖果( bonbon的复数形式 )
+bonbons	8	ˈbɔnbɔnz	n. <法语>小糖果( bonbon的复数形式 )
 bonce	10	bɒns	n. 头；脑袋
 bonchero	10	bɔn'tʃerәu	邦其乐(一种低级的哈瓦那雪茄烟)
 bonchevite	10	bɔn'tʃevait	斜方硫铋铅矿
 bond	2	bɒnd	n. 捆绑物, 结合, 债券, 契约, 粘合剂, 保证人, 键, 关栈保留	vt. 存入关栈, 使黏合	vi. 结合
 bond servant	2		奴隶
 bond service	2		奴役
-bond trading	3	bɔnd ˈtreɪdɪŋ	n. 债券交易
+bond trading	2	bɔnd ˈtreɪdɪŋ	n. 债券交易
 bond-holder	10	'bɒndh'əʊldər	债券持有者
 bondage	7	'bɒndidʒ	n. 奴役, 束缚	[法] 束缚, 监禁, 奴隶
 bondager	10	'bɒndɪdʒ	n. 奴役；束缚；苦役；劳役；受势力(或影响、习惯等)奴役(或束缚、支配), 对某些势力(或权势、影响)的屈服
-bonded	7	'bɒndid	a. 以债券作保证的, 有担保的, 存入保税仓库的	[机] 化合的, 结合的
+bonded	2	'bɒndid	a. 以债券作保证的, 有担保的, 存入保税仓库的	[机] 化合的, 结合的
 bonder	10	'bɔndә	n. 联接器, 接合器	[化] 粘合剂; 粘结剂
 bonderise	10	'bɔndə,raiz	vt. [主英国英语] = bonderize
 bonderite	10	'bɔndәrait	(钢的)磷酸盐处理层(薄膜防锈处理层)
 bonderize	10	'bɔndә,raiz	vt.在(钢、铁、锌等)表面涂防腐剂
 bonderlube	10	'bɔndәljub	一种挤压润滑剂
 bondholder	7	'bɒndhәuldә	n. 债券持有人	[法] 公债持有人, 债券持有人, 公债证书所有者
-bondholders	10	ˈbɔndˌhəuldəz	n. 债券持有人, 公司债所有者, 公债证书所有者( bondholder的复数形式 )
+bondholders	7	ˈbɔndˌhəuldəz	n. 债券持有人, 公司债所有者, 公债证书所有者( bondholder的复数形式 )
 bondi	9	'bɔn'dai	n. 邦代海滩（悉尼）
 bondieuserie	10	bәjŋ,dju:zә'ri:	n. 质量低劣的宗教艺术( 品)
-bonding	5	'bɔndiŋ	n. 结合, 屏蔽接地, 搭接	[计] 压焊
+bonding	2	'bɔndiŋ	n. 结合, 屏蔽接地, 搭接	[计] 压焊
 bondmaid	10	'bɒndmeid	n. 女奴隶
 bondman	10	'bɒndmәn	n. 奴隶
 bondo	10	ˈbɔndəʊ	邦度牌（用于修理汽车车身的各种材料的商标）
 bondon	10	bɔ:ŋ'dɔ:ŋ	n. (木桶塞子形的)软乳酪
-bonds	10	bɒndz	n. 镣铐, 监禁
+bonds	2	bɒndz	n. 镣铐, 监禁
 bondservice	10	'bɔnd,s\\\\:vis	n. 奴役
 bondslave	10	'bɔndsleiv	n. 奴隶
 bondsman	8	'bɒndzmәn	n. 奴隶	[经] 保证人
-bondsmen	10	'bɒndzmən	n. 奴隶( bondsman的名词复数 )
+bondsmen	8	'bɒndzmən	n. 奴隶( bondsman的名词复数 )
 bondstone	10	'bɒndstәun	n. 束石, 系石
 bondswoman	10	'bɔndz,wumən	n. [法律]女保人, 女保证人, 女保释人
 bondu	10	'bɔndju:	一种耐蚀的铝合金, 棒杜铝
@@ -8825,26 +8825,26 @@ bone-deep	10	'bәjn'di:p	a. 刻骨的
 bone-setter	10	'bəʊn,setə	n. 接骨师
 bone-tired	10	'bəʊnt'aɪəd	adj. [美国口语]倦极的，累得腰酸背疼的，精疲力尽的
 boneblack	10	'bәjnblæk	n. 骨黑
-boned	8	bәund	a. 骨骼的；去掉骨头的；用骨架撑起的；施过骨粉料的；去骨的
+boned	6	bәund	a. 骨骼的；去掉骨头的；用骨架撑起的；施过骨粉料的；去骨的
 bonefish	8	'bəʊnfɪʃ	北梭鱼（一种长着银鳞的观赏性海鱼（北梭鱼北梭鱼属）, 多见于温暖的浅水 ）
 bonehead	8	'bәunhed	n. 笨蛋
 boneheaded	9	'bəʊ'hedɪd	a. [尤美国俚语、口语]愚蠢的, 傻的, 笨的
 boneless	6	'bәjnlis	a. 无骨的
 bonemeal	9		（用作肥料的）骨粉
 boner	8	'bәunә	n. 可笑的错误
-bones	8	bәunz	n. 骨骼, 尸体
+bones	2	bәunz	n. 骨骼, 尸体
 boneset	9	'bәunset	n. 贯叶泽兰	[医] 穿心佩兰
 bonesetter	10	'bәunsetә	n. 接骨师
 bonesetting	10	'bәunsetiŋ	n. 接骨术
 boney	8	'bәuni	a. 瘦骨嶙峋的；多骨的
 boneyard	9		n. 墓地, (非正式)动物尸骨堆放地
 bonfire	5	'bɒnfaiә	n. 大篝火, 营火
-bonfires	10	ˈbɔnˌfaiəz	n. 营火, 篝火( bonfire的复数形式 )
+bonfires	5	ˈbɔnˌfaiəz	n. 营火, 篝火( bonfire的复数形式 )
 bong	8	bɔŋ. bɔ:ŋ	n. 锣, 大钟等的当当声
 bongo	8	'bɒŋgәu	n. 邦戈羚羊(产于非洲), 小手鼓
-bongos	10	ˈbɔŋɡəuz	n. 邦戈鼓; 小手鼓( bongo的复数形式 )
+bongos	8	ˈbɔŋɡəuz	n. 邦戈鼓; 小手鼓( bongo的复数形式 )
 bongrace	10	'bɑ:n,^reis	[古]前缘突出的帽子(女帽)
-bongs	10	bɔŋz	n. （锣、大钟）发出的响声( bong的名词复数 )
+bongs	8	bɔŋz	n. （锣、大钟）发出的响声( bong的名词复数 )
 bonham	8		n. 博纳姆；仔猪
 bonhoeffer	9		n. (Bonhoeffer)人名；(德)邦赫费尔
 bonhomie	7	bɔnɔ'mi:; (?@) bɔnә'mi:	n. 愉快, 温和, 和蔼
@@ -8853,7 +8853,7 @@ bonhomous	10	'bɔnәmәs	a. 和蔼的, 愉快的
 boniato	10	ˌbəʊni:ˈɑ:təʊ	n. 白薯, 甘薯
 boniface	8	'bɔnifeis	n. 旅馆老板
 boniness	10	'bәjninis	n. 多骨, 骨瘦如柴,憔悴
-boning	10	'bәuniŋ	n. 去(鱼)骨	[化] 测平法; 去骨; 施骨肥
+boning	6	'bәuniŋ	n. 去(鱼)骨	[化] 测平法; 去骨; 施骨肥
 boninite	10	'bɔni,nait	[地质]玻安岩, 无人岩
 bonism	10	'bɒnizm	n. 世善说
 bonita	10	bə'ni:tə	n. 博妮塔（女子名）
@@ -8864,11 +8864,11 @@ bonitoes	10	bəˈni:təuz	n. 鲣（等金枪鱼科鱼类）( bonito的名词复�
 bonitolera	10	bɔni'tɔlәrә	[西]一种渔帆船
 bonjour	9	bɔnzhur	n. （法）你好；苹果电脑公司的服务器搜索协议商标名
 bonk	8	bɒŋk	n. &v. 发出巨响, （与with连用）性交
-bonked	10	bɔŋkt	v. 发出巨响, （与with连用）性交( bonk的过去式和过去分词 )
+bonked	8	bɔŋkt	v. 发出巨响, （与with连用）性交( bonk的过去式和过去分词 )
 bonker	8		[人名] 邦克
-bonkers	10	'bɔŋkәz	a. 发疯
-bonking	10	bɔŋkɪŋ	v. 发出巨响, （与with连用）性交( bonk的现在分词 )
-bonks	10	bɔŋks	n. 发出巨响, （与with连用）性交( bonk的名词复数 )	v. 发出巨响, （与with连用）性交( bonk的第三人称单数 )
+bonkers	8	'bɔŋkәz	a. 发疯
+bonking	8	bɔŋkɪŋ	v. 发出巨响, （与with连用）性交( bonk的现在分词 )
+bonks	8	bɔŋks	n. 发出巨响, （与with连用）性交( bonk的名词复数 )	v. 发出巨响, （与with连用）性交( bonk的第三人称单数 )
 bonn	5	bɒn	n. 波恩
 bonnard	8		勃纳尔（人名）
 bonne	9	bɔn	n. [法]女佣, 女仆
@@ -8876,17 +8876,17 @@ bonner	8	'bɔnә	邦纳(姓氏)
 bonnet	5	'bɒnit	n. 软帽	[化] 阀盖; 阀帽
 bonneted	10	'bɒnɪtɪd	发动机前置的
 bonnethead	10	'bɒnethed	窄头双髻鲨
-bonnets	10	ˈbɔnɪts	n. 童帽( bonnet的复数形式 ); （烟囱等的）覆盖物; （苏格兰男子的）无边呢帽; <口>（女子戴的）任何一种帽子
+bonnets	5	ˈbɔnɪts	n. 童帽( bonnet的复数形式 ); （烟囱等的）覆盖物; （苏格兰男子的）无边呢帽; <口>（女子戴的）任何一种帽子
 bonney	9		n. (Bonney)人名；(英)邦尼；(法)博内
 bonnie	7	'bɒni	a. 漂亮的
-bonnier	10	ˈbɔni:ə	a. 1。<尤苏格兰和英格兰北部>健康的( bonny的比较级 ); 活泼的; 愉快的; （尤指婴儿）胖乎乎的
+bonnier	7	ˈbɔni:ə	a. 1。<尤苏格兰和英格兰北部>健康的( bonny的比较级 ); 活泼的; 愉快的; （尤指婴儿）胖乎乎的
 bonnily	10	'bɒnili	adv. 美丽地, 快活地
 bonny	7	'bɒni	a. 漂亮的
 bonnyclabber	10	'bɔni,klæbә	酸凝乳
 bono	8		n. 宝鸟服饰；报喜鸟（品牌名）
 bonobo	8	'bәunә,bәu	n. (产于非洲刚果河以南的)倭黑猩猩[源自非洲当地语]
 bonsai	8	'bɔnsai	n. [日]盆栽
-bonsais	10	bəunˈsaiz	n. <日>盆景( bonsai的复数形式 )
+bonsais	8	bəunˈsaiz	n. <日>盆景( bonsai的复数形式 )	n. [日]盆栽
 bonspiel	10	'bɔnspi:l	n. [体]掷冰壶比赛,冰上溜石比准
 bonstay	10	'bәunstei	暗井
 bonswar	10	bɔn'swɑ:	int. [美军]晚安(法语 bon soir 的讹用)
@@ -8905,8 +8905,8 @@ boo-ay	10	'bu:ai	n. 边远的乡村
 boob	7	bu:b	n. 笨蛋, 蠢材
 boobery	10	'bu:bәri	n. 愚人之统称, 愚笨
 boobie	10	'bu:bi:	n. 乳房；老兄, 伙计
-boobies	10	ˈbu:biz	n. 呆子, 傻瓜( booby的名词复数 ); （俚）女人乳房
-boobing	10	buːb	n. 蠢材, 笨蛋；女人的乳房	vi. 犯愚蠢可笑的错误
+boobies	7	ˈbu:biz	n. 呆子, 傻瓜( booby的名词复数 ); （俚）女人乳房
+boobing	7	buːb	n. 蠢材, 笨蛋；女人的乳房	vi. 犯愚蠢可笑的错误
 booboisie	10	bu:bwɑ:'zi:	n. <美俚>愚民大众,愚民阶级
 booby	7	'bu:bi	n. 呆子, 傻瓜
 boobyish	10	'bu:biiʃ	a. 愚蠢的, 傻的, 笨蛋似的
@@ -8929,14 +8929,14 @@ boogies	10	ˈbu:ɡiz	v. [非正式]随着快节奏的流行音乐跳舞( boogie�
 boogiewoogie	10	ˊbugiwugi	n. 热门音乐
 boogy	10	'bu:ɡi	n. 黑人	vt. 用跳舞来消磨（等于（等于boogie）	vi. 跳摇滚舞
 boohoo	10	'bu:hu:	n. 哇哇哭声	v. 号泣
-booing	9	bu:ɪŋ	v. 发出嘘声( boo的现在分词 ); 倒好儿; 倒彩
+booing	6	bu:ɪŋ	v. 发出嘘声( boo的现在分词 ); 倒好儿; 倒彩
 boojum	10	'bu:dʒәm	n. 可怕的怪物(19世纪英国作家 Lewis Carroll的小说《猎蛇鲨记》中的一种虚构怪物)
 book	1	buk	n. 书, 书籍, 帐簿, 名册, 工作簿	v. 登记, 预订	[计] 工作簿
 book a room	1		预定房间
 book a seat	1		预订座位
 book agent	2	buk ˈeidʒənt	图书代理商
 book bag	2		书包，书袋
-book binding	4		书籍装帧
+book binding	2		书籍装帧
 book club	1	buk klʌb	n. <美>读书俱乐部（一种以优待价格向其成员出售书籍的组织）
 book down	1		把…登记下来
 book end	1		n. 书夹,书靠
@@ -8944,7 +8944,7 @@ book fair	2	buk fɛə	书展，书籍义卖（或拍卖）
 book group	1		读书小组；读书会；读书俱乐部
 book in	1		登记住入,签到
 book jacket	3	buk ˈdʒækit	n. 皮书套; 书皮; 护封
-book learning	2		书本知识
+book learning	1		书本知识
 book lover	3		喜爱读书的人	爱好书的人
 book lung	3	buk lʌŋ	书肺
 book of account	1	buk ɔv əˈkaunt	n. 账簿; 分类账; 商业账簿; 日记账
@@ -8963,9 +8963,9 @@ bookbinder	9	'bukbaindә	n. 装订工人
 bookbindery	10	'bukbaindәri	n. 装订所, 装钉厂
 bookbinding	9	'bukbaindiŋ	n. 装订
 bookcase	6	'bukkeis	n. 书架, 书柜
-bookcases	10	ˈbʊkˌkeɪsiz	n. 书橱, 书架( bookcase的复数形式 )
+bookcases	6	ˈbʊkˌkeɪsiz	n. 书橱, 书架( bookcase的复数形式 )
 bookcraft	10	bʊk'rɑ:ft	n. 文学技巧, 著书工作
-booked	7		a. 记载入册的, 登记了的
+booked	1		a. 记载入册的, 登记了的
 bookend	8	'bukend	n. 书挡, 压书具
 booker	7	'bukә	n. （旅馆车票, 戏票等的）登记人；寻选模特儿的人
 bookfair	10	'buk,fεə	n. 书市，书展，书籍展销会，图书博览会；图书大拍卖，书籍义卖
@@ -8973,9 +8973,9 @@ bookful	10	'bʊkfʊl	n. 足够成一本书的量, 大量
 bookholder	10	'bʊkhəʊldə	（固定书刊用）夹书架
 bookhunter	10	'buk.hæntә	n. 猎书者
 bookie	7	'buki	n. 登记赌注者
-bookies	10	ˈbukiz	n. <俚>赛马的赌注者( bookie的复数形式 )
-booking	4	'bukiŋ	n. 预约演出合同	[机] 书型模法
-booking clerk	4		n. 售票员,订座员
+bookies	7	ˈbukiz	n. <俚>赛马的赌注者( bookie的复数形式 )
+booking	1	'bukiŋ	n. 预约演出合同	[机] 书型模法
+booking clerk	3		n. 售票员,订座员
 bookish	7	'bukiʃ	a. 好读书的, 书呆子的
 bookishness	10	'bʊkɪʃnəs	本本主义; 书生气
 bookkeeper	7	'bukki:pә	n. 簿记员	[经] 簿记员, 记帐员
@@ -8984,13 +8984,13 @@ bookland	10	'bjklænd	n. [英史](经君主特准)授予私人的公地
 booklearned	10	'bjk,l\\\\:nid	a. 有书本知识(而无实际经验)的
 bookless	10	'bʊkles	无书的
 booklet	4	'buklit	n. 小册子
-booklets	10	ˈbuklits	n. 小册子( booklet的复数形式 )
+booklets	4	ˈbuklits	n. 小册子( booklet的复数形式 )	n. 小册子
 booklist	9	'buklist	(某个题目或学科的)推荐书目, 书单
 booklore	10	'buklɒ:	n. 书本知识
 booklouse	10	'bukləus	n. 【昆虫】家书虱；书虱，书蛀虫，书蠹
 booklover	10	bʊk'lʌvə	喜爱读书的人，爱好书的人
 bookmaker	7	'bukmeikә	n. 著作家, 编辑者, 赌注登记经营人	[法] 以赌为业者, 赌本, 编书谋利者
-bookmakers	10	ˈbukˌmeikəz	n. 图书编纂者, 书商( bookmaker的复数形式 ); [赛马]赌注登记经纪人
+bookmakers	7	ˈbukˌmeikəz	n. 图书编纂者, 书商( bookmaker的复数形式 ); [赛马]赌注登记经纪人
 bookmaking	10	'bjk,meikiŋ	n. 编书
 bookman	8	'bukmәn	n. 学者, 文人, 书商
 bookmark	7	'bukmɑ:k	n. 书签	[计] 书签
@@ -9001,24 +9001,24 @@ bookmobile	9	'bukmә,bi:l	n. 车上图书馆, 流动图书馆
 bookplate	10	'bukpleit	n. 藏书标签
 bookrack	10	'bjkræk	n. 阅览架, 书架
 bookrest	10	'bjkrest	n. 阅书架
-books	8		n. 书评；书籍（book的复数）
+books	1		n. 书评；书籍（book的复数）	n. 书, 书籍, 帐簿, 名册, 工作簿	v. 登记, 预订	[计] 工作簿
 bookseller	5	'bukselә	n. 书商
-booksellers	9	'bʊkselə(r)	n. 书店老板(或经理), 书商
+booksellers	5	'bʊkselə(r)	n. 书店老板(或经理), 书商
 bookselling	10	'bukseliŋ	n. 书籍贩卖
 bookshelf	6	'bukʃelf	n. 书架
 bookshop	4	'bukʃɒp	n. 书店
-bookshops	10	ˈbukʃɔps	n. 书店( bookshop的复数形式 )
+bookshops	4	ˈbukʃɔps	n. 书店( bookshop的复数形式 )	n. 书店
 bookstack	10	'bukstæk	n. 书架
 bookstall	8	'bukstɒ:l	n. 书报摊
-bookstalls	10	ˈbʊkˌstɔ:lz	n. <英>（火车站等处的）书报摊, 书亭( bookstall的复数形式 ); （临时的） 书摊
+bookstalls	8	ˈbʊkˌstɔ:lz	n. <英>（火车站等处的）书报摊, 书亭( bookstall的复数形式 ); （临时的） 书摊
 bookstand	10	'bjkstænd	n. 书架, 书摊
 bookstore	4	'bukstɒ:	n. 书店
-bookstores	10	ˈbʊkˌstɔ:z	n. 书店( bookstore的复数形式 )
+bookstores	4	ˈbʊkˌstɔ:z	n. 书店( bookstore的复数形式 )	n. 书店
 booksy	10	'buksi	a. <口><谑>喜欢读书的, 书呆子气的
 bookteller	10	'bjk,telә(r)	n. <美>(灌制唱片或录制磁带的)有声读物朗读员
 bookwork	10	'bukwә:k	n. 根据书籍的研究
 bookworm	8	'bukwә:m	n. 书呆子, 蛀书虫
-bookworms	10	ˈbukwə:mz	n. 书呆子, 蛀书虫( bookworm的复数形式 )
+bookworms	8	ˈbukwə:mz	n. 书呆子, 蛀书虫( bookworm的复数形式 )
 booky	7	'bjki	a. 书本上的, 好学的
 boolean	8		[计] 布尔的, 逻辑的, 布尔型
 boom	3	bu:m	n. 繁荣, 隆隆声	vi. 急速发展, 发隆隆声	vt. 使兴旺, 发隆隆声
@@ -9026,18 +9026,18 @@ boom box	3	bu:m bɔks	n. （尤指年轻人在公共场合大声播放音乐用�
 boom out	3	bu:m aut	低沉地发出; 用低沉的声音说话
 boomage	10	'bu:meidʒ	护舷费
 boombox	8	bu:m'bɒks	n. 内置扬声器, 内置立体声系统
-boomed	10	bu:md	v. 激增( boom的过去式和过去分词 ); 猛涨; 发出隆隆声; 以低沉有力的声音说话
+boomed	3	bu:md	v. 激增( boom的过去式和过去分词 ); 猛涨; 发出隆隆声; 以低沉有力的声音说话
 boomer	4	'bu:mә	n. 往来无定的临时工
 boomerang	7	'bu:mәræŋ	n. 回飞镖, 飞去归来器
 boomeranged	10	ˈbu:məˌræŋd	v. （计划）产生事与愿违的结果( boomerang的过去式和过去分词 ); 自食其杲
-boomeranging	10	ˈbu:məˌræŋɪŋ	v. （计划）产生事与愿违的结果( boomerang的现在分词 ); 自食其杲
-boomerangs	10	ˈbu:məˌræŋz	n. （澳大利亚）回飞镖( boomerang的名词复数 ); 自作自受; 伤及原提案者的言论及提议	v. （计划）产生事与愿违的结果( boomerang的第三人称单数 ); 自食其杲
-boomers	10	'bu:məz	abbr. baby boomer generation 从小就赶往新兴地区安家的一代人
+boomeranging	7	ˈbu:məˌræŋɪŋ	v. （计划）产生事与愿违的结果( boomerang的现在分词 ); 自食其杲
+boomerangs	7	ˈbu:məˌræŋz	n. （澳大利亚）回飞镖( boomerang的名词复数 ); 自作自受; 伤及原提案者的言论及提议	v. （计划）产生事与愿违的结果( boomerang的第三人称单数 ); 自食其杲
+boomers	4	'bu:məz	abbr. baby boomer generation 从小就赶往新兴地区安家的一代人
 boominess	10	'bu:minis	嗡嗡声
-booming	5	'bu:miŋ	a. 急速发展的	[经] 暴涨的, 大受欢迎的
+booming	3	'bu:miŋ	a. 急速发展的	[经] 暴涨的, 大受欢迎的
 boomkin	10	'bu:mkin	船艏伸杆
 boomlet	8	'bu:mlit	n. 小景气, 短暂的繁荣
-booms	10	bu:mz	n. （生意）繁荣( boom的名词复数 ); 深沉的响声; 帆桁	v. 激增( boom的第三人称单数 ); 猛涨; 发出隆隆声; 以低沉有力的声音说话
+booms	3	bu:mz	n. （生意）繁荣( boom的名词复数 ); 深沉的响声; 帆桁	v. 激增( boom的第三人称单数 ); 猛涨; 发出隆隆声; 以低沉有力的声音说话
 boomster	10	'bu:mstә	[美俗]造成兴旺的东西[人]
 boomtown	8		n. 新兴城市
 boomy	10	'bu:mi	景气的
@@ -9047,33 +9047,33 @@ boondocker	10	'bu:n,dɔkә	(=combat boot)[美俚]野战军靴
 boondockers	10	'bu:n,dɔkәz	[复]n.<美俚>野战军靴, 野地用的短靴
 boondocks	8	'bu:ndɔks	n. 荒野
 boondoggle	8	'bu:ndɒgl	vi. 做细小而无用的事	n. 细小而无用的事, 手工品
-boondoggled	10	'buːndɒg(ə)l	n. 手工品；细小而无用的事；劳动力和生产工具不经济的利用	vi. 做无聊的工作
+boondoggled	8	'buːndɒg(ə)l	n. 手工品；细小而无用的事；劳动力和生产工具不经济的利用	vi. 做无聊的工作
 boondoggler	10	bu:n'dɒɡlə	做毫无价值的事的人
-boondoggles	10	ˈbu:nˌdɔɡlz	n. <美俚>细小而无用的事, 手工品( boondoggle的名词复数 )
-boondoggling	10	'buːndɒg(ə)l	n. 手工品；细小而无用的事；劳动力和生产工具不经济的利用	vi. 做无聊的工作
+boondoggles	8	ˈbu:nˌdɔɡlz	n. <美俚>细小而无用的事, 手工品( boondoggle的名词复数 )
+boondoggling	8	'buːndɒg(ə)l	n. 手工品；细小而无用的事；劳动力和生产工具不经济的利用	vi. 做无聊的工作
 boone	9	bu:n	n. 布恩（人名）
 boong	10	bu:ŋ	n. 原住民, 新几内亚土著
 boongary	10	'bu:ŋ^әri	澳洲产栖于林间的小袋鼠
 boonies	8	'bu:niz	[俚]郊区, 远离城市的原野
-boons	10	bu:nz	n. 恩惠( boon的复数形式 ); 福利; 非常有用的东西; 益处
+boons	6	bu:nz	n. 恩惠( boon的复数形式 ); 福利; 非常有用的东西; 益处
 booper	10	'bu:pә	[美俚]花腔舞剧歌手(指常在歌词中穿插美妙音节的歌手)
 boopia	10	bә'әupiә	眼神沮丧
 boor	9	buә	n. 粗野的人, 不懂礼貌的人, 农民
 boorish	8	'buriʃ	a. 粗野的, 粗鄙的
 boorishness	10	'buriʃnis	n. 粗野；粗鲁；笨拙
-boors	10	bʊəz	n. 农民( boor的复数形式 ); 乡下佬; 没礼貌的人; 粗野的人
+boors	9	bʊəz	n. 农民( boor的复数形式 ); 乡下佬; 没礼貌的人; 粗野的人
 boort	10	'bʊət	圆粒金刚石
-boos	10	bu:z	v. 发出嘘声( boo的第三人称单数 )
+boos	6	bu:z	v. 发出嘘声( boo的第三人称单数 )	v. 嘘(某人), 喝倒彩	interj. 嘘
 boose	10	'bu:s	矿石内的脉石; 牛栏
 booser	10	bu:z	n. ,vi. [古语] =booze
 boosey	10	'bu:sɪ	笨鹅
 boost	3	bu:st	n. 推进, 吹捧	vt. 推进, 提高, 宣扬, 促进
-boosted	9		a. 升高的；升压的；加力的
+boosted	3		a. 升高的；升压的；加力的
 booster	5	'bu:stә	n. 向前推的人, 支持者, 后援者, 升压器	[化] 爆管; 扩爆药; 传爆药; 升压机; 增压装置; 升压器; 助促进剂
 boosterism	8	'bu:stərɪzəm	热心支持的表现
-boosters	10	ˈbu:stəz	n. （电器的）增压机( booster的复数形式 ); 辅助药剂; 热情的支持者; 加强剂量
-boosting	10	'bu:stiŋ	n. 助推, 局部通风；升压加力
-boosts	10	bu:sts	n. 宣扬( boost的名词复数 ); 帮助	v. 促进( boost的第三人称单数 ); 增加; 吹捧; 向上推起
+boosters	5	ˈbu:stəz	n. （电器的）增压机( booster的复数形式 ); 辅助药剂; 热情的支持者; 加强剂量
+boosting	3	'bu:stiŋ	n. 助推, 局部通风；升压加力
+boosts	3	bu:sts	n. 宣扬( boost的名词复数 ); 帮助	v. 促进( boost的第三人称单数 ); 增加; 吹捧; 向上推起
 boot	3	bu:t	n. 长靴, 踢, 解雇, 效用	vt. 使穿靴, 踢, 解雇, 有用	[计] 引导, 自举
 boot camp	3	bu:t kæmp	n. 新兵训练营; 劳教营
 boot maker	3		na. 制靴厂；靴匠
@@ -9086,9 +9086,9 @@ boot-up	10	'bu:t'ʌp	n. 启动; 引导; 使系统开始工作
 bootable	9	'bu:tәbl	a. [计]可启动的；可引导的
 bootblack	10	'bu:tblæk	n. 以擦皮鞋为业的人
 bootboy	10	'buːtbɒɪ	n. (旅馆的)擦鞋童
-booted	8	'bu:tid	a. 穿靴的
+booted	3	'bu:tid	a. 穿靴的
 bootee	9	'bu:ti:	n. 毛线鞋, 女人的短靴
-bootees	10	bu:'ti:z	n. 毛线鞋, 女人的短靴( bootee的复数形式 )
+bootees	9	bu:'ti:z	n. 毛线鞋, 女人的短靴( bootee的复数形式 )
 booter	10	'bu:tә	n. 足球或橄榄球球员
 bootery	10	'bu:tәri	n. 鞋靴店
 bootes	10	bәu'әuti:z	n. 牧夫座（星座名称）
@@ -9097,19 +9097,19 @@ boothby	9		n. (Boothby)人名；(英)布思比
 bootheel	10	'bu:t,hi:l	n. 靴后跟；[亦作 B-]靴后跟地形区(美国密苏里州东南部的地区)
 boothose	10	'bu:thəʊz	护[绑]脚, 靴用袜; 护腿
 boothroyd	8		n. (Boothroyd)人名；(英)布思罗伊德
-booths	10	bu:ðz	n. 售货棚, 摊位( booth的复数形式 ); 小房间
+booths	4	bu:ðz	n. 售货棚, 摊位( booth的复数形式 ); 小房间
 bootie	9	'bu:ti:	n. 毛线鞋, 女人的短靴
 bootikin	10	'bu:tikin	小靴
 bootjack	10	'bu:tdʒæk	n. V字形脱靴器
 bootlace	9	'bu:tleis	n. 鞋带
-bootlaces	10	'buːtleɪs	n. 鞋带
+bootlaces	9	'buːtleɪs	n. 鞋带
 bootlast	10	'bu:tlɑ:st	n. 靴楦, <英>鞋楦
 bootle	7	'bu:tl	n. 布特尔（英国英格兰西北部自治市）
 bootleg	7	'bu:tleg	v. 私卖(酒)
-bootlegged	9	ˈbu:tleɡd	v. 非法制造或贩卖( bootleg的过去式和过去分词 )
+bootlegged	7	ˈbu:tleɡd	v. 非法制造或贩卖( bootleg的过去式和过去分词 )
 bootlegger	8	'bu:tlegә	n. 造私酒者, 走私者, 走私犯
-bootleggers	10	'bu:t,legə	n. 造私酒者；走私者
-bootlegs	10	ˈbu:tleɡz	n. （尤指在音乐会上录制的） 私制唱片( bootleg的名词复数 )	v. 非法制造或贩卖( bootleg的第三人称单数 )
+bootleggers	8	'bu:t,legə	n. 造私酒者；走私者
+bootlegs	7	ˈbu:tleɡz	n. （尤指在音乐会上录制的） 私制唱片( bootleg的名词复数 )	v. 非法制造或贩卖( bootleg的第三人称单数 )
 bootless	8	'bu:tlis	a. 无用的, 无益的	[法] 无益的, 无用的
 bootlessly	10	ˊbuːtlisli	adv. 无益地
 bootlessness	10	ˊbuːtlisnis	n. 无益
@@ -9119,7 +9119,7 @@ bootlicker	10	bu:tlikә(r)	n. 拍马屁(者)
 bootlicking	10	ˈbu:tlikɪŋ	v. <俚>拍马屁, 谄媚( bootlick的现在分词 )
 bootmaker	9	'bu:tmeikә	n. 靴匠, 制靴者
 bootprint	10	'bu:tprint	n. 靴印
-boots	5	bu:ts	n. （英）擦靴的仆役；靴子（boot的复数）
+boots	3	bu:ts	n. （英）擦靴的仆役；靴子（boot的复数）	n. 长靴, 踢, 解雇, 效用	vt. 使穿靴, 踢, 解雇, 有用	[计] 引导, 自举
 bootscraper	10	'bu:tskræpə	n. 长筒鞋刷子(或擦具)
 bootstrap	8	'bu:tstræp	n. 解靴带	[计] 引导程序, 引导自举
 bootstrapping	9	'bu:tstræpiŋ	[计] 自展, 自举, 引导
@@ -9132,18 +9132,18 @@ booze	6	bu:z	vi. 豪饮	n. 酒, 酒宴
 boozehound	10	'bu:zhaʊnd	n. 嗜酒之徒
 boozer	8		n. 痛饮者
 boozeroo	10	.bu:zә'ru:	n. 痛饮作乐, 狂欢的酒宴
-boozers	10	ˈbu:zəz	n. 豪饮者( boozer的复数形式 ); 酒徒; 酒鬼; 酒馆
-boozes	10	'bu:zɪz	n. 酒( booze的名词复数 ); 烈性酒; 酒宴; 酒会	v. 喝酒, 痛饮( booze的第三人称单数 )
-boozing	10	bu:zɪŋ	v. 喝酒, 痛饮( booze的现在分词 )
+boozers	8	ˈbu:zəz	n. 豪饮者( boozer的复数形式 ); 酒徒; 酒鬼; 酒馆
+boozes	6	'bu:zɪz	n. 酒( booze的名词复数 ); 烈性酒; 酒宴; 酒会	v. 喝酒, 痛饮( booze的第三人称单数 )
+boozing	6	bu:zɪŋ	v. 喝酒, 痛饮( booze的现在分词 )	vi. 豪饮	n. 酒, 酒宴
 boozy	8	'bu:zi	a. 酩酊的, 嗜酒的
 bop	7	bɔp	n. 一击
 bopd	10	'bɒpd	abbr. barrels of oil per day 每日石油桶数
 bopeep	10	.bәu'pi:p	n. 藏猫游戏
 bophuthatswana	9	,bәjpu:tɑ:t'swɑ:nә	博普塔茨瓦纳(南非"黑人家园"之一)
-bopped	10	bɔpt	v. 跳舞( bop的过去式和过去分词 ); 击, 打
+bopped	7	bɔpt	v. 跳舞( bop的过去式和过去分词 ); 击, 打
 bopper	9	'bɔpә	n. 早期爵士乐音乐家
-bopping	10	bɔpɪŋ	v. 跳舞( bop的现在分词 ); 击, 打
-bops	10	bɔps	abbr. blowout preventer stack(s) 防喷装置堆	n. 博普爵士乐( bop的名词复数 ); 一击, 打	v. 跳舞( bop的第三人称单数 ); 击, 打
+bopping	7	bɔpɪŋ	v. 跳舞( bop的现在分词 ); 击, 打	n. 一击
+bops	7	bɔps	abbr. blowout preventer stack(s) 防喷装置堆	n. 博普爵士乐( bop的名词复数 ); 一击, 打	v. 跳舞( bop的第三人称单数 ); 击, 打
 bora	10	'bɒ:rә	n. 布拉风(亚德里亚海及其沿岸的一种干冷东北风)
 boracic	10	bә'ræsik	a. 硼的, 含硼的	[机] 硼的
 boraciferous	10	,bɔ:rә'sifәrәs	含硼的
@@ -9162,7 +9162,7 @@ bordeaux	6	bɒ:'dәu	n. 波尔多葡萄酒	[机] 枣红, 酸性枣红
 bordel	10	'bɔ:dәl	n. <古>妓院
 bordeller	10	'bɔːdəl	n. [古语]窑子,妓院(=bordello)
 bordello	8	bɒ:'delәu	n. 妓院
-bordellos	10	bɔ:ˈdeləuz	n. 妓院( bordello的复数形式 )
+bordellos	8	bɔ:ˈdeləuz	n. 妓院( bordello的复数形式 )	n. 妓院
 borden	9		n. 鲍敦（人名）；波登（美国公司名）
 border	2	'bɒ:dә	n. 边缘, 边境, 边界, 花坛	vt. 在...上镶边, 接近	vi. 接界, 近似	[计] 边框
 border confrontation	4		边境冲突
@@ -9171,20 +9171,20 @@ border on	2		接壤
 border patrol	4		边境巡逻队	边境巡逻
 border with	2		两边都是
 bordereau	10	,bɔ:dә'rәu	<法> n.(尤指详细列举文件的)备忘录, 照会
-bordered	10	'bɔ:dәd	a. 有边的
+bordered	2	'bɔ:dәd	a. 有边的
 borderer	9	'bɒ:dәrә	n. 边境居民
-bordering	8		n. 边界标志物
+bordering	2		n. 边界标志物
 borderland	7	'bɒ:dәlænd	n. 边界地方, 边陲, 两可间的状态
 borderless	8	'bɔ:dələs	a. 无边界的
 borderline	6	'bɒ:dәlain	n. 边界, 界线	a. 边界的
-borders	6	'bɔ:dәz	n. 边界；边缘地区（border的复数）
+borders	2	'bɔ:dәz	n. 边界；边缘地区（border的复数）	n. 边缘, 边境, 边界, 花坛	vt. 在...上镶边, 接近	vi. 接界, 近似
 bordon	8		n. (Bordon)人名；(法、意)博尔东
 bordure	10	'bɔ:djuә	n. 盾形纹章的边缘
-bore	4	bɒ:	n. 令人讨厌的人, 激浪, 枪膛, 孔	vt. 使烦扰, 钻孔	vi. 钻孔	bear的过去式
-bore a hole	4		钻孔,打眼
-bore bit	4	bɔ: bit	镗孔钻头; 钎头
-bore for oil	4		钻探石油
-bore from within	4		v. 从内部动摇并破坏
+bore	2	bɒ:	n. 令人讨厌的人, 激浪, 枪膛, 孔	vt. 使烦扰, 钻孔	vi. 钻孔	bear的过去式
+bore a hole	2		钻孔,打眼
+bore bit	2	bɔ: bit	镗孔钻头; 钎头
+bore for oil	2		钻探石油
+bore from within	2		v. 从内部动摇并破坏
 bore someone stiff	4		使人十分厌烦
 bore-hole	10	'bɔ:həʊl	n. 钻成的孔; 锥孔
 boreal	8	'bɒ:riәl	a. 北的
@@ -9196,11 +9196,11 @@ boree	10	'bɔ:ri:	n. <澳>[植]垂枝相思树, 粉绿相思树[澳洲土著语]
 boreen	10	bәj'ri:n	n. (爱尔兰的)小巷
 boreham	9		n. (Boreham)人名；(英)博勒姆
 borehole	7	'bɔ:hәul	n. 地上凿洞
-boreholes	10	ˈbɔ:həulz	n. 地上凿洞( borehole的复数形式 )
+boreholes	7	ˈbɔ:həulz	n. 地上凿洞( borehole的复数形式 )	n. 地上凿洞
 borel	10	'bɔrəl	n. 博雷尔牌手表
 borematic	10	bɔ:'mætik	自动钻床
 borer	8	'bɒ:rә	n. 穿孔者, 钻孔器, 钻孔虫	[医] 钻孔器, 钻蛀虫
-bores	10	bɔ:z	n. 令人讨厌的人或事物, 麻烦( bore的名词复数 )	v. 令人厌烦( bore的第三人称单数 ); 挖; 掘; 钻
+bores	2	bɔ:z	n. 令人讨厌的人或事物, 麻烦( bore的名词复数 )	v. 令人厌烦( bore的第三人称单数 ); 挖; 掘; 钻
 borescope	10	'bɔ:skәjp	n. 管道镜
 boresight	10	'bɔ:sait	检验火器准星校靶, 瞄准线, 视轴
 boresome	10	'bɒ:sәm	a. 烦人的
@@ -9222,7 +9222,7 @@ born-again	10	ˈbɔ:nəˌgen	a. 再生的, 信仰再生的
 bornadiene	10	bɔ:'nædii:n	菠二烯
 bornagain	10	'bɔ:nə'ɡen	n. 重新皈依福音派基督教的教徒; 兴趣复萌者，重新活跃分子
 bornane	10	'bɔ:nein	(=camphane)莰烷
-borne	10	bɔ:n	v. 忍受；负荷；结果实；生子女（bear的过去分词）
+borne	2	bɔ:n	v. 忍受；负荷；结果实；生子女（bear的过去分词）
 borneo	7	'bɒ:niәu	n. 婆罗洲
 borneol	10	'bɒ:niɒl	n. 龙脑, 冰片	[化] 冰片; 龙脑; 内-2-莰烷醇; 内向-2-莰烷醇
 bornesitol	10	bɔ:'nesitɔl	甲基肌醇
@@ -9250,7 +9250,7 @@ borough	3	'bә:rәu	n. 自治的市镇, 区
 borough hall	3		(自治市的)市政厅
 boroughmonger	10	'bʌrə,mʌnɡə	n. [英国历史]买卖议会中属于自治城镇的议席者
 boroughmongering	10	'bʌrə,mʌnɡə	n. 【英国历史】买卖议会中属于自治城镇的议席者
-boroughs	10	ˈbʌrəz	n. （尤指大伦敦的）行政区( borough的复数形式 ); 议会中有代表的市镇
+boroughs	3	ˈbʌrəz	n. （尤指大伦敦的）行政区( borough的复数形式 ); 议会中有代表的市镇
 boroxane	10	bɔ:'rɔksein	硼氧烷
 boroxene	10	bɔ:'rɔksi:n	硼氧烯
 boroxin	10	bɔ:'rɔksin	环硼氧烷
@@ -9259,21 +9259,21 @@ borrelidin	10	bә'relidin	疏螺旋体素, 疏螺体素, 抗包柔氏螺旋体�
 borrow	3	'bɒrәu	vt. 借, 借入, 借用	vi. 借	[计] 借位; 借位数
 borrow pit	3	ˈbɔrəu pit	取土坑
 borrow-and-spend	10	ˈbɒrəʊ ænd spend	借钱消费
-borrowed	6	'bɒrәud	a. 借来的, 伪造的, 虚构的
+borrowed	3	'bɒrәud	a. 借来的, 伪造的, 虚构的
 borrower	4	'bɒrәuә	n. 借用人, 剽窃者	[经] 借款人, 借用人
 borrower's card	4		n. 借书卡
-borrowers	10	'bɒrəʊəz	n. 借用人, 剽窃者( borrower的复数形式 )
-borrowing	4	'bɔrәuiŋ	[经] 借款, 贷款
-borrowing cost	4	ˈbɔrəʊɪŋ kɔst	借款成本
-borrowings	10	'bɒrəʊɪŋz	n. 借款; 借( borrowing的复数形式 ); 借入; 借用; 借用的事物（如语言等）
-borrows	10	ˈbɔrəuz	v. 借, 借进( borrow的第三人称单数 )
+borrowers	4	'bɒrəʊəz	n. 借用人, 剽窃者( borrower的复数形式 )
+borrowing	3	'bɔrәuiŋ	[经] 借款, 贷款
+borrowing cost	3	ˈbɔrəʊɪŋ kɔst	借款成本
+borrowings	3	'bɒrəʊɪŋz	n. 借款; 借( borrowing的复数形式 ); 借入; 借用; 借用的事物（如语言等）
+borrows	3	ˈbɔrəuz	v. 借, 借进( borrow的第三人称单数 )
 bors	10	bɔ:s	n. 鲍斯爵士（圆桌骑士之一, 兰斯洛特爵士之侄）
 borsal	10	'bɔ:sәl	(=borsyl)硼硅酸钠
 borsch	10	bɒːʃ	n. 罗宋汤
 borscht	8	bɔ:ʃt	n. 罗宋汤(俄罗斯甜菜浓汤)
 borsholder	10	'bɔ:s,həuldə	n. 【英国历史】；(自治市)十户区区长
 borstal	8	'bɔ:stl	[法] 青少年感化院, 教养院
-borstals	10	'bɔ:stlz	n. <英>少年犯(17-21岁)教育感化院( borstal的复数形式 )
+borstals	8	'bɔ:stlz	n. <英>少年犯(17-21岁)教育感化院( borstal的复数形式 )
 borthiin	10	'bɔ:θiin	环硼硫烷
 bortsch	10	bɔ:ʃ	n. 罗宋汤(俄罗斯甜菜浓汤)
 boryl	10	'bɔ:ril	硼(烷)基
@@ -9298,9 +9298,9 @@ bosky	10	'bɒski	a. 矮林丛生的, 有丛林的, 有树荫的
 bosnia	4	'bɔzniә	n. 波斯尼亚；波士尼亚
 bosnian	4	bɔzni:ən	n. 波斯尼亚人	a. 波斯尼亚的
 bosom	6	'buzәm	n. 胸部, 胸, 胸怀, 内部, 中间	vt. 怀抱
-bosomed	10	bʊ'zəmd	a. 胸部的
-bosoming	10	'bʊz(ə)m	n. 胸；胸怀；中间；胸襟；内心；乳房；内部	vt. 怀抱；把…藏在心中	a. 知心的；亲密的	n. (Bosom)人名；(西)博索姆
-bosoms	10	ˈbuzəmz	n. 胸部( bosom的名词复数 ); 胸怀; 女衣胸部（或胸襟）; 和爱护自己的人在一起的情形
+bosomed	6	bʊ'zəmd	a. 胸部的
+bosoming	6	'bʊz(ə)m	n. 胸；胸怀；中间；胸襟；内心；乳房；内部	vt. 怀抱；把…藏在心中	a. 知心的；亲密的	n. (Bosom)人名；(西)博索姆
+bosoms	6	ˈbuzəmz	n. 胸部( bosom的名词复数 ); 胸怀; 女衣胸部（或胸襟）; 和爱护自己的人在一起的情形
 bosomy	9	'buzәmi	a. 胸部丰满的, 鼓起的
 boson	8	'bәuzɒn	n. 玻色子	[化] 玻色子
 bosque	10	'bɔskei	<美方> n.树丛,灌木丛
@@ -9314,12 +9314,12 @@ boss-eyed	10	'bɒsaid	a. 斜视的, 独眼的
 bossa	10	'bɔsə	n. 博萨（音乐类型的一种）	n. (Bossa)人名；(法、西、意、葡)博萨
 bossage	10	'bɔ:sidʒ	凸面装饰, 浮雕装饰
 bossdom	10	'bɔsdәm	n. 政治领袖之势力范围, 政治领袖对政治之控制
-bosses	10	bɔsiz	n. 老板( boss的名词复数 ); 经理; 上司; 工头
+bosses	3	bɔsiz	n. 老板( boss的名词复数 ); 经理; 上司; 工头
 bosset	10	'bɒset	瘤角
 bosseyed	10	ˊbɒsaid	a. 斜视的;单面的;乖僻的
 bosshead	10	'bɔshed	n. <美俚>头儿, 工头, (某项目的)负责人
 bossiness	9	'bɔsinis	n. 跋扈, 作威作福
-bossing	10	'bɔsiŋ	瘤, 节疤或类似的肿块
+bossing	3	'bɔsiŋ	瘤, 节疤或类似的肿块
 bossism	10	'bɒsizm	n. 头领的支配, 领袖的政党控制
 bossman	10	'bɔsmæn	n. [美国口语]；老板
 bosss	10	bɔsiz	v. 对（某人）发号施令( boss的第三人称单数 )
@@ -9337,7 +9337,7 @@ bostonian	8	bɒ'stәunjәn	a. 波士顿的	n. 波士顿市民
 bostrycin	10	'bɔstrisin	卷线孢菌素
 bostrycoidin	10	bɔstri'kɔidin	葡萄孢镰菌素
 bosun	9	'bәusn	n. 水手长
-bosuns	10	ˈbəusnz	n. 商船甲板长, 水手长( bosun的复数形式 )
+bosuns	9	ˈbəusnz	n. 商船甲板长, 水手长( bosun的复数形式 )
 boswell	5	'bɔzwәl	n. 为好友或当代名人作传者
 bosworth	8		n. (Bosworth)人名；(英)博斯沃思
 bot	7	bɔt	[计] 磁带开始标志, 计算机角色	[医] 肤蝇[类]幼虫
@@ -9347,7 +9347,7 @@ botanica	10	bә'tænikә	n. (专营巫术、秘术等所需符咒、神像等物
 botanical	5	bә'tænikәl	a. 植物学的	n. 植物性药材
 botanically	9	bə'tænɪklɪ	adv. 植物学地
 botanist	6	'bɒtәnist	n. 植物学家
-botanists	10	ˈbɔtnɪsts	n. 植物学家, 研究植物的人( botanist的复数形式 )
+botanists	6	ˈbɔtnɪsts	n. 植物学家, 研究植物的人( botanist的复数形式 )
 botanize	10	'bɔtәnaiz	v. 研究植物, 采集植物
 botanizing	10	'bɒtənaɪzɪŋ	v. 研究植物, 采集植物( botanize的现在分词 )
 botanomancy	10	'bɔtәnә,mænsi	利用植物的占卜
@@ -9358,8 +9358,8 @@ botched	7	bɔtʃt	v. 修补( botch的过去式和过去分词 ); 搞坏, 搞砸,
 botchedly	10	'bɔtʃidli	adv. botch的变形
 botcher	10	'bɒtʃә	n. 笨拙的工人
 botchery	10	'bɒtʃərɪ	笨拙的工作[产品]
-botches	10	bɔtʃiz	v. 修补( botch的第三人称单数 ); 搞坏, 搞砸, 笨拙地做
-botching	10	bɔtʃɪŋ	v. 修补( botch的现在分词 ); 搞坏, 搞砸, 笨拙地做
+botches	7	bɔtʃiz	v. 修补( botch的第三人称单数 ); 搞坏, 搞砸, 笨拙地做
+botching	7	bɔtʃɪŋ	v. 修补( botch的现在分词 ); 搞坏, 搞砸, 笨拙地做
 botchwork	10	'bɔtʃw\\\\:k	n. 笨拙(或粗心)的工作, 粗制滥造的活
 botchy	10	'bɒtʃi	a. 难看的, 不精致的
 bote	10	bәut	森林采伐权
@@ -9373,9 +9373,9 @@ bother	3	'bɒðә	vt. 烦扰, 迷惑	vi. 烦恼, 操心	n. 麻烦, 纠纷, 讨�
 bother about	3		烦恼
 bother oneself about	5		为…伤脑筋,为…费心
 botheration	10	,bɔðә'reiʃәn	n. 麻烦, 该死, 讨厌, 打扰, 烦恼
-bothered	7		a. 烦（恼）的；感到讨厌的
-bothering	10	ˈbɔðərɪŋ	v. 打扰( bother的现在分词 ); 烦扰; 迷惑; （使）不安
-bothers	10	ˈbɔðəz	n. 麻烦( bother的名词复数 ); 不便; 令人烦恼的人或事物; 引起麻烦的人或事物	v. 打扰( bother的第三人称单数 ); 烦扰; 迷惑; （使）不安
+bothered	3		a. 烦（恼）的；感到讨厌的
+bothering	3	ˈbɔðərɪŋ	v. 打扰( bother的现在分词 ); 烦扰; 迷惑; （使）不安
+bothers	3	ˈbɔðəz	n. 麻烦( bother的名词复数 ); 不便; 令人烦恼的人或事物; 引起麻烦的人或事物	v. 打扰( bother的第三人称单数 ); 烦扰; 迷惑; （使）不安
 bothersome	7	'bɒðәsәm	a. 讨厌的
 bothie	10	'bɔθi	n. 茅屋, 劳动者的合住小屋
 bothwell	8		博斯韦尔（地名）	柏纬（公司名）
@@ -9414,20 +9414,20 @@ bottle-green	10	ˈbɔtl ɡri:n	a. 深绿色的
 bottle-nosed	10	'bɔtlnəuzd	adj. 有瓶状大鼻子的
 bottle-opener	10	ˈbɔtl ˈəʊpənə	n. 开瓶器
 bottlebrush	9	'bɔtlbrʌʃ	n. 洗瓶刷, 天花菜类
-bottled	5	'bɒtld	a. 瓶装的
+bottled	2	'bɒtld	a. 瓶装的
 bottlefed	@bottlefeed
 bottlefeed	10	'bɒtlfi:d	vt. feed (infants) with a bottle; milk; etc.; 拿牛奶喂养婴儿。
 bottleful	10	'bɒtlfʊl	n. 一瓶之量
 bottlehead	10	'bɒtlhed	剑吻鲸, 巨头鲸
 bottleholder	10	'bɒtlhəʊldə	n. （拳赛中拳师的）随伴人; 瓶架
 bottleneck	6	'bɒtlnek	n. 瓶颈	[经] 瓶颈, 增产障碍
-bottlenecks	10	ˈbɔtlˌneks	n. 瓶颈( bottleneck的名词复数 ); 瓶颈路段（常引起交通堵塞）; （尤指工商业发展的）瓶颈; 阻碍
+bottlenecks	6	ˈbɔtlˌneks	n. 瓶颈( bottleneck的名词复数 ); 瓶颈路段（常引起交通堵塞）; （尤指工商业发展的）瓶颈; 阻碍
 bottlenose	8	'bɔtlnәjz	n. [动]宽吻海豚
 bottler	7	'bɔtlә	n. 装瓶机；装瓶工
-bottlers	10	ˈbɔtləz	n. 灌注机, 灌瓶机( bottler的复数形式 )
-bottles	10	ˈbɔtlz	n. 瓶子( bottle的名词复数 ); （婴儿）奶瓶; 一瓶（的量）; 酒
+bottlers	7	ˈbɔtləz	n. 灌注机, 灌瓶机( bottler的复数形式 )
+bottles	2	ˈbɔtlz	n. 瓶子( bottle的名词复数 ); （婴儿）奶瓶; 一瓶（的量）; 酒
 bottletree	10	'bɒtltri:	瓶木属
-bottling	8	'bɔtliŋ	n. 装瓶	[化] 装瓶
+bottling	2	'bɔtliŋ	n. 装瓶	[化] 装瓶
 bottom	2	'bɒtәm	n. 底部	a. 底部的	vt. 给...装底, 查明真相	vi. 到达底部, 建立基础
 bottom dog	2	ˈbɔtəm dɔɡ	底钩
 bottom drawer	4		最底层的抽屉;嫁妆
@@ -9440,7 +9440,7 @@ bottom-end	10	'bɔtəmend	n. [美国俚语]汽车的底端，下端; 自行车�
 bottom-feeder	10	ˈbɔtəm ˈfi:də	地位或阶级最低者, 牺牲别人或利用别人的不幸来牟取利益的投机份子
 bottom-line	10	'bɒtəml'aɪn	vt. 确切地报出…的最终费用	n. 底线, 最终效益
 bottome	7	'bɔtәum	博顿(姓氏)
-bottomed	10	'bɔtәmd	...底的, 底是...的
+bottomed	7	'bɔtәmd	...底的, 底是...的
 bottomer	10	'bɒtəmər	井底把钓工
 bottoming-out	10	'bɒtəmɪŋ'aʊt	[金融] 证券市场价格跌至底线后回升; 止跌回升
 bottomland	8	'bɔtәmlænd	n. 洼地
@@ -9448,7 +9448,7 @@ bottomless	7	'bɔtәmlis	a. 无底的, 无限的, 深不可测的, 没有根据�
 bottommost	10	'bɒtәmmәust	a. 最低的, 最下的
 bottomrow	10	ˊbɒtәmrou	底行
 bottomry	10	'bɒtәmri	n. 船舶抵押契约	[法] 冒险借贷, 船舶抵押契约
-bottoms	10	'bɔtәms	n. 底部沉积物；残留物；蒸馏残渣；下装；臀部（bottom的复数形式）
+bottoms	2	'bɔtәms	n. 底部沉积物；残留物；蒸馏残渣；下装；臀部（bottom的复数形式）
 bottony	10	'bɔtəni	n. ＝ botonée
 botulinum	8	ˌbɑtʃə'lɑɪnəm	n. 肉毒（杆）菌
 botulism	8	'bɒtjulizm	n. 肉毒中毒	[医] 肉毒中毒
@@ -9464,9 +9464,9 @@ boudeuse	10	bu:'dәuz	一种两人用有靠背和扶手的长沙发
 boudin	9	bu:'dæŋ	<法> n.血肠, 香肠状碎肉
 boudle	10	'bu:dl	布多(英国钢铁厂用重量单位, 等于56磅)
 boudoir	8	'bu:dwɑ:r	n. 闺房
-boudoirs	10	ˈbu:ˌdwɑ:z	n. 闺房( boudoir的复数形式 )
+boudoirs	8	ˈbu:ˌdwɑ:z	n. 闺房( boudoir的复数形式 )	n. 闺房
 bouffant	9	bu:'fɒŋ	a. 鼓胀的, 柔软而膨松的
-bouffants	10	'buːfɒŋ	a. 鼓起的, 蓬松的；向外胀起的	n. 蓬松的发式
+bouffants	9	'buːfɒŋ	a. 鼓起的, 蓬松的；向外胀起的	n. 蓬松的发式
 bouffe	10	bu:f	a. 滑稽的,喜剧性的
 bougainvillaea	9	.bu:gәn'viliә	n. 九重葛属植物
 bougainvillaeas	10	,bu:ɡən'viliə	n. 九重葛（等于bougainvillea）
@@ -9477,15 +9477,15 @@ bouge	10	'bu:dʒ	n. 布什精纺白呢
 bough	6	bau	n. 大树枝
 boughed	10	'baʊd	（树）长有大枝的
 boughpot	10	'bajpɔt	n. 大花瓶, 花束
-boughs	10	baʊz	n. 大树枝( bough的复数形式 )
-bought	10	bɒ:t	a. 买来的	buy的过去式和过去分词
+boughs	6	baʊz	n. 大树枝( bough的复数形式 )	n. 大树枝
+bought	1	bɒ:t	a. 买来的	buy的过去式和过去分词
 boughten	10	'bɒ:tn	a. 买来的
 boughton	9		n. (Boughton)人名；(英)鲍顿
 bougie	10	'bu:ʒi:	n. 蜡烛, 探条	[化] 瓷制多孔滤筒; 栓剂; 探条; 探子
 bouillabaisse	8	,bu:ljә'beis	n. <法>(由数种鱼肉合煮而成的)浓味鱼肉汤
 bouilli	10	'bu:ji:	n. <法>红烧肉
 bouillon	7	'bu:jɔŋ	n. 牛肉清汤	[医] 肉汤
-bouillons	10	ˈbu:jɔŋz	n. 肉汤, 牛肉汤( bouillon的复数形式 )
+bouillons	7	ˈbu:jɔŋz	n. 肉汤, 牛肉汤( bouillon的复数形式 )
 bouk	10	bu:k	n. [苏格兰英语]躯体, 躯干
 bouked	10	bu:k	n. [苏格兰英语]躯体，躯干
 boulangerie	10	bu:lɔŋʒә'ri:	n. <法>=bakery
@@ -9494,14 +9494,14 @@ boulder	4	'bәuldә	n. 大圆石	[机] 圆石, 漂石
 boulder dam	4		顽石坝（美国科罗拉多河上的大坝）
 bouldered	10	'bəʊldə	n. 卵石, 大圆石；巨砾
 boulderer	10	'bəʊldə	博尔德(美国科罗拉多州中北部城市)；= Boulder Canyon
-bouldering	10	'bәuldәriŋ	用大鹅卵石铺的路
-boulders	10	ˈbəʊldəz	n. 卵石( boulder的复数形式 ); 巨砾; （受水或天气侵蚀而成的）巨石; 漂砾
+bouldering	4	'bәuldәriŋ	用大鹅卵石铺的路
+boulders	4	ˈbəʊldəz	n. 卵石( boulder的复数形式 ); 巨砾; （受水或天气侵蚀而成的）巨石; 漂砾
 bouldery	10	'bəʊldərɪ	巨砾的
 boule	9	'bu:li	n. 议会, 下议院, 立法会议
 bouleuterion	10	,bu:,lu:'tiәriɔn	(pl.-teria)(古希腊的)议事厅, 会议室
 boulevard	6	'bu:lәvɑ:d	n. 林荫大道
 boulevardier	10	bu:lvɑ:'djei	n. 逛巴黎林荫大道的常客, 闲荡者, 花花公子
-boulevards	10	ˈbuːləvɑː(r)dz	n. 大街, 林阴大道( boulevard的复数形式 )
+boulevards	6	ˈbuːləvɑː(r)dz	n. 大街, 林阴大道( boulevard的复数形式 )
 boulimia	10	bu :'limiә	善饥, 贪食症, 食欲过盛
 boulle	10	bu:l	n. 镶嵌细工
 boulogne	7	bu'lәun	布伦[法国北部港市](即滨海市洛涅)
@@ -9517,26 +9517,26 @@ bounce off	3	bauns ɔf	试探（某人对某一新设想和意见），大发议
 bounce out	3		坦率说出, 坦白地说：；跳出；冲出：
 bounce out of	3		从…里冲出来
 bounce up	3		跳起,弹起
-bounced	9		n. 空头支票
+bounced	3		n. 空头支票
 bouncer	7	'baunsә	n. 巨大的东西, 巨人, 跳跃的人, 同类中最大者
-bouncers	10	ˈbaunsəz	n. 巨大的东西( bouncer的复数形式 ); 巨人; 跳跃的人; 同类中最大者
-bounces	10	baunsiz	v. 弹回( bounce的第三人称单数 ); （电子邮件）被退回; 拒付; （朝某个方向）颠簸行进
-bouncing	7	'baunsiŋ	a. 跳跃的, 巨大的, 活泼的	[经] 由于资金不足而拒付支票
+bouncers	7	ˈbaunsəz	n. 巨大的东西( bouncer的复数形式 ); 巨人; 跳跃的人; 同类中最大者
+bounces	3	baunsiz	v. 弹回( bounce的第三人称单数 ); （电子邮件）被退回; 拒付; （朝某个方向）颠簸行进
+bouncing	3	'baunsiŋ	a. 跳跃的, 巨大的, 活泼的	[经] 由于资金不足而拒付支票
 bouncy	7	'baunsi	a. 快活的, 精神饱满的, 有弹性的, 自大的
-bound	3	baund	n. 跃, 回跳, 范围, 边界	a. 受约束的, 装有封面的, 有义务的, 关联的, 被束缚的, 准备去...的, 便秘的	vi. 跳跃, 弹起	vt. 使跳, 限制, 形成...的疆界
-bound for	3	baund fɔ:	驶往
-bound form	3	baund fɔ:m	n. 束缚型（必须与他字连用而无法独立成字的部分）
-bound off	3	baund ɔf	跳开
-bound up	3	baund ʌp	跃上
-boundaries	10	'baʊndri	n. 分界线( boundary的名词复数 ); 范围; 使球越过边界线的击球（得加分）; 疆界
+bound	2	baund	n. 跃, 回跳, 范围, 边界	a. 受约束的, 装有封面的, 有义务的, 关联的, 被束缚的, 准备去...的, 便秘的	vi. 跳跃, 弹起	vt. 使跳, 限制, 形成...的疆界
+bound for	2	baund fɔ:	驶往
+bound form	2	baund fɔ:m	n. 束缚型（必须与他字连用而无法独立成字的部分）
+bound off	2	baund ɔf	跳开
+bound up	2	baund ʌp	跃上
+boundaries	3	'baʊndri	n. 分界线( boundary的名词复数 ); 范围; 使球越过边界线的击球（得加分）; 疆界
 boundary	3	'baundri	n. 边界, 分界线	[计] 边界
 boundary peak	3		邦德里峰(美国内华达州西南部山峰, 该州最高点)
-bounded	8	'baundid	a. 有界限的
+bounded	2	'baundid	a. 有界限的
 bounden	9	'baundәn	a. 有责任的
 bounder	9	'baundә	n. 粗鲁的人, 暴发户
 bounderish	10	'baʊndərɪʃ	a. 具有粗鲁人(或无赖、暴发户等)特点的, 粗鲁的, 粗俗的, 粗鄙的
-bounders	10	ˈbaundəz	n. 粗鲁的人, 暴发户( bounder的复数形式 )
-bounding	9	baundɪŋ	v. 跳( bound的现在分词 ); 弹回; 向上弹; 向上跳
+bounders	9	ˈbaundəz	n. 粗鲁的人, 暴发户( bounder的复数形式 )
+bounding	2	baundɪŋ	v. 跳( bound的现在分词 ); 弹回; 向上弹; 向上跳
 boundless	6	'baundlis	a. 无限的, 无边无际的	[经] 无限的
 boundlessly	9	'baʊndlɪslɪ	adv. 无穷地, 无限地
 boundlessment	10	ˊbaundlismәnt	n. 无穷;无限
@@ -9546,14 +9546,14 @@ bounteous	9	'bauntiәs	a. 慷慨的, 充足的, 宽裕的
 bounteously	10	'baʊntɪəslɪ	adv. 慷慨地, 丰富地
 bounteousness	10	ˊbauntiәsnis	n. 慷慨;富裕
 bountied	10	'baʊntɪ	n. 慷慨；丰富；奖励金；赠款	vt. 发给…奖金等；为…而发给赏金	vi. 以赏金等形式发放
-bounties	10	ˈbauntiz	n. （由政府提供的）奖金( bounty的名词复数 ); 赏金; 慷慨; 大方
+bounties	5	ˈbauntiz	n. （由政府提供的）奖金( bounty的名词复数 ); 赏金; 慷慨; 大方
 bountiful	7	'bauntiful	a. 慷慨的, 宽大的
 bountifully	9	'baʊntɪfəlɪ	adv. 慷慨地
 bountifulness	10	ˊbauntifulnis	n. 慷慨
 bounty	5	'baunti	n. 慷慨, 宽大, 礼物	[经] 奖励金, 补贴
 bouquet	5	bu'kei	n. 花束	[医] 丛, 酒香, 末梢分极
 bouquetiere	10	bjkә'tjeәr	<法> adj.[烹]加蔬菜作配菜的
-bouquets	10	ˈbukeiz	n. 花束( bouquet的复数形式 ); （酒的）芳香
+bouquets	5	ˈbukeiz	n. 花束( bouquet的复数形式 ); （酒的）芳香
 bourbon	6	'buәbәn	[机] 波旁
 bourd	10	bu:d	n. [废语]玩耍；玩笑
 bourder	10	'bu:də	n. [废语]玩耍的人；开玩笑的人
@@ -9577,7 +9577,7 @@ bourre	10	'bʊə	n. 优级废丝
 bourree	10	bʊ'reɪ	n. <法>法国十七世纪活泼的奥弗涅舞蹈
 bourride	10	bj'ri:d	n. [烹]蒜味蛋黄鱼羹
 bourse	9	buәs	n. 交易所	[医] 囊状组织
-bourses	10	buəsiz	n. （非英语国家, 尤指法国的）股票交易所( bourse的复数形式 )
+bourses	9	buəsiz	n. （非英语国家, 尤指法国的）股票交易所( bourse的复数形式 )
 bourtree	10	'bjәtri:	n. <英> [植]西洋接骨木
 bouse	10	bu:z	[航海](用索[船]具等)拉, 升起, 任何饮料, 酒, 饮(酒), 痛饮
 bouser	10	bu:z	n. , vi. boused, bousing booze的旧体[亦作 bowse]
@@ -9586,12 +9586,12 @@ bousy	10	'baʊzɪ	醉的, 好酒的
 bout	4	baut	n. 一回, 回合, 较量	[医] 发作
 boutade	10	bu:'tɑ:d	念头, 怪念头, 反复无常
 boutique	5	bu:'ti:k	n. 专卖流行衣服的小商店
-boutiques	10	bu:ˈti:ks	n. 时装用品小商店, 流行女装商店, 精品店( boutique的复数形式 )
+boutiques	5	bu:ˈti:ks	n. 时装用品小商店, 流行女装商店, 精品店( boutique的复数形式 )
 boutiquier	10	,bu:ti:'kjei	n. (尤指专售妇女服饰的)时装商店店主
 boutonniere	9		[医] 钮孔状切开术(尿道)
 boutros	9		n. (Boutros)人名；(法)布特罗；(阿拉伯)布特罗斯
 boutros-ghali	10	ˈbu:trəʊsˈgɑ:li:	包特罗斯-盖里（埃及外交官，曾担任联合国秘书长(1992年-1996年）)
-bouts	10	bauts	n. 拳击（或摔跤）比赛( bout的复数形式 ); 一段（工作）; （尤指坏事的）一通; （疾病的）发作
+bouts	4	bauts	n. 拳击（或摔跤）比赛( bout的复数形式 ); 一段（工作）; （尤指坏事的）一通; （疾病的）发作
 bouzouki	10	bu:'zu:ki	(=bousouki)布祖基琴,希腊曼陀琳(琴)
 bouzoukia	10	bu:'zu:kiә	bouzouki的复数
 bovarism	10	'bәuvәrizm	n. 包法利式的浪漫人生观
@@ -9631,12 +9631,12 @@ bowdlerise	10	'bəʊdləˌraɪz	vt. 删除（书刊、剧本等中）有伤风�
 bowdlerism	10	'baudlәrizm	n. 删除
 bowdlerization	10	baudlәraiˊzeiʃәn	n. 任意删改
 bowdlerize	8	'baudlәraiz	vt. 删除, 删改
-bowdlerized	10	ˈbaudləraizd	v. 删除（书刊、剧本等中）有伤风化的词语或场面( bowdlerize的过去式和过去分词 )
-bowdlerizes	10	ˈbaudləraiziz	v. 删除（书刊、剧本等中）有伤风化的词语或场面( bowdlerize的第三人称单数 )
-bowdlerizing	10	ˈbaudləraizɪŋ	v. 删除（书刊、剧本等中）有伤风化的词语或场面( bowdlerize的现在分词 )
+bowdlerized	8	ˈbaudləraizd	v. 删除（书刊、剧本等中）有伤风化的词语或场面( bowdlerize的过去式和过去分词 )
+bowdlerizes	8	ˈbaudləraiziz	v. 删除（书刊、剧本等中）有伤风化的词语或场面( bowdlerize的第三人称单数 )
+bowdlerizing	8	ˈbaudləraizɪŋ	v. 删除（书刊、剧本等中）有伤风化的词语或场面( bowdlerize的现在分词 )
 bowdrill	10	'bәjdril	n. (原始人用来取火或钻洞的)弓钻
 bowe	6		n. 鲍（男子名）
-bowed	8	bәud	a. 弯如弓的, 低垂的
+bowed	4	bәud	a. 弯如弓的, 低垂的
 bowel	4	'bauәl	n. 肠, 内脏, 内部	vt. 挖...的内脏
 boweled	10	'baʊəl	n. 肠；内部；同情	vt. 将……的肚肠取出
 boweling	10	'baʊəl	n. 肠；内部；同情	vt. 将……的肚肠取出
@@ -9647,7 +9647,7 @@ bower	7	'bauә	n. 凉亭, 树阴处
 bowerbird	9	'bauәbә:d	n. 园丁鸟(产于澳洲和新几内亚)
 bowered	10	'baʊərd	a. 凉亭的, 有树荫的
 boweries	10	'bauəri	a. 有亭子的；有树荫的	n. 种植园或农场；酒徒充斥的街区	n. (Bowery)人名；(英)鲍厄里
-bowers	8		n. 英国宝禾（一家生产测试测量仪器和材料性能检测设备的跨国集团公司）；鲍尔斯（姓氏）
+bowers	7		n. 英国宝禾（一家生产测试测量仪器和材料性能检测设备的跨国集团公司）；鲍尔斯（姓氏）
 bowery	10	'bauәri	a. 有亭子的, 像亭子的, 有树荫的
 bowes	8		n. (Bowes)人名；(英、西)鲍斯
 bowfin	10	'bәjfin	n. 北美产淡水鱼的一种
@@ -9658,7 +9658,7 @@ bowhunt	10	'bәjhʌnt	vi.& vt.用弓箭狩猎
 bowhunter	8	bəʊ'hʌntə	[体]弓猎手
 bowhunting	9	'bəuhʌntiŋ	[体]弓猎
 bowie	7	'bәui	n. 鲍伊猎刀
-bowing	8	'bauiŋ	n. 运弓法
+bowing	4	'bauiŋ	n. 运弓法
 bowk	10	bu:k	地层破裂声
 bowknot	10	'bәunɒt	n. 蝴蝶结
 bowl	2	bәul	n. 碗, 木球, 大酒杯	v. 滚木球, 快而稳地行驶
@@ -9674,19 +9674,19 @@ bowlegged	8	'bәulegd	a. 弯腿的
 bowlegs	10	ˊboulegs	弓形腿
 bowler	4	'bәulә	n. 玩滚球的人, 玩球戏的人, 投球手
 bowler hat	4		圆顶礼帽
-bowlers	10	ˈbəʊləz	n. （板球）投球手( bowler的复数形式 ); 圆顶高帽
+bowlers	4	ˈbəʊləz	n. （板球）投球手( bowler的复数形式 ); 圆顶高帽
 bowles	7		n. (Bowles)人名；(英)鲍尔斯
 bowley	9		n. (Bowley)人名；(英)鲍利
 bowlful	9	'bәulful	n. 一满碗
 bowline	9	'bәulin 'bәulain	n. 单套结；帆脚索
-bowling	5	'bәuliŋ	n. 保龄球戏
-bowling alley	5	ˈbəuliŋ ˈæli	n. 保龄球场, 狭长木制跑道
-bowling green	5	ˈbəuliŋ ɡri:n	n. 玩滚木球草地, 草地保龄球场
-bowling shoe	5		保龄球鞋
+bowling	2	'bәuliŋ	n. 保龄球戏
+bowling alley	4	ˈbəuliŋ ˈæli	n. 保龄球场, 狭长木制跑道
+bowling green	2	ˈbəuliŋ ɡri:n	n. 玩滚木球草地, 草地保龄球场
+bowling shoe	2		保龄球鞋
 bowling-alley	10	ˈbəuliŋ ˈæli	n. 保龄球道
-bowls	8		n. 滚木球戏
+bowls	2		n. 滚木球戏
 bowman	7	'bәumәn	n. 弓射手, 持弓的兵, 船首的划手
-bowmen	10	'bəʊmən	n. 弓箭手(bowman的复数)
+bowmen	7	'bəʊmən	n. 弓箭手(bowman的复数)	n. 弓射手, 持弓的兵, 船首的划手
 bowness	9		n. (Bowness)人名；(英)鲍内斯
 bowpot	10	'bajpɔt	n. 大花瓶, 花束
 bowrider	9	'bau,raidə	n. (设有座位的)汽船, 汽艇
@@ -9724,17 +9724,17 @@ box up	1		装箱, 困住
 boxberry	10	bɒks'berɪ	鹿蹄草, 鹿蹄草的果实, 蔓虎刺的一种
 boxboard	10	'bɔksbɔ:d	n. 硬纸板	[化] 箱纸板
 boxcar	7	'bɒkskɑ:	n. 有盖货车	[电] 转换盒
-boxed	7	bɔkst	a. 醉酒的
+boxed	1	bɔkst	a. 醉酒的
 boxer	5	'bɒksә	n. 拳师
 boxer shorts	5	ˈbɔksə ʃɔ:ts	n. 拳击短裤, 男式平腿泳裤; 男贴身短裤
 boxfish	10	'bɒksfɪʃ	热带产的一种硬鳞鱼
 boxful	9	'bɒksful	n. 一箱的
 boxhaul	10	'bɒkshɒ:l	vt. 使船顺风势转向
-boxing	4	'bɒksiŋ	n. 拳击	[医] 围模(牙科)
-boxing day	4		n. 节礼日；圣诞节后的第一个工作日
-boxing glove	4		拳击手套
-boxing match	4	ˈbɔksɪŋ mætʃ	n. 拳赛
-boxing ring	4	ˈbɔksɪŋ riŋ	n. 拳赛场地
+boxing	1	'bɒksiŋ	n. 拳击	[医] 围模(牙科)
+boxing day	1		n. 节礼日；圣诞节后的第一个工作日
+boxing glove	3		拳击手套
+boxing match	2	ˈbɔksɪŋ mætʃ	n. 拳赛
+boxing ring	2	ˈbɔksɪŋ riŋ	n. 拳赛场地
 boxkeeper	10	'bɒkski:pər	n. 包厢管理员
 boxlike	8	'bɒkslaik	a. 像箱子一样的
 boxman	10	bɒks'mæn	洗煤工，高炉称料工
@@ -9762,15 +9762,15 @@ boyce	8		[计] 鲍依斯
 boychick	10	bɔɪt'ʃɪk	n. 小朋友, 小孩
 boychik	10	'bɔitʃik	n. <美俚>男孩, 小伙子, 小青年
 boycott	5	'bɒikɒt	n. 联合抵制	vt. 联合抵制
-boycotted	10	ˈbɔikɔtid	v. 抵制, 拒绝参加( boycott的过去式和过去分词 )
-boycotts	10	ˈbɔikɔts	n. （对某事物的）抵制( boycott的名词复数 )	v. 抵制, 拒绝参加( boycott的第三人称单数 )
+boycotted	5	ˈbɔikɔtid	v. 抵制, 拒绝参加( boycott的过去式和过去分词 )
+boycotts	5	ˈbɔikɔts	n. （对某事物的）抵制( boycott的名词复数 )	v. 抵制, 拒绝参加( boycott的第三人称单数 )
 boyd	5	bɔid	n. 博伊德（姓氏）
 boyer	9		n. 波伊尔（姓氏）
 boyes	9		n. (Boyes)人名；(法)布瓦耶；(英)博伊斯
 boyfriend	3	'bɔifrend	n. 男朋友
 boyfriend bomb	3		喜欢的人突然提到自己有男朋友
 boyfriend drop	3		在谈话中巧妙提及自己有男朋友，以阻止他人追求
-boyfriends	10	ˈbɔɪˌfrendz	n. 男朋友( boyfriend的复数形式 ); （女子的）情人, 情夫
+boyfriends	3	ˈbɔɪˌfrendz	n. 男朋友( boyfriend的复数形式 ); （女子的）情人, 情夫
 boyhood	6	'bɒihud	n. 少年时代
 boyish	6	'bɒiiʃ	a. 男孩的, 像男孩的
 boyishly	8	'bɔɪɪʃlɪ	adv. 少年地, 稚气地
@@ -9813,10 +9813,10 @@ brace oneself for	5	breis wʌnˈself fɔ:	做好准备
 brace oneself up	5		打起精神
 brace root	4	breis ru:t	支柱根
 brace up	4		打起精神, 下定决心
-braced	10	breist	a. 撑牢的；拉牢的；支撑的
+braced	4	breist	a. 撑牢的；拉牢的；支撑的
 bracelet	5	'breislit	n. 手镯	[医] 手镯, 腕带, 腕纹(掌侧横列腕部的线纹)
 braceleted	10	'breislitid	a. 戴手镯的
-bracelets	10	b'reɪslɪts	n. 手镯, 臂镯( bracelet的复数形式 )
+bracelets	5	b'reɪslɪts	n. 手镯, 臂镯( bracelet的复数形式 )
 bracer	10	'breisә	n. 支撑者, 保护带
 bracero	8	brә'serәu	n. <美>(合法入境干农活的) 墨西哥短期合同工
 bracewell	8		n. (Bracewell)人名；(英)布雷斯韦尔
@@ -9854,7 +9854,7 @@ brachytherapy	10	,bræki'θerəpi	n. [特医] 短距离放射治疗；短程疗�
 brachytracheae	10	,bræki,trә'kii:	短气管
 brachyural	10	b'rækjʊərəl	短尾的
 brachyuran	10	,bræki'jurәn	n. 短尾亚目甲壳动物, 蟹
-bracing	7	'breisiŋ	a. 新鲜的, 凉爽的, 爽快的, 振奋精神的	n. 联条, 支撑物, 支柱, 背带
+bracing	4	'breisiŋ	a. 新鲜的, 凉爽的, 爽快的, 振奋精神的	n. 联条, 支撑物, 支柱, 背带
 bracingly	9		令人振奋地
 braciola	10	brɑ:tʃ'әulә	n. 酒烩肉卷
 braciole	10	brɑ:tʃi'əulə,-lei	n. 酒烩肉卷
@@ -9865,7 +9865,7 @@ bracket	4	'brækit	n. 支架, 括弧, 托架	vt. 装托架, 括入括弧	[计] �
 bracket creep	4	ˈbrækit kri:p	（纳税人）额外负担
 bracket fungus	5	ˈbrækit ˈfʌŋɡəs	檐状菌, 多孔菌
 bracket off	4		暂搁,暂不考虑
-bracketed	9	'brækətɪd	v. 把…括在括弧内( bracket的过去式和过去分词 ); 把…归为一类
+bracketed	4	'brækətɪd	v. 把…括在括弧内( bracket的过去式和过去分词 ); 把…归为一类
 bracketing	9	'brækitiŋ	[计] 括入括号
 brackish	7	'brækiʃ	a. 有盐味的, 令人不快的	[机] 微有碱味的
 brackley	8		n. (Brackley)人名；(英)布拉克利
@@ -9885,7 +9885,7 @@ bradenhead	10	'breidәn,hed	填料函式套管头
 bradford	4	'brædfәd	n. 布拉德福德（英格兰北部城市）
 bradley	5	'brædli	n. 布兰得利（男子名）
 bradoon	10	brə'du:n	[体]小勒衔
-brads	10	brædz	n. 曲头钉( brad的名词复数 )
+brads	7	brædz	n. 曲头钉( brad的名词复数 )
 bradshaw	6	'brædʃɔ:	n. (尤指全英的)火车时刻表
 bradstreet	8		布拉德斯特里特（人名）
 bradwell	9		n. (Bradwell)人名；(英)布拉德韦尔
@@ -9913,25 +9913,25 @@ braganza	10	brəˈgænzə	布拉甘扎（自1822年至1889年间同时控制巴�
 bragg	5	bræ^	[计] 布拉格
 braggadocio	8	.brægә'dәutʃiәu	n. 自夸, 吹牛大王
 braggart	8	'brægәt	n. 吹牛者, 自夸者	a. 吹牛的, 自夸的
-braggarts	10	'brægət; -ɑːt	n. 吹嘘；好自夸者；大言者	a. 吹牛的；自夸的
-bragged	10	bræɡd	v. 自夸, 吹嘘( brag的过去式和过去分词 )
+braggarts	8	'brægət; -ɑːt	n. 吹嘘；好自夸者；大言者	a. 吹牛的；自夸的
+bragged	5	bræɡd	v. 自夸, 吹嘘( brag的过去式和过去分词 )
 bragger	10	'brægә	n. 吹牛
-bragging	8		n. 吹牛
+bragging	5		n. 吹牛
 braggy	10	'bræɡɪ	a. [美国口语]吹嘘的, 吹牛的, 自夸的
-brags	10	bræɡz	v. 自夸, 吹嘘( brag的第三人称单数 )
+brags	5	bræɡz	v. 自夸, 吹嘘( brag的第三人称单数 )	n. 吹牛	v. 吹牛
 brahma	10	'brɑːmə	n. 梵天（印度教主神之一）
 brahmacharya	10	,brɑ:mә'tʃɑ:rjә	n. (婆罗门教的)禁欲,独身
 brahman	9	'brɑ:mәn	n. 婆罗门之一员
 brahmin	8	'brɑ:min	n. 婆罗门, 僧侣
 brahminic	10	brɑ:'minik	a. Brahmin的变形
 brahminical	10	brɑ:'minikəl	a. Brahmin的变形
-brahmins	10	ˈbrɑ:minz	n. 婆罗门, 教养好的人( Brahmin的名词复数 )
+brahmins	8	ˈbrɑ:minz	n. 婆罗门, 教养好的人( Brahmin的名词复数 )
 brahms	7	brɑ:mz	n. 布拉姆斯（姓氏）
 braid	5	breid	n. 辫子, 穗带	vt. 编成辫, 镶边
-braided	6	'breidid	a. 编辫子的；有饰带镶缀的
+braided	5	'breidid	a. 编辫子的；有饰带镶缀的
 braider	10	'breidә	n. 编穗带的人, 缝辫机, 穗带制作机	[化] 编织机
-braiding	9	'breidiŋ	[计] 穿线
-braids	10	breɪdz	n. 发辫( braid的名词复数 ); 辫子; 穗带; 辫带	v. 把（头发）编成辫子( braid的第三人称单数 ); 把…编成穗带; （用饰带等）镶缀; 编织
+braiding	5	'breidiŋ	[计] 穿线
+braids	5	breɪdz	n. 发辫( braid的名词复数 ); 辫子; 穗带; 辫带	v. 把（头发）编成辫子( braid的第三人称单数 ); 把…编成穗带; （用饰带等）镶缀; 编织
 brail	10	breil	n. 卷帆索, 抄网	vt. 用卷帆索卷, 用抄网捞
 brailed	10	breild	v. 用卷帆索卷, 以抄网捞( brail的过去式和过去分词 )
 brailer	10	b'reɪlər	大型抄网的起网机
@@ -9964,7 +9964,7 @@ braincase	9	'breinkeis	n. 脑壳
 brainchild	7	'breintʃaild	n. 脑力劳动的产物
 braindamaged	10	ˊbreindæmidʒid	n. (电)脑损坏;(电)脑受损
 braine	9		n. (Braine)人名；(英)布雷恩；(法)布雷纳
-brained	10	breɪnd	a. 有头脑的, 有思想的
+brained	2	breɪnd	a. 有头脑的, 有思想的
 brainfag	10	'breinfæ^	n. 脑疲劳
 brainiac	9	'breɪnɪæk	n. 才智非凡的人, 智力超群的人
 brainier	10	ˈbreiniə	a. 有头脑的, 聪明的, 多智的( brainy的比较级 )
@@ -9973,21 +9973,21 @@ brainish	10	'breɪnɪʃ	a. 任性的, 冲动的
 brainless	8	'breinlis	a. 无头脑的, 愚笨的
 brainpan	9	'breinpæn	n. 头盖骨
 brainpower	8	'breinpauә	n. 智能, 智囊
-brains	10	'breinz	n. 智力, 脑髓	[法] 智能, 智囊
+brains	2	'breinz	n. 智力, 脑髓	[法] 智能, 智囊
 brainsick	10	'breinsik	a. 神经错乱的, 疯狂的
 brainstem	8		n. 脑干
 brainstorm	7	'breinstɒ:m	n. 灵机一动	v. 集体讨论
 brainstormed	10	ˈbreɪnˌstɔ:md	v. 集中各人智慧猛攻( brainstorm的过去式和过去分词 )
 brainstorming	7	'brein,stɔ:miŋ	自由讨论, 发表独创[创造]性意见, 智力爆发
-brainstorms	10	ˈbreɪnˌstɔ:mz	n. <英><非正> 脑猝病( brainstorm的名词复数 ); 计上心头; 突来的灵感; 集体研讨	v. 集中各人智慧猛攻( brainstorm的第三人称单数 )
+brainstorms	7	ˈbreɪnˌstɔ:mz	n. <英><非正> 脑猝病( brainstorm的名词复数 ); 计上心头; 突来的灵感; 集体研讨	v. 集中各人智慧猛攻( brainstorm的第三人称单数 )
 brainteaser	10	'brein.ti:zә	n. 难题, 谜
 braintree	7	'brein,tri:	n. 布伦特里（美国地名）
 brainwash	7	'breinwɒʃ	n. 洗脑	vt. 对人洗脑
-brainwashed	9	ˈbreɪnˌwɔʃt	v. <贬>对…进行洗脑, 把某种思想强加于, 通过宣传灌输说服( brainwash的过去式和过去分词 )
-brainwashes	10	ˈbreɪnˌwɔʃiz	v. <贬>对…进行洗脑, 把某种思想强加于, 通过宣传灌输说服( brainwash的第三人称单数 )
-brainwashing	9	'breinwɒʃiŋ	n. 洗脑
+brainwashed	7	ˈbreɪnˌwɔʃt	v. <贬>对…进行洗脑, 把某种思想强加于, 通过宣传灌输说服( brainwash的过去式和过去分词 )
+brainwashes	7	ˈbreɪnˌwɔʃiz	v. <贬>对…进行洗脑, 把某种思想强加于, 通过宣传灌输说服( brainwash的第三人称单数 )
+brainwashing	7	'breinwɒʃiŋ	n. 洗脑
 brainwave	8	'breinweiv	n. 脑(电)波, 灵感
-brainwaves	10	breɪn'weɪvz	n. 脑波, 灵机( brainwave的复数形式 )
+brainwaves	8	breɪn'weɪvz	n. 脑波, 灵机( brainwave的复数形式 )
 brainwork	10	'breinwә:k	n. 脑力工作, 劳心工作
 brainworker	10	'breinwә:kә	n. 脑力劳动者, 劳心的人
 brainworm	10	ˈbreɪnˌwɜ:m	脑线虫
@@ -9995,8 +9995,8 @@ brainy	7	'breini	a. 脑筋好的, 聪明的
 braise	7	breiz	vt. 炖, 蒸
 braised	7	breɪzd	a. 炖熟的, 焖熟的, 用文火炖到全熟的	v. 炖, 焖( braise的过去式和过去分词 )
 braiser	10	b'reɪzər	火[蒸]锅
-braises	10	breiziz	v. 炖, 焖( braise的第三人称单数 )
-braising	9	breɪzɪŋ	v. 炖, 焖( braise的现在分词 )
+braises	7	breiziz	v. 炖, 焖( braise的第三人称单数 )	vt. 炖, 蒸
+braising	7	breɪzɪŋ	v. 炖, 焖( braise的现在分词 )	vt. 炖, 蒸
 brait	10	breit	粗金刚石, 未研磨的金刚石
 braithwaite	7		n. (Braithwaite)人名；(西)布雷斯韦特；(英)布雷思韦特
 braize	10	breiz	vt. 炖, 蒸
@@ -10006,13 +10006,13 @@ brake light	4	breik lait	煞车灯
 brake pad	4	breik pæd	闸片
 brake system	4	breik ˈsistəm	制动系统
 brake-van	10	b'reɪkv'æn	司闸车; 守车
-braked	10	breikt	v. 刹（车）( brake的过去式和过去分词 )
+braked	4	breikt	v. 刹（车）( brake的过去式和过去分词 )
 brakeman	8	'breikmәn	n. 司闸员, 制动手
 braker	10	breɪkə	辊捏工
 brakesman	10	'breiksmәn	n. 司闸员, 制动手
 brakevan	10	breɪ'kevən	n. （火车上的）司闸车, 守车
 brakie	10	'breiki	n. <口>(火车上的)司闸员,制动手
-braking	8	'breikiŋ	v. 制动系统；刹车；制动（brake的现在分词）
+braking	4	'breikiŋ	v. 制动系统；刹车；制动（brake的现在分词）
 braky	10	b'reɪkɪ	a. 多刺丛的, 多矮树林的
 brale	10	breil	(测洛氏硬度用)金刚石锥头
 braless	9	'brɑ:lis	a. 不戴胸罩的
@@ -10020,8 +10020,8 @@ bram	9	bræm	n. 布拉姆（男子名）
 bramah	10	'brɑ:mә	(Bramah 创制的)布拉马式机具, [Bramah ]布拉马(Joseph, 1748-1814, 英国发明家)
 bramble	7	'bræmbl	n. 荆棘, 悬钩子属植物, 黑莓
 brambled	10	b'ræmbld	长满灌木的
-brambles	10	b'ræmblz	n. 荆棘( bramble的复数形式 )
-brambling	10	'bræmbliŋ	n. 燕雀
+brambles	7	b'ræmblz	n. 荆棘( bramble的复数形式 )	n. 荆棘, 悬钩子属植物, 黑莓
+brambling	7	'bræmbliŋ	n. 燕雀
 brambly	10	'bræmbli	a. 荆棘多的, 有刺的
 bramhall	9		n. (Bramhall)人名；(英)布拉姆霍尔
 bramley	8	'bræmli	n. (供烹食的)绿色大苹果
@@ -10037,7 +10037,7 @@ branch off	2		分叉
 branch out	2		长出枝条, 扩展范围
 branch water	2	brɑ:ntʃ ˈwɔ:tə	<美>小溪流的水; 清水
 brancheae	10	'bræŋkii:	书肺(蜘蛛)
-branched	8		a. 分枝的；枝状的；有枝的
+branched	2		a. 分枝的；枝状的；有枝的
 branchery	10	'brɑ:ntʃəri; 'bræn-	n. [总称] [书面语] 树枝
 branchia	10	'bræŋkiә	n. 鳃	[医] 鳃
 branchiae	10	b'ræŋkɪi:	n. 鳃; 鳃( branchia的名词复数 )
@@ -10046,7 +10046,7 @@ branchiate	10	'bræŋkiit	a. 有鳃的
 branchiferous	10	bræŋ'kifərəs	a. =branchiate
 branchiform	10	'bræŋkifɔ:m	形状象鳃的
 branchiness	10	b'rɑ:ntʃɪnəs	分枝性
-branching	7	'bræntʃiŋ	n. 分歧	a. 发枝的, 分歧的
+branching	2	'bræntʃiŋ	n. 分歧	a. 发枝的, 分歧的
 branchiopneustic	10	,bræŋkiɔp'nju:stik	(昆虫)靠鳃呼吸的
 branchiopod	10	'bræŋkiәpɔd	n. & adj.鳃足动物(的),叶足动物(的)
 branchiopoda	10	brɑ:ntʃaɪɒpəʊ'də	鳃足类
@@ -10067,16 +10067,16 @@ brand new	3		崭新的,全新的
 brand-name	10	'brænd,neim	a. 著名品牌的
 brand-new	7		a. 崭新的
 brandade	9	brɔŋ'dɑ:d	n. 奶油烙(鳕)鱼,鱼羹
-branded	7	'brændid	a. 名牌商标的；打有烙印的；[英方]有斑纹的（等于brindled）
+branded	3	'brændid	a. 名牌商标的；打有烙印的；[英方]有斑纹的（等于brindled）
 brandenburg	8	'brændənbə:ɡ	n. 勃兰登堡（德国城市）
 brander	10	'brændә	n. 打烙印的人
 brandied	9	'brændid	[机] 用白兰地酒增加香味的
-brandies	10	ˈbrændiz	n. 白兰地酒( brandy的名词复数 )
-branding	8		[法] 刺字刑, 烙印
+brandies	4	ˈbrændiz	n. 白兰地酒( brandy的名词复数 )
+branding	3		[法] 刺字刑, 烙印
 brandish	6	'brændiŋ	vt. 挥, 挥舞	n. 挥舞
-brandished	10	ˈbrændɪʃt	v. 挥舞( brandish的过去式和过去分词 ); 炫耀
-brandishes	10	ˈbrændɪʃiz	v. 挥舞( brandish的第三人称单数 ); 炫耀
-brandishing	10	ˈbrændɪʃɪŋ	v. 挥舞( brandish的现在分词 ); 炫耀
+brandished	6	ˈbrændɪʃt	v. 挥舞( brandish的过去式和过去分词 ); 炫耀
+brandishes	6	ˈbrændɪʃiz	v. 挥舞( brandish的第三人称单数 ); 炫耀
+brandishing	6	ˈbrændɪʃɪŋ	v. 挥舞( brandish的现在分词 ); 炫耀
 brandling	10	'brændliŋ	n. 红蚯蚓, 幼鲑
 brando	7	ˈbrændəʊ	布兰多； 布兰多
 brandon	7		n. 布兰登（男子名）
@@ -10107,7 +10107,7 @@ brants	10	brænts	n. 黑雁( brant的名词复数 )
 branwell	8		n. (Branwell)人名；(英)布兰韦尔
 braque	6		布拉克（人名）
 brash	6	bræʃ	a. 性急的, 仓促的, 无礼的, 傲慢的	n. 胃灼热, 骤雨, 碎石堆
-brasher	10	bræʃə	a. 傲慢的( brash的比较级 ); 轻率的; 易碎的; 脆的
+brasher	6	bræʃə	a. 傲慢的( brash的比较级 ); 轻率的; 易碎的; 脆的
 brashly	9	'bræʃlɪ	adv. 胃灼热地, 骤雨般地
 brashness	8	'bræʃnəs	n. 自以为是, 莽撞无礼
 brasier	10	'breizjә(r)	n. 火盆, 黄铜匠
@@ -10141,7 +10141,7 @@ brassicin	10	'bræsisin	蔓菁苷, 异鼠李黄酮葡糖苷
 brassie	10	'brɑ:si	n. (棒头镶有铜皮的)2号高尔夫球棒
 brassier	10	ˈbrɑ:siə	a. 象黄铜的, 厚脸皮的( brassy的比较级 )
 brassiere	7	'bræsiә	n. 奶罩
-brassieres	10	ˈbræsiəz	n. 奶罩( brassiere的复数形式 )
+brassieres	7	ˈbræsiəz	n. 奶罩( brassiere的复数形式 )	n. 奶罩
 brassware	10	'brɑ:sweә(r)	n. [总称]黄铜制品, 黄铜器皿
 brasswind	10	'brɑ:s'wind	a. 铜管乐器的
 brassy	7	'bræsi	a. 似黄铜的, 厚脸皮的	n. 铜头高尔夫球棍
@@ -10149,7 +10149,7 @@ brastil	10	'bræstil	压铸黄铜
 brat	6	bræt	n. 乳臭未干的小孩, 小孩	[机] 不煤, 原煤
 bratchet	10	'brætʃit	母猎狗
 bratislava	8	,bræti'slɑ:vә	布拉迪斯拉发[捷克斯洛伐克中南部城市]
-brats	10	bræts	n. 调皮捣蛋的孩子( brat的复数形式 )
+brats	6	bræts	n. 调皮捣蛋的孩子( brat的复数形式 )	n. 乳臭未干的小孩, 小孩	[机] 不煤, 原煤
 brattice	10	b'rættaɪs	n. 临时木建筑； （矿坑通气用的）风幛, 隔墙, 风帘; 风墙
 bratticed	10	'brætɪs	n. 间壁；隔板；风布
 brattices	10	'brætɪs	n. 间壁；隔板；风布
@@ -10166,12 +10166,12 @@ bravadoes	10	brəˈvɑ:dəʊz	n. 逞能( bravado的名词复数 ); 虚张声势;
 brave	3	breiv	a. 勇敢的, 美好的, 华丽的	n. 勇敢者	vt. 勇敢地面对
 brave it out	3		勇敢地挺过去
 brave the weather	3		顶风冒雨,不顾恶劣的天气
-braved	10	breivd	v. 勇敢面对, 不怕, 不顾( brave的过去式和过去分词 )
+braved	3	breivd	v. 勇敢面对, 不怕, 不顾( brave的过去式和过去分词 )
 bravely	6	'breivli	adv. 勇敢地
 braveness	10	'breivnis	n. 勇敢, 华饰, 华丽
 bravery	6	'breivәri	n. 勇敢
-braves	10	breivz	n. 勇敢的人( brave的名词复数 ); 美洲印第安武士	v. 勇敢面对, 不怕, 不顾( brave的第三人称单数 )
-braving	10	breivɪŋ	v. 勇敢面对, 不怕, 不顾( brave的现在分词 )
+braves	3	breivz	n. 勇敢的人( brave的名词复数 ); 美洲印第安武士	v. 勇敢面对, 不怕, 不顾( brave的第三人称单数 )
+braving	3	breivɪŋ	v. 勇敢面对, 不怕, 不顾( brave的现在分词 )
 bravissimo	10	brɑ:'vi:si:mɔ:	<意>Ⅰint.太好了!好极啦!
 bravo	8	'brɑ:vәu	n. 亡命徒, 喝彩	interj. 好啊	vt. 喝彩
 bravoes	10	brɑː'vəʊ; 'brɑːvəʊ	n. 喝彩；亡命徒	vt. 喝彩	int. 好极了	n. (Bravo)人名；(英、法、西、意、葡、塞)布拉沃
@@ -10179,10 +10179,10 @@ bravoite	10	bræ'vɔit	方硫铁镍矿, 镍黄铁
 bravura	8	brә'vjuәrә	n. 大胆的尝试；令人赞赏的演唱或演奏技巧
 braw	10	brɒ:	a. 衣饰华美的, 华饰的, 美好的
 brawl	6	brɒ:l	n. 争吵	vi. 争吵, 哗哗地流水
-brawled	10	brɔ:ld	v. 打架, 争吵( brawl的过去式和过去分词 )
+brawled	6	brɔ:ld	v. 打架, 争吵( brawl的过去式和过去分词 )
 brawler	8		n. 争吵者, 喧闹者	[法] 争吵者, 喧闹者
-brawling	9		[法] 吵架, 喧闹, 吵闹罪
-brawls	10	brɔ:lz	n. 吵架, 打架( brawl的名词复数 )	v. 打架, 争吵( brawl的第三人称单数 )
+brawling	6		[法] 吵架, 喧闹, 吵闹罪
+brawls	6	brɔ:lz	n. 吵架, 打架( brawl的名词复数 )	v. 打架, 争吵( brawl的第三人称单数 )
 brawly	10	'brɔ:li	a. 喧嚷的, 好口角的
 brawn	8	brɒ:n	n. 发达的肌肉, 膂力, 体力, 熟腌肉	[医] 肌质, 肌肉
 brawned	10	brɔːn	n. (尤指腿、臂)发达(或强壮)的肌肉；体力, 膂力, 筋力
@@ -10190,22 +10190,22 @@ brawniness	10	'brɒ:ninis	n. 肌肉结实, 顽强
 brawny	7	'brɒ:ni	a. 肌肉结实的, 顽强的	[医] 多肉的, 肌肤的
 braxy	10	'bræksi	n. 羊快疫	[医] 羊快疫
 bray	7	brei	n. 驴叫声, 喇叭声	v. 叫, 嘶叫
-brayed	10	breɪd	v. 发出驴叫似的声音( bray的过去式和过去分词 ); 发嘟嘟声; 粗声粗气地讲话（或大笑）; <英方>猛击
+brayed	7	breɪd	v. 发出驴叫似的声音( bray的过去式和过去分词 ); 发嘟嘟声; 粗声粗气地讲话（或大笑）; <英方>猛击
 brayer	10	'breiә	n. 手推印刷滚筒
-braying	9	breɪŋ	v. 发出驴叫似的声音( bray的现在分词 ); 发嘟嘟声; 粗声粗气地讲话（或大笑）; <英方>猛击
-brays	10	breɪz	n. 驴叫声, 似驴叫的声音( bray的名词复数 ); （喇叭的）嘟嘟声	v. 发出驴叫似的声音( bray的第三人称单数 ); 发嘟嘟声; 粗声粗气地讲话（或大笑）; <英方>猛击
+braying	7	breɪŋ	v. 发出驴叫似的声音( bray的现在分词 ); 发嘟嘟声; 粗声粗气地讲话（或大笑）; <英方>猛击
+brays	7	breɪz	n. 驴叫声, 似驴叫的声音( bray的名词复数 ); （喇叭的）嘟嘟声	v. 发出驴叫似的声音( bray的第三人称单数 ); 发嘟嘟声; 粗声粗气地讲话（或大笑）; <英方>猛击
 braze	9	breiz	vt. 使成黄铜色	[计] 硬钎焊, 铜锌合金焊
-brazed	10	breɪzd	v. 铜焊, 用黄铜镀或制造( braze的过去式和过去分词 )
+brazed	9	breɪzd	v. 铜焊, 用黄铜镀或制造( braze的过去式和过去分词 )
 brazen	6	'breizn	a. 黄铜制的, 厚颜无耻的	vt. 厚脸皮地对待
-brazened	10	'breɪz(ə)n	a. 厚颜无耻的；黄铜制的	vt. 使变得无耻；厚脸皮地做
+brazened	6	'breɪz(ə)n	a. 厚颜无耻的；黄铜制的	vt. 使变得无耻；厚脸皮地做
 brazenfaced	10	'breizәnfeist	a. 厚脸皮的
-brazening	10	'breɪz(ə)n	a. 厚颜无耻的；黄铜制的	vt. 使变得无耻；厚脸皮地做
+brazening	6	'breɪz(ə)n	a. 厚颜无耻的；黄铜制的	vt. 使变得无耻；厚脸皮地做
 brazenly	7		adv. 厚颜无耻地
 brazenness	9		n. 厚颜无耻, (喻)猖狂
-brazens	10	'breɪz(ə)n	a. 厚颜无耻的；黄铜制的	vt. 使变得无耻；厚脸皮地做
-brazes	10	breiziz	v. 铜焊, 用黄铜镀或制造( braze的第三人称单数 )
+brazens	6	'breɪz(ə)n	a. 厚颜无耻的；黄铜制的	vt. 使变得无耻；厚脸皮地做
+brazes	9	breiziz	v. 铜焊, 用黄铜镀或制造( braze的第三人称单数 )
 brazier	8	'breizjә	n. 火盆, 铜匠
-braziers	10	ˈbreizjəz	n. 火盆, 黄铜匠( brazier的复数形式 )
+braziers	8	ˈbreizjəz	n. 火盆, 黄铜匠( brazier的复数形式 )
 braziery	10	'breizjәri	黄铜细工
 brazil	4	brә'zil	n. 巴西
 brazil nut	4		巴西胡桃
@@ -10215,9 +10215,9 @@ brazilwood	10	brә'zilwud	n. 巴西苏木
 brazzaville	9	'bræzәvil	n. 布拉扎维(刚果共和国首都)
 brd	10	'bi:'ɑ:rd'i:	abbr. board 板; base remount depot 基地配备仓库; basic retirement date
 breach	3	bri:tʃ	n. 裂口, 违背, 破坏, 违反, 突破, 破裂	vt. 攻破, 突破	vi. 跳出水面
-breached	9	bri:tʃt	v. 攻破( breach的现在分词 ); 破坏, 违反
-breaches	10	bri:tʃiz	n. 破坏( breach的名词复数 ); 破裂; 缺口; 违背	v. 攻破( breach的第三人称单数 ); 破坏, 违反
-breaching	9	bri:tʃɪŋ	v. 攻破( breach的过去式 ); 破坏, 违反
+breached	3	bri:tʃt	v. 攻破( breach的现在分词 ); 破坏, 违反
+breaches	3	bri:tʃiz	n. 破坏( breach的名词复数 ); 破裂; 缺口; 违背	v. 攻破( breach的第三人称单数 ); 破坏, 违反
+breaching	3	bri:tʃɪŋ	v. 攻破( breach的过去式 ); 破坏, 违反
 breachy	10	'briːtʃɪ	a. (如牛、马等)易于破栅而出的
 bread	3	bred	n. 面包, 生计, 食物	vt. 裹以面包屑
 bread and butter	3		涂黄油的面包, 生计
@@ -10243,12 +10243,12 @@ breadbasket	8	'bred,bɑ:skit	n. <俚>胃, 腹
 breadboard	9	'bredbɔ:d	[计] 实验电路板
 breadbox	9	'bredbɔks	n. (存放面包或蛋糕等的)面包箱,面包盒
 breadcrumb	7		n. 面包屑
-breadcrumbs	10	ˈbredkrʌmz	n. （烹调食物时）在…上覆以面包屑( breadcrumb的复数形式 )
+breadcrumbs	7	ˈbredkrʌmz	n. （烹调食物时）在…上覆以面包屑( breadcrumb的复数形式 )
 breaded	8		a. 涂面包屑后烹制的
 breadfruit	8		n. 面包果
 breadfruits	10	'bredfruːt	n. 面包果；面包果树
 breadhead	10	'bredhed	n. [嬉皮士用语]钱串子脑袋；金钱至上的人
-breading	9		vt. 在…外面裹上面包屑（bread的ing形式）
+breading	3		vt. 在…外面裹上面包屑（bread的ing形式）
 breadless	10	'bredlis	a. 无面包的,<喻>无食的, 缺粮的
 breadline	9	'bredlain	n. 等待分配救济食物的队伍
 breadnut	10	bred'nʌt	面包坚果，这种树的种子
@@ -10260,7 +10260,7 @@ breadth of vision	5		目光远大,见识开阔
 breadthways	10	'bredθweiz	adv. 横地
 breadthwise	10	b'redθwaɪz	adv. 横向地
 breadwinner	7	'bred.winә	n. 负担家计的人
-breadwinners	10	ˈbredˌwɪnəz	n. 养家糊口的人( breadwinner的复数形式 )
+breadwinners	7	ˈbredˌwɪnəz	n. 养家糊口的人( breadwinner的复数形式 )
 breadwinning	10	'bred,wɪnɪŋ	养家糊口
 break	1	breik	n. 休息, 中断, 破裂处, 绝交, 破晓, 突变	vt. 打破, 弄破, 弄坏, 破坏, 违反, 打断, 削弱, 放弃	vi. 破碎, 决裂, 破晓, 突变, 变弱, 暂停	n. 分隔符
 break a bill	1		兑开钞票
@@ -10286,7 +10286,7 @@ break bread with	3		受到...的款待
 break camp	2	breik kæmp	打好背包, 离开露营地
 break cover	1		从隐藏处出来
 break dance	2	breik dɑ:ns	n. 霹雳舞	v. 跳霹雳舞
-break dancing	4	breik ˈdænsɪŋ	n. 霹雳舞
+break dancing	2	breik ˈdænsɪŋ	n. 霹雳舞
 break down	1		毁掉, 制服, 压倒, 倒塌, 垮掉, 分解	[化] 发生故障
 break down into	1		把…分解成
 break earth	2		破土动工
@@ -10343,7 +10343,7 @@ break-up	7		[化] 崩裂; 分散; 解散; 消散
 breakability	10	'brɪkəbɪlɪtɪ	可破碎性，脆性
 breakable	8	'breikәbl	a. 会破的, 易破的	n. 易破的东西, 易碎的东西
 breakage	7	'breikidʒ	n. 破坏, 破损处, 破损量	[化] 破裂; 断裂
-breakages	10	b'reɪkɪdʒɪz	n. 破坏, 破损, 破损量( breakage的复数形式 )
+breakages	7	b'reɪkɪdʒɪz	n. 破坏, 破损, 破损量( breakage的复数形式 )
 breakaway	7		n. 脱离, (美)(非正式)一碰就散开/脱落的, 分裂
 breakbeat	10	ˈbreɪkbi:t	n. 碎拍
 breakboard	10	ˊbreikbɒːd	n. 面包板;试验电路板
@@ -10351,35 +10351,35 @@ breakdance	10	b'reɪkdæns	n. 霹雳舞
 breakdown	4	'breikdaun	n. 崩溃, 故障	[化] 事故; 击穿
 breakdown lane	4		= hard shoulder
 breakdown truck	4	ˈbreikdaun trʌk	急修车
-breakdowns	10	b'reɪkdaʊnz	n. 分解( breakdown的复数形式 ); 衰竭; （车辆或机器的）损坏; 统计分析
+breakdowns	4	b'reɪkdaʊnz	n. 分解( breakdown的复数形式 ); 衰竭; （车辆或机器的）损坏; 统计分析
 breaker	6	'breikә	n. 断路器	[化] 破碎机
 breakeven	10	'breik'i:vәn	无亏损(的)
 breakfast	3	'brekfәst	n. 早餐
 breakfast table	3	ˈbrekfəst ˈteibl	n. 早餐桌
 breakfast television	3	ˈbrɛkfəst ˈtɛləˌvɪʒən	n. 早餐时段的电视节目
 breakfast time	3	ˈbrekfəst taim	n. 早餐时间；早餐时段
-breakfasted	10	ˈbrekfəstid	v. 吃早餐( breakfast的过去式和过去分词 ); 供给…早餐
-breakfasting	10	ˈbrekfəstɪŋ	v. 吃早餐( breakfast的现在分词 ); 供给…早餐
-breakfasts	10	ˈbrekfəsts	n. 早餐, 早饭( breakfast的名词复数 )	v. 吃早餐( breakfast的第三人称单数 ); 供给…早餐
+breakfasted	3	ˈbrekfəstid	v. 吃早餐( breakfast的过去式和过去分词 ); 供给…早餐
+breakfasting	3	ˈbrekfəstɪŋ	v. 吃早餐( breakfast的现在分词 ); 供给…早餐
+breakfasts	3	ˈbrekfəsts	n. 早餐, 早饭( breakfast的名词复数 )	v. 吃早餐( breakfast的第三人称单数 ); 供给…早餐
 breakfront	9	'breikfrʌnt	a. (橱、书架等)断层式的(指中间部分突出或上半部缩进)
 breakin	10	'breik,in	n. 插入, 打断；旋转打砖块, 地板舞
-breaking	5	'breikiŋ	[计] 断开, 停止, 设断点	[化] 打开; 分割; 打碎; 轧碎; 破碎
+breaking	1	'breikiŋ	[计] 断开, 停止, 设断点	[化] 打开; 分割; 打碎; 轧碎; 破碎
 breaking-in	10	b'reɪkɪŋ'ɪn	磨合; 跑合; 试车; 开工
 breakneck	7	'breiknek	a. 要使颈骨折断似的, 非常危险的
 breakout	6	'breikajt	n. 爆发, 越狱, 突围	[计] 中断, 断裂
 breakpoint	9		[计] 断点
 breakstone	10	b'reɪkstəʊn	碎石
 breakthrough	4	'breikθru:	n. 突破	[经] 突破, 新发现, 新进展
-breakthroughs	10	b'reɪkθru:z	n. 突破点, 突破性进展, 重要的新发现( breakthrough的复数形式 )
+breakthroughs	4	b'reɪkθru:z	n. 突破点, 突破性进展, 重要的新发现( breakthrough的复数形式 )
 breaktime	10	'breiktaim	n. 休息时间; 间歇期
 breakup	5	'breikʌp	n. 分裂, 崩溃, 解散, 解体	[电] 停止
 breakwater	8	'breikwɒ:tә	n. 防浪堤
-breakwaters	10	ˈbreɪkˌwɔ:təz	n. 防波堤( breakwater的复数形式 )
+breakwaters	8	ˈbreɪkˌwɔ:təz	n. 防波堤( breakwater的复数形式 )
 breakwind	10	'breikwind	n. 防风林
 bream	5	bri:m	n. 欧鳊属淡水鱼, 鲷科海鱼	vt. 打扫
-breamed	10	briːm	n. 鲤科鱼；欧鳊属淡水鱼；用加热和刮擦的方法清扫船底	vt. 打扫	n. (Bream)人名；(英)布里姆
-breaming	10	briːm	n. 鲤科鱼；欧鳊属淡水鱼；用加热和刮擦的方法清扫船底	vt. 打扫	n. (Bream)人名；(英)布里姆
-breams	10	briːm	n. 鲤科鱼；欧鳊属淡水鱼；用加热和刮擦的方法清扫船底	vt. 打扫	n. (Bream)人名；(英)布里姆
+breamed	5	briːm	n. 鲤科鱼；欧鳊属淡水鱼；用加热和刮擦的方法清扫船底	vt. 打扫	n. (Bream)人名；(英)布里姆
+breaming	5	briːm	n. 鲤科鱼；欧鳊属淡水鱼；用加热和刮擦的方法清扫船底	vt. 打扫	n. (Bream)人名；(英)布里姆
+breams	5	briːm	n. 鲤科鱼；欧鳊属淡水鱼；用加热和刮擦的方法清扫船底	vt. 打扫	n. (Bream)人名；(英)布里姆
 breast	2	brest	n. 胸部, 乳房, 胸怀	vt. 以胸对着, 面对
 breast cancer	2	brest ˈkænsə	n. 乳癌
 breast implant	4	brest ɪmˈplænt	n. 隆胸
@@ -10391,16 +10391,16 @@ breast-high	10	'brest'hai	a. 与胸齐高的	adv. 与胸齐高地
 breastbeam	10	b'restbi:m	船楼端梁
 breastbone	8	'brestbәun	n. 胸骨	[医] 胸骨
 breastbones	10	ˈbrestbəunz	n. 胸骨( breastbone的复数形式 )
-breasted	9	'brestid	n. 布雷斯特德（姓氏）
+breasted	2	'brestid	n. 布雷斯特德（姓氏）
 breastfed	@breastfeed
 breastfeed	7	ˈbrestfi:d	vt.& vi. 用母乳喂养, 哺乳
 breastfeeding	8	brest'fi:dɪŋ	v. 用母乳喂养, 哺乳( breastfeed的现在分词 )
-breastfeeds	10	ˈbrestfi:dz	v. 用母乳喂养, 哺乳( breastfeed的第三人称单数 )
+breastfeeds	7	ˈbrestfi:dz	v. 用母乳喂养, 哺乳( breastfeed的第三人称单数 )
 breasthook	10	'bresthjk	n. 尖蹼板
-breasting	10	'brestiŋ	n. 鞋后跟皮(或其他材料)
+breasting	2	'brestiŋ	n. 鞋后跟皮(或其他材料)
 breastpin	10	'brestpin	n. 领带夹针, 胸针
 breastplate	8	'brestpleit	n. 护胸甲, 腹甲, 胸革带
-breastplates	10	ˈbrestpleits	n. 胸甲, 胸革带, 腹甲( breastplate的复数形式 )
+breastplates	8	ˈbrestpleits	n. 胸甲, 胸革带, 腹甲( breastplate的复数形式 )
 breaststroke	8	'breststrәjk	n. 俯泳
 breastwork	9	'brestwә:k	n. (临时)矮防护墙
 breath	2	breθ	n. 呼吸, 气息, 瞬间	[医] 呼气, 呵气, 口气, 呼吸
@@ -10420,20 +10420,20 @@ breathe in	3		吸入
 breathe into	3		v. 注入,灌输
 breathe out	3		呼出
 breathe upon	3		往...上呵气, 损毁
-breathed	10	breθt	a. 清音的, 有气的
+breathed	3	breθt	a. 清音的, 有气的
 breather	7	'bri:ðә	n. 呼吸者, 使人喘气的事, 剧烈的运动	[机] 通气器
-breathers	10	ˈbri:ðəz	n. 短暂的休息时间( breather的复数形式 )
-breathes	10	bri:ðz	v. 呼吸( breathe的第三人称单数 ); 轻声说话; 低语; 低声说
+breathers	7	ˈbri:ðəz	n. 短暂的休息时间( breather的复数形式 )
+breathes	3	bri:ðz	v. 呼吸( breathe的第三人称单数 ); 轻声说话; 低语; 低声说
 breathhold	10	'breθhәjld	diving(尤指海豹、海豚等的)屏气潜水
-breathing	4	'bri:ðiŋ	n. 呼吸, 瞬间, 微风	a. 呼吸的, 逼真的
-breathing place	4	ˈbri:ðɪŋ pleis	通风口，休息处
-breathing space	4		休息时间
-breathing spell	4	ˈbri:ðɪŋ spel	喘息的机会
-breathing time	4	ˈbri:ðɪŋ taim	热压干燥时间
+breathing	3	'bri:ðiŋ	n. 呼吸, 瞬间, 微风	a. 呼吸的, 逼真的
+breathing place	3	ˈbri:ðɪŋ pleis	通风口，休息处
+breathing space	3		休息时间
+breathing spell	3	ˈbri:ðɪŋ spel	喘息的机会
+breathing time	3	ˈbri:ðɪŋ taim	热压干燥时间
 breathless	5	'breθlis	a. 喘不过气来的, 屏气的, 气喘吁吁的, 无风的, 死的
 breathlessly	7	'breθləslɪ	adv. 气喘地, 屏息地
 breathlessness	8	'breθləsnəs	气绝
-breaths	10	breθs	n. （一次）呼吸( breath的复数形式 ); 气息; 呼吸的空气; 微量
+breaths	2	breθs	n. （一次）呼吸( breath的复数形式 ); 气息; 呼吸的空气; 微量
 breathtaking	5	'breθ.teikiŋ	a. 惊人的, 惊险的
 breathtakingly	8	'breθteikiŋli	adv. 惊人地；令人激动地
 breathy	7	'breθi	a. 带呼吸声的
@@ -10444,7 +10444,7 @@ brecht	8		n. (Brecht)人名；(英)布雷赫特；(德)布雷希特	布莱希特
 brechtian	9	'breʃtiәn	a. (德国戏剧家和诗人)布莱希特的, 布莱希特风格的, 关于布莱希特的, 布莱希特戏剧(或戏剧技巧)的
 breckenridge	9		布雷肯里奇(在美国, 西经 98º56' 北纬 32º45')	布雷肯里奇（姓氏）
 brecon	7	'brekən	n. 布雷肯（英国威尔士一城镇）
-bred	10	bred	breed的过去式和过去分词
+bred	3	bred	breed的过去式和过去分词	n. 种类, 品种	v. 养育, 引起, 饲养, 繁殖
 bred-in-the-bone	10	'bredinðә'bәjn	a. 根深蒂固的, 本性难移的
 breda	9		n. (Breda)人名；(意、葡、挪)布雷达
 brede	10	bri:d	n. 编带,刺绣
@@ -10455,9 +10455,9 @@ breech-cloth	10	'briːʃklɒθ	n. 土人的腰布；短裤
 breechblock	10	'bri:tʃblɒk	n. 炮闩, 闩体, 尾栓
 breechcloth	9	'bri:tʃklɔθ	n. 腰布
 breechclout	10	bri:tʃk'laʊt	n. 土人的腰布, 短裤
-breeched	10	bri:tʃt	a. 穿长裤的; 穿马裤的
-breeches	10	'britʃiz	n. 马裤
-breeching	10	'britʃiŋ	n. (役畜的)尻带, 驻退索(发炮时阻止炮身后退的绳索)
+breeched	7	bri:tʃt	a. 穿长裤的; 穿马裤的
+breeches	7	'britʃiz	n. 马裤
+breeching	7	'britʃiŋ	n. (役畜的)尻带, 驻退索(发炮时阻止炮身后退的绳索)
 breechless	10	'bri:tʃlis	a. 无后膛的
 breechloader	10	'bri:tʃlәudә	n. 后膛枪, 后膛炮
 breed	3	bri:d	n. 种类, 品种	v. 养育, 引起, 饲养, 繁殖
@@ -10467,7 +10467,7 @@ breed true	3		纯种的,与原种相同;典型的
 breed up	3		养育,培养
 breed's hill	3		布里德山(美国波士顿附近的山，与邦克山毗连，美国独立战争初期的邦克山战役在此进行)
 breeder	5	'bri:dә	n. 饲养员, 养育员, 起因, 起源者
-breeders	10	ˈbri:dəz	n. （动物）饲者, 种畜( breeder的复数形式 )
+breeders	5	ˈbri:dəz	n. （动物）饲者, 种畜( breeder的复数形式 )
 breeding	3	'bri:diŋ	n. 教养, 生育, 饲养	[医] 生育, 繁殖, 育种, 饲养
 breeding ground	3	ˈbri:dɪŋ ɡraund	n. 滋生地
 breeks	10	bri:ks	[复]n.<苏格兰>=breeches
@@ -10483,11 +10483,11 @@ breeze up	4		加大风力,越刮越大
 breeze-block	10	b'ri:zbl'ɒk	n. 轻型建筑用砖
 breezeless	10	'bri:zlis	a. 无风的, 平静的
 breezer	10	'bri:zə	n. 无篷汽车
-breezes	10	bri:ziz	n. 微风, 轻风( breeze的名词复数 ); 轻而易举的事
+breezes	4	bri:ziz	n. 微风, 轻风( breeze的名词复数 ); 轻而易举的事
 breezeway	8	'bri:zwei	n. 有屋顶的通路	[电] 吹风道
 breezily	8	'bri:zili	adv. 吹微风地, 活泼地, 轻松地
 breeziness	10	'bri:zinis	n. 微风的轻吹, 活泼
-breezing	10	bri:zɪŋ	发虚, 不清晰
+breezing	4	bri:zɪŋ	发虚, 不清晰
 breezy	6	'bri:zi	a. 有微风的, 通风好的, 活泼的
 brehon	10	'bri:hәn	[爱]古时法官
 brekker	10	'brekә	n. 早餐
@@ -10508,14 +10508,14 @@ brent	5	brent	[经] 布兰特油田
 brentford	6		n. (Brentford)人名；(英)布伦特福德
 brenton	9		布伦顿（人名）
 brentwood	8	'brent,wud	n. 博利屋（公司名）；布伦特伍德（美国纽约州东南部城镇）
-brer	10	br\\\\:(r),breә(r)	n. 兄弟
+brer	4	br\\\\:(r),breә(r)	n. 兄弟
 brereton	8		n. (Brereton)人名；(英)布里尔顿
 bresaola	10	breˈsəʊlə, brɪˈzəʊ-	牛肉干
 brescia	9	'breiʃɑ:	布雷西亚(意大利北部一城市)
 breslau	10	'brezlau	n. 布雷斯劳（波兰西南部一城市）
-brest	8	brest	n. 布雷斯特（法国一座军港城市）
+brest	4	brest	n. 布雷斯特（法国一座军港城市）
 bretagne	9	brә'tɑ:njә	<法>=Brittany
-brethren	7	'breðrәn	n. 弟兄们, 教友们
+brethren	1	'breðrәn	n. 弟兄们, 教友们
 breton	8	'bretn	a. 布列塔尼(半岛)的	n. 布列塔尼(半岛)人
 brett	6	bret	n. 布雷特（男子名）
 bretton	8	'bretәn	Woods布雷顿森林
@@ -10537,17 +10537,17 @@ brew	5	bru:	n. 酿造酒, 酝酿	v. 酿造, 酝酿
 brew-pub	10	'bru:pʌb	n. 出售自制啤酒的酒馆
 brew-up	10	bru: ʌp	n. 泡茶, 冲咖啡
 brewage	10	'bru:idʒ	n. 酿制饮料, 酿造	[机] 啤酒酿造, 酿造
-brewed	10	bru:d	v. 调制( brew的过去式和过去分词 ); 酝酿; 沏（茶）; 煮（咖啡）
+brewed	5	bru:d	v. 调制( brew的过去式和过去分词 ); 酝酿; 沏（茶）; 煮（咖啡）
 brewer	5	'bru:ә	n. (啤酒)制造者, 泡制饮料的器皿	[机] 啤酒工人
-breweries	10	ˈbru:əri:z	n. 酿造厂, 啤酒厂( brewery的复数形式 )
-brewers	10	b'ru:əz	n. 啤酒制造者( brewer的复数形式 )
+breweries	4	ˈbru:əri:z	n. 酿造厂, 啤酒厂( brewery的复数形式 )
+brewers	5	b'ru:əz	n. 啤酒制造者( brewer的复数形式 )	n. (啤酒)制造者, 泡制饮料的器皿	[机] 啤酒工人
 brewery	4	'bru:әri	n. 啤酒厂, 酿酒厂	[经] 酿造所
 brewhouse	10	'bru:hajs	n. 酿酒厂,啤酒厂
 brewing	5	'bru:iŋ	n. 酿造, 一次酿造的量	[机] 酿造, 酿酒
 brewis	10	'bru:is	n. 肉汤
 brewmaster	9	bru:'mɑ:stə	酿酒专家
 brewpub	8	ˈbru:ˌpʌb	n. 出售自制啤酒的酒馆
-brews	10	bru:z	n. （尤指某地酿造的）啤酒( brew的名词复数 ); 酿造物的种类; （茶）一次的冲泡量; （不同思想、环境、事件的）交融	v. 调制( brew的第三人称单数 ); 酝酿; 沏（茶）; 煮（咖啡）
+brews	5	bru:z	n. （尤指某地酿造的）啤酒( brew的名词复数 ); 酿造物的种类; （茶）一次的冲泡量; （不同思想、环境、事件的）交融	v. 调制( brew的第三人称单数 ); 酝酿; 沏（茶）; 煮（咖啡）
 brewski	10	b'ru:ski:	n. 啤酒, 一人份啤酒
 brewster	9	'bru:stә	n. (啤)酒酿造者
 brezhnev	7	'breʒnei	n. 布里兹涅夫	n. (Brezhnev)人名；(俄)勃列日涅夫
@@ -10558,19 +10558,19 @@ briar	7	'braiә	n. [植]石南；荆棘；用石南根制成之烟斗
 briard	10	b'raɪərd	n. 布里牧羊狗（原产法国）
 briarean	10	brai,εəriən	a. 百手巨人的；百手巨人似的；多手的；似多手的
 briarroot	10	'braiәru:t	n. 石南科植物之根
-briars	10	ˈbraiəz	n. 石南( briar的复数形式 )
+briars	7	ˈbraiəz	n. 石南( briar的复数形式 )	n. [植]石南；荆棘；用石南根制成之烟斗
 briarwood	10	'braiәwjd	n. (=brierroot)石南科植物之根
 bribability	10	braibә'biliti	n. 有贿赂的可能, 易受贿	[法] 受贿的可能性, 被收买的可能性
 bribable	10	'braibәbl	a. 可贿赂的, 可收买的
 bribe	5	braib	n. 贿赂	vt. 贿赂, 收买	vi. 行贿
 bribe-taking	10	b'raɪbt'eɪkɪŋ	受贿
 bribeable	10	'braibәbl	a. 可贿赂的, 可收买的
-bribed	10	braibd	v. 贿赂( bribe的过去式和过去分词 ); 向（某人）行贿, 贿赂
+bribed	5	braibd	v. 贿赂( bribe的过去式和过去分词 ); 向（某人）行贿, 贿赂
 bribee	10	brai'bi:	n. 受贿者	[法] 受贿者
 briber	10	'braibә	n. 行贿者	[经] 行贿者
 briberies	10	ˈbraibəriz	n. 行贿, 受贿, 贿赂( bribery的名词复数 )
 bribery	6	'braibәri	n. 贿赂行为, 行贿, 受贿	[经] 行贿, 受贿
-bribing	10	braibɪŋ	v. 贿赂( bribe的现在分词 ); 向（某人）行贿, 贿赂
+bribing	5	braibɪŋ	v. 贿赂( bribe的现在分词 ); 向（某人）行贿, 贿赂
 bric-a-brac	10	'brikәbræk	n. 古玩, 室内小摆设
 brice	8	brais	n. 布赖斯（男子名）
 brick	3	brik	n. 砖块, 积木	a. 用砖做的	vt. 用砖造, 用砖砌
@@ -10590,13 +10590,13 @@ brickfielder	10	'brikfi:ldә	n. 砖场风(澳大利亚的一种干热北风)
 brickie	9	'briki	n. 砖瓦匠,泥瓦匠
 brickkiln	10	'brikkiln	n. 砖窑
 bricklayer	7	'brikleiә	n. 砌砖工人
-bricklayers	10	ˈbrikleiəz	n. 砖匠( bricklayer的复数形式 )
+bricklayers	7	ˈbrikleiəz	n. 砖匠( bricklayer的复数形式 )	n. 砌砖工人
 bricklaying	9	'brikleiiŋ	n. 砌砖, 砌砖工作
 brickle	10	'brikl	n. 脆的,易碎的
 brickmaker	10	'brik,meikә(r)	n. 制砖工人
 brickmaking	10	'brik,meikiŋ	n. 制砖业
 brickmason	10	'brik,meisәn	n. 砌砖工人,泥水匠
-bricks	10	brɪk	n. 砖( brick的复数形式 ); 砖块; 积木; 可靠的朋友
+bricks	3	brɪk	n. 砖( brick的复数形式 ); 砖块; 积木; 可靠的朋友
 brickwork	6	'brikwә:k	n. 砖建筑物, 砌砖	[机] 砌砖工作
 bricky	10	'briki	a. 砖的
 brickyard	9	'brikjɑ:d	n. 砖厂
@@ -10609,9 +10609,9 @@ bride	4	braid	n. 新娘
 bride-to-be	10	b'raɪdt'əb'i:	n. 快要当新娘的女子
 bridecake	10	'braidkeik	n. 结婚蛋糕
 bridegroom	7	'braidgrum	n. 新郎
-bridegrooms	10	ˈbraɪdˌgru:mz	n. 新郎( bridegroom的复数形式 )
+bridegrooms	7	ˈbraɪdˌgru:mz	n. 新郎( bridegroom的复数形式 )	n. 新郎
 bridesmaid	6	'braidzmeid	n. 女傧相
-bridesmaids	10	ˈbraɪdzˌmeɪdz	n. 女傧相, 伴娘( bridesmaid的复数形式 )
+bridesmaids	6	ˈbraɪdzˌmeɪdz	n. 女傧相, 伴娘( bridesmaid的复数形式 )
 bridesman	10	'braidzmәn	n. 男傧相
 bridesmen	10	'braɪdzmən	n. 男傧相
 bridewell	9	'braidwәl	n. 感化院, 拘留所	[法] 感化院, 拘留所, 监狱
@@ -10624,27 +10624,27 @@ bridge the gap	2		弥合分歧,消除差距
 bridge-builder	10	bridʒ ˈbɪldə	搭桥人
 bridgeboard	10	'bridʒbɒ:d	n. 木楼梯之侧板
 bridgebuilder	10	'braidʒbildә(r)	n. 建桥者,调停者
-bridged	10	bridʒd	v. 在…建桥( bridge的过去式和过去分词 )
+bridged	2	bridʒd	v. 在…建桥( bridge的过去式和过去分词 )
 bridgehead	8	'bridʒhed	n. 桥头堡
 bridgeing	10	brɪdʒ	n. 桥, 桥梁；[比喻](连接、联系的)桥梁, 纽带, 起沟通作用的东西；联络, 过渡	vt. 架桥于…上, 用桥连接；横跨…之上：；横贯, 绵亘着连接, 跨越：	a. (衣服等)价格比制造商中最昂贵的产品较低的
 bridgeless	10	'brɪdʒlɪs	a. 无桥的
 bridgeman	9	'bridʒmən	n. 布里奇曼（物理学家）
 bridgend	7		n. 布里真德 (英国国会选区)
-bridges	7	'bridʒiz	n. 桥梁；纽带（bridge的复数）
+bridges	2	'bridʒiz	n. 桥梁；纽带（bridge的复数）	n. 桥, 舰桥, 桥梁, 桥牌	vt. 架桥于, 跨越	[计] 桥, 网桥, 桥接器
 bridget	5	'bridʒit	n. 布丽奇特（女子名）；圣布里奇特（瑞典修女, 布里奇特勋章的创立者）
 bridgetown	9	'bridʒtaun	n. 布里奇顿（巴巴多斯首都）
 bridgewater	9	'bridʒ,wɔtə	n. 布里奇沃特（美国城市）
 bridgework	9	'bridw\\\\:k	n. 桥梁工事, (假牙)桥	[医] 桥托(牙)
-bridging	7	'bridʒiŋ	n. 造桥	[电] 桥接
+bridging	2	'bridʒiŋ	n. 造桥	[电] 桥接
 bridgwater	8		n. (Bridgwater)人名；(英)布里奇沃特
 bridie	9	'braidi	n. 布赖迪(Bridget 的昵称,亦作Bridey)(f.)	n. <英方>肉馅饼
 bridle	6	'braidl	n. 马勒, 约束	[医] 系带, 约束
-bridled	10	ˈbraɪdld	v. 给…套龙头( bridle的过去式和过去分词 ); 控制; 昂首表示轻蔑（或怨忿等）; 动怒, 生气
+bridled	6	ˈbraɪdld	v. 给…套龙头( bridle的过去式和过去分词 ); 控制; 昂首表示轻蔑（或怨忿等）; 动怒, 生气
 bridler	10	'braɪd(ə)l	n. 马勒(包括笼头、嚼子、缰绳等), 马笼头, 辔头；马勒形物	vt. 给(马)上马勒(或套笼头, 上辔)：；控制, 抑制, 约束, 阻止：	vi. 昂首, 扬头表示傲慢(或愤怒、轻蔑等)(up):；生气, 发怒, 动怒(at):
-bridles	10	ˈbraɪdlz	n. 约束( bridle的名词复数 ); <机>限动器; 马笼头; <解>系带	v. 给…套龙头( bridle的第三人称单数 ); 控制; 昂首表示轻蔑（或怨忿等）; 动怒, 生气
+bridles	6	ˈbraɪdlz	n. 约束( bridle的名词复数 ); <机>限动器; 马笼头; <解>系带	v. 给…套龙头( bridle的第三人称单数 ); 控制; 昂首表示轻蔑（或怨忿等）; 动怒, 生气
 bridleway	8		马道
 bridlewise	10	'braidlwaiz	a. 已习惯于马勒的, 顺从缰绳的
-bridling	10	ˈbraɪdlɪŋ	v. 给…套龙头( bridle的现在分词 ); 控制; 昂首表示轻蔑（或怨忿等）; 动怒, 生气
+bridling	6	ˈbraɪdlɪŋ	v. 给…套龙头( bridle的现在分词 ); 控制; 昂首表示轻蔑（或怨忿等）; 动怒, 生气
 bridlington	8		布里德灵顿
 bridoon	10	bri'du:n	n. 小辔头
 bridport	9		n. (Bridport)人名；(英)布里德波特
@@ -10653,15 +10653,15 @@ brief	2	bri:f	n. 摘要, 简报	a. 简短的, 短暂的	vt. 对...作简报, 摘
 brief encounter	3		相见恨晚（电影名）
 brief introduction	2	brif ˌɪntrəˈdʌkʃən	简短介绍；简介
 briefcase	5	'bri:fkeis	n. 公事包
-briefcases	10	ˈbri:fkeisiz	n. 公文[事]包( briefcase的复数形式 )
-briefed	10	bri:ft	v. 向…介绍基本情况( brief的过去式和过去分词 ); （尤指事前）向…介绍基本情况; 向…下达简令; 在…事先向…做简要
-briefer	9	bri:fə	a. 短暂的( brief的比较级 ); （衣着）短的; 简洁的; 简明的
-briefing	4	'bri:fiŋ	n. 简报	[法] 简报, 情况的简要介绍
-briefings	10	ˈbri:fɪŋz	n. 简令( briefing的复数形式 ); 简要指示; 详细指示; 作战指示
+briefcases	5	ˈbri:fkeisiz	n. 公文[事]包( briefcase的复数形式 )
+briefed	2	bri:ft	v. 向…介绍基本情况( brief的过去式和过去分词 ); （尤指事前）向…介绍基本情况; 向…下达简令; 在…事先向…做简要
+briefer	2	bri:fə	a. 短暂的( brief的比较级 ); （衣着）短的; 简洁的; 简明的
+briefing	2	'bri:fiŋ	n. 简报	[法] 简报, 情况的简要介绍
+briefings	2	ˈbri:fɪŋz	n. 简令( briefing的复数形式 ); 简要指示; 详细指示; 作战指示
 briefless	10	'bri:flis	a. 无人委托诉讼的	[法] 无人委托的, 没生意的
 briefly	3	'brifli	adv. 简短地, 扼要地, 简明地, 简单地
 briefness	10	'bri:fnis	n. 简单, 短促
-briefs	10	bri:fs	n. 三角裤
+briefs	2	bri:fs	n. 三角裤
 brien	9		n. (Brien)人名；(法)布里安；(英)布赖恩
 brier	8	'braiә	n. 多刺木质茎植物	[医] 欧石南
 briered	10	'braiə	n. 【植物】；多刺的木质茎植物(如荆棘、野蔷薇等蔷薇属植物)
@@ -10670,16 +10670,16 @@ brierroot	10	'braiәru:t	n. 石南科植物之根
 brierwood	10	'braiәwjd	n. (=brierroot)石南科植物之根
 brig	6	bri^	n. 禁闭室, 警卫室, 监狱
 brigade	4	bri'geid	n. 旅, 队	[法] 团体, 队, 组
-brigaded	10	brɪ'geɪd	n. 旅；大部队；队列	vt. 把…编成旅；把…编成队
-brigades	10	briˈɡeidz	n. 旅( brigade的名词复数 )
+brigaded	4	brɪ'geɪd	n. 旅；大部队；队列	vt. 把…编成旅；把…编成队
+brigades	4	briˈɡeidz	n. 旅( brigade的名词复数 )
 brigadier	5	.brigә'diә	n. 陆军准将, 准将
-brigadiers	10	ˌbrɪgəˈdɪəz	n. 旅长( brigadier的复数形式 ); （英国）陆军（或海军陆战队）准将
-brigading	10	brɪ'geɪd	n. 旅；大部队；队列	vt. 把…编成旅；把…编成队
+brigadiers	5	ˌbrɪgəˈdɪəz	n. 旅长( brigadier的复数形式 ); （英国）陆军（或海军陆战队）准将
+brigading	4	brɪ'geɪd	n. 旅；大部队；队列	vt. 把…编成旅；把…编成队
 brigalow	10	'bri^әlәj	n. <澳>[植]镰叶相思树, 粉绿相思树[土著语]
 brigand	8	'brigәnd	n. 土匪, 强盗	[法] 土匪, 盗贼
 brigandage	10	'bri^әndidʒ	n. 土匪行为, 掠夺
 brigandine	10	'brigәndi:n	n. 锁子甲
-brigands	10	ˈbrɪgəndz	n. 土匪, 强盗( brigand的复数形式 )
+brigands	8	ˈbrɪgəndz	n. 土匪, 强盗( brigand的复数形式 )
 brigante	9		n. (Brigante)人名；(意)布里甘特
 brigantine	9	'brigәntain	n. 双桅帆船
 brigatisti	10	,bri:^ɑ:'ti:sti:	[复]n.( 意大利恐怖组织 ) " 红色旅 "
@@ -10699,12 +10699,12 @@ bright-red	10	brait red	艳红
 brighten	5	'braitn	vi. 变亮, 活跃	vt. 使生辉, 使快活
 brighten the chain	5		重叙旧情
 brighten up	5		使愉快,使生辉
-brightened	10	ˈbraɪtnd	v. （使）发亮( brighten的过去式和过去分词 ); （使）生色; （使）生辉; （使）快乐
+brightened	5	ˈbraɪtnd	v. （使）发亮( brighten的过去式和过去分词 ); （使）生色; （使）生辉; （使）快乐
 brightener	10	'braitnә	增白剂, 抛光剂, 光亮剂
-brightening	9	'braitniŋ	[机] 擦亮, 纯化
-brightens	10	ˈbraɪtnz	v. （使）发亮( brighten的第三人称单数 ); （使）生色; （使）生辉; （使）快乐
-brighter	9	braitə	a. 聪明的( bright的比较级 ); 光亮的; 辉煌的; 前途光明的
-brightest	9		a. 聪明的( bright的最高级 ); 光亮的; 辉煌的; 前途光明的
+brightening	5	'braitniŋ	[机] 擦亮, 纯化
+brightens	5	ˈbraɪtnz	v. （使）发亮( brighten的第三人称单数 ); （使）生色; （使）生辉; （使）快乐
+brighter	2	braitə	a. 聪明的( bright的比较级 ); 光亮的; 辉煌的; 前途光明的
+brightest	2		a. 聪明的( bright的最高级 ); 光亮的; 辉煌的; 前途光明的
 brightly	4	'braitli	adv. 生辉地, 明亮地, 鲜明地
 brightman	9		n. (Brightman)人名；(英)布赖特曼
 brightness	5	'braitnis	n. 光亮, 明亮, 聪明	[计] 亮度
@@ -10714,7 +10714,7 @@ brightsome	10	b'raɪtsʌm	a. 明亮的
 brightwork	10	'braitwʒ:k	n. 擦得发光的金属部分
 brigid	9		布里吉德	布丽吉德（人名）
 brigitte	8	'bridʒit	布丽奇特(女子名, Bridget 的异体)
-brigs	10	briɡz	n. 双桅船( brig的复数形式 )
+brigs	6	briɡz	n. 双桅船( brig的复数形式 )	n. 禁闭室, 警卫室, 监狱
 brill	8	bril	n. 一种可食用的欧洲比目鱼；鲽类鱼
 brillante	10	b'rɪlænti:	（音乐术语）辉煌的, 华丽的
 brillat-savarin	10	bri:ˈjɑ:sɑ:vɑ:ˈræŋ	布里亚·萨瓦兰，安泰尔姆((1755-1826) 法国政治家和美食家，因写有一篇诙谐的关于吃的艺术的论文<口味生理学> (182
@@ -10730,11 +10730,11 @@ brills	10	brilz	n. 一种可食用的欧洲比目鱼( brill的名词复数 )
 brim	6	brim	n. 边, 边缘, (河)边	vt. 注满, 使满溢	vi. 满溢
 brimful	9	brim'fjl	a. 满到边的, 洋溢着...的, 满溢的
 brimless	10	'brimlis	a. 无边的, 无边缘的
-brimmed	9	brimd	a. 满到边际的
+brimmed	6	brimd	a. 满到边际的
 brimmer	8	'brimә	n. 满溢的杯, 满杯
-brimming	9		a. 盈满的；满溢的
+brimming	6		a. 盈满的；满溢的
 brimmy	10	'brimi	a. 有宽边的
-brims	10	brimz	n. 边, 边缘( brim的名词复数 )
+brims	6	brimz	n. 边, 边缘( brim的名词复数 )
 brimstone	8	'brimstәun	n. 硫磺	[化] 硫黄
 brimstony	10	'brim,stәjni	a. 似硫黄的, 似地狱的
 brinded	10	'brindid	a. (=brindled) 有斑纹的
@@ -10743,8 +10743,8 @@ brindle	9	'brindl	n. 斑, 斑纹
 brindled	9	'brindld	a. 有斑的, 有斑纹的
 brindley	9		n. (Brindley)人名；(英)布林德利
 brine	7	brain	n. 盐水, 海水, 海	vt. 用浓盐水处理
-brined	9	braind	v. 卤水( brine的过去式和过去分词 ); 浓盐水; 海; 海水
-brines	10	brainz	v. 卤水( brine的第三人称单数 ); 浓盐水; 海; 海水
+brined	7	braind	v. 卤水( brine的过去式和过去分词 ); 浓盐水; 海; 海水
+brines	7	brainz	v. 卤水( brine的第三人称单数 ); 浓盐水; 海; 海水
 bring	1	briŋ	vt. 带来, 产生, 促使, 提出	vi. 生产
 bring about	1		带来, 使掉头
 bring along	1		带来,随身携带
@@ -10754,7 +10754,7 @@ bring down on	1		招致
 bring forth	2		使产生
 bring home	1	briŋ həum	使…十分清楚
 bring in	1		提出, 挣得, 引进
-bring into being	2		使形成
+bring into being	1		使形成
 bring into effect	1		实现, 实施
 bring into exercise	2		充分发挥,运用,应用
 bring into existence	2		v. 使产生,使成立
@@ -10782,7 +10782,7 @@ bring up short	1		使中断,使突然停止
 bring word to	1		给…传话,通知,报告…
 bringdown	10	'briŋdaun	a. 使感失望的	n. 使人失望的事物
 bringer	8	'brɪŋə	n. 带来...的人；提供者
-bringing	8	briŋɪŋ	v. 带来( bring的现在分词 ); 促使; 提供; 使朝（某方向或按某方式）移动
+bringing	1	briŋɪŋ	v. 带来( bring的现在分词 ); 促使; 提供; 使朝（某方向或按某方式）移动
 bringing-up	10	'briŋiŋ'ʌp	n. 教养
 brinjaul	10	'brindʒɒ:l	n. 茄子
 brink	5	briŋk	n. 边缘, 陡岸
@@ -10805,17 +10805,17 @@ briscoe	9		布里斯科（人名）
 brise-bise	10	'bri:z'bi:z	n. 半截窗帘
 brisk	5	brisk	a. 强烈的, 寒冷而干燥的, 活泼的	vt. 使活泼	vi. 活跃起来
 brisken	10	dj:'briskən	vt. 使活跃; 使活泼, 使轻快; 使兴旺（up）	vi. 变得轻快
-brisker	10	briskə	a. 快的( brisk的比较级 ); 轻快的; 爽快而清新的; 兴隆的
+brisker	5	briskə	a. 快的( brisk的比较级 ); 轻快的; 爽快而清新的; 兴隆的
 brisket	7	'briskit	n. 动物的胸部, 动物的胸肉
 briskly	5	'briskli	adv. 活泼地, 精神勃勃地
 briskness	9	'brisknis	n. 轻快, 活泼
 brisling	10	'brisliŋ	n. 小鲱鱼
 bristle	6	'brisl	n. 刚毛, 猪鬃	vi. 直立, 发怒, 充满	vt. 使直立
 bristlecone	10	'brislkәjn	pine[植]狐尾松(生长于美国西部山区,地球上最古老的树木之一)
-bristled	10	b'rɪsld	a. 有刚毛的, 多刺毛的
+bristled	6	b'rɪsld	a. 有刚毛的, 多刺毛的
 bristletail	10	'brislteil	n. 蛀虫, 蠹虫
 bristliness	10	'brɪslɪnɪs	多刺毛性
-bristling	8		a. (毛发)直立的, 发怒的
+bristling	6		a. (毛发)直立的, 发怒的
 bristly	8	'brisli	a. 有刚毛的, 如刚毛的, 易怒的
 bristol	3	'bristәl	n. 布里斯托尔(英国西部港口)
 bristol bay	3		布里斯托尔湾（美国阿拉斯加州大陆西南部和阿拉斯加半岛之间的白令海海湾）
@@ -10833,7 +10833,7 @@ britches	8	'britʃiz	n. 裤子；马裤（长及膝盖的裤子）
 britesorb	10	'braitsɔ:b	硅酸镁盐
 british	2	'britiʃ	a. 英国的	n. 英国人, 英国英语
 british america	2		北美洲属于不列颠的部分
-british broadcasting corporation	4		英国广播公司
+british broadcasting corporation	3		英国广播公司
 british commonwealth	3		英联邦
 british council	2		n. 英国文化委员会
 british east africa	2		英属东非（原英属肯尼亚，乌干达和坦桑尼亚的总称）
@@ -10853,7 +10853,7 @@ britisher	9	'britiʃә	n. 英国人
 britishness	9	'britiʃnis	n. 英国人风格（British的变形）
 briton	4	'britәn	n. 大不列颠人, 英国人
 britonite	10	'britәnait	脆通炸 药, 波利通那特(硝化甘油, 硝酸钾, 草酸铵炸药)
-britons	10	ˈbrɪtnz	n. 英国人( Briton的复数形式 )
+britons	4	ˈbrɪtnz	n. 英国人( Briton的复数形式 )	n. 大不列颠人, 英国人
 britska	10	'britskә	n. 敞篷四轮马车的一种
 britt	8	brit	n. 小鲱鱼
 britta	8		n. (Britta)人名；(瑞典、丹)布丽塔(女名), 布里塔
@@ -10874,9 +10874,9 @@ brm	8		abbr. 生物性应答修饰物（Biological Response Modifier）
 brno	9	'bә:nәu	布尔诺[捷克斯洛伐克中部城市]
 bro	7		abbr. 兄弟（brother）
 broach	6	brәutʃ	n. 烧肉叉, 凿子, 钻头	vt. 用凿子修琢(石块), 钻孔	vi. 露出水面
-broached	10	brəʊtʃt	v. 谈起( broach的过去式和过去分词 ); 打开并开始用; 用凿子扩大（或修光）; （在桶上）钻孔取液体
+broached	6	brəʊtʃt	v. 谈起( broach的过去式和过去分词 ); 打开并开始用; 用凿子扩大（或修光）; （在桶上）钻孔取液体
 broacher	10	brəʊtʃə	剥孔机, 绞孔机, 拉床; 绞孔器操作工
-broaches	10	brəʊtʃiz	v. 谈起( broach的第三人称单数 ); 打开并开始用; 用凿子扩大（或修光）; （在桶上）钻孔取液体
+broaches	6	brəʊtʃiz	v. 谈起( broach的第三人称单数 ); 打开并开始用; 用凿子扩大（或修光）; （在桶上）钻孔取液体
 broad	2	brɒ:d	a. 宽广的, 辽阔的, 广大的, 显著的	adv. 宽阔地	n. 宽阔部分
 broad gauge	4	brɔ:d ɡeidʒ	n. 宽轨，宽轨的铁路或车辆
 broad jump	2	brɔ:d dʒʌmp	跳远
@@ -10904,19 +10904,19 @@ broadcast	3	'brɒ:dkæst	n. 广播, 传播	a. 广播的	v. 广播	adv. 经广播
 broadcast journalist	3		广播业新闻工作者
 broadcast station	3	ˈbrɔ:dkɑ:st ˈsteiʃən	广播电台
 broadcaster	5	'brɒ:dkæstә	n. 播送者, 广播装置, 播种机
-broadcasters	10	ˈbrɔ:dkɑ:stəz	n. 播送设备( broadcaster的复数形式 ); 广播员; 撒播物; 广播公司
-broadcasting	4	'brɒ:dkæstiŋ	n. 广播	[电] 广播
-broadcasting house	4		播音馆
-broadcasts	10	ˈbrɔ:dkɑ:sts	n. 广播, 播音( broadcast的名词复数 ); 广播节目	v. 广播, 播放( broadcast的第三人称单数 ); 传播, 乱传（消息等）
+broadcasters	5	ˈbrɔ:dkɑ:stəz	n. 播送设备( broadcaster的复数形式 ); 广播员; 撒播物; 广播公司
+broadcasting	3	'brɒ:dkæstiŋ	n. 广播	[电] 广播
+broadcasting house	3		播音馆
+broadcasts	3	ˈbrɔ:dkɑ:sts	n. 广播, 播音( broadcast的名词复数 ); 广播节目	v. 广播, 播放( broadcast的第三人称单数 ); 传播, 乱传（消息等）
 broadcatch	10	ˊbrɒːdkætʃ	广捕
 broadcloth	9	'brɔ:dklɔθ; (?@) 'brɔ:dklɔ:θ	n. 各式细平布, 绒面呢
 broaden	4	'brɒ:dn	vi. 变宽, 扩大	vt. 放宽, 使扩大
 broaden out	4	ˈbrɔ:dn aut	1。（路、河等）变宽; 2。拓展; 扩大; （使）数目增加
-broadened	8	ˈbrɔ:dnd	v. 使…变宽, 扩展( broaden的过去式和过去分词 ); 增长（经验、知识等）
-broadening	7	'brɔ:dniŋ	n. 增宽
-broadens	10	ˈbrɔ:dnz	v. 使…变宽, 扩展( broaden的第三人称单数 ); 增长（经验、知识等）
-broader	10	brɔːdə	a. 广大的；一片的比较级
-broadest	10	brɔ:dɪst	a. 宽广的
+broadened	4	ˈbrɔ:dnd	v. 使…变宽, 扩展( broaden的过去式和过去分词 ); 增长（经验、知识等）
+broadening	4	'brɔ:dniŋ	n. 增宽
+broadens	4	ˈbrɔ:dnz	v. 使…变宽, 扩展( broaden的第三人称单数 ); 增长（经验、知识等）
+broader	2	brɔːdə	a. 广大的；一片的比较级	a. 宽广的, 辽阔的, 广大的, 显著的	adv. 宽阔地	n. 宽阔部分
+broadest	2	brɔ:dɪst	a. 宽广的
 broadhead	9		[人名] [英格兰人姓氏] 布罗德黑德绰号, 宽额或大头者, 来源于中世纪英语, 含义是“宽阔的+头”(broad+head)
 broadhurst	8		n. (Broadhurst)人名；(英)布罗德赫斯特
 broadish	10	b'rɔ:dɪʃ	a. 稍宽阔的
@@ -10930,9 +10930,9 @@ broadmoor	9	'brɔ:d,mjә(r)	n. <英>(收治囚犯的)布罗德莫精神病院
 broadness	9	'brɒ:dnis	n. 阔, 明白, 粗野	[电] 宽度
 broadpiece	10	'brɔːd,piːs	a. (英国旧时)大金币
 broadsheet	7	'brɒ:dʃi:t	n. 大幅单(或双)面印刷品
-broadsheets	10	ˈbrɔ:dʃi:ts	n. 宽幅印刷品（如报纸、广告等）( broadsheet的复数形式 )
+broadsheets	7	ˈbrɔ:dʃi:ts	n. 宽幅印刷品（如报纸、广告等）( broadsheet的复数形式 )
 broadside	7	'brɔ:dsaid	n. 猛烈的攻击/谴责, 连珠炮似的攻讦/谴责, 舷侧	adv. 无目标地, 胡乱地
-broadsides	10	ˈbrɔ:dˌsaɪdz	n. <船>（吃水线以上的）舷侧( broadside的名词复数 ); （书面或口头的）猛烈抨击; 全部舷侧炮; 宽阔面	v. <美>撞上（车）的一侧( broadside的第三人称单数 )
+broadsides	7	ˈbrɔ:dˌsaɪdz	n. <船>（吃水线以上的）舷侧( broadside的名词复数 ); （书面或口头的）猛烈抨击; 全部舷侧炮; 宽阔面	v. <美>撞上（车）的一侧( broadside的第三人称单数 )
 broadsiding	10	brɔ:d'saɪdɪŋ	v. <美>撞上（车）的一侧( broadside的现在分词 ); 宽展
 broadsword	8	'brɒ:dsɒ:d	n. 大刀, 阔刀
 broadtail	9	'brɒ:dteil	n. 粗尾羊(中亚产), 粗尾羊的羔羊毛皮
@@ -10942,9 +10942,9 @@ brob	10	b'rɒb	钩头钉, 弯头道钉
 brobdingnagian	9	,brɔbdiŋ'næɡiən	n. 巨人	a. 巨大的；大人国的
 broca	8		n. (Broca)人名；(西、法)布罗卡
 brocade	7	brәu'keid	n. 织锦
-brocaded	8	brәu'keidid	a. 织成锦缎的
-brocades	10	brəʊˈkeɪdz	v. （织物上）织成浮花织锦( brocade的第三人称单数 )
-brocading	10	brə'keɪdɪŋ	v. （织物上）织成浮花织锦( brocade的现在分词 ); 特纬
+brocaded	7	brәu'keidid	a. 织成锦缎的
+brocades	7	brəʊˈkeɪdz	v. （织物上）织成浮花织锦( brocade的第三人称单数 )
+brocading	7	brə'keɪdɪŋ	v. （织物上）织成浮花织锦( brocade的现在分词 ); 特纬
 brocage	10	'brәukidʒ	n. 经纪人之业务,回扣
 brocatel	10	brəʊkə'tel	n. （丝与亚麻交织的）凸花厚缎； 彩纹大理石
 brocatelle	10	b'rəʊkətel	n. 凸花厚缎
@@ -10954,7 +10954,7 @@ brochantite	10	brәu'ʃɑ:ntait	水胆矾, 水硫酸铜
 broche	10	brәu'ʃei	a. 织浮纹的
 brochette	10	brәu'ʃet	n. 小烤肉串
 brochure	4	'brәuʃә	n. 小册子, 小册
-brochures	8	brəʊ'ʃəz	n. 小册子( brochure的名词复数 ); （某地、某旅馆等的）情况介绍手册; （印成小册子的）论文
+brochures	4	brəʊ'ʃəz	n. 小册子( brochure的名词复数 ); （某地、某旅馆等的）情况介绍手册; （印成小册子的）论文
 brock	7	brɔk	n. [动]獾；[英俚]坏蛋, 臭家伙
 brockage	10	'brɔkidʒ	n. (铸造上)有缺陷的硬币
 brocket	10	'brɒkit	n. (欧洲赤鹿的)两岁雄鹿, 南美小鹿
@@ -10973,29 +10973,29 @@ broggerite	10	'brɔ:^әrait	钍铀矿
 broggite	10	'brɔ^ait	褐地沥青
 broglie	10	brɔ:'^li:	德布罗意
 brogue	8	brәug	n. 土腔, 拷花皮鞋
-brogues	10	brəuɡz	n. 土音（尤指爱尔兰人讲英语时的土腔）, （旧时爱尔兰人穿的）粗革皮鞋( brogue的名词复数 )
+brogues	8	brəuɡz	n. 土音（尤指爱尔兰人讲英语时的土腔）, （旧时爱尔兰人穿的）粗革皮鞋( brogue的名词复数 )
 broider	10	'brɔidә	vt.刺绣
 broidered	10	ˈbrɔidəd	v. 刺绣( broider的过去式和过去分词 )
-broidering	10	ˈbrɔidərɪŋ	v. 刺绣( broider的现在分词 )
+broidering	10	ˈbrɔidərɪŋ	v. 刺绣( broider的现在分词 )	vt.刺绣
 broidery	10	'brɔidәri	[古, 诗]=embroidery
 broil	6	brɒil	vi. 烤, 争吵, 激动	vt. 烤	n. 烤, 灼热, 争吵
-broiled	8		a. 炙的, 焙的；烤过的；烧烤
+broiled	6		a. 炙的, 焙的；烤过的；烧烤
 broiler	6	'brɔilә(r)	n. 小鸡, 适合于烤焙的小鸡, 烤肉师傅, 烤焙用具, 大热天
-broilers	10	b'rɔɪləz	n. 嫩鸡, 烤箱（ broiler的复数形式 ）
-broiling	8	'brɒiliŋ	a. 灼热的, 酷热的, 似烧的
-broils	10	brɔɪlz	v. （用火）烤（焙、炙等）( broil的第三人称单数 ); 使卷入争吵; 使混乱; 被烤（或炙）
+broilers	6	b'rɔɪləz	n. 嫩鸡, 烤箱（ broiler的复数形式 ）
+broiling	6	'brɒiliŋ	a. 灼热的, 酷热的, 似烧的
+broils	6	brɔɪlz	v. （用火）烤（焙、炙等）( broil的第三人称单数 ); 使卷入争吵; 使混乱; 被烤（或炙）
 brokage	10	'brәjkidʒ	n. 代理人(中间人)业务,经纪业,付给经纪人的手续费
-broke	5	brәuk	a. 一文不名的	break的过去式
-broken	3	'brәukәn	a. 坏掉的, 打破的, 断掉的	break的过去分词
+broke	1	brәuk	a. 一文不名的	break的过去式
+broken	1	'brәukәn	a. 坏掉的, 打破的, 断掉的	break的过去分词
 broken arch	4	ˈbrəukən ɑ:tʃ	缺口拱
 broken arrow	4		涉及核武器的事故
-broken down	3	ˈbrəukən daun	解堵; 发生故障; 毁掉
-broken heart	3	ˈbrəukən hɑ:t	伤心, 绝望, 心碎
-broken hill	3		布罗肯希尔（澳大利亚东南部新南威尔士州西部城市名）；破碎丘（网络游戏辐射2里的铀矿产地名）
+broken down	1	ˈbrəukən daun	解堵; 发生故障; 毁掉
+broken heart	1	ˈbrəukən hɑ:t	伤心, 绝望, 心碎
+broken hill	2		布罗肯希尔（澳大利亚东南部新南威尔士州西部城市名）；破碎丘（网络游戏辐射2里的铀矿产地名）
 broken reed	5		不可依靠的人
-broken up	3	ˈbrəukən ʌp	溃破
-broken weather	3		n. 阴晴不定的天气
-broken wind	3	wind	(马的)肺气肿病
+broken up	1	ˈbrəukən ʌp	溃破
+broken weather	2		n. 阴晴不定的天气
+broken wind	2	wind	(马的)肺气肿病
 broken-backed	10	'brəukənbækt	a. 驼背的；脊背折弯的；倾侧的；下垂的；不平稳的；不平衡的
 broken-down	7		a. 衰弱的, 出故障的
 broken-field	10	ˈbrəʊkənˈfi:ld	a. 持球队员突破散开防守区的
@@ -11007,8 +11007,8 @@ brokenness	8		破碎（broken的名词形式）
 broker	4	'brәukә	n. 掮客, 经纪人	[经] 经纪人, 掮客
 broker-dealer	10	ˈbrəʊkə ˈdi:lə	n. 经济自营商, 经纪交易商
 brokerage	5	'brәukәridʒ	n. 经纪人, 回扣, 佣金, 中间人业务	[经] 经纪业, 佣金, 手续费
-brokerages	10	ˈbrəʊkərɪdʒz	n. 经纪业( brokerage的复数形式 ); 佣金; 手续费; 经纪费
-brokered	8	ˈbrəukəd	a. 由权力经纪人安排（或控制）的	v. 做掮客（或中人等）( broker的过去式和过去分词 ); 作为权力经纪人进行谈判; 以中间人等身份安排…
+brokerages	5	ˈbrəʊkərɪdʒz	n. 经纪业( brokerage的复数形式 ); 佣金; 手续费; 经纪费
+brokered	4	ˈbrəukəd	a. 由权力经纪人安排（或控制）的	v. 做掮客（或中人等）( broker的过去式和过去分词 ); 作为权力经纪人进行谈判; 以中间人等身份安排…
 brokering	9	ˈbrəʊkərɪŋ	v. 做掮客（或中人等）( broker的现在分词 ); 作为权力经纪人进行谈判; 以中间人等身份安排…
 broking	7	'brәukiŋ	[法] 经纪业, 掮客业
 brolly	8	'brɒli	n. 伞
@@ -11041,7 +11041,7 @@ bromhidrosis	10	,brәumhai'drәusis	臭汗, 腋臭
 bromhydrin	10	brәum'haidrin	溴代醇
 bromic	10	'brәumik	a. 溴的, 含有溴的	[医] 含臭的
 bromide	7	'brәumaid	n. 溴化物, 庸俗的人	[化] 溴化物
-bromides	10	b'rəʊmaɪdz	n. 溴化物( bromide的复数形式 ); 溴化物镇静剂; 安眠药; 陈词滥调
+bromides	7	b'rəʊmaɪdz	n. 溴化物( bromide的复数形式 ); 溴化物镇静剂; 安眠药; 陈词滥调
 bromidic	10	brәu'midik	a. 陈腐的, 无聊的
 brominates	10	ˈbrəumineits	v. 用溴（或溴化物）处理, 使溴化( brominate的第三人称单数 )
 brominating	10	'brәumineitiŋ	溴化, 溴化的
@@ -11105,7 +11105,7 @@ bronchotomy	10	brɔŋ'kɔtәmi	n. 支气管切开手术	[医] 支气管切开术
 bronchus	10	'brɒŋkәs	n. 支气管	[医] 支气管
 bronco	8	'brɒŋkәu	n. 野马
 broncobuster	10	'brɒŋkәu.bʌstә	n. 驯养野马的牛仔
-broncos	10	ˈbrɔŋkəuz	n. （美国西部的）野马, 半驯化马( bronco的复数形式 )
+broncos	8	ˈbrɔŋkəuz	n. （美国西部的）野马, 半驯化马( bronco的复数形式 )
 bronson	9		布朗森
 bronte	8		n. 勃朗特
 brontides	10	'brɔntaidz	(轻微地震引起的)短暂的震声, 潮鸣[吼]
@@ -11119,25 +11119,25 @@ bronze	4	brɒnz	n. 青铜, 铜像	a. 青铜色的
 bronze age	4		铜器时代；青铜器时代
 bronze medal	4	brɔnz ˈmedəl	n. 铜（质）奖章
 bronze star	4		n. 美军的青铜星章（授与英勇作战者）
-bronzed	7		[医] 青铜色的
+bronzed	4		[医] 青铜色的
 bronzer	8	'brɔnzә(r)	n. 古铜色化妆品
-bronzes	10	brɔnziz	n. 青铜( bronze的名词复数 ); 青铜色; 赤褐色; 青铜艺术品
+bronzes	4	brɔnziz	n. 青铜( bronze的名词复数 ); 青铜色; 赤褐色; 青铜艺术品
 bronzesmith	10	ˊbrɒnzsmiθ	n. 青铜匠
 bronzewing	10	b'rɒnzju:ɪŋ	铜翅鸠
-bronzing	9	'brɒnziŋ	n. 烫金	[化] 镀青铜
+bronzing	4	'brɒnziŋ	n. 烫金	[化] 镀青铜
 bronzy	9	'brɔnzi	a. 青铜色的,仿青铜的
 broo	10	bru:	[苏][北英]任何可饮用的清饮料(清汤, 果汁等)
 brooch	6	brәutʃ	n. 胸针, 领针
-brooches	10	brəʊtʃiz	n. 胸针, 饰针( brooch的复数形式 )
+brooches	6	brəʊtʃiz	n. 胸针, 饰针( brooch的复数形式 )	n. 胸针, 领针
 brood	6	bru:d	n. 一窝, 一伙	vt. 孵, 沉思
-brooded	10	bru:did	v. 孵蛋( brood的过去式和过去分词 ); 沉思
+brooded	6	bru:did	v. 孵蛋( brood的过去式和过去分词 ); 沉思
 brooder	9	'bru:dә	n. 育雏暖房, 沉思的人, 默想的人
 broodiness	10	'bru:dɪnəs	就巢性
 brooding	6	'bru:diŋ	a. 沉思的；徘徊不去的
 broodingly	9	'bru:diŋ	adv. brooding（沉思的, 忧思的, 冥思苦想的）的变形
-broodings	10	'brudɪŋ	a. 沉思的；忧思的；冥思苦想的；孵蛋的
+broodings	6	'brudɪŋ	a. 沉思的；忧思的；冥思苦想的；孵蛋的
 broodmare	9	'bru:dmeә(r)	n. 传种母马
-broods	10	bru:dz	n. （雏鸡、鸟等的）一窝( brood的名词复数 ); 一家的孩子	v. 孵蛋( brood的第三人称单数 ); 沉思
+broods	6	bru:dz	n. （雏鸡、鸟等的）一窝( brood的名词复数 ); 一家的孩子	v. 孵蛋( brood的第三人称单数 ); 沉思
 broody	9	'bru:di	a. (要)抱窝的, 多产的, 思考的
 brook	5	bruk	n. 小溪	vt. 容忍
 brooke	5		n. 布鲁克（女子名）
@@ -11145,7 +11145,7 @@ brooker	9		[计] 布洛克
 brookes	7		[人名] [英格兰人姓氏] 布鲁克斯 Brook的变体
 brookfield	9	'bruk,fi:ld	n. 布鲁克菲尔德（美国城市）；博勒菲（公司名）
 brookie	10	ˈbrʊki:	n. 美洲红点鲑
-brooking	9		n. (Brooking)人名；(英、西)布鲁金	忍受（brook的现在分词形式）	容忍
+brooking	5		n. (Brooking)人名；(英、西)布鲁金	忍受（brook的现在分词形式）	容忍
 brooklet	10	'bruklit	n. 细流, 小河
 brooklime	10	'bruklaim	n. 有柄水苦荬
 brooklyn	6	'bruklin	n. 布鲁克林区(纽约行政区)
@@ -11160,9 +11160,9 @@ broome	8		n. 布鲁姆（地名））
 broomfield	9		n. (Broomfield)人名；(英)布鲁姆菲尔德
 broomie	10	'bru:mi	n. <澳新>(剪羊毛小棚屋里的)扫地工
 broomrape	10	'bru:mreip	n. 列当属植物
-brooms	10	bru:mz	n. 扫帚( broom的复数形式 ); 金雀花（野生, 开小黄花）
+brooms	5	bru:mz	n. 扫帚( broom的复数形式 ); 金雀花（野生, 开小黄花）
 broomstick	7	'bru:mstik	n. 扫帚柄
-broomsticks	10	ˈbru:mˌstiks	n. （童话故事中女巫常骑于空中的带柄的）扫帚( broomstick的复数形式 )
+broomsticks	7	ˈbru:mˌstiks	n. （童话故事中女巫常骑于空中的带柄的）扫帚( broomstick的复数形式 )
 broomy	10	b'ru:mɪ	a. 金雀花茂盛的, 似扫帚的
 bros	7		n. (Bros)人名；(法、西、罗)布罗斯
 brose	10	brәuz	n. 麦片汤
@@ -11171,22 +11171,22 @@ brosse	10	b'rɒs	纤毛刷
 broth	4	brɒθ	n. 原汁清汤, 肉汤	[医] 肉汤(培养基)
 brothel	6	'brɒθәl	n. 妓院	[法] 妓院
 brotheler	10	'brɒθ(ə)l	n. 妓院, 窑子
-brothels	10	ˈbrɔθəlz	n. 妓院( brothel的复数形式 ); 三瓦两舍; 秦楼楚馆; 烟花门巷
+brothels	6	ˈbrɔθəlz	n. 妓院( brothel的复数形式 ); 三瓦两舍; 秦楼楚馆; 烟花门巷
 brother	1	'brʌðә	n. 兄弟
 brother in law	1	ˈbrʌðə in lɔ:	姐夫，妹夫
 brothered	10	'brʌðə	n. 兄弟；同事；战友	int. 我的老兄！	n. (Brother)人名；(英)布拉泽
 brotherhood	6	'brʌðәhud	n. 手足情谊, 兄弟关系
-brotherhoods	10	ˈbrʌðəˌhʊdz	n. 兄弟关系( brotherhood的复数形式 ); （总称）同行; （宗教性的）兄弟会; 同业公会
+brotherhoods	6	ˈbrʌðəˌhʊdz	n. 兄弟关系( brotherhood的复数形式 ); （总称）同行; （宗教性的）兄弟会; 同业公会
 brotherless	10	'brʌðәlis	a. 无弟兄的
 brotherliness	10	'brʌðəlɪnɪs	n. 弟兄之爱, 兄弟的情谊, 友爱
 brotherly	7	'brʌðәli	a. 兄弟的, 亲兄弟似的, 亲切的
-brothers	8		n. 哥们儿, 兄弟
+brothers	1		n. 哥们儿, 兄弟
 brotherton	9		布拉泽顿（人名）
-broths	10	brɔ:θs	n. 肉汤( broth的复数形式 ); 厨师多了烧坏汤; 人多手杂反坏事; 人多添乱
+broths	4	brɔ:θs	n. 肉汤( broth的复数形式 ); 厨师多了烧坏汤; 人多手杂反坏事; 人多添乱
 brough	7		布拉夫（姓氏）
 brougham	9	'bru(:)әm	n. 早年的旧式汽车
-broughams	10	'bruː(ə)m	n. 一种有篷马车	n. (Brougham)人名；(英)布鲁厄姆
-brought	10	brɒ:t	bring的过去式和过去分词
+broughams	9	'bruː(ə)m	n. 一种有篷马车	n. (Brougham)人名；(英)布鲁厄姆
+brought	1	brɒ:t	bring的过去式和过去分词	vt. 带来, 产生, 促使, 提出	vi. 生产
 broughton	7		布劳顿
 brouhaha	8	bru:'hɑ:hɑ:	n. 吵闹, 骚动
 brow	4	brau	n. 眉毛, 额	[医] 额, 眉, 睫毛
@@ -11194,8 +11194,8 @@ browague	10	'brauei^ju:	(=brow ache)[医]偏头痛, 额部神经痛
 browallia	10	brə'ʊɔ:ljə	布洛华丽茄（一种美国热带草本植物, 布洛华丽茄属, 开蓝色、紫色或白色花, 花萼聚合在一起 ）
 browbeat	8	'brajbi:t	vt. 对...吹胡子瞪眼睛, 吓唬
 browbeaten	9		browbeat的过去分词
-browbeating	10	ˈbraʊˌbi:tɪŋ	v. （以言辞或表情）威逼, 恫吓( browbeat的现在分词 )
-browbeats	10	ˈbraʊˌbi:ts	v. （以言辞或表情）威逼, 恫吓( browbeat的第三人称单数 )
+browbeating	8	ˈbraʊˌbi:tɪŋ	v. （以言辞或表情）威逼, 恫吓( browbeat的现在分词 )
+browbeats	8	ˈbraʊˌbi:ts	v. （以言辞或表情）威逼, 恫吓( browbeat的第三人称单数 )
 browed	10	b'raʊd	（用以构成复合词, 如：dark-browed浓眉的）
 browless	10	'braulis	a. 缺少眉毛的
 brown	2	braun	n. 褐色	a. 褐色的	v. (使)变褐色
@@ -11223,14 +11223,14 @@ brown-black	10	b'raʊnbl'æk	褐黑色
 brown-nose	10	braun nəuz	n. 谄媚者	v. 拍马屁, 谄媚
 brown-nosing	10	b'raʊnn'əʊzɪŋ	n. kissing-up/sucking-up; 拍马屁	v. 拍马屁, 谄媚( brown-nose的现在分词 )
 browne	5	braun	n. 布朗（姓氏）；布朗恩（英国国防大臣）
-browned	7	braʊn	a. 褐色的, 棕色的, 咖啡色的, 赭色的；皮肤(晒得)黝黑的, 皮肤给晒黑了的；肤色深的	n. 褐色, 棕色, 咖啡色, 赭色；褐色(或棕色)颜料(或染料)	vt.,vi. (使)呈(或变成)褐色(或棕色)(尤指日晒或经烘烤)：；炸(或烤)成褐色, 把…烤焦；嫩煎；炒；煸：
+browned	2	braʊn	a. 褐色的, 棕色的, 咖啡色的, 赭色的；皮肤(晒得)黝黑的, 皮肤给晒黑了的；肤色深的	n. 褐色, 棕色, 咖啡色, 赭色；褐色(或棕色)颜料(或染料)	vt.,vi. (使)呈(或变成)褐色(或棕色)(尤指日晒或经烘烤)：；炸(或烤)成褐色, 把…烤焦；嫩煎；炒；煸：
 browned-off	10	'brajndɔf	a. 厌恶透了的, 因失意而发怒的
 brownest	10	braʊn	a. 褐色的, 棕色的, 咖啡色的, 赭色的；皮肤(晒得)黝黑的, 皮肤给晒黑了的；肤色深的	n. 褐色, 棕色, 咖啡色, 赭色；褐色(或棕色)颜料(或染料)	vt.,vi. (使)呈(或变成)褐色(或棕色)(尤指日晒或经烘烤)：；炸(或烤)成褐色, 把…烤焦；嫩煎；炒；煸：
 brownfield	8	ˈbraʊnfi:ld	a. 棕色地带
 brownian	8	'brajniәn	a. 苏格兰的植物学家Robert Brown 的
 brownie	6	'brauni	n. 界仁巧克力饼
-brownies	10	ˈbrauniz	n. 核仁巧克力饼( brownie的复数形式 )
-browning	5	'brauniŋ	n. 勃朗宁(英国女诗人), 勃朗宁自动手枪
+brownies	6	ˈbrauniz	n. 核仁巧克力饼( brownie的复数形式 )
+browning	2	'brauniŋ	n. 勃朗宁(英国女诗人), 勃朗宁自动手枪
 brownish	7	'brauniʃ	a. 呈褐色的
 brownish-black	10	b'raʊnɪʃbl'æk	棕黑色
 brownism	10	braʊ'nɪzəm	布朗氏学说
@@ -11242,14 +11242,14 @@ brownnoser	10	'braunnəusə	n. 拍马屁者；阿谀奉承者；趋炎附势者
 brownout	8	'braunaut	n. 部分灯火管制, 部分停电	[计] 电压降低
 brownshirt	9		n. 纳粹党党员
 brownstone	7	'braunstәun	n. 褐砂石, 褐砂石建筑	a. 有钱人的
-brownstones	10	ˈbraunstəunz	n. 褐色砂石, 赤褐色砂石建筑( brownstone的复数形式 )
+brownstones	7	ˈbraunstəunz	n. 褐色砂石, 赤褐色砂石建筑( brownstone的复数形式 )
 browny	6	'brajni	a. 带褐色的
 browsability	10	,brajzә'bilәti	n. 索得率(检索文件的效能)
 browse	5	brauz	v. 浏览, 吃草	n. 浏览, 吃草	[计] 浏览
-browsed	10	brauzd	v. 吃草( browse的过去式和过去分词 ); 随意翻阅; （在商店里）随便看看; （在计算机上）浏览信息
+browsed	5	brauzd	v. 吃草( browse的过去式和过去分词 ); 随意翻阅; （在商店里）随便看看; （在计算机上）浏览信息
 browser	5	'brauzә	n. 吃嫩叶的动物, 浏览书本的人	[计] 浏览程序
-browses	10	brauziz	n. 吃草( browse的名词复数 ); 随意翻阅; （在商店里）随便看看; （在计算机上）浏览信息	v. 吃草( browse的第三人称单数 ); 随意翻阅; （在商店里）随便看看; （在计算机上）浏览信息
-browsing	7		[计] 浏览, 翻阅, 监视
+browses	5	brauziz	n. 吃草( browse的名词复数 ); 随意翻阅; （在商店里）随便看看; （在计算机上）浏览信息	v. 吃草( browse的第三人称单数 ); 随意翻阅; （在商店里）随便看看; （在计算机上）浏览信息
+browsing	5		[计] 浏览, 翻阅, 监视
 browsy	10	'brajzi	a. 浏览性质的,适宜于随便翻阅的
 broxbourne	9		n. 布罗克斯本 (英国国会选区)
 brrr	10	br-r-r	int. [表示冷颤或领悟]呵,哦[拟声]
@@ -11267,15 +11267,15 @@ bruh	10	brəː	猕猴
 bruin	8	'bru:m	n. 布伦熊(民间故事<<列那狐传奇>>中的熊)
 bruir	10	'bru:iә	通潮气(于织物的)固色法
 bruise	5	bru:z	n. 青肿, 挫伤, 擦伤	vi. 受伤, 擦伤	vt. 使受伤, 研碎
-bruised	6		a. [医]青肿的；瘀紫的
+bruised	5		a. [医]青肿的；瘀紫的
 bruiser	8	'bru:zә(r)	n. 职业拳击家, 彪形大汉, 气力大爱打架的人	[化] 压碎机
-bruisers	10	ˈbru:zəz	n. （尤指）职业拳击家, 彪形大汉, 粗壮的人( bruiser的复数形式 )
-bruises	10	bru:ziz	n. 瘀伤, 伤痕, 擦伤( bruise的名词复数 )
-bruising	6		[化] 硬伤
+bruisers	8	ˈbru:zəz	n. （尤指）职业拳击家, 彪形大汉, 粗壮的人( bruiser的复数形式 )
+bruises	5	bru:ziz	n. 瘀伤, 伤痕, 擦伤( bruise的名词复数 )
+bruising	5		[化] 硬伤
 bruit	9	bru:t	vt. 散播	[医] [杂]音
-bruited	10	bru:tid	v. 传播（传说或谣言）( bruit的过去式和过去分词 )
-bruiting	10	bru:tɪŋ	v. 传播（传说或谣言）( bruit的现在分词 )
-bruits	10	bru:ts	n. 传播（传说或谣言）( bruit的名词复数 )
+bruited	9	bru:tid	v. 传播（传说或谣言）( bruit的过去式和过去分词 )
+bruiting	9	bru:tɪŋ	v. 传播（传说或谣言）( bruit的现在分词 )
+bruits	9	bru:ts	n. 传播（传说或谣言）( bruit的名词复数 )
 brumal	10	bru:mәl	a. 冬天的, 冬天发生的, 冬天出现的
 brumby	10	'brʌmbi	[澳]野马
 brume	10	bru:m	n. 雾, 霭
@@ -11285,7 +11285,7 @@ brummie	9	'brʌmi	<英口>Ⅰ n.伯明翰人
 brummy	10	'brʌmi	[英国口语]	n. 伯明翰人	a. 伯明翰的；伯明翰来的；廉价的；三流(产品)的
 brumous	10	'bru:mәs	a. 多雾的, 冬天的
 brunch	6	brʌntʃ	n. 早午餐
-brunches	10	brʌntʃiz	n. 早午餐( brunch的复数形式 )
+brunches	6	brʌntʃiz	n. 早午餐( brunch的复数形式 )	n. 早午餐
 brundtland	9		n. (Brundtland)人名；(挪)布伦特兰
 brunei	8	'bru:nai	n. 文莱
 bruneian	10	bru:'naɪən	a. 文莱的
@@ -11293,7 +11293,7 @@ brunel	7		n. 布鲁奈尔（英国地名）；布鲁内尔大学
 bruner	9		n. (Bruner)人名；(英、德、塞、捷)布鲁纳
 brunet	9	bru:'net	n. 浅黑肤色的男人	a. 深褐色的
 brunette	6	bru:'net	n. 浅黑肤色的女人	a. 深褐色的
-brunettes	10	bru:ˈnets	n. 黑头发的妇女, 咖啡色头发的女人, 深褐色头发的白人女子( brunette的复数形式 )
+brunettes	6	bru:ˈnets	n. 黑头发的妇女, 咖啡色头发的女人, 深褐色头发的白人女子( brunette的复数形式 )
 brunner	8		布伦纳（人名）
 brunneus	10	'brʌniәs	红褐色
 bruno	5	'bru:nәu	n. 布鲁诺（男子名）
@@ -11319,10 +11319,10 @@ brush-off	10	ˈbrʌʃˌɔ:f, -ˌɔf	n. <美俚>拒绝, 断然解雇
 brush-up	10	b'rʌʃ'ʌp	n. 刷漆; 梳妆; 重温; 复习
 brushability	10	,brʌʃә'bilәti	n. (涂料等)便于涂刷(的性能)
 brushback	10	'brʌʃbæk	n. [棒](投手为迫使击球员退离本垒投出的)头侧球
-brushed	8	brʌʃt	a. 拉过绒的
-brushes	10	brʌʃiz	n. 擦( brush的名词复数 ); 刷子; 小冲突; 灌木丛
+brushed	3	brʌʃt	a. 拉过绒的
+brushes	3	brʌʃiz	n. 擦( brush的名词复数 ); 刷子; 小冲突; 灌木丛
 brushfire	8	'brʌʃ,faiә(r)	n. 局部的, 小规模的(战争等)
-brushing	8	'brʌʃiŋ	[化] 刷涂	[医] 创面电灼术, 干扰
+brushing	3	'brʌʃiŋ	[化] 刷涂	[医] 创面电灼术, 干扰
 brushite	10	'brʌʃait	透钙磷石
 brushland	10	'brʌʃlænd	n. 灌木林地, 矮灌丛
 brushless	8	b'rʌʃlɪs	a. 无需用刷子的; 无刷
@@ -11349,16 +11349,16 @@ brutalise	9	b'ru:təli:z	vt. 使丧失人类情感, 使变残忍; 残酷对待	v
 brutalism	10	'bru:tәlizm	n. 兽性, 残忍
 brutalist	10	'bru:tәlist	n. 野兽派(信奉美术、建筑或文学上野兽主义的人)
 brutalitarian	10	bru:tæli'teәriәn	n. 提倡(或采取)残忍手段的人
-brutalities	10	bru:ˈtælɪti:z	n. 残忍( brutality的名词复数 ); 野蛮; 暴虐行为; 野蛮行为
+brutalities	5	bru:ˈtælɪti:z	n. 残忍( brutality的名词复数 ); 野蛮; 暴虐行为; 野蛮行为
 brutality	5	bru:'tæliti	n. 残忍, 无慈悲, 野蛮的行为
 brutalization	9	bru:təlaɪ'zeɪʃən	n. 兽性, 残酷
 brutalize	7	'bru:tәlaiz	vt. 使残忍, 残酷地对待, 使残酷无情, 变成野兽一样残忍
-brutalized	9	ˈbru:tlˌaɪzd	v. 使丧失人类情感, 使变残忍( brutalize的过去式和过去分词 ); 残酷对待; 变残忍, 变粗暴
-brutalizes	10	ˈbru:tlˌaɪziz	v. 使丧失人类情感, 使变残忍( brutalize的第三人称单数 ); 残酷对待; 变残忍, 变粗暴
-brutalizing	10	ˈbru:tlˌaɪzɪŋ	v. 使丧失人类情感, 使变残忍( brutalize的现在分词 ); 残酷对待; 变残忍, 变粗暴
+brutalized	7	ˈbru:tlˌaɪzd	v. 使丧失人类情感, 使变残忍( brutalize的过去式和过去分词 ); 残酷对待; 变残忍, 变粗暴
+brutalizes	7	ˈbru:tlˌaɪziz	v. 使丧失人类情感, 使变残忍( brutalize的第三人称单数 ); 残酷对待; 变残忍, 变粗暴
+brutalizing	7	ˈbru:tlˌaɪzɪŋ	v. 使丧失人类情感, 使变残忍( brutalize的现在分词 ); 残酷对待; 变残忍, 变粗暴
 brutally	5		adv. 残忍地, 蛮横地
 brute	6	bru:t	n. 畜生, 残忍或好色之人	a. 残忍的, 无理性的, 畜生的
-brutes	10	bru:ts	n. 兽( brute的复数形式 ); 畜生; 残酷无情的人; 兽性
+brutes	6	bru:ts	n. 兽( brute的复数形式 ); 畜生; 残酷无情的人; 兽性
 brutify	10	'bru:tifai	v. (使)具兽性, 使残酷
 bruting	10	b'ru:tɪŋ	以钻石彼此磨擦使其成形的方法
 brutish	7	'bru:tiʃ	a. 畜生般的, 愚钝的, 粗野的, 残忍的, 野蛮的
@@ -11426,13 +11426,13 @@ bubble pack	4	ˈbʌbl pæk	气泡袋
 bubble up	4		冒泡, 沸腾
 bubble with	4		沸腾着,洋溢着
 bubble wrap	4		气泡膜包装；泡塑包装； 气泡垫
-bubbled	10	ˈbʌbld	v. 起泡, 使冒气泡( bubble的过去式和过去分词 ); （移动时）发出冒泡的声音; 洋溢着（某种感情）; 强烈感受
+bubbled	4	ˈbʌbld	v. 起泡, 使冒气泡( bubble的过去式和过去分词 ); （移动时）发出冒泡的声音; 洋溢着（某种感情）; 强烈感受
 bubblegum	8	ˈbʌblgʌm	<美俚>泡泡糖摇滚舞曲
 bubblehead	10	'bʌblhed	n. 笨蛋
 bubbleheaded	10	'bʌbl'hedid	a. <美俚>傻乎乎的,蠢的
 bubbler	10	'bʌblә	n. 饮用喷泉	[化] 扩散器; 打泡器; 起泡器; 鼓泡器
 bubbliness	10	'bʌblɪnɪs	n. 起泡性
-bubbling	6		[化] 起泡; 冒泡; 沸腾
+bubbling	4		[化] 起泡; 冒泡; 沸腾
 bubbly	6	'bʌbli	a. 多泡的, 起泡的	n. 香槟酒
 bubby	10	'bʌbi	n. 乳房
 bubinga	10	bjuː'bɪŋgə	非洲红木；古夷苏木
@@ -11442,7 +11442,7 @@ buccal	8	'bʌkәl	a. 颊的, 口的, 口腔的	[医] 颊的
 buccaneer	7	.bʌkә'niә	n. 海盗	vi. 做海盗
 buccaneering	9	ˌbʌkəˈnɪərɪŋ	n. 海盗行为, 掠夺	a. 海盗的
 buccaneerish	10	bʌkə'nɪərɪʃ	a. 海盗似的
-buccaneers	10	ˌbʌkəˈniəz	n. 海盗( buccaneer的复数形式 ); 掠夺者
+buccaneers	7	ˌbʌkəˈniəz	n. 海盗( buccaneer的复数形式 ); 掠夺者
 buccaro	10	bu:'kɑ:rәu	未上釉的陶器
 buccinal	10	'bʌksәnәl	似号角的, 似喇叭的
 buccinator	10	'bʌksineitә	n. 颊肌	[医] 颊肌
@@ -11468,7 +11468,7 @@ buck-saw	10	'bʌks'ɔ:	架锯
 buckaroo	9	'bʌkәru:	n. 牛仔, 牧童
 buckayro	10	bә'keәrәj	n. 牛仔, 牧童
 buckboard	8	'bʌkbɒ:d	n. 平板马车
-bucked	10	bʌkt	a. 高兴的, 快乐的；疲倦的, 累的
+bucked	3	bʌkt	a. 高兴的, 快乐的；疲倦的, 累的
 buckeen	10	,bʌk'i:n	n. 破落贵族
 bucker	10	'bʌkә	n. 突然腾跃使骑者摔下的马	[机] 粉碎机, 碾碎机, 破碎机
 buckeroo	10	'bʌkәru:	n. 牛仔, 牧童
@@ -11476,12 +11476,12 @@ bucket	4	'bʌkit	n. 桶	[计] 存储桶; 桶
 bucket brigade	4	ˈbʌkit briˈɡeid	n. （救火时）排成长龙以传水救火的一队列
 bucket seat	4	ˈbʌkit si:t	n. 飞机或汽车上的凹背折椅
 bucketful	9	'bʌkitfjl	n. (一)桶, 满桶
-bucketfuls	10	ˈbʌkitfulz	n. 满桶, 一桶之量( bucketful的复数形式 )
-buckets	10	ˈbʌkits	n. 水桶( bucket的名词复数 ); 一桶（的量）; 大量
+bucketfuls	9	ˈbʌkitfulz	n. 满桶, 一桶之量( bucketful的复数形式 )
+buckets	4	ˈbʌkits	n. 水桶( bucket的名词复数 ); 一桶（的量）; 大量
 buckeye	8	'bʌkai	[医] 七叶树
 buckhorn	10	'bʌkhɒ:n	n. 鹿角	[医] 王紫萁
 buckhound	10	'bʌkhajnd	n. 猎犬的一种
-bucking	8		[机] 浸渍, 浸润
+bucking	3		[机] 浸渍, 浸润
 buckingham	4	'bʌkiŋәm	白金汉郡[英国英格兰郡名]
 buckingham palace	4		白金汉宫（英国皇宫）
 buckinghamshire	5	'bʌkiŋәmʃә(r)	白金汉郡[英国英格兰郡名]
@@ -11491,26 +11491,26 @@ buckjumper	10	'bʌk,dʒʌmpә(r)	n. 跃腾使骑者跌落的马匹
 buckland	7		n. (Buckland)人名；(英)巴克兰
 buckle	5	'bʌkl	n. 皮带扣, 扣子	vt. 扣住, 使弯曲	vi. 扣住, 变弯曲, 屈服
 buckle-up	10	ˈbʌkl ʌp	安全扣带
-buckled	8	'bʌkld	a. 有扣的
+buckled	5	'bʌkld	a. 有扣的
 buckler	9	'bʌklә	n. 小圆盾, 防卫物, 防卫	vt. 以盾防护, 防卫
-buckles	10	ˈbʌklz	n. 搭扣, 扣环( buckle的名词复数 )	v. 用搭扣扣紧( buckle的第三人称单数 ); （使）变形, 弯曲; 双腿发软; （被）压垮, 压弯
+buckles	5	ˈbʌklz	n. 搭扣, 扣环( buckle的名词复数 )	v. 用搭扣扣紧( buckle的第三人称单数 ); （使）变形, 弯曲; 双腿发软; （被）压垮, 压弯
 buckley	6		巴克利（姓氏）
-buckling	9	'bʌkliŋ	[化] 屈曲
+buckling	5	'bʌkliŋ	[化] 屈曲
 buckmaster	8		n. (Buckmaster)人名；(英)巴克马斯特
 bucko	9	'bʌkәu	n. 欺凌弱小者	a. 持强凌弱的
 buckra	10	'bʌkrә	n. 白人, 老板
 buckrake	10	'bʌkreik	集堆机, 集草器
 buckram	9	'bʌkrәm	n. 粗硬布, 貌似强硬
-buckramed	10	'bʌkrəm	n. 硬麻布	vt. 用硬麻布加固
-buckraming	10	'bʌkrəm	n. 硬麻布	vt. 用硬麻布加固
-buckrams	10	'bʌkrəm	n. 硬麻布	vt. 用硬麻布加固
-bucks	7		n. 雄鹿队（篮球队名）；巴克斯（英国伦敦附近的一个郡名）
+buckramed	9	'bʌkrəm	n. 硬麻布	vt. 用硬麻布加固
+buckraming	9	'bʌkrəm	n. 硬麻布	vt. 用硬麻布加固
+buckrams	9	'bʌkrəm	n. 硬麻布	vt. 用硬麻布加固
+bucks	3		n. 雄鹿队（篮球队名）；巴克斯（英国伦敦附近的一个郡名）
 bucksaw	10	'bʌksɒ:	n. 双手锯
 buckshee	10	'bʌkʃi:	n. 额外津贴, 意外获得之物	a. 免费的
 buckshot	8	'bʌkʃɔt	n. <美>(猎兽用)大型铅弹
 buckskin	7	'bʌkskin	n. 鹿皮	[化] 鹿皮
 buckskinned	10	'bʌkskɪn	n. 鹿皮；(用鹿或羊皮制的)鹿皮革	a. 鹿皮色的, 灰黄(或褐)色的；鹿皮制的
-buckskins	10	ˈbʌkˌskinz	n. 鹿皮, 硝好的羊皮( buckskin的复数形式 )
+buckskins	7	ˈbʌkˌskinz	n. 鹿皮, 硝好的羊皮( buckskin的复数形式 )
 bucktail	10	'bʌkteil	n. 鹿尾假蝇(访鱼饵)
 buckteeth	10	'bʌkti:θ	n. 獠牙，龅牙( bucktooth的名词复数 )
 buckthorn	9	'bʌkθɒ:n	n. 泻鼠李	[医] 弗朗鼠李[皮]
@@ -11530,13 +11530,13 @@ buda	9		n. 布达（位于现在匈牙利首都布达佩斯附近, 后来和佩�
 budapest	5	bju:dә'pest	n. 布达佩斯(匈牙利首都)
 budd	8		n. 巴德（伦敦一家小型的家族衬衣企业）
 buddha	7	'budә	n. 佛陀
-buddhas	10	ˈbu:dəz	n. 佛, 佛陀, 佛像( Buddha的复数形式 )
+buddhas	7	ˈbu:dəz	n. 佛, 佛陀, 佛像( Buddha的复数形式 )
 buddhism	5	'budizm	n. 佛教
 buddhist	5	'budist	n. 佛教徒	a. 佛教的
 buddie	8	'bʌdi	n. 兄弟
 buddied	10	ˈbʌdi:d	v. （如密友、战友、伙伴、弟兄般）交往( buddy的过去式和过去分词 ); 做朋友; 亲近（…）; 伴护艾滋病人
-buddies	10	ˈbʌdi:z	n. 密友( buddy的复数形式 ); 同伴; 弟兄; （用于称呼男子, 常带怒气）<美俚>家伙	v. （如密友、战友、伙伴、弟兄般）交往( buddy的第三人称单数 ); 做朋友; 亲近（…）; 伴护艾滋病人
-budding	6	'bʌdiŋ	a. 萌芽的, 发育期的, 初露头角的	n. 发芽
+buddies	4	ˈbʌdi:z	n. 密友( buddy的复数形式 ); 同伴; 弟兄; （用于称呼男子, 常带怒气）<美俚>家伙	v. （如密友、战友、伙伴、弟兄般）交往( buddy的第三人称单数 ); 做朋友; 亲近（…）; 伴护艾滋病人
+budding	4	'bʌdiŋ	a. 萌芽的, 发育期的, 初露头角的	n. 发芽
 buddings	10	'bʌdɪŋ	adj. 萌芽的；发育期的	n. 发芽
 buddleia	9	'bʌdliә	n. 醉鱼草属植物
 buddy	4	'bʌdi	n. 好朋友, 伙伴
@@ -11547,27 +11547,27 @@ buddybuddy	10	'bʌdi'bʌdi	a. 亲热的,非常友好的
 buddying	10	ˈbʌdi:ɪŋ	v. （如密友、战友、伙伴、弟兄般）交往( buddy的现在分词 ); 做朋友; 亲近（…）; 伴护艾滋病人
 bude	9		n. (Bude)人名；(德、罗、塞)布德
 budge	6	bʌdʒ	vi. 微微移动	vt. 推动	n. 羔羊皮
-budged	10	bʌdʒd	v. （使）稍微移动( budge的过去式和过去分词 ); （使）改变主意, （使）让步
+budged	6	bʌdʒd	v. （使）稍微移动( budge的过去式和过去分词 ); （使）改变主意, （使）让步
 budgeree	10	'bʌdʒәri	a. <澳方>好的,绝妙的
 budgerigar	9	'bʌdʒәri^ɑ:	n. 虎皮鹦鹉	[医] 澳洲长尾小鹦鹉(用于鹦鹉病实验)
-budgerigars	10	ˈbʌdʒəriɡɑ:z	n. 相思鹦鹉( budgerigar的复数形式 )
-budges	10	bʌdʒz	v. （使）稍微移动( budge的第三人称单数 ); （使）改变主意, （使）让步
+budgerigars	9	ˈbʌdʒəriɡɑ:z	n. 相思鹦鹉( budgerigar的复数形式 )
+budges	6	bʌdʒz	v. （使）稍微移动( budge的第三人称单数 ); （使）改变主意, （使）让步
 budget	2	'bʌdʒit	n. 预算	vi. 编预算	vt. 编入预算, 安排	a. 廉价的
 budget conscious	3		用钱精打细算,极为当心
 budget cut	2		预算削减
 budget for	2		为…作预算
-budget travelling	4		n. 自助旅行
+budget travelling	2		n. 自助旅行
 budget-minded	10	ˈbʌdʒit ˈmaindid	adj. 计较旅行开支的
 budgetary	5	'bʌdʒitәri	a. 预算的	[法] 预算的
-budgeted	8		vt.& vi. 把…编入预算（budget的过去式与过去分词形式）
+budgeted	2		vt.& vi. 把…编入预算（budget的过去式与过去分词形式）
 budgeteer	10	,bʌdʒi'tiә(r)	n. 编预算的人
 budgeting	6		[计] 预定, 预算	[经] 预算编制
 budgie	7	'bʌdʒi	n. (budgerigar之略), 相思鹦鹉
 budgies	10	ˈbʌdʒiz	n. 相思鹦鹉( budgie的复数形式 )
-budging	10	bʌdʒɪŋ	v. （使）稍微移动( budge的现在分词 ); （使）改变主意, （使）让步
+budging	6	bʌdʒɪŋ	v. （使）稍微移动( budge的现在分词 ); （使）改变主意, （使）让步
 budlet	10	'bʌdlit	n. 幼芽, 小芽
 budo	10	'bu:dәj	n. (空手道、合气道、剑道等)日本武术,武道
-buds	10	bʌdz	n. 芽( bud的名词复数 ); 苞; 半开的花; 未长大的叶
+buds	4	bʌdz	n. 芽( bud的名词复数 ); 苞; 半开的花; 未长大的叶
 budweiser	9		n. 百威啤酒
 buenos	7		n. (Buenos)人名；(西)布埃诺斯
 buf	8		[计] 缓冲器
@@ -11581,19 +11581,19 @@ buffalo nut	4	ˈbʌfələu nʌt	n. 野牛果; 多油核果
 buffalo soldier	4	ˈbʌfələu ˈsəuldʒə	水牛兵
 buffaloes	10	ˈbʌfələuz	n. 水牛（分非洲水牛和亚洲水牛两种）( buffalo的名词复数 ); （南非或北美的）野牛; 威胁; 恐吓
 buffalofish	10	'bʌfәlәjfiʃ	n. 牛鱼(一种北美黑色大淡水鱼)
-buffed	9		a. 健壮的；肌肉发达的
+buffed	6		a. 健壮的；肌肉发达的
 buffer	4	'bʌfә	n. 缓冲器, 缓冲区	vt. 缓冲	[计] 缓冲区, 缓冲器
 buffer guest	4		为避免派对主人独自等待而提前到场的亲密朋友
 buffer race	4		网络视频播放进度与缓冲进度之间的追赶
 buffer state	4	ˈbʌfə steit	n. 缓冲国
 buffer stock scheme	4		存货缓冲法
-buffered	9	ˈbʌfəd	a. [医]缓冲的	v. 减轻( buffer的过去式和过去分词 ); 保护; 使不受…的侵害
-buffering	9	'bʌfәriŋ	[计] 缓冲, 隔离	[化] 缓冲作用
+buffered	4	ˈbʌfəd	a. [医]缓冲的	v. 减轻( buffer的过去式和过去分词 ); 保护; 使不受…的侵害
+buffering	4	'bʌfәriŋ	[计] 缓冲, 隔离	[化] 缓冲作用
 buffet	5	'bʌfit	n. 自助餐, 小卖部, 碗橱, 殴打, 冲击	vt. 连续打, 冲击, 搏斗	vi. 奋斗
 buffet car	5	ˈbʊfeɪ kɑ:(r)	n. 餐车
 buffeted	10	ˈbʌfitid	v. 反复敲打( buffet的过去式和过去分词 ); 连续猛击; 打来打去; 推来搡去
 buffeting	9	'bʌfitiŋ	振动
-buffets	10	ˈbʌfits	n. （火车站的）饮食柜台( buffet的名词复数 ); （火车的）餐车; 自助餐	v. 反复敲打( buffet的第三人称单数 ); 连续猛击; 打来打去; 推来搡去
+buffets	5	ˈbʌfits	n. （火车站的）饮食柜台( buffet的名词复数 ); （火车的）餐车; 自助餐	v. 反复敲打( buffet的第三人称单数 ); 连续猛击; 打来打去; 推来搡去
 buffi	10	ˊbufiː	buffo的复数形
 buffings	10	'bʌfiŋz	胶末, 胶屑
 bufflehead	10	'bʌflhed	n. 巨头鹊鸭(北美产)
@@ -11602,7 +11602,7 @@ buffon	9	bu:'fɔ:ŋ	n. 布冯（法国姓氏）
 buffoon	7	bә'fu:n	n. 小丑
 buffoonery	9	bә'fu:nәri	n. 打诨, 滑稽
 buffoonish	9		a. buffoon的变形
-buffoons	10	bəˈfu:nz	n. 愚蠢的人( buffoon的复数形式 ); 傻瓜; 逗乐小丑; 滑稽的人
+buffoons	7	bəˈfu:nz	n. 愚蠢的人( buffoon的复数形式 ); 傻瓜; 逗乐小丑; 滑稽的人
 buffy	9	'bʌfi	a. 喝醉了的
 bufonid	10	'bju:fәnid	蟾蜍
 bufonin	10	'bju:fәnin	蟾蜍素, 蟾毒素
@@ -11620,31 +11620,31 @@ bugantia	10	bә'^ænʃiә	冻疮
 bugas	10	bә'^æs	瓶装液化气
 bugatti	8		n. 布加迪（汽车品牌）
 bugbear	8	'bʌɡbεә	n. 怪物；棘手的难题；恐惧或烦恼的原因
-bugbears	10	ˈbʌgˌbeəz	n. <尤英>使人烦恼担忧的事, 牵挂( bugbear的复数形式 )
+bugbears	8	ˈbʌgˌbeəz	n. <尤英>使人烦恼担忧的事, 牵挂( bugbear的复数形式 )
 bugduster	10	'bʌ^,dʌstә	除粉器, 清除煤粉工
 bugeye	10	'bʌ^ai	n. 平底轻帆船
 bugger	5	'bʌ^ә	n. 老兄, 家伙, 困扰, 烦恼, 鸡奸者	vt. 鸡奸, 诅咒
-buggered	10	ˈbʌgəd	v. 同性恋者, 鸡奸者, 兽奸者( bugger的过去式和过去分词 )
-buggering	10	ˈbʌɡərɪŋ	v. 同性恋者, 鸡奸者, 兽奸者( bugger的现在分词 )
-buggers	10	ˈbʌɡəz	n. 同性恋者, 鸡奸者, 兽奸者( bugger的名词复数 )	v. 同性恋者, 鸡奸者, 兽奸者( bugger的第三人称单数 )
+buggered	5	ˈbʌgəd	v. 同性恋者, 鸡奸者, 兽奸者( bugger的过去式和过去分词 )
+buggering	5	ˈbʌɡərɪŋ	v. 同性恋者, 鸡奸者, 兽奸者( bugger的现在分词 )
+buggers	5	ˈbʌɡəz	n. 同性恋者, 鸡奸者, 兽奸者( bugger的名词复数 )	v. 同性恋者, 鸡奸者, 兽奸者( bugger的第三人称单数 )
 buggery	8		n. 鸡奸	[法] 鸡奸者, 兽奸
 bugginess	10	'bʌ^inis	多臭虫
-bugging	9		[法] 窃听
+bugging	4		[法] 窃听
 buggy	6	'bʌgi	a. 多虫的	n. 双轮单座轻马车, 四轮单座马车
 bughouse	10	'bʌghaus	n. 精神病院	a. 疯狂的, 发狂的
 bughunter	10	'bʌ^hʌntә	n. 昆虫学者
 bugle	7	bju:gl	n. 喇叭, 号角	v. 吹号
 bugle-horn	10	'bju:ɡlhɔ:n	n. 军号；猎号
 bugler	8	'bju:glә	n. 喇叭手
-bugles	10	ˈbju:gəlz	n. 妙脆角, 一种类似薯片但做成尖角或喇叭状的零食; 号角( bugle的名词复数 ); 喇叭; 匍匐筋骨草; （装饰女服用的
+bugles	7	ˈbju:gəlz	n. 妙脆角, 一种类似薯片但做成尖角或喇叭状的零食; 号角( bugle的名词复数 ); 喇叭; 匍匐筋骨草; （装饰女服用的
 buglet	10	'bju:^lit	n. 小喇叭
 bugleweed	10	'bju:^lwi:d	夏枯草
-bugling	9		vi. 吹号（bugle的现在分词形式）
+bugling	7		vi. 吹号（bugle的现在分词形式）	n. 喇叭, 号角	v. 吹号
 bugloss	10	'bju:glɒs	n. 小花牛舌草
 bugologist	10	bʌ'^ɔlәdʒist	n. <谑>(大学生用语)昆虫学家
 bugology	10	bʌ'^ɔlәdʒi	n. 昆虫学
 bugout	10	'bʌ^aut	n. 开小差,开小差者
-bugs	10	bʌgz	a. 疯狂的, 发疯的
+bugs	4	bʌgz	a. 疯狂的, 发疯的
 bugshah	10	'bʌ^ʃә	n. 布格席(阿拉伯也门共和国旧货币单位,40 布格席=1 riyal)
 bugtrap	10	'bʌ^træp	小型炮舰
 buhl	10	bu:l	n. 镶嵌的木料
@@ -11673,10 +11673,10 @@ building site	1	ˈbildiŋ sait	n. 建筑工地
 building society	1	ˈbildiŋ səˈsaiəti	n. <英> 房屋建筑会, 建房互助协会
 building up	1	ˈbildiŋ ʌp	堆焊
 building-block	10	'bɪldɪŋbl'ɒk	空心砌块
-buildings	8		n. 建筑物（building的复数）
-builds	10	bildz	v. 修建( build的第三人称单数 ); 建造; 开发; 创建
+buildings	1		n. 建筑物（building的复数）	n. 建筑物, 建筑	[法] 营造, 建筑, 建筑物
+builds	1	bildz	v. 修建( build的第三人称单数 ); 建造; 开发; 创建
 buildup	5	'bildʌp	n. 发展, 集结, 增强
-built	7	bilt	build的过去式和过去分词
+built	1	bilt	build的过去式和过去分词	v. 建立, 建筑	n. 构造, 体格
 built-in	7	'bilt'in	a. 内在的, 固定的, 嵌入的	n. 固定于建筑物的用具	[计] 内置
 built-up	10	'biltʌp	a. 组合的, 建筑物多的, 围建的, 拼成的	[机] 组合
 buirdly	10	'bjәdli	a. <苏格兰>粗壮的,强健的,高大结实的
@@ -11707,13 +11707,13 @@ bulbule	10	'bʌlbjul	珠芽, 小鳞茎
 bulfinch	10	ˈbʊlˌfɪntʃ	布尔芬奇，查尔斯((1763-1844) 美国建筑师，主要作品有位于波士顿的马萨诸塞州大厦(1798年)和美国国会大厦(1830
 bulgaria	5	bʌl'^eәriә	n. 保加利亚	[经] 保加利亚
 bulgarian	6	bʌl'ɡεәriәn	n. 保加利亚人；保加利亚语
-bulgarians	10	bʌlˈɡɛəriənz	n. 保加利亚人[语]( Bulgarian的复数形式 )
+bulgarians	6	bʌlˈɡɛəriənz	n. 保加利亚人[语]( Bulgarian的复数形式 )
 bulge	5	bʌldʒ	n. 胀, 膨胀	vi. 凸出	vt. 使膨胀
-bulged	10	bʌldʒd	v. 凸出( bulge的过去式和过去分词 ); 充满; 塞满（某物）
+bulged	5	bʌldʒd	v. 凸出( bulge的过去式和过去分词 ); 充满; 塞满（某物）
 bulger	8	'bʌldʒә	n. 凸面木杆
-bulges	10	bʌldʒz	n. 膨胀( bulge的名词复数 ); 鼓起; （身体的）肥胖部位; 暂时的激增	v. 凸出( bulge的第三人称单数 ); 充满; 塞满（某物）
+bulges	5	bʌldʒz	n. 膨胀( bulge的名词复数 ); 鼓起; （身体的）肥胖部位; 暂时的激增	v. 凸出( bulge的第三人称单数 ); 充满; 塞满（某物）
 bulginess	10	'bʌldʒinis	n. 凸面木杆
-bulging	7	'bʌldʒiŋ	[机] 打气, 膨胀
+bulging	5	'bʌldʒiŋ	[机] 打气, 膨胀
 bulgur	8	'bjl^jә(r)	n. 碾碎的干小麦
 bulgy	10	'bʌldʒi	a. 膨胀的, 凸出的
 bulhorn	10	'bʌlhɔ:n	n. 电动传声筒
@@ -11727,12 +11727,12 @@ bulk-cargo	10	'bʌlkk'ɑ:ɡəʊ	散货
 bulkage	10	'bʌlkidʒ	大体积物质
 bulkhead	6	'bʌlkhed	n. 隔壁, 防水壁
 bulkheading	10	'bʌlkhediŋ	隔墙, 防水墙, 防水层
-bulkier	10	ˈbʌlki:ə	a. 庞大的( bulky的比较级 ); 大块头的; 粗壮的
+bulkier	5	ˈbʌlki:ə	a. 庞大的( bulky的比较级 ); 大块头的; 粗壮的
 bulkily	10	'bʌlkili	adv. 庞大地, 巨大地, 笨大地
 bulkiness	10	'bʌlkinis	n. 庞大, 笨大	[经] 笨重
-bulking	9	'bʌlkiŋ	[机] 膨胀
+bulking	3	'bʌlkiŋ	[机] 膨胀
 bulkmeter	10	'bʌlkmi:tә	(测量容积的)流量计
-bulks	10	bʌlks	n. （大）体积( bulk的名词复数 ); （巨大）物体; 主体; 巨大的体重（或重量、形状、身体等）
+bulks	3	bʌlks	n. （大）体积( bulk的名词复数 ); （巨大）物体; 主体; 巨大的体重（或重量、形状、身体等）
 bulky	5	'bʌlki	a. 庞大的	[机] 庞大, 笨重
 bull	4	bul	n. 公牛	[法] 买方, 买空者
 bull bay	4	bul bei	洋玉兰
@@ -11763,13 +11763,13 @@ bullclam	10	'bul,klæm	刮斗机, 弯曲刮刀推土机
 bulldagger	10	'bjl,dæ^ә(r)	n. <美俚> = bulldike
 bulldike	10	'bjldaik	n. <俚>女子同性恋中充当男角者,女相公
 bulldog	7	'bjldɔ^	n. 喇叭狗
-bulldogs	10	ˈbuldɔɡz	n. 斗牛犬( bulldog的复数形式 )
+bulldogs	7	ˈbuldɔɡz	n. 斗牛犬( bulldog的复数形式 )	n. 喇叭狗
 bulldoze	7	'buldәuz	vt. 强迫, 用推土机推平/削平, 用推土机清除, 压倒, 威胁
-bulldozed	9	ˈbʊlˌdəʊzd	v. 强迫（某人做某事）(-sb +into doing sth)( bulldoze的过去式和过去分词 ); （用推土机）推倒
+bulldozed	7	ˈbʊlˌdəʊzd	v. 强迫（某人做某事）(-sb +into doing sth)( bulldoze的过去式和过去分词 ); （用推土机）推倒
 bulldozer	6	'buldәuzә	n. 推土机	[化] 推土机
-bulldozers	10	ˈbʊlˌdəʊzəz	n. 推土机( bulldozer的复数形式 ); 恐吓者, 威胁者
-bulldozes	10	ˈbʊlˌdəʊziz	v. 强迫（某人做某事）(-sb +into doing sth)( bulldoze的第三人称单数 ); （用推土机）推倒;
-bulldozing	9		n. 推土；糊炮爆破
+bulldozers	6	ˈbʊlˌdəʊzəz	n. 推土机( bulldozer的复数形式 ); 恐吓者, 威胁者
+bulldozes	7	ˈbʊlˌdəʊziz	v. 强迫（某人做某事）(-sb +into doing sth)( bulldoze的第三人称单数 ); （用推土机）推倒;
+bulldozing	7		n. 推土；糊炮爆破
 bulldyke	10	'bjldaik	n. <俚>女子同性恋中充当男角者,女相公
 bulldyker	10	-,daikә(r)	n. <俚>女子同性恋中充当男角者,女相公
 buller	9	'bulә	[口]代理人(或讼师, 学监)的助手
@@ -11782,28 +11782,28 @@ bulleted	10	ˈbʌlɪtɪd	强调符号
 bullethead	10	'bjlithed	n. 圆头者, 笨蛋
 bulletin	4	'bulitin	n. 公告, 布告, 公报	[电] 电子布告栏
 bulletin board	4		布告栏
-bulletins	10	'bʊlətɪnz	n. 公告( bulletin的名词复数 ); 新闻快报; 小报; 期刊
+bulletins	4	'bʊlətɪnz	n. 公告( bulletin的名词复数 ); 新闻快报; 小报; 期刊
 bulletproof	6	'bulitpru:f	a. 防弹的
-bulletproofed	10	'bʊlɪtpruːf	a. 防弹的
-bulletproofing	10	'bʊlɪtpruːf	a. 防弹的
-bulletproofs	10	'bʊlɪtpruːf	a. 防弹的
+bulletproofed	6	'bʊlɪtpruːf	a. 防弹的
+bulletproofing	6	'bʊlɪtpruːf	a. 防弹的
+bulletproofs	6	'bʊlɪtpruːf	a. 防弹的
 bullfight	8	'bulfait	n. 斗牛
 bullfighter	8	'bʊlfaɪtə(r)	n. 斗牛士
-bullfighters	10	'bul,faitə	n. 斗牛士
-bullfighting	10	'bʊlfaɪtɪŋ	n. 斗牛表演
-bullfights	10	'bʊlfaɪts	n. 斗牛（流行于西班牙和南美洲）( bullfight的复数形式 )
+bullfighters	8	'bul,faitə	n. 斗牛士
+bullfighting	8	'bʊlfaɪtɪŋ	n. 斗牛表演
+bullfights	8	'bʊlfaɪts	n. 斗牛（流行于西班牙和南美洲）( bullfight的复数形式 )
 bullfinch	9	'bulfintʃ	n. 红腹灰雀
 bullfrog	8	'bulfrɒg	n. 牛蛙, 喧蛙
-bullfrogs	10	ˈbulfrɔɡz	n. 牛蛙, 菜蛙( bullfrog的复数形式 )
+bullfrogs	8	ˈbulfrɔɡz	n. 牛蛙, 菜蛙( bullfrog的复数形式 )
 bullgrader	10	'bul^reidә	平路机, 大型平土机, 填沟机
 bullhead	9	'bulhed	n. 大头鱼, 顽固的人
-bullheaded	10	'bul.hedid	a. 顽固的, 愚笨的
+bullheaded	9	'bul.hedid	a. 顽固的, 愚笨的
 bullheadedly	10	'bul,hedid	adv. 固执, 刚愎自用, 任性
 bullhorn	7	'bjlhɔ:n	n. 手提式电子扩音器
-bullied	10	ˈbulid	a. 被欺负了	v. 恐吓, 威逼( bully的过去式和过去分词 )
+bullied	5	ˈbulid	a. 被欺负了	v. 恐吓, 威逼( bully的过去式和过去分词 )
 bullier	10	'buliә	开球队员, 争球队员
-bullies	10	ˈbuliz	n. 仗势欺人者, 横行霸道者( bully的名词复数 )	v. 恐吓, 威逼( bully的第三人称单数 )
-bulling	10	'buliŋ	n. 岩缝装药爆破；爆震除石
+bullies	5	ˈbuliz	n. 仗势欺人者, 横行霸道者( bully的名词复数 )	v. 恐吓, 威逼( bully的第三人称单数 )
+bulling	4	'buliŋ	n. 岩缝装药爆破；爆震除石
 bullion	7	'buljәn	n. 金银, 金银块, 纯金	[经] 金银锭
 bullionist	10	'bʊljənɪst	n. 金银通货主义者
 bullish	7	'buliʃ	a. 似公牛的, 看涨的, 上扬的	[经] 行情看涨的
@@ -11811,19 +11811,19 @@ bullnecked	10	'bulnekt	a. 粗颈的
 bullnose	10	bʊl'nəʊz	艏导缆钳
 bullock	7	'bulәk	n. 阉牛
 bullock-cart	10	'bʊləkk'ɑ:t	牛车
-bullocks	10	ˈbuləks	n. 阉牛, 一岁半以下的小公牛( bullock的复数形式 )
+bullocks	7	ˈbuləks	n. 阉牛, 一岁半以下的小公牛( bullock的复数形式 )
 bullocky	10	'bʊləkɪ	小公牛似的, 与放牛有关的
 bullpen	6	'bjlpen	n. <美>牛栏,<口>大房间(尤指候审犯人用的),[棒球]候补队员区
 bullpout	10	'bʊlpaʊt	棕鲍
 bullring	9	'bjlriŋ	n. 斗牛场
-bullrings	10	ˈbulriŋz	n. 斗牛场( bullring的复数形式 )
+bullrings	9	ˈbulriŋz	n. 斗牛场( bullring的复数形式 )	n. 斗牛场
 bullroarer	10	'bjl,rɔ:rә(r)	n. 吼板(澳大利亚等地土著用于宗教仪式的一种旋转时能发出吼声的木板)
 bullrush	9	'bjlrʌʃ	n. [植]芦苇, 香蒲, 纸草
 bullseye	9	'bulzai	n. 靶眼；圆心；牛眼灯
 bullshit	5	'bulʃit	n. 胡说
-bullshits	10	ˈbulʃits	v. 胡说, 哄骗( bullshit的第三人称单数 )
-bullshitted	10	ˈbulʃitid	v. 胡说, 哄骗( bullshit的过去式和过去分词 )
-bullshitting	10	ˈbulʃitɪŋ	v. 胡说, 哄骗( bullshit的现在分词 )
+bullshits	5	ˈbulʃits	v. 胡说, 哄骗( bullshit的第三人称单数 )
+bullshitted	5	ˈbulʃitid	v. 胡说, 哄骗( bullshit的过去式和过去分词 )
+bullshitting	5	ˈbulʃitɪŋ	v. 胡说, 哄骗( bullshit的现在分词 )
 bullshot	10	'bjlʃɔt	n. 一种鸡尾酒
 bullterrier	10	ˊbulˊteriә	n. 布尔得利亚
 bulltrout	10	'bultraut	n. 欧鳟
@@ -11836,15 +11836,15 @@ bully boy	5	ˈbuli bɔi	<美>用武力（或暴力）实行其计划的人, 尤�
 bully off	5		【曲棍球】争球, 开球：
 bully-boy	10	'bʊli:b'ɔ:ɪ	a. 恶棍（行径）；流氓（手段）	n. 恶棍；流氓
 bullyboy	10	'bjlibɔi	n. 架子十足的恶棍, 受人雇用的流氓
-bullying	6	ˈbuliŋ	v. 恐吓, 威逼( bully的现在分词 ); 豪; 跋扈
+bullying	5	ˈbuliŋ	v. 恐吓, 威逼( bully的现在分词 ); 豪; 跋扈
 bullyrag	10	'buli,ræ^	v. <方或口>威吓, 欺凌
 bulmer	9		n. (Bulmer)人名；(英)布尔默
 bulrush	8	'bulrʌʃ	n. 宽叶香蒲, 纸莎草
-bulrushes	10	'bʊlrʌʃ	n. 芦苇；灯心草	vt. 防御
+bulrushes	8	'bʊlrʌʃ	n. 芦苇；灯心草	vt. 防御
 bulwark	7	'bʌlwәk	n. 保障, 壁垒, 防波堤
-bulwarked	10	'bʊlwək	n. 壁垒；保障；防波堤	vt. 保护；筑垒保卫
-bulwarking	10	'bʊlwək	n. 壁垒；保障；防波堤	vt. 保护；筑垒保卫
-bulwarks	10	ˈbʊlwəks	n. 堡垒( bulwark的名词复数 ); 保障; 支柱; 舷墙
+bulwarked	7	'bʊlwək	n. 壁垒；保障；防波堤	vt. 保护；筑垒保卫
+bulwarking	7	'bʊlwək	n. 壁垒；保障；防波堤	vt. 保护；筑垒保卫
+bulwarks	7	ˈbʊlwəks	n. 堡垒( bulwark的名词复数 ); 保障; 支柱; 舷墙
 bulwer-lytton	10	ˈbʊlwəˈlɪtn	布尔沃·利顿; 爱德华·乔治·厄尔·利顿((1803-1873) 英国作家; 以其颇受欢迎的历史小说而闻名; 尤其是<庞贝城的最
 bum	5	bʌm	n. 游荡者, 懒鬼, 闹饮	a. 没有价值的	vi. 过游民生活, 乞讨, 流浪	vt. 乞讨
 bum about	5	bʌm əˈbaut	闲混, 游荡
@@ -11857,13 +11857,13 @@ bumbershoot	10	'bʌmbәʃu:t	n. 雨伞
 bumble	7	'bʌmbl	vi. 结结巴巴地说, 犯大错, 踉跄, 跌倒
 bumble-bee	10	'bʌmblb'i:	n. 大黄蜂
 bumblebee	7	'bʌmbl,bi:	n. [动]大黄蜂
-bumblebees	10	ˈbʌmbəlˌbi:z	n. <动>大黄蜂, 熊蜂( bumblebee的复数形式 )
-bumbled	10	ˈbʌmbəld	v. 犯错误( bumble的过去式和过去分词 ); 杂乱无章地说; 发出嗡嗡声; 笨拙地进行
+bumblebees	7	ˈbʌmbəlˌbi:z	n. <动>大黄蜂, 熊蜂( bumblebee的复数形式 )
+bumbled	7	ˈbʌmbəld	v. 犯错误( bumble的过去式和过去分词 ); 杂乱无章地说; 发出嗡嗡声; 笨拙地进行
 bumbledom	10	'bʌmbldәm	n. 妄自尊大, 小官僚作风
 bumblefoot	10	'bʌmbl,fut	(家畜)肿蹄
 bumbler	9	'bʌmbəlɚ	n. 做错事的人
-bumbles	10	ˈbʌmbəlz	v. 犯错误( bumble的第三人称单数 ); 杂乱无章地说; 发出嗡嗡声; 笨拙地进行
-bumbling	8	'bʌmbliŋ	a. 妄自尊大的
+bumbles	7	ˈbʌmbəlz	v. 犯错误( bumble的第三人称单数 ); 杂乱无章地说; 发出嗡嗡声; 笨拙地进行
+bumbling	7	'bʌmbliŋ	a. 妄自尊大的
 bumbo	10	'bʌmbәu	n. 羼入糖酒的
 bumboat	10	'bʌmbәut	n. 小贩船
 bumf	9	bʌmf	n. 卫生纸, 纸, 公文
@@ -11871,29 +11871,29 @@ bumfreezer	10	'bʌm,fri:zә	n. <英>(尤指男式)紧身短茄克
 bumiputraization	10	'bu:mi,pu:trәai'zeiʃәn	n. (马来西亚政府在商业、教育、 语言等方面对马来人实行优惠的)马来化政策
 bumkin	10	'bʌmkin	n. 土包子, 乡巴佬
 bummalo	10	'bʌmәlәj	[单复同]n.[鱼](印度的)龙头鱼
-bummed	9	bʌmd	a. 失望的, 沮丧的	v. 提出要( bum的过去式和过去分词 ); 乞讨; 使不安; 使灰心
+bummed	5	bʌmd	a. 失望的, 沮丧的	v. 提出要( bum的过去式和过去分词 ); 乞讨; 使不安; 使灰心
 bummel	10	'bjmәl	n. 漫步, 闲逛
 bummer	7	'bʌmә	n. 无赖, 游民, 游荡者
-bummers	10	ˈbʌməz	n. 失败( bummer的复数形式 ); <美>无赖; <俚>懒汉; <非正>令人不愉快的经历（事件）
+bummers	7	ˈbʌməz	n. 失败( bummer的复数形式 ); <美>无赖; <俚>懒汉; <非正>令人不愉快的经历（事件）
 bump	4	bʌmp	n. 撞击, 肿块	vt. 碰撞	vi. 撞, 颠簸而行
 bump against	4		撞上,偶然碰见
 bump into	4		偶然遇见
 bump off	4	bʌmp ɔf	杀死某人, 谋杀某人
 bump up	4	bʌmp ʌp	突然增加, 提高
-bumped	10	bʌmpt	a. 凸起的；凸状的
+bumped	4	bʌmpt	a. 凸起的；凸状的
 bumper	5	'bʌmpә	n. 缓冲器, 满杯	a. 大胜利的
 bumper-to-bumper	10	'bʌmpәtә'bʌmpә(r)	a. 一辆接一辆的
-bumpers	10	ˈbʌmpəz	n. （汽车上的）保险杠, 缓冲器( bumper的复数形式 )
+bumpers	5	ˈbʌmpəz	n. （汽车上的）保险杠, 缓冲器( bumper的复数形式 )
 bumpety	10	'bʌmpәti	adv. 猛烈地,砰地
 bumph	9	'bʌmf	n. (同bumf) <英俚>公文,手纸
-bumpier	10	ˈbʌmpi:ə	a. 困难重重的( bumpy的比较级 ); 崎岖的; （使） 处境艰难; 气流不稳的
+bumpier	6	ˈbʌmpi:ə	a. 困难重重的( bumpy的比较级 ); 崎岖的; （使） 处境艰难; 气流不稳的
 bumpily	10	'bʌmpili	adv. 颠簸
 bumpiness	10	'bʌmpinis	n. 崎岖不平
-bumping	9	'bʌmpiŋ	[化] 暴沸; 迸沸	[医] ч沸
+bumping	4	'bʌmpiŋ	[化] 暴沸; 迸沸	[医] ч沸
 bumpity	10	'bʌmpәti	adv. 猛烈地,砰地
 bumpkin	8	'bʌmpkin	n. 乡下人, 土佬儿
-bumpkins	10	ˈbʌmpkɪnz	n. 土包子, 乡下佬( bumpkin的复数形式 )
-bumps	10	bʌmps	n. 碰撞( bump的名词复数 ); 肿块; 轻微撞车事故; 隆起物	v. 撞倒, 冲撞( bump的第三人称单数 ); 颠簸着前进
+bumpkins	8	ˈbʌmpkɪnz	n. 土包子, 乡下佬( bumpkin的复数形式 )
+bumps	4	bʌmps	n. 碰撞( bump的名词复数 ); 肿块; 轻微撞车事故; 隆起物	v. 撞倒, 冲撞( bump的第三人称单数 ); 颠簸着前进
 bumptious	9	'bʌmpʃәs	a. 瞎自夸的, 瞎自大的, 傲慢的
 bumpy	6	'bʌmpi	a. 颠簸的, 崎岖不平的
 bun	5	bʌn	n. 小面包	[医] 血液尿素氮
@@ -11905,12 +11905,12 @@ bunch grass	3	bʌntʃ ɡrɑ:s	丛生禾草
 bunch together	3		聚(或挤)在一起：
 bunchberry	10	'bʌntʃbәri	n. 御膳桔
 bunche	10	bʌntʃ	本奇, 拉尔夫·约翰逊((1904-1971) 美国外交家。1950年由于他在联合国巴勒斯坦委员会的工作而获诺贝尔和平奖)
-bunched	9	bʌntʃɪd	[医]聚束的
-bunches	10	bʌntʃiz	n. 束( bunch的名词复数 ); 大量; 群; （扎在头两侧的）发辫
+bunched	3	bʌntʃɪd	[医]聚束的
+bunches	3	bʌntʃiz	n. 束( bunch的名词复数 ); 大量; 群; （扎在头两侧的）发辫
 bunchflower	10	'bʌntʃflauә	n. 百合科草本植物
 bunchgrass	10	'bʌntʃ^rɑ:s	n. (北美洲产)丛生禾草
 bunchiness	10	'bʌntʃinis	n. 成串, 束状
-bunching	9	'bʌntʃiŋ	[计] 捆札, 聚束, 胶合
+bunching	3	'bʌntʃiŋ	[计] 捆札, 聚束, 胶合
 bunchy	10	'bʌntʃi	a. 成串的, 束状的
 bunco	9	'bʌŋkәu	n. 邦科(一种纸牌戏), 欺诈	vt. 行骗
 buncombe	10	'bʌŋkәm	n. 夸夸其谈的演说, 废话, 空谈
@@ -11925,11 +11925,11 @@ bundle	4	'bʌndl	n. 捆, 束	vt. 包扎, 胡乱塞进	vi. 匆忙离开
 bundle into	4		乱塞进
 bundle off	4		匆匆离开
 bundle up	4		把...捆扎, 使穿暖
-bundled	7		附随的
+bundled	4		附随的
 bundler	9	'bʌndlә	打包机, 捆束机
-bundles	10	ˈbʌndlz	n. 捆( bundle的名词复数 ); 一批（同类事物或出售的货品）; 一大笔钱; 风趣的人
+bundles	4	ˈbʌndlz	n. 捆( bundle的名词复数 ); 一批（同类事物或出售的货品）; 一大笔钱; 风趣的人
 bundlin	10	'bʌndlin	束霉素
-bundling	9	'bʌndliŋ	n. 捆绑销售；集束；捆扎
+bundling	4	'bʌndliŋ	n. 捆绑销售；集束；捆扎
 bundobust	10	'bʌndәbʌst	n. <印英>安排, 组织, 细节的落实
 bundook	10	'bʌndu:k	n. <印英>步枪,来复枪
 bundu	10	'bjndj	n. <南非>未开化的乡区, 未开发的地方, 荒野
@@ -11939,57 +11939,57 @@ bunfight	10	'bʌnfaɪt	n. 热闹的舞会; 茶花会
 bung	7	bʌŋ	n. 塞子, 圆木塞, 桶孔, (非正式)家畜的盲肠/肛门	vt. (非正式)丢, 使膨胀, 掷, 投, 推, 塞住
 bungaloid	10	'bʌŋgәlɒid	a. 平房式的
 bungalow	4	'bʌŋgәlәu	n. 平房
-bungalows	10	ˈbʌŋɡələuz	n. <英>平房( bungalow的复数形式 ); <美>单层小屋, 多于一层的小屋
+bungalows	4	ˈbʌŋɡələuz	n. <英>平房( bungalow的复数形式 ); <美>单层小屋, 多于一层的小屋
 bungarum	10	bʌŋ'^ɑ:rәm	泰卢固环蛇
 bungay	9		n. 邦吉
-bunged	10	bʌŋd	v. 桶孔堵( bung的过去式和过去分词 )
+bunged	7	bʌŋd	v. 桶孔堵( bung的过去式和过去分词 )	n. 塞子, 圆木塞, 桶孔, (非正式)家畜的盲肠/肛门	vt. (非正式)丢, 使膨胀, 掷, 投, 推, 塞住
 bungee	7	'bʌndʒi:	n. 橡皮筋；蹦极；松紧绳
 bunghole	9	'bʌŋhәul	n. 桶孔
 bungie	10	'bʌndʒi	n. <俚>(擦掉铅笔等痕迹用的)橡皮
-bunging	10	bʌŋɪŋ	v. 桶孔堵( bung的现在分词 )
+bunging	7	bʌŋɪŋ	v. 桶孔堵( bung的现在分词 )	n. 塞子, 圆木塞, 桶孔, (非正式)家畜的盲肠/肛门	vt. (非正式)丢, 使膨胀, 掷, 投, 推, 塞住
 bungle	7	'bʌŋgl	v. 拙劣地工作, 粗制滥造, 把...搞糟	n. 粗劣, 失误, 笨拙
-bungled	8	ˈbʌŋgəld	v. 搞糟, 完不成( bungle的过去式和过去分词 ); 笨手笨脚地做; 失败; 完不成
+bungled	7	ˈbʌŋgəld	v. 搞糟, 完不成( bungle的过去式和过去分词 ); 笨手笨脚地做; 失败; 完不成
 bungler	9		n. 工作笨拙的人
-bunglers	10	'bʌŋglɚ	n. 笨拙者；经验不够的人
-bungles	10	ˈbʌŋgəlz	n. 拙劣的工作( bungle的名词复数 )	v. 搞糟, 完不成( bungle的第三人称单数 ); 笨手笨脚地做; 失败; 完不成
+bunglers	9	'bʌŋglɚ	n. 笨拙者；经验不够的人
+bungles	7	ˈbʌŋgəlz	n. 拙劣的工作( bungle的名词复数 )	v. 搞糟, 完不成( bungle的第三人称单数 ); 笨手笨脚地做; 失败; 完不成
 bunglesome	10	'bʌŋ^lsәm	a. <美>笨拙的,拙劣的
-bungling	8		a. 笨拙的, 粗劣的
-bungs	10	bʌŋz	n. 桶等的塞子( bung的名词复数 )	v. 桶孔堵( bung的第三人称单数 )
+bungling	7		a. 笨拙的, 粗劣的
+bungs	7	bʌŋz	n. 桶等的塞子( bung的名词复数 )	v. 桶孔堵( bung的第三人称单数 )
 bungy	9		n. 蹦极
 bunion	8	'bʌnjәn	n. 拇趾囊肿	[医] ы囊肿
-bunions	10	ˈbʌnjənz	n. 拇囊, 脚趾囊肿( bunion的复数形式 )
+bunions	8	ˈbʌnjənz	n. 拇囊, 脚趾囊肿( bunion的复数形式 )
 bunk	5	bʌŋk	n. 铺位, 废话, 逃走	vi. 逃跑, 睡在铺上	vt. 提供铺位
-bunked	10	bʌŋkt	v. （车、船等倚壁而设的）铺位( bunk的过去式和过去分词 ); 空话, 废话
+bunked	5	bʌŋkt	v. （车、船等倚壁而设的）铺位( bunk的过去式和过去分词 ); 空话, 废话
 bunker	4	'bʌŋkә	n. 煤仓, 沙坑, 暗堡	vt. 击入沙坑, 使陷入困境
 bunker hill	4		邦克山号航空母舰；邦克山（美国）
 bunker mentality	4		背水一战(或拼死一搏)的心态, 地堡(或围困)心态(因怀疑遭恐吓或有遇袭之处而形成的很强的自我保护心态)
 bunkerage	10	'bʌŋkәridʒ	贮煤[油]设施
-bunkered	10	'bʌŋkəd	v. （士兵用的） 掩体( bunker的过去式和过去分词 ); 地堡; （高尔夫球场的）沙坑; 煤仓
+bunkered	4	'bʌŋkəd	v. （士兵用的） 掩体( bunker的过去式和过去分词 ); 地堡; （高尔夫球场的）沙坑; 煤仓
 bunkhouse	8	'bʌŋkhaus	n. 临时住房, 陋屋
 bunkie	10	'bʌŋki	[俚](=bunky)同伴, 睡在同一床铺(如车, 船上)的人
-bunking	10	bʌŋkɪŋ	v. （车、船等倚壁而设的）铺位( bunk的现在分词 ); 空话, 废话
+bunking	5	bʌŋkɪŋ	v. （车、船等倚壁而设的）铺位( bunk的现在分词 ); 空话, 废话
 bunkload	10	'bʌŋklәud	一批圆木
 bunkmate	9	'bʌŋkmeit	n. <美>同寝室伙伴
 bunko	10	'bʌŋkәu	n. 诈骗的输赢, 诈欺
 bunkroom	10	ˈbʌŋkˌru:m, -ˌrʊm	简易工棚
-bunks	10	bʌŋks	n. （车、船等倚壁而设的）铺位( bunk的名词复数 ); 空话, 废话	v. （车、船等倚壁而设的）铺位( bunk的第三人称单数 ); 空话, 废话
+bunks	5	bʌŋks	n. （车、船等倚壁而设的）铺位( bunk的名词复数 ); 空话, 废话	v. （车、船等倚壁而设的）铺位( bunk的第三人称单数 ); 空话, 废话
 bunkum	9	'bʌŋkәm	n. 博取欢心的演说, 废话
 bunn	8		n. (Bunn)人名；(英)邦恩
-bunned	10	bʌnd	a. (头发)挽成小圆髻的
+bunned	5	bʌnd	a. (头发)挽成小圆髻的
 bunnia	10	'bʌnjә	n. <印英>商人, 零售商
-bunnies	10	ˈbʌniz	n. 兔子( bunny的复数形式 )
+bunnies	5	ˈbʌniz	n. 兔子( bunny的复数形式 )	n. 兔子
 bunny	5	'bʌni	n. 兔子
 bunodonts	10	'bju:nədɔnt	a. 【解剖学】有结磨牙的[参较 lophodont]
-buns	10	bʌnz	n. [俚]人的臀部
+buns	5	bʌnz	n. [俚]人的臀部
 bunsen	9	'bʌnsn	n. 本生（1811 - 1899, 德国化学家）；本生灯
 bunt	8	bʌnt	n. 顶撞, 推, 轻打	vt. 顶撞, 轻打
 buntal	10	'bʌntәl	n. (菲律宾产编草帽用的)金丝草
-bunted	10	bʌntid	v. 顶撞, 推, 打( bunt的过去式和过去分词 )
+bunted	8	bʌntid	v. 顶撞, 推, 打( bunt的过去式和过去分词 )
 bunter	8	'bʌntə	n. 本特阶；触杆
 bunting	7	'bʌntiŋ	n. 触击；旗布；白颊鸟
 buntline	10	'bʌntlain	n. 拢帆索
 bunton	10	'bʌntәn	横梁
-bunts	10	bʌnts	v. 顶撞, 推, 打( bunt的第三人称单数 )
+bunts	8	bʌnts	v. 顶撞, 推, 打( bunt的第三人称单数 )
 bunyan	8	'bʌnjәn	n. 班扬（姓氏）；英国的传教士
 bunyip	10	ˈbʌnjɪp	沼泽怪兽, 骗子
 buoy	6	bɒi. 'bu:i	n. 浮标, 航标, 救生圈	vt. 使浮起, 鼓励
@@ -11997,9 +11997,9 @@ buoyage	10	'bɒiidʒ	n. 浮标, 浮标装置, 浮标装置方法
 buoyancy	6	'bɔiәnsi	n. 浮力, 弹性, 快活, 轻快, (股票市场)保持高价	[化] 浮力; 浮扬性
 buoyant	5	'bɒiәnt	a. 有浮力的, 心情愉快的	[经] 降而复升的, 保持高价的, 遂之而升的
 buoyantly	9	'bɔiəntli	adv. 有浮力地, 轻快地
-buoyed	10	ˈbu:i:d	v. 使浮起( buoy的过去式和过去分词 ); 支持; 为…设浮标; 振奋…的精神
-buoying	10	ˈbu:i:ɪŋ	v. 使浮起( buoy的现在分词 ); 支持; 为…设浮标; 振奋…的精神
-buoys	10	ˈbu:i:z	n. 浮标( buoy的名词复数 ); 航标; 救生圈; 救生衣	v. 使浮起( buoy的第三人称单数 ); 支持; 为…设浮标; 振奋…的精神
+buoyed	6	ˈbu:i:d	v. 使浮起( buoy的过去式和过去分词 ); 支持; 为…设浮标; 振奋…的精神
+buoying	6	ˈbu:i:ɪŋ	v. 使浮起( buoy的现在分词 ); 支持; 为…设浮标; 振奋…的精神
+buoys	6	ˈbu:i:z	n. 浮标( buoy的名词复数 ); 航标; 救生圈; 救生衣	v. 使浮起( buoy的第三人称单数 ); 支持; 为…设浮标; 振奋…的精神
 bupa	8	'bju:pə; 'bu:pə	abbr. 英国有远见者联合会（British United Provident Association）
 buphananine	10	bufә'næni:n	布蕃胺
 bupleurumol	10	bju:'pluәrumɔl	柴胡醇
@@ -12015,16 +12015,16 @@ burbank	10	'bә:bæŋk	n. 伯班克（位于美国加利福尼亚州洛杉矶县
 burberry	9	'bә:bәri	n. 柏帛丽雨衣, 柏帛丽防雨布
 burbidge	10	ˈbɜ:bɪdʒ	伯比奇; （埃莉诺）玛格丽特（（生于 1919） 英国裔的美国天文学家; 主要研究星体内部的结构; 她曾是格林威治皇家天文台的台
 burble	8	bә:bl	vi. 发汩汩声, 嘟囔	n. 空谈, 汩汩声
-burbled	10	ˈbə:bld	v. （流水）发汩汩声( burble的过去式和过去分词 ); （婴孩般）咿呀学语; 嘟囔; 窃笑
-burbles	10	ˈbə:blz	n. 空谈, 漩涡( burble的名词复数 )	v. （流水）发汩汩声( burble的第三人称单数 ); （婴孩般）咿呀学语; 嘟囔; 窃笑
-burbling	9	'bә:bliŋ	气流分离, 起泡, 附面层分离
+burbled	8	ˈbə:bld	v. （流水）发汩汩声( burble的过去式和过去分词 ); （婴孩般）咿呀学语; 嘟囔; 窃笑
+burbles	8	ˈbə:blz	n. 空谈, 漩涡( burble的名词复数 )	v. （流水）发汩汩声( burble的第三人称单数 ); （婴孩般）咿呀学语; 嘟囔; 窃笑
+burbling	8	'bә:bliŋ	气流分离, 起泡, 附面层分离
 burbot	10	'bә:bәt	n. 江鳕	[医] 江鳕
 burbs	10	bɜ:bz	n. 郊区
 burd	10	bә:d	[苏]女士, 少女, 处女
 burden	3	'bә:dn	n. 负担, 重载, 担子, 责任	vt. 装货于, 烦扰, 使负担
-burdened	9		a. 负荷的
+burdened	3		a. 负荷的
 burdenless	10	bɜ:r'denləs	a. 无负担的
-burdens	10	ˈbə:dənz	n. 重负( burden的名词复数 ); （义务、责任等的）重担, 负担
+burdens	3	ˈbə:dənz	n. 重负( burden的名词复数 ); （义务、责任等的）重担, 负担
 burdensome	7	'bә:dnsәm	a. 累赘的, 恼人的, 繁重的	[法] 难于负担的, 压抑的, 累赘的
 burder	10	'bә:dә	毛呢修补工, 织补工
 burdock	9	'bә:dɒk	n. 牛蒡	[医] 牛蒡[根]
@@ -12032,7 +12032,7 @@ burdon	9	'bə:dn	n. 体细胞杂种	n. (Burdon)人名；(意)布尔东；(法)�
 bure	10	'bju:re	<斐济语>n.草屋,房子
 bureacratic	10	ˌbjʊərəˈkrætɪk	adj. 官僚的	[网络] 官僚主义
 bureau	3	'bjuәrәu	n. 局, 办公处	[经] 局, 司, 处
-bureaucracies	10	bjuəˈrɔkrəsiz	n. 官僚制( bureaucracy的复数形式 ); 官僚主义; 官僚体制; 实行官僚体制的国家
+bureaucracies	4	bjuəˈrɔkrəsiz	n. 官僚制( bureaucracy的复数形式 ); 官僚主义; 官僚体制; 实行官僚体制的国家
 bureaucracy	4	bjuә'rɒkrәsi	n. 官僚, 官吏	[法] 官僚主义, 官僚政治, 官僚机构
 bureaucrat	4	'bjuәrәukræt	n. 官僚作风的人, 官僚, 官僚主义者	[法] 官僚, 官僚作风的人
 bureaucratese	9	,bjuәrәkrә'ti:z	n. 官话, 官腔
@@ -12046,9 +12046,9 @@ bureaucratist	10	bjuә'rɒkrәtist	n. 官僚主义者	[法] 官僚主义者
 bureaucratization	8	bjʊərəkrətaɪ'zeɪʃn	官僚化; 科层化
 bureaucratize	10	bju'rɔkrәtaiz	v. 把行政机构分成局, 增加政府机关或办事处
 bureaucratized	9	bjuəˈrɔkrətaizd	v. 官僚统治, 官僚化( bureaucratize的过去式和过去分词 )
-bureaucrats	10	b'jʊərəkræts	n. 官僚( bureaucrat的复数形式 ); 官僚主义; 官僚主义者; 官僚语言
-bureaus	10	ˈbjʊərəʊz	n. 局( bureau的名词复数 ); （提供某方面信息的）办事处; （美国政府部门）局; （附抽屉及活动写字台的）书桌
-bureaux	10	bjuә'rәuz	办公室
+bureaucrats	4	b'jʊərəkræts	n. 官僚( bureaucrat的复数形式 ); 官僚主义; 官僚主义者; 官僚语言
+bureaus	3	ˈbjʊərəʊz	n. 局( bureau的名词复数 ); （提供某方面信息的）办事处; （美国政府部门）局; （附抽屉及活动写字台的）书桌
+bureaux	3	bjuә'rәuz	办公室
 burelage	10	,bu:rә'lɑ:ʒ	底纹图案
 buret	10	bjuә'ret	n. 滴定管, 玻璃量管
 burette	10	bjuә'ret	n. 滴定管, 量管	[化] 滴定管
@@ -12058,35 +12058,35 @@ burgage	10	'bә:gidʒ	n. (英国的)租地法
 burge	9		n. (Burge)人名；(法)比尔热；(英)伯奇
 burgee	10	'bә:dʒi:	n. 彩色小燕尾旗, 彩色三角旗
 burgeon	8	'bә:dʒәn	n. 芽, 嫩枝	v. 萌芽, 发芽
-burgeoned	10	ˈbɜ:dʒənd	v. 发芽, 抽枝( burgeon的过去式和过去分词 ); 迅速发展; 发（芽）, 抽（枝）
+burgeoned	8	ˈbɜ:dʒənd	v. 发芽, 抽枝( burgeon的过去式和过去分词 ); 迅速发展; 发（芽）, 抽（枝）
 burgeoning	5		[计] 急速增长的
-burgeons	10	ˈbɜ:dʒənz	v. 发芽, 抽枝( burgeon的第三人称单数 ); 迅速发展; 发（芽）, 抽（枝）
+burgeons	8	ˈbɜ:dʒənz	v. 发芽, 抽枝( burgeon的第三人称单数 ); 迅速发展; 发（芽）, 抽（枝）
 burger	5	'bә:ɡә	n. 汉堡包（等于hamburger）
 burger king	5		n. 汉堡王
-burgers	10	ˈbə:ɡəz	n. 汉堡包( burger的复数形式 ); （汉堡牛肉式的）鱼松饼; 菜末饼; 果仁饼
+burgers	5	ˈbə:ɡəz	n. 汉堡包( burger的复数形式 ); （汉堡牛肉式的）鱼松饼; 菜末饼; 果仁饼
 burgess	5	'bә:dʒis	n. (自治市的)市民, 自由民	[法] 自治市公民, 市民
 burgh	7	'bә:g	n. 自治市
 burgher	8	'bә:gә	n. 公民, 市民
-burghers	10	ˈbə:ɡəz	n. 公民, 市民（现主要指某些欧洲国家中产阶级的市民或镇民）( burgher的复数形式 )
+burghers	8	ˈbə:ɡəz	n. 公民, 市民（现主要指某些欧洲国家中产阶级的市民或镇民）( burgher的复数形式 )
 burghley	8	'bә:li	,lst Baron 伯利(William Cecil的称号)
 burglar	5	'bә:glә	n. 窃贼	[法] 夜盗, 窃贼, 盗窃者
 burglar-alarm	10	ˈbə:ɡlə əˈlɑ:m	n. 防盗铃
 burglarer	10	'bɜːglə	n. 夜盗, (夜间破门入室的)盗窃；窃贼, 贼, 小偷, 破门入室偷窃者	vt. 盗窃, 偷盗, 偷窃(某物)；抢劫(某处)；进行盗窃(或偷窃)
-burglaries	10	ˈbɜ:gləri:z	n. 夜盗( burglary的名词复数 ); 夜盗行为; 入户行窃; 入户盗窃罪
+burglaries	5	ˈbɜ:gləri:z	n. 夜盗( burglary的名词复数 ); 夜盗行为; 入户行窃; 入户盗窃罪
 burglarious	10	b\\\\:'^leәriәs	a. 夜盗, 强盗, 窃贼, 盗贼
 burglarise	10	'bə:ɡləraiz	vt.,vi. [主英国英语] = burglarize
 burglarize	8	'bә:^lәraiz	vi. 进行夜盗, (夜间)闯入(房屋)盗窃财物	[法] 进行夜盗, 入屋行窃
-burglarized	10	ˈbɜ:gləˌraɪzd	v. <美>闯入…盗窃( burglarize的过去式和过去分词 ); 破门盗窃
-burglarizes	10	ˈbɜ:gləˌraɪziz	v. <美>闯入…盗窃( burglarize的第三人称单数 ); 破门盗窃
-burglarizing	10	ˈbɜ:gləˌraɪzɪŋ	v. <美>闯入…盗窃( burglarize的现在分词 ); 破门盗窃
+burglarized	8	ˈbɜ:gləˌraɪzd	v. <美>闯入…盗窃( burglarize的过去式和过去分词 ); 破门盗窃
+burglarizes	8	ˈbɜ:gləˌraɪziz	v. <美>闯入…盗窃( burglarize的第三人称单数 ); 破门盗窃
+burglarizing	8	ˈbɜ:gləˌraɪzɪŋ	v. <美>闯入…盗窃( burglarize的现在分词 ); 破门盗窃
 burglarproof	10	'bә:glәpru:f	a. 防盗的, 避盗的
-burglars	10	ˈbə:ɡləz	n. 窃贼( burglar的复数形式 ); 破门盗窃者; 破门盗贼; 小偷
+burglars	5	ˈbə:ɡləz	n. 窃贼( burglar的复数形式 ); 破门盗窃者; 破门盗贼; 小偷
 burglary	5	'bә:^lәri	n. 夜盗行为, 盗窃, 盗窃行为	[法] 夜盗行为, 夜间入屋窃盗罪, 窃盗
 burgle	6	'bә:gl	v. 破门盗窃
-burgled	10	ˈbɜ:gəld	v. 破门盗窃( burgle的过去式和过去分词 )
+burgled	6	ˈbɜ:gəld	v. 破门盗窃( burgle的过去式和过去分词 )
 burgler	10	'bɜːg(ə)l	vt. 进行夜盗；(夜间)闯入(某处)盗窃(某物), 破门盗窃(某处)；撬窃, 撬门偷窃(某)家：	vi. 破门盗窃, 进行夜盗, 行窃, 犯盗窃罪
-burgles	10	ˈbɜ:gəlz	v. 破门盗窃( burgle的第三人称单数 )
-burgling	10	ˈbɜ:gəlɪŋ	v. 破门盗窃( burgle的现在分词 )
+burgles	6	ˈbɜ:gəlz	v. 破门盗窃( burgle的第三人称单数 )	v. 破门盗窃
+burgling	6	ˈbɜ:gəlɪŋ	v. 破门盗窃( burgle的现在分词 )	v. 破门盗窃
 burgomaster	10	'bә:gә.mɑ:stә	n. 市长
 burgonet	10	'bә:^әnet	n. (16世纪的)轻盔,钢盔
 burgoo	10	'bә:gu:	n. 稠燕麦片糊(或粥)
@@ -12100,38 +12100,38 @@ burial	4	'beriәl	n. 埋葬, 葬礼	[法] 埋葬, 葬礼
 burial mound	4	ˈberiəl maund	古坟
 burial site	4		埋葬地,墓址
 burial vault	5	ˈberiəl vɔ:lt	穹形墓穴
-burials	10	ˈberiəlz	n. 葬, 掩埋, 葬礼( burial的复数形式 )
-buried	6		a. 埋葬的；[地]埋藏的
+burials	4	ˈberiəlz	n. 葬, 掩埋, 葬礼( burial的复数形式 )
+buried	3		a. 埋葬的；[地]埋藏的
 burier	10	'beriә	n. 埋葬者
-buries	10	ˈberiz	v. 埋葬( bury的第三人称单数 ); 掩埋; 原谅; 沉溺于
+buries	3	ˈberiz	v. 埋葬( bury的第三人称单数 ); 掩埋; 原谅; 沉溺于
 burin	9	'bjuәrin	n. 冰凿
 burinist	10	berɪ'nɪst	（铜版）雕刻家
 burk	10	bɜ:k	伯克, 马莎·简((1852？-1903) 美国女拓荒者和西部的传奇人物。她经常身着男装, 被认为是一位神枪手和技艺高超的骑手)
 burka	8	'bә:kә	n. (穆斯林女子在公众场合下穿的)蒙住全身(只留眼睛)的长袍
 burke	5	bә:k	vt. 秘密地除去, 秘密地消灭, 压制
-burked	10	bə:kt	v. 避免( burke的过去式和过去分词 )
-burkes	10	bə:ks	v. 避免( burke的第三人称单数 )
+burked	5	bə:kt	v. 避免( burke的过去式和过去分词 )	vt. 秘密地除去, 秘密地消灭, 压制
+burkes	5	bə:ks	v. 避免( burke的第三人称单数 )	vt. 秘密地除去, 秘密地消灭, 压制
 burl	9	bә:l	n. 节, 树节, 树瘤	vt. 去掉节
 burladero	10	,bjәlә'deәrәj	n. 木防护板(置于斗牛场内,与墙平行,斗牛士可躲藏于其后以避牛的追撞)
 burlap	7	'bә:læp	n. 粗麻布	[机] 粗麻布
-burled	10	bə:ld	v. 去掉节( burl的过去式和过去分词 )
+burled	9	bə:ld	v. 去掉节( burl的过去式和过去分词 )	n. 节, 树节, 树瘤	vt. 去掉节
 burleigh	8	'b\\\\:li	n. 伯利(m.) , 伯利(即 Burghley,lst Baron, William Cecil的称号)
 burlesque	8	bә:'lesk	n. (讽刺性的)诙谐模仿, 滑稽戏	a. 滑稽的, 可笑的
-burlesqued	10	bəˈleskt	v. （嘲弄地）模仿, （通过模仿）取笑( burlesque的过去式和过去分词 )
+burlesqued	8	bəˈleskt	v. （嘲弄地）模仿, （通过模仿）取笑( burlesque的过去式和过去分词 )
 burlesqueen	10	,bә:les'kwi:n	[美俚]滑稽戏女演员
-burlesques	10	bəˈlesks	n. 滑稽模仿( burlesque的名词复数 ); <美>（包括脱衣舞的）滑稽歌舞杂剧	v. （嘲弄地）模仿, （通过模仿）取笑( burlesque的第三人称单数 )
-burlesquing	10	bəˈleskɪŋ	v. （嘲弄地）模仿, （通过模仿）取笑( burlesque的现在分词 )
+burlesques	8	bəˈlesks	n. 滑稽模仿( burlesque的名词复数 ); <美>（包括脱衣舞的）滑稽歌舞杂剧	v. （嘲弄地）模仿, （通过模仿）取笑( burlesque的第三人称单数 )
+burlesquing	8	bəˈleskɪŋ	v. （嘲弄地）模仿, （通过模仿）取笑( burlesque的现在分词 )
 burletta	10	bә:'letә	n. 喜歌剧,音乐闹剧
 burley	9	'b\\\\:li	[建] 白莱菸, 细纤维菸草
-burlier	10	ˈbə:liə	a. （指人）魁梧的, 健壮的( burly的比较级 )
+burlier	6	ˈbə:liə	a. （指人）魁梧的, 健壮的( burly的比较级 )
 burliness	10	'bә:linis	n. 结实
-burling	10	'bә:liŋ	修补, 修呢
+burling	9	'bә:liŋ	修补, 修呢
 burlington	7	'bə:liŋtən	n. 伯灵顿, 柏林顿（美国地名）
-burls	10	bə:lz	n. 节, 树节, 节瘤( burl的名词复数 )
+burls	9	bə:lz	n. 节, 树节, 节瘤( burl的名词复数 )
 burly	6	'bә:li	a. 结实的, 粗壮的, 率直的
 burma	5	'bә:mә	n. 缅甸
 burman	9	'bә:mәn	n. 缅甸人[语]	a. 缅甸的, 缅甸人[语]的
-burmans	10	'bə:mən	n. ,adj. = Burmese
+burmans	9	'bə:mən	n. ,adj. = Burmese
 burmese	7	.bә:'mi:z	n. 缅甸人, 缅甸语	a. 缅甸的, 缅甸人的, 缅甸语的
 burmite	10	'bә:mait	缅甸硬琥珀
 burn	2	bә:n	vt. 烧, 烧毁, 烧伤	vi. 燃烧, 发热, 烧毁	n. 烧伤, 烙印
@@ -12154,7 +12154,7 @@ burn-off	10	'bɜ:n'ɔ:f	烧化; 雾消; 熔落; 烧除
 burnability	10	bɜ:nə'bɪlɪtɪ	易烧性
 burnable	10	'bә:nәbl	a. 易燃的, 可燃的
 burne-jones	10	ˈbɜ:nˈdʒəʊnz	伯恩·琼斯; 爱德华·科雷((1833-1898) 英国画家; 前拉斐尔派成员; 以其绘画作品和彩绘玻璃上神秘而又似梦境般的背景
-burned	6		burn的过去式和过去分词	[机] 焦化
+burned	2		burn的过去式和过去分词	[机] 焦化
 burned-out	10	'b\\\\:nd'ajt	a. 烧坏的, 疲倦不堪的
 burnell	8		n. (Burnell)人名；(英)伯内尔
 burner	5	'bә:nә	n. 火炉, 烧火的人	[化] 灯; 灯头; 烧嘴炉; 燃烧器; 燃烧炉
@@ -12166,38 +12166,38 @@ burnettizing	10	bɜ:r'netaɪzɪŋ	护材作业法, 氯化锌防腐法
 burney	8	'bә:ni	伯尼(姓氏)
 burnham	7		n. (Burnham)人名；(英、西)伯纳姆
 burnie	10	'bә:ni	[苏]小溪
-burning	4	'bә:niŋ	a. 燃烧的, 象燃烧一样的	n. 烧, 燃烧
-burning bush	4	ˈbɜ:nɪŋ buʃ	燃烧灌木
-burning glass	4		取火镜
+burning	2	'bә:niŋ	a. 燃烧的, 象燃烧一样的	n. 烧, 燃烧
+burning bush	3	ˈbɜ:nɪŋ buʃ	燃烧灌木
+burning glass	2		取火镜
 burning-in	10	'bɜ:nɪŋ'ɪn	金属渗入砂型，钢包砂
 burnish	7	'bә:niʃ	vt. 擦亮, 打磨, 磨光	vi. 磨光发亮	n. 光辉, 光泽
 burnished	7	ˈbɜ:nɪʃt	a. 抛光的, 光亮的	v. 擦亮（金属等）, 磨光( burnish的过去式和过去分词 ); 被擦亮, 磨光
-burnisher	10	'bә:niʃә	n. 磨擦抛火器	[医] 磨光器
-burnishes	10	ˈbɜ:nɪʃiz	v. 擦亮（金属等）, 磨光( burnish的第三人称单数 ); 被擦亮, 磨光
-burnishing	10	'bә:niʃiŋ	n. 磨擦抛火	[计] 抛光, 压印
+burnisher	7	'bә:niʃә	n. 磨擦抛火器	[医] 磨光器
+burnishes	7	ˈbɜ:nɪʃiz	v. 擦亮（金属等）, 磨光( burnish的第三人称单数 ); 被擦亮, 磨光
+burnishing	7	'bә:niʃiŋ	n. 磨擦抛火	[计] 抛光, 压印
 burnley	7	'bə:nli	n. 伯恩利（英国城市）；伯恩利队（足球俱乐部）
 burnoose	10	b\\\\:'nu:z	n. <美>=burnous(e)
 burnous	10	b\\\\:'nu:s	n. (阿拉伯等人穿的)带有包头巾的呢斗篷
 burnouse	10	bәːˊnuːz	n. 带有头巾的外衣
 burnout	6	'bә:naut	n. 烧尽, 烧坏, 熄火	[化] 燃尽
-burns	5	bә:nz	n. 络腮胡子
+burns	2	bә:nz	n. 络腮胡子
 burnside	9	'bә:nsaid	[计] 伯恩赛德
 burnsides	10	'bә:nsaidz	[复]n.伯恩赛德式连鬓胡子(指下巴剃净、唇上和两腮留的长而密的胡子)
-burnt	6	bә:nt	burn的过去式和过去分词
+burnt	2	bә:nt	burn的过去式和过去分词	vt. 烧, 烧毁, 烧伤	vi. 燃烧, 发热, 烧毁	n. 烧伤, 烙印
 burnt-out	7	ˈbɜ:ntˈaʊt	a. 竭尽的; 烧坏的; 疲倦不堪的; 烂花
 burnup	10	'bɜ:nʌp	燃耗
 buro	10	'burәu	布罗(一种菲律宾菜肴)
 burp	7	bә:p	n. 饱嗝儿, 打嗝	v. 打饱嗝
-burped	10	bɜ:pt	v. 打嗝( burp的过去式和过去分词 )
+burped	7	bɜ:pt	v. 打嗝( burp的过去式和过去分词 )	n. 饱嗝儿, 打嗝	v. 打饱嗝
 burper	10	bɜːp	[美国口语]	n. 打嗝；饱嗝；嗳气；类似饱嗝的声音	vi. 打嗝, 嗳气：
-burping	10	bɜ:pɪŋ	v. 打嗝( burp的现在分词 )
-burps	10	bɜ:ps	n. 打嗝, 饱嗝( burp的名词复数 )	v. 打嗝( burp的第三人称单数 )
+burping	7	bɜ:pɪŋ	v. 打嗝( burp的现在分词 )	n. 饱嗝儿, 打嗝	v. 打饱嗝
+burps	7	bɜ:ps	n. 打嗝, 饱嗝( burp的名词复数 )	v. 打嗝( burp的第三人称单数 )
 burqa	8	'bɜ:kə	n. 布卡（伊斯兰国家妇女穿的蒙面长袍）
 burr	7	bә:	n. 毛边, 钻孔器, 芒刺	v. 发音含混地说话
 burra	9	'bʌrә	大人(印度人对家长、军官、首长等的尊称)
 burrah	10	'bә:rɑ:	(非洲土人穿的)彩色条子棉布
 burrawang	10	'bʌrәwæŋ	n. <澳>[植]螺旋大泽米(或其硬壳果)
-burred	10	bə:d	v. （多）刺果, （刺果般的）粘附物, 牙钻( bur的过去式和过去分词 )
+burred	7	bə:d	v. （多）刺果, （刺果般的）粘附物, 牙钻( bur的过去式和过去分词 )
 burrell	8		n. (Burrell)人名；(英、西)伯勒尔
 burrer	10	bɜː	n. [亦作 buhr]【工程】(木材、金属被切、钻、冲击、雕刻后留下的)毛口, 毛边, 毛头, 毛刺	vt. 使形成毛边(或毛口)；从(金属、机件)磨去毛边(或毛口)(=deburr)	vi. 用牙钻
 burrhead	10	'b\\\\:hed	n. <美俚>黑人
@@ -12213,18 +12213,18 @@ burros	10	ˈbʌrəuz	n. 驴子（尤指美国西南部用作驮畜的驴）( bur
 burrough	9		n. (Burrough)人名；(英)伯勒
 burroughs	8	ˈbɜ:rəʊz	伯勒斯 Burrows的变体
 burrow	5	'bʌrәu	n. 洞穴, 藏身处	vi. 掘洞穴, 躲藏	vt. 掘, 打洞
-burrowed	10	ˈbʌrəud	v. 挖掘（洞穴）, 挖洞( burrow的过去式和过去分词 ); 翻寻
-burrowing	9	ˈbʌrəuɪŋ	v. 挖掘（洞穴）, 挖洞( burrow的现在分词 ); 翻寻
+burrowed	5	ˈbʌrəud	v. 挖掘（洞穴）, 挖洞( burrow的过去式和过去分词 ); 翻寻
+burrowing	5	ˈbʌrəuɪŋ	v. 挖掘（洞穴）, 挖洞( burrow的现在分词 ); 翻寻
 burrows	5		n. 巴罗斯（姓氏）
 burry	10	'bә:ri	a. 多刺的
-burs	10	bə:z	n. （多）刺果, （刺果般的）粘附物, 牙钻( bur的名词复数 )
+burs	9	bə:z	n. （多）刺果, （刺果般的）粘附物, 牙钻( bur的名词复数 )
 bursa	8	'bә:sә	n. 囊, 黏液囊	[医] 囊, 粘液囊, 伞(昆虫)
 bursae	10	ˈbɜ:si:	n. 囊, 粘液囊( bursa的名词复数 ); [医]（单bursa）囊, 粘液囊
 bursalogy	10	bә:'sælәdʒi	粘液囊论[学]
 bursar	8	'bә:sә	n. 财务主管, 领取奖学金的学生
 bursarial	10	bә:'sєәriәl	a. 财务主管的
-bursaries	10	ˈbə:səriz	n. （尤指大学的）库房, 金库, 奖学金( bursary的复数形式 )
-bursars	10	ˈbɜ:səz	n. （大学等的）财务主管( bursar的复数形式 ); 奖学金获得者
+bursaries	7	ˈbə:səriz	n. （尤指大学的）库房, 金库, 奖学金( bursary的复数形式 )
+bursars	8	ˈbɜ:səz	n. （大学等的）财务主管( bursar的复数形式 ); 奖学金获得者
 bursary	7	'bә:sәri	n. 财务办公室, 大学奖学金
 bursattee	10	bә:'sɑ:ti	(兽类的)夏疮
 burse	10	bә:s	n. 钱包；（大学 ）奖学金
@@ -12243,15 +12243,15 @@ burst into flame	3		突然燃烧起来
 burst into laughter	3		哈哈大笑起来
 burst open	3		猛然打开
 burst out	3		闯出来, 大声喊, 突发
-burst out doing	4		突然叫喊, 大声叫喊, 突然...起来
+burst out doing	3		突然叫喊, 大声叫喊, 突然...起来
 burst through	3		冲破
 burst up	3		爆炸, 失败, 垮台
 burst upon	3		突然来到
 burst with	3		充满,有许多…
 burster	9		[计] 分组器, 分页器, 分片器
-bursting	8		a. 充满的；渴望的
+bursting	3		a. 充满的；渴望的
 burstproof	10	'b\\\\:stpru:f	a. (门锁)防冲撞的
-bursts	10	bə:sts	v. 爆炸( burst的第三人称单数 ); 突然发作; 突然打开; 挤满
+bursts	3	bə:sts	v. 爆炸( burst的第三人称单数 ); 突然发作; 突然打开; 挤满
 bursula	10	'bә:sәlә	(pl.bursulae)小粘囊
 burt	7		伯特（人名）
 burthen	10	'bә:ðәn	n. 负荷,重荷,负担	v. 使负重担,累
@@ -12267,7 +12267,7 @@ burundian	9	bu'ru:ndiən	n. 布隆迪人	a. 布隆迪的；布隆迪人的
 burweed	10	'bә:wi:d	n. 结刺果的植物
 bury	3	'beri	vt. 埋葬, 埋藏
 buryat	10	'burjɑ:t	n. 布里亚特人; 布里亚特语（等于Buriat）
-burying	10	'beriiŋ	n. 葬礼, 埋葬
+burying	3	'beriiŋ	n. 葬礼, 埋葬
 buryktalskite	10	,bu:rik'tɑ:lskait	布留石
 bus	2	bʌs	n. 公共汽车	[计] 总线; 汇流条; 母线
 bus company	2		公共汽车公司
@@ -12310,7 +12310,7 @@ bush-league	10	ˈbʊʃˌli:g	小型竞赛联合会, 低水平的, 非职业的
 bushbaby	10	ˈbʊʃbeɪbi	n. 婴猴, 眼镜猿; 丛猴
 bushbuck	10	'buʃbʌk	n. 南非羚羊	[医] 非洲羚羊(冈比亚锥虫宿主)
 bushcraft	10	'bjʃkrɑ:ft	n. 丛林谋生知识和技能(如寻找水和食物、觅路或寻找遮蔽处等)
-bushed	10	'buʃt	a. 长满灌木的, 疲倦的
+bushed	3	'buʃt	a. 长满灌木的, 疲倦的
 bushel	6	'buʃәl	n. 蒲式耳(容量单位)	v. 修整(衣物)
 bushelage	10	'bjʃәlidʒ	n. 以蒲式耳计算的量
 bushelbasket	10	'bjʃәl,bɑ:skit	n. 容量为一蒲式耳的圆篮子
@@ -12318,18 +12318,18 @@ busheler	10	ˊbuʃlә	n. 修补衣服的[人]
 bushelful	10	'bʊʃelfʊl	满蒲式耳
 bushell	9		n. (Bushell)人名；(英、西)布谢尔
 busheller	10	ˊbuʃlә	n. 修补衣服的[人]
-bushels	10	ˈbʊʃəlz	n. 蒲式耳（在美国相当于2150。42立方英寸
+bushels	6	ˈbʊʃəlz	n. 蒲式耳（在美国相当于2150。42立方英寸
 busher	10	'buʃә	n. 第二流球队队员, 才能平庸的人
-bushes	10	buʃiz	n. 灌木（丛）( bush的名词复数 ); [机械学]（金属）衬套; [电学]（绝缘）套管; 类似灌木的东西（尤指浓密的毛发或
+bushes	3	buʃiz	n. 灌木（丛）( bush的名词复数 ); [机械学]（金属）衬套; [电学]（绝缘）套管; 类似灌木的东西（尤指浓密的毛发或
 bushfighter	10	'bjʃ,faitә(r)	n. 丛林游击队员, 丛林(地)战士
 bushfighting	10	'buʃfaitiŋ	n. 丛林游击战
 bushfire	10	'bʊʃfaɪər	n. 林区大火
 bushhammer	10	'bjʃ,hæmә(r)	n. 石工锤
 bushido	10	'buːʃɪdəʊ; bʊ'ʃiːdəʊ	n. 武士道
 bushie	10	'bjʃi	a. 灌木茂密的, 浓密的
-bushier	10	ˈbʊʃi:ə	a. （毛发或毛皮）浓密的( bushy的比较级 ); （植物）茂密的, 多叶的
+bushier	6	ˈbʊʃi:ə	a. （毛发或毛皮）浓密的( bushy的比较级 ); （植物）茂密的, 多叶的
 bushiness	10	'buʃinis	n. 繁茂
-bushing	8	'buʃiŋ	n. 轴衬, 套管	[化] 衬套; 管衬; 轴瓦
+bushing	3	'buʃiŋ	n. 轴衬, 套管	[化] 衬套; 管衬; 轴瓦
 bushism	10	'buʃizəm	n. 布什主义，This word now has a real possibility for remaining in th
 bushland	10	'bjʃlænd	n. 未开垦森林地带
 bushman	8	'bjʃmәn	n. 澳大利亚丛林中的居民,林区(或边远地区)的人
@@ -12345,11 +12345,11 @@ bushwalking	10	'buʃ.hwækiŋ	n. 丛林徒步旅行
 bushwash	10	'buʃwɔʃ	废话
 bushwhack	8	'bjʃwæk	vi. 开伐丛林, 在丛林中开路
 bushwhacker	9	ˈbʊʃwækə(r)	丛林开伐者, 在丛林中开路者, 林中居民
-bushwhacking	10	'bjʃ,hwækiŋ	n. 砍伐丛林而前进, 游击战
+bushwhacking	8	'bjʃ,hwækiŋ	n. 砍伐丛林而前进, 游击战
 bushy	6	'buʃi	a. 灌木一样的, 灌木茂密的, 浓密的
 bushy-tailed	10	'bʌʃiteild	a. (像狐狸尾巴那样)松软的；模糊的, 不肯定的
-busied	10	ˈbizid	v. 忙着做某事( busy的过去式和过去分词 )
-busies	10	ˈbiziz	v. 忙着做某事( busy的第三人称单数 )
+busied	2	ˈbizid	v. 忙着做某事( busy的过去式和过去分词 )
+busies	2	ˈbiziz	v. 忙着做某事( busy的第三人称单数 )	a. 忙碌的, 热闹的, 没空的	vt. 使忙	vi. 忙碌
 busily	6	'bizili	adv. 忙碌地
 business	1	'biznis	n. 生意, 事情, 业务, 商业, 商行, 职责	[经] 企业, 商业, 营业
 business activity	1	ˈbiznis ækˈtiviti	经济活动，业务活动
@@ -12388,46 +12388,46 @@ business traveler	3	ˈbiznis ˈtrævələ	n. 公出旅行者、公务出行的�
 business unit	1	ˈbiznis ˈju:nit	营业单位
 business-related	10	ˈbiznis rɪˈleɪtɪd	商务的; 商业相关
 business-savvy	10	ˈbiznis ˈsævi	n. 商业（经济）头脑（精通商业的）
-businesses	10	'bɪznəsɪz	n. 事情( business的名词复数 ); 商业; 营业额; 交易
+businesses	1	'bɪznəsɪz	n. 事情( business的名词复数 ); 商业; 营业额; 交易
 businesslike	6	'biznislaik	a. 有条理的, 有效率的
 businessman	3	'biznismæn	n. 商人, 实业家, 工商业家
-businessmen	10	'biznismen	n. 生意人
+businessmen	3	'biznismen	n. 生意人
 businesspeople	9		商人
 businessperson	8	'bɪznəspɜ:sn	n. 商人
 businesswoman	7	'bizniswjmæn	n. 商人, 办理实务的人, 经商者
 busing	8	'bʌsiŋ	n. 以公共汽车接送
 busk	9	bʌsk	vt.<苏> 准备好
-busked	10	'bʌskt	v. 准备好( busk的过去式和过去分词 )
+busked	9	'bʌskt	v. 准备好( busk的过去式和过去分词 )	vt.<苏> 准备好
 busker	8	'bʌskә(r)	n. <英> (尤指伦敦街头)卖艺人(歌手或奏乐者)
-buskers	10	ˈbʌskəz	n. <英>（尤指伦敦街头）卖艺人（歌手或奏乐者）( busker的复数形式 )
+buskers	8	ˈbʌskəz	n. <英>（尤指伦敦街头）卖艺人（歌手或奏乐者）( busker的复数形式 )
 buskin	10	'bʌskin	n. 厚底靴, (喻)悲剧
 buskined	10	'bʌskind	a. 穿半统靴的, 悲剧的
-busking	10	bʌskɪŋ	v. 准备好( busk的现在分词 )
+busking	9	bʌskɪŋ	v. 准备好( busk的现在分词 )	vt.<苏> 准备好
 busks	10	bʌsks	v. 准备好( busk的第三人称单数 )
 busload	7	'bʌslәjd	n. 公共汽车运载量
 busman	9	'bʌsmәn	n. 公共汽车司机
 buso	10	'bʌsәu	一种西班牙小船
 buss	8	bʌs	n. 接吻, 双桅捕鲭渔船	v. 接吻
-bussed	10	'bʌst	v. 接吻, 一种帆船( buss的过去式和过去分词 )
-busses	10	'bʌsiz	n. 汽车（bus的复数）
-bussing	10	'bʌsiŋ	n. 公共汽车接送, 用校车接送学生	[计] 连接
+bussed	8	'bʌst	v. 接吻, 一种帆船( buss的过去式和过去分词 )
+busses	8	'bʌsiz	n. 汽车（bus的复数）	n. 接吻, 双桅捕鲭渔船	v. 接吻
+bussing	8	'bʌsiŋ	n. 公共汽车接送, 用校车接送学生	[计] 连接
 bussu	10	bә'su:	大叶棕榈
 bust	4	bʌst	n. 半身像, 胸部, 失败, 殴打	vt. 使爆裂, 使破产	vi. 爆裂, 破产	[计] 操作错
 bust up	4	bʌst ʌp	（尤指夫妻之间）争吵而离异; 使终止, 破坏
 bustamante	10	ˌbʊstəˈmɑ:nteɪ	布斯塔曼特， （威廉）亚历山大((1884-1977) 牙买加劳动人民领袖和政治家。他反对同其他西印度政府联盟，牙买加独立后任第
 bustard	9	'bʌstәd	n. 大鸨
-busted	7		a. 破产了的, 失败了的, 被降级的, 被逮捕的	[法] 被逮捕的
+busted	4		a. 破产了的, 失败了的, 被降级的, 被逮捕的	[法] 被逮捕的
 bustee	10	'bʌsti:	n. <印> 贫民窟
-buster	7	'bʌstә	n. 庞然大物, 非凡的人, 闹饮, 驯马人, 小家伙, 小鬼, 炸弹, 巨型炸弹
-busters	10	'bʌstə	n. 起破坏, 制止作用的人或物；庞然大物；非凡的人或物；小鬼, 小家伙；茁壮的孩子
-bustier	10	ˈbʌstieɪ	n. 紧身女胸衣
-busting	10	bʌstɪŋ	v. 打破, 打碎( bust的现在分词 ); 突击搜查（或搜捕）; （使）降级, 降低军阶
+buster	4	'bʌstә	n. 庞然大物, 非凡的人, 闹饮, 驯马人, 小家伙, 小鬼, 炸弹, 巨型炸弹
+busters	4	'bʌstə	n. 起破坏, 制止作用的人或物；庞然大物；非凡的人或物；小鬼, 小家伙；茁壮的孩子
+bustier	8	ˈbʌstieɪ	n. 紧身女胸衣
+busting	4	bʌstɪŋ	v. 打破, 打碎( bust的现在分词 ); 突击搜查（或搜捕）; （使）降级, 降低军阶
 bustite	10	'bʌstait	[地质]顽火无球粒陨石
 bustle	6	'bʌsl	n. 喧闹, 裙撑	vi. 奔忙, 喧闹	vt. 使忙碌, 催促
-bustled	10	ˈbʌsld	v. 闹哄哄地忙乱, 奔忙( bustle的过去式和过去分词 ); 催促
-bustles	10	ˈbʌslz	n. 热闹( bustle的名词复数 ); （女裙后部的）衬垫; 撑架	v. 闹哄哄地忙乱, 奔忙( bustle的第三人称单数 ); 催促
+bustled	6	ˈbʌsld	v. 闹哄哄地忙乱, 奔忙( bustle的过去式和过去分词 ); 催促
+bustles	6	ˈbʌslz	n. 热闹( bustle的名词复数 ); （女裙后部的）衬垫; 撑架	v. 闹哄哄地忙乱, 奔忙( bustle的第三人称单数 ); 催促
 bustling	6	'bʌsliŋ	a. 熙熙攘攘的, 忙乱的
-busts	10	bʌsts	n. 半身雕塑像( bust的名词复数 ); 妇女的胸部; 胸围; 突击搜捕	v. 打破, 打碎( bust的第三人称单数 ); 突击搜查（或搜捕）; （使）降级, 降低军阶
+busts	4	bʌsts	n. 半身雕塑像( bust的名词复数 ); 妇女的胸部; 胸围; 突击搜捕	v. 打破, 打碎( bust的第三人称单数 ); 突击搜查（或搜捕）; （使）降级, 降低军阶
 busty	8	'bʌsti	a. 大胸脯的, 胸部丰满的
 busy	2	'bizi	a. 忙碌的, 热闹的, 没空的	vt. 使忙	vi. 忙碌	[计] 忙; 忙碌
 busy bee	4		忙碌的人
@@ -12435,9 +12435,9 @@ busy oneself about	5		为…而忙碌,忙于…
 busy oneself with	5		为…而忙碌,忙于…
 busy with	2		忙于…
 busybodied	10	'bɪzɪbɒdɪ	n. 好事的人；爱管闲事的人
-busybodies	10	bɪ'zɪbɒdɪz	n. 好管闲事的人( busybody的名词复数 )
+busybodies	7	bɪ'zɪbɒdɪz	n. 好管闲事的人( busybody的名词复数 )
 busybody	7	'bizibɒdi	n. 爱管闲事的人, 好事的人
-busying	10	ˈbiziŋ	v. 忙着做某事( busy的现在分词 )
+busying	2	ˈbiziŋ	v. 忙着做某事( busy的现在分词 )	a. 忙碌的, 热闹的, 没空的	vt. 使忙	vi. 忙碌
 busyness	8	'bizinis	n. 繁忙, 忙碌
 busywork	9	'biziw\\\\:k	n. 为免学生空闲而布置的作业
 but	1	bʌt	prep. 除了	conj. 但是	adv. 仅仅
@@ -12458,11 +12458,11 @@ butch	7	butʃ	n. [俚]充当男性角色的女同性恋者；粗鲁的男人或�
 butcher	5	'butʃә	n. 屠夫, 肉商, 小贩	vt. 屠宰, 屠杀
 butcher-bird	10	ˈbutʃə bə:d	伯劳
 butcher-block	10	'bʊtʃərbl'ɒk	a. 砧板的
-butchered	8		vt. 屠宰（butcher的过去式与过去分词形式）
-butcheries	10	ˈbutʃəriz	n. 屠场, 肉贩( butchery的复数形式 )
-butchering	9		vt. 屠宰（butcher的现在分词形式）
+butchered	5		vt. 屠宰（butcher的过去式与过去分词形式）
+butcheries	8	ˈbutʃəriz	n. 屠场, 肉贩( butchery的复数形式 )
+butchering	5		vt. 屠宰（butcher的现在分词形式）	n. 屠夫, 肉商, 小贩	vt. 屠宰, 屠杀
 butcherly	10	'bjtʃәli	a. 残忍的, 笨手笨脚的
-butchers	6	ˈbutʃəz	n. 屠夫( butcher的名词复数 ); 肉商; 杀人狂; 刽子手
+butchers	5	ˈbutʃəz	n. 屠夫( butcher的名词复数 ); 肉商; 杀人狂; 刽子手
 butchery	8	'butʃәri	n. 屠宰场, 肉店, 屠杀, 残杀, 一团糟	[法] 残杀, 屠杀, 惨杀
 bute	8	bju:t	n. 保泰松（一种止痛药）
 butein	10	'bju:tiin	紫铆因
@@ -12472,7 +12472,7 @@ buthotoxin	10	,bju:θә'tɔksin	蝎毒
 butine	10	'bju:ti:n	丁炔
 butirosin	10	,bju:tә'rәusin	(=butyrosin)丁酰苷菌毒
 butler	4	'bʌtlә	n. 男管家, 司膳总管
-butlers	10	ˈbʌtləz	n. 男管家（通常负责管理酒窖）( butler的复数形式 )
+butlers	4	ˈbʌtləz	n. 男管家（通常负责管理酒窖）( butler的复数形式 )
 butlery	10	'bʌtlәri	(=buttery)主管家的房间, 餐具室, 配膳室
 butlin	8		n. (Butlin)人名；(英)巴特林
 butlins	8		(Butlin 的复数) n. (Butlin)人名；(英)巴特林
@@ -12505,15 +12505,15 @@ butterboat	10	'bʌtәbәut	n. 黄油碟
 butterbox	10	'bʌtәbɔks	n. <美>[鸟](产于北美的)巨头鹊鸭
 buttercream	10	ˈbʌtəkri:m	n. 甜奶油酱
 buttercup	7	'bʌtәkʌp	n. 毛茛属植物
-buttercups	10	ˈbʌtəˌkʌps	n. 毛茛, 金凤花( buttercup的复数形式 )
-buttered	7	ˈbʌtəd	v. 抹黄油于…上( butter的过去式和过去分词 )
+buttercups	7	ˈbʌtəˌkʌps	n. 毛茛, 金凤花( buttercup的复数形式 )
+buttered	3	ˈbʌtəd	v. 抹黄油于…上( butter的过去式和过去分词 )
 butterfat	9	'bʌtәfæt	n. 乳脂	[化] 乳脂; 牛乳脂; 奶油; 白脱; 黄油
 butterfield	8		n. (Butterfield)人名；(英)巴特菲尔德
 butterfingered	10	'bʌtә,fiŋ^әd	a. 东西容易从手中滑掉的, 不小心的
 butterfingers	10	'bʌtәfiŋgәz	n. 容易掉球的人, 手脚笨拙的人
 butterfish	9	'bʌtәfiʃ	n. 鲳
 butterflied	9		v. 切开摊平（butterfly的过去式与过去分词形式）
-butterflies	10	ˈbʌtəflaiz	n. 蝴蝶（ butterfly的名词复数 ）
+butterflies	4	ˈbʌtəflaiz	n. 蝴蝶（ butterfly的名词复数 ）
 butterfly	4	'bʌtәflai	n. 蝴蝶	[医] 蝶式棉块, 翼形皮癣, 纸蝶
 butterfly bush	4		= buddleia
 butterfly chair	4		蝶形帆布躺椅, 蝶形吊带躺椅
@@ -12527,11 +12527,11 @@ butterflyer	10	,bʌtə'flaiə	n. 【游泳】蝶泳运动员；游蝶泳者
 butterhead	10	'bʌtəhed	球生菜
 butteries	10	ˈbʌtəriz	n. 食品室, 酒贮藏室( buttery的名词复数 )
 butterine	10	'bʌtәri:n	n. 白脱灵(人造黄油)
-buttering	10	'bʌtәriŋ	n. 奉承, 巴结	[化] 隔离层; 堆边焊; 预堆边焊
+buttering	3	'bʌtәriŋ	n. 奉承, 巴结	[化] 隔离层; 堆边焊; 预堆边焊
 butteris	10	'bʌtәris	(兽医等用的)削蹄刀
 buttermilk	6	'bʌtәmilk	n. 脱脂乳, 酪乳	[医] 酪乳
 butternut	7	'bʌtәnʌt	n. 灰胡桃	[化] 灰胡桃(Juglans cenerea)
-butters	10	ˈbʌtəz	n. 黄油( butter的名词复数 ); 黄油状的食品	v. 抹黄油于…上( butter的第三人称单数 )
+butters	3	ˈbʌtəz	n. 黄油( butter的名词复数 ); 黄油状的食品	v. 抹黄油于…上( butter的第三人称单数 )
 butterscotch	8	'bʌtәskɒtʃ	n. 奶油糖果
 butterscotches	10	'bʌtəskɒtʃ	n. （咸味）奶油糖果
 butterwort	10	'bʌtәwә:t	n. 捕虫堇属植物
@@ -12539,7 +12539,7 @@ butterworth	7		[计] 巴特沃斯
 buttery	7	'bʌtәri	n. 配膳室	a. 涂用黄油的, 谄媚的
 buttgenbachite	10	'bʌtdʒәn,bækait	毛青铜矿
 butthole	10	'bʌt,həul	n. 屁眼
-butting	10	'bʌtiŋ	n. 边界；对接；用头撞人（犯规动作）
+butting	4	'bʌtiŋ	n. 边界；对接；用头撞人（犯规动作）
 buttinski	10	bʌ'tinski	装有拨号盘和送受话器的试验器
 buttinsky	10	bʌ'tinski	n. <俚>爱管闲事的人(亦作buttinski)
 buttle	10	'bʌtәl	vi.<谑>做男管家(或男仆)
@@ -12557,23 +12557,23 @@ button tree	3		【植物】；锥果木(Conocarpus erecta)
 button-down	10	'bʌtәndajn	a. <美>领尖钉有钮扣的,守旧的,温文尔雅的
 button-on	10	'bʌtәnɔn	a. 用钮扣扣上去的
 buttonball	10	bʌ'tənbɔ:l	悬条木属的植物
-buttoned	9		a. 扣紧的
+buttoned	3		a. 扣紧的
 buttoned-down	10	ˌbʌtənd'daʊn	n. 守旧的, 缺乏独创性的
 buttoner	10	'bʌtnər	钉扣人, 扣扣人; 缝扣人
 buttonhold	10	'bʌtәnhәjld	vt.<古>强留(人)谈(或听)
 buttonhole	7	'bʌtnhәul	n. 钮孔, 钮眼, 胸花	vt. (非正式)强迫(别人)听
-buttonholed	10	ˈbʌtnhəuld	v. 钮扣孔( buttonhole的过去式和过去分词 )
-buttonholes	10	ˈbʌtnhəulz	n. 钮扣孔( buttonhole的名词复数 )	v. 钮扣孔( buttonhole的第三人称单数 )
-buttonholing	10	bʌtnhəʊ'lɪŋ	v. 钮扣孔( buttonhole的现在分词 )
-buttoning	10	'bʌtniŋ	圆钮定位法
+buttonholed	7	ˈbʌtnhəuld	v. 钮扣孔( buttonhole的过去式和过去分词 )
+buttonholes	7	ˈbʌtnhəulz	n. 钮扣孔( buttonhole的名词复数 )	v. 钮扣孔( buttonhole的第三人称单数 )
+buttonholing	7	bʌtnhəʊ'lɪŋ	v. 钮扣孔( buttonhole的现在分词 )
+buttoning	3	'bʌtniŋ	圆钮定位法
 buttonless	10	'bʌtәnlis	a. 没有钮扣的
 buttonmold	10	'bʌtu:nməʊld	钮模
 buttonwood	10	'bʌtnwʊd	美洲悬铃木
 buttony	10	'bʌtәni	a. 钮扣状的, 多钮扣的
 buttress	7	'bʌtris	n. 拱壁, 扶壁, 支持物	vt. 支持, 以扶壁支撑
-buttressed	10	ˈbʌtrɪst	v. 用扶壁支撑, 加固( buttress的过去式和过去分词 )
-buttresses	10	'bʌtrəsɪz	n. 扶壁, 扶垛( buttress的名词复数 )	v. 用扶壁支撑, 加固( buttress的第三人称单数 )
-buttressing	10	ˈbʌtrɪsɪŋ	v. 用扶壁支撑, 加固( buttress的现在分词 )
+buttressed	7	ˈbʌtrɪst	v. 用扶壁支撑, 加固( buttress的过去式和过去分词 )
+buttresses	7	'bʌtrəsɪz	n. 扶壁, 扶垛( buttress的名词复数 )	v. 用扶壁支撑, 加固( buttress的第三人称单数 )
+buttressing	7	ˈbʌtrɪsɪŋ	v. 用扶壁支撑, 加固( buttress的现在分词 )
 buttstock	10	'bʌtstɔk	n. 枪托
 buttstrap	10	'bʌt,stræp	对接搭板, 平接盖板
 buttweld	10	'bʌtweld	n. 对接焊缝
@@ -12614,28 +12614,28 @@ buyable	10	'baiәbl	a. 可买的
 buyback	7	'baibæk	n. 回购, 回买协议
 buydown	10	'baidaun	n. (购房者)一次性还债；[美国英语](由建方或房地产开发商提供的)房地产津贴
 buyer	3	'baiә	n. 买主, 买方	[经] 买主, 买方, 买手
-buying	4	'baiiŋ	[经] 买气; 买进
+buying	1	'baiiŋ	[经] 买气; 买进
 buyo	10	'bu:jәu	[菲](=betel-nut)槟榔, 山槟榔叶, 槟榔子, 石灰烟叶组成的咀嚼物
 buyout	5	ˈbaɪaʊt	n. 全部买下; 买下（公司或产业）
-buyouts	10	ˈbaiˌauts	n. 全部买下, 收购全部或大部分股份（权）( buyout的复数形式 )
-buys	10	baiz	v. 购买, 购得( buy的第三人称单数 ); 做出牺牲以获得; 够支付; 买通
+buyouts	5	ˈbaiˌauts	n. 全部买下, 收购全部或大部分股份（权）( buyout的复数形式 )
+buys	1	baiz	v. 购买, 购得( buy的第三人称单数 ); 做出牺牲以获得; 够支付; 买通
 buz	6	'bʌz	abbr. buzzer 蜂音器, 蜂鸣器
 buzane	10	'buzein	联肼
 buzkashi	10	'bu:z'kɑ:ʃi:	,buz kashi 马背叼羊(阿富汗的全国性体育活动)
 buzz	5	bʌz	n. 嗡嗡声, 流言	vi. 发出嗡嗡声, 说闲话	vt. 使嗡嗡叫, 散布
 buzzard	7	'bʌzәd	n. 贪婪的人, 做营营声的小虫
-buzzards	10	ˈbʌzədz	n. 秃鹰( buzzard的复数形式 )
+buzzards	7	ˈbʌzədz	n. 秃鹰( buzzard的复数形式 )	n. 贪婪的人, 做营营声的小虫
 buzzcut	10	'bʌzkʌt	短发
-buzzed	10	bʌzd	v. 发出嗡嗡声( buzz的过去式和过去分词 ); （发出）充满兴奋的谈话声[闲话, 谣言]; 忙乱
+buzzed	6	bʌzd	v. 发出嗡嗡声( buzz的过去式和过去分词 ); （发出）充满兴奋的谈话声[闲话, 谣言]; 忙乱
 buzzer	6	'bʌzә	n. 嗡嗡作声的东西, 蜂音器	[化] 蜂鸣器; 磨轮; 砂轮
 buzzerphone	10	'bʌzәfәun	野战轻便 电话机或电报机
-buzzers	10	'bʌzəz	n. <口>门铃( buzzer的复数形式 ); 蜂音器（的声音）; 发嗡嗡声的东西或人; 汽笛
-buzzes	10	bʌz	vt. 使嗡嗡叫；暗中散布	vi. 作嗡嗡声；东奔西忙	n. 嗡嗡声	n. (Buzz)人名；(英)巴兹
+buzzers	6	'bʌzəz	n. <口>门铃( buzzer的复数形式 ); 蜂音器（的声音）; 发嗡嗡声的东西或人; 汽笛
+buzzes	5	bʌz	vt. 使嗡嗡叫；暗中散布	vi. 作嗡嗡声；东奔西忙	n. 嗡嗡声	n. (Buzz)人名；(英)巴兹
 buzzing	6		a. 嗡嗡响的, 营营响的	[电] 发蜂音
 buzzo	10	'bʌzәu	一种意大利渔帆船
 buzzsaw	9	bʌzɪ'zɔ:	n. 圆锯
 buzzword	7	'bʌzwә:d	n. 流行词
-buzzwords	10	'bʌzwɜ:dz	n. （报刊等的）时髦术语, 流行行话( buzzword的复数形式 )
+buzzwords	7	'bʌzwɜ:dz	n. （报刊等的）时髦术语, 流行行话( buzzword的复数形式 )
 buzzy	9	'bʌzi	n. 伸缩式风钻
 ]=])
 B("bv", [=[
@@ -12663,14 +12663,14 @@ by agreement	1		依约,根据协议
 by air	1		乘飞机
 by airplane	3		adv. 搭飞机
 by all appearance	2		显然
-by all means	2		尽一切办法, 一定
+by all means	1		尽一切办法, 一定
 by all odds	3	bai ɔ:l ɔdz	毫无疑问地：在每个可能的方法上, 毫无疑问地
 by analogy	4		用类推的方法
 by and by	1		不久以后
 by and large	1		大体上, 基本上
 by anticipation	4		预先,事先
 by any chance	1		万一
-by any means	2		无论如何
+by any means	1		无论如何
 by any possibility	2		以任何可能的方法
 by appointment	2		按照约定
 by authority of	1		奉…之命,经…批准
@@ -12728,7 +12728,7 @@ by mail	3		邮寄,通过邮递
 by main force	1		竭尽全力地,全力以赴地
 by main strength	2		靠全身力气
 by marriage	2	bai ˈmæridʒ	与婚姻有关的
-by means of	2		依靠
+by means of	1		依靠
 by measure	1		按大小,按容量,按尺寸
 by memory	1		通过记忆
 by merit	3		根据功绩
@@ -12743,7 +12743,7 @@ by nature	1		天生地
 by necessity	3		必然地, 不可避免地
 by night	1		在夜里
 by no accident	2		决非偶然
-by no means	2		决不
+by no means	1		决不
 by now	1		到目前为止
 by occasion of	2		因为,由于
 by occupation	3		职业是…
@@ -12825,7 +12825,7 @@ by-line	10	'bailain	n. 副业, 铁路支线	[经] 铁路支线
 by-lines	10	'bai,lain	n. 副业；铁路支线；作者署名
 by-passed	10	'baɪpɑ:sd	加分路的
 by-product	7	'baiprɔdʌkt	n. 副产品, 额外收获, 意外收获	[计] 副产品
-by-products	10	'baɪpr'ɒdʌkts	n. 副产品( by-product的复数形式 ); 意外结果, 副作用
+by-products	7	'baɪpr'ɒdʌkts	n. 副产品( by-product的复数形式 ); 意外结果, 副作用
 by-road	10	'baɪr'əʊd	n. 副道; 旁道; 僻路
 by-stander	10	'baɪstændə	n. 旁观者；看热闹的人
 by-word	10	'baɪwɜːd	n. 谚语, 俗语；格言；笑柄
@@ -12842,7 +12842,7 @@ byelorussia	8	,bjelә'rʌʃә	n. 白俄罗斯
 byelorussian	9	,bjeləu'rʌʃən	n. 白俄罗斯语；白俄罗斯人	a. 白俄罗斯的；白俄罗斯人的；白俄罗斯语的
 byers	9		（人名）拜尔斯
 bygone	7	'baigɒn	n. 过去的事, 往事	a. 过去的
-bygones	10	ˈbaɪgɒnz	n. 过去的（不愉快的）事( bygone的复数形式 )
+bygones	7	ˈbaɪgɒnz	n. 过去的（不愉快的）事( bygone的复数形式 )
 byland	10	'baɪlənd	n. 半岛
 bylaw	7	'bailɔ:	n. 附则, 细则
 byline	7		n. 副业, 署名报道
@@ -12852,15 +12852,15 @@ byname	10	'baineim	n. 别名, 姓, 绰号
 byng	9		n. (Byng)人名；(英)宾
 byobu	10	'bjәjbu:	<日>n.[用作单或复](折叠式彩色)屏风(通常有6扇屏板)
 bypass	5	'baipɑ:s	n. 旁路	vt. 省略, 绕过, 忽视, 回避
-bypassed	10	ˈbaipɑ:st	v. 绕过, 避开( bypass的过去式和过去分词 ); 不顾
-bypasses	10	ˈbaipɑ:siz	n. 旁道( bypass的复数形式 ); （给心脏接旁通管的）分流术; 搭桥术	v. 绕过, 避开( bypass的第三人称单数 ); 不顾
+bypassed	5	ˈbaipɑ:st	v. 绕过, 避开( bypass的过去式和过去分词 ); 不顾
+bypasses	5	ˈbaipɑ:siz	n. 旁道( bypass的复数形式 ); （给心脏接旁通管的）分流术; 搭桥术	v. 绕过, 避开( bypass的第三人称单数 ); 不顾
 bypast	10	'baipɑ:st	a. 过去的
 bypath	10	'baipɑ:θ	n. 小路, 侧道
 bypaths	10	ˈbaɪˌpæθs	n. 小路, 私道( bypath的名词复数 )
 byplay	10	'baiplei	n. 附属行为, (戏剧中的)穿插动作
 byplot	10	ˊbaiplɒt	n. 旁节
 byproduct	9	'bai.prɒdækt	n. 副产品
-byproducts	10	'baɪ,prɒdʌkt	n. 副产品
+byproducts	9	'baɪ,prɒdʌkt	n. 副产品
 byrd	7	bә:d	n. 伯德（姓氏）
 byre	8	'baiә	n. 牛栏
 byrne	5		n. 伯恩（姓氏）
@@ -12876,16 +12876,16 @@ byssinosis	10	,bisi'nәusis	n. 绵纤维吸入性肺炎
 byssolite	10	'bɪsɒlaɪt	绿石棉
 byssus	10	'bisәs	n. 古代的亚麻布, (贝类的)足丝
 bystander	6	'baistændә(r)	n. 旁观者, 目击者	[法] 候补陪审员, 旁观者
-bystanders	10	'baɪstændəz	n. 看热闹的人, 旁观者; 旁观者, 局外人, 看热闹的人( bystander的复数形式 )
+bystanders	6	'baɪstændəz	n. 看热闹的人, 旁观者; 旁观者, 局外人, 看热闹的人( bystander的复数形式 )
 bystreet	10	'baistri:t	n. 横街, 胡同
 byt	10	'bɪt	abbr. bright young things 年轻人用品（英国较年轻者的用品）
 byte	5	bait	n. 字节, 位组	[计] 字节
 bywalk	10	'baiwɒ:k	n. 僻径
 byway	7	'baiwei	n. 旁道, 偏僻小路
-byways	10	ˈbaɪˌweɪz	n. 旁道( byway的复数形式 ); 间道; 偏僻小路; （研究、学问等的）次要（或冷僻）的领域
+byways	7	ˈbaɪˌweɪz	n. 旁道( byway的复数形式 ); 间道; 偏僻小路; （研究、学问等的）次要（或冷僻）的领域
 bywoner	10	'bai,vәjnә(r)	n. <南非>佃农
 byword	8	'baiwә:d	n. 谚语, 俗话, 笑柄
-bywords	10	ˈbaiwə:dz	n. 格言( byword的复数形式 ); 谚语; 笑柄; 代名词
+bywords	8	ˈbaiwə:dz	n. 格言( byword的复数形式 ); 谚语; 笑柄; 代名词
 bywork	10	'baiw\\\\:k	n. 业余工作
 byzant	10	'bɪzənt	银币饰
 byzantine	5	bi'zæntain	a. 拜占庭帝国的, 拜占庭式的

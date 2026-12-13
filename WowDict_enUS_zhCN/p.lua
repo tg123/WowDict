@@ -37,9 +37,9 @@ pace off	3		步测,用步子量出
 pace out	3		用步子测
 pace-setter	10	'peɪsi:s'etər	n. 带头人, 领跑者, 先导
 pace-setting	10	'peis,setiŋ	adj. 定速度的；带头的
-paced	10	peist	a. 节奏均匀的
+paced	3	peist	a. 节奏均匀的
 pacemaker	7	'peis.meikә	n. 带步人, 标兵, 起搏器	[医] 起搏点, 起搏器
-pacemakers	10	'peɪsmeɪkəz	n. 领跑者( pacemaker的复数形式 ); 带头人; 标兵; 起搏器
+pacemakers	7	'peɪsmeɪkəz	n. 领跑者( pacemaker的复数形式 ); 带头人; 标兵; 起搏器
 pacemaking	10	'peis.meikiŋ	n. 定步速, 当标兵, 起搏
 paceman	8		= fast bowler
 pacer	9	'peisә	[电] 步测器
@@ -66,7 +66,7 @@ pachydermatosis	10	pækidә:mә'tәusis	皮肥厚病
 pachydermatous	10	.pæki'dә:mәtәs	a. 厚皮类动物的, 迟钝的, 脸皮厚的	[医] 厚皮的
 pachydermia	10	pæki'dә:miә	(=pachyderma)皮肤厚, 厚皮
 pachydermoid	10	,pæki'də:mɔid	a. =pachydermal
-pachyderms	10	ˈpækɪˌdɜ:mz	n. 大的厚皮动物（如象和犀牛）( pachyderm的复数形式 ); <喻>厚脸皮的人; 麻木不仁的人; 迟钝的人
+pachyderms	8	ˈpækɪˌdɜ:mz	n. 大的厚皮动物（如象和犀牛）( pachyderm的复数形式 ); <喻>厚脸皮的人; 麻木不仁的人; 迟钝的人
 pachyemia	10	pæki'i:miә	血液浓缩
 pachyglossal	10	pæki'^lɔsәl	[医、动]厚舌的
 pachyglossia	10	pæki'^lɔsiә	[医、动]厚舌
@@ -107,17 +107,17 @@ pacificator	10	pә'sifikeitә	n. 仲裁者, 调解人	[法] 调解人, 平定者
 pacificatory	10	pә'sifikәtәri	a. 和解性的, 调停的, 和平性的
 pacificism	10	pәsi'fisizәm	n. 和平主义, 反战言论
 pacificist	10	pә'sifisist	n. 和平主义者, 反战主义者
-pacified	10	ˈpæsəˌfaɪd	v. 使（某人）安静( pacify的过去式和过去分词 ); 息怒; 抚慰; 在（有战争的地区、国家等）实现和平
+pacified	7	ˈpæsəˌfaɪd	v. 使（某人）安静( pacify的过去式和过去分词 ); 息怒; 抚慰; 在（有战争的地区、国家等）实现和平
 pacifier	7	'pæsifaiә	n. 慰抚者, 调解人, 橡皮奶头, 镇静剂
-pacifiers	10	ˈpæsəˌfaɪəz	n. <美>橡皮奶头( pacifier的复数形式 ); 安抚奶嘴; 镇静剂; 镇静物
-pacifies	10	ˈpæsəˌfaɪz	v. 使（某人）安静( pacify的第三人称单数 ); 息怒; 抚慰; 在（有战争的地区、国家等）实现和平
+pacifiers	7	ˈpæsəˌfaɪəz	n. <美>橡皮奶头( pacifier的复数形式 ); 安抚奶嘴; 镇静剂; 镇静物
+pacifies	7	ˈpæsəˌfaɪz	v. 使（某人）安静( pacify的第三人称单数 ); 息怒; 抚慰; 在（有战争的地区、国家等）实现和平
 pacifism	7	'pæsifizm	n. 和平主义, 反战论, 不抵抗主义	[法] 和平主义, 非战主义, 不抵抗主义者
 pacifist	6	'pæsifist	n. 和平主义者, 反战论者, 不抵抗主义者
 pacifistic	9	.pæsi'fistik	a. 和平主义的
-pacifists	10	ˈpæsɪfɪsts	n. 和平主义者, 反战主义者( pacifist的复数形式 )
+pacifists	6	ˈpæsɪfɪsts	n. 和平主义者, 反战主义者( pacifist的复数形式 )
 pacify	7	'pæsifai	vt. 使平静, 安慰, 绥靖, 使服从
-pacifying	10	ˈpæsəˌfaɪŋ	v. 使（某人）安静( pacify的现在分词 ); 息怒; 抚慰; 在（有战争的地区、国家等）实现和平
-pacing	9		[计] 调步, 匀速
+pacifying	7	ˈpæsəˌfaɪŋ	v. 使（某人）安静( pacify的现在分词 ); 息怒; 抚慰; 在（有战争的地区、国家等）实现和平
+pacing	3		[计] 调步, 匀速
 pacinitis	10	pæsi'naitis	环层小体炎
 pacino	9		n. (Pacino)人名；(西)帕西诺；(意)帕奇诺
 pack	3	pæk	n. 包裹, 一伙, 一副, 背包, 包装	vt. 包装, 捆扎, 塞满, 压紧, 挑选	vi. 包装货物, 挤, 群集, 被包装	[计] 压缩
@@ -144,18 +144,18 @@ package holiday	2	ˈpækidʒ ˈhɔlədi	n. （旅行社安排一切的）一揽�
 package plan	2		一揽子计划
 package store	2	ˈpækidʒ stɔ:	n. 酒类零售店
 package tour	2		由旅行社代办全部事宜的观光旅行
-packaged	6		a. 包装过的
+packaged	2		a. 包装过的
 packager	8		[化] 打包机; 包装机
 packaging	4	'pækidʒiŋ	n. 包装, 包装业, 包装术	[计] 组装; 封装
 packaging label	4		包装标签
 packard	8		n. 帕卡德（姓氏）
 packboard	10	'pækbɔ:d	n. (有硬框和背带的)帆布背包
-packed	5		a. 充满...的, 满座的, 挤得满满的, 压坚实的, 塞满了...的, 挤满了人的, 拥挤的	[计] 压缩的, 装配的
-packed cell volume	5	pækt sel ˈvɔlju:m	红细胞压积，红细胞压容机
-packed lunch	5	pækt lʌntʃ	n. 盒装午餐
-packed out	5	pækt aut	完全挤满了人的（房间等）
+packed	3		a. 充满...的, 满座的, 挤得满满的, 压坚实的, 塞满了...的, 挤满了人的, 拥挤的	[计] 压缩的, 装配的
+packed cell volume	3	pækt sel ˈvɔlju:m	红细胞压积，红细胞压容机
+packed lunch	3	pækt lʌntʃ	n. 盒装午餐
+packed out	3	pækt aut	完全挤满了人的（房间等）
 packer	7	'pækә	n. 包装工人, 罐头食品工人, 打包机, 搬家工人, 批发商, 罐头食品厂经理	[化] 包装机; 打包机
-packers	10	ˈpækəz	n. 包装工人, 包装公司, 包装机( packer的复数形式 )
+packers	7	ˈpækəz	n. 包装工人, 包装公司, 包装机( packer的复数形式 )
 packery	10	'pækәri	n. 罐头工厂,食品加工厂,屠宰加工厂
 packet	3	'pækit	n. 小包, 一批信件, 大量, 信息包	vt. 打包, 装进小包	[计] 分组, 分组报文, 数据分组
 packet boat	3	ˈpækit bəut	定期客船，班轮
@@ -167,7 +167,7 @@ packeting	10	'pækɪt	n. 数据包, 信息包；小包, 小捆	vt. 包装, 打�
 packfong	10	pæk'fɒŋ	锌白铜
 packham	9		n. (Packham)人名；(英)帕卡姆
 packhorse	9	'pækhɒ:s	n. 驮马
-packing	5	'pækiŋ	n. 包装, 填垫材料, 封函, 行李	[化] 填充物; 填料; 填充; 装柱; 装色谱柱; 垫革; 紧束; 敛集; 堆积
+packing	3	'pækiŋ	n. 包装, 填垫材料, 封函, 行李	[化] 填充物; 填料; 填充; 装柱; 装色谱柱; 垫革; 紧束; 敛集; 堆积
 packing-case	10	ˈpækɪŋ keis	n. 包装箱
 packing-house	10	ˈpækɪŋ haus	牲畜屠宰厂
 packinghouse	9	'pækiŋhajs	n. 牲畜屠宰加工厂, 食品加工厂
@@ -184,15 +184,15 @@ paclitaxel	10	ˌpæklɪ'tæksəl	特素
 pact	4	pækt	n. 契约, 协定, 条约	[化] 合同
 paction	10	'pækʃәn	n. 短期的国际协定	[法] 契约, 合约, 公约
 pactolian	10	pæk'təʊlɪən	a. (小亚细亚古国)帕克托鲁斯的；= golden
-pacts	10	pækts	n. 条约( pact的复数形式 ); 协定; 公约
+pacts	4	pækts	n. 条约( pact的复数形式 ); 协定; 公约
 pacy	9	'peɪsɪ	a. （尤指运动员）动作迅速的, 快速的; （故事或电影）节奏快的, 一环紧似一环的
 pad	3	pæd	n. 填补, 衬垫, 印色盒, 路	vt. 填补, 走, 夸大	vi. 步行	[计] 焊接点; 包装配/拆卸
 pad it	3		走, 拖着脚步走
 pad out	3		添凑,硬塞,穿插
 padauk	10	pә 'dauk	紫檀木(产于亚洲和非洲)
-padded	5		a. 有装填垫料的；脚底有厚肉的
-paddies	10	'pædɪz	n. 稻( paddy的名词复数 ); 谷; <俚>爱尔兰人; 警察
-padding	6	'pædiŋ	n. 垫充, 垫塞, 填料, 废话, 虚报的费用	[计] 填充; 装填
+padded	3		a. 有装填垫料的；脚底有厚肉的
+paddies	4	'pædɪz	n. 稻( paddy的名词复数 ); 谷; <俚>爱尔兰人; 警察
+padding	3	'pædiŋ	n. 垫充, 垫塞, 填料, 废话, 虚报的费用	[计] 填充; 装填
 paddington	6	'pædiŋtәn	帕丁顿
 paddle	5	'pædl	n. 桨, 划桨, 明轮翼	vi. 划桨, 戏水, 涉水	vt. 用桨划, 划船运送, 搅, 拌
 paddle-box	10	'pædlb'ɒks	明轮壳
@@ -200,16 +200,16 @@ paddle-wheel	10	'pædlw'i:l	n. （明轮轮船的）明轮, 蹼轮
 paddleball	10	'pædlbɔ:l	n. <美>[体]板手球运动
 paddleboard	10	'pædlbɔ:d	n. 桨叶式冲浪板(亦可用于救生)
 paddleboat	10	'pædl,bəʊt	n. 明轮船（等于paddle steamer）
-paddled	10	ˈpædld	v. 涉水( paddle的过去式和过去分词 ); 趟水; 用桨划船; 用戒尺打（孩子）
+paddled	5	ˈpædld	v. 涉水( paddle的过去式和过去分词 ); 趟水; 用桨划船; 用戒尺打（孩子）
 paddlefish	9	'pædlfiʃ	n. [鱼]匙吻鲟,白鲟
 paddlefoot	10	'pædlfut	[美俚]步兵, 空军地勤人员
 paddler	7	'pædlɚ	涉水者, 涉泥浆者; 明轮船; 划桨者
-paddles	10	ˈpædlz	n. 划船( paddle的名词复数 ); 桨状物; （机具的）桨状部份	v. 涉水( paddle的第三人称单数 ); 趟水; 用桨划船; 用戒尺打（孩子）
+paddles	5	ˈpædlz	n. 划船( paddle的名词复数 ); 桨状物; （机具的）桨状部份	v. 涉水( paddle的第三人称单数 ); 趟水; 用桨划船; 用戒尺打（孩子）
 paddlewheel	9		n. 桨轮；明轮
 paddlewheeler	10	'pædl,hwi:lә(r)	n. 明轮(轮)船,用桨轮推进的船
-paddling	8		[机] 搅动
+paddling	5		[机] 搅动
 paddock	6	'pædәk	n. 围场
-paddocks	10	ˈpædəks	n. （放牧或驯马的）小围场( paddock的复数形式 ); （准备参赛的马或车的）检阅场
+paddocks	6	ˈpædəks	n. （放牧或驯马的）小围场( paddock的复数形式 ); （准备参赛的马或车的）检阅场
 paddy	4	'pædi	n. 稻, 谷, 爱尔兰人, 警察	[法] 警察
 paddy field	4	ˈpædi fi:ld	稻田
 paddy wagon	4		警车,囚车
@@ -219,13 +219,13 @@ paddywack	10	'pædiwæk	n. <口>=paddywhack
 paddywhack	10	'pædihwæk	n. 爱尔兰人, 笞打, 用巴掌打, 生气, 激怒
 padishah	10	'pɑ:diʃɑ:	n. 国王, 君主
 padlock	7	'pædlɒk	n. 挂锁, 关闭, 禁止进入
-padlocked	9	'pædlɒkt	v. （用挂锁）锁上( padlock的过去式和过去分词 )
-padlocking	10	ˈpædˌlɔkɪŋ	v. （用挂锁）锁上( padlock的现在分词 )
-padlocks	10	ˈpædˌlɔks	n. 挂锁, 扣锁( padlock的名词复数 )	v. （用挂锁）锁上( padlock的第三人称单数 )
+padlocked	7	'pædlɒkt	v. （用挂锁）锁上( padlock的过去式和过去分词 )
+padlocking	7	ˈpædˌlɔkɪŋ	v. （用挂锁）锁上( padlock的现在分词 )
+padlocks	7	ˈpædˌlɔks	n. 挂锁, 扣锁( padlock的名词复数 )	v. （用挂锁）锁上( padlock的第三人称单数 )
 padnag	10	'pædnæ^	n. 款步而行的马
 padraig	9		n. (Padraig)人名；(英)帕德里克(男子教名 Patrick 在爱尔兰的变体)
 padre	7	'pɑ:dri	n. 神父, 随军牧师
-padres	10	ˈpɑ:driz	n. 教士, <俚>随军牧师( padre的复数形式 )
+padres	7	ˈpɑ:driz	n. 教士, <俚>随军牧师( padre的复数形式 )
 padrone	10	pә'drәuni	n. 主人, 旅馆老板, <美俚> 船主, 包工头
 padrones	10	pəˈdrəuniz	n. 主人( padrone的名词复数 ); 旅馆老板; <美俚>船主; 包工头
 padroni	10	pæd'rəʊnɪ	n. 主人( padrone的名词复数 ); 旅馆老板; <美俚>船主; 包工头
@@ -233,7 +233,7 @@ padua	8	'pædjjә,-dʒjә	帕多瓦[意大利东北部城市]
 paduasoy	10	'pædjʊəsɔɪ	n. 绫纹丝织物, 绫纹丝衣服
 paducahs	10	pə'dju:kə	帕迪尤卡(美国肯塔基州西部城市, 在田纳西河与俄亥俄河汇合处)
 paean	8	'pi:әn	n. 凯歌, 欢乐歌, 赞美歌
-paeans	10	ˈpi:ənz	n. 赞歌, 凯歌( paean的复数形式 )
+paeans	8	ˈpi:ənz	n. 赞歌, 凯歌( paean的复数形式 )	n. 凯歌, 欢乐歌, 赞美歌
 paecilomycerol	10	pi:silә'maisәrɔl	拟青霉菌素
 paedagogic	10	,pi:dә'^ɔdʒik,,pe-	a. 教师的, 教育学的, 教授法的
 paedagogue	10	'pi:dә^ɔ^,'pe-	n. 教师, 卖弄学问者
@@ -241,8 +241,8 @@ paederast	10	'pedəræst	n. 鸡奸者
 paedeutics	10	pi:'du:tiks	n. 儿童教育学
 paediatric	7	.pi:di'ætrik	a. 儿科的
 paediatrician	7	.pi:diә'triʃәn	n. 儿科医师
-paediatricians	10	ˌpi:diəˈtriʃənz	n. 儿科医师( paediatrician的复数形式 )
-paediatrics	9	,pi:di'ætriks	n. 儿科学, 小儿科, 儿科
+paediatricians	7	ˌpi:diəˈtriʃənz	n. 儿科医师( paediatrician的复数形式 )
+paediatrics	7	,pi:di'ætriks	n. 儿科学, 小儿科, 儿科
 paediatrist	10	,pi:di'ætrist	n. 儿科医师,儿科学家
 paedobaptism	10	,pi:dәu'bæptizәm	n. [基督教]幼儿洗礼
 paedobaptist	10	,pi:dәu'bæptist	n. [基督教]主张幼儿洗礼者
@@ -271,7 +271,7 @@ paganism	8	'peigәnizm	n. 异教徒, 异教信仰, 偶像崇拜
 paganize	10	'peigәnaiz	v. (使)异教化, 使成为享乐主义者
 paganized	10	'peɪ'ɡənaɪz	vt. 异教化	vi. 成为异教徒
 paganizing	10	'peɪ'ɡənaɪz	vt. 异教化	vi. 成为异教徒
-pagans	10	ˈpeɪgənz	n. 异教徒, 非基督教徒( pagan的复数形式 )
+pagans	5	ˈpeɪgənz	n. 异教徒, 非基督教徒( pagan的复数形式 )
 page	1	peidʒ	n. 页, 记录, 事件, 专栏, 男侍	vt. 标明...的页数, 翻...的书页, 分页排版, 呼叫, 侍候	vi. 翻书页, 侍侯	[计] 页; 页面
 page boy	1		听差的男孩
 page proof	3	peidʒ pru:f	拼好版的打样
@@ -281,15 +281,15 @@ page-turner	10	peidʒ ˈtə:nə	n. 引人入胜的著作
 pageant	5	'pædʒәnt	n. 盛会, 游行, 虚饰, 露天表演
 pageanter	10	'pædʒ(ə)nt	n. 华丽壮观的场面，壮丽的游行队伍；可在场面壮观、色彩丰富等方面相比拟的东西
 pageantry	7	'pædʒәntri	n. 壮观, 华丽, 虚饰, 露天历史剧
-pageants	10	ˈpædʒənts	n. 盛装的游行( pageant的复数形式 ); 穿古代服装的游行; 再现历史场景的娱乐活动; 盛会
+pageants	5	ˈpædʒənts	n. 盛装的游行( pageant的复数形式 ); 穿古代服装的游行; 再现历史场景的娱乐活动; 盛会
 pageboy	8	'peidʒbɒi	n. 小听差
-pageboys	10	ˈpeɪdʒˌbɔɪz	n. 头发内卷, 小听差( pageboy的复数形式 )
+pageboys	8	ˈpeɪdʒˌbɔɪz	n. 头发内卷, 小听差( pageboy的复数形式 )
 pagehood	10	'peidʒhud	n. 听差的身分
 pagemaker	8		n. 专业排版软件
 pager	6	'peidʒә(r)	[计] 页调度程序
 pagerank	10	peidʒ'ræŋk	搜索引擎使用的一种网页重要性评估方式，PageRank的值决定了网页在搜索结果中的排名
-pagers	10	ˈpeɪdʒəz	n. 寻呼机( pager的复数形式 )
-pages	8		n. 页数；青年侍从（page的复数）
+pagers	6	ˈpeɪdʒəz	n. 寻呼机( pager的复数形式 )	[计] 页调度程序
+pages	1		n. 页数；青年侍从（page的复数）	n. 页, 记录, 事件, 专栏, 男侍	vt. 标明...的页数, 翻...的书页, 分页排版, 呼叫, 侍候	vi. 翻书页, 侍侯
 pagesize	10	peidʒsaiz	页尺寸
 paget	9		n. 佩吉特（英国病理学家）
 pagetoid	10	'peidʒtɔid	变形性骨炎样的, 佩吉特氏病样的
@@ -303,7 +303,7 @@ pagination	9	.pædʒi'neiʃәn	n. 标记页数, 分页	[计] 分页
 paging	7	'peidʒiŋ	[计] 页式调度
 pagod	10	'pæɡəd	n. 偶像; 神
 pagoda	7	pә'gәudә	n. 宝塔
-pagodas	10	pə'ɡəʊdəz	n. 塔, 宝塔( pagoda的复数形式 )
+pagodas	7	pə'ɡəʊdəz	n. 塔, 宝塔( pagoda的复数形式 )	n. 宝塔
 pagodite	10	pә'^әudait	宝塔石(一种软质石料, 中国用于雕刻宝塔、偶像等)
 pah	9	pɑ:	interj. (表示轻蔑、憎恶或不快)呸, (表示轻蔑、憎恶或不快)哼	[医] 对氨基马尿酸
 pahl	8		n. (Pahl)人名；(英、德、西、瑞典)帕尔
@@ -312,8 +312,8 @@ pahpoon	10	pɑ:'pu:n	闪光棉布
 pahutan	10	pә'hu:tɑ:n	菲律宾芒果
 pai	9		abbr. 个人事故保险（Personal Accident Insurance）
 paice	9		n. (Paice)人名；(英)佩斯
-paid	4	peid	a. 受雇的, 付清的	pay的过去式和过去分词
-paid vacation	4		带薪休假
+paid	1	peid	a. 受雇的, 付清的	pay的过去式和过去分词
+paid vacation	3		带薪休假
 paid-in	10	'peid'in	a. 已缴会费的
 paid-up	7		a. 已付清的	[法] 已付清的, 已付足的
 paidology	10	pei'dɔlәdʒi	n. <罕>=pedology
@@ -327,19 +327,19 @@ paillasse	10	.pæli'æs	n. 草铺, 草褥
 paillasson	10	,paiә'sɔ:ŋ	编草
 paillette	10	pæl'jet	n. 珠片, 闪光饰品
 pailoo	10	'pai'lәu	(=pailou)牌楼
-pails	10	peɪlz	n. 桶, 提桶( pail的复数形式 ); 一桶的量
+pails	6	peɪlz	n. 桶, 提桶( pail的复数形式 ); 一桶的量
 pain	1	pein	n. 痛苦, 疼痛, 辛苦	vt. 使痛苦, 痛苦	vi. 作痛, 疼
 pain barrier	3	pein ˈbæriə	n. （运动员的）伤痛, 伤病
 pain sensation	3	pein senˈseiʃən	痛觉
 pain-free	10	peinfri:	a. 无痛的
 pain-relieving	10	'peɪnrɪl'i:vɪŋ	n. 止痛剂
 paine	7		n. 佩因（姓氏, 也译作潘恩、佩恩）
-pained	6	peind	a. 痛的, 苦恼的, 伤感情的, 表示怨恨的
+pained	1	peind	a. 痛的, 苦恼的, 伤感情的, 表示怨恨的
 painful	3	'peinful	a. 痛苦的, 困难的, 令人烦恼的	[医] 疼痛的
 painfully	5	'peinfuli	adv. 痛苦地, 苦恼地, 费力地
 painfulness	10	'peinfulnis	n. 痛, 痛苦, 可怜
 painkiller	6	'pein,kilә(r)	n. 解痛药, 止痛片, 止痛药
-painkillers	10	ˈpeɪnˌkɪləz	n. 止痛药( painkiller的复数形式 )
+painkillers	6	ˈpeɪnˌkɪləz	n. 止痛药( painkiller的复数形式 )
 painless	6	'peinlis	a. 无痛的, 不痛的	[医] 无痛的
 painlessly	7		adv. 无痛苦地, 不费力地
 painstaker	10	'peinz,teikә(r)	n. <废>勤恳的人,刻苦的人
@@ -362,14 +362,14 @@ paintable	10	'peɪntəbl	适于绘画的
 paintball	8	'peintbɔ:l	n. 彩弹球；漆弹游戏
 paintbox	10	'peintbɒks	n. 绘具箱, 颜料盒
 paintbrush	7	'peintbrʌʃ	n. 画笔, 漆刷	[计] 画笔
-paintbrushes	10	ˈpeɪntˌbrʌʃiz	n. 漆刷, 画刷, 画笔( paintbrush的复数形式 )
-painted	4	'peintid	a. 描画的, 着色的, 刷上油漆的, 涂脂抹粉的, 矫揉造作的
-painted desert	4		彩色沙漠；佩恩蒂德沙漠（美国亚利桑那州中北部的沙漠）
-painted lady	4	ˈpeintid ˈleidi	n. 苎胥（蝴蝶的一种）
+paintbrushes	7	ˈpeɪntˌbrʌʃiz	n. 漆刷, 画刷, 画笔( paintbrush的复数形式 )
+painted	2	'peintid	a. 描画的, 着色的, 刷上油漆的, 涂脂抹粉的, 矫揉造作的
+painted desert	3		彩色沙漠；佩恩蒂德沙漠（美国亚利桑那州中北部的沙漠）
+painted lady	2	ˈpeintid ˈleidi	n. 苎胥（蝴蝶的一种）
 painted turtle	4		彩色龟; 锦龟
 painter	3	'peintә	n. 画家, 油漆匠	[机] 油漆匠, 喷漆匠
 painterly	7	'peintәli	a. 画家的, 绘画的, 强调色彩的
-painters	10	'peɪntəz	n. 画家( painter的复数形式 ); 油漆匠; （系船的）缆绳
+painters	3	'peɪntəz	n. 画家( painter的复数形式 ); 油漆匠; （系船的）缆绳
 painting	2	'peintiŋ	n. 画, 绘画, 油漆	[化] 涂漆
 paintless	9	'peɪntlɪs	a. 无油漆的
 paintpot	10	'peɪntpɒt	地穴
@@ -385,11 +385,11 @@ pair-bonded	10	pεə'bɔnd	n. (长期的)对偶结合；一夫一妻的结合；
 pair-horse	10	'peәhɔ:s	a. 双马的
 pair-oar	10	'peәrɔ:	n. 双桨艇
 pairage	10	'peәridʒ	n. (制作或售出的)以双计算的鞋子数量
-paired	7		a. 成对的；配对的
+paired	2		a. 成对的；配对的
 pairer	10	peə	n. 一对；一双；一副；(成对物的、由两个对等部分组成的)一把(如剪刀)；一条(如裤子)	vt. 使成对； 把(人或物)组成对：；使成配偶；使交配；联袂成双：	vi. 成对, 配对：；结婚, 成配偶：
-pairing	6	'peәriŋ	[计] 配对, 成对
+pairing	2	'peәriŋ	[计] 配对, 成对
 pairity	10	'peәriti	奇偶性
-pairs	10	pεәz	n. 夫妇；一副（pair的复数）
+pairs	2	pεәz	n. 夫妇；一副（pair的复数）	n. 一双, 一对, 一副	v. (使)成对
 pairwise	9	peər'waɪz	成对[双]地, 两个两个地
 paisa	10	'paisæ	派萨(印度、巴基斯坦、卡塔尔、马斯喀特和阿曼的货币单位, 等于百分之一卢比)
 paisal	10	'paisәl	[印尼]一种独木舟
@@ -418,7 +418,7 @@ palace car	2	ˈpælis kɑ:	n. 豪华的特别车厢
 palace coup	3	ˈpælis ku:	n. 宫廷政变
 palace revolution	2		宫廷政变
 palaceous	10	pә'leisiәs	膜片状的
-palaces	10	'pælɪsɪz	n. 宫, 宫殿( palace的复数形式 )
+palaces	2	'pælɪsɪz	n. 宫, 宫殿( palace的复数形式 )	n. 宫, 宫殿, 华丽大厦
 palacheite	10	'pælәkiait	赤铁矾
 palacio	9		n. (Palacio)人名；(法)帕拉西奥
 paladin	8	'pælәdin	n. 骑士, 武士, 卫道者
@@ -468,7 +468,7 @@ palatal	8	'pælәtәl	n. 上腭音	[医] 腭的
 palatalization	10	.pælәtәlai'zeiʃәn	n. 腭音化
 palatalize	10	'pælәtәlaiz	vt. 使腭音化
 palate	6	'pælit	n. 腭, 味觉, 趣味, 爱好	[医] 腭
-palates	10	'pæləts	n. <解>腭( palate的复数形式 ); 味觉, 品味的能力
+palates	6	'pæləts	n. <解>腭( palate的复数形式 ); 味觉, 品味的能力
 palatial	7	pә'leiʃәl	a. 宫殿似的, 宏伟的, 堂皇的, 庄严的
 palatinate	9	pә'lætinәt,-neit	n. palatine的职位,领地, 巴列丁奈特之居民
 palatine	7	'pælәtain	a. 巴拉汀伯爵的, 在领地内行使王权的, 腭的, 宏伟的, 壮丽的	n. 巴拉汀伯爵, 宫廷官吏, 毛皮围巾
@@ -483,13 +483,13 @@ palatschinken	10	,pɑ:lә'tʃiŋkәn	果酱馅薄煎饼
 palatum	10	'pælәtәm	腭
 palau	9	pɑ:'laj	帕劳群岛[西太平洋](即帛琉群岛)
 palaver	9	pә'lɑ:vә	n. 谈判, 交涉, 洽商, 废话, 奉承	vi. 唠叨, 拍马屁, 交涉, 用花言巧语骗人	vt. 笼络, 哄骗
-palavered	10	pəˈlævəd	v. <口>废话, 空话( palaver的过去式和过去分词 )
-palavering	10	pəˈlævərɪŋ	v. <口>废话, 空话( palaver的现在分词 )
-palavers	10	pəˈlævəz	n. <口>废话, 空话( palaver的名词复数 )	v. <口>废话, 空话( palaver的第三人称单数 )
+palavered	9	pəˈlævəd	v. <口>废话, 空话( palaver的过去式和过去分词 )
+palavering	9	pəˈlævərɪŋ	v. <口>废话, 空话( palaver的现在分词 )
+palavers	9	pəˈlævəz	n. <口>废话, 空话( palaver的名词复数 )	v. <口>废话, 空话( palaver的第三人称单数 )
 palay	10	'pælai	稻
 palayan	10	pә'leiәn	菲律宾栎[橡]
 palazzo	7	pɑ:'lɑ:tsәu	[意]豪华的宫殿, 邸宅
-palazzos	10	pɑ:'lɑ:tsәuz	[复]n.=palazzo pants
+palazzos	7	pɑ:'lɑ:tsәuz	[复]n.=palazzo pants
 pale	3	peil	n. 栅栏, 界线, 范围	a. 苍白的, 暗淡的, 无力的	vi. 变苍白, 变暗, 失色	vt. 使变苍白, 使失色, 用栅栏围
 pale ale	4	peil eɪl	n. 麦酒（一种浅颜色的啤酒）
 pale blue	3	peil blu:	鸭蛋青, 淡蓝色, 粉青; 品月
@@ -499,7 +499,7 @@ pale-yellow	10	'peɪlj'eləʊ	浅黄色
 paleace	10	'pæli:s	稃状的
 paleaceous	10	pæ'li:ʃəs	草血竭
 paleae	10	'peilii:	n. （禾本科的）内稃, （菊科的）托苞( palea的名词复数 )
-paled	10	peild	围栅的
+paled	3	peild	围栅的
 paleethnology	10	pælieθ'nɔlәdʒi	n. 古人种学
 paleface	10	'peilfeis	n. (贬)白人, 白脸小丑
 paleichthyology	10	,pæliikθi'ɔlәdʒi	n. 古鱼类学
@@ -558,7 +558,7 @@ paleozoic	9	.pæliәu'zәuik	a. 古生代的	n. 古生代
 paleozoologist	10	,pælɪəʊzəʊ'ɒlədʒɪst	n. 古动物学家
 paleozoology	10	,pæliәuzәu'ɔlәdʒi	n. 古动物学
 palermo	8	pә'lә:mәu	n. 巴勒莫（西西里首府）
-pales	10	peilz	v. 变得苍白, 失色, 变得暗淡( pale的第三人称单数 )
+pales	3	peilz	v. 变得苍白, 失色, 变得暗淡( pale的第三人称单数 )
 palestine	4	'pælәstain	n. 巴勒斯坦
 palestinian	3	,pælis'tiniәn	[经] 巴勒斯坦的
 palestra	10	pә'lestrә	n. 体育学校, 摔交场, 体育场
@@ -567,7 +567,7 @@ paletot	10	'pælәtәj	n. 一种男女通用的宽外套
 palette	5	'pælit	n. 调色板, 颜料	[计] 调色板
 palette knife	5	ˈpælɪt naif	n. 调色刀
 palette-knife	10	ˈpælɪt naif	n. 调色刀，画刀，软铲
-palettes	10	ˈpælɪts	n. 调色板( palette的复数形式 ); （画家使用的）主要色彩; 主色调; 组件盘、工具箱
+palettes	5	ˈpælɪts	n. 调色板( palette的复数形式 ); （画家使用的）主要色彩; 主色调; 组件盘、工具箱
 palevent	10	'pælivent	古地理事件, 古地理突变期
 palewise	10	'peilwaiz	adv. (纹章用语)垂直地
 paley	8	'peili	佩利(姓氏)
@@ -582,20 +582,20 @@ palimony	9	ˈpælɪməni	n. <美>（非婚同居者分居后经法院判定由�
 palimpsest	8	'pælimpsest	n. 重写本, 覆画
 palin	8		n. 帕林（姓氏）
 palindrome	9	'pælindrәum	n. 回文, 回文结构	[化] 回文对称; 旋转对称
-palindromes	10	ˈpælindrəumz	n. 回文（指顺读和倒读都一样的词语）( palindrome的复数形式 )
+palindromes	9	ˈpælindrəumz	n. 回文（指顺读和倒读都一样的词语）( palindrome的复数形式 )
 palindromist	10	,pælɪn'drɒmɪst	n. 回文作者
 palinesthesia	10	,pælines'θi:ziә	复苏, 苏醒
-paling	9	'peiliŋ	n. 木栅, 围篱
+paling	3	'peiliŋ	n. 木栅, 围篱
 palingenesis	10	.pælin'dʒenәsis	n. 再生, 新生, 轮回, 灵魂转生(说)	[医] 重演性发生
 palingenesist	10	,pælin'dʒenisist	n. [宗]相信灵魂转生说的人
 palingenetic	10	.pælindʒә'netik	a. 新生的, 轮回的
 palingenist	10	,pælin'dʒenist	n. [宗]相信灵魂转生说的人
 palingraphia	10	,pælin'^reifiә	书写重复
-palings	8		n. 木栏, 围篱
+palings	3		n. 木栏, 围篱
 palinode	10	'pælinәud	n. 翻案诗
 palisade	8	.pæli'seid	n. 木栅	vt. 用栅栏围护
-palisaded	10	,pælɪ'seɪd	n. 栅栏；木桩；细胞层	vt. 用栅栏围护
-palisades	10	pælɪ'seɪdz	n. （用尖桩做的）栅栏( palisade的名词复数 )
+palisaded	8	,pælɪ'seɪd	n. 栅栏；木桩；细胞层	vt. 用栅栏围护
+palisades	8	pælɪ'seɪdz	n. （用尖桩做的）栅栏( palisade的名词复数 )
 palisado	10	,palə'seɪdəʊ	n. [废语]木桩；栅栏
 palisadoderm	10	,pælisә'dәudә:m	栅状皮
 palish	10	'peiliʃ	a. 稍微苍白的
@@ -612,37 +612,37 @@ palladiumize	10	pә'leidiәmaiz	vt.涂钯于
 palladize	10	'pælәdaiz	vt.涂钯于
 pallador	10	pә'leidә	铂钯热电偶
 pallbearer	8	'pɒ:lbєәrә	n. 护柩者, 棺侧送葬者
-pallbearers	10	ˈpɔ:lbeərəz	n. 护柩者, 棺侧送葬者( pallbearer的复数形式 )
-palled	10	'pæld	v. （因过多或过久而）生厌, 感到乏味, 厌烦( pall的过去式和过去分词 )
+pallbearers	8	ˈpɔ:lbeərəz	n. 护柩者, 棺侧送葬者( pallbearer的复数形式 )
+palled	7	'pæld	v. （因过多或过久而）生厌, 感到乏味, 厌烦( pall的过去式和过去分词 )
 pallet	6	'pælit	n. 草铺, 简陋小床, 调色板, 棘爪	[经] 夹板
 palleted	10	'pælitid	(书皮)上面印有装订者名字的
 palleting	10	'pælɪt	n. 扁平木具(尤指瓦工用的抹子、刮铲等)；= palette (1.)
 palletize	10	'pæli,taiz	把...放在货盘上, 码垛堆集, 用货盘装运
 palletizer	10	'pæli,taizә	码堆机, 堆积机
-pallets	10	ˈpælits	n. 托盘( pallet的复数形式 ); 平台; 运货板; 草垫子
+pallets	6	ˈpælits	n. 托盘( pallet的复数形式 ); 平台; 运货板; 草垫子
 pallette	10	'pælit	调色板
 pallia	10	'pæliә	pallium的复数
 palliard	10	' pæljәd	n. <古>无赖流浪汉,放荡之徒
 palliasse	10	pæl'jæs, 'pæljæs	n. 草荐
 palliate	9	'pælieit	vt. 减轻, 缓和, 掩饰(罪过等)	[医] 缓和, 减轻
-palliated	10	ˈpæli:ˌeɪtid	v. 减轻( palliate的过去式和过去分词 ); 缓和（痛苦、疾病等）; 辩解; 掩饰（罪过等）
-palliates	10	ˈpæli:ˌeɪts	v. 减轻( palliate的第三人称单数 ); 缓和（痛苦、疾病等）; 辩解; 掩饰（罪过等）
-palliating	10	ˈpæli:ˌeɪtɪŋ	v. 减轻( palliate的现在分词 ); 缓和（痛苦、疾病等）; 辩解; 掩饰（罪过等）
+palliated	9	ˈpæli:ˌeɪtid	v. 减轻( palliate的过去式和过去分词 ); 缓和（痛苦、疾病等）; 辩解; 掩饰（罪过等）
+palliates	9	ˈpæli:ˌeɪts	v. 减轻( palliate的第三人称单数 ); 缓和（痛苦、疾病等）; 辩解; 掩饰（罪过等）
+palliating	9	ˈpæli:ˌeɪtɪŋ	v. 减轻( palliate的现在分词 ); 缓和（痛苦、疾病等）; 辩解; 掩饰（罪过等）
 palliation	10	.pæli'eiʃәn	n. 缓和, 辩解, 减轻	[法] 辩解, 掩饰的言词, 缓和
 palliative	7	'pælieitiv	a. 缓和的, 减轻的, 掩饰的	n. 辩解, 缓和物
-palliatives	10	ˈpæliətivz	n. 治标药物( palliative的复数形式 ); 缓解剂; 治标措施; 保守疗法
+palliatives	7	ˈpæliətivz	n. 治标药物( palliative的复数形式 ); 缓解剂; 治标措施; 保守疗法
 palliatory	10	'pælietәri	a. 减轻的,减缓的
 pallid	7	'pælid	a. 苍白的, 暗淡的, 无生气的
 pallidin	10	'pælidin	梅毒螺旋体素, 苍白密旋体素
 pallidly	10	'pælɪdlɪ	adv. 无光泽地, 苍白无血色地
-palling	10	'pælɪŋ	v. （因过多或过久而）生厌, 感到乏味, 厌烦( pall的现在分词 )
+palling	7	'pælɪŋ	v. （因过多或过久而）生厌, 感到乏味, 厌烦( pall的现在分词 )
 pallister	8		[人名] [英格兰人姓氏] 帕利斯特 Palliser的变体
 pallite	10	'pælait	铁磷铝钙石
 pallium	10	'pæliәm	n. 大披肩, 大脑皮层	[医] [大脑]皮质
 palliums	10	ˈpæliəmz	n. 大披肩, 大脑皮层( pallium的名词复数 )
 pallograph	10	'pælә^rɑ:f	船舶振动记录仪
 pallor	7	'pælә	n. 苍白, 青白	[医] 苍白
-palls	10	pɔ:lz	n. 柩衣( pall的名词复数 ); 墓衣; 棺罩; 深色或厚重的覆盖物	v. （因过多或过久而）生厌, 感到乏味, 厌烦( pall的第三人称单数 )
+palls	7	pɔ:lz	n. 柩衣( pall的名词复数 ); 墓衣; 棺罩; 深色或厚重的覆盖物	v. （因过多或过久而）生厌, 感到乏味, 厌烦( pall的第三人称单数 )
 pally	9	'pæli	a. 亲密的
 palm	3	pɑ:m	n. 手掌, 棕榈, 胜利	vt. 与...握手, 藏...于掌中
 palm beach	3		棕榈滩（位于美国佛罗里达州东南部）
@@ -671,7 +671,7 @@ palmerworm	10	'pɑ:mәwә:m	n. 毛虫
 palmette	9	pæl'met	n. [建]棕叶饰
 palmetto	7	pæl'metәu	n. 美洲蒲葵
 palmful	9	'pɑ:mfjl,'pɑ:lm-	n. 一手心, 一手心的量
-palming	10	pɑ:mɪŋ	n. [体]翻球
+palming	3	pɑ:mɪŋ	n. [体]翻球
 palmiped	10	'pælmiped	a. 蹼足的	n. 蹼足鸟, 水禽
 palmipedes	10	'pælmiped; 'pɑ:l-;-pi:d	a. (有)蹼足的	n. 【鸟类】蹼足鸟；水禽
 palmist	9	'pɑ:mist	n. 看手相的人
@@ -688,7 +688,7 @@ palo	8		n. (Palo)人名；(瑞典)帕洛；(英、意、塞、芬)帕洛
 palograph	10	'pælә^rɑ:f	(水银)脉搏描记器
 paloma	9	pə'ləumə	n. 百乐满（全球最大气体热水炉生产商）；帕洛玛（女子名）
 palomino	8	.pælә'mi:nәu	n. 帕洛米诺马
-palominos	10	ˌpæləˈmi:nəuz	n. 巴洛米诺马（身体淡褐色并有白色鬣毛和尾的一种马）( palomino的复数形式 )
+palominos	8	ˌpæləˈmi:nəuz	n. 巴洛米诺马（身体淡褐色并有白色鬣毛和尾的一种马）( palomino的复数形式 )
 palooka	9	pә'lu:kә	n. 笨手笨脚的运动员, 笨拙的拳击手
 palouser	10	pә'lu:zә	尘暴(加拿大拉布拉多半岛)
 palp	9	pælp	n. 触须, 须肢	[医] [触]须, 触器(昆虫)
@@ -696,9 +696,9 @@ palpability	10	.pælpә'biliti	n. 可感知性, 可感知物
 palpable	5	'pælpәbl	a. 可感知的, 明显的, 触摸得到的	[医] 可触知的
 palpably	8		adv. 摸得出, 可触知, 明显可知, 容易感觉到, 易用感官感知
 palpate	8	'pælpeit	vt. 触诊	a. 有触须的
-palpated	10	ˈpælpeitid	v. 触诊( palpate的过去式和过去分词 )
-palpates	10	ˈpælpeits	v. 触诊( palpate的第三人称单数 )
-palpating	10	ˈpælpeitɪŋ	v. 触诊( palpate的现在分词 )
+palpated	8	ˈpælpeitid	v. 触诊( palpate的过去式和过去分词 )
+palpates	8	ˈpælpeits	v. 触诊( palpate的第三人称单数 )	vt. 触诊	a. 有触须的
+palpating	8	ˈpælpeitɪŋ	v. 触诊( palpate的现在分词 )	vt. 触诊	a. 有触须的
 palpation	8		n. 触诊, 扪诊	[医] 触诊, 扪诊
 palpatometry	10	,pælpә'tɔmitri	痛压测验法
 palpebral	10	'pælpibrәl	a. 眼睑的	[医] 睑的
@@ -711,11 +711,11 @@ palpfemur	10	,pælp'fi:mә	须肢股节
 palpi	10	'pælpai	palpus的复数
 palpitant	10	'pælpitәnt	a. 悸动的, 心悸的, 发抖的
 palpitate	9	'pælpiteit	vi. 悸动, 心跳, 发抖	[医] 心悸
-palpitated	10	ˈpælpɪˌteɪtid	v. （心脏）悸动( palpitate的过去式和过去分词 ); 突突跳; 急速地跳动; 颤抖
-palpitates	10	ˈpælpɪˌteɪts	v. （心脏）悸动( palpitate的第三人称单数 ); 突突跳; 急速地跳动; 颤抖
-palpitating	10	ˈpælpɪˌteɪtɪŋ	v. （心脏）悸动( palpitate的现在分词 ); 突突跳; 急速地跳动; 颤抖
+palpitated	9	ˈpælpɪˌteɪtid	v. （心脏）悸动( palpitate的过去式和过去分词 ); 突突跳; 急速地跳动; 颤抖
+palpitates	9	ˈpælpɪˌteɪts	v. （心脏）悸动( palpitate的第三人称单数 ); 突突跳; 急速地跳动; 颤抖
+palpitating	9	ˈpælpɪˌteɪtɪŋ	v. （心脏）悸动( palpitate的现在分词 ); 突突跳; 急速地跳动; 颤抖
 palpitation	8	.pæpi'teiʃәn	n. 悸动, 跳动, 心跳	[医] 心悸, 心跳
-palpitations	10	ˌpælpɪˈteɪʃnz	n. 心悸( palpitation的复数形式 )
+palpitations	8	ˌpælpɪˈteɪʃnz	n. 心悸( palpitation的复数形式 )
 palpocil	10	'pælpә,sil	触毛
 palpognath	10	'pælpә^,næθ	(昆虫)须颚, 第二下颚
 palpus	10	'pælpәs	n. 触须
@@ -723,8 +723,8 @@ palsen	10	'pɑ:lsәn	[pl. ][地质]冰川附近的土丘
 palsgrave	10	'pɒ:lzgreiv	n. 巴拉丁伯爵
 palsgravine	10	'pɔ:lz^rәvi:n,'pælz-	n. [史]巴拉丁伯爵的夫人(或遗孀)
 palship	10	'pælʃip	n. <美口> 好友关系,伙伴关系,友谊
-palsied	9	'pɒ:lzid	a. 中风的, 瘫痪的, 颤抖的
-palsies	10	ˈpɔ:lziz	n. 瘫痪( palsy的名词复数 )
+palsied	6	'pɒ:lzid	a. 中风的, 瘫痪的, 颤抖的
+palsies	6	ˈpɔ:lziz	n. 瘫痪( palsy的名词复数 )
 palstance	10	'pɔ:lstәns	角速度(即ω=2πｆ)
 palstave	10	'pɔ:lsteiv	n. [考古]青铜凿(亦作palstaff)
 palsy	6	'pɒ:lzi	n. 中风, 麻痹, (不由自主的)颤动, 麻痹状态	vt. 麻痹, 使瘫痪
@@ -732,9 +732,9 @@ palsy-walsy	10	'pælzi'wælzi	a. 亲密的
 palsying	10	ˈpɔ:lziŋ	v. 瘫痪( palsy的现在分词 )
 palsywalsy	10	'pɔ:lzi'wɔ:lzi	n. [美俚]伙伴, 好朋友	a. 要好的, 亲密的
 palter	8	'pɒ:ltә	vi. 含糊其词, 马虎处理, 讨价还价, 敷衍了事
-paltered	10	ˈpɔ:ltəd	v. 讨价还价( palter的过去式和过去分词 ); 含糊其辞; 敷衍了事; 儿戏般对待
-paltering	10	ˈpɔ:ltərɪŋ	v. 讨价还价( palter的现在分词 ); 含糊其辞; 敷衍了事; 儿戏般对待
-palters	10	ˈpɔ:ltəz	v. 讨价还价( palter的第三人称单数 ); 含糊其辞; 敷衍了事; 儿戏般对待
+paltered	8	ˈpɔ:ltəd	v. 讨价还价( palter的过去式和过去分词 ); 含糊其辞; 敷衍了事; 儿戏般对待
+paltering	8	ˈpɔ:ltərɪŋ	v. 讨价还价( palter的现在分词 ); 含糊其辞; 敷衍了事; 儿戏般对待
+palters	8	ˈpɔ:ltəz	v. 讨价还价( palter的第三人称单数 ); 含糊其辞; 敷衍了事; 儿戏般对待
 paltrily	10	'pɔ:ltrɪlɪ	n. 不足取
 paltriness	10	'pɒ:ltrinis	n. 不足取, 无价值
 paltry	6	'pɒ:ltri	a. 不足取的, 琐碎的, 可鄙的
@@ -768,16 +768,16 @@ pampano	10	'pɔmpәnәu	剌鲳(Psenopsis anomala)
 pampas	8	'pæmpәs	n. 蒲苇
 pampean	10	pæm'pi:әn, 'pæmpiәn	南美大草原(的)
 pamper	6	'pæmpә	vt. 放纵, 使吃饱, 使过量
-pampered	7	'pæmpəd	a. 饮食过量的, 饮食奢侈的	v. 纵容, 宠, 娇养( pamper的过去式和过去分词 )
-pampering	8	ˈpæmpərɪŋ	v. 纵容, 宠, 娇养( pamper的现在分词 )
+pampered	6	'pæmpəd	a. 饮食过量的, 饮食奢侈的	v. 纵容, 宠, 娇养( pamper的过去式和过去分词 )
+pampering	6	ˈpæmpərɪŋ	v. 纵容, 宠, 娇养( pamper的现在分词 )
 pampero	10	pɑ:m'peәrәu	n. 由南美吹向大西洋的冷风
-pampers	10	ˈpæmpəz	v. 纵容, 宠, 娇养( pamper的第三人称单数 )
+pampers	6	ˈpæmpəz	v. 纵容, 宠, 娇养( pamper的第三人称单数 )
 pamphlet	4	'pæmflit	n. 小册子, 活页文选
 pamphleteer	9	.pæmfli'tiә	n. 小册子作者, 檄文执笔者	vi. 写小册子, 评论时事
-pamphleteers	10	ˌpæmfliˈtiəz	n. 小册子作者( pamphleteer的复数形式 )
+pamphleteers	9	ˌpæmfliˈtiəz	n. 小册子作者( pamphleteer的复数形式 )
 pamphletize	10	'pæmflitaiz	vi.写小册子	vt.写有关…的小册子
 pamphletizing	10	'pæmflitaiz	-ized,-izing	vi. 写小册子	vt. 写有关…的小册子 [英国英语亦作 pamphletise]
-pamphlets	10	'pæmflɪts	n. 小册子( pamphlet的复数形式 )
+pamphlets	4	'pæmflɪts	n. 小册子( pamphlet的复数形式 )	n. 小册子, 活页文选
 pamphrey	10	'pæmfri	n. <方>卷心菜,洋白菜
 pampiniform	10	pæm'pinifɔ:m	n. 蔓形丛	a. 蔓形的
 pampinocele	10	pæm'pinәusi:l	(=varicocele)精索静脉曲张
@@ -800,7 +800,7 @@ pan-pacific	10	'pænpə'sifik	adj. 泛太平洋的；全太平洋的
 pan-pipe	10	'pænpaip	n. 牧羊神之笛
 panabase	10	'pænәbeis	黝铜矿
 panacea	6	.pænә'siә	n. 万能药, 灵丹妙药	[医] 万应药
-panaceas	10	ˌpænəˈsi:əz	n. 治百病的药, 万灵药( panacea的复数形式 )
+panaceas	6	ˌpænəˈsi:əz	n. 治百病的药, 万灵药( panacea的复数形式 )
 panacelan	10	'pænәsәlæn	三羟基前列腺二烯酸
 panache	7	pә'næʃ	n. 羽饰, 夸示, 假威风, 炫耀
 panacon	10	'pænәkɔn	人参酮
@@ -840,7 +840,7 @@ pancake day	5		薄饼日	圣灰节
 pancake landing	5	ˈpænˌkeɪk ˈlændɪŋ	n. （飞机）平降, 平坠着陆
 pancake race	5		薄饼赛跑（薄饼日举行的英国传统赛跑, 参加者不断将平底锅中的薄烤饼抛向空中）
 pancake turner	5	ˈpænˌkeɪk ˈtə:nə	n. 锅铲
-pancakes	10	'pænkeɪks	n. 烙饼( pancake的复数形式 ); （尤指舞台化装用的）粉饼; 完全平的; 非常平的
+pancakes	5	'pænkeɪks	n. 烙饼( pancake的复数形式 ); （尤指舞台化装用的）粉饼; 完全平的; 非常平的
 pancetta	8	pæn'setə	n. （意大利）非燻制的咸猪肉
 panchayat	10	pʌn'tʃaiәt	n. ( 印度的) 村务委员会, 五人长老会
 pancheon	10	'pæntʃiɔn	大桶
@@ -873,20 +873,20 @@ pandakaki	10	'pændәkɑ:ki	潘德加基(一种防癌草药)
 pandal	10	'pændl	n. (印度公共集会等用的)临时棚舍
 pandamine	10	'pændәmain	攀打胺
 pandanus	10	pæn'deɪnəs	n. 露兜树； （用于编织的）露兜叶纤维
-pandas	10	'pændəz	n. 熊猫( panda的复数形式 )
+pandas	6	'pændəz	n. 熊猫( panda的复数形式 )	n. 大熊猫, 小熊猫
 pandect	10	'pændekt	n. 法令全书, 总论, 总览	[法] 法令大全, 法典
 pandemic	6	pæn'demik	a. 大流行的, 普遍的, 全世界的	[医] 大流行的, 大流行病
-pandemics	10	pænˈdemɪks	n. （全国或全球性）流行病, 大流行病( pandemic的复数形式 )
+pandemics	6	pænˈdemɪks	n. （全国或全球性）流行病, 大流行病( pandemic的复数形式 )
 pandemoniac	10	,pændi'mәuniæk	a. 喧闹的,嘈杂的,极度混乱的
 pandemonium	7	pændi'mәjniәm	n. 魔窟, 地狱, 阎王殿, 无法无天, 一片混乱, 大混乱, 大吵大闹, 乌烟瘴气
 pander	6	'pændә	vi. 勾引, 怂恿, 卑劣地迎合	n. 拉皮条者, 怂恿者, 助恶者
-pandered	10	ˈpændəd	v. 迎合（他人的低级趣味或淫欲）( pander的过去式和过去分词 ); 纵容某人; 迁就某事物
+pandered	6	ˈpændəd	v. 迎合（他人的低级趣味或淫欲）( pander的过去式和过去分词 ); 纵容某人; 迁就某事物
 panderer	10	'pændərə	拉皮条的人, 淫媒者
 panderess	10	'pændәris	n. 作淫媒的女人,鸨母,老鸨
-pandering	8	ˈpændərɪŋ	v. 迎合（他人的低级趣味或淫欲）( pander的现在分词 ); 纵容某人; 迁就某事物
+pandering	6	ˈpændərɪŋ	v. 迎合（他人的低级趣味或淫欲）( pander的现在分词 ); 纵容某人; 迁就某事物
 panderism	10	'pændәrizm	助人为恶, 诱人作恶
 panderly	10	'pændəlɪ	a. 拉皮条的；适于拉皮条的
-panders	10	ˈpændəz	v. 迎合（他人的低级趣味或淫欲）( pander的第三人称单数 ); 纵容某人; 迁就某事物
+panders	6	ˈpændəz	v. 迎合（他人的低级趣味或淫欲）( pander的第三人称单数 ); 纵容某人; 迁就某事物
 pandiagonal	10	pændaiә'^ɔnәl	泛对角的
 pandiculation	10	pæn,dikju'leiʃәn	n. (初醒时等)本能的欠伸, 伸体呵欠
 pandit	10	'pʌndit	n. 博学家, 梵学家
@@ -903,13 +903,13 @@ paned	10	peind	a. 用杂色小布片拼做的, 有...窗格的
 paneer	9	pæˈnɪə(r)	n. 印度奶酪（通过向热奶中加入柠檬汁、醋等食物酸进行凝固、挤压而成, 通常切成块状用于烹饪）
 panegyric	9	.pæni'dʒirik	n. 赞颂, 颂词, 推崇备至
 panegyrical	10	,pæni'dʒirikәl,-'dʒai-	a. 颂词的, 赞扬的
-panegyrics	10	ˌpænəˈdʒɪrɪks	n. 赞美( panegyric的复数形式 ); 称颂; 颂词; 颂扬的演讲或文章
+panegyrics	9	ˌpænəˈdʒɪrɪks	n. 赞美( panegyric的复数形式 ); 称颂; 颂词; 颂扬的演讲或文章
 panegyrist	10	.pæni'dʒirist	n. 撰述赞词的人, 致颂词者
 panegyrize	10	'pænidʒiraiz	vt. 颂扬, 称赞, 致颂词
 panel	2	'pænl	n. 嵌板, 仪表板, 专题讨论小组, 全体陪审员	vt. 嵌镶板
 panel discussion	2		专题讨论会
 panel game	2	ˈpænəl ɡeim	n. （广播、电视的）小组智力竞赛节目
-panel heating	3	ˈpænəl ˈhi:tɪŋ	n. 辐射式加热
+panel heating	2	ˈpænəl ˈhi:tɪŋ	n. 辐射式加热
 panel truck	2		厢式小货车
 panel van	3	ˈpænəl væn	厢式货物运输车
 panela	10	pә'nelә	红沙糖
@@ -917,13 +917,13 @@ paneled	8		vt. 选定（panel的过去式与过去分词形式）
 paneless	10	'peinlis	a. 无窗格玻璃的
 paneling	7	'pænәliŋ	n. 镶板, 嵌板
 panelist	6	'pænәlist	n. 专门小组成员, 演出小组成员, 参加电视公开讨论会的成员, 答问小组的成员
-panelists	10	'pænəlɪst	n. 专门小组成员；专题讨论小组参加者（等于panellist）
+panelists	6	'pænəlɪst	n. 专门小组成员；专题讨论小组参加者（等于panellist）
 panelized	10	'pænə,laizd	adj. 预制(墙壁、地板、房顶等)构件的
-panelled	6	'pænəld	a. （房间）有护墙板的; （墙、门或窗）镶有嵌板的
+panelled	2	'pænəld	a. （房间）有护墙板的; （墙、门或窗）镶有嵌板的
 panelling	6	'pænәliŋ	n. 镶板, [总称]格子
 panellist	9	'pænәlist	n. 小组辩论, 猜谜参加者
-panellists	10	ˈpænəlists	n. 小组辩论, 猜谜参加者( panellist的复数形式 )
-panels	10	'pænl	n. 镶板( panel的名词复数 ); 面; （门、墙等上面的）嵌板; 控制板
+panellists	9	ˈpænəlists	n. 小组辩论, 猜谜参加者( panellist的复数形式 )
+panels	2	'pænl	n. 镶板( panel的名词复数 ); 面; （门、墙等上面的）嵌板; 控制板
 panentheism	10	pæ'nenθiizәm	n. ( 认为世界是神的一部分的) 万有在神论
 panesthesia	10	,pænis'θi:ziә	全部感觉
 panetela	10	,pæni'telә	n. 一端尖削的细长雪茄
@@ -948,12 +948,12 @@ panglossia	10	pæn'^lɔsiә	饶舌, 多辩
 pangola	10	pæŋ'^әjlә,pæn-	grass[植](南非的)俯仰马唐(草)
 pangolin	9	pæŋ'gәulin	n. 穿山甲, 鲮鲤
 pangram	10	'pæŋ^ræm	n. 全字母短句(指包括英语全部26个字母的短句)
-pangs	10	pæŋz	n. 突然的剧痛( pang的复数形式 ); 悲痛
+pangs	6	pæŋz	n. 突然的剧痛( pang的复数形式 ); 悲痛
 panhandle	7	'pænhændl	n. 锅柄, 锅柄状地区, 狭长土地	v. 街头行乞, 讨钱
-panhandled	10	ˈpænˌhændld	v. 行乞, 讨钱( panhandle的过去式和过去分词 )
+panhandled	7	ˈpænˌhændld	v. 行乞, 讨钱( panhandle的过去式和过去分词 )
 panhandler	7	'pænhændlә	n. 街头乞丐
-panhandles	10	ˈpænˌhændlz	n. 锅柄, 狭长的土地( panhandle的名词复数 )	v. 行乞, 讨钱( panhandle的第三人称单数 )
-panhandling	9	ˈpænˌhændlɪŋ	v. 行乞, 讨钱( panhandle的现在分词 )
+panhandles	7	ˈpænˌhændlz	n. 锅柄, 狭长的土地( panhandle的名词复数 )	v. 行乞, 讨钱( panhandle的第三人称单数 )
+panhandling	7	ˈpænˌhændlɪŋ	v. 行乞, 讨钱( panhandle的现在分词 )
 panhead	10	'pænhed	n. 截锥头, 盘形头
 panhuman	10	pæn'hjumәn	a. 泛人类的,全人类的
 panhydrometer	10	,pænhai'drɔmitә	通用(液体)比重计
@@ -961,12 +961,12 @@ panic	3	'pænik	n. 恐慌, 惊慌	a. 惊慌的, 没有理由的, 恐慌的	vt. �
 panic attack	3	ˈpænik əˈtæk	惊恐发作
 panic grass	3	ˈpænik ɡrɑ:s	稗
 panick	6		v. 恐慌, 使（受惊）
-panicked	7		vt. 使恐慌（panic的过去式与过去分词形式）
+panicked	6		vt. 使恐慌（panic的过去式与过去分词形式）
 panicking	@panic
 panicky	7	'pæniki	a. 恐慌的, 惊慌失措的	[法] 恐慌的, 由恐慌引起的
 panicle	10	'pænikl	n. 圆锥花序
 panicmonger	10	'pænikmʌŋgә	n. 制造恐慌的人
-panics	10	ˈpæniks	n. （金融方面的）大恐慌( panic的名词复数 ); 人心惶惶的局面; [口语]极度的匆忙
+panics	3	ˈpæniks	n. （金融方面的）大恐慌( panic的名词复数 ); 人心惶惶的局面; [口语]极度的匆忙
 panicstricken	10	ˊpænikstrikәn	惊慌的,恐慌的
 paniculate	10	pә'nikjuleit	a. 有圆锥花序的
 paniculated	10	pә'nikjuleitid	a. 圆锥花(序)的
@@ -999,7 +999,7 @@ panner	10	'pænә	淘洗沙金的人
 panneuritis	10	,pænjuә'raitis	多神经炎, 全身神经炎
 pannexterna	10	,pæneks'tә:nә	外果皮
 pannier	8	'pæniә	n. 驮篮, 挂蓝, 背篮, 肩筐, 裙撑
-panniers	10	ˈpæniəz	n. 箩( pannier的复数形式 ); 筐; 背篓; 撑裙
+panniers	8	ˈpæniəz	n. 箩( pannier的复数形式 ); 筐; 背篓; 撑裙
 panniform	10	'pænifɔ:m	毡形的
 pannikin	10	'pænikin	n. 小盘, 小平底锅, 金属小杯
 panninterna	10	pænin'tә:nә	内果皮
@@ -1017,7 +1017,7 @@ panoptical	10	pæn'ɔptik;-kəl	a. 显示全貌的；一览无余的；一目了
 panopticon	9	pæ'nɒptikɒn	n. 圆形监狱, 展览室
 panoram	10	'pænәrәm	摄景头
 panorama	6	.pænә'rɑ:mә	n. 全景, 全貌, 概论, 范围
-panoramas	10	ˌpænəˈrɑ:məz	n. 全景画( panorama的复数形式 ); 全景照片; 一连串景象或事
+panoramas	6	ˌpænəˈrɑ:məz	n. 全景画( panorama的复数形式 ); 全景照片; 一连串景象或事
 panoramic	6	.pænә'ræmik	a. 全景的
 panoramically	10	pænәˊræmiәli	adv. 全景式地
 panoraming	10	pænә'ræmiŋ	摄全景
@@ -1038,7 +1038,7 @@ pansexual	10	pæn'seksjjәl	a. 泛性(论)的
 pansexualism	10	pæn'seksjuәlizәm	n. (认为人的所有思想和活动均与性本能有关的)泛性论
 pansexuality	10	pæn,sekʃʊ'ælɪtɪ	泛性论
 pansied	10	'pænzɪ	潘西(女子名)
-pansies	10	ˈpænziz	n. 三色紫罗兰, <俚>脂粉气男子, 同性恋男子( pansy的名词复数 )
+pansies	7	ˈpænziz	n. 三色紫罗兰, <俚>脂粉气男子, 同性恋男子( pansy的名词复数 )
 pansified	10	'pænzifaid	a. (男子)脂粉气的,柔弱如女子的
 pansinusitis	10	,pænsainә'saitis	全窦炎
 pansit	10	'pænsit	[菲]中国式面条碟
@@ -1067,8 +1067,8 @@ pantata	10	pæn'teitә	[俚]要人, 老板, 头子
 pantatrophia	10	,pæntә'trәufjә	全身营养不良, 全身萎 缩
 pantdress	10	'pænt,dres	裙裤套服
 pantechnicon	9	pæn'teknikɒn	n. 家具仓库, 家具搬运车
-pantechnicons	10	pæn'teknɪk(ə)n	n. 家具搬运车；家具仓库
-panted	10	pæntid	v. 喘气, 喘息( pant的过去式和过去分词 ); 喘着气说
+pantechnicons	9	pæn'teknɪk(ə)n	n. 家具搬运车；家具仓库
+panted	3	pæntid	v. 喘气, 喘息( pant的过去式和过去分词 ); 喘着气说
 pantelegraph	10	pæn'teli^rɑ:f	n. 传真电报
 pantelegraphy	10	pænti'le^rәfi	n. (早期的)传真电报(术)
 pantelephone	10	pæn'telifәun	无失真电话机, 送话器灵敏度很高的电话机
@@ -1081,17 +1081,17 @@ pantheist	9	'pænθi:ist	n. 泛神论者
 pantheistic	8	,pænθi:'istik	a. 泛神论的, 泛神论者的
 panthelism	10	pæn'θilizәm	n. 唯意志论, 意志主义
 pantheon	6	'pænθiәn	n. 众神庙, 万神殿, 罗马万神殿
-pantheons	10	ˈpænθi:ˌɔnz	n. （古罗马或希腊的）万神庙( pantheon的复数形式 ); （一国或一民族信奉的）众神; 先贤祠; 伟人祠
+pantheons	6	ˈpænθi:ˌɔnz	n. （古罗马或希腊的）万神庙( pantheon的复数形式 ); （一国或一民族信奉的）众神; 先贤祠; 伟人祠
 panther	6	'pænθә	n. 豹, 黑豹, 美洲豹
 pantheress	10	'pænθәris	n. 雌豹, 雌美洲豹
 pantherine	10	'pænθә,rain, -rin	豹色的
 pantherish	10	-'pænθәriʃ	似美洲狮的
-panthers	10	ˈpænθəz	n. 豹, 黑豹( panther的复数形式 ); 美洲豹
+panthers	6	ˈpænθəz	n. 豹, 黑豹( panther的复数形式 ); 美洲豹
 panthomycin	10	,pæntә'maisin	(=pantomycin)泛酸二氢链霉素
 pantie	10	'pænti	n. 紧身短衬裤
 panties	6	'pænti	n. 女式短裤
 pantile	9	'pæntail	n. 波形瓦, 筒瓦
-panting	8	'pæntiŋ	[医] 气促, 呼吸困难
+panting	3	'pæntiŋ	[医] 气促, 呼吸困难
 pantisocracy	10	.pænti'sɒkrәsi	n. 理想的平等社会, 乌托邦的大同世界
 pantisocratic	10	,pæntɪsəʊ'krætɪk	a. 大同世界的
 pantisocratical	10	,pæntisəu'krætikəl	a. pantisocratic的变形
@@ -1113,7 +1113,7 @@ pantologist	10	pæn'tɒlədʒɪst	n. 百科知识家, 万事通
 pantology	10	pæn'tɔlәdʒ i	n. 百科全论,人类知识全论
 pantometer	10	pæn'tɔmitә	万能测角仪, 量角度和测垂直线的工具
 pantomime	5	'pæntәmaim	n. 手势, 哑剧, 舞剧	v. 打手势, 演哑剧
-pantomimes	10	ˈpæntəˌmaɪmz	n. 童话剧( pantomime的名词复数 ); （讲故事时）面部和身体的表意动作
+pantomimes	5	ˈpæntəˌmaɪmz	n. 童话剧( pantomime的名词复数 ); （讲故事时）面部和身体的表意动作
 pantomimic	10	pæntə'mɪmɪk	a. 哑剧的
 pantomimist	10	'pæntәmaimist	n. 哑剧演员
 pantomorphic	10	,pæntә'mɔ:fik	a. 呈所有各种形状的
@@ -1129,14 +1129,14 @@ pantopon	10	'pæntәpɔn	鸦片全碱
 pantopororate	10	pæntә'pɔrәreit	具散(内)孔(的)孔
 pantopragmatic	10	.pæntәpræg'mætik	a. 爱管闲事的	n. 爱管闲事的人
 pantoptosis	10	,pæntәp'tәusis	全腹脏下垂
-pantos	10	ˈpæntəʊz	n. <口>手势, 哑剧, 舞剧( panto的复数形式 )
+pantos	8	ˈpæntəʊz	n. <口>手势, 哑剧, 舞剧( panto的复数形式 )
 pantoscope	10	'pæntәskәup	大角度照相机[凸镜]
 pantoscopic	10	.pæntә'skɒpik	a. 全景的	[医] 双光的(眼镜)
 pantothere	10	'pæntəθi:ə	n. 【古生物】(中生代晚期的)泛兽次亚纲动物
 pantotreme	10	'pæntәtri:m	具散萌发孔
 pantoum	10	pæn'tu:m	n. (根据隔行同韵的马来诗体改编的) 由隔行同韵的四行诗节组成的诗
 pantoyltaurine	10	,pæntɔil'tɔ:ri:n	泛磺酸
-pantries	10	ˈpæntri:z	n. （食品、餐具的）储藏室( pantry的名词复数 )
+pantries	5	ˈpæntri:z	n. （食品、餐具的）储藏室( pantry的名词复数 )
 pantry	5	'pæntri	n. 餐具室, 食品室
 pantryman	10	'pæntrimәn	n. 餐厅管理员, 管理饭厅的助手
 pants	5	pænts	n. 裤子, 长裤, 短衬裤, 女式运动短裤
@@ -1151,7 +1151,7 @@ pantyhose	7	'pæntihәuz	n. 连裤袜
 pantywaist	10	'pæntiweist	n. 无丈夫气的男子
 panus	10	'peinәs	(非化脓性)淋巴结炎
 panzer	8	'pæntsә	a. 装甲的	n. 装甲车, 坦克
-panzers	10	'pænzə	a. 装甲的	n. 装甲车	n. (Panzer)人名；(德)潘策尔；(意)潘泽尔；(瑞典)潘塞
+panzers	8	'pænzə	a. 装甲的	n. 装甲车	n. (Panzer)人名；(德)潘策尔；(意)潘泽尔；(瑞典)潘塞
 pao	9		abbr. 典藏学术期刊全文资料库（Periodicals Archive Online）
 paolo	7	'pɑ:ɔ:lɔ:	n. 保罗（男子名）
 pap	7	pæp	n. 奶头, 乳头状物, 软食, 半流质食物	[计] 分组交换过程协议, 打印机访问协议
@@ -1167,12 +1167,12 @@ papalize	10	'peipәlaiz	v. (使)信奉天主教, (使)教皇制度化
 papandreou	8		帕潘德里欧（人名）
 paparazzi	6	.pɑ:pә'rɑ:tsi:	n. 狗仔队（专门追逐名人偷拍照片的摄影者或记者, paparazzo的复数）
 paparazzo	9	ˌpæpəˈrætsəʊ	n. 专门追逐名人的摄影记者
-papas	10	'pɑ:pɑ:s	希腊教会的教区牧师
+papas	5	'pɑ:pɑ:s	希腊教会的教区牧师
 papaveraceous	10	pә.peivә'reiʃәs	a. 罂粟科的
 papaverous	10	pә'peivәrәs	a. 罂粟的, 似罂粟的
 papaw	10	'pɑ:pɔ:	n. 番木瓜
 papaya	7	pә'paiә	n. 番木瓜树	[化] 番瓜; 番木瓜
-papayas	10	pəˈpaiəz	n. 番木瓜树, 番木瓜果( papaya的复数形式 )
+papayas	7	pəˈpaiəz	n. 番木瓜树, 番木瓜果( papaya的复数形式 )
 pape	9		n. 佩普（男子名）
 paper	1	'peipә	n. 纸, 文件, 文章, 报纸, 证券, 证件	vt. 用纸糊, 贴壁纸于, 用纸包装	vi. 贴壁纸	a. 纸做的, 纸上的
 paper bag	2	ˈpeipə bæɡ	纸袋
@@ -1180,7 +1180,7 @@ paper boy	1		报童,送报人
 paper chase	3	ˈpeipə tʃeis	一种撒纸追踪游戏; 犬追兔戏
 paper clip	4		回纹针
 paper cut	1		剪纸
-paper cutting	4		剪纸
+paper cutting	1		剪纸
 paper feed	2	ˈpeipə fi:d	进纸
 paper flower	2	ˈpeipə ˈflauə	纸花
 paper knife	3		裁纸刀
@@ -1202,9 +1202,9 @@ paper-thin	10	'peipә'θin	a. 极薄的
 paper-train	10	'peipə'trein	vt. 用纸训练, 训练(狗等)在家中一张纸上排泄(粪便)
 paperback	5	'peipәbæk	n. 平装本, 纸面本
 paperback edition	5		平装本
-paperbacked	10	'peipәbækt	a. 平装的, 纸面的
+paperbacked	5	'peipәbækt	a. 平装的, 纸面的
 paperbacker	10	'peɪpəbæk	n. 纸面本；平装本；廉价本；普及本	a. 纸面装订的, 平装本的；纸面平装本书籍的	vt. [主英国英语]以平装本(或纸面本)出版 [亦作 softcover; paperbound]
-paperbacks	10	ˈpeipəbæks	n. 平装本, 平装书( paperback的复数形式 )
+paperbacks	5	ˈpeipəbæks	n. 平装本, 平装书( paperback的复数形式 )
 paperbark	10	'peipәbɑ:k	n. (澳大利亚的)白千层属植物
 paperbelly	10	'peipә,beli	n. <美俚>不能喝烈酒的人,一喝酒就皱眉头的人
 paperboard	8	'peipbɒ:d	n. 纸板
@@ -1212,7 +1212,7 @@ paperbook	10	peipәbuk	n. 平装本;平装书
 paperbound	10	'peipәbaund	n. 平装书
 paperboy	8	'peɪpərbɔɪ	n. 报童, 送报人
 paperclip	9	'peɪpəklɪp	n. 曲别针; 报纸夹
-papered	10	ˈpeipəd	v. 贴纸( paper的过去式和过去分词 ); 用纸覆盖; 隐瞒, 掩饰
+papered	1	ˈpeipəd	v. 贴纸( paper的过去式和过去分词 ); 用纸覆盖; 隐瞒, 掩饰
 paperer	10	'peɪpə	n. 纸；(一张)纸	a. 纸的；纸做的；似纸的；薄的	vt. 用纸包装或覆盖(尤指裱糊)：；用砂纸把…磨光
 paperful	10	'peipәfjl	n. 一纸包的量
 paperhanger	10	'peipә.hæŋә	n. 裱糊工人
@@ -1221,12 +1221,12 @@ paperknife	10	ˈpeɪpənaɪf	切纸刀, 切纸机长刀
 paperless	8	'peipәlis	a. 无纸传输信息(或数据)的
 papermaker	9	'peipә,meikә(r)	n. 造纸工,造纸者
 papermaking	10	'peipә,meikiŋ	n. 造纸, 造纸业, 造纸学
-papers	8		n. 文件, 官方文件	[法] 票证, 证券, 纸币
+papers	1		n. 文件, 官方文件	[法] 票证, 证券, 纸币
 papershell	10	'peipә,ʃel	脱壳(后的螃)蟹
 paperthin	10	pə'pɜ:θɪn	薄如纸张的，极薄弱的
 papertrain	10	'peipәtrein	vt.训练(狗等)在纸上大小便
 paperweight	8	'peipәweit	n. 镇纸, 压纸物, 压纸器
-paperweights	10	ˈpeɪpəˌweɪts	n. 镇纸( paperweight的复数形式 )
+paperweights	8	ˈpeɪpəˌweɪts	n. 镇纸( paperweight的复数形式 )
 paperwork	4	'peipәwә:k	n. 文书工作
 papery	8	'peipәri	a. 薄如纸的
 papeterie	10	'pæpitri:	n. 文书盒
@@ -1270,7 +1270,7 @@ papule	10	'pæpju:l	丘疹, 小突起	[医] 丘疹
 papulovesicle	10	pæpjʊ'lʌvəsɪkl	丘疱疹
 papworth	9		n. (Papworth)人名；(英)帕普沃思
 papyraceous	10	.pæpi'reiʃәs	a. 纸质的, 薄如纸的	[医] 纸状的
-papyri	10	pəˈpaɪri:	纸莎草; 大伞莎草（papyrus的名词复数）
+papyri	7	pəˈpaɪri:	纸莎草; 大伞莎草（papyrus的名词复数）
 papyrine	10	pə'pirin	a. papyrus的变形
 papyrograph	10	pә'paiәrә^rɑ:f	n. 复写器, 简易胶版
 papyrographed	10	pə'paɪərəɡrɑːf	n. 复写器；复写版；简易胶版
@@ -1291,9 +1291,9 @@ parabasis	10	pә'ræbәsis	n. (古希腊喜剧演出中插在剧情间的)合唱
 parabiosis	10	,pærәbai'әusis	n. 异种共生, 间生态, 并生	[医] 联体生活, 间生态
 parablast	10	'pærә,blɑ:st	副胚层
 parable	5	'pærәbl	n. 寓言, 隐晦的比较
-parables	10	'pærəblz	n. （圣经中的）寓言故事( parable的复数形式 )
+parables	5	'pærəblz	n. （圣经中的）寓言故事( parable的复数形式 )
 parabola	8	pә'ræbәlә	n. 抛物线	[电] 抛物线
-parabolas	10	pəˈræbələz	n. 抛物线( parabola的名词复数 )
+parabolas	8	pəˈræbələz	n. 抛物线( parabola的名词复数 )
 parabolic	8	,pærә'bɔlik	a. 寓言的, 比喻的, 抛物线的, 抛物线状的	[机] 抛物线的
 parabolical	10	,pærә'bɔlikәl	a. 寓言的, 比喻的, 抛物线的, 抛物线状的
 parabolize	10	pә'ræbәlaiz	以寓言解释, 用比喻讲述
@@ -1338,12 +1338,12 @@ parachronism	10	pә'rækrәnizәm	n. 记时错误
 parachronology	10	,pærәkrә'nɔlәdʒi	副年代学
 parachrosis	10	,pærә'krәusis	落色
 parachute	5	'pærәʃu:t	n. 降落伞	vi. 跳伞
-parachuted	10	ˈpærəʃu:tid	v. 跳伞(parachute的过去式); 用降落伞投送
-parachutes	10	'pærə,ʃʊt	n. 降落伞( parachute的名词复数 )
+parachuted	5	ˈpærəʃu:tid	v. 跳伞(parachute的过去式); 用降落伞投送
+parachutes	5	'pærə,ʃʊt	n. 降落伞( parachute的名词复数 )
 parachutic	10	,pærə'ʃu:tik	a. parachute的变形
-parachuting	10	'pærəʃu:tɪŋ	跳伞运动
+parachuting	5	'pærəʃu:tɪŋ	跳伞运动
 parachutist	8	'pærәʃu:tist	n. 伞兵, 跳伞运动员
-parachutists	10	'pærəʃu:tɪsts	n. 跳伞者( parachutist的复数形式 )
+parachutists	8	'pærəʃu:tɪsts	n. 跳伞者( parachutist的复数形式 )
 parachymosin	10	,pærәkai'mәusin	副凝乳酶
 paraclase	10	'pærәkleis	断层, 断层裂缝
 paraclete	10	'pærәkli:t	n. 说情人, 安慰者, 圣灵
@@ -1384,19 +1384,19 @@ paracyst	10	'pærә,sist	盘菌配子
 parade	3	pә'reid	n. 游行, 炫耀, 阅兵	v. 游行, 炫耀, (使)列队行进
 parade ground	3	pəˈreid ɡraund	n. 练兵场, 操场
 parade maker	3		开车低于限速、导致后方车辆排成长队的司机
-paraded	10	pəˈreidid	v. （使）集合接受检阅( parade的过去式和过去分词 ); 游行, 列队行进; 展示, 炫耀
+paraded	3	pəˈreidid	v. （使）集合接受检阅( parade的过去式和过去分词 ); 游行, 列队行进; 展示, 炫耀
 paradentium	10	,pærә'denʃiәm	(=pariodontium)牙周组织
 parader	10	pә'reidә	n. 游行者
 paraderm	10	'pærәdә:m	等径胞皮
-parades	10	pə'reidz	n. （部队的）检阅( parade的名词复数 )	v. （使）集合接受检阅( parade的第三人称单数 ); 游行, 列队行进; 展示, 炫耀
+parades	3	pə'reidz	n. （部队的）检阅( parade的名词复数 )	v. （使）集合接受检阅( parade的第三人称单数 ); 游行, 列队行进; 展示, 炫耀
 paradiazine	10	,pærә'daiәzi:n	(=pyrazine)对二嗪, 吡嗪, １, ４－二氮杂苯
 paradiddle	10	'pærәdidl	n. （爵士乐的）小鼓声, 咚咚声
 paradidymis	10	,pærә'didimis	旁睾
 paradidymitis	10	,pærәdidi'maitis	旁睾炎
 paradigm	4	'pærәdaim	n. 范例, 式样, 词形变化表, 纵聚合关系语言项
 paradigmatic	7	.pærәdig'mætik	a. 模范的, 例证的, 纵聚合的, 词形变化的
-paradigms	10	ˈpærəˌdaɪmz	n. （一词的）词形变化表( paradigm的复数形式 ); 范例; 样式; 模范
-parading	10	pəˈreidɪŋ	v. （使）集合接受检阅( parade的现在分词 ); 游行, 列队行进; 展示, 炫耀
+paradigms	4	ˈpærəˌdaɪmz	n. （一词的）词形变化表( paradigm的复数形式 ); 范例; 样式; 模范
+parading	3	pəˈreidɪŋ	v. （使）集合接受检阅( parade的现在分词 ); 游行, 列队行进; 展示, 炫耀
 paradis	9		帕拉迪斯（人名）
 paradisaic	10	,pærәdi'seiik,-'zei-	a. 天堂的,天堂似的,乐园的
 paradisaical	10	pærədɪ'seɪɪkəl	a. 天堂的, 天堂似的, 乐园的
@@ -1415,7 +1415,7 @@ parador	10	,pɑ:rɑ:'ðɔ:(r)	n. (尤指西班牙的) 由政府经营的旅店
 parados	10	'pærәdɒs	n. 背墙
 paradoses	10	'pærədɒs	n. 背墙
 paradox	4	'pærәdɒks	n. 似非而是的论点, 自相矛盾的话, 悖论, 怪人怪事	[化] 佯谬
-paradoxes	10	'pærədɒksɪz	n. 似非而是的隽语, 看似矛盾而实际却可能正确的说法( paradox的名词复数 ); 用于语言文学中的上述隽语; 有矛盾特点
+paradoxes	4	'pærədɒksɪz	n. 似非而是的隽语, 看似矛盾而实际却可能正确的说法( paradox的名词复数 ); 用于语言文学中的上述隽语; 有矛盾特点
 paradoxical	6	.pærә'dɒksikl	a. 似非而是的, 矛盾的, 诡论的	[医] 奇异的, 矛盾的, 逆理的, 反常的
 paradoxicality	10	,pærәdɔksi'kæliti	似非而是性
 paradoxically	5		adv. 反论, 荒谬, 自相矛盾, 似非而可能是
@@ -1464,7 +1464,7 @@ paragoite	10	'pærә^ә,ait	硅铝铜钙矿
 paragon	7	'pærәgәn	n. 杰出典范, 完人, 完美之物
 paragonimiasis	10	,pærә,^ɔni'maiәsis	肺吸虫病, 并殖吸虫病
 paragonorrheal	10	,pærә,^ɔnә'ri:әl	与淋病间接有关的
-paragons	10	ˈpærəˌgɔnz	n. 模范( paragon的复数形式 ); 典型; 十全十美的人; 完美无缺的人
+paragons	7	ˈpærəˌgɔnz	n. 模范( paragon的复数形式 ); 典型; 十全十美的人; 完美无缺的人
 paragould	10	'pærəɡu:ld	n. 帕拉戈尔德（位于美国阿肯色州东北部）
 paragraph	3	'pærәgrɑ:f	n. 段落, 短评	vt. 将...分段, 分段落	vi. 写短讯	[计] 段落
 paragrapher	10	'pærәgræfә	n. 短讯记者
@@ -1485,7 +1485,7 @@ parahormone	10	,pærә'hɔ:mәun	副激素, 类激素
 paraiba	10	pɑ:rɑ:'ibɑ:	帕拉伊巴(巴西东北部的州，首府若昂佩索阿)
 parajournalism	10	,pærә'dʒ\\\\:nәlizәm	n. (强烈反映记者或编辑个人观点和感受的)非常规新闻写作 , 异常新闻
 parakeet	8	'pærәki:t	n. 长尾小鹦鹉, 鹦鹉
-parakeets	10	ˈpærəˌki:ts	n. <动>长尾小鹦鹉( parakeet的复数形式 )
+parakeets	8	ˈpærəˌki:ts	n. <动>长尾小鹦鹉( parakeet的复数形式 )
 parakelia	10	,pærә'ki:liә	(=parakeelia, parakilya)巴朗岩马齿
 parakite	10	'pærәkait	(可作降落伞用的)降落风筝
 parakiting	10	'pærә,kaitiŋ	n. 风筝伞滑翔(运动)
@@ -1530,21 +1530,21 @@ parallelehedra	10	,pærәleli'hi:drә	平行面体
 parallelepiped	10	.pærәle'lepiped	n. 平行六面体
 parallelepipedon	10	pærə'lelepɪpdən	n. 平行六面体
 parallelinervate	10	,pærәleli'nә:veit	平行脉叶
-paralleling	10	lelɪŋ	并联, 并列
+paralleling	3	lelɪŋ	并联, 并列
 parallelism	7	'pærәlelizm	n. 平行, 对应, 类似, 比拟	[计] 并行性
 parallelistic	10	,pærəle'listik	a. parallelism的变形
 parallelity	10	,pærә'leliti	n. 平行,平行的排列,平行性
 parallelize	10	'pærәlelaiz	平行安放, 使平行
 parallelized	10	'pærəlelaɪz	vt. 平行放置；使……平行于……
 parallelizing	10	'pærəlelaɪz	vt. 平行放置；使……平行于……
-parallelled	10	ˈpærəleld	v. 与…平行( parallel的过去式和过去分词 ); 与…媲美; （为找出相似处）将…作比拟
-parallelling	10	ˈpærəlelɪŋ	v. 与…平行( parallel的现在分词 ); 与…媲美; （为找出相似处）将…作比拟
+parallelled	3	ˈpærəleld	v. 与…平行( parallel的过去式和过去分词 ); 与…媲美; （为找出相似处）将…作比拟
+parallelling	3	ˈpærəlelɪŋ	v. 与…平行( parallel的现在分词 ); 与…媲美; （为找出相似处）将…作比拟
 parallelodrome	10	,pærә'lelәdrәum	平行脉叶
 parallelogram	8	.pærә'lelәgræm	n. 平行四边形	[机] 平行四边形
-parallelograms	10	ˌpærəˈleləˌgræmz	n. <数>平行四边形( parallelogram的复数形式 )
+parallelograms	8	ˌpærəˈleləˌgræmz	n. <数>平行四边形( parallelogram的复数形式 )
 parallelometer	10	,pærәle'lɔmitә	平行四边形检测仪
 parallelopiped	10	pærəle'lɒpɪpt	平行六边形
-parallels	10	'pærәlels	n. 平行线；平行状态；匹敌者（parallel的复数形式）
+parallels	3	'pærәlels	n. 平行线；平行状态；匹敌者（parallel的复数形式）
 parallergin	10	pә'rælә:dʒin	副变应原
 parallergy	10	pæ'rælәdʒi	副变态反应, 副变应性
 paraloc	10	'pærәlɔk	参数器振荡电路
@@ -1559,17 +1559,17 @@ paralympic	8	pærəˈlɪmpɪk	n. 残奥会
 paralympics	8	.pærә'limpiks	n. 伤残奥运会
 paralysation	10	,pærәlai'zeiʃәn	麻痹, 瘫痪
 paralyse	5	'pærәlais	vt. 使麻痹, 使瘫痪, 使无力, 使气馁, 终止	[医] 使麻痹, 使瘫痪
-paralysed	7		a. 麻痹的, 惊呆的, 瘫痪的, (美)(非正式)喝得烂醉的
+paralysed	5		a. 麻痹的, 惊呆的, 瘫痪的, (美)(非正式)喝得烂醉的
 paralyses	@paralysis
-paralysing	8	'pærəlaɪzɪŋ	v. 使瘫痪[麻痹]( paralyse的现在分词 ); 使不能正常活动
+paralysing	5	'pærəlaɪzɪŋ	v. 使瘫痪[麻痹]( paralyse的现在分词 ); 使不能正常活动
 paralysis	5	pә'rælisis	n. 麻痹, 停顿, 瘫痪	[医] 麻痹, 瘫痪
 paralyst	10	'pærәlist	阻化剂, 抑制剂, 反催化剂
 paralytic	8	.pærә'litik	a. 麻痹的, 患麻痹的, 中风的	n. 麻痹患者, 中风患者
 paralytics	10	pærə'lɪtɪk	a. 麻痹的；瘫痪的；中风的	n. 中风患者；麻痹患者
 paralyze	5	'pærәlaiz	vt. 使瘫痪, 使麻痹	[医] 使麻痹, 使瘫痪
-paralyzed	7		a. 瘫痪的；麻痹的
-paralyzes	10	ˈpærəˌlaɪziz	v. 使瘫痪, 使麻痹( paralyze的第三人称单数 ); 使不能正常活动
-paralyzing	8	ˈpærəˌlaɪzɪŋ	v. 使瘫痪, 使麻痹( paralyze的现在分词 ); 使不能正常活动
+paralyzed	5		a. 瘫痪的；麻痹的
+paralyzes	5	ˈpærəˌlaɪziz	v. 使瘫痪, 使麻痹( paralyze的第三人称单数 ); 使不能正常活动
+paralyzing	5	ˈpærəˌlaɪzɪŋ	v. 使瘫痪, 使麻痹( paralyze的现在分词 ); 使不能正常活动
 paramagenta	10	,pærәmә'dʒentә	(=parafuchsin)副品红
 paramagnetic	9	.pærәmæg'netik	a. 顺磁性的	n. 顺磁物质
 paramagnetism	10	.pærә'mægnitizm	n. 顺磁性	[化] 顺磁性
@@ -1580,7 +1580,7 @@ paramecium	9	.pærә'mi:siәm	n. 草履虫	[医] 草履虫属
 paramedian	10	,pærә'mi:diәn	a. 正中旁的,靠近中央的
 paramedic	5	'pærәmedik	n. 伞兵军医, 伞降急救人员
 paramedical	9	,pærә'medikәl	[医] 关系医学的, 与医学有关的
-paramedics	9	pærə'medɪks	n. <美>护理人员, 医务辅助人员( paramedic的名词复数 )
+paramedics	5	pærə'medɪks	n. <美>护理人员, 医务辅助人员( paramedic的名词复数 )
 paramelaconite	10	,pærәmә'lækә,nait	锥黑铜矿
 paramelitensis	10	'pærә,meli'tensis	副波状热
 paramenia	10	,pærә'mi:niә	月经紊乱
@@ -1593,7 +1593,7 @@ parametrism	10	,pærә'metrizәm	阔韧带痉痛
 parametritis	10	,pærәmi'traitis	子宫旁(组织)炎
 parametrix	10	,pærә'metriks	拟基本解奇异函数
 parametrize	10	pә'ræmitraiz	vt.确定…的参数 , 用参数表示
-paramilitaries	10	ˌpærəˈmɪlɪˌteri:z	n. 与正规军有联系的( paramilitary的复数形式 ); 辅助正规军的; 像正规军的; 企图作正规军使用的
+paramilitaries	6	ˌpærəˈmɪlɪˌteri:z	n. 与正规军有联系的( paramilitary的复数形式 ); 辅助正规军的; 像正规军的; 企图作正规军使用的
 paramilitarism	10	,pærә'militәrizәm	n. 副军国主义,准军国主义
 paramilitarist	10	,pærә'militәrist	n. (尤指北爱尔兰的)准军事部队成员
 paramilitary	6	.pærә'militәri	a. 辅助军事的
@@ -1611,7 +1611,7 @@ paramount	5	'pærәmaunt	n. 首长, 最高当局	a. 最重要的, 最高的, 至
 paramountcy	10	'pærәmauntsi	n. 最高权威, 主权, 至上, 杰出	[法] 至上, 首要, 最高
 paramountship	10	'pærә,majntʃip	n. 最高权威
 paramour	8	'pærә.muә	n. 情夫, 情妇, 情人	[法] 奸夫, 奸妇
-paramours	10	ˈpærəmuəz	n. 情夫, 情妇, <古>情人( paramour的名词复数 )
+paramours	8	ˈpærəmuəz	n. 情夫, 情妇, <古>情人( paramour的名词复数 )
 paramphistome	10	,pæ,ræm'fistәum	同口虫
 paramucin	10	,pærә'mju:sin	副粘蛋白, 异粘激素
 paramudras	10	,pærә'mju:drәs	[地质]超结核
@@ -1636,9 +1636,9 @@ parang	10	'pɑ:rɑ:ŋ	n. 帕兰刀(马来人用的带鞘砍刀)
 parangi	10	pә'rændʒi	雅司病
 paranoia	5	.pærә'nɒiә	n. 偏执狂, 多疑症	[法] 妄想狂, 偏执狂
 paranoiac	9	pærә'nɒiæk	a. 偏执狂的	n. 偏执狂患者
-paranoiacs	10	,pærə'nɔiæk	n. 偏执狂患者；妄想狂者	a. 偏执狂的
+paranoiacs	9	,pærə'nɔiæk	n. 偏执狂患者；妄想狂者	a. 偏执狂的
 paranoid	5	'pærәnɔid	a. (似)患妄想狂的, (似)患偏执狂的	n. 患妄想狂的人
-paranoids	10	ˈpærəˌnɔɪdz	n. 偏执狂, 妄想症患者( paranoid的复数形式 )
+paranoids	5	ˈpærəˌnɔɪdz	n. 偏执狂, 妄想症患者( paranoid的复数形式 )
 paranorm	10	'pærәnɔ:m	仿模, 仿范数
 paranormal	7	.pærә'nɒ:mәl	a. 超过正常的, 超过科学可知范围的	[医] 轻度异常的
 paranosis	10	,pærә'nәusis	因病获益
@@ -1660,7 +1660,7 @@ parapetaloid	10	,pærә'petәlɔid	副花瓣状的
 parapetalous	10	,pærә'petәlәs	副花瓣的
 parapetalum	10	,pærә'petәlәm	副花瓣
 parapeted	10	'pærәpitid,-pet-	a. 筑有胸墙的, 筑有护墙的, 筑有栏杆的
-parapets	10	ˈpærəpits	n. 护墙, 矮墙( parapet的复数形式 ); <军>（战壕前作掩护用的）胸墙
+parapets	6	ˈpærəpits	n. 护墙, 矮墙( parapet的复数形式 ); <军>（战壕前作掩护用的）胸墙
 paraph	10	'pærәf	n. 签名末尾的花笔, 花押	[法] 签名后的划押, 花押
 parapharyngeal	9	pærəfə'rɪndʒi:əl	[医]咽旁的
 paraphasia	10	.pærә'feiziә	n. 语言错乱, 错语症	[医] 言语错乱, 错语
@@ -1671,8 +1671,8 @@ paraphing	10	'pæræf	n. （用以防止伪冒的）花押；签名后的花笔
 paraphobia	10	,pærә'fәubiә	[心理]轻度恐怖
 paraphrasable	10	'pærə,freɪzəbl	可做释义的	可解述的	可改写的
 paraphrase	6	'pærәfreiz	n. 释义, 解述, 改写	vt. 改写, 解述	vi. 释义, 意译
-paraphrased	9	ˈpærəˌfreɪzd	v. 释义, 意译( paraphrase的过去式和过去分词 )
-paraphrases	10	ˈpærəˌfreɪziz	n. 释义, 意译( paraphrase的名词复数 )	v. 释义, 意译( paraphrase的第三人称单数 )
+paraphrased	6	ˈpærəˌfreɪzd	v. 释义, 意译( paraphrase的过去式和过去分词 )
+paraphrases	6	ˈpærəˌfreɪziz	n. 释义, 意译( paraphrase的名词复数 )	v. 释义, 意译( paraphrase的第三人称单数 )
 paraphrasia	10	,pærә'freiziә	言语无序, 言语倒错
 paraphrasis	10	pә'ræfrәsis	n. 释义,意译, 变换措辞
 paraphrast	10	'pærәfræst	释义[意译]者
@@ -1728,7 +1728,7 @@ pararescuer	10	'pærə,reskjuː	n. [美国英语]伞降救援, 伞投人员进�
 pararipples	10	,pærә'riplz	[地质]超波痕
 parartis	10	pә'rɑ:tis	侧关节点
 pararuminant	10	,pærә'ru:minәnt	n. 类反刍动物
-paras	10	ˈpærəz	n. <英><非正>伞兵部队, 空降部队; <口>帕拉胶( para的复数形式 )
+paras	4	ˈpærəz	n. <英><非正>伞兵部队, 空降部队; <口>帕拉胶( para的复数形式 )
 parasail	9	'pærәseil	n. 帆伞,滑翔伞
 parasailing	10	'pærә,seiliŋ	n. [体](由汽船、汽车等牵引在空中滑翔的) 帆伞运动
 parasal	10	'pærәsl	对氨基水杨酸
@@ -1768,7 +1768,7 @@ parasitosis	10	,pærәsai'tәusis	n. 寄生虫病	[医] 寄生物病, 寄生虫�
 parasitotrope	10	,pærә'saitә,trәup	(=parasitotropic)亲寄生虫的
 paraslene	10	,pærә'sli:nә	幻月, 假月
 parasol	7	'pærәsɒl	n. 阳伞, 伞翼机
-parasols	10	ˈpærəˌsɔ:lz	n. 太阳伞( parasol的复数形式 )
+parasols	7	ˈpærəˌsɔ:lz	n. 太阳伞( parasol的复数形式 )	n. 阳伞, 伞翼机
 paraspecific	10	,pærәspe'sifik	旁特异性药的
 parasphere	10	'pærәsfiә	仿球
 paraspinal	9	pæ'rɑ:spɪnl	[医]脊柱旁的
@@ -1832,8 +1832,8 @@ paratripsis	10	,pærә'tripsis	刺激
 paratriptica	10	,pærә'triptikә	防衰剂
 paratroop	8	'pærәtru:p	n. 伞兵部队
 paratrooper	7	'pærәtru:pә	n. 伞兵
-paratroopers	10	ˈpærətru:pəz	n. 伞兵( paratrooper的复数形式 )
-paratroops	10	'pærәtru:ps	n. 伞兵部队
+paratroopers	7	ˈpærətru:pəz	n. 伞兵( paratrooper的复数形式 )
+paratroops	8	'pærәtru:ps	n. 伞兵部队
 paratrophic	10	,pærә'trɔfik	a. (活物)寄生的
 paratuberculin	10	,pærәtju(:)'bә:kjulin	副结核(杆)菌素
 paratuberculosis	8	,pærәtju,bә:kju'lәusis	[医] 类结核; 副结核
@@ -1868,7 +1868,7 @@ parazone	10	'pærә,zәun	明带
 parazoon	10	,pærә'zәuɔn	动物寄生虫
 parbald	10	'pɑ:bɔld	秃掉一部分的
 parboil	9	'pɑ:bɒil	vt. 煮半熟, 使过热
-parboiling	10	'pɑ:bɔɪlɪŋ	v. 煮半熟, 使过热( parboil的现在分词 )
+parboiling	9	'pɑ:bɔɪlɪŋ	v. 煮半熟, 使过热( parboil的现在分词 )
 parbuckle	10	'pɑ:bʌkl	n. 套拉索	vt. 用套拉索拉上
 parc	8		abbr. 帕洛阿尔托研究中心（Palo Alto Research Center）
 parce	10	pɑ:s	稀疏的
@@ -1883,18 +1883,18 @@ parcel up	4		把…打成包裹,包装,捆扎
 parcelgilt	10	'pɑ:sәl^ilt	a. 局部镀金的,(杯等)内表面镀金的
 parcellation	10	,pɑ:sә'leiʃәn	n. (土地等的)分割
 parcelpost	10	ˊpaːslpoust	n. U包裹邮递;C包裹邮务处;邮包,包裹邮件
-parcels	10	ˈpɑ:səlz	n. 包裹( parcel的名词复数 ); 一块地
+parcels	4	ˈpɑ:səlz	n. 包裹( parcel的名词复数 ); 一块地
 parcenary	10	'pɑ:sinәri	n. 共同继承	[法] 共同继承
 parcener	10	'pɑ:sinә(r)	n. 共同继承人	[法] 共同继承人
 parch	9	pɑ:tʃ	vt. 烤, 烘, 使干透	vi. 烤干, 焦干
 parched	6	pɑ:tʃt	a. 炒过的, 焦的, 干透的
-parches	10	pɑ:tʃiz	v. （使）焦干, （使）干透( parch的第三人称单数 ); 使（某人）极口渴
+parches	9	pɑ:tʃiz	v. （使）焦干, （使）干透( parch的第三人称单数 ); 使（某人）极口渴
 parchettite	10	pɑ:'ʃetait	多白粗玄岩
-parching	10	'pɑ:tʃiŋ	a. 烘烤似的, 焦干似的
+parching	9	'pɑ:tʃiŋ	a. 烘烤似的, 焦干似的
 parchita	10	'pɑ:kitә	西番莲
 parchment	6	'pɑ:tʃmәnt	n. 羊皮纸, 毕业文凭, 学位证书
 parchmentize	10	'pɑ:tʃmәn,taiz	羊皮化
-parchments	10	ˈpɑ:tʃmənts	n. 羊皮纸( parchment的复数形式 ); 文凭; 上等纸; 羊皮纸古文稿
+parchments	6	ˈpɑ:tʃmənts	n. 羊皮纸( parchment的复数形式 ); 文凭; 上等纸; 羊皮纸古文稿
 parchmoid	10	'pɑ:tʃmɔid	(高度光滑的)假羊皮纸, 仿羊皮纸
 parchmyn	10	'pɑ:tʃmin	仿羊皮纸
 parcidentate	10	,pɑ:si'denteit	少齿的
@@ -1909,15 +1909,15 @@ pardon	4	'pɑ:dn	n. 原谅, 赦免	vt. 宽恕, 原谅
 pardon me	4		对不起,请原谅,请再说一边
 pardonable	9	'pɑ:dnәbl	a. 可原谅的, 难怪的	[法] 可赦免的, 可宽恕的
 pardonably	10	'pɑ:dnəblɪ	adv. 可原谅地, 可宽恕地
-pardoned	10	ˈpɑ:dənd	v. 宽恕( pardon的过去式和过去分词 ); 原谅; 赦免; 特赦
+pardoned	4	ˈpɑ:dənd	v. 宽恕( pardon的过去式和过去分词 ); 原谅; 赦免; 特赦
 pardoner	10	'pɑ:dәnә(r)	n. 宽恕的人, 卖赦罪符者
-pardoning	10	ˈpɑ:dənɪŋ	v. 宽恕( pardon的现在分词 ); 原谅; 赦免; 特赦
-pardons	10	ˈpɑ:dənz	v. 宽恕( pardon的第三人称单数 ); 原谅; 赦免; 特赦
+pardoning	4	ˈpɑ:dənɪŋ	v. 宽恕( pardon的现在分词 ); 原谅; 赦免; 特赦
+pardons	4	ˈpɑ:dənz	v. 宽恕( pardon的第三人称单数 ); 原谅; 赦免; 特赦
 pardy	10	pɑ:'di:	adv. & int.<古>肯定,当然,无疑,确实(发誓时用 )
 pare	6	pєә	vt. 剥, 削, 消减
 parectasia	10	,pærek'teisiә	(=parectasis)膨胀过度
 parectropia	10	,pærek'trәupiә	(精神性)运用不能, 失用症
-pared	10	peəd	v. 削皮( pare的过去式和过去分词 ); 削掉; 修剪（指甲等）; 逐步减小（数量或体积）
+pared	6	peəd	v. 削皮( pare的过去式和过去分词 ); 削掉; 修剪（指甲等）; 逐步减小（数量或体积）
 pared-down	10	'peədd'aʊn	adj. 压缩的；简化的
 paredrine	10	pә'redrin	帕勒德林, 新麻黄
 paredrinol	10	,pæri'drinɔl	对-２-甲氨丙基苯酚
@@ -1951,7 +1951,7 @@ parental leave	4	pəˈrentl li:v	育婴假, 亲子假
 parentally	10	'pərentəlɪ	adv. 父母般地; 像双亲地
 parented	10	'peər(ə)nt	n. 父亲（或母亲）；父母亲；根源	n. (Parent)人名；(法)帕朗；(英、西)帕伦特
 parenteral	8	pæ'rentәrәl	a. 非肠道的, 不经肠道的	[医] 肠胃外的, 不经肠的
-parentheses	10	pә'renθisi:s	pl. 圆括号, 插入语, 插曲
+parentheses	6	pә'renθisi:s	pl. 圆括号, 插入语, 插曲
 parenthesis	6	pә'renθisis	n. 圆括号, 插入语, 附带, 插曲
 parenthesize	10	pә'renθisaiz	vt. 将...加上圆括号, 加插入语于
 parenthetic	10	,pærәn'θetik	a. 作为插入语的, 作为附带说明的, 作为附加注解的, 放在括号里的, (喻)插曲的
@@ -1961,12 +1961,12 @@ parenthood	6	'perәnthud	n. 父母身分
 parenting	4	'pεәrәntiŋ	n. 父母对子女的养育
 parentiside	10	pә'rentisaid	弑父母, 弑亲
 parentless	9	'peәrәntlis	[法] 无父母的
-parents	8		n. 父母；双亲（parent的复数）
+parents	1		n. 父母；双亲（parent的复数）	n. 父母, 父母亲, 根源	[法] 父亲, 母亲, 根源
 parenzyme	10	'pærәnzaim	(=trypsin)胰蛋白酶
 parepididymis	10	,pærepi'didimis	旁睾
 parepithymia	10	,pærepi'θimiә	欲望异常
 parergon	10	pæ'rә:gɒn	n. 副业, 辅助装饰, (音乐、文学)小品
-pares	10	peəz	v. 削皮( pare的第三人称单数 ); 削掉; 修剪（指甲等）; 逐步减小（数量或体积）
+pares	6	peəz	v. 削皮( pare的第三人称单数 ); 削掉; 修剪（指甲等）; 逐步减小（数量或体积）
 paresis	9	'pærisis	n. 局部麻痹	[医] 轻瘫; 麻痹性痴呆
 paresthesia	9	,pæris'θi:ʒiә	[医] 感觉异常
 paretic	10	pә'retik	a. 局部麻痹的	[医] 麻痹性痴呆的; 轻瘫的
@@ -2000,7 +2000,7 @@ parhormone	10	pɑ:'hɔ:mәun	副激素, 类激素
 pari-mutuel	10	,pæri'mju:tjuәl	n. 赛马赌博之彩金, 赛马赌金计算器
 paria	10	'peәriә	(pl. pariae)内唇侧区(金龟子幼虫)
 pariah	7	pә'raiә	n. 贱民(印度的最低阶级), 被放逐者
-pariahs	10	pəˈraɪəz	n. 被社会遗弃者( pariah的复数形式 ); <史>贱民
+pariahs	7	pəˈraɪəz	n. 被社会遗弃者( pariah的复数形式 ); <史>贱民
 paricine	10	'pærisi:n	杷日辛(一种生物碱)
 paridigitate	10	,pærә'didʒiteit	a. 每只脚上趾数相等的
 paridrosis	10	,pæri'drәusis	(=parahidrosis)汗分泌异常
@@ -2012,18 +2012,18 @@ parietin	10	'pæriәtin	蜈蚣苔素
 parietitis	10	pә,raiә'taitis	(器官)壁层炎
 parigenin	10	,pæri'dʒi:nin	洋菝葜皂角苷配基
 parigenitals	10	,pæri'dʒenitәls	臀蜡孔
-paring	8	'pєәriŋ	n. 削皮, 削下的皮, 刨花
-parings	10	ˈpeərɪŋz	n. 削下的皮( paring的复数形式 )
+paring	6	'pєәriŋ	n. 削皮, 削下的皮, 刨花
+parings	6	ˈpeərɪŋz	n. 削下的皮( paring的复数形式 )	n. 削皮, 削下的皮, 刨花
 paris	2	'pæris	n. 巴黎	[医] 重楼属
 parish	2	'pæriʃ	n. 教区, 堂区	[法] 救贫区, 教区
 parish clerk	3	ˈpærɪʃ klɑ:k	n. 教区执事
 parish council	2	ˈpærɪʃ ˈkaunsl	n. 行政堂区委员会
-parishes	10	ˈpærɪʃiz	n. 教区( parish的复数形式 ); 郡以下的地方行政区; 知识领域; 职权范围
+parishes	2	ˈpærɪʃiz	n. 教区( parish的复数形式 ); 郡以下的地方行政区; 知识领域; 职权范围
 parishing	10	'pærɪʃ	n. 教区(郡下的分区，有教堂和牧师)；[英国英语]地方自治区；行政区
 parishioner	5	pә'riʃәnә	n. 教民
-parishioners	10	pəˈriʃənəz	n. 教区居民( parishioner的复数形式 )
+parishioners	5	pəˈriʃənəz	n. 教区居民( parishioner的复数形式 )
 parisian	6	pә'rizjәn	n. 巴黎人	a. 巴黎的, 巴黎人的
-parisians	10	pəˈrizjənz	n. 巴黎人( Parisian的复数形式 )
+parisians	6	pəˈrizjənz	n. 巴黎人( Parisian的复数形式 )	n. 巴黎人	a. 巴黎的, 巴黎人的
 parisienne	9	pәrizi'en	n. & adj.巴黎妇人(的),巴黎女子(的)
 parisite	10	'pæri,sait	氟菱钙铈矿
 parison	10	'pærisәn	n. 型坯；半成品
@@ -2040,9 +2040,9 @@ park-keeper	10	'pɑ:kk'i:pər	n. 公园管理员；守园人
 parka	6	'pɑ:kә	n. 皮制连帽大衣, 派克大衣
 parkacine	10	'pɑ:kәsi:n	帕卡辛
 parkade	10	pɑ:ˈkeɪd	abbr. parking arcade 停车拱廊
-parkas	10	ˈpɑ:kəz	n. 风雪大衣( parka的复数形式 )
+parkas	6	ˈpɑ:kəz	n. 风雪大衣( parka的复数形式 )	n. 皮制连帽大衣, 派克大衣
 parke	8		n. (Parke)人名；(英、西、瑞典)帕克
-parked	6		a. 已泊车的
+parked	1		a. 已泊车的
 parkelp	10	'pɑ:kelp	褐藻类(制)食品
 parker	4	'pɑ:kә	n. 停放车辆的人
 parker house roll	4		把精液射进面包卷面团后端上餐桌的恶作剧（粗俗）
@@ -2055,13 +2055,13 @@ parkette	10	'pɑ:ket	n. [加拿大英语](备有椅凳及儿童娱乐设施的)�
 parkhurst	9		n. (Parkhurst)人名；(英)帕克赫斯特
 parkin	7	'pɑ:kin	n. 麦片姜饼
 parkine	10	'pɑ:ki:n	派克木碱
-parking	3	'pɑ:kiŋ	n. 停车	a. 停车的
-parking area	3	ˈpɑ:kɪŋ ˈɛəriə	停车场
+parking	1	'pɑ:kiŋ	n. 停车	a. 停车的
+parking area	1	ˈpɑ:kɪŋ ˈɛəriə	停车场
 parking brake	4	ˈpɑ:kɪŋ breik	停车制动
 parking garage	3	ˈpɑ:kɪŋ ˈɡærɑ:ʒ	n. <美>汽车停车场
-parking lot	3	'pɑ:kiŋ	停车场
-parking lots	3		停车场
-parking space	3	ˈpɑ:kɪŋ speis	n. 停车位
+parking lot	1	'pɑ:kiŋ	停车场
+parking lots	1		停车场
+parking space	1	ˈpɑ:kɪŋ speis	n. 停车位
 parkinson	5	'pɑ:kinsәn	n. 帕金森（姓氏）；帕金森（全名詹姆士?帕金森, 英国医生, 帕金森症即以他的姓氏命名）
 parkinsonism	10	'pɑ:kinsәnizm	n. 震颤(性)麻痹, 帕金森神经机能障碍症	[医] 帕金森氏综合征
 parkish	10	'pɑ:kiʃ	公园(似)的
@@ -2069,31 +2069,31 @@ parkland	6	'pɑ:k.lænd	n. 公用场地；有树丛的开阔草地
 parkman	10	'pa:kmən	n. 帕克曼（姓氏）
 parkside	9		n. 园畔酒店
 parkway	7	'pɑ:kwei	n. 公园道路, 驾车专用道路
-parkways	10	ˈpɑ:kˌweɪz	n. <美>（有草木的）大路, 绿化道路, 林阴大道( parkway的复数形式 )
+parkways	7	ˈpɑ:kˌweɪz	n. <美>（有草木的）大路, 绿化道路, 林阴大道( parkway的复数形式 )
 parky	10	'pɑ:ki	a. 寒冷的
 parlance	7	'pɑ:lәns	n. 说法, 说话的方式方法, 用语	[法] 说法, 用语, 发言
 parlando	10	pɑ:'lɑ:ndәu	[意][音]朗诵调(的), 语言式(的)
 parlay	7	'pɑ:li	n. 连本带利的赌	vt. 连本带利的赌, 使增值, 成功地利用
-parlayed	10	ˈpɑ:lid	v. 连本带利地赌博, 使增值( parlay的过去式和过去分词 )
-parlaying	10	ˈpɑ:liŋ	v. 连本带利地赌博, 使增值( parlay的现在分词 )
-parlays	10	ˈpɑ:liz	v. 连本带利地赌博, 使增值( parlay的第三人称单数 )
+parlayed	7	ˈpɑ:lid	v. 连本带利地赌博, 使增值( parlay的过去式和过去分词 )
+parlaying	7	ˈpɑ:liŋ	v. 连本带利地赌博, 使增值( parlay的现在分词 )
+parlays	7	ˈpɑ:liz	v. 连本带利地赌博, 使增值( parlay的第三人称单数 )
 parle	10	pɑ:l	v. (与…)谈判, (与…)谈话
 parlement	9	'pɑ:lәmәnt	n. (法国大革命前的)最高法院
 parley	8	'pɑ:li	n. 会谈, 谈判	vi. 会谈, 谈判	vt. 讲
-parleyed	10	'pɑːlɪ	n. 谈判；会谈	vt. 谈判；会谈	n. (Parley)人名；(英)帕利
-parleying	10	'pɑːlɪ	n. 谈判；会谈	vt. 谈判；会谈	n. (Parley)人名；(英)帕利
-parleys	10	ˈpɑ:li:z	n. 和谈, 谈判( parley的名词复数 )
+parleyed	8	'pɑːlɪ	n. 谈判；会谈	vt. 谈判；会谈	n. (Parley)人名；(英)帕利
+parleying	8	'pɑːlɪ	n. 谈判；会谈	vt. 谈判；会谈	n. (Parley)人名；(英)帕利
+parleys	8	ˈpɑ:li:z	n. 和谈, 谈判( parley的名词复数 )
 parleyvoo	10	.pɑ:li'vu:	n. 法语, 法国人	vi. 讲法语
 parliament	1	'pɑ:lәmәnt	n. 国会, 议会	[法] 会议, 国会, 议院
 parliamental	10	,pɑ:lә'mentәl	a. <古>=parliamentary
 parliamentarian	6	'pɑ:lәmen'teәriәn	n. 议会法规专家, 国会议员, 熟悉议会法规而又有经验的议员
-parliamentarians	10	ˈpɑ:ləmenˈteəriənz	n. 议事法规专家, 国会议员( parliamentarian的复数形式 )
+parliamentarians	6	ˈpɑ:ləmenˈteəriənz	n. 议事法规专家, 国会议员( parliamentarian的复数形式 )
 parliamentarism	10	.pɑ:lә'mentәrizm	n. 议会制政体, 议会制度	[法] 议会政治, 议会制度
 parliamentary	3	.pɑ:lә'mentәri	a. 国会的, 议会的, 议会制度的
 parliamentary agent	3	ˌpɑ:ləˈmentəri: ˈeidʒənt	n. 议会中为某党派效力的议员，政党法律顾问
 parliamentary democracy	3		议会民主制
 parliamentary secretary	3		政务次官（大臣掌管的政府部门的议员）
-parliaments	10	ˈpɑ:ləmənts	n. 议会, 国会( parliament的复数形式 ); 一届议会的会期
+parliaments	1	ˈpɑ:ləmənts	n. 议会, 国会( parliament的复数形式 ); 一届议会的会期
 parlimentarian	10	,pɑ:lәmen'teәriәn	a. 议会的, 国会的	n. 议院法规专家, 议会雄辩家, [英]国会议员
 parlkaline	10	'pɑ:lkәlain	过碱性
 parlodion	10	pɑ:'lәudiәn	火棉胶片
@@ -2103,11 +2103,11 @@ parlor car	4	ˈpɑ:lə kɑ:	n. 特等豪华铁路客车
 parlor game	4	ˈpɑ:lə ɡeim	n. 室内游戏
 parlor grand	4		(长度介于平台钢琴与小型卧式钢琴之间的)客厅大钢琴
 parlor house	4		妓院
-parlors	10	ˈpɑ:ləz	n. 客厅( parlor的复数形式 ); 起居室; （旅馆中的）休息室; <美>（通常用来构成合成词）店
+parlors	4	ˈpɑ:ləz	n. 客厅( parlor的复数形式 ); 起居室; （旅馆中的）休息室; <美>（通常用来构成合成词）店
 parlour	5	'pɑ:lә	n. 客厅, 会客室, 雅座	a. 客厅的
 parlour game	5	ˈpɑ:lə ɡeim	n. 室内游戏
 parlourmaid	9	ˈpɑːləmeɪd	n. （侍候用餐, 负责应门等的）客厅女侍
-parlours	10	ˈpɑ:ləz	n. 客厅( parlour的复数形式 ); 接待室; 营业室; 业务室
+parlours	5	ˈpɑ:ləz	n. 客厅( parlour的复数形式 ); 接待室; 营业室; 业务室
 parlous	8	'pɑ:lәs	a. 危险的, 不易对付的, 精明的, 麻烦的	adv. 非常地, 极度地
 parly	10	'pɑ:li	[俚]=parliamentary train
 parma	7	'pɑ:mә	帕尔马[意大利北部城市]	n. 中度紫色, 深紫色
@@ -2124,8 +2124,8 @@ parochial	6	pә'rәukiәl	a. 教区的, 地方性的, 目光偏狭的
 parochialism	8	pә'rәjkiәlizәm	n. 教区制度, 地方观念, 眼界狭小
 parochor	10	'pærәkә	等张电容, 等张体积(克分子)
 parodic	8	pə'rɔdik	a. parody的变形
-parodied	10	ˈpærədi:d	v. 滑稽地模仿, 拙劣地模仿( parody的过去式和过去分词 )
-parodies	10	ˈpærədi:z	n. 拙劣的模仿( parody的名词复数 ); 恶搞; 滑稽的模仿诗文; 表面上模仿得笨拙但充满了机智用来嘲弄别人作品的作品	v. 滑稽地模仿, 拙劣地模仿( parody的第三人称单数 )
+parodied	5	ˈpærədi:d	v. 滑稽地模仿, 拙劣地模仿( parody的过去式和过去分词 )
+parodies	5	ˈpærədi:z	n. 拙劣的模仿( parody的名词复数 ); 恶搞; 滑稽的模仿诗文; 表面上模仿得笨拙但充满了机智用来嘲弄别人作品的作品	v. 滑稽地模仿, 拙劣地模仿( parody的第三人称单数 )
 parodist	10	'pærәdist	n. 模仿诗文作者, 打油诗作者, 诙谐文作者
 parodistic	10	'pærədɪstɪk	讽刺性模仿的
 parodists	10	'pærədɪst	n. 诙谐文作者；打油诗作者
@@ -2136,18 +2136,18 @@ parodontology	10	,pærәdɔn'tɔlәdʒi	牙周病学
 parodontopathy	10	,pærәdɔn'tɔpәθi	牙周病
 parodos	10	'pærәdɔs	n. (古希腊戏剧中的)合唱队登场, 合唱队登场时唱的歌, 合唱队登场的通道
 parody	5	'pærәdi	n. 打油诗文, 诙谐的模仿诗文, 拙劣的模仿	vt. 拙劣模仿, 作模仿诗文
-parodying	10	ˈpærədi:ɪŋ	v. 滑稽地模仿, 拙劣地模仿( parody的现在分词 )
+parodying	5	ˈpærədi:ɪŋ	v. 滑稽地模仿, 拙劣地模仿( parody的现在分词 )
 parodynia	10	,pærә'diniә	(=dystocia)难产
 paroemiographer	10	pә,ri:mi'ɔ^rәfә(r)	n. 谚语写作者, 谚语汇编者
 parogen	10	'pærәdʒin	石蜡液剂
 parol	10	pә'rәul	n. 口头言词	a. 口头的
 parole	4	pә'rәul	n. 假释, 誓言, 释放宣言	vt. 宣誓后释放, 使假释出狱
-paroled	9	pəˈrəʊld	v. 假释, 使获假释( parole的过去式和过去分词 )
+paroled	4	pəˈrəʊld	v. 假释, 使获假释( parole的过去式和过去分词 )
 parolee	8	pә,rәu'li:	n. 假释犯	[法] 获假释者, 假释犯
 parolees	10	pə,rəʊ'liː	n. 假释犯；获假释者；凭誓获释者
-paroles	10	pəˈrəʊlz	n. 假释, 有条件释放( parole的名词复数 )	v. 假释, 使获假释( parole的第三人称单数 )
+paroles	4	pəˈrəʊlz	n. 假释, 有条件释放( parole的名词复数 )	v. 假释, 使获假释( parole的第三人称单数 )
 paroline	10	'pærәlin	液体石油膏, 石腊油, 矿脂
-paroling	10	pəˈrəʊlɪŋ	v. 假释, 使获假释( parole的现在分词 )
+paroling	4	pəˈrəʊlɪŋ	v. 假释, 使获假释( parole的现在分词 )
 parolivary	10	pæ'rɔlivәri	橄榄体旁的
 paromomycetin	10	,pærәmәu'maisitin	巴龙菌素
 paroniria	10	,pærә'niәriә	恶梦, 魇梦
@@ -2184,7 +2184,7 @@ paroxetine	10	pə'rɒkstaɪn	帕罗西汀
 paroxysm	8	'pærәksizәm	n. 发作, 突发	[医] 发作, 阵发
 paroxysmal	9	,pærәk'sizmәl	a. 发作性的, 突发性的
 paroxysmic	10	,pærәk'sizmik	a. 发作性的, 突发性的
-paroxysms	10	ˈpærəkˌsɪzəmz	n. 突然发作, 发作, 阵发( paroxysm的复数形式 )
+paroxysms	8	ˈpærəkˌsɪzəmz	n. 突然发作, 发作, 阵发( paroxysm的复数形式 )
 paroxytone	10	pæ'rɒksitәun	a. 倒数第二音节重读的	n. 倒数第二音节重读
 parpanit	10	'pɑ:pænit	帕潘尼特, 盐酸苯基环戊甲酸二乙氨基乙酯
 parpon	10	'pɑ:pɔŋ	[南非]帕尔庞(聚酰胺纤维)
@@ -2194,14 +2194,14 @@ parquetry	10	'pɑ:kitri	n. 镶木细工, 镶木地板
 parquine	10	'pɑ:kwin	夜香树碱
 parr	8	pɑ:	n. 幼鲑
 parramatta	10	,pærә'mætә	n. 棉毛交织的一种棉布
-parred	10	pɑ:d	v. 平均( par的过去式和过去分词 ); 平价; 同等; （高尔夫球中的）标准杆数
+parred	4	pɑ:d	v. 平均( par的过去式和过去分词 ); 平价; 同等; （高尔夫球中的）标准杆数
 parricidal	10	.pæri'saidl	a. 杀父母的, 杀长辈的, 杀主人的, 叛逆罪的
 parricide	9	'pærisaid	n. 杀尊亲, 杀长辈, 杀主人, 叛逆罪	[法] 杀父母, 杀父母罪, 杀亲罪
-parricides	10	'pærɪsaɪd	n. 杀父母（罪）；杀尊亲；叛逆
+parricides	9	'pærɪsaɪd	n. 杀父母（罪）；杀尊亲；叛逆
 parridge	10	'pɑ:ridʒ	n. 麦片粥, 粥, <俚>服刑
-parried	10	ˈpæri:d	v. 挡开, 避开, 闪开（打击、武器）( parry的过去式和过去分词 )
-parries	10	ˈpæri:z	v. 挡开, 避开, 闪开（打击、武器）( parry的第三人称单数 )
-parring	10	pɑ:ɪŋ	v. 平均( par的现在分词 ); 平价; 同等; （高尔夫球中的）标准杆数
+parried	5	ˈpæri:d	v. 挡开, 避开, 闪开（打击、武器）( parry的过去式和过去分词 )
+parries	5	ˈpæri:z	v. 挡开, 避开, 闪开（打击、武器）( parry的第三人称单数 )
+parring	4	pɑ:ɪŋ	v. 平均( par的现在分词 ); 平价; 同等; （高尔夫球中的）标准杆数
 parris	9		n. (Parris)人名；(英、法、西)帕里斯
 parrish	9	'pæriʃ	帕里什(姓氏)
 parroket	10	'pærәket	n. (=parroquet,=parakeet)[鸟]长尾小鹦鹉
@@ -2214,29 +2214,29 @@ parrotfish	9	'pærәtfiʃ	n. [鱼]鹦嘴鱼, 隆头鱼
 parroting	10	ˈpærətɪŋ	v. 机械地重复( parrot的现在分词 ); 鹦鹉学舌
 parrotlike	10	'pærət	a. 鹦鹉般的
 parrotry	10	'pærәtri	n. 学舌
-parrots	10	ˈpærəts	n. 鹦鹉( parrot的名词复数 ); 应声虫, 学舌者	v. 机械地重复( parrot的第三人称单数 ); 鹦鹉学舌
+parrots	5	ˈpærəts	n. 鹦鹉( parrot的名词复数 ); 应声虫, 学舌者	v. 机械地重复( parrot的第三人称单数 ); 鹦鹉学舌
 parry	5	'pæri	vt. 挡开, 回避, 闪避的回答	n. 挡开, 回避, 闪避的回答
-parrying	10	ˈpæri:ɪŋ	v. 挡开, 避开, 闪开（打击、武器）( parry的现在分词 )
+parrying	5	ˈpæri:ɪŋ	v. 挡开, 避开, 闪开（打击、武器）( parry的现在分词 )
 parscope	10	'pɑ:skәup	(气象雷达)示波器
 parse	7	pɑ:s	vt. 从语法上分析	[计] 分列
 parsec	9	'pɑ:sek	n. 秒差距(天体距离单位)
-parsed	10	pɑ:st	v. 从语法上描述或分析（词句等）( parse的过去式和过去分词 )
+parsed	7	pɑ:st	v. 从语法上描述或分析（词句等）( parse的过去式和过去分词 )
 parser	8	'pɑ:sә	[计] 分析程序
-parses	10	pɑ:siz	v. 从语法上描述或分析（词句等）( parse的第三人称单数 )
+parses	7	pɑ:siz	v. 从语法上描述或分析（词句等）( parse的第三人称单数 )
 parsettensite	10	pɑ:'setәnsait	红硅锰矿
 parshall	10	'pɑ:ʃæl	巴歇尔氏测流量装置
 parsi	9	'pɑ:si:	n. (=Parsee)帕西人, 印度拜火教徒
 parsimonious	8	,pɑ:si'mәunjәs, -niәs	a. 过度节俭的, 吝啬小气的
 parsimoniously	10	paːsiˊmounjәsli	adv. 吝啬地
 parsimony	8	'pɑ:simәni	n. 过度节俭, 吝啬, 惜墨如金
-parsing	9	'pɑ:ziŋ	[计] 语法分析, 剖析
+parsing	7	'pɑ:ziŋ	[计] 语法分析, 剖析
 parsley	4	'pɑ:sli	n. 皱叶欧芹, 荷兰芹	[医] 绉叶石蛇床
 parsleyed	10	'pɑ:slid	a. 与欧芹一起煮的；(菜肴上)撒有欧芹的
 parsnip	7	'pɑ:snip	n. 欧洲防风草, 欧洲萝卜
-parsnips	10	ˈpɑ:snips	n. 欧洲防风草( parsnip的复数形式 )
+parsnips	7	ˈpɑ:snips	n. 欧洲防风草( parsnip的复数形式 )	n. 欧洲防风草, 欧洲萝卜
 parson	6	'pɑ:sn	n. 教区牧师
 parsonage	8	pɑ:snidʒ	n. 教区牧师的住所, 牧师住所
-parsonages	10	pɑ:snidʒz	n. 牧师住宅, 圣职薪俸( parsonage的复数形式 )
+parsonages	8	pɑ:snidʒz	n. 牧师住宅, 圣职薪俸( parsonage的复数形式 )
 parsoned	10	'pɑːs(ə)n	n. 教区牧师；堂区长；有俸禄的牧师；[口语](尤指新教的)教士；牧师
 parsoness	10	'pɑ:sәnis	n. <口>堂区牧师的妻子
 parsonic	10	pɑ:'sɒnik	a. 教区牧师的, 牧师的
@@ -2263,11 +2263,11 @@ partage	10	pɑ:'tɑ:ʒ	部分
 partake	6	pɑ:'teik	vt. 参与, 分担, 分享	vi. 分享, 参与, 带有
 partaken	@partake
 partaker	10	pɑ:'teikә	n. 参与者, 分享者
-partakes	10	pɑ:ˈteɪks	v. 参加( partake的第三人称单数 ); 参与; 吃; 喝
-partaking	9	pɑ:ˈteɪkɪŋ	v. 参加( partake的现在分词 ); 参与; 吃; 喝
+partakes	6	pɑ:ˈteɪks	v. 参加( partake的第三人称单数 ); 参与; 吃; 喝
+partaking	6	pɑ:ˈteɪkɪŋ	v. 参加( partake的现在分词 ); 参与; 吃; 喝
 partal	10	'pɑ:tәl	分娩的
 partan	10	'pɑ:tәn	n. <苏格兰>蟹
-parted	8	'pɑ:tid	a. 分开的
+parted	1	'pɑ:tid	a. 分开的
 parterre	8	pɑ:'teә	n. 花坛, 花圃, 正厅后座
 parthenicine	10	,pɑ:'θenisi:n	银胶菊碱
 partheniol	10	,pɑ:'θeniәl	银胶菊醇
@@ -2293,23 +2293,23 @@ partiality	7	.pɑ:ʃi'æliti	n. 偏心, 偏颇, 不公平, 特别喜欢, 癖好	
 partialize	10	'pɑ:ʃәlaiz	vt.使偏向一方,使偏心	vi.偏向一方,偏袒
 partialling	10	'pɑ:ʃllɪŋ	剔除
 partially	4	'pɑ:ʃәli	adv. 部分地, 一部分地, 不公平地
-partials	10	'pɑ:ʃәlz	[pl.][音]分音
+partials	3	'pɑ:ʃәlz	[pl.][音]分音
 partibility	10	,pɑ:ti'biliti	可分性, 可分的状态
 partible	10	'pɑ:tibl	a. (财产或遗产)可分的
 participable	10	pɑ:'tisipәbl,pә-	a. 可参与的,可分享的
 participance	10	pɑ:'tisipәns,pә-	n. 参与,分享
 participant	2	pɑ:'tisipәnt	n. 参加者, 参与者	a. 有份的, 参加的, 参与的
-participants	8	pɑ:'tɪsɪpənts	n. 参加者, 参与者; 参加者, 参与者( participant的名词复数 )	a. 有份的, 参与的
+participants	2	pɑ:'tɪsɪpənts	n. 参加者, 参与者; 参加者, 参与者( participant的名词复数 )	a. 有份的, 参与的
 participate	2	pɑ:'tisipeit	vi. 参加, 分享, 参与, 带有	vt. 分享, 分担
 participate in	2		参加, 参与, 分享
 participate of	2		带有, 含有
 participate with	2		和某人共享,分担某人…
-participated	10	pɑ:ˈtisipeitid	v. 参加, 参与( participate的过去式和过去分词 )
-participates	10	pɑ:ˈtisipeits	v. 参加, 参与( participate的第三人称单数 )
-participating	5		a. 由多人一起参加的, 由多方一起参加的, 股票使持有人有权参与分享的
+participated	2	pɑ:ˈtisipeitid	v. 参加, 参与( participate的过去式和过去分词 )
+participates	2	pɑ:ˈtisipeits	v. 参加, 参与( participate的第三人称单数 )
+participating	2		a. 由多人一起参加的, 由多方一起参加的, 股票使持有人有权参与分享的
 participation	3	.pɑ:tisi'peiʃәn	n. 参与, 分享	[经] 参与, 参股
 participational	10	pɑ:,tisi'peiʃәnәl,pә-	a. (观众)参与的
-participations	10	pɑː,tɪsɪ'peɪʃn	n. 参与；分享；参股
+participations	3	pɑː,tɪsɪ'peɪʃn	n. 参与；分享；参股
 participative	8	pɑ:'tɪsɪpeɪtɪv	a. 参与的, （尤指经营管理上）下级职员参与决策的
 participator	9	pɑ:'tisipeitә	n. 关系者, 参与者, 合作者, 分享者	[经] 参加者
 participatory	6	pɑ:'tisipeitәri	a. 吸引参与的, 供人分享的
@@ -2318,7 +2318,7 @@ participialize	10	,pɑ:ti'sipiәlaiz	vt.[语]使分词化,将(动词)变成分�
 participially	10	pɑ:'tɪsɪpɪəlɪ	作为分词
 participle	8	'pɑ:tisipl	n. 分词
 participled	10	'pɑ:tisipld	a. 受诅咒的
-participles	10	ˈpɑ:tɪˌsɪpəlz	n. <语>分词( participle的复数形式 )
+participles	8	ˈpɑ:tɪˌsɪpəlz	n. <语>分词( participle的复数形式 )
 particle	3	'pɑ:tikl	n. 颗粒, 粒子, 质点, 极小量	[化] 粒子; 质点
 particle beam	3	ˈpɑ:tikl bi:m	粒子束流
 particle board	3	ˈpɑ:tikl bɔ:d	碎料板，颗粒板，木屑板
@@ -2331,35 +2331,35 @@ particular	1	pә'tikjulә	n. 一项(或条、点), 个别项目, 详细说明	a.
 particularism	8	pә'tikjulәrizәm	n. 完全忠于一种理论, 特殊神宠论
 particularist	10	-rist	n. 同上主义者
 particularistic	8		特殊主义的
-particularities	10	pəˌtikjuˈlæritiz	n. 特性( particularity的名词复数 )
+particularities	7	pəˌtikjuˈlæritiz	n. 特性( particularity的名词复数 )
 particularity	7	pә.tikju'læriti	n. 特殊性, 特质, 个性, 细致, 苛求
 particularize	9	pә'tikjulәraiz	v. 详细说明, 列举, 使特殊
 particularized	9	pəˈtɪkjələˌraɪzd	v. 列举( particularize的过去式和过去分词 ); 逐一叙述; 详述; 特别指出
-particularizes	10	pəˈtɪkjələˌraɪziz	v. 列举( particularize的第三人称单数 ); 逐一叙述; 详述; 特别指出
-particularizing	10	pəˈtɪkjələˌraɪzɪŋ	v. 列举( particularize的现在分词 ); 逐一叙述; 详述; 特别指出
+particularizes	9	pəˈtɪkjələˌraɪziz	v. 列举( particularize的第三人称单数 ); 逐一叙述; 详述; 特别指出
+particularizing	9	pəˈtɪkjələˌraɪzɪŋ	v. 列举( particularize的现在分词 ); 逐一叙述; 详述; 特别指出
 particularly	1	pә'tikjjlәli	adv. 特别, 格外, 尤其, 详细地, 细致地
 particulars	5		n. 细节, 详细情况, 详情	[经] 细节, 摘要
 particulate	6	pә'tikjulit	n. 微粒	a. 微粒的
 particulated	10	pɑː'tɪkjʊlət; -eɪt; pə-	adj. 微粒的；颗粒的；粒子状的	n. 微粒；颗粒；粒子；气深胶粒子；(匀浆)分级
-particulates	10	pe'tɪkjələts	n. 微粒, 粒子( particulate的复数形式 )
+particulates	6	pe'tɪkjələts	n. 微粒, 粒子( particulate的复数形式 )
 partido	8		n. (Partido)人名；(西)帕蒂多
 partie	10	'pɑ:rtaɪ	abbr. participle 分词
 partied	10	'pɑ:rtaɪd	v. 为…举行社交聚会（party的过去式与过去分词形式）
 partier	10	pɑː'tiː	n. [法语]婚配的对象；理想配偶
-parties	8		n. 当事人；聚会；党派；政党机关；同行者（party的复数）
+parties	1		n. 当事人；聚会；党派；政党机关；同行者（party的复数）
 partimute	10	'pɑ:timju:t	聋哑者
-parting	5	'pɑ:tiŋ	n. 告别, 分歧处, 分界点	a. 离别的, 逝去的, 分隔的
-partings	10	'pɑ:tɪŋz	n. （头发的）分缝( parting的复数形式 ); 分离; 分道扬镳的时刻; 临别时不友好的话（或行为）
+parting	1	'pɑ:tiŋ	n. 告别, 分歧处, 分界点	a. 离别的, 逝去的, 分隔的
+partings	1	'pɑ:tɪŋz	n. （头发的）分缝( parting的复数形式 ); 分离; 分道扬镳的时刻; 临别时不友好的话（或行为）
 partington	9		n. (Partington)人名；(英)帕廷顿
 partisan	4	'pɑ:tizn	n. 党羽, 虔诚信徒, 同党, 游击队员	a. 党派的, 偏袒的, 效忠的, 献身的, 盲目推崇的
-partisans	10	ˌpɑ:tiˈzænz	n. 游击队员( partisan的复数形式 ); 党人; 党羽; 帮伙
+partisans	4	ˌpɑ:tiˈzænz	n. 游击队员( partisan的复数形式 ); 党人; 党羽; 帮伙
 partisanship	6	'pɑ:tәznʃip	n. 党派性, 党派偏见, 对党派的忠诚
 partita	9	pɑ:'ti:tә	n. 变奏曲, 组曲
 partite	10	'pɑ:tait	a. 分裂的, 深裂的, 分成...部分的
 partition	5	pɑ:'tiʃәn	n. 分割, 隔离物, 隔墙, 财产分割	vt. 区分, 瓜分, 隔开, 分割	[计] 分区; 划分
-partitioned	9		a. 分区的；分割的；分段的
+partitioned	5		a. 分区的；分割的；分段的
 partitioner	10	pɑ:'tɪʃnər	分割者, 瓜分者
-partitioning	8		[计] 分块, 分割, 分区, 划分	[化] 分隔
+partitioning	5		[计] 分块, 分割, 分区, 划分	[化] 分隔
 partitionist	10	pɑ:'tiʃәnist,pә-	n. (政治)分裂主义者
 partitionment	10	pɑ:'tɪʃənmənt	分隔, 瓜分
 partitive	10	'pɑ:titiv	a. 区分的, 表示部分的	n. 表示部分的词
@@ -2369,16 +2369,16 @@ partly	2	'pɑ:tli	adv. 部分地, 在一定程度上
 partner	2	'pɑ:tnә	n. 合伙人, 股东, 伙伴, 伴侣	vt. 与...合伙, 组成一对	vi. 做伙伴, 当助手
 partner off	2	ˈpɑ:tnə ɔf	配成对, 做搭档
 partner with	2		做伙伴, 合股
-partnering	10	ˈpɑ:tnərɪŋ	n. 伙伴关系
+partnering	2	ˈpɑ:tnərɪŋ	n. 伙伴关系
 partnership	3	'pɑ:tnәʃip	n. 合伙, 合股, 合作关系	[经] 合伙(合作)关系, 全体合伙人
-partnerships	10	ˈpɑ:tnəʃips	n. 伙伴关系( partnership的复数形式 ); 合伙人身份; 合作关系
+partnerships	3	ˈpɑ:tnəʃips	n. 伙伴关系( partnership的复数形式 ); 合伙人身份; 合作关系
 parton	9	'pɑ:tɔn	n. [核]部分子(一种带电小粒子)
 partook	9		partake过去式
 partridge	6	'pɑ:tridʒ	n. 鹧鸪, 山鹑
 partridgeberry	10	'pɑ:tridʒbәri	n. 蔓虎刺, 蔓虎刺浆果	[医] 孪果藤
 partridgeite	10	'pɑ:tridʒait	灰铁锰矿
-partridges	10	ˈpɑ:trɪdʒz	n. 山鹑( partridge的复数形式 )
-parts	10	pɑ:ts	n. 零件, 部件
+partridges	6	ˈpɑ:trɪdʒz	n. 山鹑( partridge的复数形式 )	n. 鹧鸪, 山鹑
+parts	1	pɑ:ts	n. 零件, 部件
 partship	10	paːtʃːp	n. 共同
 parttime	10	paːttaim	a. 部分时间的,非全日的<br />adv. 花部分时间,兼任地
 parturient	10	pɑ:'tjuriәnt	a. 分娩的, 生产的, 临盆的, 正酝酿产生新思想的	[医] 临产的; 产妇
@@ -2416,7 +2416,7 @@ parvafacies	10	,pɑ:vә'feisi,i:z	[地质]分相
 parve	10	'pɑ:vә	a. (犹太教食物)不含肉或奶的
 parvenu	9	'pɑ:vәnju:	n. 暴发户, 新贵
 parvenue	10	pɑ:'vənju:	n. 女暴发户
-parvenus	10	ˈpɑ:vəˌnu:z	n. 暴富者( parvenu的复数形式 ); 暴发户; 新贵; 傲慢自负的人
+parvenus	9	ˈpɑ:vəˌnu:z	n. 暴富者( parvenu的复数形式 ); 暴发户; 新贵; 傲慢自负的人
 parvicellular	10	,pɑ:vi'seljulә	小细胞性的
 parvis	8	'pɑ:vis	n. 前院, 天井, 柱廊
 parvise	10	pɑ:r'vaɪz	n. （尤指大教堂等建筑物的）前庭； （教堂前的）柱廊
@@ -2499,7 +2499,7 @@ passado	10	pә'sɑ:dәu	n. [体](击剑时的)向前交叉步
 passage	2	'pæsidʒ	n. 通道, 通过, 移居, 航行, 一段, 走廊	vi. 通过, 经过, 航行, 横渡, 争吵	vt. (使)马以斜横步前进, 使传代
 passage-way	10	'pæsɪdʒw'eɪ	n. 走廊, 过道
 passageway	6	'pæsidʒwei	n. 通道, 走廊
-passageways	10	'pæsɪdʒweɪz	n. （尤指两面有墙的）通道, 走廊( passageway的复数形式 )
+passageways	6	'pæsɪdʒweɪz	n. （尤指两面有墙的）通道, 走廊( passageway的复数形式 )
 passaging	10	'pæsɪdʒ	n. 一段（文章）；走廊；通路	n. (Passage)人名；(英)帕西奇；(法)帕萨热
 passalong	10	'pɑ:sә,lɔŋ;'pæs-	n. <美>转嫁(指因成本增加而引起价格或租金的上涨)
 passameter	10	pæ'sɑ:mitә	n. 外径指示规	[机] 外径仪
@@ -2507,7 +2507,7 @@ passant	10	'pæsәnt	a. 举右前足向前行走的
 passbook	8	'pæsbuk	n. 存款簿, 银行存折
 passe	7		a. 已过盛年的, 雕落的, 已过青春妙龄的, 过时的, 老式的, 陈旧的, 落伍的
 passe-partout	10	pɑ:s'pɑ:tu:	n. <法>万能钥匙； （活动地板）画框, 框边
-passed	9	pɑ:st	a. 已被传递的；已经通过的；已经过去的
+passed	1	pɑ:st	a. 已被传递的；已经通过的；已经过去的
 passee	10	pɑ:'seɪ	a. 已过盛年的, 凋谢的
 passel	8	'pæsәl	n. 一批, 一群
 passement	10	'pæsmәnt	金、银或丝线做成的装饰编带[镶饰]
@@ -2521,25 +2521,25 @@ passenger seat	3	ˈpæsindʒə si:t	旅客席
 passenger ship	3	ˈpæsindʒə ʃip	客船
 passenger train	3	ˈpæsindʒə trein	客车
 passenger vehicle	3	ˈpæsindʒə ˈvi:ɪkl	客车
-passengers	8	'pæsndʒɚ	n. 乘客( passenger的名词复数 ); 旅客; 白吃饭的人; 闲散人员
+passengers	3	'pæsndʒɚ	n. 乘客( passenger的名词复数 ); 旅客; 白吃饭的人; 闲散人员
 passepied	10	pɑ:s'pjei	快步舞(法国17世纪的一种舞蹈)
 passer	6	'pæsә	n. 过路人, 旅客, 考试合格者, 检查合格证	[化] 成品检查员
 passer-by	7	'pɑ:sə baɪ	n. 过路人; 经过者
 passerby	8	'pæsә'bai	n. 过路人, 行人
 passeres	10	'pæsəriz	n. 燕雀亚目
 passerine	9	'pæsәrain	a. 雀形目的	n. 雀形目鸟
-passers	10	'pɑːsə	n. 过路人；旅客；考试合格者	n. (Passer)人名；(英、德、捷)帕瑟
+passers	6	'pɑːsə	n. 过路人；旅客；考试合格者	n. (Passer)人名；(英、德、捷)帕瑟
 passers-by	10	'pɑ:səzb'aɪ	n. 过路人, 经过者( passer-by的复数形式 )
 passgang	10	'pɑ:s,^æŋ	(速度滑雪)节奏步
 passholder	10	'pɑ:shəʊldə	持证乘客
 passible	10	'pæsibl	a. 易动情的, 易感受的, 能感觉的
 passim	8	'pæsim	adv. 到处, 处处	[法] 各处, 遍及
 passimeter	10	pæ'simitә	n. (地铁入口等处由里面小亭操纵的)旋转(式)栅门, 绕杆
-passing	4	'pæsiŋ	n. 通过, 逝去, 死, 流逝	a. 经过的, 流逝的, 目前的, 短暂的, 及格的, 仓促的
-passing bell	4		丧钟
-passing lane	4		传球路线
-passing note	4		经过音
-passing tone	4		un. 〔音〕经过音
+passing	1	'pæsiŋ	n. 通过, 逝去, 死, 流逝	a. 经过的, 流逝的, 目前的, 短暂的, 及格的, 仓促的
+passing bell	3		丧钟
+passing lane	2		传球路线
+passing note	1		经过音
+passing tone	2		un. 〔音〕经过音
 passingly	10	'pæsiŋli	adv. 顺便地, 附带地
 passion	3	'pæʃәn	n. 激情, 酷爱, 热爱, 强烈感情, 耶稣受难(故事)
 passion fruit	3	ˈpæʃən fru:t	n. 西番莲果
@@ -2555,7 +2555,7 @@ passionflower	9	'pæʃәnflauә	n. 西番莲
 passionful	10	'pæʃәnfjl	a. 充满热情的
 passioning	10	'pæʃ(ə)n	n. 激情；热情；酷爱；盛怒
 passionless	9	'pæʃәnlis	a. 不热情的, 不动情的, 冷静的
-passions	10	'pæʃnz	n. 激情( passion的复数形式 ); 爱情; [复数]感情（与理智相对而言）; 爱好
+passions	3	'pæʃnz	n. 激情( passion的复数形式 ); 爱情; [复数]感情（与理智相对而言）; 爱好
 passivant	10	'pæsivәnt	钝化剂
 passivate	10	'pæsiveit	vt. 使钝化
 passivation	10	.pæsi'veiʃәn	n. 钝化	[计] 钝化
@@ -2580,15 +2580,15 @@ passover	6	'pæs.әuvә	n. 逾越节
 passport	4	'pæspɒ:t	n. 护照, 手段, 通行证	[法] 通行证, 护照
 passport barrier	4		出国限制
 passported	10	'pɑːspɔːt	n. 护照，通行证；手段
-passports	10	'pa:spɔ:ts	n. 护照( passport的复数形式 ); 手段, 保障
+passports	4	'pa:spɔ:ts	n. 护照( passport的复数形式 ); 手段, 保障
 passus	10	'pæsәs	n. (故事或长诗中的)节
 passuses	10	'pæsəs	节
 password	5	'pæswә:d	n. 密码, 口令, 通行手段	[计] 口令
 passworded	10	'pɑːswɜːd	n. (通过警戒线等时使用的)口令；通行字；保密字；获准进入的手段 [参较 countersign]
 passwording	10	'pɑːswɜːd	n. (通过警戒线等时使用的)口令；通行字；保密字；获准进入的手段 [参较 countersign]
 past	1	pɑ:st	n. 过去, 昔时, 往事, 早年经历, 过去时	a. 过去的, 结束的, 卸任的, 过去时的	prep. 越过, 晚于, 超越, 超出...的可能性(能力、范围等)	pass的过去分词
-past all bearing	4		使忍无可忍
-past caring	4		已经不在乎
+past all bearing	2		使忍无可忍
+past caring	1		已经不在乎
 past compare	1		无与伦比
 past danger	2		过了危险期;脱离危险
 past dispute	3		无争论余地,确凿无疑
@@ -2603,7 +2603,7 @@ past tense	4	pɑ:st tens	n. 过去式
 past the breast	2		已断奶
 pasta	4	'pæstә	n. 意大利面食	[医] 糊剂, 泥膏剂
 pasta sauce	4	ˈpɑ:stə sɔ:s	意大利面酱
-pastas	10	ˈpɑ:stəz	n. 面团（用以制意大利通心粉, 细面条等）, 意大利面食( pasta的复数形式 )
+pastas	4	ˈpɑ:stəz	n. 面团（用以制意大利通心粉, 细面条等）, 意大利面食( pasta的复数形式 )
 paste	5	peist	n. 面团, 面食, 浆糊, 糊状物, 粘贴, 用拳重击	vt. 用浆糊粘, 张贴, 狠狠地打	[计] 粘贴
 paste as quotation	5		引用粘贴
 paste from	5		从…粘贴
@@ -2614,10 +2614,10 @@ pasteboard	9	'peistbɒ:d	n. 厚纸, 纸板, 纸牌	a. 纸板做的, 不结实的
 pastel	5	pæ'stel	n. 粉蜡笔, 粉蜡笔画, 随笔	a. 彩色蜡笔的, 蜡笔画的, 柔和的, 纤弱的
 pastelist	10	ˊpæstәlist,pæsˊtelist	n. 蜡笔画家
 pastellist	10	pæs'telɪst	n. 粉笔着色画家
-pastels	10	pæˈstelz	n. 彩色粉笔( pastel的复数形式 ); 彩色粉笔画; 蜡笔画; 轻淡柔和的色彩
+pastels	5	pæˈstelz	n. 彩色粉笔( pastel的复数形式 ); 彩色粉笔画; 蜡笔画; 轻淡柔和的色彩
 paster	10	'peistә	n. 贴纸, 胶纸, 粘贴的人	[医] 贴片(贴在双焦点镜上的圆形或椭圆形部分,视近物时用之)
 pastern	9	'pæstәn	n. 胶, 胶骨
-pastes	10	peists	n. 面团( paste的名词复数 ); 糨糊; 肉（或鱼等）酱（作涂抹料或烹饪用）; （ 制作人造宝石的 ）铅质玻璃
+pastes	5	peists	n. 面团( paste的名词复数 ); 糨糊; 肉（或鱼等）酱（作涂抹料或烹饪用）; （ 制作人造宝石的 ）铅质玻璃
 pasteup	10	'pɑ:stʃju:p	拼贴画
 pasteur	9	pæs'tә:	n. 巴斯德（法国化学家、细菌学家）
 pasteurellosis	10	,pæstәrә'lәusis	n. [兽医]巴斯德(氏)菌病,出血性败血病
@@ -2629,19 +2629,19 @@ pasteurization	8	,pæstәrai'zeiʃәn	n. 巴氏灭菌法, 低热灭菌	[医] 巴
 pasteurize	8	'pæstәraiz	vt. 用巴氏法灭菌	[医] 施行巴氏消毒
 pasteurized	8	ˈpɑ:stəraɪzd	a. （牛奶等）巴氏消毒的	v. 用巴氏灭菌法对（牛奶等）消毒（灭菌）( pasteurize的过去式和过去分词 )
 pasteurizer	10	'pæstәraizә	巴氏灭菌器, 巴氏消毒器
-pasteurizes	10	ˈpæstʃəˌraɪziz	v. 用巴氏灭菌法对（牛奶等）消毒（灭菌）( pasteurize的第三人称单数 )
-pasteurizing	10	ˈpæstʃəˌraɪzɪŋ	v. 用巴氏灭菌法对（牛奶等）消毒（灭菌）( pasteurize的现在分词 )
+pasteurizes	8	ˈpæstʃəˌraɪziz	v. 用巴氏灭菌法对（牛奶等）消毒（灭菌）( pasteurize的第三人称单数 )
+pasteurizing	8	ˈpæstʃəˌraɪzɪŋ	v. 用巴氏灭菌法对（牛奶等）消毒（灭菌）( pasteurize的现在分词 )
 pasticcio	10	pæs'titʃәu	n. 混成曲, 模仿画
 pastiche	7	pæs'ti:ʃ	n. 模仿作品, 东拼西凑的杂烩
 pastiches	10	pæˈsti:ʃiz	n. 模仿作品( pastiche的复数形式 ); 拼凑的艺术作品; 集锦; 模仿的艺术风格
 pasticheur	10	,pæsti'ʃ\\\\:(r),,pɑ:-	n. 模仿他人作品者,仿作者, 集成曲作者, 混成作品作者
 pastie	10	'pæsti	n. 馅饼, 肉馅饼
-pasties	10	ˈpæsti:z	n. （脱衣舞女等粘戴在乳头上的）乳头罩; 肉馅饼( pasty的名词复数 ); 乳饰
+pasties	7	ˈpæsti:z	n. （脱衣舞女等粘戴在乳头上的）乳头罩; 肉馅饼( pasty的名词复数 ); 乳饰
 pastil	10	'pæstil	n. 香锭, 芳香薰剂, 射线测验纸碟
 pastille	9	'pæstil, pæs'ti:l	n. 香锭, 润喉糖锭	[化] 锭剂
-pastilles	10	ˈpæstilz	n. （药的）锭剂( pastille的复数形式 ); 芳香重剂; 含药（锭, 片）; 粉蜡笔
+pastilles	9	ˈpæstilz	n. （药的）锭剂( pastille的复数形式 ); 芳香重剂; 含药（锭, 片）; 粉蜡笔
 pastime	6	'pæstaim	n. 消遣, 娱乐, 游戏
-pastimes	10	ˈpɑ:staimz	n. 消遣, 娱乐( pastime的复数形式 )
+pastimes	6	ˈpɑ:staimz	n. 消遣, 娱乐( pastime的复数形式 )
 pastina	10	'pɑ:stinә	n. (放在汤里的)碎面条
 pastiness	10	'peistinis	n. 糊状, (脸色)发青, 软弱
 pasting	9	'peistiŋ	n. 裱糊, 涂；粘合
@@ -2661,7 +2661,7 @@ pastorate	9	'pæstәrәt	n. 牧师职务, 牧师任期, 牧师团
 pastorium	10	pɑ:s'tɔ:riәm	n. (美国南部的)牧师宅邸
 pastorless	10	'pɑ:stәlis;'pæs-	a. 无牧师的
 pastorly	10	'pɑ:stәli;'pæs-	a. (本堂)牧师的, 适合于(本堂)牧师的
-pastors	10	ˈpæstəz	n. （基督教的）牧师( pastor的复数形式 )
+pastors	3	ˈpæstəz	n. （基督教的）牧师( pastor的复数形式 )
 pastorship	10	'pæstәʃip	n. 牧师的教区, 牧师职, 牧师任期
 pastose	10	'pɑ:stәuz	油画的厚涂法, 用厚涂法画的画
 pastplain	10	'pɑ:stplein	微升新平原
@@ -2674,10 +2674,10 @@ pasts	10	'pɑ:sts	n. 过去, 昔时( past的复数形式 ); 往事; 过去的生
 pasturable	10	'pæstʃәrәbl	a. 适于作牧场的
 pasturage	9	'pæstʃәridʒ	n. 牧草, 放牧, 牧场
 pasture	4	'pæstʃә	n. 牧场, 草地, 牧草	vt. 放牧	vi. 吃草
-pastured	9		vt.& vi. 放牧（pasture的过去式与过去分词形式）
+pastured	4		vt.& vi. 放牧（pasture的过去式与过去分词形式）
 pastureland	8	'pɑ:stʃәlænd;'pæs-	n. 牧场
-pastures	10	ˈpɑ:stʃəz	n. 牧草地( pasture的名词复数 ); 生活状况; 工作条件
-pasturing	10	'pɑ:stʃərɪŋ	放牧
+pastures	4	ˈpɑ:stʃəz	n. 牧草地( pasture的名词复数 ); 生活状况; 工作条件
+pasturing	4	'pɑ:stʃərɪŋ	放牧
 pasty	7	'peisti. 'pæsti	a. 面糊似的, (脸色)苍白的, 软弱的	n. 肉馅饼
 pat	3	pæt	n. 轻拍	v. 轻拍	adv. 适时, 正好, 恰好, 毫不迟疑, 熟记地	a. 恰好的, 合适的, 熟练的, 坚定的, 人为的
 pat against	3		轻轻拍打…
@@ -2704,9 +2704,9 @@ patch together	3		修补,补缀,拼凑
 patch up	3		修补, 平息, 解决争端, 拼凑, 修改
 patch-up	10	'pætʃ'ʌp	adj. 暂时的；将就的；凑合的; 复原的，恢复的；医治的；补救的
 patchboard	10	'pætʃbɔ:d	n. 接线板, 配电盘; 排题板
-patched	8		a. 打补丁的
+patched	3		a. 打补丁的
 patchery	10	'pætʃәri	n. 补缀, 打补钉, 拼凑
-patchier	10	'pætʃi	a. patchy（补缀的；补缀而成的）的变形
+patchier	6	'pætʃi	a. patchy（补缀的；补缀而成的）的变形
 patchiest	10	'pætʃi	a. patchy（不完整的）的变形
 patchily	9	'pætʃəlɪ	adv. 不规则地, 散落地
 patchiness	9	'pætʃɪnəs	补缀的性质[状态]; 云斑
@@ -2717,7 +2717,7 @@ patchouly	10	pæt'ʃʊlɪ	n. 广藿香, 天竺薄荷, 广藿香油（制香料�
 patchpanel	10	'pætʃ,pænl	接线盘[板], 转接板
 patchplug	10	'pætʃplʌ^	接线塞子[塞头]
 patchwork	6	'pætʃwә:k	n. 拼缝物, 拼凑物
-patchworks	10	'pætʃwɜːk	n. 拼缝物, 拼缀物；混杂物
+patchworks	6	'pætʃwɜːk	n. 拼缝物, 拼缀物；混杂物
 patchy	6	'pætʃi	a. 补缀的, 凑合的, 不调和的, 散落的, 斑驳的, 不完全的
 pate	7	peit	n. 头, 脑袋, 头脑	[医] 头盖(旧名)
 pated	10	peɪt	n. 头, 脑袋；头顶；[戏谑语]头脑；智力
@@ -2739,9 +2739,9 @@ patent log	4	ˈpeitənt lɔɡ	拖曳式计程仪
 patent of invention	4	ˈpeitənt ɔv inˈvenʃən	发明专利
 patent system	4	ˈpeitənt ˈsistəm	专利制
 patentable	8		a. 可给予专利权的, 可取得专利证的, 可给予专利证的, 可取得专利权的	[法] 可给予专利权的, 可以取得专利的
-patented	7	'peitәntid	a. 专利的
+patented	4	'peitәntid	a. 专利的
 patentee	9	.peitn'ti:	n. 专利权所有人	[经] 专利权的获得者
-patenting	9	'peitәntiŋ	[机] 韧化
+patenting	4	'peitәntiŋ	[机] 韧化
 patently	6	'peitntli	adv. 明显地, 公然地
 patentor	10	'pætntә	n. 授予专利权者, 专利权获得者	[经] 专利权的授予者
 pater	8	'peitә	n. 父亲
@@ -2757,7 +2757,7 @@ paternity	6	pә'tә:niti	n. 父亲身份, 父系血统, 创始人(身份), 来�
 paternoster	10	.pætә'nɒstә	n. 主祷文, 咒文, 念珠状物
 paternosters	10	,pætə'nɒstə	n. 咒文, 符咒；祈祷文；[机] 链斗式升降机	n. (Paternoster)人名；(英、法、德)帕特诺斯特
 paterson	6	'pætәsәn	帕特森[美国新泽西州东北部城市]
-pates	10	peɪts	n. <旧, 幽>头顶, （尤指）秃顶, 光顶( pate的复数形式 )
+pates	7	peɪts	n. <旧, 幽>头顶, （尤指）秃顶, 光顶( pate的复数形式 )
 path	2	pɑ:θ	n. 路径, 小路, 道路, 途径, 路线, 轨道	[计] 路径; DOS内部命令:设定DOS读取程序的路径
 path change	2		改变路径
 pathas	10	'pæθәs	帕篷布
@@ -2772,7 +2772,7 @@ pathetical	10	pә'θetikәl	a. 可怜的
 pathetically	7	pә'θetikli	adv. 悲哀地, 哀伤地, 感伤地
 pathetism	10	'pæθitizәm	催眠术
 pathfinder	7	'pɑ:θfaindә(r)	n. 探路者, 开拓者, 探索者, 导航人员, 导航飞机, 导航雷达	[化] 维修指南
-pathfinders	10	ˈpɑ:θfaindəz	n. 探险者, 开创者( pathfinder的复数形式 )
+pathfinders	7	ˈpɑ:θfaindəz	n. 探险者, 开创者( pathfinder的复数形式 )
 pathic	10	'pæθɪk	被奸者
 pathless	9	'pæθlis	a. 无路的, 绝迹的, 人迹未到的
 pathlessness	10	ˊpaːθlisnis	n. 绝蹟
@@ -2788,7 +2788,7 @@ pathogenesis	7	,pæθә'dʒenisis	n. 致病, 发病	[医] 发病机理
 pathogenetic	9	,pæθәdʒi'netik	a. 病原的, 发病的, 致病的	[医] 病发生的, 发病的
 pathogenic	7	.pæθә'dʒenik	a. 致病的, 成为病原的, 病原的	[医] 致病的, 病原的
 pathogenicity	9	,pæθәdʒi'nisiti	n. 致病力, 致病原因	[医] 致病性
-pathogens	10	'pæθәdʒәns	病原体(物)
+pathogens	5	'pæθәdʒәns	病原体(物)
 pathogeny	10	.pæθә'dʒeni	n. 发病机理	[医] 发病机理
 pathoglycemia	10	,pæθә^lai'si:miә	血糖异常
 pathognomonic	9	pә,θɔnә'mɔnik	a. 特殊病征的, 能确定诊断的	[医] 特殊的, 特定的, 能判定诊断的(病征)
@@ -2799,9 +2799,9 @@ pathoklisis	10	,pæθә'klisis	(=pathoclisis)特异感受性, 特异亲和性
 pathologic	8	,pæθә'lɔdʒik	a. 病理学的, 由疾病引起的, (非正式)不合理的, 仅由想象引起的, 不理智的	[医] 病理的
 pathological	6	,pæθә'lɔdʒikәl	a. 病理学的, 由疾病引起的, (非正式)不合理的, 仅由想象引起的, 不理智的	[计] 错误的
 pathologically	8	ˌpæθə'lɒdʒɪklɪ	adv. 病理学地; 由疾病引起地; 莫名其妙地; 反常地
-pathologies	10	pæˈθɔlədʒi:z	n. 病理（学）( pathology的名词复数 ); <医>病理学家
+pathologies	5	pæˈθɔlədʒi:z	n. 病理（学）( pathology的名词复数 ); <医>病理学家
 pathologist	6	pæ'θɒlәdʒist	n. 病理学家	[医] 病理学家
-pathologists	10	pə'θɒlədʒɪsts	n. 病理学家( pathologist的复数形式 )
+pathologists	6	pə'θɒlədʒɪsts	n. 病理学家( pathologist的复数形式 )
 pathology	5	pæ'θɒlәdʒi	n. 病理学, 病理, 病状, 病变	[医] 闰理学
 pathometer	10	pә'θɔmitә	n. 探谎器	[医] 发病率记录器
 pathophilia	10	,pæθә'filiә	疾病适应性
@@ -2815,7 +2815,7 @@ pathosis	10	pә'θәjsis	n. 病态
 pathotropism	10	pә'θɔtrәpizәm	亲病灶性
 pathotype	10	'pæθәtaip	病变型
 pathway	4	'pɑ:θwei	n. 路径, 途径	[医] 路径, 道
-pathways	10	ˈpɑ:θweiz	n. 路, 径( pathway的复数形式 )
+pathways	4	ˈpɑ:θweiz	n. 路, 径( pathway的复数形式 )	n. 路径, 途径	[医] 路径, 道
 pathwise	10	'pɑ:θwaiz	顺向的
 patience	4	'peiʃәns	n. 耐性, 忍耐
 patient	1	'peiʃәnt	n. 病人, 承受者	a. 忍耐的, 容忍的, 有耐性的, 坚忍的
@@ -2825,7 +2825,7 @@ patient zero	4		首例病例	第一感染源	零号患者	零号病患
 patienthood	10	'peiʃәnthjd	n. 患病(状态)
 patientless	10	'peiʃәntlis	a. 无病人的
 patiently	5	'peiʃәntli	adv. 耐心地；有毅力地
-patients	8		n. 病人（patient的复数形式）
+patients	1		n. 病人（patient的复数形式）	n. 病人, 承受者	a. 忍耐的, 容忍的, 有耐性的, 坚忍的
 patina	7	'pætinә	n. 绿锈, 光泽, 古色, 神态, 圣餐盘	[机] 铜绿
 patinate	10	'pætineit	v. (使)生绿锈, (使)产生光泽
 patinated	10	pætɪ'nətɪd	v. （使）生绿锈( patinate的过去式和过去分词 )
@@ -2835,7 +2835,7 @@ patinize	10	'pætinaiz	v. (使)生绿锈
 patinous	10	'pætinәs	a. 生有绿锈的
 patio	4	'pɑ:tiәu	n. 屋子与花园之间的一片供晴天休息用的石砌空地
 patio door	4	ˈpæti:ˌəʊ dɔ:	n. 露台玻璃门
-patios	10	ˈpæti:ˌəʊz	n. <西>露台, 平台( patio的复数形式 )
+patios	4	ˈpæti:ˌəʊz	n. <西>露台, 平台( patio的复数形式 )
 patisserie	8	pә'ti:sәri	n. 法式糕点, 法式糕点铺
 patisseries	10	pəˈtisəriz	n. 法式蛋糕, 专售法式蛋糕的店( patisserie的复数形式 )
 patissier	10	ˌpɑ:tisˈjei	n. 制作糕点的厨师
@@ -2854,7 +2854,7 @@ patriarchal	5	.peitri'ɑ:kәl	a. 家长的, 族长的, 由族长统治的	[法] 
 patriarchate	8	'peitriɑ:kәt	n. 主教的职权
 patriarchic	10	,peitri'ɑ:kik	a. 家长的, 族长的
 patriarchies	10	ˈpeɪtri:ˌɑ:ki:z	n. 父权制( patriarchy的复数形式 )
-patriarchs	10	ˈpeɪtri:ˌɑ:ks	n. 家长, 族长( patriarch的复数形式 ); 主教
+patriarchs	5	ˈpeɪtri:ˌɑ:ks	n. 家长, 族长( patriarch的复数形式 ); 主教
 patriarchy	6	'peitriɑ:ki	n. 家长统治, 父权制, 男性政体	[法] 家长制, 父权制, 父系社会
 patriate	10	'peitrieit	vt.<加拿大>把修改(收录在1867年英国北美法中的加拿大宪法) 的权力从英国政府手中移交给加拿大联邦政府
 patric	9		帕特里克（人名）
@@ -2863,7 +2863,7 @@ patricentric	10	,pætri'sentrik	a. 以父亲为中心的,父权的
 patricia	5	pә'triʃә	n. 帕特丽夏（女子名）
 patrician	7	pә'triʃәn	n. 贵族, 有教养的人	a. 贵族的, 显贵的
 patricianism	10	pə'trɪʃənɪzəm	n. (古罗马)贵族的等级(或精神); 高贵；显贵
-patricians	10	pət'rɪʃnz	n. （古罗马的）统治阶层成员( patrician的复数形式 ); 贵族, 显贵
+patricians	7	pət'rɪʃnz	n. （古罗马的）统治阶层成员( patrician的复数形式 ); 贵族, 显贵
 patriciate	10	pә'triʃiәt	n. 贵族身份, 贵族阶级, 贵族地位
 patricidal	10	.pætri'saidәl	a. 杀父的
 patricide	8	'pætrisaid	n. 杀父(罪), 杀父者	[法] 杀父, 杀父者
@@ -2880,7 +2880,7 @@ patrilinear	10	,pætri'liniә(r), ,pei-	a. 父系的
 patriliny	10	'pætrilaini, 'pei-	n. 父系继嗣
 patrilocal	9	,pætri'lәjkәl, ,pei-	a. (婚后) 居住在男方的
 patrimonial	9	.pætri'mәuniәl	a. 祖传的	[法] 祖传的, 世袭的, 世袭财产的
-patrimonies	10	ˈpætriməniz	n. 祖传的财物, <喻>继承物, 遗产( patrimony的名词复数 )
+patrimonies	7	ˈpætriməniz	n. 祖传的财物, <喻>继承物, 遗产( patrimony的名词复数 )
 patrimony	7	'pætrimәni	n. 祖传的财物, 继承物	[经] 世袭财产, 遗产
 patrin	10	'pætrin	n. (吉卜赛人在走过的路上放置的树叶、青草、石头或树枝等)路标
 patriot	5	'peitriәt	n. 爱国者, 爱国主义者
@@ -2889,11 +2889,11 @@ patriotic	5	.peitri'ɒtik	a. 爱国的, 有爱国心的	[法] 爱国的, 有爱�
 patriotically	9	ˌpeɪtriˈɒtɪkli	adv. 爱国地；忧国地
 patriotics	10	,pætri'ɔtiks	[pl. ]爱国精神的表现[言论、行为], [用作单]爱国的作品[演说、活动]
 patriotism	5	'peitriәtizm	n. 爱国心, 爱国精神, 爱国主义
-patriots	10	ˈpeitriəts	n. 爱国者, 爱国主义者( patriot的复数形式 )
+patriots	5	ˈpeitriəts	n. 爱国者, 爱国主义者( patriot的复数形式 )
 patripotestal	10	,pætripәj'testәl, ,pei-	a. 父权的, 以父系亲属委员会为权威的
 patristic	8	pә'tristik	a. 教父的, 教父著作研究的
 patristical	10	pəˈtristikəl	a. （早期基督教）教父的, 教父的宗教著作的
-patristics	9	pә'tristiks	[pl. ][用作单]早期基督教领袖[教父]著作的研究, 教父学
+patristics	8	pә'tristiks	[pl. ][用作单]早期基督教领袖[教父]著作的研究, 教父学
 patrix	10	'peitriks	阳模, 上半模
 patrogenesis	10	,pætrә'dʒenisis	孤雄生殖
 patrogony	10	pæ'trɔ^әni	复演律
@@ -2903,9 +2903,9 @@ patrol car	4	pəˈtrəul kɑ:	n. 警察巡逻车
 patrol ship	4	pəˈtrəul ʃip	巡逻船
 patrolette	10	pәtrәj'let	n. 女巡逻员
 patroller	8		巡警
-patrolling	8		vt.& vi. 巡逻, 巡查（patrol的现在分词形式）
+patrolling	4		vt.& vi. 巡逻, 巡查（patrol的现在分词形式）
 patrolman	7	pә'trәulmәn	n. 巡视者, 巡逻者, 巡警	[法] 巡逻人, 巡逻警察
-patrolmen	10	pə'trəulmən	n. 巡逻警察
+patrolmen	7	pə'trəulmən	n. 巡逻警察
 patrolwoman	9	pә'trәjl,wjmәn	n. <主美>女巡警
 patromorphic	10	,pætrә'mɔ:fik	父态的
 patron	4	'peitrәn	n. 赞助人, 顾客, 保护人	[法] 保护人, 庇护人, 赞助人
@@ -2914,46 +2914,46 @@ patronage	4	'pætrәnidʒ	n. 赞助, 恩赐态度, 光顾, 任免权, 保护人�
 patronal	10	pә'trәunl, pæ't-	保护的, 守护神的, 赞助的
 patroness	8	'peitrәnis	n. 女性保护人, 女资助人, 女主顾	[法] 女保护人, 女庇护人
 patronise	6	'pætrәnaiz, 'pei-	vt. 庇护, 资助, 赞助, 保护, 光顾, 惠顾, 对...以恩人自居
-patronised	10	'peɪtrənaɪz	vt. （英）保护（等于patronize）
+patronised	6	'peɪtrənaɪz	vt. （英）保护（等于patronize）
 patronising	6	'peɪtrənaɪz	vt. （英）保护（等于patronize）
 patronization	10	,pætrənɪ'zeʃən	n. patronize（庇护）的变形
 patronize	7	'peitrәnaiz	vt. 保护, 支援, 赞助, 庇护, 惠顾
-patronized	10	ˈpætrənaizd	v. 以高人一等的态度对待( patronize的过去式和过去分词 ); 光顾, 惠顾
-patronizes	10	ˈpætrənaiziz	v. 以高人一等的态度对待( patronize的第三人称单数 ); 光顾, 惠顾
+patronized	7	ˈpætrənaizd	v. 以高人一等的态度对待( patronize的过去式和过去分词 ); 光顾, 惠顾
+patronizes	7	ˈpætrənaiziz	v. 以高人一等的态度对待( patronize的第三人称单数 ); 光顾, 惠顾
 patronizing	7	'peitrәnaiziŋ	a. 屈尊俯就的, 显示优越感的
 patronizingly	9	,pætrə'naiziŋli	adv. 自以为高人一等地
 patronne	10	patrɔn	n. [法语]女保护人；女赞助人
-patrons	10	ˈpeitrənz	n. 赞助人( patron的复数形式 ); 资助人; 老主顾; 名义赞助人（支持慈善组织等的名人
+patrons	4	ˈpeitrənz	n. 赞助人( patron的复数形式 ); 资助人; 老主顾; 名义赞助人（支持慈善组织等的名人
 patronus	10	'pætrənəs	[拉]庇护者
 patronym	10	'pætrәnim	a. 取自教父名的	n. 源于父名的姓或名字
 patronymic	9	.pætrә'nimik	a. 源于父名的	n. 父系的姓, 源于父名的姓
 patroon	10	pә'tru:n	n. <美>(荷兰统治时期)在纽约州和新泽西州的大庄园主
 patroonship	10	pə'truːnʃɪp	n. (荷兰统治下纽约和新泽西州的)大庄园主的地位; 大庄园主享有的土地
-patsies	10	ˈpætsiz	n. 容易受骗的人, 懦夫( patsy的复数形式 )
+patsies	5	ˈpætsiz	n. 容易受骗的人, 懦夫( patsy的复数形式 )
 patsy	5	'pætsi	n. 容易受骗的人, 懦夫, 替罪羊
 pattam	10	'pætәm	(=patamar)(孟买和斯里兰卡)沿海贸易所用的船
-patted	10	pætid	v. 轻拍( pat的过去式和过去分词 ); 拍成, 拍至; 表扬, 称赞（某人/自己）
+patted	3	pætid	v. 轻拍( pat的过去式和过去分词 ); 拍成, 拍至; 表扬, 称赞（某人/自己）
 patten	4	'pætn	n. 木套鞋, 木底鞋	[医] 屐(髋关节病患者用)
 pattening	10	'pæt(ə)n	n. (防潮湿或污泥的)木套鞋；木鞋；【建筑学】柱脚；壁脚；
 patter	7	'pætә	n. 急速拍打声, 轻快脚步声, 行话, 快板, 饶舌	vi. 急速地说, 滴答地响, 祷告, 念经, 念顺口溜	vt. 使发嗒嗒声, 喋喋不休地说
 patteran	10	'pætәrәn	n. (吉卜赛人在走过的路上放置的树叶、青草、石头或树枝等)路标
-pattered	10	ˈpætəd	v. 发出急速轻的拍声, 嗒嗒地跑( patter的过去式和过去分词 )
-pattering	10	ˈpætərɪŋ	v. 发出急速轻的拍声, 嗒嗒地跑( patter的现在分词 )
+pattered	7	ˈpætəd	v. 发出急速轻的拍声, 嗒嗒地跑( patter的过去式和过去分词 )
+pattering	7	ˈpætərɪŋ	v. 发出急速轻的拍声, 嗒嗒地跑( patter的现在分词 )
 pattern	1	'pætәn	n. 模范, 典型, 式样, 样品, 图案, 格调, 模式	vt. 模仿, 仿造, 以图案装饰	vi. 形成图案	[计] 模式, 图案
 pattern oneself after	5		依照…式样仿制,模仿…,学习…的榜样
 pattern-maker	10	'pætnm'eɪkər	n. 制模工, 制作图案者
 pattern-making	10	'pætnm'eɪkɪŋ	制模工作
 patterned	5		a. 被组成图案的
-patterning	7	'pætәniŋ	n. 图案结构, 特有型式, 图形
+patterning	1	'pætәniŋ	n. 图案结构, 特有型式, 图形
 patternize	10	'pætәnaiz	vt. 把...构成图案
 patternmaker	10	pætn'meɪkə	花样图; 案设计者; 模型工; 翻砂工
-patterns	8		n. 模式（pattern的复数形式）
-patters	10	ˈpætəz	n. 嗒嗒声( patter的名词复数 ); 行话; 宝宝啪嗒的脚步声（借指有孩子）; 喋喋叫卖	v. 发出急速轻的拍声, 嗒嗒地跑( patter的第三人称单数 )
+patterns	1		n. 模式（pattern的复数形式）	n. 模范, 典型, 式样, 样品, 图案, 格调, 模式	vt. 模仿, 仿造, 以图案装饰	vi. 形成图案
+patters	7	ˈpætəz	n. 嗒嗒声( patter的名词复数 ); 行话; 宝宝啪嗒的脚步声（借指有孩子）; 喋喋叫卖	v. 发出急速轻的拍声, 嗒嗒地跑( patter的第三人称单数 )
 patterson	5		n. 帕特森（姓氏）
 patti	9		帕蒂（人名）	帕蒂（印度城市）	帕蒂(意大利城市)	精密和精确的时间与时间间隔（precision and accurate time and time interval）
 pattie	9	'pæti	n. 小馅饼
-patties	10	'pættaɪz	n. 小馅饼( patty的名词复数 )
-patting	9	pætɪŋ	v. 轻拍( pat的现在分词 ); 拍成, 拍至; 表扬, 称赞（某人/自己）
+patties	6	'pættaɪz	n. 小馅饼( patty的名词复数 )
+patting	3	pætɪŋ	v. 轻拍( pat的现在分词 ); 拍成, 拍至; 表扬, 称赞（某人/自己）
 pattinsonization	10	,pætinsnai'zeiʃәn	粗铅除银精炼法
 pattison	9	'pætisn	帕蒂森(姓氏)
 patton	8		n. 巴顿将军（美国二战名将）
@@ -2987,7 +2987,7 @@ paulownia	10	pɒ:'lәuniә	n. 泡桐
 pauls	9		n. (Pauls)人名；(英、法、德、瑞典、拉脱)保尔斯
 paunch	8	pɒ:ntʃ	n. 腹部, 瘤胃, 大肚子	vt. 剖腹, 取出内脏, 使...的肚子受伤
 paunched	10	pɔːn(t)ʃ	n. 腹；大肚子；胃	vt. 剖腹；取出内脏
-paunches	10	pɔ:ntʃiz	n. 腹, 瘤胃, 大肚子( paunch的复数形式 )
+paunches	8	pɔ:ntʃiz	n. 腹, 瘤胃, 大肚子( paunch的复数形式 )
 paunchier	10	ˈpɔ:ntʃiə	a. 大肚子的( paunchy的比较级 )
 paunching	10	pɔːn(t)ʃ	n. 腹；大肚子；胃	vt. 剖腹；取出内脏
 paunchy	8	'pɒ:ntʃi	a. 大肚子的, 大腹便便的
@@ -2998,7 +2998,7 @@ pauperise	10	'pɔ:pәraiz	vt.<主英> = pauperize
 pauperism	10	'pɔ:pәrizәm	n. 穷人, 贫民, 贫穷
 pauperization	9	.pɒ:pәrai'zeiʃәn	n. 使成为受救济过活的贫民, 贫穷化
 pauperize	10	'pɒ:pәraiz	vt. 使成贫穷, 使成为受救济者
-paupers	10	ˈpɔ:pəz	n. 穷人( pauper的复数形式 ); 贫民; 贫穷
+paupers	6	ˈpɔ:pəz	n. 穷人( pauper的复数形式 ); 贫民; 贫穷
 paupiette	10	pәj'pjet	<法> n.[烹]肉卷,鱼卷
 pauropoda	10	'pɔ:rə,pɔdə	n. [动物]少脚纲
 pausal	10	'pɒ:zәl	a. 停顿的
@@ -3006,8 +3006,8 @@ pausanias	10	pɔ:'seiniæs	鲍桑尼亚（ 公元二世纪的希腊旅行家, �
 pause	3	pɒ:z	n. 暂停, 中止, 停顿, 间歇, 踌躇, 休止符	vi. 暂停, 中止, 停顿, 踌躇	[计] DOS内部命令:暂时停止批处理文件的执行
 pause and ponder	4		踌躇
 pause button	3	pɔ:z ˈbʌtən	暂停按钮
-paused	10	pɔ:zd	v. 停顿( pause的过去式和过去分词 ); 暂停; （按暂停键）暂停放音; 暂停放像
-pauses	10	pɔ:ziz	n. 停顿( pause的名词复数 ); 暂停; 延长记号; 暂停键	v. 停顿( pause的第三人称单数 ); 暂停; （按暂停键）暂停放音; 暂停放像
+paused	3	pɔ:zd	v. 停顿( pause的过去式和过去分词 ); 暂停; （按暂停键）暂停放音; 暂停放像
+pauses	3	pɔ:ziz	n. 停顿( pause的名词复数 ); 暂停; 延长记号; 暂停键	v. 停顿( pause的第三人称单数 ); 暂停; （按暂停键）暂停放音; 暂停放像
 pausiaceous	10	'pɔ:siәʃәs	橄榄绿色的
 pav	10	pæv	n. <澳口> = pavlova
 pavage	10	'peividʒ	n. 铺筑, 铺设
@@ -3015,22 +3015,22 @@ pavan	10	pә'v(ә)n	n. (16-17世纪欧洲贵族庄严的男女双人行列舞)�
 pavane	10	pә'vɑ:n	n. (16-17世纪欧洲贵族庄严的男女双人行列舞)孔雀舞或其舞曲
 pavarotti	8		n. 帕瓦罗蒂（意大利男高音歌唱家）
 pave	5	peiv	vt. 铺设, 安排, 铺满, 为...铺路	[化] 铺设
-paved	6	peivd	v. 铺( pave的过去式和过去分词 ); 为…铺平道路
+paved	5	peivd	v. 铺( pave的过去式和过去分词 ); 为…铺平道路
 pavel	7		n. 帕维尔（人名）
 pavement	3	'peivmәnt	n. 路面, 人行道, 铺面路, 铺路材料
 pavement artist	3	ˈpeɪvmənt ˈɑ:tist	n. 马路画家
 pavemented	10	'peɪvm(ə)nt	n. 铺筑过的地面；铺筑过的路面(或道路)；[主英国英语]人行道 (= [美国英语]sidewalk)
-pavements	10	'peɪvmənts	n. 人行道( pavement的复数形式 ); 硬路面; 铺过的路面
+pavements	3	'peɪvmənts	n. 人行道( pavement的复数形式 ); 硬路面; 铺过的路面
 paver	9	'peivә	n. 铺路工, 铺设人, 铺筑材料, 铺设材料, 铺路机
 paveril	10	'peivәril	二氧林(血管扩张药), 抗痉剂
-paves	10	peivz	v. 铺( pave的第三人称单数 ); 为…铺平道路
+paves	5	peivz	v. 铺( pave的第三人称单数 ); 为…铺平道路
 pavia	9	pə'vi:ə	n. 帕维亚（意大利西北部村镇, 濒提契诺河）
 pavid	10	'pævid	a. 害怕的, 胆小的
 pavier	10	'peɪvɪ	铺料机, 铺砌工
 pavilion	5	pә'viljәn	n. 楼阁, 亭子, 大帐篷, 观众席	vt. 置...于亭中, 搭帐篷, 笼罩
 pavilioned	10	pə'vɪljən	n. 阁；亭子；大帐篷；展示馆	vt. 搭帐篷；置…于亭中；笼罩
 pavilioning	10	pə'vɪljən	n. 阁；亭子；大帐篷；展示馆	vt. 搭帐篷；置…于亭中；笼罩
-pavilions	10	pəˈvɪljənz	n. （公园中的）亭( pavilion的复数形式 ); （公共活动或展览用的）临时建筑物; 临时展出馆; 大型文体馆
+pavilions	5	pəˈvɪljənz	n. （公园中的）亭( pavilion的复数形式 ); （公共活动或展览用的）临时建筑物; 临时展出馆; 大型文体馆
 pavin	10	'pævin	(=pavane)孔雀舞
 paving	5	'peiviŋ	n. 铺筑过的地面, 铺过的道路, 铺筑过的路, 修筑路面/地面的材料
 paving-stone	10	'peɪvɪŋst'əʊn	n. 铺路石
@@ -3052,16 +3052,16 @@ pawky	10	'pɒ:ki	a. 狡猾的, 顽皮的, 莽撞的, 吹毛求疵的
 pawl	10	pɒ:l	n. 棘爪, 制转杆, 卡爪	vt. 用掣爪停转
 pawn	6	pɒ:n	n. 典当, 抵押物, 人质, (象棋)兵, 马前卒, 工具	vt. 当掉, 以...担保
 pawnbroker	8	'pɒ:nbrәukә	n. 典当商, 当铺老板
-pawnbrokers	10	ˈpɔ:nˌbrəʊkəz	n. 当铺老板( pawnbroker的复数形式 )
+pawnbrokers	8	ˈpɔ:nˌbrəʊkəz	n. 当铺老板( pawnbroker的复数形式 )
 pawnbroking	10	'pɒ:nbrәukiŋ	n. 典当业	[法] 典当业
-pawned	10	pɔ:nd	v. 典当, 抵押( pawn的过去式和过去分词 ); 以（某事物）担保
+pawned	6	pɔ:nd	v. 典当, 抵押( pawn的过去式和过去分词 ); 以（某事物）担保
 pawnee	10	pɒ:'ni:	n. 收当人, 承典人	[经] 接受典当的人
 pawner	10	'pɒ:nә	n. 交当人, 当出人	[法] 交当人, 抵押人, 出典人
-pawns	10	pɔ:nz	n. （国际象棋中的）兵( pawn的名词复数 ); 卒; 被人利用的人; 小卒	v. 典当, 抵押( pawn的第三人称单数 ); 以（某事物）担保
+pawns	6	pɔ:nz	n. （国际象棋中的）兵( pawn的名词复数 ); 卒; 被人利用的人; 小卒	v. 典当, 抵押( pawn的第三人称单数 ); 以（某事物）担保
 pawnshop	8	'pɒ:nʃɒp	n. 当铺	[经] 当铺
 pawny	10	'pɔ:ni	[军俚]=water
 pawpaw	9	'pɔ:pɔ:	n. 番木瓜, 番木瓜树	[医] 番木瓜, 万寿果
-pawpaws	10	ˈpɔ:pɔ:z	n. 木瓜, 万寿果或其果实( pawpaw的复数形式 )
+pawpaws	9	ˈpɔ:pɔ:z	n. 木瓜, 万寿果或其果实( pawpaw的复数形式 )
 pawsey	9		n. (Pawsey)人名；(英)波西
 pax	7	pæks	n. 圣像牌, (大弥撒中的)接吻礼, 和平女神	interj. 算了吧	[计] 内部自动变换机; 专用自动交换机
 paxillus	10	'pæksilәs	毛头棘
@@ -3120,14 +3120,14 @@ payday	6		n. 发薪日, 发工资日, 交割日, 过户结帐日	[法] 发薪日
 paydirt	10	peɪ'dɜ:t	phr. 突然成功；暴富
 paye	8		所得税预扣法
 payee	9	pei'i:	n. 收款人, 领款人	[经] 受款人, 收款人
-payees	10	peɪˈi:z	n. 收款人( payee的复数形式 )
+payees	9	peɪˈi:z	n. 收款人( payee的复数形式 )	n. 收款人, 领款人	[经] 受款人, 收款人
 payer	5	'peiә	n. 支付者, 付款人	[经] 付款人
-payers	10	ˈpeɪəz	n. 付款人, 交款人( payer的复数形式 )
-paying	6	'peiiŋ	a. 支付的, 付款的, 有利的, 赢利的, 合算的	[经] 支付
+payers	5	ˈpeɪəz	n. 付款人, 交款人( payer的复数形式 )
+paying	1	'peiiŋ	a. 支付的, 付款的, 有利的, 赢利的, 合算的	[经] 支付
 payload	6	'peilәud	n. 商务载重, 工资负担, 净载重量, 有效负荷, 弹头	[化] 负荷量
-payloads	10	'peɪləʊdz	n. 有效载荷( payload的复数形式 ); （航天器、卫星的）装备; （车辆等的）装载货物; （炸弹、导弹的）爆炸力
+payloads	6	'peɪləʊdz	n. 有效载荷( payload的复数形式 ); （航天器、卫星的）装备; （车辆等的）装载货物; （炸弹、导弹的）爆炸力
 paymaster	7	'pei,mɑ:stә	n. 出纳员, 军需官	[经] 出纳员, 军需机
-paymasters	10	ˈpeiˌmɑ:stəz	n. 发薪人员, 工薪出纳员( paymaster的复数形式 )
+paymasters	7	ˈpeiˌmɑ:stəz	n. 发薪人员, 工薪出纳员( paymaster的复数形式 )
 payment	2	'peimәnt	n. 付款, 支付的款项(或实物), 偿还, 报应, 惩罚	[经] 支付, 缴纳, 支付款额
 payment against credit	2		凭信用证付款
 payment at full	2		全额支付,全付,付清
@@ -3136,16 +3136,16 @@ payne	6	pein	n. 佩恩（姓氏）；佩恩（美国剧作家, 演员）
 paynim	10	'peinim	n. 异教徒, 穆斯林, 异教界
 paynize	10	'peinaiz	给(木材)灌注防腐药液
 payoff	5	'peiɒf	n. 发工资, 分赃, 贿赂, 盈利, 报酬, 报应, 结果, 高潮, 决定因素	a. 决定性的, 产生结果的, 支付的
-payoffs	10	'peɪɔ:fz	n. 结果, 报偿( payoff的复数形式 )
+payoffs	5	'peɪɔ:fz	n. 结果, 报偿( payoff的复数形式 )	n. 发工资, 分赃, 贿赂, 盈利, 报酬, 报应, 结果, 高潮, 决定因素	a. 决定性的, 产生结果的, 支付的
 payola	9	pei'әulә	n. 贿赂	[经] 馈赠
 payor	9	'peiә(r), pei'ɔ:(r)	n. 付款人	[经] 付款人
 payout	6	'pei'aut	n. 支出, 付出款项	[经] 付出款项, 花费, 支出
 payphone	8	ˈpeɪfəʊn	n. 公用电话; 付费电话
 payroll	4	'peirәul	n. 工资名单, 饷金名单, 发放的工资总额	[计] 工资表, 工资单
-payrolls	10	ˈpeirəulz	n. （公司员工的）工资名单( payroll的复数形式 ); （公司的）工资总支出, 工薪总额
+payrolls	4	ˈpeirəulz	n. （公司员工的）工资名单( payroll的复数形式 ); （公司的）工资总支出, 工薪总额
 paysheet	10	'peiʃi:t	n. <英>工资表, 在职人员名单
 payslip	9	'peislip	n. 工资单
-payslips	10	ˈpeislips	n. 工资单( payslip的复数形式 )
+payslips	9	ˈpeislips	n. 工资单( payslip的复数形式 )	n. 工资单
 payton	8		佩顿（男子名）
 pazaza	10	pә'zɑ:zә	[美俚]=money
 pazazz	10	,pei'zɑ:z	n. 精力, 潇洒
@@ -3196,7 +3196,7 @@ peace dividend	3	pi:s ˈdividend	n. （当国防经费减少时可取得的）�
 peace march	1	pi:s mɑ:tʃ	和平进军
 peace of mind	1		心里安宁
 peace offensive	3		和平攻势
-peace offering	3	pi:s ˈɔ:fərɪŋ	n. 友好赠品, 犹太人的感恩祭
+peace offering	1	pi:s ˈɔ:fərɪŋ	n. 友好赠品, 犹太人的感恩祭
 peace pipe	3	pi:s paip	n. （北美印第安人用来表示和睦的）和睦烟斗
 peace process	1	pi:s ˈprəuses	n. 和平进程
 peace sign	1		和平代号, 和平标志; (掌心向外伸食指和中指表示的)V字形和平手势
@@ -3212,12 +3212,12 @@ peaceful	3	'pi:sful	a. 平静的, 和平的, 和平时期的, 爱好和平的, �
 peacefully	5		adv. 平静地
 peacefulness	8	'pi:sflnəs	n. 平静, 宁静, 平和
 peacekeeper	6	'pi:s,ki:pә(r)	n. (交战国间的)停火执行者(或小组)
-peacekeepers	10	'pi:ski:pəz	n. 维和士兵( peacekeeper的复数形式 )
+peacekeepers	6	'pi:ski:pəz	n. 维和士兵( peacekeeper的复数形式 )
 peacekeeping	6	'pi:s,ki:piŋ	[法] 维护和平的, 执行停火协定的
 peaceless	10	'pi:slis	a. 不平静的, 不安宁的
 peaceloving	10	pi:s'lʌvɪŋ	爱好和平的
 peacemaker	7	'pi:smeikә	n. 调解者, 和事佬
-peacemakers	10	ˈpi:sˌmeɪkəz	n. 调解人, 调停人( peacemaker的复数形式 )
+peacemakers	7	ˈpi:sˌmeɪkəz	n. 调解人, 调停人( peacemaker的复数形式 )
 peacemaking	8	'pi:s,meikiŋ	n. 调解, 调停	a. 调解的, 调停的
 peacemonger	10	'pi:s,mʌŋ^ә(r), -,mɔŋ-	n. 一味乞求和平的人
 peacenik	8	'pi:snik	n. 反战运动分子
@@ -3231,14 +3231,14 @@ peach tree	4	pi:tʃ tri:	桃树
 peachblossom	10	'pi:tʃblɒsәm	n. 粉红色, 桃红色
 peachblow	10	'pi:tʃblәu	n. 桃色, 紫粉红色, 紫粉红釉
 peacherino	10	pi:tʃә'ri:nәu	n. 漂亮女子, 了不起的人
-peaches	10	pi:tʃiz	n. 桃( peach的名词复数 ); 桃树; 桃红色; <口>美人
+peaches	4	pi:tʃiz	n. 桃( peach的名词复数 ); 桃树; 桃红色; <口>美人
 peachick	10	'pi:tʃik	n. 幼孔雀
 peachy	8	'pi:tʃi	a. 桃似的, 桃色的, 出色的, 绝妙的
 peacoat	9	'pi:kәjt	n. 水手穿的厚呢短大衣
 peacock	5	'pi:kɒk	n. 孔雀, 好炫耀的人	vi. 炫耀, 神气活现地行走
 peacockery	10	'pi:kɒkәri	n. 浮华服饰, 炫耀
 peacockish	10	'pi:kɒkiʃ	a. 孔雀似的, 艳丽浮华的, 过于自负的, 虚荣心强的, 虚荣的
-peacocks	10	ˈpi:ˌkɔks	n. （雄）孔雀( peacock的复数形式 )
+peacocks	5	ˈpi:ˌkɔks	n. （雄）孔雀( peacock的复数形式 )	n. 孔雀, 好炫耀的人	vi. 炫耀, 神气活现地行走
 peacocky	10	'pi:kɔki	a. 孔雀似的, 炫耀的, 虚荣的, 色彩艳丽的
 peafowl	10	'pi:faul	n. 孔雀
 peahen	9	'pi:hen	n. 雌孔雀
@@ -3252,16 +3252,16 @@ peak-hour	10	'pi:k,auə	a. (交通、用电等的)高峰时间(或时刻、时�
 peak-power	10	'pi:kp'aʊər	最大功率
 peak-to-peak	10	'pi:kt'əp'i:k	振荡总振幅，正负峰间，信号总振幅
 peake	8		n. (Peake)人名；(英)皮克
-peaked	7	pi:kt	a. 有帽舌的, 有尖端的, 消瘦的, 有病容的
+peaked	3	pi:kt	a. 有帽舌的, 有尖端的, 消瘦的, 有病容的
 peakedness	10	'pi:kidnis	巅峰(性)
 peakload	10	'pi:k,lәud	峰值负载, 最大荷载
 peakology	10	pi:'kɔlәdʒi	峰值论, 峰值分析
 peaky	8	'pi:ki	a. 有峰的, 多峰的, 尖的, 消瘦的
 peal	7	pi:l	n. 响亮持久的声音, 钟声	vt. 使鸣响, 大声发出	vi. 大声鸣响, 震响
-pealed	10	pi:ld	v. （使）（钟等）鸣响, （雷等）发出隆隆声( peal的过去式和过去分词 )
+pealed	7	pi:ld	v. （使）（钟等）鸣响, （雷等）发出隆隆声( peal的过去式和过去分词 )
 pealike	10	'pi:laik	a. 豌豆般的, 艳丽呈蝶形的
-pealing	10	pi:lɪŋ	v. （使）（钟等）鸣响, （雷等）发出隆隆声( peal的现在分词 )
-peals	10	pi:lz	n. （声音大而持续或重复的）洪亮的响声( peal的名词复数 ); 隆隆声; 洪亮的钟声; 钟乐	v. （使）（钟等）鸣响, （雷等）发出隆隆声( peal的第三人称单数 )
+pealing	7	pi:lɪŋ	v. （使）（钟等）鸣响, （雷等）发出隆隆声( peal的现在分词 )
+peals	7	pi:lz	n. （声音大而持续或重复的）洪亮的响声( peal的名词复数 ); 隆隆声; 洪亮的钟声; 钟乐	v. （使）（钟等）鸣响, （雷等）发出隆隆声( peal的第三人称单数 )
 pean	10	'pi:әn	n. 赞颂歌；凯旋歌（等于paean）
 peanut	4	'pi:nʌt	n. 花生, 小人物, 极小的数额	a. 渺小的, 微不足道的
 peanut bar	4		花生棒糖
@@ -3288,19 +3288,19 @@ pearl necklace	4		射精在伴侣颈部、胸部等处（粗俗性俚语）
 pearl onion	4		腌小洋葱；珍珠洋葱
 pearl oyster	4	pə:l ˈɔistə	n. 珍珠贝
 pearl shell	4		珍珠贝
-pearled	10	pәld	[诗]用珍珠装饰的, 镶着珍珠的
+pearled	4	pәld	[诗]用珍珠装饰的, 镶着珍珠的
 pearlescent	9	pә:'lesnt	a. 珠母般的, 有珍珠般光泽的
 pearlfish	10	'pɜ:lfɪʃ	潜鱼
 pearlies	10	'pә:liz	大贝壳扣
-pearling	10	'pә:liŋ	[主苏](用)圈纹窄花边(做成的装饰)
+pearling	4	'pә:liŋ	[主苏](用)圈纹窄花边(做成的装饰)
 pearlised	10	'p\\\\:laizd	a. <主英> = pearlized
 pearlite	10	'pә:lait	n. 珠光体
 pearlized	10	'pә:laizd	a. 有珍珠般光泽的,珠母般的
-pearls	10	pɜːlz	n. 珍珠( pearl的名词复数 ); 珍品; 人造珍珠; 珠状物
+pearls	4	pɜːlz	n. 珍珠( pearl的名词复数 ); 珍品; 人造珍珠; 珠状物
 pearlstone	10	'pɜ:lstəʊn	珍珠岩
 pearly	7	'pә:li	a. 珍珠似的, 产珍珠的, 用珍珠装饰的, 用珠母装饰的, 珍贵的
 pearmain	10	'peәmein	n. 红苹果
-pears	6		n. 皮尔斯（人名）
+pears	4		n. 皮尔斯（人名）
 pearse	8		n. (Pearse)人名；(英)皮尔斯
 pearson	5	'piәsn	n. 皮尔森（人名）
 peart	10	pә:t	a. 有精神的, 兴高采烈的, 快活的
@@ -3308,7 +3308,7 @@ pearwood	10	'peə,wʊd	n. 梨木
 peasant	3	'peznt	n. 农夫, 乡下人
 peasantize	10	'pezәntaiz	vt.使成为农民, 使像庄稼人
 peasantry	5	'pezntri	n. 农民, 小农地位, 农民行为
-peasants	8	'pesnts	n. 农民( peasant的名词复数 ); 农夫; 佃农; 粗俗的人
+peasants	3	'pesnts	n. 农民( peasant的名词复数 ); 农夫; 佃农; 粗俗的人
 peascod	10	'pi:zkɔd	n. 豆荚
 pease	8	pi:z	n. 豌豆
 peasecod	10	'pi:zkɒd	n. 豌豆荚
@@ -3340,38 +3340,38 @@ pebblier	10	'pebli	a. pebbly（多卵石的）的变形
 pebbly	8	'pebli	a. 多砾石的, 有碎石花纹的, 声音粗糙刺耳的
 pec	8	pek	[计] 程序异常代码
 pecan	5	pi'kæn	n. 美洲山核桃(树)
-pecans	10	pɪˈkɑ:nz	n. 美洲山核桃( pecan的复数形式 ); 美洲山核桃树
+pecans	5	pɪˈkɑ:nz	n. 美洲山核桃( pecan的复数形式 ); 美洲山核桃树
 peccability	10	.pekә'biliti	n. 易犯罪, 易犯过失
 peccable	10	'pekәbl	a. 易犯罪的, 易犯过失的	[法] 易犯罪的, 易有过失的
 peccadillo	9	.pekә'dilәu	n. 轻罪, 小过, 小瑕疵
 peccadilloes	10	ˌpekəˈdɪləʊz	n. 轻罪, 小过失( peccadillo的复数形式 )
-peccadillos	10	ˌpekəˈdɪləʊz	n. 轻罪, 小过失( peccadillo的名词复数 )
+peccadillos	9	ˌpekəˈdɪləʊz	n. 轻罪, 小过失( peccadillo的名词复数 )
 peccancy	10	'pekәnsi	n. (道德)犯罪, 罪过	[法] 有罪, 犯罪, 罪行
 peccant	10	'pekәnt	a. 有罪的, 犯罪的, 违章的, 犯规的, 病态的, 致病的	[医] 有病的, 不健康的, 致病的
-peccaries	10	'pek(ə)rɪ	n. 野猪类
+peccaries	8	'pek(ə)rɪ	n. 野猪类
 peccary	8	'pekәri	n. 野猪类
 peccatiphobia	10	,pekәtә'fәubiә	(精神病学的)犯罪恐怖
 peccavi	10	pe'kɑ:vi:	n. 认罪, 忏悔
 pechyagra	10	,peki'ei^rә	肘痛风
 pecilocythemia	10	,pesilәusai'θi:miә	异形红色细胞症
 peck	6	pek	n. 配克(英美干量单位), 啄痕, 啄食, 许多	vt. 啄, 啄食, 琢, 凿成, 扔	vi. 啄, 吹毛求疵, 啄食, 勉强吃	[计] 取数
-pecked	10	pekt	v. 啄, 啄食, 小口地吃( peck的过去式和过去分词 ); 匆匆地吻
+pecked	6	pekt	v. 啄, 啄食, 小口地吃( peck的过去式和过去分词 ); 匆匆地吻
 pecker	8	'pekә	n. 会啄的鸟, 啄木鸟, 凿具, 鹤嘴锄, 勇气
 peckerhead	10	'pekәhed	n. <美俚><粗>可鄙的家伙,混蛋
-peckers	10	ˈpekəz	n. 啄木鸟, 鹤嘴锄, <俚>精神( pecker的复数形式 )
+peckers	8	ˈpekəz	n. 啄木鸟, 鹤嘴锄, <俚>精神( pecker的复数形式 )
 peckerwood	9	'pekәwud	n. 啄木鸟
 peckham	7		n. (Peckham)人名；(英)佩卡姆
 peckhamite	10	,pek'hæmait	陨紫苏辉石
-pecking	7	pekɪŋ	v. 啄, 啄食, 小口地吃( peck的现在分词 ); 匆匆地吻
+pecking	6	pekɪŋ	v. 啄, 啄食, 小口地吃( peck的现在分词 ); 匆匆地吻
 peckings	10	'pekiŋz	欠火劣形砖
 peckish	8	'pekiʃ	a. 有点饥饿的, 想要吃的, 急躁的
-pecks	10	peks	n. 啄( peck的名词复数 ); 匆匆的一吻	v. 啄, 啄食, 小口地吃( peck的第三人称单数 ); 匆匆地吻
+pecks	6	peks	n. 啄( peck的名词复数 ); 匆匆的一吻	v. 啄, 啄食, 小口地吃( peck的第三人称单数 ); 匆匆地吻
 pecksniff	10	'peksnif	n. 伪君子
 pecksniffian	10	pek'snifiәn	a. 伪善的, 伪装神圣的
 pecky	10	'peki	a. 有霉斑的, 有蛀孔的
 pecora	10	'pekɔrə	新反刍类
 pecorino	8	,pekә'ri:nәj	n. 佩科里诺干酪, 羊乳干酪
-pecs	10	peks	[复] n.<口>( 尤指健美运动员或举重运动员的) 胸肌
+pecs	8	peks	[复] n.<口>( 尤指健美运动员或举重运动员的) 胸肌
 pecten	10	'pektәn	n. 梳状突起, 梳膜, 梳板, 扇具	[医] 梳, Х; 肛门梳; Х膜(动物)
 pectic	10	'pektik	a. 果胶的, 粘胶质的
 pectin	8	'pektin	n. 果胶	[化] 果胶
@@ -3385,17 +3385,17 @@ pectizing	10	'pektaiz	vt.,vi. (使)胶化；(使)成果胶
 pectolite	10	'pektəʊlaɪt	针钠钙石
 pectoral	7	'pektәrәl	a. 胸的, 治疗胸科病的, 戴在胸前的, 出自内心的, 发自胸腔的	n. 胸饰, 胸部器官, 遮胸, 祛痰药
 pectoralis	9		[医] 胸肌
-pectorals	10	'pektərəlz	n. 胸鳍, 胸肌( pectoral的复数形式 )
+pectorals	7	'pektərəlz	n. 胸鳍, 胸肌( pectoral的复数形式 )
 pectose	10	'pektәus	n. 果胶糖	[化] 果胶糖
 pecul	10	'pikʌl	n. 担
 peculate	8	'pekjuleit	v. 挪用, 盗用, 侵吞
-peculated	10	ˈpekjəˌleɪtid	v. 盗用, 挪用（钱财）( peculate的过去式和过去分词 )
-peculates	10	ˈpekjəˌleɪts	v. 盗用, 挪用（钱财）( peculate的第三人称单数 )
-peculating	10	ˈpekjəˌleɪtɪŋ	v. 盗用, 挪用（钱财）( peculate的现在分词 )
+peculated	8	ˈpekjəˌleɪtid	v. 盗用, 挪用（钱财）( peculate的过去式和过去分词 )
+peculates	8	ˈpekjəˌleɪts	v. 盗用, 挪用（钱财）( peculate的第三人称单数 )
+peculating	8	ˈpekjəˌleɪtɪŋ	v. 盗用, 挪用（钱财）( peculate的现在分词 )
 peculiar	4	pi'kju:ljә	a. 奇特的, 罕见的, 特殊的, 特别的	n. 特有财产, 特权
 peculiar people	4		上帝的特选子民
 peculiar velocity	4	piˈkju:ljə viˈlɔsiti	本动速度
-peculiarities	10	pɪˌkju:li:ˈærɪti:z	n. 古怪( peculiarity的名词复数 ); 怪癖; 特色; 奇形怪状
+peculiarities	6	pɪˌkju:li:ˈærɪti:z	n. 古怪( peculiarity的名词复数 ); 怪癖; 特色; 奇形怪状
 peculiarity	6	pi.kju:li'æriti	n. 特质, 特性, 怪癖
 peculiarize	10	pi'kju:liәraiz,-ljә-	vt.使变得特别,使变得怪异,使与众不同
 peculiarly	6	pi'kju:liәli	adv. 特别, 尤其, 奇怪地
@@ -3421,9 +3421,9 @@ pedal	5	'pedl	n. 踏板, 脚蹬子	a. 脚的, 脚踏的	vt. 用脚踏动	vi. 踩
 pedal bin	5	ˈpedl bin	踏板垃圾桶
 pedal point	5	ˈpedl pɔint	n. 持续音（部）, 持续低音（部）
 pedalier	10	'pedәliә	脚踏键盘
-pedaling	8		vt.& vi. 踩自行车的踏板（pedal的现在分词形式）
+pedaling	5		vt.& vi. 踩自行车的踏板（pedal的现在分词形式）
 pedalo	10	'pedәlәu	n. 脚踏小游船
-pedals	10	'pedlz	n. （自行车或其他机器的）踏板( pedal的名词复数 ); 脚蹬子; （钢琴、风琴等的）踏板; 踏瓣
+pedals	5	'pedlz	n. （自行车或其他机器的）踏板( pedal的名词复数 ); 脚蹬子; （钢琴、风琴等的）踏板; 踏瓣
 pedant	9	'pedәnt	n. 自夸学问的人, 空谈家, 书呆子
 pedantic	7	pi'dæntik	a. 卖弄学问的, 学究式的, 假装学者的
 pedantically	10	pi'dæntikəli	adv. 卖弄学问地；学究式地, 迂腐地
@@ -3431,24 +3431,24 @@ pedantism	10	'pedəntɪzəm	n. =pedantry；=pedanticism
 pedantize	10	'pedәntaiz	vi.卖弄学问, 表现迂腐
 pedantocracy	10	pedәn'tɔkrәsi	n. 腐儒政治, 腐儒统治
 pedantry	9	'pedәntri	n. 假装学者, 卖弄学问, 迂腐
-pedants	10	ˈpednts	n. <贬>卖弄学问的人, 学究, 书呆子( pedant的复数形式 )
+pedants	9	ˈpednts	n. <贬>卖弄学问的人, 学究, 书呆子( pedant的复数形式 )
 pedate	10	'pedeit	a. 有脚的, 脚状的, 鸟脚状的
 pedatrophy	10	pi'dætrәfi	儿童消瘦
 pedder	10	'pedә	n. <苏格兰>(沿街叫卖的)小贩
 peddle	6	'pedl	vi. 挑卖, 沿街叫卖, 游荡, 闲混	vt. 叫卖, 兜售, 散播
-peddled	10	ˈpedld	v. （沿街）叫卖( peddle的过去式和过去分词 ); 兜售; 宣传; 散播
+peddled	6	ˈpedld	v. （沿街）叫卖( peddle的过去式和过去分词 ); 兜售; 宣传; 散播
 peddler	7	'pedlә	n. (毒品)小贩, 传播者, 沿街叫卖的小贩
-peddlers	10	'pedləz	n. <主新闻>不法商贩, （尤指）毒贩( peddler的复数形式 )
+peddlers	7	'pedləz	n. <主新闻>不法商贩, （尤指）毒贩( peddler的复数形式 )
 peddlery	10	'pedlәri	n. 行商, 沿街叫卖, 叫卖货物, 廉价品
-peddles	10	ˈpedlz	v. （沿街）叫卖( peddle的第三人称单数 ); 兜售; 宣传; 散播
-peddling	9	'pedliŋ	a. 做小买卖的, 叫卖的, 琐碎的, 无关紧要的	n. 做小买卖
+peddles	6	ˈpedlz	v. （沿街）叫卖( peddle的第三人称单数 ); 兜售; 宣传; 散播
+peddling	6	'pedliŋ	a. 做小买卖的, 叫卖的, 琐碎的, 无关紧要的	n. 做小买卖
 pederast	9	'pedәræst, 'pi:dә-	[法] 鸡奸者
 pederasty	9		n. 鸡奸	[医] 男色
 pedersen	9		n. (Pedersen)人名；(英、德、西)佩德森；(挪、芬)彼得森；(丹)彼泽森
 pedes	10	'pedi:z, 'pi:-	pes 的复数
 pedestal	5	'pedistl	n. 支柱, 基架, 基座, 基础	vt. 加座, 搁在台上, 支持, 提高...的地位
 pedestaled	10	'pedɪst(ə)l	n. 基架, 基座；基础	vt. 搁在台上；支持；加座
-pedestals	10	ˈpedɪstəlz	n. （柱子或雕塑等的）底座( pedestal的复数形式 ); 基座; 把某人奉为完人; 盲目崇拜某人
+pedestals	5	ˈpedɪstəlz	n. （柱子或雕塑等的）底座( pedestal的复数形式 ); 基座; 把某人奉为完人; 盲目崇拜某人
 pedestrian	4	pә'destriәn	n. 行人, 步行者	a. 人行的, 徒步的, 呆板的, 通俗的, 平淡无奇的
 pedestrian bridge	4	piˈdestriən bridʒ	n. 人行天桥
 pedestrian crossing	4	piˈdestriən ˈkrɔsiŋ	n. 行人交叉路
@@ -3460,7 +3460,7 @@ pedestrianised	9	pi'destriənaiz	v. 步行（等于pedestrianize）
 pedestrianism	10	pә'destriәnizm	n. 徒步主义, 步行, 徒步旅行, 平淡无奇
 pedestrianize	10	pi'destriәnaiz, pә-	vi. 徒步旅行, 步行
 pedestrianized	10	pi'destriənaizd	v. 使（街道等）无车辆行驶, 使成为行人专用区, 步行( pedestrianize的过去式和过去分词 )
-pedestrians	10	pɪ'destrɪəns	n. 步行者( pedestrian的复数形式 )
+pedestrians	4	pɪ'destrɪəns	n. 步行者( pedestrian的复数形式 )
 pedi	10	'pedi	abbr. 聚醚型二异氰酸酯（polyether diisocyanate）；专属电子资料交换服务系统；可交换的便携式去离子
 pediarchy	10	'pi:di,ɑ:ki	n. 儿童统治的社会,儿童政体
 pediatric	5	.pi:di'ætrik	a. 小儿科的	[医] 儿科的
@@ -3480,7 +3480,7 @@ pediculosis	10	pi.dikju'lәusis	n. 虱病	[医] 虱病
 pediculous	10	pi'dikjjlәs, pә-	a. 虱的,多虱的
 pediculus	10	pi'dikjulәs	n. 虱
 pedicure	7	'pedikjuә	n. 脚治疗, 脚治疗医师, 修趾甲术	vt. 修脚, 医脚
-pedicures	10	ˈpedikjuəz	n. （修趾甲）医师( pedicure的复数形式 )
+pedicures	7	ˈpedikjuəz	n. （修趾甲）医师( pedicure的复数形式 )
 pediform	10	'pedifɒ:m	a. 脚形的, 足状的
 pedigerous	10	pi'didʒәrәs	具足的
 pedigree	5	'pedigri:	n. 血统, 家谱, 名门世系	[法] 家系, 出身, 血统
@@ -3488,7 +3488,7 @@ pedigreed	8	'pedigri:d	a. 纯种的, 有系谱的
 pedimane	10	'pedimein	足手有袋类动物
 pediment	8	'pedimәnt	n. 山形墙, 三角墙, 山花饰
 pedimented	9	pedɪ'mentɪd	有人字墙的, 人字形的
-pediments	10	'pedɪm(ə)nt	n. 山形墙；三角墙
+pediments	8	'pedɪm(ə)nt	n. 山形墙；三角墙
 pedimeter	10	pi'dimitә(r)	n. 步数计, 步程计
 pediodontia	10	,pi:diә'dɔnʃiә	儿童牙科学
 pedion	10	'pediәn	单面
@@ -3504,7 +3504,7 @@ pedis	10	'pedis	(昆虫, 幼虫的)足
 pedistibulum	10	,pedi'stibjulәm	镫骨
 pedium	10	'pediәm	内唇中区
 pedlar	7	'pedlә	n. 沿街叫卖的小贩, (流言)传播者	[经] 小贩, 商贩, 货郎
-pedlars	10	ˈpedləz	n. 流动小贩, 货郎( pedlar的复数形式 )
+pedlars	7	ˈpedləz	n. 流动小贩, 货郎( pedlar的复数形式 )
 pedlary	10	'pedlәri	n. 小贩的货物, 小贩的营生	[经] 小贩的货物
 pedobaptism	10	,pi:dәu'bæptizәm	n. [宗]幼时洗礼
 pedobaptist	10	-tist	n. [宗]幼儿洗礼论者
@@ -3539,25 +3539,25 @@ pedway	10	'pedweɪ	n. 步行桥
 pee	6	pi:	n. (英)便士, 小便	vi. 小便
 pee-pee	10	'pi:p'i:	n. 小便; 美国儿语
 peebles	8	'pi:blz	n. 皮布尔斯（英国苏格兰中部古国）；皮伯斯（男子名）
-peed	10	pi:d	v. 小便, 撒尿( pee的过去式和过去分词 )
-peeing	9	pi:ɪŋ	v. 小便, 撒尿( pee的现在分词 )
+peed	6	pi:d	v. 小便, 撒尿( pee的过去式和过去分词 )
+peeing	6	pi:ɪŋ	v. 小便, 撒尿( pee的现在分词 )	n. (英)便士, 小便	vi. 小便
 peejays	10	'pi:dʒeiz	[复] n.<美俚>(尤指男人的)睡衣裤
 peek	5	pi:k	vi. 偷看, 窥视	n. 偷看, 看一眼
 peek at	5		偷看,窥视,监视
 peekaboo	8	'pi:kәbu:	n. <主美>躲躲猫(一种把脸一隐一现以逗小孩的游戏)
-peeked	10	pi:kt	v. 很快地看( peek的过去式和过去分词 ); 偷看; 窥视; 微露出
-peeking	10	pi:kɪŋ	v. 很快地看( peek的现在分词 ); 偷看; 窥视; 微露出
-peeks	10	pi:ks	n. 偷看, 窥视( peek的名词复数 )	v. 很快地看( peek的第三人称单数 ); 偷看; 窥视; 微露出
+peeked	5	pi:kt	v. 很快地看( peek的过去式和过去分词 ); 偷看; 窥视; 微露出
+peeking	5	pi:kɪŋ	v. 很快地看( peek的现在分词 ); 偷看; 窥视; 微露出
+peeks	5	pi:ks	n. 偷看, 窥视( peek的名词复数 )	v. 很快地看( peek的第三人称单数 ); 偷看; 窥视; 微露出
 peel	3	pi:l	n. 皮, 外壳	vt. 削...皮, 剥去...的壳	vi. 蜕皮, 剥落, 脱皮, 脱去衣服
 peel it	3		使劲跑
 peel off	3		飞机离队俯冲目标, 飞机离队降落
 peel out	3		迅速离开
 peelable	10	'piːləbl	n. 剥离强度, 可剥性
-peeled	7		a. 剥去皮的
+peeled	3		a. 剥去皮的
 peeler	7	'pi:lә	n. 警察, 巡警, 胶合板材, 爱尔兰的警官, 剥皮的人, 去皮机, 精力充沛的人	[法] 警察
-peelers	10	ˈpi:ləz	n. （通常构成复合词）去皮器, 削皮器( peeler的复数形式 )
-peeling	7	'pi:liŋ	n. 剥皮, 剥下的皮	[医] 去皮, 脱屑
-peels	10	pi:lz	n. 果皮, 蔬菜皮( peel的名词复数 )	v. 削[剥]去（水果或蔬菜的皮）( peel的第三人称单数 ); 覆盖层脱落, 剥落; 剥落; 脱落
+peelers	7	ˈpi:ləz	n. （通常构成复合词）去皮器, 削皮器( peeler的复数形式 )
+peeling	3	'pi:liŋ	n. 剥皮, 剥下的皮	[医] 去皮, 脱屑
+peels	3	pi:lz	n. 果皮, 蔬菜皮( peel的名词复数 )	v. 削[剥]去（水果或蔬菜的皮）( peel的第三人称单数 ); 覆盖层脱落, 剥落; 剥落; 脱落
 peen	10	pi:	n. 锤顶	vt. 用锤顶敲击, 敲弯头
 peenge	10	pi:ndʒ	vi.<主苏格兰>发怨言,抱怨,发牢骚
 peenging	10	'pi:ndʒ	vi. [主苏格兰英语]发怨言，抱怨，发牢骚；抗议，叫屈
@@ -3566,14 +3566,14 @@ peening	10	'pi:niŋ	用锤尖敲击
 peep	6	pi:p	n. 一瞥, 偷看, 不完全的景象, 初现, 吱吱声, 嘀咕抱怨声, 汽车喇叭声	vi. 窥视, 出现, 吱吱叫	vt. 使隐约显现
 peep-toe	10	pi:p təʊ	n. 露指鞋
 peepbo	10	'pi:pbәj	n. 藏猫游戏(面孔一隐一现以逗小孩的游戏)
-peeped	10	pi:pt	v. 窥视( peep的过去式和过去分词 ); 偷看; 隐现; 慢慢露出
+peeped	6	pi:pt	v. 窥视( peep的过去式和过去分词 ); 偷看; 隐现; 慢慢露出
 peepee	10	'pi:pi:	n. 溺尿；尿	vi. 溺尿
 peeper	8	'pi:pә(r)	n. 窥视者, 嘀咕的人, (非正式)眼睛, (美)(非正式)私家侦探
-peepers	10	'pi:pəz	n. 窥视者；私家侦探
+peepers	8	'pi:pəz	n. 窥视者；私家侦探
 peephole	7	'pi:phәul	n. 窥视孔	[化] 窥孔; 观测孔
-peepholes	10	ˈpi:phəulz	n. 窥视孔( peephole的复数形式 )
-peeping	9		n. 偷窥
-peeps	10	pi:ps	v. 窥视( peep的第三人称单数 ); 偷看; 隐现; 慢慢露出
+peepholes	7	ˈpi:phəulz	n. 窥视孔( peephole的复数形式 )	n. 窥视孔	[化] 窥孔; 观测孔
+peeping	6		n. 偷窥
+peeps	6	pi:ps	v. 窥视( peep的第三人称单数 ); 偷看; 隐现; 慢慢露出
 peepshow	9	'pi:pʃəʊ	n. 西洋镜；拉洋片
 peepul	10	'pi:pʌl	n. 菩提树
 peer	3	piә	n. 同等的人, 匹敌, 贵族	vi. 凝视, 窥视, 费力地看, 隐现	vt. 与...同等, 封为贵族
@@ -3582,24 +3582,24 @@ peer group	3		同等地位的公民集团
 peer into	3		凝视…;窥视…
 peer to peer	3	piə tu: piə	adj. 对等的
 peerage	6	'piәridʒ	n. 贵族, 贵族头衔, 贵族地位
-peerages	10	ˈpɪərɪdʒz	n. （统称）贵族( peerage的复数形式 ); 贵族的爵位
-peered	10	piəd	v. 凝视( peer的过去式和过去分词 ); 盯着看; 同等; 比得上
+peerages	6	ˈpɪərɪdʒz	n. （统称）贵族( peerage的复数形式 ); 贵族的爵位
+peered	3	piəd	v. 凝视( peer的过去式和过去分词 ); 盯着看; 同等; 比得上
 peeress	10	'piәris	n. 贵族夫人, 有爵位的妇女
 peeresses	10	ˈpiərisiz	n. 贵族夫人, 有爵位的妇女( peeress的复数形式 )
-peering	10	piərɪŋ	v. 凝视( peer的现在分词 ); 盯着看; 同等; 比得上
+peering	3	piərɪŋ	v. 凝视( peer的现在分词 ); 盯着看; 同等; 比得上
 peerless	8	'piәlis	a. 无比的, 出类的, 无双的
 peerlessly	10	piәlisli	adv. 无比地;无双地
 peerlessness	10	piәlisnis	n. 无比;无双;绝世
-peers	9		n. 平辈, 同事（peer的复数）
+peers	3		n. 平辈, 同事（peer的复数）	n. 同等的人, 匹敌, 贵族	vi. 凝视, 窥视, 费力地看, 隐现	vt. 与...同等, 封为贵族
 peery	8	'piәri	好奇的, 怀疑的
-pees	10	pi:z	abbr. former South Vietnam piasters 前南越皮阿斯特（货币单位）	v. 小便, 撒尿( pee的第三人称单数 )
+pees	6	pi:z	abbr. former South Vietnam piasters 前南越皮阿斯特（货币单位）	v. 小便, 撒尿( pee的第三人称单数 )
 peeseweep	10	'pi:z,wi:p	田凫
 peetweet	10	'pi:twi:t	n. <主美>[鸟]斑鹬 [拟声]
 peeve	8	pi:v	v. (使)气恼, (使)焦躁, (使)忿怒	n. 麻烦的事物, 怨恨, 生气, 触怒
 peeved	8	pi:vd	a. 气恼的, 被激怒的
 peevers	10	'pi:vәz	[复] n.<苏格兰方> = hopscotch
-peeves	10	pi:vz	n. 麻烦的事物, 怨恨, 触怒( peeve的名词复数 )
-peeving	10	pi:vɪŋ	v. （使）气恼, （使）焦躁, （使）愤怒( peeve的现在分词 )
+peeves	8	pi:vz	n. 麻烦的事物, 怨恨, 触怒( peeve的名词复数 )
+peeving	8	pi:vɪŋ	v. （使）气恼, （使）焦躁, （使）愤怒( peeve的现在分词 )
 peevish	8	'pi:viʃ	a. 易怒的, 暴躁的, 带怒气的, 撒娇的
 peevishly	8	'pi:vɪʃlɪ	adv. 动不动就发脾气地, 急躁地
 peevishness	10	'pi:viʃnis	n. 脾气不好；爱发牢骚
@@ -3607,7 +3607,7 @@ peevit	10	'pi:vit	n. 田凫, 田凫的鸣声
 peevy	10	'pi:vi	[美](=peav(e)y)(翻动木材用的)挺钩
 peewee	10	'pi:wi:	n. 矮小的人, 小东西
 peewit	9	'pi:wit	n. (=pewit)田凫, 田凫的鸣声
-peewits	10	'piːwɪt	n. 田凫；田凫的鸣声（等于pewit）
+peewits	9	'piːwɪt	n. 田凫；田凫的鸣声（等于pewit）
 peg	5	peg	n. 钉, 桩, 栓, 藉口, 销子, 借口	vt. 钉木钉, 固定, 限制, 使受约束	vi. 坚持不懈地奋力于, 疾行
 peg at	5		敲打,夯;使固定在…;追求…
 peg away	5	peɡ əˈwei	（非正式）（尤指长期）坚持不懈地工作, 勤奋地工作
@@ -3626,7 +3626,7 @@ pegasus	7	'pe^әsәs	n. 诗兴, 诗才
 pegboard	8	'peɡbɔ:d	n. （玩游戏用的）小钉板；木栓板
 pegbox	10	'pe^bɔks	n. (弦乐器的)弦轴箱,栓斗
 pegg	8		n. (Pegg)人名；(英、法、西)佩格
-pegged	9	peɡd	v. 用夹子或钉子固定( peg的过去式和过去分词 ); 使固定在某水平
+pegged	5	peɡd	v. 用夹子或钉子固定( peg的过去式和过去分词 ); 使固定在某水平
 pegger	10	'pe^ә	钉住者
 peggy	5	'pe^i	n. 佩吉（女子名）
 pegmatite	10	'pe^mәtait	n. [地质]结晶花岗岩
@@ -3636,7 +3636,7 @@ pegmatophyre	10	pe^'mætә,faiә	伟斑岩
 pegnin	10	'pe^nin	含酶牛奶, 消化牛奶
 pegola	10	'pe^ɔlә	松节油煮沸后取得的树脂
 pegology	10	pi'^ɔlәdʒi	矿泉学
-pegs	10	peɡz	n. 衣夹( peg的名词复数 ); 挂钉; 系帐篷的桩; 弦钮	v. 用夹子或钉子固定( peg的第三人称单数 ); 使固定在某水平
+pegs	5	peɡz	n. 衣夹( peg的名词复数 ); 挂钉; 系帐篷的桩; 弦钮	v. 用夹子或钉子固定( peg的第三人称单数 ); 使固定在某水平
 pegwood	10	'pe^,wud	密纹小木杆(枢轴去污用), 硬木签, 柳条木
 peh	10	pei	n. 希伯来语的第十七个字母(亦作 pe)
 peignee	10	'pei^ni:	延展球
@@ -3656,7 +3656,7 @@ pejorative	7	'pi:dʒәreitiv	a. 贬损的, 轻蔑的	n. 轻蔑语, 贬义词
 pejoratively	9	pi'dʒɔrətivli	adv. 轻蔑地
 pekin	10	'pi:'kin	n. 北京宽条子绸；平民；老百姓
 pekinese	9	pi:ki'ni:z	n. 小狮子狗
-pekineses	10	,pi:ki'ni:z	n. 哈巴狗；小狮子狗	a. 北京（人）的
+pekineses	9	,pi:ki'ni:z	n. 哈巴狗；小狮子狗	a. 北京（人）的
 peking	5	'pi:kiŋ	n. 北京
 peklo	10	'peklәu	[俄](=Πekлo)[神]地狱
 pekoe	10	'pi:kәu	n. 香红茶, 白毫茶
@@ -3687,7 +3687,7 @@ pelhamine	10	'pelәmain	水纤蛇纹石
 pelhamite	10	'pelәmait	蛭石
 pelican	7	'pelikәn	n. 鹈鹕鸟, 伽蓝鸟
 pelicanry	10	'pelikәnri	n. 鹈鹕饲养场
-pelicans	10	ˈpelɪkənz	n. <动>鹈鹕( pelican的复数形式 )
+pelicans	7	ˈpelɪkənz	n. <动>鹈鹕( pelican的复数形式 )	n. 鹈鹕鸟, 伽蓝鸟
 pelicometer	10	,peli'kɔmitә	骨盆(测)量器, 骨盆计
 pelidisi	10	,peli'disi	正常饮食计算10W/cm(W为重量克数cm为坐时高度厘米)
 pelidnoma	10	,pelid'nәumә	青紫斑
@@ -3714,7 +3714,7 @@ pelleting	10	'pelitiŋ	粒化
 pelletize	10	'pelitaiz	vt.使成颗粒状, 使成团, 把…制成丸
 pelletizer	10	'pelitaizә	造球[粒]机, 树脂料切碎机
 pelletizing	10	'pelitaiziŋ	微粒化, 造球(作业), 制丸
-pellets	10	'pelɪts	n. 小球( pellet的复数形式 ); 小弹丸; 坚硬小球或小丸; 珠形炸弹
+pellets	5	'pelɪts	n. 小球( pellet的复数形式 ); 小弹丸; 坚硬小球或小丸; 珠形炸弹
 pellicle	10	'pelikl	n. 薄皮, 薄膜, 分光薄膜	[医] 表膜; 表皮
 pellicular	10	'pelikjulә	a. 薄皮的, 薄膜的	[医] 表膜的; 表皮的
 pellidon	10	'pelidɔn	多孔聚酰胺膜
@@ -3732,7 +3732,7 @@ pellumina	10	pelu'minә	氧化铝膜
 pelma	10	'pelmә	足底
 pelmatogram	10	pel'mætә,^ræm	足印, 脚印
 pelmet	8	'pelmit	n. 门帘盒
-pelmets	10	ˈpelməts	n. 门帘盒, 窗帘盒( pelmet的复数形式 )
+pelmets	8	ˈpelməts	n. 门帘盒, 窗帘盒( pelmet的复数形式 )
 pelmicrite	10	'pelmi,krait	[地质]泥质微晶灰岩
 pelochthium	10	'pelәukθiәm	泥滩群落
 pelogloea	10	,pelәu'^li:ә	[地质]浮游生物淤泥
@@ -3760,20 +3760,20 @@ peltafid	10	'peltәfid	盾状半裂的
 peltast	10	'peltæst	n. (古希腊的)轻盾兵
 peltate	10	'pelteit	a. 盾状的	[医] 盾形的
 peltated	10	'pelteɪt	n. 【植物学】盾状的(尤指叶盾状的)[参较 leaf]
-pelted	10	peltid	v. （连续地）投掷( pelt的过去式和过去分词 ); 连续抨击; 攻击; 剥去…的皮
+pelted	6	peltid	v. （连续地）投掷( pelt的过去式和过去分词 ); 连续抨击; 攻击; 剥去…的皮
 pelter	10	'peltә	n. 投掷者, 投掷器, 雨大降, 猛落, 大降, (英)(非正式)盛怒
 peltinerved	10	'peltinә:vd	放射状脉的
-pelting	9	'peltiŋ	a. 没价值的, 微不足道的, (非正式)发怒的
+pelting	6	'peltiŋ	a. 没价值的, 微不足道的, (非正式)发怒的
 peltogen	10	'peltәudʒen	一种浮选剂
 peltogynol	10	,peltә'dʒinɔl	盾母醇
 peltry	10	'peltri	n. 生皮, 毛皮类
-pelts	10	pelts	n. 投掷( pelt的名词复数 ); 速度; （雨等的）大降; 抨击	v. （连续地）投掷( pelt的第三人称单数 ); 连续抨击; 攻击; 剥去…的皮
+pelts	6	pelts	n. 投掷( pelt的名词复数 ); 速度; （雨等的）大降; 抨击	v. （连续地）投掷( pelt的第三人称单数 ); 连续抨击; 攻击; 剥去…的皮
 pelvic	6	'pelvik	a. 骨盆的	[医] 骨盆的
 pelviform	10	'pelvifɔ:m	盆状的
 pelvimeter	10	pel'vimitә	n. 骨盆测量器,骨盆计
 pelvimetry	10	pel'vimitri	n. 骨盆测量
 pelvis	6	'pelvis	n. 骨盆	[医] 骨盆; 盂, 肾盂
-pelvises	10	ˈpelvɪsiz	n. <解>骨盆( pelvis的复数形式 )
+pelvises	6	ˈpelvɪsiz	n. <解>骨盆( pelvis的复数形式 )	n. 骨盆	[医] 骨盆; 盂, 肾盂
 pelvisternum	10	pelvi'stә:nәm	耻骨联合软骨
 pelvitherm	10	'pelvi,θә:m	骨盆器官热疗器
 pelyad	10	pi'laiәd	高白鲑
@@ -3801,13 +3801,13 @@ penak	10	'penæk	琥珀色(树)脂
 penal	5	'pi:nl	a. 有关处罚的, 刑的, 刑罚的, 刑法上的, (课税)繁重的	[法] 刑事的, 刑法的, 受刑罚的
 penal settlement	5		罪犯流放地,流放罪犯的殖民地
 penalise	6		vt. 对...处以刑罚/刑事惩罚, 惩罚, 处罚, 使处于严重不利地位
-penalised	10	'piːnəlaɪz	vt. 惩罚, 处罚；使…处于严重不利地位
+penalised	6	'piːnəlaɪz	vt. 惩罚, 处罚；使…处于严重不利地位
 penalize	6	'pi:nәlaiz	vt. 处刑, 对...处罚(刑), 使不利	[法] 处罚, 对...处以刑事惩罚
-penalized	9	ˈpi:nəlaizd	v. 对…予以惩罚( penalize的过去式和过去分词 ); 使处于不利地位
-penalizes	10	ˈpi:nəlaiziz	v. 对…予以惩罚( penalize的第三人称单数 ); 使处于不利地位
-penalizing	10	ˈpi:nəlaizɪŋ	v. 对…予以惩罚( penalize的现在分词 ); 使处于不利地位
+penalized	6	ˈpi:nəlaizd	v. 对…予以惩罚( penalize的过去式和过去分词 ); 使处于不利地位
+penalizes	6	ˈpi:nəlaiziz	v. 对…予以惩罚( penalize的第三人称单数 ); 使处于不利地位
+penalizing	6	ˈpi:nəlaizɪŋ	v. 对…予以惩罚( penalize的现在分词 ); 使处于不利地位
 penally	10	'pi:nəlɪ	adv. 与刑罚有关地; 用刑罚, 刑事上
-penalties	10	ˈpenəltiz	n. 惩罚( penalty的名词复数 ); 刑罚; 害处; 足球点球
+penalties	3	ˈpenəltiz	n. 惩罚( penalty的名词复数 ); 刑罚; 害处; 足球点球
 penalty	3	'penәlti	n. 处罚, 刑罚, 罚款, 罚球, 报应, 不利结果, 妨碍	[经] 罚金(款), 违约金
 penalty area	3		罚球区
 penalty box	3	ˈpenəlti bɔks	受罚席
@@ -3835,13 +3835,13 @@ pencil vase	4		笔筒
 pencil-beam	10	'pensəlb'i:m	铅笔形波
 pencil-case	10	'pensəlk'eɪs	n. 铅笔盒
 penciled	9		a. 用铅笔写的, 用画笔画的, 有彩色细纹的, 成束的
-pencilled	8		a. 用铅笔写的, 用画笔画的, 有彩色细纹的, 成束的
-pencils	10	ˈpensəlz	n. 铅笔, 彩色铅笔( pencil的名词复数 ); 光线锥
+pencilled	4		a. 用铅笔写的, 用画笔画的, 有彩色细纹的, 成束的
+pencils	4	ˈpensəlz	n. 铅笔, 彩色铅笔( pencil的名词复数 ); 光线锥
 pencraft	10	'penkrɑ:ft;-kræft	n. 书法, 笔法, 写作, 作家的业务, 写作的技巧
 pend	10	pend	vi. 悬而未决, 待定
 penda	8		n. (Penda)人名；(英)彭达；(俄)片达
 pendant	6	'pendәnt	n. 垂饰, 下垂物, 补充的东西, 补编	[电] 垂环
-pendants	10	ˈpendənts	n. （装在项链等上的）垂饰, 坠儿( pendant的复数形式 )
+pendants	6	ˈpendənts	n. （装在项链等上的）垂饰, 坠儿( pendant的复数形式 )
 pended	10	pendid	v. 悬而未决( pend的过去式和过去分词 )
 pendelant	10	'pendәlәnt	摆动的, 振动的, 悬挂的
 pendeloque	10	,pen'delәkwi	n. <法>鸡心形垂饰,鸡心形挂件
@@ -3866,7 +3866,7 @@ penduline	10	'pendjulin	a. 悬垂的
 pendulosity	10	,pendju'lɔsiti	摆性[悬]
 pendulous	8	'pendʒәlәs	a. 下垂的, 摇摆的, 摇摆不定的, 动荡的	[医] 下垂的, 悬垂的
 pendulum	6	'pendʒәlәm	n. 钟摆, 摇锤, 摇摆不定的事态(或局面)	[化] 摆
-pendulums	10	ˈpendjuləmz	n. 摆, 钟摆( pendulum的名词复数 ); 摇摆不定的事态（或局面）
+pendulums	6	ˈpendjuləmz	n. 摆, 钟摆( pendulum的名词复数 ); 摇摆不定的事态（或局面）
 pene	10	'pi:n	尖头
 penelope	6	pi'nelәpi, pә-	n. 佩内洛普（女子名）；[希神]Odysseus的忠实妻子
 peneplain	10	'pi:niplein	n. 准平原
@@ -3882,11 +3882,11 @@ penetrate	4	'penitreit	vt. 穿透, 刺穿, 渗透, 看穿, 洞察, 了解, 使�
 penetrate into	4		刺入
 penetrate through	4		穿透
 penetrate with	4		深入于
-penetrates	10	ˈpenitreits	v. 穿过( penetrate的第三人称单数 ); 刺入; 了解; 渗透
-penetrating	6	'penitreitiŋ	a. 敏锐的, 尖锐的, 伸入很深的, 了解透彻的	[医] 穿透的
+penetrates	4	ˈpenitreits	v. 穿过( penetrate的第三人称单数 ); 刺入; 了解; 渗透
+penetrating	4	'penitreitiŋ	a. 敏锐的, 尖锐的, 伸入很深的, 了解透彻的	[医] 穿透的
 penetratingly	9	'penɪtreɪtɪŋlɪ	adv. 敏锐地, 响亮地	尖锐地, 深入地
 penetration	5	.peni'treiʃәn	n. 穿透, 渗透, 侵入, 识穿, 洞察(力)	[化] 渗入
-penetrations	10	ˌpenɪˈtreɪʃənz	n. 渗透( penetration的复数形式 ); 穿透; <军>突破; （男人阴茎的）插入
+penetrations	5	ˌpenɪˈtreɪʃənz	n. 渗透( penetration的复数形式 ); 穿透; <军>突破; （男人阴茎的）插入
 penetrative	9	'penitreitiv	a. 渗透的, 有渗透力的, 彻骨的, 敏锐的, 打动人的
 penetrativity	10	,penitrә'tiviti	穿透性, 穿透情况
 penetrator	8	'penitreitә	n. 穿入者, 侵入者, 渗透者	[化] 过烧; 过烧焊
@@ -3901,7 +3901,7 @@ penge	8		彭盖（刚果民主共和国城市）
 pengo	10	'pen^әu	(pl. pengo, pengos)辨戈(匈牙利从前的货币单位, 1964年为福林所代替)
 penguin	5	'pengwin	n. 企鹅, 空军地勤人员
 penguinery	10	'pen^winәri	企鹅产地
-penguins	10	ˈpeŋɡwinz	n. 企鹅( penguin的复数形式 )
+penguins	5	ˈpeŋɡwinz	n. 企鹅( penguin的复数形式 )	n. 企鹅, 空军地勤人员
 penh	7		n. (Penh)人名；(柬)边
 penhaligon	9		n. (Penhaligon)人名；(英)彭哈利根
 penholder	10	'pen,hәjldә(r)	n. 笔插, 笔架
@@ -3915,7 +3915,7 @@ penicillus	10	,peni'silәs	笔毛动脉丛
 penile	8	'pi:nail	[医] 阴茎的
 peninsula	5	pi'ninsjulә	n. 半岛, 突出的地方, 伊比利亚半岛
 peninsular	7	pi'ninsjulә	a. 半岛的
-peninsulas	10	piˈninsjuləz	n. 半岛( peninsula的复数形式 )
+peninsulas	5	piˈninsjuləz	n. 半岛( peninsula的复数形式 )	n. 半岛, 突出的地方, 伊比利亚半岛
 peninsulate	10	pi'ninsjjleit;-sә-	vt.使形成半岛
 peninsulated	10	pə'nɪnsjʊleɪt	使形成半岛
 peninsulating	10	pə'nɪnsjʊleɪt	使形成半岛
@@ -3946,19 +3946,19 @@ pennaceous	10	'peneɪʃəs	有羽毛的, 羽毛状的
 pennae	10	'penə-i:	n. 廓羽( penna的名词复数 )
 pennaite	10	'penә,ait	氯硅钛钠石
 pennant	6	'penәnt	n. 尖旗, 三角旗, 三角锦旗, 三角信号旗
-pennants	10	ˈpenənts	n. 校旗( pennant的复数形式 ); 锦标旗; <海>长三角旗; 信号旗
+pennants	6	ˈpenənts	n. 校旗( pennant的复数形式 ); 锦标旗; <海>长三角旗; 信号旗
 pennate	10	'peneit	a. 有翼的, 翼状的, 羽衣硅藻的	[医] 羽状的
 pennated	10	'peneit;-tid	a. 有羽毛的；羽状的；羽衣硅藻的
 pennatulae	10	pə'nætjuli:	n. pennatula的变形
 pennatularian	10	pә,nætju'læriәn	海鳃目的成员
 pennatulid	10	'penәtjulid	海鳃
 penne	8	'pennei	n. 通心粉；管形面点, 管状面
-penned	9	pend	a. （被）围以栅栏的
+penned	3	pend	a. （被）围以栅栏的
 penney	9		彭尼（人名）
 penni	10	'peni	盆尼(铜制芬兰硬币, 等于1/100马克)
 penniclavine	10	,peni'klævin	羽麦角碱
 pennie	10	peni:	佩尼(佩内洛普 Penelope 女子名字的别称)
-pennies	8		pl. (非正式)copper便士, (美)分, 分币
+pennies	4		pl. (非正式)copper便士, (美)分, 分币
 penniferous	10	pe'nifәrәs	a. 有羽的
 penniform	10	'penifɒ:m	a. 羽毛状的	[医] 羽状的
 penniless	7	'penilis	a. 赤贫的, 贫穷的
@@ -4016,12 +4016,12 @@ pension scheme	2		退休金计划
 pensionable	7	'penʃәnәbl	a. 有资格领退休金等的, 可领退休金等的	[法] 有资格领退休金的, 有资格领抚恤金的
 pensionary	10	'penʃәnәri	a. 抚恤金的, 领取抚恤金的, 依靠抚恤金生活的, 为金钱所收买的人, 帮佣
 pensione	10	pen'sjәune	<意>n.(意大利等欧洲大陆国家的)膳宿公寓,小旅馆
-pensioned	10	'penʃ(ə)n	n. 退休金, 抚恤金；津贴；膳宿费	vt. 发给养老金或抚恤金
+pensioned	2	'penʃ(ə)n	n. 退休金, 抚恤金；津贴；膳宿费	vt. 发给养老金或抚恤金
 pensioner	3	'penʃәnә(r)	n. 领取抚恤金者, (英国剑桥大学的)自费生, 为金钱所收买的人, 帮佣	[法] 领取退休金者, 领取抚恤金者
-pensioners	10	ˈpenʃənəz	n. 领取退休、养老金或抚恤金的人( pensioner的复数形式 )
-pensioning	10	'penʃ(ə)n	n. 退休金, 抚恤金；津贴；膳宿费	vt. 发给养老金或抚恤金
+pensioners	3	ˈpenʃənəz	n. 领取退休、养老金或抚恤金的人( pensioner的复数形式 )
+pensioning	2	'penʃ(ə)n	n. 退休金, 抚恤金；津贴；膳宿费	vt. 发给养老金或抚恤金
 pensionless	10	'penʃənlis	a. 没有抚恤金的, 没有养老金的
-pensions	10	ˈpenʃənz	n. 退休金, 养老金( pension的名词复数 )
+pensions	2	ˈpenʃənz	n. 退休金, 养老金( pension的名词复数 )
 pensive	7	'pensiv	a. 沉思的, 哀思的, 忧郁的
 pensived	10	'pensɪv	a. 哀思的；沉思的；忧郁的；令人伤感的
 pensively	8	'pensɪvlɪ	adv. 沉思地, 焦虑地
@@ -4029,7 +4029,7 @@ penstemon	8	pen'sti:mәn, 'pensti-	n. [植]钓钟柳, 元参属植物
 penster	10	'penstә	n. 下等作家, 雇佣文人
 penstock	10	'penstɒk	n. 水闸门, 水道, 水渠	[机] 压力水管, 导水管
 pensum	10	'pensәm	n. ( 指派受惩学生做的) 罚差
-pent	9	pent	a. 被关禁的, 被关起来的	n. 单斜顶棚
+pent	3	pent	a. 被关禁的, 被关起来的	n. 单斜顶棚
 pent-up	7		a. 幽闭的, 被压抑的, 被禁锢的
 penta	9	'pentә	[美口]五角大楼, 美国国防部
 pentabromated	10	,pentә'brәumeitid	五溴化的
@@ -4070,7 +4070,7 @@ pentaglycine	10	,pentә'^lisi:n	五甘氨酸
 pentagon	5	'pentәgәn	n. 五角形, 五边形	[经] 五角平台
 pentagonal	8	pen'tægәnl	a. 五角的, 五边形的
 pentagonoid	10	pen'tæ^әnɔid	a. 似五边形的
-pentagons	10	ˈpentəˌgɔnz	n. 五边形, 五角形( pentagon的复数形式 ); 五角大楼（指美国国防部）
+pentagons	5	ˈpentəˌgɔnz	n. 五边形, 五角形( pentagon的复数形式 ); 五角大楼（指美国国防部）
 pentagram	8	'pentә^ræm	n. 五角星形
 pentagraph	10	'pentә^rɑ:f, -^ræf	n. 相连的5 个字母
 pentagraphic	10	,pentə'ɡræfik	a. pentagraph的变形
@@ -4095,7 +4095,7 @@ pentalyn	10	pen'tælin	一种非常坚硬、耐热的化学树脂
 pentameric	10	pentæ'merɪk	n. 五聚体
 pentamerous	10	pen'tæmәrәs	a. 五跗节的, 五基数的
 pentameter	8	pen'tæmitә	n. 五步格诗	a. 有五音步的
-pentameters	10	penˈtæmitəz	n. 五步格诗( pentameter的复数形式 )
+pentameters	8	penˈtæmitəz	n. 五步格诗( pentameter的复数形式 )
 pentamethide	10	pen'tæmәθaid	有机金属化合物
 pentamethine	10	,pentә'meθi:n	[有化]五甲炔花青
 pentamethylated	10	,pentә'meθileitid	五甲基代的
@@ -4154,7 +4154,7 @@ penteconter	10	'pentkəntər	（古希腊的）一种桨帆并用的战舰
 pentecost	8	'pentikɔst	n. 圣灵降临节
 pentecostal	6	.penti'kɒ:stl	a. 五旬节的, 五旬节派教会的
 pentecostalism	8	,pentə'kɔ:stə,lizəm	n. 五旬节派；灵恩派；圣神同祷派；神恩复兴派
-pentecostals	10	,penti'kɔstl; 'pentikɔs-	a. 【犹太人】五旬节的；【基督教】圣灵降临节的[亦称作 Pentecostalist]
+pentecostals	6	,penti'kɔstl; 'pentikɔs-	a. 【犹太人】五旬节的；【基督教】圣灵降临节的[亦称作 Pentecostalist]
 pentecoster	10	'pentikɔst; -kɔ:st	n. =Shavuot；【基督教】圣灵降临节
 pentelide	10	'pentәlaid	第五族元素化物
 penten	10	'pentәn	(=pentaethylenehexamine)五亚乙基六胺
@@ -4163,7 +4163,7 @@ pentethide	10	'pentә,θaid	五乙基化物
 pentetrazole	10	,pen'tetrәzәul	戊(撑)四唑, 卡地阿唑
 penthouse	6	'penthaus	n. 屋顶房间, 顶层公寓, 电梯机器房, 耳房
 penthoused	10	'penthaʊs	n. 小棚屋；(尤指靠在大楼边上搭的)披屋；屋顶房间；(豪华的)顶层公寓
-penthouses	10	ˈpentˌhaʊsiz	n. （大楼平顶上的）楼顶房屋, 遮篷( penthouse的复数形式 )
+penthouses	6	ˈpentˌhaʊsiz	n. （大楼平顶上的）楼顶房屋, 遮篷( penthouse的复数形式 )
 pentice	10	'pentaɪs	屋顶房间
 pentimenti	10	,pentə'menti:	n. 经过修改或颜料遮盖的原来笔画[图像]的再现( pentimento的名词复数 )
 pentimento	10	,penti'mentәu	[绘]经过修改或颜料遮盖的原来笔画[图象]之再现
@@ -4205,9 +4205,9 @@ penzance	7	pen'zæns	n. 彭赞斯（英国英格兰康沃尔郡西南部城市, 
 peo	9	'pi:əʊ	[医][=phospho-enol-oxaloacetic acid]磷酸烯醇草酰乙酸
 peon	8	'pi:әn	n. 劳工, 短工, 马夫, 劳役犯, (土著)警察, 勤杂工	[法] 被强制执行劳役以抵偿罚金的人
 peonage	9	'pi:әnidʒ	n. 当劳役偿债, 服劳役(法)	[法] 劳役偿债, 雇用日工, 做日工
-peonies	10	ˈpi:əni:z	n. 牡丹, 芍药( peony的名词复数 )
+peonies	7	ˈpi:əni:z	n. 牡丹, 芍药( peony的名词复数 )
 peonism	10	'piːənɪzəm	n. = peonage
-peons	10	'piːən	n. 日工；劳工；雇农；被强制劳役以还债的工人	n. (Peon)人名；(俄、葡)佩翁
+peons	8	'piːən	n. 日工；劳工；雇农；被强制劳役以还债的工人	n. (Peon)人名；(俄、葡)佩翁
 peony	7	'pi:әni	n. 牡丹(花), 芍药(花)
 people	1	'pi:pl	n. 人, 人民, 民族, 平民	vt. 使住满人, 居住于
 people carrier	3	ˈpi:pl ˈkæriə	n. 三排座家庭轿车
@@ -4218,7 +4218,7 @@ people-oriented	10	'pi:pl'ɔ:rɪəntɪd	n. 以人为中心
 peoplehood	9	'pi:plhjd	n. 民族性,民族意识
 peopleless	10	'pi:pllis	a. 无人的,无人居住的
 peopler	10	'piːplə	n. 移居者；居民；殖民者
-peopling	9		vt. 居住于, 布满（people的现在分词形式）
+peopling	1		vt. 居住于, 布满（people的现在分词形式）
 peorias	10	pi'əuriə	n. 皮奥瑞亚（伊利诺州的第二大城）
 pep	6	pep	n. 活力, 气力, 劲头, 锐气	vt. 鼓起精神, 激励, 使充满活力
 pep-talk	10	'peptɒ:k	vt. 鼓动, 给...打气
@@ -4235,7 +4235,7 @@ peplum	10	'peplәm	n. 装饰短裙
 peplumed	10	'pepləm	n. 古希腊妇女所穿的披肩状外衣；(在腰间紧连着上衣的)短裙；(裙子的)荷叶边装饰；女服腰部的装饰褶襞
 peplums	10	ˈpepləmz	n. 腰部周围的装饰短裙( peplum的名词复数 )
 peplus	10	'peplәs	n. (古希腊的)女式长外衣,女式大披肩
-pepped	10	pept	v. 激励( pep的过去式和过去分词 ); 使精力充沛; 增加…的趣味; 使兴致勃勃
+pepped	6	pept	v. 激励( pep的过去式和过去分词 ); 使精力充沛; 增加…的趣味; 使兴致勃勃
 pepper	2	'pepә	n. 胡椒粉, 胡椒, 辣椒	[化] 胡椒; 辣椒; 花椒
 pepper box	2	ˈpepə bɔks	有虻眼的皮革
 pepper family	2	ˈpepə ˈfæmili	胡椒科
@@ -4252,22 +4252,22 @@ pepper tree	2	ˈpepə tri:	漆椒树
 pepper vine	4	ˈpepə vaɪn	胡椒
 pepperbox	10	'pepәbɔks	n. 胡椒粉盒, 急性子(的人)
 peppercorn	7	'pepәkɔ:n	n. 空有其名的租金, 微不足道的答礼, 空有其名的答礼
-peppercorns	10	ˈpepəkɔ:nz	n. 胡椒子, 空有其名的地租( peppercorn的复数形式 )
-peppered	9		a. 用胡椒调味的；加胡椒的, 撒胡椒粉的
+peppercorns	7	ˈpepəkɔ:nz	n. 胡椒子, 空有其名的地租( peppercorn的复数形式 )
+peppered	2		a. 用胡椒调味的；加胡椒的, 撒胡椒粉的
 pepperer	10	'pepərə	n. 胡椒；辣椒；胡椒粉 (pepper的变形)
 peppergrass	10	'pepә^rɑ:s;-^ræs	n. 胡椒草
 pepperidge	10	'pepərɪdʒ	n. [美国英语]= balck gum
 peppermint	6	'pepәmint	n. 薄荷, 薄荷油, 胡椒薄荷, 薄荷糖	[化] 薄荷
-peppermints	10	ˈpepəˌmɪnts	n. 薄荷( peppermint的复数形式 ); 薄荷糖
+peppermints	6	ˈpepəˌmɪnts	n. 薄荷( peppermint的复数形式 ); 薄荷糖
 pepperoni	7	ˌpepəˈrəʊni	n. 意大利辣香肠
 pepperpot	10	'pepəpɒt	n. 胡椒瓶
-peppers	10	ˈpepəz	n. 胡椒粉( pepper的名词复数 ); 辣椒
+peppers	2	ˈpepəz	n. 胡椒粉( pepper的名词复数 ); 辣椒
 peppertree	10	'pepәtri:	n. <美>[植]胡椒树(亦作pepper shrub)
 pepperwort	10	'pepəwɜːt	n. 苹科的水生蕨类植物
 peppery	8	'pepәri	a. 胡椒的, 辛辣的, 很辣的, 急躁的, 易怒的
-pepping	10	pepɪŋ	v. 激励( pep的现在分词 ); 使精力充沛; 增加…的趣味; 使兴致勃勃
+pepping	6	pepɪŋ	v. 激励( pep的现在分词 ); 使精力充沛; 增加…的趣味; 使兴致勃勃
 peppy	8	'pepi	a. 精神充沛的, 活泼的, 起动快的
-peps	10	peps	abbr. plantexpressed protectants 杀虫剂; pep pills 兴奋药片; pepsin 胃蛋白	v. 激励( pep的第三人称单数 ); 使精力充沛; 增加…的趣味; 使兴致勃勃
+peps	6	peps	abbr. plantexpressed protectants 杀虫剂; pep pills 兴奋药片; pepsin 胃蛋白	v. 激励( pep的第三人称单数 ); 使精力充沛; 增加…的趣味; 使兴致勃勃
 pepsi	7	'pepsi	n. 百事可乐（一种饮料的商标名称）
 pepsin	8	'pepsin	n. 胃蛋白酶, 胃液素	[化] 胃蛋白酶
 pepsinate	10	'pepsineit	vt.用胃蛋白酶处理(或配制、浸渍等), 使与胃蛋白酶混合
@@ -4321,9 +4321,9 @@ peracute	10	,p\\\\:rә'kju:t,,pe-	a. (疾病)特急性的,极严重的
 peradventure	10	pәrәd'ventʃә	adv. 或者, 偶然, 不料	n. 疑惑, 疑问, 怀疑, 猜测, 偶然之事
 peralboranite	10	pә,rælbә'rænait	淡苏安玄岩
 perambulate	9	pә'ræmbjuleit	vt. 巡行, 徘徊, 漫步于, 勘查	vi. 漫步, 闲荡, 迂回
-perambulated	10	pəˈræmbjəˌleɪtid	v. 穿过( perambulate的过去式和过去分词 ); 走过; 徘徊于; 巡行
-perambulates	10	pəˈræmbjəˌleɪts	n. 穿过( perambulate的名词复数 ); 走过; 徘徊于; 巡行	v. 穿过( perambulate的第三人称单数 ); 走过; 徘徊于; 巡行
-perambulating	10	pəˈræmbjəˌleɪtɪŋ	v. 穿过( perambulate的现在分词 ); 走过; 徘徊于; 巡行
+perambulated	9	pəˈræmbjəˌleɪtid	v. 穿过( perambulate的过去式和过去分词 ); 走过; 徘徊于; 巡行
+perambulates	9	pəˈræmbjəˌleɪts	n. 穿过( perambulate的名词复数 ); 走过; 徘徊于; 巡行	v. 穿过( perambulate的第三人称单数 ); 走过; 徘徊于; 巡行
+perambulating	9	pəˈræmbjəˌleɪtɪŋ	v. 穿过( perambulate的现在分词 ); 走过; 徘徊于; 巡行
 perambulation	8	pә.ræmbju'leiʃәn	n. 徘徊, 巡回, 勘查
 perambulator	10	pә'ræmbjuleitә	n. 摇篮车, 勘查者, 漫游者, 路程计
 perambulators	10	pə'ræmbjʊleɪtə	n. 巡视者；勘查者；摇篮车
@@ -4334,14 +4334,14 @@ perbunan	10	pә:'bju:nәn	n. 丁苯橡胶
 percale	9	pә'keil	n. 高级密织棉布, 细棉布
 perceivable	9	pә'si:vәbl	a. 可知觉的, 可认识的, 可理解的
 perceive	3	pә'si:v	vt. 感觉, 认知, 理解, 意识到
-perceived	4	pə'siːvd	v. 感觉( perceive的过去式和过去分词 ); 视为; 认为; 理解为
+perceived	3	pə'siːvd	v. 感觉( perceive的过去式和过去分词 ); 视为; 认为; 理解为
 perceiver	8		n. perceive的变形
-perceives	10	pəˈsi:vz	v. 感觉( perceive的第三人称单数 ); 视为; 认为; 理解为
-perceiving	9		n. 感知；熟思型
+perceives	3	pəˈsi:vz	v. 感觉( perceive的第三人称单数 ); 视为; 认为; 理解为
+perceiving	3		n. 感知；熟思型
 percent	3	pә'sent	n. 百分比, 百分数, 部分	[机] 百分率
 percentage	2	pә'sentidʒ	n. 百分比, 比率, 部分, 可能性	[计] 百分比
 percentage point	2		百分点
-percentages	10	pə'sentɪdʒɪz	n. 百分比( percentage的复数形式 ); 比例; 利润的分成; 提成
+percentages	2	pə'sentɪdʒɪz	n. 百分比( percentage的复数形式 ); 比例; 利润的分成; 提成
 percentagewise	10	pә'sentidʒwaiz	adv. 从百分比看,在百分比上
 percenter	10	pə'sentə	n. (与基数词连用)百分之…的事物；百分之…的可能性；有百分之…可能的局面
 percentile	6	pә'sentail	[医] 百分率的	[经] 百分之一, 按百等分排列的
@@ -4351,7 +4351,7 @@ perceptible	7	pә'septibl	a. 可察觉的, 能感觉得到的, 看得见的
 perceptibly	8	pә'septibli	adv. 可知觉, 看得见, 显然地
 perception	2	pә'sepʃәn	n. 知觉, 感觉, 领悟力, 获取	[医] 知觉
 perceptional	10	pә'sepʃәnl	a. 知觉作用的, 知觉力的
-perceptions	10	pɚ'sɛpʃən	n. 感知（能力）( perception的复数形式 ); 觉察（力）; 认识; 观念
+perceptions	2	pɚ'sɛpʃən	n. 感知（能力）( perception的复数形式 ); 觉察（力）; 认识; 观念
 perceptive	6	pә'septiv	a. 知觉的, 有知觉力的, 感知的	[医] 知觉的
 perceptively	8	pə'septivli	adv. 洞察力强地, 敏锐地
 perceptiveness	9		n. 洞察力, 直觉, 理解力
@@ -4363,7 +4363,7 @@ perch	4	pә:tʃ	n. 栖木, 高位, 杆, 河鲈	v. (使)栖息, 就位, 位于, (
 perch on	4		栖息,飞落,坐落,位于…
 perch oneself on	5		栖息,飞落,坐落,位于,休息于…
 perchance	8	pә'tʃɑ:ns	adv. 偶然, 恐怕, 间或
-perched	8	pɜ:tʃt	栖息; 使坐; 置于（perch的变形词）
+perched	4	pɜ:tʃt	栖息; 使坐; 置于（perch的变形词）
 percher	10	'pә:tʃә	n. 栖于树上的鸟, 处于高处的人(或物), (织物)检查工
 perchlorate	9	pә'klɔ:reit	[化] 高氯酸盐	[医] 高氯酸盐
 perchloride	10	pә'klɒ:raid	n. 高氯化物	[化] 高氯化物(含氯最多者)
@@ -4374,12 +4374,12 @@ percival	8	'pә:sivәl	n. 珀西瓦尔（男子名）
 percnosome	10	'pә:knә,sәum	深染粒
 percoid	10	'pә:kɔid	(鱼)鲈形类(Percomorphi)的(包括鲈, 翻车等)
 percolate	7	'pә:kәleit	vt.vi. 滤, 滤过, 渗开, (使)渗透, (使)渗滤	n. 滤过液, 渗出液	vt. 用渗滤壶煮(咖啡)
-percolated	10	ˈpɜ:kəˌleɪtid	v. 滤( percolate的过去式和过去分词 ); 渗透; （思想等）渗透; 渗入
-percolates	10	ˈpɜ:kəˌleɪts	v. 滤( percolate的第三人称单数 ); 渗透; （思想等）渗透; 渗入
-percolating	10	'pә:kәleitiŋ	渗透
+percolated	7	ˈpɜ:kəˌleɪtid	v. 滤( percolate的过去式和过去分词 ); 渗透; （思想等）渗透; 渗入
+percolates	7	ˈpɜ:kəˌleɪts	v. 滤( percolate的第三人称单数 ); 渗透; （思想等）渗透; 渗入
+percolating	7	'pә:kәleitiŋ	渗透
 percolation	9	.pә:kә'leiʃәn	n. 过滤, 浸透	[计] 渗透
 percolator	9	'pә:kәleitә	n. 渗滤器, 咖啡渗滤壶	[化] 渗滤器
-percolators	10	ˈpə:kəleitəz	n. 过滤器, 抽出器( percolator的复数形式 )
+percolators	9	ˈpə:kəleitəz	n. 过滤器, 抽出器( percolator的复数形式 )
 percuriam	10	pә:'kjuәri,æm	[拉][律]法庭的意见的(指整个法庭的判决意见, 而不是其中一个法官的意见)
 percuss	10	pә'kʌs	vt. 叩诊, 轻敲	[医] 叩
 percussed	10	pə:ˈkʌst	v. 轻敲( percuss的过去式和过去分词 ); 轻叩; 叩诊
@@ -4412,7 +4412,7 @@ peregrinated	10	ˈperiɡrineitid	v. 旅行( peregrinate的过去式和过去分�
 peregrinates	10	ˈperiɡrineits	v. 旅行( peregrinate的第三人称单数 )
 peregrinating	10	ˈperiɡrineitɪŋ	v. 旅行( peregrinate的现在分词 )
 peregrination	9	.perigri'neiʃәn	n. 徒步旅行, 旅程, 人生历程, 漫谈, 泛论
-peregrinations	10	,periɡri'neiʃən	n. 游历；旅行；旅程
+peregrinations	9	,periɡri'neiʃən	n. 游历；旅行；旅程
 peregrinator	10	'perigrineitә	n. 徒步旅行者, 漫谈者
 peregrine	7	'peri^rin	a. 流浪的, 移居的, 漫游的, 外国的, 异样的, 异国风味的, 外来的	n. 寄居外国的人
 peregrinism	10	peri'^rinizm	外来(词语), 模仿外语的表达法
@@ -4428,7 +4428,7 @@ perennates	10	'perɪneɪt	多年生
 perennating	10	'perɪneɪt	多年生
 perennial	5	pә'reniәl	a. 常年的, 长期的, 反复的	[医] 多年生的
 perennially	7		adv. 永久地
-perennials	10	pə'renɪəls	n. 多年生植物( perennial的复数形式 )
+perennials	5	pə'renɪəls	n. 多年生植物( perennial的复数形式 )
 perennity	10	pә'reniti	n. 持久, 长久,永久
 pereon	10	pә'ri:ɔn	n. (甲壳动物的)胸部
 pereopod	10	pә'ri:әpɔd	n. (甲壳动物的)胸部附器
@@ -4441,7 +4441,7 @@ perez	7		n. 佩雷斯（人名）
 perezinone	10	peri'zinәun	墨西哥菊酮
 perezone	10	'perә,zәun	三褶菊酮
 perfect	2	'pә:fikt	n. 完成时	a. 完美的, 完好的, 理想的, 熟练的, 精确的, 完成式的	vt. 使完美, 修改, 使精通, 改善, 使熟练
-perfect binding	4	ˈpə:fikt ˈbaɪndɪŋ	无线装订
+perfect binding	2	ˈpə:fikt ˈbaɪndɪŋ	无线装订
 perfect game	2	ˈpə:fikt ɡeim	n. （棒球）完全比赛
 perfect oneself in	5		熟练掌握,精通…
 perfect pitch	3	ˈpə:fikt pitʃ	n. 音高辨别力
@@ -4450,21 +4450,21 @@ perfect tense	4		完成时态
 perfect-bound	10	'pə:fikt,baund	a. 【装订】(书籍)用无线胶粘装订的
 perfecta	9	pә'fektә	n. <美><加拿大>(赛马或跑狗中的)正序连赢
 perfectability	10	pә,fektә'bilәti	n. 完全性
-perfected	8		v. 使…完美, 使…熟练（perfect的过去形式）
+perfected	2		v. 使…完美, 使…熟练（perfect的过去形式）
 perfectibility	9	pә.fekti'biliti	n. 可完美性, 可改善性
 perfectible	10	pә'fektәbl	a. 可使完美的, 可完成的
-perfecting	9		n. 完成, 精制, 完善, 改善
+perfecting	2		n. 完成, 精制, 完善, 改善
 perfection	4	pә'fekʃәn	n. 完美, 完成, 极端	[经] 完整性
 perfectionism	6	pә'fekʃәniz(ә)m	n. 至善论, 过度追求尽善尽美, 圆满论	[医] 至善主义
 perfectionist	6	pә'fekʃәnist	n. 至善论者, 过分挑剔者, 追求尽善尽美者, 圆满论者
 perfectionistic	8		a. perfectionism（至善论；圆满论）的变形
-perfectionists	10	pəˈfekʃɵnɪsts	n. 完美主义者( perfectionist的复数形式 )
+perfectionists	6	pəˈfekʃɵnɪsts	n. 完美主义者( perfectionist的复数形式 )
 perfective	9	pә'fektiv	a. 完成的, 完成时的	n. 完成时
 perfectly	3	'pә:fiktli	adv. 完全地, 无瑕疵地, 完整地
 perfectness	10	'pә:fiktnis	n. 完全, 精通, 分毫不差
 perfecto	10	pә'fektәu	n. (两头尖的中型)雪茄烟
 perfector	10	pә'fektә(r)	press[印]双面印刷机
-perfects	10	ˈpə:fikts	v. 使熟练( perfect的第三人称单数 ); 使完全; 使…完美; 充分地指导（告诉）
+perfects	2	ˈpə:fikts	v. 使熟练( perfect的第三人称单数 ); 使完全; 使…完美; 充分地指导（告诉）
 perfervid	8	pә:'fә:vid	a. 非常热心的, 热烈的, 充满激情的, 白热化的
 perfidies	10	ˈpɜ:fɪdi:z	n. 背信弃义, 背叛, 出卖( perfidy的名词复数 )
 perfidious	9	pә'fidiәs	a. 不忠贞的, 背信的, 有异心的
@@ -4476,9 +4476,9 @@ perfoliate	10	pә'fәuliit	a. 茎贯穿叶而生长的, 抱茎状的	[医] 穿�
 perfoot	10	'pә:fut	极点, 顶点
 perforate	8	'pә:fәreit	vt. 穿孔于, 刺穿, 打孔穿透	vi. 穿孔, 穿过	a. 有孔的, 穿孔的
 perforated	7	'pɜ:fəreɪtɪd	v. 穿孔于, 在…上打眼( perforate的过去式和过去分词 ); （在纸张等上）打齿孔[孔眼线]
-perforates	10	ˈpɜ:fəˌreɪts	v. 穿孔于, 在…上打眼( perforate的第三人称单数 ); （在纸张等上）打齿孔[孔眼线]
+perforates	8	ˈpɜ:fəˌreɪts	v. 穿孔于, 在…上打眼( perforate的第三人称单数 ); （在纸张等上）打齿孔[孔眼线]
 perforation	7	.pә:fә'reiʃәn	n. 穿孔, 孔眼, 贯穿, 贯通	[化] 穿透
-perforations	10	pɜ:fə'reɪʃnz	n. 穿孔( perforation的复数形式 ); 贯穿; 针孔; 齿孔
+perforations	7	pɜ:fə'reɪʃnz	n. 穿孔( perforation的复数形式 ); 贯穿; 针孔; 齿孔
 perforative	10	'pә:fәreitiv	a. 穿孔的, 有穿孔力的
 perforator	10	'pә:fәreitә	n. 穿孔的人, 穿孔器, 打孔机, 剪票夹	[计] 穿孔机
 perforce	7	pә'fɒ:s	adv. 必然地, 只得
@@ -4495,26 +4495,26 @@ perform as	1		起…的作用
 performance	1	pә'fɒ:mәns	n. 施行, 工作情况, 成绩, 行为, 表现, 演出	[电] 绩效, 性能
 performance art	1	pəˈfɔ:məns ɑ:t	n. 表演艺术；表现艺术
 performance artist	1		表演艺术 (performance art的变形)
-performances	10	pə'fɔ:mənsɪz	n. 履行( performance的复数形式 ); 性能; 表现; 演出
+performances	1	pə'fɔ:mənsɪz	n. 履行( performance的复数形式 ); 性能; 表现; 演出
 performative	7	pә'fɔ:mәtiv	a. [语][哲](表)述行(为)的	n. [语]述行语,述行成分
 performativity	9		表演性
 performatory	10	pɜ:fɔ:mət'rɪ	a. （表）述行（为）的[语]述行语, 述行成分； 履行的, 执行的; 演出的
 performer	3	pә'fɒ:mә	n. 表演者, 执行者, 完成者	[法] 执行者, 履行者, 实行者
-performers	10	pɚ'fɔrmɚz	n. 演出者( performer的复数形式 ); 演奏者; 表演者; 履行者
-performing	5	pә'fɒ:miŋ	a. 表演的, 履行的
+performers	3	pɚ'fɔrmɚz	n. 演出者( performer的复数形式 ); 演奏者; 表演者; 履行者
+performing	1	pә'fɒ:miŋ	a. 表演的, 履行的
 perfume	4	'pә:fju:m	n. 香水, 香气, (悦人的)气氛, 美名	vt. 洒香水于, 薰香, 使充满香气
-perfumed	7	pә'fju:md	a. 芳香的；香味的
+perfumed	4	pә'fju:md	a. 芳香的；香味的
 perfumer	8	pә'fju:mә	n. 香料制造人, 香水调配者, 香料商, 香水喷雾器
 perfumery	9	pә'fju:mәri	n. 香料类, 香水(总称), 香料制造业
-perfumes	10	ˈpə:fju:mz	n. 香气( perfume的名词复数 ); 芳香; 香味; 馨
+perfumes	4	ˈpə:fju:mz	n. 香气( perfume的名词复数 ); 芳香; 香味; 馨
 perfunctorily	8	pә'fʌŋktәrili	adv. 敷衍地, 马虎地, 潦草地, 表面地
 perfunctoriness	10	,pə'fʌŋktərinis	n. 敷衍塞责; 草率
 perfunctory	7	pә'fʌŋktәri	a. 敷衍的, 随随便便的, 得过且过的
 perfusate	10	pә'fju:zeit,-zәt	n. 灌注液,灌流液
 perfuse	8	pә'fju:z	vt. 洒遍, 撒满, 散布, 灌注	[医] 灌注
-perfused	10	pə(:)ˈfju:zd	v. 灌注( perfuse的过去式和过去分词 )
-perfuses	10	pə'fjuːz	vt. 灌注；洒遍；散布
-perfusing	10	pə(:)ˈfju:zɪŋ	v. 灌注( perfuse的现在分词 )
+perfused	8	pə(:)ˈfju:zd	v. 灌注( perfuse的过去式和过去分词 )
+perfuses	8	pə'fjuːz	vt. 灌注；洒遍；散布
+perfusing	8	pə(:)ˈfju:zɪŋ	v. 灌注( perfuse的现在分词 )	vt. 洒遍, 撒满, 散布, 灌注	[医] 灌注
 perfusion	7	pә:'fju:ʒәn	n. 灌注, 充满	[医] 灌注
 perfusionist	10	pɜ:f'ju:ʒənɪst	n. （心脏手术中负责充氧和控制机器的）持证医务技术员
 perfusive	10	pә'fju:siv	a. 撒遍的, 充满的
@@ -4525,7 +4525,7 @@ pergamyn	10	'pә:^әmin	羊皮纸
 pergana	10	pә'^ʌnә	n. 大区(印度行政区划名称)
 perglow	10	pә:'^lәu	光泽镀镍法
 pergola	8	'pә:gәlә	n. 凉亭, 藤架, 绿廊
-pergolas	10	ˈpɜ:gələz	n. 凉亭, 藤架, （藤架等底下的）小径( pergola的复数形式 )
+pergolas	8	ˈpɜ:gələz	n. 凉亭, 藤架, （藤架等底下的）小径( pergola的复数形式 )
 pergunnah	10	pә'^ʌnә	n. 大区(印度行政区划名称)
 perhalide	10	pә'hælaid	全卤化物
 perhaps	1	pә'hæps	adv. 也许, 大概
@@ -4599,13 +4599,13 @@ perilaryngitis	10	peri,lærin'dʒaitis	喉周炎
 perilla	10	pә'rilә	n. （植）紫苏属
 perilous	6	'perilәs	a. 危险的, 濒临毁灭的
 perilously	7	ˈperɪləslɪ	adv. 充满危险地, 危机四伏地
-perils	10	ˈperilz	n. 极大危险( peril的名词复数 ); 危险的事（或环境）
+perils	5	ˈperilz	n. 极大危险( peril的名词复数 ); 危险的事（或环境）
 perilune	10	'perilu:n	n. 近月点
 perilymph	9	'peri,limf	[医] 外淋巴
 perilymphangitis	10	,perilimfæn'dʒaitis	淋巴管周炎
 perimagmatic	10	,perimæ^'mætik	岩浆缘的
 perimeter	4	pә'rimitә	n. 周长, 周界, 边缘	[医] 周, 周边, 周界线; 周长; 视野计
-perimeters	10	pəˈrɪmɪtəz	n. 周边( perimeter的复数形式 ); 周围; 边缘; 周长
+perimeters	4	pəˈrɪmɪtəz	n. 周边( perimeter的复数形式 ); 周围; 边缘; 周长
 perimetric	10	,peri'metrik	周的, 周长的
 perimetrical	10	pə'rimitə	a. perimeter（周, 周围；边缘）的变形
 perimetritis	10	,perimi'traitis	子宫外膜[浆膜]炎
@@ -4669,11 +4669,11 @@ peripherad	10	pә'rifәræd	adv. 向外,向周围,向边缘
 peripheral	4	pә'rifәrәl	a. 周边的, 周围的, 圆周的, 无关紧要的, 肤浅的	[医] 外周的, 周围的, 末梢的
 peripheral device	4	pəˈrɪfərəl diˈvais	外围设备
 peripherally	8	pə'rɪfərəlɪ	adv. 外围地, 外面地
-peripherals	10	pə'rɪfərəls	n. （计算机的）外围设备, 周边设备( peripheral的复数形式 )
+peripherals	4	pə'rɪfərəls	n. （计算机的）外围设备, 周边设备( peripheral的复数形式 )
 peripheraphose	10	perifә'reifәus	外周性影幻视
 peripheria	10	pә'rifәriә	轮廓(身体的全部)
 peripheric	10	pe'rifәrik	a. 外围的	n. 外围设备
-peripheries	10	pəˈrɪfəri:z	n. 外围( periphery的名词复数 ); 边缘; 周围
+peripheries	5	pəˈrɪfəri:z	n. 外围( periphery的名词复数 ); 边缘; 周围
 peripherine	10	pә'rifәri:n	(=tolazoline)陶拉唑啉
 peripheroceptor	10	periferә'septә	外周感受器
 peripherophose	10	pә'rifәrәfәus	外周性光幻视
@@ -4705,7 +4705,7 @@ perisalpinx	10	,peri'sælpiŋks	输卵管腹膜
 periscian	10	pә'risiәn	(=periscii)四周投影
 periscii	10	'perɪsɪ	四周投影人
 periscope	8	'periskәup	n. 潜望镜(镜头)	[化] 潜望镜
-periscopes	10	ˈperɪˌskəʊps	n. 潜望镜( periscope的复数形式 )
+periscopes	8	ˈperɪˌskəʊps	n. 潜望镜( periscope的复数形式 )	n. 潜望镜(镜头)	[化] 潜望镜
 periscopic	10	,peris'kɔpik	a. 潜望镜的, 用潜望镜的, 大角度的	[医] 周视的(广阔视野的)
 periscopical	10	,peris'kɔpikәl	a. 潜望镜的, 用潜望镜的, 大角度的
 periselene	10	pərɪse'li:n	n. 近月点
@@ -4713,12 +4713,12 @@ perish	5	'periʃ	vi. 毁灭, 丧生, 凋谢, 颓丧, 死亡, 腐烂	vt. 毁坏, 
 perishability	10	perɪʃə'bɪlɪtɪ	易腐烂性, 易朽性
 perishable	7	'periʃәbl	a. 易腐坏的, 会枯萎的, 易毁灭的, 不经久的	n. 易腐坏的东西
 perishableness	10	'perɪʃəblnəs	易朽性
-perishables	10	ˈperɪʃəblz	n. 容易腐坏的东西（尤指食品）( perishable的复数形式 )
-perished	10	ˈperɪʃt	v. 丧生( perish的过去式和过去分词 ); 消亡; 死亡; 损坏
+perishables	7	ˈperɪʃəblz	n. 容易腐坏的东西（尤指食品）( perishable的复数形式 )
+perished	5	ˈperɪʃt	v. 丧生( perish的过去式和过去分词 ); 消亡; 死亡; 损坏
 perisher	10	'periʃә	n. 做事卤莽的人, 讨厌的人, (行动、方法等的)极端
 perishers	10	'periʃə	n. 讨厌的人；死亡的东西；做事卤莽的人
-perishes	10	ˈperiʃiz	v. 丧生( perish的第三人称单数 ); 消亡; 死亡; 损坏
-perishing	8	'periʃiŋ	a. 使人痛苦的, 致命的, 讨厌的, 糟糕的
+perishes	5	ˈperiʃiz	v. 丧生( perish的第三人称单数 ); 消亡; 死亡; 损坏
+perishing	5	'periʃiŋ	a. 使人痛苦的, 致命的, 讨厌的, 糟糕的
 perishingly	10	'periʃiŋli	adv. 厉害地, 讨厌地
 perisigmoiditis	10	,peri,si^mɔi'daitis	乙状结肠周炎
 perisinusitis	10	,peri,sainә'saitis	窦周炎
@@ -4791,29 +4791,29 @@ perituberculosis	10	,peritju,bә:kju'lәusis	类结核
 peritus	10	pә'ri:tәs	<拉> n.专家,(罗马天主教会的)神学顾问
 periwig	10	'periwig	n. 假发
 periwinkle	8	'periwiŋkl	n. 小长春花, 长春花, 玉黍螺
-periwinkles	10	ˈperɪˌwɪŋkəlz	n. 长春花( periwinkle的复数形式 ); 玉黍螺（食用海螺）
+periwinkles	8	ˈperɪˌwɪŋkəlz	n. 长春花( periwinkle的复数形式 ); 玉黍螺（食用海螺）
 perixylic	10	,peri'zailik	周木的
 perjuious	10	pә'dʒuәriәs	发假誓的, 作伪证的
 perjure	8	'pә:dʒә	vt. 使发伪誓, 使作伪证, 使破坏誓言	[法] 作伪证, 发假誓
-perjured	9	'pә:dʒәd	a. 作伪证的, 发假誓的	[法] 作了伪证的, 发了假誓的, 犯了伪证罪的
+perjured	8	'pә:dʒәd	a. 作伪证的, 发假誓的	[法] 作了伪证的, 发了假誓的, 犯了伪证罪的
 perjurer	9	'pә:dʒәrә	n. 伪誓者, 伪证者	[法] 犯伪证罪者, 发假誓的, 作伪证者
-perjures	10	ˈpɜ:dʒəz	v. 发假誓, 作伪证( perjure的第三人称单数 )
-perjuries	10	ˈpɜ:dʒəri:z	n. 假誓, 伪证, 伪证罪( perjury的名词复数 )
-perjuring	10	ˈpɜ:dʒərɪŋ	v. 发假誓, 作伪证( perjure的现在分词 )
+perjures	8	ˈpɜ:dʒəz	v. 发假誓, 作伪证( perjure的第三人称单数 )
+perjuries	6	ˈpɜ:dʒəri:z	n. 假誓, 伪证, 伪证罪( perjury的名词复数 )
+perjuring	8	ˈpɜ:dʒərɪŋ	v. 发假誓, 作伪证( perjure的现在分词 )
 perjurious	9	'pә'dʒjәriәs	a. 发假誓的, 作伪证的	[法] 伪证的, 假证的, 伪证罪的
 perjury	6	'pә:dʒәri	n. 伪誓, 伪证, 背信弃义	[经] 伪证, 假的证据
 perk	5	pә:k	vi. 昂首, 振作, 举止高傲, 神气活现, 滤煮	vt. 竖起, 打扮, 使振作, 滤煮	n. 小费
-perked	10	pɜ:kt	v. （使）活跃( perk的过去式和过去分词 ); （使）增值; 使更有趣
+perked	5	pɜ:kt	v. （使）活跃( perk的过去式和过去分词 ); （使）增值; 使更有趣
 perkeratosis	10	,pә:kerә'tәusis	牲畜X病, 牲畜皮肤角化症
-perkier	10	ˈpɜ:ki:ə	a. 得意扬扬的( perky的比较级 ); 神气的; 活泼的; 有生气的
+perkier	7	ˈpɜ:ki:ə	a. 得意扬扬的( perky的比较级 ); 神气的; 活泼的; 有生气的
 perkily	9		adv. perky的变形
 perkin	8		n. 珀金（姓氏）
 perkiness	9	'pə:kinis	n. 得意洋洋；精力充沛；因自信而流露的喜悦
-perking	10	pɜ:kɪŋ	v. （使）活跃( perk的现在分词 ); （使）增值; 使更有趣
+perking	5	pɜ:kɪŋ	v. （使）活跃( perk的现在分词 ); （使）增值; 使更有趣
 perkins	6		n. 珀金斯（姓氏）
 perklone	10	'pә:klәun	全氯乙烯
 perknite	10	'pә:knait	[地质]辉闪岩类
-perks	8	pɜːks	n. 特权；额外津贴（perk的复数）；特别待遇	n. (Perks)人名；(英)珀克斯；(法)佩尔克	v. 打扮；使振作；昂首挺胸（perk的第三人称单数）
+perks	5	pɜːks	n. 特权；额外津贴（perk的复数）；特别待遇	n. (Perks)人名；(英)珀克斯；(法)佩尔克	v. 打扮；使振作；昂首挺胸（perk的第三人称单数）
 perky	7	'pә:ki	a. 得意洋洋的, 快活的, 敏捷的, 美观的, 傲慢的, 神气的
 perlarious	10	pә:'læriәs	具珍珠光泽的
 perlate	10	'pә:lit	珍珠[念珠]状的
@@ -4849,18 +4849,18 @@ permanent-magnet	10	'pɜ:mənəntm'æɡnɪt	永久磁铁
 permanently	4	'p\\\\:mәntli	adv. 永久, 不变, 持久	[计] 永久性的
 permanganate	9	pә:'mæŋgәneit	n. 高锰酸盐	[化] 高锰酸盐
 permaphase	10	'pә:mәfeis	带硅氧烷聚合物层的色谱固定相
-permeabilities	10	pɜːmɪə'bɪlɪtɪ	n. 渗透性；透磁率, 导磁系数；弥漫
+permeabilities	7	pɜːmɪə'bɪlɪtɪ	n. 渗透性；透磁率, 导磁系数；弥漫
 permeability	7	.pә:miә'biliti	n. 渗透性, 可透性, 磁导率	[化] 渗透性; 渗透率
 permeable	7	'pә:miәbl	a. 有渗透性的, 能透过的	[化] 渗透性的; 可渗透的
 permeably	10	'pɜ:məblɪ	adv. 有渗透性地, 能透过地
 permeance	10	'pә:miәns	n. 渗透(性), 弥漫(性), 磁导	[电] 磁导
 permeant	10	'pә:miәnt	a. 渗透的, 弥漫的
 permeate	5	'pә:mieit	vt. 弥漫, 渗透, 充满, 影响, 感染	vi. 透入, 散布
-permeated	10	'pɜ:mɪeɪtɪd	v. 弥漫( permeate的过去式和过去分词 ); 遍布; 渗入; 渗透
-permeates	10	ˈpə:mieits	v. 弥漫( permeate的第三人称单数 ); 遍布; 渗入; 渗透
-permeating	10	ˈpə:mieitɪŋ	v. 弥漫( permeate的现在分词 ); 遍布; 渗入; 渗透
+permeated	5	'pɜ:mɪeɪtɪd	v. 弥漫( permeate的过去式和过去分词 ); 遍布; 渗入; 渗透
+permeates	5	ˈpə:mieits	v. 弥漫( permeate的第三人称单数 ); 遍布; 渗入; 渗透
+permeating	5	ˈpə:mieitɪŋ	v. 弥漫( permeate的现在分词 ); 遍布; 渗入; 渗透
 permeation	9	.pә:mi'eiʃәn	n. 散发(性), 渗透作用(过程), 浸染	[医] 渗透, 透过
-permed	8		abbr. permanently waved 电烫（发）法的
+permed	6		abbr. permanently waved 电烫（发）法的
 permer	10	pɜːm	彼尔姆(俄罗斯乌拉尔城市, 1940～1957 曾称作莫洛托夫市 Molotov)
 permian	7	'pә:miәn	a. 二叠纪的, 二叠纪岩的	n. 二叠纪(岩)
 permians	10	'pə:miən	a. 二叠纪的	n. [地质] 二叠纪
@@ -4870,7 +4870,7 @@ permissible	5	pә'misәbl	a. 可允许的, 可容许程度的	[机] 容许, 允�
 permissibly	10	pә'misәbli	adv. 得到许可地, 获准地
 permission	3	pә'miʃәn	n. 许可, 允许	[计] 许可, 认可
 permissionist	10	pә'miʃәnist	n. 放纵主义者,极端自由主义者
-permissions	10	pɜ:'mɪʃənz	n. 允许, 许可, 准许( permission的复数形式 )
+permissions	3	pɜ:'mɪʃənz	n. 允许, 许可, 准许( permission的复数形式 )
 permissive	6	pә'misiv	a. 许可的, 获准的, 宽容的, 放任的, 放纵的, 允许选择的, 自由的	[法] 表示许可的, 随意的, 纵容的
 permissiveness	8	pə'mɪsɪvnəs	n. 许可
 permissivism	10	pә'misivizәm	n. 放纵主义,极端自由主义
@@ -4880,11 +4880,11 @@ permit in	3		准许入内
 permit of	3		允许, 容许有
 permit through	3		允许通过,放行
 permit up	3		允许起床
-permits	10	pəˈmits	n. 许可( permit的名词复数 ); 许可证; 执照	v. 允许( permit的第三人称单数 ); 许可
+permits	3	pəˈmits	n. 许可( permit的名词复数 ); 许可证; 执照	v. 允许( permit的第三人称单数 ); 许可
 permittance	10	pɜ:'mɪtns	电容, 容性电纳
-permitted	6	pəˈmitid	v. 允许( permit的过去式和过去分词 ); 许可; 许用
+permitted	3	pəˈmitid	v. 允许( permit的过去式和过去分词 ); 许可; 许用
 permittee	9		[法] 持证人, 持照人
-permitting	10	pəˈmitɪŋ	v. 允许( permit的现在分词 ); 许可
+permitting	3	pəˈmitɪŋ	v. 允许( permit的现在分词 ); 许可	n. 许可证, 许可, 执照, 通行证	vt. 允许, 容许, 可能, 使放手做	vi. 容许, 给以机会, 提供可能
 permittivity	10	,pә:mi'tiviti	n. 介电常数, 电容率	[化] 电容率; 介电常数
 permolybdate	10	pә:'mɔlib,deit	过钼酸盐
 permometer	10	pә'mɔmitә	接入雷达回波共振器的装置
@@ -4894,12 +4894,12 @@ permutability	10	,pә:mjutә'biliti	换排性, 转置性, 交换性
 permutable	10	pә'mju:tәbl	a. 能交换的, 易改变的, 可更动的
 permutate	10	pɜ:mju:'teɪt	重排列
 permutation	7	.pә:mju'teiʃәn	n. 交换, 更动, 排列	[计] 排列
-permutations	10	pɜ:mju:'teɪʃnz	n. （一组事物可能的一种）序列, 排列, 排列中的任一组数字或文字( permutation的复数形式 )
+permutations	7	pɜ:mju:'teɪʃnz	n. （一组事物可能的一种）序列, 排列, 排列中的任一组数字或文字( permutation的复数形式 )
 permutator	10	'pә:mju,teitә	转换开关, 变[交]换器
 permute	10	pә'mju:t	vt. 变更, 交换, 置换, 重新排列
 permuted	10	pə(:)ˈmju:tid	v. 序列改变( permute的过去式和过去分词 )
 permutes	10	pə(:)ˈmju:ts	v. 序列改变( permute的第三人称单数 )
-permuting	10	pə(:)ˈmju:tɪŋ	v. 序列改变( permute的现在分词 )
+permuting	10	pə(:)ˈmju:tɪŋ	v. 序列改变( permute的现在分词 )	vt. 变更, 交换, 置换, 重新排列
 permutite	10	'pә:mju(:)tait	滤(水)沙, 软水沙, 人造沸石
 pernambuco	9		[化] 棘云实红木
 perneiras	10	pә:'ni:rәs	脚气(病)
@@ -4928,7 +4928,7 @@ peronist	8	pә'rәjnist	a. (阿根廷总统)庇隆的,庇隆主义的, 庇隆主
 peroral	10	pә'ɔ:rәl	a. 经过口的,口周围的
 perorate	10	'perәreit	vi. 作结语, 总结, 高谈阔论
 peroration	9	.perә'reiʃәn	n. 结束语, 演讲, 夸夸其谈
-perorations	10	ˌperəˈreɪʃɵnz	n. （演说等的）结束语, 结论( peroration的复数形式 ); 夸夸其谈的演说
+perorations	9	ˌperəˈreɪʃɵnz	n. （演说等的）结束语, 结论( peroration的复数形式 ); 夸夸其谈的演说
 perorator	10	'perәreitә	n. 善辩的人
 perosis	10	pi'rәusis	n. [兽医](雏鸡的) 锰缺乏症
 perot	7		佩罗（人名）
@@ -4936,9 +4936,9 @@ perovskite	10	pә'rɔvz,kait	钙钛矿
 peroxidase	8	pә'rɔksideis, -deiz	[化] 过氧化物酶	[医] 过氧化物酶
 peroxidation	10	pə,rɔksi'deiʃən	n. 过氧化反应
 peroxide	7	pә'rɔksaid	n. 过氧化物	[计] 过氧化物
-peroxided	10	pə'rɒksaɪd	n. 过氧化氢；过氧化物	vt. 以过氧化氢漂白；以过氧化物处理	a. 以过氧化氢漂白的
-peroxides	10	pəˈrɔkˌsaɪdz	n. 过氧化氢( peroxide的名词复数 ); 过氧化物
-peroxiding	10	pə'rɒksaɪd	n. 过氧化氢；过氧化物	vt. 以过氧化氢漂白；以过氧化物处理	a. 以过氧化氢漂白的
+peroxided	7	pə'rɒksaɪd	n. 过氧化氢；过氧化物	vt. 以过氧化氢漂白；以过氧化物处理	a. 以过氧化氢漂白的
+peroxides	7	pəˈrɔkˌsaɪdz	n. 过氧化氢( peroxide的名词复数 ); 过氧化物
+peroxiding	7	pə'rɒksaɪd	n. 过氧化氢；过氧化物	vt. 以过氧化氢漂白；以过氧化物处理	a. 以过氧化氢漂白的
 peroxisomal	10	pə'rɒksɪsəməl	过氧化物酶病
 peroxyacetyl	10	pә,rɔksi'æsitil	nitrate [化]硝酸过氧化乙酰
 peroxyl	10	pә'rɔksil	(=hydrogen peroxide)过氧化氢
@@ -4950,36 +4950,36 @@ perpendicularity	10	,pә:,pәndikju-'læriti	n. 垂直, 直立	[机] 垂直
 perpendicularly	9	ˌpɜ:pən'dɪkjʊləlɪ	adv. 垂直地, 直立地
 perpent	10	'p\\\\:pәnt	v. 细细考虑
 perpetrate	6	'pә:pitreit	vt. 做(恶), 犯(罪), 胡说, 恶劣地做	[法] 犯, 作, 行
-perpetrated	10	ˈpɜ:pɪˌtreɪtid	v. 犯（罪）, 作（恶）, 做（坏事）( perpetrate的过去式和过去分词 )
-perpetrates	10	ˈpɜ:pɪˌtreɪts	n. 犯（罪）, 作（恶）, 做（坏事）( perpetrate的名词复数 )	v. 犯（罪）, 作（恶）, 做（坏事）( perpetrate的第三人称单数 )
-perpetrating	10	ˈpɜ:pɪˌtreɪtɪŋ	v. 犯（罪）, 作（恶）, 做（坏事）( perpetrate的现在分词 )
+perpetrated	6	ˈpɜ:pɪˌtreɪtid	v. 犯（罪）, 作（恶）, 做（坏事）( perpetrate的过去式和过去分词 )
+perpetrates	6	ˈpɜ:pɪˌtreɪts	n. 犯（罪）, 作（恶）, 做（坏事）( perpetrate的名词复数 )	v. 犯（罪）, 作（恶）, 做（坏事）( perpetrate的第三人称单数 )
+perpetrating	6	ˈpɜ:pɪˌtreɪtɪŋ	v. 犯（罪）, 作（恶）, 做（坏事）( perpetrate的现在分词 )
 perpetration	9	.pә:pi'treiʃәn	n. 做坏事, 犯罪	[法] 行凶, 作恶, 犯罪
 perpetrator	5		n. 作恶者, 犯罪者, 行凶者	[法] 作恶者, 行凶者, 犯罪者
-perpetrators	10	'pɜːpətreɪtə(r)	n. 犯罪者；作恶者；行凶者
+perpetrators	5	'pɜːpətreɪtə(r)	n. 犯罪者；作恶者；行凶者
 perpetual	5	pә'petʃuәl	a. 永久的, 不断的, 无期限的, 没完没了的, 四季开花的	[经] 永远的, 终身的, 持续的
 perpetually	6		adv. 永恒地, 持久地
 perpetualness	10	pәˊpetjuәlnis	n. 永久;终身
 perpetuate	5	pә'petjueit	vt. 使永存, 使不朽, 保持
-perpetuates	10	pəˈpetʃu:ˌeɪts	v. 使永存（ perpetuate的第三人称 ）; 使持续
-perpetuating	10	pəˈpetʃu:ˌeɪtɪŋ	perpetuate的现在进行式
+perpetuates	5	pəˈpetʃu:ˌeɪts	v. 使永存（ perpetuate的第三人称 ）; 使持续
+perpetuating	5	pəˈpetʃu:ˌeɪtɪŋ	perpetuate的现在进行式
 perpetuation	7	pә.petju'eiʃәn	n. 永存, 不朽
 perpetuator	10	pә'petjueitә	n. 使永存者, 使不朽者
 perpetuity	7	.pә:pi'tju:iti	n. 永久, 不朽, 终身职位, 终身任期, 永久使用权	[经] 永续年金, 终身年金
 perphosphate	10	pә'fɔsfeit	过磷酸盐
 perpignan	9		佩皮尼昂（法国南部城市）
 perplex	6	pә'pleks	vt. 使困惑, 使复杂化, 使为难	[法] 困惑, 使复杂化, 使纠缠不清
-perplexed	7	pә'plekst	a. 困惑的, 不知所措的, 复杂的, 难办的
+perplexed	6	pә'plekst	a. 困惑的, 不知所措的, 复杂的, 难办的
 perplexedly	10	pә'pleksidli	adv. 困窘地, 为难地
-perplexes	10	pəˈpleksiz	v. 使迷惑, 使混乱( perplex的第三人称单数 )
-perplexing	7	pә'pleksiŋ	a. 令人费解的, 令人困惑的
+perplexes	6	pəˈpleksiz	v. 使迷惑, 使混乱( perplex的第三人称单数 )
+perplexing	6	pә'pleksiŋ	a. 令人费解的, 令人困惑的
 perplexingly	10	pәˊpleksiŋli	adv. 使人为难地
-perplexities	10	pəˈpleksɪti:z	n. 困惑( perplexity的名词复数 ); 混乱; 复杂; 困难
+perplexities	7	pəˈpleksɪti:z	n. 困惑( perplexity的名词复数 ); 混乱; 复杂; 困难
 perplexity	7	pә'pleksiti	n. 困惑, 混乱状态, 使人困惑的事物
 perprolate	10	pә:'prәuleit	超长球形的
 perquadrat	10	pә'kwɔdrit	加大样方
 perquisite	8	'pә:kwizit	n. 额外补贴, 特殊待遇, 外快	[经] 奖金, 小费, 额外补贴
 perquisited	10	'pɜːkwɪzɪt	n. (工资以外的)额外所得；津贴(尤指按惯例给的补贴)；特殊待遇；特权
-perquisites	10	'pɜ:kwɪzɪts	n. （工资以外的）财务补贴( perquisite的复数形式 ); 额外收入; （随职位而得到的）好处; 利益
+perquisites	8	'pɜ:kwɪzɪts	n. （工资以外的）财务补贴( perquisite的复数形式 ); 额外收入; （随职位而得到的）好处; 利益
 perquisition	10	.pә:kwi'ziʃәn	n. 彻底搜查	[法] 彻底搜查, 详细询问
 perrhenate	10	'pә:rineit	高铼酸盐
 perrier	7	'periei, ,peri'ei	n. 毕雷矿泉水(法国南部产的一种冒泡的矿泉水,商标名)
@@ -4989,9 +4989,9 @@ perrumpent	10	pә'rʌmpәnt	穿裂的
 perry	5	'peri	n. 梨子酒
 perse	10	pә:s	a. 紫黑色的；深灰色的；深蓝色的
 persecute	6	'pә:sikju:t	vt. 迫害, 虐待, 困扰, 同...捣乱	[法] 迫害, 虐待, 烦扰
-persecuted	8	ˈpə:sikju:tid	v. （尤指宗教或政治信仰的）迫害(~sb. for sth.)( persecute的过去式和过去分词 ); 烦扰
-persecutes	10	ˈpə:sikju:ts	v. （尤指宗教或政治信仰的）迫害(~sb. for sth.)( persecute的第三人称单数 ); 烦扰
-persecuting	10	ˈpə:sikju:tɪŋ	v. （尤指宗教或政治信仰的）迫害(~sb. for sth.)( persecute的现在分词 ); 烦扰, 困扰或骚扰某人
+persecuted	6	ˈpə:sikju:tid	v. （尤指宗教或政治信仰的）迫害(~sb. for sth.)( persecute的过去式和过去分词 ); 烦扰
+persecutes	6	ˈpə:sikju:ts	v. （尤指宗教或政治信仰的）迫害(~sb. for sth.)( persecute的第三人称单数 ); 烦扰
+persecuting	6	ˈpə:sikju:tɪŋ	v. （尤指宗教或政治信仰的）迫害(~sb. for sth.)( persecute的现在分词 ); 烦扰, 困扰或骚扰某人
 persecution	5	.pә:si'kju:ʃәn	n. 虐待, 迫害运动, 迫害, 烦扰	[法] 迫害, 虐待, 困扰
 persecutive	10	'pə:sikju:təri	a. persecute的变形
 persecutor	8	'pә:sikju:tә	n. 迫害者	[法] 迫害者, 虐待者
@@ -5002,8 +5002,8 @@ perseverance	6	pә:si'viәrәns	n. 毅力, 忍耐, 锲而不舍, 不屈不挠
 perseverant	10	.pә:si'viәrәnt	a. 能坚持的
 perseverative	10	pə:'sevə,reitiv	a. 持续的；患持续言语症的
 persevere	6	.pә:si'viә	vi. 坚持, 孜孜不倦, 不屈不挠, (辩论中)固执己见
-persevered	10	ˌpə:siˈviəd	v. 坚忍, 坚持( persevere的过去式和过去分词 )
-perseveres	10	ˌpə:siˈviəz	v. 坚忍, 坚持( persevere的第三人称单数 )
+persevered	6	ˌpə:siˈviəd	v. 坚忍, 坚持( persevere的过去式和过去分词 )
+perseveres	6	ˌpə:siˈviəz	v. 坚忍, 坚持( persevere的第三人称单数 )
 persevering	9	.pә:si'viәriŋ	a. 坚忍的, 不屈不挠的, 执拗的, 倔强的
 perseveringly	10	pɜ:sɪ'vɪərɪŋlɪ	坚定地
 pershing	10	'pә:ʃiŋ	n. 珀欣（姓氏）；博星游艇（以美国著名的弹道式导弹来命名的）；潘兴导弹（美国研制一种中程地对地固体弹道导弹）
@@ -5014,7 +5014,7 @@ persian cat	4		波斯猫（一种长毛型家猫）
 persian gulf	4		波斯湾（简称海湾, 在伊朗和阿拉伯半岛之间）
 persian lamb	4		波斯羔羊；波斯羔羊皮
 persian rug	4		波斯地毯；波斯毛毯
-persians	10	ˈpə:ʃənz	n. 波斯（现称伊朗）的, 波斯人的, 波斯语的( Persian的复数形式 )
+persians	4	ˈpə:ʃənz	n. 波斯（现称伊朗）的, 波斯人的, 波斯语的( Persian的复数形式 )
 persiennes	10	,pә:si'enz	n. 百叶窗
 persiflage	8	.pә:si'flɑ:ʒ	n. 戏弄, 插科打诨, 嘲弄, 挖苦
 persifleur	10	.pә:si'flә:	n. 爱挖苦人的人, 喜欢说笑的人
@@ -5023,13 +5023,13 @@ persimmon	7	pә'simәn	n. 柿子(树)	[医] 柿
 persimmons	10	pə(:)ˈsimənz	n. 柿子( persimmon的复数形式 )
 persist	3	pә'sist	vi. 坚持, 固执, 持续, 坚称	[经] 持续
 persist in	3		坚持, 固执于
-persisted	10	pəˈsistid	v. 坚持( persist的过去式和过去分词 ); 维持; 保持; 持续存在
+persisted	3	pəˈsistid	v. 坚持( persist的过去式和过去分词 ); 维持; 保持; 持续存在
 persistence	5	pә'sistәns	n. 固执, 坚持不懈, 持续(性), 存留(状态)	[电] 持久
 persistency	10	pә'sistәnsi, -'zis-	n. 坚持, 固执, 持续, 持久性, 存留, 余辉的保留时间
 persistent	4	pә'sistәnt	a. 固执的, 坚持的, 持续的, 作用持久的	[法] 坚持的, 固执的, 持续的
 persistently	6	pə'sɪstəntlɪ	adv. 坚持地; 固执地; 一个劲儿
-persisting	9	pəˈsistɪŋ	v. 坚持( persist的现在分词 ); 维持; 保持; 持续存在
-persists	10	pəˈsists	v. 坚持( persist的第三人称单数 ); 维持; 保持; 持续存在
+persisting	3	pəˈsistɪŋ	v. 坚持( persist的现在分词 ); 维持; 保持; 持续存在
+persists	3	pəˈsists	v. 坚持( persist的第三人称单数 ); 维持; 保持; 持续存在
 persnickety	9	pә'snikәti	a. 爱挑剔的, 吹毛求疵的, 精细的
 person	1	'pә:sn	n. 人, 人身, 人称	[法] 人, 法人, 人身
 person-to-person	10	'pә:sәntә'pә:sәn	a. 在指名受话人受话后才索费的, 通过个人接触进行的	adv. 个人对个人地, 面对面地
@@ -5038,7 +5038,7 @@ persona	5	pә:'sәunә	n. 人, 人物, 角色, 外表印象, 人格面具	[医] 
 personable	7	'pә:snәbl	a. 风度好的, 讨人喜欢的, 具有行为能力的
 personae	8	p\\\\:'sәjni:	persona 的复数
 personage	7	'pә:snidʒ	n. 重要人士, 显要, 名士, 人物, 角色
-personages	10	ˈpɜ:sənɪdʒz	n. 人, （尤指）要人, 名人( personage的复数形式 ); 显贵
+personages	7	ˈpɜ:sənɪdʒz	n. 人, （尤指）要人, 名人( personage的复数形式 ); 显贵
 personal	1	'pә:snl	a. 私人的, 涉及隐私的, 有人性的, 人称的, 亲自的, 身体的	[医] 人的; 个人的, 自身的
 personal ad	2		（尤指交友或寻性伴侣的）私人广告
 personal assistant	3		私人秘书
@@ -5075,11 +5075,11 @@ personality test	3	ˌpə:səˈnæliti test	人格测验
 personalization	8		[医] 人格化
 personalize	6	'pә:sәnәlaiz	vt. (贬)使个人化, 体现, 使人格化, 在(物品)上标明姓名/标出地址/标出记号
 personalized	6		a. 个人化的；个性化的
-personalizes	10	ˈpə:sənəlaiziz	v. 在（某物上）作物主标志（尤指表示物主的地址或姓名的首字母）( personalize的第三人称单数 ); 使（某事物）针对
-personalizing	10	ˈpə:sənəlaizɪŋ	v. 在（某物上）作物主标志（尤指表示物主的地址或姓名的首字母）( personalize的现在分词 ); 使（某事物）针对个人
+personalizes	6	ˈpə:sənəlaiziz	v. 在（某物上）作物主标志（尤指表示物主的地址或姓名的首字母）( personalize的第三人称单数 ); 使（某事物）针对
+personalizing	6	ˈpə:sənəlaizɪŋ	v. 在（某物上）作物主标志（尤指表示物主的地址或姓名的首字母）( personalize的现在分词 ); 使（某事物）针对个人
 personally	3	'pә:sәnli	adv. 亲自地, 个别地, 当面, 就本人而言, 针对个人地
 personalty	10	'pә:snәlti	n. 动产	[经] 动产
-personas	10	pəˈsəunəz	n. 人格面貌, 外表形象( persona的复数形式 )
+personas	5	pəˈsəunəz	n. 人格面貌, 外表形象( persona的复数形式 )
 personate	10	'pә:sәneit	vt. 扮演, 伪装, 假冒, 拟人化	a. 假装的, 伪态的, 假面状的
 personated	10	ˈpə:səneitid	v. 扮演, 装扮, 拟人化( personate的过去式和过去分词 )
 personates	10	ˈpə:səneits	v. 扮演, 装扮, 拟人化( personate的第三人称单数 )
@@ -5089,10 +5089,10 @@ personative	10	'pə:sə,neitiv	a. personate的变形
 personator	10	'pә:sәneitә	n. 扮装者, 演员, 假冒者	[法] 假冒者, 冒充者, 冒名者
 personhood	7	'p\\\\:sәnhjd	n. 做人,人格
 personification	7	pә:.sɒnifi'keiʃәn	n. 拟人, 人格化, 拟人法, 化身, 象征
-personified	8	pəˈsɔnəˌfaɪd	v. 将（某事物）人格化、拟人化( personify的过去式和过去分词 ); 以人的形象表现（思想、品质等）; 象征; 为某品
-personifies	10	pəˈsɔnəˌfaɪz	v. 将（某事物）人格化、拟人化( personify的第三人称单数 ); 以人的形象表现（思想、品质等）; 象征; 为某品质或
+personified	6	pəˈsɔnəˌfaɪd	v. 将（某事物）人格化、拟人化( personify的过去式和过去分词 ); 以人的形象表现（思想、品质等）; 象征; 为某品
+personifies	6	pəˈsɔnəˌfaɪz	v. 将（某事物）人格化、拟人化( personify的第三人称单数 ); 以人的形象表现（思想、品质等）; 象征; 为某品质或
 personify	6	pә'sɒnifai	vt. 看做人, 赋与人性, 使人格化, 体现, 是...的化身
-personifying	10	pəˈsɔnəˌfaɪŋ	v. 将（某事物）人格化、拟人化( personify的现在分词 ); 以人的形象表现（思想、品质等）; 象征; 为某品质或特点
+personifying	6	pəˈsɔnəˌfaɪŋ	v. 将（某事物）人格化、拟人化( personify的现在分词 ); 以人的形象表现（思想、品质等）; 象征; 为某品质或特点
 personkind	10	'p\\\\:sәnkaind	n. 人类
 personnel	3	.pә:sә'nel	n. 人员, 人事部门, 人事科(处)	[经] 人事, 全体人员, 职工
 personnel carrier	3		运兵车；士兵运输车
@@ -5100,7 +5100,7 @@ personnel office	3	ˌpə:səˈnel ˈɔfis	人事科
 perspectival	8		透视法的, 远近法的
 perspective	2	pә'spektiv	n. 远景, 透视感, (观察问题的)视角, 透视法, 看法, 透视图	a. 透视的, 透视法的	[计] 透视
 perspectively	10	pɚ'spektɪvlɪ	adv. 依透视画法
-perspectives	10	pəs'pektɪvz	n. 透视( perspective的复数形式 ); 透视图; 观点; 全景
+perspectives	2	pəs'pektɪvz	n. 透视( perspective的复数形式 ); 透视图; 观点; 全景
 perspectivism	10	pəs'pektɪvɪzəm	透视主义
 perspectograph	10	pә'spektә^rɑ:f; -^ræf	n. 透视画绘图器
 perspex	7	'pә:speks	n. 透明塑胶	[化] (商)聚甲基丙烯酸甲酯; 有机玻璃
@@ -5114,27 +5114,27 @@ perspicuousness	10	pә(ː)ˊspikjuәsnis	n. 明白;清楚
 perspiration	6	.pә:spә'reiʃәn	n. 汗, 流汗, 努力	[医] 出汗; 汗
 perspiratory	10	pәs'paiәrәtәri	a. 排汗的, 引起排汗的
 perspire	7	pә'spaiә	v. 出汗, 流汗, 分泌, 渗出
-perspired	10	pəˈspaɪəd	v. 出汗, 流汗( perspire的过去式和过去分词 )
-perspires	10	pəˈspaɪəz	v. 出汗, 流汗( perspire的第三人称单数 )
-perspiring	9	pəs'paɪərɪŋ	v. 出汗, 流汗( perspire的现在分词 )
+perspired	7	pəˈspaɪəd	v. 出汗, 流汗( perspire的过去式和过去分词 )
+perspires	7	pəˈspaɪəz	v. 出汗, 流汗( perspire的第三人称单数 )
+perspiring	7	pəs'paɪərɪŋ	v. 出汗, 流汗( perspire的现在分词 )
 persuadable	9	pә'sweidәbl	a. 可说服的, 可使相信的
 persuade	2	pә'sweid	vt. 劝, 使相信, 恳求, 敦促, 说服	vi. 劝服, 被说服
-persuaded	10	pəˈsweidid	v. 说服( persuade的过去式和过去分词 ); 劝告; 使信服; 使相信
+persuaded	2	pəˈsweidid	v. 说服( persuade的过去式和过去分词 ); 劝告; 使信服; 使相信
 persuader	9	pә'sweidә	n. 说服者, 强制工具, 制服手段	[电] 诱导器
-persuades	10	pəˈsweidz	v. 说服( persuade的第三人称单数 ); 劝告; 使信服; 使相信
-persuading	10	pəˈsweidɪŋ	v. 说服( persuade的现在分词 ); 劝告; 使信服; 使相信
+persuades	2	pəˈsweidz	v. 说服( persuade的第三人称单数 ); 劝告; 使信服; 使相信
+persuading	2	pəˈsweidɪŋ	v. 说服( persuade的现在分词 ); 劝告; 使信服; 使相信
 persuasibility	10	pəsweɪzə'bɪlɪtɪ	可说服度
 persuasible	10	pә'sweisibl	a. 可说服的, 听话的
 persuasion	5	pә'sweiʒәn	n. 说服, 信念, 派别, 说服力
-persuasions	10	pəˈsweiʒənz	n. 劝说, 说服（力）( persuasion的复数形式 ); 信仰
+persuasions	5	pəˈsweiʒənz	n. 劝说, 说服（力）( persuasion的复数形式 ); 信仰
 persuasive	5	pә'sweisiv	a. 有说服力的, 劝诱的, 劝导性的
 persuasively	7		adv. 口才好地；令人信服地
 persuasiveness	8	pə'sweɪsɪvnəs	说服力
 pert	7	pә:t	a. 直言的, 唐突的, 爱管闲事的, 活跃的, 辛辣的, 令人兴奋的, 时髦的	[计] 计划估评法
 pertain	6	pә'tein	vi. 从属于, 关于, 涉及, 附属, 适合, 相称	[法] 属于, 从属, 附属
-pertained	10	pəˈteind	v. 关于( pertain的过去式和过去分词 ); 有关; 存在; 适用
+pertained	6	pəˈteind	v. 关于( pertain的过去式和过去分词 ); 有关; 存在; 适用
 pertaining	6	pә:'teiniŋ	a. 附属的；与…有关的
-pertains	10	pəˈteinz	v. 关于( pertain的第三人称单数 ); 有关; 存在; 适用
+pertains	6	pəˈteinz	v. 关于( pertain的第三人称单数 ); 有关; 存在; 适用
 pertechnetate	10	pә'teknәteit	高锝酸盐
 pertectate	10	pә'tekteit	具连续覆盖层
 perth	5	pә:θ	n. 珀斯, 佩斯（澳大利亚城市）
@@ -5159,9 +5159,9 @@ perturbability	10	pə,tə:bə'biləti	n. perturb的变形
 perturbance	10	'pɜ:tɜ:bəns	扰动
 perturbation	7	,pә:tә:'beiʃәn	n. 不安, 扰乱, 紊乱, 烦扰	[化] 摄动; 微扰
 perturbator	10	pɜ:tə'beɪtə	扰动器
-perturbed	8	pə'tɜ:bd	a. 烦燥不安的	v. 使（某人）烦恼, 不安( perturb的过去式和过去分词 )
-perturbing	10	pəˈtɜ:bɪŋ	v. 使（某人）烦恼, 不安( perturb的现在分词 )
-perturbs	10	pəˈtɜ:bz	v. 使（某人）烦恼, 不安( perturb的第三人称单数 )
+perturbed	7	pə'tɜ:bd	a. 烦燥不安的	v. 使（某人）烦恼, 不安( perturb的过去式和过去分词 )
+perturbing	7	pəˈtɜ:bɪŋ	v. 使（某人）烦恼, 不安( perturb的现在分词 )
+perturbs	7	pəˈtɜ:bz	v. 使（某人）烦恼, 不安( perturb的第三人称单数 )
 pertusate	10	'pә:tәseit	(=pertuse, pertused)有孔洞的, 穿孔的
 pertusion	10	pә'tju:ʃәn	穿孔
 pertussis	8	pә(:)'tʌsis	n. 百日咳	[医] 百日咳
@@ -5175,17 +5175,17 @@ peruke	10	pә'ru:k	n. 佩鲁基假发
 perulate	10	'peruleit	具磷片的(指芽)
 perusal	7	pә'ru:zl	n. 熟读, 精读, 细读
 peruse	6	pә'ru:z	vt. 熟读, 精读, 阅读, 仔细研究
-perused	10	pəˈru:zd	v. 读（某篇文字）( peruse的过去式和过去分词 ); （尤指）细阅; 审阅; 匆匆读或心不在焉地浏览（某篇文字）
-peruses	10	pəˈru:ziz	v. 读（某篇文字）( peruse的第三人称单数 ); （尤指）细阅; 审阅; 匆匆读或心不在焉地浏览（某篇文字）
-perusing	10	pəˈru:zɪŋ	v. 读（某篇文字）( peruse的现在分词 ); （尤指）细阅; 审阅; 匆匆读或心不在焉地浏览（某篇文字）
+perused	6	pəˈru:zd	v. 读（某篇文字）( peruse的过去式和过去分词 ); （尤指）细阅; 审阅; 匆匆读或心不在焉地浏览（某篇文字）
+peruses	6	pəˈru:ziz	v. 读（某篇文字）( peruse的第三人称单数 ); （尤指）细阅; 审阅; 匆匆读或心不在焉地浏览（某篇文字）
+perusing	6	pəˈru:zɪŋ	v. 读（某篇文字）( peruse的现在分词 ); （尤指）细阅; 审阅; 匆匆读或心不在焉地浏览（某篇文字）
 peruvian	5	pә'ru:viәn	a. 秘鲁的, 秘鲁人的, 秘鲁文化的	n. 秘鲁人
-peruvians	10	pəˈru:vjənz	n. 秘鲁人( Peruvian的复数形式 )
+peruvians	5	pəˈru:vjənz	n. 秘鲁人( Peruvian的复数形式 )	a. 秘鲁的, 秘鲁人的, 秘鲁文化的	n. 秘鲁人
 peruvite	10	pә'ru:vait	硫银铋矿
 perv	9	pɜ:v	abbr. perversion 颠倒; 曲解; pervert 反常; perverted 不正当的
 pervade	6	pә'veid	vt. 弥漫于, 遍及于, 流行于, 蔓延, 渗透于, 充满
-pervaded	10	pəˈveɪdid	v. 遍及, 弥漫( pervade的过去式和过去分词 )
-pervades	10	pəˈveɪdz	v. 遍及, 弥漫( pervade的第三人称单数 )
-pervading	9	pə'veɪdɪŋ	v. 遍及, 弥漫( pervade的现在分词 )
+pervaded	6	pəˈveɪdid	v. 遍及, 弥漫( pervade的过去式和过去分词 )
+pervades	6	pəˈveɪdz	v. 遍及, 弥漫( pervade的第三人称单数 )
+pervading	6	pə'veɪdɪŋ	v. 遍及, 弥漫( pervade的现在分词 )
 pervanadate	10	pә'vænәdeit	过钒酸盐
 pervaporation	10	pә,veipә'reiʃәn	全蒸发, 过蒸汽化
 pervasion	10	pә'veiʒәn	n. 扩散, 渗透, 弥漫, 流行
@@ -5198,14 +5198,14 @@ perversed	10	pə'vɜːs	a. 不正当的；邪恶的；堕落的；乖张的；�
 perversely	7	pə'vɜ:slɪ	adv. 倔强地
 perverseness	10	pə'və:snis	n. 倔强；堕落
 perversion	7	pә(:)'vә:ʃәn	n. 走入邪路, 败坏, 堕落, 违反常情, 变态, 反常, 误用, 滥用, 歪曲, 颠倒	[医] 倒错, 乖常, 颠倒
-perversions	10	pəˈvɜ:ʒənz	n. 歪曲( perversion的复数形式 ); 变坏; 变态心理
+perversions	7	pəˈvɜ:ʒənz	n. 歪曲( perversion的复数形式 ); 变坏; 变态心理
 perversity	7	pә'vә:sәti	n. 乖僻, 倔强, 任性, 反常, 性变态
 perversive	10	pә(:)'vә:siv	a. 造成堕落的, 造成反常的, 歪曲性的
 pervert	7	pә:'vә:t	vt. 使堕落, 使反常, 歪曲, 滥用, 使左右颠倒, 唆使...性变态	n. 堕落者, 行为反常者, 背教者, 性欲反常者
 perverted	7	pә:'vә:tid	a. 堕落的, 歪曲的, 行为反常的, 性变态的
 pervertible	10	pә'vә(:)tibl	a. 可引入邪路的, 易反常的, 易被滥用的, 易被歪曲的, 易被曲解的
-perverting	10	pəˈvɜ:tɪŋ	v. 滥用( pervert的现在分词 ); 腐蚀; 败坏; 使堕落
-perverts	10	pəˈvɜ:ts	n. 性变态者( pervert的名词复数 )	v. 滥用( pervert的第三人称单数 ); 腐蚀; 败坏; 使堕落
+perverting	7	pəˈvɜ:tɪŋ	v. 滥用( pervert的现在分词 ); 腐蚀; 败坏; 使堕落
+perverts	7	pəˈvɜ:ts	n. 性变态者( pervert的名词复数 )	v. 滥用( pervert的第三人称单数 ); 腐蚀; 败坏; 使堕落
 pervicacious	10	,p\\\\:vi'keiʃәs	a. 极固执的,极任性的
 pervigilium	10	pәvi'dʒiliәm	失眠(症)
 pervious	8	'pә:viәs	a. 使通过的, 能渗透的, 让过去的, 能接受的, 有穿透力的	[医] 可渗透的, 可透过的
@@ -5219,14 +5219,14 @@ pesach	10	'peisɑ:k	n. 逾越节（犹太节日, 等于Passover）
 pesade	10	pә'seid, -zɑ:d	n. (花式骑术中的)前肢起扬( 指马后腿直立前腿举在空中的姿势)
 pesci	9		n. (Pesci)人名；(意)佩希
 peseta	8	pә'setә	n. 比塞塔(西班牙银币)	[经] 比塞塔
-pesetas	10	pəˈsetəz	n. 西班牙银币( peseta的复数形式 )
+pesetas	8	pəˈsetəz	n. 西班牙银币( peseta的复数形式 )	n. 比塞塔(西班牙银币)	[经] 比塞塔
 pesewa	10	'pesiwɑ:	n. 比塞瓦(加纳辅币名)
 peshawar	8	pә'ʃɔ:ә	白沙瓦[巴基斯坦北部城市]
 pesillite	10	'pesә,lait	褐锰矿
 pesky	7	'peski	a. 麻烦的, 恼人的, 棘手的, 讨厌的
 peso	8	'peisәu	n. 比索	[经] 比索
-pesos	10	ˈpeisəuz	n. 比索（一种外国货币单位）( peso的复数形式 )
-pessaries	10	ˈpesəriz	n. （纠正子宫错位用的）子宫托, （女子避孕用的）子宫帽, 阴道栓剂( pessary的名词复数 )
+pesos	8	ˈpeisəuz	n. 比索（一种外国货币单位）( peso的复数形式 )
+pessaries	9	ˈpesəriz	n. （纠正子宫错位用的）子宫托, （女子避孕用的）子宫帽, 阴道栓剂( pessary的名词复数 )
 pessary	9	'pesәri	n. 子宫托, 子宫帽	[医] 子宫托, 阴道环; 阴道栓
 pessella	10	pә'selә	(蝉科昆虫后足)闭盖刺
 pessima	10	'pesimә	黄疱疮
@@ -5235,7 +5235,7 @@ pessimism	6	'pesimizm	n. 悲观, 悲观情绪, 悲观主义	[医] 悲观主义
 pessimist	7	'pesimist	n. 悲观者, 厌世者, 悲观主义者
 pessimistic	5	.pesi'mistik	a. 悲观的, 厌世的, 悲观主义的
 pessimistically	9	ˌpesɪ'mɪstɪklɪ	adv. 悲观地
-pessimists	10	ˈpesɪmɪsts	n. 悲观主义者( pessimist的复数形式 )
+pessimists	7	ˈpesɪmɪsts	n. 悲观主义者( pessimist的复数形式 )
 pessimize	10	'pesimaiz	悲观, 抱悲观主义
 pessimum	10	'pesәmәm	劣性(指刺激过强或过频)
 pessul	10	'pesәl	[拉]铁栓
@@ -5244,33 +5244,33 @@ pessulus	10	'pesәlәs	栓骨
 pest	4	pest	n. 令人讨厌之物, 有害之物, 害虫, 瘟疫	[医] 鼠疫, 瘟疫
 pest on him	4		让他遭殃
 pester	6	'pestә	vt. 不断打扰, 纠缠
-pestered	10	ˈpestəd	v. 使烦恼, 纠缠( pester的过去式和过去分词 )
-pestering	10	ˈpestərɪŋ	v. 使烦恼, 纠缠( pester的现在分词 )
+pestered	6	ˈpestəd	v. 使烦恼, 纠缠( pester的过去式和过去分词 )
+pestering	6	ˈpestərɪŋ	v. 使烦恼, 纠缠( pester的现在分词 )
 pesterment	10	'pestəmənt	n. [英国方言]；打扰；骚扰
 pesterous	10	'pestәrәs	a. 纠缠不休的,讨厌的
-pesters	10	ˈpestəz	v. 使烦恼, 纠缠( pester的第三人称单数 )
+pesters	6	ˈpestəz	v. 使烦恼, 纠缠( pester的第三人称单数 )
 pesthole	10	'pesthәul	n. 瘟疫芘生地, 瘟疫区
 pesthouse	10	'pesthaus	n. 隔离病院, 传染病院	[医] 鼠疫医院, 鼠疫收容所
 pesticemia	10	,pesti'si:miә	鼠疫菌血症
 pesticidal	10	ˊpestisaid	a. 杀虫的
 pesticide	4	'pestisaid	n. 杀虫剂	[化] 农药
-pesticides	10	'pestɪsaɪdz	n. 杀虫剂( pesticide的复数形式 ); 除害药物
+pesticides	4	'pestɪsaɪdz	n. 杀虫剂( pesticide的复数形式 ); 除害药物
 pesticin	10	'pestisin	鼠疫巴氏杆菌素
 pesticon	10	'pestikɔn	(=photoelectron stabilized photicon)(光电子稳定的)高灵敏度摄象管
 pestiferous	10	'pestifәrәs	a. 传播疾病的, 引起瘟疫的, 危害社会的, 伤风败俗的	[医] 致疫的, 传疫的
 pestilence	7	'pestilәns	n. 瘟疫, 散布毒害的事物, 罪恶	[医] 疫病, 疫病流行
-pestilences	10	'pestɪlənsɪz	n. 瘟疫, （尤指）腺鼠疫( pestilence的复数形式 )
+pestilences	7	'pestɪlənsɪz	n. 瘟疫, （尤指）腺鼠疫( pestilence的复数形式 )
 pestilencing	10	'pestɪl(ə)ns	n. 疫；瘟疫；恶性流行病 (尤指鼠疫)；有毒害的事物；传布疫病之物
 pestilent	8	'pestilәnt	a. 致命的, 传染性的, 有害的, 伤风败俗的, 引起瘟疫的
 pestilential	9	.pesti'lenʃәl	a. 瘟疫的, 有害的, 传播疾病的, 讨厌的, 恼人的	[医] 疫病的
 pestilently	10	'pestɪləntlɪ	adv. 致命地; 传染地
 pestle	8	'pesl	n. 槌, 杵	v. 用槌磨, 用杵捣
-pestles	10	ˈpesəlz	n. （捣碎或碾磨用的）杵( pestle的名词复数 )
-pestling	10	'peslɪŋ	捣碎
+pestles	8	ˈpesəlz	n. （捣碎或碾磨用的）杵( pestle的名词复数 )
+pestling	8	'peslɪŋ	捣碎
 pesto	6	'pestәj	n. <美>[食](浇在面条或通心粉等上的)香蒜沙司,香蒜酱
 pestology	10	pes'tɔlәdʒi	n. 鼠疫学, 害虫学	[医] 鼠疫学
 pestrinization	10	,i:strini'zeiʃәn	雌激素变化
-pests	10	'pests	n. 有害的人或物( pest的复数形式 ); 害虫; 害兽; 害鸟
+pests	4	'pests	n. 有害的人或物( pest的复数形式 ); 害虫; 害兽; 害鸟
 pet	3	pet	n. 宠物, 受宠爱的人, 宠坏的孩子, 不悦, 生气	a. 宠爱的, 表示亲昵的, 养着观赏的, 特别珍爱的, 格外的	vt. 宠爱, 溺爱, 抚摸	vi. 拥抱, 爱抚, 生气, 发脾气
 pet food	3	pet fu:d	玩尝动物食品，猫狗食（罐头）
 pet hospital	3		爱畜医院
@@ -5288,7 +5288,7 @@ petaliferous	10	petә'lifәrәs	a. 长有花瓣的
 petaliform	10	,petә'lifɔ:m	花瓣状的
 petaline	10	'petәlain	a. 花瓣的, 花瓣状的
 petalism	10	'petəlizəm	n. 投橄榄叶表决驱逐法(古代意大利对公民判以5年流放的表决法)
-petalled	10	'petәld	a. 有...花瓣的
+petalled	5	'petәld	a. 有...花瓣的
 petalless	10	'petles	无瓣的
 petalococcus	10	,petәlә'kɔkәs	瓣球菌
 petalode	10	,petә'lәud	假花瓣
@@ -5314,12 +5314,12 @@ peter pan	3		天真而不懂事的成年人,大孩子,老顽童
 peter principle	1		彼得原理；彼得原则
 peter rabbit	3		彼得兔（卡通人物）
 peterborough	5	'pi:təbrə	n. 彼得伯勒（加拿大城市名）
-petered	10	'pi:təd	v. 渐渐枯竭[消失]( peter的过去式和过去分词 ); 逐渐减少; 逐渐减弱; 慢慢消失
+petered	1	'pi:təd	v. 渐渐枯竭[消失]( peter的过去式和过去分词 ); 逐渐减少; 逐渐减弱; 慢慢消失
 peterhead	9		彼得黑德
 petering	10	'pi:tərɪŋ	v. 渐渐枯竭[消失]( peter的现在分词 ); 逐渐减少; 逐渐减弱; 慢慢消失
 peterman	10	'pi:təmæn	渔夫
 petermen	10	'pi:təmən	n. 渔夫
-peters	6	'pi:tәz	n. 彼得斯（姓氏, 男子名）
+peters	1	'pi:tәz	n. 彼得斯（姓氏, 男子名）
 petersburg	5	'pi:tәzbә:^	n. 彼得斯堡（美国城市）；彼得堡（苏联城市列宁格勒旧称）
 petersen	9		n. (Petersen)人名；(英、德、西、俄、意、芬、荷、丹、罗)彼得森
 petersham	10	'pi:tәʃәm	n. 罗纹丝带
@@ -5338,13 +5338,13 @@ petite	6	pә'tit	a. 小的, 次要的, 小个子的, 娇小玲珑的, 娇小的
 petition	4	pi'tiʃәn	n. 请愿, 诉状, 陈情书, 申请, 祈求, 祷文	v. 正式请求, 恳求, 请愿
 petition for pardon	4		请求赦免
 petitionary	10	pi'tiʃәnәri	a. 请愿的, 为请愿的, 请求的
-petitioned	10	piˈtiʃənd	v. 祈求, 请求, 请愿( petition的过去式和过去分词 ); （向法庭）请求, 申请
+petitioned	4	piˈtiʃənd	v. 祈求, 请求, 请愿( petition的过去式和过去分词 ); （向法庭）请求, 申请
 petitioner	7	pi'tiʃәnә	n. 请愿人, 诉愿人, (离婚案)原告	[法] 诉愿人, 上诉人, 请愿人
-petitioners	10	pəˈtɪʃənə(r)	n. 请求人, 请愿人( petitioner的复数形式 ); <英>离婚案原告
-petitioning	9	piˈtiʃənɪŋ	v. 祈求, 请求, 请愿( petition的现在分词 ); （向法庭）请求, 申请
+petitioners	7	pəˈtɪʃənə(r)	n. 请求人, 请愿人( petitioner的复数形式 ); <英>离婚案原告
+petitioning	4	piˈtiʃənɪŋ	v. 祈求, 请求, 请愿( petition的现在分词 ); （向法庭）请求, 申请
 petitor	10	'petitә	n. <废> 请求人, 申请人
 petitory	10	'petitәri	a. 请求的, 提出所有权要求的	[法] 提出所有权要求的
-petits	9	'petɪ	a. 细小的；次要的；没价值的	n. (Petit)人名；(英、法)珀蒂；(西、罗)佩蒂特
+petits	7	'petɪ	a. 细小的；次要的；没价值的	n. (Petit)人名；(英、法)珀蒂；(西、罗)佩蒂特
 peto	8	'peitәu	刺鲅
 petr	8		n. 岩石学	n. (Petr)人名；(俄、保、捷、哈萨)彼得
 petra	8	'pi:trə	n. 约旦-佩特拉古城
@@ -5364,9 +5364,9 @@ petrifaction	8	.petri'fækʃәn	n. 使变成石头, 石化, 化石, 僵化, 吓�
 petrifactive	10	,petri'fæktiv	a. 有石化性能的
 petrification	10	,petrifi'keiʃәn	n. 僵化,[地]化石
 petrified	6	ˈpetrɪfaɪd	a. 惊呆的; 目瞪口呆的	v. 使吓呆, 使惊呆; 变僵硬; 使石化(petrify的过去式和过去分词)
-petrifies	10	ˈpetrəˌfaɪz	v. 吓呆, 使麻木( petrify的第三人称单数 ); 使吓呆, 使惊呆
+petrifies	9	ˈpetrəˌfaɪz	v. 吓呆, 使麻木( petrify的第三人称单数 ); 使吓呆, 使惊呆
 petrify	9	'petri,fai	vt. (非正式)使惊呆, 使吓得要死, 使发呆	vt.vi. 使石化, 使成为化石, 使变僵, 变僵硬, 使消失活力, 使僵化
-petrifying	10	ˈpetrəˌfaɪŋ	v. 吓呆, 使麻木( petrify的现在分词 ); 使吓呆, 使惊呆; 僵化
+petrifying	9	ˈpetrəˌfaɪŋ	v. 吓呆, 使麻木( petrify的现在分词 ); 使吓呆, 使惊呆; 僵化
 petrin	10	'petrin	蝶呤, 四氮奈
 petrine	9	'pi:train, -rin	圣彼得(Peter)的
 petrissage	10	,peitri'sɑ:dʒ	<法> n.[医]揉捏法(一种肌肉或组织的按摩法)
@@ -5374,7 +5374,7 @@ petritact	10	'petri,tækt	似岩石的
 petrium	10	'petriәm	砾石群落
 petro-dollar	10	'petrəʊd'ɒlər	石油美元
 petrochemical	7	.petrәu'kemikәl	a. 石化的, 石化制品的, 岩石化学的	n. 石化产品
-petrochemicals	10	ˌpetrəʊ'kemɪkəlz	n. 石油化学产品( petrochemical的复数形式 )
+petrochemicals	7	ˌpetrəʊ'kemɪkəlz	n. 石油化学产品( petrochemical的复数形式 )
 petrochemistry	10	.petrәu'kemistri	n. 石油化学, 岩石化学	[化] 石油化学
 petrocole	10	'petrә,kәul	(=petricole)石栖动物, 栖岩生物
 petrodollar	10	ˈpetrəʊdɒlə(r)	n. 石油美元
@@ -5434,13 +5434,13 @@ petrotectonics	10	,petrәjtek'tɔniks	[复] n.[用作单] [地]岩石构成学
 petrous	9	'petrәs	a. 岩石的, 岩石般的, 坚硬的	[医] 岩石样的, 石状的
 petrox	10	'petrɔks	石油氧化物
 petroxolin	10	pi'trɔksәlin	液体石蜡
-pets	8	pets	abbr. 公共英语等级考试（Public English Tset System）
+pets	3	pets	abbr. 公共英语等级考试（Public English Tset System）
 petscheckite	10	,pets'tʃekait	铌钽铁铀矿
 petterdite	10	'petә,dait	砷铅矿
 pettichaps	10	'petɪtʃæps	小嘴鸟
 petticoat	7	'petikәut	n. 衬裙, 裙子
-petticoats	10	'petɪkəʊts	n. 衬裙( petticoat的复数形式 )
-pettier	10	ˈpetiə	a. 不重要的( petty的比较级 ); 卑鄙的, 小气的
+petticoats	7	'petɪkəʊts	n. 衬裙( petticoat的复数形式 )	n. 衬裙, 裙子
+pettier	4	ˈpetiə	a. 不重要的( petty的比较级 ); 卑鄙的, 小气的
 petties	10	'petiz	杂费, 什费
 pettifog	10	'petifɒg	vi. 做讼棍, 讲歪理, 欺诈, 挑剔, 诡辩
 pettifogger	10	'petifɒgә	n. 讼棍, 骗人的律师, 欺诈者, 诡辩者	[法] 讼棍, 卑劣的律师, 非正式律师
@@ -5449,7 +5449,7 @@ pettifogging	10	'petifɒgiŋ	a. 讼棍的, 骗人的, 诡计多端的, 挑剔的
 pettigrew	9		n. (Pettigrew)人名；(英)佩蒂格鲁
 pettily	10	'petili	adv. 琐碎地, 小规模地, 小气地, 卑鄙地
 pettiness	8	'petinis	n. 琐碎, 微小, 小气, 委琐, 偏狭, 卑鄙, 心胸狭窄的举动
-petting	8	'petiŋ	n. [美口]爱抚
+petting	3	'petiŋ	n. [美口]爱抚
 pettipants	10	'petipænts	[复] n.<美>女式半长内裤
 pettish	8	'petiʃ	a. 易怒的, 闹情绪的, 怒气冲冲的
 pettishly	10	'petiʃli	adv. 任性地；易怒地；怒气冲冲地
@@ -5465,7 +5465,7 @@ petulancy	10	'petjʊlənsɪ	n. 闹气, 性急
 petulant	7	'petʃәlәnt	a. 任性的, 暴躁的, 易生气的, 难以取悦的
 petulantly	8	'petjuləntli	adv. 任性地；脾气坏地
 petunia	7	pi'tju:njә, -niә	n. [植]矮牵牛花
-petunias	10	pɪˈtu:njəz	n. 矮牵牛（花）( petunia的复数形式 )
+petunias	7	pɪˈtu:njəz	n. 矮牵牛（花）( petunia的复数形式 )
 petunidin	10	,pe'tjunidin	矮牵牛, 配基
 petunin	10	'petunin	矮牵牛苷
 petunse	10	pɪ'tʌns	n. 白墩子（一种精炼的白瓷土, 做成墩状以便运输）
@@ -5481,7 +5481,7 @@ pewage	10	'pju:idʒ	教堂条凳
 pewchair	10	'pju:tʃeә(r)	n. 教堂长椅旁的加座
 pewholder	10	'pju:,hәjldә(r)	n. 教堂座位出租人(或所有人)
 pewit	10	'pi:wit	n. 田凫, 田凫的鸣声
-pews	10	pju:z	n. 教堂的条凳式座位( pew的复数形式 )
+pews	5	pju:z	n. 教堂的条凳式座位( pew的复数形式 )	n. 教堂长椅, 会众, 座位	vt. 为(教堂)安装座位, 把...围在一起
 pewter	7	'pju:tә	n. 白蜡；青灰色
 pewterer	10	'pju:tərə	n. 白镴器皿工匠；锡匠
 pexia	10	'peksiә	(=pexis)固定术
@@ -5502,7 +5502,7 @@ pfeffernuss	10	'fefә,nus	n. 番佛努斯香酥球( 用桂皮、多香果、茴�
 pfeiffer	8		法伊弗（人名）
 pfennig	8	'fenig	n. 芬尼(德国辅币)	[经] 酚尼
 pfennige	10	'pfenɪɡə	n. 芬尼（德国辅币单位, 一马克的百分之一） (pfennig的变形)
-pfennigs	10	ˈpfeniɡz	n. 芬尼（德国硬币, 为一马克的百分之一）( pfennig的名词复数 )
+pfennigs	8	ˈpfeniɡz	n. 芬尼（德国硬币, 为一马克的百分之一）( pfennig的名词复数 )
 pfft	10	ft	int. [表示突然中止或终于失败]啐
 pfk	8		abbr. 磷酸果糖激酶（phosphofructokinase）
 pflp	8		abbr. 巴勒斯坦人民解放阵线（Popular Front for the Liberation of Palestine）
@@ -5592,7 +5592,7 @@ phalamycin	10	,fælә'maisin	亮霉素
 phalangal	10	fə'læŋɡəl	a. = phalangeal
 phalange	10	'fælændʒ	n. 指骨, 趾骨, 跗亚节, 雌蕊束
 phalanger	10	fә'lændʒә	n. 袋貂
-phalanges	10	fæ'lændʒi:z	phalanx 的复数
+phalanges	10	fæ'lændʒi:z	phalanx 的复数	n. 指骨, 趾骨, 跗亚节, 雌蕊束
 phalangid	10	fә'lændʒid	长目的珠形动物
 phalangist	10	fə'lændʒist	n. (黎巴嫩的)右翼基督教民兵, 长枪党党员, 法朗吉党党员	a. 右翼基督教民兵的
 phalangister	10	fə'lændʒist	n. (黎巴嫩的)右翼基督教民兵, 长枪党党员, 法朗吉党党员	a. 右翼基督教民兵的
@@ -5601,7 +5601,7 @@ phalansterianism	10	,fælən'stɪərɪə,nɪzəm	n. 【哲学】法伦斯泰尔�
 phalansterism	10	'fælənstə,rɪzəm	n. = phalansterianism
 phalanstery	10	'fælәnstәri	n. 空想的共产村庄, 共同居住之团体或其共居之房屋
 phalanx	7	'fælæŋks	n. 方阵, 密集队列, 密集的人群(或兽群), 指骨, 趾骨	[医] 指[趾]骨
-phalanxes	10	ˈfælæŋksiz	n. 方阵( phalanx的名词复数 ); 密集队; 密集人群; 趾骨
+phalanxes	7	ˈfælæŋksiz	n. 方阵( phalanx的名词复数 ); 密集队; 密集人群; 趾骨
 phalarope	9	'fælәrәup	n. 瓣蹼鹬
 phalera	10	'fælәrә	n. ( 古代饰于盔甲上标志军阶或挂在马具上作为装饰的)金属圆牌
 phallanastrophe	10	,fælә'næstrәfi	阴茎上曲
@@ -5643,7 +5643,7 @@ phantasm	8	'fæntæzәm	n. 幻影, 梦境, 幽灵, 心像, 幻像	[医] 幻象
 phantasma	10	fæn'tæzmә	n. 幻觉, 幽灵, 幻想, 幻影
 phantasmagoria	9	.fæntæzmә'gɒ:riә	n. 千变万化的情景, 幻灯的一种, 幻影汇集, 幻觉效应
 phantasmagorial	10	,fæntæzmә'^ɔriәl, -'^ɔ:-	a. 幻影似的, 变幻不定的
-phantasmagorias	10	ˌfæntæzməˈɡɔriəz	n. 千变万化的风景, 幻灯的一种( phantasmagoria的复数形式 )
+phantasmagorias	9	ˌfæntæzməˈɡɔriəz	n. 千变万化的风景, 幻灯的一种( phantasmagoria的复数形式 )
 phantasmagoric	9	.fæntæzmә'gɒ:rik	a. 幻影似的, 变幻不定的
 phantasmagorical	9	ˌfæntæzmə'ɡɒrɪkl	a. 变化无常的；梦幻般的
 phantasmagory	10	fæn'tæzmә^әri	n. 千变万化的风景, 幻灯的一种
@@ -5658,7 +5658,7 @@ phantastical	10	fæn'tæstikəl	a. phantasy的变形
 phantasy	9	'fæntәsi	n. 幻想, 怪念头, 想象	vt.vi. 幻想, 怪念头, 想象
 phantom	6	'fæntәm	n. 幻影, 虚位, 幽灵, 化身, 令人恐惧的事物, 骇人的想法	a. 幻觉的, 幻影的, 幽灵的, 虚无飘渺的, 捉摸不定的, 有名无实的
 phantomlike	10	'fæntәmlaik	adv. 象鬼影一样地	a. 象鬼影一样的
-phantoms	10	'fæntəmz	n. 鬼怪, 幽灵( phantom的复数形式 )
+phantoms	6	'fæntəmz	n. 鬼怪, 幽灵( phantom的复数形式 )
 phantophone	10	'fæntә,fәun	幻象电话
 phantoscope	10	'fæntәskәup	万花筒
 phaopelagile	10	,feiә'pelәdʒil	海洋面的
@@ -5675,12 +5675,12 @@ pharma	9		n. 制药公司
 pharmacal	10	'fɑ:mәkәl	a. 配药学的, 调药的
 pharmaceutical	4	,fɑ:mә'sju:tikәl	a. 药学的, 制药的, 药用的, 药物的, 药剂师的, 药师的	n. 药品, 成药, 药剂
 pharmaceutical chemist	4	ˌfɑrməˈsutɪkəl ˈkɛmɪst	药物化学家
-pharmaceuticals	10	,fɑ:mә'sju:tikәlz	医药品
+pharmaceuticals	4	,fɑ:mә'sju:tikәlz	医药品
 pharmaceutics	10	.fɑ:mә'sju:tiks	n. 配药学, 制药学, 药剂	[化] 药剂学
 pharmaceutist	10	.fɑ:mә'sju:tist	n. 药剂师, 调剂员, 药商	[医] 药师, 调剂员, 药商
-pharmacies	10	ˈfɑ:məsiz	n. 制药( pharmacy的复数形式 ); 药店; 药房; （医院的）药房
+pharmacies	5	ˈfɑ:məsiz	n. 制药( pharmacy的复数形式 ); 药店; 药房; （医院的）药房
 pharmacist	5	'fɑ:mәsist	n. 药师, 药品商, 药商, 药剂师	[医] 药师, 调剂员, 药商
-pharmacists	10	'fɑ:məsɪsts	n. 药剂师( pharmacist的复数形式 )
+pharmacists	5	'fɑ:məsɪsts	n. 药剂师( pharmacist的复数形式 )
 pharmacodynamic	10	,fɑ:mәkәjdai'næmik, -di-	a. 药效的
 pharmacodynamics	10	fɑ:mә,kәudai'næmiks	n. 药效学	[化] 药效学
 pharmacogenetics	10	,fɑ:mәkәudʒi'netiks	[复] n.[用作单]遗传药理学,药物反应遗传学
@@ -5728,7 +5728,7 @@ phase out into	2		逐步转入
 phase-down	10	'feɪzd'aʊn	停止
 phase-out	10	'feɪz'aʊt	n. 逐步淘汰
 phase-sensitive	10	'feɪzs'ensətɪv	相敏
-phased	7	feizd	a. 定相的
+phased	2	feizd	a. 定相的
 phased-array	10	'feizdə'rei	adj. [无线电]相控(天线)阵的
 phasedown	10	'feizdajn	n. 分阶段减少,逐步减少
 phaselin	10	'feizlin	豆蛋白酶
@@ -5740,9 +5740,9 @@ phaseolunatin	10	,feiziәu'lju:nәtin	菜豆苷
 phaseomannite	10	fә'seәmә,nait	环已六醇, 肌醇
 phaseout	10	'feizajt	n. 逐步停止, 逐步撤出
 phaser	8	'feizә	[电] 相位器
-phases	10	'feisi:z	n. 阶段, 时期（phase的复数形式）
+phases	2	'feisi:z	n. 阶段, 时期（phase的复数形式）	n. 时期, 局面, 方面, 位相, 相, 阶段	vt. 使调整相位, 使定相, 使一致, 逐步执行, 实行	[计] 阶段
 phasic	10	'feizik	a. 阶段的, 局面的, 形势的, 相位的
-phasing	9	'feiziŋ	[电] 定相
+phasing	2	'feiziŋ	[电] 定相
 phasis	10	'feisis	n. 发展中之某一阶段或时期；事物之某一面
 phasmid	10	'fæzmid	尾觉器
 phasmophobia	10	,fæzmәu'fәubiә	幽灵恐怖, 怕鬼
@@ -5758,7 +5758,7 @@ phc	10	'pi:'etʃs'i:	残杀威
 phd	5		abbr. 哲学博士学位（Doctor of Philosophy）
 pheasant	6	'feznt	n. 雉鸡, 野鸡, 雉科鸟
 pheasantry	10	'fezәntri	n. 养雉场
-pheasants	10	ˈfezənts	n. 雉, 野鸡( pheasant的复数形式 ); 野鸡肉
+pheasants	6	ˈfezənts	n. 雉, 野鸡( pheasant的复数形式 ); 野鸡肉
 phedracine	10	'fedrәsi:n	非得拉辛
 phegma	10	'fe^mә	回流液, 冷凝液, 回流量
 phelan	8		费伦
@@ -5831,11 +5831,11 @@ phenoloxidase	10	,fi:nә'lɔksideis	酚氧化酶
 phenolphthalein	10	.fi:nɒl'fθæli:n	n. 酚酞	[化] 酚酞
 phenolphthalin	10	,fenɔlf'θælin	酚酞啉, 还原酚酞
 phenolplast	10	'fi:nә,plɑ:st	酚醛塑料
-phenols	10	'fi:nɒlz	酚类
+phenols	8	'fi:nɒlz	酚类
 phenolsulfonate	10	,fi:nәl'sʌlfәneit	苯酚磺酸盐, 羟基苯磺酸盐
 phenolysis	10	fi:'nɔlisis	酚解
 phenom	7	fi'nɒm	n. 杰出人才, 特别的事情
-phenomena	8	fi'nɒminә	pl. 现象
+phenomena	3	fi'nɒminә	pl. 现象
 phenomenal	5	fi'nɒminәl	a. 现象的, 能知觉的, 异常的, 显著的, 惊人的
 phenomenalise	10	fi'nɔminəlaiz,fә-	vt.<主英>=phenomenalize
 phenomenalism	10	fi'nɒminәlizm	n. 现象论
@@ -5929,7 +5929,7 @@ pheoplast	10	'fi:ә,plɑ:st	叶褐体
 pheoretin	10	,fi:ә'retin	大黄胶素
 phermitospinel	10	,fә:mitәspi'nel	熔剂尖晶石
 pheromone	7	'ferәmәun	[化] 性外激素; 信息激素
-pheromones	10	'ferəʊməʊnz	n. 信息素( pheromone的复数形式 )
+pheromones	7	'ferəʊməʊnz	n. 信息素( pheromone的复数形式 )	[化] 性外激素; 信息激素
 pheron	10	'ferɔn	酶蛋白, 脱辅基酶
 pherope	10	'ferәup	远距离图象传输设备
 phew	7	fju:	interj. 咳, 哦, 唷
@@ -5937,7 +5937,7 @@ phi	8	fai	n. 希腊语的第二十一个字母(Φ,φ)
 phial	8	'faiәl	n. 管形瓶, 小药瓶	[医] 管[形]瓶
 phialed	10	'faɪəl	n. 管形瓶；小药瓶
 phialing	10	'faɪəl	n. 管形瓶；小药瓶
-phials	10	ˈfaɪəlz	n. 小玻璃瓶( phial的复数形式 )
+phials	8	ˈfaɪəlz	n. 小玻璃瓶( phial的复数形式 )	n. 管形瓶, 小药瓶	[医] 管[形]瓶
 phibete	10	'faibeit	n. [美] Phi Beta Kappa 联谊会会员	v. 用功读书
 phil	3	fil	abbr. 哲学（philosophy）
 philabeg	10	'filibe^	n. <苏格兰>=kilt
@@ -5945,15 +5945,15 @@ philadelphia	5	.filә'delfjә	n. 费城
 philadelphian	8		费城人	费城的	费城人的
 philadelphus	10	fɪlə'delfəs	n. 山梅花
 philander	8	fi'lændә	vi. 玩弄女性, 调情	[法] 追求女性, 调戏妇女, 玩弄
-philandered	10	fɪˈlændəd	v. 调戏, 玩弄女性( philander的过去式和过去分词 )
+philandered	8	fɪˈlændəd	v. 调戏, 玩弄女性( philander的过去式和过去分词 )
 philanderer	8	fi'lændәrә(r),fә-	n. 追求女性者, 爱情不专一的男子
 philandering	8	fɪˈlændərɪŋ	v. 调戏, 玩弄女性( philander的现在分词 )
-philanders	10	fɪˈlændəz	v. 调戏, 玩弄女性( philander的第三人称单数 )
+philanders	8	fɪˈlændəz	v. 调戏, 玩弄女性( philander的第三人称单数 )
 philanthrope	10	'filәnθrәup	n. 慈善家
 philanthropic	6	fi'lænθrәpic	a. 慈善(事业)的, 博爱的, 乐善好施的	[法] 博爱的, 仁慈的, 慈善事业的
 philanthropism	10	fi'lænθrәpizm	n. 慈善, 博爱主义, 博爱
 philanthropist	6	fi'lænθrәpist	n. 慈善家, 博爱主义者, 乐善好施的人	[法] 慈善家, 博爱主义者
-philanthropists	10	fɪˈlænθrəpɪsts	n. 慈善家( philanthropist的复数形式 )
+philanthropists	6	fɪˈlænθrəpɪsts	n. 慈善家( philanthropist的复数形式 )
 philanthropize	10	fi'lænθrәpaiz	vt.慈善地对待,仁慈地对待	vi.行善, 从事慈善事业
 philanthropoid	10	fi'lænθrәpɔid	n. 慈善基金会的经理人
 philanthropy	6	fi'lænθrәpi	n. 慈善, 仁慈, 博爱, 慈善事业, 慈善机构(团体)
@@ -5977,13 +5977,13 @@ philipp	9		n. (Philipp)人名；(英、德、罗、捷、瑞典)菲利普
 philippa	5	fi'lipə	n. 菲利帕（女子名）
 philippe	6		菲力浦（人名）；百达翡丽手表
 philippian	9		a. ,n. Philippi的变形
-philippians	10	fi'lipiәnz,fә-	n. 腓立/力比书（新约圣经的）
+philippians	9	fi'lipiәnz,fә-	n. 腓立/力比书（新约圣经的）
 philippine	6	'filipi:n	a. 菲律宾(群岛)的, 菲律宾人的
 philippines	5	'filipi:nz	n. 菲律宾
 philips	5	'filips	n. 飞利浦（荷兰公司名）
 philistia	10	fə'listiə, fi-	n. 腓力斯（公元前12-4世纪地中海东岸古国, 为腓力斯人居住的地方）
 philistine	7	'filistain	n. 庸人, 门外汉, 仇敌, 俗气的人	a. 俗气的, 无教养的
-philistines	10	ˈfɪlɪˌsti:nz	n. 市侩, 庸人( philistine的复数形式 ); 庸夫俗子
+philistines	7	ˈfɪlɪˌsti:nz	n. 市侩, 庸人( philistine的复数形式 ); 庸夫俗子
 philistinism	9	'filistinizәm, fi'lis-	n. 市侩作风, 庸俗气味
 phillimore	9		n. (Phillimore)人名；(英、法)菲利莫尔
 phillip	6	'filip	n. 菲利普（人名）；爱马的人
@@ -6020,19 +6020,19 @@ philoprogenitive	10	,filәprәu'dʒenitiv	a. 爱小孩的, 多产的, 多子女�
 philosophaster	10	fi.lɒsә'fæstә	n. 假哲学家, 一知半解的哲学家
 philosophe	9	,filə'zɔf	n. 哲学家; (以狄德罗卢梭和伏尔泰等为代表的)启蒙思想家
 philosopher	4	fi'lɒsәfә	n. 哲学家, 哲人, 思想开创人, 达观的人	[法] 哲学家, 哲学研究者
-philosophers	10	fɪ'lɒsəfəz	n. 哲学家( philosopher的复数形式 ); 豁达的人
+philosophers	4	fɪ'lɒsəfəz	n. 哲学家( philosopher的复数形式 ); 豁达的人
 philosophic	7	,filә'sɔfik	a. 哲学家的, 哲学的, 镇静的, 逆来顺受的, 安之若素的, 达观的, 富于哲理性的
 philosophical	4	.filә'sɒfikl	a. 哲学的, 冷静的, 达观的, 哲学上的, 哲学家似的
 philosophical analysis	4	ˌfɪləˈsɔfɪkəl əˈnæləsis	哲学分析
 philosophically	6		adv. 哲学上；贤明地
-philosophies	10	fiˈlɔsəfiz	n. 哲学( philosophy的名词复数 ); 人生哲学; 人生观; 达观
+philosophies	3	fiˈlɔsəfiz	n. 哲学( philosophy的名词复数 ); 人生哲学; 人生观; 达观
 philosophise	9	fi'lɔsәfaiz, fә-	vi. 推究哲理, 卖弄大道理	vt. 从哲学观点思考/论证, 象哲学家似地思考/说话/写作
 philosophism	10	fi'lɔsәfizәm	n. 伪哲学, 诡辩
 philosophist	10	fi'lɔsәfist, fә-	n. 伪哲学家, 诡辩家
 philosophistical	10	fi,lɔsə'fistikəl	a. philosophist的变形
 philosophize	8	fi'lɒsәfaiz	vi. 进行哲学探讨, 肤浅地谈论哲理	vt. 哲学家似地思考, 从哲理角度解释
-philosophized	10	fɪ'lɒsəfaɪz	vi. 进行哲学探讨, 理性地思考	vt. 使哲学化；像哲学家般思考或辩论
-philosophizing	9	fə'lɒsəfaɪzɪŋ	哲学思维
+philosophized	8	fɪ'lɒsəfaɪz	vi. 进行哲学探讨, 理性地思考	vt. 使哲学化；像哲学家般思考或辩论
+philosophizing	8	fə'lɒsəfaɪzɪŋ	哲学思维
 philosophy	3	fi'lɒsәfi	n. 哲学, 人生观, 哲学思想, 哲理, 基本原理, 见解, 达观, 沉着
 philotechnic	10	filә'teknik	a. 爱好工艺的
 philotechnical	10	.filә'teknikәl	a. 爱好工艺的
@@ -6082,9 +6082,9 @@ phloxine	10	'flɔksi:n	焰红染料
 phnom	7		山（高棉语）
 phobe	10	'fəʊb	abbr. (Latin suffix=abnormal fear or dread) （拉丁语后缀）异常恐惧或害怕
 phobia	6	'fәubiә	n. 恐怖病, 恐惧症, 惧怕, 憎恶	[医] 恐怖[症]
-phobias	10	'fəʊbɪəz	n. 恐惧, 厌恶( phobia的复数形式 )
+phobias	6	'fəʊbɪəz	n. 恐惧, 厌恶( phobia的复数形式 )	n. 恐怖病, 恐惧症, 惧怕, 憎恶	[医] 恐怖[症]
 phobic	8	'fәubik	a. 病态性恐惧的, 憎恶的	[医] 恐怖的
-phobics	10	ˈfəubiks	n. 病态性恐惧的( phobic的复数形式 )
+phobics	8	ˈfəubiks	n. 病态性恐惧的( phobic的复数形式 )	a. 病态性恐惧的, 憎恶的	[医] 恐怖的
 phobism	10	'fәubizәm	恐怖状态
 phobodipsia	10	,fәubә'dipsiә	(=hydrophobia)狂犬病
 phocion	10	'fəusjən	福基翁(约公元前402～约前317，古雅典政治家、将军)
@@ -6096,7 +6096,7 @@ phoenician	8	fi'niʃiәn	a. 腓尼基的, 腓尼基人的	n. 腓尼基人
 phoenicin	10	'fi:nisin	芬尼菌素
 phoenicochroite	10	,fi:ni'kɔkrә,ait	.红铬铅矿
 phoenix	5	'fi:niks	n. 凤凰, 不死鸟, 死而复生的人, 完人, 殊品
-phoenixes	10	ˈfi:nɪksiz	n. 凤凰, 长生鸟（神话中的鸟, 在阿拉伯沙漠中, 可活数百年
+phoenixes	5	ˈfi:nɪksiz	n. 凤凰, 长生鸟（神话中的鸟, 在阿拉伯沙漠中, 可活数百年
 phoeophorbide	10	fi:ә'fɔ:baid	脱镁叶绿酸
 phoeophorbin	10	,fi:ә'fɔ:bin	脱镁叶绿二酸
 phoeophytin	10	,fi:ә'faitin	脱镁叶绿素
@@ -6159,8 +6159,8 @@ phoniatrics	10	,fәjni'ætriks	[复]n.[用作单][医]语音矫正法(亦作phon
 phonic	9	'fәunik	a. 音的, 语音的, 语音学的, 有声的, 声学的, 浊音的	[医] 音的, 声音的
 phonics	7	'fәuniks	n. 声学, 基础语音教学法
 phonier	10	ˈfəʊni:ə	v. <口>假的, 欺骗的( phony的过去式 ); <口>赝品, 骗人的东西; 骗子
-phonies	10	ˈfəʊni:z	n. <口>赝品, 骗人的东西( phony的复数形式 ); 骗子
-phoniest	10	ˈfəʊni:st	v. <口>假的, 欺骗的( phony的过去分词 ); <口>赝品, 骗人的东西; 骗子
+phonies	5	ˈfəʊni:z	n. <口>赝品, 骗人的东西( phony的复数形式 ); 骗子
+phoniest	5	ˈfəʊni:st	v. <口>假的, 欺骗的( phony的过去分词 ); <口>赝品, 骗人的东西; 骗子
 phonily	10	'fәunili	adv. 虚假地, 假冒地
 phoniness	9	'fәuninis	n. 虚假, 伪造
 phonmeter	10	'fɔn,mi:tә(r)	n. 测音器, 音波测定器
@@ -6176,7 +6176,7 @@ phonogram	9	'fәunәgræm	n. 音符(组), 语音图, 声音描记像, 形声字,
 phonograph	7	'fәunәgrɑ:f	n. 留声机, 电唱机	vi. 用留声机灌音, 用留声机放音
 phonographed	10	'fəʊnəgrɑːf	n. 留声机；[电子] 电唱机	vt. 用留声机灌音；用留声机放音
 phonographic	9	.fәunә'græfik	a. 留声机的, 表音的, 音符的, 速记的
-phonographs	10	ˈfəʊnəˌgræfs	n. <美>留声机( phonograph的复数形式 )
+phonographs	7	ˈfəʊnəˌgræfs	n. <美>留声机( phonograph的复数形式 )
 phonography	10	fәu'nɒgrәfi	n. 表音法, 表音速记法, 表音文字
 phonolite	10	'fәunәlait	n. 响岩
 phonological	5		a. 音位学的, 音韵学的
@@ -6238,13 +6238,13 @@ phosphaniline	10	fɔs'fænili:n	苯膦
 phospharseno	10	fɔs'fɑ:sәnәu	偶磷砷基
 phosphatase	8	'fɔsfәteis	n. 磷酸酶	[化] 磷酸酶; 磷酸酯酶
 phosphate	5	'fɔsfeit	n. 磷酸盐, 磷酸酯	[化] 磷酸盐; 磷酸酯
-phosphates	10	'fɒsfeɪts	n. 磷酸盐（尤指用作肥料）( phosphate的复数形式 )
+phosphates	5	'fɒsfeɪts	n. 磷酸盐（尤指用作肥料）( phosphate的复数形式 )
 phosphatic	10	fɒs'fætik	a. 磷酸盐的, 含磷酸盐的	[医] 磷酸盐的
 phosphatidase	10	,fɔsfә'taideis	磷脂酶
 phosphatidic	10	,fɔsfə'tidik	a. phosphatide（[生物化学]磷脂）的变形
 phosphatidosis	10	,fɔsfәti'dәusis	磷脂沉积(症)
 phosphatidylcholine	8	'fɔsfә,taidil'kәjli:n,fɔs'fæti-	[化] 磷脂酰胆碱; 卵磷脂
-phosphating	10	'fɔsfeitiŋ	磷酸盐化, 磷化(金属的表面处理)
+phosphating	5	'fɔsfeitiŋ	磷酸盐化, 磷化(金属的表面处理)
 phosphatins	10	'fɔsfәtinz	(动物组织中)有机磷酸化物
 phosphatization	10	fɒsfətaɪ'zeɪʃn	磷化
 phosphatize	10	'fɔsfәtaiz	vt.用磷酸盐( 或酯) 处理, 使磷化
@@ -6415,12 +6415,12 @@ photoconduction	10	.fәutәukәn'dʌkʃәn	n. 光电导(性)	[电] 半导电
 photoconductive	10	.fәutәukәn'dʌktiv	a. 光电导的, 光敏的	[电] 光学导电
 photoconductor	10	,fәutәukәn'dʌktә	n. 光电导体	[化] 光电导体
 photoconverter	10	,fәutәukәn'vә:tә	光转换器
-photocopied	8		v. 影印, 照相复制（photocopy的过去式与过去分词形式）
+photocopied	6		v. 影印, 照相复制（photocopy的过去式与过去分词形式）
 photocopier	6	'fәutәu.kɒpiә	n. 影印机, 摄影复制机
-photocopiers	10	ˈfəʊtəˌkɔpi:əz	n. 影印机, 复印机( photocopier的复数形式 )
-photocopies	8	ˈfəʊtəˌkɔpi:z	n. 影印本( photocopy的名词复数 ); 复印件
+photocopiers	6	ˈfəʊtəˌkɔpi:əz	n. 影印机, 复印机( photocopier的复数形式 )
+photocopies	6	ˈfəʊtəˌkɔpi:z	n. 影印本( photocopy的名词复数 ); 复印件
 photocopy	6	'fәutәu.kɒpi	n. 影印, 复印件	v. 影印
-photocopying	8		v. 影印, 照相复制（photocopy的现在分词形式）
+photocopying	6		v. 影印, 照相复制（photocopy的现在分词形式）
 photocorrector	10	,fәutәukә'rektә	摄影改正器
 photocreep	10	'fәutәu,kri:p	光蠕变
 photocube	10	'fәjtәjkju:b	n. 立方照片架(一种透明塑料立方体架, 六面均可插放照片)
@@ -6494,7 +6494,7 @@ photogrammetry	10	.fәutәu'græmәtri	n. 摄影测量法, 摄影制图法
 photograph	2	'fәutәgrɑ:f	n. 相片, 照片, 逼真的描绘	v. 照相, 摄影
 photograph album	3		影集
 photographer	3	fә'tɔ^rәfә	n. 摄影师, 摄影者
-photographers	10	fə'tɑgrəfɚs	n. 摄影者（尤指）摄影师( photographer的复数形式 )
+photographers	3	fə'tɑgrəfɚs	n. 摄影者（尤指）摄影师( photographer的复数形式 )
 photographic	4	.fәutә'græfik	a. 照相的, 摄影用的, 详细记录的, 逼真的, 酷似的
 photographic camera	4	ˌfəʊtəˈgræfɪk ˈkæmərə	照相机
 photographic density	4	ˌfəʊtəˈgræfɪk ˈdensiti	照相底片密度; 照相密度; 底片黑度; 摄影密度
@@ -6506,7 +6506,7 @@ photographica	10	,fәjtәj'^ræfikә	[复]n.摄影爱好者的希冀物
 photographically	8	ˌfəʊtə'ɡræfɪklɪ	摄影术地
 photographist	10	fə'tɔɡrəfist	n. photographic的变形
 photographone	10	,fәutә'^ræfәun	光电话, 光学录音机
-photographs	8		n. 照片；逼真的描绘（photograph的复数）
+photographs	2		n. 照片；逼真的描绘（photograph的复数）
 photography	3	fә'tɒgrәfi	n. 摄影, 摄影术	[化] 照相术
 photogravure	10	.fәutәugrә'vjuә	n. 凹版印刷, 凹版照相	vt. 用凹版印刷复制, 用照相凹版复制
 photogun	10	,fәutә'^ʌn	n. 光电子枪
@@ -6570,13 +6570,13 @@ photon	5	'fәutɒn	n. 光子, 光量子, 光度	[化] 光量子; 光子
 photonegative	10	, fәutәu'ne^әtiv	a. 负趋光性的	[电] 负光电
 photoneutron	10	.fәutәu'nju:trɒn	n. 光中子	[电] 光中子
 photonic	8	,foʊ'tɑnɪk	a. photon的形容词形式
-photonics	9	fәu'tɔniks	[复]n.[用作单][物]光子学
+photonics	8	fәu'tɔniks	[复]n.[用作单][物]光子学
 photonitrosation	10	,fәutәu,naitrә'zeiʃәn	光亚硝化(作用)
 photonoise	10	'fәutәunɔiz	光噪声
 photonon	10	'fәutәnɔn	光钟
 photonosus	10	fәu'tɔnәsәs	光原(性)病
 photonovel	10	,fәjtәj'nɔvәl	n. (用一组照片配以简略的文字说明来表现内容的) 摄影小说
-photons	10	'fəʊˌtəns	n. 光子, 光量子; <物>光子, 光量子( photon的复数形式 )
+photons	5	'fəʊˌtəns	n. 光子, 光量子; <物>光子, 光量子( photon的复数形式 )
 photonucleation	10	,fәutә,nju:kli'eiʃәn	[光]见光度
 photooxidant	10	,fәutәu'ɔksidәnt	光氧化剂
 photooxidation	10	,fәutәu,ɔksi'deiʃәn	n. 光致氧化(作用) , 感光氧化( 作用)
@@ -6644,7 +6644,7 @@ photoresistance	10	,fәjtәjri'zistәns	n. 光敏电阻
 photoresistor	10	,fәjtәjri'zistә(r)	n. 光敏电阻, 光敏电阻器	[电] 光电阻器
 photoresponse	10	,fәutәuri'spɔns	光响应, 光电活度, 光电灵敏度
 photoresponsive	10	,fәutәu,ris'pɔnsiv	感光的, 光敏的
-photos	8		n. 照片, 图片；相册（photo的复数形式）
+photos	2		n. 照片, 图片；相册（photo的复数形式）	n. 相片, 照片, 逼真的描绘	v. 照相	a. 照相的, 摄影用的, 详细记录的, 逼真的, 酷似的
 photoscintigram	10	fәutәu'sintә^ræm	闪烁照相图
 photoscope	10	'fәutә,skәup	n. 透视镜荧光屏	[医] 透视镜(萤光屏)
 photoscopic	10	,fəutəu'skɔpik	a. photoscope的变形
@@ -6752,7 +6752,7 @@ phraseography	10	,freizi'ɔ^rәfi	.符号代表法, 速记法
 phraseologeme	10	,freizi'ɔlәdʒi:m	熟语单位
 phraseological	10	.freiziә'lɒdʒikl	a. 措辞上的, 说法上的, 术语的, 说得冠冕堂皇的
 phraseology	7	.freizi'ɒlәdʒi	n. 措辞, 说法, 语词, 术语, 习语, 词组
-phrasing	6	'freiziŋ	n. 说法, 措辞, 抑扬顿挫, 分节法
+phrasing	3	'freiziŋ	n. 说法, 措辞, 抑扬顿挫, 分节法
 phratries	10	'freɪtrɪ	n. 氏族；宗族分支
 phratry	10	'freitri	n. 胞族
 phreaker	10	'fri:kə	n. 偷打长途电话的人，电话入侵者
@@ -6853,7 +6853,7 @@ phyla	8	'failә	n. 类群（ phylum的复数）
 phylacobiosis	10	,filәkә,bai'әusis	守护共栖
 phylacteric	10	,filæk'terik	a. phylactery的变形
 phylacterical	10	,filæk'terikəl	a. phylactery的变形
-phylacteries	10	fɪ'lækt(ə)rɪ	n. 护符；经匣；令人联想的事物
+phylacteries	9	fɪ'lækt(ə)rɪ	n. 护符；经匣；令人联想的事物
 phylactery	9	fi'læktәri	n. 经匣, 提醒者(物), 令人联想的事物, 护符
 phylactic	10	fi'læktik	a. 防御疾病的,防护的
 phylactocarp	10	fɪ'læktəʊkɑ:p	护果
@@ -6963,10 +6963,10 @@ physically	3	'fizikli	adv. 按自然规律, 完全地, 实际上, 真正地, 身
 physiced	10	'fɪzɪk	vt. 给…服药；治愈	n. 医学；药品（特指泻药）
 physician	3	fi'ziʃәn	n. 医师, 内科医师, 解除痛苦者	[医] 主治医师
 physicianed	10	fɪ'zɪʃ(ə)n	n. (有行医执照的)医生；内科医生；治疗者
-physicians	10	fɪ'zɪʃnz	n. 医生, 内科医生( physician的复数形式 )
+physicians	3	fɪ'zɪʃnz	n. 医生, 内科医生( physician的复数形式 )
 physicism	10	'fizisizәm	自然科学研究
 physicist	4	'fizisist	n. 物理学家, 机械唯物论者, 自然科学家	[医] 菲西克氏手术(虹膜圆片切除)
-physicists	10	'fɪzɪsɪsts	n. 物理学家( physicist的复数形式 )
+physicists	4	'fɪzɪsɪsts	n. 物理学家( physicist的复数形式 )
 physicking	10	ˈfizikɪŋ	v. 给…服药, 治愈( physic的现在分词 )
 physicky	10	'fiziki	a. 药物似的,由药物引起的
 physicochemical	10	,fizikәu'kemikәl	a. 物理化学的	[医] 物理化学的
@@ -6980,7 +6980,7 @@ physiocrat	10	'fiziәkræt	n. 重农主义者
 physiogenesis	10	,fiziә'dʒenisis	机能发育
 physiognomic	9	,fiziә'nɔmik	a. 观相术的, 相貌的
 physiognomical	10	.fiziәg'nɒmikl	a. 人相的, 外貌的, 相面术的
-physiognomies	10	ˌfiziˈɔnəmiz	n. 人相学( physiognomy的名词复数 ); 脸; 相面术
+physiognomies	8	ˌfiziˈɔnəmiz	n. 人相学( physiognomy的名词复数 ); 脸; 相面术
 physiognomist	10	.fizi'ɒgnәmist	n. 相面学者, 相士
 physiognomonic	10	,fiziɔ^nә'mɔnik	a. 相术的, 人相的
 physiognomy	8	.fizi'ɒgnәmi	n. 相面术, 面相, 外貌, 地貌	[医] 面容诊断, 面容, 面相
@@ -7002,7 +7002,7 @@ physionomy	10	,fizi'ɔnәmi	自然规律学
 physiotherapist	6		n. 物理疗法家, 理疗家	[医] 理疗医师, 理疗学家
 physiotherapy	6	.fiziә'θerәpi	n. 物理疗法, 理疗	[医] 物理治疗, 理疗
 physique	6	fi'zi:k	n. 体格, 体形	[医] 体格
-physiques	10	fɪ'zi:ks	n. 体格( physique的复数形式 )
+physiques	6	fɪ'zi:ks	n. 体格( physique的复数形式 )	n. 体格, 体形	[医] 体格
 physis	9	'fɪsɪs	[医]n.长骨体生长部
 physisorption	10	,fizi'sɔ:pʃәn	物理吸着
 physite	10	'faisait	赤醇
@@ -7137,7 +7137,7 @@ pianism	10	pi'ænizm	n. 钢琴演奏技巧
 pianissimo	9	pjæ'nisimәu, piә'n-	adv. [乐]极弱地	n. 乐曲中以最弱音演奏之一节或一个乐章
 pianist	5	'piәnist	n. 钢琴家, 钢琴演奏者
 pianistic	10	pɪənɪs'tɪk	a. 钢琴的; 钢琴家的; 擅长弹奏钢琴的
-pianists	10	pi:ˈænɪsts	n. 钢琴家( pianist的复数形式 )
+pianists	5	pi:ˈænɪsts	n. 钢琴家( pianist的复数形式 )	n. 钢琴家, 钢琴演奏者
 piano	3	pi'ɑ:nәu	n. 钢琴
 piano keyboard	4	piˈænəu ˈki:bɔ:d	钢琴键盘，琴键
 piano music	3	piˈænəu ˈmju:zik	钢琴曲
@@ -7145,10 +7145,10 @@ piano player	3	piˈænəu ˈpleɪə	钢琴演奏者，钢琴自动弹奏机
 piano roll	3		自动钢琴打孔纸卷（用于自动钢琴琴键弹奏）
 piano stool	4		na. 钢琴凳
 pianoforte	9	pi,ɑ:nәu'fɔ:ti, ,pjæn-	n. 钢琴
-pianofortes	10	pi:ˌænəʊˈfɔ:teɪz	n. 钢琴（旧称）( pianoforte的复数形式 )
+pianofortes	9	pi:ˌænəʊˈfɔ:teɪz	n. 钢琴（旧称）( pianoforte的复数形式 )
 pianoing	10	pɪ'ænəʊ	n. 钢琴[参较 baby grand,concert grand,grand piano,spinet
 pianola	10	piә'nәulә	n. 自动钢琴, 容易事
-pianos	10	piˈænəuz	n. 钢琴( piano的复数形式 )
+pianos	3	piˈænəuz	n. 钢琴( piano的复数形式 )	n. 钢琴
 pianotron	10	pi'ænәtrɔn	电子钢琴
 piantic	10	pi'æntik	下落的, 养肥的
 piantication	10	pi,ænti'keiʃәn	致敏培养(法)
@@ -7164,7 +7164,7 @@ piave	10	'pjɑ:ve	皮亚韦河[意大利东北部](发源于奥地利边境,向�
 piazines	10	'paiәzi:nz	对二嗪类
 piazthiole	10	'paiәz'θaiәul	苤吖噻脑
 piazza	7	pi'ætsә	n. 广场, 阳台, 柱廊, 走廊, 露天市场
-piazzas	10	pi:ˈæzəz	n. 广场, 市场( piazza的名词复数 )
+piazzas	7	pi:ˈæzəz	n. 广场, 市场( piazza的名词复数 )
 pibal	10	'paibәl	n. 测风气球, 测风气球观察
 pibroch	10	'pi:brɒk	n. 风笛变奏曲
 pic	7	pik	n. 照片, 图片, 影片	[计] 位置独立代码, 优先中断控制, 过程接口控制, 可编程中断控制器
@@ -7190,7 +7190,7 @@ piccanin	10	'pikәnin,,pikә'nin	n. <南非口>黑人小孩
 piccaninny	10	'pikәnini	n. 黑人小孩, 澳大利亚土著小孩
 piccata	10	pi'kɑ:tә	n. [烹](用柠檬、黄油调味的)嫩煎小牛肉片,香溜肉片
 piccolo	8	'pikәlәu	n. 短笛, 短笛吹奏者	a. (乐器)小型的, 像短笛的
-piccolos	10	ˈpɪkəˌləʊz	n. 短笛( piccolo的复数形式 )
+piccolos	8	ˈpɪkəˌləʊz	n. 短笛( piccolo的复数形式 )	n. 短笛, 短笛吹奏者	a. (乐器)小型的, 像短笛的
 piccovar	10	'pikәvә	皮介瓦尔石油树脂
 pice	9	pais	n. 印度铜币；派士
 picenoquinone	10	,pisinә'kwinәun	醌
@@ -7232,8 +7232,8 @@ pickapack	10	'pikәpæk	adv. 骑在背上, 肩扛
 pickaroon	10	,pikә'ru:n	n. 海盗, 海盗船vi.做海盗
 pickax	8	'pi,kæks	n. 鹤嘴锄, 镐	vt.vi. 用鹤嘴锄掘
 pickaxe	8	'pi,kæks	n. 鹤嘴锄, 镐	vt.vi. 用鹤嘴锄掘
-pickaxes	10	ˈpiˌkæksiz	n. 镐( pickax的复数形式 ); 镐( pickaxe的复数形式 )	v. 镐( pickax的第三人称单数 )
-picked	8	pikt	a. 精选的, 采摘的, 已收获的, 截出的, 已清除的, 有尖头的, 多刺的
+pickaxes	8	ˈpiˌkæksiz	n. 镐( pickax的复数形式 ); 镐( pickaxe的复数形式 )	v. 镐( pickax的第三人称单数 )
+picked	1	pikt	a. 精选的, 采摘的, 已收获的, 截出的, 已清除的, 有尖头的, 多刺的
 pickeer	10	pi'kiә(r)	vi.<古>侦察, 搜索
 pickeered	10	pi'kiə	vi. [古语]侦察；搜察
 pickeerer	10	pi'kiə	vi. [古语]侦察；搜察
@@ -7245,30 +7245,30 @@ pickerel	9	'pikәrәl	n. 狗鱼
 pickerelweed	10	'pikәrәlwi:d	n. (美国沼地产的)一种多年生植物
 pickering	6	'pikәriŋ	皮克林（姓氏）
 pickeringite	10	'pikәriŋ,ait	镁明矾
-pickers	10	ˈpɪkəz	n. 采摘者( picker的复数形式 ); 采集者; 采摘机; 采摘工具
+pickers	6	ˈpɪkəz	n. 采摘者( picker的复数形式 ); 采集者; 采摘机; 采摘工具
 picket	5	'pikit	n. 桩, 尖桩, 警戒哨, 巡逻艇, 纠察队	vt. 围住, 警戒, 派...担任纠察	vi. 担任纠察
 picket line	5		纠察线, 哨兵线, 拴马索	[法] 警戒线
 picketage	10	'pikitidʒ	定标
 picketboat	10	'pikitbәjt	n. 雷达哨艇
 picketer	8		n. 纠察员
 picketing	8		[经] 罢工工人劝阻工人上班, 工人纠察线
-pickets	10	ˈpikits	n. 罢工纠察员( picket的名词复数 )
+pickets	5	ˈpikits	n. 罢工纠察员( picket的名词复数 )
 pickett	9		n. (Pickett)人名；(英)皮克特
 pickford	8		n. (Pickford)人名；(英)皮克福德	皮克福德（人名）
 pickin	10	'pikin	n. (西非用语)小孩
-picking	7	'pikiŋ	n. 掘, 选择, 挑选, 采摘, 撬开, [U]采得物, 捡得物, 赃物, 扒窃物	[经] 挑拣
-pickings	10	ˈpɪkɪŋz	n. 轻易挣得的或来路不正的财物、好处、利益等； 残留的食物等; 采摘( picking的复数形式 )
+picking	1	'pikiŋ	n. 掘, 选择, 挑选, 采摘, 撬开, [U]采得物, 捡得物, 赃物, 扒窃物	[经] 挑拣
+pickings	1	ˈpɪkɪŋz	n. 轻易挣得的或来路不正的财物、好处、利益等； 残留的食物等; 采摘( picking的复数形式 )
 pickle	5	'pikl	n. 盐卤, 腌汁, 泡菜, 困境, 讨厌鬼	vt. 腌制, 酸洗, 葬送(机会等), 泡
-pickled	7	'pikld	a. 烂醉如泥的, 盐渍的
+pickled	5	'pikld	a. 烂醉如泥的, 盐渍的
 pickler	10	'piklә	酸洗装置[设备]
 pickleworm	10	'pikl,wә:m	泡菜虫
-pickling	9	'pikliŋ	[化] 浸酸; 酸洗	[医] 酸渍
+pickling	5	'pikliŋ	[化] 浸酸; 酸洗	[医] 酸渍
 picklock	10	'piklɒk	n. 撬锁工具, 撬锁人, 盗贼	[法] 橇锁工具, 橇锁人, 橇锁贼
 pickmattock	10	'pikmætәk	鹤嘴锄, 铁镐
 picknometer	10	pik'nɔmitә	比重瓶
 pickoff	9	'pikɒ:f	n. 以牵制球使出局, 传感器, 敏感元件	[电] 选截器
 pickpocket	7	'pikpɒkit	n. 扒手	[法] 扒手
-pickpockets	10	ˈpɪkˌpɔkɪts	n. 扒手( pickpocket的复数形式 )
+pickpockets	7	ˈpɪkˌpɔkɪts	n. 扒手( pickpocket的复数形式 )	n. 扒手	[法] 扒手
 pickproof	10	'pik'pru:f	a. 防撬窃的
 pickpurse	10	'pikpә:s	n. 荠菜	[法] 扒手
 picksome	10	'piksәm	a. 好挑剔的, 吹毛求疵的
@@ -7283,10 +7283,10 @@ picnic ham	4		肩肉火腿
 picnic shoulder	4	ˈpiknik ˈʃəuldə	猪肩肉
 picnicked	@picnic
 picnicker	9	'piknikә	n. 郊游者
-picnickers	10	'piknikə(r)	n. 野餐者；郊游的人, 郊游者
-picnicking	9		vi. 去野餐, 参加野餐（picnic的现在分词形式）
+picnickers	9	'piknikə(r)	n. 野餐者；郊游的人, 郊游者
+picnicking	4		vi. 去野餐, 参加野餐（picnic的现在分词形式）
 picnicky	10	'pikniki	a. 郊游的, 野餐式的
-picnics	10	ˈpikniks	n. 郊游, 野餐( picnic的复数形式 )	v. 去郊游, 去野餐( picnic的第三人称单数 )
+picnics	4	ˈpikniks	n. 郊游, 野餐( picnic的复数形式 )	v. 去郊游, 去野餐( picnic的第三人称单数 )
 picnometer	10	pik'nɔmitә	n. 比重瓶
 pico	9		[计] 微微
 picodnavirus	10	pai,kɔdnә'vaiәrәs	小脱氧核糖核酸病毒
@@ -7361,19 +7361,19 @@ picture rail	2	ˈpiktʃə reil	挂镜线
 picture show	1	ˈpiktʃə ʃəu	n. 画展，电影
 picture theatre	2		电影院
 picture window	1	ˈpiktʃə ˈwindəu	n. 大型落地窗
-picture writing	2	ˈpiktʃə ˈraitiŋ	用图画记载（或通讯）的方法, 象形文字
+picture writing	1	ˈpiktʃə ˈraitiŋ	用图画记载（或通讯）的方法, 象形文字
 picture-book	10	'pɪktʃərb'ʊk	图画书
 picture-perfect	10	ˈpiktʃə ˈpə:fikt	a. [美]完美的, 圆满的, 绝妙的
 picture-postcard	10	ˈpiktʃə ˈpəʊstkɑːd	a. 非常漂亮的, 如画的
 picture-taking	10	ˈpiktʃə ˈteɪkɪŋ	摄影
-pictured	7	ˈpiktʃəd	v. 绘画( picture的过去式和过去分词 ); 描绘; 想像; 设想
+pictured	1	ˈpiktʃəd	v. 绘画( picture的过去式和过去分词 ); 描绘; 想像; 设想
 picturedrome	10	'piktʃәdrәjm	n. 电影院
 picturegoer	10	'piktʃә,^әjә(r)	n. <英>常看电影的人
-pictures	8		n. 电影院
+pictures	1		n. 电影院
 picturesque	5	.piktʃә'resk	a. 生动的, 如画的, 独特的, 别致的, 栩栩如生的
 picturesquely	9	,piktʃə'reskli	adv. 如画地, 别致地；生动地
 picturesqueness	10	piktʃwˊreskris	n. 逼真
-picturing	10	ˈpiktʃərɪŋ	v. 绘画( picture的现在分词 ); 描绘; 想像; 设想
+picturing	1	ˈpiktʃərɪŋ	v. 绘画( picture的现在分词 ); 描绘; 想像; 设想
 picturization	10	ˌpɪktʃəraɪ'zeɪʃn	图像化
 picturize	10	'piktʃәraiz	vt. 用图画表示, 电影化
 picturized	10	'pɪktʃəraɪz	vt. 电影化；描成图画
@@ -7383,12 +7383,12 @@ piculet	10	'pikjulit	姬啄木鸟
 picylene	10	'pisili:n	芴
 pidan	10	'pi'dæn	[中]皮蛋
 piddle	9	'pidl	vi. 鬼混, 浪费, 挑食, 撒尿
-piddled	10	ˈpidld	v. 撒尿, 鬼混, 游荡( piddle的过去式和过去分词 )
-piddles	10	ˈpidlz	v. 撒尿, 鬼混, 游荡( piddle的第三人称单数 )
+piddled	9	ˈpidld	v. 撒尿, 鬼混, 游荡( piddle的过去式和过去分词 )
+piddles	9	ˈpidlz	v. 撒尿, 鬼混, 游荡( piddle的第三人称单数 )
 piddling	8	'pidliŋ	a. 不重要的, 琐屑的
 pidgin	8	'pidʒin	n. 混杂语言, 混杂行话, 事务
 pidginization	10	,pɪdʒɪnɪ'zeʃən	n. 混杂语化, 洋泾滨化
-pidgins	10	'pɪdʒɪn	n. 洋泾滨语；混杂语言；事务
+pidgins	8	'pɪdʒɪn	n. 洋泾滨语；混杂语言；事务
 pie	3	pai	n. 馅饼, 财富, 总额, 贪污受贿, 杂乱, 喜鹊	[计] 饼图
 pie chart	3	pai tʃɑ:t	n. 圆形分格统计图表
 pie plant	3		na. 〈方〉食用大黄
@@ -7407,7 +7407,7 @@ piece together	1		拼凑
 piece up	1		修补, 分赃
 piece-goods	10	'pi:sɡ'ʊdz	n. 匹头； 开片衣料
 piece-rate	10	pi:s reit	a. 计件的（算工资的方式之一）
-pieced	10	pi:st	v. 凑合( piece的过去式和过去分词 ); 凑成; 修补; 组合资料（以便了解情况）
+pieced	1	pi:st	v. 凑合( piece的过去式和过去分词 ); 凑成; 修补; 组合资料（以便了解情况）
 piecemeal	6	'pi:smi:l	adv. 一件一件地, 逐个地, 零碎地	a. 一片一片的, 逐渐的, 零碎的	n. 断片
 piecemealed	10	'piːsmiːl	adv. 零碎地；逐个地	a. 零碎的；逐渐的	n. 片；块	vt. 粉碎
 piecework	8	'pi:swә:k	n. 计件工作	[机] 件工, 论件计酬之工作
@@ -7437,11 +7437,11 @@ pierce into	4		突破, 刺入
 pierce the disguise	4		戳穿伪装
 pierce through	4		突破, 刺入
 pierceable	10	'pɪəsəbl	a. 可刺破的, 可洞穿的
-pierced	7	piәst	v. 穿通, 刺过（pierce的过去分词形式）
+pierced	4	piәst	v. 穿通, 刺过（pierce的过去分词形式）	vt. 刺穿, 穿透, 打眼于, 洞悉, (声音)响彻, (亮光)照进, 深深地打动	vi. 刺入, 穿入, 透入, 进入
 piercement	10	'piəsmənt	n. 刺穿
 piercer	10	'piәsә	n. 锥子, 冲床, 钻孔工, 钻孔器, 产卵器
-pierces	10	'pɪəsɪz	v. 刺入, 刺穿, 穿透( pierce的第三人称单数 ); 冲破, 突破
-piercing	6	'piәsiŋ	a. 尖厉的, 刺耳的, 刺骨的, 刺穿的, 敏锐的, 彻骨的, 辛辣的, 讽刺的	[化] 冲孔
+pierces	4	'pɪəsɪz	v. 刺入, 刺穿, 穿透( pierce的第三人称单数 ); 冲破, 突破
+piercing	4	'piәsiŋ	a. 尖厉的, 刺耳的, 刺骨的, 刺穿的, 敏锐的, 彻骨的, 辛辣的, 讽刺的	[化] 冲孔
 piercingly	8	'pɪəsɪŋlɪ	adv. 刺透地, 感动地
 piercy	9		n. (Piercy)人名；(意)皮耶尔奇；(英)皮尔西
 pierhead	10	'piәhed	n. 码头外端
@@ -7457,7 +7457,7 @@ pierrotting	10	'piərəu; pje'rəu	n. (法国哑剧中穿白短挂，涂白脸�
 pierside	10	'pɪə,saɪd	n. 码头区
 piet	9	'paiit	n. 多嘴之徒；饶舌的人	n. (Piet)人名；(法)皮耶；(英、荷)皮特
 pieta	8	,pie'tɑ:	[意]圣母玛利亚膝上抱着基督尸体的图画[雕刻]
-pietas	10	'paiәtɑ:s, pjei'tɑ:s	<拉>n.(对祖先、学者、公共机构、国家等的)敬意,敬重
+pietas	8	'paiәtɑ:s, pjei'tɑ:s	<拉>n.(对祖先、学者、公共机构、国家等的)敬意,敬重
 pieter	8		皮耶特（人名）
 pietism	9	'paiәtizәm	n. 虔诚, 过分的虔诚, 假装的虔诚, 虔信派, 虔信主义
 pietist	10	'paiәtist	n. 虔诚的人, 假装虔诚的人, 虔信派教徒
@@ -7509,10 +7509,10 @@ pigeon-livered	10	'pidʒin'livәd	a. 温柔的
 pigeongram	10	'pidʒin^ræm	n. 传书鸽传送的信
 pigeonhearted	10	'pidʒin'hɑ:tid	a. 胆小的, 懦弱的, 害羞的
 pigeonhole	8	'pidʒinhәul	n. 鸽棚, 鸽子出入孔, 分类架, 粗略分类, 鸽棚般的小房间	vt. 分类, 归档, 把...束之高阁
-pigeonholed	10	ˈpɪdʒənˌhəʊld	v. 把…搁在分类架上( pigeonhole的过去式和过去分词 ); 把…留在记忆中; 缓办; 把…隔成小格
+pigeonholed	8	ˈpɪdʒənˌhəʊld	v. 把…搁在分类架上( pigeonhole的过去式和过去分词 ); 把…留在记忆中; 缓办; 把…隔成小格
 pigeonholer	10	'pɪdʒɪnhəʊl	n. 鸽笼的出入口；(鸽棚中隔开的)鸽巢(或笼)；小房间；(写字台上的)鸽笼式文件架；分类架；分信箱	vt. 把(文件等)搁入分类架；把…留在记忆中；搁置, 搁下来不管：
-pigeonholes	10	ˈpɪdʒənˌhəʊlz	n. 鸽舍出入口( pigeonhole的名词复数 ); 小房间; 文件架上的小间隔	v. 把…搁在分类架上( pigeonhole的第三人称单数 ); 把…留在记忆中; 缓办; 把…隔成小格
-pigeonholing	10	ˈpɪdʒənˌhəʊlɪŋ	v. 把…搁在分类架上( pigeonhole的现在分词 ); 把…留在记忆中; 缓办; 把…隔成小格
+pigeonholes	8	ˈpɪdʒənˌhəʊlz	n. 鸽舍出入口( pigeonhole的名词复数 ); 小房间; 文件架上的小间隔	v. 把…搁在分类架上( pigeonhole的第三人称单数 ); 把…留在记忆中; 缓办; 把…隔成小格
+pigeonholing	8	ˈpɪdʒənˌhəʊlɪŋ	v. 把…搁在分类架上( pigeonhole的现在分词 ); 把…留在记忆中; 缓办; 把…隔成小格
 pigeonry	10	'pidʒinri	n. 鸽舍
 pigeonwing	10	'pidʒinwiŋ	n. <美>舞步的一种, 鸽翼式
 pigface	10	'pi^feis	n. <澳>海滨苹果(一种番杏科观赏植物)
@@ -7520,25 +7520,25 @@ pigfish	10	'pigfiʃ	n. 石鲈
 pigfoot	10	pɪɡ'fʊt	猪？
 pigg	10	pi^	n. 猪, 猪肉, 贪婪的人	v. 生小猪, 贪婪地吃
 pigger	10	piɡ	n. = pig
-piggeries	10	ˈpiɡəriz	n. 猪舍, 肮脏的场所( piggery的名词复数 )
+piggeries	9	ˈpiɡəriz	n. 猪舍, 肮脏的场所( piggery的名词复数 )
 piggery	9	'pigәri	n. 猪舍, 猪舍似的地方, 污秽的场所, (总称)猪, 似猪的行为, 贪得无厌的习性
-piggies	10	ˈpiɡiz	n. 小猪( piggy的复数形式 )
+piggies	7	ˈpiɡiz	n. 小猪( piggy的复数形式 )	n. 小猪	a. 贪心的, 似猪的, 邋遢的
 piggin	10	'pigin	n. 汲水桶, 长柄木桶
-pigging	10	'pi^iŋ	生铁
+pigging	3	'pi^iŋ	生铁
 pigginstring	10	'pi^instriŋ	[美]绑脚绳
 piggish	9	'pigiʃ	a. 猪般的, 馋嘴的, 贪心的, 邋遢的
 piggle	10	'pi^i	n. 小猪	a. 贪心的
 piggott	7		n. (Piggott)人名；(英)皮戈特
 piggy	7	'pigi	n. 小猪	a. 贪心的, 似猪的, 邋遢的
 piggyback	7	'pi^ibæk	a. 背着的, 在背肩上的	adv. 背着, 在背肩上
-piggybacked	10	ˈpɪgi:ˌbækt	v. 背着, 肩驮( piggyback的过去式和过去分词 )
-piggybacks	10	ˈpɪgi:ˌbæks	n. 背着, 肩驮( piggyback的名词复数 )	v. 背着, 肩驮( piggyback的第三人称单数 )
+piggybacked	7	ˈpɪgi:ˌbækt	v. 背着, 肩驮( piggyback的过去式和过去分词 )
+piggybacks	7	ˈpɪgi:ˌbæks	n. 背着, 肩驮( piggyback的名词复数 )	v. 背着, 肩驮( piggyback的第三人称单数 )
 piggywiggy	10	ˊpigiwigi	n. 小猪;小孩
 pighead	10	'pɪɡhed	n. 猪头
 pigheaded	10	'pig'hedid	a. 刚愎的, 顽固的, 愚蠢的
 pigheadedness	10	'pɪg'hedɪdnɪs	n. 愚顽, 固执; 牛性; 牛脾气
 piglet	7	'pi^lit	n. 小猪, 猪仔
-piglets	10	ˈpɪglɪts	n. 小猪( piglet的复数形式 )
+piglets	7	ˈpɪglɪts	n. 小猪( piglet的复数形式 )	n. 小猪, 猪仔
 pigling	10	'pi^liŋ	n. 小猪, 猪仔
 pigment	5	'pigmәnt	n. 色素, 色质, 颜料	[化] 颜料
 pigment-based	10	ˈpɪgmənt beɪst	颜料型
@@ -7560,12 +7560,12 @@ pigskin	8	'pigskin	n. 猪皮, 猪皮革, 马鞍
 pigstick	10	'pigstik	n. (用长矛)狩猎野猪, 杀猪
 pigsticker	10	'pigstikә	n. (用长矛)猎野猪的人, 屠夫, 长刃折刀
 pigsticking	10	'pigstikiŋ	n. (用长矛)猎野猪
-pigsties	10	ˈpɪgˌstaɪz	n. 猪圈, 脏房间( pigsty的名词复数 )
+pigsties	8	ˈpɪgˌstaɪz	n. 猪圈, 脏房间( pigsty的名词复数 )
 pigsty	8	'pigstai	n. 猪舍, 肮脏地方
 pigswill	10	ˈpɪgswɪl	n. 泔水, 猪食
 pigtail	7	'pigteil	n. 猪尾, 发辫, 辫形导线	[化] 盘管
 pigtailed	9	'pigteild	a. 梳辫子的
-pigtails	10	ˈpɪgˌteɪlz	n. 女孩垂在头两侧编或不编成辫子的长发, 发辫, 辫子( pigtail的复数形式 )
+pigtails	7	ˈpɪgˌteɪlz	n. 女孩垂在头两侧编或不编成辫子的长发, 发辫, 辫子( pigtail的复数形式 )
 pigwash	10	'pigwɒʃ	n. 泔脚
 pigweed	9	'pigwi:d	n. 苋, 藜	[医] 藜
 piing	10	'kæmpi:	abbr. 产品改进（Product Improve）
@@ -7576,7 +7576,7 @@ pikelet	10	'paiklit	n. 小圆饼；小型的圆面包
 pikeman	10	'paikmәn	n. 长矛兵, 用镐的矿工, 收通行税的人
 piker	9	'paikә	n. 胆小鬼, 缩手缩脚的人, 小气鬼
 pikerism	10	'paikrizәm	小气, 吝啬
-pikes	10	paiks	n. （昔日士兵用的）矛( pike的复数形式 ); 梭鱼, 狗鱼
+pikes	5	paiks	n. （昔日士兵用的）矛( pike的复数形式 ); 梭鱼, 狗鱼
 pikestaff	10	'paikstæf	n. 长矛柄, 尖头杖
 piki	10	'piki	薄页玉米饼
 pikrococin	10	paikrәu'kɔsin	藏花醛苷
@@ -7600,7 +7600,7 @@ pilau	10	pi'laj	n. 肉饭
 pilbarite	10	'pilbә,rait	硅铀铅钍矿
 pilch	10	piltʃ	n. 尿布垫
 pilchard	8	'piltʃәd	n. 沙丁鱼
-pilchards	10	ˈpɪltʃədz	n. 沙丁鱼( pilchard的复数形式 )
+pilchards	8	ˈpɪltʃədz	n. 沙丁鱼( pilchard的复数形式 )	n. 沙丁鱼
 pilcher	9		多层毛布垫
 pile	3	pail	n. 堆, 大堆, 大厦, 建筑群, 电池, 大量, 桥桩, 软毛, 痔疮	vi. 堆起, 堆积, 积累, 挤, 猛烈攻击	vt. 堆于, 累积, 堆叠, 打桩于, 用桩支撑
 pile in	3		挤入,塞进
@@ -7620,48 +7620,48 @@ pileus	10	'pailiәs	n. 伞状帽, 菌盖	[医] 冠, 帽
 pilewort	10	'pailwә:t	白屈菜
 pilfer	8	'pilfә	v. 盗取, 小偷小摸, 剽窃
 pilferage	8	'pilfәridʒ	n. 小偷小摸, 偷窃, 赃物	[经] 偷窃险, 脏物
-pilfered	9	ˈpɪlfəd	v. 偷窃（小东西）, 小偷( pilfer的过去式和过去分词 ); 偷窃（一般指小偷小摸）
+pilfered	8	ˈpɪlfəd	v. 偷窃（小东西）, 小偷( pilfer的过去式和过去分词 ); 偷窃（一般指小偷小摸）
 pilferer	10	'pilfәrә	n. 小偷	[法] 小偷, 扒手, 窃贼
-pilfering	9		[法] 偷窃行为
-pilfers	10	ˈpɪlfəz	v. 偷窃（小东西）, 小偷( pilfer的第三人称单数 ); 偷窃（一般指小偷小摸）
+pilfering	8		[法] 偷窃行为
+pilfers	8	ˈpɪlfəz	v. 偷窃（小东西）, 小偷( pilfer的第三人称单数 ); 偷窃（一般指小偷小摸）
 pilgarlic	10	pil'gɑ:lik	n. 秃头, 受人嘲弄的人
 pilger	8	'pilɡə	n. 皮尔格（男子名）
 pilgrim	5	'pilgrim	n. 旅行者, 朝圣者, 香客	vi. 朝圣
 pilgrimage	5	'pilgrimidʒ	n. 朝圣, 漫游, 人生的一段经历	vi. 朝拜, 朝圣, 漫游
-pilgrimages	10	ˈpɪlgrəmɪdʒz	n. 朝圣者的旅程( pilgrimage的复数形式 )
+pilgrimages	5	ˈpɪlgrəmɪdʒz	n. 朝圣者的旅程( pilgrimage的复数形式 )
 pilgrimize	10	'pil^rimaiz	vi.去朝圣,漫游	vt.使成为朝圣者, 使成为漫游者
-pilgrims	10	'pɪlɡrɪmz	n. 香客, 朝圣者( pilgrim的复数形式 )
+pilgrims	5	'pɪlɡrɪmz	n. 香客, 朝圣者( pilgrim的复数形式 )
 pilidium	10	pai'lidiәm	帽状幼体
 pilifera	10	'pilifərə	有毛类动物
 piliferous	10	pai'lifәrәs	a. 有毛的
 piliform	10	'pilifɔ:m	a. 毛样的,长毛状的
 piligerous	10	pai'lidʒәrәs	a. 具毛的,被毛的
-piling	9	'pailiŋ	n. 打桩, 桩结构, 打桩工程	[机] 打椿
-pilings	7	ˈpailiŋz	n. 打桩, 打桩工程( piling的名词复数 )
+piling	3	'pailiŋ	n. 打桩, 桩结构, 打桩工程	[机] 打椿
+pilings	3	ˈpailiŋz	n. 打桩, 打桩工程( piling的名词复数 )
 pilite	10	'pilait	羽毛矿
 pilkington	5		皮尔金顿
 pill	3	pil	n. 药丸, 弹丸, 屈辱, 胡说	v. 做成药丸, 形成丸状, 服药丸, 挫败, 抢劫
 pill pad	3		吸毒窝
 pill roller	4		医生, 药剂师
 pillage	7	'pilidʒ	n. 掠夺, 抢劫, 掠夺物, 战利品	v. 掠夺, 抢劫
-pillaged	10	ˈpɪlɪdʒd	v. 抢劫, 掠夺( pillage的过去式和过去分词 )
-pillages	10	ˈpɪlɪdʒz	n. 抢劫, 掠夺( pillage的名词复数 ); 掠夺者	v. 抢劫, 掠夺( pillage的第三人称单数 )
-pillaging	9	ˈpɪlɪdʒɪŋ	v. 抢劫, 掠夺( pillage的现在分词 )
+pillaged	7	ˈpɪlɪdʒd	v. 抢劫, 掠夺( pillage的过去式和过去分词 )
+pillages	7	ˈpɪlɪdʒz	n. 抢劫, 掠夺( pillage的名词复数 ); 掠夺者	v. 抢劫, 掠夺( pillage的第三人称单数 )
+pillaging	7	ˈpɪlɪdʒɪŋ	v. 抢劫, 掠夺( pillage的现在分词 )
 pillar	4	'pilә	n. 柱子, 栋梁, 台柱, 重要的支持者	[医] 柱, 脚
 pillar box	4	ˈpilə bɔks	n. 邮筒
 pillared	9	'pilәd	a. 有柱的, 成柱状的
 pillaret	10	'pilәrit	n. 小柱
 pillaring	10	'pilәriŋ	(高炉)冷料柱
 pillbox	8	'pilbɒks	n. 碉堡, 掩体, 药丸盒, 筒形女帽
-pillboxes	10	ˈpilbɔksiz	n. 碉堡, 药丸盒( pillbox的复数形式 )
+pillboxes	8	ˈpilbɔksiz	n. 碉堡, 药丸盒( pillbox的复数形式 )
 piller	10	'pilә	[美]药剂师, 药商, 小球, 小丸, 小药丸
 pillhead	10	'pilhed	n. (安非他明等药物的)服药成瘾者
 pilling	9	'piliŋ	(印刷故障)堆墨, 堆橡皮, (织物表面)起球
 pillion	8	'piljәn	n. 妇女用马鞍, 后部座位, 摩托车后座	[医] 暂用假腿
 pilliwinks	10	'piliwiŋks	n. 古代夹指刑具
 pillock	9	'pɪlək	n. <英><俚>愚蠢无用的人
-pilloried	10	ˈpɪləri:d	v. 使受公众嘲笑( pillory的过去式和过去分词 ); 将…示众; <史>给…上颈手枷; 处…以枷刑
-pillories	10	ˈpɪləri:z	n. 颈手枷( pillory的名词复数 )	v. 使受公众嘲笑( pillory的第三人称单数 ); 将…示众; <史>给…上颈手枷; 处…以枷刑
+pilloried	7	ˈpɪləri:d	v. 使受公众嘲笑( pillory的过去式和过去分词 ); 将…示众; <史>给…上颈手枷; 处…以枷刑
+pillories	7	ˈpɪləri:z	n. 颈手枷( pillory的名词复数 )	v. 使受公众嘲笑( pillory的第三人称单数 ); 将…示众; <史>给…上颈手枷; 处…以枷刑
 pillory	7	'pilәri	n. 颈手枷, 笑柄, 示众	vt. 上颈手枷, 使惹人嘲笑, 使受众辱, 将...示众
 pillorying	10	ˈpɪləri:ɪŋ	v. 使受公众嘲笑( pillory的现在分词 ); 将…示众; <史>给…上颈手枷; 处…以枷刑
 pillow	4	'pilәu	n. 枕头, 靠垫, 枕状岩	vt. 作...的枕头, 垫, 枕于	vi. 靠在枕上
@@ -7674,12 +7674,12 @@ pillow talk	4		枕边谈话,悄悄话
 pillow-like	10	ˈpiləu laik	枕形
 pillow-shaped	10	ˈpiləu ʃeɪpt	枕状
 pillowcase	7	'pilәjkeis	n. 枕套
-pillowcases	10	ˈpɪləʊˌkeɪsiz	n. 枕套( pillowcase的复数形式 )
-pillows	10	ˈpiləuz	n. 枕头( pillow的名词复数 ); 用作枕头的东西
+pillowcases	7	ˈpɪləʊˌkeɪsiz	n. 枕套( pillowcase的复数形式 )	n. 枕套
+pillows	4	ˈpiləuz	n. 枕头( pillow的名词复数 ); 用作枕头的东西
 pillowslip	10	'pilәjslip	n. 枕套
 pillowslips	10	'pɪləʊslɪp	n. 枕套
 pillowy	9	'pilәui	a. 枕头般的, 柔软的
-pills	8		n. 丸剂；药丸（pill的复数）
+pills	3		n. 丸剂；药丸（pill的复数）	n. 药丸, 弹丸, 屈辱, 胡说	v. 做成药丸, 形成丸状, 服药丸, 挫败, 抢劫
 pillular	10	'piljjlә(r)	a. 丸药, 丸药状的
 pilocerine	10	,pailә'siәrin	毛仙影掌碱
 pilocystidium	10	,pailәsis'tidiәm	盖面囊状体
@@ -7739,24 +7739,24 @@ pimelitis	10	,pimә'laitis	脂肪组织炎
 piment	10	pi'ment	(=pyment)用“多香果”加香的葡萄酒
 pimenta	10	pi'mentә	[废]多香果辣椒
 pimento	8	pi'mentәu	n. 西班牙甘椒, 甘椒树
-pimentos	10	piˈmentəuz	n. 西班牙甘椒, 甘椒树( pimento的复数形式 )
+pimentos	8	piˈmentəuz	n. 西班牙甘椒, 甘椒树( pimento的复数形式 )
 pimiento	8	pi'mjentәu	n. 甜辣椒, 灯笼椒, 鲜红色
 pimm	9		n. 皮姆（姓氏）
 pimola	10	pi'mәulә	n. 填入辣椒的橄榄果
 pimp	6	pimp	n. 皮条客, 男妓, 恶棍, 窥探情人者, 告密者	vi. 拉皮条, 告密
-pimped	10	pimpt	v. 拉皮条( pimp的过去式和过去分词 )
+pimped	6	pimpt	v. 拉皮条( pimp的过去式和过去分词 )	n. 皮条客, 男妓, 恶棍, 窥探情人者, 告密者	vi. 拉皮条, 告密
 pimpernel	9	'pimpәnel	n. 海绿属植物, 难以捉摸的事物, 一心追求的事物
 pimpinellin	10	,pimpi'nelin	茴芹苦素
-pimping	10	'pimpiŋ	a. 很小的, 小气的, 卑微的, 病态的
+pimping	6	'pimpiŋ	a. 很小的, 小气的, 卑微的, 病态的
 pimpla	10	'pimplә	瘤姬蜂
 pimple	7	'pimpl	n. 丘疹, 小脓疱	[医] 丘疹, 小脓疱
 pimpled	9	'pimpld	a. 有丘疹的, 多脓疱的
 pimpler	10	'pɪmp(ə)l	n. 【医学】丘疹；小脓包；小突起；小高处
-pimples	10	pɪm'pəl	n. 丘疹, 粉刺, 小脓疱( pimple的复数形式 )
+pimples	7	pɪm'pəl	n. 丘疹, 粉刺, 小脓疱( pimple的复数形式 )
 pimpliness	10	'pimplinis	丘疹
 pimply	9	'pimpli	a. 有丘疹的, 多脓疱的
 pimpmobile	10	'pimpmәj,bi:l	n. (为妓女拉客用的)豪华型定制轿车
-pimps	10	pimps	n. <美俚>男妓, 皮条客( pimp的名词复数 )	v. 拉皮条( pimp的第三人称单数 )
+pimps	6	pimps	n. <美俚>男妓, 皮条客( pimp的名词复数 )	v. 拉皮条( pimp的第三人称单数 )
 pin	4	pin	n. 大头针, 针, 别针, 栓, 销子, 图钉, 插头, 管脚, 品(液量单位)	vt. 将...用针别住, 钉住, 压住, 牵制, 使不能动, 归罪于	a. 针的, 销子的, 闩的
 pin bone	4	pin bəun	臀角，坐骨结节
 pin curl	4		用发夹夹住的卷发；用发针夹住的潮湿发卷
@@ -7785,7 +7785,7 @@ pinacotheca	10	,pinәkәu'θi:kә	n. 画廊,美术馆
 pinaculum	10	pi'nækju:lәm	有棘毛瘤, 毛片
 pinacyanol	10	pinә'saiәnɔl	频哪氰醇
 pinafore	8	'pinәfɒ:	n. 围巾, 围裙, 围涎
-pinafores	10	ˈpɪnəˌfɔ:z	n. 围裙( pinafore的复数形式 ); 尤指小孩的围涎; 无袖连衣裙; 学生裙
+pinafores	8	ˈpɪnəˌfɔ:z	n. 围裙( pinafore的复数形式 ); 尤指小孩的围涎; 无袖连衣裙; 学生裙
 pinakenchyma	10	,pinәkәn'kaimә	壁砖形组织
 pinakiolite	10	pi'nækiә,lait	硼镁锰矿
 pinakryptol	10	,pinә'kriptɔl	频哪隐绿
@@ -7818,16 +7818,16 @@ pinch-hit	10	'pintʃhit	vi. 紧急时充当替代者
 pinch-runner	10	'pɪntʃr'ʌnər	n. （棒球）（关键时刻上场的）替补跑垒员
 pinchbeck	10	'pintʃbek	n. 金色铜, 冒牌货, 赝品	a. 金色铜制的, 冒牌的, 廉价的
 pinchcock	10	'pintʃkɒk	n. 弹簧夹, 节流夹
-pinched	7	'pintʃt	a. 消瘦的, 疲倦的
+pinched	5	'pintʃt	a. 消瘦的, 疲倦的
 pincher	9	'pintʃә	(条钢因耳子造成的)折叠(缺陷), (薄板的)折印(缺陷), 夹锭钳
-pinchers	10	'pintʃәz	n. 铁钳, 钳子, 鞋子	[机] 手钳
-pinches	10	pintʃiz	v. 夹痛( pinch的第三人称单数 ); 逮捕; 盗窃; 使入不敷出
+pinchers	9	'pintʃәz	n. 铁钳, 钳子, 鞋子	[机] 手钳
+pinches	5	pintʃiz	v. 夹痛( pinch的第三人称单数 ); 逮捕; 盗窃; 使入不敷出
 pinchfist	10	'pintʃfist	n. 吝啬鬼, 守财奴
-pinching	9	'pintʃiŋ	a. 吝啬的；引起痛苦的
+pinching	5	'pintʃiŋ	a. 吝啬的；引起痛苦的
 pinchpenny	10	'pintʃpeni	a. 吝啬的, 过分节俭的
 pincushion	8	'pin.kuʃәn	n. 针垫
 pincushioning	10	'pɪnkʊʃ(ə)n	n. (缝纫用)针插；针垫(插针用的垫片)；【植物】山萝卜；小萝卜属植物；绣球花
-pincushions	10	ˈpinkuʃinz	n. 针垫( pincushion的复数形式 )
+pincushions	8	ˈpinkuʃinz	n. 针垫( pincushion的复数形式 )	n. 针垫
 pinda	10	'pindә	n. <美方>花生,花生果,花生米
 pindan	10	'pindәn	[澳]半不毛之地, 这种地上的草木
 pindar	9	'pindә(r)	n. 品达（希腊抒情诗人）
@@ -7844,7 +7844,7 @@ pine nut	3	pain nʌt	n. 松仁, 松子
 pine tree	3	pain tri:	n. 松树
 pineal	8	'piniәl	a. 松球状的, 松果体的	[医] 松果体的, 松果体, 松果状的
 pineapple	5	'pain.æpl	n. 凤梨, 菠萝, 失业救济金	[医] 凤梨, 波萝
-pineapples	10	'paɪnæplz	n. 菠萝, 凤梨( pineapple的复数形式 )
+pineapples	5	'paɪnæplz	n. 菠萝, 凤梨( pineapple的复数形式 )
 pinecone	8	'painkәun	n. 松球, 松果
 pinedrops	10	'paɪn,drɒps	n. [植物]石南科植物 (Pterospora andromedea); 美国山毛榉寄生
 pineland	10	'painlænd, -lәnd	n. 松林地(带)
@@ -7862,12 +7862,12 @@ pinfold	10	'pinfәuld	n. 家畜栏, 监禁地	vt. 关入栏中, 监禁
 ping	7	piŋ	n. 砰(子弹击中时的声音), 报时的最后一声, 声脉冲	vi. 砰(铛)地发声	[计] internet网络包测程序, 连通性检测命令
 ping-pong	10	'piŋpɔŋ	n. 乒乓, 乒乓球运动, 桌球, "踢皮球", 推来推去	[电] 交替术
 pinge	9	'pindʒ	vi.<苏格兰><英方>埋怨,发牢骚
-pinged	10	pɪŋd	v. <非正>发出砰的声响( ping的过去式和过去分词 )
+pinged	9	pɪŋd	v. <非正>发出砰的声响( ping的过去式和过去分词 )
 pinger	10	'piŋә	n. 声脉冲发送器, 铃声定时器
-pinging	9	'piŋiŋ	震性
+pinging	7	'piŋiŋ	震性
 pingle	10	'piŋ^l	[英方]四周围起的小片田地
 pingo	10	'piŋgәu	n. 冰核丘
-pings	10	pɪŋz	n. <非正>砰, 乒( ping的名词复数 )	v. <非正>发出砰的声响( ping的第三人称单数 )
+pings	7	pɪŋz	n. <非正>砰, 乒( ping的名词复数 )	v. <非正>发出砰的声响( ping的第三人称单数 )
 pinguid	10	'piŋgwid	a. 油腻的, 脂肪多的, (土壤)肥沃的	[医] 脂肪的
 pinguin	10	'piŋ^win	n. 野凤梨,野菠萝(指植物或其果实)
 pinhead	7	'pinhed	n. 针头, 小东西, 微不足道的东西
@@ -7879,8 +7879,8 @@ pinholder	10	'pin,hәuldә	n. (底座有插花簪子的)簪式花插
 pinhole	8	'pinhәul	n. 针孔, 小孔, 蛀洞	[机] 针孔, 砂眼
 pinic	10	'painik	松的
 pinion	8	'pinjәn	n. 鸟翼, 翅膀, 翅前翼, 羽毛, 小齿轮	vt. 剪断翼尖, 绑住...两臂
-pinioning	10	ˈpɪnjənɪŋ	v. 抓住[捆住]（双臂）( pinion的现在分词 )
-pinions	10	ˈpɪnjənz	v. 抓住[捆住]（双臂）( pinion的第三人称单数 )
+pinioning	8	ˈpɪnjənɪŋ	v. 抓住[捆住]（双臂）( pinion的现在分词 )
+pinions	8	ˈpɪnjənz	v. 抓住[捆住]（双臂）( pinion的第三人称单数 )
 pink	3	piŋk	n. 粉红色, 石竹花, 化身, 典范, 头面人物, 极度	a. 粉红的, 石竹科的, 比较激进的, 脸色发红的, 精致的, 有点下流的	vt. 刺, 扎, 刺痛, 射伤, 使面红耳赤, 使变粉红色	vi. 变粉红色
 pink lady	3		鸡尾酒
 pink noise	3	piŋk nɔiz	粉红噪声, 红色噪声
@@ -7891,20 +7891,20 @@ pink wine	3	piŋk wain	桃红葡萄酒
 pink-collar	10	ˈpɪnkˌkɔlə	a. 粉领的, 职业妇女的
 pink-eyeing	10	'piŋkai	n. [澳大利亚英语](尤指土著居民的)节日；庆祝会，庆典
 pink-slip	10	'piŋkslip	n. [美国俚语]解雇通知书
-pinked	10	pɪŋkd	穿孔的, 击穿的
+pinked	3	pɪŋkd	穿孔的, 击穿的
 pinken	10	'piŋkn	vi.变成粉红色	vt.使成粉红色
 pinkerton	9	'piŋkәtәn	n. <美俚>私人侦探(尤指受雇于平克顿全国侦探事务所的侦探)
 pinkey	10	'piŋki	a. 带淡红色的
 pinkeye	10	'piŋkai	n. 传染性结膜炎, 红眼
 pinkeyed	10	'piŋkaid	小眼的, (兔子等)眼发粉红色的
 pinkie	7	'piŋki	n. 小手指, 尖尾渔船, 廉价红葡萄酒, 观点激进者, 石鲈	[法] 平克顿私家侦探公司的侦探, 便衣侦探
-pinkies	10	ˈpiŋkiz	n. 小（手）指( pinkie的复数形式 ); 带淡红色的( pinky的复数形式 )
+pinkies	7	ˈpiŋkiz	n. 小（手）指( pinkie的复数形式 ); 带淡红色的( pinky的复数形式 )
 pinking	9	'pɪŋkɪŋ	震性; 刺戳
 pinkish	7	'piŋkiʃ	a. 略带桃色的
 pinkly	10	'piŋkli	adv. pink的变形；略带粉红色地
 pinkness	9		n. 粉红色；化身, 典范；石竹花；头面人物 (pink的变形)
 pinko	9	'piŋkәu	n. 政治观点有点左倾的人
-pinks	10	piŋks	n. 粉红色( pink的名词复数 ); 典范; 香石竹
+pinks	3	piŋks	n. 粉红色( pink的名词复数 ); 典范; 香石竹
 pinkwash	10	'piŋkwɔʃ	n. (涂墙等用的)粉红色涂料
 pinkweed	10	'piŋk,wi:d	几种开粉红花的蓼属植物
 pinkwort	10	'piŋkwә:t	石竹科植物
@@ -7912,18 +7912,18 @@ pinky	7	'piŋki	a. 带淡红色的, 比较激进的
 pinna	9	'pinә	n. 翼, 鳍及相当的器官, 羽片, 耳廓	[医] 耳廓, 翼, 羽
 pinnace	9	'pinis	n. 舰载艇, 大舢板
 pinnacle	6	'pinәkl	n. 小尖塔, 尖峰, 高峰, 极点	vt. 造小尖塔, 置于尖顶上
-pinnacled	10	'pinәkld	a. 小尖塔般耸立的, 有小尖塔的, 在高处的
-pinnacles	10	ˈpɪnəkəlz	n. 顶峰( pinnacle的名词复数 ); 顶点; 尖顶; 小尖塔
-pinnacling	10	'pɪnək(ə)l	n. 高峰；小尖塔；尖峰；极点	vt. 造小尖塔；置于尖顶上；置于高处
+pinnacled	6	'pinәkld	a. 小尖塔般耸立的, 有小尖塔的, 在高处的
+pinnacles	6	ˈpɪnəkəlz	n. 顶峰( pinnacle的名词复数 ); 顶点; 尖顶; 小尖塔
+pinnacling	6	'pɪnək(ə)l	n. 高峰；小尖塔；尖峰；极点	vt. 造小尖塔；置于尖顶上；置于高处
 pinnae	10	pɪ'ni:	n. 羽, 翼, 鳍( pinna的名词复数 )
 pinnaglobin	10	,pinә'^lәubin	平那珠蛋白, 江瑶珠蛋白
 pinnas	10	'pɪnə	n. 羽片；耳廓；鳍及相当的器官	n. (Pinna)人名；(俄、英、德、西、意)平娜 (女名), 平纳
 pinnate	10	'pinit	a. 羽状的, 翼,鳍之类的
 pinnated	10	'pinitid	a. 羽状的, 翼,鳍之类的
 pinnatiped	10	pi'nætiped	a. (鸟)蹼足的
-pinned	9	['pind]	v. 用针别住(pin的过去分词); 刺穿; 牵制	a. 用针别住的; 被压制的
+pinned	4	['pind]	v. 用针别住(pin的过去分词); 刺穿; 牵制	a. 用针别住的; 被压制的
 pinner	9	'pinә	n. 用针操作的工人(或机器), 垂片头饰
-pinnies	10	ˈpiniz	n. 围嘴儿, 围巾( pinny的复数形式 )
+pinnies	9	ˈpiniz	n. 围嘴儿, 围巾( pinny的复数形式 )	n. 围嘴儿, 围巾
 pinniform	10	'pini,fɔ:m	羽状
 pinnigrade	10	'pinә^reid	a. & n.用鳍(或鳍状肢)行走的(动物)
 pinninerved	10	'pini,nә:vd	羽状脉的
@@ -7964,18 +7964,18 @@ pinosylvin	10	pinә'silvin	银松素, 二羟苯乙烯, 3, 5-二羟基苯乙烯
 pinot	8	pi'nәu	加州葡萄
 pinout	10	'paɪnaʊt	n. （微电路的）引出线
 pinpoint	5	'pinpɒint	n. 极小之物, 针尖, 立锥之地, 精确位置	vt. 精确地找到, 准确地轰炸, 刺穿, 准确描述, 使突出, 强调	a. 针尖的, 极微的, 精确的, 详尽的, 精确定位的
-pinpointed	10	ˈpinpɔintid	v. 准确地找出或描述( pinpoint的过去式和过去分词 ); 为…准确定位
-pinpointing	10	ˈpinpɔintɪŋ	v. 准确地找出或描述( pinpoint的现在分词 ); 为…准确定位
-pinpoints	10	ˈpinpɔints	v. 准确地找出或描述( pinpoint的第三人称单数 ); 为…准确定位
+pinpointed	5	ˈpinpɔintid	v. 准确地找出或描述( pinpoint的过去式和过去分词 ); 为…准确定位
+pinpointing	5	ˈpinpɔintɪŋ	v. 准确地找出或描述( pinpoint的现在分词 ); 为…准确定位
+pinpoints	5	ˈpinpɔints	v. 准确地找出或描述( pinpoint的第三人称单数 ); 为…准确定位
 pinprick	8	'pinprik	n. 针刺孔, 针扎, 小刺激, 小烦恼
-pinpricks	10	ˈpinpriks	n. 针刺的孔, 小孔, 小烦恼( pinprick的复数形式 )
-pins	10	pinz	n. 插脚, 针；精确的综合导航系统
+pinpricks	8	ˈpinpriks	n. 针刺的孔, 小孔, 小烦恼( pinprick的复数形式 )
+pins	4	pinz	n. 插脚, 针；精确的综合导航系统
 pinselin	10	'pinsәlin	青霉抗菌素
 pinsetter	10	'pin,setә	(=pin boy)(滚球)球童
 pinspotter	10	'pin,spɔtә	n. <美>保龄球自动服务机
 pinster	10	'pinstә	[美]玩滚球(bowling)的人
 pinstripe	7	'pinstraip	n. 细条纹, 细条纹布料
-pinstriped	9	'pinstraipt	a. 细条纹的
+pinstriped	7	'pinstraipt	a. 细条纹的
 pinstriping	10	'pinstraipiŋ	n. (作为装饰)配有细花纹(等)
 pint	3	paint	n. 品脱(干量或液量的单位)	[医] 量磅, 品脱
 pint pot	3		一品脱啤酒杯（常带柄）
@@ -7987,8 +7987,8 @@ pintle	10	'pintl	n. 枢轴, 舵栓, 牵引挂钩
 pinto	7	'pintәu	a. 黑白花斑的, 杂色的	n. 花马, 菜豆
 pintoes	10	'pin,tәuz	内翻趾
 pintoresque	10	,pintә'resk	a. <罕> 似画的, 可作绘画题材的
-pintos	10	ˈpɪntəʊz	n. 有花斑的马, 有黑白斑的马( pinto的名词复数 )
-pints	10	paints	n. 品脱( pint的复数形式 ); 一品脱啤酒
+pintos	7	ˈpɪntəʊz	n. 有花斑的马, 有黑白斑的马( pinto的名词复数 )
+pints	3	paints	n. 品脱( pint的复数形式 ); 一品脱啤酒
 pinule	10	'pɪnju:l	羽辐骨针
 pinup	10	'pinʌp	a. 钉在壁上的, 适宜钉在壁上装饰的, 迷人的	n. 钉在壁上的东西
 pinwale	10	'pinweil	n. 细棱条灯心绒
@@ -8009,11 +8009,11 @@ piomycin	10	paiә'maisin	皮欧霉素
 pion	8	'paiɔn	[化] π介子
 pioned	10	'paɪɒn	n. 【物理学】π介子
 pioneer	4	.paiә'niә	n. 先锋, 拓荒者, 创始人	vt. 提倡, 开辟, 开创, 倡导	vi. 作先驱, 开路	a. 最早的, 开拓的, 先驱的, 有开拓者特点的
-pioneering	5		a. 首创的；先驱的
-pioneers	10	ˌpaiəˈniəz	n. 拓荒者( pioneer的名词复数 ); 开发者; 先驱者; 创始者
+pioneering	4		a. 首创的；先驱的
+pioneers	4	ˌpaiəˈniəz	n. 拓荒者( pioneer的名词复数 ); 开发者; 先驱者; 创始者
 pionic	10	pai'ɔnik	a. π介子的
 pionnotes	10	'paiәnәutiz	粘分生孢子团
-pions	10	'paɪɒn	n. 介子	n. (Pion)人名；(法、俄、罗)皮翁
+pions	8	'paɪɒn	n. 介子	n. (Pion)人名；(法、俄、罗)皮翁
 piontherapy	10	'paiәn,θerәpi	π介子治疗
 piorthopnea	10	,paiɔ:θɔp'ni:ә	肥胖性端坐呼吸
 pioscope	10	'paiә,skәup	乳脂测定器
@@ -8031,7 +8031,7 @@ pipe away	3		发出开船信号
 pipe band	3	paip bænd	管夹带
 pipe bomb	3	paip bɔm	土制铁管炸弹; 爆破筒
 pipe clay	3		制陶管土, 白粘土
-pipe cleaner	4	paip ˈkli:nə	n. 烟斗通条
+pipe cleaner	3	paip ˈkli:nə	n. 烟斗通条
 pipe down	3		吹哨子通知下班, 停止说话, 安静下来, 不过于自信
 pipe drain	3		管式排水沟；排水管；管沟
 pipe drainage	4		管道排水；管式暗沟
@@ -8042,21 +8042,21 @@ pipe of peace	3	paip ɔv pi:s	长杆烟斗，和平烟斗
 pipe off	3		把...列入黑名单, 宣布...不受欢迎, 告发
 pipe organ	3	paip ˈɔ:ɡən	n. 管风琴
 pipe rack	4	paip ræk	烟斗架
-pipe smoking	4		抽烟斗
+pipe smoking	3		抽烟斗
 pipe up	3		开始吹奏, 尖声说话, 上升
 pipe-clay	10	'paipklei	vt. 用陶土涂白, 整理
 pipe-rack	10	paipræk	n. 烟斗架；管架；管排
 pipeage	10	'paipidʒ	n. 水, 煤气等用管道输送, 输送费
 pipeclay	10	'paɪpkleɪ	（造烟管或皮革用的）白黏土, <喻>（军队对服装等的）严格要求
 pipecoline	10	pai'pekә,li:n	2-甲基哌啶
-piped	8	paipt	a. 酒醉的
+piped	3	paipt	a. 酒醉的
 pipefish	9	'paipfiʃ	n. 杨枝鱼, 海龙
 pipeful	10	'paipful	n. 一烟斗
 pipelaying	10	'paip,leiiŋ	n. 铺设水管之工程, 为达到某种目的之计划
 pipeless	10	'paiplis	a. 无管的
 pipelike	10	'paiplaik	a. 管子似的,管状的
 pipeline	4	'paiplain	n. 管道, 传递途径	[化] 管路; 管线
-pipelines	10	ˈpaɪpˌlaɪnz	n. 管道( pipeline的复数形式 ); 输油管道; 在考虑（或规划、准备） 中; 在酿中
+pipelines	4	ˈpaɪpˌlaɪnz	n. 管道( pipeline的复数形式 ); 输油管道; 在考虑（或规划、准备） 中; 在酿中
 piper	5	'paipә	n. 吹笛者, 风笛手, 管乐器吹奏者, 管道安装工, 幼鸽
 piperamide	10	'pipәrәmaid	胡椒酰胺
 piperazin	10	pi'perәzin	n. 哌嗪
@@ -8074,10 +8074,10 @@ piperitone	10	pi'peritәun	[有化]薄荷酮
 piperno	10	'paɪpɜ:nəʊ	斑带粗面熔岩
 piperocaine	10	'paipәrәkein	皮珀罗卡因
 piperonaldehyde	10	pipәrә'nældihaid	胡椒醛, [俗]洋茉莉醛
-pipers	10	ˈpaipəz	n. 吹笛人, 吹风笛的人( piper的复数形式 ); 管道工
+pipers	5	ˈpaipəz	n. 吹笛人, 吹风笛的人( piper的复数形式 ); 管道工
 piperylene	10	pi'perili:n	戊间二烯
 piperylhydrazine	10	,pipәril'haidrәzi:n	哌啶胺
-pipes	10	paips	n. 管线, 管道；管子（pipe复数形式）
+pipes	3	paips	n. 管线, 管道；管子（pipe复数形式）
 pipestem	10	'paipstem	n. 烟斗柄, 细长的东西
 pipestone	10	'paipstәjn	n. 烟斗石( 指印第安人用以刻制烟斗的粉红色或粉红夹白色的泥质岩)
 pipet	10	pi'pet	n. 吸量管, 吸移管	[化] 吸移管
@@ -8085,7 +8085,7 @@ pipette	8	pi'pet	n. 吸量管, 吸移管	[化] 吸移管
 pipetter	10	pi'pet; pai-	n. 吸液管，吸量管；吸移管；球管	vt. 用吸量管将液体吸移
 pipettor	10	pai'petә	吸移管管理器
 pipework	8	ˈpaɪpwɜ:k	管道工程管（组）
-piping	6	'paipiŋ	n. 吹笛, 笛声, 管道, 尖锐声音, 衣服滚边	a. 吹笛的, 高音的, 平静的, 乐声优雅的
+piping	3	'paipiŋ	n. 吹笛, 笛声, 管道, 尖锐声音, 衣服滚边	a. 吹笛的, 高音的, 平静的, 乐声优雅的
 pipistrel	10	'pɪpɪstrəl	n. 伏翼
 pipistrelle	10	pɪpɪst'rel	n. 伏翼
 pipit	8	'pipit	n. 鹨
@@ -8094,16 +8094,16 @@ pipkin	8	'pipkin	n. 小瓦罐, 小金属锅
 pipless	10	'piplis	a. 无果仁的, 无种子的
 pipology	10	pi'pɔlәdʒi	尖头信号学
 pippa	8	'pipә	n. 皮帕(f.)
-pipped	10	'pɪpt	v. Product Improcement Program 产品改进计划( pip的过去式和过去分词 ); 果核; 种子; 短
+pipped	5	'pɪpt	v. Product Improcement Program 产品改进计划( pip的过去式和过去分词 ); 果核; 种子; 短
 pipper	10	'pipә	枪环形瞄准具的中心或准星
 pippin	8	'pipin	n. 用种子栽培的苹果, 点心苹果, (水果的)籽, 美人, 美好的事物
-pipping	10	'pɪpɪŋ	v. Product Improcement Program 产品改进计划( pip的现在分词 ); 果核; 种子; 短而尖的声
+pipping	5	'pɪpɪŋ	v. Product Improcement Program 产品改进计划( pip的现在分词 ); 果核; 种子; 短而尖的声
 pippip	10	.pip'pip	interj. 再见, 喇叭嘟嘟声
 pippy	10	'pipi	a. 多种子的
 pipradrol	10	'paiprәdrɔl	二苯基六氢吡啶甲醇
 pipsissewa	10	pip'sisәwә	n. 梅笠草	[医] [北美]梅笠草
 pipsqueak	8	'pipskwi:k	n. 矮小的人, 小人物, 无足轻重的东西
-pipsqueaks	10	'pɪpskwiːk	n. 矮小的人；小人物
+pipsqueaks	8	'pɪpskwiːk	n. 矮小的人；小人物
 piptospore	10	'piptәspɔ:	浮游担孢子
 pipul	10	'pi:pәl	n. 菩提树
 pipunculid	10	pai'pʌŋkjulid	头蝇
@@ -8112,14 +8112,14 @@ piquada	10	pi'kɑ:dә	n. (用作刑具的)电针
 piquancy	9	'pi:kәnsi	n. 辛辣, 辣味, 尖刻, 激励, 可爱
 piquant	8	'pi:kәnt	a. 辛辣的, 开胃的, 刺激的, 活泼的, 调皮的, 淘气的, 可爱的
 pique	7	pi:k	n. 赌气, 愤怒, 不快, 凹凸织物	vt. 伤害...自尊心, 激怒, 刺激, 引起兴趣, 使兴奋
-piqued	9	pi:kt	v. 伤害…的自尊心( pique的过去式和过去分词 ); 激起（好奇心）
+piqued	7	pi:kt	v. 伤害…的自尊心( pique的过去式和过去分词 ); 激起（好奇心）
 piqueer	10	piːk	n. (因被人看不起而感到)愠怒；不满；生气, 不愉快	vt. 使生气；激怒；伤害…的自尊心：；刺激；激发, 激起：
-piques	10	pi:ks	v. 伤害…的自尊心( pique的第三人称单数 ); 激起（好奇心）
+piques	7	pi:ks	v. 伤害…的自尊心( pique的第三人称单数 ); 激起（好奇心）
 piquet	10	pi'ket	n. 皮克牌戏, 哨兵, 警戒哨
-piquing	10	pi:kɪŋ	v. 伤害…的自尊心( pique的现在分词 ); 激起（好奇心）
+piquing	7	pi:kɪŋ	v. 伤害…的自尊心( pique的现在分词 ); 激起（好奇心）
 pir	9		abbr. 蛋白序列数据库（Protein Identification Resource）；聚三聚氰酸酯
 pira	10	'pɪərə	n. 水虎鱼
-piracies	10	ˈpaɪərəsi:z	n. 海上抢劫( piracy的名词复数 ); 盗版行为, 非法复制
+piracies	6	ˈpaɪərəsi:z	n. 海上抢劫( piracy的名词复数 ); 盗版行为, 非法复制
 piracy	6	'paiәrәsi	n. 海盗行为, 海上劫掠, 剽窃, 著作权侵害, 非法翻印	[法] 海盗行为, 海上掠夺, 海盗罪
 piraeus	9	pai'ri:әs,pi'rei-	n. 比雷埃夫斯（希腊东南部港市）
 piragua	10	pi'rægwә	n. 独木舟, 双桅平底船
@@ -8128,12 +8128,12 @@ piranha	8	pi'rɑ:njә	n. 水虎鱼(南美产)
 pirate	5	'paiәrәt	n. 海盗, 盗印者, 侵犯专利权者	vt. 盗印, 掠夺, 翻印	vi. 做海盗, 从事劫掠
 pirate bath	5		只清洗腋下和私处的简易擦洗
 pirate ship	5	ˈpaiərit ʃip	贼船
-pirated	8		a. 盗版的
+pirated	5		a. 盗版的
 pirateperch	10	'paiәrit,pә:tʃ	胸肛鱼, 盗鲈
-pirates	10	ˈpaiərits	n. 海盗( pirate的名词复数 ); 剽窃者; 侵犯版权者; 非法播音的人（或组织）
+pirates	5	ˈpaiərits	n. 海盗( pirate的名词复数 ); 剽窃者; 侵犯版权者; 非法播音的人（或组织）
 piratic	10	pai'rætik	a. 海盗的, 象海盗的, 非法翻印的	[法] 海盗的, 海盗行为的:剽窃的, 侵害著作权的
 piratical	9	pai'rætikәl	a. 海盗的, 象海盗的, 非法翻印的
-pirating	10	'paɪrət	v. 盗印；掠夺；翻印（pirate的ing形式）	n. 盗版；掠夺
+pirating	5	'paɪrət	v. 盗印；掠夺；翻印（pirate的ing形式）	n. 盗版；掠夺
 pirazolac	10	pirә'zәulæk	氯苯基氟苯基吡唑乙酸
 pirca	10	'pә:kә	皮尔卡(一种古石砌干墙)
 pirelli	9		n. (Pirelli)人名；(意)皮雷利	幼稚的, 孩子气的, 愚蠢的	倍耐力轮胎公司(Pielli)
@@ -8155,9 +8155,9 @@ piroplasmosis	10	pirәplæz'mәusis	焦虫病, 梨形虫病
 piroshki	10	pi'rɔ:ʃki	[复]n.(用肉、鱼、鸡、蛋和蔬菜等做馅子的) 饺子形馅饼
 pirouet	9		[人名] 皮鲁埃
 pirouette	8	.piru'et	n. 脚尖旋转, 快速旋转	vi. 以脚尖旋转, 作快速旋转
-pirouetted	10	ˌpɪru:ˈetid	v. 作皮鲁埃特旋转( pirouette的过去式和过去分词 )
-pirouettes	10	ˌpɪru:ˈets	n. （芭蕾）皮鲁埃特旋转（竖趾旋转）( pirouette的名词复数 )	v. 作皮鲁埃特旋转( pirouette的第三人称单数 )
-pirouetting	10	ˌpɪru:ˈetɪŋ	v. 作皮鲁埃特旋转( pirouette的现在分词 )
+pirouetted	9	ˌpɪru:ˈetid	v. 作皮鲁埃特旋转( pirouette的过去式和过去分词 )
+pirouettes	8	ˌpɪru:ˈets	n. （芭蕾）皮鲁埃特旋转（竖趾旋转）( pirouette的名词复数 )	v. 作皮鲁埃特旋转( pirouette的第三人称单数 )
+pirouetting	9	ˌpɪru:ˈetɪŋ	v. 作皮鲁埃特旋转( pirouette的现在分词 )
 pirozhki	10	pi'rɔʃki,,pirәʃ'ki:	[复]n.=piroshki
 pisa	7	'pi:zә	n. 比萨城
 pisang	10	pi'sɑ:ŋ	[马]香蕉
@@ -8202,10 +8202,10 @@ piss-up	10	pis ʌp	n. 痛饮, 狂饮
 pissant	9	ˈpisænt	n. 无足轻重的人（或东西）
 pissarro	9		n. 毕沙罗（姓氏）
 pissasphalt	10	pi'sæsfælt	(pl. pissasphaltum)天然软沥青
-pissed	6	pist	a. 喝醉的
+pissed	5	pist	a. 喝醉的
 pisser	9		n. 小便的人, (美)(非正式)难事, 艰苦的活儿, (美)(非正式)淘气男孩
-pisses	10	pisiz	n. 尿( piss的名词复数 )	v. 撒尿( piss的第三人称单数 ); 倾盆而下
-pissing	9	pisɪŋ	v. 撒尿( piss的现在分词 ); 倾盆而下
+pisses	5	pisiz	n. 尿( piss的名词复数 )	v. 撒尿( piss的第三人称单数 ); 倾盆而下
+pissing	5	pisɪŋ	v. 撒尿( piss的现在分词 ); 倾盆而下	vi. 小便, 下大雨, 抱怨	vt. 撒尿弄脏, 尿在...上	n. 小便
 pissodes	10	pi'sәudi:z	脂象甲
 pissoir	10	pi:'swɑ:	n. 小便处, 小便池
 pissophane	10	pi'sәufәn	铁矾
@@ -8229,9 +8229,9 @@ pistole	10	pi'stәul	n. 皮斯托尔(西班牙旧金币)
 pistolgraph	10	'pistәl^rɑ:f	快照(机)
 pistolier	10	,pistә'liә(r)	n. 使用手枪者, 手枪兵
 pistology	10	pi'stɔlәdʒi	n. 信仰学(研究信仰问题的一门神学分科)
-pistols	10	ˈpistlz	n. 手枪( pistol的复数形式 )
+pistols	4	ˈpistlz	n. 手枪( pistol的复数形式 )	n. 手枪, 信号枪	vt. 以手枪杀死(或伤害)
 piston	6	'pistәn	n. 活塞, 活塞阀键	[医] 活塞(如注射器的)
-pistons	10	ˈpistənz	n. <机>活塞( piston的复数形式 )
+pistons	6	ˈpistənz	n. <机>活塞( piston的复数形式 )	n. 活塞, 活塞阀键	[医] 活塞(如注射器的)
 pistou	10	pi:s'tu:	<法>n.[烹]蔬菜蒜泥浓汤
 pit	3	pit	n. 深坑, 矿井, 果核, 地窖, 深渊, 绝境, 陷阱	vt. 窖藏, 使凹下, 使有麻点, 去...之核, 使留疤痕, 使相斗, 使竞争	vi. 起凹点, 凹陷
 pit against	3		使竞争
@@ -8241,7 +8241,7 @@ pit house	3		＝pit dwelling
 pit pony	4	pit ˈpəuni	（从前在煤矿中运煤的）小马
 pit prop	4	pit prɔp	n. 矿柱, 支护, 岩钉; 坑木
 pit run	3	pit rʌn	未筛的
-pit saw	4	pit sɔ:	大锯, 直锯, （双人）大锯
+pit saw	3	pit sɔ:	大锯, 直锯, （双人）大锯
 pit stop	3	pit stɔp	n. pit stop 是指在赛车中, 赛车在途中紧急停留加油、维修的地方。; 停站
 pit-fall	10	'pɪtfɔːl	n. 陷阱, 圈套；缺陷；诱惑
 pit-shaft	10	'pitʃa:ft; 'pit,ʃa:ft	n. 井筒
@@ -8267,15 +8267,15 @@ pitch-and-putt	10	'pitʃən'pʌt	adj. (球场仅为9个球穴的)小型高尔夫
 pitch-and-toss	10	'pitʃәn'tɔs;-'tɔ:s	n. 掷钱游戏
 pitch-pine	10	'pɪtʃp'aɪn	n. 北美油松
 pitchblende	10	'pitʃblend	n. 沥青铀矿
-pitched	7		a. 斜的；人字形的
+pitched	3		a. 斜的；人字形的
 pitcher	3	'pitʃә	n. 有把的大罐, 瓶状体, 投手, 摊贩
 pitcher plant	3	ˈpɪtʃə plɑ:nt	n. 猪笼草, 捕虫草
 pitcherful	10	'pitʃәful	n. 一壶的量
-pitches	10	pitʃiz	n. 程度( pitch的名词复数 ); 斜度; 颠簸; 沥青	v. 投( pitch的第三人称单数 ); 用沥青涂; 排列; 把…定于特定角度
+pitches	3	pitʃiz	n. 程度( pitch的名词复数 ); 斜度; 颠簸; 沥青	v. 投( pitch的第三人称单数 ); 用沥青涂; 排列; 把…定于特定角度
 pitchfork	7	'pitʃfɔ:k	n. 干草叉, 草靶, 音叉	vt. 骤然把...塞进, 骤然把...抛入
-pitchforks	10	ˈpɪtʃˌfɔ:ks	n. 杈子, 干草叉( pitchfork的名词复数 )
+pitchforks	7	ˈpɪtʃˌfɔ:ks	n. 杈子, 干草叉( pitchfork的名词复数 )
 pitchhole	10	'pitʃ,hәul	经雕琢准备镶嵌的石头上的凹坑
-pitching	5	'pitʃiŋ	n. 护坡(石), 铺地石, 俯仰, (船的)上下颠簸
+pitching	3	'pitʃiŋ	n. 护坡(石), 铺地石, 俯仰, (船的)上下颠簸
 pitchman	8	'pitʃmәn	n. 摊贩
 pitchometer	10	pitʃ'ɔmitә	n. 螺距测量仪,螺距规,节距规
 pitchout	10	'pitʃajt	n. [棒]投手故意投的坏球,[美橄]横传
@@ -8288,10 +8288,10 @@ piteously	9	'pɪtɪəslɪ	adv. 可怜地, 凄惨地; 慈悲地
 piter	10	pɪt	n. [美国英语](桃、杏、梅子等的)果核, 核	vi. 除去…的核：
 pitfall	5	'pitfɒ:l	n. 陷阱, 诱惑, 阴谋, 易犯的错误, 意想不到的困难
 pitfalling	10	'pɪtfɔːl	n. 捕捉动物的陷阱；圈套；不明显的危险；隐藏的困难
-pitfalls	10	'pɪtfɔ:lz	n. （捕猎野兽用的）陷阱( pitfall的复数形式 ); 意想不到的困难, 易犯的错误
+pitfalls	5	'pɪtfɔ:lz	n. （捕猎野兽用的）陷阱( pitfall的复数形式 ); 意想不到的困难, 易犯的错误
 pith	7	piθ	n. 木髓, 骨髓, 要旨, 重要性, 力量, 核心, 意义, 精华	vt. 从(植物茎)中取髓, 刺毁(动物的)脑脊髓
 pithead	9	'pithed	n. 坑口, 坑口建筑
-pitheads	10	ˈpithedz	n. 坑口, 其附近建筑物( pithead的复数形式 )
+pitheads	9	ˈpithedz	n. 坑口, 其附近建筑物( pithead的复数形式 )
 pithecanthrope	10	.piθi'kænθrәup	n. 猿人
 pithecanthropine	10	,piθi'kænθrәpain	a. 猿人的,像猿人的
 pithecanthropus	10	,piθikæn'θrәjpәs,-'kænθrә-	n. 猿人, 爪哇直立猿人
@@ -8299,28 +8299,28 @@ pithecism	10	'piθә,sizәm	人类存在的猿样特征
 pithecoid	10	pi'θi:kɔid	a. 猿的, 类人猿的
 pithecology	10	,piθә'kɔlәdʒi	猿类学
 pithecomorphism	10	,piθәkә'mɔ:fizәm	似原始人
-pithed	10	pɪθt	v. 精力( pith的过去式和过去分词 ); （木）髓; （争论、思想等）核心; 橙子等外皮之下的海绵层
+pithed	7	pɪθt	v. 精力( pith的过去式和过去分词 ); （木）髓; （争论、思想等）核心; 橙子等外皮之下的海绵层
 pither	10	pɪθ	n. (植物的)木髓, 树心；髓；骨髓；(羽毛的)毛髓	vt. 从(植物茎)中取髓：；(用切断动物脊髓的方法)杀死；使瘫焕；抽出脊髓：
 pithier	10	ˈpɪθi:ə	a. 简练的, 精辟的, 简洁扼要的( pithy的比较级 )
 pithily	9	'piθili	adv. 简洁有力地
 pithiness	8	'piθinis	n. 多髓性, 简洁有力
-pithing	10	'piθiŋ	脑脊髓剌毁法
+pithing	7	'piθiŋ	脑脊髓剌毁法
 pithless	10	'piθlis	a. 没有髓的
 pithos	10	'piθɔs, 'paiθɔs	n. (古希腊用于盛酒、油或粮的)大口陶瓷坛
-piths	10	pɪθs	v. 精力( pith的第三人称单数 ); （木）髓; （争论、思想等）核心; 橙子等外皮之下的海绵层
+piths	7	pɪθs	v. 精力( pith的第三人称单数 ); （木）髓; （争论、思想等）核心; 橙子等外皮之下的海绵层
 pithy	7	'piθi	a. 有髓的, 由髓组成的, 简洁有力的
 pitiable	8	'pitiәbl	a. 引人怜悯的, 可怜而又可鄙的, 可怜的, 令人怜悯的
 pitiably	10	'pɪtɪəblɪ	adv. 可怜地, 卑劣地
-pitied	10	ˈpitid	v. 同情, 怜悯( pity的过去式和过去分词 ); 觉得…可鄙
+pitied	3	ˈpitid	v. 同情, 怜悯( pity的过去式和过去分词 ); 觉得…可鄙
 pitier	10	'pitiә	n. 同情者,怜悯者
-pities	10	ˈpitiz	n. 怜悯( pity的名词复数 ); 同情; 可惜的事; 憾事	v. 同情, 怜悯( pity的第三人称单数 ); 觉得…可鄙
+pities	3	ˈpitiz	n. 怜悯( pity的名词复数 ); 同情; 可惜的事; 憾事	v. 同情, 怜悯( pity的第三人称单数 ); 觉得…可鄙
 pitiful	6	'pitiful	a. 慈悲的, 可怜的, 令人同情的, 可鄙的
 pitifully	7		adv. 可怜地, 令人怜悯地；可恨地
 pitiless	8	'pitilis	a. 无情的, 冷酷的, 无怜悯心的
 pitilessly	9	'pɪtɪləslɪ	adv. 无情地, 冷酷地
 pitilessness	10	ˊpitilisnis	n. 无情;冷酷
 pitman	7	'pitmәn	n. 矿工, 煤矿工, 连杆	[化] 连杆
-pitmen	10	'pɪtmən	n. 矿工（尤指煤矿工人）( pitman的名词复数 )
+pitmen	7	'pɪtmən	n. 矿工（尤指煤矿工人）( pitman的名词复数 )
 pitocinase	10	,pi'tɔsineis	(后叶)催产素酶
 pitomba	10	pi'tɔmbә	路施纳氏番樱桃
 pitometer	10	pi'tɔmitә	n. 流速计
@@ -8339,12 +8339,12 @@ pitt	6	pit	n. 皮特钻石（品牌名）；皮特（姓氏, 特指英国政治�
 pitta	9	'pi:tə	n. （希腊和中东地区的）皮塔饼
 pittacol	10	'pitәkɔl	六甲氧基玫红酸
 pittance	7	'pitns	n. 少量津贴, 小额施舍, 少量
-pitted	8	'pitid	a. 有凹痕的, 有麻点的, 去核的
+pitted	3	'pitid	a. 有凹痕的, 有麻点的, 去核的
 pitter	10	'pitə	n. 去核机	n. (Pitter)人名；(英、德、意、捷)皮特
 pitter-pat	10	'pitəpæt	adv. 劈劈啪啪地; 卜卜地
 pitter-patter	10	'pitәpætә	n. 雨声, 劈劈啪啪声, 卜卜声
 pitticite	10	'piti,sait	纤水绿矾
-pitting	8	'pitiŋ	n. 锈斑, 凹痕	[化] 点状腐蚀
+pitting	3	'pitiŋ	n. 锈斑, 凹痕	[化] 点状腐蚀
 pittinite	10	'piti,nait	脂铅铀矿
 pittite	10	'pitait	n. 正厅后排的观众
 pittop	10	'pitɔp	[采矿]上车场
@@ -8353,7 +8353,7 @@ pittsburg	9		n. 匹兹堡（美国宾夕法尼亚州城市）
 pittsburgh	7	'pitsbә:g	n. 匹兹堡
 pittypat	10	ˊpitipæt	adv. 噼噼拍拍地;卜卜地
 pituicyte	10	pi'tju:isait	细胞垂体后叶
-pituitaries	10	pɪˈtu:ɪˌteri:z	n. （脑）垂体( pituitary的复数形式 )
+pituitaries	8	pɪˈtu:ɪˌteri:z	n. （脑）垂体( pituitary的复数形式 )
 pituitarism	10	pi'tju:itәrizәm	垂体机能障碍
 pituitary	8	pi'tju:itәri	n. 脑垂体, 垂体制剂	[医] [稠]粘液的, 垂体的, 垂体
 pituitous	10	pi'tju:itәs	a. <古>(稠)黏液的
@@ -8361,7 +8361,7 @@ pituitrin	10	pi'tju:itrin	n. 垂体后叶激素	[化] 垂体激素
 pituri	10	'pitʃәri	皮特里茄(产于澳大利亚)
 pity	3	'piti	n. 遗憾, 同情, 怜悯, 憾事, 可惜	vt. 同情, 怜悯	vi. 觉得可怜, 有同情心
 pity for	3		可怜…,同情…
-pitying	9	'pitiiŋ	a. 怜悯的, 同情的
+pitying	3	'pitiiŋ	a. 怜悯的, 同情的
 pityingly	9		adv. 怜惜地
 pityocampa	10	,pitiәu'kæmpә	松行列蛾
 pityriasis	10	piti'raiәsis	n. 蛇皮舞	[医] 糠疹
@@ -8375,14 +8375,14 @@ pivotal	5	'pivәtәl	a. 枢轴的, 关键的, 起中心作用的
 pivoted	10	'pivәtid	转动的, 回转的, 装在枢轴上的
 pivoting	8	'pivәtiŋ	[计] 选主元	[医] 柱样嵌体, 定桩法, 牙冠定着术
 pivotman	10	'pivәtmæn	n. [篮](篮下)策应队员
-pivots	10	ˈpɪvəts	n. 枢( pivot的名词复数 ); 最重要的人（或事物）; 中心; 核心	v. （似）在枢轴上转动( pivot的第三人称单数 ); 把…放在枢轴上; 以…为核心, 围绕（主旨）展开
+pivots	6	ˈpɪvəts	n. 枢( pivot的名词复数 ); 最重要的人（或事物）; 中心; 核心	v. （似）在枢轴上转动( pivot的第三人称单数 ); 把…放在枢轴上; 以…为核心, 围绕（主旨）展开
 pix	9	piks	[医] 焦油, 沥青
 pixdetector	10	,piksdi'tektә	视频检波器
 pixel	5	'piksәl	n. 像素	[计] 象素
 pixelate	10	ˈpɪksəleɪt	v. 使像素化; 打上马赛克
 pixelated	9	'piksəleit	n. 像素化；视频滤镜效果
 pixie	7	'piksi	n. 妖精, 喜欢恶作剧的精灵, 小鬼	a. 淘气的, 调皮捣蛋的, 恶作剧的
-pixies	10	ˈpiksiz	n. 小精灵, 小仙子( pixie的名词复数 )
+pixies	8	ˈpiksiz	n. 小精灵, 小仙子( pixie的名词复数 )
 pixilated	9	'piksәleitid	a. 精神有点失常的, 喝醉了的, 着魔似的, 淘气的, 怪癖的	[法] 精神有些失常的, 有点怪癖的
 pixillated	10	'piksileitid	a. [美国英语]；精神有些失常的；有点精神病的
 pixtone	10	'pikstәun	检[集]石机
@@ -8393,7 +8393,7 @@ pize	10	paiz	vt.<英方>打,打击
 pizen	10	'paizn	[美俚]威士忌酒, 酒
 pizza	3	'pi:tsә	n. 比萨饼
 pizza hut	4		必胜客（餐馆名）
-pizzas	10	ˈpitsəz	n. 意大利薄饼, 比萨饼( pizza的复数形式 )
+pizzas	3	ˈpitsəz	n. 意大利薄饼, 比萨饼( pizza的复数形式 )
 pizzazz	8	pi'zæz,pә-	n. 精力, 劲儿, 精神, 漂亮, 时髦派头
 pizzeria	8	pi:tsә'ri:ә	n. 匹萨饼店, 意大利肉饼店
 pizzicato	9	,pitsi'kɑ:tәu	n. 拨奏曲, 用指弹的乐曲	a. 指弹的
@@ -8415,13 +8415,13 @@ placability	10	.plækә'biliti	n. 易抚慰, 易宽恕, 温和, 宁静
 placable	10	'plækәbl	a. 易慰抚的, 易平息的, 宽大的, 温和的, 宁静的
 placage	10	'plækidʒ	n. (建筑物的)薄饰面
 placard	6	'plækɑ:d	n. 公告, 布告, 小牌, 海报	vt. 公布, 布告, 张帖, 贴海报于
-placarded	10	'plækɑːd	n. 海报, 标语牌；招贴	vt. 张贴, 悬挂；公布；张贴公告于	vi. 张贴公告
-placards	10	ˈplækˌɑ:dz	n. 招贴( placard的名词复数 ); 标语牌; 海报
+placarded	6	'plækɑːd	n. 海报, 标语牌；招贴	vt. 张贴, 悬挂；公布；张贴公告于	vi. 张贴公告
+placards	6	ˈplækˌɑ:dz	n. 招贴( placard的名词复数 ); 标语牌; 海报
 placate	6	plә'keit	vt. 抚慰, 平息, 使和解, 怀柔
-placated	10	ˈpleɪˌkeɪtid	v. 安抚, 抚慰, 使平静( placate的过去式和过去分词 )
+placated	6	ˈpleɪˌkeɪtid	v. 安抚, 抚慰, 使平静( placate的过去式和过去分词 )
 placater	10	plə'keitə,'plei-; 'plæ-	n. 讨好型（的人）
-placates	10	ˈpleɪˌkeɪts	v. 安抚, 抚慰, 使平静( placate的第三人称单数 )
-placating	9	ˈpleɪˌkeɪtɪŋ	v. 安抚, 抚慰, 使平静( placate的现在分词 )
+placates	6	ˈpleɪˌkeɪts	v. 安抚, 抚慰, 使平静( placate的第三人称单数 )
+placating	6	ˈpleɪˌkeɪtɪŋ	v. 安抚, 抚慰, 使平静( placate的现在分词 )
 placation	10	plə'keiʃən	n. 安抚
 placative	10	plə'keitəri; 'pleikə-; 'plæ-	a. placate的变形
 placatory	9	'pleikәtәri	a. 抚慰的, 平息的, 怀柔的, 调解的, 融洽的
@@ -8435,15 +8435,15 @@ place kick	2	pleis kik	n. （足球或橄榄球）定位踢
 place mat	4	pleis mæt	n. 餐具垫子
 place name	1	pleis neim	n. 地名
 place of interest	1		名胜古蹟
-place setting	2	pleis ˈsetiŋ	n. （进餐前放在进餐者面前的）餐位餐具
+place setting	1	pleis ˈsetiŋ	n. （进餐前放在进餐者面前的）餐位餐具
 place stress on	2		把重点放在...上, 在...上用力, 强调...
 place stress upon	2		把重点放在...上, 在...上用力, 强调...
 place-kicking	10	p'leɪsk'ɪkɪŋ	v. 踢定位球( place-kick的现在分词 )
 place-mat	10	p'leɪsm'æt	n. （进餐前放在进餐者面前的）餐具垫
 placeable	10	'pleisәbl	a. 可被确定位置的
 placebo	5	plә'si:bәu	n. (为死者所诵的)晚祷歌, 安慰剂, 安慰的话, 使人宽慰的事	[医] 安慰剂, 无效[对照]剂
-placebos	10	pləˈsi:bəʊz	n. （给无实际治疗需要者的）安慰剂( placebo的复数形式 ); 安慰物; 宽心话; （试验药物用的）无效对照剂
-placed	10	'pleist	v. 放置（place的过去分词形式）
+placebos	5	pləˈsi:bəʊz	n. （给无实际治疗需要者的）安慰剂( placebo的复数形式 ); 安慰物; 宽心话; （试验药物用的）无效对照剂
+placed	1	'pleist	v. 放置（place的过去分词形式）	n. 地方, 地点, 位置, 住所, 座位, 地位, 处境, 特权, 空间, 余地, 职务, 位	vt. 放置, 寄予, 认出, 评定, 任命	vi. 名次列前
 placegetter	10	'pleis,^etә(r)	n. (赛跑等中的)获名次者
 placeholder	9	'pleishәuldә	n. 占位符	[计] 占位符
 placekick	10	p'leɪskɪk	n. （足球）定位踢
@@ -8454,11 +8454,11 @@ placemat	8		n. 餐具垫
 placement	4	'pleismәnt	n. 放置, 布置, 工作安排, 编班, 定位球	[计] 放置
 placement program	4		布局方案
 placement test	4	ˈpleɪsmənt test	定职测验; 编班考试
-placements	10	ˈpleɪsmənts	n. 安置( placement的复数形式 ); 实习工作; 实习课; （对物件的）安置
+placements	4	ˈpleɪsmənts	n. 安置( placement的复数形式 ); 实习工作; 实习课; （对物件的）安置
 placename	10	pleɪsɪ'neɪm	n. 地名
 placenta	7	plә'sentә	n. 胎盘, 胎座	[化] 胎盘
 placental	8	plә'sentl	a. (有)胎盘的, (有)胎座的	n. 有胎盘哺乳动物
-placentas	10	pləˈsentəz	n. 胎盘, 胎座( placenta的名词复数 )
+placentas	7	pləˈsentəz	n. 胎盘, 胎座( placenta的名词复数 )
 placentate	10	plә'senteit	a. 胎盘的	n. 有胎盘哺乳动物
 placentation	10	plæsen'teiʃәn	[解、动]胎盘形成
 placentiform	10	plә'sentifɔ:m	a. 胎盘形的
@@ -8470,7 +8470,7 @@ placentoma	10	,plæsәn'tәumә	胎盘瘤
 placentome	10	'plæsәntәum	胎盘及其附属物
 placentotoxin	10	plә,sentә'tɔksin	胎盘毒素
 placer	8	'pleisә	n. 砂矿, 砂矿开采地, 放置者, 得名次者
-places	8		n. 地点；位置；[数]位数（place的复数）
+places	1		n. 地点；位置；[数]位数（place的复数）	n. 地方, 地点, 位置, 住所, 座位, 地位, 处境, 特权, 空间, 余地, 职务, 位	vt. 放置, 寄予, 认出, 评定, 任命	vi. 名次列前
 placeseeker	10	'pleissi:kә	n. 追求官位者, 当官迷, 禄蠹
 placet	10	'pleiset	n. 赞成, 赞成票	[法] 赞成, 许可, 认为
 placid	6	'plæsid	a. 平静的, 温和的, 沉着的, 平稳的
@@ -8478,8 +8478,8 @@ placidity	9	plә'siditi	n. 平稳, 平静, 温和
 placidly	8	'plæsɪdlɪ	adv. 平稳地, 平静地
 placidness	10	'plæsidnis	n. 平静
 placido	9	'plæsidəu	n. 普拉西多（男子名）	a. 平静的
-placing	5	'pleisiŋ	n. 出盘, 出售	[化] 铺设
-placings	7	p'leɪsɪŋz	n. （竞赛中的）排名, 名次
+placing	1	'pleisiŋ	n. 出盘, 出售	[化] 铺设
+placings	1	p'leɪsɪŋz	n. （竞赛中的）排名, 名次
 plack	10	plæk	[苏]从前的一种价值很小的钱币
 placket	10	'plækit	n. 叉口, 裙叉, 女裙口袋
 placoderm	10	'plækәd\\\\:m	n. [古生]盾皮鱼
@@ -8500,13 +8500,13 @@ plaggept	10	'plɑ:dʒәpt	生草始成土
 plagiaries	10	ˈpleidʒjəriz	n. 剽窃, 文抄公( plagiary的名词复数 )
 plagiarise	9	'pleidʒiәraiz	vi.vt. 剽窃, 抄袭
 plagiarism	7	'pleidʒiәrizm	n. 剽窃, 抄袭, 剽窃物	[法] 抄袭, 剽窃, 剽窃作品
-plagiarisms	10	ˈpleɪdʒəˌrɪzəmz	n. 剽窃( plagiarism的复数形式 ); 抄袭; 剽窃物; 抄袭物
+plagiarisms	7	ˈpleɪdʒəˌrɪzəmz	n. 剽窃( plagiarism的复数形式 ); 抄袭; 剽窃物; 抄袭物
 plagiarist	9	'pleidʒiәrist	n. 剽窃者, 抄袭者	[法] 剽窃者, 抄袭者
-plagiarists	10	'pleidʒiərist	n. 剽窃者, 抄袭者；文抄公
+plagiarists	9	'pleidʒiərist	n. 剽窃者, 抄袭者；文抄公
 plagiarize	8	'pleidʒiәraiz	v. 剽窃, 抄袭
-plagiarized	10	ˈpleɪdʒəˌraɪzd	v. 剽窃, 抄袭( plagiarize的过去式和过去分词 )
-plagiarizes	10	ˈpleɪdʒəˌraɪziz	v. 剽窃, 抄袭( plagiarize的第三人称单数 )
-plagiarizing	10	ˈpleɪdʒəˌraɪzɪŋ	v. 剽窃, 抄袭( plagiarize的现在分词 )
+plagiarized	8	ˈpleɪdʒəˌraɪzd	v. 剽窃, 抄袭( plagiarize的过去式和过去分词 )
+plagiarizes	8	ˈpleɪdʒəˌraɪziz	v. 剽窃, 抄袭( plagiarize的第三人称单数 )
+plagiarizing	8	ˈpleɪdʒəˌraɪzɪŋ	v. 剽窃, 抄袭( plagiarize的现在分词 )
 plagiary	10	'pleidʒiәri	n. 剽窃	[法] 抄袭者, 剽窃者, 抄袭
 plagiocitrite	10	,pleidʒiәu'sitrait	斜橙黄石
 plagioclase	10	'pleidʒiәkleis	n. 斜长岩	[化] 斜长石
@@ -8523,29 +8523,29 @@ plagiotrian	10	,pleidʒiәu'traiәn	(海锦)横斜三叉体
 plague	4	pleig	n. 瘟疫, 天罚, 麻烦, 灾祸	vt. 折磨, 使苦恼, 使得灾祸
 plague on it	4		该死, 愿天降祸于他
 plague spot	4	pleiɡ spɔt	n. 鼠疫斑; 瘟疫区; 堕落的症候; 罪恶根源
-plagues	10	pleiɡz	n. 瘟疫( plague的名词复数 ); 灾害, 折磨
+plagues	4	pleiɡz	n. 瘟疫( plague的名词复数 ); 灾害, 折磨
 plaguey	10	'pleɪgɪ	a. & adv. 讨厌的达到可厌程度
 plaguily	10	'pleigili	adv. 讨厌地, 令人烦恼地, 极其, 非常
-plaguing	10	pleɪg	n. 瘟疫；灾祸；麻烦；讨厌的人	vt. 折磨；使苦恼；使得灾祸
+plaguing	4	pleɪg	n. 瘟疫；灾祸；麻烦；讨厌的人	vt. 折磨；使苦恼；使得灾祸
 plaguliform	10	'plæ^julifɔ:m	点状的
 plaguy	10	'pleigi	a. 麻烦的, 讨厌的, 极端的	adv. 非常地, 极度
 plaice	7	pleis	n. 欧鲽, 拟庸鲽
 plaid	5	plæd	n. 格子花呢披风, 格子花呢, 格子图案
 plaided	10	'plædid	a. 格子花呢的, 用彩格呢做的, 有格子图案的
 plaiding	10	plæd	n. 方格花呢披衣(英国苏格兰高地人穿的民族服装)；(苏格兰)方格呢；方格布	a. 有格子花纹的
-plaids	10	plædz	n. 彩格呢( plaid的复数形式 ); 格子呢; 毛呢; 毛呢长披肩（苏格兰民族服饰的一部份）
+plaids	5	plædz	n. 彩格呢( plaid的复数形式 ); 格子呢; 毛呢; 毛呢长披肩（苏格兰民族服饰的一部份）
 plain	3	plein	n. 平原, 草原, 朴实无华的东西, 无格式	a. 简单的, 明白的, 平常的, 不好看的, 朴素的, 清晰的, 普通的, 平坦的, 十足的	adv. 清楚地, 显然地	[计] 无格式
 plain chocolate	3	plein ˈtʃɔkəlit	n. （未加牛奶的）黑巧克力
 plain clothes	3	plein kləuðz	n. 便衣, 便服, 便衣警察; 便装
 plain clothes detective	3		便衣侦探
-plain dealing	4		坦诚待人, 光明磊落
+plain dealing	3		坦诚待人, 光明磊落
 plain english	3		通俗易懂的英语
 plain fact	3		显见的事实
 plain flour	3	plein ˈflauə	n. 不含酸酵粉的面粉
 plain jane	3		外表平凡的女孩子
 plain people	3		普通白姓,平民老百姓
 plain sail	3		普通帆布, 正常帆
-plain sailing	4		平安航行, 一帆风顺
+plain sailing	3		平安航行, 一帆风顺
 plain silly	3		煳涂透了
 plain stitch	4	plein stitʃ	平针线圈; 平针组织
 plain weave	4	plein wi:v	平织, 布纹纸, 平织纸; 平纹
@@ -8555,11 +8555,11 @@ plain-vanilla	10	p'leɪnvən'ɪlə	n. 普通掉期交易
 plainchant	9	ˈpleɪntʃɑ:nt	n. 单声圣歌
 plainclothes	7	'plein'klәjðz	a. 穿便衣的
 plainclothesman	9	'plein'klәuðzmәn	n. 便衣刑警, 密探
-plainer	8	'pleinә	[方]等于complainer
-plaining	10	pleɪn	a. 平的；简单的；朴素的；清晰的	n. 平原；无格式；朴实无华的东西	adv. 清楚地；平易地	n. (Plain)人名；(英)普莱恩；(法)普兰
+plainer	3	'pleinә	[方]等于complainer
+plaining	3	pleɪn	a. 平的；简单的；朴素的；清晰的	n. 平原；无格式；朴实无华的东西	adv. 清楚地；平易地	n. (Plain)人名；(英)普莱恩；(法)普兰
 plainly	4	'pleinli	adv. 清楚地, 明白地, 简单地, 朴素地, 直率地, 坦白地
 plainness	8	'pleinnis	n. 平坦, 明白, 正直	[化] 平坦度
-plains	10	pleinz	n. 平地, 平原（plain的复数）
+plains	3	pleinz	n. 平地, 平原（plain的复数）	n. 平原, 草原, 朴实无华的东西, 无格式	a. 简单的, 明白的, 平常的, 不好看的, 朴素的, 清晰的, 普通的, 平坦的, 十足的	adv. 清楚地, 显然地
 plainsman	10	'pleinzmәn	n. 平原居民
 plainsong	9	'pleinsɒŋ	n. 素歌
 plainspoken	8	'plein'spәukәn	a. 老实说的, 直言无隐的, 言辞率直的
@@ -8567,16 +8567,16 @@ plainstones	10	'pleinstәjnz	[复]n.<苏格兰>(铺路用的)石板,板石,扁�
 plaint	8	pleint	n. 悲叹, 感叹, 诉苦, 起诉, 抗议, 抱怨	[法] 控告, 起诉, 告状
 plaintful	10	'pleintfjl	a. 哀叹的, 哀诉的
 plaintiff	3	'pleintif	n. 原告, 起诉人	[经] 原告, 原起诉人
-plaintiffs	10	ˈpleɪntɪfs	n. <律>原告( plaintiff的复数形式 )
+plaintiffs	3	ˈpleɪntɪfs	n. <律>原告( plaintiff的复数形式 )
 plaintive	7	'pleintiv	a. 悲哀的, 哀伤的, 伤心的, 表示痛苦的
 plaintively	8	'pleɪntɪvlɪ	adv. 悲哀地, 哀怨地
-plaints	10	pleints	n. <诗>悲叹( plaint的复数形式 ); 感叹; 抱怨; 诉苦
+plaints	8	pleints	n. <诗>悲叹( plaint的复数形式 ); 感叹; 抱怨; 诉苦
 plaister	10	'pleistә	n. & vt.<废>=plaster
 plait	7	pleit	n. 褶, 辫子, 麦秆条带	vt. 打褶, 编织, 把...编成辫
-plaited	9	'pleɪtɪd	v. 把…编成辫绳( plait的过去式和过去分词 )
+plaited	7	'pleɪtɪd	v. 把…编成辫绳( plait的过去式和过去分词 )
 plaiter	10	p'lætər	折叠机, 折布机, 码布机
-plaiting	10	plætɪŋ	v. 把…编成辫绳( plait的现在分词 ); 添纱; 折布
-plaits	10	pleɪts	n. 发辫, 辫子( plait的名词复数 )	v. 把…编成辫绳( plait的第三人称单数 )
+plaiting	7	plætɪŋ	v. 把…编成辫绳( plait的现在分词 ); 添纱; 折布
+plaits	7	pleɪts	n. 发辫, 辫子( plait的名词复数 )	v. 把…编成辫绳( plait的第三人称单数 )
 plakalbumin	10	,plækәl'bju:min	片清蛋白
 plakins	10	'pleikinz	血小板溶素
 plan	1	plæn	n. 计划, 方案, 策略, 方法, 进度表, 程序表, 平面图, 设计图, 轮廓, 示意图	vt. 计划, 设计, 意欲	vi. 订计划
@@ -8617,7 +8617,7 @@ plane table	2	plein ˈteibl	平板仪; 平板绘图器; 大平板; 当作淘汰�
 plane the way	2		把路弄平
 plane ticket	2	plein ˈtikit	n. 飞机票
 plane-polarized	10	'plein'pəuləraizd	a. [光学]平面偏振的；线偏振的
-planed	10	pleind	v. 刨平；乘飞机旅行(plane的过去分词)
+planed	2	pleind	v. 刨平；乘飞机旅行(plane的过去分词)	n. 平面, 扁平物, 机翼, 飞机, 水准, 地位	a. 平的, 平面的	vt. 将...刨平, 刨平, 掠过水面
 planeload	8	'pleinlәjd	n. 飞机负载量
 planemaker	10	'plein,meikә(r)	n. <美>飞机制造商
 planer	8	'pleinә	n. 平路机, 刨床, 刨工, 刨机	[机] 龙门刨床
@@ -8628,14 +8628,14 @@ planet x	2		未知行星；冥外行星
 planet-stricken	10	'plænit,strikәn	a. 受行星所袭的, 倒霉的, 惊慌失措的, 狼狈的
 planetabler	10	'plein,teiblә(r)	n. 平板仪作业员,使用平板仪的测量员
 planetarium	7	.plæni'tєәriәm	n. 行星仪, 天文馆, 天象图
-planetariums	10	ˌplænɪˈteəri:əmz	n. 天文馆( planetarium的复数形式 ); 天象仪
+planetariums	7	ˌplænɪˈteəri:əmz	n. 天文馆( planetarium的复数形式 ); 天象仪
 planetary	4	'plænitri	a. 行星的, 流浪的, 迁移不定的, 地球上的, 现世的
 planeted	10	'plænɪt	n. 行星(区别于恒星)；大行星(指围绕太阳旋转的九大行星之一) [亦称作 major planet]；[the P-]地球
 planetesimal	8	.plæni'tesiml	n. 星子, 小行星体
 planetoid	9	'plænitɒid	n. 小行星, 类行星的物体
 planetoidal	10	,plæni'tɔidəl	a. planetoid的变形
 planetokhod	10	plә,netә'kɔ:t	n. (苏联科学家设计用以探索行星的) 行星探索车
-planets	10	p'lænɪts	n. 行星( planet的复数形式 ); 地球（尤指环境）
+planets	2	p'lænɪts	n. 行星( planet的复数形式 ); 地球（尤指环境）
 planform	10	'plænfɒ:m	n. 平面图, 俯视图
 plangent	9	'plændʒәnt	a. 轰鸣的, 凄切的, 哀鸣的
 plangorous	10	'plæŋ^әrәs	a. 哀号的,悲哀的
@@ -8649,7 +8649,7 @@ planimeter	10	plæ'nimitә	n. 测面器, 面积仪, 求积计	[医] 面积计
 planimetric	10	plænɪ'metrɪk	平面的
 planimetrical	10	plæ'nimitə; plə-	a. planimeter（面积仪；求积仪；积分器）的变形
 planimetry	10	plæ'nimitri,plә-	n. 平面几何
-planing	9		[机] 平刨
+planing	2		[机] 平刨
 planipennia	10	'plæni,peniə	草蛉亚目
 planirostral	10	,pleini'rɔstrәl	a. 具扁喙的
 planish	10	'plæniʃ	vt. 平整, 精轧(金属等)
@@ -8660,19 +8660,19 @@ planispheric	10	,plæni'sfεərik; 'plei	a. planisphere的变形
 plank	5	plæŋk	n. 厚木板, 支架, 木板制品, 冲浪板, 救急物, 政纲条目	vt. 在...上铺板, 撂下, 立即付款
 plank down	5		把…用力放下, 猛然放下：；立即付(款), 付(现钱)：
 plank it	5		睡在木板上
-planked	9		(plank 的过去分词) n. 厚木板, 支架, 木板制品, 冲浪板, 救急物, 政纲条目	vt. 在...上铺板, 撂下, 立即付款
-planking	8	'plæŋkiŋ	n. 铺板工作, 板材, 船壳板, 地板
-planks	10	plæŋks	n. （厚）木板( plank的名词复数 ); 政纲条目, 政策要点
+planked	5		(plank 的过去分词) n. 厚木板, 支架, 木板制品, 冲浪板, 救急物, 政纲条目	vt. 在...上铺板, 撂下, 立即付款
+planking	5	'plæŋkiŋ	n. 铺板工作, 板材, 船壳板, 地板
+planks	5	plæŋks	n. （厚）木板( plank的名词复数 ); 政纲条目, 政策要点
 plankter	10	'plæŋktә	n. 浮游生物
 planktology	10	.plæŋk'tʌlәgʒi	n. 浮游生物学
 plankton	7	'plæŋktәn	n. (总称)浮游生物	[医] 浮游生物
 planktonic	8		[医] 浮游生物的
 planktotrophic	10	,plæŋktәj'trɔfik	a. 以浮游生物为食物的
 planless	10	'plænlis	a. 无计划的, 漫无目标的, 无系统的	[法] 无计划的, 未计划的
-planned	4	plænd	a. 计划了的, 预定的, 根据计划的, 有组织的	[法] 有计划的, 计划的, 有秩序的
+planned	1	plænd	a. 计划了的, 预定的, 根据计划的, 有组织的	[法] 有计划的, 计划的, 有秩序的
 planner	4	'plænә	n. 计划者, 设计者, 安排者	[机] 刨床机
-planners	8	p'lænəz	n. 规划者, 策划人( planner的名词复数 )
-planning	2		n. 计划的制订, 策划, 设计, 规划	[计] 计划, 规划
+planners	4	p'lænəz	n. 规划者, 策划人( planner的名词复数 )
+planning	1		n. 计划的制订, 策划, 设计, 规划	[计] 计划, 规划
 planning permission	3	ˈplænɪŋ pəˈmiʃən	n. <英>建筑许可
 plano	10	'pleinәj	a. （透镜）平的
 plano-concave	10	,pleinәj'kɔnkeiv,-kɔn'keiv	a. (透镜)平凹的
@@ -8715,27 +8715,27 @@ plantago	10	plæn'tei^әu	车前草属
 plantagonine	10	plæn'tei^әuni:n	车前宁
 plantain	7	'plæntin	n. 车前草, 大蕉	[医] 车前草
 plantainlily	10	'plæntin,lili	玉簪属植物
-plantains	10	ˈplæntinz	n. 车前草, 香蕉之一种( plantain的复数形式 )
+plantains	7	ˈplæntinz	n. 车前草, 香蕉之一种( plantain的复数形式 )
 plantar	10	'plæntә	a. 脚底的, 跖的	[医] 足底的, 跖的
 plantation	4	plæn'teiʃәn	n. 种植园, 大农场, 植树造林, 新开垦地	[医] 栽植(如牙或其他组织的植入、再植和移植)
 plantation owner	4	plænˈteiʃən ˈəunə	种植园主
-plantations	10	plæn'teɪʃnz	n. 种植园, 大农场( plantation的复数形式 )
+plantations	4	plæn'teɪʃnz	n. 种植园, 大农场( plantation的复数形式 )
 plante	9		n. 普兰特（法国发明家）
-planted	7		vbl. 种植
+planted	1		vbl. 种植
 plantella	10	'plæntәlә	跗中突
 planter	6	'plæntә	n. 种植者, 耕作者, 种植机, 花盆
-planters	10	ˈplæntəz	n. 种植园主( planter的复数形式 ); 大农场主; 播种机; 花盆
+planters	6	ˈplæntəz	n. 种植园主( planter的复数形式 ); 大农场主; 播种机; 花盆
 plantfood	10	plaːntfuːd	n. 植物养料
 planticle	10	p'lɑ:ntɪkl	胚
 plantigrade	10	'plæntigreid	a. 踯行的, 踯行类的	n. 踯行动物
-planting	4	'plæntiŋ	n. 种植, 栽培, 播种, 人工林, 花圃, 苗圃
-plantings	10	'plɑːntɪŋ	n. 栽培, 种植；花圃	v. 播种；移植（plant的ing形式）；安置	n. (Planting)人名；(芬、瑞典)普兰廷
+planting	1	'plæntiŋ	n. 种植, 栽培, 播种, 人工林, 花圃, 苗圃
+plantings	1	'plɑːntɪŋ	n. 栽培, 种植；花圃	v. 播种；移植（plant的ing形式）；安置	n. (Planting)人名；(芬、瑞典)普兰廷
 plantlet	9	'plɑ:ntlit	n. 小植物, 苗
 plantling	10	'plɑ:ntliŋ	幼植物, 植物苗, 籽苗
 plantmilk	10	'plɑ:ntmilk;'plænt-	n. (用植物原料合成的)植物牛奶
 plantocracy	10	plæn'tɔkrәsi	大庄主控制的政府
 plantose	10	'plæntәus	菜子白蛋白
-plants	8		n. 植物；工厂（plant的复数形式）
+plants	1		n. 植物；工厂（plant的复数形式）	n. 植物, 作物, 工厂, 树枝, 生长, 设施, 成套设备	vt. 种植, 栽培, 播种, 培养, 安置, 殖民于, 使位于	vi. 种植
 plantsman	9	'plɔ:ntsmәn;'plænts-	n. 苗圃工作者, 花卉栽培者
 plantule	10	'plæntʃu:l	胚芽
 plantvax	10	'plænt,væks	氧化萎锈灵
@@ -8744,12 +8744,12 @@ planular	10	'plænjulә	扁平的
 planum	10	'pleinәm	面, 平面
 planxty	10	'plæŋksti	n. [爱尔兰英语]；普兰克斯蒂舞曲(一种三连音竖琴曲)
 plaque	5	plɑ:k	n. 匾, 饰板, 名牌, 勋章, 胸襟饰物, 血小板
-plaques	10	p'lɑ:ks	n. （纪念性的）匾牌( plaque的复数形式 ); 纪念匾; <医>牙斑; <微生物>空斑
+plaques	5	p'lɑ:ks	n. （纪念性的）匾牌( plaque的复数形式 ); 纪念匾; <医>牙斑; <微生物>空斑
 plaquette	10	plɑ:'ket	n. 金属印模, 小匾
 plash	8	plæʃ	n. 浅池, 积水坑, 击水声, (水的)飞溅	v. (水)溅泼
-plashed	10	plæʃt	v. （水）溅泼( plash的过去式和过去分词 )
-plashes	10	plæʃiz	v. （水）溅泼( plash的第三人称单数 )
-plashing	10	plæʃɪŋ	v. （水）溅泼( plash的现在分词 )
+plashed	8	plæʃt	v. （水）溅泼( plash的过去式和过去分词 )
+plashes	8	plæʃiz	v. （水）溅泼( plash的第三人称单数 )	n. 浅池, 积水坑, 击水声, (水的)飞溅	v. (水)溅泼
+plashing	8	plæʃɪŋ	v. （水）溅泼( plash的现在分词 )	n. 浅池, 积水坑, 击水声, (水的)飞溅	v. (水)溅泼
 plasm	9	plæzm	[医] 浆, 血浆, 原生质, 原浆
 plasma	4	'plæzmә	n. 血浆, 淋巴液, 原生质, 等离子体	[化] 等离体; 等离子体
 plasma cell	4	ˈplæzmə sel	浆细胞
@@ -8818,10 +8818,10 @@ plaster on	4		在…涂抹
 plaster over	4	ˈplɑ:stə ˈəuvə	（用…）厚厚地抹或粘贴, 用灰泥填塞
 plaster saint	4		道貌岸然者；（尤指）伪圣人, 伪君子
 plasterboard	8	'plæstәbɒ:d	n. 石膏灰泥板
-plastered	8	'plæstәd	a. 醉醺醺的, 抹上灰泥的, 涂得厚厚的
+plastered	4	'plæstәd	a. 醉醺醺的, 抹上灰泥的, 涂得厚厚的
 plasterer	8	'plæstәrә	n. 泥水匠, 粉刷工
-plasterers	10	plɑ:s'tərəz	n. 泥水匠, 石膏师( plasterer的复数形式 )
-plastering	9	'plæstәriŋ	n. 涂抹灰泥, 石膏工艺, 灰泥墙面, 惨败
+plasterers	8	plɑ:s'tərəz	n. 泥水匠, 石膏师( plasterer的复数形式 )
+plastering	4	'plæstәriŋ	n. 涂抹灰泥, 石膏工艺, 灰泥墙面, 惨败
 plasterwork	8	'plɑ:stәw\\\\:k-,'plæs-	n. [建]抹灰泥工作
 plastery	10	p'lɑ:stərɪ	泥灰状的
 plastic	2	'plæstik	n. 塑料, 可塑体, 可塑性物质	a. 塑料的, 塑造的, 有可塑性的, 造型的, 易受影响的, 有创造力的
@@ -8905,7 +8905,7 @@ plate with trademark	4		商标牌
 plate-tectonic	10	'pleittek'tɔnik	a. [地质学]板块构造（论）的
 plateau	5	plæ'tәu	n. 高地, 高原, (上升后的)稳定水平	[医] 高原, 平顶, 坪
 plateaux	8	'plætəʊz	[医]n.高原, 平顶
-plated	9	'pleitid	a. 镀金的, 装甲的, 被覆镀的
+plated	2	'pleitid	a. 镀金的, 装甲的, 被覆镀的
 plateful	8	'pleitful	n. 满盘, 一盘
 plateglass	10	'pleit'^lɑ:s;-'^læs	a. [常作P-](建于20世纪后半叶的)现代英国大学的
 plateholder	10	'pleit,hәjldә(r)	n. 胶片夹
@@ -8924,7 +8924,7 @@ platform game	3		（电脑）平台游戏, 跳爬游戏
 platformate	10	'plæt,fɔ:meit	铂重整产品, 铂重整汽油
 platformer	10	'plæt,fɔ:mә	铂重整装置
 platforming	10	'plæt,fɔ:miŋ	(水翼船)凌波平航
-platforms	10	p'lætfɔ:mz	n. 台( platform的复数形式 ); 站台; （公开表达意见或在某方面发展的）机会; 纲领
+platforms	3	p'lætfɔ:mz	n. 台( platform的复数形式 ); 站台; （公开表达意见或在某方面发展的）机会; 纲领
 platformula	10	'plæt,fɔ:mjulә	[谑]演讲八股
 plath	9		普拉思（人名）
 platiculture	10	'plæti,kʌltʃә	平皿培养
@@ -8952,7 +8952,7 @@ platinous	10	'plætinәs	a. (似)铂的, 含(二价)铂的	[医] 亚铂的, 二�
 platinum	5	'plætinәm	n. 白金, 铂, 银灰色	[化] 铂Pt
 plation	10	'plætiɔn	板极控制管
 platitude	7	'plætitju:d	n. 单调, 平凡, 陈腐, 陈词滥调
-platitudes	10	p'lætɪtju:dz	n. 平常的话, 老生常谈, 陈词滥调( platitude的复数形式 ); 滥套子
+platitudes	7	p'lætɪtju:dz	n. 平常的话, 老生常谈, 陈词滥调( platitude的复数形式 ); 滥套子
 platitudinal	10	,plæti'tju:dinәl	a. 平凡的, 陈腐的
 platitudinarian	10	,plætitjudi'neәriәn	n. 说陈词滥调的人	a. 平凡的, 陈腐的
 platitudinize	10	.plæti'tju:dinaiz	vi. 用陈词滥调
@@ -8970,11 +8970,11 @@ platonized	10	'pleitənaiz	v. 依从柏拉图哲学解释；信奉柏拉图哲�
 platonizing	10	'pleitənaiz	v. 依从柏拉图哲学解释；信奉柏拉图哲学
 platonychia	10	,plætә'nikiә	(=platyonychia)扁平指[趾]甲
 platoon	5	plә'tu:n	n. 排, 一组, 一群人
-platoons	10	pləˈtu:nz	n. <军>排( platoon的复数形式 )
+platoons	5	pləˈtu:nz	n. <军>排( platoon的复数形式 )	n. 排, 一组, 一群人
 platt	6		普莱特
 platte	10	plæt	n. 普拉特（美国中部河流名）
 platter	5	'plætә	n. 大浅盘, 主菜盘	[计] 底板
-platters	10	ˈplætəz	n. <美>大浅盘( platter的复数形式 ); （一般为木制的）浅盘; 不图回报地（给予）; 拱手相让
+platters	5	ˈplætəz	n. <美>大浅盘( platter的复数形式 ); （一般为木制的）浅盘; 不图回报地（给予）; 拱手相让
 platting	10	'plætiŋ	制图, 测绘
 plattnerite	10	'plætnә,rait	块黑铅矿
 platy	10	'pleiti	n. (pl. platy, platys, -ties)(中美洲)剑尾鱼属, 新月鱼	n. (岩石)裂成平坦薄片的, [地质]板状的, 扁平状的
@@ -9005,7 +9005,7 @@ platyspermic	10	,plæti'spә:mik	具翼种子的
 platyspondylia	10	,plætispɔn'diliә	椎骨体扁平症, 扁椎骨
 platz	9		n. (Platz)人名；(英、德)普拉茨
 plaudit	7	'plɒ:dit	n. 拍手喝彩, 称赞, 赞美
-plaudits	10	ˈplɔ:dɪts	n. 鼓掌( plaudit的复数形式 ); 喝彩; 称赞; 赞扬
+plaudits	7	ˈplɔ:dɪts	n. 鼓掌( plaudit的复数形式 ); 喝彩; 称赞; 赞扬
 plausibility	7	.plɒ:zi'biliti	n. 似有道理, 貌似可信	[法] 花言巧语, 似乎有理
 plausible	4	'plɒ:zibl	a. 貌似真实的, 貌似合理的, 说得煞有其事的	[法] 花言巧语的, 似乎有理的
 plausibly	7	ˌplɔ:zəblɪ	adv. 似真地
@@ -9094,23 +9094,23 @@ playa	8	'plaiә	n. 干盐湖, 河滩, 海边休养地
 playability	9		n. playable（可游戏的, 宜玩的）的变形
 playable	8	'pleiәbl	a. 可玩的, 可演奏的, 宜玩的, 宜演奏的
 playact	9	'pleiækt	vi. 出场演戏, 装扮, 装腔作势	vt. 演出, 表演
-playacted	10	ˈpleɪˌæktid	v. 做作, 演戏, 假装( playact的过去式和过去分词 )
-playacting	10	'pleɪˌæktɪŋ	v. 做作, 演戏, 假装( playact的现在分词 )
+playacted	9	ˈpleɪˌæktid	v. 做作, 演戏, 假装( playact的过去式和过去分词 )
+playacting	9	'pleɪˌæktɪŋ	v. 做作, 演戏, 假装( playact的现在分词 )
 playactor	10	'plei,æktә(r)	n. 演员
-playacts	10	ˈpleɪˌækts	v. 做作, 演戏, 假装( playact的第三人称单数 )
+playacts	9	ˈpleɪˌækts	v. 做作, 演戏, 假装( playact的第三人称单数 )
 playback	7	'pleibæk	n. (录音)重放, (录音)重放装置	[计] 重现
 playbill	8	'pleibil	n. 戏单, 演出海报, 节目单
 playbook	7		n. 剧本, 剧本集
 playbox	10	'pleibɔks	n. 玩具箱, 私人用品箱
 playboy	7	'pleibɒi	n. 花花公子, 乖巧的人
-playboys	10	ˈpleɪˌbɔɪz	n. 花花公子, 纨绔子弟( playboy的复数形式 )
+playboys	7	ˈpleɪˌbɔɪz	n. 花花公子, 纨绔子弟( playboy的复数形式 )
 playbus	10	'pleibʌs	n. (儿童乘坐的)游戏公共汽车
 playclothes	10	'pleiklәjðz	[复]n.(在家或娱乐时穿的)游乐装,轻便装
 playdate	8	'pleideit	n. (影片等的)上映期
 playday	10	'pleidei	n. 休假日, 休息日, 演出日, 非正式比赛
 playdom	10	'pleidәm	n. 戏剧界
 playdown	10	'pleidaun	n. <加拿大>[体](平局后的加时)决赛
-played	7		v. 玩耍；演奏；播放；参加竞赛（play的过去分词）
+played	1		v. 玩耍；演奏；播放；参加竞赛（play的过去分词）
 played-out	10	p'leɪd'aʊt	adj. 已丧失权利的； <贬>陈旧的，过时的
 player	1	'pleiә	n. 竞赛者, 上场队员, 游戏者, 演员	[经] 交易者
 player piano	3	ˈpleɪə piˈænəu	自动钢琴
@@ -9126,13 +9126,13 @@ playgirl	10	'pleigә:l	n. 寻欢作乐的女子, 花花小姐
 playgoer	9	'pleigәuә	n. 爱看戏的人, 常看戏的人, 戏迷
 playgoing	10	'pleigәuiŋ	n. 看戏
 playground	4	'pleigraund	n. 运动场, 操场, 度假胜地, 活动场所
-playgrounds	10	p'leɪɡraʊndz	n. 操场( playground的复数形式 ); 游乐场; 娱乐场; （某些集体聚会游乐的）园地
+playgrounds	4	p'leɪɡraʊndz	n. 操场( playground的复数形式 ); 游乐场; 娱乐场; （某些集体聚会游乐的）园地
 playgroup	6		n. 托儿所
-playgroups	10	ˈpleiɡru:ps	n. （三至五岁孩子的）幼儿园( playgroup的复数形式 )
+playgroups	6	ˈpleiɡru:ps	n. （三至五岁孩子的）幼儿园( playgroup的复数形式 )
 playhouse	7	'pleihaus	n. 剧场, 儿童之家, 玩具房
-playhouses	10	ˈpleɪˌhaʊsiz	n. 剧场, 戏院( playhouse的复数形式 ); （像房子一样的）儿童游戏屋
-playing	5		n. 游戏, 玩耍, 竞技, 比赛, 扮演, 演奏, 赌博
-playing field	5		运动场, 比赛场地
+playhouses	7	ˈpleɪˌhaʊsiz	n. 剧场, 戏院( playhouse的复数形式 ); （像房子一样的）儿童游戏屋
+playing	1		n. 游戏, 玩耍, 竞技, 比赛, 扮演, 演奏, 赌博
+playing field	1		运动场, 比赛场地
 playing-card	10	p'leɪɪŋk'ɑ:d	n. 扑克牌
 playing-field	10	p'leɪɪŋf'i:ld	n. 运动场
 playingfield	10	'pleiiŋ,fi:ld	(野外)运动场, 操场, 球场
@@ -9143,31 +9143,31 @@ playlist	7	'pleilist	n. 播放列表；演出剧目表
 playmaker	8	'plei,meikә(r)	n. (篮球、 曲棍球等 ) 场上组织进攻的队员
 playmaking	9	'plei,meikiŋ	n. 控球后卫；发动机
 playmate	6	'pleimeit	n. 玩伴, 游伴
-playmates	10	ˈpleɪˌmeɪts	n. 一起玩耍的朋友, 游戏的伙伴( playmate的复数形式 )
+playmates	6	ˈpleɪˌmeɪts	n. 一起玩耍的朋友, 游戏的伙伴( playmate的复数形式 )
 playmobile	10	'plei,mәjbail,-bil	n. 玩具车
 playoff	3	'pleiɔ:f	n. 双方得分相等时的最后决赛；复赛；季后赛
 playpen	8	'pleipen	n. 游戏围栏
-playpens	10	ˈpleɪˌpenz	n. （供幼儿在内玩耍的）护栏( playpen的复数形式 )
+playpens	8	ˈpleɪˌpenz	n. （供幼儿在内玩耍的）护栏( playpen的复数形式 )
 playpit	10	'pleipit	n. <英>(供儿童玩的)游戏沙坑
 playreader	10	'plei,ri:dә(r)	n. (为出版商、演出人或剧团等阅读并评价剧本的)剧本读评人
 playroom	7	'pleiru:m	n. 游戏室, 娱乐室
-playrooms	10	ˈpleiru:mz	n. 游戏室, 娱乐室( playroom的复数形式 )
+playrooms	7	ˈpleiru:mz	n. 游戏室, 娱乐室( playroom的复数形式 )
 playschool	9	ˈpleɪsku:l	n. 幼儿游戏组
 playscript	10	'pleiskript	n. 剧本,剧本原稿
 playshoe	10	'pleiʃu:	n. 游乐鞋,轻便鞋
 playsome	10	'pleisәm	a. 爱打趣的, 多趣的, 开玩笑的, 嬉戏的
 playsuit	10	'pleisju:t	n. 运动装, 戏装, 轻便服
 plaything	7	'pleiθiŋ	n. 玩具, 被玩弄的人, 玩物
-playthings	10	ˈpleɪˌθɪŋz	n. 玩物, 供消遣的东西( plaything的复数形式 ); <正>玩具
+playthings	7	ˈpleɪˌθɪŋz	n. 玩物, 供消遣的东西( plaything的复数形式 ); <正>玩具
 playtime	8	'pleitaim	n. 游戏时间, 娱乐时间, 演出时间, 开幕时刻
 playwear	10	'pleiweә(r)	n. (空闲时穿的)游乐装,轻便服
 playwright	5	'pleirait	n. 剧作家
-playwrights	10	ˈpleɪˌraɪts	n. 剧作家( playwright的复数形式 )
+playwrights	5	ˈpleɪˌraɪts	n. 剧作家( playwright的复数形式 )
 playwrite	10	'pleirait	vt.把…写成剧本
 playwriter	10	'plei,raitә(r)	n. 剧作家
 playwriting	10	'plei,raitiŋ	n. 剧本创作
 plaza	5	'plɑ:zә	n. 广场, 市场, 购物区
-plazas	10	ˈplɑ:zəz	n. （尤指西班牙语城镇的）露天广场( plaza的复数形式 ); 购物中心
+plazas	5	ˈplɑ:zəz	n. （尤指西班牙语城镇的）露天广场( plaza的复数形式 ); 购物中心
 plc	3		[计] 可编程逻辑控制器
 ple	7		abbr. 个性化学习环境（Personal Learning Environment）
 plea	4	pli:	n. 恳求, 辩解, 抗辩, 诉讼, 请愿, 托词	[法] 抗辩, 申诉案件, 答辩
@@ -9177,17 +9177,17 @@ plead	3	pli:d	vi. 辩护, 恳求	vt. 为...辩护, 提出...借口, 托称, 恳�
 plead against	3		反驳,劝人不要…
 plead for	3		为...辩护
 pleader	9	'pli:dә	n. 辩论者, 辩解者, 申诉人, 答辩人	[法] 抗辩人, 答辩人, 辩护律师
-pleading	6	'pli:diŋ	n. 辩论, 恳请, 答辩, 诉讼手续, 诉状	a. 恳求的
+pleading	3	'pli:diŋ	n. 辩论, 恳请, 答辩, 诉讼手续, 诉状	a. 恳求的
 pleadingly	8	ˈpli:dɪŋli	adv. 祈求地, 诉愿地
-pleadings	10	p'li:dɪŋz	n. <律>诉状, 答辩状
-pleads	10	pli:dz	v. 恳求, 请求( plead的第三人称单数 ); 提出…为借口[理由]; （向法庭）陈述案情; （在法庭）申辩, 认罪
-pleas	10	pli:z	n. 借口( plea的复数形式 ); （被告或被告律师的）抗辩; （法庭中的）理由; 请愿
+pleadings	3	p'li:dɪŋz	n. <律>诉状, 答辩状
+pleads	3	pli:dz	v. 恳求, 请求( plead的第三人称单数 ); 提出…为借口[理由]; （向法庭）陈述案情; （在法庭）申辩, 认罪
+pleas	4	pli:z	n. 借口( plea的复数形式 ); （被告或被告律师的）抗辩; （法庭中的）理由; 请愿
 pleasance	9	'plezns	n. 乐园, 愉快, 乐事, 快乐
 pleasant	3	'pleznt	a. 愉快的, 可爱的, 活泼的, 亲切的
-pleasanter	10	ˈplezəntə	a. 可爱的( pleasant的比较级 ); 令人愉快的; 有趣的; 晴朗的
+pleasanter	3	ˈplezəntə	a. 可爱的( pleasant的比较级 ); 令人愉快的; 有趣的; 晴朗的
 pleasantly	5		adv. 和蔼地, 亲切地；友好地；愉快地
 pleasantness	8	'plezntnəs	愉快
-pleasantries	10	ˈplezəntri:z	n. <正>客气话, 客套, 礼仪( pleasantry的名词复数 )
+pleasantries	7	ˈplezəntri:z	n. <正>客气话, 客套, 礼仪( pleasantry的名词复数 )
 pleasantry	7	'plezәntri	n. 幽默, 开玩笑
 pleasaunce	10	'plezәns	n. 快乐, 游乐园
 please	1	pli:z	adv. 请	vt. 使高兴, 合...的心意, 取悦	vi. 使人满意, 讨好, 愿意, 敬请
@@ -9200,10 +9200,10 @@ please reply	2		请赐复, 请答覆, 请答复
 please the fate	3		要是不走倒运,要是一帆风顺
 please turn over	1		见反面, 见下页
 please yourself	1		请便,请随意
-pleased	2	pli:zd	a. 高兴的, 喜欢的, 满足的
+pleased	1	pli:zd	a. 高兴的, 喜欢的, 满足的
 pleaser	8		n. please的变形
-pleases	10	pli:ziz	v. （使…）高兴( please的第三人称单数 ); （使…）满意; 想要; 喜欢
-pleasing	5	'pli:ziŋ	a. 令人喜爱的, 愉快的, 舒适的
+pleases	1	pli:ziz	v. （使…）高兴( please的第三人称单数 ); （使…）满意; 想要; 喜欢
+pleasing	1	'pli:ziŋ	a. 令人喜爱的, 愉快的, 舒适的
 pleasingly	8	'pli:ziŋli	adv. 高兴地；喜欢地
 pleasurable	6	'pleʒәrәbl	a. 快乐的, 愉快的, 舒适的, 心情舒畅的
 pleasurably	9	ˈpleʒərəbli	adv. 愉快地; 舒适地; 快乐地; 欢愉地
@@ -9219,23 +9219,23 @@ pleasureful	10	ˈpleʒə, ˈplei-	a. pleasure（愉快, 高兴）的变形
 pleasureless	10	'pleʒәlis, 'plei-	a. 不快乐的,无乐趣的
 pleasurer	10	'pleʒə	n. 愉快, 快乐, 高兴；满足；愿望；意向	vt. 使高兴, 给…快乐, 使满意：；使获得性满足；与…性交	vi. 觉得高兴, 感到满意：；外出玩乐, 寻欢作乐：
 pleat	6	pli:t	n. 褶, 褶状物	vt. 打褶, 把...编成辫
-pleated	7	ˈpli:tɪd	a. 打褶裥的, 起褶的
+pleated	6	ˈpli:tɪd	a. 打褶裥的, 起褶的
 pleater	10	p'li:tər	打褶人, 褶裥机（尤指缝纫机上打遮褶用的机件）
 pleather	10	'pleðə(r)	n. 塑料皮革；人造革	[网络] 仿制的皮革；人造皮革；皮绳
-pleating	9	'pli:tɪŋ	打裥
-pleats	10	pli:ts	n. （衣服上的）褶( pleat的名词复数 )
+pleating	6	'pli:tɪŋ	打裥
+pleats	6	pli:ts	n. （衣服上的）褶( pleat的名词复数 )
 pleb	9	pleb	n. 平民, 庶民
 plebby	10	'plebi	a. <俚>普通的, 平庸的,粗俗的
 plebe	8	pli:b	n. (军官学校)新生, 平民
 plebeian	8	pli'bi:әn	n. 平民, 庶民, 大众, 平庸的人	a. 平民的, 一般的, 普通的, 粗俗的
 plebeianism	10	pli'bi:jәnizәm, plә-	n. 平民的特点, 带有平民特点的行为, 粗俗, 卑贱
 plebeianize	10	pli'bi:jәnaiz, plә-	vt.使平民化,使普通化,使平庸,使粗俗
-plebeians	10	plɪˈbi:ənz	n. 平民( plebeian的复数形式 ); 庶民; 平民百姓; 平庸粗俗的人
+plebeians	8	plɪˈbi:ənz	n. 平民( plebeian的复数形式 ); 庶民; 平民百姓; 平庸粗俗的人
 plebette	10	'pli:bet	(美陆军或海军军官学校的)一年级女生
 plebification	10	plebɪfɪ'keɪʃn	平民化
 plebiscitary	10	pli'bisitәri	a. 平民表决的, 公民投票的
 plebiscite	7	'plebisit, -sait	n. 公民投票, 平民表决
-plebs	10	plebz	n. 平民, 庶民, 民众	[法] 平民, 公民
+plebs	9	plebz	n. 平民, 庶民, 民众	[法] 平民, 公民
 plecopteran	10	pli'kɔptәrәn	n. & adj.[昆]襀翅目昆虫(的),石蝇(的)
 plectane	10	'plektein	(无脊椎)圆板
 plectobasidial	10	,plektәbә'sidiәl	菌丝组织上生担子的
@@ -9248,15 +9248,15 @@ plectra	10	'plektrә	plectrum 的复数
 plectridium	10	plek'tridiәm	鼓槌孢子型, 锤型(某些杆菌在孢子形成期所呈现的形式)
 plectron	10	'plektrɔn	n. (弹奏弦乐器用的) 拨子,琴拨,拨弦片
 plectrum	9	'plektrәm	n. 拨子, 琴拨, 锤骨	[医] 悬壅垂, 锤骨, 颞骨茎突
-plectrums	10	ˈplektrəmz	n. 拨子, 琴拨( plectrum的复数形式 )
-pled	10	pled	为...辩护, 以...作为答辩, 以...为借口, 以...为理由, 辩护, 申明, 抗辩, 恳求
+plectrums	9	ˈplektrəmz	n. 拨子, 琴拨( plectrum的复数形式 )
+pled	7	pled	为...辩护, 以...作为答辩, 以...为借口, 以...为理由, 辩护, 申明, 抗辩, 恳求
 pledge	4	pledʒ	n. 诺言, 保证, 誓言, 抵押, 信物, 保人, 祝愿	vt. 许诺, 保证, 使发誓, 抵押, 典当, 举杯祝...健康
-pledged	9	pledʒd	v. 保证, 许诺, 发誓( pledge的过去式和过去分词 ); 典当; 保证给予（或做）; 以誓言约束
+pledged	4	pledʒd	v. 保证, 许诺, 发誓( pledge的过去式和过去分词 ); 典当; 保证给予（或做）; 以誓言约束
 pledgee	10	ple'dʒi:	n. 接受抵押人, 抵押权人, 接受保证者, 立誓者	[经] 接受抵押的人
 pledgeor	10	'pledʒә	n. 抵押人, 典压人, 出质人, 设定抵押权人
-pledges	10	pledʒz	n. 保证( pledge的名词复数 ); 抵押; 信物; 保人	v. 保证, 许诺, 发誓( pledge的第三人称单数 ); 典当; 保证给予（或做）; 以誓言约束
+pledges	4	pledʒz	n. 保证( pledge的名词复数 ); 抵押; 信物; 保人	v. 保证, 许诺, 发誓( pledge的第三人称单数 ); 典当; 保证给予（或做）; 以誓言约束
 pledget	10	'pledʒit	n. 脱脂棉小拭子	[医] 小拭子
-pledging	9		[法] 抵押物, 典当物
+pledging	4		[法] 抵押物, 典当物
 pledgor	10	'pledʒә	n. 接受抵押人	[经] 抵押者
 plegaphonia	10	,ple^ә'fәuniә	叩喉听诊法
 pleiad	10	'pli:әd, 'plaiәd	n. (人或物的)一批精华(尤指7个),七明星,七巨头
@@ -9278,7 +9278,7 @@ pleiosporous	10	,plaiә'spɔ:rәs	多孢子的
 pleiotomy	10	plaiә'ɔtәmi	多分枝式
 pleistocene	7	'plaistәsi:n	n. 更新世, 更新世岩
 plena	9	'pli:nә, 'ple-	plenum 的复数
-plenaries	10	ˈpli:nəri:z	n. 全体会议, 全会( plenary的复数形式 )
+plenaries	7	ˈpli:nəri:z	n. 全体会议, 全会( plenary的复数形式 )
 plenarily	10	pli:'nərəlɪ	adv. 充分地, 有全权地
 plenary	7	'plenәri	a. 充分的, 完全的, 全体出席的	[经] 正式的, 充分的, 全体出席的
 plench	10	plentʃ	n. 组合钳扳手
@@ -9454,19 +9454,19 @@ plicotomy	10	plai'kɔtɔmi	鼓膜襞切断术
 plictran	10	'pliktrәn	三环锡
 plidar	10	'plidә	多色激光雷达
 plie	10	p'laɪ	n. <法>下蹲，屈膝
-plied	10	plaɪd	v. 使用（工具）( ply的过去式和过去分词 ); 经常供应（食物、饮料）; 固定往来; 经营生意
+plied	6	plaɪd	v. 使用（工具）( ply的过去式和过去分词 ); 经常供应（食物、饮料）; 固定往来; 经营生意
 plier	8	'plaiә(r)	n. 钳子(如老虎钳,手钳,扁嘴钳等),镊子
 pliers	7	'plaiәz	n. 钳子	[医] 镊, 钳
-plies	10	plaɪz	v. 使用（工具）( ply的第三人称单数 ); 经常供应（食物、饮料）; 固定往来; 经营生意
+plies	6	plaɪz	v. 使用（工具）( ply的第三人称单数 ); 经常供应（食物、饮料）; 固定往来; 经营生意
 plifier	10	'plaifaiә	电子束半导体线性低通放大管
 plight	4	plait	n. 困境, 窘境	vt. 宣誓, 保证
-plighted	10	p'laɪtɪd	vt. 保证, 约定（plight的过去式与过去分词形式）
+plighted	4	p'laɪtɪd	vt. 保证, 约定（plight的过去式与过去分词形式）
 plighter	10	plaɪt	n. 情况；状态；(尤指)苦境；困境；险境
-plights	10	plaits	n. 境况, 困境( plight的名词复数 )
+plights	4	plaits	n. 境况, 困境( plight的名词复数 )
 plim	10	plim	v. (使)膨胀, (使)丰满
 plimsol	10	'plimsәl, -sɔl	n. <英>橡皮底帆布鞋[缘此鞋橡皮底线形似Plimsoll line]
 plimsoll	7	'plimsәl	n. 轻便橡皮底帆布鞋, 胶底运动鞋
-plimsolls	10	plɪm'səlz	n. 橡胶底帆布鞋; 橡皮底帆布鞋( plimsoll的复数形式 )
+plimsolls	7	plɪm'səlz	n. 橡胶底帆布鞋; 橡皮底帆布鞋( plimsoll的复数形式 )
 pling	10	pliŋ	乞讨
 plink	9	pliŋk	v. (使)发出叮当声	n. 叮当声
 plinol	10	'plinɔl	1, 2- 二甲基3-异丙基环戊烷的羟基衍生物
@@ -9474,7 +9474,7 @@ plint	10	plint	操练椅
 plinth	6	plinθ	n. 底座, 基脚, 柱基, 勒脚
 plinthed	10	plɪnθ	n. 底座；像座；柱础；柱脚；柱基
 plinthite	10	'plinθait	杂赤铁土
-plinths	10	plɪnθs	n. <建>（柱的）底座, 基座( plinth的复数形式 ); （花瓶、塑像等的）底座
+plinths	6	plɪnθs	n. <建>（柱的）底座, 基座( plinth的复数形式 ); （花瓶、塑像等的）底座
 pliny	9	'plini	普林尼(①姓氏 ② Pliny “the Elder”, Gaius Plinius Secundus 老普林尼, 23-79
 pliobar	10	'pliә,bɑ:	高压等值线
 pliobility	10	,plaiә'biliti	可弯性, 弯曲弹性
@@ -9494,26 +9494,26 @@ plluviilignosa	10	pluvi'li^nәusә	常雨木本群落
 plo	4		abbr. 巴勒斯坦解放组织（Palestine Liberation Organization）
 plocoid	10	'plәukɔid	融合状的
 plod	6	plɒd	n. 沉重的步伐, 辛勤工作	vi. 沉重地走, 辛勤工作, 孜孜从事	vt. 沉重缓慢地走
-plodded	10	plɔdid	v. 沉重缓慢地走（路）( plod的过去式和过去分词 ); 努力从事; 沉闷地苦干; 缓慢进行（尤指艰难枯燥的工作）
+plodded	6	plɔdid	v. 沉重缓慢地走（路）( plod的过去式和过去分词 ); 努力从事; 沉闷地苦干; 缓慢进行（尤指艰难枯燥的工作）
 plodder	9	'plɒdә	n. 沉重行走的人, 辛勤工作的人, 做事慢条斯理不开动脑筋的人
-plodders	10	ˈplɔdəz	n. 沉重行走的人, 辛勤工作的人( plodder的复数形式 )
-plodding	8	'plɒdiŋ	a. 沉重缓慢的, 单调乏味的
+plodders	9	ˈplɔdəz	n. 沉重行走的人, 辛勤工作的人( plodder的复数形式 )
+plodding	6	'plɒdiŋ	a. 沉重缓慢的, 单调乏味的
 plodge	10	plɔdʒ	<英方> vi.& n.蹚水
-plods	10	plɔdz	v. 沉重缓慢地走（路）( plod的第三人称单数 ); 努力从事; 沉闷地苦干; 缓慢进行（尤指艰难枯燥的工作）
+plods	6	plɔdz	v. 沉重缓慢地走（路）( plod的第三人称单数 ); 努力从事; 沉闷地苦干; 缓慢进行（尤指艰难枯燥的工作）
 ploimate	10	'plɔimeit	游泳轮虫
 plomatron	10	'plɔmәtrɔn	栅控汞弧管, 具有控制栅的汞弧整流器
 plombage	10	'plɔm,bɑ:ʒ	充填术
 plombierite	10	'plɔmbiә,rait	泉石华
 plonk	7	plɔŋk	n. (英)廉价酒, 扑通声, 叮当声	adv. 扑通一声地	vt. 用力地放下	[计] 扔垃圾
-plonked	10	plɔŋkt	v. <英, 非正> 随意放下( plonk的过去式和过去分词 ); 砰然扔下; 重重地坐下; 不经意地坐下
+plonked	7	plɔŋkt	v. <英, 非正> 随意放下( plonk的过去式和过去分词 ); 砰然扔下; 重重地坐下; 不经意地坐下
 plonker	8	ˈplɒŋkə(r)	n. 傻瓜, 笨蛋, <俗>鸡巴
-plonking	10	plɔŋkɪŋ	v. <英, 非正> 随意放下( plonk的现在分词 ); 砰然扔下; 重重地坐下; 不经意地坐下
+plonking	7	plɔŋkɪŋ	v. <英, 非正> 随意放下( plonk的现在分词 ); 砰然扔下; 重重地坐下; 不经意地坐下
 plonko	10	'plɔŋkәj	n. <澳俚>饮酒过度的人,酒鬼
-plonks	10	plɔŋks	n. <非正, 尤英> 廉价劣质酒( plonk的名词复数 ); 便宜酒; （重物落下碰到物体表面发出的）嘭的声响; 扑通声	v. <英, 非正> 随意放下( plonk的第三人称单数 ); 砰然扔下; 重重地坐下; 不经意地坐下
+plonks	7	plɔŋks	n. <非正, 尤英> 廉价劣质酒( plonk的名词复数 ); 便宜酒; （重物落下碰到物体表面发出的）嘭的声响; 扑通声	v. <英, 非正> 随意放下( plonk的第三人称单数 ); 砰然扔下; 重重地坐下; 不经意地坐下
 plop	6	plɒp	n. 扑通声, 掉下	adv. 扑通一声地	vt. 把...沉重地放下	vi. 扑通落下
-plopped	10	plɔpt	v. 扑通地坠落( plop的过去式和过去分词 )
-plopping	10	plɔpɪŋ	v. 扑通地坠落( plop的现在分词 )
-plops	10	plɔps	n. 扑通声, 啪嗒声( plop的名词复数 )	v. 扑通地坠落( plop的第三人称单数 )
+plopped	6	plɔpt	v. 扑通地坠落( plop的过去式和过去分词 )
+plopping	6	plɔpɪŋ	v. 扑通地坠落( plop的现在分词 )	n. 扑通声, 掉下	adv. 扑通一声地	vt. 把...沉重地放下
+plops	6	plɔps	n. 扑通声, 啪嗒声( plop的名词复数 )	v. 扑通地坠落( plop的第三人称单数 )
 ploration	10	plәu'reiʃәn	流泪
 plosion	10	'plәuʒәn	n. 破裂发音
 plosive	10	'plәusiv	n. 破裂音	a. 破裂的
@@ -9529,10 +9529,10 @@ plotolysin	10	plә'tәulisin	鲇鱼血毒素
 plotosid	10	plә'tәusid	鳗鲇
 plotospasmin	10	plɔtә'spæzmin	鳗鲇神经毒素
 plottage	10	'plɔtidʒ	n. (一块)地皮面积
-plotted	9		a. 标绘的
+plotted	3		a. 标绘的
 plotter	7	'plɒtә	n. 密谋者, 策划者, 绘图员, 绘图仪	[计] 绘图仪
-plotters	10	p'lɒtəz	n. 密谋策划者, 搞阴谋的人( plotter的复数形式 )
-plotting	8	'plɒtiŋ	n. 标绘, 绘图	[化] 绘图
+plotters	7	p'lɒtəz	n. 密谋策划者, 搞阴谋的人( plotter的复数形式 )
+plotting	3	'plɒtiŋ	n. 标绘, 绘图	[化] 绘图
 plotty	10	'plɔti	a. <口>情节错综复杂的
 plotz	10	plɔts	vi.<口>变得激动万分(或异常兴奋),大怒
 plough	4	plau	n. 犁, 犁过的地	vi. 用犁耕田, 开路	vt. 耕, 犁, 开路
@@ -9546,28 +9546,28 @@ plough under	4		把(草等)犁入土中作肥料, 使消失
 plough up	4		犁, 使有沟脊
 ploughback	10	'plajbæk	n. 利润再投资(额)
 ploughboy	10	'plajbɔi	n. 农家孩子
-ploughed	7		vt.& vi. 用犁耕田（plough的过去式与过去分词形式）
-ploughing	8	'plauiŋ	v. 耕作(美作：plowing)
+ploughed	4		vt.& vi. 用犁耕田（plough的过去式与过去分词形式）
+ploughing	4	'plauiŋ	v. 耕作(美作：plowing)
 ploughland	9		n. 耕地, 可耕地
 ploughman	7	'plajmәn	n. 把犁人, 庄稼汉
-ploughs	10	plauz	n. 犁( plough的名词复数 ); 耕地
+ploughs	4	plauz	n. 犁( plough的名词复数 ); 耕地
 ploughshare	9	'plajʃeә(r)	n. 犁头
 ploughstaff	10	'plajstɑ:f; -stæf	n. 小铲
 ploughwright	10	'plajrait	n. 制犁的人
 plover	7	'plʌvә	n. 珩；千鸟；珩科鸟（如凤头麦鸡）
-plovers	10	ˈplʌvəz	n. 珩, 珩科鸟（如凤头麦鸡）( plover的复数形式 )
+plovers	7	ˈplʌvəz	n. 珩, 珩科鸟（如凤头麦鸡）( plover的复数形式 )
 plow	5	plau	n. 犁	v. 犁, 耕
 plowable	10	'plauәbl	宜于开垦的, 可耕种的
 plowback	10	'plajbæk	n. <主美> = ploughback
 plowboy	10	'plajbɔi	n. <主美>牵引耕畜的男孩,耕童
 plowden	8		n. (Plowden)人名；(英)普洛登
-plowed	8	plaud	v. 耕( plow的过去式和过去分词 ); 犁耕; 费力穿过
+plowed	5	plaud	v. 耕( plow的过去式和过去分词 ); 犁耕; 费力穿过
 plowhead	10	'plajhed	n. <主美> = ploughhead
-plowing	9		n. 翻耕, 耕作
+plowing	5		n. 翻耕, 耕作
 plowland	10	'plaulænd	n. 耕地, 田地, 古代土地面积
 plowline	10	ˊplaulain	n. 耕马的执绳
 plowman	9	'plaumәn	n. 农夫
-plows	10	plauz	n. 犁( plow的名词复数 ); 犁型铲雪机	v. 耕( plow的第三人称单数 ); 犁耕; 费力穿过
+plows	5	plauz	n. 犁( plow的名词复数 ); 犁型铲雪机	v. 耕( plow的第三人称单数 ); 犁耕; 费力穿过
 plowshare	8	'plauʃєә	n. (犁)铧, 铧头
 plowshoe	10	'plajʃu:	n. <主美> = ploughshoe
 plowstaff	10	'plajstɑ:f; -stæf	n. <主美> = ploughstaff
@@ -9575,7 +9575,7 @@ plowtail	10	'plauteil	n. 犁柄
 plowwright	10	'plajrait	n. <主美> = ploughwright
 ploy	5	plɒi	n. 手段, 活动, 玩乐
 ployment	10	p'lɔɪmənt	由横队变为纵队
-ploys	10	plɔɪz	n. 策略, 手法( ploy的复数形式 )
+ploys	5	plɔɪz	n. 策略, 手法( ploy的复数形式 )	n. 手段, 活动, 玩乐
 plsd	10	'pi:'el'esd'i:	abbr. pleased 高兴的，满意的
 plt	10	'pi:'elt'i:	n. 血小板; [医][=pancreolauryl test]胰十二酯试验
 pluck	4	plʌk	n. 勇气, 猛拉, 动物内脏	vt. 摘, 猛拉, 拔, 拉, 扯, 采	vi. 拉, 拽
@@ -9585,10 +9585,10 @@ pluck down	4		拖下,拆毁
 pluck out	4		拔出,拔起
 pluck up	4		振作, 拔起
 pluck up courage	4		鼓起勇气, 奋勇
-plucked	8	plʌkt	v. 采( pluck的过去式和过去分词 ); 拔掉; 解救; 弹
+plucked	4	plʌkt	v. 采( pluck的过去式和过去分词 ); 拔掉; 解救; 弹
 plucker	10	'plʌkә	拔毛机
-plucking	9	'plʌkiŋ	n. 拔蚀, 剥痕；挖蚀
-plucks	10	plʌks	n. 勇气, 精神( pluck的名词复数 )	v. 采( pluck的第三人称单数 ); 拔掉; 解救; 弹
+plucking	4	'plʌkiŋ	n. 拔蚀, 剥痕；挖蚀
+plucks	4	plʌks	n. 勇气, 精神( pluck的名词复数 )	v. 采( pluck的第三人称单数 ); 拔掉; 解救; 弹
 plucky	7	'plʌki	a. 有勇气的, 有胆量的, 大胆的
 plug	4	plʌg	n. 塞子, 栓, 插头	vt. 插入, 塞住, 接插头	vi. 被塞住
 plug along	4		埋头苦干,孜孜不倦地工作
@@ -9600,7 +9600,7 @@ plug up	4		堵住
 plug-and-play	10	plʌɡ ænd pleɪ	a. 即插即用的
 plug-flow	10	p'lʌɡfl'əʊ	n. 活塞流
 plug-ugly	10	'plʌ^,ʌ^li	n. 城市的流氓, 歹徒
-plugged	9	'plʌɡd	a. 塞紧的；堵塞的
+plugged	4	'plʌɡd	a. 塞紧的；堵塞的
 plugger	9	'plʌgә	n. 填塞物, 苦干的人, 宣传员	[医] 充填器
 plughole	8	ˈplʌghəʊl	n. 插孔, （压载水柜）放水孔, 密封采空区的密封孔道
 plugola	10	plʌ'^әulә	(为要在广播中提到自己的产品给播音员的)贿赂, 新闻报告中的偏见
@@ -9610,7 +9610,7 @@ plum pudding	5	plʌm ˈpudiŋ	n. 葡萄干布丁
 plum tomato	5	plʌm təˈmɑ:təu	n. 李形番茄；蛋形番茄
 plum tree	5	plʌm tri:	李树
 plumage	6	'plu:midʒ	n. 鸟类羽毛
-plumaged	10	'plu:midʒd	a. 有羽毛的；[常与副词连用构成复合词]羽毛…的
+plumaged	6	'plu:midʒd	a. 有羽毛的；[常与副词连用构成复合词]羽毛…的
 plumassier	10	,plu:mә'siә(r)	n. (装饰)羽毛商, 羽毛工人
 plumb	7	plʌm	n. 铅锤, 垂直	a. 垂直的	vt. 使垂直, 探测	vi. 成垂直
 plumbaginous	10	plʌm'bæginәs	a. 石墨的, 含石墨的
@@ -9618,7 +9618,7 @@ plumbago	9	plʌm'beigәu	n. 石墨, 蓝茉莉	[医] 石墨
 plumbean	10	plʌm'bi:ən	铅, 正铅
 plumbeous	10	'plʌmbiәs	a. 铅的
 plumber	6	'plʌmә	n. 水管工人	[法] 堵漏防漏人员
-plumbers	10	ˈplʌməz	n. 管子工, 水暖工( plumber的复数形式 ); [美][口]（防止泄密的）堵漏人员
+plumbers	6	ˈplʌməz	n. 管子工, 水暖工( plumber的复数形式 ); [美][口]（防止泄密的）堵漏人员
 plumbery	10	'plʌmәri	n. 管子工场	[化] 管工车间
 plumbic	10	'plʌmbik	a. 铅的, 含四价铅的	[医] 铅的, 四价铅的
 plumbiferous	10	plʌm'bifәrәs	a. 含铅的
@@ -9627,35 +9627,35 @@ plumbingware	10	'plʌmiŋweә	厨房、浴室里的设备用品
 plumbism	10	'plʌmbizәm	n. 铅中毒	[化] 铅中毒
 plumbless	10	'plʌmlis	a. 深不可测的
 plumbous	10	'plʌmbәs	a. 亚铅的, 含二价铅的	[化] 铅的; 二价铅的
-plumbs	10	plʌmz	v. 经历( plumb的第三人称单数 ); 探究; 用铅垂线校正; 用铅锤测量
+plumbs	7	plʌmz	v. 经历( plumb的第三人称单数 ); 探究; 用铅垂线校正; 用铅锤测量
 plumbum	10	'plʌmbәm	n. 铅	[医] 铅(82号元素)
 plume	5	plu:m	n. 羽毛, 羽毛装饰, 羽状的	vt. 用羽毛装饰, 整理羽毛, 使成羽毛状
-plumed	8	ˈplu:md	a. 饰有羽毛的
+plumed	5	ˈplu:md	a. 饰有羽毛的
 plumelet	10	'plu:mlit	n. 小羽毛, 小束羽毛, 小簇羽毛
-plumes	10	plu:mz	n. 羽毛( plume的名词复数 ); 羽毛饰; 羽毛状物; 升上空中的羽状物
+plumes	5	plu:mz	n. 羽毛( plume的名词复数 ); 羽毛饰; 羽毛状物; 升上空中的羽状物
 plumicorn	10	'plu:mikɔ:n	n. (鸮等鸟类头部的)耳状羽,羽角
-pluming	7		vt. 用羽毛装饰（plume的现在分词形式）
+pluming	5		vt. 用羽毛装饰（plume的现在分词形式）	n. 羽毛, 羽毛装饰, 羽状的	vt. 用羽毛装饰, 整理羽毛, 使成羽毛状
 plumiped	10	pluː'maɪped	羽足
 plummer	7	'plʌmә	轴台, 垫块, 承载台
 plummet	5	'plʌmit	n. 测深锤, 铅坠	vi. 垂直落下
 plummeted	10	ˈplʌmɪtid	v. 垂直落下, 骤然跌落( plummet的过去式和过去分词 )
 plummeting	8	ˈplʌmɪtɪŋ	v. 垂直落下, 骤然跌落( plummet的现在分词 )
-plummets	10	ˈplʌmɪts	v. 垂直落下, 骤然跌落( plummet的第三人称单数 )
+plummets	5	ˈplʌmɪts	v. 垂直落下, 骤然跌落( plummet的第三人称单数 )
 plumming	10	plʌm	n. 【植物】李属(Prunus)植物；洋李；李；梅	a. 人所希望的；有利的；可选择的
 plummy	9	'plʌmi	a. 李子似的, 葡萄干多的, 最好的, 丰满的
 plumose	10	'plu:mәus	a. 有羽毛的, 羽毛状的
 plumosite	10	pl'ju:mɒsɪt	普通硫锑铅矿
 plumosity	10	plu:'mɔsiti	n. plumose的变形
 plump	5	plʌmp	a. 圆胖的, 丰满的, 直接下落的, 直率的	vt. 突然放下, 支持, 使丰满, 使鼓起	vi. 扑通落下, 投票赞成, 变丰满, 鼓起	adv. 沉重地, 突然地, 直截了当地
-plumped	10	plʌmpt	v. （使）圆胖( plump的过去式和过去分词 ); （使）鼓起; （使）突然沉重地落下; 有信心地选择
+plumped	5	plʌmpt	v. （使）圆胖( plump的过去式和过去分词 ); （使）鼓起; （使）突然沉重地落下; 有信心地选择
 plumpen	10	'plʌmpәn	vt.使长胖,使变得胖鼓鼓	vi.长胖, 变得胖鼓鼓
-plumper	10	'plʌmpә	n. 鼓腮物, 猛跌, 沉重的坠落	[医] 鼓颊器
+plumper	5	'plʌmpә	n. 鼓腮物, 猛跌, 沉重的坠落	[医] 鼓颊器
 plumpish	10	'plʌmpiʃ	a. 较丰满的
 plumply	10	'plʌmpli	adv. 丰满地, 直接了当地, 胖得好看地
 plumpness	9		n. 丰满
-plumps	10	plʌmps	v. （使）圆胖( plump的第三人称单数 ); （使）鼓起; （使）突然沉重地落下; 有信心地选择
+plumps	5	plʌmps	v. （使）圆胖( plump的第三人称单数 ); （使）鼓起; （使）突然沉重地落下; 有信心地选择
 plumpy	10	'plʌmpi	a. 丰满的
-plums	10	p'lʌmz	n. 李子( plum的复数形式 ); 李子树; 理想之物（尤指高薪的职位）; 紫红色
+plums	5	p'lʌmz	n. 李子( plum的复数形式 ); 李子树; 理想之物（尤指高薪的职位）; 紫红色
 plumulaceous	10	,plu:mjj'leiʃәs	a. 关于绒羽(或胚芽)的,似绒羽(或胚芽)的
 plumulate	10	'plu:mjjleit, -lit	a. 有漂亮羽毛的,羽毛华丽的
 plumule	10	'plu:mju:l	n. 胚芽, 绒羽	[医] 胚芽, 细沟(中脑水管上壁)
@@ -9664,11 +9664,11 @@ pluna	10	'plʌnә	芦鲷
 plunder	6	'plʌndә	n. 抢夺, 掠夺品, 战利品	v. 掠夺, 抢劫, 抢夺
 plunderage	10	'plʌndәridʒ	n. 抢夺, 掠夺	[法] 抢劫, 掠夺, 盗用船货
 plunderbund	10	'plʌndәbjnd	n. 剥削公众利益的集团
-plundered	9	ˈplʌndəd	v. 掠夺, 抢劫( plunder的过去式和过去分词 )
+plundered	6	ˈplʌndəd	v. 掠夺, 抢劫( plunder的过去式和过去分词 )
 plunderer	9		n. 掠夺者, 盗窃者	[法] 掠夺者, 抢劫者, 盗贼
-plundering	9	ˈplʌndərɪŋ	v. 掠夺, 抢劫( plunder的现在分词 )
+plundering	6	ˈplʌndərɪŋ	v. 掠夺, 抢劫( plunder的现在分词 )
 plunderous	10	'plʌndәrәs	a. 劫掠的,掠夺成性的
-plunders	10	ˈplʌndəz	v. 掠夺, 抢劫( plunder的第三人称单数 )
+plunders	6	ˈplʌndəz	v. 掠夺, 抢劫( plunder的第三人称单数 )
 plung	9		n. 塞子, 插头 vt.塞
 plunge	4	plʌndʒ	n. 钻进, 跳进, 跳水, 跳水池, 猛跌, 落下, 投入, 开始从事, 盲目投资	vi. 投入, 投身于, 跳进, 陷入, 下降	vt. 使投入, 使插入, 使陷入, 使遭受
 plunge bath	4		大浴缸
@@ -9676,16 +9676,16 @@ plunge down	4		从…冲下,俯冲
 plunge in	4		头朝下跳入水中；使浸入：；积极参加：
 plunge into	4		投入, 跳入
 plunge pool	4	plʌndʒ pu:l	n. 瀑布下的水潭; 跌水潭
-plunged	10	plʌndʒd	v. 颠簸( plunge的过去式和过去分词 ); 暴跌; 骤降; 突降
+plunged	4	plʌndʒd	v. 颠簸( plunge的过去式和过去分词 ); 暴跌; 骤降; 突降
 plunger	8	'plʌndʒә	n. 跳水者, 潜水者, 活塞	[电] 活柱
-plungers	10	ˈplʌndʒəz	n. 橡胶吸盘( plunger的复数形式 ); 搋子; 活塞; 柱塞
-plunges	10	plʌndʒz	n. 跳进, 投入	vt. 使投入, 使插入, 使陷入	vi. 投入, 跳进, 陷入	v. 颠簸( plunge的第三人称单数 ); 暴跌; 骤降; 突降
-plunging	8	'plʌndʒiŋ	a. 跳进的；突进往下的
+plungers	8	ˈplʌndʒəz	n. 橡胶吸盘( plunger的复数形式 ); 搋子; 活塞; 柱塞
+plunges	4	plʌndʒz	n. 跳进, 投入	vt. 使投入, 使插入, 使陷入	vi. 投入, 跳进, 陷入	v. 颠簸( plunge的第三人称单数 ); 暴跌; 骤降; 突降
+plunging	4	'plʌndʒiŋ	a. 跳进的；突进往下的
 plunjet	10	'plʌndʒet	气动量塞
 plunk	6	plʌŋk	vt. 使发扑通声, 沉重地坠落	vi. 发扑通声, 支持	n. 使劲投掷, 扑通声, 扑通落下, 一美元	adv. 发出扑通声, 恰好
-plunked	10	plʌŋkt	v. （使）（发出扑嗵声地）重重掉下( plunk的过去式和过去分词 )
-plunking	10	plʌŋkɪŋ	v. （使）（发出扑嗵声地）重重掉下( plunk的现在分词 )
-plunks	10	plʌŋks	v. （使）（发出扑嗵声地）重重掉下( plunk的第三人称单数 )
+plunked	6	plʌŋkt	v. （使）（发出扑嗵声地）重重掉下( plunk的过去式和过去分词 )
+plunking	6	plʌŋkɪŋ	v. （使）（发出扑嗵声地）重重掉下( plunk的现在分词 )
+plunks	6	plʌŋks	v. （使）（发出扑嗵声地）重重掉下( plunk的第三人称单数 )
 plunogenic	10	,plʌnә'dʒenik	产钚的
 pluperfect	9	.plu:'pә:fikt	n. 过去完成时	a. 过去完成时的
 plural	6	'pluәrәl	n. 复数	a. 复数的, 两个以上的
@@ -9693,7 +9693,7 @@ pluralise	10	'pljәrәlaiz	v. <主英> = pluralize
 pluralism	5	'pluәrәlizm	n. 多数状态, 多重性, 多元论, 兼任	[法] 多元论
 pluralist	5	'pluәrәlist	n. 兼职者, 多元论者
 pluralistic	6	.pluәrә'listik	a. 兼职的, 多元论的
-pluralities	10	pluəˈrælitiz	n. 诸多( plurality的名词复数 ); 多元化; 处于多数; （选举中的）相对多数（票）
+pluralities	6	pluəˈrælitiz	n. 诸多( plurality的名词复数 ); 多元化; 处于多数; （选举中的）相对多数（票）
 plurality	6	.pluә'rælәti	n. 复数, 较大的数, 多数状态, 兼职	[法] 大多数, 较多数, 复数
 pluralization	9	,pluərəlai'zeiʃən,-li'z-	n. 多元化(pluralize的变形)
 pluralize	10	'pluәrәlaiz	vt. 使成复数	vi. 兼职, 成复数形式
@@ -9702,7 +9702,7 @@ pluralizes	10	ˈpluərəlaiziz	v. 使成复数, 以复数形式表示( pluralize
 pluralizing	10	ˈpluərəlaizɪŋ	v. 使成复数, 以复数形式表示( pluralize的现在分词 )
 plurallin	10	'pluәrәlin	多色菌素
 plurally	10	'pljәrәli	adv. [语]作为复数,以复数形式(或意义)
-plurals	10	ˈpluərəlz	n. 复数, 复数形式( plural的复数形式 )
+plurals	6	ˈpluərəlz	n. 复数, 复数形式( plural的复数形式 )
 pluramelt	10	'pluәrә,melt	包(不锈钢)层钢板
 pluramycin	10	,plurә'maisin	多色霉素
 pluranium	10	,plu'reiniәm	设想的铂矿中新元素名
@@ -9738,9 +9738,9 @@ plurivorous	10	,plu'rivәrәs	多寄主的, 多种基物上生的
 plus	2	plʌs	prep. 加上, 加, 外加	a. 正的, 附加的	n. 正号, 加号, 附加额, 正数, 增益	[计] 正差
 plus-fours	10	p'lʌsf'ɔ:z	n. （过去狩猎或打高尔夫球时穿的）宽大运动裤, 灯笼裤
 plus-minus	10	plʌs ˈmainəs	正负, 加减
-pluses	10	plʌsiz	n. 加号( plus的复数形式 ); [数学]正量; 好处; 附加物
+pluses	2	plʌsiz	n. 加号( plus的复数形式 ); [数学]正量; 好处; 附加物
 plush	6	plʌʃ	n. 长毛绒, 长毛绒裤	a. 长毛绒制的, 豪华的
-plusher	10	plʌʃə	a. 豪华的, 舒适的, 高级的( plush的比较级 )
+plusher	6	plʌʃə	a. 豪华的, 舒适的, 高级的( plush的比较级 )
 plushette	10	plʌ'ʃet	低级长毛绒织物
 plushiest	10	'plʌʃi	a. plushy（豪华炫富的）的变形
 plussage	10	'plʌsidʒ	n. (相对于另一数量的)超越数量
@@ -9757,7 +9757,7 @@ plutocracy	9	plu:'tɒkrәsi	n. 富豪统治	[经] 财阀统治, 富豪统治
 plutocrat	8	'plu:tәkræt	n. 富豪, 财阀
 plutocratic	10	,plu:tәj'krætik	a. 富豪统治的, 财阀的, 富豪的
 plutocratical	10	plu:tək'rætɪkəl	a. 富豪政治的, 财阀政治的
-plutocrats	10	ˈplu:təkræts	n. 富豪, 财阀( plutocrat的复数形式 )
+plutocrats	8	ˈplu:təkræts	n. 富豪, 财阀( plutocrat的复数形式 )
 plutolatry	10	plu:'tɔlәtri	n. 财富崇拜,拜金主义
 plutology	10	plu:'tɔlәdʒi	n. 财富学,理论经济学
 plutomania	10	,plu:tә'meiniә	豪富妄想, 豪富狂
@@ -9789,7 +9789,7 @@ pluvioviscid	10	,plu:viә'visid	遇湿而粘的
 ply	6	plai	n. 厚度, 板层	vt. 使用, 使劲挥舞, 从事, 折, 弯	vi. 辛勤工作, 定期航行
 plyer	10	'plaiә(r)	n. <主英>从事职业的人
 plyers	10	'plaiәz	[复] n.= pliers
-plying	10	p'laɪɪŋ	v. 使用（工具）( ply的现在分词 ); 经常供应（食物、饮料）; 固定往来; 经营生意
+plying	6	p'laɪɪŋ	v. 使用（工具）( ply的现在分词 ); 经常供应（食物、饮料）; 固定往来; 经营生意
 plymouth	4	'plimәθ	n. 普利茅斯（英国一座城市）
 plyometrics	9	plaɪə'metrɪks	n. 肌肉增强训练
 plywood	5	'plaiwud	n. 夹板, 合板	[机] 层板, 木夹板, 三夹板
@@ -9797,7 +9797,7 @@ plywood	5	'plaiwud	n. 夹板, 合板	[机] 层板, 木夹板, 三夹板
 B("pm", [=[
 pm	1		出纳员, 军需官	[计] 调相, 性能管理, 处理模块, 程序存储器
 pmr	8		[化] 质子核磁共振
-pms	7		[计] 过程监控系统, 计划管理系统	[医] 孕马血清激素
+pms	1		[计] 过程监控系统, 计划管理系统	[医] 孕马血清激素
 pmt	9		abbr. 经期前紧张症状（Pre-Menstrual Tension）
 ]=])
 B("pn", [=[
@@ -9815,7 +9815,7 @@ pneumal	10	'nju:mәl	肺的
 pneumascope	10	'nju:mәskәup	呼吸运动描记器
 pneumatic	7	nju:'mætik	a. 充气的, 空气的, 有气胎的, 气动的, 灵魂的	n. 充气轮胎
 pneumatically	9	nju:'mætikli	adv. 充气地
-pneumatics	10	nju:'mætiks	n. 气体力学	[医] 气体力学
+pneumatics	7	nju:'mætiks	n. 气体力学	[医] 气体力学
 pneumatique	10	nju:'mætik	气递信件
 pneumatism	10	'nju:mәtizәm	n. 精气论(一种医学理论, 认为生命与一种难以捉摸的气—精气有关)
 pneumatocodon	10	,nju:mәtә'kɔdәn	浮囊钟
@@ -9907,10 +9907,10 @@ po box	5		abbr. 邮政信箱（Post Office Box）
 po-faced	10	ˈpəʊ feɪst	a. 面无表情的, 一本正经的
 po-mo	10	'pəuməu	n. 波莫人（美国加利福尼亚北部的北美印第安部落）；波莫人讲的霍次语
 poach	6	pәutʃ	vt. 水煮(蛋), 偷猎, 侵入, 窃取	vi. 偷猎, 陷入泥中
-poached	7	pəʊtʃt	v. 水煮（荷包蛋）( poach的过去式和过去分词 ); 侵入他人地界偷猎
+poached	6	pəʊtʃt	v. 水煮（荷包蛋）( poach的过去式和过去分词 ); 侵入他人地界偷猎
 poacher	6	'pәutʃә	n. 偷猎者, 侵入者, 炖蛋锅
-poaches	10	pəʊtʃiz	v. 水煮（荷包蛋）( poach的第三人称单数 ); 侵入他人地界偷猎
-poaching	8		[经] 猎取, 盗取
+poaches	6	pəʊtʃiz	v. 水煮（荷包蛋）( poach的第三人称单数 ); 侵入他人地界偷猎
+poaching	6		[经] 猎取, 盗取
 poachy	10	'pәutʃi	a. (土地)易被牲口踩得泥泞的,湿而松软的
 poad	10	pәud	草甸植物
 poaptor	10	'pәuptә	(纵向力)操纵装置, 操纵机构
@@ -9922,7 +9922,7 @@ pocho	10	'pәjtʃәj	<西> n.& adj.原籍墨西哥的美国人(的), 美国化�
 pochote	10	'pәukәut	任何一种爪哇木棉属的乔木植物
 pock	7	pɒk	n. 痘疮, 麻子	vt. 使有麻点
 pock-marked	10	pɔk mɑ:kt	a. 有麻子的
-pocked	8		a. 满是凹痕的；麻子的
+pocked	7		a. 满是凹痕的；麻子的
 pocket	2	'pɒkit	n. 口袋, 钱袋, 钱, 容器	vt. 装...在口袋里, 隐藏, 抑制, 私吞, 搁置, 击...入袋	a. 袖珍的, 小型的, 压缩的, 金钱上的
 pocket an insult	4		甘愿受辱,忍气吞声,逆来顺受
 pocket book	2	ˈpɔkit buk	n. 小笔记簿, 袖珍普及本
@@ -9942,7 +9942,7 @@ pocketbook	6	'pɒkitbuk	n. 笔记本, 钱袋, 皮夹, 经济来源
 pocketbooks	10	ˈpɔkɪtˌbʊks	n. 皮夹( pocketbook的复数形式 ); 小本子; 女用钱袋; <美>必须花费的钱
 pocketed	10	ˈpɔkitid	[体]运动员被挤在人群里
 pocketful	8		n. 一口袋(的容量)
-pocketfuls	10	ˈpɔkitfulz	n. 一满袋, 一口袋( pocketful的名词复数 )
+pocketfuls	8	ˈpɔkitfulz	n. 一满袋, 一口袋( pocketful的名词复数 )
 pocketknife	8	'pɒkitnaif	n. 随身小折刀
 pockety	10	'pɒkiti	a. (矿物)分布不均匀的, 袋状的
 pockhole	10	'pɔkhәul	气孔, 气泡
@@ -9950,9 +9950,9 @@ pocking	10	'pɔkiŋ	(=pitting, blister)点蚀, 局部腐蚀,蚀斑,锈蚀, 蚀�
 pocklington	9		n. (Pocklington)人名；(英)波克林顿
 pockmark	8	'pɒkmɑ:k	n. 痘疮, 麻子	[医] 量袋器
 pockmarked	8	'pɒkmɑ:kt	a. 有痘疮的
-pockmarks	10	ˈpɔkmɑ:ks	n. 痘痕, 麻子( pockmark的名词复数 )
+pockmarks	8	ˈpɔkmɑ:ks	n. 痘痕, 麻子( pockmark的名词复数 )
 pockpit	10	'pɔkpit	n. 痘痕, 麻子
-pocks	10	pɒk	n. 痘痕；麻子	vt. 使有麻点	n. (Pock)人名；(捷)波克
+pocks	7	pɒk	n. 痘痕；麻子	vt. 使有麻点	n. (Pock)人名；(捷)波克
 pockwood	10	'pɔkwud	愈创木
 pocky	10	'pɒki	a. 有痘疮的
 poco	9	'pәukәu	adv. [音]稍；少；略
@@ -9969,8 +9969,8 @@ podalic	10	pәj'dælik	a. 足的,脚的
 podarthrum	10	pә'dɑ:θrәm	足关节
 podauger	10	,pә'dɔ:dʒә	纵槽钻头
 podcast	7		n. 播客
-podded	10	'pɒdid	a. 有荚的, 富裕的, 安适的
-podding	10	'pɒdɪŋ	结荚
+podded	5	'pɒdid	a. 有荚的, 富裕的, 安适的
+podding	5	'pɒdɪŋ	结荚
 poddock	10	'pɔdәk	n. <方>蟾蜍, 蛙
 poddy	10	'pɔdi	n. <澳>人工喂养的幼畜(如小牛、小羊等)
 podedema	10	,pɔdi'di:mә	足水肿
@@ -9986,7 +9986,7 @@ podiatric	9		[医]（手）足医的
 podiatrist	8	pәu'daiәtrist	n. 脚病医生	[医] [手]足医
 podiatry	9	pәu'daiәtri	n. 脚病学	[医] [手]足医术
 podium	5	'pәudiәm	n. 墩座, 矮隔墙, 指挥台	[医] 足, 吸足
-podiums	10	'pəʊdɪəmz	n. 表演台( podium的复数形式 ); 讲台; 乐队指挥台; 领奖台
+podiums	5	'pəʊdɪəmz	n. 表演台( podium的复数形式 ); 讲台; 乐队指挥台; 领奖台
 podlike	10	pɒd'laɪk	象豆荚的
 podobranch	10	pəʊdəʊb'ræntʃ	足鳃
 podobranchia	10	pəʊdəʊb'rænkɪə	足鳃
@@ -10042,7 +10042,7 @@ poetically	8	pәu'etikәli	adv. 理想化地
 poeticise	10	pәj'etisaiz	v. <主英> = poeticize
 poeticism	10	pə'ʊetɪsɪzəm	n. （毫无新意的）诗歌用语
 poeticize	10	pәu'etisaiz	vt. 赋与诗意
-poetics	7	pәu'etiks	n. 诗学, 诗学论文, 诗情
+poetics	4	pәu'etiks	n. 诗学, 诗学论文, 诗情
 poeticule	10	pəʊ'etəkjuːl	n. 小诗人；无名诗人；蹩脚诗人
 poetise	10	'pəʊɪˌtɑɪz	v. 作诗	vt. 使成诗, 使有诗意, 用诗表达
 poetize	10	'pәjitaiz	v. 作诗, 有诗意地描写
@@ -10059,7 +10059,7 @@ pogonotomy	10	,pɔ^ә'nɔtәmi, ,pәj-	n. 剃须
 pogonotrophy	10	,pɔ^ә'nɔtrәfi, ,pәj-	n. 蓄须
 pogrom	7	'pɒgrәm	n. 集体迫害, 大屠杀	vt. 集体迫害, 大屠杀
 pogromist	10	'pɔ^rәmist, pәj'^rɔ-	n. 集体迫害(或大屠杀)的组织(或参与)者
-pogroms	10	ˈpɔɡrəmz	n. 大屠杀( pogrom的复数形式 )
+pogroms	7	ˈpɔɡrəmz	n. 大屠杀( pogrom的复数形式 )	n. 集体迫害, 大屠杀	vt. 集体迫害, 大屠杀
 pogues	9		(pogue 的复数) 波格（人名）
 pogy	10	'pәu^i	(pl. -gies)[动]步鱼, 玫瑰海鲫
 poha	10	'pәuhɑ:	灯笼果
@@ -10084,7 +10084,7 @@ poind	10	pɔind	扣押,没收而拍卖(债务人的财产)
 poindexter	8		n. (Poindexter)人名；(英)波因德克斯特
 poine	10	pɔin	草甸菌素
 poinsettia	8	pɒin'setiә	n. 一品红
-poinsettias	10	pɔinˈsetiəz	n. 猩猩木( poinsettia的复数形式 ); 一品红
+poinsettias	8	pɔinˈsetiəz	n. 猩猩木( poinsettia的复数形式 ); 一品红
 point	1	pɒint	n. 点, 小数点, 标点, 地点, 要点, 特点, 尖端, 分数, 得分, 穴位	vt. 弄尖, 强调, 指出, 加标点于, 瞄准	vi. 指, 指向, 表明
 point a moral	2		提供道德上的教训,证明道德上的真谛
 point at	1	pɔint æt	（把…）对准，指向; 针对; 指画
@@ -10113,7 +10113,7 @@ point-of-sale	10	'pɔɪnt'əvs'eɪl	a. 销售点的, 售货点的
 point-shaving	10	'pɔint,ʃeiviŋ	n. [俚语]诈分(运动员为操纵赌赛结果而让分作弊)
 point-to-pointer	10	'pɔinttə'pɔint	n. (可自选路线的)定点越野赛马	a. 定点的；点对点的, 点间的；定点越野的
 pointe	8	pwænt	[法](芭蕾舞)足尖站立的姿式
-pointed	5	'pɒintid	a. 尖的, 有尖顶的, 锐利的, 率直的, 显然的
+pointed	1	'pɒintid	a. 尖的, 有尖顶的, 锐利的, 率直的, 显然的
 pointedly	6		adv. 指向地；尖锐地
 pointedness	10	ˊpɒitidnis	n. 指向;强调
 pointel	10	pɔɪn'tel	菱形铺砌
@@ -10122,7 +10122,7 @@ pointer reading	5		指针读数
 pointillism	9	'pɒintilizm	n. 点彩画法
 pointillist	10	'pwæntilist, 'pɔin-	n. 点彩派画家, 分色主义画家
 pointillistic	10	'pɔɪntɪlɪztɪk	a. 点彩派画家的, 点彩派的, 点彩法的； 由许多孤立的细节（或部分）组成的
-pointing	7	'pɔintiŋ	[计] 指向, 指点
+pointing	1	'pɔintiŋ	[计] 指向, 指点
 pointless	5	'pɒintlis	a. 不尖的, 钝的, 不得要领的
 pointlessly	8	'pɔintlisli	adv. 无意义地, 无用地, 无益地
 pointlessness	9	'pɔɪntləsnəs	n. 无意义, 空洞
@@ -10135,22 +10135,22 @@ pointy-headed	10	'pɔintihed	a. pointy-head（尖头人, 尖脑袋；学究知�
 poirot	8		n. 白罗（姓氏）
 poise	4	pɒiz	n. 平衡, 均衡, 姿势, 镇静, 安静, 砝码	vt. 使平衡, 使悬着, 保持...姿势	vi. 平衡, 悬着, 准备好
 poise oneself on	5		在…上面保持身体平衡
-poised	8	pɔizd	a. 平衡的, 均衡的, [表]作好准备的, (褒)沉着的, 泰然自若的, 自信的
+poised	4	pɔizd	a. 平衡的, 均衡的, [表]作好准备的, (褒)沉着的, 泰然自若的, 自信的
 poiser	10	'pɔizәr	平衡剂(氧化还原反应缓冲剂)
-poises	10	pɔiziz	v. 使平衡( poise的第三人称单数 ); 保持（某种姿势）; 抓紧; 使稳定
+poises	4	pɔiziz	v. 使平衡( poise的第三人称单数 ); 保持（某种姿势）; 抓紧; 使稳定
 poisha	10	'pɔɪshə	n. 派士（孟加拉国辅币名）
-poising	10	pɔizɪŋ	v. 使平衡( poise的现在分词 ); 保持（某种姿势）; 抓紧; 使稳定
+poising	4	pɔizɪŋ	v. 使平衡( poise的现在分词 ); 保持（某种姿势）; 抓紧; 使稳定
 poison	4	'pɒizn	n. 毒药, 毒, 毒物, 有毒害的事物	vt. 毒害, 毒杀, 使中毒	vi. 放毒, 下毒
 poison bush	4	ˈpɔizən buʃ	含毒汁的紫龙骨豆或属相近的齿荚豆属的豆科植物，沙漠苦槛兰，光叶山黄麻
 poison gas	4	ˈpɔizən ɡæs	n. 毒气, （尤指用于化学战争中的）毒瓦斯
 poison pill	4	ˈpɔizən pil	<美><非正>“毒药丸”
-poisoned	6		a. 中毒的；遭毒害的
+poisoned	4		a. 中毒的；遭毒害的
 poisoner	8	'pɒizәnә	n. 放毒人, 毒死他人者	[法] 投毒者, 毒害者, 毒物
-poisoners	10	ˈpɔizənəz	n. 毒害者( poisoner的复数形式 )
-poisoning	5	'pɒizәniŋ	n. 中毒	[医] 中毒
-poisonings	10	'pɒɪzənɪŋ	n. 中毒	v. 毒害（poison的ing形式）
+poisoners	8	ˈpɔizənəz	n. 毒害者( poisoner的复数形式 )	n. 放毒人, 毒死他人者	[法] 投毒者, 毒害者, 毒物
+poisoning	4	'pɒizәniŋ	n. 中毒	[医] 中毒
+poisonings	4	'pɒɪzənɪŋ	n. 中毒	v. 毒害（poison的ing形式）
 poisonous	5	'pɒizәnәs	a. 有毒的, 恶毒的, 讨厌的	[医] 有毒的
-poisons	10	ˈpɔizənz	n. 毒药( poison的名词复数 ); 酒; 极糟的食物; 极有害的思想（或心情等）	v. 毒死( poison的第三人称单数 ); 污染; 放毒于; 对…有不良影响
+poisons	4	ˈpɔizənz	n. 毒药( poison的名词复数 ); 酒; 极糟的食物; 极有害的思想（或心情等）	v. 毒死( poison的第三人称单数 ); 污染; 放毒于; 对…有不良影响
 poisson	8		[计] 泊松
 poitiers	8	'pwɑ:tjei	n. 普瓦捷（法国西部城市）
 poitou	8	pwɑ:'tu:	n. 普瓦图（法国早期的省）
@@ -10168,19 +10168,19 @@ poke check	4	pəuk tʃek	杵人阻截
 poke fun at	4		取笑
 poke into	4		探听/干涉...
 poke-out	10	'pәjkajt	n. 施舍的食物, 用柴烧的野餐
-poked	10	pəukt	v. 伸出( poke的过去式和过去分词 ); 戳出; 拨弄; 与（某人）性交
+poked	4	pəukt	v. 伸出( poke的过去式和过去分词 ); 戳出; 拨弄; 与（某人）性交
 pokelogan	10	'pәukilәu^әn	n. <加拿大> 流动缓慢的小河
 poker	5	'pәukә	n. 戳的人, 拨火棍, 纸牌戏	vt. 烙制
 poker-faced	10	'pәjkәfeist	a. 无表情的, 不动声色的, 一本正经的
 pokerish	10	'pəukəriʃ	a. 引起恐惧的；怪异的
-pokers	10	ˈpəʊkəz	n. 拨火铁棒( poker的复数形式 ); 纸牌; 扑克; （通常指人）（坐或站得）直挺挺的
-pokes	10	pəuks	v. 伸出( poke的第三人称单数 ); 戳出; 拨弄; 与（某人）性交
+pokers	5	ˈpəʊkəz	n. 拨火铁棒( poker的复数形式 ); 纸牌; 扑克; （通常指人）（坐或站得）直挺挺的
+pokes	4	pəuks	v. 伸出( poke的第三人称单数 ); 戳出; 拨弄; 与（某人）性交
 pokesy	10	'pәjksi	a. 行动缓慢的, 安闲的,从容不迫的
 pokeweed	10	'pәukwi:d	n. 美洲商陆
 pokey	8	'pәuki	n. 监狱	a. 迟钝的, 狭小的, 破旧的, 单调的
 pokie	10	'pәjki	n. <澳> = poker machine
 pokier	10	ˈpəʊki:ə	a. （房屋等）狭小的( poky的比较级 )
-poking	9	pəukɪŋ	v. 伸出( poke的现在分词 ); 戳出; 拨弄; 与（某人）性交
+poking	4	pəukɪŋ	v. 伸出( poke的现在分词 ); 戳出; 拨弄; 与（某人）性交
 poky	8	'pәuki	a. 迟钝的, 狭小的, 破旧的, 单调的
 pol	7	pɔl	abbr. 油料（Petroleum, Oil and Lubricants）；北极星导弹（Polaris）
 pola	10	'pɔ:lɑ:	n. （意）普拉（克罗地亚西部港市）；宝娜（品牌名）
@@ -10213,17 +10213,17 @@ polariscope	10	pәu'læriskәup	n. 偏光仪	[化] 偏光镜; 偏振光镜
 polarise	7	'pәjlәraiz	vi.vt. (使)极化, (使)偏振, (使)两极分化
 polarised	8		vt.,vi. polarise的变形
 polariser	10	'pәulәraizә	起偏振器, 起偏振镜
-polarities	10	pəʊˈlærɪti:z	n. 反向性( polarity的复数形式 ); 分歧; 对立; <物>极性
+polarities	7	pəʊˈlærɪti:z	n. 反向性( polarity的复数形式 ); 分歧; 对立; <物>极性
 polarity	7	pәu'læriti	n. 极性, 截然相反	[医] 极性, 极性现象
 polarium	10	'pɔlәriәm	钯金合金
 polarizability	10	'pәjlә,raizә'bilәti	极化性, 极化度, 极化率	[化] 极化率
 polarizable	10	'pәjlәraizәbl	a. 可极化的
 polarization	6	,pәjlәrai'zeiʃәn; -ri'z-	n. 极化, 极化强度, 偏振, 两极分化	[计] 定位; 对位
 polarize	6	'pәulәraiz	v. (使)偏振, (使)极化, (使)两极分化
-polarized	7	'pəʊləraɪzd	v. 使分化为不同的看法( polarize的过去式和过去分词 )
+polarized	6	'pəʊləraɪzd	v. 使分化为不同的看法( polarize的过去式和过去分词 )
 polarizer	8	'pәulәraizә	n. 起偏器	[化] 起偏器
-polarizes	10	ˈpəʊləˌraɪziz	n. 使分化为不同的看法( polarize的名词复数 )	v. 使分化为不同的看法( polarize的第三人称单数 )
-polarizing	7	ˈpəʊləˌraɪzɪŋ	v. 使分化为不同的看法( polarize的现在分词 )
+polarizes	6	ˈpəʊləˌraɪziz	n. 使分化为不同的看法( polarize的名词复数 )	v. 使分化为不同的看法( polarize的第三人称单数 )
+polarizing	6	ˈpəʊləˌraɪzɪŋ	v. 使分化为不同的看法( polarize的现在分词 )
 polarograph	10	pәu'lærәgrɑ:f	n. 极谱仪	[化] 极谱仪
 polarography	10	pәulә'rɔ^rәfi	n. 极谱法	[化] 极谱法
 polaroid	7	'pәulәrɒid	n. 人造偏振片	[化] 偏振片
@@ -10235,7 +10235,7 @@ polder	10	'pәuldә	n. 圩田
 pole	3	pәul	n. 波兰人, 极点, 磁极, 电极, 杆, 竿, 相反的极端	vt. 用竿支撑	vi. 撑篙
 pole a boat	3		用篙撑船
 pole bean	3	pəul bi:n	n. 攀缘茎类的豆
-pole dancing	4	pəul ˈdænsɪŋ	n. 钢管舞
+pole dancing	3	pəul ˈdænsɪŋ	n. 钢管舞
 pole horse	3	pəul hɔ:s	辕马
 pole jump	3	pəul dʒʌmp	n. 撑竿跳; 撑竿跳高
 pole position	3	pəul pəˈziʃən	n. 跑道内圈; 有利地位
@@ -10252,7 +10252,7 @@ poleaxes	10	'pəʊlæks	n. 屠斧；战斧	vt. 以斧砍倒或攻打
 poleaxing	10	'pəʊlæks	n. 屠斧；战斧	vt. 以斧砍倒或攻打
 polecat	9	'pәulkæt	n. 北美产之臭鼬类；臭猫
 polectron	10	pɔ'lektrɔn	聚乙烯咔唑树脂
-poled	10	'pəʊld	vt.& vi. 用篙撑船, 摆船（pole的过去式与过去分词形式）
+poled	3	'pəʊld	vt.& vi. 用篙撑船, 摆船（pole的过去式与过去分词形式）
 poleis	10	ˊpoulais	polis的复数形
 poleless	10	'pəʊləs	无极的
 polemarch	10	'pɔlimɑ:k	n. (古希腊的) 官员, 文官
@@ -10260,9 +10260,9 @@ polemic	7	pɒ'lemik	a. 争辩的, 好争论的	n. 争论, 辩论, 辩论者
 polemical	7	pә'lemikәl	a. 好辩的；好争论的；挑起论战的
 polemically	10	pə'lemɪklɪ	n. 善于辩论的人, 善辩论者
 polemicist	8	pɒ'lemisist	n. 辩论家
-polemicists	10	pəˈlemisists	n. 善辩论者( polemicist的复数形式 )
+polemicists	8	pəˈlemisists	n. 善辩论者( polemicist的复数形式 )
 polemicize	10	pәu'lemisaiz	vi.参加争辩,参加辩论,发表辩论文
-polemics	10	pɔ'lemiks	n. 争论, 辩论术, 辩论法, 论战, 辩论
+polemics	7	pɔ'lemiks	n. 争论, 辩论术, 辩论法, 论战, 辩论
 polemist	10	pɒ'lemist	n. 辩论家
 polemize	10	'pɒlimaiz	vi. 参加辩论
 polemized	10	ˈpɔlimaizd	v. 辩论, 争论( polemize的过去式和过去分词 )
@@ -10274,7 +10274,7 @@ polemoscope	10	pəu'leməskəup	n. 军用望远镜
 polenta	6	pәu'lentә	n. 大麦片粥, 玉米糊
 polepiece	10	pəʊl'pi:s	栋木
 poler	10	'pәulә	(=pole horse)辕马
-poles	10	pəulz	n. （南、北）极( pole的名词复数 ); 地极; 柱; 截然相反的两极之一
+poles	3	pəulz	n. （南、北）极( pole的名词复数 ); 地极; 柱; 截然相反的两极之一
 polestar	10	'pәulstɑ:	n. 北极星, 指导原则
 poleward	10	'pәjlwәd	adv. 向极
 polewards	10	'pәjlwәdz	adv. 向极
@@ -10292,14 +10292,14 @@ police sergeant	3	pəˈli:s ˈsɑ:dʒənt	n. 警佐
 police station	1		警察分局	[法] 警察分局, 派出所
 police-officer	10	pəˈlis ˈɔfɪsɚ	n. 警官；警员
 police-station	10	pəˈli:s ˈsteiʃən	警察局
-policed	10	pəˈli:st	v. （警察、军队等）巡查( police的过去式和过去分词 ); 维护治安; （委员会等）监督; 管制
+policed	1	pəˈli:st	v. （警察、军队等）巡查( police的过去式和过去分词 ); 维护治安; （委员会等）监督; 管制
 policeman	3	pә'li:smәn	n. 警察	[化] 淀帚
-polices	10	pəˈli:siz	v. （警察、军队等）巡查( police的第三人称单数 ); 维护治安; （委员会等）监督; 管制
+polices	1	pəˈli:siz	v. （警察、军队等）巡查( police的第三人称单数 ); 维护治安; （委员会等）监督; 管制
 policewoman	7	pә'li:swumәn	n. 女警察	[法] 女警察
-policewomen	10	pə'li:swɪmɪn	n. 女警察( policewoman的复数形式 )
+policewomen	7	pə'li:swɪmɪn	n. 女警察( policewoman的复数形式 )
 policied	10	'pɒləsɪ	n. 政策；方针；方向；计谋；办法
 policier	10	,pɔli:'sjei	<法>n.(侦探小说改编的)侦察影片
-policing	5	pəˈli:sɪŋ	v. （警察、军队等）巡查( police的现在分词 ); 维护治安; （委员会等）监督; 管制
+policing	1	pəˈli:sɪŋ	v. （警察、军队等）巡查( police的现在分词 ); 维护治安; （委员会等）监督; 管制
 policlinic	10	.pɒli'klinik	n. 门诊部	[医] 综合门诊所, 分科门诊所, 市立[医院]门诊部
 policy	1	'pɒlisi	n. 政策, 方针, 策略, 保险单	[医] 凭单, 保险单
 policy maker	3	ˈpɔləsi ˈmeɪkə	决策者
@@ -10307,12 +10307,12 @@ policy of strength	2		实力政策
 policy science	1		政策学(研究政策的制定与执行的一门社会科学)
 policy-making	7	'pɒləsi:m'eɪkɪŋ	n. 政策制定；决策
 policyholder	6	'pɒlәsi.hәuldә	n. 投保者, 保险客户
-policyholders	10	ˈpɔlɪsi:ˌhəʊldəz	n. 保险客户( policyholder的复数形式 ); 保单持有人（机构）; 投保人
+policyholders	6	ˈpɔlɪsi:ˌhəʊldəz	n. 保险客户( policyholder的复数形式 ); 保单持有人（机构）; 投保人
 policying	10	'pɒləsɪ	n. 政策；方针；方向；计谋；办法
 policymaker	4	'pɔlisi.meikә	n. 政策制定者；决策人
 policymaking	9	'pɔlәsi,meikiŋ	[法] 政策制定者, 决策人
 polimetrician	10	,pɔlimi'triʃәn	n. (用数学和统计分析进行研究的) 计量政治学者
-poling	10	'pәuliŋ	n. 立杆, 架线路
+poling	3	'pәuliŋ	n. 立杆, 架线路
 polio	6		n. 脊髓灰质炎, 小儿麻痹症	[医] 脊髓灰质炎
 poliomyelitis	9	,pәuliәumaiә'laitis	n. 脊髓灰质炎, 小儿麻痹症	[医] 脊髓灰质炎
 polioneuromere	10	,pәuliәu'njuәrәumiә	脊髓灰质节
@@ -10331,9 +10331,9 @@ polishable	10	'pɒlɪʃeɪbl	可以擦的
 polished	4	'pɒliʃt	a. 擦亮的, 优雅的, 精良的
 polished rice	4	ˈpɔlɪʃt rais	精白米，上白米; 精米
 polisher	9	'pɒliʃә	n. 磨亮的人, 磨光器	[化] 磨光机
-polishers	10	'pɔliʃə	n. 磨光器；磨亮的人；[机] 磨光机
-polishes	10	ˈpɔliʃiz	v. （使）光滑, 擦亮( polish的第三人称单数 ); 修正; 文饰; （涂蜡等）打光滑
-polishing	6	'pɔliʃiŋ	[计] 磨光, 擦光	[化] 精制; 抛光
+polishers	9	'pɔliʃə	n. 磨光器；磨亮的人；[机] 磨光机
+polishes	4	ˈpɔliʃiz	v. （使）光滑, 擦亮( polish的第三人称单数 ); 修正; 文饰; （涂蜡等）打光滑
+polishing	4	'pɔliʃiŋ	[计] 磨光, 擦光	[化] 精制; 抛光
 polisography	10	,pɔli'sɔ^rәfi	多次(曝光)X射线照相术
 politburo	5	pә'litbjuәrәu	[经] 政治局
 polite	4	pә'lait	a. 有礼貌的, 文雅的, 客气的, 有教养的
@@ -10341,7 +10341,7 @@ polite society	4		上流社会
 politely	4	pә'laitli	adv. 有礼貌地, 文雅地, 客气地
 politeness	7	pә'laitnis	n. 有礼, 优雅
 politesse	9	pɔli'tes	n. 彬彬有礼, 优雅, 斯文
-politest	10	pə'laɪtɪst	a. 有礼貌的, 优雅的; 有礼貌的( polite的最高级 ); 有教养的; 应酬的; 上流社会的
+politest	4	pə'laɪtɪst	a. 有礼貌的, 优雅的; 有礼貌的( polite的最高级 ); 有教养的; 应酬的; 上流社会的
 politic	8	'pɒlitik	a. 精明的, 明智的, 策略的
 political	1	pә'litikl	a. 政治的, 政治上的, 政党的, 从事政治的	[法] 政治的, 政治上的, 党派政治的
 political action committee	1		政治行动委员会（美国组织，为所支持的公职候选人筹集资金）
@@ -10354,7 +10354,7 @@ political office	1		政治职务
 political prisoner	2	pəˈlitikəl ˈprizənə	n. 政治犯
 political science	1	pəˈlitikəl ˈsaiəns	n. 政治学
 political scientist	2	pəˈlitikəl ˈsaiəntist	n. 政治学者
-political setting	2		政治环境
+political setting	1		政治环境
 politicalization	10	pə,lɪtɪkəlɪ'zeʃən	政治化; 具有政治性
 politicalize	10	pә'litikәlaiz	vt. 使政治化
 politically	3		adv. 政治上
@@ -10362,15 +10362,15 @@ politically correct	3	pəˈlɪtɪkɵlɪ kəˈrekt	a. 政治立场正确的
 politically incorrect	5	pəˈlɪtɪkl:ɪ ˌɪnkəˈrɛkt	a. 政治上不正确的
 politicaster	10	pә'liti,kæstә(r)	n. 小政客
 politician	2	.pɒli'tiʃәn	n. 政客, 政治家, 从事党派政治的人	[法] 政客, 政治家
-politicians	10	pɒlɪ'tɪʃnz	n. 政治家( politician的复数形式 ); 政客, 玩弄权术者
+politicians	2	pɒlɪ'tɪʃnz	n. 政治家( politician的复数形式 ); 政客, 玩弄权术者
 politicide	10	pɒ'lɪtɪsaɪd	n. 政治谋杀
 politicise	8	pɒ'lɪtɪsaɪs	vt. 使政治化, 使具有政治性; 使对政治有兴趣
-politicised	9		(politicise 的过去分词) vt. 使政治化, 使具有政治性; 使对政治有兴趣
+politicised	8		(politicise 的过去分词) vt. 使政治化, 使具有政治性; 使对政治有兴趣
 politicization	7	pə,litisai'zeiʃən, -si'z-	n. 政治化
 politicize	6	pә'litisaiz	vi. 搞政治	vt. 使具有政治性
-politicized	7	pəˈlitisaizd	v. 使政治化, 使具有政治性( politicize的过去式和过去分词 ); 使对政治有兴趣
-politicizes	10	pəˈlitisaiziz	n. 使政治化, 使具有政治性( politicize的名词复数 ); 使对政治有兴趣	v. 使政治化, 使具有政治性( politicize的第三人称单数 ); 使对政治有兴趣
-politicizing	9	pəˈlitisaizɪŋ	v. 使政治化, 使具有政治性( politicize的现在分词 ); 使对政治有兴趣
+politicized	6	pəˈlitisaizd	v. 使政治化, 使具有政治性( politicize的过去式和过去分词 ); 使对政治有兴趣
+politicizes	6	pəˈlitisaiziz	n. 使政治化, 使具有政治性( politicize的名词复数 ); 使对政治有兴趣	v. 使政治化, 使具有政治性( politicize的第三人称单数 ); 使对政治有兴趣
+politicizing	6	pəˈlitisaizɪŋ	v. 使政治化, 使具有政治性( politicize的现在分词 ); 使对政治有兴趣
 politick	10	'pɔlitik	vi. 进行政治活动, 谈论政治
 politicked	10	ˈpɔlɪtɪkt	v. 从政( politic的过去式和过去分词 )
 politicker	10	'pɔlitikә(r)	n. 谈论政治的人,政治活动家
@@ -10379,7 +10379,7 @@ politicks	10	'pɔlitik	vi. 进行政治活动；谈论政治
 politico	7	pә'litikәu	n. 政客
 politicoes	10	pə'lɪtɪkəʊ	n. 政客
 politics	1	'pɒlitiks	n. 政治, 政治学, 政见, 政治活动	[法] 政治, 政治学, 政纲
-polities	10	ˈpɔlitiz	n. 政治组织( polity的名词复数 ); 国家组织; 政体
+polities	6	ˈpɔlitiz	n. 政治组织( polity的名词复数 ); 国家组织; 政体
 politricks	10	'pɔlitriks	n. [牙买加英语]政客伎俩，政治伎俩(尤指在竞选活动中使用的欺诈、恐吓等手段)
 politropism	10	,pɔli'trɔpizm	(=polytropism)多向性, (同质)多晶(现象)
 politure	10	'pɔlitʃә	抛光
@@ -10388,18 +10388,18 @@ polity	6	'pɒliti	n. 政体, 国体, 政治组织	[法] 政府, 政治制度, �
 polk	10	pɔlk	vi. [口]跳波尔卡舞
 polka	7	'pәulkә	n. 波尔卡舞, 女用紧身短上衣
 polka-dot	10	'pɔlkədɔt	a. 带圆点的	vt. 给…饰圆点花纹
-polkas	10	ˈpɔlkəz	n. 波尔卡舞, 女用紧身短上衣( polka的名词复数 )
+polkas	7	ˈpɔlkəz	n. 波尔卡舞, 女用紧身短上衣( polka的名词复数 )
 poll	2	pәul	n. 投票, 民意测验, 选举投票, 投票数, 一组人中的一个, 头颈和后脑部, 鹦鹉	vt. 对...进行民意测验, 获得...票, 剪树枝, 轮询	vi. 投票	a. 剪过毛的, 修过枝的
 poll about	2		就…进行民意测验
 poll tax	2	pəul tæks	n. 人头税
 pollack	8	'pɒlәk	n. 绿鳕
 pollakisuria	10	,pɔlәki' sjuәriә	(=pollakiuria)频尿
 pollard	7	'pɒlәd	n. 无角(截去角)的动物, 截去树梢的树, 麸皮	vt. 截去树梢
-pollarded	9	'pɒlədɪd	v. 修剪树枝( pollard的过去式和过去分词 )
-pollarding	10	'pɒlədɪŋ	v. 修剪树枝( pollard的现在分词 ); 头木作业
-pollards	10	'pɒlədz	v. 修剪树枝( pollard的第三人称单数 )
+pollarded	7	'pɒlədɪd	v. 修剪树枝( pollard的过去式和过去分词 )
+pollarding	7	'pɒlədɪŋ	v. 修剪树枝( pollard的现在分词 ); 头木作业
+pollards	7	'pɒlədz	v. 修剪树枝( pollard的第三人称单数 )
 pollbook	10	'pәulbuk	n. 选举人名册	[法] 选举人名册
-polled	9	pәuld	a. 剪去毛的；无角的；截去树梢的
+polled	2	pәuld	a. 剪去毛的；无角的；截去树梢的
 pollee	10	,pәu'li	n. 民意测验的被测对象
 pollen	5	'pɒlәn	n. 花粉	vt. 传授花粉给
 pollened	10	'pɒlən	vt. 传授花粉给	n. [植] 花粉	n. (Pollen)人名；(英)波伦
@@ -10408,14 +10408,14 @@ pollenizing	10	'pɔlinaiz	vt. . 【植物学】给…传授花粉：
 pollex	10	'pɒleks	n. 拇指, 指节	[医] 拇指, 拇
 pollinarium	10	pɒlɪ'neərɪəm	花粉团
 pollinate	7	'pɒlineit	vt. 对...授粉
-pollinated	10	ˈpɔləˌneɪtid	v. 给…传授花粉( pollinate的过去式和过去分词 )
-pollinates	10	ˈpɔləˌneɪts	v. 给…传授花粉( pollinate的第三人称单数 )
-pollinating	8	ˈpɔləˌneɪtɪŋ	v. 给…传授花粉( pollinate的现在分词 )
+pollinated	7	ˈpɔləˌneɪtid	v. 给…传授花粉( pollinate的过去式和过去分词 )
+pollinates	7	ˈpɔləˌneɪts	v. 给…传授花粉( pollinate的第三人称单数 )
+pollinating	7	ˈpɔləˌneɪtɪŋ	v. 给…传授花粉( pollinate的现在分词 )
 pollination	7	.pɒli'neiʃәn	n. 授粉	[医] 授粉[作用], 传粉[作用]
 pollinator	7	'pɒlɪneɪtə	n. 传粉者, 传粉媒介, 传粉昆虫; 授花粉器
 pollinctor	10	pә'liŋktә(r)	n. <美>(黑人用语)(受雇用的)殡仪员
-polling	5		n. 选举投票	[计] 轮询; 探询
-polling station	5	ˈpəʊlɪŋ ˈsteiʃən	n. 投票站; 投票所
+polling	2		n. 选举投票	[计] 轮询; 探询
+polling station	2	ˈpəʊlɪŋ ˈsteiʃən	n. 投票站; 投票所
 polliniferous	10	pɔli'nifәrәs	a. 具花粉的
 pollinizer	10	'pɒlɪnaɪzər	授精物
 pollinodium	10	,pɔli'nәudiәm	精子器, 产精菌丝(子囊菌纲)
@@ -10425,16 +10425,16 @@ pollitt	8		n. (Pollitt)人名；(英)波利特
 pollock	6	'pɔlәk	n. [动]鳕鱼类
 polloi	10	'pɔlɔi	<希>n.= hoi polloi
 pollster	5	'pәulstә	n. 民意调查人, 民意测验经办人
-pollsters	10	ˈpəʊlstəz	n. 民意调查（分析）者( pollster的复数形式 )
+pollsters	5	ˈpəʊlstəz	n. 民意调查（分析）者( pollster的复数形式 )
 polltaker	9	'pәjl,teikә(r)	n. 民意测验者, 民意调查者	[法] 民意测验者, 民意调查人
 pollutant	5	pә'lu:tәnt	n. 污染物质	[法] 污染物
-pollutants	10	pə'lu:tənts	n. 污染物质（尤指工业废物）( pollutant的复数形式 )
+pollutants	5	pə'lu:tənts	n. 污染物质（尤指工业废物）( pollutant的复数形式 )
 pollute	5	pә'lu:t	vt. 污染, 弄脏, 玷污	[化] 污染
-polluted	6	pә'lu:tid	a. 被污染的, 被玷污的, (美)(非正式)喝得烂醉的
+polluted	5	pә'lu:tid	a. 被污染的, 被玷污的, (美)(非正式)喝得烂醉的
 polluter	6		n. 污染者, 污染物质
-polluters	10	pəˈlu:tə(r)	n. 污染者, 污染物质( polluter的复数形式 )
-pollutes	10	pəˈlu:ts	v. 污染( pollute的第三人称单数 ); 腐蚀
-polluting	8		v. 污染；玷污（pollute的ing形式）
+polluters	6	pəˈlu:tə(r)	n. 污染者, 污染物质( polluter的复数形式 )
+pollutes	5	pəˈlu:ts	v. 污染( pollute的第三人称单数 ); 腐蚀
+polluting	5		v. 污染；玷污（pollute的ing形式）
 pollution	3	pә'lu:ʃәn	n. 污染, 玷污	[化] 污染
 pollution-free	10	pə'lu:ʃnfr'i:	无污染的
 pollutive	10	pә'lju:tiv	引起污染的
@@ -10463,7 +10463,7 @@ polony	10	pә'lәuni	n. 猪肉香肠之一种
 polorus	10	pә'lɔrәs	方位盘
 polska	10	'pɔ:lskɑ:	n. 波兰
 poltergeist	8	'pәultә^aist	n. 吵闹鬼, 捣乱鬼
-poltergeists	10	ˈpəultəɡaists	n. 敲击作响闹恶作剧的鬼( poltergeist的复数形式 )
+poltergeists	8	ˈpəultəɡaists	n. 敲击作响闹恶作剧的鬼( poltergeist的复数形式 )
 poltfoot	10	'pәultfut	n. <古>畸形足	a. =poltfooted
 poltfooted	10	'pɔlt,fjtid	a. 足畸形的
 poltroon	8	pɒl'tru:n	n. 懦夫, 胆小鬼	a. 胆怯的
@@ -10706,7 +10706,7 @@ polygonal	9	pә'ligәnәl	a. 多角形的, 多边形的	[医] 多边形的, 多�
 polygonation	10	,pәli^ә'neiʃәn	利用导线来测量土地
 polygonatum	10	,pɔli'^ɔnәtәm	玉竹
 polygoneutism	10	,pɔli^ә'nju:tizm	多抱性, 多化性
-polygons	10	'pɒlɪgəns	多边形
+polygons	7	'pɒlɪgəns	多边形
 polygram	9	'pɔli^ræm	[计] 多边图形, 多字母组	[医] 多种波动[描记]图
 polygraph	6	'pɒligrɑ:f	n. 多种波动记录仪, 复写器, 多产作家, 测谎器	[医] 多种波动描记器
 polygrapher	9	pə'liɡrəfə; 'pɔliɡrɑ:fə	n. 能熟练使用多种波动描记器的人；测谎器使用者(或操作人员)[亦作 polygraphist]
@@ -10728,7 +10728,7 @@ polyhedric	10	,pɔli'hi:drik, -'he-	a. 多面的
 polyhedroid	10	pɔli'hi:drɔid	多胞形
 polyhedrometry	10	,pɔlihe'drɔmitri	多面测定法
 polyhedron	9	.pɒli'hi:drәn	n. 多面体
-polyhedrons	10	pɔliˈhedrənz	n. 多面体( polyhedron的名词复数 )
+polyhedrons	9	pɔliˈhedrənz	n. 多面体( polyhedron的名词复数 )
 polyhexose	10	,pɔli'heksәus	多糖
 polyhistor	10	pɔli'histә	n. 博学的人
 polyhistoric	10	,pɒlɪhɪ'stɒrɪk	a. polyhistor的变形；卖弄学问的；显示学识渊博的
@@ -10766,7 +10766,7 @@ polylol	10	'pɔlilɔl	多元醇
 polylysogen	10	,pɔli'lisәdʒәn	多聚(细胞)溶素原, 多聚溶原体
 polymastia	10	,pɔli'mæstiә	n. 多乳房畸形
 polymath	8	'pɒlimæθ	n. 博学者
-polymaths	10	'pɒlɪmæθ	n. 博学的人	a. 博学的
+polymaths	8	'pɒlɪmæθ	n. 博学的人	a. 博学的
 polymathy	10	pә'limәθi	n. 博学,博识
 polymelia	10	,pɔli'mi:ljә	n. 多肢畸形
 polymely	10	pә'limәli	n. 多肢畸形
@@ -10921,7 +10921,7 @@ polypragmatical	10	pɒlaɪpræɡ'mætɪkəl	a. 多管闲事的, 爱干涉的
 polypropene	10	pɒ'laɪprəʊpi:n	n. 聚丙烯
 polypropylene	7	.pɒli'prәupili:n	n. 聚丙烯	[化] 聚丙烯
 polyprotodont	10	,pɔli'prәutәdɔnt	n. 多门齿类动物
-polyps	10	ˈpɔlips	n. 珊瑚虫（水螅型）, 息肉( polyp的复数形式 )
+polyps	6	ˈpɔlips	n. 珊瑚虫（水螅型）, 息肉( polyp的复数形式 )
 polypteroid	10	pә'litә,rɔid	多鳍鱼类的鱼
 polyptoton	10	pɔ'liptәtәn	叠叙法
 polyptych	9	'pɔliptik	n. (饰有绘画、浮雕等用作摆饰或圣坛背壁装饰的)三联画屏,多联画屏
@@ -10940,7 +10940,7 @@ polyrhythmic	9		a. polyrhythm的变形
 polyribosomal	10	'pɒliː,raɪbə'səʊməl	a. 【生物化学】多核糖体的, 多核(糖核)蛋白体的
 polyrrhea	10	,pɔli'ri:ә	液溢
 polysaccharide	9	pɔli'sækәraid	n. 多糖	[化] 多糖
-polysaccharides	10	'pɒlɪsækærɪdi:z	多糖
+polysaccharides	9	'pɒlɪsækærɪdi:z	多糖
 polysalt	10	'pɔlisɔ:lt	聚(合)盐
 polysaprobe	10	,pɔli'sæprәub	n. 污水腐生生物
 polysarcia	10	pɔli'sɑ:siә	多脂, 肥胖
@@ -10996,7 +10996,7 @@ polytechnic	3	.pɒli'teknik	a. 各种工艺的, 工艺教育的	n. 工艺专科�
 polytechnic institute	3	ˌpɔli:ˈteknɪk ˈinstitju:t	<美><俄>（多科性）工学院
 polytechnical	10	,pɔli'teknikәl	a. 工艺的	n. 工艺学校
 polytechnician	10	,pɔlitek'niʃәn	[苏](多科性)中等技术学校
-polytechnics	10	pɒlɪ'teknɪks	n. 理工学院( polytechnic的名词复数 ); 工艺的, 综合技术的
+polytechnics	3	pɒlɪ'teknɪks	n. 理工学院( polytechnic的名词复数 ); 工艺的, 综合技术的
 polytelite	10	pә'litә,lait	银铅, 黝铜矿
 polytendinitis	10	,pɔli,tendi'naitis	多腱炎
 polytenic	10	pɔli'tenik	多线性的
@@ -11058,16 +11058,16 @@ pomace	10	'pʌmis	n. 酱状物, 果渣, 油渣
 pomacentrid	10	,pәumә'sentrid	雀鲷科的鱼
 pomaceous	10	pәu'meiʃәs	a. 苹果状的
 pomade	9	pә'mɑ:d	n. 润发油	vt. 涂以润发油
-pomaded	10	pəˈmɑ:did	v. 涂以润发油( pomade的过去式和过去分词 )
-pomades	10	pəˈmɑ:dz	v. 涂以润发油( pomade的第三人称单数 )
-pomading	10	pəˈmɑ:dɪŋ	v. 涂以润发油( pomade的现在分词 )
+pomaded	9	pəˈmɑ:did	v. 涂以润发油( pomade的过去式和过去分词 )
+pomades	9	pəˈmɑ:dz	v. 涂以润发油( pomade的第三人称单数 )
+pomading	9	pəˈmɑ:dɪŋ	v. 涂以润发油( pomade的现在分词 )	n. 润发油	vt. 涂以润发油
 pomander	9	pәu'mændә	n. 香丸, 香盒
 pomarine	10	'pәumә,rain	盖鼻的
 pomatum	10	pә'meitәm	n. 润发油
 pombe	10	'pɔmbi	n. (中非和东非地区用小米等制的)非洲酒
 pome	10	pәum	n. 梨果	[医] 梨果
 pomegranate	6	'pɒmgrænit	n. 石榴	[化] 石榴
-pomegranates	10	ˈpɔmˌgrænɪts	n. 石榴( pomegranate的复数形式 ); 石榴树
+pomegranates	6	ˈpɔmˌgrænɪts	n. 石榴( pomegranate的复数形式 ); 石榴树
 pomel	10	'pɒməl	球形顶饰
 pomelo	10	'pɒmәlәu	n. 柚子, 文旦
 pomeranchon	10	,pɔmә'ræntʃәn	坡密兰丘克粒子, 坡密子
@@ -11079,7 +11079,7 @@ pomiferin	10	pɔ'mifәrin	橙桑黄酮
 pomiform	10	'pәumifɔ:m	梨果状的
 pomme	9		n. （法）苹果
 pommel	8	'pʌml	n. 圆头, 前鞍桥, 鞍环	vt. 打, 用刀柄头打, 用拳头连续打
-pommels	10	ˈpʌmlz	n. （刀剑柄）圆头, （马鞍）前鞍( pommel的名词复数 )
+pommels	8	ˈpʌmlz	n. （刀剑柄）圆头, （马鞍）前鞍( pommel的名词复数 )
 pommier	10	'pɔmi	[澳大利亚俚语]	n. 英国人[亦作 pommy,pommie]	a. 英国的[亦作 pommy,pommie]
 pommy	10	'pɒmi	n. 英国移民
 pomology	10	pәu'mɒlәdʒi	n. 果树载培(学)
@@ -11103,16 +11103,16 @@ pomposo	10	pɔm'pәusәu	adv. & adj.[音]华丽地(的)
 pompous	6	'pɒmpәs	a. 爱炫耀的, 虚夸的, 盛大的
 pompously	9	'pɒmpəslɪ	adv. 傲慢地, 盛大壮观地; 大模大样
 pompousness	10	ˊpɒmpәsnis	n. 傲慢;豪华;壮观
-poms	10	pɔmz	n. 砰的一声( pom的复数形式 )
+poms	9	pɔmz	n. 砰的一声( pom的复数形式 )	n. 波美拉尼亚种小狗, 砰的一声	vi. 发砰砰声
 ponce	6	'pɔns	n. 男妓；靠妓女为生的人, 为妓女拉客的人
 ponceau	10	'pɒnsәu	n. 鲜红色, 丽春红	[医] 丽春花, 丽春红
 ponced	10	pɔnst	v. 男鸨( ponce的过去式和过去分词 ); 拉皮条者（非正式英式英语）; 娘娘腔的男人; 同性恋男子（非正式英式英语）
 poncelet	10	'pɔnslit	百千克米, 百公斤米
-ponces	10	pɔnsiz	n. 男鸨( ponce的复数形式 ); 拉皮条者（非正式英式英语）; 娘娘腔的男人; 同性恋男子（非正式英式英语）	v. 男鸨( ponce的第三人称单数 ); 拉皮条者（非正式英式英语）; 娘娘腔的男人; 同性恋男子（非正式英式英语）
+ponces	6	pɔnsiz	n. 男鸨( ponce的复数形式 ); 拉皮条者（非正式英式英语）; 娘娘腔的男人; 同性恋男子（非正式英式英语）	v. 男鸨( ponce的第三人称单数 ); 拉皮条者（非正式英式英语）; 娘娘腔的男人; 同性恋男子（非正式英式英语）
 poncey	10	ˈpɒnsi	a. 太女性化的；太造作的
 poncho	7	'pɒntʃәu	n. 南美披风, 雨披
-ponchos	10	ˈpɔntʃəʊz	n. 斗篷( poncho的名词复数 )
-poncing	10	pɔnsɪŋ	v. 男鸨( ponce的现在分词 ); 拉皮条者（非正式英式英语）; 娘娘腔的男人; 同性恋男子（非正式英式英语）
+ponchos	7	ˈpɔntʃəʊz	n. 斗篷( poncho的名词复数 )
+poncing	6	pɔnsɪŋ	v. 男鸨( ponce的现在分词 ); 拉皮条者（非正式英式英语）; 娘娘腔的男人; 同性恋男子（非正式英式英语）
 poncy	10	'pɒnsɪ	a. <英><贬><俚>女人气的, 娘娘腔的
 pond	3	pɒnd	n. 池塘	v. 筑成池塘
 pond apple	3	pɔnd ˈæpl	牛心果
@@ -11128,14 +11128,14 @@ ponderable	8	'pɒndәrәbl	a. 可估量的, 可称量的, 有重量的	n. 值得
 ponderance	10	'pɔndәrәns	n. 重量, 严重, 重要
 ponderation	10	,pɔndә'reiʃәn	n. 过磅, 称重
 ponderator	10	'pɔndәreitә	有重量可称体
-pondered	10	'pɒndəd	v. 考虑( ponder的过去式和过去分词 ); 深思熟虑; 沉思; 琢磨
+pondered	4	'pɒndəd	v. 考虑( ponder的过去式和过去分词 ); 深思熟虑; 沉思; 琢磨
 ponderomotive	10	'pɔndәrә,mәutiv	有质动力的
 ponderosa	7	pɒndə'rəʊzə	(tree)美国黄松； 美国黄松木
 ponderosities	10	,pɔndə'rɔsiti	n. 笨重, 沉重
 ponderosity	10	.pɒndә'rɒsiti	n. 笨拙, 沉重, 笨重
 ponderous	7	'pɒndәrәs	a. 沉重的, 笨重的, 毫无趣味的, 生硬的
 ponderously	8	'pɔndərəsli	adv. 笨重地；生硬地
-ponders	10	ˈpɔndəz	v. 考虑( ponder的第三人称单数 ); 深思熟虑; 沉思; 琢磨
+ponders	4	ˈpɔndəz	v. 考虑( ponder的第三人称单数 ); 深思熟虑; 沉思; 琢磨
 pondfish	10	'pɔndfiʃ	n. 池塘鱼(尤指小淡水鱼)
 pondgrass	10	'pɔnd,^rɑ:s	红线儿菹
 pondicherry	10	,pɔndi'tʃeri	n. 庞第皆瑞（联邦属地/市），印度地名; [地名] [印度] 本地治里
@@ -11153,13 +11153,13 @@ pongee	10	pɒn'dʒi:	n. 茧绸	a. 茧绸的
 pongid	10	'pɔndʒid	n 猩猩科类人猿
 ponging	10	pɒŋ	n. 乒乓球；恶臭；难闻的气味	vi. 发出难闻的气味	a. 乒乓的	n. (Pong)人名；(东南亚国家华语)榜；(柬)邦；(泰)蓬；(中)庞(广东话·威妥玛)
 pongo	10	'pɔŋgәu	(非洲)类人猿, [俚]黑猩猩
-pongs	10	pɔŋz	n. 恶臭, 难闻的气味( pong的复数形式 )
+pongs	7	pɔŋz	n. 恶臭, 难闻的气味( pong的复数形式 )
 poniard	10	'pɔnjәd	n. 短剑, 匕首
 poniarded	10	ˈpɔnjədid	v. 短剑, 匕首( poniard的过去式和过去分词 )
 poniarding	10	ˈpɔnjədɪŋ	v. 短剑, 匕首( poniard的现在分词 )
 poniards	10	ˈpɔnjədz	v. 短剑, 匕首( poniard的第三人称单数 )
 poniente	10	'pɔniәnt	波尼恩特风(直布罗陀海峡的西风)
-ponies	10	ˈpəuniz	n. 矮种马, 小型马( pony的名词复数 ); £25 25 英镑	v. 矮种马, 小型马( pony的第三人称单数 ); £25 25 英镑
+ponies	4	ˈpəuniz	n. 矮种马, 小型马( pony的名词复数 ); £25 25 英镑	v. 矮种马, 小型马( pony的第三人称单数 ); £25 25 英镑
 ponopalmosis	10	,pɔnәpæl'mәusis	劳力性心悸, 神经性循环衰弱
 ponor	10	'pәunɔ:	陡峭的落水洞
 ponos	10	pә'nɔs	婴儿黑热病
@@ -11176,14 +11176,14 @@ ponticello	10	,pɔnti'tʃelәu	n. [音]琴马,琴桥
 ponticulus	10	pɔn'tikjulәs	翅缰
 pontifex	10	'pɔnti,feks	n. (古罗马宗教的)大祭司,教皇
 pontiff	7	'pɒntif	n. 教皇, 主教, 大祭司
-pontiffs	10	ˈpɔntifs	n. 罗马教皇, 主教, 大祭司( pontiff的复数形式 )
+pontiffs	7	ˈpɔntifs	n. 罗马教皇, 主教, 大祭司( pontiff的复数形式 )
 pontific	10	pɔn'tifik	a. <古> = pontifical
 pontifical	8	pɒn'tifikl	a. 教皇的, 主教的, 大祭司的	n. 主教全套服饰, 主教仪典
 pontificalia	10	pɔn,tifi'keiliә	[pl. ]主教的祭服
 pontificate	8	pɒn'tifikit	vi. 自负地谈论, 执行教皇职务
-pontificated	10	pɔnˈtifikitid	v. 装作教皇的说话( pontificate的过去式和过去分词 )
-pontificates	10	pɔnˈtifikits	n. 教皇的职位, 主教的地位( pontificate的名词复数 )	v. 装作教皇的说话( pontificate的第三人称单数 )
-pontificating	10	pɔnˈtifikitɪŋ	v. 装作教皇的说话( pontificate的现在分词 )
+pontificated	8	pɔnˈtifikitid	v. 装作教皇的说话( pontificate的过去式和过去分词 )
+pontificates	8	pɔnˈtifikits	n. 教皇的职位, 主教的地位( pontificate的名词复数 )	v. 装作教皇的说话( pontificate的第三人称单数 )
+pontificating	8	pɔnˈtifikitɪŋ	v. 装作教皇的说话( pontificate的现在分词 )
 pontification	10	,pɔntifi'keiʃәn	武断地发表意见, 训话
 pontificator	10	pɔn'tifikeitə	n. 教皇; 主教; 高僧
 pontifices	10	pɔn'tifisi:z	pontifex的复数
@@ -11191,7 +11191,7 @@ pontify	10	'pɔntifai	n. 教皇的职位, 主教的地位
 pontil	10	'pɔntil	n. 铁棒
 pontin	9		[人名] 庞廷
 pontine	10	'pɒntain	a. 桥的, 与桥有关的, 脑桥的	[医] 脑桥的
-ponting	9		a. 把政府机密泄露给报界的
+ponting	7		a. 把政府机密泄露给报界的
 pontium	10	'pɔntijәm	深海群落
 pontius	9		n. (Pontius)人名；(英)庞修斯
 pontlevis	10	pɒnt'levis	n. 吊桥
@@ -11201,31 +11201,31 @@ pontohalicolous	10	,pɔntәhә'likәlәs	栖盐沼的
 ponton	10	'pɔntɔn	n. 平底船, 浮筒
 pontoon	7	pɒn'tu:n	n. 浮舟, 浮筒, 浮码头	vt. 架浮桥于
 pontooned	10	pɒn'tuːn	n. 平底船；趸船；驳船；(用于支撑浮桥的)平底船；浮舟
-pontooning	10	pɒn'tuːn	n. 平底船；趸船；驳船；(用于支撑浮桥的)平底船；浮舟
-pontoons	10	pɔnˈtu:nz	n. 平底船( pontoon的复数形式 ); （架设浮桥用的）浮舟; 二十一点牌戏
+pontooning	7	pɒn'tuːn	n. 平底船；趸船；驳船；(用于支撑浮桥的)平底船；浮舟
+pontoons	7	pɔnˈtu:nz	n. 平底船( pontoon的复数形式 ); （架设浮桥用的）浮舟; 二十一点牌戏
 pontoperculate	10	'pɔntә'pә:kjulit	具桥状盖的
 pony	4	'pәuni	n. 矮种马	v. 借助逐字直译文翻译	a. 小型的, 每日摘要的
 pony car	4		小马车（指一种灵感来自于60年代福特野马车的车款）
 pony express	4	ˈpəuni iksˈpres	n. 驿马快信的制度
 pony up	4	ˈpəuni ʌp	<美俚>付账, 付钱
 ponytail	5	'pәuniteil	n. 马尾辫
-ponytails	10	ˈpəʊni:ˌteɪlz	n. 马尾发, 马尾辫( ponytail的复数形式 )
+ponytails	5	ˈpəʊni:ˌteɪlz	n. 马尾发, 马尾辫( ponytail的复数形式 )
 poo	9		邮政汇票
 poo-bah	10	'pu:bɑ:	n. [口语]身居高位的人;兼任多种职务的人[亦作Pooh-Bab,poobah]=pooh-bah
 poo-poo	10	'pu:p'u:	n. 美国儿语; 大便
 pooch	7	pu:tʃ	n. 狗, 杂种狗
 pood	10	pu:d	n. 普特(俄国重量单位)
 poodle	6	'pu:dl	n. 鬈毛狗, 追随者	vt. 把(狗)的毛修剪成拳曲状
-poodles	10	ˈpu:dlz	n. 卷毛小狗( poodle的复数形式 )
+poodles	6	ˈpu:dlz	n. 卷毛小狗( poodle的复数形式 )	n. 鬈毛狗, 追随者	vt. 把(狗)的毛修剪成拳曲状
 poof	8	puf	n. 噗(吹气声)
-poofs	10	pufs	n. 吹熄蜡烛的声音( poof的复数形式 )
+poofs	8	pufs	n. 吹熄蜡烛的声音( poof的复数形式 )	n. 噗(吹气声)
 pooftah	10	'pjftә, 'pu:f-	n. <澳俚>脂粉气的男子,搞同性恋的男子
 poofter	9	'pʊftə(r)	n. <澳俚>脂粉气的男子, 搞同性恋的男子
 poofy	9	'pjfi, 'pu:-	a. <俚>(男子)脂粉气的, 搞同性恋的
 pooh	7	pu:	interj. 呸, 啐	vt. 使疲倦
 pooh-bah	10	'pu:'bɑ:	n. 身兼公私数职的人
 pooh-pooh	10	'pu:'pu:	vt. 藐视, 嘲笑	vi. 表示轻蔑
-poohed	10	pu:d	a. 疲倦的, 筋疲力尽的
+poohed	7	pu:d	a. 疲倦的, 筋疲力尽的
 poohpooh	10	pu:'pu:	轻视, 藐视, 一笑置之, 嘲笑
 pooja	10	'pu:dʒә	<梵> n.(印度教的)礼拜
 pooka	10	'pu:kә	n. (爱尔兰民间传说中常变成动物出现的) 鬼怪, 恶精灵
@@ -11235,8 +11235,8 @@ pool cue	4	pu:l kju:	n. 撞球球杆
 pool room	2		台球房;公开赌注
 pool table	2	pu:l ˈteibl	n. 有六个落袋的撞球台
 poole	5	pu:l	n. 普尔（英格兰城市）
-pooled	7		a. 合并的
-pooling	8		[计] 合并的
+pooled	2		a. 合并的
+pooling	2		[计] 合并的
 poolroom	9	'pu:lrum	n. 台球房, 赌注登记处
 poolside	7	'pu:lsaid	n. 游泳池边	a. 在游泳池边的
 pooltable	10	ˈpu:lˌteibl	n. 撞球台
@@ -11244,10 +11244,10 @@ poon	10	pu:n	n. 胡桐
 poonahlite	10	'pu:nәlit	钙沸石
 poontang	10	'pu:ntæŋ	=poon
 poop	7	pu:p	n. 艉楼, 船尾, 消息, 啪啪声	vt. 使疲倦, 使船尾受击	vi. 疲乏, 发啪啪声
-pooped	9	pu:pt	[俚]筋疲力竭的
+pooped	7	pu:pt	[俚]筋疲力竭的
 pooper	10	'pu:pә	翻过船尾的大浪
 pooper-scooper	10	'pu:pərsk'u:pə	n. <美>（捡粪等用的）长柄粪铲
-poops	10	pu:ps	n. 船尾( poop的复数形式 ); 船尾楼; <俚>傻子; 真实的消息
+poops	7	pu:ps	n. 船尾( poop的复数形式 ); 船尾楼; <俚>傻子; 真实的消息
 poor	1	puә. pɒ:	a. 贫穷的, 贫乏的, 不幸的, 可怜的, 拙劣的, 卑鄙的	[经] 低劣的, 不良的
 poor box	1	puə bɔks	n. 慈善箱, 捐款箱
 poor boy	1		（切开中间夹肉干酪蔬菜等的）大三明治
@@ -11316,7 +11316,7 @@ popie	10	'pɔpi	n. <罕>[建](教堂长凳靠背两侧上端的)罂粟花饰
 popinjay	9	'pɒpindʒei	n. 虚夸自负的人, 花花公子, 绿啄木鸟, 鹦鹉
 popish	9	'pәupiʃ	a. 天主教的
 poplar	6	'pɒplә	n. 杨树, 杨木	[医] 杨属植物(通常指白杨)
-poplars	10	ˈpɔpləz	n. 杨树( poplar的复数形式 ); 杨木
+poplars	6	ˈpɔpləz	n. 杨树( poplar的复数形式 ); 杨木	n. 杨树, 杨木	[医] 杨属植物(通常指白杨)
 pople	10	'pɔpl	vi.荡漾, 汹涌, 起泡翻滚	n. (水的)荡漾, 汹涌
 poplin	9	'pɒplin	n. 毛葛
 popliteal	9	pɒp'litiәl	a. 膝后弯的	[医] ё的
@@ -11328,21 +11328,21 @@ popover	9	'pɒp.әuvә	n. 膨松饼
 poppa	8	'pɒpә	n. 爸爸, 大伯
 poppadam	10	pɒ'pædæm	n. （通常夹着咖哩吃的）一种印度薄饼
 poppadom	10	ˈpɒpədəm	n. （通常夹着咖哩吃的）一种印度薄饼
-popped	9	pɔpt	a. [美俚]被警察局拘押的；被逮捕的
+popped	3	pɔpt	a. [美俚]被警察局拘押的；被逮捕的
 popper	7	'pɒpә	n. 发出砰的响声的人
-poppers	10	ˈpɒpəz	n. 发出砰的响声的人（或物）, 服药成瘾者( popper的复数形式 )
+poppers	7	ˈpɒpəz	n. 发出砰的响声的人（或物）, 服药成瘾者( popper的复数形式 )
 poppet	9	'pɒpit	n. 宝贝, 有孔小珠, 随转尾座
-poppets	10	'pɒpɪt	n. 提升阀；宝宝
+poppets	9	'pɒpɪt	n. 提升阀；宝宝
 poppied	10	'pɔpid	a. 长罂粟的, 起麻醉作用的, 被麻醉的, 昏昏欲睡的
-poppies	10	ˈpɔpi:z	n. <植>罂粟( poppy的名词复数 )
-popping	8	'pɔpiŋ	a. 间歇的；凸出的
+poppies	6	ˈpɔpi:z	n. <植>罂粟( poppy的名词复数 )
+popping	3	'pɔpiŋ	a. 间歇的；凸出的
 popple	10	'pɒpl	vi. 翻腾, 荡漾, 汹涌	n. 翻腾, 荡漾
 popplewell	9		n. (Popplewell)人名；(英)波普尔韦尔
 poppy	6	'pɒpi	n. 罂粟	[医] 罂粟
 poppycock	8	'pɒpikɒk	n. 胡说, 废话
 poppyhead	10	'pɒpihed	n. 罂粟蒴果, 罂粟状装饰
 poppyseed	10	'pɒpisi:d	n. 罂粟种子
-pops	9	pɔps	abbr. 流行曲调（popular tunes）；大众音乐会（popular concerts）
+pops	3	pɔps	abbr. 流行曲调（popular tunes）；大众音乐会（popular concerts）
 popshop	10	'pɒpʃɒp	n. 当铺
 popsicle	7	'pɒpsikl	n. 冰棍
 popskull	10	'pɔpskʌl	n. <美俚>私酿(或私卖)的酒(如威士忌等)
@@ -11363,18 +11363,18 @@ popularise	7	'pɔpjjlәraiz	vt.vi. 使通俗化, 使受欢迎, 使大众化, 使
 popularity	3	.pɒpju'læriti	n. 名声, 受大众欢迎, 流行
 popularization	8		n. 通俗化, 平易化, 普及
 popularize	6	'pɒpjulәraiz	vt. 使成通俗性, 使平易, 使普及	vi. 通俗化
-popularized	9	ˈpɔpjələˌraɪzd	v. 使受欢迎( popularize的过去式和过去分词 ); 普及; 使通俗化; 使易懂
+popularized	6	ˈpɔpjələˌraɪzd	v. 使受欢迎( popularize的过去式和过去分词 ); 普及; 使通俗化; 使易懂
 popularizer	8	'pɔpjjlәraizә(r)	n. 普及者, 推广者, 普及读物, 通俗读物
-popularizes	10	ˈpɔpjələˌraɪziz	v. 使受欢迎( popularize的第三人称单数 ); 普及; 使通俗化; 使易懂
-popularizing	10	ˈpɔpjələˌraɪzɪŋ	v. 使受欢迎( popularize的现在分词 ); 普及; 使通俗化; 使易懂
+popularizes	6	ˈpɔpjələˌraɪziz	v. 使受欢迎( popularize的第三人称单数 ); 普及; 使通俗化; 使易懂
+popularizing	6	ˈpɔpjələˌraɪzɪŋ	v. 使受欢迎( popularize的现在分词 ); 普及; 使通俗化; 使易懂
 popularly	6	'pɒpjulәli	adv. 通俗地, 平易地, 通过民众
 populate	5	'pɔpjuleit	vt. 使人口聚居在...中, 殖民于, 移民于, 居住于, 定居于
-populated	7		a. 粒子数增加的
-populates	10	ˈpɔpjəˌleɪts	v. 居住于( populate的第三人称单数 ); 生活于; 移民于; 落户于
+populated	5		a. 粒子数增加的
+populates	5	ˈpɔpjəˌleɪts	v. 居住于( populate的第三人称单数 ); 生活于; 移民于; 落户于
 population	1	.pɒpju'leiʃәn	n. 人口, 人口数	[化] 群体; 总体
 population boom	3		人口爆炸
 population profile	3	ˌpɔpjuˈleiʃən ˈprəufail	人口概况
-populations	10	pɒpjʊ'leɪʃnz	n. 人口( population的复数形式 ); 全体居民; 特定人[动物]群
+populations	1	pɒpjʊ'leɪʃnz	n. 人口( population的复数形式 ); 全体居民; 特定人[动物]群
 populism	7	'pɒpjulizm	n. 平民主义, 民粹主义
 populist	5	'pɔpjulist	n. 民粹派的成员
 populous	6	'pɒpjulәs	a. 人口多的, 人口稠密的
@@ -11402,7 +11402,7 @@ porcellanous	10	pɔ:'selәnәs,'pɔ:sәlәnәs	a. 瓷器(似)的
 porch	3	pɒ:tʃ	n. 门廊, 走廊
 porch dog	3		只会大声攻击、实际上没有思想威胁的人
 porch monkey	4		坐在门廊上看邻居的人；也可指喜欢在门廊玩耍的孩子
-porches	10	pɔ:tʃiz	n. 门廊( porch的复数形式 )
+porches	3	pɔ:tʃiz	n. 门廊( porch的复数形式 )	n. 门廊, 走廊
 porchester	9		n. (Porchester)人名；(英)波切斯特
 porcillin	10	'pɔ:sәlin	(=polcillin)极枯草菌素
 porcin	10	'pɔ:sin	[拉]猪
@@ -11410,7 +11410,7 @@ porcine	8	'pɒ:sain	a. 猪的, 猪似的	[医] 猪的
 porcini	10	pɔ:'tʃi:ni	n. 牛肝菌（porcino的变形）	n. (Porcini)人名；(意)波尔奇尼
 porcino	10	pɔ:'tʃi:nәj	n. [常作porcini] ( 食用) 牛肝菌( 亦作porcini mushroom)
 porcupine	7	'pɒ:kjupain	n. 豪猪
-porcupines	10	ˈpɔ:kjəˌpaɪnz	n. 豪猪, 箭猪( porcupine的复数形式 )
+porcupines	7	ˈpɔ:kjəˌpaɪnz	n. 豪猪, 箭猪( porcupine的复数形式 )
 pore	5	pɒ:	n. 毛孔, 小孔, 气孔	vi. 专心阅读, 细想, 钻研, 沉思, 注视	vt. 使注视得
 porencephalia	10	,pɔ:ren'sefәliә	脑穿通(畸形)
 porencephalitis	10	,pɔ:rense fә'laitis	穿通性脑炎
@@ -11506,7 +11506,7 @@ porphyrosine	10	,pɔ:fi'rɔsin	紫菜素
 porphyroxine	10	,pɔ:fi'rɔksin	紫鸦片碱
 porphyry	10	'pɒ:firi	n. 斑岩	[医] 斑岩
 porpoise	7	'pɒ:pәs	n. 海豚, 鼠海豚
-porpoises	10	ˈpɔ:pəsiz	n. <动>鼠海豚( porpoise的复数形式 )
+porpoises	7	ˈpɔ:pəsiz	n. <动>鼠海豚( porpoise的复数形式 )
 porporino	10	pɔ:pə'ri:nəʊ	黄粉金
 porraceous	10	pɔ'reiʃәs	a. 葱绿的
 porrect	10	pɒ'rekt	a. 伸出的	vt. 伸出
@@ -11523,7 +11523,7 @@ port chester	4		切斯特港
 port jackson	3		杰克逊港（位于澳大利亚东南部）
 port louis	3	'pɔ:t 'lu(:)i(s)	路易港(毛里求斯首都)
 port royal	3		皇家港口（牙买加港市, 即罗亚尔港）
-port said	5	'pɔ:t'said	塞得港(埃及港市)
+port said	3	'pɔ:t'said	塞得港(埃及港市)
 port stanley	4		斯坦利港
 port-gentil	10	'pɔrʒəŋ'ti:	让蒂尔港(加蓬西部港市)
 porta	8	'pɔ:tә	[医] 门, 室间孔
@@ -11531,7 +11531,7 @@ portability	7	.pɒ:tә'biliti	n. 可携带, 轻便	[计] 可移植性
 portable	4	'pɒ:tәbl	a. 可携带的, 可搬运的, 可移动的	[计] 可移植的
 portable circular saw	4	ˈpɔ:təbl ˈsə:kjulə sɔ:	手提式圆锯
 portable saw	4	ˈpɔ:təbl sɔ:	移动式圆锯
-portables	10	'pɔ:təblz	n. 便携机( portable的复数形式 ); （尤指）手提电脑
+portables	4	'pɔ:təblz	n. 便携机( portable的复数形式 ); （尤指）手提电脑
 portacabin	9	'pɔ:tә,kæbin	n. 活动房屋（商标名称）
 portage	8	'pɒ:tidʒ	n. 陆上运输, 搬运	v. 转到陆上运输
 portainer	10	'pɔ:teinә	码头集装箱起重机
@@ -11551,16 +11551,16 @@ portcullising	10	pɔːt'kʌlɪs	n. 吊闸；铁闸门	vt. 给…装吊闸
 porte	9	pɒ:t	n. 高门(奥斯曼帝国政府)	[医] 柄
 porte-cochere	10	,pɔ:tkɔ'ʃeә(r),,pәj-	n. 可让车辆出入庭院的通道, 供马车出入之门廊
 porte-monnaie	10	'pɔ:t,mʌni	n. 小皮夹, 小钱包
-ported	9		a. 装有汽门的
+ported	3		a. 装有汽门的
 portend	7	pɒ:'tend	vt. 成为...的前兆, 预知, 给与...的警告
-portended	10	pɔ:ˈtendid	v. 预示( portend的过去式和过去分词 ); 预兆; 给…以警告; 预告
-portending	10	pɔ:ˈtendɪŋ	v. 预示( portend的现在分词 ); 预兆; 给…以警告; 预告
-portends	10	pɔ:ˈtendz	v. 预示( portend的第三人称单数 ); 预兆; 给…以警告; 预告
+portended	7	pɔ:ˈtendid	v. 预示( portend的过去式和过去分词 ); 预兆; 给…以警告; 预告
+portending	7	pɔ:ˈtendɪŋ	v. 预示( portend的现在分词 ); 预兆; 给…以警告; 预告
+portends	7	pɔ:ˈtendz	v. 预示( portend的第三人称单数 ); 预兆; 给…以警告; 预告
 portent	7	'pɒ:tent	n. 前兆, 预示, 异常之物
 portentous	7	pɒ:'tentәs	a. 前兆的, 不吉的, 可惊的, 自大的
 portentously	9	pɔ:'tentəsli	adv. 不祥地；有预兆地；盛气凌人地, 自负地
 portentousness	10	pɔ:'tentəsnis	n. 凶兆；预兆；自负
-portents	10	ˈpɔ:ˌtents	n. 预兆( portent的复数形式 ); 征兆; 怪事; 奇物
+portents	7	ˈpɔ:ˌtents	n. 预兆( portent的复数形式 ); 征兆; 怪事; 奇物
 porteous	9		n. (Porteous)人名；(英)波蒂厄斯
 porter	4	'pɒ:tә	n. 大楼管理员, 门房, 搬运工人, 侍者, 服务员	[化] 搬运车; 搬运工人
 porterage	10	'pɒ:tәridʒ	n. 搬运业	[经] 搬运费, 搬运业
@@ -11568,27 +11568,27 @@ porteress	10	'pɔ:tәris	n. 女门房
 porterhouse	9	'pɔ:tәhajs	n. 小饭馆
 porterhouses	10	ˈpɔ:təhausiz	n. 小酒店，餐馆( porterhouse的名词复数 )
 portering	9	'pɔːtə	n. 门房；服务员；行李搬运工；守门人	n. (Porter)人名；(英、西、葡)波特；(德)波特
-porters	10	ˈpɔ:təz	n. 门童( porter的复数形式 ); 搬运工人; （医院里护送病人的）护工; （尤指卧铺车厢的）列车服务员
+porters	4	ˈpɔ:təz	n. 门童( porter的复数形式 ); 搬运工人; （医院里护送病人的）护工; （尤指卧铺车厢的）列车服务员
 portfire	10	'pɒ:tfaiә	n. 点火装置
 portfolio	3	pɒ:t'fәuliәu	n. 皮包, 公文包, 部长职务, 有价证券财产目录, 艺术代表作选辑	[法] 公文包, 文件夹, 阁员职务
 portfolio management	3	pɔ:tˈfəʊli:ˌəʊ ˈmænidʒmənt	证券管理
-portfolios	10	pɔ:tˈfəʊli:ˌəʊz	n. 投资组合( portfolio的复数形式 ); （保险）业务量; （公司或机构提供的）系列产品; 纸夹
+portfolios	3	pɔ:tˈfəʊli:ˌəʊz	n. 投资组合( portfolio的复数形式 ); （保险）业务量; （公司或机构提供的）系列产品; 纸夹
 porthcawl	9		n. 波斯考尔
 porthole	7	'pɒ:thәul	n. 舷窗, 炮门	[化] 窥视孔
-portholes	10	ˈpɔ:tˌhəʊlz	n. 舷窗( porthole的复数形式 )
+portholes	7	ˈpɔ:tˌhəʊlz	n. 舷窗( porthole的复数形式 )	n. 舷窗, 炮门	[化] 窥视孔
 portia	8	'pɔ:ʃiә	n. 波西亚（女子名）
 portico	7	'pɒ:tikәu	n. 门廊
 porticoed	10	'pɔ:tɪkəʊd	有门廊的
 porticoes	10	ˈpɔ:tɪˌkəʊz	n. 柱廊, （有圆柱的）门廊( portico的名词复数 )
-porticos	10	ˈpɔ:tɪˌkəʊz	n. 柱廊, （有圆柱的）门廊( portico的名词复数 )
+porticos	7	ˈpɔ:tɪˌkəʊz	n. 柱廊, （有圆柱的）门廊( portico的名词复数 )
 portiere	10	'pɔ:tɪər	n. 门帷, 门帘
 portiforium	10	'pɔ:tifɔriәm	开孔
 portillo	7		n. (Portillo)人名；(西、英)波蒂略
 portion	3	'pɒ:ʃәn	n. 部分, 一份, 命运, 嫁妆	vt. 分配, 给...嫁妆
 portion out	3		分配
-portioning	10	'pɔ:ʃnɪŋ	分份, 分成几份
+portioning	3	'pɔ:ʃnɪŋ	分份, 分成几份
 portionless	10	'pɔ:ʃәnlis,'pәj-	a. 没有份儿的	[法] 没有遗产份额的, 无承继份的
-portions	10	ˈpɔ:ʃənz	n. 一部分( portion的名词复数 ); 一份遗产（或赠与的财产）; 分享的部份; 嫁妆
+portions	3	ˈpɔ:ʃənz	n. 一部分( portion的名词复数 ); 一份遗产（或赠与的财产）; 分享的部份; 嫁妆
 portite	10	'pɔ:tait	假晶石
 portland	6	'pɒ:tlәnd	n. 波特兰(美港口)
 portlast	10	'pɔ:tlɑ:st	舷缘
@@ -11600,7 +11600,7 @@ portliness	10	'pɒ:tlinis	n. 肥胖, 肥大
 portly	7	'pɒ:tli	a. 肥胖的, 魁伟的, 庄重的
 portman	8		n. 波特曼（姓氏）
 portmanteau	8	pɒ:t'mæntәu	n. 手提箱	a. 多用的, 混合的
-portmanteaus	10	pɔ:tˈmæntəuz	n. 旅行皮箱, 混成词( portmanteau的名词复数 )
+portmanteaus	8	pɔ:tˈmæntəuz	n. 旅行皮箱, 混成词( portmanteau的名词复数 )
 portmote	10	'pɔ:tmәjt,'pәj-	[英史](由地方治安法官负责的)自治市法院
 portname	10	ˊpɒːtneim	端口名
 porto	7	'pɔ:tu	n. 波尔图（葡萄牙港口）
@@ -11611,15 +11611,15 @@ portrait	3	'pɒ:treit	n. 肖像, 人像, 半身像, 描写, 竖排格式	[计] �
 portrait lens	3	ˈpɔ:trit lenz	人像镜头
 portrait painter	3	ˈpɔ:trit ˈpeintə	n. 人像画家，人像摄影师
 portraitist	8	'pɒ:treitist	n. 肖像画家, 人像摄影师
-portraits	10	'pɔ:trɪts	n. 肖像, 画像( portrait的复数形式 ); 生动的描写
+portraits	3	'pɔ:trɪts	n. 肖像, 画像( portrait的复数形式 ); 生动的描写
 portraiture	7	'pɒ:tritʃә	n. 肖像绘制(法), 肖像画, 描写
 portray	3	pɒ:'trei	vt. 描绘, 描写, 描绘...的肖像
 portrayal	5	pɔ:'treiәl	n. 描绘, 描写, 画像, 肖像	[计] 描绘
-portrayals	10	pɔ:ˈtreɪəlz	n. 画像( portrayal的复数形式 ); 描述; 描写; 描摹
-portrayed	9	pɔ:ˈtreid	v. 画像( portray的过去式和过去分词 ); 描述; 描绘; 描画
+portrayals	5	pɔ:ˈtreɪəlz	n. 画像( portrayal的复数形式 ); 描述; 描写; 描摹
+portrayed	3	pɔ:ˈtreid	v. 画像( portray的过去式和过去分词 ); 描述; 描绘; 描画
 portrayer	10	pɒ:'treiә	n. 肖像画家, 描画者, 记述者
-portraying	10	pɔ:ˈtreiŋ	v. 画像( portray的现在分词 ); 描述; 描绘; 描画
-portrays	10	pɔ:ˈtreiz	v. 画像( portray的第三人称单数 ); 描述; 描绘; 描画
+portraying	3	pɔ:ˈtreiŋ	v. 画像( portray的现在分词 ); 描述; 描绘; 描画
+portrays	3	pɔ:ˈtreiz	v. 画像( portray的第三人称单数 ); 描述; 描绘; 描画
 portreeve	10	'pɒ:tri:v	n. 市长	[法] 城市中区的治安长官, 执达官, 副市长
 portress	10	'pɒ:tres	n. 大楼女管理员, 女门房, 女勤杂工
 portrush	8		波特拉什
@@ -11638,35 +11638,35 @@ porule	10	'pɔ:rjul	小孔
 porus	10	'pɔrәs	(pl.-ri)身体上的孔或坑
 poryzamycin	10	,pɔrizә'maisin	治稻瘟霉素
 porzite	10	'pɔ:zait	莫来石
-pos	8		[计] 销售点, 位置, 正, 主操作系统
+pos	5		[计] 销售点, 位置, 正, 主操作系统
 posada	9	pәu'sɑ:ðɑ:	[西] 小旅馆, 客栈
 posadero	10	,pәjsɑ:'deәrәj	<西>n.旅店主,客栈老板
 pose	3	pәuz	n. 姿势, 姿态, 装模作样, 伪装	vi. 摆姿势, 装模作样, 假装	vt. 使摆好姿势, 提出, 造成
 pose a problem	3		提出问题,构成问题
 pose a question	3		提出问题
 pose as	3		做出…的姿态
-posed	9		v. 主张；摆姿势；装模作样；形成（pose的过去分词）
+posed	3		v. 主张；摆姿势；装模作样；形成（pose的过去分词）
 poseidon	8	pɒ'saidn	n. 波塞冬(海神)
 poser	8	'pәuzә	n. 装腔作势者, 难题
-posers	10	ˈpəʊzəz	n. <非正>难题( poser的复数形式 ); 困难; 棘手的事; <贬>装腔作势的人
-poses	10	pəuziz	v. 使摆姿势( pose的第三人称单数 ); 以…身份出现; 招摇; 炫耀
+posers	8	ˈpəʊzəz	n. <非正>难题( poser的复数形式 ); 困难; 棘手的事; <贬>装腔作势的人
+poses	3	pəuziz	v. 使摆姿势( pose的第三人称单数 ); 以…身份出现; 招摇; 炫耀
 poset	10	pɔ:'set	n. 偏序集
 poseur	8	pәu'zә:	n. 装模作样的人；装腔作势的人
-poseurs	10	pəʊˈzɜ:rs	n. 装腔作势的人( poseur的复数形式 )
+poseurs	8	pəʊˈzɜ:rs	n. 装腔作势的人( poseur的复数形式 )	n. 装模作样的人；装腔作势的人
 poseuse	10	pәj'z\\\\:z	n. 故作姿态的女人,装腔作势的女人
 posey	10	'pəusi:	a. 装门面的；矫揉造作的；自命不凡的
 posh	5	pɒʃ	a. 豪华的, 漂亮的, 优雅的, 极好的	interj. 呸
-posher	10	pɔʃə	a. 精美的( posh的比较级 ); 豪华的; 漂亮的; 时髦的
+posher	5	pɔʃə	a. 精美的( posh的比较级 ); 豪华的; 漂亮的; 时髦的
 posho	10	'pɔʃɔ	n. 粗玉米粉
 posi	8		n. (Posi)人名；(意、巴布)波西
 posied	10	'pəʊzɪ	n. 花束；花朵；(原义)(刻在戒指等上的)诗句(或格言、纪念性词句) [亦作 posey]
-posies	10	ˈpəʊzi:z	n. 花朵, 花束( posy的名词复数 )
+posies	7	ˈpəʊzi:z	n. 花朵, 花束( posy的名词复数 )
 posigrade	10	'pɔzi,^reid	加速级的
-posing	8		v. 摆姿势（pose的ing形式）
+posing	3		v. 摆姿势（pose的ing形式）
 posiode	10	'pɔzә,әud	正温度系数热敏电阻
 posion	10	pɔ'zaiәn	(罕用, 指anion)阴离子, 阴向离子
 posit	5	'pɒzit	vt. 假设, 安置, 布置
-posited	9	ˈpɔzɪtid	v. 假定, 设想, 假设( posit的过去式和过去分词 )
+posited	5	ˈpɔzɪtid	v. 假定, 设想, 假设( posit的过去式和过去分词 )
 positex	10	'pɔziteks	阳电荷胶乳, 阳[酸]性橡浆[乳胶]
 positif	10	'pɔsitif	n. (老式管风琴上的)伴唱键盘
 position	1	pә'ziʃәn	n. 位置, 地位, 身分, 形势, 姿势, 立场, 职位, 状态, 阵地	vt. 安置, 决定...的位置	[计] 位置
@@ -11675,10 +11675,10 @@ position light	1		夜航标位灯
 position paper	1	pəˈziʃən ˈpeipə	n. 意见书, 表明对问题所持见解的论文
 positional	7	pә'ziʃәnl	a. 位置的, 地位的
 positionality	10	pəzɪʃə'nælɪtɪ	关系结构
-positioned	9		a. 放置的
+positioned	1		a. 放置的
 positioner	9	pә'ziʃәnә	[化] 定位器
-positioning	5	pә'ziʃәniŋ	n. 定位；配置, 布置
-positions	8		n. 定位；位置（position的复数）
+positioning	1	pә'ziʃәniŋ	n. 定位；配置, 布置
+positions	1		n. 定位；位置（position的复数）	n. 位置, 地位, 身分, 形势, 姿势, 立场, 职位, 状态, 阵地	vt. 安置, 决定...的位置	[计] 位置
 positive	2	'pɒzitiv	a. 肯定的, 积极的, 有把握的	[医] 正的, 阳性的
 positive degree	2	ˈpɔzitiv diˈɡri:	n. （形容词、副词的）原级
 positive discrimination	3	ˈpɔzitiv dɪˌskrimiˈneiʃən	逆向歧视（对种族或性别歧视反其道而行之的做法或原则）
@@ -11686,7 +11686,7 @@ positive electrical charge	3		n. 正电荷
 positive stimulus	3	ˈpɔzitiv ˈstimjuləs	阳性刺激
 positively	4		adv. 明确地, 肯定地, 无疑地, (非正式)确实地, 真正地
 positiveness	8		n. 信心；肯定
-positives	10	ˈpɔzitivz	n. 确实( positive的复数形式 ); 正片; <语>原级形容词; 明确性
+positives	2	ˈpɔzitivz	n. 确实( positive的复数形式 ); 正片; <语>原级形容词; 明确性
 positivism	7	'pɒzitivizm	n. 实证论, 实证主义	[法] 实在法主义, 实证主义
 positivist	7	'pɒzitivist	n. 实证论者, 实证主义者	[法] 实在法学派, 实证主义者, 实证论者
 positivistic	9		n. 实证主义；实证论；实证哲学
@@ -11696,7 +11696,7 @@ positizing	10	'pɔzitaiziŋ	正化
 positrino	10	,pɔzi'trinәu	正微子
 positron	7	'pɒzitrɒn	n. 正电子	[化] 正子; 正电子
 positronium	10	,pɔzi'trәuniәm	n. 电子偶素, 正电子素, 阳电子素	[化] 正电子素
-posits	10	ˈpɔzɪts	v. 假定, 设想, 假设( posit的第三人称单数 )
+posits	5	ˈpɔzɪts	v. 假定, 设想, 假设( posit的第三人称单数 )
 posner	9		n. (Posner)人名；(英、罗、捷、瑞典、德)波斯纳	波斯纳
 posnet	10	'pɔsnet	n. <古>(煮食物用的)金属锅,金属器皿
 posol	10	pәu'sәul	(=posole, pozole)南美式浓汤[饮料]
@@ -11705,30 +11705,30 @@ poss	9	pɔs	abbr. 所有格的（possessive）；可能的（possible）；拥�
 posse	7	'pɒsi	n. 一队, 一团, 地方武装团队	[法] 可能性
 possecomitatus	10	,kɔmi'teitәs	(州长,郡长等可随时召集以维持治安的)地方民团, 武装队
 posseman	10	ˊpɒsimәn	n. 义警队员,民兵
-posses	10	'pɒsɪ	n. 地方武装团队( posse的复数形式 )
+posses	9	'pɒsɪ	n. 地方武装团队( posse的复数形式 )	abbr. 所有格的（possessive）；可能的（possible）；拥有（possession）
 possess	3	pә'zes	vt. 持有, 占有, 拥有, 克制, 支配, 迷住	[法] 持有, 占有, 具有
 possess of	3		v. 佔有,拥有
 possess oneself	5		自制, 保持镇定
 possess oneself of	5		取得, 获得, 把...占为己有
-possessed	8	pә'zest	a. 中邪魔的, 被妖魔缠住的
+possessed	3	pә'zest	a. 中邪魔的, 被妖魔缠住的
 possessedly	10	pə'zestli	adv. possessed的变形
-possesses	10	pəˈzesiz	v. 有( possess的第三人称单数 ); 具有; 占据; 感觉
-possessing	9	pəˈzesɪŋ	v. 有( possess的现在分词 ); 具有; 占据; 感觉
+possesses	3	pəˈzesiz	v. 有( possess的第三人称单数 ); 具有; 占据; 感觉
+possessing	3	pəˈzesɪŋ	v. 有( possess的现在分词 ); 具有; 占据; 感觉
 possession	3	pә'zeʃәn	n. 拥有, 占有, 所有, 财产, 领土, 领地, 自制, 着迷	[经] 占有, 持有
 possessioner	10	pə'zeʃ(ə)n	n. 有；所有；拥有；【法律】占有；[复数] 占有物, 所有物
 possessive	6	pә'zesiv	n. 所有格	a. 所有的, 占有的
 possessively	9		adv. 占有地, 所属关系地
 possessiveness	8	pə'zesɪvnəs	n. 占有, 占有欲
-possessives	10	pəˈzesɪvz	n. 表示所属关系的词或词语形式( possessive的复数形式 ); 占有; 占有欲; <语>所有格形容词
+possessives	6	pəˈzesɪvz	n. 表示所属关系的词或词语形式( possessive的复数形式 ); 占有; 占有欲; <语>所有格形容词
 possessor	7	pә'zesә	n. 持有人, 所有人	[法] 拥有的, 所有者, 持有人
-possessors	10	pəˈzesəz	n. <正>拥有者( possessor的复数形式 )
+possessors	7	pəˈzesəz	n. <正>拥有者( possessor的复数形式 )
 possessory	9	pә'zesәri	a. 所有的, 所有者的	[法] 所有的, 占有的, 所有者的
 posset	10	'pɔsit	n. 牛乳酒
 posseted	10	'pɒsɪt	n. 牛乳酒；牛奶甜酒
 possibilism	10	'pɔsәbilizәm,pә'si-	n. 可能派信条( 或观点) , 可能主义
 possibilist	10	'pɔsәbilist,pә'si-	n. 可能派成员,可能主义者
 possibilistic	10	,pɔsәbi'listik	a. 可能主义的
-possibilities	10	ˌpɔsəˈbilitiz	n. 可能性( possibility的名词复数 ); 可能的事; 可选择的方法; 可以利用和改善的余地
+possibilities	2	ˌpɔsəˈbilitiz	n. 可能性( possibility的名词复数 ); 可能的事; 可选择的方法; 可以利用和改善的余地
 possibility	2	.pɒsә'biliti	n. 可能性, 可能的事	[法] 可能性, 可能发生的事, 不确定权
 possible	1	'pɒsәbl	a. 可能的, 潜在的, 合适的	n. 可能性, 可能的事物
 possibles	10	ˈpɔsəblz	n. 合适的人（或物）, 恰当人选, 恰当事项( possible的复数形式 )
@@ -11736,7 +11736,7 @@ possibly	2	'pɒsәbli	adv. 可能, 也许
 possie	10	'pɔsi	n. <澳俚>职位,职务,差事
 posslq	10	'pɒslk	abbr. person of the opposite sex (in) same living quarters 合住的异性
 possum	7	'pɒsәm	n. 负鼠
-possums	10	ˈpɔsəmz	n. 负鼠( possum的复数形式 )
+possums	7	ˈpɔsəmz	n. 负鼠( possum的复数形式 )	n. 负鼠
 possumwood	10	'pɔsәmwud	沙箱树的轻而软的木材
 possy	10	'pɔsi	n. <澳俚>职位,职务,差事
 post	1	pәust	n. 柱, 杆, 准星, 邮件, 邮政, 标竿, 职位, 岗位, 哨所, 兵营	vt. 张帖, 邮递, 公布, 登入帐, 使熟悉, 布置	vi. 快速行进	adv. 急速地
@@ -11828,7 +11828,7 @@ postboy	10	'pәjstbɔi	n. 用驿车送信的人
 postbrachial	10	,pәust'breikiәl	a. 后臂的	n. 后臂脉(蜉蝣)
 postbrachium	10	pәust'breikiәm	后臂, 下丘臂
 postcard	4	'pәustkɑ:d	n. 明信片
-postcards	10	ˈpəustkɑ:dz	n. 明信片( postcard的复数形式 )
+postcards	4	ˈpəustkɑ:dz	n. 明信片( postcard的复数形式 )	n. 明信片
 postcavae	10	,pəust'keivi:	n. postcava的变形
 postcentral	10	pәust'sentrәl	中央后的, 中枢后的
 postcentrum	10	pәust'sentrәm	后椎体
@@ -11842,7 +11842,7 @@ postclimax	10	pәust'klaimæks	[生态]超演替顶极, 超[后]顶极(植物)�
 postclitic	10	pәjst'klitik	n. [语]后附着词,重读词后词
 postclypeus	10	pәust'klipiәs	(昆虫)后唇基
 postcode	7	'pәustkәud	n. 邮政编码
-postcodes	10	ˈpəustkəudz	n. 邮政编码( postcode的复数形式 )
+postcodes	7	ˈpəustkəudz	n. 邮政编码( postcode的复数形式 )	n. 邮政编码
 postcoila	10	pәust'kɔilә	(pl. postcoilae )后关点窝
 postcolon	10	,pәust'kәulәn	后结肠
 postcolonial	6	,pәjstkә'lәjnjәl,-ni-	a. 殖民地时期之后的
@@ -11861,9 +11861,9 @@ postcubitus	10	pәust'kju:bitәs	后肘脉, 第一臀脉
 postcure	10	'pәjstkjjә(r)	n. (塑料的)后固化
 postdam	10	pәust'dæm	后堤
 postdate	9	.pәust'deit	vt. 填迟...的日期	n. 事后日期
-postdated	10	ˈpəustˈdeitid	v. 填迟…的日期( postdate的过去式和过去分词 )
-postdates	10	ˈpəustˈdeits	v. 填迟…的日期( postdate的第三人称单数 )
-postdating	10	ˈpəustˈdeitɪŋ	v. 填迟…的日期( postdate的现在分词 )
+postdated	9	ˈpəustˈdeitid	v. 填迟…的日期( postdate的过去式和过去分词 )
+postdates	9	ˈpəustˈdeits	v. 填迟…的日期( postdate的第三人称单数 )
+postdating	9	ˈpəustˈdeitɪŋ	v. 填迟…的日期( postdate的现在分词 )
 postdental	10	,pәust'dentl	齿后音, 后齿音, 齿槽音
 postdeterminer	10	,pәust,di'tә:minә	指示词后词
 postdiluvial	10	,pәustdai'lu:viәl	[地质]后洪积世
@@ -11873,7 +11873,7 @@ postdoctoral	7	pәust'dɒktәrәl	a. 博士后的
 postdoctorate	10	pəʊst'dɒktərɪt	n. 博士后研究人员	a. 博士学位取得后的
 postdorsulum	10	,pәust'dɔ:sjulәm	后胸间片
 postecdysis	10	,pәust'ekdisis	脱皮后期
-posted	7		v. 贴出；布置；通告（post的过去分词）
+posted	1		v. 贴出；布置；通告（post的过去分词）	n. 柱, 杆, 准星, 邮件, 邮政, 标竿, 职位, 岗位, 哨所, 兵营	vt. 张帖, 邮递, 公布, 登入帐, 使熟悉, 布置	vi. 快速行进
 posteen	10	pәu'sti:n	n. 阿富汗羊皮大衣
 postemergence	10	,pәjsti'm\\\\:dʒәns	a. (农作物)出苗后至成熟前的, 苗期使用(或发生)的
 postemphasis	10	pәust'emfәsis	后加重
@@ -11892,7 +11892,7 @@ posteriomost	10	pәu'stiәriәmәust	(时间、顺序或位置)最后的
 posterior	6	pɒ'stiәriә	a. 在后的, 其次的, 后面的	n. 后部, 臀部
 posteriority	10	pɒ.stiәri'ɒriti	n. 在后, 在后的位置, 在后的日期
 posteriorly	8		adv. 以后, 后面, 其次
-posteriors	10	pɒs'tɪərɪəz	n. 身体后部, 臀部( posterior的名词复数 )
+posteriors	6	pɒs'tɪərɪəz	n. 身体后部, 臀部( posterior的名词复数 )
 posterity	6	pɒ'steriti	n. 子孙, 后裔	[法] 子嗣, 后代, 后裔
 postern	9	'pәustәn	n. 后门, 便门, 旁门	a. 后面的, 后门的, 便门的
 posteroanterior	10	,pɔstәrәuæn'tiәriә	前后方向的
@@ -11905,7 +11905,7 @@ posteromedian	10	,pɔstәrәu'mi:djәn	后正中的
 posterotemporal	10	,pɔstәrәu'tempәrәl	后颞颥骨(的)
 posteroventrad	10	,pɔstәrәu'ventræd	后前向的, 背腹向的
 posteroventrals	10	,pɔstәrәu'ventrәlz	(双翅目昆虫)后下鬃
-posters	10	'pəʊstəz	n. 招贴, 海报( poster的复数形式 ); 印成的大幅画
+posters	3	'pəʊstəz	n. 招贴, 海报( poster的复数形式 ); 印成的大幅画
 postestrus	10	pәust'estrәs	动情后期
 postexilic	10	,pәjste^'zilik,-ek'si-	a. 放逐到巴比伦后的
 postface	10	'pәustefis	n. 刊后语
@@ -11930,7 +11930,7 @@ postglenoid	10	pәust'^lenɔid	a. 关节盂后的	n. 下颌窝后
 postgnathal	10	pәust'neiθәl	后颚的
 postgrad	10	ˈpəʊstgræd	n. 研究所人数； 官方网站
 postgraduate	4	'pәust'^rædjuit, 'pәust'^rædʒuit	a. 大学毕业后的, 大学研究院的	n. 研究生
-postgraduates	10	pəʊstɡ'rædʒʊəts	n. 研究生( postgraduate的复数形式 )
+postgraduates	4	pəʊstɡ'rædʒʊəts	n. 研究生( postgraduate的复数形式 )
 postgula	10	,pɔst'^ju:lә	(革翅目)后外咽片
 postharvest	10	'pәjst'hɑ:vist	a. 收割期后的,用于采收后的
 posthaste	10	'pәust'heist	n. 火速	a. 火速的
@@ -11960,8 +11960,8 @@ postilling	10	'pɔstil	n. (基督教《圣经》的)旁注；批注；注解；�
 postillion	10	pɔs'tiljәn	n. 左马驭者
 postimpulse	10	,pәust'impʌls	脉冲后的
 postindustrial	10	pəʊs'tɪndʌstrɪəl	a. 后工业化的, 工业化后的
-posting	6	'pәustiŋ	[计] 记入, 记录, 稿件, 邮件	[经] 过帐, 誊入总帐
-postings	10	'pəʊstɪŋz	n. 任命, 委派( posting的复数形式 )
+posting	1	'pәustiŋ	[计] 记入, 记录, 稿件, 邮件	[经] 过帐, 誊入总帐
+postings	1	'pəʊstɪŋz	n. 任命, 委派( posting的复数形式 )
 postinjection	10	,pәustin'dʒekʃәn	后注入
 postirradiation	10	,pəʊstɪ,reɪdɪ'eɪʃən	n. 辐照后
 postlabium	10	,pәust'leibjәm	后下唇, 后颏
@@ -11978,11 +11978,11 @@ postmagmatic	10	,pәustmæ^'mætik	[地质]岩浆(期)后的
 postman	6	'pәustmәn	n. 邮递员	[法] 邮递员, 理财法庭的高级律师
 postmarital	10	'pәjst'mæritәl	a. 婚姻结束后(发生)的
 postmark	8	'pәustmɑ:k	n. 邮戳	vt. 盖邮戳于
-postmarked	10	'pəʊstmɑːkt	a. 有邮戳的；盖邮戳的
+postmarked	8	'pəʊstmɑːkt	a. 有邮戳的；盖邮戳的
 postmarking	10	'pəʊs(t)mɑːk	vt. 在（邮件）上盖…的邮戳	n. 邮戳
-postmarks	10	ˈpəʊstˌmɑ:ks	n. （信件或包裹上的）邮戳( postmark的复数形式 )
+postmarks	8	ˈpəʊstˌmɑ:ks	n. （信件或包裹上的）邮戳( postmark的复数形式 )
 postmaster	7	'pәust.mɑ:stә	n. 邮政局长	[计] 邮件主管员
-postmasters	10	ˈpəʊstˌmæstəz	n. 邮政局长( postmaster的复数形式 )
+postmasters	7	ˈpəʊstˌmæstəz	n. 邮政局长( postmaster的复数形式 )
 postmastership	10	'pəʊstmɑ:stəʃɪp	n. 邮政局长的职位[任期]
 postmaturity	10	,pәustmә'tjuәriti	过度成熟(现象)
 postmaximum	10	pәust'mæksimәm	峰后时间
@@ -12044,12 +12044,12 @@ postpleuron	10	,pәust'pluәrɔn	后侧片
 postpodosoma	10	,pәust,pɔdә'sәumә	后足体
 postpon	7	pəs'pɒn	[医]推迟, 延迟, 搁置
 postpone	4	pәust'pәun	vt. 延迟, 使延期, 缓办, 搁延	vi. 延缓, 延缓发作
-postponed	8	ˌpəʊst'pəʊnd	vt.& vi. 延期, 缓办, （使）延迟	vt. 把…放在次要地位; [语]把…放在后面（或句尾）	vi. （疟疾等）延缓发作（或复发）
+postponed	4	ˌpəʊst'pəʊnd	vt.& vi. 延期, 缓办, （使）延迟	vt. 把…放在次要地位; [语]把…放在后面（或句尾）	vi. （疟疾等）延缓发作（或复发）
 postponement	6	pәust'pәunmәnt	n. 延迟, 延期	[法] 延期, 延迟
-postponements	10	pəustˈpəunmənts	n. 延期, 推迟( postponement的复数形式 ); 延期的事
+postponements	6	pəustˈpəunmənts	n. 延期, 推迟( postponement的复数形式 ); 延期的事
 postponer	10	pəs'pəʊnər	延迟者, 使延缓者
-postpones	10	ˌpəustˈpəunz	v. 延期, 推迟( postpone的第三人称单数 )
-postponing	10	'pəʊst'pəʊnɪŋ	v. 延期, 推迟( postpone的现在分词 )
+postpones	4	ˌpəustˈpəunz	v. 延期, 推迟( postpone的第三人称单数 )
+postponing	7	'pəʊst'pəʊnɪŋ	v. 延期, 推迟( postpone的现在分词 )
 postpose	10	'pəʊstpəʊz	a. 用在后面的
 postposed	10	pəust'pəuz	a. 用在后面的
 postposing	10	pəust'pəuz	a. 用在后面的
@@ -12068,7 +12068,7 @@ postscalenus	10	pәustskei'li:nәs	后斜角肌
 postscenium	10	'pәust'si:niәm	(戏院的)后台
 postscript	6	'pәustskript	n. 附言	[计] PostScript页面描述语言
 postscripted	10	'pəʊs(t)skrɪpt	n. 附言；又及
-postscripts	10	ˈpəustskripts	n. （信末签名后的）附言, 又及( postscript的复数形式 ); （正文后的）补充说明
+postscripts	6	ˈpəustskripts	n. （信末签名后的）附言, 又及( postscript的复数形式 ); （正文后的）补充说明
 postscutellum	10	pəʊskju:'teləm	后小盾片
 postseason	5	pəʊst'si:zn	n. 赛季后
 postsecondary	6		高等教育
@@ -12094,17 +12094,17 @@ posttympanic	10	,pәusttim'pænik	n. 鼓室后部分	a. 鼓室后的
 postulancy	10	'pɒstjʊlənsɪ	n. 申请期 ; (宗教职位等的)见习候补；见习候补期
 postulant	9	'pɒstʃәlәnt	n. 申请人
 postulate	5	'pɒstjuleit	n. 假定, 基本条件	vt. 要求, 假定
-postulated	8	ˈpɔstʃəˌleɪtid	v. 假定, 假设( postulate的过去式和过去分词 )
-postulates	10	ˈpɔstʃəˌleɪts	v. 假定, 假设( postulate的第三人称单数 )
-postulating	10	ˈpɔstʃəˌleɪtɪŋ	v. 假定, 假设( postulate的现在分词 )
+postulated	5	ˈpɔstʃəˌleɪtid	v. 假定, 假设( postulate的过去式和过去分词 )
+postulates	5	ˈpɔstʃəˌleɪts	v. 假定, 假设( postulate的第三人称单数 )
+postulating	5	ˈpɔstʃəˌleɪtɪŋ	v. 假定, 假设( postulate的现在分词 )
 postulation	9	.pɒstʃә'leiʃәn	n. 假定	[经] 假定, 要求
 postulator	10	'pɒstʃәleitә	n. 假定者, 要求者
 postural	8	'pɒstʃәrәl	a. 姿势的, 位置的	[医] 姿势的, 体位的
 posture	4	'pɒstʃә	n. 姿势, 态度, 情形, 形势	vt. 作...的姿势	vi. 作姿势
-postured	10	ˈpɔstʃəd	v. 做出某种姿势( posture的过去式和过去分词 )
+postured	4	ˈpɔstʃəd	v. 做出某种姿势( posture的过去式和过去分词 )
 posturer	10	'pɔstʃәrә	n. 装腔作势的人, 擅长作出怪样的卖艺人
-postures	10	ˈpɔstʃəz	n. 姿势( posture的名词复数 ); 看法; 态度; 立场	v. 做出某种姿势( posture的第三人称单数 )
-posturing	7	ˈpɒstʃərɪŋ	v. 做出某种姿势( posture的现在分词 )
+postures	4	ˈpɔstʃəz	n. 姿势( posture的名词复数 ); 看法; 态度; 立场	v. 做出某种姿势( posture的第三人称单数 )
+posturing	4	ˈpɒstʃərɪŋ	v. 做出某种姿势( posture的现在分词 )
 posturize	10	'pɔstʃәraiz	vi. 摆姿势
 posturography	10	pɔstju'rɔ^rәfi	姿势描记术
 postuterine	10	pәust'ju:tәrain	子宫后的
@@ -12173,7 +12173,7 @@ potato worm	4	pəˈteitəu wə:m	马铃薯叶虫
 potatory	10	'pәutәtәri	a. 饮酒的, 嗜酒的
 potatotrap	10	pә'teitәjtræp	n. <美俚>嘴
 potawatomi	10	,pɔtə'wɔtəmi	n. 帕塔瓦米语；美国帕塔瓦米族印第安人
-potbellied	10	'pɒtbelid	a. 大腹便便的, 大肚子的
+potbellied	9	'pɒtbelid	a. 大腹便便的, 大肚子的
 potbelly	9	'pɒtbeli	n. 大肚子, 大肚子的人, 圆火炉
 potboil	10	'pɒtbɒil	v. (为生计)匆促草率写作(或绘画)
 potboiler	8	'pɒtbɒilә	n. (以糊口而写的)粗制滥造文艺作品, 粗制滥造作品的人
@@ -12188,17 +12188,17 @@ potence	10	'pәutәns	n. 力量, 权力, 效力
 potency	5	'pәutәnsi	n. 力量, 权力, 效力	[化] 能力
 potent	4	'pәutnt	a. 有力的, 有说服力的, 有效的	[医] 有力的, 有性交能力的
 potentate	8	'pәutәnteit	n. 有权的人, 有势力的人, 统治者
-potentates	10	ˈpəʊtnˌteɪts	n. 君主, 统治者( potentate的复数形式 ); 有权势的人
+potentates	8	ˈpəʊtnˌteɪts	n. 君主, 统治者( potentate的复数形式 ); 有权势的人
 potential	2	pә'tenʃәl	n. 潜在性, 可能性, 潜力, 潜能, 势, 位	a. 有潜力的, 可能的, 潜在的
-potentialities	10	pəˌtenʃiˈælitiz	n. 可能力, （用复数）潜能, 潜力。可能性( potentiality的复数形式 ); 潜势力
+potentialities	7	pəˌtenʃiˈælitiz	n. 可能力, （用复数）潜能, 潜力。可能性( potentiality的复数形式 ); 潜势力
 potentiality	7	pәu.tenʃi'æliti	n. 潜在性, 可能性
 potentialize	10	pә'tenʃәlaiz	vt. 使成为潜在的, 使成为位能, 使成为势能	[医] 增强, 强化
 potentially	3	pә'tenʃәli	adv. 可能地, 潜在地
-potentials	10	pə'tenʃlz	n. 潜力( potential的复数形式 ); 电位; [电子学]电势
+potentials	2	pə'tenʃlz	n. 潜力( potential的复数形式 ); 电位; [电子学]电势
 potentiate	9	pә'tenʃieit	vt. 赋与力量, 加强	vi. 有加强作用
-potentiated	10	pəuˈtenʃieitid	v. 使强有力, 增强（尤指药物）效能( potentiate的过去式和过去分词 ); 使可能
-potentiates	10	pəuˈtenʃieits	v. 使强有力, 增强（尤指药物）效能( potentiate的第三人称单数 ); 使可能
-potentiating	10	pəuˈtenʃieitɪŋ	v. 使强有力, 增强（尤指药物）效能( potentiate的现在分词 ); 使可能
+potentiated	9	pəuˈtenʃieitid	v. 使强有力, 增强（尤指药物）效能( potentiate的过去式和过去分词 ); 使可能
+potentiates	9	pəuˈtenʃieits	v. 使强有力, 增强（尤指药物）效能( potentiate的第三人称单数 ); 使可能
+potentiating	9	pəuˈtenʃieitɪŋ	v. 使强有力, 增强（尤指药物）效能( potentiate的现在分词 ); 使可能
 potentiation	8	pә,tenʃi'eiʃәn	n. 加强, 有提高效力的作用, 有加强的作用, 使更有效力, 强化
 potentilla	9	,pәutәn'tilә	n. [植]委陵菜
 potentiodynamic	10	pә'tenʃiә,dai'næmik	动电位的
@@ -12222,10 +12222,10 @@ pothering	10	ˈpɔðərɪŋ	v. （使）紧张不安, （使）焦虑( pother的
 pothers	10	ˈpɔðəz	v. （使）紧张不安, （使）焦虑( pother的第三人称单数 ); 喧闹, 忙乱
 potholder	9	'pɔt,hәjldә(r)	n. 用以握持热锅的布垫子或厚布
 pothole	6	'pɒthәul	n. 壶穴
-potholed	8	'pɒthəʊld	到处是坑的, 崎岖不平的
+potholed	6	'pɒthəʊld	到处是坑的, 崎岖不平的
 potholer	10	'pɒthəʊlə(r)	探坑[洞]的人
 potholers	10	'pɔthəulə	n. 洞穴探险者
-potholes	10	'pɒthəʊlz	n. 壶穴( pothole的复数形式 )
+potholes	6	'pɒthəʊlz	n. 壶穴( pothole的复数形式 )	n. 壶穴
 pothook	10	'pɒthuk	n. S形锅钩
 pothouse	10	'pɔthajs	n. 小酒馆, 小旅馆
 pothunter	9	'pɒthʌntә	n. 任意捕杀鸟兽者, 逐奖参赛者, 业余考古学家
@@ -12233,7 +12233,7 @@ potiche	10	pәu'ti:ʃ	n. (中国式或日本式)大瓷花瓶,瓷缸
 potichomania	10	,pɔtiʃә'm einiә	n. 彩绘瓷器仿制 (法)
 potin	10	'pәutin	铜锌锡合金
 potion	6	'pәuʃәn	n. 饮剂, 饮料, 一次饮用量, 一服, 一剂	[医] 饮剂
-potions	10	ˈpəʊʃənz	n. （药物、毒物或有魔力的）饮料( potion的复数形式 )
+potions	6	ˈpəʊʃənz	n. （药物、毒物或有魔力的）饮料( potion的复数形式 )
 potlatch	8	'pɒtlætʃ	n. 炫财冬宴
 potlead	10	'pɔtled	石墨
 potline	10	'pɔtlain	n. (制铝用的)电解电池列
@@ -12246,7 +12246,7 @@ potometer	10	pә'tɔmitә	n. (测量植物散发作用的)散发计
 potoo	10	pə'tu:	林鸱
 potpie	9	'pɒtpai	n. 肉馅饼
 potpourri	7	pәu'puri(:)	n. 混合物, 杂曲, 混成曲, 杂集, 大杂烩
-potpourris	10	ˌpəʊpʊˈri:z	n. <法>百花香（指放在罐内的干燥花瓣和香料混合物
+potpourris	7	ˌpəʊpʊˈri:z	n. <法>百花香（指放在罐内的干燥花瓣和香料混合物
 potrero	10	pә'trerәu	沿岸淤积埂, 沿岸泥沙垅
 potroom	10	'pɔtru:m	电解车间
 potsdam	8	'pɒtsdæm	n. 波茨坦
@@ -12254,23 +12254,23 @@ potsdamer	9	'pɔtsdæm; 'pɔ:tsdɑ:m	波茨坦(德国东北部城市)；波茨�
 potshard	10	'pɔt-ʃɑ:d	n. (现尤指考古发现的)陶瓷碎片 [亦作 potsherd]
 potsherd	8	'pɒtʃә:d	n. 陶器碎片
 potshot	8	'pɒtʃɒt	n. 乱射, 射击, 肆意抨击	v. 乱射, 射击, 肆意抨击
-potshots	10	ˈpɔtʃɔts	v. 胡乱射击( potshot的第三人称单数 ); （对某事物的）随便一试
+potshots	8	ˈpɔtʃɔts	v. 胡乱射击( potshot的第三人称单数 ); （对某事物的）随便一试
 potsticker	10	'pɒtstɪkər	n. 锅贴（一种中国食品）
 potstill	10	'pɔtstil	n. 罐(式蒸)馏器
 potsy	10	'pɔtsi	[美方](=hopotsy scotch)小孩(独脚)跳踢石子的游戏, “踢房子”游戏, “跳方”游戏
 pott	10	pɔt	n. 375×312mm纸张
 pottage	9	'pɔtidʒ	n. 浓汤
-potted	6	'pɒtid	a. 盆栽的, 罐装的
+potted	3	'pɒtid	a. 盆栽的, 罐装的
 potteen	10	pɔ'ti:n	n. 私酿的威士忌
 potter	5	'pɒtә	n. 陶工, 制陶工人
-pottered	10	ˈpɔtəd	v. 懒散地工作, 漫无目的地走动( potter的过去式和过去分词 )
-potteries	10	ˈpɔtəriz	n. 陶器( pottery的名词复数 ); 陶器厂; 陶土; 陶器制造（术）
-pottering	10	ˈpɔtərɪŋ	v. 懒散地工作, 漫无目的地走动( potter的现在分词 )
-potters	9		n. [陶瓷] 陶工（potter的复数）	v. 闲逛（potter的单数第三人称）
+pottered	5	ˈpɔtəd	v. 懒散地工作, 漫无目的地走动( potter的过去式和过去分词 )
+potteries	4	ˈpɔtəriz	n. 陶器( pottery的名词复数 ); 陶器厂; 陶土; 陶器制造（术）
+pottering	5	ˈpɔtərɪŋ	v. 懒散地工作, 漫无目的地走动( potter的现在分词 )
+potters	5		n. [陶瓷] 陶工（potter的复数）	v. 闲逛（potter的单数第三人称）
 pottery	4	'pɒtәri	n. 陶器, 陶器厂	[化] 陶器
 pottier	10	'pɔti	a. potty的变形	a. 傻的; 有些疯狂的; 拼命追求的; 着迷的
-potties	10	ˈpɔtiz	n. 便壶( potty的复数形式 )
-potting	9	'pɔtiŋ	[化] 嵌铸
+potties	7	ˈpɔtiz	n. 便壶( potty的复数形式 )	a. 微小的, 不足道的	n. 便壶
+potting	3	'pɔtiŋ	[化] 嵌铸
 pottle	10	'pɔtl	n. 半加仑, 半加仑的酒
 potto	10	'pɔtәu	(pl. pottos)[动](中非的)树熊猴
 potts	8		波茨
@@ -12282,8 +12282,8 @@ potwalloper	10	'pɔt,wɔlәpә(r)	n. [英史]户主选举人 ( 亦称 potwaller)
 potzer	10	'pɔtsә(r)	n. <美俚>棋艺平平的棋手,业余棋手
 pou	7		abbr. piss on you 在你身上小便, 侮辱你
 pouch	5	pautʃ	n. 小袋, 小包, 眼袋, 邮袋, 育儿袋	vt. 装...入袋中, 使成袋状	vi. 成袋状
-pouched	10	'pautʃt	a. 有袋的
-pouches	10	paʊtʃiz	n. （放在衣袋里或连在腰带上的）小袋( pouch的名词复数 ); （袋鼠等的）育儿袋; 邮袋; （某些动物贮存食物的）颊袋
+pouched	5	'pautʃt	a. 有袋的
+pouches	5	paʊtʃiz	n. （放在衣袋里或连在腰带上的）小袋( pouch的名词复数 ); （袋鼠等的）育儿袋; 邮袋; （某些动物贮存食物的）颊袋
 pouchitis	8		n. 慢性肠炎; 结肠袋炎
 pouchy	10	'pajtʃi	a. 有袋的, 袋形的
 poud	10	pu:d	n. 俄国的重量单位
@@ -12304,14 +12304,14 @@ poult	10	pәult	n. 幼禽
 poult-de-soie	10	'pu:dә'swɑ:	n. 波纹绸, 绉绸
 poulterer	10	'pәultәrә	n. 家禽贩
 poultice	8	'pәultis	n. 泥罨剂	vt. 敷泥罨剂于
-poulticed	10	'pəʊltɪs	n. 膏状药；湿敷药物	vt. 敷糊药于
-poultices	10	ˈpəultisiz	n. 膏状药( poultice的名词复数 )
-poulticing	10	'pəʊltɪs	n. 膏状药；湿敷药物	vt. 敷糊药于
+poulticed	8	'pəʊltɪs	n. 膏状药；湿敷药物	vt. 敷糊药于
+poultices	8	ˈpəultisiz	n. 膏状药( poultice的名词复数 )
+poulticing	8	'pəʊltɪs	n. 膏状药；湿敷药物	vt. 敷糊药于
 poulton	9		n. (Poulton)人名；(英)波尔顿；(法)普尔东
 poultry	5	'pәultri	n. 家禽
 pounce	6	pauns	n. 猛扑, 爪	vi. 猛扑, 突袭	vt. 扑住
-pounced	10	paʊnst	v. 突然袭击( pounce的过去式和过去分词 ); 猛扑; 一眼看出; 抓住机会（进行抨击）
-pounces	10	paʊnsiz	v. 突然袭击( pounce的第三人称单数 ); 猛扑; 一眼看出; 抓住机会（进行抨击）
+pounced	6	paʊnst	v. 突然袭击( pounce的过去式和过去分词 ); 猛扑; 一眼看出; 抓住机会（进行抨击）
+pounces	6	paʊnsiz	v. 突然袭击( pounce的第三人称单数 ); 猛扑; 一眼看出; 抓住机会（进行抨击）
 pound	1	paund	n. 磅, 英镑, 重击, 鱼塘, 拘留所, 兽栏	vt. 强烈打击, 捣烂, 监禁, 关入栏内	vi. 连续重击, 苦干
 pound brass	4		发电报,按电键
 pound cake	3	paund keik	n. 磅饼, 重糖重油蛋糕, <美俚>甜妞儿
@@ -12326,11 +12326,11 @@ pound up	1		捣碎：
 pound-foolish	10	'pajnd'fu:liʃ	a. 大数目上马虎的, 大事情上糊涂的
 poundage	8	'paundidʒ	n. 以一英镑收取的佣金, 以磅计费数, 以磅计数的重量	[法] 磅税, 待领场, 家畜赎领费
 poundcake	10	paʊnd'keɪk	n. 磅饼
-pounded	8		a. 捣碎的
+pounded	1		a. 捣碎的
 pounder	8	'paundә	n. 一磅重的东西, 捣碎者, 杵, 捣具, 重...磅的东西
-pounders	10	'paʊndə	n. 捣具；一磅重的东西；杵	n. (Pounder)人名；(英、西)庞德尔
-pounding	5	'pәundiŋ	n. 重击；重击声
-pounds	8	paundz	n. 磅, 英镑；重击（pound复数形式）
+pounders	8	'paʊndə	n. 捣具；一磅重的东西；杵	n. (Pounder)人名；(英、西)庞德尔
+pounding	1	'pәundiŋ	n. 重击；重击声
+pounds	1	paundz	n. 磅, 英镑；重击（pound复数形式）
 pour	2	pɒ:	n. 流出, 倾泻, 骤雨	vt. 倒, 灌, 注, 倾泻, 诉说, 倾吐	vi. 倾泻, 蜂涌而来, 下大雨
 pour down	2	pɔ: daun	流下, （雨）倾盆而下; 向下倾注; 倾泻而下; 奔泻
 pour in	2		大量流入,源源而来
@@ -12341,20 +12341,20 @@ pour oneself through	5		从…钻出来
 pour out	2	pɔ: aut	倒出; 使流出; 涌出; 倾诉
 pourable	10	'pɔ:rәbl	a. 可倾倒的, 流动通畅的
 pourboire	10	'puәbwɑ:	n. <法>酒钱, 赏钱
-poured	8	pɔ:d	v. 涌出( pour的过去式和过去分词 ); 倾, 倒; 涌流; 倾泻
+poured	2	pɔ:d	v. 涌出( pour的过去式和过去分词 ); 倾, 倒; 涌流; 倾泻
 pourer	10	'pɔ:rә	n. 倒茶水的人, 浇注工
-pouring	6	'pɔ:riŋ	[机] 浇铸, 浇注
+pouring	2	'pɔ:riŋ	[机] 浇铸, 浇注
 pourparler	10	puә'pɑ:lei	n. 预备洽商, 预备交涉
 pourpoint	10	'puәpɔint	n. (14-15世纪时的)男式紧身棉衣
-pours	10	pɔ:z	v. 涌出( pour的第三人称单数 ); 倾, 倒; 涌流; 倾泻
+pours	2	pɔ:z	v. 涌出( pour的第三人称单数 ); 倾, 倒; 涌流; 倾泻
 poussette	10	pu:'set	n. 环形舞步	vi. 跳环形舞步
 poussie	10	'pu:si	n. <苏格兰>猫, 小猫
 poussin	8	pu:'sæŋ	n. (肉食用的)小鸡,童子鸡
 pout	7	paut	n. 撅嘴, 生气, 条鳕	v. 撅嘴
-pouted	10	paʊtid	v. 撅（嘴）( pout的过去式和过去分词 )
+pouted	7	paʊtid	v. 撅（嘴）( pout的过去式和过去分词 )	n. 撅嘴, 生气, 条鳕	v. 撅嘴
 pouter	10	'pautә	n. 撅嘴生气的人, 球胸鸽
-pouting	9	paʊtɪŋ	v. 撅（嘴）( pout的现在分词 )
-pouts	10	paʊts	n. 撅嘴, 生气( pout的名词复数 )	v. 撅（嘴）( pout的第三人称单数 )
+pouting	7	paʊtɪŋ	v. 撅（嘴）( pout的现在分词 )	n. 撅嘴, 生气, 条鳕	v. 撅嘴
+pouts	7	paʊts	n. 撅嘴, 生气( pout的名词复数 )	v. 撅（嘴）( pout的第三人称单数 )
 pouty	8	'pauti	a. 生气的, 鼓起的
 povera	10	'pɔvәrә	a. [画]概念派的
 povertician	10	,pɔvә'tiʃәn	n. <美>(尤指从中谋取私利的)政府反贫困项目工作人员
@@ -12376,10 +12376,10 @@ powder room	3		火药舱;女更衣室,女卫生间
 powder snow	3	ˈpaudə snəu	粉末（状）雪
 powder with	3		v. 洒粉于
 powder-puff	10	'paʊdərp'ʌf	n. 花拳绣腿
-powdered	5	'paudәd	a. 弄成粉末的, 粉状的	[医] 粉状的
-powdering	10	'paudәriŋ	n. 分型粉；满幅点子花纹
+powdered	3	'paudәd	a. 弄成粉末的, 粉状的	[医] 粉状的
+powdering	3	'paudәriŋ	n. 分型粉；满幅点子花纹
 powderless	10	'pajdәlis	a. 不用粉的, 无粉的
-powders	10	ˈpaudəz	n. 粉, 粉末( powder的名词复数 ); 粉状物质
+powders	3	ˈpaudəz	n. 粉, 粉末( powder的名词复数 ); 粉状物质
 powdery	7	'paudәri	a. 粉的, 粉状的
 powell	4	'pәuәl, 'pauәl	n. 鲍威尔（英国物理学家）
 powellite	10	pa'ʊəlaɪt	钼钨钙矿
@@ -12393,14 +12393,14 @@ power chord	4		强力和弦
 power company	1	ˈpauə ˈkʌmpəni	电力公司
 power dam	4		水力发电所
 power dive	4	ˈpauə daiv	（飞机）不关机俯冲, 带油门俯冲
-power dressing	4		（为显示身份的）显贵穿着, 商界要员打扮
+power dressing	2		（为显示身份的）显贵穿着, 商界要员打扮
 power drill	4	ˈpauə dril	机械钻
 power failure	2		停电
 power generation	2	ˈpauə ˌdʒenəˈreiʃən	发电
 power grid	4	ˈpauə grɪd	电力网; 电网
 power law	1	ˈpauə lɔ:	幂定律，幂律
 power line	1		[计] 电源线, 电力线
-power loading	5	ˈpauə ˈləʊdɪŋ	动力负载
+power loading	3	ˈpauə ˈləʊdɪŋ	动力负载
 power loom	4	ˈpauə lu:m	n. 动力织布机
 power meter	3	ˈpauə ˈmi:tə	功率表，功率测量计，瓦特表
 power module	2	ˈpauə ˈmɔdju:l	电源块，电源组
@@ -12409,7 +12409,7 @@ power plant	1		发电厂	[化] 动力车间
 power play	1	ˈpauə pleɪ	n. （球赛）集中攻势, （政治）高压攻势
 power point	1	ˈpauə pɔint	n. <英>电源插座
 power politics	1	ˈpauə ˈpɔlitiks	n. 强权政治
-power saw	4	ˈpauə sɔ:	n. 动力锯
+power saw	1	ˈpauə sɔ:	n. 动力锯
 power service	1	ˈpauə ˈsɜːvɪs	供电业务，能量供应
 power shopper	4		重视时间、快速高效完成购物的人
 power shovel	5	ˈpauə ˈʃʌvl	动力铲, 机铲, 铲土机; 掘土机; 电铲
@@ -12422,7 +12422,7 @@ power system	1	ˈpauə ˈsistəm	电力系统，动力系统
 power train	2	ˈpauə trein	传动系
 power user	1		计算机高要求用户
 power walk	1	ˈpauə wɔ:k	n. “劲走”或称“快走”即：大跨步地行走
-power walking	3		（为锻炼而进行的）快走, 疾走
+power walking	1		（为锻炼而进行的）快走, 疾走
 power worker	1		发电厂工人
 power-assisted	10	,pauərə'sistid	a. 助力的；利用动力的
 power-dive	10	'pajәdaiv	v. (使)俯冲骤降
@@ -12442,13 +12442,13 @@ powerball	10	'paʊərbɔ:l	强力球（美国的全国性彩票）
 powerboat	8	'pauәbәut	n. 机动艇
 powerboater	10	'paʊəbəʊt	n. [美国英语] = motorboat
 powerdriven	10	ˊpauәdrivn	a. 动力传动的
-powered	6	'pauәd	a. 有动力装置的, 用动力推动的, 产生动力的, 产生...动力的
+powered	1	'pauәd	a. 有动力装置的, 用动力推动的, 产生动力的, 产生...动力的
 powerful	2	'pauәful	a. 有力的, 有权力的, 强大的	[机] 强力的
 powerfully	5		adv. 强有力, 强大, 效力大, 有权威, 权力大, 有影响, 很多, 相当, 非常
 powerfully-built	10	ˈpaʊəfəlɪ bilt	奘
 powerfulness	10	ˊpauәfulnis	n. 有力;强烈
 powerhouse	5	'pauәhaus	n. 发电所, 动力室, 精力旺盛的人, 办事效率高的机构
-powerhouses	10	ˈpaʊəˌhaʊsiz	n. 强大的集团[组织]( powerhouse的复数形式 ); 精力充沛的人, 身强力壮的人
+powerhouses	5	ˈpaʊəˌhaʊsiz	n. 强大的集团[组织]( powerhouse的复数形式 ); 精力充沛的人, 身强力壮的人
 powerless	5	'pauәlis	a. 无力的, 无权的, 无效能的
 powerlessly	10	'paʊəlɪslɪ	adv. 无权力地, 无力量地
 powerlessness	7	'paʊələsnəs	n. 无力, 无能为力
@@ -12457,17 +12457,17 @@ powerlifting	10	'pajә,liftiŋ	n. [体]力量举重(20世纪70 年代初从举�
 powerman	10	'pajәmәn	n. 发电机专业人员
 powerpc	6		n. IBM和Apple公司联合生产的个人台式机
 powerplant	9	'paʊərplɑ:nt	动力装置
-powers	8		n. 权势；力量（power的复数形式）
+powers	1		n. 权势；力量（power的复数形式）	n. 力, 体力, 力量, 势力, 动力, 权力, 强国, 乘方, 强度, 幂, 功率	vt. 使...有力量, 供以动力, 激励	[计] 乘幂; DOS外部命令:能控制许多电池电源计算机上的电源管理特性
 powerstation	10	paʊəs'teɪʃn	发电站
 powertrain	8		动力传动系
 powis	9		n. (Powis)人名；(英)波伊斯
 powwow	7	'pauwau	n. 帕瓦仪式, 巫师	vi. 举行帕瓦仪式, 商谈	vt. 用巫术医治
-powwowed	10	ˈpauwaud	v. 举行仪式, 行巫术, 用巫术医治( powwow的过去式和过去分词 )
-powwowing	10	ˈpauwauɪŋ	v. 举行仪式, 行巫术, 用巫术医治( powwow的现在分词 )
-powwows	10	ˈpauwauz	n. 巫师, 医师, （印地安人的）仪式( powwow的名词复数 )	v. 举行仪式, 行巫术, 用巫术医治( powwow的第三人称单数 )
+powwowed	7	ˈpauwaud	v. 举行仪式, 行巫术, 用巫术医治( powwow的过去式和过去分词 )
+powwowing	7	ˈpauwauɪŋ	v. 举行仪式, 行巫术, 用巫术医治( powwow的现在分词 )
+powwows	7	ˈpauwauz	n. 巫师, 医师, （印地安人的）仪式( powwow的名词复数 )	v. 举行仪式, 行巫术, 用巫术医治( powwow的第三人称单数 )
 powys	7	'pәuis	波厄斯郡[英国威尔士郡名]
 pox	7	pɒks	n. 痘病, 痘, 瘟疫	[医] 痘, 梅毒(俗名)
-poxed	10	pɒks	n. 痘；疹；发疹的疾病；瘟疫
+poxed	7	pɒks	n. 痘；疹；发疹的疾病；瘟疫
 poxing	10	pɒks	n. 痘；疹；发疹的疾病；瘟疫
 poxy	9	ˈpɒksi	a. 微不足道的；渺小的；低劣的
 poyntel	10	'pɔɪntel	菱形铺砌
@@ -12480,7 +12480,7 @@ pozzuolana	10	,pɔtsә'lɑ:nә	n. 火山灰(可用作水泥原料)
 pozzy	10	'pɔzi	n. <澳俚>职位,职务,差事
 ]=])
 B("pp", [=[
-pp	2		包裹邮递, 包裹邮件, 邮包, 包裹邮务处, 过去分词	[计] 并行打印, 并行处理器, 打印位置
+pp	1		包裹邮递, 包裹邮件, 邮包, 包裹邮务处, 过去分词	[计] 并行打印, 并行处理器, 打印位置
 ppd	8		a. 邮费付讫的
 ppg	8		abbr. 聚丙二醇；脉冲程序发生器（ programme pulse generator）
 ppl	8		abbr. 等离子体物理实验所[美]（Plasma Physics Laboratory）
@@ -12505,36 +12505,36 @@ practical application	2	ˈpræktikəl ˌæpliˈkeiʃən	实际应用
 practical art	2		实用艺术
 practical joke	3		恶作剧
 practical theology	3		实践神学
-practicalities	10	ˌpræktɪˈkælətɪz	n. 实践性( practicality的复数形式 ); 实际性; 实用性; 实际事物
+practicalities	6	ˌpræktɪˈkælətɪz	n. 实践性( practicality的复数形式 ); 实际性; 实用性; 实际事物
 practicality	6	.prækti'kæliti	n. 实际性, 实用性, 实际事物
 practicalize	10	'præktəkəlaɪz	vt. 使实用；使可行
 practically	3	'præktikli	adv. 几乎, 差不多, 事实上
-practicals	10	ˈpræktikəlz	n. 实习课, 实践课, 实验考核( practical的复数形式 )
+practicals	2	ˈpræktikəlz	n. 实习课, 实践课, 实验考核( practical的复数形式 )
 practicant	10	'præktikәnt	n. 从业者, 开业者
 practice	1	'præktis	n. 实践, 练习, 实行, 惯例, 习惯, 开业	v. 实践, 实行, 练习, 实习, 业务
 practice law	1		开业当律师
 practice medicine	2		开业当医生,行医
 practice on	1		以…作为实验对象;利用.欺骗
 practice teacher	1	ˈpræktis ˈti:tʃə	n. （本身还是学生的）实习老师
-practice teaching	2	ˈpræktis ˈti:tʃɪŋ	n. （师范院校学生的）教学实习, 试教
+practice teaching	1	ˈpræktis ˈti:tʃɪŋ	n. （师范院校学生的）教学实习, 试教
 practice test	1		模拟考试
 practice-teach	10	'præktisti:tʃ	vi. (师范学院或师范大学学生毕业前)从事教学实习
 practiced	6	'præktist	a. 有经验的, 熟练的, 精通的
 practicer	10	p'ræktɪsər	n. 练习者, 实践者
-practices	10	ˈpræktisiz	n. 练习( practice的名词复数 ); 实践; （医生或律师的）业务; 惯例
+practices	1	ˈpræktisiz	n. 练习( practice的名词复数 ); 实践; （医生或律师的）业务; 惯例
 practician	10	præk'tiʃәn	n. 富有经验的人, 开业者	[法] 开业者, 熟练者
-practicing	6	'præktisiŋ	a. 在工作的, 开业的
+practicing	1	'præktisiŋ	a. 在工作的, 开业的
 practicism	10	'præktisizәm	n. (只知埋头工作而不明确工作意义的)务实主义
 practicoinert	10	'præktikәji,n\\\\:t	n. [哲]实践惰性
 practicum	7	'præktikәm	n. 实习科目, 实习课
 practise	3	'præktis	v. 实践, 实行, 练习, 实习, 从事(职业)
 practise economy	3		勤俭节约
 practise on	3		利用
-practised	6	'præktist	a. 有经验的, 熟练的, 精通的
-practises	10	ˈpræktisiz	v. 练习( practise的第三人称单数 ); 实习; 积极从事; 执业
-practising	5		a. 在从事职业的, 在从事活动的
+practised	3	'præktist	a. 有经验的, 熟练的, 精通的
+practises	3	ˈpræktisiz	v. 练习( practise的第三人称单数 ); 实习; 积极从事; 执业
+practising	3		a. 在从事职业的, 在从事活动的
 practitioner	3	præk'tiʃәnә	n. 从业者, 开业者	[医] 行医者, 医师
-practitioners	10	prækˈtiʃənəz	n. 习艺者, 实习者( practitioner的复数形式 ); 从业者（尤指医师）
+practitioners	3	prækˈtiʃənəz	n. 习艺者, 实习者( practitioner的复数形式 ); 从业者（尤指医师）
 prad	10	præd	n. <主英俚>马
 pradesh	7		邦
 prado	8	'prɑ:dәu	n. 上流社会散步场；高级住宅区的林荫大道（尤指西语地区）
@@ -12561,7 +12561,7 @@ praetor	10	'pri:tә	n. 军事执政官, 行政长官	[法] 军事执政官, 主�
 praetorial	10	pri'tɔ:ri:əl	a. praetor的变形
 praetorian	9	pri:'tɔ:riәn	n. [古罗马]执政官阶级的人	a. 执政官的, 禁卫队的
 praetorianism	10	pri:'tɔ:riənizəm	n. 类似古罗马行政组织的体系
-praetorians	10	priː'tɔːrɪən	a. 执政官的；禁卫队的	n. 执政官阶级的人；罗马御卫队之一员
+praetorians	9	priː'tɔːrɪən	a. 执政官的；禁卫队的	n. 执政官阶级的人；罗马御卫队之一员
 praetorium	10	pri:'tɔ:riәm	帐幕, 帐篷
 praetorship	10	'pri:tәʃip	(古罗马)执政官职务,执政官任期
 praetrsonics	10	,pr:tә'sɔniks	极超短波晶体声学, 特超声(学)
@@ -12604,23 +12604,23 @@ praline	8	'prɑ:li:n	n. 干果糖
 pralltriler	10	'prɑ:ltrilә	(=inverted mordent)[音] 回波音
 pralltriller	10	'prɑ:l,trilә(r)	n. [音]逆波音
 pram	5	præm	n. 婴儿车, 平底船, (送牛奶用的)手推车
-prams	10	p'ræmz	n. <英, 口>（手推的）婴儿车( pram的复数形式 )
+prams	5	p'ræmz	n. <英, 口>（手推的）婴儿车( pram的复数形式 )
 prance	7	prɑ:ns	n. (马)腾跃, 昂首阔步	vi. 腾跃, 昂首阔步	vt. 使腾跃
-pranced	10	p'rɑ:nst	v. （马）腾跃( prance的过去式和过去分词 )
-prances	10	prænsiz	v. （马）腾跃( prance的第三人称单数 )
-prancing	9	prænsɪŋ	v. （马）腾跃( prance的现在分词 )
+pranced	7	p'rɑ:nst	v. （马）腾跃( prance的过去式和过去分词 )
+prances	7	prænsiz	v. （马）腾跃( prance的第三人称单数 )
+prancing	7	prænsɪŋ	v. （马）腾跃( prance的现在分词 )	n. (马)腾跃, 昂首阔步	vi. 腾跃, 昂首阔步	vt. 使腾跃
 prancy	10	'prɑ:nsi;'præ-	a. 腾跃的, 欢跃的
 prandial	10	'prændiәl	a. 一餐的, 正餐的	[医] 膳食的
 prang	9	præŋ	vt. 猛烈轰炸, 撞击	vi. 飞机坠毁	n. 猛炸, 坠毁
 pranidhana	10	,prʌni'dɑ:nә	n. [宗](大乘佛教中的)尼抵(Nidhi),愿
 prank	6	præŋk	n. 开玩笑, 恶作剧, 戏谑	vt. 盛装, 装饰, 打扮	vi. 炫耀自己
-pranked	10	præŋk	n. 恶作剧, 开玩笑；戏谑	vt. 装饰；打扮	vi. 炫耀自己；胡闹
+pranked	6	præŋk	n. 恶作剧, 开玩笑；戏谑	vt. 装饰；打扮	vi. 炫耀自己；胡闹
 pranker	10	præŋk	n. 胡闹；恶作剧；开玩笑	vi. 胡闹；恶作剧；开过分玩笑
-pranking	10	præŋk	n. 恶作剧, 开玩笑；戏谑	vt. 装饰；打扮	vi. 炫耀自己；胡闹
+pranking	6	præŋk	n. 恶作剧, 开玩笑；戏谑	vt. 装饰；打扮	vi. 炫耀自己；胡闹
 prankish	9	'præŋkiʃ	a. 爱胡闹的, 恶作剧的
-pranks	10	præŋks	n. 玩笑, 恶作剧( prank的名词复数 )
+pranks	6	præŋks	n. 玩笑, 恶作剧( prank的名词复数 )
 prankster	7	'præŋkstә	n. 恶作剧者
-pranksters	10	ˈpræŋkstəz	n. 顽皮的人, 爱开玩笑的人( prankster的复数形式 )
+pranksters	7	ˈpræŋkstəz	n. 顽皮的人, 爱开玩笑的人( prankster的复数形式 )
 prantal	10	'præntәl	二苯甲尼(副交感神经阻滞剂)
 prap	10	p'ræp	接线柱
 prasadam	10	prә'sɑ:dәm	n. (印度教)惠赐( 指神在享用水果等祝圣供物后赐还礼拜者分而食用)
@@ -12634,25 +12634,25 @@ prat	7	præt	n. 屁股, 傻瓜
 prata	10	'prætә	草本植被, 草丛, 草本(植物)群落
 pratal	10	'preitәl	草甸中植物
 prate	9	preit	vi. 唠叨, 空谈	vt. 瞎扯	n. 唠叨, 空谈, 瞎扯
-prated	10	preɪtid	v. （古时用语）唠叨, 啰唆( prate的过去式和过去分词 )
-prates	10	preɪts	v. （古时用语）唠叨, 啰唆( prate的第三人称单数 )
+prated	9	preɪtid	v. （古时用语）唠叨, 啰唆( prate的过去式和过去分词 )
+prates	9	preɪts	v. （古时用语）唠叨, 啰唆( prate的第三人称单数 )
 pratfall	8	'prætfɒ:l	n. 屁股着地的摔倒, 丢脸的失误
 pratie	10	'preiti	n. <方>马铃薯,土豆
-prating	10	preɪtɪŋ	v. （古时用语）唠叨, 啰唆( prate的现在分词 )
+prating	9	preɪtɪŋ	v. （古时用语）唠叨, 啰唆( prate的现在分词 )
 pratings	10	preɪt	vt. 瞎扯	n. 唠叨；空谈；瞎扯	vi. 唠叨	n. (Prate)人名；(法)普拉特
 pratique	10	'præti:k	n. 入港许可
-prats	10	præts	n. <英, 俚>笨, 屁股( prat的复数形式 )
+prats	7	præts	n. <英, 俚>笨, 屁股( prat的复数形式 )
 pratt	7	præt	n. 屁股
 prattle	8	'prætl	vi. 小孩般说话, 闲聊, 胡说	vt. 天真地说	n. 闲扯, (小孩般)咿咿呀呀的话
-prattled	10	ˈprætld	v. （小孩般）天真无邪地说话( prattle的过去式和过去分词 ); 发出连续而无意义的声音; 闲扯; 东拉西扯
+prattled	8	ˈprætld	v. （小孩般）天真无邪地说话( prattle的过去式和过去分词 ); 发出连续而无意义的声音; 闲扯; 东拉西扯
 prattler	10	'prætlә	n. 闲扯的人, 咿呀学语的小孩
-prattles	10	ˈprætlz	v. （小孩般）天真无邪地说话( prattle的第三人称单数 ); 发出连续而无意义的声音; 闲扯; 东拉西扯
-prattling	10	ˈprætlɪŋ	v. （小孩般）天真无邪地说话( prattle的现在分词 ); 发出连续而无意义的声音; 闲扯; 东拉西扯
+prattles	8	ˈprætlz	v. （小孩般）天真无邪地说话( prattle的第三人称单数 ); 发出连续而无意义的声音; 闲扯; 东拉西扯
+prattling	8	ˈprætlɪŋ	v. （小孩般）天真无邪地说话( prattle的现在分词 ); 发出连续而无意义的声音; 闲扯; 东拉西扯
 prau	10	prau	n. 马来帆船
 pravda	8	'prɑ:vdә	n. 真理报
 pravity	10	'præviti	n. <古>堕落, 腐化,败坏
 prawn	5	prɒ:n	n. 明虾, 对虾	vi. 捕虾
-prawns	10	prɔ:nz	n. 对虾, 明虾( prawn的复数形式 )
+prawns	5	prɔ:nz	n. 对虾, 明虾( prawn的复数形式 )	n. 明虾, 对虾	vi. 捕虾
 praxeology	10	,præksi'ɔlәdʒi	人类行为学
 praxiology	10	,præksi'ɔlәdʒi	n. 人类行为学
 praxis	7	'præksis	n. 习惯, 惯例, 练习, 习题	[医] 行为
@@ -12662,7 +12662,7 @@ pray down	3		求神降伏
 pray for	3		请求, 恳求
 pray out	3		求神降伏
 pray-in	10	'preiin	n. 一群人集会去听布道或参加祈祷作为抗议(或示威)，(尤指在教堂、犹太教会堂及其他礼拜场所进行的)祈祷示威
-prayed	10	preid	v. 祈祷, 祷告( pray的过去式和过去分词 ); <文或旧>请求, 恳求
+prayed	3	preid	v. 祈祷, 祷告( pray的过去式和过去分词 ); <文或旧>请求, 恳求
 prayer	3	prєә. 'preiә	n. 祈祷, 恳求, 祷辞, 祈祷者
 prayer book	3	prɛə buk	n. 祈祷书
 prayer mat	4	prɛə mæt	n. （祈祷时的）跪垫
@@ -12672,7 +12672,7 @@ prayer wheel	3	prɛə hwi:l	n. （喇嘛教用的）地藏车, 祈祷轮
 prayerful	8	'preәful	a. 常常祷告的, 虔诚的
 prayerfully	9		adv. 虔诚地
 prayerless	10	'preәlis	a. 不做祷告的
-praying	7	preiŋ	v. 祈祷, 祷告( pray的现在分词 ); <文或旧>请求, 恳求
+praying	3	preiŋ	v. 祈祷, 祷告( pray的现在分词 ); <文或旧>请求, 恳求
 prd	8		abbr. 综合性技术研究与开发（Polytechnical Research and Development）
 pre	6		abbr. 炼油工程师（Petroleum Refining Engineer）
 pre-admission	10	p'ri:ədm'ɪʃn	预进气
@@ -12744,12 +12744,12 @@ preach against	4		对…作反宣传
 preach down	4		贬损
 preach to	4		说教
 preach up	4		宣扬
-preached	10	pri:tʃt	v. 布道( preach的过去式和过去分词 ); 劝诫; 说教; 宣传
+preached	4	pri:tʃt	v. 布道( preach的过去式和过去分词 ); 劝诫; 说教; 宣传
 preacher	4	'pri:tʃә	n. 传道士, 讲道者, 牧师
-preachers	10	ˈpri:tʃəz	n. 说教者( preacher的复数形式 ); 鼓吹者; 传道人; 讲道的道士
-preaches	10	pri:tʃiz	v. 布道( preach的第三人称单数 ); 劝诫; 说教; 宣传
+preachers	4	ˈpri:tʃəz	n. 说教者( preacher的复数形式 ); 鼓吹者; 传道人; 讲道的道士
+preaches	4	pri:tʃiz	v. 布道( preach的第三人称单数 ); 劝诫; 说教; 宣传
 preachify	10	'pri:tʃifai	vi. 说教, (喋喋不休的)劝诫
-preaching	7	'pri:tʃiŋ	n. 讲道, 说教, (喋喋不休的)劝诫
+preaching	4	'pri:tʃiŋ	n. 讲道, 说教, (喋喋不休的)劝诫
 preachment	10	'pri:tʃmәnt	n. 讲道, (喋喋不休的)劝诫, 长篇大论
 preachy	8	'pri:tʃi	a. 爱讲道的, 爱教训人的
 preacquaint	10	'pri:ә'kweint	vt. 预先通知, 预告
@@ -12772,7 +12772,7 @@ prealbumin	10	,pri:'ælbjumin	前清蛋白, 前白蛋白
 preallotment	10	,pri:ә'lɔtmәnt	n. 预先分配, 预先分配的东西
 prealtar	10	pri:'ɔ:ltә(r)	a. 圣坛前的,祭坛前的
 preamble	6	'pri:æmbl	n. 引言, 序文, 前言	[计] 前同步; 前同步信号
-preambles	10	ˈpri:ˌæmbəlz	n. 序( preamble的复数形式 ); 绪言; （法令、文件等的）序文; 前言
+preambles	6	ˈpri:ˌæmbəlz	n. 序( preamble的复数形式 ); 绪言; （法令、文件等的）序文; 前言
 preambulate	10	pri:'æmbjuleit	vi. 作序言
 preamp	8	ˈpri:æmp	n. （无线电）前置放大器
 preamplification	10	pri:æmplifi'keiʃәn	前置放大
@@ -12843,18 +12843,18 @@ precatory	10	'prekәtәri	a. 恳切的, 恳求的	[法] 恳求的, 请求的
 precaution	4	pri'kɒ:ʃәn	n. 预防, 留心, 警戒	vt. 预先警告
 precautional	10	pri'kɔ:ʃən	a. precaution（预防, 防备；预先警告）的变形
 precautionary	7	pri'kɒ:ʃәnәri	a. 预先警戒的, 预防的, 留心的
-precautions	8	priˈkɔ:ʃənz	n. 预防措施( precaution的名词复数 ); 防备; 避孕措施
+precautions	4	priˈkɔ:ʃənz	n. 预防措施( precaution的名词复数 ); 防备; 避孕措施
 precautious	10	pri'kɔ:ʃәs	a. 有防备的, 警惕的, 戒备的
 precedable	10	pri'si:dәbl	a. 可能被超先的, 可能先发生的
 precede	4	.pri:'si:d	vt. 在...之前, 优于, 较...优先	vi. 在前面
 precede by	4		在...前加上
-preceded	10	ˌpriˈsi:did	v. 在…之前发生（或出现）, 先于( precede的过去式和过去分词 ); 走在…前面
+preceded	4	ˌpriˈsi:did	v. 在…之前发生（或出现）, 先于( precede的过去式和过去分词 ); 走在…前面
 precedence	5	pri'si:dns	n. 优先, 居先	[计] 先后次序; 优先规定
 precedency	10	prɪ'si:dənsɪ	n. 领先, 上席
 precedent	4	'presidәnt	n. 先例, 前例	a. 在先的, 在前的
 precedented	10	'presidәntid	a. 有前例的	[法] 有先例的, 有先例可援的
 precedential	9	,presi'denʃәl	(作为)先例的
-precedes	10	ˌpriˈsi:dz	v. 在…之前发生（或出现）, 先于( precede的第三人称单数 ); 走在…前面
+precedes	4	ˌpriˈsi:dz	v. 在…之前发生（或出现）, 先于( precede的第三人称单数 ); 走在…前面
 preceding	4	.pri:'si:diŋ	a. 在前的, 前面的	[法] 在前的, 在先的, 前面的
 precensor	10	pri:'sensә	vt. 事先审查	[法] 预先审查
 precent	10	pri'sent	vi.(英国教堂唱赞美诗时)领唱,(犹太教堂祈祷时)领诵	vt.领唱(赞美诗),领诵(祷文)
@@ -12890,17 +12890,17 @@ preciousness	8		n. 珍贵；过分讲究
 precip	10	p'rɪsɪp	abbr. precipitate 沉淀; precipitation 降水，雨量，仓促; 冰雹
 precipe	10	'presipi	n. [律]原令状(指法院要求被告做某事或为不做某事申述理由所发出的命令)
 precipice	7	'presipis	n. 悬崖, 绝壁, 险境
-precipices	10	ˈpresəpɪsiz	n. 悬崖, 峭壁( precipice的复数形式 )
+precipices	7	ˈpresəpɪsiz	n. 悬崖, 峭壁( precipice的复数形式 )
 precipitable	10	pri'sipitәbl	a. 沉淀性的, 可沉降的	[医] 可沉淀的
 precipitance	10	pri'sipitәns	n. 急促, 轻率
 precipitancy	10	pri'sipitәnsi	n. 急躁, 仓卒, 鲁莽
 precipitant	9	pri'sipitәnt	a. 突如其来的, 勇往直前的, 急促的, 径直向下的	n. 沉淀剂
 precipitantly	10	prɪ'sɪpɪtəntlɪ	adv. 倒栽地
 precipitate	5	pri'sipiteit	n. 沉淀物, 凝结物, 结果	vt. 猛抛, 使陷入, 促成, 使沉淀	vi. 猛地落下	a. 突然的, 猛地落下的, 轻率的
-precipitated	10	prɪ'sɪpɪteɪtɪd	v. （突如其来地）使发生( precipitate的过去式和过去分词 ); 促成; 猛然摔下; 使沉淀
+precipitated	5	prɪ'sɪpɪteɪtɪd	v. （突如其来地）使发生( precipitate的过去式和过去分词 ); 促成; 猛然摔下; 使沉淀
 precipitately	9	prɪ'sɪpɪˌteɪtlɪ	adv. 猛进地
-precipitates	10	priˈsipiteits	v. （突如其来地）使发生( precipitate的第三人称单数 ); 促成; 猛然摔下; 使沉淀
-precipitating	8	pri'sipiteitiŋ	a. 起沉淀作用的, 导致沉淀的
+precipitates	5	priˈsipiteits	v. （突如其来地）使发生( precipitate的第三人称单数 ); 促成; 猛然摔下; 使沉淀
+precipitating	5	pri'sipiteitiŋ	a. 起沉淀作用的, 导致沉淀的
 precipitation	6	pri.sipi'teiʃәn	n. 坠落, 沉淀, 降水, 轻率, 急速, 猛冲, 突如其来	[化] 析出
 precipitator	9	pri'sipiteitә	n. 引发者, 沉淀器, 沉淀器操作者	[医] 沉淀器
 precipitin	10	pri'sipitin	n. 沉淀素	[化] 沉淀素
@@ -12910,12 +12910,12 @@ precipitousness	10	priˊsipitәsnis	n. 险峻;轻率
 precipitum	10	pri'sipitәm	沉淀细菌, 沉淀物
 precis	9		n. 摘要, 梗概, 大意, 概要	vt. 摘...的要点, 写...的大意	[计] 保留上下文索引系统
 precise	3	pri'sais	a. 精确的, 严谨的, 明确的	[机] 精密的, 正确的
-precised	10	'preɪsi	n. 摘要；大纲	vt. 概括…的大意；为…写摘要
+precised	9	'preɪsi	n. 摘要；大纲	vt. 概括…的大意；为…写摘要
 precisely	3	pri'saisli	adv. 精确地, 明确地, 刻板地, 拘泥地, 正好, 恰恰, 对, 正是如此, 确实如此, 不错
 preciseness	10	pri'saisnis	n. 正确, 严谨, 古板
-precises	10	'preɪsi	n. 摘要；大纲	vt. 概括…的大意；为…写摘要
+precises	9	'preɪsi	n. 摘要；大纲	vt. 概括…的大意；为…写摘要
 precisian	10	pri'siʒәn	n. 严谨的人, 呆板的人
-precising	10	'preɪsi	n. 摘要；大纲	vt. 概括…的大意；为…写摘要
+precising	9	'preɪsi	n. 摘要；大纲	vt. 概括…的大意；为…写摘要
 precision	4	pri'siʒәn	n. 精密, 精确, 精确度, 精度	a. 精密的, 精确的	[计] 精度
 precisive	10	pri'saisiv	a. (将人或事与其他)割裂的, 隔离的, 分开的; 精确的, 确切的
 preclarificator	10	'pri:'klærifikeitә	预澄清器, 沉淀池
@@ -12927,9 +12927,9 @@ preclear	10	pri:'kliә(r)	vt.预先给…核发许可证,事先批准
 preclinical	9	pri:'klinikәl	a. 临床使用前的	[医] 临证前期的, 临床前的
 preclude	5	pri'klu:d	vt. 预先排除, 预防, 阻止, 妨碍	[法] 预防, 排除, 消除
 preclude from	5		v. 阻止,妨碍
-precluded	10	priˈklu:did	v. 阻止( preclude的过去式和过去分词 ); 排除; 妨碍; 使…行不通
-precludes	10	priˈklu:dz	v. 阻止( preclude的第三人称单数 ); 排除; 妨碍; 使…行不通
-precluding	10	priˈklu:dɪŋ	v. 阻止( preclude的现在分词 ); 排除; 妨碍; 使…行不通
+precluded	5	priˈklu:did	v. 阻止( preclude的过去式和过去分词 ); 排除; 妨碍; 使…行不通
+precludes	5	priˈklu:dz	v. 阻止( preclude的第三人称单数 ); 排除; 妨碍; 使…行不通
+precluding	5	priˈklu:dɪŋ	v. 阻止( preclude的现在分词 ); 排除; 妨碍; 使…行不通
 preclusion	9	pri'klu:ʒәn	n. 预防, 消除, 排除, 阻止, 妨碍
 preclusive	10	pri'klu:siv	a. 预防的, 消除性的, 消除的, 排除性的, 排除的, 预防性的, 阻止的, 妨碍的
 precoat	10	'pri:kәut	(在过滤器表面涂敷的)滤料层
@@ -12953,11 +12953,11 @@ precompression	10	'pri:kәm'preʃәn	n. 预先压缩, 预压力	[医] 预压法(
 precomputation	10	'pri:kɔmpju'teiʃәn	[航海]导航预行计算
 preconceive	9	.pri:kәn'si:v	vt. 事先认为
 preconceived	7		a. 预想的, 先入为主的
-preconceives	10	,priːkən'siːv	vt. 预想, 使成先入之见；对…事先加以考虑
-preconceiving	10	,priːkən'siːv	vt. 预想, 使成先入之见；对…事先加以考虑
+preconceives	9	,priːkən'siːv	vt. 预想, 使成先入之见；对…事先加以考虑
+preconceiving	9	,priːkən'siːv	vt. 预想, 使成先入之见；对…事先加以考虑
 preconcentration	10	'pri:kɔnsen'treiʃən	n. 预选；预浓缩；预先富集
 preconception	6	.pri:kәn'sepʃәn	n. 事先钩成的看法, 成见	[法] 先入之见, 成见, 偏见
-preconceptions	10	pri:kən'sepʃnz	n. 事先形成的观点或思想, 先入之见( preconception的复数形式 )
+preconceptions	6	pri:kən'sepʃnz	n. 事先形成的观点或思想, 先入之见( preconception的复数形式 )
 preconcert	10	.pri:kәn'sә:t	vt. 预先协定, 预先安排
 preconcerted	10	'pri:kәn's\\\\:tid	a. 预定的, 事先计划的
 preconcerting	10	ˈpri:kənˈsə:tɪŋ	v. 预定( preconcert的现在分词 )
@@ -12965,8 +12965,8 @@ preconciliar	10	,priːkən'sɪliːə	adj. 大公会议之前的；第二次梵�
 precondemn	10	'pri:kәn'dem	vt. 预定...有罪
 precondenser	10	'pri:kәn'densә	预冷凝器
 precondition	6	.pri:kәn'diʃәn	vt. 事先准备, 事先处理	n. 先决条件, 前提	[计] 前置条件
-preconditioning	9		[计] 预处理, 预调节	[化] 预处理
-preconditions	10	ˈprikənˈdiʃənz	n. 前提, 先决条件( precondition的名词复数 )
+preconditioning	6		[计] 预处理, 预调节	[化] 预处理
+preconditions	6	ˈprikənˈdiʃənz	n. 前提, 先决条件( precondition的名词复数 )
 preconference	10	'pri:'kɔnfәrәns	n. 预备会议
 preconization	10	,priːkənaɪ'zeɪʃən	宣告
 preconize	10	'pri:kәnaiz	vt. 公开宣言, 指名召见, 公布任命
@@ -13000,28 +13000,28 @@ precurrent	10	pri'kʌrәnt	提前[预先]发生的
 precurse	10	,pri'kә:s	为...的前驱, 在...之前
 precursive	10	pri(:)'kә:siv	a. 先驱的
 precursor	5	.pri:'kә:sә	n. 先驱者, 前导, 前兆	[化] 前体; 前身; 产物母体
-precursors	10	pri:'kɜ:səz	n. 先驱( precursor的复数形式 ); 先行者; 先兆; 初期形式
+precursors	5	pri:'kɜ:səz	n. 先驱( precursor的复数形式 ); 先行者; 先兆; 初期形式
 precursory	10	.pri:'kә:sәri	a. 先驱的, 前兆的
 precut	10	'pri:'kʌt	vt.按规格裁切
 precyst	10	'pri:sist	前囊胞
 predacity	10	pri'dæsәti	n. 食肉性
 predate	6	'pri:'deit	vt. 倒填...的日期, 把...的日期填早, 在日期上早于, 在日期上先于	[经] 提前日期
-predated	9	ˈpri:ˈdeitid	v. 提早日期, 居先( predate的过去式和过去分词 )
-predates	10	ˈpri:ˈdeits	v. 提早日期, 居先( predate的第三人称单数 )
-predating	10	ˈpri:ˈdeitɪŋ	v. 提早日期, 居先( predate的现在分词 )
+predated	6	ˈpri:ˈdeitid	v. 提早日期, 居先( predate的过去式和过去分词 )
+predates	6	ˈpri:ˈdeits	v. 提早日期, 居先( predate的第三人称单数 )
+predating	6	ˈpri:ˈdeitɪŋ	v. 提早日期, 居先( predate的现在分词 )
 predation	6	pri'deiʃәn	掠夺行为
 predatism	10	'predәtizәm	捕食现象[性], 食肉现象[性]
 predator	4	'predәtә	n. 食肉动物, 掠夺者	[医] 捕食者
 predatorial	10	,predә'tɔ:riәl	a. 掠夺的, 食肉的
-predators	10	p'redətəz	n. 食肉动物( predator的复数形式 ); 奴役他人者（尤指在财务或性关系方面）
+predators	4	p'redətəz	n. 食肉动物( predator的复数形式 ); 奴役他人者（尤指在财务或性关系方面）
 predatory	6	'predәtәri	a. 掠夺成性的, 捕食生物的, 掠夺的	[医] 捕食的
 predawn	10	pri:'dɒ:n	a. 黎明前的
 predecease	9	.pri:di'si:s	n. 先死	vt. 比...先死	vi. 先死
-predeceased	10	ˈpri:diˈsi:st	v. 比…先死, 先死( predecease的过去式和过去分词 )
-predeceases	10	ˈpri:diˈsi:siz	v. 比…先死, 先死( predecease的第三人称单数 )
-predeceasing	10	ˈpri:diˈsi:sɪŋ	v. 比…先死, 先死( predecease的现在分词 )
+predeceased	9	ˈpri:diˈsi:st	v. 比…先死, 先死( predecease的过去式和过去分词 )
+predeceases	9	ˈpri:diˈsi:siz	v. 比…先死, 先死( predecease的第三人称单数 )
+predeceasing	9	ˈpri:diˈsi:sɪŋ	v. 比…先死, 先死( predecease的现在分词 )
 predecessor	4	.predi'sesә	n. 前任, 先辈, 前身	[医] 初牙, 前辈, 祖先
-predecessors	10	ˈpri:disesəz	n. 前任( predecessor的复数形式 ); 前辈; （被取代的）原有事物; 前身
+predecessors	4	ˈpri:disesəz	n. 前任( predecessor的复数形式 ); 前辈; （被取代的）原有事物; 前身
 predecomposition	10	'pri:di:kɔmpә'ziʃәn	预分解
 predefecation	10	pri,defi'keiʃәn	(制糖)预[初步]澄清
 predefine	10	.pri:di'fain	vt. 预先确定
@@ -13045,16 +13045,16 @@ predestination	8	pri:desti'neiʃ(ә)n	n. 宿命论, 定数, 命运, 预定, 命�
 predestinator	10	priː'destə,neɪtə	n. 命中注定如此的人；预先确定者, 预先指定者
 predestine	9	pri:'destin	vt. 预定, 注定
 predestined	9	ˌpri:ˈdestɪnd	a. 注定的	v. 预先确定( predestine的过去式和过去分词 ); 预先指定; 命定; 注定
-predestines	10	pri:ˈdestɪnz	v. 预先确定( predestine的第三人称单数 ); 预先指定; 命定; 注定
-predestining	10	pri:ˈdestɪnɪŋ	v. 预先确定( predestine的现在分词 ); 预先指定; 命定; 注定
+predestines	9	pri:ˈdestɪnz	v. 预先确定( predestine的第三人称单数 ); 预先指定; 命定; 注定
+predestining	9	pri:ˈdestɪnɪŋ	v. 预先确定( predestine的现在分词 ); 预先指定; 命定; 注定
 predeterminate	10	.pri:di'tә:minit	a. 先定的, 注定的
 predetermination	10	'pri:di,t\\\\:mi'neiʃәn	n. 预先决定, 预先核定
 predeterminative	10	,pri:di't\\\\:minәtiv,-nei-	a. 预先决定性的,预先确定性的
 predetermine	7	.pri:di'tә:min	vt. 预先决定, 预先查明	[经] 预定的, 先定的
 predetermined	6		a. 业已决定的；先已决定的
 predeterminer	10	ˌpri:dɪˈtɜ:mɪnə(r)	n. 前置限定词, 前置限定成分
-predetermines	10	ˌpri:dɪˈtɜ:mɪnz	v. 预先裁定( predetermine的第三人称单数 ); 注定
-predetermining	10	ˌpri:dɪˈtɜ:mɪnɪŋ	v. 预先裁定( predetermine的现在分词 ); 注定
+predetermines	7	ˌpri:dɪˈtɜ:mɪnz	v. 预先裁定( predetermine的第三人称单数 ); 注定
+predetermining	7	ˌpri:dɪˈtɜ:mɪnɪŋ	v. 预先裁定( predetermine的现在分词 ); 注定
 predetonation	10	pri,detә'neiʃәn	预爆轰[震]
 prediabetic	10	pri:,daiә'betik,-'bi:tik	a. 前驱糖尿病的
 predial	10	'pri:diәl	a. 土地的, 不动产的, 田地的, 乡村的
@@ -13065,11 +13065,11 @@ predicable	10	'predikәbl	a. 可断定的	n. 可断定的事物, 可肯定的属
 predicably	10	'predikәbli	adv. 可断定地
 predicament	5	pri'dikәmәnt	n. 处境, 穷境, 困局
 predicamental	10	pri,dikə'mentl	a. predicament的变形
-predicaments	10	prɪ'dɪkəmənts	n. 困难的处境, 窘境( predicament的复数形式 )
+predicaments	5	prɪ'dɪkəmənts	n. 困难的处境, 窘境( predicament的复数形式 )
 predicant	10	'predikәnt	a. 传道的, 说教的n.传道者,说教者
 predicate	6	'predikәt	n. 谓语, 谓项	a. 谓语的	vt. 断定为, 使基于, 意味着, 预言	vi. 断言
-predicated	10	'predikeitid	v. 断言, 断定( predicate的过去式和过去分词 ); 表明, 阐明, 断言
-predicating	10	'predikeitɪŋ	v. 断言, 断定( predicate的现在分词 ); 表明, 阐明, 断言
+predicated	6	'predikeitid	v. 断言, 断定( predicate的过去式和过去分词 ); 表明, 阐明, 断言
+predicating	6	'predikeitɪŋ	v. 断言, 断定( predicate的现在分词 ); 表明, 阐明, 断言
 predication	9	.predi'keiʃәn	n. 断定, 断言, 谓项
 predicative	8	'predikeitiv	a. 断定性的, 谓语性的, 表语的	n. 谓语性成分, 表语
 predicatively	10	prɪ'dɪkətɪvlɪ	adv. 谓语性地, 表语地
@@ -13078,14 +13078,14 @@ predict	2	pri'dikt	v. 预知, 预言, 预报
 predictability	6	pri.diktә'biliti	n. 可预言	[电] 可预测性
 predictable	4	pri'diktәbl	a. 可预言的
 predictably	6		adv. 可预言地
-predicted	6	priˈdiktid	v. 预言, 预测, 预示( predict的过去式和过去分词 )
+predicted	2	priˈdiktid	v. 预言, 预测, 预示( predict的过去式和过去分词 )
 prediction	3	pri'dikʃәn	n. 预言, 预报	[化] 预测
-predictions	10	prɪ'dɪkʃnz	n. 预言, 预言的事物( prediction的复数形式 )
+predictions	3	prɪ'dɪkʃnz	n. 预言, 预言的事物( prediction的复数形式 )
 predictive	5	pri'diktiv	a. 预言性的, 成为前兆的
 predictively	10	priˊdikәtivli	adv. 预言性地
 predictor	4	pri'diktә	n. 预言者	[计] 预示变量; 预测程序
 predictor variable	4	priˈdiktə ˈvɛəriəbl	预测变量
-predicts	10	priˈdikts	v. 预言, 预测, 预示( predict的第三人称单数 )
+predicts	2	priˈdikts	v. 预言, 预测, 预示( predict的第三人称单数 )
 prediffussion	10	'pri:di'fju:ʒәn	预扩散
 predigest	10	.pri:di'dʒest	vt. 预先消化, 简化
 predigested	10	ˌpri:daɪˈdʒestɪd	v. 预先消化, 简化( predigest的过去式和过去分词 )
@@ -13094,14 +13094,14 @@ predigestion	10	.pri:di'dʒestʃәn	n. 预先消化	[医] 预消化
 predigests	10	ˈpri:diˈdʒests	v. 预先消化, 简化( predigest的第三人称单数 )
 predikant	10	,predi'kænt,-'kɑ:nt	n. 荷兰新教的牧师
 predilection	7	.pri:di'lekʃәn	n. 嗜好, 偏爱
-predilections	10	ˌpredlˈekʃənz	n. 偏爱, 偏好, 嗜好( predilection的复数形式 )
+predilections	7	ˌpredlˈekʃənz	n. 偏爱, 偏好, 嗜好( predilection的复数形式 )
 predischarge	10	,pri:dis'tʃɑ:dʒ	预放电
 predispose	6	.pri:di'spәuz	vt. 预先处置, 使预先有倾向
-predisposed	8		a. 先倾向于...的, 事先安排好的
-predisposes	10	ˌpri:dɪˈspəʊziz	v. 使预先有倾向( predispose的第三人称单数 ); 使易接受; 使倾向于做; 使易于患（病）
-predisposing	9		[医] 素因性的, 造成素因的
+predisposed	6		a. 先倾向于...的, 事先安排好的
+predisposes	6	ˌpri:dɪˈspəʊziz	v. 使预先有倾向( predispose的第三人称单数 ); 使易接受; 使倾向于做; 使易于患（病）
+predisposing	6		[医] 素因性的, 造成素因的
 predisposition	6	pri:,dispә'ziʃәn	n. 爱好, 素质, 癖性, 天性, 倾向, 易感受性	[医] 素因, 素质
-predispositions	10	ˌpri:dɪspəˈzɪʃənz	n. 倾向, 素质( predisposition的复数形式 ); 易染病体质
+predispositions	6	ˌpri:dɪspəˈzɪʃənz	n. 倾向, 素质( predisposition的复数形式 ); 易染病体质
 predissociation	10	,pri:di,sәusi'eiʃәn	预离解
 predistillation	10	'pri:disti'leiʃәn	初步蒸馏
 predistorter	10	pridis'tɔ:tә	前置补偿器
@@ -13112,10 +13112,10 @@ predominance	7	pri'dɒminәns	n. 主导地位, 优势
 predominant	5	pri'dɒminәnt	a. 占主导地位的, 卓越的	[法] 占优势的, 支配其他的, 主要的
 predominantly	4		adv. 主要地, 显著地, 大多数地, 突出地
 predominate	5	pri'dɒmineit	vt. 掌握, 控制, 支配	vi. 占主导地位, 占优势
-predominated	10	prɪˈdɔməˌneɪtid	v. 占支配地位( predominate的过去式和过去分词 ); 在…中占优势
+predominated	5	prɪˈdɔməˌneɪtid	v. 占支配地位( predominate的过去式和过去分词 ); 在…中占优势
 predominately	9	prɪ'dɒmɪnətlɪ	adv. 占优势地；有影响力地；更大量地；占绝大多数地
-predominates	10	prɪˈdɔməˌneɪts	v. 占支配地位( predominate的第三人称单数 ); 在…中占优势
-predominating	10	prɪˈdɔməˌneɪtɪŋ	v. 占支配地位( predominate的现在分词 ); 在…中占优势
+predominates	5	prɪˈdɔməˌneɪts	v. 占支配地位( predominate的第三人称单数 ); 在…中占优势
+predominating	5	prɪˈdɔməˌneɪtɪŋ	v. 占支配地位( predominate的现在分词 ); 在…中占优势
 predoom	10	'pri:'du:m	[古]命中注定, 预先判处
 predormitum	10	pri:'dɔ:mitәm	睡前期, 半睡期
 predose	10	'pridәus	预[初始, 本底]剂量
@@ -13138,26 +13138,26 @@ preeminently	8	p'ri:maɪnəntlɪ	adv. 卓越地, 杰出地, 超群地	卓越地,
 preemphasis	10	'pri:'emfәsis	n. 预加重, 预矫, 预修正	[电] 预强调
 preemployment	10	,pri:im'plɔimәnt	n. 雇用前的,录用前的
 preempt	6	pri:'empt	vt. 先买, 先取	vi. 先发制人地叫牌
-preempted	10	pri:ˈemptid	v. 先占( preempt的过去式和过去分词 ); 取代; 先取; 先发制人
-preempting	10	pri:ˈemptɪŋ	v. 先占( preempt的现在分词 ); 取代; 先取; 先发制人
+preempted	6	pri:ˈemptid	v. 先占( preempt的过去式和过去分词 ); 取代; 先取; 先发制人
+preempting	6	pri:ˈemptɪŋ	v. 先占( preempt的现在分词 ); 取代; 先取; 先发制人
 preemption	7	pri:'empʃәn	n. 先买, 先买权	[法] 预先占有, 优先购买权, 抢先购买
 preemptioner	10	prɪ'empʃən	n. 优先购买权；(尤指)政府赋予个人的公地优先购买权；强制收购权
 preemptive	10	pri:'emptiv	a. 先买的, 先买权的, 有先买权的	[法] 有优先购买权的, 优先购买的, 先发制人的
 preemptively	8		先发制人地
 preemptor	10	priːˊemptә	n. 获优先购买权者,先取者
 preemptory	9	,pri:'emptəri; pri-	a. =preemptive
-preempts	10	pri:ˈempts	v. 先占( preempt的第三人称单数 ); 取代; 先取; 先发制人
+preempts	6	pri:ˈempts	v. 先占( preempt的第三人称单数 ); 取代; 先取; 先发制人
 preemulsion	10	'pri:i'mʌlʃәn	预制乳状液(未经匀化的粗乳状液)
 preen	7	pri:n	vt. 用嘴整理, 打扮, 使得意	vi. 打扮漂亮, 感到得意
-preened	10	pri:nd	v. （鸟）用嘴整理（羽毛）( preen的过去式和过去分词 )
+preened	7	pri:nd	v. （鸟）用嘴整理（羽毛）( preen的过去式和过去分词 )
 preengage	10	.pri:in'geidʒ	vt. 先约, 预约
 preengaged	10	,pri:in'ɡeidʒ	vt. 预约, 先约
 preengagement	10	,pri:in'^eidʒmәnt	n. 先约, 预先约定
 preengaging	10	,pri:in'ɡeidʒ	vt. 预约, 先约
 preengineered	10	pri:'endʒi'niәd	预制标准间的
 preengineering	10	pri:,endʒi'niәriŋ	工程预科的, 初步的或为工程学课程作准备的
-preening	10	pri:nɪŋ	v. （鸟）用嘴整理（羽毛）( preen的现在分词 )
-preens	10	pri:nz	v. （鸟）用嘴整理（羽毛）( preen的第三人称单数 )
+preening	7	pri:nɪŋ	v. （鸟）用嘴整理（羽毛）( preen的现在分词 )
+preens	7	pri:nz	v. （鸟）用嘴整理（羽毛）( preen的第三人称单数 )
 preessential	10	'pri:i'senʃәl	最本质的, 首要的
 preestablish	10	'pri:is'tæbliʃ	vt. 预先设立, 预先制定
 preestimate	10	pri(:)'estimeit	预测[估, 算]
@@ -13165,22 +13165,22 @@ preeutectic	10	'pri:ju'tektik	先共晶的
 preexamine	10	pri(:)i^'zæmin	预试[考], 预先检查
 preexilian	10	,pri:e^'ziliәn	a. 放逐前的,[史] 犹太人被放逐至巴比伦以前的,公元586年以前
 preexist	7	.pri:ig'zist	v. 先前存在
-preexisted	10	ˈpri:iɡˈzistid	v. 先前存在( preexist的过去式和过去分词 )
+preexisted	7	ˈpri:iɡˈzistid	v. 先前存在( preexist的过去式和过去分词 )
 preexistence	9	.pri:ig'zistәns	n. 先存在, 灵魂先存
 preexistent	9	-tənt	a. 先在的, 先存的
-preexisting	10	ˈpri:iɡˈzistɪŋ	v. 先前存在( preexist的现在分词 )
-preexists	10	ˈpri:iɡˈzists	v. 先前存在( preexist的第三人称单数 )
+preexisting	7	ˈpri:iɡˈzistɪŋ	v. 先前存在( preexist的现在分词 )	v. 先前存在
+preexists	7	ˈpri:iɡˈzists	v. 先前存在( preexist的第三人称单数 )
 preextraction	10	'pri:iks'trækʃәn	预提取, 预浸出
 prefab	8	'pri:fæb	a. 预制的	n. 活动房屋
 prefabricate	10	pri:'fæbrikeit	vt. 预先制造, 预先准备	[经] 预制构件
 prefabricated	7	ˌpri:ˈfæbrɪkeɪtɪd	a. （建筑物、船等）预制构件的	v. 预制( prefabricate的过去式和过去分词 )
 prefabricates	10	pri:ˈfæbrɪˌkeɪts	v. 预制( prefabricate的第三人称单数 )
 prefabricating	10	pri:ˈfæbrɪˌkeɪtɪŋ	v. 预制( prefabricate的现在分词 )
-prefabs	10	ˈpri:ˈfæbz	n. 活动房屋( prefab的复数形式 )
+prefabs	8	ˈpri:ˈfæbz	n. 活动房屋( prefab的复数形式 )	a. 预制的	n. 活动房屋
 preface	5	'prefis	n. 序, 绪言, 前言	vi. 作序, 写前言	vt. 给...作序, 以...开始
-prefaced	10	ˈpref.ɪs	n. 前言；引语	vt. 为…加序言；以…开始	vi. 作序
-prefaces	10	ˈprefisiz	n. 序言( preface的名词复数 ); 前言; 开端; 前奏
-prefacing	10	ˈpref.ɪs	n. 前言；引语	vt. 为…加序言；以…开始	vi. 作序
+prefaced	5	ˈpref.ɪs	n. 前言；引语	vt. 为…加序言；以…开始	vi. 作序
+prefaces	5	ˈprefisiz	n. 序言( preface的名词复数 ); 前言; 开端; 前奏
+prefacing	5	ˈpref.ɪs	n. 前言；引语	vt. 为…加序言；以…开始	vi. 作序
 prefade	10	'pri:feid	vt.给(新织物或衣服)作预退色
 prefaded	10	'pri:feid	vt. 给（衣服或织物）作预退色
 prefader	10	'pri:feid	vt. 对(新衣服或织物)作褪色处理，给(织物)作预褪色，使…看起来褪色	n. 播前材料
@@ -13188,7 +13188,7 @@ prefatorial	10	,prefә'tɔ:riәl	a. 序言的, 开场的, 引言性的, 位于�
 prefatory	8	'prefәtәri	a. 前言的, 序言的
 prefect	7	'pri:fekt	n. 长官, 地方行政长官	[法] 县长, 地方行政长官, 司令官
 prefectorial	10	.pri:fek'tɒ:riәl	a. 长官的
-prefects	10	ˈpri:ˌfekts	n. 级长( prefect的复数形式 ); 监督生; 高级行政长官; 警察局长
+prefects	7	ˈpri:ˌfekts	n. 级长( prefect的复数形式 ); 监督生; 高级行政长官; 警察局长
 prefectural	9	pri:'fektʃәrәl	a. 县的
 prefecture	8	'pri:fek.tjuә	n. 地方长官的职位(或辖区), 县	[法] 县长的职权, 地方长官的职权
 prefecundation	10	pri,fi:kәn'deiʃәn	受孕前
@@ -13202,16 +13202,16 @@ preferendum	10	'prefәrәndәm	适温, 嗜性
 preferential	6	.prefә'renʃәl	a. 优先的, (关税等)优惠的	[经] 特惠的; 特惠关税率, 优先权
 preferentially	8	,prefə'renʃəli	[医]优先地
 preferment	8	pri'fә:mәnt	n. 晋升, 升任, 优先权, 选择, 偏爱	[化] 酶原
-preferred	4	pri'fә:d	a. 首选的	[计] 首选的
-prefers	10	priˈfə:z	v. 提出（请求、控诉等）( prefer的第三人称单数 ); 提升; 建议; 选择某事物（而不选择他事物）
+preferred	2	pri'fә:d	a. 首选的	[计] 首选的
+prefers	2	priˈfə:z	v. 提出（请求、控诉等）( prefer的第三人称单数 ); 提升; 建议; 选择某事物（而不选择他事物）
 prefetch	9	'pri:'fetʃ	[计] 预取
 prefetching	9		[计] 预取
 prefiguration	9	.pri:figju'reiʃәn	n. 预示, 预兆, 预想
 prefigurative	10	pri:'figjurәtiv	a. 预示的
 prefigure	8	pri:'figә	vt. 预示, 预见, 预想
-prefigured	10	pri:ˈfɪgjəd	v. 预示, 预兆( prefigure的过去式和过去分词 )
-prefigures	10	pri:ˈfɪgjəz	v. 预示, 预兆( prefigure的第三人称单数 )
-prefiguring	10	pri:ˈfɪgjərɪŋ	v. 预示, 预兆( prefigure的现在分词 )
+prefigured	8	pri:ˈfɪgjəd	v. 预示, 预兆( prefigure的过去式和过去分词 )
+prefigures	8	pri:ˈfɪgjəz	v. 预示, 预兆( prefigure的第三人称单数 )
+prefiguring	8	pri:ˈfɪgjərɪŋ	v. 预示, 预兆( prefigure的现在分词 )
 prefill	10	'pri:'fil	预装填, 预先充满
 prefilter	10	pri:'filtә	预滤器
 prefiltration	10	'pri:fil'treiʃәn	预过滤
@@ -13221,8 +13221,8 @@ prefire	10	pri'faiә	预烧, 预先点火
 prefix	7	'pri:fiks	前缀, 称谓	[计] 地区号码, 前缀
 prefixal	10	'pri:fiksәl	a. 前缀的, 称谓的
 prefixation	10	pri:fɪk'seɪʃn	前定影
-prefixed	10	'priːfɪkst	v. 有前置代码的；有前置符号的
-prefixes	10	ˈpri:fiksiz	n. <语>前缀( prefix的名词复数 ); 人名前的称谓; 前置代号（置于前面的单词或字母、数字）
+prefixed	7	'priːfɪkst	v. 有前置代码的；有前置符号的
+prefixes	7	ˈpri:fiksiz	n. <语>前缀( prefix的名词复数 ); 人名前的称谓; 前置代号（置于前面的单词或字母、数字）
 prefixion	10	pri:'fikʃәn	n. 置于前面的,[语]加前缀,[语]前缀
 preflex	10	pri:fleks	预弯, 预加弯力
 preflight	10	'pri:'flait	a. 起飞前的, 为飞机起飞作准备的
@@ -13235,9 +13235,9 @@ preform	9	pri:'fɒ:m	vt. 预先形成	n. 预成型品
 preformation	10	.pri:fɒ:'meiʃәn	n. 预先形成	[医] 先成说, 预成说
 preformative	10	'pri:'fɔ:mәtiv	a. 使预先形成的, 前缀的
 preformed	8	'pri:'fɔ:md	a. 预成型的, 预制成的
-preforming	10	pri'fɔ:miŋ	预成型, 压片
+preforming	9	pri'fɔ:miŋ	预成型, 压片
 preformistic	10	'pri:fɔ'mistik	预成说的
-preforms	10	ˈpri:ˈfɔ:mz	v. 预先形成( preform的第三人称单数 )
+preforms	9	ˈpri:ˈfɔ:mz	v. 预先形成( preform的第三人称单数 )
 prefractionation	10	'pri:frækʃә'neiʃәn	初步分馏
 preframe	10	'pri:'freim	预装配
 prefreeze	10	'pri:'fri:z	预冷冻
@@ -13255,13 +13255,13 @@ pregestational	10	'pri:dʒes'teiʃәnәl	孕前的
 preggers	10	'pre^әz	a. <英俚>怀孕的,怀胎的
 preglacial	10	pri:'gleiʃәl	a. 冰川期前的, 冰河时代前的
 pregnable	10	'pregnәbl	a. 易攻击的, 可功克的, 可受孕的
-pregnancies	10	ˈpreɡnənsiz	n. 怀孕, 妊娠( pregnancy的复数形式 )
+pregnancies	3	ˈpreɡnənsiz	n. 怀孕, 妊娠( pregnancy的复数形式 )
 pregnancy	3	'preɡnәnsi	n. 怀孕；丰富, 多产；意义深长
 pregnancy test	3	ˈpreɡnənsi test	n. 验孕
 pregnant	3	'pregnәnt	a. 怀孕的, 充满的, 思想丰富的, 成果丰硕的	[医] 妊娠的, 有孕的
 preharvest	10	pri:'hɑ:vist	a. 收获前的,收获期前的
 preheat	5	pri:'hi:t	vt. 预热	[机] 预热
-preheated	7	ˌpri:ˈhi:tid	v. 预热( preheat的过去式和过去分词 )
+preheated	5	ˌpri:ˈhi:tid	v. 预热( preheat的过去式和过去分词 )
 preheater	10	'pri:'hi:tә	n. 预热器	[计] 预热器
 preheats	10	ˌpri:ˈhi:ts	v. 预热( preheat的第三人称单数 )
 prehensible	10	pri'hensibl	a. 能被抓住的,能被掌握的
@@ -13297,18 +13297,18 @@ preinsula	10	pri'insjulә	岛叶前部
 preinvasion	10	,pri:in'veiʒən	a. (武装)入侵之前的
 prejob	10	pri:'dʒɔb	a. 就业前的,职前的
 prejudge	8	pri:'dʒʌdʒ	vt. 预先判断, 对...预先作出判决
-prejudged	10	ˈpri:ˈdʒʌdʒd	v. 预先判断( prejudge的过去式和过去分词 )
-prejudges	10	ˈpri:ˈdʒʌdʒz	v. 预先判断( prejudge的第三人称单数 )
-prejudging	10	ˈpri:ˈdʒʌdʒɪŋ	v. 预先判断( prejudge的现在分词 )
+prejudged	8	ˈpri:ˈdʒʌdʒd	v. 预先判断( prejudge的过去式和过去分词 )
+prejudges	8	ˈpri:ˈdʒʌdʒz	v. 预先判断( prejudge的第三人称单数 )
+prejudging	8	ˈpri:ˈdʒʌdʒɪŋ	v. 预先判断( prejudge的现在分词 )	vt. 预先判断, 对...预先作出判决
 prejudgment	9		n. 预先判断, 不审而判, 过早判断	[法] 未经审迅的判决, 预断, 臆断
-prejudgments	10	pri:'dʒʌdʒmənt	n. 预先判断；过早判断；不审而判
+prejudgments	9	pri:'dʒʌdʒmənt	n. 预先判断；过早判断；不审而判
 prejudication	10	'pri:,dʒu:di'keiʃәn	n. 预先判断, 预先判决	[法] 预先判决, 判例
 prejudice	4	'predʒudis	n. 偏见, 成见, 侵害	vt. 使存偏见, 使有成见, 侵害
-prejudiced	6	'predʒәdist	a. 怀偏见的
-prejudices	10	ˈpredʒudisiz	n. 成见, 偏见, 歧视( prejudice的名词复数 )
+prejudiced	4	'predʒәdist	a. 怀偏见的
+prejudices	4	ˈpredʒudisiz	n. 成见, 偏见, 歧视( prejudice的名词复数 )
 prejudicial	7	.predʒu'diʃәl	a. 造成偏见的, 有侵害的	[法] 有损害的, 不利的, 有偏见的
 prejudicially	10	predʒuˊdiʃәli	adv. 偏心地
-prejudicing	10	'predʒʊdɪs	n. 偏见；侵害	vt. 损害；使有偏见
+prejudicing	4	'predʒʊdɪs	n. 偏见；侵害	vt. 损害；使有偏见
 prejudicious	10	,predʒj'diʃәs	a. 不利的, 有损害的,有侵害的
 prekindergarten	10	pri:'kindә,^ɑ:tn	幼儿园学龄前的
 preknock	10	,pri:'nɔk	预爆震
@@ -13320,7 +13320,7 @@ prelapsarian	9	,pri:læp'seәriәn	a. [宗]人类堕落前的
 prelaser	10	'pri:'leizә	a. 激光照射前的	n. 激光敏感剂
 prelate	8	'prelit	n. 高级教士
 prelated	10	'prelət	n. 高级教士(如主教、教长)；修道院院长
-prelates	10	ˈprelits	n. 高级教士( prelate的复数形式 )
+prelates	8	ˈprelits	n. 高级教士( prelate的复数形式 )	n. 高级教士
 prelatess	10	'prelitis	女修道院长
 prelatic	10	pri'lætik	a. 高级教士的,高级教士职位(或级别,辖区)的,<贬>主教制的
 prelatical	10	prɪ'lɑtɪkl	a. 高位者的, 教长政治的
@@ -13343,7 +13343,7 @@ preliberation	10	'pri:libә'reiʃәn	a. 解放前的
 prelicense	10	pri:'laisəns	a. <主美>领取执照前的,发放执照前的
 prelife	10	pri'laif	n. 前生,前世
 prelim	9	'pri:lim	n. 预备考试
-preliminaries	10	prɪ'lɪmɪnərɪz	n. 准备工作( preliminary的名词复数 ); 预赛; （对学生等的）预考; 预选赛
+preliminaries	3	prɪ'lɪmɪnərɪz	n. 准备工作( preliminary的名词复数 ); 预赛; （对学生等的）预考; 预选赛
 preliminarily	9	prɪ'lɪməˌnerelɪ	初步地
 preliminary	3	pri'liminәri	n. 初步做法, 初步措施, 预试, 预选赛	a. 初步的, 开始的, 预备的
 preliminary heat	3		初赛,预赛
@@ -13356,13 +13356,13 @@ prelist	10	p'relɪst	过账前清单
 preliterate	9	pri:'litәrәt	a. 文字出现以前的
 prelithic	10	pri:'liθik	a. (人类进化中)石器使用前的
 preload	8	'pri:'lәud	[计] 预加载, 预装入, 预填入	[化] 预加荷载
-preloaded	9		[计] 预装入的
+preloaded	8		[计] 预装入的
 prelocalizing	10	'pri:'lәukәlaiziŋ	预局部化的
 prelubricated	10	,pri:'ljubrikeitid	预润滑的
 prelude	5	'prelju:d	n. 前奏, 序幕, 序诗, 前奏曲	vi. 作为前奏	vt. 作为...的开头
-preludes	10	ˈprelˌju:dz	n. 开端( prelude的名词复数 ); 序幕; 序曲; 短篇作品
+preludes	5	ˈprelˌju:dz	n. 开端( prelude的名词复数 ); 序幕; 序曲; 短篇作品
 preludial	10	pri'lju:diәl	a. 前奏的, 序幕的
-preluding	10	'preljuːd	n. 前奏；序幕；前奏曲	vt. 成为…的序幕；演奏…作为前奏曲	vi. 作为序曲；奏序曲
+preluding	5	'preljuːd	n. 前奏；序幕；前奏曲	vt. 成为…的序幕；演奏…作为前奏曲	vi. 作为序曲；奏序曲
 preludio	10	prei'lju:djәj	n. [音]前奏曲
 preludious	10	pri'lju:diәs	a. 序言的, 序幕的
 preludize	10	'prelju:daiz	vi. 奏序曲
@@ -13390,8 +13390,8 @@ premedicate	10	pri'medikeit	前驱用药, 术前用药
 premedieval	10	pri:,medi'i:vәl	中世纪以前的
 premeditate	9	pri'mediteit	v. 预谋, 预先考虑
 premeditated	7	pri'mediteitid	a. 预先考虑的, 预谋的	[法] 经预先计划的, 预谋的
-premeditates	10	pri(:)ˈmediteits	v. 预谋, 预先考虑( premeditate的第三人称单数 )
-premeditating	10	pri(:)ˈmediteitɪŋ	v. 预谋, 预先考虑( premeditate的现在分词 )
+premeditates	9	pri(:)ˈmediteits	v. 预谋, 预先考虑( premeditate的第三人称单数 )
+premeditating	9	pri(:)ˈmediteitɪŋ	v. 预谋, 预先考虑( premeditate的现在分词 )
 premeditation	8	'pri:,medi'teiʃən,pri-	[法] 预谋, 预先计划, 预谋犯罪
 premenopausal	10	p'ri:mɪnəpɔ:zl	绝经前期的
 premenopause	10	p'ri:mɪnəpɔ:z	绝经前期
@@ -13402,26 +13402,26 @@ premie	10	'pri:mi:	n. <美口>(尤指体重在5.5磅以下的)早产儿
 premier	4	'pri:mjә	n. 总理, 首相	a. 首位的, 最初的
 premier league	4		超级联赛
 premiere	4	pri'miә	v. 初次公演, 首次露面	n. 初次的演出	a. 首次的, 首位的
-premiered	10	prɪˈmɪəd	v. （戏剧、电影等）首次公演( premiere的过去式和过去分词 )
-premieres	10	prɪˈmɪəz	n. （戏剧、电影等）首次公演( premiere的名词复数 )	v. （戏剧、电影等）首次公演( premiere的第三人称单数 )
-premiering	10	prɪˈmɪərɪŋ	v. （戏剧、电影等）首次公演( premiere的现在分词 )
-premiers	10	ˈpremiəz	n. 总理, 首相( premier的名词复数 ); 首席官员,
+premiered	4	prɪˈmɪəd	v. （戏剧、电影等）首次公演( premiere的过去式和过去分词 )
+premieres	4	prɪˈmɪəz	n. （戏剧、电影等）首次公演( premiere的名词复数 )	v. （戏剧、电影等）首次公演( premiere的第三人称单数 )
+premiering	4	prɪˈmɪərɪŋ	v. （戏剧、电影等）首次公演( premiere的现在分词 )
+premiers	4	ˈpremiəz	n. 总理, 首相( premier的名词复数 ); 首席官员,
 premiership	6	'premjәʃip;pri'miә-,'pri:m-	n. 总理职位, 首相职权, 首相职位, 总理职权	[法] 总理职位
 premilk	10	pri'milk	乳前期
 premillenarian	10	,pri:mili'neәriәn	n. 千禧年前论者
 premillennial	10	'pri:mi'leniәl	a. 现世的
 premillennialism	10	,pri:mi'leniәlizəm	n. 千禧年前论( 基督教神学千禧年主义)
 premise	3	'premis	n. 前提, 房屋连地基, 上述各项	vt. 预先提出, 引出, 作为...的前提	vi. 作出前提
-premised	10	ˈpremɪst	v. 以…为前提；前提是
-premises	5		n. 房屋, 上述各点, 上述房屋	[经] 房屋, 店铺, 契约前言
-premising	10	'premɪs	vt. 引出, 预先提出；作为…的前提	n. 前提；上述各项；房屋连地基	vi. 作出前提
+premised	3	ˈpremɪst	v. 以…为前提；前提是
+premises	3		n. 房屋, 上述各点, 上述房屋	[经] 房屋, 店铺, 契约前言
+premising	3	'premɪs	vt. 引出, 预先提出；作为…的前提	n. 前提；上述各项；房屋连地基	vi. 作出前提
 premiss	8	'premis	n. 前提
-premissed	10	'premis	n. 【逻辑学】前提( =premise n. 1.)
-premisses	10	'premis	n. 前提
-premissing	10	'premis	n. 【逻辑学】前提( =premise n. 1.)
+premissed	8	'premis	n. 【逻辑学】前提( =premise n. 1.)
+premisses	8	'premis	n. 前提
+premissing	8	'premis	n. 【逻辑学】前提( =premise n. 1.)
 premium	3	'pri:miәm	n. 额外补贴, 奖金, 奖赏, 保险费	[医] 保险费
 premium-class	10	ˈpri:miəm klɑ:s	n. （飞机、轮船上的）豪华舱
-premiums	10	ˈpri:miəmz	n. 费用( premium的名词复数 ); 保险费; 额外费用; （商品定价、贷款利息等以外的）加价
+premiums	3	ˈpri:miəmz	n. 费用( premium的名词复数 ); 保险费; 额外费用; （商品定价、贷款利息等以外的）加价
 premixed	9	p'remɪkst	预先拌合的
 premodern	10	pri:'mɒdn	现代化之前
 premodifier	10	ˌpri:ˈmɒdɪfaɪə(r)	n. 前置修饰词（语）
@@ -13429,7 +13429,7 @@ premodulation	10	'pri:mɔdju'leiʃәn	预调制
 premolar	10	pri:'mәulә	n. 前臼齿	[医] 前磨牙, 双尖牙, 磨牙前的
 premonish	10	'pri:'mɔniʃ	v. 预先警告,预先告诫
 premonition	7	.pri:mә'niʃәn	n. 预告, 预感, 征兆	[医] 先兆, 预兆
-premonitions	10	ˌpri:məˈnɪʃənz	n. 预感, 预兆( premonition的复数形式 )
+premonitions	7	ˌpri:məˈnɪʃənz	n. 预感, 预兆( premonition的复数形式 )
 premonitor	10	pri'mɒnitә	n. 预告者, 征兆, 前兆
 premonitory	9	pri'mɒnitәri	a. 预先警告的, 前兆的	[医] 先兆的, 预兆的
 premonstrant	10	pri:'mɔnstrənt	a. ,n. =Premonstratensian
@@ -13459,11 +13459,11 @@ prenuptial	7	pri(:)'nʌpʃәl	结婚前的, 婚礼前的
 preoccupancy	10	pri(:)'ɔkjupәnsi	n. 先占, 先占权, 先取, 全神贯注	[法] 先占, 先取, 先占权
 preoccupant	10	pri:'ɔkjjpәnt	a. 抢先占据的, 抢先占有的
 preoccupation	4	pri:.ɒkju'peiʃәn	n. 抢先占据, 先人之见, 入神	[医] 成见, 注意散漫, 心不在焉
-preoccupations	10	pri:ˌɔkjəˈpeɪʃənz	n. 全神贯注( preoccupation的复数形式 ); 入神; 当务之急; 使人全神贯注的事物
+preoccupations	4	pri:ˌɔkjəˈpeɪʃənz	n. 全神贯注( preoccupation的复数形式 ); 入神; 当务之急; 使人全神贯注的事物
 preoccupied	5	pri:'ɒkjupaid	a. 被先占的, 入神的, 一心一意的
-preoccupies	10	priˈɔkjupaiz	v. 占据（某人）思想, 使对…全神贯注, 使专心于( preoccupy的第三人称单数 )
+preoccupies	7	priˈɔkjupaiz	v. 占据（某人）思想, 使对…全神贯注, 使专心于( preoccupy的第三人称单数 )
 preoccupy	7	pri:'ɒkjupai	vt. 抢先占领, 使全神贯注
-preoccupying	10	priˈɔkjupaiŋ	v. 占据（某人）思想, 使对…全神贯注, 使专心于( preoccupy的现在分词 )
+preoccupying	7	priˈɔkjupaiŋ	v. 占据（某人）思想, 使对…全神贯注, 使专心于( preoccupy的现在分词 )
 preocoteine	10	,pri:ә'kәutiin	前奥靠梯木碱
 preoestrus	10	pri'i:strәs	动情前期
 preoiler	10	pri'ɔilә	预先加油器, 预润滑器
@@ -13474,9 +13474,9 @@ preoption	10	pri:'ɔpʃәn	n. 优先选择权
 preorbital	10	p'rɔ:bɪtl	n. 眶前骨	a. 位于眼眶前方的
 preordain	8	.pri:ɒ:'dein	vt. 注定, 预先决定
 preordained	9	ˌpri:ɔ:ˈdeɪnd	v. 预先规定, 注定( preordain的过去式和过去分词 ); 天定
-preordaining	10	ˌpri:ɔ:ˈdeinɪŋ	v. 预先规定, 注定( preordain的现在分词 )
+preordaining	8	ˌpri:ɔ:ˈdeinɪŋ	v. 预先规定, 注定( preordain的现在分词 )
 preordainment	10	,pri:ɔ:di'neiʃən	预定性
-preordains	10	ˌpri:ɔ:ˈdeinz	v. 预先规定, 注定( preordain的第三人称单数 )
+preordains	8	ˌpri:ɔ:ˈdeinz	v. 预先规定, 注定( preordain的第三人称单数 )
 preordination	10	.pri:ɒ:di'neiʃәn	n. 注定, 预先决定
 preowned	10	pri:ˈəund	adj. 第二手的，旧的，二手的
 preoxidation	10	pri:ɔksi'deiʃәn	预氧化
@@ -13491,7 +13491,7 @@ prepalatal	10	,pri'pælәtәl	硬颚前部的
 preparateur	10	,pri:pәrә'tә	实验室助手
 preparation	3	.prepә'reiʃәn	n. 准备, 预备, 预习	[化] 制剂
 preparation fire	3	ˌprepəˈreiʃən ˈfaiə	火烈鸟色；火力准备；火力组织
-preparations	10	prepə'reɪʃnz	n. 准备工作; 准备( preparation的复数形式 ); 配制剂; 安排; 准备工作
+preparations	3	prepə'reɪʃnz	n. 准备工作; 准备( preparation的复数形式 ); 配制剂; 安排; 准备工作
 preparative	10	pri'pærәtiv	a. 准备性的, 预备性的	n. 预备, 准备, 预备信号
 preparator	10	pri'pærәtә	a. 预备的
 preparatory	5	pri'pærәtәri	a. 预备性的, 准备性的	n. 预科
@@ -13500,21 +13500,21 @@ prepare a prescription	3		配方,配药
 prepare against	1		为对付…做好准备,防备…
 prepare for	1		准备
 prepare medicine	2		配制药品,配药
-prepared	2	pri'pєәd	a. 准备好的, 特制的
+prepared	1	pri'pєәd	a. 准备好的, 特制的
 preparedly	10	prɪ'peərdlɪ	adv. 事先准备好地; 愿意地; 期望地
 preparedness	6	pri'pєәdnis	n. 准备状态, 战备状态
 preparental	10	'pri:pә'rentәl	a. 当父亲(或母亲)以前的
 preparer	7	pri'peәrә	调制机
-prepares	10	priˈpɛəz	v. 准备( prepare的第三人称单数 ); 预备（饭菜）; 配备; 使（自己）有准备
+prepares	1	priˈpɛəz	v. 准备( prepare的第三人称单数 ); 预备（饭菜）; 配备; 使（自己）有准备
 preparest	10	prɪ'peə	vt. 准备；预备：；筹备；布置, 安排：	vi. 预备, 做好准备(for):；(心中)有思想：
 preparietal	10	pri:pә'raiәtәl	顶骨前的
-preparing	8	pri'peәriŋ	a. 准备的
+preparing	1	pri'peәriŋ	a. 准备的
 prepatent	8		[医] 显露前的, 潜伏期的
 prepay	8	.pri:'pei	vt. 先付, 预付, 预缴	[经] 预付, 先付
 prepayable	10	,pri:'peiәbl	a. 可预付的
-prepaying	10	pri:ˈpeɪŋ	v. 预付, 先付( prepay的现在分词 ); 预付（邮资等）
+prepaying	8	pri:ˈpeɪŋ	v. 预付, 先付( prepay的现在分词 ); 预付（邮资等）
 prepayment	8	'pri:'peimәnt	[经] 预付, 提前偿付
-prepays	10	pri:ˈpeɪz	v. 预付, 先付( prepay的第三人称单数 ); 预付（邮资等）
+prepays	8	pri:ˈpeɪz	v. 预付, 先付( prepay的第三人称单数 ); 预付（邮资等）
 prepend	10	pri:'pend	vt. 预先考虑；预谋
 prepenial	10	prɪ'pi:naɪəl	阴茎前位
 prepense	10	pri'pens	a. 预先考虑过的, 有计划的, 故意的	[法] 故意的, 预谋的, 蓄意的
@@ -13532,16 +13532,16 @@ preponderance	6	pri'pɒndәrәns	n. 优势, 多数	[医] 优势
 preponderant	9	pri'pɒndәrәnt	a. 占优势的, 多数的, 主要的, 突出的
 preponderantly	9	pri'pɔndərəntli	adv. 占优势地, 多数地
 preponderate	8	pri'pɒndәreit	vi. 占优势, 主宰
-preponderated	10	prɪˈpɔndəˌreɪtid	v. 超过, 胜过( preponderate的过去式和过去分词 )
-preponderates	10	prɪˈpɔndəˌreɪts	v. 超过, 胜过( preponderate的第三人称单数 )
-preponderating	10	prɪ'pɒndəreɪtɪŋ	v. 超过, 胜过( preponderate的现在分词 )
+preponderated	8	prɪˈpɔndəˌreɪtid	v. 超过, 胜过( preponderate的过去式和过去分词 )
+preponderates	8	prɪˈpɔndəˌreɪts	v. 超过, 胜过( preponderate的第三人称单数 )
+preponderating	8	prɪ'pɒndəreɪtɪŋ	v. 超过, 胜过( preponderate的现在分词 )
 preponderation	10	pri,pɔndə'reiʃən	n. preponderate的变形
 prepontine	10	pri'pɔntain	脑桥前的
 prepose	10	pri:'pәuz	vt.把…放在前面, [语]将(冠词等)前置
 preposing	10	pri:'pәuziŋ	前置
 preposition	8	.prepә'ziʃәn	n. 前置词, 介词
 prepositional	9	.prepә'ziʃәnl	a. 前置词的, 介词的
-prepositions	10	prepə'zɪʃnz	n. 介词( preposition的复数形式 )
+prepositions	8	prepə'zɪʃnz	n. 介词( preposition的复数形式 )
 prepositive	10	pri'pɒzitiv	a. 前置的, 前缀的	n. 前置词语
 prepositor	10	pri'pɔzitә	n. 学生自治会主席, 级长
 prepossess	10	.pri:pә'zes	vt. 使先具有
@@ -13555,7 +13555,7 @@ prepotency	10	pri:'pәutnsi	n. 优势, 遗传优势	[医] 优性, 遗传优势
 prepotent	10	pri:'pәutnt	a. 具有优势的, 遗传优势的	[医] 优性的, 遗传优势的
 prepotential	10	'pri:pә'tenʃәl	前电势, 前电位
 preppie	10	'prepi	n. 预科生
-prepping	10	'prepiŋ	[美口]运动前的练习
+prepping	7	'prepiŋ	[美口]运动前的练习
 preppy	8		n. 预科生
 preprandial	10	pri:'prændjәl	a. 餐前的
 prepreference	10	'pri:'prefәrәns	a. 最优先的
@@ -13586,8 +13586,8 @@ prequel	8	'pri:kwәl	n. (据已问世文艺作品的情节凭想象上溯创作�
 prerational	10	pri'ræʃәnәl	前理性的, 在智力发展以前的
 prerecord	9	.pri:ri'kɒ:d	vt. 事先录制
 prerecorded	8	ˈpri:riˈkɔ:did	v. 事先录音( prerecord的过去式和过去分词 )
-prerecording	10	ˈpri:riˈkɔ:dɪŋ	v. 事先录音( prerecord的现在分词 )
-prerecords	10	ˈpri:riˈkɔ:dz	v. 事先录音( prerecord的第三人称单数 )
+prerecording	9	ˈpri:riˈkɔ:dɪŋ	v. 事先录音( prerecord的现在分词 )
+prerecords	9	ˈpri:riˈkɔ:dz	v. 事先录音( prerecord的第三人称单数 )
 prereducing	10	'pri:ri'dju:siŋ	(=-duction)预还原
 prerefining	10	'pri:ri'fainiŋ	预先精炼
 preregeneration	10	'pri:ridʒenә'reiʃәn	伐前更新法
@@ -13597,10 +13597,10 @@ preregulator	10	'pri:'re^juleitә	前置调节器
 prerelativistic	10	pri,relәti'vistik	在相对论之前的
 prerelease	10	'pri:ri'li:s	n. 预映
 prerequisite	5	pri:'rekwizit	a. 先决条件的, 必要的	n. 先决条件, 必备条件
-prerequisites	10	pri:'rekwɪzɪts	n. 先决条件, 前提( prerequisite的复数形式 )
+prerequisites	5	pri:'rekwɪzɪts	n. 先决条件, 前提( prerequisite的复数形式 )
 prerogative	5	pri'rɒgәtiv	n. 特权, 君权, 职权	a. 特权的, 行使特权的
 prerogatived	10	prɪ'rɒgətɪv	n. (尤指阶层, 阶级的)特权, 特典；独有的权利；[英国英语]君权, 帝王的大权	a. 有特权的；依照特权享有的；有优先投票权的
-prerogatives	10	prɪˈrɔgətɪvz	n. 权利( prerogative的复数形式 ); 特权; <英史>大主教法庭; <美史>总督委任组成的法庭
+prerogatives	5	prɪˈrɔgətɪvz	n. 权利( prerogative的复数形式 ); 特权; <英史>大主教法庭; <美史>总督委任组成的法庭
 prerotation	10	'pri:rәu'teiʃәn	(气流的)预旋
 prerun	10	pri'rʌn	预试
 prerupt	10	pri'rʌpt	突然中断
@@ -13608,10 +13608,10 @@ pres	8		abbr. 主席, 总统（President）
 presa	10	'preisɑ:,-sә	n. [音](如轮唱曲等卡农曲的)声部进入记号
 presage	7	'presidʒ	n. 预感, 预兆, 预知	vt. 预示, 预言	vi. 预感, 预言
 presageable	10	pri'seidʒәbl	能预言的, 可预知的
-presaged	10	ˈpresɪdʒd	v. 预示, 预兆( presage的过去式和过去分词 )
+presaged	7	ˈpresɪdʒd	v. 预示, 预兆( presage的过去式和过去分词 )
 presageful	10	'presɪdʒfʊl	a. 有充分预兆的；预兆的；预感的；=ominous
-presages	10	ˈpresɪdʒz	v. 预示, 预兆( presage的第三人称单数 )
-presaging	10	ˈpresɪdʒɪŋ	v. 预示, 预兆( presage的现在分词 )
+presages	7	ˈpresɪdʒz	v. 预示, 预兆( presage的第三人称单数 )
+presaging	7	ˈpresɪdʒɪŋ	v. 预示, 预兆( presage的现在分词 )
 presale	10	'pri:ˌseɪl	n. 售前展览
 presanctified	10	pri:'sæŋktifaid	a. (圣餐面饼、酒等)前次弥撒中祝圣过的
 presaturator	10	'pri:sætjureitә	预饱和器
@@ -13631,7 +13631,7 @@ presbytery	7	'prezbitәri	n. 长老住宅, 长老, 区会, 教区, 司祭席
 prescaling	10	'pri:'skeiliŋ	预引比例因子
 preschool	4	'pri:'sku:l	a. 就学前的	n. 育幼院, 幼稚园
 preschooler	6		n. 学龄前儿童
-preschoolers	10	p'resku:lərz	n. 学龄前儿童( preschooler的复数形式 )
+preschoolers	6	p'resku:lərz	n. 学龄前儿童( preschooler的复数形式 )
 prescience	8	'presiәns	n. 预知, 先见
 prescient	7	'presiәnt	a. 预知的, 有先见之明的
 prescientific	10	'pri:.saiәn'tifik	a. 科学发展以前的, 近代科学出现以前的
@@ -13642,10 +13642,10 @@ prescott	6	'preskәt	n. 普莱斯考特（男子名, 姓氏）
 prescreening	10	'pri:'skri:niŋ	预先筛分
 prescribe	4	pris'kraib	v. 规定, 指定, 嘱咐, 开处方
 prescribe for	4		为...开处方
-prescribed	5		a. 规定的
+prescribed	4		a. 规定的
 prescriber	10	prɪsk'raɪbə	处方者, 开药者, 建议者
-prescribes	10	priˈskraibz	v. 开药方( prescribe的第三人称单数 ); 指示; 规定; 指定遵守
-prescribing	8	priˈskraibɪŋ	v. 开药方( prescribe的现在分词 ); 指示; 规定; 指定遵守
+prescribes	4	priˈskraibz	v. 开药方( prescribe的第三人称单数 ); 指示; 规定; 指定遵守
+prescribing	4	priˈskraibɪŋ	v. 开药方( prescribe的现在分词 ); 指示; 规定; 指定遵守
 prescript	10	'pri:skript	n. 规定性的东西	a. 规定的, 指定的
 prescriptibility	10	pri,skriptə'biləti	n. prescriptible的变形
 prescriptible	10	pri'skriptәbl	可治疗的, 有疗效的
@@ -13663,7 +13663,7 @@ presell	10	pri:'sel	Vt.(通过广告和推销)预售,向...预售
 presence	2	'prezns	n. 出席, 面前, 存在, 仪态, 风度	[电] 出现
 presence chamber	3		会见厅
 presence of mind	2		镇定, 沉着
-presences	10	ˈprezənsiz	n. 出席( presence的复数形式 ); 仪表; 风度; （在商业活动中）某公司在某地方有"presence"
+presences	2	ˈprezənsiz	n. 出席( presence的复数形式 ); 仪表; 风度; （在商业活动中）某公司在某地方有"presence"
 presenile	10	pri'si:nail	a. 过早衰老的,未老先衰的
 presenility	10	,pri:si'nilәti	n. 过早衰老,未老先衰
 present	1	'preznt	n. 现在, 礼品, 瞄准	a. 现在的, 出席的	vt. 介绍, 引见, 赠送, 提出, 呈现, 上演	vi. 举枪瞄准
@@ -13685,19 +13685,19 @@ presentably	10	prɪ'zentəblɪ	adv. 体面地, 可上场面地；像样地
 presentation	3	.prezәn'teiʃәn	n. 赠与, 描述, 介绍	[计] 简报
 presentational	8	,prezən'teiʃənәl,,pri:-	a. 表象的, 上演的, 演出的, 本身有意义的, 描述性的
 presentationism	10	,prezәn'teiʃәnizәm	n. 表象主义
-presentations	10	ˌprezənˈteiʃənz	n. 介绍( presentation的复数形式 ); 报告; 提供; 展示会
+presentations	3	ˌprezənˈteiʃənz	n. 介绍( presentation的复数形式 ); 报告; 提供; 展示会
 presentative	10	pri'zentәtiv	a. 有圣职人员推荐权的, 直觉的, 抽象的
-presented	8	ˈprezəntid	vt.& vi. （动词present的过去式及过去分词形式）; 表示"展示; 展现; 出示"	v. 举向( present的过去式和过去分词 ); 面向; 举枪瞄准; （分娩时婴儿）露出
+presented	1	ˈprezəntid	vt.& vi. （动词present的过去式及过去分词形式）; 表示"展示; 展现; 出示"	v. 举向( present的过去式和过去分词 ); 面向; 举枪瞄准; （分娩时婴儿）露出
 presentee	10	.prezәn'ti:	n. 受赠者, 被推荐担任圣职者, 谒见者	[法] 受赠者, 被推荐者
 presenteeism	10	ˌpreznˈti:ɪzəm	n. 出勤主义。指的是员工在生病、压力太大或者有其他事情而无法专心工作时还必须照常上班的情况。同时
 presentence	10	pri:'sentәns	a. 宣判前的,判决前的
 presenter	5	pri'zentә	n. 节目主持人, 奉献者, 提出者	[法] 告发者, 提出者, 推荐者
-presenters	10	prɪˈzentəz	n. 节目主持人, 演播员( presenter的复数形式 )
+presenters	5	prɪˈzentəz	n. 节目主持人, 演播员( presenter的复数形式 )
 presentient	10	pri'senʃiәnt, -ʃәnt	a. 预感的
 presentiment	9	pri'zentimәnt	n. 预感
 presentimental	10	pri,zenti'mentəl	a. presentiment的变形
-presentiments	10	priˈzentimənts	n. （对不祥事物的）预感( presentiment的复数形式 )
-presenting	10	ˈprezəntɪŋ	v. 举向( present的现在分词 ); 面向; 举枪瞄准; （分娩时婴儿）露出
+presentiments	9	priˈzentimənts	n. （对不祥事物的）预感( presentiment的复数形式 )
+presenting	1	ˈprezəntɪŋ	v. 举向( present的现在分词 ); 面向; 举枪瞄准; （分娩时婴儿）露出
 presentism	10	prɪ'sentɪzəm	n. 现代主义
 presentive	10	pri'zentiv	a. 直接表达概念的, 直接表示的, 直示的
 presently	4	'prezntli	adv. 目前, 不久
@@ -13710,7 +13710,7 @@ preservation	4	.prezә'veiʃәn	n. 保存, 保藏, 保护	[医] 保藏, 保存, 
 preservation order	4	ˌprezəˈveiʃən ˈɔ:də	n. <英>（尤指政府对文物的）保护令
 preservationist	7	,prezә'veiʃәnist	n. (对野生动物、自然区、古迹和传统事物等的)保护主义者
 preservative	7	pri'zә:vәtiv	a. 有助于保存的, 有保存力的	n. 预防药, 防腐剂
-preservatives	10	prɪ'zɜ:vətɪvz	n. 防腐剂( preservative的复数形式 )
+preservatives	7	prɪ'zɜ:vətɪvz	n. 防腐剂( preservative的复数形式 )
 preservatize	10	pri'zә:vәtaiz	vt. 加防腐剂
 preservator	10	'prezәveitә(r)	n. <美>古迹(或其他历史遗迹等的)保护人
 preservatories	10	prɪ'zɜːvə,tərɪ	保存的
@@ -13718,24 +13718,24 @@ preservatory	10	pri'z\\\\:vәtәri	n. 防腐剂
 preserve	3	pri'zә:v	vt. 保护, 保持, 保存, 维持, 腌, 禁猎	vi. 加工食品, 禁猎	n. 加工成的食品, 禁猎地, 保护区, 防护物
 preserve health	3		保持健康,健身
 preserve order	3		维持秩序
-preserved	7		a. 喝醉的	[计] 保留的
+preserved	3		a. 喝醉的	[计] 保留的
 preserver	8	pri'z\\\\:vә(r)	n. 保护者, 保存者, 防腐物, 防护物	[法] 保存者, 保管人, 保护人
-preservers	10	priˈzə:vəz	n. 保护者, 保存者( preserver的复数形式 )
+preservers	8	priˈzə:vəz	n. 保护者, 保存者( preserver的复数形式 )
 preservice	10	pri:'sә:vis	a. 服役前的
-preserving	6		n. 保留, 保存
+preserving	3		n. 保留, 保存
 preses	10	'pri:siz	[单复同]n.<苏格兰>(会议、团体等的)主席,会长
 presession	10	pri:'seʃәn	a. (议会等的)会议前的
 preset	7	pri:'set	vt. 事先调整	n. 预调装置	[计] 边框形式
-presets	10	pri:ˈsets	v. 预先布置( preset的第三人称单数 ); 事先调整; 预先决定; 事先安排
+presets	7	pri:ˈsets	v. 预先布置( preset的第三人称单数 ); 事先调整; 预先决定; 事先安排
 presexual	10	pri:'seksjuәl	性发育或成熟以前的
 preshrink	10	'pri:'ʃriŋk	预收缩
 preshrunk	10	'pri:'ʃrʌŋk	a. 落水后不会再缩的
 preside	4	pri'zaid	vi. 统辖, 当主人, 主持	[法] 主持, 负责, 指挥
 preside at	4		招待
 preside over	4		负责, 主持
-presided	10	priˈzaidid	v. 主持, 主管( preside的过去式和过去分词 )
+presided	4	priˈzaidid	v. 主持, 主管( preside的过去式和过去分词 )
 presidence	10	'prezidəns	n. 主管；主持；掌管；领导; 院长(或总裁、校长、会长等)的职务
-presidencies	10	ˈprezɪdənsi:z	n. 总统的职位( presidency的名词复数 ); 总统的任期
+presidencies	3	ˈprezɪdənsi:z	n. 总统的职位( presidency的名词复数 ); 总统的任期
 presidency	3	'prezidәnsi	n. 总统职权, 总裁职位
 president	1	'prezidәnt	n. 总统, 总裁, 董事长, (学院)院长, (大学)校长, 主管人, 主持人	[经] 总经理, 董事长, 总裁
 president-elect	7	'prezidənti'lekt	n. 新当选的总统
@@ -13744,15 +13744,15 @@ presidentess	10	'prezidәntis	n. 女总统, 女校长, 总统夫人, 校长夫�
 presidential	2	.prezi'denʃәl	a. 总统制的, 总统的, 首长的, 统辖的	[法] 总统的, 议长的, 总经理的
 presidential race	2		总统竞选
 presidentially	9	prezɪ'denʃəlɪ	以总统[议长、校长等]的资格
-presidents	10	p'rezɪdənts	n. 总统; （大学）校长( president的复数形式 ); 会长; [P-]总统; 银行行长
+presidents	1	p'rezɪdənts	n. 总统; （大学）校长( president的复数形式 ); 会长; [P-]总统; 银行行长
 presider	9	pri'zaidә	n. 主席, 主持者
-presides	10	priˈzaidz	v. 主持, 主管( preside的第三人称单数 )
+presides	4	priˈzaidz	v. 主持, 主管( preside的第三人称单数 )
 presidial	10	pri'sidiәl	a. (有)驻防军的,总统的,主持的,管辖的,省区的
 presidiary	10	pri'sidiәri,-'zi-	a. (有)驻防军的,(用作)驻防地的
-presiding	7	pri'zaidiŋ	a. 主持会议的, 主持的, 首席的	[法] 主持的, 执行的
+presiding	4	pri'zaidiŋ	a. 主持会议的, 主持的, 首席的	[法] 主持的, 执行的
 presidio	8	pri'sidiәu	n. 要塞, 流放地
 presidium	7	pri'sidiәm	n. 执行委员会	[法] 主席团, 常务委员会
-presidiums	10	prɪˈsɪdi:əmz	n. 主席团, （尤指共产党国家的）常务委员会( presidium的复数形式 )
+presidiums	7	prɪˈsɪdi:əmz	n. 主席团, （尤指共产党国家的）常务委员会( presidium的复数形式 )
 presignify	10	'pri:'si^nifai	vt.预示,预告
 presinter	10	pri:'sintә	预烧结, 初步烧结, 压结前烧结
 presizing	10	pri:'zaiziŋ	填孔处理
@@ -13771,7 +13771,7 @@ press box	1		新闻记者席
 press cloth	3	pres klɔθ	滤布
 press conference	1		记者招待会	[经] 记者招待会
 press corps	4	pres kɔ:	n. 记者团
-press cutting	4	pres ˈkʌtɪŋ	剪报
+press cutting	1	pres ˈkʌtɪŋ	剪报
 press down	1	pres daun	把…按下去; 捺; 镇
 press down on	1		紧压在…上；紧逼着(某人)：
 press for	1		迫切要求
@@ -13798,12 +13798,12 @@ press-corrector	10	'preskә,rektә(r)	n. 校对人员
 pressboard	10	'presbɒ:d	n. 压制板, 绝缘用合成纤维板
 pressboxer	10	'pres,bɔksә(r)	n. <美口>体育记者
 pressbutton	10	'pres,bʌtən	<主英>n.按钮,电钮
-pressed	7	prest	a. 紧迫的, 繁忙的
+pressed	1	prest	a. 紧迫的, 繁忙的
 presser	8	'presә	n. 压制工, 压制机	[机] 冲压工, 压机, 榨机
 pressganged	10	'presɡæŋ	n. (强迫他人服役的)拉癙队, 抓壮丁队；[戏谑语]记者队, 记者们	vt. 拉…当兵, 强征…入伍：；强迫(某人)做某事：
 pressganging	10	'presɡæŋ	n. (强迫他人服役的)拉癙队, 抓壮丁队；[戏谑语]记者队, 记者们	vt. 拉…当兵, 强征…入伍：；强迫(某人)做某事：
 pressgangs	10	'presɡæŋ	n. (强迫他人服役的)拉癙队, 抓壮丁队；[戏谑语]记者队, 记者们	vt. 拉…当兵, 强征…入伍：；强迫(某人)做某事：
-pressing	4	'presiŋ	a. 紧迫的, 迫切的, 热切的	n. 压, 压榨, 冲压件, 唱片
+pressing	1	'presiŋ	a. 紧迫的, 迫切的, 热切的	n. 压, 压榨, 冲压件, 唱片
 pressingly	10	p'resɪŋlɪ	adv. 恳切地, 强求地
 pression	10	'preʃәn	n. 压力
 pressman	8	'presmәn	n. 印刷工, 新闻记者
@@ -13826,20 +13826,20 @@ pressure-cooked	10	'preʃə'kuk	vt. 用压力锅烹饪
 pressure-cooking	10	'preʃə'kuk	vt. 用压力锅烹饪
 pressure-cooks	10	'preʃə'kuk	vt. 用压力锅烹饪
 pressure-volume	10	ˈpreʃə ˈvɔlju:m	压容
-pressured	7	'preʃəd	v. 迫使（pressure的过去分词）	a. 紧迫的；感受压力的
-pressures	10	ˈpreʃəz	n. 压（力）( pressure的名词复数 ); 压力; 气压（或血压）（的缩略形式）; 压（迫）感
+pressured	1	'preʃəd	v. 迫使（pressure的过去分词）	a. 紧迫的；感受压力的
+pressures	1	ˈpreʃəz	n. 压（力）( pressure的名词复数 ); 压力; 气压（或血压）（的缩略形式）; 压（迫）感
 pressurise	7		vt. 对...施加压力, 对...加压, 使(飞机座舱)增压, 密封, 使...耐压
 pressurised	7		a. 加压的；受压的	v. 增压；密封；使…加压（pressurise的过去式）
 pressurization	9	,preʃәrai'zeiʃәn	n. 压力输送, 挤压, 气密, 密封, 增压, 加压	[化] 高压密封法; 加压法
 pressurize	7	'preʃәraiz	vt. 迫使, 使增压, 密封, 使耐压	[化] 增压
 pressurized	7	'preʃәraizd	a. 加压的；受压的
 pressurizer	10	'preʃəraizə	n. 保持压力装置；加压器, [动力] 增压器
-pressurizes	10	ˈpreʃəˌraɪziz	v. 对…施加压力( pressurize的第三人称单数 ); 维持（某物内部的）大气压力水平, 给…增压
-pressurizing	10	'preʃәraiziŋ	加压, 增压
+pressurizes	7	ˈpreʃəˌraɪziz	v. 对…施加压力( pressurize的第三人称单数 ); 维持（某物内部的）大气压力水平, 给…增压
+pressurizing	7	'preʃәraiziŋ	加压, 增压
 presswoman	10	'pres,wjmәn	n. <英>女新闻工作者,女记者
 presswork	10	'preswә:k	n. 印刷作业, 印刷品
 pressy	10	p'resɪ	n. 礼物；礼品
-prest	9	prest	n. 普雷斯特（英钟表工匠, 1820年取得表的无钥匙机能的专利）
+prest	5	prest	n. 普雷斯特（英钟表工匠, 1820年取得表的无钥匙机能的专利）
 prestage	10	pri:'steidʒ	前置级
 prestain	10	'pri:stein	预先染色, 预先着色
 prestarting	10	'pri:stɑ:tiŋ	起动前的
@@ -13865,12 +13865,12 @@ presumable	9	pri'zu:mәbl	a. 可推测的, 可能有的, 似真的	[法] 可假�
 presumably	3	pri'zu:mәbli	adv. 推测上, 大概
 presume	4	pri'zu:m	vt. 假定, 推测, 擅自, 意味着	vi. 擅自行动, 相信
 presume upon	4		利用, 指望
-presumed	6		a. 假定的, 推测的
+presumed	4		a. 假定的, 推测的
 presumedly	10	pri'zu:midli	adv. 据推测, 大概
-presumes	10	priˈzju:mz	v. 以为, 假定( presume的第三人称单数 ); 推定; 妄行; 冒昧地做某事
-presuming	10	pri'zu:miŋ	a. 冒昧的, 放肆的
+presumes	4	priˈzju:mz	v. 以为, 假定( presume的第三人称单数 ); 推定; 妄行; 冒昧地做某事
+presuming	4	pri'zu:miŋ	a. 冒昧的, 放肆的
 presumption	5	pri'zʌmpʃәn	n. 专横, 放肆, 假定, 推测	[法] 假定, 推测, 设想
-presumptions	10	prɪˈzʌmpʃənz	n. 假定( presumption的复数形式 ); 认定; <律>推定; 放肆
+presumptions	5	prɪˈzʌmpʃənz	n. 假定( presumption的复数形式 ); 认定; <律>推定; 放肆
 presumptive	7	pri'zʌmptiv	a. 根据推定的, 假定的, 预期的	[医] 推定的, 预期的
 presumptively	8		据推测
 presumptuous	7	pri'zʌmptʃuәs	a. 放肆的, 冒昧的, 傲慢的
@@ -13878,11 +13878,11 @@ presumptuously	10	prɪ'zʌmptʃʊəslɪ	adv. 自以为是地, 专横地, 冒失�
 presuperheater	10	,pri:'sju:pә'hi:tә	第一级蒸汽过热器, 预过热器
 presuperheating	10	,pri'sju:pә'hi:tiŋ	(蒸汽的)预过热
 presuppose	5	.pri:sә'pәuz	vt. 预先假定, 预料, 以...为先决条件
-presupposed	9	ˌpri:səˈpəʊzd	v. 预先假定( presuppose的过去式和过去分词 ); 假设; 以…为先决条件; 意味着
-presupposes	10	ˌpri:səˈpəʊziz	v. 预先假定( presuppose的第三人称单数 ); 假设; 以…为先决条件; 意味着
-presupposing	10	ˌpri:səˈpəʊzɪŋ	v. 预先假定( presuppose的现在分词 ); 假设; 以…为先决条件; 意味着
+presupposed	5	ˌpri:səˈpəʊzd	v. 预先假定( presuppose的过去式和过去分词 ); 假设; 以…为先决条件; 意味着
+presupposes	5	ˌpri:səˈpəʊziz	v. 预先假定( presuppose的第三人称单数 ); 假设; 以…为先决条件; 意味着
+presupposing	5	ˌpri:səˈpəʊzɪŋ	v. 预先假定( presuppose的现在分词 ); 假设; 以…为先决条件; 意味着
 presupposition	6	.pri:sʌpә'ziʃәn	n. 预想, 假定, 预先推测
-presuppositions	10	ˌpri:sʌpəˈziʃnz	n. 假设的事情, 假定, 预设( presupposition的复数形式 )
+presuppositions	6	ˌpri:sʌpəˈziʃnz	n. 假设的事情, 假定, 预设( presupposition的复数形式 )
 presurgical	10	pri:'sә:dʒikәl	a. (外科)手术前的
 presurmise	10	,pri:sә:'maiz	vt.预先推测(或猜测)
 presynaptic	8	prisi'næptik	a. [解]突触前的
@@ -13893,19 +13893,19 @@ pretectal	10	pri:'tektәl	顶盖前的
 pretectum	10	pri:'tektәm	前顶盖
 preteen	7	'pri:'ti:n	a. 青春期前的	n. 青春期前的孩子
 pretence	5	pri'tens	n. 假装, 虚伪, 借口, 自称, 要求	[法] 假装, 借口, 托词
-pretences	10	ˈpri:ˌtensiz	n. 假装( pretence的复数形式 ); 作假; 自命; 自称
+pretences	5	ˈpri:ˌtensiz	n. 假装( pretence的复数形式 ); 作假; 自命; 自称
 pretend	3	pri'tend	v. 假装, 伪称, 自命, 自称
-pretended	8	pri'tendid. pri:-	a. 假装的；虚假的
+pretended	3	pri'tendid. pri:-	a. 假装的；虚假的
 pretendedly	10	priˊtendidli	adv. 虚伪地,假装地
 pretender	7	pri'tendә	n. 冒牌者, 妄想者, 觊觎王位者	[法] 佯装者, 冒充者, 妄求者
-pretenders	10	priˈtendəz	n. 觊觎高位者( pretender的复数形式 )
-pretending	9		v. 假装；伪装（pretend的现在分词）
+pretenders	7	priˈtendəz	n. 觊觎高位者( pretender的复数形式 )
+pretending	3		v. 假装；伪装（pretend的现在分词）	v. 假装, 伪称, 自命, 自称
 pretendingly	10	prɪ'tendɪŋlɪ	假装地, 矫饰地, 僭望地
-pretends	10	priˈtendz	v. 假装( pretend的第三人称单数 ); 伪装; （尤指儿童）（在游戏中）装扮; 自诩
+pretends	3	priˈtendz	v. 假装( pretend的第三人称单数 ); 伪装; （尤指儿童）（在游戏中）装扮; 自诩
 pretense	6	pri'tens	n. 借口, 虚假, 伪装
 pretensed	10	pri'tens; 'pri:t-	n. [美国英语] =pretence
 pretension	6	pri'tenʃәn	n. 自负, 骄傲, 主张
-pretensions	10	prɪˈtenʃənz	n. 自称( pretension的复数形式 ); 自命不凡; 要求; 权力
+pretensions	6	prɪˈtenʃənz	n. 自称( pretension的复数形式 ); 自命不凡; 要求; 权力
 pretensive	10	pri'tensiv	a. (加勒比英语)=pretentious
 pretentious	6	pri'tenʃәs	a. 自负的, 自命不凡的, 夸耀的
 pretentiously	9		狂妄自大地	自以为是地
@@ -13924,7 +13924,7 @@ pretermission	10	.pri:tә'miʃәn	n. 不过问, 遗漏, 忽略	[法] 忽略, 遗
 pretermit	10	.pri:tә'mit	vt. 对...置之不问, 忽略, 中断
 pretermits	10	ˌpri:tə(:)ˈmits	v. 忽略( pretermit的第三人称单数 )
 pretermitted	10	pri:tə'mɪtɪd	v. 忽略( pretermit的过去式和过去分词 )
-pretermitting	10	pri:tə'mɪtɪŋ	v. 忽略( pretermit的现在分词 )
+pretermitting	10	pri:tə'mɪtɪŋ	v. 忽略( pretermit的现在分词 )	vt. 对...置之不问, 忽略, 中断
 preternatural	8	.pri:tә'nætʃәrәl	a. 超自然的, 异常的
 preternaturalism	10	,pri:tə'nætʃərəlizəm	n. preternatural的变形
 preternaturally	8	,pri:tə'nætʃərəli	adv. 异常地；超自然地；不可思议地
@@ -13932,7 +13932,7 @@ preternormal	10	,pri:tә'nɔ:mәl	a. 超正常的,异常的
 pretersensual	10	.pri:tә'senʃuәl	a. 感觉不到的, 超感觉的
 pretest	5	'pri:test	n. 预测	v. 进行预测
 pretext	6	'pri:tekst	n. 借口, 托词	v. 以...为借口
-pretexts	10	ˈpri:teksts	n. 借口, 托辞( pretext的复数形式 )
+pretexts	6	ˈpri:teksts	n. 借口, 托辞( pretext的复数形式 )
 prethickening	10	pri:'θikәniŋ	预增稠
 prethin	10	pri'θin	疏果, 顶先疏(果)
 prethoracic	10	'pri:θɔ'ræsik	胸前的
@@ -13950,12 +13950,12 @@ pretreating	10	'pri:'tri:tiŋ	预加工, 初加工, 预处理
 pretreatment	8	pri:'tri:tmәnt	n. 预处理	[化] 前处理; 预处理
 pretrematic	10	,pri:tri'mætik	(脊椎)孔前的
 pretrial	6	'pri:'traiәl	a. 审判前的	n. 审前预备会议
-prettiest	10	p'rɪtɪɪst	adv. 极美（pretty的最高级）
+prettiest	1	p'rɪtɪɪst	adv. 极美（pretty的最高级）	a. 漂亮的, 优美的, 机灵的, 狡猾的, 恰当的	adv. 相当, 颇
 prettification	10	.pritifi'keiʃәn	n. 美化, 修饰, 装饰
-prettified	10	ˈpritifaid	v. 修饰( prettify的过去式和过去分词 )
-prettifies	10	ˈpritifaiz	v. 修饰( prettify的第三人称单数 )
+prettified	9	ˈpritifaid	v. 修饰( prettify的过去式和过去分词 )
+prettifies	9	ˈpritifaiz	v. 修饰( prettify的第三人称单数 )	vt. 美化, 雕琢, 粉饰
 prettify	9	'pritifai	vt. 美化, 雕琢, 粉饰
-prettifying	10	ˈpritifaiŋ	v. 修饰( prettify的现在分词 )
+prettifying	9	ˈpritifaiŋ	v. 修饰( prettify的现在分词 )	vt. 美化, 雕琢, 粉饰
 prettily	7	'pritili	adv. 悦人地
 prettiness	8	'pritinis	n. 漂亮, 漂亮的人
 pretty	1	'priti	a. 漂亮的, 优美的, 机灵的, 狡猾的, 恰当的	adv. 相当, 颇
@@ -13976,7 +13976,7 @@ pretypifying	10	priː'tɪpɪfaɪ	使先定型	预示
 pretzel	6	'pretsәl	n. 椒盐卷饼, (美)(非正式)法国号
 pretzeled	10	'prets(ə)l	n. [美国英语]椒盐卷饼，椒盐脆饼干；[美国俚语](乐器)法国号 (=French horn)
 pretzelled	10	'prets(ə)l	n. [美国英语]椒盐卷饼，椒盐脆饼干；[美国俚语](乐器)法国号 (=French horn)
-pretzels	10	ˈpretsəlz	n. 椒盐卷饼, <美俚>法国号( pretzel的复数形式 )
+pretzels	6	ˈpretsəlz	n. 椒盐卷饼, <美俚>法国号( pretzel的复数形式 )
 preumbonal	10	pri:'ʌmbәnәl	前突的
 preupsilon	10	pri:'ju:p'sailәn	叉骨干
 preux	10	prә:ks	有武士风度的
@@ -13986,17 +13986,17 @@ prevail on	4		说服, 诱使
 prevail over	4		胜过
 prevail upon	4		说服,劝说好
 prevail with	4		劝说,说服,诱使
-prevailed	10	priˈveild	v. 获胜( prevail的过去式和过去分词 ); 盛行; 说服; （ 思想、观点等）被接受
+prevailed	4	priˈveild	v. 获胜( prevail的过去式和过去分词 ); 盛行; 说服; （ 思想、观点等）被接受
 prevailing	4	pri'veiliŋ	a. 盛行很广的, 优势的, 主要的, 普遍的	[法] 占优势的, 盛行的, 通行的
 prevailing wind	4	prɪˈveɪlɪŋ wind	主风，盛行风
-prevails	10	priˈveilz	v. 获胜( prevail的第三人称单数 ); 盛行; 说服; （ 思想、观点等）被接受
+prevails	4	priˈveilz	v. 获胜( prevail的第三人称单数 ); 盛行; 说服; （ 思想、观点等）被接受
 prevalence	4	'prevәlәns	n. 普遍, 流行, 广泛	[医] 流行, 盛行
 prevalency	10	'prevәlәnsi	n. 流行
 prevalent	4	'prevәlәnt	a. 普遍的, 流行的
 prevaricate	7	pri'værikeit	vi. 支吾其辞, 搪塞
-prevaricated	10	prɪˈværɪˌkeɪtid	v. 支吾( prevaricate的过去式和过去分词 ); 搪塞; 说谎
-prevaricates	10	prɪˈværɪˌkeɪts	v. 支吾( prevaricate的第三人称单数 ); 搪塞; 说谎
-prevaricating	10	prɪˈværɪˌkeɪtɪŋ	v. 支吾( prevaricate的现在分词 ); 搪塞; 说谎
+prevaricated	7	prɪˈværɪˌkeɪtid	v. 支吾( prevaricate的过去式和过去分词 ); 搪塞; 说谎
+prevaricates	7	prɪˈværɪˌkeɪts	v. 支吾( prevaricate的第三人称单数 ); 搪塞; 说谎
+prevaricating	7	prɪˈværɪˌkeɪtɪŋ	v. 支吾( prevaricate的现在分词 ); 搪塞; 说谎
 prevarication	8	pri.væri'keiʃәn	n. 支吾, 搪塞	[法] 推诿, 支吾其词, 搪塞
 prevaricator	10	pri'værikeitә	n. 说话支吾的人, 说话搪塞的人	[法] 推诿的, 撒谎的
 prevelar	10	pri:'vi:lә	前软颚, 前舌根
@@ -14009,9 +14009,9 @@ prevent from	1		阻止, 妨碍
 preventability	10	pri,ventә'biliti	可预防性, 可制止性
 preventable	7	pri'ventәb(ә)l	a. 可防止的, 可阻止的, 可预防的
 preventative	7	pri'ventәtiv	a. 预防的, 防止的	n. 预防法, 预防措施, 预防物, 预防药
-prevented	10	priˈventid	v. 预防( prevent的过去式和过去分词 ); 阻碍; 阻止; [宗教]引领
+prevented	1	priˈventid	v. 预防( prevent的过去式和过去分词 ); 阻碍; 阻止; [宗教]引领
 preventer	9	pri'ventә	n. 妨碍者, 妨碍物, 预防者
-preventing	10	priˈventɪŋ	v. 预防( prevent的现在分词 ); 阻碍; 阻止; [宗教]引领
+preventing	1	priˈventɪŋ	v. 预防( prevent的现在分词 ); 阻碍; 阻止; [宗教]引领
 prevention	3	pri'venʃәn	n. 阻止, 妨碍, 预防	[医] 预防
 preventive	5	pri'ventiv	a. 预防的, 防止的	n. 防止物, 预防方法, 预防药
 preventively	9		预防的	防病的	防止的
@@ -14025,10 +14025,10 @@ prevertebrate	10	,pri:'vә:tibrit	原脊椎
 prevesical	10	pri:'vesikәl	膀胱前的
 previable	10	pri:'vaiәbl	a. (胎儿)还不能生活的,可生活前的( 尤指尚不能生活于子宫外的)
 preview	5	'pri:vju:	n. 事先查看, 预览	vt. 事先查看, 预演	[计] 预览
-previewed	10	ˌpri:ˈvju:d	v. 预映( preview的过去式和过去分词 ); 为（影视节目）写预评; 概述; 扼要介绍
+previewed	5	ˌpri:ˈvju:d	v. 预映( preview的过去式和过去分词 ); 为（影视节目）写预评; 概述; 扼要介绍
 previewer	10	pri:vju':ər	预检器
-previewing	10	pri:'vju:iŋ	n. 预视；预观察
-previews	10	ˌpri:ˈvju:z	n. 预展, 试映, 预演( preview的名词复数 )	v. 预映( preview的第三人称单数 ); 为（影视节目）写预评; 概述; 扼要介绍
+previewing	5	pri:'vju:iŋ	n. 预视；预观察
+previews	5	ˌpri:ˈvju:z	n. 预展, 试映, 预演( preview的名词复数 )	v. 预映( preview的第三人称单数 ); 为（影视节目）写预评; 概述; 扼要介绍
 previllous	10	pri:'vilәs	绒毛生成前的
 previn	9		n. (Previn)人名；(英)普雷文
 previous	1	'pri:viәs	a. 早先的, 前面的, 过急的	[法] 以前的, 生前的, 前述的
@@ -14063,10 +14063,10 @@ prexy	10	'preksi	n. (学院)院长, (大学)校长
 prey	4	prei	n. 被掠食者, 牺牲者	vi. 捕食
 prey on	4		捕食, 掠夺
 preye	8		[人名] 普雷
-preyed	10	preid	v. 掠食( prey的过去式和过去分词 ); 掠食; 折磨; （人）靠欺诈为生
+preyed	4	preid	v. 掠食( prey的过去式和过去分词 ); 掠食; 折磨; （人）靠欺诈为生
 preyer	10	'preɪə	猛兽, 猛禽
-preying	9	'preiiŋ	a. 捕食性的；掠夺的
-preys	10	preiz	v. 掠食( prey的第三人称单数 ); 掠食; 折磨; （人）靠欺诈为生
+preying	4	'preiiŋ	a. 捕食性的；掠夺的
+preys	4	preiz	v. 掠食( prey的第三人称单数 ); 掠食; 折磨; （人）靠欺诈为生
 prez	8	prez	n. <美><俚>总统； 总裁, 董事长
 prezzie	10	ˈprezi	n. 礼品, 赠品
 pri	8		[计] 主速率接口, 速率综合业务数字网, 优先级
@@ -14087,27 +14087,27 @@ price war	1		价格战	[经] 价格战-价格上的商业竞争
 price-list	10	p'raɪsl'ɪst	n. 价格表
 price-sensitive	10	p'raɪss'ensətɪv	价格敏感性
 price-tag	10	'praistæɡ	vt. 在…上贴价格标签
-priced	8	praist	a. 有定价的, 定价的	[经] 已标价, 有定价的, 定价的
+priced	1	praist	a. 有定价的, 定价的	[经] 已标价, 有定价的, 定价的
 priceless	6	'praislis	a. 无价的, 极贵重的
 pricer	10	'praisә	n. 核价员, 报价员
 pricewise	10	'praiswaiz	adv. 就物价而论, 在物价方面
 pricey	6	'praisi	a. 昂贵的, 价格高的
 prichard	9	'pritʃəd	n. 普里查德（美国城市）
-pricier	10	ˈpraisiə	a. 价格高的, 昂贵的( pricey的比较级 )
-pricing	4	'praisiŋ	[经] 定价, 标价
+pricier	7	ˈpraisiə	a. 价格高的, 昂贵的( pricey的比较级 )
+pricing	1	'praisiŋ	[经] 定价, 标价
 pricings	10	'praisiŋ	n. 定价	v. 给…定价（price的ing形式）
 prick	6	prik	vt. 刺, 戳, 刺痛, 使竖起	vi. 刺, 竖起	n. 扎, 一刺, 刺痛	a. 竖起的
 prick-eared	10	'prikiәd	a. 竖起耳朵的
-pricked	9	prikt	v. 刺, 扎, 戳( prick的过去式和过去分词 ); 刺伤; 刺痛; 使剧痛
+pricked	6	prikt	v. 刺, 扎, 戳( prick的过去式和过去分词 ); 刺伤; 刺痛; 使剧痛
 pricker	10	'prikә	n. 刺的人, 针, 刺针	[机] 铁耙, 心骨突刺
 pricket	10	'prikit	n. 二岁雄鹿, 烛台
-pricking	9	'prikiŋ	n. 刺, 刺痛感
+pricking	6	'prikiŋ	n. 刺, 刺痛感
 prickle	7	'prikl	n. 刺, 刺痛, 柳条篮子	v. 刺, 扎, 戳, 引起刺痛, 使感到刺痛
-prickled	10	ˈprɪkəld	v. 感到刺痛, 引起刺痛( prickle的过去式和过去分词 )
-prickles	10	ˈprɪkəlz	n. （动植物的）刺, 棘( prickle的名词复数 ); 刺痛感	v. 感到刺痛, 引起刺痛( prickle的第三人称单数 )
-prickling	9		n. 针刺痛；针扎似的痛
+prickled	7	ˈprɪkəld	v. 感到刺痛, 引起刺痛( prickle的过去式和过去分词 )
+prickles	7	ˈprɪkəlz	n. （动植物的）刺, 棘( prickle的名词复数 ); 刺痛感	v. 感到刺痛, 引起刺痛( prickle的第三人称单数 )
+prickling	7		n. 针刺痛；针扎似的痛
 prickly	6	'prikli	a. 多刺的, 满是针刺的, 针刺般痛的
-pricks	10	priks	n. 刺痛( prick的名词复数 ); 刺孔; 刺痕; 植物的刺	v. 刺, 扎, 戳( prick的第三人称单数 ); 刺伤; 刺痛; 使剧痛
+pricks	6	priks	n. 刺痛( prick的名词复数 ); 刺孔; 刺痕; 植物的刺	v. 刺, 扎, 戳( prick的第三人称单数 ); 刺伤; 刺痛; 使剧痛
 prickspur	10	'prik,sp\\\\:(r)	n. 单尖踢马刺
 pricky	10	'priki	a. 多刺的
 pricy	7	'praisi	a. 昂贵的, 价格高的
@@ -14117,19 +14117,19 @@ pride of place	3		首要地位, 傲慢
 pride oneself	5		使得意(on/upon)
 pride oneself on	5		使得意
 prideaux	9		n. (Prideaux)人名；(英、德)普里多
-prided	10	praidid	v. 以…而自豪, 得意于…( pride的过去式和过去分词 ); 自豪, 骄傲, 得意
+prided	3	praidid	v. 以…而自豪, 得意于…( pride的过去式和过去分词 ); 自豪, 骄傲, 得意
 prideful	8	'praidful	a. 自傲的
-prides	10	praidz	n. 自尊( pride的名词复数 ); 骄傲; 自满; （马的）精力	v. 以…而自豪, 得意于…( pride的第三人称单数 ); 自豪, 骄傲, 得意
+prides	3	praidz	n. 自尊( pride的名词复数 ); 骄傲; 自满; （马的）精力	v. 以…而自豪, 得意于…( pride的第三人称单数 ); 自豪, 骄傲, 得意
 pridian	10	'pridiәn	a. 前一天的, 昨天的, 以前的,从前的
-priding	10	praidɪŋ	v. 以…而自豪, 得意于…( pride的现在分词 ); 自豪, 骄傲, 得意
+priding	3	praidɪŋ	v. 以…而自豪, 得意于…( pride的现在分词 ); 自豪, 骄傲, 得意
 prie-dieu	10	'pri:djә:	n. 祈祷用矮台, 祈祷椅
-pried	10	praɪd	v. 打听, 刺探（他人的私事）( pry的过去式和过去分词 ); 撬开
+pried	5	praɪd	v. 打听, 刺探（他人的私事）( pry的过去式和过去分词 ); 撬开
 prier	10	'praiә	n. 刺探者, 窥探者
 priest	3	pri:st	n. 祭司, 牧师, 神父, 神质人员, 僧侣, 泰斗
 priest-ridden	10	'pri:st,ridәn	a. 受神职人员压制的
 priestcraft	10	'pri:stkræft	n. 祭司的本领, 神职人员对世俗权力的使用
 priestess	7	'pri:stis	n. 女神职人员, 女祭司
-priestesses	10	ˈpri:stɪsiz	n. （基督教以外某些宗教中的）女神职人员( priestess的复数形式 )
+priestesses	7	ˈpri:stɪsiz	n. （基督教以外某些宗教中的）女神职人员( priestess的复数形式 )
 priesthood	6	'pri:sthud	n. 神职人员, 祭司职
 priesting	10	priːst	n. 牧师；神父；教士	vt. 使成为神职人员；任命…为祭司	n. (Priest)人名；(英、德)普里斯特
 priestless	10	'pri:stlis	a. 无祭司的, 无神职人员的
@@ -14138,7 +14138,7 @@ priestlike	10	'pri:stlaik	a. 似教士的
 priestliness	10	p'ri:stlɪnəs	n. 教士气派
 priestling	10	'pri:stliŋ	n. 小教士, 小和尚
 priestly	7	'pri:stli	a. 祭司的
-priests	10	pri:sts	n. （基督教和罗马天主教的）神父( priest的复数形式 ); 牧师; （非基督教会的）教士; 祭司
+priests	3	pri:sts	n. （基督教和罗马天主教的）神父( priest的复数形式 ); 牧师; （非基督教会的）教士; 祭司
 prig	8	prig	n. 一本正经的人, 纨绔子弟
 prigged	10	prɪg	n. 一本正经的人；小偷
 priggery	10	'prigәri	n. 自负, 一本正经, 学究气
@@ -14146,7 +14146,7 @@ prigging	10	prɪg	n. 一本正经的人；小偷
 priggish	9	'prigiʃ	a. 一本正经的, 死板的, 自负的
 priggishly	10	priɡ	adv. prig（学究气的人, 道学先生）的变形
 priggism	10	'prigizm	n. 自负, 偷窃行为, 古板, 沾沾自喜
-prigs	10	prɪgz	n. 一本正经的人( prig的复数形式 )
+prigs	8	prɪgz	n. 一本正经的人( prig的复数形式 )	n. 一本正经的人, 纨绔子弟
 prill	10	pril	n. 金属小球	vt. 使变颗粒状
 prillion	10	'priljәn	渣锡
 prim	7	prim	a. 整洁的, 端正的, 规规矩矩的, 呆板的, 拘谨的	vt. 弄整齐, 使显出一本正经的表情	vi. 作出一本正经的样子
@@ -14186,18 +14186,18 @@ prime rate	1	praim reit	na. 最优惠贷款利率
 prime the pump	3		采取措施发展经济, 促进
 prime time	1	praim taim	n. （广播电视）黄金时间
 prime-time	10	'praim'taim	a. 黄金时间的
-primed	9	praimd	a. 待发的
+primed	1	praimd	a. 待发的
 primely	10	'praimli	adv. 很好地
 primer	5	'praimә	n. 入门书, 初级读本, 雷管, 导火线, 底漆	[化] 底漆; 引物; 雷管; 导火线
 primero	10	pri'meәrәu	普利麦罗纸牌游戏(16和17世纪流行的一种纸牌游戏)
-primers	10	p'raɪməz	n. 底漆( primer的复数形式 ); 打底剂; 火帽; 雷管
+primers	5	p'raɪməz	n. 底漆( primer的复数形式 ); 打底剂; 火帽; 雷管
 primeval	6	prai'mi:vl	a. 初期的, 原始的, 远古的
 primevally	10	praɪ'mi:vəlɪ	adv. 原始地, 太古地, 太初地
 primeverin	10	,prai'mevirin	樱草苷
 primigenial	10	,praimә'dʒi:niәl	a. 原始型的
 primigravida	10	,praimi'^rævәdә	n. 初孕妇
 primin	10	'praimin	樱草素
-priming	8	'praimiŋ	n. 装雷管, 装点火药, 起爆剂, 底漆	[化] (水泵起动前)充水
+priming	1	'praimiŋ	n. 装雷管, 装点火药, 起爆剂, 底漆	[化] (水泵起动前)充水
 primipara	10	prai'mipәrә	n. 初产妇	[医] 初产妇
 primiparity	10	,praimi'pærәti	n. 初产	[医] 初产
 primiparous	10	prai'mipәrәs	a. 初产的	[医] 初产的
@@ -14207,7 +14207,7 @@ primitive	4	'primitiv	n. 原始人, 早期艺术家	a. 原始的, 上古的	[计
 primitive art	4		原始艺术
 primitively	9	'primitivli	adv. 最初地, 自学而成地
 primitiveness	9	'prɪmətɪvnəs	原始, 原始性
-primitives	10	p'rɪmɪtɪvz	n. 原始人（primitive的复数形式）
+primitives	4	p'rɪmɪtɪvz	n. 原始人（primitive的复数形式）	n. 原始人, 早期艺术家	a. 原始的, 上古的	[计] 图元; 原语; 基元
 primitivism	8	'primitivizәm	n. 原始主义, 原始的风格, 质朴的风格
 primitivistic	10	,prɪmətə'vɪstɪk	a. 原始主义的; 尚古主义的; 具有原始主义（或尚古主义）特点的
 primitivity	10	,primi'tivәti	n. 原始性质(或状态)
@@ -14227,13 +14227,13 @@ primordial	6	prai'mɒ:diәl	a. 原始的, 自原始时代的	[医] 原始的
 primordially	10	praɪ'mɔ:dɪəlɪ	adv. 原始地, 最初地
 primordium	10	prai'mɔ:diәm	n. 原基	[医] 原基, 始基
 primp	8	primp	v. 打扮, 装饰
-primped	10	prɪmpt	v. （尤指对着镜子）精心打扮( primp的过去式和过去分词 )
-primping	10	prɪmpɪŋ	v. （尤指对着镜子）精心打扮( primp的现在分词 )
-primps	10	prɪmps	v. （尤指对着镜子）精心打扮( primp的第三人称单数 )
+primped	8	prɪmpt	v. （尤指对着镜子）精心打扮( primp的过去式和过去分词 )
+primping	8	prɪmpɪŋ	v. （尤指对着镜子）精心打扮( primp的现在分词 )
+primps	8	prɪmps	v. （尤指对着镜子）精心打扮( primp的第三人称单数 )
 primrose	7	'primrәuz	n. 报春花, 欧洲樱草, 淡黄色	a. 淡黄色的
-primroses	10	p'rɪmrəʊzɪz	n. <植>报春花( primrose的复数形式 ); 淡黄色; 追求享乐（招至恶果）
+primroses	7	p'rɪmrəʊzɪz	n. <植>报春花( primrose的复数形式 ); 淡黄色; 追求享乐（招至恶果）
 primula	9	'primjulә	n. 报春花, 欧洲樱草	[医] 报春[花]属
-primulas	10	ˈprimjuləz	n. 樱草属的植物, 樱草属( primula的复数形式 )
+primulas	9	ˈprimjuləz	n. 樱草属的植物, 樱草属( primula的复数形式 )
 primus	8	'praimәs	n. 普里默斯炉(一种便携式汽化煤油炉)	a. 第一的
 primy	10	'praimi	a. 在最佳期的
 primycin	10	prai'maisiŋ	伯霉素
@@ -14252,22 +14252,22 @@ princeliness	10	'prinslinis	n. 高贵, 华贵, 豪华
 princeling	9		n. 小诸侯, 小公子
 princely	7	'prinsli	a. 王子的, 威严的, 王候般的, 豪华的, 奢侈的
 princeps	10	'prinseps	第一的, 最初的
-princes	7		n. 诸侯；王子（prince的复数）
+princes	2		n. 诸侯；王子（prince的复数）	n. 王子, 亲王, 国君, 贵族, 诸侯, 有权势的大人物
 princess	3	'prinsis	n. 公主, 王妃, 女巨头
 princess diana	3		戴安娜王妃
 princess royal	3	prinˈses ˈrɔiəl	n. 长公主
 princesse	8	prin'ses	a. 紧身连衣裙的
-princesses	10	prinˈsesiz	n. （除女王或王后外的）王室女成员( princess的复数形式 ); （尤指）公主; 王妃; 王公贵族夫人
+princesses	3	prinˈsesiz	n. （除女王或王后外的）王室女成员( princess的复数形式 ); （尤指）公主; 王妃; 王公贵族夫人
 princeton	7	'prinstәn	n. 普林斯顿
 principal	3	'prinsipәl	n. 校长, 首长, 本金, 主犯, 资本, 委托人	a. 主要的, 最重要的, 首要的
 principal boy	3	ˈprinsəpəl bɔi	n. 哑剧男主角（常由女演员扮演）
 principal girl	3		英国童话剧女主角
 principal investigator	3	ˈprɪnsəpəl ɪnˈvɛstɪˌɡetɚ	首席调查员
 principal sum	3	ˈprinsəpəl sʌm	本金
-principalities	10	ˌprinsiˈpælitiz	n. 公国, 侯国( principality的名词复数 )
+principalities	6	ˌprinsiˈpælitiz	n. 公国, 侯国( principality的名词复数 )
 principality	6	,prinsi'pæliti	n. 公国, 封色, 侯国, 首长的职位, 校长的权力, 校长的职位, 首长的权力
 principally	4	'prinsәpәli	adv. 主要地, 大部分
-principals	10	p'rɪnsəplz	n. 负责人( principal的复数形式 ); [法律]本人; 主要的人（或物）
+principals	3	p'rɪnsəplz	n. 负责人( principal的复数形式 ); [法律]本人; 主要的人（或物）
 principalship	9	p'rɪnsəpəlʃɪp	n. 首要的地位, 职务
 principate	10	'prinsipeit	n. 最高统治, 首领, 封邑, 帝国君主政体
 principe	9	'prinsipi:	普林西比岛(西非岛国圣多美和普林西比的组成部分)
@@ -14281,11 +14281,11 @@ principling	10	'prɪnsɪp(ə)l	n. 原理, 原则；主义, 道义；本质, 本�
 princock	10	'prinkɔk	n. <废> 花花公子, 纨袴子弟, 自高自大的人
 princox	10	'prinkɔks	n. <废> 花花公子, 纨袴子弟, 自高自大的人
 prindamine	10	'prindәmain	二氢三甲基苯基
-pring	9		n. 印刷面积
+pring	5		n. 印刷面积
 pringle	6		n. 普林格尔（姓氏）
 prink	10	priŋk	v. 化妆, 打扮
 prinked	10	priŋkt	v. 化妆, 打扮( prink的过去式和过去分词 )
-prinking	10	priŋkɪŋ	v. 化妆, 打扮( prink的现在分词 )
+prinking	10	priŋkɪŋ	v. 化妆, 打扮( prink的现在分词 )	v. 化妆, 打扮
 prinks	10	priŋks	v. 化妆, 打扮( prink的第三人称单数 )
 print	3	print	n. 打印, 版, 印刷物, 痕迹, 印刷业, 印刷字体, 图片, 印花布, 印章	v. 打印, 印刷, 铭记, 留印记于, 用印刷体写	[计] DOS外部命令:在打印机上打印文件, 可一边打印文件一边执行其他工作
 print all	3		全部打印
@@ -14299,26 +14299,26 @@ print-maker	10	'prɪntmeɪkə	n. 版画复制匠
 print-out	10	p'rɪnt'aʊt	印出
 printable	8	'printәbl	a. 可印刷的, 适于出版的
 printcloth	10	'printklɒ:θ	n. 印花布料
-printed	4	'printid	a. 印刷的, 印好的, 印花样的	[电] 印刷的
-printed matter	4		印刷品
-printed symbol	4		印制标记
+printed	3	'printid	a. 印刷的, 印好的, 印花样的	[电] 印刷的
+printed matter	3		印刷品
+printed symbol	3		印制标记
 printer	3	'printә	n. 印刷工, 打印机	[计] 打印机
 printer's devil	3	ˈprɪntəz	n. 印刷厂的学徒
 printery	10	'printәri	n. 花布印染工厂, 印刷所, 印刷工厂
 printhead	9		n. 印字头
-printing	4	'printiŋ	n. 印刷, 印刷术, 印花	[计] 打印; 印刷
-printing machine	4	ˈprɪntɪŋ məˈʃi:n	n. 印刷机
-printing material	4		印刷材料,印刷品
-printing office	4		印刷所
-printing process	4	ˈprɪntɪŋ ˈprəuses	印刷方法
-printing shop	4	ˈprɪntɪŋ ʃɔp	印刷所
+printing	3	'printiŋ	n. 印刷, 印刷术, 印花	[计] 打印; 印刷
+printing machine	3	ˈprɪntɪŋ məˈʃi:n	n. 印刷机
+printing material	3		印刷材料,印刷品
+printing office	3		印刷所
+printing process	3	ˈprɪntɪŋ ˈprəuses	印刷方法
+printing shop	3	ˈprɪntɪŋ ʃɔp	印刷所
 printless	10	'printlis	a. 无印痕的, 不留印痕的	[计] 无印痕的
 printmaker	8	'print,meikә(r)	n. 版画复制匠
 printmaking	7	'print,meikiŋ	n. 版画复制(术)
 printograph	10	'printә^rɑ:f	适印性能光学测定仪
 printometer	10	prin'tɔmitә	复印的仪器读数装置
 printout	6	'printaut	n. 打印输出	[计] 印出
-printouts	10	ˈprɪntˌaʊts	n. （电脑）打印出来的资料( printout的复数形式 )
+printouts	6	ˈprɪntˌaʊts	n. （电脑）打印出来的资料( printout的复数形式 )
 printseller	10	'printselә	n. 版画商
 printshop	10	'printʃɒp	n. 版画店, 印刷所
 printwork	10	prɪnt'wɜ:k	印花厂
@@ -14333,17 +14333,17 @@ prior restraint	4		事前限制
 prioral	10	'praiәrәl	a. 小隐修院院长的, 大隐修院副院长的
 priorate	10	'praiәrit	n. 修道院副院长之职位或任期
 prioress	8	'praiәris	n. 大女修道院副院长, 小女修道院院长
-priories	10	ˈpraiəriz	n. 小修道院( priory的名词复数 )
-priorities	8	praiˈɔritiz	n. 先( priority的名词复数 ); 优先; 优先权; 优先考虑的事
+priories	5	ˈpraiəriz	n. 小修道院( priory的名词复数 )
+priorities	2	praiˈɔritiz	n. 先( priority的名词复数 ); 优先; 优先权; 优先考虑的事
 prioritise	7	praɪ'ɒrəˌtaɪz	vt. 给予…优先权; 按优先顺序处理; 出轻重缓急	vi. 把事情按优先顺序排好（等于prioritize）
-prioritised	9	prai'ɔrə,taiz	vt. 给予...优先权；按优先顺序处理	vi. 把事情按优先顺序排好（等于prioritize）
+prioritised	7	prai'ɔrə,taiz	vt. 给予...优先权；按优先顺序处理	vi. 把事情按优先顺序排好（等于prioritize）
 prioritization	8		[计] 优化
 prioritize	6	'praiәritaiz	vt. 按优先次序列出, 优先考虑
-prioritized	9	praiˈɔritaizd	v. 按重要性排列, 划分优先顺序( prioritize的过去式和过去分词 ); 优先处理
-prioritizes	10	praiˈɔritaiziz	v. 按重要性排列, 划分优先顺序( prioritize的第三人称单数 ); 优先处理
-prioritizing	10	praiˈɔritaizɪŋ	v. 按重要性排列, 划分优先顺序( prioritize的现在分词 ); 优先处理
+prioritized	6	praiˈɔritaizd	v. 按重要性排列, 划分优先顺序( prioritize的过去式和过去分词 ); 优先处理
+prioritizes	6	praiˈɔritaiziz	v. 按重要性排列, 划分优先顺序( prioritize的第三人称单数 ); 优先处理
+prioritizing	6	praiˈɔritaizɪŋ	v. 按重要性排列, 划分优先顺序( prioritize的现在分词 ); 优先处理
 priority	2	prai'ɒriti	n. 优先权, 优先	[计] 优先级
-priors	10	ˈpraiəz	n. （大修道院）副院长( prior的复数形式 ); （隐修院）会长; （小隐修院）上司; （中世纪佛罗伦萨及其他意大利共和国
+priors	3	ˈpraiəz	n. （大修道院）副院长( prior的复数形式 ); （隐修院）会长; （小隐修院）上司; （中世纪佛罗伦萨及其他意大利共和国
 priorship	10	'praiәʃip	n. 修道院院长职位, 修道院院长任期, 修道院院长职权
 priory	5	'praiәri	n. 小修道院
 prisable	10	'praizәbl	可以捕获的
@@ -14360,7 +14360,7 @@ prismatine	10	'prizmә,tain	柱晶石
 prismatometer	10	,prizmә'tɔmitә	测棱镜折射角计
 prismenchyma	10	priz'meŋkimә	棱状组织
 prismoptric	10	priz'mɔptrik	棱镜屈光度
-prisms	10	'prɪzəmz	n. <数>棱柱体( prism的复数形式 ); 棱镜
+prisms	6	'prɪzəmz	n. <数>棱柱体( prism的复数形式 ); 棱镜
 prismy	10	'prizmi	a. 棱柱的, 灿烂的
 prison	2	'prizn	n. 监狱, 监禁, 拘留所	vt. 监禁
 prison of conscience	4		政治犯
@@ -14370,9 +14370,9 @@ prison-breaking	10	ˌprɪzn 'breɪkɪŋ	n. 越狱
 prisoner	2	'priznә	n. 囚犯, 犯人, 战俘	[法] 犯人, 囚犯, 扣押犯
 prisoner of war	2		n. 战俘	[法] 战俘
 prisoner's base	3		抓俘虏游戏
-prisoners	10	ˈprizənəz	n. 囚徒( prisoner的复数形式 ); 俘虏; 被夺去自由的人[动物]等
+prisoners	2	ˈprizənəz	n. 囚徒( prisoner的复数形式 ); 俘虏; 被夺去自由的人[动物]等
 prisonlike	10	'prizən	a. prison（拘留所, 看守所, 禁闭室；监禁, 关押）的变形
-prisons	10	ˈprizənz	n. 监狱( prison的复数形式 ); 牢笼; 监禁; 入狱
+prisons	2	ˈprizənz	n. 监狱( prison的复数形式 ); 牢笼; 监禁; 入狱
 priss	10	pris	n. 娇女孩(或女子), 娇气的人, 脂粉气的男子
 prissy	8	'prisi	a. 谨小慎微的, 大惊小怪的, 为小事挂虑的
 pristinamycin	10	pristinә'maisin	原始霉素
@@ -14385,7 +14385,7 @@ prithee	10	'priði	interj. 请, 求您
 prittle-prattle	10	'pritl'prætl	n. 空谈	vi. 空谈
 prius	10	'praiәs	a. 在前的（处方用语）
 priv	10	p'rɪv	abbr. privacy 秘密; privily 秘密地; privation 缺乏; privately 私下地
-privacies	10	ˈpraivəsiz	n. 隐居( privacy的名词复数 ); （不受干扰的）独处; 私事; 不受公众干扰的状态
+privacies	3	ˈpraivəsiz	n. 隐居( privacy的名词复数 ); （不受干扰的）独处; 私事; 不受公众干扰的状态
 privacy	3	'praivәsi	n. 隐私, 隐居, 秘密	[计] 个人保密权
 privatdocent	10	pri:'vɑ:tdәjt,sent	n. (日耳曼语国家中报酬直接来自学生学费的)无薪大学教师
 privatdozent	10	pri:'vɑ:tdәjt,sent	n. (日耳曼语国家中报酬直接来自学生学费的)无薪大学教师
@@ -14408,36 +14408,36 @@ private secretary	1		私人秘书
 private sector	1	ˈpraivit ˈsektə	私营成分, 私营部门
 private soldier	2		列兵,普通士兵
 private view	1	ˈpraivit vju:	n. （展览在公开展出前的招待性的）预展
-private viewing	4		(画展等在公开展出前的招待性的)预展；(在公开展览之前举行的)预展
+private viewing	1		(画展等在公开展出前的招待性的)预展；(在公开展览之前举行的)预展
 private-equity	10	p'raɪvɪt'ekwɪtɪ	n. 私募股权。私募股权(PE)是一种金融工具(FINANCE INSTRUMENT); 也是一种投融资后的权益表现形式。与私募
 private-label	10	p'raɪvɪtl'eɪbl	adj. 贴有零售商（而不是厂商）标签（牌子）的
 privateer	8	.praiә'tiә	n. 武装民船, 私掠船	[法] 私掠船, 私掠船长
 privateered	10	ˌpraivəˈtiəd	v. （战时特准攻击敌方商船的）武装民船, 私掠船( privateer的过去式和过去分词 )
-privateering	10	.praivә'tiәriŋ	n. 私掠船巡逻, 掳获对方商船
+privateering	8	.praivә'tiәriŋ	n. 私掠船巡逻, 掳获对方商船
 privateersman	10	,praivә'tiәzmәn	n. 私掠船之船员或船长
 privateersmen	10	,praɪvə'tɪəzmən	n. 私掠船之船员或船长
 privately	4		adv. 秘密地；私下地
-privates	10	'praivitz	n. 阴部；第三导线（从插塞外壳引出的）；士兵（private的复数）
+privates	1	'praivitz	n. 阴部；第三导线（从插塞外壳引出的）；士兵（private的复数）
 privation	7	prai'veiʃәn	n. 缺乏, 穷困
-privations	10	praɪ'veɪʃ(ə)n	n. 贫困；丧失；被剥夺了某物的状态
+privations	7	praɪ'veɪʃ(ə)n	n. 贫困；丧失；被剥夺了某物的状态
 privatisation	4	ˌpraɪvətaɪ'zeɪʃən	n. 私有化, 非国营化（将国营企业转为民营）
 privatise	5	p'rɪvətɪs	vt. 使私有化
-privatised	6		(privatise 的过去分词) vt. 使私有化
+privatised	5		(privatise 的过去分词) vt. 使私有化
 privatism	10	'praivәtizm	n. 个人主义
 privatistic	10	ˌpraivəˈtistik	adj. 只关心个人生活（或个人利害）的态度的； 赞成私有制的，主张资本主义的
 privative	10	'privәtiv	a. 剥夺性的, 缺少特定性质的
 privatization	4		[计] 私有化
 privatize	5		vt.vi. 私有化
-privatized	7	ˈpraɪvəˌtaɪzd	v. 使私有化( privatize的过去式和过去分词 )
+privatized	5	ˈpraɪvəˌtaɪzd	v. 使私有化( privatize的过去式和过去分词 )
 privatizer	9		主张私有化者
-privatizes	10	ˈpraɪvəˌtaɪziz	n. 使私有化( privatize的名词复数 )	v. 使私有化( privatize的第三人称单数 )
-privatizing	10	ˈpraɪvəˌtaɪzɪŋ	v. 使私有化( privatize的现在分词 )
+privatizes	5	ˈpraɪvəˌtaɪziz	n. 使私有化( privatize的名词复数 )	v. 使私有化( privatize的第三人称单数 )
+privatizing	5	ˈpraɪvəˌtaɪzɪŋ	v. 使私有化( privatize的现在分词 )
 privet	6	'privit	n. 女贞
 privilege	3	'privilidʒ	n. 特权, 特别恩典, 基本权利, 特免	vt. 给与...特权, 特免
-privileged	4	'privilidʒd	a. 有特权的, 有特别恩典的	[法] 特许的, 有特权的
+privileged	3	'privilidʒd	a. 有特权的, 有特别恩典的	[法] 特许的, 有特权的
 privilegentsia	10	,privili'dʒentsiә	特权阶级
-privileges	10	ˈprivilidʒz	n. 特权( privilege的名词复数 ); （因财富和社会地位而仅有部分人享有的）权益; 免责特权; 特殊荣幸
-privileging	8	'privilidʒiŋ	(藏卵器或半子囊中)某些核优先配子化作用
+privileges	3	ˈprivilidʒz	n. 特权( privilege的名词复数 ); （因财富和社会地位而仅有部分人享有的）权益; 免责特权; 特殊荣幸
+privileging	3	'privilidʒiŋ	(藏卵器或半子囊中)某些核优先配子化作用
 privily	9	'privili	adv. 暗中, 秘密地
 privities	10	ˈprivitiz	n. 私下知悉, 默契( privity的名词复数 )
 privity	8	'priviti	n. 私下知悉, 默契	[经] 非当事人的利益
@@ -14455,19 +14455,19 @@ prize ring	3		拳击场, 拳击练习
 prize up	3		撬开
 prize winner	3	praiz ˈwɪnə	n. 得奖者
 prize-fighter	10	p'raɪzf'aɪtər	n. 职业拳击家
-prized	6		a. 被看作最有价值的
+prized	3		a. 被看作最有价值的
 prizefight	9	'praizfait	n. 职业拳击赛
 prizefighter	8	'praizfaitә	n. 职业拳击手
-prizefighting	10	'praizfaitiŋ	n. 职业拳击
+prizefighting	9	'praizfaitiŋ	n. 职业拳击
 prizegiving	9	praɪz'ɡɪvɪŋ	n. 分配奖品
 prizeless	10	'praizlis	a. 未获奖的, 非杰出的
 prizeman	10	'praizmәn	n. 得奖人
 prizemen	10	'praɪzmən	n. 得奖人
 prizer	10	'praizә	n. 运用杠杆作用的人；撬东西的人或物；把烟草装进大桶内的工人；争夺奖品的人
-prizes	8	praiziz	n. 奖赏( prize的名词复数 ); 值得竞争的东西; 难能可贵的事物; 难以争取的重要事物	v. 珍视, 珍惜( prize的第三人称单数 )
+prizes	3	praiziz	n. 奖赏( prize的名词复数 ); 值得竞争的东西; 难能可贵的事物; 难以争取的重要事物	v. 珍视, 珍惜( prize的第三人称单数 )
 prizewinner	8	'praizwinә	n. 得奖人
 prizewinning	10	'praiz,winiŋ	a. (已)获奖的, 有得奖可能的
-prizing	10	praizɪŋ	v. 珍视, 珍惜( prize的现在分词 )
+prizing	3	praizɪŋ	v. 珍视, 珍惜( prize的现在分词 )	n. 奖赏, 奖金, 奖品, 战利品, 捕获	a. 得奖的	vt. 珍视, 估价, 捕获, 撬, 撬动
 pro	4	prәu	adv. 正面地	[计] 可编程远程操作
 pro choice	4		赞成妇女自由选择节育的
 pro life	4		反对节育的
@@ -14507,7 +14507,7 @@ probabiliorism	10	,prɔbә'biliәrizәm	n. (天主教)较大可能说( 一种神
 probabiliorist	10	,prɔbə'biliərist	n. probabiliorism的变形
 probabilism	10	'prɒbәbilizm	n. 盖然论
 probabilistic	8	,prɔbәbi'listik	[计] 概率性的
-probabilities	10	ˌprɔbəˈbilitiz	n. 可能性, 可能发生的事( probability的名词复数 ); <数>概率
+probabilities	3	ˌprɔbəˈbilitiz	n. 可能性, 可能发生的事( probability的名词复数 ); <数>概率
 probability	3	.prɒbә'biliti	n. 可能性, 或然率, 几率, 概率	[化] 概率; 几率
 probabilize	10	'prɔbәbilaiz	vt.使成为可能,使有希望
 probable	4	'prɒbәbl	a. 很可能的, 大概的, 可信的	n. 很有希望的候选人, 很可能的事情
@@ -14518,14 +14518,14 @@ probang	10	'prәubæŋ	n. 食管探子, 除鲠器	[医] 除鲠器, 食管探子
 probarbital	10	,prәu'bɑ:bitәl	异丙巴比妥
 probate	7	'prәubeit	n. 遗嘱查验, 遗嘱查讫证	vt. 查验, 处以缓刑
 probated	10	ˈprəʊˌbeɪtid	v. 遗嘱检验, 经检验的遗嘱文本( probate的过去式和过去分词 )
-probates	10	ˈprəʊˌbeɪts	n. 遗嘱检验, 经检验的遗嘱文本( probate的名词复数 )	v. 遗嘱检验, 经检验的遗嘱文本( probate的第三人称单数 )
+probates	7	ˈprəʊˌbeɪts	n. 遗嘱检验, 经检验的遗嘱文本( probate的名词复数 )	v. 遗嘱检验, 经检验的遗嘱文本( probate的第三人称单数 )
 probating	10	ˈprəʊˌbeɪtɪŋ	v. 遗嘱检验, 经检验的遗嘱文本( probate的现在分词 )
 probation	5	prәu'beiʃәn	n. 鉴定, 查验, 证明, 试用, 察看, 缓刑	[医] 审辨, 试验, 鉴定, 试用, 见习
 probation officer	5		缓刑监督官	[法] 试用官, 监护官, 监视缓刑犯的官员
 probational	10	prәj'beiʃәnәl	a. 试用的, 预备期的, 见习的, 缓刑中的	[法] 缓刑中的
 probationary	7	prәj'beiʃәnәri	a. 试用的, 预备期的, 见习的, 缓刑中的	[法] 试用的, 见习的, 缓刑的
 probationer	8	prә'beiʃәnә(r)	n. 试用人员, 见习护士, 见习生, 见习人员, 缓刑犯	[经] 学徙工, 实习工
-probationers	10	prəˈbeiʃənəz	n. 试读生, 缓刑犯( probationer的复数形式 )
+probationers	8	prəˈbeiʃənəz	n. 试读生, 缓刑犯( probationer的复数形式 )
 probationership	10	prə'beɪʃnəʃɪp	n. 试用期间, 缓刑期间
 probative	8	'prәubәtiv	a. 试验性的, 证明的, 提供证据的	[法] 提供证据或证明的, 证明的, 检验的
 probatory	10	'prәubәtәri	a. 检验的, 鉴定的, 证明的, 提供证明的
@@ -14533,11 +14533,11 @@ probe	4	prәub	n. 探索, 调查, 探针, 探测器	v. 用探针探测, 调查, 
 probe a mystery	4		探究奥秘
 probe into	4		探究, 探索
 probe-type	10	prəub taip	探针式
-probed	10	prəubd	v. 探索, 用探针（或探测器等）探查, 探测( probe的过去式和过去分词 ); 盘问; （用试探性袭击等）侦察（敌情）;
+probed	4	prəubd	v. 探索, 用探针（或探测器等）探查, 探测( probe的过去式和过去分词 ); 盘问; （用试探性袭击等）侦察（敌情）;
 probenazole	10	,prә'benәzәul	噻菌灵
-probes	10	prəubz	n. 探针( probe的名词复数 ); 探索; 探头; 探测仪	v. 探索, 用探针（或探测器等）探查, 探测( probe的第三人称单数 ); 盘问; （用试探性袭击等）侦察（敌情）; 用尖
+probes	4	prəubz	n. 探针( probe的名词复数 ); 探索; 探头; 探测仪	v. 探索, 用探针（或探测器等）探查, 探测( probe的第三人称单数 ); 盘问; （用试探性袭击等）侦察（敌情）; 用尖
 probie	10	'prəʊbaɪ	n. 网络最新词汇; 新手、菜鸟的意思; 近义词newbie 、rookie、green hand、trainee、novice
-probing	6	'prәubiŋ	[电] 探求
+probing	4	'prәubiŋ	[电] 探求
 probiotic	8	prә,bai'ɔtik	[生]前生命期的
 probiotics	10	p'rəʊbætɪks	n. 前生论
 probit	10	'prɔbit	n. 概率单位
@@ -14551,7 +14551,7 @@ problematically	9	prɒblə'mætɪklɪ	adv. 成问题地, 有疑问地
 problematique	10	,prɔblәmɑ:'ti:k	n. (尤指污染、城市衰败、资源匮乏、通货膨胀等影响发达工业国的)相互关联的问题群
 problemed	10	'prɒbləm	n. 问题，疑问；疑难问题，令人困惑的事(或人、情况等)	adj. 关于社会问题的；(尤指纪律方面)成为问题的；难对付的
 problemist	10	'prɔblәmist	n. 棋题设计(或研究)家
-problems	8		n. 问题；难题（problem的复数）
+problems	1		n. 问题；难题（problem的复数）	n. 问题, 难题	a. 成问题的, 难处理的
 probofossa	10	,prәubә'fәusә	喙槽
 probolog	10	'prәubәlɔ^	电感式探伤仪, 涡流式探伤仪, (检验热交换器管路缺陷的)电测定器
 proboscaria	10	,prәubә'skæriә	喙槽缘板
@@ -14582,10 +14582,10 @@ proceed from	3		从...出发, 出自...
 proceed on	3		继续;按照…行事
 proceed to	3		进入...
 proceed with	3		继续进行
-proceeded	10	prəˈsi:did	v. 进行( proceed的过去式和过去分词 ); 前进; （沿特定路线）行进; （尤指打断后）继续说
+proceeded	3	prəˈsi:did	v. 进行( proceed的过去式和过去分词 ); 前进; （沿特定路线）行进; （尤指打断后）继续说
 proceeding	3	prәu'si:diŋ	n. 进行, 程序, 行动, 诉讼程序, 事项	[化] 会议论文集
-proceedings	4		n. 诉讼, 事项, 行径, 事件, 活动, 项目, 会议录, 记录汇编, 活动记录
-proceeds	5	'prәusi:dz	pl. 收益	[经] 收入, 收款, 所得
+proceedings	3		n. 诉讼, 事项, 行径, 事件, 活动, 项目, 会议录, 记录汇编, 活动记录
+proceeds	3	'prәusi:dz	pl. 收益	[经] 收入, 收款, 所得
 proceleusmatic	10	,prɔsilu:s'mætik	a. & n.(诗歌格律)四短音步(的)
 procellous	10	prәj'selәs	a. 多风暴的, 狂暴的
 procellular	10	,prәu'seljulә	前细胞的
@@ -14596,19 +14596,19 @@ process	1	'prɒses	n. 程序, 进行, 过程	vt. 加工, 使...接受处理, 对
 process art	1		概念艺术（侧重反映艺术家创作时的概念）；过程艺术
 process cheese	3	ˈprəuses tʃi:z	混合干酪
 process plate	2		彩色凸板
-process printing	4		彩色套印
-process shot	2		合成拍摄
+process printing	3		彩色套印
+process shot	1		合成拍摄
 process-server	10	p'rəsess'ɜ:vər	传票递送员
 processable	10	'prәjsesәbl; 'prɔ-	a. 适合加工(或处理)的, 可加工(或处理) 的
-processed	6		a. 处理的, 加工过的
+processed	1		a. 处理的, 加工过的
 processible	10	'prәjsesәbl; 'prɔ-	a. 适合加工(或处理)的, 可加工(或处理) 的
-processing	3	prәu'sesiŋ	[计] 处理	[化] 加工
+processing	1	prәu'sesiŋ	[计] 处理	[化] 加工
 procession	4	prә'seʃәn	n. 队伍, 连续, 列队行进, 涌出
 processional	9	prә'seʃәnl	a. 列队行进的	n. 列队行进礼仪书, 列队行进音乐
 processioner	10	prə'seʃ(ə)n	n. (人、车、船等的)行列；队伍；一长列；一长排；进行；行进；(尤指)列队行进	vi. [罕用语]列队行进；在队伍中行进	vt. 沿着(街道)列队行进
 processioning	10	prə'seʃ(ə)n	n. 队伍, 行列；一列, 一排；列队行进	vi. 列队行进	vt. 沿著……行进
 processionist	10	prәj'seʃәnist	n. 在行列中走的人
-processions	10	prəˈseʃənz	n. 队伍, 行列( procession的复数形式 ); 列队行进
+processions	4	prəˈseʃənz	n. 队伍, 行列( procession的复数形式 ); 列队行进
 processive	10	prәj'sesiv	a. 前进的,进行的,向前的
 processor	3	prә'sesә	n. 信息处理机, 加工者, 处理者	[计] 处理器
 processus	10	prәu'sesәs	活动, 运转
@@ -14626,15 +14626,15 @@ prochronism	10	'prәukrәnizәm	n. 日期提前(指将事件误记在实际发�
 prochymosin	10	prәu'kaimәsin	前凝乳酶, 凝乳酶原
 procidentia	10	prәusi'denʃiә	(膜翅目雄虫)背中突
 proclaim	4	prә'kleim	vt. 宣布, 公告, 宣言, 表明, 赞扬	[法] 宣布, 宣告, 公布
-proclaimed	8	prəˈkleimd	v. 正式宣布( proclaim的过去式和过去分词 ); 显示
-proclaiming	10	prəˈkleimɪŋ	v. 正式宣布( proclaim的现在分词 ); 显示
-proclaims	10	prəˈkleimz	v. 正式宣布( proclaim的第三人称单数 ); 显示
+proclaimed	4	prəˈkleimd	v. 正式宣布( proclaim的过去式和过去分词 ); 显示
+proclaiming	4	prəˈkleimɪŋ	v. 正式宣布( proclaim的现在分词 ); 显示
+proclaims	4	prəˈkleimz	v. 正式宣布( proclaim的第三人称单数 ); 显示
 proclamation	5	.prɒklә'meiʃәn	n. 宣言, 公布, 布告, 公告	[法] 宣告, 宣布, 布告
-proclamations	10	ˌprɔkləˈmeɪʃənz	n. 宣布, 声明, 公告( proclamation的复数形式 )
+proclamations	5	ˌprɔkləˈmeɪʃənz	n. 宣布, 声明, 公告( proclamation的复数形式 )
 proclamatory	10	prә'klæmәtәri	a. 公告的, 宣言的, 布告的
 procline	10	,prәu'kli:n	前倾型
 proclitic	10	prәu'klitik	a. 连接发音的	n. 连接发音词
-proclivities	10	prəʊˈklɪvɪti:z	n. 倾向, 癖性( proclivity的复数形式 )
+proclivities	7	prəʊˈklɪvɪti:z	n. 倾向, 癖性( proclivity的复数形式 )
 proclivity	7	prә'kliviti	n. 倾向, 癖性
 procnemial	10	prәuk'ni:miәl	胫骨前的, 小腿前的, 在胫骨腹侧面形成的
 procoagulant	10	,prәukәu'æ^julәnt	a. 促凝血的
@@ -14647,16 +14647,16 @@ proconsulate	10	,prәj'kɔnsjjlәt, -sә-	n. 总督的职位或任期
 proconsulship	10	,prәj'kɔnsәlʃip	n. 总督的职位或任期
 proconvertin	10	,prәukәn'vә:tin	(血清凝血酶原)转变加速因子前体
 procrastinate	8	prәu'kræstineit	v. 延迟, 耽搁
-procrastinated	10	prəʊˈkræstəˌneɪtid	v. 拖延, 耽搁( procrastinate的过去式和过去分词 )
-procrastinates	10	prəʊˈkræstəˌneɪts	v. 拖延, 耽搁( procrastinate的第三人称单数 )
-procrastinating	10	prəʊˈkræstəˌneɪtɪŋ	v. 拖延, 耽搁( procrastinate的现在分词 ); 拖拉
+procrastinated	8	prəʊˈkræstəˌneɪtid	v. 拖延, 耽搁( procrastinate的过去式和过去分词 )
+procrastinates	8	prəʊˈkræstəˌneɪts	v. 拖延, 耽搁( procrastinate的第三人称单数 )
+procrastinating	8	prəʊˈkræstəˌneɪtɪŋ	v. 拖延, 耽搁( procrastinate的现在分词 ); 拖拉
 procrastination	7	prәu,kræsti'neiʃәn	n. 拖延, 因循, 耽搁	[法] 拖延, 耽搁, 因循
 procrastinator	8	prәj'kræstineitә(r)	n. 拖延者, 因循者
 procrastinatory	10	prəu'kræstənə,təri	a. =procrastinative
 procreant	10	'prәukriәnt	a. 有生殖力的, 多产的, 生殖的
 procreate	8	'prәukrieit	vt. 生, 生殖, 产生	vi. 生殖
 procreated	10	ˈprəʊkri:ˌeɪtid	v. 生（儿、女）, 生育, 生殖( procreate的过去式和过去分词 )
-procreates	10	ˈprəʊkri:ˌeɪts	v. 生（儿、女）, 生育, 生殖( procreate的第三人称单数 )
+procreates	8	ˈprəʊkri:ˌeɪts	v. 生（儿、女）, 生育, 生殖( procreate的第三人称单数 )
 procreating	10	ˈprəʊkri:ˌeɪtɪŋ	v. 生（儿、女）, 生育, 生殖( procreate的现在分词 )
 procreation	7	.prәukri'eiʃәn	n. 生产, 生殖	[医] 生殖, 生育
 procreative	8	'prәukrieitiv	a. 会生产的, 有生殖力的	[医] 生殖的, 能生殖的
@@ -14678,7 +14678,7 @@ proctored	10	ˈprɔktəd	v. （大学的）学监, 监考人( proctor的过去�
 proctorial	10	prɒk'tɒ:riәl	a. 代诉人的
 proctoring	10	ˈprɔktərɪŋ	v. （大学的）学监, 监考人( proctor的现在分词 )
 proctorize	10	'prɒktәraiz	vt. 代理, 代理诉讼
-proctors	10	ˈprɔktəz	v. （大学的）学监, 监考人( proctor的第三人称单数 )
+proctors	7	ˈprɔktəz	v. （大学的）学监, 监考人( proctor的第三人称单数 )
 proctorship	10	'prɒktәʃip	n. 代理人之职
 proctoscope	10	'prɒktәskәup	n. 直肠镜	[医] 直肠镜
 proctotomy	10	prɔk'tɔtәmi	直肠切开术
@@ -14695,18 +14695,18 @@ procurance	10	prә'kjuәrәns	n. 获得, 取得, 实现, 达成, 代理
 procuration	10	.prɒkju'reiʃәn	n. 获得, 拉皮条, 佣金, 代理	[经] 委任, 取得, 代理(权)
 procurator	8	'prɒkjureitә	n. 代理人, 行政长官, 检察官	[经] 代理人, 受托人
 procuratorial	10	.prɒkjurә'tɒ:riәl	a. 代理人的, 代诉的	[法] 代诉人的, 代理人的, 检察的
-procurators	10	prɒkjʊ'reɪtəz	n. 代理人( procurator的复数形式 )
+procurators	8	prɒkjʊ'reɪtəz	n. 代理人( procurator的复数形式 )
 procuratorship	10	'prɔkjjә,reitәʃip	n. procurator 之职
 procuratory	10	'prɒkjurәtәri	n. 代理权, 委任
 procure	5	prәu'kjuә	vt. 获得, 取得, 导致	vi. 拉皮条
-procured	10	prəʊˈkjʊəd	v. （努力）取得, （设法）获得( procure的过去式和过去分词 ); 拉皮条
+procured	5	prəʊˈkjʊəd	v. （努力）取得, （设法）获得( procure的过去式和过去分词 ); 拉皮条
 procurement	6	prә'kjuәmәnt	n. 获得	[经] 采购
 procurer	9	prәu'kjuәrә	n. 拉皮条者	[法] 取得者, 获得者, 引诱妇女卖淫者
-procurers	10	prə'kjʊərə	n. 拉皮条者
-procures	10	prəʊˈkjʊəz	v. （努力）取得, （设法）获得( procure的第三人称单数 ); 拉皮条
+procurers	9	prə'kjʊərə	n. 拉皮条者
+procures	5	prəʊˈkjʊəz	v. （努力）取得, （设法）获得( procure的第三人称单数 ); 拉皮条
 procuress	10	prәu'kjuәris	n. 老鸨
 procuresses	10	prəʊ'kjʊərɪs	n. 老鸨
-procuring	10	prəʊˈkjʊərɪŋ	v. （努力）取得, （设法）获得( procure的现在分词 ); 拉皮条
+procuring	5	prəʊˈkjʊərɪŋ	v. （努力）取得, （设法）获得( procure的现在分词 ); 拉皮条
 procurrent	10	prә'kʌrәnt	前流的(指鱼鳍)
 procursive	10	prәu'kә:siv	前奔的
 procuticle	10	prәu'kju:tikl	前表皮
@@ -14714,9 +14714,9 @@ procyclidine	10	prә'saiklidi:n	普环啶(副交感神经阻滞药)
 prod	5	prɒd	n. 刺针, 刺棒, 激励话, 提醒物	vt. 戳, 刺, 刺激	vi. 戳, 刺
 prodag	10	'prәudæ^	半胶态石墨悬浮液
 prodan	10	'prәudæn	氟硅酸钠
-prodded	10	prɔdid	v. 刺, 戳( prod的过去式和过去分词 ); 刺激; 促使; （用手指或尖物）戳
+prodded	5	prɔdid	v. 刺, 戳( prod的过去式和过去分词 ); 刺激; 促使; （用手指或尖物）戳
 prodder	10	p'rɒdər	做刺或戳的动作的人或给人以激励的人或物
-prodding	7	ˈprɒdɪŋ	v. 刺, 戳( prod的现在分词 ); 刺激; 促使; （用手指或尖物）戳
+prodding	5	ˈprɒdɪŋ	v. 刺, 戳( prod的现在分词 ); 刺激; 促使; （用手指或尖物）戳
 prodelision	10	.prәudi'liʒәn	n. 首元音的省略
 prodelphic	10	prәu'delfik	子宫前倾的
 prodelta	10	prәu'deltә	[地质]前三角洲
@@ -14729,7 +14729,7 @@ prodigality	9	,prɔdi'^æliti	n. 浪费, 挥霍, 慷慨, 丰富, 大量	[经] �
 prodigalize	10	'prɔdi^әlaiz	vt. 浪费, 挥霍
 prodigally	10	'prɒdɪglɪ	adv. 浪费地, 丰饶地
 prodigals	10	ˈprɔdɪgəlz	n. 浪费的( prodigal的复数形式 ); 铺张的; 挥霍的; 慷慨的
-prodigies	10	ˈprɔdidʒiz	n. 奇才, 天才（尤指神童）( prodigy的名词复数 )
+prodigies	6	ˈprɔdidʒiz	n. 奇才, 天才（尤指神童）( prodigy的名词复数 )
 prodigiosin	10	prәu,didʒi'әusin	灵菌红素, 灵(杆)菌素
 prodigious	6	prәu'didʒәs	a. 庞大的, 惊人的, 异常的
 prodigiously	8	prə'dɪdʒəslɪ	adv. 异常地, 惊人地, 巨大地
@@ -14748,12 +14748,12 @@ produce a play	1		上演戏剧
 produce a war	1		引发战争
 produce testimony of	3		提出...的证据
 produce testimony to	3		提出...的证据
-produced	8	prәu'dju:st	v. 创作；产生；制造（produce的过去式和过去分词）
+produced	1	prәu'dju:st	v. 创作；产生；制造（produce的过去式和过去分词）
 producer	2	prә'dju:sә	n. 生产者, 制作者, 制作人	[化] 发生器; (炉煤气)发生炉; 制气炉; 生产者
-producers	10	prəˈdu:səz	n. 生产者, 制造者( producer的复数形式 ); 制片人
+producers	2	prəˈdu:səz	n. 生产者, 制造者( producer的复数形式 ); 制片人
 producibility	10	prә.dju:sә'biliti	n. 可生产性
 producible	10	prә'dju:sәbl	a. 可生产的, 可上演的, 可延长的
-producing	7	prә'dju:siŋ	a. 生产的
+producing	1	prә'dju:siŋ	a. 生产的
 product	1	'prɒdʌkt	n. 产品, 结果, 乘积	[化] 生产物
 product introduction	2	ˈprɔdʌkt ˌɪntrəˈdʌkʃən	产品介绍
 product placement	4	ˈprɔdʌkt ˈpleɪsmənt	n. 植入式广告
@@ -14766,14 +14766,14 @@ production line	1		[计] 生产线	[化] 生产流水线
 production number	1	prəˈdʌkʃən ˈnʌmbə	全体演员都参加演出的特别节目
 production-level	10	prə'dʌkʃnl'evl	生产水平
 production-line	10	prə'dʌkʃnl'aɪn	流水线
-productions	10	prəˈdʌkʃənz	n. 生产( production的复数形式 ); 产量; 产品; 出示
+productions	1	prəˈdʌkʃənz	n. 生产( production的复数形式 ); 产量; 产品; 出示
 productive	3	prә'dʌktiv	a. 能生产的, 有生产价值的, 多产的	[医] 产出性的, 产生性的
 productive unit	3		研究单位
 productively	7		adv. 有结果地；有成果地
 productivism	10	,prәudʌk'tivizm	生产主义(构成主义的一派, 以俄国画家塔特林Tatlin为代表, 反对艺术的唯美主义, 主张艺术与实用的生产、生活实际相结合)
 productivity	3	.prәudʌk'tiviti	n. 生产力	[经] 生产率, 生产能力
 productized	10	prә'dʌktaizd	按产品分类的
-products	8		n. 产品；商品（product的复数）
+products	1		n. 产品；商品（product的复数）	n. 产品, 结果, 乘积	[化] 生产物
 productus	10	prə'dʌktəs	n. 长身贝属；长生蜿
 proelastase	10	,prәui'læsteis	弹性蛋白酶原
 proelastin	10	prәui'læstin	前弹性硬蛋白
@@ -14792,19 +14792,19 @@ prof	5	prɒf	n. 教授
 profanation	9	,prɔfә'neiʃәn	n. 渎神, 玷污, 亵渎
 profanatory	10	prә'fænәtәri	a. 亵渎的, 玷污神圣的
 profane	7	prә'fein	a. 世俗的, 不敬神的, 亵渎的	vt. 亵渎, 玷污
-profaned	10	prəʊˈfeɪnd	v. 不敬( profane的过去式和过去分词 ); 亵渎, 玷污
+profaned	7	prəʊˈfeɪnd	v. 不敬( profane的过去式和过去分词 ); 亵渎, 玷污
 profanely	10	prə'feɪnlɪ	adv. 渎神地, 凡俗地
 profaneness	10	p'rəfeɪnnəs	n. 渎神, 污秽
-profanes	10	prəʊˈfeɪnz	n. 不敬（神）的( profane的名词复数 ); 渎神的; 亵渎的; 世俗的	v. 不敬( profane的第三人称单数 ); 亵渎, 玷污
-profaning	10	prəʊˈfeɪnɪŋ	v. 不敬( profane的现在分词 ); 亵渎, 玷污
+profanes	7	prəʊˈfeɪnz	n. 不敬（神）的( profane的名词复数 ); 渎神的; 亵渎的; 世俗的	v. 不敬( profane的第三人称单数 ); 亵渎, 玷污
+profaning	7	prəʊˈfeɪnɪŋ	v. 不敬( profane的现在分词 ); 亵渎, 玷污
 profanity	6	prә'fæniti	n. 玷污神圣, 不敬, 亵渎, 亵渎语言	[法] 渎神, 亵渎语言
 profax	10	'prәu,fæks	聚丙烯
 profer	10	prɒf	n. [美国口语]教授[professor 的缩略形式]
 profess	5	prә'fes	vt. 声称, 以...为业, 伪称, 讲授	vi. 表白, 承认, 当教授
-professed	7	prә'fest	a. 明言的, 专职的, 宣誓后入教的
+professed	5	prә'fest	a. 明言的, 专职的, 宣誓后入教的
 professedly	10	prә'fesidli	adv. 明言地
-professes	10	prəˈfesiz	v. 声称( profess的第三人称单数 ); 宣称; 公开表明; 信奉
-professing	10	prəˈfesɪŋ	v. 声称( profess的现在分词 ); 宣称; 公开表明; 信奉
+professes	5	prəˈfesiz	v. 声称( profess的第三人称单数 ); 宣称; 公开表明; 信奉
+professing	5	prəˈfesɪŋ	v. 声称( profess的现在分词 ); 宣称; 公开表明; 信奉
 profession	3	prә'feʃәn	n. 职业, 表白, 声明	[化] 工种; 职业
 professional	1	prә'feʃәnl	n. 专业人才	a. 专业的, 职业的
 professional foul	4	prəˈfeʃənəl faul	n. （足球比赛中的）故意犯规
@@ -14819,27 +14819,27 @@ professionalized	9	prəˈfeʃənəlaizd	v. 使专业化( professionalize的过�
 professionalizes	10	prəˈfeʃənəlaiziz	v. 使专业化( professionalize的第三人称单数 )
 professionally	5		adv. 专业地；内行地
 professionless	10	prәj'feʃәnlis	a. 没有职业的
-professions	8		n. 专业；职业；行业（profession的复数形式）
+professions	3		n. 专业；职业；行业（profession的复数形式）
 professor	1	prә'fesә	n. 教授
 professorate	9	prә'fesәrit	n. 教授职务, 教授任期, 教授地位
 professorial	7	.prәufi'sɒ:riәl	a. 教授的, 教授似的, 庄重的
 professoriate	8	.prәufi'sɒ:riit	n. 全体教授, 教授职位
-professors	10	prə'fesəz	n. 教授( professor的复数形式 ); （大学的）讲师, 教员
+professors	1	prə'fesəz	n. 教授( professor的复数形式 ); （大学的）讲师, 教员
 professorship	7	prә'fesәʃip	n. 教授之职
-professorships	10	prəˈfesəʃɪps	n. 教授职位( professorship的复数形式 )
+professorships	7	prəˈfesəʃɪps	n. 教授职位( professorship的复数形式 )
 proffer	6	'prɒfә	vt. 提供, 贡献, 提议	n. 提供, 提议
-proffered	8	ˈprɔfəd	v. 提供, 贡献, 提出( proffer的过去式和过去分词 )
-proffering	10	ˈprɔfərɪŋ	v. 提供, 贡献, 提出( proffer的现在分词 )
-proffers	10	ˈprɔfəz	v. 提供, 贡献, 提出( proffer的第三人称单数 )
+proffered	6	ˈprɔfəd	v. 提供, 贡献, 提出( proffer的过去式和过去分词 )
+proffering	6	ˈprɔfərɪŋ	v. 提供, 贡献, 提出( proffer的现在分词 )
+proffers	6	ˈprɔfəz	v. 提供, 贡献, 提出( proffer的第三人称单数 )
 profichi	10	prәu'fi:ki	春季无花果
 proficience	10	prәj'fiʃәns	n. <古>前进, 进步
 proficiency	5	prә'fiʃәns	n. 精通, 熟练, 精练
 proficient	6	prә'fiʃәnt	n. 高手, 专家	a. 精通的, 熟练的
 proficiently	9		adv. 精通地
 profile	3	'prәufail	n. 侧面, 轮廓, 传略	vt. 描绘...轮廓, 写...的传略	[计] 提问档; 剖面图法; 剖面法
-profiled	9		v. 描绘…轮廓, 评论人物（profile的过去式）
+profiled	3		v. 描绘…轮廓, 评论人物（profile的过去式）
 profiler	8	'prәufailә	靠模工具机, 仿形铣床, 靠模工, 仿形工, 模制者
-profiling	7	'prәufailiŋ	[机] 靠模机, 靠模切削
+profiling	3	'prәufailiŋ	[机] 靠模机, 靠模切削
 profilist	10	'prәjfilist	n. 侧面像画家
 profilogram	10	prәu'filә^ræm	轮廓图, 轮廓曲线, 性质改变轮廓图
 profilograph	10	prәu'filә^rɑ:f	n. 轮廓曲线仪, 表面光度仪	[医] 面形描记器, 面部轮廓描记器
@@ -14859,14 +14859,14 @@ profitability	4	.prɒfitә'biliti	n. 收益性, 利益率	[经] 可获利润率
 profitable	4	'prɒfitәbl	a. 有利润的, 有利益的, 赚钱的	[经] 有利(可图)的, 合算的
 profitableness	10	ˊprɒfitәblnis	n. 有益;有利
 profitably	6	'prɒfitәbli	adv. 有利地, 有益地
-profited	10	ˈprɑfɪtid	v. 获益, 得利于( profit的过去式和过去分词 )
+profited	1	ˈprɑfɪtid	v. 获益, 得利于( profit的过去式和过去分词 )
 profiteer	8	.prɒfi'tiә	n. 获暴利的人, 奸商	vi. 获暴利, 赚大钱
 profiteering	8	.prɒfi'tiәriŋ	n. 谋取暴利, 投机倒把	[经] 牟取暴利, 投机活动
-profiteers	10	ˈprɔfɪˈtɪəz	n. 投机, 牟求暴利( profiteer的名词复数 )
+profiteers	8	ˈprɔfɪˈtɪəz	n. 投机, 牟求暴利( profiteer的名词复数 )
 profiterole	9	prә'fitә,rәul	n. 空心甜饼, 空心咸饼
-profiting	10	ˈprɑfɪtɪŋ	v. 获益, 得利于( profit的现在分词 )
+profiting	1	ˈprɑfɪtɪŋ	v. 获益, 得利于( profit的现在分词 )
 profitless	9	'prɒfitlis	a. 无利的, 无益的
-profits	8		n. 收益, 红利；盈利（profit的复数）
+profits	1		n. 收益, 红利；盈利（profit的复数）	n. 利润, 赢利, 利益	vi. 有益, 获利, 赚钱	vt. 有益于
 proflavin	10	prәu'fleivin	二氨基吖啶, 原黄素
 profligacy	8	'prɒfligәsi	n. 放荡, 不检点, 浪费
 profligate	7	'prɒfligit	a. 放荡的, 不检点的, 浪费的	n. 放荡者, 享乐者
@@ -14885,7 +14885,7 @@ profume	10	'prәufjum	溴甲烷
 profumo	8		n. (Profumo)人名；(英、意)普罗富莫
 profunda	10	prә'fʌndә	深的动脉或静脉
 profundal	10	prә'fʌndәl	深底的(湖, 海)
-profundities	10	prəˈfʌndɪti:z	n. 深奥, 深刻, 深厚( profundity的复数形式 ); 堂奥
+profundities	8	prəˈfʌndɪti:z	n. 深奥, 深刻, 深厚( profundity的复数形式 ); 堂奥
 profundity	8	prә'fʌndәti	n. 深度, 深奥, 深刻, 深厚
 profurca	10	prә'fә:kә	前叉骨
 profuse	8	prә'fju:s	a. 很多的, 丰富的, 浪费的, 慷慨的
@@ -14900,7 +14900,7 @@ progastrin	10	prәu'^æstrin	前胃液素
 progenesis	10	prәu'dʒenisis	初期发育(指性细胞)
 progenitive	10	prәu'dʒenitiv	a. 繁殖的, 有生殖力的
 progenitor	7	prәu'dʒenitә	n. 祖先, 先辈, 原本	[医] 祖先, 祖代
-progenitors	10	prəʊˈdʒenɪtəz	n. 祖先( progenitor的复数形式 ); 先驱; 前辈; 原本
+progenitors	7	prəʊˈdʒenɪtəz	n. 祖先( progenitor的复数形式 ); 先驱; 前辈; 原本
 progenitorship	10	prəʊ'dʒenɪtəʃɪp	n. 作为祖先的地位(或事实)
 progenitress	10	prәu'dʒenitris	n. 女祖先, 女先辈
 progenitrix	10	prәj'dʒenitriks	n. progenitor 的女性
@@ -14910,7 +14910,7 @@ progestational	10	.prәudʒes'teiʃәnl	a. 怀孕前的, 妊娠前的, 促孕的
 progesterone	7	prәu'dʒestәrәun	n. 孕酮, 孕激素	[化] 孕甾酮
 progesteronic	10	,prәudʒestә'rɔnik	由孕酮[黄体酮]引起的
 progestin	8	prәu'dʒestin	n. 孕激素	[化] 黄体制剂; 孕酮; 孕甾酮
-progged	10	prɔɡd	v. 掠夺( prog的过去式和过去分词 )
+progged	9	prɔɡd	v. 掠夺( prog的过去式和过去分词 )	n. 食物, 进步分子, 学监	vi. 掠夺	vt. 监督, 处罚
 progging	10	prɔɡɪŋ	v. 掠夺( prog的现在分词 )
 proggins	10	'prɔ^inz	n. 训导长
 proglottis	10	prәu'glɒtis	n. 节片	[医] 节片
@@ -14920,9 +14920,9 @@ prognose	9	prɔ^'nәus	[医] 预测(疾病的结局)
 prognosis	6	prɒg'nәusis	n. 预测, 预后	[医] 预后
 prognostic	8	prɒg'nɒstik	a. 预兆的, 预后的	n. 先兆, 预测
 prognosticate	9	prɒg'nɒstikeit	vt. 预兆, 预言, 预测	[医] 预测(疾病的结局)
-prognosticated	10	prɔgˈnɔstɪˌkeɪtid	v. 预言, 预示( prognosticate的过去式和过去分词 )
-prognosticates	10	prɔgˈnɔstɪˌkeɪts	v. 预言, 预示( prognosticate的第三人称单数 )
-prognosticating	10	prɔgˈnɔstɪˌkeɪtɪŋ	v. 预言, 预示( prognosticate的现在分词 )
+prognosticated	9	prɔgˈnɔstɪˌkeɪtid	v. 预言, 预示( prognosticate的过去式和过去分词 )
+prognosticates	9	prɔgˈnɔstɪˌkeɪts	v. 预言, 预示( prognosticate的第三人称单数 )
+prognosticating	9	prɔgˈnɔstɪˌkeɪtɪŋ	v. 预言, 预示( prognosticate的现在分词 )
 prognostication	8	prɒg.nɒsti'keiʃәn	n. 预兆, 预言, 预测
 prognosticative	10	prəɡ'nɔsti,keitiv	a. prognosticate（预测）的变形
 prognosticator	8	prɒg'nɒstikeitә	n. 预言者, 占卜者
@@ -14934,7 +14934,7 @@ prograde	10	prәj'^reid	a. 与其他天体作同方向运行(或旋转)的
 program	1	'prәugræm	n. 节目, 节目单, 程序, 纲要, 大纲, 计划	vt. 规划, 拟...计划	vi. 安排节目, 编程序	[计] 程序
 program director	1	ˈprəuɡræm diˈrektə	n. 节目部主任, 计划主持人
 program music	1	ˈprəuɡræm ˈmju:zik	n. 标题音乐, 描写音乐
-program trading	3	ˈprəuɡræm ˈtreɪdɪŋ	程式买卖
+program trading	1	ˈprəuɡræm ˈtreɪdɪŋ	程式买卖
 programable	10	'prәj^ræmәbl,-^rә-,prәj'^ræ-	a. 可设计的, 可编程的
 programer	10	'prәuɡræmә	n. 节目编排人；程式设计师
 programing	10	'prәu^ræmiŋ	n. 程式设计, 程序编排；节目制作
@@ -14943,23 +14943,23 @@ programmable	7	'prәugræmәbl	a. 可设计的, 可编程的
 programmatic	7	.prәugrә'mætik	a. 标题音乐的, 计划性的, 纲领性的
 programme	1	'prәugræm	n. 节目, 节目单, 程序, 纲要, 大纲, 计划	vt. 规划, 拟...计划	vi. 安排节目, 编程序
 programme music	1		标题音乐
-programmed	7	'prәuɡræmd. -ɡrәmd	a. 程序化的, 程控的
+programmed	1	'prәuɡræmd. -ɡrәmd	a. 程序化的, 程控的
 programmer	5	'prәugræmә	n. 程序员	[计] 程序设计员; 程序员
-programmers	10	ˈprəʊˌgræməz	n. （计算机的）程序员( programmer的复数形式 )
-programmes	10	p'rəʊɡræmz	n. （演出或活动的）程序( programme的复数形式 ); 计划; 节目; 课程	v. 训练( programme的第三人称单数 ); 培养; 预调
-programming	4	'prәugræmiŋ	n. 节目的计划, 编制程序	[计] 程序设计; 程序编制
-programming error	4	ˈprəuɡræmiŋ ˈerə	程序设计错误
+programmers	5	ˈprəʊˌgræməz	n. （计算机的）程序员( programmer的复数形式 )
+programmes	1	p'rəʊɡræmz	n. （演出或活动的）程序( programme的复数形式 ); 计划; 节目; 课程	v. 训练( programme的第三人称单数 ); 培养; 预调
+programming	1	'prәugræmiŋ	n. 节目的计划, 编制程序	[计] 程序设计; 程序编制
+programming error	2	ˈprəuɡræmiŋ ˈerə	程序设计错误
 programs	@programme
 progredien	10	prәu'^ri:diәn	进育型
 progress	2	'prәugres	n. 进步, 发展, 前进	vi. 进步, 进行
 progress to	2		发展成..., 向...发展
-progressed	10	ˈprəuɡrest	v. （使）进步, （使）进行( progress的过去式和过去分词 ); 改进; 进展; （时间上）推移
-progresses	10	prəɡ'resɪz	n. 进步( progress的名词复数 ); 前进; [生物学]进化; （向更高方向）增长	v. （使）进步, （使）进行( progress的第三人称单数 ); 改进; 进展; （时间上）推移
-progressing	10	prəɡ'resɪŋ	v. （使）进步, （使）进行( progress的现在分词 ); 改进; 进展; （时间上）推移
+progressed	2	ˈprəuɡrest	v. （使）进步, （使）进行( progress的过去式和过去分词 ); 改进; 进展; （时间上）推移
+progresses	2	prəɡ'resɪz	n. 进步( progress的名词复数 ); 前进; [生物学]进化; （向更高方向）增长	v. （使）进步, （使）进行( progress的第三人称单数 ); 改进; 进展; （时间上）推移
+progressing	2	prəɡ'resɪŋ	v. （使）进步, （使）进行( progress的现在分词 ); 改进; 进展; （时间上）推移
 progression	4	prә'greʃәn	n. 前进, 连续, 级数	[医] 进行, 前进, 步态
 progressional	10	prә'greʃәnl	a. 前进的, 进步的, 级数的
 progressionist	10	prә'greʃәnist	n. 进步论者, 提倡进步者
-progressions	10	prəˈgreʃənz	n. （事件的）连续( progression的复数形式 ); 一系列; <数>级数; 发展
+progressions	4	prəˈgreʃənz	n. （事件的）连续( progression的复数形式 ); 一系列; <数>级数; 发展
 progressive	4	prә'gresiv	n. 改革论者, 进步论者	a. 前进的, 累进的, 进步的
 progressive conservative	4		（加拿大）进步保守党
 progressive education	4	prəˈɡresiv ˌedju:ˈkeiʃən	进步教育
@@ -14967,7 +14967,7 @@ progressive rock	4		前卫摇滚；先卫摇滚；进步摇滚
 progressive tense	4	prəˈɡresiv tens	进行时
 progressively	4		adv. 进步, 先进, 向前进, 不断前进, 累进, 渐进, 逐渐, 渐次, 主张进步, 进行性
 progressiveness	9	prə'gresɪvnɪs	先进性
-progressives	10	prəɡ'resɪvz	n. 先进分子; 不断前进的( progressive的复数形式 ); 进步的; 开明的; 进行的
+progressives	4	prəɡ'resɪvz	n. 先进分子; 不断前进的( progressive的复数形式 ); 进步的; 开明的; 进行的
 progressivism	8	prә'gresivizm	n. 进步党主义, 进步人士的政见, 进步教育理论
 progressivistic	10	prəu,ɡresi'vistik	a. progressivism的变形
 progressivity	9	prəɡ'res'ɪvɪtɪ	累进税; 进展性
@@ -14980,19 +14980,19 @@ prohepar	10	prәu'hi:pɑ:	水解肝素, 肝宁
 prohi	10	'prәui	=[美] prohibition
 prohibit	3	prә'hibit	vt. 禁止, 阻止	[经] 禁止
 prohibit from	3		禁止, 阻止
-prohibited	7		v. 禁止, 被禁止的（prohibite的过去分词形式）
+prohibited	3		v. 禁止, 被禁止的（prohibite的过去分词形式）
 prohibiter	10	prәj'hibitә(r)	n. 禁止者, 阻止者
-prohibiting	10	prəˈhibitɪŋ	v. 禁止, 阻止( prohibit的现在分词 )
+prohibiting	3	prəˈhibitɪŋ	v. 禁止, 阻止( prohibit的现在分词 )
 prohibition	4	.prәuhi'biʃәn	n. 禁令, 禁止
 prohibition act	4		禁酒法令
 prohibitionist	9		n. 禁酒主义者
-prohibitionists	10	,prəʊhɪ'bɪʃənɪst	n. 禁酒主义者
-prohibitions	10	ˌprəʊəˈbɪʃənz	n. 禁令, 禁律( prohibition的复数形式 ); 禁酒; 禁例
+prohibitionists	9	,prəʊhɪ'bɪʃənɪst	n. 禁酒主义者
+prohibitions	4	ˌprəʊəˈbɪʃənz	n. 禁令, 禁律( prohibition的复数形式 ); 禁酒; 禁例
 prohibitive	7	prә'hibitiv	a. 禁止的, 禁止性的	[经] 禁止性的, 抑制的
 prohibitively	7		adv. 禁止, 起阻止作用, 抑制
 prohibitor	10	prәj'hibitә(r)	n. 禁止者, 阻止者
 prohibitory	10	prә'hibitәri, prәu-	a. 禁止的；非常昂贵的
-prohibits	10	prəˈhibits	v. 禁止, 阻止( prohibit的第三人称单数 )
+prohibits	3	prəˈhibits	v. 禁止, 阻止( prohibit的第三人称单数 )
 prohybrid	10	,prәu'haibrid	原杂种
 prohydrolase	10	,prәu'haidrәleis	水解酶原
 prohydrotropism	10	,prәuhaidrә'trɔpizm	向湿性
@@ -15009,21 +15009,21 @@ project mercury	4		水星计划(美国发射载人太空船绕地球轨道飞行
 project oneself	5		突出自己, 表现自己
 project oneself as	5		使自己显得像…
 project oneself into	5		设想自己处身于
-projected	4		a. 投影的, 投射
+projected	1		a. 投影的, 投射
 projectile	6	prә'dʒektil	n. 发射体, 抛射物	a. 发射的, 投射的
-projectiles	10	prəd'ʒektaɪlz	n. 抛射体( projectile的复数形式 ); （炮弹、子弹等）射弹, （火箭等）自动推进的武器
-projecting	7	prә'dʒektiŋ	a. 突出的, 伸出的
+projectiles	6	prəd'ʒektaɪlz	n. 抛射体( projectile的复数形式 ); （炮弹、子弹等）射弹, （火箭等）自动推进的武器
+projecting	1	prә'dʒektiŋ	a. 突出的, 伸出的
 projection	4	prә'dʒekʃәn	n. 发射, 计划, 突出部分, 设计, 推测	[计] 投影
 projection booth	4	prəˈdʒekʃən bu:ð	放映室
 projection machine	4		放映机
 projection screen	4	prəˈdʒekʃən skri:n	银幕，投影屏
 projectionist	8	prә'dʒekʃәnist	n. 放映员, 电视技师, 地图制作者
-projectionists	10	prəˈdʒekʃənists	n. <美>电影放映员, 幻灯放映员, 电视播放员( projectionist的复数形式 )
+projectionists	8	prəˈdʒekʃənists	n. <美>电影放映员, 幻灯放映员, 电视播放员( projectionist的复数形式 )
 projective	8	prә'dʒektiv	a. 射影的, 投影的, 凸出的, 突出的, 投射的	[计] 投影的
 projectively	10	prәˊdʒektivli	adv. 投影地;突出地
 projectometer	10	prәdʒek'tɔmitә	投影式比较测长仪
 projector	5	prә'dʒektә	n. 计划人, 发起人, 规划人, 放映机, 映画器, 幻灯机, 幻灯, 探照灯, 发射器	[计] 投影仪
-projectors	10	prəd'ʒektəz	n. 电影放映机, 幻灯机( projector的复数形式 )
+projectors	5	prəd'ʒektəz	n. 电影放映机, 幻灯机( projector的复数形式 )
 projectual	10	prәj'dʒektʃjәl	n. 投射教材(如幻灯片、电影片等)
 projecture	10	prә'dʒektʃә	凸[突]出(物)
 projet	10	prәu'ʒei	n. 设计,计划,条约草案
@@ -15042,8 +15042,8 @@ prolactostatin	10	prәulæktә'stætin	促乳素抑制 素
 prolan	10	'prәulæn	n. 绒膜促性腺激素	[医] 绒[毛]膜促性腺激素(旧名)
 prolapse	9	'prәulæps	vi. 脱出, 脱垂	n. 脱出, 脱垂
 prolapsed	9	ˈprəulæpst	v. 下垂, 脱垂( prolapse的过去式和过去分词 )
-prolapses	10	ˈprəulæpsiz	n. 下垂, 脱垂( prolapse的名词复数 )
-prolapsing	10	ˈprəulæpsɪŋ	v. 下垂, 脱垂( prolapse的现在分词 )
+prolapses	9	ˈprəulæpsiz	n. 下垂, 脱垂( prolapse的名词复数 )
+prolapsing	9	ˈprəulæpsɪŋ	v. 下垂, 脱垂( prolapse的现在分词 )
 prolate	10	'prәuleit	a. 扁长的, 扩展的, 延长的
 prolated	10	'prəʊleɪt	adj. [数学]扁长的；延长的；长椭圆形的；扩展的，扩大的
 prolative	10	prәu'leitiv	a. 补述的
@@ -15058,13 +15058,13 @@ prolepsis	10	prә'lepsis	n. 预期, 预辩(法)	[医] 提早发作
 prolept	10	'prәu,lept, prә'lept	长薄壁区
 proleptic	10	prә'leptik	a. 预期的, 预辩(法)的	[医] 提早发作的
 proleptics	10	prəu'leptik	a. 预期的；预辩法的；提早发作的
-proles	10	'prәuli:z	[集合词]子孙, 后代
+proles	9	'prәuli:z	[集合词]子孙, 后代
 proletaire	10	,prәule'teә	<法>n.无产者
 proletarian	7	.prәuli'tєәriәn	a. 无产阶级的	n. 无产者
 proletarianism	10	,prәjli'teәriәnizәm	n. 无产阶级性
 proletarianization	9	'prәjli,teәriәnai'zeiʃәn;-ni'z-	n. 无产阶级化
 proletarianize	10	,prәuli'teәriәnaiz	vt. 使无产阶级化
-proletarians	10	prəʊlɪ'teərɪənz	n. 无产阶级一员( proletarian的复数形式 ); 无产者; 产业工人; 劳工
+proletarians	7	prəʊlɪ'teərɪənz	n. 无产阶级一员( proletarian的复数形式 ); 无产者; 产业工人; 劳工
 proletariat	5	.prәuli'tєәriәt	n. 无产阶级
 proletariate	10	,prәule'teәriәt	n. 无产阶级
 proletarize	10	,prәjli'teәraiz	vt.使无产阶级化
@@ -15073,9 +15073,9 @@ proletcult	10	prәj'letkʌlt	n. 无产阶级文化( 运动)
 prolicide	10	'prәulisaid	n. 杀害胎儿(或婴儿)
 prolidase	10	'prәulideis	脯氨酰氨基酸(二肽)酶
 proliferate	6	prәәu'lifәreit	vi. 增殖, 激增, 扩散	vt. 使激增
-proliferated	10	prəuˈlifəreitid	v. 激增( proliferate的过去式和过去分词 ); （迅速）繁殖; 增生; 扩散
-proliferates	10	prəuˈlifəreits	n. 激增( proliferate的名词复数 ); （迅速）繁殖; 增生; 扩散	v. 激增( proliferate的第三人称单数 ); （迅速）繁殖; 增生; 扩散
-proliferating	8		[医] 增生的
+proliferated	6	prəuˈlifəreitid	v. 激增( proliferate的过去式和过去分词 ); （迅速）繁殖; 增生; 扩散
+proliferates	6	prəuˈlifəreits	n. 激增( proliferate的名词复数 ); （迅速）繁殖; 增生; 扩散	v. 激增( proliferate的第三人称单数 ); （迅速）繁殖; 增生; 扩散
+proliferating	6		[医] 增生的
 proliferation	4	.prәulifә'reiʃәn	n. 增殖, 激增	[医] 增生, 增殖
 proliferative	8		a. 增殖, 多育, 繁殖, 增生, 激增, 扩散	[医] 增生的, 增殖的
 proliferin	10	prәu'lifәrin	多育曲菌素
@@ -15100,7 +15100,7 @@ prologise	10	'prәjlɔ^aiz;-lɔ:-	vi.<主英>=prologize
 prologize	10	'prәulɔdʒaiz	vi. 作序言, 作开场白, 作序诗
 prologue	6	'prәulɒ:g	n. 开场白, 序言, 序幕	vt. 为...作序, 加上...前言
 prologued	10	'prəʊlɒg	n. 开场白；序言	vt. 加上…前言；为…作序
-prologues	10	ˈprəʊˌlɔ:gz	n. 序言, 开场白( prologue的复数形式 )
+prologues	6	ˈprəʊˌlɔ:gz	n. 序言, 开场白( prologue的复数形式 )
 prologuing	10	'prəʊlɒg	n. 开场白；序言	vt. 加上…前言；为…作序
 prologuize	10	'prәjlɔ^aiz;-lɔ:-	vi. 作序言, 作开场白, 作序诗
 proloma	10	prәu'lәumә	后翅前缘
@@ -15110,8 +15110,8 @@ prolongable	10	prәj'lɔŋәbl;-'lɔ:-	a. 可延长的, 可拖长的, 可拖延�
 prolongate	10	prәu'lɔŋ^eit	vt. 延长, 拖长, 拖延, 拉长
 prolongation	8	.prәulɒŋ'geiʃәn	n. 延伸, 延长, 延长部分	[医] 伸长, 延长
 prolonged	4	prә'lɔŋd	a. 延续的, 长时间的
-prolonging	10	prəˈlɔŋɪŋ	v. 延长, 拉长, 拖延( prolong的现在分词 )
-prolongs	10	prəˈlɔŋz	v. 延长, 拉长, 拖延( prolong的第三人称单数 )
+prolonging	5	prəˈlɔŋɪŋ	v. 延长, 拉长, 拖延( prolong的现在分词 )
+prolongs	5	prəˈlɔŋz	v. 延长, 拉长, 拖延( prolong的第三人称单数 )
 prolusion	10	prәu'lju:ʒәn	n. 序言, 绪言, 序幕, 序乐, 开场白, 预演
 prolusory	10	prəu'lu:səri	a. prolusion的变形
 proluton	10	prәu'lu:tɔn	孕甾酮
@@ -15126,10 +15126,10 @@ promecarb	10	prәu'mekɑ:b	猛杀威
 promegakaryocyte	10	prәume^ә'kæriәusait	前巨核细胞, 幼巨核细胞
 promegaloblast	10	prәu'me^әlәu,blɑ:st	原巨(成)红细胞
 promenade	5	.prɒmi'neid	n. 散步, 骑马, 舞会	vi. 漫步, 兜风	vt. 在...散步
-promenaded	10	ˌprɔməˈneɪdid	v. 兜风( promenade的过去式和过去分词 )
+promenaded	5	ˌprɔməˈneɪdid	v. 兜风( promenade的过去式和过去分词 )
 promenader	10	prɒmɪ'nɑ:də	n. 散步的人
-promenades	10	ˌprɔməˈneɪdz	n. 人行道( promenade的名词复数 ); 散步场所; 闲逛	v. 兜风( promenade的第三人称单数 )
-promenading	10	ˌprɔməˈneɪdɪŋ	v. 兜风( promenade的现在分词 )
+promenades	5	ˌprɔməˈneɪdz	n. 人行道( promenade的名词复数 ); 散步场所; 闲逛	v. 兜风( promenade的第三人称单数 )
+promenading	5	ˌprɔməˈneɪdɪŋ	v. 兜风( promenade的现在分词 )	n. 散步, 骑马, 舞会	vi. 漫步, 兜风	vt. 在...散步
 promeristem	10	prәu'merә,stem	前分生组织, 原分生组织
 promerous	10	'prәumәrәs	(鳞翅目)第一腹节
 promesenteron	10	,prәume'sentәrɔn	前中肠
@@ -15144,7 +15144,7 @@ prometheus	9	prә'mi:θju:s	n. 普罗米修斯(希腊神话人物)
 promfinplan	10	prɔm'finplæn	[俄](企业的)生产财务计划
 promine	10	'prәumi:n	n. 促生长素(存在于动物体中的微量物质, 能促进细胞生长)
 prominence	5	'prɒminәns	n. 突起, 突出, 显著, 突出物, 凸出	[医] 隆凸, 凸
-prominences	10	'prɔminәnsis	织物中凸起部分
+prominences	5	'prɔminәnsis	织物中凸起部分
 prominency	10	'prɔminәnsi	n. 突起, 太阳周边之红焰
 prominent	3	'prɒminәnt	a. 卓越的, 显著的, 突出的, 凸出的
 prominently	5	'prɔminәntli	adv. 显著地
@@ -15155,11 +15155,11 @@ promiscuousness	10	prəu'miskjuəs	n. promiscuous（混杂的, 乱七八糟的, 
 promise	2	'prɒmis	n. 诺言, 约定的事情, 有指望	vt. 允诺, 约定, 预示	vi. 允诺, 有前途, 有指望
 promise oneself	5		指望
 promise well	2		有希望,有前途,前景看好
-promised	5	ˈprɔmist	vt.& vi. (promise的过去式或过去分词形式); 承诺; 允诺; 答应	v. 允诺( promise的过去式和过去分词 ); 答应; 有…希望; 预示
+promised	2	ˈprɔmist	vt.& vi. (promise的过去式或过去分词形式); 承诺; 允诺; 答应	v. 允诺( promise的过去式和过去分词 ); 答应; 有…希望; 预示
 promisee	10	.prɒmi'si:	n. 受约人	[经] 受约人
 promiseful	10	'prɔmisfjl	a. 有希望(或前途)的,充满希望(或前途)的
 promiser	10	'prɒmisә	n. 立约人	[法] 约束者, 订约者, 立约人
-promising	3	'prɒmisiŋ	a. 有希望的, 前途有望的	[经] 有希望的
+promising	2	'prɒmisiŋ	a. 有希望的, 前途有望的	[经] 有希望的
 promisingly	9	'prɒmɪsɪŋli	adv. （通常只是开头）给人以希望地, 良好地
 promisor	10	.prɒmi'sɒ:	n. 契约者	[经] 立约人(出票人)
 promissory	8	'prɒmisәri	a. 约定的, 约好的, 约定支付的	[经] 约定支付的
@@ -15173,18 +15173,18 @@ promo	7	'prәumәu	n. 商品广告；商品推销
 promojna	10	prә'mɔdʒnә	冰面开裂
 promonocyte	10	prәu'mɔnәsait	前单核细胞, 幼单核细胞
 promontoried	10	'prɒmәntәrid	a. 形成海岬的, 有海岬的
-promontories	10	ˈprɔməntəriz	n. 岬, 隆起, 海角( promontory的名词复数 )
+promontories	7	ˈprɔməntəriz	n. 岬, 隆起, 海角( promontory的名词复数 )
 promontorium	10	,prɔmәn'tɔriәm	(pl.-ria)岬(月面)
 promontory	7	'prɒmәntәri	n. 岬, 海角	[医] 岬
 promorphology	10	,prәumɔ:'fɔlәdʒi	n. 原形学
 promotable	10	prəu'məutəbl	a. promote（促进；增进）的变形
 promote	2	prәu'mәut	vt. 促进, 晋升, 创办, 推销	[经] 促进, 推广, 推销
-promoted	9		a. 晋升的
+promoted	2		a. 晋升的
 promotee	10	prәmәu'ti:	n. 被提升者,获晋级者
 promoter	4	prә'mәutә	n. 促进者, 助长者	[化] 助催化剂
-promoters	10	prə'məʊtəz	n. （房地产、证券和体育赛事的）承办人( promoter的复数形式 ); 出资人; 促进者; 起促进作用的事物
-promotes	10	prəˈməuts	v. <正>促进( promote的第三人称单数 ); 提升; 推销; 使 （学生）升级
-promoting	9	prəˈməutɪŋ	v. <正>促进( promote的现在分词 ); 提升; 推销; 使 （学生）升级
+promoters	4	prə'məʊtəz	n. （房地产、证券和体育赛事的）承办人( promoter的复数形式 ); 出资人; 促进者; 起促进作用的事物
+promotes	2	prəˈməuts	v. <正>促进( promote的第三人称单数 ); 提升; 推销; 使 （学生）升级
+promoting	2	prəˈməutɪŋ	v. <正>促进( promote的现在分词 ); 提升; 推销; 使 （学生）升级
 promotion	3	prәu'mәuʃәn	n. 晋级, 创建, 增进	[经] 推广, 推销, 促进
 promotion system	3		升迁制度; 晋升制度
 promotional	5	prәu'mәuʃәnl	a. 增进的
@@ -15195,21 +15195,21 @@ prompt box	3	prɔmpt bɔks	提示席
 prompt copy	3		供提词员用的剧本
 prompt side	3	prɔmpt said	<英>舞台左侧（提词人所站的一边）
 promptbook	10	'prɒmptbuk	n. 提词者所用剧本
-prompter	8	'prɒmptә	n. 提词员, 激励者, 唤起者
+prompter	3	'prɒmptә	n. 提词员, 激励者, 唤起者
 prompters	10	'prɒm(p)tə	n. 敦促者；提词员；提示台词的设备
-prompting	7	'prɒmptiŋ	n. 刺激, 激励, 提示	[计] 提示; 提醒
-promptings	10	'prɒm(p)tɪŋ	n. 激励；提示；刺激	v. 促进；激起；鼓舞（prompt的ing形式）
+prompting	3	'prɒmptiŋ	n. 刺激, 激励, 提示	[计] 提示; 提醒
+promptings	3	'prɒm(p)tɪŋ	n. 激励；提示；刺激	v. 促进；激起；鼓舞（prompt的ing形式）
 promptitude	10	'prɒmptitju:d	n. 敏捷, 迅速, 果断
 promptive	10	'prɔmptiv	a. 推动的,敦促的,激励的,激起的
 promptly	4	'prɒmptli	adv. 敏捷地, 迅速地
 promptness	9	'prɒmptnis	n. 敏捷, 机敏
 promptuary	10	'prɔmptjuəri	n. 仓库；常用参考书
-proms	10	prɔmz	n. 正式舞会( prom的复数形式 )
+proms	5	prɔmz	n. 正式舞会( prom的复数形式 )	n. (英)音乐会, (美)舞会, 散步道	[计] 可编程序只读存储器
 promulgate	6	prә'mʌlgeit	vt. 发布, 公布, 发表, 传播	[法] 颁布, 公告, 散播
-promulgated	10	ˈprɔməlˌgeɪtid	v. 宣扬（某事物）( promulgate的过去式和过去分词 ); 传播; 公布; 颁布（法令、新法律等）
+promulgated	6	ˈprɔməlˌgeɪtid	v. 宣扬（某事物）( promulgate的过去式和过去分词 ); 传播; 公布; 颁布（法令、新法律等）
 promulgater	10	'prɒm(ə)lgeɪt	vt. 公布；宣布；颁布：；传播，散播；宣传(知识、信仰等)：
-promulgates	10	ˈprɔməlˌgeɪts	v. 宣扬（某事物）( promulgate的第三人称单数 ); 传播; 公布; 颁布（法令、新法律等）
-promulgating	10	ˈprɔməlˌgeɪtɪŋ	v. 宣扬（某事物）( promulgate的现在分词 ); 传播; 公布; 颁布（法令、新法律等）
+promulgates	6	ˈprɔməlˌgeɪts	v. 宣扬（某事物）( promulgate的第三人称单数 ); 传播; 公布; 颁布（法令、新法律等）
+promulgating	6	ˈprɔməlˌgeɪtɪŋ	v. 宣扬（某事物）( promulgate的现在分词 ); 传播; 公布; 颁布（法令、新法律等）
 promulgation	8	.prәumʌl'geiʃәn	n. 发布, 公布, 传播	[法] 颁布, 公布, 散播
 promulgator	10	prә'mʌlgeitә	n. 发布者, 宣传者
 promulge	10	prәu'mʌldʒ	vt.<古>=promulgate
@@ -15243,7 +15243,7 @@ prong	7	prɒŋ	n. 叉状物, 耙子	vt. 刺, 贯穿, 翻掘
 prongbuck	10	'prɔŋbʌk	n. [动物]南非小羚羊
 pronged	9	prɒŋd	a. 尖端分叉的
 pronghorn	8	'prɒŋhɒ:n	n. 叉角羚
-prongs	10	prɔŋz	n. 尖头叉子；岩心采取器的弹簧（prong的复数）
+prongs	7	prɔŋz	n. 尖头叉子；岩心采取器的弹簧（prong的复数）
 prongy	10	'prɔŋi;'prɔ:ŋi	a. 叉状的, 有叉尖的,有尖齿的
 pronominal	9	prә'nɒminl	a. 代词的, 代词性质的
 pronominalize	10	prәj'nɔminәlaiz	vt.使(词)代词化,把(词) 当作代词
@@ -15255,35 +15255,35 @@ pronounce against	4		对...表示反对
 pronounce for	4		对...表示赞成
 pronounce on	4		对…发表意见,对…表态
 pronounceable	10	prә'naunsәbl	a. 可发音的, 读得出的
-pronounced	5	prә'naunst	a. 发出音的, 读出来的, 显著的, 断然的, 明显的	[法] 显著的, 明显的, 明确的
+pronounced	4	prә'naunst	a. 发出音的, 读出来的, 显著的, 断然的, 明显的	[法] 显著的, 明显的, 明确的
 pronouncedly	10	prәˊnaunstli	adv. 显着地;断然地
 pronouncement	5	prә'naunsmәnt	n. 声明, 公告, 宣言, 宣告, 发表, 意见, 决定	[法] 宣判, 宣布, 宣告
-pronouncements	10	prəˈnaunsmənts	n. 声明, 公告( pronouncement的复数形式 )
-pronounces	10	prəˈnaunsiz	v. 发音, 读( pronounce的第三人称单数 ); 宣布, 宣称; 宣判
-pronouncing	10	prә'naunsiŋ	a. 发音的, 表示发音的
+pronouncements	5	prəˈnaunsmənts	n. 声明, 公告( pronouncement的复数形式 )
+pronounces	4	prəˈnaunsiz	v. 发音, 读( pronounce的第三人称单数 ); 宣布, 宣称; 宣判
+pronouncing	4	prә'naunsiŋ	a. 发音的, 表示发音的
 pronto	9	'prɒntәu	adv. 很快地, 马上
 pronuclear	10	prәj'nju:kliә(r)	a. 提倡使用核电站的
 pronucleus	10	prәu'nju:kliәs	n. 前核, 原核	[医] 原核, 前核
 pronumber	10	prә'nʌmbә	累进数
 pronunciamento	10	prә.nʌnsiә'mentәu	n. 宣言, 公告
 pronunciation	5	prәu.nʌnsi'eiʃәn	n. 发音, 读法
-pronunciations	10	prənʌns'ɪeɪʃnz	n. （一种语言的）发音（法）( pronunciation的复数形式 ); （某个单词的）读法; （一个人的）发音; 发音方式
+pronunciations	5	prənʌns'ɪeɪʃnz	n. （一种语言的）发音（法）( pronunciation的复数形式 ); （某个单词的）读法; （一个人的）发音; 发音方式
 pronymph	10	prәu'nimf	预若虫
 proof	3	pru:f	n. 证据, 证明, 试验, 检验, 考验	a. 不能透入的, 证明用的, 防...的, 耐...的	vt. 检验, 试验, 校对, 使不被穿透	[计] 审稿
 proof plane	3		n. 验电板
 proof sheet	3		校样
 proof-reader	10	p'ru:fr'i:dər	n. 校对员
 proofer	10	'pru:fә	n. 印校样的人, 发面工人, 发面机
-proofing	9	'pru:fiŋ	[化] 涂胶; 刮胶; 上胶; 证明
+proofing	3	'pru:fiŋ	[化] 涂胶; 刮胶; 上胶; 证明
 proofless	10	'pru:flis	a. 无证据的
 prooflike	10	'pru:flaik	a. 表面光亮似新铸样币的
 proofmark	10	'pru:fmɑ:k	n. 验迄印记
 proofplane	10	'pru:fplein	验电板
 proofread	8	'pru:fri:d	vt. 校正, 校对
 proofreader	9	'pru:fri:dә	n. 校对者
-proofreaders	10	'pru:f,ri:də	n. 校对者, 校对员
-proofreading	10	p'ru:fri:dɪŋ	v. 校对, 校勘( proofread的现在分词 ); 做校对工作; 校读
-proofreads	10	ˈpru:fˌri:dz	v. 校对, 校勘( proofread的第三人称单数 ); 做校对工作
+proofreaders	9	'pru:f,ri:də	n. 校对者, 校对员
+proofreading	8	p'ru:fri:dɪŋ	v. 校对, 校勘( proofread的现在分词 ); 做校对工作; 校读
+proofreads	8	ˈpru:fˌri:dz	v. 校对, 校勘( proofread的第三人称单数 ); 做校对工作
 prootic	10	prәu'әutik	耳前的
 prootica	10	prәu'әutikә	前耳骨
 proovarium	10	,prәuәu'veәriәm	卵巢冠
@@ -15302,15 +15302,15 @@ propagandise	10	ˌprɒpə'gændaɪz	vi. <正><贬>（进行）宣传, 搞宣传�
 propagandism	10	,prɔpә'^ændizәm	n. 宣传, 宣传制度, 宣传法
 propagandist	7	.prɒpә'gændist	n. 宣传者	a. 宣传的, 宣传者的
 propagandistic	8	prɒpəgæn'dɪstɪk	a. 宣传的, 宣传家的
-propagandists	10	ˌprɔpəˈɡændists	n. 宣传员( propagandist的复数形式 )
+propagandists	7	ˌprɔpəˈɡændists	n. 宣传员( propagandist的复数形式 )
 propagandize	8	.prɒpә'gændaiz	vt. 宣传, 对...进行宣传	vi. 进行宣传
-propagandized	10	ˌprɔpəˈɡændaizd	v. 宣传( propagandize的过去式和过去分词 )
+propagandized	8	ˌprɔpəˈɡændaizd	v. 宣传( propagandize的过去式和过去分词 )
 propagandizer	10	,prɒpə'gændaɪz	vt. 宣传；传播；传道：；对…进行宣传：	vi. 进行宣传[英国英语亦作propagandise]
-propagandizes	10	ˌprɔpəˈɡændaiziz	v. 宣传( propagandize的第三人称单数 )
+propagandizes	8	ˌprɔpəˈɡændaiziz	v. 宣传( propagandize的第三人称单数 )
 propagandizing	10	ˌprɔpəˈɡændaizɪŋ	v. 宣传( propagandize的现在分词 )
 propagate	5	'prɒpәgeit	vt. 繁殖, 传播, 传送	vi. 繁殖, 蔓延
-propagated	10	ˈprɔpəɡeitid	v. 繁衍, 增殖( propagate的过去式和过去分词 ); 传播, 宣传, 普及
-propagates	10	ˈprɔpəɡeits	v. 繁衍, 增殖( propagate的第三人称单数 ); 传播, 宣传, 普及
+propagated	5	ˈprɔpəɡeitid	v. 繁衍, 增殖( propagate的过去式和过去分词 ); 传播, 宣传, 普及
+propagates	5	ˈprɔpəɡeits	v. 繁衍, 增殖( propagate的第三人称单数 ); 传播, 宣传, 普及
 propagation	6	.prɒpә'geiʃәn	n. 增殖, 繁殖, 宣传	[医] 传播, 繁殖, 持续培养
 propagator	9	'prɒpәgeitә	n. 增殖者, 宣传者	[化] 传播函数
 propagule	10	'prɔpә^ju:l	能发育成植物体的芽, 繁殖体
@@ -15335,12 +15335,12 @@ proparoxytone	10	.prәupә'rɒksitәun	a. 倒数第三音节重读的
 propcopter	10	,prɔp'kɔptә	直升机, 用空气螺旋垂直起飞的无翼飞行器
 propel	4	prәu'pel	vt. 推进, 驱使	[机] 推进
 propellant	7	prәu'pelәnt	n. 推进剂, 发射火药, 推进者	[化] 火药
-propellants	10	prə'pelənts	n. 推进剂; 推进物( propellant的复数形式 )
-propelled	9		a. 推进的
+propellants	7	prə'pelənts	n. 推进剂; 推进物( propellant的复数形式 )
+propelled	4		a. 推进的
 propeller	6	prә'pelә	n. 螺旋桨, 推进器	[化] 搅拌叶片; 螺旋桨
 propeller-driven	10	prə'pelərdr'ɪvn	螺旋桨带动，螺旋桨带动的
-propellers	10	prə'peləz	n. 螺旋桨, 推进器( propeller的复数形式 )
-propels	10	prəˈpelz	v. 推进( propel的第三人称单数 ); 推动; 驱动; 驱使
+propellers	6	prə'peləz	n. 螺旋桨, 推进器( propeller的复数形式 )
+propels	4	prəˈpelz	v. 推进( propel的第三人称单数 ); 推动; 驱动; 驱使
 propeltidium	10	prә,pel'tidiәm	(无脊椎)巨头
 propenal	10	prә'penәl	丙烯醛
 propend	10	prәu'pend	[废]倾向于, 有意于(to, toward)
@@ -15348,7 +15348,7 @@ propendent	10	prəʊ'pendənt	向前倾或下垂的
 propene	10	'prәupi:n	n. 〈化〉丙烯
 propenol	10	,prәu'penɔl	丙烯醇
 propense	10	'prɔpәns	[古]偏向或倾向于...的
-propensities	10	prəˈpensɪti:z	n. 倾向, 习性( propensity的名词复数 )
+propensities	5	prəˈpensɪti:z	n. 倾向, 习性( propensity的名词复数 )
 propensity	5	prә'pensәti	n. 倾向, 爱好, 习性
 propenyl	10	prә'penil	丙烯基
 propenylbenzene	10	prә,penil'benzi:n	丙烯基苯
@@ -15371,12 +15371,12 @@ property owner	2	ˈprɔpəti ˈəunə	业主
 propertyless	10	'prɑpɚtɪles	无财产的
 prophase	10	'prәufeiz	n. 前期	[医] 前期
 prophasic	10	prəu'feizik	a. prophase的变形
-prophecies	10	ˈprɔfisiz	n. 预言, 预言能力( prophecy的名词复数 )
+prophecies	5	ˈprɔfisiz	n. 预言, 预言能力( prophecy的名词复数 )
 prophecy	5	'prɒfәsi	n. 预言, 预言能力
-prophesied	10	ˈprɔfɪˌsaɪd	v. 预告, 预言( prophesy的过去式和过去分词 )
-prophesies	10	ˈprɔfɪˌsaɪz	v. 预告, 预言( prophesy的第三人称单数 )
+prophesied	6	ˈprɔfɪˌsaɪd	v. 预告, 预言( prophesy的过去式和过去分词 )
+prophesies	6	ˈprɔfɪˌsaɪz	v. 预告, 预言( prophesy的第三人称单数 )
 prophesy	6	'prɒfәsai	v. 预言, 预报
-prophesying	10	ˈprɔfɪˌsaɪŋ	v. 预告, 预言( prophesy的现在分词 )
+prophesying	6	ˈprɔfɪˌsaɪŋ	v. 预告, 预言( prophesy的现在分词 )
 prophet	5	'prɒfit	n. 预言者, 先知, 提倡者
 prophetess	9	'prɒfitis	n. 女预言家, 女先知
 prophetesss	10	,prɒfɪ'tes	n. 女先知, 女预言家
@@ -15385,12 +15385,12 @@ prophetic	6	prә'fetik	a. 预言的, 先知的, 预示的
 prophetical	10	prә'fetikәl	a. 预言的, 预示的, 预言家的
 prophetically	8	prəu'fetikəli	adv. 预言地
 prophetin	10	'prɔfitin	喷瓜苷
-prophets	10	ˈprɔfits	n. 预言家, 先知( prophet的复数形式 ); 倡导者; 穆罕默德（伊斯兰教的创始人）; (<圣经>旧约>和<希伯来圣经
+prophets	5	ˈprɔfits	n. 预言家, 先知( prophet的复数形式 ); 倡导者; 穆罕默德（伊斯兰教的创始人）; (<圣经>旧约>和<希伯来圣经
 prophoretin	10	prә'fɔritin	喷瓜树脂
 prophragma	10	prәu'fræ^mә	前悬骨
 prophylactic	7	.prәufi'læktik	a. 预防性的	n. 预防药, 预防法, 避孕用品
 prophylactically	9		[医]adv.预防地, 预防上
-prophylactics	10	ˌprəʊfəˈlæktɪks	n. 预防剂( prophylactic的复数形式 ); 预防用品; 预防法; 避孕用品
+prophylactics	7	ˌprəʊfəˈlæktɪks	n. 预防剂( prophylactic的复数形式 ); 预防用品; 预防法; 避孕用品
 prophylaxis	8	.prәufi'læksis	n. 预防	[医] 预防
 prophyll	10	p'rɒfɪl	先出叶; 原叶
 prophyritic	10	,pɔ:fi'ritik	[地质]斑岩的, 斑状的
@@ -15401,9 +15401,9 @@ propinquity	9	prә'piŋkwiti	n. 接近, 近亲关系, 类似	[法] 接近, 邻�
 propionate	10	'prəʊpɪəneɪt	n. [有化] 丙酸盐；丙酸酯
 propitiable	10	prəu'piʃiəbl	a. propitiate的变形
 propitiate	9	prә'piʃieit	vt. 慰抚, 安抚, 和解, 谋求...的好感
-propitiated	10	prəʊˈpɪʃi:ˌeɪtid	v. 劝解, 抚慰, 使息怒( propitiate的过去式和过去分词 )
-propitiates	10	prəʊˈpɪʃi:ˌeɪts	v. 劝解, 抚慰, 使息怒( propitiate的第三人称单数 )
-propitiating	10	prəʊˈpɪʃi:ˌeɪtɪŋ	v. 劝解, 抚慰, 使息怒( propitiate的现在分词 )
+propitiated	9	prəʊˈpɪʃi:ˌeɪtid	v. 劝解, 抚慰, 使息怒( propitiate的过去式和过去分词 )
+propitiates	9	prəʊˈpɪʃi:ˌeɪts	v. 劝解, 抚慰, 使息怒( propitiate的第三人称单数 )
+propitiating	9	prəʊˈpɪʃi:ˌeɪtɪŋ	v. 劝解, 抚慰, 使息怒( propitiate的现在分词 )
 propitiation	9		n. 劝解, 抚慰, 赎罪
 propitiator	10	prә'piʃieitә	n. 安抚人, 和解者
 propitiatory	10	prә'piʃiәtәri	a. 劝解的, 抚慰的, 谋求好感的
@@ -15427,7 +15427,7 @@ propolis	9	'prɔpәlis	[化] 蜂胶	[医] 蜂巢腊胶
 propolize	10	'prɔpәlaiz	覆蜡, 充蜡
 propone	10	prә'pәun	提议, 建议, 陈述
 proponent	4	prә'pәunәnt	n. 建议者, 支持者	[法] 提议者, 辩护者, 支持者
-proponents	10	prəˈpəʊnənts	n. （某事业、理论等的）支持者, 拥护者( proponent的复数形式 )
+proponents	4	prəˈpəʊnənts	n. （某事业、理论等的）支持者, 拥护者( proponent的复数形式 )
 proportion	2	prә'pɒ:ʃәn	n. 比例, 比率, 均衡, 部分, 面积	vt. 使成比例, 使均衡
 proportionable	10	prә'pɒ:ʃәnәbl	a. 相称的, 成比例的
 proportionably	10	prə'pɔ:ʃnəblɪ	adv. 可使相称地, 成比例地
@@ -15441,30 +15441,30 @@ proportionate	6	prә'pɒ:ʃәnit	a. 相称的, 成比例的, 适当的	vt. 使�
 proportionately	6	prə'pɔ:ʃənətlɪ	adv. 成比例地, 相称地
 proportionating	10	prə'pɔːʃ(ə)nət	a. 成比例的；相称的；适当的	vt. 使成比例；使相称
 proportioner	10	prә'pɔ:ʃәnә	配合加料器[漏斗], 比例调节器, 定量器
-proportioning	10	,prә'pɔ:ʃәniŋ	使成比例, (按比例定量)配合
+proportioning	2	,prә'pɔ:ʃәniŋ	使成比例, (按比例定量)配合
 proportionment	10	prə'pɔ:ʃənmənt	n. 比例, 匀称, 调和
 proposal	1	prә'pәuzl	n. 提议, 计划, 求婚	[经] 提案, 申请, 投标
-proposals	10	prə'pəʊzlz	n. 提议( proposal的复数形式 ); 推荐; 求婚; 赞成提案
+proposals	1	prə'pəʊzlz	n. 提议( proposal的复数形式 ); 推荐; 求婚; 赞成提案
 propose	2	prә'pәuz	vt. 计划, 打算, 建议, 提议, 求(婚)	vi. 打算, 求婚
 propose marriage to	2		向...求婚
 propose to	2	prəˈpəuz tu:	求婚; 对…提出建议
-proposed	3		a. 被提议的；所推荐的
+proposed	2		a. 被提议的；所推荐的
 proposer	8	prә'pәuzә	n. 申请人, 提案人	[法] 要保人, 提议人, 提名人
-proposes	10	prəˈpəuziz	v. 提议, 建议( propose的第三人称单数 ); 打算; 提供（解释）; 提出（行动, 计划或供表决的方案等）
-proposing	10	prəˈpəuzɪŋ	v. 提议, 建议( propose的现在分词 ); 打算; 提供（解释）; 提出（行动, 计划或供表决的方案等）
+proposes	2	prəˈpəuziz	v. 提议, 建议( propose的第三人称单数 ); 打算; 提供（解释）; 提出（行动, 计划或供表决的方案等）
+proposing	2	prəˈpəuzɪŋ	v. 提议, 建议( propose的现在分词 ); 打算; 提供（解释）; 提出（行动, 计划或供表决的方案等）
 proposition	3	.prɒpә'ziʃәn	n. 建议, 命题, 主张	vt. 向...提议, 向...提出猥亵的要求
 propositional	8		a. 建议的；命题的
-propositions	10	ˌprɔpəˈziʃənz	n. 命题( proposition的名词复数 ); 建议; 论点; （美国）法律修正议案
+propositions	3	ˌprɔpəˈziʃənz	n. 命题( proposition的名词复数 ); 建议; 论点; （美国）法律修正议案
 propound	7	prә'paund	vt. 提出供考虑	[法] 提出建议, 提出供考虑, 提出
-propounded	10	prəˈpaʊndid	v. 提出（问题、计划等）供考虑[讨论], 提议( propound的过去式和过去分词 )
-propounding	10	prəˈpaʊndɪŋ	v. 提出（问题、计划等）供考虑[讨论], 提议( propound的现在分词 )
-propounds	10	prəˈpaʊndz	v. 提出（问题、计划等）供考虑[讨论], 提议( propound的第三人称单数 )
+propounded	7	prəˈpaʊndid	v. 提出（问题、计划等）供考虑[讨论], 提议( propound的过去式和过去分词 )
+propounding	7	prəˈpaʊndɪŋ	v. 提出（问题、计划等）供考虑[讨论], 提议( propound的现在分词 )
+propounds	7	prəˈpaʊndz	v. 提出（问题、计划等）供考虑[讨论], 提议( propound的第三人称单数 )
 propoxide	10	prә'pɔksaid	丙氧化物, 丙醇盐
 propoxon	10	prә'pɔksɔn	扑拉松
 propoxylate	10	prә'pɔksileit	丙氧基化物
 propoxylation	10	prә,pɔksi'leiʃәn	丙氧基化(作用)
-propped	10	prɔpt	v. 支撑, 支持, 维持( prop的过去式和过去分词 )
-propping	10	'prɔpiŋ	支撑
+propped	4	prɔpt	v. 支撑, 支持, 维持( prop的过去式和过去分词 )
+propping	4	'prɔpiŋ	支撑
 propraetor	10	prәu'pri:tә	n. 地方长官
 propranolol	9	prәj'prænәlɔl	[化] 普萘洛尔; 萘心安; 心得安
 propretor	10	prәu'pri:tә	n. 地方长官
@@ -15475,7 +15475,7 @@ proprietaries	10	prəˈpraɪɪˌteri:z	n. 所有人( proprietary的名词复数 
 proprietary	5	prә'praiәtәri	a. 所有者的, 所有权的, 私有的	n. 所有者, 业主, 所有权
 proprietor	4	prә'praiәtә	n. 所有者	[经] 所有人, 资本主, 业主
 proprietorial	8	-'tɔ:riәl	a. 所有的, 所有权的
-proprietors	10	prəp'raɪətəz	n. 所有人, 业主( proprietor的复数形式 )
+proprietors	4	prəp'raɪətəz	n. 所有人, 业主( proprietor的复数形式 )
 proprietorship	8	prә'praiәtәʃip	n. 所有权	[经] 所有权, 业主权, 资本
 proprietory	10	prәj'praiәtәri	a. 所有的, 私人拥有的	n. 所有者, 所有权
 proprietress	9	prә'praiәtris	n. 女所有人, 女业主	[法] 女所有主, 女业主, 女专利权人
@@ -15487,7 +15487,7 @@ propriospinal	10	,prәupriә'spainәl	脊髓固有的
 proprium	10	prəp'rɪəm	自我统一体
 proprius	10	'prәupriәs	[拉]固有的
 proproctor	10	prәu'prɔktә	n. (英国大学中的)副学监
-props	10	prɔps	n. 小道具；支柱；后盾（prop的复数）
+props	4	prɔps	n. 小道具；支柱；后盾（prop的复数）	n. 支柱, 支持者, 倚靠人, 道具, 螺旋桨	vt. 支撑, 维持
 proptosis	9	prɔp'tәusis	n. 前垂, 凸出, 脱出	[医] 眼球突出
 propugnaculum	10	,prәupʌ^'nækjulәm	防御工事, 堡垒
 propulsion	5	prә'pʌlʃәn	n. 推进, 推进力	[医] 前冲, 慌张步态
@@ -15526,9 +15526,9 @@ prorhinal	10	prәu'rainәl	鼻前的
 prorogate	10	'prәjrәj^eit,'prɔ:-	n. 休会
 prorogation	10	.prәurә'geiʃәn	n. 休会	[法] 休会, 闭会, 法院扩大管辖权
 prorogue	8	prә'rәu^	vt.vi. (使)闭会, (使)休会	[法] 使休会, 使闭会
-prorogued	10	prəʊˈrəʊgd	v. 使（议会）休会( prorogue的过去式和过去分词 )
-prorogues	10	prəʊˈrəʊgz	v. 使（议会）休会( prorogue的第三人称单数 )
-proroguing	10	prəʊˈrəʊgɪŋ	v. 使（议会）休会( prorogue的现在分词 )
+prorogued	8	prəʊˈrəʊgd	v. 使（议会）休会( prorogue的过去式和过去分词 )
+prorogues	8	prəʊˈrəʊgz	v. 使（议会）休会( prorogue的第三人称单数 )
+proroguing	8	prəʊˈrəʊgɪŋ	v. 使（议会）休会( prorogue的现在分词 )
 prorubricyte	10	prәu'ru:brisait	前正成红血细胞
 proruminal	10	prәu'ru:minәl	前瘤胃的
 prorupt	10	prәu'rʌpt	a. 隆起的,突出的
@@ -15547,9 +15547,9 @@ prosceniums	10	prəuˈsi:niəmz	n. （古希腊, 古罗马的）舞台, 舞台�
 prosciutto	7	prә'ʃu:tәu	n. 意大利熏火腿(切成薄片, 常与甜瓜或无花果配成一道菜)
 proscolex	10	prәu'skәuleks	绦虫幼虫, 绦虫蚴
 proscribe	7	prәu'skraib	vt. 剥夺...的公民权, 使失去法律保护, 把...充军, 把...放逐, 排斥, 禁止
-proscribed	8	prəʊˈskraɪbd	v. 正式宣布（某事物）有危险或被禁止( proscribe的过去式和过去分词 )
-proscribes	10	prəʊˈskraɪbz	v. 正式宣布（某事物）有危险或被禁止( proscribe的第三人称单数 )
-proscribing	10	prəʊˈskraɪbɪŋ	v. 正式宣布（某事物）有危险或被禁止( proscribe的现在分词 )
+proscribed	7	prəʊˈskraɪbd	v. 正式宣布（某事物）有危险或被禁止( proscribe的过去式和过去分词 )
+proscribes	7	prəʊˈskraɪbz	v. 正式宣布（某事物）有危险或被禁止( proscribe的第三人称单数 )
+proscribing	7	prəʊˈskraɪbɪŋ	v. 正式宣布（某事物）有危险或被禁止( proscribe的现在分词 )
 proscript	10	'prәuskript	n. 被排斥的人, 被放逐的人
 proscription	8	prәu'skripʃәn	n. 剥夺人权, 放逐	[法] 剥夺, 剥夺公权, 禁止
 proscriptive	9	prәu'skriptiv	a. 剥夺人权的, 放逐的	[法] 剥夺公权的, 禁止的, 排斥的
@@ -15561,15 +15561,15 @@ prosect	10	prәu'sekt	vt.(示教)解剖
 prosector	10	prәj'sektә(r)	n. 解剖尸体者	[医] [示教]解剖员
 prosecutable	9		[法] 可提起公诉的
 prosecute	4	'prɒsikju:t	vt. 告发, 起诉, 彻底进行, 执行, 从事	vi. 告发, 起诉, 作检察官
-prosecuted	10	'prɒsɪkju:tɪd	v. 检举、告发某人( prosecute的过去式和过去分词 ); 对某人提起公诉; 继续从事（某事物）; 担任控方律师
-prosecutes	10	ˈprɔsikju:ts	v. 检举、告发某人( prosecute的第三人称单数 ); 对某人提起公诉; 继续从事（某事物）; 担任控方律师
-prosecuting	7		[法] 控告的, 检控的, 起诉的
+prosecuted	4	'prɒsɪkju:tɪd	v. 检举、告发某人( prosecute的过去式和过去分词 ); 对某人提起公诉; 继续从事（某事物）; 担任控方律师
+prosecutes	4	ˈprɔsikju:ts	v. 检举、告发某人( prosecute的第三人称单数 ); 对某人提起公诉; 继续从事（某事物）; 担任控方律师
+prosecuting	4		[法] 控告的, 检控的, 起诉的
 prosecution	3	.prɒsi'kju:ʃәn	n. 执行, 经营, 起诉
-prosecutions	10	ˌprɔsɪˈkju:ʃənz	n. 起诉( prosecution的复数形式 ); 原告; 实施; 从事
+prosecutions	3	ˌprɔsɪˈkju:ʃənz	n. 起诉( prosecution的复数形式 ); 原告; 实施; 从事
 prosecutive	10	'prɔsikju:tiv	a. 起诉的, 检举的
 prosecutor	3	'prɒsikju:tә	n. 实行者, 告发者, 公诉人	[法] 原告, 起诉人, 检举人
 prosecutorial	7	prɒsɪkju:'tɔ:rɪəl	a. 公诉人的, 原告的； 起诉的
-prosecutors	10	p'rɒsɪkju:təz	n. 检举人( prosecutor的复数形式 ); 告发人; 起诉人; 公诉人
+prosecutors	3	p'rɒsɪkju:təz	n. 检举人( prosecutor的复数形式 ); 告发人; 起诉人; 公诉人
 prosed	10	prəʊz	n. 散文；单调	a. 散文的；平凡的；乏味的	vi. 写散文；乏味地讲话	vt. 把…写成散文
 proselyte	10	'prɒslait	n. 改信仰者, 皈依犹太教的人	vt. 使改宗教信仰, 以好条件劝诱	vi. 改变宗教信仰
 proselyted	10	ˈprɔsəˌlaɪtid	v. （尤指最近）改变宗教信仰[政治信仰、意见等]的人
@@ -15578,17 +15578,17 @@ proselytise	9	'prɔsilitaiz	v. <主英>=proselytize
 proselytism	9	'prɒsilitizm	n. 改信宗教, (信仰)改变
 proselytization	9		改变信仰的宗教
 proselytize	7	'prɒsilitaiz	vt. 使改变宗教信仰	vi. 劝诱改变宗教信仰
-proselytized	10	ˈprɔsəlɪˌtaɪzd	v. （使）改变宗教信仰[政治信仰、意见等], 使变节( proselytize的过去式和过去分词 )
+proselytized	7	ˈprɔsəlɪˌtaɪzd	v. （使）改变宗教信仰[政治信仰、意见等], 使变节( proselytize的过去式和过去分词 )
 proselytizer	8		n. 劝导者; 说客; 改变宗教信仰者
-proselytizes	10	ˈprɔsəlɪˌtaɪziz	v. （使）改变宗教信仰[政治信仰、意见等], 使变节( proselytize的第三人称单数 )
-proselytizing	8	ˈprɔsəlɪˌtaɪzɪŋ	v. （使）改变宗教信仰[政治信仰、意见等], 使变节( proselytize的现在分词 )
+proselytizes	7	ˈprɔsəlɪˌtaɪziz	v. （使）改变宗教信仰[政治信仰、意见等], 使变节( proselytize的第三人称单数 )
+proselytizing	7	ˈprɔsəlɪˌtaɪzɪŋ	v. （使）改变宗教信仰[政治信仰、意见等], 使变节( proselytize的现在分词 )
 proseman	10	'prәjzmәn	n. 散文作家
 proseminar	10	prәu'seminɑ:	n. 大学研究班
 prosencephalic	10	p'rəʊsnkefælɪk	前脑的
 prosenchyma	10	prɒs'eŋkimә	n. 长轴组织	[医] 长轴组织, 锐端细胞组织
 proser	10	'prәuzә	n. 散文家, 平淡无味的人
 proserosa	10	prәusiә'rәusә	前浆膜
-proses	10	prəuziz	n. 散文( prose的复数形式 )
+proses	4	prəuziz	n. 散文( prose的复数形式 )	n. 散文	v. 写散文	a. 散文的, 平凡的
 prosetry	10	'prәuzitri	[美]散文诗
 prosier	10	'prəʊzɪ	a. 散文体的；散文的；单调的；平淡的；无趣味的；繧唆的
 prosiest	10	'prəuzi	a. prosy（无趣味的）的变形
@@ -15597,7 +15597,7 @@ prosign	10	prә'sain	同一符号
 prosily	10	'prәuzili	adv. 散文般地, 无趣味地
 prosimian	10	prәj'simiәn	a. & n.[动]原猴亚目的(猴)
 prosiness	10	'prәuznis	n. 散文性质, 没趣
-prosing	10	prəʊz	n. 散文；单调	a. 散文的；平凡的；乏味的	vi. 写散文；乏味地讲话	vt. 把…写成散文
+prosing	4	prəʊz	n. 散文；单调	a. 散文的；平凡的；乏味的	vi. 写散文；乏味地讲话	vt. 把…写成散文
 prosiphon	10	prә'saifәn	前吸管
 prosit	10	'prәusit, 'prәuzit	int. <拉> 恭喜, 祝成功, 祝健康
 prosize	10	'prәusaiz	大豆蛋白松香胶
@@ -15632,23 +15632,23 @@ prosorus	10	prә'sɔ:rәs	原孢子堆
 prososmotaxis	10	prә'sɔsmә,tæksis	趋流性
 prospect	2	'prɒspekt	n. 景色, 展望	vt. 勘探, 勘察	vi. 勘探, 有前途
 prospect for	2		勘探
-prospecting	8	prәs'pektiŋ	n. 探矿, 勘探
+prospecting	2	prәs'pektiŋ	n. 探矿, 勘探
 prospection	10	prәu'spekʃәn	n. 预期；勘察
 prospective	4	prәs'pektiv	a. 预期的, 将来的	[经] 预期的, 未来的
 prospectively	8		adv. 预期, 前瞻性, 潜在, 可能, 未来, 盼望中
 prospector	7	'prɒspektә	n. 勘探者, 采矿者
-prospectors	10	ˈprɔsˌpektəz	n. 勘探者, 探矿者( prospector的复数形式 )
+prospectors	7	ˈprɔsˌpektəz	n. 勘探者, 探矿者( prospector的复数形式 )
 prospectus	6	prәs'pektәs	n. 创办计划书, (内容)说明书, 内容简介	[经] (募债)说明书
 prospectuses	10	prəˈspektəsiz	n. 章程, 简章, 简介( prospectus的复数形式 )
 prospekt	10	'prɔspekt	（俄）n.大街；大道
 prosper	5	'prɒspә	vi. 繁荣, 兴隆, 成功	vt. 使成功, 使昌盛
-prospered	10	ˈprɔspəd	v. 成功, 兴旺( prosper的过去式和过去分词 )
+prospered	5	ˈprɔspəd	v. 成功, 兴旺( prosper的过去式和过去分词 )
 prosperity	4	prɒs'periti	n. 繁荣, 茂盛, 成功	[经] 繁荣
 prospermia	10	prә'spә:miә	早泄, 射精过早
 prospero	9	'prɔspәrәj	[计] Prospero程序
 prosperous	4	'prɒspәrәs	a. 成功的, 繁盛的, 幸运的	[经] 繁荣的, 昌盛的
 prosperously	10	p'rɒspərəslɪ	adv. 繁荣地, 幸运地
-prospers	10	ˈprɔspəz	v. 成功, 兴旺( prosper的第三人称单数 )
+prospers	5	ˈprɔspəz	v. 成功, 兴旺( prosper的第三人称单数 )
 prosporange	10	prә'spɔ:rændʒ	原孢子囊
 prosporangium	10	'prәuspɔ:'rændʒiәm	(pl. , -gia)原孢子囊
 prospory	10	prә'spɔ:ri	前孢性
@@ -15667,7 +15667,7 @@ prostate	5	'prɒsteit	a. 前列腺的	n. 前列腺
 prostate gland	5	ˈprɔsteit ɡlænd	前列腺
 prostatectomy	8	prɔstә'tektәmi	[医] 前列腺切除术
 prostateria	10	,prɔstә'tiәriә	前列腺病态
-prostates	10	ˈprɔsteits	n. （雄性哺乳动物的）前列腺( prostate的复数形式 )
+prostates	5	ˈprɔsteits	n. （雄性哺乳动物的）前列腺( prostate的复数形式 )
 prostatic	8		[医] 前列腺的
 prostaticus	10	prɔs'tætikәs	前列腺囊
 prostatitis	9	.prɒstә'taitis	n. 前列腺炎	[医] 前列腺炎
@@ -15679,7 +15679,7 @@ prostheca	10	prɔs'θi:kә	(昆虫)臼叶
 prostheon	10	'prɔsθiɔn	(上)牙槽中点
 prosthesis	6	'prɔsθi:sis	n. 弥补, 添字首音
 prosthetic	6	prɔs'θetik	a. 修复术的, 弥补性的, 非朊基的	[医] 修复的, 假体的
-prosthetics	8	prɒs'θetiks	n. 修复学	[医] 修复学, 装补学(假肢,假眼,假牙)
+prosthetics	6	prɒs'θetiks	n. 修复学	[医] 修复学, 装补学(假肢,假眼,假牙)
 prosthetist	8		[医] 修复学家
 prosthodontia	10	.prɒsθә'dɒnʃiә	n. 假牙修复学	[医] 假牙修复学, 假牙修复术
 prosthodontics	10	,prɔsθә'dɔntiks	n. 补齿术, 口腔部修复术, 镶牙术	[医] 假牙修复学, 假牙修复术
@@ -15688,14 +15688,14 @@ prostie	10	p'rəʊztaɪ	abbr. prostitute(s) 妓女
 prostigma	10	prɔ'sti^mә	(膜翅目昆虫)翅痣
 prostitute	4	'prɒstitju:t	n. 妓女, 男娼	vt. 使沦为妓女	a. 卖淫的, 堕落的
 prostitute oneself	5		卖淫
-prostituted	9	ˈprɔstɪˌtu:tid	v. 滥用才能( prostitute的过去式和过去分词 ); 糟蹋自己; 卖淫; 出卖肉体
-prostitutes	10	ˈprɔstɪˌtu:ts	n. 卖淫者, 妓女, 男妓( prostitute的名词复数 )	v. 滥用才能( prostitute的第三人称单数 ); 糟蹋自己; 卖淫; 出卖肉体
-prostituting	10	ˈprɔstɪˌtu:tɪŋ	v. 滥用才能( prostitute的现在分词 ); 糟蹋自己; 卖淫; 出卖肉体
+prostituted	4	ˈprɔstɪˌtu:tid	v. 滥用才能( prostitute的过去式和过去分词 ); 糟蹋自己; 卖淫; 出卖肉体
+prostitutes	4	ˈprɔstɪˌtu:ts	n. 卖淫者, 妓女, 男妓( prostitute的名词复数 )	v. 滥用才能( prostitute的第三人称单数 ); 糟蹋自己; 卖淫; 出卖肉体
+prostituting	4	ˈprɔstɪˌtu:tɪŋ	v. 滥用才能( prostitute的现在分词 ); 糟蹋自己; 卖淫; 出卖肉体
 prostitution	5	,prɔsti'tju:ʃәn	n. 卖淫, 糟蹋, 滥用	[法] 卖淫, 滥用
 prostrate	7	'prɒstreit	a. 拜倒的, 降伏的, 俯卧的, 衰竭的, 沮丧的	vt. 弄倒, 使屈服, 使俯伏, 使平卧
-prostrated	10	ˈprɔsˌtreɪtid	v. 使俯伏, 使拜倒( prostrate的过去式和过去分词 ); （指疾病、天气等）使某人无能为力
-prostrates	10	ˈprɔsˌtreɪts	v. 使俯伏, 使拜倒( prostrate的第三人称单数 ); （指疾病、天气等）使某人无能为力
-prostrating	10	p'rɒstreɪtɪŋ	v. 使俯伏, 使拜倒( prostrate的现在分词 ); （指疾病、天气等）使某人无能为力
+prostrated	7	ˈprɔsˌtreɪtid	v. 使俯伏, 使拜倒( prostrate的过去式和过去分词 ); （指疾病、天气等）使某人无能为力
+prostrates	7	ˈprɔsˌtreɪts	v. 使俯伏, 使拜倒( prostrate的第三人称单数 ); （指疾病、天气等）使某人无能为力
+prostrating	7	p'rɒstreɪtɪŋ	v. 使俯伏, 使拜倒( prostrate的现在分词 ); （指疾病、天气等）使某人无能为力
 prostration	9	prɒ'streiʃәn	n. 平伏, 跪倒, 疲劳, 虚脱	[医] 衰竭, 虚脱
 prostyle	10	'prәustail	a. 柱廊式的	n. 柱廊式建筑
 prosy	10	'prәuzi	a. 散文的, 散文体的, 无趣味的
@@ -15704,7 +15704,7 @@ protactinides	10	,prәtæk'tinaidz	镤化物
 protactinium	10	.prәutæk'tiniәm	n. 镤	[化] 镤Pa
 protaesthesis	10	,prәuti:'θi:sis	原感觉器
 protagonist	5	prәu'tægәnist	n. 主人公, 主角, 领导者
-protagonists	10	prəʊˈtægənɪsts	n. （戏剧的）主角( protagonist的复数形式 ); （故事的）主人公; 现实事件（尤指冲突和争端的）主要参与者; 领
+protagonists	5	prəʊˈtægənɪsts	n. （戏剧的）主角( protagonist的复数形式 ); （故事的）主人公; 现实事件（尤指冲突和争端的）主要参与者; 领
 protamin	10	prɒ'tæmɪn	n. （鱼）精蛋白
 protaminase	10	prә'tæmineis	鱼精蛋白酶, 羧肽酶B
 protan	10	'prәutәn	红色盲基因, 第一色盲基因
@@ -15730,14 +15730,14 @@ protect against	1	prəˈtekt əˈɡenst	保护，保卫
 protect from	1		保护
 protectant	9	prә'tektәnt	n. 保护剂
 protectatin	10	,prәu'tektәtin, prәutik'tætin	镀锡薄板磷酸铬酸盐溶液浸渍保护法
-protected	4		a. 受保护的
-protecting	8	prəˈtektɪŋ	v. 保护( protect的现在分词 ); 防护; 投保; 关税保护
+protected	1		a. 受保护的
+protecting	1	prəˈtektɪŋ	v. 保护( protect的现在分词 ); 防护; 投保; 关税保护
 protectingly	10	prə'tektɪŋlɪ	adv. 加以保护地
 protection	2	prә'tekʃәn	n. 保护, 防卫, 贸易保护制度	[计] 保护
 protectionism	6	prә'tekʃәnizm	n. 贸易保护主义, 贸易保护制	[经] 保护(贸易)主义, 保护(贸易)制
 protectionist	7	prә'tekʃәnist	n. 贸易保护主义者	a. 贸易保护主义的
-protectionists	10	prə'tekʃənɪsts	n. 贸易保护主义者( protectionist的复数形式 )
-protections	10	prə'tekʃnz	n. 保护( protection的复数形式 ); 贸易保护措施; 保险; （向歹徒缴纳的）保护费
+protectionists	7	prə'tekʃənɪsts	n. 贸易保护主义者( protectionist的复数形式 )
+protections	2	prə'tekʃnz	n. 保护( protection的复数形式 ); 贸易保护措施; 保险; （向歹徒缴纳的）保护费
 protective	4	prә'tektiv	a. 给予保护的, 保护的	[医] 保护的, 防护的, 保护剂, 保护物, 油绸
 protective garment	4	prəˈtektiv ˈɡɑ:mənt	防护衣服
 protectively	7	prəˈtektɪvlɪ	adv. 保护（性）地, 防护地
@@ -15745,17 +15745,17 @@ protectiveness	8	prə'tɛktɪvnɪs	保护性
 protectograph	10	prә'tektә^rɑ:f	保护装 置书写机
 protector	5	prә'tektә	n. 保护者, 保护物, 保护装置	[医] [催化]保护质, 保护器
 protectorate	7	prә'tektәrit	n. 摄政职位, 摄政政体	[法] 保护国, 保护权, 保护制度
-protectorates	10	prəˈtektərɪts	n. 受保护国, 受保护领地( protectorate的复数形式 )
-protectors	10	prəˈtektəz	n. 保护者( protector的复数形式 ); 保护装置; 保护器; 保护物
+protectorates	7	prəˈtektərɪts	n. 受保护国, 受保护领地( protectorate的复数形式 )
+protectors	5	prəˈtektəz	n. 保护者( protector的复数形式 ); 保护装置; 保护器; 保护物
 protectorship	10	prə'tektəʃɪp	n. 摄政之职位或任期
 protectory	10	prә'tektәri	n. 贫儿收容所, 少儿感化院
 protectoscope	10	prә'tektәskәup	[光]掩望镜
 protectress	9	prә'tektris	n. 女保护人
 protectrix	10	prəu'tektris;-triks	n. 女保护者；女摄政者
-protects	10	prəˈtekts	v. 保护( protect的第三人称单数 ); 防护; 投保; 关税保护
+protects	1	prəˈtekts	v. 保护( protect的第三人称单数 ); 防护; 投保; 关税保护
 protege	6	'prәutәʒei	n. 被保护者, 门徒
 protegee	9	'prәutәʒei	n. 女门徒
-proteges	10	'prəuteʒei	n. 门徒；被保护者
+proteges	6	'prəuteʒei	n. 门徒；被保护者
 protegulum	10	prәu'te^julәm	胚壳(原壳)
 proteic	10	'prәutiik	蛋白质的
 proteid	10	'prәuti:d	n. <废>[生化]蛋白质	a. 含蛋白质的
@@ -15771,7 +15771,7 @@ proteinometer	10	prәutii'nɔmitә	[分化]蛋白质计
 proteinoplast	10	prәti:'inәplɑ:st	蛋白质体
 proteinosis	10	,prәutii'nәusis	蛋白沉积(症)
 proteinous	10	prәj'ti:nәs,-'ti:i-	a. 朊的, 蛋白质的
-proteins	10	p'rəʊti:nz	n. 蛋白质( protein的复数形式 )
+proteins	3	p'rəʊti:nz	n. 蛋白质( protein的复数形式 )	n. 蛋白质	a. 蛋白质的
 proteinuria	9	,prәuti:n'juәriә, ,prәutiin-	n. 蛋白尿	[化] 蛋白尿
 protelid	10	prә'telid	a. (关于)土狼科的	n. 土狼科动物
 protelum	10	'prәutlәm	(昆虫)第十一节
@@ -15817,15 +15817,15 @@ protest against	3		抗议…,反对…
 protestant	4	'prɒtistәnt	n. 新教徒	a. 新教的, 新教徒的
 protestant ethic	5		新教伦理；新教价值观
 protestantism	6	'prɒtistәntizm	n. 新教, 新教教义, 新教徒
-protestants	10	ˈprɔtistənts	n. 新教徒（指16世纪脱离罗马天主教之基督教团体或后来由其形成的教派成员）( Protestant的复数形式 )
+protestants	4	ˈprɔtistənts	n. 新教徒（指16世纪脱离罗马天主教之基督教团体或后来由其形成的教派成员）( Protestant的复数形式 )
 protestation	7	.prәute'steiʃәn	n. 声明, 断言, 反对, 抗议	[法] 抗议, 异议, 反对
-protestations	10	ˌprɔtɪˈsteɪʃənz	n. （严正的）声明( protestation的复数形式 )
+protestations	7	ˌprɔtɪˈsteɪʃənz	n. （严正的）声明( protestation的复数形式 )
 protestatory	10	prәj'testәtәri	a. 表示抗议(或异议)的
 protester	4		n. 抗议者, 持异议者, 拒付者	[经] 反对者
-protesters	10	prəˈtestə(r)	n. 抗议者( protester的复数形式 ); 反对者; 拒绝者; 断言者
-protesting	8	ˈprəutestɪŋ	v. 声明( protest的现在分词 ); 坚决地表示; 申辩
+protesters	4	prəˈtestə(r)	n. 抗议者( protester的复数形式 ); 反对者; 拒绝者; 断言者
+protesting	3	ˈprəutestɪŋ	v. 声明( protest的现在分词 ); 坚决地表示; 申辩
 protestor	7	prәj'testә(r)	n. 抗议者, 持异议者, 拒付者	[经] (期票等的)拒付者, 抗议者
-protests	10	ˈprəutests	n. [体]抗议; 抗议, 反对( protest的名词复数 )	v. 声明( protest的第三人称单数 ); 坚决地表示; 申辩
+protests	3	ˈprəutests	n. [体]抗议; 抗议, 反对( protest的名词复数 )	v. 声明( protest的第三人称单数 ); 坚决地表示; 申辩
 proteus	9	'prәutju:s	n. 普罗透斯(海神), 多变的人	[医] 变形杆菌属
 prothalamion	10	,prәjθә'leimiәn,-ɔn	n. 婚礼预祝歌
 prothalamium	10	prəʊθæ'leɪmjəm	n. 结婚前祝婚歌
@@ -15944,7 +15944,7 @@ protonema	10	.prәutә'ni:mә	n. 原丝体
 protonemata	10	prəʊtəʊn'mətə	n. 原丝体, 丝状体( protonema的名词复数 )
 protonium	10	'prәutәnjәm	[原物]质子素
 protonotary	10	prәu'tɒnәtәri	n. 首席书记官
-protons	10	ˈprəʊˌtɔnz	n. 质子( proton的复数形式 )
+protons	5	ˈprəʊˌtɔnz	n. 质子( proton的复数形式 )	n. 质子	[化] 质子
 protoparaffin	10	,prәutә'pærәfin	原石蜡
 protoparasite	10	,prәutә'pærәsait	初次寄生
 protopathic	10	prәutәu'pæθik	[生理](皮肤的)初感的, 原始的, 初期的
@@ -16019,33 +16019,33 @@ protozoon	10	,prәutә'zәuɔn	n. -zoa 原生动物
 protract	9	prәu'trækt	vt. 延长, 拖延, 伸出, 绘制	[法] 延迟, 拖延, 延长
 protracted	6	prәu'træktid	a. 拖延的
 protractile	10	prәu'træktil	a. 可伸出的, 可突出的
-protracting	10	prəʊˈtræktɪŋ	v. <贬>延长, 拖延（某事物）( protract的现在分词 )
+protracting	9	prəʊˈtræktɪŋ	v. <贬>延长, 拖延（某事物）( protract的现在分词 )
 protraction	10	prәu'trækʃәn	n. 拖长, 伸长, 制图	[医] [颌]前伸
 protractor	8	prәu'træktә	n. 拖延者, 分度器, 牵引肌, 钳取器	[医] 取钳器
-protractors	10	prəˈtræktəz	n. 量角器, 分度规( protractor的复数形式 )
-protracts	10	prəʊˈtrækts	v. <贬>延长, 拖延（某事物）( protract的第三人称单数 )
+protractors	8	prəˈtræktəz	n. 量角器, 分度规( protractor的复数形式 )
+protracts	9	prəʊˈtrækts	v. <贬>延长, 拖延（某事物）( protract的第三人称单数 )
 protreptic	10	prәj'treptik	n. 规劝, 劝告	a. 规劝的, 劝告的
 protrian	10	prәu'traiәn	前出三叉体
 protrochophora	10	,prәutrә'kɔfәrә	前期担轮幼虫
 protrochula	10	prәu'trɔkjulә	拟担轮幼虫
 protrudable	10	prәj'tru:dәbl	a. 可伸出的
 protrude	6	prәu'tru:d	vi. 伸出, 突出	vt. 使伸出, 使突出
-protruded	10	prəʊˈtru:did	v. （使某物）伸出, （使某物）突出( protrude的过去式和过去分词 )
+protruded	6	prəʊˈtru:did	v. （使某物）伸出, （使某物）突出( protrude的过去式和过去分词 )
 protrudent	10	prәu'tru:dәnt	a. 突出的, 伸出的
-protrudes	10	prəʊˈtru:dz	v. （使某物）伸出, （使某物）突出( protrude的第三人称单数 )
-protruding	7	prə'tru:diŋ	v. （使某物）伸出, （使某物）突出( protrude的现在分词 ); 凸
+protrudes	6	prəʊˈtru:dz	v. （使某物）伸出, （使某物）突出( protrude的第三人称单数 )
+protruding	6	prə'tru:diŋ	v. （使某物）伸出, （使某物）突出( protrude的现在分词 ); 凸
 protrusile	10	prәu'tru:sail	a. 可伸出的
 protrusion	8	prәu'tru:ʒәn	n. 突出, 突出部, 露出	[医] 前突, 突出
-protrusions	10	prəˈtru:ʒənz	n. 伸出, 突出( protrusion的复数形式 )
+protrusions	8	prəˈtru:ʒənz	n. 伸出, 突出( protrusion的复数形式 )
 protrusive	10	prәu'tru:siv	a. 伸出的, 突出的, 招人注意的
 protuberance	8	prәu'tju:bәrәns	n. 突起, 隆起物	[医] 隆凸
-protuberances	10	prət'ju:bərənsɪz	n. 突起( protuberance的复数形式 ); 瘤, 结节
+protuberances	8	prət'ju:bərənsɪz	n. 突起( protuberance的复数形式 ); 瘤, 结节
 protuberant	9	prәu'tju:bәrәnt	a. 突起的, 招人注意的
 protuberate	10	prәj'tju:bәreit	vi.隆起,凸出
 protuberation	10	prəu,tju:bə'reiʃən	n. protuberate的变形
 proud	2	praud	a. 骄傲的, 自大的, 自豪的, 辉煌的, 壮丽的
 proud of	2		为…而感到骄傲
-proudest	10	praʊd	a. 自豪的, 骄傲的；(因受表扬等而)感到光荣的, 引以为荣的
+proudest	2	praʊd	a. 自豪的, 骄傲的；(因受表扬等而)感到光荣的, 引以为荣的
 proudfoot	9		n. (Proudfoot)人名；(英)普劳德富特
 proudful	10	'prajdfjl	a. <方>充满自豪的,非常骄傲的
 proudhearted	10	'praud'hɑ:tid	a. 骄傲的, 傲慢的
@@ -16061,8 +16061,8 @@ prove an abortion	2		中途夭折
 prove oneself	5		证明自己
 prove out	1		结果证明属实
 prove up	1		提出证明, 证明已具备受领资格
-proved	9		prove的过去式和过去分词
-proven	5	'pru:vn	prove的过去分词
+proved	1		prove的过去式和过去分词	vt. 证明, 查验, 检验, 勘探, 显示	vi. 证明是
+proven	1	'pru:vn	prove的过去分词	vt. 证明, 查验, 检验, 勘探, 显示	vi. 证明是
 provenance	6	'prɒvәnәns	n. 起源, 出处
 provencal	8	prouvәn'sɒl	a. 普罗旺斯的, 普罗旺斯人的	n. 普罗旺斯人, 普罗旺斯语
 provence	6	'prɒvens	n. 普罗旺斯(在法国东南部)
@@ -16074,23 +16074,23 @@ proverb	6	'prɒvә:b	n. 谚语, 格言, 箴言	vt. 使众所周知, 用谚语表
 proverbial	6	prә'vә:biәl	a. 谚语的, 谚语式的, 闻名的
 proverbialist	10	prә'vә:bjәlist	n. 善用谚语的人, 谚语搜集者, 谚语作者
 proverbially	9	prә'vә:biәli	adv. 如谚语所说, 众所周知
-proves	10	pru:vz	v. 证明( prove的第三人称单数 ); 检验, 试验
+proves	1	pru:vz	v. 证明( prove的第三人称单数 ); 检验, 试验
 provide	1	prә'vaid	vt. 提供, 供应, 规定, 预备	vi. 作准备, 抚养, 规定
 provide accommodation for	3		为…提供膳宿
 provide against	1		预防, 规定禁止
 provide for	1		作准备, 供养, 规定
 provide the necessary	1		筹款,集资
 provide with	1	prəˈvaid wið	给…提供，以…装备
-provided	3	prә'vaidid	conj. 倘若, 以...为条件
-provided with	3	prəˈvaidid wið	拥有
+provided	1	prә'vaidid	conj. 倘若, 以...为条件
+provided with	1	prəˈvaidid wið	拥有
 providence	7	'prɒvidәns	n. 深谋远虑, 天意, 天命
 provident	8	'prɒvidәnt	a. 有先见之明的, 有远虑的, 节俭的
 providential	8	.prɒvi'denʃәl	a. 天意的, 根据神意的, 天佑的, 幸运的
 providentially	9	ˌprɒvɪ'denʃəlɪ	照天意, 靠天佑
 provider	3	prә'vaidә	n. 供应者, 供养人, 伙食承办人	[计] 提供器
-providers	10	prə'vaɪdəz	n. 供应者, 提供者, （尤指）维持家庭生计者( provider的复数形式 )
-provides	10	prəˈvaidz	v. 提供, 供给, 供应( provide的第三人称单数 ); 规定; 提供[(+for)]; 装备
-providing	6		conj. 以...为条件, 假如
+providers	3	prə'vaɪdəz	n. 供应者, 提供者, （尤指）维持家庭生计者( provider的复数形式 )
+provides	1	prəˈvaidz	v. 提供, 供给, 供应( provide的第三人称单数 ); 规定; 提供[(+for)]; 装备
+providing	1		conj. 以...为条件, 假如
 province	3	'prɒvins	n. 省, 地方, 职权, 领域	[法] 省, 地方, 领域
 provincial	4	prә'vinʃәl	n. 外地人, 粗野的人	a. 省的, 外地的, 偏狭的
 provincial capital	4	prəˈvɪnʃəl ˈkæpitl	省会
@@ -16099,13 +16099,13 @@ provincialist	10	prә'vinʃәlist	n. 地方居民, 乡下人, 外省人, 地方�
 provinciality	9	prә,vinʃi'æliti	n. 乡下习气, 粗鄙
 provincialize	10	prә'vinʃәlaiz	vt. 使地方化, 使带乡下气, 使粗野
 provincially	9	prə'vɪnʃəlɪ	adv. 外省地, 地方地
-provincials	10	prəˈvɪnʃəlz	n. <贬>首都以外的人, 地区居民( provincial的复数形式 )
-proving	8	'pru:viŋ	[计] 验证, 证明	[医] 药力试验(顺势疗法的名词)
+provincials	4	prəˈvɪnʃəlz	n. <贬>首都以外的人, 地区居民( provincial的复数形式 )
+proving	1	'pru:viŋ	[计] 验证, 证明	[医] 药力试验(顺势疗法的名词)
 provision	1	prә'viʒәn	n. (政府提供的)钱和设备, 准备, 供应品, 规定, 条款	vt. 供给...食物及必需品
 provisional	4	prә'viʒәnl	a. 暂时的, 暂定的, 临时的	[医] 临时的
 provisionality	10	prә.viʒә'næliti	adv. 暂时性, 临时性
 provisionally	6		adv. 临时地, 暂时地
-provisionals	9	prə'vɪʒ(ə)n(ə)l	a. 临时的;暂时的,暂定的[亦作provisionary]；[P-]爱尔兰共和军(或新芬党)临时派成员的	n. [美国英语](正式邮票发行前的)临时邮票；[或用P-]爱尔兰共和军(或新芬党)临时派成员(好战的极端分子)
+provisionals	4	prə'vɪʒ(ə)n(ə)l	a. 临时的;暂时的,暂定的[亦作provisionary]；[P-]爱尔兰共和军(或新芬党)临时派成员的	n. [美国英语](正式邮票发行前的)临时邮票；[或用P-]爱尔兰共和军(或新芬党)临时派成员(好战的极端分子)
 provisionary	10	prә'viʒәnәri	[罕]=provisional
 provisioner	10	prә'viʒәnә	n. 粮食供应者
 provisioning	8		[经] 物质供应
@@ -16113,7 +16113,7 @@ provisionment	10	prә'viʒәnmәnt	n. 粮食供应	[经] 粮食供给
 proviso	6	prә'vaizәu	n. 附文, 附带条件, 限制性条款	[经] 合同中的限制条款, 条件
 provisor	10	prә'vaizә	n. 圣职的被委任者, 伙食采办者
 provisory	8	prә'vaizәri	a. 有附文的, 有附带条件的	[法] 有附文的, 附带条件的, 一时的
-provisos	10	prəˈvaɪzəʊz	n. 限制性条款, 附文( proviso的名词复数 )
+provisos	6	prəˈvaɪzəʊz	n. 限制性条款, 附文( proviso的名词复数 )
 provitamin	10	prәu'vaitәmin	n. 维生素原	[医] 前维生素
 provo	9	'prәuvәu	(pl. provos )青年无政府主义者(在一些欧洲国家内自由地组织起来的无政府主义运动的青年)
 provocable	10	'prɔvәkәbl	a. 可挑动的,可煽动的
@@ -16121,7 +16121,7 @@ provocant	10	'prɔvәkәnt	vt.激怒, 挑拨, 煽动, 惹起, 驱使
 provocate	10	'prɒvәkeit	vt. 激怒, 刺激, 挑拨
 provocateur	9		[法] 挑衅者, 挑拨者, 煽动者
 provocation	5	.prɒvә'keiʃәn	n. 激怒, 刺激, 挑拨	[医] 激发[作用]
-provocations	10	ˌprɔvəˈkeɪʃənz	n. 挑衅( provocation的复数形式 ); 激怒; 刺激; 愤怒的原因
+provocations	5	ˌprɔvəˈkeɪʃənz	n. 挑衅( provocation的复数形式 ); 激怒; 刺激; 愤怒的原因
 provocative	5	prә'vɒkәtiv	a. 激发感情的, 挑拨的, 刺激的	n. 刺激物, 挑拨物, 兴奋剂
 provocatively	7		adv. provocative的变形
 provocator	10	'prɔvәkeitә(r)	vt.激怒, 挑拨, 煽动, 惹起, 驱使
@@ -16129,29 +16129,29 @@ provocatory	10	prәj'vɔkәtәri	a. 煽动的	n. 刺激物
 provokable	10	'prɔvәkәbl	a. 可挑动的,可煽动的
 provoke	3	prә'vәuk	vt. 激怒, 惹起, 诱导	[法] 刺激, 煽动, 激怒
 provoke against	3		激怒,惹恼…
-provoked	10	prəˈvəukt	v. 激起( provoke的过去式和过去分词 ); 惹怒; 引起; 引发
-provokes	10	prəˈvəuks	v. 激起( provoke的第三人称单数 ); 惹怒; 引起; 引发
-provoking	9	prә'vәukiŋ	a. 令人生气的, 使人愤怒的, 难熬的
+provoked	3	prəˈvəukt	v. 激起( provoke的过去式和过去分词 ); 惹怒; 引起; 引发
+provokes	3	prəˈvəuks	v. 激起( provoke的第三人称单数 ); 惹怒; 引起; 引发
+provoking	3	prә'vәukiŋ	a. 令人生气的, 使人愤怒的, 难熬的
 provolone	8	,prәuvә'lәuni, ,prɔvә-	n. (意大利)波萝伏洛干酪
 provost	7	'prɒvәst	n. 教务长, 监督员, 牧师	[法] 监督者, 负责官员, 监狱看守
-provosts	10	ˈprɔvəsts	n. （美国某些大学的）教务长( provost的复数形式 ); （苏格兰的）市长; （英国某些大学中的）学院院长; 座堂主任
+provosts	7	ˈprɔvəsts	n. （美国某些大学的）教务长( provost的复数形式 ); （苏格兰的）市长; （英国某些大学中的）学院院长; 座堂主任
 provostship	10	p'rɒvəstʃɪp	n. 监狱看守[教务长]的职位（或任期）
 prow	7	prau	n. 船首, 船首状物	a. 勇敢的
 prowess	6	'prauis	n. 英勇, 勇敢, 超凡技术
 prowl	6	praul	n. 潜行, 徘徊, 悄悄踱步	vi. 潜行以觅食, 徘徊	vt. 徘徊
-prowled	10	praʊld	v. 小心翼翼地移动( prowl的过去式和过去分词 ); 徘徊; （动物）潜行（为捕猎等）; 潜行（图谋不轨等）
+prowled	6	praʊld	v. 小心翼翼地移动( prowl的过去式和过去分词 ); 徘徊; （动物）潜行（为捕猎等）; 潜行（图谋不轨等）
 prowler	8	'praulә	n. 徘徊者, 小偷
-prowlers	10	ˈpraʊlə(r)	n. 徘徊者( prowler的复数形式 ); 小偷
-prowling	9	praʊlɪŋ	v. 小心翼翼地移动( prowl的现在分词 ); 徘徊; （动物）潜行（为捕猎等）; 潜行（图谋不轨等）
-prowls	10	praʊlz	v. 小心翼翼地移动( prowl的第三人称单数 ); 徘徊; （动物）潜行（为捕猎等）; 潜行（图谋不轨等）
-prows	10	praʊz	n. <正>船首( prow的复数形式 )
+prowlers	8	ˈpraʊlə(r)	n. 徘徊者( prowler的复数形式 ); 小偷
+prowling	6	praʊlɪŋ	v. 小心翼翼地移动( prowl的现在分词 ); 徘徊; （动物）潜行（为捕猎等）; 潜行（图谋不轨等）
+prowls	6	praʊlz	v. 小心翼翼地移动( prowl的第三人称单数 ); 徘徊; （动物）潜行（为捕猎等）; 潜行（图谋不轨等）
+prows	7	praʊz	n. <正>船首( prow的复数形式 )	n. 船首, 船首状物	a. 勇敢的
 proxacalypteron	10	,prәuksәkæ'liptәrәn	腋瓣
 proxagalea	10	,prәuk'sæ^әliә	(昆虫)外颚叶基
 proxam	10	'prɔksәm	黄原酸异丙酯
 proxemic	10	prɔk'si:mik	a. [社]空间关系学的
 proxemics	10	prɔk'si:mi:ks	[复] n.[用作单][社]空间关系学
 proxicon	10	'prɔksikɔn	近距离聚焦摄象管
-proxies	10	ˈprɔksi:z	n. 代表权( proxy的名词复数 ); （测算用的）代替物; （对代理人的）委托书; （英国国教教区献给主教等的）巡游费
+proxies	5	ˈprɔksi:z	n. 代表权( proxy的名词复数 ); （测算用的）代替物; （对代理人的）委托书; （英国国教教区献给主教等的）巡游费
 proximal	5	'prɒksiml	a. 最接近的, 近中心的, 近身体中央的	[医] 近接的, 邻近的
 proximally	8		[医]adv.最近地
 proximate	7	'prɒksimeit	a. 最近的, 将临的, 近似的	[医] 近接的, 邻近的
@@ -16168,7 +16168,7 @@ prozona	10	prәu'zәunә	(直翅目)(前胸)沟前区
 prozone	10	'prәuzәun	前带, 前区
 prozymogen	10	prәu'zaimәdʒәn	前酶原, 原酶原
 prp	8		abbr. pulse recurrence period 脉冲重复周期; pulse repetition period 脉冲
-prs	8		abbr. （英国）皇家学会会长（President of the Royal Society）
+prs	5		abbr. （英国）皇家学会会长（President of the Royal Society）
 pru	9		n. (Pru)人名；(缅)布鲁	abbr. 外围阻力单位（Peripheral Resistance Unit）
 prude	8	pru:d	n. 拘守礼仪的人, 故作正经的人
 prudence	6	'pru:dns	n. 审慎, 慎重, 精明, 节俭
@@ -16179,7 +16179,7 @@ prudentially	10	pru:'denʃəlɪ	细心地
 prudently	7		adv. 谨慎地；慎重地
 pruderies	10	ˈpru:dəri:z	n. 拘谨, （尤指对性问题）大惊小怪( prudery的名词复数 )
 prudery	9	'pru:dәri	n. 拘守礼仪, 假正经行为
-prudes	10	pru:dz	n. <贬>极端或过分拘谨的人, （尤指对性问题）大惊小怪的人( prude的复数形式 )
+prudes	8	pru:dz	n. <贬>极端或过分拘谨的人, （尤指对性问题）大惊小怪的人( prude的复数形式 )
 prudhoe	8	'pru:dhәj	Bay 普拉德霍湾(靠美国阿拉斯加州北部,附近地区富石油和天然气)
 prudish	8	'pru:diʃ	a. 拘守礼仪的, 过分规矩的, 表面正经的
 prudishness	9		n. prudish的变形
@@ -16188,11 +16188,11 @@ pruine	10	pru:n	n. <古> = prune
 prunacetin	10	pru:'næsitin	李菌素
 prunasin	10	'pru:nәsin	李苷, 野黑樱苷
 prune	6	pru:n	n. 洋李, 李子干, 深紫红色, 傻瓜	vt. 修剪, 砍掉, 删除	vi. 删除, 删节
-pruned	9		未修剪的
+pruned	6		未修剪的
 prunella	8	pru(:)'nelә	n. 鹅口疮, 霉菌性口炎	[医] 盐硝, 硝酸钾饼
 prunelle	10	pru:'nel	n. (去皮去核)洋李脯; (法国绿色)黑刺李酒
 pruner	8		n. 修枝剪刀, 修剪树枝者
-prunes	10	pru:nz	n. 西梅脯, 西梅干( prune的名词复数 )	v. 修剪（树木等）( prune的第三人称单数 ); 精简某事物, 除去某事物多余的部分
+prunes	6	pru:nz	n. 西梅脯, 西梅干( prune的名词复数 )	v. 修剪（树木等）( prune的第三人称单数 ); 精简某事物, 除去某事物多余的部分
 pruning	6	'pru:niŋ	n. 修剪, 修枝, 剪枝	[计] 修剪
 prunitrin	10	'pru:nitrin	樱桃春
 prunolide	10	'prunәlaid	椰子醛, 十八醛
@@ -16217,7 +16217,7 @@ pry	5	prai	n. 杠杆, 窥探, 好奇者	vi. 打听, 窥探	vt. 撬动, 撬开, �
 pryan	10	pra'ɪən	白色软粘土
 pryce	9		普赖斯（人名）
 pryer	10	'praiә	n. 窥探者, 探问者
-prying	8	'praiiŋ	a. 窥探
+prying	5	'praiiŋ	a. 窥探
 pryler	10	'prailә	清除(轧钢机中棒材和板材上的)氧化皮的人
 prynne	10	prin	n. 普林（姓氏）
 pryor	9		n. (Pryor)人名；(英、西)普赖尔	一种熏干的烟草
@@ -16226,7 +16226,7 @@ prythee	10	'priði:	int. <古>请,求您(= prithee)
 przhevalskite	10	,pәʒә'vɑ:lz,kait	变水磷铅铀矿
 ]=])
 B("ps", [=[
-ps	5		[计] 实际顺序, 图象系统, 电源, 保护状态	[化] 磷脂酰丝氨酸
+ps	1		[计] 实际顺序, 图象系统, 电源, 保护状态	[化] 磷脂酰丝氨酸
 psa	9		[化] 酞磺醋胺; 酞磺胺醋酰	[医] 酞酰磺乙酰胺, 酞[酰]磺醋胺, 羟苯甲酰磺乙酰胺
 psaa	10	'sɑ:	abbr. post-stimulatory auditory adaptation 加速刺激的听觉适应
 psalliotin	10	'sæliәutin, sæli'әutin	野蘑菇素, 黑伞蕈素
@@ -16473,7 +16473,7 @@ pseudonym	6	'sju:dәnim	n. 假名, 笔名	[法] 笔名, 假名
 pseudonymity	10	.sju:dә'nimiti	n. 使用假名, 使用笔名
 pseudonymous	9	sju:'dɒnәmәs	a. 使用笔名的, 使用假名的
 pseudonymph	10	'(p)sju:dәnimf	先蛹
-pseudonyms	10	ˈsu:dnˌɪmz	n. 假名, 化名, （尤指）笔名( pseudonym的复数形式 )
+pseudonyms	6	ˈsu:dnˌɪmz	n. 假名, 化名, （尤指）笔名( pseudonym的复数形式 )
 pseudoparaphysis	10	,sju:dәupә'ræfisis	拟侧丝
 pseudopaxillae	10	,sju:dәu'pæksili:	伪柱体
 pseudopearlite	10	,(p)sju:dәu'pә:lait	伪珠光体
@@ -16611,26 +16611,26 @@ psychal	10	'psaikәl	a. 精神的,心理的
 psychanalysis	10	,psaikә'nælisis	n. 心理分析
 psyche	5	'psaiki	n. 灵魂, 精神, 普赛克(希腊神话中人类灵魂的化身)	[医] 精神, 心灵
 psyche out	5		吓破了胆,吓煳涂了;猜出,看破,察觉;发疯,装疯
-psyched	9	saɪkt	a. 激动的	v. 使某人精神紧张或丧失信心等( psych的过去式和过去分词 )
+psyched	7	saɪkt	a. 激动的	v. 使某人精神紧张或丧失信心等( psych的过去式和过去分词 )
 psychedelia	9	,saiki'di:liә	n. 幻觉剂
 psychedelic	7	.saikә'delik	a. 引起幻觉的, 荧光的	n. 迷幻剂
 psychedelicize	10	,psaiki'delisaiz	vt.使迷幻,使生幻觉
-psyches	10	saɪkiz	n. 灵魂, 心灵( psyche的复数形式 )
+psyches	7	saɪkiz	n. 灵魂, 心灵( psyche的复数形式 )	vt. 精神分析治疗, 使作好心理准备
 psychiater	10	psai'kaiәtә(r), psi-	n. 精神病医师, 研究精神病之学者
 psychiatria	10	saɪ'kɪætrɪə	精神病学
 psychiatric	4	saiki'ætrik; (?@) si-	a. 精神病学的, 医精神病的	[医] 精神病学的
 psychiatric hospital	4	ˌsaɪkɪˈætrɪk ˈhɔspitəl	精神病院
 psychiatrically	9		精神病学地, 精神病治疗地
 psychiatrist	4	sai'kaiәtrist	n. 精神病医生, 精神病学家	[医] 精神病学家
-psychiatrists	10	ˌsaɪ'kaɪətrɪsts	n. 精神病专家, 精神病医生( psychiatrist的复数形式 )
+psychiatrists	4	ˌsaɪ'kaɪətrɪsts	n. 精神病专家, 精神病医生( psychiatrist的复数形式 )
 psychiatry	5	sai'kaiәtri	n. 精神病学, 精神病治疗	[医] 精神病学
 psychic	5	'saikik	a. 灵魂的, 精神的, 心灵的	n. 巫师, 灵物, 心灵现象
 psychic energy	5	ˈsaɪkɪk ˈenədʒi	心理能量
 psychic trauma	5	ˈsaɪkɪk ˈtraʊmə	精神创伤
 psychical	8	'saikikәl	a. 精神的, 心理的, 灵魂的, 超自然现象的, 通灵的	n. 巫师, 女巫, 精神上的现象, 超自然的现象
 psychically	8	'saikikli	adv. 精神上
-psychics	10	'saikiks	n. 心理学, 心灵研究	[医] 心理学
-psyching	10	saikɪŋ	v. 使某人精神紧张或丧失信心等( psych的现在分词 )
+psychics	5	'saikiks	n. 心理学, 心灵研究	[医] 心理学
+psyching	7	saikɪŋ	v. 使某人精神紧张或丧失信心等( psych的现在分词 )
 psycho	7	'saikәu	n. 心理分析, 精神神经病患者	a. 精神变态的, 精神神经病的
 psycho-analyst	10	saɪkəʊ'ænəlɪst	n. 精神分析学家；心理分析学家
 psycho-drama	10	'saɪkəʊdrɑːmə	n. 心理剧（一种可使患者的感情得以发泄从而达到治疗效果的戏剧）
@@ -16643,7 +16643,7 @@ psychoanalyse	10	,psaikәj'ænәlaiz	vt. 用精神分析法治疗
 psychoanalyses	10	,psaikəuə'nælisi:z	v. 用精神分析法治疗（某人）, 给（某人）作精神分析( psychoanalyse的第三人称单数 )
 psychoanalysis	5	.saikәuә'nælәsis	n. 心理分析	[医] 精神分析
 psychoanalyst	7	.saikәu'ænәlist	n. 心理分析学家	[医] 精神分析家
-psychoanalysts	10	saɪkə'ʊænəlɪsts	n. 精神分析学家( psychoanalyst的复数形式 )
+psychoanalysts	7	saɪkə'ʊænəlɪsts	n. 精神分析学家( psychoanalyst的复数形式 )
 psychoanalytic	6	'psaikәj,ænә'litik	a. 精神分析的	[医] 精神分析的
 psychoanalytical	8		a. 精神分析的
 psychoanalyze	8	.saikәu'ænәlaiz	vt. 用心理分析治疗
@@ -16658,7 +16658,7 @@ psychodelic	10	,saikәu'delik	a. 起幻觉的, 迷幻的	n. 迷幻剂
 psychodiagnosis	10	,saikәu,daiә^'nәusis	精神诊断, 心理诊断
 psychodrama	8	'saikәu.drɑ:mә	n. 心理剧	[医] 精神表演疗法
 psychodynamic	8	,saikәudai'næmik	a. 心理动力的	[医] 精神动力学的
-psychodynamics	9	.saikәudai'næmiks	n. 精神动力学	[医] 精神动力学, 心理动力学
+psychodynamics	8	.saikәudai'næmiks	n. 精神动力学	[医] 精神动力学, 心理动力学
 psychoeducational	8	'psaikәj,edju:'keiʃәnәl	a. ( 在评价学习能力等方面采用智力测验等)心理学方法教育的
 psychoelectrical	10	,saikәu,i'lektrikәl	心理电的
 psychoenergetic	10	'psaikәj,enә'dʒetik	a. 精神能量的,利用心力的
@@ -16667,7 +16667,7 @@ psychogenesis	10	.saikәu'dʒenәsis	n. 心理发生	[医] 精神发生
 psychogenetic	10	,psaikəudʒə-'netik	a. psychogenesis的变形
 psychogenic	9	,psaikәj'dʒenik	[医] 精神性的, 心理性的
 psychogeriatric	8	'psaikәj,dʒeri'ætrik	a. 老年精神病学的,老年精神病的
-psychogeriatrics	10	'psaikәj,dʒeri'ætriks	[复] n.[用作单] [医]老年精神病学
+psychogeriatrics	8	'psaikәj,dʒeri'ætriks	[复] n.[用作单] [医]老年精神病学
 psychogony	10	psai'kɔ^әni	n. 精神的起源与发育,心理的起源与发育
 psychograph	10	'saikәgrɑ:f	n. 心理描绘图	[医] 心理记录表, 心理记录
 psychography	10	'saɪkəʊɡrəfɪ	心理描述法
@@ -16686,11 +16686,11 @@ psychological feature	3	ˌsaikəˈlɔdʒikəl ˈfi:tʃə	心理特征
 psychological moment	3	ˌsaikəˈlɔdʒikəl ˈməumənt	n. 心理最佳时刻, 最能达到预期效果的时机
 psychological warfare	4	ˌsaikəˈlɔdʒikəl ˈwɔ:fɛə	n. 心理战
 psychologically	5	,psaikә'lɔdʒikәli	adv. 心理上, 从心理学角度
-psychologies	10	saiˈkɔlədʒiz	n. 心理学( psychology的名词复数 ); 心理特点; 心理影响
+psychologies	3	saiˈkɔlədʒiz	n. 心理学( psychology的名词复数 ); 心理特点; 心理影响
 psychologise	10	psai'kɔlәdʒaiz	v. <主英>= psychologize
 psychologism	10	sai'kɒlәdʒizm	n. 唯心理论, 心理学术语, 心理学概念
 psychologist	3	sai'kɒlәdʒist	n. 心理学家	[医] 心理学家
-psychologists	10	saɪˈkɔlədʒɪsts	n. 心理学研究者, 心理学家( psychologist的复数形式 )
+psychologists	3	saɪˈkɔlədʒɪsts	n. 心理学研究者, 心理学家( psychologist的复数形式 )
 psychologize	10	sai'kɒlәdʒaiz	vi. 作心理学分析, 研究心理学	vt. 用心理学分析
 psychologue	10	'psaikәlɔ^; -lɔ:^	n. 心理学者
 psychology	3	sai'kɒlәdʒi	n. 心理学, 心理状态	[医] 心理学
@@ -16699,7 +16699,7 @@ psychometer	10	sai'kɔmitә	用脑时间测定计, 智力测验器
 psychometric	6	,psaikәj'metrik	a. 心理测量的,心理测量学的
 psychometrically	8		心理测量学地
 psychometrician	10	ˌsaikəuməˈtriʃən	n. 心理测量医生, 心理测量专家
-psychometrics	9	,saikә'metriks	n. 心理测验学	[医] 精神测定学
+psychometrics	6	,saikә'metriks	n. 心理测验学	[医] 精神测定学
 psychometry	10	sai'kɒmitri	n. 心理测量学, 触物占卜术	[医] 精神测定法, 用脑时间测定法, 智力测验
 psychomimetic	10	,saikәumi'metik	a. 拟精神病的, 重现精神病的
 psychomotor	10	.saikә'mәutә	a. 精神运动的	[医] 精神性运动的
@@ -16713,7 +16713,7 @@ psychopathic	7	.saikә'pæθik	a. 精神病的, 精神变态的	n. 精神变态�
 psychopathist	10	psai'kɔpәθist	n. 精神病研究者, 精神病医生
 psychopathological	9	saɪkəʊpæθə'lɒdʒɪkl	精神病理学的
 psychopathology	7	.saikәupә'θɒlәdʒi	n. 精神病理学	[医] 精神病理学, 病理心理学
-psychopaths	10	'saɪkəʊpæθs	n. 精神变态者, 精神病患者( psychopath的复数形式 )
+psychopaths	7	'saɪkəʊpæθs	n. 精神变态者, 精神病患者( psychopath的复数形式 )
 psychopathy	9	sai'kɒpәθi	n. 精神病, 精神变态, 精神疗法	[医] 精神变态, 变态人格, 病态人格
 psychopharmacological	9		心理药理学的	精神药理学的
 psychopharmacology	9	,saikәu,fɑ:mә'kɔlәdʒi	[医] 精神药理学
@@ -16729,7 +16729,7 @@ psychoprison	10	'psaikәj,prizәn	n. (在前苏联的) 重精神病院
 psychoquack	10	'saikәu,kwæk	n. 不合格的精神病医师(或心理学家)
 psychoreaction	10	,saikәri'ækʃәn	精神[心理]反应
 psychorheology	10	,saikәuri'ɔlәdʒi	心理流变学
-psychos	10	ˈsaɪkəʊz	n. <非正>精神病患者, 精神病人( psycho的复数形式 )
+psychos	7	ˈsaɪkəʊz	n. <非正>精神病患者, 精神病人( psycho的复数形式 )
 psychoses	10	saɪˈkəʊsɪsiz	n. 精神病( psychosis的复数形式 )
 psychosexual	8	,saikәu'sekʃuәl	[医] 精神性欲的
 psychosexuality	10	-'æliti	n. 精神性欲,意淫
@@ -16749,12 +16749,12 @@ psychotechnics	10	,psaikәj'tekniks	[复] n.[用作单] = psychotechnology
 psychotechnology	10	'saikәutek'nɔlәdʒi	n. 心理技术学
 psychotherapeutic	8	'psaikəu,θerə'pju:tik	精神疗法药
 psychotherapist	6	.saikәu'θerәpist	n. 精神治疗医生
-psychotherapists	10	ˈsaikəuˈθerəpists	n. 采用精神治疗法的医生( psychotherapist的复数形式 )
+psychotherapists	6	ˈsaikəuˈθerəpists	n. 采用精神治疗法的医生( psychotherapist的复数形式 )
 psychotherapy	6	.saikәu'θerәpi	n. 精神疗法, 心理疗法	[医] 精神疗法, 心理疗法
 psychotic	6	sai'kɒtik	a. 精神病的	n. 精神病患者
 psychotically	9		adv. psychotic的变形
 psychoticism	10	saɪ'kɒtɪsɪzəm	精神质
-psychotics	10	saɪˈkɔtɪks	n. 精神病的, 患精神病的( psychotic的复数形式 )
+psychotics	6	saɪˈkɔtɪks	n. 精神病的, 患精神病的( psychotic的复数形式 )
 psychotogen	10	sai'kɔtәdʒәn	n. 致精神病药物, 致精神错乱药物
 psychotomimetic	10	sai,kɔtәumi'metik	a. 拟精神病的, 重现精神病的
 psychotoxic	10	,saikәu'tɔksik	a. (药等)对心理(或个性)有害的, 能引起精神病的
@@ -16768,7 +16768,7 @@ psychrophilic	10	.saikrәu'filik	a. 好寒性的	[医] 嗜冷的
 psychrophobia	10	,saikrәu'fәubiә	[生理]冷觉过敏
 psychrophyte	10	'saikrәu,fait	高山寒土植物
 psychrotolerant	10	saikrәu'tɔlәrәnt	a. 耐寒的
-psychs	10	saiks	v. 使某人精神紧张或丧失信心等( psych的第三人称单数 )
+psychs	7	saiks	v. 使某人精神紧张或丧失信心等( psych的第三人称单数 )
 psycograph	10	'saikәu^rɑ:f, -,^ræf	性格特点描记图
 psycosin	10	'saikәsin	鞘氨醇半乳糖苷
 psyctic	10	'saiktik	冷却的, 降温的
@@ -16802,7 +16802,7 @@ pterocarpine	10	,terә'kɑ:pi:n	紫檀素
 pterocarpous	10	,terә'kɑ:pәs	具翅果的
 pterocaulous	10	,terә'kɔ:lәs	具翅茎的
 pterodactyl	8	.terәu'dæktil	n. 翼手龙
-pterodactyls	10	,terə'dæktɪl	n. [古生] 翼手龙
+pterodactyls	8	,terə'dæktɪl	n. [古生] 翼手龙
 pterogostia	10	,terә'^әustiә	翅脉
 pterographer	10	pte'rɔ^rәfә	羽毛描绘家
 pteroid	10	'teәrɔid	翅状的
@@ -16877,7 +16877,7 @@ pubertal	8		[医] 青春期的
 puberty	6	'pju:bәti	n. 青春期, 春情发动期	[医] 青春期(12-17岁)
 puberulin	10	pju:'berjulin	软毛青霉素
 puberulose	10	,pju:'berulәus	被微柔毛的
-pubes	10	'pju:bi:z	n. 阴毛, 阴部, 软毛	[医] 阴毛, 耻骨, 阴阜
+pubes	9	'pju:bi:z	n. 阴毛, 阴部, 软毛	[医] 阴毛, 耻骨, 阴阜
 pubescence	9	pju:'besns	n. 到达青春期, 软毛	[医] 青春期, 有毛
 pubescent	8	pju:'besnt	a. 青春期的, 有软毛的	[医] 青春期的, 有毛的
 pubescine	10	'pju:bisin	短毛(长春花)碱
@@ -16894,7 +16894,7 @@ public company	1	ˈpʌblik ˈkʌmpəni	n. （有股票公开上市的）上市�
 public convenience	4	ˈpʌblik kənˈvi:njəns	n. 公共厕所
 public exposure	3		公众暴露
 public figure	1	ˈpʌblik ˈfiɡə	n. 社会名人; 人士
-public housing	2	ˈpʌblik ˈhauziŋ	政府为低收入者所建的住房
+public housing	1	ˈpʌblik ˈhauziŋ	政府为低收入者所建的住房
 public image	1		在公众心目中的形象
 public knowledge	1	ˈpʌblik ˈnɔlidʒ	周知
 public lavatory	5	ˈpʌblik ˈlævətəri	n. 公共厕所
@@ -16905,7 +16905,7 @@ public opinion survey	2		民意调查,民意测验
 public press	1	ˈpʌblik pres	报章杂志，新闻出版界
 public prosecutor	3	ˈpʌblik ˈprɔsɪˌkju:tə	n. 公诉人, 检查官
 public relation	1	ˈpʌblik riˈleiʃən	公共关系
-public relations	8		公共关系	[经] 公共关系
+public relations	1		公共关系	[经] 公共关系
 public school	1	ˈpʌblik sku:l	n. 公立中小学
 public sector	1	ˈpʌblik ˈsektə	公共部门, 公共成分
 public service	1		[计] 公用事业, 公职	[经] 公用事业, 公益服务
@@ -16917,34 +16917,34 @@ public transit	4	ˈpʌblik ˈtrænsit	公共交通，公共运输
 public transport	2	ˈpʌblik trænsˈpɔ:t	n. 公共交通, 公共交通工具, 公交车辆
 public transportation	3		公共交通, 公共运输；公共交通工具
 public voice	1		公众的声音,舆论
-public works	2		[计] 公共建筑, 市政工程	[经] 公共建筑, 市政工程, 公共工程
+public works	1		[计] 公共建筑, 市政工程	[经] 公共建筑, 市政工程, 公共工程
 public-spirited	10	'pʌblik'spiritid	a. 有公益精神的
 publican	6	'pʌblikәn	n. 小酒馆老板, 酒店老板, 客栈老板, 征收员
-publicans	10	ˈpʌblikənz	n. 收税员, 酒馆老板( publican的复数形式 )
+publicans	6	ˈpʌblikənz	n. 收税员, 酒馆老板( publican的复数形式 )
 publication	2	.pʌbli'keiʃәn	n. 出版物, 出版, 公布	[经] 发布
 publicise	5	'pʌblisaiz	vt. 公布, 为...做广告, 宣传
-publicised	7	'pʌblɪsaɪz	vt. 宣传, 宣扬；公布, 颂
+publicised	5	'pʌblɪsaɪz	vt. 宣传, 宣扬；公布, 颂
 publicist	6	'pʌblisist	n. 国际法学家, 政治评论家, 政治作家, 广告员	[法] 国际法学家, 公法学家, 政治学
-publicists	10	ˈpʌblɪsɪsts	n. 宣传人员( publicist的复数形式 ); 宣传代理人; 政论家; 时事评论员
+publicists	6	ˈpʌblɪsɪsts	n. 宣传人员( publicist的复数形式 ); 宣传代理人; 政论家; 时事评论员
 publicity	3	pʌb'lisiti	n. 名声, 宣传, 公开场合	[经] 宣传, 广告
 publicity man	3		广告员,宣传员
 publicize	5	'pʌblisaiz	vt. 宣传
-publicized	6		v. 公布；广告；宣传（publicize的过去分词）
-publicizes	10	ˈpʌblɪˌsaɪziz	v. 宣传（某事物）（尤指用广告）( publicize的第三人称单数 )
-publicizing	10	ˈpʌblɪˌsaɪzɪŋ	v. 宣传（某事物）（尤指用广告）( publicize的现在分词 )
+publicized	5		v. 公布；广告；宣传（publicize的过去分词）
+publicizes	5	ˈpʌblɪˌsaɪziz	v. 宣传（某事物）（尤指用广告）( publicize的第三人称单数 )
+publicizing	5	ˈpʌblɪˌsaɪzɪŋ	v. 宣传（某事物）（尤指用广告）( publicize的现在分词 )
 publicly	3	'pʌblikli	adv. 公然地, 以公众名义
 publicly-owned	10	'pʌblɪkli:'əʊnd	公有
 publicness	9		[法] 公开性
 publish	1	'pʌbliʃ	vt. 出版, 发行, 公开, 发表, 宣传, 公布	vi. 出版, 发行
 publishable	9	'pʌbliʃәbl	a. 可发表的, 适于出版的
-published	4		a. 已发布的
-published material	4		出版物
+published	1		a. 已发布的
+published material	1		出版物
 publisher	3	'pʌbliʃә	n. 出版者, 发行人	[法] 发行人, 出版者, 报刊发行者
-publishes	10	ˈpʌbliʃiz	v. 出版( publish的第三人称单数 ); （在互联网上）发表; 公布; 在报刊)发表
-publishing	3	'pʌbliʃiŋ	n. 出版, 刊印, 发行
-publishing company	3	ˈpʌblɪʃɪŋ ˈkʌmpəni	出版社
-publishing firm	3	ˈpʌblɪʃɪŋ fə:m	出版社
-publishing house	3	ˈpʌblɪʃɪŋ haus	n. 出版社; 出版公司
+publishes	1	ˈpʌbliʃiz	v. 出版( publish的第三人称单数 ); （在互联网上）发表; 公布; 在报刊)发表
+publishing	1	'pʌbliʃiŋ	n. 出版, 刊印, 发行
+publishing company	1	ˈpʌblɪʃɪŋ ˈkʌmpəni	出版社
+publishing firm	1	ˈpʌblɪʃɪŋ fə:m	出版社
+publishing house	1	ˈpʌblɪʃɪŋ haus	n. 出版社; 出版公司
 publishment	10	'pʌbliʃmәnt	[罕]=publication
 pubsy	10	'pʌbzi	a. <主英口>酒馆的, 使人联想到酒馆的
 puccini	9	pu:'tʃi:ni:	n. 普契尼（意大利歌剧作曲家）
@@ -16955,9 +16955,9 @@ pucherite	10	'pu:kә,rait	钒铋矿
 puck	6	pʌk	n. 好恶作剧的小妖精, 淘气小孩, 冰球
 pucka	10	'pʌkә	a. <印英>份量充足的, 真正的,第一流的
 pucker	7	'pʌkә	vt. 使起皱	vi. 折成褶	n. 皱纹
-puckered	8	ˈpʌkəd	v. （使某物）起褶子或皱纹( pucker的过去式和过去分词 )
-puckering	9	'pʌkərɪŋ	v. （使某物）起褶子或皱纹( pucker的现在分词 ); 小褶纹; 小褶皱
-puckers	10	'pʌkəz	v. （使某物）起褶子或皱纹( pucker的第三人称单数 )
+puckered	7	ˈpʌkəd	v. （使某物）起褶子或皱纹( pucker的过去式和过去分词 )
+puckering	7	'pʌkərɪŋ	v. （使某物）起褶子或皱纹( pucker的现在分词 ); 小褶纹; 小褶皱
+puckers	7	'pʌkəz	v. （使某物）起褶子或皱纹( pucker的第三人称单数 )
 puckerstopple	10	pʌkә'stɔpl	[美]使着慌[为难]
 puckery	9	'pʌkәri	a. 易皱的, 弄皱的, 缩拢的, 起褶的
 puckish	8	'pʌkiʃ	a. 顽皮的, 恶作剧的
@@ -16974,14 +16974,14 @@ pudding house	4		胃, 肚子
 pudding stone	4	ˈpudiŋ stəun	n. 布丁岩, 圆砾岩
 puddinghead	10	ˊpudiŋhed	n. 笨头;呆脑
 puddingheaded	10	'pjdiŋ,hedid	a. 愚蠢的, 愚钝的
-puddings	10	ˈpudiŋz	n. （一道）甜食( pudding的复数形式 ); 甜点心; 布丁（通常用面粉经烘烤或蒸煮做成的美味甜食品）; 肥胖而迟钝的人
+puddings	4	ˈpudiŋz	n. （一道）甜食( pudding的复数形式 ); 甜点心; 布丁（通常用面粉经烘烤或蒸煮做成的美味甜食品）; 肥胖而迟钝的人
 puddingy	10	'pudiŋi	a. 像布丁的, 愚笨的
 puddle	5	'pʌdl	n. 小池, 水坑, 胶土	vt. 搅浊, 搅炼	vi. 在泥污中打滚, (把黏土等)捣制成胶土
 puddle-jumper	10	'pʌdldʒ'ʌmpər	n. <口>小型飞机; <俚>破旧的汽车; 小火车; （推进器在船外的）小汽艇
-puddled	9	'pʌd(ə)l	n. 水坑, 泥潭；胶土（由粘土与水和成, 不透水）	vt. 使泥泞, 搅浑；把…捣制成胶土；搅炼；用胶土填塞	vi. 搅泥浆；在水坑中嬉戏
+puddled	5	'pʌd(ə)l	n. 水坑, 泥潭；胶土（由粘土与水和成, 不透水）	vt. 使泥泞, 搅浑；把…捣制成胶土；搅炼；用胶土填塞	vi. 搅泥浆；在水坑中嬉戏
 puddler	10	'pʌdlә	n. 捣泥者, 搅拌器, 搅炼工人
-puddles	10	ˈpʌdlz	n. 水坑, （尤指道路上的）雨水坑( puddle的名词复数 )
-puddling	10	'pʌdliŋ	n. 搅炼, 捣制胶土	[机] 精炼, 搅炼
+puddles	5	ˈpʌdlz	n. 水坑, （尤指道路上的）雨水坑( puddle的名词复数 )
+puddling	5	'pʌdliŋ	n. 搅炼, 捣制胶土	[机] 精炼, 搅炼
 puddly	10	'pʌdli	a. 多水坑的, 像水坑的
 puddock	10	'pʌdək	n. [方言]蟾蜍, 蛙
 pudency	10	'pju:dnsi	n. 谦逊, 羞怯, 害羞
@@ -16990,7 +16990,7 @@ pudge	9	pʌdʒ	n. 矮胖的人, 短而粗的东西
 pudgy	7	'pʌdʒi	a. 矮胖的
 pudibund	10	'pju:dibʌnd	a. 惭愧的,谦逊的,过分拘谨的
 pudicity	10	pju:'disiti	n. 羞怯, 贞节
-puds	10	pʌdz	n. 手, 前脚( pud的复数形式 )
+puds	9	pʌdz	n. 手, 前脚( pud的复数形式 )	n. (小孩的)手, 前脚
 pudsey	9		帕齐（人名）	帕德西（地名）
 pudsy	10	'pʌdzi	a. 丰满的
 pueblo	6	pu'eblәu	n. 普韦布洛印第安人, 印第安人村庄
@@ -17006,17 +17006,17 @@ pufahlite	10	pu'fɑ:lait	锌硫锡铅矿
 puff	5	pʌf	n. 一阵喷烟, 肿块, 喘息	v. 喷出, 张开, 吹捧, (使)充气, 喘气, (使)骄傲, (使)膨胀
 puff-puff	10	'pʌfpʌf	n. 蒸汽机
 puffball	8	'pʌfbɒ:l	n. 马勃(菌)	[医] 马勃
-puffballs	10	ˈpʌfbɔ:lz	n. 马勃（菌）( puffball的复数形式 )
-puffed	7		a. 疏松的
+puffballs	8	ˈpʌfbɔ:lz	n. 马勃（菌）( puffball的复数形式 )
+puffed	5		a. 疏松的
 puffer	8	'pʌfә	n. 喷烟的人, 吹嘘的人, 小绞车工	[法] 吹捧者, 抬价人, 加价人
 pufferfish	10	'pʌfəfɪʃ	n. 河豚	[网络] 河豚鱼；鸡泡鱼；英文名
 puffery	9	'pʌfәri	n. 夸大广告, 吹捧
-puffier	10	ˈpʌfɪə	a. 膨胀的, 肿胀的( puffy的比较级 )
+puffier	6	ˈpʌfɪə	a. 膨胀的, 肿胀的( puffy的比较级 )	a. 胀大的, 肥胖的, 喘气的, 一阵阵吹的	[医] 虚肿的, 浮肿的
 puffin	8	'pʌfin	n. 角嘴海雀
 puffiness	8	'pʌfɪnəs	n. 膨胀, 肿胀; 虚胖; 虚肿
-puffing	7		[法] 言过其实的吹嘘
+puffing	5		[法] 言过其实的吹嘘
 puffingly	10	'pʌfiŋli	adv. 气喘吁吁地
-puffins	10	ˈpʌfinz	n. 角嘴海雀( puffin的复数形式 )
+puffins	8	ˈpʌfinz	n. 角嘴海雀( puffin的复数形式 )	n. 角嘴海雀
 puffy	6	'pʌfi	a. 胀大的, 肥胖的, 喘气的, 一阵阵吹的	[医] 虚肿的, 浮肿的
 puflerite	10	'pʌflә,rait	钙辉沸石
 pug	7	pʌg	n. 哈巴狗, 泥料, 拳击运动员, (兽)脚印	vt. 捣, 跟踪追寻
@@ -17039,7 +17039,7 @@ pugnaciously	9		好斗地	爱争吵地
 pugnaciousness	10	pʌɡ'neiʃəs	n. pugnacious（好斗的, 好战的, 爱吵架的）的变形
 pugnacity	9	pʌg'næsiti	n. 好斗
 pugree	10	'pʌ^ri:	n. 印度人用的轻薄头巾,(帽后护颈的)遮阳布
-pugs	10	pʌɡz	n. 哈巴狗( pug的复数形式 ); 泥料; 拳师; （兽）脚印
+pugs	7	pʌɡz	n. 哈巴狗( pug的复数形式 ); 泥料; 拳师; （兽）脚印
 pugwash	8	'pʌ^wɔʃ	conferences [复]帕格沃什会议("科学和世界事务会议"的别称)
 puisne	10	'pju:ni	a. 下级的, 其后的	n. 陪席推事
 puissance	9	'pju:isns	n. 力, 势, 权力
@@ -17047,10 +17047,10 @@ puissant	9	'pju:isnt	a. 强有力的, 强盛的, 有权力的
 puja	9	'pu:dʒɑ:	<梵> n.(印度教的)礼拜
 puka	10	'pu:kә	n. 普克珠贝(夏威夷海滩上常见的白色有孔小贝壳,可用以串成项链或手镯)
 puke	7	pju:k	n. 呕吐, 呕吐物, 吐剂	v. 呕吐
-puked	10	pju:kt	v. 呕吐( puke的过去式和过去分词 )
+puked	7	pju:kt	v. 呕吐( puke的过去式和过去分词 )	n. 呕吐, 呕吐物, 吐剂	v. 呕吐
 pukeko	10	pu:'kekәj	n. <澳新>[鸟]紫水鸡
 puker	10	pjuːk	vt.,vi. [口语]=vomit	n. =vomit；[俚语]令人恶心的东西
-pukes	10	pju:ks	n. 呕吐, 呕吐物, 吐剂( puke的名词复数 )	v. 呕吐( puke的第三人称单数 )
+pukes	7	pju:ks	n. 呕吐, 呕吐物, 吐剂( puke的名词复数 )	v. 呕吐( puke的第三人称单数 )
 pukka	9	'pʌkә	a. 份量充足的, 纯良的
 pukkah	10	'pʌkә	a. 份量充足的, 纯良的
 puku	10	'pu:ku:	n. [动物]非洲赤羚 ; 胃
@@ -17121,27 +17121,27 @@ pull-toy	10	'pul,tɔi	n. 有轮子的玩具
 pullate	10	'puleit	裹黑的
 pullback	7	'pulbæk	n. 拉回, 障碍, 阻扰
 pulldown	10	'puldaun	a. 可拆下的
-pulled	7		a. 牵引的；扯下来的
+pulled	1		a. 牵引的；扯下来的
 pullen	9		[人名] [英格兰人姓氏] 普伦职业名称, 养马人或绰号, 活泼的人来源于古法语, 含义是“小公马”(colt)
 puller	8	'pulә	n. 拉的人, 拔具, 拉出器	[化] 拔出器; 拔具; 拆卸器
 pullery	10	'pʊlərɪ	n. 皮带盘
 pullet	9	'pulit	n. 小母鸡
-pullets	10	'pʊlɪt	n. 小母鸡
+pullets	9	'pʊlɪt	n. 小母鸡
 pulley	6	'puli	n. 滑车, 滑轮	[医] 滑车
-pulleys	10	ˈpʊliz	n. 滑轮（组）, 滑车( pulley的名词复数 ); 皮带轮
+pulleys	6	ˈpʊliz	n. 滑轮（组）, 滑车( pulley的名词复数 ); 皮带轮
 pullicat	10	'pʌlikәt, -kæt	n. 大手帕
 pullicate	10	'pʌlikeit	n. (印度的)染色头巾
 pullin	9		n. (Pullin)人名；(英、葡)普林	vi. 牵引；吸入
-pulling	8	'puliŋ	[计] 拉单晶的
+pulling	1	'puliŋ	[计] 拉单晶的
 pullman	9	'pulmәn	n. 普尔曼式卧车
 pullout	6	'pulaut	n. 拔, 拉, 撤退
 pullover	6	'pul.әuvә	n. 套衫	a. 套穿的
-pullovers	10	ˈpʊlˌəʊvəz	n. 套衫( pullover的复数形式 )
-pulls	10	pulz	v. 拉( pull的第三人称单数 ); 扯; 拉过来; 划（船）
+pullovers	6	ˈpʊlˌəʊvəz	n. 套衫( pullover的复数形式 )	n. 套衫	a. 套穿的
+pulls	1	pulz	v. 拉( pull的第三人称单数 ); 扯; 拉过来; 划（船）
 pullulate	8	'pʌljuleit	vi. 发芽, 抽芽, 充满, 产生, 发展, 成长	[医] 出芽, 生芽, 发芽
-pullulated	10	ˈpʌljəˌleɪtid	v. （种子）发芽( pullulate的过去式和过去分词 ); 充满; 富于; 聚集
-pullulates	10	ˈpʌljəˌleɪts	v. （种子）发芽( pullulate的第三人称单数 ); 充满; 富于; 聚集
-pullulating	10	ˈpʌljəˌleɪtɪŋ	v. （种子）发芽( pullulate的现在分词 ); 充满; 富于; 聚集
+pullulated	8	ˈpʌljəˌleɪtid	v. （种子）发芽( pullulate的过去式和过去分词 ); 充满; 富于; 聚集
+pullulates	8	ˈpʌljəˌleɪts	v. （种子）发芽( pullulate的第三人称单数 ); 充满; 富于; 聚集
+pullulating	8	ˈpʌljəˌleɪtɪŋ	v. （种子）发芽( pullulate的现在分词 ); 充满; 富于; 聚集
 pullulation	10	.pʌlju'leiʃәn	n. 发芽, 抽芽, 充满, 产生, 发展, 成长	[医] 出芽, 生芽, 发芽
 pullus	10	'pʌlәs	n. 幼鸟,雏鸟
 pully	10	'pjli	a. 具吸引力的
@@ -17159,7 +17159,7 @@ pulmonologist	9	pʌl'mənɒlədʒɪst	n. 胸腔科医师
 pulmotor	10	'pʌlmәutә	n. 人工呼吸器	[医] 自动供氧人工呼吸器
 pulp	5	pʌlp	n. 果肉, 纸浆	vt. 使化成纸浆, 除去...果肉	vi. 变成纸浆
 pulpal	10	'pʌlpәl	牙髓的
-pulped	10	'pʌlpt	v. 水果的肉质部分( pulp的过去式和过去分词 ); 果肉; 纸浆; 低级书刊
+pulped	5	'pʌlpt	v. 水果的肉质部分( pulp的过去式和过去分词 ); 果肉; 纸浆; 低级书刊
 pulperia	10	,pjlpә'ri:ә	n. (拉丁美洲及美国西南部的)杂货店,酒店,客栈
 pulpify	10	'pʌlpifai	vt. 使化成纸浆	[医] 成髓, 髓化
 pulpiness	10	'pʌlpinis	n. 纸浆质, 果肉状
@@ -17168,9 +17168,9 @@ pulpited	10	'pʊlpɪt	n. 布道坛, 讲坛；[the Pulpit] 教士们;教士职务
 pulpiteer	10	.pulpi'tiә	n. 职业传道者, 讲道者
 pulpiter	10	'pʊlpɪtər	讲道者, 牧师
 pulpitry	10	'pʌlpitri	n. 布道,说教
-pulpits	10	'pʊlpɪts	n. （教堂中的）讲坛( pulpit的复数形式 ); 神职人员（的讲道）
+pulpits	5	'pʊlpɪts	n. （教堂中的）讲坛( pulpit的复数形式 ); 神职人员（的讲道）
 pulpotomy	10	pʌl'pɔtәmi	牙髓切断术
-pulps	10	pʌlps	v. 水果的肉质部分( pulp的第三人称单数 ); 果肉; 纸浆; 低级书刊
+pulps	5	pʌlps	v. 水果的肉质部分( pulp的第三人称单数 ); 果肉; 纸浆; 低级书刊
 pulpwood	8	'pʌlpwud	n. 纸浆用木材
 pulpy	8	'pʌlpi	a. 果肉状的, 纸浆状的, 泥状的	[医] 髓样的, 软的
 pulque	10	'pulki	n. 龙舌兰酒	[医] 龙舌兰汁酒
@@ -17180,25 +17180,25 @@ pulsant	10	'pʌlsnt	a. 脉动的, 搏动的
 pulsar	6	'pʌlsɑ:	n. 脉冲星
 pulsatance	8	'pʌlsətəns	n. 角频率；角速度
 pulsate	7	'pʌlseit	vi. 搏动, 悸动, 震动	[医] 搏动
-pulsated	10	ˈpʌlˌseɪtid	v. 有节奏地舒张及收缩( pulsate的过去式和过去分词 ); 跳动; 脉动; 受（激情）震动
-pulsates	10	ˈpʌlˌseɪts	v. 有节奏地舒张及收缩( pulsate的第三人称单数 ); 跳动; 脉动; 受（激情）震动
+pulsated	7	ˈpʌlˌseɪtid	v. 有节奏地舒张及收缩( pulsate的过去式和过去分词 ); 跳动; 脉动; 受（激情）震动
+pulsates	7	ˈpʌlˌseɪts	v. 有节奏地舒张及收缩( pulsate的第三人称单数 ); 跳动; 脉动; 受（激情）震动
 pulsatile	9	'pʌlsәtail	a. 脉动的, 悸动的, 跳动的	[医] 搏动的
-pulsating	8		a. 脉动的；搏动的；脉冲的
+pulsating	7		a. 脉动的；搏动的；脉冲的
 pulsation	8	pʌl'seiʃәn	n. 悸动, 震动	[化] 脉动
 pulsator	10	pʌl'seitә	n. 脉动器, 搅拌器	[医] 搏动式人工呼吸器
 pulsatory	10	'pʌlsәtәri	a. 能脉动的, 跳动的, 能跳动的
 pulscope	10	'pʌlskәup	脉冲示波器
 pulse	4	pʌls	n. 脉冲, 脉搏, 情绪, 意向, 拍子, 豆类	vi. 跳动, 脉跳	vt. 使跳动, 用脉冲调制	[计] 脉冲
 pulse timing circuit	4	pʌls ˈtaɪmɪŋ ˈsə:kit	脉冲定时电路
-pulsed	8	pʌlst	a. 脉冲的；跳动的；脉冲调制的
+pulsed	4	pʌlst	a. 脉冲的；跳动的；脉冲调制的
 pulsejet	10	'pʌlsdʒet	engine[空]脉冲式喷气发动机
 pulseless	10	'pʌlslis	a. 无脉动的, 无生气的	[医] 无脉的
 pulselessness	10	'pʌlsləsnəs	无脉
 pulsellum	10	'pʌlsilәm	后鞭毛
 pulser	10	'pʌlsә	n. 脉冲发生器, 脉冲装置	[计] 脉冲发生器
-pulses	10	pʌlsiz	n. 脉搏( pulse的名词复数 ); [无线电]（电磁波等）脉动; 活力; 有节奏的跳动（或拍打）
+pulses	4	pʌlsiz	n. 脉搏( pulse的名词复数 ); [无线电]（电磁波等）脉动; 活力; 有节奏的跳动（或拍打）
 pulsimeter	10	pʌl'simitә	n. 脉搏计	[医] 脉力计
-pulsing	8	'pʌlsiŋ	[计] 脉冲的
+pulsing	4	'pʌlsiŋ	[计] 脉冲的
 pulsion	10	'pʌlʃәn	n. 推进	[医] 推出, 压出
 pulsive	10	'pʌlsiv	a. 推进的
 pulsoclipper	10	'pʌlsә,klipә	脉动[真空传动]剪毛机
@@ -17212,14 +17212,14 @@ pulveraceous	10	pʌlvә'reiʃәs	(=pulverous)粉状的
 pulverant	10	'pʌlvәrәnt	(磨成)粉状的
 pulverator	10	'pʌlvәreitә	n. 粉碎器,粉碎机
 pulverise	9	'pʌlvәraiz	vt.vi. 使成粉末, 研磨, 把...压成粉末	vt. (非正式)粉碎, 彻底打败, 彻底摧毁	vi. 变成尘埃
-pulverised	9		粉碎（pulverise的过去式）
+pulverised	9		粉碎（pulverise的过去式）	vt.vi. 使成粉末, 研磨, 把...压成粉末	vt. (非正式)粉碎, 彻底打败, 彻底摧毁	vi. 变成尘埃
 pulverization	10	.pʌlvәrai'zeiʃәn	n. 弄成粉, 粉碎	[医] 粉碎, 研末
 pulverizator	10	'pʌlvәraizeitә	粉碎器, 喷镀器
 pulverize	7	'pʌlvәraiz	vt. 把...磨成粉	vi. 变成粉
-pulverized	8		a. 粉状的；成粉末的
+pulverized	7		a. 粉状的；成粉末的
 pulverizer	10	'pʌlvәraizә	n. 粉碎机, 粉碎者	[化] 粉磨机; 喷雾器; 磨煤机
-pulverizes	10	ˈpʌlvəˌraɪziz	v. 将…弄碎( pulverize的第三人称单数 ); 将…弄成粉末或尘埃; 摧毁; 粉碎
-pulverizing	10	'pʌlvəraɪzɪŋ	v. 将…弄碎( pulverize的现在分词 ); 将…弄成粉末或尘埃; 摧毁; 粉碎
+pulverizes	7	ˈpʌlvəˌraɪziz	v. 将…弄碎( pulverize的第三人称单数 ); 将…弄成粉末或尘埃; 摧毁; 粉碎
+pulverizing	7	'pʌlvəraɪzɪŋ	v. 将…弄碎( pulverize的现在分词 ); 将…弄成粉末或尘埃; 摧毁; 粉碎
 pulverous	10	'pʌlvәrәs	a. 粉末的, 粉状的, 满是粉的
 pulverulence	10	pʌl'verulәns	粉末状态, 灰尘
 pulverulent	10	pʌl'verjulәnt	a. 满是粉的, 粉状的	[医] 粉状的, 粉样的
@@ -17231,20 +17231,20 @@ pulvinated	10	'pʌlvɪneɪt	a. 垫状的；枕状的；【植物学】具叶枕�
 pulvinoid	10	'pʌlvinɔid	叶枕状的
 pulvinulus	10	pʌl'vinjulәs	小枕, 小垫
 puma	7	'pju:mә	n. 美洲狮, 美洲狮毛皮
-pumas	10	ˈpju:məz	n. 美洲狮( puma的复数形式 ); 彪马; 于1948年成立于德国荷索金劳勒(Herzogenaurach)的国际运动品牌
+pumas	7	ˈpju:məz	n. 美洲狮( puma的复数形式 ); 彪马; 于1948年成立于德国荷索金劳勒(Herzogenaurach)的国际运动品牌
 pumicate	10	'pju:mikeit	n. 浮石	v. 用浮石磨(光)
 pumice	8	'pʌmis	n. 轻石, 浮石	vt. 用浮石磨光
 pumiced	10	ˈpʌmɪst	v. 浮岩, 浮石, 轻石（轻而多孔, 可以去除皮肤污垢或使皮肤光滑
 pumiceous	10	pju:'miʃәs	a. 由浮石组成的, 像轻石的
-pumices	10	ˈpʌmɪsiz	v. 浮岩, 浮石, 轻石（轻而多孔, 可以去除皮肤污垢或使皮肤光滑
+pumices	8	ˈpʌmɪsiz	v. 浮岩, 浮石, 轻石（轻而多孔, 可以去除皮肤污垢或使皮肤光滑
 pumicing	10	'pʌmɪsɪŋ	v. 浮岩, 浮石, 轻石（轻而多孔, 可以去除皮肤污垢或使皮肤光滑, 其粉剂可作清洁剂或抛光剂）( pumice的现在分词 )
 pumilin	10	'pʌmilin	短小杆菌素
 pummel	6	'pʌml	vt. 击, 打, 揍
 pummeled	9	'pʌm(ə)l	vt. 击；打；用拳头连续揍	n. （马鞍的）前鞍桥；球壮末端；（刀把或剑柄的）圆头（等于pommel）
 pummeling	9	'pʌm(ə)l	vt. 击；打；用拳头连续揍	n. （马鞍的）前鞍桥；球壮末端；（刀把或剑柄的）圆头（等于pommel）
-pummelled	10	ˈpʌməld	v. （尤指用拳头）连续打( pummel的过去式和过去分词 )
-pummelling	10	ˈpʌməlɪŋ	v. （尤指用拳头）连续打( pummel的现在分词 )
-pummels	10	ˈpʌməlz	v. （尤指用拳头）连续打( pummel的第三人称单数 )
+pummelled	6	ˈpʌməld	v. （尤指用拳头）连续打( pummel的过去式和过去分词 )
+pummelling	6	ˈpʌməlɪŋ	v. （尤指用拳头）连续打( pummel的现在分词 )
+pummels	6	ˈpʌməlz	v. （尤指用拳头）连续打( pummel的第三人称单数 )
 pump	3	pʌmp	n. 抽水机, 打气筒, 泵, 抽吸	vt. 用唧筒抽水, 打气, 盘问, 倾注, 使疲惫	vi. 抽水, 上下(或往复)运动
 pump iron	3	pʌmp ˈaiən	（非正式）用哑铃锻炼
 pump out	3	pʌmp aut	抽空
@@ -17254,10 +17254,10 @@ pump-out	10	'pʌmp'aʊt	泵出，汲出
 pump-priming	10	ˈpʌmpˌpraɪmɪŋ	n. 刺激经济的政府投资
 pumpable	10	'pʌmpәbl	a. 可用泵抽吸(或抽送)的
 pumpage	10	'pʌmpeɪdʒ	泵的工作能力, 抽运量; 抽送; 泵排量
-pumped	8	pʌmpt	a. （肌肉由于过度运动）肿胀的；喘得上气不接下气的；腐心的
+pumped	3	pʌmpt	a. （肌肉由于过度运动）肿胀的；喘得上气不接下气的；腐心的
 pumper	8	'pʌmpә	n. 消防车, 使用唧筒者, 唧筒式抽水机
 pumpernickel	9	'pʌmpәnikl	n. 裸麦粉粗面包
-pumping	6	'pʌmpiŋ	n. 抽水, 泵送	[化] 抽运
+pumping	3	'pʌmpiŋ	n. 抽水, 泵送	[化] 抽运
 pumpion	10	'pʌmpaɪən	笋瓜
 pumpkin	4	'pʌmpkin	n. 南瓜
 pumpkin ash	4	ˈpʌmpkin æʃ	绒毛白蜡树
@@ -17286,13 +17286,13 @@ punchballs	10	'pʌntʃbɔ:l	n. 吊球；拳球
 punchboard	10	'pʌntʃbɒ:d	n. 击彩盘(赌博机)
 punchbowl	9		潘趣酒碗
 punchcard	8		穿孔卡（旧时把信息打成一排排的小孔, 用以将指令输入计算机等）
-punched	8		a. 穿孔, 无孔的
+punched	4		a. 穿孔, 无孔的
 puncheon	10	'pʌntʃәn	n. 短柱, 支柱, 半圆木块, 打印器, 大桶
 puncher	8	'pʌntʃә	n. 电报凿孔机, 冲床工, 钻床工, (非正式)报务员, 牧人	[计] 穿孔员
-punches	10	pʌntʃiz	n. 猛击( punch的名词复数 ); 拳打; 冲床; 力量vi.	v. 用拳猛击( punch的第三人称单数 ); 打孔
-punchier	10	ˈpʌntʃi:ə	a. 强力的, 因受拳击而脑部昏沉的( punchy的比较级 )
+punches	4	pʌntʃiz	n. 猛击( punch的名词复数 ); 拳打; 冲床; 力量vi.	v. 用拳猛击( punch的第三人称单数 ); 打孔
+punchier	8	ˈpʌntʃi:ə	a. 强力的, 因受拳击而脑部昏沉的( punchy的比较级 )
 punchinello	10	.pʌntʃi'nelәu	n. 丑角, 矮胖子
-punching	8		[计] 穿孔	[化] 冲孔
+punching	4		[计] 穿孔	[化] 冲孔
 punchless	10	'pʌntʃlis	a. punch的变形；(纸夹、文件夹、书皮等)不打孔的
 punchline	8		n. 结尾警语；妙语如珠
 punchy	8		a. 有力的, 生气勃勃的
@@ -17310,9 +17310,9 @@ punctual	7	'pәŋktʃuәl	a. 准时的, 守时的, 点状的, 中肯的	[经] �
 punctuality	7	.pʌŋktʃu'æliti	n. 严守时间, 正确
 punctually	9		adv. 守时地, 按期地, 准时地, 正确地, 精确地
 punctuate	5	'pʌŋktjueit	vt.vi. 给文章加标点, 加标点符号	vt. 强调, 加强, (常用被动)不时打断	n. 标点, 标点法, 标点符号
-punctuated	10	ˈpʌŋktʃu:ˌeɪtid	v. （在文字中）加标点符号, 加标点( punctuate的过去式和过去分词 ); 不时打断某事物
-punctuates	10	ˈpʌŋktʃu:ˌeɪts	v. （在文字中）加标点符号, 加标点( punctuate的第三人称单数 ); 不时打断某事物
-punctuating	10	ˈpʌŋktʃu:ˌeɪtɪŋ	v. （在文字中）加标点符号, 加标点( punctuate的现在分词 ); 不时打断某事物
+punctuated	5	ˈpʌŋktʃu:ˌeɪtid	v. （在文字中）加标点符号, 加标点( punctuate的过去式和过去分词 ); 不时打断某事物
+punctuates	5	ˈpʌŋktʃu:ˌeɪts	v. （在文字中）加标点符号, 加标点( punctuate的第三人称单数 ); 不时打断某事物
+punctuating	5	ˈpʌŋktʃu:ˌeɪtɪŋ	v. （在文字中）加标点符号, 加标点( punctuate的现在分词 ); 不时打断某事物
 punctuation	6	.pʌŋktʃu'eiʃәn	n. 标点, 标点符号	[计] 标点符号
 punctuative	10	'pʌŋktjjeitiv,-tʃj-	a. 标点的
 punctuator	10	'pʌŋktjjeitә(r),-tʃj-	n. 点标点者
@@ -17321,12 +17321,12 @@ punctulated	10	pʌŋktʃjʊ'leɪtɪd	a. （动植物等）有小点的, 有细�
 punctum	10	'pʌŋktәm	n. 斑点	[医] 点, 尖
 puncturable	10	'pʌŋktʃәrәbl	a. 可刺穿的, 可戳穿的
 puncture	6	'pʌŋktʃә	n. 刺痕, 穿刺	vt. 刺穿, 刺, 揭穿	vi. 被刺穿
-punctured	8		a. 具刻点的
-punctures	10	ˈpʌŋktʃəz	n. （尖物刺成的）小孔( puncture的名词复数 ); （尤指）轮胎穿孔; （尤指皮肤上被刺破的）扎孔; 刺伤	v. 在（某物）上穿孔( puncture的第三人称单数 ); 刺穿（某物）; 削弱（某人的傲气、信心等）; 泄某人的气
-puncturing	10	ˈpʌŋktʃərɪŋ	v. 在（某物）上穿孔( puncture的现在分词 ); 刺穿（某物）; 削弱（某人的傲气、信心等）; 泄某人的气
+punctured	6		a. 具刻点的
+punctures	6	ˈpʌŋktʃəz	n. （尖物刺成的）小孔( puncture的名词复数 ); （尤指）轮胎穿孔; （尤指皮肤上被刺破的）扎孔; 刺伤	v. 在（某物）上穿孔( puncture的第三人称单数 ); 刺穿（某物）; 削弱（某人的傲气、信心等）; 泄某人的气
+puncturing	6	ˈpʌŋktʃərɪŋ	v. 在（某物）上穿孔( puncture的现在分词 ); 刺穿（某物）; 削弱（某人的傲气、信心等）; 泄某人的气
 pundit	5	'pʌndit	n. 学者, 梵文学者, 博学的印度人, 权威
 punditry	8	'pʌnditri	n. 专家(或权威等)的学问(或方法、见解)
-pundits	10	ˈpʌndɪts	n. 某一学科的权威, 专家( pundit的复数形式 )
+pundits	5	ˈpʌndɪts	n. 某一学科的权威, 专家( pundit的复数形式 )
 pung	10	pʌŋ	n. 箱型雪橇
 punge	10	'pʌndʒi	n. 尖竹钉(尖部涂有毒药的狩猎或防御武器)
 pungency	8	'pʌndʒәnsi	n. 辛辣, 刺激, 苦痛
@@ -17336,7 +17336,7 @@ pungi	10	'pu:ŋ^i	n. 尖竹钉(尖部涂有毒药的狩猎或防御武器)
 pungle	10	'pʌŋ^l	v. 捐(钱),付(钱)(up)
 pungled	10	'pʌŋɡl	vt. 捐…；付…	vi. 捐钱；付钱
 punic	9	'pju:nik	a. 古迦太基人的, 没有信义的	n. 迦太基语
-punier	10	ˈpju:ni:ə	a. 小于一般尺寸的( puny的比较级 ); 微不足道的; 弱小的; 微弱的
+punier	6	ˈpju:ni:ə	a. 小于一般尺寸的( puny的比较级 ); 微不足道的; 弱小的; 微弱的
 punily	10	'pju:nili	adv. 微小的, 不足道的
 puniness	10	'pju:ninis	n. 微小, 弱小
 punish	3	'pʌniʃ	vt. 处罚, 惩罚, 严厉对待	vi. 惩罚
@@ -17344,12 +17344,12 @@ punish for	3		v. 惩罚,处罚
 punish spread	3		大吃大喝
 punish the bottle	3		干杯,一饮而尽
 punishable	7	'pʌniʃәbl	a. 该罚的, 可罚的	[法] 该罚的, 可受惩处的
-punished	8		未受处罚的
+punished	3		未受处罚的
 punisher	8	'pʌniʃә	n. 处罚者, 惩罚者	[法] 处罚者, 惩罚者
-punishes	10	ˈpʌniʃiz	v. 罚( punish的第三人称单数 ); 处罚; 粗暴地对待; 痛打
-punishing	6		a. 令人精疲力竭的, 消耗体力的
+punishes	3	ˈpʌniʃiz	v. 罚( punish的第三人称单数 ); 处罚; 粗暴地对待; 痛打
+punishing	3		a. 令人精疲力竭的, 消耗体力的
 punishment	3	'pʌniʃmәnt	n. 处罚, 刑罚, 惩罚	[法] 罚, 处罚, 刑罚
-punishments	10	'pʌnɪʃmənts	n. 惩罚( punishment的复数形式 ); 处罚; 刑罚; 粗暴对待
+punishments	3	'pʌnɪʃmənts	n. 惩罚( punishment的复数形式 ); 处罚; 刑罚; 粗暴对待
 punition	10	pju:'niʃәn	n. 惩罚, 处罚, 惩处
 punitive	5	'pju:nitiv	a. 刑罚的, 惩罚性的	[法] 刑罚的, 惩罚性的, 结予惩处的
 punitively	9	'pju:nətivli	adv. 惩罚地；刑罚的
@@ -17367,25 +17367,25 @@ punker	10	ˈpʌŋkə	n. 蓬克摇滚乐师
 punkers	10	'pʌŋkəs	n. 癇客(始于20世纪70年代末期，最先用来形容英国的下层阶级，后逐渐传到美国，具体指爱标新立异、喜爱摇滚音乐、具有叛逆性格的
 punkie	10	'pʌŋki	n. 蠓
 punkin	10	'pʌŋkin	n. <美口>=pumpkin
-punks	10	pʌŋks	n. 蓬克（一种摇滚乐, 自70年代末期起流行
+punks	5	pʌŋks	n. 蓬克（一种摇滚乐, 自70年代末期起流行
 punky	8	'pʌŋkɪ	a. 含火绒（或朽木）的; 松软的; 有弹性的; 闷烧的
-punned	10	pʌnd	v. 说双关语, 说俏皮话( pun的过去式和过去分词 )
+punned	6	pʌnd	v. 说双关语, 说俏皮话( pun的过去式和过去分词 )
 punnet	9	'pʌnit	n. 圆形浅底小篮
-punnets	10	ˈpʌnets	n. 薄木片制扁篮( punnet的复数形式 )
-punning	9	pʌnɪŋ	v. 说双关语, 说俏皮话( pun的现在分词 ); 夯实
+punnets	9	ˈpʌnets	n. 薄木片制扁篮( punnet的复数形式 )	n. 圆形浅底小篮
+punning	6	pʌnɪŋ	v. 说双关语, 说俏皮话( pun的现在分词 ); 夯实
 punningly	10	'pʌniŋli	adv. 一语双关地
 punny	10	'pʌni	a. 一语双关的
-puns	10	pʌnz	n. 双关语, 俏皮话( pun的名词复数 )	v. 说双关语, 说俏皮话( pun的第三人称单数 )
+puns	6	pʌnz	n. 双关语, 俏皮话( pun的名词复数 )	v. 说双关语, 说俏皮话( pun的第三人称单数 )
 punster	10	'pʌnstә	n. 喜欢说双关语的人, 爱说俏皮话的人
 punt	6	pʌnt	n. 方头平底船, 踢悬空球, 赌博者	v. 踢悬空球, 用篙撑船, 赌博
 punta	9		n. (Punta)人名；(西、芬)蓬塔
-punted	10	pʌntid	v. 用篙撑方头平底船( punt的过去式和过去分词 ); （在某些牌戏中）对庄家下赌注; 乘方头平底船沿河航行（尤指游览）;
+punted	6	pʌntid	v. 用篙撑方头平底船( punt的过去式和过去分词 ); （在某些牌戏中）对庄家下赌注; 乘方头平底船沿河航行（尤指游览）;
 punter	5	'pʌntә	n. 用篙撑船的人, 船夫, 赌博者
-punters	10	ˈpʌntəz	n. （赛马, 足球赛时）下赌注者( punter的复数形式 )
+punters	5	ˈpʌntəz	n. （赛马, 足球赛时）下赌注者( punter的复数形式 )
 puntil	10	'pʌntil	n. (=punty)顶底杆
-punting	9		n. 撑篙；踢空中球
+punting	6		n. 撑篙；踢空中球
 punto	10	'pʌntәu	n. 刺中
-punts	10	pʌnts	n. （用篙撑的）长而浅的方头平底船( punt的名词复数 )	v. 用篙撑方头平底船( punt的第三人称单数 ); （在某些牌戏中）对庄家下赌注; 乘方头平底船沿河航行（尤指游览）; 进行
+punts	6	pʌnts	n. （用篙撑的）长而浅的方头平底船( punt的名词复数 )	v. 用篙撑方头平底船( punt的第三人称单数 ); （在某些牌戏中）对庄家下赌注; 乘方头平底船沿河航行（尤指游览）; 进行
 punty	10	'pʌnti	n. 顶底杆
 puny	6	'pju:ni	a. 微小的, 弱小的, 微不足道的
 pup	5	pʌp	n. 小狗, 幼畜, 令人讨厌的年轻人	v. 生小狗
@@ -17394,7 +17394,7 @@ pupae	8	'pju:pi:	pl. 蛹
 pupal	9	'pju:pl	a. 蛹的	[医] 蛹的
 pupas	10	ˈpju:pəz	n. 蛹( pupa的名词复数 )
 pupate	9	'pju:peit	vi. 化蛹
-pupating	10	p'ju:pətɪŋ	v. 化蛹( pupate的现在分词 )
+pupating	9	p'ju:pətɪŋ	v. 化蛹( pupate的现在分词 )	vi. 化蛹
 pupfish	9	'pʌpfiʃ	n. [鱼]鳉, (美国西部产的)内华达鳉
 pupiform	10	'pju:pifɔ:m	a. 蛹状的
 pupil	1	'pju:pl	n. 学生, 门生, 未成年人, 瞳孔	[医] 瞳孔
@@ -17408,12 +17408,12 @@ pupillography	10	pju:pi'lɔ^rәfi	瞳孔测定术
 pupillometer	10	,pju:pi'lɔmitә(r)	n. (测量瞳孔大小的)瞳孔计
 pupillomotor	10	,pju:pilә'mәutә	瞳孔运动的
 pupilometer	10	,pju:pi'lɔmitә	[光]瞳孔计
-pupils	10	'pju:plz	n. 学生( pupil的复数形式 ); 瞳孔; 弟子; 门生
+pupils	1	'pju:plz	n. 学生( pupil的复数形式 ); 瞳孔; 弟子; 门生
 pupinization	10	,pju:pini'zeiʃәn	普频加感法, 加感, 加负荷
 pupiparid	10	'pju:pi,pærid	蛹生类(双翅目昆虫)
 pupiparous	10	pju:'pipәrәs	a. 蛹生的
 pupivoprous	10	pju:pi'vɔprәs	食蛹的
-pupped	10	pʌp	n. 小狗；幼畜	vt. 生（小狗等小动物）	vi. 生小狗
+pupped	5	pʌp	n. 小狗；幼畜	vt. 生（小狗等小动物）	vi. 生小狗
 puppet	5	'pʌpit	n. 傀儡, 木偶	[法] 木偶, 傀儡, 受他人操纵的人
 puppet play	5	ˈpʌpit plei	n. 傀儡戏，木偶戏
 puppet show	5		木偶剧
@@ -17421,14 +17421,14 @@ puppet state	5	ˈpʌpit steit	n. 傀儡国
 puppet-master	10	'pʌpətmɑːstə	n. 傀儡师
 puppeteer	7	.pʌpi'tiә	n. 操纵木偶的人
 puppeteering	10	pʌpɪ'tɪə	n. 操纵木偶的人；操纵傀儡	vt. 操纵
-puppeteers	10	pʌpiˈtiəz	n. 操纵木偶的人, 操纵傀儡( puppeteer的复数形式 )
+puppeteers	7	pʌpiˈtiəz	n. 操纵木偶的人, 操纵傀儡( puppeteer的复数形式 )
 puppetize	10	'pʌpitaiz	v. 使傀儡化,使成傀儡
 puppetmaster	10	'pʌpətmɑːstə	n. 傀儡师
 puppetoon	10	'pʌpitu:n	n. 木偶片
 puppetry	8	'pʌpitri	n. 木偶, 傀儡
-puppets	10	ˈpʌpits	n. 木偶( puppet的复数形式 ); 玩偶; 受他人操纵的人或集团; 傀儡
+puppets	5	ˈpʌpits	n. 木偶( puppet的复数形式 ); 玩偶; 受他人操纵的人或集团; 傀儡
 puppied	10	'pʌpi	n. [口语]庞皮士(自命不凡的雅皮士)
-pupping	10	pʌp	n. 小狗；幼畜	vt. 生（小狗等小动物）	vi. 生小狗
+pupping	5	pʌp	n. 小狗；幼畜	vt. 生（小狗等小动物）	vi. 生小狗
 puppy	4	'pʌpi	n. 小狗, 小动物, 自负的年轻人
 puppy dog	4	ˈpʌpi dɔɡ	小公狗
 puppy fat	4	ˈpʌpi fæt	n. 儿童和青少年时期暂时的肥胖
@@ -17440,7 +17440,7 @@ puppyhood	10	'pʌpihjd	n. 幼年时期
 puppying	10	'pʌpɪ	n. 小狗, 幼犬；(狐、海豹等)幼小动物
 puppyish	10	'pʌpiiʃ	a. 小狗似的, 自负的
 puppyism	10	'pʌpiizəm	n. 自负
-pups	10	pʌps	n. 小狗；幼兽（pup复数）
+pups	5	pʌps	n. 小狗；幼兽（pup复数）
 pur	7	pә:	vi. 发出喉音；咕噜咕噜叫
 purana	10	pu'rɑ:nә	[常用Purana ]印度史诗(指印度关于创世, 神, 万物进化等18篇史诗中任何一篇)
 purblind	8	'pә:blaind	a. 半盲的, 愚钝的	vt. 使成半瞎
@@ -17448,10 +17448,10 @@ purcell	7	'pә:sl	珀塞尔(①姓氏 ②Edward Mills, 1912-, 美国物理学家
 purchas	10	'pә:tʃәs	n. 珀切斯（姓氏）
 purchasable	10	'pә:tʃәsәbl	a. 可买的, 可收买的
 purchase	3	'pә:tʃәs	n. 购买, 购买品, 紧握, 绞辘	vt. 购买, 赢得, 努力取得, 用滑轮起(锚等)
-purchased	7		a. 已经购买的
+purchased	3		a. 已经购买的
 purchaseless	10	'p\\\\:tʃәslis	a. 无紧缠力的, 无立足点的
 purchaser	3	'pә:tʃәsә	n. 买方, 购买者	[经] 买主, 购买人
-purchasing	5		[计] 采购的
+purchasing	3		[计] 采购的
 purdah	9	'pә:dɑ:	n. 窗帘, 帷幕
 purdonium	10	'pә:dәuniәm	(=purdonian)[英]珀当型装煤箱
 purdy	9		n. (Purdy)人名；(英)珀迪
@@ -17475,38 +17475,38 @@ puredee	10	'pjuәdi:	adv. 彻底地,十足地
 puree	6	'pjjәrei	n. 菜泥, 果泥, 酱, 浓汤	vt. 把...制成浓汤/酱
 pureed	10	ˈpjuəreid	v. （将菜、水果等）煮成浓汤, 面包的一种( puree的过去式和过去分词 )
 pureeing	10	ˈpjuəreiŋ	v. （将菜、水果等）煮成浓汤, 面包的一种( puree的现在分词 )
-purees	10	ˈpjuəreiz	n. 菜泥, 浓汤( puree的名词复数 )	v. （将菜、水果等）煮成浓汤, 面包的一种( puree的第三人称单数 )
+purees	6	ˈpjuəreiz	n. 菜泥, 浓汤( puree的名词复数 )	v. （将菜、水果等）煮成浓汤, 面包的一种( puree的第三人称单数 )
 purely	3	'pjuәli	adv. 纯粹地, 清白地, 贞洁地
 pureness	10	'pjuәnis	n. 清洁, 纯净, 纯粹
-purest	8	ˈpjʊərɪst	a. 纯的( pure的最高级 ); 单纯的; 纯真的; 干净的
+purest	3	ˈpjʊərɪst	a. 纯的( pure的最高级 ); 单纯的; 纯真的; 干净的
 purfle	10	'pә:fl	n. 镶边, 花边	vt. 装花边于, 装饰
 purfled	10	'pɜːf(ə)l	vt. 装饰；加边饰于	n. 镶边；花边
 purfling	10	'pɝpl	n. 镶边; 环饰	v. 加边饰于; 装饰（purfle的ing形式）
 purgation	9	pә:'geiʃәn	n. 清洁, 净化, 洗罪, 通便	[医] 催泻
 purgative	9	'pә:gәtiv	a. 净化的, 通便的, 赎罪的	n. 泻剂
-purgatives	10	ˈpɜ:gətɪvz	n. 泻剂( purgative的复数形式 )
+purgatives	9	ˈpɜ:gətɪvz	n. 泻剂( purgative的复数形式 )	a. 净化的, 通便的, 赎罪的	n. 泻剂
 purgatol	10	'pә:^әtɔl	(=purgatin)催泻素
 purgatorial	9	.pә:gә'tɒ:riәl	a. 炼狱的, 涤罪的
 purgatory	7	'pә:gәtәri	n. 涤罪, 炼狱	a. 涤罪的
 purge	6	pә:dʒ	n. 净化, 清除, 泻药	v. (使)净化, 清除, (使)通便	[计] 服务器文件删除实用程序
-purged	9	pə:dʒd	v. 清除（政敌等）( purge的过去式和过去分词 ); 涤除（罪恶等）; 净化（心灵、风气等）; <律>消除（错事等）的不良
+purged	6	pə:dʒd	v. 清除（政敌等）( purge的过去式和过去分词 ); 涤除（罪恶等）; 净化（心灵、风气等）; <律>消除（错事等）的不良
 purgee	10	pә:'dʒi:	n. 被清除者
 purger	10	'pә:dʒә	n. 使清净的人, 清洗用品, 泻药
 purgery	10	'pә:dʒiri	分蜜车间
-purges	10	pə:dʒz	n. 清除异己( purge的名词复数 ); 整肃（行动）; 清洗; <医>泻药	v. 清除（政敌等）( purge的第三人称单数 ); 涤除（罪恶等）; 净化（心灵、风气等）; <律>消除（错事等）的不良影响
-purging	8	'pә:dʒiŋ	[医] 催泻的
+purges	6	pə:dʒz	n. 清除异己( purge的名词复数 ); 整肃（行动）; 清洗; <医>泻药	v. 清除（政敌等）( purge的第三人称单数 ); 涤除（罪恶等）; 净化（心灵、风气等）; <律>消除（错事等）的不良影响
+purging	6	'pә:dʒiŋ	[医] 催泻的
 puri	9	'pu:ri	n. [印尼]宫, 宫殿
 purificant	10	pjuә'rifikәnt	n. 洁净剂,净化剂
 purification	6	.pjurifi'keiʃәn	n. 纯化, 提纯, 涤罪	[化] 提纯
 purificator	10	'pjurifikeitә	n. 圣餐巾
 purificatory	10	'pjuәrifikәtәri	a. 净化的, 涤罪的, 精制的
-purified	8		a. 净化的；精制的
+purified	6		a. 净化的；精制的
 purifier	8	'pjuәrifaiә	n. 使洁净的人, 提纯者, 精炼器, 提纯器, 精炼者	[化] 净化器; 净化设备; 清洗器; 提纯器
-purifies	10	ˈpjuərifaiz	v. 使纯净, 使洁净( purify的第三人称单数 )
+purifies	6	ˈpjuərifaiz	v. 使纯净, 使洁净( purify的第三人称单数 )
 purifloc	10	'pjuәriflɔk	非离子型有机电解质助凝剂
 puriform	10	'pjuәrifɔ:m	a. 脓样的,似脓的
 purify	6	'pjuәrifai	vi. 变纯净	vt. 使纯净, 净化, 提纯, 精炼
-purifying	9	'pjuәrifaiiŋ	n. 净化；精制
+purifying	6	'pjuәrifaiiŋ	n. 净化；精制
 purim	10	'pjuərim; pu:'ri:m	n. 普林节（犹太教节日）
 purimethamine	10	pairi'meθә,mi:n	乙嘧啶, 息疟定, 达拉匹林
 purimidyl	10	pai'rimidil	(=pyrimidinyl)嘧啶基, 间二氮苯基
@@ -17519,7 +17519,7 @@ purism	9	'pjuәrizm	n. 语言纯正主义, 纯粹派
 purist	6	'pjuәrist	n. 纯粹主义者
 puristic	10	pjʊə'rɪstɪk	a. 修辞癖的, 用语简洁的
 puristical	10	pjʊə'rɪstɪkəl	a. 修辞癖的, 用语简洁的
-purists	10	ˈpjuərists	n. （在语法、用词等上）力求纯正者, 语言纯正癖者( purist的复数形式 )
+purists	6	ˈpjuərists	n. （在语法、用词等上）力求纯正者, 语言纯正癖者( purist的复数形式 )
 puritan	5	'pjuәritn	n. 清教徒	a. 清教徒的
 puritanic	10	,pjuәri'tænik	a. 清教徒的, 清教主义的, 宗教上极端拘谨的, 道德上极端拘谨的
 puritanical	7	,pjuәri'tænikәl	a. 清教徒的, 清教主义的, 宗教上极端拘谨的, 道德上极端拘谨的
@@ -17527,7 +17527,7 @@ puritanism	8	'pjuәritәnizm	n. 清教, 清教主义
 puritanize	10	'pjuәritәnaiz	v. (使)成清教徒
 puritanized	10	'pjuəritənaiz	vt. 使变成清教徒	vi. 成清教徒
 puritanizing	10	'pjuəritənaiz	vt. 使变成清教徒	vi. 成清教徒
-puritans	10	p'jʊərɪtənz	n. <史>清教徒( puritan的复数形式 ); （任何政党中的）纯粹主义者; 道德或宗教上极拘谨的人	v. <史>清教徒( puritan的第三人称单数 ); （任何政党中的）纯粹主义者; 道德或宗教上极拘谨的人
+puritans	5	p'jʊərɪtənz	n. <史>清教徒( puritan的复数形式 ); （任何政党中的）纯粹主义者; 道德或宗教上极拘谨的人	v. <史>清教徒( puritan的第三人称单数 ); （任何政党中的）纯粹主义者; 道德或宗教上极拘谨的人
 purithiamine	10	,piri'θaiәmin	吡啶(代噻唑)硫胺素, 抗硫胺素
 purity	5	'pjuәrәti	n. 纯净, 纯正, 纯粹	[化] 纯度
 purk	10	pә:k	(=percolate)[美俚]渗滤
@@ -17539,12 +17539,12 @@ purlieu	8	'pә:lju:	n. 森林边缘, 常去的地方, 范围, 界限	[法] 森�
 purlieus	10	ˈpɜ:lju:z	n. <正>边缘部分, 外围部分, 郊区
 purlin	9	'pә:lin	n. 檩
 purline	10	'pә:lin	n. 桁条, 檩
-purling	10	'pә:liŋ	下洗流, 洒水, 涓流, 流灌
+purling	9	'pә:liŋ	下洗流, 洒水, 涓流, 流灌
 purloin	8	pә:'lɒin	v. 偷窃, 盗取
 purloined	8	pəˈlɔɪnd	v. 偷窃( purloin的过去式和过去分词 )
-purloining	10	pəˈlɔɪnɪŋ	v. 偷窃( purloin的现在分词 )
-purloins	10	pəˈlɔɪnz	v. 偷窃( purloin的第三人称单数 )
-purls	10	pɜːl	n. 潺潺地声；漩涡；流苏	vt. 用反针编织；用金银丝绣	vi. 用反针编织；潺潺流水
+purloining	8	pəˈlɔɪnɪŋ	v. 偷窃( purloin的现在分词 )	v. 偷窃, 盗取
+purloins	8	pəˈlɔɪnz	v. 偷窃( purloin的第三人称单数 )	v. 偷窃, 盗取
+purls	9	pɜːl	n. 潺潺地声；漩涡；流苏	vt. 用反针编织；用金银丝绣	vi. 用反针编织；潺潺流水
 purnell	9		n. (Purnell)人名；(英)珀内尔
 puro	10	'pjraj	<西>n.雪茄烟
 purobitumen	10	,pairәubi'tu:mәn	焦(性)沥青
@@ -17591,16 +17591,16 @@ purple scale	3	ˈpə:pl skeil	桔紫蛎蚧
 purple-blue	10	ˈpə:pl blu:	n. 蓝紫色, 普鲁仕蓝
 purple-brown	10	ˈpə:pl braun	赯
 purpleheart	10	'pɜ:plhɑ:t	紫心木
-purples	10	'pә:plz	散黑穗病
+purples	3	'pә:plz	散黑穗病
 purpletop	10	'pә:pltɔp	黄三齿稃
 purpling	10	'pә:pliŋ	变紫(缺陷, 铬锡红陶瓷彩料变色)
 purplish	7	'pә:pliʃ	a. 略带紫色的
 purport	5	'pә:pɒ:t	n. 意义, 要旨, 目的	vt. 意味着, 声称, 打算
-purported	6	pә:'pɔ:tid. 'pә:p-. 'pә:pә-	a. 传说的
+purported	5	pә:'pɔ:tid. 'pә:p-. 'pә:pә-	a. 传说的
 purportedly	7	p\\\\:'pɔ:tidli,'p\\\\:p-,'p\\\\:pәt-	adv. 据称
-purporting	10	pəˈpɔ:tɪŋ	v. 声称是…, （装得）像是…的样子( purport的现在分词 )
+purporting	5	pəˈpɔ:tɪŋ	v. 声称是…, （装得）像是…的样子( purport的现在分词 )
 purportless	10	'p\\\\:pɔ:tlis,-pәt-	a. 无意义的,无目的的
-purports	10	pəˈpɔ:ts	v. 声称是…, （装得）像是…的样子( purport的第三人称单数 )
+purports	5	pəˈpɔ:ts	v. 声称是…, （装得）像是…的样子( purport的第三人称单数 )
 purpose	1	'pә:pәs	n. 目的, 意向, 决心, 用途, 效果, 论题	vt. 意欲, 企图, 计划
 purpose-built	7	'p\\\\:pәsbilt	a. 为特定目的而造的
 purpose-designed	10	'p\\\\:pәsdi,zaind	a. 为特定目的设计的
@@ -17630,25 +17630,25 @@ purpurogenone	10	,pә:pju'rɔdʒinәun	. 红紫精酮
 purpuromycin	10	,pә:pjurәu'maisin	绛红霉素
 purpuroxanthin	10	,pә:pjurәu'zænθin	红紫黄质
 purr	6	pә:	v. 呼噜呼噜叫, 发出喉音	n. 呼噜呼噜声
-purred	10	pɜ:d	v. （猫在高兴时）发咕噜声( purr的过去式和过去分词 ); （人）用轻快的轻声表示满意; 用柔音表示[说出]
+purred	6	pɜ:d	v. （猫在高兴时）发咕噜声( purr的过去式和过去分词 ); （人）用轻快的轻声表示满意; 用柔音表示[说出]
 purree	10	'pʌri:	(=Indian yellow)印度黄
-purring	9		[医] 猫喘音样的
+purring	7		[医] 猫喘音样的
 purrocoline	10	,pirә'kɔlain	8-吡咯并 吡啶, 中氮茚, 焦可林
 purroloquinoline	10	pirәulә'kwinәli:n	n. 任何含有一个吡咯环及一个喹啉环的, 吡咯并喹啉
-purrs	10	pɜ:z	v. （猫在高兴时）发咕噜声( purr的第三人称单数 ); （人）用轻快的轻声表示满意; 用柔音表示[说出]
+purrs	6	pɜ:z	v. （猫在高兴时）发咕噜声( purr的第三人称单数 ); （人）用轻快的轻声表示满意; 用柔音表示[说出]
 purse	4	pә:s	n. 钱包, 小钱袋, 金钱, 募捐款, 囊状物	v. 缩拢, 皱起
 purse pride	4		富裕引起的傲慢
 purse string	4	pə:s striŋ	括网
 purse up	4		缩拢, 皱起
 purse-proud	10	'p\\\\:sprajd	a. 因富有而傲慢的
 purse-string	10	'pә:s striŋ	a. 财政的, 财政上的
-pursed	8		vt. 使皱起, 噘起（purse的过去式与过去分词形式）
+pursed	4		vt. 使皱起, 噘起（purse的过去式与过去分词形式）
 purseful	10	'pә:sful	n. 满钱袋
 pursefuls	10	'pə:sful	n. 满钱袋
 purser	9	'pә:sә	n. 事务长	[经] 会计员, 出纳员, 事务长
 purserette	10	,p\\\\:sә'ret	n. (轮船、班机等的)女事务长
-pursers	10	ˈpɜ:səz	n. （轮船、班机等）事务长, （尤指客轮上的）乘务长( purser的复数形式 )
-purses	10	pə:siz	n. 资金( purse的名词复数 ); 款项; 钱包; 女用小提包
+pursers	9	ˈpɜ:səz	n. （轮船、班机等）事务长, （尤指客轮上的）乘务长( purser的复数形式 )
+purses	4	pə:siz	n. 资金( purse的名词复数 ); 款项; 钱包; 女用小提包
 pursily	10	'p\\\\:sili	adv. 因有钱而傲慢的
 pursiness	10	'pә:sinis	n. 肥胖, 喘气
 purslane	9	'pә:slin	n. 马齿苋
@@ -17659,14 +17659,14 @@ pursuant	6	pә'sju:әnt	a. 依据的, 按照的, 追赶的	adv. 相符地, 一�
 pursue	2	pә'sju:	vt. 追赶, 追踪, 追随, 追求, 实行, 继续, 从事	vi. 追赶, 继续
 pursue after	2		追赶
 pursue an occupation	3		从事职业,就业
-pursued	9	pəˈsju:d	v. 继续( pursue的过去式和过去分词 ); 追求; 进行; 追捕
+pursued	2	pəˈsju:d	v. 继续( pursue的过去式和过去分词 ); 追求; 进行; 追捕
 pursuer	6	pә'sju:ә	n. 追赶者, 追求者, 研究者	[法] 原告, 起诉人, 进行者
-pursuers	10	pəˈsju:əz	n. 追赶者( pursuer的复数形式 ); 追捕者; 追求者; 从事者
-pursues	10	pəˈsju:z	v. 继续( pursue的第三人称单数 ); 追求; 进行; 追捕
-pursuing	8	pəˈsju:ɪŋ	v. 继续( pursue的现在分词 ); 追求; 进行; 追捕
+pursuers	6	pəˈsju:əz	n. 追赶者( pursuer的复数形式 ); 追捕者; 追求者; 从事者
+pursues	2	pəˈsju:z	v. 继续( pursue的第三人称单数 ); 追求; 进行; 追捕
+pursuing	2	pəˈsju:ɪŋ	v. 继续( pursue的现在分词 ); 追求; 进行; 追捕
 pursuit	3	pә'sju:t	n. 追踪, 追求, 追赶, 娱乐, 职业	[法] 追捕, 追求
 pursuit plane	3	pəˈsju:t plein	n. 驱逐机
-pursuits	10	pəˈsju:ts	n. 追赶( pursuit的复数形式 ); 工作; 消遣; 嗜好
+pursuits	3	pəˈsju:ts	n. 追赶( pursuit的复数形式 ); 工作; 消遣; 嗜好
 pursuivant	10	'pә:sivәnt	n. 纹章官助理, 随从
 pursy	10	'pә:si	a. 肥胖的, 皱起的
 purtenance	10	'pә:tinәns	n. 动物内脏
@@ -17674,11 +17674,11 @@ purulence	10	'pjuәrjulәns	n. 脓, 化脓	[医] 脓性, 化脓
 purulent	8	'pjuәrjulәnt	a. 脓的, 化脓性的, 化脓的	[医] 脓性的
 purvey	8	pә'vei	v. 供给, 供应
 purveyance	10	pә'veiәns	n. 供给, 供应, 伙食
-purveyed	10	pəˈveɪd	v. <正>提供, 供应( purvey的过去式和过去分词 )
-purveying	10	pəˈveɪŋ	v. <正>提供, 供应( purvey的现在分词 )
+purveyed	8	pəˈveɪd	v. <正>提供, 供应( purvey的过去式和过去分词 )
+purveying	8	pəˈveɪŋ	v. <正>提供, 供应( purvey的现在分词 )
 purveyor	6	pә'veiә	n. 承办伙食者, 承办商人, 征发官员
-purveyors	10	pəˈveiəz	n. 承办商, 伙食承办商( purveyor的复数形式 )
-purveys	10	pəˈveɪz	v. <正>提供, 供应( purvey的第三人称单数 )
+purveyors	6	pəˈveiəz	n. 承办商, 伙食承办商( purveyor的复数形式 )
+purveys	8	pəˈveɪz	v. <正>提供, 供应( purvey的第三人称单数 )
 purview	7	'pә:vju:	n. 范围, 权限, 视界	[法] 权限, 职权范围, 范围
 purvis	8		n. (Purvis)人名；(葡)普尔维斯；(英)珀维斯
 pus	7	pʌs	n. 脓, 脓汁	[医] 脓
@@ -17707,7 +17707,7 @@ push out	1	puʃ aut	推出; 长出; 开除; 除掉某人
 push over	1		把...推倒
 push pen anxiety	3		因压力或无聊而不断按动伸缩笔的状态
 push poll	2		推手民调（指以民调之名行影响民意之实的民意调查, 这种调查的真正目的不是收集人们的意见, 而是影响人们的看法）
-push polling	5		n. 导向性民意调查; 民意测验中使用的一种技巧：向被询问者提出关于某争论事项或关于某候选人的非常具体的问题; 用以测出竞选中可
+push polling	2		n. 导向性民意调查; 民意测验中使用的一种技巧：向被询问者提出关于某争论事项或关于某候选人的非常具体的问题; 用以测出竞选中可
 push technology	1		推送技术（用户能不断接收所选择的某类互联网信息）
 push through	1		挤过去, 完成
 push up	1		把...向上推
@@ -17719,7 +17719,7 @@ push-off	10	'pʊʃ'ɔ:f	推出，推出器
 push-pull	10	'pjʃ'pjl	n. 推挽式的连接
 push-start	10	puʃ stɑ:t	n. 推车起动, 推车发动
 push-up	7		n. 俯伏撑	[机] 模面挤凹
-push-ups	10	'pʊʃ'ʌps	n. 俯卧撑( push-up的复数形式 )
+push-ups	7	'pʊʃ'ʌps	n. 俯卧撑( push-up的复数形式 )	n. 俯伏撑	[机] 模面挤凹
 pushback	8	'pʊʃbæk	n. 飞机推迟起飞
 pushball	10	'puʃbɒ:l	n. 推球
 pushbike	9	ˈpʊʃbaɪk	n. 自行车, 脚踏车
@@ -17727,20 +17727,20 @@ pushbutton	10	'puʃbutәn	n. 按钮
 pushcart	8	'puʃkɑ:t	n. 手推车
 pushcarts	10	ˈpuʃkɑ:ts	n. 手推车( pushcart的复数形式 )
 pushchair	7	'puʃtʃєә	n. 折叠式婴儿车
-pushchairs	10	ˈpuʃtʃeəz	n. 折叠式婴儿车( pushchair的复数形式 )
-pushed	9		a. 拮据的, 紧张的, 没空的, 忙
+pushchairs	7	ˈpuʃtʃeəz	n. 折叠式婴儿车( pushchair的复数形式 )
+pushed	1		a. 拮据的, 紧张的, 没空的, 忙
 pusher	7	'puʃә	n. 推者, 推销员	[化] 推料机
-pushers	10	ˈpuʃəz	n. 贩毒者( pusher的复数形式 ); 有干劲的人, 咄咄逼人的人
-pushes	10	puʃiz	v. 推, 推动( push的第三人称单数 ); 对…施加压力; 逼迫; 按
+pushers	7	ˈpuʃəz	n. 贩毒者( pusher的复数形式 ); 有干劲的人, 咄咄逼人的人
+pushes	1	puʃiz	v. 推, 推动( push的第三人称单数 ); 对…施加压力; 逼迫; 按
 pushful	10	'puʃful	a. 有精力的, 富有进取心的
 pushier	10	ˈpuʃiə	a. 有进取心的( pushy的比较级 ); 固执己见的, 一意孤行的
 pushily	10	'pʊʃɪlɪ	adv. 粗鲁地, 一意孤行地
 pushiness	10	'pʊʃɪnəs	n. 粗鲁, 一意孤行; 逼迫
-pushing	8	'puʃiŋ	a. 有精力的, 富有进取心的, 莽撞的
+pushing	1	'puʃiŋ	a. 有精力的, 富有进取心的, 莽撞的
 pushkin	9	'pu:ʃkin	普希金(Alexander Sergeevich, 1799-1837, 俄国诗人、散文家、剧作家)
 pushmobile	10	'pjʃ,mәjbail;-bil,-mәj,bi:l	n. 手推玩具汽车
 pushover	7	'puʃ.әuvә	n. 容易做的工作, 易被劝服的人, 易被击败的人
-pushovers	10	ˈpuʃəuvəz	n. <俚>容易打败的对手, 容易做的事情( pushover的复数形式 )
+pushovers	7	ˈpuʃəuvəz	n. <俚>容易打败的对手, 容易做的事情( pushover的复数形式 )
 pushpin	9	'puʃpin	n. 图钉
 pushrod	9	'pʊshrəʊd	推杆
 pushtoo	10	ˊpʌʃtuː	n. 阿富汗语
@@ -17752,13 +17752,13 @@ pusillanimous	9	.pju:si'lænimәs	a. 无勇气的, 胆怯的, 优柔寡断的
 pusillanimously	10	p'ju:sɪlænɪməslɪ	adv. 胆怯地, 优柔寡断地
 pusley	10	'pʌsli	n. <美>=purslane
 puss	8	pus	n. 猫味, 小姑娘, 少女
-pusses	10	pʊs	n. 少女；猫咪；嘴, 脸	n. (Puss)人名；(德)普斯
-pussies	10	ˈpʊsi:z	n. （粗俚） 女阴( pussy的复数形式 ); （总称）（作为性对象的）女人; （主要北美使用, 非正式）软弱的; 小猫咪
+pusses	8	pʊs	n. 少女；猫咪；嘴, 脸	n. (Puss)人名；(德)普斯
+pussies	6	ˈpʊsi:z	n. （粗俚） 女阴( pussy的复数形式 ); （总称）（作为性对象的）女人; （主要北美使用, 非正式）软弱的; 小猫咪
 pussley	10	'pʌsli	n. <美>=purslane
 pussy	6	'pusi	n.〈非正式〉猫咪；〈侮辱〉女阴；〈侮辱〉娘娘腔	a. 多脓的	[网络] 小猫；阴户；小猫咪
 pussy-whipped	10	'pjsi'hwipt	a. <美俚>怕老婆的, 受女人支配的
 pussycat	8	'pusikæt	n. 猫
-pussycats	10	ˈpusikæts	n. 猫, 有毛的柔软东西( pussycat的复数形式 )
+pussycats	8	ˈpusikæts	n. 猫, 有毛的柔软东西( pussycat的复数形式 )
 pussyfoot	10	'pusifut	vi. 蹑行, 抱骑墙态度	n. 抱骑墙态度者, 禁酒
 pussyfooter	10	'pjsi,fjtә(r)	n. 抱骑墙态度者, 禁酒主义者
 pussytoes	10	'pjsitәjz	[复]n.[用作单或复]蝶须属植物
@@ -17768,7 +17768,7 @@ pustulate	10	'pʌtʃjuleit	v. (使)生脓疱	a. 生脓疱的
 pustulated	10	'pʌstjʊleɪt	a. 生脓疱的；布满脓包的	vt. 使生脓包	vi. 生脓疱；形成脓包
 pustulation	10	.pʌstʃә'leiʃәn	n. 生脓疱	[医] 脓疱形成
 pustule	8	'pʌstju:l	n. 脓疱	[医] 脓疱
-pustules	10	ˈpʌstju:lz	n. 脓疱( pustule的复数形式 )
+pustules	8	ˈpʌstju:lz	n. 脓疱( pustule的复数形式 )	n. 脓疱	[医] 脓疱
 pustulous	10	'pʌstjulәs	a. 有小疙疸的
 pustulum	10	'pʌstjulәm	壳胞
 pustute	10	'pʌstju:t	突起, 隆起堆
@@ -17816,7 +17816,7 @@ put oneself forward	5		挺身而出
 put oneself out	5		自找麻烦, 费神
 put out	1		放出, 伸出, 生产, 出版, 发布, 熄灭, 消除, 使困扰, 使脱臼, 把...杀出局, 出航	[化] 关; 停止
 put over	1		使转向, 推迟, 拖延, 使被接受, 驶过
-put paid to	4		毁坏, 破坏, 结束, 了结
+put paid to	1		毁坏, 破坏, 结束, 了结
 put pressure on	1		对…施加压力
 put reliance on	4		依靠,依赖,信赖,相信…
 put right	1		使恢复正常, 校正, 纠正...的错误
@@ -17847,7 +17847,7 @@ put trust in	2		对…有信心,信任…
 put under	1		杀死, 埋葬
 put wise	3		让…了解
 put-down	7		n. 贬低的言语(或行动)
-put-downs	10	put daʊnz	n. <口>贬低（或奚落）的行为, 使对方不再做声的反驳, （飞机的）降落( put-down的复数形式 )
+put-downs	7	put daʊnz	n. <口>贬低（或奚落）的行为, 使对方不再做声的反驳, （飞机的）降落( put-down的复数形式 )
 put-off	10	'pjtɔf,-ɔ:f	n. 遁辞, 推迟, 延期
 put-put	10	'pʌtpʌt	n. 噗噗声, (装有小型汽油引擎的)汽船
 put-you-up	10	'pjtjj,ʌp	(=put-u-up) n.两用沙发
@@ -17872,10 +17872,10 @@ putrefacient	10	,pju:tri'feiʃәnt	a. 腐败的, 易腐败的, 腐烂的
 putrefaction	9	.pju:tri'fækʃәn	n. 腐败	[医] 腐败[作用], 腐化[作用]
 putrefactive	10	.pju:tri'fæktiv	a. 腐败的, 易腐败的, 使腐败的	[医] 腐败的, 腐化的
 putrefiable	10	'pju:trifaiәbl	a. 会腐烂的
-putrefied	10	p'ju:trɪfaɪd	v. （使）腐烂, （使）腐败( putrefy的过去式和过去分词 ); （使）化脓; 腐化, 堕落
-putrefies	10	ˈpju:trəˌfaɪz	v. （使）腐烂, （使）腐败( putrefy的第三人称单数 ); （使）化脓; 腐化, 堕落
+putrefied	9	p'ju:trɪfaɪd	v. （使）腐烂, （使）腐败( putrefy的过去式和过去分词 ); （使）化脓; 腐化, 堕落
+putrefies	9	ˈpju:trəˌfaɪz	v. （使）腐烂, （使）腐败( putrefy的第三人称单数 ); （使）化脓; 腐化, 堕落
 putrefy	9	'pju:trifai	v. (使)化脓, (使)腐烂, (使)堕落
-putrefying	10	p'ju:trɪfaɪɪŋ	v. （使）腐烂, （使）腐败( putrefy的现在分词 ); （使）化脓; 腐化, 堕落
+putrefying	9	p'ju:trɪfaɪɪŋ	v. （使）腐烂, （使）腐败( putrefy的现在分词 ); （使）化脓; 腐化, 堕落
 putresce	10	pju:'tres	vi.开始腐烂,变得腐败
 putrescence	10	pju:'tresns	n. 腐败	[医] 腐败, 腐化
 putrescent	10	pju:'tresnt	a. 正在腐烂的, 腐败的	[医] 腐败的, 腐化的
@@ -17888,30 +17888,30 @@ putridness	10	pju:t'rɪdnəs	n. 腐烂, 堕落, 腐化
 putrilage	10	'pju:trilidʒ	n. 腐烂物
 putrine	10	'pju:tri:n	腐败胰脏碱
 putsch	8	'putʃ	n. （德）起义；暴动；叛乱
-putsches	10	pʊtʃiz	n. 仓促起义, 暴动( putsch的复数形式 )
+putsches	8	pʊtʃiz	n. 仓促起义, 暴动( putsch的复数形式 )
 putschism	10	'pjtʃizəm	n. 鼓吹起义, 煽动暴动
 putschist	10	'pjtʃist	n. 反叛者, 暴动者
 putt	5	pʌt	vt. 击球入洞	vi. 轻击高尔夫球	n. 轻轻一击(入洞)
 putt-putt	10	'pʌtpʌt	n. [美国英语]；汽船(或摩托车)发动机的砰砰声	vi. 发砰砰声；砰砰作响；发出砰砰声前进
-putted	10	pʌtid	v. （高尔夫球）轻击（球）( putt的过去式和过去分词 )
+putted	5	pʌtid	v. （高尔夫球）轻击（球）( putt的过去式和过去分词 )
 puttee	10	'pʌti	n. 布绑腿, 皮绑腿
 putter	6	'putә. 'pʌtә	n. 置放者, 推车工, 轻击棒	vi. 慢条斯理地工作, 漫步, 闲荡	vt. 浪费
-puttered	10	ˈputəd	v. 闲荡, 行为懒散, 混过( putter的过去式和过去分词 )
-puttering	10	ˈputərɪŋ	v. 闲荡, 行为懒散, 混过( putter的现在分词 )
-putters	10	ˈputəz	n. 置放者, （高尔夫球）轻击棒( putter的名词复数 )	v. 闲荡, 行为懒散, 混过( putter的第三人称单数 )
+puttered	6	ˈputəd	v. 闲荡, 行为懒散, 混过( putter的过去式和过去分词 )
+puttering	6	ˈputərɪŋ	v. 闲荡, 行为懒散, 混过( putter的现在分词 )
+putters	6	ˈputəz	n. 置放者, （高尔夫球）轻击棒( putter的名词复数 )	v. 闲荡, 行为懒散, 混过( putter的第三人称单数 )
 putti	10	'pjti,'pu:-	putto的复数
 puttie	10	'pʌti	n. 布绑腿, 皮绑腿
-puttied	10	ˈpʌti:d	v. 用油灰固定、填塞等( putty的过去式和过去分词 ); （像）某人手中的面团; 任某人摆布; 易受某人的影响
+puttied	7	ˈpʌti:d	v. 用油灰固定、填塞等( putty的过去式和过去分词 ); （像）某人手中的面团; 任某人摆布; 易受某人的影响
 puttier	10	'pʌtiә(r)	n. 使用油灰者
-putties	10	ˈpʌti:z	n. （嵌装玻璃等用的）油灰( putty的名词复数 )	v. 用油灰固定、填塞等( putty的第三人称单数 ); （像）某人手中的面团; 任某人摆布; 易受某人的影响
-putting	8	'putiŋ	n. 投掷；（高尔夫球）打球入洞
+putties	7	ˈpʌti:z	n. （嵌装玻璃等用的）油灰( putty的名词复数 )	v. 用油灰固定、填塞等( putty的第三人称单数 ); （像）某人手中的面团; 任某人摆布; 易受某人的影响
+putting	1	'putiŋ	n. 投掷；（高尔夫球）打球入洞
 putting-green	10	'pʌtɪŋɡr'i:n	n. <高尔夫>轻击区
 putto	10	'pu:(t)tәu	<意>n.丘比特(或男小天使)裸像
 puttoo	10	'pʌtu:	n. <印英>普妥粗羊绒呢(或毯)(一种克什米尔地区产的粗山羊毛织物)
-putts	10	pʌts	n. （高尔夫球）轻击（球）( putt的名词复数 )	v. （高尔夫球）轻击（球）( putt的第三人称单数 )
+putts	5	pʌts	n. （高尔夫球）轻击（球）( putt的名词复数 )	v. （高尔夫球）轻击（球）( putt的第三人称单数 )
 putty	7	'pʌti	n. 油灰, 淡灰色, 氧化锡	vt. 用油灰填塞
 puttyblower	10	'pʌti,blәjә(r)	n. <方>射豆枪,玩具枪
-puttying	10	'pʌtɪɪŋ	v. 用油灰固定、填塞等( putty的现在分词 ); （像）某人手中的面团; 任某人摆布; 易受某人的影响
+puttying	7	'pʌtɪɪŋ	v. 用油灰固定、填塞等( putty的现在分词 ); （像）某人手中的面团; 任某人摆布; 易受某人的影响
 putz	10	puts, pʌts	n. 笨蛋；阴茎	n. (Putz)人名；(德、捷、瑞典)普茨	vi. 磨蹭
 puy	10	pwi:	<法>n.(法国中央高原的)死火山锥
 puzzle	4	'pʌzl	n. 难题, 迷惑	vt. 使困惑, 使为难	vi. 迷惑, 苦思
@@ -17927,7 +17927,7 @@ puzzleheadedness	10	'pʌlhedɪdnəs	n. 思想混乱
 puzzlement	7	'pʌzlmәnt	n. 迷惑
 puzzlepated	10	'pʌzlpeitid	a. 思想混乱的
 puzzler	9	'pʌzlә	n. 令人困惑的人, 难题
-puzzling	6	'pʌzliŋ	a. 使迷惑的, 把人难住的
+puzzling	4	'pʌzliŋ	a. 使迷惑的, 把人难住的
 puzzlingly	9	'pʌzlɪŋlɪ	adv. 使迷惑地, 莫明其妙地
 puzzlist	10	'pʌzlist	n. 出谜人,编迷语的人
 puzzolan	10	p'ʌəʊlən	白榴石火灰
@@ -17976,7 +17976,7 @@ pygmaein	10	pi^'mi:in	矮柏醚
 pygmaeous	10	pi^'mi:iәs	矮小的
 pygmalion	9	pig'meiljәn	n. 皮格马利翁(希腊神话人物)
 pygmean	10	pig'mi:әn	a. 极小的
-pygmies	10	ˈpɪgmi:z	n. 俾格米人( pygmy的名词复数 ); 特别矮小的人或动物, 特别小的东西
+pygmies	7	ˈpɪgmi:z	n. 俾格米人( pygmy的名词复数 ); 特别矮小的人或动物, 特别小的东西
 pygmoid	10	'pi^mɔid	a. 俾格米人似的, 矮小的
 pygmy	7	'pigmi	n. 矮人, 侏儒	a. 矮小的
 pygmyism	10	'pi^miizəm	n. 矮小, [医]侏儒症
@@ -17997,10 +17997,10 @@ pylen	10	'pailen	[日]宝纶(聚乙烯纤维)
 pylethrombosis	10	,pailә,θrɔm'bәusis	门静脉血栓形
 pylome	10	'pailәum	通孔
 pylon	7	'pailɒn	n. 标塔, 路标塔	[医] 暂用假肢
-pylons	10	'paɪlɒnz	n. （架高压输电线的）电缆塔( pylon的复数形式 ); 挂架
+pylons	7	'paɪlɒnz	n. （架高压输电线的）电缆塔( pylon的复数形式 ); 挂架
 pyloralgia	10	pailә'rældʒiә	幽门痛
 pylorectomy	10	,pailә'rektәmi	幽门切除术
-pylori	10	pai'lɔ:rai,pi-	幽门
+pylori	4	pai'lɔ:rai,pi-	幽门
 pyloric	8	pai'lɒ:rik	a. 幽门的	[医] 幽门的
 pyloritis	10	,pailә'raitis	幽门炎
 pylorodiosis	10	pai,lɔ:rәdai'әusis	幽门扩张术
@@ -18081,9 +18081,9 @@ pyramidane	10	,pirә'maidein	四环戊烷
 pyramidate	10	,pirә'maideit	金字塔形的, 锥形的
 pyramidic	10	perә'midik	a. 金字塔的, 角锥状的, 金字塔形的, 角锥体的	n. 锥骨
 pyramidical	10	perә'midikәl	a. 金字塔的, 角锥状的, 金字塔形的, 角锥体的	n. 锥骨
-pyramiding	10	'pirәmidiŋ	n. 证券市场进行投机时使用的金字塔式交易法；为了积累利润而连续投机；通过控股公司, 掌握少数股本而控制许多公司
+pyramiding	4	'pirәmidiŋ	n. 证券市场进行投机时使用的金字塔式交易法；为了积累利润而连续投机；通过控股公司, 掌握少数股本而控制许多公司
 pyramidion	10	,pirә'midiɔn	n. 小金字塔,方尖塔的顶角锥
-pyramids	10	ˈpirəmidz	n. 金字塔( pyramid的名词复数 ); 金字塔形的物体（或一堆东西）; 金字塔式的组织（或系统）; 棱锥（体）
+pyramids	4	ˈpirəmidz	n. 金字塔( pyramid的名词复数 ); 金字塔形的物体（或一堆东西）; 金字塔式的组织（或系统）; 棱锥（体）
 pyramidwise	10	'pirәmidwaiz	adv. 成角锥形地
 pyramine	10	pi'ræmi:n	嘧胺, 2-甲-4-氨-5-羟甲基嘧啶
 pyramis	10	'pirәmis	(pl. -mides)锥体
@@ -18142,7 +18142,7 @@ pyrenophorin	10	,pairi'nɔfәrin	核球壳菌素
 pyrenoxanthin	10	pairinә'zænθin	粉核黄素, 蛋白核黄素
 pyrenum	10	'pairinәm	百里香酚、苯甲酸钠和水杨酸钠的混合物
 pyrenyl	10	'pairinil	芘基
-pyres	10	paɪəz	n. 大堆可燃物, （尤指火葬用的）柴堆( pyre的复数形式 )
+pyres	8	paɪəz	n. 大堆可燃物, （尤指火葬用的）柴堆( pyre的复数形式 )
 pyrethrosin	10	,pairә'θrәusin	除虫菊精
 pyretic	10	pai'retik	a. 发热的, 热病的, 引起热病的	[医] 发热的
 pyreticosis	10	pai,reti'kәusis	热病
@@ -18189,7 +18189,7 @@ pyrindine	10	'pirindi:n	4-氮茚
 pyrindol	10	'pirindɔl	吡咯并[1,2-a]吡啶
 pyrisept	10	'pirisept	十六烷基吡啶氯化物
 pyrite	8	'pairait	n. 黄铁矿	[化] 黄铁矿
-pyrites	10	pai'raiti:z	n. 硫化铁矿类
+pyrites	8	pai'raiti:z	n. 硫化铁矿类
 pyrithione	10	piri'θaiәun	羟基吡啶硫酮
 pyrithyldione	10	,pirәθil'daiәun	二乙吡啶二酮
 pyritic	10	pai'ritik	a. 硫化铁矿的
@@ -18329,7 +18329,7 @@ pyrosulfite	10	,pairәu'sʌlfait	焦亚硫酸盐[酯]
 pyrosulfuryl	10	,pairә'sʌlfәril	焦硫酰
 pyrotechnic	8	,pairәu'teknik	a. 烟火的, 令人眼花缭乱的, 夸大炫耀的
 pyrotechnical	10	,pairәu'teknikәl	a. 烟火的, 令人眼花缭乱的, 夸大炫耀的
-pyrotechnics	10	.pairә'tekniks	n. 烟火制造术, 烟火使用
+pyrotechnics	8	.pairә'tekniks	n. 烟火制造术, 烟火使用
 pyrotechnist	10	.pairә'teknist	n. 烟火制造者
 pyrothioarsenate	10	,pairә,θaiә'ɑ:sineit	全砷酸盐硫代焦
 pyrotitration	10	,pairәutai'treiʃәn	热滴定(法)
@@ -18376,7 +18376,7 @@ python	7	'paiθɒn	n. 大蟒, 巨蟒
 pythoness	10	'paiθәnes,'pi-	n. 女预言家, 女巫
 pythonic	10	pai'θɒnik	a. 神谕的, 预言的, 大蟒蛇的
 pythonid	10	'paiθәnid	(=pythons)蟒蛇
-pythons	10	ˈpaɪˌθɔnz	n. 巨蛇, 大蟒( python的复数形式 )
+pythons	7	ˈpaɪˌθɔnz	n. 巨蛇, 大蟒( python的复数形式 )	n. 大蟒, 巨蟒
 pyuria	10	pai'juәriә	n. 脓尿	[医] 脓尿
 pyx	10	piks	n. 圣体容器, 硬币样品盒	vt. 检验(硬币的)重量和纯度
 pyxides	10	'piksidi:z	n. (pyxis的复数)药箱, 宝石盒,[植]盖果

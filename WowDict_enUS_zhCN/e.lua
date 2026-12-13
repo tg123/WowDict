@@ -85,7 +85,7 @@ earcockle	10	'ɜ:kɒkl	小麦穗瘤病
 eardlyite	10	'iәdli,ait	镍锌水滑石
 eardrop	10	'iәdrɒp	n. 耳环, 耳坠
 eardrum	7	'iәdrʌm	n. 中耳, 鼓膜	[医] 鼓室
-eardrums	10	ˈɪəˌdrʌmz	n. <解>鼓膜, 耳膜( eardrum的复数形式 )
+eardrums	7	ˈɪəˌdrʌmz	n. <解>鼓膜, 耳膜( eardrum的复数形式 )
 eared	9	iәd	a. 有...耳的, 有把的, 有穗的
 earflap	9	'iәflæp	n. (御寒用的)耳罩
 earful	8	'iәful	n. 惊人(或重要)新闻的透露, (说话、闲话等的)大量, 过多, 斥责
@@ -102,22 +102,22 @@ earldom	8	'ә:ldәm	n. 伯爵的身分
 earle	7		厄尔（人名）
 earless	9	'iәlis	a. 无耳的, 听觉不佳的, 无穗的
 earlet	10	'ɪəlɪt	n. 小耳
-earlier	2		a. 早的；初期的
-earlier on	2		早些时候,稍早的时候
+earlier	1		a. 早的；初期的
+earlier on	1		早些时候,稍早的时候
 earlierize	10	'\\\\:liәraiz	vt.(比原定时间)提前做
-earliest	6	'iәliist	a. 早的；初期的
+earliest	1	'iәliist	a. 早的；初期的
 earliness	10	'ә:linis	n. 早熟
 earller	10	ɜːl	厄尔(男子名)[亦作 Earle]
 earlobe	7	'iәlәub	n. 耳垂
-earlobes	10	ˈɪəˌləʊbz	n. 耳垂( earlobe的复数形式 )
+earlobes	7	ˈɪəˌləʊbz	n. 耳垂( earlobe的复数形式 )	n. 耳垂
 earlock	10	'ɪəlɒk	鬓发
-earls	7		n. 伯爵（earl的复数）
+earls	3		n. 伯爵（earl的复数）	n. 伯爵
 early	1	'ә:li	a. 早的, 早熟的	adv. 很早, 初
 early american	1		(美国殖民地时期或独立初期建筑、织物、家具、器皿等)早期美国式的(多沿袭英、荷的风格), 初期美式(建筑)
 early and late	1		一直, 无论何时
 early bird	2		早起者,早到的人,捷足先登者
 early childhood	3	ˈɜrli ˈtʃaildhud	儿童早期
-early closing	4	ˈɜrli ˈkləuziŋ	n. 提早停止营业的一天
+early closing	1	ˈɜrli ˈkləuziŋ	n. 提早停止营业的一天
 early dinner	2		午餐
 early english	2		早期英国式
 early on	1	ˈɜrli ɔn	在早期; 前一阵子
@@ -127,8 +127,8 @@ early-warning	10	'ɜ:li:w'ɔ:nɪŋ	预先报警的；预警的
 earlyish	10	'ɪɜːlɪɪʃ	a. 够早的, 相当早的, 早得很的
 earlywood	10	'\\\\:liwjd	n. 春材, 早材(木本植物春天所生的木质部), 幼树丛
 earmark	5	'iәmɑ:k	n. 耳上记号, 特征, 记号, 标记	vt. 在耳朵上做记号, 标记, 指定...作特定用途
-earmarked	9	ˈɪəˌmɑ:kt	v. 指定…作为特定用途( earmark的过去式和过去分词 )
-earmarks	10	ˈɪəˌmɑ:ks	v. 指定…作为特定用途( earmark的第三人称单数 )
+earmarked	5	ˈɪəˌmɑ:kt	v. 指定…作为特定用途( earmark的过去式和过去分词 )
+earmarks	5	ˈɪəˌmɑ:ks	v. 指定…作为特定用途( earmark的第三人称单数 )
 earmuff	10	'iәmʌf	n. 御寒耳罩
 earn	2	ә:n	vt. 赚得, 获得, 博得	[计] 欧州科学研究网
 earn a living	2		谋生,挣钱,自食其力
@@ -137,24 +137,24 @@ earn good money	2		赚大钱
 earn money	2		赚钱
 earn reputation	3		赢得声誉
 earn-out	10	ə:n aut	n. （盈利能力支付计划） 指由于交易双方对价值和风险的判断不一致
-earned	6	ә:nd	a. 挣得的
+earned	2	ә:nd	a. 挣得的
 earner	5	'ә:nә	n. 赚钱的人
-earners	10	'ə:nəz	n. 挣钱人( earner的复数形式 )
+earners	5	'ə:nəz	n. 挣钱人( earner的复数形式 )	n. 赚钱的人
 earnest	4	'ә:nist	n. 定金, 诚挚, 认真	a. 认真的, 热心的, 重要的
 earnestly	6		adv. 诚挚地；认真地
 earnestness	7		n. 认真；诚挚；正经
-earning	10	'ә:niŋ	n. 收入（earn的现在分词）
+earning	2	'ә:niŋ	n. 收入（earn的现在分词）	vt. 赚得, 获得, 博得	[计] 欧州科学研究网
 earnings	3	'ә:niŋ	n. 所赚的钱, 工资, 收入	[经] 工资, 收入, 收益, 盈余
 earnings report	3	ˈɜ:nɪŋz riˈpɔ:t	收益报表
 earnings-related	10	ˈɜ:nɪŋz rɪˈleɪtɪd	a. （支付款项、福利等）与收入相关的, 与工资挂钩的
-earns	10	ə:nz	v. 赚得( earn的第三人称单数 ); 挣钱; 生（利）; 获（利）
+earns	2	ə:nz	v. 赚得( earn的第三人称单数 ); 挣钱; 生（利）; 获（利）
 earphone	7	'iәfәun	n. 耳机, 听筒	[电] 耳机
-earphones	10	ˈɪəfəʊnz	n. 耳机; 耳机, 听筒( earphone的复数形式 )
+earphones	7	ˈɪəfəʊnz	n. 耳机; 耳机, 听筒( earphone的复数形式 )
 earpick	10	'iәpik	n. 耳挖
 earpiece	7	'iәpi:s	n. 耳机, 护耳片, 眼镜脚, 头戴式耳机	[电] 听筒
-earpieces	10	ˈiəpi:siz	n. 听筒( earpiece的复数形式 )
+earpieces	7	ˈiəpi:siz	n. 听筒( earpiece的复数形式 )	n. 耳机, 护耳片, 眼镜脚, 头戴式耳机	[电] 听筒
 earplug	7	'iәplʌg	n. 耳塞	[医] 耳塞
-earplugs	10	'ɪəplʌɡz	n. 耳塞; 耳塞( earplug的复数形式 )
+earplugs	7	'ɪəplʌɡz	n. 耳塞; 耳塞( earplug的复数形式 )
 earreach	10	'iәri:tʃ	n. 听力所及之范围
 earring	4	'iәriŋ	n. 耳环, 耳饰
 earshot	7	'iәʃɒt	n. 听力所及之范围, 可听距离
@@ -184,7 +184,7 @@ earthbound	7	'\\\\:θbajnd	a. 只在地球上的, 只在地面的, 只在陆地�
 earthbred	10	'ɜ:θbred	土生土长的
 earthday	10	'\\\\:θdei	n. 地球日(等于24小时)
 earthdin	10	'ɜ:θdɪn	地震
-earthed	10	ɜ:θt	接[通]地的
+earthed	2	ɜ:θt	接[通]地的
 earthen	7	'ә:θәn	a. 土制的, 陶制的
 earthenware	7	'ә:θәnweә	n. 陶器	[化] 陶器; 土器
 earthiness	8	'ә:θinis	n. 土质, 土性, 粗陋, 朴实
@@ -193,7 +193,7 @@ earthlight	10	'ә:θlait	n. 地球反照
 earthlike	10	'ɜːθ,laɪk	似地球的
 earthliness	10	'ә:θlinis	n. 尘世, 凡俗
 earthling	8	'ә:θliŋ	n. 世人, 俗人, 俗物
-earthlings	10	ˈə:θliŋz	n. （科幻小说中外星球人谈话时使用的）地球人( earthling的复数形式 )
+earthlings	8	ˈə:θliŋz	n. （科幻小说中外星球人谈话时使用的）地球人( earthling的复数形式 )
 earthlubber	10	'\\\\:θ,lʌbә(r)	n. 没有离开过地球的人, 未去过太空的人
 earthly	5	'ә:θli	a. 地球的, 俗世的, 可能的
 earthman	10	'\\\\:θmæn	n. 地球人(即地球上的人,该词源于科幻小说)
@@ -204,7 +204,7 @@ earthpea	10	ɜ:θ'pi:	n. 花生
 earthquake	4	'ә:θkweik	n. 地震
 earthquake-proof	10	'ɜ:θkweɪkpr'u:f	抗震
 earthrise	10	'\\\\:θraiz	n. 地出(从月球上看地球,地球从月球的地平线上升起)
-earths	10	ə:θs	n. 世界( earth的名词复数 ); 尘世; 泥土; 兽穴
+earths	2	ə:θs	n. 世界( earth的名词复数 ); 尘世; 泥土; 兽穴
 earthscape	10	'ɜːθ,skeɪp	n. (从外层空间看到的)地球景观(或景色)
 earthscience	10	ˊәːθsaiәns	地球科学
 earthshaking	8	'ә:θ.ʃeikiŋ	a. 惊天动地的
@@ -214,15 +214,15 @@ earthward	9	'ә:θwәd	a. 向地球的
 earthwards	10	'\\\\:θwәdz	adv. 向地球, 向地面
 earthwatch	10	'\\\\:θwɔtʃ	n. [亦作 E-]地球(环境)监察(一种拟议中的全球环境监察网站)
 earthwork	7	'\\\\:θw\\\\:k	n. 土木工事, 土方工程
-earthworks	10	'ɜ:θwɜ:ks	n. 土方（工程）, 土木工事( earthwork的复数形式 )
+earthworks	7	'ɜ:θwɜ:ks	n. 土方（工程）, 土木工事( earthwork的复数形式 )
 earthworm	7	'ә:θwә:m	n. 蚯蚓
-earthworms	10	ˈɜ:θˌwɜ:mz	n. 蚯蚓( earthworm的复数形式 )
+earthworms	7	ˈɜ:θˌwɜ:mz	n. 蚯蚓( earthworm的复数形式 )	n. 蚯蚓
 earthy	6	'ә:θi	a. 土的, 土质的, 土味的
 earwax	9	'iәwæks	n. 耳垢	[医] 耵聍, 耳垢
 earwig	9	'iәwi^	n. 蠼螋
 earwigger	10	'ɪəwɪg	n. 【昆虫】；蠼螋(尤指 Forficula auricularia),革翅目(Dermaptera)昆虫	vt. 挑拨离间，向…说别人坏话；暗中(或私下)怂恿(或讽示)，偷偷唆使；[俚语]偷听
-earwigging	10	'iə,wiɡiŋ	vt. earwig的变形	n. [口语]责骂, 斥责, 训斥
-earwigs	10	ˈiəwiɡz	n. 偷听者( earwig的复数形式 )
+earwigging	9	'iə,wiɡiŋ	vt. earwig的变形	n. [口语]责骂, 斥责, 训斥
+earwigs	9	ˈiəwiɡz	n. 偷听者( earwig的复数形式 )	n. 蠼螋
 earwitness	10	'iә'witnis	n. [律]以耳闻情况作证的人,亲听证人
 earworm	9	'iәwә:m	n. 螟蛉
 easamate	10	'isәmeit	简易自动式
@@ -237,17 +237,17 @@ ease up	3		放慢, 缓和, 减轻
 easeful	10	'i:zful	a. 舒适的, 安逸的
 easel	6	'i:zәl	n. 画架, 黑板架
 easeless	10	'iːzlɪs	a. 不轻松的；不愉快的；不安逸的；不舒适的
-easels	10	ˈi:zəlz	n. 画架, 黑板架( easel的复数形式 )
+easels	6	ˈi:zəlz	n. 画架, 黑板架( easel的复数形式 )	n. 画架, 黑板架
 easement	7	'i:zmәnt	n. 缓和, 减轻, 便利设施	[经] 在他人土地上的通行权, 地役权
 easer	10	'i:zә	[刷]油墨添加剂
 easers	10	'i:zәz	松经装置, 松经杆
-eases	10	i:ziz	n. 安心( ease的名词复数 ); 无病无痛; （限制的）放松; 容易	v. （使）减轻, 舒缓( ease的第三人称单数 ); 使安心; 降低; 使舒服
-easier	4	'i:ziә	a. 更简单；较早的；容易些（easy的比较级形式）
-easiest	10	'i:ziist	a. 轻松的；容易的
+eases	3	i:ziz	n. 安心( ease的名词复数 ); 无病无痛; （限制的）放松; 容易	v. （使）减轻, 舒缓( ease的第三人称单数 ); 使安心; 降低; 使舒服
+easier	1	'i:ziә	a. 更简单；较早的；容易些（easy的比较级形式）
+easiest	1	'i:ziist	a. 轻松的；容易的
 easiest-to-use	10	'i:zɪɪstt'əj'u:s	最容易使用
 easily	2	'i:zili	adv. 容易地, 轻易地, 流利地
 easiness	9	'i:zinis	n. 容易, 轻松, 安适
-easing	7	'i:ziŋ	n. 吃势；容位；松型
+easing	3	'i:ziŋ	n. 吃势；容位；松型
 eason	9		n. 伊森（男子名）
 east	1	i:st	n. 东方, 东	a. 东方的, 向东的	adv. 向东方, 朝东方
 east africa	2		东非
@@ -291,7 +291,7 @@ easter lily	4		复活节百合花
 easter monday	4		复活节后的星期一
 easter rising	4		【历史】(1916年爱尔兰共和派在都柏林举行反英的)复活节起义
 easter sunday	4		复活节
-easterlies	10	'i:stәlis	[pl. ][气]东风带
+easterlies	7	'i:stәlis	[pl. ][气]东风带
 easterling	10	'i:stəlɪŋ	n. 东方国家的人
 easterly	7	'i:stәli	a. 东的, 向东的, 从东的	adv. 向东
 eastern	2	'i:stәn	n. 东方人, 东正教徒	a. 东方的, 向东的, 自东的
@@ -324,7 +324,7 @@ easy chair	1		安乐椅
 easy d	3		轻易得到的性伴侣或阴茎（粗俗双关）
 easy going	1		从容不迫的
 easy lay	1		＝easy make
-easy listening	5		n. 轻松的音乐；舒缓的音乐
+easy listening	1		n. 轻松的音乐；舒缓的音乐
 easy make	1		顺从地与男子发生性关系的女子
 easy mark	2		容易上钩的人
 easy meat	2		轻易到手的猎物,容易上钩的人
@@ -363,41 +363,41 @@ eat with relish	5		津津有味地吃…
 eat-in	10	i:t in	可供堂吃
 eatable	9	'i:tәbl	a. 可以吃的	n. 食物
 eatage	10	'i:tidʒ	n. <英方>(利用草地的)放牧权
-eaten	10	'i:tәn	eat的过去分词
+eaten	1	'i:tәn	eat的过去分词	v. 吃, 腐蚀
 eater	6	'i:tә	n. 吃...的人, 生吃的水果, 美味的水果
-eateries	10	ˈi:təriz	n. <美>餐馆, 食堂( eatery的复数形式 )
-eaters	10	ˈi:təz	n. 吃…的人( eater的复数形式 )
+eateries	6	ˈi:təriz	n. <美>餐馆, 食堂( eatery的复数形式 )
+eaters	6	ˈi:təz	n. 吃…的人( eater的复数形式 )	n. 吃...的人, 生吃的水果, 美味的水果
 eatery	6	'i:tәri	n. 简便饮食店
 eath	10	i:θ, i:ð	a. & adv.<苏格兰>容易的(地)
-eating	3	'i:tiŋ	n. 吃, 食物	a. 侵蚀的, 腐蚀性的
+eating	1	'i:tiŋ	n. 吃, 食物	a. 侵蚀的, 腐蚀性的
 eating apple	3	ˈi:tiŋ ˈæpl	n. 生吃的苹果, 作为水果的苹果
-eating away	3	ˈi:tiŋ əˈwei	腐蚀
+eating away	1	ˈi:tiŋ əˈwei	腐蚀
 eating disorder	3	ˈi:tiŋ disˈɔ:də	饮食性疾病
-eating house	3	ˈi:tiŋ haus	饮食店; 馆子; 饭铺; 餐馆
-eating joint	3		小饭馆
-eating out	3		外出就餐
-eating place	3	ˈi:tiŋ pleis	公共饮食行业
+eating house	1	ˈi:tiŋ haus	饮食店; 馆子; 饭铺; 餐馆
+eating joint	2		小饭馆
+eating out	1		外出就餐
+eating place	1	ˈi:tiŋ pleis	公共饮食行业
 eating-place	10	'i:tiŋ'pleis	n. 饮食店
 eaton	6	'i:tn	n. 伊顿（姓氏））
-eats	8	i:ts	abbr. 设备准确度测试站（Equipment Accuracy Test Station）
+eats	1	i:ts	abbr. 设备准确度测试站（Equipment Accuracy Test Station）
 eau	8	әu	[医] 水
 eaudevie	10	'әudvi	白兰地酒
 eaux	10	әj	eau 的复数
 eave	6	i:v	n. 屋檐
-eaves	10	i:vz	pl. 屋檐
+eaves	6	i:vz	pl. 屋檐
 eavesdrop	6	'i:vzdrɒp	v. 偷听	n. 屋檐水, 偷听
-eavesdropped	10	ˈi:vzˌdrɔpt	v. 偷听（别人的谈话）( eavesdrop的过去式和过去分词 )
+eavesdropped	6	ˈi:vzˌdrɔpt	v. 偷听（别人的谈话）( eavesdrop的过去式和过去分词 )
 eavesdropper	8	'i:vzdrɒpә	n. 偷听者
-eavesdroppers	10	'i:vz,drɔpə	n. 偷听者
-eavesdropping	7	'i:vzdrɒpiŋ	n. 偷听	[法] 窃听罪, 偷听
-eavesdrops	10	ˈi:vzˌdrɔps	n. 偷听（别人的谈话）( eavesdrop的名词复数 )	v. 偷听（别人的谈话）( eavesdrop的第三人称单数 )
+eavesdroppers	8	'i:vz,drɔpə	n. 偷听者
+eavesdropping	6	'i:vzdrɒpiŋ	n. 偷听	[法] 窃听罪, 偷听
+eavesdrops	6	ˈi:vzˌdrɔps	n. 偷听（别人的谈话）( eavesdrop的名词复数 )	v. 偷听（别人的谈话）( eavesdrop的第三人称单数 )
 ]=])
 B("eb", [=[
 eb	8	eb	abbr. 电子束（Electron Beam）
 ebb	6	eb	n. 退潮, 衰退	vi. 潮退, 衰退
-ebbed	10	ebd	v. （指潮水）退( ebb的过去式和过去分词 ); 落; 减少; 衰落
-ebbing	9	ebɪŋ	v. （指潮水）退( ebb的现在分词 ); 落; 减少; 衰落
-ebbs	10	ebz	n. 退潮( ebb的名词复数 ); 落潮; 衰退	v. （指潮水）退( ebb的第三人称单数 ); 落; 减少; 衰落
+ebbed	6	ebd	v. （指潮水）退( ebb的过去式和过去分词 ); 落; 减少; 衰落
+ebbing	8	ebɪŋ	v. （指潮水）退( ebb的现在分词 ); 落; 减少; 衰落
+ebbs	6	ebz	n. 退潮( ebb的名词复数 ); 落潮; 衰退	v. （指潮水）退( ebb的第三人称单数 ); 落; 减少; 衰落
 ebelmenite	10	'ebәlmә,nait	钾硬锰矿
 eben	10	'ebәn	n. 埃本（等于Ebenezer, 男子名）
 ebeneous	10	'ebә,niәs	漆黑的
@@ -410,7 +410,7 @@ ebicon	10	'ebәkәn	电子轰击导电性
 ebigite	10	'ebi,^ait	铀钙石
 ebola	10	i'bəulə	n. 埃博拉病毒
 ebon	9	'ebәn	a. 似乌木的
-ebonies	10	'eb(ə)nɪ	a. 乌木制的, 黑檀木制的；似木的, 黑檀木色的	n. 乌木, 黑檀	n. (Ebony)人名；(英)埃博妮
+ebonies	6	'eb(ə)nɪ	a. 乌木制的, 黑檀木制的；似木的, 黑檀木色的	n. 乌木, 黑檀	n. (Ebony)人名；(英)埃博妮
 ebonise	10	'ebәnais	vt.<主英>=ebonize
 ebonite	10	'ebәnait	n. 硬橡胶	[化] 硬质胶; 硬质橡胶
 ebonize	10	'ebәnaiz	vt. 使成乌木色, 使象乌木
@@ -457,7 +457,7 @@ eccenter	10	'eksentә	偏心轮
 eccentric	5	ik'sentrik	n. 怪人, 偏心圆	a. 古怪的, 反常的, 不同圆心的
 eccentrical	10	ik'sentrikәl	a. 古怪	n. 行为古怪的人
 eccentrically	9	ik'sentrikli	adv. 离开中心, 反常地
-eccentricities	10	ˌeksenˈtrɪsɪti:z	n. 古怪行为( eccentricity的名词复数 ); 反常; 怪癖
+eccentricities	6	ˌeksenˈtrɪsɪti:z	n. 古怪行为( eccentricity的名词复数 ); 反常; 怪癖
 eccentricity	6	.eksen'trisiti	n. 古怪, 古怪行为, 怪癖	[化] 偏心度; 偏心距; 偏心率
 eccentropiesis	10	ek,sentrәpai'i:sis	向外压法
 eccephalosis	10	,eksefә'lәusis	穿颅术
@@ -479,7 +479,7 @@ ecclesiastical province	4		教省
 ecclesiastical robe	4	ɪˌkliziˈæstɪkəl rob	法衣
 ecclesiastically	10	ɪkli:s'ɪæstɪklɪ	adv. 基督教地, （与）教会（有关）地	依照教会法式, 教规上
 ecclesiasticism	10	i.kli:zi'æstisizm	n. 恪守教规, 教会主义
-ecclesiastics	10	iˌkli:ziˈæstiks	n. 神职者, 教会, 牧师( ecclesiastic的复数形式 )
+ecclesiastics	9	iˌkli:ziˈæstiks	n. 神职者, 教会, 牧师( ecclesiastic的复数形式 )
 ecclesiolater	10	-tә(r)	n. 教会圣传崇拜者
 ecclesiolatry	10	i,kli:zi'ɔlәtri	n. 教会圣传崇拜
 ecclesiological	8		教会的
@@ -508,7 +508,7 @@ ecg	8		心电图	[医] 心[动]电[流]图
 ecgonine	10	'ek^әni:n	芽子碱, 厄告宁
 echelle	10	ei'ʃel	阶梯(分级)光栅
 echelon	6	'eʃәlɒn	n. 梯形, 梯阵, 梯次编队	vt. 排成梯队	vi. 形成梯队
-echelons	10	ˈeʃəˌlɔnz	n. （机构中的）等级, 阶层( echelon的复数形式 ); （军舰、士兵、飞机等的）梯形编队
+echelons	6	ˈeʃəˌlɔnz	n. （机构中的）等级, 阶层( echelon的复数形式 ); （军舰、士兵、飞机等的）梯形编队
 echeosis	10	,eki'әusis	噪音性神经机能病
 echidna	10	e'kidnә	n. 针鼹鼠
 echidnin	10	i'kidnin	蝰蛇毒素
@@ -552,13 +552,13 @@ echocardiogram	9	'ekәj'kɑ:diә^ræm	n. 心回波图, 超声波心动图
 echocardiograph	10	et'ʃəʊkɑ:dɪəʊɡræf	超声波音动描记器，超声心动描记器，超声心动图仪
 echocardiography	10	,ekәu,kɑ:di'ɔ^rәfi	n. 心回波描记术, 超声波心动描记术
 echocinesis	10	,ekәu'sinәsis	模仿运动
-echoed	10	ˈekəud	v. 重复, 随声附和( echo的过去式和过去分词 ); 类似; 发射（声音等）; 发出回声
-echoes	10	ˈekəuz	n. 回声, 共鸣( echo的名词复数 ); （言语、作风、思想等的）重复; 重复者; [无线电]回波	v. 重复, 随声附和( echo的第三人称单数 ); 类似; 发射（声音等）; 发出回声
+echoed	3	ˈekəud	v. 重复, 随声附和( echo的过去式和过去分词 ); 类似; 发射（声音等）; 发出回声
+echoes	3	ˈekəuz	n. 回声, 共鸣( echo的名词复数 ); （言语、作风、思想等的）重复; 重复者; [无线电]回波	v. 重复, 随声附和( echo的第三人称单数 ); 类似; 发射（声音等）; 发出回声
 echoey	9	'ekəʊiː	共鸣
 echogram	10	'ekәu,^ræm	n. 超声波回声图, 回声深度记录
 echograph	10	'ekәu,^rɑ:f	n. 回声深度记录器
 echoic	10	e'kәuik	a. 拟声的
-echoing	7	'ekәuiŋ	n. 回音；反照现象；呼应
+echoing	3	'ekәuiŋ	n. 回音；反照现象；呼应
 echoism	10	e'kәuizәm	n. 拟声, 形声
 echolalia	9	,ekәu'leiliә	[医] 模仿言语
 echolic	10	e'kɔlik	催产的
@@ -580,18 +580,18 @@ echugin	10	'ekjudʒin	埃库今, 箭毒苷(胶属的一种毒)
 eckrite	10	'ekrait	似钠闪石
 eclair	8	ɪˈkleə(r)	n. <法>一种指形小饼（糖霜衣, 乳酪馅）
 eclaircissement	10	eɪkleə'sɪsəmənt	n. <法>解说, 说明
-eclairs	10	i'kleə(r)	n. （法）一种指形小饼	n. (Eclair)人名；(法)埃克莱尔
+eclairs	8	i'kleə(r)	n. （法）一种指形小饼	n. (Eclair)人名；(法)埃克莱尔
 eclampsia	10	ek'læmpsiә	n. 惊厥	[医] 惊厥, 子痫
 eclampsism	10	e'klæmpsizm	虚性子痫, 产惊
 eclat	9		n. 大成功, 喝采
 eclectic	5	ek'lektik	n. 折衷主义者	a. 选择的, 折衷的
 eclectically	10	ek'lektikәli	adv. 折衷地
 eclecticism	8	ek'lektisizm	n. 折衷派, 折衷主义, 折衷说	[医] 折衷[主义]医学
-eclectics	10	ek'lektiks	综合学派, 折衷学派
+eclectics	5	ek'lektiks	综合学派, 折衷学派
 eclimia	10	i'klimiә	善饥, 食欲过盛
 eclipse	5	i'klips	n. 日食, 月食, (地位名誉等的)消失	vt. 引起日食, 引起月食, 使黯然失色
-eclipses	10	iˈklipsiz	n. （日、月）食( eclipse的名词复数 ); 消失, 黯然失色
-eclipsing	8		v. 重叠（eclipse的现在分词）
+eclipses	5	iˈklipsiz	n. （日、月）食( eclipse的名词复数 ); 消失, 黯然失色
+eclipsing	5		v. 重叠（eclipse的现在分词）	n. 日食, 月食, (地位名誉等的)消失	vt. 引起日食, 引起月食, 使黯然失色
 eclipsis	10	i'klipsis	n. (重要字或音之)略语
 ecliptic	8	i'kliptik	n. 黄道	a. 黄道的, 食的
 ecliptical	10	iˊkliptikәl	a. 蚀的;黄道的
@@ -626,7 +626,7 @@ ecological succession	4	səkˈseʃən	生态演替，生态接续
 ecological terrorism	4	ˌekəˈlɑdʒɪkəl ˈtɛrəˌrɪzəm	（大肆破坏自然资源的）生态恐怖主义（行为）; 以生态恐怖主义行为相威胁
 ecologically	6		adv. 从生态学的观点看
 ecologist	6	i:'kɒlәdʒist	n. 生态学者
-ecologists	10	i:ˈkɔlədʒɪsts	n. 生态学者( ecologist的复数形式 )
+ecologists	6	i:ˈkɔlədʒɪsts	n. 生态学者( ecologist的复数形式 )
 ecology	4	i:'kɒlәdʒi	n. 生态学, 社会生态学	[化] 生态学
 ecomania	10	,i:kәu'meiniә	(=eciomania)[心理]家庭躁狂症
 ecometabolic	10	,ekәu,metә'bɔlik	生态新陈代谢的
@@ -638,32 +638,32 @@ econobox	10	i:kɒ'nəʊbɒks	n. 小型车, 经济型车
 economet	10	,ekә'nɔmet	艾康诺梅特铬镍钢, 镍铬铁合金
 econometric	7	i,kɔnә'metrik	a. 计量经济学的
 econometrician	10	i,kɔnәmә'triʃәn	n. 计量经济学家
-econometrics	9	i.kɒnә'metriks	n. 计量经济学	[经] 计量经济学
+econometrics	7	i.kɒnә'metriks	n. 计量经济学	[经] 计量经济学
 economic	1	.i:kә'nɒmik	a. 经济上的, 实用的, 节省的	[经] 经济的
 economic condition	1	ˌɪkəˈnɔmik kənˈdiʃən	经济情况，经济条件
 economic geology	5	ˌɪkəˈnɔmik dʒiˈɔlədʒi	经济地质（学）
 economic migrant	4		经济移民（以找工作或寻求更高生活水平为目的）
 economic process	1	ˌɪkəˈnɔmik ˈprəuses	经济过程
 economic science	1	ˌɪkəˈnɔmik ˈsaiəns	经济科学
-economic setting	2		经济背景
+economic setting	1		经济背景
 economic theory	1	ˌɪkəˈnɔmik ˈθiəri	经济理论
 economic zone	2		经济区
 economical	5	.i:kә'nɒmikәl	a. 节俭的, 经济的, 合算的	[经] 经济的, 节约的
 economically	4	i:kә'nɔmikәli	adv. 节约地, 不浪费地, 节省地, 节俭地, 在经济上, 在经济学上
 economics	3	.i:kә'nɒmiks	n. 经济学	[经] 经济学
 economicsmism	10	i:'kɔnәmizәm	经济主义
-economies	10	iˈkɔnəmiz	n. 节约( economy的名词复数 ); 经济; 经济情况; 经济结构
+economies	1	iˈkɔnəmiz	n. 节约( economy的名词复数 ); 经济; 经济情况; 经济结构
 economise	7	i'kɔnәmaiz	vi.vt. 节约, 避免浪费, 节省	[经] 节约
 economism	9	i'kɔnәmizәm	n. 经济主义
 economist	3	i:'kɒnәmist	n. 经济学者, 经济家	[经] 经济学家
 economistic	9	i(:)kɔnә'mistik	经济主义的
-economists	10	ɪ'kɒnəmɪsts	n. 经济学家, 经济专家( economist的复数形式 )
+economists	3	ɪ'kɒnəmɪsts	n. 经济学家, 经济专家( economist的复数形式 )
 economization	10	i.kɒnәmai'zeiʃәn	n. 节约, 经济化
 economize	8	i'kɒnәmaiz	v. 节约, 节省, 有效地利用
-economized	10	ɪˈkɔnəˌmaɪzd	v. 节省, 减少开支( economize的过去式和过去分词 )
+economized	8	ɪˈkɔnəˌmaɪzd	v. 节省, 减少开支( economize的过去式和过去分词 )
 economizer	10	i'kɒnәmaizә	n. 节约者, 节约装置	[化] 节油器; 节热器; 省热器; 省煤器; 废气预热器; 废热锅炉
-economizes	10	ɪˈkɔnəˌmaɪziz	n. 节省, 减少开支( economize的名词复数 )	v. 节省, 减少开支( economize的第三人称单数 )
-economizing	10	ɪˈkɔnəˌmaɪzɪŋ	v. 节省, 减少开支( economize的现在分词 )
+economizes	8	ɪˈkɔnəˌmaɪziz	n. 节省, 减少开支( economize的名词复数 )	v. 节省, 减少开支( economize的第三人称单数 )
+economizing	8	ɪˈkɔnəˌmaɪzɪŋ	v. 节省, 减少开支( economize的现在分词 )
 economy	1	i'kɒnәmi	n. 经济, 理财, 节约	[医] 经济, 整体
 economy class	1	iˈkɔnəmi klɑ:s	n. （客机之）经济舱位，二等舱位
 economy-size	10	ɪ'kɒnəmi:s'aɪz	adj. 经济包装的，大包装的
@@ -685,7 +685,7 @@ ecosphere	9	'i:kәu,sfiә	n. [生]生物圈,生态层
 ecossaise	10	e'kɒseɪɪz	苏格兰丝织格子绸
 ecostate	10	i:'kɔsteit	无肋的
 ecosystem	4	'i:kәu.sistәm	n. 生态系统	[医] 生态系
-ecosystems	10	ˈekəʊˌsɪstəmz	n. <生>生态系统( ecosystem的复数形式 )
+ecosystems	4	ˈekəʊˌsɪstəmz	n. <生>生态系统( ecosystem的复数形式 )
 ecotage	10	'ekәtɑ:ʒ	n. (尤指为强调控制污染保护环境的重要性而进行的) 生态破坏演示,污染源破坏演示
 ecotechnology	10	'ekə,tek'nɔlədʒi	n. 生态工法，生态技术
 ecotecture	10	'ekә,tektʃә(r)	n. (使眼前的实际需要服从环境因素的) 生态建筑
@@ -719,7 +719,7 @@ ecru	9	'eikru:	a. 本色的	n. 淡褐色
 ecsc	8		abbr. European Coal and Steel Community 欧洲煤钢联营
 ecsomatics	10	,eksәu'mætiks	体液检验学
 ecstaltic	10	ek'stæltik	离心的
-ecstasies	10	ˈekstəsiz	n. 狂喜( ecstasy的名词复数 ); 出神; 入迷; 迷幻药
+ecstasies	5	ˈekstəsiz	n. 狂喜( ecstasy的名词复数 ); 出神; 入迷; 迷幻药
 ecstasize	10	'ekstәsaiz	vt. 使心醉神迷	vi. 心醉神迷, 入迷
 ecstasy	5	'ekstәsi	n. 狂喜, 心醉神迷, 忘形	[医] 入迷
 ecstatic	5	ik'stætik	n. 狂喜的人	a. 狂喜的
@@ -855,14 +855,14 @@ eddaic	10	e'deiik	a. Edda的变形
 eddas	10	'edə	n. 《埃达》（冰岛诗集）
 eddic	10	'edik	a. 古冰岛诗集的, 古冰岛散文集的
 eddie	4	'edi	n. 埃迪（男子名）
-eddied	10	ˈedi:d	v. 起漩涡, 旋转( eddy的过去式和过去分词 )
-eddies	10	ˈedi:z	n. （水、烟等的）漩涡, 涡流( eddy的名词复数 )	v. 起漩涡, 旋转( eddy的第三人称单数 )
+eddied	7	ˈedi:d	v. 起漩涡, 旋转( eddy的过去式和过去分词 )
+eddies	7	ˈedi:z	n. （水、烟等的）漩涡, 涡流( eddy的名词复数 )	v. 起漩涡, 旋转( eddy的第三人称单数 )
 eddington	9	'ediŋtәn	埃丁顿(姓氏)
 eddish	10	'edɪʃ	n. [英国方言]（刈割后的再生草）
 eddoes	10	ˈedəuz	n. 芋根( eddo的名词复数 )
 eddy	7	'edi	n. 逆流, 漩涡	v. (使)起漩涡
 eddy-current	10	'edi:k'ʌrənt	涡流
-eddying	10	'ediiŋ	涡流, 涡流的形成
+eddying	7	'ediiŋ	涡流, 涡流的形成
 ede	9	ei'dei	n. (Ede)人名；(英)伊德；(德、法、匈、土、瑞典)埃德	abbr. 等效剂量效应；电子设计工程师
 edeagra	10	,ediә'^rɑ:	(=aedoeagra)外生殖器痛
 edeauxe	10	'edә,ɔ:ks	(=aedoeauxe)生殖器肥大
@@ -902,18 +902,18 @@ edge tool	2		利器
 edge up	1	edʒ ʌp	慢慢向上边靠拢
 edge-on	10	'edʒɔn	adv. 边在最前(地)
 edgebone	10	'edʒbәjn	n. (=aitchbone)牛的臀骨,牛的臀骨肉
-edged	8	edʒd	a. 有某种或几种刃的
+edged	1	edʒd	a. 有某种或几种刃的
 edgeless	10	'edʒlis	a. 没刀刃的, 钝的
 edger	10	'edʒә	n. 磨边机；轧边机；刨边机
 edgetrol	10	'edʒtrәul	整边装置
 edgeways	10	'edʒweiz	adv. 以刃向外, 从旁边
 edgewise	9	'edʒwaɪz	adv. 把刀口朝前地; 沿边
 edgeworth	9	'edʒwә:θ	埃奇沃斯(姓氏)
-edgier	10	ˈedʒi:ə	a. 不安的, 易激怒的( edgy的比较级 )
+edgier	6	ˈedʒi:ə	a. 不安的, 易激怒的( edgy的比较级 )	a. 刀口锐利的, 尖利的, 急躁的
 edgily	9	'edʒili	adv. 刀口锐利, 尖利
 edginess	8	'edʒinis	n. 刀口锐利, 急躁
-edging	7	'edʒiŋ	n. 边缘, 边饰
-edgings	10	ˈedʒiŋz	n. 边饰( edging的复数形式 ); 缘饰; 边缘; 流苏
+edging	1	'edʒiŋ	n. 边缘, 边饰
+edgings	1	ˈedʒiŋz	n. 边饰( edging的复数形式 ); 缘饰; 边缘; 流苏
 edgy	6	'edʒi	a. 刀口锐利的, 尖利的, 急躁的
 edh	10	'eð	n. 古日耳曼语字母之一,字母
 edi	8		[计] 电子数据交换
@@ -922,19 +922,19 @@ edible	5	'edibl	n. 食品, 食物	a. 可食用的
 edibleness	10	edɪbl'nes	食用价值
 edict	6	'i:dikt	n. 布告, 法令	[经] 布告, 法令
 edictal	10	i:'diktәl	布告的, 法令的
-edicts	10	ˈi:ˌdɪkts	n. 法令, 敕令, 告示( edict的复数形式 )
+edicts	6	ˈi:ˌdɪkts	n. 法令, 敕令, 告示( edict的复数形式 )
 edicule	10	'edikju:l	小神龛
 edie	6	'i:di	n. 伊迪(Edith的昵称)(f.)
 edifenphos	10	edi'fenfɔs	克瘟散
 edification	8	.edifi'keiʃәn	n. 启迪, 熏陶
 edificatory	10	'edifikәtәri	a. 启迪的, 教诲的, 教导的
 edifice	6	'edifis	n. 大厦, 大建筑物
-edifices	10	ˈedəfɪsiz	n. 大建筑物( edifice的复数形式 )
+edifices	6	ˈedəfɪsiz	n. 大建筑物( edifice的复数形式 )	n. 大厦, 大建筑物
 edificial	10	,edi'fiʃəl	a. edifice的变形
-edified	10	ˈedəˌfaɪd	v. 开导, 启发( edify的过去式和过去分词 )
-edifies	10	ˈedəˌfaɪz	v. 开导, 启发( edify的第三人称单数 )
+edified	8	ˈedəˌfaɪd	v. 开导, 启发( edify的过去式和过去分词 )
+edifies	8	ˈedəˌfaɪz	v. 开导, 启发( edify的第三人称单数 )
 edify	8	'edifai	vt. 启迪, 熏陶, 教诲
-edifying	9	'edifaiiŋ	a. 有教训意味的, 有益的, 教训性的
+edifying	8	'edifaiiŋ	a. 有教训意味的, 有益的, 教训性的
 edile	10	'i:dail	n. (=aedile)营造司(古罗马管理公有建筑物、街道等的官吏)
 edinburgh	2	'edinbәrә	n. 爱丁堡
 edinol	10	'i:dinɔl	盐酸对氨基羟苯甲醇
@@ -946,12 +946,12 @@ edit document source	3		编辑文档源代码
 edit out	3		编辑中删除
 edit suite	4		录像编辑室；影像制作室
 editable	10	'editəbl	a. 可编辑的
-edited	7		v. 编辑（edit的过去式和过去分词）
+edited	3		v. 编辑（edit的过去式和过去分词）	vt. 编辑, 编校, 修订, 剪辑	[计] 编辑; DOS外部命令:该命令是一个用于编辑文本文件的全屏幕编辑程序
 edith	5	'i:diθ	n. 伊迪丝（女子名）
-editing	5	'editiŋ	a. 编辑的
+editing	3	'editiŋ	a. 编辑的
 edition	3	i'diʃәn	n. 版本, 版, 翻版
 editioner	10	ɪ'dɪʃ(ə)n	n. (出版物的)版, 版本；版次；版别；☉(书报等出版物的)一版印刷数
-editions	10	ɪ'dɪʃnz	n. 版次( edition的复数形式 ); （报纸、杂志的）一份; （广播、电视节目的）一期; （书、报、杂志等的）一版印刷总
+editions	3	ɪ'dɪʃnz	n. 版次( edition的复数形式 ); （报纸、杂志的）一份; （广播、电视节目的）一期; （书、报、杂志等的）一版印刷总
 editioprinceps	10	i'diʃiәj'prinseps	<拉>初版(尤指印刷术普及前流传的手稿初次印刷问世的版本)
 editor	2	'editә	n. 编者, 编辑, 主笔, 编辑器, 编辑装置	[计] 编辑器
 editor in chief	2	ˈeditə in tʃi:f	n. 主编，总编辑
@@ -966,12 +966,12 @@ editorialise	10	,edi'tɔ:riәlaiz	vi. 发表社论
 editorialist	8	,edi'tɔ:riәlist	n. 社论撰写人
 editorialization	10	'edi,tɔ:riəlai'zeiʃən; -li'z-	n. editorialize的变形
 editorialize	7	.edi'tɒ:riәlaiz	v. 发表社论, 插入主观评论
-editorialized	10	ediˈtɔ:riəlaizd	v. 发表社论, 插入编者意见( editorialize的过去式和过去分词 )
+editorialized	7	ediˈtɔ:riəlaizd	v. 发表社论, 插入编者意见( editorialize的过去式和过去分词 )
 editorializer	10	edɪ'tɔ:rɪəlaɪzər	社论[编者按语]撰写者
-editorializes	10	ediˈtɔ:riəlaiziz	v. 发表社论, 插入编者意见( editorialize的第三人称单数 )
-editorializing	10	ediˈtɔ:riəlaizɪŋ	v. 发表社论, 插入编者意见( editorialize的现在分词 )
+editorializes	7	ediˈtɔ:riəlaiziz	v. 发表社论, 插入编者意见( editorialize的第三人称单数 )
+editorializing	7	ediˈtɔ:riəlaizɪŋ	v. 发表社论, 插入编者意见( editorialize的现在分词 )
 editorially	8	.edi'tɔ:riәli	adv. 以编辑身份地；以社论形式
-editorials	10	ˌediˈtɔ:riəlz	n. 社论（美）( editorial的复数形式 )
+editorials	4	ˌediˈtɔ:riəlz	n. 社论（美）( editorial的复数形式 )
 editorship	7	'editәʃip	n. 编辑的职位, 编辑工作
 editress	10	'editris	n. 女编辑
 editrix	10	'edɪtrɪks	n. 女编辑, 女编者, 女校对者
@@ -994,10 +994,10 @@ educability	10	.edjukә'biliti	n. 可教育性, 可陶冶性
 educable	8	'edjukәbl	a. 可教育的
 educant	10	'edjukænd	受教育者, 学生
 educate	3	'edjukeit	vt. 教育, 培养, 训练
-educated	4	'edjukeitid	a. 受过教育的, 有教养的
+educated	3	'edjukeitid	a. 受过教育的, 有教养的
 educatee	10	-'keiti:	n. 受教育者
-educates	10	ˈedju:keits	v. 教育( educate的第三人称单数 ); 训练, 培养; 教导, 教养
-educating	9	ˈedju:keitɪŋ	v. 教育( educate的现在分词 ); 训练, 培养; 教导, 教养
+educates	3	ˈedju:keits	v. 教育( educate的第三人称单数 ); 训练, 培养; 教导, 教养
+educating	3	ˈedju:keitɪŋ	v. 教育( educate的现在分词 ); 训练, 培养; 教导, 教养
 education	1	.edju'keiʃәn	n. 教育, 训练, 教育学	[医] 教育, 训练
 education department	1		教育部；教育系
 education secretary	1		教育部长
@@ -1012,17 +1012,17 @@ educationally	7	.edju'keiʃәnli	adv. 教育地, 教育上地, 有关教育地
 educationese	10	'edju:,keiʃә'ni:z	n. 教育界行话(或术语)
 educationism	10	,edju'keiʃənizəm	n. 教育至上主义
 educationist	8	.edju'keiʃәnist	n. 教育家, 教育理论家
-educationists	10	ˌedju(:)ˈkeiʃənists	n. 教育家, 教育理论家( educationist的复数形式 )
+educationists	8	ˌedju(:)ˈkeiʃənists	n. 教育家, 教育理论家( educationist的复数形式 )
 educations	10	edʒʊ'keɪʃnz	n. 教育( education的复数形式 ); 教育学; 教育机构; 有教益的经历
 educative	7	'edjukәtiv	a. 教育的, 教育上的, 教育性的
 educator	3	'edjukeitә	n. 教育家
-educators	10	'edʒʊkeɪtəz	n. （尤指作为一种职业的）教育工作者, 教员, 教师( educator的复数形式 )
+educators	3	'edʒʊkeɪtəz	n. （尤指作为一种职业的）教育工作者, 教员, 教师( educator的复数形式 )
 educatory	10	'edju(:)kәtәri	a. (=educative)教育的, 教育上的
 educe	8	i'dju:s	vt. 引出, 推断出, 使显出
-educed	10	iˈdju:st	v. 引出( educe的过去式和过去分词 ); 唤起或开发出（潜能）; 推断（出）; 从数据中演绎（出）
-educes	10	iˈdju:siz	v. 引出( educe的第三人称单数 ); 唤起或开发出（潜能）; 推断（出）; 从数据中演绎（出）
+educed	8	iˈdju:st	v. 引出( educe的过去式和过去分词 ); 唤起或开发出（潜能）; 推断（出）; 从数据中演绎（出）
+educes	8	iˈdju:siz	v. 引出( educe的第三人称单数 ); 唤起或开发出（潜能）; 推断（出）; 从数据中演绎（出）
 educible	10	i'dju:sәbl	a. 可引出的, 可推断的, 可演绎的
-educing	10	iˈdju:sɪŋ	v. 引出( educe的现在分词 ); 唤起或开发出（潜能）; 推断（出）; 从数据中演绎（出）
+educing	8	iˈdju:sɪŋ	v. 引出( educe的现在分词 ); 唤起或开发出（潜能）; 推断（出）; 从数据中演绎（出）
 educology	10	,edju:'kɔlәdʒi	教学理论研究
 educom	10	ɪ'du:kɒm	abbr. education communications 教育通讯
 educreation	10	,edjukri(:)'eiʃәn	教育创造[创作]
@@ -1061,7 +1061,7 @@ eel	5	i:l	n. 鳗鱼, 鳝鱼
 eel-pout	10	'iːlpaʊt	n. 粘鱼类；绵科鱼
 eelfare	10	'i:lfr	n. 幼鳗群之逆河而上, 一群幼鳗
 eelgrass	9	'i:lgrɑ:s	n. 大叶藻
-eeling	10	'i:liŋ	n. 捕鳗, 捕鳝鱼
+eeling	5	'i:liŋ	n. 捕鳗, 捕鳝鱼
 eellike	10	'i:llaɪk	a. 似鳗的, 行动似鳗的
 eelpot	10	'i:lpɒt	n. 捕鳗用的细颈篮或其他工具
 eelpout	10	'i:lpaut	n. 粘鱼类
@@ -1084,10 +1084,10 @@ efd	10	'efd	abbr. electro fluid dynamics 电流体动力学; excused from duty �
 eff	9	ef	vt. [俚]弄糟
 effable	10	'efәbl	a. 可表达的
 efface	8	i'feis	vt. 抹去, 消除, 忘却
-effaced	10	ɪˈfeɪst	v. 擦掉( efface的过去式和过去分词 ); 抹去; 超越; 使黯然失色
+effaced	8	ɪˈfeɪst	v. 擦掉( efface的过去式和过去分词 ); 抹去; 超越; 使黯然失色
 effacement	9	ɪ'feɪsmənt	n. 抹消, 抹杀
-effaces	10	ɪˈfeɪsiz	v. 擦掉( efface的第三人称单数 ); 抹去; 超越; 使黯然失色
-effacing	10	ɪˈfeɪsɪŋ	v. 擦掉( efface的现在分词 ); 抹去; 超越; 使黯然失色
+effaces	8	ɪˈfeɪsiz	v. 擦掉( efface的第三人称单数 ); 抹去; 超越; 使黯然失色
+effacing	8	ɪˈfeɪsɪŋ	v. 擦掉( efface的现在分词 ); 抹去; 超越; 使黯然失色
 effect	1	i'fekt	n. 结果, 影响, 效果, 印象	vt. 实行, 引起, 完成	[计] 效果
 effect a change	1		引起变化
 effect a purchase	3		购买,买下,做成一桩买卖
@@ -1100,15 +1100,15 @@ effectives	10	ɪ'fektɪvz	n. <美>兵力，兵员; [军事]实际可作战的士
 effectivity	10	i,fek'tivәti	n. 有效, 功效
 effectless	10	ɪ'fektles	无效的
 effector	8	i'fektә	n. 效应器, 效应基因	[计] 格式控制字符
-effects	8		n. 财物, 个人财产	[经] 动产, 财物
+effects	1		n. 财物, 个人财产	[经] 动产, 财物
 effectual	8	i'fektʃuәl	a. 有效果的, 会应验的, 有法律效力的
 effectually	9	i'fektʃuәli	adv. 有效地；全然；实质上
 effectuate	8	i'fektʃueit	vt. 使发生, 实行, 完成
-effectuated	10	iˈfektjueitid	v. 实行, 完成( effectuate的过去式和过去分词 )
-effectuates	10	iˈfektjueits	v. 实行, 完成( effectuate的第三人称单数 )
-effectuating	10	iˈfektjueitɪŋ	v. 实行, 完成( effectuate的现在分词 )
+effectuated	8	iˈfektjueitid	v. 实行, 完成( effectuate的过去式和过去分词 )
+effectuates	8	iˈfektjueits	v. 实行, 完成( effectuate的第三人称单数 )
+effectuating	8	iˈfektjueitɪŋ	v. 实行, 完成( effectuate的现在分词 )
 effectuation	10	i.fektʃu'eiʃәn	n. 招致, 实行, 完成
-effed	10	ef	vt. 弄糟	vi. 滚开；咒骂	abbr. 效应（efficiency）	n. (Eff)人名；(匈)埃夫
+effed	9	ef	vt. 弄糟	vi. 滚开；咒骂	abbr. 效应（efficiency）	n. (Eff)人名；(匈)埃夫
 effeminacies	10	ɪ'femɪnəsɪ	n. 柔弱, 娇气（特指女人）
 effeminacy	9	i'feminәsi	n. 柔弱, 女人气
 effeminate	8	i'feminit	a. 柔弱的, 女人气的
@@ -1122,18 +1122,18 @@ efference	10	'efәrәns	n. 离心；输出
 efferent	9	'efәrәnt	a. 传出的	n. 输出管
 efferentation	10	efәrәn'teiʃәn	输[传]出机能, 离心作用
 effervesce	8	.efә'ves	vi. 冒泡, 泡腾, 兴奋	[医] 起泡, 发气泡
-effervesced	10	ˌefəˈvest	v. 冒气泡, 起泡沫( effervesce的过去式和过去分词 )
+effervesced	8	ˌefəˈvest	v. 冒气泡, 起泡沫( effervesce的过去式和过去分词 )
 effervescence	8	.efә'vesns	n. 冒泡, 欢腾, 兴高采烈	[化] 泡腾; 起泡; 起泡沫
 effervescent	8	.efә'vesnt	a. 冒泡的, 兴奋的, 泡腾的	[医] 泡腾的, 泡腾剂
-effervesces	10	ˌefəˈvesiz	v. 冒气泡, 起泡沫( effervesce的第三人称单数 )
-effervescing	10	ˌefəˈvesɪŋ	v. 冒气泡, 起泡沫( effervesce的现在分词 )
+effervesces	8	ˌefəˈvesiz	v. 冒气泡, 起泡沫( effervesce的第三人称单数 )
+effervescing	8	ˌefəˈvesɪŋ	v. 冒气泡, 起泡沫( effervesce的现在分词 )
 effete	8	i'fi:t	a. 贫瘠的, 枯竭的, 衰微的
 efficacious	7	.efi'keiʃәs	a. 有效的, 灵验的
 efficaciously	10	ˌefə'keɪʃəslɪ	adv. 有效地, 灵验地
 efficaciousness	10	efiˊkeiʃәsnis	n. 有效;灵验
 efficacity	10	efɪ'kæsɪtɪ	n. 效力, 功效
 efficacy	4	'efikәsi	n. 功效, 效力	[医] 效能, 功效, 效验
-efficiencies	10	iˈfiʃənsiz	n. 效率, 效能( efficiency的复数形式 )
+efficiencies	3	iˈfiʃənsiz	n. 效率, 效能( efficiency的复数形式 )
 efficiency	3	i'fiʃәnsi	n. 效率, 效能, 功效	[医] 效率, 效力
 efficiency apartment	3	iˈfiʃənsi əˈpɑ:tmənt	有小厨房和卫生设备的小套公寓房间
 efficiency unit	3	iˈfiʃənsi ˈju:nit	效率单位
@@ -1141,7 +1141,7 @@ efficient	3	i'fiʃәnt	a. 有效率的, 能干的
 efficiently	4	i'fiʃәntli	adv. 生效, 能胜任, 有能力, 效率高, 有效
 effie	10	'efi	n. 埃菲（女子名）
 effigial	10	e'fɪdʒiːəl	a. 肖像的；雕像的；似雕像的；偶像的；模拟像的
-effigies	10	e'fɪdʒɪz	n. （人的）雕像, 模拟像, 肖像( effigy的名词复数 )
+effigies	7	e'fɪdʒɪz	n. （人的）雕像, 模拟像, 肖像( effigy的名词复数 )
 effigurate	10	e'fi^jureit	a. 有一定形状的, 附属部分充分发育的
 effigy	7	'efidʒi	n. 肖像, 雕像
 effing	9	ˈefɪŋ	a. 该死的, 混账的（尤用于生气或恼火时）
@@ -1153,7 +1153,7 @@ effloresces	10	ˌeflɔ:ˈresiz	v. 开花, 风化( effloresce的第三人称单�
 efflorescing	10	ˌeflɔ:ˈresɪŋ	v. 开花, 风化( effloresce的现在分词 )
 effluence	10	'efluәns	n. 流出, 流出物, 射出
 effluent	5	'efluәnt	a. 流出的, 射出的	n. 流出物, 由河湖等流出之水流
-effluents	10	'eflʊənts	n. （注入河里等的）污水, 工业废水( effluent的复数形式 ); （从湖等）流出的水流
+effluents	5	'eflʊənts	n. （注入河里等的）污水, 工业废水( effluent的复数形式 ); （从湖等）流出的水流
 effluvia	9	i'flu:vjә	[医] 泄出, 排出, 排出物, 臭气
 effluvial	10	i'flu:viәl	a. 恶臭的
 effluvium	9	i'flu:viәm	n. 臭气, 恶臭, 废料	[医] 泄出, 排出, 排出物, 臭气
@@ -1165,7 +1165,7 @@ effortlessly	6	'efətləslɪ	adv. 不作努力地, 不费力地
 effortlessness	9		n. effortless的变形
 effronteries	10	ɪˈfrʌntəri:z	n. 厚颜无耻, 无礼（的行为）( effrontery的名词复数 )
 effrontery	8	i'frʌntәri	n. 厚颜无耻
-effs	10	ef	vt. 弄糟	vi. 滚开；咒骂	abbr. 效应（efficiency）	n. (Eff)人名；(匈)埃夫
+effs	9	ef	vt. 弄糟	vi. 滚开；咒骂	abbr. 效应（efficiency）	n. (Eff)人名；(匈)埃夫
 effulge	10	i'fʌldʒ	v. 闪闪发亮, 照耀
 effulged	10	ɪ'fʌldʒ	vt. 照耀；使闪闪发亮	vi. 闪闪发亮
 effulgence	9	i'fʌldʒәns	n. 光辉, 灿烂
@@ -1177,7 +1177,7 @@ effused	10	iˈfju:zd	v. 涌出, 流出, 泻出( effuse的过去式和过去分�
 effuses	10	iˈfju:ziz	v. 涌出, 流出, 泻出( effuse的第三人称单数 )
 effusing	10	iˈfju:zɪŋ	v. 涌出, 流出, 泻出( effuse的现在分词 )
 effusion	7	i'fju:ʒәn	n. 流出物, 泻出	[化] 泻流; 渗透; 隙透
-effusions	10	ɪf'ju:ʒnz	n. 流出, 喷出( effusion的复数形式 )
+effusions	7	ɪf'ju:ʒnz	n. 流出, 喷出( effusion的复数形式 )
 effusive	7	i'fju:siv	a. 感情横溢的, 奔放的, 流出的
 effusively	9	ɪ'fju:sɪvlɪ	adv. 变溢地, 热情洋溢地
 effusiveness	10	iˊfjuːsivnis	n. 吐露;唠叨
@@ -1203,9 +1203,9 @@ egc	10	'ek	abbr. electrogalvanized coated 电镀锌的; enterotoxin gene cluster
 egerton	8		n. (Egerton)人名；(英)埃杰顿
 egest	10	i:'gest	vt. 排泄	[医] 排泄, 排出
 egesta	10	i:'dʒestә	n. 排泄物
-egested	10	i:ˈdʒestid	v. 排泄( egest的过去式和过去分词 )
-egesting	10	i:ˈdʒestɪŋ	v. 排泄( egest的现在分词 )
-egests	10	i:ˈdʒests	v. 排泄( egest的第三人称单数 )
+egested	10	i:ˈdʒestid	v. 排泄( egest的过去式和过去分词 )	vt. 排泄	[医] 排泄, 排出
+egesting	10	i:ˈdʒestɪŋ	v. 排泄( egest的现在分词 )	vt. 排泄	[医] 排泄, 排出
+egests	10	i:ˈdʒests	v. 排泄( egest的第三人称单数 )	vt. 排泄	[医] 排泄, 排出
 egf	8		abbr. 上表皮生长因素（Epidermal Growth Factor）
 egg	2	eg	n. 蛋, 卵	vt. 挑唆, 煽动, 调蛋黄
 egg case	2	eɡ keis	卵鞘; 蛋箱
@@ -1236,15 +1236,15 @@ eggfruit	10	eɡf'ru:t	蛋黄果
 egghead	8	'eghed	n. 有知识的人, 受过高等教育的人, 自以为有大学问的人
 eggheaded	10	'e^,hedid	a. 书呆子的,书生气十足的
 eggheadedness	10	'eɡhedɪdnəs	n. 书呆子
-eggheads	10	ˈeɡhedz	n. 有知识者, 受过高等教育的人, 理论家( egghead的复数形式 )
+eggheads	8	ˈeɡhedz	n. 有知识者, 受过高等教育的人, 理论家( egghead的复数形式 )
 eggler	10	'eɡlə	abbr. egg+dealer (an egg dealer) 鸡蛋经销商
 eggless	10	'eɡlɪs	不产卵的
 eggleston	9		n. (Eggleston)人名；(英)埃格尔斯顿
 eggnog	8	ˈegnɒg	n. （—杯）蛋奶酒; 蛋酒
 eggplant	5	'egplɑ:nt	n. 茄子
-eggplants	10	'eɡplɑ:nts	n. 茄子( eggplant的复数形式 )
+eggplants	5	'eɡplɑ:nts	n. 茄子( eggplant的复数形式 )	n. 茄子
 eggshell	7	'egʃel	n. 蛋壳
-eggshells	10	ˈeɡʃelz	n. 蛋壳, 易碎的东西( eggshell的复数形式 )
+eggshells	7	ˈeɡʃelz	n. 蛋壳, 易碎的东西( eggshell的复数形式 )
 eggwhites	10	ˈeɡwaits	n. 蛋白
 eggy	9	ˈeɡi	a. 含有（打过的）蛋的； 有蛋的味道的
 egis	10	'i:dʒis	n. 保护, 维护
@@ -1266,13 +1266,13 @@ egoist	9	'egәuist	n. 自我主义者, 利己主义者
 egoistic	9	.egәu'istik	a. 自我中心的, 自私自利的
 egoistical	10	.egәu'istikәl	a. 自我中心的, 自私自利的
 egoistically	10	.egәu'istikli	adv. 利己地, 任性地
-egoists	10	ˈi:ɡəuists	n. 自我主义者( egoist的复数形式 )
+egoists	9	ˈi:ɡəuists	n. 自我主义者( egoist的复数形式 )	n. 自我主义者, 利己主义者
 egomania	9	.egәu'meiniә	n. 极端利己, 自大狂	[医] 利己狂, 自尊癖
 egomaniac	8	,i:^әj'meinjæk,,e^-	n. 极端利己主义者
 egomaniacal	9	,i:^әjmә'naiәkәl	a. 极端利己的
 egomaniacally	10	eɡəʊmə'naɪəklɪ	adv. 极端利己地
 egon	8		埃贡（人名）
-egos	10	ˈeɡəuz	n. 自我, 自尊, 自负( ego的复数形式 )
+egos	4	ˈeɡəuz	n. 自我, 自尊, 自负( ego的复数形式 )
 egotism	8	'egәutizm	n. 自我中心癖, 自负	[医] 利己主义, 唯我主义
 egotist	8	'egәutist	n. 自我中心主义者
 egotistic	9	.egәu'tistik	a. 自我本位的, 自负的
@@ -1286,7 +1286,7 @@ egre	10	'i:ɡri:	涨潮
 egregious	6	i'gri:dʒiәs	a. 异乎寻常的, 过分的, 惊人的
 egregiously	8	ɪɡ'ri:dʒɪəəslɪ	adv. 过份地, 卓越地
 egress	8	'i:gres	n. 出口, 外出	vi. 外出
-egresses	10	'iːgres	n. 外出；出口	vi. 外出	vt. 使外出
+egresses	8	'iːgres	n. 外出；出口	vi. 外出	vt. 使外出
 egression	10	i:'greʃәn	n. 外出
 egret	7	'i:gret	n. 白鹭
 eguttulate	10	i'^ʌtjjleit,-lit	a. 无斑点的
@@ -1311,7 +1311,7 @@ eicosanoid	10	nɔɪd	n. 类二十烷酸; [医]廿〔烷〕类：从廿〔烷〕�
 eide	10	'edɛi	增强型IDE接口
 eider	8	'aidә	n. 绒鸭, 绒鸭绒
 eiderdown	8	'aidәdaun	n. 鸭绒, 鸭绒被
-eiderdowns	10	ˈaidədaunz	n. 鸭的绒毛, 鸭绒被( eiderdown的复数形式 )
+eiderdowns	8	ˈaidədaunz	n. 鸭的绒毛, 鸭绒被( eiderdown的复数形式 )
 eidetic	9	ai'detik	a. 极为逼真的	[医] 旧事物重见力的
 eidetically	10	'aɪdtɪklɪ	adv. 特别逼真地, 仍在眼前的
 eidograph	10	'aidәj^rɑ:f;-^ræf	n. 缩放绘图仪
@@ -1378,7 +1378,7 @@ eisegesis	10	,aisә'dʒi:sis	n. 肆意诠释,牵强附会
 eisenhower	6	'aizәn.hauә	n. 艾森豪威尔
 eisenstein	9		n. (Eisenstein)人名；(德、罗、捷)艾森施泰因；(英)艾森斯坦	艾森斯坦
 eisteddfod	9	ais'teðvɒd	n. 诗人, 音乐家大会
-eisteddfods	10	aisˈtedvɔdz	n. 诗人, 音乐家, 大会( eisteddfod的复数形式 )
+eisteddfods	9	aisˈtedvɔdz	n. 诗人, 音乐家, 大会( eisteddfod的复数形式 )
 either	1	'i:ðә	a. (两者之中)任一的, (两者之中)各一的	pron. (两者之中)任一	conj. 或, 要么
 either or	1	ˈaiðə ɔ:	adv. 不是…就是…，…或…，要么…要么…
 either robe	4		僧侣;律师
@@ -1388,9 +1388,9 @@ either-or	10	'aiðәr'ɔ:(r);'i:-	a. 两者择一, 两者择一的, 非此即彼
 B("ej", [=[
 ej	9		n. 电喷射穿孔
 ejaculate	8	i'dʒækjuleit	vt. 突然说出, 射出	vi. 射出, 射精	n. 精液
-ejaculated	10	ɪˈdʒækjəˌleɪtid	v. 突然说出( ejaculate的过去式和过去分词 ); 射出（液体）
-ejaculates	10	ɪˈdʒækjəˌleɪts	n. 射出( ejaculate的名词复数 ); 突然的喊出; 射出者; 射出器	v. 突然说出( ejaculate的第三人称单数 ); 射出（液体）
-ejaculating	10	ɪˈdʒækjəˌleɪtɪŋ	v. 突然说出( ejaculate的现在分词 ); 射出（液体）
+ejaculated	8	ɪˈdʒækjəˌleɪtid	v. 突然说出( ejaculate的过去式和过去分词 ); 射出（液体）
+ejaculates	8	ɪˈdʒækjəˌleɪts	n. 射出( ejaculate的名词复数 ); 突然的喊出; 射出者; 射出器	v. 突然说出( ejaculate的第三人称单数 ); 射出（液体）
+ejaculating	8	ɪˈdʒækjəˌleɪtɪŋ	v. 突然说出( ejaculate的现在分词 ); 射出（液体）
 ejaculation	7	i.dʒækju'leiʃәn	n. 突然说出, 射出, 射精	[医] 射精
 ejaculator	10	i'dʒækjuleitә	n. 突然叫喊的人, 射出者	[医] 射出者
 ejaculatorium	10	i,dʒækjjlә'tɔ: riәm	排精室
@@ -1398,20 +1398,20 @@ ejaculatory	9	i'dʒækjulәtәri	a. 突然喊叫的, 感叹的, 射出用的	[�
 eject	5	i'dʒekt	vt. 逐放, 放逐, 喷射	[化] 排出
 ejecta	8	i'dʒektә	n. 喷出物, 渣, 废物	[医] 排出物
 ejectable	10	i'dʒektәbl	a. 驱逐的, 排泄的
-ejected	9		a. 射出的；被放出的；被驱逐的
+ejected	5		a. 射出的；被放出的；被驱逐的
 ejection	7	i'dʒekʃәn	n. 驱逐, 喷出, 排出物	[化] 排出
 ejective	10	i'dʒektiv	a. 放出的, 喷出的, 驱逐的
 ejectment	10	i'dʒektmәnt	n. 放逐, (租用权等的)剥夺
 ejector	9	i'dʒektә	n. 驱逐者, 排出器, 放出器	[化] 喷射泵; 喷射器
-ejects	10	iˈdʒekts	v. 弹出, 喷出, 排出( eject的第三人称单数 ); 逐出; （飞机坠毁前从弹射座椅）弹出
+ejects	5	iˈdʒekts	v. 弹出, 喷出, 排出( eject的第三人称单数 ); 逐出; （飞机坠毁前从弹射座椅）弹出
 ejidatario	10	e,hiːðɑː'tɑːɪɔː	n. [西班牙语] (墨西哥)合作农场的农民(或工人)；(墨西哥)村社的村民
 ejido	8	e'hi:ðәj	n. (墨西哥的)合作农场
 ]=])
 B("ek", [=[
 ek	8		柯达公司
 eke	7	i:k	vt. 补充, 增加
-eked	10	i:kt	v. （靠节省用量）使…的供应持久( eke的过去式和过去分词 ); 节约使用; 竭力维持生计; 勉强度日
-ekes	10	i:ks	v. （靠节省用量）使…的供应持久( eke的第三人称单数 ); 节约使用; 竭力维持生计; 勉强度日
+eked	8	i:kt	v. （靠节省用量）使…的供应持久( eke的过去式和过去分词 ); 节约使用; 竭力维持生计; 勉强度日
+ekes	7	i:ks	v. （靠节省用量）使…的供应持久( eke的第三人称单数 ); 节约使用; 竭力维持生计; 勉强度日
 ekistic	10	i:'kistik	a. ekistics的变形
 ekistics	10	i:'kistiks	n. 城高及区域的规划学
 ekka	10	'ekɑ:	n. <印>一马两轮单座马车
@@ -1425,10 +1425,10 @@ B("el", [=[
 el	4	el	abbr. 预期损失（Expected Loss）
 elaborate	4	i'læbәreit	a. 精细的, 详尽的, 精心计划(或制作)的	vt. 详细地说明, 用心地制作, 发挥	vi. 变复杂, 作详细说明
 elaborate on	4		详细说明
-elaborated	9	iˈlæbəreitid	v. 详尽说明( elaborate的过去式和过去分词 ); 变得复杂; 详细制定; 详尽阐述
+elaborated	4	iˈlæbəreitid	v. 详尽说明( elaborate的过去式和过去分词 ); 变得复杂; 详细制定; 详尽阐述
 elaborately	6	i'læbәreitli	adv. 苦心经营地, 精巧地
 elaborateness	10	iˊlæbәritnis	n. 尽心竭力;精巧
-elaborating	10	iˈlæbəreitɪŋ	v. 详尽说明( elaborate的现在分词 ); 变得复杂; 详细制定; 详尽阐述
+elaborating	4	iˈlæbəreitɪŋ	v. 详尽说明( elaborate的现在分词 ); 变得复杂; 详细制定; 详尽阐述
 elaboration	6	i.læbә'reiʃәn	n. 苦心经营, 精巧	[计] 确立
 elaborative	9	i'læbәrәtiv	a. 详尽的, 精心制作的, 煞费苦心的
 elaeolite	10	i:li':əʊlaɪt	脂光石
@@ -1442,9 +1442,9 @@ elaphine	10	ɪlɑ:'fi:n	a. 红鹿的, 似红鹿的
 elapid	10	'elәpid	n. 眼镜蛇
 elapine	10	'eləpid;-pain	【脊椎动物】	n. 眼镜蛇 (Elapidae)	a. 眼镜蛇的；眼镜蛇科(Elapidae)的(包括眼镜蛇、小尾眼镜蛇)；类似眼镜蛇的
 elapse	5	i'læps	vi. 逝去, 过去	n. 逝去, 过去
-elapsed	8		v. 时间过去；消逝（elapse的过去分词）
-elapses	10	iˈlæpsiz	v. （时间）消逝, 过去( elapse的第三人称单数 )
-elapsing	10	iˈlæpsɪŋ	v. （时间）消逝, 过去( elapse的现在分词 )
+elapsed	5		v. 时间过去；消逝（elapse的过去分词）	vi. 逝去, 过去	n. 逝去, 过去
+elapses	5	iˈlæpsiz	v. （时间）消逝, 过去( elapse的第三人称单数 )
+elapsing	5	iˈlæpsɪŋ	v. （时间）消逝, 过去( elapse的现在分词 )
 elasmobranch	10	i'læsmәubræŋk	n. 板鳃亚纲的鱼
 elasmobranchiate	10	ɪlæz'məʊbrænkɪeɪt	n. 软骨鱼类或纲鱼	a. 软骨鱼类或纲的
 elasmosaurus	10	i,læzməu'sɔ:rəs	n. 板龙（中生代白垩纪北美洲的爬行动物）；薄片龙（一种古代生物）
@@ -1466,8 +1466,8 @@ elated	6	i'leitid	a. 兴高采烈的
 elatedly	10	i'leitidli	adv. 兴高采烈地
 elater	10	'elәtә	n. 弹丝, 弹虫, 叩头虫	[医] 弹丝(植物)
 elaterite	10	i'lætәrait	n. 弹性沥青
-elates	10	ɪˈleɪts	v. 使高兴, 使得意( elate的第三人称单数 )
-elating	10	ɪˈleɪtɪŋ	v. 使高兴, 使得意( elate的现在分词 )
+elates	9	ɪˈleɪts	v. 使高兴, 使得意( elate的第三人称单数 )
+elating	9	ɪˈleɪtɪŋ	v. 使高兴, 使得意( elate的现在分词 )
 elation	6	i'leiʃәn	n. 得意洋洋, 兴高采烈	[医] 得意[洋洋], 高兴
 elative	10	'ələtɪv	n. 从格	a. 从格的
 elba	9	'elbә	n. 厄尔巴岛（意大利西岸的岛屿）
@@ -1479,18 +1479,18 @@ elbow tag	4		在共用扶手的影院里，悄悄让手臂碰到邻座手臂的�
 elbow-to-elbow	10	ˈelbəu tu: ˈelbəu	摩肩接踵地，紧挨着
 elbowboard	10	'elbəʊbɔ:d	n. 窗台板
 elbowchair	10	'elbәutʃєә	n. 扶手椅子
-elbowing	10	ˈelbəuɪŋ	n. 打拐子	v. 用肘推, 用肘挤( elbow的现在分词 )
+elbowing	3	ˈelbəuɪŋ	n. 打拐子	v. 用肘推, 用肘挤( elbow的现在分词 )
 elbowroom	9		n. 自由活动的余地, 自由行动的机会
-elbows	10	ˈelbəuz	n. 肘( elbow的名词复数 ); （衣服的）肘部; （衣服的）肘部; （管子、烟囱等的）弯处	v. 用肘推, 用肘挤( elbow的第三人称单数 )
+elbows	3	ˈelbəuz	n. 肘( elbow的名词复数 ); （衣服的）肘部; （衣服的）肘部; （管子、烟囱等的）弯处	v. 用肘推, 用肘挤( elbow的第三人称单数 )
 eld	10	eld	n. <古>高龄, 古代,古人
 elder	4	'eldә	n. 年长者, 老人, 前辈	a. 年长的, 资深的
 elder hand	4		＝eldest hand
-elderberries	10	ˈeldəˌberi:z	n. 接骨木, 接骨木果( elderberry的复数形式 )
+elderberries	8	ˈeldəˌberi:z	n. 接骨木, 接骨木果( elderberry的复数形式 )
 elderberry	8	'eldә.beri	n. 接骨木属植物
 eldercare	9		n. 六十五岁以上穷苦老人的医疗照顾
 elderflower	9		接骨木花（用于制作果酒等饮料）
 elderly	2	'eldәli	a. 过了中年的, 稍老的
-elders	10	ˈeldəz	n. （某些基督教会中的）长老( elder的复数形式 ); 长辈; 比我年长的人; 接骨木
+elders	4	ˈeldəz	n. （某些基督教会中的）长老( elder的复数形式 ); 长辈; 比我年长的人; 接骨木
 eldership	10	'eldәʃip	n. 长老的地位, 长老的职责
 eldest	4	'eldist	a. 最年长的, 排行中第一的	n. 最年长者, 排行中第一者
 elding	10	'eldiŋ	n. <英方>燃料
@@ -1505,17 +1505,17 @@ elect by ballot	3		投票选举
 elect-ion	10	ɪ'lekʃ(ə)n	n. 选举；当选；选择权；上帝的选拔
 electability	10	ɪ,lektə'bɪlətɪ	n. (有)被选任的可能性
 electable	10	i'lektәbl	a. 有候选资格的
-elected	4	i'lektid	vt. 选举, 推选
-elected official	4		当选官员
-electing	10	iˈlektɪŋ	v. （进行）选举( elect的现在分词 ); 推举; 选择; 决定（做某事）
+elected	2	i'lektid	vt. 选举, 推选
+elected official	2		当选官员
+electing	2	iˈlektɪŋ	v. （进行）选举( elect的现在分词 ); 推举; 选择; 决定（做某事）
 election	1	i'lekʃәn	n. 选举, 当选, 选择权	[法] 选举, 当选
 election commission	1	iˈlekʃən kəˈmiʃən	选举调查委员会
 election district	2		选区
 election fraud	3		选举舞弊
 electioneer	8	i.lekʃә'niә	vi. 从事选举活动	n. 从事选举活动的人
-electioneered	10	ilekʃəˈniəd	v. 从事选举活动( electioneer的过去式和过去分词 )
-electioneering	9		n. 竞选活动, 拉选票活动	[法] 竞选, 助选
-electioneers	10	ilekʃəˈniəz	v. 从事选举活动( electioneer的第三人称单数 )
+electioneered	8	ilekʃəˈniəd	v. 从事选举活动( electioneer的过去式和过去分词 )
+electioneering	8		n. 竞选活动, 拉选票活动	[法] 竞选, 助选
+electioneers	8	ilekʃəˈniəz	v. 从事选举活动( electioneer的第三人称单数 )
 elective	6	i'lektiv	a. 选举的, 根据选举的, 选修的	n. 选修课程
 electively	10	e'lektɪvlɪ	adv. 选举地, 可选地
 elector	5	i'lektә	n. 有选举权的人, 选举人	[法] 有选举权者, 合格选举人
@@ -1524,9 +1524,9 @@ electoral roll	3	ɪˈlektərəl rəul	n. 选民名册
 electoralism	10	e'lektərəlɪzəm	n. 选票至上主义
 electorally	8	i'lektərəli	adv. 从选举方面来讲（electoral的副词形式）
 electorate	4	i'lektәrit	n. 选民, 有选举权者, 选区	[法] 选民, 选举团, 选区
-electorates	10	iˈlektərits	n. 全体选民( electorate的复数形式 )
+electorates	4	iˈlektərits	n. 全体选民( electorate的复数形式 )
 electorial	10	ɪ,lek'tɔːrɪəl	a. ＝ electoral
-electors	10	ɪˈlektəz	n. 有选举权的人, 选民( elector的复数形式 )
+electors	5	ɪˈlektəz	n. 有选举权的人, 选民( elector的复数形式 )
 electorship	10	ɪ'lektəʃɪp	n. (美国)选举团成员的地位(或官职)
 electra	9	i'lektrә	n. 多区无线电导航系统
 electress	10	i'lektris	n. 女选举人, 有选举权的女人	[法] 女选民
@@ -1578,16 +1578,16 @@ electrical source	3		电源
 electrical switch	3		电子开关
 electrically	6	i'lektrikәli	adv. 电力地；有关电地
 electrician	6	.ilek'triʃәn	n. 电学家, 电气技师, 电工	[化] 电工; 电气工人
-electricians	10	elekt'rɪʃnz	n. 电工, 电气专家( electrician的复数形式 )
+electricians	6	elekt'rɪʃnz	n. 电工, 电气专家( electrician的复数形式 )
 electricities	10	ilekˈtrisitiz	n. 电( electricity的名词复数 ); 热情; 强烈的感情; 激动
 electricity	3	.ilek'trisiti	n. 电, 电流, 电学, 热情, 电力供应	[化] 电学; 电
 electrides	10	i'lektrid	n. 电子化合物
 electriferous	10	i,lek'trifәrәs,,i:lek-	a. 带电的, 传电的
 electrification	7	i.lektrifi'keiʃәn	n. 起电, 带电, 电气化	[化] 起电
-electrified	8	ɪ'lektrɪfaɪd	v. 使电气化( electrify的过去式和过去分词 ); 使兴奋
-electrifies	10	ɪˈlektrəˌfaɪz	v. 使电气化( electrify的第三人称单数 ); 使兴奋
+electrified	7	ɪ'lektrɪfaɪd	v. 使电气化( electrify的过去式和过去分词 ); 使兴奋
+electrifies	7	ɪˈlektrəˌfaɪz	v. 使电气化( electrify的第三人称单数 ); 使兴奋
 electrify	7	i'lektrifai	vt. 通电, 上电, 使带电, 使电气化	[医] 起电, 带电
-electrifying	8	i'lektrifaiiŋ	a. 令人振奋的；惊人的
+electrifying	7	i'lektrifaiiŋ	a. 令人振奋的；惊人的
 electrize	10	i'lektraiz	vt. 使起电, 使电气化	[电] 电极化
 electrizing	10	i'lektraiz	vt. 充电；使起电；使电气化
 electro	9	i'lektrәu	n. 电镀物品
@@ -1606,16 +1606,16 @@ electrochemistry	9	i,lektrәj'kemistri	n. 电化学	[计] 电化学
 electrochromatic	10	e,lektrəʊkrəʊ'mætɪk	电致变色
 electrochromic	9	elektrəʊk'rəʊmɪk	电致色
 electrocute	7	i'lektrәkju:t	vt. 以电椅处死, 以电击杀死, 通电致死	[法] 施以电刑, 误触电致死
-electrocuted	9	ilektrəkju:tid	v. <美>处电刑, 触电致死( electrocute的过去式和过去分词 )
-electrocutes	10	ilektrəkju:ts	v. <美>处电刑, 触电致死( electrocute的第三人称单数 )
-electrocuting	10	ilektrəkju:tɪŋ	v. <美>处电刑, 触电致死( electrocute的现在分词 )
+electrocuted	7	ilektrəkju:tid	v. <美>处电刑, 触电致死( electrocute的过去式和过去分词 )
+electrocutes	7	ilektrəkju:ts	v. <美>处电刑, 触电致死( electrocute的第三人称单数 )
+electrocuting	7	ilektrəkju:tɪŋ	v. <美>处电刑, 触电致死( electrocute的现在分词 )
 electrocution	8	i.lektrә'kju:ʃәn	n. 电刑, 电死	[医] 触电死
 electrocutioner	10	i,lektrə'kju:ʃən	n. electrocute的变形
 electrode	5	i'lektrәud	n. 电极	[化] 电极; 焊条; 电焊条
 electrodelic	10	i,lektrәj'delik	a. 灯光致幻的( 指用电灯光造成心理幻觉的)
 electrodeposit	10	i.lektrәudi'pɒzit	vt. 电沉积	n. 电沉淀物
 electrodermal	9	i,lektrәj'd\\\\:mәl	a. [生理]皮(肤)电活动的, 皮电性质的
-electrodes	10	e'lektrəʊdz	n. 电极( electrode的复数形式 )
+electrodes	5	e'lektrəʊdz	n. 电极( electrode的复数形式 )	n. 电极	[化] 电极; 焊条; 电焊条
 electrodialysis	10	i,lektrәjdai'ælisis	n. 电渗析	[化] 电渗析
 electroduct	10	i'lektrәjdʌkt	n. 电线(或电缆等)的管道
 electrodynamic	9	i,lektrәjdai'næmik	a. 电力学的	[电] 电动
@@ -1638,7 +1638,7 @@ electrology	10	i,lek'trɔlәdʒi	n. 电学,电疗学(法)
 electrolyse	10	i,lektrәlaiz	vt. 电解
 electrolysis	8	.ilek'trɒlisis	n. 电分解, 电解, 以电针除痣	[化] 电解
 electrolyte	7	i'lektrәlait	n. 电解物, 电解质, 电解液	[化] 电解质
-electrolytes	10	ɪ'lektrəˌlaɪts	n. <化>电解液, 电解质( electrolyte的复数形式 )
+electrolytes	7	ɪ'lektrəˌlaɪts	n. <化>电解液, 电解质( electrolyte的复数形式 )
 electrolytic	9	i.lektrә'litik	a. 电解的, 电解质的	[医] 电解的
 electrolytical	10	i,lektrәj'litikәl	a. (=electrolytic)电解质的
 electrolytically	10	ilektrouˊlitikәl	adv. 以电解
@@ -1648,9 +1648,9 @@ electrolyzed	10	ɪˈlektrəˌlaɪzd	v. 电解( electrolyze的过去式和过去�
 electrolyzing	10	ɪˈlektrəˌlaɪzɪŋ	v. 电解( electrolyze的现在分词 ); 用电蚀法除去（毛等）
 electromagnet	8	i.lektrәu'mægnit	n. 电磁石	[化] 电磁体; 电磁铁
 electromagnetic	5	ilektrәj'mæ^nitik	a. 电磁的, 由电磁石产生的	[电] 电磁的
-electromagnetics	9	i,lektrәjmæ^'netiks	n. 电磁学	[计] 电磁学
+electromagnetics	5	i,lektrәjmæ^'netiks	n. 电磁学	[计] 电磁学
 electromagnetism	8	ilektrәj'mæ^nitiz(ә)m	n. 电磁, 电磁学	[化] 电磁学
-electromagnets	10	ɪˌlektrəʊˈmægnɪts	n. <物>电磁体, 电磁铁( electromagnet的复数形式 )
+electromagnets	8	ɪˌlektrəʊˈmægnɪts	n. <物>电磁体, 电磁铁( electromagnet的复数形式 )
 electromechanical	8	i,lektrәjmi'kænikәl	a. 电机的, 电机学的	[计] 机电的
 electrometer	10	.ilek'trɒmitә	n. 静电计	[化] 静电计
 electrometric	10	i,lektrә'metrik	a. 电测的, 电测量的
@@ -1685,7 +1685,7 @@ electronical	10	.ilek'trɒnikәl	a. 电子的
 electronically	5		adv. 电子地
 electronics	4	.ilek'trɒniks	n. 电子学	[计] 电子学
 electronics industry	4		电子工业；电子业
-electrons	10	e'lektrɒnz	n. 电子( electron的复数形式 )
+electrons	4	e'lektrɒnz	n. 电子( electron的复数形式 )	n. 电子	[化] 电子
 electronvolt	10	'elektrɒnvəʊlt	n. 电子伏特
 electronystagmography	9	i'lektrәj,nistæ^'mɔ^rәfi	[医] 眼震电流描记法
 electroosmosis	10	i,lektrәjɔz'mәjsis	n. 电渗透	[化] 电渗; 电渗透
@@ -1699,9 +1699,9 @@ electrophysiological	9	i'lektrәj,fiziә'lɔdʒikəl	a. [物]电生理学的
 electrophysiologist	9		[医]电生理学家
 electrophysiology	9	i'lektrәj,fizi'ɔlәdʒi	n. 电生理学	[计] 电生理学
 electroplate	8	.ilek'trɒpleit	vt. 电镀	n. 电镀物品
-electroplated	10	iˈlektrəupleitid	v. 电镀( electroplate的过去式和过去分词 )
-electroplates	10	iˈlektrəupleits	v. 电镀( electroplate的第三人称单数 )
-electroplating	10	i'lektrәj,pleitiŋ	n. 电镀, 电镀术	[计] 电镀
+electroplated	8	iˈlektrəupleitid	v. 电镀( electroplate的过去式和过去分词 )
+electroplates	8	iˈlektrəupleits	v. 电镀( electroplate的第三人称单数 )
+electroplating	8	i'lektrәj,pleitiŋ	n. 电镀, 电镀术	[计] 电镀
 electroplexy	10	i'lektrәj,pleksi	n. 电惊厥疗法,电休克疗法
 electropolar	10	i,lektrә'pәjlә(r)	a. 电极性的, 电极化的
 electropositive	10	i.lektrәu'pɒzitiv	a. 阳电的, 带阳电的	[化] 电正的; 阳电的
@@ -1714,7 +1714,7 @@ electroshock	8	i'lektrәuʃɒk	n. 电震, 电休克, 电击疗法	[医] 电休�
 electroslag	10	i'lektrәjslæ^	a. 电渣焊接法的, 电渣冶炼法的
 electrostatic	8	i.lektrә'stætik	a. 静电的, 静电学的	[医] 静电的
 electrostatically	9		静电地（electrostatic的副词形式）
-electrostatics	10	i.lektrәu'stætiks	n. 静电学	[化] 静电字
+electrostatics	8	i.lektrәu'stætiks	n. 静电学	[化] 静电字
 electrostriction	10	i,lektrәu'strikʃәn	n. 电致收缩	[计] 电致伸缩
 electrotaxis	10	i,lektrәu'tæksis	n. 向(趋)电性
 electrotechnics	10	i'lektrәu'tekniks	n. 电工技术, 电工学
@@ -1744,7 +1744,7 @@ electrovalve	10	i,lektrәu'vælv	电阀
 electrovibrator	10	i,lektrәuvai'breitә	电(动)振动器
 electrowinning	10	i,lektrәu'winiŋ	n. 电解冶金法	[化] 电解提取; 电解冶金法; 电积金属法
 electrum	10	i'lektrәm	n. 银金矿
-elects	10	iˈlekts	v. （进行）选举( elect的第三人称单数 ); 推举; 选择; 决定（做某事）
+elects	2	iˈlekts	v. （进行）选举( elect的第三人称单数 ); 推举; 选择; 决定（做某事）
 electuary	10	i'lekjuәri	n. 干药糖剂	[医] [干]药糖剂
 eleemosynaries	10	,elɪiː'mɒsɪnərɪ; -'mɒz-	a. 慈善的；赈济的, 救济的；依靠救济的, 靠赈济(过活)的, 依靠捐助的
 eleemosynary	10	.elii:'mɒsinәri	a. 施舍的, 慈善的, 依靠接济的	[法] 慈善的, 施舍的, 不收费的
@@ -1754,7 +1754,7 @@ elegantly	6		adv. 优美地
 elegiac	8	.eli'dʒaiәk	n. 哀歌, 挽歌	a. 哀歌体的, 挽歌的
 elegiacal	10	,eli'dʒaiәkәl	a. 挽歌体的, 哀悼的, 表示悲哀的
 elegiast	10	e'li:dʒiæst	n. 挽歌作者
-elegies	10	ˈelədʒi:z	n. 哀歌, 挽歌( elegy的名词复数 )
+elegies	7	ˈelədʒi:z	n. 哀歌, 挽歌( elegy的名词复数 )
 elegise	10	'elidʒaiz	v. <主英>=elegize
 elegist	10	'elidʒist	n. 挽歌作者
 elegit	10	i'li:dʒit	n. (债务强制)执行令状
@@ -1774,7 +1774,7 @@ elementary knowledge	3		基本知识
 elementary school	3		小学
 elementide	10	elә'mentaid	原子团
 elementoid	10	,elә'mentɔid	a. 元素状的
-elements	8	'elimәnts	n. 原理, 基础
+elements	1	'elimәnts	n. 原理, 基础
 elemi	10	'elimi	n. 榄香脂(热带产树脂)	[医] 榄香脂(一种橄榄属树脂)
 elemicin	10	i'lemisin	榄香素, 三甲氧基丙稀基苯
 elemis	10	ˈelimiz	n. 榄香，榄香脂( elemi的名词复数 )
@@ -1802,7 +1802,7 @@ elephantiac	10	elɪ'fəntɪæk	n. 象皮肿患者	a. 象皮肿的
 elephantiasicc	10	,eli'fæntiæsik	患象皮病的, 象皮病性质的
 elephantiasis	9	.elifәn'taiәsis	n. 象皮病	[医] 象皮病
 elephantine	8	.eli'fæntain	a. 象的, 巨大的, 粗笨的
-elephants	10	'elɪfənts	n. 象, 大象( elephant的复数形式 )
+elephants	4	'elɪfənts	n. 象, 大象( elephant的复数形式 )
 eleudron	10	'elju:drɔn	磺胺噻唑
 eleuin	10	'lu:in	int. 猎狐时猎者促犬追逐的叫声
 eleutherin	10	,eljә'θirin	艾榴英
@@ -1811,13 +1811,13 @@ eleutherol	10	i,lju:'θerәl	艾榴脑
 eleutheromania	10	e,lju:θiәrәu'meiniә	n. 过于醉心自由, 自由狂
 eleutheromaniac	10	elu:ðərə'meɪnɪæk	n. 过于醉心自由的人
 elevate	4	'eliveit	vt. 举起, 提拔, 鼓舞
-elevated	5	'eliveitid	a. 提高的
-elevated railroad	5		高架铁路
-elevated railway	5	ˈeləˌveɪtɪd ˈreilwei	n. 高架铁道
-elevates	10	ˈeliveits	v. 举起( elevate的第三人称单数 ); 提高; 提升; 鼓舞
-elevating	10	ˈelɪveɪtɪŋ	v. 举起( elevate的现在分词 ); 提高; 提升; 鼓舞
+elevated	4	'eliveitid	a. 提高的
+elevated railroad	4		高架铁路
+elevated railway	4	ˈeləˌveɪtɪd ˈreilwei	n. 高架铁道
+elevates	4	ˈeliveits	v. 举起( elevate的第三人称单数 ); 提高; 提升; 鼓舞
+elevating	4	ˈelɪveɪtɪŋ	v. 举起( elevate的现在分词 ); 提高; 提升; 鼓舞
 elevation	4	.eli'veiʃәn	n. 海拔, 提高, 仰角	[计] 仰角
-elevations	10	ˌeləˈveɪʃənz	n. （水平或数量）提高( elevation的复数形式 ); 高地; 海拔; 提升
+elevations	4	ˌeləˈveɪʃənz	n. （水平或数量）提高( elevation的复数形式 ); 高地; 海拔; 提升
 elevator	3	'eliveitә	n. 电梯, 升降机	[化] 提升机
 elevator boy	3		na. 开电梯的人
 elevator car	3	ˈeliveitə kɑ:	电梯车厢，电梯罐笼
@@ -1825,7 +1825,7 @@ elevator girl	3		电梯小姐
 elevator music	3		电梯音乐（电梯里单调的轻音乐）
 elevator operator	3		电梯操作员
 elevator shaft	4	ˈeliveitə ʃɑ:ft	电梯，升降梯
-elevators	10	'elɪveɪtəz	n. 电梯( elevator的复数形式 ); 升降机（美）; 谷仓; 粮仓
+elevators	3	'elɪveɪtəz	n. 电梯( elevator的复数形式 ); 升降机（美）; 谷仓; 粮仓
 elevatory	10	'eliveitәri	a. 提升的, 升高的
 eleven	3	i'levn	num. 十一, 十一个
 eleven-plus	10	ɪˈlevən plʌs	n. 升学考试
@@ -1856,13 +1856,13 @@ elias	7	i'laiәs	n. 伊莱亚斯（希伯来先知, 等于Elijah）
 eliasite	10	i'laiәsait	脂铅铀矿
 elicit	4	i'lisit	vt. 引出, 推导出, 引起
 elicitation	9	i.lisi'teiʃәn	n. 引出, 诱出, 抽出
-elicited	10	iˈlisitid	v. 引出, 探出( elicit的过去式和过去分词 )
-eliciting	10	ɪ'lɪsɪtɪŋ	v. 引出, 探出( elicit的现在分词 )
-elicits	10	iˈlisits	v. 引出, 探出( elicit的第三人称单数 )
+elicited	4	iˈlisitid	v. 引出, 探出( elicit的过去式和过去分词 )
+eliciting	4	ɪ'lɪsɪtɪŋ	v. 引出, 探出( elicit的现在分词 )	vt. 引出, 推导出, 引起
+elicits	4	iˈlisits	v. 引出, 探出( elicit的第三人称单数 )
 elide	8	i'laid	vt. 省略(元音、辅音), 删去(字、句等), 取消
-elided	10	ɪˈlaɪdid	v. （发音中）省略( elide的过去式和过去分词 )
-elides	10	ɪˈlaɪdz	v. （发音中）省略( elide的第三人称单数 )
-eliding	10	ɪˈlaɪdɪŋ	v. （发音中）省略( elide的现在分词 )
+elided	8	ɪˈlaɪdid	v. （发音中）省略( elide的过去式和过去分词 )
+elides	8	ɪˈlaɪdz	v. （发音中）省略( elide的第三人称单数 )
+eliding	8	ɪˈlaɪdɪŋ	v. （发音中）省略( elide的现在分词 )	vt. 省略(元音、辅音), 删去(字、句等), 取消
 elie	9		n. 埃利（男子名）；以利亚（圣经里的犹太先知）
 eligibility	5	.elidʒә'biliti	n. 适任, 合格	[法] 合格, 合格性
 eligible	4	'elidʒәbl	a. 有资格当选的, 合格的	n. 有资格者, 合格者, 适任者
@@ -1871,9 +1871,9 @@ elihu	10	i'laihju:	[男子名] 伊莱修来源于希伯来语，含义是“耶�
 elijah	8	i'laidʒә	n. 以利亚（希伯来先知）
 eliminable	10	i'liminәbl	a. 可消除的, 可排除的, 可消去的
 eliminate	2	i'limineit	vt. 除去, 排除, 剔除, 消除
-eliminated	8	iˈlimineitid	v. 排除( eliminate的过去式和过去分词 ); 消除; 除掉; <口>干掉
-eliminates	10	iˈlimineits	v. 排除( eliminate的第三人称单数 ); 消除; 除掉; <口>干掉
-eliminating	10	iˈlimineitɪŋ	v. 排除( eliminate的现在分词 ); 消除; 除掉; <口>干掉
+eliminated	2	iˈlimineitid	v. 排除( eliminate的过去式和过去分词 ); 消除; 除掉; <口>干掉
+eliminates	2	iˈlimineits	v. 排除( eliminate的第三人称单数 ); 消除; 除掉; <口>干掉
+eliminating	2	iˈlimineitɪŋ	v. 排除( eliminate的现在分词 ); 消除; 除掉; <口>干掉
 elimination	5	i.limi'neiʃәn	n. 除去, 消除, 消灭	[化] 消去; 脱去
 eliminative	10	i'limineitiv	抽出的, 删去的, 消[排]除的
 eliminator	9	i'limineitә	n. 排除者, 消除器	[计] 消除器, 抑制器, 限制器
@@ -1891,13 +1891,13 @@ elisor	10	i'laizә(r)	n. 司法,行政官,代理人
 elissa	10	i'lisə	[女子名] 伊莉萨 Elizabeth的变体
 elite	3	ei'li:t	n. 精华, 精锐, 中坚分子
 elite group	3		精英群体
-elites	10	eiˈli:ts	n. <法>精华( elite的复数形式 ); 精锐; 上层集团; （统称）掌权人物
+elites	3	eiˈli:ts	n. <法>精华( elite的复数形式 ); 精锐; 上层集团; （统称）掌权人物
 elitism	7	ei'litizm	n. 精英主义
 elitist	6	ei'litist	n. 优秀人材, 杰出人材	a. 优秀人材的, 杰出人材的
-elitists	10	ɪˈliːtɪsts	n. 优秀人才, 杰出者( elitist的复数形式 )
+elitists	6	ɪˈliːtɪsts	n. 优秀人才, 杰出者( elitist的复数形式 )
 elixation	10	,elik'seiʃәn	煎剂
 elixir	7	i'liksә	n. 炼金药, 不老长寿药, 万能药	[化] 酏剂
-elixirs	10	ɪ'lɪksəz	n. 炼金药, 长生不老药( elixir的复数形式 ); 酏剂
+elixirs	7	ɪ'lɪksəz	n. 炼金药, 长生不老药( elixir的复数形式 ); 酏剂
 eliza	7		n. 伊莱扎（女子名, Elizabeth的昵称）
 elizabeth	3	i'lizәbәθ	n. 伊丽莎白（女子名）
 elizabeth fry	5		伊丽莎白·弗莱
@@ -1911,7 +1911,7 @@ elkodermatosis	10	,elkә,dә:mә'tәusis	溃疡性皮病
 elkonometer	10	elkә'nɔmitә	[光]量影尺
 elkoplasty	10	'elkә,plæsti	溃疡成形术
 elkosin	10	'elkәsin	磺胺异二甲嘧啶, 厄耳科辛
-elks	10	elks	n. 麋鹿( elk的复数形式 )
+elks	4	elks	n. 麋鹿( elk的复数形式 )	n. 麋鹿
 ell	7	el	n. 厄尔(英国旧时量布的长度单位), 字母L, L形物
 ella	6	'elә	n. 艾拉（女子名）
 ellagene	10	i'lædʒin	鞣花烯
@@ -1975,16 +1975,16 @@ eloise	8	'elәwi:z,,elә'wi:z	abbr. 欧洲太阳实验大型轨道仪器（Europ
 elon	10	i'lɔn	n. 埃伦（可溶性显影剂粉末）
 elongate	8	'i:lɒŋgeit	v. 延长, (使)伸延	a. 伸长的
 elongated	6	ˈi:lɒŋgeɪtɪd	v. 延长, 加长( elongate的过去式和过去分词 )
-elongates	10	ɪˈlɔ:ŋˌgeɪts	v. 延长, 加长( elongate的第三人称单数 )
-elongating	10	i:'lɒŋɡeɪtɪŋ	v. 延长, 加长( elongate的现在分词 )
+elongates	8	ɪˈlɔ:ŋˌgeɪts	v. 延长, 加长( elongate的第三人称单数 )
+elongating	8	i:'lɒŋɡeɪtɪŋ	v. 延长, 加长( elongate的现在分词 )
 elongation	7	.i:lɒŋ'geiʃәn	n. 伸长, 延长, 延伸率	[化] 伸长; 伸长率
-elongations	10	ɪˌlɔ:ŋˈgeɪʃənz	n. 延长( elongation的复数形式 ); 延长线; <机>延伸率; <天>距（角）
+elongations	7	ɪˌlɔ:ŋˈgeɪʃənz	n. 延长( elongation的复数形式 ); 延长线; <机>延伸率; <天>距（角）
 elongator	10	'i:lɔŋ,^eitә	延伸轧机, (轧管)碾轧机
 elope	7	i'lәup	vi. 私奔, 潜逃	[法] 私奔, 弃职, 逃亡
-eloped	10	ɪˈləʊpt	v. 私奔( elope的过去式和过去分词 )
+eloped	7	ɪˈləʊpt	v. 私奔( elope的过去式和过去分词 )	vi. 私奔, 潜逃	[法] 私奔, 弃职, 逃亡
 elopement	9	i'lәupmәnt	n. 潜逃, 私奔	[法] 私奔, 逃亡, 出走
-elopes	10	ɪ'ləʊp	vi. 私奔；潜逃
-eloping	10	ɪˈləʊpɪŋ	v. 私奔( elope的现在分词 )
+elopes	7	ɪ'ləʊp	vi. 私奔；潜逃
+eloping	7	ɪˈləʊpɪŋ	v. 私奔( elope的现在分词 )	vi. 私奔, 潜逃	[法] 私奔, 弃职, 逃亡
 eloquence	7	'elәkwәns	n. 口才, 雄辩术, 雄辩	[法] 善辩, 口才
 eloquent	5	'elәkwәnt	a. 雄辩的, 有口才的, 有说服力的
 eloquently	6		adv. 善辩地；富于表现力地
@@ -2008,9 +2008,9 @@ eltham	8		n. (Eltham)人名；(英)埃尔特姆
 elton	6	'eltәn	n. 埃尔顿（男子名）
 eluate	10	'eljuit, 'eljuwit, -,weit	n. 洗提液	[化] 洗出液
 elucidate	6	i'lu:sideit	vt. 阐明, 说明
-elucidated	10	ɪˈlu:sɪˌdeɪtid	v. 阐明, 解释( elucidate的过去式和过去分词 )
-elucidates	10	ɪˈlu:sɪˌdeɪts	v. 阐明, 解释( elucidate的第三人称单数 )
-elucidating	10	ɪˈlu:sɪˌdeɪtɪŋ	v. 阐明, 解释( elucidate的现在分词 )
+elucidated	6	ɪˈlu:sɪˌdeɪtid	v. 阐明, 解释( elucidate的过去式和过去分词 )
+elucidates	6	ɪˈlu:sɪˌdeɪts	v. 阐明, 解释( elucidate的第三人称单数 )
+elucidating	6	ɪˈlu:sɪˌdeɪtɪŋ	v. 阐明, 解释( elucidate的现在分词 )
 elucidation	7	i.lu:si'deiʃәn	n. 说明, 阐明	[法] 阐明, 解释
 elucidative	10	ɪ'lu:sɪdeɪtɪv	a. 解释的, 说明的
 elucidator	10	i'lu:sideitә	n. 说明者, 阐释者
@@ -2018,18 +2018,18 @@ elucidatory	10	ɪ'lu:sɪdeɪtərɪ	a. 阐释的, 阐明的
 elucubrate	10	i'lu:kәbreit	vt.努力作出, 精心表达出
 elucubration	10	i,lu:kә'breiʃәn	刻苦钻研, 苦思冥想
 elude	5	i'lu:d	vt. 逃避, 规避, 把...难倒
-eluded	10	ɪˈlu:did	v. （尤指机敏地）避开( elude的过去式和过去分词 ); 逃避; 躲避; 使达不到
-eludes	10	ɪˈlu:dz	v. （尤指机敏地）避开( elude的第三人称单数 ); 逃避; 躲避; 使达不到
+eluded	5	ɪˈlu:did	v. （尤指机敏地）避开( elude的过去式和过去分词 ); 逃避; 躲避; 使达不到
+eludes	5	ɪˈlu:dz	v. （尤指机敏地）避开( elude的第三人称单数 ); 逃避; 躲避; 使达不到
 eludible	10	ɪ'ljuːdəbl	a. 可逃避的
-eluding	10	ɪˈlu:dɪŋ	v. （尤指机敏地）避开( elude的现在分词 ); 逃避; 躲避; 使达不到
+eluding	5	ɪˈlu:dɪŋ	v. （尤指机敏地）避开( elude的现在分词 ); 逃避; 躲避; 使达不到
 elusion	10	i'lu:ʒәn	n. 逃避, 规避
 elusive	4	i'lu:siv	a. 难懂的, 易忘的, 难以捉摸的
 elusively	9	i'lju:sivli	adv. 易忘记地；巧妙逃避地
 elusiveness	8		狡诈
 elusory	10	i'lu:sәri	a. 难以捉摸的
 elute	8	i'lju:t	[医] 洗脱
-elutes	10	ɪ'l(j)uːt	vt. 洗提
-eluting	10	ɪ'lu:tɪŋ	洗脱, 淋洗
+elutes	8	ɪ'l(j)uːt	vt. 洗提
+eluting	8	ɪ'lu:tɪŋ	洗脱, 淋洗
 elutriate	10	i'lju:trieit	Vt.[化]陶析,淘选
 elutriated	10	ɪ'l(j)uːtrɪeɪt	vt. 淘析；净化；洗涤
 elutriating	10	ɪl'ju:trɪeɪtɪŋ	淘析, 分级
@@ -2045,7 +2045,7 @@ elva	10	'elvә	n. 埃尔娃
 elvan	10	'elvәn	n. 淡英斑岩
 elvanite	10	'elvən; 'elvənait	n. 【地质学】淡英斑岩
 elven	8		小精灵, 精灵族
-elves	10	elvz	n. 侏儒；爱恶作剧的孩子（elf的复数）
+elves	5	elvz	n. 侏儒；爱恶作剧的孩子（elf的复数）	n. 小精灵, 矮人, 淘气鬼	[电] 超低频的简写
 elvin	9		n. 埃尔温（男子名）
 elvira	9	el'vaiәrә	n. 埃尔韦拉(f.)
 elvis	5		n. 埃尔维斯（男子名）
@@ -2069,8 +2069,8 @@ B("em", [=[
 em	4	em	[计] 媒体用毕符	[化] 射气
 emaciate	8	i'meisieit	vt. 使消瘦, 使憔悴	vi. 消瘦
 emaciated	7	i'meisieitid	a. 瘦弱的, 衰弱的
-emaciates	10	ɪˈmeɪʃi:ˌeɪts	v. 使消瘦, 使衰弱( emaciate的第三人称单数 )
-emaciating	10	ɪˈmeɪʃi:ˌeɪtɪŋ	v. 使消瘦, 使衰弱( emaciate的现在分词 )
+emaciates	8	ɪˈmeɪʃi:ˌeɪts	v. 使消瘦, 使衰弱( emaciate的第三人称单数 )
+emaciating	8	ɪˈmeɪʃi:ˌeɪtɪŋ	v. 使消瘦, 使衰弱( emaciate的现在分词 )
 emaciation	9	i.meisi'eiʃәn	n. 瘦弱, 憔悴, 衰弱	[医] 消瘦
 emagram	10	'emә^ræm	埃玛图, 气压温度图, 温压热力学图
 email	5	'i:'meil	n. 电子信函
@@ -2081,9 +2081,9 @@ emails	10	'iːmeɪl	n. 电子信函	vt. 给…发电子邮件	n. (Email)人名�
 emalangeni	10	,eimɑ:lɑ:ŋ'geini:	lilangeni的复数
 emanant	10	'emәnәnt	n. 放射式	a. 发散的, 发射的
 emanate	5	'emәneit	vi. 散发, 发出, 发源
-emanated	10	ˈeməˌneɪtid	v. 从…处传出, 传出( emanate的过去式和过去分词 ); 产生, 表现, 显示
-emanates	10	ˈeməˌneɪts	v. 从…处传出, 传出( emanate的第三人称单数 ); 产生, 表现, 显示
-emanating	10	ˈeməˌneɪtɪŋ	v. 从…处传出, 传出( emanate的现在分词 ); 产生, 表现, 显示
+emanated	5	ˈeməˌneɪtid	v. 从…处传出, 传出( emanate的过去式和过去分词 ); 产生, 表现, 显示
+emanates	5	ˈeməˌneɪts	v. 从…处传出, 传出( emanate的第三人称单数 ); 产生, 表现, 显示
+emanating	5	ˈeməˌneɪtɪŋ	v. 从…处传出, 传出( emanate的现在分词 ); 产生, 表现, 显示
 emanation	8	.emә'neiʃәn	n. 散发, 发出	[化] 射气
 emanationism	10	,emə'neiʃənizəm	n. [哲学](新柏拉图主义代表普罗提诺提出的)流溢说，流出论
 emanative	10	'emәneitiv	a. 发出的, 发散的, 发射的
@@ -2091,8 +2091,8 @@ emanator	10	'emәneitә	射气测量计
 emanatorium	10	,emәnә'tɔ:riәm	n. 放射治疗院
 emanatory	10	'emәnәtәri	a. (=emanative)发出的,散发, 放射的
 emancipate	7	i'mænsipeit	vt. 释放, 解放
-emancipated	8	i'mænsipeitid	a. 被解放的
-emancipating	10	ɪˈmænsəˌpeɪtɪŋ	v. 解放某人（尤指摆脱政治、法律或社会的束缚）( emancipate的现在分词 )
+emancipated	7	i'mænsipeitid	a. 被解放的
+emancipating	7	ɪˈmænsəˌpeɪtɪŋ	v. 解放某人（尤指摆脱政治、法律或社会的束缚）( emancipate的现在分词 )
 emancipation	5	i.mænsi'peiʃәn	n. 释放, 解放	[医] 解放(胎儿在母体内成立局部自主状态)
 emancipationist	10	ɪmænsɪ'peɪʃənɪst	n. 解放主义者, 解放论的人
 emancipative	10	ɪ'mænsɪpeɪtɪv	a. 有助于解放的, 旨在解放的
@@ -2109,8 +2109,8 @@ emarginated	10	i'mɑ:dʒinit; -neit;-neitid	a. (尖端或边缘)有缺口的, �
 emargination	10	i,mɑ:dʒi'neiʃən	n. 边缘有凹痕, 尖端微凹
 emasculate	8	i'mæskjuleit	vt. 阉割, 使柔弱	a. 阉割了的, 柔弱的
 emasculated	8	i'mæskjuleitid	a. 去势的, 被阉割的, 柔弱的
-emasculates	10	iˈmæskjuleits	v. 阉割( emasculate的第三人称单数 ); 使柔弱; 删削; 使无力
-emasculating	10	iˈmæskjuleitɪŋ	v. 阉割( emasculate的现在分词 ); 使柔弱; 删削; 使无力
+emasculates	8	iˈmæskjuleits	v. 阉割( emasculate的第三人称单数 ); 使柔弱; 删削; 使无力
+emasculating	8	iˈmæskjuleitɪŋ	v. 阉割( emasculate的现在分词 ); 使柔弱; 删削; 使无力
 emasculation	9	i.mæskju'leiʃәn	n. 阉割, 去势, 柔弱	[医] 阴茎切除, 去睾术, 阉
 emasculative	10	iˊmæskjulәtiv	a. 去势的;柔弱的
 emasculator	10	ɪ'mæskjʊleɪtə	去势器, 阉割员（指从事牲畜阉割工作的人员）
@@ -2120,16 +2120,16 @@ embacle	10	em'bækl	n. 河中之碎冰堆
 embale	10	em'beil	打包, 打捆
 emball	10	'ɪmbɔ:l	abbr. emballasje (Norwegian=packing) （挪威语）包装
 embalm	7	im'bɑ:m	vt. 以药物防腐, 铭记于心, 使不朽
-embalmed	9	ɪm'ba:md	a. 用防腐药物保存（尸体）的	v. 保存（尸体）不腐( embalm的过去式和过去分词 ); 使不被遗忘; 使充满香气
+embalmed	7	ɪm'ba:md	a. 用防腐药物保存（尸体）的	v. 保存（尸体）不腐( embalm的过去式和过去分词 ); 使不被遗忘; 使充满香气
 embalmer	7	ɪm'bɑ:mə(r)	尸体防腐者
-embalming	8		[医] 尸体防腐
-embalms	10	emˈbɑ:mz	n. 保存（尸体）不腐( embalm的名词复数 ); 使不被遗忘; 使充满香气	v. 保存（尸体）不腐( embalm的第三人称单数 ); 使不被遗忘; 使充满香气
+embalming	7		[医] 尸体防腐
+embalms	7	emˈbɑ:mz	n. 保存（尸体）不腐( embalm的名词复数 ); 使不被遗忘; 使充满香气	v. 保存（尸体）不腐( embalm的第三人称单数 ); 使不被遗忘; 使充满香气
 embank	10	im'bæŋk	vt. 以堤围绕, 筑堤围堵, 以堤防堵挡
 embanked	10	imˈbæŋkt	v. 筑堤( embank的过去式和过去分词 )
-embanking	10	imˈbæŋkɪŋ	v. 筑堤( embank的现在分词 )
+embanking	10	imˈbæŋkɪŋ	v. 筑堤( embank的现在分词 )	vt. 以堤围绕, 筑堤围堵, 以堤防堵挡
 embankment	5	im'bæŋkmәnt	n. 堤防, 筑堤
-embankments	10	ɪm'bæŋkmənts	n. （道路的）路堤, （河流的）岸堤( embankment的复数形式 )
-embanks	10	imˈbæŋks	v. 筑堤( embank的第三人称单数 )
+embankments	5	ɪm'bæŋkmənts	n. （道路的）路堤, （河流的）岸堤( embankment的复数形式 )
+embanks	10	imˈbæŋks	v. 筑堤( embank的第三人称单数 )	vt. 以堤围绕, 筑堤围堵, 以堤防堵挡
 embar	10	em'bɑ:	vt. 囚禁；阻遏
 embarcadero	10	em,bɑ:kә'derәu	n. (尤指美国西部城镇的) 内河码头
 embarcation	10	,embɑ:'keiʃәn	v. 乘船,上船
@@ -2137,28 +2137,28 @@ embargo	4	im'bɑ:gәu	n. 封港令, 禁运	vt. 禁止出入港口, 禁运
 embargo on	4		对…的禁运
 embargoed	10	emˈbɑ:ɡəud	v. 禁止贸易, 禁运( embargo的过去式和过去分词 )
 embargoes	10	emˈbɑ:ɡəuz	n. 贸易禁运令, 禁运( embargo的名词复数 )
-embargoing	10	emˈbɑ:ɡəuɪŋ	v. 禁止贸易, 禁运( embargo的现在分词 )
+embargoing	4	emˈbɑ:ɡəuɪŋ	v. 禁止贸易, 禁运( embargo的现在分词 )
 embark	4	im'bɑ:k	vi. 乘船, 着手, 从事, 上飞机	vt. 使上船, 使上飞机, 使从事
 embark at	4		在…上船
 embark for	4		乘船前往…
 embark on	4		从事, 着手
 embarkation	8	.embɑ:'keiʃәn	n. 乘坐, 运载, 从事	[经] 装载(货物)
-embarked	10	imˈbɑ:kt	v. 乘船( embark的过去式和过去分词 ); 装载; 从事
-embarking	10	imˈbɑ:kɪŋ	v. 乘船( embark的现在分词 ); 装载; 从事
+embarked	4	imˈbɑ:kt	v. 乘船( embark的过去式和过去分词 ); 装载; 从事
+embarking	4	imˈbɑ:kɪŋ	v. 乘船( embark的现在分词 ); 装载; 从事
 embarkment	10	,embɑ:'keiʃən, im-, em'bɑ:kmənt	n. 装船, 上船
-embarks	10	imˈbɑ:ks	v. 乘船( embark的第三人称单数 ); 装载; 从事
+embarks	4	imˈbɑ:ks	v. 乘船( embark的第三人称单数 ); 装载; 从事
 embarras	10	ɪm'bærəs	n. 〈外〉障碍；混乱；窘迫	[网络] 害羞
 embarrass	5	im'bærәs	vt. 使困窘, 使局促不安, 阻碍
 embarrassed	4	im'bærәst	a. 尴尬的；窘迫的
 embarrassedly	9	im'bærәstli	adv. 尴尬地, 局促不安地, 难堪地
-embarrasses	10	ɪm'bærəs; em-	vt. 使局促不安；使困窘；阻碍
+embarrasses	5	ɪm'bærəs; em-	vt. 使局促不安；使困窘；阻碍
 embarrassing	4	im'bærәsiŋ	a. 令人为难的, 麻烦的
 embarrassingly	7	im'bærәsiŋli	adv. 使人尴尬地, 使人为难地, 使人难堪地
 embarrassment	4	im'bærәsmәnt	n. 困难, 阻碍, 困窘	[医] 窘迫
-embarrassments	10	emˈbærəsmənts	n. 尴尬( embarrassment的复数形式 ); 难堪; 局促不安; 令人难堪或耻辱的事
+embarrassments	4	emˈbærəsmənts	n. 尴尬( embarrassment的复数形式 ); 难堪; 局促不安; 令人难堪或耻辱的事
 embassador	10	im'bæsәdә	n. 大使的, 使节
 embassage	10	'embәsidʒ	n. (=embassy)大使, 使命
-embassies	10	ˈembəsiz	n. 大使馆( embassy的名词复数 ); 大使馆全体成员
+embassies	4	ˈembəsiz	n. 大使馆( embassy的名词复数 ); 大使馆全体成员
 embassy	4	'embәsi	n. 大使馆, 大使馆全体人员	[经] 大使馆
 embathe	10	em'beið	v. 洗, 浸
 embattle	9	im'bætl	vt. 列阵, 布阵, 整军备战, 严阵以待
@@ -2171,37 +2171,37 @@ embaying	10	imˈbeiŋ	v. 使入湾, 围绕, 成港湾状( embay的现在分词 )
 embayment	9	im'beimәnt	n. 湾状之物, 港湾形成的
 embed	4	im'bed	vt. 使插入, 使嵌入, 使深留脑中	[计] 嵌入
 embeddable	10	em'bedәbl	可嵌入的
-embedded	6	im'bedid	a. 植入的, 内含的, 深入的
+embedded	4	im'bedid	a. 植入的, 内含的, 深入的
 embeddedness	8	ɪmbe'dɪdnəs	n. 嵌入性
-embedding	8	em'bediŋ	[化] 埋置; 包埋; (塑料的)嵌铸	[医] 包埋, 植入
-embeds	10	imˈbedz	v. 把…嵌入, 埋入( embed的第三人称单数 )
+embedding	4	em'bediŋ	[化] 埋置; 包埋; (塑料的)嵌铸	[医] 包埋, 植入
+embeds	4	imˈbedz	v. 把…嵌入, 埋入( embed的第三人称单数 )
 embellish	6	im'beliʃ	vt. 修饰, 装饰, 润色
-embellished	9	emˈbelɪʃt	v. 美化( embellish的过去式和过去分词 ); 装饰; 修饰; 润色
-embellishes	10	emˈbelɪʃiz	v. 美化( embellish的第三人称单数 ); 装饰; 修饰; 润色
-embellishing	10	emˈbelɪʃɪŋ	v. 美化( embellish的现在分词 ); 装饰; 修饰; 润色
+embellished	6	emˈbelɪʃt	v. 美化( embellish的过去式和过去分词 ); 装饰; 修饰; 润色
+embellishes	6	emˈbelɪʃiz	v. 美化( embellish的第三人称单数 ); 装饰; 修饰; 润色
+embellishing	6	emˈbelɪʃɪŋ	v. 美化( embellish的现在分词 ); 装饰; 修饰; 润色
 embellishment	7	im'beliʃmәnt	n. 装饰, 润色, 修饰
-embellishments	10	imˈbeliʃmənts	n. 装饰, 修饰, 润色( embellishment的复数形式 )
+embellishments	7	imˈbeliʃmənts	n. 装饰, 修饰, 润色( embellishment的复数形式 )
 ember	6	'embә	n. 灰烬, 余烬
 embezzle	7	im'bezl	vt. 盗用, 挪用	[经] 贪污(公款), 盗用
-embezzled	10	emˈbezəld	v. 贪污, 盗用（公款）( embezzle的过去式和过去分词 )
+embezzled	7	emˈbezəld	v. 贪污, 盗用（公款）( embezzle的过去式和过去分词 )
 embezzlement	7	im'bezlmәnt	n. 盗用, 挪用, 侵占	[经] 贪污, 盗用(公款), 监守自盗
 embezzler	9	im'bezlә	n. 盗用公款者, 侵占公款犯	[法] 贪污犯, 盗用公款者, 监守自盗者
-embezzles	10	emˈbezəlz	v. 贪污, 盗用（公款）( embezzle的第三人称单数 )
-embezzling	10	emˈbezəlɪŋ	v. 贪污, 盗用（公款）( embezzle的现在分词 )
+embezzles	7	emˈbezəlz	v. 贪污, 盗用（公款）( embezzle的第三人称单数 )
+embezzling	7	emˈbezəlɪŋ	v. 贪污, 盗用（公款）( embezzle的现在分词 )
 embitter	8	im'bitә	vt. 使受苦, 使(更)恶化, 使怨恨, 加苦味于
 embittered	7	emˈbɪtəd	v. 使怨恨, 激怒( embitter的过去式和过去分词 )
-embittering	10	emˈbɪtərɪŋ	v. 使怨恨, 激怒( embitter的现在分词 )
-embitters	10	emˈbɪtəz	v. 使怨恨, 激怒( embitter的第三人称单数 )
+embittering	8	emˈbɪtərɪŋ	v. 使怨恨, 激怒( embitter的现在分词 )
+embitters	8	emˈbɪtəz	v. 使怨恨, 激怒( embitter的第三人称单数 )
 emblaze	10	im'bleiz	v. 点燃, 颂扬,照亮
 emblazed	10	imˈbleizd	v. 点燃, 颂扬, 照亮( emblaze的过去式和过去分词 )
 emblazing	10	imˈbleizɪŋ	v. 点燃, 颂扬, 照亮( emblaze的现在分词 )
 emblazon	6	im'bleizn	vt. 用纹章装饰, 盛饰, 颂扬
-emblazoned	10	imˈbleizənd	v. 用纹章装饰, 颂扬, 盛饰( emblazon的过去式和过去分词 )
-emblazoning	10	imˈbleizənɪŋ	v. 用纹章装饰, 颂扬, 盛饰( emblazon的现在分词 )
+emblazoned	6	imˈbleizənd	v. 用纹章装饰, 颂扬, 盛饰( emblazon的过去式和过去分词 )
+emblazoning	6	imˈbleizənɪŋ	v. 用纹章装饰, 颂扬, 盛饰( emblazon的现在分词 )
 emblazonment	10	ɪmb'leɪzənmənt	n. 纹章装饰
 emblazonries	10	ɪm'bleɪzənrɪ	n. 纹章描画法；纹饰；炫耀的展示
 emblazonry	10	im'bleizənri	n. 纹章描画法, 纹饰,炫耀的展示
-emblazons	10	imˈbleizənz	v. 用纹章装饰, 颂扬, 盛饰( emblazon的第三人称单数 )
+emblazons	6	imˈbleizənz	v. 用纹章装饰, 颂扬, 盛饰( emblazon的第三人称单数 )
 emblem	5	'emblәm	n. 象征, 徽章, 符号	vt. 用象征表示
 emblematic	6	,embli'mætik	a. 象征的, 典型的
 emblematical	10	.embli'mætikәl	a. 象征的
@@ -2220,22 +2220,22 @@ embleming	10	'embləm	n. 象征；徽章；符号	vt. 象征；用符号表示�
 emblemize	10	'emblәmaiz	v. (=emblematize)标记, 象征
 emblemized	10	emˈblemətaizd	v. 作为…象征( emblematize的过去式和过去分词 ); 作为…标志; 用符号代表; 用徽章象征
 emblemizing	10	emˈblemətaizɪŋ	v. 作为…象征( emblematize的现在分词 ); 作为…标志; 用符号代表; 用徽章象征
-emblems	10	embləmz	n. 象征, 标记( emblem的复数形式 )
-embodied	10	imˈbɔdid	v. 表现( embody的过去式和过去分词 ); 象征; 包括; 包含
+emblems	5	embləmz	n. 象征, 标记( emblem的复数形式 )	n. 象征, 徽章, 符号	vt. 用象征表示
+embodied	4	imˈbɔdid	v. 表现( embody的过去式和过去分词 ); 象征; 包括; 包含
 embodier	10	ɪm'bɒdɪər	n. 具体表现者, 收录者
-embodies	10	imˈbɔdiz	v. 表现( embody的第三人称单数 ); 象征; 包括; 包含
+embodies	4	imˈbɔdiz	v. 表现( embody的第三人称单数 ); 象征; 包括; 包含
 embodiment	5	im'bɒdimәnt	n. 具体化, 化身
 embody	4	im'bɒdi	vt. 具体表达, 使具体化	[经] 合并, 具体化, 具体表现
-embodying	10	imˈbɔdiŋ	v. 表现( embody的现在分词 ); 象征; 包括; 包含
+embodying	4	imˈbɔdiŋ	v. 表现( embody的现在分词 ); 象征; 包括; 包含
 embog	10	im'bɒg	vt. 使陷入泥沼, 使陷入困境
 embolden	7	im'bәuldn	vt. 使大胆, 使有胆量
-emboldened	8	emˈbəʊldənd	v. 鼓励, 使有胆量( embolden的过去式和过去分词 )
-emboldens	10	emˈbəʊldənz	v. 鼓励, 使有胆量( embolden的第三人称单数 )
+emboldened	7	emˈbəʊldənd	v. 鼓励, 使有胆量( embolden的过去式和过去分词 )
+emboldens	7	emˈbəʊldənz	v. 鼓励, 使有胆量( embolden的第三人称单数 )
 embolic	10	em'bɔlik	a. 插子的, 栓子的
 embolism	8	'embәlizm	n. 闰日, 栓塞	[医] 栓塞
 embolismic	10	,embә'lizmik	a. 闰的, 栓塞的
 embolismical	10	,embə'lizmik;-kəl	a. 【历法】；闰的
-embolisms	10	ˈembəlizəmz	n. 加闰日, 栓塞, 栓子( embolism的复数形式 )
+embolisms	8	ˈembəlizəmz	n. 加闰日, 栓塞, 栓子( embolism的复数形式 )
 embolite	10	'embә,lait	氯溴银矿
 embolization	8	,embәlai'zeiʃən,-li'z-	n. [医]栓塞(现象)
 embolize	10	'embәlaiz	v. 栓塞, 发生栓塞
@@ -2249,7 +2249,7 @@ embosom	8	im'buzәm	vt. 围绕, 环绕, 珍爱
 emboss	7	im'bɒs	vt. 浮雕, 加以浮饰, 装饰	[化] 压印
 embossed	7		a. 上面有浮雕图案的
 embosser	10	ɪm'bɒsə	压[轧]花机, 压纹机, 印纹轧光机
-embosses	10	emˈbɔ:siz	v. 装饰( emboss的第三人称单数 ); 浮雕（图案）; 压印浮凸字体（或图案）; 凹凸印
+embosses	7	emˈbɔ:siz	v. 装饰( emboss的第三人称单数 ); 浮雕（图案）; 压印浮凸字体（或图案）; 凹凸印
 embossment	10	im'bɒsmәnt	n. 浮雕工作, 浮雕, 装饰	[计] 凸起; 凸出
 embouchure	9	,ɔmbu'ʃuә, 'ɔmbu,ʃuә	n. 河口, 管乐器之吹奏口
 embourgeoisement	10	,embuә'ʒwɑ:zmәnt	n. 变成资产阶级, 资产阶级化
@@ -2262,12 +2262,12 @@ embowered	10	ɪm'baʊəd	a. 由树木围绕的	v. 以树叶遮盖, 隐藏在树�
 embowers	10	ɪm'baʊə; em-	vt. 以树叶遮盖；隐藏在树林中
 embrace	3	im'breis	n. 拥抱	vt. 拥抱, 互相拥抱, 包含, 收买	vi. 拥抱
 embraceable	9	im'breisəbl	a. 能被拥抱的；能被理解或接受的
-embraced	10	imˈbreist	v. 拥抱( embrace的过去式和过去分词 ); 包括; 包含; 接受
+embraced	3	imˈbreist	v. 拥抱( embrace的过去式和过去分词 ); 包括; 包含; 接受
 embraceor	10	im'breisә(r)	n. [律]企图以非法手段左右法庭或陪审团的人,收买法庭或陪审团的人
 embracer	10	im'breisә(r)	n. 拥抱者,信奉者,接受者,企图以非法手段笼络法庭或陪审团的人
 embracery	10	im'breisәri	n. 贿赂陪审员	[法] 笼络, 贿赂陪审员行为, 贿赂陪审员罪
-embraces	10	imˈbreisiz	v. 拥抱( embrace的第三人称单数 ); 包括; 包含; 接受
-embracing	9	imˈbreisɪŋ	v. 拥抱( embrace的现在分词 ); 包括; 包含; 接受
+embraces	3	imˈbreisiz	v. 拥抱( embrace的第三人称单数 ); 包括; 包含; 接受
+embracing	3	imˈbreisɪŋ	v. 拥抱( embrace的现在分词 ); 包括; 包含; 接受
 embracive	10	im'breisiv	a. 无所不包的, 全部包围的
 embracor	10	imˊbreisә	n. 笼络者;收买的人
 embranchment	10	im'brɑ:ntʃmәnt	n. 支流, 分支机构, 分支, 支脉	[经] 分支机构
@@ -2285,15 +2285,15 @@ embroider	6	im'brɒidә	vt. 刺绣, 镶边, 装饰	vi. 绣花
 embroidered	6		a. 绣花的；刺绣的
 embroiderer	9	ɪmb'rɔɪdərə	刺绣工
 embroideress	10	ɪmb'rɔɪdəres	女刺绣工
-embroideries	10	imˈbrɔidəriz	n. 刺绣( embroidery的名词复数 ); 刺绣品; 刺绣法
-embroidering	10	ɪm'brɔɪdɚrɪŋ	v. （在织物上）绣花( embroider的现在分词 ); 刺绣; 对…加以渲染（或修饰）; 给…添枝加叶
-embroiders	10	emˈbrɔɪdəz	v. （在织物上）绣花( embroider的第三人称单数 ); 刺绣; 对…加以渲染（或修饰）; 给…添枝加叶
+embroideries	6	imˈbrɔidəriz	n. 刺绣( embroidery的名词复数 ); 刺绣品; 刺绣法
+embroidering	6	ɪm'brɔɪdɚrɪŋ	v. （在织物上）绣花( embroider的现在分词 ); 刺绣; 对…加以渲染（或修饰）; 给…添枝加叶
+embroiders	6	emˈbrɔɪdəz	v. （在织物上）绣花( embroider的第三人称单数 ); 刺绣; 对…加以渲染（或修饰）; 给…添枝加叶
 embroidery	6	im'brɒidәri	n. 刺绣品, 粉饰, 刺绣
 embroil	6	im'brɒil	vt. 使卷入, 牵连
-embroiled	9	imˈbrɔil	a. 卷入的; 纠缠不清的
-embroiling	10	emˈbrɔɪlɪŋ	v. 使（自己或他人）卷入纠纷( embroil的现在分词 )
+embroiled	6	imˈbrɔil	a. 卷入的; 纠缠不清的
+embroiling	6	emˈbrɔɪlɪŋ	v. 使（自己或他人）卷入纠纷( embroil的现在分词 )
 embroilment	10	ɪmb'rɔɪlmənt	n. 搅乱, 纠纷
-embroils	10	emˈbrɔɪlz	v. 使（自己或他人）卷入纠纷( embroil的第三人称单数 )
+embroils	6	emˈbrɔɪlz	v. 使（自己或他人）卷入纠纷( embroil的第三人称单数 )
 embrown	10	im'braun	vt. 着褐色, 使成深色
 embrue	10	im'bru:	vt.(尤指以血)玷污, 把...浸, 使充满
 embrute	10	im'bru:t	vt.使沦为禽兽, 堕落, (使)残忍
@@ -2314,7 +2314,7 @@ embryonic	5	.embri'ɒnik	a. 萌芽的, 初期的, 未成熟	[医] 胚胎的
 embryonin	10	'embriә,nin	胚素
 embryophore	10	'embriә,fɔ:	胚托
 embryophyte	10	'embriә,fait	n. 有胚植物
-embryos	10	'embriәuz	n. 胚胎；晶胚
+embryos	4	'embriәuz	n. 胚胎；晶胚
 embryotic	10	,embri'ɔtik	a. 萌芽期的,初期的, 未成熟的,未发育好的
 embus	10	im'bʌs	v. (使)上公共汽车
 emcee	7	'em'si:	n. 司仪, 主持人	vt. 担任...主持人, 主持
@@ -2331,30 +2331,30 @@ emendate	10	'i:mәn,deit	v. 校勘, 修改
 emendation	8	.i:men'deiʃәn	n. 修订, 修正, 校正
 emendator	10	'i:mendeitә	n. 校正者, 修正者
 emendatory	10	i'mendәtәri	a. 修订的, 修正的
-emended	10	ɪˈmendid	v. 校订, 修改( emend的过去式和过去分词 )
+emended	9	ɪˈmendid	v. 校订, 修改( emend的过去式和过去分词 )
 emender	10	i'mendə	n. 校订者, 校勘者；修改者；修订者
-emending	10	ɪˈmendɪŋ	v. 校订, 修改( emend的现在分词 )
-emends	10	ɪ'mend	vt. 修订；改进
+emending	9	ɪˈmendɪŋ	v. 校订, 修改( emend的现在分词 )	vt. 修订, 校勘
+emends	9	ɪ'mend	vt. 修订；改进
 emerald	6	'emәrәld	n. 翡翠, 绿宝石, 翠绿色	a. 翡翠的, 翠绿色的
 emeraldine	10	'emәrәldain	翠绿亚胺(苯胺黑氧化染色的中间产物), 祖母绿一样的, 鲜绿的
 emeraldite	10	'emәrәl,dait	绿辉石
-emeralds	10	ˈemərəldz	n. 祖母绿( emerald的复数形式 ); 绿宝石; 艳绿色; 翡翠
+emeralds	6	ˈemərəldz	n. 祖母绿( emerald的复数形式 ); 绿宝石; 艳绿色; 翡翠
 emerge	2	i'mә:dʒ	vi. 浮现, 形成, 出现, (事实)显露
 emerge from	2		从…出现
 emerge into	2		在…里出现,出现在…中
 emergence	4	i'mә:dʒәns	n. 出现, 浮现, 发生
-emergencies	8		n. 紧急需要；紧急事件
+emergencies	2		n. 紧急需要；紧急事件
 emergency	2	i'mә:dʒәnsi	n. 紧急状况, 紧急事件, 紧急需要	[化] 紧急情况
 emergency exit	3	iˈmə:dʒənsi ˈeksit	n. 紧急出口，太平门
-emergency landing	3	iˈmə:dʒənsi ˈlændɪŋ	紧急降落
+emergency landing	2	iˈmə:dʒənsi ˈlændɪŋ	紧急降落
 emergency medicine	2	iˈmə:dʒənsi ˈmedisin	急诊医学
 emergency room	2		急诊室,急救室
 emergency services	2	ɪˈmɚdʒənsi /ˈsɜːvɪsis/	n. 紧急救援部门, 应急服务机构（尤指消防队、警察局、救护车等）
 emergency walk	2		快要憋不住大小便时，为避免跑动而小心急行
 emergent	6	i'mә:dʒәnt	a. 紧急的, 浮现的, 出现的, 自然发生的	[医] 紧急的, 意外的
-emerges	10	iˈmə:dʒz	v. 出现( emerge的第三人称单数 ); 露头; 形成; 事实
+emerges	2	iˈmə:dʒz	v. 出现( emerge的第三人称单数 ); 露头; 形成; 事实
 emergicenter	10	i'm\\\\:dʒi,sentә(r)	n. <美口> (病人无须预约的)小急诊门诊所
-emerging	4		[法] 出现的, 发生的, 形成的
+emerging	2		[法] 出现的, 发生的, 形成的
 emerimicin	10	i,mә:ri'maisin	翅孢霉素
 emerita	9	i'merәtә	a. (妇女)荣誉退职的,退休后保留头衔的	n. 荣誉退休的妇女
 emeriti	10	i'meritai	n. 荣誉退休者（尤指男人）（emeritus）的变形	a. 荣誉退职（或退休）的, 退休后保留头衔的
@@ -2371,7 +2371,7 @@ emesis	10	'emәsis	n. 呕吐	[医] 呕吐
 emetamine	10	'emәtәmain	吐根胺
 emetic	9	i'metik	n. 催吐剂	a. 引起呕吐的
 emeticology	10	i,meti'kɔlәdʒi	催吐学, 催吐药物学
-emetics	10	ɪ'metɪks	n. 催吐药( emetic的复数形式 )
+emetics	9	ɪ'metɪks	n. 催吐药( emetic的复数形式 )	n. 催吐剂	a. 引起呕吐的
 emetin	10	'emәti:n	n. (=emetine)[药]依米丁,吐根碱, 吐根素
 emeu	10	'i:mju:	n. 鸸鹋（产于澳洲的一种体型大而不会飞的鸟）
 emeute	10	eɪ'mɜ:t	n. <法>暴动, 骚动
@@ -2383,9 +2383,9 @@ emiction	10	i'mikʃәn	n. 排尿,小便,尿
 emictoria	10	i,mik'tɔriә	利尿剂
 emigrant	6	'emigrәnt	n. 移民, 侨民	a. 移民的, 移居的
 emigrate	5	'emigreit	v. (使)移居, (使)移民
-emigrated	10	ˈemiɡreitid	v. 移居国外( emigrate的过去式和过去分词 )
-emigrates	10	ˈemiɡreits	v. 移居国外( emigrate的第三人称单数 )
-emigrating	10	ˈemiɡreitɪŋ	v. 移居国外( emigrate的现在分词 )
+emigrated	5	ˈemiɡreitid	v. 移居国外( emigrate的过去式和过去分词 )
+emigrates	5	ˈemiɡreits	v. 移居国外( emigrate的第三人称单数 )
+emigrating	5	ˈemiɡreitɪŋ	v. 移居国外( emigrate的现在分词 )	v. (使)移居, (使)移民
 emigration	6	.emi'greiʃәn	n. 移民, 移居外国(或外地)	[医] 血细胞渗出
 emigrator	10	'emi^reitә(r)	n. 移民,移居外国(或外地区)的人
 emigratory	10	'emi^rәtәri	a. 移居的, 移民的
@@ -2399,27 +2399,27 @@ emily	3	'emәli	n. 埃米莉（女子名）
 emimycin	10	,eimi'maisin	放霉素
 eminem	10	'æminem	n. 艾米纳姆（上个世纪末涌现出的白人rap音乐代表）
 eminence	7	'eminәns	n. 显赫, 名家, 高处	[医] 隆起, 隆凸
-eminences	10	ˈemənənsiz	n. 卓越( eminence的名词复数 ); 著名; 高地; 山丘
+eminences	7	ˈemənənsiz	n. 卓越( eminence的名词复数 ); 著名; 高地; 山丘
 eminency	10	'emɪnənsɪ	n. 重要；显著；杰出, 显赫, 著名; 长处, 突出之点
 eminent	5	'eminәnt	a. 显赫的, 杰出的, 有名的
 eminently	6		adv. 很, 突出地, 非常
 emir	7	ә'miә	n. 埃米尔(穆斯林国家酋长等的称号)
 emirate	7	e'miәrit	n. 埃米尔的地位, 酋长国
-emirates	8	əˈmɪrets	n. 阿联酋航空公司
-emirs	10	e'mɪəz	n. （尤指亚洲和非洲部分国家的）穆斯林统治者, 埃米尔( emir的复数形式 )
-emissaries	10	ˈemɪˌseri:z	n. （外交上的）使者( emissary的名词复数 )
+emirates	7	əˈmɪrets	n. 阿联酋航空公司
+emirs	7	e'mɪəz	n. （尤指亚洲和非洲部分国家的）穆斯林统治者, 埃米尔( emir的复数形式 )
+emissaries	7	ˈemɪˌseri:z	n. （外交上的）使者( emissary的名词复数 )
 emissarium	10	,emә'særiәm	地下排水渠
 emissary	7	'emisәri	n. 密使, 间谍, 使者	a. 充当密使的, 充当间谍的
 emission	3	i'miʃәn	n. 发射, 射出, 发行	[医] 发射, 遗精
-emissions	10	ɪˈmɪʃənz	n. 排放物( emission的复数形式 ); 散发物（尤指气体）
+emissions	3	ɪˈmɪʃənz	n. 排放物( emission的复数形式 ); 散发物（尤指气体）
 emissive	10	i'misiv	a. 发射的, 放射性的
 emissivity	9	.emi'siviti	n. (热)发射率	[化] 发射率; 热发射率; 比辐射率; 辐射系数; 热辐射系数
 emit	4	i'mit	vt. 发出, 放射, 发表(意见等), 散发, 发行	[化] 放射
 emit beam	4		发出光线
-emits	10	iˈmits	v. 发出, 放出( emit的第三人称单数 )
-emitted	9		a. 射出的
+emits	4	iˈmits	v. 发出, 放出( emit的第三人称单数 )	vt. 发出, 放射, 发表(意见等), 散发, 发行	[化] 放射
+emitted	4		a. 射出的
 emitter	8	i'mitә	n. 发射体, 发射极	[计] 发射极; 发射器
-emitters	10	ɪ'mɪtəz	n. 发射器( emitter的复数形式 )
+emitters	8	ɪ'mɪtəz	n. 发射器( emitter的复数形式 )	n. 发射体, 发射极	[计] 发射极; 发射器
 emlyn	8	'emlin	n. 埃姆林（男子名）
 emm	9		[计] 扩展存储器管理程序
 emma	4	'emә	n. 艾玛（女子名）
@@ -2451,18 +2451,18 @@ emolliate	10	i'mɔljәt	vt. 软化, 使柔软
 emolliating	10	i'mɔli,eit	vt. 使无男子汉气概；使软弱；使柔弱
 emollience	10	i'mɔljәns	软化作用[性质]
 emollient	9	i'mɒliәnt	a. 使柔软的	n. 软化剂, 润肤剂
-emollients	10	ɪˈmɔljənts	n. 润滑剂, 润肤剂( emollient的复数形式 )
+emollients	9	ɪˈmɔljənts	n. 润滑剂, 润肤剂( emollient的复数形式 )
 emolsifier	10	i'mɔlsifaiә	乳化剂
 emolument	8	i'mɒljumәnt	n. 薪水, 报酬
-emoluments	10	ɪ'mɒljʊmənts	n. 报酬, 薪水( emolument的复数形式 )
+emoluments	8	ɪ'mɒljʊmənts	n. 报酬, 薪水( emolument的复数形式 )
 emophytic	10	i'mәufitik	被淹植物
 emory	10	'eməri	n. 埃默里
 emote	8	i'mәut	vi. 装模作样, 表现感情
-emoted	10	ɪˈməʊtid	v. <书>强烈地表现[表露]感情( emote的过去式和过去分词 )
-emotes	10	ɪˈməʊts	v. <书>强烈地表现[表露]感情( emote的第三人称单数 )
+emoted	8	ɪˈməʊtid	v. <书>强烈地表现[表露]感情( emote的过去式和过去分词 )
+emotes	8	ɪˈməʊts	v. <书>强烈地表现[表露]感情( emote的第三人称单数 )
 emoticon	10	i'mәutikɔn	n. 表情符号, 表情图示
 emoticons	10	iˈməutikɔnz	n. 情感符( emoticon的名词复数 )
-emoting	10	ɪˈməʊtɪŋ	v. <书>强烈地表现[表露]感情( emote的现在分词 )
+emoting	8	ɪˈməʊtɪŋ	v. <书>强烈地表现[表露]感情( emote的现在分词 )
 emotiometabolic	10	i,mәuʃә,metә'bɔlik	情绪性代谢的
 emotiomotor	10	i,mәuʃә'mәutә	情绪性活动的
 emotion	3	i'mәuʃәn	n. 情绪, 激动, 强烈的情感	[医] 情绪, 情感
@@ -2500,23 +2500,23 @@ empathic	7	em'pæθik	a. 感情移入的	[医] 移情的, 神入的
 empathically	10	em'pæθikəli	adv. 移情作用地, 感情移入地
 empathise	8	'empəθaiz	vi.,vt. [主英国英语] ＝ empathize
 empathize	7	'empәθaiz	[医] 移情, 神入
-empathized	10	ˈempəθaizd	v. 移情, 神会( empathize的过去式和过去分词 )
-empathizes	10	ˈempəθaiziz	v. 移情, 神会( empathize的第三人称单数 )
-empathizing	10	ˈempəθaizɪŋ	v. 移情, 神会( empathize的现在分词 )
+empathized	7	ˈempəθaizd	v. 移情, 神会( empathize的过去式和过去分词 )
+empathizes	7	ˈempəθaiziz	v. 移情, 神会( empathize的第三人称单数 )
+empathizing	7	ˈempəθaizɪŋ	v. 移情, 神会( empathize的现在分词 )
 empathy	5	'empæθik	n. 移情作用, 共鸣	[医] 移情, 神入
 empennage	10	'empenidʒ	n. 尾部, 尾翼
 emperor	3	'empәrә	n. 皇帝, 君主
-emperors	10	ˈempərəz	n. 皇帝, 君主( emperor的复数形式 )
+emperors	3	ˈempərəz	n. 皇帝, 君主( emperor的复数形式 )
 emperorship	10	'empәrәʃip	n. 皇帝的身份(或权力、统治)
 empery	10	'empәri	n. <诗>绝对统治(权),帝权,帝国(的疆土)
 emphase	10	'emfəsi:z	n. 加强	[网络] 覂笭
 emphasis	2	'emfәsis	n. 强调, 加强, 重点, 强语气
 emphasise	3		vt. 强调, 重读, 加强...的语气, 着重
-emphasised	10	'emfəsaɪz	vt. （英）强调；加强…的语气（等于emphasize ）
+emphasised	3	'emfəsaɪz	vt. （英）强调；加强…的语气（等于emphasize ）
 emphasize	2	'emfәsaiz	vt. 强调, 加强语气, 着重
-emphasized	10	ˈemfəsaizd	v. 强调( emphasize的过去式和过去分词 ); 加强语气; 重读; 使突出
+emphasized	2	ˈemfəsaizd	v. 强调( emphasize的过去式和过去分词 ); 加强语气; 重读; 使突出
 emphasizer	10	ˊemfәsaizә	n. 见preemphasis network
-emphasizes	10	ˈemfəsaiziz	v. 强调( emphasize的第三人称单数 ); 加强语气; 重读; 使突出
+emphasizes	2	ˈemfəsaiziz	v. 强调( emphasize的第三人称单数 ); 加强语气; 重读; 使突出
 emphatic	6	im'fætik	a. 语调强的, 着重的, 强调了的
 emphatically	5	im'fætikәli	adv. 强调地, 着重地
 empholite	10	'emfәlait	水铝石
@@ -2541,11 +2541,11 @@ empiriomonism	10	em,piriәu'mɔnizәm	[哲]经验一元论
 empirism	10	'empirizəm	n. 经验论
 empiristic	10	,empi'ristik	a. 经验论的
 emplace	9	im'pleis, em-	v. 放列, 安置,安放
-emplaced	10	imˈpleist	v. 放列, 安置, 安放( emplace的过去式和过去分词 )
+emplaced	9	imˈpleist	v. 放列, 安置, 安放( emplace的过去式和过去分词 )
 emplacement	8	im'pleismәnt	n. 安放, 定位置, 位置
-emplacements	10	imˈpleismənts	n. 放列动作( emplacement的复数形式 ); 炮兵掩体; 炮位; 炮台
-emplaces	10	imˈpleisiz	v. 放列, 安置, 安放( emplace的第三人称单数 )
-emplacing	10	imˈpleisɪŋ	v. 放列, 安置, 安放( emplace的现在分词 )
+emplacements	8	imˈpleismənts	n. 放列动作( emplacement的复数形式 ); 炮兵掩体; 炮位; 炮台
+emplaces	9	imˈpleisiz	v. 放列, 安置, 安放( emplace的第三人称单数 )
+emplacing	9	imˈpleisɪŋ	v. 放列, 安置, 安放( emplace的现在分词 )
 emplane	10	im'plein	vi. 乘飞机	vt. 使乘飞机, 装上飞机
 emplaster	10	em'plæstә	灰膏
 emplastrum	10	em'plæstrәm	硬膏剂, 贴膏剂
@@ -2558,43 +2558,43 @@ employ oneself in	5		从事于,忙于,致力于…
 employability	9	em'plɔɪ'bɪlətɪ	可雇性; 可用性; 适于雇用; 受雇就业能力
 employable	8	im'plɒiәbl	a. 适宜雇用的, 有资格任职的, 可利用的
 employe	10	,emplɔi'i:, im'plɔii	n. 受雇者, 雇员, 雇工	[化] 职工; 雇员
-employed	6		vt. 雇佣（employ的过去分词）
+employed	2		vt. 雇佣（employ的过去分词）	n. 雇用	vt. 雇用, 使用, 使从事于
 employee	1	.emplɒi'i:	n. 职员, 员工, 受雇人员	[化] 职工; 雇员
 employee ownership	3	ɛmˈplɔɪi ˈonɚˌʃɪp	员工所有制
 employee turnover	3	ˌemplɔiˈi: ˈtə:nˌəuvə	人员流动
-employees	8		n. 员工；雇员；从业人员（emploee的复数）
+employees	1		n. 员工；雇员；从业人员（emploee的复数）
 employer	2	im'plɒiә	n. 雇主, 老板	[经] 雇主, 业主
-employers	10	ɪmp'lɔɪəz	n. 雇主( employer的复数形式 )
-employing	6	imˈplɔiŋ	v. 雇用( employ的现在分词 ); 使用, 利用
+employers	2	ɪmp'lɔɪəz	n. 雇主( employer的复数形式 )	n. 雇主, 老板	[经] 雇主, 业主
+employing	2	imˈplɔiŋ	v. 雇用( employ的现在分词 ); 使用, 利用
 employless	10	im'plɔilis	a. 失业的,无业的
 employment	1	im'plɒimәnt	n. 雇用, 职业, 工作	[经] 职业, 雇用, 职工招请
 employment agent	2	imˈplɔimənt ˈeidʒənt	招聘代理人
 employment interview	1		雇用面谈	求职面试
-employs	10	imˈplɔiz	v. 雇用( employ的第三人称单数 ); 使用, 利用
+employs	2	imˈplɔiz	v. 雇用( employ的第三人称单数 ); 使用, 利用
 empoison	10	im'pɒizn	vt. 放毒药, 污染, 使蒙受毒害	[法] 下毒, 投毒
 empoisoner	10	ɪm'pɒɪzən	vt. [古语、书面语]使有毒, 在…中放毒, 在…上涂毒；[古语]给…服毒药；使中毒；毒死
 empolder	10	im'pәjldә(r)	v. (=impolder)开发
-emporia	10	emˈpɔ:riə	n. 商场, 商业中心, 大百货商店( emporium的名词复数 ); 商业中心, 大百货店
+emporia	7	emˈpɔ:riə	n. 商场, 商业中心, 大百货商店( emporium的名词复数 ); 商业中心, 大百货店
 emporium	7	em'pɒ:riәm	n. 商场, 大百货商店
-emporiums	10	imˈpɔ:riəmz	n. 商场, 商业中心, 大百货商店( emporium的名词复数 )
+emporiums	7	imˈpɔ:riəmz	n. 商场, 商业中心, 大百货商店( emporium的名词复数 )
 empoverish	10	em'pɔvəriʃ	vt.使贫穷, 使枯竭
 empower	4	im'pauә	vt. 授予权力, 允许, 使能够	[法] 授权, 准许, 转委
-empowered	8	emˈpaʊəd	v. 授权( empower的过去式和过去分词 ); 准许; 增加（某人的）自主权; 使控制局势
-empowering	6	ɪm'paʊərɪŋ	v. 授权( empower的现在分词 ); 准许; 增加（某人的）自主权; 使控制局势
+empowered	4	emˈpaʊəd	v. 授权( empower的过去式和过去分词 ); 准许; 增加（某人的）自主权; 使控制局势
+empowering	4	ɪm'paʊərɪŋ	v. 授权( empower的现在分词 ); 准许; 增加（某人的）自主权; 使控制局势
 empowerment	5	ɪm'paʊəmənt	n. 授权; 许可
-empowers	10	emˈpaʊəz	v. 授权( empower的第三人称单数 ); 准许; 增加（某人的）自主权; 使控制局势
+empowers	4	emˈpaʊəz	v. 授权( empower的第三人称单数 ); 准许; 增加（某人的）自主权; 使控制局势
 empresmomania	10	em,presmә'meiniә	放火癖
 empress	6	'empris	n. 皇后, 女皇
 empressement	10	ә:pres'mә	n. 真诚, 热心
-empresses	10	emp'rɪsɪz	n. 女皇( empress的复数形式 ); 皇后
+empresses	6	emp'rɪsɪz	n. 女皇( empress的复数形式 ); 皇后
 empressite	10	'emprә,sait	粒碲银矿
 emprise	10	em'praiz	n. 冒险,行动,侠义行动, 壮举
 emprising	10	em'praiz	n. [古语]；冒险, 冒险行为, 冒险事业；大胆举动, 壮举
 emprotid	10	em'prәutid	质子受体, (受)质子碱
 empson	9		恩普森（人名）
 empsyxis	10	em'saiksis	肺出血, 咯血
-emptied	8	'emptid	a. 耗尽的；已清除的
-emptier	10	'emptaiә	n. 卸载器；排空装置
+emptied	2	'emptid	a. 耗尽的；已清除的
+emptier	2	'emptaiә	n. 卸载器；排空装置
 emptily	9	'emptili	adv. 空虚地, 虚无地
 emptiness	5	'emptinis	n. 空虚, 无知
 empty	2	'empti	a. 空的, 空虚的, 空腹的, 空洞的	n. 空的东西, 空车	vt. 倒空, 使变空, 使排出	vi. 流空
@@ -2608,7 +2608,7 @@ empty word	2		虚词
 empty-handed	7		a. 空手的, 徒手的
 empty-nester	10	'empti:n'estər	n. 守空巢者; 指那些孩子们长大后; 外出谋生; 而独守空巢的父母们。
 emptyhanded	10	emptɪ'hændɪd	妙手空空
-emptying	7	'emptiiŋ	[化] 排空
+emptying	2	'emptiiŋ	[化] 排空
 empurple	10	im'pә:pl	vt. 使成紫色	vi. 发紫
 empurpled	10	em'pɜ:pəld	a. 成紫色的	v. 使成紫色, 发紫( empurple的过去式和过去分词 )
 empyema	10	.empai'i:mә	n. 积脓症	[医] 积脓, 脓胸
@@ -2618,14 +2618,14 @@ empyrean	8	.empai'ri:әn	n. 最高天, 九天, 苍天
 empyreuma	10	.empi'ru:mә	n. 焦臭	[医] 烧焦臭[味]
 empyreumatic	10	,empiru:'mætik	a. (有机物在密闭容器内焚烧时产生的)焦臭的
 empyrosis	10	,empai'rәusis	烧伤, 烫伤
-ems	7		扩展内存规范	[计] 电子邮件系统, 电子报文系统, 特快专递, 扩展内存规范
+ems	4		扩展内存规范	[计] 电子邮件系统, 电子报文系统, 特快专递, 扩展内存规范
 emu	6	'i:mju:	n. 鸸鹋, 电磁单位
 emulable	10	'emjjlәbl	a. 可仿效的, 可赶上(超越)的
 emulant	10	'emjjlәnt	n. 竞争者,对手
 emulate	5	'emjuleit	vt. 效法, 尽力赶上, 同...竞争	[计] 仿真
-emulated	10	ˈemjuleitid	v. 与…竞争( emulate的过去式和过去分词 ); 努力赶上; 计算机程序等仿真; 模仿
-emulates	10	ˈemjuleits	v. 与…竞争( emulate的第三人称单数 ); 努力赶上; 计算机程序等仿真; 模仿
-emulating	10	ˈemjuleitɪŋ	v. 与…竞争( emulate的现在分词 ); 努力赶上; 计算机程序等仿真; 模仿
+emulated	5	ˈemjuleitid	v. 与…竞争( emulate的过去式和过去分词 ); 努力赶上; 计算机程序等仿真; 模仿
+emulates	5	ˈemjuleits	v. 与…竞争( emulate的第三人称单数 ); 努力赶上; 计算机程序等仿真; 模仿
+emulating	5	ˈemjuleitɪŋ	v. 与…竞争( emulate的现在分词 ); 努力赶上; 计算机程序等仿真; 模仿
 emulation	6	.emju'leiʃәn	n. 效法, 竞争	[计] 仿真
 emulative	10	'emjuleitiv	a. 竞争性的, 不服输的, 好胜的
 emulatively	10	'emjʊlətɪvlɪ	adv. 争着
@@ -2640,20 +2640,20 @@ emulsifiable	10	i'mʌlsifaiәbl	(=emulsible)可乳化的, 成为乳状的
 emulsification	10	i.mʌlsifi'keiʃәn	n. 乳化, 乳化作用	[化] 乳化作用
 emulsifier	10	i'mʌlsifaiә	n. 乳化剂	[化] 乳化器; 乳化剂
 emulsifiers	10	ɪ'mʌlsɪfaɪəz	n. 乳化剂, 乳化器( emulsifier的复数形式 )
-emulsifies	10	ɪˈmʌlsəˌfaɪz	v. 使乳化( emulsify的第三人称单数 )
+emulsifies	8	ɪˈmʌlsəˌfaɪz	v. 使乳化( emulsify的第三人称单数 )
 emulsify	8	i'mʌlsifai	vt. 使乳化	[医] 乳化
-emulsifying	10	ɪ'mʌlsɪfaɪɪŋ	v. 使乳化( emulsify的现在分词 )
+emulsifying	8	ɪ'mʌlsɪfaɪɪŋ	v. 使乳化( emulsify的现在分词 )	vt. 使乳化	[医] 乳化
 emulsin	10	i'mʌlsin	n. 苦杏仁酵素, 杏仁酪
 emulsion	7	i'mʌʃәn	n. 乳状液, 乳剂	[化] 乳化作用; 乳剂; 乳液; 乳状液; 乳浊液
-emulsioned	10	ɪ'mʌlʃ(ə)n	n. 乳液, 乳浊液；尤指；【药物】乳剂
+emulsioned	7	ɪ'mʌlʃ(ə)n	n. 乳液, 乳浊液；尤指；【药物】乳剂
 emulsioning	10	ɪ'mʌlʃ(ə)n	n. 乳液, 乳浊液；尤指；【药物】乳剂
-emulsions	10	ɪ'mʌlʃnz	n. 乳胶( emulsion的复数形式 ); 乳剂; 乳胶漆（干后无光泽）; 感光乳剂
+emulsions	7	ɪ'mʌlʃnz	n. 乳胶( emulsion的复数形式 ); 乳剂; 乳胶漆（干后无光泽）; 感光乳剂
 emulsive	10	i'mʌlsiv	a. 乳剂质的, 会流出乳状液的	[医] 乳化的
 emulsoid	10	i'mʌlsɔid	n. 乳胶体	[化] 乳胶; 乳胶体
 emulsor	10	i'mʌlsә	乳化剂
 emunctories	10	ɪ'mʌŋktərɪ	排泄的	排泄管
 emunctory	10	i'mʌŋktәri	a. 排泄用的	[医] 排泄的, 排泄管, 排泄器
-emus	10	ˈi:mju:z	n. 鸸鹋（产于澳洲的一种体型大而不会飞的鸟）( emu的复数形式 )
+emus	6	ˈi:mju:z	n. 鸸鹋（产于澳洲的一种体型大而不会飞的鸟）( emu的复数形式 )
 emydin	10	'emidin	龟卵蛋白
 emylcamate	10	'emilkә,meit	氨甲酸叔己酯
 ]=])
@@ -2662,20 +2662,20 @@ en	5	en	n. 字母N, (铅字)半方	prep. 在...中, 作为
 en masse	9	ɑŋ 'mæs	v. 全体地, 一同地
 ena	9	'enə	n. (Ena)人名；(英、西、意)埃娜(女名), 埃纳	abbr. 可提取性核抗原（Extractable Nuclear Antigen）
 enable	1	i'neibl	vt. 使能够	[计] 允许, 使能, 打开
-enabled	10	i'neibl	a. 激活的, 使可行的	[计] 激活的
+enabled	1	i'neibl	a. 激活的, 使可行的	[计] 激活的
 enablement	9		[计] 允许, 启动, 实现
 enabler	7		n. 使能器, 使能者；促成者, 赋能者
-enables	10	iˈneiblz	v. 使能够, 提供做…的权利[措施]( enable的第三人称单数 ); 使可能
-enabling	7	iˈneiblɪŋ	a. 有可能, 或有条件完成的	v. 使能够, 提供做…的权利[措施]( enable的现在分词 ); 使可能
+enables	1	iˈneiblz	v. 使能够, 提供做…的权利[措施]( enable的第三人称单数 ); 使可能
+enabling	1	iˈneiblɪŋ	a. 有可能, 或有条件完成的	v. 使能够, 提供做…的权利[措施]( enable的现在分词 ); 使可能
 enact	4	i'nækt	vt. 制定法律, 扮演, 颁布	[法] 法令, 法规, 条例
-enacted	10	iˈnæktid	v. 制定（法律）, 通过（法案）( enact的过去式和过去分词 )
-enacting	10	iˈnæktɪŋ	v. 制定（法律）, 通过（法案）( enact的现在分词 )
+enacted	4	iˈnæktid	v. 制定（法律）, 通过（法案）( enact的过去式和过去分词 )
+enacting	4	iˈnæktɪŋ	v. 制定（法律）, 通过（法案）( enact的现在分词 )
 enaction	10	i'nækʃən	n. 设定, 制定
 enactive	10	i'næktiv	a. 制定法律的	[法] 法律制定的, 有制定权的
 enactment	6	i'næktm(ә)nt	n. 制定, 条例, 法规, 法令, 颁布, 规定	[法] 制定, 规定, 颁布
-enactments	10	enˈæktmənts	n. 演出( enactment的复数形式 ); 展现; 规定; 通过
+enactments	6	enˈæktmənts	n. 演出( enactment的复数形式 ); 展现; 规定; 通过
 enactory	10	i'næktəri	a. 制定法律的
-enacts	10	iˈnækts	v. 制定（法律）, 通过（法案）( enact的第三人称单数 )
+enacts	4	iˈnækts	v. 制定（法律）, 通过（法案）( enact的第三人称单数 )
 enalapril	8	e'nælæprɪl	[医]依那普利：转换酶抑制剂, 用于降压; [医]依那普利恩纳普利、苯丁酯脯酸, 影响肾素一血管紧张素系统的降压药。
 enallage	10	en'ælәdʒi	n. 语法形式替代
 enamel	5	i'næml	n. 珐琅, 瓷釉	vt. 涂以瓷釉, 彩饰
@@ -2684,10 +2684,10 @@ enameler	10	iˈnæmələ	n. 搪瓷工人
 enameling	9	i'næmәliŋ	n. 上釉术；上釉药
 enamelist	10	iˈnæməlist	n. 搪瓷工人
 enamelize	10	i'næmәlaiz	上珐琅
-enamelled	8	ɪˈnæmld	v. 涂瓷釉于, 给…上瓷漆, 给…上彩饰( enamel的过去式和过去分词 )
+enamelled	5	ɪˈnæmld	v. 涂瓷釉于, 给…上瓷漆, 给…上彩饰( enamel的过去式和过去分词 )
 enameller	10	enæ'mələ	n. 搪瓷工人
 enameloma	10	e,næmә'lәumә	釉质瘤
-enamels	10	iˈnæməlz	n. 搪瓷( enamel的名词复数 ); 珐琅; 釉药; 瓷漆
+enamels	5	iˈnæməlz	n. 搪瓷( enamel的名词复数 ); 珐琅; 釉药; 瓷漆
 enamelum	10	e'næmәlәm	釉质
 enamelware	9	i'næmlwєә	n. 搪瓷器
 enamor	7	i'næmә	vt. 迷住, 使迷恋
@@ -2727,16 +2727,16 @@ encage	10	in'keidʒ	vt. 关在笼中, 禁闭, 把...关起来
 encaline	10	'enkәlin	恩卡菌素
 encallow	10	en'kælәu	制砖取土场表面层土
 encamp	8	in'kæmp	vi. 扎营, 露营	vt. 使宿营
-encamped	10	inˈkæmpt	v. 扎营( encamp的过去式和过去分词 )
-encamping	10	inˈkæmpɪŋ	v. 扎营( encamp的现在分词 )
+encamped	8	inˈkæmpt	v. 扎营( encamp的过去式和过去分词 )	vi. 扎营, 露营	vt. 使宿营
+encamping	8	inˈkæmpɪŋ	v. 扎营( encamp的现在分词 )	vi. 扎营, 露营	vt. 使宿营
 encampment	6	in'kæmpmәnt	n. 露营, 宿营
-encampments	10	inˈkæmpmənts	n. 露营, 宿营, 营地( encampment的复数形式 )
-encamps	10	ɪn'kæmp; en-	vi. 扎营；露营	vt. 露营；在…扎营
+encampments	6	inˈkæmpmənts	n. 露营, 宿营, 营地( encampment的复数形式 )
+encamps	8	ɪn'kæmp; en-	vi. 扎营；露营	vt. 露营；在…扎营
 encanthis	10	en'kænθis	内眦瘤
 encapsulate	6	in'kæpsәleit	vt. 装入胶囊, 封进内部, 压缩	vi. 做成胶囊
-encapsulated	8		a. 有胶囊包着的	[医] 包在荚膜内的, [被]包围的
-encapsulates	10	enˈkæpsəˌleɪts	n. 装入胶囊( encapsulate的名词复数 ); 总结; 扼要概括; 囊括	v. 装入胶囊( encapsulate的第三人称单数 ); 总结; 扼要概括; 囊括
-encapsulating	10	enˈkæpsəˌleɪtɪŋ	v. 装入胶囊( encapsulate的现在分词 ); 总结; 扼要概括; 囊括
+encapsulated	6		a. 有胶囊包着的	[医] 包在荚膜内的, [被]包围的
+encapsulates	6	enˈkæpsəˌleɪts	n. 装入胶囊( encapsulate的名词复数 ); 总结; 扼要概括; 囊括	v. 装入胶囊( encapsulate的第三人称单数 ); 总结; 扼要概括; 囊括
+encapsulating	6	enˈkæpsəˌleɪtɪŋ	v. 装入胶囊( encapsulate的现在分词 ); 总结; 扼要概括; 囊括
 encapsulation	8	in,kæpsju'leiʃәn	[计] 封闭, 封装, 密封, 灌封, 装箧	[化] 封铸; 包胶; 封入胶内; 胶囊化
 encapsule	10	in'kæpsjul	v. (=encapsnlate) 装入胶囊, 做成囊状
 encapsulization	10	in,kæpsjulai'zeiʃәn	微囊化
@@ -2744,12 +2744,12 @@ encarnalize	10	in'kɑ:nәlaiz	vt.使具肉体, 使世俗化, 使具肉欲
 encarpa	10	en'kɑ:pә	绘画[雕塑]上的花果图案装饰
 encarpium	10	in'kɑ:piәm	子实体
 encase	6	in'keis	vt. 把...装入箱内, 包住
-encased	10	enˈkeɪst	v. 把…放入盒内, 把…装箱( encase的过去式和过去分词 )
+encased	6	enˈkeɪst	v. 把…放入盒内, 把…装箱( encase的过去式和过去分词 )
 encasement	9	in'keismәnt	n. 装箱, 鞘, 套, 箱, 包装
-encases	10	enˈkeɪsiz	v. 把…放入盒内, 把…装箱( encase的第三人称单数 )
+encases	6	enˈkeɪsiz	v. 把…放入盒内, 把…装箱( encase的第三人称单数 )
 encash	9	in'kæʃ	vt. 付现, 兑现
 encashable	10	ɪn'kæʃəbl	a. [主英国英语]可兑现的
-encasing	10	in'keisiŋ	外壳, 覆板, 覆面, 砌面, 罩子
+encasing	6	in'keisiŋ	外壳, 覆板, 覆面, 砌面, 罩子
 encastage	10	en'kɑ:stidʒ	n. 将待烧之陶胚或瓷胚加以排列
 encatarrhaphy	10	,enkә'tærәfi	(=enkatarrhaphy)埋藏缝术
 encaustic	9	en'kɒ:stik	a. 上釉烧的, 烧上彩色的, 烧上蜡的	n. 蜡画法, 蜡画
@@ -2773,21 +2773,21 @@ enchain	10	in'tʃein	vt. 束缚, 以铁链绑住
 enchant	7	in'tʃænt	vt. 施魔法, 使入迷
 enchanted	6	ɪnˈtʃɑ:ntɪd	a. 中魔法的; 着了魔的; 狂喜的; 极乐的	v. 使欣喜, 使心醉（ enchant的过去式和过去分词 ）; 用魔法迷惑
 enchanter	9	in'tʃæntә	n. 巫师, 魔法师
-enchanters	10	in'tʃɑ:ntə, en-	n. 巫师, 行妖术的人；魔法师
+enchanters	9	in'tʃɑ:ntə, en-	n. 巫师, 行妖术的人；魔法师
 enchanting	6	in'tʃæntiŋ	a. 迷人的, 妩媚的, 迷惑人的
 enchantingly	9	in'tʃa:ntiŋli	adv. 夺人心魂地；可爱地, 迷人地
 enchantment	7	in'tʃæntmәnt	n. 魔法, 妖术, 魅力
-enchantments	10	ɪnˈtʃɑ:ntmənts	n. 魅力( enchantment的复数形式 ); 迷人之处; 施魔法; 着魔
+enchantments	7	ɪnˈtʃɑ:ntmənts	n. 魅力( enchantment的复数形式 ); 迷人之处; 施魔法; 着魔
 enchantress	9	in'tʃæntris	n. 妖妇, 女巫
 enchantresses	10	inˈtʃɑ:ntrisiz	n. 妖妇, 女巫( enchantress的复数形式 )
-enchants	10	inˈtʃɑ:nts	v. 使欣喜, 使心醉( enchant的第三人称单数 ); 用魔法迷惑
+enchants	7	inˈtʃɑ:nts	v. 使欣喜, 使心醉( enchant的第三人称单数 ); 用魔法迷惑
 encharge	10	in'tʃɑ:dʒ	[古]责成某人办某事
 enchase	10	in'tʃeis	vt. 镶嵌, 镂刻, 雕刻
 enchased	10	inˈtʃeist	v. 镶嵌（珠宝）( enchase的过去式和过去分词 ); 雕刻; 镶金; 为（黄金等饰品）镶嵌宝石
 enchasing	10	inˈtʃeisɪŋ	v. 镶嵌（珠宝）( enchase的现在分词 ); 雕刻; 镶金; 为（黄金等饰品）镶嵌宝石
 encheiresis	10	,enkai'ri:sis	插管术
 enchilada	7	,entʃi'lɑ:dә	n. 以辣椒调味之一种墨西哥菜
-enchiladas	10	ˌentʃiˈlɑ:dəz	n. 以辣椒调味的一种墨西哥菜( enchilada的复数形式 )
+enchiladas	7	ˌentʃiˈlɑ:dəz	n. 以辣椒调味的一种墨西哥菜( enchilada的复数形式 )
 enchiridion	10	,enkaiә'ridiәn	n. 手册,指南,便览
 enchondral	10	en'kɔndrәl	(=endochondral)软骨内的
 enchorial	10	en'kɔ:riәl	a. 属于某地区(民族), 古埃及人的通俗文字的
@@ -2797,34 +2797,34 @@ encina	8	en'si:nә	n. 禾叶栎
 encinal	10	'ensinәl	橡树林子
 encincture	10	en'siŋktʃә(r)	v. （以带）围绕, 环绕
 encipher	8	in'saifә	vt. 译成密码	[计] 编码
-enciphered	10	enˈsaɪfəd	v. 用密码书写（信息等）( encipher的过去式和过去分词 ); 把…译成密码
-enciphering	10	enˈsaɪfərɪŋ	v. 用密码书写（信息等）( encipher的现在分词 ); 把…译成密码
-enciphers	10	enˈsaɪfəz	v. 用密码书写（信息等）( encipher的第三人称单数 ); 把…译成密码
+enciphered	8	enˈsaɪfəd	v. 用密码书写（信息等）( encipher的过去式和过去分词 ); 把…译成密码
+enciphering	8	enˈsaɪfərɪŋ	v. 用密码书写（信息等）( encipher的现在分词 ); 把…译成密码
+enciphers	8	enˈsaɪfəz	v. 用密码书写（信息等）( encipher的第三人称单数 ); 把…译成密码
 encircle	5	in'sә:kl	vt. 环绕, 围绕, 包围
-encircled	9	enˈsɜ:kəld	a. [医]环绕的	v. 包围, 环绕( encircle的过去式和过去分词 )
+encircled	5	enˈsɜ:kəld	a. [医]环绕的	v. 包围, 环绕( encircle的过去式和过去分词 )
 encirclement	8	in'sә:klmәnt	n. 环绕, 围绕, 包围
-encircles	10	enˈsɜ:kəlz	v. 包围, 环绕( encircle的第三人称单数 )
-encircling	8		[计] 包围, 环绕
+encircles	5	enˈsɜ:kəlz	v. 包围, 环绕( encircle的第三人称单数 )
+encircling	5		[计] 包围, 环绕
 encl	10	'enkl	abbr. enclose 装入封套; enclosed 被附上的; enclosure 围场; 附件
 enclasp	10	en'klɑ:sp	vt. 以钩子钩住, 抱紧, 握紧
 enclave	5	en'cleiv	n. 被包围的领土	[医] 被包围物
-enclaves	10	'enkleɪvz	n. 飞地（某国或某市境内隶属外国或外市, 具有不同宗教、文化或民族的领土）( enclave的复数形式 ); 昂克雷（别克汽车
+enclaves	5	'enkleɪvz	n. 飞地（某国或某市境内隶属外国或外市, 具有不同宗教、文化或民族的领土）( enclave的复数形式 ); 昂克雷（别克汽车
 enclisis	10	in'klisis	n. [语](本词无重音而与前面有重音的词的)连读,与前词连接发音,附读
 enclitic	10	in'klitik	n. 重读词后词	[医] 头盆倾势不均的
 enclitics	10	ɪn'klɪtɪk; en-	n. 附属字；重读词后词	a. 附属的；重读词后词的
 enclose	4	in'klәuz	vt. 围绕, 圈起, 放入封套, 附上
-enclosed	5	in'klәuzd	a. 被附上的	[经] 附上, 内附
-encloses	10	inˈkləuziz	v. （用墙、篱笆等）把…围起来( enclose的第三人称单数 ); 把…装入信封; 附入; （尤指墙、篱笆等 ）围住
-enclosing	7	inˈkləuzɪŋ	v. （用墙、篱笆等）把…围起来( enclose的现在分词 ); 把…装入信封; 附入; （尤指墙、篱笆等 ）围住
+enclosed	4	in'klәuzd	a. 被附上的	[经] 附上, 内附
+encloses	4	inˈkləuziz	v. （用墙、篱笆等）把…围起来( enclose的第三人称单数 ); 把…装入信封; 附入; （尤指墙、篱笆等 ）围住
+enclosing	4	inˈkləuzɪŋ	v. （用墙、篱笆等）把…围起来( enclose的现在分词 ); 把…装入信封; 附入; （尤指墙、篱笆等 ）围住
 enclosure	4	in'klәuʒә	n. 附件, 围墙, 围绕	[化] 机壳; 外壳
-enclosures	10	enk'ləʊʒəz	n. 圈占( enclosure的复数形式 ); 围绕; 圈占地; 附件
+enclosures	4	enk'ləʊʒəz	n. 圈占( enclosure的复数形式 ); 围绕; 圈占地; 附件
 enclothe	10	en'clәuð	vt. 给...穿衣, 披盖
 encloud	10	in'klaud	vt. 阴云遮蔽, 使天阴
 encode	5	in'kәud	vt. 把(电文、情报等)译成密码	[计] 编码
-encoded	8		a. 编码的
+encoded	5		a. 编码的
 encoder	8	in'kәudә	n. 译码器	[计] 编码器
-encodes	10	enˈkəʊdz	v. （将文字材料）译成密码( encode的第三人称单数 ); 编码, 编制成计算机语言
-encoding	8	in'kәudiŋ	[计] 编码
+encodes	5	enˈkəʊdz	v. （将文字材料）译成密码( encode的第三人称单数 ); 编码, 编制成计算机语言
+encoding	5	in'kәudiŋ	[计] 编码
 encoffin	10	in'kɒfin	vt. 装殓
 encoignure	10	,ɔŋkwa:'nju:r	n. 置于墙角的装饰性家具,墙角柜
 encomiast	8	en'kәumiæst	n. 宣读或写作颂辞之人, 赞美者, 阿谀者
@@ -2832,58 +2832,58 @@ encomiastic	10	en.kәumi'æstik	a. 赞颂的, 阿谀的
 encomiastical	10	en,kəumi'æstik;-kəl	a. 赞美者的, 赞颂者的, 颂扬者的；颂词作者的；颂词(似)的, 颂扬的, 赞美的, 歌功颂德的
 encomienda	10	en,kəumi'endə	大授地制
 encomium	8	en'kәumjәm	n. 赞辞, 称赞, 赞美
-encomiums	10	enˈkəʊmi:əmz	n. 赞美词, 颂词, 极度颂誉之词( encomium的名词复数 )
+encomiums	8	enˈkəʊmi:əmz	n. 赞美词, 颂词, 极度颂誉之词( encomium的名词复数 )
 encompass	4	in'kʌmpәs	vt. 围绕, 完成, 包括, 包含, 环绕, 包围
-encompassed	10	enˈkʌmpəst	v. 围绕( encompass的过去式和过去分词 ); 包围; 包含; 包括
-encompasses	10	enˈkʌmpəsiz	v. 围绕( encompass的第三人称单数 ); 包围; 包含; 包括
-encompassing	10	enˈkʌmpəsɪŋ	v. 围绕( encompass的现在分词 ); 包围; 包含; 包括
+encompassed	4	enˈkʌmpəst	v. 围绕( encompass的过去式和过去分词 ); 包围; 包含; 包括
+encompasses	4	enˈkʌmpəsiz	v. 围绕( encompass的第三人称单数 ); 包围; 包含; 包括
+encompassing	4	enˈkʌmpəsɪŋ	v. 围绕( encompass的现在分词 ); 包围; 包含; 包括
 encompassment	10	en'kʌmpəsmənt	包含
 encoop	10	en'ku:p	v. 关入笼或栏内
 encore	7	ɒŋ'kɒ:	n. 再演唱的要求, 要次登场	interj. 再演唱一次	vt. 要求再演(或唱)
-encored	10	ˈɔnˌkɔ:d	v. 再来一个！（听众要求重演一次的呼叫）( encore的过去式和过去分词 ); 再演（唱等）（的呼喊）
-encores	10	ˈɔnˌkɔ:z	n. 再演（唱等）（的呼喊）( encore的名词复数 )	v. 再来一个！（听众要求重演一次的呼叫）( encore的第三人称单数 ); 再演（唱等）（的呼喊）
-encoring	10	ˈɔnˌkɔ:ɪŋ	v. 再来一个！（听众要求重演一次的呼叫）( encore的现在分词 ); 再演（唱等）（的呼喊）
+encored	7	ˈɔnˌkɔ:d	v. 再来一个！（听众要求重演一次的呼叫）( encore的过去式和过去分词 ); 再演（唱等）（的呼喊）
+encores	7	ˈɔnˌkɔ:z	n. 再演（唱等）（的呼喊）( encore的名词复数 )	v. 再来一个！（听众要求重演一次的呼叫）( encore的第三人称单数 ); 再演（唱等）（的呼喊）
+encoring	7	ˈɔnˌkɔ:ɪŋ	v. 再来一个！（听众要求重演一次的呼叫）( encore的现在分词 ); 再演（唱等）（的呼喊）
 encoun-ter	10	ɪn'kaʊntə; en-	vt. 遭遇, 邂逅；遇到	n. 遭遇, 偶然碰见	vi. 遭遇；偶然相遇
 encounter	3	in'kauntә	n. 相会, 相遇, 遭遇	vt. 遇见, 邂逅, 会战	vi. 偶然相遇
 encounter group	3	inˈkauntə ɡru:p	交友小组, 会心团体
-encountering	10	inˈkauntərɪŋ	v. 遇到( encounter的现在分词 ); 遭遇; 偶然碰到; 与（人、部队）冲突
-encounters	10	inˈkauntəz	n. 遭遇战( encounter的名词复数 ); [天文学]（向着某一天体的）接近; 突然遇到	v. 遇到( encounter的第三人称单数 ); 遭遇; 偶然碰到; 与（人、部队）冲突
+encountering	3	inˈkauntərɪŋ	v. 遇到( encounter的现在分词 ); 遭遇; 偶然碰到; 与（人、部队）冲突
+encounters	3	inˈkauntəz	n. 遭遇战( encounter的名词复数 ); [天文学]（向着某一天体的）接近; 突然遇到	v. 遇到( encounter的第三人称单数 ); 遭遇; 偶然碰到; 与（人、部队）冲突
 encourage	1	in'kʌridʒ	vt. 鼓励, 支持, 激励	[法] 怂恿, 煽动, 助长
 encouragement	4	in'kʌridʒmәnt	n. 鼓励, 激励, 奖励	[法] 怂恿, 煽动, 助长
 encourager	9		n. encourage的变形
-encourages	10	inˈkʌridʒz	v. 鼓励( encourage的第三人称单数 ); 支持; 促进; 鼓动
-encouraging	3	in'kʌridʒiŋ	a. 鼓励的, 促进的
+encourages	1	inˈkʌridʒz	v. 鼓励( encourage的第三人称单数 ); 支持; 促进; 鼓动
+encouraging	1	in'kʌridʒiŋ	a. 鼓励的, 促进的
 encouragingly	7	ɪn'kʌrɪdʒɪŋlɪ	adv. 鼓励地, 勉励人地
 encradle	10	in'kreidəl	vt. 把…放在摇篮里：
 encrimson	10	in'krimzәn	vt. 使成鲜红色
 encrinite	10	'enkrinait	n. 石莲
 encroach	6	in'krәutʃ	vi. 侵犯, 侵蚀, 蚕食	[法] 侵犯, 侵入, 侵占
-encroached	10	enˈkrəʊtʃt	v. 侵犯( encroach的过去式和过去分词 ); 侵占; 侵害; 妨碍（正常生活或活动等）
-encroaches	10	enˈkrəʊtʃiz	v. 侵犯( encroach的第三人称单数 ); 侵占; 侵害; 妨碍（正常生活或活动等）
-encroaching	8	ɪn'krəʊtʃɪŋ	a. 渐渐渗入的	v. 侵犯( encroach的现在分词 ); 侵占; 侵害; 妨碍（正常生活或活动等）
+encroached	6	enˈkrəʊtʃt	v. 侵犯( encroach的过去式和过去分词 ); 侵占; 侵害; 妨碍（正常生活或活动等）
+encroaches	6	enˈkrəʊtʃiz	v. 侵犯( encroach的第三人称单数 ); 侵占; 侵害; 妨碍（正常生活或活动等）
+encroaching	6	ɪn'krəʊtʃɪŋ	a. 渐渐渗入的	v. 侵犯( encroach的现在分词 ); 侵占; 侵害; 妨碍（正常生活或活动等）
 encroachment	6	in'krәutʃmәnt	n. 侵蚀, 侵犯	[法] 侵犯, 侵占, 侵入
-encroachments	10	eŋ'krəʊtʃm(ə)nt	n. 侵入, 侵犯；侵蚀
+encroachments	6	eŋ'krəʊtʃm(ə)nt	n. 侵入, 侵犯；侵蚀
 encrust	7	in'krʌst	vt. 包上外壳, 镶嵌外层	vi. 结壳
 encrustation	9	in,krʌs'teiʃәn	n. 结壳, 用覆盖物, 镶嵌, 硬壳
-encrustations	10	inˌkrʌsˈteiʃənz	n. 结壳( encrustation的复数形式 ); 用覆盖物; 镶嵌; 硬壳
-encrusting	10	inˈkrʌstɪŋ	v. 用一层硬壳覆盖, 包裹( encrust的现在分词 ); （用贵重物品在）表面装饰; 结壳, 形成硬壳
+encrustations	9	inˌkrʌsˈteiʃənz	n. 结壳( encrustation的复数形式 ); 用覆盖物; 镶嵌; 硬壳
+encrusting	7	inˈkrʌstɪŋ	v. 用一层硬壳覆盖, 包裹( encrust的现在分词 ); （用贵重物品在）表面装饰; 结壳, 形成硬壳
 encrustment	10	enk'rʌstmənt	结垢, 皮层
 encrusts	10	inˈkrʌsts	v. 用一层硬壳覆盖, 包裹( encrust的第三人称单数 ); （用贵重物品在）表面装饰; 结壳, 形成硬壳
 encrypt	7	in'kript	[计] 加密
-encrypted	8	inˈkriptid	v. 加密, 将…译成密码( encrypt的过去式和过去分词 ); 把…加密（或编码）, 将…译成密码
-encrypting	10	inˈkriptɪŋ	v. 加密, 将…译成密码( encrypt的现在分词 ); 把…加密（或编码）, 将…译成密码
+encrypted	7	inˈkriptid	v. 加密, 将…译成密码( encrypt的过去式和过去分词 ); 把…加密（或编码）, 将…译成密码
+encrypting	7	inˈkriptɪŋ	v. 加密, 将…译成密码( encrypt的现在分词 ); 把…加密（或编码）, 将…译成密码
 encryption	6	-'kripʃən	[计] 加密
-encrypts	10	inˈkripts	v. 加密, 将…译成密码( encrypt的第三人称单数 ); 把…加密（或编码）, 将…译成密码
+encrypts	7	inˈkripts	v. 加密, 将…译成密码( encrypt的第三人称单数 ); 把…加密（或编码）, 将…译成密码
 enculturate	10	in'kʌltʃәreit	v. 使适应某种文化
 enculturation	8	in,kʌltʃә'reiʃən	n. 对某种文化的适应
 enculturative	10	enkʌlt'ʃərətɪv	adj. 使适应某种文化的
 encumber	7	in'kʌmbә	vt. 妨害, 阻塞, 拖累	[经] 使负(债等), 负有义务
-encumbered	9	enˈkʌmbəd	v. <正>妨碍, 阻碍, 拖累( encumber的过去式和过去分词 )
-encumbering	10	enˈkʌmbərɪŋ	v. <正>妨碍, 阻碍, 拖累( encumber的现在分词 )
-encumbers	10	enˈkʌmbəz	v. <正>妨碍, 阻碍, 拖累( encumber的第三人称单数 )
+encumbered	7	enˈkʌmbəd	v. <正>妨碍, 阻碍, 拖累( encumber的过去式和过去分词 )
+encumbering	7	enˈkʌmbərɪŋ	v. <正>妨碍, 阻碍, 拖累( encumber的现在分词 )
+encumbers	7	enˈkʌmbəz	v. <正>妨碍, 阻碍, 拖累( encumber的第三人称单数 )
 encumbrance	8	in'kʌmbrәns	n. 阻碍, 妨害物, 累赘	[法] 累赘, 负担, 财产留置权
 encumbrancer	10	in'kʌmbrənsә(r)	n. [律]（存在于他人）不动产上的负担（如抵押权）
-encumbrances	10	en'kʌmbrənsɪz	n. 负担( encumbrance的复数形式 ); 累赘; 妨碍; 阻碍
+encumbrances	8	en'kʌmbrənsɪz	n. 负担( encumbrance的复数形式 ); 累赘; 妨碍; 阻碍
 encurtain	10	en'kә:tәn	vt.给…装上帘子, 用帘子围住
 ency	10	'ensɪ	abbr. encyclopaedia 百科全书; encyclopedia 百科全书; encyclopaedical 百科全
 encyclic	10	en'siklik	a. 传阅的, 广泛传送的
@@ -2893,7 +2893,7 @@ encyclopaedic	8	en,saiklәu'pi:dik	a. 百科全书的, 包含各种学科的, �
 encyclopaedist	10	en,saiklәu'pi:dist	n. 百科全书编纂者, 百科全书撰稿人
 encyclopeadia	10	ɪnˌsaɪklə'pi:dɪə	n. 百科全书
 encyclopedia	5	in.saiklәu'pi:diә	n. 百科全书
-encyclopedias	10	ensaɪklə'pi:dɪəz	n. 百科全书, （某一学科的）专科全书( encyclopedia的复数形式 )
+encyclopedias	5	ensaɪklə'pi:dɪəz	n. 百科全书, （某一学科的）专科全书( encyclopedia的复数形式 )
 encyclopedic	7	en,saiklәu'pi:dik	a. 如百科辞典的, 百科全书式的
 encyclopedism	10	en,saiklәj'pi:dizəm	n. 广博知识
 encyclopedist	10	en,saiklәu'pi:dist	n. 百科全书编纂者
@@ -2921,7 +2921,7 @@ end table	1		茶几
 end to end	1		首尾相连
 end up	1		竖着, 结束, 死
 end up as	1		以…为结局,以…告终,最终成为…
-end up doing	4		结果是(做)..., 以(做)...而告终, 结果变成..., 最后发展为...
+end up doing	1		结果是(做)..., 以(做)...而告终, 结果变成..., 最后发展为...
 end up with	1		以…作为结局,以…而告终
 end with	1		以…结束
 end zone	2	end zəun	结束区
@@ -2941,26 +2941,26 @@ end-to-end	10	end'tu:end	a. 端到端的; 头尾连接
 endamage	10	in'dæmidʒ	vt. 使损坏	[法] 使损坏, 使受损失, 损害
 endanger	5	in'deindʒә	vt. 危及	[法] 使危险, 危及
 endangered	4	in'deindʒәd	a. 有生命危险的；濒临灭绝的
-endangering	10	enˈdeɪndʒərɪŋ	v. 危及, 使遭受危险( endanger的现在分词 )
+endangering	5	enˈdeɪndʒərɪŋ	v. 危及, 使遭受危险( endanger的现在分词 )
 endangerment	7	ɪn'deɪndʒəmənt	n. 危害; 受到危害
-endangers	10	enˈdeɪndʒəz	v. 危及, 使遭受危险( endanger的第三人称单数 )
+endangers	5	enˈdeɪndʒəz	v. 危及, 使遭受危险( endanger的第三人称单数 )
 endarterectomy	9	en,dɑ:tә'rektɔmi	[医] 动脉内膜切除术
 endear	7	in'diә	vt. 使受喜爱, 使受钟爱
-endeared	10	enˈdɪəd	v. 使某人（自己）受某人喜欢( endear的过去式和过去分词 ); 令…喜欢某人/自己
+endeared	7	enˈdɪəd	v. 使某人（自己）受某人喜欢( endear的过去式和过去分词 ); 令…喜欢某人/自己
 endearing	6	in'diәriŋ	a. 引起爱情的, 令人钟爱的, 可爱的
 endearingly	8	in'diəriŋli	adv. 讨人喜欢地
 endearment	7	in'diәmәnt	n. 亲爱, 钟爱
-endearments	10	enˈdɪəmənts	n. 表示爱慕的话语, 亲热的表示( endearment的复数形式 )
-endears	10	enˈdɪəz	v. 使某人（自己）受某人喜欢( endear的第三人称单数 ); 令…喜欢某人/自己
+endearments	7	enˈdɪəmənts	n. 表示爱慕的话语, 亲热的表示( endearment的复数形式 )
+endears	7	enˈdɪəz	v. 使某人（自己）受某人喜欢( endear的第三人称单数 ); 令…喜欢某人/自己
 endeavor	4	in'devә	n. 努力, 尽力	vi. 努力, 尽力
 endeavor for	4		竭力争取,力争…
 endeavored	10	enˈdevəd	v. 尝试, 试图( endeavor的过去式和过去分词 )
 endeavoring	10	enˈdevərɪŋ	v. 尝试, 试图( endeavor的现在分词 )
-endeavors	10	enˈdevəz	n. <正>努力, 尽力( endeavor的名词复数 )	v. 尝试, 试图( endeavor的第三人称单数 )
+endeavors	4	enˈdevəz	n. <正>努力, 尽力( endeavor的名词复数 )	v. 尝试, 试图( endeavor的第三人称单数 )
 endeavour	4	in'devә	n. 努力, 力图, 尽力	vi. 努力, 力图, 尽力
-endeavoured	10	inˈdevəd	v. 努力, 尽力, 竭力( endeavour的过去式和过去分词 )
-endeavouring	10	inˈdevərɪŋ	v. 努力, 尽力, 竭力( endeavour的现在分词 )
-endeavours	10	inˈdevəz	n. <英>尽力, 竭力( endeavour的名词复数 )	v. 努力, 尽力, 竭力( endeavour的第三人称单数 )
+endeavoured	4	inˈdevəd	v. 努力, 尽力, 竭力( endeavour的过去式和过去分词 )
+endeavouring	4	inˈdevərɪŋ	v. 努力, 尽力, 竭力( endeavour的现在分词 )
+endeavours	4	inˈdevəz	n. <英>尽力, 竭力( endeavour的名词复数 )	v. 努力, 尽力, 竭力( endeavour的第三人称单数 )
 endeiolite	10	en'di:әlait	硅铌钠矿
 endellionite	10	en'deliәnait	(=endellione)车轮矿
 endellite	10	'endәlait	多水埃洛石
@@ -2974,18 +2974,18 @@ endenite	10	'endә,nait	浅闪石
 ender	9		n. 安德（游戏中的人物名）；恩德（男子名）
 endergonic	10	,endә'^ɔnik	a. 吸能的
 endermic	10	en'dә:mik	a. 透过皮肤发生作用的, 涂在皮肤上的, 皮下的	[医] 经皮肤的(吸收)
-enders	10	'endәz	n. 恩德斯（姓氏）
+enders	9	'endәz	n. 恩德斯（姓氏）
 endgame	8	'endɡeim	n. 最后阶段；尾声
 endgate	10	'endgeit	n. 卡车等尾端可放下或关闭的围板
 endhand	10	'endhænd	n. 三人牌局中之发牌者
 endicott	10	'endikət	恩迪科特（姓氏）
-ending	4	'endiŋ	n. 终止, 终了, 收场	[医] 末梢
-endings	10	ˈendiŋz	n. （故事, 电影等的）结局( ending的复数形式 ); 结束; 终结; 最后部份
+ending	1	'endiŋ	n. 终止, 终了, 收场	[医] 末梢
+endings	1	ˈendiŋz	n. （故事, 电影等的）结局( ending的复数形式 ); 结束; 终结; 最后部份
 endiometer	10	,endi'ɔmitә	气体容量分析管
 endistance	10	en'distəns	vt.[戏]使(观众)对剧情产生间离感
 endite	10	in'dait	vt.<古> =indite
 endive	7	'endaiv	n. 菊苣
-endives	10	ˈendivz	n. 菊苣( endive的复数形式 )
+endives	7	ˈendivz	n. 菊苣( endive的复数形式 )	n. 菊苣
 endleaf	10	'endli:f	n. 书籍卷首及卷尾之空页
 endless	3	'endlis	a. 不停的, 无穷尽的, 无尽的	[机] 无端的, 环状的
 endlessly	5	'endlisli	adv. 不断地, 无穷尽地
@@ -3077,17 +3077,17 @@ endoprosthesis	10	endɒp'rɒsθɪsɪs	内镜置管[术]
 endopsychic	10	,endәj'saikik	a. 灵魂中的
 endoradiosonds	10	,endә'reidiәu,sɔndz	体内无线电探测器
 endorphin	7		[化] 内啡肽
-endorphins	10	en'dɔ:fɪnz	n. 脑内啡; 安多芬; 内啡肽。是一种内成性（脑下垂体分泌）的类吗啡生物化学合成物激素。它是由脑下垂体和脊椎动物的丘脑下部所分
+endorphins	7	en'dɔ:fɪnz	n. 脑内啡; 安多芬; 内啡肽。是一种内成性（脑下垂体分泌）的类吗啡生物化学合成物激素。它是由脑下垂体和脊椎动物的丘脑下部所分
 endorsable	10	in'dɔ:sәbl	可背书的, 可担保的, 可承认的, 可批准的
 endorse	3	in'dɒ:s	vt. 支持, 赞同, 背书于, 签署	[经] 赞成, 背书
 endorse a check	3		在支票背面签字
 endorse off	3		在…背书以支取部分票面金额
-endorsed	9	enˈdɔ:st	vt.& vi. endorse的过去式或过去分词形式	v. 赞同( endorse的过去式和过去分词 ); <商>在（尤指支票的）背面签字; 在（文件的）背面写评论; 在广告上说本人
+endorsed	3	enˈdɔ:st	vt.& vi. endorse的过去式或过去分词形式	v. 赞同( endorse的过去式和过去分词 ); <商>在（尤指支票的）背面签字; 在（文件的）背面写评论; 在广告上说本人
 endorsee	10	.endɒ:'si:	n. 承受背书票据者, 被背书人	[经] 被背书人, 受让人
 endorsement	4	in'dɒ:smәnt	n. 支持, 认可, 背书	[经] 背书, 担保, 保证
-endorsements	10	en'dɔ:smənts	n. 背书( endorsement的复数形式 ); （驾驶执照上的）违章记录; （公开的）赞同; （通常为名人在广告中对某一产
+endorsements	4	en'dɔ:smənts	n. 背书( endorsement的复数形式 ); （驾驶执照上的）违章记录; （公开的）赞同; （通常为名人在广告中对某一产
 endorser	8	in'dɒ:sә	n. 背书人, 转让人	[经] 背书人
-endorses	10	enˈdɔ:siz	v. 赞同( endorse的第三人称单数 ); <商>在（尤指支票的）背面签字; 在（文件的）背面写评论; 在广告上说本人使用
+endorses	3	enˈdɔ:siz	v. 赞同( endorse的第三人称单数 ); <商>在（尤指支票的）背面签字; 在（文件的）背面写评论; 在广告上说本人使用
 endosarc	10	'endәjsɑ:k	n. 内质
 endoscope	8	'endәskәup	n. 内窥镜	[医] 内窥镜, 内腔镜
 endoscopic	5	en,dɔs'kɔpik	a. 内窥镜的, 用内窥镜检查的
@@ -3131,12 +3131,12 @@ endotracheal	8	,endәu,trә'kiәl	a. 气管内的	[医] 气管内的
 endotracheitis	10	,endә,træki'aitis	气管内膜炎, 气管粘膜炎
 endovibrator	10	,endәuvai'breitә	波长调节筒
 endow	5	in'dau	vt. 捐赠, 捐助, 赋予	[法] 赠送财产给, 分给寡妇一份遗产, 授与
-endowed	8	ɪn'daʊ	v. 捐钱( endow的过去式和过去分词 ); 捐赠; 资助; 使（某人）天生具有（好资质、能力等）
-endowing	10	inˈdauɪŋ	v. 捐钱( endow的现在分词 ); 捐赠; 资助; 使（某人）天生具有（好资质、能力等）
+endowed	5	ɪn'daʊ	v. 捐钱( endow的过去式和过去分词 ); 捐赠; 资助; 使（某人）天生具有（好资质、能力等）
+endowing	5	inˈdauɪŋ	v. 捐钱( endow的现在分词 ); 捐赠; 资助; 使（某人）天生具有（好资质、能力等）
 endowment	5	in'daumәnt	n. 捐助, 天赋, 才能	[经] 捐赠, 捐款, 养老金
 endowment mortgage	5	enˈdaʊmənt ˈmɔ:ɡidʒ	养老保险抵押
-endowments	10	ɪn'daʊmənt	n. （经常的）资助( endowment的复数形式 ); 捐助的财物等; 天赋; 养老保险
-endows	10	inˈdauz	v. 捐钱( endow的第三人称单数 ); 捐赠; 资助; 使（某人）天生具有（好资质、能力等）
+endowments	5	ɪn'daʊmənt	n. （经常的）资助( endowment的复数形式 ); 捐助的财物等; 天赋; 养老保险
+endows	5	inˈdauz	v. 捐钱( endow的第三人称单数 ); 捐赠; 资助; 使（某人）天生具有（好资质、能力等）
 endpaper	9	'endpeipә	n. 书籍卷首及卷尾之空页
 endplay	10	'endplei	n. (桥牌)残局打法(迫使敌方出牌自投罗网或受陷被挤)
 endpoint	7	'end.pɔint	n. 端点；末端, 终结点
@@ -3145,7 +3145,7 @@ endshield	10	'end,ʃi:ld	端护板, 端护罩, 盖头
 endstone	10	'endstәun	托钻
 endtext	10	ˊendtekst	结束文本
 endue	8	in'dju:	vt. 授予, 赋予, 穿上
-endued	10	enˈdu:d	v. 授予, 赋予（特性、才能等）( endue的过去式和过去分词 )
+endued	8	enˈdu:d	v. 授予, 赋予（特性、才能等）( endue的过去式和过去分词 )
 endues	10	enˈdu:z	v. 授予, 赋予（特性、才能等）( endue的第三人称单数 )
 enduing	10	enˈdu:ɪŋ	v. 授予, 赋予（特性、才能等）( endue的现在分词 )
 endurable	9	in'djuәrәbl	a. 可忍受的, 能忍耐的
@@ -3153,9 +3153,9 @@ enduracidin	10	en,djurә'sidin	持久杀菌素
 endurance	5	in'djuәrәns	n. 忍耐, 忍耐力, 耐性	[机] 持九性
 endurant	10	in'djjәrənt	a. 能忍耐的,能耐劳的
 endure	3	in'djuә	vt. 忍受, 忍耐, 容忍, 耐	vi. (正式)持久, 持续	[计] 仍能工作, 继续工作
-endured	10	inˈdjuəd	a. 吃苦耐劳的	v. （长时间地）忍受, 忍耐, 容忍( endure的过去式和过去分词 ); 持续, 持久, 坚持下去
-endures	10	inˈdjuəz	v. （长时间地）忍受, 忍耐, 容忍( endure的第三人称单数 ); 持续, 持久, 坚持下去
-enduring	4	in'djuәriŋ	a. 持久的, 忍耐的
+endured	3	inˈdjuəd	a. 吃苦耐劳的	v. （长时间地）忍受, 忍耐, 容忍( endure的过去式和过去分词 ); 持续, 持久, 坚持下去
+endures	3	inˈdjuəz	v. （长时间地）忍受, 忍耐, 容忍( endure的第三人称单数 ); 持续, 持久, 坚持下去
+enduring	3	in'djuәriŋ	a. 持久的, 忍耐的
 enduringly	9	ɪn'djʊərɪŋlɪ	adv. 耐久地, 永久地
 enduro	9	in'djjәrәj	n. (汽车、摩托车等的)长距离(耐力)竞赛, 耐力跑
 endvertex	10	end'vә:teks	端顶点
@@ -3170,24 +3170,24 @@ enecia	10	'enәsiә	稽留热
 enelectrolysis	10	,enilek'trɔlisis	电解拔毛法
 enelone	10	'i:nәlәun	(=pregnenolone)孕烯醇酮
 enema	7	'enimә	n. 灌肠剂	[医] 灌肠法, 灌肠剂
-enemas	10	ˈeniməˈenəməz	n. 灌肠剂( enema的复数形式 )
-enemies	10	'enəmɪz	n. 仇敌( enemy的名词复数 ); 敌军; 危害物; 大敌
+enemas	7	ˈeniməˈenəməz	n. 灌肠剂( enema的复数形式 )	n. 灌肠剂	[医] 灌肠法, 灌肠剂
+enemies	2	'enəmɪz	n. 仇敌( enemy的名词复数 ); 敌军; 危害物; 大敌
 enemy	2	'enimi	n. 敌人, 仇敌, 敌军	a. 敌人的
 enepidermic	10	en,epi'dә:mik	a. 对皮肤用药的
 energetic	4	.enә'dʒetik	a. 精力充沛的, 积极的
 energetically	7	.enә'dʒetikәli	adv. 精力充沛地, 积极地
-energetics	9	.enә'dʒetiks	n. 能量学	[医] 能量学
+energetics	4	.enә'dʒetiks	n. 能量学	[医] 能量学
 energic	10	e'n\\\\:dʒik	a. 精力充沛的
 energid	10	'enәdʒid	n. 活质体
-energies	8	ˈenədʒiz	n. 活力( energy的名词复数 ); [物理学]（原子、电、辐射的）能; [常用复数]精力; （有效地发挥的）力量
+energies	1	ˈenədʒiz	n. 活力( energy的名词复数 ); [物理学]（原子、电、辐射的）能; [常用复数]精力; （有效地发挥的）力量
 energise	7	'enәdʒaiz	vt. 供给…能量；使精力充沛（等于energize）
-energising	10	'enədʒaɪz	vt. 供给…能量；使精力充沛（等于energize）
+energising	7	'enədʒaɪz	vt. 供给…能量；使精力充沛（等于energize）
 energism	10	'enәdʒizm	n. 完全论
 energize	5	'enәdʒaiz	vt. 使活跃, 激励, 供给...能量	[电] 激励
-energized	7	'enədʒaɪzd	v. 给予…精力, 能量( energize的过去式和过去分词 ); 使通电
+energized	5	'enədʒaɪzd	v. 给予…精力, 能量( energize的过去式和过去分词 ); 使通电
 energizer	8	'enәdʒaizә	抗抑制剂, 情绪兴奋剂
-energizes	10	ˈenəˌdʒaɪziz	v. 给予…精力, 能量( energize的第三人称单数 ); 使通电
-energizing	8	'enədʒaɪzɪŋ	v. 给予…精力, 能量( energize的现在分词 ); 使通电
+energizes	5	ˈenəˌdʒaɪziz	v. 给予…精力, 能量( energize的第三人称单数 ); 使通电
+energizing	5	'enədʒaɪzɪŋ	v. 给予…精力, 能量( energize的现在分词 ); 使通电
 energon	10	'enә^ɔn	能手
 energumen	10	,enә:'^ju:mәn	n. 被恶魔附者,狂热者
 energy	1	'enәdʒi	n. 精力, 精神, 活力, 能量	[化] 能; 能量
@@ -3203,9 +3203,9 @@ energy-saving	10	'enədʒi:s'eɪvɪŋ	节能
 energyintensive	10	'enәdʒiin,tensiv	a. 能源密集型的, 需要消耗大量能源的
 energyline	10	ˊenәdʒilain	能源情报数据库
 enervate	8	'enәveit	vt. 使衰弱	a. 衰弱的, 无力的
-enervated	9	'enә:veitid	a. 衰弱的, 无力的
-enervates	10	ˈenəˌveɪts	v. 使衰弱, 使失去活力( enervate的第三人称单数 )
-enervating	9	ˈenəˌveɪtɪŋ	v. 使衰弱, 使失去活力( enervate的现在分词 )
+enervated	8	'enә:veitid	a. 衰弱的, 无力的
+enervates	8	ˈenəˌveɪts	v. 使衰弱, 使失去活力( enervate的第三人称单数 )
+enervating	8	ˈenəˌveɪtɪŋ	v. 使衰弱, 使失去活力( enervate的现在分词 )
 enervation	10	.enә'veiʃәn	n. 削弱, 衰弱, 虚弱	[医] 神经切除, 神经无力
 enervious	10	'enәviәs	无脉的
 enervis	10	'enәvis	无脉的
@@ -3216,8 +3216,8 @@ enfant	9	ɔŋ'fɔŋ	n. <法>儿童,小孩
 enfeeble	8	in'fi:bl	vt. 使衰弱
 enfeebled	8	inˈfi:bld	v. 使衰弱, 使无力( enfeeble的过去式和过去分词 ); 悴薄
 enfeeblement	10	enfi:bl'mənt	n. 弄弱
-enfeebles	10	inˈfi:blz	v. 使衰弱, 使无力( enfeeble的第三人称单数 )
-enfeebling	10	inˈfi:blɪŋ	v. 使衰弱, 使无力( enfeeble的现在分词 )
+enfeebles	8	inˈfi:blz	v. 使衰弱, 使无力( enfeeble的第三人称单数 )
+enfeebling	8	inˈfi:blɪŋ	v. 使衰弱, 使无力( enfeeble的现在分词 )
 enfeoff	10	in'fef	vt. 授予封地, 授予领地, 授予采邑, 转让	[法] 赐以封地, 授与地产, 让渡
 enfeoffed	10	inˈfeft	v. 授予封地( enfeoff的过去式和过去分词 ); 授予领地; 转让; 让渡
 enfeoffing	10	inˈfefɪŋ	v. 授予封地( enfeoff的现在分词 ); 授予领地; 转让; 让渡
@@ -3237,10 +3237,10 @@ enflower	10	en'flajә(r)	vt.饰以花, 以花装饰
 enflowered	10	en'flaʊə	vt. 饰以花；以花装饰
 enflowering	10	en'flaʊə	vt. 饰以花；以花装饰
 enfold	7	in'fәuld	vt. 包进, 拥抱
-enfolded	10	enˈfəʊldid	v. 围住…, 抱紧…( enfold的过去式和过去分词 )
-enfolding	10	enˈfəʊldɪŋ	v. 围住…, 抱紧…( enfold的现在分词 )
+enfolded	7	enˈfəʊldid	v. 围住…, 抱紧…( enfold的过去式和过去分词 )
+enfolding	7	enˈfəʊldɪŋ	v. 围住…, 抱紧…( enfold的现在分词 )
 enfoldment	10	en'fəʊldmənt	折叠
-enfolds	10	enˈfəʊldz	v. 围住…, 抱紧…( enfold的第三人称单数 )
+enfolds	7	enˈfəʊldz	v. 围住…, 抱紧…( enfold的第三人称单数 )
 enforce	3	in'fɒ:s	vt. 强迫, 执行, 坚持	[经] 予以强制执行
 enforce a law	3		实施法律
 enforce dictatorship over	5		对…实行专政
@@ -3248,20 +3248,20 @@ enforce prohibition of	4		实施…禁令,禁止…
 enforce upon	3		v. 强迫
 enforceability	9		[法] 强制性
 enforceable	6	in'fɔ: sәbl	a. 可实施的, 可强行的
-enforced	6	in'fɔ:sid	a. 强制执行的；实施的
+enforced	3	in'fɔ:sid	a. 强制执行的；实施的
 enforcement	3	in'fɒ:smәnt	n. 执行, 强制	[法] 实施, 加强, 厉行
 enforcer	7		n. 实施者, 强制者	[计] 监视程序
-enforcers	10	in'fɔ:sə	n. 实施者；强制执行者
-enforces	10	inˈfɔ:siz	v. 实施( enforce的第三人称单数 ); 执行; 强迫; 强制执行
+enforcers	7	in'fɔ:sə	n. 实施者；强制执行者
+enforces	3	inˈfɔ:siz	v. 实施( enforce的第三人称单数 ); 执行; 强迫; 强制执行
 enforcible	10	ɪn'fɔːsəbl	a. 可强行的
-enforcing	10	inˈfɔ:sɪŋ	v. 实施( enforce的现在分词 ); 执行; 强迫; 强制执行
+enforcing	3	inˈfɔ:sɪŋ	v. 实施( enforce的现在分词 ); 执行; 强迫; 强制执行
 enforest	10	i'fɔ:rist	vt. 把(牧场或耕地)变为狩猎场(或森林)
 enframe	10	in'freim	vt. 配上框子, 装在框内
 enfranchise	8	in'fræntʃaiz	vt. 给予自治权, 给予选举权, 解放	[法] 给与公民权, 给予自由土地保有权, 释放
-enfranchised	9	enˈfrænˌtʃaɪzd	v. 给予选举权( enfranchise的过去式和过去分词 ); （从奴隶制中）解放
+enfranchised	8	enˈfrænˌtʃaɪzd	v. 给予选举权( enfranchise的过去式和过去分词 ); （从奴隶制中）解放
 enfranchisement	8	-tʃizmәnt	n. 释放, 解放
-enfranchises	10	enˈfrænˌtʃaɪziz	v. 给予选举权( enfranchise的第三人称单数 ); （从奴隶制中）解放
-enfranchising	10	enˈfrænˌtʃaɪzɪŋ	v. 给予选举权( enfranchise的现在分词 ); （从奴隶制中）解放
+enfranchises	8	enˈfrænˌtʃaɪziz	v. 给予选举权( enfranchise的第三人称单数 ); （从奴隶制中）解放
+enfranchising	8	enˈfrænˌtʃaɪzɪŋ	v. 给予选举权( enfranchise的现在分词 ); （从奴隶制中）解放
 eng	8		[医] 眼震电流描记法
 engadinite	10	in'^eidinait	少英细晶岩
 engage	2	in'geidʒ	vi. 答应, 从事, 交战	vt. 使忙碌, 雇佣, 预定, 使从事于, 使参加
@@ -3274,13 +3274,13 @@ engage oneself to	5		约束, 订婚
 engage the accommodation	3		预订房间
 engage to	2		答应,允诺
 engage with	2		交战
-engaged	5	in'geidʒd	a. 忙碌的, 使用中的
+engaged	2	in'geidʒd	a. 忙碌的, 使用中的
 engagedness	10	in'ɡeidʒidnis	n. engaged的变形
 engagement	3	in'geidʒdmәnt	n. 诺言, 约会, 婚约, 交战	[医] 衔接
 engagement ring	3	inˈɡeidʒmənt riŋ	n. 订婚戒指
-engagements	10	en'ɡeɪdʒmənts	n. 订婚( engagement的复数形式 ); 婚约; 约会; 约定
-engages	10	ɪnˈɡeɪdʒz	v. 从事( engage的第三人称单数 ); 使从事（某种事业等） (in); 吸引或引起（注意、兴趣等）; 与（某人）交战
-engaging	5	in'geidʒiŋ	a. 动人的, 迷人的, 有魅力的
+engagements	3	en'ɡeɪdʒmənts	n. 订婚( engagement的复数形式 ); 婚约; 约会; 约定
+engages	2	ɪnˈɡeɪdʒz	v. 从事( engage的第三人称单数 ); 使从事（某种事业等） (in); 吸引或引起（注意、兴趣等）; 与（某人）交战
+engaging	2	in'geidʒiŋ	a. 动人的, 迷人的, 有魅力的
 engagingly	8	ɪn'ɡeɪdʒɪŋlɪ	adv. 有吸引力地; 动人地, 吸引人地
 engarb	10	en'^ɑ:b	vt.给...穿衣, 给...着衣
 engarcon	10	ɔŋ^ɑ:r'sjŋ	<法>(男子)独身(的),像单身汉那样(的),像男孩子那样(的)
@@ -3288,11 +3288,11 @@ engarland	10	in'gɑ:lәnd	vt. 给...戴上花环, 以花环装饰
 engastrius	10	en'^æstriәs	腹内附胎
 engel	5		n. 恩格尔（恩格尔 德国的统计学家）；英杰尔（日本品牌）
 engelhardite	10	,en^әl'hɑ:dait	锆石
-engels	10	'en^әls	n. 恩格斯（德国社会主义哲学家）
+engels	5	'en^әls	n. 恩格斯（德国社会主义哲学家）
 engender	5	in'dʒendә	vt. 产生, 引起	vi. 发生, 形成
-engendered	10	enˈdʒendəd	v. 产生（某形势或状况）, 造成, 引起( engender的过去式和过去分词 )
-engendering	10	enˈdʒendərɪŋ	v. 产生（某形势或状况）, 造成, 引起( engender的现在分词 )
-engenders	10	enˈdʒendəz	v. 产生（某形势或状况）, 造成, 引起( engender的第三人称单数 )
+engendered	5	enˈdʒendəd	v. 产生（某形势或状况）, 造成, 引起( engender的过去式和过去分词 )
+engendering	5	enˈdʒendərɪŋ	v. 产生（某形势或状况）, 造成, 引起( engender的现在分词 )
+engenders	5	enˈdʒendəz	v. 产生（某形势或状况）, 造成, 引起( engender的第三人称单数 )
 engild	10	in'^ild	vt.使有光彩
 engine	2	'endʒin	n. 引擎, 发动机, 机车	vt. 安装发动机于
 engine failure	2	ˈendʒin ˈfeiljə	发动机故障
@@ -3300,14 +3300,14 @@ engine of torture	4		刑具
 engine of warfare	4		武器,兵器
 engine-driven	10	'endʒɪndr'ɪvn	发动机驱动的
 engine-driver	10	'endʒɪndr'aɪvər	n. 火车司机
-engined	9		a. 装有若干数量或某种类型发动机的
+engined	2		a. 装有若干数量或某种类型发动机的
 engineer	2	.endʒi'niә	n. 工程师, 工兵	vt. 设计, 监造, 精明地处理, 策划
 engineer's chain	3		工程师用链
-engineered	6		a. 设计的, 工程
+engineered	2		a. 设计的, 工程
 engineering	2	.endʒi'niәriŋ	n. 工程学, 工程, 操纵	[化] 机器; 机器学
 engineering school	2		工程学院，工业学校
 engineering science	2	ˌendʒiˈniəriŋ ˈsaiəns	工程学
-engineers	8		n. 工程师；机械师（engineer的复数）
+engineers	2		n. 工程师；机械师（engineer的复数）	n. 工程师, 工兵	vt. 设计, 监造, 精明地处理, 策划
 engineman	10	'endʒinmæn	n. 火车司机或其助手, 操纵引擎者,(工厂等中的)机械师
 enginemen	10	'endʒinmæn	n. 机匠；火车司机；操纵引擎者
 engineroom	10	'endʒinrum	[船]机舱
@@ -3344,15 +3344,15 @@ englishing	10	'iŋɡliʃ	a. 英文的；英国的；英国人的	n. 英语；英
 englishman	4	'iŋgliʃmәn	n. 英国人
 englishness	9	'iŋgliʃnis	n. 英国风格, 英国人特性
 englishwoman	8	'iŋgliʃwumәn	n. 英国女人, 英格兰妇女
-englishwomen	10	'ɪŋɡlɪʃwɪmɪn	n. 英国女人, 英格兰妇女( Englishwoman的名词复数 )
+englishwomen	8	'ɪŋɡlɪʃwɪmɪn	n. 英国女人, 英格兰妇女( Englishwoman的名词复数 )
 englobe	10	en'^lәub	v. 包入球中, 变成球状
 englut	10	in'^lʌt	v. 吞下
 engobe	10	en'^әub	n. (涂在陶器上的)釉底料
 engorge	8	in'gɒ:dʒ	vi. 大吃, 充血, 贪吃	vt. 大吃, 狼吞虎咽, 使充血
-engorged	9	en'gɔ:dʒd	a. 塞得满满的, 过饱的	v. 大吃( engorge的过去式和过去分词 ); 狼吞虎咽; 贪吃
+engorged	8	en'gɔ:dʒd	a. 塞得满满的, 过饱的	v. 大吃( engorge的过去式和过去分词 ); 狼吞虎咽; 贪吃
 engorgement	9	in'^ɔ:dʒmәnt	n. 饱食, 肿胀, 充盈, 充血	[医] 充血, 肿胀
-engorges	10	inˈɡɔ:dʒz	v. 大吃( engorge的第三人称单数 ); 狼吞虎咽; 贪吃
-engorging	10	inˈɡɔ:dʒɪŋ	v. 大吃( engorge的现在分词 ); 狼吞虎咽; 贪吃
+engorges	8	inˈɡɔ:dʒz	v. 大吃( engorge的第三人称单数 ); 狼吞虎咽; 贪吃
+engorging	8	inˈɡɔ:dʒɪŋ	v. 大吃( engorge的现在分词 ); 狼吞虎咽; 贪吃
 engr	10	'enɡər	abbr. engineering 工程（学）; engineer 工程师; engraved 雕刻的; engrave 雕刻
 engraft	10	in'grɑ:ft	vt. 使牢记, 灌输, 嫁接	[医] 移入, 移入物
 engraftation	10	,inɡrɑ:f-'teiʃən; -ɡræf-	n. engraft的变形
@@ -3362,38 +3362,38 @@ engrafts	10	inˈɡrɑ:fts	v. 灌输, 使牢记, 嫁接( engraft的第三人称�
 engrail	10	in'greil	vt. 使成锯齿状
 engrailed	10	eŋ'reɪld	a. 边上有一圈突起小点的； （纹章等）边缘锯齿形的	v. 使成锯齿状( engrail的过去式和过去分词 )
 engrain	9	in'grein	vt. 使(染料等)透入, 使根深蒂固
-engrained	10	in'^reind	a. 根深蒂固的
+engrained	9	in'^reind	a. 根深蒂固的
 engrainedly	10	in'ɡreinidli	adv. engrained的变形
 engraining	10	inˈɡreinɪŋ	v. 染成木纹色( engrain的现在分词 ); 使根深蒂固; <喻>使遍体渗透; 根深蒂固的
 engram	9	'engræm	n. 记忆的痕迹	[医] 兴奋痕迹, 印迹
 engramme	10	ˈenɡræm	n. 兴奋痕迹； 记忆痕迹
 engrammic	10	en'^ræmik	a. 印象的
 engrave	6	in'greiv	vt. 刻上, 雕刻, 铭记
-engraved	7	inˈɡreivd	v. 在（硬物）上雕刻（字, 画等）( engrave的过去式和过去分词 ); 将某事物深深印在（记忆或头脑中）
+engraved	6	inˈɡreivd	v. 在（硬物）上雕刻（字, 画等）( engrave的过去式和过去分词 ); 将某事物深深印在（记忆或头脑中）
 engraver	8	in'greivә	n. 雕刻师, 雕工
-engravers	10	inˈɡreivəz	n. 雕刻师, 雕工( engraver的复数形式 )
-engraves	10	inˈɡreivz	v. 在（硬物）上雕刻（字, 画等）( engrave的第三人称单数 ); 将某事物深深印在（记忆或头脑中）
+engravers	8	inˈɡreivəz	n. 雕刻师, 雕工( engraver的复数形式 )
+engraves	6	inˈɡreivz	v. 在（硬物）上雕刻（字, 画等）( engrave的第三人称单数 ); 将某事物深深印在（记忆或头脑中）
 engraving	6	in'greiviŋ	n. 雕刻, 镌版术, 雕版
-engravings	10	enˈgreɪvɪŋz	n. 版画( engraving的复数形式 ); 雕刻（作品）; 雕刻艺术; 镌版术
+engravings	6	enˈgreɪvɪŋz	n. 版画( engraving的复数形式 ); 雕刻（作品）; 雕刻艺术; 镌版术
 engross	6	in'grәus	vt. 用大字体书写, 独占(市场), 使全神贯注	[法] 正式誊写, 以大字写, 囤积
-engrossed	8	in'^rәjst	a. 占用全部时间的, 全神贯注的
+engrossed	6	in'^rәjst	a. 占用全部时间的, 全神贯注的
 engrosser	10	eŋ'rəʊsə	包买主
-engrosses	10	enˈgrəʊsiz	v. 使全神贯注( engross的第三人称单数 )
-engrossing	8	in'^rәusiŋ	a. 引人入胜的, 非常引人注意的, 趣味无穷的, 很有趣味的	[法] 誊清文件的, 囤积居奇的, 垄断的
+engrosses	6	enˈgrəʊsiz	v. 使全神贯注( engross的第三人称单数 )
+engrossing	6	in'^rәusiŋ	a. 引人入胜的, 非常引人注意的, 趣味无穷的, 很有趣味的	[法] 誊清文件的, 囤积居奇的, 垄断的
 engrossment	8	in'^rәjsmәnt	n. 正式缮写的文件,专注
 engulf	5	in'gʌlf	vt. 卷入, 吸进, 吞没, 使全神贯注
-engulfed	9	enˈgʌlft	v. 吞没, 包住( engulf的过去式和过去分词 )
-engulfing	9	enˈgʌlfɪŋ	a. 吞噬的	v. 吞没, 包住( engulf的现在分词 )
-engulfs	10	enˈgʌlfs	v. 吞没, 包住( engulf的第三人称单数 )
+engulfed	5	enˈgʌlft	v. 吞没, 包住( engulf的过去式和过去分词 )
+engulfing	5	enˈgʌlfɪŋ	a. 吞噬的	v. 吞没, 包住( engulf的现在分词 )
+engulfs	5	enˈgʌlfs	v. 吞没, 包住( engulf的第三人称单数 )
 enhalo	10	in'heilәj	vt.使有光环, 使生光彩
 enhance	3	in'hæns	vt. 提高, 加强, 增加
-enhanced	4	in'hɑ:nst. -'hænst	a. 增大的；加强的
-enhanced recovery	4		强化开采; 再度开采
+enhanced	3	in'hɑ:nst. -'hænst	a. 增大的；加强的
+enhanced recovery	3		强化开采; 再度开采
 enhancement	5	in'hɑ:nsmәnt	n. 提高, 美化, 增进, 增强, 增加	[计] 增强, 加强, 提高, 充实
-enhancements	10	ɪn'hɑ:nsmənts	n. 增强( enhancement的复数形式 ); 增加; 提高; 用以增强、提高或美化之物
+enhancements	5	ɪn'hɑ:nsmənts	n. 增强( enhancement的复数形式 ); 增加; 提高; 用以增强、提高或美化之物
 enhancer	7	in'hɑ:nsә	[化] 增强子
-enhances	10	inˈhɑ:nsiz	v. 提高( enhance的第三人称单数 ); 增进; 用计算机增强（照片等）; 提高…的价值（或价格）; 使变青白
-enhancing	9	inˈhɑ:nsɪŋ	v. 提高( enhance的现在分词 ); 增进; 用计算机增强（照片等）; 提高…的价值（或价格）; 探溯语源
+enhances	3	inˈhɑ:nsiz	v. 提高( enhance的第三人称单数 ); 增进; 用计算机增强（照片等）; 提高…的价值（或价格）; 使变青白
+enhancing	3	inˈhɑ:nsɪŋ	v. 提高( enhance的现在分词 ); 增进; 用计算机增强（照片等）; 提高…的价值（或价格）; 探溯语源
 enhancive	10	en'hɑ:nsɪv	a. 增加的, 加强的
 enharmonic	10	.enhɑ:'mɒnik	a. 小于半音的, 异名同音的
 enhearten	10	en'hɑ:tәn	v. 鼓舞, 使振奋
@@ -3403,7 +3403,7 @@ enhydrous	10	en'haidrәs	a. 水的
 eniac	10	'i: niæk	abbr. 电子数字积分计算机, ENIAC计算机（Electronic Numerical Integrator And Ca
 enid	7	'i:nid	n. 伊妮德（女子名）；伊尼德（美国一城市）
 enigma	6	i'nigmә	n. 谜, 费解的事物
-enigmas	10	ɪˈnɪgməz	n. 难于理解的问题、人、物、情况等, 奥秘( enigma的名词复数 )
+enigmas	6	ɪˈnɪgməz	n. 难于理解的问题、人、物、情况等, 奥秘( enigma的名词复数 )
 enigmatic	6	.enig'mætik	a. 费解的, 谜一般的, 高深莫测的
 enigmatical	10	.enig'mætikәl	a. 难解的, 谜一般的, 不可思议的
 enigmatically	8	ˌenɪɡ'mætɪklɪ	adv. 莫名其妙地, 难以理解地
@@ -3420,20 +3420,20 @@ enjailing	10	en'dʒeɪl	vt. 囚禁；把…关进监狱
 enjambement	10	in'dʒæmmәnt	n. (诗句之)跨行连续
 enjambment	9	in'dʒæmmәnt	n. (=enjamkement)(诗句之)跨行连续
 enjoin	7	in'dʒɒin	vt. 吩咐, 命令, 嘱咐, 禁止	[法] 责成, 命令, 嘱咐
-enjoined	10	enˈdʒɔɪnd	v. 命令( enjoin的过去式和过去分词 )
-enjoining	10	enˈdʒɔɪnɪŋ	v. 命令( enjoin的现在分词 )
-enjoins	10	enˈdʒɔɪnz	v. 命令( enjoin的第三人称单数 )
+enjoined	7	enˈdʒɔɪnd	v. 命令( enjoin的过去式和过去分词 )	vt. 吩咐, 命令, 嘱咐, 禁止	[法] 责成, 命令, 嘱咐
+enjoining	7	enˈdʒɔɪnɪŋ	v. 命令( enjoin的现在分词 )	vt. 吩咐, 命令, 嘱咐, 禁止	[法] 责成, 命令, 嘱咐
+enjoins	7	enˈdʒɔɪnz	v. 命令( enjoin的第三人称单数 )	vt. 吩咐, 命令, 嘱咐, 禁止	[法] 责成, 命令, 嘱咐
 enjoy	1	in'dʒɒi	vt. 享受, 喜欢, 欣赏	[法] 享受, 享有, 获得某种利益
 enjoy good health	1		身体健康
 enjoy oneself	5		过得快乐
 enjoy priority in	2		在...方面享有优先权
 enjoyable	4	in'dʒɒiәbl	a. 可从中得到乐趣的, 令人愉快的
 enjoyably	9	in'dʒɒiәbli	adv. 有趣地, 愉快地
-enjoyed	10	ɪn'dʒɔɪd	v. 享有（ enjoy的过去式和过去分词 ）; 玩得快乐; 喜欢
-enjoying	10	end'ʒɔɪɪŋ	v. 享有( enjoy的现在分词 ); 玩得快乐; 喜欢; enjoy yourself （祝愿时说）玩痛快些
+enjoyed	1	ɪn'dʒɔɪd	v. 享有（ enjoy的过去式和过去分词 ）; 玩得快乐; 喜欢
+enjoying	1	end'ʒɔɪɪŋ	v. 享有( enjoy的现在分词 ); 玩得快乐; 喜欢; enjoy yourself （祝愿时说）玩痛快些
 enjoyment	4	in'dʒɒimәnt	n. 享乐, 快乐, 享受	[经] 使用权
-enjoyments	10	enˈdʒɔɪmənts	n. 愉快( enjoyment的复数形式 ); 令人愉快的事物; 享有; 享受
-enjoys	10	inˈdʒɔiz	v. 享有( enjoy的第三人称单数 ); 玩得快乐; 喜欢; enjoy yourself （祝愿时说）玩痛快些
+enjoyments	4	enˈdʒɔɪmənts	n. 愉快( enjoyment的复数形式 ); 令人愉快的事物; 享有; 享受
+enjoys	1	inˈdʒɔiz	v. 享有( enjoy的第三人称单数 ); 玩得快乐; 喜欢; enjoy yourself （祝愿时说）玩痛快些
 enki	10	'enki:	n. 恩基（水神和智慧神）
 enkindle	10	in'kindl	vt. 点燃, 使燃烧
 enkindled	10	enˈkɪndld	v. <文> 使（火焰）燃起( enkindle的过去式和过去分词 ); 刺激; 激发; 煽起（感情、热情等）
@@ -3443,21 +3443,21 @@ enlace	10	in'leis	vt. 捆扎, 缠绕
 enlaced	10	inˈleist	v. 捆扎, 缠绕( enlace的过去式和过去分词 )
 enlacement	10	inˈleismənt	n. 捆, 缠绕
 enlaces	10	inˈleisiz	v. 捆扎, 缠绕( enlace的第三人称单数 )
-enlacing	10	inˈleisɪŋ	v. 捆扎, 缠绕( enlace的现在分词 )
+enlacing	10	inˈleisɪŋ	v. 捆扎, 缠绕( enlace的现在分词 )	vt. 捆扎, 缠绕
 enlarge	4	in'lɑ:dʒ	vt. 扩大, 增大	vi. 扩大, 详述
 enlarge on	4		详述
 enlargeable	10	en'ldːdʒəbl	a. 可放大的；可扩大的
-enlarged	5	inˈlɑ:dʒd	v. 扩大( enlarge的过去式和过去分词 ); 扩展; 扩充; 放大
+enlarged	4	inˈlɑ:dʒd	v. 扩大( enlarge的过去式和过去分词 ); 扩展; 扩充; 放大
 enlargement	6	in'lɑ:dʒmәnt	n. 扩大, 肿大, 肥大, 增大, 放大的照片, 放大, 扩建部分, 增补物, 扩展	[计] 增补, 扩大, 放大
-enlargements	10	enˈlɑ:dʒmənts	n. 扩大, 放大, 已扩大或放大之物( enlargement的复数形式 )
+enlargements	6	enˈlɑ:dʒmənts	n. 扩大, 放大, 已扩大或放大之物( enlargement的复数形式 )
 enlarger	8	in'lɑ:dʒә	n. 放大机, 扩大者, 详述者
-enlarges	10	inˈlɑ:dʒz	v. 扩大( enlarge的第三人称单数 ); 扩展; 扩充; 放大
-enlarging	9	in'lɑ:dʒiŋ	n. 扩大, 放大
+enlarges	4	inˈlɑ:dʒz	v. 扩大( enlarge的第三人称单数 ); 扩展; 扩充; 放大
+enlarging	4	in'lɑ:dʒiŋ	n. 扩大, 放大
 enlighten	6	in'laitn	vt. 教育, 启发, 启蒙, 开导, 教导
 enlightened	5	in'laitnd	a. 有知识的, 进步的, 文明的
-enlightening	8		a. 有启发作用的, 使人领悟的
+enlightening	6		a. 有启发作用的, 使人领悟的
 enlightenment	5	in'laitmәnt	n. 启迪, 教化
-enlightens	10	inˈlaitənz	v. 启发, 开导( enlighten的第三人称单数 )
+enlightens	6	inˈlaitənz	v. 启发, 开导( enlighten的第三人称单数 )
 enlink	10	in'liŋk	vt. 把...连结起来
 enlist	4	in'list	vt. 征募, 参与, 谋取	vi. 从军, 应募, 赞助
 enlist for	4		征募
@@ -3465,23 +3465,23 @@ enlist in	4		热心参加
 enlist under	4		支持, 加入
 enlistee	8	in,lis'ti:	n. 征募者,士兵(男或女)
 enlister	10	en'lɪstə	n. 征募者, 征兵者
-enlisting	10	inˈlistɪŋ	v. （使）入伍, （使）参军( enlist的现在分词 ); 获得（帮助或支持）
+enlisting	4	inˈlistɪŋ	v. （使）入伍, （使）参军( enlist的现在分词 ); 获得（帮助或支持）
 enlistment	7	in'listmәnt	n. 征募, 服役期限
-enlistments	10	ɪnˈlɪstmənts	n. 应征入伍, 获得, 取得( enlistment的复数形式 )
-enlists	10	inˈlists	v. （使）入伍, （使）参军( enlist的第三人称单数 ); 获得（帮助或支持）
+enlistments	7	ɪnˈlɪstmənts	n. 应征入伍, 获得, 取得( enlistment的复数形式 )
+enlists	4	inˈlists	v. （使）入伍, （使）参军( enlist的第三人称单数 ); 获得（帮助或支持）
 enliven	6	in'laivn	vt. 使活泼, 使生动
-enlivened	10	enˈlaɪvənd	v. 使（某人或某物）更活跃或更愉快( enliven的过去式和过去分词 )
-enlivening	10	enˈlaɪvənɪŋ	v. 使（某人或某物）更活跃或更愉快( enliven的现在分词 )
-enlivens	10	enˈlaɪvənz	v. 使（某人或某物）更活跃或更愉快( enliven的第三人称单数 )
+enlivened	6	enˈlaɪvənd	v. 使（某人或某物）更活跃或更愉快( enliven的过去式和过去分词 )
+enlivening	6	enˈlaɪvənɪŋ	v. 使（某人或某物）更活跃或更愉快( enliven的现在分词 )
+enlivens	6	enˈlaɪvənz	v. 使（某人或某物）更活跃或更愉快( enliven的第三人称单数 )
 enlock	10	in'lɔk	vt. 把…锁藏起来, 把…锁起保存好；锁上, 锁；把…关起来, 关闭
 enmarble	10	ɪn'mɑːbl	vt. 用大理石镶嵌 (或装饰)
 enmesh	7	in'meʃ	vt. 使绊住, 使陷入
-enmeshed	9	ɪn'meʃd	v. 使陷入（网中）( enmesh的过去式和过去分词 )
-enmeshes	10	enˈmeʃiz	v. 使陷入（网中）( enmesh的第三人称单数 )
-enmeshing	10	enˈmeʃɪŋ	v. 使陷入（网中）( enmesh的现在分词 )
+enmeshed	7	ɪn'meʃd	v. 使陷入（网中）( enmesh的过去式和过去分词 )
+enmeshes	7	enˈmeʃiz	v. 使陷入（网中）( enmesh的第三人称单数 )
+enmeshing	7	enˈmeʃɪŋ	v. 使陷入（网中）( enmesh的现在分词 )
 enmeshment	9		n. 网捕, 包络；卷扫
 enmew	10	'enmju:	vt. [古语] =emmew
-enmities	10	ˈenmɪti:z	n. 仇恨( enmity的名词复数 ); 敌意; 敌视; 敌对的状态
+enmities	7	ˈenmɪti:z	n. 仇恨( enmity的名词复数 ); 敌意; 敌视; 敌对的状态
 enmity	7	'enmәti	n. 敌意, 憎恨
 ennation	10	i'neiʃәn	延伸体
 ennaton	10	i'neitәn	(昆虫)第九节
@@ -3501,9 +3501,9 @@ ennilnilium	10	,enil'niliәm	900 号元素
 ennis	9	'enis	n. 恩尼斯（男子名）
 enniskillen	8	,eni'skilәn	恩尼斯基伦[英国北爱尔兰西南部城市](弗马纳郡首府)
 ennoble	8	i'nәubl	vt. 授予爵位, 使高贵
-ennobled	10	iˈnəubld	v. 封…为贵族, 使高贵( ennoble的过去式和过去分词 )
-ennobles	10	iˈnəublz	v. 封…为贵族, 使高贵( ennoble的第三人称单数 )
-ennobling	9	iˈnəublɪŋ	v. 封…为贵族, 使高贵( ennoble的现在分词 )
+ennobled	8	iˈnəubld	v. 封…为贵族, 使高贵( ennoble的过去式和过去分词 )
+ennobles	8	iˈnəublz	v. 封…为贵族, 使高贵( ennoble的第三人称单数 )
+ennobling	8	iˈnəublɪŋ	v. 封…为贵族, 使高贵( ennoble的现在分词 )
 ennoyage	10	i:'nɔjәdʒ	倒转地形
 ennui	8	'ɒnwi:	n. 倦怠, 厌倦	[医] 厌倦
 ennuple	10	i:'nju:pl	标形
@@ -3527,7 +3527,7 @@ enophite	10	'enә,fait	绿蛇纹石
 enopla	10	i'nɔplə	有针类
 enorganic	10	enɔ:'^ænik	机体固有的
 enorm	10	i'nɔ:m	a. [古语] 庞大的；极大的, 巨大的, 其大无比的
-enormities	10	ɪˈnɔ:mɪti:z	n. 穷凶极恶( enormity的名词复数 ); 弥天大罪; 巨大; 极大
+enormities	6	ɪˈnɔ:mɪti:z	n. 穷凶极恶( enormity的名词复数 ); 弥天大罪; 巨大; 极大
 enormity	6	i'nɒ:miti	n. 暴行, 极恶, 巨大	[法] 重罪, 大罪, 暴行
 enormous	2	i'nɒ:mәs	a. 巨大的, 庞大的
 enormously	4	i'nɒ:mәsli	adv. 非常地, 巨大地
@@ -3536,7 +3536,7 @@ enoscope	10	'i:nә,skәup	折光镜, (观察车速用的)L形视车镜
 enosis	10	e'nәusis	n. 合并, 希腊与塞浦路斯合并运动
 enough	1	i'nʌf	n. 充足, 够, 很多	a. 充足的, 足够	adv. 足够	interj. 够了
 enough and spare	3		足够,绰绰有余
-enough said	5	iˈnʌf sed	无须多讲, 不必多言
+enough said	1	iˈnʌf sed	无须多讲, 不必多言
 enough to do	1		足以(做)...
 enounce	10	i'nauns	vt. 宣言, 声明, 明确提出(建议、观点等)
 enounced	10	i(:)ˈnaunst	v. 宣言( enounce的过去式和过去分词 ); 声明; 说出; 发音清晰地读出
@@ -3556,36 +3556,36 @@ enquire as to	4		询问,打听
 enquire for	4		询问,要找,问候
 enquire into	4		调查,探询…
 enquire out	4		盘问出,打听出,调查出
-enquired	10	inˈkwaiəd	v. 打听( enquire的过去式和过去分词 ); 询问; 问问题; 查问
+enquired	4	inˈkwaiəd	v. 打听( enquire的过去式和过去分词 ); 询问; 问问题; 查问
 enquirer	6		n. 寻问者；追究者
-enquirers	10	in'kwaiərə(r)	n. 寻问者；追究者
-enquires	10	inˈkwaiəz	v. 打听( enquire的第三人称单数 ); 询问; 问问题; 查问
-enquiries	10	inˈkwaiəriz	n. 询问（ enquiry的复数形式 ）; 调查; 查询; 问讯处
-enquiring	7		a. 爱打听的；探询的
+enquirers	6	in'kwaiərə(r)	n. 寻问者；追究者
+enquires	4	inˈkwaiəz	v. 打听( enquire的第三人称单数 ); 询问; 问问题; 查问
+enquiries	3	inˈkwaiəriz	n. 询问（ enquiry的复数形式 ）; 调查; 查询; 问讯处
+enquiring	4		a. 爱打听的；探询的
 enquiringly	8	ɪn'kwaɪərɪŋlɪ	怀疑地
 enquiry	3	in'kwaiәri	n. 询问	[经] 询价, 询盘
 enr	10	'enər	abbr. en route 在途中
 enradin	10	in'reidin	持久菌素
 enrage	6	in'reidʒ	vt. 激怒, 使暴怒
-enraged	7	enˈreɪdʒd	v. 使暴怒( enrage的过去式和过去分词 ); 歜; 激愤
-enraging	10	enˈreɪdʒɪŋ	v. 使暴怒( enrage的现在分词 )
+enraged	6	enˈreɪdʒd	v. 使暴怒( enrage的过去式和过去分词 ); 歜; 激愤
+enraging	6	enˈreɪdʒɪŋ	v. 使暴怒( enrage的现在分词 )	vt. 激怒, 使暴怒
 enramada	10	,enrә'mædә	无壁棚
 enramycin	10	enrә'maisin	持久霉素
 enrank	10	en'ræŋk	vt. 将…排成行列
 enrapt	10	in'ræpt	a. 恍惚迷离的, 狂喜的, 出神的
 enrapture	8	in'ræptʃә	vt. 使狂喜
 enraptured	8	ɪnˈræptʃəd	v. 使狂喜( enrapture的过去式和过去分词 )
-enraptures	10	enˈræptʃəz	v. 使狂喜( enrapture的第三人称单数 )
-enrapturing	10	enˈræptʃərɪŋ	v. 使狂喜( enrapture的现在分词 )
+enraptures	8	enˈræptʃəz	v. 使狂喜( enrapture的第三人称单数 )
+enrapturing	8	enˈræptʃərɪŋ	v. 使狂喜( enrapture的现在分词 )	vt. 使狂喜
 enravish	10	en'ræviʃ	vt.使狂喜
 enregiment	10	in'redʒimәnt	vt. 把...编成联队
 enregister	10	in'redʒistә	vt. 登记, 记录
 enrica	10	en'ri:kə	[女子名] 恩丽卡来源于日耳曼语，含义是“家庭+统治”(family+rule)
 enrich	4	in'ritʃ	vt. 使富足, 使肥沃
-enriched	6	in'ritʃt	a. 浓缩的；强化的
+enriched	4	in'ritʃt	a. 浓缩的；强化的
 enricher	10	en'rɪtʃər	浓缩器
-enriches	10	inˈritʃiz	v. 使富有( enrich的第三人称单数 ); 使富裕; 充实; 使丰富
-enriching	7	inˈritʃɪŋ	v. 使富有( enrich的现在分词 ); 使富裕; 充实; 使丰富
+enriches	4	inˈritʃiz	v. 使富有( enrich的第三人称单数 ); 使富裕; 充实; 使丰富
+enriching	4	inˈritʃɪŋ	v. 使富有( enrich的现在分词 ); 使富裕; 充实; 使丰富
 enrichment	5	in'ritʃmәnt	n. 丰富, 肥沃	[化] 富集
 enrico	9	en'ri:kәj	n. 恩里科（男子名）
 enridge	10	ɪn'rɪdʒ	vt. 使成脊状
@@ -3598,13 +3598,13 @@ enrol	5	in'rәul	vt. 登记, 使加入	vi. 参军, 注册
 enroll	3	in'rәul	vt. 登记, 使加入	vi. 参军, 注册
 enroll for	3		报名参加…
 enroll in	3		登记,报名参加
-enrolled	8		v. 登记（入会；卷）
+enrolled	5		v. 登记（入会；卷）
 enrollee	7	in,rәu'li:	n. 被征入伍者, 入会者, 入学者
 enrollment	4	in'rәulmәnt	n. 登记, 注册, 入伍	[经] 登记, 注册
 enrollment form	4		登记表
 enrolment	5	in'rәulmәnt	n. 登记, 注册, 入伍, 入学, 入会, 注册人数, 入学人数
-enrolments	10	en'rəʊlmənts	n. 登记( enrolment的复数形式 ); 注册; 注册; 入会
-enrols	10	inˈrəulz	v. 招收( enrol的第三人称单数 ); 吸收; 入学; 加入
+enrolments	5	en'rəʊlmənts	n. 登记( enrolment的复数形式 ); 注册; 注册; 入会
+enrols	5	inˈrəulz	v. 招收( enrol的第三人称单数 ); 吸收; 入学; 加入
 enroot	10	in'ru(:)t	vt.深植,使扎根
 enroute	10	ɑ:n'ru:t	在途中(to, for)
 ensample	10	en'sɑ:mpl	n. (=example)例子, 举例
@@ -3612,12 +3612,12 @@ ensanguine	10	in'sæŋgwin	vt. 满身染血, 血染, 使成血红色
 ensanguined	10	in'sæŋgwind	a. 满身染血的, 血染的
 ensconce	7	in'skɒns	vt. 安顿下来, 安置, 使隐藏
 ensconced	7	enˈskɔnst	a. 安置好的, 安居的	v. 舒服地坐[躺着]( ensconce的过去式和过去分词 )
-ensconces	10	enˈskɔnsiz	v. 舒服地坐[躺着]( ensconce的第三人称单数 )
-ensconcing	10	enˈskɔnsɪŋ	v. 舒服地坐[躺着]( ensconce的现在分词 )
+ensconces	7	enˈskɔnsiz	v. 舒服地坐[躺着]( ensconce的第三人称单数 )
+ensconcing	7	enˈskɔnsɪŋ	v. 舒服地坐[躺着]( ensconce的现在分词 )
 enscroll	10	in'skrәjl	v. 记在卷轴中, 慎重记载
 enseal	10	en'si:l	vt.加封, 封闭
 ensemble	4	ɒn'sɒŋblә	n. 全体, 合唱曲, (女人的)全套服装	[化] 总体; 整体; 系综
-ensembles	10	ɒn'sɒmblz	n. <法>整体( ensemble的复数形式 ); <音>合奏; 乐团; 全套服装（尤指女装）
+ensembles	4	ɒn'sɒmblz	n. <法>整体( ensemble的复数形式 ); <音>合奏; 乐团; 全套服装（尤指女装）
 ensenada	10	,ense'nɑ:ðɑ: ;英语,ense'nɑ:də	n. 恩塞纳达港（墨西哥西北端太平洋沿岸港口名）
 ensepulcher	10	in'seplkә	vt.埋入墓中, 安葬
 ensepulchre	10	en'sepәlkә(r)	vt.<主英>埋葬
@@ -3625,39 +3625,39 @@ enserf	10	en'sә:f	vt.使成农奴
 ensheathe	10	in'ʃi:ð	vt.把…插入鞘内, 把…放入套中
 enshield	10	en'ʃi:ld	vt.保护,包庇
 enshrine	5	in'ʃrain	vt. 入庙祀奉, 铭记
-enshrined	10	enˈʃraɪnd	v. 放置或保存某物于…( enshrine的过去式和过去分词 ); 作为神龛以保存某物
+enshrined	5	enˈʃraɪnd	v. 放置或保存某物于…( enshrine的过去式和过去分词 ); 作为神龛以保存某物
 enshrinement	9	enʃ'raɪnmənt	n. 奉祀庙中, 秘藏
-enshrines	10	enˈʃraɪnz	v. 放置或保存某物于…( enshrine的第三人称单数 ); 作为神龛以保存某物
-enshrining	10	enˈʃraɪnɪŋ	v. 放置或保存某物于…( enshrine的现在分词 ); 作为神龛以保存某物
+enshrines	5	enˈʃraɪnz	v. 放置或保存某物于…( enshrine的第三人称单数 ); 作为神龛以保存某物
+enshrining	5	enˈʃraɪnɪŋ	v. 放置或保存某物于…( enshrine的现在分词 ); 作为神龛以保存某物
 enshroud	8	in'ʃraud	vt. 掩盖, 隐蔽
-enshrouded	10	inˈʃraudid	v. 掩盖, 隐蔽( enshroud的过去式和过去分词 )
-enshrouding	10	inˈʃraudɪŋ	v. 掩盖, 隐蔽( enshroud的现在分词 ); 氤氲
-enshrouds	10	inˈʃraudz	v. 掩盖, 隐蔽( enshroud的第三人称单数 )
+enshrouded	8	inˈʃraudid	v. 掩盖, 隐蔽( enshroud的过去式和过去分词 )
+enshrouding	8	inˈʃraudɪŋ	v. 掩盖, 隐蔽( enshroud的现在分词 ); 氤氲
+enshrouds	8	inˈʃraudz	v. 掩盖, 隐蔽( enshroud的第三人称单数 )
 ensiform	10	'ensifɒ:m	a. 剑形的	[医] 剑形的
 ensiger	10	'insi^ә	具剑形的
 ensign	7	'ensain	n. 旗, 海军少尉, 徽章
 ensigncies	10	'ensainsi	n. 少尉官职
 ensigncy	10	'ensainsi	n. 少尉官职(职务)
-ensigns	10	ˈensənz	n. 旗, 旗帜( ensign的复数形式 ); <美>海军少尉
+ensigns	7	ˈensənz	n. 旗, 旗帜( ensign的复数形式 ); <美>海军少尉
 ensignship	10	'ensaɪnʃɪp	n. 少尉的官职（职务）
 ensilability	10	in,sailә'biliti	青贮能力
 ensilage	10	'ensilidʒ	n. 饲料的青贮, 青贮饲料	vt. 青贮
 ensile	10	en'sail	vt. 青贮
-ensiling	10	'ensɪlɪŋ	v. 青贮饲料( ensile的现在分词 )
+ensiling	10	'ensɪlɪŋ	v. 青贮饲料( ensile的现在分词 )	vt. 青贮
 ensilo	10	en'silәu	(把导弹等)装入竖井
 ensisternum	10	,ensis'tә:nәm	剑突
 ensky	10	in'skai	vt. (使)耸入天空
 enslave	6	in'sleiv	vt. 奴役, 束缚, 使受控制, 征服
-enslaved	8	enˈsleɪvd	v. 使成为奴隶( enslave的过去式和过去分词 ); 奴役; <正>使受控制; 征服
+enslaved	6	enˈsleɪvd	v. 使成为奴隶( enslave的过去式和过去分词 ); 奴役; <正>使受控制; 征服
 enslavedness	10	in'sleividnis	n. 被奴役之状态
 enslavement	7	in'sleivmәnt	n. 使做奴隶, 使受制, 制服, 束缚, 征服, 奴役	[法] 奴役, 征服, 盲从
 enslaver	10	in'sleivә	n. 奴役人者, 征服者
-enslaves	10	enˈsleɪvz	v. 使成为奴隶( enslave的第三人称单数 ); 奴役; <正>使受控制; 征服
-enslaving	10	enˈsleɪvɪŋ	v. 使成为奴隶( enslave的现在分词 ); 奴役; <正>使受控制; 征服
+enslaves	6	enˈsleɪvz	v. 使成为奴隶( enslave的第三人称单数 ); 奴役; <正>使受控制; 征服
+enslaving	6	enˈsleɪvɪŋ	v. 使成为奴隶( enslave的现在分词 ); 奴役; <正>使受控制; 征服
 ensnare	7	in'snєә	vt. 以陷阱捕捉, 诱入圈套, 诱捕
-ensnared	10	enˈsneəd	v. 诱捕, 使入陷阱, 使入圈套( ensnare的过去式和过去分词 )
-ensnares	10	enˈsneəz	v. 诱捕, 使入陷阱, 使入圈套( ensnare的第三人称单数 )
-ensnaring	10	enˈsneərɪŋ	v. 诱捕, 使入陷阱, 使入圈套( ensnare的现在分词 )
+ensnared	7	enˈsneəd	v. 诱捕, 使入陷阱, 使入圈套( ensnare的过去式和过去分词 )
+ensnares	7	enˈsneəz	v. 诱捕, 使入陷阱, 使入圈套( ensnare的第三人称单数 )
+ensnaring	7	enˈsneərɪŋ	v. 诱捕, 使入陷阱, 使入圈套( ensnare的现在分词 )
 ensnarl	10	in'snɑ:l	vt. 使缠绕
 ensonify	10	in'sɔnifai	声穿透, 声透射, 声照射 -fied zone (水下)有声传播区
 ensor	9	'ensɔ:	恩索尔(①姓氏 ②James, 1860-1949, 比利时画家)
@@ -3672,16 +3672,16 @@ enstatitic	10	,enstə'titik	a. enstatite的变形
 enstrophe	10	'enstrәfi	内翻
 enstrophy	10	'enstrәfi	涡度拟能
 ensue	5	en'su:	vi. 跟着发生, 继起	vt. 追求
-ensued	10	inˈsju:d	v. 接着发生, 因而产生( ensue的过去式和过去分词 )
-ensues	10	inˈsju:z	v. 接着发生, 因而产生( ensue的第三人称单数 )
+ensued	5	inˈsju:d	v. 接着发生, 因而产生( ensue的过去式和过去分词 )
+ensues	5	inˈsju:z	v. 接着发生, 因而产生( ensue的第三人称单数 )
 ensuing	5		a. 接著发生的
 ensuite	9		a. 通常指 "ensuite bathroom",指那种直接与卧室相连的浴室, 可以理解为"浴室套间"
 ensure	1	in'ʃuә	vt. 确定, 保证, 担保, 保护	[经] 确保, 确定
 ensure from	1		保护
 ensure to	1		保证给
-ensured	10	inˈʃuəd	v. 确保( ensure的过去式和过去分词 ); 担保获得[避免]; 使（某人）获得; 使安全
-ensures	10	inˈʃuəz	v. 确保( ensure的第三人称单数 ); 担保获得[避免]; 使（某人）获得; 使安全
-ensuring	10	inˈʃuərɪŋ	v. 确保( ensure的现在分词 ); 担保获得[避免]; 使（某人）获得; 使安全
+ensured	1	inˈʃuəd	v. 确保( ensure的过去式和过去分词 ); 担保获得[避免]; 使（某人）获得; 使安全
+ensures	1	inˈʃuəz	v. 确保( ensure的第三人称单数 ); 担保获得[避免]; 使（某人）获得; 使安全
+ensuring	1	inˈʃuərɪŋ	v. 确保( ensure的现在分词 ); 担保获得[避免]; 使（某人）获得; 使安全
 enswathe	10	in'sweið, -'swɑ:ð	vt0.(用绷带)包扎,裹紧
 enswathement	10	əns'weɪthi:mənt	n. 包扎
 ent	9		abbr. [医]耳鼻喉（科）（ear, nose, and throat）
@@ -3690,10 +3690,10 @@ entablement	10	en'teiblmәnt	n. 雕像座, 台座
 entacoustic	10	,entә'ku:stik	听器的, 听觉器的
 entad	10	'entæd	adv. 向内, 向心
 entail	4	in'teil	vt. 使成为必需, 需要, 使承担, 遗传给	n. 限定继承
-entailed	10	inˈteild	v. 使…成为必要( entail的过去式和过去分词 ); 需要; 限定继承; 使必需
-entailing	10	inˈteilɪŋ	v. 使…成为必要( entail的现在分词 ); 需要; 限定继承; 使必需
+entailed	4	inˈteild	v. 使…成为必要( entail的过去式和过去分词 ); 需要; 限定继承; 使必需
+entailing	4	inˈteilɪŋ	v. 使…成为必要( entail的现在分词 ); 需要; 限定继承; 使必需
 entailment	9		[法] 限定继承, 世袭财产
-entails	10	inˈteilz	v. 使…成为必要( entail的第三人称单数 ); 需要; 限定继承; 使必需
+entails	4	inˈteilz	v. 使…成为必要( entail的第三人称单数 ); 需要; 限定继承; 使必需
 entalacao	10	,entәlә'sɑ:jo	热带性咽下困难, 热带性贲门痉挛
 entallantoic	10	en'tælәn,tɔik	尿囊内的
 entame	10	en'teim	v. 使驯服, 使不怕人
@@ -3701,17 +3701,17 @@ entamniotic	10	,entәmni'ɔtik	羊膜内的
 entamoeba	10	entә'mi:bә	n. (=endamoeba)[动]内阿米巴属
 entamoebiasis	10	,entәmi'baiәsis	内阿米巴病, 内变形虫病
 entangle	6	in'tæŋgl	vt. 使纠缠, 卷入, 使混乱
-entangled	7	ɪnˈtæŋgld	a. 卷入的; 陷入的; 被缠住的; 缠在一起的	v. 使某人（某物/自己）缠绕, 纠缠于（某物中）
+entangled	6	ɪnˈtæŋgld	a. 卷入的; 陷入的; 被缠住的; 缠在一起的	v. 使某人（某物/自己）缠绕, 纠缠于（某物中）
 entanglement	6	in'tæŋglmәnt	n. 纠缠, 卷入, 缠绕物	[化] 缠结
-entanglements	10	ɪnˈtæŋglmənts	n. 瓜葛( entanglement的复数形式 ); 牵连; 纠缠; 缠住
-entangles	10	enˈtæŋgəlz	v. 使某人（某物/自己）缠绕, 纠缠于（某物中）
-entangling	10	enˈtæŋgəlɪŋ	v. 使某人（某物/自己）缠绕, 纠缠于（某物中）, 使某人（自己）陷入（困难或复杂的环境中）( entangle的现在分词 )
+entanglements	6	ɪnˈtæŋglmənts	n. 瓜葛( entanglement的复数形式 ); 牵连; 纠缠; 缠住
+entangles	6	enˈtæŋgəlz	v. 使某人（某物/自己）缠绕, 纠缠于（某物中）
+entangling	6	enˈtæŋgəlɪŋ	v. 使某人（某物/自己）缠绕, 纠缠于（某物中）, 使某人（自己）陷入（困难或复杂的环境中）( entangle的现在分词 )
 entasis	10	'entәsis	n. 圆柱收分曲线, 柱上的微凸线	[医] 紧张性痉挛
 entelechy	10	en'telәki	n. 圆满实现, 生命原理
 entellus	10	en'telәs	n. 长尾叶猴
 entemple	10	en'templ	vt.把...放置于庙中
 entente	8	ɒŋ'tɒŋt	n. 协定, 协约	[法] 谅解, 协定, 协约
-ententes	10	ə:nˈtɑ:nts	n. <法>协定, 协约, 有协定关系的各国（党派）( entente的复数形式 )
+ententes	8	ə:nˈtɑ:nts	n. <法>协定, 协约, 有协定关系的各国（党派）( entente的复数形式 )
 entepicondyle	10	entepi'kɔndail	内上髁
 enter	1	'entә	vt. 进入, 参加, 开始, 输入, 回车	vi. 进去, 参加	[计] 输入, 回车
 enter an appearance	2		到场
@@ -3791,22 +3791,22 @@ enterprise zone	2	ˈentəpraiz zəun	企业区
 enterpriser	10	'entәpraizә(r)	n. 干事业的人, 创业者, 企业家
 enterprisers	10	'entəpraɪzərz	n. 企业家，干事业的人，工商业投机家( enterpriser的名词复数 )
 enterprising	6	'entәpraiziŋ	a. 有魄力的, 有进取心的, 有事业心的
-enters	10	ˈentəz	v. 进入( enter的第三人称单数 ); 进去; 参加; 登记
+enters	1	ˈentəz	v. 进入( enter的第三人称单数 ); 进去; 参加; 登记
 entertain	4	.entә'tein	vt. 娱乐, 招待, 怀抱	vi. 款待
 entertain oneself with	5		以…自娱
-entertained	10	ˌentəˈteind	v. 款待, 招待( entertain的过去式和过去分词 ); 使欢乐; 使娱乐; 抱有
+entertained	4	ˌentəˈteind	v. 款待, 招待( entertain的过去式和过去分词 ); 使欢乐; 使娱乐; 抱有
 entertainer	5	.entә'teinә	n. 表演娱乐节目的人, 演艺人员
-entertainers	10	ˌentəˈteɪnəz	n. （娱乐节目的）表演者, 艺人( entertainer的复数形式 )
+entertainers	5	ˌentəˈteɪnəz	n. （娱乐节目的）表演者, 艺人( entertainer的复数形式 )
 entertaining	4	.entә'teiniŋ	a. 使人愉快的, 有趣的
 entertainingly	9	,entə'teiniŋli	adv. 有趣地；使人愉快地
 entertainment	3	.entә'teinmәnt	n. 娱乐, 款待, 娱乐表演
 entertainment center	3	ˌentəˈteinmənt ˈsentə	娱乐中心
 entertainment industry	3	ˌentəˈteinmənt ˈindəstri	娱乐业
-entertainments	10	entə'teɪnmənts	n. 娱乐( entertainment的复数形式 ); 殷勤; 款待; 娱乐物
-entertains	10	ˌentəˈteinz	v. 款待, 招待( entertain的第三人称单数 ); 使欢乐; 使娱乐; 抱有
+entertainments	3	entə'teɪnmənts	n. 娱乐( entertainment的复数形式 ); 殷勤; 款待; 娱乐物
+entertains	4	ˌentəˈteinz	v. 款待, 招待( entertain的第三人称单数 ); 使欢乐; 使娱乐; 抱有
 enteruria	10	,entә'juәriә	粪尿症
 entexite	10	en'tek,sait	注入熔合岩
-enthalpies	10	'enθ(ə)lpɪ; en'θælpɪ	n. [热] 焓；[热] 热函；热含量
+enthalpies	6	'enθ(ə)lpɪ; en'θælpɪ	n. [热] 焓；[热] 热函；热含量
 enthalpimetric	10	,enθælpi'metrik	量焓的
 enthalpimetry	10	en,θælpi'metri,-'pimәtri	n. 测焓, 热函测量
 enthalpogram	10	,en'θælpɔ^ræm	焓测定(曲线)图
@@ -3818,10 +3818,10 @@ enthetic	10	en'θetik	a. 外来的
 enthrakometer	10	,enθrә'kɔmitә	超高频功率测量计
 enthral	7	in'θrɔ:l	vt. 迷住, 奴役, 使做奴隶, 吸引住
 enthrall	7	in'θrɒ:l	vt. 迷惑, 奴役, 迷住
-enthralled	10	ɪnˈθrɔ:ld	v. 迷住, 吸引住( enthrall的过去式和过去分词 ); 使感到非常愉快
+enthralled	7	ɪnˈθrɔ:ld	v. 迷住, 吸引住( enthrall的过去式和过去分词 ); 使感到非常愉快
 enthralling	7	in'θrɒ:liŋ	a. 迷人的
 enthrallment	10	ɪn'θrɔ:mənt	n. 沉迷, 奴役
-enthrals	10	ɪnˈθrɔ:lz	v. 迷住, 吸引住( enthral的第三人称单数 )
+enthrals	7	ɪnˈθrɔ:lz	v. 迷住, 吸引住( enthral的第三人称单数 )
 enthrone	10	in'θrәun	vt. 立...为王, 使登基, 任为主教, 崇拜
 enthroned	9	enθ'rəʊnd	a. 登上王位的	v. 使（国王、女王或主教）登基, 即位( enthrone的过去式和过去分词 )
 enthronement	9	in'θrәunmәnt	n. 即位, 登基典礼, 就任主教的仪式
@@ -3831,25 +3831,25 @@ enthronisation	10	in,θrəunai'zei-ʃən; -ni'z-	n. (国王、主教等的)登�
 enthronization	10	in,θrәunai'zeiʃәn	n. 登基(典礼), 授予主教职
 enthronize	10	'enθrәunaiz	vt.立...为王, 使登基, 任为主教, 崇拜	vi.热心
 enthuse	6	in'θju:z	vt. 使充满热情, 使感兴趣, 使热心	vi. 热心
-enthused	10	enˈθu:zd	v. 对…极为喜爱或极热心( enthuse的过去式和过去分词 )
-enthuses	10	enˈθu:ziz	v. 对…极为喜爱或极热心( enthuse的第三人称单数 )
+enthused	6	enˈθu:zd	v. 对…极为喜爱或极热心( enthuse的过去式和过去分词 )
+enthuses	6	enˈθu:ziz	v. 对…极为喜爱或极热心( enthuse的第三人称单数 )
 enthusiasm	3	in'θju:ziæzәm	n. 巨大的热情, 热心
 enthusiasm for labour	3		劳动积极性
-enthusiasms	10	inˈθju:ziæzəmz	n. 热心( enthusiasm的复数形式 ); 极大（或强烈）的兴趣; 巨大兴趣; 激发热情的事物（或人）
+enthusiasms	3	inˈθju:ziæzəmz	n. 热心( enthusiasm的复数形式 ); 极大（或强烈）的兴趣; 巨大兴趣; 激发热情的事物（或人）
 enthusiast	4	in'θju:ziæst	n. 热心家, 狂热者, 爱好者
 enthusiastic	4	in.θju:zi'æstik	a. 狂热的, 热心的, 热烈的
 enthusiastically	5	in.θju:zi'æstikli	adv. 热心地, 狂热地
-enthusiasts	10	ɪn'θju:zɪæsts	n. 热心人, 热衷者( enthusiast的复数形式 )
-enthusing	10	enˈθu:zɪŋ	v. 对…极为喜爱或极热心( enthuse的现在分词 )
+enthusiasts	4	ɪn'θju:zɪæsts	n. 热心人, 热衷者( enthusiast的复数形式 )
+enthusing	6	enˈθu:zɪŋ	v. 对…极为喜爱或极热心( enthuse的现在分词 )
 enthymeme	10	'enθimi:m	n. 三段论省略式
 entia	10	'enʃiә	n. 统一体(ens的复数形式)
 entice	5	in'tais	vt. 诱骗, 引诱, 怂恿
 enticeable	10	en'taɪsəbl	a. 可引诱的, 可诱惑的, 可怂恿的
-enticed	10	enˈtaɪst	v. 诱惑, 怂恿( entice的过去式和过去分词 )
+enticed	5	enˈtaɪst	v. 诱惑, 怂恿( entice的过去式和过去分词 )
 enticement	7	in'taismәnt	n. 诱骗, 诱饵	[法] 诱饵, 诱惑, 引诱物
 enticer	10	en'taɪsə	n. 诱惑者, 引诱者, 勾引者；诱惑物
-entices	10	enˈtaɪsiz	v. 诱惑, 怂恿( entice的第三人称单数 )
-enticing	6	in'taisiŋ	a. 引诱的, 迷人的	[法] 诱惑的, 引诱的
+entices	5	enˈtaɪsiz	v. 诱惑, 怂恿( entice的第三人称单数 )
+enticing	5	in'taisiŋ	a. 引诱的, 迷人的	[法] 诱惑的, 引诱的
 enticingly	8	en'taisiŋli	adv. 诱人地；迷人地
 entine	10	en'tain	内壁(孢子, 花粉)
 entire	1	in'taiә	n. 整个, 全部	a. 全体的, 完全的, 全部的
@@ -3860,14 +3860,14 @@ entireness	10	in'taiәnis	n. 全体, 整个, 完全
 entirety	6	in'taiәti	n. 全部, 整体	[法] 共有制, 整体, 全部
 entiris	10	en'tairis	虹膜后色素层
 entitative	10	'entiteitiv	a. 实体的, 本质的
-entities	10	ˈentitiz	n. 实体对像; 实体, 独立存在体, 实际存在物( entity的名词复数 )
+entities	3	ˈentitiz	n. 实体对像; 实体, 独立存在体, 实际存在物( entity的名词复数 )
 entitle	3	in'taitl	vt. 给...权利, 取名为, 给予名称, 叫做	[法] 给...权利, 使有资格, 称呼
 entitle to	3	inˈtaitl tu:	赋予…做（某事），拥有…的权利
 entitled	3	in'taitld	a. 有资格的；给与名称的
 entitlement	4		n. 权利	[法] 权利
-entitlements	10	inˈtaitlmənts	n. 授权, 有资格( entitlement的复数形式 ); 有权得到的东西
-entitles	10	inˈtaitlz	v. 使有资格, 使有权( entitle的第三人称单数 ); 给…题名
-entitling	10	inˈtaitlɪŋ	v. 使有资格, 使有权( entitle的现在分词 ); 给…题名
+entitlements	4	inˈtaitlmənts	n. 授权, 有资格( entitlement的复数形式 ); 有权得到的东西
+entitles	3	inˈtaitlz	v. 使有资格, 使有权( entitle的第三人称单数 ); 给…题名
+entitling	3	inˈtaitlɪŋ	v. 使有资格, 使有权( entitle的现在分词 ); 给…题名
 entity	3	'entiti	n. 实体, 实存物, 存在	[计] 实体
 entizol	10	en'taizәl	甲基硝基咪唑乙醇
 entoblast	10	'entәublɑ:st	n. 内胚层	[医] 内胚层, 细胞核仁
@@ -3890,10 +3890,10 @@ entoil	10	in'tɔil	v. 使入圈套, 陷害
 entoleter	10	,entә'li:tә	用于谷物和其它食品消毒的机器, 除虫卵机
 entom	10	en'tɒm	abbr. entomology 昆虫学
 entomb	8	in'tu:m	vt. 埋葬
-entombed	9	inˈtu:md	v. 埋葬, 成为…的坟墓( entomb的过去式和过去分词 )
-entombing	10	inˈtu:mɪŋ	v. 埋葬, 成为…的坟墓( entomb的现在分词 )
+entombed	8	inˈtu:md	v. 埋葬, 成为…的坟墓( entomb的过去式和过去分词 )
+entombing	8	inˈtu:mɪŋ	v. 埋葬, 成为…的坟墓( entomb的现在分词 )
 entombment	9	en'tu:mmənt	n. 埋葬, 埋没
-entombs	10	inˈtu:mz	v. 埋葬, 成为…的坟墓( entomb的第三人称单数 )
+entombs	8	inˈtu:mz	v. 埋葬, 成为…的坟墓( entomb的第三人称单数 )
 entomere	10	'entә,miә	内胚层裂球
 entomesenchyme	10	,entә'mesәŋkaim	内胚层间(充)质
 entomesoblast	10	,entә'mesәublɑ:st	内中胚层
@@ -3954,7 +3954,7 @@ entothorax	10	,entә'θɔ:ræks	胸内骨
 entotic	10	en'tɔtik	a. 耳中的
 entotrophous	10	,entә'trɔfәs	内口式的
 entourage	6	,ɔntu'rɑ:ʒ	n. 全体随行人员, 陪同人员
-entourages	10	ˌɔntʊˈrɑ:ʒz	n. <法>随从, 随行人员( entourage的复数形式 )
+entourages	6	ˌɔntʊˈrɑ:ʒz	n. <法>随从, 随行人员( entourage的复数形式 )
 entoutcas	10	ɔŋtu:'kɑ:	a. (草地网球场)雨后快干的,全天候的
 entozoologist	10	entəzu':ɒlədʒɪst	n. 内寄生动物学
 entozoology	10	,entәzәu'ɔlәdʒi	n. 内寄生动物学
@@ -3962,51 +3962,51 @@ entozoon	10	.entә'zәuɒn	n. 内寄生虫
 entr'acte	10	'ɔntrækt, ɔn'trækt	n. <法>幕间休息, 幕间休息的插演节目
 entrails	7	'entreilz	pl. 内脏, 肠, (物体)内部	[医] 脏腑
 entrain	8	in'trein	vt. 使乘火车, 拖, 产生, 导致	vi. 乘火车
-entrained	10	inˈtreind	v. 使乘火车( entrain的过去式和过去分词 ); 拖; 产生
-entraining	10	in'treiniŋ	夹带, 混入
-entrains	10	inˈtreinz	v. 使乘火车( entrain的第三人称单数 ); 拖; 产生
+entrained	8	inˈtreind	v. 使乘火车( entrain的过去式和过去分词 ); 拖; 产生
+entraining	8	in'treiniŋ	夹带, 混入
+entrains	8	inˈtreinz	v. 使乘火车( entrain的第三人称单数 ); 拖; 产生
 entrammel	10	in'træmәl	vt. 束缚, 妨碍
 entrance	3	'entrәns	n. 入口, 进入点, 入场, 入学, 进入, 开始(阶段), 就任	vt. 使出神, 使入迷	[计] 入口
 entrance exam	4		入学考试
 entrance examination	3		入学考试
 entrance hall	3	ˈentrəns hɔ:l	n. 门廊
-entranced	9		a. 着迷的；狂喜的
+entranced	3		a. 着迷的；狂喜的
 entrancement	10	'entrənsment	n. 狂喜；出神, 恍惚
-entrances	10	ˈentrənsiz	n. 入口( entrance的名词复数 ); 进入; 登场; 入学
+entrances	3	ˈentrənsiz	n. 入口( entrance的名词复数 ); 进入; 登场; 入学
 entranceway	8	'entrәns,wei	n. 入口, 大门
-entrancing	9	'entrәnsiŋ	a. 使人神魂颠倒的, 使人入神的, 令人欣喜的
+entrancing	3	'entrәnsiŋ	a. 使人神魂颠倒的, 使人入神的, 令人欣喜的
 entrancingly	10	inˊtraːnsiŋli	adv. 使人神魂颠倒地
 entrant	5	'entrәnt	n. 新会员, 新成员, 进入者
-entrants	10	ˈentrənts	n. 参加者( entrant的复数形式 ); 加入某行业的人
+entrants	5	ˈentrənts	n. 参加者( entrant的复数形式 ); 加入某行业的人
 entrap	7	in'træp	vt. 骗入, 诱捕, 使陷入
 entrapment	7	in'træpmәnt	n. 诱捕, 使陷入罗网, 使陷入圈套, 使入陷阱, 使陷入困难, 诱使...妥协	[化] 包埋; 截留
-entrapped	9	enˈtræpt	v. 使陷入圈套, 使入陷阱( entrap的过去式和过去分词 )
-entrapping	10	enˈtræpɪŋ	v. 使陷入圈套, 使入陷阱( entrap的现在分词 )
-entraps	10	enˈtræps	v. 使陷入圈套, 使入陷阱( entrap的第三人称单数 )
+entrapped	7	enˈtræpt	v. 使陷入圈套, 使入陷阱( entrap的过去式和过去分词 )
+entrapping	7	enˈtræpɪŋ	v. 使陷入圈套, 使入陷阱( entrap的现在分词 )
+entraps	7	enˈtræps	v. 使陷入圈套, 使入陷阱( entrap的第三人称单数 )
 entre	9		prep. （西）在…之间
 entreasure	10	en'treʒә(r)	v. 保藏
 entreat	8	in'tri:t	v. 恳求, 乞求
-entreated	10	enˈtri:tid	v. 恳求, 乞求( entreat的过去式和过去分词 )
-entreaties	10	enˈtri:ti:z	n. <正>恳求, 乞求( entreaty的名词复数 )
-entreating	10	enˈtri:tɪŋ	v. 恳求, 乞求( entreat的现在分词 )
-entreats	10	enˈtri:ts	v. 恳求, 乞求( entreat的第三人称单数 )
+entreated	8	enˈtri:tid	v. 恳求, 乞求( entreat的过去式和过去分词 )
+entreaties	7	enˈtri:ti:z	n. <正>恳求, 乞求( entreaty的名词复数 )
+entreating	8	enˈtri:tɪŋ	v. 恳求, 乞求( entreat的现在分词 )
+entreats	8	enˈtri:ts	v. 恳求, 乞求( entreat的第三人称单数 )
 entreaty	7	in'tri:ti	n. 恳求, 乞求
 entrechat	10	,ɑ:ntrә'ʃɑ:	n. 芭蕾舞的动作之一
 entrecote	10	'ɔntrәkәjt	n. <法语>上腰部切下的带骨大块牛肉片
 entree	5	'ɒntrei	n. 入场许可, 主菜
-entrees	10	ˈɔntreɪz	n. <法>入场权( entree的复数形式 ); <美>主菜
+entrees	5	ˈɔntreɪz	n. <法>入场权( entree的复数形式 ); <美>主菜
 entrefe	10	'ɑ:ntrә'feә	(电视的)铁间空隙
 entremets	10	'ɔntrәmei	n. 附加菜, 附加点心
 entrench	6	in'trentʃ	vt. 围以壕沟, 防护, 保卫, 使处于牢固地位	vi. 掘壕, 侵犯
 entrenched	6		a. 牢固的, 根深蒂固的
-entrenches	10	enˈtrentʃiz	v. 用壕沟围绕或保护…( entrench的第三人称单数 ); 牢固地确立…
-entrenching	10	enˈtrentʃɪŋ	v. 用壕沟围绕或保护…( entrench的现在分词 ); 牢固地确立…
+entrenches	6	enˈtrentʃiz	v. 用壕沟围绕或保护…( entrench的第三人称单数 ); 牢固地确立…
+entrenching	6	enˈtrentʃɪŋ	v. 用壕沟围绕或保护…( entrench的现在分词 ); 牢固地确立…
 entrenchment	8	in'trentʃmәnt	n. 掘壕沟, 壕沟, 防卫工事
 entrenous	10	ɔŋtrә'nu:	<法> 只限于咱俩之间, 你知我知, 不得外传
 entrepot	9	'ɒntrәpәu	n. 仓库, 贸易中心	[经] 仓库, 保税仓库, 转运口岸
 entrepreneur	4	.ɒntrәprә'nә:	n. 企业家, 主办人	[经] 承包商, 企业家
 entrepreneurial	5	ˌɒntrəprə'nɜ:rɪəl	a. 创业的, 具有企业精神的; 企业性质的
-entrepreneurs	10	ɒntrəprə'nɜ:z	n. <法>企业家( entrepreneur的复数形式 ); 主办人
+entrepreneurs	4	ɒntrəprə'nɜ:z	n. <法>企业家( entrepreneur的复数形式 ); 主办人
 entrepreneurship	6	,ɑntrəprə'nɝʃɪp	企业家能力/职能; 企业家[主办人等]的身份[地位、职权、能力]
 entrepreneuse	10	,ɔntrәprә'njz	n. 女创业家, 女主办人
 entresol	10	'ɔntrәsɔl	n. (一层与二层之间的低矮阁楼)夹层楼面
@@ -4018,9 +4018,9 @@ entropion	10	en'trәjpiɔn	n. 睑内翻
 entropy	6	'entrәpi	n. 熵	[计] 熵
 entruck	10	in'trʌk	(货车)装货, 把...装进卡车
 entrust	5	in'trʌst	vt. 信托, 交托, 委托	[经] 委托
-entrusted	10	ɪnˈtrʌstid	v. 委托, 托付( entrust的过去式和过去分词 )
-entrusting	10	ɪnˈtrʌstɪŋ	v. 委托, 托付( entrust的现在分词 )
-entrusts	10	ɪnˈtrʌsts	v. 委托, 托付( entrust的第三人称单数 )
+entrusted	5	ɪnˈtrʌstid	v. 委托, 托付( entrust的过去式和过去分词 )
+entrusting	5	ɪnˈtrʌstɪŋ	v. 委托, 托付( entrust的现在分词 )
+entrusts	5	ɪnˈtrʌsts	v. 委托, 托付( entrust的第三人称单数 )
 entry	2	'entri	n. 登录, 条目, 进入, 入口, 报关	[计] 登录项, 输入项, 条目
 entry level	2	ˈentri ˈlevl	入学水平
 entry word	2		n. 开头词
@@ -4030,9 +4030,9 @@ entryman	10	'entrimәn	n. 公共土地侵占者
 entrypoint	10	ˊentripɒit	入口点
 entryway	7	'entri,wei	n. 入口通道
 entwine	7	in'twain	v. (使)缠住, (使)盘绕, (使)纠缠
-entwined	8	enˈtwaɪnd	v. 缠绕, 盘绕( entwine的过去式和过去分词 )
-entwines	10	enˈtwaɪnz	v. 缠绕, 盘绕( entwine的第三人称单数 )
-entwining	10	enˈtwaɪnɪŋ	v. 缠绕, 盘绕( entwine的现在分词 )
+entwined	7	enˈtwaɪnd	v. 缠绕, 盘绕( entwine的过去式和过去分词 )
+entwines	7	enˈtwaɪnz	v. 缠绕, 盘绕( entwine的第三人称单数 )
+entwining	7	enˈtwaɪnɪŋ	v. 缠绕, 盘绕( entwine的现在分词 )
 entwist	10	in'twist	vt. 缠结, 搓合, 捻
 entwistle	9		n. (Entwistle)人名；(英)恩特威斯尔
 entypy	10	'entәpi	[胚]胚层反向
@@ -4045,17 +4045,17 @@ enuf	10	i'nʌf	abbr. enough 足够的，充足的
 enula	10	'enjulә	龈内面
 enumerable	10	i'nju:mәrәbl	a. 可点数的, 可列举的	[计] 可数的, 可枚举的
 enumerate	6	i'nju:mәreit	vt. 列举, 计算, 枚举, 数	[法] 举出, 列举, 枚举
-enumerated	10	ɪˈnu:məˌreɪtid	v. 列举, 枚举, 数( enumerate的过去式和过去分词 )
-enumerates	10	ɪˈnu:məˌreɪts	v. 列举, 枚举, 数( enumerate的第三人称单数 )
-enumerating	10	ɪˈnu:məˌreɪtɪŋ	v. 列举, 枚举, 数( enumerate的现在分词 )
+enumerated	6	ɪˈnu:məˌreɪtid	v. 列举, 枚举, 数( enumerate的过去式和过去分词 )
+enumerates	6	ɪˈnu:məˌreɪts	v. 列举, 枚举, 数( enumerate的第三人称单数 )
+enumerating	6	ɪˈnu:məˌreɪtɪŋ	v. 列举, 枚举, 数( enumerate的现在分词 )
 enumeration	8	i.nju:mә'reiʃәn	n. 计算, 列举, 细目	[法] 列举事实, 一览表
 enumerative	10	i'nju:mәreitiv	a. 计算的, 列举的, 计数上的
 enumerator	9	i'nju:mәreitә	n. 人口调查员
 enunciable	10	i'nʌnsiәbl	a. 发表的, 宣布的, 发音的
 enunciate	6	i'nʌnsieit	vt. 明确地叙述, 表明	vi. 发音
-enunciated	10	ɪˈnʌnsi:ˌeɪtid	v. （清晰地）发音( enunciate的过去式和过去分词 ); 确切地说明
-enunciates	10	ɪˈnʌnsi:ˌeɪts	n. （清晰地）发音( enunciate的名词复数 ); 确切地说明	v. （清晰地）发音( enunciate的第三人称单数 ); 确切地说明
-enunciating	10	ɪ'nʌnsɪeɪt	vt. 发音；阐明；宣布	vi. 阐明；清晰地发音
+enunciated	6	ɪˈnʌnsi:ˌeɪtid	v. （清晰地）发音( enunciate的过去式和过去分词 ); 确切地说明
+enunciates	6	ɪˈnʌnsi:ˌeɪts	n. （清晰地）发音( enunciate的名词复数 ); 确切地说明	v. （清晰地）发音( enunciate的第三人称单数 ); 确切地说明
+enunciating	6	ɪ'nʌnsɪeɪt	vt. 发音；阐明；宣布	vi. 阐明；清晰地发音
 enunciation	8	i.nʌnsi'eiʃәn	n. 说明, 发音, 宣布
 enunciative	10	i'nʌnʃiәtiv	a. 表明的, 宣告的, 发音清晰的
 enunciator	10	i'nʌnsieitә	n. 声明者, 宣言者, 发音清晰的人
@@ -4069,30 +4069,30 @@ enveil	10	en'veil	v. 覆盖面罩, 掩盖
 envelop	5	in'velәp	vt. 包封, 遮盖, 包围	n. 信封
 envelope	3	'envәlәup	n. 信封, 封套, 封袋	[医] 膜, 包袋
 envelope manual feed	4		手工送入信封
-envelopes	10	'envələʊps	n. 信封( envelope的复数形式 )
-enveloping	8	enˈveləpɪŋ	v. 包围, 笼罩, 包住( envelop的现在分词 )
+envelopes	3	'envələʊps	n. 信封( envelope的复数形式 )	n. 信封, 封套, 封袋	[医] 膜, 包袋
+enveloping	5	enˈveləpɪŋ	v. 包围, 笼罩, 包住( envelop的现在分词 )
 envelopment	9	in'velәpmәnt	n. 包, 包围, 封套, 封皮, 封, 裹
 envenom	10	in'venәm	vt. 下毒, 使有毒, 毒化
 envenomate	10	in'venәmeit	vt.给…注入毒汁
 envenomation	10	in,venә'meiʃәn	n. (蛇或蜘蛛的)毒液螫入
 envenomed	10	inˈvenəmd	v. 毒害( envenom的过去式和过去分词 )
-envenoming	10	inˈvenəmɪŋ	v. 毒害( envenom的现在分词 )
+envenoming	10	inˈvenəmɪŋ	v. 毒害( envenom的现在分词 )	vt. 下毒, 使有毒, 毒化
 envenomization	10	en,venәmai'zeiʃәn	n. 螫刺毒作用
-envenoms	10	inˈvenəmz	v. 毒害( envenom的第三人称单数 )
+envenoms	10	inˈvenəmz	v. 毒害( envenom的第三人称单数 )	vt. 下毒, 使有毒, 毒化
 enviable	6	'enviәbl	a. 令人羡慕的, 可羡慕的
 enviableness	10	envɪəblnsə	n. 令人羡慕
 enviably	9	'envɪəblɪ	adv. 令人羡慕地; 羡慕地, 渴望得到地
-envied	9	'envid	a. 被妒忌的, 被羡慕的
+envied	5	'envid	a. 被妒忌的, 被羡慕的
 envier	10	'enviә	n. 妒忌者, 羡慕者
-envies	10	ˈenviz	n. 妒忌, 羡慕( envy的名词复数 )	v. 妒忌, 羡慕( envy的第三人称单数 )
+envies	5	ˈenviz	n. 妒忌, 羡慕( envy的名词复数 )	v. 妒忌, 羡慕( envy的第三人称单数 )
 envious	6	'enviәs	a. 嫉妒的, 羡慕的
 enviously	8	'enviәsli	adv. 羡慕地
 enviro	10	in'vairə	n. [口语]环境保护论者
 environ	8	in'vaiәrәn	vt. 包围, 环绕
 environal	10	en'vaiәrәnәl	a. 周围的, 环境的	n. 环境论
-environed	10	inˈvaiərənd	v. 包围, 环绕, （敌意地或保护性的）围住( environ的过去式和过去分词 )
+environed	8	inˈvaiərənd	v. 包围, 环绕, （敌意地或保护性的）围住( environ的过去式和过去分词 )
 environics	10	in'vairɔniks	环境学(人与环境相互关系的研究)
-environing	10	inˈvaiərənɪŋ	v. 包围, 环绕, （敌意地或保护性的）围住( environ的现在分词 )
+environing	8	inˈvaiərənɪŋ	v. 包围, 环绕, （敌意地或保护性的）围住( environ的现在分词 )
 environment	1	in'vairәnmәnt	n. 环境, 外界, 围绕	[计] 环境
 environment protection	2	inˈvaiərənmənt prəˈtekʃən	环境保扩，环境保护
 environmental	1	in.vaiәrәn'mentәl	a. 周围的, 环境的	[经] 环境的, 环保的
@@ -4105,26 +4105,26 @@ environmentology	10	in'vaiәrən,men'tɔlәdʒi	n. 环境学,环境问题研究
 environmetrics	10	en'vairәn,metriks	环境计量学
 environs	7	in'vaiәrәnz	n. 市郊, 郊外
 envisage	3	in'vizidʒ	vt. 面对, 正视, 想象
-envisaged	9	inˈvizidʒd	v. 想像, 设想( envisage的过去式和过去分词 )
-envisages	10	inˈvizidʒz	v. 想像, 设想( envisage的第三人称单数 )
-envisaging	10	inˈvizidʒɪŋ	v. 想像, 设想( envisage的现在分词 )
+envisaged	3	inˈvizidʒd	v. 想像, 设想( envisage的过去式和过去分词 )
+envisages	3	inˈvizidʒz	v. 想像, 设想( envisage的第三人称单数 )
+envisaging	3	inˈvizidʒɪŋ	v. 想像, 设想( envisage的现在分词 )
 envision	4	in'viʒәn	vt. 想象, 预想
-envisioned	8	enˈvɪʒənd	v. 想像, 展望( envision的过去式和过去分词 )
-envisioning	10	enˈvɪʒənɪŋ	v. 想像, 展望( envision的现在分词 )
-envisions	10	enˈvɪʒənz	v. 想像, 展望( envision的第三人称单数 )
+envisioned	4	enˈvɪʒənd	v. 想像, 展望( envision的过去式和过去分词 )
+envisioning	4	enˈvɪʒənɪŋ	v. 想像, 展望( envision的现在分词 )
+envisions	4	enˈvɪʒənz	v. 想像, 展望( envision的第三人称单数 )
 envoi	10	'envɔi	(=envoy)n.使节, 使者
 envoy	5	'envɒi	n. 外交使节, 特使	[法] 使者, 代表, 使节
-envoys	10	ˈenˌvɔɪz	n. 使节( envoy的复数形式 ); 公使; 谈判代表; 使节身份
+envoys	5	ˈenˌvɔɪz	n. 使节( envoy的复数形式 ); 公使; 谈判代表; 使节身份
 envy	5	'envi	n. 羡慕, 嫉妒	vt. 羡慕, 嫉妒
-envying	10	ˈenviŋ	v. 妒忌, 羡慕( envy的现在分词 )
+envying	5	ˈenviŋ	v. 妒忌, 羡慕( envy的现在分词 )	n. 羡慕, 嫉妒	vt. 羡慕, 嫉妒
 enweave	10	in'wi:v	vt.使交织, 使合织, 使织入
 enwheel	10	in'hwi:l	vt.<废>=encircle
 enwind	10	in'waind	vt. 缠绕
 enwomb	10	in'wu:m	vt. 使藏于子宫内, 埋藏
 enwrap	9	in'ræp	vt. 围绕, 包围
-enwrapped	10	inˈræpt	v. 包裹, 围绕, 包围( enwrap的过去式和过去分词 )
-enwrapping	10	inˈræpɪŋ	v. 包裹, 围绕, 包围( enwrap的现在分词 )
-enwraps	10	inˈræps	v. 包裹, 围绕, 包围( enwrap的第三人称单数 )
+enwrapped	9	inˈræpt	v. 包裹, 围绕, 包围( enwrap的过去式和过去分词 )
+enwrapping	9	inˈræpɪŋ	v. 包裹, 围绕, 包围( enwrap的现在分词 )
+enwraps	9	inˈræps	v. 包裹, 围绕, 包围( enwrap的第三人称单数 )
 enwreathe	10	in'ri:ð	vt. 绕以花圈, 围绕
 enwrite	10	en'rait	v. 写在...上, 印在...之上
 enwrought	10	in'rɔ:t	a. 刺绣的, 嵌入的, 织入的
@@ -4138,7 +4138,7 @@ enzooty	10	'enzәu,ɔti	地方性动物病, 地方性兽疫
 enzygotic	10	,enzai'^ɔtik	a. 同胚的, 同一受胎卵发生的	[医] 同卵性的
 enzymatic	8	.enzai'mætik	a. 酶的	[医] 酶的
 enzyme	4	'enzaim	n. 酶	[化] 酶
-enzymes	10	'enzaɪm	n. <生化>酶( enzyme的复数形式 )
+enzymes	4	'enzaɪm	n. <生化>酶( enzyme的复数形式 )	n. 酶	[化] 酶
 enzymically	10	en'zaimikəli	adv. enzymatic的变形；enzymic的变形
 enzymologist	10	,enzai'mɔlədʒist	n. enzymology（酶学）的变形
 enzymology	10	,enzai'mɔlәdʒi	n. 酶学	[化] 酶学
@@ -4222,7 +4222,7 @@ eparcuale	10	,ep'ɑ:kjuәl	(pl. -lia)棘突骨化中心
 eparsalgia	10	,epɑ:'sældʒiә	过劳病, 伤力病
 epaulet	8	'epәlet	n. 肩章, 肩饰
 epauleted	10	'epəlet	n. [美国英语]=epaulette
-epaulets	10	'epəlet	n. 肩章；肩饰
+epaulets	8	'epəlet	n. 肩章；肩饰
 epaulette	8	'epәulet	n. 肩章, 肩章形饰物
 epauletted	10	'ɛpəlɛt	n. 【军事】(军官制服上的)肩饰, 肩章；(女服上的)肩饰
 epauxesiectomy	10	,epɔ:k,si:zi'ektәmi	新生物切除术
@@ -4327,7 +4327,7 @@ epicenter	7	'episentә	n. 震中, 中心
 epicentra	10	ˊepisentә	epicentrum的复数形
 epicentral	10	.epi'sentrәl	a. 震中的	[医] 椎[骨]体上的
 epicentre	8	'episentә(r)	n. 震中, 集中点, 中心
-epicentres	10	ˈepisentəz	n. 震源, 震中, 震源地( epicentre的复数形式 )
+epicentres	8	ˈepisentəz	n. 震源, 震中, 震源地( epicentre的复数形式 )
 epicentrum	10	,epi'sentrәm	n. 震中, 震源地
 epichilium	10	,epi'kiliәm	上唇
 epichitosamine	10	,epiki'tәusәmin	氨基甘露糖
@@ -4440,7 +4440,7 @@ epigrammatical	10	,epiɡrə'mætik;-kəl	a. 多警句的, 满是警句的；爱�
 epigrammatism	10	,epi'^ræmәtizәm	n. 警句文体, 警句的使用
 epigrammatist	10	epi'græmәtist	n. 警句家, 讽刺诗人
 epigrammatize	10	epi'græmәtaiz	vi. 写成警句	vt. 以讽刺诗形式写
-epigrams	10	ˈepɪˌgræmz	n. 机智的短诗, 警句, 讽刺诗( epigram的复数形式 )
+epigrams	8	ˈepɪˌgræmz	n. 机智的短诗, 警句, 讽刺诗( epigram的复数形式 )
 epigranular	10	,epi'^rænjulә	等粒状的, 粒度均匀的
 epigraph	8	'epigræf	n. 碑文, 题铭, 题词
 epigrapher	10	e'pi^rәfә	碑铭研究家, 金石学家
@@ -4469,7 +4469,7 @@ epilemma	10	,epi'lemә	神经鞘膜
 epilepidoma	10	,epilepi'dәumә	外胚层细胞瘤
 epilepsy	6	'epilepsi	n. 癫痫症	[医] 癫痫(羊痫疯)
 epileptic	7	.epi'leptik	a. 癫痫的, 癫痫性的	n. 癫痫患者
-epileptics	10	ˌepəˈleptɪks	n. 癫痫病患者( epileptic的复数形式 )
+epileptics	7	ˌepəˈleptɪks	n. 癫痫病患者( epileptic的复数形式 )
 epileptoid	10	,epi'leptɔid	a. 类癫状的, 癫痫的
 epileptology	10	,epilep'tɔlәdʒi	癫痫学
 epileucite	10	'epәlju:sait	变白榴石
@@ -4481,7 +4481,7 @@ epilithophyte	10	,epә'liθәfait	石面植物
 epilog	10	'epilɔ^	n. 尾声, 收场白, 闭幕词, 结尾部分, 跋, 后记
 epilogist	10	e'pilәdʒist	n. 跋之作者写结束语的人
 epilogue	7	'epilɒg	n. 结语, 尾声, 收场白	[计] 收尾程序
-epilogues	10	ˈepəˌlɔ:gz	n. （文艺作品的）尾声( epilogue的复数形式 ); 后记; （戏剧等的）收场诗; 收场白
+epilogues	7	ˈepəˌlɔ:gz	n. （文艺作品的）尾声( epilogue的复数形式 ); 后记; （戏剧等的）收场诗; 收场白
 epiloia	10	,epi'lɔiә	结节性(脑)硬化
 epilymph	10	epi'limf	(=perilympha)外淋巴
 epimagma	10	,epә'mæ^mә	[地质]外岩浆
@@ -4610,7 +4610,7 @@ episternum	10	,epis'tә:nәm	n. 上胸骨, 胸骨上端
 epistilbite	10	'epistil,bait	柱沸石
 epistle	7	i'pisl	n. 书信
 epistler	10	i'pislә	书信作家
-epistles	10	ɪˈpɪsəlz	n. 书信( epistle的复数形式 ); 书信体诗文; 鱼雁
+epistles	7	ɪˈpɪsəlz	n. 书信( epistle的复数形式 ); 书信体诗文; 鱼雁
 epistolary	8	i'pistәlәri	a. 书信的, 用书信进行的, 书信体的
 epistoler	10	i'pistәlә(r)	n. 书信作家, 举行圣餐时朗读使徒书之人
 epistolic	10	,epi'stɔlik	a. 书信的, 书信体的, 用书信的
@@ -4630,7 +4630,7 @@ epitaph	7	'epitɑ:f	n. 墓志铭, 碑文
 epitapher	10	'epɪtɑːf; -tæf	n. 墓志铭, (墓)碑文；纪念往事(或死者)的简短(诗)文, 墓志铭体小诗(或短文)	vt. 写纪念诗文(或墓志铭)悼念
 epitaphial	10	,epi'tæfiəl	a. epitaph的变形
 epitaphic	10	,epi'tæfik	a. epitaph的变形
-epitaphs	10	'epɪtɑ:fs	n. 墓志铭, 纪念死者的文字( epitaph的复数形式 )
+epitaphs	7	'epɪtɑ:fs	n. 墓志铭, 纪念死者的文字( epitaph的复数形式 )
 epitasis	10	i'pitәsis	n. 剧情向高潮发展
 epitaxially	10	epi:'tæksɪəlɪ	adv. 外延地; 取向接长地; 取向附生地
 epitaxy	9	'epitæksi	[计] 外延
@@ -4664,20 +4664,20 @@ epithet	6	'epiθet	n. 浑名, 绰号, 称号
 epithetic	10	,epi'θetik	a. 形容语句的,浑名的
 epithetical	10	,epi'θetikәl	a. 形容语句的,浑名的
 epithetically	10	epiˊθetikәli	adv. 形容语句地
-epithets	10	ˈepəˌθets	n. （表示性质、特征等的）词语( epithet的复数形式 )
+epithets	6	ˈepəˌθets	n. （表示性质、特征等的）词语( epithet的复数形式 )
 epithyrid	10	,epi'θirid	上孔型
 epitocia	10	,epi'tɔʃiә	婚前现象
 epitoke	10	'epi,tәuk	后生有性部分, 有性节
 epitokous	10	'epitәukәs	异沙蚕型期的
 epitome	6	i'pitәmi	n. 概要, 缩影, 象征
-epitomes	10	ɪˈpɪtəmi:z	n. 缩影
+epitomes	6	ɪˈpɪtəmi:z	n. 缩影
 epitomical	10	,epi'tɔmikəl	a. epitome的变形
 epitomise	6		vt. 对...作摘要, 集中体现, 成为...的化身, 成为...的缩影, 概括
 epitomist	10	ɪ'pɪtəmɪst	n. 写节录者, 写摘要者
 epitomize	6	i'pitәmaiz	vt. 摘要, 概括
-epitomized	10	iˈpitəmaizd	v. 成为（某事物）的缩影( epitomize的过去式和过去分词 )
-epitomizes	10	iˈpitəmaiziz	v. 成为（某事物）的缩影( epitomize的第三人称单数 )
-epitomizing	10	iˈpitəmaizɪŋ	v. 成为（某事物）的缩影( epitomize的现在分词 )
+epitomized	6	iˈpitəmaizd	v. 成为（某事物）的缩影( epitomize的过去式和过去分词 )
+epitomizes	6	iˈpitəmaiziz	v. 成为（某事物）的缩影( epitomize的第三人称单数 )
+epitomizing	6	iˈpitəmaizɪŋ	v. 成为（某事物）的缩影( epitomize的现在分词 )
 epitonic	10	,epi'tɔnik	异常紧张的
 epitope	8	'epitәup	n. [生化]抗原决定部位,抗原决定基
 epitorma	10	,epi'tɔ:mә	上内唇根
@@ -4726,7 +4726,7 @@ epopee	10	'epәupi:	n. 叙事诗, 史诗
 epopoeia	10	'epəupi:; ,epə'pi:ə	n. 史诗, 叙事诗；[总称]史诗, 叙事诗, 史诗集 [亦作 epos]
 epoptic	10	e'pɔptik	萤光的
 epornitic	10	,epɔ:'nitik	禽疫
-epos	10	'epɒs	n. 史诗, 叙事诗
+epos	9	'epɒs	n. 史诗, 叙事诗
 epostoma	10	,epɔ'stәumә	外生骨疣
 epoxidase	10	e'pɔksideis	环氧酶
 epoxidation	10	e,pɔksi'deiʃәn	[有化]环氧化作用
@@ -4769,25 +4769,25 @@ equal temperament	5	ˈi:kwəl ˈtempərəmənt	平均律
 equal to	2	ˈi:kwəl tu:	等于, 胜任; 当
 equal to cash	2		真正有价值
 equalarea	10	'i:kwəl'eәriә	a. [测]等面积的
-equaled	10	ˈi:kwəld	v. 比得上( equal的过去式和过去分词 ); （质量等方面）赶得上; 与…相等或相同; 使（某物）等于
-equaling	10	ˈi:kwəlɪŋ	v. 比得上( equal的现在分词 ); （质量等方面）赶得上; 与…相等或相同; 使（某物）等于
+equaled	2	ˈi:kwəld	v. 比得上( equal的过去式和过去分词 ); （质量等方面）赶得上; 与…相等或相同; 使（某物）等于
+equaling	2	ˈi:kwəlɪŋ	v. 比得上( equal的现在分词 ); （质量等方面）赶得上; 与…相等或相同; 使（某物）等于
 equalisation	9	ˌi:kwəlaɪ'zeɪʃən	[医]同等化, 均等化
 equalise	6	'i:kwәlaiz	vt.vi. 使相等, 使均衡, 使平等, 使平均, 使均等, 补偿, 补足
 equaliser	6	'i:kwәlaizә(r)	n. <主英>=equalizer
 equalitarian	10	i.kwɒli'tєәriәn	a. 平均主义的	n. 平均主义者
-equalities	10	i:ˈkwɔlitiz	n. 同等, 平等( equality的名词复数 )
+equalities	4	i:ˈkwɔlitiz	n. 同等, 平等( equality的名词复数 )
 equality	4	i:'kwɒliti	n. 平等, 均匀, 相等	[法] 同等, 平等, 相等
 equality sign	4	i:ˈkwɔliti sain	等号
 equality state	4		平等州（美国怀俄明州的别称，因该州首先给妇女参政权而得名）
 equalization	8	.i:kwәlai'zeiʃәn	n. 均等, 同等化, 平等化	[计] 平衡, 均衡
 equalize	7	'i:kwәlaiz	vt. 使相等, 补偿	vi. 相等
-equalized	10	ˈi:kwəlaizd	v. （使某事物）相等( equalize的过去式和过去分词 )
+equalized	7	ˈi:kwəlaizd	v. （使某事物）相等( equalize的过去式和过去分词 )
 equalizer	7	'i:kwәlaizә	n. 使相等的东西, 平衡装置, 均压器	[化] 平衡器; 均衡器; 均压管; 均压平衡管
 equalizers	10	'i:kwəlaɪzəz	n. 追平比分的得分, 追平的进球( equalizer的复数形式 ); 使众人平等之物
-equalizes	10	ˈi:kwəlaiziz	n. （使某事物）相等( equalize的名词复数 )	v. （使某事物）相等( equalize的第三人称单数 )
-equalizing	9	'i:kwәlaiziŋ	[电] 均衡
-equalled	10	ˈi:kwəld	v. 比得上( equal的过去式和过去分词 ); （质量等方面）赶得上; 与…相等或相同; 使（某物）等于
-equalling	10	i:k'wəlɪŋ	v. 比得上( equal的现在分词 ); （质量等方面）赶得上; 与…相等或相同; 使（某物）等于
+equalizes	7	ˈi:kwəlaiziz	n. （使某事物）相等( equalize的名词复数 )	v. （使某事物）相等( equalize的第三人称单数 )
+equalizing	7	'i:kwәlaiziŋ	[电] 均衡
+equalled	2	ˈi:kwəld	v. 比得上( equal的过去式和过去分词 ); （质量等方面）赶得上; 与…相等或相同; 使（某物）等于
+equalling	2	i:k'wəlɪŋ	v. 比得上( equal的现在分词 ); （质量等方面）赶得上; 与…相等或相同; 使（某物）等于
 equally	2	'i:kwәli	adv. 相等地, 同样地, 平等地
 equalveined	10	'i:kwәl'veind	均等脉的
 equangular	10	i:'kwæŋ^jjlә(r)	a. 等角的
@@ -4797,9 +4797,9 @@ equanimous	10	i'kwænimәs	a. 安静的, 镇定的
 equant	10	i(:)'kwɔnt	等径的, 等分的
 equatability	10	i,kweitə'biləti	n. equate的变形
 equate	5	i'kweit	vt. 使相等, 视为平等	vi. 等同
-equated	10	ɪˈkweɪtid	a. 换算的	v. 认为某事物（与另一事物）相等或相仿( equate的过去式和过去分词 ); 相当于; 等于; 把（一事物） 和（另一事物）
-equates	10	ɪˈkweɪts	v. 认为某事物（与另一事物）相等或相仿( equate的第三人称单数 ); 相当于; 等于; 把（一事物） 和（另一事物）等同
-equating	10	ɪ'kweɪtɪŋ	v. 认为某事物（与另一事物）相等或相仿( equate的现在分词 ); 相当于; 等于; 把（一事物） 和（另一事物）等同看待
+equated	5	ɪˈkweɪtid	a. 换算的	v. 认为某事物（与另一事物）相等或相仿( equate的过去式和过去分词 ); 相当于; 等于; 把（一事物） 和（另一事物）
+equates	5	ɪˈkweɪts	v. 认为某事物（与另一事物）相等或相仿( equate的第三人称单数 ); 相当于; 等于; 把（一事物） 和（另一事物）等同
+equating	5	ɪ'kweɪtɪŋ	v. 认为某事物（与另一事物）相等或相仿( equate的现在分词 ); 相当于; 等于; 把（一事物） 和（另一事物）等同看待
 equation	3	i'kweiʃәn	n. 相等, 等式, 平衡	[化] 方程式; 等式; 反应式; 公式
 equational	10	i'kweiʃәnl	a. 方程式的, 均分的
 equative	10	i'kweitiv	a. [语]等同的, 等价的, 同级的
@@ -4848,9 +4848,9 @@ equilbrium	10	ˌi:kwɪ'lɪbrɪəm	n. 平衡；均衡	[网络] 重装任务；物
 equilenin	10	,i:'kwilәnin	马萘雌酮
 equilibrant	10	i'kwilibrәnt	n. 平衡力
 equilibrate	9	.i:kwi'laibreit	v. (使)平衡, 与...平衡
-equilibrated	10	ˌi:kwiˈlaibreitid	v. （使）平衡, （使）相称( equilibrate的过去式和过去分词 )
-equilibrates	10	ˌi:kwiˈlaibreits	v. （使）平衡, （使）相称( equilibrate的第三人称单数 )
-equilibrating	10	ˌi:kwiˈlaibreitɪŋ	v. （使）平衡, （使）相称( equilibrate的现在分词 )
+equilibrated	9	ˌi:kwiˈlaibreitid	v. （使）平衡, （使）相称( equilibrate的过去式和过去分词 )
+equilibrates	9	ˌi:kwiˈlaibreits	v. （使）平衡, （使）相称( equilibrate的第三人称单数 )
+equilibrating	9	ˌi:kwiˈlaibreitɪŋ	v. （使）平衡, （使）相称( equilibrate的现在分词 )
 equilibration	9	.i:kwilai'breiʃәn	n. 平衡, 平均, 相称	[化] (色谱槽内展开剂蒸气)饱和; 平衡化(固定相与流动相达到充分平衡)
 equilibrator	10	.i:kwi'laibreitә	n. 保持平衡物, 平衡装置
 equilibratory	10	-brәtəri	a. 产生平衡的, 保持平衡的
@@ -4877,7 +4877,7 @@ equinity	10	i:'kwiniti	马科动物的本性[特点]
 equinoctial	10	.i:kwә'nɒkʃәl	n. 春分(或秋分)时的暴风雨	a. 春分的, 秋分的
 equinovarus	10	,ekwinә'veәrәs	马蹄内翻足
 equinox	7	'i:kwәnɒks	n. 昼夜平分点, 春分, 秋分
-equinoxes	10	i:kwɪ'nɒksɪz	n. 昼夜平分点, 春分或秋分( equinox的复数形式 )
+equinoxes	7	i:kwɪ'nɒksɪz	n. 昼夜平分点, 春分或秋分( equinox的复数形式 )
 equip	3	i'kwip	vt. 装备, 配备	[机] 设备, 装置
 equip for	3		装备
 equip with	3	iˈkwip wið	装备，配备
@@ -4898,10 +4898,10 @@ equiponderate	10	.i:kwi'pɒndәreit	vt. 使重量相等, 使相称
 equiponderous	10	ɪkwɪ'pɒndərəs	等重
 equipotent	10	i:kwi'pәutәnt	a. 均等的
 equipotential	10	.i:kwipә'tenʃәl	a. 等位的, (力量、效能等)相等的	[医] 等势, 等位
-equipping	9		vt. 装备, 配备（equip的现在分词形式）
+equipping	3		vt. 装备, 配备（equip的现在分词形式）	vt. 装备, 配备	[机] 设备, 装置
 equiprobability	10	,i:kwiprɔbә'biliti	n. 或然率相同
 equiprojective	10	,i:kwiprә'dʒektiv	等射影的
-equips	10	iˈkwips	v. 装备( equip的第三人称单数 ); 配备; 使有能力; 使胜任
+equips	3	iˈkwips	v. 装备( equip的第三人称单数 ); 配备; 使有能力; 使胜任
 equirotal	10	,i:kwi'rәutәl	a. 大小一样的, 直径一样的
 equisetaceous	10	,ekwisi'teiʃəs	a. 【植物学】木贼科(Equisetinae)的
 equisetonine	10	,i:kwi,sә'tәuni:n	木贼宁
@@ -4923,7 +4923,7 @@ equivalency	7	i'kwivәlәnsi	n. 均等, 同类, 同义, 等量, 等值, 等价, 
 equivalent	3	i'kwivәlәnt	n. 同等物, 等价物, 相等物	a. 相等的, 相当的, 同意义的	[计] 等价的
 equivalent to	3	iˈkwivələnt tu:	等于，折合
 equivalently	8		adv. 相等地；相当于
-equivalents	10	ɪk'wɪvələnts	n. 相等的东西( equivalent的复数形式 ); 对应词
+equivalents	3	ɪk'wɪvələnts	n. 相等的东西( equivalent的复数形式 ); 对应词
 equivalved	10	'i:kwivælv	【动物学】	a. 等(壳)瓣的	n. 等(壳)瓣软体动物
 equivalvular	10	'i:kwәvælvjulә	等果片的
 equivariant	10	'i:kwәværiәnt	等变化的
@@ -4931,9 +4931,9 @@ equivocacy	10	i'kwivəkəsi	n. = equivocality
 equivocal	7	i'kwivәkl	a. 意义不明确的, 模棱两可的	[医] 双关的, 两可的
 equivocally	10	ɪ'kwɪvəkəlɪ	adv. 含糊地, 可疑地
 equivocate	8	i'kwivәkeit	vi. 说模棱两可的话, 支吾
-equivocated	10	ɪˈkwɪvəˌkeɪtid	v. 使用模棱两可的话隐瞒真相( equivocate的过去式和过去分词 )
-equivocates	10	ɪˈkwɪvəˌkeɪts	n. 使用模棱两可的话隐瞒真相( equivocate的名词复数 )	v. 使用模棱两可的话隐瞒真相( equivocate的第三人称单数 )
-equivocating	10	ɪˈkwɪvəˌkeɪtɪŋ	v. 使用模棱两可的话隐瞒真相( equivocate的现在分词 )
+equivocated	8	ɪˈkwɪvəˌkeɪtid	v. 使用模棱两可的话隐瞒真相( equivocate的过去式和过去分词 )
+equivocates	8	ɪˈkwɪvəˌkeɪts	n. 使用模棱两可的话隐瞒真相( equivocate的名词复数 )	v. 使用模棱两可的话隐瞒真相( equivocate的第三人称单数 )
+equivocating	8	ɪˈkwɪvəˌkeɪtɪŋ	v. 使用模棱两可的话隐瞒真相( equivocate的现在分词 )
 equivocation	8	i.kwivә'keiʃәn	n. 模棱两可的话, 含糊话	[电] 等业
 equivocator	10	i'kwivәkeitә	n. 说模棱话的人, 说话支吾的人
 equivoque	10	'ekwivәjk	n. 双关语, 文字游戏, 模棱两可的话
@@ -4949,9 +4949,9 @@ eradiation	10	i.reidi'eiʃәn	n. 发射
 eradicable	10	i'rædikәbl	a. 可根除的
 eradicant	10	i'rædikәnt	铲除剂
 eradicate	5	i'rædikeit	vt. 根除, 扑灭, 根绝, 消灭
-eradicated	10	i'rædikeitid	a. 画着根的
-eradicates	10	ɪˈrædɪˌkeɪts	n. 根除者( eradicate的名词复数 ); 褪色灵	v. 摧毁, 完全根除( eradicate的第三人称单数 )
-eradicating	10	ɪˈrædɪˌkeɪtɪŋ	v. 摧毁, 完全根除( eradicate的现在分词 )
+eradicated	5	i'rædikeitid	a. 画着根的
+eradicates	5	ɪˈrædɪˌkeɪts	n. 根除者( eradicate的名词复数 ); 褪色灵	v. 摧毁, 完全根除( eradicate的第三人称单数 )
+eradicating	5	ɪˈrædɪˌkeɪtɪŋ	v. 摧毁, 完全根除( eradicate的现在分词 )
 eradication	6	i,rædi'keiʃәn	n. 连根拔除, 歼灭, 消灭, 根除, 使断根	[医] 根除, 扑灭, 消灭
 eradicative	10	i'rædikeitiv	a. 根除的, 消灭的
 eradicator	10	i'rædikeitә	n. 根除者, 去污剂, 退色灵
@@ -4959,12 +4959,12 @@ eradiculose	10	irә'dikjulәus	a. 没有小根的
 erasable	9	i'reisәbl	a. 可消除的, 可抹去的
 erase	4	i'reis	vt. 抹去, 擦掉	[计] 清洗; 擦除; 抹除; DOS内部命令:从磁盘上删除一个或多个文件
 erase from	4		划掉, 抹去
-erased	8	i'reizd	a. 被清除的；[纹章]断掉并留有不平均边的
+erased	4	i'reizd	a. 被清除的；[纹章]断掉并留有不平均边的
 erasement	10	ɪ'reɪzmənt	消磁
 eraser	7	i'reisә	n. 擦子
-erasers	10	ɪ'reɪsəz	n. <主美>橡皮擦, 板擦( eraser的复数形式 )
-erases	10	iˈreiziz	v. 擦掉( erase的第三人称单数 ); 抹去; 清除
-erasing	9		[计] 清除, 擦除, 抹除
+erasers	7	ɪ'reɪsəz	n. <主美>橡皮擦, 板擦( eraser的复数形式 )
+erases	4	iˈreiziz	v. 擦掉( erase的第三人称单数 ); 抹去; 清除
+erasing	4		[计] 清除, 擦除, 抹除
 erasion	10	i'reiʒәn	n. 擦掉, 刮除术, 刮除, 消灭, 消除, 抹掉	[医] 刮术
 erasmus	7	i'ræzmәs	n. 伊拉兹马斯（男子名）
 erastianism	10	i'ræstiə,nizəm	国家全能论
@@ -4979,15 +4979,15 @@ erdmannite	10	'ә:dmә,nait	复硅锆钡矿
 ere	7	eә	conj. 在...以前, 毋宁	prep. 在...以前, 毋宁
 erea	10	'eәri:	(古巴)细亚麻衬衫布
 erect	4	i'rekt	a. 直立的, 竖立的, 笔直的	vt. 使竖立, 使直立, 树立, 建立	vi. 勃起
-erected	10	iˈrektid	v. 使直立, 竖起( erect的过去式和过去分词 ); <正>建立
+erected	4	iˈrektid	v. 使直立, 竖起( erect的过去式和过去分词 ); <正>建立
 erecter	10	ɪ'rektə	n. =erector
 erectile	7	i'rektil	a. 可直立的, 能勃起的	[医] 能勃起的, 能竖立的
 erectility	10	ɪrek'tɪlɪtɪ	安装能力
 erection	5	i'rekʃәn	n. 直立, 竖起, 建筑物	[化] 装配
-erections	10	ɪˈrekʃənz	n. 建立( erection的复数形式 ); 建造; 竖立; 安装
+erections	5	ɪˈrekʃənz	n. 建立( erection的复数形式 ); 建造; 竖立; 安装
 erective	10	i'rektiv	a. 直立的, 建立的, 竖起的
 erector	8	i'rektә	n. 树立者, 竖立肌, 安装器, 安装者, 装配者, 建立者	[化] 安装工
-erects	10	iˈrekts	v. 使直立, 竖起( erect的第三人称单数 ); <正>建立
+erects	4	iˈrekts	v. 使直立, 竖起( erect的第三人称单数 ); <正>建立
 eredosome	10	i'redә,sәum	非晶性血蛋白
 ereisma	10	i'reismә	弹器
 erelong	10	eә'lɔŋ	v. 不久
@@ -5122,7 +5122,7 @@ ermakite	10	'ә:mәkait	褐蜡土
 ermine	8	'ә:min	n. 白鼬, 白鼬毛皮	[法] 法官职位, 法官制服
 ermined	10	'\\\\:mind	a. 饰有貂皮的	[法] 晋升法官的, 被任命为法官的
 ermineous	10	ә:'miniәs	貂皮色的, 白色间黄的
-ermines	10	ˈə:minz	n. 貂, 貂的白毛皮( ermine的名词复数 )
+ermines	8	ˈə:minz	n. 貂, 貂的白毛皮( ermine的名词复数 )
 ern	9	ә:n	n. (=erne) [鸟]白尾海雕
 erna	10	'ə:nə	n. 厄纳（女子名）
 erne	9	ә:n	n. 白尾海雕
@@ -5134,12 +5134,12 @@ ernite	10	'ә:nait	水异剥石
 ernst	5	ɛrnst	n. 恩斯特（人名）；艾伦斯特（人名）
 erodable	10	i'rəudəbl	a. =erodible
 erode	4	i'rәud	vt. 腐蚀, 侵蚀	vi. 受腐蚀
-eroded	7		a. 被侵蚀的, 损坏了
+eroded	4		a. 被侵蚀的, 损坏了
 erodent	10	i'rәudәnt	a. 腐蚀的, 侵蚀的	n. 腐蚀药
-erodes	10	ɪˈrəʊdz	v. 侵蚀, 腐蚀( erode的第三人称单数 ); 逐渐毁坏, 削弱, 损害
+erodes	4	ɪˈrəʊdz	v. 侵蚀, 腐蚀( erode的第三人称单数 ); 逐渐毁坏, 削弱, 损害
 erodibility	10	erəʊdə'bɪlɪtɪ	侵蚀度
 erodible	10	i'rәudәbl	a. 受过腐蚀的
-eroding	7	ɪˈrəʊdɪŋ	v. 侵蚀, 腐蚀( erode的现在分词 ); 逐渐毁坏, 削弱, 损害
+eroding	4	ɪˈrəʊdɪŋ	v. 侵蚀, 腐蚀( erode的现在分词 ); 逐渐毁坏, 削弱, 损害
 eroduction	10	i,rәj'dʌkʃən	n. 色情电影,黄色下流电影(亦作sexploiter)
 erogenous	8	i'rɒdʒinәs	a. 唤起情欲的, 性感的	[医] 性欲发生的
 eros	8	'irɒs	n. 爱神, 愿望, 性爱本能
@@ -5175,7 +5175,7 @@ erotophobic	10	i,rɔtәj'fәjbik	a. 憎恶性爱的,性爱恐怖的
 err	6	ә:	vi. 犯错, 做错, 犯罪	[法] 弄错, 犯错误, 陈述
 errancy	10	'erәnsi	n. 错误状态, 违背常规的事, 犯错误的倾向	[法] 错误, 错误状态
 errand	5	'erәnd	n. 任务, 差使, 使命
-errands	10	ˈerəndz	n. errand的复数; 差使( errand的复数形式 ); 差事
+errands	5	ˈerəndz	n. errand的复数; 差使( errand的复数形式 ); 差事
 errant	6	'erәnt	a. 周游的, 离开正道的, 不定的
 errantry	10	'erәntri	n. 游侠行为
 erratic	5	i'rætik	n. 古怪的人, 漂泊无定的人	a. 不稳定的, 奇怪的
@@ -5184,7 +5184,7 @@ erratically	7	i'rætikәli	adv. 不规律地, 不定地
 erraticism	10	ɪ'rætɪsɪzəm	n. 飘忽不定; 无规律
 erratum	10	e'rɑ:tәm	n. 写错, 排错, 勘误表, 错误
 errc	10	'ɜ:k	abbr. expandability; recoverabitity; repairability cost 扩展; 可收回
-erred	10	ə:d	v. 犯错误, 做错事( err的过去式和过去分词 )
+erred	6	ə:d	v. 犯错误, 做错事( err的过去式和过去分词 )
 errhine	10	'erain	a. 催嚏的, 引涕的	n. 催嚏剂, 引涕剂
 erring	8	'ә:riŋ	a. 做错事的	[法] 做错事的, 有罪过的, 走入歧途的
 errington	9		n. (Errington)人名；(英、德、西)埃林顿
@@ -5203,7 +5203,7 @@ error value	2		误差值
 error-checking	10	'erərtʃ'ekɪŋ	验错，检验误差的
 error-free	10	'erərfr'i:	不错; 无错
 errorist	10	'erərɪst	n. 怂恿错误的人；鼓励错误的人
-errs	10	ə:z	v. 犯错误, 做错事( err的第三人称单数 )
+errs	6	ə:z	v. 犯错误, 做错事( err的第三人称单数 )
 ersatz	7	eә'zɑ:tz	n. 代用品
 ersbyite	10	'ә:sbaiit	钙柱石
 ershad	8		n. (Ershad)人名；(阿拉伯、孟)艾尔沙德
@@ -5231,13 +5231,13 @@ eruditely	10	'eru:daɪtlɪ	adv. 饱学, 博学
 erudition	7	.eru:'diʃәn	n. 博学
 erumpent	10	i'rʌmpәnt	a. 突然现出的, 迸出的, 裂出的
 erupt	4	i'rʌpt	vi. 爆发	vt. 喷出
-erupted	10	iˈrʌptid	v. 爆发( erupt的过去式和过去分词 ); 喷发; 突然发生; 出疹
+erupted	4	iˈrʌptid	v. 爆发( erupt的过去式和过去分词 ); 喷发; 突然发生; 出疹
 eruptible	10	ɪ'rʌptəbl	a. 喷发的, 爆发的
-erupting	9	iˈrʌptɪŋ	v. 爆发( erupt的现在分词 ); 喷发; 突然发生; 出疹
+erupting	4	iˈrʌptɪŋ	v. 爆发( erupt的现在分词 ); 喷发; 突然发生; 出疹
 eruption	4	i'rʌpʃәn	n. 爆发, 喷出物, 出疹	[化] 喷发
-eruptions	10	ɪˈrʌpʃənz	n. 喷发, 爆发( eruption的复数形式 )
+eruptions	4	ɪˈrʌpʃənz	n. 喷发, 爆发( eruption的复数形式 )
 eruptive	9	i'rʌptiv	a. 暴发的, 喷发的	[医] 疹的, 长出的, 萌出的
-erupts	10	iˈrʌpts	v. 爆发( erupt的第三人称单数 ); 喷发; 突然发生; 出疹
+erupts	4	iˈrʌpts	v. 爆发( erupt的第三人称单数 ); 喷发; 突然发生; 出疹
 erusibite	10	i'ru:sibait	辉红铁矾
 erven	10	'\\\\:vәn	erf的复数
 ervin	10	'ә:vin	n. 欧文（男子名）
@@ -5352,15 +5352,15 @@ escabrodura	10	,eskә'brɔdjurә	劣地, 劣地形
 escadrille	10	.eskә'dril	n. 飞行小队, 小舰队
 escalade	10	.eskә'leid	n. 爬云梯, 攀登	vt. 以梯子攀登
 escaladed	10	ˌeskəˈleidid	v. 攀登( escalade的过去式和过去分词 )
-escalades	10	ˌeskəˈleidz	v. 攀登( escalade的第三人称单数 )
-escalading	10	ˌeskəˈleidɪŋ	v. 攀登( escalade的现在分词 )
+escalades	10	ˌeskəˈleidz	v. 攀登( escalade的第三人称单数 )	n. 爬云梯, 攀登	vt. 以梯子攀登
+escalading	10	ˌeskəˈleidɪŋ	v. 攀登( escalade的现在分词 )	n. 爬云梯, 攀登	vt. 以梯子攀登
 escalate	5	'eskәleit	vi. 逐步扩大, 逐步升高, 逐步增强	vt. 使逐步上升
-escalated	10	ˈeskəleitid	v. （使）逐步升级( escalate的过去式和过去分词 ); （使）逐步扩大; （使）更高; （使）更大
-escalates	10	ˈeskəleits	v. （使）逐步升级( escalate的第三人称单数 ); （使）逐步扩大; （使）更高; （使）更大
+escalated	5	ˈeskəleitid	v. （使）逐步升级( escalate的过去式和过去分词 ); （使）逐步扩大; （使）更高; （使）更大
+escalates	5	ˈeskəleits	v. （使）逐步升级( escalate的第三人称单数 ); （使）逐步扩大; （使）更高; （使）更大
 escalating	5	ˈeskəleitɪŋ	v. （使）逐步升级( escalate的现在分词 ); （使）逐步扩大; （使）更高; （使）更大
 escalation	6	.eskә'leiʃәn	n. 扩大, 增加	[经] 调查, 价格调整
 escalator	6	'eskәleitә	n. 电动扶梯, 自动扶梯	[机] 升降阶梯
-escalators	10	'eskəleɪtəz	n. 自动扶梯( escalator的复数形式 )
+escalators	6	'eskəleɪtəz	n. 自动扶梯( escalator的复数形式 )
 escalatory	10	'eskəleɪtərɪ	a. 使增多的, 使提高的
 escallonia	10	,eskә'lәuniә	n. 鼠刺(属植物)
 escallop	10	is'kɔlәp	n. 海扇贝或其贝壳, 浅锅
@@ -5370,7 +5370,7 @@ escaloped	10	ɪ'skɑləp	n. 【法国烹饪】(从小牛腿切的)薄肉片
 escalopes	10	eskə'ləʊps	n. （裹面包屑和鸡蛋的）炸肉块( escalope的复数形式 )
 escapable	10	is'keipәbl	a. 可逃脱的, 可避免的
 escapade	7	.eskә'peid	n. 越轨行为
-escapades	10	ˈeskəˌpeɪdz	n. 恶作剧, 越轨行为, 冒险行为( escapade的复数形式 )
+escapades	7	ˈeskəˌpeɪdz	n. 恶作剧, 越轨行为, 冒险行为( escapade的复数形式 )
 escape	2	i'skeip	n. 逃亡, 避难设备, 逃跑	vi. 逃脱, 避开, 溜走	vt. 逃避, 避免, 被...忘掉
 escape cock	5		排放阀
 escape from	2		逃脱
@@ -5381,18 +5381,18 @@ escape nearly	2		幸免于难,九死一生
 escape the chair	2		免除死刑
 escape valve	4		放汽阀, 安全阀
 escape vehicle	2		宇宙飞行器
-escaped	7		v. 避开；泄出；逃离, 逃脱（escape的过去式, 过去分词）
+escaped	2		v. 避开；泄出；逃离, 逃脱（escape的过去式, 过去分词）
 escapee	7	i.skei'pi:	n. 逃亡者, 逃避者	[法] 脱逃者
-escapees	10	ɪˌskeɪˈpi:z	n. 逃脱者, 逃亡者, 逃犯( escapee的复数形式 )
+escapees	7	ɪˌskeɪˈpi:z	n. 逃脱者, 逃亡者, 逃犯( escapee的复数形式 )
 escapement	8	is'keipmәnt	n. 钟/表的司行轮, 棘轮装置, 摆轮	[计] 擒纵机构, 棘轮装置, 走格, 跳行, 移动
 escapeproof	10	i'skeippru:f	a. 防逃脱的, 防漏泄的, 十分牢靠的
 escaper	9	ɪs'keɪpər	排放器
-escapes	10	isˈkeips	n. 逃走( escape的名词复数 ); 消遣	v. 逃脱( escape的第三人称单数 ); （气体
+escapes	2	isˈkeips	n. 逃走( escape的名词复数 ); 消遣	v. 逃脱( escape的第三人称单数 ); （气体
 escapeway	10	i'skeipwei	n. 逃路, 太平梯
-escaping	7		a. 溢出的；换码
+escaping	2		a. 溢出的；换码
 escapism	7	is'keipizәm	n. 逃避现实, 逃避主义
 escapist	8	is'keipist	a. 逃避现实的	n. 逃避现实者
-escapists	10	ɪ'skeɪpɪst	n. 逃避现实者	a. 逃避现实的
+escapists	8	ɪ'skeɪpɪst	n. 逃避现实者	a. 逃避现实的
 escapologist	9	,eskei'pɔlәdʒist	n. <主英>表演脱身术的人
 escapology	10	.eskei'pɒlәdʒi	n. 脱逃术
 escargot	8	eskar'^әu, eskar'^o	n. <法语>食用蜗牛
@@ -5401,7 +5401,7 @@ escarp	10	is'kɑ:p	vt. 使成斜面	n. 内壕
 escarped	10	ɪ'skɑːp	n. 内壕（等于escarpment）	vt. 使成斜面
 escarping	10	ɪ'skɑːp	n. 内壕（等于escarpment）	vt. 使成斜面
 escarpment	7	is'kɑ:pmәnt	n. 悬崖, 断崖, 绝壁
-escarpments	10	iˈskɑ:pmənts	n. 悬崖( escarpment的复数形式 ); 断崖; 绝壁; 陡斜坡
+escarpments	7	iˈskɑ:pmənts	n. 悬崖( escarpment的复数形式 ); 断崖; 绝壁; 陡斜坡
 escarpmetnt	10	isˊkaːpmәnt	n. 急斜面,悬崖
 escenter	10	es'entә	旁切圆心, 旁心
 eschalot	10	'eʃәlɔt	n. 葱
@@ -5420,9 +5420,9 @@ escherichia	9	,eʃә'rikiә	[医] 埃[舍利]希氏杆菌属
 escherite	10	'eʃә,rait	绿帘石
 eschew	6	is'tʃu:	vt. 避开, 远避
 eschewal	10	ɪst'ʃu:əl	n. 避免（某种行为、食物等）, 回避（有害的或讨厌的人或事物）逃避
-eschewed	10	esˈtʃu:d	v. （尤指为道德或实际理由而）习惯性避开, 回避( eschew的过去式和过去分词 )
-eschewing	10	esˈtʃu:ɪŋ	v. （尤指为道德或实际理由而）习惯性避开, 回避( eschew的现在分词 )
-eschews	10	esˈtʃu:z	v. （尤指为道德或实际理由而）习惯性避开, 回避( eschew的第三人称单数 )
+eschewed	6	esˈtʃu:d	v. （尤指为道德或实际理由而）习惯性避开, 回避( eschew的过去式和过去分词 )
+eschewing	6	esˈtʃu:ɪŋ	v. （尤指为道德或实际理由而）习惯性避开, 回避( eschew的现在分词 )
+eschews	6	esˈtʃu:z	v. （尤指为道德或实际理由而）习惯性避开, 回避( eschew的第三人称单数 )
 escholamine	10	e'ʃәulæmi:n	花麦胺
 escholerine	10	e'ʃәulәrin	花麦碱
 eschomelia	10	,eskә'meiliә	四肢不全畸形
@@ -5446,8 +5446,8 @@ escopeta	10	,eskәj'peitɑ:	n. 卡宾枪
 escopette	10	,eskəʊ'pet	n. = escopeta
 escoquinine	10	,eskә'kwinin	埃斯可奎宁
 escort	4	'eskɒ:t	n. 护送者, 护卫者, 护航舰	vt. 护卫, 护送
-escorted	9	ˈeskɔ:tid	v. 护送, 护卫( escort的过去式和过去分词 )
-escorting	10	ˈeskɔ:tɪŋ	v. 护送, 护卫( escort的现在分词 )
+escorted	4	ˈeskɔ:tid	v. 护送, 护卫( escort的过去式和过去分词 )
+escorting	4	ˈeskɔ:tɪŋ	v. 护送, 护卫( escort的现在分词 )	n. 护送者, 护卫者, 护航舰	vt. 护卫, 护送
 escot	10	'eskɔt	vt.<废>供养,维持
 escribed	10	esk'raɪbd	旁切的
 escrime	10	es'kri:m	n. <法>剑术, 击剑
@@ -5477,7 +5477,7 @@ esk	9		n. 英国ESK工业集团	n. (Esk)人名；(瑞典)埃斯克
 eskadiazine	10	,eskә'daiәzi:n	埃斯卡哒嗪(抗菌剂成药)
 eskar	10	'eskə	n. 蛇（形）丘
 eskimo	7	'eskimәu	n. 爱斯基摩人
-eskimos	10	ˈeskəˌməʊz	n. 爱斯基摩人( Eskimo的名词复数 )
+eskimos	7	ˈeskəˌməʊz	n. 爱斯基摩人( Eskimo的名词复数 )
 eskolaite	10	'eskәlә,ait	绿铬矿
 esky	10	'eski	n. （澳）携带式冰盒（等于Eskay）；冷饮保藏盒
 eslisor	10	ei'li:zɔ:(r),-zә(r)	n. 司法,行政官,代理人
@@ -5518,13 +5518,13 @@ esoteric	6	.esәu'terik	a. 秘教的, 奥秘的, 秘传的	[医] 体内的, 内�
 esoterica	9	.esәu'terikә	n. 秘传的事物；黄色书刊
 esoterical	10	,esəu'terikəl	a. =esoteric
 esoterically	10	esəʊ'terɪklɪ	adv. 机密地, 神秘地
-esoterics	10	,esə'terɪk; ,iːsə-	a. (在门徒、信徒内)秘传的, 秘教的；具神秘教义的；行神秘仪式的；(思想、教义、文学等)限于小圈子的, 属于挑出来少数人的
+esoterics	6	,esə'terɪk; ,iːsə-	a. (在门徒、信徒内)秘传的, 秘教的；具神秘教义的；行神秘仪式的；(思想、教义、文学等)限于小圈子的, 属于挑出来少数人的
 esotoxin	10	,esә'tɔksin	内毒素
 esp	8		超感官知觉, 超感觉力	[医] 外感受性知觉, 非感觉性知觉
 espace	9		n. 雷诺太空；埃斯佩斯（法国雷诺汽车公司出产的汽车名）
 espadrille	8	'espәdril	n. 登山帆布鞋, 帆布便鞋
 espalier	8	is'pæljә	n. 墙树, 树篱
-espaliered	9	ɪ'spæljə; e-	n. 墙树；墙式树木
+espaliered	8	ɪ'spæljə; e-	n. 墙树；墙式树木
 espaliering	10	ɪ'spæljə; e-	n. 墙树；墙式树木
 espana	9		n. 西班牙（等于Spain）
 espantoon	10	,espæn'tu:n	n. 警棍
@@ -5538,9 +5538,9 @@ esperin	10	'espәrin	埃斯波素, 望菌素
 espews	10	'espju:s	无定形扫描信号
 espial	10	i'spaiәl	n. 侦探, 间谍活动, 观察	[法] 间谍, 侦察, 探索
 espichellite	10	ispi'ʃeә,lait	橄闪粗玄斑岩
-espied	10	ɪˈspaɪd	v. 看到( espy的过去式和过去分词 )
+espied	9	ɪˈspaɪd	v. 看到( espy的过去式和过去分词 )	vt. 看出, 望见, 发现
 espier	10	es'pɑiә(r)	n. 窥见者
-espies	10	ɪˈspaɪz	v. 看到( espy的第三人称单数 )
+espies	9	ɪˈspaɪz	v. 看到( espy的第三人称单数 )	vt. 看出, 望见, 发现
 espiguillas	10	espi'kwilәs	有穗饰边
 espinal	10	әs'pi:nәl	旱生(植物)林, 多刺旱生林[南美]
 espino	10	is'pi:nәu	荆刺
@@ -5553,17 +5553,17 @@ espnoic	10	'espnɔik	气注疗法的
 esponja	10	es'pɔŋʒә	(马)夏疮
 espousal	8	i'spauzl	n. 拥护, 订婚, 婚礼
 espouse	5	i'spauz	vt. 支持, 赞成, 嫁, 娶	[法] 娶, 出嫁, 信奉
-espoused	10	ɪˈspaʊzd	v. （决定）支持, 拥护（目标、主张等）( espouse的过去式和过去分词 )
-espouses	10	ɪˈspaʊziz	v. （决定）支持, 拥护（目标、主张等）( espouse的第三人称单数 )
-espousing	10	ɪˈspaʊzɪŋ	v. （决定）支持, 拥护（目标、主张等）( espouse的现在分词 )
+espoused	5	ɪˈspaʊzd	v. （决定）支持, 拥护（目标、主张等）( espouse的过去式和过去分词 )
+espouses	5	ɪˈspaʊziz	v. （决定）支持, 拥护（目标、主张等）( espouse的第三人称单数 )
+espousing	5	ɪˈspaʊzɪŋ	v. （决定）支持, 拥护（目标、主张等）( espouse的现在分词 )
 espressivo	10	,espre'si:vәu	adv. 充满感情地, 富于表情地
 espresso	6	e'spresәu	n. （用汽加压煮出的）浓咖啡
-espressos	10	ˈespresəuz	n. （蒸汽加压煮出的）浓咖啡( espresso的复数形式 )
+espressos	6	ˈespresəuz	n. （蒸汽加压煮出的）浓咖啡( espresso的复数形式 )
 espringal	10	i'spriŋɡəl	n. [古语](中世纪应用于军事上的)石弩
 esprit	8	es'pri:	n. （法）精神, 才智；机敏
 espundia	10	es'pu:ndiә	鼻咽粘膜利什曼病
 espy	9	i'spai	vt. 看出, 望见, 发现
-espying	10	ɪˈspaɪŋ	v. 看到( espy的现在分词 )
+espying	9	ɪˈspaɪŋ	v. 看到( espy的现在分词 )	vt. 看出, 望见, 发现
 esq	8		abbr. 环境征候问卷（Environmental Symptoms Questionnaire）
 esquillectomy	10	,eskwi'lektәmi	(=ebonation)碎骨片清除术
 esquinancea	10	,eskwi'nænsi:ә	扁桃体周脓肿
@@ -5579,12 +5579,12 @@ essay test	3		n. 申论方式测验
 essayette	10	,esei'et	n. 短论说文,短散文
 essayist	6	'eseiist	n. 随笔作家, 评论家
 essayistic	9	-'istik	a. 小品的, 随笔的
-essayists	10	ˈeseiists	n. 小品作者, 随笔作家, 评论家( essayist的复数形式 )
-essays	10	ˈeseiz	n. 散文( essay的名词复数 ); （作为课程作业, 学生写的）文章; 企图; （用来刊登的）论说文
+essayists	6	ˈeseiists	n. 小品作者, 随笔作家, 评论家( essayist的复数形式 )
+essays	3	ˈeseiz	n. 散文( essay的名词复数 ); （作为课程作业, 学生写的）文章; 企图; （用来刊登的）论说文
 esse	10	'esi	n. 存在, 实在, 实体
 essen	9	'esn	n. 埃森市（德意志联邦共和国西部城市）
 essence	3	'esns	n. 实质, 本质, 香精	[化] 香精
-essences	10	'esnsɪz	n. 本质( essence的复数形式 ); 实质; （植物, 药物等）精髓; 精华
+essences	3	'esnsɪz	n. 本质( essence的复数形式 ); 实质; （植物, 药物等）精髓; 精华
 essencing	10	'es(ə)ns	n. 实体, 本体；抽象的存在体；统一体；本质；实质；最重要的特性；要素
 essene	8	'esi:n, e'si:n	n. 古犹太的禁欲, 神秘主义宗派的信徒, 艾赛尼派教徒
 essential	2	i'senʃәl	n. 要素, 要点, 本质	a. 必要的, 重要的, 本质的	[计] 本质冒险
@@ -5596,7 +5596,7 @@ essentialized	9		v. 扼要表达, 使精炼( essentialize的过去式和过去�
 essentially	3	i'senʃәli	adv. 本质上, 本来
 essentic	10	e'sentik	a. 表露感情的, 有表情的
 esserbetol	10	,esә'betәl	聚醚树脂
-esses	10	'esiz	ess [esse] 的复数
+esses	9	'esiz	ess [esse] 的复数	n. 字母S, S字形之物	[计] 电子交换系统
 essex	3	'esiks	n. 艾塞克斯郡(英格兰郡名)
 essexite	10	'esik,sait	碱性辉长岩, 厄塞岩
 essie	10	'esi	n. 埃西（女子名, 等于Esther）
@@ -5612,14 +5612,14 @@ establish a settlement	2		建立定居点
 establish oneself as	5		确立自己为…,决定当…
 establish oneself in	5		在…定居
 establishable	10	ɪs'tæblɪʃəbl	a. 可建立的；可确立的
-established	3	is'tæbliʃt	a. (被)建立的, 固定的, 既定的, 确定的, 确认的, 确立的, (被)制定的	[计] 确定的, 既定的
-established church	3	ɪˈstæblɪʃt	n. 国教, 英国国教, 圣公会
-established firm	3		老牌商号
+established	1	is'tæbliʃt	a. (被)建立的, 固定的, 既定的, 确定的, 确认的, 确立的, (被)制定的	[计] 确定的, 既定的
+established church	1	ɪˈstæblɪʃt	n. 国教, 英国国教, 圣公会
+established firm	1		老牌商号
 establisher	10	i'stæbliʃ	n. establish（建立）的变形
-establishes	10	isˈtæbliʃiz	v. 建立( establish的第三人称单数 ); 确定; [植物学]使（植物）定植; 使成为
-establishing	8	isˈtæbliʃɪŋ	v. 建立( establish的现在分词 ); 确定; [植物学]使（植物）定植; 使成为
+establishes	1	isˈtæbliʃiz	v. 建立( establish的第三人称单数 ); 确定; [植物学]使（植物）定植; 使成为
+establishing	1	isˈtæbliʃɪŋ	v. 建立( establish的现在分词 ); 确定; [植物学]使（植物）定植; 使成为
 establishment	2	i'stæbliʃmәnt	n. 确立, 制定, 设施	[经] 企业, 公司, 商店
-establishments	10	isˈtæbliʃmənts	n. 企业( establishment的复数形式 ); 建立; （通常反对变革的）当权派; 反对改革的保守当权派
+establishments	2	isˈtæbliʃmənts	n. 企业( establishment的复数形式 ); 建立; （通常反对变革的）当权派; 反对改革的保守当权派
 estafette	10	,estә'fet	n. 骑马的信差
 estamin	10	'estәmin	埃斯塔明呢
 estaminet	10	estɑ:mi'ne	n. <法>小酒吧,小餐馆 咖啡馆
@@ -5631,13 +5631,13 @@ estate wagon	4		旅行汽车,小型客车,客货两用车
 estavel	10	'estәvәl	地下河, 涌泉, 间隙性出露
 este	9		abbr. 工程的特殊试验设备（Engineering Special Test Equipment）
 esteem	5	i'sti:m	n. 尊敬, 尊重	vt. 尊敬, 尊重, 认为
-esteemed	7		a. 受人尊敬的
-esteeming	10	isˈti:mɪŋ	v. 尊敬( esteem的现在分词 ); 敬重; 认为; 以为
-esteems	10	isˈti:mz	n. 尊敬, 好评( esteem的名词复数 )	v. 尊敬( esteem的第三人称单数 ); 敬重; 认为; 以为
+esteemed	5		a. 受人尊敬的
+esteeming	5	isˈti:mɪŋ	v. 尊敬( esteem的现在分词 ); 敬重; 认为; 以为
+esteems	5	isˈti:mz	n. 尊敬, 好评( esteem的名词复数 )	v. 尊敬( esteem的第三人称单数 ); 敬重; 认为; 以为
 estefan	9		n. (Estefan)人名；(西、阿拉伯)埃斯特凡
 estella	8	e'stelә	n. 埃斯特拉（女子名, 等于Estelle）
 estelle	9	es'tel	n. 埃斯特尔(f.)
-ester	8	'estә	n. 酯	[化] 酯
+ester	4	'estә	n. 酯	[化] 酯
 esterallite	10	'esterәlait	英微闪长岩
 esterapenia	10	,estәrә'pi:niә	血酯缺乏
 esterase	10	'estәreis	n. 酯酶	[化] 酯酶
@@ -5669,11 +5669,11 @@ esthiomene	10	es'θiәmi:n	(=esthiomenus)女阴蚀疮, 腹股沟淋巴肉芽肿�
 esthiomenous	10	,esθiә'mi:nәs	腐蚀的, 蚀疮的
 estimable	8	'estimәbl	a. 可尊敬的, 可估计的
 estimate	2	'estimeit	n. 估计, 判断	vt. 估计, 评价, 判断	vi. 估计
-estimated	3		a. 估算的；估计的；预计的
-estimated tax	3	'estimetid tæks	估计税额
-estimating	10	'estimeitiŋ	n. 估算；评估；预算能力
+estimated	2		a. 估算的；估计的；预计的
+estimated tax	2	'estimetid tæks	估计税额
+estimating	2	'estimeitiŋ	n. 估算；评估；预算能力
 estimation	5	.esti'meiʃәn	n. 判断, 估计, 尊重	[化] 估计; 估定; 测定; 估值
-estimations	10	ˌestəˈmeɪʃənz	n. 估计( estimation的复数形式 ); 评价; 判断; 尊敬
+estimations	5	ˌestəˈmeɪʃənz	n. 估计( estimation的复数形式 ); 评价; 判断; 尊敬
 estimative	10	'estimeitiv	a. 有估计能力的	[法] 作出判断的, 被估计的, 被判断的
 estimator	8	'estimeitә	n. 估计者	[化] 估计器; 估计量
 estin	10	'estin	棘青霉素
@@ -5708,8 +5708,8 @@ estrange	9	i'streindʒ	vt. 使疏远, 离间, 使离开
 estranged	6	i'streindʒd	a. 疏远的, 分离的, 隔离的
 estrangedness	10	ɪst'reɪndʒɪdnəs	n. 疏远, 离间
 estrangement	7	i'streindʒmәnt	n. 疏远
-estrangements	10	ɪsˈtreɪndʒmənts	n. 疏远, 失和, 不和( estrangement的复数形式 )
-estranges	10	ɪˈstreɪndʒz	v. 使疏远（尤指家庭成员之间）( estrange的第三人称单数 )
+estrangements	7	ɪsˈtreɪndʒmənts	n. 疏远, 失和, 不和( estrangement的复数形式 )
+estranges	9	ɪˈstreɪndʒz	v. 使疏远（尤指家庭成员之间）( estrange的第三人称单数 )
 estranging	10	ɪˈstreɪndʒɪŋ	v. 使疏远（尤指家庭成员之间）( estrange的现在分词 )
 estrapenia	10	,estrә'pi:niә	胆碱脂酶缺乏
 estray	10	es'trei	n. 离开原居住地的人, 走失的家畜
@@ -5742,7 +5742,7 @@ estrual	10	'estrjәl	a. (雌性动物的)动情期的,求偶期的,有发情期�
 estrum	10	'estrәm	n. 动情期, 动情周期	[医] 动情期
 estrus	8	'estrәs	n. 动情期, 动情周期	[医] 动情期
 estuarial	10	,estju'eәriәl	a. 港湾(或河口湾等)的
-estuaries	10	ˈestʃu:ˌeri:z	n. （江河入海的）河口, 河口湾( estuary的名词复数 )
+estuaries	5	ˈestʃu:ˌeri:z	n. （江河入海的）河口, 河口湾( estuary的名词复数 )
 estuarine	8	'estjuәrin	a. 河口的, 港湾的
 estuarium	10	'estʃwәri,әm	蒸汽浴
 estuary	5	'estjuәri	n. 河口, 港湾
@@ -5770,14 +5770,14 @@ etatism	10	ei'tɑ:tizm	n. 国家社会主义
 etatist	10	ei'tɑ:tist	a. ☉国家主义的；拥护国家主义的
 etc	2		及其他, 等等
 etcetera	5	it'setәrә	n. 等等, 额外的人(或物)
-etceteras	10	it'setrәz	n. 其余,等等之物(人们)
+etceteras	5	it'setrәz	n. 其余,等等之物(人们)
 etch	5	etʃ	vt. 蚀刻, 蚀镂	vi. 施行蚀刻法	n. 腐蚀剂	[计] 刻蚀; 侵蚀
 etchant	10	'etʃәnt	n. (用于金属,玻璃等的)蚀刻剂
-etched	10	'etʃid	被侵蚀的, 被蚀刻的, 风化的
+etched	5	'etʃid	被侵蚀的, 被蚀刻的, 风化的
 etcher	9	'etʃә	n. 蚀刻工
-etches	10	etʃiz	v. 用针和酸类在金属板上蚀刻（图画等）( etch的第三人称单数 ); （感情）明显地表露在（脸上）; （脸上）明显流露出（感
-etching	6	'etʃiŋ	n. 蚀刻版画, 蚀刻画, 蚀刻术	[化] 蚀刻; 浸蚀
-etchings	10	ˈetʃɪŋz	n. 蚀刻版画( etching的复数形式 )
+etches	5	etʃiz	v. 用针和酸类在金属板上蚀刻（图画等）( etch的第三人称单数 ); （感情）明显地表露在（脸上）; （脸上）明显流露出（感
+etching	5	'etʃiŋ	n. 蚀刻版画, 蚀刻画, 蚀刻术	[化] 蚀刻; 浸蚀
+etchings	5	ˈetʃɪŋz	n. 蚀刻版画( etching的复数形式 )	n. 蚀刻版画, 蚀刻画, 蚀刻术	[化] 蚀刻; 浸蚀
 etchs	10	etʃ	vt. (用加热法或酸类在金属、矿石、木头、玻璃或塑料等上)浸蚀, 蚀镂, 蚀刻(图案、图画等):	vi. 蚀刻；从事蚀刻艺术, 施行腐蚀法, 使用蚀镂术, 以蚀刻术作图案、图画等:	n. 蚀刻；【印刷】蚀刻剂, 腐蚀剂
 eteline	10	'etelain	四氟乙烯
 etendelle	10	'etn,del	马毛织物
@@ -5847,7 +5847,7 @@ ethicality	10	,eθi'kæliti	伦理性
 ethically	6		adv. 伦理上
 ethician	10	e'θɪʃən	n. = ethicist
 ethicist	7	'eθisist	伦理学家
-ethicists	10	'eθɪsɪst	n. 伦理学家
+ethicists	7	'eθɪsɪst	n. 伦理学家
 ethicize	10	'eθisaiz	vt. 使伦理化, 认为...合乎道德, 使有道德
 ethics	3	'eθiks	n. 道德规范	[医] 伦理学
 ethics committee	3	ˈeθiks kəˈmiti	道德规范委员会
@@ -5855,7 +5855,7 @@ ethide	10	'eθaid	[化物]乙基
 ethidene	10	'eθidi:n	乙叉, 亚乙基
 ethiopia	5	.i:θi'әupiә	n. 埃塞俄比亚
 ethiopian	5	.i:θi'әupiәn	a. 埃塞俄比亚的	n. 埃塞俄比亚人
-ethiopians	10	ˌi:θiˈəupjənz	n. 埃塞俄比亚人, 黑人( Ethiopian的复数形式 )
+ethiopians	5	ˌi:θiˈəupjənz	n. 埃塞俄比亚人, 黑人( Ethiopian的复数形式 )
 ethiopification	10	,i:θi,ɔpifi'keiʃәn	金属沉着性皮肤黑变
 ethiops	10	'i:θi,ɔps	黑色矿物制剂
 ethiopsite	10	'i:θiɔp,sait	硫化汞
@@ -5995,7 +5995,7 @@ etymologic	10	.etimә'lɒdʒik	a. 词源的, 词源学的
 etymological	8	.etimә'lɒdʒikl	a. 词源的, 词源学的
 etymologically	9	ˌɪtɪmə'lɒdʒɪkəlɪ	adv. 语源上
 etymologicon	10	,etimә'lɔdʒikәn	n. 词源词典
-etymologies	10	ˌetəˈmɔlədʒi:z	n. 词源学, 词源说明( etymology的名词复数 )
+etymologies	7	ˌetəˈmɔlədʒi:z	n. 词源学, 词源说明( etymology的名词复数 )
 etymologise	10	ˌetɪ'mɒlədʒaɪz	vt. 追溯…的词源
 etymologist	10	.eti'mɒlәdʒist	n. 词源学家
 etymologize	10	.eti'mɒlәdʒaiz	v. 探溯词源, 指示词源
@@ -6150,16 +6150,16 @@ eulimnetic	10	,julim'netik	湖心的
 eulimnoplankton	10	,julimnәu'plæŋktәn	湖心浮游生物
 eulittoral	10	ju:'litәrәl	湖沿岸的
 eulogia	10	ju:'lәjdʒiә	颂德文, 颂扬,圣餐
-eulogies	10	ˈju:lədʒi:z	n. 颂词, 颂文( eulogy的名词复数 )
+eulogies	7	ˈju:lədʒi:z	n. 颂词, 颂文( eulogy的名词复数 )
 eulogise	9	'ju:lәdʒaiz	vt. 颂扬, 赞颂, 赞扬
 eulogist	10	'ju:lәdʒist	n. 颂扬者, 赞颂者, 称赞者
 eulogistic	8	,ju:lә'dʒistik	a. 颂扬的, 歌功颂德的, 称赞的
 eulogistical	10	,ju:lә'dʒistikәl	a. 颂词的
 eulogium	10	ju'lәudʒiәm	n. 颂文, 颂德
 eulogize	8	'ju:lәdʒaiz	vt. 称赞, 颂扬
-eulogized	10	ˈju:ləˌdʒaɪzd	v. 称赞, 颂扬( eulogize的过去式和过去分词 ); 讴歌
-eulogizes	10	ˈju:ləˌdʒaɪziz	v. 称赞, 颂扬( eulogize的第三人称单数 ); 讴歌
-eulogizing	10	ˈju:ləˌdʒaɪzɪŋ	v. 称赞, 颂扬( eulogize的现在分词 ); 讴歌
+eulogized	8	ˈju:ləˌdʒaɪzd	v. 称赞, 颂扬( eulogize的过去式和过去分词 ); 讴歌
+eulogizes	8	ˈju:ləˌdʒaɪziz	v. 称赞, 颂扬( eulogize的第三人称单数 ); 讴歌
+eulogizing	8	ˈju:ləˌdʒaɪzɪŋ	v. 称赞, 颂扬( eulogize的现在分词 ); 讴歌
 eulogy	7	'ju:lәdʒi	n. 赞词, 称颂
 eulophid	10	ju:'lɔfid	寡节小蜂
 eulytine	10	'ju:lә,ti:n	(=eilytite)闪铋矿
@@ -6183,7 +6183,7 @@ eunuch	7	'ju:nәk	n. 太监, 阉人, 无能者	[医] 去睾者, 无睾者, 阉�
 eunuchize	10	'ju:nәkaiz	v. 阉割
 eunuchoid	10	'ju:nәkɔid	n. 似阉人	a. 似阉人的, 惧内的
 eunuchoidism	10	-'kɔidizm	n. 似阉人状态
-eunuchs	10	'ju:nəks	n. 太监, 宦官( eunuch的复数形式 )
+eunuchs	7	'ju:nəks	n. 太监, 宦官( eunuch的复数形式 )	n. 太监, 阉人, 无能者	[医] 去睾者, 无睾者, 阉人
 euonymus	9	ju:'ɔnimәs	[化] 卫矛苷	[医] 卫矛属
 eupancreatism	10	ju'pæŋkriәtizәm	胰腺机能正常
 euparal	10	'ju:pәræl	优派若(封固用胶)
@@ -6205,7 +6205,7 @@ euphausiid	10	ju:'fɔ:zɪɪd	n. & adj. 磷虾目浮游甲壳动物（的）, 磷
 euphemious	10	ju:'fi:miәs	a. 委婉的
 euphemise	10	'ju:fimaiz	v. <主英>=euphemize
 euphemism	6	'ju:fәmizm	n. 委婉说法, 委婉语
-euphemisms	10	'ju:fəmɪzəmz	n. 委婉语, 委婉说法( euphemism的复数形式 )
+euphemisms	6	'ju:fəmɪzəmz	n. 委婉语, 委婉说法( euphemism的复数形式 )
 euphemist	10	'ju:fәmist	n. 用委婉语的人
 euphemistic	8	.ju:fә'mistik	a. 委婉的
 euphemistically	7	ˌju:fə'mɪstɪklɪ	adv. 委婉的
@@ -6316,12 +6316,12 @@ european union	1		欧洲联盟, 欧盟
 europeanisation	9	ˌjʊərəpi:ənaɪ'zeɪʃn	n. 欧洲化
 europeanization	9		n. 欧化
 europeanized	9		使欧化	使具有欧洲风格（europeanize的过去式和过去分词）
-europeans	10	ˌjʊərəˈpi:ənz	n. 欧洲人( European的复数形式 )
+europeans	1	ˌjʊərəˈpi:ənz	n. 欧洲人( European的复数形式 )	n. 欧洲人	a. 欧洲的, 欧洲人的
 europhile	9		亲欧分子
 europhobe	10	'juərəufəub	n. 恐欧盟的人
 europia	10	ju'rәupiә	氧化铕
 europium	10	ju'rәupiәm	n. 铕	[化] 铕
-euros	10	'ju:rәus	n. 欧元；欧洛斯风；带雨东南暴风（euro复数）
+euros	5	'ju:rәus	n. 欧元；欧洛斯风；带雨东南暴风（euro复数）
 eurosceptic	10	ˌjʊərəʊ'skeptɪk	n. 欧洲统一怀疑论者；反对英国亲近欧盟的人
 eurostar	10	'juərəustɑ:	欧洲之星（一条连接英国伦敦圣潘可拉斯车站与法国巴黎北站、里尔以及比利时布鲁塞尔南站的高速铁路服务）
 eurotin	10	'juәrәutin	败菌素
@@ -6445,19 +6445,19 @@ ev	8		[电] 电子伏特
 eva	4	'i:vә	n. 伊娃（女子名）
 evacuant	10	i'vækjuәnt	a. 排泄的	n. 排泄药, 泻剂
 evacuate	4	i'vækjueit	v. 疏散, 撤出, 排泄
-evacuated	9		a. 疏散；排空的, 撤退者的
-evacuates	10	iˈvækjueits	v. 撤离, 疏散( evacuate的第三人称单数 ); 排空（胃肠）, 排泄（粪便）; （从危险的地方）撤出, 搬出, 撤空
-evacuating	10	iˈvækjueitɪŋ	v. 撤离, 疏散( evacuate的现在分词 ); 排空（胃肠）, 排泄（粪便）; （从危险的地方）撤出, 搬出, 撤空
+evacuated	4		a. 疏散；排空的, 撤退者的
+evacuates	4	iˈvækjueits	v. 撤离, 疏散( evacuate的第三人称单数 ); 排空（胃肠）, 排泄（粪便）; （从危险的地方）撤出, 搬出, 撤空
+evacuating	4	iˈvækjueitɪŋ	v. 撤离, 疏散( evacuate的现在分词 ); 排空（胃肠）, 排泄（粪便）; （从危险的地方）撤出, 搬出, 撤空
 evacuation	5	i.vækju'eiʃәn	n. 撤退, 疏散	[化] 抽空; 排空
-evacuations	10	ɪˌvækju:ˈeɪʃənz	n. 撤空( evacuation的复数形式 ); 撤离; 撤退; 疏散
+evacuations	5	ɪˌvækju:ˈeɪʃənz	n. 撤空( evacuation的复数形式 ); 撤离; 撤退; 疏散
 evacuator	10	i'vækjueitә	n. 撤退的人, 排除用具
 evacuee	7	i.vækju'i:	n. 被撤离者, 被疏散者
-evacuees	10	iˌvækju:ˈi:z	n. 被疏散者( evacuee的复数形式 )
+evacuees	7	iˌvækju:ˈi:z	n. 被疏散者( evacuee的复数形式 )	n. 被撤离者, 被疏散者
 evadable	10	i'veidәbl	a. 可逃脱的, 可躲避的
 evade	5	i'veid	v. (巧妙地)逃脱, 规避, 逃避
-evaded	10	iˈveidid	v. 逃避( evade的过去式和过去分词 ); 避开; 回避; 想不出
+evaded	5	iˈveidid	v. 逃避( evade的过去式和过去分词 ); 避开; 回避; 想不出
 evader	9	i'veidә(r)	n. 逃避者,逃避物
-evades	10	ɪ'veɪd	v. 逃避；规避；逃脱
+evades	5	ɪ'veɪd	v. 逃避；规避；逃脱
 evadible	10	i'veidәbl	a. 规避, 托词, 躲避
 evadingly	10	i'veidiŋli	adv. 躲躲闪闪地, 逃避地, 推托地
 evaginable	10	i'vædʒinәbl	a. (使)外翻的, 翻转的
@@ -6465,10 +6465,10 @@ evaginate	10	i'vædʒineit	v. (使)外翻
 evagination	10	i,vædʒi'neiʃәn	n. 外翻, 外翻部分	[医] 凸出, 外突
 evaluable	9	i'væljjәbl	[计] 可估价的
 evaluate	3	i'væljueit	vt. 评估, 评价, 赋值
-evaluates	10	iˈvæljueits	v. 评价( evaluate的第三人称单数 ); 求…的值（或数）; 对…评价; [数学、逻辑学]求…的数值
-evaluating	9		v. 评估（evaluate的ing形式）
+evaluates	3	iˈvæljueits	v. 评价( evaluate的第三人称单数 ); 求…的值（或数）; 对…评价; [数学、逻辑学]求…的数值
+evaluating	3		v. 评估（evaluate的ing形式）
 evaluation	3	i.vælju'eiʃәn	n. 评估, 估价, 求值	[计] 鉴定; 评价; 求值
-evaluations	10	ɪvælj'ʊeɪʃnz	n. 估价( evaluation的复数形式 ); <数>赋值; 估计价值; [医学]诊断
+evaluations	3	ɪvælj'ʊeɪʃnz	n. 估价( evaluation的复数形式 ); <数>赋值; 估计价值; [医学]诊断
 evaluative	7	i'væljueitiv	a. 可估价的
 evaluator	6	i'væljjeitә(r)	[计] 计算多项式, 求值子, 鉴别程序, 鉴别器
 evalvate	10	i'vælvit	无瓣的
@@ -6494,12 +6494,12 @@ evangelista	9		n. (Evangelista)人名；(英、意)埃万杰利斯塔；(葡)埃
 evangelistary	10	i,vændʒə'listəri	n. 【基督教】四《福音书》之一；【东正教、天主教】(礼拜仪式中所用的)《福音书》选文集[亦作 evangeliary]
 evangelistic	8	i.vændʒә'listik	a. 福音书作者的, 福音传道者的
 evangelistically	10	ɪ'vændʒəlɪstɪklɪ	adv. 福音传教士地, 传道地
-evangelists	10	iˈvændʒilists	n. 圣经新约福音书的作者, 福音传道者( evangelist的复数形式 )
+evangelists	6	iˈvændʒilists	n. 圣经新约福音书的作者, 福音传道者( evangelist的复数形式 )
 evangelization	7		n. 福音传道, 基督教化
 evangelize	8	i'vændʒәlaiz	vt. 传福音, 使信基督教	vi. 传福音, 传道
-evangelized	10	iˈvændʒilaizd	v. 传福音, 使信基督教( evangelize的过去式和过去分词 )
-evangelizes	10	iˈvændʒilaiziz	v. 传福音, 使信基督教( evangelize的第三人称单数 )
-evangelizing	9	iˈvændʒilaizɪŋ	v. 传福音, 使信基督教( evangelize的现在分词 )
+evangelized	8	iˈvændʒilaizd	v. 传福音, 使信基督教( evangelize的过去式和过去分词 )
+evangelizes	8	iˈvændʒilaiziz	v. 传福音, 使信基督教( evangelize的第三人称单数 )
+evangelizing	8	iˈvændʒilaizɪŋ	v. 传福音, 使信基督教( evangelize的现在分词 )
 evanish	10	i'væniʃ	vi. 消失, 消灭
 evanishment	10	'i:vənɪʃmənt	n. <书>消失, 消散
 evans	3	'evәnz	n. 埃文斯（姓氏）
@@ -6508,9 +6508,9 @@ evap	10	i:'væp	abbr. evaporate 蒸发; evaporation 蒸发; evaporize 蒸发; ev
 evaporable	10	i'væpәrәbl	a. 可蒸发的, 挥发的
 evaporant	10	i'væpәrәnt	蒸发物[剂]
 evaporate	5	i'væpәreit	vi. 蒸发, 失去水分, 消失	vt. 使蒸发, 使脱水, 使消失
-evaporated	7	i'væpәreitid	a. 浓缩的, 蒸发干燥的, 脱水的
-evaporates	10	iˈvæpəreits	v. （使某物）蒸发掉( evaporate的第三人称单数 ); 消失, 不复存在; 使脱水
-evaporating	10	i'væpә,reitiŋ	a. 蒸发用的, 蒸发作用的
+evaporated	5	i'væpәreitid	a. 浓缩的, 蒸发干燥的, 脱水的
+evaporates	5	iˈvæpəreits	v. （使某物）蒸发掉( evaporate的第三人称单数 ); 消失, 不复存在; 使脱水
+evaporating	5	i'væpә,reitiŋ	a. 蒸发用的, 蒸发作用的
 evaporation	6	i.væpә'reiʃәn	n. 蒸发, 脱水, 消失	[化] 蒸发
 evaporative	8	i'væpәrәtiv	a. 蒸发的
 evaporator	8	i'væpәreitә	n. 蒸发器	[化] 蒸发器; 蒸发设备
@@ -6523,7 +6523,7 @@ evapotranspiration	9	i,væpәu,trænspi'reiʃәn	n. 土壤水分蒸发蒸腾损�
 evapotranspire	10	i,væpәu,træns'paiә	vt.使(水)蒸发, 使蒸腾
 evasible	10	ɪ'veɪsəbl	a. 可逃避的；可躲避的；可避免的
 evasion	6	i'veiʒәn	n. 逃避, 藉口	[法] 回避, 规避, 逃避
-evasions	10	ɪˈveɪʒənz	n. 逃避( evasion的复数形式 ); 回避; 遁辞; 借口
+evasions	6	ɪˈveɪʒənz	n. 逃避( evasion的复数形式 ); 回避; 遁辞; 借口
 evasive	6	i'veisiv	a. 逃避的, 回避的, 托辞的	[法] 逃避的, 规避的, 推托的
 evasively	9	ɪ'veɪsɪvlɪ	adv. 推托地, 逃避地
 evasiveness	9	i'veisivnis	n. 逃避, 推诿；模棱两可
@@ -6573,13 +6573,13 @@ evening prayer	3		(英国国教的)晚祷
 evening school	1		n. 夜校
 evening shift	2		晚班；小夜班
 evening star	1		昏星
-evenings	10	'i:vniŋz	n. 每晚, 在任何晚上
+evenings	1	'i:vniŋz	n. 每晚, 在任何晚上
 evenkite	10	'ivәnkait	鳞石蜡
 evenly	4	'i:vәnli	adv. 平衡地, 平坦地, 平等地
 evenly even	4		可以被四除尽的
 evenminded	10	'i:vәn'maindid	a. 沉着的,平静的,镇定的
 evenness	8	'i:vәnnis	n. 平均, 平坦, 平等	[化] 平直度; 均匀性
-evens	10	'i:vәnz	a. （英）均等的
+evens	1	'i:vәnz	a. （英）均等的
 evensong	9	'i:vәnsɒŋ	n. (天主教的)晚祷, (英国国教的)晚祷
 event	1	i'vent	n. 事件, 结果, 事情的进程, 竞赛项目	[计] 事件
 event horizon	3	iˈvent həˈraizən	重大的转折点。“事件穹界”, 指黑洞的边界
@@ -6594,13 +6594,13 @@ eventless	10	i'ventlis	a. 平静无事的
 eventognathi	10	i'ventəɡ,neiθi	n. 【脊椎动物】真内颚目
 eventration	10	,i:ven'treiʃәn	n. 腹脏突出
 eventual	4	i'ventʃuәl	a. 最后的, 终于的
-eventualities	10	ɪˌventʃu:ˈælɪti:z	n. <正>可能发生的事情（尤指坏事情）, 不测事件( eventuality的名词复数 ); 以备万一
+eventualities	6	ɪˌventʃu:ˈælɪti:z	n. <正>可能发生的事情（尤指坏事情）, 不测事件( eventuality的名词复数 ); 以备万一
 eventuality	6	i.ventʃu'æliti	n. 可能发生的事, 可能性
 eventually	2	i'ventʃuәli	adv. 最后, 终于
 eventuate	9	i'ventʃueit	vi. 结果为, 终于发生
-eventuated	10	ɪˈventʃu:ˌeɪtid	v. 结果, 归结( eventuate的过去式和过去分词 )
-eventuates	10	ɪˈventʃu:ˌeɪts	v. 结果, 归结( eventuate的第三人称单数 )
-eventuating	10	ɪˈventʃu:ˌeɪtɪŋ	v. 结果, 归结( eventuate的现在分词 )
+eventuated	9	ɪˈventʃu:ˌeɪtid	v. 结果, 归结( eventuate的过去式和过去分词 )
+eventuates	9	ɪˈventʃu:ˌeɪts	v. 结果, 归结( eventuate的第三人称单数 )
+eventuating	9	ɪˈventʃu:ˌeɪtɪŋ	v. 结果, 归结( eventuate的现在分词 )
 eventuation	10	i,ventʃu'eiʃən	eventuate的变形
 ever	1	'evә	adv. 曾经, 究竟, 永远
 ever after	1	ˈevə ˈɑ:ftə	自从
@@ -6625,7 +6625,7 @@ evereven	10	,evәr'i:vәn	自调匀整装置
 everfermentation	10	'evәfә:men'teiʃәn	过发酵, 发酵过头
 everglade	10	'evәɡleid	n. 湿地；沼泽草地
 evergreen	5	'evәgri:n	n. 常绿树, 常绿植物	a. 常绿的
-evergreens	10	'evəɡri:nz	n. 常青树, 常绿植物, 万年青( evergreen的复数形式 )
+evergreens	5	'evəɡri:nz	n. 常青树, 常绿植物, 万年青( evergreen的复数形式 )
 evericin	10	evә'raisin	埃维菌素
 everitt	9		n. (Everitt)人名；(英)埃弗里特
 everkahn	10	'evәkɑ:n	一种帆船
@@ -6638,12 +6638,12 @@ evershed	9		[人名] 埃弗谢德
 eversible	10	i'vә:sibl	a. 可外翻的, 可翻转的
 eversion	10	i'vә:ʃәn	n. 外翻, 翻转	[医] 外翻
 evert	9	i(:)'vә:t	vt. 使外翻, 使翻转	[医] 外翻
-everted	10	iˈvə:tid	v. 使（器官等）外翻( evert的过去式和过去分词 )
+everted	9	iˈvə:tid	v. 使（器官等）外翻( evert的过去式和过去分词 )
 evertile	10	i'v\\\\:til	a. 可外翻的, 可翻转的
-everting	10	iˈvə:tɪŋ	v. 使（器官等）外翻( evert的现在分词 )
+everting	9	iˈvə:tɪŋ	v. 使（器官等）外翻( evert的现在分词 )
 everton	4		n. 埃弗顿（英国地名）
 evertor	10	i'v\\\\:tә(r)	n. 外转肌
-everts	10	iˈvə:ts	v. 使（器官等）外翻( evert的第三人称单数 )
+everts	9	iˈvə:ts	v. 使（器官等）外翻( evert的第三人称单数 )
 everwhich	10	'evә'hwitʃ	pron. <方>=whichever
 everwho	10	'evә'hu:	pron. <方>=whoever
 every	1	'evri	a. 每一, 所有的
@@ -6682,20 +6682,20 @@ everyway	10	'evriwei	adv. 无论怎样看法, 任从那一方面来看
 everywhen	10	'evriwen	adv. 时常地, 时时地
 everywhere	2	'evrihwєә	adv. 各处, 到处
 everywhither	10	'evri,hwiðә(r)	adv. 至各处, 向各方
-eves	9		n. 伊夫斯（姓氏）
+eves	4		n. 伊夫斯（姓氏）
 evesham	7	'i:vʃəm	伊夫舍姆(英国赫里福德和伍斯特郡东南部城镇)
 evian	9		n. 法国依云矿泉水；埃维昂（法国小镇）
 evict	6	i'vikt	vt. 逐出, 赶出, 驱逐	[法] 逐出, 驱逐, 没收
-evicted	9	ɪˈvɪktid	v. （依法从房屋里或土地上）驱逐, 赶出( evict的过去式和过去分词 )
+evicted	6	ɪˈvɪktid	v. （依法从房屋里或土地上）驱逐, 赶出( evict的过去式和过去分词 )
 evictee	10	i,vik'ti:	n. 被逐出的人
-evicting	10	ɪˈvɪktɪŋ	v. （依法从房屋里或土地上）驱逐, 赶出( evict的现在分词 )
+evicting	6	ɪˈvɪktɪŋ	v. （依法从房屋里或土地上）驱逐, 赶出( evict的现在分词 )
 eviction	6	i'vikʃәn	n. 逐出, 赶出	[法] 收回财产, 收回租地, 没收
-evictions	10	i(:)ˈvikʃənz	n. 逐出, 赶出( eviction的复数形式 )
+evictions	6	i(:)ˈvikʃənz	n. 逐出, 赶出( eviction的复数形式 )
 evictor	10	i'viktә	n. 逐出者	[法] 驱逐者, 没收者, 收回者
-evicts	10	ɪˈvɪkts	v. （依法从房屋里或土地上）驱逐, 赶出( evict的第三人称单数 )
+evicts	6	ɪˈvɪkts	v. （依法从房屋里或土地上）驱逐, 赶出( evict的第三人称单数 )
 evidence	1	'evidәns	n. 根据, 证据, 迹象	[经] 证据, 凭证
 evidencer	10	'evɪd(ə)ns	n. 明显, 明白, 清楚, 显著(的情况)；痕迹, 迹象；形迹；象征, 征兆, 显示(of)	vt. 使明显, 使明白；显示, 显出；表明：；证实, 证明；作为…的证据：
-evidences	10	ˈevidənsiz	n. 证词( evidence的名词复数 ); 证据; 迹象; 明显
+evidences	1	ˈevidənsiz	n. 证词( evidence的名词复数 ); 证据; 迹象; 明显
 evident	3	'evidәnt	a. 显然的, 明显的
 evidential	8	.evi'denʃәl	a. 证据的, 可作证据的, 提供证据的
 evidentiary	7	,evi'denʃәri	a. 证据的, 根据证据的
@@ -6712,19 +6712,19 @@ evildoers	10	ˈi:vidu:əz	n. （尤指经常）为恶者, 做坏事的人( evild
 evildoing	10	'i:vl'du:iŋ	n. 恶行, 做坏事
 evilly	9	'i:vli	adv. 邪恶地
 evilness	10	'i:vəlnəs	n. 恶的, 邪恶的, 有害的
-evils	10	ˈi:vəlz	n. 邪恶, 罪恶, 祸害( evil的复数形式 )
+evils	3	ˈi:vəlz	n. 邪恶, 罪恶, 祸害( evil的复数形式 )
 evince	7	i'vins	vt. 表明(感情等), 表示出(特性等)
-evinced	10	ɪˈvɪnst	v. 表明, 标示( evince的过去式和过去分词 )
-evinces	10	ɪˈvɪnsiz	v. 表明, 标示( evince的第三人称单数 )
+evinced	7	ɪˈvɪnst	v. 表明, 标示( evince的过去式和过去分词 )
+evinces	7	ɪˈvɪnsiz	v. 表明, 标示( evince的第三人称单数 )
 evincible	10	i'vinsәbl	a. 可表明的, 可证明的
-evincing	10	ɪˈvɪnsɪŋ	v. 表明, 标示( evince的现在分词 )
+evincing	7	ɪˈvɪnsɪŋ	v. 表明, 标示( evince的现在分词 )	vt. 表明(感情等), 表示出(特性等)
 evincive	10	i'vinsiv	a. 证明性的, 显示的
 evipal	10	'evipæl	依维派, 环己烯巴比妥钠
 evirate	10	'i:vireit	vt. 阉割, 使柔弱
 eviscerate	7	i'visәreit	vt. 取出内脏, 除去精华, 切除(病人)器官	vi. (因手术不良)内脏凸出
-eviscerated	10	ɪˈvɪsəˌreɪtid	v. 切除…的内脏( eviscerate的过去式和过去分词 )
-eviscerates	10	ɪˈvɪsəˌreɪts	v. 切除…的内脏( eviscerate的第三人称单数 )
-eviscerating	10	ɪˈvɪsəˌreɪtɪŋ	v. 切除…的内脏( eviscerate的现在分词 )
+eviscerated	7	ɪˈvɪsəˌreɪtid	v. 切除…的内脏( eviscerate的过去式和过去分词 )
+eviscerates	7	ɪˈvɪsəˌreɪts	v. 切除…的内脏( eviscerate的第三人称单数 )
+eviscerating	7	ɪˈvɪsəˌreɪtɪŋ	v. 切除…的内脏( eviscerate的现在分词 )
 evisceration	9		[医] 去脏术, 脏器除去术
 evisite	10	'evi,sait	霓闪光岗正长岩
 evita	9	e'vi:tɑ:	n. 埃维塔(f.)
@@ -6733,7 +6733,7 @@ evite	10	i'vait	v. <古>避开,回避
 evjite	10	'ev,dʒait	角闪石辉长岩
 evocable	10	'evәkәbl	a. 可唤出的, 可唤起的, 可引起的
 evocation	7	.evә'keiʃәn	n. 唤出, 招魂, 唤起	[医] 启发作用(唤起形态形成的潜势力)
-evocations	10	ˌevəuˈkeiʃənz	n. 唤出, 唤起, 招魂( evocation的复数形式 )
+evocations	7	ˌevəuˈkeiʃənz	n. 唤出, 唤起, 招魂( evocation的复数形式 )
 evocative	6	i'vɒkәtiv	a. 唤出...的, 唤起...的
 evocatively	9		唤起地（evocative的副词形式）
 evocator	10	'evәkeitә	n. 唤起人,招魂者, [生]唤起物,诱发物
@@ -6745,8 +6745,8 @@ evodone	10	'evәdәun	二氢二甲基苯并呋喃酮, 吴茱萸酮
 evoke	4	i'vәuk	vt. 唤起, 引起, 召(魂)	[法] 提审, 移送
 evoke an echo	4		引起反响
 evoke response in	4		在…中引起反响
-evokes	10	iˈvəuks	v. 产生, 引起, 唤起( evoke的第三人称单数 )
-evoking	10	iˈvəukɪŋ	v. 产生, 引起, 唤起( evoke的现在分词 )
+evokes	4	iˈvəuks	v. 产生, 引起, 唤起( evoke的第三人称单数 )
+evoking	4	iˈvəukɪŋ	v. 产生, 引起, 唤起( evoke的现在分词 )
 evolute	10	'i:vәlu:t	n. 渐屈线	a. 展开的, 反卷的
 evolution	3	.i:vә'lu:ʃәn	n. 进化, 发展, 进展, (气体)放出, 开方	[医] 进化, 演化, 旋出
 evolutional	10	.i:vә'lu:ʃәnl	a. 进化的, 进展的
@@ -6763,10 +6763,10 @@ evolvate	10	i'vɔlveit	无菌托的
 evolve	3	i'vɒlv	vi. 进展, 进化, 展开	vt. 使发展, 使推断出, 使进化
 evolve from	3		由...进化
 evolve into	3		进化成,渐渐发展成
-evolved	7		n. 进化了的
+evolved	3		n. 进化了的
 evolvent	10	i'vɔlvәnt	渐开线, 切展线
-evolves	10	iˈvɔlvz	v. 演变, 进化( evolve的第三人称单数 ); （动植物等 ）进化, 进化形成
-evolving	6		a. 展开的；进化的
+evolves	3	iˈvɔlvz	v. 演变, 进化( evolve的第三人称单数 ); （动植物等 ）进化, 进化形成
+evolving	3		a. 展开的；进化的
 evonymus	10	e'vɔnimәs	n. 卫矛属植物[见EUONYMUS]
 evorsion	10	e'vɔ:ʃәn	[地质]涡流侵蚀
 evosin	10	e'vәusin	茱萸地衣素
@@ -6787,9 +6787,9 @@ ewe-necked	10	'ju:nekt	a. (犬马)颈部细长而凹陷的
 ewelease	10	'ju:,li:z	n. 母羊牧地
 ewen	8		n. (Ewen)人名；(德)埃文
 ewer	8	'ju:ә	n. (有柄的)大口水壶, 花瓶状水罐
-ewers	10	ˈju:əz	n. 大口水壶, 水罐( ewer的复数形式 )
+ewers	8	ˈju:əz	n. 大口水壶, 水罐( ewer的复数形式 )	n. (有柄的)大口水壶, 花瓶状水罐
 ewery	10	'ju:әri	n. 有水罐毛巾的房, 做粗活的小房
-ewes	10	ju:z	abbr. electronic warfare evaluation simulator 电子战评估模拟器	n. 母羊( ewe的复数形式 )
+ewes	6	ju:z	abbr. electronic warfare evaluation simulator 电子战评估模拟器	n. 母羊( ewe的复数形式 )
 ewigkeit	10	'eivi^kait	<德>n.永恒
 ewing	7		n. 尤因（男子名）；尤英（美国新泽西州西部一县属区）；尤文氏肉瘤
 ]=])
@@ -6819,28 +6819,28 @@ ex-voto	10	'eksv'əʊtəʊ	n. 还愿物, 谢恩奉献物
 ex-wife	10	'ekswaɪf	n. 前妻
 exa	10	'eksә	千兆兆, 艾(克沙)(=10的15次方), 穰(=10的18次方)
 exacerbate	5	ek'sæsәbeit	vt. 使恶化, 使增剧, 激怒, 使加剧
-exacerbated	10	ɪgˈzæsəˌbeɪtid	v. 使恶化, 使加重( exacerbate的过去式和过去分词 )
-exacerbates	10	ɪgˈzæsəˌbeɪts	n. 使恶化, 使加重( exacerbate的名词复数 )	v. 使恶化, 使加重( exacerbate的第三人称单数 )
-exacerbating	10	ɪgˈzæsəˌbeɪtɪŋ	v. 使恶化, 使加重( exacerbate的现在分词 )
+exacerbated	5	ɪgˈzæsəˌbeɪtid	v. 使恶化, 使加重( exacerbate的过去式和过去分词 )
+exacerbates	5	ɪgˈzæsəˌbeɪts	n. 使恶化, 使加重( exacerbate的名词复数 )	v. 使恶化, 使加重( exacerbate的第三人称单数 )
+exacerbating	5	ɪgˈzæsəˌbeɪtɪŋ	v. 使恶化, 使加重( exacerbate的现在分词 )
 exacerbation	8	ek.sæsә'beiʃәn	n. 恶化, 增剧, 激怒	[医] 加重, 转剧
 exacrinous	10	,i^'zækrinәs	外分泌的
 exact	3	ig'zækt	a. 精确的, 准确的, 精密的	vt. 强求, 急需
 exact attention	3		需要注意
 exacta	10	i^'zæktә	n. <美><加拿大>(赛马或跑狗中的)正序连赢
 exactable	10	ig'zæktәbl	a. 可强取的, 可强求而得到的
-exacting	6	ig'zæktiŋ	a. 苛求的, 吃力的
+exacting	3	ig'zæktiŋ	a. 苛求的, 吃力的
 exaction	8	ig'zækʃәn	n. 勒索, 苛求, 强索之物	[法] 勒索, 榨取, 强取
 exactitude	8	ig'zæktitju:d	n. 正确(性), 精密, 精确(性), 严格
 exactly	1	i^'zæktli	adv. 确切地, 精确地, 恰好, 完全地, 确实, 恰恰正是, 确实如此
 exactness	8	ig'zæktnis	n. 正确, 精确
 exactor	10	ig'zæktә	n. 勒索者, 强要者, 强征(捐税)的人	[法] 勒索者, 榨取者, 税捐徵收者
-exacts	10	iɡˈzækts	v. 要求( exact的第三人称单数 ); 苛求; 迫使; 强迫
+exacts	3	iɡˈzækts	v. 要求( exact的第三人称单数 ); 苛求; 迫使; 强迫
 exafference	10	i^'zæfәrәns	外传入感觉
 exaggerate	4	ig'zædʒәreit	v. 夸大, 夸张
-exaggerated	5	ig'zædʒәreitid	a. 夸大的, 夸张的, 言过其实的
+exaggerated	4	ig'zædʒәreitid	a. 夸大的, 夸张的, 言过其实的
 exaggeratedly	8	ig'zædʒəreitidli	adv. 夸张地
-exaggerates	10	iɡˈzædʒəreits	n. （使）扩大( exaggerate的名词复数 ); （使）增加; 夸大; 夸张	v. （使）扩大( exaggerate的第三人称单数 ); （使）增加; 夸大; 夸张
-exaggerating	10	iɡˈzædʒəreitɪŋ	v. （使）扩大( exaggerate的现在分词 ); （使）增加; 夸大; 夸张
+exaggerates	4	iɡˈzædʒəreits	n. （使）扩大( exaggerate的名词复数 ); （使）增加; 夸大; 夸张	v. （使）扩大( exaggerate的第三人称单数 ); （使）增加; 夸大; 夸张
+exaggerating	4	iɡˈzædʒəreitɪŋ	v. （使）扩大( exaggerate的现在分词 ); （使）增加; 夸大; 夸张
 exaggeration	5	ig.zædʒә'reiʃәn	n. 夸张, 夸大的事物, 夸大之词
 exaggerative	10	ig'zædʒәrәtiv	a. 夸张的, 夸大的
 exaggeratively	10	igˊzædʒәrәtivli	adv. 夸张地
@@ -6853,10 +6853,10 @@ exalt	7	ig'zɒ:lt	vt. 提升, 提高, 赞扬, 使得意	vi. 使人兴奋, 使人
 exaltation	7	.egzɒ:l'teiʃәn	n. 提升, 提高, 得意洋洋	[医] [异常]兴奋, 激越
 exalted	7	ig'zɒ:ltid	a. 高尚的, 尊贵的, 高位的, 兴奋的
 exaltedly	10	igˊzɒːltidli	adv. 得意忘形地
-exalting	10	ɪg'zɔ:ltɪŋ	v. 赞扬( exalt的现在分词 ); 歌颂; 提升; 提拔
+exalting	7	ɪg'zɔ:ltɪŋ	v. 赞扬( exalt的现在分词 ); 歌颂; 提升; 提拔
 exaltolide	10	i^'zɔltә,laid	环十五内脂
 exaltone	10	i^'zɔltәun	环十五烷酮
-exalts	10	ɪgˈzɔ:lts	v. 赞扬( exalt的第三人称单数 ); 歌颂; 提升; 提拔
+exalts	7	ɪgˈzɔ:lts	v. 赞扬( exalt的第三人称单数 ); 歌颂; 提升; 提拔
 exam	4	ig'zæm	n. 考试, 测验
 exam paper	4	iɡˈzæm ˈpeipə	（英）试卷，试题册; （美）答题纸
 examen	9	ig'zeimәn	n. 考试, 批判性的研究, 良心反省
@@ -6866,22 +6866,22 @@ examinate	10	i^'zæmineit	n. 受验查者, 应讯者
 examination	2	ig.zæmi'neiʃәn	n. 考试, 测验, 审查	[医] 检查, 诊察
 examination paper	2		考卷
 examinationism	10	i^,zæmi'neiʃәnizәm	n. 主张考试制度者, 考试论者
-examinations	10	iɡˌzæmiˈneiʃənz	n. 检查( examination的复数形式 ); 考试; 考查; 试题
+examinations	2	iɡˌzæmiˈneiʃənz	n. 检查( examination的复数形式 ); 考试; 考查; 试题
 examinator	10	i^'zæmineitә(r)	n. 检查人, 审查人, 主考人
 examinatorial	10	i^,zæminә'tɔ:riәl	a. 检查的, 考试的, 审查的	n. 主考人
 examine	2	ig'zæmin	v. 检查, 调查, 考试
-examined	8		a. 验讫；检查过的
+examined	2		a. 验讫；检查过的
 examinee	9	ig.zæmi'ni:	n. 受试人, 应试者	[法] 受审人, 接受讯问者, 接受考试者
 examiner	5	ig'zæminә	n. 检查人, 审查人, 主考者	[化] 检验人; 验收员
-examiners	10	ɪɡ'zæmɪnəz	n. 主考者( examiner的复数形式 )
-examines	10	iɡˈzæminz	v. 仔细检查( examine的第三人称单数 ); 考试; 审查
-examining	7		[法] 审查的, 审讯的, 考试的
+examiners	5	ɪɡ'zæmɪnəz	n. 主考者( examiner的复数形式 )	n. 检查人, 审查人, 主考者	[化] 检验人; 验收员
+examines	2	iɡˈzæminz	v. 仔细检查( examine的第三人称单数 ); 考试; 审查
+examining	2		[法] 审查的, 审讯的, 考试的
 example	1	ig'zæmpl	n. 例子, 样本, 实例	[化] 实例
 exampled	10	ɪg'zɑːmp(ə)l; eg-	n. 例子；榜样	vt. 作为…的例子；为…做出榜样	vi. 举例
-examples	8		n. 例子；列证（example的复数形式）
+examples	1		n. 例子；列证（example的复数形式）	n. 例子, 样本, 实例	[化] 实例
 exampling	10	i^'zɑ:mpliŋ	取样, 抽样
 examplum	10	i^'zemplәm	(中世纪布道时讲的)劝喻[说教]性故事
-exams	8		n. 考试；检查（exam的复数）
+exams	4		n. 考试；检查（exam的复数）	n. 考试, 测验
 exangia	10	ek'sændʒiә	血管扩张
 exania	10	ek'seiniә	脱肛
 exanimate	10	ig'zænimit	a. 已死的, 无生气的
@@ -6906,11 +6906,11 @@ exarillate	10	'ekserilit	无假种皮的
 exaristate	10	eksә'ristit	无芒的
 exarthrima	10	,eksɑ:'θrimә	关节脱位
 exasperate	6	ig'zæspәreit	vt. 使恼怒, 激怒, 恶化	a. 糙面的, 恼怒的, 激怒的
-exasperated	7	ɪgˈzæspəreɪtɪd	a. 愤怒的, 恼火的	v. 使恼怒, 激怒, 恶化(exasperate的过去式)
+exasperated	6	ɪgˈzæspəreɪtɪd	a. 愤怒的, 恼火的	v. 使恼怒, 激怒, 恶化(exasperate的过去式)
 exasperatedly	9		adv. exasperated的变形
 exasperater	10	i^'zæspәreitә(r)	n. 触怒他人者, 惹人生气者
-exasperates	10	ɪgˈzæspəˌreɪts	n. 激怒, 触怒( exasperate的名词复数 )	v. 激怒, 触怒( exasperate的第三人称单数 )
-exasperating	8	ig'zæspәreitiŋ	a. 使人恼怒的, 激怒人的
+exasperates	6	ɪgˈzæspəˌreɪts	n. 激怒, 触怒( exasperate的名词复数 )	v. 激怒, 触怒( exasperate的第三人称单数 )
+exasperating	6	ig'zæspәreitiŋ	a. 使人恼怒的, 激怒人的
 exasperation	6	ig.zæspә'reiʃәn	n. 恼怒, 恼怒的原因
 exasperator	10	i^'zæspәreitә(r),-'zɑ:s-	n. 触怒他人者, 惹人生气者
 exaspidean	10	ɪɡzæs'paɪdɪən	跗骨鞘
@@ -6924,28 +6924,28 @@ excardination	10	,ekskɑ:di'neiʃәn	n. 将一传教士由某一主教辖区调�
 excarnate	10	'ekskɑ:nət	v. 剥除肉质, 免去肉体
 excathedra	10	,ekskә'θi:drә	[拉]有权威, 有权力(尤指教皇的诏书)
 excavate	5	'ekskәveit	v. 挖空, 挖出, 凿通
-excavated	8	ˈekskəˌveɪtid	v. 挖掘( excavate的过去式和过去分词 ); 开凿; 挖出; 发掘
-excavates	10	ˈekskəˌveɪts	v. 挖掘( excavate的第三人称单数 ); 开凿; 挖出; 发掘
+excavated	5	ˈekskəˌveɪtid	v. 挖掘( excavate的过去式和过去分词 ); 开凿; 挖出; 发掘
+excavates	5	ˈekskəˌveɪts	v. 挖掘( excavate的第三人称单数 ); 开凿; 挖出; 发掘
 excavation	4	.ekskә'veiʃәn	n. 挖掘, 发掘, 挖掘的洞	[医] 陷凹, 挖除
-excavations	10	ˌekskəˈveɪʃənz	n. 挖掘( excavation的复数形式 ); 开凿; 开凿的洞穴（或山路等）; （发掘出来的）古迹
+excavations	4	ˌekskəˈveɪʃənz	n. 挖掘( excavation的复数形式 ); 开凿; 开凿的洞穴（或山路等）; （发掘出来的）古迹
 excavator	7	'ekskәveitә	n. 开凿者, 开凿机, 挖土机	[医] 挖器, 剜器
-excavators	10	'ekskəveɪtəz	n. 开凿者, 发掘者( excavator的复数形式 ); 挖掘机
+excavators	7	'ekskəveɪtəz	n. 开凿者, 发掘者( excavator的复数形式 ); 挖掘机
 exceed	3	ik'si:d	vt. 超过, 超越, 胜过	vi. 超过其他
 exceed in	3		在...方面超过
 exceedance	10	ik'si:dəns	n. [统计] 超过数
 exceedances	10	ik'si:dəns	n. [统计] 超过数
-exceeding	10	ik'si:diŋ	a. 超越的, 非常的, 极度的
+exceeding	3	ik'si:diŋ	a. 超越的, 非常的, 极度的
 exceedingly	5	ik'si:diŋli	adv. 极端地, 极度地, 非常
-exceeds	10	ikˈsi:dz	v. 超过( exceed的第三人称单数 ); 超越; （在数量和质量等方面）胜过; 越过…的界限
+exceeds	3	ikˈsi:dz	v. 超过( exceed的第三人称单数 ); 超越; （在数量和质量等方面）胜过; 越过…的界限
 excel	5	ik'sel	vt. 胜过, 优于, 擅长	vi. 胜过其他
 excel at	5	ikˈsel æt	（在某一活动方面）表现杰出, 擅长于（某项活动）
 excel in	5		在...方面擅长
 excellence	4	'ekslәns	n. 优秀, 卓越, 优点
-excellencies	10	ˈeksələnsi:z	n. (X-)阁下（对大使、大臣、总督、主教等的尊称）( excellency的名词复数 ); 优点, 美德
+excellencies	8	ˈeksələnsi:z	n. (X-)阁下（对大使、大臣、总督、主教等的尊称）( excellency的名词复数 ); 优点, 美德
 excellency	8	'ekslәnsi	n. 优点, 阁下
 excellent	2	'ekslәnt	a. 优良的, 杰出的, 出色的
 excellently	7		adv. 极好地；优异地
-excels	10	ikˈselz	v. 优于, 擅长( excel的第三人称单数 ); 胜过平时
+excels	5	ikˈselz	v. 优于, 擅长( excel的第三人称单数 ); 胜过平时
 excelsin	10	'ekslsin	巴西果蛋白
 excelsior	8	ek'selsiɒ:	a. 不断向上的, 精益求精的	n. 细刨花
 excementosis	10	,iksә,men'tәusis	牙骨质增生
@@ -6956,8 +6956,8 @@ excentricity	10	,eksen'trisiti	偏心率, 偏心距
 except	2	ik'sept	vt. 除, 除外	vi. 反对	prep. 除了...之外, 若不是, 除非	conj. 只是
 except to	2		反对…,对…提出异议
 exceptant	10	ek'septәnt	n. 例外者	a. 例外的, 以外的
-excepted	9		a. 除...之外
-excepting	8	ik'septiŋ	prep. 除...外, 要不是, 只是
+excepted	2		a. 除...之外
+excepting	2	ik'septiŋ	prep. 除...外, 要不是, 只是
 exception	3	ik'sepʃәn	n. 例外, 除外, 异议	[计] 例外; 异常
 exceptionability	10	ik,sepʃənə'biləti	n. exceptionable的变形
 exceptionable	8	ik'sepʃәnәbl	a. 可反对的, 可抗议的
@@ -6968,13 +6968,13 @@ exceptionally	4		adv. 特殊地；异常地；例外地
 exceptioner	10	ɪk'sepʃ(ə)n; ek-	n. 除外, 例外；排除在外, 不包括在内；被排除在外的事物；尤指
 exceptious	10	ek'sepʃәs	a. 好反对的, 容易生气的
 exceptive	10	ik'septiv	a. 例外的, 特殊的, 吹毛求疵的	[法] 例外的, 特殊的
-excepts	10	ikˈsepts	v. 略去( except的第三人称单数 ); 不计; 把…作为例外; 把…除外
+excepts	2	ikˈsepts	v. 略去( except的第三人称单数 ); 不计; 把…作为例外; 把…除外
 excernent	10	ik'sә:nәnt	排泄的, 促排泄的
 excerpt	4	'eksә:pt	n. 摘录	v. 引用, 摘录
 excerpta	10	ek's\\\\:ptә	n. 摘要, 节录
-excerpted	9	'eksɜːpt	n. 摘录, 引用	vt. 引用, 摘录	vi. 摘录, 引用
+excerpted	4	'eksɜːpt	n. 摘录, 引用	vt. 引用, 摘录	vi. 摘录, 引用
 excerpter	10	ek'sə:ptə	n. 摘录者, 选录者, 节录者；引述者
-excerpting	10	'eksɜːpt	n. 摘录, 引用	vt. 引用, 摘录	vi. 摘录, 引用
+excerpting	4	'eksɜːpt	n. 摘录, 引用	vt. 引用, 摘录	vi. 摘录, 引用
 excerption	10	ek'sә:pʃәn	n. 摘, 选录, 抄录
 excerptor	10	ek'sɜːp tə	n. 摘录者, 选录者；引述者
 excess	4	ik'ses	n. 过度, 剩于, 超过, 超额	a. 过量的, 额外的
@@ -6990,10 +6990,10 @@ exchange with	2		v. 与…交换
 exchangeability	10	iks,tʃindʒә'biliti	n. 可交换性
 exchangeable	9	iks'tʃeindʒәbl	a. 可交换的, 可兑换的, 可替换的
 exchangeably	10	ɪks'tʃeɪndʒəblɪ	adv. 更换地；交换地；兑换地
-exchanged	8	iksˈtʃeindʒd	v. 换回( exchange的过去式和过去分词 ); 交换, 替换; 进行易货贸易, 作物物交换; [金融业]（货币）交换
+exchanged	2	iksˈtʃeindʒd	v. 换回( exchange的过去式和过去分词 ); 交换, 替换; 进行易货贸易, 作物物交换; [金融业]（货币）交换
 exchangee	10	iks'tʃeindʒi:	n. 被交换者, 交换的学生
 exchanger	7	iks'tʃeindʒә	n. 交换器	[计] 交换程序, 交换器
-exchangers	10	iks'tʃeindʒə	n. 交换器；交易所；交换程序
+exchangers	7	iks'tʃeindʒə	n. 交换器；交易所；交换程序
 exchequer	4	iks'tʃekә	n. (英国)财政部, 国库	[法] 国库, 财源, 财政法院
 exchequered	10	iks'tʃekə; eks-	n. 英国财政部；英国国家银行资金
 exchequering	10	iks'tʃekə; eks-	n. 英国财政部；英国国家银行资金
@@ -7003,9 +7003,9 @@ excind	10	ik'sind	(=excindate)角切的
 excipulum	10	ɪk'sɪpjʊləm	囊盘被
 excisable	10	ek'saizәbl	a. 应纳税的, 可割取的
 excise	5	ek'saiz	n. (烟、酒等)消费税, 货物税, 国产税	vt. 切除
-excised	8		离体的；切离的
+excised	5		离体的；切离的
 exciseman	10	ek'saizmәn	n. 收税官	[法] 收税官
-excises	10	ˈekˌsaɪziz	n. 国内货物税, 消费税( excise的名词复数 )	v. 切除, 删去( excise的第三人称单数 )
+excises	5	ˈekˌsaɪziz	n. 国内货物税, 消费税( excise的名词复数 )	v. 切除, 删去( excise的第三人称单数 )
 excision	7	ek'siʒәn	n. 切除, 删除, 切除之物	[医] 切除术
 excisional	9	ɪk'sɪʒənəl	[医]adj.切除的
 excitability	9	ik.saitә'biliti	n. 易兴奋性, 兴奋性, 激动性	[医] 应激性, 刺激感受性, 兴奋性
@@ -7020,9 +7020,9 @@ excite amusement	4		引起兴趣
 excited	3	ik'saitid	a. 兴奋的, 已励磁的, 已激发的, 激昂的, 激动的
 excitedly	6	ik'saitidli	adv. 兴奋地
 excitement	3	ik'saitmәnt	n. 刺激, 兴奋	[医] 兴奋, 激动
-excitements	10	ikˈsaitmənts	n. 兴奋, 激动( excitement的复数形式 ); 令人兴奋的事
+excitements	3	ikˈsaitmənts	n. 兴奋, 激动( excitement的复数形式 ); 令人兴奋的事
 exciter	10	ik'saitә	n. 刺激者, 激励者, 刺激物	[化] 励磁机
-excites	10	ikˈsaits	v. 使兴奋( excite的第三人称单数 ); 激发; 刺激; 使紧张不安
+excites	4	ikˈsaits	v. 使兴奋( excite的第三人称单数 ); 激发; 刺激; 使紧张不安
 exciting	3	ik'saitiŋ	a. 令人兴奋的, 刺激的	[电] 激磁
 excitingly	9	ik'saitiŋli	adv. 刺激地；振奋人心地
 excitive	10	'ɪksɪtɪv	a. 刺激性的, 使刺激的
@@ -7037,11 +7037,11 @@ exclaim	4	iks'kleim	v. 大叫, 呼喊, 大声叫
 exclaim against	4		表示强烈不赞成,指责
 exclaim at	4		对…表示惊奇
 exclaim over	4		感叹
-exclaimed	10	iksˈkleimd	vt. exclaim的过去式	v. 呼喊, 惊叫, 大声说( exclaim的过去式和过去分词 )
-exclaiming	10	iksˈkleimɪŋ	v. 呼喊, 惊叫, 大声说( exclaim的现在分词 )
-exclaims	10	iksˈkleimz	v. 呼喊, 惊叫, 大声说( exclaim的第三人称单数 )
+exclaimed	4	iksˈkleimd	vt. exclaim的过去式	v. 呼喊, 惊叫, 大声说( exclaim的过去式和过去分词 )
+exclaiming	4	iksˈkleimɪŋ	v. 呼喊, 惊叫, 大声说( exclaim的现在分词 )
+exclaims	4	iksˈkleimz	v. 呼喊, 惊叫, 大声说( exclaim的第三人称单数 )
 exclamation	6	.eksklә'meiʃәn	n. 惊呼, 激烈言词, 惊叹词
-exclamations	10	ˌekskləˈmeɪʃənz	n. 呼喊( exclamation的复数形式 ); 感叹; 感叹语; 感叹词
+exclamations	6	ˌekskləˈmeɪʃənz	n. 呼喊( exclamation的复数形式 ); 感叹; 感叹语; 感叹词
 exclamative	10	eks'klæmәtiv	a. <古>=exclamatory
 exclamatory	9	ik'sklæmәtәri	a. 感叹的, 惊叹的
 exclave	10	'ekskleiv	n. 位于外国土地的领土
@@ -7049,22 +7049,22 @@ exclosure	10	iks'klәuʒә	n. 围地
 excludability	10	ɪks,kluːdə'bɪlətɪ	n. 排他性
 excludable	10	iks'klu:dəbl	a. 排他性的；不包括在内的
 exclude	2	iks'klu:d	vt. 除外, 排除, 排斥	[医] 除外(诊断)
-excluded	7	iksˈklu:did	v. 排除, 不包括在内( exclude的过去式和过去分词 )
+excluded	2	iksˈklu:did	v. 排除, 不包括在内( exclude的过去式和过去分词 )
 excluder	9	iks'klu:dә	排除器
-excludes	10	iksˈklu:dz	v. 排除, 不包括在内( exclude的第三人称单数 )
-excluding	5		prep. 把...排除在外, 不包括..., 不计...
+excludes	2	iksˈklu:dz	v. 排除, 不包括在内( exclude的第三人称单数 )
+excluding	2		prep. 把...排除在外, 不包括..., 不计...
 exclusion	4	ik'sklu:ʒәn	n. 排除, 除外, 逐出	[医] 排除, 除外, 分离术
 exclusion zone	4	ɪkˈsklu:ʒən zəun	n. 禁区
 exclusionary	7	ɪkˈsklu:ʒənri	a. <正>排斥（性）的, 排除在外的
 exclusionism	10	ik'sklu:ʒәnizәm	n. 排外主义
 exclusionist	10	ik'sklu:ʒәnist	n. 排外主义的, 排外主义者
-exclusions	10	ɪksk'lu:ʒnz	n. 不包括的项目：如接受服务项目是由投保以前已患有的疾病或伤害引致的
+exclusions	4	ɪksk'lu:ʒnz	n. 不包括的项目：如接受服务项目是由投保以前已患有的疾病或伤害引致的
 exclusive	3	ik'sklu:siv	a. 排外的, 独占的, 唯一的	[计] 独占的
 exclusive law	3		专利法
 exclusive of	3		除...外, 不包括
 exclusively	3	ik'sklu:sivli	adv. 排他地, 仅仅, 专门, 只, 仅, 唯一地, 专有地
 exclusiveness	8	ik'sklu:sivnis	n. 排外性；排他性；独占
-exclusives	10	iksˈklu:sivz	n. 独家新闻( exclusive的复数形式 ); 专有物; 独家经营的产品（或项目、设计等）; 排外者
+exclusives	3	iksˈklu:sivz	n. 独家新闻( exclusive的复数形式 ); 专有物; 独家经营的产品（或项目、设计等）; 排外者
 exclusivism	9	iks'klu:sivizәm	n. 排他主义, 排外主义
 exclusivist	10	iks'klu:sivist	n. 排外主义者, 排他主义者
 exclusivistic	10	ɪksklu:sɪ'vɪstɪk	排他主义的
@@ -7072,24 +7072,24 @@ exclusivity	7	,eksklu:'siviti	[经] 独占
 exclusory	10	ek'skluːsərɪ	a. 排斥的, 排他的
 excochleation	10	,ikskә'kli:ʃәn	(=curettement)刮除术
 excogitate	8	eks'kɒdʒiteit	vt. 想出, 研究出, 设计, 发明
-excogitated	10	ɪkˈskɔdʒɪˌteɪtid	v. 想出( excogitate的过去式和过去分词 ); 设计出; 图谋; 算计
-excogitates	10	ɪkˈskɔdʒɪˌteɪts	v. 想出( excogitate的第三人称单数 ); 设计出; 图谋; 算计
-excogitating	10	ɪkˈskɔdʒɪˌteɪtɪŋ	v. 想出( excogitate的现在分词 ); 设计出; 图谋; 算计
+excogitated	8	ɪkˈskɔdʒɪˌteɪtid	v. 想出( excogitate的过去式和过去分词 ); 设计出; 图谋; 算计
+excogitates	8	ɪkˈskɔdʒɪˌteɪts	v. 想出( excogitate的第三人称单数 ); 设计出; 图谋; 算计
+excogitating	8	ɪkˈskɔdʒɪˌteɪtɪŋ	v. 想出( excogitate的现在分词 ); 设计出; 图谋; 算计
 excogitation	10	eks,kɔdʒi'teiʃәn	n. 想出, 方案, 计策, 计划, 设法, 设计
 excommunicable	10	,ekskә'mju:nikәbl	a. 可革出教会的, 应革出教会的
 excommunicant	10	,ekskә'mju:nikәnt	n. 被革出教会的人
 excommunicate	8	.ekskә'mju:nikeit	vt. 开除...教籍, 逐出教会	a. 被逐出教会的	n. 被逐出教会的人
-excommunicated	9	ˌekskəˈmju:nɪˌkeɪtid	v. 开除…的教籍, 把…逐出教会( excommunicate的过去式和过去分词 )
-excommunicates	10	ˌekskəˈmju:nɪˌkeɪts	n. 开除…的教籍, 把…逐出教会( excommunicate的名词复数 )	v. 开除…的教籍, 把…逐出教会( excommunicate的第三人称单数 )
-excommunicating	10	ˌekskəˈmju:nɪˌkeɪtɪŋ	v. 开除…的教籍, 把…逐出教会( excommunicate的现在分词 )
+excommunicated	8	ˌekskəˈmju:nɪˌkeɪtid	v. 开除…的教籍, 把…逐出教会( excommunicate的过去式和过去分词 )
+excommunicates	8	ˌekskəˈmju:nɪˌkeɪts	n. 开除…的教籍, 把…逐出教会( excommunicate的名词复数 )	v. 开除…的教籍, 把…逐出教会( excommunicate的第三人称单数 )
+excommunicating	8	ˌekskəˈmju:nɪˌkeɪtɪŋ	v. 开除…的教籍, 把…逐出教会( excommunicate的现在分词 )
 excommunication	8	'ekskә,mju:ni'keiʃәn	n. 开除教籍, 逐出教会	[法] 开除, 逐出教会
-excommunications	10	'ekskə,mju:ni'keiʃən	n. 逐出教会
+excommunications	8	'ekskə,mju:ni'keiʃən	n. 逐出教会
 excommunicatory	10	-kәtәri	a. 开除的, 逐出教会的
 excoriable	10	ek'skɔːrɪəbl	a. 应受谴责的, 可非难的
 excoriate	7	ek'skɒ:rieit	vt. 剥皮, 擦破皮肤, 严厉的责难
-excoriated	10	ɪkˈskɔ:ri:ˌeɪtid	v. 擦伤( excoriate的过去式和过去分词 ); 擦破（皮肤）; 剥（皮）; 严厉指责
-excoriates	10	ɪkˈskɔ:ri:ˌeɪts	v. 擦伤( excoriate的第三人称单数 ); 擦破（皮肤）; 剥（皮）; 严厉指责
-excoriating	10	ɪkˈskɔ:ri:ˌeɪtɪŋ	v. 擦伤( excoriate的现在分词 ); 擦破（皮肤）; 剥（皮）; 严厉指责
+excoriated	7	ɪkˈskɔ:ri:ˌeɪtid	v. 擦伤( excoriate的过去式和过去分词 ); 擦破（皮肤）; 剥（皮）; 严厉指责
+excoriates	7	ɪkˈskɔ:ri:ˌeɪts	v. 擦伤( excoriate的第三人称单数 ); 擦破（皮肤）; 剥（皮）; 严厉指责
+excoriating	7	ɪkˈskɔ:ri:ˌeɪtɪŋ	v. 擦伤( excoriate的现在分词 ); 擦破（皮肤）; 剥（皮）; 严厉指责
 excoriation	9	.ekskɒ:ri'eiʃәn	n. 表皮脱落, 严厉责难, 苛责	[医] 表皮脱落
 excorticate	10	eks'kɔ:tikeit	vt.剥去…的外皮(或硬壳)
 excortication	10	ek,skɔ:ti'keiʃən	n. excorticate的变形
@@ -7097,22 +7097,22 @@ excrement	7	'ekskrimәnt	n. 排泄, 大便	[医] 粪便
 excremental	10	,ekskrә'mentәl	a. 排泄物的, 粪便的
 excrementitious	10	,ekskrә,men'tiʃәs	a. 粪便的, 排泄物的
 excrescence	8	ik'skresns	n. 瘤, 赘生物, 自然长出物(如指甲、头发)	[医] 赘生物, 赘疣
-excrescences	10	iksˈkresnsiz	n. 瘤, 赘生物( excrescence的复数形式 )
+excrescences	8	iksˈkresnsiz	n. 瘤, 赘生物( excrescence的复数形式 )
 excrescency	10	iks'kresәnsi	n. 赘生物, 瘤, 赘疣
 excrescent	10	ik'skresnt	a. 多余的, 赘音的, 外加音的	[医] 赘疣样的, 赘生物的
 excrescential	10	,ekskri'senʃəl	a. excrescence的变形
 excreta	9	ek'skri:tә	n. 排泄物	[医] 排泄物, 分泌物
 excrete	7	ek'skri:t	vt. 排泄, 分泌	[医] 排泄, 分泌
-excreted	10	ɪkˈskri:tid	v. 排除( excrete的过去式和过去分词 ); 排泄; 分泌; 排出
-excretes	10	ɪkˈskri:ts	v. 排除( excrete的第三人称单数 ); 排泄; 分泌; 排出
+excreted	7	ɪkˈskri:tid	v. 排除( excrete的过去式和过去分词 ); 排泄; 分泌; 排出
+excretes	7	ɪkˈskri:ts	v. 排除( excrete的第三人称单数 ); 排泄; 分泌; 排出
 excretin	10	iks'kri:tin	排泄素
-excreting	10	ɪkˈskri:tɪŋ	v. 排除( excrete的现在分词 ); 排泄; 分泌; 排出
+excreting	7	ɪkˈskri:tɪŋ	v. 排除( excrete的现在分词 ); 排泄; 分泌; 排出
 excretion	6	ek'skri:ʃәn	n. 排泄, 分泌, 排泄物	[医] 排泄, 分泌
 excretive	10	ek'skri:tiv	a. 排泄的, 分泌的, 促进排泄的
 excretory	9	'ekskrәtәri	a. 排泄的, 分泌的, 排泄物的	[医] 排泄的
 excruciate	8	iks'kru:ʃieit	vt. 施酷刑, 拷问, 使苦恼, 折磨
-excruciated	10	ɪkˈskru:ʃi:ˌeɪtid	v. （精神上）残酷折磨, （使精神上受）极大痛苦( excruciate的过去式和过去分词 )
-excruciates	10	ɪkˈskru:ʃi:ˌeɪts	v. （精神上）残酷折磨, （使精神上受）极大痛苦( excruciate的第三人称单数 )
+excruciated	8	ɪkˈskru:ʃi:ˌeɪtid	v. （精神上）残酷折磨, （使精神上受）极大痛苦( excruciate的过去式和过去分词 )
+excruciates	8	ɪkˈskru:ʃi:ˌeɪts	v. （精神上）残酷折磨, （使精神上受）极大痛苦( excruciate的第三人称单数 )
 excruciating	6	iks'kru:ʃieitiŋ	a. 极痛苦的, 折磨人的, 精心制作的
 excruciatingly	7	ɪk'skru:ʃɪeɪtɪŋlɪ	adv. 极痛苦地, 难忍受的
 excruciation	10	ik,skru:ʃi'eiʃәn	n. 酷刑, 苦楚, 苦恼, 剧痛, 拷问	[法] 酷刑, 拷打, 苦恼
@@ -7121,9 +7121,9 @@ excubitorium	10	ek,skju:bi'tɔ:riәm	n. 值夜人的职位或岗位, 值夜人�
 excudit	10	eks'kju:dit	<拉>(本品)由他(或她)印(或刻)[字面意义： he(or she)printed(or engraved)(this)]
 exculpable	10	ik'skʌlpəbl	a. exculpate的变形
 exculpate	9	'ekskʌlpeit	vt. 使无罪, 开脱	[法] 使无罪, 申辩无罪, 辩解
-exculpated	10	ˈekskəlˌpeɪtid	v. 开脱, 使无罪( exculpate的过去式和过去分词 )
-exculpates	10	ˈekskəlˌpeɪts	v. 开脱, 使无罪( exculpate的第三人称单数 )
-exculpating	10	ˈekskəlˌpeɪtɪŋ	v. 开脱, 使无罪( exculpate的现在分词 )
+exculpated	9	ˈekskəlˌpeɪtid	v. 开脱, 使无罪( exculpate的过去式和过去分词 )
+exculpates	9	ˈekskəlˌpeɪts	v. 开脱, 使无罪( exculpate的第三人称单数 )
+exculpating	9	ˈekskəlˌpeɪtɪŋ	v. 开脱, 使无罪( exculpate的现在分词 )
 exculpation	9	.ekskʌl'peiʃәn	n. 使无罪	[法] 免罪, 赦罪, 辩解
 exculpatory	8	eks'kʌlpәtәri	a. 辩解的, 辩明无罪的	[法] 开脱罪责的, 申明无罪的, 昭雪的
 excuria	10	eks'kjjәriә	<拉>法庭外[字面意义：out of court]
@@ -7131,7 +7131,7 @@ excurrent	10	ek'skʌrәnt	a. 流出的, 流出性的, (树形)塔状的, (叶脉
 excurse	10	ik'skә:s	vi. 跑掉, 远足, 离题, 短程旅行
 excursion	4	ik'skә:ʒәn	n. 远足, 游览圆, 短程旅行	[医] 移动, 离轨, 逸出
 excursionist	10	ik'sk\\\\:ʃәnist	n. 远足者, 游览者, 短途旅行者
-excursions	10	iksˈkə:ʃənz	n. （尤指集体）远足( excursion的复数形式 ); 短途旅行; （短期的）涉足; 离题
+excursions	4	iksˈkə:ʃənz	n. （尤指集体）远足( excursion的复数形式 ); 短途旅行; （短期的）涉足; 离题
 excursive	8	ik'skә:siv	a. 游览的, 离题的, 散漫的	[医] 移动性的
 excursively	10	eksˊkәːsivli	adv. 散漫的;离题的
 excursiveness	10	eksˊkәːsivnis	n. 遍于枝叶;离题
@@ -7148,9 +7148,9 @@ excuse	3	ik'skju:z	vt. 原谅, 申辩, 做为...的托辞	n. 致歉, 理由, 饶
 excuse me	3		对不起
 excuse oneself	5		为自己辩解, 请求准许离开
 excuse oneself from	5		请求免除, 得到解脱
-excused	9	iksˈkju:zd	v. 原谅( excuse的过去式和过去分词 ); 使免除; 准许…离开; 为…辩解
-excuses	10	iksˈkju:ziz	n. 理由( excuse的名词复数 ); 歉意; 拙劣样品	v. 原谅( excuse的第三人称单数 ); 使免除; 准许…离开; 为…辩解
-excusing	10	ik'skju:ziŋ	a. 辩解的；辩辞的
+excused	3	iksˈkju:zd	v. 原谅( excuse的过去式和过去分词 ); 使免除; 准许…离开; 为…辩解
+excuses	3	iksˈkju:ziz	n. 理由( excuse的名词复数 ); 歉意; 拙劣样品	v. 原谅( excuse的第三人称单数 ); 使免除; 准许…离开; 为…辩解
+excusing	3	ik'skju:ziŋ	a. 辩解的；辩辞的
 excuss	10	iks'kʌs	v. 依法索取(债务)
 excussio	10	ek'skʌʃiәj	n. [律]依法追债
 excussion	10	-'skʌʃәn	n. 依法索取(债务)
@@ -7166,22 +7166,22 @@ execise	10	'eksəsaɪz	n. 体育锻炼	[网络] 最新活动；作业表；做�
 execrable	9	'eksikrәbl	a. 该咒的, 可憎恨的, 讨厌的
 execrably	10	ˊeksikrәbli	adv. 可咒的;讨厌地
 execrate	8	'eksikreit	vt. 憎恨, 憎恶, 诅咒	vi. 诅咒
-execrated	10	ˈeksɪˌkreɪtid	v. 憎恶( execrate的过去式和过去分词 ); 厌恶; 诅咒; 咒骂
-execrates	10	ˈeksɪˌkreɪts	v. 憎恶( execrate的第三人称单数 ); 厌恶; 诅咒; 咒骂
-execrating	10	ˈeksɪˌkreɪtɪŋ	v. 憎恶( execrate的现在分词 ); 厌恶; 诅咒; 咒骂
+execrated	8	ˈeksɪˌkreɪtid	v. 憎恶( execrate的过去式和过去分词 ); 厌恶; 诅咒; 咒骂
+execrates	8	ˈeksɪˌkreɪts	v. 憎恶( execrate的第三人称单数 ); 厌恶; 诅咒; 咒骂
+execrating	8	ˈeksɪˌkreɪtɪŋ	v. 憎恶( execrate的现在分词 ); 厌恶; 诅咒; 咒骂
 execration	8	.eksi'kreiʃәn	n. 憎恶, 诅咒, 被咒骂的人(或事)
 execrative	10	'eksɪkreɪtɪv	a. 诅咒的, 憎恶的
 execratory	10	eksɪkreɪ'tərɪ	a. 诅咒的, 诅咒性的
-execs	10	ɪɡ'zeks	abbr. executives 执行者, 经理主管人员	n. execute 实行( exec的复数形式 ); executive 实行的
+execs	6	ɪɡ'zeks	abbr. executives 执行者, 经理主管人员	n. execute 实行( exec的复数形式 ); executive 实行的
 executable	9	'eksikju:tәbl	a. 可执行的, 可以作成的, 可实行的	[计] 可执行的
 executant	10	ig'zekjutәnt	n. 实行者, 执行者, 演奏者	[法] 执行者, 实施者
 execute	3	'eksikju:t	vt. 执行, 实行, 完成, 处死, 制成	[计] 执行
-executed	8	ˈeksikju:tid	v. 执行（法令）( execute的过去式和过去分词 ); （按计划或设计）作成; 履行; 演（戏）
-executes	10	ˈeksikju:ts	v. 执行（法令）( execute的第三人称单数 ); （按计划或设计）作成; 履行; 演（戏）
+executed	3	ˈeksikju:tid	v. 执行（法令）( execute的过去式和过去分词 ); （按计划或设计）作成; 履行; 演（戏）
+executes	3	ˈeksikju:ts	v. 执行（法令）( execute的第三人称单数 ); （按计划或设计）作成; 履行; 演（戏）
 execution	3	.eksi'kju:ʃәn	n. 实行, 完成, 执行, 死刑	[计] 执行
 executioner	7	.eksi'kju:ʃәnә	n. 刽子手	[法] 死刑执行人, 刽子手, 行刑者
-executioners	10	ˌeksɪˈkju:ʃənəz	n. 行刑者, 死刑执行者( executioner的复数形式 )
-executions	10	ˌeksiˈkju:ʃənz	n. 实行( execution的复数形式 ); （尤指遗嘱的）执行; 演奏; 依法处决
+executioners	7	ˌeksɪˈkju:ʃənəz	n. 行刑者, 死刑执行者( executioner的复数形式 )
+executions	3	ˌeksiˈkju:ʃənz	n. 实行( execution的复数形式 ); （尤指遗嘱的）执行; 演奏; 依法处决
 executive	1	ig'zekjutiv	n. 执行部门, 执行委员会, 执行者, 经理主管人员	a. 执行的, 善于执行的, 善于经营的	[计] 执行程序
 executive agency	1		执行机构
 executive compensation	3	iɡˈzekjutiv ˌkɔmpenˈseiʃən	管理人员补贴金; 经理人员报酬
@@ -7190,7 +7190,7 @@ executive summary	3	iɡˈzekjutiv ˈsʌməri	经营综合报告
 executive vice president	5	iɡˈzekjutiv vais ˈprezidənt	n. 执行副总裁
 executor	6	ig'zekjutә	n. 执行者	[经] 指定遗嘱执行人, 执行者
 executorial	10	ig.zekju'tɒ:riәl	a. 遗嘱执行人的
-executors	10	ɪgˈzekjətəz	n. 遗嘱执行人( executor的复数形式 ); 遗嘱执行人的职务
+executors	6	ɪgˈzekjətəz	n. 遗嘱执行人( executor的复数形式 ); 遗嘱执行人的职务
 executorship	10	i^'zekjjtәʃip	n. (遗嘱)执行人的职务	[法] 遗嘱执行人身分
 executory	10	e^'zekjutәri	a. 行政上的, 将来实施的, 将来生效的, 有效的, 实施中的, 执行上的	[法] 有效的, 实施中的, 执行中的
 executrix	10	ig'zekjutriks	n. 女遗嘱执行人	[法] 女执行人, 女遗嘱执行人
@@ -7213,22 +7213,22 @@ exemplar-based	10	iɡˈzemplə beɪst	基于范例
 exemplarily	10	ig'zemplәrili	adv. 作为模范地, 可为鉴戒地
 exemplariness	10	ig'zemplәrinis	n. 可作模范, 可资鉴戒
 exemplarity	9		n. exemplary的变形
-exemplars	10	ɪɡ'zempləz	n. 模型( exemplar的复数形式 ); 模范; 原型; 典型
+exemplars	6	ɪɡ'zempləz	n. 模型( exemplar的复数形式 ); 模范; 原型; 典型
 exemplary	5	ig'zemplәri	a. 可仿效的, 可做模范的, 惩戒性的, 示范的	[法] 惩罚性的, 警戒性的, 示范的
 exemplification	9	i^,zemplifi'keiʃәn	n. 例证, 范例	[法] 经盖公章核对的誊本, 例证, 范例
 exemplificative	10	i^'zemplifikeitiv	a. 范例的, 例证的
-exemplified	10	ɪɡˈzɛmpləˌfaɪd	v. 是…的典型( exemplify的过去式和过去分词 ); 例示, 举例证明
-exemplifies	10	ɪɡˈzɛmpləˌfaɪz	v. 是…的典型( exemplify的第三人称单数 ); 例示, 举例证明
+exemplified	5	ɪɡˈzɛmpləˌfaɪd	v. 是…的典型( exemplify的过去式和过去分词 ); 例示, 举例证明
+exemplifies	5	ɪɡˈzɛmpləˌfaɪz	v. 是…的典型( exemplify的第三人称单数 ); 例示, 举例证明
 exemplify	5	ig'zemplifai	vt. 例证, 例示	[法] 制作经公章证明的誊本, 例证
-exemplifying	10	ɪɡˈzɛmpləˌfaɪŋ	v. 是…的典型( exemplify的现在分词 ); 例示, 举例证明
+exemplifying	5	ɪɡˈzɛmpləˌfaɪŋ	v. 是…的典型( exemplify的现在分词 ); 例示, 举例证明
 exempligratia	10	i^'zemplai'^reiʃiә	<拉>例如(略作e.g.)[字面意义：for example]
 exemplum	9	ig'zemplәm	n. 例证, 例示, 说教性故事
 exempt	5	ig'zempt	n. 免税者, 被免除义务者	a. 免除的	vt. 使免除, 豁免
-exempted	10	iɡˈzemptid	v. 使免除[豁免]( exempt的过去式和过去分词 )
-exempting	10	iɡˈzemptɪŋ	v. 使免除[豁免]( exempt的现在分词 )
+exempted	5	iɡˈzemptid	v. 使免除[豁免]( exempt的过去式和过去分词 )
+exempting	5	iɡˈzemptɪŋ	v. 使免除[豁免]( exempt的现在分词 )
 exemption	4	ig'zempʃәn	n. 解除, 免除, 免税	[化] 免检
-exemptions	10	ɪgˈzempʃənz	n. （义务等的）免除( exemption的复数形式 ); 免（税）; （收入中的）免税额
-exempts	10	iɡˈzempts	v. 使免除[豁免]( exempt的第三人称单数 )
+exemptions	4	ɪgˈzempʃənz	n. （义务等的）免除( exemption的复数形式 ); 免（税）; （收入中的）免税额
+exempts	5	iɡˈzempts	v. 使免除[豁免]( exempt的第三人称单数 )
 exencephalia	10	eksen'sefәliә	露脑(畸形)
 exencephalocele	10	eksen'sefәlәsi:l	露脑膨出
 exencephalon	10	,eksen'sefәlɔn	(=exencephalus)露脑畸胎
@@ -7255,9 +7255,9 @@ exercise leadership	2		实行领导,行使领导权
 exercise management of	2		实行管理
 exercise oneself in	5		操练…,练习…
 exercise-book	10	'eksəsaɪzb'ʊk	练习本
-exercised	10	ˈeksəd	v. 锻炼, 训练, 练习( exercise的过去式和过去分词 ); 锻炼（身体某部位）; 使焦虑; 发挥（作用）
+exercised	2	ˈeksəd	v. 锻炼, 训练, 练习( exercise的过去式和过去分词 ); 锻炼（身体某部位）; 使焦虑; 发挥（作用）
 exerciser	7	'eksәsaizә	n. 行使职权者, 锻炼者, 肌肉锻练器具	[计] 试验器; 操作器
-exercising	9	'eksəsaɪzɪŋ	v. 锻炼, 训练, 练习( exercise的现在分词 ); 锻炼（身体某部位）; 使焦虑; 发挥（作用）
+exercising	2	'eksəsaɪzɪŋ	v. 锻炼, 训练, 练习( exercise的现在分词 ); 锻炼（身体某部位）; 使焦虑; 发挥（作用）
 exercitant	10	e^'z\\\\:sitәnt	n. 从事精神活动者
 exercitation	10	ek,zә:si'teiʃәn	n. 实习, 训练, <古>练习
 exercitor	10	e^'z\\\\:sitә(r)	n. 船主, 包船者
@@ -7271,13 +7271,13 @@ exert influence on	4		对…施加影响
 exert oneself	5		努力, 尽力
 exert pressure	4		施加压力
 exert pressure upon	4		对...施加压力
-exerted	10	i^'zә:tid	a. 外露的
-exerting	10	iɡˈzə:tɪŋ	v. 用（力）( exert的现在分词 ); 尽（力）; 运用; 发挥
+exerted	4	i^'zә:tid	a. 外露的
+exerting	4	iɡˈzə:tɪŋ	v. 用（力）( exert的现在分词 ); 尽（力）; 运用; 发挥
 exertion	6	ig'zә:ʃәn	n. 努力, 发挥, 运用	[医] 劳力, 用力
-exertions	10	ɪgˈzɜ:ʃənz	n. 努力( exertion的复数形式 ); 费力; （能力、权力等的）运用; 行使
+exertions	6	ɪgˈzɜ:ʃənz	n. 努力( exertion的复数形式 ); 费力; （能力、权力等的）运用; 行使
 exertive	10	i^'z\\\\:tiv	a. 使努力的,费力的
-exerts	10	iɡˈzə:ts	v. 用（力）( exert的第三人称单数 ); 尽（力）; 运用; 发挥
-exes	10	'eksiz	费用
+exerts	4	iɡˈzə:ts	v. 用（力）( exert的第三人称单数 ); 尽（力）; 运用; 发挥
+exes	6	'eksiz	费用
 exesous	10	ik'sesәs	蚀刻状的
 exeter	4	'eksәtә	n. 埃克塞特（英国英格兰西南部城市）
 exeunt	10	'eksiʌnt	vi. 退场
@@ -7287,8 +7287,8 @@ exfiltrate	10	eks'filtreit	溜出敌军阵地
 exfiltration	10	,eksfil'treiʃәn	溜出敌军阵地
 exfoliant	9		n. 剥离素
 exfoliate	8	eks'fәulieit	vi. 剥落, 剥脱	vt. 使片状脱落
-exfoliated	10	eksˈfəulieitid	v. 片状剥落( exfoliate的过去式和过去分词 ); 鳞片样脱落; 使片状脱落; 使鳞片脱落
-exfoliates	10	eksˈfəulieits	n. 片状剥落( exfoliate的名词复数 ); 鳞片样脱落; 使片状脱落; 使鳞片脱落	v. 片状剥落( exfoliate的第三人称单数 ); 鳞片样脱落; 使片状脱落; 使鳞片脱落
+exfoliated	8	eksˈfəulieitid	v. 片状剥落( exfoliate的过去式和过去分词 ); 鳞片样脱落; 使片状脱落; 使鳞片脱落
+exfoliates	8	eksˈfəulieits	n. 片状剥落( exfoliate的名词复数 ); 鳞片样脱落; 使片状脱落; 使鳞片脱落	v. 片状剥落( exfoliate的第三人称单数 ); 鳞片样脱落; 使片状脱落; 使鳞片脱落
 exfoliating	8	eksˈfəulieitɪŋ	v. 片状剥落( exfoliate的现在分词 ); 鳞片样脱落; 使片状脱落; 使鳞片脱落
 exfoliation	8	eks,fәjli'eiʃәn	n. 剥落, 剥落物	[医] 表皮脱落, 鳞片样脱皮, 表皮剥脱
 exfoliator	9		去角质
@@ -7297,34 +7297,34 @@ exhalable	10	'eksheɪləbl	a. 可吐出的, 可蒸发的
 exhalant	10	eks'heilәnt	a. 呼出的, 发散(性)的, 蒸发(性)的	n. 发散管, 蒸发管
 exhalation	7	.ekshә'leiʃәn	n. 呼气, 蒸发, 散发物	[医] 呼出
 exhale	6	eks'heil	v. 呼气, 发出, 散发
-exhaled	8	eksˈheɪld	v. 呼出, 发散出( exhale的过去式和过去分词 ); 吐出（肺中的空气、烟等）, 呼气
+exhaled	6	eksˈheɪld	v. 呼出, 发散出( exhale的过去式和过去分词 ); 吐出（肺中的空气、烟等）, 呼气
 exhalement	10	eks'heilmənt	n. ＝exhalation
 exhalent	10	eks'heilәnt	a. 呼出的, 发散(性)的, 蒸发(性)的	n. 发散管, 蒸发管
-exhales	10	eksˈheɪlz	v. 呼出, 发散出( exhale的第三人称单数 ); 吐出（肺中的空气、烟等）, 呼气
+exhales	6	eksˈheɪlz	v. 呼出, 发散出( exhale的第三人称单数 ); 吐出（肺中的空气、烟等）, 呼气
 exhaust	4	ig'zɒ:st	n. 排气, 排气装置, 废气	vt. 抽完, 用尽, 耗尽, 使精疲力尽	vi. 排气
 exhaust emission	4		n. 废气排放
 exhaust oneself	5		精疲力竭,疲惫不堪
-exhausted	5	iɡ'zɔ:stid	a. 耗尽的；疲惫的
+exhausted	4	iɡ'zɔ:stid	a. 耗尽的；疲惫的
 exhaustedly	10	iɡ'zɔ:stid	adv. exhausted（精疲力竭的）的变形
 exhaustee	10	,i^zɔ:s'ti:	n. 财源耗尽者
 exhaustibility	10	ig.zɒ:stә'biliti	n. 可竭尽性, 可用尽
 exhaustible	9	ig'zɒ:stibl	a. 可用完的, 会枯竭的
-exhausting	6	i^'zɔ:stiŋ	a. 使耗尽的, 使人筋疲力尽的	[计] 经验, 技巧, 穷举, 耗尽, 排气
+exhausting	4	i^'zɔ:stiŋ	a. 使耗尽的, 使人筋疲力尽的	[计] 经验, 技巧, 穷举, 耗尽, 排气
 exhaustion	5	ig'zɒ:stʃәn	n. 抽空, 耗尽, 疲惫, 筋疲力尽	[化] 抽空
 exhaustive	6	ig'zɒ:stiv	a. 消耗的, 枯竭的, 彻底的, 详尽的
 exhaustively	7	ɪɡ'zɔ:stɪvlɪ	adv. 用尽一切地
 exhaustiveness	10	ɪɡ'zɔ:stɪvnəs	n. 穷尽性; 用尽一切
 exhaustless	10	ig'zɒ:stlis	a. 无穷尽的, 用不完的
-exhausts	10	iɡˈzɔ:sts	v. 用尽( exhaust的第三人称单数 ); 使非常疲倦; 详尽讨论（或研究）; 弄空
+exhausts	4	iɡˈzɔ:sts	v. 用尽( exhaust的第三人称单数 ); 使非常疲倦; 详尽讨论（或研究）; 弄空
 exhedra	10	'eksidrә,eks'hi:-	n. (古希腊,古罗马)开敞式有座谈话间, 半圆形室外坐椅
 exheredate	10	eks'herәdeit	v. 剥夺...的继承权
 exheredation	10	eks,herә'deiʃәn	n. 剥夺...的继承权
 exheterocaryon	10	,eks,hetәrәu'kæriɔn	异核后体
 exhib	10	'ɪɡzhɪb	abbr. exhibit 展出; 陈列品; exhibition 展览会; exhibitor 展出者
 exhibit	3	ig'zibit	n. 显示, 显现, 展览品, 陈列品, 展览	vt. 展现, 陈列, 展览	vi. 开展览会
-exhibited	8		a. 展出的
+exhibited	3		a. 展出的
 exhibiter	10	i^'zibitә(r)	n. (展览会的)参加者, 电影院经理, 电影院老板, 电影放映者, 展出者
-exhibiting	9	iɡˈzibitɪŋ	v. 陈列, 展览( exhibit的现在分词 ); 表现; 显示; [法律]当庭出示（证件、物证等）
+exhibiting	3	iɡˈzibitɪŋ	v. 陈列, 展览( exhibit的现在分词 ); 表现; 显示; [法律]当庭出示（证件、物证等）
 exhibition	2	.eksi'biʃәn	n. 表现, 展览会, 展览品	[医] 投药, 展览, 展出
 exhibition area	2		展区；参展面积
 exhibition game	2	ˌeksiˈbiʃən ɡeim	n. 表演赛
@@ -7335,11 +7335,11 @@ exhibitionist	8	.eksi'biʃәnist	n. 倾向自我宣传的人, 裸露症患者	[�
 exhibitionistic	9		裸露(或露阴)癖的	风头主义
 exhibitive	10	i^'zibitiv	a. 起显示作用的, 表示的
 exhibitor	6	i^'zibitә(r)	n. (展览会的)参加者, 电影院经理, 电影院老板, 电影放映者, 展出者	[法] 出示证物人, 展览者, 提供者
-exhibitors	10	ɪɡ'zɪbɪtəz	n. 参展者, 参展商( exhibitor的复数形式 )
+exhibitors	6	ɪɡ'zɪbɪtəz	n. 参展者, 参展商( exhibitor的复数形式 )
 exhilarant	10	ig'zilәrәnt	a. 令人高兴的, 使振作精神的	n. 令人振作精神之物, 兴奋剂
 exhilarate	8	ig'zilәreit	vt. 使高兴, 使愉快, 鼓励
 exhilarated	7	ɪgˈzɪləˌreɪtid	v. 使高兴, 使兴奋( exhilarate的过去式和过去分词 )
-exhilarates	10	ɪgˈzɪləˌreɪts	v. 使高兴, 使兴奋( exhilarate的第三人称单数 )
+exhilarates	8	ɪgˈzɪləˌreɪts	v. 使高兴, 使兴奋( exhilarate的第三人称单数 )
 exhilarating	6	ig'zilәreitiŋ	a. 令人喜欢的, 使人愉快的, 爽快的
 exhilaratingly	10	igˊzilәreitiŋli	adv. 令人喜欢地
 exhilaration	7	ig.zilә'reiʃәn	n. 令人高兴, 愉快
@@ -7348,16 +7348,16 @@ exhort	6	ig'zɒ:t	v. 劝诫, 忠告
 exhortation	6	.egzɒ:'teiʃәn	n. 劝告, 训词, 讲道词
 exhortative	10	i^'zɔ:tәtiv	a. 劝告的, 劝勉的
 exhortatory	10	ɪɡ'zɔ:tətərɪ	a. 劝诫的, 告诫的
-exhorted	10	ɪgˈzɔ:tid	v. 劝告, 劝说( exhort的过去式和过去分词 )
-exhorting	10	ɪgˈzɔ:tɪŋ	v. 劝告, 劝说( exhort的现在分词 )
-exhorts	10	ɪgˈzɔ:ts	n. 劝勉者, 告诫者, 提倡者( exhort的名词复数 )	v. 劝告, 劝说( exhort的第三人称单数 )
+exhorted	6	ɪgˈzɔ:tid	v. 劝告, 劝说( exhort的过去式和过去分词 )
+exhorting	6	ɪgˈzɔ:tɪŋ	v. 劝告, 劝说( exhort的现在分词 )	v. 劝诫, 忠告
+exhorts	6	ɪgˈzɔ:ts	n. 劝勉者, 告诫者, 提倡者( exhort的名词复数 )	v. 劝告, 劝说( exhort的第三人称单数 )
 exhumate	10	eks'hju:meit	vt.掘出, 发掘
 exhumated	10	eks'hju:meit	vt. 发掘；掘出
 exhumation	8	.ekshju:'meiʃәn	n. 发掘, 掘尸	[医] 尸体发掘
 exhume	7	ig'zju:m	vt. 掘出, 发掘
-exhumed	9	ɪgˈzu:md	v. 挖出, 发掘出( exhume的过去式和过去分词 )
-exhumes	10	ɪgˈzu:mz	v. 挖出, 发掘出( exhume的第三人称单数 )
-exhuming	10	ɪgˈzu:mɪŋ	v. 挖出, 发掘出( exhume的现在分词 )
+exhumed	7	ɪgˈzu:md	v. 挖出, 发掘出( exhume的过去式和过去分词 )
+exhumes	7	ɪgˈzu:mz	v. 挖出, 发掘出( exhume的第三人称单数 )
+exhuming	7	ɪgˈzu:mɪŋ	v. 挖出, 发掘出( exhume的现在分词 )
 exiccation	10	,eksi'keiʃәn	脱水(作用)
 exigence	9	'eksidʒәns	n. 紧急, 急迫, 紧急事件
 exigency	7	'eksidʒәnsi	n. 紧急, 急迫, 紧急事件
@@ -7368,10 +7368,10 @@ exiguous	9	eg'zigjuәs	a. 稀少的, 细微的, 细小的
 exile	4	'eksail	n. 放逐, 流放, 被放逐者	vt. 放逐, 流放, 使背井离乡
 exile oneself from	5		远离…
 exile oneself to	5		漂泊到…
-exiled	6		a. 放逐的；流亡的
-exiles	10	ˈeksailz	n. 流放, 放逐, 流亡( exile的名词复数 ); 长期离家[出国]; 被流放者, 流亡国外者, 背井离乡者	v. 流放, 放逐, 使流亡( exile的第三人称单数 )
+exiled	4		a. 放逐的；流亡的
+exiles	4	ˈeksailz	n. 流放, 放逐, 流亡( exile的名词复数 ); 长期离家[出国]; 被流放者, 流亡国外者, 背井离乡者	v. 流放, 放逐, 使流亡( exile的第三人称单数 )
 exilic	10	e^'zilik	a. 放逐的
-exiling	10	ˈeksailɪŋ	v. 流放, 放逐, 使流亡( exile的现在分词 )
+exiling	4	ˈeksailɪŋ	v. 流放, 放逐, 使流亡( exile的现在分词 )
 exility	10	e^'ziliti, ek'sil-	n. <古>稀少, 纤细
 eximine	10	e^'zimain	荷包牡丹碱
 eximious	10	e^'zimiәs	a. 优良的, 超凡的,卓越的,杰出的
@@ -7383,25 +7383,25 @@ exinite	10	'eksinait	壳质煤素质
 exinous	10	'eksinәs	外壁的
 exist	1	ig'zist	vi. 存在, 生存, 发生
 exist in	1	iɡˈzist in	存在于…中
-existed	10	iɡˈzistid	v. 存在( exist的过去式和过去分词 ); 生存; （尤指在特殊的条件下或在特定的场所）发现; 持续存在
+existed	1	iɡˈzistid	v. 存在( exist的过去式和过去分词 ); 生存; （尤指在特殊的条件下或在特定的场所）发现; 持续存在
 existence	2	ig'zistәns	n. 存在, 生存	[法] 存在, 存在状态, 实体
-existences	10	iɡˈzistənsiz	n. 存在( existence的复数形式 ); 生存, 生活（方式）
+existences	2	iɡˈzistənsiz	n. 存在( existence的复数形式 ); 生存, 生活（方式）
 existent	8	ig'zistәnt	a. 存在的, 生存的, 现存的	[医] 生存者
 existential	6	.egzis'tenʃәl	a. 有关存在的
 existentialism	8	e^zi'stenʃәliz(ә)m	n. 存在主义
 existentialist	8	,e^zis'tenʃәlist	n. 存在主义者
 existentialistic	10	'eɡzis,tenʃə'listik	a. existentialist的变形
-existentialists	10	ˌeɡzisˈtenʃəlists	n. 存在主义者( existentialist的复数形式 )
-existing	2	i^'zistiŋ	a. 存在的, 目前的, 现存的, 现有的	[计] 现成的, 已有的, 现存的
+existentialists	8	ˌeɡzisˈtenʃəlists	n. 存在主义者( existentialist的复数形式 )
+existing	1	i^'zistiŋ	a. 存在的, 目前的, 现存的, 现有的	[计] 现成的, 已有的, 现存的
 exit	3	'eksit	n. 出口, 退场, 离去, 去世	vi. 退出, 脱离, 去世	[计] 退出; DOS内部命令:本命令用于退出当前的命令处理器(COMMAND.COM)	恢复前一个命令处理器
 exit poll	3	ˈeksit pəul	n. 出口民意
-exit polling	5		(投票站)出口处民意调查, 离开投票点的民意测验
+exit polling	3		(投票站)出口处民意调查, 离开投票点的民意测验
 exit visa	4	ˈeksit ˈvi:zə	n. （外交）出境签证
 exite	10	'eksait	肢节外叶
-exited	10	ˈeksitid	v. 离开, 退场( exit的过去式和过去分词 )
+exited	3	ˈeksitid	v. 离开, 退场( exit的过去式和过去分词 )
 exitine	10	'eksiti:n	外壁内层
-exiting	9	ˈeksitɪŋ	v. 离开, 退场( exit的现在分词 )
-exits	10	ˈeksits	n. 出口( exit的名词复数 ); 通道; 退出; 退场	v. 离开, 退场( exit的第三人称单数 )
+exiting	3	ˈeksitɪŋ	v. 离开, 退场( exit的现在分词 )	n. 出口, 退场, 离去, 去世	vi. 退出, 脱离, 去世	[计] 退出; DOS内部命令:本命令用于退出当前的命令处理器(COMMAND.COM)
+exits	3	ˈeksits	n. 出口( exit的名词复数 ); 通道; 退出; 退场	v. 离开, 退场( exit的第三人称单数 )
 exitus	10	'eksitәs	出口
 exlex	10	'eks,leks	a. 法律以外的
 exlibris	10	eks'laibris	n. ...的藏书, 藏书印, 藏书标签
@@ -7485,9 +7485,9 @@ exon	7		[化] 外显子
 exoncoma	10	,eksɔŋ'kәumә	凸瘤, 突出性瘤
 exoner	10	'eksən	n. [英国英语]英王仪仗卫士(4名)队长 [亦作 exempt]
 exonerate	6	ig'zɒnәreit	vt. 免除, 证明无罪	[法] 解放, 开释, 免罪
-exonerated	9	ɪgˈzɔnəˌreɪtid	v. 使免罪, 免除( exonerate的过去式和过去分词 )
-exonerates	10	ɪgˈzɔnəˌreɪts	n. 免罪, 免除( exonerate的名词复数 )	v. 使免罪, 免除( exonerate的第三人称单数 )
-exonerating	10	ɪgˈzɔnəˌreɪtɪŋ	v. 使免罪, 免除( exonerate的现在分词 )
+exonerated	6	ɪgˈzɔnəˌreɪtid	v. 使免罪, 免除( exonerate的过去式和过去分词 )
+exonerates	6	ɪgˈzɔnəˌreɪts	n. 免罪, 免除( exonerate的名词复数 )	v. 使免罪, 免除( exonerate的第三人称单数 )
+exonerating	6	ɪgˈzɔnəˌreɪtɪŋ	v. 使免罪, 免除( exonerate的现在分词 )
 exoneration	8	ig.zɒnә'reiʃәn	n. 免罪, 免除	[经] 免除, 解除, 免于
 exonerative	10	ig'zɒnәreitiv	a. 释罪的, 免罪的, 免除的	[法] 免罪的, 免责的, 免除的
 exonumia	10	'eksɒnju:mɪə	n. 准钱币； 准钱币研究和收集
@@ -7521,20 +7521,20 @@ exorbitancy	10	ɪɡ'zɔ:bɪtənsɪ	n. 过度, 不当
 exorbitant	7	ig'zɒ:bitәnt	a. 过度的, 过高的, 过分的
 exorbitantly	9	ig'zɔ:bitəntli	adv. 过高地；过度地
 exorcise	7	'eksɒ:saiz	vt. 驱邪, 除怪
-exorcised	10	ˈeksɔ:saɪzd	v. （用祈祷等）驱除（恶魔）, 给（某人、某地）驱除妖魔( exorcize的过去式和过去分词 )
+exorcised	7	ˈeksɔ:saɪzd	v. （用祈祷等）驱除（恶魔）, 给（某人、某地）驱除妖魔( exorcize的过去式和过去分词 )
 exorcisement	10	'eksɔ:saizmәnt	n. 驱魔, 驱邪所用的咒语
 exorciser	10	'eksɔː,saɪzə	n. (用祈祷、仪式或符咒等)驱除妖魔的法师, 祓除邪魔者；[废语]招魂者, 用魔法召鬼魂者
-exorcises	10	ˈeksɔ:saɪziz	v. （用祈祷等）驱除（恶魔）, 给（某人、某地）驱除妖魔( exorcise的第三人称单数 )
-exorcising	10	ˈeksɔ:saɪzɪŋ	v. （用祈祷等）驱除（恶魔）, 给（某人、某地）驱除妖魔( exorcise的现在分词 ); （用祈祷等）驱除（恶魔）
+exorcises	7	ˈeksɔ:saɪziz	v. （用祈祷等）驱除（恶魔）, 给（某人、某地）驱除妖魔( exorcise的第三人称单数 )
+exorcising	7	ˈeksɔ:saɪzɪŋ	v. （用祈祷等）驱除（恶魔）, 给（某人、某地）驱除妖魔( exorcise的现在分词 ); （用祈祷等）驱除（恶魔）
 exorcism	7	'eksɔ:sizәm	n. 驱魔, 驱邪所用的咒语
-exorcisms	10	ˈeksɔ:ˌsɪzəmz	n. （以祈祷或符咒）驱邪( exorcism的复数形式 ); 用魔法召鬼魂
+exorcisms	7	ˈeksɔ:ˌsɪzəmz	n. （以祈祷或符咒）驱邪( exorcism的复数形式 ); 用魔法召鬼魂
 exorcist	8	'eksɔ:sist	n. 驱魔的人, 召魂者
 exorcistic	10	,eksɔ:'si:stik	a. exorcism的变形
 exorcistical	10	,eksɔ:'si:stikəl	a. exorcism的变形
 exorcize	7	'eksɔ:saiz	vt. 拔除, 除怪, 驱邪, 从...驱除妖魔, (用咒语)驱除(妖魔)
-exorcized	10	ˈeksɔ:saɪzd	v. （用祈祷等）驱除（恶魔）, 给（某人、某地）驱除妖魔( exorcize的过去式和过去分词 )
-exorcizes	10	ˈeksɔ:saɪziz	v. （用祈祷等）驱除（恶魔）, 给（某人、某地）驱除妖魔( exorcize的第三人称单数 )
-exorcizing	10	ˈeksɔ:saɪzɪŋ	v. （用祈祷等）驱除（恶魔）, 给（某人、某地）驱除妖魔( exorcize的现在分词 )
+exorcized	7	ˈeksɔ:saɪzd	v. （用祈祷等）驱除（恶魔）, 给（某人、某地）驱除妖魔( exorcize的过去式和过去分词 )
+exorcizes	7	ˈeksɔ:saɪziz	v. （用祈祷等）驱除（恶魔）, 给（某人、某地）驱除妖魔( exorcize的第三人称单数 )
+exorcizing	7	ˈeksɔ:saɪzɪŋ	v. （用祈祷等）驱除（恶魔）, 给（某人、某地）驱除妖魔( exorcize的现在分词 )
 exordia	10	ek'sɔ:djə	n. 绪言, （事物的）发端; （讲话论文等）开端, 绪言, 绪论( exordium的名词复数 )
 exordial	10	ek'sɒ:diәl	a. 绪言的, 绪论的
 exordium	10	ek'sɒ:diәm	n. 开端, 绪言, 绪论
@@ -7591,14 +7591,14 @@ expand into	2		扩大为
 expand on	2		详述
 expand to	2		扩大为
 expandable	8	ik'spændәbl	a. 可张开的；可膨胀的
-expanded	4	ik'spendid	a. 扩充的；展开的
-expanded metal	4	iksˈpændid ˈmetl	网形铁, 金属网
+expanded	2	ik'spendid	a. 扩充的；展开的
+expanded metal	2	iksˈpændid ˈmetl	网形铁, 金属网
 expander	9	ik'spændә	n. 扩展器, 扩管器	[计] 扩展器; 扩大器
 expandible	10	ik'spændəbl	a. 可膨胀的
-expanding	4	iks'pændiŋ	[机] 扩张工作
-expands	10	iksˈpændz	v. 使…变大( expand的第三人称单数 ); 扩大; 伸展; 伸开
+expanding	2	iks'pændiŋ	[机] 扩张工作
+expands	2	iksˈpændz	v. 使…变大( expand的第三人称单数 ); 扩大; 伸展; 伸开
 expanse	5	ik'spæns	n. 宽阔区域, 宽阔, 天空
-expanses	10	ɪkˈspænsiz	n. 广阔的区域( expanse的复数形式 )
+expanses	5	ɪkˈspænsiz	n. 广阔的区域( expanse的复数形式 )	n. 宽阔区域, 宽阔, 天空
 expansibility	10	ik.spænsi'biliti	n. 扩展性, 发展性, 膨胀力	[化] 胀度
 expansible	10	ik'spænsәbl	a. 能扩张的, 会膨胀的
 expansile	10	ik'spænsail	a. (可)扩张的, (可)膨胀的, (可)扩大的
@@ -7610,7 +7610,7 @@ expansionary	8	ik'spænʃәnәri	a. 扩张性的, 发展性的, 展开性的
 expansionism	8	ik'spænʃәnizm	n. 膨胀主义, 领土扩张政策	[法] 扩张主义, 膨胀主义者
 expansionist	7	ik'spænʃәnist	a. (关于)扩张主义的, 赞同扩张主义的	n. 扩张主义者, 领土扩张论者
 expansionistic	10	ik,spænʃə'nistik	a. ＝expansionist
-expansions	10	iksˈpænʃənz	n. 扩大( expansion的复数形式 ); 扩张; 扩张物; 膨胀物
+expansions	3	iksˈpænʃənz	n. 扩大( expansion的复数形式 ); 扩张; 扩张物; 膨胀物
 expansive	5	ik'spænsiv	a. 扩张性的, 使扩大的, 广阔的	[化] 膨胀的; 可以膨胀的
 expansively	8	ɪk'spænsɪvlɪ	adv. 可扩张地, 辽阔地
 expansiveness	8		[医] 夸张性
@@ -7619,13 +7619,13 @@ expansus	10	iks'pænsәs	翅展
 exparte	10	'eks'pɑ:ti	[拉]偏袒的, 片面的
 expat	8	ˈeksˈpeɪt	v. 逐出国外; 脱离国籍; 放逐; 移居国外	n. 亡命国外者
 expatiate	9	ek'speiʃieit	vi. 详述, 细说, 漫游
-expatiated	10	eksˈpeiʃieitid	v. 详述, 细说( expatiate的过去式和过去分词 )
-expatiates	10	eksˈpeiʃieits	v. 详述, 细说( expatiate的第三人称单数 )
-expatiating	10	eksˈpeiʃieitɪŋ	v. 详述, 细说( expatiate的现在分词 )
+expatiated	9	eksˈpeiʃieitid	v. 详述, 细说( expatiate的过去式和过去分词 )
+expatiates	9	eksˈpeiʃieits	v. 详述, 细说( expatiate的第三人称单数 )
+expatiating	9	eksˈpeiʃieitɪŋ	v. 详述, 细说( expatiate的现在分词 )
 expatiation	10	ek.speiʃi'eiʃәn	n. 详细的说明, 铺陈, 详述
 expatiatory	10	ek'speiʃiәtәri	a. 详述的, 冗长的
 expatriate	5	eks'peitrieit	n. 移居国外者, 侨民, 被流放者, 背井离乡者	vt. 逐出国外, 脱离国籍, 放逐	vi. 移居国外
-expatriates	10	ekˈspeɪtri:ˌeɪts	n. 侨民, 放弃本国国籍的人( expatriate的名词复数 )
+expatriates	5	ekˈspeɪtri:ˌeɪts	n. 侨民, 放弃本国国籍的人( expatriate的名词复数 )
 expatriation	9	eks.peitri'eiʃәn	n. 放逐国外, 放弃国籍
 expatriatism	10	eks'pætriətizəm	n. [主英国英语]；☉在国外长期生活
 expect	1	iks'pekt	vt. 预期, 盼望, 期待
@@ -7638,22 +7638,22 @@ expectancy	5	ik'spektәnsi	n. 期待, 期望的事物, 嘱望, 希望, 期望, �
 expectant	7	iks'pektәnt	n. 预期者, 期待者, 候选人	a. 预期的, 期待的
 expectantly	7		adv. 期待, 期待着, 期望, 预期
 expectation	2	.ekspek'teiʃәn	n. 期待, 指望, 展望	[化] 期望值
-expectations	10	ekspek'teɪʃnz	n. 希望( expectation的复数形式 ); 预料; （被）预期; [常作复数] 期望的事情
+expectations	2	ekspek'teɪʃnz	n. 希望( expectation的复数形式 ); 预料; （被）预期; [常作复数] 期望的事情
 expectative	10	iks'pektәtiv	a. 期待中的, 预期的
-expected	3		a. 预期的；预料的
+expected	1		a. 预期的；预料的
 expectedly	9		adv. 预期地
-expecting	10	ikˈspektiŋ	a. 怀孕的	v. 期望( expect的现在分词 ); 预料; 要求; 认为（某事）会发生
+expecting	1	ikˈspektiŋ	a. 怀孕的	v. 期望( expect的现在分词 ); 预料; 要求; 认为（某事）会发生
 expectingly	10	ɪks'pektɪŋlɪ	期待地
 expectorant	9	eks'pektәrәnt	a. 化痰的	n. 除痰剂
-expectorants	10	eks'pektərənts	n. 除痰剂( expectorant的复数形式 )
+expectorants	9	eks'pektərənts	n. 除痰剂( expectorant的复数形式 )
 expectorate	9	eks'pektәreit	vt. 咳出	vi. 吐痰
-expectorated	10	eksˈpektəreitid	v. 咳出, 吐痰( expectorate的过去式和过去分词 )
-expectorates	10	eksˈpektəreits	v. 咳出, 吐痰( expectorate的第三人称单数 )
-expectorating	10	eksˈpektəreitɪŋ	v. 咳出, 吐痰( expectorate的现在分词 )
+expectorated	9	eksˈpektəreitid	v. 咳出, 吐痰( expectorate的过去式和过去分词 )
+expectorates	9	eksˈpektəreits	v. 咳出, 吐痰( expectorate的第三人称单数 )
+expectorating	9	eksˈpektəreitɪŋ	v. 咳出, 吐痰( expectorate的现在分词 )
 expectoration	10	ek.spektә'reiʃәn	n. 咳痰, 吐痰, 吐出物	[医] 痰, 咳出
 expectorative	10	ek'spektəreitiv	a. 吐痰的；吐唾液的；咯血的；祛痰的(=expectorant)	n. 祛痰剂 (=expectorant)
 expectorator	10	ek'spektə,reɪtə	n. 咳痰者，吐痰者
-expects	10	iksˈpekts	v. 期望( expect的第三人称单数 ); 预料; 要求; 认为（某事）会发生
+expects	1	iksˈpekts	v. 期望( expect的第三人称单数 ); 预料; 要求; 认为（某事）会发生
 exped	10	'ɪkspt	abbr. expedite 加速; 派出; expedition 探险（队）; expeditionary 探险的
 expedance	10	iks'pedәns	负阻抗
 expediate	10	'ekspi:dɪeɪt	v. 使加速
@@ -7662,19 +7662,19 @@ expediency	7	ik'spi:djәnsi	n. 权宜, 方便, 私利
 expedient	6	ik'spi:diәnt	n. 权宜之计	a. 权宜的, 方便的, 有用的
 expediential	10	iks,pi:di'enʃәl	a. 权宜之计的, 为了有利的, 为了方便的
 expediently	9	ik'spi:diәntli	adv. 方便地, 便利地, 得当地
-expedients	10	ɪkˈspi:di:ənts	n. 应急有效的, 权宜之计的( expedient的复数形式 )
+expedients	6	ɪkˈspi:di:ənts	n. 应急有效的, 权宜之计的( expedient的复数形式 )
 expedit	8		n. 埃克佩迪（品牌名称）
 expeditate	10	ek'spedi,teit	截爪
 expedite	7	'ekspidait	vt. 加快, 促进, 发出	a. 畅通的, 无阻碍的, 迅速的, 方便的
 expedited	8	ˈekspɪˌdaɪtid	v. 加快进展( expedite的过去式和过去分词 ); 迅速完成
 expediter	9	'ekspidaitә	n. 发布公报官员；稽查员
-expedites	10	ˈekspɪˌdaɪts	v. 加快进展( expedite的第三人称单数 ); 迅速完成
-expediting	10	ˈekspɪˌdaɪtɪŋ	v. 加快进展( expedite的现在分词 ); 迅速完成
+expedites	7	ˈekspɪˌdaɪts	v. 加快进展( expedite的第三人称单数 ); 迅速完成
+expediting	8	ˈekspɪˌdaɪtɪŋ	v. 加快进展( expedite的现在分词 ); 迅速完成
 expedition	4	.ekspi'diʃәn	n. 远征, 探险队, 迅速
 expeditionary	7	.ekspi'diʃәnәri	a. 远征的, 考察的, 探险的
 expeditioner	10	,ekspi'diʃәnә(r)	n. 远征队员, 探险队员
 expeditionist	10	ekspɪ'dɪʃənɪst	n. 远征队员, 探险队员
-expeditions	10	ekspɪ'dɪʃnz	n. 迅速( expedition的复数形式 ); 远征; 远征队; （短途的）旅行
+expeditions	4	ekspɪ'dɪʃnz	n. 迅速( expedition的复数形式 ); 远征; 远征队; （短途的）旅行
 expeditious	8	.ekspi'diʃәs	a. 迅速的, 敏捷的
 expeditiously	8		adv. 迅速(完成), 高效, 效率高, 敏捷, 急速(进行)
 expeditiousness	10	ekspiˊdiʃәsnis	n. 快速;迅速
@@ -7682,32 +7682,32 @@ expeditor	10	'ekspi,daitə	n. 催料员（等于expediter）
 expeditous	10	,ekspi'diʃәs	迅[急]速的, 敏捷的, 效率高的
 expel	4	ik'spel	vt. 驱逐, 逐出, 排出, 开除	[医] 排除, 迫出
 expel from	4		驱逐出, 开除
-expelled	8	iksˈpeld	v. 驱逐( expel的过去式和过去分词 ); 赶走; 把…除名; 排出
+expelled	4	iksˈpeld	v. 驱逐( expel的过去式和过去分词 ); 赶走; 把…除名; 排出
 expellee	10	ekspә'li:	n. 被驱逐(出国)者	[法] 被驱逐出境者, 被开除者
 expellent	10	ik'spelәnt	a. 驱除的, 排毒的, 有驱除力的, 赶出的	n. 驱除剂, 排毒药
 expeller	10	iks'pelә	n. 驱逐者, 开除者	[法] 驱逐者, 开除者
-expels	10	iksˈpelz	v. 驱逐( expel的第三人称单数 ); 赶走; 把…除名; 排出
+expels	4	iksˈpelz	v. 驱逐( expel的第三人称单数 ); 赶走; 把…除名; 排出
 expend	5	ik'spend	vt. 花费, 消耗, 用光
 expendability	10	ɪk,spendə'bɪlətɪ	不值得保存的; (尤指在战斗中)为达某种目的而可牺牲的物品(如容易补充的军需、给养、装备等)或人员(如掩护退却的少数部队); 可
 expendable	7	iks'pendәbl	a. 可消费的, 消耗性的, 可牺牲的, 值得消耗的, 可消耗的	n. 消耗物, 可牺牲的人, 可牺牲的物
-expendables	10	ɪks'pendəblz	消耗品
-expended	9	iksˈpendid	v. 花费( expend的过去式和过去分词 ); 使用（钱等）做某事; 用光; 耗尽
-expending	10	iksˈpendɪŋ	v. 花费( expend的现在分词 ); 使用（钱等）做某事; 用光; 耗尽
+expendables	7	ɪks'pendəblz	消耗品
+expended	5	iksˈpendid	v. 花费( expend的过去式和过去分词 ); 使用（钱等）做某事; 用光; 耗尽
+expending	5	iksˈpendɪŋ	v. 花费( expend的现在分词 ); 使用（钱等）做某事; 用光; 耗尽
 expenditure	2	ik'spenditʃә	n. 开支, 费用, 用光, 消费额	[经] 支出, 费用, 消费
-expenditures	10	ɪks'pendɪtʃəz	n. 花费( expenditure的复数形式 ); 使用; （尤指金钱的）支出额; （精力、时间、材料等的）耗费
-expends	10	iksˈpendz	v. 花费( expend的第三人称单数 ); 使用（钱等）做某事; 用光; 耗尽
+expenditures	2	ɪks'pendɪtʃəz	n. 花费( expenditure的复数形式 ); 使用; （尤指金钱的）支出额; （精力、时间、材料等的）耗费
+expends	5	iksˈpendz	v. 花费( expend的第三人称单数 ); 使用（钱等）做某事; 用光; 耗尽
 expense	2	ik'spens	n. 费用, 代价, 开支, 损失	[经] 费用, 开支, 将支出转为费用
 expense-account	10	ik'spens ə'kaunt	adj. 费用账户的; 可报销的; 可减免税款的
-expenses	8		n. 开支, 经费, 费用	[法] 开支, 支出, 经费
+expenses	2		n. 开支, 经费, 费用	[法] 开支, 支出, 经费
 expensive	2	ik'spensiv	a. 贵的, 奢华的, 费用浩大的, 乱化钱的	[经] 高价的, 昂贵的, 浪费的
 expensively	7		adv. 昂贵地；乱花钱地
 expensiveness	10	iksˊpensivnis	n. 贵;高价;奢侈
 exper	10	'ɪkspə	abbr. experience 经验; experiment 实验; experienced 有经验的; experiment
 experience	1	ik'spiәriәns	n. 经历, 经验, 体验	vt. 经历, 经验, 体验
-experienced	3	ik'spiәriәnst	a. 富有经验的, 老练的, 熟练的
+experienced	1	ik'spiәriәnst	a. 富有经验的, 老练的, 熟练的
 experienceless	10	ik'spiәriәnslis	a. 无经验的,缺乏经验的, 不老练的
 experiencer	9	ik'spiəriənsə	n. 经验者；感受者
-experiences	10	iksˈpiəriənsiz	n. 经历( experience的名词复数 ); 经验; 亲身经历; 传统
+experiences	1	iksˈpiəriənsiz	n. 经历( experience的名词复数 ); 经验; 亲身经历; 传统
 experient	10	ek'spɪrɪənt	n. 有经验的人	a. 有经验的
 experiential	6	ik.spiәri'enʃәl	a. 经验的, 根据经验的, 经验上的
 experientialism	10	ik,spiәri'enʃәlizәm	n. 经验主义
@@ -7730,7 +7730,7 @@ experimentation	5	eks,perimen'teiʃәn	n. 实验, 试验, 实验法	[化] 实验
 experimentative	10	eks,peri'mentәtiv	a. 实验的, 根据实验的
 experimenter	6		n. 实验者, 试验者
 experimentize	10	eks'perimәntaiz	v. 进行实验, 进行试验
-experiments	8	iksˈperimənts	n. 实验( experiment的名词复数 ); 试验; 尝试; 实践
+experiments	2	iksˈperimənts	n. 实验( experiment的名词复数 ); 试验; 尝试; 实践
 expert	1	'ekspә:t	n. 专家, 行家	a. 老练的, 内行的, 专门的	[计] 高级
 expert in	1	ˈekspə:t in	熟练于…
 expertise	3	.ekspә:'ti:z	n. 专家意见, 专门技术	[法] 专门知识, 专家意见
@@ -7742,9 +7742,9 @@ expertocracy	10	,ekspә'tɔkrәsi	专家政治[统治]
 exphallation	10	,eksfә'leiʃәn	阴茎切除术
 expiable	10	'ekspiәbl	a. 可赎的, 可抵偿的
 expiate	9	'ekspieit	vt. 补偿, 赎	vi. 抵偿, 赎罪
-expiated	10	ˈekspi:ˌeɪtid	v. <正>为（所犯罪过）接受惩罚, 赎（罪）( expiate的过去式和过去分词 )
-expiates	10	ˈekspi:ˌeɪts	v. <正>为（所犯罪过）接受惩罚, 赎（罪）( expiate的第三人称单数 )
-expiating	10	ˈekspi:ˌeɪtɪŋ	v. <正>为（所犯罪过）接受惩罚, 赎（罪）( expiate的现在分词 )
+expiated	9	ˈekspi:ˌeɪtid	v. <正>为（所犯罪过）接受惩罚, 赎（罪）( expiate的过去式和过去分词 )
+expiates	9	ˈekspi:ˌeɪts	v. <正>为（所犯罪过）接受惩罚, 赎（罪）( expiate的第三人称单数 )
+expiating	9	ˈekspi:ˌeɪtɪŋ	v. <正>为（所犯罪过）接受惩罚, 赎（罪）( expiate的现在分词 )
 expiation	8	.ekspi'eiʃәn	n. 赎罪, 补偿	[法] 偿罪, 赎罪
 expiative	10	'ekspiətiv	a. =expiatory
 expiator	10	'ekspieitә(r)	n. 抵罪者, 赎罪者	[法] 赎罪者, 偿罪者
@@ -7754,10 +7754,10 @@ expirator	10	'ekspә,reitә	气体发生器
 expiratory	9	ik'spaiәrәtәri	a. 吐气的, 呼气的	[医] 呼[气]的
 expire	4	ik'spaiә	vi. 期满, 呼气, 断气	vt. 呼出
 expire date	4		过期日期；有效期
-expired	8		a. 失效的；过期的
+expired	4		a. 失效的；过期的
 expiree	10	,ikspaiә'ri:	n. (旧时由英国放逐至澳大利亚服刑的)服满刑期者,满期出狱者,前科犯
-expires	10	iksˈpaiəz	v. 期满( expire的第三人称单数 ); 文件、协议等（因到期而）失效; 断气; 逝世
-expiring	9	iksˈpaiərɪŋ	v. 期满( expire的现在分词 ); 文件、协议等（因到期而）失效; 断气; 逝世
+expires	4	iksˈpaiəz	v. 期满( expire的第三人称单数 ); 文件、协议等（因到期而）失效; 断气; 逝世
+expiring	4	iksˈpaiərɪŋ	v. 期满( expire的现在分词 ); 文件、协议等（因到期而）失效; 断气; 逝世
 expirograph	10	iks'paiәrә^rɑ:f	呼气描记器
 expiry	6	ik'spairi	n. 终结, 满期, 呼气, 断气	[经] 满期, 到期
 expiscate	10	eks'piskeit	vt.<主苏格兰>查出,探明, 搜出
@@ -7766,15 +7766,15 @@ explain away	1		通过解释消除
 explain by analogy	4		用类推的方法说明…
 explain oneself	5		说明自己意图, 为自己辩解
 explainable	8		a. 可说明的, 可辩解的, 可解释的
-explained	8		v. 解释（explain的过去式及过去分词）
+explained	1		v. 解释（explain的过去式及过去分词）	v. 解释, 说明
 explainer	9	'eksplә.neitә	n. 讲解员；说锰序
-explaining	8	iksˈpleinɪŋ	v. 讲解, 解释( explain的现在分词 ); 说明…的原因, 辩解; 说明, 解释, 辩解
+explaining	1	iksˈpleinɪŋ	v. 讲解, 解释( explain的现在分词 ); 说明…的原因, 辩解; 说明, 解释, 辩解
 explananda	10	,eksplə'nændə	n. 待解释的词（或词语），待解释事物( explanandum的名词复数 )
 explanandum	10	,eksplә'nændәm	n. [哲]待解释的词(或词语),待解释事物
 explanans	10	ek'spleinænz	n. [哲]词(或词语)的意义,解释要素,解释前提
 explanate	10	'eksplәneit, eks'pleineit	a. 平坦的, 展开的
 explanation	2	.eksplә'neiʃәn	n. 解释, 说明, 辩解, 表明	[经] 解释, 注释, 说明
-explanations	10	eksplə'neɪʃnz	n. 解释, 说明( explanation的复数形式 ); 能说明某事缘由的言语、事实、情况等
+explanations	2	eksplə'neɪʃnz	n. 解释, 说明( explanation的复数形式 ); 能说明某事缘由的言语、事实、情况等
 explanative	10	eks'plænәtiv	a. 说明的, 解释性
 explanatorily	10	ik'splænәtәrili	adv. 说明地, 做为解释地
 explanatory	5	ik'splænәtәri	a. 说明的, 解释的, 辩明的	[法] 解释的, 说明的
@@ -7782,15 +7782,15 @@ explant	9	eks'plænt	vt. 移植	n. (组织培养)分离块, 外植体
 explementary	10	,eksplә'mentәri	辅角的, 相辅的
 explete	10	eks'pli:t	vi. 咒骂，诅咒，使用咒骂语，说脏话
 expletive	7	eks'pli:tiv	a. 填补的, 多余的, 附加的, 补足的	n. 语助词, 虚词, 感叹词, 诅咒语, 咒骂语, 惊叹语, 填补物, 附加物
-expletives	10	ɪksp'li:tɪvz	n. 感叹词, 咒骂语( expletive的复数形式 )
+expletives	7	ɪksp'li:tɪvz	n. 感叹词, 咒骂语( expletive的复数形式 )
 expletory	10	'eksplәtәri	a. 填补的, 多余的, 附加的, 补足的	n. 语助词, 虚词, 感叹词, 诅咒语, 咒骂语, 惊叹语, 填补物, 附加物	[计] 补充的, 多余的
 explicable	7	'eksplikәbl	a. 可说明的, 可解释的
 explicandum	10	,eksplә'kændәm	n. 在待解释的术语或陈述
 explicans	10	'eksplә,kænz	n. 术语或陈述的意义
 explicate	7	'eksplikeit	vt. 详细说明, 解释, 说明, 引伸
-explicated	10	ˈeksplɪˌkeɪtid	v. <正>解释, 说明（文章或计划等）( explicate的过去式和过去分词 )
-explicates	10	ˈeksplɪˌkeɪts	n. <正>解释, 说明（文章或计划等）( explicate的名词复数 )	v. <正>解释, 说明（文章或计划等）( explicate的第三人称单数 )
-explicating	10	ˈeksplɪˌkeɪtɪŋ	v. <正>解释, 说明（文章或计划等）( explicate的现在分词 )
+explicated	7	ˈeksplɪˌkeɪtid	v. <正>解释, 说明（文章或计划等）( explicate的过去式和过去分词 )
+explicates	7	ˈeksplɪˌkeɪts	n. <正>解释, 说明（文章或计划等）( explicate的名词复数 )	v. <正>解释, 说明（文章或计划等）( explicate的第三人称单数 )
+explicating	7	ˈeksplɪˌkeɪtɪŋ	v. <正>解释, 说明（文章或计划等）( explicate的现在分词 )
 explication	7	.ekspli'keiʃәn	n. 解说, 说明, 解释
 explicative	10	ik'splikәtiv,'eksplikei-	a. 解释的, 阐明的
 explicatory	10	ik'splikәtәri,'eks-	a. 解说的, 说明的
@@ -7803,47 +7803,47 @@ explode	3	ik'splәud	vi. 爆炸, 爆发, 激增	vt. 使爆炸
 explode into action	3		突然採取行动
 explode on impact	3		碰撞后爆炸
 explode with laughter	3		哄然大笑
-exploded	8	iks'plәudid	a. 爆炸了的, 分解的, 被破除的, 被戳穿的
+exploded	3	iks'plәudid	a. 爆炸了的, 分解的, 被破除的, 被戳穿的
 explodent	10	ik'splәjdәnt	n. [语]爆破音
 exploder	10	ik'splәudә	n. 使爆炸的人, 爆炸装置, 爆炸物
-explodes	10	iksˈpləudz	v. （使）爆炸( explode的第三人称单数 ); 突然（发出巨响, 活跃起来, 迸发感情）; 推翻; 驳倒
-exploding	7	iksˈpləudɪŋ	v. （使）爆炸( explode的现在分词 ); 突然（发出巨响, 活跃起来, 迸发感情）; 推翻; 驳倒
+explodes	3	iksˈpləudz	v. （使）爆炸( explode的第三人称单数 ); 突然（发出巨响, 活跃起来, 迸发感情）; 推翻; 驳倒
+exploding	3	iksˈpləudɪŋ	v. （使）爆炸( explode的现在分词 ); 突然（发出巨响, 活跃起来, 迸发感情）; 推翻; 驳倒
 exploit	3	'eksplɒit	n. 功绩, 勋绩	vt. 开发, 利用, 开拓, 剥削
 exploitability	10	ik,splɔitә'bilәti	n. 可开发性,可利用性,可剥削性
 exploitable	8	iks'plɔitәbl	a. 可开发的, 可剥削的, 可利用的
 exploitage	10	eks'plɔitidʒ	n. (资源)开发, 出于私利的利用, 剥削, 利用
 exploitation	4	.eksplɒi'teiʃәn	n. 开发, 开采, 剥削	[经] 开发, 剥削, 宜传
 exploitative	7	iks'plɔitәtiv	a. 开发的, 剥削的, (糟蹋地)利用的
-exploited	7	iksˈplɔitid	v. 开采( exploit的过去式和过去分词 ); 利用（…为自己谋利）; 运用; 剥削
+exploited	3	iksˈplɔitid	v. 开采( exploit的过去式和过去分词 ); 利用（…为自己谋利）; 运用; 剥削
 exploitee	10	,eksplɔi'ti:	n. 被剥削者, 被榨取者
 exploiter	8		n. 剥削者	[经] 剥削者
 exploitive	8	iks'plɔitiv	a. 开发资源的, 剥削的
-exploits	10	iksˈplɔits	v. 开采( exploit的第三人称单数 ); 利用（…为自己谋利）; 运用; 剥削
+exploits	3	iksˈplɔits	v. 开采( exploit的第三人称单数 ); 利用（…为自己谋利）; 运用; 剥削
 exploiture	10	ik'splɔitʃә(r)	n. 开发, 利用
 explor	10	ɪksp'lɔ:r	abbr. exploration 探索，调查
 exploration	3	.eksplә'reiʃәn	n. 探险, 踏勘, 探测	[医] 探察
 explorationist	10	,eksplə'reiʃənist	n. 勘探家
-explorations	10	eksplə'reɪʃnz	n. 探险旅行( exploration的复数形式 ); 搜寻; 考察; 勘探
+explorations	3	eksplə'reɪʃnz	n. 探险旅行( exploration的复数形式 ); 搜寻; 考察; 勘探
 explorative	9	eks'plɔ:rәtiv	a. 探险的, 探测的
 explorator	10	eks'plɔ:rәtә	靠模
 exploratory	5	iks'plɔ:rәtәri	a. 探究, 探查, 探察(伤处), 探险, 探测, 勘探, 考察, 钻研, 探索	[医] 探察的
 explore	2	ik'splɒ:	v. 探险, 探测, 探究
 explorer	5	ik'splɒ:rә	n. 探险家, 探测者, 勘探器	[医] 探察器
-explores	10	ɪkˈsplɔː(r)	n. 勘查, 探测, 勘探( explore的名词复数 ); 探索, 探究, 仔细查看	v. 勘查, 探测, 勘探( explore的第三人称单数 ); 探索, 探究, 仔细查看
-exploring	8	iks'plɔ:riŋ	a. 探索的, 探测的；扫描
+explores	2	ɪkˈsplɔː(r)	n. 勘查, 探测, 勘探( explore的名词复数 ); 探索, 探究, 仔细查看	v. 勘查, 探测, 勘探( explore的第三人称单数 ); 探索, 探究, 仔细查看
+exploring	2	iks'plɔ:riŋ	a. 探索的, 探测的；扫描
 exploringly	10	ik'splɔ:riŋli	adv. 探索地
 explosibility	10	ik,splәjzә'bilәti	n. 可爆炸, 容易爆炸
 explosible	10	iks'plәuzәbl	a. 可爆炸的, 容易爆炸的
 explosimeter	10	,iksplәu'simitә	n. 爆炸性气体浓度测验仪器
 explosion	3	ik'splәuʒәn	n. 爆发, 激增, 爆炸(声)	[化] 爆炸
 explosion-proof	10	ɪksp'ləʊʒnpr'u:f	防爆作用
-explosions	10	ɪksp'ləʊʒnz	n. 爆炸( explosion的复数形式 ); 爆发; 激增; （感情, 尤指愤怒的）突然爆发
+explosions	3	ɪksp'ləʊʒnz	n. 爆炸( explosion的复数形式 ); 爆发; 激增; （感情, 尤指愤怒的）突然爆发
 explosive	4	ik'splәusiv	n. 炸药, 爆破音	a. 易爆发的, 爆炸的, 暴躁的
 explosive charge	4		药包
 explosive device	4	iksˈpləusiv diˈvais	引爆装置
 explosively	8		adv. 爆发地, 引起爆炸地
 explosiveness	8	ɪksp'ləʊsɪvnəs	爆炸性; 可爆性
-explosives	5		n. 爆炸物, 炸药；爆炸品（explosive的复数）
+explosives	4		n. 爆炸物, 炸药；爆炸品（explosive的复数）
 explosivity	10	ɪkspləʊ'sɪvɪtɪ	爆炸性
 expo	7	'ekspәu	[经] 展览会, 市集, 义卖
 expometer	10	eks'pɔ,mitә	曝光计, 露光计
@@ -7851,36 +7851,36 @@ exponence	10	ik'spәjnәns	n. [语]说明(阶)
 exponent	5	ik'spәunәnt	n. 说明者, 倡导者, 说明物, 指数	a. 说明的	[计] 指数
 exponential	7	.ekspәu'nenʃәl	a. 指数的	n. 指数	[计] 指数
 exponentially	6	ˌekspə'nenʃəlɪ	adv. 以指数方式
-exponents	10	ɪks'pəʊnənts	n. 倡导者( exponent的复数形式 ); 说明者; 指数; 能手
+exponents	5	ɪks'pəʊnənts	n. 倡导者( exponent的复数形式 ); 说明者; 指数; 能手
 exponible	10	eks'pәunәbl	n. 可说明的命题, 应阐明的命题	a. 可说明的
 export	3	ik'spɒ:t	n. 输出品, 输出	vt. 输出, 出口	vi. 输出物资	[计] 导出
 export deal	3		n. 出口协谈
 export-led	10	'ekspɔ:tl'ed	adj. 由出口带动的
 exportable	9	eks'pɒ:tәbl	a. 可输出的, 适于输出的
 exportation	8	,ekspɔ:'teiʃәn	n. 输出, 出口物, 输出品, 出口	[经] 出口(货)
-exported	7		v. 出口；输出（export的过去分词）
+exported	3		v. 出口；输出（export的过去分词）	n. 输出品, 输出	vt. 输出, 出口	vi. 输出物资
 exporter	5	ik'spɒ:tә	n. 出口商, 输出者, 出口公司	[经] 出口商, 输出者
-exporters	10	ɪks'pɔ:təz	n. 出口商, 输出国( exporter的复数形式 )
-exporting	7		a. 输出的；出口的
+exporters	5	ɪks'pɔ:təz	n. 出口商, 输出国( exporter的复数形式 )
+exporting	3		a. 输出的；出口的
 exposal	10	iks'pәuzәl	n. 曝光, 显露
 expose	3	ik'spәuz	vt. 使暴露, 使曝光, 揭穿, 陈列	[医] 暴露, 露置
 expose to	3	ikˈspəuz tu:	暴露于; 公开揭露
-exposed	4	ik'spәuzd	a. 暴露的, 无掩蔽的, 易受攻击的
-exposed to	4		接触；暴露于
+exposed	3	ik'spәuzd	a. 暴露的, 无掩蔽的, 易受攻击的
+exposed to	3		接触；暴露于
 exposedness	10	-zidnis	n. 暴露, 显露
-exposes	10	ikˈspəuziz	v. 曝光( expose的第三人称单数 ); 暴露; 显露; 揭露
+exposes	3	ikˈspəuziz	v. 曝光( expose的第三人称单数 ); 暴露; 显露; 揭露
 exposit	10	ik'spɔzit	vt.揭示,显示, 说明,解释,阐述
 exposition	5	.ekspә'ziʃәn	n. 阐述, 讲解, 说明, 博览会, 展览会	[经] 展览会, 集市, 义卖市场
-expositions	10	ekspə'zɪʃnz	n. <正>阐述( exposition的复数形式 ); 讲解; 展览会; 博览会
+expositions	5	ekspə'zɪʃnz	n. <正>阐述( exposition的复数形式 ); 讲解; 展览会; 博览会
 expositive	10	eks'pɒzitiv	a. 说明的, 解释的
 expositor	10	ik'spɒzitә	n. 说明者, 解释者
 expositorial	10	ik'spɔzi'tɔ:riәl	a. 说明的, 解释的
 expositorily	10	ik'spɔzitәrili	adv. 以解说的方式
 expository	8	ik'spɒzitәri	a. 说明的, 解释的
 expostulate	9	ik'spɔstjuleit	vi. 劝诫, 告诫；忠告
-expostulated	10	ɪkˈspɔstʃəˌleɪtid	v. 告诫, 规劝( expostulate的过去式和过去分词 )
-expostulates	10	ɪkˈspɔstʃəˌleɪts	v. 告诫, 规劝( expostulate的第三人称单数 )
-expostulating	10	ɪkˈspɔstʃəˌleɪtɪŋ	v. 告诫, 规劝( expostulate的现在分词 )
+expostulated	9	ɪkˈspɔstʃəˌleɪtid	v. 告诫, 规劝( expostulate的过去式和过去分词 )
+expostulates	9	ɪkˈspɔstʃəˌleɪts	v. 告诫, 规劝( expostulate的第三人称单数 )
+expostulating	9	ɪkˈspɔstʃəˌleɪtɪŋ	v. 告诫, 规劝( expostulate的现在分词 )
 expostulatingly	10	ik'spɔstjjleitiŋli	adv. 告诫地
 expostulation	10	ik.spɒstʃә'leiʃәn	n. 劝告, 谏言
 expostulator	10	ik'spɒstjuleitә	n. 劝告者, 忠告者
@@ -7888,11 +7888,11 @@ expostulatory	10	ik'spɒstjulәtәri	a. 忠告的, 训诫的
 exposture	10	ik'spəustʃə	n. [罕用语]=exposure
 exposure	3	ik'spәuʒә	n. 暴露, 揭发, 揭露	[化] 曝光量; 照射; 照射量
 exposure therapy	3	iksˈpəuʒə ˈθerəpi	暴露疗法
-exposures	10	iksˈpəuʒəz	n. 暴露( exposure的复数形式 ); 揭发; 公开; （商品等的）展出
+exposures	3	iksˈpəuʒəz	n. 暴露( exposure的复数形式 ); 揭发; 公开; （商品等的）展出
 expound	6	ik'spaund	v. 详细说明, 解释
-expounded	10	ɪkˈspaʊndid	v. 论述, 详细讲解( expound的过去式和过去分词 )
-expounding	10	ɪkˈspaʊndɪŋ	v. 论述, 详细讲解( expound的现在分词 )
-expounds	10	ɪkˈspaʊndz	v. 论述, 详细讲解( expound的第三人称单数 )
+expounded	6	ɪkˈspaʊndid	v. 论述, 详细讲解( expound的过去式和过去分词 )
+expounding	6	ɪkˈspaʊndɪŋ	v. 论述, 详细讲解( expound的现在分词 )
+expounds	6	ɪkˈspaʊndz	v. 论述, 详细讲解( expound的第三人称单数 )
 express	1	ik'spres	n. 快车, 快递, 专使	a. 明确的, 丝毫不差的, 专门的, 快的	vt. 表达, 表示, 表露
 express a parcel	4		用快件邮寄邮包
 express as	1		表示成, 以...表示
@@ -7910,10 +7910,10 @@ express sorrow for	4		对...表示遗憾
 express train	2		直达快车,特快列车
 express way	1		高速公路
 expressage	10	ik'spresidʒ	n. 快递, 速递费
-expressed	6	iksˈprest	v. 表达( express的过去式和过去分词 ); （用符号等）表示; 榨; [express oneself]（如在说话、写
-expresses	10	iksˈpresiz	n. 快车( express的名词复数 ); <英>快运; [E-]快报; 快件服务
+expressed	1	iksˈprest	v. 表达( express的过去式和过去分词 ); （用符号等）表示; 榨; [express oneself]（如在说话、写
+expresses	1	iksˈpresiz	n. 快车( express的名词复数 ); <英>快运; [E-]快报; 快件服务
 expressible	9	ik'spresәbl	a. 可表现的, 可榨出的
-expressing	10	iksˈpresɪŋ	v. 表达( express的现在分词 ); （用符号等）表示; 榨; [express oneself]（如在说话、写作或绘画
+expressing	1	iksˈpresɪŋ	v. 表达( express的现在分词 ); （用符号等）表示; 榨; [express oneself]（如在说话、写作或绘画
 expression	2	ik'spreʃәn	n. 表达, 表现, 词语, 措辞	[计] 表达式
 expression mark	2	iksˈpreʃən mɑ:k	表示感情色彩的符号
 expressional	10	ik'spreʃәnl	a. 表现的, 表情的
@@ -7932,32 +7932,32 @@ expressman	10	ik'spresmæn	n. 递送工人, 营捷运业者
 expresso	10	eks'presәu	n. (蒸汽加压煮出的)浓咖啡
 expressure	10	ik'spreʃə	n. [废语]；表达；表现, 表示
 expressway	7	ik'spreswei	n. 高速公路
-expressways	10	ɪksp'resweɪz	n. 高速公路( expressway的复数形式 )
+expressways	7	ɪksp'resweɪz	n. 高速公路( expressway的复数形式 )
 expromission	10	,eksprәj'miʃәn	n. 新债务人承担债务而解除旧债务人责任的行为
 expromissor	10	,eksprәj'misә(r)	n. 新债务人, 承担债务人
 expropriate	8	eks'prәuprieit	vt. 剥夺, 没收, 征用	[法] 征用, 没收, 剥夺...的所有权
-expropriated	9	ekˈsprəʊpri:ˌeɪtid	v. 没收（财产）, 征用( expropriate的过去式和过去分词 ); 剥夺…的所有权
-expropriates	10	ekˈsprəʊpri:ˌeɪts	n. 没收（财产）, 征用( expropriate的名词复数 ); 剥夺…的所有权	v. 没收（财产）, 征用( expropriate的第三人称单数 ); 剥夺…的所有权
-expropriating	10	ekˈsprəʊpri:ˌeɪtɪŋ	v. 没收（财产）, 征用( expropriate的现在分词 ); 剥夺…的所有权
+expropriated	8	ekˈsprəʊpri:ˌeɪtid	v. 没收（财产）, 征用( expropriate的过去式和过去分词 ); 剥夺…的所有权
+expropriates	8	ekˈsprəʊpri:ˌeɪts	n. 没收（财产）, 征用( expropriate的名词复数 ); 剥夺…的所有权	v. 没收（财产）, 征用( expropriate的第三人称单数 ); 剥夺…的所有权
+expropriating	8	ekˈsprəʊpri:ˌeɪtɪŋ	v. 没收（财产）, 征用( expropriate的现在分词 ); 剥夺…的所有权
 expropriation	8	eks.prәupri'eiʃәn	n. 征用, 收用, 征收	[经] 征用, 没收, 征购
 exptl	10	'ɪksptl	abbr. experimental 实验的, 根据实验的
 expugnable	10	eks'pʌ^nәbl	a. 可突击的, 可攻克的
 expulse	10	iks'pʌls	v. 逐出, 开除
 expulsion	5	ik'spʌlʃәn	n. 逐出, 开除, 驱逐, 排气	[医] 逼出
-expulsions	10	ɪkˈspʌlʃənz	n. 喷出( expulsion的复数形式 ); 排出; 开除; 驱逐
+expulsions	5	ɪkˈspʌlʃənz	n. 喷出( expulsion的复数形式 ); 排出; 开除; 驱逐
 expulsive	10	ik'spʌlsiv	a. 逐出的, 有驱逐权的	[医] 逼出的
 expunction	10	ik'spʌŋkʃәn	n. 消去, 消除, 消灭
 expunctuation	10	ik,spʌŋktjj'eiʃәn	n. (古代手稿中)在字母(或词)下打小点表示删去(=expunction)
 expunge	7	ik'spʌndʒ	vt. 擦掉, 删掉, 除去
-expunged	10	ɪkˈspʌndʒd	v. 擦掉( expunge的过去式和过去分词 ); 除去; 删去; 消除
+expunged	7	ɪkˈspʌndʒd	v. 擦掉( expunge的过去式和过去分词 ); 除去; 删去; 消除
 expungement	10	ɪks'pʌndʒmənt	n. expunge（擦去，拭去）的变形
 expunger	10	ɪk'spʌn(d)ʒ; ek-	vt. 擦去, 拭去, 抹掉, 涂去：；除去；删去, 删除, 勾销, 省略；消除：
-expunges	10	ɪkˈspʌndʒz	v. 擦掉( expunge的第三人称单数 ); 除去; 删去; 消除
+expunges	7	ɪkˈspʌndʒz	v. 擦掉( expunge的第三人称单数 ); 除去; 删去; 消除
 expunging	10	ɪkˈspʌndʒɪŋ	v. 擦掉( expunge的现在分词 ); 除去; 删去; 消除
 expurgate	8	'ekspә:geit	vt. 删除, 修订, 使纯洁
-expurgated	10	ˈekspəˌgeɪtid	v. 删除（书等中的）令人反感的成分, 修订, 删去（不当处）( expurgate的过去式和过去分词 )
-expurgates	10	ˈekspəˌgeɪts	v. 删除（书等中的）令人反感的成分, 修订, 删去（不当处）( expurgate的第三人称单数 )
-expurgating	10	ˈekspəˌgeɪtɪŋ	v. 删除（书等中的）令人反感的成分, 修订, 删去（不当处）( expurgate的现在分词 )
+expurgated	8	ˈekspəˌgeɪtid	v. 删除（书等中的）令人反感的成分, 修订, 删去（不当处）( expurgate的过去式和过去分词 )
+expurgates	8	ˈekspəˌgeɪts	v. 删除（书等中的）令人反感的成分, 修订, 删去（不当处）( expurgate的第三人称单数 )
+expurgating	8	ˈekspəˌgeɪtɪŋ	v. 删除（书等中的）令人反感的成分, 修订, 删去（不当处）( expurgate的现在分词 )
 expurgation	10	.ekspә'geiʃәn	n. 消去, 删去, 廓清
 expurgator	10	'ekspәgeitә	n. 削除者, 修订者, 净化文字内容者
 expurgatorial	10	ik,sp\\\\:^ә'tɔ:riәl	a. 修订的, 廓清的, 使纯洁的, 删除的, 订正的
@@ -8013,9 +8013,9 @@ extemporisation	10	ik,stempәrai'zeiʃәn;-ri'z-	n. <主英>=extemporization
 extemporise	10	ik'stempәraiz	vi.& vt.<主英>=extemporize
 extemporization	10	ik,stempәrai'zeiʃәn;-ri'z-	n. 即席作成, 即席演说, 即兴之作
 extemporize	8	ik'stempәraiz	v. 即席演说, 即兴演奏, 当场作成
-extemporized	10	ɪkˈstempəˌraɪzd	v. 即兴创作, 即席演奏( extemporize的过去式和过去分词 )
-extemporizes	10	ɪkˈstempəˌraɪziz	v. 即兴创作, 即席演奏( extemporize的第三人称单数 )
-extemporizing	10	ɪkˈstempəˌraɪzɪŋ	v. 即兴创作, 即席演奏( extemporize的现在分词 )
+extemporized	8	ɪkˈstempəˌraɪzd	v. 即兴创作, 即席演奏( extemporize的过去式和过去分词 )
+extemporizes	8	ɪkˈstempəˌraɪziz	v. 即兴创作, 即席演奏( extemporize的第三人称单数 )
+extemporizing	8	ɪkˈstempəˌraɪzɪŋ	v. 即兴创作, 即席演奏( extemporize的现在分词 )
 extencisor	10	ek'sten,saizә(r)	n. 指腕锻炼器
 extend	2	ik'stend	v. 扩充, 延伸, 伸展, 扩大	[计] 扩展
 extend oneself	5		竭力, 竭尽全力
@@ -8023,13 +8023,13 @@ extend out	2		向外扩展
 extend over	2		涉及,波及
 extend to	2	iksˈtend tu:	（使）达到, 伸展到
 extendable	8	ek'stendәbl	a. 可延长的；可展开的；可扩张的
-extended	4	ik'stendid	a. 延续的, 伸出的, 竭尽全力的, 广大的, 扩大范围的	[法] 展期的, 延期的, 延长的
-extended break	4		长时间休息
-extended family	4	iksˈtendid ˈfæmili	n. 大家庭, 扩大的家庭（如数代同堂的家庭）
-extended order	4		【军事】=open order
+extended	2	ik'stendid	a. 延续的, 伸出的, 竭尽全力的, 广大的, 扩大范围的	[法] 展期的, 延期的, 延长的
+extended break	2		长时间休息
+extended family	2	iksˈtendid ˈfæmili	n. 大家庭, 扩大的家庭（如数代同堂的家庭）
+extended order	2		【军事】=open order
 extender	8	iks'tendә	[计] 扩展器, 延长器, 扩充部件	[化] 补充剂; 填料
 extendfile	10	iksˊtendfail	扩展文件
-extending	9		n. 扩展；伸长
+extending	2		n. 扩展；伸长
 extensacuta	10	,ekstәn'sækjutә	上颚膜片
 extense	10	ik'stens	a. 伸展的, 扩展的（等于extensus）
 extensibility	10	ik.stensi'biliti	n. 可延长性, 展开性	[计] 可扩充性
@@ -8054,8 +8054,8 @@ extensometer	10	,eksten'sɔmitә	n. 伸长计	[医] 伸长计, 伸展计
 extensor	8	ik'stensә	n. 伸肌	[医] 伸肌
 extent	1	ik'stent	n. 范围, 程度, 区域	[计] 范围
 extenuate	9	ik'stenjueit	vt. 减轻, 为...找借口	[法] 减轻, 低估, 藐视
-extenuated	10	ɪkˈstenju:ˌeɪtid	v. （用偏袒的辩解或借口）减轻( extenuate的过去式和过去分词 ); 低估, 藐视
-extenuates	10	ɪkˈstenju:ˌeɪts	v. （用偏袒的辩解或借口）减轻( extenuate的第三人称单数 ); 低估, 藐视
+extenuated	9	ɪkˈstenju:ˌeɪtid	v. （用偏袒的辩解或借口）减轻( extenuate的过去式和过去分词 ); 低估, 藐视
+extenuates	9	ɪkˈstenju:ˌeɪts	v. （用偏袒的辩解或借口）减轻( extenuate的第三人称单数 ); 低估, 藐视
 extenuating	9	eks'tenjueitiŋ	a. 使减轻的, 情有可原的
 extenuation	10	ik.stenju'eiʃәn	n. 酌情减轻, 减轻	[医] 减轻, 减量, 细小, 消瘦
 extenuative	10	ik'stenjjәtiv	a. 使减轻的, 情有可原的
@@ -8068,17 +8068,17 @@ exteriorize	10	eks'tiәriәraiz	vt. 把...从腹内取出	[医] 外向化, 外�
 exteriorized	10	eksˈtiəriəraizd	v. 将器官由腹取出( exteriorize的过去式和过去分词 )
 exteriorizes	10	eksˈtiəriəraiziz	v. 将器官由腹取出( exteriorize的第三人称单数 )
 exteriorizing	10	eksˈtiəriəraizɪŋ	v. 将器官由腹取出( exteriorize的现在分词 )
-exteriors	10	eksˈtiəriəz	n. 外面( exterior的复数形式 ); 外貌; 户外景色图
+exteriors	5	eksˈtiəriəz	n. 外面( exterior的复数形式 ); 外貌; 户外景色图
 exterma	10	eks'tә:mә	极值
 exterminable	10	ik'stə:minəbl	a. exterminate的变形
 exterminate	7	ik'stә:mineit	vt. 扑灭, 消灭, 根绝
-exterminated	10	ɪkˈstɜ:məˌneɪtid	v. 消灭, 根绝( exterminate的过去式和过去分词 )
-exterminates	10	ɪkˈstɜ:məˌneɪts	n. 消灭, 根绝( exterminate的名词复数 )	v. 消灭, 根绝( exterminate的第三人称单数 )
-exterminating	9	ɪkˈstɜ:məˌneɪtɪŋ	v. 消灭, 根绝( exterminate的现在分词 )
+exterminated	7	ɪkˈstɜ:məˌneɪtid	v. 消灭, 根绝( exterminate的过去式和过去分词 )
+exterminates	7	ɪkˈstɜ:məˌneɪts	n. 消灭, 根绝( exterminate的名词复数 )	v. 消灭, 根绝( exterminate的第三人称单数 )
+exterminating	7	ɪkˈstɜ:məˌneɪtɪŋ	v. 消灭, 根绝( exterminate的现在分词 )
 extermination	7	ik.stә:mi'neiʃәn	n. 消灭, 根绝
 exterminative	10	ik'st\\\\:minәtiv	a. 根绝的, 有根绝作用的
 exterminator	8	ik'stә:mәneitә	n. 根除者, 扑灭者, 害虫驱除剂
-exterminators	10	ikˈstə:mineitəz	n. 扑灭的人, 害虫驱除剂( exterminator的复数形式 )
+exterminators	8	ikˈstə:mineitəz	n. 扑灭的人, 害虫驱除剂( exterminator的复数形式 )
 exterminatory	10	ik'stә:minәtәri	a. 根除的, 有除绝作用的
 extermine	10	ik'st\\\\:min	vt.<废>=exterminate
 extern	10	eks'tә:n	n. 走读生, 走读医学实习生	[医] 实习医学生
@@ -8094,11 +8094,11 @@ externalist	10	ik'stə:nəlist	n. 过分讲究外表者; 注重 (或拘泥)形�
 externality	7	.ekstә:'næliti	n. 外形, 外在性
 externalization	9		n. 客观化, 外表性, 外表化, 客观性
 externalize	7	ik'stә:nәlaiz	vt. 给...以外型, 使客观化, 使具体化	[医] 表面化
-externalized	9	eksˈtə:nəˌlaizd	v. 给…以外形, 使客观化, 使具体化( externalize的过去式和过去分词 )
-externalizes	10	eksˈtə:nəˌlaiziz	v. 给…以外形, 使客观化, 使具体化( externalize的第三人称单数 )
-externalizing	8	eksˈtə:nəˌlaizɪŋ	v. 给…以外形, 使客观化, 使具体化( externalize的现在分词 )
+externalized	7	eksˈtə:nəˌlaizd	v. 给…以外形, 使客观化, 使具体化( externalize的过去式和过去分词 )
+externalizes	7	eksˈtə:nəˌlaiziz	v. 给…以外形, 使客观化, 使具体化( externalize的第三人称单数 )
+externalizing	7	eksˈtə:nəˌlaizɪŋ	v. 给…以外形, 使客观化, 使具体化( externalize的现在分词 )
 externally	6		adv. 在外部, 外表上, 从外面, 在外面, 从外部
-externals	10	ɪkˈstɜ:nlz	n. 外面的( external的复数形式 ); 外部的; 外观的; 外国的
+externals	2	ɪkˈstɜ:nlz	n. 外面的( external的复数形式 ); 外部的; 外观的; 外国的
 externe	10	eks'tә:n	n. 走读生, 走读医学研究生	a. <古>外(面)的, 外来的
 externship	10	'ekst\\\\:nʃip	n. (师范、工程等专业学生的)校外实习期
 externus	10	eks'tә:nәs	外的, 外部的, 外界的(指远离器官或体腔中心的结构)
@@ -8113,28 +8113,28 @@ extinction	4	ik'stiŋkʃәn	n. 消失, 消灭, 废止	[化] 消光; 熄灭
 extinctive	10	ik'stiŋktiv	a. 使消灭的	[医] 消退的
 extinguish	6	ik'stiŋgwiʃ	vt. 熄灭, 使消亡, 压制, 使减色	[医] 消灭
 extinguishable	10	ɪks'tɪŋɡwɪʃəbl	a. 可熄灭的, 可绝灭的
-extinguished	9	ɪks'tɪŋwɪʃt	v. 使熄灭, 扑灭( extinguish的过去式和过去分词 ); 使…不复存在
+extinguished	6	ɪks'tɪŋwɪʃt	v. 使熄灭, 扑灭( extinguish的过去式和过去分词 ); 使…不复存在
 extinguisher	7	ik'stiŋ^wiʃә(r)	n. 熄灭者, 灭火器, 消灭者	[化] 灭火器; 灭火剂
-extinguishers	10	ɪkˈstɪŋgwɪʃəz	n. 熄火者( extinguisher的复数形式 ); 消火者; 消火器; 熄火器
-extinguishes	10	iksˈtiŋɡwiʃiz	v. 使熄灭, 扑灭( extinguish的第三人称单数 ); 使…不复存在
-extinguishing	9	iks'tiŋ^wiʃiŋ	熄灭
+extinguishers	7	ɪkˈstɪŋgwɪʃəz	n. 熄火者( extinguisher的复数形式 ); 消火者; 消火器; 熄火器
+extinguishes	6	iksˈtiŋɡwiʃiz	v. 使熄灭, 扑灭( extinguish的第三人称单数 ); 使…不复存在
+extinguishing	6	iks'tiŋ^wiʃiŋ	熄灭
 extinguishment	10	iks'tiŋ^wiʃmәnt	n. 消灭, 绝灭
 extirpate	8	'ekstә:peit	vt. 连根拔起, 消灭, 根除, 毁灭
-extirpated	10	ˈekstəˌpeɪtid	v. 消灭, 灭绝( extirpate的过去式和过去分词 ); 根除
-extirpates	10	ˈekstəˌpeɪts	v. 消灭, 灭绝( extirpate的第三人称单数 ); 根除
-extirpating	10	ˈekstəˌpeɪtɪŋ	v. 消灭, 灭绝( extirpate的现在分词 ); 根除
+extirpated	8	ˈekstəˌpeɪtid	v. 消灭, 灭绝( extirpate的过去式和过去分词 ); 根除
+extirpates	8	ˈekstəˌpeɪts	v. 消灭, 灭绝( extirpate的第三人称单数 ); 根除
+extirpating	8	ˈekstəˌpeɪtɪŋ	v. 消灭, 灭绝( extirpate的现在分词 ); 根除
 extirpation	9	.ekstә:'peiʃәn	n. 消灭, 根除, 毁灭	[医] 摘除
 extirpatory	10	ek'stɜːpə,tərɪ	a. 根除的, 除尽的；灭绝的, 消灭的
 extol	6	ik'stәul	vt. 颂扬, 称赞, 吹捧
 extoll	10	iks'tɔl	vt. 赞美, 吹捧, 颂扬
-extolled	10	ɪkˈstəʊld	v. 赞颂, 赞扬, 赞美( extol的过去式和过去分词 )
-extolling	10	ɪkˈstəʊlɪŋ	v. <美>赞美( extoll的现在分词 ); 赞颂, 赞扬, 赞美( extol的现在分词 )
+extolled	6	ɪkˈstəʊld	v. 赞颂, 赞扬, 赞美( extol的过去式和过去分词 )
+extolling	6	ɪkˈstəʊlɪŋ	v. <美>赞美( extoll的现在分词 ); 赞颂, 赞扬, 赞美( extol的现在分词 )
 extolment	10	ɪks'təʊlm'ənt	n. 赞颂, 赞扬, 赞美
-extols	10	ɪkˈstəʊlz	v. 赞颂, 赞扬, 赞美( extol的第三人称单数 )
+extols	6	ɪkˈstəʊlz	v. 赞颂, 赞扬, 赞美( extol的第三人称单数 )
 extorsive	10	ik'stɔ:siv	a. 敲诈的, 勒索的
 extort	7	ik'stɒ:t	vt. 勒索, 敲诈, 强要	[医] 外旋
-extorted	10	ɪkˈstɔ:tid	v. 敲诈( extort的过去式和过去分词 ); 曲解
-extorting	10	ɪkˈstɔ:tɪŋ	v. 敲诈( extort的现在分词 ); 曲解
+extorted	7	ɪkˈstɔ:tid	v. 敲诈( extort的过去式和过去分词 ); 曲解
+extorting	7	ɪkˈstɔ:tɪŋ	v. 敲诈( extort的现在分词 ); 曲解	vt. 勒索, 敲诈, 强要	[医] 外旋
 extortion	6	ik'stɒ:ʃәn	n. 勒索, 敲诈, 强取	[经] 勒索, 强夺
 extortionary	10	ik'stɒ:ʃәnәri	a. 勒索的, 硬要的, 敲诈性的
 extortionate	8	ik'stɒ:ʃәnәt	a. 敲诈的, 勒索的, 过度的, 昂贵的	[法] 勒索的, 敲诈的, 强夺的
@@ -8143,7 +8143,7 @@ extortioner	10	ik'stɒ:ʃәnә	n. 勒索者, 敲诈者	[法] 勒索者, 敲诈�
 extortionist	8	ik'stɔ:ʃәnә.-ʃәnist	n. 勒索者；勒索钱财
 extortive	10	ik'stɔ:tiv	a. 敲诈的,勒索的, 强求的,逼取的
 extortor	10	iks'tɔ:tә	外旋肌
-extorts	10	ɪkˈstɔ:ts	v. 敲诈( extort的第三人称单数 ); 曲解
+extorts	7	ɪkˈstɔ:ts	v. 敲诈( extort的第三人称单数 ); 曲解
 extra	2	'ekstrә	n. 额外的事物, 另外的收费	a. 额外的, 特别的	adv. 额外地, 特别地, 非常地
 extra large	2	ˈekstrə lɑ:dʒ	特大号; 海
 extra point	2	ˈekstrə pɔint	（美式足球）加分踢球
@@ -8174,15 +8174,15 @@ extract from	3		从…中提取
 extractability	10	ɪkstræktə'bɪlɪtɪ	可萃性, 萃取率
 extractable	9	ik'stræktәbl	a. 可抽出的, 可摘录的, 可推断出的, 可提取的, 可榨取的, 可榨出的, 可拔出的
 extractant	10	ik'stræktənt	n. [分化] 提取剂；提炼物；分馏物
-extracted	8	iks'træktid	a. 引出的；萃取的
+extracted	3	iks'træktid	a. 引出的；萃取的
 extractiform	10	ek'stræktɪfɔːm	a. 浓缩的
-extracting	10	iks'træktiŋ	n. 提取；萃取；撷取
+extracting	3	iks'træktiŋ	n. 提取；萃取；撷取
 extraction	5	ik'strækʃәn	n. 抽出, 取出, 拔出术, 抽出物	[化] 萃取; 提取
-extractions	10	ɪkˈstrækʃənz	n. 取出( extraction的复数形式 ); 摘要; 血统; 拔牙
+extractions	5	ɪkˈstrækʃənz	n. 取出( extraction的复数形式 ); 摘要; 血统; 拔牙
 extractive	8	ik'stræktiv	a. 引得出的, 萃取的, 抽取的	n. 抽出物, 精, 熬汁
 extractor	7	ik'stræktә	n. 抽出器, 拔取的人, 抽出者	[计] 抽取字; 析取字
-extractors	10	ɪkst'ræktəz	n. 抽油烟机( extractor的复数形式 )
-extracts	10	iksˈtrækts	n. 摘录( extract的名词复数 ); 引用; 提炼物; 浓缩物	v. 提取( extract的第三人称单数 ); （费力地）拔出; 选取; 获得
+extractors	7	ɪkst'ræktəz	n. 抽油烟机( extractor的复数形式 )
+extracts	3	iksˈtrækts	n. 摘录( extract的名词复数 ); 引用; 提炼物; 浓缩物	v. 提取( extract的第三人称单数 ); （费力地）拔出; 选取; 获得
 extracurial	10	,ekstrә'kjjәriәl	a. 法庭外安排解决的,庭外和解的
 extracurrent	10	,ekstrә'kʌrәnt	额外电流, 暂时电流
 extracurricular	6	.ekstrәkә'rikjulә	a. 课外的, 业余的
@@ -8191,10 +8191,10 @@ extracutaneous	10	,ekstrәkju:'teiniәs	a. 真皮外的
 extraditable	10	'ekstrәdaitәbl	a. 该引渡的, 可引渡的	[法] 可引渡的, 可引渡逃犯的
 extradite	7	'ekstrәdait	vt. 引渡, 获取(逃犯等)的引渡	[法] 引渡, 使被引渡
 extradited	10	ˈekstrəˌdaɪtid	v. 引渡( extradite的过去式和过去分词 )
-extradites	10	ˈekstrəˌdaɪts	n. 引渡( extradite的名词复数 )	v. 引渡( extradite的第三人称单数 )
+extradites	7	ˈekstrəˌdaɪts	n. 引渡( extradite的名词复数 )	v. 引渡( extradite的第三人称单数 )
 extraditing	10	ˈekstrəˌdaɪtɪŋ	v. 引渡( extradite的现在分词 )
 extradition	6	.ekstrә'diʃәn	n. 引渡逃犯, 亡命者送还本国	[法] 引渡
-extraditions	10	ekstrə'dɪʃ(ə)n	n. 引渡；亡命者送还本国
+extraditions	6	ekstrə'dɪʃ(ə)n	n. 引渡；亡命者送还本国
 extraembryonic	10	'ekstrә,embrai'ɔnik	a. 胚胎外的
 extraepicardial	10	,ekstrәepi'kɑ:diәl	心外膜的
 extraessential	10	.ekstrә'esenʃәl	a. 离开本质的, 非主要的
@@ -8231,7 +8231,7 @@ extraocular	10	,ekstrә'ɔkjulә	a. (位于或发生于)眼睛外面的, 眼外�
 extraofficial	10	,ekstrәә'fiʃәl	a. 职务以外的, 职权外的
 extraoral	10	,ekstrә'ɔ:rәl	口外的
 extraordinaire	9	,ekstrә,ɔ:di'neә	<法>adj.[用作后置形容词]异常的,特别的,非凡的
-extraordinaries	10		a. 非凡的；特别的；离奇的；临时的；特派的
+extraordinaries	3		a. 非凡的；特别的；离奇的；临时的；特派的
 extraordinarily	5	ik'strɔ:dθnәrili	adv. 非凡, 破例, 特别, 非常, 离奇, 使人惊奇, 惊人, 特命, 特派
 extraordinary	3	ik'strɒ:dәnәri	a. 非常的, 特别的, 非凡的	[经] 非常的, 特别的, 临时的
 extraovate	10	,ekstrә'әjveit	a. 卵外的
@@ -8240,9 +8240,9 @@ extraparochial	10	,ekstrәpә'rәjkiәl	a. 教区外的
 extraphysical	10	,ekstrә'fizikәl	a. 不受物理定律(或方法)支配的
 extrapolability	10	,ekstrә,pɔlә'biliti	n. 凭已有资料进行推断(或外推)的能力
 extrapolate	6	ek'stræpәleit	v. 推断, 外推
-extrapolated	10	ɪkˈstræpəˌleɪtid	v. （由已知资料对未知事实或价值）推算, 推断( extrapolate的过去式和过去分词 )
-extrapolates	10	ɪkˈstræpəˌleɪts	n. （由已知资料对未知事实或价值）推算, 推断( extrapolate的名词复数 )	v. （由已知资料对未知事实或价值）推算, 推断( extrapolate的第三人称单数 )
-extrapolating	10	ɪkˈstræpəˌleɪtɪŋ	v. （由已知资料对未知事实或价值）推算, 推断( extrapolate的现在分词 )
+extrapolated	6	ɪkˈstræpəˌleɪtid	v. （由已知资料对未知事实或价值）推算, 推断( extrapolate的过去式和过去分词 )
+extrapolates	6	ɪkˈstræpəˌleɪts	n. （由已知资料对未知事实或价值）推算, 推断( extrapolate的名词复数 )	v. （由已知资料对未知事实或价值）推算, 推断( extrapolate的第三人称单数 )
+extrapolating	6	ɪkˈstræpəˌleɪtɪŋ	v. （由已知资料对未知事实或价值）推算, 推断( extrapolate的现在分词 )
 extrapolation	7	.ekstæpә'leiʃәn	n. 推断, 外推法	[计] 外插法
 extraporate	10	eks'træpәreit	具外孔的
 extrarenal	10	,ekstrә'ri:nәl	a. (位于或发生在)肾外的
@@ -8267,12 +8267,12 @@ extrathecal	10	'ekstrә'θekәl	鞘外的
 extratropical	10	,ekstrә'trɔpikәl	a. [地理]热带以外的, 发现于较高纬度地带的
 extrauterine	10	,ekstrә'ju:tәrain	a. 子宫外的
 extravagance	6	ik'strævәgәns	n. 奢侈, 浪费, 放肆的言行
-extravagances	10	ɪkˈstrævəgənsiz	n. 奢侈( extravagance的复数形式 ); 挥霍; 奢侈品; 放纵的言行等
+extravagances	6	ɪkˈstrævəgənsiz	n. 奢侈( extravagance的复数形式 ); 挥霍; 奢侈品; 放纵的言行等
 extravagancy	10	ɪk'strævəgənsɪ	n. 浪费, 挥霍
 extravagant	5	ik'strævgәnt	a. 奢侈的, 挥霍无度的, 浪费的
 extravagantly	7	ɪk'strævəɡəntlɪ	adv. 挥霍无度地
 extravaganza	6	eks,trævә'^ænzә	n. 狂文, 铺张华丽的表演, 狂行, 狂言, 狂剧, 狂曲, 狂诗
-extravaganzas	10	ɪkˌstrævəˈgænzəz	n. 娱乐表演( extravaganza的复数形式 ); 盛大表演（比赛）; 盛事。; 内容狂妄的作品
+extravaganzas	6	ɪkˌstrævəˈgænzəz	n. 娱乐表演( extravaganza的复数形式 ); 盛大表演（比赛）; 盛事。; 内容狂妄的作品
 extravagate	10	iks'trævә^eit	v. 漂泊, 越轨
 extravagation	10	ik,strævə'ɡeiʃən	n. extravagate的变形
 extravaginal	10	,ekstrә,vә'dʒainәl, -'væ^inәl	穿叶鞘的
@@ -8298,17 +8298,17 @@ extremely high frequency	3		极高频
 extremeness	10	iksˊtriːmnis	n. 极端;非常;最后
 extremism	6	ik'stri:mizm	n. 极端倾向, 极端论, 过激主义
 extremist	5	iks'tri:mist	[经] 偏激份子
-extremists	10	ɪkst'ri:mɪsts	n. 极端主义者, 偏激的人( extremist的复数形式 )
-extremities	10	ɪks'tremɪtɪs	n. 端点( extremity的名词复数 ); 尽头; 手和足; 极窘迫的境地
+extremists	5	ɪkst'ri:mɪsts	n. 极端主义者, 偏激的人( extremist的复数形式 )
+extremities	6	ɪks'tremɪtɪs	n. 端点( extremity的名词复数 ); 尽头; 手和足; 极窘迫的境地
 extremity	6	ik'stremiti	n. 极端, 极点, 困境, 绝境	[医] 肢, 端
 extremophile	9	ɪks'təi:məfɪl	n. “嗜极生物”, 或称作“嗜极菌”, 生活在各种极端恶劣环境下的微生物。
 extremophiles	10	ɪks'təi:məfɪlz	n. 极端生物; 极端微生物; 族群
 extremum	10	ik'stri:mәm	n. 极值
 extricable	8	'ekstrikәbl	a. 可救出的, 可解救的
 extricate	6	'ekstrikeit	vt. 使解脱, 救出
-extricated	10	ˈekstrɪˌkeɪtid	v. 使摆脱困难, 脱身( extricate的过去式和过去分词 )
-extricates	10	ˈekstrɪˌkeɪts	v. 使摆脱困难, 脱身( extricate的第三人称单数 )
-extricating	10	ˈekstrɪˌkeɪtɪŋ	v. 使摆脱困难, 脱身( extricate的现在分词 )
+extricated	6	ˈekstrɪˌkeɪtid	v. 使摆脱困难, 脱身( extricate的过去式和过去分词 )
+extricates	6	ˈekstrɪˌkeɪts	v. 使摆脱困难, 脱身( extricate的第三人称单数 )
+extricating	6	ˈekstrɪˌkeɪtɪŋ	v. 使摆脱困难, 脱身( extricate的现在分词 )
 extrication	9	.ekstri'keiʃәn	n. 救出, 解脱, 游离
 extrinsic	7	ek'strinsik	a. 外在的, 外来的, 非国有的, 外表的	[医] 外部的, 体外的
 extrinsical	10	ekst'rɪnsɪkl	a. 非固有的, 非本质的
@@ -8320,10 +8320,10 @@ extrophy	10	'ekstrɔfi	外向性
 extroversion	8	.ekstrә'vә:ʃәn	n. 外翻, 外倾	[医] 外翻, 外倾
 extroversive	10	,ekstrә'v\\\\:siv	a. 外翻的, 外倾的,外向的
 extrovert	7	'ekstrәuvә:t	n. 外向性格的人	[医] 外倾[性格]者
-extroverted	8	'ekstrәuvә:tid	a. 外向性的；性格外向的；喜社交的
+extroverted	7	'ekstrәuvә:tid	a. 外向性的；性格外向的；喜社交的
 extrovertish	10	'ekstrә,v\\\\:tiʃ	a. 外向者的, 如外向者的
 extrovertive	10	'ekstrә,v\\\\:tiv	a. 偏向于外向的
-extroverts	10	'ekstrəvɜ:ts	n. 性格外向的人( extrovert的复数形式 ); <口>活跃、愉快、爱交际的人
+extroverts	7	'ekstrəvɜ:ts	n. 性格外向的人( extrovert的复数形式 ); <口>活跃、愉快、爱交际的人
 extructor	10	eks'trʌktә	预粉碎的破碎机
 extrudability	10	,ekstrudә'biliti	可挤压性, 压出可能性
 extrudant	10	eks'tru:dәnt	压出物, 压出半成品
@@ -8331,10 +8331,10 @@ extrudate	10	iks'tru:deit	压出胶, 压出型材
 extrude	8	ek'stru:d	vt. 挤出, 压出, 逐出	vi. 伸出, 突出
 extruded	8	ɪkst'ru:dɪd	v. 挤压出( extrude的过去式和过去分词 ); 挤压成; 突出; 伸出
 extruder	9	eks'tru:dә	n. 挤压机	[化] 挤出机; 压出机
-extrudes	10	eksˈtru:dz	v. 挤压出( extrude的第三人称单数 ); 挤压成; 突出; 伸出
+extrudes	8	eksˈtru:dz	v. 挤压出( extrude的第三人称单数 ); 挤压成; 突出; 伸出
 extrudometer	10	,ekstru'dɔmitә	压出计
 extrusion	8	ek'stru:ʒәn	n. 挤出, 推出, 赶出	[化] 挤出; 挤塑; 压出
-extrusions	10	ɪkst'ru:ʒnz	n. 挤出( extrusion的复数形式 ); 推出; 喷出; 赶出
+extrusions	8	ɪkst'ru:ʒnz	n. 挤出( extrusion的复数形式 ); 推出; 喷出; 赶出
 extrusive	10	ek'stru:siv	a. 挤出的, 突出的, 喷出的
 extubate	10	eks'tju:beit	vt. 从(喉)处除管	[医] 除管
 extubation	10	ɪkstjʊ'beɪʃn	拔管
@@ -8345,25 +8345,25 @@ exuberantly	8	ɪɡ'zju:bərəntlɪ	adv. 兴高采烈地, 活跃地, 愉快地
 exuberate	10	ig'zju:bәreit	vi. 显得兴高采烈, 显得生气勃勃, 充溢, 繁茂
 exuberated	10	iɡˈzju:bəreitid	v. 充满( exuberate的过去式和过去分词 )
 exuberates	10	iɡˈzju:bəreits	v. 充满( exuberate的第三人称单数 )
-exuberating	10	iɡˈzju:bəreitɪŋ	v. 充满( exuberate的现在分词 )
+exuberating	10	iɡˈzju:bəreitɪŋ	v. 充满( exuberate的现在分词 )	vi. 显得兴高采烈, 显得生气勃勃, 充溢, 繁茂
 exudate	9	'eksu:deit	n. 流出物, 分泌液	[化] 渗出物
 exudation	10	.eksju:'deiʃәn	n. 渗出, 分泌, 渗出物	[化] 渗出
 exudative	10	i^'zju:dәtiv	a. 渗出的, 溢泌的, 流出的	[医] 渗出性的
 exudatoria	10	i^zju:dә'tɔ:riә	(蚁幼虫)分泌乳突
 exude	6	ig'zju:d	v. (使)流出, (使)渗出
-exuded	10	ɪgˈzu:did	v. 缓慢流出, 渗出, 分泌出( exude的过去式和过去分词 ); 流露出对（某物）的神态或感情
-exudes	10	ɪgˈzu:dz	v. 缓慢流出, 渗出, 分泌出( exude的第三人称单数 ); 流露出对（某物）的神态或感情
-exuding	10	ɪgˈzu:dɪŋ	v. 缓慢流出, 渗出, 分泌出( exude的现在分词 ); 流露出对（某物）的神态或感情
+exuded	6	ɪgˈzu:did	v. 缓慢流出, 渗出, 分泌出( exude的过去式和过去分词 ); 流露出对（某物）的神态或感情
+exudes	6	ɪgˈzu:dz	v. 缓慢流出, 渗出, 分泌出( exude的第三人称单数 ); 流露出对（某物）的神态或感情
+exuding	6	ɪgˈzu:dɪŋ	v. 缓慢流出, 渗出, 分泌出( exude的现在分词 ); 流露出对（某物）的神态或感情
 exulceration	10	ɪɡzʌlsə'reɪʃən	形成溃疡
 exult	7	ig'zʌlt	vi. 非常高兴, 欢欣
 exultance	10	i^'zʌltәns	n. 狂喜, 非常得意, 欢跃
 exultant	7	ig'zʌltәnt	a. 非常高兴的, 欢欣的
 exultantly	9	ɪɡ'zʌltəntlɪ	adv. 狂欢地, 欢欣鼓舞地
 exultation	7	.egzʌl'teiʃәn	n. 狂喜, 大悦, 欢欣
-exulted	10	ɪgˈzʌltid	v. 狂喜, 欢跃( exult的过去式和过去分词 )
-exulting	10	ɪgˈzʌltɪŋ	v. 狂喜, 欢跃( exult的现在分词 )
+exulted	7	ɪgˈzʌltid	v. 狂喜, 欢跃( exult的过去式和过去分词 )
+exulting	7	ɪgˈzʌltɪŋ	v. 狂喜, 欢跃( exult的现在分词 )	vi. 非常高兴, 欢欣
 exultingly	10	ɪɡ'zʌltɪŋlɪ	adv. 兴高采烈地, 得意地
-exults	10	ɪgˈzʌlts	v. 狂喜, 欢跃( exult的第三人称单数 )
+exults	7	ɪgˈzʌlts	v. 狂喜, 欢跃( exult的第三人称单数 )
 exumbilication	10	,eksәmbili'keiʃәn	脐凸出
 exunguiculate	10	ek'sʌŋkwikjuleit	无爪的
 exurb	8	'ekzә:b	n. 远郊地区
@@ -8405,11 +8405,11 @@ eye movement	1	ai ˈmu:vmənt	眼球运动; 眼动; 眼运动
 eye muscle	2	ai ˈmʌsl	眼肌
 eye of day	1		太阳
 eye opener	5		使人瞠目吃惊的事物, 有启发作用的东西, 外表迷人的东西
-eye opening	2		令人惊奇的,很有启发性的
+eye opening	1		令人惊奇的,很有启发性的
 eye pad	3	ai pæd	眼垫
 eye piece	1		n. 接目镜
 eye shadow	2	ai ˈʃædəu	n. 眼影膏
-eye shot	2		n. 视野
+eye shot	1		n. 视野
 eye socket	4	ai ˈsɔkit	n. 眼窝, 眼眶
 eye tooth	2	ai tu:θ	眼牙
 eye-candy	10	ai ˈkændi	adj. 养眼的; Something purely aesthetically pleasing; that is; plea	n. 华而不实的东西
@@ -8426,7 +8426,7 @@ eyeable	10	'aiәbl	a. 可见的, 赏心悦目的
 eyealyzer	10	'aiәlaizә(r)	n. (通过测定泪液中酒精含量来估算血液中酒精含量的) 眼测醉
 eyeball	5	'aibɒ:l	n. 眼球	[医] 眼球
 eyeballed	10	ˈaɪˌbɔ:ld	v. 眼球( eyeball的过去式和过去分词 ); 眼珠子; （与某人）面对面; 对峙
-eyeballs	10	ˈaɪˌbɔ:lz	n. 眼球( eyeball的名词复数 ); 眼珠子; （与某人）面对面; 对峙	v. 眼球( eyeball的第三人称单数 ); 眼珠子; （与某人）面对面; 对峙
+eyeballs	5	ˈaɪˌbɔ:lz	n. 眼球( eyeball的名词复数 ); 眼珠子; （与某人）面对面; 对峙	v. 眼球( eyeball的第三人称单数 ); 眼珠子; （与某人）面对面; 对峙
 eyebank	10	aibænk	n. 角膜银行
 eyebath	10	ˈaɪbɑ:θ	n. 洗眼杯
 eyebeam	10	'aibi:m	n. 一瞥,一看
@@ -8435,7 +8435,7 @@ eyebolt	10	'aibәjlt	n. 有眼螺栓, 吊环螺栓	[电] 单眼螺栓
 eyebright	10	'aibrait	n. 小米草
 eyebrow	4	'aibrau	n. 眉毛	[医] 眉
 eyecup	10	'aikʌp	n. 洗眼杯	[医] 眼杯
-eyed	7	aid	a. 有眼的
+eyed	1	aid	a. 有眼的
 eyedness	10	aɪd'nes	偏眼性
 eyedrop	9	'aidrɒp	n. 眼泪
 eyedropper	9	'aidrɒpә	n. (眼药水)滴管
@@ -8445,11 +8445,11 @@ eyefuls	10	ˈaifulz	n. 满眼, 满眶, 一瞥所见( eyeful的复数形式 )
 eyeglass	6	'aiglæs	n. 镜片
 eyehole	9	'aihәjl	n. 眼窝
 eyelash	6	'ailæʃ	n. 睫毛	[医] 睫[毛]
-eyelashes	10	'aɪlæʃɪz	n. 睫毛; 睫毛( eyelash的复数形式 )
+eyelashes	6	'aɪlæʃɪz	n. 睫毛; 睫毛( eyelash的复数形式 )
 eyeless	8	'ailis	a. 盲目的
 eyelet	8	'ailit	n. 小孔, 孔眼, 针眼, 金属圈	[化] 孔眼; 窥视孔
 eyeleteer	10	,aili'tiә	n. 针眼锥, 打眼锥
-eyelets	10	'aɪlɪts	n. 眼孔( eyelet的复数形式 ); 孔眼; 小孔; 针眼
+eyelets	8	'aɪlɪts	n. 眼孔( eyelet的复数形式 ); 孔眼; 小孔; 针眼
 eyelid	5	'ailid	n. 眼皮, 眼睑	[医] 睑
 eyelike	10	'aɪlaɪk	a. 眼状的
 eyeliner	7	'ailainә	n. 眼线膏
@@ -8458,7 +8458,7 @@ eyemo	10	'aimәu	携带式电视摄象机
 eyen	10	'aiәn	<古>eye的复数
 eyepatch	9	'aipætʃ	n. 眼罩
 eyepiece	6	'aipi:s	n. (接)目镜	[化] 目镜
-eyepieces	10	ˈaipi:siz	n. 目镜( eyepiece的复数形式 )
+eyepieces	6	ˈaipi:siz	n. 目镜( eyepiece的复数形式 )	n. (接)目镜	[化] 目镜
 eyepit	10	'aipit	n. 眼眶
 eyer	10	'aiә(r)	n. 注视的人
 eyereach	10	'airi:tʃ	n. 视界, 视野
@@ -8471,7 +8471,7 @@ eyeshot	9	'aiʃɔt	n. 视野, 视界
 eyesight	6	'aisait	n. 视力, 目力
 eyesome	10	'aisәm	a. 媚人的, 可爱的
 eyesore	7	'aisɒ:	n. 眼中钉
-eyesores	10	ˈaɪˌsɔ:z	n. 难看的东西( eyesore的复数形式 )
+eyesores	7	ˈaɪˌsɔ:z	n. 难看的东西( eyesore的复数形式 )	n. 眼中钉
 eyespot	10	'aispɒt	n. 眼点(退化的单眼), (藻的)眼点	[医] 眼点
 eyestalk	9	'aistɒ:lk	n. 眼柄
 eyestone	10	'aistәjn	n. 眼石(一种除去眼中异物的小贝壳)
@@ -8488,13 +8488,13 @@ eyewink	10	'aiwiŋk	n. 片刻, 霎眼
 eyewinker	10	'aiwiŋkә	n. 睫毛, 眼睑, 落入眼中的微粒
 eyewitness	5	ai'witnis	n. 目击者, 见证人
 eyewitnesser	10	'ai'witnisә(r)	n. 见证者的报告, 目击报导
-eyewitnesses	10	ˈaɪˈwɪtnɪsiz	n. 目击者( eyewitness的复数形式 )
+eyewitnesses	5	ˈaɪˈwɪtnɪsiz	n. 目击者( eyewitness的复数形式 )
 eyjafjallajokull	10	ai-af'jɑ:tlajokutd	n. 艾雅法拉火山（冰岛南部）
 eykometer	10	ai'kɔmitә	泥浆凝胶强度和剪切力测定仪
 eyot	10	eit, 'eiәt	n. 河(湖)中的小岛
 eyra	10	'eәrә,'aiәrә	n. 美洲南部所产之小野猫
 eyre	7	єә	n. 巡回, 巡回法院	[法] 巡回, 巡回法庭
-eyres	9	eə	n. [英国历史]；巡回[主要用于短语 justices in eyre 巡回法官]
+eyres	7	eə	n. [英国历史]；巡回[主要用于短语 justices in eyre 巡回法官]
 eyrie	9	'iәri	n. (=aerie)(鹰等的)巢, 高山住屋(或城堡)
 eyries	10	'eərɪz	n. （鹰等的）巢, 高山住屋（或城堡）( eyrie的复数形式 ); 巢, 雏( eyry的复数形式 )
 eyrir	10	'eiriә	n. 奥拉(冰岛的一种硬币)

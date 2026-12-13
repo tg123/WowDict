@@ -33,7 +33,7 @@ qgp	10	k'ju:dʒ'i:p'i:	abbr. quark gluon plasma 夸克胶子电浆态
 B("qi", [=[
 qian	8		n. （汉）钱
 qigong	9	kɪ'ɡɒŋ	气功
-qing	8		清；青（汉语拼音）
+qing	6		清；青（汉语拼音）
 qingdao	10	'tʃiŋ'daj	n. 青岛（中国山东省地名）
 qintar	10	kin'tɑ:	n. 昆塔(阿尔巴尼亚辅币名)
 qiviut	10	'ki:vi,u:t	n. <美> 北极麝牛身上的绒毛
@@ -62,14 +62,14 @@ quab	10	kwɔb	未成熟的东西
 quachamacine	10	,kwɔtʃә'mæsi:n	夸马辛
 quack	7	kwæk	n. 鸭叫声, 冒牌医生, 冒充内行之人	a. 冒牌医生的	v. 嘎嘎叫, 当冒牌医生, 夸大广告
 quack-quack	10	'kwæk,kwæk	n. 嘎嘎鸭
-quacked	10	kwækt	v. （鸭子）发出嘎嘎声( quack的过去式和过去分词 )
+quacked	7	kwækt	v. （鸭子）发出嘎嘎声( quack的过去式和过去分词 )
 quacker	10	'kwækә(r)	n. 鸭子, 发出嘎嘎声的人
 quackeries	10	ˈkwækəriz	n. 庸医的医术, 骗子的行为( quackery的名词复数 )
 quackery	8	'kwækәri	n. 骗人的治疗, 招摇撞骗, 骗子的行为	[医] 江湖医术
 quackgrass	10	'kwæk^rɑ:s	匍匐冰草
-quacking	10	kwækɪŋ	v. （鸭子）发出嘎嘎声( quack的现在分词 )
+quacking	7	kwækɪŋ	v. （鸭子）发出嘎嘎声( quack的现在分词 )
 quackish	10	'kwækiʃ	a. 庸医的, 胡吹的, 骗人的
-quacks	10	kwæks	abbr. quacksalvers 庸医, 骗子(16世纪习惯用水银或汞治疗梅毒的人)	n. <英>江湖医生( quack的名词复数 ); 江湖郎中; （鸭子的）呱呱声	v. （鸭子）发出嘎嘎声( quack的第三人称单数 )
+quacks	7	kwæks	abbr. quacksalvers 庸医, 骗子(16世纪习惯用水银或汞治疗梅毒的人)	n. <英>江湖医生( quack的名词复数 ); 江湖郎中; （鸭子的）呱呱声	v. （鸭子）发出嘎嘎声( quack的第三人称单数 )
 quacksalver	10	'kwæksælvә	n. 冒牌医生, 骗子	[法] 庸医, 骗子
 quackupuncture	10	'kwækjj,pʌŋktʃә(r)	n. 冒牌针刺(疗法)
 quad	6	kwɔd	n. 铅块, 监狱, 四方院子, 四胞胎, 四胞胎中的一个孩子, 成套的四件东西	[计] 四芯导线
@@ -84,7 +84,7 @@ quadragesimals	10	,kwɔdrə'dʒesiməl	a. 四旬斋的, (适于)四旬斋节的�
 quadraline	10	'kwɔdrәlain	四声道线路
 quadraminium	10	,kwɔdrә'miniәm	n. <美>四套公寓住宅楼
 quadrangle	8	'kwɒdræŋgl	n. 四角形, 四边形, 四方院	[医] 四角形, 四角器(牙科)
-quadrangles	10	kwɒd'ræŋɡlz	n. 四边形( quadrangle的复数形式 ); （尤指大学的学院等的）四方院子
+quadrangles	8	kwɒd'ræŋɡlz	n. 四边形( quadrangle的复数形式 ); （尤指大学的学院等的）四方院子
 quadrangular	10	kwɒ'dræŋgjulә	a. 像四边形的, 有四个角的	[医] 四角形的
 quadrangularly	10	kwɒˊdræŋgjulәli	adv. 四边形地
 quadrant	6	'kwɒdrәnt	n. 四分之一圆, 象限, 象限仪	[医] 四分体, 象限
@@ -139,12 +139,12 @@ quadrigonal	10	,kwɔdri'^ɔnәl	具四棱角的, 四角形的
 quadrijugate	10	,kwɔdri'dʒju:^eit	([拉], quadrijugatus)四对的
 quadrijugous	10	k'wædrɪdʒu:ɡəs	四对的
 quadrilateral	9	.kwɒdri'lætәrәl	a. 四边形的	[医] 四边形的, 四边形
-quadrilaterals	10	,kwɒdrɪ'læt(ə)r(ə)l	n. 四边形	a. 四边形的
+quadrilaterals	9	,kwɒdrɪ'læt(ə)r(ə)l	n. 四边形	a. 四边形的
 quadrilingual	10	.kwɒdri'liŋgwәl	a. 四种语言的
 quadriliteral	10	,kwɔdri'litәrәl	a. 包含有四个字母或辅音的	n. 包含有四个字母或辅音的字[字根]
 quadrillage	10	kwә'drilidʒ	(地图上的)经纬线
 quadrille	9	kwә'dril	n. 夸德里尔牌戏, 四对舞, 四对舞曲
-quadrilles	10	kwɔˈdrilz	n. 四人用四十张纸牌玩的牌戏, 四对方舞, 四对方舞曲( quadrille的复数形式 )
+quadrilles	9	kwɔˈdrilz	n. 四人用四十张纸牌玩的牌戏, 四对方舞, 四对方舞曲( quadrille的复数形式 )
 quadrillion	8	kwɔ'driljәn	n. 千的五次方, 百万之四次方	a. 千之五次方的
 quadrillions	10	kwɔˈdriljənz	n. 千的五次方，百万的四次方( quadrillion的名词复数 )
 quadrillionth	10	kwɔ'drilijәnθ	a. 千万亿分之一的	adv. 千万亿分之一地	n. 千万亿分之一
@@ -195,23 +195,23 @@ quadrumvirate	10	kwɔ'drʌmvәrit	n. 四人团体, 四人小组
 quadruped	9	'kwɒdruped	n. 四足动物	[医] 四足的, 四足动物
 quadrupedal	10	kwɔ'dru:pidәl	a. 有四足的
 quadrupedalism	10	,kwɔdru'pedəlizəm	n. 【人类学】四肢运行
-quadrupeds	10	k'wɒdrʊpedz	n. 四足动物( quadruped的复数形式 )
+quadrupeds	9	k'wɒdrʊpedz	n. 四足动物( quadruped的复数形式 )
 quadruplane	10	'kwɔdruplein	n. 四翼飞机
 quadruple	6	'kwɒdrupl	a. 四倍的, 四重的, 四部分组成的	n. 四倍	vt. 使成四倍	vi. 成为四倍
-quadrupled	10	kwɔˈdru:pəld	v. （使）成四倍( quadruple的过去式和过去分词 )
-quadruples	10	kwɔˈdru:pəlz	v. （使）成四倍( quadruple的第三人称单数 )
+quadrupled	6	kwɔˈdru:pəld	v. （使）成四倍( quadruple的过去式和过去分词 )
+quadruples	6	kwɔˈdru:pəlz	v. （使）成四倍( quadruple的第三人称单数 )
 quadruplet	9	'kwɒdruplit	n. 四个构成的一组, 成套的四件, 四胞胎之一	[医] 四胎儿
-quadruplets	10	kwodrʊplɪt	n. 四组, 四胞胎中之一( quadruplet的复数形式 )
+quadruplets	9	kwodrʊplɪt	n. 四组, 四胞胎中之一( quadruplet的复数形式 )
 quadruplex	10	'kwɔdrupleks	a. 四倍的, 四重的, 四路多工的, 四重信号的	[计] 四工系统
 quadruplicate	10	kwɔ'dru:plikit	a. 四倍的, 四重的, 一式四份的, 四次方的	n. 一式四份中的一份, 一式四份	vt. 把...作成一式四份	[计] 四倍的, 四重的
 quadruplicated	10	kwɒ'druːplɪkət	n. 一式四份	a. 四倍的；四次方的	vt. 使成四倍
 quadruplicates	10	kwɒ'druːplɪkət	n. 一式四份	a. 四倍的；四次方的	vt. 使成四倍
 quadruplicating	10	kwɒ'druːplɪkət	n. 一式四份	a. 四倍的；四次方的	vt. 使成四倍
 quadruplicity	10	,kwɔdrj'plisәti	n. 四重, 四倍, 四重性
-quadrupling	9	kwɔ'dru:pliŋ	[计] 四倍
+quadrupling	6	kwɔ'dru:pliŋ	[计] 四倍
 quadruply	10	'kwɒdrupli	adv. 四重地, 四倍地
 quadrupole	9	'kwɔdrә,pәul	[化] 四极
-quads	10	kwɒdz	n. 四倍( quad的复数形式 ); 空铅; （大学的）四周有建筑物围绕的方院; 四胞胎之一
+quads	6	kwɒdz	n. 四倍( quad的复数形式 ); 空铅; （大学的）四周有建筑物围绕的方院; 四胞胎之一
 quadslope	10	'kwɔd,slәup	四重积分
 quaere	10	'kwi:ri, 'kwiәri	vt. 请问, 查询	[法] 问题, 质问, 疑问; 查问, 询问
 quaesitum	10	kwi:'saitәm	n. （寻求的）目标, 目的
@@ -219,9 +219,9 @@ quaestor	10	'kwi:stә	n. 刑事推事, 主管财务官吏
 quaestorship	10	ˊkwiːstәʃip	n. 刑事推事之职
 quaff	8	kwæf	v. 狂饮, 大口地喝	n. 大口喝下的酒, 痛饮
 quaffable	10	k'wɒfeɪbl	adj. （酒）可饮用的
-quaffed	10	kwɔft	v. <文>痛饮( quaff的过去式和过去分词 ); 畅饮; 大口大口将…喝干; 一饮而尽
-quaffing	10	kwɔfɪŋ	v. <文>痛饮( quaff的现在分词 ); 畅饮; 大口大口将…喝干; 一饮而尽
-quaffs	10	kwɔfs	v. <文>痛饮( quaff的第三人称单数 ); 畅饮; 大口大口将…喝干; 一饮而尽
+quaffed	8	kwɔft	v. <文>痛饮( quaff的过去式和过去分词 ); 畅饮; 大口大口将…喝干; 一饮而尽
+quaffing	8	kwɔfɪŋ	v. <文>痛饮( quaff的现在分词 ); 畅饮; 大口大口将…喝干; 一饮而尽
+quaffs	8	kwɔfs	v. <文>痛饮( quaff的第三人称单数 ); 畅饮; 大口大口将…喝干; 一饮而尽
 quag	10	kwæg	n. 沼地, 泥塘
 quagga	9	'kwægә	n. 白氏斑马
 quagginess	10	'kwæ^inis	松软, 薄弱
@@ -229,7 +229,7 @@ quagging	10	kwæg; kwɒg	n. 泥塘，沼泽
 quaggy	10	'kwægi	a. 沼地的, 泥泞的
 quagmire	7	'kwæ^maiә	n. 沼泽地, 泥坑, 泥潭, 泥沼, 沼泽, 困境
 quagmired	10	'kwægmaɪə; 'kwɒg-	n. 沼泽地；泥潭；困境
-quagmires	10	ˈkwægˌmaɪəz	n. 沼泽地, 泥潭( quagmire的复数形式 )
+quagmires	7	ˈkwægˌmaɪəz	n. 沼泽地, 泥潭( quagmire的复数形式 )
 quahaug	10	kwə'hɔ:ɡ	n. 圆蛤类（产于北美洲）
 quahog	9	'kwɑ:hɔ^, 'kwɔ:-	n. (=quahaug)圆蛤类(产于北美)
 quahogger	10	'kwɔhɔɡ; kwə'hɔɡ	n. [美国英语]【动物】圆蛤；帘蛤；女神蛤(Venus mercenaria，真瓣鳃目，帘蛤科，产于北美东海岸)
@@ -239,20 +239,20 @@ quaigh	10	kweik	n. 双耳小浅酒杯
 quail	6	kweil	n. 鹌鹑	vi. 胆怯, 畏缩
 quail-roost	10	'kweilru:st	n. 大学女宿舍
 quailbush	10	'kweil,buʃ	(=quail-brush)大滨藜
-quailed	10	kweɪld	v. 害怕, 发抖, 畏缩( quail的过去式和过去分词 )
-quailing	10	kweɪlɪŋ	v. 害怕, 发抖, 畏缩( quail的现在分词 )
-quails	10	kweɪlz	n. 鹌鹑( quail的名词复数 ); 鹌鹑肉	v. 害怕, 发抖, 畏缩( quail的第三人称单数 )
+quailed	6	kweɪld	v. 害怕, 发抖, 畏缩( quail的过去式和过去分词 )
+quailing	6	kweɪlɪŋ	v. 害怕, 发抖, 畏缩( quail的现在分词 )
+quails	6	kweɪlz	n. 鹌鹑( quail的名词复数 ); 鹌鹑肉	v. 害怕, 发抖, 畏缩( quail的第三人称单数 )
 quaint	5	kweint	a. 古雅的, 离奇有趣的, 奇怪的
-quainter	10	kweintə	a. 古色古香的( quaint的比较级 ); 少见的, 古怪的
+quainter	5	kweintə	a. 古色古香的( quaint的比较级 ); 少见的, 古怪的
 quaintly	8		adv. 离奇地, 灵巧地
 quaintness	9	kweɪntnəs	n. 离奇有趣, 古怪的事物
 quake	5	kweik	vi. 颤抖, 地震	n. 颤抖, 地震
-quaked	10	kweɪkt	v. 颤抖, （因害怕或寒冷而）发抖( quake的过去式和过去分词 ); （地面）震动
+quaked	5	kweɪkt	v. 颤抖, （因害怕或寒冷而）发抖( quake的过去式和过去分词 ); （地面）震动
 quaker	6	'kweikә	n. 贵格会教徒
 quakerbird	10	'kweikәbә:d	n. 乌信天翁
-quakes	10	kweɪks	v. 颤抖, （因害怕或寒冷而）发抖( quake的第三人称单数 ); （地面）震动
+quakes	5	kweɪks	v. 颤抖, （因害怕或寒冷而）发抖( quake的第三人称单数 ); （地面）震动
 quakiness	10	'kweikinis	易震动的性质或状态
-quaking	8		n. 白扬
+quaking	5		n. 白扬
 quakings	10	kwekiŋ	n. 白扬
 quaky	10	'kweiki	a. 震动的, 摇动的
 qualcomm	10	'kualkɔm	n. 高通（美国公司）; 高通公司
@@ -260,23 +260,23 @@ quale	9	'kweili:	[医] 性状, 性质
 qualia	10	'kwɔliə	n. 感受性
 qualifiable	10	'kwɔlifɑiәbl	a. 可修饰的, 可限制的
 qualification	3	.kwɒlifi'keiʃәn	n. 资格, 条件, 限制	[计] 限定
-qualifications	8		n. 职位要求；任职资格；资格证书；限定性条件（qualification的复数形式）
+qualifications	3		n. 职位要求；任职资格；资格证书；限定性条件（qualification的复数形式）
 qualificative	10	'kwɔlifikeitiv	a. 限定的,修饰的
 qualificator	10	'kwɔlifikeitә(r)	n. (天主教教会法庭)负责审查和准备案由的官员
 qualificatory	10	'kwɒlifikәtәri	a. 赋与资格的, 资格的, 限定的
-qualified	4	'kwɒlifaid	a. 有资格的	[经] 合格的, 有条件的, 有限制的
+qualified	3	'kwɒlifaid	a. 有资格的	[经] 合格的, 有条件的, 有限制的
 qualifier	6	'kwɒlifaiә	n. 取得资格的人, 限定语	[计] 限定词
-qualifiers	10	ˈkwɔlifaiəz	n. 合格者, 已取得资格的人( qualifier的复数形式 ); 修饰语
-qualifies	10	ˈkwɔlifaiz	v. （使）具有资格( qualify的第三人称单数 ); 有权; 达标; 使所说的话语气减弱（或更具体等）
+qualifiers	6	ˈkwɔlifaiəz	n. 合格者, 已取得资格的人( qualifier的复数形式 ); 修饰语
+qualifies	3	ˈkwɔlifaiz	v. （使）具有资格( qualify的第三人称单数 ); 有权; 达标; 使所说的话语气减弱（或更具体等）
 qualify	3	'kwɒlifai	vi. 取得资格, 有资格	vt. 使有资格, 使合格, 限定, 限制, 准予
 qualify for	3		有资格
-qualifying	5		[计] 限定的, 限制的
+qualifying	3		[计] 限定的, 限制的
 qualimeter	10	kwә'limitә	X射线(穿透)硬度计
 qualimetry	10	kwә'limitri	质量计量学
 qualitative	5	'kwɒlitәtiv	a. 性质的, 质的, 定性的
 qualitatively	7	'kwɒlɪtətɪvlɪ	adv. 质量上
 qualitied	10	'kwɒlɪtɪ	n. 性质；特性；品德, 品性	a. 优质的, 优良的；上层社会的
-qualities	10	ˈkwɔlitiz	n. 质( quality的名词复数 ); 特点; 品质; 优点
+qualities	1	ˈkwɔlitiz	n. 质( quality的名词复数 ); 特点; 品质; 优点
 quality	1	'kwɒlәti	n. 品质, 特性, 才能, 质量	a. 优质的	[计] 品质
 quality circle	2	ˈkwɔliti ˈsə:kl	质量攻关会议； 质量（管理）小组
 quality control	1		[计] 质量控制, 质量管理	[化] 质量管理; 质量检查
@@ -287,9 +287,9 @@ quality point	1		质量点数
 quality time	1	ˈkwɔliti taim	珍贵时间（尤指与年幼的子女参加社会活动的时间）
 qualm	6	kwɒ:m	n. 晕眩, 不安, 疑虑	[法] 疑虑, 不安, 内疚
 qualmish	10	'kwɒ:miʃ	a. 使人恶心的, 不安的, 疑惧的
-qualms	8		n. 良心之谴责；不安
+qualms	6		n. 良心之谴责；不安
 quamash	10	'kwɔmæʃ,kwә'mæʃ	n. 北美产的百合科植物
-quandaries	10	ˈkwɔndəri:z	n. 窘困( quandary的名词复数 ); 不知所措; 左右为难
+quandaries	6	ˈkwɔndəri:z	n. 窘困( quandary的名词复数 ); 不知所措; 左右为难
 quandary	6	'kwɒndәri	n. 困惑, 迷惑, 为难
 quango	8	ˈkwæŋgəʊ	n. 半独立国家的政府组织, 半官方机构
 quant	9	kwænt	n. 篙	v. 用篙撑
@@ -302,11 +302,11 @@ quantifiability	10	,kwɔntәfaiә'biliti	可定量的性质或状态
 quantifiable	7	'kwɒntifaiәbl	a. 可以计量的
 quantification	7	,kwɔntifi'keiʃ(ә)n	[计] 量化, 定量	[经] 定量比率
 quantificational	10	kwɒntɪfɪ'keɪʃnəl	a. 定量（化）的
-quantified	9	ˈkwɔntifaid	v. 确定…的数量( quantify的过去式和过去分词 )
+quantified	5	ˈkwɔntifaid	v. 确定…的数量( quantify的过去式和过去分词 )
 quantifier	9	'kwɒntifaiә	n. 数量词, 精于计算的人	[计] 量词
-quantifies	10	ˈkwɔntifaiz	v. 确定…的数量( quantify的第三人称单数 )
+quantifies	5	ˈkwɔntifaiz	v. 确定…的数量( quantify的第三人称单数 )
 quantify	5	'kwɒntifai	vt. 定量, 用数量表示, 测量
-quantifying	10	'kwɔntifaiiŋ	n. 定量法
+quantifying	5	'kwɔntifaiiŋ	n. 定量法
 quantile	10	'kwɔntail	n. 分位数；分位点
 quantisation	10	'kwɒntɪseɪʃən	量子化
 quantise	10	'kwɔntaiz	vt.<主英> = quantize
@@ -323,8 +323,8 @@ quantization	8	,kwɔntai'zeiʃәn	n. 量子化	[计] 量子化
 quantize	9	'kwɔntaiz	vt. 使量子化	[计] 量化
 quantized	9	'kwɔntaizd	a. 量化的；量子化的
 quantizer	10	'kwɔntaizә	n. 数字转换器	[计] 量化器
-quantizes	10	ˈkwɔntaiziz	v. 使量子化( quantize的第三人称单数 )
-quantizing	10	ˈkwɔntaiziŋ	n. 量（子）化	v. 使量子化( quantize的现在分词 )
+quantizes	9	ˈkwɔntaiziz	v. 使量子化( quantize的第三人称单数 )
+quantizing	9	ˈkwɔntaiziŋ	n. 量（子）化	v. 使量子化( quantize的现在分词 )
 quantong	10	k'wæntɒŋ	n. 框档树； 框档果
 quantophrenia	10	,kwɔntәj'fri:niә	n. (尤指在社会科学的研究方面) 迷信数量分析
 quantorecorder	10	,kwɔntәri'kɔ:dә	光量计, 辐射强度测量计, 光子计数器
@@ -338,30 +338,30 @@ quaquaversal	10	,kweikwә'vә:s(ә)l	a. (地层和地质构造)穹形的
 quar	10	k'wɔ:	abbr. quarter 四分之一; quarterly 季刊; quarantive 检疫（处）; quart 夸脱（英美容
 quarantinable	10	,kwɔrәn'ti:nәbl	a. 应受检疫的, 应隔离的
 quarantine	6	'kwɒrәnti:n	n. 隔离, 封锁交通, 检疫期	vt. 隔离, 排斥
-quarantined	9	ˈkwɔ:rənˌti:nd	v. 对…进行检疫隔离( quarantine的过去式和过去分词 )
-quarantines	10	ˈkwɔ:rənˌti:nz	v. 对…进行检疫隔离( quarantine的第三人称单数 )
-quarantining	9	ˈkwɔ:rənˌti:nɪŋ	v. 对…进行检疫隔离( quarantine的现在分词 )
+quarantined	6	ˈkwɔ:rənˌti:nd	v. 对…进行检疫隔离( quarantine的过去式和过去分词 )
+quarantines	6	ˈkwɔ:rənˌti:nz	v. 对…进行检疫隔离( quarantine的第三人称单数 )
+quarantining	6	ˈkwɔ:rənˌti:nɪŋ	v. 对…进行检疫隔离( quarantine的现在分词 )
 quarenden	10	'kwɔr'әndәn	n. 红苹果
 quarice	10	'kwɔ:(r)ais	夸冰, 再生冰
 quark	7	kwɑ:k	n. 夸克	[化] 夸克
 quarkonics	10	'kwɑ:kɔniks	夸克学
-quarks	10	kwɑ:ks	n. 夸克（构成原子的最小粒子）( quark的复数形式 )
+quarks	7	kwɑ:ks	n. 夸克（构成原子的最小粒子）( quark的复数形式 )
 quarrel	5	'kwɒrәl	n. 吵架, 反目, 怨言, 方头凿	vi. 吵架, 争论, 挑剔
 quarrel about	5		为…而争吵
 quarrel with	5		跟...吵架
 quarrel with province	5		埋怨上帝,怨天尤人
 quarreling	9		vi. 争辩, 争吵（quarrel的现在分词形式）
-quarrels	10	ˈkwɔrəlz	n. 争吵, 不和, 口角( quarrel的名词复数 ); 抱怨…的原因[理由]
+quarrels	5	ˈkwɔrəlz	n. 争吵, 不和, 口角( quarrel的名词复数 ); 抱怨…的原因[理由]
 quarrelsome	7	'kwɒrәlsәm	a. 喜欢吵架的, 好争论的
 quarrelsomeness	10	ˊkwɒnәlsәmnis	n. 喜吵架
 quarriable	10	'kwɔriәbl	可以露天采掘的
-quarried	9	ˈkwɔ:ri:d	v. 从采石场采得( quarry的过去式和过去分词 ); 从（书本等中）努力发掘（资料等）; 在采石场采石
+quarried	4	ˈkwɔ:ri:d	v. 从采石场采得( quarry的过去式和过去分词 ); 从（书本等中）努力发掘（资料等）; 在采石场采石
 quarrier	10	'kwɔ:riә	n. 采石工人, 凿石匠
-quarries	10	ˈkwɔ:ri:z	n. （采）石场( quarry的名词复数 ); 猎物（指鸟, 兽等）; 方形石; （格窗等的）方形玻璃	v. 从采石场采得( quarry的第三人称单数 ); 从（书本等中）努力发掘（资料等）; 在采石场采石
+quarries	4	ˈkwɔ:ri:z	n. （采）石场( quarry的名词复数 ); 猎物（指鸟, 兽等）; 方形石; （格窗等的）方形玻璃	v. 从采石场采得( quarry的第三人称单数 ); 从（书本等中）努力发掘（资料等）; 在采石场采石
 quarry	4	'kwɒri	n. 采石场, 方形石, 猎物, 被追求物, 来源	vt. 挖出, 努力挖掘	vi. 费力地找
 quarry marble	4		开採大理石
 quarry-faced	10	'kwɔrifeist	a. (石料)粗面的
-quarrying	9	'kwɔriiŋ	v. 采石
+quarrying	4	'kwɔriiŋ	v. 采石
 quarryman	9	'kwɒrimәn	n. 采石工
 quart	7	kwɒ:t	n. 夸脱	[医] 夸脱(四分之一加仑)
 quartal	10	'kwɔ:tәl	a. [音](和声)以四度音程为基础的
@@ -371,7 +371,7 @@ quarte	10	kɑ:t	n. （击剑）第4姿势；（纸牌）四张同花顺
 quartel	10	kwɔ:'tel	林斑
 quarter	2	'kwɒ:tә	n. 四分之一, 一刻钟, 季度, 地区	vt. 四等分, 肢解	vi. 驻扎, 住宿
 quarter at	2		驻扎在
-quarter binding	4		皮脊硬面装订
+quarter binding	2		皮脊硬面装订
 quarter horse	2		参加四分之一英里竞赛的赛马
 quarter hour	2		一刻钟
 quarter note	2		n. 四分音符
@@ -398,21 +398,21 @@ quarter-witted	10	'kwɔ:tә'witid	a. 智力极低的
 quarter-yearly	10	'kwɔ:tә'j\\\\:li	adv. adj.每三个月（的）, 一年4次（的）
 quarterage	10	'kwɔ:tә,ridʒ	n. 季度工资, 季度津贴, 季度税, 住宿费用	[经] 按季收付的款项, 季度工资, 季度税
 quarterback	3	'kwɒ:tәbæk	n. 四分卫	vi. 担任四分卫
-quarterbacks	10	ˈkwɔ:təˌbæks	n. （美式足球）（指挥进攻的）四分卫, 枢纽前卫( quarterback的复数形式 )
+quarterbacks	3	ˈkwɔ:təˌbæks	n. （美式足球）（指挥进攻的）四分卫, 枢纽前卫( quarterback的复数形式 )
 quarterdeck	9	'kwɔ:tәdek	n. 后甲板
 quarterdecker	10	'kwɔ:tә,dekә(r)	n. 海军官员, 高级船员
-quarterdecks	10	'kwɔːtədek	n. [船] 后甲板（等于quarter-deck）
-quartered	10	'kwɔ:tәd	a. 四等分的；（木料）纵锯成四开的
+quarterdecks	9	'kwɔːtədek	n. [船] 后甲板（等于quarter-deck）
+quartered	2	'kwɔ:tәd	a. 四等分的；（木料）纵锯成四开的
 quarterfinal	7	'kwɒ:tәfainәl	a. 四分之一决赛的	n. 四分之一决赛
 quarterfinalist	10	'kwɒ:tәfainәlist	n. 四分之一决赛选手
-quarterfinals	10	,kwɔ:tə'fainəl	a. 四分之一决赛的	n. 四分之一决赛
+quarterfinals	7	,kwɔ:tə'fainəl	a. 四分之一决赛的	n. 四分之一决赛
 quarterfoil	10	k'wɔ:təfɔɪl	四叶饰
-quartering	10	'kwɔ:tәriŋ	n. 四等分, 供给住宿	[化] 四分; 四分法
-quarterlies	10	ˈkwɔ:təliz	n. 季刊( quarterly的名词复数 )
+quartering	2	'kwɔ:tәriŋ	n. 四等分, 供给住宿	[化] 四分; 四分法
+quarterlies	5	ˈkwɔ:təliz	n. 季刊( quarterly的名词复数 )
 quarterly	5	'kwɔ:tәli	a. 季度的, 按季度的, 每季的	adv. 按季, 每三个月, 每季一次	n. 季刊
 quarterman	10	k'wɔ:təmən	造船厂工段长
 quartermaster	8	'kwɒ:tә.mɑ:stә	n. 军需官	[法] 军需官, 后勤官, 军需主任
-quartermasters	10	ˈkwɔ:rtəˌmɑ:stəz	n. <军>军需官, 军需主任( quartermaster的复数形式 ); <海>舵手
+quartermasters	8	ˈkwɔ:rtəˌmɑ:stəz	n. <军>军需官, 军需主任( quartermaster的复数形式 ); <海>舵手
 quartern	10	'kwɔ:tәn	n. 四分之一, 四分之一品脱
 quarternate	10	'kwɔ:tәneit	四个一组的
 quarterpace	10	k'wɔ:təpeɪs	曲尺楼梯平台, 直角转弯梯台
@@ -423,14 +423,14 @@ quarterstaff	9	'kwɔ:tәstɑ:f	n. 铁头木棒（英国旧时的一种武器, �
 quarterstaves	10	'kwɔtəstevz	n. 铁头木棒（英国旧时的一种武器, 长六英尺至八英尺）( quarterstaff的名词复数 )
 quarterstretch	10	'kwɔ:tәstretʃ	n. (跑道的)终点直道
 quartet	5	kwɒ:'tet	n. 四重奏	[计] 四位字节
-quartets	10	kwɔ:ˈtets	n. 四重唱（奏）曲( quartet的复数形式 ); 四重唱奏; 四重唱（奏）表演小组
+quartets	5	kwɔ:ˈtets	n. 四重唱（奏）曲( quartet的复数形式 ); 四重唱奏; 四重唱（奏）表演小组
 quartic	10	'kwɒ:tik	a. 四次的	n. 四次方程
 quartier	8		n. (Quartier)人名；(法)卡尔捷
 quartile	8	'kwɒ:tail	n. 四分位数	[医] 四分值, 四分线
 quartisternum	10	,kwɔ:ti'stә:nәm	胸骨第四节
 quarto	8	'kwɒ:tәu	n. 四开, 四开大的书本
-quartos	10	ˈkwɔ:təuz	n. 四开, 四开大的书本( quarto的名词复数 )
-quarts	10	kwɔ:ts	n. 夸脱（液体或固体的容积单位）( quart的复数形式 ); 金矿
+quartos	8	ˈkwɔ:təuz	n. 四开, 四开大的书本( quarto的名词复数 )
+quarts	7	kwɔ:ts	n. 夸脱（液体或固体的容积单位）( quart的复数形式 ); 金矿
 quartter	10	kwɔːt	n. 夸脱(液量单位, 等于1／4加仑或2品脱)；夸脱(干量单位, 等于1／8配克或2干品脱)
 quartus	10	'kwɔ:tәs	a. 第四的
 quartz	6	kwɒ:ts	n. 石英	[化] 石英
@@ -445,11 +445,11 @@ quartzy	10	k'wɔ:tsɪ	石英（质）的
 quarz	10	kwɒːts	n. 水晶
 quasage	10	'kweisidʒ	类星星系
 quasar	6	'kweisɑ:	n. 类星射电源, 类星体
-quasars	10	k'weɪzɑ:z	n. <天>类星体( quasar的复数形式 )
+quasars	6	k'weɪzɑ:z	n. <天>类星体( quasar的复数形式 )	n. 类星射电源, 类星体
 quash	6	kwɒʃ	vt. 撤销, 平息, 镇压	[法] 撤销, 废止, 宣布无效
-quashed	10	kwɔʃt	v. 拒绝接受( quash的过去式和过去分词 ); 镇压; 平息; 压服
-quashes	10	kwɔʃiz	v. 拒绝接受( quash的第三人称单数 ); 镇压; 平息; 压服
-quashing	10	kwɔʃɪŋ	v. 拒绝接受( quash的现在分词 ); 镇压; 平息; 压服
+quashed	6	kwɔʃt	v. 拒绝接受( quash的过去式和过去分词 ); 镇压; 平息; 压服
+quashes	6	kwɔʃiz	v. 拒绝接受( quash的第三人称单数 ); 镇压; 平息; 压服
+quashing	6	kwɔʃɪŋ	v. 拒绝接受( quash的现在分词 ); 镇压; 平息; 压服
 quashy	10	'kwɔʃi	a. 似沼泽的
 quasi	8	'kwɑ:zi:	a. 类似的, 准的	[经] 半, 准; 类似的
 quasi-experiment	10	k'wɑ:zi:ɪksp'erɪmənt	准实验
@@ -494,15 +494,15 @@ quattrocento	9	,kwætrәu'tʃentәu	n. 十五世纪(欧洲文艺复兴的初期)
 quatuor	10	'kwɔtjuә	四, 四倍
 quatuordecillion	10	'kwɔtjuɔ:dә'siljәn	[美、法]一后有四十五个零的数
 quaver	8	'kweivә	vi. 发颤音, 颤抖	vt. 颤抖地说, 用颤声唱出	n. 颤抖, 颤声, 八分音符
-quavered	10	ˈkweɪvəd	v. 发颤音, （声音或音乐）颤抖( quaver的过去式和过去分词 ); 用颤抖的声音说
-quavering	9		a. 颤抖的, 颤声的
+quavered	8	ˈkweɪvəd	v. 发颤音, （声音或音乐）颤抖( quaver的过去式和过去分词 ); 用颤抖的声音说
+quavering	8		a. 颤抖的, 颤声的
 quaveringly	10	k'weɪvərɪŋlɪ	adv. 震动地, 颤音地
-quavers	10	ˈkweɪvəz	n. 颤音( quaver的名词复数 )
+quavers	8	ˈkweɪvəz	n. 颤音( quaver的名词复数 )
 quavery	9	'kweivәri	a. 震音的, 颤声的
 quay	5	ki:	n. 码头, 驳岸	[经] 贴岸码头
 quayage	10	'ki:idʒ	n. 码头税, 系船费, 码头	[经] 码头使用费
 quayle	8		n. (Quayle)人名；(英)奎尔
-quays	10	ki:z	n. 码头( quay的复数形式 )
+quays	5	ki:z	n. 码头( quay的复数形式 )	n. 码头, 驳岸	[经] 贴岸码头
 quayside	6	'ki:said	n. 码头区
 quaywall	10	'ki:wɔ:l	岸壁[墙], 岸壁型码头
 qucstioning	10	'kwestʃ(ә)niŋ	v. 询问, 审问, 质问	a. 询问的, 追问的
@@ -536,13 +536,13 @@ queen-sized	10	'kwi:nsaiz	a. [美国英语]；大号的(仅次于特大号)
 queendom	10	'kwi:ndәm	n. 女王统治的王国, 女王的地位, 女王的身分, 王后的地位, 王后的身分
 queenhood	10	'kwi:nhud	n. 女王身分, 女王地位
 queenie	8	'kwi:ni	n. 奎尼(f.)
-queening	10	'kwi:niŋ	n. 苹果之一种
+queening	2	'kwi:niŋ	n. 苹果之一种
 queenless	10	'kwi:nlis	a. 无女王的, 无王后的
 queenlet	10	'kwi:nlit	n. 懦弱无用的王后, 不足道的女王
 queenlike	10	'kwi:nlaik	a. 像女王的, 女王般的, 仪态万方的
 queenliness	10	'kwi:nlinis	n. 像女王, 适合当女王
 queenly	9	'kwi:nli	a. 女王的
-queens	6		n. 皇后区；女王（queen的复数形式）
+queens	2		n. 皇后区；女王（queen的复数形式）	n. 王后, 女王	vt. 立为女王	vi. 做女王
 queensberry	9	'kwi:nzb(ә)ri	昆斯伯里(姓氏)
 queensbury	9		昆斯伯里（英国地名）
 queenship	10	'kwi:nʃip	n. 女王的地位, 女王的身分, 王后的地位, 王后的身分
@@ -552,22 +552,22 @@ queensware	10	'kwi:nzweә(r)	n. [总称]女王陶( 英国的一种奶油色精�
 queensway	9		金钟道
 queer	6	kwiә	n. 怪人, 同性恋者	a. 奇怪的, 不舒服的, 可疑的	vt. 搞糟
 queercore	10	'kwiəkɔ:	n. 同性恋核
-queerer	10	kwiəə	a. 可疑的( queer的比较级 ); （身子）不舒服的; 古怪的; 娘儿们似的
+queerer	6	kwiəə	a. 可疑的( queer的比较级 ); （身子）不舒服的; 古怪的; 娘儿们似的
 queerly	9	'kwiәli	adv. 奇怪地
 queerness	9	'kwiәnis	n. 奇妙, 不舒服
-queers	10	kwiəz	n. 同性恋者, 假娘儿们, 赛妖婆( queer的名词复数 )
+queers	6	kwiəz	n. 同性恋者, 假娘儿们, 赛妖婆( queer的名词复数 )
 quefrency	10	'kwefrәnsi	类频率, 拟频率, 逆频
 quell	6	kwel	vt. 压制, 平息, 减轻
 quelle	9		[人名] 奎尔; [地名] 泉、井（德语）
-quelled	10	kweld	v. （用武力）制止, 结束, 镇压( quell的过去式和过去分词 )
-quelling	10	kwelɪŋ	v. （用武力）制止, 结束, 镇压( quell的现在分词 )
-quells	10	kwelz	v. （用武力）制止, 结束, 镇压( quell的第三人称单数 )
+quelled	6	kweld	v. （用武力）制止, 结束, 镇压( quell的过去式和过去分词 )
+quelling	6	kwelɪŋ	v. （用武力）制止, 结束, 镇压( quell的现在分词 )
+quells	6	kwelz	v. （用武力）制止, 结束, 镇压( quell的第三人称单数 )
 quellung	10	'kwelʌŋ	(肺炎球菌)英膜膨胀试验
 quench	7	kwentʃ	vt. 熄灭, 结束, 使冷却, 将...淬火	vi. 熄灭, 平息
-quenched	10	kwentʃt	v. 解（渴）( quench的过去式和过去分词 ); 终止（某事物）; （用水）扑灭（火焰等）; 将（热物体）放入水中急速冷却
+quenched	7	kwentʃt	v. 解（渴）( quench的过去式和过去分词 ); 终止（某事物）; （用水）扑灭（火焰等）; 将（热物体）放入水中急速冷却
 quencher	10	'kwentʃә	n. 弄熄的人, 冷却器	[化] 猝灭剂; 急冷器; 骤冷器
-quenches	10	kwentʃiz	v. 解（渴）( quench的第三人称单数 ); 终止（某事物）; （用水）扑灭（火焰等）; 将（热物体）放入水中急速冷却
-quenching	10	'kwentʃiŋ	n. 淬火, 猝灭, 猝熄	[化] 淬火; 淬灭
+quenches	7	kwentʃiz	v. 解（渴）( quench的第三人称单数 ); 终止（某事物）; （用水）扑灭（火焰等）; 将（热物体）放入水中急速冷却
+quenching	7	'kwentʃiŋ	n. 淬火, 猝灭, 猝熄	[化] 淬火; 淬灭
 quenchless	10	'kwentʃlis	a. 难熄灭的, 难镇静的, 难压制的	[机] 淬火困难的, 不淬火的
 quenchometer	10	kwen'tʃɔmitә	(冷却液的)冷却速度试验器
 quenelle	9	kә'nel	n. 肉圆
@@ -577,7 +577,7 @@ quercetin	9	'kwә:sitin	n. 槲皮苷	[化] 栎精酸; 栎精
 quercetum	10	'kwә:sitәm	(pl. -ta)栎树林
 quercine	10	'kwә:sin, -sain	a. 栎树的, 栎木制的
 quercitin	10	kwə'sɪtɪn	槲皮苷
-queried	10	ˈkwiərid	v. 质疑, 对…表示疑问( query的过去式和过去分词 ); 询问
+queried	4	ˈkwiərid	v. 质疑, 对…表示疑问( query的过去式和过去分词 ); 询问
 querimonious	10	.kwiәri'mәuniәs	a. 易发牢骚的
 querimony	10	'kwerimәjni,'kwi-	n. 埋怨, 怨言
 querist	10	'kwiәrist	n. 询问者, 质问者	[法] 询问者, 质问者, 讯问者
@@ -591,7 +591,7 @@ quest	4	kwest	n. 探索, 寻求, 调查	v. 寻找, 找, 追寻猎物
 quest about for	4		到处寻找...
 quest for	4		追求, 探索
 questar	10	k'westəə	abbr. quantitative utility evaluation suggesting targets for the
-questing	9		a. 探求的
+questing	4		a. 探求的
 questiomycin	10	kwestʃiә'maisin	寻霉素
 question	1	'kwestʃәn	n. 问题, 询问	v. 询问, 审问, 怀疑	[计] 询问
 question mark	2		问号	[计] 问号标记
@@ -601,38 +601,38 @@ questionable	4	'kwestʃәnәbl	a. 可疑的	[法] 可疑的, 有问题的, 不�
 questionable legitimacy	4		形式上合法、但未获选民多数支持的做法
 questionably	9	'kwestʃənəblɪ	adv. 可疑地; 不真实地; 有问题地
 questionary	10	'kwestʃ(ә)nәri	a. 询问的, 探问的
-questioned	9	ˈkwestʃənd	v. 问（某人）问题( question的过去式和过去分词 ); 对（某事物）表示[感到]怀疑
+questioned	1	ˈkwestʃənd	v. 问（某人）问题( question的过去式和过去分词 ); 对（某事物）表示[感到]怀疑
 questioner	7	'kwestʃәnә	n. 质问者, 发问者	[法] 质问者, 询问者
-questioners	10	ˈkwestʃənəz	n. 发问者, 质问者( questioner的复数形式 )
-questioning	5	'kwestʃәniŋ	[法] 审问, 讯问, 质问
+questioners	7	ˈkwestʃənəz	n. 发问者, 质问者( questioner的复数形式 )
+questioning	1	'kwestʃәniŋ	[法] 审问, 讯问, 质问
 questioningly	8	'kwestʃәniŋli	adv. 质问地, 疑惑地
 questionless	10	'kwestʃәnlis	a. 无疑的
 questionnaire	3	kwestʃә'nєә	n. 调查表, 问卷	[经] 调查表
-questionnaires	10	ˌkwestiəˈnɛəz	n. 调查表, 问卷( questionnaire的复数形式 )
-questions	8		n. 问题（question的复数）
+questionnaires	3	ˌkwestiəˈnɛəz	n. 调查表, 问卷( questionnaire的复数形式 )
+questions	1		n. 问题（question的复数）	n. 问题, 询问	v. 询问, 审问, 怀疑	[计] 询问
 questor	8	'kwestә, 'kwi:s-	n. 刑事推事, 主管财务官吏
 quetzal	10	ket'sɑ:l, 'ketsәl	n. 绿咬鹃, 格查尔(危地马拉货币)
 queue	4	kju:	n. 辫子, 一队人, 队列	vt. 使排队, 将...梳成辫子	vi. 排队	[计] 队列
 queue on	4		排上队
 queue up	4		排队等候
 queue up for	4		排队等候…
-queued	10	kju:d	v. （人、车等）排队等候( queue的过去式和过去分词 ); （使）排队, 列队等待
+queued	4	kju:d	v. （人、车等）排队等候( queue的过去式和过去分词 ); （使）排队, 列队等待
 queuer	10	'kju:ә(r)	n. 排队者
-queues	10	kju:z	n. （人或车辆）行列, 长队( queue的名词复数 ); （贮存的数据）队列	v. （人、车等）排队等候( queue的第三人称单数 ); （使）排队, 列队等待
-queuing	9		[经] 排队论
+queues	4	kju:z	n. （人或车辆）行列, 长队( queue的名词复数 ); （贮存的数据）队列	v. （人、车等）排队等候( queue的第三人称单数 ); （使）排队, 列队等待
+queuing	4		[经] 排队论
 quezal	10	ket'sɑ:l	n. 绿咬鹃, 格查尔(危地马拉货币)
 quezon	10	'keizɔn	n. 奎松城（菲律宾吕宋岛西南部城市）
 qui	7		abbr. 定量超声指数（Quantitative Ultrasound Index）；门控；速度
 quiartic	10	kwi'ɑ:tik	四次不尽根
 quib	10	k'wɪb	n. 讥讽, 嘲弄
 quibble	7	'kwibl	n. 遁词, 双关语	vi. 吹毛求疵, 争吵, 说模棱两可的话	vt. 对...诡辩
-quibbled	10	ˈkwɪbəld	v. 使用遁词, 含糊其辞, 吹毛求疵( quibble的过去式和过去分词 )
-quibbles	10	ˈkwɪbəlz	n. 吹毛求疵的反对意见或批评, 遁词, 模棱两可的话( quibble的名词复数 )	v. 使用遁词, 含糊其辞, 吹毛求疵( quibble的第三人称单数 )
-quibbling	9		n. 诡辩, 吹毛求疵, 找碴子	a. 吹毛求疵的, 挑剔的
+quibbled	7	ˈkwɪbəld	v. 使用遁词, 含糊其辞, 吹毛求疵( quibble的过去式和过去分词 )
+quibbles	7	ˈkwɪbəlz	n. 吹毛求疵的反对意见或批评, 遁词, 模棱两可的话( quibble的名词复数 )	v. 使用遁词, 含糊其辞, 吹毛求疵( quibble的第三人称单数 )
+quibbling	7		n. 诡辩, 吹毛求疵, 找碴子	a. 吹毛求疵的, 挑剔的
 quibblingly	10	k'wɪblɪŋlɪ	adv. 吹毛求疵地, 推诿地
 quich	9		abbr. Quichua 盖丘亚族（南美印第安人的一大分支）, 盖丘亚族人
 quiche	7	ki:ʃ	n. 乳蛋饼
-quiches	10	ki:ʃiz	n. 乳蛋饼( quiche的复数形式 )
+quiches	9	ki:ʃiz	n. 乳蛋饼( quiche的复数形式 )	abbr. Quichua 盖丘亚族（南美印第安人的一大分支）, 盖丘亚族人
 quichua	10	'kitʃwә	n. 盖丘亚族（南美印第安人的一大分支）盖丘亚族人[语]
 quick	2	kwik	a. 快的, 迅速的, 敏捷的, 灵敏的, 急速的	adv. 快	n. 新长出的肉, 要害, 核心, 感觉敏锐部位
 quick as thought	2		极快地
@@ -662,11 +662,11 @@ quick-response	10	k'wɪkrɪsp'ɒns	快速反应，快速响应，灵敏
 quick-tempered	10	kwik 'tempәd	a. 性急的, 易怒的
 quick-witted	10	kwik 'witid	a. 富有机智的, 机敏的
 quicken	6	'kwikәn	vt. 加快, 激发, 使有生气, 鼓舞, 使复活	vi. 加快, 变活跃, 进入胎动期
-quickened	9	ˈkwɪkənd	v. （使）变快, 增速, 加快( quicken的过去式和过去分词 ); 苏醒, 使有生机
-quickening	8	'kwikәniŋ	n. 胎动初期	a. 加快的, 活跃的
-quickens	10	ˈkwɪkənz	v. （使）变快, 增速, 加快( quicken的第三人称单数 ); 苏醒, 使有生机
-quicker	5		a. 快些（quick的形容词比较级）
-quickest	6		a. 最快的
+quickened	6	ˈkwɪkənd	v. （使）变快, 增速, 加快( quicken的过去式和过去分词 ); 苏醒, 使有生机
+quickening	6	'kwikәniŋ	n. 胎动初期	a. 加快的, 活跃的
+quickens	6	ˈkwɪkənz	v. （使）变快, 增速, 加快( quicken的第三人称单数 ); 苏醒, 使有生机
+quicker	2		a. 快些（quick的形容词比较级）
+quickest	2		a. 最快的
 quickie	7	'kwiki	n. 匆匆做成的事	a. 简短的, 迅速的, 突发的
 quickies	10	ˈkwɪki:z	n. <口>迅速做成的事( quickie的复数形式 ); 匆匆做成的事; （酒的）一饮而尽; 草草完事的性交
 quicklime	9	'kwiklaim	n. 生石灰	[化] 生石灰; 氧化钙
@@ -703,19 +703,19 @@ quiet down	2	ˈkwaiət daun	平息下来
 quiet kid	2		班里少言寡语、常被忽视的学生
 quiet the disorder	3		平息骚乱
 quiet title	2		n. 判决产权归属
-quieted	10	ˈkwaiətid	v. 安静下来, 使…安静, 平静( quiet的过去式和过去分词 ); 减轻（病痛、疑虑、恐惧等）; [法律]确定（产权等）
+quieted	2	ˈkwaiətid	v. 安静下来, 使…安静, 平静( quiet的过去式和过去分词 ); 减轻（病痛、疑虑、恐惧等）; [法律]确定（产权等）
 quieten	6	'kwaiәtn	vi.vt. (使)安静, 平静下来, (使)平息, (使)平静, (使)镇静	vt. 抚慰, 安慰
-quietened	10	ˈkwaɪɪtnd	v. （使）安静( quieten的过去式和过去分词 ); （使）平静; （使）平息; <主文>（使）（感情）减轻
-quietening	10	ˈkwaɪɪtnɪŋ	v. （使）安静( quieten的现在分词 ); （使）平静; （使）平息; <主文>（使）（感情）减轻
-quietens	10	ˈkwaɪɪtnz	v. （使）安静( quieten的第三人称单数 ); （使）平静; （使）平息; <主文>（使）（感情）减轻
-quieter	10	'kwaiәtә	n. 消音装置；消声器
-quieting	9	'kwaiәtiŋ	[计] 静态
+quietened	6	ˈkwaɪɪtnd	v. （使）安静( quieten的过去式和过去分词 ); （使）平静; （使）平息; <主文>（使）（感情）减轻
+quietening	6	ˈkwaɪɪtnɪŋ	v. （使）安静( quieten的现在分词 ); （使）平静; （使）平息; <主文>（使）（感情）减轻
+quietens	6	ˈkwaɪɪtnz	v. （使）安静( quieten的第三人称单数 ); （使）平静; （使）平息; <主文>（使）（感情）减轻
+quieter	2	'kwaiәtә	n. 消音装置；消声器
+quieting	2	'kwaiәtiŋ	[计] 静态
 quietism	9	'kwaiәtizm	n. 寂静主义, 清静无为
 quietist	9	'kwaiәtist	n. 寂静主义者
 quietistic	10	k'waɪətɪstɪk	a. 寂静主义（者）的
 quietly	3	'kwaiәtli	adv. 安静地, 沉着地, 秘密地
 quietness	7	'kwaiәtnis	n. 平静, 寂静
-quiets	10	ˈkwaiəts	v. 安静下来, 使…安静, 平静( quiet的第三人称单数 ); 减轻（病痛、疑虑、恐惧等）; [法律]确定（产权等）
+quiets	2	ˈkwaiəts	v. 安静下来, 使…安静, 平静( quiet的第三人称单数 ); 减轻（病痛、疑虑、恐惧等）; [法律]确定（产权等）
 quietude	8	'kwaiәtju:d	n. 平静, 寂静
 quietus	10	kwai'i:tәs	n. 解脱, 生命的终止, 偿清	[法] 偿清, 解除, 清除
 quiff	9	kwif	n. 下贱女人, 一阵微风
@@ -726,16 +726,16 @@ quill-pen	10	'kwilpen	n. 羽毛笔
 quillback	10	'kwilbæk	n. 背鳍前部象翎管而突出的北美产淡水鱼
 quilled	9	kwild	a. 有硬毛的, 羽毛状的
 quillet	10	'kwilit	n. 托辞,借口,搪塞
-quilling	10	'kwiliŋ	n. 网眼纱褶裥边饰, 鸣笛术
+quilling	7	'kwiliŋ	n. 网眼纱褶裥边饰, 鸣笛术
 quillobordonine	10	,kwilә'bɔ:dәni:n	奎洛刀宁
-quills	10	kwɪlz	n. （刺猬或豪猪的）刺( quill的复数形式 ); 羽毛管; <鸟>翮; <纺>纡管
+quills	7	kwɪlz	n. （刺猬或豪猪的）刺( quill的复数形式 ); 羽毛管; <鸟>翮; <纺>纡管
 quillwort	10	k'wɪlwɜ:t	n. 水韭属
 quilo	10	'kwilәu	千克
 quilt	4	kwilt	n. 棉被	vt. 加软衬料后缝制, 东拼西凑地编	vi. 缝被子
-quilted	7		a. 缝拢了的, 绗缝过的
+quilted	4		a. 缝拢了的, 绗缝过的
 quilter	8	'kwiltә	n. 缝被子的人
-quilting	8	'kwiltiŋ	n. 被子绗缝, 被子料子
-quilts	10	kwilts	n. 被子( quilt的名词复数 )
+quilting	4	'kwiltiŋ	n. 被子绗缝, 被子料子
+quilts	4	kwilts	n. 被子( quilt的名词复数 )
 quim	10	kwim	n. <英><忌>女性生殖器
 quin	9	kwin	n. 五个一套；五胞胎（等于quintuplet）
 quina	10	'ki:nә	n. 金鸡纳皮, 奎宁	[医] 金鸡纳皮
@@ -747,7 +747,7 @@ quinazamid	10	kwi'næzәmid	醌菌腙
 quince	7	kwins	[医] ╂Т
 quincentenary	9	,kwinsen'ti:nәri	n. 第五百周年	a. 第五百周年的
 quincentennial	9	kwɪnsen'tenɪəl	a. 第五百年的, 五百年的
-quinces	10	kwinsiz	n. 温柏, 温柏树( quince的复数形式 )
+quinces	7	kwinsiz	n. 温柏, 温柏树( quince的复数形式 )
 quincey	8		n. (Quincey)人名；(法)坎塞；(英)昆西	昆西
 quincuncial	10	kwin'kʌnʃәl	a. 双盖覆瓦状的, 梅花形的
 quincuncially	10	kwɪn'kʌnʃəlɪ	成五点形排列地, 叠覆排列地
@@ -824,7 +824,7 @@ quinquevalent	10	.kwiŋkwi'veilәnt	a. 有五种不同原子价的, 五价的	[�
 quinquevalve	10	,kwiŋkwi'vælv	五裂爿的
 quinquevalvular	10	kwɪŋk'vælvjʊlə	五裂爿的
 quinquina	10	kwiŋ'kwainә	n. 金鸡纳树皮	[医] 金鸡纳[树]皮
-quins	10	kwinz	n. 五胞胎
+quins	9	kwinz	n. 五胞胎
 quinsternum	10	,kwinti'stә:nәm	胸骨第五节
 quinsy	10	'kwinzi	n. 扁桃腺炎	[医] 扁桃体周脓肿
 quinsyberry	10	'kwinzibәri	黑茶蔗子
@@ -839,7 +839,7 @@ quintessence	8	kwin'tesns	n. 精萃, 精华, 典范	[医] 浓浸膏, 精华
 quintessential	6	.kwinti'senʃәl	a. 精萃的, 精髓的, 典范的
 quintessentially	7	,kwinti'senʃəli	adv. 典型地, 标准地
 quintet	7	kwin'tet	n. 五重唱, 五部合奏曲, 五部合奏, 五重奏, 五人一组, 五件一套, 男子篮球队	[计] 五位字节
-quintets	10	kwɪnˈtets	n. 五重奏（曲）( quintet的复数形式 ); 五重奏小组; 五个一组; 五件一套
+quintets	7	kwɪnˈtets	n. 五重奏（曲）( quintet的复数形式 ); 五重奏小组; 五个一组; 五件一套
 quintile	10	'kwintil, -tail	a. [占星术] 五分之一对座的(相隔72度)	n. [天]五分之一对座
 quintillion	10	kwin'tiljәn	n. (美、法) 百万的三次方, (英、德)百万的五次方
 quintillionth	10	kwin'tiljәnθ	n. (英、德)第十的三十幂,十的三十幂分之一,(美法)第十的十八次幂分之一
@@ -853,31 +853,31 @@ quintrix	10	'kwintriks	一种彩色显象管
 quintroon	10	kwin'tru:n	n. 有十六分之一的黑人血统者
 quints	10	kwints	[美]=quintuplets
 quintuple	8	'kwintjupl	a. 五倍的, 五重的, 五部分构成的	n. 五倍量, 五个一组	vt. 使成五倍
-quintuples	10	ˈkwintju(:)plz	v. 使成五倍( quintuple的第三人称单数 )
+quintuples	8	ˈkwintju(:)plz	v. 使成五倍( quintuple的第三人称单数 )
 quintuplet	8	'kwintjuplit	n. 五个一组, 五人一组, 五胞胎之一	[医] 五胎儿
-quintuplets	10	k'wɪntj'u:plets	n. 五个一组, 五件一套( quintuplet的复数形式 )
+quintuplets	8	k'wɪntj'u:plets	n. 五个一组, 五件一套( quintuplet的复数形式 )
 quintuplicate	10	kwin'tju:plikit	a. 五倍的, 一式五份的, 五重的	n. 一式五份中的一份, 五个相同物中的一个	vt. 使成五倍
-quintupling	10	'kwintjjpliŋ,kwin'tju:-	n. (成)五倍
+quintupling	8	'kwintjjpliŋ,kwin'tju:-	n. (成)五倍
 quinuclidine	10	kwinju'klaidin	奎宁环, 喹核碱
 quinuclidinol	10	kwi,njuklai'dinәl	喹核醇, 3-羟宁环基
 quinuclidinyl	10	kwi,njuklai'dinil	奎宁环基
 quinuclidone	10	kwinju'klaidәun	奎宁环酮
 quinze	10	kæŋz,kwinz	n. 十五点
 quip	6	kwip	n. 妙语, 遁辞, 讽刺	v. 说讽刺话, 嘲弄
-quipped	10	kwɪpt	v. 说俏皮话, 说妙语( quip的过去式和过去分词 )
+quipped	6	kwɪpt	v. 说俏皮话, 说妙语( quip的过去式和过去分词 )
 quipper	10	k'wɪpər	嘲笑的人, 讥讽者
-quipping	10	kwɪpɪŋ	v. 说俏皮话, 说妙语( quip的现在分词 )
-quips	10	kwɪps	n. （即兴的）俏皮话, 妙语( quip的名词复数 )	v. 说俏皮话, 说妙语( quip的第三人称单数 )
+quipping	6	kwɪpɪŋ	v. 说俏皮话, 说妙语( quip的现在分词 )
+quips	6	kwɪps	n. （即兴的）俏皮话, 妙语( quip的名词复数 )	v. 说俏皮话, 说妙语( quip的第三人称单数 )
 quipster	10	'kwipstә(r)	n. 喜爱用妙语者, 说讽刺话者
 quipu	10	'kwi:pu; 'ki:pu	n. 古秘鲁人的结绳文字
 quire	9	'kwaiә	n. 纸的一刀	[化] 刀
 quirk	6	kwә:k	n. 古怪举动, 俏皮话, 急转
-quirked	10	kwɜːk	n. 怪癖；急转；借口	n. (Quirk)人名；(英)夸克
-quirkier	10	ˈkwə:kiə	a. 诡诈的, 离奇的( quirky的比较级 )
+quirked	6	kwɜːk	n. 怪癖；急转；借口	n. (Quirk)人名；(英)夸克
+quirkier	5	ˈkwə:kiə	a. 诡诈的, 离奇的( quirky的比较级 )
 quirkily	10	kwɜ:'kɪlɪ	adv. 诡诈地, 离奇地
 quirkiness	8		n. 诡诈；离奇；突变
 quirkish	10	'kw\\\\:kiʃ	a. 双关语的, 讥讽的, 含糊其辞的
-quirks	10	kwɜ:ks	n. 奇事, 巧合( quirk的复数形式 ); 怪癖
+quirks	6	kwɜ:ks	n. 奇事, 巧合( quirk的复数形式 ); 怪癖
 quirky	5	'kw\\\\:ki	a. 诡诈的, 突兀的, 古怪的, 离奇的	[法] 诡诈的, 颇为曲折的
 quirt	9	kwә:t	n. 辫式短柄马鞭
 quis	10	kwis	奎斯(欧洲的一种丘鹬)
@@ -885,7 +885,7 @@ quisle	10	'kwizl	vi. 卖国, 叛国	[法] 卖国, 做卖国贼, 当傀儡政府�
 quisling	8	'kwizliŋ	n. 卖国贼	[法] 卖国贼, 内奸, 通敌分子
 quislingism	10	'kwizliŋiz(ә)m	n. 卖国, 通敌, 叛国
 quislingite	10	'kwizliŋ^ait	a. 卖国的, 叛国的	n. 卖国贼, 叛国分子
-quislings	10	ˈkwɪzlɪŋz	n. 卖国贼, 内奸( quisling的复数形式 )
+quislings	8	ˈkwɪzlɪŋz	n. 卖国贼, 内奸( quisling的复数形式 )
 quisquilicolous	10	kwiskwi'likәlәs	残屑上生的, 垃圾上生的
 quist	10	kwist	n. <英方>[鸟]林鸽
 quit	3	kwit	vi. 离开, 辞职, 停止	vt. 离开, 放弃, 使解除, 停止	n. 离开	[计] 结束, 退出
@@ -915,18 +915,18 @@ quite too	1		简直太
 quiteron	10	'kwitərɔn	n. 奎特电子装置(使用超导材料的电子装置, 根据准粒子注入式隧道效应工作)
 quito	9	'ki:tәu	n. 基多（厄瓜多尔的首都）
 quitrent	10	'kwitrent	n. 免役税	[经] 免役税
-quits	9	kwits	a. 抵消的, 对等的
+quits	3	kwits	a. 抵消的, 对等的
 quitt	10	kwit	[德](=receipt)收据
 quittance	10	'kwitns	n. 免除, 解除, 赦免, 赔偿	[经] (债务的)免除, 免除债务的证书, 收据
 quitter	8	'kwitә	n. 轻易放弃的人, 懦夫, 逃避责任的人	[医] 马蹄疽
-quitters	10	ˈkwɪtəz	n. <贬>有始无终的人, 虎头蛇尾的人, 半途而废者( quitter的复数形式 )
+quitters	8	ˈkwɪtəz	n. <贬>有始无终的人, 虎头蛇尾的人, 半途而废者( quitter的复数形式 )
 quittor	10	'kwitә	n. [兽医]马蹄疽,化脓性蹄软骨炎
 quiver	5	'kwivә	n. 震动, 颤抖, 箭袋	vi. 颤抖, 振动	vt. 使颤动	a. 敏捷的
-quivered	10	ˈkwivəd	v. 微颤, 抖动( quiver的过去式和过去分词 ); 使震动
+quivered	5	ˈkwivəd	v. 微颤, 抖动( quiver的过去式和过去分词 ); 使震动
 quiverful	10	'kwivәful	n. 箭筒装满, 多数, 许多
-quivering	7	'kwivәriŋ	a. 颤动的, 抖动的
+quivering	5	'kwivәriŋ	a. 颤动的, 抖动的
 quiveringly	10	k'wɪvərɪŋlɪ	adv. 颤抖地, 震动地
-quivers	10	ˈkwivəz	v. 微颤, 抖动( quiver的第三人称单数 ); 使震动
+quivers	5	ˈkwivəz	v. 微颤, 抖动( quiver的第三人称单数 ); 使震动
 quivery	9	'kwivәri	a. 颤抖的, 震动的
 quixote	8	'kwiksәt	n. 堂吉诃德
 quixotic	7	kwik'sɔtik	a. 堂吉诃德式的, 愚侠的, 狂热而侠义的, 理想而不实际的, 充满幻想的
@@ -953,7 +953,7 @@ quods	10	kwɒd	vt. 关押；下狱	n. 监狱；牢狱
 quohog	10	'kwɔ:hɔ^,'kɔ:-	n. (=quahaug)圆蛤类(产于北美)
 quoin	10	kwɒin	n. 外角, 楔子	vt. 用楔子固定
 quoit	9	kwɒit	n. 圈环	vt. 掷(圈环)
-quoits	10	'kɔɪts	n. 投环; 金属环, 铁环, 绳圈( quoit的复数形式 )
+quoits	9	'kɔɪts	n. 投环; 金属环, 铁环, 绳圈( quoit的复数形式 )
 quojure	10	kwәu'juәri	[拉]以什么权利
 quomodo	10	kwәu'mәudәu	n. 方式, 方法, 手段
 quondam	10	'kwɒndәm	a. 原来的, 以前的
@@ -963,7 +963,7 @@ quorum	8	'kwɒ:rәm	n. 法定人数, 挑选出的一组人	[经] 法定决议票
 quota	4	'kwәutә	n. 配额, 限额	[化] 定额
 quotability	10	.kwәutә'biliti	n. 引用价值
 quotable	8	'kwәutәbl	a. 可引用的, 有引用价值的, 适于引用的
-quotas	10	k'wəʊtəz	n. （正式限定的）定量( quota的复数形式 ); 定额; 指标; 摊派
+quotas	4	k'wəʊtəz	n. （正式限定的）定量( quota的复数形式 ); 定额; 指标; 摊派
 quotation	4	kwәu'teiʃәn	n. 引用语, 语录, 牌价, 报价	[化] 报价
 quotation mark	4		n. 引号
 quotation marks	4		引号
@@ -972,12 +972,12 @@ quote	3	kwәut	n. 引用	vt. 引述, 举证, 报(价)	vi. 引用
 quote for	3		提出…的报价
 quote from	3		引用…
 quote in full	3		部分引用
-quoted	6		v. 引证（quote的过去式）
-quoth	10	kwәuθ	vt. [古]说
+quoted	3		v. 引证（quote的过去式）	n. 引用	vt. 引述, 举证, 报(价)	vi. 引用
+quoth	3	kwәuθ	vt. [古]说
 quotha	10	'kwәuθә	interj. 确实, 真的
 quotidian	8	kwɒ'tidiәn	a. 每日的, 每日发作的, 司空见惯的, 平凡的	n. 日发热
 quotient	7	'kwәuʃәnt	n. 商, 份额	[计] 商
-quotients	10	ˈkwəʊʃənts	n. 商, 商数( quotient的复数形式 )
+quotients	7	ˈkwəʊʃənts	n. 商, 商数( quotient的复数形式 )
 quotiety	10	kwәu'taiiti	n. 率, 系数
 qur'an	7		《古兰经》（伊斯兰教经典）
 quran	7	kj'rɑ:n, -'ræn	n. (伊斯兰教)可兰经

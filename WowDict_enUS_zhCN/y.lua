@@ -27,7 +27,7 @@ yacht rope	4		用软质马尼拉麻制成的优质绳
 yachter	10	'jɒtər	n. 乘快艇者
 yachtie	10	'jɔti	n. <主澳新口>快艇(或游艇)主人,帆船运动员
 yachting	7	'jɔtiŋ	n. 驾帆船, 风帆比赛, 乘游艇航行, 驾驶快艇
-yachts	10	jɔts	n. 快艇, 帆船, 游艇( yacht的名词复数 )
+yachts	4	jɔts	n. 快艇, 帆船, 游艇( yacht的名词复数 )
 yachtsman	7	'jɒtsmәn	n. 游艇驾驶者, 游艇所有者
 yachtswoman	10	'jɔts,wjmәn	n. 快艇(或游艇)的女主人,驾驶快艇(或游艇)的女子,女帆船运动员
 yachtswomen	10	jɔts,wimin	n. 快艇（或游艇）的女主人, 驾驶快艇（或游艇）的女子, 女帆船运动员( yachtswoman的复数形式 )
@@ -49,7 +49,7 @@ yagrumo	10	jɑ:'^ru:mәu	产于 Porto Rico 的一种蚁栖树
 yah	8	jɑ:	interj. (表示嘲笑、厌恶的)唷
 yahoo	8	jә'hu:	n. 人面兽心的人, 乡愚, 粗汉
 yahooism	10	'jɑ:huizəm	n. 人面兽心
-yahoos	10	jɑ:hʊz:	n. 雅虎( yahoo的复数形式 ); （英国作家Swift小说中<<格列佛游记>>中的）人行兽; yahoo此字可追溯到格利
+yahoos	8	jɑ:hʊz:	n. 雅虎( yahoo的复数形式 ); （英国作家Swift小说中<<格列佛游记>>中的）人行兽; yahoo此字可追溯到格利
 yahveh	10	ˊjaːvei	n. 耶和华
 yahweh	8	'ja:wei; ja:va:	n. 耶和华
 yair	10	jeә(r)	adv. <澳>=yeah
@@ -64,7 +64,7 @@ yakka	10	'jækә	n. 工作, 劳动
 yakovlev	8		n. (Yakovlev)人名；(俄)雅科夫列夫
 yakow	10	'jækaj	n. 亚考牛(英国培育的一种肉用牛,由牦牛和苏格兰高原牛杂交而成)
 yakriton	10	'jɑ:kritәn	肝解毒激素(解毒药)
-yaks	10	'jæks	n. 牦牛( yak的复数形式 ); 笑话	v. <非正, 贬>没完没了地谈些无关要紧的事, 喋喋不休, 唠叨( yak的第三人称单数 )
+yaks	7	'jæks	n. 牦牛( yak的复数形式 ); 笑话	v. <非正, 贬>没完没了地谈些无关要紧的事, 喋喋不休, 唠叨( yak的第三人称单数 )
 yakuju	10	'jɑ:ku:dʒu:	[日]一种强壮补血药酒
 yakusimycin	10	,jɑ:kusi'maisin	药师霉素
 yakuza	9	jә'ku:zә	n. 日本瘪三
@@ -87,13 +87,13 @@ yamasol	10	'jɑ:mә,sɔl	一种外用杀虫剂
 yamato	10	'jɑ:mədəu	n. 大和人（日本人的祖先）；日本人；日本民族	a. 日本人的；大和民族的
 yamen	10	'jɑ:mәn	n. 中国古代之衙门
 yammer	8	'jæmә	vi. 哀号, 哭泣, 嗥叫	vt. 抱怨	n. 哭诉, 废话
-yammered	10	ˈjæməd	v. 叹息, 哭泣, 抱怨( yammer的过去式和过去分词 )
-yammering	10	ˈjæmərɪŋ	v. 叹息, 哭泣, 抱怨( yammer的现在分词 )
-yammers	10	ˈjæməz	v. 叹息, 哭泣, 抱怨( yammer的第三人称单数 )
+yammered	8	ˈjæməd	v. 叹息, 哭泣, 抱怨( yammer的过去式和过去分词 )
+yammering	8	ˈjæmərɪŋ	v. 叹息, 哭泣, 抱怨( yammer的现在分词 )
+yammers	8	ˈjæməz	v. 叹息, 哭泣, 抱怨( yammer的第三人称单数 )
 yamp	10	jæmp	(=yampa, yampah)葛缕子
 yampee	10	'jæmpi:	三裂叶薯蓣
 yampi	10	'jæmpi	大薯, 参薯
-yams	10	'jæmz	n. 薯蓣( yam的复数形式 ); 山药; 甘薯; 白薯
+yams	6	'jæmz	n. 薯蓣( yam的复数形式 ); 山药; 甘薯; 白薯
 yamulka	10	'jɑ:mәlkә	n. (犹太男子在祷告,学习,吃饭等时戴的)圆顶小帽
 yamun	10	'jɑ:mәn	n. 衙门, 官衙
 yan	9	jæn	n. 雁鸣声；泰国龙脑香
@@ -103,10 +103,10 @@ yang	7	jɑ:ŋ,jæŋ	n. 杨（姓氏）
 yangtse	10	'jæŋtsi	n. 扬子江，长江
 yangtze	9	'jæŋtsi	n. 长江, 扬子江
 yank	4	jæŋk	v. 猛拉
-yanked	10	jæŋkt	v. 猛拉（某物）( yank的过去式和过去分词 ); 拿某人开涮, 跟某人开玩笑
+yanked	4	jæŋkt	v. 猛拉（某物）( yank的过去式和过去分词 ); 拿某人开涮, 跟某人开玩笑
 yankee	7	'jæŋki	n. (美国的)新英格兰人, (美国)北方诸州的人, 美国佬
-yanking	10	jæŋkɪŋ	v. 猛拉（某物）( yank的现在分词 ); 拿某人开涮, 跟某人开玩笑
-yanks	10	jæŋks	n. [美俚]美国佬（Yank的复数）；[美俚]纽约扬基棒球队（等于New York Yankees）
+yanking	4	jæŋkɪŋ	v. 猛拉（某物）( yank的现在分词 ); 拿某人开涮, 跟某人开玩笑
+yanks	4	jæŋks	n. [美俚]美国佬（Yank的复数）；[美俚]纽约扬基棒球队（等于New York Yankees）
 yannigan	10	ˊjænәgәn	n. 一个队的第二班球手
 yanolite	10	'jɑ:nә,lait	紫斧石
 yanqui	10	'jɑ:ŋki	n. （西）美国人	a. 美国的；美国人的
@@ -117,10 +117,10 @@ yap	7	jæp	vi. 狂吠, 瞎扯, 责骂	n. 狂吠, 狂吠声, 废话, 乖戾的人
 yapock	10	'jəpək	n. （热带美洲的）蹼足负鼠
 yapok	10	jә'pɔk	n. (=yapok)[动]蹼足负鼠	n. (=yapock)[动]蹼足负鼠
 yapp	10	jæp	n. 卷边装订, 护边装订
-yapped	10	jæpt	a. 卷边装订的
-yapping	9	jæpɪŋ	v. <贬> （尤指小狗）尖叫, 狂吠( yap的现在分词 ); <非正>（对一些无关紧要的事）哇啦哇啦地说个不停
+yapped	7	jæpt	a. 卷边装订的
+yapping	7	jæpɪŋ	v. <贬> （尤指小狗）尖叫, 狂吠( yap的现在分词 ); <非正>（对一些无关紧要的事）哇啦哇啦地说个不停
 yappy	9	'jæpi	a. 喜欢叫嚷的,粗汉的
-yaps	10	jæps	abbr. yaw and pitch sensor 片航和前后颠簸传感器	n. <贬> （尤指小狗）尖叫, 狂吠( yap的名词复数 ); <非正>（对一些无关紧要的事）哇啦哇啦地说个不停	v. <贬> （尤指小狗）尖叫, 狂吠( yap的第三人称单数 ); <非正>（对一些无关紧要的事）哇啦哇啦地说个不停
+yaps	7	jæps	abbr. yaw and pitch sensor 片航和前后颠簸传感器	n. <贬> （尤指小狗）尖叫, 狂吠( yap的名词复数 ); <非正>（对一些无关紧要的事）哇啦哇啦地说个不停	v. <贬> （尤指小狗）尖叫, 狂吠( yap的第三人称单数 ); <非正>（对一些无关紧要的事）哇啦哇啦地说个不停
 yaqona	10	jɑː'kəʊnɑː	n. 阳高那（斐济饮料）
 yaqui	10	'jɑ:ki:	n. 雅基族（一印第安族）；雅基河
 yar	10	jɑ:, jεə	n. 纱线	n. (Yar)人名；(土、阿富、巴基、吉尔、土库、尼日利)亚尔；(柬)亚
@@ -133,7 +133,7 @@ yard goods	2		按码出售的织物
 yard grass	3	jɑ:d ɡrɑ:s	n. 蟋蟀草, 牛筋草
 yard measure	2		码尺
 yard rope	3		帆桁索
-yard sailing	4		逛多个庭院旧货摊或车库甩卖
+yard sailing	3		逛多个庭院旧货摊或车库甩卖
 yard sale	2		旧家具旧衣物的拍卖
 yard stick	2		尺码,尺度,衡量标准
 yard up	2		把...堆放于场内
@@ -149,7 +149,7 @@ yardman	9	'jɑ:dmәn	n. 场地工作人员, 铁路车场工作人员
 yardmaster	10	'jɑ:d.mɑ:stә	n. 调车场场长
 yardstation	10	'jɑ:d,steiʃәn	土方站
 yardstick	6	'jɑ:dstik	n. 码尺, 计算标准, 准绳	[法] 尺度, 衡量标准, 任何评判或比较的标准
-yardsticks	10	'jɑ:dstɪks	n. 比较或衡量的标准, 尺度( yardstick的复数形式 )
+yardsticks	6	'jɑ:dstɪks	n. 比较或衡量的标准, 尺度( yardstick的复数形式 )
 yardwand	10	'jɑ:dwɔnd	n. 码尺
 yare	10	yєә	a. 敏捷的, 易于操纵的, 灵便的
 yarm	8		亚姆
@@ -163,7 +163,7 @@ yarn-beam	10	'jɑ:nbi:m	n. 经轴
 yarn-dye	10	'jɑ:ndai	vt. 在编织前染
 yarn-dyed	10	'jɑ:ndaid	a. 染织(纱)的
 yarner	10	jɑːn	n. (毛、丝、亚麻、棉、尼龙、玻璃等的)纱、纱线；(制绳索用的)粗纤维	vi. 讲故事	vt. 用纱线缠
-yarns	10	jɑ:nz	n. 纱( yarn的名词复数 ); 纱线; 奇闻漫谈; 旅行轶事
+yarns	4	jɑ:nz	n. 纱( yarn的名词复数 ); 纱线; 奇闻漫谈; 旅行轶事
 yarovization	10	jɑ:rәvai'zeiʃәn	春化作用, 春化处理
 yarran	10	'jærәn	平展叶金合欢
 yarre	10	'jæri	山羊绒粗抢毛
@@ -197,26 +197,26 @@ yauping	10	jɔːp	n. 喧嚷声；高声喊叫声	vi. 大声喊叫
 yaups	10	jɔːp	n. 喧嚷声；高声喊叫声	vi. 大声喊叫
 yavapaiite	10	,jɑ:vә'paiait	斜钾铁矾
 yaw	8	jɒ:	vi. (船)偏荡, 偏航	n. 偏航, 偏荡, 摇首
-yawed	10	jɒd	v. <术>（船）偏航, 偏离航线( yaw的过去式和过去分词 ); （飞机）偏航
+yawed	8	jɒd	v. <术>（船）偏航, 偏离航线( yaw的过去式和过去分词 ); （飞机）偏航
 yawey	10	'jɔ:i	a. 雅司病的
 yawl	9	jɒ:l	n. 舰载小艇, 杂用船, 小帆船
-yawled	10	jɔːl	n. 船载小艇, 杂用船, 小艇；三角帆纵帆帆船[参较 ketch]
-yawling	10	jɔːl	n. 船载小艇, 杂用船, 小艇；三角帆纵帆帆船[参较 ketch]
-yawls	10	jɔːl	n. 船载小艇；小帆船
+yawled	9	jɔːl	n. 船载小艇, 杂用船, 小艇；三角帆纵帆帆船[参较 ketch]
+yawling	9	jɔːl	n. 船载小艇, 杂用船, 小艇；三角帆纵帆帆船[参较 ketch]
+yawls	9	jɔːl	n. 船载小艇；小帆船
 yawmeter	10	'jɔ:,mi:tә(r)	n. 偏航计
 yawn	5	jɒ:n	n. 哈欠	vi. 打哈欠, 裂开	vt. 打着哈欠说
-yawned	10	jɔ:nd	v. 打呵欠( yawn的过去式和过去分词 ); 张开, 裂开
+yawned	5	jɔ:nd	v. 打呵欠( yawn的过去式和过去分词 ); 张开, 裂开
 yawnful	10	'jɔ:nfjl	a. 使人无聊得打呵欠的
-yawning	7	'jɔ:niŋ	a. 打着呵欠的, 裂着大口的
+yawning	5	'jɔ:niŋ	a. 打着呵欠的, 裂着大口的
 yawningly	10	'jɔ:nɪŋlɪ	adv. 打呵欠地, 张大口地
-yawns	10	jɔ:nz	n. 乏味或枯燥的事物( yawn的名词复数 )	v. 打呵欠( yawn的第三人称单数 ); 张开, 裂开
+yawns	5	jɔ:nz	n. 乏味或枯燥的事物( yawn的名词复数 )	v. 打呵欠( yawn的第三人称单数 ); 张开, 裂开
 yawny	10	'jɔ:ni	a. 打呵欠的, 令人打呵欠的
 yawp	10	jɒ:p	vi. 大声叫嚷, 大声喊叫, 大发牢骚	n. 粗声叫喊, 喊声, 蠢话
 yawped	10	jɔːp	n. 噪声；蠢话；喊叫	vi. 大声叫嚷；大发牢骚
 yawper	10	'jɔ:pә(r),'jɑ:-	n. 吵闹的人, 出怨言者
 yawping	10	'jɔ:piŋ,'jɑ:-	n. 叫嚷
 yawps	10	jɔːp	n. 噪声；蠢话；喊叫	vi. 大声叫嚷；大发牢骚
-yaws	10	jɔ:z	n. pl[医] 雅司病(人体内一种热带传染病)
+yaws	8	jɔ:z	n. pl[医] 雅司病(人体内一种热带传染病)
 yawweed	10	'jɔ:wi:d	美洲巴戟天
 yayoi	10	jɑ:'jɔi	n. 弥生；柚楽弥衣；柚乐弘衣	a. 弥生时代的（具体指日本历史上约自公元前200年至公元200年）
 yazumycin	10	,jɑ:zu'maisin	谷津霉素
@@ -250,7 +250,7 @@ year-long	7	jə: lɔŋ	a. 长达一年的, 一年之久的
 year-round	7	'j\\\\:'rajnd,'jiә-	a. 一年到头的, 整年的
 year-rounder	10	'j\\\\:'rajndә(r),'jiә-	n. 整年定居于一处的人,常年工,常年使用之物
 yearbook	6	'jiәbuk	n. 年鉴
-yearbooks	10	'jɜ:bʊks	n. 年鉴, 年报, 年刊( yearbook的复数形式 )
+yearbooks	6	'jɜ:bʊks	n. 年鉴, 年报, 年刊( yearbook的复数形式 )
 yeared	10	jɪə; jɜː	n. ☉年(格里历一年有365天,闰年有366天) (calendar year 历年;civil year 民用年)[参较 c
 yearling	7	'yiәliŋ	n. 一岁崽
 yearlong	10	'jә:lɔŋ	a. 持续一年的, 整整一年的
@@ -259,13 +259,13 @@ yearn	5	jә:n	vi. 渴望, 想念, 怀念, 同情
 yearn for	5		渴望
 yearn to	5		渴望,思慕,向往…
 yearn towards	5		想念, 向往
-yearned	10	jə:nd	v. 渴望, 切盼, 向往( yearn的过去式和过去分词 )
+yearned	5	jə:nd	v. 渴望, 切盼, 向往( yearn的过去式和过去分词 )
 yearnful	10	'jɜːnfʊl	a. 充满思念的, 无限怀念的; 忧伤的
-yearning	6	'jә:niŋ	n. 渴望, 热望, 怀念	a. 热望的, 渴望的, 怀念的, 向往的
+yearning	5	'jә:niŋ	n. 渴望, 热望, 怀念	a. 热望的, 渴望的, 怀念的, 向往的
 yearningly	10	'jɜ:nɪŋlɪ	adv. 怀念地, 思慕地, 同情地; 渴
-yearnings	10	ˈjɜ:nɪŋz	n. 思念, 渴望( yearning的名词复数 )
-yearns	10	jə:nz	v. 渴望, 切盼, 向往( yearn的第三人称单数 )
-yeas	10	'jeɪz	n. 肯定, 赞成( yea的复数形式 )
+yearnings	5	ˈjɜ:nɪŋz	n. 思念, 渴望( yearning的名词复数 )
+yearns	5	jə:nz	v. 渴望, 切盼, 向往( yearn的第三人称单数 )
+yeas	7	'jeɪz	n. 肯定, 赞成( yea的复数形式 )	n. 肯定, 赞成, 赞成票	[法] 赞成票, 投赞成票者, 赞成者
 yeasayer	10	'jeiseiә	(对人生或事物)肯定者
 yeast	5	ji:st	n. 酵母	[化] 酵母
 yeast-bitten	10	'ji:st'bitәn	a. 发酵过度的
@@ -273,7 +273,7 @@ yeastcidin	10	,ji:st'sidin	杀酵母素
 yeastiness	10	'ji:stinis	n. 发酵, 起泡, 不安
 yeastlike	10	'ji:stlaɪk	a. 似酵母的
 yeastone	10	'ji:stәun	炼酵母
-yeasts	10	ji:sts	n. 酵母( yeast的复数形式 ); 酵母菌; 发面饼; 发酵粉	v. 酵母( yeast的第三人称单数 ); 酵母菌; 发面饼; 发酵粉
+yeasts	5	ji:sts	n. 酵母( yeast的复数形式 ); 酵母菌; 发面饼; 发酵粉	v. 酵母( yeast的第三人称单数 ); 酵母菌; 发面饼; 发酵粉
 yeasty	8	'ji:sti	a. 酵母的, 起泡沫的, 浅薄的
 yeatmanite	10	'ji:tmә,nait	锑硅锰锌石
 yeats	7	jeits	n. 叶芝；耶茨（姓氏, 爱尔兰诗人及剧作家）
@@ -295,9 +295,9 @@ yell leader	3		拉拉队队长
 yell out	3		大声叫喊,大声嚷嚷,叫喊着说
 yell together for	3		一起为…高喊加油
 yell up	3		大声叫喊,大声嚷嚷,喊…过来
-yelled	10	jeld	v. 叫喊, 号叫, 叫着说( yell的过去式和过去分词 )
+yelled	3	jeld	v. 叫喊, 号叫, 叫着说( yell的过去式和过去分词 )
 yeller	9		n. yell的变形
-yelling	8	jelɪŋ	v. 叫喊, 号叫, 叫着说( yell的现在分词 )
+yelling	3	jelɪŋ	v. 叫喊, 号叫, 叫着说( yell的现在分词 )
 yellow	2	'jelәu	n. 黄色	a. 黄色的
 yellow alert	4		空袭预备警报
 yellow bass	4	ˈjeləu beɪs	密河石脂
@@ -316,7 +316,7 @@ yellow jacket	3		鲜黄色胡蜂, 黄马褂, 盛麻醉品的黄色胶囊
 yellow journalism	4		黄色新闻编辑作风
 yellow light	2	ˈjeləu lait	黄灯
 yellow line	2	ˈjeləu lain	n. （路边禁止或限制停车的）黄线
-yellow listed	4		未如厕后洗手的人被列入卫生“黑名单”（戏称）
+yellow listed	2		未如厕后洗手的人被列入卫生“黑名单”（戏称）
 yellow metal	2		一种黄铜, 黄金
 yellow oak	3		na. 【植】栎树
 yellow perch	4		黄鲈；金鲈；黄色河鲈（等于Perca flavescens）
@@ -339,12 +339,12 @@ yellowbark	10	'jelәjbɑ:k	n. (=calisaya)[植]金鸡纳(树)皮
 yellowbrush	10	'jelәu,brʌʃ	金黄菊木
 yellowcake	9	'jelәjkeik	n. "黄饼"(核反应燃料重铀酸铵或重铀酸钠的俗称)
 yellowed	7	ˈjeləud	v. （使某物）变黄或发黄( yellow的过去式和过去分词 )
-yellower	10	'jeləʊ	a. 黄(色)的；(因年代久远、旧纸)泛黄的	n. 黄色；黄色原料(或染料)	vt., vi. (使)变黄, (使)发黄：
+yellower	2	'jeləʊ	a. 黄(色)的；(因年代久远、旧纸)泛黄的	n. 黄色；黄色原料(或染料)	vt., vi. (使)变黄, (使)发黄：
 yellowest	10	'jeləʊ	a. 黄(色)的；(因年代久远、旧纸)泛黄的	n. 黄色；黄色原料(或染料)	vt., vi. (使)变黄, (使)发黄：
 yellowfin	7	'jelәjfin	tuna[鱼]黄鳍金枪鱼(亦作yellowfin)
 yellowhammer	9	'jelәjhæmә(r)	n. [鸟]黄鹉,<美>金翼啄木鸟
 yellowhead	10	'jeləʊhed	n. 新西兰金丝雀
-yellowing	7		n. 黄变；黄化, 泛黄
+yellowing	2		n. 黄变；黄化, 泛黄
 yellowish	7	'jelәuiʃ	a. 淡黄的, 微黄的
 yellowish-brown	10	'jeləʊɪʃbr'aʊn	黄棕; 黄棕色; 黄褐色
 yellowish-orange	10	'jeləʊɪʃ'ɒrɪndʒ	黄橙色
@@ -359,13 +359,13 @@ yellowtail	8	jeləʊ'teɪl	n. 黄鳍短须石首鱼
 yellowware	10	'jelәu,weә	由粘土烧成的亮黄色陶瓷器皿
 yellowwort	10	'jelәu,wә:t	贯叶克劳拉草
 yellowy	9	'jelәji	a. 淡黄色的, 带黄色的
-yells	10	jelz	v. 叫喊, 号叫, 叫着说( yell的第三人称单数 )
+yells	3	jelz	v. 叫喊, 号叫, 叫着说( yell的第三人称单数 )
 yelm	10	jelm	茅草捆
 yelp	7	jelp	n. 尖声急叫, 狺吠, 叫喊声	vi. 尖声急叫, 叫吠, 叫喊	vt. 叫喊着说
-yelped	10	jelpt	v. 发出短而尖的叫声( yelp的过去式和过去分词 )
+yelped	7	jelpt	v. 发出短而尖的叫声( yelp的过去式和过去分词 )
 yelper	10	'jelpə	n. 狂吠的狗；尖叫着的人；(猎人使用的)口笛
-yelping	9	jelpɪŋ	v. 发出短而尖的叫声( yelp的现在分词 )
-yelps	10	jelps	n. （因痛苦、气愤、兴奋等的）短而尖的叫声( yelp的名词复数 )	v. 发出短而尖的叫声( yelp的第三人称单数 )
+yelping	7	jelpɪŋ	v. 发出短而尖的叫声( yelp的现在分词 )	n. 尖声急叫, 狺吠, 叫喊声	vi. 尖声急叫, 叫吠, 叫喊	vt. 叫喊着说
+yelps	7	jelps	n. （因痛苦、气愤、兴奋等的）短而尖的叫声( yelp的名词复数 )	v. 发出短而尖的叫声( yelp的第三人称单数 )
 yeltsin	4		n. 叶利钦（俄罗斯前总统）
 yemen	6	'jemәn	n. 也门
 yemeni	7	'jemәni	n. 也门人	a. 也门的, 也门人的
@@ -433,7 +433,7 @@ yeuk	10	ju:k	<苏格兰>n.痒
 yew	6	ju:	n. 紫杉
 yewberry	10	'ju:beri	紫杉的果实
 yewen	10	'ju:әn	a. 用紫杉木做的
-yews	10	joəʊz	n. 紫杉( yew的复数形式 )
+yews	6	joəʊz	n. 紫杉( yew的复数形式 )	n. 紫杉
 yezidi	10	'jezədi:	n. 耶西迪人(阿尔美尼西的库尔德斯坦和高加索的一个宗教派别的人, 既信奉天主, 又崇敬魔鬼)
 ]=])
 B("yi", [=[
@@ -454,7 +454,7 @@ yield up	3		放纵, 被迫放弃
 yieldable	10	'ji:ldeɪbl	可缩性的
 yieldance	10	'ji:ldәns	n. <古>屈服, 让步
 yielder	9	'ji:ldә(r)	n. 让步者, 屈服者,提供产品的人
-yielding	7	'ji:ldiŋ	a. 生产的, 屈从的, 柔顺的, 易弯曲的	[化] 屈服
+yielding	3	'ji:ldiŋ	a. 生产的, 屈从的, 柔顺的, 易弯曲的	[化] 屈服
 yieldingly	10	'jɪəldɪŋlɪ	adv. 易弯曲地, 柔顺地
 yieldly	10	ˊjiːldli	adv. 屈服地;生产地;支付地
 yiff	10	jif	n. 逸夫(指当代美国二三十岁的一些年轻人,轻视名利和业绩
@@ -466,10 +466,10 @@ yin	7	jin	n. 中国思想里的“阴”（与“阳”相对）；中国的殷�
 yin-yang	10	'jɪnj'æŋ	阴阳
 yip	8	jip	n. 犬吠声, 叫喊声	vi. 尖声狂吠, 尖声叫喊
 yipe	10	jaip	int. 表示恐惧,惊讶,沮丧的声音
-yipped	10	jipt	v. 犬吠, 叫喊( yip的过去式和过去分词 )
+yipped	8	jipt	v. 犬吠, 叫喊( yip的过去式和过去分词 )
 yippee	9	'jipi	interj. (表示开心、快乐)咦吡, 好啊
-yipping	10	jipɪŋ	v. 犬吠, 叫喊( yip的现在分词 )
-yips	10	jips	n. 犬吠, 叫喊声( yip的名词复数 )	v. 犬吠, 叫喊( yip的第三人称单数 )
+yipping	8	jipɪŋ	v. 犬吠, 叫喊( yip的现在分词 )	n. 犬吠声, 叫喊声	vi. 尖声狂吠, 尖声叫喊
+yips	8	jips	n. 犬吠, 叫喊声( yip的名词复数 )	v. 犬吠, 叫喊( yip的第三人称单数 )
 yird	10	jә:d	n. (=earth)陆地, 人间
 yirr	10	j\\\\:(r)	vi.<英方><苏格兰>狂吠,咆哮,怒吼
 yit	10	'jɪt	adv. <美俚>仍; 至今; 益发; 更	conj. 然而, 但是
@@ -498,9 +498,9 @@ yobi	10	'jɔbi	岳比(妇女美容保健药)
 yock	10	jɒk	n. 大笑
 yod	9	jjd,jɔ:d,jәjd	n. (=yodh)希伯来文第十个字母
 yodel	8	'jәudl	n. 真假嗓音反复变换的唱腔	v. 用真假嗓音反复变换地唱
-yodelled	10	ˈjəudld	v. 用真假嗓音陡然互换地唱( yodel的过去式和过去分词 )
-yodelling	10	ˈjəudlɪŋ	v. 用真假嗓音陡然互换地唱( yodel的现在分词 )
-yodels	10	ˈjəudlz	v. 用真假嗓音陡然互换地唱( yodel的第三人称单数 )
+yodelled	8	ˈjəudld	v. 用真假嗓音陡然互换地唱( yodel的过去式和过去分词 )
+yodelling	8	ˈjəudlɪŋ	v. 用真假嗓音陡然互换地唱( yodel的现在分词 )
+yodels	8	ˈjəudlz	v. 用真假嗓音陡然互换地唱( yodel的第三人称单数 )
 yoderite	10	'jәudә,rait	紫硅铝镁石
 yodh	10	'jɒdh	n. 希伯来语的第十个字母
 yodization	10	,jɔdai'zeiʃәn;-di'z-	n. [语](用作半元音的字母y的)[j] 音化
@@ -509,11 +509,11 @@ yoga	5	'jәugә	n. 瑜珈
 yoga pants	5		瑜伽裤（常被戏称能显出臀部曲线）
 yogh	10	jәjk,jәj^,jɔk,jɔ^	n. (中世纪英语中的)V字母(表示软腭音及腭音摩擦音)
 yoghurt	6	'jәugә:t	n. 酸乳, 酸奶
-yoghurts	10	'jɒɡət	n. 酸奶（等于yoghourt）；酸乳酪
+yoghurts	6	'jɒɡət	n. 酸奶（等于yoghourt）；酸乳酪
 yogi	8	'jәu^i	n. 瑜伽派教师, 教瑜伽功者
 yogic	9		a. 瑜伽的
 yogini	10	'jәu^әni	n. 瑜珈女修行者
-yogis	10	'jəʊgɪ	n. 瑜珈修行者；瑜珈信徒；沉思或神秘的人	n. (Yogi)人名；(英、印尼)约吉
+yogis	8	'jəʊgɪ	n. 瑜珈修行者；瑜珈信徒；沉思或神秘的人	n. (Yogi)人名；(英、印尼)约吉
 yogism	10	ˊjougizәm	n. 瑜珈的教义;瑜珈
 yogoite	10	'jәu^ә,ait	等辉正长岩
 yogurt	5	'jɔ^әt	n. 酸乳酪	[医] 酸乳
@@ -526,16 +526,16 @@ yoicks	10	jɔiks	int. 催赶猎犬的声音
 yoiless	10	'jɔilis	蛋氨酸、硝酸硫胺、维生素B2、硅酸铝、肝泰乐、脂肪酶复合制剂
 yok	8	jɔk	n. （美俚）哈哈大笑
 yoke	7	jәuk	n. 轭, 牛轭, 束缚	vt. 给...上轭, 连接, 结合, 使匹配	vi. 结合, 匹配	[计] 磁轭; 磁头组; 偏转线圈
-yoked	10	'jəʊkt	vt. 结合（yoke的过去式形式）
+yoked	7	'jəʊkt	vt. 结合（yoke的过去式形式）	n. 轭, 牛轭, 束缚	vt. 给...上轭, 连接, 结合, 使匹配	vi. 结合, 匹配
 yokefellow	10	'jәukfelәu	n. 同事, 配偶, 伙伴
 yokel	8	'jәukәl	n. (贬)乡巴佬, 土包子, 乡下佬
 yokelines	10	'jәjklainz	横舵柄索
 yokelish	10	jəʊ'kelɪʃ	a. 乡下人的, 乡土的
-yokels	10	ˈjəʊkəlz	n. 乡下佬, 土包子( yokel的复数形式 )
+yokels	8	ˈjəʊkəlz	n. 乡下佬, 土包子( yokel的复数形式 )
 yokemate	10	'jәukmeit	n. 同事, 伙伴, 配偶
 yokeropes	10	'jәjkrәjps	横舵柄索
-yokes	10	'jəʊks	n. 轭( yoke的名词复数 ); 奴役; 轭形扁担; 上衣抵肩
-yoking	10	'jәukiŋ	n. 配轭, 矿区的分界
+yokes	7	'jəʊks	n. 轭( yoke的名词复数 ); 奴役; 轭形扁担; 上衣抵肩
+yoking	7	'jәukiŋ	n. 配轭, 矿区的分界
 yoko	9		n. 韩国伊可服饰
 yokohama	9	'jәukә'hɑ:mә	n. 横滨（日本一城市名）
 yokozuna	10	,jәukә'zu:nә	(Jap) 横纲（相扑的三名最高级别之一）
@@ -573,7 +573,7 @@ yore	7	jɔ:, jɔә	n. 从前, 往昔
 york	2	jɔ:k	n. 约克郡；约克王朝
 yorke	8		n. (Yorke)人名；(英、西、葡)约克	约克
 yorker	7	'jɒ:kә	n. 贴板球
-yorkers	8	'jɔːkə	n. (板球中投手投出的球恰好落在击球员前面的)脚前球, 球板前球
+yorkers	7	'jɔːkə	n. (板球中投手投出的球恰好落在击球员前面的)脚前球, 球板前球
 yorkie	9	'jɔ:ki:	abbr. Yorkshire terrier 约克夏犬
 yorkist	8	'jɔ:kist	n. 约克党, 约克派
 yorks	6		n. 约克斯集团
@@ -595,7 +595,7 @@ you bet	3		你可确信, 的确, 当然
 you know what	1		你知道吗
 you look tired	2		你看起来很累（委婉地说对方气色不好）
 you name it	1		不论什么,凡是你能想到的一切
-you said it	5		你算说对了；你说的对
+you said it	1		你算说对了；你说的对
 you see	1		你瞧, 要知道, 你是知道的
 you'd	10	juːd	abbr. (=you had)(=you would)	[网络] 你已经
 you'll	10	juːl	abbr. (=you will； you shall)	[网络] 你将；你应该；你们将
@@ -623,8 +623,8 @@ young woman	1	jʌŋ ˈwumən	女郎；太平年月；年轻妇女；红装
 young-eyed	10	'jʌŋ'aid	a. 眼神明亮的, 热情洋溢的
 young-old	10	'jʌŋ'әjld	a. 年老心不老的, 老当益壮的
 youngblood	10	'jʌŋ,blʌd	n. 血性小子（电影名, 等于铁血男儿）
-younger	7	'jʌŋgә	n. 年纪较小者	a. 较年轻的
-youngest	10	'jʌŋ^ist	n. 年纪最小的人, 最小的儿子/女儿	[计] 最近期的
+younger	1	'jʌŋgә	n. 年纪较小者	a. 较年轻的
+youngest	1	'jʌŋ^ist	n. 年纪最小的人, 最小的儿子/女儿	[计] 最近期的
 youngger	10	jʌŋ	a. 年轻的, 年幼的, 幼小的, 不老的；青春期的；代表(或象征)新趋势(或社会活动、进步党主义等)的	n. 年轻人, 青年们；[总称]仔, 崽, 雏
 youngish	7	'jʌŋiʃ	a. 还年轻的, 还幼小的
 youngite	10	'jʌŋait	硫锰锌铁矿
@@ -632,7 +632,7 @@ youngling	10	'jʌŋliŋ	n. 年轻人, 幼小动物, 新手	a. 年轻的, 经验�
 youngly	10	'jʌŋli	adv. 年纪尚轻时；以适合年轻人的方式
 youngs	8		n. 扬斯（姓氏）
 youngster	3	'jʌŋstә	n. 小孩, 年轻人, 少年	[法] 儿童, 少年, 青年
-youngsters	10	'jʌŋstəz	n. 孩子( youngster的复数形式 ); 少年; 青年; 年轻人
+youngsters	3	'jʌŋstəz	n. 孩子( youngster的复数形式 ); 少年; 青年; 年轻人
 youngstown	10	'jʌŋztajn	n. 扬斯敦（美国俄亥俄州东北部城市）
 younis	8		n. (Younis)人名；(阿拉伯)尤尼斯
 younker	10	'jʌŋkә	n. 青年贵族, 青年绅士, (非正式)年轻人, 小孩, 小伙子
@@ -673,9 +673,9 @@ youthy	10	-θi	a. 年轻的, 少壮的
 yow	10	jau	interj. (痛苦、惊愕时)哟
 yowie	10	'jaji	n. <澳>野人(指据信生活在澳大利亚东南部的一种多毛人形动物)
 yowl	8	jaul	n. 惨叫, 号叫, 吼声	vi. 惨叫, 号叫, 怒斥
-yowled	10	jauld	v. 号叫, 吼, 恸哭( yowl的过去式和过去分词 )
-yowling	10	'jauliŋ	冰啸声(冰裂时发出的声音)
-yowls	10	jaulz	n. 号叫, 吼声( yowl的名词复数 )	v. 号叫, 吼, 恸哭( yowl的第三人称单数 )
+yowled	8	jauld	v. 号叫, 吼, 恸哭( yowl的过去式和过去分词 )
+yowling	8	'jauliŋ	冰啸声(冰裂时发出的声音)
+yowls	8	jaulz	n. 号叫, 吼声( yowl的名词复数 )	v. 号叫, 吼, 恸哭( yowl的第三人称单数 )
 yowman	10	'jәumәn	[美俚]=yes, yes, ma'am
 yowsah	10	'jәuzɑ:	[美俚]=yes, yes, sir
 ]=])
@@ -727,7 +727,7 @@ yuglon	10	'ju:^lәn	5-羟基-1, 4-萘二酮
 yugoslav	5	'ju:ɡәuslɑ:v	a. 南斯拉夫的；南斯拉夫人的
 yugoslavia	4	'ju:^әu'slɑ:vjә	n. 南斯拉夫	[经] 南斯拉夫
 yugoslavian	8	,ju:^ә'slɑ:viәn	n. 南斯拉夫人	a. 南斯拉夫的, 南斯拉夫人的
-yugoslavs	10	ˈju:ɡəuˌslɑ:vz	n. 南斯拉夫人( Yugoslav的复数形式 )
+yugoslavs	5	ˈju:ɡəuˌslɑ:vz	n. 南斯拉夫人( Yugoslav的复数形式 )
 yuk	8	jʌk	n. 引起大笑的趣事；[俚]（因有趣而发出的）咯咯大笑
 yukata	10	ju:'kɑ:tɑ:	[单复同]<日>n.浴衣(一种和服式的轻便衣)
 yukin	10	ju:'kin	<汉>n.月琴(一种中国四弦乐器)
@@ -755,7 +755,7 @@ yunnan	10	'ju:n'næn	n. 云南（中国西南部一省）
 yup	6	jʌp	int. [俚]是的（等于yes）
 yuppie	7	'jʌpi	n. （美）雅皮士（属于中上阶层的年轻专业人士）
 yuppiedom	10	'jʌpaɪdəm	n. 雅皮士特性, 雅皮士的身分； 雅皮士族, 雅皮士集团
-yuppies	9		n. 雅皮士（yuppy的复数）
+yuppies	7		n. 雅皮士（yuppy的复数）	n. 雅皮士（特指肆意挥霍, 追赶时髦的年轻人）
 yuppy	7	'jʌpi	n. 雅皮士（特指肆意挥霍, 追赶时髦的年轻人）
 yuquilla	10	,ju'kwilә	[委内瑞拉]尤奎拉(韧皮纤维)
 yuri	7		n. 尤里（男子名）；坂崎由莉（游戏拳皇中的女性角色）

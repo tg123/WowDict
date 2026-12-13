@@ -11,21 +11,21 @@ B("ja", [=[
 ja	8	jɑ:	数人共有的银行存款帐户, 联合代理人, 军法官, 军法检查官
 jaap	10	jɑ:p	n. <南非>傻瓜,乡巴佬
 jab	6	dʒæb	v. 刺, 戳, 猛击	n. 刺, 戳, 猛击
-jabbed	10	dʒæbd	v. （用尖物）戳( jab的过去式和过去分词 ); 猛击; （用尖物）捅
+jabbed	6	dʒæbd	v. （用尖物）戳( jab的过去式和过去分词 ); 猛击; （用尖物）捅
 jabber	8	'dʒæbә	v. 快而含糊地说, 吱吱喳喳地叫	n. 快而含糊不清的话
-jabbered	10	ˈdʒæbəd	v. 急切而含混不清地说( jabber的过去式和过去分词 ); 急促兴奋地说话
+jabbered	8	ˈdʒæbəd	v. 急切而含混不清地说( jabber的过去式和过去分词 ); 急促兴奋地说话
 jabberer	10	d'ʒæbərər	说话莫名其妙的人, 说话荒唐的人
-jabbering	10	ˈdʒæbərɪŋ	v. 急切而含混不清地说( jabber的现在分词 ); 急促兴奋地说话; 结结巴巴
-jabbers	10	ˈdʒæbəz	v. 急切而含混不清地说( jabber的第三人称单数 ); 急促兴奋地说话
+jabbering	8	ˈdʒæbərɪŋ	v. 急切而含混不清地说( jabber的现在分词 ); 急促兴奋地说话; 结结巴巴
+jabbers	8	ˈdʒæbəz	v. 急切而含混不清地说( jabber的第三人称单数 ); 急促兴奋地说话
 jabberwocky	10	'dʒæbә.wɒki	n. 无意义的话, 无聊
-jabbing	10	dʒæbɪŋ	v. （用尖物）戳( jab的现在分词 ); 猛击; （用尖物）捅
+jabbing	6	dʒæbɪŋ	v. （用尖物）戳( jab的现在分词 ); 猛击; （用尖物）捅
 jabez	10	'dʒeibez	n. 杰贝兹（男名）
 jabir	8		n. (Jabir)人名；(阿拉伯)贾比尔
 jabiru	10	'dʒæbiru:	n. [动物] 鹳（热带美洲产）
 jaborandi	10	,dʒæbә'rændi	毛果芸香(产于南美, 是芸香科植物的叶干, 内含生物碱)
 jaboridine	10	,dʒæbә'ridi:n	美洲毛果芸香碱
 jabot	10	'ʒæbәu	n. 胸部装饰
-jabs	10	dʒæbz	n. 猛击, 戳( jab的名词复数 )	v. （用尖物）戳( jab的第三人称单数 ); 猛击; （用尖物）捅
+jabs	6	dʒæbz	n. 猛击, 戳( jab的名词复数 )	v. （用尖物）戳( jab的第三人称单数 ); 猛击; （用尖物）捅
 jac	9		abbr. 飞机制造联合委员会（oint Aircraft Committee）
 jacal	10	hә'kɑ:l	n. 小茅屋
 jacaranda	8	.dʒækә'rændә	n. 蓝花楹, 黄檀
@@ -52,7 +52,7 @@ jack-knifing	@jackknife
 jack-pudding	10	,dʒæk'pjdiŋ	n. 丑角
 jack-the-rags	10	'dʒækðә'ræ^z	n. 旧货商
 jackal	7	'dʒækɒ:l	n. 豺, 帮凶, 走狗	vi. 当走狗
-jackals	10	ˈdʒækəlz	n. 豺( jackal的复数形式 )
+jackals	7	ˈdʒækəlz	n. 豺( jackal的复数形式 )	n. 豺, 帮凶, 走狗	vi. 当走狗
 jackanapes	10	'dʒækәneips	n. 自大而鲁莽的人, 顽童, 猿
 jackaroo	10	.dʒækә'ru:	n. 实习, 无经验者, 新手	vi. 实习, 当新手
 jackass	7	'dʒækæs	n. 公驴, 愚蠢的人, 傻瓜
@@ -63,7 +63,7 @@ jackbit	10	'dʒækbit	可拆式钻头, 活钻头, 岩心钻头, 凿岩机钎子,
 jackboot	9	'dʒækbu:t	n. 长统靴
 jackbooted	9	'dʒæk,bu:tid	a. 穿长统靴(半统军靴)的；与长统靴相搭配的; 好斗的；侵略的；粗暴的, 残暴的
 jackdaw	8	'dʒækdɒ:	n. 寒鸦
-jackdaws	10	ˈdʒækdɔ:z	n. 寒鸦( jackdaw的复数形式 )
+jackdaws	8	ˈdʒækdɔ:z	n. 寒鸦( jackdaw的复数形式 )	n. 寒鸦
 jackeroo	10	,dʒækә'ru:	n. 新手, 无经验者	v. 当新手
 jacket	3	'dʒækit	n. 夹克, 外套, 护套	vt. 给...穿夹克, 给...装护套
 jacket potato	3	ˈdʒækit pəˈteitəu	n. 带皮烤的马铃薯
@@ -76,9 +76,9 @@ jackfurnance	10	'dʒæk,fә:nәns	修钎炉
 jackhammer	8	'dʒækhæmә	n. 手提钻
 jackie	4	'dʒæki	n. 杰基（人名）
 jackie robinson	4		杰基·罗宾森（球星）
-jacking	10	'dʒækiŋ	v. 顶托；提高；用篝灯猎捕；训斥（jack的现在分词）
+jacking	2	'dʒækiŋ	v. 顶托；提高；用篝灯猎捕；训斥（jack的现在分词）
 jackknife	8	'dʒæknaif	n. 大折合式刀, 屈体跳水	vi. 弯身	vt. 用大折刀切
-jackknifed	10	ˈdʒæknaift	v. 对折, 用折叠刀切( jackknife的过去式和过去分词 )
+jackknifed	8	ˈdʒæknaift	v. 对折, 用折叠刀切( jackknife的过去式和过去分词 )
 jackknifing	10	'dʒæknaifiŋ	摺刀切割, 折裂
 jackladder	10	'dʒæk,lædә(r)	n. 木踏板绳梯, 跳板
 jackleg	10	'dʒækleg	a. 未成熟的, 不正直的, 权宜之计的
@@ -91,11 +91,11 @@ jacknut	10	'dʒæknʌt	起重螺帽(装在气缸体上, 拆卸时用)
 jacko	8		n. (Jacko)人名；(塞、捷)亚茨科
 jackplug	10	'dæk,plʌ^	有插销的接线板
 jackpot	7	'dʒækpɔt	n. 最大赌注, (彩票的)头奖, 最大成功, 意外的成功/奖赏, 困境
-jackpots	10	ˈdʒækpɔts	n. 累积赌注, 累积奖金( jackpot的复数形式 )
+jackpots	7	ˈdʒækpɔts	n. 累积赌注, 累积奖金( jackpot的复数形式 )
 jackpudding	10	dʒæk'pʌdɪŋ	n. 丑角, 滑稽的人
 jackrabbit	8	ˈdʒækræbɪt	n. 长耳大野兔
 jackrod	10	'dʒækrɔd	钻杆(手持式风钻)
-jacks	10	dʒæks	n. 抓子游戏；家伙；小伙子（jack的复数）
+jacks	2	dʒæks	n. 抓子游戏；家伙；小伙子（jack的复数）	n. 插座, 千斤顶, 男人	vt. 抬起, 提醒, 扛举, 增加, 提高, 放弃	a. 雄的
 jackscrew	9	'dʒækskru:	n. 螺旋起重机	[医] 螺旋正牙器
 jackshaft	10	'dʒæk,ʃɑ:ft	n. [汽] 中间动轴
 jacksie	10	'dʒæksi	n. <俚>屁股
@@ -156,7 +156,7 @@ jad	10	dʒɑ:d	联合应用开发（Joint Application Development）
 jadder	10	'dʒædә	n. 石匠
 jade	5	dʒeid	n. 玉, 翡翠, 老马	a. 绿色的, 玉制的	v. (使)疲倦
 jade-green	10	'dʒeɪdgri:n	a. 浅绿色的, 绿玉色的
-jaded	7	'dʒeidid	a. 疲倦不堪的, 厌倦的
+jaded	5	'dʒeidid	a. 疲倦不堪的, 厌倦的
 jadedness	10	dʒeɪ'dɪdnəs	n. 精疲力尽
 jadeite	9	'dʒeidait	n. 硬玉	[化] 硬玉; 翡翠
 jadeitite	10	'dʒeidi:,tait	硬玉岩
@@ -179,43 +179,43 @@ jaggedness	10	dʒæɡd'nes	粗糙度
 jagger	7	'jɑ:^ә	[机] L形吊骨
 jaggery	10	'dʒægәri	n. 粗糖
 jagghery	10	d'ʒæɡhərɪ	粗黄糖
-jagging	10	d'ʒæɡɪŋ	v. 难以控制的一阵( jag的现在分词 )
+jagging	7	d'ʒæɡɪŋ	v. 难以控制的一阵( jag的现在分词 )	n. 缺口, 突出端, 小伙子	vt. 使成缺口, 使成锯齿状	vi. 刺, 戳
 jaggy	10	'dʒæ^i	a. 锯齿状的, 有缺口的, 参差不齐的, (边缘)粗糙的, 凹凸不平的
 jago	10	'dʒɑ:^әu	家用亚麻平布
 jagt	10	jɑ:kt	n. (斯堪的纳维亚的)单桅小帆船
 jaguar	5	'dʒægjuә	n. 美洲虎
 jaguarondi	10	d'ʒæɡjʊərɒndɪ	n. 美洲山猫（豹猫的一种, 产于热带美洲）
-jaguars	10	ˈdʒægˌwɑ:z	n. <动>（中、南美洲的）美洲虎( jaguar的复数形式 )
+jaguars	5	ˈdʒægˌwɑ:z	n. <动>（中、南美洲的）美洲虎( jaguar的复数形式 )
 jah	10	dʒɑ:	n. 耶和华；上帝
 jahangir	9	dʒə'hɑ:ŋɡiə	n. 贾汗季（印度莫卧儿帝国的第四代皇帝）
 jai	10	dʒæ	n. （印英）胜利
 jail	3	dʒeil	n. 监牢, 监狱, 拘留所	vt. 监禁, 下狱
 jail bird	3	dʒeil bə:d	囚犯，惯犯
 jailbird	9	'dʒeilbә:d	n. 囚犯, 惯犯, 恶痞
-jailbirds	10	ˈdʒeɪlˌbɜ:dz	n. <非正>长期坐牢的囚犯( jailbird的复数形式 )
+jailbirds	9	ˈdʒeɪlˌbɜ:dz	n. <非正>长期坐牢的囚犯( jailbird的复数形式 )
 jailbreak	9	'dʒeilbreik	n. 越狱
 jailbreaks	10	ˈdʒeilbreiks	n. 越狱, 逃狱( jailbreak的复数形式 )
-jailed	7		a. 监禁的
+jailed	3		a. 监禁的
 jailer	7	'dʒeilә	n. 看守监狱的人, 狱卒	[法] 看守, 狱卒, 监狱管理员
 jaileress	10	'dʒelәris	n. 女狱卒, 女监狱看守
-jailers	10	ˈdʒeɪləz	n. <过时>监狱看守, 狱卒( jailer的复数形式 )
+jailers	7	ˈdʒeɪləz	n. <过时>监狱看守, 狱卒( jailer的复数形式 )
 jailhouse	7	'dʒeilhajs	n. 监狱
-jailing	8	dʒeilɪŋ	v. 监禁, 拘留( jail的现在分词 )
+jailing	3	dʒeilɪŋ	v. 监禁, 拘留( jail的现在分词 )	n. 监牢, 监狱, 拘留所	vt. 监禁, 下狱
 jailor	10	'dʒeilә	n. 看守监狱的人, 狱卒
-jails	10	dʒeilz	n. 监狱( jail的名词复数 )	v. 监禁, 拘留( jail的第三人称单数 )
+jails	3	dʒeilz	n. 监狱( jail的名词复数 )	v. 监禁, 拘留( jail的第三人称单数 )
 jaime	8		n. 杰米（人名）
 jain	9	dʒain	n. 耆那教徒	a. 耆那教的, 耆那教徒的
 jaipur	9	,dʒai'puə	n. 斋蒲尔
 jaipurite	10	'dʒaipu,rait	块硫钴矿
 jakarta	8	dʒә'kɑ:tә	n. 雅加达（印尼首都, 等于Djakarta）
 jake	5	dʒeik	a. 满意的, 上等的	n. 乡下佬, 家伙
-jakes	9	dʒeiks	n. 厕所
+jakes	5	dʒeiks	n. 厕所
 jakob	9		雅各布（人名）
 jakobson	8		雅各布森
 jalap	10	'dʒælәp	n. 泻药	[化] 球根牵牛
 jalapeno	6	,hɑ:lә'peijәu	墨西哥胡椒
 jalapoid	10	'dʒælәpɔid	墨西哥旋花素
-jalopies	10	dʒəˈlɔpiz	n. 破旧车, 破旧的飞机( jalopy的复数形式 )
+jalopies	8	dʒəˈlɔpiz	n. 破旧车, 破旧的飞机( jalopy的复数形式 )
 jalopy	8	dʒә'lɔpi	n. 破旧车, 破旧的飞机
 jalousie	10	'ʒælu:zi:	n. 百叶窗
 jam	4	dʒæm	n. 果酱, 拥塞之物, 堵塞, 困境	vt. 挤进, 使塞满, 混杂, 压碎, 使堵塞	vi. 堵塞, 轧住, 拥挤
@@ -231,7 +231,7 @@ jama	10	'dʒɑ:mә	n. [口]睡衣裤
 jamadar	10	'dʒemədɑ:	n. (印度军队中的)尉官；印度警官；长官
 jamaica	5	dʒә'meikә	n. 牙买加
 jamaican	6	dʒә'meikәn	a. 牙买加的；牙买加人的
-jamaicans	10	dʒəˈmeikənz	n. 牙买加人（的）( Jamaican的复数形式 )
+jamaicans	6	dʒəˈmeikənz	n. 牙买加人（的）( Jamaican的复数形式 )
 jamaicin	10	dʒә'meisin	小檗碱
 jamaicine	10	dʒә'meisi:n	牙买加菜树苦素
 jamal	9		n. 贾马尔（男子名）
@@ -242,9 +242,9 @@ jambeau	10	'dʒæmbәu	n. (中世纪的)胫甲, 护胫铠甲
 jamberry	10	'dʒæmbәri	(=gooseberry)刺儿李, 鹅莓, 醋栗
 jambo	10	'dʒæmbәu	凿岩机(手推)车, 钻车
 jamboree	8	'dʒæmbә'ri:	n. 大喝大闹, 大集会, (童子军)欢乐的聚会
-jamborees	10	ˌdʒæmbəˈri:z	n. 狂欢活动( jamboree的复数形式 ); 大型童子军集会
+jamborees	8	ˌdʒæmbəˈri:z	n. 狂欢活动( jamboree的复数形式 ); 大型童子军集会
 jambosine	10	'dʒæmbәusin	蒲桃碱
-jambs	10	dʒæms	侧板
+jambs	7	dʒæms	侧板
 jambstone	10	'dʒæm,stәun	侧壁石, 边框石
 jambul	10	'dʒæmbul	蒲桃
 jambulol	10	'dʒæmbulɔl	蒲桃酸
@@ -267,16 +267,16 @@ jamie	4		n. 杰米（男子名）
 jamieson	7		贾米森（美国地名）
 jamila	8		杰米拉（人名）
 jamin	10	ʒɑ:'mæŋ	n. 雅明（男子名）
-jammed	8		a. 轧住了的；堵塞的；拥挤的
+jammed	4		a. 轧住了的；堵塞的；拥挤的
 jammer	8	'dʒæmә	[计] 电气干扰, 人为干扰台
 jammier	10	ˈdʒæmiə	a. 粘上果酱的( jammy的比较级 )
 jammies	9	'dʒæmɪs	n. <口>睡衣裤
-jamming	8	'dʒæmiŋ	n. 干扰, 人为干扰	[计] 干扰
+jamming	4	'dʒæmiŋ	n. 干扰, 人为干扰	[计] 干扰
 jammu	8	'dʒʌmu:	查谟(城市, 位于亚洲查谟和克什米尔的西南)
 jammy	9	'dʒæmi	a. 粘上果酱的
 jampot	10	d'ʒæmpɒt	果酱瓶[罐]
 jamrosade	10	'dʒæmrә,seid	果酱馅, 蔷薇苹果
-jams	10	dʒæmz	n. 宽短裤；短裤睡衣
+jams	4	dʒæmz	n. 宽短裤；短裤睡衣
 jan	3	dʒæn	n. 一月
 jana	9		abbr. 利比亚民众国通讯社
 janata	7	'dʒʌnətɑ:	n. （印度）人民团体；人民党（印度联合政党）
@@ -289,10 +289,10 @@ janey	9		n. 简妮（人名）
 janfu	10	dʒæn'fu:	n. <美军俚>(陆海联合作战行动的)大失调,一团糟
 jangar	10	'dʒæŋ^ә	联舟筏
 jangle	7	'dʒæŋgl	v. 吵架, (使)发出刺耳声	n. 吵嚷, 刺耳声, 空谈
-jangled	9	ˈdʒæŋgəld	a. 受刺激的	v. 铁器相碰发出刺耳的声音( jangle的过去式和过去分词 ); 烦扰, 刺激神经
+jangled	7	ˈdʒæŋgəld	a. 受刺激的	v. 铁器相碰发出刺耳的声音( jangle的过去式和过去分词 ); 烦扰, 刺激神经
 jangler	10	d'ʒæŋɡlə	n. 争吵者, 吵闹者
-jangles	10	ˈdʒæŋgəlz	n. 丁零当啷声( jangle的名词复数 )	v. 铁器相碰发出刺耳的声音( jangle的第三人称单数 ); 烦扰, 刺激神经
-jangling	9	'dʒæŋglɪŋ	v. 铁器相碰发出刺耳的声音( jangle的现在分词 ); 烦扰, 刺激神经
+jangles	7	ˈdʒæŋgəlz	n. 丁零当啷声( jangle的名词复数 )	v. 铁器相碰发出刺耳的声音( jangle的第三人称单数 ); 烦扰, 刺激神经
+jangling	7	'dʒæŋglɪŋ	v. 铁器相碰发出刺耳的声音( jangle的现在分词 ); 烦扰, 刺激神经
 jangly	9	d'ʒæŋɡlɪ	a. 丁当作响的
 janice	5		n. 贾尼斯（女子名, 等于Janis）
 janie	9		詹妮（女子名）
@@ -302,7 +302,7 @@ janis	8		n. 口器颚颌	n. (Janis)人名；(英)贾妮斯；(俄、拉脱)亚�
 janissary	10	dʒæ'nɪsərɪ	n. 古时土耳其苏丹的禁卫军; 土耳其兵; 亲信; 爪牙
 janitor	6	'dʒænitә	n. 守卫, 门警, 管理人	[医] 幽门
 janitorial	8	,dʒæni'tɔ:riəl	a. 管理的(janitor的变形)
-janitors	10	ˈdʒænɪtəz	n. 看门人( janitor的复数形式 ); 看管房屋的人; 锅炉工
+janitors	6	ˈdʒænɪtəz	n. 看门人( janitor的复数形式 ); 看管房屋的人; 锅炉工
 janitress	10	'dʒænitris	n. 女门房, 女门警
 janitrix	10	'dʒænitriks	门静脉
 janizaries	10	'dʒænizəri	n. 土耳其近卫士兵
@@ -324,7 +324,7 @@ janus-faced	10	'dʒeinәsfeist	a. 有两副面孔的, 怀二心的, 口是心非
 jap	8	dʒæp	abbr. 日本, 日本人（Japan, Japanese）
 japan	2	dʒә'pæn	n. 日本	[化] 天然漆; 大漆; 漆器
 japan black	2	dʒəˈpæn blæk	黑沥青（清）漆
-japan broadcasting corporation	4		日本广播协会
+japan broadcasting corporation	3		日本广播协会
 japan-china	10	dʒəˈpæn ˈtʃainə	日中
 japanese	2	.dʒæpә'ni:z	n. 日本人, 日语	a. 日本的, 日语的
 japanese iris	5		【植物】花菖蒲,玉蝉花(Iris kaempferi)
@@ -333,9 +333,9 @@ japanese oyster	4		na. 【动】日本长蛎 (Ostrea gigas)
 japanese plum	5		李子树；李子
 japanite	10	'dʒæpә,nait	叶绿泥石
 japanization	10	,dʒæpәnai'zeiʃәn	n. 日本化
-japanned	10	dʒə'pænd	a. 漆过的	v. 在（尤指木制品或金属制品）上涂黑色亮漆( japan的过去式和过去分词 )
+japanned	2	dʒə'pænd	a. 漆过的	v. 在（尤指木制品或金属制品）上涂黑色亮漆( japan的过去式和过去分词 )
 japanner	10	dʒә'pænә	n. 漆工, 油漆工
-japans	10	dʒə'pæn	n. 漆器；日本亮漆	vt. 在…上涂漆
+japans	2	dʒə'pæn	n. 漆器；日本亮漆	vt. 在…上涂漆
 jape	9	dʒeip	n. 戏言, 笑料, 嘲弄	vi. 开玩笑	vt. 嘲弄
 japee	10	dʒei'pi:	(=jaype)喷气发动机, 喷气式飞机
 japer	10	d'ʒeɪpər	n. 开玩笑的人
@@ -362,7 +362,7 @@ jargonaut	10	'dʒɑ:^әnɔ:t	n. <谑>满口行话的人
 jargoned	10	'dʒɑːg(ə)n	n. 行话, 术语；黄锆石
 jargonelle	10	dʒɑ:gә'nel	n. 早熟梨
 jargonic	10	dʒɑ:'ɡɔnik	a. jargon的变形
-jargoning	10	'dʒɑːg(ə)n	n. 行话, 术语；黄锆石
+jargoning	5	'dʒɑːg(ə)n	n. 行话, 术语；黄锆石
 jargonistic	10	,dʒɑ:ɡə'nistik	a. jargon的变形
 jargonize	10	'dʒɑ:^әnaiz	vi.vt. 讲难懂的话, 写难懂的文章
 jargoon	10	dʒɑ:'^u:n	n. 特殊用语,行话,使用专门术语的话,[矿]烟色红锆石,黄锆石
@@ -372,9 +372,9 @@ jarman	7		n. (Jarman)人名；(英)贾曼
 jarovization	10	,jɑ:rәvai'zeiʃən; -vi'z-	n. 春化作用, 春化处理
 jarovize	10	'jɑ:rәvaiz	vt. 使植物早熟
 jarp	10	dʒɑ:p	vt.<英方>打,敲, 敲碎(复活节彩蛋等)
-jarred	8		[人名] [英格兰人姓氏] 贾里德 Garrett的变体
+jarred	4		[人名] [英格兰人姓氏] 贾里德 Garrett的变体
 jarrett	8		贾勒特（人名）
-jarring	7	'dʒɑ:riŋ	a. 辗轧的, 刺耳的, 不和谐的	n. 辗轧声, 震动, 冲突
+jarring	4	'dʒɑ:riŋ	a. 辗轧的, 刺耳的, 不和谐的	n. 辗轧声, 震动, 冲突
 jarringly	9	'dʒɑ:riŋli	adv. jar（刺耳的）的变形
 jarrow	8		n. 贾罗 (英国国会选区)
 jaruzelski	8		n. (Jaruzelski)人名；(波)雅鲁泽尔斯基
@@ -414,13 +414,13 @@ jaulingite	10	jau'liŋ,ait	贾乌林琥珀
 jaunce	10	dʒɔ:ns	vi.<古>策马腾跃,跃马前进
 jaundice	8	'dʒɒ:ndis	n. 黄疸, 偏见, 乖僻	vt. 使患黄疸, 使怀偏见
 jaundiced	7	'dʒɒ:ndist	a. 患黄疸病的, 有偏见的, 嫉妒的
-jaundicing	10	ˈdʒɔ:ndɪsɪŋ	v. 黄疸病( jaundice的现在分词 ); 偏见
+jaundicing	8	ˈdʒɔ:ndɪsɪŋ	v. 黄疸病( jaundice的现在分词 ); 偏见
 jaunt	7	dʒɒ:nt	n. 远足, 徒步旅游	vi. 远足, 徒步旅游
-jaunted	10	dʒɔːnt	n. 远足；短途旅游	vi. 远足；作短途旅游
+jaunted	7	dʒɔːnt	n. 远足；短途旅游	vi. 远足；作短途旅游
 jauntily	8	'dʒɒ:ntili	adv. 快活地, 活泼地, 洋洋得意地
 jauntiness	10	'dʒɒ:ntinis	n. 快活, 活泼, 得意洋洋
-jaunting	10	dʒɒːntiŋ	n. 一种二轮马车
-jaunts	10	dʒɔ:nts	n. 游览( jaunt的名词复数 )
+jaunting	7	dʒɒːntiŋ	n. 一种二轮马车
+jaunts	7	dʒɔ:nts	n. 游览( jaunt的名词复数 )
 jaunty	7	'dʒɒ:nti	a. 快活的, 活泼的, 轻快的
 jaup	10	dʒɔ:p	n. 被溅上之水或泥, 污点
 java	7	'dʒɑ:vә	n. 爪哇, 爪哇咖啡
@@ -429,7 +429,7 @@ javanese	8	.dʒævә'ni:z	a. 爪哇的, 爪哇人的, 爪哇语的	n. 爪哇人,
 javed	8		n. (Javed)人名；(印、巴基、阿富)贾韦德
 javelin	7	'dʒævlin	n. 标枪
 javelina	8	,hɑ:vi'li:nә	n. [动] (=peccary)一种野猪
-javelins	10	ˈdʒævəlinz	n. 标枪( javelin的复数形式 )
+javelins	7	ˈdʒævəlinz	n. 标枪( javelin的复数形式 )	n. 标枪
 javelle	10	ʒæ'vel	漂白水
 javellization	10	ʒә,veli'zeiʃәn	次氯酸钠消毒净水法, 漂白粉消毒法
 javenine	10	'dʒævinin	贾维宁(一种金鸡纳生物碱)
@@ -440,14 +440,14 @@ jaw-jaw	10	'dʒɔ:'dʒɔ:	v. 喋喋不休, 进行冗长而乏味的讨论
 jaw-line	10	'dʒɔːlaɪn	n. 下巴的外形；下颌的轮廓
 jawan	10	dʒә'wɑ:n	n. 印度士兵[步兵]
 jawbone	8	'dʒɒ:bәun	n. 颚骨, 下颚骨, 信用	v. 赊买
-jawbones	10	ˈdʒɔ:ˌbəʊnz	n. 下颌骨( jawbone的复数形式 )
+jawbones	8	ˈdʒɔ:ˌbəʊnz	n. 下颌骨( jawbone的复数形式 )	n. 颚骨, 下颚骨, 信用	v. 赊买
 jawboning	10	'dʒɒ:bәuniŋ	n. 强烈呼吁
 jawbreaker	9	'dʒɒ:breikә	n. 难发音的字, 大块硬糖
-jawed	10	dʒɔ:d	a. 有颌的, 有颚的
+jawed	3	dʒɔ:d	a. 有颌的, 有颚的
 jawfish	10	'dʒɔ:fiʃ	大颚鱼
-jawing	10	'dʒɔ:iŋ	用水灌注
+jawing	3	'dʒɔ:iŋ	用水灌注
 jawline	8	'dʒɔ:,lain	n. 下颌的轮廓,下巴的外形
-jaws	10	jɒ:z	n. 口, 狭口, 咽喉, 险地
+jaws	3	jɒ:z	n. 口, 狭口, 咽喉, 险地
 jaxartinine	10	'dʒæksɑ:,tinin	夹洒替宁(生物碱)
 jay	4	dʒei	n. 鸟, 喋喋不休的人, 傻瓜
 jaya	9		n. (Jaya)人名；(柬)贾耶；(尼、斯里、毛里求)贾亚
@@ -464,11 +464,11 @@ jayrator	10	dʒei'rætә	移相段
 jayteal	10	dʒei'ti:l	[英方]小水鸭, 小凫
 jayvee	10	'dʒei'vi:	n. 大学运动队第二队(队员)	a. 大学运动队第二队(队员的)
 jaywalk	9	'dʒeiwɒ:k	vi. 乱穿马路
-jaywalked	10	ˈdʒeiwɔ:kt	v. 擅自穿越马路( jaywalk的过去式和过去分词 )
+jaywalked	9	ˈdʒeiwɔ:kt	v. 擅自穿越马路( jaywalk的过去式和过去分词 )
 jaywalker	9	'dʒeɪwɔ:kə(r)	乱穿马路的人
 jaywalkers	10	[ ˈdʒeɪwɔːkə(r) ]	n. 不守交通规则；乱穿马路的人
-jaywalking	10	'dʒeɪwɔ:kɪŋ	n. 走路不遵守交通规则	v. 擅自穿越马路( jaywalk的现在分词 )
-jaywalks	10	ˈdʒeiwɔ:ks	v. 擅自穿越马路( jaywalk的第三人称单数 )
+jaywalking	9	'dʒeɪwɔ:kɪŋ	n. 走路不遵守交通规则	v. 擅自穿越马路( jaywalk的现在分词 )
+jaywalks	9	ˈdʒeiwɔ:ks	v. 擅自穿越马路( jaywalk的第三人称单数 )
 jazz	3	dʒæz	n. 爵士乐, 喧闹	a. 爵士乐的, 喧吵的	vi. 演奏爵士乐, 跳爵士舞, 游荡	vt. 奏爵士乐, 使活泼
 jazz age	3		爵士乐时代
 jazz around	3		游荡
@@ -481,7 +481,7 @@ jazzed-up	10	'dʒæzd'ʌp	adj. 丰富多彩的，品种繁多的，新颖的
 jazzer	10	'dʒæzə	爵士乐爱好者
 jazzercise	10	ˈdʒæzəsaɪz	n. （强节奏）爵士乐健身操
 jazzetry	10	'dʒæzәtri	n. 爵士乐伴奏的诗歌朗诵(或背诵)
-jazzier	10	ˈdʒæzi:ə	a. 活泼的( jazzy的比较级 ); 兴奋的; 鲜艳的; 花哨的
+jazzier	7	ˈdʒæzi:ə	a. 活泼的( jazzy的比较级 ); 兴奋的; 鲜艳的; 花哨的
 jazzily	10	'dʒæzili	adv. 爵士地, 奔放地, 激烈地
 jazzist	10	'dʒæzist	n. 爵士音乐爱好者
 jazzman	9	'dʒæzmæn	n. 爵士音乐家
@@ -504,7 +504,7 @@ jds	10	d'ʒeɪd'i:'es	abbr. job data sheet 作业数据（记录）表
 B("je", [=[
 je	7		abbr. 作业评估；工作估计（job estimate）
 jealous	4	'dʒelәs	a. 嫉妒的, 羡慕的, 留心的, 戒备的
-jealousies	10	ˈdʒeləsi:z	n. 妒忌( jealousy的名词复数 ); 妒羡
+jealousies	4	ˈdʒeləsi:z	n. 妒忌( jealousy的名词复数 ); 妒羡
 jealously	7		adv. 嫉妒, 羡慕, 留心, 戒备
 jealousy	4	'dʒelәsi	n. 妒忌, 猜忌, 羡慕	[法] 妒忌, 嫉妒, 猜忌
 jean	3	dʒi:n	n. 牛仔裤, 牛仔布, 斜纹棉布
@@ -532,9 +532,9 @@ jeepable	10	'dʒi:pәbl	a. (道路)可通行吉普车的
 jeepers	10	'dʒi:pәz	int. 天呀
 jeepney	10	'dʒi:pni	n. 吉普尼车
 jeer	6	dʒiә	n. 嘲笑, 讥讽, 戏弄	v. 嘲弄, 揶揄, 戏弄
-jeered	10	dʒɪəd	v. 嘲笑( jeer的过去式和过去分词 )
+jeered	6	dʒɪəd	v. 嘲笑( jeer的过去式和过去分词 )	n. 嘲笑, 讥讽, 戏弄	v. 嘲弄, 揶揄, 戏弄
 jeerer	10	'dʒiәrә	n. 嘲笑者, 嘲弄者
-jeering	8		a. 嘲弄的
+jeering	6		a. 嘲弄的
 jeeringly	10	'dʒiriŋli	adv. 嘲弄地
 jeeves	9	dʒi:vz	n. 吉夫斯(美国作家P.G.Wodehouse所著小说中人物, 现用来指理想的男仆)
 jeez	7	dʒi:z	int. 呀
@@ -567,21 +567,21 @@ jel	10	dʒel	凝胶(体), (液)冻胶
 jelerang	10	dʒelə'ræŋ	树狗
 jell	8	dʒel	v. (使)成胶状	n. 果子冻
 jellaba	10	'dʒelәbә	n. 带风帽的外衣
-jelled	10	dʒeld	v. （使）成胶状( jell的过去式和过去分词 )
+jelled	8	dʒeld	v. （使）成胶状( jell的过去式和过去分词 )
 jellet	10	ʒe'lei	耶雷(半荫)棱镜
 jelletite	10	'dʒelә,tait	绿铁榴石
 jellicoe	9		n. (Jellicoe)人名；(英)杰利科
-jellied	9	'dʒelid	a. 凝成胶状的, 涂凝胶物的
-jellies	10	'dʒeliz	n. 果胶；凝胶剂（jelly复数）
+jellied	5	'dʒelid	a. 凝成胶状的, 涂凝胶物的
+jellies	5	'dʒeliz	n. 果胶；凝胶剂（jelly复数）
 jellified	10	'dʒelɪfaɪ	vt. 使成凝胶状；使成果子冻	vi. 成凝胶状；成果子冻
 jellifies	10	'dʒelɪfaɪ	vt. 使成凝胶状；使成果子冻	vi. 成凝胶状；成果子冻
 jellify	10	'dʒelifai	v. (使)成凝胶状
 jellifying	10	'dʒelɪfaɪ	vt. 使成凝胶状；使成果子冻	vi. 成凝胶状；成果子冻
-jelling	10	'dʒeliŋ	胶凝, 冻结, 凝结
+jelling	8	'dʒeliŋ	胶凝, 冻结, 凝结
 jellium	10	'dʒeliәm	(一种理想的金属模型, 用于把金属中的离子点阵简化为连续分布的正电荷)
 jello	8	'dʒelәu	n. 果冻
 jellose	10	'dʒelәus	果胶糖
-jells	10	dʒelz	v. （使）成胶状( jell的第三人称单数 )
+jells	8	dʒelz	v. （使）成胶状( jell的第三人称单数 )	v. (使)成胶状	n. 果子冻
 jelly	5	'dʒeli	n. 果冻, 果冻甜食, 胶状物	v. (使)结冻, (使)成胶状
 jellybean	10	'dʒelibi:n	n. 豆形软糖的一种
 jellyfish	7	'dʒelifiʃ	n. 水母, 海蜇, 意志薄弱的人	[医] 海蛰, 水母
@@ -591,7 +591,7 @@ jem	8		abbr. 正义与平等运动（Justice and Equality Movement）
 jemadar	10	'dʒemәdɑ:	n. <印> 尉官, 警官
 jemchuznikovite	10	,jemtʃuzni'kɔ,fait	草酸镁钠石
 jemima	9	dʒi'maimә	n. 杰迈玛(f.)
-jemmies	10	'dʒemi	n. 羊头, 橇棍	n. (Jemmy)人名；(英)杰米(男子教名James的昵称)
+jemmies	9	'dʒemi	n. 羊头, 橇棍	n. (Jemmy)人名；(英)杰米(男子教名James的昵称)
 jemmy	9	'dʒemi	n. 铁橇, 橇棍
 jen	7		n. 珍（女子名）
 jena	8	'jeinә	n. 耶拿（德意志民主共和国一城市）
@@ -604,18 +604,18 @@ jenkinsite	10	'dʒenkin,sait	铁叶蛇纹石
 jenkinson	8		n. (Jenkinson)人名；(英、意)詹金森
 jenks	9		n. (Jenks)人名；(英)詹克斯
 jenna	5		n. 詹娜（女子名）
-jenner	9	'dʒenә	詹纳(①姓氏 ②Edward, 1749-1823, 英国医生, 种痘法的首创者 ③William, 1815-1898
+jenner	7	'dʒenә	詹纳(①姓氏 ②Edward, 1749-1823, 英国医生, 种痘法的首创者 ③William, 1815-1898
 jennerization	10	,dʒenәri'zeiʃәn	减毒接种
 jennerize	10	'dʒenә,raiz	减毒接种
 jennet	10	'dʒenit	n. 西班牙种小马
 jenneting	10	'dʒenɪt	n. 西班牙小马；母驴
 jennie	8	'dʒini,'dʒeni	n. 詹妮（女子名, 等于Jenny）
-jennies	10	d'ʒenɪz	n. <纺>早期的纺纱机( jenny的名词复数 ); 雌鸟; 母驴; 母兽
+jennies	3	d'ʒenɪz	n. <纺>早期的纺纱机( jenny的名词复数 ); 雌鸟; 母驴; 母兽
 jennifer	4	'dʒenifә	n. 詹尼弗（女子名）
 jennings	6	'dʒeniŋz	n. 詹宁斯（姓氏）
 jenny	3	'dʒeni	n. 纺纱机, 移动吊车, 母驴
 jenny ass	4	ˈdʒenɪ æs	雌驴
-jens	9		n. （接）物镜	n. (Jens)人名；(德、挪、丹、瑞典)延斯
+jens	7		n. （接）物镜	n. (Jens)人名；(德、挪、丹、瑞典)延斯
 jensen	7	'jensn, jenzn	n. 延森（姓氏）
 jentschite	10	'dʒent,ʃait	辉砷银铅矿
 jeon	10	dʒei'ɔ:n	[单复同]n.钱(南朝鲜辅币名)
@@ -625,9 +625,9 @@ jeoparder	10	'dʒepəd	vt. = jeopardize
 jeoparding	10	'dʒepəd	vt. 危及（等于jeopardize）
 jeopardise	6		vt. 使受危险, 危及, 危害	[法] 使受危害, 使陷入危险, 危及
 jeopardize	5	'dʒepәdaiz	vt. 危害, 使受危困, 使陷危地
-jeopardized	10	ˈdʒepədaizd	v. 危及, 损害( jeopardize的过去式和过去分词 )
-jeopardizes	10	ˈdʒepədaiziz	v. 危及, 损害( jeopardize的第三人称单数 )
-jeopardizing	10	ˈdʒepədaizɪŋ	v. 危及, 损害( jeopardize的现在分词 )
+jeopardized	5	ˈdʒepədaizd	v. 危及, 损害( jeopardize的过去式和过去分词 )
+jeopardizes	5	ˈdʒepədaiziz	v. 危及, 损害( jeopardize的第三人称单数 )
+jeopardizing	5	ˈdʒepədaizɪŋ	v. 危及, 损害( jeopardize的现在分词 )
 jeopardous	10	'dʒepәdәs	a. 危险的, 冒险的
 jeopardy	5	'dʒepәdi	n. 危难, 危险	[法] 危险, 危难, 危险处境
 jepson	9		n. (Jepson)人名；(瑞典)耶普松；(西)赫普松；(英)杰普森	杰普森
@@ -647,14 +647,14 @@ jerk chin music	4		谈话
 jerk off	4	dʒə:k ɔf	vi. 行手淫; 猛地甩掉
 jerk out	4	dʒə:k aut	紧张而断断续续地说出
 jerk the cat	4		呕吐
-jerked	10	dʒə:kt	v. 猛拉( jerk的过去式和过去分词 ); （使…）猝然一动[颤动]
-jerkier	10	ˈdʒɜ:ki:ə	a. 急拉的( jerky的比较级 ); 忽动忽停的; 愚蠢的; 呆笨的
+jerked	4	dʒə:kt	v. 猛拉( jerk的过去式和过去分词 ); （使…）猝然一动[颤动]
+jerkier	6	ˈdʒɜ:ki:ə	a. 急拉的( jerky的比较级 ); 忽动忽停的; 愚蠢的; 呆笨的
 jerkily	8	'dʒə:kili	adv. 痉挛性地；颠簸地
 jerkin	8	'dʒә:kin	n. 男用无袖短上衣, 短上衣
 jerkiness	10	'dʒә:kinis	n. 急动, 抽筋
-jerking	9		n. 颠簸；震摇；顿挫
+jerking	4		n. 颠簸；震摇；顿挫
 jerkinhead	10	'dʒә:kin,hed	两坡式屋顶
-jerkins	10	ˈdʒə:kinz	n. 男用无袖短上衣, 短上衣( jerkin的复数形式 )
+jerkins	8	ˈdʒə:kinz	n. 男用无袖短上衣, 短上衣( jerkin的复数形式 )
 jerkmeter	10	'dʒә:kmitә	加速度计
 jerkwater	10	'dʒә:kwɒ:tә	a. 微小的
 jerky	6	'dʒә:ki	a. 急动的, 抽筋的, 不平稳的	n. 牛肉干
@@ -688,19 +688,19 @@ jesse	7	'desi	n. 耶西(<<圣径>>故事人物)
 jessed	10	dʒes	vt. 给……系脚带	n. 鹰的脚带	n. (Jess)人名；(西)赫斯；(德、匈)耶斯；(英)杰斯, 杰丝(女名)
 jessel	9		n. (Jessel)人名；(德、意)耶塞尔；(英)杰塞尔；(法)热塞尔
 jesselton	10	'dʒesәltәn	亚庇(马来西亚沙巴州首府哥打基纳巴卢)
-jesses	10	dʒes	vt. 给……系脚带	n. 鹰的脚带	n. (Jess)人名；(西)赫斯；(德、匈)耶斯；(英)杰斯, 杰丝(女名)
+jesses	5	dʒes	vt. 给……系脚带	n. 鹰的脚带	n. (Jess)人名；(西)赫斯；(德、匈)耶斯；(英)杰斯, 杰丝(女名)
 jessica	5	'dʒesikә	n. 杰西卡（女子名）
 jessie	6	'dʒesi	n. 杰西（女子名）
 jessop	8		n. (Jessop)人名；(英、意)杰索普
 jest	7	dʒest	n. 笑柄, 笑话	vi. 讲笑话, 嘲笑, 开玩笑	vt. 嘲笑
 jestbook	10	'dʒestbjk	n. 滑稽书, 笑话集
-jested	10	dʒestid	v. 说笑话, 开玩笑( jest的过去式和过去分词 )
+jested	7	dʒestid	v. 说笑话, 开玩笑( jest的过去式和过去分词 )
 jester	7	'dʒestә	n. 讲笑话的人, 小丑
-jesters	10	ˈdʒestəz	n. （昔日为统治者说笑逗乐的）弄臣( jester的复数形式 )
+jesters	7	ˈdʒestəz	n. （昔日为统治者说笑逗乐的）弄臣( jester的复数形式 )
 jestful	10	d'ʒestfəl	a. 诙谐的, 开玩笑的
-jesting	8	'dʒestiŋ	a. 爱开玩笑的, 打趣的, 说着玩的, 滑稽的, 逗趣的, 好笑的
+jesting	7	'dʒestiŋ	a. 爱开玩笑的, 打趣的, 说着玩的, 滑稽的, 逗趣的, 好笑的
 jestingly	10	d'ʒestɪŋlɪ	adv. 闹着玩地, 滑稽地
-jests	10	dʒests	n. 笑话, 开玩笑( jest的名词复数 ); 开玩笑地	v. 说笑话, 开玩笑( jest的第三人称单数 )
+jests	7	dʒests	n. 笑话, 开玩笑( jest的名词复数 ); 开玩笑地	v. 说笑话, 开玩笑( jest的第三人称单数 )
 jesu	9	'dʒi:zju:	n. 耶稣, 耶稣基督
 jesuit	6	'dʒezjuit	n. 耶稣会信徒, 阴险的人, 阴谋家
 jesuited	10	'dʒezjuit;'dʒeʒuit	n. 【天主教】耶稣会(Society of Jesus)会士；[常作 j-]阴险的人；虚伪狡诈的人；诡辩家	a. = jesuitic
@@ -742,7 +742,7 @@ jetevon	10	'dʒetәvәn	喷流舵
 jetfoil	10	'dʒetfɔil	n. <主英>喷流水翼船
 jethro	9		杰思罗（人名）
 jetliner	7	'dʒetlainә	n. 喷气客机
-jetliners	10	ˈdʒetˌlainəz	n. 喷气客机( jetliner的复数形式 )
+jetliners	7	ˈdʒetˌlainəz	n. 喷气客机( jetliner的复数形式 )	n. 喷气客机
 jetmizer	10	'dʒet,maizә	鼻用喷雾器
 jetocopter	10	'dʒetә,kɔptә	喷气式直升机
 jetometer	10	dʒe'tɔmi:tә	润滑油腐蚀性测定器
@@ -752,16 +752,16 @@ jetport	10	'dʒetpɒ:t	n. 喷气机机场
 jetsam	8	'dʒetsәm	n. 投弃货物, 漂流到海岸的货物	[化] 沉料; 抛弃后沉底的货物(船过海滩减载措施)
 jett	7		n. 杰特（姓）
 jetteau	10	'dʒetәu	喷水口
-jetted	10	'dʒetid	a. 用黑色大理石装饰的
+jetted	3	'dʒetid	a. 用黑色大理石装饰的
 jetter	10	'dʒetә	掘泉人
 jettey	10	'dʒeti	堰堤
-jetties	10	ˈdʒeti:z	n. 防波堤, 码头( jetty的名词复数 )
-jetting	10	'dʒetiŋ	n. 喷射；注射
+jetties	6	ˈdʒeti:z	n. 防波堤, 码头( jetty的名词复数 )
+jetting	3	'dʒetiŋ	n. 喷射；注射
 jettison	7	'dʒetisәn	n. 投弃, 投弃货物	[经] 抛弃, 船货投海
 jettisonable	10	'dʒetisәnәbl	可投弃的, 可分离的
-jettisoned	10	ˈdʒetɪsənd	v. 抛弃, 丢弃( jettison的过去式和过去分词 )
-jettisoning	10	d'ʒetɪsnɪŋ	v. 抛弃, 丢弃( jettison的现在分词 ); 投下
-jettisons	10	ˈdʒetɪsənz	v. 抛弃, 丢弃( jettison的第三人称单数 )
+jettisoned	7	ˈdʒetɪsənd	v. 抛弃, 丢弃( jettison的过去式和过去分词 )
+jettisoning	7	d'ʒetɪsnɪŋ	v. 抛弃, 丢弃( jettison的现在分词 ); 投下
+jettisons	7	ˈdʒetɪsənz	v. 抛弃, 丢弃( jettison的第三人称单数 )
 jetton	10	'dʒetn	n. 筹码
 jettron	10	'dʒetrɔn	气动开关(气流阻塞时产生电讯号)
 jetty	6	'dʒeti	n. 突堤, 防波堤, 码头	a. 黑玉般的, 乌黑发亮的	vi. 伸出
@@ -786,16 +786,16 @@ jeweled	7		a. 用宝石装饰的, 有宝石的, 镶有宝石的, 饰有宝石的
 jeweler	6	'dʒu:әlә(r)	n. 宝石商, 宝石匠, 珠宝商
 jewelers	10	d'ʒu:ələrz	n. 珠宝商( jeweler的复数形式 ); 宝石匠; 钟表商; 钟表匠
 jewell	9		vt. 用宝石装饰
-jewelled	7	'dʒu:әld	a. 用宝石装饰的, 有宝石的, 镶有宝石的, 饰有宝石的
+jewelled	4	'dʒu:әld	a. 用宝石装饰的, 有宝石的, 镶有宝石的, 饰有宝石的
 jeweller	6	'dʒu:әlә(r)	n. 宝石商, 宝石匠, 珠宝商
-jewellers	10	ˈdʒu:ələz	n. 珠宝商( jeweller的复数形式 ); 珠宝店
+jewellers	6	ˈdʒu:ələz	n. 珠宝商( jeweller的复数形式 ); 珠宝店
 jewellery	4	'dʒu:әlri	n. 宝石, 贵重饰物, 珠宝, 宝石饰物, 受珍视的人/物, 宝贝, 有价值的人/物
 jewellike	10	dʒ'eu:əlaɪk	（像珠宝一样）光辉的, 耀眼的
-jewelling	10	dʒu:ə'lɪŋ	压铝
+jewelling	4	dʒu:ə'lɪŋ	压铝
 jewelly	10	'dʒu:әli	a. 戴手饰的,光彩夺目的
 jewelry	4	'dʒu:әlri	n. 珠宝, 珠宝类
 jewelry store	4	ˈdʒu:əlri: stɔ:	金银手饰店
-jewels	8		n. 珠宝；宝石（jewel的复数形式）
+jewels	4		n. 珠宝；宝石（jewel的复数形式）	n. 珠宝, 贵重物, 镶珠宝的饰物	vt. 饰以珠宝, 镶以宝石
 jewelweed	9	'dʒu:әlwi:d	n. 凤仙花
 jewess	9	'dʒu:s	n. 犹太女人
 jewett	10	'dʒu:it	n. 朱厄特（姓氏）
@@ -832,39 +832,39 @@ jib-headed	10	'dʒib,hedid	a. 三角的, 刀刃成三角帆形
 jibaro	10	'hi:bɑ:rәj	n. 乡下佬, 波多黎各的农人
 jibba	10	'dʒibә	n. 长布袍(穆斯林男子穿的)
 jibbah	10	dʒɪ'bɑ:	n. （穆斯林男人穿的）长外套
-jibbed	10	dʒɪbd	v. <过时, 非正>不愿做, 不肯接受( jib的过去式和过去分词 ); 移转
+jibbed	8	dʒɪbd	v. <过时, 非正>不愿做, 不肯接受( jib的过去式和过去分词 ); 移转
 jibber	10	'dʒibә	n. 后退的马, 踌躇不前的人
-jibbing	10	dʒɪbɪŋ	v. <过时, 非正>不愿做, 不肯接受( jib的现在分词 ); 移转
+jibbing	8	dʒɪbɪŋ	v. <过时, 非正>不愿做, 不肯接受( jib的现在分词 ); 移转
 jibboom	10	'dʒibbu:m	n. 第二斜桅
 jibcrane	10	'dʒibkrein	转臂式起重机, 挺杆吊车
 jibe	7	dʒaib	vi. 嘲笑, 一致	vt. 转帆, 嘲笑	n. 嘲笑
-jibed	10	dʒaɪbd	v. 与…一致( jibe的过去式和过去分词 ); （与…）相符; 相匹配
-jibes	10	dʒaɪbz	n. 与…一致( jibe的名词复数 ); （与…）相符; 相匹配	v. 与…一致( jibe的第三人称单数 ); （与…）相符; 相匹配
+jibed	7	dʒaɪbd	v. 与…一致( jibe的过去式和过去分词 ); （与…）相符; 相匹配
+jibes	7	dʒaɪbz	n. 与…一致( jibe的名词复数 ); （与…）相符; 相匹配	v. 与…一致( jibe的第三人称单数 ); （与…）相符; 相匹配
 jibi	10	'dʒibi	几毕鸟
-jibing	10	dʒaɪbɪŋ	v. 与…一致( jibe的现在分词 ); （与…）相符; 相匹配
-jibs	10	dʒɪbz	n. 艏三角帆( jib的名词复数 ); 主帆前的小帆; （起重机的）悬臂; 挺杆	v. <过时, 非正>不愿做, 不肯接受( jib的第三人称单数 ); 移转
+jibing	7	dʒaɪbɪŋ	v. 与…一致( jibe的现在分词 ); （与…）相符; 相匹配
+jibs	8	dʒɪbz	n. 艏三角帆( jib的名词复数 ); 主帆前的小帆; （起重机的）悬臂; 挺杆	v. <过时, 非正>不愿做, 不肯接受( jib的第三人称单数 ); 移转
 jibstay	10	'dʒib,stei	舟首三角帆支索
 jicama	8	'hi:kәmә	n. 豆薯,凉薯
 jiff	10	dʒif	n. 瞬间
 jiffy	8	'dʒifi	n. 瞬间
 jig	6	dʒig	n. 吉格快步舞, 快步舞曲, 带锤子的钓钩, 夹具	v. 乱跳, 加工用钩钓鱼, 选筛	[计] 装架; 钻模; 夹具
 jigaboo	10	'dʒi^әbu:	n. <贬>黑人
-jigged	10	dʒɪgd	v. （使）上下急动( jig的过去式和过去分词 )
+jigged	6	dʒɪgd	v. （使）上下急动( jig的过去式和过去分词 )
 jigger	9	'dʒigә	n. 小滑车, 小玩意	[医] 恙螨
-jiggered	10	'dʒigәd	a. 该死的
+jiggered	9	'dʒigәd	a. 该死的
 jiggermast	10	'dʒiɡəməst	n. 后桅(帆船、双桅船船尾的小构桅杆); 辅桅(多桅帆船的第四桅)[亦作 jigger mast, 亦称作 jigger]
 jiggery-pokery	10	'dʒigәri'pәukәri	n. 欺诈, 欺骗
-jigging	9	['dʒi^iŋ	n. 跳汰选, 簸选
+jigging	6	['dʒi^iŋ	n. 跳汰选, 簸选
 jiggle	6	'dʒigl	v. (使)轻摇, (使)微动	n. 轻摇, 微动
-jiggled	10	ˈdʒɪgəld	v. 轻摇, 抖动( jiggle的过去式和过去分词 ); 坐立不安
-jiggles	10	ˈdʒɪgəlz	v. 轻摇, 抖动( jiggle的第三人称单数 ); 坐立不安
-jiggling	9	ˈdʒɪgəlɪŋ	v. 轻摇, 抖动( jiggle的现在分词 ); 坐立不安
+jiggled	6	ˈdʒɪgəld	v. 轻摇, 抖动( jiggle的过去式和过去分词 ); 坐立不安
+jiggles	6	ˈdʒɪgəlz	v. 轻摇, 抖动( jiggle的第三人称单数 ); 坐立不安
+jiggling	6	ˈdʒɪgəlɪŋ	v. 轻摇, 抖动( jiggle的现在分词 ); 坐立不安
 jiggly	10	'dʒi^li	a. 不平稳的, 摇晃的
 jiggy	10	'dʒiɡi	a. 活跃的；激动的
 jigotai	10	dʒi^әj'tai	<日>n.(柔道)(双腿大开下蹲式的)自我保护姿势
-jigs	10	dʒɪgz	n. 快步舞（曲）<口>极快地( jig的名词复数 ); 夹具	v. （使）上下急动( jig的第三人称单数 )
+jigs	6	dʒɪgz	n. 快步舞（曲）<口>极快地( jig的名词复数 ); 夹具	v. （使）上下急动( jig的第三人称单数 )
 jigsaw	6	'dʒigsɒ:	n. 线锯	vt. 用线锯锯
-jigsaws	10	ˈdʒɪgˌsɔ:z	n. 线索( jigsaw的复数形式 ); 拼图; 拼板玩具; 神秘莫测的事物
+jigsaws	6	ˈdʒɪgˌsɔ:z	n. 线索( jigsaw的复数形式 ); 拼图; 拼板玩具; 神秘莫测的事物
 jigtank	10	'dʒi^,tæŋk	跳汰机选槽, 跳汰箱
 jihad	5	dʒi'hɑ:d	n. 讨伐异教徒, 拥护运动
 jihadi	8		圣战分子; 圣战的; 跟圣战有关的
@@ -879,8 +879,8 @@ jilson	10	'dʒilsәn	吊网袋索具
 jilt	8	dʒilt	n. 抛弃情人者	vt. 抛弃
 jilted	8	dʒɪltid	v. 抛弃, 遗弃（情人）( jilt的过去式和过去分词 )
 jiltee	10	dʒil'ti:	n. 被抛弃者
-jilting	10	dʒɪltɪŋ	v. 抛弃, 遗弃（情人）( jilt的现在分词 )
-jilts	10	dʒɪlts	v. 抛弃, 遗弃（情人）( jilt的第三人称单数 )
+jilting	8	dʒɪltɪŋ	v. 抛弃, 遗弃（情人）( jilt的现在分词 )
+jilts	8	dʒɪlts	v. 抛弃, 遗弃（情人）( jilt的第三人称单数 )
 jim	3	dʒim	n. 吉姆（人名）
 jim morrison	5		n. 吉姆·莫里森
 jim-dandy	10	'dʒim'dændi	n. 出色的人/东西	a. 出色的
@@ -892,12 +892,12 @@ jimi	8		n. (Jimi)人名；(日)自见 (姓)
 jiminy	10	'dʒimini	interj. 哎讶, 天哪
 jimjams	10	'dʒim,dʒæmz	n. 震颤性谵妄, 神经过敏
 jimmie	9		吉米（男子名, James 的昵称）
-jimmied	10	d'ʒɪmi:d	v. 用铁撬撬开( jimmy的过去式和过去分词 )
-jimmies	9	'dʒɪmɪz	n. 铁撬( jimmy的名词复数 )
+jimmied	3	d'ʒɪmi:d	v. 用铁撬撬开( jimmy的过去式和过去分词 )
+jimmies	3	'dʒɪmɪz	n. 铁撬( jimmy的名词复数 )
 jimmy	3	'dʒimi	n. 铁撬	vt. 撬
 jimmy carter	4		吉米·卡特（美国第39届总统，2002年诺贝尔和平奖获得者）
 jimmy page	3		n. 吉米·佩奇
-jimmying	10	d'ʒɪmi:ɪŋ	v. 用铁撬撬开( jimmy的现在分词 )
+jimmying	3	d'ʒɪmi:ɪŋ	v. 用铁撬撬开( jimmy的现在分词 )	n. 铁撬	vt. 撬
 jimp	10	d'ʒɪmp	a. 苗条的, 缺乏的
 jimping	10	'dʒimpiŋ	[英]锯齿切裁, 衣边
 jimsonweed	10	'dʒimsәnwi:d	n. 曼陀罗
@@ -906,11 +906,11 @@ jin	9	dʒin	n. 神灵（等于jinni）；（汉语）斤（重量单位）
 jing	10	dʒei	[复数] J's,j's, 或 Js,js ／dʒeiz／；英语字母表的第十个字母
 jingbang	10	'dʒiŋ'bæŋ	n. <俚>一伙,一群
 jingle	6	'dʒiŋgl	n. 叮当声	v. (使)作叮当声, (使)押韵
-jingled	10	'dʒiŋ^ld	a. 喝醉的
+jingled	6	'dʒiŋ^ld	a. 喝醉的
 jingler	10	d'ʒɪŋɡlər	n. 喝醉酒的人
-jingles	10	ˈdʒɪŋgəlz	n. 叮当声( jingle的名词复数 ); 节拍十分规则的简单诗歌	v. （使）叮当作响( jingle的第三人称单数 )
+jingles	6	ˈdʒɪŋgəlz	n. 叮当声( jingle的名词复数 ); 节拍十分规则的简单诗歌	v. （使）叮当作响( jingle的第三人称单数 )
 jinglet	10	'dʒiŋ^lit	(马拉雪车)车铃的球形铃舌
-jingling	9	'dʒiŋɡliŋ	a. 发叮当声的；叮当响的
+jingling	6	'dʒiŋɡliŋ	a. 发叮当声的；叮当响的
 jingly	10	'dʒiŋgli	a. 叮玲响的
 jingo	10	'dʒingәu	n. 侵略主义者, 沙文主义者, 好战分子
 jingoes	10	ˈdʒiŋɡəuz	n. 沙文主义者( jingo的名词复数 )
@@ -921,9 +921,9 @@ jingoistic	8	,dʒiŋ^әu'istik	a. 强硬外交政策的, 侵略分子的
 jingoistically	10	dʒɪŋɡə'ʊɪstɪklɪ	adv. 侵略主义（分子）地
 jiningite	10	'dʒiniŋ,ait	褐铀钍矿, 集宁石
 jink	9	dʒiŋk	vi. 闪身, 闪开, 闪避
-jinked	10	dʒiŋkt	v. 急转, （尤指）躲闪, 闪开( jink的过去式和过去分词 )
+jinked	9	dʒiŋkt	v. 急转, （尤指）躲闪, 闪开( jink的过去式和过去分词 )
 jinker	10	'dʒiŋkә	n. 木材搬运车
-jinking	10	dʒiŋkɪŋ	v. 急转, （尤指）躲闪, 闪开( jink的现在分词 )
+jinking	9	dʒiŋkɪŋ	v. 急转, （尤指）躲闪, 闪开( jink的现在分词 )
 jinks	8	dʒɪŋks	v. 急转, （尤指）躲闪, 闪开( jink的第三人称单数 )
 jinn	10	dʒin	n. 神灵
 jinnee	10	'dʒi:ni:	n. [伊斯兰教神话]神灵, 神仙
@@ -932,8 +932,8 @@ jinny	7	'dʒini	n. 固定绞车, 自重滑行坡
 jinrikisha	10	,dʒin'rikʃә	n. 人力车, 黄包车
 jinriksha	10	.dʒin'rikʃә	n. 人力车
 jinx	8	dʒiŋks	n. 不祥物, 厄运	vt. 使倒霉
-jinxed	10	dʒɪŋkst	a. 倒霉的；走霉运的；不祥的；带来厄运的
-jinxes	10	dʒɪŋksiz	n. <非正> 厄运, 霉运, 不祥的人[物]( jinx的名词复数 )
+jinxed	8	dʒɪŋkst	a. 倒霉的；走霉运的；不祥的；带来厄运的
+jinxes	8	dʒɪŋksiz	n. <非正> 厄运, 霉运, 不祥的人[物]( jinx的名词复数 )
 jipijapa	10	.hi:pi'hɑ:pɑ:	n. 巴拿马草, 巴拿马草帽
 jippo	10	'dʒipəu	n. ,vt. = gyppo
 jirga	10	d'ʒɜ:ɡə	n. 族长会议
@@ -944,16 +944,16 @@ jitney	9	'dʒitni	n. 小公共汽车, 五分镍币
 jitter	8	'dʒitә	vi. 神经过敏, 战战兢兢	[计] 跳动; 抖动
 jitterbug	8	'dʒitәbʌ^	n. 爵士乐迷, 神经质的人	v. 跳吉特巴舞
 jitterbugged	10	ˈdʒitəbʌgd	v. 吉特巴舞( jitterbug的过去式和过去分词 )
-jitterbugging	10	ˈdʒitəbʌgɪŋ	v. 吉特巴舞( jitterbug的现在分词 )
+jitterbugging	8	ˈdʒitəbʌgɪŋ	v. 吉特巴舞( jitterbug的现在分词 )
 jitteriness	10	'dʒitәrinis	n. 神经过敏, 战战兢兢
 jittering	10	ˈdʒitərɪŋ	v. <美口>紧张不安, 战战兢兢( jitter的现在分词 )
 jitters	7	'dʒitәz	n. 神经过敏
 jittery	7	'dʒitәri	a. 极度紧张不安的
 jive	8	dʒaiv	n. 摇摆乐, 摇摆舞, 假话	vi. 跳摇摆舞, 欺骗	a. 假的
-jived	10	dʒaivd	v. 跳摇摆舞, 哄骗( jive的过去式和过去分词 )
-jives	10	dʒaivz	n. 摇摆乐, 隐语, 摇摆舞( jive的名词复数 )	v. 跳摇摆舞, 哄骗( jive的第三人称单数 )
+jived	8	dʒaivd	v. 跳摇摆舞, 哄骗( jive的过去式和过去分词 )
+jives	8	dʒaivz	n. 摇摆乐, 隐语, 摇摆舞( jive的名词复数 )	v. 跳摇摆舞, 哄骗( jive的第三人称单数 )
 jivey	10	'dʒaivi	a. [俚语]；摇摆乐的；活泼跳跃的
-jiving	10	dʒaivɪŋ	v. 跳摇摆舞, 哄骗( jive的现在分词 )
+jiving	8	dʒaivɪŋ	v. 跳摇摆舞, 哄骗( jive的现在分词 )	n. 摇摆乐, 摇摆舞, 假话	vi. 跳摇摆舞, 欺骗	a. 假的
 jizz	10	dʒiz	n. [俚]精力；[粗]精液
 ]=])
 B("jj", [=[
@@ -1001,14 +1001,14 @@ jobation	10	dʒәu'beiʃәn	n. 冗长的训诫
 jobber	9	'dʒɒbә	n. 批发商, 股票经纪人	[经] 做包工的人, 临时工, 股票经纪人
 jobbernowl	10	'dʒɔbә,nәul	n. 笨蛋, 蠢蛋	a. 愚蠢的
 jobbery	10	'dʒɒbәri	n. 营私舞弊, 假公济私, 利用职权	[经] 营私舞弊, 假公济私
-jobbing	8	'dʒɔbiŋ	a. 做零活的
+jobbing	1	'dʒɔbiŋ	a. 做零活的
 jobcentre	8		（政府的）就业服务中心, 职业介绍所
 jobholder	10	'dʒɔb,hәuldә	n. 有固定工作者, 公务人员
 jobhopping	10	ˊdʒɒbhɒpiŋ	n. 换职业
 jobless	6	'dʒɔblis	a. 失职的, 无职业的	[经] 失业的
 joblessness	7	'dʒɔblisnis	n. 失业；无活可干（jobless的名词形式）
 jobmaster	10	'dʒɔb,mɑ:stә(r)	n. 出租马匹,马车或汽车的店主
-jobs	8	dʒɔbs	n. 工作（job的复数形式）
+jobs	1	dʒɔbs	n. 工作（job的复数形式）	n. 工作, 零活, 职业, 事情	vi. 做零工, 打杂, 做股票经纪, 假公济私	vt. 代客买卖, 批发, 承包, 欺骗
 jobseeker	10	'dʒɔb,si:kә(r)	n. 求职者
 jobsite	10	'dʒɔb,sait	.现场, 工作地点
 jobson	8		n. (Jobson)人名；(瑞典)约布松；(英)乔布森
@@ -1022,13 +1022,13 @@ jockey	4	'dʒɒki	n. 赛马骑师, 驾驶员, 操作工	vt. 骗, 瞒, 驾驶, �
 jockey cap	4		(赛马骑师戴的)轻便鸭舌帽
 jockey club	4	ˈdʒɔki klʌb	n. 赛马俱乐部; 马会
 jockey for position	4		运用手段向上爬,钻营
-jockeyed	10	ˈdʒɔkid	v. 赛马骑师( jockey的过去式和过去分词 )
-jockeying	8	ˈdʒɔkiŋ	v. 赛马骑师( jockey的现在分词 )
-jockeys	10	ˈdʒɔkiz	n. 赛马骑师( jockey的名词复数 )	v. 赛马骑师( jockey的第三人称单数 )
+jockeyed	4	ˈdʒɔkid	v. 赛马骑师( jockey的过去式和过去分词 )
+jockeying	4	ˈdʒɔkiŋ	v. 赛马骑师( jockey的现在分词 )	n. 赛马骑师, 驾驶员, 操作工	vt. 骗, 瞒, 驾驶, 移动	vi. 当赛马的骑师
+jockeys	4	ˈdʒɔkiz	n. 赛马骑师( jockey的名词复数 )	v. 赛马骑师( jockey的第三人称单数 )
 jockeyship	10	'dʒɔkiʃip	n. 骑师身份, 骑术
 jocko	10	'dʒɒkәu	n. 黑猩猩
 jockstrap	9	'dʒɒkstræp	n. 下体弹力护身
-jockstraps	10	ˈdʒɔkstræps	n. 护身三角绷带( jockstrap的复数形式 )
+jockstraps	9	ˈdʒɔkstræps	n. 护身三角绷带( jockstrap的复数形式 )
 jockteleg	10	'dʒɔkti,le^	大折刀
 joco	10	d'ʒəʊkəʊ	abbr. jocose 诙谐的
 jocose	8	dʒә'kәus	a. 开玩笑的, 诙谐的, 戏谑的
@@ -1043,7 +1043,7 @@ jocundity	10	dʒәu'kʌnditi	n. 愉快, 快乐, 高兴
 jocundly	10	ˊdʒɒkәndli	adv. 愉快地;快乐地;高兴地
 jodbasedow	10	,dʒɔd'bɑ:zidәu	碘性巴塞多氏病, 碘性甲状腺机能亢进
 jodhpur	9	dʒɔd'puә	焦特布尔(印度西北部一城市)
-jodhpurs	10	'dʒɔdpәz	n. 骑马裤, 马裤
+jodhpurs	9	'dʒɔdpәz	n. 骑马裤, 马裤
 jodie	8	'dʒәjdi	n. [美军俚]平民男子；征兵不录（或缓役）的男子（等于jodie）
 jodinin	10	'jɔdinin	碘菌素
 jodrell	9		n. (Jodrell)人名；(英)乔德雷尔
@@ -1059,15 +1059,15 @@ joey	5	dʒәui	n. 幼兽
 joffe	9		n. (Joffe)人名；(西)霍费；(英)约菲；(瑞典)约弗；(俄)约费
 joffre	8		n. (Joffre)人名；(法)若弗尔；(西)霍夫雷
 jog	5	dʒɒg	n. 轻推, 轻撞, 慢跑	v. 轻推, (使)蹒跚行进, (使)慢跑
-jogged	10	'dʒɔ^d	接合的, 啮合的
+jogged	5	'dʒɔ^d	接合的, 啮合的
 jogger	7	'dʒɔɡә(r)	n. 慢跑者；[印刷]撞纸机
-joggers	10	d'ʒɒɡəz	n. 慢跑锻炼者( jogger的复数形式 )
-jogging	6	'dʒɒgiŋ	n. 慢跑	[电] 轻摇
+joggers	7	d'ʒɒɡəz	n. 慢跑锻炼者( jogger的复数形式 )	n. 慢跑者；[印刷]撞纸机
+jogging	5	'dʒɒgiŋ	n. 慢跑	[电] 轻摇
 joggle	9	'dʒɒgl	v. 轻摇, 摇动, 摇曳, 啮合	n. 轻摇, 摇动, 啮合扣	[计] 轻摇
-joggled	10	ˈdʒɔɡld	v. 轻摇( joggle的过去式和过去分词 ); 摇动; 摇曳; 啮合
+joggled	9	ˈdʒɔɡld	v. 轻摇( joggle的过去式和过去分词 ); 摇动; 摇曳; 啮合
 joggler	10	'dʒɔ^lә	榫接机操作工
 jogglework	10	dʒɔ^l'wә:k	啮合工作, 镶接工作
-jogs	10	dʒɔɡz	v. （使）慢走, 慢跑( jog的第三人称单数 ); 轻敲, 轻推
+jogs	5	dʒɔɡz	v. （使）慢走, 慢跑( jog的第三人称单数 ); 轻敲, 轻推
 jogtrot	10	'dʒɔ^trɔt	v. 缓步而行,款款而行
 jogynaite	10	'dʒɔdʒinә,ait	臭葱石
 johachidolite	10	'dʒәu'hɑ:tʃidә,lait	水氟硼石
@@ -1075,7 +1075,7 @@ johan	8		n. 约翰（男子名）
 johann	7		n. 约翰（姓氏）；约翰（男子名）
 johanna	8	dʒәj'hænә	n. 约翰娜（女子名, 等于Joanna）
 johanne	8		n. (Johanne)人名；(德、丹)约翰妮
-johannes	9	dʒәu'hænis	n. 葡萄牙18, 19世纪的金币
+johannes	8	dʒәu'hænis	n. 葡萄牙18, 19世纪的金币
 johannesburg	5	dʒәu'hænisbә:^	约翰内斯堡[南非(阿扎尼亚)东北部城市]
 johannine	9	dʒә'hænain	a. 使徒约翰的, <<约翰福音书>>的
 johansson	8		n. 约翰逊（姓氏）
@@ -1096,7 +1096,7 @@ john wesley	4		约翰·卫斯理（英国十八世纪著名的基督教牧师、
 johnboat	9	'dʒɔnbәut	n. (一种在内河行驶的)平底小船
 johnite	10	'jɔnait	绿松石
 johnnie	6		n. 家伙, 纨绔子
-johnnies	10	ˈdʒɔniz	n. 男人, 家伙, 短袖无领病号服( johnny的名词复数 )
+johnnies	4	ˈdʒɔniz	n. 男人, 家伙, 短袖无领病号服( johnny的名词复数 )
 johnny	4	'dʒɒni	n. 男人, 家伙
 johnny-jump-up	10	'dʒɔni'dʒʌmpʌp	n. 腊芬氏堇菜
 johns	6	dʒɔnz	n. 约翰斯（姓氏）
@@ -1121,11 +1121,11 @@ join the majority	1		死
 join the parade	3		赶时髦,赶潮流
 join up	1		参军, 联合起来
 joinder	10	'dʒɒindә	n. 连接, 合并诉讼
-joined	7		v. 加入；连接；参加（join的过去式, 过去分词）
+joined	1		v. 加入；连接；参加（join的过去式, 过去分词）
 joiner	6	'dʒɔinә	n. 细工木匠, 接合者, 接合物
-joiners	10	ˈdʒɔinəz	n. 工匠( joiner的复数形式 )
+joiners	6	ˈdʒɔinəz	n. 工匠( joiner的复数形式 )	n. 细工木匠, 接合者, 接合物
 joinery	8	'dʒɔinәri	n. 细木工技术, 细木工活, 细木工行业
-joining	7	'dʒɔiniŋ	n. 接缝；连接；连接物
+joining	1	'dʒɔiniŋ	n. 接缝；连接；连接物
 joint	2	dʒɒint	n. 连接处, 接合, 关节	a. 共同的, 联合的, 连接的, 合办的	vt. 连接, 接合, 使有接头	vi. 贴合, 长节
 joint agent	2		联合代理人
 joint author	2	dʒɔint ˈɔ:θə	合著者
@@ -1135,9 +1135,9 @@ joint probability	3	dʒɔint ˌprɔbəˈbiliti	联合概率
 joint venture enterprise	3		合资企业
 joint-venture	10	dʒɔɪnt 'ventʃə	n. 合资企业
 jointbar	10	'dʒɔint,bɑ:	鱼尾(连接)板
-jointed	10	'dʒɒintid	a. 有接缝的, 有节的, 有接头的
+jointed	2	'dʒɒintid	a. 有接缝的, 有节的, 有接头的
 jointer	10	'dʒɒintә	n. 拼接工, 接合物	[机] 刨木机
-jointing	10	'dʒɔintiŋ	n. 焊接, 填料
+jointing	2	'dʒɔintiŋ	n. 焊接, 填料
 jointless	10	'dʒɒintlis	a. 无接缝的, 无关节的
 jointly	4	'dʒɒintli	adv. 共同地, 连带地
 jointress	10	'dʒɔintris	n. [律]拥有寡妇所得继承权的女子
@@ -1147,19 +1147,19 @@ jointuring	10	'dʒɒɪntʃə	n. 寡妇所得遗产；（丈夫生前指定的）
 jointweed	10	'dʒɔintwi:d	n. <美>[植]海滨假蓼
 jointworm	10	'dʒɒintwә:m	n. 广肩小蜂的幼虫
 joist	7	dʒɒist	n. 托梁, 桁
-joisted	10	d'ʒɔɪstɪd	n. 托梁	v. 为…装托梁
+joisted	7	d'ʒɔɪstɪd	n. 托梁	v. 为…装托梁
 joisting	10	dʒɒɪst	n. 托梁；搁栅	vt. 为…架搁栅；为…装托梁	n. (Joist)人名；(德)约伊斯特
-joists	10	dʒɔists	n. 托梁( joist的复数形式 )
+joists	7	dʒɔists	n. 托梁( joist的复数形式 )	n. 托梁, 桁
 jojoba	9	həˈhəʊbə	n. 加州希蒙得木
 joke	3	dʒәuk	n. 笑话, 玩笑, 笑柄	v. 开玩笑, 取笑, 作弄
 joke insurance	3		朋友约定无论笑话多冷都会捧场，以减轻讲冷笑话的尴尬
-joked	10	dʒəukt	v. 开玩笑( joke的过去式和过去分词 ); 戏弄; 闹着玩; 说着玩
+joked	3	dʒəukt	v. 开玩笑( joke的过去式和过去分词 ); 戏弄; 闹着玩; 说着玩
 joker	7	'dʒәukә	n. 诙谐者, 家伙, 巧计	[法] 曲笔
-jokers	10	ˈdʒəʊkəz	n. 纸牌中可当任何点数用的一张( joker的复数形式 ); 爱讲笑话的人; 难以捉摸的人; 行动诡秘的人
+jokers	7	ˈdʒəʊkəz	n. 纸牌中可当任何点数用的一张( joker的复数形式 ); 爱讲笑话的人; 难以捉摸的人; 行动诡秘的人
 jokester	8	'dʒәjkstә(r)	n. 喜欢开玩笑者
 jokey	8	'dʒәjki	a. 好开玩笑的, 滑稽的
 jokiness	10	'dʒәjkinis	n. 好开玩笑；滑稽
-joking	8	'dʒәukiŋ	a. 戏谑的, 开玩笑的
+joking	3	'dʒәukiŋ	a. 戏谑的, 开玩笑的
 jokingly	6	'dʒәukiŋli	adv. 开玩笑地, 打趣地
 joky	9	'dʒәuki	a. 爱开玩笑的
 jol	10	dʒәjl	<阿拉伯>n.(阿拉伯半岛南部的)荒芜碎裂的石灰岩高地
@@ -1167,8 +1167,8 @@ jolipeptin	10	,dʒәuli'peptin	乔利肽菌素
 jolle	10	'dʒɔli	双桅小艇
 jolley	10	'dʒɔli	n. (陶工用以生产扁平或空心制品的)辘轳车
 jolleying	10	'dʒɔliiŋ	旋压成形, 辘轳成形
-jollier	10	d'ʒɒlɪər	n. 讨别人开心的人, 马屁精	a. 快活的, 高兴的, 兴高采烈的( jolly的比较级 )
-jollies	10	ˈdʒɔliz	n. 快活的, 高兴的, 兴高采烈的( jolly的名词复数 ); 使（某人）甘愿或渴望做（某事）, 怂恿
+jollier	5	d'ʒɒlɪər	n. 讨别人开心的人, 马屁精	a. 快活的, 高兴的, 兴高采烈的( jolly的比较级 )
+jollies	5	ˈdʒɔliz	n. 快活的, 高兴的, 兴高采烈的( jolly的名词复数 ); 使（某人）甘愿或渴望做（某事）, 怂恿
 jollification	10	.dʒɒlifi'keiʃәn	n. 热闹, 欢乐
 jollify	10	'dʒɒlifai	vt. 使愉快, 使高兴	vi. 作乐
 jollily	10	'dʒɒlili	adv. 愉快地
@@ -1177,20 +1177,20 @@ jollity	8	'dʒɒliti	n. 高兴, 酒宴
 jollo	10	'dʒɔlәj	n. <澳俚>(尤指喝酒作乐的)社交性聚会
 jollop	10	'dʒɔlәp	n. 泻药,烈酒
 jolly	5	'dʒɒli	a. 愉快的, 高兴的, 宜人的	vt. 恭维, 使高兴, 取笑	vi. 开玩笑	adv. 非常, 极为
-jollying	10	'dʒɔliiŋ	(=jiggering)盘车拉坯
+jollying	5	'dʒɔliiŋ	(=jiggering)盘车拉坯
 jolt	5	dʒәult	n. 震摇, 摇动, 颠簸	vi. 颠簸而行, 震摇	vt. 使颠簸, 使慌张, 猛击
 jolt-wagon	10	'dʒəult,wæɡən	n. [美国方言]农家牛车
-jolted	10	dʒəultid	v. （使）摇动, （使）震惊( jolt的过去式和过去分词 )
+jolted	5	dʒəultid	v. （使）摇动, （使）震惊( jolt的过去式和过去分词 )
 jolterhead	10	'dʒәultәhed	n. 笨人, 蠢汉
 jolthead	10	d'ʒəʊlthed	n. 笨头, 笨人; 蠢鲷
 joltily	10	'dʒәultili	adv. 摇动地
-jolting	8	'dʒәultiŋ	n. 震压造型；震动
-jolts	10	dʒəults	n. （使）摇动, （使）震惊( jolt的名词复数 )	v. （使）摇动, （使）震惊( jolt的第三人称单数 )
+jolting	5	'dʒәultiŋ	n. 震压造型；震动
+jolts	5	dʒəults	n. （使）摇动, （使）震惊( jolt的名词复数 )	v. （使）摇动, （使）震惊( jolt的第三人称单数 )
 jolty	10	'dʒәulti	a. 摇动的, 颠簸的
 jon	5	dʒɔn	n. 乔恩（男子名）
 jona	8		n. (Jona)人名；(瑞典)约纳；(塞、冰、意)约娜 (女名), 约纳	abbr. 日本有机和自然食品协会（Japan Organic & Natural Foods Association）
 jonah	8	'dʒәunә	n. 约拿(<<圣经>>中的先知), <<约拿书>>, 带来不幸的人
-jonas	9		n. 乔纳斯（人名）
+jonas	8		n. 乔纳斯（人名）
 jonathan	4	'dʒɔnәθәn	n. 乔纳森（男子名）
 jonathan edwards	4		爱德华兹
 jonathan swift	4		n. 乔纳森·斯威夫特（英国政治家及小说家）
@@ -1214,7 +1214,7 @@ jor	10	dʒɔ:(r)	n. [音]乔(印度传统乐曲拉格)
 jordan	4	'dʒɒ:dәn	n. 约旦, 约旦河, 尿壶
 jordan curve	4		约当曲线（等于simple closed curve）
 jordanian	5	dʒɒ:'deiniәn	a. 约旦的	n. 约旦人
-jordanians	10	dʒɔ:ˈdeiniənz	n. 约旦人, 约旦国民( Jordanian的复数形式 ); 约旦人的后裔
+jordanians	5	dʒɔ:ˈdeiniənz	n. 约旦人, 约旦国民( Jordanian的复数形式 ); 约旦人的后裔
 jordaning	10	'dʒɔ:dәniŋ	磨浆
 jordanite	10	'dʒɔdәnait	碲硫砷铅矿
 jordi	9		n. (Jordi)人名；(法)若尔迪；(英)乔迪；(西)霍尔迪
@@ -1235,10 +1235,10 @@ josephinite	10	'dʒәuzifinait	镍铁矿
 josephite	10	'dʒəuzifait	n. 【宗教】；圣约瑟会圣职人员
 josephs	8		n. (Josephs)人名；(英、德)约瑟夫斯
 josh	5	dʒɒʃ	v. 戏弄, 说笑	n. 无恶意的戏谑, 玩笑
-joshed	10	dʒɔʃt	v. <美, 非正>开玩笑( josh的过去式和过去分词 )
-joshes	10	dʒɔʃiz	v. <美, 非正>开玩笑( josh的第三人称单数 )
+joshed	5	dʒɔʃt	v. <美, 非正>开玩笑( josh的过去式和过去分词 )
+joshes	5	dʒɔʃiz	v. <美, 非正>开玩笑( josh的第三人称单数 )
 joshi	8		乔希（人名）
-joshing	10	dʒɔʃɪŋ	v. <美, 非正>开玩笑( josh的现在分词 )
+joshing	5	dʒɔʃɪŋ	v. <美, 非正>开玩笑( josh的现在分词 )
 joshua	5	'dʒɒʃuә	n. 约书亚(<<圣经>>人物), <<约书亚记>>
 josiah	8	dʒəu'saiə	n. 约西亚（男子名）
 josie	6		n. 乔茜（女子名）；何超仪（中国香港演员）
@@ -1246,26 +1246,26 @@ joskin	10	'dʒɔskin	n. 乡巴佬, 笨人
 joss	9	dʒɒs	n. 偶像, 神像, 佛像	[计] 琼尼阿克开放系统
 josser	10	'dʒɒsә	n. 家伙, 傻瓜
 jostle	6	'dʒɒsl	n. 推挤, 冲撞	vi. 推挤, 冲撞	vt. 推, 挤, 煽动
-jostled	10	ˈdʒɔsəld	v. 挤( jostle的过去式和过去分词 ); 推; 撞; 争夺
+jostled	6	ˈdʒɔsəld	v. 挤( jostle的过去式和过去分词 ); 推; 撞; 争夺
 jostler	10	'dʒɔslә(r)	n. 推挤的人,扒手
-jostles	10	ˈdʒɔsəlz	v. 挤( jostle的第三人称单数 ); 推; 撞; 争夺
-jostling	8	'dʒɔsliŋ	n. 冲撞别人的马；推撞
+jostles	6	ˈdʒɔsəlz	v. 挤( jostle的第三人称单数 ); 推; 撞; 争夺
+jostling	6	'dʒɔsliŋ	n. 冲撞别人的马；推撞
 jot	6	dʒɒt	n. 少量, 稍许	vt. 略记, 摘要记载下来
 jota	10	'hәutә	n. (西班牙)霍塔舞
-jots	10	dʒɔts	v. 匆忙记下( jot的第三人称单数 ); 草草记下, 匆匆记下
+jots	6	dʒɔts	v. 匆忙记下( jot的第三人称单数 ); 草草记下, 匆匆记下
 jotter	10	'dʒɒtә	n. 便笺薄
-jotters	10	ˈdʒɔtəz	n. 笔记本( jotter的复数形式 )
-jotting	8	'dʒɔtiŋ	n. 简短的笔记
-jottings	10	ˈdʒɒtɪŋz	n. 简短的笔记, 略记( jotting的复数形式 ); 随感; 杂记
+jotters	10	ˈdʒɔtəz	n. 笔记本( jotter的复数形式 )	n. 便笺薄
+jotting	6	'dʒɔtiŋ	n. 简短的笔记
+jottings	6	ˈdʒɒtɪŋz	n. 简短的笔记, 略记( jotting的复数形式 ); 随感; 杂记
 joual	10	ʒwɑ:l	n. 若阿尔语(未受教育的法裔加拿大人所说的一种加拿大法语)
 joubert	9		n. (Joubert)人名；(英)朱伯特；(法)茹贝尔
 jougs	10	d'ʒu:ɡz	n. 铁颈项圈
 jouk	10	'ʒaʊk	n. 闪避, 躲避
 joule	9	dʒaul	n. 焦耳	[化] 焦耳
-joules	10	dʒu:lz	n. 焦耳( joule的复数形式 )
+joules	9	dʒu:lz	n. 焦耳( joule的复数形式 )	n. 焦耳	[化] 焦耳
 jounce	8	dʒauns	v. (使)震动, 摇撼, (使)颠簸	n. 摇动, 震动
-jounced	10	dʒaunst	v. 颠簸( jounce的过去式和过去分词 )
-jouncing	10	dʒaunsɪŋ	v. 颠簸( jounce的现在分词 )
+jounced	8	dʒaunst	v. 颠簸( jounce的过去式和过去分词 )	v. (使)震动, 摇撼, (使)颠簸	n. 摇动, 震动
+jouncing	8	dʒaunsɪŋ	v. 颠簸( jounce的现在分词 )	v. (使)震动, 摇撼, (使)颠簸	n. 摇动, 震动
 jouncy	10	'dʒajnsi	a. 摇晃的, 颠簸的
 journ	10	d'ʒɜ:n	abbr. journalism 新闻业; journalist 新闻记者; journalese （低劣的）新闻笔调; jou
 journal	3	'dʒә:nәl	n. 日记, 杂志, 日报	[化] 轴颈
@@ -1276,22 +1276,22 @@ journalism	4	'dʒә:nәlizm	n. 新闻业, 报章杂志	[法] 报刊, 新闻业, 
 journalist	3	'dʒә:nәlist	n. 新闻记者, 从事新闻杂志业的人
 journalistic	5	,dʒ\\\\: nә'listik	a. 新闻业的, 新闻工作者的, 报刊特有的, 新闻工作的
 journalistically	9		报刊地
-journalists	10	'dʒɜ:nəlɪsts	n. 新闻工作者, 新闻记者( journalist的复数形式 )
+journalists	3	'dʒɜ:nəlɪsts	n. 新闻工作者, 新闻记者( journalist的复数形式 )
 journalize	10	'dʒә:nәlaiz	v. 记日志
 journalized	10	ˈdʒə:nəlaizd	v. 在日记中记录（日常事件等）( journalize的过去式和过去分词 )
 journalizer	10	'dʒə:nəli'z-	n. journalize的变形
 journey	2	'dʒә:ni	n. 旅程, 旅行, 行程	vi. 旅行	vt. 游历
 journey's end	3		旅行目的地
 journeyer	10	'dʒə:niə	n. 旅行者, 游客
-journeying	9		vi. 旅行, 出游（journey的现在分词形式）
+journeying	2		vi. 旅行, 出游（journey的现在分词形式）
 journeyman	7	'dʒ\\\\:nimәn	n. 雇工, 熟练工人, 短工
-journeymen	10	'dʒɜ:nɪmən	n. 学徒期满的职工, 熟练工人( journeyman的名词复数 )
+journeymen	7	'dʒɜ:nɪmən	n. 学徒期满的职工, 熟练工人( journeyman的名词复数 )
 journeywork	10	'dʒ\\\\:niw\\\\:k	n. 短工的工作, 雇用性的工作
 journo	9	'dʒ\\\\:nәj	n. <澳俚>报人,记者
 joust	8	dʒaust	n. 马背长矛打斗, 格斗	vi. 进行马上长矛比武
-jousted	10	dʒaʊstid	v. （骑士）骑马用长矛比武( joust的过去式和过去分词 )
-jousting	9	dʒaʊstɪŋ	v. （骑士）骑马用长矛比武( joust的现在分词 )
-jousts	10	dʒaʊsts	n. （骑士）骑着马用长矛打斗( joust的名词复数 ); 格斗, 竞争	v. （骑士）骑马用长矛比武( joust的第三人称单数 )
+jousted	8	dʒaʊstid	v. （骑士）骑马用长矛比武( joust的过去式和过去分词 )
+jousting	8	dʒaʊstɪŋ	v. （骑士）骑马用长矛比武( joust的现在分词 )
+jousts	8	dʒaʊsts	n. （骑士）骑着马用长矛打斗( joust的名词复数 ); 格斗, 竞争	v. （骑士）骑马用长矛比武( joust的第三人称单数 )
 jove	9	dʒәuv	n. 朱庇特主神；[诗]木星（等于Jupiter）
 jovi	9		n. 乔维（姓氏）
 jovial	7	'dʒәuviәl	a. 快活的, 高兴的, 愉快的	[计] 国际算法语言的朱尔斯文本
@@ -1305,7 +1305,7 @@ jower	10	dʒəʊ	vt. 敲(钟)；打(铃)	vi. 敲钟；打铃	n. [苏格兰英语
 jowett	8	'dʒauit, 'dʒәuit	n. [姓氏] 周伊特
 jowl	7	dʒaul	n. 颚骨, 下鄂的垂肉, 下鄂
 jowled	10	dʒajld	a. 有垂肉的,双下巴的
-jowls	10	d'ʒaʊlz	n. 颌, 颚骨, 面颊( jowl的复数形式 )
+jowls	7	d'ʒaʊlz	n. 颌, 颚骨, 面颊( jowl的复数形式 )
 jowly	9	'dʒajli	a. 下颚宽厚的, 有双下巴的
 joy	3	dʒɒi	n. 欢喜, 乐事, 高兴	vt. 使快乐, 令人高兴	vi. 欢喜
 joy-ride	10	d'ʒɔɪr'aɪd	v. 驾车兜风
@@ -1315,7 +1315,7 @@ joyancy	10	dʒɔɪ'jænsɪ	n. 高兴, 快乐, 欢庆
 joybells	10	'dʒɔibelz	n. 报喜钟, 庆祝钟
 joyce	4	dʒɔis	n. 乔伊斯（女名）
 joycean	9	'dʒɔisiәn	n. 乔伊斯(爱尔兰小说家, 诗人)专家, 拥护或喜欢乔伊斯的人	a. 乔伊斯的
-joyed	10	dʒɒɪ	n. 欢乐, 快乐；乐趣；高兴	vi. 欣喜, 欢喜	vt. 高兴, 使快乐
+joyed	3	dʒɒɪ	n. 欢乐, 快乐；乐趣；高兴	vi. 欣喜, 欢喜	vt. 高兴, 使快乐
 joyful	6	'dʒɒiful	a. 欢喜的, 高兴的, 令人高兴的
 joyfull	10	ˊdʒɒiful	a. 高兴的,快乐
 joyfully	7		adv. 高兴地, 喜悦地
@@ -1330,12 +1330,12 @@ joypopper	10	'dʒɔi,pɔpә(r)	n. <美俚>偶一为之的吸毒者,尚未上瘾�
 joyridden	10	'dʒɔiraid-,ridən	vi. joyride（驾车兜风）的变形
 joyride	8	'dʒɔiraid	n. 驾车兜风, 偷车乱开, 乘汽车兜风, 追求享受的行动, 胡作非为
 joyrider	8	'dʒɔi,raidә(r)	n. 乘汽车兜风的人	[法] 偷开车者
-joyrides	10	ˈdʒɔiraidz	n. 驾车游玩, 兜风( joyride的复数形式 )
+joyrides	8	ˈdʒɔiraidz	n. 驾车游玩, 兜风( joyride的复数形式 )
 joyriding	8		[法] 疯狂驱车, 偷车者
 joyrode	10	'dʒɔirəud	vi. joyride的变形
-joys	10	dʒɔiz	n. 欢乐( joy的名词复数 ); 乐事; 成功; 满意
+joys	3	dʒɔiz	n. 欢乐( joy的名词复数 ); 乐事; 成功; 满意
 joystick	7	'dʒɔi,stik	n. (飞机的)操纵杆	[计] 控制杆, 操纵杆
-joysticks	10	d'ʒɔɪstɪks	n. 操纵杆( joystick的复数形式 )
+joysticks	7	d'ʒɔɪstɪks	n. 操纵杆( joystick的复数形式 )	n. (飞机的)操纵杆	[计] 控制杆, 操纵杆
 ]=])
 B("jp", [=[
 jp	7		n. 治安官, 地方司法官	[计] 作业处理器
@@ -1376,10 +1376,10 @@ jubilantly	8	'dʒu:bɪləntlɪ	adv. 欢欣地, 喜气洋洋地
 jubilarian	10	,dʒu:bi'leәriәn	庆祝50周年的人
 jubilate	10	'dʒu:bileit	vi. 欢呼, 欢喜	n. 欢呼
 jubilated	10	ˌdʒu:biˈlɑ:tid	v. 欢呼( jubilate的过去式和过去分词 )
-jubilating	10	ˌdʒu:biˈlɑ:tiŋ	v. 欢呼( jubilate的现在分词 )
+jubilating	10	ˌdʒu:biˈlɑ:tiŋ	v. 欢呼( jubilate的现在分词 )	vi. 欢呼, 欢喜	n. 欢呼
 jubilation	7	.dʒu:bi'leiʃәn	n. 欢呼, 喜欢, 庆祝
 jubilee	5	'dʒubili:	n. 五十周年纪念/庆祝, 二十五周年纪念/庆祝, 欢乐的佳节, 欢庆日, 狂欢节
-jubilees	10	ˈdʒu:bəˌli:z	n. 周年纪念( jubilee的复数形式 )
+jubilees	5	ˈdʒu:bəˌli:z	n. 周年纪念( jubilee的复数形式 )	n. 五十周年纪念/庆祝, 二十五周年纪念/庆祝, 欢乐的佳节, 欢庆日, 狂欢节
 jubilize	10	'dʒu:bilaiz	vi.<古>欢庆
 juche	10	d'ʒʌʃ	n. 自主
 juco	10	d'ʒu:kəʊ	abbr. junior college 初级学院
@@ -1397,9 +1397,9 @@ judaizing	10	'dʒu:deiaiz	vi. 信奉犹太教；犹太化	vt. 使犹太化；使
 judas	7	'dʒu:dәs	n. 犹大, 叛徒
 judd	8	dʒʌd	n. 贾德（姓氏）
 judder	9	'dʒʌdә	n. 声调急剧变化, 颤抖	vi. 颤抖
-juddered	10	ˈdʒʌdəd	v. 颤抖( judder的过去式和过去分词 )
-juddering	9	ˈdʒʌdərɪŋ	v. 颤抖( judder的现在分词 )
-judders	10	ˈdʒʌdəz	v. 颤抖( judder的第三人称单数 )
+juddered	9	ˈdʒʌdəd	v. 颤抖( judder的过去式和过去分词 )	n. 声调急剧变化, 颤抖	vi. 颤抖
+juddering	9	ˈdʒʌdərɪŋ	v. 颤抖( judder的现在分词 )	n. 声调急剧变化, 颤抖	vi. 颤抖
+judders	9	ˈdʒʌdəz	v. 颤抖( judder的第三人称单数 )	n. 声调急剧变化, 颤抖	vi. 颤抖
 jude	8	dʒu:d	n. 犹大(<<圣经>>人物), <<犹大书>>
 judea	9	dʒu:'di:ә	n. 朱迪亚(古代罗马所统治的Palestine南部)
 judean	8	dʒu:'di:әn	a. 犹太的	n. 犹太人
@@ -1409,15 +1409,15 @@ judge advocate general	3	dʒʌdʒ ˈædvəkeit ˈdʒenərəl	n. 军法署署长�
 judge of	2		评价
 judge's robe	4		法官服
 judge-made	10	'dʒʌdʒmeid	a. 法官制定的	[法] 由法官制定的
-judged	9	dʒʌdʒd	判断正确的
+judged	2	dʒʌdʒd	判断正确的
 judgement	3	'dʒʌdʒmәnt	n. 审判, 判决, 判断	[经] 判定, 审定, 鉴定
 judgement call	3		需凭判断力作出的决定
 judgement day	3		n. 审判日；末日
 judgemental	7		[计] 判断的
-judgements	10	ˈdʒʌdʒmənts	n. 判断( judgement的复数形式 ); 审判; 看法; 报应
-judges	10	'dʒʌdʒiz	n. 士师记（又译《民长记》, 旧约全书之一卷）
+judgements	3	ˈdʒʌdʒmənts	n. 判断( judgement的复数形式 ); 审判; 看法; 报应
+judges	2	'dʒʌdʒiz	n. 士师记（又译《民长记》, 旧约全书之一卷）
 judgeship	8	'dʒʌdʒʃip	n. 法官的地位	[法] 法官的职权, 任期或地位
-judging	7		vt. 判断；审判（judge的现在分词）
+judging	2		vt. 判断；审判（judge的现在分词）	n. 法官, 裁判员, 审判官, 鉴定人	vt. 审理, 鉴定, 判断, 判决, 裁定	vi. 下判断, 作评价
 judgmatic	10	dʒʌdʒ'mætik	a. 敏锐的, 明智的, 善于识别的
 judgmatical	10	dʒdʒˊmætikәl	a. 週到的;贤明的
 judgment	2	'dʒʌdʒmәnt	n. 裁判, 宣告, 判决书	[医] 判断
@@ -1425,7 +1425,7 @@ judgment by default	4		缺席判决
 judgment call	2	ˈdʒʌdʒmənt kɔ:l	n. 本能的判断
 judgment day	2	ˈdʒʌdʒmənt dei	n. 世界末日, 最后审判日
 judgmental	7	dʒʌdʒ'mentl	a. 审判的
-judgments	10	d'ʒʌdʒmənts	n. 判断( judgment的复数形式 ); 鉴定; 评价; 审判
+judgments	2	d'ʒʌdʒmənts	n. 判断( judgment的复数形式 ); 鉴定; 评价; 审判
 judi	8		朱迪（人名）
 judicable	10	'dʒu:dikәbl	a. 可被审判的, 应被审判的	[法] 可被审判的, 应受审判的
 judicative	10	'dʒu:dikәtiv	a. 有审判权的, 有裁判权的	[法] 有审判权的, 判决的, 司法的
@@ -1460,15 +1460,15 @@ jugful	10	'dʒʌgful	n. 一壶的份量
 jugged	10	dʒʌ^d	齿形, 锯齿形的
 jugger	10	dʒʌg	n. (有嘴带柄的)大壶, 大罐, 盂；陶制啤酒壶	vt. 把…放进壶(或罐)；(用罐)煨, 炖, 煮(兔肉等)
 juggernaut	7	'dʒʌgәnɒ:t	n. 世界主宰
-juggernauts	10	ˈdʒʌgəˌnɔ:ts	n. 重型卡车( juggernaut的复数形式 ); 巨大的力量[物体]
+juggernauts	7	ˈdʒʌgəˌnɔ:ts	n. 重型卡车( juggernaut的复数形式 ); 巨大的力量[物体]
 juggins	10	'dʒʌginz	n. 傻瓜
 juggle	5	dʒʌgl	vi. 玩戏法, 行骗, 篡改	vt. 耍弄, 歪曲, 篡改	n. 玩戏法, 魔术, 欺骗
-juggled	10	ˈdʒʌɡld	v. 歪曲( juggle的过去式和过去分词 ); 耍弄; 有效地组织; 尽力同时应付（两个或两个以上的重要工作或活动）
+juggled	5	ˈdʒʌɡld	v. 歪曲( juggle的过去式和过去分词 ); 耍弄; 有效地组织; 尽力同时应付（两个或两个以上的重要工作或活动）
 juggler	7	'dʒʌglә	n. 变戏法者, 行骗者
-jugglers	10	ˈdʒʌgləz	n. 玩杂耍的人( juggler的复数形式 ); 杂耍, 把戏
+jugglers	7	ˈdʒʌgləz	n. 玩杂耍的人( juggler的复数形式 ); 杂耍, 把戏
 jugglery	10	'dʒʌglәri	n. 戏法, 奇术, 欺诈	[法] 欺骗, 欺诈
-juggles	10	ˈdʒʌɡlz	v. 歪曲( juggle的第三人称单数 ); 耍弄; 有效地组织; 尽力同时应付（两个或两个以上的重要工作或活动）
-juggling	8	'dʒʌɡliŋ	a. 欺诈的；变戏法的；欺骗的
+juggles	5	ˈdʒʌɡlz	v. 歪曲( juggle的第三人称单数 ); 耍弄; 有效地组织; 尽力同时应付（两个或两个以上的重要工作或活动）
+juggling	5	'dʒʌɡliŋ	a. 欺诈的；变戏法的；欺骗的
 jughead	10	'dʒʌ^hed	n. 笨蛋, 傻瓜	[计] 标题列表程序
 juglandin	10	dʒu:^'lændin	胡桃定
 juglandoid	10	dʒu:^'lændɔid	胡桃素
@@ -1478,10 +1478,10 @@ juglansin	10	,dʒu:^'lænsin	胡桃素(蛋白质)
 juglomycin	10	dʒu:^lә'maisin	胡桃霉素
 juglone	10	dʒu:'^lәun	胡桃醌, 5-羟-1, 4-萘醌
 jugoslav	10	'ju:gəu'sla:v	n. & adj. 南斯拉夫人（的）
-jugs	10	dʒʌɡz	n. （有柄及小口的）水壶( jug的名词复数 )
+jugs	5	dʒʌɡz	n. （有柄及小口的）水壶( jug的名词复数 )
 jugula	10	'dʒʌ^jjlә	jugulum的复数
 jugular	8	'dʒʌgjulә	a. 咽喉的, 颈部的, 颈静脉的	n. 颈静脉
-jugulars	10	ˈdʒʌɡjuləz	n. 颈静脉( jugular的复数形式 )
+jugulars	8	ˈdʒʌɡjuləz	n. 颈静脉( jugular的复数形式 )	a. 咽喉的, 颈部的, 颈静脉的	n. 颈静脉
 jugulate	10	'dʒʌgjuleit	vt. 杀死, 扼杀, 陡止(疾病等)	[医] 顿挫, 陡止
 jugulated	10	'dʒʌgjʊleɪt	vt. 刎颈自尽；勒死；用严厉治疗法阻止
 jugulating	10	'dʒʌgjʊleɪt	vt. 刎颈自尽；勒死；用严厉治疗法阻止
@@ -1492,8 +1492,8 @@ juice up	3		使活跃
 juiced	9	dʒu:st	a. 有汁的,喝醉的
 juicehead	10	'dʒu:shed	n. 酒鬼
 juicer	8	'dʒu:sә	n. 榨汁器, 照明技师
-juices	10	dʒu:siz	n. 汁( juice的复数形式 ); 果汁; 胃液; 电
-juicier	10	ˈdʒu:si:ə	a. 多汁的( juicy的比较级 ); （提供丑闻等消息而）有趣的; 有吸引力的; 报酬丰厚的
+juices	3	dʒu:siz	n. 汁( juice的复数形式 ); 果汁; 胃液; 电
+juicier	5	ˈdʒu:si:ə	a. 多汁的( juicy的比较级 ); （提供丑闻等消息而）有趣的; 有吸引力的; 报酬丰厚的
 juicily	10	'dʒusili	adv. 多汁地
 juiciness	9	d'ʒu:sɪnəs	n. 多汁, 有趣
 juicio	10	d'ʒu:si:əʊ	[西]审问，审判，诉讼
@@ -1505,8 +1505,8 @@ jujutsu	10	dʒu:'dʒitsu:, -'dʒʌt-	n. (=jujitsu)柔术
 juke	8	dʒu:k	vt. 用假动作诱使
 juke-box	10	d'ʒu:kb'ɒks	n. 自动点唱机（小餐馆、酒吧等的投币选唱机）
 jukebox	6	'dʒu:kbɒks	n. 自动唱机
-jukeboxes	10	ˈdʒu:kbɔksiz	n. 自动唱片点唱机( jukebox的复数形式 )
-jukes	10	dʒu:ks	n. 一个假想的疾病、贫穷与犯罪数代相传的纽约家族
+jukeboxes	6	ˈdʒu:kbɔksiz	n. 自动唱片点唱机( jukebox的复数形式 )
+jukes	8	dʒu:ks	n. 一个假想的疾病、贫穷与犯罪数代相传的纽约家族
 juku	10	'dʒu:ku:	n. (在日本, 附属于正规学校的)为学生参加大学入学考试做准备的学校
 jul	8		七月
 jul.	7		n. 七月
@@ -1532,15 +1532,15 @@ july	1	dʒu:'lai	n. 七月
 jumbal	10	'dʒʌmbl	n. 薄脆小甜饼
 jumbie	10	'dʒʌmbi	n. <美方>鬼,幽灵
 jumble	5	dʒʌmbl	vi. 搀杂, 混杂	vt. 搞乱, 使混乱	n. 混乱, 薄饼
-jumbled	7		a. 乱七八糟的
-jumbles	10	ˈdʒʌmbəlz	n. 混杂( jumble的名词复数 ); （使）混乱; 使混乱; 使杂乱	v. 混杂( jumble的第三人称单数 ); （使）混乱; 使混乱; 使杂乱
-jumbling	10	ˈdʒʌmbəlɪŋ	v. 混杂( jumble的现在分词 ); （使）混乱; 使混乱; 使杂乱
+jumbled	5		a. 乱七八糟的
+jumbles	5	ˈdʒʌmbəlz	n. 混杂( jumble的名词复数 ); （使）混乱; 使混乱; 使杂乱	v. 混杂( jumble的第三人称单数 ); （使）混乱; 使混乱; 使杂乱
+jumbling	5	ˈdʒʌmbəlɪŋ	v. 混杂( jumble的现在分词 ); （使）混乱; 使混乱; 使杂乱
 jumbly	10	'dʒʌmbli	a. 混杂的
 jumbo	6	'dʒʌmbәu	n. 庞然大物	a. 巨大的
 jumboise	10	'dʒʌmbәjaiz	vt.[船](在艏艉间嵌装中段以) 扩大( 船体)
 jumboising	10	'dʒæmbɔisiŋ	加大尺度(指用嵌装和连接分段的方法使船体加长)
 jumbolter	10	'dʒʌm,bәultә	杆柱钻机, 锚杆钻机(钻孔和安装用)
-jumbos	10	ˈdʒʌmbəuz	n. 庞大的, 巨大的( jumbo的复数形式 )
+jumbos	6	ˈdʒʌmbəuz	n. 庞大的, 巨大的( jumbo的复数形式 )
 jumbuck	10	'dʒʌmbʌk	n. (澳洲)羊,绵羊
 jumby	10	'dʒʌmbi	n. <美方>鬼,幽灵
 jump	2	dʒʌmp	n. 跳跃, 跳动, 暴涨, 惊跳	vt. 跳跃, 跃过, 突升, 使跳跃	vi. 跳跃, 跳, 跳动, 暴涨	[计] 转移, 跳转
@@ -1579,10 +1579,10 @@ jump-start	10	'dʒʌmpstɑ:t	v. 起动, 发动
 jump-starting	10	dʒʌmp ˈstɑ:tiŋ	v. 起动, 发动( jump-start的现在分词 )
 jumped-up	7	'dʒʌmptʌp	a. 勿忙拼凑的, 突然发迹的
 jumper	5	'dʒʌmpә	n. 跳跃者, 工作服	[计] 跳线连接器, 跳接器
-jumpers	10	d'ʒʌmpəz	n. 无袖套衫( jumper的复数形式 ); 针织套衫; 跳跃者; 跳跃的马
+jumpers	5	d'ʒʌmpəz	n. 无袖套衫( jumper的复数形式 ); 针织套衫; 跳跃者; 跳跃的马
 jumpily	10	'dʒʌmpili	adv. 跳跃地, 易变动地
 jumpiness	10	ˊdʒʌmpinis	n. 跳动;易变;神精质
-jumping	6	'dʒʌmpiŋ	a. 跳跃的
+jumping	2	'dʒʌmpiŋ	a. 跳跃的
 jumping-off	10	'dʒʌmpiŋ'ɔf	n. <美>边远地区,文明终结,世界尽头,起点
 jumpmaster	10	'dʒʌmpmɑ:stә	n. 跳伞长
 jumpshot	10	d'ʒʌmpʃət	n. [篮球]跳投
@@ -1595,7 +1595,7 @@ junction	3	'dʒʌŋkʃәn	n. 连接, 会合处, 交叉点	[医] 接[合]处, 接
 junctura	10	'dʒʌŋktʃәrә	结合, 接合, 关节
 junctural	10	'dʒʌŋktʃərәl	a. [语]音渡的
 juncture	6	'dʒʌŋktʃә	n. 接合, 连接, 接缝
-junctures	10	ˈdʒʌŋktʃəz	n. 时刻, 关键时刻( juncture的复数形式 ); 接合点
+junctures	6	ˈdʒʌŋktʃəz	n. 时刻, 关键时刻( juncture的复数形式 ); 接合点
 june	1	dʒu:n	n. 六月
 june bug	4	dʒu:n bʌɡ	n. <美>（昆）六月鳃金龟, 绿花金鱼
 juneau	10	'dʒu:nәu	n. 朱诺（美国阿拉斯加州的首府）
@@ -1610,7 +1610,7 @@ jungle cock	5	ˈdʒʌŋɡl kɔk	公原鸡
 jungle gym	4	ˈdʒʌŋɡl dʒim	n. 攀玩架, 又称“猴架儿”。; 爬杆
 jungle hen	4	ˈdʒʌŋɡl hen	雌性原鸡
 jungled	10	d'ʒʌŋɡld	榛榛
-jungles	10	ˈdʒʌŋɡlz	n. （热带）丛林( jungle的复数形式 ); 丛林音乐(20 世纪 90 年代初发端于英国的一种流行快步舞曲
+jungles	4	ˈdʒʌŋɡlz	n. （热带）丛林( jungle的复数形式 ); 丛林音乐(20 世纪 90 年代初发端于英国的一种流行快步舞曲
 jungli	10	'dʒæŋgli	n. 丛林中的居民
 jungly	9	'dʒʌŋgli	a. 丛林的
 junior	3	'dʒu:njә	n. 年少者, 地位较低者, 大学三年级学生	a. 年少的, 下级的, 后进的
@@ -1626,7 +1626,7 @@ junior technician	4		（英国空军）初级技师
 juniorate	10	'dʒu:njәreit	n. [宗](耶稣会等为欲取得教士资格的人员所设的) 两年制预修班, 开办两年制预修班的学院
 juniority	10	.dʒu:n'jɒriti	n. 年少, 辈分在后	[法] 年幼, 幼子继承权
 juniper	6	'dʒu:nipә	n. 杜松属	[医] 杜松[实]
-junipers	10	ˈdʒu:nipəz	n. 刺柏属丛木或树木( juniper的复数形式 )
+junipers	6	ˈdʒu:nipəz	n. 刺柏属丛木或树木( juniper的复数形式 )
 junk	4	dʒʌŋk	n. 垃圾, 乌七八糟的东西, 舢板	[计] 清除
 junk art	4	dʒʌŋk ɑ:t	废料艺术；废品艺术；废品站
 junk artist	4	dʒʌŋk ˈɑ:tist	n. 废料艺术家
@@ -1636,23 +1636,23 @@ junk food	4	dʒʌŋk fu:d	n. 垃圾食品, 无营养食品
 junk heap	4		破旧汽车
 junk mail	4		邮寄宣传品
 junk sculpture	4	dʒʌŋk ˈskʌlptʃə	废品雕塑（利用金属片、碎玻璃、木块、胶块等材料）
-junked	9	dʒʌŋkt	v. 丢弃, 废弃( junk的过去式和过去分词 )
-junker	9	'dʒʌŋkә	n. 吸食麻药者, 破汽车
-junkers	8		n. (Junkers)人名；(德、法)容克斯	容克
+junked	4	dʒʌŋkt	v. 丢弃, 废弃( junk的过去式和过去分词 )
+junker	4	'dʒʌŋkә	n. 吸食麻药者, 破汽车
+junkers	4		n. (Junkers)人名；(德、法)容克斯	容克
 junket	7	'dʒʌŋkit	vi. 用公费游山玩水, 设宴	vt. 宴请	n. 凝乳食品, 用公费游山玩水, 宴请
 junketeer	10	.dʒʌŋki'tiә	n. 用公费游山玩水的人
 junketing	10	'dʒʌŋkitiŋ	n. 宴请,旅游
-junkets	10	ˈdʒʌŋkɪts	n. <非正>公费旅游( junket的名词复数 ); （旧时流行的）乳冻甜食, 凝乳甜食
+junkets	7	ˈdʒʌŋkɪts	n. <非正>公费旅游( junket的名词复数 ); （旧时流行的）乳冻甜食, 凝乳甜食
 junkie	6	'dʒʌŋki	n. 有毒瘾者, 废旧品商人
-junkies	10	d'ʒʌŋkɪz	n. 吸海洛因的成瘾者( junkie的复数形式 ); 吸毒者( junky的复数形式 )
-junking	10	ˈdʒʌŋkiŋ	n. <美><非正>报废	v. 丢弃, 废弃( junk的现在分词 )
+junkies	8	d'ʒʌŋkɪz	n. 吸海洛因的成瘾者( junkie的复数形式 ); 吸毒者( junky的复数形式 )
+junking	4	ˈdʒʌŋkiŋ	n. <美><非正>报废	v. 丢弃, 废弃( junk的现在分词 )
 junkman	9	'dʒʌŋkmәn	n. 拾废铁者, 拾破烂者
-junks	10	dʒʌŋks	n. 废旧物品, 破烂物( junk的名词复数 ); 中国式平底帆船	v. 丢弃, 废弃( junk的第三人称单数 )
+junks	4	dʒʌŋks	n. 废旧物品, 破烂物( junk的名词复数 ); 中国式平底帆船	v. 丢弃, 废弃( junk的第三人称单数 )
 junky	8	'dʒʌŋki	n. 吸海洛因成瘾者, 吸毒的人, 毒品贩子, 废旧品商人
 junkyard	7	'dʒʌŋkjɑ:d	n. 废品旧货栈
 juno	9	'dʒu:nәu	n. 朱诺(罗马神话中天后)
 junta	7	'dʒʌntә	n. 以武力政变上台的(军)政府, 私党, 阴谋小集团, 政务会
-juntas	10	ˈhʊntəz	n. 以武力政变上台的军阀( junta的名词复数 )
+juntas	7	ˈhʊntəz	n. 以武力政变上台的军阀( junta的名词复数 )
 junto	9	'dʒʌntәu	n. 私党, 秘密结社, 阴谋团体
 juntos	10	ˈdʒʌntəuz	n. 政治集团( junto的名词复数 )
 jupe	10	dʒu:p	n. 上衣, 胸衣, 女裙
@@ -1672,16 +1672,16 @@ jurimetricist	10	,dʒjәri'metrisist	n. 法律统计学家
 jurisconsult	10	.dʒuәris'kɒnsʌlt	n. 法学家	[法] 法学学者
 jurisdiction	3	.dʒuәris'dikʃәn	n. 司法权, 审判权, 管辖权	[经] 法律管辖权, 审判权
 jurisdictional	7	.dʒuәris'dikʃәnәl	a. 司法权的, 裁决权的, 管辖权的	[法] 司法权的, 裁判权的, 管辖权的
-jurisdictions	10	ˌdʒuərisˈdikʃənz	n. 司法权( jurisdiction的复数形式 ); 裁判权; 管辖区域; 管辖范围
+jurisdictions	3	ˌdʒuərisˈdikʃənz	n. 司法权( jurisdiction的复数形式 ); 裁判权; 管辖区域; 管辖范围
 jurisprudence	6	.dʒuәris'pru:dәns	n. 法律学, 法律体系	[医] 法学, 法律学
 jurisprudent	10	.dʒuәris'pru:dәnt	a. 精通法律学的	n. 法律学家, 法律学者
 jurisprudential	8	-'denʃәl	a. 法律学的, 法律学上的	[法] 法学上的, 法理学的
 jurist	7	'dʒuәrist	n. 法学家, 法律学者, 法律著作家	[法] 法学家, 律师, 法官
 juristic	10	dʒuә'ristik	a. 法律的, 法理学的	[法] 法律的, 法学的, 法科的
 juristical	10	dʒuә'ristikәl	a. 法律的, 法理学的
-jurists	10	d'ʒʊərɪsts	n. 法理学家( jurist的复数形式 )
+jurists	7	d'ʒʊərɪsts	n. 法理学家( jurist的复数形式 )	n. 法学家, 法律学者, 法律著作家	[法] 法学家, 律师, 法官
 juror	4	'dʒuәrә	n. 陪审员, 审查委员	[法] 陪审员, 陪审官, 宣誓者
-jurors	10	d'ʒʊərəz	n. 陪审员, 陪审团成员( juror的复数形式 ); 审查委员
+jurors	4	d'ʒʊərəz	n. 陪审员, 陪审团成员( juror的复数形式 ); 审查委员
 jury	2	'dʒuәri	n. 陪审团, 评判委员会	a. 应急的
 jury duty	2		陪审义务；参与陪审期
 jury service	2		陪审服务
@@ -1708,7 +1708,7 @@ just my luck	3		偏偏就是这样倒霉
 just now	1		刚刚
 just on	1		差不多
 just right	1	dʒʌst rait	恰好, 正好; 不失毫厘; 不差毫发; 初写黄庭
-just saying	4		说完观点后用来表示不打算为其辩护或提供理由的口头语
+just saying	1		说完观点后用来表示不打算为其辩护或提供理由的口头语
 just so	1		正是如此
 just the job	1		正是需要的东西
 just the reverse	3		恰恰相反,正好相反
@@ -1721,7 +1721,7 @@ just-ended	10	'dʒʌstendid	adj. 刚刚结束的
 juste-milieu	10	'ʒju:stmi:'lj\\\\:	n. <法> 中庸之道(=golden mean)
 justfication	10	,dʒʌstifi'keiʃәn	认为有道理, 有理由, 证明是对的
 justice	2	'dʒʌstis	n. 正义, 公平, 公正, 正确, 司法, 审判
-justices	10	d'ʒʌstɪsɪz	n. 正义( justice的复数形式 ); 公正; 法律制裁; 司法
+justices	2	d'ʒʌstɪsɪz	n. 正义( justice的复数形式 ); 公正; 法律制裁; 司法
 justiceship	10	'dʒʌstisʃip	n. 法官的职位/任期	[法] 法官的任期, 法官的职位, 法官的作用
 justiciability	10	,dʒʌ,stiʃiə'biləti	n. 可诉性；可否审理；可审判性（justiciable的名词形式）
 justiciable	9	dʒʌs'tiʃiәbl	a. 可在法庭裁决的	[法] 可受法院裁判的, 受法院管辖的
@@ -1731,13 +1731,13 @@ justifiability	10	,dʒʌstifaiә'bilәti	n. 正当, 可辩解性	[法] 有理, �
 justifiable	6	'dʒʌstifaiәbl	a. 可辩解的, 可证明的, 有理的	[法] 正当的, 不可非议的, 可办明的
 justifiably	6	dʒʌstɪ'faɪəblɪ	adv. 无可非议地
 justification	3	.dʒʌstifi'keiʃәn	n. 辩护, 证明正当, 释罪	[计] 调整
-justifications	10	dʒʌstɪfɪ'keɪʃnz	n. 正当的理由, 辩解的理由( justification的复数形式 )
+justifications	3	dʒʌstɪfɪ'keɪʃnz	n. 正当的理由, 辩解的理由( justification的复数形式 )
 justificatory	9	'dʒʌstifikeitəri	a. 认为正当的, 辩解的, 辩明的	[法] 认为正当的, 办明的, 辩护的
-justified	6		a. 有道理的, 合乎情理的	[计] 两端对齐的
+justified	2		a. 有道理的, 合乎情理的	[计] 两端对齐的
 justifier	10	'dʒʌstifaiә	n. 辩护者, 辩解者	[法] 辩明者, 证明者, 提出充分法律依据者
-justifies	10	ˈdʒʌstifaiz	v. 证明…有理( justify的第三人称单数 ); 为…辩护; 对…作出解释; 为…辩解（或辩护）
+justifies	2	ˈdʒʌstifaiz	v. 证明…有理( justify的第三人称单数 ); 为…辩护; 对…作出解释; 为…辩解（或辩护）
 justify	2	'dʒʌstifai	vt. 替...辩护, 证明	vi. 证明合法	[计] 段落重排, 两端对齐
-justifying	9		活字整理
+justifying	2		活字整理
 justin	6	'dʒʌstin	n. 贾斯廷（男子名）
 justine	8	dʒә'sti:n	n. 贾丝廷（女子名, 等于Justina）
 justinian	8		n. 东罗马帝国皇帝
@@ -1750,10 +1750,10 @@ jut-jawed	10	d'ʒʌtdʒ'ɔ:d	adj. 下巴突出的
 jute	8	dʒu:t	n. 朱特人, 朱特族, 黄麻	[医] 黄麻
 jutka	10	'dʒʌtkә	n. (印度南部)单驾双轮轻便马车
 jutland	9	'dʒʌtlәnd	n. 日德兰半岛(北欧的半岛)
-juts	10	dʒʌts	v. （使）突出( jut的第三人称单数 ); 伸出; （从…）突出; 高出
-jutted	10	dʒʌtid	v. （使）突出( jut的过去式和过去分词 ); 伸出; （从…）突出; 高出
+juts	6	dʒʌts	v. （使）突出( jut的第三人称单数 ); 伸出; （从…）突出; 高出
+jutted	6	dʒʌtid	v. （使）突出( jut的过去式和过去分词 ); 伸出; （从…）突出; 高出
 jutter	10	'dʒʌtә	震动, 摇动
-jutting	8	dʒʌtɪŋ	v. （使）突出( jut的现在分词 ); 伸出; （从…）突出; 高出
+jutting	6	dʒʌtɪŋ	v. （使）突出( jut的现在分词 ); 伸出; （从…）突出; 高出
 jutty	10	'dʒʌti	n. (=jetty)防波堤, 码头
 juvenal	9	'dʒu:vәnəl	a. 羽毛未丰的, 雏鸟的
 juvenescence	10	,dʒu:vi'nesns	n. 年轻, 变年轻
@@ -1773,11 +1773,11 @@ juverimicin	10	,dʒu:vәri'maisin	幼霉素
 juvie	10	'dʒu:vi	n. (=juvey)少年罪犯(管教所), 失足青年
 juxtaglomerular	10	,dʒʌkstә,^lɔ'merulә	a. [生理]近肾小球的
 juxtapose	6	.dʒʌkstә'pәuz	vt. 并置, 并列	[法] 使连接, 毗连, 并列
-juxtaposed	8	ˌdʒʌkstəˈpəʊzd	v. 把…并列, 把…并置, 把…放在另一个旁边( juxtapose的过去式和过去分词 )
-juxtaposes	10	ˌdʒʌkstəˈpəʊziz	v. 把…并列, 把…并置, 把…放在另一个旁边( juxtapose的第三人称单数 )
-juxtaposing	10	ˌdʒʌkstəˈpəʊzɪŋ	v. 把…并列, 把…并置, 把…放在另一个旁边( juxtapose的现在分词 )
+juxtaposed	6	ˌdʒʌkstəˈpəʊzd	v. 把…并列, 把…并置, 把…放在另一个旁边( juxtapose的过去式和过去分词 )
+juxtaposes	6	ˌdʒʌkstəˈpəʊziz	v. 把…并列, 把…并置, 把…放在另一个旁边( juxtapose的第三人称单数 )
+juxtaposing	6	ˌdʒʌkstəˈpəʊzɪŋ	v. 把…并列, 把…并置, 把…放在另一个旁边( juxtapose的现在分词 )
 juxtaposition	6	.dʒʌkstәpә'ziʃәn	n. 并排, 并置, 并列	[医] 并列, 并置, 对合
-juxtapositions	10	ˌdʒʌkstəpəˈzɪʃənz	n. 并置, 并列( juxtaposition的复数形式 )
+juxtapositions	6	ˌdʒʌkstəpəˈzɪʃənz	n. 并置, 并列( juxtaposition的复数形式 )
 ]=])
 B("jv", [=[
 jvc	9		n. 日本胜利公司

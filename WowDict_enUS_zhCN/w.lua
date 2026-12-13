@@ -17,7 +17,7 @@ wabbly	10	'wɔbli	a. 摆动的, 不稳定的
 wacc	5		abbr. 加权平均资金成本（Weighted Average Cost of Capital）
 wack	9	wæk	n. 古怪的人, 怪人, 朋友
 wacke	10	'wækә	n. 玄武土, 玄砂石
-wackier	10	ˈwæki:ə	a. 古怪的, 反常的, 疯疯癫癫的( wacky的比较级 )
+wackier	6	ˈwæki:ə	a. 古怪的, 反常的, 疯疯癫癫的( wacky的比较级 )
 wackiness	9		n. wacky的变形
 wacko	7	'wækәj	a. 古怪的, 发疯的
 wacky	6	'wæki	a. 古怪的
@@ -25,15 +25,15 @@ waco	9	'weikәj	abbr. 世界空运组织（World Air Cargo Organization）
 wad	6	wɒd	n. 小软团, 小软块, 一卷, 填料, 大量	vt. 揉成一团, 填塞
 wadable	10	'weidәbl	a. 可涉水过的
 wadcutter	10	'wɔdkʌtә	冲孔型弹丸
-wadded	8		vt. 使成一团（wad的过去式与过去分词形式）
+wadded	6		vt. 使成一团（wad的过去式与过去分词形式）	n. 小软团, 小软块, 一卷, 填料, 大量	vt. 揉成一团, 填塞
 waddell	8		沃德尔（人名）
 waddie	10	'wɔdi	n. 牧童, 牛仔
-wadding	9	'wɒdiŋ	n. 软填料, 填塞物, 填絮, 小软团	[医] 填塞, 填料, 填塞物
+wadding	6	'wɒdiŋ	n. 软填料, 填塞物, 填絮, 小软团	[医] 填塞, 填料, 填塞物
 waddington	7		n. (Waddington)人名；(英)沃丁顿
 waddle	7	'wɔdl	vi. 摇摇摆摆地走, 蹒跚而行	n. 蹒跚
-waddled	10	ˈwɔdld	v. （像鸭子一样）摇摇摆摆地走( waddle的过去式和过去分词 )
-waddles	10	ˈwɔdlz	v. （像鸭子一样）摇摇摆摆地走( waddle的第三人称单数 )
-waddling	10	ˈwɔdlɪŋ	v. （像鸭子一样）摇摇摆摆地走( waddle的现在分词 )
+waddled	7	ˈwɔdld	v. （像鸭子一样）摇摇摆摆地走( waddle的过去式和过去分词 )
+waddles	7	ˈwɔdlz	v. （像鸭子一样）摇摇摆摆地走( waddle的第三人称单数 )
+waddling	7	ˈwɔdlɪŋ	v. （像鸭子一样）摇摇摆摆地走( waddle的现在分词 )
 waddy	10	'wɒdi	n. 棍棒, 手杖, 牧工	vt. 用棍棒打
 wade	5	weid	vi. 跋涉	vt. 涉水	n. 跋涉, 浅滩
 wade across	5		跋涉通过,趟水穿过
@@ -42,19 +42,19 @@ wade into	5		猛烈攻击
 wade through	5		跋涉通过,趟水穿过,吃力地通过,费力地读完
 wade-in	10	'weidin	n. (黑人为抗议种族歧视而在白人专用的海滩或游泳池举行的)涉水示威
 wadeable	10	'weidәbl	a. 可涉水过的
-waded	10	weidid	v. （从水、泥等）蹚, 走过, 跋( wade的过去式和过去分词 )
+waded	5	weidid	v. （从水、泥等）蹚, 走过, 跋( wade的过去式和过去分词 )
 wadeite	10	'weidait	钾钙板锆石
 wader	7	'weidә	n. 涉水者, 涉禽, 高统防水长靴
-waders	10	'weɪdəz	n. 长统防水胶靴; 跋涉者, 涉禽类, 钓鱼用的防水长靴( wader的复数形式 )
-wades	10	weidz	v. （从水、泥等）蹚, 走过, 跋( wade的第三人称单数 )
+waders	7	'weɪdəz	n. 长统防水胶靴; 跋涉者, 涉禽类, 钓鱼用的防水长靴( wader的复数形式 )
+wades	5	weidz	v. （从水、泥等）蹚, 走过, 跋( wade的第三人称单数 )
 wadi	8	'wɒdi	n. 干河床, 河道, 干谷, 流经干谷的溪流
 wadies	10	'wɒdi:z	n. 干谷( wady的名词复数 )
-wading	8	'weidiŋ	a. 涉水的
-wadis	10	'wɒdɪz	n. 干涸河道( wadi的复数形式 ); 旱谷; 溪流; 多岩石的干涸河床
+wading	5	'weidiŋ	a. 涉水的
+wadis	8	'wɒdɪz	n. 干涸河道( wadi的复数形式 ); 旱谷; 溪流; 多岩石的干涸河床
 wadmal	10	'wɔdmәl	n. (旧时不列颠诸岛和北欧乡下人穿的) 瓦德麦尔呢
 wadmol	10	'wɔdməl	n. 【纺织业】瓦德麦尔呢(重厚拉毛粗纺毛织物)
 wadna	10	'wɑ:dnә	<苏格兰> = would not
-wads	10	wɔdz	n. 一卷( wad的名词复数 ); 一叠; 小块软物; <美><口>大量（尤指金钱）
+wads	6	wɔdz	n. 一卷( wad的名词复数 ); 一叠; 小块软物; <美><口>大量（尤指金钱）
 wadset	10	'wɔdset	vt.[律]抵押, 典当
 wadsetter	10	'wɔd,setə	n. 抵押人, 典当人; 承受抵押者, 受押权人
 wadsworth	9		沃兹沃思
@@ -64,20 +64,20 @@ waesucks	10	'weisʌks	int. <苏格兰>[表示悲痛、遗憾]哎呀,唉(亦作wa
 wafer	6	'weifә	n. 薄酥饼, 圣饼, 晶片, 圆片, 干胶片	vt. 用干胶片封	[计] 圆片
 wafer-thin	10	ˈweɪfə θin	a. 极薄的, 很薄的
 waferer	10	'weɪfərər	压片机, 切片机
-wafers	10	ˈweɪfəz	n. 封信条( wafer的复数形式 ); 薄脆饼; <电>薄片; 圣饼
+wafers	6	ˈweɪfəz	n. 封信条( wafer的复数形式 ); 薄脆饼; <电>薄片; 圣饼
 wafery	10	'weifәri	a. 像薄饼似的, 极薄的
 waff	10	wɑ:f, wæf	(作为信号的)挥动, 流浪汉, 没有价值的
 waffie	10	'wɑ:fi	n. <苏格兰>流浪者,漂泊者
 waffle	6	'wɒfl	vi. 胡扯, 闲聊	n. 华夫饼干, 胡扯	[计] Waffle程序
-waffled	10	ˈwɔfəld	v. 讲或写冗长而无意义的话, 唠叨( waffle的过去式和过去分词 )
-waffles	10	ˈwɔfəlz	n. 蛋奶烘饼( waffle的名词复数 ); 华夫饼; 无聊话; 含糊的话	v. 讲或写冗长而无意义的话, 唠叨( waffle的第三人称单数 )
+waffled	6	ˈwɔfəld	v. 讲或写冗长而无意义的话, 唠叨( waffle的过去式和过去分词 )
+waffles	6	ˈwɔfəlz	n. 蛋奶烘饼( waffle的名词复数 ); 华夫饼; 无聊话; 含糊的话	v. 讲或写冗长而无意义的话, 唠叨( waffle的第三人称单数 )
 wafflestompers	10	'wɔfl,stɔmpәz	[复] n.宽底旅行鞋
-waffling	9	ˈwɔfəlɪŋ	v. 讲或写冗长而无意义的话, 唠叨( waffle的现在分词 )
+waffling	6	ˈwɔfəlɪŋ	v. 讲或写冗长而无意义的话, 唠叨( waffle的现在分词 )
 waft	6	wɑ:ft	vt. 随风传送, 使飘荡	vi. 飘荡	n. 吹拂, 飘荡
 waftage	10	'wɑ:ftidʒ	n. 随风传送, 飘荡
-wafted	10	wɑ:ftid	v. 吹送, 飘送, （使）浮动( waft的过去式和过去分词 )
-wafting	10	wɑ:ftɪŋ	v. 吹送, 飘送, （使）浮动( waft的现在分词 )
-wafts	10	wɑ:fts	n. 空中飘来的气味, 一阵气味( waft的名词复数 ); 摇转风扇	v. 吹送, 飘送, （使）浮动( waft的第三人称单数 )
+wafted	6	wɑ:ftid	v. 吹送, 飘送, （使）浮动( waft的过去式和过去分词 )
+wafting	6	wɑ:ftɪŋ	v. 吹送, 飘送, （使）浮动( waft的现在分词 )
+wafts	6	wɑ:fts	n. 空中飘来的气味, 一阵气味( waft的名词复数 ); 摇转风扇	v. 吹送, 飘送, （使）浮动( waft的第三人称单数 )
 wafture	10	'wɑ:ftʃә, 'wæf-	飘荡[浮], 飘送
 wag	6	wæg	vt. 摇摆, 摇动, 饶舌	vi. 摆动, 喋喋不休	n. 摇摆, 爱说笑打趣的人
 wage	2	weidʒ	n. 工资, 报应, 报偿	vt. 开展, 进行	vi. 进行
@@ -89,29 +89,29 @@ wage war on	2		对…开战
 wage war upon	2		对...进行战争, 向...开战
 wage-earner	10	'weɪdʒ'ɜ:nər	n. 工薪族, 工薪阶层（者）, 靠工资生活的人
 wage-fund	10	'weidʒfʌnd	n. 工资基金	[法] 工资基金
-waged	9		a. 有职业的；有工作的；支付工资的
+waged	2		a. 有职业的；有工作的；支付工资的
 wageless	10	'weɪdʒlɪs	a. wage的变形；无工资收入的, 无工资的
 wager	7	'weidʒә	n. 赌注, 赌博, 赌物	vt. 下赌注, 向...保证	vi. 打赌
-wagered	10	ˈweɪdʒəd	v. 在（某物）上赌钱, 打赌( wager的过去式和过去分词 ); 保证, 担保
-wagering	9	ˈweɪdʒərɪŋ	v. 在（某物）上赌钱, 打赌( wager的现在分词 ); 保证, 担保
-wagers	10	ˈweɪdʒəz	n. 赌注, 用钱打赌( wager的名词复数 )	v. 在（某物）上赌钱, 打赌( wager的第三人称单数 ); 保证, 担保
+wagered	7	ˈweɪdʒəd	v. 在（某物）上赌钱, 打赌( wager的过去式和过去分词 ); 保证, 担保
+wagering	7	ˈweɪdʒərɪŋ	v. 在（某物）上赌钱, 打赌( wager的现在分词 ); 保证, 担保
+wagers	7	ˈweɪdʒəz	n. 赌注, 用钱打赌( wager的名词复数 )	v. 在（某物）上赌钱, 打赌( wager的第三人称单数 ); 保证, 担保
 wageworker	10	'weidʒ,w\\\\:kә(r)	n. 工人,劳动者,靠工资为生的人
-wagged	10	wæɡd	v. （使）摇动, 摇摆( wag的过去式和过去分词 )
+wagged	6	wæɡd	v. （使）摇动, 摇摆( wag的过去式和过去分词 )
 waggeries	10	ˈwæɡəriz	n. 滑稽( waggery的名词复数 )
 waggery	10	'wægәri	n. 开玩笑, 玩弄恶作剧, 诙谐, 笑话
-wagging	9		a. 摇动的, 摆动的
+wagging	6		a. 摇动的, 摆动的
 waggish	9	'wægiʃ	a. 爱开玩笑的, 诙谐的
 waggishly	10	'wæɡiʃ	adv. waggish（滑稽的, 诙谐的）的变形
 waggle	7	'wægl	v. (使)不停地来回摇动, 摇摆	n. 摇动, 摇摆
-waggled	10	ˈwægəld	v. <口>来回摇摆( waggle的过去式和过去分词 )
-waggles	10	ˈwægəlz	v. <口>来回摇摆( waggle的第三人称单数 )
-waggling	10	'wæɡlɪŋ	v. <口>来回摇摆( waggle的现在分词 )
+waggled	7	ˈwægəld	v. <口>来回摇摆( waggle的过去式和过去分词 )
+waggles	7	ˈwægəlz	v. <口>来回摇摆( waggle的第三人称单数 )
+waggling	7	'wæɡlɪŋ	v. <口>来回摇摆( waggle的现在分词 )
 waggly	10	'wæ^li	摇摇晃晃的
 waggon	7		n. 运货车, 四轮运货马车, (英)铁路货车, 流动服务车, 小型客车, 囚车, 童车
 waggonage	10	'wæ^әnidʒ	n. <主英> = wagonage
 waggoner	10	'wægənɚ	n. 御夫（星）座	[人名] 瓦戈纳
 waggonette	10	wæ^ә'net	n. <主英> = wagonette
-waging	10	weidʒɪŋ	v. 开始( wage的现在分词 ); 发动; 进行; 继续（战争、战斗等）
+waging	2	weidʒɪŋ	v. 开始( wage的现在分词 ); 发动; 进行; 继续（战争、战斗等）
 wagner	5	'wæ^nә	[电] 瓦格纳接地法
 wagnerian	8	vɑ:^'niәriәn	(德国歌剧家、作曲家)瓦格纳作风的, 作曲家瓦格纳的崇拜者[门徒]
 wagon	4	'wægәn	n. 四轮马车, 货车	[法] 囚车, 马车, 运货车
@@ -124,11 +124,11 @@ wagoner	10	'wægәnә	n. 运货马车车夫, 御夫(星)座, 北斗七星
 wagonette	10	wæ^ә'net	n. (有两排面对面座位的)四轮游览轻便马车
 wagonlit	10	ˊvægɒːnˊliː	n. 欧洲大陆铁路的卧车
 wagonload	9	ˈwægənləʊd	n. 运货马车载荷, 货车载荷
-wagons	10	ˈwæɡənz	n. 四轮的运货马车( wagon的复数形式 ); <英>铁路货车; <美>小手推车
-wags	10	'wæɡz	abbr. weighted agreement scores 加权的协议分数	v. （使）摇动, 摇摆( wag的第三人称单数 )
+wagons	4	ˈwæɡənz	n. 四轮的运货马车( wagon的复数形式 ); <英>铁路货车; <美>小手推车
+wags	6	'wæɡz	abbr. weighted agreement scores 加权的协议分数	v. （使）摇动, 摇摆( wag的第三人称单数 )
 wagsome	10	'wæ^sәm	a. 爱开玩笑的, 滑稽的
 wagtail	9	'wægteil	n. 鹩凫
-wagtails	10	ˈwæɡteilz	n. 一种鸟( wagtail的复数形式 )
+wagtails	9	ˈwæɡteilz	n. 一种鸟( wagtail的复数形式 )	n. 鹩凫
 wah	8		abbr. 在家工作（Work at Home）；哇音效果器
 wah-wah	10	ˈwɑ: wɑ:	n. （铜管乐器开或闭所发出的）哇音；（电子乐器, 尤指电吉他的）哇音
 wahabi	9		（伊斯兰教）瓦哈比教派的教徒
@@ -137,14 +137,14 @@ wahine	10	wɑ:'hi:nei	n. (夏威夷)玻利尼西亚妇女, 太太
 wahoo	8	wɑ:'hu:; 'wɑ:hu:	[医] 美[紫]卫矛
 waif	7	weif	n. 无家可归者, 无主物, 飘流物, 流浪者, 信号旗
 waiflike	9		身材瘦小的
-waifs	10	'weɪfs	n. 无家可归的人( waif的复数形式 ); 流浪儿; 无主的东西或动物; （海上）漂流物
+waifs	7	'weɪfs	n. 无家可归的人( waif的复数形式 ); 流浪儿; 无主的东西或动物; （海上）漂流物
 waikiki	10	'waiki,ki:; ,waiki'ki:	n. 威基基海滩（美国夏威夷州）
 wail	5	weil	n. 恸哭, 哀号, 嚎啕, 呼啸(声)	vi. 恸哭, 呼啸, 悲叹, 哀号, 嚎啕
-wailed	10	weild	v. 哭叫, 哀号( wail的过去式和过去分词 )
+wailed	5	weild	v. 哭叫, 哀号( wail的过去式和过去分词 )
 wailer	10	'weɪlər	哀悼者, 恸哭者
 wailful	10	'weilful	a. 悲恸的, 悲叹的, 发出哀怨声的
-wailing	8	weilɪŋ	v. 哭叫, 哀号( wail的现在分词 ); 沱
-wails	10	weilz	n. 痛哭, 哭声( wail的名词复数 )	v. 哭叫, 哀号( wail的第三人称单数 )
+wailing	5	weilɪŋ	v. 哭叫, 哀号( wail的现在分词 ); 沱
+wails	5	weilz	n. 痛哭, 哭声( wail的名词复数 )	v. 哭叫, 哀号( wail的第三人称单数 )
 wain	9	wein	n. 四轮运货马车, 北斗七星
 wainable	10	'weinәbl	a. <废>(土地等)可耕种的,可耕作的
 wainage	10	'weinidʒ	n. [总称](封建时代的)农耕工具
@@ -152,7 +152,7 @@ wainrope	10	'weinrәjp	n. <罕>(用以拉四轮运货马车等的)大车绳索
 wainscot	9	'weinskәt	n. 护壁板, 墙裙	vt. 装上护壁板
 wainscoted	10	ˈweɪnskətid	v. 用护墙板装饰( wainscot的过去式和过去分词 )
 wainscoting	9	'weinskәtiŋ	n. 壁板料, 壁板
-wainscots	10	ˈweɪnskəts	n. （尤指装有护壁板的）墙壁下段( wainscot的复数形式 )
+wainscots	9	ˈweɪnskəts	n. （尤指装有护壁板的）墙壁下段( wainscot的复数形式 )
 wainwright	7	'weinrait	n. 四轮运货马车修造工
 wair	10	weә(r)	n. 陶器, 器皿
 waist	4	weist	n. 腰部, 腰	[医] 腰
@@ -163,17 +163,17 @@ waist deep	4		高腰地
 waist high	4		高达腰部的
 waist pack	4		n. 腰包
 waistband	7	'weistbænd	n. 腰带, 束腰带
-waistbands	10	ˈweistbændz	n. 腰带, 束腰带( waistband的复数形式 )
+waistbands	7	ˈweistbændz	n. 腰带, 束腰带( waistband的复数形式 )
 waistbelt	10	'weistbelt	n. 腰带, 束腰带
 waistcloth	10	'weistklɒθ	n. 腰布
 waistcoat	6	'weistkәut	n. 西装背心, 马甲
 waistcoating	10	'weist,kəutiŋ	n. 西装背心衣料
-waistcoats	10	ˈweskɪts	n. 马甲, 西装背心( waistcoat的复数形式 )
+waistcoats	6	ˈweskɪts	n. 马甲, 西装背心( waistcoat的复数形式 )
 waister	10	'weistə	n. 船中部水手
 waisting	10	'weistiŋ	作妇女胸衣或背心用的料子
 waistline	7	'weistlain	n. 腰围	[医] 腰围
-waistlines	10	ˈweɪstˌlaɪnz	n. 腰围( waistline的复数形式 ); （衣服的）腰身部分
-waists	10	weists	n. 腰( waist的复数形式 ); （衣服的）腰部; 有…腰身的; 中间凹入的部分
+waistlines	7	ˈweɪstˌlaɪnz	n. 腰围( waistline的复数形式 ); （衣服的）腰身部分
+waists	4	weists	n. 腰( waist的复数形式 ); （衣服的）腰部; 有…腰身的; 中间凹入的部分
 wait	1	weit	n. 等待, 等候	vt. 等候, 期待, 延缓, 伺候, 推迟	vi. 等, 等候, 耽搁, 伺候用餐	[计] 等待
 wait a minute	1		等会儿,等一等,请稍等片刻
 wait a second	1		等一等,请稍等片刻
@@ -195,27 +195,27 @@ wait up for	1		等候着不睡
 wait upon	1	weit əˈpɔn	侍候; 伏侍
 wait-a-bit	10	'weitә,bit	n. 荆棘
 waite	7		n. 韦特（人名）
-waited	10	weitid	v. 等候( wait的过去式和过去分词 ); 等待; （尤指长期地）希望; 盼望
+waited	1	weitid	v. 等候( wait的过去式和过去分词 ); 等待; （尤指长期地）希望; 盼望
 waiter	4	'weitә	n. 侍者
-waiters	10	ˈweitəz	n. （男）侍者, （男）服务生( waiter的复数形式 )
-waiting	4	'weitiŋ	n. 等候	a. 等候的, 服侍的
-waiting area	4	ˈweɪtɪŋ ˈɛəriə	等候处
-waiting line	4	ˈweɪtɪŋ lain	等待线，排队
-waiting list	4		待任名者的名单, 候选人名单	[法] 候补名单, 等候批准的申请人名单
-waiting room	4		候车室, 等候室	[医] 侯诊室, 等待室
+waiters	4	ˈweitəz	n. （男）侍者, （男）服务生( waiter的复数形式 )
+waiting	1	'weitiŋ	n. 等候	a. 等候的, 服侍的
+waiting area	1	ˈweɪtɪŋ ˈɛəriə	等候处
+waiting line	1	ˈweɪtɪŋ lain	等待线，排队
+waiting list	1		待任名者的名单, 候选人名单	[法] 候补名单, 等候批准的申请人名单
+waiting room	1		候车室, 等候室	[医] 侯诊室, 等待室
 waitperson	10	ˈweɪtpɜ:sn	n. （餐厅、旅馆的）服务员
 waitress	4	'weitris	n. 女侍者, 女服务员
-waitresses	10	ˈweɪtrɪsiz	n. （女）服务员, （女）侍应生( waitress的名词复数 )
-waitressing	9		女服务员工作
+waitresses	4	ˈweɪtrɪsiz	n. （女）服务员, （女）侍应生( waitress的名词复数 )
+waitressing	4		女服务员工作
 waitron	10	'weɪtrɒn	n. 1。侍者, 服务员(waiter或waitress与patron之缩合, 可指男性或女性)
 waitrose	8		维特罗斯（英国)
-waits	10	weits	v. 等候( wait的第三人称单数 ); 等待; （尤指长期地）希望; 盼望
+waits	1	weits	v. 等候( wait的第三人称单数 ); 等待; （尤指长期地）希望; 盼望
 waitstaff	9		（统称, 餐馆等的）服务人员；全体侍应生
 waive	5	weiv	vt. 不坚持要求, 放弃, 推迟考虑, 丢弃	[经] 放弃权利, 免除, 弃权人
-waived	10	weɪvd	v. 宣布放弃( waive的过去式和过去分词 ); 搁置; 推迟; 放弃（权利、要求等）
+waived	5	weɪvd	v. 宣布放弃( waive的过去式和过去分词 ); 搁置; 推迟; 放弃（权利、要求等）
 waiver	5	'weivә	n. 放弃, 弃权, 弃权声明书	[经] 弃权, 放弃权利
-waivers	10	ˈweɪvəz	n. 自动放弃( waiver的复数形式 ); 弃权证书; 弃权声明书
-waives	10	weɪvz	v. 宣布放弃( waive的第三人称单数 ); 搁置; 推迟; 放弃（权利、要求等）
+waivers	5	ˈweɪvəz	n. 自动放弃( waiver的复数形式 ); 弃权证书; 弃权声明书
+waives	5	weɪvz	v. 宣布放弃( waive的第三人称单数 ); 搁置; 推迟; 放弃（权利、要求等）
 waiwode	10	'weiwәjd	n. [史](18 世纪前东南欧斯拉夫民族特兰斯瓦尼亚半自治公国等的)总督,都督,司令官(亦作 vaivode)
 waka	10	'wɑ:kə	n. 和歌（日本古典格律诗歌的总称）；毛利人用的独木舟；新西兰的一个部落
 wakan	10	wɑ:'kɑ:n	n. 灵力( 特指美洲许多印第安民族所信奉的自然物中产生的伟大力量)
@@ -235,12 +235,12 @@ wakefully	10	ˊweikfuli	adv. 睡不着地;提高警觉地
 wakefulness	8		[医] 不眠症, 失眠
 wakeless	10	'weiklis	a. 酣睡的
 waken	7	'weikn	vt. 唤醒, 使觉醒, 激发	vi. 觉醒, 醒来
-wakened	10	ˈweikənd	v. 醒来, 睡醒( waken的过去式和过去分词 ); 唤醒, 弄醒; （使）觉醒, （使）振奋, 激发
-wakening	10	ˈweikənɪŋ	v. 醒来, 睡醒( waken的现在分词 ); 唤醒, 弄醒; （使）觉醒, （使）振奋, 激发
-wakens	10	ˈweikənz	v. 醒来, 睡醒( waken的第三人称单数 ); 唤醒, 弄醒; （使）觉醒, （使）振奋, 激发
+wakened	7	ˈweikənd	v. 醒来, 睡醒( waken的过去式和过去分词 ); 唤醒, 弄醒; （使）觉醒, （使）振奋, 激发
+wakening	7	ˈweikənɪŋ	v. 醒来, 睡醒( waken的现在分词 ); 唤醒, 弄醒; （使）觉醒, （使）振奋, 激发
+wakens	7	ˈweikənz	v. 醒来, 睡醒( waken的第三人称单数 ); 唤醒, 弄醒; （使）觉醒, （使）振奋, 激发
 wakerife	10	'weikraif	[苏, 英方]=wakeful
-wakes	10	weiks	v. 醒( wake的第三人称单数 ); 唤醒; 唤起（记忆）; 使再次感觉到
-waking	6		a. 醒着的
+wakes	2	weiks	v. 醒( wake的第三人称单数 ); 唤醒; 唤起（记忆）; 使再次感觉到
+waking	2		a. 醒着的
 wal	9		abbr. 预写式日志（Write-Ahead Logging）
 walcott	9		沃尔科特	沃尔科特
 walden	7		n. 瓦尔登湖（书名）
@@ -286,7 +286,7 @@ walk-up	7	'wɔ:kʌp	n. 无电梯的大楼	a. 无电梯大楼的
 walkability	10	,wɔːkə'bɪlətɪ	n. 可行走的状态; 适于行走的状态; 可走性
 walkable	8	'wɒ:kәbl	a. 适于步行的, 可以走去的
 walkabout	7	'wɔ:kәbajt	n. 徒步旅行
-walkabouts	10	ˈwɔ:kəbauts	n. （名人或要人走进人群的）露面闲谈( walkabout的复数形式 ); 在内地的长途徒步旅行
+walkabouts	7	ˈwɔ:kəbauts	n. （名人或要人走进人群的）露面闲谈( walkabout的复数形式 ); 在内地的长途徒步旅行
 walkathon	10	'wɔ:kәθɔn	n. <美><加拿大>(尤指为特定事业筹款而进行的) 步行马拉松
 walkaway	10	'wɒ:kә.wei	n. 轻易得到的胜利
 walkdown	10	'wɔ:kdaun	n. <美口>(西部电影等中英雄和恶棍一决雌雄前)( 面对面的)慢慢走近
@@ -294,26 +294,26 @@ walker	3	'wɒ:kә	n. 徒步者, 轻便鞋	[法] 山林巡视官
 walkie-lookie	10	'wɔ:lki'luki	n. 便携式电视摄像机
 walkie-talkie	10	'wɔ:ki'tɔ:ki	n. 步话机
 walkies	10	ˈwɔ:kiz	n. <英><非正>散步（用于对狗发话）
-walking	3	'wɒ:kiŋ	n. 步行, 步态	a. 步行的, 步行用的
-walking bus	3		步行巴士（英国小学生由成人带领, 结队步行安全上学和回家）
-walking gentleman	3		无台词的男角色
-walking lady	3		无台词的女角色
+walking	1	'wɒ:kiŋ	n. 步行, 步态	a. 步行的, 步行用的
+walking bus	2		步行巴士（英国小学生由成人带领, 结队步行安全上学和回家）
+walking gentleman	2		无台词的男角色
+walking lady	1		无台词的女角色
 walking skeleton	4		骨瘦如柴的人
-walking stick	3		拐杖
-walking ticket	3	ˈwɔ:kɪŋ ˈtikit	n. 免职书, 解雇令
-walking wounded	4		（战争或事故中）尚能走路的伤员
+walking stick	2		拐杖
+walking ticket	2	ˈwɔ:kɪŋ ˈtikit	n. 免职书, 解雇令
+walking wounded	2		（战争或事故中）尚能走路的伤员
 walking-on	10	'wɔ:kiŋ'ɔn, -'ɔ:n	a. [戏]龙套角色,不重要角色的	a. 龙套角色
 walkinshaw	9		n. (Walkinshaw)人名；(英)沃金肖
 walkman	7		n. 随身听（商标名称）
 walkout	7	'wɒ:kaut	n. 罢工, 退席, 恋爱关系	[经] 罢工
-walkouts	10	ˈwɔ:kˌaʊts	n. 罢工( walkout的复数形式 ); 退席; 退会; 恋爱关系
+walkouts	7	ˈwɔ:kˌaʊts	n. 罢工( walkout的复数形式 ); 退席; 退会; 恋爱关系
 walkover	9	'wɔ:k'әuvә	n. 轻易取得的胜利
-walkovers	10	ˈwɔ:kˈəuvəz	n. 走过场的比赛（只有一匹马参加的比赛）, 轻易得胜( walkover的复数形式 )
+walkovers	9	ˈwɔ:kˈəuvəz	n. 走过场的比赛（只有一匹马参加的比赛）, 轻易得胜( walkover的复数形式 )
 walkpaper	10	ˊwɒːkˊpeipә	壁纸
 walksman	10	'wɔ:ksmәn	供水检查员
 walkthrough	9		[计] 预排工作
 walkway	5	'wɒ:kwei	n. 走道, 人行道
-walkways	10	ˈwɔ:kˌweɪz	n. <主美>走道, 通道( walkway的复数形式 )
+walkways	5	ˈwɔ:kˌweɪz	n. <主美>走道, 通道( walkway的复数形式 )
 walky-talky	10	'wɔ:ki'tɔ:ki	n. 步话机
 wall	1	wɒ:l	n. 墙, 墙壁, 垣, 内壁, 分界物, 屏障	a. 墙的	vt. 给...建墙, 禁闭, 用墙围住	[计] 背景墙
 wall anchor	4	wɔ:l ˈæŋkə	墙锚
@@ -335,7 +335,7 @@ wall up	1		堵塞
 wall-eyed	10	'wɔ:l'aɪd	adj. 患角膜白斑的，患外斜视的
 wall-less	10	'wɔ:llis	a. 无墙壁的
 walla	8	'wɔlә	n. 经办业务人；要人（等于wallah）
-wallabies	10	ˈwɔləbi:z	n. 沙袋鼠( wallaby的名词复数 ); <口>澳洲土人（尤指女人）
+wallabies	7	ˈwɔləbi:z	n. 沙袋鼠( wallaby的名词复数 ); <口>澳洲土人（尤指女人）
 wallaby	7	'wɒlәbi	n. 沙袋鼠, 澳大利亚人
 wallace	4	'wɔlis	n. 华莱士（男子名）
 wallah	10	'wɑ:lә	n. 要人, 经办业务人
@@ -344,42 +344,42 @@ wallasey	8	'wɔlәsi	沃拉西[英国英格兰西北部港市]
 wallbanger	10	'wɔ:lbæŋә(r)	n. [亦作 W-]<美>(搀意大利利口酒的)伏特加橙汁鸡尾酒
 wallboard	8	'wɒ:lbɒ:d	n. (护)墙板
 wallcovering	9	'wɔ:l,kʌvәriŋ	n. 墙面涂料,壁面涂料
-walled	6	wɔ:ld	a. 有城墙的
+walled	1	wɔ:ld	a. 有城墙的
 waller	7	'wɔlә	n. 石垛工；煤矿井下充填工
 wallerite	10	'wɔ:lә,rait	墨铜矿
 wallerstein	9		n. (Wallerstein)人名；(德、匈、瑞典)瓦勒施泰因；(英)沃勒斯坦	沃勒斯坦
 wallet	4	'wɒlit	n. 皮夹	[法] 皮包, 皮夹, 钱袋
 wallet threat	4		（戏称）不情愿地掏出钱包，表示愿意为原以为对方请客的饭买单
-wallets	10	ˈwɔlits	n. （放钞票、信用卡的）钱夹( wallet的复数形式 ); 皮夹; （携带文件用的）皮夹; 塑料夹
+wallets	4	ˈwɔlits	n. （放钞票、信用卡的）钱夹( wallet的复数形式 ); 皮夹; （携带文件用的）皮夹; 塑料夹
 walleye	6	'wɔ:lai	n. 角膜白斑, 白眼, 散开性斜视	[医] 角膜白斑, 散开性斜视, 外斜视
 walleyed	10	'wɔ:laid	a. 患散开性斜视的, 激动得睁大眼睛的	[医] 外斜的
 wallflower	8	'wɔ:lflajә(r)	n. [植]桂足香,桂香香水, 局外人
-wallflowers	10	ˈwɔ:lflauəz	n. 桂足香, 桂香香水, 局外人( wallflower的复数形式 )
+wallflowers	8	ˈwɔ:lflauəz	n. 桂足香, 桂香香水, 局外人( wallflower的复数形式 )
 wallful	10	'wɔ:lful	n. 一墙面的量；墙面面积
 wallhanging	10	'wɔ:l,hæŋiŋ	n. 壁毯, 壁布
-wallies	10	ˈwɔliz	n. 笨蛋, 废物( wally的复数形式 )
-walling	8	'wɔ:liŋ	n. 砌墙；墙壁
+wallies	7	ˈwɔliz	n. 笨蛋, 废物( wally的复数形式 )	a. 好的, 第一流的, 大的
+walling	1	'wɔ:liŋ	n. 砌墙；墙壁
 wallingford	8	'wɔliŋfəd	n. 瓦林福德（美国一城镇）
 wallington	8		n. (Wallington)人名；(英)沃林顿
 wallis	6	'wɔlis	n. 沃利斯（姓氏）
 wallless	10	'wɒ:llis	a. 无墙壁的
 walloon	9	wɔ'lu:n	n. 瓦龙人[语]	a. 瓦龙人[语]的
-walloons	10	wɔ'lu:n	a. 窝龙人的；窝龙语的	n. 窝龙人；窝龙语
+walloons	9	wɔ'lu:n	a. 窝龙人的；窝龙语的	n. 窝龙人；窝龙语
 wallop	7	'wɒlәp	vi. 乱窜, 猛冲	vt. 猛击, 击溃	n. 重击, 冲击力, 快感
 walloped	10	ˈwɔləpt	v. 猛击, 击败( wallop的过去式和过去分词 ); 冲过去; 打滚; 颠簸
 walloping	9	'wɔlәpiŋ	a. 大的, 极大的, 极好的	adv. 极其, 非常地
-wallops	10	ˈwɔləps	n. 猛击( wallop的名词复数 ); 冲击力; 奔驰; 快感	v. 猛击, 击败( wallop的第三人称单数 ); 冲过去; 打滚; 颠簸
+wallops	7	ˈwɔləps	n. 猛击( wallop的名词复数 ); 冲击力; 奔驰; 快感	v. 猛击, 击败( wallop的第三人称单数 ); 冲过去; 打滚; 颠簸
 wallow	6	'wɒlәu	vi. 打滚, 沉迷, 颠簸	n. 打滚, 泥坑, 堕落
-wallowed	10	ˈwɔləʊd	v. <喻>沉迷( wallow的过去式和过去分词 ); 热中于; 在海浪中颠簸; 快活地在泥沼中打滚
+wallowed	6	ˈwɔləʊd	v. <喻>沉迷( wallow的过去式和过去分词 ); 热中于; 在海浪中颠簸; 快活地在泥沼中打滚
 wallower	10	'wɔləuə	n. 打滚者；沉溺者；纵乐者
-wallows	10	ˈwɔləʊz	v. <喻>沉迷( wallow的第三人称单数 ); 热中于; 在海浪中颠簸; 快活地在泥沼中打滚
+wallows	6	ˈwɔləʊz	v. <喻>沉迷( wallow的第三人称单数 ); 热中于; 在海浪中颠簸; 快活地在泥沼中打滚
 wallpaper	5	'wɒ:lpeipә	n. 壁纸, 墙纸	v. 贴墙纸	[计] 壁纸
-wallpapered	10	ˈwɔ:lˌpeɪpəd	v. 往 （屋里墙上）贴壁纸( wallpaper的过去式和过去分词 )
-wallpapering	10	ˈwɔ:lˌpeɪpərɪŋ	v. 往 （屋里墙上）贴壁纸( wallpaper的现在分词 )
-wallpapers	10	ˈwɔ:lˌpeɪpəz	n. 壁纸, 墙纸( wallpaper的名词复数 )	v. 往 （屋里墙上）贴壁纸( wallpaper的第三人称单数 )
+wallpapered	5	ˈwɔ:lˌpeɪpəd	v. 往 （屋里墙上）贴壁纸( wallpaper的过去式和过去分词 )
+wallpapering	5	ˈwɔ:lˌpeɪpərɪŋ	v. 往 （屋里墙上）贴壁纸( wallpaper的现在分词 )
+wallpapers	5	ˈwɔ:lˌpeɪpəz	n. 壁纸, 墙纸( wallpaper的名词复数 )	v. 往 （屋里墙上）贴壁纸( wallpaper的第三人称单数 )
 wallpiece	10	'wɔ:lpi:s	n. 舷炮
 wallplate	10	'wɔ:lpleɪt	平巷靠壁纵向棚子
-walls	7		n. 墙壁；墙体（wall的复数）
+walls	1		n. 墙壁；墙体（wall的复数）	n. 墙, 墙壁, 垣, 内壁, 分界物, 屏障	a. 墙的	vt. 给...建墙, 禁闭, 用墙围住
 wallsend	8	'wɔ:lzend	沃尔森德[英国英格兰东北部城市]
 wallwasher	10	'wɔ:l,wɔʃә(r), -,wɔ:ʃә(r)	n. (照明墙面的)墙照明装置
 wallwort	10	'wɔ:lwɜ:t	墙上植物
@@ -393,7 +393,7 @@ walnut	5	'wɒ:lnәt	n. 胡桃	[机] 胡桃木
 walnut creek	5		核桃溪市（美国加州）
 walnut oil	5	ˈwɔ:lnət ɔil	胡桃油（可用作油画颜料结合剂）
 walnut tree	5	ˈwɔ:lnət tri:	核桃树胡桃树
-walnuts	10	'wɔ:lnʌts	n. 胡桃（树）( walnut的复数形式 ); 胡桃木
+walnuts	5	'wɔ:lnʌts	n. 胡桃（树）( walnut的复数形式 ); 胡桃木
 walpole	7	'wɔ:lpәul	n. 沃波尔（姓氏）
 walpurgite	10	wɑ:l'pә:^ait	砷铀铋矿
 walrus	7	'wɒ:lrәs	n. 海象
@@ -434,76 +434,76 @@ wander	3	'wɒndә	vi. 游荡, 漫步, 徘徊, 迷路, 离题, 蜿蜒	vt. 在...�
 wander about	3		漫步, 徘徊
 wander from	3		离题
 wander through	3		沿着…游荡,徘徊穿过…,漫游…
-wandered	10	ˈwɔndəd	v. 漫游( wander的过去式和过去分词 ); 走神; 神志恍惚; （思想）开小差
+wandered	3	ˈwɔndəd	v. 漫游( wander的过去式和过去分词 ); 走神; 神志恍惚; （思想）开小差
 wanderer	6	'wɒndәrә	n. 漫游者, 流浪者, 徘徊者
-wanderers	10	ˈwɔndərəz	n. 游荡、漫游的人, 各处走动的动物( wanderer的复数形式 )
-wandering	7	'wɒndәriŋ	a. 漫游的, 徘徊的, 流浪的, 蜿蜒的	n. 闲逛, 流浪, 离题, 胡言乱语
+wanderers	6	ˈwɔndərəz	n. 游荡、漫游的人, 各处走动的动物( wanderer的复数形式 )
+wandering	3	'wɒndәriŋ	a. 漫游的, 徘徊的, 流浪的, 蜿蜒的	n. 闲逛, 流浪, 离题, 胡言乱语
 wanderingly	10	'wɒndərɪŋlɪ	adv. 徘徊地, 流浪地
-wanderings	7	ˈwɒndərɪŋz	n. 漫游；流浪；漂泊
+wanderings	3	ˈwɒndərɪŋz	n. 漫游；流浪；漂泊
 wanderlust	8	'wɒndәlʌst	n. 漫游癖, 流浪癖
 wanderoo	10	.wɒndә'ru:	n. 紫脸叶猴, 狮尾猴
-wanders	10	ˈwɔndəz	v. 漫游( wander的第三人称单数 ); 走神; 神志恍惚; （思想）开小差
+wanders	3	ˈwɔndəz	v. 漫游( wander的第三人称单数 ); 走神; 神志恍惚; （思想）开小差
 wanderyear	10	'wɔndәr,j\\\\:(r)	<德> n.(手艺工人在外流动干活学习的)漫游年
 wandle	10	'wɔndl	[苏]柔软的, 易弯的
-wands	10	wɔndz	n. （表示官职的）权杖( wand的复数形式 ); 棍; 魔杖; （树的）嫩枝
+wands	6	wɔndz	n. （表示官职的）权杖( wand的复数形式 ); 棍; 魔杖; （树的）嫩枝
 wandsworth	6	'wɔndzwәθ, -w\\\\:θ	旺兹沃思[英国英格兰东南部城市](在大伦敦郡的西南部)
 wandy	10	'wɔndi	a. <英方>(乐队指挥棒似)长而易弯曲的
 wane	5	wein	n. 减少, 衰微, 败落, 亏缺, 月亏	vi. 变小, 亏缺, 衰落, 消逝, 退潮
-waned	10	weɪnd	v. 衰落( wane的过去式和过去分词 ); （月）亏; 变小; 变暗淡
-wanes	10	weɪnz	v. 衰落( wane的第三人称单数 ); （月）亏; 变小; 变暗淡
+waned	5	weɪnd	v. 衰落( wane的过去式和过去分词 ); （月）亏; 变小; 变暗淡
+wanes	5	weɪnz	v. 衰落( wane的第三人称单数 ); （月）亏; 变小; 变暗淡
 waney	10	'weini	衰落的, 减少的, 没落的
 wang	6		n. 王（姓氏）；王安电脑公司
 wangan	10	'wɒŋɡən	n. 湾岸高速
 wangle	8	'wæŋgl	vi. 设法脱身, 用诡计获得	vt. 用计获得, 扭身挤出, 哄骗, 伪造	n. 欺诈行为, 哄骗, 假造
-wangled	10	ˈwæŋgəld	v. <口>用计谋得到（好处等）( wangle的过去式和过去分词 ); 伪造; 粉饰; 欺瞒
+wangled	8	ˈwæŋgəld	v. <口>用计谋得到（好处等）( wangle的过去式和过去分词 ); 伪造; 粉饰; 欺瞒
 wangler	10	'wæŋɡlər	骗取者, 蒙混者
-wangles	10	ˈwæŋgəlz	v. <口>用计谋得到（好处等）( wangle的第三人称单数 ); 伪造; 粉饰; 欺瞒
-wangling	10	ˈwæŋgəlɪŋ	v. <口>用计谋得到（好处等）( wangle的现在分词 ); 伪造; 粉饰; 欺瞒
+wangles	8	ˈwæŋgəlz	v. <口>用计谋得到（好处等）( wangle的第三人称单数 ); 伪造; 粉饰; 欺瞒
+wangling	8	ˈwæŋgəlɪŋ	v. <口>用计谋得到（好处等）( wangle的现在分词 ); 伪造; 粉饰; 欺瞒
 wanigan	10	'wænɪɡən	贮物箱
-waning	6	'weiniŋ	n. 减弱；月亏
+waning	5	'weiniŋ	n. 减弱；月亏
 wanion	10	'wɑ:njәn, 'wɔ:n-	n. <古>瘟疫, 倒霉, 诅咒, 报复
 wank	9	wæŋk	vi. 手淫
-wanked	10	wæŋkt	v. 行手淫( wank的过去式和过去分词 )
+wanked	9	wæŋkt	v. 行手淫( wank的过去式和过去分词 )	vi. 手淫
 wanker	8	ˈwæŋkə(r)	n. 手淫者, 卑鄙的人
-wankers	10	ˈwæŋkəz	n. 手淫者, 卑鄙的人( wanker的复数形式 )
-wanking	10	'wæŋkiŋ	n. 手淫
+wankers	8	ˈwæŋkəz	n. 手淫者, 卑鄙的人( wanker的复数形式 )
+wanking	9	'wæŋkiŋ	n. 手淫
 wankle	10	'wæŋkl	a. 不稳固的, 动摇的；蹒跚的; 靠补助的, 危险的；不稳定的; 有病的, 虚弱的；无力的
-wanks	10	wæŋks	n. 手淫( wank的名词复数 )	v. 行手淫( wank的第三人称单数 )
+wanks	9	wæŋks	n. 手淫( wank的名词复数 )	v. 行手淫( wank的第三人称单数 )
 wanless	9		n. (Wanless)人名；(英)万利斯
 wanly	8		adv. 苍白地；衰弱地；暗淡地
 wanna	10	'wɔnә	vt. 要(做), 想(做), 想要(某物)
 wannabe	7	ˈwɒnəbi	n. 赶超崇拜者, 赶超崇拜者的人
 wannabee	10	'wɒnəbi:	n. <口>想望者
-wannabes	10	ˈwɔnəˌbi:z	n. 赶超崇拜者, 赶超崇拜者的人( wannabe的复数形式 )
-wanned	10	'wɒned	v. （使）变苍白, （使）呈病态( wan的过去式和过去分词 )
+wannabes	7	ˈwɔnəˌbi:z	n. 赶超崇拜者, 赶超崇拜者的人( wannabe的复数形式 )
+wanned	4	'wɒned	v. （使）变苍白, （使）呈病态( wan的过去式和过去分词 )
 wanness	10	wɒn'nəs	n. 虚弱
-wanning	10	'wɒnɪŋ	v. （使）变苍白, （使）呈病态( wan的现在分词 )
+wanning	4	'wɒnɪŋ	v. （使）变苍白, （使）呈病态( wan的现在分词 )
 wannish	10	'wɒniʃ	a. 稍为苍白的
-wans	10	'wænz	vt.& vi. （使）变苍白, （使）呈病态（wan的第三人称单数形式）
+wans	4	'wænz	vt.& vi. （使）变苍白, （使）呈病态（wan的第三人称单数形式）
 want	1	wɒnt	n. 需要的东西, 缺乏, 贫困, 需要	vt. 要, 希望, 应该, 缺少	vi. 生活困苦, 需要, 缺少
 want ad	2		分类小广告
-want doing	4		必要,doing有被动的意思
+want doing	1		必要,doing有被动的意思
 want for	1		缺少,短缺,需要,想要,盼望…
 want for nothing	1		不缺乏任何生活必需品, 丰衣足食
 want in	1		想要进来
 want off	1		想要走掉
 want out	1		想要出去
 want out of	1		想从…离出去,想摆脱…
-want some doing	4		不好做,不容易做好
+want some doing	1		不好做,不容易做好
 want to	1	wɔnt tu:	<口>应该; 要
 want to do	1		必须做,不得不做,想....
 wanta	10	'wɔntә, 'wɔ:n-	<美口> = want to
 wantable	10	'wɔntәbl, 'wɔ:n-	a. 值得想望(或追求)的,吸引人的
 wantage	8	'wɔntidʒ	n. 缺少, 缺少量
-wanted	6	'wɔntid. 'wɔ:n-	a. 被通缉的
-wanting	6	'wɒntiŋ	a. 欠缺的, 不足的, 不够格的	prep. 没有, 缺少
+wanted	1	'wɔntid. 'wɔ:n-	a. 被通缉的
+wanting	1	'wɒntiŋ	a. 欠缺的, 不足的, 不够格的	prep. 没有, 缺少
 wantless	10	'wɔntlis, 'wɔ:n-	a. 无所需求的
 wanton	7	'wɒntәn	n. 荡妇, 水性杨花的女人	a. 恶意的, 不负责任的, 无节制的, 嬉戏的, 繁茂的, 淫荡的	vi. 变化无常, 嬉戏, 闲荡, 放肆	vt. 挥霍
-wantoned	10	ˈwɔntənd	v. 任性( wanton的过去分词 ); 反复无常; 生活奢侈; 挥霍（钱财）
-wantoning	10	ˈwɔntənɪŋ	v. 任性( wanton的现在分词 ); 反复无常; 生活奢侈; 挥霍（钱财）
+wantoned	7	ˈwɔntənd	v. 任性( wanton的过去分词 ); 反复无常; 生活奢侈; 挥霍（钱财）
+wantoning	7	ˈwɔntənɪŋ	v. 任性( wanton的现在分词 ); 反复无常; 生活奢侈; 挥霍（钱财）
 wantonly	8		adv. 嬉闹地；放纵地；繁茂地
 wantonness	9		[法] 有意漠视, 胡乱, 放纵
-wantons	10	ˈwɔntənz	n. 淫荡的人（尤指荡妇）( wanton的名词复数 ); 淫乱; 嬉闹的人; 奢侈享乐的人	v. 任性( wanton的第三人称单数 ); 反复无常; 生活奢侈; 挥霍（钱财）
+wantons	7	ˈwɔntənz	n. 淫荡的人（尤指荡妇）( wanton的名词复数 ); 淫乱; 嬉闹的人; 奢侈享乐的人	v. 任性( wanton的第三人称单数 ); 反复无常; 生活奢侈; 挥霍（钱财）
 wany	10	'weini	a. 不等径的；缺棱的；不齐的（等于waney）
 wapentake	10	'wɒpәnteik	n. 小邑	[法] 小邑, 百家村, 法院
 wapiti	9	'wɒpiti	n. 美洲赤鹿, 马鹿
@@ -536,25 +536,25 @@ war-worn	10	'wɔ:wɔ:n	a. 疲于战争的；饱受战争的
 warb	10	wɔ:b	n. <澳俚>卑鄙的人,小人, 微不足道的人
 warbird	8	'wɔ:bә:d	n. 作战飞机
 warble	8	'wɒ:bl	n. 用颤音唱的歌, 鸟啭, 颤声	v. 鸟鸣, 用柔和的颤声唱
-warbled	10	'wɔ:bld	v. 用柔和的颤音唱；鸟鸣（warble的过去分词）
+warbled	8	'wɔ:bld	v. 用柔和的颤音唱；鸟鸣（warble的过去分词）
 warbler	7	'wɒ:blә	n. 女歌手, 刺嘴莺
-warblers	10	ˈwɔ:bləz	n. 鸣鸟, 用颤音歌唱的人( warbler的复数形式 )
-warbles	10	ˈwɔ:blz	n. 鸟啭, 颤声( warble的名词复数 )	v. 鸟鸣, 用柔和的颤声唱( warble的第三人称单数 )
+warblers	7	ˈwɔ:bləz	n. 鸣鸟, 用颤音歌唱的人( warbler的复数形式 )
+warbles	8	ˈwɔ:blz	n. 鸟啭, 颤声( warble的名词复数 )	v. 鸟鸣, 用柔和的颤声唱( warble的第三人称单数 )
 warblex	10	'wɔ:blәks	电拉管调制器
-warbling	9	ˈwɔ:blɪŋ	v. 鸟鸣, 用柔和的颤声唱( warble的现在分词 )
+warbling	8	ˈwɔ:blɪŋ	v. 鸟鸣, 用柔和的颤声唱( warble的现在分词 )
 warburg	7	'wɔ:bә:^	沃伯格(①姓氏 ②Otto Heinrich, 1883-1970, 德国生物化学家, 曾获1931年诺贝尔生理学-医学奖)
 warburton	8		n. (Warburton)人名；(英)沃伯顿
 warcraft	10	'wɔ:krɑ:ft; -kræft	n. 军用飞机, 军舰, 战略和战术, 兵法
 ward	3	wɒ:d	n. 病房, 守卫, 保卫, 保护, 监护, 牢房, 行政区, 锁孔内的榫舌	vt. 使入病房, 守护, 保卫
 ward off	3		避开, 挡住
-warded	10	'wɔ:did	有锁孔的, 有钥匙榫槽的
+warded	3	'wɔ:did	有锁孔的, 有钥匙榫槽的
 wardell	9		n. (Wardell)人名；(英)沃德尔
 warden	4	'wɒ:dn	n. 典狱官, 渔猎法监督官, 看守人	[法] 看守人, 监护人, 管理员
 wardenry	10	'wɔ:denrɪ	n. 典狱长, 市
-wardens	10	'wɔ:dnz	n. 看守人( warden的复数形式 ); 管理员; 监察员; 监察官
+wardens	4	'wɔ:dnz	n. 看守人( warden的复数形式 ); 管理员; 监察员; 监察官
 wardenship	10	'wɔ:dәnʃip	n. warden之职权(或职务)
 warder	7	'wɒ:dә	n. 看守, 守卫, 看门人	[法] 监狱看守人, 门警, 管理人
-warders	10	ˈwɔ:dəz	n. 监狱看守( warder的复数形式 ); 法警; 狱吏; 杖
+warders	7	ˈwɔ:dəz	n. 监狱看守( warder的复数形式 ); 法警; 狱吏; 杖
 wardership	10	'wɔ:dәʃip	n. 看守人(或门卫、狱吏等)的职位(或职责)
 wardle	8		沃德尔（英格兰人姓氏）
 wardmote	10	'wɔ:dmәjt	n. [英史](尤指伦敦等地由高级市政官主持的)区市民会议
@@ -562,18 +562,18 @@ wardress	10	'wɒ:dris	n. 监狱女看守, 女典狱官	[法] 女监视人, 女�
 wardresses	10	'wɔːdrəs	n. 女典狱官
 wardrobe	4	'wɒ:drәub	n. 衣橱, 衣室, 全部衣服
 wardrobe mistress	4	ˈwɔ:drəub ˈmistris	n. （剧团的）服装女管理员
-wardrobes	10	ˈwɔ:drəubz	n. 衣柜( wardrobe的复数形式 ); （英国）放置衣物的壁橱; （一个人的）全部服装; （剧院或电视公司的）服装部
+wardrobes	4	ˈwɔ:drəubz	n. 衣柜( wardrobe的复数形式 ); （英国）放置衣物的壁橱; （一个人的）全部服装; （剧院或电视公司的）服装部
 wardroom	8	'wɒ:dru:m	n. 军官公共生活室, 全体军官
 wardship	8	'wɒ:dʃip	n. 监护	[法] 监护, 保护, 监督
 ware	5	wєә	n. 物品, 器具, 货物, 商品, 陶器	vt. 留心, 小心	a. 知道的, 意识到的, 留神的
 ware-house	10	'weəhaʊs	n. 仓库；货栈；大商店	vt. 储入仓库；以他人名义购进（股票）
 wareham	9		n. (Wareham)人名；(英)韦勒姆
 warehouse	4	'wєәhaus	n. 仓库, 货栈, 大商店	vt. 储入仓库
-warehoused	10	'weəhaʊs	n. 仓库；货栈；大商店	vt. 储入仓库；以他人名义购进（股票）
+warehoused	4	'weəhaʊs	n. 仓库；货栈；大商店	vt. 储入仓库；以他人名义购进（股票）
 warehouseman	9	'weәhajsmәn	[法] 经营, 管理货栈业者, 管理仓库者
 warehouser	10	'wεəhauzə	n. =warehouseman
-warehouses	10	ˈwɛəhausiz	n. 仓库, 货栈( warehouse的名词复数 )
-warehousing	7	'weәhauziŋ	[计] 存货	[经] 存栈, 存库, 抵押
+warehouses	4	ˈwɛəhausiz	n. 仓库, 货栈( warehouse的名词复数 )
+warehousing	4	'weәhauziŋ	[计] 存货	[经] 存栈, 存库, 抵押
 wareroom	10	'weәru:m	n. 商品陈列室, 商品储藏室
 wares	5		n. 货物, 商品	[经] 商品, 货物
 warfare	4	'wɒ:fєә	n. 战争, 战斗, 交战, 斗争, 竞争	[法] 战事, 作战, 交战
@@ -585,20 +585,20 @@ wargasm	10	'wɔ:^æzәm	[美]全面战争突然爆发, 导致全面战争爆发�
 warhammer	8		n. 战锤（游戏名）
 warhawk	10	'wɔ:hɔ:k	n. <美>"鹰派"人物,好战分子,战争叫嚣者
 warhead	5	'wɒ:hed	n. 弹头
-warheads	10	'wɔ:hedz	n. （尤指导弹的）弹头( warhead的复数形式 )
+warheads	5	'wɔ:hedz	n. （尤指导弹的）弹头( warhead的复数形式 )
 warhol	8		n. (Warhol)人名；(英)沃霍尔	沃霍尔
 warhorse	8	ˈwɔ:hɔ:s	n. 军马, <口>老兵, 老练的人
-warier	10	ˈwɛəriə	a. 谨慎的, 小心翼翼的( wary的比较级 )
+warier	4	ˈwɛəriə	a. 谨慎的, 小心翼翼的( wary的比较级 )
 warily	6	'wєәrili	adv. 谨慎地, 留心地, 小心地
 wariness	7	'wєәrinis	n. 谨慎, 注意, 小心
-waring	9		n. 华林（一数学问题, 自定义记录中删除将不会付诸循环）；华陵（姓氏）
+waring	5		n. 华林（一数学问题, 自定义记录中删除将不会付诸循环）；华陵（姓氏）
 warison	10	'wærɪsən	n. 报酬；奖赏; 呐喊, 冲锋的信号声
 wark	8	wɑ:k	痛, 疼痛
 warless	10	'wɔ:lis	a. 无战争的, 不参加战争的
 warlike	7	'wɒ:laik	a. 准备战斗的, 好战的, 尚武的, 勇于作战的, 军事的	[法] 好战的, 军事的
 warlock	9	'wɔ:lɔk	n. 术士, 魔术师
 warlord	6	'wɒ:lɒ:d	n. 军阀, 军阀式领袖
-warlords	10	ˈwɔ:lɔ:dz	n. 军阀( warlord的复数形式 )
+warlords	6	ˈwɔ:lɔ:dz	n. 军阀( warlord的复数形式 )	n. 军阀, 军阀式领袖
 warm	2	wɒ:m	a. 暖和的, 暖的, 温暖的, 热烈的, 兴奋的, 激烈的, 多情的, 色情的	vt. 使温暖, 弄热, 使兴奋, 使充满仇恨	vi. 变暖和, 变温暖, 取暖, 激动, 同情, 爱好	n. 暖, 保暖物
 warm blood	2		温血动物, 恒温动物
 warm description	2		色情描写
@@ -613,12 +613,12 @@ warm-down	10	wɔ:m daun	n. （锻炼后的）放松练习, 整理运动
 warm-toned	10	'wɔ:mt'əʊnd	暖色调, 暖色调的
 warm-up	7		n. 准备动作, 热身, 预热, 热身赛
 warmaking	10	'wɔ:,meikiŋ	a. 进行战争的,开战的
-warmed	8	wɔ:md	v. （使）变暖, 被加热, 暖和起来( warm的过去式和过去分词 ); （使）变得更友好, 变得更可爱; 亲热
+warmed	2	wɔ:md	v. （使）变暖, 被加热, 暖和起来( warm的过去式和过去分词 ); （使）变得更友好, 变得更可爱; 亲热
 warmed-over	10	'wɔ:md'әuvә	a. 重新热过的, 陈腐的
 warmed-up	10	'wɔ:mdʌp	adj. 加热了的
-warmer	9	'wɒ:mә	n. 进行加热的人, 取暖器	[化] 热炼机
+warmer	2	'wɒ:mә	n. 进行加热的人, 取暖器	[化] 热炼机
 warmhearted	10	'wɒ:m'hɑ:tid	a. 热心肠的, 友好的, 温情的, 亲切的
-warming	4	'wɔ:miŋ	n. 暖和, 加温, 暖热, 温暖, (非正式)打, 鞭打
+warming	2	'wɔ:miŋ	n. 暖和, 加温, 暖热, 温暖, (非正式)打, 鞭打
 warming-up	10	,wɔ:miŋ'ʌp	n. 转暖, 准备运动, 准备活动
 warminster	9		沃明斯特
 warmish	10	'wɒ:miʃ	a. 有点热的, 稍为温暖的
@@ -626,8 +626,8 @@ warmly	5	'wɒ:mli	adv. 亲切地, 温暖地, 热心地
 warmly welcome	5		热烈欢迎
 warmness	10	'wɔ:mnis	n. 温暖；亲切
 warmonger	8	'wɒ:.mʌŋgә	n. 战争贩子	[法] 战争贩子
-warmongers	10	ˈwɔ:ˌmʌŋgəz	n. 战争贩子( warmonger的复数形式 )
-warms	10	wɔ:mz	v. （使）变暖, 被加热, 暖和起来( warm的第三人称单数 ); （使）变得更友好, 变得更可爱
+warmongers	8	ˈwɔ:ˌmʌŋgəz	n. 战争贩子( warmonger的复数形式 )
+warms	2	wɔ:mz	v. （使）变暖, 被加热, 暖和起来( warm的第三人称单数 ); （使）变得更友好, 变得更可爱
 warmth	3	wɒ:mθ	n. 温暖, 温情, 暖和, 激动, 生气
 warn	2	wɒ:n	vt. 警告, 提醒, 通知	vi. 发出警告
 warn against	2		警告不要…
@@ -641,24 +641,24 @@ warning path	2		＝warning track
 warning tap	3		射精前的提示性轻拍（性俚语）
 warning triangle	4		（汽车抛锚时司机置于公路上的）三角形警戒标志
 warningly	9		adv. 警告地
-warnings	10	ˈwɔ:nɪŋz	n. 发出警告( warning的复数形式 ); 征候; <古>（解雇、辞职等的）预先通知; 可引以为戒的事（或人）
+warnings	2	ˈwɔ:nɪŋz	n. 发出警告( warning的复数形式 ); 征候; <古>（解雇、辞职等的）预先通知; 可引以为戒的事（或人）
 warnock	8		沃诺克（人名）
-warns	10	wɔ:nz	v. 警告( warn的第三人称单数 ); 提醒; 告诫; 预先通知
+warns	2	wɔ:nz	v. 警告( warn的第三人称单数 ); 提醒; 告诫; 预先通知
 warp	6	wɒ:p	n. 变形, 弯曲, 歪曲, 乖僻, 偏差, 偏见	vt. 使变形, 弄歪, 使翘曲, 使不正常, 歪曲, 使有偏见	vi. 变弯, 变歪
 warp-knitted	10	'wɔ:p,nitid	a. 【纺织业】经编的
 warpaint	9		（美洲土著等）出征前涂在身上和脸上的颜料
 warpath	8	'wɔ:pɑ:θ	n. 征途, 敌对行动, 敌对情绪
 warped	6	wɔ:pt	a. 反常的; 乖戾的; （变）弯曲的; 变形的	v. 弄弯, 变歪( warp的过去式和过去分词 ); 使（行为等）不合情理, 使乖戾,
 warper	10	'wɔ:pә	n. 整经机, 整经工
-warping	9	'wɔ:piŋ	[化] 翘曲	[医] 传染性流产
+warping	6	'wɔ:piŋ	[化] 翘曲	[医] 传染性流产
 warplane	6	'wɒ:plein	n. 军用飞机
-warps	10	wɔ:ps	n. 弯曲( warp的名词复数 ); 歪斜; 经线; 经纱	v. 弄弯, 变歪( warp的第三人称单数 ); 使（行为等）不合情理, 使乖戾,
+warps	6	wɔ:ps	n. 弯曲( warp的名词复数 ); 歪斜; 经线; 经纱	v. 弄弯, 变歪( warp的第三人称单数 ); 使（行为等）不合情理, 使乖戾,
 warr	9		n. (Warr)人名；(英)沃尔
 warragal	10	'wɔriɡæl; -ɡəl; 'wɔ:-	n. , adj. =warrigal
 warrant	4	'wɒ:rәnt	n. 授权, 正当理由, 根据, 证明, 批准, 凭证, 令状, 委任状	vt. 授权给, 保证, 担保, 批准, 使有正当理由
 warrant officer	4	ˈwɔrənt ˈɔfisə	n. 准尉
 warrantable	8	'wɒ:rәntәbl	a. 可保证的, 可担保的, 可证明为正当的	[法] 可保证的, 可承认的, 正当的
-warranted	9		a. 担保的；保证的
+warranted	4		a. 担保的；保证的
 warrantee	10	.wɒ:rәn'ti:	n. 被保证人	[法] 被保证人
 warranter	10	'wɒ:rәntә	n. 保证人, 担保人	[法] 保证人
 warrantless	8	'wɒrəntlɪs	a. warrant的变形；无保证的；未经授权的；无法辩解的；不正当的
@@ -666,26 +666,26 @@ warranty	4	'wɒ:rәnti	n. 正当理由, 授权, 担保, 保证, 根据	[经] 保
 warren	5	'wɒrәn	n. 养兔场, 拥挤的地区
 warrener	10	'wɒrənə	养兔场主, 养兔场管理员
 warrenite	10	'wɔrә,nait	针硫铅锑矿
-warrens	10	ˈwɔrinz	n. 兔穴( warren的复数形式 ); 人口拥挤的地区, 易迷路的场所
+warrens	5	ˈwɔrinz	n. 兔穴( warren的复数形式 ); 人口拥挤的地区, 易迷路的场所
 warrigal	10	'wɔriɡæl	n. 野犬; 野马; 土著居民	adj. 野的；未驯服的
 warring	6	'wɔ:riŋ	a. 交战的, 敌对的, 冲突的	[法] 战争, 敌对行为
 warrington	5	'wɔ:riŋtn	n. 沃灵顿（英国一城市）
 warrior	3	'wɒ:riә	n. 战士, 勇士, 武士, 鼓吹战争的人, 战斗, 尚武
-warriors	10	'wɒrɪəz	n. 武士, 勇士, 战士( warrior的复数形式 )
+warriors	3	'wɒrɪəz	n. 武士, 勇士, 战士( warrior的复数形式 )
 warsaw	5	'wɔ:sɔ:	n. 华沙（波兰首都）
 warscape	10	'wɔ:,skeip	战争景色画[摄影], 战争景色
 warship	6	'wɒ:ʃip	n. 军舰, 战船
-warships	10	'wɔ:ʃɪps	n. 军舰, 战舰( warship的复数形式 ); 舰只
+warships	6	'wɔ:ʃɪps	n. 军舰, 战舰( warship的复数形式 ); 舰只
 warsle	10	'wɑ:sl	<苏格兰> v.& n.= wrestle
 warsong	10	'wɔ:sɔŋ; -sɔ:ŋ	n. 军歌
 warstle	10	'wɑ:sl	<苏格兰>
 wart	6	wɒ:t	n. 疣, 瘤	[医] 疣, 肉赘
 warthaite	10	'wɔ:θә,ait	纤硫铋铅矿
 warthog	8	ˈwɔ:thɒg	n. 疣猪（一种非洲野猪）
-warthogs	10	ˈwɔ:tˌhɔ:gz	n. 疣猪（一种非洲野猪）( warthog的复数形式 )
+warthogs	8	ˈwɔ:tˌhɔ:gz	n. 疣猪（一种非洲野猪）( warthog的复数形式 )
 wartime	4	'wɒ:taim	n. 战时
 warton	8	'wɔ:tn	沃顿(姓氏)
-warts	10	wɔ:ts	n. 疣( wart的复数形式 ); 肉赘; <植>树瘤; 缺点
+warts	6	wɔ:ts	n. 疣( wart的复数形式 ); 肉赘; <植>树瘤; 缺点
 wartweed	10	'wɔ:rtwi:d	n. [植物]泽漆
 wartwort	10	'wɔ:rtwɜ:t	泽漆
 warty	9	'wɒ:ti	a. 有疣的, 多疣的, 似疣的	[医] 有疣的, 疣状的
@@ -722,7 +722,7 @@ washateria	10	,wɔʃә'tiәriә, ,wɔ:ʃ-	n. 自助洗衣店
 washaway	10	'wɔʃә,wei, 'wɔ:ʃ-	n. <澳口>= washout
 washbanding	10	'wɔʃbændiŋ	刷彩(陶瓷装饰方法)
 washbasin	7	'wɒ:ʃ.beisәn	n. 脸盆
-washbasins	10	ˈwɔʃˌbeɪsənz	n. 盥洗池, 洗脸池, 洗脸盆( washbasin的复数形式 )
+washbasins	7	ˈwɔʃˌbeɪsənz	n. 盥洗池, 洗脸池, 洗脸盆( washbasin的复数形式 )
 washboard	8	'wɒ:ʃbɒ:d	n. 洗衣板
 washboiler	10	'wɔʃ,bɔilә(r), 'wɔ:ʃ-	n. 煮衣锅(一种煮衣服、 桌布等的金属容器)
 washbowl	10	'wɔʃbәjl, 'wɔ:ʃ-	n. 洗脸盆
@@ -730,14 +730,14 @@ washburn	8		n. (Washburn)人名；(英)沃什伯恩
 washcloth	7	'wɒʃklɒθ	n. 毛巾, 浴巾
 washcloths	10	ˈwɔʃˌklɔ:θs	n. 毛巾, 面巾, 浴巾( washcloth的复数形式 )
 washday	9	'wɔʃdei; (?@) 'wɔ:-	n. 洗衣日
-washdays	10	'wɒʃdeɪ	n. 洗衣日
+washdays	9	'wɒʃdeɪ	n. 洗衣日
 washdown	10	'wɔʃdajn, 'wɔ:ʃ-	n. 彻底冲洗
-washed	6	wɒʃd	a. 洗过的
+washed	2	wɒʃd	a. 洗过的
 washer	6	'wɒʃә	n. 洗衣人, 垫圈, 洗衣机	[化] 洗涤器; 垫圈
 washer-up	10	ˈwɔʃə ʌp	n. 洗盘子的人; 洗碟机
 washerette	10	,wɔʃә'ret, ,wɔ:ʃ-	n. 自助洗衣店
 washerman	9	'wɔʃәmәn, 'wɔ:ʃ-	n. 男洗衣工
-washers	10	ˈwɔʃəz	n. 洗涤者( washer的复数形式 ); 洗涤器; 洗碗机; 洗衣机
+washers	6	ˈwɔʃəz	n. 洗涤者( washer的复数形式 ); 洗涤器; 洗碗机; 洗衣机
 washers-up	@washer-up
 washerwoman	8	'wɔʃәwjmәn; (?@) 'wɔ:-	n. 洗衣女工
 washery	10	'wɔʃәri	n. 洗涤处
@@ -745,12 +745,12 @@ washeteria	10	,wɔʃә'tiәriә, ,wɔ:ʃ-	n. 自助洗衣店,自助洗车处
 washhouse	10	'wɒʃhaus	n. 洗衣房
 washin	10	'wɔʃin, 'wɔ:ʃ-	n. [空] 机翼正扭转
 washiness	10	'wɒʃinis	n. 多水分, 水分多, 稀薄
-washing	4	'wɒʃiŋ	n. 洗涤, 浸, 洗涤物	[机] 涂浆, 洗涤
-washing day	4	ˈwɔʃɪŋ dei	洗衣日
-washing line	4	ˈwɔʃɪŋ lain	n. 晾衣绳
-washing machine	4		洗衣机	[化] 洗胶机; 洗涤机
-washing powder	4	ˈwɔʃɪŋ ˈpaudə	洗涤（剂）粉
-washing stand	4		洗脸架,脸盆架
+washing	2	'wɒʃiŋ	n. 洗涤, 浸, 洗涤物	[机] 涂浆, 洗涤
+washing day	2	ˈwɔʃɪŋ dei	洗衣日
+washing line	2	ˈwɔʃɪŋ lain	n. 晾衣绳
+washing machine	2		洗衣机	[化] 洗胶机; 洗涤机
+washing powder	3	ˈwɔʃɪŋ ˈpaudə	洗涤（剂）粉
+washing stand	2		洗脸架,脸盆架
 washing-powder	10	'wɒʃɪŋp'aʊdər	n. 洗衣粉
 washing-up	7		n. 洗餐具, 待洗餐具
 washington	3	'wɒʃiŋtn	n. 华盛顿
@@ -762,14 +762,14 @@ washman	10	'wɔʃmәn, 'wɔ:ʃ-	n. 男洗衣工
 washmarking	10	'wɔʃmɑ:kiŋ	波纹, 波纹面(钢锭表面缺陷)
 washomat	10	'wɔʃәmæt, 'wɔ:ʃ-	n. <口>自助洗衣店
 washout	8	'wɒʃaut	n. 冲刷, 冲蚀, 冲蚀的地区, 失败者
-washouts	10	ˈwɔʃauts	n. <非正>失败, 惨败( washout的复数形式 )
+washouts	8	ˈwɔʃauts	n. <非正>失败, 惨败( washout的复数形式 )
 washplate	10	'wɔʃpleit	制水板, 防浪板
 washpot	10	'wɔʃpɔt	洗衣锅
 washrag	9	'wɔʃræ^, 'wɔ:ʃ-	n. 毛巾, 面巾
 washroom	8	'wɒʃrum	n. 盥洗室
-washrooms	10	ˈwɔʃˌru:mz	n. 洗手间, 厕所( washroom的复数形式 )
+washrooms	8	ˈwɔʃˌru:mz	n. 洗手间, 厕所( washroom的复数形式 )
 washstand	8	'wɒʃstænd	n. 盥洗盆, 脸盆架
-washstands	10	ˈwɔʃstændz	n. 盥洗盆, 脸盆架( washstand的复数形式 )
+washstands	8	ˈwɔʃstændz	n. 盥洗盆, 脸盆架( washstand的复数形式 )
 washtub	8	'wɒʃtæb	n. 洗衣盆
 washup	10	wɑʃʌp	洗净
 washwoman	10	'wɒʃwumәn	n. 洗衣女工
@@ -799,13 +799,13 @@ waste pipe	3	'weistpaip	污水管
 wastebasket	7	'weist.bæskit	n. 废纸篓	[计] 废纸篓
 wastebaskets	10	ˈweistˌbɑ:skits	n. 废纸篓( wastebasket的复数形式 )
 wastebin	10	'weistbin	n. 废纸箱, 垃圾桶
-wasted	5	'weistid	a. 浪费的
+wasted	2	'weistid	a. 浪费的
 wasteful	6	'weistful	a. 浪费的, 不经济的
 wastefully	9		adv. 挥霍地；浪费地
 wastefulness	9		n. 浪费, 挥霍, 耗费
 wastegate	10	'weɪstɪɡət	排泄阀门
 wasteland	6	'weistlænd	n. 荒地, 未开垦地
-wastelands	10	'weɪstlændz	n. 荒原, 荒地( wasteland的复数形式 )
+wastelands	6	'weɪstlændz	n. 荒原, 荒地( wasteland的复数形式 )
 wasteless	10	'weistlis	a. 用不尽的, 无穷的
 wastelot	10	'weistlɔt	n. <主加拿大>城市荒(芜)地(指城市中的空地)
 wastemaker	10	'weist,meikә(r)	n. 废物制造者(指产生过量废物的人、 公司或工业部门)
@@ -815,7 +815,7 @@ wasteness	10	'weistnis	n. 荒芜, 荒凉
 wastepaper	8	'weist.peipә	n. 废纸, 废纸般的东西
 wasteplex	10	'weistpleks	n. 废物再循环联合企业
 waster	8	'weistә	n. 造成浪费的人, 造成损坏的人, 挥霍者, 浪子, 无用的人, 废品, 次品	[化] 废物
-wasters	10	'weɪstə	n. [环境] 废品；挥霍者, 浪费者
+wasters	8	'weɪstə	n. [环境] 废品；挥霍者, 浪费者
 wastery	10	'weistri	n. <苏格兰>浪费,挥霍(亦作 wastrie)
 wastestream	10	'weiststri:m	n. 泛滥成灾的废弃物
 wastewater	6	'weistwɔ:tә	n. 废水
@@ -823,7 +823,7 @@ wastewaters	10	'weɪst,wɔːtə	n. 废水, 污水
 wasteway	10	'weistwei	废水路
 wasteweir	10	'weistwiә(r)	n. 退水堰,弃水堰
 wasteyard	10	'weistjɑ:d	废物场, 垃圾场
-wasting	8	'weistiŋ	a. 造成浪费的, 消耗性的	[医] 消瘦, 消耗
+wasting	2	'weistiŋ	a. 造成浪费的, 消耗性的	[医] 消瘦, 消耗
 wastrel	9	'weistrәl	n. 浪费者, 饭桶, 浪子, 废品, 流浪者
 wastry	10	'weistri	n. <苏格兰>浪费,挥霍(亦作 wastrie)
 wasty	10	'weisti	浪废的, 废料[物]多的
@@ -857,25 +857,25 @@ watchboat	10	'wɔtʃbәut	巡逻艇
 watchbox	10	ˊwɒtʃbɒks	n. 哨舍;看守小屋
 watchcase	10	'wɒtʃkeis	n. 表壳
 watchdog	5	'wɒtʃdɒg	n. 看门狗, 监察人	[化] 监控设备; 监视器
-watchdogs	10	ˈwɔtʃˌdɔ:gz	n. 看门狗, 看家狗( watchdog的复数形式 ); 监视者
+watchdogs	5	ˈwɔtʃˌdɔ:gz	n. 看门狗, 看家狗( watchdog的复数形式 ); 监视者
 watcher	5	'wɒtʃә	n. 看守人, 守望者, 哨兵
-watchers	10	ˈwɔtʃəz	n. 观看的人, 观察的人( watcher的复数形式 )
+watchers	5	ˈwɔtʃəz	n. 观看的人, 观察的人( watcher的复数形式 )
 watchet	10	'wɔtʃit	浅蓝色(的)
 watcheye	10	'wɔtʃai, 'wɔ:-	n. (尤指狗的)角膜白斑
 watchful	6	'wɒtʃful	a. 注意的, 警戒的, 警醒的, (时间)醒着换过的
 watchfully	9	'wɒtʃfəlɪ	adv. 警惕地, 留心地
 watchfulness	8		n. 警惕, 戒备, 不眠
-watching	7	'wɔtʃiŋ	vt. 观看, 守望；监视, 注意（watch现在分词）
+watching	1	'wɔtʃiŋ	vt. 观看, 守望；监视, 注意（watch现在分词）
 watchmaker	8	'wɒtʃ.meikә	n. 钟表匠
 watchmaking	10	'wɒtʃ.meikiŋ	n. 钟表制造业
 watchman	7	'wɒtʃmәn	n. 巡夜者, 看守人	[法] 看守人, 门警, 哨兵
-watchmen	10	'wɔtʃmən	n. 守望者
+watchmen	7	'wɔtʃmən	n. 守望者
 watchout	10	'wɔtʃajt, 'wɔ:-	n. 留神观察, 留心守候, 监视
 watchstrap	10	'wɒtʃstræp	n. 表带
 watchtower	8	'wɒtʃ.tauә	n. 了望塔
-watchtowers	10	ˈwɔtʃˌtaʊəz	n. 瞭望塔, 岗楼( watchtower的复数形式 )
+watchtowers	8	ˈwɔtʃˌtaʊəz	n. 瞭望塔, 岗楼( watchtower的复数形式 )
 watchword	7	'wɒtʃwә:d	n. 暗号, 口令, 标语, 口号
-watchwords	10	ˈwɔtʃˌwɜ:dz	n. 口令( watchword的复数形式 ); 暗语; 暗号; 口号
+watchwords	7	ˈwɔtʃˌwɜ:dz	n. 口令( watchword的复数形式 ); 暗语; 暗号; 口号
 watchwork	10	'wɔtʃw\\\\:k, 'wɔ:-	n. 手表机构
 water	1	'wɒ:tә	n. 水, 雨水, 海水, 水位, 水面, 流水	vt. 给...浇水, 供以水, 注入水, 使湿	vi. 流泪, 流口水, 加水	a. 水的, 水上的, 水生的, 含水的
 water back	1	ˈwɔ:tə bæk	贮水器，加热水池，加热管道
@@ -1014,11 +1014,11 @@ watercolouring	10	'wɔ:tə,kʌlə; 'wɔ-	n. 水彩画颜料；水彩画	adj. 水
 watercolourist	9		n. 水彩画作者, 水采画家
 watercooler	8	wɔ:tə'ku:lər	[医]水冷却器, 冷却器
 watercourse	8	'wɒtәkɒ:s	n. 水道, 河道	[法] 水流权, 河流, 水路
-watercourses	10	ˈwɔ:təkɔ:siz	n. 水道, 河道( watercourse的复数形式 )
+watercourses	8	ˈwɔ:təkɔ:siz	n. 水道, 河道( watercourse的复数形式 )
 watercraft	8	'wɒtәkrɑ:ft	n. 水性, 船舶, 驾船技术
 watercress	7	'wɔ:tәkres	n. 水田芥, 西洋菜
 waterdrop	10	'wɔːtə,drɒp	n. 滴水, 水滴
-watered	9	'wɔ:tәd	a. 洒了水的, 用水的, 搀了水的, 有波纹的, 有光泽的, 滥发的	[法] 票面额增加而实际价值并未相应增加的
+watered	1	'wɔ:tәd	a. 洒了水的, 用水的, 搀了水的, 有波纹的, 有光泽的, 滥发的	[法] 票面额增加而实际价值并未相应增加的
 watered-down	7	'wɔ:tәd'dajn, 'wɔ-	a. 用水冲淡的, 打折扣的
 waterfall	5	'wɒtәfɒ:l	n. 瀑布
 waterfinder	10	'wɔ:tә,faindә(r), 'wɔ-	n. 探测水源的人
@@ -1037,7 +1037,7 @@ waterhead	10	'wɒtәheid	n. 水源, 水坝拦住的水, 脑积水
 waterhole	9		n. 水坑, 水眼
 waterhouse	6		n. 沃特豪斯（意大利画家）
 wateriness	10	'wɒtәrinis	n. 多水, 稀薄, 平淡
-watering	6	'wɔ:tәriŋ	n. 洒水, 冲淡, 搀水, 供水, 浇水, 灌溉, 排水渠	[经] 虚报, 冲淡, 掺水
+watering	1	'wɔ:tәriŋ	n. 洒水, 冲淡, 搀水, 供水, 浇水, 灌溉, 排水渠	[经] 虚报, 冲淡, 掺水
 watering-hole	10	'wɔ:tərɪŋh'əʊl	n. 动物常去饮水的地方, 酒吧, 酒馆
 watering-place	10	'wɔ:tərɪŋpl'eɪs	n. 动物常去饮水的地方, 海水浴场, 矿泉疗养地
 waterish	10	'wɔ:tәriʃ, 'wɔ-	a. 湿的, 充满水的
@@ -1049,30 +1049,30 @@ waterlocked	10	'wɒtәlɒkt	a. 环水的
 waterlocks	10	'wɒtәlɒks	n. 水闸
 waterlog	9	'wɒtәlɒg	vt. 使(船等)浸满水, 使进水失控
 waterlogged	7	'wɒtәlɒgd	a. 浸满水的, 涝的	[法] 漏水或进水的, 进水的
-waterlogging	10	'wɒtәlɒgiŋ	n. 涝, 水浸
+waterlogging	9	'wɒtәlɒgiŋ	n. 涝, 水浸
 waterloo	5	,wɔ:tә'lu:	n. 滑铁卢, (喻)惨败, (喻)致命的打击, 决定性的竞赛
 waterman	7	'wɔ:tәmәn	n. 船工, 船家, 船夫, 划手
 watermanship	10	'wɔ:tәmәnʃip, 'wɔ-	n. 水上职业, 划船技术, 水性
 watermark	8	'wɒtәmɑ:k	n. 水位标志, 水印	vt. 印水印于
-watermarks	10	ˈwɔ:təmɑ:ks	n. 水印( watermark的复数形式 )
+watermarks	8	ˈwɔ:təmɑ:ks	n. 水印( watermark的复数形式 )	n. 水位标志, 水印	vt. 印水印于
 watermelon	5	'wɒtә.melәn	n. 西瓜
-watermelons	10	ˈwɔ:təˌmelənz	n. 西瓜( watermelon的复数形式 )
+watermelons	5	ˈwɔ:təˌmelənz	n. 西瓜( watermelon的复数形式 )	n. 西瓜
 watermill	9	ˈwɔ:təmɪl	n. （尤指河旁的）水力磨
-watermills	10	ˈwɔ:təˌmilz	n. （尤指河旁的）水力磨( watermill的复数形式 )
+watermills	9	ˈwɔ:təˌmilz	n. （尤指河旁的）水力磨( watermill的复数形式 )
 waterpipe	10	wɔ:tə'paɪp	热水管
 waterpot	10	'wɔːtəpɒt	n. 水瓶, 水罐, 水缸(一般指陶器)
 waterpower	10	'wɒtә.pauә	n. 水力, 水能
 waterproof	5	'wɒtәpru:f	n. 防水材料	a. 不透水的, 防水的	vt. 使防水
-waterproofed	10	ˈwɔ:təpru:ft	v. 使防水, 使不透水( waterproof的过去式和过去分词 )
+waterproofed	5	ˈwɔ:təpru:ft	v. 使防水, 使不透水( waterproof的过去式和过去分词 )
 waterproofer	10	'wɔ:təpru:fər	防水层[布, 材料]
-waterproofing	8	'wɔ:tә.pru:fiŋ. 'wɔ-	a. 防水的
+waterproofing	5	'wɔ:tә.pru:fiŋ. 'wɔ-	a. 防水的
 waterproofness	9	'wɔ:təpru:fnəs	防水性
-waterproofs	10	ˈwɔ:təpru:fs	n. 防水衣物, 雨衣 usually plural( waterproof的名词复数 )	v. 使防水, 使不透水( waterproof的第三人称单数 )
+waterproofs	5	ˈwɔ:təpru:fs	n. 防水衣物, 雨衣 usually plural( waterproof的名词复数 )	v. 使防水, 使不透水( waterproof的第三人称单数 )
 waterret	10	'wɔ:tәret, 'wɔ-	vt.用水浸(麻),用水沤( 麻)
-waters	6	'wɔ:tәz	n. 大片的水, 领海, 近海, 海域, 江水, 湖水, 河水, 矿泉水	[医] 羊水(俗名)
+waters	1	'wɔ:tәz	n. 大片的水, 领海, 近海, 海域, 江水, 湖水, 河水, 矿泉水	[医] 羊水(俗名)
 waterscape	10	'wɔ:tәskeip	n. 水景, 海景,水景画
 watershed	5	'wɒtәʃed	n. 流域, 分水岭	[医] 分水界, 分水岭
-watersheds	10	'wɔ:təʃedz	n. 分水岭( watershed的复数形式 ); 分水线; 转折点; 流域
+watersheds	5	'wɔ:təʃedz	n. 分水岭( watershed的复数形式 ); 分水线; 转折点; 流域
 watershoot	10	'wɔ:tәʃu:t, 'wɔ-	n. 排水管,[植]徒长枝
 waterside	7		n. 水边, 海滨, 湖滨, 河滨
 waterski	9		进行水橇滑水
@@ -1080,7 +1080,7 @@ waterskin	10	'wɔ:tәskin, 'wɔ-	n. (储水或运水用的)革制水袋
 watersoaked	10	wɔ:tər'səʊkt	用水浸湿的
 watersplash	10	'wɔ:tәsplæʃ, 'wɔ-	n. (河流横过的)浸水路段, 流过路面的浅流
 waterspout	9	'wɒtәspaut	n. 海龙卷, 水落管
-waterspouts	10	'wɔːtəspaʊt	n. 海龙卷；排水口
+waterspouts	9	'wɔːtəspaʊt	n. 海龙卷；排水口
 waterstone	8	'wɔ:tәstәun	水磨石, [pl.][地质]水石层
 watersupply	10	wɔ:təsʌp'laɪ	供水设备
 watertable	10	ˊwɒːtәteibl	n. 地下水面
@@ -1089,9 +1089,9 @@ watertightness	10	ˊwɒːtәtaitnis	n. 防水
 watertower	10	'wɔ:tərtaʊər	水塔
 waterward	10	'wɔ:tәwәd, 'wɔ-	adv. 向水,朝水
 waterway	5	'wɒtәwei	n. 航道, 水路	[法] 水道, 水路航道
-waterways	10	'wɔ:təweɪz	n. 水路, 航道( waterway的复数形式 ); 河渠
+waterways	5	'wɔ:təweɪz	n. 水路, 航道( waterway的复数形式 ); 河渠
 waterwheel	8	'wɔ:tәwi:l	n. 水轮, 水车, 辘轳
-waterwheels	10	'wɔ:təhwi:l, 'wɔ-	n. 水车；水轮；吊水机
+waterwheels	8	'wɔ:təhwi:l, 'wɔ-	n. 水车；水轮；吊水机
 waterwings	10	'wɔ:təwɪŋz	n. （学游泳的）浮袋
 waterwork	10	'wɔ:təwɜ:k	眼泪；水工建筑；装饰用喷泉
 waterworks	8	'wɒtәwә:ks	n. 供水系统, 自来水厂, 喷泉, 眼泪
@@ -1108,16 +1108,16 @@ watson	4	'wɔtsn	[计] 沃森
 watsonian	10	'wɔtsəniən	a. 华生式的(指像福尔摩斯的助手华生一样外行的)
 watt	5	wɒt	n. 瓦(特)	[化] 瓦; 瓦特
 wattage	8	'wɒtidʒ	n. 瓦(特)数	[医] 瓦特数
-wattages	10	'wɒtɪdʒ	n. 瓦特数, 瓦数
+wattages	8	'wɒtɪdʒ	n. 瓦特数, 瓦数
 wattana	8		n. (Wattana)人名；(泰)瓦达那
-watter	10	'wɔtә	瓦消耗量, 瓦消耗者
+watter	8	'wɔtә	瓦消耗量, 瓦消耗者
 wattful	10	'wɔtful	有功的, 与电压同相的
 wattle	8	'wɒtl	n. 枝条构架, 编条, 枝条, 板条, 肉垂, 鱼须	a. 由编条做成的, 板条的	vt. 用编条做成
-wattled	10	'wɒtld	a. 由枝条编筑的, 有肉垂的
-wattles	10	ˈwɔtlz	n. 编条( wattle的名词复数 ); 枝条; 枝条编成的篱笆; 板条	v. 用编条做成( wattle的第三人称单数 )
-wattling	10	ˈwɔtlɪŋ	v. 用编条做成( wattle的现在分词 )
+wattled	8	'wɒtld	a. 由枝条编筑的, 有肉垂的
+wattles	8	ˈwɔtlz	n. 编条( wattle的名词复数 ); 枝条; 枝条编成的篱笆; 板条	v. 用编条做成( wattle的第三人称单数 )
+wattling	8	ˈwɔtlɪŋ	v. 用编条做成( wattle的现在分词 )	n. 枝条构架, 编条, 枝条, 板条, 肉垂, 鱼须	a. 由编条做成的, 板条的	vt. 用编条做成
 wattmeter	10	'wɒtmitә	n. 瓦特计	[化] 瓦特计
-watts	6		n. 瓦特（功率单位）
+watts	5		n. 瓦特（功率单位）
 waucht	10	wɑ:kt, wɔ:kt	<苏格兰> n.大口的吞饮
 waugh	6	wɔ:	沃(姓氏)
 waughammer	10	'wɔ:,hæmә	架式凿岩机
@@ -1141,7 +1141,7 @@ wave-cut	10	'weɪvk'ʌt	浪蚀的
 wave-form	10	'weɪvf'ɔ:m	n. 波形
 wave-guide	10	'weɪvɡ'aɪd	n. 波导，波导管
 waveband	9	ˈweɪvbænd	n. （无线电的）波段
-wavebands	10	ˈweɪvˌbændz	n. （无线电的）波段( waveband的复数形式 )
+wavebands	9	ˈweɪvˌbændz	n. （无线电的）波段( waveband的复数形式 )
 wavecrest	10	'wævɪkrɪst	波峰
 waveform	7	'weivfɔ:m	[计] 波形
 wavefront	8	'weivfrʌnt	[计] 波前
@@ -1149,7 +1149,7 @@ wavefunction	8		波函数
 waveguide	8	'weiv^aid	[计] 波导, 波导管	[化] 波导
 wavelengh	10	ˊweileŋθ	n. 波长
 wavelength	5	'weivleŋθ	n. 波长	[化] 波长
-wavelengths	10	weɪvleŋsθ	n. <物>波长( wavelength的复数形式 ); 具有相同的/不同的思路; 合拍; 不合拍
+wavelengths	5	weɪvleŋsθ	n. <物>波长( wavelength的复数形式 ); 具有相同的/不同的思路; 合拍; 不合拍
 waveless	10	'weivlis	a. 无波的, 平静的
 wavelet	8	'weivlit	n. 小浪, 微波	[化] 子波
 wavelike	10	'weivlaik	a. 波浪般的, 波状的	adv. 波浪般地, 波状地
@@ -1157,21 +1157,21 @@ waveness	10	'weivnis	波纹度, 波形, 波纹
 waveney	9		n. 韦弗尼 (英国国会选区)
 waveoff	10	'weivɔf,-ɔ:f	n. [空](信号或指令用语)禁止着陆,复飞
 waver	5	'weivә	n. 动摇, 踌躇, 挥动者	vi. 摇摆, 颤抖, 摆动, 摇曳, 犹豫
-wavered	10	ˈweivəd	v. 摇摆, 摇晃, 动摇( waver的过去式和过去分词 )
+wavered	5	ˈweivəd	v. 摇摆, 摇晃, 动摇( waver的过去式和过去分词 )
 waverer	9		n. 摇晃的人, 犹豫不决的人, 动摇不定的人
-wavering	8		a. 摇摆的, 抖动的, 摇曳的, 犹豫不决的, 动摇的
+wavering	5		a. 摇摆的, 抖动的, 摇曳的, 犹豫不决的, 动摇的
 waveringly	10	'weivәriŋli	adv. 摇摆着, 摇动着, 犹豫着
 waverley	7		n. 威弗利（男子名）；威弗利（苏格兰作家瓦尔特·司各特的小说）
 wavery	9	'weɪvərɪ	a. 波动的
-waves	10	weivz	n. 波（wave的复数形式）
+waves	2	weivz	n. 波（wave的复数形式）	n. 波, 波浪, 波动, 起伏, 高潮, 潮涌, 挥手致意, (气压)突变	vi. 波动, 飘动, 挥手示意, 起伏	vt. 使波动, 使飘扬, 挥舞, 使成波浪形
 waveson	10	'weivsәn	n. 失事船的漂流物
 wavetable	10	ˈweɪvteɪbl	波表
 wavey	10	'weivi	n. <加拿大>[鸟]雪雁
-wavier	10	ˈweɪvi:ə	a. 波状的, 有波纹的, 起伏的( wavy的比较级 )
+wavier	6	ˈweɪvi:ə	a. 波状的, 有波纹的, 起伏的( wavy的比较级 )
 wavilness	10	ˊweivinis	n. 波浪状;起伏;滚动
 wavily	10	ˊweivili	adv. 波浪地;起伏地;滚动地
 waviness	10	'weivinis	波状, 波纹形
-waving	6		a. 波浪状的
+waving	2		a. 波浪状的
 wavy	6	'weivi	a. 有波浪的, 多浪的, 波浪状的, 波动的, 不稳定的
 waw	10	wɔ:,vɔ:v,vɑ:v	n. 希伯来语的第六个字母(亦作waw)
 wawa	10	'wɑ:wɑ:	n. 瓦瓦（多哥省份名）
@@ -1189,13 +1189,13 @@ wax plant	5	wæks plɑ:nt	毯兰
 wax-sealed	10	'wækss'i:ld	蜡封
 waxbill	10	'wæksbil	n. 梅花雀
 waxdip	10	'wæksdip	浸蜡, 浸涂蜡
-waxed	6	'wæksid	a. 上过蜡的；防水的
+waxed	5	'wæksid	a. 上过蜡的；防水的
 waxen	8	'wæksn	a. 蜡的, 象蜡一样软的, 无生气的, 苍白的
 waxer	10	'wæksә	上蜡工, 打蜡工, 上蜡机操作工, 涂蜡机, 上蜡机 waxer man 涂蜡机操作工
-waxes	10	wæksiz	n. 蜡( wax的名词复数 ); 耳垢, 耳屎
+waxes	5	wæksiz	n. 蜡( wax的名词复数 ); 耳垢, 耳屎
 waxflower	10	'wæksflaʊə	多花千金藤
 waxiness	10	'wæksinis	n. 蜡质, 柔软
-waxing	8	'wæksiŋ	[医] 上蜡, 蜡膜形成
+waxing	5	'wæksiŋ	[医] 上蜡, 蜡膜形成
 waxlight	10	'wækslait	n. 蜡烛
 waxwing	9	'wækswiŋ	n. 朱缘蜡翅鸟
 waxwork	8	'wækswә:k	n. 蜡制品, 蜡像
@@ -1220,14 +1220,14 @@ wayboard	10	'weibɔ:d	(两厚层之间的)薄隔板
 waybread	10	'weibred	n. <英>[植]宽叶车前
 wayfare	10	'weifeә	vi.旅行(尤指步行)
 wayfarer	8	'wei.fєәrә	n. 旅行者
-wayfarers	10	ˈweɪˌfeərəz	n. 旅人, （尤指）徒步旅行者( wayfarer的复数形式 )
+wayfarers	8	ˈweɪˌfeərəz	n. 旅人, （尤指）徒步旅行者( wayfarer的复数形式 )
 wayfaring	10	'wei.fєәriŋ	a. 旅行的	n. 徒步旅行
 waygoing	10	'wei^әuiŋ	n. 出发, 动身
 waylaid	@waylay
 wayland	10	'weɪlənd	n. 韦兰（日耳曼和英国民间传说中的隐身铁匠）；卫兰德
 waylay	7	wei'lei	vt. 伏击, 埋伏	[法] 挡路抢劫, 挡路, 挡截
-waylaying	10	ˈweiˈleiŋ	v. 拦截, 拦路( waylay的现在分词 )
-waylays	10	ˈweiˈleiz	v. 拦截, 拦路( waylay的第三人称单数 )
+waylaying	7	ˈweiˈleiŋ	v. 拦截, 拦路( waylay的现在分词 )	vt. 伏击, 埋伏	[法] 挡路抢劫, 挡路, 挡截
+waylays	7	ˈweiˈleiz	v. 拦截, 拦路( waylay的第三人称单数 )
 wayleave	10	'weili:v	n. 通行权	[法] 通行权
 wayless	10	'weilis	a. 无路的
 waymark	10	'weimɑ:k	n. 路标
@@ -1235,9 +1235,9 @@ waymarked	8		路标
 waymarker	10	'weɪmɑːk	n. 路标	vt. 给…设路标
 wayne	4	wein	n. 韦恩（男子名）
 waypoint	8	ˈweɪpɔɪnt	[体]航途基准点; [航空]航路点
-ways	10	weiz	n. 方法（way的复数）；滑路
+ways	1	weiz	n. 方法（way的复数）；滑路	n. 路, 路线, 路途, 方法, 道路, 情形, 规模, 习惯, 行业, 方面	adv. 远远地, 非常
 wayside	7	'weisaid	n. 路旁	a. 路旁的
-waysides	10	ˈweɪˌsaɪdz	n. 路边( wayside的复数形式 )
+waysides	7	ˈweɪˌsaɪdz	n. 路边( wayside的复数形式 )	n. 路旁	a. 路旁的
 waystation	10	'weisteiʃәn	[美](快车不停的)小站, 中间站
 waytrain	10	'weitrein	[美](铁路上的)逢站必停的普通客车, 慢车
 wayward	6	'weiwәd	a. 任性的, 难以捉摸的, 不稳定的, 刚愎的	[法] 顽强的, 任性的, 不规则的
@@ -1285,32 +1285,32 @@ weak-ness	10	ˈwiːknəs	n. 弱点；软弱；嗜好
 weak-spirited	10	'wi:k'spiritid	a. 缺乏勇气的, 忍气吞声的
 weak-willed	10	'wi:kwild	a. 意志薄弱的
 weaken	4	'wi:kәn	vt. 削弱, 减弱, 使虚弱	vi. 变弱, 变软弱
-weakened	6	ˈwi:kənd	a. 虚弱的	v. （使）削弱, （使）变弱( weaken的过去式和过去分词 )
+weakened	4	ˈwi:kənd	a. 虚弱的	v. （使）削弱, （使）变弱( weaken的过去式和过去分词 )
 weakener	10	'wi:kənər	减光板
-weakening	7		[经] 疲软
-weakens	10	ˈwi:kənz	v. （使）削弱, （使）变弱( weaken的第三人称单数 )
-weakest	6	wi:kɪst	a. 弱的( weak的最高级 ); 微弱的; 无说服力的; 淡的
+weakening	4		[经] 疲软
+weakens	4	ˈwi:kənz	v. （使）削弱, （使）变弱( weaken的第三人称单数 )
+weakest	2	wi:kɪst	a. 弱的( weak的最高级 ); 微弱的; 无说服力的; 淡的
 weakfish	9	'wi:kfɪʃ	n. 细肉鱼（一种食用鱼）
 weakhearted	10	'wi:k'hɑ:tid	a. 胆怯的, 怯懦的; 好心的, 心软的
 weakling	8	'wi:kliŋ	n. 虚弱的人, 弱小的动物, 低能儿	a. 虚弱的, 懦弱的
-weaklings	10	ˈwi:kliŋz	n. 软弱的人或动物( weakling的复数形式 )
+weaklings	8	ˈwi:kliŋz	n. 软弱的人或动物( weakling的复数形式 )
 weakly	5	'wi:kli	a. 弱的, 虚弱的	adv. 微弱地, 虚弱地
 weakness	3	'wi:knis	n. 虚弱, 薄弱, 弱点	[经] 欲振乏力
-weaknesses	10	'wi:knəsɪz	n. 虚弱( weakness的复数形式 ); 软弱; 弱点; 偏好
+weaknesses	3	'wi:knəsɪz	n. 虚弱( weakness的复数形式 ); 软弱; 弱点; 偏好
 weal	7	wi:l	n. 福利, 幸福, 鞭痕	[法] 鞭痕, 条痕, 伤根
 weald	8	wi:ld	n. 旷野, 林地
 wealden	8	'wi:ldən	n. 威尔德统	a. 威尔德的；威尔德式的
-weals	10	wi:lz	n. <书>福利( weal的复数形式 ); 幸福; 鞭痕; 杖痕
+weals	7	wi:lz	n. <书>福利( weal的复数形式 ); 幸福; 鞭痕; 杖痕
 wealth	3	welθ	n. 财富, 资源, 财产, 丰富, 富裕, 大量	[经] 财富
 wealthily	10	'welθili	adv. 富有地, 丰富地
 wealthy	3	'welθi	a. 富有的, 丰裕的, 充分的
 wealthy man	3	ˈwelθi mæn	阔老
 wean	6	wi:n	vt. 使断奶, 使丢弃, 使断念	n. 小儿
-weaned	9	wi:nd	v. 使断奶( wean的过去式和过去分词 ); （从早年）了解; 经历过; （使）逐渐戒除恶习（或避免依赖…）
+weaned	6	wi:nd	v. 使断奶( wean的过去式和过去分词 ); （从早年）了解; 经历过; （使）逐渐戒除恶习（或避免依赖…）
 weaner	10	'wi:nər	断奶的幼畜, 断奶器
-weaning	9		[医] 断奶
+weaning	6		[医] 断奶
 weanling	10	'wi:nliŋ	n. 断奶婴儿	a. 刚断奶的
-weans	10	wi:nz	v. 使断奶( wean的第三人称单数 ); （从早年）了解; 经历过; （使）逐渐戒除恶习（或避免依赖…）
+weans	6	wi:nz	v. 使断奶( wean的第三人称单数 ); （从早年）了解; 经历过; （使）逐渐戒除恶习（或避免依赖…）
 weapon	1	'wepәn	n. 武器, 兵器	vt. 武装
 weapon system	1	ˈwepən ˈsistəm	武器系统
 weapon-grade	10	'wepənɡr'eɪd	武器等级，军用
@@ -1347,30 +1347,30 @@ wearability	10	.wεәrә'bilәti	n. 耐磨损性, 穿着性能
 wearable	7	'wєәrәbl	a. 可穿用的	n. 衣服
 wearer	7	'wєәrә	n. 穿用者
 wearful	10	wєәful	a. 疲惫的;无聊的;厌烦的
-wearied	10	ˈwiərid	v. （使）疲乏, （使）厌烦( weary的过去式和过去分词 ); 劳顿
-wearies	10	ˈwiəriz	v. （使）疲乏, （使）厌烦( weary的第三人称单数 )
+wearied	4	ˈwiərid	v. （使）疲乏, （使）厌烦( weary的过去式和过去分词 ); 劳顿
+wearies	4	ˈwiəriz	v. （使）疲乏, （使）厌烦( weary的第三人称单数 )
 weariful	10	'wiәriful	a. 使人疲倦的, 使人厌烦的
 weariless	10	'wiәrilis	a. 不倦的, 不厌烦的
 wearily	5	'wiәrili	adv. 疲倦地, 厌倦地, 无聊地
 weariness	7	'wiәrinis	n. 疲倦, 厌倦, 疲劳
-wearing	7	'wєәriŋ	a. 穿用的, 使疲惫的, 磨损的
+wearing	1	'wєәriŋ	a. 穿用的, 使疲惫的, 磨损的
 wearish	10	'wεəriʃ	a. [方言]; 无味的, 淡的, 未加盐的；乏味的, 无生气的; 病态的, 有病的, 虚弱的; 凋谢的, 枯萎的
 wearisome	8	'wiәrisәm	a. 使疲倦的, 使厌倦的, 乏味的
 wearometer	10	weә'rɔmitә	磨耗计
 wearproof	10	'weәpru:f	a. 防磨损的, 耐用的
-wears	10	wɛəz	v. 穿着( wear的第三人称单数 ); 磨成; 使疲乏; 同意
+wears	1	wɛəz	v. 穿着( wear的第三人称单数 ); 磨成; 使疲乏; 同意
 weary	4	'wiәri	a. 疲倦的, 萎靡的, 厌倦的, 厌烦的	vt. 使疲倦, 使厌烦	vi. 疲乏, 生厌, 不耐烦
 weary of	4		厌烦
 weary of life	4		厌世
 weary out	4		使筋疲力尽, 消磨
-wearying	9	ˈwiəriŋ	v. （使）疲乏, （使）厌烦( weary的现在分词 )
+wearying	4	ˈwiəriŋ	v. （使）疲乏, （使）厌烦( weary的现在分词 )
 weasand	10	'wi:zәnd	n. 食管, 喉	[医] 气管
 weasel	7	'wi:zl	n. 鼬鼠, 狡猾的人, 告密者, 狡辩之辞	vi. 躲避, 告密
 weasel-faced	10	'wi:zәlfeist	a. 瘦长脸的
 weasel-worded	10	'wi:zəl,wə:did	a. 含糊其辞的, 模棱两可的
 weaseling	10	'wi:zәliŋ	[俗]狡猾, 诡计, 模棱两可的话, 狡猾的, 诡诈的
 weaselly	10	'wi:zəli	a. 狡猾的；鼬鼠的
-weasels	10	ˈwi:zəlz	n. 黄鼬( weasel的复数形式 ); 黄鼠狼; 狡猾的人; 含糊的话
+weasels	7	ˈwi:zəlz	n. 黄鼬( weasel的复数形式 ); 黄鼠狼; 狡猾的人; 含糊的话
 weat	10	'wi:t	abbr. weathertight 防风雨的
 weather	2	'weðә	n. 天气, 气象, 处境	a. 迎风的	vt. 使受风吹雨打, 侵蚀, 使风化, 经受住	vi. 风化, 受侵蚀, 经受风雨
 weather along	2		在恶劣的天气里航行,顶风冒雨前进,不顾恶劣的天气继续行进
@@ -1410,13 +1410,13 @@ weathercast	10	'weðәkɑ:st;-kæst	n. ( 无线电或电视播放的) 气象报�
 weathercaster	10	'weðəkɑ:stə	n. (电台等的)气象预报播音员, 天气预报广播员
 weathercoat	10	'weðәkәjt	n. <主英>风雨衣,风雪大衣
 weathercock	9	'weðәkɒk	n. 风标, 随风倒的人
-weathercocks	10	ˈweðəkɔks	n. 风标, 随风倒的人( weathercock的复数形式 )
+weathercocks	9	ˈweðəkɔks	n. 风标, 随风倒的人( weathercock的复数形式 )
 weathercondition	10	'weðәkәn,diʃәn	vt.使具有耐气候性,使适应各种气候
-weathered	6		a. 风化的, 倾斜的
+weathered	2		a. 风化的, 倾斜的
 weatherglass	10	'weðәglɑ:s	n. 晴雨表
 weatherhead	9		n. (Weatherhead)人名；(英)韦瑟黑德
 weatherill	9		n. (Weatherill)人名；(英)韦瑟里尔
-weathering	6	'weðәriŋ	n. 泻水坡, 风化	[化] 天然时效
+weathering	2	'weðәriŋ	n. 泻水坡, 风化	[化] 天然时效
 weatherize	10	'weðәraiz	vt.(尤指通过增加绝缘材料和嵌缝)增强(房屋等)的越冬御寒性能
 weatherliness	10	'weðәlinis	顶风能力, 抗风暴能力
 weatherman	7	'weðәmæn	n. 气象员；天气预报员
@@ -1424,10 +1424,10 @@ weatherology	10	,weðә'rɔlәdʒi	n. 气象学, 气象状态
 weatherometer	10	weðә'rɔmitә	老化试验机, 人工老化机
 weatherperson	10	'weðəpə:sən	n. 天气预报员
 weatherproof	8	'weðәpru:f	a. 防风雨的, 不受天气影响的	vt. 使防风雨
-weatherproofed	10	ˈweðəpru:ft	v. 使防风雨( weatherproof的过去分词 )
-weatherproofing	10	ˈweðəpru:fɪŋ	v. 使防风雨( weatherproof的现在分词 )
-weatherproofs	10	ˈweðəpru:fs	v. 使防风雨( weatherproof的第三人称单数 )
-weathers	10	ˈweðəz	n. 天气, 气象( weather的名词复数 )
+weatherproofed	8	ˈweðəpru:ft	v. 使防风雨( weatherproof的过去分词 )
+weatherproofing	8	ˈweðəpru:fɪŋ	v. 使防风雨( weatherproof的现在分词 )
+weatherproofs	8	ˈweðəpru:fs	v. 使防风雨( weatherproof的第三人称单数 )
+weathers	2	ˈweðəz	n. 天气, 气象( weather的名词复数 )
 weatherstrip	10	'weðәstrip	n. (门、窗的)挡风雨条
 weathertight	10	'weðәtait	a. 防风雨的
 weathervane	9	ˈweðəveɪn	a. 政治风方向标的（指表明当前投票倾向的一种可靠依据, 由此可预测选举结果）
@@ -1439,12 +1439,12 @@ weave	4	wi:v	n. 编法, 织法, 编织式样	vt. 编织, 组合, 编排, 使迂�
 weave a plot	4		编排情节
 weave along	4		迂回曲折绕道前进
 weave through	4		迂回曲折绕道通过
-weaved	10	wiːv	vt. 编织；编排；使迂回前进	vi. 纺织；编成；迂回行进	n. 织物；织法；编织式样
+weaved	4	wiːv	vt. 编织；编排；使迂回前进	vi. 纺织；编成；迂回行进	n. 织物；织法；编织式样
 weaver	5	'wi:vә	n. 织布者, 织工
 weaverbird	8	'wi:vәbә:d	n. 织布鸟
-weavers	10	ˈwi:vəz	n. 织工, 编织者( weaver的复数形式 )
-weaves	10	wi:vz	v. 编, 织, 织成( weave的第三人称单数 ); 编排; 杜撰; （把…）编成
-weaving	5		[机] 织动
+weavers	5	ˈwi:vəz	n. 织工, 编织者( weaver的复数形式 )
+weaves	4	wi:vz	v. 编, 织, 织成( weave的第三人称单数 ); 编排; 杜撰; （把…）编成
+weaving	4		[机] 织动
 weazand	10	'wi:zәnd	n. <古><方>食管, 喉
 weazen	10	'wi:zn	a. 凋谢的, 枯萎的
 web	3	web	n. 网, 蛛丝, 蹼, 织物, 圈套, 卷筒纸	vi. 结网, 形成网	vt. 织蜘蛛网于, 使落入圈套
@@ -1459,9 +1459,9 @@ web spider	4		程序名,(一种搜索关键字的软件)
 web-fingered	10	'web,fiŋ^әd	a. 蹼指的
 web-toed	10	'webtәjd	a. 蹼趾的,蹼足的
 webb	5		n. 韦勃（人名）；威布市（美国密苏里州的城市名）
-webbed	7	'webd	a. 网状的, 有网的	[医] 有蹼的
+webbed	3	'webd	a. 网状的, 有网的	[医] 有蹼的
 webber	7		n. 韦伯（姓氏）
-webbing	7	'webiŋ	n. 带子, 边带
+webbing	3	'webiŋ	n. 带子, 边带
 webbite	10	'webait	炼钢合金剂(5webbite7%钛, 其余为铝)
 webby	9	'webi	a. 丝网的
 webcam	8	'webkæm	n. 网络摄像头
@@ -1491,7 +1491,7 @@ weckamine	10	'wekәmain	中枢兴奋药
 wecker	10	'wekər	n. 老爷车
 wed	5	wed	vt. 与...结婚, 使结合	vi. 结婚
 wedd	8		韦德（人名）
-wedded	7	'wedid	a. 已结婚的, 结婚的, 结合的, 热爱...的, 执著的	wed的过去式和过去分词
+wedded	5	'wedid	a. 已结婚的, 结婚的, 结合的, 热爱...的, 执著的	wed的过去式和过去分词
 wedderburn	9		n. 纳撒尼尔·韦德伯恩
 wedding	3	'wediŋ	n. 婚礼, 结婚, 结婚周年纪念日, 结合	[法] 结婚, 婚礼, 结婚纪念日
 wedding anniversary	3	ˈwediŋ ˌæniˈvə:səri	结婚纪念
@@ -1516,9 +1516,9 @@ wedge shape	4	wedʒ ʃeip	楔形（断面）
 wedge shot	4	wedʒ ʃɔt	楔形掏槽爆破
 wedge-shaped	8	'wedʒʃeipt	a. 楔形的	[化] 楔形
 wedgebill	10	'wedʒbɪl	楔喙鸟
-wedged	9		a. 楔形的
+wedged	4		a. 楔形的
 wedgelike	10	wedʒ'laɪk	楔形的
-wedges	10	wedʒz	n. 楔( wedge的名词复数 ); 楔形物; （击高尔夫球的）楔形铁头球棒	v. 楔( wedge的第三人称单数 ); 楔形物; （击高尔夫球的）楔形铁头球棒
+wedges	4	wedʒz	n. 楔( wedge的名词复数 ); 楔形物; （击高尔夫球的）楔形铁头球棒	v. 楔( wedge的第三人称单数 ); 楔形物; （击高尔夫球的）楔形铁头球棒
 wedgewise	10	'wedʒwaiz	adv. 呈楔形地
 wedgie	9	'wedʒi	n. 楔形后跟的女鞋
 wedgies	10	'wedʒiz	[pl.][美]一种镶有楔形后跟的女式平底鞋
@@ -1540,41 +1540,41 @@ weeder	10	'wi:dә	n. 除草者
 weedery	10	'wi:dәri	杂草丛生的地方
 weedhead	10	'wi:dhed	n. <主美俚>吸大麻(成瘾)者
 weedicide	10	'wi:disaid	n. 除草剂	[化] 除草剂; 除莠剂
-weedier	10	ˈwi:di:ə	a. <非正, 贬> 瘦弱的( weedy的比较级 ); 性格软弱的; 杂草丛生的
+weedier	7	ˈwi:di:ə	a. <非正, 贬> 瘦弱的( weedy的比较级 ); 性格软弱的; 杂草丛生的
 weediness	10	ˊwiːdinis	n. 杂草状;瘦弱
-weeding	8		n. 除草；除杂草；（图书馆馆藏）汰旧更新
+weeding	4		n. 除草；除杂草；（图书馆馆藏）汰旧更新
 weedkiller	8	ˈwi:dkɪlə(r)	n. 除莠剂; 除草剂
 weedkilling	10	'wi:d,kiliŋ	n. 除草,灭草
 weedless	9	'wi:dlis	a. 无杂草的
-weeds	8	wi:dz	n. 丧服
+weeds	4	wi:dz	n. 丧服
 weedtrine	10	'wi:dtrain	络敌混剂
 weedy	7	'wi:di	a. 尽是杂草的, 似杂草的, 瘦弱的, 蔓生的
-weeing	10	wi:ɪŋ	v. 很小的, 极小的( wee的现在分词 ); 很早的
+weeing	4	wi:ɪŋ	v. 很小的, 极小的( wee的现在分词 ); 很早的
 week	1	wi:k	n. 星期, 周
 week about	1		每隔一周
 week after week	1	wi:k ˈɑ:ftə wi:k	接连好几个星期
 week by week	1		一周又一周	周复一周
 week-end	10	'wi:k 'end	n. 周末
 weekday	5	'wi:kdei	n. 周日, 平日	[计] 工作日
-weekdays	8		adv. 在每个周日, 在平时每天
+weekdays	5		adv. 在每个周日, 在平时每天
 weekend	2	'wi:kend	n. 周末, 周末休假
 weekend bag	2		周末旅行袋
 weekend warrior	3		(周末参加锻炼或劳动的)周末战士; 参加所属部队周末会议的预备役军人
 weekender	8	'wi:k.endә	n. 外出度周末的人
-weekends	8		adv. 在每周末
-weeklies	10	ˈwi:kliz	n. 周刊, 周报( weekly的名词复数 )
+weekends	2		adv. 在每周末
+weeklies	3	ˈwi:kliz	n. 周刊, 周报( weekly的名词复数 )
 weeklong	10	'wi:klɔŋ;-lɔ:ŋ	a. 为时一周的,持续一星期的
 weekly	3	'wi:kli	n. 周刊, 周报	a. 每周的, 一周一次的, 周刊的	adv. 每周, 一周一次
 weeknight	7	'wi:knait	n. 周日夜晚(指周末休息日以外的每个夜晚)
-weeknights	10	'wi:knaits	adv. 在周日夜晚,在每个周日夜晚
-weeks	8	wi:ks	n. 威克斯（姓氏）
+weeknights	7	'wi:knaits	adv. 在周日夜晚,在每个周日夜晚
+weeks	1	wi:ks	n. 威克斯（姓氏）
 weel	10	wi:l	adv. & adj.<苏格兰>=well
 weem	10	wi:m	洞穴, 地窖
 ween	10	wi:n	vt. 料想, 以为
 weenie	8	'wi:ni	a. 微小的, 细小的
 weenier	10	'wiːnɪ	n. [美国口语]；维也纳火腿肠
-weenies	10	ˈwi:niz	n. 微小的, 细小的( weenie的复数形式 )
-weeniest	10	'wiːnɪ	n. [美国口语]；维也纳火腿肠
+weenies	9	ˈwi:niz	n. 微小的, 细小的( weenie的复数形式 )
+weeniest	9	'wiːnɪ	n. [美国口语]；维也纳火腿肠
 weensy	10	'wi:nsi	a. 微小的, 细小的
 weeny	9	'wi:ni	a. 微小的, 细小的
 weep	4	wi:p	n. 哭, 哭泣	vi. 哭泣, 流泪, 哀悼, 滴落	vt. 哭着使..., 悲叹, 滴下
@@ -1591,18 +1591,18 @@ weep with joy	4		高兴得哭起来
 weepage	10	'wi:pidʒ	渗出, 渗出液体, 滴下
 weeper	9	'wi:pә	n. 哭泣者
 weepie	10	'wi:pi	n. 伤感的电影, 伤感的戏剧
-weepies	10	ˈwi:pi:z	n. 要哭的, 眼泪汪汪的( weepy的复数形式 ); （故事、电影等）使人伤心的
-weeping	6	'wi:piŋ	n. 哭泣, 流泪	a. 哭泣的, 滴水的, 泪汪汪的, 下雨的, 多雨的, 垂枝的
-weeps	10	wi:ps	v. （通常因悲伤）哭泣( weep的第三人称单数 ); 流泪; 悲哀; 哀悼
+weepies	8	ˈwi:pi:z	n. 要哭的, 眼泪汪汪的( weepy的复数形式 ); （故事、电影等）使人伤心的
+weeping	4	'wi:piŋ	n. 哭泣, 流泪	a. 哭泣的, 滴水的, 泪汪汪的, 下雨的, 多雨的, 垂枝的
+weeps	4	wi:ps	v. （通常因悲伤）哭泣( weep的第三人称单数 ); 流泪; 悲哀; 哀悼
 weepy	8	'wi:pi	a. 要哭的, 眼泪汪汪的	n. 伤感的电影(或小说、戏剧等)
-wees	10	wi:z	v. 很小的, 极小的( wee的第三人称单数 ); 很早的
+wees	4	wi:z	v. 很小的, 极小的( wee的第三人称单数 ); 很早的
 weet	10	wi:t	v. <古>=know
 weetabix	9		维他麦
 weever	10	'wi:vә(r)	n. 鲈鱼
 weevil	7	'wi:vil	n. 象甲	[医] 象鼻虫(米麦仓虫)
 weeviled	10	'wi:vild	a. [亦作weevily, weevilvy ／'wi:vili／] 【植物学】象甲虫遍布的,长满象甲虫的
 weevilly	10	ˊwiːvili	a. 为象鼻虫蛀的
-weevils	10	'wi:vɪlz	n. 象鼻虫( weevil的复数形式 )
+weevils	7	'wi:vɪlz	n. 象鼻虫( weevil的复数形式 )	n. 象甲	[医] 象鼻虫(米麦仓虫)
 weevily	10	'wi:vɪlɪ	a. 生满象甲的
 weft	8	weft	n. 织物, 狭长求救信号旗, 求救信号
 wegener	9		n. (Wegener)人名；(德、罗)韦格纳
@@ -1623,14 +1623,14 @@ weigh-in	10	ˈweɪˌɪn	n. 赛前称体重
 weighable	10	'weiәbl	a. 可量重的, 可称的
 weighbeam	10	'weibi:m	n. 大秤杆
 weighbridge	9	'weibridʒ	n. 地秤, 桥秤	[化] 地中衡; 称量机; 地秤
-weighed	10	weid	v. 称…的重量( weigh的过去式和过去分词 ); 重达; 权衡, 考虑; 有…重
+weighed	3	weid	v. 称…的重量( weigh的过去式和过去分词 ); 重达; 权衡, 考虑; 有…重
 weigher	10	'weiә	n. 过秤员, 过磅员	[经] 过磅员
 weighhouse	10	'weihaus	n. 过磅处
-weighing	6	'weiiŋ	[化] 称量
+weighing	3	'weiiŋ	[化] 称量
 weighlock	10	'weilɒk	n. 衡闸
 weighman	10	'weimәn	n. 过磅员
 weighmaster	10	'weɪmɑ:stə	管理公共磅秤的人, （厂矿中的）称产品重量者
-weighs	10	weiz	v. 称…的重量( weigh的第三人称单数 ); 重达; 权衡, 考虑; 有…重
+weighs	3	weiz	v. 称…的重量( weigh的第三人称单数 ); 重达; 权衡, 考虑; 有…重
 weighshaft	10	'weiʃɑ:ft;-ʃæft	n. 摇臂轴
 weight	1	weit	n. 重, 重量, 体重, 砝码, 重大, 影响, 力量	vt. 加重量于, 压迫, 使加权, 称重量	[计] 粗细
 weight belt	3	weit belt	配重带
@@ -1641,16 +1641,16 @@ weight unit	1	weit ˈju:nit	单位权
 weight-lift	10	weɪt lɪft	杠铃
 weight-lifter	10	weit'liftə	n. 举重的人
 weight-lifting	10	'weɪtl'ɪftɪŋ	n. 举重
-weighted	6	'weitid	a. 偏向的, 偏重的, 有利的	[计] 加权的
-weightier	10	ˈweɪti:ə	a. 重大的, 重要的, 严重的( weighty的比较级 )
+weighted	1	'weitid	a. 偏向的, 偏重的, 有利的	[计] 加权的
+weightier	6	ˈweɪti:ə	a. 重大的, 重要的, 严重的( weighty的比较级 )
 weightily	9	'weitili	adv. 重, 沉重地, 重要地
 weightiness	9	'weitinis	n. 重, 沉重, 重要性
-weighting	6	'weitiŋ	n. 附加物, 地区生活补贴	[计] 加权
-weightings	10	ˈweitiŋz	n. 额外的（开销等）( weighting的复数形式 )
+weighting	1	'weitiŋ	n. 附加物, 地区生活补贴	[计] 加权
+weightings	1	ˈweitiŋz	n. 额外的（开销等）( weighting的复数形式 )
 weightless	7	'weitlis	a. 无重量的, 失重的, 不重要的
 weightlessness	7		[化] 失重	[医] 失重[状态]
 weightlifter	9	ˈweitˌliftə	n. 举重者
-weightlifters	10	weɪt'lɪftəz	n. 举重者( weightlifter的复数形式 )
+weightlifters	9	weɪt'lɪftəz	n. 举重者( weightlifter的复数形式 )
 weightlifting	10	ˈweɪtlɪftɪŋ	n. 举重
 weightograph	10	'weitә,^rɑ:f	自动(记录)称量器, 自记秤
 weighty	6	'weiti	a. 重的, 有份量的, 沉重的, 重大的, 严肃的	[法] 有影响力的, 重要的, 重的
@@ -1669,9 +1669,9 @@ weirdie	10	'wiәdi	n. <口>古怪的人,怪物,怪事
 weirdly	7		adv. 古怪地
 weirdness	7		n. 命运；不可思议；离奇
 weirdo	7	ˈwɪədəʊ	n. 古怪的人, 奇怪的人
-weirdos	10	ˈwɪədəʊz	n. 古怪的人, 奇怪的人( weirdo的复数形式 )
+weirdos	7	ˈwɪədəʊz	n. 古怪的人, 奇怪的人( weirdo的复数形式 )
 weirdy	10	'wiәdi	n. 古怪的人
-weirs	10	wiəz	n. 堰, 鱼梁（指拦截游鱼的枝条篱）( weir的复数形式 )
+weirs	5	wiəz	n. 堰, 鱼梁（指拦截游鱼的枝条篱）( weir的复数形式 )
 weisenheimer	10	'waizenhaimә	[美俚]自作聪明的人, 自以为是的人
 weismannism	10	ˊwaismәnizәm	n. 魏斯曼学说
 weiss	8	wais	n. 外斯（原子磁矩单位）；白色
@@ -1684,20 +1684,20 @@ welcome in	2		欢迎加入
 welcome mat	4	ˈwelkəm mæt	<美>门口的擦鞋垫
 welcome to	2	ˈwelkəm tu:	欢迎…
 welcome with	2		以…欢迎
-welcomed	10	ˈwelkəmd	v. 欢迎( welcome的过去式和过去分词 ); 迎接; 乐于接受; 希望有
-welcomes	10	ˈwelkəmz	n. 欢迎, 迎接( welcome的名词复数 )	v. 欢迎( welcome的第三人称单数 ); 迎接; 乐于接受; 希望有
-welcoming	5	ˈwelkəmɪŋ	v. 欢迎( welcome的现在分词 ); 迎接; 乐于接受; 希望有
+welcomed	2	ˈwelkəmd	v. 欢迎( welcome的过去式和过去分词 ); 迎接; 乐于接受; 希望有
+welcomes	2	ˈwelkəmz	n. 欢迎, 迎接( welcome的名词复数 )	v. 欢迎( welcome的第三人称单数 ); 迎接; 乐于接受; 希望有
+welcoming	2	ˈwelkəmɪŋ	v. 欢迎( welcome的现在分词 ); 迎接; 乐于接受; 希望有
 weld	6	weld	n. 焊接处, 焊接	vt. 焊接, 使密接, 使结合, 使成整体	vi. 焊牢
 weldable	10	'weldәbl	a. 可焊的
-welded	8		v. 焊接；使结合（weld的过去分词）
+welded	6		v. 焊接；使结合（weld的过去分词）	n. 焊接处, 焊接	vt. 焊接, 使密接, 使结合, 使成整体	vi. 焊牢
 welder	7	'weldә	n. 焊接工	[化] 焊机
-welders	10	ˈweldəz	n. 焊接工( welder的复数形式 )
+welders	7	ˈweldəz	n. 焊接工( welder的复数形式 )	n. 焊接工	[化] 焊机
 welding	6	'weldiŋ	a. 焊的	[机] 熔接, 焊接, 锻接
 weldless	10	'weldlis	a. 无焊缝的	[化] 无缝的; 无焊缝的
 weldment	10	'weldmәnt	n. 焊(接)件,焊成件
 weldon	8	'weldәn	n. 韦尔登（男子名）
 weldor	10	'weldә(r)	n. 焊工
-welds	10	weldz	n. 焊接点, 焊接处( weld的名词复数 )	v. 焊接( weld的第三人称单数 ); 熔接; 锻接; 使紧密结合
+welds	6	weldz	n. 焊接点, 焊接处( weld的名词复数 )	v. 焊接( weld的第三人称单数 ); 熔接; 锻接; 使紧密结合
 weldwood	10	'weldwud	特制胶合板
 welfare	2	'welfєә	n. 福利, 安宁, 幸福, 福利事业	a. 福利的
 welfare fund	2		n. 福利基金
@@ -1716,24 +1716,24 @@ well and truly	2		决定性地, 确实地
 well as	1		不仅,除...外
 well at ease	3		安逸,自在,无拘束,高枕无忧
 well away	1	wel əˈwei	进展顺利, 已有了好的开端, 微醉
-well being	2	wel ˈbi:ɪŋ	n. 健康; 幸福; 保持良好状态
+well being	1	wel ˈbi:ɪŋ	n. 健康; 幸福; 保持良好状态
 well born	2		出身高贵的；出身名门的
 well cut	1		做工精细的；考究的
 well deck	3	wel dek	（浮船坞的）船台甲板, 井甲板
-well done	9	wel dʌn	做得不错
+well done	1	wel dʌn	做得不错
 well enough	1		还好, 还可以
-well established	3		地位稳固的；树立起声誉的；得到确认的
+well established	1		地位稳固的；树立起声誉的；得到确认的
 well in	1		n. (Wellin)人名；(瑞典)韦林
-well known	3	wel nəʊn	众所周知的; 出名的
-well meaning	2		出于好心的, 好心好意的, 善意的（但常事与愿违）
+well known	1	wel nəʊn	众所周知的; 出名的
+well meaning	1		出于好心的, 好心好意的, 善意的（但常事与愿违）
 well off	1		富裕的, 处境好的
 well out of	1		幸运地摆脱
 well over	1	wel ˈəuvə	溢出, 泛滥
-well paid	4		报酬（或薪金）丰厚的
+well paid	1		报酬（或薪金）丰厚的
 well point	1	wel pɔint	井点
 well read	1	wel ri:d	a. 博览群书的; 博学的
 well run	1		运转良好的；经营得好的
-well spoken	4		言语得体的；谈吐文雅的
+well spoken	1		言语得体的；谈吐文雅的
 well thought out	1		经过深思熟虑的；计划周密的
 well up	1		涌出
 well up for	1		对…有充分准备,对…满有把握
@@ -1842,7 +1842,7 @@ wellborn	10	'wel'bɒ:n	a. 出身名门的
 wellcome	7		n. 顶好超市
 welldoer	10	'wel'du:ә(r)	n. 善人, 正人君子
 welldoing	10	'wel'du:iŋ	n. 善行, 德行, 发迹
-welled	10	wel	adv. 很好地；充分地；满意地；适当地	a. 良好的；健康的；适宜的	n. 井；源泉	v. 涌出
+welled	1	wel	adv. 很好地；充分地；满意地；适当地	a. 良好的；健康的；适宜的	n. 井；源泉	v. 涌出
 weller	8	'welә	n. 美国威乐（公司名）；韦勒（姓氏）
 welles	8	welz	n. 威尔斯（姓氏）
 wellesley	9	'welzli	n. 韦尔兹利（姓氏）
@@ -1852,34 +1852,34 @@ wellhead	8	'welhed	n. 水源, 泉源
 wellhole	10	'welhəʊl	井道; 井底水仓; 垂直大炮眼; 井筒
 wellhouse	10	'welhajs	n. 井楼
 wellie	9	'welaɪ	n. <英><口>威灵顿长统靴
-wellies	10	'welɪz	n. 长统雨靴, 长统胶靴
+wellies	6	'welɪz	n. 长统雨靴, 长统胶靴
 welling	9		n. 威林（姓氏）；威灵电机（商品名称）
 wellingborough	8		n. 韦灵伯勒
 wellington	5	'weliŋtәn	n. 惠灵顿长靴
 wellington boot	5		防水长统靴
-wellingtons	10	'welɪŋtənz	n. 威灵顿防水长筒靴
+wellingtons	5	'welɪŋtənz	n. 威灵顿防水长筒靴
 wellman	9		n. (Wellman)人名；(英、芬)韦尔曼
 wellness	6	'welnis	n. 健康
 wellnigh	10	'welnai	adv 几乎
-wells	4	welz	n. 威尔斯（姓氏）
+wells	1	welz	n. 威尔斯（姓氏）
 wellspring	7	'welspriŋ	n. 水源, 泉源
 welly	6	ˈweli	n. 长筒雨靴；长筒胶靴
 welsh	6	welʃ	a. 威尔士的	n. 威尔士人	vi. 赖赌帐, 逃避责任
-welshed	10	welʃt	v. 不付赌金而溜掉( welsh的过去式和过去分词 ); 逃避履行义务; 逃避（责任等）; 对（某人）食言
+welshed	6	welʃt	v. 不付赌金而溜掉( welsh的过去式和过去分词 ); 逃避履行义务; 逃避（责任等）; 对（某人）食言
 welsher	10	'welʃә	n. 赖帐的人, 逃避责任者
-welshes	10	welʃiz	v. 不付赌金而溜掉( welsh的第三人称单数 ); 逃避履行义务; 逃避（责任等）; 对（某人）食言
-welshing	10	welʃɪŋ	v. 不付赌金而溜掉( welsh的现在分词 ); 逃避履行义务; 逃避（责任等）; 对（某人）食言
+welshes	6	welʃiz	v. 不付赌金而溜掉( welsh的第三人称单数 ); 逃避履行义务; 逃避（责任等）; 对（某人）食言
+welshing	6	welʃɪŋ	v. 不付赌金而溜掉( welsh的现在分词 ); 逃避履行义务; 逃避（责任等）; 对（某人）食言
 welshman	6	'welʃmәn	n. 威尔士男子
 welt	7	welt	n. 贴边, 鞭痕, 殴打	vt. 加贴边, 鞭打
 weltanschauung	9	'velt'ɑ:nʃauәŋ	n. 世界观, 人生观
 welter	7	'weltә	vi. 翻滚, 滚动, 沉溺, 浸湿, 起伏	n. 翻滚, 汹涌, 混乱, 起伏, 重量级骑手
-weltered	10	ˈweltəd	v. 滚( welter的过去式和过去分词 ); 打滚; 浸; 浸湿
-weltering	10	ˈweltərɪŋ	v. 滚( welter的现在分词 ); 打滚; 浸; 浸湿
-welters	10	ˈweltəz	n. 混乱( welter的名词复数 ); 杂乱混合, 大杂烩
+weltered	7	ˈweltəd	v. 滚( welter的过去式和过去分词 ); 打滚; 浸; 浸湿
+weltering	7	ˈweltərɪŋ	v. 滚( welter的现在分词 ); 打滚; 浸; 浸湿
+welters	7	ˈweltəz	n. 混乱( welter的名词复数 ); 杂乱混合, 大杂烩
 welterweight	8	'weltәweit	n. 次中量级拳击手, 次中量级摔交运动员
-welting	10	'weltɪŋ	v. 贴边料; 缝边; 嵌革（welt的ing形式）
+welting	7	'weltɪŋ	v. 贴边料; 缝边; 嵌革（welt的ing形式）
 welton	9		n. (Welton)人名；(英)韦尔顿
-welts	10	'welts	n. 贴边, 袜口, 伤痕( welt的名词复数 )
+welts	7	'welts	n. 贴边, 袜口, 伤痕( welt的名词复数 )
 wembley	4		文布利
 wembley stadium	4		温布利体育场
 wemyss	9	wi:mz	威姆斯(姓氏)
@@ -1887,16 +1887,16 @@ wen	8	wen	n. 粉瘤, 拥挤不堪的城市	[医] 皮脂囊肿, 粉瘤, 表皮囊
 wenceslas	8	'wensislɔ:s,-lәs	即Wenceslaus
 wenceslaus	10	'wensislɔ:s; -ləs	文西斯劳斯（1361～1419），神圣罗马帝国皇帝（1378～1400），波希米亚国王(1378～1419) [亦作Wences
 wench	8	wentʃ	n. 少妇, 乡下姑娘, 女仆	vi. 私通, 嫖妓
-wenched	10	wentʃt	v. 通奸( wench的过去式和过去分词 )
-wenches	10	wentʃiz	n. 通奸( wench的名词复数 )	v. 通奸( wench的第三人称单数 )
-wenching	10	wentʃɪŋ	v. 通奸( wench的现在分词 )
+wenched	8	wentʃt	v. 通奸( wench的过去式和过去分词 )	n. 少妇, 乡下姑娘, 女仆	vi. 私通, 嫖妓
+wenches	8	wentʃiz	n. 通奸( wench的名词复数 )	v. 通奸( wench的第三人称单数 )
+wenching	8	wentʃɪŋ	v. 通奸( wench的现在分词 )	n. 少妇, 乡下姑娘, 女仆	vi. 私通, 嫖妓
 wend	7	wend	vi. 行, 走	vt. 往
-wended	10	wendid	v. 行( wend的过去式和过去分词 ); 走; 往; 回（家）
+wended	7	wendid	v. 行( wend的过去式和过去分词 ); 走; 往; 回（家）
 wendell	8	'wendl	n. 温德尔（男子名）
 wenders	9		(wender 的复数) [人名] 温德
-wending	10	wendɪŋ	v. 行( wend的现在分词 ); 走; 往; 回（家）
+wending	7	wendɪŋ	v. 行( wend的现在分词 ); 走; 往; 回（家）
 wendish	10	'wendiʃ	a. (德国)温德族的; 温德语的; 索布人的; 索布语的	n. 温德人讲的斯拉夫语, 温德语
-wends	10	wendz	v. 行( wend的第三人称单数 ); 走; 往; 回（家）
+wends	7	wendz	v. 行( wend的第三人称单数 ); 走; 往; 回（家）
 wendt	9		n. (Wendt)人名；(英、德、葡、捷、波、芬、挪、瑞典)文特
 wendy	4	'wendi	n. 温迪（女子名）
 wenger	9		n. 威戈（姓氏）；威戈（瑞士军刀品牌名, 也是箱包品牌名）
@@ -1904,16 +1904,16 @@ wenlock	9		n. 文洛克（2012伦敦夏季奥运会吉祥物）; 文洛克（英
 wennish	10	'weniʃ	a. [病理学]皮脂囊肿性质的；似皮脂囊肿的; 患皮脂囊肿的
 wenny	10	'wenɪ	a. 皮脂囊肿性质的; 似皮脂囊肿的; 患皮脂囊肿的
 wensleydale	8	'wenzlideil	(英国 Yorkshire 产的)温斯利代干酪, 英国产的一种长毛羊
-went	10	went	go的过去式
+went	1	went	go的过去式	vi. 去, 走, 达到, 运转, 查阅, 消失, 结束, 放弃, 花费, 流传, 趋于, 打算, 剩下	vt. 以...打赌, 对付, 忍受, 出产, 为被捕者出(保释金)	n. 去, 尝试, 进行
 wentworth	7		n. 温特沃斯（英国一地名）；文特沃斯（男子名）
 wept	@weep
 wer	9		abbr. 文字差错率（Word Error Rate）；[医]风团红斑反应（wheal erythema reaction）
-were	10	wә:	be的过去式
+were	1	wә:	be的过去式	v. 是, 表示, 在	[计] 后端, 总线允许
 wered	10	wə	v. 是，在（are的过去式）	n. (Were)人名；(英、肯)沃尔
 weregild	10	'w\\\\:^ild,'weә-,'wiә-	n. 凶手应付给被害人家属(或主人) 的赔偿金额
 weren't	5	wә:nt, weәnt	prep. 不是
 werewolf	7	'wә:wulf	n. 狼人, 豺狼般的人
-werewolves	10	ˈwə:wulfs	n. （故事中）变成狼的人, 狼人( werewolf的名词复数 )
+werewolves	7	ˈwə:wulfs	n. （故事中）变成狼的人, 狼人( werewolf的名词复数 )
 wergeld	10	'wә:^eld, 'weә^eld	n. 凶手应付给被害人家属(或主人) 的赔偿金额
 werner	7	'wә:nә	n. 维尔纳（男子名）
 werramycin	10	werә'maisin	韦腊霉素
@@ -1942,7 +1942,7 @@ west indian	2		西印度群岛的土著人或民族
 west indies	4	'west 'indiz	n. 西印度群岛
 west jordan	4		n. 西乔丹 (犹他州)
 west lothian	4		西洛锡安（英国苏格兰旧郡）
-west midlands	5		西米德兰兹郡（英国英格兰中部的郡）
+west midlands	3		西米德兰兹郡（英国英格兰中部的郡）
 west of	1		在...以西
 west point	1		n. 西点军校
 west side	1		n. （美国纽约）曼哈顿西区
@@ -1957,7 +1957,7 @@ westbury	8	'westberi:	n. 韦斯特伯里（美国镇名）
 westchester	10	'westtʃestə	n. 韦斯切斯特（美国伊利诺伊州东北部城市）；韦斯切斯特（美国纽约州的县, 富人聚居区）
 westcott	9	'westkәt	韦斯科特(姓氏)
 wester	8	'westә	n. 西风
-westering	9	'westәriŋ	a. (太阳)西沉的, 向西的, 西行的
+westering	8	'westәriŋ	a. (太阳)西沉的, 向西的, 西行的
 westerly	7	'westәli	a. 向西的, 自西的	adv. 向西, 往西, 自西	n. 西风
 western	2	'westәn	n. 西方人, 西部片, 西部小说	a. 向西方的, 来自西方的, 西方的, 西洋的, 西部的
 western australia	2		西澳大利亚州；西澳洲（澳大利亚联邦的一个洲, 位于澳大利亚西部）
@@ -1968,15 +1968,15 @@ western sandwich	3		西式三明治(一种加荷包蛋、火腿丁、洋葱和�
 western union	2		西部联盟电报公司
 western white pine	3	ˈwɛstən hwaɪt paɪn	山白松
 westerner	6		n. 西方人, 西洋人
-westerners	10	ˈwestənəz	n. 西部人( westerner的复数形式 ); 西方人, 欧美人
+westerners	6	ˈwestənəz	n. 西部人( westerner的复数形式 ); 西方人, 欧美人
 westernise	10	'westɚˌnaɪz	vt.& vi. （使）西洋化, （使）欧化
 westernism	10	'westənɪzəm	西方特有的语言、文化和风格（尤指美国西部特有的词语和方言）
 westernization	10	,westәnai'zeiʃən;-ni'z-	n. [亦作W-]西方化,欧美化
 westernize	9	'westәnaiz	vt.vi. (使)西洋化, (使)欧化
 westernized	7	ˈwestəˌnaɪzd	v. （使）西化( westernize的过去式和过去分词 )
 westernizer	9	'westənaɪz	vt.,vi. (使)西方化, (使)欧美化；(使)具有美国西部特点[英国英语亦作 westernise]
-westernizes	10	ˈwestəˌnaɪziz	v. （使）西化( westernize的第三人称单数 )
-westernizing	10	ˈwestəˌnaɪzɪŋ	v. （使）西化( westernize的现在分词 )
+westernizes	9	ˈwestəˌnaɪziz	v. （使）西化( westernize的第三人称单数 )
+westernizing	9	ˈwestəˌnaɪzɪŋ	v. （使）西化( westernize的现在分词 )
 westernmost	8	'westәnmәust	a. 最西的
 westfalite	10	'westfәlait	外斯发拉特炸药
 westfield	8		n. 威势飞（汽车品牌）；西田集团（澳大利亚商业地产上市公司）
@@ -2037,16 +2037,16 @@ wetfastness	10	'wet,fɑ:stnis;-,fæst-	n. (尤指染料的)耐湿性
 wether	9	'weðә	n. 阉羊
 wetherby	8		n. (Wetherby)人名；(英)韦瑟比
 wetland	4	'wetlænd	n. 湿地, 沼泽地	[经] 湿地
-wetlands	10	'wetlændz	n. 潮湿的土壤, 沼泽地( wetland的复数形式 )
+wetlands	4	'wetlændz	n. 潮湿的土壤, 沼泽地( wetland的复数形式 )
 wetly	8	'wetli	adv. 潮湿地, 有湿气
 wetness	7	'wetnis	n. 湿润, 下雨	[机] 水蒸气湿度
 wetproof	10	'wetpru:f	a. 防潮的,防水的
 wetsuit	8		n. 潜水服；防寒泳衣；湿式保暖服
 wettability	10	,wetə'bɪlətɪ	n. 可湿性
 wettable	10	'wetәbl	a. 可湿的, 可霑的
-wetted	9		wet的过去式和过去分词
-wetter	10	'wetә	n. 湿润剂
-wetting	9	'wetiŋ	n. 变湿	[计] 润湿; 润湿
+wetted	3		wet的过去式和过去分词	n. 湿气, 潮湿, 水分, 雨天	a. 湿的, 潮的, 搞错的, 下雨的, 反对禁酒的	vi. 变湿
+wetter	3	'wetә	n. 湿润剂
+wetting	3	'wetiŋ	n. 变湿	[计] 润湿; 润湿
 wettish	10	'wetiʃ	a. 有点湿的, 潮湿的, 有湿气的
 wetware	9	'wetweә(r)	n. 湿件(计算机专家用语,指软件、硬件以外的"件",即人脑)
 wetzel	10	ˈwetzel	n. 强对比象素
@@ -2066,12 +2066,12 @@ B("wh", [=[
 wh	5		abbr. 瓦特小时（Watt Hours）；白宫（White House）；白色（white）
 wha	6		[医][=warmed,humidified air]温暖、潮湿的空气
 whack	6	hwæk	vt. 猛击, 重打, 削减	vi. 重击	n. 重击, 重打
-whacked	8	hwækt	a. 疲惫不堪的
+whacked	6	hwækt	a. 疲惫不堪的
 whacked-out	10	'wækt'aʊt	a. 发疯似的； <俚>醉了的, 中毒的
 whacker	10	'hwækә	n. 重击的人, 好大的东西, 弥天大谎
-whacking	9	'hwækiŋ	a. 巨大的, 强有力的	adv. 非常
+whacking	6	'hwækiŋ	a. 巨大的, 强有力的	adv. 非常
 whacko	9	'hwækәj	int. <英俚>妙!呱呱叫!
-whacks	10	hwæks	n. 重击声( whack的名词复数 ); 不正常; 有毛病	v. 重击, 使劲打( whack的第三人称单数 )
+whacks	6	hwæks	n. 重击声( whack的名词复数 ); 不正常; 有毛病	v. 重击, 使劲打( whack的第三人称单数 )
 whacky	9	'(h)wæki	a. 怪诞的, 发狂的
 whakapapa	10	,fɑ:kә'pɑ:pɑ:	n. (新西兰毛利人的)系谱(图),家谱(图)
 whale	4	hweil	n. 鲸	vi. 捕鲸	vt. 使惨败, 猛揍
@@ -2087,26 +2087,26 @@ whaleman	10	'hweilmәn	n. 捕鲸者
 whalemeat	10	'hweilmi:t	n. 鲸肉
 whalemen	10	'hweilmən	n. 捕鲸者；捕鲸船员
 whaler	7	'hweilә	n. 捕鲸者, 捕鲸船
-whalers	10	ˈhweɪləz	n. 捕鲸船( whaler的复数形式 ); 捕鲸人
+whalers	7	ˈhweɪləz	n. 捕鲸船( whaler的复数形式 ); 捕鲸人
 whalery	10	'(h)weilәri	鲸鱼加工站, 鲸鱼加工船
-whales	8	hweilz	n. 鲸, 鲸鱼( whale的名词复数 )
+whales	4	hweilz	n. 鲸, 鲸鱼( whale的名词复数 )
 whaley	9		n. (Whaley)人名；(英)惠利
-whaling	6	'(h)weiliŋ	n. 捕鲸
+whaling	4	'(h)weiliŋ	n. 捕鲸
 whalley	8		惠利（人名）
 wham	7	hwæm	n. 重打声	v. 重打
 whame	10	weim	n. 牛蝇, 形似苍蝇, 讨厌的人
-whammed	10	(h)wæmd	v. 重打( wham的过去式和过去分词 )
+whammed	7	(h)wæmd	v. 重打( wham的过去式和过去分词 )	n. 重打声	v. 重打
 whammer	10	'hwæmә(r)	n. (登山运动中用的)钢锥锤
-whamming	10	(h)wæmɪŋ	v. 重打( wham的现在分词 )
+whamming	7	(h)wæmɪŋ	v. 重打( wham的现在分词 )	n. 重打声	v. 重打
 whammo	10	'wæmәu	突然地, 蓦地
 whammy	7	'wæmi	n. 吉祥物, 晦气
-whams	10	(h)wæmz	v. 重打( wham的第三人称单数 )
+whams	7	(h)wæmz	v. 重打( wham的第三人称单数 )	n. 重打声	v. 重打
 whang	10	hwæŋ	v. 鞭打, 重击	n. 皮鞭
 whangdoodle	10	hwæŋ'du:dl	n. 对不合意事物大肆攻击的人, 胡说八道
 whangee	10	hwæŋ'gi:	n. 紫竹
 whap	9	wɑ:p, hwɑ:p	v. 打, 抽出, 打败, 征服	n. 重击, 打击声
-whaped	10	hwɒp	vi. 给沉痛的打击；征服；打败	n. 突然摔倒；重击
-whaping	10	hwɒp	vi. 给沉痛的打击；征服；打败	n. 突然摔倒；重击
+whaped	9	hwɒp	vi. 给沉痛的打击；征服；打败	n. 突然摔倒；重击
+whaping	9	hwɒp	vi. 给沉痛的打击；征服；打败	n. 突然摔倒；重击
 whapped	10	'wæpt	v. 打( whap的过去式和过去分词 ); 抽出; 打败; 征服
 whapper	10	'wɑ:pә, 'hwɑ:-	n. 特大物, 弥天大谎
 whapping	10	'wæpɪŋ	v. 打( whap的现在分词 ); 抽出; 打败; 征服
@@ -2172,12 +2172,12 @@ wheatless	10	'hwi:tlis	a. 无小麦的, 忌用小麦的
 wheatley	7	'(h)wi:tli	惠特利(姓氏)
 wheatmeal	10	ˈwi:tmi:l	n. （未去麸皮的）粗面粉, 粗麦粉; 小麦粉
 wheaton	9	'hwi:tn	n. 惠顿（美国首都华盛顿的卫星城）
-wheats	10	'wi:ts	abbr. wheatcakes 小麦饼	n. 小麦( wheat的复数形式 )
+wheats	4	'wi:ts	abbr. wheatcakes 小麦饼	n. 小麦( wheat的复数形式 )
 wheatworm	10	'hwi:tw\\\\:m	n. 小麦线虫
 whee	9	wi:, hwi:	int. [表示高兴、激动等]哟,啊
 wheedle	8	'hwi:dl	vt. 以甜言蜜语诱惑, 用甜言蜜语骗	vi. 用甜言蜜语哄骗
-wheedled	10	ˈhwi:dld	v. 骗取（某物）, 哄骗（某人干某事）( wheedle的过去式和过去分词 )
-wheedles	10	ˈhwi:dlz	v. 骗取（某物）, 哄骗（某人干某事）( wheedle的第三人称单数 )
+wheedled	8	ˈhwi:dld	v. 骗取（某物）, 哄骗（某人干某事）( wheedle的过去式和过去分词 )
+wheedles	8	ˈhwi:dlz	v. 骗取（某物）, 哄骗（某人干某事）( wheedle的第三人称单数 )
 wheedling	8	ˈhwi:dlɪŋ	v. 骗取（某物）, 哄骗（某人干某事）( wheedle的现在分词 )
 wheel	2	hwi:l	n. 轮子, 车轮, 轮, 方向盘, 旋转, 机构, 重要人物	vt. 使旋转, 转动, 使转向	vi. 旋转, 转弯, 盘旋
 wheel and deal	2		独断专行, 做负责人
@@ -2190,51 +2190,51 @@ wheel-clamp	10	'wi:lkl'æmp	n. 轮掣
 wheel-slip	10	'wi:lsl'ɪp	车轮打滑
 wheelabrator	10	'wi:lәbreitә	搪瓷铸件喷洗器, 耐火砖抗磨性检验器, 喷丸(清理)机
 wheelbarrow	6	'hwi:l.bærәu	n. 手推车, 独轮车
-wheelbarrows	10	ˈhwi:lˌbærəʊz	n. 独轮手推车( wheelbarrow的名词复数 )
+wheelbarrows	6	ˈhwi:lˌbærəʊz	n. 独轮手推车( wheelbarrow的名词复数 )
 wheelbase	7	'hwi:lbeis	n. 轴距
 wheelbases	10	ˈwi:lbeisiz	n. 前后轮之车轮轴距离, 轴距( wheelbase的复数形式 )
 wheelbox	10	'hwi:lbɔks	n. 齿轮箱,传动箱
 wheelchair	4	'hwi:l.tʃєә	n. 轮椅
-wheelchairs	10	'wi:ltʃeərz	n. 轮椅( wheelchair的复数形式 )
-wheeled	7	hwi:ld	a. 有轮的；轮式的
+wheelchairs	4	'wi:ltʃeərz	n. 轮椅( wheelchair的复数形式 )	n. 轮椅
+wheeled	2	hwi:ld	a. 有轮的；轮式的
 wheeler	5	'hwi:lә	n. 旋转物, 推车人, 车轮制造人, 辕马, 精明的政客
 wheeler-dealer	10	wi:lә(r) 'di:lә(r)	n. 独断专行者, 追求利益的人
 wheelhorse	10	'hwi:lhɒ:s	n. 辕马, 实干家
 wheelhouse	8	'hwi:lhaus	n. 舵手室, 驾驶室
 wheelhouses	10	ˈhwi:lˌhaʊsiz	n. 舵手室( wheelhouse的复数形式 )
 wheelie	8	ˈwi:li	n. 自行车前轮离地平衡特技
-wheeling	8	'hwi:liŋ	n. 旋转；道路的行车鉴定
+wheeling	2	'hwi:liŋ	n. 旋转；道路的行车鉴定
 wheelman	10	'hwi:lmәn	n. 舵手, 骑自行车的男子
 wheelrace	10	'hwi:lreis	n. 水轮道(指磨坊水车上装置水轮的部位)
-wheels	8	'hwi:ls	n. 旋转；车轮（wheel的复数）
+wheels	2	'hwi:ls	n. 旋转；车轮（wheel的复数）	n. 轮子, 车轮, 轮, 方向盘, 旋转, 机构, 重要人物	vt. 使旋转, 转动, 使转向	vi. 旋转, 转弯, 盘旋
 wheelset	9	'hwi:lset	n. [机]轮副(即同轴的一对轮子)
 wheelsman	10	'hwi:lzmәn	n. 舵手
 wheelwork	10	'hwi:lw\\\\:k	n. (钟表等的)齿轮装置,转动装置
 wheelwright	9	'hwi:lrait	n. 车轮修造人, 车匠
-wheelwrights	10	ˈwi:lraits	n. 车轮制造人, 车匠( wheelwright的复数形式 )
+wheelwrights	9	ˈwi:lraits	n. 车轮制造人, 车匠( wheelwright的复数形式 )
 wheely	9	'hwi:li	a. 车轮的；轮状的; 旋转的；转动的, 滚动的
 wheen	10	wi:n, hwi:n	a. 不多的,少数几个的
 wheest	10	wiː	interj. 嘻嘻![表示愉快、欣喜的呼喊声]	vt. [美国俚语]使激动，使欢呼	vi. 发出尖叫声
 wheeze	6	hwi:z	vi. 喘气	vt. 喘息着说	n. 喘气声, 喘息
-wheezed	10	hwi:zd	v. 喘息, 发出呼哧呼哧的喘息声( wheeze的过去式和过去分词 )
-wheezes	10	hwi:ziz	n. 喘息声( wheeze的名词复数 )	v. 喘息, 发出呼哧呼哧的喘息声( wheeze的第三人称单数 )
+wheezed	6	hwi:zd	v. 喘息, 发出呼哧呼哧的喘息声( wheeze的过去式和过去分词 )
+wheezes	6	hwi:ziz	n. 喘息声( wheeze的名词复数 )	v. 喘息, 发出呼哧呼哧的喘息声( wheeze的第三人称单数 )
 wheezily	10	'wi:zɪlɪ	adv. 气喘地
 wheeziness	10	ˊhwiːzinis	n. 气喘状
-wheezing	8		[医] 喘鸣
+wheezing	6		[医] 喘鸣
 wheezingly	10	'(h)wi:ziŋli	哮喘地, 喘息地
 wheezy	8	'hwi:zi	a. 气喘的
 whelan	7		惠兰（人名）
 whelk	8	'hwelk	n. 酒刺, 峨螺	[医] 酒刺, 面部丘疹
 whelked	10	hwelkt	a. 蛾螺壳状的；旋绕的; [医学]有小脓疱的；有风疹的
-whelks	10	welks	n. 酒刺, 峨螺, 海螺( whelk的复数形式 )
+whelks	8	welks	n. 酒刺, 峨螺, 海螺( whelk的复数形式 )
 whelm	8	'hwelm	vt. 用...覆盖, 压倒, 淹没	vi. 覆盖, 淹没
-whelmed	10	hwelmd	v. <诗> 使覆没( whelm的过去式和过去分词 ); 淹没; 压倒; 压垮
-whelming	10	hwelmɪŋ	v. <诗> 使覆没( whelm的现在分词 ); 淹没; 压倒; 压垮
-whelms	10	hwelmz	v. <诗> 使覆没( whelm的第三人称单数 ); 淹没; 压倒; 压垮
+whelmed	8	hwelmd	v. <诗> 使覆没( whelm的过去式和过去分词 ); 淹没; 压倒; 压垮
+whelming	8	hwelmɪŋ	v. <诗> 使覆没( whelm的现在分词 ); 淹没; 压倒; 压垮
+whelms	8	hwelmz	v. <诗> 使覆没( whelm的第三人称单数 ); 淹没; 压倒; 压垮
 whelp	9	hwelp	n. 小狗	v. 下崽
-whelped	10	(h)welpt	v. 下崽( whelp的过去式和过去分词 )
-whelping	10	(h)welpɪŋ	v. 下崽( whelp的现在分词 )
-whelps	10	(h)welps	n. 幼兽, 小狗( whelp的名词复数 )	v. 下崽( whelp的第三人称单数 )
+whelped	9	(h)welpt	v. 下崽( whelp的过去式和过去分词 )	n. 小狗	v. 下崽
+whelping	9	(h)welpɪŋ	v. 下崽( whelp的现在分词 )	n. 小狗	v. 下崽
+whelps	9	(h)welps	n. 幼兽, 小狗( whelp的名词复数 )	v. 下崽( whelp的第三人称单数 )
 when	1	hwen	conj. 当...的时候	adv. 何时, 什么时候	pron. 什么时侯	n. 时间
 when in position	1		恢复原位后
 whenabouts	10	'hwenә,bajts	n. (事件发生的)大约时间
@@ -2277,12 +2277,12 @@ whether	1	'hweðә	conj. 是否, 不论	pron. 两个中的哪一个
 whether or no	1		不管怎样, 无论如何
 whether or not	1		无论…与否,不管是不是
 whethering	10	'weðə	conj. 是否：；不管…还是…：	pron. [古语](两者中的)哪一个；(两者中的)任何一个	a. [古语](两者中的)哪一个；(两者中的)任何一个
-whets	10	hwets	v. （在石头上）磨（刀、斧等）( whet的第三人称单数 ); 引起, 刺激（食欲、欲望、兴趣等）
+whets	7	hwets	v. （在石头上）磨（刀、斧等）( whet的第三人称单数 ); 引起, 刺激（食欲、欲望、兴趣等）
 whetstone	9	'hwetstәun	n. 磨石
-whetstones	10	ˈ(h)wetstəunz	n. 磨石, 油石( whetstone的复数形式 )
-whetted	10	hwetid	v. （在石头上）磨（刀、斧等）( whet的过去式和过去分词 ); 引起, 刺激（食欲、欲望、兴趣等）
+whetstones	9	ˈ(h)wetstəunz	n. 磨石, 油石( whetstone的复数形式 )
+whetted	7	hwetid	v. （在石头上）磨（刀、斧等）( whet的过去式和过去分词 ); 引起, 刺激（食欲、欲望、兴趣等）
 whetter	10	'hwetә(r)	n. 磨刀人, 刺激物,增强物
-whetting	10	hwetɪŋ	v. （在石头上）磨（刀、斧等）( whet的现在分词 ); 引起, 刺激（食欲、欲望、兴趣等）
+whetting	7	hwetɪŋ	v. （在石头上）磨（刀、斧等）( whet的现在分词 ); 引起, 刺激（食欲、欲望、兴趣等）
 whew	9	hwju:	n. 吹哨声	interj. 哟
 whewellite	10	'fewəlaɪt	水草酸钙石
 whewer	10	hwjuː; fjuː	interj. [象声词]哎唷![表示惊讶、厌恶、恐惧等的感叹语]
@@ -2294,19 +2294,19 @@ which	1	hwitʃ	pron. 哪一个, 那一个
 whichever	4	hwitʃ'evә	pron. 无论那一个, 任何一个
 whichsoever	10	,hwitʃsәj'evә(r)	pron. 不论何者, 任何一个	a. 无论何者的
 whicker	9	'wɪkər	vi. （马）嘶； 窃笑, 暗笑	n. 马嘶声
-whickered	10	'wɪkə	n. 马嘶声	vi. （马）嘶鸣；吃吃地笑
-whickers	10	'wɪkə	n. 马嘶声	vi. （马）嘶鸣；吃吃地笑
+whickered	9	'wɪkə	n. 马嘶声	vi. （马）嘶鸣；吃吃地笑
+whickers	9	'wɪkə	n. 马嘶声	vi. （马）嘶鸣；吃吃地笑
 whid	10	wid	<苏格兰>vi.敏捷地移动, 轻捷地走
 whider	10	hwɪd	vi. [苏格兰英语]敏捷地行动；灵活地移动	n. 敏捷的移动；灵活的行走
 whiff	6	hwif	n. 一吹, 一吸, 一阵, 一点点, 一口烟	vi. 轻轻地吹, 喷气, 三击不中出局, 垂钓	vt. 吹送, 喷出, 吸, 使三击不中出局
-whiffed	10	hwɪft	v. 些微的气味、空气或烟( whiff的过去式和过去分词 ); （呼吸时）吸入的少量的某物; <口>难闻的气味
+whiffed	6	hwɪft	v. 些微的气味、空气或烟( whiff的过去式和过去分词 ); （呼吸时）吸入的少量的某物; <口>难闻的气味
 whiffet	10	'hwifit	n. 小狗, 无名小卒, 轻轻一吹
-whiffing	10	hwɪfɪŋ	v. 些微的气味、空气或烟( whiff的现在分词 ); （呼吸时）吸入的少量的某物; <口>难闻的气味
+whiffing	6	hwɪfɪŋ	v. 些微的气味、空气或烟( whiff的现在分词 ); （呼吸时）吸入的少量的某物; <口>难闻的气味
 whiffle	10	'(h)wifl	vi. 风一阵阵地吹, 风时时变向, (喻)反复无常, 动摇不定	vt. 吹散
 whiffler	10	'(h)wiflә	n. 经常改变主意的人, 无定见者, 使用遁辞的人, 诡辩者
 whiffletree	10	'hwifltri:	n. 马车前端的横木
 whifflow	10	'hwiflәj	n. <俚>[海]小机件,小装置[臆造词]
-whiffs	10	hwɪfs	n. 些微的气味、空气或烟( whiff的名词复数 ); （呼吸时）吸入的少量的某物; <口>难闻的气味	v. 些微的气味、空气或烟( whiff的第三人称单数 ); （呼吸时）吸入的少量的某物; <口>难闻的气味
+whiffs	6	hwɪfs	n. 些微的气味、空气或烟( whiff的名词复数 ); （呼吸时）吸入的少量的某物; <口>难闻的气味	v. 些微的气味、空气或烟( whiff的第三人称单数 ); （呼吸时）吸入的少量的某物; <口>难闻的气味
 whiffy	10	'hwifi	a. 发臭气的
 whig	6	(h)wi^	n. 辉格党
 whiggish	9	'hwi^iʃ	a. 辉格党主义的
@@ -2323,41 +2323,41 @@ whimbrel	10	'hwimbrәl	n. 杓鹬
 whimling	10	'hwimliŋ	n. 孩子气的人, 懦弱的人, 异想天开的人
 whimmy	10	'hwimi	a. 异想天开的,心血来潮的
 whimper	6	'hwimpә	n. 抽泣, 呜咽, 啜泣, 哭诉	vi. 呜咽, 啜泣, 抽噎地哭	vt. 呜咽着说, 啜泣着说
-whimpered	10	ˈhwɪmpəd	v. （微弱或惊恐地）啜泣, 呜咽( whimper的过去式和过去分词 ); 啜泣或呜咽着说
-whimpering	9	'wɪmpərɪŋ	v. （微弱或惊恐地）啜泣, 呜咽( whimper的现在分词 ); 啜泣或呜咽着说; 幽咽
-whimpers	10	ˈhwɪmpəz	n. 啜泣声, 呜咽声( whimper的名词复数 ); 啜泣者	v. （微弱或惊恐地）啜泣, 呜咽( whimper的第三人称单数 ); 啜泣或呜咽着说
-whims	10	'wɪmz	n. 一时的兴致( whim的复数形式 ); 突然的念头; 突发奇想; 异想天开
+whimpered	6	ˈhwɪmpəd	v. （微弱或惊恐地）啜泣, 呜咽( whimper的过去式和过去分词 ); 啜泣或呜咽着说
+whimpering	6	'wɪmpərɪŋ	v. （微弱或惊恐地）啜泣, 呜咽( whimper的现在分词 ); 啜泣或呜咽着说; 幽咽
+whimpers	6	ˈhwɪmpəz	n. 啜泣声, 呜咽声( whimper的名词复数 ); 啜泣者	v. （微弱或惊恐地）啜泣, 呜咽( whimper的第三人称单数 ); 啜泣或呜咽着说
+whims	5	'wɪmz	n. 一时的兴致( whim的复数形式 ); 突然的念头; 突发奇想; 异想天开
 whimsey	10	'(h)wimzi	n. 怪念头, 奇想
 whimseys	10	'hwɪmzɪ	n. 奇想；怪念头
 whimsical	6	'hwimzikl	a. 怪念头多的, 反复无常的, 古怪的, 异想天开的
 whimsicality	10	.hwimzi'kæliti	n. 心血来潮, 奇异, 异想天开的想法
 whimsically	8	-kli	adv. 异想天开地; 反复无常地; 古怪地; 奇形怪状地
-whimsies	10	ˈhwɪmzi:z	n. 怪念头( whimsy的名词复数 ); 异想天开; 怪脾气; 与众不同的幽默感
+whimsies	7	ˈhwɪmzi:z	n. 怪念头( whimsy的名词复数 ); 异想天开; 怪脾气; 与众不同的幽默感
 whimsy	7	'hwimzi	n. 怪念头, 离奇的东西, 反复无常, 绞盘
 whimwham	10	'hwimhwæm	n. 奇异的小装饰品；古怪的小玩艺儿；幻想,空想,奇想,怪念头 [参较flimflam,jimjams 等]
 whin	8	hwin	n. 荆豆	[医] 荆豆
 whine	5	hwain	n. 哀叫声, 嘎嘎声, 哀鸣	vi. 哭诉, 嘎嘎响, 发呜呜声	vt. 哀诉
 whine about	5		发牢骚
 whine out	5		嘀咕地说出
-whined	10	hwaɪnd	v. 哀号( whine的过去式和过去分词 ); 哀诉, 诉怨
+whined	5	hwaɪnd	v. 哀号( whine的过去式和过去分词 ); 哀诉, 诉怨
 whiner	8		n. 哀呜者, 哀诉者, 嘀咕者
-whines	10	hwaɪnz	n. 悲嗥声( whine的名词复数 ); 哀鸣者	v. 哀号( whine的第三人称单数 ); 哀诉, 诉怨
+whines	5	hwaɪnz	n. 悲嗥声( whine的名词复数 ); 哀鸣者	v. 哀号( whine的第三人称单数 ); 哀诉, 诉怨
 whiney	9	'hwaini	a. 好发牢骚的, 嘀咕不停的,烦躁的
 whing	10	hwiŋ	n. [拟声词]尖厉的声音
 whing-ding	10	'wɪŋd'ɪŋ	n. 闹酒狂欢; 喝酒聚会; 狂怒狂欢的; 纵情欢乐
 whingding	10	'wiŋ,diŋ, 'hwiŋ-	n. 闹酒狂欢, 喝酒聚会, 狂怒	a. 狂欢的, 纵情欢乐
 whinge	7	wɪndʒ	vi. 喋喋不休地抱怨; 哭诉	n. 抱怨不止
-whinged	10	hwɪndʒd	v. 哀鸣, 气愤地抱怨( whinge的过去式和过去分词 )
-whingeing	9		v. 哀鸣, 气愤地抱怨( whinge的现在分词 )
+whinged	7	hwɪndʒd	v. 哀鸣, 气愤地抱怨( whinge的过去式和过去分词 )
+whingeing	7		v. 哀鸣, 气愤地抱怨( whinge的现在分词 )
 whinger	9	'hwiŋә	n. 短剑, 短刀
-whinges	10	hwɪndʒz	n. 哀鸣, 气愤地抱怨( whinge的复数形式 )	v. 哀鸣, 气愤地抱怨( whinge的第三人称单数 )
-whining	7	hwaɪnɪŋ	v. 哀号( whine的现在分词 ); 哀诉, 诉怨
+whinges	7	hwɪndʒz	n. 哀鸣, 气愤地抱怨( whinge的复数形式 )	v. 哀鸣, 气愤地抱怨( whinge的第三人称单数 )
+whining	5	hwaɪnɪŋ	v. 哀号( whine的现在分词 ); 哀诉, 诉怨
 whiningly	10	'wainiŋli	adv. 哀鸣似地
 whinner	10	wɪn	n. =furze
-whinnied	10	ˈhwɪni:d	v. 发出轻微的嘶声( whinny的过去式和过去分词 )
-whinnies	10	ˈhwɪni:z	n. （轻微的）嘶声( whinny的名词复数 )	v. 发出轻微的嘶声( whinny的第三人称单数 )
+whinnied	8	ˈhwɪni:d	v. 发出轻微的嘶声( whinny的过去式和过去分词 )
+whinnies	8	ˈhwɪni:z	n. （轻微的）嘶声( whinny的名词复数 )	v. 发出轻微的嘶声( whinny的第三人称单数 )
 whinny	8	'hwini	n. 马嘶声	vi. 嘶	vt. 带着嘶声说
-whinnying	10	ˈhwɪni:ɪŋ	v. 发出轻微的嘶声( whinny的现在分词 )
+whinnying	8	ˈhwɪni:ɪŋ	v. 发出轻微的嘶声( whinny的现在分词 )
 whinstone	10	'hwinstәun	n. 暗色岩
 whiny	8	'waini, 'hwaini	a. 好发牢骚的, 嘀咕不停的,烦躁的
 whip	4	hwip	n. 鞭子, 抽打, 车夫, 搅拌器	vt. 鞭打, 搅拌, 煽动, 召集, 仓促制成	vi. 拍击, 急走, 抽打
@@ -2381,21 +2381,21 @@ whipgrafting	10	'hwipɡrɑ:ft; -ɡræft	vt. 【农业】用舌接法接
 whiplash	8	'hwiplæʃ	n. 鞭子的顶端, 鞭绳
 whipless	10	'hwiplis	a. <英>(议会中政党党员)已脱党的,被剥夺党员资格的
 whiplike	9	'hwiplaik	a. 鞭子似的
-whipped	6	hwipt	a. 受到鞭打的
+whipped	4	hwipt	a. 受到鞭打的
 whipper	9	'hwipә	n. 鞭打者；抽打者；似用鞭子抽打者
 whipper-in	10	'hwipәr'in	n. (政党的)组织秘书, 专管猎犬的副手
 whippersnapper	9	'hwipә.snæpә	n. 傲慢的家伙, 妄自尊大的小人物
 whipperwill	10	'(h)wipәwil	一种豇豆
 whippet	8	'(h)wipit	n. (赛跑用的)小灵狗, 轻型战车
-whipping	7	'hwipiŋ	n. 鞭打, 缚扎用的绳索, 笞刑	[法] 笞刑, 惩罚, 用以捆缚的绳索
+whipping	4	'hwipiŋ	n. 鞭打, 缚扎用的绳索, 笞刑	[法] 笞刑, 惩罚, 用以捆缚的绳索
 whipple	10	'(h)wipl	n. 惠普尔（姓氏）
 whippletree	10	'hwipltri:	n. 车前横木
 whippoorwill	9	'wippuәwil	n. [鸟]北美夜鹰
 whippy	9	'hwipi	a. 柔韧的, 鞭子的, 有弹性的
 whipsaw	8	'(h)wipsɔ:	n. 狭边钩齿粗木锯,双重不利的事物
-whipsawed	10	ˈ(h)wipsɔ:d	v. 用粗木锯锯, 使受双重损失, 利用一方打击另一方( whipsaw的过去式和过去分词 )
-whipsawing	10	ˈ(h)wipsɔ:ɪŋ	v. 用粗木锯锯, 使受双重损失, 利用一方打击另一方( whipsaw的现在分词 )
-whipsaws	10	ˈ(h)wipsɔ:z	v. 用粗木锯锯, 使受双重损失, 利用一方打击另一方( whipsaw的第三人称单数 )
+whipsawed	8	ˈ(h)wipsɔ:d	v. 用粗木锯锯, 使受双重损失, 利用一方打击另一方( whipsaw的过去式和过去分词 )
+whipsawing	8	ˈ(h)wipsɔ:ɪŋ	v. 用粗木锯锯, 使受双重损失, 利用一方打击另一方( whipsaw的现在分词 )
+whipsaws	8	ˈ(h)wipsɔ:z	v. 用粗木锯锯, 使受双重损失, 利用一方打击另一方( whipsaw的第三人称单数 )
 whipstall	10	'(h)wipstɔ:l	[空]n.尾冲失速
 whipster	10	'(h)wipstә	n. 妄自尊大的小人物
 whipstitch	10	'hwipstitʃ	vt. 锁缝	n. 锁缝针脚
@@ -2407,27 +2407,27 @@ whirl	5	hwә:l	n. 回旋, 旋转, 急走, 眩晕	vt. 使旋转, 使回旋, 卷�
 whirlabout	10	'hwә:lә.baut	n. 旋转, 盘旋
 whirlaway	10	'hw\\\\:lә,wei	n. 急速的旋转, 飞速的发展
 whirlblast	10	'hw\\\\:lblæst	n. 旋风,旋流, 飓风
-whirled	10	hwə:ld	v. （使）飞快移动, 使旋转( whirl的过去式和过去分词 )
+whirled	5	hwə:ld	v. （使）飞快移动, 使旋转( whirl的过去式和过去分词 )
 whirler	10	'(h)wә:lә	离心式净气器
 whirley	10	'wә:li	回转式起重机, 旋臂吊车
 whirleybird	10	'hw\\\\:lib\\\\:d	n. <口>直升飞机
 whirlicote	10	'wә:likәut	n. 豪华型大马车
 whirlies	10	'wә:liz	小风暴
 whirligig	8	'hwә:ligig	n. 旋转玩具, 旋转木马, 循环, 轮回, 变迁
-whirling	7		v. 旋转；眩晕；卷走；疾走（whirl的ing形式）
+whirling	5		v. 旋转；眩晕；卷走；疾走（whirl的ing形式）
 whirlpool	6	'hwә:lpu:l	n. 漩涡, 涡流	[化] 涡流
-whirlpools	10	ˈhwɜ:lˌpu:lz	n. 漩涡( whirlpool的复数形式 )
-whirls	10	hwə:lz	v. （使）飞快移动, 使旋转( whirl的第三人称单数 )
+whirlpools	6	ˈhwɜ:lˌpu:lz	n. 漩涡( whirlpool的复数形式 )	n. 漩涡, 涡流	[化] 涡流
+whirls	5	hwə:lz	v. （使）飞快移动, 使旋转( whirl的第三人称单数 )
 whirlwind	6	'hwә:lwind	n. 旋风
-whirlwinds	10	ˈhwɜ:lˌwɪndz	n. 旋风( whirlwind的复数形式 )
+whirlwinds	6	ˈhwɜ:lˌwɪndz	n. 旋风( whirlwind的复数形式 )	n. 旋风
 whirly	10	'hwә:li	a. 回旋的, 旋转的	n. 小旋风
 whirlybird	10	'hwә:libә:d	n. 直升(飞)机
 whirr	8	hwә:	vi. 发呼呼声, 作飕飕声, 作呼呼声	vi.vt. 呼呼地飞	n. 呼呼声, 嗡嗡声, 飕飕声, 匆忙, 熙攘, 纷乱
-whirred	10	hwɜ:d	v. 呼呼声( whirr的过去式和过去分词 )
-whirring	8	hwɜ:ɪŋ	v. 呼呼作声地飞（或转）, 作呼呼声( whir的现在分词 ); 使呼呼地飞（或转）
-whirrs	10	hwɜ:z	n. 呼呼声( whirr的复数形式 )	v. 呼呼声( whirr的第三人称单数 )
+whirred	7	hwɜ:d	v. 呼呼声( whirr的过去式和过去分词 )	n. 呼呼声, 飕飕声	vi. 作呼呼声, 发飕飕声	vt. 使呼呼响
+whirring	7	hwɜ:ɪŋ	v. 呼呼作声地飞（或转）, 作呼呼声( whir的现在分词 ); 使呼呼地飞（或转）
+whirrs	8	hwɜ:z	n. 呼呼声( whirr的复数形式 )	v. 呼呼声( whirr的第三人称单数 )	vi. 发呼呼声, 作飕飕声, 作呼呼声	vi.vt. 呼呼地飞	n. 呼呼声, 嗡嗡声, 飕飕声, 匆忙, 熙攘, 纷乱
 whirry	10	'(h)wә:ri	<苏格兰>vt.使匆忙,匆匆运送	vi.匆忙,快速行进
-whirs	10	hwɜ:z	v. 呼呼作声地飞（或转）, 作呼呼声( whir的第三人称单数 ); 使呼呼地飞（或转）, 呼地一声把…带走
+whirs	7	hwɜ:z	v. 呼呼作声地飞（或转）, 作呼呼声( whir的第三人称单数 ); 使呼呼地飞（或转）, 呼地一声把…带走
 whirtle	10	'wә:tl	拉丝(管)钢模
 whirypig	10	'(h)wә:ripi^	[美俚]警用直升飞机
 whish	10	hwiʃ	vi. 呼呼作声	vt. 呼呼地赶	n. 呼呼声, 飕飕声
@@ -2438,7 +2438,7 @@ whisht	10	(h)wiʃt	a. 无声的, 默然的	int. 静
 whisk	4	hwisk	n. 掸, 扫帚, 毛掸子, 搅拌器, 拂	vt. 扫, 拂, 挥动, 迅速移动, 搅拌	vi. 飞奔
 whisk away	4		拂去, 扫去, 掸去; 快速移走
 whisk off	4	hwisk ɔf	拂拭
-whisked	10	hwiskt	v. 挥( whisk的过去式和过去分词 ); 搅动（液体、鸡蛋等）; 匆匆带走; 迅速送走
+whisked	4	hwiskt	v. 挥( whisk的过去式和过去分词 ); 搅动（液体、鸡蛋等）; 匆匆带走; 迅速送走
 whisker	6	'hwiskә	n. 腮须, 胡须, 一丝儿	[化] 晶须
 whiskerage	10	'hwiskәridʒ	n. 胡须式样,须式
 whiskered	8	ˈwɪskəd	a. 有须的
@@ -2447,20 +2447,20 @@ whiskery	9		a. 有连鬓胡子的, 有须的
 whiskey	5	'hwiski	n. 威士忌酒	a. 威士忌酒的
 whiskey dick	5		醉酒后勃起困难（俚）
 whiskey sour	5	ˈhwɪski: ˈsauə	柠檬威士忌酒, 威士忌酸酒
-whiskeys	10	ˈhwɪski:z	n. 威士忌酒( whiskey的名词复数 ); 一杯威士忌酒
+whiskeys	5	ˈhwɪski:z	n. 威士忌酒( whiskey的名词复数 ); 一杯威士忌酒
 whiskified	10	'hwiskifaid	a. <谑>喝醉了的,醉醺醺的
-whisking	10	hwiskɪŋ	v. 挥( whisk的现在分词 ); 搅动（液体、鸡蛋等）; 匆匆带走; 迅速送走
-whisks	10	hwisks	n. 搅拌器( whisk的名词复数 ); 掸, 拂（如马尾巴的摆动）	v. 挥( whisk的第三人称单数 ); 搅动（液体、鸡蛋等）; 匆匆带走; 迅速送走
+whisking	4	hwiskɪŋ	v. 挥( whisk的现在分词 ); 搅动（液体、鸡蛋等）; 匆匆带走; 迅速送走
+whisks	4	hwisks	n. 搅拌器( whisk的名词复数 ); 掸, 拂（如马尾巴的摆动）	v. 挥( whisk的第三人称单数 ); 搅动（液体、鸡蛋等）; 匆匆带走; 迅速送走
 whisky	3	'hwiski	n. 威士忌酒, 轻便马车	[化] 威士忌酒
 whisky mac	4		威士忌姜酒
 whisky neat	3		na. 纯威士忌酒
 whisky sour	4		威士忌酸酒（用威士忌和柠檬或酸橙汁调制而成）
 whisper	3	'hwispә	n. 耳语, 密谈, 谣传, 沙沙声	vi. 耳语, 密谈, 沙沙地响	vt. 低声说
 whisper about	3		悄悄地谈论,私下里议论
-whispered	7	'wɪspəd	a. <医>耳语的, 低语的	v. 低声说( whisper的过去式和过去分词 ); 私语; 小声说; 私下说
+whispered	3	'wɪspəd	a. <医>耳语的, 低语的	v. 低声说( whisper的过去式和过去分词 ); 私语; 小声说; 私下说
 whisperer	8		n. 低语者, 窃窃私语的人, 传播谣言的人
-whispering	8	'(h)wispәriŋ	n. 低语, 私语, 耳语, 流言, 谣言, 沙沙声, 飒飒声	a. 传播流言蜚语的
-whispers	10	ˈhwispəz	v. 低声说( whisper的第三人称单数 ); 私语; 小声说; 私下说
+whispering	3	'(h)wispәriŋ	n. 低语, 私语, 耳语, 流言, 谣言, 沙沙声, 飒飒声	a. 传播流言蜚语的
+whispers	3	ˈhwispəz	v. 低声说( whisper的第三人称单数 ); 私语; 小声说; 私下说
 whispery	8	'(h)wispәri	a. 轻声的
 whist	8	hwist	interj. 嘘, 肃静	a. 无声的, 安静的	n. 惠斯特牌戏
 whistlable	10	'hwislәbl	a. 可用口哨吹的,适合于用口哨吹的
@@ -2474,10 +2474,10 @@ whistle-stop	10	'hwislstɔp	v. 作竞选活动
 whistleable	10	'hwislәbl	a. 可用口哨吹的,适合于用口哨吹的
 whistleblower	10	'wɪsəlˌbləʊə	<美俚>告密者, 揭发者
 whistleblowing	10	wɪslb'ləʊɪŋ	告密，揭发
-whistled	10	ˈhwisld	v. 吹口哨( whistle的过去式和过去分词 ); 鸣笛; 呼啸着前进; 空指望
+whistled	4	ˈhwisld	v. 吹口哨( whistle的过去式和过去分词 ); 鸣笛; 呼啸着前进; 空指望
 whistler	8	'hwislә	n. 吹口哨的人, 发啸声的东西	[机] 通气孔
-whistles	10	ˈhwislz	n. 哨子( whistle的名词复数 ); 汽笛; 口哨声; 汽笛声	v. 吹口哨( whistle的第三人称单数 ); 鸣笛; 呼啸着前进; 空指望
-whistling	7	'hwisliŋ	n. 吹哨, 吹笛；鸣汽笛
+whistles	4	ˈhwislz	n. 哨子( whistle的名词复数 ); 汽笛; 口哨声; 汽笛声	v. 吹口哨( whistle的第三人称单数 ); 鸣笛; 呼啸着前进; 空指望
+whistling	4	'hwisliŋ	n. 吹哨, 吹笛；鸣汽笛
 whistly	10	'hwisli	a. 似口哨(或哨子、汽笛)声的,似哨子(或汽笛)的
 whiston	9		n. (Whiston)人名；(英)惠斯顿
 whit	7	hwit	n. 些微, 一点点
@@ -2573,7 +2573,7 @@ whiteboard	8	'hwaitbɔ:d	n. 白色书写板
 whitecap	9	'(h)waitkæp	n. 白帽队队员, 浪端的白泡沫
 whitecaps	8	ˈwaɪtkæps	n. 白帽队队员, 浪端的白泡沫( whitecap的名词复数 )
 whitechapel	7	'hwait,tʃæpəl	n. 白教堂；白教堂血案（电视剧名）；怀特查佩尔（英国伦敦斯特普尼市区）
-whited	10	'waitid	a. 刷白的, 弄白的, 漂白的
+whited	7	'waitid	a. 刷白的, 弄白的, 漂白的
 whitedamp	10	'waitdæm	一氧化碳
 whitefield	9	'(h)waitfi:ld	怀特菲尔德(姓氏)
 whitefish	8	'hwaitfiʃ	n. 白鲑, 白鲸
@@ -2591,11 +2591,11 @@ whiteley	9		怀特利（人名）
 whitely	9	'hwaitli	adv. 产生白色地；发白光地
 whiteman	9		n. (Whiteman)人名；(英)怀特曼
 whiten	7	'hwaitn	vt. 使白, 漂白	vi. 变白
-whitened	9	ˈhwaɪtnd	v. （使某物）变白或更白( whiten的过去式和过去分词 )
+whitened	7	ˈhwaɪtnd	v. （使某物）变白或更白( whiten的过去式和过去分词 )
 whitener	9	'hwaitәnә	n. 增白剂；漂白剂
 whiteness	6	'hwaitnis	n. 白, 苍白, 洁白	[化] 白度
-whitening	9	'hwaitniŋ	n. 弄白, 变白, 白粉
-whitens	10	ˈhwaɪtnz	v. （使某物）变白或更白( whiten的第三人称单数 )
+whitening	7	'hwaitniŋ	n. 弄白, 变白, 白粉
+whitens	7	ˈhwaɪtnz	v. （使某物）变白或更白( whiten的第三人称单数 )
 whiteouts	10	'hwaɪtaʊt	n. 临时性失明（因暴露于恶劣环境而引起的）；乳白天空（极地的一种大气光象）
 whiteroom	10	'wait'ru:m	极为清洁的房间(如手术室等)
 whiteruss	10	'waitәrәs	液体石蜡
@@ -2609,8 +2609,8 @@ whitewall	10	'hwaitwɔ:l	n. 白胎壁轮胎
 whiteware	10	'waitweә	n. [总称]白色陶瓷(器),卫生陶瓷(器)(如抽水马桶、 餐具和绝缘陶瓷)
 whitewash	7	'hwaitwɒʃ	n. 白色涂料, 粉饰, 得零分的惨败
 whitewashed	7	ˈhwaɪtˌwɔʃt	v. 粉饰, 美化, 掩饰( whitewash的过去式和过去分词 )
-whitewashes	10	ˈhwaɪtˌwɔʃiz	v. 粉饰, 美化, 掩饰( whitewash的第三人称单数 )
-whitewashing	9	'waɪtwɒʃɪŋ	v. 粉饰, 美化, 掩饰( whitewash的现在分词 ); 喷浆
+whitewashes	7	ˈhwaɪtˌwɔʃiz	v. 粉饰, 美化, 掩饰( whitewash的第三人称单数 )
+whitewashing	7	'waɪtwɒʃɪŋ	v. 粉饰, 美化, 掩饰( whitewash的现在分词 ); 喷浆
 whitewater	10	'waɪtˌwɔ:tə	n. <美>急流, 湍流
 whitewing	10	'hwaitwiŋ	n. 道路清洁工, 清道夫
 whitewood	10	'hwaitwud	n. 白木树, 白色木
@@ -2620,7 +2620,7 @@ whitfield	8		惠特菲尔德（人名）
 whither	8	'hwiðә	adv. 到哪里
 whithersoever	10	.hwiðәsәu'evә	adv. 到任何地方, 无论何处
 whitherward	10	'(h)wiðәwәd	[古、诗](=whitherwards)向何处, 在何方向
-whiting	7	'hwaitiŋ	n. 白粉, 白垩	[医] 白粉, 精制碳酸钙
+whiting	1	'hwaitiŋ	n. 白粉, 白垩	[医] 白粉, 精制碳酸钙
 whitish	8	'hwaitiʃ	a. 发白的, 带白色的
 whitleather	10	'(h)witleðә	白鞣皮, (颈部的)项韧带
 whitley	7	'(h)witli:	Council 惠特利协议会(即英国联合工业协议会)
@@ -2639,10 +2639,10 @@ whittaker	7		惠特克
 whittier	10	'(h)witiә	n. 惠蒂尔（姓氏）
 whittington	7		n. (Whittington)人名；(英)惠廷顿
 whittle	6	'hwitl	vt. 逐渐削薄, 削整, 削弱, 削减	vi. 削木头	n. 大刀, 屠刀
-whittled	10	ˈhwɪtld	v. 切, 削（木头）, 使逐渐变小( whittle的过去式和过去分词 )
+whittled	6	ˈhwɪtld	v. 切, 削（木头）, 使逐渐变小( whittle的过去式和过去分词 )
 whittler	10	'wɪtlər	n. 削木者
-whittles	10	ˈhwɪtlz	v. 切, 削（木头）, 使逐渐变小( whittle的第三人称单数 )
-whittling	10	ˈhwɪtlɪŋ	v. 切, 削（木头）, 使逐渐变小( whittle的现在分词 )
+whittles	6	ˈhwɪtlz	v. 切, 削（木头）, 使逐渐变小( whittle的第三人称单数 )
+whittling	6	ˈhwɪtlɪŋ	v. 切, 削（木头）, 使逐渐变小( whittle的现在分词 )
 whitton	8		n. (Whitton)人名；(英)惠顿
 whittret	10	'hwitrit	n. <主苏格兰>=weasel
 whitty	9		n. (Whitty)人名；(英)惠蒂
@@ -2696,12 +2696,12 @@ wholehearted	7	'hәul'hɑ:tid	a. 一心一意的, 诚恳的
 wholeheartedly	6		adv. 全心全意地, 全神贯注地
 wholemeal	6	ˈhəʊlmi:l	n. 全麦面粉
 wholeness	7	'hәulnis	n. 全体, 一切, 完全
-wholes	10	həulz	n. 整体( whole的复数形式 ); 一体
+wholes	1	həulz	n. 整体( whole的复数形式 ); 一体	n. 全部, 全体, 整体, 完全之体系	a. 所有的, 完整的, 完全的, 纯粹的
 wholesale	4	'hәulseil	n. 批发	a. 批发的, 大规模的	adv. 大规模, 照批发方式	vi. 经营批发业, 批发
 wholesale house	4	ˈhəʊlˌseɪl haus	批发商行
-wholesaled	10	ˈhəʊlˌseɪld	v. 批发( wholesale的过去式和过去分词 ); 趸售, 大规模买卖; 批发（的）; 大规模（的）
+wholesaled	4	ˈhəʊlˌseɪld	v. 批发( wholesale的过去式和过去分词 ); 趸售, 大规模买卖; 批发（的）; 大规模（的）
 wholesaler	6	'hәulseilә	n. 批发商	[经] 批发商
-wholesalers	10	ˈhəʊlˌseɪləz	n. 批发商( wholesaler的复数形式 )
+wholesalers	6	ˈhəʊlˌseɪləz	n. 批发商( wholesaler的复数形式 )
 wholescale	10	'hәjlskeil	a. 大规模的,大量的,成批的,不加区别的
 wholesome	6	'hәulsәm	a. 有益健康的, 合乎卫生的, 健全的, 有益的, 有生气的, 审慎的
 wholesomely	10	'həʊlsəmlɪ	adv. 卫生地, 有益健康地
@@ -2719,37 +2719,37 @@ whoof	10	hwjf,hwu:f	n. (突然排气似的)呼哧声
 whoop	7	hwu:p	n. 大叫, 呐喊, 一点点	vi. 叫喊, 鸣叫	vt. 高声说, 唤起
 whoop-de-do	10	'hu:pdidu:	n. 狂欢, 激烈争论, 议论哗然
 whoop-up	10	'hu:pʌp,'hwu:p-,'hwjp-	n. 喧闹, 轰动
-whooped	10	hu:pt	v. 叫喊( whoop的过去式和过去分词 ); 高声说; 唤起
+whooped	7	hu:pt	v. 叫喊( whoop的过去式和过去分词 ); 高声说; 唤起
 whoopee	8	'hwupi:	interj. 哈哈	n. "哈哈"观叫声, 喧闹
-whooper	10	'hu:pә	n. 高喊者, 呐喊者, 咳嗽者
-whooping	8	'hu:piŋ	a. 高喊声的
+whooper	7	'hu:pә	n. 高喊者, 呐喊者, 咳嗽者
+whooping	7	'hu:piŋ	a. 高喊声的
 whoopla	10	'hu:plә	n. 喧哗, 狂欢
-whoops	8	hwu:ps	interj. 哎哟
+whoops	7	hwu:ps	interj. 哎哟
 whoosh	7	hwu:ʃ	n. 飞快移动	v. (使)嗖嗖地飞快移动
-whooshed	10	(h)wuʃt	v. （使）飞快移动( whoosh的过去式和过去分词 )
-whooshes	10	(h)wuʃiz	n. 飞快的移动( whoosh的名词复数 )	v. （使）飞快移动( whoosh的第三人称单数 )
-whooshing	9	(h)wuʃɪŋ	v. （使）飞快移动( whoosh的现在分词 )
+whooshed	7	(h)wuʃt	v. （使）飞快移动( whoosh的过去式和过去分词 )
+whooshes	7	(h)wuʃiz	n. 飞快的移动( whoosh的名词复数 )	v. （使）飞快移动( whoosh的第三人称单数 )
+whooshing	7	(h)wuʃɪŋ	v. （使）飞快移动( whoosh的现在分词 )
 whoosis	10	'hu:zis	n. 不知其名的或一时想不起名字的人或物
 whoosy	10	'hu:zi	n. 不知其名的或一时想不起名字的人或物
 whop	9	hwɒp	v. 打, 抽出, 打败, 征服	n. 重击, 打击声
-whopped	10	(h)wɔpt	v. 打( whop的过去式和过去分词 ); 抽出; 打败; 征服
+whopped	9	(h)wɔpt	v. 打( whop的过去式和过去分词 ); 抽出; 打败; 征服
 whopper	7	'hwɒpә	n. 特大之物, 弥天大谎
-whoppers	10	ˈhwɔpəz	n. 特大的（或硕大的）东西( whopper的复数形式 ); 谎言; 瞎话; 弥天大谎
+whoppers	7	ˈhwɔpəz	n. 特大的（或硕大的）东西( whopper的复数形式 ); 谎言; 瞎话; 弥天大谎
 whopping	6	'hwɒpiŋ	a. 巨大的, 天大的	adv. 非常地
 whore	5	hɒ:	n. 娼妓	vi. 卖淫
-whored	10	hɔ:d	v. 妓女, 男妓( whore的过去式和过去分词 ); 性关系不道德的女子
+whored	5	hɔ:d	v. 妓女, 男妓( whore的过去式和过去分词 ); 性关系不道德的女子
 whoredom	10	'hɔ:dәm	n. 卖淫	[法] 卖淫, 通奸
 whorehouse	8	'hɒ:haus	n. 妓院
-whorehouses	10	ˈhɔ:ˌhaʊsiz	n. 妓院( whorehouse的复数形式 )
+whorehouses	8	ˈhɔ:ˌhaʊsiz	n. 妓院( whorehouse的复数形式 )	n. 妓院
 whoremaster	10	'hɔ:,mɑ:stә(r);-,mæs-	n. 嫖客, 妓院的王八
 whoremonger	10	'hɔ:,mʌŋ^ә(r),-,mɔŋ-	n. 拉皮条者, 嫖客
-whores	10	hɔ:z	n. 妓女, 男妓( whore的名词复数 ); 性关系不道德的女子	v. 妓女, 男妓( whore的第三人称单数 ); 性关系不道德的女子
-whoring	10	ˈhɔ:rɪŋ	v. 妓女, 男妓( whore的现在分词 ); 性关系不道德的女子
+whores	5	hɔ:z	n. 妓女, 男妓( whore的名词复数 ); 性关系不道德的女子	v. 妓女, 男妓( whore的第三人称单数 ); 性关系不道德的女子
+whoring	5	ˈhɔ:rɪŋ	v. 妓女, 男妓( whore的现在分词 ); 性关系不道德的女子
 whorish	10	'hɔ:riʃ	a. 妓女似的, 淫荡的	[法] 淫秽的, 妓女的, 像妓女的
 whorl	7	hwә:l	n. 轮生体, 螺层, 螺旋状物, 涡	vt. 使成涡漩
-whorled	9	hwә:ld	a. 轮生的, 有涡漩的, 有螺纹的	[医] 有螺环的, 轮生的, 有涡的
+whorled	7	hwә:ld	a. 轮生的, 有涡漩的, 有螺纹的	[医] 有螺环的, 轮生的, 有涡的
 whorler	10	wɔːl; wɜːl	n. 【纺织业】锭盘；带螺纹的东西；尤指：	vt. 使成螺旋状(或卷状)	vi. 盘旋, 打转：
-whorls	10	()hwə:lz	n. 轮生体( whorl的复数形式 ); 螺纹; 螺旋环; 涡
+whorls	7	()hwə:lz	n. 轮生体( whorl的复数形式 ); 螺纹; 螺旋环; 涡
 whorly	10	'hw\\\\:li,'hwɔ:li	a. 有涡漩的, 有螺纹的
 whortleberry	10	'hwә:tlbәri	n. 欧洲越橘
 whose	1	hu:z	pron. 谁的
@@ -2778,7 +2778,7 @@ wichita	9	'witʃitɔ:	n. 威奇托（美国堪萨斯州城市）
 wick	7	wik	n. 灯芯, 油绳
 wicked	4	'wikid	a. 坏的, 邪恶的, 缺德的, 刻毒的, 恶劣的, 淘气的
 wickede	9		[地名] [德国] 维克德
-wickedest	9		wicked（邪恶的）的最高级形式
+wickedest	9		wicked（邪恶的）的最高级形式	[地名] [德国] 维克德
 wickedly	7	'wɪkɪdlɪ	adv. 坏透地, 不愉快地, 顽皮地
 wickedness	6	'wikidnis	n. 邪恶, 不道德
 wickens	9		n. (Wickens)人名；(英)威肯斯
@@ -2790,14 +2790,14 @@ wicket	4	'wikit	n. 小门, 腰门, 售票窗
 wicket door	4	ˈwikit dɔ:	便门; 边门
 wicket gate	4	ˈwikit ɡeit	（装在大门上的）小门; 边门
 wicketkeeper	8	ˈwɪkɪtki:pə(r)	n. （板球）三柱门的防守员, 捕手
-wickets	10	ˈwikits	n. 三柱门( wicket的复数形式 ); 两个三柱门之间的场地; 击球的一轮
+wickets	4	ˈwikits	n. 三柱门( wicket的复数形式 ); 两个三柱门之间的场地; 击球的一轮
 wicketwork	10	'wikitwә:k	(=widework)房柱式采煤法
 wickham	6		n. (Wickham)人名；(英)威克姆	威克姆
 wicking	8	'wikiŋ	n. 灯芯材料	[电] 线束
 wickiup	10	'wikiʌp	n. 椭圆形草棚
 wicklow	9	'wikləu	[人名] 威克洛; [地名] [爱尔兰] 威克洛
 wicklowite	10	'wiklәuait	钒铅矿
-wicks	10	wɪks	n. 蜡烛芯( wick的复数形式 ); （油灯的）灯芯; <英俚>不断烦扰某人; 激怒某人
+wicks	7	wɪks	n. 蜡烛芯( wick的复数形式 ); （油灯的）灯芯; <英俚>不断烦扰某人; 激怒某人
 wickthing	10	'wik,θiŋ	n. <英方>(甲壳纲等的)爬行的动物(如鼠妇)
 wicky	10	'wiki	山月桂, 美国产的桂树(叶有粗长毛, 开粉红色小花)
 wicopy	10	'wikәpi	(=leather-wood) 沼泽革木
@@ -2830,10 +2830,10 @@ wide-spectrum	10	'waid'spektrəm	adj. =broad-spectrum宽光谱的
 widely	2	'waidli	adv. 广泛地
 widemouthed	10	waɪdmaʊdð	宽口
 widen	4	'waidn	vt. 弄宽, 加宽, 扩大	vi. 变宽, 扩大
-widened	8	ˈwaidnd	v. 放宽, 加宽, （使）变宽( widen的过去式和过去分词 )
-widening	6	'waidniŋ	[计] 拓宽, 拓展
-widens	10	ˈwaidnz	v. 放宽, 加宽, （使）变宽( widen的第三人称单数 )
-wider	9		a. 宽的；广阔的（wide的比较级形式）
+widened	4	ˈwaidnd	v. 放宽, 加宽, （使）变宽( widen的过去式和过去分词 )
+widening	4	'waidniŋ	[计] 拓宽, 拓展
+widens	4	ˈwaidnz	v. 放宽, 加宽, （使）变宽( widen的第三人称单数 )
+wider	1		a. 宽的；广阔的（wide的比较级形式）	a. 宽的, 广阔的, 普遍的, 宽阔的, 广泛的, 一般的	adv. 广阔地, 遍及各处地, 广泛地	n. 大千世界
 widescreen	10	ˈwaɪdskri:n	n. 宽银幕	a. 宽银幕的
 widespread	3	'waidspred	a. 充分伸展的, 广布的, 普及的, 流传广的
 widespreader	10	'waid'spredә	撒布装置
@@ -2847,26 +2847,26 @@ widow bird	3	ˈwidəu bə:d	非洲凤凰雀; 寡妇鸟
 widow lady	3		寡妇
 widow's peak	3		n. 额头的V型发尖
 widow's walk	3		n. 临海房子的屋顶天台
-widowed	6		a. 丧偶的	[法] 寡居的, 鳏居的
+widowed	3		a. 丧偶的	[法] 寡居的, 鳏居的
 widower	6	'widәuә	n. 鳏夫	[法] 鳏夫
 widowerhood	10	'widәjәhjd	n. 鳏居,丧妻
-widowers	10	ˈwɪdəʊəz	n. 鳏夫( widower的复数形式 )
+widowers	6	ˈwɪdəʊəz	n. 鳏夫( widower的复数形式 )	n. 鳏夫	[法] 鳏夫
 widowhood	8	'widәuhud	n. 寡妇身分, 守寡
-widowing	10	'wɪdəʊ	vt. 使成寡妇	n. 寡妇；孀妇
+widowing	3	'wɪdəʊ	vt. 使成寡妇	n. 寡妇；孀妇
 widowly	10	'widәjli	a. 寡妇的,适合于寡妇的
-widows	10	ˈwidəuz	n. 寡妇, 遗孀( widow的名词复数 )
+widows	3	ˈwidəuz	n. 寡妇, 遗孀( widow的名词复数 )
 width	4	widθ	n. 宽度, 宽广, 广博	[医] 宽度
-widths	10	widθs	n. 宽度( width的复数形式 ); 阔度; 某一宽度的材料
+widths	4	widθs	n. 宽度( width的复数形式 ); 阔度; 某一宽度的材料
 widthways	10	'widθweiz,'witθ-	a. 横向地,横着
 widwall	10	'widwɔ:l	井筒木隔壁
 wiedgerite	10	'waidʒәrait	硫弹沥青
 wieland	10	'vi:lɑ:nt	n. 维兰德（姓氏）；维兰德（Heinrich, 1877-1957, 德国化学家, 曾获1927年诺贝尔化学奖）
 wield	5	wi:ld	vt. 挥舞, 运用
 wield a pen	5		奋笔疾书,挥笔写字
-wielded	10	wi:ldid	v. 手持着使用（武器、工具等）( wield的过去式和过去分词 ); 具有; 运用（权力）; 施加（影响）
+wielded	5	wi:ldid	v. 手持着使用（武器、工具等）( wield的过去式和过去分词 ); 具有; 运用（权力）; 施加（影响）
 wielder	9		n. 行使者
-wielding	10	wi:ldɪŋ	v. 手持着使用（武器、工具等）( wield的现在分词 ); 具有; 运用（权力）; 施加（影响）
-wields	10	wi:ldz	v. 手持着使用（武器、工具等）( wield的第三人称单数 ); 具有; 运用（权力）; 施加（影响）
+wielding	5	wi:ldɪŋ	v. 手持着使用（武器、工具等）( wield的现在分词 ); 具有; 运用（权力）; 施加（影响）
+wields	5	wi:ldz	v. 手持着使用（武器、工具等）( wield的第三人称单数 ); 具有; 运用（权力）; 施加（影响）
 wieldy	10	'wi:ldi	a. 易于使用的, 有能力处理的
 wien	9	vi:n	n. 维也纳（奥地利首都）
 wiener	8	'vi:nә	n. <美>=frankfurter
@@ -2887,13 +2887,13 @@ wigeon	9	'widʒәn	n. [鸟]野鸭,赤颈凫, 水凫
 wigg	8		[人名] [英格兰人姓氏] 威格绰号, 来源于中世纪英语, 含义是“甲虫, 臭虫”(beetle
 wigged	10	wigd	a. 戴假发的
 wiggery	10	'wi^әri	[集合词]假发
-wigging	10	'wigiŋ	n. 责备
+wigging	5	'wigiŋ	n. 责备
 wiggins	9		n. 威金斯（姓）；威金斯（地名）
 wiggle	5	'wigl	v. 扭动着行进, 摆动	n. 扭动, 摆动
-wiggled	10	ˈwɪgəld	v. （使快速上下或左右）扭动, 摆动( wiggle的过去式和过去分词 )
+wiggled	5	ˈwɪgəld	v. （使快速上下或左右）扭动, 摆动( wiggle的过去式和过去分词 )
 wiggler	9	'wiglә	n. 摇摆的人, 蠕动的东西, 孑孓	[医] 孑孓
-wiggles	10	ˈwɪgəlz	n. 扭动, 摆动( wiggle的名词复数 )	v. （使快速上下或左右）扭动, 摆动( wiggle的第三人称单数 )
-wiggling	9	'wɪɡlɪŋ	v. （使快速上下或左右）扭动, 摆动( wiggle的现在分词 )
+wiggles	5	ˈwɪgəlz	n. 扭动, 摆动( wiggle的名词复数 )	v. （使快速上下或左右）扭动, 摆动( wiggle的第三人称单数 )
+wiggling	5	'wɪɡlɪŋ	v. （使快速上下或左右）扭动, 摆动( wiggle的现在分词 )
 wiggly	9	'wigli	a. 左右摇摆的, 蠕动的, 起伏的
 wiggy	9	'wɪɡɪ	a. [罕用语]；戴假发的
 wight	5	wait	n. 人类,人
@@ -2906,7 +2906,7 @@ wigmore	8		n. (Wigmore)人名；(英)威格莫尔
 wigwag	10	'wigwæg	v. 摇摆, 挥, 摇, 发信号	n. 旗语信号, 灯语信号
 wigwags	10	'wɪgwæg	vi. 摇摆；用旗语发信号；用手示意	vt. 使摆动；用旗语发送	n. 用旗语发送的信号
 wigwam	8	'wigwæm	n. 活动棚屋, 简陋小屋
-wigwams	10	ˈwiɡwæmz	n. 棚屋（用树皮或草编成的席子等搭建的茅屋）, 小屋( wigwam的复数形式 )
+wigwams	8	ˈwiɡwæmz	n. 棚屋（用树皮或草编成的席子等搭建的茅屋）, 小屋( wigwam的复数形式 )
 wih	10	'wɪh	abbr. went in hole 进洞
 wiikite	10	'vi:kait	杂铌矿
 wiki	7		n. 维基百科（网站名）
@@ -2955,16 +2955,16 @@ wild wheat	4	waild hwi:t	野生二粒小麦
 wild-eyed	10	'waildaid	a. 怒目而视的, 过激的
 wildcard	10	'wildkɑ:d	n. 通配符, 百搭牌	[计] 通配符
 wildcat	7	'wailkæt	n. 野猫, 凶悍的人	a. 非法经营的, 不可靠的	vi. 盲目钻井, 从事非法商业活动
-wildcats	10	ˈwaildkæts	n. 野猫( wildcat的复数形式 ); 脾气暴躁的人
+wildcats	7	ˈwaildkæts	n. 野猫( wildcat的复数形式 ); 脾气暴躁的人
 wildcatter	8	'waild,kætә(r)	n. 冒险性企业的发起人
 wilde	6	waild	n. 王尔德（姓氏）
 wildebeest	8	'wi:ldәbi:st	n. 羚羊的一种
 wilded	10	waɪld	a. 野的；野生的；非人工栽培的；无人烟的；荒凉的；荒芜的；未开垦的	adv. 疯狂地；轻率地；胡乱地；漫无目的地	n. [通常作复数]荒地；荒野；未开垦的土地；[常作 the w-]野生(状态)；天然
-wilder	8	'wildә	v. (使)迷失
+wilder	2	'wildә	v. (使)迷失
 wildered	10	'waɪldəd	v. （使）迷失, （使）困惑( wilder的过去式和过去分词 )
 wildering	10	'waɪldərɪŋ	v. （使）迷失, （使）困惑( wilder的现在分词 )
 wilderness	3	'wildәnis	n. 荒野, 荒地, 大量
-wildernesses	10	ˈwɪldənɪsiz	n. 荒野( wilderness的复数形式 ); 沙漠; （政治家）在野; 不再当政（或掌权）
+wildernesses	3	ˈwɪldənɪsiz	n. 荒野( wilderness的复数形式 ); 沙漠; （政治家）在野; 不再当政（或掌权）
 wildfire	6	'waildfaiә	n. (古时战争时所用的)燃料剂, 磷火, 鬼火, 野火
 wildflower	6	'waild,flajә(r)	n. 野花
 wildfowl	7	'waildfaul	n. 猎鸟
@@ -2978,7 +2978,7 @@ wildling	10	'waildliŋ	n. 野生动物或野生植物
 wildly	4		adv. 狂暴地, 激动地, 狂热地, 鲁莽地, 轻率地
 wildman	9		[人名] [英格兰人姓氏] 怀尔德曼 Wild的变体
 wildness	7	'waildnis	n. 野生, 野蛮, 粗暴
-wilds	10	waildz	n. 自然环境( wild的复数形式 ); 野生状态; 偏远地区; 人烟稀少的地区
+wilds	2	waildz	n. 自然环境( wild的复数形式 ); 野生状态; 偏远地区; 人烟稀少的地区
 wildwind	10	'waildwind	n. 飓风, 狂风
 wildwood	9	'waildwud	n. 天然林
 wile	7	wail	n. 诡计, 狡猾	vt. 引诱, 诱骗, 消遣
@@ -2990,7 +2990,7 @@ wilfully	7	'wɪlfəlɪ	adv. 任性固执地; 蓄意地
 wilfulness	9	'wɪlfəlnɪs	n. 任性；倔强
 wilhelm	7	'vilhelm,'wil-	n. 威廉（William的德语形式, 男子名）
 wilhelmina	9	,vilhel'mi:nә,,wil-	n. 威廉敏娜(f.)
-wilier	10	ˈwaɪli:ə	a. 狡诈的, 狡猾的, 诡计多端的( wily的比较级 )
+wilier	7	ˈwaɪli:ə	a. 狡诈的, 狡猾的, 诡计多端的( wily的比较级 )
 wilkes	8	wilks	n. 威尔克斯（南极洲地名）
 wilkie	7		n. (Wilkie)人名；(英)威尔基
 wilkins	7	'wilkinz	n. 威尔金斯（姓氏, 英国生物物理学家）
@@ -3028,10 +3028,10 @@ williams syndrome	4		威廉斯综合征
 williamsburg	9	'wiljәmzb\\\\:^	n. 威廉斯堡（美国弗吉尼亚州东南部城市）
 williamson	5	'wiljәmsn	n. 威廉姆森（姓氏名）
 willie	4	'wili	n. 威利（男子名, William的昵称）
-willies	10	'wiliz	n. 焦虑不安；心惊肉跳；小鸡鸡（儿童用语, willy的复数）
+willies	6	'wiliz	n. 焦虑不安；心惊肉跳；小鸡鸡（儿童用语, willy的复数）
 williewaught	10	'wiliwɔ:kt, -wɑ:kt	n. (啤酒等的) 一大口
 willing	2	'wiliŋ	a. 乐意的, 自愿的, 甘愿的
-willing to wound	3		a. 怀恨的
+willing to wound	2		a. 怀恨的
 willingham	9		n. (Willingham)人名；(英)威林厄姆
 willinghearted	10	'wiliŋ'hɑ:tid	a. 十分情愿的, 心甘情愿的
 willingly	5	'wiliŋli	adv. 自动地, 欣然地
@@ -3044,11 +3044,11 @@ willow	5	'wilәu	n. 柳树, 柳木制品	a. 柳树的, 柳木制的
 willow-herb	10	'wɪləʊh'ɜ:b	柳兰
 willower	10	'wɪləʊɜ:	打棉机
 willowish	10	'wiləuiʃ	a. 似柳的, 似柳树的
-willows	10	ˈwiləuz	n. 柳树( willow的复数形式 ); 柳木
+willows	5	ˈwiləuz	n. 柳树( willow的复数形式 ); 柳木	n. 柳树, 柳木制品	a. 柳树的, 柳木制的
 willowware	10	'wilәjweә(r)	n. [总称]饰有垂柳图案的陶瓷餐具
 willowy	8	'wilәji	a. 柳树多的, 易弯的, 苗条的, 优雅的
 willpower	7	'wilpauә	n. 毅力, 意志力
-wills	6		n. 遗嘱；愿望（will的复数）
+wills	1		n. 遗嘱；愿望（will的复数）	n. 意志, 决心, 意愿, 意向, 干劲, 遗嘱	vt. 用意志的力量驱使, 决意, 愿意, 立遗嘱	vi. 下决心, 愿意
 willy	6	'wili	n. 阴茎；阳物；柳树（等于willow）
 willy-nilly	10	'wili'nili	adv. 不管愿意不愿意	a. 不容分辨的, 犹豫不决的
 willying	10	'wɪlɪ	n. , vt. -lied,-lying = willow [亦作 willey]
@@ -3064,10 +3064,10 @@ wilson	3	'wilsn	n. 威尔逊（姓氏）
 wilsonian	8	wil'sәuniәn	a. (美国第二十八任总统)威尔逊的
 wilsonirine	10	wil'sәunirin	维尼碱
 wilt	5	wilt	v. (使)枯萎, (使)衰弱, (使)畏缩	n. 枯萎, 衰弱, 憔悴
-wilted	8		a. 枯萎的；萎蔫的
-wilting	9	'wiltiŋ	n. 凋萎；萎蔫
+wilted	5		a. 枯萎的；萎蔫的
+wilting	5	'wiltiŋ	n. 凋萎；萎蔫
 wilton	6	'wiltәn	n. 威尔顿机织绒头地毯
-wilts	7		n. (Wilts)人名；(英、德)威尔茨	使畏缩	枯萎	畏缩（wilt的第三人称单数）
+wilts	5		n. (Wilts)人名；(英、德)威尔茨	使畏缩	枯萎	畏缩（wilt的第三人称单数）
 wiltshire	4	'wiltʃә	n. 威尔特郡（英格兰南部的一郡）
 wiltshireite	10	'wiltʃiәrait	双砷硫铅矿
 wiluite	10	'wilu:ait	硼符山石
@@ -3083,10 +3083,10 @@ wimp	7	wimp	n. 懦弱的人；无能的人
 wimper	10	wimp	abbr. weakly interacting massive particle 【天文学】温普
 wimpish	9	'wimpiʃ	a. <俚>懦弱的,无用的,哭哭啼啼的
 wimple	9	'wimpl	vi. 泛细浪	vt. 用头巾围, 使泛细浪	n. 妇女头巾
-wimpled	10	ˈwɪmpəld	v. （一些修女用的）妇女头巾( wimple的过去式和过去分词 )
-wimples	10	ˈwɪmpəlz	n. （一些修女用的）妇女头巾( wimple的复数形式 )	v. （一些修女用的）妇女头巾( wimple的第三人称单数 )
+wimpled	9	ˈwɪmpəld	v. （一些修女用的）妇女头巾( wimple的过去式和过去分词 )
+wimples	9	ˈwɪmpəlz	n. （一些修女用的）妇女头巾( wimple的复数形式 )	v. （一些修女用的）妇女头巾( wimple的第三人称单数 )
 wimpling	10	ˈwɪmpəlɪŋ	v. （一些修女用的）妇女头巾( wimple的现在分词 )
-wimps	10	wimps	n. 懦弱的人, 无用的人( wimp的复数形式 )	v. 懦弱的人, 无用的人( wimp的第三人称单数 )
+wimps	7	wimps	n. 懦弱的人, 无用的人( wimp的复数形式 )	v. 懦弱的人, 无用的人( wimp的第三人称单数 )
 wimpy	7	'wimpi	a. <俚> = wimpish
 win	1	win	vt. 赢得, 打胜, 成功	vi. 获胜, 达到, 影响	n. 胜利, 赢, 收益
 win a prize	3		得奖
@@ -3104,20 +3104,20 @@ win through	1		历尽千辛万苦获得成功,终于获胜
 win up	1		上马, 攀登
 win-win	10	wɪn wɪn	a. 对各方都有益的; 双赢的
 wince	5	wins	n. 畏缩, 退避	vi. 畏缩, 退缩, 退避
-winced	10	wɪnst	v. 赶紧避开, 畏缩( wince的过去式和过去分词 )
-winces	10	wɪnsiz	n. 避开, 畏缩( wince的名词复数 )	v. 赶紧避开, 畏缩( wince的第三人称单数 )
+winced	5	wɪnst	v. 赶紧避开, 畏缩( wince的过去式和过去分词 )
+winces	5	wɪnsiz	n. 避开, 畏缩( wince的名词复数 )	v. 赶紧避开, 畏缩( wince的第三人称单数 )
 wincey	10	'winsi	n. 上等绒布, 棉绒
 winceyette	10	'winsi'et	n. 色织棉法兰绒
 winch	7	wintʃ	n. 曲柄, 绞车	vt. 用绞盘拉
-winched	10	wɪntʃt	v. 用卷扬机移动…( winch的过去式和过去分词 )
+winched	7	wɪntʃt	v. 用卷扬机移动…( winch的过去式和过去分词 )
 winchelsea	9		n. (Winchelsea)人名；(英)温切尔西
 wincher	10	wɪn(t)ʃ	n. 曲柄；【力学】绞车；起货机	vt. 用绞车提升(或拖)；用起货机吊起(货物等)：
-winches	10	wɪntʃiz	n. 绞车起货机; 卷扬机, 绞车, 辘轳( winch的名词复数 )	v. 用卷扬机移动…( winch的第三人称单数 )
+winches	7	wɪntʃiz	n. 绞车起货机; 卷扬机, 绞车, 辘轳( winch的名词复数 )	v. 用卷扬机移动…( winch的第三人称单数 )
 winchester	4	'wintʃistә	[计] 温彻斯特
 winchester rifle	4		温彻斯特式狩猎用连发来福枪
-winching	10	wɪntʃɪŋ	v. 用卷扬机移动…( winch的现在分词 )
+winching	7	wɪntʃɪŋ	v. 用卷扬机移动…( winch的现在分词 )	n. 曲柄, 绞车	vt. 用绞盘拉
 winchman	10	'wintʃmәn	n. 绞车手
-wincing	10	wɪnsɪŋ	v. 赶紧避开, 畏缩( wince的现在分词 )
+wincing	5	wɪnsɪŋ	v. 赶紧避开, 畏缩( wince的现在分词 )
 wind	2	wind	n. 风, 气息, 气味, 呼吸, 风声, 趋势, 空谈, 卷绕, 弯曲	vt. 使通风, 嗅出, 使喘气, 吹号角, 上发条, 缠绕, 包, 绞起, 吊起, 使弯曲, 使迂回	vi. 嗅出猎物, 吹响号角, 卷曲, 蜿蜒, 迂回, 缠绕
 wind a ship	2		掉转船头
 wind ahead	2		迎面风,顶头风
@@ -3134,7 +3134,7 @@ wind machine	2		（剧院或电影用的）造风机, 风力效果机
 wind off	2		松开(缠绕的东西), 解开
 wind park	2	wind pɑ:k	一组用以发电的风力涡轮机
 wind power	2		风力,风能
-wind rose	3	wind rəuz	风向频率图, 风向风速图, 风向玫瑰图; 风玫瑰; 风图
+wind rose	2	wind rəuz	风向频率图, 风向风速图, 风向玫瑰图; 风玫瑰; 风图
 wind scale	2	wind skeil	风级
 wind shake	2	wind ʃeik	轮裂, 风裂
 wind sleeve	4	wind sli:v	n. 风向袋
@@ -3164,41 +3164,41 @@ windblown	7	'windblәun	a. 被风吹的, 风飘型的
 windbound	10	'windbaund	a. 因逆风不能航行的
 windbreak	8	'windbreik	n. 防风林, 防风物
 windbreaker	7	'wind.breikә	n. 防风林, 防风茄克衫, 风衣
-windbreaks	10	'wɪndbreɪks	n. 防风林( windbreak的复数形式 ); 防风物; 防风墙; 防风设备
+windbreaks	8	'wɪndbreɪks	n. 防风林( windbreak的复数形式 ); 防风物; 防风墙; 防风设备
 windbroken	10	'wind,brәjkən	a. (马)气喘的,喘息的,呼吸困难的
 windburned	10	'windbə:nd	a. 饱经风霜的[亦作 windburnt]
 windcharger	10	'wind,tʃɑ:dʒә(r)	n. (为家庭、农庄等供电的)小风车发电机
 windcheater	9	'wind,tʃi:tә(r)	n. 一种户外穿的防风夹克
 windchest	10	'windtʃest	n. (管风琴的)风箱
 windchill	10	'windtʃil	n. = chill factor(亦作windchill factor, windchillindex)
-winded	8	'windid	a. 呼吸...的, 风化的, 气急的	wind的过去式和过去分词
+winded	2	'windid	a. 呼吸...的, 风化的, 气急的	wind的过去式和过去分词
 winder	8	waindә	n. 络纱工, 络筒机, 络纱机, 开发条的钥匙	[计] 卷线机, 绕线机
 windermere	8	'windəmiə	n. 温德米尔湖（英国一湖泊）
 windfall	6	'windfɒ:l	n. 被风吹落的果子, 横财	[经] 意外损失
-windfalls	10	ˈwindfɔ:lz	n. 被风吹落的果子（尤指苹果）, 横财( windfall的复数形式 )
+windfalls	6	ˈwindfɔ:lz	n. 被风吹落的果子（尤指苹果）, 横财( windfall的复数形式 )
 windfirm	10	'windf\\\\:m	a. (树木)抗得住强风的,能经受强风的
 windflaw	10	'windflɔ:	n. (突如其来的)一阵狂风
 windflower	10	'wind,flajә(r)	n. 白头翁
 windgall	10	'wind^ɔ:l	n. 关节软瘤
 windhoek	9	'vinthuk	温得和克[纳米比亚首都]
 windhole	10	'windhәul	风巷, 风道, 通风, 风眼
-windier	10	ˈwɪndi:ə	a. 有风的( windy的比较级 ); 受风吹的; 废话连篇; 心情紧张的
+windier	5	ˈwɪndi:ə	a. 有风的( windy的比较级 ); 受风吹的; 废话连篇; 心情紧张的
 windily	10	'wɪndɪlɪ	adv. 有风, 多风；windy的变形
 windiness	10	'windinis	n. 有风, 多风, 招风
-winding	5	'waindiŋ	n. 绕, 卷, 弯曲, 线圈	a. 蜿蜒的, 卷绕的, 弯曲的
-winding sheet	5	ˈwaɪndɪŋ ʃi:t	裹尸布, <方>烛泪
-winding up	5	ˈwaɪndɪŋ ʌp	清理; 结业
+winding	2	'waindiŋ	n. 绕, 卷, 弯曲, 线圈	a. 蜿蜒的, 卷绕的, 弯曲的
+winding sheet	2	ˈwaɪndɪŋ ʃi:t	裹尸布, <方>烛泪
+winding up	2	ˈwaɪndɪŋ ʌp	清理; 结业
 winding-up	10	'waindiŋ'ʌp	n. 公司结业	[法] 清理, 结束业务, 结束
 windjammer	9	'winddʒæmә	n. 帆船水手, 饶舌的人
 windlass	8	'windlәs	n. 绞盘, 辘轳	vt. 用绞盘吊起
-windlasses	10	ˈwindləsiz	n. 卷扬机, 辘轳, 绞盘( windlass的复数形式 ); 用绞盘吊起
+windlasses	8	ˈwindləsiz	n. 卷扬机, 辘轳, 绞盘( windlass的复数形式 ); 用绞盘吊起
 windle	9	'windl	n. 温德尔（姓氏）
 windless	8	'windlis	a. 无风的, 平静的
 windlestraw	10	'windlstrɔ:	干草茎
 windmill	6	'windmil	n. 风车
 windmiller	10	'wind,milə	n. 操作风车的人
 windmilling	10	'wɪndmɪlɪŋ	风车状态
-windmills	10	ˈwɪndˌmɪlz	n. 风车( windmill的复数形式 ); 旋转玩具; <口>直升飞机; 假想的敌人（或坏事）
+windmills	6	ˈwɪndˌmɪlz	n. 风车( windmill的复数形式 ); 旋转玩具; <口>直升飞机; 假想的敌人（或坏事）
 window	1	'windәu	n. 窗户, 窗子, 窗口	vt. 给...开窗	[计] 窗口
 window band	2	ˈwindəu bænd	带形窗
 window blind	3		遮光窗帘, 百叶窗
@@ -3212,7 +3212,7 @@ window of tube	3		萤光屏
 window screen	2		纱窗
 window seat	1	ˈwindəu si:t	n. （窗槛下的）窗座, 靠窗座位
 window shade	3		遮光窗帘
-window shopping	3	ˈwindəu ˈʃɔpɪŋ	随便看看、看而不买
+window shopping	1	ˈwindəu ˈʃɔpɪŋ	随便看看、看而不买
 window show	1		逛街(只看橱窗而不买之意)
 window tax	1	ˈwindəu tæks	窗户税
 window-dress	10	'windәu'dres	v. 以表面的装饰吸引人, 粉饰门面
@@ -3229,23 +3229,23 @@ windowless	7		a. 无窗的
 windowlight	10	'windәjlait	n. 窗玻璃
 windowman	10	'windәjmәn	n. 在窗口负责售票(或出纳等) 的人员
 windowpane	7		n. 窗玻璃
-windows	10	'windәjz	n. 微软公司生产的“视窗”操作系统
+windows	1	'windәjz	n. 微软公司生产的“视窗”操作系统
 windowsill	6	'windәusil	n. 窗台
 windowtron	10	'windәutrɔn	高功率微波窗测试装置
 windowy	10	'windәji	a. 窗多的, 洞多的
 windpipe	8	'windpaip	n. 气管	[医] 气管
-windpipes	10	ˈwɪndˌpaɪps	n. 气管( windpipe的复数形式 )
+windpipes	8	ˈwɪndˌpaɪps	n. 气管( windpipe的复数形式 )	n. 气管	[医] 气管
 windproof	9	'windpru:f	a. 防风的
 windrow	6	'windrәj	n. 干草列, 被风吹集于一处之落叶,狭长的一行
 windrowed	10	ˈwindrəud	v. 干草列, 被风吹集于一处之落叶, 狭长的一行( windrow的过去式和过去分词 )
 windrowing	10	'wɪndrəʊɪŋ	v. 干草列, 被风吹集于一处之落叶, 狭长的一行( windrow的现在分词 )
-winds	10	'waɪndz	n. 风( wind的名词复数 ); 呼吸; （随食物或饮料）吞下的气; （管弦乐团的）管乐器	v. 缠绕( wind的第三人称单数 ); 卷绕; 转动（把手）; 给…上发条
+winds	2	'waɪndz	n. 风( wind的名词复数 ); 呼吸; （随食物或饮料）吞下的气; （管弦乐团的）管乐器	v. 缠绕( wind的第三人称单数 ); 卷绕; 转动（把手）; 给…上发条
 windsail	10	'windseil	n. 帆布通风筒, 风车之叶片
 windscale	8		n. 风级, 风力等级
 windscreen	5	'windskri:n	n. 汽车的挡风玻璃
-windscreens	10	wɪndsk'ri:nz	n. 挡风玻璃( windscreen的复数形式 )
+windscreens	5	wɪndsk'ri:nz	n. 挡风玻璃( windscreen的复数形式 )
 windshield	4	'windʃi:ld	n. 挡风玻璃	[电] 风遮蔽
-windshields	10	'wɪndʃi:ldz	n. （摩托车的）挡风玻璃( windshield的复数形式 ); <美>（汽车的）挡风玻璃
+windshields	4	'wɪndʃi:ldz	n. （摩托车的）挡风玻璃( windshield的复数形式 ); <美>（汽车的）挡风玻璃
 windship	10	'windʃip	帆船
 windsock	9		n. 风向袋, 风向标
 windsor	4	'winzә	n. 温莎（地名, 伦敦西方的城市）
@@ -3260,7 +3260,7 @@ windsucker	10	'wind,sʌkә(r)	n. 有咬槽咽气癖的马
 windsurf	9	'windsә:f	vi. 帆板；风帆冲浪
 windsurfed	10	ˈwɪndˌsɜ:ft	v. 作风帆冲浪运动( windsurf的过去式和过去分词 )
 windsurfer	8	ˈwɪndsɜ:fə(r)	n. 帆板; 帆板运动员
-windsurfers	10	'wind,sə:fə	n. 帆板运动员；帆板
+windsurfers	8	'wind,sə:fə	n. 帆板运动员；帆板
 windsurfing	6	'wind.sә:fiŋ	n. [体]帆板运动
 windsurfs	10	ˈwɪndˌsɜ:fs	v. 作风帆冲浪运动( windsurf的第三人称单数 )
 windswept	7	'windswept	a. 风刮的, 被风吹扫的, 暴露在风中的
@@ -3279,7 +3279,7 @@ wine farm	2		（种植酿酒用葡萄的）葡萄园
 wine glass	2	wain ɡlɑ:s	酒杯（酒计量单位, 等于四两）
 wine gum	4		果味软糖块
 wine list	2	wain list	n. （餐馆的）酒类一览表
-wine making	4	wain ˈmeɪkɪŋ	葡萄酒酿造，酿酒
+wine making	2	wain ˈmeɪkɪŋ	葡萄酒酿造，酿酒
 wine palm	3	wain pɑ:m	酒椰子
 wine red	2	wain red	n. 葡萄酒红; 酒红色
 wine vinegar	4	wain ˈviniɡə	n. 酒醋
@@ -3304,10 +3304,10 @@ winegrowing	10	'wain,^rәjiŋ	n. 葡萄种植和葡萄酒酿造业
 winehouse	10	'wainhajs	n. 酒馆,酒店
 wineless	10	'wɪnləs	无酒的
 winemaker	7		葡萄酒酿造者；葡萄酒生产者
-winemakers	10	'wain,meikə	n. = winegrower
+winemakers	7	'wain,meikə	n. = winegrower
 winemaking	10	'waɪnmeɪkɪŋ	n. 葡萄酒酿制	[网络] 葡萄酒酿造；酿酒；酿造方式
 winepress	10	'wainpres	n. 榨汁器, 葡萄榨汁机
-wineries	10	ˈwainəriz	n. 葡萄酒酿造厂( winery的复数形式 )
+wineries	5	ˈwainəriz	n. 葡萄酒酿造厂( winery的复数形式 )	n. 葡萄酒厂
 winery	5	'wainәri	n. 葡萄酒厂
 wineshop	9	'wainʃɔp	n. 酒馆
 wineskin	9	'wainskin	n. 酒囊
@@ -3321,11 +3321,11 @@ wing collar	4	wiŋ ˈkɔlə	硬翻领, 上浆翻领; 翼领
 wing commander	3	wiŋ kəˈmɑ:ndə	n. （英国）皇家空军中校
 wing it	2		即兴表演
 wing its flight	2		展翅飞翔
-wing loading	5	wiŋ ˈləʊdɪŋ	翼载荷
+wing loading	3	wiŋ ˈləʊdɪŋ	翼载荷
 wing mirror	2	wiŋ ˈmirə	后视镜
 wing plane	2		僚机
 wing screw	4	wiŋ skru:	翼形螺钉，元宝螺丝
-wing shooting	3		飞鸟射击; 飞靶射击
+wing shooting	2		飞鸟射击; 飞靶射击
 wing station	2		n. 机翼站
 wing tip	2	wiŋ tip	翼梢
 wing-back	10	wiŋ bæk	边卫
@@ -3339,7 +3339,7 @@ wingding	10	'wiŋdiŋ	n. 狂欢会, 喧闹的聚会, 一阵发作
 winge	7		n. (Winge)人名；(丹、瑞典)温厄
 winged	6	wiŋd	a. 有翼的, 高速的, 迅速的, 飞行的, 翼受伤的
 winger	5	'wiŋә	n. 边锋
-wingers	10	ˈwiŋəz	n. （足球）侧翼运动员( winger的复数形式 )
+wingers	5	ˈwiŋəz	n. （足球）侧翼运动员( winger的复数形式 )
 wingfield	9		n. (Wingfield)人名；(英)温菲尔德
 wingless	8		a. 没有翼的, 没有翅的
 winglike	10	'wiŋlaik	a. 翼状的,翅状的
@@ -3348,24 +3348,24 @@ wingmanship	10	'wiŋmәnʃip	n. 飞行技术
 wingnut	9	'wɪŋnʌt	枫杨
 wingover	10	'wiŋ.әuvә	n. 跃升转弯半滚倒转飞行
 wingspan	7	'wiŋspæn	n. 翼展
-wingspans	10	ˈwɪŋˌspænz	n. 翼展, 翼幅( wingspan的复数形式 )
+wingspans	7	ˈwɪŋˌspænz	n. 翼展, 翼幅( wingspan的复数形式 )
 wingspread	9	'wiŋspred	n. 翼展
 wingtip	8	'wiŋtip	n. 翼尖
 wingy	10	'wiŋi	有翼的
 winifred	8	'winifrid	n. 威妮弗蕾德(f.)
 wink	5	wiŋk	n. 眨眼, 使眼色, 瞬间	vi. 眨眼, 使眼色, 闪烁	vt. 眨
 wink at	5		使眼色, 假装看不见
-winked	10	wiŋkt	v. 使眼色( wink的过去式和过去分词 ); 递眼色（表示友好或高兴等）; （指光）闪烁; 闪亮
+winked	5	wiŋkt	v. 使眼色( wink的过去式和过去分词 ); 递眼色（表示友好或高兴等）; （指光）闪烁; 闪亮
 winker	10	'wiŋkә	n. 使眼色的人, 马眼罩	[医] 睫[毛]
 winkerite	10	'wiŋkәrait	水钴镍矿
-winking	9	'wiŋkiŋ	[医] 瞬目
+winking	5	'wiŋkiŋ	[医] 瞬目
 winkle	7	'wiŋkl	n. 滨螺, 食用螺	vt. 剔出, 逐出	vi. 闪耀
 winkle-picker	10	'wiŋkl,pikә	n. 尖头鞋
-winkled	10	ˈwiŋkld	v. 挑出, 剔出, 闪耀( winkle的过去式和过去分词 )
+winkled	7	ˈwiŋkld	v. 挑出, 剔出, 闪耀( winkle的过去式和过去分词 )
 winklepicker	10	dj:'wiŋkl,pikə	n. 尖头皮鞋; 尖头皮靴
 winkler	9	'wiŋklə	n. 温克勒（人名）
-winkles	10	ˈwiŋklz	n. 食用螺( winkle的名词复数 )	v. 挑出, 剔出, 闪耀( winkle的第三人称单数 )
-winkling	10	ˈwiŋklɪŋ	v. 挑出, 剔出, 闪耀( winkle的现在分词 )
+winkles	7	ˈwiŋklz	n. 食用螺( winkle的名词复数 )	v. 挑出, 剔出, 闪耀( winkle的第三人称单数 )
+winkling	7	ˈwiŋklɪŋ	v. 挑出, 剔出, 闪耀( winkle的现在分词 )
 winless	7	'winlis	a. (运动比赛)未获胜的,未赢的,每次交战皆输的
 winn	9		n. (Winn)人名；(英、缅)温
 winnable	8	'winәbl	a. 能赢得的
@@ -3374,20 +3374,20 @@ winnebagoes	10	'wini'beiɡəu	n. 美国温尼贝戈族印第安人；温尼贝�
 winner	2	'winә	n. 胜利者, 优胜者	[法] 取胜者
 winner-take-all	10	ˈwɪnə teik ɔ:l	胜者为王; 赢者通吃
 winnie	5		n. 维尼（迪斯尼卡通角色名）；温妮（人名）
-winning	4	'winiŋ	n. 胜利, 获得, 成功, 赢得物	a. 得胜的, 胜利的
-winning post	4	ˈwɪnɪŋ pəust	n. 跑道上指示终点的竿
+winning	1	'winiŋ	n. 胜利, 获得, 成功, 赢得物	a. 得胜的, 胜利的
+winning post	1	ˈwɪnɪŋ pəust	n. 跑道上指示终点的竿
 winningest	8		赢得最多比赛的
 winningly	9		adv. 娇媚地；迷人地
 winningness	10	'wɪnɪŋnes	n. 动人, 吸引力
-winnings	6		n. 赢得的钱
+winnings	1		n. 赢得的钱
 winnipeg	8	'winipe^	n. 温尼伯（加拿大城市）
 winnipesaukee	10	,winipə'sɔ:ki:	n. 温尼帕索基湖，新罕布什尔州
 winnock	10	'winәk	n. <苏格兰> = window
 winnow	7	'winәu	vt. 簸, 扬(谷), 吹掉, 把挑出来, 精选	vi. 扬谷, 分出好坏, 飞翔	n. 扬谷, 扬谷器
-winnowed	10	'wɪnəʊd	a. 扬净的, 风选的	v. 扬( winnow的过去式和过去分词 ); 辨别; 选择; 除去
+winnowed	7	'wɪnəʊd	a. 扬净的, 风选的	v. 扬( winnow的过去式和过去分词 ); 辨别; 选择; 除去
 winnower	10	'winәuә	n. 扬场者, 扬谷器, 风车
-winnowing	9	'wɪnəʊɪŋ	v. 扬( winnow的现在分词 ); 辨别; 选择; 除去
-winnows	10	ˈwɪnəʊz	v. 扬( winnow的第三人称单数 ); 辨别; 选择; 除去
+winnowing	7	'wɪnəʊɪŋ	v. 扬( winnow的现在分词 ); 辨别; 选择; 除去
+winnows	7	ˈwɪnəʊz	v. 扬( winnow的第三人称单数 ); 辨别; 选择; 除去
 wino	8	'wainәu	n. 醉鬼, 酒鬼
 winona	10	wi'nəunə	n. 威诺娜（女子名, 等于Wenona, Wenonah）
 winslow	9	'winzlәj	n. 温斯洛（男子名）
@@ -3401,7 +3401,7 @@ winter	2	'wintә	n. 冬季, 萧条期, 衰退期	a. 冬天的	vt. 使度过冬�
 winter cherry	4	ˈwintə ˈtʃeri:	酸浆
 winter mushroom	4	ˈwintə ˈmʌʃrum	冬菇
 winter park	2		n. 温特帕克 (佛罗里达州)
-winter rose	3		黑嚏根草
+winter rose	2		黑嚏根草
 winter squash	4	ˈwintə skwɔʃ	笋瓜
 winter vacation	3		寒假
 winter's bark	4		温特树皮
@@ -3412,19 +3412,19 @@ winterburn	9		n. (Winterburn)人名；(英)温特伯恩
 winterclad	10	'wintәklæd	a. 穿得可以御冬的, 穿冬服的
 wintergreen	9	'wintә'^ri:n	[医] 冬绿[树]
 winterin	10	'wintәrin	八氢三甲基萘并呋喃二铜
-wintering	8		n. 越冬
+wintering	2		n. 越冬
 winterish	10	'wintәriʃ	如冬季的,寒冷的
 winterization	10	,wintәri'zeiʃәn	冬化处理,冻凝,冷滤(去掉食用油中饱和的甘油酯, 使之在低温时清晰透明)
 winterize	9	'wintәraiz	vt. 使准备过冬, 使防冻
-winterized	10	ˈwintəraizd	v. 作过冬准备, 在…装御寒设备( winterize的过去式和过去分词 )
-winterizing	10	ˈwintəraizɪŋ	v. 作过冬准备, 在…装御寒设备( winterize的现在分词 )
+winterized	9	ˈwintəraizd	v. 作过冬准备, 在…装御寒设备( winterize的过去式和过去分词 )
+winterizing	9	ˈwintəraizɪŋ	v. 作过冬准备, 在…装御寒设备( winterize的现在分词 )
 winterkill	10	'wintәkil	v. 冻死, 受冬寒枯萎
 winterkilling	10	'wɪntərkɪlɪŋ	v. 冻死, 受冬寒枯萎( winterkill的现在分词 )
 winterless	10	'wintәlis	a. 没有冬天的, 不象冬天的
 winterlong	10	'wintәlɔŋ	为时很长的, 时间长得令人厌倦的
 winterly	10	'wintәli	a. 冬天似的, 忧郁的
 winterness	10	'wintәnis	(农作物)冬(种)性
-winters	8		n. 温特斯（加利福尼亚州城市）；温特斯（美国警察剧系列）
+winters	2		n. 温特斯（加利福尼亚州城市）；温特斯（美国警察剧系列）
 wintersweet	10	'wintә'swi:t	美丽尖药木
 wintertide	10	'wintәtaid	n. 冬, 冬季
 wintertime	7	'wintәtaim	n. 冬季, 冬天
@@ -3439,12 +3439,12 @@ wipe away	3		擦去...
 wipe down	3		从上到下擦干净
 wipe up	3		擦干净, 打垮
 wipe-off	10	'waɪp'ɔ:f	划变
-wiped	10	waipt	v. 擦( wipe的过去式和过去分词 ); 拭; 擦去; 拭去
+wiped	3	waipt	v. 擦( wipe的过去式和过去分词 ); 拭; 擦去; 拭去
 wipeout	8	'waipaut	n. 全部覆灭, 被浪打翻, 倒台
 wiper	6	'waipә	n. 揩擦的人, 刮水器, 接触电刷	[电] 接帚
-wipers	10	ˈwaipəz	n. 擦拭者( wiper的复数形式 ); 手帕; 雨刷; 接帚
-wipes	10	waips	n. 抹布( wipe的名词复数 ); （湿）纸巾	v. 擦( wipe的第三人称单数 ); 拭; 擦去; 拭去
-wiping	10	'waipiŋ	n. 擦拭；[航]消磁
+wipers	6	ˈwaipəz	n. 擦拭者( wiper的复数形式 ); 手帕; 雨刷; 接帚
+wipes	3	waips	n. 抹布( wipe的名词复数 ); （湿）纸巾	v. 擦( wipe的第三人称单数 ); 拭; 擦去; 拭去
+wiping	3	'waipiŋ	n. 擦拭；[航]消磁
 wipo	10	'waipəu	abbr. World Intellectual Property Organization（ 世界知识产权组织）; [财]世界
 wire	3	'waiә	n. 电线, 电报, 电信, 铁丝网, 金属丝	vt. 用金属丝捆扎, 拍电报	vi. 打电报
 wire agency	3		电讯社, 新闻通讯社
@@ -3468,7 +3468,7 @@ wire-to-wire	10	'waɪərt'əw'aɪər	（北美，非正式）从起点到终点�
 wire-walking	10	-kiŋ	n. 走钢丝
 wirebar	10	'waiәbɑ:	线锭,条锭
 wirecutter	10	waɪə'kʌtər	钢丝钳
-wired	7	'waiәd	a. 以金属丝加强的, 接有电线的, 以铁丝围起的
+wired	3	'waiәd	a. 以金属丝加强的, 接有电线的, 以铁丝围起的
 wired-in	10	'waɪəd'ɪn	固定的
 wiredancer	10	'waiә.dænsә	n. 走钢丝演员
 wiredraw	10	'waiәdrɒ:	vt. 抽成金属丝, 拉长
@@ -3480,7 +3480,7 @@ wiregrass	10	waɪəɡ'rɑ:s	狗尾草
 wirehair	10	'waiәhєә	n. 粗毛狐梗
 wirehaired	10	'waiәhєәd	a. 粗毛的
 wireless	4	'waiәlis	n. 无线电	a. 无线的, 无线电的
-wirelesses	10	ˈwaɪəlɪsiz	n. 无线电, 收音机( wireless的复数形式 ); 无线电接收机或发射机
+wirelesses	4	ˈwaɪəlɪsiz	n. 无线电, 收音机( wireless的复数形式 ); 无线电接收机或发射机
 wirelike	10	'waɪərlaɪk	丝状的, 线状的
 wireline	10	'waiəlain	n. 钢丝绳；钢缆；铠装电缆；测井电缆
 wireman	10	'waiәmәn	n. 架线工	[化] 电工
@@ -3495,14 +3495,14 @@ wiretap	7	'waiәtæp	v. 搭线窃听	n. 窃听
 wiretapped	9	ˈwaiəˌtæpt	v. 搭线窃听, 窃听或偷录( wiretap的过去式和过去分词 )
 wiretapper	10	'waiә,tæpә(r)	n. (对电话等)搭线窃听者, 窃听器
 wiretapping	8		[法] 窃听电话电报秘密
-wiretaps	10	ˈwaiəˌtæps	n. 窃听或偷录, 窃听情报, 窃听装置( wiretap的名词复数 )	v. 搭线窃听, 窃听或偷录( wiretap的第三人称单数 )
+wiretaps	7	ˈwaiəˌtæps	n. 窃听或偷录, 窃听情报, 窃听装置( wiretap的名词复数 )	v. 搭线窃听, 窃听或偷录( wiretap的第三人称单数 )
 wiretron	10	'waiәtrɔn	线型变感元件
 wireway	10	'waiәwei	电线管道, 电缆
 wirewheel	10	'waiәwi:l	洗刷金属用的软钢丝刷
 wirework	10	'waiәwә:k	n. 金属丝网
 wireworm	10	'waiәwә:m	n. 金针虫	[医] 捻转血矛线虫
 wirily	10	'waiәrili	adv. 金属丝状地
-wiring	5	'waiәriŋ	n. 线路, 接线	[计] 布线
+wiring	3	'waiәriŋ	n. 线路, 接线	[计] 布线
 wirk	10	w\\\\:k	n. , v.<苏格兰> = work
 wirra	10	'wiәrә	int. <爱尔兰>[表示痛苦、悲哀或关心]哎哟
 wirral	5		n. 威勒尔半岛
@@ -3521,9 +3521,9 @@ wise woman	3	waiz ˈwumən	女巫, 接生婆
 wiseacre	9	'waiz.eikә	n. 自以为聪明者, 自以为无所不知的人
 wiseass	9		自作聪明的人（非正式）
 wisecrack	8	'waizkræk	n. 俏皮话
-wisecracked	10	'waɪzkræk	n. 俏皮话	vi. 说俏皮话	vt. 俏皮地说
-wisecracking	10	'waɪzkrækɪŋ	a. 满嘴俏皮话的；爱说风凉话的
-wisecracks	10	ˈwaizkræks	n. 俏皮话( wisecrack的名词复数 )
+wisecracked	8	'waɪzkræk	n. 俏皮话	vi. 说俏皮话	vt. 俏皮地说
+wisecracking	8	'waɪzkrækɪŋ	a. 满嘴俏皮话的；爱说风凉话的
+wisecracks	8	ˈwaizkræks	n. 俏皮话( wisecrack的名词复数 )
 wisehead	10	'waizhed	n. 自以为万事通的人
 wisely	5	'waizli	adv. 聪明地, 精明地
 wiseman	8	'waizmәn	怀斯曼(姓氏)
@@ -3544,21 +3544,21 @@ wish-wash	10	'wiʃwɔʃ	n. 淡而无味的饮料, 无聊话
 wisha	10	'wiʃә	int. <爱尔兰>[表示惊讶或用作强调成分]哦,哎呀
 wishart	8		威舍特
 wishbone	8	'wiʃbәun	n. 叉骨
-wishbones	10	ˈwiʃbəunz	n. 叉骨, Y字型的东西( wishbone的复数形式 )
-wished	10	wiʃt	v. <正>希望, 想要, 但愿( wish的过去式和过去分词 ); 祝愿; 盼望, 企求, 想要
+wishbones	8	ˈwiʃbəunz	n. 叉骨, Y字型的东西( wishbone的复数形式 )
+wished	1	wiʃt	v. <正>希望, 想要, 但愿( wish的过去式和过去分词 ); 祝愿; 盼望, 企求, 想要
 wisher	9		n. 祝愿者, 希望者
-wishes	10	wiʃiz	n. （书信或贺卡等中的）祝愿( wish的名词复数 ); 渴望; 希望的事; 许愿	v. <正>希望, 想要, 但愿( wish的第三人称单数 ); 祝愿; 盼望, 企求, 想要
+wishes	1	wiʃiz	n. （书信或贺卡等中的）祝愿( wish的名词复数 ); 渴望; 希望的事; 许愿	v. <正>希望, 想要, 但愿( wish的第三人称单数 ); 祝愿; 盼望, 企求, 想要
 wishful	6	'wiʃful	a. 愿望的, 渴望的, 一厢情愿的
 wishful thinking	6	'wiʃfjl	如意算盘, 痴心妄想
 wishfully	9	'wɪʃfəlɪ	adv. 怀有希望地; 渴望地, 希望地
-wishing	9	'wiʃiŋ	n. 期盼着, 希望；愿望
+wishing	1	'wiʃiŋ	n. 期盼着, 希望；愿望
 wishlist	10	'wiʃlist	n. 意愿清单
 wishy-washy	10	'wiʃiwɔʃi; (?@) 'wiʃiwɔ:ʃi	a. 淡而无味的, 空泛的
 wisonite	10	'wilsәnait	流安凝灰岩
 wisp	6	wisp	n. 小把, 小物体, 纤细的东西	vt. 把...卷成小把
 wisperer	10	'hwispәrә(r)	n. 低语者,耳语者,窃窃私语者,咬耳嚼舌者,造谣生事者
 wispish	10	'wɪspɪʃ	a. 微小的；细微的；纤细的；虚无飘渺的; 小把的；一绺绺似的；一缕缕似的
-wisps	10	wɪsps	n. 一缕( wisp的复数形式 ); 一绺; 一小捆; （烟、蒸汽的）一缕
+wisps	6	wɪsps	n. 一缕( wisp的复数形式 ); 一绺; 一小捆; （烟、蒸汽的）一缕
 wispy	7	'wispi	a. 小束状的, 细微的, 飘渺的
 wist	10	wist	wit的过去式和过去分词
 wistaria	10	wis'tєәriә	n. 紫藤	[医] 紫藤属
@@ -3572,11 +3572,11 @@ witch grass	4	witʃ ɡrɑ:s	茅草
 witch hazel	5	witʃ ˈheɪzəl	北美金缕梅
 witch hunt	4		政治迫害;搜捕女巫
 witchcraft	6	'witʃkræft	n. 巫术, 魔法, 魔力
-witched	10	witʃt	v. 女巫, 巫婆( witch的过去式和过去分词 ); <贬>讨人嫌的丑女人
+witched	4	witʃt	v. 女巫, 巫婆( witch的过去式和过去分词 ); <贬>讨人嫌的丑女人
 witcheries	10	ˈwitʃəriz	n. 巫术, 魅力( witchery的名词复数 )
 witchery	9	'witʃәri	n. 巫术, 魅力
 witchetty	10	'witʃiti	grub [昆]木蠹蛾幼虫( 澳大利亚土著居民作食用)
-witching	9	'witʃiŋ	a. 有魔力的, 迷人的
+witching	4	'witʃiŋ	a. 有魔力的, 迷人的
 witchlike	10	'wɪtʃlaɪk	a. 女巫的
 witchman	10	'witʃmәn	n. 巫医
 witchwoman	10	'witʃ,wjmәn	n. 女巫医
@@ -3661,7 +3661,7 @@ with gratitude	4		感激地,带着感激之情
 with great care	1	wið ɡreit kɛə	小心翼翼地
 with great promise	2		大有希望的,有前途的
 with great relish	5		津津有味地,津津乐道地,感兴趣地
-with his understanding	2		根据这个条件, 在此条件下
+with his understanding	1		根据这个条件, 在此条件下
 with ill grace	4		勉强地,不情愿地,无礼地
 with interest	1		有兴趣地, 带利息, 通过某种关系
 with it	1	wið it	a. （尤指文化上）时髦的, 新派的; 警觉的；敏锐的；机敏的
@@ -3707,7 +3707,7 @@ with the negative	2		否定地,否认地,否决的,负面的
 with the sun	1		朝着顺时针方向
 with the wind	2	wið ðə wind	迎风
 with this	1		说完这个就, 这样说着就
-with this understanding	2		在此条件下
+with this understanding	1		在此条件下
 with time	1		随着时间的推移,渐渐
 with violence	2		猛烈地
 with wonder	1		惊奇地,惊愕地,惊叹不已地
@@ -3727,25 +3727,25 @@ withdrawal form	3		提款单
 withdrawal of currency	3		提款
 withdrawal slip	3		提款单
 withdrawal symptom	3	wiðˈdrɔ:əl ˈsimptəm	n. 断瘾症状
-withdrawals	10	wiðˈdrɔ:əlz	n. 收回, 取回, 撤回( withdrawal的复数形式 ); 撤退, 撤走; 收回[取回, 撤回, 撤退
+withdrawals	3	wiðˈdrɔ:əlz	n. 收回, 取回, 撤回( withdrawal的复数形式 ); 撤退, 撤走; 收回[取回, 撤回, 撤退
 withdrawer	10	wɪðd'rɔ:ər	回收者, 回收器
 withdrawment	10	wið'drɔ:mәnt, wiθ-	n. <罕>= withdrawal
-withdrawn	7	wið'drɔ:n	withdraw的过去分词
-withdraws	10	wiðˈdrɔ:z	v. 取[收]回( withdraw的第三人称单数 ); （使）撤退[出]; 提; 收回
-withdrew	10	wið'dru:, wiθ-	withdraw的过去式
+withdrawn	2	wið'drɔ:n	withdraw的过去分词	vt. 撤回, 取回, 撤消, 使撤退, 拉开, 移开	vi. 撤退, 离开
+withdraws	2	wiðˈdrɔ:z	v. 取[收]回( withdraw的第三人称单数 ); （使）撤退[出]; 提; 收回
+withdrew	2	wið'dru:, wiθ-	withdraw的过去式	vt. 撤回, 取回, 撤消, 使撤退, 拉开, 移开	vi. 撤退, 离开
 withe	9	wiθ	n. 藤条, 柳条	vt. 用细枝条捆
 withed	10	wiθt	v. 用细枝条捆( withe的过去式和过去分词 )
 wither	6	'wiðә	vt. 使凋谢, 使消亡, 使畏缩	vi. 枯萎, 衰退
-withered	7		a. 枯萎了的, 雕谢了的
-withering	7	'wiðәriŋ	a. 使干枯的, 使萎缩的
+withered	6		a. 枯萎了的, 雕谢了的
+withering	6	'wiðәriŋ	a. 使干枯的, 使萎缩的
 witheringly	9	'wiðəriŋli	adv. 使人不自在地；令人难堪地（withering的副词形式）
 witherite	10	'wiðәrait	n. 毒重石	[化] 碳酸钡矿; 毒重石
-withers	8	'wiðәz	n. 马肩隆（马肩骨间的隆起部）；[古]感情, 情绪
+withers	6	'wiðәz	n. 马肩隆（马肩骨间的隆起部）；[古]感情, 情绪
 withershins	10	'wiðәʃinz	adv. 逆时针方向地, 左向转动地
-withheld	9	'wið'held	v. 保留；扣留；抑制（withhold的过去式）
+withheld	4	'wið'held	v. 保留；扣留；抑制（withhold的过去式）
 withhold	4	wið'hәuld	vt. 使停止, 扣留, 保留, 拒给	vi. 克制, 忍住
-withholding	7	wið'hәuldiŋ. wiθ-	n. 扣缴税款
-withholds	10	ˈwiðhəudz	v. 扣留( withhold的第三人称单数 ); 拒绝给予; 抑制（某事物）; 制止
+withholding	4	wið'hәuldiŋ. wiθ-	n. 扣缴税款
+withholds	4	ˈwiðhəudz	v. 扣留( withhold的第三人称单数 ); 拒绝给予; 抑制（某事物）; 制止
 withies	10	ˈwiðiz	n. 柳树, 柳条绳索( withy的名词复数 )
 within	1	wi'ðin	n. 内部, 里头	adv. 在内部, 在内心里	prep. 在...之内
 within bail	4		在能唿叫到的范围内,在附近,随叫随到
@@ -3754,7 +3754,7 @@ within cry	2		在附近
 within door	1		在屋内
 within easy access	1		在易于进入的地方
 within hail	4		在附近
-within means	2		量入为出地
+within means	1		量入为出地
 within measure	1		适当地
 within oneself	5		在内心;镇定地,从容不迫地
 within reach	1		在附近,在不远处,离得很近,在手边
@@ -3765,7 +3765,7 @@ within sight of	2		在见得到...的地方
 within the mark	2		在目标之内,合乎标准,过得去
 within touch	2		能达到, 在附近
 within view	1		在视野之内
-within walking distance	3		很近,走走就到
+within walking distance	2		很近,走走就到
 withindoors	10	wi'ðindɔ:z, -'θin-	adv. <古>= indoors
 withing	10	wiθɪŋ	v. 用细枝条捆( withe的现在分词 )
 withington	8		n. (Withington)人名；(英)威辛顿
@@ -3774,7 +3774,7 @@ without	1	wi'ðaut	prep. 没有, 不, 在...之外	adv. 在外面, 户外	n. 外
 without a bean	3		一文不名,一分钱也没有
 without a blow	2		不费一兵一卒,毫不费力地
 without a break	1		不断地, 不停顿地
-without a hearing	2		不加审讯,未举行听证会
+without a hearing	1		不加审讯,未举行听证会
 without a murmur	3		毫无怨言
 without a name	1		无名
 without a peer	3		无比
@@ -3824,7 +3824,7 @@ without price	1		极其珍贵的, 无价之宝的
 without prospect	2		没有希望,没有前途
 without qualification	3		无条件地,无保留地
 without question	1		毫无疑问
-without reasoning	4		没有正当理由地, 毫无理由地
+without reasoning	1		没有正当理由地, 毫无理由地
 without regard for	1		不顾,不考虑…
 without regard to	1		不考虑
 without resort	3		无计可施,山穷水尽
@@ -3835,13 +3835,13 @@ without sake	3		无缘无故
 without shame	3		无耻地,不知羞耻地
 without single devotion	4		专心致志地
 without strain	3		不紧张地,毫不费力地,自然地,流利地
-without thinking	2	wiˈðaut ˈθiŋkiŋ	不假思索
+without thinking	1	wiˈðaut ˈθiŋkiŋ	不假思索
 without warrant	4		没有道理地,无正当理由地
 withoutdoors	10	wi'ðajtdɔ:z, -'θajt-	adv. <废> = outdoors
 withouten	10	wi'ðajtәn, -'θaj-	prep. <主方> = without [受 outen 影响的变体]
 withstand	4	wið'stænd	vt. 抵住, 顶住, 经得起
-withstanding	10	wiðˈstændɪŋ	v. 经受, 承受( withstand的现在分词 )
-withstands	10	wiðˈstændz	v. 经受, 承受( withstand的第三人称单数 )
+withstanding	4	wiðˈstændɪŋ	v. 经受, 承受( withstand的现在分词 )
+withstands	4	wiðˈstændz	v. 经受, 承受( withstand的第三人称单数 )
 withstood	@withstand
 witht	10	'wɪθt	abbr. without 没有，无
 withy	10	'wiði	n. 柳树, 柳条绳索	a. 柔韧的, 瘦长而结实的
@@ -3852,9 +3852,9 @@ witloof	10	'wɪtˌləʊf	菊苣
 witness	2	'witnis	n. 证人, 目击者, 证据, 证词	vt. 目击, 作证, 证明, 表明	vi. 作证人, 作为证据
 witness against	2		作证有罪
 witness to	2		证实,说明
-witnessed	10	ˈwitnist	v. 作证( witness的过去式和过去分词 ); 表示; （摆证据）…就是证据; 是…的迹象
-witnesses	10	ˈwitnisiz	n. 目击者( witness的名词复数 ); 证词; 见证（以言行证实信仰）; 见证人	v. 作证( witness的第三人称单数 ); 表示; （摆证据）…就是证据; 是…的迹象
-witnessing	8		[法] 作证, 证明, 确认
+witnessed	2	ˈwitnist	v. 作证( witness的过去式和过去分词 ); 表示; （摆证据）…就是证据; 是…的迹象
+witnesses	2	ˈwitnisiz	n. 目击者( witness的名词复数 ); 证词; 见证（以言行证实信仰）; 见证人	v. 作证( witness的第三人称单数 ); 表示; （摆证据）…就是证据; 是…的迹象
+witnessing	2		[法] 作证, 证明, 确认
 witney	7		威特尼厚绒毛毯	威特尼
 witt	8	wit	n. 威特（男子名）
 witted	10	'witid	a. 有...智能的, 有...才智的
@@ -3864,9 +3864,9 @@ wittgenstein	7		维特根斯坦（人名）
 wittgensteinian	9	,vit^әn'ʃtainiәn, -'stain-	a. (英国哲学家、 数理逻辑学家)维特根斯坦(理论、方法)的	n. 维特根斯坦思想的信徒
 wittichenite	10	'witkәnait	脆硫铜铋矿, 硫铋铜矿
 witticism	8	'witisizm	n. 妙语, 俏皮话
-witticisms	10	ˈwitisizəmz	n. 妙语, 俏皮话( witticism的复数形式 )
+witticisms	8	ˈwitisizəmz	n. 妙语, 俏皮话( witticism的复数形式 )
 witticize	10	'witisaiz	vi.说妙语, 说俏皮话,说诙谐话
-wittier	10	ˈwɪti:ə	a. <褒>机智的, 言辞巧妙的, 情趣横生的( witty的比较级 )
+wittier	5	ˈwɪti:ə	a. <褒>机智的, 言辞巧妙的, 情趣横生的( witty的比较级 )
 wittily	8	'witili	adv. 机智地, 机敏地, 俏皮地
 wittiness	10	'witinis	n. 机智, 临机应变
 witting	10	'witiŋ	a. 意识到的, 知晓的, 故意的	[法] 有意的, 故意的, 知挠的; 有意地, 故意地, 知挠地
@@ -3881,13 +3881,13 @@ wiv	8		abbr. working inverse voltage 反向工作电压
 wive	10	waiv	vi. 娶妻	vt. 给...娶妻, 娶...为妻
 wived	10	waivd	v. 娶妻( wive的过去式和过去分词 ); 嫁; 与…结婚
 wivern	10	'waivәn	n. 双足飞龙
-wives	10	waivz	妻
+wives	1	waivz	妻
 wiving	10	waivɪŋ	v. 娶妻( wive的现在分词 ); 嫁; 与…结婚
 wiz	8	wiz	n. 奇才,能手, 行家
 wizard	5	'wizәd	n. 男巫, 术士, 奇才	a. 男巫的, 巫术的	[计] 向导
 wizardly	9	'wizәdli	a. 神汉的,男巫的,神奇的
 wizardry	7	'wizәdri	n. 巫术
-wizards	10	'wɪzədz	n. 向导( Wizard的复数形式 ); （尤指故事中的）男巫( wizard的复数形式 ); 术士; <褒>有特殊才干的人;	v. 向导( Wizard的第三人称单数 )
+wizards	5	'wɪzədz	n. 向导( Wizard的复数形式 ); （尤指故事中的）男巫( wizard的复数形式 ); 术士; <褒>有特殊才干的人;	v. 向导( Wizard的第三人称单数 )
 wizen	9	'wizn	vt.vi. (使)枯萎, (使)雕谢
 wizened	8	'wiznd	a. 干枯的, 枯萎的, 干瘪的, 消瘦的
 wizzled	10	'wizld	a. 干枯的,皱缩的,干瘪的(up)
@@ -3914,11 +3914,11 @@ woald	10	wәjld	vt.焊接	n. 焊接, 焊缝
 woback	10	'wәubæk	(命令马)后退
 wobbegong	10	'wɔbi^ɔŋ	n. <澳> = carpet shark[土著语]
 wobble	6	'wɒbl	n. 摆动, 摇晃, 不稳定, 抖动	vi. 摇晃, 摇摆, 游移不定	vt. 使摇摆, 使颤动
-wobbled	10	ˈwɔbəld	v. <使>晃动( wobble的过去式和过去分词 ); <使>摇摆不定; 抖动; 颤动
+wobbled	6	ˈwɔbəld	v. <使>晃动( wobble的过去式和过去分词 ); <使>摇摆不定; 抖动; 颤动
 wobbler	9	'wɒblә	n. 摇摇晃晃的人, 思想动摇的人
-wobbles	10	'wɒblz	n. <使>晃动( wobble的名词复数 ); <使>摇摆不定; 抖动; 颤动	v. <使>晃动( wobble的第三人称单数 ); <使>摇摆不定; 抖动; 颤动
+wobbles	6	'wɒblz	n. <使>晃动( wobble的名词复数 ); <使>摇摆不定; 抖动; 颤动	v. <使>晃动( wobble的第三人称单数 ); <使>摇摆不定; 抖动; 颤动
 wobbliness	10	'wɔbli	n. wobbly（东摇西摆的；歪歪斜斜的；勃然大怒, 怒不可遏）的变形
-wobbling	8	'wɔbliŋ	摆动, 颤动, 摇摆
+wobbling	6	'wɔbliŋ	摆动, 颤动, 摇摆
 wobbly	6	'wɒbli	a. 摆动的, 不稳定的
 wobbulate	10	'wɔbjuleit	频率摆动, 射线偏斜, 射束微摆
 wobegone	10	'wәubi^ɔn	a. 悲哀的, 忧愁的,寒碜的
@@ -3930,22 +3930,22 @@ woe	5	wәu	n. 悲哀, 悲痛, 苦痛
 woebegone	8	'wәubi.gɒn	a. 愁眉苦脸的
 woeful	7	'wәuful	a. 悲伤的, 悲哀的
 woefully	6		adv. 悲伤地；不幸地；使人痛苦地
-woes	10	wəʊz	n. 困境( woe的复数形式 ); 悲伤; 我好苦哇; 某人就要倒霉
+woes	5	wəʊz	n. 困境( woe的复数形式 ); 悲伤; 我好苦哇; 某人就要倒霉
 woesome	10	'wәjsәm	a. <古> = woeful
 woful	10	'wəʊfəl	a. 悲伤的, 不幸的
 wog	9	wɔ^	n. <英俚><贬>阿拉伯人, <奥俚>病菌, 疾病
 woggle	10	ˈwɒgl	n. 童子军领带的皮环
 wogland	10	'wɔ^lænd	n. <英俚><贬>外国
 wogonin	10	'wɔ^әnin	活贡宁, 汉黄芩素
-wogs	10	'wɒɡz	abbr. workers on government service 从事政府服务工作的工人	n. <英俚><贬>阿拉伯人, <奥俚>病菌, 疾病( wog的复数形式 )
+wogs	9	'wɒɡz	abbr. workers on government service 从事政府服务工作的工人	n. <英俚><贬>阿拉伯人, <奥俚>病菌, 疾病( wog的复数形式 )
 wohlerite	10	'wvә:lә,rait	(=woehlerite)铌锆钠石
 wojciech	9		n. (Wojciech)人名；(波、葡)沃伊切赫
 wok	7	wɔk	n. 锅（源自广东话）；炒菜锅
-woke	10	wәuk	wake的过去式和过去分词
-woken	10	'wәukәn	wake的过去分词
+woke	2	wәuk	wake的过去式和过去分词	vt. 叫醒, 激发	vi. 醒来, 醒着, 觉醒, 活跃起来	n. 守侯, 守夜, 尾迹, 痕迹
+woken	2	'wәukәn	wake的过去分词	vt. 叫醒, 激发	vi. 醒来, 醒着, 觉醒, 活跃起来	n. 守侯, 守夜, 尾迹, 痕迹
 woking	7		n. 沃金（英国城镇）
 wokingham	8		n. 沃金厄姆 (英国国会选区)
-woks	10	wɔks	n. 锅, 炒菜锅( wok的复数形式 )
+woks	7	wɔks	n. 锅, 炒菜锅( wok的复数形式 )	n. 锅（源自广东话）；炒菜锅
 wold	7	wәuld	n. 无树木的高原, 荒野
 wolf	4	wulf	n. 狼, 残忍贪婪之人, 极度穷困	vt. 狼吞虎咽, 大吃
 wolf child	4		狼孩
@@ -3966,8 +3966,8 @@ wolff	7		n. (Wolff)人名；(波、芬、瑞典、德、匈、法、罗、荷、
 wolffish	10	'wulffiʃ	n. 狼鱼
 wolfgang	5	'wulf^æŋ	n. 沃尔夫冈（男子名）
 wolfhound	9	'wulfhaund	n. 猎狼狗
-wolfhounds	10	ˈwulfhaundz	n. 猎狼犬( wolfhound的复数形式 )
-wolfing	10	wʊlf	n. 狼；色狼；残忍贪婪之人	vt. 大吃；狼吞虎咽地吃	n. (Wolf)人名；(以、捷、芬、瑞典、德、匈、法、罗、荷、英)沃尔夫
+wolfhounds	9	ˈwulfhaundz	n. 猎狼犬( wolfhound的复数形式 )	n. 猎狼狗
+wolfing	4	wʊlf	n. 狼；色狼；残忍贪婪之人	vt. 大吃；狼吞虎咽地吃	n. (Wolf)人名；(以、捷、芬、瑞典、德、匈、法、罗、荷、英)沃尔夫
 wolfish	9	'wulfiʃ	a. 狼似的, 贪得无厌的, 残暴的
 wolfishly	10	'wʊlfɪʃlɪ	adv. 贪婪地, 残忍地
 wolfkin	10	'wjlfkin	n. 狼崽,幼狼
@@ -4024,17 +4024,17 @@ womanly	7	'wumәnli	a. 像女人的；有女子气质的
 womb	5	wu:m	n. 子宫, 发源地	[医] 子宫
 womb-to-tomb	10	'wu:mt'ət'u:m	a. 一辈子的, 终生的, 一生的, 从生到死的
 wombat	8	'wɒmbәt	n. 毛鼻袋熊
-wombats	10	ˈwɔmbəts	n. 袋熊( wombat的复数形式 )
-wombs	10	wu:mz	n. 子宫( womb的复数形式 )
+wombats	8	ˈwɔmbəts	n. 袋熊( wombat的复数形式 )	n. 毛鼻袋熊
+wombs	5	wu:mz	n. 子宫( womb的复数形式 )	n. 子宫, 发源地	[医] 子宫
 womby	10	'wuːmɪ	a. 有子宫形室的；空洞的
-women	9	'wimin	pl. 女人
+women	1	'wimin	pl. 女人
 womenfolk	7	'wiminfәuk	pl. 妇女, 女性
 womenkind	10	wɪ'menkaɪnd	n. 妇女们, 女性
-womens	9	'wɪmɪn	n. woman的变形；woman 的复数
+womens	1	'wɪmɪn	n. woman的变形；woman 的复数	pl. 女人
 womera	10	'wɔmәrә	n. 澳洲土人用以发射矛箭或标枪的一种器具
 womp	10	wɔmp	n. (电视荧光屏上突然出现的)白色闪光[拟灯泡等的爆裂声]
 womyn	10	'wimin	woman 的复数[女权主义者造词,以避免women 一词中含" 大男子主义"的-men]
-won	10	wʌn	win的过去式和过去分词
+won	1	wʌn	win的过去式和过去分词	vt. 赢得, 打胜, 成功	vi. 获胜, 达到, 影响	n. 胜利, 赢, 收益
 won't	5	wəʊnt	将不, 不会（=will not）
 wonder	1	'wʌndә	n. 奇迹, 惊奇, 惊愕	vt. 惊奇, 想知道	vi. 惊讶, 怀疑
 wonder about	1		对…感到疑惑
@@ -4044,10 +4044,10 @@ wonder child	1		神童
 wonderful	2	'wʌndәful	a. 令人惊奇的, 奇妙的, 极好的
 wonderfully	5		adv. 惊人地；极好地；精彩地
 wonderfulness	9		n. 极好；精彩
-wondering	9	'wʌndәriŋ	a. 觉得奇怪的, 疑惑的
+wondering	1	'wʌndәriŋ	a. 觉得奇怪的, 疑惑的
 wonderingly	8	ˈwʌndrɪŋli	adv. 惊讶地
 wonderland	7	'wʌndәlænd	n. 奇境, 仙境, 非常奇妙的地方
-wonderlands	10	ˈwʌndəlændz	n. 仙境, 奇境( wonderland的复数形式 ); 美丽富饶的地方
+wonderlands	7	ˈwʌndəlændz	n. 仙境, 奇境( wonderland的复数形式 ); 美丽富饶的地方
 wonderment	7	'wʌndәmәnt	n. 惊奇, 惊叹
 wonderstone	10	'wʌndә,stәun	奇异石(一种水合硅酸铝)
 wonderstruck	10	'wʌndәstrʌk	a. 惊奇万分的,惊讶不已的
@@ -4075,7 +4075,7 @@ wood hen	4		丘鹬，山鹬；北美山鹬; 新西兰无翼秧鸡
 wood pigeon	4	wud ˈpidʒin	n. 斑尾林鸽, 斑鸠; 鹁鸪
 wood ray	3	wud rei	木射线, 木质部射线
 wood strawberry	4	wud ˈstrɔ:bəri	野草莓
-wood turning	4	wud ˈtɜ:nɪŋ	旋木
+wood turning	2	wud ˈtɜ:nɪŋ	旋木
 wood-boring	10	'wud,bɔ:riŋ	n. 钻木的, 吃木头的
 wood-carving	10	'wʊdk'ɑ:vɪŋ	木刻工艺
 wood-cutter	10	wud ˈkʌtə	n. 伐木者
@@ -4100,8 +4100,8 @@ woodcraft	9	'wudkræft	n. 森林生活技巧, 木工技术
 woodcreeper	10	wʊd'krɪpɜ:	n. 砍林鸟
 woodcut	7	'wudkʌt	n. 木刻, 木刻印版
 woodcutter	8	'wud.kʌtә	n. 伐木者, 木刻师
-woodcutters	10	ˈwʊdˌkʌtəz	n. 伐木者( woodcutter的复数形式 )
-woodcutting	10	'wud.kʌtiŋ	a. 木雕的；伐木的
+woodcutters	8	ˈwʊdˌkʌtəz	n. 伐木者( woodcutter的复数形式 )
+woodcutting	7	'wud.kʌtiŋ	a. 木雕的；伐木的
 wooded	5	'wudid	a. 树木繁茂的
 wooden	3	'wudn	a. 木制的, 呆笨的, 木然的
 wooden horse	3		绞架;特洛伊木马;诡计,隐患
@@ -4127,7 +4127,7 @@ woodjack	10	'wuddʒæk	木夹子, 木镊子(手工制造玻璃制品的工具)
 woodland	4	'wudlænd	n. 林区, 林地
 woodland star	4	ˈwʊdlənd stɑ:	石篱
 woodlander	10	'wjdlәndә(r) , -,læn-	n. 居住在森林中的人
-woodlands	8		n. 木林黄昏（歌曲名）
+woodlands	4		n. 木林黄昏（歌曲名）
 woodless	10	'wudlis	a. 无木头的, 无森林的
 woodley	9		n. (Woodley)人名；(英)伍德利
 woodlice	9	ˈwʊdlaɪs	n. 土鳖, 土鳖虫( woodlouse的名词复数 )
@@ -4137,14 +4137,14 @@ woodlouse	10	ˈwʊdlaʊs	n. 土鳖, 土鳖虫
 woodman	9	'wudmәn	n. 樵夫, 林区人
 woodnote	10	'wudnәut	n. 林中鸟叫声
 woodpecker	7	'wudpekә	n. 啄木鸟
-woodpeckers	10	ˈwʊdˌpekəz	n. 啄木鸟( woodpecker的复数形式 )
+woodpeckers	7	ˈwʊdˌpekəz	n. 啄木鸟( woodpecker的复数形式 )
 woodpile	8	'wudpail	n. 木料堆
-woodpiles	10	ˈwudˌpailz	n. 木柴堆( woodpile的复数形式 )
+woodpiles	8	ˈwudˌpailz	n. 木柴堆( woodpile的复数形式 )	n. 木料堆
 woodprint	10	'wjdprint	n. 木版画
 woodranger	10	'wjd,reindʒә(r)	n. <美>森林警备队队员
 woodrow	7	'wudrәu	n. 伍德罗（男子名）
 woodruff	9	'wudrʌf	n. 车叶草	[化] 车叶草
-woods	5	wjdz	n. 森林, 树林
+woods	2	wjdz	n. 森林, 树林
 woodshed	8	'wjdʃed	n. 柴间
 woodside	9	'wjdsaid	n. 树林的边缘,邻接树林的农村
 woodskin	10	'wjdskin	n. 制造小划子的树皮,用树皮制造的小划子
@@ -4156,23 +4156,23 @@ woodturner	10	'wjd,t\\\\:nә(r)	n. 木料旋工,木工车床工人
 woodville	6		n. (Woodville)人名；(英)伍德维尔
 woodward	7	'wudwɔ:d	n. 森林管理员
 woodwind	8	'wudwind	n. 木管乐器
-woodwinds	10	ˈwʊdwɪndz	n. 木管乐器( woodwind的复数形式 )
+woodwinds	8	ˈwʊdwɪndz	n. 木管乐器( woodwind的复数形式 )	n. 木管乐器
 woodwork	6	'wjdw\\\\:k	n. 木制品, 木制家具, 木工手艺, 木工活, 房屋内的木建部分
 woodworker	8	'wud.wә:kә	n. 木工
 woodworking	7	'wud.wә:kiŋ	n. 木工活, 木工行业
 woodworm	8	'wudwә:m	n. 木蛀虫
 woody	6	'wudi	a. 多树木的, 木质的
-wooed	10	wu:d	v. （向女子）求爱, 求婚( woo的过去式和过去分词 ); （尤用于报纸）争取得到…的支持
+wooed	5	wu:d	v. （向女子）求爱, 求婚( woo的过去式和过去分词 ); （尤用于报纸）争取得到…的支持
 wooer	10	'wu:ә	n. 求婚者, 求爱者
 wooers	10	ˈwu:əz	n. 追求者, 求爱者( wooer的复数形式 )
 woof	8	wu:f	n. 纬线, 织物, 基本成分, 低吠声, 低鸣声
 woofed	10	wʊf	n. 纬线；织物；低吠声	vi. 发出低吠声；发低音	n. (Woof)人名；(英)伍夫
-woofer	9	'wu:fә	n. 低音扬声器	[电] 低音扬声器
+woofer	8	'wu:fә	n. 低音扬声器	[电] 低音扬声器
 woofing	10	wʊf	n. 纬线；织物；低吠声	vi. 发出低吠声；发低音	n. (Woof)人名；(英)伍夫
-woofs	10	wʊf	n. 纬线；织物；低吠声	vi. 发出低吠声；发低音	n. (Woof)人名；(英)伍夫
+woofs	8	wʊf	n. 纬线；织物；低吠声	vi. 发出低吠声；发低音	n. (Woof)人名；(英)伍夫
 woofter	10	'wjftә(r),'wu:-	n. <俚>=poofter[变体]
 woofy	10	'wjfi	a. (须、发等)粗直浓密的
-wooing	8	wu:ɪŋ	v. （向女子）求爱, 求婚( woo的现在分词 ); （尤用于报纸）争取得到…的支持
+wooing	5	wu:ɪŋ	v. （向女子）求爱, 求婚( woo的现在分词 ); （尤用于报纸）争取得到…的支持
 wooingly	10	'wu:iŋli	adv. 求爱地, 追求地, 诱人地, 有吸引力地
 wool	3	wul	n. 羊毛, 毛织物, 毛线, 绒线	[医] 羊毛, 绒毛, 棉[花]
 wool grass	3	wul ɡrɑ:s	蒯草；蒯
@@ -4192,14 +4192,14 @@ woolgather	10	'wul.gæðә	vi. 胡思乱想
 woolgathering	10	'wul.gæðәriŋ	n. 空想, 心不在焉	a. 空想的, 心不在焉的
 woolgrower	10	'wjl,^rәjә( r)	n. 牧羊业者
 woolhat	10	'wjlhæt	<美口>n.(美国)南部农民,偏僻地区的乡下人
-woolies	9		n. wooly的变形
+woolies	8		n. wooly的变形
 woolled	10	wʊl	n. ☉绵羊毛；某些动物(如山羊、马、骆驼等)的毛	a. 羊毛制的；毛织品的；制造(或销售、贮藏、运送)羊毛(织品)的
 woollen	5	'wulin	n. 毛织品	a. 羊毛制的
 woollenize	10	'wulinaiz	vt.使(植物纤维)羊毛化
-woollens	10	ˈwʊlənz	n. 毛织品, 毛料织物; 羊毛制的( woollen的复数形式 ); 毛线的; 生产羊毛制品的; 销售毛织品的
+woollens	5	ˈwʊlənz	n. 毛织品, 毛料织物; 羊毛制的( woollen的复数形式 ); 毛线的; 生产羊毛制品的; 销售毛织品的
 woolley	6		伍利(英国地名)
-woollier	10	ˈwʊli:ə	a. 羊毛制的( woolly的比较级 ); 像羊毛的; <贬>（人或其思想）糊涂的; 不清楚的
-woollies	10	ˈwʊli:z	n. 羊毛制的( woolly的复数形式 ); 像羊毛的; <贬>（人或其思想）糊涂的; 不清楚的
+woollier	6	ˈwʊli:ə	a. 羊毛制的( woolly的比较级 ); 像羊毛的; <贬>（人或其思想）糊涂的; 不清楚的
+woollies	6	ˈwʊli:z	n. 羊毛制的( woolly的复数形式 ); 像羊毛的; <贬>（人或其思想）糊涂的; 不清楚的
 woolliness	10	'wulinis	棉性, 羊毛性
 woolly	6	'wuli	a. 羊毛制的, 模糊的, 似羊毛的, 蓬乱的
 woolly-headed	10	'wjli,hedid	a. 头发卷曲的, 头脑不清的, 思路混乱的
@@ -4220,7 +4220,7 @@ woomera	10	'wu:mәrә	n. 澳洲土人用以发射矛箭或标枪的一种器具
 woomph	10	wu:mf,wjmf	int. ,n.& adv.(以)轰的一声[拟声]
 woopie	10	'wu:pi	n. "幄庇士",富有的退休人士
 woops	10	wu:ps	v. <口> =vomit
-woos	10	wu:z	v. （向女子）求爱, 求婚( woo的第三人称单数 ); （尤用于报纸）争取得到…的支持
+woos	5	wu:z	v. （向女子）求爱, 求婚( woo的第三人称单数 ); （尤用于报纸）争取得到…的支持
 woosh	10	wuʃ	n. 飞快的移动	v. (使)飞快移动	int. (飞速行进等发出的声音)嗖, 呼, 咳
 wooshed	10	wʊʃ	n. 飞快的移动	int. （飞速行进等发出的声音）咳；呼；嗖	vt. 使…飞快移动	vi. 飞快移动
 wooshes	10	wʊʃ	n. 飞快的移动	int. （飞速行进等发出的声音）咳；呼；嗖	vt. 使…飞快移动	vi. 飞快移动
@@ -4231,7 +4231,7 @@ wootz	10	wu:ts	n. 伍兹钢,武氏坩埚钢
 woozily	9		昏昏沉沉地	软弱无力地
 woozy	7	'wu:zi	a. 头昏眼花的, 虚弱的
 wop	8	wɒp	n. (美国)意大利移民
-wops	10	wɔps	n. <方>[昆](大)黄蜂,(大)胡蜂
+wops	8	wɔps	n. <方>[昆](大)黄蜂,(大)胡蜂
 worcester	5	'wustә	伍斯特(①姓氏 ②英国城市 ③美国城市)
 worcester sauce	5		n. 伍斯特沙司；伍斯特郡辣酱油
 worcestershire	5	'wjstәʃiә(r)	伍斯特郡[英国英格兰原郡名]
@@ -4243,7 +4243,7 @@ word by word	1		一字一字地,一字不差地,逐字逐句地
 word for word	1		逐字地
 word form	1		词形
 word game	1		猜字游戏，填字游戏，换字游戏
-word meaning	2	wə:d ˈmi:niŋ	字义
+word meaning	1	wə:d ˈmi:niŋ	字义
 word of mouth	2	wə:d ɔv mauθ	n. 口头传述的，口碑
 word order	1	wə:d ˈɔ:də	n. 词序
 word painting	2		n. 文笔生动的描述
@@ -4266,7 +4266,7 @@ word-spinning	10	'w\\\\:d,spiniŋ	n. 喋喋不休, 夸夸其谈
 word-splitting	10	'w\\\\:d,splitiŋ	n. 过分琐细地区分词义, 咬文嚼字
 wordage	10	'wә:didʒ	n. 文字, 一篇故事中的词汇量, 用词, 措词
 wordbook	10	'wә:dbuk	n. 字典, 歌词集	[计] 工作簿
-worded	7		vt. 措辞, 用词（word的过去式与过去分词形式）
+worded	1		vt. 措辞, 用词（word的过去式与过去分词形式）
 worder	10	wɜːd	n. ☉词；字	vt. 用言语表达；措辞；[澳大利亚口语]通知；告知(常与 up 连用)	vi. 讲话
 wordily	10	'wә:dili	adv. 唠叨地, 罗唆地, 多言地
 wordiness	10	'wә:dinis	n. 冗长, 多嘴
@@ -4278,7 +4278,7 @@ wordmonger	10	wɜ:d'mʌŋɡər	卖文为生者, 舞文弄墨者
 wordmongering	10	'w\\\\:d,mʌŋ^әriŋ,-,mɔŋ-	n. 舞文弄墨,卖弄文字
 wordperfect	6		n. 完美文书（字处理程序）
 wordplay	8	ˈwɜ:dpleɪ	n. 文字游戏, 俏皮话, 双关语
-words	8		n. 言语；话语；字（word的复数）
+words	1		n. 言语；话语；字（word的复数）	n. 话, 消息, 词, 诺言, 命令	vt. 用言辞表达	[计] 字
 wordsearch	10	ˈwɜ:dsɜ:tʃ	n. 找词游戏（从排在格子里的字母中找出隐藏于其中的词）
 wordsmanship	10	'w\\\\:dzmәnʃip	n. 写作艺术(或技巧)
 wordsmith	8	'wә:dsmiθ	n. 擅长文字的人, 舞文弄墨者；作家
@@ -4287,7 +4287,7 @@ wordsworth	4	'wә:dzwә(:)θ	n. 华滋华斯（英国诗人）
 wordsworthian	9	,w\\\\:dz'w\\\\:θiәn	n. (英国诗人)华兹华斯的追随者(或仿效者、赞赏者),华兹华斯(或其作品)的研究者(或权威)
 wordwrap	10	ˊwәːdræp	整字换行,字词绕回
 wordy	8	'wә:di	a. 罗唆的, 口头的, 多言的
-wore	10	wɒ:	wear的过去式和过去分词
+wore	1	wɒ:	wear的过去式和过去分词	n. 穿着, 戴, 使用, 耗损, 服装, 耐久性	vt. 穿着, 戴, 留(须、发等), 呈现, 磨损, 磨成, 耗损, 使疲乏, 消磨	vi. 磨损, 变旧, 耐久, 渐变, 渐渐消失
 worenine	10	'wɔ:rini:n	黄连宁, 甲基黄连碱
 work	1	wә:k	n. 工作, 劳动, 职业, 行为, 功, 作品, 成果, 产品, 工程	vi. 工作, 劳动, 做, 运转, 起作用, 被加工	vt. 使工作, 使转动, 开动, 使用, 经营, 使逐渐变得, 造成
 work a machine	1		操作机器,制造机器
@@ -4354,21 +4354,21 @@ workable	6	'wә:kәbl	a. 可经营的, 可使用的	[机] 能工作的, 机械�
 workableness	10	'wɜ:kəblnəs	n. 可行; 可使用
 workaday	8	'wә:kәdei	a. 工作日的, 平常日子的, 普通的	[法] 工作日的, 日常的, 普通的
 workaholic	7	.wә:kә'hɒlik	n. 工作迷, 醉心于工作的人	[法] 为免遭辞退而工作过份卖力的人
-workaholics	10	ˌwɜ:kəˈhɔ:lɪks	n. <非正>工作狂( workaholic的复数形式 )
+workaholics	7	ˌwɜ:kəˈhɔ:lɪks	n. <非正>工作狂( workaholic的复数形式 )
 workaholism	8	'w\\\\:kә,hɔlizəm	n. 醉心工作, 迷恋工作
 workalike	10	'w\\\\:kәlaik	a. (计算机)软件通用型的
 workaround	10	'wә:kә.raund	n. 工作区；变通方案；权变措施
 workbasket	10	'wә:k.bæskit	n. 工具筐
 workbench	7	'wә:kbentʃ	n. 工作台	[化] 成型台
-workbenches	10	ˈwɜ:kˌbentʃiz	n. 工作台, 作业台( workbench的复数形式 )
+workbenches	7	ˈwɜ:kˌbentʃiz	n. 工作台, 作业台( workbench的复数形式 )
 workboard	10	'w\\\\:kbɔ:d	n. 工作(台)板
 workboat	9	'w\\\\:kbәjt	n. 工作船
 workbook	7	'w\\\\:kbjk	n. 辅助练习册, 工作规程书, 工作记事簿, 笔记本, 工作手册	[计] 工作簿
-workbooks	10	ˈwɜ:kˌbʊks	n. 练习本, 作业本( workbook的复数形式 )
+workbooks	7	ˈwɜ:kˌbʊks	n. 练习本, 作业本( workbook的复数形式 )
 workbox	10	'wә:kbɒks	n. 工具箱, 针线盒
 workday	6		n. 工作日, (一天的)工作时数	[机] 工作天
-workdays	10	ˈwɜ:kˌdeɪz	n. 工作日( workday的复数形式 ); 平日（指非假日）; （一个）工作日; 一天的工作时间
-worked	8	wә:kt	work的过去式和过去分词
+workdays	6	ˈwɜ:kˌdeɪz	n. 工作日( workday的复数形式 ); 平日（指非假日）; （一个）工作日; 一天的工作时间
+worked	1	wә:kt	work的过去式和过去分词	n. 工作, 劳动, 职业, 行为, 功, 作品, 成果, 产品, 工程	vi. 工作, 劳动, 做, 运转, 起作用, 被加工	vt. 使工作, 使转动, 开动, 使用, 经营, 使逐渐变得, 造成
 worker	1	'wә:kә	n. 工人, 劳动者	[经] 工人, 劳工, 劳动者
 worker bee	4		工蜂
 worker-priest	10	'wɜ:kərpr'i:st	工蚁
@@ -4377,69 +4377,69 @@ workfare	8	'w\\\\:kfeә(r)	n. 工作福利	[法] 工作福利
 workfellow	10	'w\\\\:k,felәj	n. 一起工作的人,同事,工友
 workflow	8	'wɜ:kfləʊ	工作流程
 workforce	4		n. 劳动力；工人总数, 职工总数
-workforces	10	ˈwɜ:kˌfɔ:siz	n. 全体员工( workforce的复数形式 ); （国家或行业等）劳动力; 劳动大军; 劳动人口
+workforces	4	ˈwɜ:kˌfɔ:siz	n. 全体员工( workforce的复数形式 ); （国家或行业等）劳动力; 劳动大军; 劳动人口
 workgirl	10	'w\\\\:k^\\\\:l	n. (工厂)女工
 workgroup	7		[计] 工作组
 workhand	10	'w\\\\:khænd	n. 人手
 workhardening	10	'wә:khɑ:dniŋ	加工硬化, 冷作硬化
 workholder	10	'wә:k,hәuldә	工件夹具, 工件夹持装置
 workhorse	7	'w\\\\:khɔ:s	n. 载重马, 做重活的人
-workhorses	10	ˈwə:khɔ:siz	n. 驮马, 做粗工者, 重负荷机器( workhorse的复数形式 )
+workhorses	7	ˈwə:khɔ:siz	n. 驮马, 做粗工者, 重负荷机器( workhorse的复数形式 )
 workhouse	5	'w\\\\:khajs	n. (英)贫民习艺所, 济贫院, (美)感化院, 教养所
-workhouses	10	ˈwə:khausiz	n. 囚犯工厂, 贫民习艺所( workhouse的名词复数 )
+workhouses	5	ˈwə:khausiz	n. 囚犯工厂, 贫民习艺所( workhouse的名词复数 )
 workin	10	'wә:kin	n. 工人接管；不按章工作；到校罢课
-working	2	'wә:kiŋ	n. 工作, 运转, 劳动	a. 工作的, 劳动的, 经营的, 抽搐的, 运转的
+working	1	'wә:kiŋ	n. 工作, 运转, 劳动	a. 工作的, 劳动的, 经营的, 抽搐的, 运转的
 working asset	2	ˈwɜ:kɪŋ ˈæset	流动资产
-working capital	2		营运资本	[经] 运用资本, 营运资金, 流动资金
-working class	2	ˈwɜ:kɪŋ klɑ:s	工人阶级
-working dog	2	ˈwɜ:kɪŋ dɔɡ	牧羊犬
+working capital	1		营运资本	[经] 运用资本, 营运资金, 流动资金
+working class	1	ˈwɜ:kɪŋ klɑ:s	工人阶级
+working dog	1	ˈwɜ:kɪŋ dɔɡ	牧羊犬
 working fluid	3	ˈwɜ:kɪŋ ˈflu:ɪd	工作流体, 受压流体
-working girl	2	ˈwɜ:kɪŋ ɡə:l	工作女郎; 妓女
-working group	2	ˈwɜ:kɪŋ ɡru:p	n. 工作组; 作业级; 工作小组
-working on	2		致力于；作用于；继续工作
-working out	2	ˈwɜ:kɪŋ aut	前进式开采
-working party	2	ˈwɜ:kɪŋ ˈpɑ:ti	n. 工作组; 工作班子
-working principle	2	ˈwɜ:kɪŋ ˈprinsəpl	工作原理
-working week	2		工作周（等于workweek）
+working girl	1	ˈwɜ:kɪŋ ɡə:l	工作女郎; 妓女
+working group	1	ˈwɜ:kɪŋ ɡru:p	n. 工作组; 作业级; 工作小组
+working on	1		致力于；作用于；继续工作
+working out	1	ˈwɜ:kɪŋ aut	前进式开采
+working party	1	ˈwɜ:kɪŋ ˈpɑ:ti	n. 工作组; 工作班子
+working principle	1	ˈwɜ:kɪŋ ˈprinsəpl	工作原理
+working week	1		工作周（等于workweek）
 working-out	10	'w\\\\:kiŋajt	n. 计算, 算出
 workingman	8	'wә:kiŋmæn	n. 劳动者, 工人
 workington	8		沃金顿
 workingwoman	10	'wә:kiŋ.wumәn	n. 劳动妇女, 女工
 workless	10	'wә:klis	a. 无工作的
 workload	5	'wә:klәud	n. 工作量	[化] 工作量
-workloads	10	'wɜ:kləʊdz	n. （某一人或组织）工作量, 工作负担( workload的复数形式 )
+workloads	5	'wɜ:kləʊdz	n. （某一人或组织）工作量, 工作负担( workload的复数形式 )
 workman	5	'wә:kmәn	n. 工人, 工匠, 男工
 workmanlike	7	'w\\\\:kmәnlaik	a. 工作熟练的, 有技巧的, 精巧的
 workmanly	10	'wə:kmənlaik;-mənli	a. 有手艺的；技巧精湛的；工作熟练的；精细工作的	adv. 能工巧匠地；技术精湛地；精工细作地
 workmanship	6	'wә:kmәnʃip	n. 手艺, 技巧	[化] 技巧; 制造工艺
 workmaster	10	'wə:k,mɑ:stə	n. 熟练工人, 老师傅; 工头, 领班
 workmate	6		n. 共同工作者, 同事
-workmates	10	ˈwɜ:kmeɪts	n. 一起工作的人, 同事, 工友( workmate的复数形式 )
+workmates	6	ˈwɜ:kmeɪts	n. 一起工作的人, 同事, 工友( workmate的复数形式 )
 workout	4	'wә:kaut	n. 试验, 试用, 锻炼
-workouts	10	ˈwɜ:kˌaʊts	n. <非正>（尤指体育的）训练, 赛前集训（时间）( workout的复数形式 )
+workouts	4	ˈwɜ:kˌaʊts	n. <非正>（尤指体育的）训练, 赛前集训（时间）( workout的复数形式 )
 workover	10	'w\\\\:k,әjvә(r)	n. 油井维修
 workpack	10	'wə:kpæk	n. [亦作 W-]；教学参考手册
 workpaper	10	ˊwәːkpeipә	n. 作业报告
 workpeople	9	wɜ:k'pi:pl	n. 工人们, 劳工们
 workpiece	8	'wә:kpi:s	n. 工件
-workpieces	10	'wɜ:kpi:sɪz	n. 工件, 工作部件( workpiece的复数形式 )
+workpieces	8	'wɜ:kpi:sɪz	n. 工件, 工作部件( workpiece的复数形式 )
 workplace	4		n. 工作场所, 工厂, 车间
-workplaces	10	ˈwə:kpleisiz	n. 工作场所, 工厂, 车间( workplace的复数形式 )
+workplaces	4	ˈwə:kpleisiz	n. 工作场所, 工厂, 车间( workplace的复数形式 )
 workpoint	10	'w\\\\:kpɔint	n. 工分
 workroom	7	'wә:krum	n. 工作室
-works	2		n. 工程, 工厂, 工事, 活动部件, 机件, 著作, 作品, 善行, 德行	[机] 工厂, 工场
-works council	2		劳资联合委员会
-works manager	2		工厂经理
-works of art	2		艺术作品
-works program	2		un. 作业计划
+works	1		n. 工程, 工厂, 工事, 活动部件, 机件, 著作, 作品, 善行, 德行	[机] 工厂, 工场
+works council	1		劳资联合委员会
+works manager	1		工厂经理
+works of art	1		艺术作品
+works program	1		un. 作业计划
 worksheet	7		[计] 工作表	[化] 工作单; 加工单
 workshop	3	'wә:kʃɒp	n. 工场, 车间, 研讨会	[计] 讨论会; 专题研究组
-workshops	8	ˈwə:kʃɔps	n. 专题讨论会( workshop的名词复数 ); 车间; 工作坊; 研究会
+workshops	3	ˈwə:kʃɔps	n. 专题讨论会( workshop的名词复数 ); 车间; 工作坊; 研究会
 worksite	8	'w\\\\:ksait	n. 工地
 workspace	7		[计] 工作区
 workstand	10	'w\\\\:kstænd	n. 工作台, (有抽屉的)缝纫桌
 workstation	4	'wә:k.steiʃәn	n. 工作站	[计] 工作站
-workstations	10	ˈwə:ksteiʃənz	n. 操作工位, 工作区( workstation的复数形式 )
+workstations	4	ˈwə:ksteiʃənz	n. 操作工位, 工作区( workstation的复数形式 )
 worktable	7	'wә:kteibl	n. 工作台
 worktop	7		n. 桌面, 台面
 workwear	10	wɜ:k'weər	n. 工作服
@@ -4483,7 +4483,7 @@ worldliness	8	'wә:ldlinis	n. 俗心, 俗气
 worldling	10	'wә:ldliŋ	n. 俗人, 俗物
 worldly	5	'wә:ldli	a. 世间的, 世俗的, 世上的
 worldly-minded	10	'w\\\\:ldli'maindid	a. 世俗的, 汲汲于名利的
-worlds	10	wɜː(r)ldz	n. 世界( world的复数形式 ); 人世; 世间; 尘世
+worlds	1	wɜː(r)ldz	n. 世界( world的复数形式 ); 人世; 世间; 尘世
 worldsday	10	'wә:ldzdei	世界日, 全世界的假日
 worldview	5	'wɜ:ldvju:	n. 看; 视力; 观点; 目的
 worldward	10	'w\\\\:ldwәd	adv. & adj.面向世界(的),朝着世界(的)
@@ -4506,20 +4506,20 @@ wormhole	7	'wә:mhәul	n. 蛀孔, 蛀洞
 wormless	10	'w\\\\:mlis	a. 无蠕虫的, 无蛀虫的, 无寄生虫的
 wormlike	8	'w\\\\:mlaik	a. 象虫一样的
 wormling	10	'wə:mliŋ	n. 小蠕虫, 小寄生虫; 不幸的人；可鄙的人
-worms	10	wә:mz. vɔ:rms	n. 蠕虫（worm的复数）
+worms	4	wә:mz. vɔ:rms	n. 蠕虫（worm的复数）	n. 虫, 蠕虫, 小人物, 螺纹, 蜗杆	vi. 蠕行, 慢慢前进	vt. 使蠕行, 慢慢地走, 除虫
 wormseed	10	'wә:msi:d	n. 山道年	[医] 土荆芥, 山道年草
 wormser	10	wə:mz; vɔ:rms	沃尔姆斯(德国西部城市)
 wormwood	8	'wә:mwud	n. 苦艾, 苦恼	[医] 苦艾
 wormy	8	'wә:mi	a. 有蛀虫的, 虫多的, 虫蛀的
-worn	5	wɒ:n	a. 用旧的, 穿旧的	wear的过去分词
-worn out	5	wɔ:n aut	磨穿; 疲乏
+worn	1	wɒ:n	a. 用旧的, 穿旧的	wear的过去分词
+worn out	1	wɔ:n aut	磨穿; 疲乏
 worn-down	10	'wɔ:nd'aʊn	adj. 用坏的，穿坏的; 用旧的，穿旧的; 疲惫不堪的
 worn-out	10	wɔ:n-'aut	a. 磨破的, 磨损的, 穿旧的, 疲惫不堪的
 worrell	8		n. (Worrell)人名；(英)沃雷尔
-worried	3	'wʌrid	a. 担心的, 闷闷不乐的
+worried	1	'wʌrid	a. 担心的, 闷闷不乐的
 worriedly	8		adv. 担心地；焦虑地
 worrier	8	'wʌriә	n. 担心的人, 发愁的人
-worriers	10	ˈwʌriəz	n. 担心的人, 发愁的人( worrier的复数形式 )
+worriers	8	ˈwʌriəz	n. 担心的人, 发愁的人( worrier的复数形式 )
 worriless	10	'wʌrilis	a. 无忧虑的
 worriment	10	'wʌrimәnt	n. 烦恼, 焦虑
 worrisome	6	'wʌrisәm	a. 令人烦恼的, 麻烦的, 劳碌命的
@@ -4533,18 +4533,18 @@ worry out	1		绞尽脑汁解决
 worry over	1		焦虑..., 为...而操心/担心
 worry through	1		不顾困难设法前进, 熬过
 worry-free	10	'wʌrɪ ˌfri:	无忧的
-worrying	4	'wʌriiŋ	a. 使人烦恼的, 忧虑重重的
+worrying	1	'wʌriiŋ	a. 使人烦恼的, 忧虑重重的
 worryingly	7	'wʌrɪɪŋlɪ	adv. 焦虑地, 烦恼地
 worrywart	9	'wʌriwɒ:t	n. 自寻烦恼的人
-worse	4	wә:s	n. 更坏的事, 更恶劣的事, 败局	a. 更坏的, 更恶劣的	adv. 更坏地, 更恶劣地
-worse and worse	4		越来越差, 每况愈下
-worse luck	4		不幸
-worse than all	4		更糟的是
+worse	1	wә:s	n. 更坏的事, 更恶劣的事, 败局	a. 更坏的, 更恶劣的	adv. 更坏地, 更恶劣地
+worse and worse	1		越来越差, 每况愈下
+worse luck	3		不幸
+worse than all	1		更糟的是
 worsement	10	'wә:smәnt	损坏, 破坏
 worsen	5	'wә:sn	vt. 使更坏, 使恶化	vi. 变得更坏, 恶化
-worsened	10	ˈwɜ:sənd	v. （使）变得更坏, （使）恶化( worsen的过去式和过去分词 )
-worsening	6	'wɜ:snɪŋ	v. （使）变得更坏, （使）恶化( worsen的现在分词 )
-worsens	10	ˈwɜ:sənz	v. （使）变得更坏, （使）恶化( worsen的第三人称单数 )
+worsened	5	ˈwɜ:sənd	v. （使）变得更坏, （使）恶化( worsen的过去式和过去分词 )
+worsening	5	'wɜ:snɪŋ	v. （使）变得更坏, （使）恶化( worsen的现在分词 )
+worsens	5	ˈwɜ:sənz	v. （使）变得更坏, （使）恶化( worsen的第三人称单数 )
 worser	10	'wә:sә	[口、方]=worse
 worship	4	'wә:ʃip	n. 崇拜, 礼拜, 尊敬	vi. 参加礼拜	vt. 崇拜, 尊敬
 worship a lie	4		v. 盲目崇拜错误的事物
@@ -4556,22 +4556,22 @@ worshipful	8	'wә:ʃipful	a. 崇拜的, 尊敬的, 尊贵的
 worshipfully	9		adv. 可贵地
 worshiping	9	ˈwə:ʃipɪŋ	v. 崇拜, 尊崇( worship的现在分词 ); 做礼拜; 热爱; 爱慕
 worshipless	10	'w\\\\:ʃiplis	a. 缺乏崇拜(或敬重)的, 缺少敬神(或拜神)者的
-worshipped	10	'wə:ʃip	n. ☉对神的崇拜(或崇敬)；礼拜；礼拜仪式	vt. 崇拜, 崇敬, 敬仰：；爱戴；爱慕	vi. 做礼拜, 敬神, 拜神：
+worshipped	4	'wə:ʃip	n. ☉对神的崇拜(或崇敬)；礼拜；礼拜仪式	vt. 崇拜, 崇敬, 敬仰：；爱戴；爱慕	vi. 做礼拜, 敬神, 拜神：
 worshipper	6		n. 礼拜者, 崇拜者, 爱慕者
-worshippers	10	'wɜːʃɪpə	n. 崇拜者；礼拜者；爱慕者
-worshipping	9		崇拜, 敬仰, 爱慕（worship的现在分词）
-worships	10	ˈwə:ʃips	n. （对治安官或市长的尊称）阁下( worship的名词复数 )	v. 崇拜, 尊崇( worship的第三人称单数 ); 做礼拜; 热爱; 爱慕
+worshippers	6	'wɜːʃɪpə	n. 崇拜者；礼拜者；爱慕者
+worshipping	4		崇拜, 敬仰, 爱慕（worship的现在分词）	n. 崇拜, 礼拜, 尊敬	vi. 参加礼拜	vt. 崇拜, 尊敬
+worships	4	ˈwə:ʃips	n. （对治安官或市长的尊称）阁下( worship的名词复数 )	v. 崇拜, 尊崇( worship的第三人称单数 ); 做礼拜; 热爱; 爱慕
 worsley	8		n. (Worsley)人名；(英)沃斯利
-worst	6	wә:st	n. 最坏, 最坏的时候	a. 最坏的, 最恶劣的, 最不利的	adv. 最坏, 最糟
-worsted	8	'wustid	n. 毛线, 精纺毛织物, 精纺毛纱, 绒线	a. 毛线的, 精纺的, 绒线的
+worst	1	wә:st	n. 最坏, 最坏的时候	a. 最坏的, 最恶劣的, 最不利的	adv. 最坏, 最糟
+worsted	1	'wustid	n. 毛线, 精纺毛织物, 精纺毛纱, 绒线	a. 毛线的, 精纺的, 绒线的
 wort	7	wә:t	n. 草, 植物, 麦芽汁	[化] 醪液
 worth	1	wә:θ	n. 价值, 财产	a. 值...的, 值得的
 worth the name	1		合格的
 worth the whistle	4		值得注意的
 worth while	1		值得
 worthful	10	'w\\\\:θfjl	a. 有极大功劳的, 荣誉的, 有价值的, 可贵的
-worthier	10	ˈwə:ðiə	a. 应得某事物( worthy的比较级 ); 值得做某事; 可尊敬的; 有（某人或事物）的典型特征
-worthies	10	ˈwə:ðiz	n. 应得某事物( worthy的名词复数 ); 值得做某事; 可尊敬的; 有（某人或事物）的典型特征
+worthier	4	ˈwə:ðiə	a. 应得某事物( worthy的比较级 ); 值得做某事; 可尊敬的; 有（某人或事物）的典型特征
+worthies	4	ˈwə:ðiz	n. 应得某事物( worthy的名词复数 ); 值得做某事; 可尊敬的; 有（某人或事物）的典型特征
 worthily	9	'wә:ðili	adv. 相宜地, 可敬地, 正当地
 worthiness	8	'wә:ðinis	n. 价值, 相当, 值得
 worthing	7		n. 沃辛（地名）
@@ -4607,25 +4607,25 @@ wouldest	10	'wʊdɪst	n. <古>=would
 woulding	10	wʊd; wəd	aux. 将, 将要；愿意	v. will的过去式
 wouldn't	5	ˈwʊdnt	=would not
 wouldst	10	wjdst	vbl.will之第二人称单数过去式
-wound	3	wu:nd	n. 创伤, 伤口, 伤疤, 伤害, 痛苦	vt. 伤害, 损害, 使受伤	vi. 打伤, 伤害	wind的过去式和过去分词
-wound up	3	wu:nd ʌp	a. 紧张的; 兴奋的
+wound	2	wu:nd	n. 创伤, 伤口, 伤疤, 伤害, 痛苦	vt. 伤害, 损害, 使受伤	vi. 打伤, 伤害	wind的过去式和过去分词
+wound up	2	wu:nd ʌp	a. 紧张的; 兴奋的
 wound-up	10	'waʊnd'ʌp	adj. 激动的，紧张的，生气的
 woundable	10	'wu:ndәbl	a. 会受伤的, 易受伤的
-wounded	4		a. 受伤的	[法] 受伤者; 受伤的, 受了损害的
-wounded knee	4		翁迪德尼（地名）
+wounded	2		a. 受伤的	[法] 受伤者; 受伤的, 受了损害的
+wounded knee	2		翁迪德尼（地名）
 wounder	10	wuːnd	v. wind的变形
-wounding	8		[法] 伤害
+wounding	2		[法] 伤害
 woundward	10	'wu:ndwәd	a. 向着伤口部位的
 woundwort	10	'wu:ndwә:t	n. 治伤草(如药用水苏、疗伤绒毛花、聚合草、西门肺草等)
 woundy	10	'wu:ndi,'waj-	a. 极大的,极度的
-wove	10	wәuv	a. 布纹的	weave的过去式
-woven	6	'wәuvәn	weave的过去分词
+wove	4	wәuv	a. 布纹的	weave的过去式
+woven	4	'wәuvәn	weave的过去分词	n. 编法, 织法, 编织式样	vt. 编织, 组合, 编排, 使迂回前进	vi. 纺织, 迂回行进
 wover	10	wəʊv	vt. weave的变形
 wow	3	wau	interj. (非正式)哇	n. 巨大的成功, 轰动一时的成功, 十分有趣的事物	[计] WIn32上的Windows
 wow factor	3		令人叫好的性质；使人惊奇的因素
-wowed	10	waʊd	v. <俚>使惊叹, 使佩服( wow的过去式和过去分词 )
-wowing	10	waʊɪŋ	v. <俚>使惊叹, 使佩服( wow的现在分词 )
-wows	10	waʊz	v. <俚>使惊叹, 使佩服( wow的第三人称单数 )
+wowed	3	waʊd	v. <俚>使惊叹, 使佩服( wow的过去式和过去分词 )
+wowing	3	waʊɪŋ	v. <俚>使惊叹, 使佩服( wow的现在分词 )
+wows	3	waʊz	v. <俚>使惊叹, 使佩服( wow的第三人称单数 )
 wowser	10	'wauzә	n. 虔诚之清教徒, 老古板
 ]=])
 B("wp", [=[
@@ -4637,31 +4637,31 @@ wpl	10	'dəbəlju:p'i:'el	abbr. warning point level 警告点级别
 B("wr", [=[
 wr	9		[计] 写入
 wrack	7	ræk	n. 漂积海草, 失事船只, 破坏	vt. 严重伤害
-wracked	10	ræk	n. 失事船只；破坏；[植] 漂积海草	vt. 严重伤害；遇难	vi. 彻底破坏
+wracked	7	ræk	n. 失事船只；破坏；[植] 漂积海草	vt. 严重伤害；遇难	vi. 彻底破坏
 wrackful	10	'rækfjl	a. 毁坏(性)的,破坏(性)的
-wracks	10	ræk	n. 失事船只；破坏；[植] 漂积海草	vt. 严重伤害；遇难	vi. 彻底破坏
+wracks	7	ræk	n. 失事船只；破坏；[植] 漂积海草	vt. 严重伤害；遇难	vi. 彻底破坏
 wragg	9		n. (Wragg)人名；(英)雷格
 wraith	8	reiθ	n. 生魂, 幻影, 幽灵
 wraithe	10	'reið	伸缩梳, 布经筘
 wraithlike	9		a. wraith的变形
-wraiths	10	reɪθs	n. 幽灵( wraith的复数形式 ); （传说中人在将死或死后不久的）显形阴魂
+wraiths	8	reɪθs	n. 幽灵( wraith的复数形式 ); （传说中人在将死或死后不久的）显形阴魂
 wrangle	7	'ræŋgl	vi. 争论, 口角	vt. 辩驳, 放牧	n. 口角, 吵嘴
-wrangled	10	ˈræŋgəld	v. 争吵, 争论, 口角( wrangle的过去式和过去分词 )
+wrangled	7	ˈræŋgəld	v. 争吵, 争论, 口角( wrangle的过去式和过去分词 )
 wrangler	7	'ræŋglә	n. 口角者, 争论者, 牧人
-wranglers	10	ˈræŋɡləz	n. 争执人( wrangler的复数形式 ); 在争吵的人; （尤指放马的）牧人; 牛仔
-wrangles	10	ˈræŋgəlz	n. （尤指长时间的）激烈争吵, 口角, 吵嘴( wrangle的名词复数 )	v. 争吵, 争论, 口角( wrangle的第三人称单数 )
+wranglers	7	ˈræŋɡləz	n. 争执人( wrangler的复数形式 ); 在争吵的人; （尤指放马的）牧人; 牛仔
+wrangles	7	ˈræŋgəlz	n. （尤指长时间的）激烈争吵, 口角, 吵嘴( wrangle的名词复数 )	v. 争吵, 争论, 口角( wrangle的第三人称单数 )
 wrangling	7	ˈræŋgəlɪŋ	v. 争吵, 争论, 口角( wrangle的现在分词 )
 wrap	3	ræp	n. 外套, 围巾, 包裹物, 限制, 约束, 秘密, 换行	vt. 包装, 卷, 缠绕, 包, 裹, 覆盖, 遮蔽, 隐藏, 掩护	vi. 缠绕, 穿外衣, 包起来	[计] 换行
 wrap around	3	ræp əˈraund	使缠绕，包裹…; 披
 wrap up	3		掩饰, 伪装, 围好围巾, 包起来
 wraparound	7	'ræpәraund	a. 裹身的, 卷上的, 全景的	n. 缠在身上的衣服
 wrappage	10	'ræpidʒ	n. 包, 包裹物, 包装材料
-wrapped	7	ræpt	a. 有包装的
-wrapped up	7		a. 专心致志的；全神贯注的；完全沉浸的
+wrapped	3	ræpt	a. 有包装的
+wrapped up	3		a. 专心致志的；全神贯注的；完全沉浸的
 wrapper	5	'ræpә	n. 包装者, 包裹者, 包装物, 覆盖物, 外包烟叶, 包纸, 书的封皮, 妇女晨衣	[医] 包裹料
-wrappers	10	ˈræpəz	n. 包装纸( wrapper的复数形式 ); 封皮; 封套; （食品等的）包装材料
-wrapping	6	'ræpiŋ	n. 用于包裹的材料	[计] 绕接
-wrappings	10	ˈræpɪŋz	n. 用于包装的材料( wrapping的复数形式 )
+wrappers	5	ˈræpəz	n. 包装纸( wrapper的复数形式 ); 封皮; 封套; （食品等的）包装材料
+wrapping	3	'ræpiŋ	n. 用于包裹的材料	[计] 绕接
+wrappings	3	ˈræpɪŋz	n. 用于包装的材料( wrapping的复数形式 )
 wrapstring	10	ræpstriŋ	折行字符串
 wrapt	10	ræpt	vbl.wrap的过去式及过去分词
 wrasse	8	ræs	n. 隆头鱼
@@ -4672,73 +4672,73 @@ wrathfully	9	'ræθfəli	adv. 愤怒地
 wrathy	10	'rɔ:θi	a. 盛怒的, 激怒的
 wray	8		雷（人名）
 wreak	6	ri:k	vt. 发泄(怒火), 报仇	[法] 报仇, 报复, 施
-wreaked	10	ri:kt	v. 诉诸（武力）, 施行（暴力）, 发（脾气）( wreak的过去式和过去分词 )
-wreaking	10	ri:kɪŋ	v. 诉诸（武力）, 施行（暴力）, 发（脾气）( wreak的现在分词 )
-wreaks	10	ri:ks	v. 诉诸（武力）, 施行（暴力）, 发（脾气）( wreak的第三人称单数 )
+wreaked	6	ri:kt	v. 诉诸（武力）, 施行（暴力）, 发（脾气）( wreak的过去式和过去分词 )
+wreaking	6	ri:kɪŋ	v. 诉诸（武力）, 施行（暴力）, 发（脾气）( wreak的现在分词 )
+wreaks	6	ri:ks	v. 诉诸（武力）, 施行（暴力）, 发（脾气）( wreak的第三人称单数 )
 wreath	5	ri:θ	n. 花圈, 花环, 圈状物	[医] 花冠, 花冠体(细胞核分裂的一时期)
 wreathe	7	ri:ð	vt. 作成花圈, 环绕, 盘绕, 使笼罩	vi. 扭曲, 成圈, 缭绕
-wreathed	10	ri:ðd	v. （完全地）笼罩( wreathe的过去式和过去分词 ); 包围; 覆盖; 将…扎成圈（或环）
+wreathed	7	ri:ðd	v. （完全地）笼罩( wreathe的过去式和过去分词 ); 包围; 覆盖; 将…扎成圈（或环）
 wreathen	10	'ri:ðən	wreathe 的过去分词
-wreathes	10	ri:ðz	v. （完全地）笼罩( wreathe的第三人称单数 ); 包围; 覆盖; 将…扎成圈（或环）
+wreathes	7	ri:ðz	v. （完全地）笼罩( wreathe的第三人称单数 ); 包围; 覆盖; 将…扎成圈（或环）
 wreathing	10	'ri:ðiŋ	螺旋状纹(注浆成形在制品内表面出现的缺陷)
-wreaths	10	ri:ðz	n. 花环( wreath的名词复数 ); 花圈; （烟、云等的）圈状物; 环状物
+wreaths	5	ri:ðz	n. 花环( wreath的名词复数 ); 花圈; （烟、云等的）圈状物; 环状物
 wreathy	10	'ri:θi	a. 花环的, 花圈的, 花冠的
 wreck	4	rek	n. 失事, 残骸, 破坏	vt. 使失事, 拆毁, 破坏	vi. (船)失事, 营救失事船只
 wreckage	5	'rekidʒ	n. 残骸, 失事, 破坏	[经] (船双等的)失事遭难
-wrecked	7	rekt	a. 失事的（船）；迷幻的, 兴奋的
+wrecked	4	rekt	a. 失事的（船）；迷幻的, 兴奋的
 wrecker	8	'rekә	n. 寻觅失事船只者, 拆卸旧建筑物者, 破坏分子, 打捞者, 打捞船, 救险车
-wreckers	10	ˈrekəz	n. 使船失事的人, 肇事者, 失事现场清理人( wrecker的复数形式 )
+wreckers	8	ˈrekəz	n. 使船失事的人, 肇事者, 失事现场清理人( wrecker的复数形式 )
 wreckfish	10	'rekfiʃ	n. = stone bass [缘其常群集于沉船周围 ,故名]
 wreckful	10	'rekfjl	a. <诗>造成失事的, 导致破灭的
-wrecking	7	'rekiŋ	n. 失事, 营救难船	[经] 打捞公司, (拆除旧屋的)拆除公司
-wrecks	10	reks	n. 沉船( wreck的名词复数 ); （事故中）遭严重毁坏的汽车（或飞机等）; （身体或精神上）受到严重损伤的人; 状况非常	v. 毁坏[毁灭]某物( wreck的第三人称单数 ); 使（船舶）失事, 使遇难, 使下沉
+wrecking	4	'rekiŋ	n. 失事, 营救难船	[经] 打捞公司, (拆除旧屋的)拆除公司
+wrecks	4	reks	n. 沉船( wreck的名词复数 ); （事故中）遭严重毁坏的汽车（或飞机等）; （身体或精神上）受到严重损伤的人; 状况非常	v. 毁坏[毁灭]某物( wreck的第三人称单数 ); 使（船舶）失事, 使遇难, 使下沉
 wrecky	10	'reki	a. 身体垮了的,衰弱的
 wren	7	ren	n. 鹪鹩
 wrench	5	'rentʃ	n. 扳钳, 扳手, 扭伤, 歪曲, 痛苦	vt. 猛扭, 扭伤, 曲解, 折磨	vi. 猛扭, 猛绞
-wrenched	10	rentʃt	v. （猛力地）扭( wrench的过去式和过去分词 ); 扭伤; 使感到痛苦; 使悲痛
-wrenches	10	rentʃiz	n. 一拧( wrench的名词复数 ); （身体关节的）扭伤; 扳手; （尤指离别的）悲痛	v. （猛力地）扭( wrench的第三人称单数 ); 扭伤; 使感到痛苦; 使悲痛
-wrenching	7	'rentʃiŋ	n. 苗木铲根；修截苗根
-wrens	10	renz	n. 鹪鹩( wren的复数形式 )
+wrenched	5	rentʃt	v. （猛力地）扭( wrench的过去式和过去分词 ); 扭伤; 使感到痛苦; 使悲痛
+wrenches	5	rentʃiz	n. 一拧( wrench的名词复数 ); （身体关节的）扭伤; 扳手; （尤指离别的）悲痛	v. （猛力地）扭( wrench的第三人称单数 ); 扭伤; 使感到痛苦; 使悲痛
+wrenching	5	'rentʃiŋ	n. 苗木铲根；修截苗根
+wrens	7	renz	n. 鹪鹩( wren的复数形式 )	n. 鹪鹩
 wrest	6	rest	n. 扭, 拧	vt. 夺取, 猛扭, 歪曲, 费力取得
-wrested	10	restid	v. （用力）拧( wrest的过去式和过去分词 ); <文>费力取得; （从…）攫取; （ 从… ） 强行取去…
-wresting	10	restɪŋ	n. 摔跤	v. （用力）拧( wrest的现在分词 ); <文>费力取得; （从…）攫取; （ 从… ） 强行取去…
+wrested	6	restid	v. （用力）拧( wrest的过去式和过去分词 ); <文>费力取得; （从…）攫取; （ 从… ） 强行取去…
+wresting	6	restɪŋ	n. 摔跤	v. （用力）拧( wrest的现在分词 ); <文>费力取得; （从…）攫取; （ 从… ） 强行取去…
 wrestle	4	'resl	n. 摔跤, 角力, 扭斗	vi. 摔跤, 搏斗, 斗争, 斟酌	vt. 与(对手)摔跤
 wrestle in prayer	4		热忱祈祷
-wrestled	10	ˈresld	v. （与某人）搏斗( wrestle的过去式和过去分词 ); 扭成一团; 扭打; <体>（与…）摔跤
+wrestled	4	ˈresld	v. （与某人）搏斗( wrestle的过去式和过去分词 ); 扭成一团; 扭打; <体>（与…）摔跤
 wrestler	6	'reslә	n. 摔跤选手
-wrestlers	10	'resləz	n. 摔跤选手, 扭斗者, 搏斗者( wrestler的复数形式 )
-wrestles	10	ˈreslz	v. （与某人）搏斗( wrestle的第三人称单数 ); 扭成一团; 扭打; <体>（与…）摔跤
+wrestlers	6	'resləz	n. 摔跤选手, 扭斗者, 搏斗者( wrestler的复数形式 )
+wrestles	4	ˈreslz	v. （与某人）搏斗( wrestle的第三人称单数 ); 扭成一团; 扭打; <体>（与…）摔跤
 wrestling	4	'resliŋ	n. 摔跤
 wrestling ring	4	ˈreslɪŋ riŋ	摔跤场地
-wrests	10	rests	v. （用力）拧( wrest的第三人称单数 ); <文>费力取得; （从…）攫取; （ 从… ） 强行取去…
+wrests	6	rests	v. （用力）拧( wrest的第三人称单数 ); <文>费力取得; （从…）攫取; （ 从… ） 强行取去…
 wretch	7	retʃ	n. 可怜的人, 卑鄙的人, 家伙
 wretched	5	'retʃid	a. 可怜的, 不幸的, 卑鄙的
 wretchedly	8	'retʃɪdlɪ	adv. 可怜地, 鄙劣地, 差劲地
 wretchedness	8	'retʃɪdnəs	n. 可怜, 悲惨
-wretches	10	retʃiz	n. 不幸的人( wretch的复数形式 ); 可怜的人; 恶棍; 坏蛋
+wretches	7	retʃiz	n. 不幸的人( wretch的复数形式 ); 可怜的人; 恶棍; 坏蛋
 wrexham	5		n. 雷克瑟姆 (英国国会选区)
 wrfg	10	'dəbəlju:'ɑ:r'efdʒ'i:	abbr. wharfage 码头（总称）
 wrick	10	rik	vt. 扭伤	n. 扭伤
-wricked	10	rikt	v. 扭伤( wrick的过去式和过去分词 )
-wricking	10	rikɪŋ	v. 扭伤( wrick的现在分词 )
+wricked	10	rikt	v. 扭伤( wrick的过去式和过去分词 )	vt. 扭伤	n. 扭伤
+wricking	10	rikɪŋ	v. 扭伤( wrick的现在分词 )	vt. 扭伤	n. 扭伤
 wricks	10	riks	n. 扭伤( wrick的名词复数 )
 wriggle	5	'rigl	n. 蠕动, 蜿蜒	vi. 蠕动, 蜿蜒前进, 摆脱	vt. 使扭动, 扭动着爬
-wriggled	10	ˈrɪgəld	v. 扭动, 蠕动, 蜿蜒行进( wriggle的过去式和过去分词 ); （使身体某一部位）扭动; 耍滑不做
+wriggled	5	ˈrɪgəld	v. 扭动, 蠕动, 蜿蜒行进( wriggle的过去式和过去分词 ); （使身体某一部位）扭动; 耍滑不做
 wriggler	10	'ri^lә	n. 孑孓
-wriggles	10	ˈrɪgəlz	n. 蠕动, 扭动( wriggle的名词复数 )	v. 扭动, 蠕动, 蜿蜒行进( wriggle的第三人称单数 ); （使身体某一部位）扭动; 耍滑不做, 逃避（应做的事等）
-wriggling	8	ˈrɪgəlɪŋ	v. 扭动, 蠕动, 蜿蜒行进( wriggle的现在分词 ); （使身体某一部位）扭动; 耍滑不做
+wriggles	5	ˈrɪgəlz	n. 蠕动, 扭动( wriggle的名词复数 )	v. 扭动, 蠕动, 蜿蜒行进( wriggle的第三人称单数 ); （使身体某一部位）扭动; 耍滑不做, 逃避（应做的事等）
+wriggling	5	ˈrɪgəlɪŋ	v. 扭动, 蠕动, 蜿蜒行进( wriggle的现在分词 ); （使身体某一部位）扭动; 耍滑不做
 wriggly	10	'rigli	a. 蠕动的, 回避的
 wright	3	rait	n. 制作者, 工人
 wrigley	9	'rigli:	n. 箭牌（口香糖品牌）
 wring	5	riŋ	n. 扭绞, 拧, 挤	vt. 拧, 绞, 扭, 勒索, 折磨, 使痛苦	vi. 蠕动, 扭动, 绞, 扭, 感到痛苦
 wringer	8	'riŋә	n. 绞扭的人, 绞拧机, 勒索者	[法] 勒索者, 强夺者, 令人心力交困的事
-wringing	9		[机] 紧贴
-wrings	10	riŋz	v. 绞( wring的第三人称单数 ); 握紧（尤指别人的手）; 把（湿衣服）拧干; 绞掉（水）
+wringing	5		[机] 紧贴
+wrings	5	riŋz	v. 绞( wring的第三人称单数 ); 握紧（尤指别人的手）; 把（湿衣服）拧干; 绞掉（水）
 wrinkle	5	'riŋkl	n. 皱纹, 妙计, 方法, 技巧	vi. 起皱	vt. 使起皱纹
 wrinkle up	5		使起皱纹
 wrinkle-free	10	'rɪŋklfr'i:	adj. 免烫的，不起皱的
 wrinkled	5	'riŋkld	a. 具皱的, 有皱纹的
-wrinkling	9	'riŋkliŋ	起皱现象, 起皱纹
+wrinkling	5	'riŋkliŋ	起皱现象, 起皱纹
 wrinkly	8	'riŋkli	a. 有皱纹的, 易生皱纹的
 wrist	3	rist	n. 手腕, 腕关节	[医] 腕
 wrist bone	3	rist bəun	腕骨
@@ -4750,9 +4750,9 @@ wristband	8	'ristbænd	n. 袖口
 wrister	10	'rɪstər	护腕
 wristlet	10	'ristlit	n. 腕套, 护腕
 wristlock	10	'ristlɔk	n. 扭曲对方手腕的一招
-wrists	10	rɪsts	n. 腕, 腕关节( wrist的复数形式 )
+wrists	3	rɪsts	n. 腕, 腕关节( wrist的复数形式 )	n. 手腕, 腕关节	[医] 腕
 wristwatch	7	'ristwɒtʃ	n. 手表
-wristwatches	10	ˈrɪstˌwɔtʃiz	n. 手表( wristwatch的复数形式 )
+wristwatches	7	ˈrɪstˌwɔtʃiz	n. 手表( wristwatch的复数形式 )	n. 手表
 wristwork	10	'ristw\\\\:k	n. [体]手腕动作
 wristy	10	'risti	a. 用手腕的, 用腕部动作的
 writ	5	rit	n. 令状, 文书, 文件, 书面命令	[经] 法院命令
@@ -4784,29 +4784,29 @@ writeoff	10	ˊraitɒ(ː)f	n. 冲销
 writer	1	'raitә	n. 作家, 撰稿者, 抄写员	[化] 记录器
 writer's block	3		（使作家不能进行写作的）作者心理阻滞
 writerly	8	'raɪtəlɪ	a. 作家特有的; 写作艺术的
-writes	10	raits	v. 写( write的第三人称单数 ); 写信
+writes	1	raits	v. 写( write的第三人称单数 ); 写信	vt. 书写, 著述, 写, 写满, 写信给	vi. 写, 写字, 写信, 写作, 作曲	[计] 书写器
 writhe	6	raið	n. 扭动, 盘绕, 苦恼	vt. 扭曲, 缠绕	vi. 蠕动, 扭动身体, 盘绕, 遭受苦难
-writhed	10	raɪðd	v. （因极度痛苦而）扭动或翻滚( writhe的过去式和过去分词 )
+writhed	6	raɪðd	v. （因极度痛苦而）扭动或翻滚( writhe的过去式和过去分词 )
 writhen	10	'riðәn	a. 纠缠的, 扭转的
-writhes	10	raɪðz	v. （因极度痛苦而）扭动或翻滚( writhe的第三人称单数 )
+writhes	6	raɪðz	v. （因极度痛苦而）扭动或翻滚( writhe的第三人称单数 )
 writhing	8	raɪðɪŋ	v. （因极度痛苦而）扭动或翻滚( writhe的现在分词 )
-writing	2	'raitiŋ	n. 书写, 著作, 笔迹, 作品	[医] 书写
-writing board	2	ˈraitiŋ bɔ:d	n. 书写板
-writing case	2		文具盒
+writing	1	'raitiŋ	n. 书写, 著作, 笔迹, 作品	[医] 书写
+writing board	1	ˈraitiŋ bɔ:d	n. 书写板
+writing case	1		文具盒
 writing desk	2		写字台
 writing ink	4		墨水
 writing pad	3	ˈraitiŋ pæd	n. 书写纸
-writing system	2	ˈraitiŋ ˈsistəm	写入系统
-writing table	2		写字台
-writings	10	'raitiŋz	n. 作品, 篇章（writing的复数形式）
-writs	10	rɪts	n. 书面命令, 令状( writ的复数形式 )
-written	3	'ritn	a. 书面的, 写成文字的	write的过去分词
-written in water	3		昙花一现, 转瞬即逝
-written language	3		书面语
-written material	3		书面材料
-written matter	3	ˈrɪtn ˈmætə	书文件
-written off	3		已注销
-written word	3	ˈrɪtn wə:d	n. （尤指与言语或绘画、电影等其他表达形式相对的）书面语
+writing system	1	ˈraitiŋ ˈsistəm	写入系统
+writing table	1		写字台
+writings	1	'raitiŋz	n. 作品, 篇章（writing的复数形式）	n. 书写, 著作, 笔迹, 作品	[医] 书写
+writs	5	rɪts	n. 书面命令, 令状( writ的复数形式 )	n. 令状, 文书, 文件, 书面命令	[经] 法院命令
+written	1	'ritn	a. 书面的, 写成文字的	write的过去分词
+written in water	1		昙花一现, 转瞬即逝
+written language	1		书面语
+written material	1		书面材料
+written matter	1	ˈrɪtn ˈmætə	书文件
+written off	1		已注销
+written word	1	ˈrɪtn wə:d	n. （尤指与言语或绘画、电影等其他表达形式相对的）书面语
 wrn	10	'dəbəlju:'ɑ:r'en	abbr. western 西的，西方的; wool round needle (knitting) 毛线绕针（针织）
 wroclaw	10	'vrɔ:tslɑ:f	n. 弗罗茨瓦夫/弗罗兹瓦夫，波兰西南部城市
 wrong	1	rɒŋ	a. 错误的, 不正当的, 失常的	adv. 错误地
@@ -4818,9 +4818,9 @@ wrong-footed	10	rɔŋ ˈfutid	v. （网球）使…脚步乱, 使…手忙脚乱
 wrong-footing	10	rɔŋ ˈfʊtɪŋ	v. （网球）使…脚步乱, 使…手忙脚乱( wrong-foot的现在分词 )
 wrong-headed	10	ˈrɔ:ŋˈhedɪd, ˈrɔŋ-	a. 执迷不悟的, 固执错误的
 wrongdoer	8	'rɒŋ'du:ә	n. 做坏事的人
-wrongdoers	10	ˈrɔ:ŋˌdu:əz	n. 做坏事的人, 违法犯罪者, 作恶者( wrongdoer的复数形式 )
+wrongdoers	8	ˈrɔ:ŋˌdu:əz	n. 做坏事的人, 违法犯罪者, 作恶者( wrongdoer的复数形式 )
 wrongdoing	5	'rɒŋ'du:iŋ	n. 干坏事, 坏事
-wrongdoings	10	ˈrɔŋˈdu:iŋz	n. 坏事, 不道德行为( wrongdoing的复数形式 )
+wrongdoings	5	ˈrɔŋˈdu:iŋz	n. 坏事, 不道德行为( wrongdoing的复数形式 )
 wrongdrive	10	ˊrɒŋdraiv	错误的驱动器
 wronged	8	rɒŋd	a. 被委屈, 被伤害, 被错怪	v. 不公正（或不诚实）对待, 冤枉( wrong的过去式和过去分词 )
 wrongful	6	'rɒŋful	a. 不正当的, 不法的, 不讲道理的	[法] 错误的, 不正当的, 伤害的
@@ -4828,21 +4828,21 @@ wrongfully	7	'rɔŋfjli	adv. 不正当地, 不妥地
 wrongfulness	9		n. 不公正; 不公平; 不正当; 不合法
 wronghead	10	'rɔŋhed;'rɔ:ŋ-	n. 判断(或看法)错误的人,固执己见者
 wrongheaded	10	rɒŋ'hedid	a. 判断错误的, 顽固的, 固执的, 坚持错误的
-wronging	10	rɔŋɪŋ	v. 不公正（或不诚实）对待, 冤枉( wrong的现在分词 )
+wronging	1	rɔŋɪŋ	v. 不公正（或不诚实）对待, 冤枉( wrong的现在分词 )
 wrongly	5		adv. 错误地, 不恰当地, 不正确地, 不正直地, 不公正地
 wrongness	8		n. 谬误, 不当, 不正直, 不公正	[法] 错误, 过失, 不正当
 wrongous	10	'rɔŋәs	[苏][律]非法的, 违法的, 不正当的
-wrongs	10	rɔŋz	n. 罪过( wrong的名词复数 ); 不义的行为; 不义行为; 犯罪	v. 不公正（或不诚实）对待, 冤枉( wrong的第三人称单数 )
-wrote	10	rәut	write的过去式
+wrongs	1	rɔŋz	n. 罪过( wrong的名词复数 ); 不义的行为; 不义行为; 犯罪	v. 不公正（或不诚实）对待, 冤枉( wrong的第三人称单数 )
+wrote	1	rәut	write的过去式	vt. 书写, 著述, 写, 写满, 写信给	vi. 写, 写字, 写信, 写作, 作曲	[计] 书写器
 wroth	10	rɒ:θ	a. 激怒的, 愤怒的
 wrothy	10	'rəʊðɪ	adj. 忿怒的
-wrought	7	rɒ:t	a. 制成的, 精细的	work的过去式和过去分词
-wrought iron	7		锻铁	[化] 锻铁; 熟铁
+wrought	1	rɒ:t	a. 制成的, 精细的	work的过去式和过去分词
+wrought iron	2		锻铁	[化] 锻铁; 熟铁
 wrought-iron	10	rɔ:t ˈaiən	n. 熟铁
 wrought-up	10	'rɔ:tʌp	a. 兴奋的, 着急的
 wrs	10	'dəbəlju:'ɑ:r'es	abbr. war reserve stock(s) 战争储备库存
 wru	8		[计] 询问符
-wrung	10	r ʌŋ	wring的过去式和过去分词
+wrung	5	r ʌŋ	wring的过去式和过去分词	n. 扭绞, 拧, 挤	vt. 拧, 绞, 扭, 勒索, 折磨, 使痛苦	vi. 蠕动, 扭动, 绞, 扭, 感到痛苦
 wrvs	9		abbr. （英）皇家女子志愿服务队（Women's Royal Voluntary Service）
 wry	5	rai	a. 扭歪的, 歪曲的, 歪斜的	v. 扭曲, 扭歪
 wry-mouthed	10	'raimajðd,-majθt	a. 歪嘴的, 有挖苦意味奉承的
@@ -4851,7 +4851,7 @@ wryneck	10	'rainek	n. 歪脖, 斜颈, 蚁	[医] 斜颈, 捩颈
 wrynecked	10	'raɪnekt	斜颈的, 脖子歪的
 ]=])
 B("ws", [=[
-ws	9		[计] 工作区, 工作存储器, 工作站
+ws	3		[计] 工作区, 工作存储器, 工作站
 wsd	10	'dəbəlju:'esd'i:	abbr. working stress design 工作应力设计
 wsi	10	w'zɪ	圆片规模集成化
 ]=])
@@ -4904,7 +4904,7 @@ wycliffite	10	'wiklifait	n. (英国神学家)威克里夫的信徒	a. 威克里�
 wyclifite	10	'wiklifait	n. (英国神学家)威克里夫的信徒	a. 威克里夫的；威克里夫信徒的
 wydase	10	'waideis	透明质酸梅
 wye	7	wai	n. Y字形物	[电] Y形接头
-wyes	10	waɪ	n. 字母Y；Y字形物	n. (Wye)人名；(英)怀
+wyes	7	waɪ	n. 字母Y；Y字形物	n. (Wye)人名；(英)怀
 wyeth	9		n. 惠氏公司
 wyke	9		n. (Wyke)人名；(英、瑞典)威克
 wylie	8		n. (Wylie)人名；(英)怀利；(德)维利

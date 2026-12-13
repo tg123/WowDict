@@ -26,7 +26,7 @@ fabism	10	'fæbizәm	蚕豆病
 fabius	8	'feibjәs	费比乌斯(费边)(公元前275-前203, 古罗马政治家、将军, 以避免与敌直接作战和采取拖延的战略使敌师疲于奔命
 fable	6	'feibl	n. 寓言, 神话, 谎言	vi. 虚构, 作寓言
 fabled	6	'feibld	a. 寓言(或传说、神话)中的, 虚构的
-fables	10	ˈfeiblz	n. 寓言( fable的复数形式 ); 神话, 传说
+fables	6	ˈfeiblz	n. 寓言( fable的复数形式 ); 神话, 传说
 fabliau	7	'fæbliәu	n. (中世纪法国的)故事诗
 fabliaux	7	'fɑ:bli:əʊz	n. （法国早期诗歌中的）故事诗（常粗俗而幽默）( fabliau的名词复数 )
 fabre	9	'fɑ:bә	法布尔(Jean Henri, 1823-1915, 法国昆虫学家及著作家)
@@ -34,11 +34,11 @@ fabric	3	'fæbrik	n. 织物, 布, 结构, 构造, 建筑物	[经] 组织, 建筑
 fabricable	10	'fæbrikәbl	a. 能加工成形的
 fabricant	10	'fæbrikәnt	n. 制作者, 假造者	[法] 制造者, 制作者
 fabricate	5	'fæbrikeit	vt. 制造, 建造, 装配, 伪造
-fabricated	8		a. 焊接的；组合的, 装配式的
-fabricates	10	ˈfæbrikeits	v. 编造( fabricate的第三人称单数 ); 伪造; 建造; 制造
-fabricating	10	ˈfæbrikeitɪŋ	v. 编造( fabricate的现在分词 ); 伪造; 建造; 制造
+fabricated	5		a. 焊接的；组合的, 装配式的
+fabricates	5	ˈfæbrikeits	v. 编造( fabricate的第三人称单数 ); 伪造; 建造; 制造
+fabricating	5	ˈfæbrikeitɪŋ	v. 编造( fabricate的现在分词 ); 伪造; 建造; 制造
 fabrication	6	.fæbri'keiʃәn	n. 制造, 建造, 虚构的谎言	[医] 虚谈症
-fabrications	10	ˌfæbrɪˈkeɪʃənz	n. 制造( fabrication的复数形式 ); 组建; 构造物; 捏造
+fabrications	6	ˌfæbrɪˈkeɪʃənz	n. 制造( fabrication的复数形式 ); 组建; 构造物; 捏造
 fabricator	8	'fæbrikeitә	n. 制作者, 假造者, 杜撰者	[化] 金属加工厂
 fabrography	10	fæ'brɔ^rәfi	网印技术
 fabroil	10	'fæbrɔil	夹布胶木, 纤维胶木
@@ -55,7 +55,7 @@ fabulousness	10	ˊfæbjulәsnis	n. 荒唐无稽;无理
 facade	5	fә'sɑ:d	n. 建筑物的正面, 外观, 表面
 facade of honesty	5		伪装诚实
 facade of wealth	5		卖富,显财露富,炫耀财富
-facades	10	fəˈsɑ:dz	n. <建>（房屋的）正面( facade的复数形式 ); 假象, 外观
+facades	5	fəˈsɑ:dz	n. <建>（房屋的）正面( facade的复数形式 ); 假象, 外观
 face	1	feis	n. 脸, 面容, 正面, 外观	vt. 面对, 朝, 正视, 面临	vi. 朝, 向	[计] 现场可改变的控制元件
 face about	1		转过身, 改主意
 face away	1		把脸转到一边
@@ -72,7 +72,7 @@ face on	1		俯视,俯瞰
 face out	1	feis aut	勇敢地应对
 face pack	3	feis pæk	n. 面膜
 face round	1		转过身, 改主意
-face saving	3	feis ˈseiviŋ	爱面子
+face saving	1	feis ˈseiviŋ	爱面子
 face soap	4	feis səup	洗脸皂
 face the fact	1		正视事实,勇敢地面对事实
 face the music	1		勇于承担责任, 临危不惧
@@ -96,7 +96,7 @@ face-plate	10	'feɪspl'eɪt	面板
 face-saving	10	'feis,seiviŋ	a. 保全体面的, 顾全面子的
 face-time	10	feis taim	n. <美><俚>保镖时间
 facebar	10	'feisbɑ:(r)	n. (摔跤运动中的)夹脸
-faced	9	feist	a. 有某种面孔或表情的
+faced	1	feist	a. 有某种面孔或表情的
 facedown	7	'feis'dajn	n. <美>直接对抗, 摊牌
 faceful	10	'feɪsfʊl	adj. 满脸的
 faceless	6	'feislis	a. 无面的, 无个性的, 匿名的, 无名的
@@ -109,11 +109,11 @@ facet	5	'fæsit	n. (多面体的)面, 方面, 琢面	[医] 小平面, 小面
 facete	9	fә'si:t	a. 滑稽的, 很有情趣的
 faceted	8	'fæsitid	a. 有小面的
 facetiae	10	fә'si:ʃii:	n. 打趣文字, 诙谐妙语, 黄色小说
-faceting	10	'fæsɪtɪŋ	小面化
+faceting	9	'fæsɪtɪŋ	小面化
 facetious	7	fә'si:ʃәs	a. 滑稽的, 爱开玩笑的
 facetiously	8	fә'si:ʃәsli	adv. 滑稽地, 爱开玩笑地
 facetiousness	10	fə'si:ʃəsnəs	n. 滑稽
-facets	10	ˈfæsits	n. （宝石或首饰的）小平面( facet的复数形式 ); （事物的）面; 方面
+facets	5	ˈfæsits	n. （宝石或首饰的）小平面( facet的复数形式 ); （事物的）面; 方面
 facetted	10	'fæsɪt; -et	n. (宝石的)刻面；(性格等的)某一方面	vt. 在…上刻面或琢面：	vi. 【地质学】(经风蚀、雨蚀等)被磨蚀
 faceup	10	'feis'ʌp	adv. 面部朝上地
 facework	10	'feɪswɜ:k	饰面料
@@ -126,7 +126,7 @@ facial recognition	4	ˈfeɪʃəl ˌrekəɡˈniʃən	面孔识别
 facial tissue	4		擦面用的薄纸
 facial vein	4	ˈfeɪʃəl vein	面静脉
 facially	8		adv. 从脸部
-facials	10	ˈfeɪʃəlz	n. 美容, 面部按摩( facial的复数形式 )
+facials	4	ˈfeɪʃəlz	n. 美容, 面部按摩( facial的复数形式 )
 faciation	10	,feiʃi'eiʃәn	变生群丛
 faciend	10	'feiʃiend	n. 被乘数
 facies	10	'feiʃii:z	n. (患某种疾病时特有的)面容, 外观, 表面	[医] [颜]面, 面容
@@ -134,24 +134,24 @@ facil	10	'ʃæsɪl	abbr. facility 容易; 简易; 灵巧; 熟练
 facile	7	'fæsil	a. 容易的, 灵巧的, 温和的
 facilely	10	ˊfæsaili,  ˊfæsili	adv. 容易地;轻快地;伶俐地
 facilitate	3	fә'siliteit	vt. 使容易, 促进, 帮助	[法] 使容易, 使便利, 推进
-facilitated	9	fəˈsiliteitid	v. 促进( facilitate的过去式和过去分词 ); 使便利; 推进; 帮助（某人）进步
-facilitates	10	fəˈsiliteits	v. 促进( facilitate的第三人称单数 ); 使便利; 推进; 帮助（某人）进步
-facilitating	9	fəˈsiliteitɪŋ	v. 促进( facilitate的现在分词 ); 使便利; 推进; 帮助（某人）进步
+facilitated	3	fəˈsiliteitid	v. 促进( facilitate的过去式和过去分词 ); 使便利; 推进; 帮助（某人）进步
+facilitates	3	fəˈsiliteits	v. 促进( facilitate的第三人称单数 ); 使便利; 推进; 帮助（某人）进步
+facilitating	3	fəˈsiliteitɪŋ	v. 促进( facilitate的现在分词 ); 使便利; 推进; 帮助（某人）进步
 facilitation	7	fә,sili'teiʃәn	[医] 容易化, 助长, 接通[作用]
 facilitative	8		a. 使便利的
 facilitator	6	fә'siliteitә	n. 服务商；促进者
-facilities	8		n. 工具, 设施, 设备
+facilities	2		n. 工具, 设施, 设备
 facility	2	fә'siliti	n. 容易, 灵巧, 设备	[计] 设施; 设备; 装备
 facility of style	2		风格的自然
-facing	7	'feisiŋ	n. 贴边, 饰面	[化] 衬片; 盖面; 铺面; 饰面; 贴面; 密封面
-facings	10	ˈfeisiŋz	n. 饰面, 覆盖（如墙壁的）表面的覆饰( facing的复数形式 ); （衣服的）贴边
+facing	1	'feisiŋ	n. 贴边, 饰面	[化] 衬片; 盖面; 铺面; 饰面; 贴面; 密封面
+facings	1	ˈfeisiŋz	n. 饰面, 覆盖（如墙壁的）表面的覆饰( facing的复数形式 ); （衣服的）贴边
 facinorous	10	fә'sinәrәs	a. <古>极恶的,罪孽深重的
 facioplegia	10	,feiʃiәu'pli:dʒiә	面神经麻痹, 面瘫
 fack	10	fæk	vi. 说话；讲真话
 facon	10	fɑ:'kɔn	[南美]牧人腰刀
 faconne	10	,fæsә'nei	n. 细花纹织物, 细花纹饰品	a. 有细花纹的
 facsimile	6	fæk'simili	n. 摹(真)本, 传真	vt. 传真, 临摹	a. 复制的	[计] 复制; 传真; 精确复制
-facsimiles	10	fækˈsɪməli:z	n. （文字、图画等的）副本, 传真( facsimile的名词复数 )
+facsimiles	6	fækˈsɪməli:z	n. （文字、图画等的）副本, 传真( facsimile的名词复数 )
 fact	1	fækt	n. 事实, 真实性, 真相, 细节, 论据
 fact of life	1	fækt ɔv laif	无法更改的事实
 fact sheet	2	fækt ʃi:t	n. 情况说明书
@@ -167,7 +167,7 @@ factionalize	10	'fækʃәnәlaiz	vt.<美>使分裂成对立的派系,使分成�
 factionary	10	'fækʃәnәri	n. 加入某一派别者	a. 派别的
 factioner	10	'fækʃ(ə)n	n. (政党、政府、俱乐部等团体中的)派别, 派系, 宗教, 小集团；(组织内的)派系斗争, 党派纷争, 倾轧, 内讧
 factionist	10	'fækʃənɪst	n. 宗派主义者
-factions	10	'fækʃnz	n. 组织中的小派别, 派系( faction的复数形式 )
+factions	4	'fækʃnz	n. 组织中的小派别, 派系( faction的复数形式 )
 factious	9	'fækʃәs	a. 好搞派系的, 好结党营私的
 factiously	10	ˊfækʃәsli	adv. 党派性地;好乱地
 factiousness	10	ˊfækʃәsnis	n. 有党派
@@ -184,7 +184,7 @@ factorable	8		[计] 可分解因子的
 factorage	10	'fæktәridʒ	n. 代理业, 代理商的佣金	[经] 手续费, 佣金, 代理厂商
 factorial	7	fæk'tɒ:riәl	a. 因子的, 阶乘的, 代理商的	n. 阶乘	[计] 阶乘
 factoried	10	'fæktәrid	a. 多工厂的, 工厂林立的
-factories	8		n. 工厂, 车厂（factory复数形式）
+factories	2		n. 工厂, 车厂（factory复数形式）
 factoring	9	'fæktәriŋ	[计] 因子分解, 提取公因子, 配置, 排列	[经] 贷款保收, 应收帐款让售
 factorise	10	'fæktəraɪz	vt. 将…分解成因子
 factorist	10	'fæktәrist	因素论者
@@ -192,16 +192,16 @@ factorization	9	,fæktәrai'zeiʃәn	[计] 因了分解	[医] 因子分解
 factorize	10	'fæktәraiz	vt. 将...分解因子	[计] 因子分解
 factorizes	10	'fæktəraɪz	vt. 因式分解；把复杂计算分解为基本运算
 factorizing	10	'fæktəraɪz	vt. 因式分解；把复杂计算分解为基本运算
-factors	8		n. 因素（factor的复数）
+factors	1		n. 因素（factor的复数）	n. 因素, 因数, 系数, 基因, 代理人	[计] 因式
 factory	2	'fæktәri	n. 工厂, 产生地, 代理店	[经] 工厂, 代理店, 商行在国外的代理处
-factory farming	3	ˈfæktəri ˈfɑ:miŋ	n. 工厂化农场经营
+factory farming	2	ˈfæktəri ˈfɑ:miŋ	n. 工厂化农场经营
 factory floor	2	ˈfæktəri flɔ:	n. （与管理人员相对的）工人；工厂；车间
 factory outlet	4	ˈfæktəri ˈautlet	n. 工厂直销店；厂家直营店
 factory ship	2	ˈfæktəri ʃip	n. （有处理设备的）捕鲸船
 factory shop	2		厂家直销店； 工厂直营店
 factory store	2		厂家直销店	工厂店	折扣店
 factotum	9	fæk'tәutәm	n. 家务总管, 杂役, 爱管闲事者	[经] 杂工
-factotums	10	fækˈtəʊtəmz	n. 杂工, 打杂的人( factotum的名词复数 )
+factotums	9	fækˈtəʊtəmz	n. 杂工, 打杂的人( factotum的名词复数 )
 factrix	10	'fæktriks	n. 女代理人
 factsheet	8	'fæktˌʃi:t	n. （电视节目中插入的）字幕新闻
 factual	4	'fæktʃuәl	a. 事实的, 实际的	[法] 事实的, 与事实有关的, 实际的
@@ -217,7 +217,7 @@ facula	10	'fækjulә	n. 光斑
 facular	10	-lә(r)	a. 光斑的, 白斑的
 faculative	10	'fækәlәtiv	a. 允许的, 任意的, 兼性的, 偶发的
 facultative	9	'fækәltәtiv	a. 授权的, 机能上的, 才能上的, 能力上的, 兼性的, 可选择的, 任意的	[化] 兼性的
-faculties	10	ˈfækəltiz	n. 能力( faculty的名词复数 ); 全体教职员; 技巧; 院
+faculties	2	ˈfækəltiz	n. 能力( faculty的名词复数 ); 全体教职员; 技巧; 院
 facultize	10	'fækәltaiz	v. 赋予实用的能力
 faculty	2	'fækәlti	n. 才能, 能力, 全体教员, (大学的)系	[医] 能力, [大学]院系
 faculty advisor	4		指导教授,导师
@@ -241,7 +241,7 @@ fade-in	10	'feidin	n. 渐现
 fade-out	10	'feidajt	n. 淡出, 渐隐, 淡没, 消失
 fade-up	10	feid ʌp	图像增亮
 fadeaway	9	'feidә,wei	n. 消退, 低速曲球
-faded	5	'feidid	a. 已褪色的, 已凋谢的
+faded	3	'feidid	a. 已褪色的, 已凋谢的
 fadedly	10	'feididli	adv. 色彩已褪地
 fadeless	10	'feidlis	a. 不褪色的, 不凋落的, 不衰弱的
 fadelessly	10	ˊfeidlisli	adv. 不褪色地;不衰弱地
@@ -249,11 +249,11 @@ fadenreaction	10	,fɑ:dәnri'ækʃәn	丝状反应
 fadeometer	10	fei'dɔmitә	n. 褪色试验器
 fadeout	10	ˊfeidaut	n. 渐隐,渐没
 fader	10	'feidә	n. 音量控制器, 增益调节器, 混频电位器	[电] 化音器
-fades	10	feidz	v. （使）褪去( fade的第三人称单数 ); 逐渐消逝; 逐渐消失; （运动员、运动队、演员等）走下坡路
+fades	3	feidz	v. （使）褪去( fade的第三人称单数 ); 逐渐消逝; 逐渐消失; （运动员、运动队、演员等）走下坡路
 fadge	10	fædʒ	v. 适合, 成功
-fading	6	'feidiŋ	[计] 衰落	[化] 褪色
+fading	3	'feidiŋ	[计] 衰落	[化] 褪色
 fado	9	'fɑ:du:	n. 法多(葡萄牙民谣)
-fads	10	fædz	n. 一时的流行, 一时的风尚( fad的复数形式 )
+fads	6	fædz	n. 一时的流行, 一时的风尚( fad的复数形式 )
 faecal	5	'fi:kәl	a. 排泄物的, 渣滓的
 faeces	7	'fi:si:z	n. 粪便
 faecula	10	'fi:kjʊlə	n. 淀粉
@@ -268,11 +268,11 @@ fagan	8		n. (Fagan)人名；(英)费根；(意、西)法甘
 fagaramide	10	'fæ^әrәmaid	崖椒酰胺
 fagaramidinum	10	,fei^ә'ræmidinәm	法加拉米丁
 fagarine	10	'fæ^әri:n	花椒碱
-fagging	10	'fæ^iŋ	绝热套, 保温套
+fagging	5	'fæ^iŋ	绝热套, 保温套
 faggot	7	'fægәt	n. 柴把, 束薪	vt. 捆, 束
 faggoting	10	'fæ^әtiŋ	n. 抽纱法
 faggotry	10	'fæ^әtri	n. <俚> 男同性恋
-faggots	10	ˈfæɡəts	n. 柴把, 束薪( faggot的复数形式 )
+faggots	7	ˈfæɡəts	n. 柴把, 束薪( faggot的复数形式 )	n. 柴把, 束薪	vt. 捆, 束
 faggoty	10	'fæ^әti	a. <俚> 女性化的, 同性恋的
 faggy	9	'fæ^i	a. (=faggoty)女性化的, 同性恋的
 fagin	7	'feigin	n. 费金(狄更斯小说中的人物), (教唆儿童犯罪的)教唆犯	[医] 山毛榉素
@@ -281,7 +281,7 @@ fagopyrin	10	,fæ^ә'pairin	荞麦碱
 fagot	8	'fægәt	n. 柴把, 束薪	vt. 捆, 束
 fagoted	10	'fəɡɒtɪd	v. 捆, 束( fagot的过去式和过去分词 )
 fagoting	10	'fæ^әtiŋ	n. 抽纱法
-fags	10	fægz	n. 苦工( fag的名词复数 ); <口>香烟（英式非正式英语）; （尤指旧时）公学中受高年级学生使唤的低年级男生。（英式英语
+fags	5	fægz	n. 苦工( fag的名词复数 ); <口>香烟（英式非正式英语）; （尤指旧时）公学中受高年级学生使唤的低年级男生。（英式英语
 fah	10	fa:	n. C大调的第4音；任何大音阶之第四音
 faham	10	'fɑ:hɑ:m	野茶(茶叶的代用品)
 fahd	8		n. (Fahd)人名；(阿拉伯)法赫德
@@ -295,23 +295,23 @@ faience	9	fai'ɑ:ns	n. 精巧彩色陶器
 fail	1	feil	vi. 失败, 缺乏, 中断, 衰退, 失灵	vt. 忘记, 使...失望, 缺乏, 不及格	n. 不及格
 fail a plot	3		挫败阴谋
 fail in	1		在…失败;缺乏…
-fail in doing	4		未能(做)..., 没能(做)...
+fail in doing	1		未能(做)..., 没能(做)...
 fail in plant	1		不发芽,长不出,不出土
 fail of	1		不能获得,达不到,缺乏…
 fail safe	2		有故障安全装置
 fail to	1	feil tu:	未能…
 fail to do	1		未能(做)..., 没能(做)...
 fail-safe	8		n. 自动防故障装置	a. 自动防故障装置的	[计] 故障保险
-failed	4		a. 已失败的	[计] 失败的
-failed state	4	feɪld steit	失效状态
-failing	6	'feiliŋ	n. 失败, 缺点	prep. 如果没有...	a. 失败的
+failed	1		a. 已失败的	[计] 失败的
+failed state	1	feɪld steit	失效状态
+failing	1	'feiliŋ	n. 失败, 缺点	prep. 如果没有...	a. 失败的
 failingly	10	'feɪlɪŋlɪ	adv. 似将消失地, 似将断绝地
-failings	10	ˈfeɪlɪŋz	n. 弱点, 缺陷, 短处( failing的复数形式 )
+failings	1	ˈfeɪlɪŋz	n. 弱点, 缺陷, 短处( failing的复数形式 )
 faille	9	feil	n. 罗缎
 failletine	10	'feiltin	薄罗缎
 faillette	10	'feilit	圆点纹
 failover	10	feɪl'əʊvər	n. [电脑][数据库]失效备援 （为系统备援能力的一种，当系统中其中一项设备失效而无法运作时，另一项设备即可自动接手原失效系统
-fails	10	feilz	v. 在…中失败( fail的第三人称单数 ); 衰退; 衰弱; 破产
+fails	1	feilz	v. 在…中失败( fail的第三人称单数 ); 衰退; 衰弱; 破产
 failsafe	9	'feɪlˌseɪf	破损安全
 failure	2	'feiljә	n. 失败, 失败者, 不足, 缺乏, 破产	[计] 故障; 失效
 fain	8	fein	a. 乐意的, 想要的, 愿意的, 不得不	adv. 欣然地, 乐意地
@@ -320,18 +320,18 @@ faineant	10	'feiniәnt	n. 懒惰者, 无所事事者	a. 懒惰的, 无所事事�
 faint	3	feint	n. 昏厥, 昏倒	a. 模糊的, 微弱的, 无力的	vi. 昏倒, 变得微弱
 faint-heart	10	'feint'hɑ:t	n. 懦夫, 怕事人；无决断力的人	a. 懦弱的；无决断的
 faint-hearted	10	ˈfeɪntˈhɑ:tɪd	a. 胆怯的, 怯懦的
-fainter	10	feintə	a. 微弱的( faint的比较级 ); （体力）无力的; 易失去知觉的; （动作等）无力的
-faintest	10	'feintist	a. 一点也不的（用于否定句, 加强语气）；极小的
+fainter	3	feintə	a. 微弱的( faint的比较级 ); （体力）无力的; 易失去知觉的; （动作等）无力的
+faintest	3	'feintist	a. 一点也不的（用于否定句, 加强语气）；极小的
 faintheart	10	'feint'hɑ:t	n. 懦夫, 怕事人	a. 懦夫的, 胆怯的
 fainthearted	8	'feint'hɑ:tid	a. 懦弱的, 无精神的, 胆小的
 faintheartedly	10	ˊfeintˊhaːtidli	adv. 懦弱地
 faintheartedness	10	ˊfeintˊhaːtidnis	n. 懦弱
-fainting	8	'feintiŋ	n. 昏晕, 不省人事
+fainting	3	'feintiŋ	n. 昏晕, 不省人事
 faintish	10	'feintiʃ	a. 较弱的, 有些昏晕的
 faintishness	10	'feɪntɪʃnəs	微晕
 faintly	5	'feintli	adv. 微弱地, 模糊地, 朦胧地
 faintness	9	'feintnis	n. 微弱, 衰弱, 模糊
-faints	10	feints	pl. 劣质酒精
+faints	3	feints	pl. 劣质酒精
 fainty	10	'feɪntɪ	a. 无力的, 昏晕的
 fair	2	fєә	n. 展览会, 市集, 美好的事物	a. 公平的, 按规则进行的, 不好不坏的, 晴朗的, 美丽的	adv. 公平地, 正面地, 有教养地, 清楚地	vi. 转晴
 fair and just	2		公平合理
@@ -350,7 +350,7 @@ fair lawn	3		费尔劳恩(美国新泽西州东北部城市, 在帕特森附近)
 fair play	2		公平比赛, 公平条件	[法] 公正对待, 平等对待
 fair sex	2		女性
 fair shake	2		公平待遇
-fair spoken	4		甜言蜜语的,客气的,婉转的
+fair spoken	2		甜言蜜语的,客气的,婉转的
 fair trader	3		公平贸易；互惠贸易 (fair trade的变形)
 fair use	2	fɛə ju:z	正当使用（一项法律规定, 允许人们在不影响作者利益的情况下有限地引用他人的作品）
 fair weather	2	fɛə ˈweðə	晴天积云
@@ -369,13 +369,13 @@ fairchild	8		[计] 仙童
 fairclough	7		n. (Fairclough)人名；(英)费尔克拉夫
 faircurve	10	'feә,kә:v	展平曲线
 faire	9		vt. （法语）做；（法语）从事
-faired	10	f?әd	a. 流线型的
+faired	2	f?әd	a. 流线型的
 fairey	9		n. 费尔雷（姓氏、公司名）
 fairfax	5	'fεəfæks	n. 费尔法克斯郡（位于弗吉尼亚州的东北部）；费尔法克斯（男子名、姓氏）；费尔法克斯（澳大利亚报纸名）
 fairfield	8	'fεəfi:ld	n. 费尔菲尔德（美国地名）
 fairground	7	'fєәgraund	n. 举行赛会的场所, 露天市场
-fairgrounds	10	ˈfɛəɡraundz	n. 露天游乐场( fairground的复数形式 )
-fairies	10	ˈfɛəriz	n. 仙人( fairy的名词复数 ); 小仙子; 小精灵; 兔子（男同性恋者）
+fairgrounds	7	ˈfɛəɡraundz	n. 露天游乐场( fairground的复数形式 )
+fairies	4	ˈfɛəriz	n. 仙人( fairy的名词复数 ); 小仙子; 小精灵; 兔子（男同性恋者）
 fairily	10	'fєәrәli	adv. 仙女一样地, 优雅地
 fairing	9	'feәriŋ	n. 集市上卖的礼物, 减阻装置, 整流罩, 整流片, 集市上卖的纪念品	[化] 流线型罩
 fairish	9	'fєәriʃ	a. 还可以的, 相当的
@@ -387,7 +387,7 @@ fairness	4	'fєәnis	n. 晴朗, 光明正大, 美丽	[经] 公正, 适当
 fairshaped	10	'feә,ʃeipt	流线型的
 fairwater	10	'feә,wɔ:tә	流线装置
 fairway	5	'fєәwei	n. 航路
-fairways	10	ˈfɛəweiz	n. （高尔夫球场上的）平坦球道( fairway的复数形式 )
+fairways	5	ˈfɛəweiz	n. （高尔夫球场上的）平坦球道( fairway的复数形式 )
 fairweather	9		n. 费尔韦瑟（姓氏）
 fairy	4	'fєәri	n. 仙女, 精灵	a. 仙女的
 fairy cake	4	ˈfɛəri keik	n. 小仙人松糕
@@ -415,7 +415,7 @@ faithful	4	'feiθful	a. 忠实的, 详确的, 可靠的	n. 信徒
 faithfull	9		[人名] [英格兰人姓氏] 费思富尔 Faith的变体
 faithfully	5	'feiθfuli	adv. 忠实地, 诚心诚意地, 深信着地
 faithfulness	7	'feiθfulnis	n. 忠诚, 诚实, 正确
-faithfuls	10	ˈfeiθfulz	n. 忠实的( faithful的复数形式 ); 守信的; 如实的; 忠贞的
+faithfuls	4	ˈfeiθfulz	n. 忠实的( faithful的复数形式 ); 守信的; 如实的; 忠贞的
 faithless	8	'feiθlis	a. 无信的, 不忠实的
 faithlessly	10	'feɪθlɪslɪ	adv. 不忠实地, 靠不住地
 faithlessness	9	'feɪθlɪsnɪs	n. 不贞; 无信仰; 不可信赖; 无信用
@@ -426,12 +426,12 @@ fake book	4		（未经版权所有者许可而出版的）冒牌(或伪版、盗
 fake it up	4		涂抹,装饰
 fake out	4	feik aut	捉弄, 欺骗
 fake up	4		伪造,捏造
-faked	8		捏造	假装…的样子（fake的过去式、过去分词）
+faked	4		捏造	假装…的样子（fake的过去式、过去分词）
 fakelore	10	'feik,lɔ:(r)	n. 伪民俗(指冒充真正传统作品的民间故事、民乐等)
 fakement	10	'feikmәnt	n. 假货, 伪造签名, 诡计, 骗局
 faker	8	'feikә	n. 骗子, (卖滑头货的)摊贩	[经] 伪造者, 骗子
 fakery	8	-kәri	n. 伪造, 赝品, 假货, 伪装, 捏造	[法] 伪造, 捏造, 伪装
-faking	9		n. 作伪；诈骗
+faking	4		n. 作伪；诈骗
 fakir	9	'fei.kiә	n. 托钵僧, 苦行者
 fala	10	fɑ:'lɑ:	法拉曲(流行于15-17世纪欧洲的一种合唱曲)
 falafel	8	'fælәfil	n. 沙拉三明治
@@ -450,7 +450,7 @@ falconer	7	'fɒ:lkәnә	n. 以鹰狩猎者, 放鹰者, 养鹰者
 falconet	10	'fɒ:lkәnit	n. 小鹰, 旧式小炮
 falconine	10	'fælkәnain	a. 鹰的, 猎鹰的
 falconry	8	'fɒ:lkәnri	n. 放鹰捕猎, 训鹰术
-falcons	8		n. 猎鹰；隼鹰队；猎鹰导弹（falcon的复数形式）
+falcons	5		n. 猎鹰；隼鹰队；猎鹰导弹（falcon的复数形式）
 falcula	10	'fælkjulә	n. 钩爪	[医] 小脑镰
 falculate	10	'fælkjʊleɪt	镰刀状的
 falda	10	'fældə	n. （教皇的）白丝法衣
@@ -523,14 +523,14 @@ fall silent	3		安静下来
 fall through	1		失败, 失约
 fall tight asleep	3		酣睡
 fall to	1		着手干, 开始进食
-fall to doing	4		着手, 开始攻击
+fall to doing	1		着手, 开始攻击
 fall under	1		受到, 被归入
 fall upon	1	fɔ:l əˈpɔn	开始行动, 进攻
 fall within	1		在…之内,属于…范畴
 fall-away	10	'fɔ:ləw'eɪ	分开，下降
 fall-off	10	'fɒ:lɒf	n. 下降, 减少
 fall-pipe	10	'fɔ:lpaip	n. 水落管
-fallacies	10	ˈfæləsi:z	n. 错误的见解, 错误的推论( fallacy的名词复数 )
+fallacies	6	ˈfæləsi:z	n. 错误的见解, 错误的推论( fallacy的名词复数 )
 fallacious	7	fә'leiʃәs	a. 使人误解的, 谬误的, 不合理的, 骗人的
 fallaciously	10	fәˊleiʃәsli	adv. 不合理地;谬误地
 fallaciousness	10	fәˊleiʃәsnis	n. 不合理;谬误
@@ -541,14 +541,14 @@ fallalery	10	fæl'lælәri	n. 无用的饰物, 装饰品
 fallals	10	fæ'læl	n. 无用的饰物	a. 矫饰的；做作的
 fallback	7	'fɒ:lbæk	n. 可依靠的东西, 退却	[计] 撤退
 fallboard	10	'fɔ:lbɔ:d	n. 木窗板
-fallen	5	'fɒ:lәn	a. 堕落的, 落下来的, 陷落的	fall的过去分词
-fallen angel	5		恶魔,魔鬼
-fallen woman	5		堕落的妇女（旧时指有奸情的）
+fallen	1	'fɒ:lәn	a. 堕落的, 落下来的, 陷落的	fall的过去分词
+fallen angel	3		恶魔,魔鬼
+fallen woman	1		堕落的妇女（旧时指有奸情的）
 faller	9	'fɒ:lә	n. 砍伐树木的人
 fallibility	8	.fælә'biliti	n. 易错, 易误, 出错性
 fallible	7	'fælәbl	a. 易错的, 可能犯错的
 fallibly	10	'fæləblɪ	adv. 容易犯错地, 容易受骗地
-falling	6	'fɒ:liŋ	a. 落下的, 坠落的, 下降的	[化] 消胀
+falling	1	'fɒ:liŋ	a. 落下的, 坠落的, 下降的	[化] 消胀
 falling-out	10	'fɔ:liŋ'ajt	n. 吵架, 争吵
 fallon	5		n. 法隆（美国地名）
 fallopian	8		n. 输卵管, 喇叭管
@@ -556,8 +556,8 @@ fallopian tube	8	fә'lәjpiәn	n. [解]输卵管
 fallout	5	'fɒ:laut	n. 原子尘的降下, 辐射性微尘, 原子尘, 附带结果	[医] [放射尘]回降
 fallow	7	'fælәu	n. 休耕地	a. 休耕的, 淡棕色的
 fallowed	10	'fæləʊ	a. 休耕的；不活跃的	n. 休耕地；休耕	vt. 使（土地）休闲；潜伏	n. (Fallow)人名；(英)法洛
-fallowing	10	'fæləʊɪŋ	休耕制
-falls	9	fɔ:ls	n. 瀑布；陨石
+fallowing	7	'fæləʊɪŋ	休耕制
+falls	1	fɔ:ls	n. 瀑布；陨石
 fallup	10	'fɔ:l,ʌp	n. 放射性尘埃对海洋地区的污染
 falmouth	7	'fɔ:lmauθ	n. 法尔茅斯（英国一港市）
 false	3	fɒ:ls	a. 错误的, 虚伪的, 假的, 不老实的	adv. 不准确地, 欺诈地
@@ -582,7 +582,7 @@ false-card	10	'fɔ:ls'kɑ:d	n. 为迷惑对方出的牌
 false-start	10	'fɔ:ls'stɑ:t	vi. [田径]抢跑，偷跑
 falsehearted	10	'fɒ:ls'hɑ:tid	a. 心存欺诈的, 背信的
 falsehood	7	'fɒ:lshud	n. 谎言, 虚假(性)	[法] 虚伪陈述, 谎言, 谬误
-falsehoods	10	ˈfɔ:lsˌhʊdz	n. <正> 谎言, 假话, 虚假( falsehood的复数形式 )
+falsehoods	7	ˈfɔ:lsˌhʊdz	n. <正> 谎言, 假话, 虚假( falsehood的复数形式 )
 falsely	6	'fɒ:lsli	adv. 虚伪地, 错误地, 不实地
 falseness	9	'fɒ:lsnis	n. 虚伪, 不正确, 不忠实
 falsettist	10	fɔ:l'setist	n. 假嗓子歌手
@@ -593,21 +593,21 @@ falsies	10	'fɔ:lsi:z	n. 假乳房(指胸罩里的球形衬垫)
 falsifiable	8	'fɔ:lsɪfaɪəbl	a. 可以被检验的（试验或是观察的现象）
 falsification	8	.fɒ:lsifi'keiʃәn	n. 伪造, 歪曲	[医] 伪造, 曲解
 falsificationist	8		证伪主义者
-falsified	8	ˈfɔ:lsəˌfaɪd	v. 篡改, 伪造( falsify的过去式和过去分词 )
+falsified	6	ˈfɔ:lsəˌfaɪd	v. 篡改, 伪造( falsify的过去式和过去分词 )
 falsifier	10	'fɒ:lsifaiә	n. 伪造者, 撒谎的人, 伪证的人	[法] 犯罪的假现场
-falsifies	10	ˈfɔ:lsəˌfaɪz	n. 弄虚作假( falsify的名词复数 ); 歪曲; 弄虚作假者; 伪造者
+falsifies	6	ˈfɔ:lsəˌfaɪz	n. 弄虚作假( falsify的名词复数 ); 歪曲; 弄虚作假者; 伪造者
 falsify	6	'fɒ:lsifai	vt. 伪造, 歪曲	vi. 说谎
-falsifying	10	ˈfɔ:lsəˌfaɪŋ	v. 篡改, 伪造( falsify的现在分词 )
+falsifying	6	ˈfɔ:lsəˌfaɪŋ	v. 篡改, 伪造( falsify的现在分词 )
 falsism	10	'fɔ:lsizәm	n. 极为明显的谬论(谎言)
-falsities	10	ˈfɔ:lsitiz	n. 虚伪( falsity的名词复数 ); 虚假; 不老实; 不忠实
+falsities	7	ˈfɔ:lsitiz	n. 虚伪( falsity的名词复数 ); 虚假; 不老实; 不忠实
 falsity	7	'fɒ:lsiti	n. 虚伪, 错误, 不忠实, 谎言	[经] 伪造, 篡改
 falstaff	9	'fɔ:lstɑ:f	n. 福斯塔夫(莎士比亚作品中的喜剧人物)
 faltboat	10	'fæltbәut	n. 折叠式小艇
 falter	5	'fɒ:ltә	vt. 支吾地说	vi. 支吾, 蹒跚地走	n. 颤抖, 支吾, 踌躇
-faltered	10	ˈfɔ:ltəd	v. （嗓音）颤抖( falter的过去式和过去分词 ); 支吾其词; 蹒跚; 摇晃
-faltering	7	'fɒ:ltәriŋ	a. 犹豫的, 蹒跚的, 支吾的
+faltered	5	ˈfɔ:ltəd	v. （嗓音）颤抖( falter的过去式和过去分词 ); 支吾其词; 蹒跚; 摇晃
+faltering	5	'fɒ:ltәriŋ	a. 犹豫的, 蹒跚的, 支吾的
 falteringly	9	'fɔ:ltərɪŋlɪ	adv. 口吃地, 支吾地
-falters	10	ˈfɔ:ltəz	v. （嗓音）颤抖( falter的第三人称单数 ); 支吾其词; 蹒跚; 摇晃
+falters	5	ˈfɔ:ltəz	v. （嗓音）颤抖( falter的第三人称单数 ); 支吾其词; 蹒跚; 摇晃
 faltung	10	'fɔ:ltʌŋ	卷积积分, 卷积, (函数的)褶积, 褶合式
 faluns	10	fə'lʌnz	砂质泥灰岩
 fam	8		abbr. 快速辅助存贮器（Fast Auxiliary Memory）
@@ -625,17 +625,17 @@ familiar to	2	fəˈmiljə tu:	为…所熟悉
 familiar with	2	fəˈmiljə wið	熟悉的; 友好的, 过分亲密的
 familiarisation	8	fə,miljərai'zeiʃən; -ri'z-	n. familiarise的变形
 familiarise	7	fә'miljәraiz	vt.<主英>=familiarize
-familiarising	10	fə'miljəraiz	vt. 使熟悉（等于familiarize）
-familiarities	10	fəˌmɪlˈjærɪti:z	n. 熟悉( familiarity的名词复数 ); 通晓; 认识; 友好随便
+familiarising	7	fə'miljəraiz	vt. 使熟悉（等于familiarize）
+familiarities	5	fəˌmɪlˈjærɪti:z	n. 熟悉( familiarity的名词复数 ); 通晓; 认识; 友好随便
 familiarity	5	fә.mili'æriti	n. 熟悉, 精通, 亲密
 familiarization	8		n. 亲密, 精通, 熟悉
 familiarize	7	fә'miljәraiz	vt. 使熟悉, 使熟知, 使通俗化
-familiarized	10	fəˈmɪljəˌraɪzd	v. 使（某人）熟悉, 使通晓( familiarize的过去式和过去分词 )
-familiarizes	10	fəˈmɪljəˌraɪziz	v. 使（某人）熟悉, 使通晓( familiarize的第三人称单数 )
-familiarizing	10	fəˈmɪljəˌraɪzɪŋ	v. 使（某人）熟悉, 使通晓( familiarize的现在分词 )
+familiarized	7	fəˈmɪljəˌraɪzd	v. 使（某人）熟悉, 使通晓( familiarize的过去式和过去分词 )
+familiarizes	7	fəˈmɪljəˌraɪziz	v. 使（某人）熟悉, 使通晓( familiarize的第三人称单数 )
+familiarizing	7	fəˈmɪljəˌraɪzɪŋ	v. 使（某人）熟悉, 使通晓( familiarize的现在分词 )
 familiarly	7		adv. 不拘礼地, 亲密地, 随意地
-familiars	10	fəˈmiljəz	n. 熟悉的( familiar的复数形式 ); 通晓的; 冒昧的; 随便的
-families	8		n. 家族；家庭（family的复数）
+familiars	2	fəˈmiljəz	n. 熟悉的( familiar的复数形式 ); 通晓的; 冒昧的; 随便的
+families	1		n. 家族；家庭（family的复数）	n. 家庭, 家人, 族	a. 家庭的
 familism	10	'fæmilizәm	n. 家庭主义	[法] 家庭主义
 familist	10	fə'mɪlɪst	n. 家庭主义教成员
 familistic	10	,fæmi'listik	a. 家庭主义的
@@ -651,7 +651,7 @@ family life	1		n. 家庭生活
 family line	1	ˈfæmili lain	姓系
 family man	1	ˈfæmili mæn	有家室的人
 family physician	3	ˈfæmili fiˈziʃən	家庭医师
-family planning	2		计划生育	[法] 计划生育
+family planning	1		计划生育	[法] 计划生育
 family relationship	1	ˈfæmili riˈleiʃənʃip	家庭关系
 family reunion	4		合家欢聚,家族团聚
 family room	1		家人休息室
@@ -664,12 +664,12 @@ family-size	10	'fæməli:s'aɪz	adj. 适合（足够）全家用的
 familygram	10	'fæmәli^ræm	n. <美>(发给出航海员的)家事简讯电报
 famine	4	'fæmin	n. 饥荒, 缺乏, 饥饿
 famine underwear	4		内衣短缺、很久没洗衣时不得不穿的旧内裤
-famines	10	ˈfæminz	n. 饥荒( famine的复数形式 )
+famines	4	ˈfæminz	n. 饥荒( famine的复数形式 )	n. 饥荒, 缺乏, 饥饿
 famis	10	'fæmis	法米斯绸
 famish	8	'fæmiʃ	vt. 使挨饿	vi. 饥饿, 挨饿
 famished	7		a. 饥馑的
-famishes	10	ˈfæmɪʃiz	v. 使挨饿, 感到极饿( famish的第三人称单数 )
-famishing	10	ˈfæmɪʃɪŋ	v. 使挨饿, 感到极饿( famish的现在分词 )
+famishes	8	ˈfæmɪʃiz	v. 使挨饿, 感到极饿( famish的第三人称单数 )
+famishing	8	ˈfæmɪʃɪŋ	v. 使挨饿, 感到极饿( famish的现在分词 )
 famous	2	'feimәs	a. 出名的, 极好的
 famous person	2	ˈfeiməs ˈpɜːsn	名人
 famous tv anchor	4		n. 知名主持人；名嘴
@@ -700,12 +700,12 @@ fanatical	6	fә'nætikәl	a. 狂热的, 盲信的
 fanatically	8	fә'nætәkәli	adv. 狂热地, 盲信地
 fanaticism	7	fә'nætisizm	n. 狂热, 入迷
 fanaticize	10	fә'nætisaiz	vt. (使)成为狂热, (使)产生盲信
-fanatics	10	fə'nætɪks	n. 狂热者, 入迷者( fanatic的复数形式 )
+fanatics	5	fə'nætɪks	n. 狂热者, 入迷者( fanatic的复数形式 )
 fanback	10	'fænbæk	adj. 有扇形靠背的
-fancied	8	'fænsid	a. 空想的, 虚构的, 受喜爱的
-fancier	8	'fænsiә	n. 空想家, 育种者, 爱好者
-fanciers	10	ˈfænsiəz	n. 对…有特殊兴趣和爱好的人( fancier的复数形式 )
-fancies	10	'fænsis	n. 花式织物；花色货品
+fancied	3	'fænsid	a. 空想的, 虚构的, 受喜爱的
+fancier	3	'fænsiә	n. 空想家, 育种者, 爱好者
+fanciers	3	ˈfænsiəz	n. 对…有特殊兴趣和爱好的人( fancier的复数形式 )
+fancies	3	'fænsis	n. 花式织物；花色货品
 fanciful	6	'fænsiful	a. 奇怪的, 稀奇的, 想像的
 fancifully	9	'fænsɪfəlɪ	adv. 富于幻想地; 梦想地
 fancifulness	10	ˊfænsifulnis	n. 梦想;幻想;希奇
@@ -732,13 +732,13 @@ fancywork	10	'fænsiwә:k	n. 刺绣, 钩针织品
 fandangle	10	fæn'dæŋgl	n. 精制装饰, 胡闹
 fandango	9	fæn'dængәu	n. 胡闹, 方丹戈舞
 fandangoes	10	fæn'dæŋgəʊ	n. 胡闹；方丹戈舞（一种西班牙舞蹈）；愚蠢的举动	n. (Fandango)人名；(葡)凡丹戈
-fandangos	10	fænˈdæŋɡəuz	n. 胡闹, 一种西班牙舞（或舞曲）( fandango的复数形式 )
+fandangos	9	fænˈdæŋɡəuz	n. 胡闹, 一种西班牙舞（或舞曲）( fandango的复数形式 )
 fandom	8	'fændәm	n. 运动迷, 影迷
 fandrift	10	'fændrift	扇风洞, 扇风机引风道
 fane	10	fein	n. 寺院, 神庙
 fanega	10	'feɪnɡə	n. 法内格（墨西哥的土地测量单位）
 fanfare	6	'fænfєә	n. 喇叭边(或号角)嘹亮吹奏声, 吹牛
-fanfares	10	ˈfænˌfeəz	n. 仪式上用的短曲( fanfare的复数形式 )
+fanfares	6	ˈfænˌfeəz	n. 仪式上用的短曲( fanfare的复数形式 )
 fanfaron	10	'fænfәrɔn	n. 吹牛者, 鼓吹者
 fanfaronade	10	,fænfærә'nɑ:d	n. 吹牛, 夸口
 fanfold	10	'fæn'fәuld	n. 复写簿
@@ -748,17 +748,17 @@ fanged	9	fæŋd	a. 有尖牙的, 有毒牙的, 有牙根的
 fanging	10	'fæŋiŋ	木风管
 fangle	10	'fæŋ^әl	n. 新发明,新款式,新鲜事物
 fanglomerate	10	fæn'^lɔmәrit	[地质]扇积砾
-fangs	10	fæŋz	n. （尤指狗和狼的）长而尖的牙( fang的复数形式 ); （蛇的）毒牙; 罐座
+fangs	6	fæŋz	n. （尤指狗和狼的）长而尖的牙( fang的复数形式 ); （蛇的）毒牙; 罐座
 fanheads	10	'fæn,hedz	扇顶区
 fanholes	10	'fæn,hәulz	扇形布置炮眼
 fanion	10	'fæniәn	n. 测旗(测量用小旗)
 fanjet	10	'fæn,dʒet	涡轮发动机
 fanlight	9	'fænlait	n. 扇形窗
 fanlike	10	'fænlaik	a. 象扇的, 折迭的, 象风扇般转动的
-fanned	9		v. 扇
+fanned	2		v. 扇
 fanner	10	'fænә	n. 摇扇人, 电风扇, 通风机
-fannies	10	'fænɪz	n. 臀部, 屁股( fanny的复数形式 )
-fanning	10	'fæniŋ	n. 铺开, 展开；形成气流
+fannies	7	'fænɪz	n. 臀部, 屁股( fanny的复数形式 )	n. Frances 的爱称；[口]屁股；女子救护队队员
+fanning	2	'fæniŋ	n. 铺开, 展开；形成气流
 fannings	10	'fæniŋz	n. 簸出物, 筛出的粗茶叶
 fanny	7	'fæni	n. Frances 的爱称；[口]屁股；女子救护队队员
 fanon	8	'fænәn	n. 披肩, 臂巾
@@ -771,13 +771,13 @@ fantaisie	10	fæn'teɪzi:	凡塔赛丝
 fantascope	10	'fæntә,skәup	幻视器
 fantasia	8	fæn'teizjә	n. 幻想曲
 fantasied	10	ˈfæntəsid	v. 想像, 幻想( fantasy的过去式和过去分词 )
-fantasies	10	ˈfæntəsiz	n. 想像( fantasy的名词复数 ); 空想的产物; 想像产物; 幻想作品
+fantasies	3	ˈfæntəsiz	n. 想像( fantasy的名词复数 ); 空想的产物; 想像产物; 幻想作品
 fantasise	7	'fæntәsaiz	v. 梦想, 幻想
 fantasist	9	'fæntәsist	n. 幻想曲作曲家
 fantasize	6	'fæntәsaiz	vt.vi. 想象, 出现幻想, 产生幻想, 使幻想化, 幻想
-fantasized	9	ˈfæntəˌsaɪzd	v. 想像, 幻想, 做白日梦( fantasize的过去式和过去分词 )
-fantasizes	10	ˈfæntəˌsaɪziz	v. 想像, 幻想, 做白日梦( fantasize的第三人称单数 )
-fantasizing	10	ˈfæntəˌsaɪzɪŋ	v. 想像, 幻想, 做白日梦( fantasize的现在分词 )
+fantasized	6	ˈfæntəˌsaɪzd	v. 想像, 幻想, 做白日梦( fantasize的过去式和过去分词 )
+fantasizes	6	ˈfæntəˌsaɪziz	v. 想像, 幻想, 做白日梦( fantasize的第三人称单数 )
+fantasizing	6	ˈfæntəˌsaɪzɪŋ	v. 想像, 幻想, 做白日梦( fantasize的现在分词 )
 fantasm	10	'fæntәzm	n. 幻觉
 fantasmagoria	10	fæn,tæzmә'^ɔ:riә	幻觉效应
 fantast	10	'fæntæst	n. 幻想家, 梦想家	[医] 幻想者
@@ -843,8 +843,8 @@ farandole	10	'færәndәjl	n. <法> 法兰多拉舞(曲)
 faratron	10	'fɑ:rәtrɔn	液面控制器
 faraway	6	'fɑ:rәwei	a. 遥远的, 恍惚的, 出神的
 farce	6	fɑ:s	n. 闹剧, 滑稽剧, 胡闹
-farced	10	fɑ:st	v. 笑剧( farce的过去式和过去分词 ); 闹剧; 笑剧剧目; 作假的可笑场面
-farces	10	fɑ:siz	n. 笑剧( farce的名词复数 ); 闹剧; 笑剧剧目; 作假的可笑场面
+farced	6	fɑ:st	v. 笑剧( farce的过去式和过去分词 ); 闹剧; 笑剧剧目; 作假的可笑场面
+farces	6	fɑ:siz	n. 笑剧( farce的名词复数 ); 闹剧; 笑剧剧目; 作假的可笑场面
 farcetta	10	fɑ:'setә	n. 短闹剧
 farceur	10	fɑ:'sә:	n. <法>滑稽演员, 闹剧作者
 farceuse	10	fɑ:r's\\\\:z	n. <法>闹剧女演员
@@ -853,7 +853,7 @@ farcical	7	'fɑ:sikәl	a. 笑剧的, 滑稽的, 笑剧性的
 farcicality	10	,fɑ:si'kæliti	n. 滑稽, 谐谑
 farcically	10	'fɑ:sɪklɪ	adv. 滑稽地, 闹剧一般地
 farcie	10	fɑ:'si:	a. 塞有馅的
-farcing	10	fɑ:sɪŋ	v. 笑剧( farce的现在分词 ); 闹剧; 笑剧剧目; 作假的可笑场面
+farcing	6	fɑ:sɪŋ	v. 笑剧( farce的现在分词 ); 闹剧; 笑剧剧目; 作假的可笑场面
 farcinia	10	'fɑ:siniә	鼻疽, 马鼻疽
 farcinicin	10	'fɑ:sinisin	皮疽菌素
 farctate	10	'fɑ:kteit	充实的, (菌柄)外硬中软的, 实心的
@@ -875,7 +875,7 @@ fare-you-well	10	,feәrjj'wel	n. 完善, 极度
 fareham	9		n. 费勒姆
 farer	10	'flərə	n. 旅行者
 farewell	4	'fєә'wel	n. 辞别, 再见, 再会	interj. 再会
-farewells	10	ˈfɛəˈwelz	n. 告别, 欢送( farewell的复数形式 )
+farewells	4	ˈfɛəˈwelz	n. 告别, 欢送( farewell的复数形式 )
 farfal	10	'fɑ:fәl	n. (犹太食品)颗粒面
 farfalle	10	fɑ:'fæleɪ	蝴蝶结面（意大利面的一种）
 farfel	10	'fɑ:fәl	n. (犹太食品)颗粒面
@@ -904,30 +904,30 @@ farm hand	2		n. 农场工人
 farm machine	2	fɑ:m məˈʃi:n	农业机械
 farm team	2	fɑ:m ti:m	<美>（棒球联合总会属下培训球员的）棒球分会，分会的棒球队
 farm worker	2	fɑ:m ˈwə:kə	农场工人
-farmed	8		vt. 耕种（farm的过去式与过去分词形式）
+farmed	2		vt. 耕种（farm的过去式与过去分词形式）	n. 农场, 农田	vt. 耕种	vi. 种田
 farmer	2	'fɑ:mә	n. 农夫, 农场主	[法] 农民, 农场主, 承包者
 farmer cheese	3	ˈfɑ:mə tʃi:z	农家干酪
 farmer's market	3		农夫市场	农贸市场
 farmeress	10	'fɑ:mɪəəs	n. 农人之妻, 农场女工
 farmerette	10	,fɑ:mә'ret	n. 农场女工, 耕种的妇女
 farmergeneral	10	'fɑ:mә'dʒenәrәl	n. (法国大革命前的) 包税人
-farmers	8		n. 农民（farmer的复数）
+farmers	2		n. 农民（farmer的复数）	n. 农夫, 农场主	[法] 农民, 农场主, 承包者
 farmery	10	'fɑ:mərɪ	n. 农场的庭园、建筑等	a. 如农夫的, 农夫一般的
 farmhand	8		n. 农场工人
 farmhouse	4	'fɑ:mhaus	n. 农舍
-farmhouses	10	ˈfɑ:mˌhaʊsiz	n. 农舍, 农场的主要住房( farmhouse的复数形式 )
-farming	3	'fɑ:miŋ	n. 农业, 耕作
+farmhouses	4	ˈfɑ:mˌhaʊsiz	n. 农舍, 农场的主要住房( farmhouse的复数形式 )
+farming	2	'fɑ:miŋ	n. 农业, 耕作
 farmisht	10	fɑ:'miʃt	a. <美俚>混乱的,糊涂的
 farmland	5	'fɑ:mlænd	n. 农田
-farmlands	10	'fɑ:mlændz	n. 农田, 耕地, 牧地( farmland的复数形式 )
-farms	8		n. 农场；庄园（farm的复数形式）
+farmlands	5	'fɑ:mlændz	n. 农田, 耕地, 牧地( farmland的复数形式 )
+farms	2		n. 农场；庄园（farm的复数形式）	n. 农场, 农田	vt. 耕种	vi. 种田
 farmstead	8	'fɑ:msted	n. 农场及其建筑物
 farmsteading	10	'fɑːmstedɪŋ	n. [英国英语]农场及其建筑物
 farmwife	10	'fɑ:mwaif	n. 农妇
 farmworker	8	fɑ:m'wɜ:kə	n. 农业工人, 雇农
-farmworkers	10	'fɑːmwɜːkə	n. 农业工人；雇农（等于farm hand）
+farmworkers	8	'fɑːmwɜːkə	n. 农业工人；雇农（等于farm hand）
 farmyard	6	'fɑ:mjɑ:d	n. 农家庭院
-farmyards	10	ˈfɑ:mˌjɑ:dz	n. 农家宅院( farmyard的复数形式 )
+farmyards	6	ˈfɑ:mˌjɑ:dz	n. 农家宅院( farmyard的复数形式 )	n. 农家庭院
 farnborough	7		n. 法恩伯勒
 farnesal	10	fɑ:'nesәl	法呢醛, 金合欢醛
 farnesol	10	'fɑ:ni,sәul	法呢醇, 金合欢醇
@@ -949,15 +949,15 @@ farrell	7	'færәl	n. 法雷尔（姓氏）
 farrer	9		法雷尔（人名）
 farrerol	10	'fɑ:rәrɔl	发热醇
 farrier	8	'færiә	n. 蹄铁匠, 兽医
-farriers	10	ˈfæriəz	n. 蹄铁匠( farrier的复数形式 ); 马医; 兽医; 骑兵中管理马匹（或钉马蹄铁）的下士
+farriers	8	ˈfæriəz	n. 蹄铁匠( farrier的复数形式 ); 马医; 兽医; 骑兵中管理马匹（或钉马蹄铁）的下士
 farriery	10	'færiәri	n. 蹄铁术, 蹄铁场, 马掌铺
 farrington	9		n. (Farrington)人名；(英、西)法林顿
 farringtonite	10	'fɑ:riŋtә,nait	磷镁石, 法磷顿石
 farrisite	10	'fɑ:risait	闪辉黄煌石
 farrow	8	'færәu	n. 一窝小猪, 猪的一胎
-farrowed	10	ˈfærəʊd	v. 产（小猪）( farrow的过去式和过去分词 )
-farrowing	10	'færəʊɪŋ	n. 产小猪	v. 产（小猪）( farrow的现在分词 )
-farrows	10	ˈfærəʊz	v. 产（小猪）( farrow的第三人称单数 )
+farrowed	8	ˈfærəʊd	v. 产（小猪）( farrow的过去式和过去分词 )
+farrowing	8	'færəʊɪŋ	n. 产小猪	v. 产（小猪）( farrow的现在分词 )
+farrows	8	ˈfærəʊz	v. 产（小猪）( farrow的第三人称单数 )
 farruca	10	fә'ru:kә	n. 法鲁卡舞( 西班牙安德鲁西亚地区的一种吉卜赛舞)
 farseeing	10	'fɑ:'si:iŋ	a. 看的远的, 目光远大的, 有远见的
 farsi	9	'fɑ:si	n. 波斯语
@@ -966,25 +966,25 @@ farsighted	8	'fɑ:'saitid	a. 能看到远处的, 有先见之明的, 远视的	[
 farsightedness	9		[医] 远视
 farsundite	10	'fɑ:sʌndait	淡花岗长岩
 fart	7	fɑ:t	n. 屁	vi. 放屁
-farted	10	fɑ:tid	v. <讳>放屁( fart的过去式和过去分词 )
-farther	5	'fɑ:ðә	a. 更远的, 进一步的	adv. 更远的, 此外, far的比较级
+farted	7	fɑ:tid	v. <讳>放屁( fart的过去式和过去分词 )
+farther	1	'fɑ:ðә	a. 更远的, 进一步的	adv. 更远的, 此外, far的比较级
 fartherer	10	'fɑːðə	a. far 的比较级,最高级 farthest；(距离、时间上)更远的, 较远的	adv. far 的比较级,最高级 farthest 1.(距离或时间)更远地,较远地 2.更加地,再往前地
 fartherland	10	ˊfaːðәlænd	n. 祖国
 farthermost	10	'fɑ:ðәmәust	a. 最远的
 farthest	8	'fɑ:ðist	a. 最远的, 最久的	adv. 最远, far的最高级
 farthing	7	'fɑ:ðiŋ	n. 法寻(1/4便士), 不值钱的东西
 farthingale	10	'fɑ:ðiŋgeil	n. 裙环, (用裙环撑开的)裙环裙
-farthings	10	ˈfɑ:ðɪŋz	n. <英>（英国过去的货币, 现已不用）四分之一便士( farthing的复数形式 ); 一点儿, 极少量
-farting	9	fɑ:tɪŋ	v. <讳>放屁( fart的现在分词 )
+farthings	7	ˈfɑ:ðɪŋz	n. <英>（英国过去的货币, 现已不用）四分之一便士( farthing的复数形式 ); 一点儿, 极少量
+farting	7	fɑ:tɪŋ	v. <讳>放屁( fart的现在分词 )	n. 屁	vi. 放屁
 fartlek	10	'fɑ:tlek	n. [体]法特莱克训练法(一种加速跑与慢跑交替进行的中长跑训练方法)
-farts	10	fɑ:ts	n. 讨厌的人( fart的名词复数 ); 令人厌烦的人; 蠢人	v. <讳>放屁( fart的第三人称单数 )
+farts	7	fɑ:ts	n. 讨厌的人( fart的名词复数 ); 令人厌烦的人; 蠢人	v. <讳>放屁( fart的第三人称单数 )
 farvitron	10	'fɑ:vitrɔn	线振质谱计
 fasces	10	'fæsi:z	n. (古罗马代表权威的)束棒
 fascet	10	'fɑ:set	(退火用)玻璃瓶夹具
 fascia	7	'feiʃiә	n. 带, 招牌	[医] 筋膜, 绷带
 fasciae	10	'fæʃɪi:	n. 饰带, 招牌; 带( fascia的名词复数 ); <医>绷带; （店门上的）招牌; <解>筋膜
 fascial	9		[医] 筋膜的
-fascias	10	ˈfæʃi:əz	n. 带( fascia的复数形式 ); <医>绷带; （店门上的）招牌; <解>筋膜
+fascias	7	ˈfæʃi:əz	n. 带( fascia的复数形式 ); <医>绷带; （店门上的）招牌; <解>筋膜
 fasciate	10	'fæʃieit	a. 用带子束住的
 fasciated	10	'fæʃieitid	a. 用带子束住的
 fasciation	10	,fæʃi'eiʃәn	n. 簇生, 扁化
@@ -998,13 +998,13 @@ fascicule	10	'fæsikju:l	n. 分册
 fasciculus	10	fә'sikjulәs	n. 小束, 纤维束, 分册	[医] 束
 fasciitis	9		[医] 筋膜炎
 fascinate	4	'fæsineit	vt. 令人入神, 使着迷	vi. 入迷
-fascinated	7		a. 着迷的；被深深吸引的
+fascinated	4		a. 着迷的；被深深吸引的
 fascinatedly	10	'fæsineitidli	adv. 出神地
-fascinates	10	ˈfæsineits	v. 使着迷, 使极感兴趣( fascinate的第三人称单数 ); 慑住…使动弹不得
+fascinates	4	ˈfæsineits	v. 使着迷, 使极感兴趣( fascinate的第三人称单数 ); 慑住…使动弹不得
 fascinating	3	'fæsineitiŋ	a. 迷人的, 吸引人的, 使人神魂颠倒的
 fascinatingly	9	'fæsɪneɪtɪŋlɪ	adv. 极有吸引力地; 迷人地
 fascination	4	.fæsi'neiʃәn	n. 令人着迷的事物, 入迷, 魅力
-fascinations	10	ˌfæsəˈneɪʃənz	n. 魅力( fascination的复数形式 ); 有魅力的东西; 迷恋; 陶醉
+fascinations	4	ˌfæsəˈneɪʃənz	n. 魅力( fascination的复数形式 ); 有魅力的东西; 迷恋; 陶醉
 fascinator	10	'fæsineitә	n. 迷人者, 网眼毛披巾
 fascinatress	10	'fæsineitrәs	n. 令人着迷的女人, 有魅力的女人
 fascine	10	fæ'si:n	n. 柴捆
@@ -1018,7 +1018,7 @@ fascisti	10	fæˊʃistiː	n. 法西斯党
 fascistic	9	fæ'ʃistik	a. (=fascist)法西斯主义的, 法西斯党的
 fascistization	10	fәʃistaiˊzeiʃәn	法西斯化
 fascistize	10	fә'ʃistaiz	vt.使法西斯化,使信仰法西斯主义
-fascists	10	ˈfæʃɪsts	n. 法西斯主义的支持者( fascist的复数形式 )
+fascists	5	ˈfæʃɪsts	n. 法西斯主义的支持者( fascist的复数形式 )
 fascitis	10	fә'saitis	(=fasciitis)[医]筋膜炎
 fasculation	10	fәskju'leiʃәn	缩聚
 faserserpentine	10	,fæsә'sә:pәntin	纤蛇纹石
@@ -1040,9 +1040,9 @@ fashion statement	2		时尚宣言（为引人注目而穿戴或拥有的奇装�
 fashion victim	2	ˈfæʃən ˈviktim	n. 时尚牺牲者
 fashionable	4	'fæʃәnәbl	a. 时髦的, 上流社会的, 流行的
 fashionably	7	'fæʃәnәbli	adv. 时髦地, 按照流行地
-fashioned	7		a. …式的
+fashioned	2		a. …式的
 fashioner	10	'fæʃәnә	n. 创造者, 裁缝
-fashioning	9	'fæʃәniŋ	[化] 精加工
+fashioning	2	'fæʃәniŋ	[化] 精加工
 fashionist	10	'fæʃnɪst	n. 提倡时尚者, 追随时行者
 fashionista	8	ˌfæʃnˈi:stə	n. 非常时髦的人
 fashionless	10	'fæʃənlɪs	a. 不时髦的；不成形的
@@ -1084,14 +1084,14 @@ fasten on	5		把...强加于, 纠缠, 集中于
 fasten oneself on	5		纠缠,紧抓不放,牢牢地固定在…
 fasten onto	5		纠缠,紧抓不放,牢牢地固定在…
 fasten up	5		拴紧,钉紧,扎牢
-fastened	10	ˈfɑ:sənd	v. （使两物）系牢( fasten的过去式和过去分词 ); 系紧; 使牢固; （使）关紧
+fastened	5	ˈfɑ:sənd	v. （使两物）系牢( fasten的过去式和过去分词 ); 系紧; 使牢固; （使）关紧
 fastener	7	'fɑ:sәnә	n. 结扎工, 使系牢之物	[化] 紧固零件
-fasteners	10	'fa:stnəz	n. 紧固件( fastener的复数形式 ); 结扎者; 钮扣; 拉链
-fastening	7	'fɑ:sәniŋ	n. 紧固件, 系结物
-fastenings	10	'fɑ:snɪŋz	n. （尤指衣服的）扣处, 扣法( fastening的复数形式 )
-fastens	10	ˈfɑ:sənz	v. （使两物）系牢( fasten的第三人称单数 ); 系紧; 使牢固; （使）关紧
-faster	3		[计] 加快
-fastest	4		a. 最快速的（far 的最高级）
+fasteners	7	'fa:stnəz	n. 紧固件( fastener的复数形式 ); 结扎者; 钮扣; 拉链
+fastening	5	'fɑ:sәniŋ	n. 紧固件, 系结物
+fastenings	5	'fɑ:snɪŋz	n. （尤指衣服的）扣处, 扣法( fastening的复数形式 )
+fastens	5	ˈfɑ:sənz	v. （使两物）系牢( fasten的第三人称单数 ); 系紧; 使牢固; （使）关紧
+faster	2		[计] 加快
+fastest	2		a. 最快速的（far 的最高级）	a. 快速的, 紧的	adv. 很快地, 紧紧地, 彻底地	n. 绝食, 斋戒
 fastfood	10	'fɑ:stfu:d	a. 速食的, 小吃的
 fasti	10	'fæsti, -tai	[pl. ] [拉](古罗马的)行事旧历, 岁时纪, 年代表
 fastian	10	'fæstiәn	棉布灯芯绒, 棉天鹅绒
@@ -1103,12 +1103,12 @@ fastigatum	10	,fæsti'^eitәm	顶核
 fastigiate	10	fæs'tidʒiit	a. 锥形的, 倾斜的
 fastigiated	10	fæ'stɪdʒɪət; -ɪeɪt	a. 倾斜的；锥形的；【植物学】(树枝)帚状的, 平行而起立的；有帚状树枝的
 fastigium	10	fæs'tidʒiәm	n. 尖顶, 屋脊, 高峰期	[医] 顶, 尖顶(解), 极度, 顶点(病)
-fasting	8	'fɑ:stiŋ	a. 禁食的	n. 禁食
+fasting	2	'fɑ:stiŋ	a. 禁食的	n. 禁食
 fastish	10	'fɑ:stiʃ	a. 尚快速的
 fastland	10	'fæst,lænd	高潮面以上的陆地(尤指靠近水边的高而干燥的陆地)
 fastnacht	10	'fɑ:ʃ,nɑ:kt	(=fasnacht)传统上在忏悔日吃的用酵面做的炸面圈
 fastness	8	'fɑ:stnis	n. 要塞, 巩固, 迅速	[医] 抗拒性
-fastnesses	10	ˈfæstnɪsiz	n. 牢固( fastness的复数形式 ); 固定; 要塞; 堡垒
+fastnesses	8	ˈfæstnɪsiz	n. 牢固( fastness的复数形式 ); 固定; 要塞; 堡垒
 fastpaced	10	'fɑːst'peɪst	adj. 充满活力的，生龙活虎的; 活跃的
 fastrack	10	fɑ:st'ræk	快速成功之路
 fastuous	10	'fæstʃuәs	a. 傲慢的, 炫耀的
@@ -1142,7 +1142,7 @@ fatal thread	4		生命线,命脉
 fatalism	7	'feitәlizm	n. 宿命论
 fatalist	9	'feitәlist	n. 宿命论者
 fatalistic	7	.feitә'listik	a. 宿命论的
-fatalities	10	feɪˈtælɪti:z	n. 恶性事故( fatality的名词复数 ); 死亡; 致命性; 命运
+fatalities	5	feɪˈtælɪti:z	n. 恶性事故( fatality的名词复数 ); 死亡; 致命性; 命运
 fatality	5	fә'tæliti	n. 不幸, 厄运, 致命性, 死亡者, 厄运, 天命
 fatalize	10	'feitәlaiz	vt. 使受命运支配
 fatally	6	'feitәli	adv. 致命地, 不幸地, 宿命地
@@ -1150,7 +1150,7 @@ fatalness	10	feɪtl'nes	n. 危险性, 致命性
 fatback	9	'fætbæk	n. 背部肥肉
 fatcat	10	'fætkæt	adj. [美国俚语]有财有势的; （因富裕或地位高而）自鸣得意的; 自命不凡的
 fate	3	feit	n. 命运, 运气	vt. 注定
-fated	7	'feitid	a. 宿命的, 命中注定的, 受命运支配的
+fated	3	'feitid	a. 宿命的, 命中注定的, 受命运支配的
 fateful	6	'feitful	a. 宿命的, 重大的, 决定性的
 fatefully	9	'feitfuli	adv. 宿命地, 决定性地
 fathead	9	'fæthed	n. 笨蛋, 呆子
@@ -1168,14 +1168,14 @@ father's day	3		n. 父亲节（每年六月份的第三个星期日）
 father-in-law	7	'fɑ:ðәrinlɔ:	n. 公公, 岳父
 fatherfucker	10	'fɑ:ðә,fʌkә(r)	n. <美俚><忌>畜生,杂种,讨厌鬼
 fatherhood	6	'fɑ:ðәhud	n. 父亲的身分, 父性, 父权, 父道
-fathering	9	ˈfɑ:ðərɪŋ	[医]父爱
+fathering	1	ˈfɑ:ðərɪŋ	[医]父爱
 fatherland	7	'fɑ:ðә'lænd	n. 祖国
-fatherlands	10	ˈfɑ:ðəˌlændz	n. 祖国( fatherland的复数形式 ); 祖国（指二战期间的德国）
+fatherlands	7	ˈfɑ:ðəˌlændz	n. 祖国( fatherland的复数形式 ); 祖国（指二战期间的德国）
 fatherless	7	'fɑ:ðәlis	a. 无父的	[法] 没有父亲的, 生父不明的
 fatherlike	10	'fɑ:ðәlɑik	a. 父亲般的	adv. 父亲般地
 fatherliness	10	'fɑ:ðәlinis	n. 父亲的慈爱
 fatherly	7	'fɑ:ðәli	a. 父亲的, 如父亲的, 慈爱的
-fathers	10	ˈfɑ:ðəz	n. 父亲( father的名词复数 ); 祖先; （尤指天主教和东正教的）神父; 天父
+fathers	1	ˈfɑ:ðəz	n. 父亲( father的名词复数 ); 祖先; （尤指天主教和东正教的）神父; 天父
 fathership	10	'fɑ:ðәʃip	n. 父亲的身分, 最老成员的身分, 父性
 fathogram	10	'fæðә^ræm	n. 回音测深仪纪录图, 水深图
 fathom	6	'fæðәm	n. 英寻(长度单位,合6英尺)	vt. 测量深度, 看穿, 彻底了解	vi. 测深
@@ -1185,7 +1185,7 @@ fathomed	10	ˈfæðəmd	v. 理解…的真意( fathom的过去式和过去分词
 fathometer	10	fæ'ðɒmitә	n. 音响测深仪
 fathoming	10	ˈfæðəmɪŋ	n. 测量	v. 理解…的真意( fathom的现在分词 ); 彻底了解; 弄清真相
 fathomless	8	'fæðәmlis	a. 深不可测的, 难理解的, 不可思议的
-fathoms	10	ˈfæðəmz	n. 英寻( fathom的名词复数 )	v. 理解…的真意( fathom的第三人称单数 ); 彻底了解; 弄清真相
+fathoms	6	ˈfæðəmz	n. 英寻( fathom的名词复数 )	v. 理解…的真意( fathom的第三人称单数 ); 彻底了解; 弄清真相
 fatidic	10	fә'tidik	a. 预言的, 有预言能力的
 fatidical	10	fә'tidikәl	a. 预言的, 有预言能力的
 fatigability	9	,fæti^ә'bilәti	[医] 易疲[劳]性
@@ -1194,30 +1194,30 @@ fatigue	4	fә'ti:g	n. 疲乏, 疲劳	vt. 使疲劳, 使心智衰弱	vi. 疲劳	a
 fatigue dress	4		工作服
 fatigue duty	4	fəˈti:ɡ ˈdju:ti	n. 劳动服务
 fatigue party	4	fəˈti:ɡ ˈpɑ:ti	n. 杂役队
-fatigued	8	fә'ti:ɡd	a. 疲乏的
+fatigued	4	fә'ti:ɡd	a. 疲乏的
 fatigueless	10	fә'ti:^lis	a. 不知疲劳的
-fatigues	10	fəˈti:ɡz	n. 疲劳( fatigue的名词复数 ); <军>杂役; 厌倦; （士兵穿的）工作服
-fatiguing	9		a. 使人劳累的
+fatigues	4	fəˈti:ɡz	n. 疲劳( fatigue的名词复数 ); <军>杂役; 厌倦; （士兵穿的）工作服
+fatiguing	4		a. 使人劳累的
 fatima	7	'fætimә	n. 法蒂玛（穆罕默德的女儿）
 fatimid	10	ˈfætəˌmɪd	n. 法蒂玛（穆罕墨德之女）王朝君主, 法蒂玛的后裔
 fatism	10	'fæt,zəm	n. 肥胖歧视，对胖子的歧视(或取笑)
 fatling	10	'fætliŋ	n. 肥畜
 fatlute	10	'fætlju:t	油泥
 fatness	8	'fætnis	n. 肥胖, 油腻	[医] 肥胖[症]
-fats	10	fæts	n. 育肥待上市的家畜；（食用的）动植物油（fat的复数）
+fats	2	fæts	n. 育肥待上市的家畜；（食用的）动植物油（fat的复数）
 fatso	9	'fætsәu	n. 胖子
 fatsos	10	ˈfætsəuz	n. 胖子，胖家伙（作称呼用，含贬意）( fatso的名词复数 )
 fatstock	10	fæts'tɒk	n. 肉畜, 肥畜
-fatted	9	'fætɪd	a. 肥胖的	v. （人或动物的身体）多脂肪的( fat的过去式和过去分词 ); 丰富的; 值钱的; 厚的
+fatted	2	'fætɪd	a. 肥胖的	v. （人或动物的身体）多脂肪的( fat的过去式和过去分词 ); 丰富的; 值钱的; 厚的
 fatten	6	'fætn	vi. 养肥	vt. 使肥胖
-fattened	9	ˈfætnd	v. 喂肥( fatten的过去式和过去分词 ); 养肥（牲畜）; 使（钱）增多; 使（公司）升值
+fattened	6	ˈfætnd	v. 喂肥( fatten的过去式和过去分词 ); 养肥（牲畜）; 使（钱）增多; 使（公司）升值
 fattener	10	'fætәnә(r)	n. 养肥禽畜的人
-fattening	8	'fætniŋ	a. 正被养肥的；用于养肥禽畜的
-fattens	10	ˈfætnz	v. 喂肥( fatten的第三人称单数 ); 养肥（牲畜）; 使（钱）增多; 使（公司）升值
-fatter	8	'fætә	a. 丰满的；胖的
-fatties	10	ˈfæti:z	n. <非正>（侮辱性用语）胖子( fatty的复数形式 )
+fattening	6	'fætniŋ	a. 正被养肥的；用于养肥禽畜的
+fattens	6	ˈfætnz	v. 喂肥( fatten的第三人称单数 ); 养肥（牲畜）; 使（钱）增多; 使（公司）升值
+fatter	2	'fætә	a. 丰满的；胖的
+fatties	5	ˈfæti:z	n. <非正>（侮辱性用语）胖子( fatty的复数形式 )
 fattiness	10	'fætinis	n. 脂肪, 脂肪质, 多脂肪
-fatting	10	'fætiŋ	去肠脂, 去内脏脂
+fatting	2	'fætiŋ	去肠脂, 去内脏脂
 fattish	10	'fætiʃ	a. 略胖的, 颇肥的
 fattist	10	'fætist	a. 歧视(或诋毁、取笑)胖人的	n. 歧视(或诋毁、取笑)胖人的人
 fattrels	10	'fætrilz	丝带梢, 丝带片
@@ -1234,7 +1234,7 @@ faubourg	10	'fәubuә^	n. 郊外, 近郊
 faucal	10	'fɒ:kәl	a. 咽门的
 fauces	10	'fɔ:si:z	n. 咽门	[医] 咽门
 faucet	5	'fɒ:sit	n. 龙头, 开关, 旋塞
-faucets	10	'fɔ:sɪts	n. <美>水龙头( faucet的复数形式 )
+faucets	5	'fɔ:sɪts	n. <美>水龙头( faucet的复数形式 )	n. 龙头, 开关, 旋塞
 faucial	10	'fɔ:ʃәl	a. 咽门的	[医] 咽门的
 faugh	10	fɒ:	interj. 呸
 fauischlamm	10	'fɔʃlәm	骸泥(湖底沉积)
@@ -1244,7 +1244,7 @@ faulds	9		n. (Faulds)人名；(英)福尔兹
 faulkner	7	'fɔ:knә	n. 福克纳（美国小说家, 曾获1949年诺贝尔文学奖）
 fault	3	fɒ:lt	n. 过错, 故障, 毛病	vt. 挑剔	vi. 产生断层, 弄错	[计] 故障
 faultage	10	'fɔ:ltidʒ	n. [地质]断层(集合称)
-faulted	9		a. 有缺点的；有毛病的
+faulted	3		a. 有缺点的；有毛病的
 faulter	10	fɔːlt; fɒlt	n. 过失, 失误, 欠缺；疏忽漏做(某事)；缺点, 毛病, 瑕疵；缺陷, 不足	vt. 挑剔, 找…的缺点, 责难, 责备；批评；非难：；做错, 在…中出错：	vi. 出差错, 犯错误：；【地质学】产生断层
 faultfinder	8	'fɒ:ltfaindә	n. 吹毛求疵的人
 faultfinding	10	'fɒ:ltfaindiŋ	n. 吹毛求疵的行为
@@ -1253,10 +1253,10 @@ faultier	10	ˊfɒːltiә	faulty的比较级
 faultiest	10	ˊfɒːltiist	faulty的最高级
 faultily	10	'fɒ:ltili	adv. 不完美地, 有缺点地
 faultiness	10	'fɒ:ltinis	n. 有过失, 不完善, 可指责
-faulting	9	'fɔ:ltiŋ	n. [地]断层作用；[地]断层错动；[电]故障
+faulting	3	'fɔ:ltiŋ	n. [地]断层作用；[地]断层错动；[电]故障
 faultless	7	'fɒ:ltlis	a. 完美的, 无缺点的	[化] 无故障的
 faultlessly	9	'fɒ:ltlisli	adv. 完美地, 无缺点地
-faults	10	fɔ:lts	n. 缺点( fault的名词复数 ); 毛病; 失误; 过失
+faults	3	fɔ:lts	n. 缺点( fault的名词复数 ); 毛病; 失误; 过失
 faulty	5	'fɒ:lti	a. 有过失的, 有缺点的, 不完美的, 应受责备的	[经] 缺点多的
 faun	8	fɒ:n	n. (半人半羊的)农牧神
 fauna	5	'fɒ:nә	n. 动物群	[医] 动物区系
@@ -1266,7 +1266,7 @@ faunist	10	'fɒ:nist	n. 动物区系研究者
 faunistic	10	fɔ:'nistik	a. 动物区系的
 faunizone	10	'fɔ:nә,zәun	动物群岩层带, 动物群带
 faunology	10	fɔ:'nɔlәdʒi	动物区系学, 动物地理学
-fauns	10	fɔ:nz	n. （罗马神话中半人半羊的）农牧神( faun的复数形式 )
+fauns	8	fɔ:nz	n. （罗马神话中半人半羊的）农牧神( faun的复数形式 )
 faure	9	fɔә	福尔(Francois FМlix, 1841-1899, 法国政治家, 1895-1899 为法国总统)
 fauserite	10	'fɔ:sә,rait	七水锰矾, 锰泻利盐
 faust	8	faust	n. 浮士德
@@ -1314,14 +1314,14 @@ favourability	10	ˌfeɪvərə'bɪlɪti	有利; 赞成
 favourable	4	'feivәrәbl	a. 有用的, 良好的, 赞成的, 顺利的	[医] 良好的, 顺利的
 favourableness	10	ˊfeivәrәblnis	n. 有利,顺利,如愿以偿
 favourably	5		adv. 顺利地；有利地；好意地（等于favorably）
-favoured	4	'feivәd	a. 受到优待的, 优惠的, 受优惠的, 有天赋的
-favoured by	4		烦请...面交
+favoured	3	'feivәd	a. 受到优待的, 优惠的, 受优惠的, 有天赋的
+favoured by	3		烦请...面交
 favourer	10	'feivәrә(r)	n. 宠爱者, 赞成者, 支持者
 favourite	3	'feivәrit	n. 喜欢的事物	a. 喜爱的, 宠爱的
 favourite son	3		得到本州支持的总统候选人, 在故乡受尊敬的人
-favourites	10	ˈfeivərits	n. 特别喜爱的人（或物）( favourite的复数形式 ); 竞赛中被认为会获胜的马、竞争者等
+favourites	3	ˈfeivərits	n. 特别喜爱的人（或物）( favourite的复数形式 ); 竞赛中被认为会获胜的马、竞争者等
 favouritism	7		n. 偏爱, 徇私, 宠信, 得宠, 偏袒
-favours	10	ˈfeivəz	n. 偏袒( favour的名词复数 ); 帮助; 魅力; 善行
+favours	3	ˈfeivəz	n. 偏袒( favour的名词复数 ); 帮助; 魅力; 善行
 favrile	10	fәv'ril	法夫赖尔(一种造型独特精妙、表面具有晕色的美国玻璃器皿)
 fawcett	7		n. 福西特（男子名）
 fawcettidine	10	fɔ:sit'aidin	佛石松碱
@@ -1329,31 +1329,31 @@ fawkes	7	'fɔ:ks	n. 福克斯（姓氏）
 fawley	9		n. (Fawley)人名；(英)福利
 fawn	7	fɒ:n	n. 小鹿	vi. 摇尾乞怜, 奉承
 fawn-coloured	10	'fɔ:nk'ʌləd	a. 淡黄褐色的
-fawned	10	fɔ:nd	v. （尤指狗等）跳过来往人身上蹭以示亲热( fawn的过去式和过去分词 ); 巴结; 讨好
+fawned	7	fɔ:nd	v. （尤指狗等）跳过来往人身上蹭以示亲热( fawn的过去式和过去分词 ); 巴结; 讨好
 fawner	10	'fɔ:nə	n. 乞怜者, 奉承者
-fawning	9	'fɔ:niŋ	a. 摇尾乞怜, 讨好, 奉承, 生(小鹿), 幼鹿, 小动物, 小山羊, 淡黄褐色, 浅黄褐色的
+fawning	7	'fɔ:niŋ	a. 摇尾乞怜, 讨好, 奉承, 生(小鹿), 幼鹿, 小动物, 小山羊, 淡黄褐色, 浅黄褐色的
 fawningly	10	'fɒ:niŋli	adv. 奉承地, 讨好地
-fawns	10	fɔ:nz	n. （未满一岁的）幼鹿( fawn的名词复数 ); 浅黄褐色; 乞怜者; 奉承者	v. （尤指狗等）跳过来往人身上蹭以示亲热( fawn的第三人称单数 ); 巴结; 讨好
+fawns	7	fɔ:nz	n. （未满一岁的）幼鹿( fawn的名词复数 ); 浅黄褐色; 乞怜者; 奉承者	v. （尤指狗等）跳过来往人身上蹭以示亲热( fawn的第三人称单数 ); 巴结; 讨好
 fawny	10	'fɔ:ni	a. 近鹿毛色的,近浅黄褐色的
 fawshmotron	10	fɔ:ʃ'mәutrɔn	微波筒谐振荡管
 fax	4	fæks	n. 传真	vt. 发传真	[计] 传真系统; 传真
 fax machine	4	fæks məˈʃi:n	传真机
 fax potato	4		懒得起身，宁愿把传真发到另一层楼的人
 fax-mail	10	'fæksm'eɪl	n. 传真邮件
-faxed	8	fækst	v. 传真传输( fax的过去式和过去分词 ); 传真（文档、信件等）
-faxes	10	'fæksɪz	n. 传真; 传真机( fax的名词复数 ); 传真文件	v. 传真传输( fax的第三人称单数 ); 传真（文档、信件等）
-faxing	10	fæksɪŋ	v. 传真传输( fax的现在分词 ); 传真（文档、信件等）
+faxed	4	fækst	v. 传真传输( fax的过去式和过去分词 ); 传真（文档、信件等）
+faxes	4	'fæksɪz	n. 传真; 传真机( fax的名词复数 ); 传真文件	v. 传真传输( fax的第三人称单数 ); 传真（文档、信件等）
+faxing	4	fæksɪŋ	v. 传真传输( fax的现在分词 ); 传真（文档、信件等）
 fay	7	fei	n. 小仙子	v. 接合
 fayalite	10	fai'ɑ:lait	n. 铁橄榄石
 faye	5		n. 法耶（女子名、姓氏）
-fayed	9		n. 法耶德（姓氏）
+fayed	7		n. 法耶德（姓氏）
 fayetta	10	fei'etә	丝毛交织薄呢
 faze	7	feiz	vt. 打扰, 折磨, 使狼狈
-fazed	10	feizd	v. 打扰, 使担忧, 烦扰( faze的过去式和过去分词 )
+fazed	7	feizd	v. 打扰, 使担忧, 烦扰( faze的过去式和过去分词 )
 fazeeq	10	'feizi:k	轻腌盐鱼
 fazenda	10	feɪ'zendə	n. 庄园，牧场
-fazes	10	feiziz	v. 打扰, 使担忧, 烦扰( faze的第三人称单数 )
-fazing	10	feizɪŋ	v. 打扰, 使担忧, 烦扰( faze的现在分词 )
+fazes	7	feiziz	v. 打扰, 使担忧, 烦扰( faze的第三人称单数 )
+fazing	7	feizɪŋ	v. 打扰, 使担忧, 烦扰( faze的现在分词 )
 fazotron	10	'fæzәutrɔn	相位加速器
 ]=])
 B("fb", [=[
@@ -1381,13 +1381,13 @@ fealty	8	'fi:әlti	n. 忠诚, 忠贞, 忠实
 fear	1	fiә	n. 恐怖, 害怕, 担心	v. 害怕, 恐惧, 为...担心, 敬畏
 fear for	1		为…而担心
 fear-stricken	10	fiə ˈstrɪkən	悚然而惧
-feared	7	fiəd	v. 畏惧( fear的过去式和过去分词 ); 为…忧虑（或担心、焦虑）; 敬畏（神等）; 感到害怕
+feared	1	fiəd	v. 畏惧( fear的过去式和过去分词 ); 为…忧虑（或担心、焦虑）; 敬畏（神等）; 感到害怕
 fearer	10	fiə	菲尔河(美国北卡罗来纳州东南部河流)；Cape 菲尔角(菲尔河河口的岬)
 fearful	4	'fiәful	a. 可怕的, 恐怕的, 担心的
 fearfulless	10	ˊfiәfulis	a. 大胆的,无畏的
 fearfully	7	'fiәfuli	adv. 颇, 可怕地, 非常地
 fearfulness	9	'fiәfulnis	n. 可怕, 厉害
-fearing	10	fiərɪŋ	v. 畏惧( fear的现在分词 ); 为…忧虑（或担心、焦虑）; 敬畏（神等）; 感到害怕
+fearing	1	fiərɪŋ	v. 畏惧( fear的现在分词 ); 为…忧虑（或担心、焦虑）; 敬畏（神等）; 感到害怕
 fearless	6	'fiәlis	a. 大胆的, 勇敢的, 无畏的
 fearlessly	8	'fɪələslɪ	adv. 无畏地, 大胆地
 fearlessness	8	'fɪələsnəs	n. 无畏, 勇敢
@@ -1406,11 +1406,11 @@ feast	4	fi:st	n. 宴会, 酒席, 享受, 节日	vt. 款待, 享乐, 请客	vi. �
 feast away	4		在欢宴中度过
 feast day	4	fi:st dei	n. 节日, 斋日, 宗教节日
 feast-or-famine	10	'fi:stɔ:rf'æmɪn	adj. 时富时贫的，时成时败的
-feasted	10	fiːst	vt. 享受；款待, 宴请	n. 筵席, 宴会；节日	vi. 享受；参加宴会
+feasted	4	fiːst	vt. 享受；款待, 宴请	n. 筵席, 宴会；节日	vi. 享受；参加宴会
 feaster	10	'fi:stə	欢宴者
 feastful	10	'fi:stfəl	a. 祝宴的, 过节的
-feasting	9		v. 享乐, 请客（feast的现在分词）；参加宴会
-feasts	10	fi:sts	n. 盛会( feast的名词复数 ); 宴会; 宗教节日; 使人欢快的事物（或活动）
+feasting	4		v. 享乐, 请客（feast的现在分词）；参加宴会
+feasts	4	fi:sts	n. 盛会( feast的名词复数 ); 宴会; 宗教节日; 使人欢快的事物（或活动）
 feat	5	fi:t	n. 壮举, 功绩, 技艺表演	a. 灵巧的, 合适的, 整洁的
 feather	4	'feðә	n. 羽毛	vi. 长羽毛	vt. 用羽毛装饰
 feather bed	4		羽毛铺盖
@@ -1418,17 +1418,17 @@ feather palm	4	ˈfeðə pɑ:m	羽叶棕榈
 feather-brain	10	'feðərbr'eɪn	n. 愚笨的人, 健忘的人
 feather-footed	10	-heeled	a. 脚步轻的
 featherbed	9	'feðәbed	vi. 担任闲职	vt. 使担任闲职	a. 担任闲职的
-featherbedding	10	'feðә,bediŋ	n. 额外雇工(指人为地增加雇员人数的做法)
-featherbeds	10	'feðəbed	vi. 担任闲职	vt. 使任闲职；以政府津贴资助	a. 任闲职的；要求限产超雇的
+featherbedding	9	'feðә,bediŋ	n. 额外雇工(指人为地增加雇员人数的做法)
+featherbeds	9	'feðəbed	vi. 担任闲职	vt. 使任闲职；以政府津贴资助	a. 任闲职的；要求限产超雇的
 featherbone	10	'feðәbәjn	n. <美>羽骨(用羽毛管或塑料制成的妇女胸衣的撑骨)
 featherbrain	10	'feðәbrein	n. 愚蠢的人, 轻浮的人
 featherbrained	10	'feðәbreind	a. 愚蠢的, 轻浮的
 feathercut	10	'feðәkʌt	n. (女子的)卷羽发型
-feathered	7	'feðәd	a. 有羽毛的, 羽状的, 用羽毛覆盖的
+feathered	4	'feðәd	a. 有羽毛的, 羽状的, 用羽毛覆盖的
 featheredge	10	'feðәredʒ	vt. 削薄...的边	n. 薄边
 featheredged	10	feð'əedʒd	a. 薄边的	v. 削薄…的边( featheredge的过去式和过去分词 )
 featheriness	10	'feðәrinis	n. 羽毛被覆状, 羽毛状
-feathering	9	'feðәriŋ	n. 羽毛, 十分轻快的弓法, 丛毛, 羽状物, 羽饰	[化] 釉上硫花
+feathering	4	'feðәriŋ	n. 羽毛, 十分轻快的弓法, 丛毛, 羽状物, 羽饰	[化] 釉上硫花
 featherless	9	'feðәlis	a. 无羽毛的
 featherlight	10	feðə'laɪt	a. 轻如羽毛的
 featherlike	10	'feðəlaɪk	a. 轻如羽毛的, 像羽毛的
@@ -1438,17 +1438,17 @@ featherstone	8		n. (Featherstone)人名；(英)费瑟斯通
 featherweight	8	'feðәweit	n. 非常轻的人或物, 不重要的人, 轻量级选手
 feathery	7	'feðәri	a. 生有羽毛的, 柔软如羽毛的
 featly	10	'fi:tli	a. 整洁的, 优美的	adv. 伶俐地
-feats	10	'fi:ts	n. 功绩, 伟业, 技艺( feat的复数形式 )
+feats	5	'fi:ts	n. 功绩, 伟业, 技艺( feat的复数形式 )
 feature	1	'fi:tʃә	n. 面孔的一部分(如眼、口等), 特征, 容貌, 特色, 特写	vt. 是...的特色, 特写, 放映	vi. 起重要作用	[计] 特性
 feature article	1		特写；专题文章；深度文章
 feature film	1	ˈfi:tʃə film	长片; 故事片, 剧情片
 feature-length	10	'fi:tʃә'leŋp	a. 长篇的
-featured	6	'fi:tʃәd	a. 面貌秀丽的, 被作为特色的
+featured	1	'fi:tʃәd	a. 面貌秀丽的, 被作为特色的
 featureless	7	'fi:tʃәlis	a. 无特色的, 平凡的
 featurely	10	'fi:tʃəlɪ	a. 英俊的, 美貌的
-features	8		n. 容貌；产品特点, 特征；嘴脸（feature的复数）
+features	1		n. 容貌；产品特点, 特征；嘴脸（feature的复数）
 featurette	10	,fi:tʃә'ret	n. 短故事片, 短艺术片
-featuring	10	ˈfi:tʃərɪŋ	feature的现在分词形式
+featuring	1	ˈfi:tʃərɪŋ	feature的现在分词形式	n. 面孔的一部分(如眼、口等), 特征, 容貌, 特色, 特写	vt. 是...的特色, 特写, 放映	vi. 起重要作用
 featurize	10	'fi:tʃәraiz	拍成特制(影)片
 feaze	10	fi:z, feiz	v. 困扰, 折磨
 feazed	10	fi:z	v. 折磨；困扰
@@ -1485,7 +1485,7 @@ fecund	8	'fi:kәnd	a. 生殖力旺盛的, 多产的, 丰饶的, 肥沃的
 fecundate	10	'fi:kәndeit	vt. 使多产, 使丰饶, 使受孕	[医] 使受孕, 使受精
 fecundation	10	.fi:kәn'deiʃәn	n. 受胎作用, 受胎, 受精	[医] 受孕, 受精
 fecundity	7	fi'kʌnditi	n. 多产, 丰饶, 肥沃, 繁殖力	[医] 生殖能, 生殖力
-fed	5	fed	feed的过去式和过去分词	[经] 联邦储备局
+fed	2	fed	feed的过去式和过去分词	[经] 联邦储备局
 fed-up	10	fed ʌp	厌倦
 fed-upness	10	'fed,ʌpnis	n. 过饱, 极度厌倦, 太饱
 fedai	10	,fedɑ:'ji:	n. 阿拉伯游击队队员
@@ -1514,10 +1514,10 @@ federally	5	'fedәrәli	adv. 同盟地, 联邦地, 联邦政府地
 federals	10	ˈfedərəlz	n. 联邦（制）的( federal的复数形式 ); 联邦政府的
 federate	9	'fedәrit	a. 同盟的, 联合的, 联邦制度下的	v. 公布联邦制, (使)联合, 同盟
 federated	7	'fɛdə,retɪd	a. 联邦的；联合的；结成同盟的	v. 结成同盟；按联邦制组织起来（federate的过去分词）
-federates	10	ˈfedərits	v. （使）结成联邦( federate的第三人称单数 )
-federating	10	ˈfedəritɪŋ	v. （使）结成联邦( federate的现在分词 )
+federates	9	ˈfedərits	v. （使）结成联邦( federate的第三人称单数 )
+federating	9	ˈfedəritɪŋ	v. （使）结成联邦( federate的现在分词 )
 federation	3	fedә'reiʃәn	n. 联邦, 联合, 联盟	[法] 联邦, 联盟, 联邦政府
-federations	10	ˌfedəˈreiʃənz	n. 联邦( federation的复数形式 ); 同盟; 联盟; 联合会
+federations	3	ˌfedəˈreiʃənz	n. 联邦( federation的复数形式 ); 同盟; 联盟; 联合会
 federative	9	'fedәrәtiv	a. 联合的, 联邦的, 联邦性的
 federatively	10	ˊfedәrәtivli	adv. 联合地;联邦地
 federico	8		n. 费德里科（人名）
@@ -1557,17 +1557,17 @@ feedback	3	'fi:dbæk	n. 反馈, 反应	[计] 反馈
 feedbag	10	'fi:dbæ^	n. 草料袋
 feeder	5	'fi:dә	n. 饲养者, 供给者, 奶瓶	[化] 给料器
 feederliner	10	'fi:dә,lanә(r)	n. (连接干线的)支线班机
-feeders	10	ˈfi:dəz	n. （动植物）进某种食物者( feeder的复数形式 ); 进料器; 供给装置; 鸟食罐
-feeding	5	'fi:diŋ	n. 饲养, 进料, 加料	a. 供给饲料的, 摄取食物的
+feeders	5	ˈfi:dəz	n. （动植物）进某种食物者( feeder的复数形式 ); 进料器; 供给装置; 鸟食罐
+feeding	2	'fi:diŋ	n. 饲养, 进料, 加料	a. 供给饲料的, 摄取食物的
 feeding-bottles	10	'fi:diŋbɔtl	n. 奶瓶
 feeding-ground	10	'fi:dɪŋɡr'aʊnd	n. 动物就食的地方
 feedlot	8	'fi:dlɒt	n. 饲育场
 feedstock	7	'fi:dstɔk	n. 原料
-feedstocks	10	'fiːdstɒk	n. 原料；给料（指供送入机器或加工厂的原料）
+feedstocks	7	'fiːdstɒk	n. 原料；给料（指供送入机器或加工厂的原料）
 feedstuff	9	'fi:dstʌf	n. 饲料
 feedthrough	9		[电] 馈穿
 feedwater	10	'fi:dwɔ:tә(r)	n. 给水
-feeing	10	fiː	n. 费用；酬金；小费	vt. 付费给……	n. (Fee)人名；(英、柬)菲
+feeing	2	fiː	n. 费用；酬金；小费	vt. 付费给……	n. (Fee)人名；(英、柬)菲
 feel	1	fi:l	vt. 感觉, 觉得, 触摸, 以为	vi. 有知觉, 摸索, 同情	n. 感觉, 觉得, 触摸
 feel a draft	3		感觉不受欢迎,受到冷遇
 feel about	1		到处摸索;同情,体谅
@@ -1592,7 +1592,7 @@ feel guilty for	3		因…感到内疚,对…感到有罪
 feel hate towards	2		对…感到憎恨,仇恨…
 feel inclined for	4		想要...
 feel like	1	fi:l laik	摸起来像是…, 有…的感觉; 想要…
-feel like doing	4		想要(做)...
+feel like doing	1		想要(做)...
 feel low	1		情绪不高
 feel mean	1		感到惭愧,感到内疚;感到不舒服,身体不适
 feel no pain	1		不觉得痛
@@ -1603,7 +1603,7 @@ feel pride in	3		对…感到骄傲
 feel prime	1		很神气,得意之极
 feel put about	1		感到烦恼
 feel regret for	3		对...感到后悔
-feel relieved at	4		对…感到宽慰
+feel relieved at	3		对…感到宽慰
 feel resentment at	4		对…不满
 feel right	1		感觉良好
 feel rotten	4		感到身体很不行
@@ -1627,7 +1627,7 @@ feel up to	1		觉得能担当
 feel with	1		同情,体谅
 feel-good	10	fi:l ɡud	phr. 愉悦感, 对未来的乐观态度（新闻用语）	a. （电影）令人愉悦的
 feeler	8	'fi:lә	n. 触角, 试探者, 试探手段
-feelers	10	ˈfi:ləz	n. （昆虫的）触须, 对他人观点或反应的试探( feeler的复数形式 )
+feelers	8	ˈfi:ləz	n. （昆虫的）触须, 对他人观点或反应的试探( feeler的复数形式 )
 feelie	10	'fi:li:	多感觉艺术品[物品], 多感觉宣传媒介(指同时可以看见形象, 闻到气味, 有时并能听见音响的艺术品)
 feeling	1	'fi:liŋ	n. 摸, 触觉, 知觉, 感觉, 情绪, 同情	a. 有同情心的, 有感觉的, 仁慈的, 动人的
 feelingful	10	ˊfiːliŋful	a. 充满感情的
@@ -1636,27 +1636,27 @@ feelingly	9		adv. 富于感情, 衷心, 富于同情心
 feels	@felt
 feelthy	10	'fi:lθi	a. <英俚>猥亵的,诲淫的
 feep	10	fi:p	n. (计算机终端发出的)尖笛声
-fees	8		n. 规费；费用（fee的复数）
-feet	8	fi:t	pl. 脚	n. 尺
+fees	2		n. 规费；费用（fee的复数）	n. 费用, 小费, 封地, 所有权	vt. 付费给
+feet	1	fi:t	pl. 脚	n. 尺
 feetfirst	10	'fi:t'f\\\\:st	adv. 脚先着地, 死
 feetham	8		n. (Feetham)人名；(英)菲瑟姆
-feets	10	fiːt	n. 脚（foot的复数形式）；尺；韵脚
+feets	1	fiːt	n. 脚（foot的复数形式）；尺；韵脚	pl. 脚	n. 尺
 feeze	10	'fi:z	vt. 猛撞
 fefe	10	'fifi	象皮病
 feh	10	fei	n. 希伯来语的第十七个字母(peh的异体)
 fei	8		abbr. 发射误差指示器（Firing Error Indicator）
 feigh	10	fei	铅矿尾矿
 feign	6	fein	vt. 假装, 装作	vi. 作假
-feigned	8	feind	a. 假的, 做作的, 捏造的	[法] 伪造的, 假装的, 虚构的
+feigned	6	feind	a. 假的, 做作的, 捏造的	[法] 伪造的, 假装的, 虚构的
 feignedly	10	'feinidli	adv. 假装地, 装聋作哑地
-feigning	10	feɪnɪŋ	v. 假装, 伪装( feign的现在分词 ); 捏造（借口、理由等）
-feigns	10	feɪnz	v. 假装, 伪装( feign的第三人称单数 ); 捏造（借口、理由等）
+feigning	6	feɪnɪŋ	v. 假装, 伪装( feign的现在分词 ); 捏造（借口、理由等）
+feigns	6	feɪnz	v. 假装, 伪装( feign的第三人称单数 ); 捏造（借口、理由等）
 feijoa	10	fei'dʒәjә	n. 费约果属植物, 费约果
 feinstein	9		范斯坦（人名）
 feint	8	feint	n. 伪装, 假装, 假托, 佯攻	vi. 装作, 假装, 佯攻	a. 假的, 虚饰的
-feinted	10	feɪntid	v. 佯攻, 声东击西( feint的过去式和过去分词 )
-feinting	10	'feɪntɪŋ	v. 佯攻, 声东击西( feint的现在分词 )
-feints	10	feɪnts	n. 佯攻( feint的名词复数 )	v. 佯攻, 声东击西( feint的第三人称单数 )
+feinted	8	feɪntid	v. 佯攻, 声东击西( feint的过去式和过去分词 )
+feinting	8	'feɪntɪŋ	v. 佯攻, 声东击西( feint的现在分词 )
+feints	8	feɪnts	n. 佯攻( feint的名词复数 )	v. 佯攻, 声东击西( feint的第三人称单数 )
 feirie	10	'fiәri	a. <苏格兰>灵活的, 健壮的
 feis	10	feʃ	(爱尔兰或其它地方的爱尔兰裔人一年一度的)文化艺术节
 feist	10	faist	n. 小狗
@@ -1676,42 +1676,42 @@ felice	9	fә'li:s	n. 菲利斯（等于Felicia, Félice）
 felicia	10	fә'lisiә	n. 费利西亚（女子名）
 felicific	10	.fi:li'sifik	a. 带来幸福的
 felicitate	8	fә'lisiteit	vt. 庆祝, 庆贺
-felicitated	10	fɪˈlɪsɪˌteɪtid	v. 向…致贺, 为…庆幸( felicitate的过去式和过去分词 )
-felicitates	10	fɪˈlɪsɪˌteɪts	v. 向…致贺, 为…庆幸( felicitate的第三人称单数 )
-felicitating	10	fɪˈlɪsɪˌteɪtɪŋ	v. 向…致贺, 为…庆幸( felicitate的现在分词 )
+felicitated	8	fɪˈlɪsɪˌteɪtid	v. 向…致贺, 为…庆幸( felicitate的过去式和过去分词 )
+felicitates	8	fɪˈlɪsɪˌteɪts	v. 向…致贺, 为…庆幸( felicitate的第三人称单数 )
+felicitating	8	fɪˈlɪsɪˌteɪtɪŋ	v. 向…致贺, 为…庆幸( felicitate的现在分词 )
 felicitation	10	fәlisi'teiʃ(ә)n	n. 祝贺, 祝词
 felicitations	10	fə,lisi'teiʃən	n. 祝贺；庆祝；庆贺
 felicitator	10	fə'lɪsɪteɪtə	n. 祝贺者
-felicities	10	fɪˈlɪsɪti:z	n. 幸福( felicity的名词复数 ); 恰当, 妥帖
+felicities	5	fɪˈlɪsɪti:z	n. 幸福( felicity的名词复数 ); 恰当, 妥帖
 felicitous	8	fә'lisitәs	a. 巧妙的, 极为适当的, 善于措辞的, 可喜的
 felicitously	9	fə'lɪsɪtəslɪ	adv. 恰当地, 适切地
 felicitousness	10	fə'lɪsɪtəsnəs	n. 恰当; 贴切; 适合
 felicity	5	fә'lisiti	n. 快乐, 幸福, 幸运
 felid	10	'fi:lid	n. 猫科动物, 猫
 feline	7	'fi:lain	a. 猫的, 猫科的, 猫一样的	n. 猫, 猫科动物
-felines	10	ˈfi:ˌlaɪnz	n. 猫科动物( feline的复数形式 )
+felines	7	ˈfi:ˌlaɪnz	n. 猫科动物( feline的复数形式 )	a. 猫的, 猫科的, 猫一样的	n. 猫, 猫科动物
 felinine	10	'fi:lini:n	猫尿氨酸, S-[3 -羟基-1, 1-二甲(基)丙基]半胱氨酸
 felinity	10	fi'liniti	n. 猫的特性
 felipe	5		n. (Felipe)人名；(西、葡、罗)费莉佩(女名), 费利佩
 felis	10	'fi:lis	猫属; [人名] 费利斯
 felix	5	'fi:liks	n. 菲力克斯（男子名）；费力克斯制导炸弹
 felixstowe	7		n. 费力克斯托港（英国最大集装箱港）
-fell	5	fel	vt. 击倒	n. 一季所伐的木材, 折缝	a. 凶猛的, 可怕的	fall的过去式
+fell	1	fel	vt. 击倒	n. 一季所伐的木材, 折缝	a. 凶猛的, 可怕的	fall的过去式
 fella	5	felә	n. 小伙子；[俚]伙伴, 伙计
 fellable	10	'feleɪbl	a. 适于砍倒的, 可击倒的
 fellagha	10	fә'lɑ:^ә	n. ( 阿尔及利亚或突尼斯在法国统治时期争取民族独立的)穆斯林游击队战士
 fellah	9	'felә	n. 阿拉伯国家的农夫, 砍伐量
 fellaheen	10	ˊfelәhiːn	fellah的复数形
 fellahin	10	fe'ləhi:n	n. 阿拉伯国家的农夫, 砍伐量( fellah的名词复数 )
-fellas	10	ˈfeləz	n. 伙计们, 小伙子们; <俚>伙伴, 伙计, 小伙子( fella的复数形式 )
+fellas	5	ˈfeləz	n. 伙计们, 小伙子们; <俚>伙伴, 伙计, 小伙子( fella的复数形式 )
 fellate	9	'feleit,fә'leit	v. 吮吸(…的)阴茎,(与…)口交
 fellatio	8	fi'leiʃiәu	n. 吮吸阴茎；口交
 fellator	10	'feleɪtə	n. 含阳者, 舐阳者
-felled	8	feld	v. 砍倒, 打倒( fell的过去式 ); 砍倒, 打倒( fell的过去式和过去分词 ); 来临; 成为
+felled	1	feld	v. 砍倒, 打倒( fell的过去式 ); 砍倒, 打倒( fell的过去式和过去分词 ); 来临; 成为
 feller	7	'felә	n. 伐木者, 伐木机, 平缝工, 平缝装置, 接缝工, (非正式)伙伴, (非正式)家伙
 fellies	10	ˈfeliz	n. 外轮, 轮圈( felly的名词复数 )
 fellifluous	10	,feli'fluәs	胆汁溢流的
-felling	8	'feliŋ	n. 二重接缝, 咬口折缝；伐木
+felling	1	'feliŋ	n. 二重接缝, 咬口折缝；伐木
 fellmonger	10	'felmʌŋgә	n. 毛皮商, 去毛匠
 fellmongering	10	fel'mʌŋɡərɪŋ	生皮去毛, 去毛业
 fellmongery	10	fel'mʌŋɡərɪ	去毛皮商行
@@ -1738,16 +1738,16 @@ fellowmen	10	'felәu'men	n. 同胞
 fellowship	4	'felәuʃip	n. 伙伴关系, 共同参与, 团体, 奖学金, 友谊	[经] 合伙关系, 研究员薪金, 研究员基金
 fellowshiped	10	'felə(ʊ)ʃɪp	n. 友谊；奖学金；研究员职位
 fellowshiping	10	'felə(ʊ)ʃɪp	n. 友谊；奖学金；研究员职位
-fellowships	10	'feləʊʃɪps	n. 团体( fellowship的复数形式 ); 研究员职位; 伙伴关系; 学术奖金
-fells	10	felz	v. 砍倒, 打倒( fell的第三人称单数 ); 有叶的, 覆有叶的( foliate的过去式和过去分词 ); 来临; 成为
+fellowships	4	'feləʊʃɪps	n. 团体( fellowship的复数形式 ); 研究员职位; 伙伴关系; 学术奖金
+fells	1	felz	v. 砍倒, 打倒( fell的第三人称单数 ); 有叶的, 覆有叶的( foliate的过去式和过去分词 ); 来临; 成为
 felly	10	'feli	n. 轮缘
 felo-de-se	10	'fi:lәudi'si:, 'felәu-	n. 自杀者, (单)自杀	[医] 自杀者
 felon	6	'felәn	n. 重罪犯, 恶棍, 瘭疽	[医] 瘭疽, 指头脓炎
-felonies	10	ˈfeləni:z	n. <律>重罪( felony的名词复数 )
+felonies	5	ˈfeləni:z	n. <律>重罪( felony的名词复数 )
 felonious	8	fә'lәunjәs	a. 凶恶的, 极恶的, 重罪的
 feloniously	10	fiˊlounjәsli	adv. 兇恶地;重罪地
 felonry	10	'felәnri	n. 重罪犯	[法] 重罪犯, 全体犯人
-felons	10	ˈfelənz	n. 重罪犯( felon的复数形式 ); 瘭疽; 甲沟炎; 指头脓炎
+felons	6	ˈfelənz	n. 重罪犯( felon的复数形式 ); 瘭疽; 甲沟炎; 指头脓炎
 felony	5	'felәni	n. 重罪	[法] 重罪, 重刑罪
 fels	10	fels	(pl. falus) (=fals)费尔斯(一种阿拉伯铜币)
 felsenmeer	10	'felsәn,miә	残积碎屑, 石海
@@ -1759,10 +1759,10 @@ felsophyric	10	felsә'fairik	隐晶基斑状的
 felspar	10	'felspɑ:	n. 长石
 felspathic	10	fel'spæθik	a. (=feldspathic)长石的, 像长石的
 felstone	10	'felstәun	n. (=felsite)[矿]霏细岩
-felt	6	felt	n. 毛毯, 毡	vt. 制毡, 使粘结	vi. 粘结	feel的过去式和过去分词
+felt	1	felt	n. 毛毯, 毡	vt. 制毡, 使粘结	vi. 粘结	feel的过去式和过去分词
 felt-lined	10	'feltl'aɪnd	毛垫毡
 felt-tip	10	'feltt'ɪp	n. 毛毡笔；毡头笔
-felted	9	'feltid	a. 毡制的, 粘结起来的, 用毡覆盖的, 制成毡的
+felted	1	'feltid	a. 毡制的, 粘结起来的, 用毡覆盖的, 制成毡的
 felter	10	'feltər	制毡工
 feltham	8		n. (Feltham)人名；(英)费尔特姆
 felting	10	'feltiŋ	n. 毡呢, 制毡(过程), 制毡材料	[化] 缩绒
@@ -1775,7 +1775,7 @@ female body	2		女性身体
 female horse	2	ˈfi:meil hɔ:s	雌马
 female parent	2	ˈfi:meil ˈpɛərənt	母本
 femaleness	8	'fi:meɪlnes	女性特征, 女性特征女子本性
-females	10	'fi:meɪlz	n. 雌性动物( female的复数形式 ); 女人
+females	2	'fi:meɪlz	n. 雌性动物( female的复数形式 ); 女人
 feme	10	fem. fi:m	n. 妻, 女人	[法] 女子, 妇人, 妻子
 femerell	10	'femәrәl	屋顶天窗, 屋顶通风口
 femic	10	'femik	铁镁质的
@@ -1795,17 +1795,17 @@ feminise	10	'feminaiz	vt. 使女性化, 女性化, 使带女子气
 feminism	5	'feminizm	n. 女权主义, 男女平等主义	[医] 男子女性
 feminist	4	'feminist	n. 男女平等主义者
 feministic	10	'femɪnɪstɪk	a. 主张男女平等的, 女权运动的
-feminists	10	ˈfeminists	n. 男女平等主义者, 女权扩张论者( feminist的复数形式 )
+feminists	4	ˈfeminists	n. 男女平等主义者, 女权扩张论者( feminist的复数形式 )
 feminity	10	fi'miniti	n. 女性气质, 温柔
 feminization	8		[医] 女性化(指男子)
 feminize	8	'feminaiz	vi. 女性化	vt. 具有女性风度, 使女性化
 feminized	8	ˈfeminaizd	v. 使女性化, 女性化( feminize的过去式和过去分词 )
-feminizes	10	ˈfeminaiziz	v. 使女性化, 女性化( feminize的第三人称单数 )
-feminizing	10	ˈfeminaizɪŋ	v. 使女性化, 女性化( feminize的现在分词 )
+feminizes	8	ˈfeminaiziz	v. 使女性化, 女性化( feminize的第三人称单数 )
+feminizing	8	ˈfeminaizɪŋ	v. 使女性化, 女性化( feminize的现在分词 )
 feminonucleus	10	,feminә'nju:kliәs	雌性原核
 femm	10	'fem	abbr. femminile (Italian=feminine) （意大利语）妇女（似）的; 娇柔的; 阴性的; 女性的
 femme	6	fem	n. 妻子, (美)(非正式)女子	[法] 妻子, 妇女
-femmes	10	femz	n. [法俚]女同性恋者；[法俚]妻子（femme的复数形式）
+femmes	6	femz	n. [法俚]女同性恋者；[法俚]妻子（femme的复数形式）
 femora	10	'femәrә	n. 腿节
 femoral	7	'femәrәl	a. 大腿骨的, 大腿的	[医] 股骨的, 股的
 femoralis	10	,femә'reilis	股间肌
@@ -1819,7 +1819,7 @@ femtometre	10	femtə'mɪtə	非姆托米
 femtosecond	9	fem'təʊsi:kənd	n. 毫微微秒
 femtowatt	10	'femtәwɔt	毫微微瓦(特)
 femur	7	'fi:mә	n. 大腿骨, (昆虫的)腿节	[医] 股骨, 股
-femurs	10	ˈfi:məz	n. 股骨( femur的复数形式 )
+femurs	7	ˈfi:məz	n. 股骨( femur的复数形式 )	n. 大腿骨, (昆虫的)腿节	[医] 股骨, 股
 fen	5	fen	n. 沼泽, 沼池
 fenac	10	'fenæk	伐草克
 fenagle	10	fә'nei^l	v. (finagle 的变体)诈欺, 欺骗
@@ -1842,12 +1842,12 @@ fence with	3		搪塞, 回避
 fence-mending	10	'fens'mendiŋ	a. 复交的
 fence-sitter	10	'fens,sitә(r)	n. 骑墙派
 fence-sitting	10	'fens,sitiŋ	n. 中立政策,骑墙
-fenced	8	fenst	v. 围以栅栏( fence的过去式和过去分词 ); 搪塞; 支吾; 回避
+fenced	3	fenst	v. 围以栅栏( fence的过去式和过去分词 ); 搪塞; 支吾; 回避
 fenceless	10	'fenslis	a. 无围栏的
 fencelessness	10	fens'ləsnəs	n. 没有围墙
 fencer	8	'fensә	n. 剑术师, 剑术家, 篱笆匠
 fencerow	9	fens'rəʊ	篱笆占据的土地
-fences	10	fensiz	n. 栅栏( fence的名词复数 ); （障碍赛马中的）障碍物; 买卖赃物者; 击剑（术）	v. 围以栅栏( fence的第三人称单数 ); 搪塞; 支吾; 回避
+fences	3	fensiz	n. 栅栏( fence的名词复数 ); （障碍赛马中的）障碍物; 买卖赃物者; 击剑（术）	v. 围以栅栏( fence的第三人称单数 ); 搪塞; 支吾; 回避
 fenchane	10	'fentʃein	葑烷, 小茴香烷
 fenchanol	10	'fenkәnɔl	(=fenchyl alcohol)葑醇, 小茴香醇
 fenchanone	10	'fenkәnәun	葑酮, 小茴香酮
@@ -1861,16 +1861,16 @@ fenchoxime	10	fen'kɔksaim	(=fenchone oxime)葑肟, 葑酮肟
 fenchyl	10	'fenkil	葑基
 fenchylchloride	10	,fenkil'klɔ:raid	葑基氯
 fencible	10	'fensәbl	a. 可防卫的	n. 国防兵
-fencing	5	'fensiŋ	n. 围墙, 剑术	[法] 围栏, 买卖赃物, 辩论
+fencing	3	'fensiŋ	n. 围墙, 剑术	[法] 围栏, 买卖赃物, 辩论
 fend	5	fend	vt. 击退, 保护, 供养
-fended	10	fendid	v. 独立生活, 照料自己( fend的过去式和过去分词 ); 挡开, 避开
+fended	5	fendid	v. 独立生活, 照料自己( fend的过去式和过去分词 ); 挡开, 避开
 fender	5	'fendә	n. 防卫物, 挡泥板
 fender-bender	10	'fendərb'endər	n. [美][口]小车祸，擦撞
 fendering	10	'fendәriŋ	防护物
-fenders	10	ˈfendəz	n. 壁炉挡板( fender的复数形式 ); 挡泥板
+fenders	5	ˈfendəz	n. 壁炉挡板( fender的复数形式 ); 挡泥板
 fendi	10	fendɪ	n. 意大利服装名牌：芬迪
-fending	10	fendɪŋ	v. 独立生活, 照料自己( fend的现在分词 ); 挡开, 避开
-fends	10	fendz	v. 独立生活, 照料自己( fend的第三人称单数 ); 挡开, 避开
+fending	5	fendɪŋ	v. 独立生活, 照料自己( fend的现在分词 ); 挡开, 避开
+fends	5	fendz	v. 独立生活, 照料自己( fend的第三人称单数 ); 挡开, 避开
 feneration	10	,fenә'reiʃәn	n. 高利贷
 fenestella	10	.feni'stelә	n. 小窗, 小窗洞
 fenestellae	10	fenisˊteliː	fenestella的复数
@@ -1907,7 +1907,7 @@ fenoprop	10	'fenәprɔp	[有化]2, 4, 5-涕丙酸
 fenormone	10	'fenәmәun	三氯苯氧基丙酸
 fenozaflor	10	fenә'zæflɔ:	抗螨唑
 fenpentadiol	10	fenpin'tædiәul	氯苯已基戊二醇
-fens	10	fenz	n. （尤指英格兰东部的）沼泽地带( fen的复数形式 )
+fens	5	fenz	n. （尤指英格兰东部的）沼泽地带( fen的复数形式 )
 fenson	10	'fensәn	[有化]除螨酯
 fensulfothion	10	,fen,sʌl'fәuθiɔn	[有化]丰索磷
 fent	10	fent	打样
@@ -1970,17 +1970,17 @@ fermentative	10	fә:'mentәtiv	a. 发酵的	[医] 发酵的
 fermented	7	fəˈmentid	v. （使）发酵( ferment的过去式和过去分词 ); （使）激动; 骚动; 骚扰
 fermentemia	10	,fә:men'ti:miә	酶血症
 fermenter	9	fә:'mentә	[化] 发酵罐; 发酵器
-fermenting	9	fəˈmentɪŋ	v. （使）发酵( ferment的现在分词 ); （使）激动; 骚动; 骚扰
+fermenting	7	fəˈmentɪŋ	v. （使）发酵( ferment的现在分词 ); （使）激动; 骚动; 骚扰
 fermentive	10	fә:'mentiv	a. 有发酵力的, 促起发酵的
 fermentology	10	fә:mәn'tɔlәdʒi	发酵(工艺)学
 fermentor	10	'fә:mәntә	n. 发酵桶,发酵罐
-ferments	10	fəˈments	n. 酵素( ferment的名词复数 ); 激动; 骚动; 动荡	v. （使）发酵( ferment的第三人称单数 ); （使）激动; 骚动; 骚扰
+ferments	7	fəˈments	n. 酵素( ferment的名词复数 ); 激动; 骚动; 动荡	v. （使）发酵( ferment的第三人称单数 ); （使）激动; 骚动; 骚扰
 fermentum	10	fә:'mentәm	<拉>n.[宗](中世纪教会中主教留给神父作弥撒时用的)一份圣饼
 fermet	10	'fә:met	非梅特镍铬钢
 fermicidin	10	,fә:mi'saidin	杀酵菌素
 fermiere	10	fә:'maiә	农妇杰作食品
 fermion	9	'fә:miɔn	[化] 费米子
-fermions	10	'fɜːmɪɒn	n. 费密子（费密系统的粒子）
+fermions	9	'fɜːmɪɒn	n. 费密子（费密系统的粒子）
 fermitron	10	'fә:mitrәn	(微波)场射管
 fermium	10	'fєәmiәm	n. 镄	[化] 镄
 fermorite	10	'fә:mә,rait	锶磷灰石
@@ -2021,9 +2021,9 @@ ferrero	9		n. 费列罗（全球第四大巧克力制造商）
 ferrers	9		n. (Ferrers)人名；(英)费勒斯
 ferret	5	'ferit	n. 白鼬, 雪貂, 侦探	vt. 用雪貂打猎, 搜出, 驱出	vi. 搜索
 ferrete	8		n. (Ferrete)人名；(西)费雷特
-ferreted	10	ˈferɪtid	v. 搜寻( ferret的过去式和过去分词 ); 搜索出; 到处搜寻; 用雪貂猎鼠
-ferreting	10	'ferɪtɪŋ	v. 搜寻( ferret的现在分词 ); 搜索出; 到处搜寻; 用雪貂猎鼠
-ferrets	10	ˈferɪts	n. 雪貂, 白鼬( ferret的名词复数 ); （经常性的）搜索者	v. 搜寻( ferret的第三人称单数 ); 搜索出; 到处搜寻; 用雪貂猎鼠
+ferreted	8	ˈferɪtid	v. 搜寻( ferret的过去式和过去分词 ); 搜索出; 到处搜寻; 用雪貂猎鼠
+ferreting	8	'ferɪtɪŋ	v. 搜寻( ferret的现在分词 ); 搜索出; 到处搜寻; 用雪貂猎鼠
+ferrets	5	ˈferɪts	n. 雪貂, 白鼬( ferret的名词复数 ); （经常性的）搜索者	v. 搜寻( ferret的第三人称单数 ); 搜索出; 到处搜寻; 用雪貂猎鼠
 ferrety	10	'ferәti	a. 雪貂似的, 爱窥探的, 搜索者般的
 ferriage	10	'feriidʒ	n. 摆渡, 摆渡费, 摆渡业	[法] 摆渡, 摆渡业
 ferriamphibole	10	,feri'æmfibәul	高铁闪石
@@ -2036,11 +2036,11 @@ ferricyanic	10	feri'saiәnik	高铁氰化的
 ferricyanide	10	,feri'saiәnaid	n. 铁氰化物	[医] 高铁氰化物
 ferricytochrome	10	,feri'saitәkrәum	亚铁细胞色素
 ferridextran	10	feri'dekstrәn	铁葡聚糖
-ferried	10	ˈferid	v. 运送( ferry的过去式和过去分词 ); （乘渡船）渡过（河等）; 渡运飞机; 摆渡, 用（渡）船渡, （船）来往行驶
+ferried	4	ˈferid	v. 运送( ferry的过去式和过去分词 ); （乘渡船）渡过（河等）; 渡运飞机; 摆渡, 用（渡）船渡, （船）来往行驶
 ferrielectric	10	,ferii'lektrik	亚铁电的
 ferrier	8		n. (Ferrier)人名；(意)费列尔；(英)费里尔；(法、苏里)费里埃
 ferrierite	10	'feri:rait	镁碱沸石
-ferries	8	ˈferiz	n. 渡船( ferry的名词复数 ); 渡口; 摆渡; 飞机渡运	v. 运送( ferry的第三人称单数 ); （乘渡船）渡过（河等）; 渡运飞机; 摆渡, 用（渡）船渡, （船）来往行驶
+ferries	4	ˈferiz	n. 渡船( ferry的名词复数 ); 渡口; 摆渡; 飞机渡运	v. 运送( ferry的第三人称单数 ); （乘渡船）渡过（河等）; 渡运飞机; 摆渡, 用（渡）船渡, （船）来往行驶
 ferriferous	10	fe'rifәrәs	a. 含铁的
 ferriheme	10	'ferihi:m	高铁血红素, 高铁原卟啉
 ferrihemoglobin	10	,ferihi:mә'^lәubin	高铁血红蛋白
@@ -2146,14 +2146,14 @@ ferruginosity	10	fe,ru:dʒi'nɔsiti	含铁性
 ferruginous	10	fe'ru:dʒinәs	a. 铁的, 含铁的, 铁锈的	[医] 含铁的, 铁锈色的
 ferrule	9	'ferәl	n. 金属手杖, 金属环, 套圈	vt. 装以金属箍
 ferruled	10	ˈferu:ld	v. 装以金属铁( ferrule的过去式和过去分词 )
-ferrules	10	ˈferu:lz	n. （棍棒顶端等的）金属箍, 金属环, 套圈( ferrule的复数形式 )
+ferrules	9	ˈferu:lz	n. （棍棒顶端等的）金属箍, 金属环, 套圈( ferrule的复数形式 )
 ferrum	10	'ferәm	<拉>n.[化]铁
 ferry	4	'feri	n. 渡船, 渡口	[法] 摆渡营业权, 轮渡
 ferry boat	4	ˈferi bəut	渡船, 渡轮
 ferry-boat	10	'feri:b'əʊt	摆渡
 ferryboat	8	'feribәjt	n. 渡船
-ferryboats	10	ˈferibəuts	n. 渡船, 渡轮( ferryboat的复数形式 )
-ferrying	10	ˈferiŋ	v. 运送( ferry的现在分词 ); （乘渡船）渡过（河等）; 渡运飞机; 摆渡, 用（渡）船渡, （船）来往行驶
+ferryboats	8	ˈferibəuts	n. 渡船, 渡轮( ferryboat的复数形式 )
+ferrying	4	ˈferiŋ	v. 运送( ferry的现在分词 ); （乘渡船）渡过（河等）; 渡运飞机; 摆渡, 用（渡）船渡, （船）来往行驶
 ferryman	9	'ferimәn	n. 渡船工人
 fersmite	10	'fә:zmait	铌钙矿
 fertile	5	'fә:tail	a. 可繁殖的, 肥沃的, 生产多的	[医] 能生育的
@@ -2161,19 +2161,19 @@ fertile crescent	5		肥沃月湾（一古代农业地区）；中东的阿拉伯
 fertilisable	10	'f\\\\:tilaizәbl	a. <主英>=fertilizable
 fertilisation	7	,f\\\\:tilai'zeiʃən;-li'z-	n. <主英>=fertilization
 fertilise	7	'f\\\\:tilaiz	vt. 使肥沃, 施肥于, 使多产, 使丰富, 使受精
-fertilised	9	'fə:tilaiz	vt. 使受精；施肥于；使肥沃
+fertilised	7	'fə:tilaiz	vt. 使受精；施肥于；使肥沃
 fertiliser	5	'fә:tilaizә	[化] 肥料
-fertilisers	10	'fɜːtɪlaɪsə	n. 化肥（等于fertilizer）
+fertilisers	5	'fɜːtɪlaɪsə	n. 化肥（等于fertilizer）
 fertility	4	fә'tiliti	n. 肥沃, 丰饶, 生产力	[医] 生育力
 fertilizable	10	'f\\\\:tilaizәbl	a. 可施肥的, 可受精的
 fertilization	6	.fә:tilai'zeiʃәn	n. 使肥沃, 土地肥沃法, 施肥	[医] 受精, 授精
 fertilize	6	'fә:tilaiz	vt. 施肥, 使丰饶, 使受精
-fertilized	7		n. 已受精的
+fertilized	6		n. 已受精的
 fertilizer	4	'fә:tilaizә	n. 肥料, 促进发展者, 受精媒介物	[化] 肥料
-fertilizers	10	'fɜ:təlaɪzəz	n. 肥料, 化肥( fertilizer的复数形式 )
-fertilizes	10	ˈfɜ:tlˌaɪziz	n. 施肥( fertilize的名词复数 )	v. 施肥( fertilize的第三人称单数 )
+fertilizers	4	'fɜ:təlaɪzəz	n. 肥料, 化肥( fertilizer的复数形式 )
+fertilizes	6	ˈfɜ:tlˌaɪziz	n. 施肥( fertilize的名词复数 )	v. 施肥( fertilize的第三人称单数 )
 fertilizin	10	fә:'tilizin	n. 受精素	[医] 受精素
-fertilizing	9	'fɜ:tɪlaɪzɪŋ	v. 施肥( fertilize的现在分词 )
+fertilizing	6	'fɜ:tɪlaɪzɪŋ	v. 施肥( fertilize的现在分词 )	vt. 施肥, 使丰饶, 使受精
 fertonin	10	'fә:tәnin	费尔托宁(含硫酸铁和抗坏血酸的片剂)
 ferula	10	'ferjulә	n. 阿魏(药用植物), 戒尺, 权杖
 ferulaceous	10	,feru'leiʃəs	a. 芦苇的；芦苇状的
@@ -2207,9 +2207,9 @@ festa	10	'festә	n. 节日, 祭日, 祝宴
 festal	8	'festәl	a. 节日的, 祭日的, 欢乐的
 festally	10	'festælaɪ	adv. 如节日地, 愉快地
 fester	7	'festә	vi. 溃烂, 生脓	vt. 使溃烂	n. 脓疮, 溃烂
-festered	10	ˈfestəd	v. （伤口/破口）化脓( fester的过去式和过去分词 ); 溃烂; （不快的思想或情感）更加苦恼; 愈益恶化
-festering	8	ˈfestərɪŋ	v. （伤口/破口）化脓( fester的现在分词 ); 溃烂; （不快的思想或情感）更加苦恼; 愈益恶化
-festers	10	ˈfestəz	v. （伤口/破口）化脓( fester的第三人称单数 ); 溃烂; （不快的思想或情感）更加苦恼; 愈益恶化
+festered	7	ˈfestəd	v. （伤口/破口）化脓( fester的过去式和过去分词 ); 溃烂; （不快的思想或情感）更加苦恼; 愈益恶化
+festering	7	ˈfestərɪŋ	v. （伤口/破口）化脓( fester的现在分词 ); 溃烂; （不快的思想或情感）更加苦恼; 愈益恶化
+festers	7	ˈfestəz	v. （伤口/破口）化脓( fester的第三人称单数 ); 溃烂; （不快的思想或情感）更加苦恼; 愈益恶化
 festilogy	10	fes'tilәdʒi	n. 基督教会节日论文
 festinate	10	'festi,neit, -nit	a. 仓促的
 festinated	10	ˈfestiˌneitid	v. 仓促的( festinate的过去式和过去分词 )
@@ -2218,17 +2218,17 @@ festival	3	'festәvәl	a. 节日的, 喜庆的, 快乐的	n. 节日, 庆祝, 欢
 festival hall	3		宴会厅
 festival-goer	10	'festɪvl,ɡəʊə	n. 参加节日活动者
 festivalgoer	10	'festәvəl,^әjә(r)	n. 参加节日活动者
-festivals	10	ˈfestəvəlz	n. 节日( festival的复数形式 ); 节期; （音乐、戏剧、电影等的）会演
+festivals	3	ˈfestəvəlz	n. 节日( festival的复数形式 ); 节期; （音乐、戏剧、电影等的）会演
 festive	5	'festiv	a. 庆祝的, 喜庆的, 欢乐的
 festively	9		adv. 节日地, 适合于节日地
-festivities	10	feˈstɪvɪti:z	n. 欢庆, 庆祝活动, 庆典( festivity的名词复数 ); 过节
+festivities	5	feˈstɪvɪti:z	n. 欢庆, 庆祝活动, 庆典( festivity的名词复数 ); 过节
 festivity	5	fes'tiviti	n. 节日, 喜庆日, 欢宴, 欢庆
 festivous	10	'festɪvəs	a. 节日的, 欢愉的
 festoon	7	fes'tu:n	n. 花彩	vt. 结彩于
-festooned	10	fesˈtu:nd	v. 花彩（装饰）( festoon的过去式和过去分词 )
+festooned	7	fesˈtu:nd	v. 花彩（装饰）( festoon的过去式和过去分词 )
 festoonery	10	fes'tu:nәri	n. 花彩装饰, 彩饰
-festooning	10	fesˈtu:nɪŋ	v. 花彩（装饰）( festoon的现在分词 )
-festoons	10	fesˈtu:nz	n. 花彩（装饰）( festoon的名词复数 )	v. 花彩（装饰）( festoon的第三人称单数 )
+festooning	7	fesˈtu:nɪŋ	v. 花彩（装饰）( festoon的现在分词 )
+festoons	7	fesˈtu:nz	n. 花彩（装饰）( festoon的名词复数 )	v. 花彩（装饰）( festoon的第三人称单数 )
 festschrift	9	'fest-ʃrift	n. 纪念文集	[医] 纪念论文集
 festucine	10	'festjusain	a. 稻草色的, 浅黄色的
 festuclavine	10	festju'klævi:n	羊茅麦角碱
@@ -2254,13 +2254,13 @@ fetch up nowhere	3		一事无成
 fetch up with	3		追上,赶上…
 fetch way	3		滑离原地,松脱
 fetch-up	10	'fetʃʌp	n. 突然停止
-fetched	10	fetʃt	v. 接来（某人）( fetch的过去式和过去分词 ); 使发出; 吸引; 售得（若干价钱）
-fetches	10	fetʃiz	v. 接来（某人）( fetch的第三人称单数 ); 使发出; 吸引; 售得（若干价钱）
-fetching	7	'fetʃiŋ	a. 动人的, 引人的, 迷人的
+fetched	3	fetʃt	v. 接来（某人）( fetch的过去式和过去分词 ); 使发出; 吸引; 售得（若干价钱）
+fetches	3	fetʃiz	v. 接来（某人）( fetch的第三人称单数 ); 使发出; 吸引; 售得（若干价钱）
+fetching	3	'fetʃiŋ	a. 动人的, 引人的, 迷人的
 fetchingly	9		吸引人的
 fete	7	feit	n. 庆祝, 祭祀, 节日	vt. 宴请, 招待
-feted	10	feɪtid	v. 宴请（某人）, 向…致敬( fete的过去式和过去分词 )
-fetes	10	feɪts	n. （常在室外为筹款举行的）游乐会( fete的名词复数 )	v. 宴请（某人）, 向…致敬( fete的第三人称单数 )
+feted	7	feɪtid	v. 宴请（某人）, 向…致敬( fete的过去式和过去分词 )
+fetes	7	feɪts	n. （常在室外为筹款举行的）游乐会( fete的名词复数 )	v. 宴请（某人）, 向…致敬( fete的第三人称单数 )
 fetial	10	'fi:ʃәl	n. 古罗马祭司团成员	a. 处理国际问题的, 外交的
 fetich	10	'fi:tiʃ, 'fet-	n. (=fetish)物神, 迷信
 fetiche	10	ˊfiːtiʃ	n. 物神;迷信;盲目崇拜的对象
@@ -2272,16 +2272,16 @@ feticide	10	'fi:tisaid	n. 杀害胎儿, 堕胎	[医] 杀胎, 堕胎
 fetid	8	'fetid	a. 恶臭的	[医] 恶臭的
 fetidine	10	'fetidi:n	香唐松碱
 fetiferous	10	fi:'tifәrәs	a. 产子的
-feting	10	feɪtɪŋ	v. 宴请（某人）, 向…致敬( fete的现在分词 )
+feting	7	feɪtɪŋ	v. 宴请（某人）, 向…致敬( fete的现在分词 )
 fetish	6	'fi:tiʃ	n. 物神, 偶像, 迷信	[医] 恋物对象
-fetishes	10	ˈfetɪʃiz	n. 盲目崇拜( fetish的复数形式 ); <心>恋物; 神物; 被盲目崇拜之物
+fetishes	6	ˈfetɪʃiz	n. 盲目崇拜( fetish的复数形式 ); <心>恋物; 神物; 被盲目崇拜之物
 fetishise	10	'fi:tiʃaiz	vt. [主英国英语] ＝ fetishize
 fetishism	8	'fi:tiʃizm	n. 拜物教, 盲目崇拜, 拜物主义	[医] 恋物癖
 fetishist	9	'fi:tiʃist	n. 物神崇拜者	[医] 恋物癖者
 fetishistic	8	.fi:ti'ʃistik	a. 崇拜物神的, 迷信的
 fetishization	9		盲目迷恋
 fetishize	8	ˈfetɪʃaɪz	v. 盲目迷恋, 以…为偶像
-fetishized	9	ˈfetɪˌʃaɪzd	v. 盲目迷恋, 以…为偶像( fetishize的过去式和过去分词 )
+fetishized	8	ˈfetɪˌʃaɪzd	v. 盲目迷恋, 以…为偶像( fetishize的过去式和过去分词 )
 fetishizes	10	ˈfetɪˌʃaɪziz	v. 盲目迷恋, 以…为偶像( fetishize的第三人称单数 )
 fetishizing	10	ˈfetɪˌʃaɪzɪŋ	v. 盲目迷恋, 以…为偶像( fetishize的现在分词 )
 fetlock	9	'fetlɒk	n. 丛毛, 球节	[医] 距毛, 球节(马)
@@ -2294,16 +2294,16 @@ fetron	10	'fetrɔn	高压结型场效应二极管
 fetta	10	'fetә	n. 羊乳酪
 fettbol	10	'fetbɔl	硅绿脱石
 fetter	7	'fetә	n. 脚镣, 羁绊, 束缚	vt. 束缚, 加脚镣
-fettered	9		v. 束缚（fetter的过去分词形式）
+fettered	7		v. 束缚（fetter的过去分词形式）	n. 脚镣, 羁绊, 束缚	vt. 束缚, 加脚镣
 fetterine	10	'fetәri:n	消毒乳碱
-fettering	10	ˈfetərɪŋ	v. 给…上脚镣, 束缚( fetter的现在分词 )
+fettering	7	ˈfetərɪŋ	v. 给…上脚镣, 束缚( fetter的现在分词 )
 fetterlock	10	'fetәlɔk	n. (=fetlock)(马,驴等蹄上的)距毛, (生距毛的)球节
 fettes	9	'fetis	费蒂斯(姓氏)
 fetticus	10	'fetikәs	(=field salad)作沙拉青菜用的匙形菜叶
 fettle	8	'fetl	n. 状态, 情绪	vt. 修补, 整理, 擦亮, 殴打
-fettled	10	'fet(ə)l	vt. （英）修补	n. 情绪；身体状况
-fettles	10	'fet(ə)l	vt. （英）修补	n. 情绪；身体状况
-fettling	10	'fetliŋ	n. 涂炉床材料	[机] 清理
+fettled	8	'fet(ə)l	vt. （英）修补	n. 情绪；身体状况
+fettles	8	'fet(ə)l	vt. （英）修补	n. 情绪；身体状况
+fettling	8	'fetliŋ	n. 涂炉床材料	[机] 清理
 fettoflan	10	'fetә,flæn	[英]菲托夫兰绒布
 fettuccelle	10	,fetә'tʃeli	小面片
 fettuccine	8	ˌfetʊ'tʃi:nɪ	n. 意大利宽面条, 扁平细面条； （用意大利宽面条烹制的）白脱奶油面
@@ -2327,16 +2327,16 @@ feudalize	10	'fju:dәlaiz	vt. 使形成封建制度
 feudally	10	'fju:dәli	adv. 如封建地
 feudary	10	f'ju:dərɪ	n. 封建领主, 封地
 feudatory	10	'fju:dәtәri	a. 受有封地的, 封地的, 封臣的	n. 封臣, 封地
-feuding	8		vi. 长期不和（feud的现在分词形式）
+feuding	5		vi. 长期不和（feud的现在分词形式）	n. 不和, 封地, 争执	vi. 长期不和, 擦亮
 feudist	10	'fu:dist	n. 结下世仇的人, 封建法学家	[法] 封建主义者, 研究封建制的学者, 封建法学家
-feuds	10	fju:dz	n. 长期不和, 世仇( feud的名词复数 )
+feuds	5	fju:dz	n. 长期不和, 世仇( feud的名词复数 )
 feuilleton	10	'fɔiitә:n	n. <法>报纸下面的专栏, 小品
 feuilletonist	10	'f\\\\:itәnist	n. (欧洲报刊的)通俗文艺栏(或小品栏)作家,连载小说作家,通俗小说作家
 fever	4	'fi:vә	n. 发烧, 发热, 热病	[医] 发热, 热
 fever heat	4		发热, 狂热
 fever pitch	4		狂热, 极度兴奋
 fever tree	4	ˈfi:və tri:	金鸡纳树
-fevered	8	'fi:vәd	a. 发烧的, 激动的, 激昂的
+fevered	4	'fi:vәd	a. 发烧的, 激动的, 激昂的
 feveret	10	fivә'ret	n. 轻度发烧
 feverfew	9	'fi:vәfju:	n. 小白菊	[医] 龙牙草, 野甘菊
 feverish	6	'fi:vәriʃ	a. 发热的, 极度兴奋的, 不安的
@@ -2344,7 +2344,7 @@ feverishly	7	'fi:vәriʃli	adv. 兴奋地
 feverishness	10	ˊfiːvәriʃnis	n. 发烧;热病;疯狂
 feverous	10	'fi:vәrәs	a. 发烧的, 热病的
 feverroot	10	'fi:vәru:t	n. 抱茎莛子镳
-fevers	10	ˈfi:vəz	n. 热（病）( fever的复数形式 ); 发烧; 一时的狂热; 激动不安
+fevers	4	ˈfi:vəz	n. 热（病）( fever的复数形式 ); 发烧; 一时的狂热; 激动不安
 few	1	fju:	a. 很少的, 不多的, 少数的	n. 少数
 fewer	2	'fju:ә	a. 较少的
 fewest	8		[计] 最少的
@@ -2381,13 +2381,13 @@ fianna	8	'fi:ænə	n. 芬尼安运动员；爱尔兰勇士
 fiard	10	fjɑ:d	n. 低峡湾
 fiasco	6	fi'æskәu	n. 惨败, 大失败
 fiascoes	10	fi:ˈæskəʊz	n. 彻底失败, 惨败( fiasco的名词复数 )
-fiascos	10	fi:ˈæskəʊz	n. 彻底失败, 惨败( fiasco的复数形式 )
+fiascos	6	fi:ˈæskəʊz	n. 彻底失败, 惨败( fiasco的复数形式 )
 fiat	6	'faiæt	n. 命令, 严命, 许可	[医] 制成, 作成
-fiats	10	ˈfi:əts	n. 命令, 许可( fiat的复数形式 ); 菲亚特汽车（意大利品牌）
+fiats	6	ˈfi:əts	n. 命令, 许可( fiat的复数形式 ); 菲亚特汽车（意大利品牌）
 fib	8	fib	n. 小谎话	vi. 撒小谎	vt. 一击, 打
-fibbed	10	fɪbd	v. 撒小谎( fib的过去式和过去分词 )
+fibbed	8	fɪbd	v. 撒小谎( fib的过去式和过去分词 )	n. 小谎话	vi. 撒小谎	vt. 一击, 打
 fibber	10	'fibә	n. 撒小谎者	[法] 惯撤小谎的人
-fibbing	10	fɪbɪŋ	v. 撒小谎( fib的现在分词 )
+fibbing	8	fɪbɪŋ	v. 撒小谎( fib的现在分词 )	n. 小谎话	vi. 撒小谎	vt. 一击, 打
 fiber	3	'faibә	n. 纤维, 构造, 纤维制品	[化] 纤维
 fiber bundle	4	ˈfaibə ˈbʌndl	光学纤维束，纤维丛
 fiber-glass	10	'fɪbərɡl'ɑ:s	玻璃纤维
@@ -2407,7 +2407,7 @@ fibre-optic	10	ˈfaibə ˈɔptɪk	光导纤维的
 fibreboard	9	'faibәbɒ:d	n. 纤维板
 fibrefill	10	'faibәfil	n. (填塞用的)合成纤维棉絮
 fibreglass	7		n. 玻璃纤维	[化] 玻璃纤维; 玻璃丝
-fibres	10	'faɪbəz	n. （动植物的）纤维( fibre的复数形式 ); 纤维质
+fibres	3	'faɪbəz	n. （动植物的）纤维( fibre的复数形式 ); 纤维质
 fibrescope	10	'faibәskәjp	n. 纤维镜
 fibrid	10	'faibrid	n. 纤条体(特制的合成短纤维)
 fibriform	10	'faibrifɔ:m	a. 纤维状的	[医] 纤维状的
@@ -2458,13 +2458,13 @@ fibrotic	9		a. 纤维变性, 纤维化	[医] 纤维变性的
 fibrous	7	'faibrәs	a. 纤维的, 纤维性的	[医] 纤维性
 fibrovascular	10	,faibrәu'væskjulә	a. 维管组织的
 fibrox	10	'faibrɔks	碳化硅纤维(代替石棉的隔热材料)
-fibs	10	fɪbz	n. 小谎, 无关紧要的谎话( fib的名词复数 ); 惯撒小谎的人	v. 撒小谎( fib的第三人称单数 )
+fibs	8	fɪbz	n. 小谎, 无关紧要的谎话( fib的名词复数 ); 惯撒小谎的人	v. 撒小谎( fib的第三人称单数 )
 fibster	10	'fibstә	n. 惯撒小谎的人
 fibula	8	'fibjulә	n. 腓骨, 搭扣, 扣针	[医] 腓骨
 fibulae	10	fɪbjʊ'li:	n. 搭扣, 扣针; 腓骨, （古希腊、罗马）搭扣, 扣针( fibula的名词复数 )
 fibular	9	'fibjulә	a. 腓骨的	[医] 腓骨的, 腓侧的
 fibulare	10	,fibju'lɑ:ri	腓附骨
-fibulas	10	ˈfibjuləz	n. 腓骨, （古希腊、罗马）搭扣, 扣针( fibula的复数形式 )
+fibulas	8	ˈfibjuləz	n. 腓骨, （古希腊、罗马）搭扣, 扣针( fibula的复数形式 )
 ficarin	10	'fikәrin	痔疮草素
 fice	9	fais	n. (feist的变体)<美方>杂种小狗
 ficelle	10	fi'sel	n. 淡灰褐色
@@ -2487,8 +2487,8 @@ fictionalist	10	'fikʃənәlist	n. 小说家
 fictionalization	9		小说化
 fictionalize	8	'fikʃәnәlaiz	vt. 把...编成小说, 使小说化
 fictionalized	8	ˈfikʃənəlaizd	v. 把（历史事件等）编成小说, 使小说化( fictionalize的过去式和过去分词 )
-fictionalizes	10	ˈfikʃənəlaiziz	v. 把（历史事件等）编成小说, 使小说化( fictionalize的第三人称单数 )
-fictionalizing	10	ˈfikʃənəlaizɪŋ	v. 把（历史事件等）编成小说, 使小说化( fictionalize的现在分词 )
+fictionalizes	8	ˈfikʃənəlaiziz	v. 把（历史事件等）编成小说, 使小说化( fictionalize的第三人称单数 )
+fictionalizing	8	ˈfikʃənəlaizɪŋ	v. 把（历史事件等）编成小说, 使小说化( fictionalize的现在分词 )
 fictionally	9		adv. 编造地, 杜撰地
 fictioneer	10	fikʃә'ni(:)ә	n. (粗制滥造的)小说作家
 fictioneering	10	fɪkʃnɪə'rɪŋ	n. 小说写作
@@ -2506,18 +2506,18 @@ fiddle-faddle	10	'fid(ә)lfæd(ә)l	n. 无聊事, 无聊话	a. 微不足道的, 
 fiddle-footed	10	'fidl'fjtid	a. 易受惊吓的
 fiddle-shaped	10	'fɪdlʃ'eɪpt	a. 小提琴形状的
 fiddleback	10	'fidlbæk	n. 小提琴状的东西
-fiddled	10	ˈfidld	v. 伪造( fiddle的过去式和过去分词 ); 篡改; 骗取; 修理或稍作改动
+fiddled	5	ˈfidld	v. 伪造( fiddle的过去式和过去分词 ); 篡改; 骗取; 修理或稍作改动
 fiddledeedee	10	-di'di:	interj. 胡说!无聊话	n. 胡说!无聊话
 fiddlefucking	10	'fidl,fʌkiŋ	a. <美俚><忌>操他妈的,该诅咒的
 fiddlehead	9	'fidlhed	n. 提琴头状船首
 fiddler	7	'fidlә	n. 拉提琴的人, 游荡者, 骗子
-fiddlers	10	ˈfidləz	n. 拉提琴的人( fiddler的复数形式 ); 小提琴家; 胡乱拨弄者; (账目等的弄虚作假, 蟹的一种
-fiddles	10	ˈfidlz	n. 小提琴( fiddle的名词复数 ); 欺诈; （需要运用手指功夫的）细巧活动; 当第二把手	v. 伪造( fiddle的第三人称单数 ); 篡改; 骗取; 修理或稍作改动
+fiddlers	7	ˈfidləz	n. 拉提琴的人( fiddler的复数形式 ); 小提琴家; 胡乱拨弄者; (账目等的弄虚作假, 蟹的一种
+fiddles	5	ˈfidlz	n. 小提琴( fiddle的名词复数 ); 欺诈; （需要运用手指功夫的）细巧活动; 当第二把手	v. 伪造( fiddle的第三人称单数 ); 篡改; 骗取; 修理或稍作改动
 fiddlestick	10	'fidlstik	n. 拉提琴的弓, 无价值的东西
 fiddlesticks	10	'fid(ә)lstiks	interj. 胡说, 讨厌
 fiddlewood	10	'fɪdlwʊd	琴瑟棉花
 fiddley	10	'fidli	n. (=fidley)锅炉舱顶棚(舱栅)
-fiddling	8	'fidliŋ	a. 拉小提琴的, 微小的, 无用的
+fiddling	5	'fidliŋ	a. 拉小提琴的, 微小的, 无用的
 fiddly	7	'fidli	a. 需要手巧的, 要求高精度的
 fide	9	'fide	[体]国际棋联
 fideicommissor	10	,faidiaikә'misә	在遗嘱中指令继承人将财产的一部分赠与第三者的人
@@ -2527,23 +2527,23 @@ fidelia	10	fi'di:ljə	n. 菲蒂利亚（女子名）
 fidelity	5	fi'deliti	n. 忠实, 诚实, 忠诚, 保真度	[电] 逼真度
 fidge	10	fidʒ	n. 坐立不安, 寝食难安者	v. 抽筋
 fidget	6	'fidʒit	vi. 坐卧不安, 摆弄	vt. 使烦乱, 使不安	n. 烦躁不安, 坐立不安的人
-fidgeted	10	ˈfɪdʒɪtid	v. 坐立不安, 烦躁( fidget的过去式和过去分词 )
+fidgeted	6	ˈfɪdʒɪtid	v. 坐立不安, 烦躁( fidget的过去式和过去分词 )
 fidgeting	9	ˈfɪdʒɪtɪŋ	v. 坐立不安, 烦躁( fidget的现在分词 )
-fidgets	10	ˈfɪdʒɪts	v. 坐立不安, 烦躁( fidget的第三人称单数 )
+fidgets	6	ˈfɪdʒɪts	v. 坐立不安, 烦躁( fidget的第三人称单数 )
 fidgety	8	'fidʒiti	a. 不安的, 不沉着的, 烦燥的, 难以取悦的
 fidging	10	fidʒ	n. 坐立不安的人；坐立不安的习惯或状态	vi. 抽筋
 fidibus	10	'fidibәs	n. 纸捻
 fidley	10	'fidli	n. 锅炉舱顶棚
 fido	9	faidәu	n. 有铸造缺陷的硬币；燃油加热驱雾器
 fiducial	10	fi'dju:ʃәl	a. 基准的, 根据信仰的, 信托的
-fiduciaries	10	fiˈdju:ʃəriz	n. 被信托者, 受托人( fiduciary的复数形式 )
+fiduciaries	6	fiˈdju:ʃəriz	n. 被信托者, 受托人( fiduciary的复数形式 )
 fiduciary	6	fi'dju:ʃjәri	a. 基于信用的, 信托的, 受信托的	n. 被信托者, 受托人
 fie	9	fai	interj. 咄, 呸
 fiedler	9	'fi:dlә	菲德勒(Arthur, 1894-1979, 美国管弦乐指挥家)
 fief	8	fi:f	n. 封地, 采邑
 fiefdom	7	'fi:fdәm	n. 封地, 采邑（等于fief）
 fiefie	10	'faifai	不象样子的, 出丑的, 可耻的, 不体面的
-fiefs	10	'fi:fs	n. 封地, 采邑( fief的复数形式 )
+fiefs	8	'fi:fs	n. 封地, 采邑( fief的复数形式 )	n. 封地, 采邑
 field	1	fi:ld	n. 领域, 田地, 场地, 战场, 场, 域	vt. 使...晒在场上, 使上场	a. 田间的, 野生的, 野外的, 田赛的	[计] 域, 字段
 field artillery	4		野战炮, 野战炮兵
 field bean	3	fi:ld bi:n	蚕豆
@@ -2583,21 +2583,21 @@ field school	1		教学与科研实验基地
 field sport	1	fi:ld spɔ:t	n. 野外运动（如打猎等），户外活动
 field theory	1		场论
 field trip	1	fi:ld trip	n. （学生）实地考察旅行; 实习
-field winding	5	fi:ld ˈwaɪndɪŋ	激励绕组, 励磁绕组, 场绕组
+field winding	2	fi:ld ˈwaɪndɪŋ	激励绕组, 励磁绕组, 场绕组
 field-note	10	'fi:ldn'əʊt	野外记录
 fieldcraft	10	ˈfi:ldkrɑ:ft	作战技术
 fielden	9		[人名] [英格兰人姓氏] 菲尔登 Field的变体
 fielder	5	'fi:ldә(r)	n. 外场员, 守队队员
-fielders	10	ˈfi:ldəz	n. 外野手, 接球者( fielder的复数形式 )
+fielders	5	ˈfi:ldəz	n. 外野手, 接球者( fielder的复数形式 )
 fieldfare	8	'fi:ldfєә	n. 田鸫
 fieldhouse	9		[人名] [英格兰人姓氏] 菲尔德豪斯地貌名称, 来源于古英语, 含义是“草原, 旷野+房屋”(pasture
-fielding	6	'fi:ldiŋ	n. 守备
+fielding	1	'fi:ldiŋ	n. 守备
 fieldistor	10	,fi:l'distә	场效应晶体管
 fieldless	10	'fi:ldlis	a. 没有耕地(或牧草地)的
 fieldman	10	ˊfiːldmәn	n. 外务员
 fieldmouse	10	'fiːld.maʊs	na. 野鼠	[网络] 田鼠
 fieldpiece	10	'fi:ldpi:s	n. 野战炮
-fields	8		n. 域, 字段；场设置（field复数形式）
+fields	1		n. 域, 字段；场设置（field复数形式）
 fieldsman	10	'fi:ldsmәn	n. 垒外球员, 外场员
 fieldstone	8	'fi:ldstәun	n. 粗石；散石；大卵石
 fieldwards	10	'fi:ldwәdz	adv. 向原野
@@ -2607,12 +2607,12 @@ fiend	7	fi:nd	n. 魔鬼, 邪神, 能手, 成癖者
 fiendish	7	'fi:ndiʃ	a. 恶魔似的
 fiendishly	8	'fi:ndiʃli	adv. 恶魔似, 极坏, 残忍, 凶恶, (非正式)非常聪明, 不简单, 不平凡
 fiendishness	10	ˊfiːndiʃnis	n. 恶魔似;极恶;残忍
-fiends	10	fi:ndz	n. 恶魔( fiend的复数形式 ); 魔鬼; …迷; …狂
+fiends	7	fi:ndz	n. 恶魔( fiend的复数形式 ); 魔鬼; …迷; …狂
 fierce	3	fiәs	a. 凶猛的, 猛烈的, 热烈的, 暴躁的
 fierce-looking	10	'fɪəs'lʊkɪŋ	凶神恶煞；横肉
 fiercely	4	'fiәsli	adv. 猛烈地, 厉害地
 fierceness	8	fɪəsnəs	n. 凶猛, 猛烈
-fiercer	10	fiəsə	a. （尤指人或动物）凶猛的( fierce的比较级 ); 凶狠的; （尤指动作或情感） 强烈的; 酷烈的
+fiercer	3	fiəsə	a. （尤指人或动物）凶猛的( fierce的比较级 ); 凶狠的; （尤指动作或情感） 强烈的; 酷烈的
 fierier	10	ˈfaiəriə	a. 燃烧的( fiery的比较级 ); 火似的; 火热的; 激烈的
 fierifacias	10	'faiәrai'feiʃiæs	<拉>[律]财物扣押令,扣押债务人动产令
 fierily	10	'fairili	adv. 如火地, 炽热地, 猛烈地
@@ -2622,13 +2622,13 @@ fiery	5	'faiәri	a. 炽热的, 热烈的, 暴躁的
 fiery-hot	10	'faɪəri:h'ɒt	adj. 火热的，太热心的
 fiery-red	10	'faɪəri:r'ed	adj. 火红的
 fiesta	6	fi'estә	n. 祭典日, 喜庆日, 假日
-fiestas	10	fɪ'estə	n. 圣日, 宗教节日；祭典；假日
+fiestas	6	fɪ'estə	n. 圣日, 宗教节日；祭典；假日
 fif	9	'fɪf	[医][=feedback inhibition factor]反馈抑制因子
 fifa	8	'fi:fә	abbr. 国际足球联盟（Federation Internationale de Football Association）
 fife	5	faif	n. 横笛, 吹横笛	v. 吹横笛
 fifed	10	'faɪft	v. 吹横笛( fife的过去式和过去分词 )
 fifer	10	'faifә	n. 吹横笛的人
-fifes	10	faifs	n. 横笛, 吹横笛( fife的复数形式 )
+fifes	5	faifs	n. 横笛, 吹横笛( fife的复数形式 )	n. 横笛, 吹横笛	v. 吹横笛
 fifi	10	'fi:fi:	n. 菲菲（女名, 等于Josephine）
 fifing	10	'faɪfɪŋ	v. 吹横笛( fife的现在分词 )
 fifteen	2	'fif'ti:n	num. 十五, 十五个
@@ -2685,21 +2685,21 @@ fighter pilot	3		战斗机飞行员
 fighter plane	3		n. 战斗机
 fighter-bomber	10	'faitә'bɔmә(r)	n. 战斗轰炸机
 fighter-pilot	10	'faɪtərp'aɪlət	战斗机飞行员
-fighters	10	ˈfaɪtəz	n. 战士（ fighter的复数形式 ）; 战斗机; 打斗者; 奋斗者
-fighting	3	'faitiŋ	a. 战斗的, 容易引起争斗的, 适于格斗的, 好斗的, 好战的, 斗争的, 搏斗的	n. 战斗, 斗争, 搏斗
-fighting chair	3		斗鱼（坐）椅, 钓鱼椅(装在船甲板上供海上垂钓人让上钩大鱼蹦跳至疲竭用)
-fighting chance	3	ˈfaɪtɪŋ tʃɑ:ns	成败均有可能的公平机会
+fighters	3	ˈfaɪtəz	n. 战士（ fighter的复数形式 ）; 战斗机; 打斗者; 奋斗者
+fighting	1	'faitiŋ	a. 战斗的, 容易引起争斗的, 适于格斗的, 好斗的, 好战的, 斗争的, 搏斗的	n. 战斗, 斗争, 搏斗
+fighting chair	1		斗鱼（坐）椅, 钓鱼椅(装在船甲板上供海上垂钓人让上钩大鱼蹦跳至疲竭用)
+fighting chance	1	ˈfaɪtɪŋ tʃɑ:ns	成败均有可能的公平机会
 fighting cock	5	ˈfaɪtɪŋ kɔk	好斗的公鸡，爱闹事、好吵架的人
-fighting fit	3	ˈfaɪtɪŋ fit	n. 精悍善战, 强健
-fighting french	3		na. (在第二次世界大战中,巴黎沦陷后继续抗战的)战斗的法国人
-fighting spirit	3	ˈfaɪtɪŋ ˈspirit	斗志; 锐
-fighting talk	3	ˈfaɪtɪŋ tɔ:k	宣战言论, 挑战声明
-fighting word	3	ˈfaɪtɪŋ wə:d	<口>容易引起对抗的话
-fights	10	faits	v. 战斗( fight的第三人称单数 ); 斗争; 打架; 吵架
+fighting fit	2	ˈfaɪtɪŋ fit	n. 精悍善战, 强健
+fighting french	2		na. (在第二次世界大战中,巴黎沦陷后继续抗战的)战斗的法国人
+fighting spirit	2	ˈfaɪtɪŋ ˈspirit	斗志; 锐
+fighting talk	1	ˈfaɪtɪŋ tɔ:k	宣战言论, 挑战声明
+fighting word	1	ˈfaɪtɪŋ wə:d	<口>容易引起对抗的话
+fights	1	faits	v. 战斗( fight的第三人称单数 ); 斗争; 打架; 吵架
 figment	7	'figmәnt	n. 虚构的事
 figmentary	10	'fi^mәntəri	a. 虚构的, 幻想的
-figments	10	'fɪgm(ə)nt	n. 虚构的事；臆造的事物
-figs	8		n. 无花果（fig的复数形式）
+figments	7	'fɪgm(ə)nt	n. 虚构的事；臆造的事物
+figs	2		n. 无花果（fig的复数形式）	n. 无花果, 无价值的东西, 少许, 服装	vt. 打扮, 使马跑快
 figuline	10	'figjulin	a. 陶土的	n. 陶器, 陶土
 figurable	10	'fi^jurәbl	a. 能成形的, 能定形的
 figural	7	'fi^jurәl	a. 比喻的, 由人形象构成的, 具有人的形象的, 借喻的
@@ -2725,14 +2725,14 @@ figure stone	1	ˈfiɡə stəun	寿山石，冻石，猪脂石
 figure to	1	ˈfiɡə tu:	想象
 figure-ground	10	'fɪɡərɡr'aʊnd	图形-背景
 figure-head	10	'fɪɡərh'ed	空招牌
-figured	10	'fi^әd	a. 有形状的, 有图案的, 用图表表现的, 用图画表现的
+figured	1	'fi^әd	a. 有形状的, 有图案的, 用图表表现的, 用图画表现的
 figurehead	7	'figәhed	n. 装饰船头的人像, 傀儡领袖
-figureheads	10	ˈfɪgjəˌhedz	n. 挂名的首脑, 傀儡( figurehead的复数形式 )
+figureheads	7	ˈfɪgjəˌhedz	n. 挂名的首脑, 傀儡( figurehead的复数形式 )
 figureless	10	'fɪɡərləs	无数字的，无图形的
-figures	8		n. 图形, 图表；价格, 金额, 数字；规定动作；人物（figure的复数）
+figures	1		n. 图形, 图表；价格, 金额, 数字；规定动作；人物（figure的复数）
 figurine	6	'figjuri:n	n. 小雕像
-figurines	10	ˌfɪgjəˈri:nz	n. 小雕像, 小塑像( figurine的复数形式 )
-figuring	9	'fi^әriŋ	v. 用数字表示；计算；修琢（figure的ing形式）
+figurines	6	ˌfɪgjəˈri:nz	n. 小雕像, 小塑像( figurine的复数形式 )
+figuring	1	'fi^әriŋ	v. 用数字表示；计算；修琢（figure的ing形式）
 figwort	10	'figwә:t	n. 玄参, 玄参科植物	[医] 玄参属植物
 fiji	6	fi:'dʒi:, 'fi:dʒi:	n. 斐济(西太平洋), 斐济语, 斐济人
 fijian	8	fi:'dʒi:әn	n. 斐济人, 斐济语	a. 斐济的
@@ -2745,7 +2745,7 @@ filam	10	'filәm	氧化膜
 filament	6	'filәmәnt	n. 细丝, 细线, 灯丝, 单纤维	[化] 长丝; 单丝(复丝中的单根细丝); 丝极
 filamentary	9	.filә'mentәri	a. 细丝的, 单纤维的, 似丝的
 filamentous	9	.filә'mentәs	a. 细丝状的, 如丝的, 纤维所成的	[医] 丝状的, 丝性的
-filaments	10	ˈfɪləmənts	n. （电灯泡的）灯丝( filament的复数形式 ); 丝极; 细丝; 丝状物
+filaments	6	ˈfɪləmənts	n. （电灯泡的）灯丝( filament的复数形式 ); 丝极; 细丝; 丝状物
 filar	10	'failә	a. 丝的, 丝状的	[医] 丝状的, 丝性的
 filaria	10	fi'lєәriә	n. 丝虫	[医] 丝虫
 filariae	10	fiˊlєәriiː	filaria的复数形
@@ -2756,11 +2756,11 @@ filasse	10	fi'læs	n. 植物纤维(如黄麻、苎麻等供制造用的纤维)
 filate	10	'failit	丝形, 线形
 filature	10	'filәtʃә	n. 缫丝, 缫丝机
 filbert	8	'filbәt	n. 榛树, 榛子
-filberts	10	'fɪlbət	n. 榛子；榛树	n. (Filbert)人名；(德、坦桑)菲尔贝特；(英)菲尔伯特
+filberts	8	'fɪlbət	n. 榛子；榛树	n. (Filbert)人名；(德、坦桑)菲尔贝特；(英)菲尔伯特
 filch	8	filtʃ	vt. 偷窃, 窃取
-filched	10	fɪltʃt	v. <非正>偷（尤指小的或不贵重的物品）( filch的过去式和过去分词 )
-filches	10	fɪltʃiz	v. <非正>偷（尤指小的或不贵重的物品）( filch的第三人称单数 )
-filching	10	fɪltʃɪŋ	v. <非正>偷（尤指小的或不贵重的物品）( filch的现在分词 )
+filched	8	fɪltʃt	v. <非正>偷（尤指小的或不贵重的物品）( filch的过去式和过去分词 )
+filches	8	fɪltʃiz	v. <非正>偷（尤指小的或不贵重的物品）( filch的第三人称单数 )
+filching	8	fɪltʃɪŋ	v. <非正>偷（尤指小的或不贵重的物品）( filch的现在分词 )
 file	2	fail	n. 档案, 公文箱, 文件夹, 文件, 卷宗, 锉刀	vi. 列队行进, 用锉刀做	vt. 归档, 申请, 锉, 琢磨	[计] 文件
 file a protest	3		提出抗议
 file away	2	fail əˈwei	存档（备查）; 锉掉; 锉削
@@ -2774,12 +2774,12 @@ file out	2	fail aut	鱼贯而出, 锉出
 file past	2		列队从…旁走过
 file save as	2		另存为
 file-sharing	10	'faɪlʃ'eərɪŋ	n. 文件共享
-filed	9		v. [专利]申请；存档（file的过去分词形式）
+filed	2		v. [专利]申请；存档（file的过去分词形式）
 filefish	10	'failfiʃ	n. 豚鱼
 filemot	10	'filәmɒt	n. 枯叶色, 黄褐色	a. 枯叶色的, 黄褐色的
 filename	6	fail'neim	n. 文件名	[计] 文件名
 filer	7	'failә	n. 文件编档员, 文件装钉员, 锉磨工人	[计] 文件管理程序
-filers	10	'failə	n. 锉磨工人；文件编档员；文件装钉员	n. (Filer)人名；(罗、法)菲莱尔；(英)法勒
+filers	7	'failə	n. 锉磨工人；文件编档员；文件装钉员	n. (Filer)人名；(罗、法)菲莱尔；(英)法勒
 filesize	10	ˊfailsaiz	文件大小
 filet	7	fi'lei, 'fi:lei	n. 头带, 轮廓线, 带状物, 带子, 束发带, 肉片, 鱼片, 襻, 嵌条, 丘带, (内)圆角	vt. 用带缚, 把(肉/鱼)切成片, 用饰带装饰
 filetype	10	ˊfailtaip	文件类型
@@ -2793,10 +2793,10 @@ filiating	10	'filieit	vt. 使加入；收作养子
 filiation	9	.fili'eiʃәn	n. 父子关系, 分支, 父亲身份的确定, 起源	[法] 私生子父亲的确定, 关系的确定, 收作养子
 filibeg	10	'filibe^	n. <苏格兰>=kilt
 filibuster	6	'filibʌstә	n. 阻挠议事的活动, 掠夺兵, 暴兵, 海盗	vi. 掠夺	vt. (以冗长的演说)阻碍议案通过
-filibustered	10	ˈfɪləˌbʌstəd	v. 阻碍或延宕国会或其他立法机构通过提案( filibuster的过去式和过去分词 ); 掠夺
+filibustered	6	ˈfɪləˌbʌstəd	v. 阻碍或延宕国会或其他立法机构通过提案( filibuster的过去式和过去分词 ); 掠夺
 filibusterer	10	'filibʌstәrә(r)	n. <美>(用冗长的演说等)阻挠议事的议员
-filibustering	10	ˈfɪləˌbʌstərɪŋ	v. 阻碍或延宕国会或其他立法机构通过提案( filibuster的现在分词 ); 掠夺
-filibusters	10	ˈfɪləˌbʌstəz	n. 掠夺兵( filibuster的名词复数 ); 暴兵; <美>（用冗长的发言）阻挠议事的议员; 会议妨碍行为	v. 阻碍或延宕国会或其他立法机构通过提案( filibuster的第三人称单数 ); 掠夺
+filibustering	6	ˈfɪləˌbʌstərɪŋ	v. 阻碍或延宕国会或其他立法机构通过提案( filibuster的现在分词 ); 掠夺
+filibusters	6	ˈfɪləˌbʌstəz	n. 掠夺兵( filibuster的名词复数 ); 暴兵; <美>（用冗长的发言）阻挠议事的议员; 会议妨碍行为	v. 阻碍或延宕国会或其他立法机构通过提案( filibuster的第三人称单数 ); 掠夺
 filicide	10	'filisaid	n. 杀子女者, 杀子女	[法] 杀害子女罪, 杀害子女犯
 filiciform	10	fɪləsi:'fɔ:m	a. 形状像羊齿植物的
 filicin	10	'filisin	n. 绵马浸质, 失水绵马酸
@@ -2808,10 +2808,10 @@ filiform	10	'filifɔ: m	a. 丝状的, 纤维状的, 线状的	[医] 线形的; �
 filigrain	10	fɪlɪɡ'reɪn	n. 金银细丝工艺
 filigree	8	'filә^ri:	n. 金银细丝工艺, 精致华丽而不很坚固的物品, 金丝的细工饰品	[医] 银丝网
 filigreed	10	'fɪlɪɡri:d	a. 饰有金银丝细工的	v. （用金丝等制成的）精工制品( filigree的过去式和过去分词 ); 精致的物品
-filing	4	'failiŋ	n. 锉, 琢磨, 锉屑	[计] 编档; 文件编排
-filing cabinet	4		档案橱柜
-filing clerk	4	ˈfailiŋ klɑ:k	n. 档案管理员
-filings	8		n. 锉屑	[医] 锉屑
+filing	2	'failiŋ	n. 锉, 琢磨, 锉屑	[计] 编档; 文件编排
+filing cabinet	2		档案橱柜
+filing clerk	3	ˈfailiŋ klɑ:k	n. 档案管理员
+filings	2		n. 锉屑	[医] 锉屑
 filiopietistic	10	'filiәj,paiә'tistik	a. 过分表示孝敬的
 filipino	6	.fili'pi:nәu	n. 菲律宾人
 filippo	9		n. (Filippo)人名；(意、西)菲利波
@@ -2834,13 +2834,13 @@ fill-in	10	'fil,in	n. 代替者, 补充物, 情况介绍	a. 临时填补的
 fill-up	10	fil ʌp	填补, 填满; 装满
 fillagree	10	'fɪləɡri:	n. (filigree的变体)金银细丝工艺，华而不实的事物
 fille	8	fi:jә	n. （法）少女；女佣；姑娘
-filled	7	fild	a. 加满的；装满的；满的
+filled	1	fild	a. 加满的；装满的；满的
 filler	6	'filә	n. 装填者, 补白, 装填物	[计] 填充符
 fillet	5	'filit	n. 头带, 带子	vt. 用带缚
 filleter	10	'filitә	切鱼片机
 fillibuster	10	'filibʌstә	n. (=filibuster)阻碍议事, 军事冒险家
-fillies	10	'fɪlɪ	n. 小雌马, 小母马（通常未满四岁）；活泼的小姑娘	n. (Filly)人名；(法)菲伊
-filling	5	'filiŋ	n. 充填物, 填料	[化] 加填; 填充
+fillies	7	'fɪlɪ	n. 小雌马, 小母马（通常未满四岁）；活泼的小姑娘	n. (Filly)人名；(法)菲伊
+filling	1	'filiŋ	n. 充填物, 填料	[化] 加填; 填充
 filling-in	10	'fɪlɪŋ'ɪn	放进，填满，填入
 fillip	7	'filip	n. 弹指, 刺激	vt. 用指弹, 刺激
 filliped	10	'fɪlɪp	n. 刺激；弹指	vt. 用指弹	vi. 弹指
@@ -2862,7 +2862,7 @@ film festival	3	film ˈfestəvəl	电影节
 film guide	2		胶片保护夹
 film industry	1	film ˈindəstri	电影工业
 film maker	3	film ˈmeɪkə	n. 电影摄制者，电影导演，电影制作人
-film making	4	'fɪlm,meɪkɪŋ	n. 制片，电影摄制
+film making	1	'fɪlm,meɪkɪŋ	n. 制片，电影摄制
 film over	1	film ˈəuvə	（使）变朦胧
 film producer	2	film prəˈdu:sə	影片摄制人员，制片人
 film set	1		电影摄影场
@@ -2873,14 +2873,14 @@ film-maker	7	ˈfɪlmˈmeɪkə	n. 电影摄制者
 film-strip	10	'fɪlmstr'ɪp	幻灯软片
 filmable	10	'filmәbl	a. 可拍成电影的
 filmdom	10	'filmdәm	n. 电影界
-filmed	8		v. 拍摄（复以薄膜）
+filmed	1		v. 拍摄（复以薄膜）
 filmer	8		n. 菲尔默（人名）
 filmfest	10	'filmfest	n. 电影节
 filmgoer	10	'filmgәuә	n. 影迷, 常看电影的人
 filmic	8	'filmik	a. 电影的
 filmily	10	ˊfilmili	adv. 薄皮地;像软片地;朦胧地
 filminess	10	fɪl'maɪnɪs	薄膜状态
-filming	6	'filmiŋ	n. 摄影；拍摄；薄膜形成
+filming	1	'filmiŋ	n. 摄影；拍摄；薄膜形成
 filmistor	10	'filmistә	薄膜电阻
 filmize	10	'filmaiz	vt. 把...摄成电影, (为拍摄电影)改编
 filmland	10	'filmlænd	n. (=film-dom)电影界(业)
@@ -2907,7 +2907,7 @@ filopressure	10	,filә'preʃә	线压法
 filose	10	'failәus	a. 线状的, 末端成为线状的
 filoselle	10	,filә'sel	n. 绣花丝线
 filovirus	10	fi:ləʊ'vaɪrəs	线状病毒
-fils	10	fi:ls. fi（:）ls	n. 儿子；铜币（伊拉克、约旦、科威特等国的）
+fils	9	fi:ls. fi（:）ls	n. 儿子；铜币（伊拉克、约旦、科威特等国的）
 filter	3	'filtә	n. 滤波器, 过滤器, 滤光器, 过滤嘴, 去尘器	vt. 过滤, 渗透, 走漏	vi. 滤过, 渗入	[计] 过滤器, 筛选
 filter into	3		渗入,加入
 filter through	3		过泸,渗透,透露,走漏
@@ -2915,8 +2915,8 @@ filter tip	3		过滤嘴
 filter-paper	10	'fɪltərp'eɪpər	n. 滤纸
 filterability	10	,filtәrә'bilәti	n. 可滤性, 滤过率
 filterable	10	'filtәrәbl	a. 可滤过的
-filtered	7		a. 滤过的
-filtering	7	'filtәriŋ	[计] 过滤
+filtered	3		a. 滤过的
+filtering	3	'filtәriŋ	[计] 过滤
 filth	6	filθ	n. 污秽, 不洁, 猥亵	[法] 污秽, 污物, 淫猥
 filthied	10	'fɪlθɪ	adj. 肮脏的；污秽的；猥亵的
 filthily	10	'filθili	adv. 污秽地, 不洁地, 丑恶地
@@ -2942,9 +2942,9 @@ fimetarius	10	fimi'teәriәs	粪生的
 fin	5	fin	n. 鳍, 鱼翅, 鳍状物, 五元纸币	vi. 猛挥鳍	vt. 装上翅, 切除鳍
 finable	8	'fainәbl	a. 应罚款的	[法] 可罚款的, 该罚款的
 finagle	8	fi'neigl	v. 欺骗, 哄骗, 欺瞒
-finagled	10	fəˈneɪgəld	v. 欺骗( finagle的过去式和过去分词 ); 哄骗; 欺瞒; 使用欺骗诡诈手段
-finagles	10	fəˈneɪgəlz	v. 欺骗( finagle的第三人称单数 ); 哄骗; 欺瞒; 使用欺骗诡诈手段
-finagling	10	fəˈneɪgəlɪŋ	v. 欺骗( finagle的现在分词 ); 哄骗; 欺瞒; 使用欺骗诡诈手段
+finagled	8	fəˈneɪgəld	v. 欺骗( finagle的过去式和过去分词 ); 哄骗; 欺瞒; 使用欺骗诡诈手段
+finagles	8	fəˈneɪgəlz	v. 欺骗( finagle的第三人称单数 ); 哄骗; 欺瞒; 使用欺骗诡诈手段
+finagling	8	fəˈneɪgəlɪŋ	v. 欺骗( finagle的现在分词 ); 哄骗; 欺瞒; 使用欺骗诡诈手段
 final	1	'fainl	n. 期末考试, 结局, 决赛	a. 最后的, 终极的, 决定性的
 final cut	1	ˈfainəl kʌt	（电影、电视）最终剪辑
 final exam	4	ˈfainəl iɡˈzæm	大考
@@ -2958,23 +2958,23 @@ final word	1	ˈfainəl wə:d	末端信息
 finale	5	fi'nɑ:li	n. 结局, 最后乐章, 终曲
 finalise	5		vt. 把(计划)最后定下来, 定稿	[经] 使...结束
 finalist	5	'fainәlist	n. 决赛选手, 决赛队
-finalists	10	'faɪn(ə)lɪst	n. 参加决赛的选手
+finalists	5	'faɪn(ə)lɪst	n. 参加决赛的选手
 finality	6	fai'næliti	n. 终结, 定局, 终结性言行	[法] 终结, 定局, 决定性
 finalization	9		n. 终结, 结束；终止化
 finalize	6	'fainәlaiz	vt. 使结束, 定稿	vi. 定局
-finalized	9		vt. 完成（finalize的过去式与过去分词形式）
+finalized	6		vt. 完成（finalize的过去式与过去分词形式）
 finally	1	'fainәli	adv. 最后, 终于
 finance	2	fai'næns	n. 财政, 财务	vt. 供给...经费, 负担经费	vi. 筹措资金
 finance minister	2	faiˈnæns ˈministə	财政部长
 financial	1	fai'nænʃәl	a. 财政的, 金融的	[经] 财政的, 金融的, 财务的
 financial analyst	2	faɪˈnænʃ(ə)l ˈænəlist	财政分析家
 financial audit	3	faɪˈnænʃ(ə)l ˈɔ:dit	财政审计
-financial backing	4	faɪˈnænʃ(ə)l ˈbækɪŋ	财政支援
+financial backing	1	faɪˈnænʃ(ə)l ˈbækɪŋ	财政支援
 financial controller	4	faɪˈnænʃ(ə)l kənˈtrəʊlə	n. 财务总监
 financial distress	4		财政困难
 financial gain	2	faɪˈnænʃ(ə)l ɡein	经济获益
 financial loss	1		经济损失
-financial means	2		财产,资力
+financial means	1		财产,资力
 financial organization	1	faɪˈnænʃ(ə)l ˌɔ:ɡənaiˈzeiʃən	财政机关
 financial recession	3		经济衰退
 financial year	1	faɪˈnænʃ(ə)l jə:	n. 财政年度
@@ -2982,13 +2982,13 @@ financially	4		adv. 金融上；财政上
 financier	6	fai'nænsiә	n. 财政家, 金融家	vi. 从事欺骗性金融活动, 欺骗
 financiered	10	faɪ'nænsɪə; fɪ-	vi. 欺骗；从事欺骗性金融活动	vt. 对…提供资金	n. 金融家；投资家
 financiering	10	faɪ'nænsɪə; fɪ-	vi. 欺骗；从事欺骗性金融活动	vt. 对…提供资金	n. 金融家；投资家
-financing	4	fai'nænsiŋ	n. 融资, 理财, 筹集的资金	[经] 筹措资金, 理财
-financings	10	fɪ'nænsɪŋ	n. 融资；财务；筹措资金	v. 筹措资金；财政管理；从事金融活动（finance的ing形式）
+financing	2	fai'nænsiŋ	n. 融资, 理财, 筹集的资金	[经] 筹措资金, 理财
+financings	2	fɪ'nænsɪŋ	n. 融资；财务；筹措资金	v. 筹措资金；财政管理；从事金融活动（finance的ing形式）
 finback	10	'finbæk	n. 长须鲸
 finca	9	'fiŋkɑ:	[西]种植园, 庄园, 地产
 finch	6	fintʃ	n. 雀科鸣鸟
 finched	10	fɪn(t)ʃ	n. 【鸟类】雀类无数种小雀科(fringillidae)鸟类的总称, 包括金丝雀、金翅雀、麻雀、蜡嘴鸟等
-finches	10	fɪn(t)ʃ	n. 雀科鸣鸟；雀类	n. (Finch)人名；(英、俄、西)芬奇
+finches	6	fɪn(t)ʃ	n. 雀科鸣鸟；雀类	n. (Finch)人名；(英、俄、西)芬奇
 finchley	7	'fintʃli	n. 芬奇利（男子名）
 find	1	faind	vt. 发现, 感到, 找到, 认为, 得到	vi. 裁决	n. 发现	[计] 查找; DOS外部命令:在指定的文件或从键盘输入的文本行中
 find a buy	1		买到上算的货物
@@ -3021,11 +3021,11 @@ findable	10	'faɪndeɪbl	a. 可发现的, 可找到的
 finder	6	'faindә	a. 发现者, 寻星镜	[医] 寻觅器, 探示器
 finderscope	8	'faɪndəskəʊp	寻星镜
 findfirst	10	ˊfaindfәːst	查找第一项
-finding	2	'faindiŋ	n. 发现, 发现物, 决定, 裁决	[法] 调查结果, 对事实的认定, 判定的要素
+finding	1	'faindiŋ	n. 发现, 发现物, 决定, 裁决	[法] 调查结果, 对事实的认定, 判定的要素
 findlast	10	ˊfaindlaːst	查找最后一项
 findlay	8		n. (Findlay)人名；(英)芬德利
 findnext	10	ˊfaindnekst	查找下一项
-finds	10	faindz	v. 发现( find的第三人称单数 ); 找到; 到达; 发觉
+finds	1	faindz	v. 发现( find的第三人称单数 ); 找到; 到达; 发觉
 fine	1	fain	n. 罚款, 罚金, 晴天, 精细	a. 好的, 晴朗的, 健康的, 细小的, 精细的	vt. 罚款, 精炼, 澄清	vi. 变清, 变细
 fine art	1	fain ɑ:t	phr. （依靠丰富经验）在…方面的技能达到炉火纯青的地步	n. 美（艺）术（指绘画和雕塑）; 美（艺）术品
 fine away	1		变薄,变细,渐渐消失
@@ -3046,20 +3046,20 @@ fine-tuned	10	tju:nd	v. 调整, 使有规则( fine-tune的过去式和过去分�
 fine-tuner	10	'faintju:n	vt. 对(电视机、收音机等)进行微调, 对…细调：
 fineable	10	'fainәbl	n. (=finable)终曲, 最后一场(一幕)
 finecomb	10	'fain'kәjm	vt. 仔细搜查
-fined	9		v. 罚钱（fine的过去式）
+fined	1		v. 罚钱（fine的过去式）	n. 罚款, 罚金, 晴天, 精细	a. 好的, 晴朗的, 健康的, 细小的, 精细的	vt. 罚款, 精炼, 澄清
 finedraw	10	faɪnd'rɔ:	拉细丝, 细缝
 fineer	10	faɪn	a. 完美的, 完善的；美好的, 极好的；优质的；优良的；上好的, 上等的	adv. ＝ finely；[口语]很好, 好, 行；妙, 适合地	vt. 使精美；使纯；使精细；把…提纯：；使细小；把…缩小(通常与down或away连用)：
 finely	4	'fainli	adv. 雅致地, 仔细地, 敏锐地, 微细地
 fineness	8	'fainnis	[计] 扫描	[经] 纯度, 成色
-finer	10	'fainә	a. 出色的, 好的
+finer	1	'fainә	a. 出色的, 好的
 finery	7	'fainәri	n. (华丽的)装饰, (华丽的)服饰, 鲜艳服装, 幽雅, 精炼炉	[化] 木炭吹炼炉; 木炭精炼炉
-fines	5	fainz	n. 细骨料；粉末；罚款（fine的复数）
+fines	1	fainz	n. 细骨料；粉末；罚款（fine的复数）	n. 罚款, 罚金, 晴天, 精细	a. 好的, 晴朗的, 健康的, 细小的, 精细的	vt. 罚款, 精炼, 澄清
 finespun	10	'fainspʌn	a. 细纺的, 纤细的, 过分精密的
 finess	10	faɪnz	n. [复数]；【冶金学】粉末
 finesse	6	fi'nes	n. 策略, 手段, (桥牌中的)飞牌	v. 用计谋处理, 出小牌
 finessed	10	fəˈnest	v. 手腕, 手段, 技巧( finesse的过去式和过去分词 )
 finessing	10	fəˈnesɪŋ	v. 手腕, 手段, 技巧( finesse的现在分词 )
-finest	10	fi'nest	n. [总称]警察
+finest	1	fi'nest	n. [总称]警察
 finestill	10	faɪns'tɪl	精馏
 finestiller	10	faɪns'tɪlə	精馏器
 finestra	10	'faɪnɪstrə	n. 孔，隙缝
@@ -3075,7 +3075,7 @@ finger language	2		手语
 finger out	2		尖灭
 finger paint	2	ˈfiŋɡə peint	用手指敷的水彩（性）颜料
 finger painting	2	ˈfiŋɡə ˈpeintiŋ	n. <美>手指画法, 用手指画的画
-finger spelling	4	ˈfiŋɡə ˈspeliŋ	聋哑（用）字母表
+finger spelling	3	ˈfiŋɡə ˈspeliŋ	聋哑（用）字母表
 finger wave	2	ˈfiŋɡə weiv	手指卷发
 finger-end	10	'fɪŋɡər'end	指尖
 finger-like	10	ˈfiŋɡə laik	adj. 指状的
@@ -3087,29 +3087,29 @@ finger-shaped	10	'fiŋɡəʃeipt	adj. 指状的; 细长的
 finger-spell	10	'fɪŋɡərsp'el	v. 用指语字母交谈或表示
 fingerboard	7	'fiŋ^әbɔ:d	n. 指板, 键盘
 fingerbreadth	10	'fiŋ^әbredθ	n. 指宽,指幅(约为3/4英寸到1英寸宽)
-fingered	10	'fiŋ^әd	a. 有指的, 被手指污染的
+fingered	2	'fiŋ^әd	a. 有指的, 被手指污染的
 fingerfish	10	'fiŋ^әfiʃ	n. 海盘车
 fingerful	10	'fiŋ^әfji	n. (用一个或两个指头所取的)一点儿东西,一撮,少量
 fingerhold	10	'fɪŋɡəhəʊld	n. 以指支持, 微弱的支持
-fingering	8	'fiŋgәriŋ	n. 用指摸弄, 抚弄, 用指弹奏, 细绒线
+fingering	2	'fiŋgәriŋ	n. 用指摸弄, 抚弄, 用指弹奏, 细绒线
 fingerless	9		a. 无指的, 失去指的
 fingerlike	10	fɪŋɡə'laɪk	a. 指状的
 fingerling	8	'fiŋgәliŋ	n. 小鱼, 极小之物
 fingermark	10	ˈfɪŋgəmɑ:k	n. 手印, 指纹印
 fingernail	5	'fiŋgәneil	n. 手指甲
-fingernails	10	'fɪŋgəneɪls	n. 指甲( fingernail的复数形式 )
+fingernails	5	'fɪŋgəneɪls	n. 指甲( fingernail的复数形式 )	n. 手指甲
 fingerpaint	10	'fiŋ^әpeint	v. 用手指画
 fingerplate	10	'fiŋgәpleit	n. 指板
 fingerpost	10	'fiŋ^әpәjst	n. 指路牌, 指南, 指向柱
 fingerprint	5	'fiŋgәprint	n. 指纹	vt. 采指纹
-fingerprinted	10	ˈfɪŋgəˌprɪntid	v. 指纹( fingerprint的过去式和过去分词 )
-fingerprinting	8		[医] 指纹法
-fingerprints	10	ˈfɪŋgəˌprɪnts	n. 指纹( fingerprint的名词复数 )	v. 指纹( fingerprint的第三人称单数 )
-fingers	8		n. 梳状剔除器；手指头, 指头（finger复数）
+fingerprinted	5	ˈfɪŋgəˌprɪntid	v. 指纹( fingerprint的过去式和过去分词 )
+fingerprinting	5		[医] 指纹法
+fingerprints	5	ˈfɪŋgəˌprɪnts	n. 指纹( fingerprint的名词复数 )	v. 指纹( fingerprint的第三人称单数 )
+fingers	2		n. 梳状剔除器；手指头, 指头（finger复数）
 fingerspelling	10	'fiŋɡə'speliŋ	n. 手语；手势拼写；聋哑用字母表
 fingerstall	10	'fiŋgәstɒ:l	n. 护指套
 fingertip	5	'fiŋgәtip	n. 指尖, 指套
-fingertips	10	'fɪŋɡətɪps	n. 指尖( fingertip的复数形式 ); 手头有某物随时可供应用
+fingertips	5	'fɪŋɡətɪps	n. 指尖( fingertip的复数形式 ); 手头有某物随时可供应用
 finial	8	'fainiәl	n. 尖顶饰, 顶尖
 finical	10	'finikәl	a. 过分注意的, 过分周到的, 过分讲究的
 finically	10	ˊfinikәli	adv. 吹毛求疵地
@@ -3117,7 +3117,7 @@ finicalness	10	fini'kæliti	n. finical的变形
 finicking	10	'finikiŋ	a. 苛求的, 过分讲究细节的, 难以讨好的, 过份挑剔的, 过分讲究的
 finicky	7	'finiki	a. 过分注意的, 过分周到的, 过分讲究的
 finikin	10	'finikin	a. 过份挑剔的, 过份讲究的
-fining	10	'fainiŋ	n. 澄清
+fining	1	'fainiŋ	n. 澄清
 finis	8	'fainis	n. 终, 终结, 死
 finish	1	'finiʃ	n. 完成, 结束, 末道漆, 磨光, 完美	vt. 完成, 结束, 用完, 毁掉	vi. 结束	[计] 完成
 finish coat	3	ˈfiniʃ kəut	面漆，表面涂层
@@ -3128,15 +3128,15 @@ finish up	1		结束, 完成, 用光
 finish up with	1		以...结束
 finish with	1		完成, 结束, 与...断绝关系
 finishdo	10	ˊfiniʃdu	结束工作
-finished	4	'finiʃt	a. 完成的, 完结的, 精巧的, 完美的
+finished	1	'finiʃt	a. 完成的, 完结的, 精巧的, 完美的
 finisher	7	'finiʃә	n. 完工者, 精整工, 整理工, 精轧机, 末道清棉机, 决定性的事件	[医] 结束器, 修整器; 结束剂
-finishers	10	'finiʃə	n. 整理工；修整器；决定性的事件；最后优胜者
-finishes	10	ˈfiniʃiz	v. 结束, 完成( finish的第三人称单数 )
-finishing	5	'finiʃiŋ	a. 最后的, 终点的	[化] 涂饰
-finishing line	5	ˈfiniʃiŋ lain	n. 精整作业线, 终点线
-finishing school	5	ˈfiniʃiŋ sku:l	n. 女子精修学校
-finishing stroke	5		最后一笔;致命的最后一击
-finishing touch	5	ˈfiniʃiŋ tʌtʃ	最后一笔
+finishers	7	'finiʃə	n. 整理工；修整器；决定性的事件；最后优胜者
+finishes	1	ˈfiniʃiz	v. 结束, 完成( finish的第三人称单数 )
+finishing	1	'finiʃiŋ	a. 最后的, 终点的	[化] 涂饰
+finishing line	1	ˈfiniʃiŋ lain	n. 精整作业线, 终点线
+finishing school	1	ˈfiniʃiŋ sku:l	n. 女子精修学校
+finishing stroke	3		最后一笔;致命的最后一击
+finishing touch	2	ˈfiniʃiŋ tʌtʃ	最后一笔
 finitary	10	'fainitəri	a. 有限性的
 finite	5	'fainait	a. 有限的, 有穷的, 限定的	n. 有限物
 finitism	10	'fainaitizəm	n. 有极限论, 有限论
@@ -3144,7 +3144,7 @@ finitist	10	'fainaitist	a. 有极限论的, 有限论的
 finitude	8	'fainitju:d	n. 界限, 限制
 fink	8	fiŋk	n. 破坏罢工的人, 告发人, 密告人	[法] 内奸
 fink-out	10	'fiŋkajt	n. 食言,背信,后退
-finks	10	'fɪŋks	破坏罢工者
+finks	8	'fɪŋks	破坏罢工者
 finland	5	'finlәnd	n. 芬兰
 finlay	7		n. (Finlay)人名；(英)芬利
 finlayson	8		n. (Finlayson)人名；(英)芬利森
@@ -3154,7 +3154,7 @@ finlike	10	'fɪnlaɪk	a. 鳍状的
 finn	5	fin	n. 芬兰人
 finnan	8		熏鳕鱼
 finnanhaddock	10	'finәn'hædәk	(=finnan-addie)[动]熏鳕鱼
-finned	9	find	a. 有鳍的
+finned	5	find	a. 有鳍的
 finnegan	8		n. (Finnegan)人名；(英)芬尼根
 finnemanite	10	'finәmәnait	砷氯铅矿
 finner	10	'finә	n. 脊鳍鲸
@@ -3164,7 +3164,7 @@ finnicky	10	'finiki	a. (=finicky)吹毛求疵的, 难以讨好的
 finnish	6	'finiʃ	n. 芬兰语	a. 芬兰的, 芬兰人的, 芬兰语的
 finnmark	10	'finmɑ:k	n. 芬兰马克（芬兰的货币单位）
 finno-ugric	10	,finәj'ju:^rik	n. <芬兰>乌戈尔(语)族	a. <芬兰>乌戈尔(语)族的
-finns	10	finz	n. 芬兰人( Finn的名词复数 )
+finns	5	finz	n. 芬兰人( Finn的名词复数 )
 finny	9	'fini	a. 有鳍的, 鳍状的, 鱼族的
 fino	9	'fi:nәu	n. （西）淡色干雪利酒
 finochio	10	fɪnətʃi':əʊ	n. 甘茴香（可食用）
@@ -3187,7 +3187,7 @@ fire away	1		开枪, 把(弹药)打光, 开始讲
 fire beetle	5	ˈfaiə ˈbi:tl	萤火虫
 fire bell	3		火警; 火警警铃
 fire brigade	4		消防队	[法] 消防队
-fire burns	5		火燃烧;柴火;炉火
+fire burns	2		火燃烧;柴火;炉火
 fire bush	3	ˈfaiə buʃ	明亮部分；明亮巴豆
 fire chief	2	ˈfaiə tʃi:f	消防队长
 fire control radar	4	ˈfaiə kənˈtrəul ˈreidə	炮瞄雷达，射击（指挥）用雷达
@@ -3196,7 +3196,7 @@ fire cracker	5	ˈfaiə ˈkrækə	炮竹
 fire department	1		消防署, 消防署的全体人员
 fire drill	4		消防演习
 fire escape	2		太平门
-fire fighting	3	ˈfaiə ˈfaɪtɪŋ	救火; 消防
+fire fighting	1	ˈfaiə ˈfaɪtɪŋ	救火; 消防
 fire hall	1		消防站
 fire hose	4	ˈfaiə həuz	灭火水龙带
 fire iron	2	ˈfaiə ˈaiən	火钩
@@ -3219,7 +3219,7 @@ fire trench	4	ˈfaiə trentʃ	防火沟
 fire truck	2	ˈfaiə trʌk	n. 救火车
 fire up	1		生火, 突然发怒
 fire walker	3		太阳神之宝
-fire walking	3	ˈfaiə ˈwɔ:kɪŋ	渡火
+fire walking	1	ˈfaiə ˈwɔ:kɪŋ	渡火
 fire warden	4	ˈfaiə ˈwɔ:dn	地区防火指挥员
 fire wheel	2	ˈfaiə hwi:l	焰火轮
 fire worship	4		n. 拜火
@@ -3242,27 +3242,27 @@ fireback	9	'faiәbæk	[机] 炉板
 fireball	6	'faiәbɒ:l	n. 火球, 大流星
 fireballer	10	'faiә,bɔ:lә(r)	n. 投快速球取胜的投手
 fireballing	10	'faiә,bɔ:liŋ	a. 投手速度很快的, 充满热诚活力的
-fireballs	10	ˈfaiəbɔ:lz	n. 火球( fireball的复数形式 ); 大流星; （旧式）燃烧弹; <美口>工作起来劲头十足的人
+fireballs	6	ˈfaiəbɔ:lz	n. 火球( fireball的复数形式 ); 大流星; （旧式）燃烧弹; <美口>工作起来劲头十足的人
 firebase	9	'faiәbeis	n. 重火力点(向敌人发射重型炮火的军事基地)
 firebird	7	'faiәbә:d	n. 北美黄鹂鸟
 fireboard	10	'faɪərbɔ:d	n. 壁炉遮板
 fireboat	9	'faiәbәut	n. 救火船
 firebomb	8	'faiәbɔm	n. 火焰炸弹(燃烧弹和凝固汽油弹的总称)
-firebombed	10	ˈfaiəbɔmd	v. 火焰炸弹（燃烧弹和凝固汽油弹的总称）( firebomb的过去式和过去分词 )
+firebombed	8	ˈfaiəbɔmd	v. 火焰炸弹（燃烧弹和凝固汽油弹的总称）( firebomb的过去式和过去分词 )
 firebomber	10	'faɪəbɒmə	n. 使用燃烧弹进攻者, 用火焰弹轰击者, 投燃烧弹者
-firebombing	9	ˈfaiəbɔmɪŋ	v. 火焰炸弹（燃烧弹和凝固汽油弹的总称）( firebomb的现在分词 )
-firebombs	10	ˈfaiəbɔmz	n. 火焰炸弹（燃烧弹和凝固汽油弹的总称）( firebomb的名词复数 )	v. 火焰炸弹（燃烧弹和凝固汽油弹的总称）( firebomb的第三人称单数 )
+firebombing	8	ˈfaiəbɔmɪŋ	v. 火焰炸弹（燃烧弹和凝固汽油弹的总称）( firebomb的现在分词 )
+firebombs	8	ˈfaiəbɔmz	n. 火焰炸弹（燃烧弹和凝固汽油弹的总称）( firebomb的名词复数 )	v. 火焰炸弹（燃烧弹和凝固汽油弹的总称）( firebomb的第三人称单数 )
 firebox	8	'faiәbɒks	n. 火室, 燃烧室	[化] 燃烧室
 firebrand	8	'faiәbrænd	n. 火把, 在燃烧的木柴, 煽动叛乱者
-firebrands	10	ˈfaiəbrændz	n. 火把( firebrand的复数形式 ); 燃烧的木柴; 放火者; 煽动叛乱者
+firebrands	8	ˈfaiəbrændz	n. 火把( firebrand的复数形式 ); 燃烧的木柴; 放火者; 煽动叛乱者
 firebreak	9	'faiәbreik	n. 防火障
 firebrick	10	'faiәbrik	n. 耐火砖
 firebricks	10	'faɪəbrɪk	n. 耐火砖
 firebug	10	'faiәbʌg	n. 放火者, 放火狂, 萤火虫
 fireclay	10	'faiәklei	n. 火泥, 耐火土
 firecracker	7	'faiәkrækә	n. 爆竹, 鞭炮	[化] 爆竹; 鞭炮
-firecrackers	10	'faɪəkrækərz	n. 爆竹, 鞭炮( firecracker的复数形式 )
-fired	7		n. 因祸得福（电影名）
+firecrackers	7	'faɪəkrækərz	n. 爆竹, 鞭炮( firecracker的复数形式 )
+fired	1		n. 因祸得福（电影名）
 fired-up	10	'faɪəd'ʌp	adj. [俚语]热心的
 firedamp	10	'faiәdæmp	n. 甲烷, 沼气	[化] 沼气; 瓦斯; 密封防火墙(采矿)
 firedog	10	'faiәdɔ^	n. 薪架
@@ -3271,9 +3271,9 @@ firedrake	10	'faiәdreik	n. 喷火龙
 firefang	10	'faiәfæŋ	vi.(肥料、大麦等)受热变质
 firefight	7	'faiәfait	n. [军]交火,火战,炮战
 firefighter	4	ˈfaɪəfaɪtə(r)	n. <美>消防队员
-firefighters	10	'faɪəˌfaɪtəz	n. <美>消防队员( firefighter的复数形式 )
-firefighting	9	'faɪəfaɪtɪŋ	消防
-fireflies	10	ˈfaɪəˌflaɪz	n. 萤火虫( firefly的名词复数 )
+firefighters	4	'faɪəˌfaɪtəz	n. <美>消防队员( firefighter的复数形式 )
+firefighting	7	'faɪəfaɪtɪŋ	消防
+fireflies	7	ˈfaɪəˌflaɪz	n. 萤火虫( firefly的名词复数 )
 fireflood	10	'faiәflʌd	n. 火驱(法)
 firefly	7	'faiәflai	n. 萤火虫
 firegrate	10	faɪəɡ'reɪt	炉篦[条]
@@ -3287,23 +3287,23 @@ firelighter	9	ˈfaɪəlaɪtə(r)	n. 引火物
 firelock	10	'faiәlɒk	n. 以燧石发火的旧式枪, 燧发枪兵, 明火枪
 fireman	4	'faiәmәn	n. 救火队员, 消防队员	[机] 司炉
 fireman's carry	4		【摔跤】肩摔
-firemen	10	'faiәmәn	n. 消防员（fireman的复数）
+firemen	4	'faiәmәn	n. 消防员（fireman的复数）	n. 救火队员, 消防队员	[机] 司炉
 firenew	10	ˊfaiәnjuː	a. 全新的
 fireplace	4	'faiәpleis	n. 壁炉
 fireplaced	10	'faɪəpleɪs	n. 壁炉；火炉；野外炉
-fireplaces	10	ˈfaiəpleisiz	n. 壁炉( fireplace的复数形式 )
+fireplaces	4	ˈfaiəpleisiz	n. 壁炉( fireplace的复数形式 )	n. 壁炉
 fireplug	9	'faiәplʌg	n. 消防龙头, 消防栓
 fireplugs	10	'faɪəplʌg	n. 消防栓, 消防塞
 firepot	10	faɪə'ri:pɒt	火罐, 坩埚, 火盂; 炉膛
 firepower	6	'faiәpauә	n. 火力
 fireproof	8	'faiәpru:f	a. 耐火的, 防火的	vi. 变成有耐火性
-fireproofed	10	ˈfaɪəˌpru:ft	v. 使防火, 使耐火( fireproof的过去式和过去分词 )
-fireproofing	10	'faiәpru:fiŋ	n. 防火, 耐火
-fireproofs	10	ˈfaɪəˌpru:fs	v. 使防火, 使耐火( fireproof的第三人称单数 )
+fireproofed	8	ˈfaɪəˌpru:ft	v. 使防火, 使耐火( fireproof的过去式和过去分词 )
+fireproofing	8	'faiәpru:fiŋ	n. 防火, 耐火
+fireproofs	8	ˈfaɪəˌpru:fs	v. 使防火, 使耐火( fireproof的第三人称单数 )
 firer	10	'fairә	n. 放火者, 开炮者, 发火器
 fireroom	10	'faiәru:m	n. 锅炉间, 火室
 fireside	7	'faiәsaid	n. 炉边, 家庭, 家庭生活	a. 在火炉边的, 非正式的
-firesides	10	ˈfaɪəˌsaɪdz	n. 炉边( fireside的复数形式 )
+firesides	7	ˈfaɪəˌsaɪdz	n. 炉边( fireside的复数形式 )	n. 炉边, 家庭, 家庭生活	a. 在火炉边的, 非正式的
 firespotter	10	ˊfaiәspɒtә	n. 森林火灾监视员
 firestone	9	'faiәstәun	n. 燧石, 耐火石
 firestorm	7	'faiәstɔ:m	n. 风暴性大火
@@ -3321,15 +3321,15 @@ firewood	6	'faiәwud	n. 木柴
 firework	5		n. 烟火具, 烟火, 烟火信号弹, 焰火, 激情的表现
 fireworks	5	'faiәwә:ks	n. 烟火, 激烈争论	[化] 焰火
 fireworm	10	'faiәw\\\\:m	n. 萤火虫
-firing	4	'faiәriŋ	n. 烧毁, 焚烧, 加热, 添煤	[计] 点火
-firing chamber	4	ˈfaiəriŋ ˈtʃeimbə	火室
-firing line	4	ˈfaiəriŋ lain	n. 射击线, 作战最前线
-firing mechanism	4	ˈfaiəriŋ ˈmekənizəm	击发机构，发火机
-firing off	4		na. 发射(火箭等)；发炮；使爆炸；熄灭(火)
-firing party	4		行刑队,鸣枪队
+firing	1	'faiәriŋ	n. 烧毁, 焚烧, 加热, 添煤	[计] 点火
+firing chamber	3	ˈfaiəriŋ ˈtʃeimbə	火室
+firing line	1	ˈfaiəriŋ lain	n. 射击线, 作战最前线
+firing mechanism	2	ˈfaiəriŋ ˈmekənizəm	击发机构，发火机
+firing off	1		na. 发射(火箭等)；发炮；使爆炸；熄灭(火)
+firing party	1		行刑队,鸣枪队
 firing pin	4	ˈfaiəriŋ pin	撞针; 击针
-firing squad	4	ˈfaiəriŋ skwɔd	n. 行刑队, 执行死刑的射击队
-firings	10	'faɪərɪŋ	n. 开火；烧制；解雇；生火	v. 开火；烧制；解雇（fire的ing形式）；点燃；激励	n. (Firing)人名；(英)法尔林
+firing squad	3	ˈfaiəriŋ skwɔd	n. 行刑队, 执行死刑的射击队
+firings	1	'faɪərɪŋ	n. 开火；烧制；解雇；生火	v. 开火；烧制；解雇（fire的ing形式）；点燃；激励	n. (Firing)人名；(英)法尔林
 firkin	10	'fә:kin	n. 木制小桶, 容量名
 firlot	10	'fә:lɔt	费罗(苏格兰的干容量单位)
 firm	1	fә:m	n. 公司, 商号	a. 坚定的, 坚强的, 牢固的, 结实的, 坚硬的, 坚挺的, 严格的, 确定的	vt. 使牢固, 使坚定	vi. 变稳固, 变坚实
@@ -3338,10 +3338,10 @@ firm-specific	10	fə:m spiˈsifik	adj. 公司特有的
 firmament	7	'fә:mәmәnt	n. 天空, 苍天
 firmamental	10	.fә:mә'mentәl	a. 天空的, 苍天的
 firman	10	'fә:mәn	n. (昔时土耳其皇帝等的)敕令
-firmer	10	'fә:mә	a. 圆凿或凿子的；坚固的
+firmer	1	'fә:mә	a. 圆凿或凿子的；坚固的
 firmly	3	'fә:mli	adv. 坚固, 坚定, 断然
 firmness	6	'fә:mnis	n. 坚固, 坚牢, 坚定
-firms	8		n. 公司, 厂商（firm的复数）
+firms	1		n. 公司, 厂商（firm的复数）	n. 公司, 商号	a. 坚定的, 坚强的, 牢固的, 结实的, 坚硬的, 坚挺的, 严格的, 确定的	vt. 使牢固, 使坚定
 firmware	8	'fә:m,weә	[计] 固件
 firmy	10	'fә:mi	[俄]联合公司
 firn	10	fә:n	n. 粒雪, 积雪
@@ -3357,7 +3357,7 @@ first appearance	2		首次露面	首次出现	首次出庭	首次登台
 first balcony	4		= dress circle
 first base	1	fə:st beis	n. 一垒的位置
 first class	1		第一堂课
-first cutting	4	fə:st ˈkʌtɪŋ	第一次割刈，割下第一茬
+first cutting	1	fə:st ˈkʌtɪŋ	第一次割刈，割下第一茬
 first edition	3	fə:st iˈdiʃən	初版
 first estate	2		第一等级（三个等级之首, 在英国指上院全体主教或大主教议员, 在法国指僧侣）
 first ever	1	fə:st ˈevə	a. 首次的；前所未有的；史无前例的
@@ -3477,16 +3477,16 @@ fishbolt	10	'fiʃbәjlt	n. 鱼尾板螺栓, 轨条螺栓
 fishbone	9	'fiʃbәun	n. 鱼骨
 fishbowl	8	'fiʃbәul	n. 玻璃鱼缸
 fisheater	10	'fiʃ,i:tә(r)	n. <美俚>天主教徒
-fished	10	fiʃt	v. 捕鱼( fish的过去式和过去分词 ); 钓鱼; 摸出; 掏出
+fished	1	fiʃt	v. 捕鱼( fish的过去式和过去分词 ); 钓鱼; 摸出; 掏出
 fisher	4	'fiʃә	n. 渔夫, 食鱼动物, 渔船
 fisherfolk	9	fɪʃə'fəʊk	n. 渔民; 渔工
-fisheries	10	ˈfɪʃəri:z	n. 渔场( fishery的名词复数 ); 渔业; 养鱼场
+fisheries	4	ˈfɪʃəri:z	n. 渔场( fishery的名词复数 ); 渔业; 养鱼场
 fisherman	4	'fiʃәmәn	n. 渔夫, 钓鱼者, 渔船
 fisherman's bend	4	ˈfɪʃəmənz	渔人结
 fisherman's knot	4		渔网结
 fisherwoman	9	ˈfɪʃəwʊmən	渔婆；渔妇
 fishery	4	'fiʃәri	n. 渔业	[法] 捕鱼, 捕鱼权
-fishes	10	'fiʃiz	n. 鱼类（fish的复数）
+fishes	1	'fiʃiz	n. 鱼类（fish的复数）	n. 鱼, 鱼肉, 鱼类, 接合板	vt. 钓, 钓鱼, 查出, 用接合板连接	vi. 捕鱼, 钓鱼, 用钩捞取, 摸索寻找
 fisheye	10	'fiʃai	n. 鱼眼石, 怀疑的注视
 fishfinder	8		鱼群探测仪
 fishgarth	10	fɪʃ'ɡɑ:θ	n. 鱼梁
@@ -3496,18 +3496,18 @@ fishhook	8	'fiʃhuk	n. 鱼钩, 钓钩
 fishify	10	'fɪʃɪfaɪ	v. 供应鱼, 准备鱼
 fishily	10	'fiʃili	adv. 无表情地, 多鱼地
 fishiness	10	'fiʃinis	n. 多鱼, 鱼味, 腥臭
-fishing	3	'fiʃiŋ	n. 钓鱼, 鱼业	a. 钓鱼的
-fishing boat	3	ˈfɪʃɪŋ bəut	渔船
+fishing	1	'fiʃiŋ	n. 钓鱼, 鱼业	a. 钓鱼的
+fishing boat	2	ˈfɪʃɪŋ bəut	渔船
 fishing eagle	3	ˈfɪʃɪŋ ˈi:ɡl	鱼雕
 fishing gear	3	ˈfɪʃɪŋ ɡiə	打捞装置; 鱼具
-fishing ground	3		渔场
+fishing ground	1		渔场
 fishing licence	3	ˈfɪʃɪŋ ˈlaisəns	捕捞许可证
-fishing line	3		钓丝
+fishing line	1		钓丝
 fishing net	3		n. 渔网
 fishing permit	3		钓鱼许可证
-fishing population	3		n. 渔民
+fishing population	1		n. 渔民
 fishing rod	3		钓鱼桿
-fishing season	3		n. 渔汛期
+fishing season	1		n. 渔汛期
 fishing smack	5	ˈfɪʃɪŋ smæk	渔船
 fishing tackle	3		钓具
 fishing vessel	3	ˈfɪʃɪŋ ˈvesəl	渔船
@@ -3518,7 +3518,7 @@ fishline	10	'fiʃlain	n. 钓丝
 fishman	9		n. 捕鱼人, 捕鱼船
 fishmeal	9	'fɪʃmi:l	n. 鱼粉
 fishmonger	7	'fiʃ.mʌŋgә	n. 鱼贩, 鱼商
-fishmongers	10	ˈfɪʃˌmʌŋgəz	n. 鱼贩, 鱼商( fishmonger的复数形式 )
+fishmongers	7	ˈfɪʃˌmʌŋgəz	n. 鱼贩, 鱼商( fishmonger的复数形式 )
 fishnet	8		n. 鱼网, 伪装网
 fishpaste	10	'fɪʃpeɪst	鱼酱
 fishplate	10	'fiʃpleit	n. 鱼尾板	[机] 鱼尾板
@@ -3527,9 +3527,9 @@ fishpot	10	'fiʃpɔt	n. 捕鱼笼
 fishpound	10	'fiʃpajnd	n. <方>(捕鱼用的)潜网,鱼梁,拦鱼堰
 fishskin	10	'fiʃskin	n. 鱼皮, (尤指)鲨皮
 fishtail	8	'fiʃteil	a. 鱼尾状的	vi. 摆尾飞行
-fishtailed	10	ˈfɪʃˌteɪld	v. 摇摆尾翼而减缓飞行速度( fishtail的过去式和过去分词 )
-fishtailing	10	ˈfɪʃˌteɪlɪŋ	v. 摇摆尾翼而减缓飞行速度( fishtail的现在分词 )
-fishtails	10	ˈfɪʃˌteɪlz	v. 摇摆尾翼而减缓飞行速度( fishtail的第三人称单数 )
+fishtailed	8	ˈfɪʃˌteɪld	v. 摇摆尾翼而减缓飞行速度( fishtail的过去式和过去分词 )
+fishtailing	8	ˈfɪʃˌteɪlɪŋ	v. 摇摆尾翼而减缓飞行速度( fishtail的现在分词 )
+fishtails	8	ˈfɪʃˌteɪlz	v. 摇摆尾翼而减缓飞行速度( fishtail的第三人称单数 )
 fishway	10	'fiʃwei	n. 鱼道, 鱼梯
 fishwife	9	'fiʃwaif	n. 卖鱼妇, 说话粗野的女人
 fishwoman	10	'fiʃ,wjmәn	n. (=fishwife)卖鱼妇,女鱼贩,粗野的女人
@@ -3558,15 +3558,15 @@ fissirostral	10	,fisi'rɔstrәl	a. 有裂喙的(指某些鸟类的), 宽而深�
 fissium	10	'fisiәm	裂变产物的平衡混合物
 fissuration	10	fiʃә'reiʃәn	龟裂, 形成裂隙
 fissure	6	'fiʃә	n. 裂缝, 裂沟	v. (使)裂开, (使)分裂
-fissured	9		a. 裂缝的
-fissures	10	'fɪʃəz	n. 狭长裂缝或裂隙( fissure的名词复数 ); 裂伤; 分歧; 分裂	v. 裂开( fissure的第三人称单数 )
+fissured	6		a. 裂缝的
+fissures	6	'fɪʃəz	n. 狭长裂缝或裂隙( fissure的名词复数 ); 裂伤; 分歧; 分裂	v. 裂开( fissure的第三人称单数 )
 fissuriform	10	'fiʃәrifɔ:m	缝状的
-fissuring	10	'fiʃәriŋ	裂隙
+fissuring	6	'fiʃәriŋ	裂隙
 fist	3	fist	n. 拳头, 手	vt. 拳打, 握成拳, 紧握
 fisted	8	'fistid	a. 有拳头的, 握成拳头的
 fistfight	7	'fistfait	n. 互殴
 fistful	7	'fistfjl	n. 一把, 相当大的数量
-fistfuls	10	ˈfistfulz	n. 一撮, 一把( fistful的复数形式 )
+fistfuls	7	ˈfistfulz	n. 一撮, 一把( fistful的复数形式 )
 fistiana	10	.fisti'ænә	n. 拳击界
 fistic	10	'fistik	a. 拳击的
 fisticuff	9	'fistikʌf	n. 拳的一击
@@ -3588,7 +3588,7 @@ fit together	2		装配,协调
 fit up	2	fit ʌp	放置好; 装备必需品; 给（某人）安排住处; 给（某人）硬套罪名
 fit with	2	fit wið	给…装配…
 fitch	8	fitʃ	n. 艾鼬, 艾鼬毛皮
-fitched	10	fɪtʃ	n. 【动物】艾鼬,欧洲艾鼬(Mustela putorius)
+fitched	8	fɪtʃ	n. 【动物】艾鼬,欧洲艾鼬(Mustela putorius)
 fitchew	10	'fɪtʃu:	n. 艾鼬, 艾鼬皮毛
 fitchy	10	'fitʃi	a. 【纹章学】(指十字架)最下部分或其他特定部分是尖的
 fitful	7	'fitful	a. 断断续续的, 一阵阵的, 间歇的
@@ -3600,12 +3600,12 @@ fitness	3	'fitnis	n. 适合, 合宜, 合理, 恰当, 健康	[医] 适合性, 适
 fitness center	3		健康中心,健身房
 fitness centre	3	ˈfɪtnɪs ˈsentə	健身房
 fittage	10	'fitidʒ	装配任务
-fitted	6	'fitid	a. [表]配备的, 放在合适地位的	[计] 拟定的
-fitter	6	'fitә	n. 裁剪和试样的服装工人/裁缝, 装配工, 钳工	[化] 管工
-fitters	10	ˈfitəz	n. 适当的, 胜任的( fitter的复数形式 )
-fittest	10	fitist	a. 胜任的；适当的（fit的最高级）
-fitting	4	'fitiŋ	a. 适宜的	n. 试穿, 试衣, 装配, 装置
-fitting room	4	ˈfitiŋ ru:m	装配车间, 成型车间
+fitted	2	'fitid	a. [表]配备的, 放在合适地位的	[计] 拟定的
+fitter	2	'fitә	n. 裁剪和试样的服装工人/裁缝, 装配工, 钳工	[化] 管工
+fitters	2	ˈfitəz	n. 适当的, 胜任的( fitter的复数形式 )
+fittest	2	fitist	a. 胜任的；适当的（fit的最高级）	n. 适宜, 合身, 发作, 痉挛	a. 适宜的, 对的, 准备好的	vt. 适合, 安装, 使合身, 使适应, 使合格
+fitting	2	'fitiŋ	a. 适宜的	n. 试穿, 试衣, 装配, 装置
+fitting room	2	ˈfitiŋ ru:m	装配车间, 成型车间
 fittingly	7	'fɪtɪŋlɪ	adv. 适切地, 适合地
 fittipaldi	8		n. (Fittipaldi)人名；(英、西、葡、意)菲蒂帕尔迪
 fitup	10	'fitʌp	n. 移动舞台, 临时舞台
@@ -3633,7 +3633,7 @@ fiveling	10	'faɪvlɪŋ	五单体孪晶
 fivepence	9	'faifpәns	n. 五便士
 fivepenny	10	'faifpәni	a. 一又四分之三英寸长的, 五便士的
 fiver	5	'faivә(r)	n. (英)(非正式)五镑, 票面为五镑的钞票, (美)(非正式)票面为五元的钞票
-fivers	10	ˈfaivəz	n. <英·非正>五镑钞票( fiver的复数形式 )
+fivers	5	ˈfaivəz	n. <英·非正>五镑钞票( fiver的复数形式 )
 fives	10	faivz	n. 墙手球
 fivescore	10	'faiv'skɔ:(r)	a. 一百的
 fivesome	10	'faɪvsəm	n. 五个人一组，五件东西，有五人参加的游戏
@@ -3647,18 +3647,18 @@ fix to	2		决定,安排,准备
 fix up	2		修理好, 安排好
 fixable	9	'fiksәbl	a. 可固定的
 fixate	6	'fikseit	vi. 使固定, 使不变, 注视	vt. 使固定, 注视
-fixated	9	fɪkˈseɪtɪd	a. （对某人[某事物]）固恋, 异常依恋	v. 视线移向( fixate的过去式和过去分词 ); 注视; 使固定
-fixates	10	ˈfikseits	v. 视线移向( fixate的第三人称单数 ); 注视; 使固定
-fixating	10	ˈfikseitɪŋ	v. 视线移向( fixate的现在分词 ); 注视; 使固定
+fixated	6	fɪkˈseɪtɪd	a. （对某人[某事物]）固恋, 异常依恋	v. 视线移向( fixate的过去式和过去分词 ); 注视; 使固定
+fixates	6	ˈfikseits	v. 视线移向( fixate的第三人称单数 ); 注视; 使固定
+fixating	6	ˈfikseitɪŋ	v. 视线移向( fixate的现在分词 ); 注视; 使固定
 fixation	6	fik'seiʃәn	n. 定置, 固定, 定色	[医] 固定; 固定法, 固定术; 定影
-fixations	10	fɪkˈseɪʃənz	n. <心>固着, 固恋( fixation的复数形式 )
+fixations	6	fɪkˈseɪʃənz	n. <心>固着, 固恋( fixation的复数形式 )
 fixative	8	'fiksәtiv	a. 固定的, 定色的	n. 固定剂, 定色剂, 定影液
-fixatives	10	'fɪksətɪvz	n. 固着物( fixative的复数形式 ); 固定剂
+fixatives	8	'fɪksətɪvz	n. 固着物( fixative的复数形式 ); 固定剂
 fixator	9		[医] 介体; 固定器
 fixature	10	'fiksәtʃә	n. 发胶
-fixed	3	fikst	a. 固定的, 不变的	[法] 固定的, 确定的, 不变的
-fixed cost	3	fɪkst kɔst	固定成本
-fixed star	3	fɪkst stɑ:	n. 恒星
+fixed	2	fikst	a. 固定的, 不变的	[法] 固定的, 确定的, 不变的
+fixed cost	2	fɪkst kɔst	固定成本
+fixed star	2	fɪkst stɑ:	n. 恒星
 fixed-focus	10	'fɪkstf'əʊkəs	固定焦点
 fixed-frequency	10	'fɪkstfr'i:kwənsɪ	固定频率
 fixed-income	10	'fɪkst'ɪŋkʌm	a. 固定收入的
@@ -3668,7 +3668,7 @@ fixedly	8	'fiksidli	adv. 固定, 不变, 不动
 fixedness	10	'fiksidnis	n. 固定, 不变, 稳固
 fixer	7	'fiksә	n. 定色剂, 定影剂, 毒贩子	[化] 定影剂; 定香剂; 固色剂; 固着剂; 固定剂
 fixer-upper	10	ˈfɪksəˈʌpə	n. <美>需要修缮的房子
-fixing	6	'fiksiŋ	n. 固定, 稳固, 设备, 调料	[医] 固定
+fixing	2	'fiksiŋ	n. 固定, 稳固, 设备, 调料	[医] 固定
 fixity	8	'fiksәti	n. 固定性, 不变性, 固定物	[医] 固定, 入盆(指胎儿头)
 fixt	10	fikst	vbl.fix的过去式及过去分词
 fixture	4	'fikstʃә	n. 固定(状态), 固定物, 设备	[计] 夹具
@@ -3677,14 +3677,14 @@ fixure	10	'fɪksər	n. 固定位置, 坚定
 fiz	8	fiz	n. 发嘶嘶声, 有泡沫的饮料	v. 作嘶嘶声
 fizgig	10	'fiz^i^	n. 发嘶嘶声的烟火	a. 轻狂的
 fizz	7	fiz	vi. 嘶嘶响, 显示兴奋	n. 嘶嘶声, 兴奋, 活力
-fizzed	10	fɪzd	v. （液体, 通常指饮料）起泡, 发嘶嘶声( fizz的过去式和过去分词 )
+fizzed	8	fɪzd	v. （液体, 通常指饮料）起泡, 发嘶嘶声( fizz的过去式和过去分词 )
 fizzes	10	fɪziz	v. （液体, 通常指饮料）起泡, 发嘶嘶声( fizz的第三人称单数 )
-fizzier	10	ˈfiziə	a. 嘶嘶的, 泡沫腾涌的( fizzy的比较级 )
-fizzing	9	fɪzɪŋ	v. （液体, 通常指饮料）起泡, 发嘶嘶声( fizz的现在分词 )
+fizzier	7	ˈfiziə	a. 嘶嘶的, 泡沫腾涌的( fizzy的比较级 )
+fizzing	8	fɪzɪŋ	v. （液体, 通常指饮料）起泡, 发嘶嘶声( fizz的现在分词 )
 fizzle	7	'fizl	n. 嘶嘶声, 失败	vi. 发嘶嘶声, 失败
-fizzled	10	ˈfizld	v. 发嘶嘶声, 失败( fizzle的过去式和过去分词 )
-fizzles	10	ˈfizlz	v. 发嘶嘶声, 失败( fizzle的第三人称单数 )
-fizzling	10	ˈfizlɪŋ	v. 发嘶嘶声, 失败( fizzle的现在分词 )
+fizzled	7	ˈfizld	v. 发嘶嘶声, 失败( fizzle的过去式和过去分词 )
+fizzles	7	ˈfizlz	v. 发嘶嘶声, 失败( fizzle的第三人称单数 )
+fizzling	7	ˈfizlɪŋ	v. 发嘶嘶声, 失败( fizzle的现在分词 )
 fizzy	7	'fizi	a. 嘶嘶作响的, 起泡沫的
 ]=])
 B("fj", [=[
@@ -3695,7 +3695,7 @@ fjeld	10	fjeld	n. (北欧等的)冰蚀高原
 fjeldbotn	10	'fjeldbәtn	[挪]冰蚀冰斗
 fjell	10	fjel	冰蚀沼地
 fjord	7	fjɔ:d	n. 峡湾
-fjords	10	fjɔ:dz	n. 峡湾, 海岸峡江( fjord的复数形式 )
+fjords	7	fjɔ:dz	n. 峡湾, 海岸峡江( fjord的复数形式 )
 ]=])
 B("fl", [=[
 fl	8		abbr. 焦距（focal length）；外国语（foreign language）；[物]呎朗伯（亮度单位）
@@ -3703,8 +3703,8 @@ flab	8	flæb	n. 松弛
 flabber	10	flæb	n. [口语]；松弛的肌肉；松弛(或不结实)的东西；松弛, 不结实
 flabbergast	9	'flæbәgæst	vt. 使大吃一惊, 哑然失色
 flabbergasted	7		a. 目瞪口呆, 惊愕
-flabbergasting	10	ˈflæbəˌgæstɪŋ	v. 使吃惊, 使目瞪口呆( flabbergast的现在分词 )
-flabbergasts	10	ˈflæbəˌgæsts	v. 使吃惊, 使目瞪口呆( flabbergast的第三人称单数 )
+flabbergasting	9	ˈflæbəˌgæstɪŋ	v. 使吃惊, 使目瞪口呆( flabbergast的现在分词 )
+flabbergasts	9	ˈflæbəˌgæsts	v. 使吃惊, 使目瞪口呆( flabbergast的第三人称单数 )
 flabbier	10	ˈflæbi:ə	a. 肌肉松垂的, 肥胖的( flabby的比较级 )
 flabbily	10	'flæbili	adv. 软弱地, 无生气地, 无活力地, 松弛地
 flabbiness	10	'flæbinis	n. 软弱, 无气力
@@ -3739,9 +3739,9 @@ flagella	8	flә'dʒelә	[医] 鞭毛(原虫), 鞭节(昆虫)
 flagellant	10	'flædʒilәnt	a. (言语)刺人的, 伤人的
 flagellantism	10	f'lædʒələntɪzəm	自行鞭打（的）
 flagellate	9	'flædʒәleit	vt. 鞭打, 鞭挞	a. 鞭状的, 鞭索形的, 有鞭毛的	n. 鞭毛虫
-flagellated	10	'flædʒәleitid	a. [生物]生有鞭毛的, 生有匍匐茎的
-flagellates	10	f'lædʒəleɪtz	v. 鞭打, 鞭挞( flagellate的第三人称单数 )
-flagellating	10	ˈflædʒəˌleɪtɪŋ	v. 鞭打, 鞭挞( flagellate的现在分词 )
+flagellated	9	'flædʒәleitid	a. [生物]生有鞭毛的, 生有匍匐茎的
+flagellates	9	f'lædʒəleɪtz	v. 鞭打, 鞭挞( flagellate的第三人称单数 )
+flagellating	9	ˈflædʒəˌleɪtɪŋ	v. 鞭打, 鞭挞( flagellate的现在分词 )
 flagellation	9	.flædʒә'leiʃәn	n. 鞭打	[医] 1轻叩法; 鞭击; 鞭毛突出
 flagellator	10	'flædʒeleitә	n. 鞭打者
 flagellatory	10	'flædʒәlәtəri	a. 鞭打的
@@ -3754,34 +3754,34 @@ flagellums	10	fləˈdʒeləmz	n. 鞭毛, 鞭子, 鞭状匍匐枝( flagellum的�
 flageolet	10	.flædʒә'let	n. 六孔竖笛
 flagfeather	10	'flæ^,feðә(r)	n. 鸟翅的翮
 flagfish	10	'flæ^fiʃ	花尾汤鲤
-flagged	9	flæɡd	a. （已醉得）不能再喝的
+flagged	3	flæɡd	a. （已醉得）不能再喝的
 flagger	10	'flæ^ә	n. 野生鸢尾花
-flagging	7	'flægiŋ	n. 铺砌石板, 铺石材料, 石板路	a. 下垂的, 衰弱的, 萎靡不振的
+flagging	3	'flægiŋ	n. 铺砌石板, 铺石材料, 石板路	a. 下垂的, 衰弱的, 萎靡不振的
 flaggy	8	'flægi	a. 多扁石的, 多菖蒲的, 凋萎的, 松软的
 flagitate	10	'flædʒәteit	v. 苦苦哀求, 恳求
 flagitious	10	flә'dʒiʃәs	a. 极恶的, 残忍的, 凶恶的
 flagman	10	'flægmәn	n. 旗手, 信号旗手, 平交道看守
 flagon	9	'flægәn	n. 酒壶
-flagons	10	ˈflæɡənz	n. 酒壶, 大肚酒瓶( flagon的复数形式 )
+flagons	9	ˈflæɡənz	n. 酒壶, 大肚酒瓶( flagon的复数形式 )
 flagpole	7	'flægpәul	n. 旗竿
-flagpoles	10	f'læɡpəʊlz	n. 旗杆( flagpole的复数形式 )
+flagpoles	7	f'læɡpəʊlz	n. 旗杆( flagpole的复数形式 )	n. 旗竿
 flagrance	10	f'leɪɡrəns	n. 罪大恶极, 恶名昭彰
 flagrancy	10	'fleigrәnsi	n. 极恶昭彰, 明目张胆
 flagrant	7	'fleigrәnt	a. 极端明显的, 不能容忍的, 恶名昭著的	[法] 公然的, 罪恶昭彰的, 现行的
 flagrantly	8	'fleɪɡrəntlɪ	adv. 罪恶昭彰地; 千真万确地, 极恶地; 悍然; 横加
 flagroot	10	fləɡ'ru:t	蒲根
 flagship	6	'flægʃip	n. 旗舰
-flagships	10	ˈflæɡˌʃips	n. （舰队的）旗舰( flagship的复数形式 )
+flagships	6	ˈflæɡˌʃips	n. （舰队的）旗舰( flagship的复数形式 )
 flagstaff	9	'flægstæf	n. 旗竿
 flagstaffite	10	flæ^'stæfait	柱晶松脂石
-flagstaffs	10	'flæɡstæf	n. 旗杆
+flagstaffs	9	'flæɡstæf	n. 旗杆
 flagstick	9	'flæ^stik	n. [高尔夫](指明洞穴号数的)标指旗
 flagstone	7	'flægstәun	n. 石板
-flagstones	10	ˈflægˌstəʊnz	n. 石板, 铺石路( flagstone的复数形式 )
+flagstones	7	ˈflægˌstəʊnz	n. 石板, 铺石路( flagstone的复数形式 )
 flail	6	fleil	n. 连枷	v. 用连枷打, 打
-flailed	10	fleɪld	v. 鞭打( flail的过去式和过去分词 ); 用连枷脱粒; （臂或腿）无法控制地乱动; 扫雷坦克
-flailing	7	fleɪlɪŋ	v. 鞭打( flail的现在分词 ); 用连枷脱粒; （臂或腿）无法控制地乱动; 扫雷坦克
-flails	10	fleɪlz	v. 鞭打( flail的第三人称单数 ); 用连枷脱粒; （臂或腿）无法控制地乱动; 扫雷坦克
+flailed	6	fleɪld	v. 鞭打( flail的过去式和过去分词 ); 用连枷脱粒; （臂或腿）无法控制地乱动; 扫雷坦克
+flailing	6	fleɪlɪŋ	v. 鞭打( flail的现在分词 ); 用连枷脱粒; （臂或腿）无法控制地乱动; 扫雷坦克
+flails	6	fleɪlz	v. 鞭打( flail的第三人称单数 ); 用连枷脱粒; （臂或腿）无法控制地乱动; 扫雷坦克
 flair	5	fleә	n. 鉴别力, 才能, 天资, 资质, 眼光
 flajolotite	10	flædʒә'lәutait	锑铁土
 flak	7	flæk	n. 高射炮, 对空炮火, 广告, 宣传
@@ -3791,11 +3791,11 @@ flake down	5		雪片似地落下,纷纷落下
 flake off	5		剥落
 flake out	5		入睡, 昏过去, 昏迷, 昏倒
 flakeboard	10	'fleikbɔ:d	n. 刨花板(用碎木片胶压成)
-flaked	9	fleikt	a. 睡去的；精疲力竭的；失去知觉的
+flaked	5	fleikt	a. 睡去的；精疲力竭的；失去知觉的
 flakey	10	'fleiki	a. 古怪的,疯疯癫癫的
 flakily	10	ˊfleikili	adv. 薄片地;薄而易剥落地
 flakiness	9	'fleɪkɪnəs	n. 成薄片, 片状
-flaking	9	'fleikiŋ	[机] 剥落
+flaking	5	'fleikiŋ	[机] 剥落
 flako	10	'fleikәu	a. <美俚>喝醉的
 flaky	7	'fleiki	a. 薄片的, 成片的, 薄而易剥落的
 flam	10	flæm	n. 谎, 假话	v. 欺瞒, 欺骗
@@ -3821,7 +3821,7 @@ flame up	3		爆发
 flame-coloured	10	'fleim,kʌləd	a. 鲜艳的；橘红色的；火焰色的
 flame-out	10	'fleim,aut	n. 熄灭; （发动机）熄火; 疲劳过度
 flame-thrower	10	ˈfleɪmˌθrəʊə	n. 火焰喷射器
-flamed	10	fleimd	v. （如感情）迸发( flame的过去式和过去分词 ); 燃烧; 变亮; 面红
+flamed	3	fleimd	v. （如感情）迸发( flame的过去式和过去分词 ); 燃烧; 变亮; 面红
 flamelet	10	'fleɪmlɪt	n. 小火焰单元
 flamen	10	'fleimen	n. 祭司
 flamenco	7	flә'meŋkәu	n. 弗拉曼柯舞, 弗拉曼柯舞曲
@@ -3833,10 +3833,10 @@ flamer	10	'fleimә	n. 火焰喷射器；[俚]公开的同性恋者
 flameresistant	10	.fleimri'zistәnt	a. 抗火的, 耐火的
 flamethrower	10	'fleim.θrәuә	n. 喷火器操纵者, 喷火器
 flamines	10	flə'maɪnz	n. （古罗马的）祭司( flamen的名词复数 )
-flaming	6	'fleimiŋ	a. 燃烧的, 热烈的, 色彩鲜明的
+flaming	3	'fleimiŋ	a. 燃烧的, 热烈的, 色彩鲜明的
 flamingo	7	flә'miŋgәu	n. 红鹤, 火烈鸟
-flamingoes	10	fləˈmɪŋgəʊz	n. 红鹳, 火烈鸟（羽毛粉红、长颈的大涉禽）( flamingo的名词复数 )
-flamingos	10	fləˈmɪŋgəʊz	n. 红鹳, 火烈鸟（羽毛粉红、长颈的大涉禽）( flamingo的复数形式 )
+flamingoes	7	fləˈmɪŋgəʊz	n. 红鹳, 火烈鸟（羽毛粉红、长颈的大涉禽）( flamingo的名词复数 )
+flamingos	7	fləˈmɪŋgəʊz	n. 红鹳, 火烈鸟（羽毛粉红、长颈的大涉禽）( flamingo的复数形式 )
 flammability	9	.flæmә'biliti	n. 易燃性, 可燃性	[化] 可燃性
 flammable	7	'flæmәbl	a. 易燃的, 可燃性的	[电] 可燃的
 flammate	10	'flæmeit	火焰色
@@ -3863,9 +3863,9 @@ flanerie	10	f'lænəri:	n. 漫无目的，无所事事
 flaneur	10	flæ'nɜ:	n. <法>浪荡子, 爱闲荡的人
 flang	10	f'læŋ	abbr. flowchart language 流程图语言
 flange	7	flændʒ	n. 边缘, 轮缘, 凸缘	vt. 装凸缘
-flanged	9	flændʒd	带凸缘的, 用法兰连接的, 折边的
+flanged	7	flændʒd	带凸缘的, 用法兰连接的, 折边的
 flanger	10	'flændʒә	n. 凸缘机, 除雪器, 凸缘工人	[机] 摺缘器
-flanges	10	flændʒz	n. （机械等的）凸缘, （火车的）轮缘( flange的复数形式 )
+flanges	7	flændʒz	n. （机械等的）凸缘, （火车的）轮缘( flange的复数形式 )
 flanging	10	'flændʒiŋ	卷[折]边, 折缘, 凸缘, 外(缘)翻边, 翻口, 制成法兰
 flank	5	flæŋk	n. 侧面, 侧腹, 胁, 腰窝肉	vt. 攻击侧面, 守侧面	vi. 侧面与...相接
 flank steak	5	flæŋk steik	牛后腹肉排
@@ -3873,7 +3873,7 @@ flanken	10	'flæŋkәn	[复]n.<美>(蔬菜炖)后腹肉牛排
 flanker	7	'flæŋkә	n. 侧面堡垒, 侧面部队, 侧冲
 flankered	10	'flæŋkə	n. 【军事】；侧面堡垒, 侧堡
 flankering	10	'flæŋkə	n. 【军事】；侧面堡垒, 侧堡
-flanking	8		n. 下齿面加工；侧面攻击	a. 侧翼的	v. 侧面相接；置于…的侧面；侧面攻击（flank的ing形式）
+flanking	5		n. 下齿面加工；侧面攻击	a. 侧翼的	v. 侧面相接；置于…的侧面；侧面攻击（flank的ing形式）
 flannel	6	'flænl	n. 法兰绒, 法兰绒衣服
 flannel-mouthed	10	'flænəl'majðd	a. 甜言蜜语的, 乡土音很重的
 flannelboard	10	'flænəlbɔ:d	n. 法兰绒板(一种教学用具, 示教用的图例等经按压可粘附其上)
@@ -3889,20 +3889,20 @@ flannelmouthed	10	ˈflænlˈmauðt	a. 花言巧语的
 flannery	8		n. (Flannery)人名；(英、法)弗兰纳里
 flanning	10	'flæniŋ	窗框(或炉框)两侧斜边, 外张的, 八字形的
 flano	10	'flænәu	条子法兰绒, 薄法兰绒
-flans	10	flænz	n. 果馅饼, （轧制钱币的）坯子( flan的复数形式 )
+flans	8	flænz	n. 果馅饼, （轧制钱币的）坯子( flan的复数形式 )
 flap	5	flæp	n. 飘, 摆动, 拍打, 拍打声, 片状垂悬物	v. 拍打, 鼓翼而飞, 飘动
 flap-eared	10	'flæp'iәd	a. 有大耳朵的, 有垂耳的
 flapdoodle	10	'flæpdu:dl	n. 胡说, 梦话, 瞎话
 flapdoor	10	'flæpdɔ:(r)	n. 吊门, 活板门
 flaperon	10	'flæpәrәn	[航空]襟副翼
 flapjack	9	'flæpdʒæk	n. 烤饼, 煎饼, 小粉盒
-flapjacks	10	ˈflæpdʒæks	n. 烙饼( flapjack的复数形式 ); 大薄煎饼; 烤饼; 小粉盒
+flapjacks	9	ˈflæpdʒæks	n. 烙饼( flapjack的复数形式 ); 大薄煎饼; 烤饼; 小粉盒
 flappable	10	'flæpәbl	a. 容易兴奋的, 易于烦乱的
-flapped	10	flæpt	v. （使）上下左右移动( flap的过去式和过去分词 ); 轻拍; 焦急, 焦虑; 振（翅）
+flapped	5	flæpt	v. （使）上下左右移动( flap的过去式和过去分词 ); 轻拍; 焦急, 焦虑; 振（翅）
 flapper	8	'flæpә	n. 拍击者, 惊鸟器, 苍蝇拍, 拍击物, (英)未入社交界的少女
-flapping	8		[计] 抖动
+flapping	5		[计] 抖动
 flappy	10	'flæpi	a. 飞扬的
-flaps	10	flæps	n. 马唇肿胀
+flaps	5	flæps	n. 马唇肿胀
 flare	5	'flєә	n. 闪光, 闪耀	vi. 闪光, 闪耀	vt. 用发光信号发出, 使闪耀, 使张开
 flare away	5		旺盛地燃烧,闪闪地燃烧
 flare bomb	5		照明弹
@@ -3912,10 +3912,10 @@ flare star	5	flɛə stɑ:	耀星
 flare up	5		突然起燃, 突然燃烧, 突然发作/加剧, 突然发怒
 flare-up	7		n. 光等的骤发, 骤燃, (怒气、不满等)突然发作
 flareback	10	'flєәbæk	n. 后焰, 未料到的短暂重现
-flared	7		a. 喇叭状的
+flared	5		a. 喇叭状的
 flareout	10	'fleәaut	[航空]拉平, 扩张
-flares	10	flεәs	n. 喇叭裤
-flaring	8	'flєәriŋ	a. 发光的, 燃烧的, 引人注目的
+flares	5	flεәs	n. 喇叭裤
+flaring	5	'flєәriŋ	a. 发光的, 燃烧的, 引人注目的
 flaringly	10	f'leərɪŋlɪ	adv. 摇曳燃烧地, 华丽而俗地
 flaser	10	'fleisә	[地质]压扁
 flaserporphyry	10	fleisә'pɔ:firi	[地质]压扁斑岩
@@ -3941,43 +3941,43 @@ flash-dry	10	'flæʃ'drai	vt. 使快干
 flash-flood	10	flæʃ flʌd	n. 暴洪
 flash-forward	10	'flæʃ,fɔ:wәd	n. 提前叙述未来事件
 flashback	6	'flæʃbæk	n. 倒叙, 火舌回闪	[机] 回闪
-flashbacks	10	ˈflæʃbæks	n. （文学和电影中）闪回, 倒叙( flashback的复数形式 )
+flashbacks	6	ˈflæʃbæks	n. （文学和电影中）闪回, 倒叙( flashback的复数形式 )
 flashboard	10	'flæʃbɒ:d	n. 闸板
 flashboarding	10	'flæʃbɔːd	n. 【土木工程】水闸板，临时挡水闸门，堰板
 flashbulb	8	'flæʃbʌlb	n. 闪光灯泡
-flashbulbs	10	ˈflæʃˌbʌlbz	n. 闪光灯泡( flashbulb的复数形式 )
+flashbulbs	8	ˈflæʃˌbʌlbz	n. 闪光灯泡( flashbulb的复数形式 )
 flashcard	8	'flæʃ.kɑ:d	n. 教学用的抽认卡
-flashcards	10	'flæʃ,kɑːd	n. 教学用的抽认卡
+flashcards	8	'flæʃ,kɑːd	n. 教学用的抽认卡
 flashcube	10	'flæʃkju:b	n. 方形闪光
-flashed	10	flæʃt	v. 发出闪光( flash的过去式和过去分词 ); （使）闪现; 映出; 显示
-flasher	8	'flæʃә	n. 发出闪光之物, 闪光灯, 闪光信号	[电] 闪燃器
+flashed	3	flæʃt	v. 发出闪光( flash的过去式和过去分词 ); （使）闪现; 映出; 显示
+flasher	3	'flæʃә	n. 发出闪光之物, 闪光灯, 闪光信号	[电] 闪燃器
 flashforward	10	flæʃ'fɔ:wəd	预叙
 flashgun	10	ˈflæʃgʌn	n. 闪光操纵器
-flashier	10	ˈflæʃiə	a. 俗丽的, 浮华的, 虚饰的( flashy的比较级 )
+flashier	5	ˈflæʃiə	a. 俗丽的, 浮华的, 虚饰的( flashy的比较级 )
 flashiness	9	'flæʃɪnɪs	n. 灿烂, 瞬间
-flashing	6	'flæʃiŋ	n. 闪光, 遮雨板, 防水板	[电] 闪光
+flashing	3	'flæʃiŋ	n. 闪光, 遮雨板, 防水板	[电] 闪光
 flashlight	4	'flæʃlait	n. 手电筒, 闪光信号灯
 flashlight battery	4	ˈflæʃˌlaɪt ˈbætəri	手电筒电池
-flashlights	10	ˈflæʃˌlaɪts	n. 手电筒( flashlight的复数形式 )
+flashlights	4	ˈflæʃˌlaɪts	n. 手电筒( flashlight的复数形式 )
 flashman	8		n. 劣绅
 flashmob	10	'flæʃmɒb	n. 快闪族：通过网络召集大量互不相识的人; 约定时间在某一地点集中; 闪烁暴徒; A group of people who
 flashometer	10	flæ'ʃɔmitә	闪光分析计, 闪光仪
 flashpoint	8	ˈflæʃpɔɪnt	n. （尤指政治动乱的）爆发点; 政治动乱地区；危险地区
-flashpoints	10	'flæʃpɔɪnt	n. 闪点；闪点行动
+flashpoints	8	'flæʃpɔɪnt	n. 闪点；闪点行动
 flashtron	10	'flæʃtrɔn	气体放电断电器
 flashtube	10	'flæʃtju:b	n. 闪光管
 flashy	5	'flæʃi	a. 闪光的, 一瞬间的, 浮华的
 flask	5	flæsk	n. 细颈瓶, 烧瓶, 小水瓶	[化] 瓶; 烧瓶
 flask-shaped	10	f'lɑ:skʃ'eɪpt	瓶形的
 flasket	10	'flɑ:skit	n. 小瓶
-flasks	10	flɑ:sks	n. 瓶, 长颈瓶, <化>烧瓶( flask的复数形式 )
+flasks	5	flɑ:sks	n. 瓶, 长颈瓶, <化>烧瓶( flask的复数形式 )
 flat	2	flæt	a. 平坦的, 单调的, 无力的, 浅的, 萧条的, 干脆的, 无聊的	adv. 平直地, 断然地	n. 扁平物, 平面, 平地, 平原, 平板车	v. (使)变平
 flat arch	4	flæt ɑ:tʃ	平拱，平式炉顶，扁拱
 flat cap	3		= cloth cap
 flat knot	4	flæt nɔt	n. 平结
 flat out	2		竭尽全力, 疲惫
 flat race	2		无障碍的赛跑,平地赛跑,越野赛跑
-flat racing	5	flæt ˈreisiŋ	n. 无障碍赛跑
+flat racing	2	flæt ˈreisiŋ	n. 无障碍赛跑
 flat skin	2		un. 平蒙皮
 flat spin	3	flæt spin	n. 水平螺旋, 激动, 慌乱
 flat tax	2	flæt tæks	统扯税
@@ -4014,7 +4014,7 @@ flatirons	10	'flæt,aɪən	n. 熨斗
 flatland	7	f'lætlænd	平原
 flatlander	8	'flæt,lændə	n. 平地的居民
 flatlet	9	'flætlit	n. 小公寓, 套房
-flatlets	10	'flætlɪt	n. 套房；小公寓
+flatlets	9	'flætlɪt	n. 套房；小公寓
 flatline	10	'flætlain	n. （心脑电图呈现的）平线	vi. 死亡
 flatliner	10	'flætlainə	n. 死人；没有活力的人
 flatling	10	'flæthŋ	adv. 直挺挺地, 以(刀剑)的扁平面打击
@@ -4022,25 +4022,25 @@ flatlings	10	'flætlɪŋ	adv. [英国方言]；全身平伸地, 平卧着, 直�
 flatly	5	'flætli	adv. 枯燥无味地, 完全地, 直截了当地, 毅然地, 断然地
 flatmate	7	ˈflætmeɪt	n. 合住一套公寓的人
 flatness	7	'flætnis	n. 平坦, 平滑	[化] 平直度; 平整度; 平面度
-flats	8	flæts	n. 平原, 扁钢；低沼泽（flat的复数形式）
+flats	2	flæts	n. 平原, 扁钢；低沼泽（flat的复数形式）	a. 平坦的, 单调的, 无力的, 浅的, 萧条的, 干脆的, 无聊的	adv. 平直地, 断然地	n. 扁平物, 平面, 平地, 平原, 平板车
 flatscreen	9	flætsk'ri:n	n. 平板筛; 平面银幕; 超薄屏幕	a. 平板荧光屏的, 平面式电视的
 flatten	5	'flætn	vi. 使...不活跃, 变平	vt. 弄平, 打倒, 使失去光泽
 flatten out	5		变平, 转为水平飞行
-flattened	6	'flætnd	a. [医]（水）平扁的, 弄平的	v. 变平, 使（某物）变平( flatten的过去式和过去分词 ); 彻底打败某人
+flattened	5	'flætnd	a. [医]（水）平扁的, 弄平的	v. 变平, 使（某物）变平( flatten的过去式和过去分词 ); 彻底打败某人
 flattener	10	'flætnә	n. 压延机
-flattening	9	'flætniŋ	n. 整平；扁率；压扁作用
-flattens	10	ˈflætnz	v. 变平, 使（某物）变平( flatten的第三人称单数 ); 彻底打败某人
-flatter	5	'flætә	vt. 奉承, 阿谀, 使高兴	[机] 平面锤
-flattered	7		a. 高兴的, 感到荣幸的；过分夸赞
+flattening	5	'flætniŋ	n. 整平；扁率；压扁作用
+flattens	5	ˈflætnz	v. 变平, 使（某物）变平( flatten的第三人称单数 ); 彻底打败某人
+flatter	2	'flætә	vt. 奉承, 阿谀, 使高兴	[机] 平面锤
+flattered	2		a. 高兴的, 感到荣幸的；过分夸赞
 flatterer	9	'flætәrә	n. 阿谀者, 谄媚者
-flatterers	10	ˈflætərəz	n. 奉承者( flatterer的复数形式 )
-flatteries	10	ˈflætəri:z	n. 奉承（话）( flattery的名词复数 ); 阿谀奉承会/不会使你如愿以偿
-flattering	6	'flætәriŋ	a. 谄媚的, 讨人欢喜的
+flatterers	9	ˈflætərəz	n. 奉承者( flatterer的复数形式 )	n. 阿谀者, 谄媚者
+flatteries	6	ˈflætəri:z	n. 奉承（话）( flattery的名词复数 ); 阿谀奉承会/不会使你如愿以偿
+flattering	2	'flætәriŋ	a. 谄媚的, 讨人欢喜的
 flatteringly	9	'flætəriŋli	adv. 奉承地, 讨好地
-flatters	10	ˈflætəz	v. 向…奉承( flatter的第三人称单数 ); 阿谀; 给以愉快的感觉; 使显得更漂亮
+flatters	2	ˈflætəz	v. 向…奉承( flatter的第三人称单数 ); 阿谀; 给以愉快的感觉; 使显得更漂亮
 flattery	6	'flætәri	n. 谄媚, 阿谀, 巴结
 flattie	10	'flæti	n. 平的东西, 平跟鞋, 无跟拖鞋, 平底船, (美)(非正式)警察
-flatting	10	f'lættɪŋ	n. 使物体平滑的方法, 使油漆无光泽的方法; 宽料锯窄
+flatting	2	f'lættɪŋ	n. 使物体平滑的方法, 使油漆无光泽的方法; 宽料锯窄
 flattish	9	'flætiʃ	a. 有点平的, 稍平的
 flattop	10	'flættɒp	n. 航空母舰, 平顶的建筑
 flatty	10	'flæti	n. 平的东西, 平跟鞋, 无跟拖鞋, 平底船, (美)(非正式)警察
@@ -4058,9 +4058,9 @@ flaubert	7	flәu'ber	福楼拜(Gustave, 1821-1880 , 法国小说家)
 flaucht	10	flɔ:tʃ	(=flaught)(火或闪电的)闪光
 flaunching	10	'flɔ:ntʃiŋ	突缘
 flaunt	6	flaunt	n. 炫耀, 飘扬	v. 炫耀, 飘扬
-flaunted	10	flɔ:ntid	v. 炫耀, 夸耀( flaunt的过去式和过去分词 ); 有什么能耐就施展出来
-flaunting	9		a. 招摇的, 扬扬得意的, 夸耀的
-flaunts	10	flɔ:nts	v. 炫耀, 夸耀( flaunt的第三人称单数 ); 有什么能耐就施展出来
+flaunted	6	flɔ:ntid	v. 炫耀, 夸耀( flaunt的过去式和过去分词 ); 有什么能耐就施展出来
+flaunting	6		a. 招摇的, 扬扬得意的, 夸耀的
+flaunts	6	flɔ:nts	v. 炫耀, 夸耀( flaunt的第三人称单数 ); 有什么能耐就施展出来
 flaunty	8	'flɔ:nti	a. 虚华的
 flaur	10	flɔ:	[苏]格子花呢
 flautist	9	'flɒ:tist	n. 横笛吹奏者
@@ -4118,19 +4118,19 @@ flavoring	7	'fleivәriŋ	n. 调味料
 flavorings	10	f'leɪvərɪŋz	n. 调味品，调味料( flavoring的名词复数 )
 flavorless	8	'fleɪvəlɪs	a. <美>无味的, 无滋味的
 flavorous	10	'fleivәrәs	a. 味浓的, 很有风趣的, 有香味的
-flavors	10	ˈfleɪvəz	n. 味( flavor的名词复数 ); 韵味; 特点; 香料	v. 给…调味( flavor的第三人称单数 ); 给…增添风趣
+flavors	3	ˈfleɪvəz	n. 味( flavor的名词复数 ); 韵味; 特点; 香料	v. 给…调味( flavor的第三人称单数 ); 给…增添风趣
 flavorsome	10	fleɪ'vərsʌm	有香味的
 flavoskyrin	10	fleivә'skairin	黄天精
 flavotestaceous	10	fleivәtes'teiʃәs	淡黄褐色
 flavothebaone	10	,fleivә'θebәәun	黄蒂巴酮
 flavour	3	'fleivә	n. 味, 调味香料, 滋味, 香味, 气味, 风味, 情味, 情趣, 风韵	vt. 给...调味, 给...增添风趣, 加香料, 加味于
-flavoured	7		有...味的
+flavoured	3		有...味的
 flavourer	10	'fleɪvə	[主英国英语]	n. 味，滋味，味道；调味品，调味香料，作料	vt. 给…调味，加味于；给…增添风趣；使别具风味
 flavourful	10	'fleivәfjl	a. 味浓的,有香味的,可口的,美味的,有风趣的
-flavouring	7	'fleivәriŋ	n. 调味料
-flavourings	10	ˈfleɪvərɪŋz	n. 调味品( flavouring的复数形式 )
+flavouring	3	'fleivәriŋ	n. 调味料
+flavourings	3	ˈfleɪvərɪŋz	n. 调味品( flavouring的复数形式 )
 flavourous	10	fleɪ'vərəs	a. 有味道的, 好风味的
-flavours	10	ˈfleivəz	n. 味( flavour的名词复数 ); 味道; 特色; 特性	v. （加入香料、调味品等）给（某物）调味( flavour的第三人称单数 )
+flavours	3	ˈfleivəz	n. 味( flavour的名词复数 ); 味道; 特色; 特性	v. （加入香料、调味品等）给（某物）调味( flavour的第三人称单数 )
 flavoursome	9	ˈfleɪvəsəm	a. 味道浓郁的；有滋味的; 有味道
 flavous	10	'fleivәs	纯黄色的
 flavovirens	10	,fleivә'vairәnz	黄绿色
@@ -4138,10 +4138,10 @@ flavoviridomycin	10	,fleivәviridә'maisin	黄绿霉素
 flavucidin	10	fleivә'sidin	杀黄球菌素
 flaw	4	flɒ:	n. 缺点, 裂纹, 瑕疵, 一阵狂风	[化] 划痕; 裂缝; 裂纹
 flawed	4		a. 有缺陷的；有裂纹的；有瑕疵的
-flawing	10	f'lɔ:ɪŋ	产生裂纹
+flawing	4	f'lɔ:ɪŋ	产生裂纹
 flawless	6	'flɒ:lis	a. 无瑕疵的, 无缺点的	[化] 无裂纹的; 无裂缝的
 flawlessly	7	'flɔ:lisli	adv. 无瑕地, 完美地
-flaws	10	flɔ:z	n. 缺点( flaw的名词复数 ); 错误; 裂痕
+flaws	4	flɔ:z	n. 缺点( flaw的名词复数 ); 错误; 裂痕
 flawy	10	f'lɔ:ɪ	有缺陷的
 flax	7	flæks	n. 亚麻, 麻布, 亚麻织品	[医] 亚麻
 flaxedil	10	'flæksidil	(=gallamine triethiodide)弗拉西迪耳, 三乙碘化三 (β-二乙氨乙氧基)苯
@@ -4150,10 +4150,10 @@ flaxseed	7	'flækssi:d	n. 亚麻子, 亚麻仁	[医] 亚麻子
 flaxweed	10	f'lækswi:d	n. 云兰属, 蛋黄草类
 flaxy	10	'flæksi	a. 像亚麻的
 flay	7	flei	vt. 剥皮, 去皮, 抢夺	[医] 剥皮, 剥兽皮
-flayed	9	fleɪd	v. 痛打( flay的过去式和过去分词 ); 把…打得皮开肉绽; 剥（通常指动物）的皮; 严厉批评
+flayed	7	fleɪd	v. 痛打( flay的过去式和过去分词 ); 把…打得皮开肉绽; 剥（通常指动物）的皮; 严厉批评
 flayflint	10	'fleiflint	n. 吝啬鬼, 敲诈者
-flaying	10	f'leɪɪŋ	v. 痛打( flay的现在分词 ); 把…打得皮开肉绽; 剥（通常指动物）的皮; 严厉批评
-flays	10	fleɪz	v. 痛打( flay的第三人称单数 ); 把…打得皮开肉绽; 剥（通常指动物）的皮; 严厉批评
+flaying	7	f'leɪɪŋ	v. 痛打( flay的现在分词 ); 把…打得皮开肉绽; 剥（通常指动物）的皮; 严厉批评
+flays	7	fleɪz	v. 痛打( flay的第三人称单数 ); 把…打得皮开肉绽; 剥（通常指动物）的皮; 严厉批评
 flayum	10	'fleiәm	赭黄炭壳衣
 flea	5	fli:	n. 跳蚤	[医] 蚤
 flea-bitten	10	'fli:bitn	a. 被蚤咬的, 有蚤咬疤痕的, 白底有红色斑点的
@@ -4164,57 +4164,57 @@ fleabite	10	'fli:bait	n. 蚤咬, 蚤咬疤痕, 稍微的损伤
 flead	10	fli:d	(猪)板油
 fleam	10	fli:m	n. 放血针, 放血刀	[医] 放血刀
 fleapit	10	'fli:pit	n. 蚤窝, 肮脏的公共场所
-fleas	10	fli:z	n. 跳蚤( flea的复数形式 ); 爱财如命; 没好气地（拒绝某人的要求）
+fleas	5	fli:z	n. 跳蚤( flea的复数形式 ); 爱财如命; 没好气地（拒绝某人的要求）
 fleche	10	fleʃ	n. 尖顶塔
 fleck	6	flek	n. 斑点, 雀斑, 斑纹	vt. 使起斑点, 使有斑纹, 使有斑驳
-flecked	10	'flekt	a. 有斑点的, 有污点的
+flecked	6	'flekt	a. 有斑点的, 有污点的
 flecker	10	'flekә(r)	vt. 使有斑点, 使斑驳
-flecking	10	flek	n. 斑点；微粒, 小片	vt. 使起斑点；使有斑驳	n. (Fleck)人名；(德、法、意、英、匈、罗)弗莱克
+flecking	6	flek	n. 斑点；微粒, 小片	vt. 使起斑点；使有斑驳	n. (Fleck)人名；(德、法、意、英、匈、罗)弗莱克
 fleckless	10	'fleklis	a. 无斑点的, 无缺点的
 fleckmilz	10	'flekmilts	[德]斑点脾
-flecks	10	fleks	n. 斑点, 小点( fleck的名词复数 ); 癍
+flecks	6	fleks	n. 斑点, 小点( fleck的名词复数 ); 癍
 flecnode	10	'fleknәud	拐结点
 flection	10	'flekʃәn	n. 弯曲, 屈曲, 弯曲的部分	[医] 屈, 屈曲
 flectional	10	'flekʃənәl	a. 弯曲的, 词尾(可)变化的, 屈折的
-fled	10	fled	v. 消逝；逃走（flee的过去分词）
+fled	3	fled	v. 消逝；逃走（flee的过去分词）	vt. 逃避, 逃跑, 逃走	vi. 逃, 消失
 fledge	7	fledʒ	vt. 喂养, 用羽毛盖上, 装上羽毛	vi. 长羽毛
 fledged	7	fledʒd	a. 羽毛长齐的, 快会飞的, 成熟的, 独立的
 fledgeless	10	'fledʒlis	a. 羽毛未丰的
 fledgeling	9	'fledʒliŋ	n. 刚会飞的小鸟, 尚缺乏经验者, 初出茅庐的人	a. 初出茅庐的, 尚缺乏经验的
-fledges	10	fledʒz	v. （鸟）长羽毛( fledge的第三人称单数 ); 给（箭）装上羽毛; 把（小鸟）养到能够飞翔; 用羽毛[绒羽]装饰
-fledging	9	'fledʒɪŋ	n. 羽毛初长的雏鸟, 刚会飞的幼鸟, 无经验的人	v. （鸟）长羽毛( fledge的现在分词 ); 给（箭）装上羽毛; 把（小鸟）养到能够飞翔; 用羽毛[绒羽]装饰
+fledges	7	fledʒz	v. （鸟）长羽毛( fledge的第三人称单数 ); 给（箭）装上羽毛; 把（小鸟）养到能够飞翔; 用羽毛[绒羽]装饰
+fledging	7	'fledʒɪŋ	n. 羽毛初长的雏鸟, 刚会飞的幼鸟, 无经验的人	v. （鸟）长羽毛( fledge的现在分词 ); 给（箭）装上羽毛; 把（小鸟）养到能够飞翔; 用羽毛[绒羽]装饰
 fledgling	5	'fledʒliŋ	n. 羽毛初长的雏鸟, 刚会飞的幼鸟, 无经验的人
-fledglings	10	ˈfledʒlɪŋz	n. （刚学会飞的）幼鸟( fledgling的复数形式 ); 无经验的人
+fledglings	5	ˈfledʒlɪŋz	n. （刚学会飞的）幼鸟( fledgling的复数形式 ); 无经验的人
 flee	3	fli:	vt. 逃避, 逃跑, 逃走	vi. 逃, 消失
 flee in disorder	3		溃逃
 flee in horror	3		吓得逃跑,仓惶逃窜
 flee in terror	3		仓皇逃走
 fleece	6	fli:s	n. 羊毛, 羊毛制的覆盖物	vt. 剪下羊毛, 诈取
 fleeceable	10	'fli:sәbl	a. 易受欺诈的
-fleeces	10	fli:siz	n. 羊毛( fleece的名词复数 ); （一只羊一次剪下的）毛; 羊毛状织物; 绒头织物短上衣	v. <口>诈取某人（巨款）, 敲竹杠( fleece的第三人称单数 )
+fleeces	6	fli:siz	n. 羊毛( fleece的名词复数 ); （一只羊一次剪下的）毛; 羊毛状织物; 绒头织物短上衣	v. <口>诈取某人（巨款）, 敲竹杠( fleece的第三人称单数 )
 fleech	10	fli:tʃ	v. <方>哄骗
 fleeciness	10	'fli:sinis	n. 以羊毛盖上的, 羊毛似的东西, 蓬松的东西
-fleecing	9	fli:sɪŋ	v. <口>诈取某人（巨款）, 敲竹杠( fleece的现在分词 )
+fleecing	6	fli:sɪŋ	v. <口>诈取某人（巨款）, 敲竹杠( fleece的现在分词 )
 fleecy	9	'fli:si	a. 覆盖羊毛的, 羊毛似的, 松软的
-fleeing	6	fli:ɪŋ	v. 逃走, 逃掉( flee的现在分词 ); 逃离, 逃避
+fleeing	3	fli:ɪŋ	v. 逃走, 逃掉( flee的现在分词 ); 逃离, 逃避
 fleer	10	fliә	vi. 狞笑, 讥笑, 嘲弄	vt. 嘲笑	n. 嘲笑挖苦的话
 fleered	10	fliəd	v. 狞笑( fleer的过去式和过去分词 ); 讥笑; （做鬼脸表示轻蔑）嘲弄; 嘲笑
 fleering	10	fliərɪŋ	v. 狞笑( fleer的现在分词 ); 讥笑; （做鬼脸表示轻蔑）嘲弄; 嘲笑
 fleers	10	fliəz	v. 狞笑( fleer的第三人称单数 ); 讥笑; （做鬼脸表示轻蔑）嘲弄; 嘲笑
-flees	10	fli:z	v. 逃走, 逃掉( flee的第三人称单数 ); 逃离, 逃避
+flees	3	fli:z	v. 逃走, 逃掉( flee的第三人称单数 ); 逃离, 逃避
 fleet	3	fli:t	n. 舰队, 港湾, 小河	a. 快速的, 敏捷的, 浅的, 短暂的	adv. 浅	vi. 疾驰, 飞逝, 掠过
 fleet admiral	4	fli:t ˈædmərəl	（美国的）海军五星上将
 fleet in being	3		现存的舰队
 fleet post office	3		舰队邮局
 fleet street	3		佛里特街（英国几家报馆办事处所在地）；伦敦报业；伦敦新闻界
-fleeted	10	fliːt	a. 快速的, 敏捷的	n. 舰队；港湾；小河	vi. 飞逝；疾驰；掠过	vt. 消磨
+fleeted	3	fliːt	a. 快速的, 敏捷的	n. 舰队；港湾；小河	vi. 飞逝；疾驰；掠过	vt. 消磨
 fleeter	10	f'li:tər	小型蒸汽拖网渔船
-fleeting	5		a. 疾驰的, 短暂的, 飞逝的
+fleeting	3		a. 疾驰的, 短暂的, 飞逝的
 fleetingly	7	'fli:tɪŋlɪ	adv. 飞快地, 疾驰地
 fleetings	10	'fliːtɪŋ	a. 疾驰的；飞逝的, 短暂的；闪现的
 fleetly	10	'fli:tli	adv. 迅速地, 快速地
 fleetness	10	'fli:tnis	n. 快速, 无常
-fleets	10	fli:ts	n. 舰队( fleet的名词复数 ); 车队; 捕鱼船队; （同一机构或统一调度的）机群
+fleets	3	fli:ts	n. 舰队( fleet的名词复数 ); 车队; 捕鱼船队; （同一机构或统一调度的）机群
 fleetwood	7	'fli:twud	弗利特伍德(姓氏)
 flefdom	10	'fi:fdәm	n. 封地, 采邑
 fleischerite	10	'flaitʃәrait	纤锌矿
@@ -4240,12 +4240,12 @@ flesh-eater	10	f'leʃ'i:tər	n. 肉食性动物
 flesh-eating	10	'fleʃ,i:tiŋ	a. 食肉的
 flesh-pot	10	'fleʃ,pɒt	n. 煮肉锅
 flesh-pressing	10	f'leʃpr'esɪŋ	<非正>大范围握手
-fleshed	10	fleʃt	v. 肉( flesh的过去式和过去分词 ); 肉体; 果肉; 皮肤
+fleshed	3	fleʃt	v. 肉( flesh的过去式和过去分词 ); 肉体; 果肉; 皮肤
 flesher	10	'fleʃә	n. 屠夫
-fleshes	10	fleʃiz	v. 肉( flesh的第三人称单数 ); 肉体; 果肉; 皮肤
+fleshes	3	fleʃiz	v. 肉( flesh的第三人称单数 ); 肉体; 果肉; 皮肤
 fleshette	10	flә'ʃet	n. (霰弹爆炸出的用以杀伤的)箭头状碎片
 fleshiness	9	'fleʃinis	n. 肥胖, 多肉
-fleshing	10	'fleʃiŋ	n. 肉色紧身衣, 长膘能力	[化] 去肉; 刮肉; 削肉
+fleshing	3	'fleʃiŋ	n. 肉色紧身衣, 长膘能力	[化] 去肉; 刮肉; 削肉
 fleshings	10	f'leʃɪŋz	n. 肉色紧身衣, 削掉的肉片
 fleshless	9	'fleʃlis	a. 瘦的, 消瘦的
 fleshliness	10	'fleʃlinis	n. 肉体性, 肉欲性, 肉欲
@@ -4265,7 +4265,7 @@ fleuret	10	'fluәrit	n. 小花,小花形装饰,[击剑]花剑
 fleuron	10	'flurɔn	n. <法>花形图案的装饰
 fleurs-de-lis	@fleur-de-lis
 fleury	8	'fluri	a. 饰以百合花纹的, 臂端有花纹的
-flew	10	flu:	fly的过去式
+flew	1	flu:	fly的过去式	n. 苍蝇, 两翼昆虫, 飞行	vi. 飞, 飞翔, 飘扬, 逃走	vt. 飞, 飞越, 使飘扬, 逃出
 flewed	10	fluː	v. 飞, 飞翔（fly的过去式）	n. (Flew)人名；(英)弗卢
 flewit	10	'flu:it	冲撞, 冲击, 猛烈的打击
 flews	10	flu:z	n. (犬等的)下垂的上嘴唇
@@ -4274,7 +4274,7 @@ flex-fuel	10	fleks fjuəl	灵活燃料; 弹性燃料
 flexagon	10	'fleksә^әn	n. 纸制折曲式人像(伸屈时能使面孔变换)
 flexamine	10	'fleksәmain	蛇叶(尼润)胺
 flexcracking	10	'fleks,krækiŋ	灵活裂化
-flexes	10	fleksiz	v. 屈曲( flex的第三人称单数 ); 弯曲; （为准备大干而）显示实力; 摩拳擦掌
+flexes	5	fleksiz	v. 屈曲( flex的第三人称单数 ); 弯曲; （为准备大干而）显示实力; 摩拳擦掌
 flexi	10	'flɛksɪ	n. 福莱希（德国公司）
 flexiback	10	'fleksibæk	软背, 软脊(装帧)
 flexibility	3	.fleksi'biliti	n. 弹性, 适应性	[计] 灵活性; 适应性
@@ -4288,7 +4288,7 @@ flexiglass	10	'fleksә,^lɑ:s	透明乙酸纤维素制品
 flexile	10	'fleksail	a. 柔韧的, 可变通的
 flexility	10	,flek'silәti	n. (=flexibility)柔韧性, 敏捷性
 flexine	10	'fleksi:n	蛇叶(尼润)辛
-flexing	9	'fleksiŋ	挠曲, 可挠性
+flexing	5	'fleksiŋ	挠曲, 可挠性
 flexinine	10	'fleksinain	蛇叶(尼润)碱
 flexion	7	'flekʃәn	[医] 屈, 屈曲
 flexional	10	'flekʃənәl	a. (=flectional)可弯曲的, 屈折的
@@ -4320,18 +4320,18 @@ flick on	4		咯哒一声打开
 flick out	4		突然飞出
 flick through	4		浏览,翻阅
 flick-knives	10	flik naivz	n. 弹簧刀( flick-knife的复数形式 )
-flicked	9	flikt	v. （尤指用手指或手快速地）轻击( flick的过去式和过去分词 ); （用…）轻挥; （快速地）按开关; 向…笑了一下（或瞥
+flicked	4	flikt	v. （尤指用手指或手快速地）轻击( flick的过去式和过去分词 ); （用…）轻挥; （快速地）按开关; 向…笑了一下（或瞥
 flicker	5	'flikә	n. 闪烁, 闪光, 颤动	vi. 闪动, 闪烁, 摇动, 扑动翅膀	vt. 使摇曳, 使闪烁
 flicker out	5		闪烁,摇曳不定,忽隐忽现
 flicker-free	10	f'lɪkərfr'i:	无闪烁的
-flickered	10	ˈflikəd	v. （通常指灯光）闪烁, 摇曳( flicker的过去式和过去分词 )
-flickering	6	'flikәriŋ	a. 闪烁的, 摇曳的, 微弱的	[计] 闪烁
+flickered	5	ˈflikəd	v. （通常指灯光）闪烁, 摇曳( flicker的过去式和过去分词 )
+flickering	5	'flikәriŋ	a. 闪烁的, 摇曳的, 微弱的	[计] 闪烁
 flickeringly	10	'flikәriŋli	adv. 闪烁地, 摇曳地, 一闪一闪地
 flickery	10	f'lɪkərɪ	a. 闪烁的, 摆动的
-flicks	10	fliks	v. （尤指用手指或手快速地）轻击( flick的第三人称单数 ); （用…）轻挥; （快速地）按开关; 向…笑了一下（或瞥了一
+flicks	4	fliks	v. （尤指用手指或手快速地）轻击( flick的第三人称单数 ); （用…）轻挥; （快速地）按开关; 向…笑了一下（或瞥了一
 flied	10	flaid	v. 为fly的过去式及过去分词, (棒球)打出高飞球
 flier	5	'flaiә	n. 飞行者, 快船, 快车	[经] 投机买卖, 孤注一掷, 传单
-fliers	10	ˈflaɪəz	n. 飞行器驾驶员( flier的复数形式 ); 动作敏捷的人或动物; 速度很快的车辆; （产品的）宣传单
+fliers	5	ˈflaɪəz	n. 飞行器驾驶员( flier的复数形式 ); 动作敏捷的人或动物; 速度很快的车辆; （产品的）宣传单
 flight	2	flait	n. 飞行, 射程, 逃走, 飞跃, 飞机航程, 班机, 迁徙, 飞逝	vi. 迁徙	vt. 射击(飞禽), 为(箭)装上羽毛, 使惊飞
 flight attendant	4	flait əˈtendənt	n. 飞行服务员
 flight bag	2	flait bæɡ	n. 乘机旅行手提包, （印有航空公司名称的）小手提包
@@ -4361,11 +4361,11 @@ flighter	10	'flaitә	酿造用浮片, 刮板
 flightier	10	ˈflaɪti:ə	a. （尤指女人或其行为）轻浮的, 朝三暮四的, 反复无常的( flighty的比较级 )
 flightily	10	'flaitili	adv. 轻浮地, 轻狂地, 浮躁地
 flightiness	10	'flaitinis	n. 轻浮, 疯狂
-flighting	10	flaitɪŋ	flight（飞行）的现在分词
+flighting	2	flaitɪŋ	flight（飞行）的现在分词	n. 飞行, 射程, 逃走, 飞跃, 飞机航程, 班机, 迁徙, 飞逝	vi. 迁徙	vt. 射击(飞禽), 为(箭)装上羽毛, 使惊飞
 flightism	10	'flaitizm	n. 逃跑主义
 flightless	8	'flaitlis	a. 不能飞的
 flightline	10	f'laɪtlaɪn	摄影航线
-flights	10	flaits	n. （物体的）飞行( flight的名词复数 ); 航班; 飞翔; 楼梯的一段
+flights	2	flaits	n. （物体的）飞行( flight的名词复数 ); 航班; 飞翔; 楼梯的一段
 flightseeing	10	f'laɪtsi:ɪŋ	n. 空中观光
 flightworthy	10	'flait,w\\\\:ði	a. 能飞行的, 可用于飞行的, 具备安全飞行条件的
 flighty	8	'flaiti	a. 轻浮的, 轻狂的, 心情浮动的
@@ -4374,14 +4374,14 @@ flim-flam	10	'flɪmflæm	n. 胡说, 胡扯；欺骗；荒唐	vt. 欺骗, 诈骗	
 flimflam	9	'flimflæm	n. 胡说, 胡扯, 欺骗, 荒唐	a. 欺骗的, 荒唐的	vt. 骗, 骗取
 flimflammed	10	ˈflimflæmd	v. 欺诈，骗，骗取( flimflam的过去式和过去分词 )
 flimmer	10	'fli:mә	茸鞭, 侧丝
-flimsier	10	ˈflɪmzi:ə	a. （指布或材料）轻而薄的( flimsy的比较级 ); 不结实的; 易损坏的; 软弱无力的
+flimsier	6	ˈflɪmzi:ə	a. （指布或材料）轻而薄的( flimsy的比较级 ); 不结实的; 易损坏的; 软弱无力的
 flimsily	10	'flimzili	adv. 脆弱地, 柔弱地
 flimsiness	10	'flimzinis	n. 脆弱, 浅薄
 flimsy	6	'flimzi	a. 易坏的, 脆弱的, 浅薄的	n. 易损坏的东西(或材料), 薄纸, 描图用薄纸, 薄纸稿纸
 flinch	5	flintʃ	vi. 畏缩, 退缩, 畏首畏尾	n. 退缩, 弗林奇戏
-flinched	10	flɪntʃt	v. （因危险和痛苦）退缩, 畏惧( flinch的过去式和过去分词 )
-flinches	10	flɪntʃiz	v. （因危险和痛苦）退缩, 畏惧( flinch的第三人称单数 )
-flinching	10	flɪntʃɪŋ	v. （因危险和痛苦）退缩, 畏惧( flinch的现在分词 )
+flinched	5	flɪntʃt	v. （因危险和痛苦）退缩, 畏惧( flinch的过去式和过去分词 )
+flinches	5	flɪntʃiz	v. （因危险和痛苦）退缩, 畏惧( flinch的第三人称单数 )
+flinching	5	flɪntʃɪŋ	v. （因危险和痛苦）退缩, 畏惧( flinch的现在分词 )
 flinders	9	'flindәz	pl. 碎片
 flindersiamine	10	findә'saiәmain	巨盘木胺
 flindosa	10	flin'dәusә	澳洲山毛榉
@@ -4398,8 +4398,8 @@ fling oneself into	5		投身
 fling oneself upon	5		朝…扑过去
 fling up	4		抛弃,放弃
 flinger	10	f'lɪnɡər	投掷的人
-flinging	9	fliŋɪŋ	v. （尤指生气地）扔( fling的现在分词 ); 猛动（身体或身体部位）; 粗暴地（向某人）说; 气势汹汹地（对某人）说
-flings	10	fliŋz	v. （尤指生气地）扔( fling的第三人称单数 ); 猛动（身体或身体部位）; 粗暴地（向某人）说; 气势汹汹地（对某人）说
+flinging	4	fliŋɪŋ	v. （尤指生气地）扔( fling的现在分词 ); 猛动（身体或身体部位）; 粗暴地（向某人）说; 气势汹汹地（对某人）说
+flings	4	fliŋz	v. （尤指生气地）扔( fling的第三人称单数 ); 猛动（身体或身体部位）; 粗暴地（向某人）说; 气势汹汹地（对某人）说
 flinkite	10	'fliŋkait	褐水砷锰矿
 flint	6	flint	n. 打火石, 燧石, 极硬的东西	[化] 燧石
 flinthead	10	f'lɪnthed	n. 朱鹭
@@ -4407,10 +4407,10 @@ flintily	10	'flintili	adv. 坚硬地, 冷酷地, 无情地
 flintiness	10	'flintinis	n. 燧石质, 坚硬, 冷酷
 flintlike	10	f'lɪntlaɪk	燧石样的, 坚硬的
 flintlock	8	'flintlɒk	n. 燧石发火装置, 燧发机, 明火枪
-flintlocks	10	ˈflintlɔks	n. 燧石发火装置, 燧发枪( flintlock的复数形式 )
-flints	10	flɪnts	n. 燧石, 火石( flint的复数形式 ); （打火机等的）打火石
+flintlocks	8	ˈflintlɔks	n. 燧石发火装置, 燧发枪( flintlock的复数形式 )
+flints	6	flɪnts	n. 燧石, 火石( flint的复数形式 ); （打火机等的）打火石
 flintstone	9	'flintstәjn	n. 燧石, 打火石
-flintstones	10	'flintstəun	n. 燧石；打火石
+flintstones	9	'flintstəun	n. 燧石；打火石
 flintware	10	flɪntwəe	石器
 flinty	8	'flinti	a. 燧石的, 含燧石的, 坚硬的, 冷酷的
 flip	3	flip	vt. 掷, 弹, 轻击, 空翻	vi. 用指轻弹, 抽打, 蹦跳	n. 抛, 弹, 筋斗	a. 无礼的
@@ -4432,34 +4432,34 @@ flipe	10	flaip	皮板毛, 折叠布
 flippancy	8	'flipәnsi	a. 轻率, 无礼, 轻率的举动(或言语)
 flippant	7	'flipәnt	a. 轻率的, 没礼貌的, 嘴碎的
 flippantly	9	'flɪpəntlɪ	adv. 轻率地, 没礼貌地
-flipped	10	flipt	v. 轻弹( flip的过去式和过去分词 ); 按（开关）; 快速翻转; 急挥
+flipped	3	flipt	v. 轻弹( flip的过去式和过去分词 ); 按（开关）; 快速翻转; 急挥
 flipper	7	'flipә	n. 鳍状肢, (潜水用)脚蹼	[化] 挡泥板
-flippers	10	f'lɪpəz	n. （用于游泳或潜水的）脚蹼, 鸭脚板( flipper的复数形式 ); 鸭掌
-flipping	6	'flipiŋ	adj .讨厌之极的
+flippers	7	f'lɪpəz	n. （用于游泳或潜水的）脚蹼, 鸭脚板( flipper的复数形式 ); 鸭掌
+flipping	3	'flipiŋ	adj .讨厌之极的
 flippy	9	f'lɪpɪ	a. 宽松式喇叭形的
-flips	10	flips	v. 轻弹( flip的第三人称单数 ); 按（开关）; 快速翻转; 急挥
+flips	3	flips	v. 轻弹( flip的第三人称单数 ); 按（开关）; 快速翻转; 急挥
 flipside	9		n. 另一面；反面
 flirt	5	flә:t	n. 卖弄风骚的人, 急动, 急扔	vt. 忽然弹出, 轻快摆动, 挥动	vi. 调情, 玩弄, 摆动, 轻率地对待
 flirtation	7	flә:'teiʃәn	n. 调情, 挑逗, 调戏, 不认真的考虑
 flirtatious	7	flә:'teiʃәs	a. 爱调戏的, 轻浮的
 flirtatiously	9	flə:'teiʃəsli	adv. flirtatious（轻佻的）的变形
 flirtatiousness	10	flə:'teiʃəs	n. flirtatious（爱调情的, 卖俏的, 轻佻的, 轻浮的）的变形
-flirted	10	flə:tid	v. 调情, 打情骂俏( flirt的过去式和过去分词 )
-flirting	8	flə:tɪŋ	v. 调情, 打情骂俏( flirt的现在分词 )
-flirts	10	flə:ts	v. 调情, 打情骂俏( flirt的第三人称单数 )
+flirted	5	flə:tid	v. 调情, 打情骂俏( flirt的过去式和过去分词 )
+flirting	5	flə:tɪŋ	v. 调情, 打情骂俏( flirt的现在分词 )
+flirts	5	flə:ts	v. 调情, 打情骂俏( flirt的第三人称单数 )
 flirty	7	'flә:ti	a. 轻浮的
 flit	6	flit	n. 掠过, 迁徙	vi. 掠过, 迁徙
 flitch	10	flitʃ	n. 腌熏猪肋肉, (大比目鱼)肉块, 背板, 料板	vt. 裁成板, 切成鱼块
 flitches	10	flɪtʃ	n. 腌的猪肋肉；咸肉细片；大比目鱼的肉片；[木] 料板	vt. 切成鱼块；裁成板
 flite	10	flait	vt. 争吵, 争论
 fliting	10	'flaitiŋ	n. 争论, 争吵
-flits	10	flits	v. 轻快地掠过( flit的第三人称单数 ); 轻率
-flitted	10	flitid	v. 轻快地掠过( flit的过去式和过去分词 ); 轻率
+flits	6	flits	v. 轻快地掠过( flit的第三人称单数 ); 轻率
+flitted	6	flitid	v. 轻快地掠过( flit的过去式和过去分词 ); 轻率
 flitter	9	'flitә	vi. 飞来飞去	n. 轻快飞行的东西, 一掠而过的东西	[计] 抖动
-flittered	10	ˈflitəd	v. 飞来飞去, 匆忙来往( flitter的过去式和过去分词 )
-flittering	10	ˈflitərɪŋ	v. 飞来飞去, 匆忙来往( flitter的现在分词 )
+flittered	9	ˈflitəd	v. 飞来飞去, 匆忙来往( flitter的过去式和过去分词 )
+flittering	9	ˈflitərɪŋ	v. 飞来飞去, 匆忙来往( flitter的现在分词 )
 flittern	10	'flitә:n	嫩橡树皮
-flitters	10	ˈflitəz	v. 飞来飞去, 匆忙来往( flitter的第三人称单数 )
+flitters	9	ˈflitəz	v. 飞来飞去, 匆忙来往( flitter的第三人称单数 )
 flitty	10	'fliti	a. <美俚>(男子)同性恋的,脂粉气的
 flivver	10	'flivә	n. 廉价小汽车, 失败	vi. 失败, 乘廉价小汽车
 flix	10	fliks	n. 毛皮
@@ -4475,16 +4475,16 @@ floatable	10	'flәutәbl	a. 可漂浮的, 可浮起的, 可航行的
 floatage	10	'flәutidʒ	n. 漂浮, 火车轮渡费, 漂浮物, 浮刀	[法] 漂浮物, 漂浮物占有权, 船身
 floatation	10	fl әu'teiʃәn	n. 漂浮, 浮选(法), 筹款, 创立, 筹资开办, (船的)下水	[化] 浮选
 floater	7	'flәutә	n. 漂浮者, 漂浮物, (企业等的)筹资开办者	[法] 发行人, 发起人, 流动证券
-floaters	10	f'ləʊtəz	债券发行人
+floaters	7	f'ləʊtəz	债券发行人
 floatfield	10	ˊfloutfiːld	实域
-floating	4	'flәutiŋ	a. 漂浮的, 浮动的, 移动的	[医] 浮动的
+floating	3	'flәutiŋ	a. 漂浮的, 浮动的, 移动的	[医] 浮动的
 floating anchor	4		浮锚
-floating bridge	4		浮桥
-floating dock	4		浮动船坞
-floating dry dock	4	ˈfləʊtɪŋ drai dɔk	浮式干船坞
-floating ice	4	ˈfləʊtɪŋ ais	漂冰; 流冰; 浮冰
-floating mine	4	ˈfləʊtɪŋ main	浮动水雷
-floating voter	4	ˈfləʊtɪŋ ˈvəʊtə	n. 浮动投票者, 不总投同一政党选票的人; 无党派投票人
+floating bridge	3		浮桥
+floating dock	3		浮动船坞
+floating dry dock	3	ˈfləʊtɪŋ drai dɔk	浮式干船坞
+floating ice	3	ˈfləʊtɪŋ ais	漂冰; 流冰; 浮冰
+floating mine	3	ˈfləʊtɪŋ main	浮动水雷
+floating voter	3	ˈfləʊtɪŋ ˈvəʊtə	n. 浮动投票者, 不总投同一政党选票的人; 无党派投票人
 floating-point	10	'flәjtiŋ'pɔint	浮点
 floatoblast	10	'flәutә,blɑ:st	(某些苔藓虫的)浮囊
 floatplane	9	'flәutplein	n. 飞行艇, 水上飞机
@@ -4521,19 +4521,19 @@ flock out	4		成群结队从…出来,涌出
 flock to	4		云集,成群结队地涌到
 flock together	4		聚集在一起,云集
 flockbed	10	flɒkbed	n. 筑上装有毛屑的床
-flocked	9	flɔkt	v. 群集, 成群结队而行( flock的过去式和过去分词 )
+flocked	4	flɔkt	v. 群集, 成群结队而行( flock的过去式和过去分词 )
 flockenerz	10	flɔ'kenә:z	砷铅矿
-flocking	10	'flɒkiŋ	n. 羊毛屑, 棉屑, 植绒图样
+flocking	4	'flɒkiŋ	n. 羊毛屑, 棉屑, 植绒图样
 flockmaster	10	'flɔk,mɑ:stә(r)	n. <英>牧羊人
 flocky	10	'flɒki	a. 毛茸茸的, 毛丛状的, 毛丛多的
 flodden	9	'flɔdn	n. 弗洛登（英格兰诺森伯兰郡的山名）
 flodometer	10	flә'dɔmitә	涨潮水位计
 floe	8	flәu	n. 大浮冰
 flog	6	flɒg	vt. 鞭打, 鞭策, 严厉的批评, 迫使
-flogged	10	flo:gɪd	v. 滥用( flog的过去式和过去分词 ); <非正>出售; 多次重打; 鞭策死马
-flogging	7	'flɒgiŋ	n. 鞭打	[机] 击落浇冒口
+flogged	6	flo:gɪd	v. 滥用( flog的过去式和过去分词 ); <非正>出售; 多次重打; 鞭策死马
+flogging	6	'flɒgiŋ	n. 鞭打	[机] 击落浇冒口
 flogopite	10	'flɔ^ә,pait	金云母
-flogs	10	flɔgz	v. 滥用( flog的第三人称单数 ); <非正>出售; 多次重打; 鞭策死马
+flogs	6	flɔgz	v. 滥用( flog的第三人称单数 ); <非正>出售; 多次重打; 鞭策死马
 floitite	10	'flɔitait	黝帘片状岩
 flokati	10	'flɔkәti	n. (手织的)希腊厚绒粗地毯
 flokite	10	'flɔkait	发光沸石, 针丝光沸石
@@ -4550,22 +4550,22 @@ flood tide	3		涨潮, 高峰
 flood-lit	10	f'lʌdl'ɪt	adj. 用泛光照亮的
 floodability	10	,flʌdә'biliti	不沉性, 可浸性
 floodage	10	f'lʊdeɪdʒ	淹没状态
-flooded	7		a. 洪水浸没的；浸没的, 淹没的；灌溉；充斥
+flooded	3		a. 洪水浸没的；浸没的, 淹没的；灌溉；充斥
 flooder	10	f'lʌdər	溢出物, 涌出物
 floodfill	10	ˊflʌdfil	填满
 floodgate	7	'flʌdgeit	n. 水门, 水闸, 防潮水闸
-floodgates	10	f'lʌdɡeɪts	n. （江河或湖泊的）防洪闸（门）, （泄）水闸门( floodgate的复数形式 )
-flooding	5	'flʌdiŋ	n. 充溢, 泛滥, 血崩	[计] 满屏幕; 扩散式路由选择
+floodgates	7	f'lʌdɡeɪts	n. （江河或湖泊的）防洪闸（门）, （泄）水闸门( floodgate的复数形式 )
+flooding	3	'flʌdiŋ	n. 充溢, 泛滥, 血崩	[计] 满屏幕; 扩散式路由选择
 floodlight	7	'flʌdlait	n. 照明灯, 泛光	vt. 用泛光灯照亮
 floodlighted	10	ˈflʌdˌlaɪtid	v. 泛光灯( floodlight的过去式和过去分词 )
-floodlighting	10	'flʌdlaɪtɪŋ	n. 泛光灯照明	v. 泛光灯( floodlight的现在分词 )
-floodlights	10	ˈflʌdˌlaɪts	n. 泛光灯( floodlight的名词复数 )	v. 泛光灯( floodlight的第三人称单数 )
+floodlighting	7	'flʌdlaɪtɪŋ	n. 泛光灯照明	v. 泛光灯( floodlight的现在分词 )
+floodlights	7	ˈflʌdˌlaɪts	n. 泛光灯( floodlight的名词复数 )	v. 泛光灯( floodlight的第三人称单数 )
 floodlit	7	'flʌdlit	a. 用泛光照明的
 floodmark	10	'flʌdmɑ:k	n. 满潮标, 高水标
 floodometer	10	flʌ'dɔmitә	n. 潮洪水位测量仪
 floodplain	7	'flʌdplein	n. 泛滥平原
-floodplains	10	'flʌdplein	n. 泛滥平原
-floods	10	flʌdz	n. 洪水( flood的名词复数 ); 水灾; 大批	v. （使）充斥( flood的第三人称单数 ); 大量涌来; （使）为水淹没; 使大受感动
+floodplains	7	'flʌdplein	n. 泛滥平原
+floods	3	flʌdz	n. 洪水( flood的名词复数 ); 水灾; 大批	v. （使）充斥( flood的第三人称单数 ); 大量涌来; （使）为水淹没; 使大受感动
 floodtide	10	f'lʌdtaɪd	涨潮，（事业、成就等的）顶点，高峰
 floodwall	9	'flʌdwɔ:l	n. 防洪石堤,防洪岸壁
 floodwater	9	'flʌdwɒ:tә	n. 洪水
@@ -4587,33 +4587,33 @@ floor-length	10	'flɔ:leŋθ	a. 垂至地板的
 floor-through	10	f'lɔ:rθr'u:	全层公寓
 floorage	10	'flɒ:ridʒ	n. 楼面面积, 占地面积
 floorboard	6	'flɔ:bɔ:d	n. 一块地板, 汽车底部板
-floorboards	10	f'lɔ:bɔ:dz	v. 将汽车油门踏到底
+floorboards	6	f'lɔ:bɔ:dz	v. 将汽车油门踏到底
 floorcloth	10	'flɒ:klɒθ	n. 铺地织物
 floorcovering	10	flɔ:'kʌvərɪŋ	地板蒙布
-floored	9	flɔːd	a. 以…为地面材料的；铺有…地板的
+floored	1	flɔːd	a. 以…为地面材料的；铺有…地板的
 floorer	10	'flɒ:rә	n. 铺地工, 打倒在地上的人(或物), 打败, 难题
 flooring	6	'flɒ:riŋ	n. 地板, 地板材料, 铺地板
 floorplan	9		平[楼]面布置图
-floors	8	flɔ:z	n. 楼地面；地板；楼层；层数（floor的复数）
+floors	1	flɔ:z	n. 楼地面；地板；楼层；层数（floor的复数）
 floorwalker	10	'flɒ:wɒ:kә	n. 铺面巡视员
 floorward	10	'flɔ:wәd	a. 朝地板的	adv. 朝地板地
 floosy	10	f'lu:sɪ	a. 毛茸茸的
 floozie	10	'flu:zi	n. 荡妇, 妓女
-floozies	10	ˈflu:zi:z	n. 荡妇, 妓女( floozy的复数形式 )
+floozies	9	ˈflu:zi:z	n. 荡妇, 妓女( floozy的复数形式 )	n. 荡妇
 floozy	9	'flu:zi	n. 荡妇
 flop	5	flɒp	n. 砰然落下, 拍击声, 失败	vi. 笨重地摔, 猛落	vt. 笨拙地抛下	adv. 噗通
 flop-house	10	'flɒphaʊs	n. 监狱；廉价的低级住所或旅馆
 flophouse	8	'flɔphajs	廉价的低级住所或旅馆, [俗]监狱
 flopover	10	'flɒpәuvә	n. 翻转, 翻到, 电视画面上下跳动的故障	[电] 电视影像上下跳动
 floppa	10	'flɔpә	舌网, 拖网
-flopped	10	flɔpt	v. （指书、戏剧等）彻底失败( flop的过去式和过去分词 ); （因疲惫而）猛然坐下; （笨拙地、不由自主地或松弛地）移动或
+flopped	5	flɔpt	v. （指书、戏剧等）彻底失败( flop的过去式和过去分词 ); （因疲惫而）猛然坐下; （笨拙地、不由自主地或松弛地）移动或
 flopper	10	'flɒpә	n. 雏水鸭, 捏造事故骗取钱财者
-floppier	10	ˈflɔpi:ə	a. 松软的, 松弛下垂的( floppy的比较级 )
+floppier	5	ˈflɔpi:ə	a. 松软的, 松弛下垂的( floppy的比较级 )
 floppily	10	ˊflɒpili	adv. 下垂地;懒散地
 floppiness	10	ˊflɒpinis	n. 下垂;松懈;懒散
-flopping	10	'flɔpiŋ	n. 假摔；贬调
+flopping	5	'flɔpiŋ	n. 假摔；贬调
 floppy	5	'flɒpi	a. 叭嗒叭嗒响的, 松软的
-flops	10	flɔps	abbr. 每秒浮点计算（loating point operations per second）
+flops	5	flɔps	abbr. 每秒浮点计算（loating point operations per second）
 flor	10	flɔ	n. 浮在葡萄酒表面的一种白色酵母
 flora	4	'flɒ:rә	n. 植物群	[医] 植物区系, 植物丛, 植物群, 菌丛
 floral	5	'flɒ:rәl	a. 花似的, 花的, 植物的
@@ -4658,7 +4658,7 @@ florilegium	10	.flɒ:ri'li:dʒiәm	n. 选集
 florimycin	10	flɔri'maisin	弗罗里霉素
 florin	8	'flɒrin	n. 弗罗林(货币)
 florinite	10	'flɔri,nait	暗云沸煌岩
-florins	10	ˈflɔrinz	n. 弗罗林, 一种货币( florin的复数形式 )
+florins	8	ˈflɔrinz	n. 弗罗林, 一种货币( florin的复数形式 )
 floriparous	10	flɔri'pærәs	具花的
 floripavidine	10	flɔri'pævidi:n	多花罂粟定
 floripavine	10	flɔri'pævi:n	多花罂粟因
@@ -4666,9 +4666,9 @@ floripondio	10	flɔri'pɔndiәu	热带美洲曼陀罗属的几种灌木或乔木
 florisil	10	'flɔrisil	硅酸镁载体
 florist	6	'flɒrist	n. 花匠, 花商, 花卉研究者
 floristic	9	flɒ'ristik	a. 花的, 植物的
-floristics	10	flɔ:'ristiks	n. 植物种类地理学
+floristics	9	flɔ:'ristiks	n. 植物种类地理学
 floristry	10	'flɔristri	n. 花卉栽培技术
-florists	10	ˈflɔ:rɪsts	n. 花商, 花农, 花卉研究者( florist的复数形式 )
+florists	6	ˈflɔ:rɪsts	n. 花商, 花农, 花卉研究者( florist的复数形式 )
 florncite	10	'flɔ:nsait	磷铝铈矿
 florology	10	flɔ'rɔlәdʒi	植物区系学
 florrie	8	'flɔri	n. 弗洛丽(Florence的昵称)(f.)
@@ -4682,53 +4682,53 @@ floscule	10	'flɔskju:l	n. 小花
 flosculiferous	10	,flɔskju'lifәrәs	具毛丛的
 flosculous	10	'flɔskjulәs	a. 花的, 有小花的
 floss	7	flɒs	n. 丝棉, 乱丝
-flossed	10	flɔst	v. 丝棉( floss的过去式和过去分词 ); 乱丝; 绣花丝线; 绒毛
+flossed	7	flɔst	v. 丝棉( floss的过去式和过去分词 ); 乱丝; 绣花丝线; 绒毛
 flosses	10	flɔsiz	n. 丝棉( floss的名词复数 ); 乱丝; 绣花丝线; 绒毛	v. 丝棉( floss的第三人称单数 ); 乱丝; 绣花丝线; 绒毛
-flossing	10	flɔsɪŋ	v. 丝棉( floss的现在分词 ); 乱丝; 绣花丝线; 绒毛
+flossing	7	flɔsɪŋ	v. 丝棉( floss的现在分词 ); 乱丝; 绣花丝线; 绒毛
 flossy	10	'flɒsi	a. 丝棉似的, 轻软的, 迷人的
 flota	10	'flәjtә	<西>n.船队,舰队
 flotage	10	'flәutidʒ	n. 漂浮, 浮力, 漂浮物
 flotant	10	f'lɒtənt	空中飞翔的
 flotation	6	flәu'teiʃәn	[化] 浮; 浮游选矿	[医] 浮集(法), 浮选(法)
-flotations	10	fləuˈteiʃənz	n. （公开发行股票）开办新公司( flotation的复数形式 )
+flotations	6	fləuˈteiʃənz	n. （公开发行股票）开办新公司( flotation的复数形式 )
 flotel	10	f'ləʊtel	abbr. floating hotel 流动旅馆
 flotilla	7	flәu'tilә	n. 小舰队, 小型船队
-flotillas	10	fləuˈtiləz	n. 小舰队, 小型船队( flotilla的复数形式 )
+flotillas	7	fləuˈtiləz	n. 小舰队, 小型船队( flotilla的复数形式 )
 flotsam	8	'flɒtsәm	n. 浮货, 废料, 零碎	[法] 漂流的船货
 flotsan	10	'flɔtsәn	n. 浮货, 废料, 零碎物, 流离失所者
 floturning	10	flәu'tә:niŋ	一种锻造法
 flounce	8	flauns	n. (衣裙上的)荷边装饰, 挣扎, 挣脱	vt. 饰以荷叶边	vi. 跳动, 突然离去, 挣扎
-flounced	9	flaʊnst	v. 暴跳, 怒气冲冲地走动( flounce的过去式和过去分词 )
-flounces	10	flaʊnsiz	n. 暴跳, 怒气冲冲地走动( flounce的名词复数 )	v. 暴跳, 怒气冲冲地走动( flounce的第三人称单数 )
-flouncing	10	'flajnsiŋ	n. 荷叶边
+flounced	8	flaʊnst	v. 暴跳, 怒气冲冲地走动( flounce的过去式和过去分词 )
+flounces	8	flaʊnsiz	n. 暴跳, 怒气冲冲地走动( flounce的名词复数 )	v. 暴跳, 怒气冲冲地走动( flounce的第三人称单数 )
+flouncing	8	'flajnsiŋ	n. 荷叶边
 flouncy	10	'flaunsi	a. 饰以荷叶边的；张开的；向外鼓起的
 flounder	6	'flaundә	vi. 挣扎, 折腾；错乱地做事或说话
-floundered	10	ˈflaʊndəd	v. （常指在水中）挣扎( flounder的过去式和过去分词 ); 挣扎, 漫无目标
-floundering	8	ˈflaʊndərɪŋ	v. （常指在水中）挣扎( flounder的现在分词 ); 挣扎, 漫无目标
+floundered	6	ˈflaʊndəd	v. （常指在水中）挣扎( flounder的过去式和过去分词 ); 挣扎, 漫无目标
+floundering	6	ˈflaʊndərɪŋ	v. （常指在水中）挣扎( flounder的现在分词 ); 挣扎, 漫无目标
 flounderingly	10	'flaundәriŋli	adv. 挣扎地, 一再失败地
-flounders	10	ˈflaʊndəz	n. 比目鱼( flounder的名词复数 )	v. （常指在水中）挣扎( flounder的第三人称单数 ); 挣扎, 漫无目标
+flounders	6	ˈflaʊndəz	n. 比目鱼( flounder的名词复数 )	v. （常指在水中）挣扎( flounder的第三人称单数 ); 挣扎, 漫无目标
 flour	3	'flauә	n. 面粉, 粉沫, 碎粉	[医] 面粉, 麦粉
 flour beetle	5	ˈflauə ˈbi:tl	面象虫, 粉甲（虫）; 谷盗
 flour corn	3	ˈflauə kɔ:n	粉质种玉米
-floured	7		粉质的；撒上粉的；粉状的；磨碎的
+floured	3		粉质的；撒上粉的；粉状的；磨碎的
 flourenyl	10	,flu:ә' r enil	芴基
 flourine	10	'flauәrain	粉糠剂
-flouring	10	f'laʊərɪŋ	v. 在…上撒（或覆以）面粉( flour的现在分词 )
+flouring	3	f'laʊərɪŋ	v. 在…上撒（或覆以）面粉( flour的现在分词 )
 flourish	4	'flʌriʃ	vi. 繁荣, 茂盛, 活跃, 手舞足蹈	vt. 挥舞, 夸耀	n. 挥舞, 炫耀, 茂盛, 兴旺, 华丽词藻
-flourished	10	ˈflʌriʃt	v. 茂盛, 繁荣( flourish的过去式和过去分词 ); 兴旺发达; 挥动
-flourishes	10	ˈflʌriʃiz	v. 茂盛, 繁荣( flourish的第三人称单数 ); 兴旺发达; 挥动
-flourishing	6	'flʌriʃiŋ	a. 繁茂的, 隆盛的, 繁荣的
+flourished	4	ˈflʌriʃt	v. 茂盛, 繁荣( flourish的过去式和过去分词 ); 兴旺发达; 挥动
+flourishes	4	ˈflʌriʃiz	v. 茂盛, 繁荣( flourish的第三人称单数 ); 兴旺发达; 挥动
+flourishing	4	'flʌriʃiŋ	a. 繁茂的, 隆盛的, 繁荣的
 flourishingly	10	'flauriʃiŋli	adv. flourishing（茂盛的, 繁荣的）的变形
 flourishment	8	'flʌriʃmənt	n. 繁荣
 flourometer	10	,flauә'ɔmitә	澄粉器, 澄清器
 flouroscopy	10	fluә'rɔskәpi	荧光检查
-flours	10	ˈflauəz	v. 在…上撒（或覆以）面粉（ flour的第三人称单数 ）
+flours	3	ˈflauəz	v. 在…上撒（或覆以）面粉（ flour的第三人称单数 ）
 floury	9	'flajәri	a. 面粉的, 撒满粉的, 粉状的
 flout	6	flaut	vt. 嘲笑, 愚弄	vi. 表示轻蔑	n. 嘲笑, 愚弄, 轻视
 floutaramite	10	,flu:ә'tærәmait	氟绿闪石
-flouted	10	flaʊtid	v. 藐视, 轻视( flout的过去式和过去分词 )
-flouting	9	flaʊtɪŋ	v. 藐视, 轻视( flout的现在分词 )
-flouts	10	flaʊts	v. 藐视, 轻视( flout的第三人称单数 )
+flouted	6	flaʊtid	v. 藐视, 轻视( flout的过去式和过去分词 )
+flouting	6	flaʊtɪŋ	v. 藐视, 轻视( flout的现在分词 )	vt. 嘲笑, 愚弄	vi. 表示轻蔑	n. 嘲笑, 愚弄, 轻视
+flouts	6	flaʊts	v. 藐视, 轻视( flout的第三人称单数 )
 flouve	10	flәuv	黄花草
 flow	2	flәu	n. 流程, 流动, 流量, 洋溢, 泛滥, 涨潮	vi. 流动, 流泄, 畅流, 川流不息, 飘扬, 涌出	vt. 使流动, 淹没, 流出
 flow away	2	fləu əˈwei	流逝; 流失
@@ -4741,7 +4741,7 @@ flow with happiness	3		充满幸福
 flowage	10	'flәuidʒ	n. 流出, 流动, 泛滥
 flowchart	8	flәu'tʃɑ:t	n. 流程图, 作业图	[计] 流程图; 程序框图
 flowdiagram	10	ˊfloudaiәgræm	流程图
-flowed	10	fləud	v. 流( flow的过去式和过去分词 ); 垂; 流出; （谈话、文体等）流畅
+flowed	2	fləud	v. 流( flow的过去式和过去分词 ); 垂; 流出; （谈话、文体等）流畅
 flower	2	'flauә	n. 花, 开花植物, 精华, 盛时	vi. 开花, 发育, 旺盛, 成熟	vt. 用花装饰, 使开花
 flower arrangement	2	ˈflauə əˈreindʒmənt	花卉布置; 插花
 flower bed	2	ˈflauə bed	花坛; 花池子
@@ -4760,21 +4760,21 @@ flower stalk	4		花柄
 flower-de-luce	10	'flauәdi'lu:s	n. 鸢尾花
 flowerage	10	'flajәridʒ	n. (总称)花, 开花
 flowerbed	8	'flajәbed	n. 花坛
-flowerbeds	10	ˈflauəbedz	n. 花床, 花圃( flowerbed的复数形式 )
-flowered	7	'flauәd	a. 花开着的, 用花装饰的
+flowerbeds	8	ˈflauəbedz	n. 花床, 花圃( flowerbed的复数形式 )
+flowered	2	'flauәd	a. 花开着的, 用花装饰的
 flowerer	10	'flauәrә	n. 开花植物
 floweret	10	'flauәrit	n. 小花
 floweriness	10	'flauәrinis	n. 似花, 多花, 绚烂
-flowering	6	'flauәriŋ	a. 开花的	n. 开花, 饰以花
+flowering	2	'flauәriŋ	a. 开花的	n. 开花, 饰以花
 flowerless	9	'flajәlis	a. 无花的
 flowerlike	10	'flauәlaik	a. 象花的
 flowerpot	8	'flauәpɒt	n. 花盆, 花钵
-flowerpots	10	ˈflauəpɔts	n. 花盆, 花钵( flowerpot的复数形式 )
-flowers	8		[医] 花; 升华制成的药物; 月经
+flowerpots	8	ˈflauəpɔts	n. 花盆, 花钵( flowerpot的复数形式 )
+flowers	2		[医] 花; 升华制成的药物; 月经
 flowery	7	'flauәri	a. 多花的, 绚丽的, 华丽的
-flowing	5	flәuiŋ	a. 流动的, 如流的, 平滑的
+flowing	2	flәuiŋ	a. 流动的, 如流的, 平滑的
 flowmeter	8	'flәumi:tә	n. 流量计	[化] 流量计
-flown	10	flәun	fly的过去分词
+flown	1	flәun	fly的过去分词	n. 苍蝇, 两翼昆虫, 飞行	vi. 飞, 飞翔, 飘扬, 逃走	vt. 飞, 飞越, 使飘扬, 逃出
 flowrate	10	'flәureit	流速, 流量
 floy	8		弗洛伊（人名）
 floyd	6	flɒid	n. 弗洛伊德
@@ -4796,8 +4796,8 @@ flucloxacillin	10	flu'klɔksәsilin	氟氯西林, 2,6-氟氯苯甲异青霉素
 fluconazole	9	flu:'kənəzəʊl	[医]氟康唑, 大扶康
 fluctuant	10	'flʌktʃuәnt	a. 变动的, 波动的, 起伏的
 fluctuate	6	'flʌktʃueit	vi. 变动, 起伏, 动摇	vt. 使波动, 使动摇
-fluctuated	10	ˈflʌktjueitid	v. 波动, 涨落, 起伏( fluctuate的过去式和过去分词 )
-fluctuates	10	ˈflʌktjueits	v. 波动, 涨落, 起伏( fluctuate的第三人称单数 )
+fluctuated	6	ˈflʌktjueitid	v. 波动, 涨落, 起伏( fluctuate的过去式和过去分词 )
+fluctuates	6	ˈflʌktjueits	v. 波动, 涨落, 起伏( fluctuate的第三人称单数 )
 fluctuating	6		v. 波动（fluctuate的ing形式）
 fluctuation	4	.flʌktʃu'eiʃәn	n. 变动, 波动, 动摇	[化] 涨落; 起伏; 波动; 脉动
 flue	7	flu:	n. 烟洞, 烟道, 暖气管, 渔网, 蓬松物	[机] 烟道, 烟管
@@ -4809,15 +4809,15 @@ fluent	5	'flu:әnt	a. 流利的, 流畅的
 fluently	7		adv. 流利地；通畅地
 flueric	10	'flu:әrik	a. 流体的,液体的, 射流的流控的,射流控制(或放大)的
 fluerics	10	'flu:әriks	[复]n.[用作单]=fluidics
-flues	10	flu:z	n. 烟道( flue的复数形式 )
+flues	7	flu:z	n. 烟道( flue的复数形式 )	n. 烟洞, 烟道, 暖气管, 渔网, 蓬松物	[机] 烟道, 烟管
 fluework	10	f'lʊəwɜ:k	风管音栓
 fluey	10	'flu:i	a. 绒毛似的, 有绒毛的
 fluff	7	flʌf	n. 软毛, 柔毛, 绒毛, 错误, 无价值的东西	vi. 起毛, 变松, 出错	vt. 使起毛, 抖松, 念错
-fluffed	10	flʌft	v. （使）起毛, （使）变松( fluff的过去式和过去分词 ); 抖松; 刷柔软（羽毛、毛皮、毛发等）
+fluffed	7	flʌft	v. （使）起毛, （使）变松( fluff的过去式和过去分词 ); 抖松; 刷柔软（羽毛、毛皮、毛发等）
 fluffer	10	'flʌfә(r)	松软物
 fluffhead	10	'flʌfhed	n. <美俚>轻佻女子,没头脑的女人,傻丫头
-fluffier	10	ˈflʌfi:ə	a. 似绒毛的( fluffy的比较级 ); 有绒毛的; 蓬松的; 轻软状的
-fluffs	10	flʌfs	n. （毛毯等落下的）绒毛( fluff的名词复数 ); 未成功的尝试; 错误; 失误	v. （使）起毛, （使）变松( fluff的第三人称单数 ); 抖松; 刷柔软（羽毛、毛皮、毛发等）
+fluffier	5	ˈflʌfi:ə	a. 似绒毛的( fluffy的比较级 ); 有绒毛的; 蓬松的; 轻软状的
+fluffs	7	flʌfs	n. （毛毯等落下的）绒毛( fluff的名词复数 ); 未成功的尝试; 错误; 失误	v. （使）起毛, （使）变松( fluff的第三人称单数 ); 抖松; 刷柔软（羽毛、毛皮、毛发等）
 fluffy	5	'flʌfi	a. 毛绒绒的, 蓬松的, 空洞的, 无内容的, 不明确的	[医] 绒毛状的
 flugel	10	'flu:^әl	翼形钢琴
 flugelhorn	10	'flu:^(ә)lhɔ:n	n. 粗管短号
@@ -4844,7 +4844,7 @@ fluidram	10	'flu:idræ m	(=fluidrachm) 液量打兰(1/8液量英两)
 fluidrive	10	'flu:idraiv	液压传动
 fluigram	10	'flu:i^ræ m	(=fluigramme)一立方厘米液体
 fluke	6	flu:k	v. 侥幸成功	n. 锚爪, 侥幸, 偶然事故
-flukes	10	f'lu:ks	n. 侥幸( fluke的复数形式 ); 锚爪; （鱼叉等的）倒钩; 比目鱼
+flukes	6	f'lu:ks	n. 侥幸( fluke的复数形式 ); 锚爪; （鱼叉等的）倒钩; 比目鱼
 flukey	10	'flu:ki	a. 凭运气的, 变化无常的
 flukicide	10	'flu:kisaid	n. 杀吸虫剂
 fluking	10	'flu:kiŋ	[俗]乘风速航
@@ -4855,20 +4855,20 @@ flumethiazide	10	,flu:mi'θaiәzaid	三氧甲噻(利尿降压药)
 flummery	10	'flʌmәri	n. 麦片粥, 蛋奶甜点心, 假恭维
 flummox	9	'flʌmәks	vt. 使狼狈, 使失措, 使混乱, 挫败	n. 失败
 flummoxed	8	ˈflʌməkst	v. <口>使困惑, 使慌乱( flummox的过去式和过去分词 )
-flummoxes	10	ˈflʌməksiz	v. <口>使困惑, 使慌乱( flummox的第三人称单数 )
-flummoxing	10	ˈflʌməksɪŋ	v. <口>使困惑, 使慌乱( flummox的现在分词 )
+flummoxes	9	ˈflʌməksiz	v. <口>使困惑, 使慌乱( flummox的第三人称单数 )
+flummoxing	9	ˈflʌməksɪŋ	v. <口>使困惑, 使慌乱( flummox的现在分词 )
 flump	10	flʌmp	n. 砰然声, 重落	v. 砰的摔下, 砰的落下, 砰的倒下
 flumped	10	flʌmpt	v. 砰的摔下, 砰的倒下( flump的过去式和过去分词 )
 flumping	10	flʌmpɪŋ	v. 砰的摔下, 砰的倒下( flump的现在分词 )
-flung	10	fl ʌŋ	扔, 丢, 掷, 抛, 急伸, 挥动, 扫视, (猛)推, 急派(军队), 猛冲, 急行, 直冲, 乱踢
+flung	4	fl ʌŋ	扔, 丢, 掷, 抛, 急伸, 挥动, 扫视, (猛)推, 急派(军队), 猛冲, 急行, 直冲, 乱踢
 flunk	6	flʌŋk	n. 失败, 不及格	vi. 失败, 考试不及格, 放弃	vt. 使不及格
-flunked	10	flʌŋkt	v. <美><口>( flunk的过去式和过去分词 ); （使）（考试、某学科的成绩等）不及格; 评定（某人）不及格; （因不及
+flunked	6	flʌŋkt	v. <美><口>( flunk的过去式和过去分词 ); （使）（考试、某学科的成绩等）不及格; 评定（某人）不及格; （因不及
 flunker	10	'flʌŋkə	n. [美国英语]考试不及格的学生；给学生不及格分数的教师；使投考者落选的人
 flunkey	9	'flʌŋki	n. 仆从, 走狗, 奴才, 奉承者, 势利小人
-flunkeys	10	ˈflʌŋkiz	n. 穿制服的仆役, 谄媚者( flunkey的复数形式 )
+flunkeys	9	ˈflʌŋkiz	n. 穿制服的仆役, 谄媚者( flunkey的复数形式 )
 flunkies	10	'flʌŋkɪ	n. 仆人, 奴才；走狗
-flunking	10	flʌŋkɪŋ	v. <美><口>( flunk的现在分词 ); （使）（考试、某学科的成绩等）不及格; 评定（某人）不及格; （因不及格而）
-flunks	10	flʌŋks	v. <美><口>( flunk的第三人称单数 ); （使）（考试、某学科的成绩等）不及格; 评定（某人）不及格; （因不及格而
+flunking	6	flʌŋkɪŋ	v. <美><口>( flunk的现在分词 ); （使）（考试、某学科的成绩等）不及格; 评定（某人）不及格; （因不及格而）
+flunks	6	flʌŋks	v. <美><口>( flunk的第三人称单数 ); （使）（考试、某学科的成绩等）不及格; 评定（某人）不及格; （因不及格而
 flunky	10	'flʌŋki	n. 奉承者, 男仆, 厨师
 flunkydom	10	'flʌŋkidәm	n. [总称]奉承者, 仆从
 flunkyism	10	'flʌŋkiizəm	n. 奴才相, 奴才主义
@@ -4915,15 +4915,15 @@ fluorenone	10	,flu:ә'renәun	芴酮, 氟润滑脂
 fluorenylidene	10	,flu:әre'nilidi:n	亚芴基
 fluorescamine	10	,flu:ә'reskәmi:n	荧光胺
 fluoresce	8	.fluә'res	vi. 发荧光
-fluoresced	10	fluəˈrest	v. 发荧光( fluoresce的过去式和过去分词 )
+fluoresced	8	fluəˈrest	v. 发荧光( fluoresce的过去式和过去分词 )
 fluorescein	9	,fluә'resi:in	[化] 荧烷二醇; 荧光黄; 荧光素	[医] 荧光素, 荧光黄
 fluoresceine	10	flʊə'resɪn	荧光素
 fluorescence	7	.fluә'resәns	n. 荧光, 发荧光, 荧光性	[化] 荧光
 fluorescent	5	.fluә'resәnt	n. 荧光	a. 荧光的
-fluoresces	10	fluəˈresiz	v. 发荧光( fluoresce的第三人称单数 )
+fluoresces	8	fluəˈresiz	v. 发荧光( fluoresce的第三人称单数 )
 fluorescigenic	10	,flu:әresi'dʒenik	发荧光的
 fluorescin	10	fluә'resin	(=dihydrofluorescein)荧光生, 二氢荧光素
-fluorescing	10	fluəˈresɪŋ	v. 发荧光( fluoresce的现在分词 )
+fluorescing	8	fluəˈresɪŋ	v. 发荧光( fluoresce的现在分词 )	vi. 发荧光
 fluorescope	10	'fluәriskәup	荧光镜, X-射线透视器
 fluorescopy	10	,fluә'reskәpi	荧光学, X-射线透视技术
 fluorescyte	10	'flu:әresait	荧光细胞
@@ -5016,9 +5016,9 @@ fluoxymesterone	10	flu,ɔksi'mestәrәun	氟羚甲基睾丸素
 fluozirconate	10	fluә'zә:kәneit	氟锆酸盐
 flurosion	10	fluә'rәuʒәn	河流侵蚀(作用)
 flurr	10	flә:	v. 飞起, 撒开
-flurries	10	ˈflɜ:ri:z	n. 疾风( flurry的名词复数 ); 骤雨; 骤然降下的一场雪等; 一阵
+flurries	5	ˈflɜ:ri:z	n. 疾风( flurry的名词复数 ); 骤雨; 骤然降下的一场雪等; 一阵
 flurry	5	'flә:ri	n. 疾风, 飓风, 慌张	vt. 使恐慌, 使激动	vi. 慌张
-flurrying	10	'flʌrɪ	n. 慌张；疾风；飓风；骚动	vt. 使恐慌；使激动	vi. 慌张；激动
+flurrying	5	'flʌrɪ	n. 慌张；疾风；飓风；骚动	vt. 使恐慌；使激动	vi. 慌张；激动
 flus	10	flu:z	n. 流行性感冒，流感( flu的名词复数 )
 flush	4	flʌʃ	n. 流溢, 面红, 旺盛, 发烧, 惊飞的鸟, 同花牌	a. 丰足的, 齐平的, 满盈的, 泛滥的	adv. 齐平地, 直接地	vi. 脸发红, 奔涌, 旺盛, 惊飞
 flush by	4		因…而脸红
@@ -5030,32 +5030,32 @@ flush out	4		冲洗
 flush toilet	4	flʌʃ ˈtɔɪlɪt	抽水马桶
 flush up	4		脸红
 flushable	10	f'lʌʃeɪbl	a. 适于在抽水马桶中冲掉的
-flushed	7		a. 激动的；心情愉快的
+flushed	4		a. 激动的；心情愉快的
 flusher	10	'flʌʃә	(阴沟、 马路等的)冲扫者
-flushes	10	flʌʃiz	n. 一阵强烈情感( flush的名词复数 ); （纸牌游戏） 同花的一手牌	v. 冲刷( flush的第三人称单数 ); 面红耳赤; （使）脸红; 冲洗（抽水马桶）
-flushing	8	'flʌʃiŋ	[计] 冲洗	[化] 涌料
+flushes	4	flʌʃiz	n. 一阵强烈情感( flush的名词复数 ); （纸牌游戏） 同花的一手牌	v. 冲刷( flush的第三人称单数 ); 面红耳赤; （使）脸红; 冲洗（抽水马桶）
+flushing	4	'flʌʃiŋ	[计] 冲洗	[化] 涌料
 flushness	10	f'lʌʃnes	充足, 富裕
 flushometer	10	flʌ'ʃɔmitә	冲洗阀
 flussyttrocerite	10	,flʌsi'trәusә,rait	铈钇矿
 fluster	7	'flʌstә	n. 慌乱, 激动, 紧张不安	vt. 使紧张, 使慌张, 使激动	vi. 慌乱
 flusteration	10	,flʌstә'reiʃən	n. <口>=flustration
-flustered	8	'flʌstəd	a. 慌张的; 激动不安的	v. 使慌乱, 使不安( fluster的过去式和过去分词)
-flustering	10	ˈflʌstərɪŋ	v. 使慌乱, 使不安( fluster的现在分词 )
-flusters	10	ˈflʌstəz	v. 使慌乱, 使不安( fluster的第三人称单数 )
+flustered	7	'flʌstəd	a. 慌张的; 激动不安的	v. 使慌乱, 使不安( fluster的过去式和过去分词)
+flustering	7	ˈflʌstərɪŋ	v. 使慌乱, 使不安( fluster的现在分词 )
+flusters	7	ˈflʌstəz	v. 使慌乱, 使不安( fluster的第三人称单数 )
 flustration	10	flʌs'treiʃən	n. 慌乱, 激动, 紧张不安, 喝醉
 flute	5	flu:t	n. 笛, 横笛, 凹槽	vi. 吹笛子	vt. 用长笛奏, 刻凹槽于
-fluted	7	'flu:tid	a. 笛声的, 有凹槽的
+fluted	5	'flu:tid	a. 笛声的, 有凹槽的
 flutemouth	10	'flu:tməuθ	n. = cornetfish
 fluter	10	'flu:tә(r)	n. 做凹槽的人, 做沟槽槽的人
-flutes	10	flu:ts	n. 长笛( flute的名词复数 ); 细长香槟杯（形似长笛）
+flutes	5	flu:ts	n. 长笛( flute的名词复数 ); 细长香槟杯（形似长笛）
 flutey	10	'flu:ti	a. (像)长笛声的, 柔和而清澈的
-fluting	9	'flu:tiŋ	n. 吹笛子, 笛声, 刻凹槽	[化] 开槽; 切槽
+fluting	5	'flu:tiŋ	n. 吹笛子, 笛声, 刻凹槽	[化] 开槽; 切槽
 flutist	8	'flu:tist	n. 横笛吹奏者, 笛手
 flutter	5	'flʌtә	n. 摆动, 鼓翼, 烦扰	vi. 摆动, 鼓翼, 烦扰	vt. 拍(翅), 使焦急	[计] 颤动
 flutterboard	10	'flʌtәbɔ:d	n. [体](游泳)打水板,打腿练习板
-fluttered	10	ˈflʌtəd	v. 飘动( flutter的过去式和过去分词 ); （心）快速跳动; 振翼, 拍翅膀
-fluttering	7	ˈflʌtərɪŋ	v. 飘动( flutter的现在分词 ); （心）快速跳动; 振翼, 拍翅膀
-flutters	10	ˈflʌtəz	v. 飘动( flutter的第三人称单数 ); （心）快速跳动; 振翼, 拍翅膀
+fluttered	5	ˈflʌtəd	v. 飘动( flutter的过去式和过去分词 ); （心）快速跳动; 振翼, 拍翅膀
+fluttering	5	ˈflʌtərɪŋ	v. 飘动( flutter的现在分词 ); （心）快速跳动; 振翼, 拍翅膀
+flutters	5	ˈflʌtəz	v. 飘动( flutter的第三人称单数 ); （心）快速跳动; 振翼, 拍翅膀
 fluttery	8		a. 焦急不安的
 fluty	10	'flu:ti	a. 似笛声的, 柔软清澈的
 fluvarium	10	flu'veәriәm	自流(循环)水族馆
@@ -5073,7 +5073,7 @@ fluviometer	10	,flu:vi'ɔmitә	n. 河川水位测量器
 fluviraption	10	,flu:vi'ræpʃәn	流水扫荡作用
 fluvisol	10	'flu:visәl	冲积土
 flux	5	flʌks	n. 流出, 涨潮, 变迁	vi. 熔化, 流出	vt. 使熔融	[计] 助焊剂
-fluxes	10	flʌksiz	n. 连续的改变( flux的名词复数 ); 不稳定的状态; 不停的变化; 通量
+fluxes	5	flʌksiz	n. 连续的改变( flux的名词复数 ); 不稳定的状态; 不停的变化; 通量
 fluxibility	10	flʌɡʒə'bɪlɪtɪ	熔性[度]
 fluxible	10	flʌk'sɪbl	可流动[出]的, 可熔化[解]的
 fluxion	10	'flʌkʃәn	n. 流动, 不断的变化	[医] 流动; 流出, 溢出
@@ -5100,7 +5100,7 @@ fly by	1	flai bai	飞过; 迅速过去
 fly contact	2	flai ˈkɔntækt	轻动接点
 fly cop	3		便衣
 fly eagle	3		发表慷慨激昂的演说
-fly fishing	3		n. 飞蝇钓
+fly fishing	1		n. 飞蝇钓
 fly floor	1	flai flɔ:	舞台天桥
 fly front	2		(衣裤等的)暗门襟, 纽扣遮盖
 fly gallery	2	flai ˈɡæləri	舞台天桥
@@ -5153,41 +5153,41 @@ flybys	10	ˈflaibaiz	n. 飞机或太空飞船的越过定点, 飞越( flyby的�
 flycatcher	8	'flaikætʃә	n. 捕蝇器, 捕蝇草
 flyer	5	'flaiә	n. 飞鸟, 飞行物, 飞行员, 快车, 传单, 飞跳	[经] 投机买卖, 孤注一掷, (广告)传单
 flyflap	10	'flaiflæp	n. 蝇拍, 驱蝇器
-flying	3	'flaiiŋ	a. 飞的, 飘扬的, 飞速的	n. 飞行, 飞花
+flying	1	'flaiiŋ	a. 飞的, 飘扬的, 飞速的	n. 飞行, 飞花
 flying ace	4		王牌飞行员
-flying boat	3		水上飞机, 飞船
-flying bomb	3	ˈflaɪɪŋ bɔm	飞弹
-flying bridge	3	ˈflaɪɪŋ bridʒ	n. 浮桥
+flying boat	2		水上飞机, 飞船
+flying bomb	2	ˈflaɪɪŋ bɔm	飞弹
+flying bridge	2	ˈflaɪɪŋ bridʒ	n. 浮桥
 flying carpet	3		飞毯
-flying doctor	3	ˈflaɪɪŋ ˈdɔktə	n. 乘机出诊的医生
-flying field	3	ˈflaɪɪŋ fi:ld	n. 私人飞机场
-flying fish	3	ˈflaɪɪŋ fiʃ	n. 飞鱼, 科鱼
+flying doctor	1	ˈflaɪɪŋ ˈdɔktə	n. 乘机出诊的医生
+flying field	1	ˈflaɪɪŋ fi:ld	n. 私人飞机场
+flying fish	1	ˈflaɪɪŋ fiʃ	n. 飞鱼, 科鱼
 flying fox	4	ˈflaɪɪŋ fɔks	n. 狐蝠, 果蝠
 flying leap	3		（奔跑途中的）腾空跳远
 flying lizard	5		【动物】飞蜥,飞龙(= flying dragon)
-flying machine	3		飞机,飞行器
+flying machine	1		飞机,飞行器
 flying mare	5	ˈflaɪɪŋ mɛə	（摔跤）握单臂背
-flying officer	3		(英)空军中尉
-flying ring	3		吊环
-flying school	3		飞行学校
+flying officer	1		(英)空军中尉
+flying ring	2		吊环
+flying school	1		飞行学校
 flying seal	4		开口信封
 flying squirrel	4	ˈflaɪɪŋ ˈskwirəl	n. 鼯鼠; 飞鼠; 鼫
-flying start	3	ˈflaɪɪŋ stɑ:t	n. 快速起跑; 快速起动; 迅速起步; 迅速发展
-flying visit	3	ˈflaɪɪŋ ˈvizit	n. 闪电式访问
+flying start	1	ˈflaɪɪŋ stɑ:t	n. 快速起跑; 快速起动; 迅速起步; 迅速发展
+flying visit	1	ˈflaɪɪŋ ˈvizit	n. 闪电式访问
 flyleaf	9	'flaili:f	n. 飞页, 章节前后的空白
 flyleaves	10	ˈflaɪˌli:fs	n. 衬页, 章节后的空白( flyleaf的复数形式 )
 flyman	10	'flaimәn	n. 马车夫, 管理大道具的人
 flynn	6	flin	[计] 弗林
 flyout	10	fla'ɪaʊt	飞出
 flyover	8	'flaiәjvә(r)	n. 立交桥, 天桥, 立交马路
-flyovers	10	ˈflaiˌəuvəz	n. 立交桥, 高架公路( flyover的复数形式 ); （单机或编队）低空飞行
+flyovers	8	ˈflaiˌəuvəz	n. 立交桥, 高架公路( flyover的复数形式 ); （单机或编队）低空飞行
 flypaper	9	'flaipeipә	n. 捕蝇纸
 flypast	8	'flaipɑ:st	n. 空中分列, 低空编队飞行
-flypasts	10	ˈflaipɑ:sts	n. 空中分列, 致礼飞行( flypast的复数形式 )
+flypasts	8	ˈflaipɑ:sts	n. 空中分列, 致礼飞行( flypast的复数形式 )
 flype	10	'flip	剥光, 翻回折转, 折叠盖
 flyposter	10	'flaɪpəʊst	vt. [英国英语]飞贴(传单、告示等), (非法)迅速张贴(传单等)；在…匆匆张贴
 flysheet	8	'flaiʃi:t	n. 传单, 小册子
-flysheets	10	'flaiʃi:t	n. 传单；小册子
+flysheets	8	'flaiʃi:t	n. 传单；小册子
 flyspeck	8	'flaispek	n. 蝇粪留下的污点, 小斑, 污点	vi. 弄脏
 flyswatter	9	'flaiswɒtә	n. 苍蝇拍
 flyte	8	flait	v. 争吵, 大声骂
@@ -5198,7 +5198,7 @@ flyunder	10	'flai,ʌndә(r)	n. (立体交叉路的)下层车道
 flyway	8	'flaiwei	n. 候鸟迁徙路径
 flyweight	8	'flaiweit	n. 次最轻量级选手
 flywheel	8	'flaihwi:l	n. 飞轮, 惯性轮	[化] 飞轮
-flywheels	10	flaɪ'wi:lz	n. 调速轮( flywheel的复数形式 )
+flywheels	8	flaɪ'wi:lz	n. 调速轮( flywheel的复数形式 )	n. 飞轮, 惯性轮	[化] 飞轮
 ]=])
 B("fm", [=[
 fm	6		(英)陆军元帅, 外国使团, 调频, 频率调制	[计] 设备管理, 快速存储器, 文件管理, 调频
@@ -5214,25 +5214,25 @@ B("fo", [=[
 fo	8		(英)空军中尉, (英国)外交部, 前进观察员, 校官, 野战命令
 fo'c's'le	10	'fәuksl	n. (=forecastle)前甲板, 水手舱
 foal	5	fәul	n. 驹	v. 生仔
-foaled	10	fəʊld	v. 驹子（如驴驹）( foal的过去式和过去分词 )
-foaling	10	fəʊlɪŋ	v. 驹子（如驴驹）( foal的现在分词 ); 产驹
-foals	10	fəʊlz	n. 驹子（如驴驹）( foal的名词复数 )	v. 驹子（如驴驹）( foal的第三人称单数 )
+foaled	5	fəʊld	v. 驹子（如驴驹）( foal的过去式和过去分词 )
+foaling	5	fəʊlɪŋ	v. 驹子（如驴驹）( foal的现在分词 ); 产驹
+foals	5	fəʊlz	n. 驹子（如驴驹）( foal的名词复数 )	v. 驹子（如驴驹）( foal的第三人称单数 )
 foam	4	fәum	n. 泡沫, 水沫, 泡沫材料	vi. 起泡沫, 吐白沫	vt. 使起泡沫
 foam away	4		化作泡影
 foam cell	4	fəum sel	泡沫细胞
 foam with rage	4		气得口吐白沫
 foamback	10	'fәjmbæk	n. (织物的)泡沫塑料衬里
-foamed	10	fom	泡沫的
+foamed	4	fom	泡沫的
 foamily	10	'fәumili	adv. 起泡沫地
-foaming	7	'fәumiŋ	[计] 泡沫的	[化] 发泡; 泡沫层
+foaming	4	'fәumiŋ	[计] 泡沫的	[化] 发泡; 泡沫层
 foamite	10	'fәumait	泡沫灭火剂, 灭火药沫
 foamlike	10	'fəʊmlaɪk	象泡沫的
-foams	10	fəumz	n. 泡沫, 泡沫材料( foam的名词复数 )
+foams	4	fəumz	n. 泡沫, 泡沫材料( foam的名词复数 )
 foamy	8	'fәumi	a. 全是泡沫的, 起泡沫的, 泡沫的
 fob	7	fɒb	n. 诡计, 表袋, 短表链	vt. 骗人, 混骗
-fobbed	10	'fɒbd	v. （用不实之词）搪塞( fob的过去式和过去分词 ); （ 把劣质的或不想要的商品） 骗售给; 欺骗（某人）接受（不值钱的东
-fobbing	10	'fɔbiŋ	起泡沫(特指洗瓶机中洗涤液的起泡)
-fobs	10	fɔbz	n. 怀表短链, 怀表带( fob的名词复数 ); 钥匙圈上的小饰物	v. （用不实之词）搪塞( fob的第三人称单数 ); （ 把劣质的或不想要的商品） 骗售给; 欺骗（某人）接受（不值钱的东西等
+fobbed	7	'fɒbd	v. （用不实之词）搪塞( fob的过去式和过去分词 ); （ 把劣质的或不想要的商品） 骗售给; 欺骗（某人）接受（不值钱的东
+fobbing	7	'fɔbiŋ	起泡沫(特指洗瓶机中洗涤液的起泡)
+fobs	7	fɔbz	n. 怀表短链, 怀表带( fob的名词复数 ); 钥匙圈上的小饰物	v. （用不实之词）搪塞( fob的第三人称单数 ); （ 把劣质的或不想要的商品） 骗售给; 欺骗（某人）接受（不值钱的东西等
 fobt	10	'fəbt	abbr. fecal occult-blood test 便潜血试验
 foca	9		n. (Foca)人名；(塞)福察；(意、罗)福卡
 focaccia	8	fəʊ'kækʃɪɑ:	n. <意>香草橄榄油面包
@@ -5247,7 +5247,7 @@ focalizer	9		n. 聚焦设备, 聚焦装置
 focalizes	10	ˈfəukəlaiziz	v. 调节…的焦距( focalize的第三人称单数 ); 使集中在焦点上; 聚焦; 调焦距
 focalizing	10	ˈfəukəlaizɪŋ	v. 调节…的焦距( focalize的现在分词 ); 使集中在焦点上; 聚焦; 调焦距
 foch	10	fɔʃ, fɔ:ʃ	n. 福煦（姓氏）
-foci	10	'fәusai	pl. 焦点, 焦距, 对焦点, 聚焦, 活动中心, 集中点, 兴趣中心, 病灶, 震源, 疫源地
+foci	1	'fәusai	pl. 焦点, 焦距, 对焦点, 聚焦, 活动中心, 集中点, 兴趣中心, 病灶, 震源, 疫源地
 focile	10	'fәusil	前臂骨
 focimeter	10	fәu'simitә	焦点计
 foco	10	'fәukәu	n. 中心, 游击活动中心
@@ -5255,13 +5255,13 @@ focometer	10	fәu'kɔmitә	n. 焦距计	[化] 焦距计
 focus	1	'fәukәs	n. 焦点, 焦距	vi. 聚焦, 注视	vt. 使聚焦, 调焦, 集中	[计] 焦点
 focus group	1	ˈfəukəs ɡru:p	n. （销售）讨论组
 focus on	1	ˈfəukəs ɔn	致力于; 使聚焦于; 对（某事或做某事）予以注意; 把…作为兴趣中心
-focused	5	'fәukәst	a. 聚焦的；专心的
+focused	1	'fәukәst	a. 聚焦的；专心的
 focuser	7	'fəʊkəsər	聚焦放大镜, 聚焦装置
-focusing	8	'fәukәsiŋ	[化] 调焦; 聚焦
+focusing	1	'fәukәsiŋ	[化] 调焦; 聚焦
 focuss	7		v. （使）集中, （使）聚集( focus的第三人称单数 ); 调整（镜头
-focussed	9	'fəʊkəs	n. [物理学]焦点；[光学](镜头的)焦点, 焦距	vt. 使聚焦, 使集中于焦点：；调节(眼睛、透镜等的)焦距；定…的焦点；使(眼睛)注视：	vi. 聚焦；集中于焦点, 注视：；(照相机)对准焦点(于)；调焦距
+focussed	1	'fəʊkəs	n. [物理学]焦点；[光学](镜头的)焦点, 焦距	vt. 使聚焦, 使集中于焦点：；调节(眼睛、透镜等的)焦距；定…的焦点；使(眼睛)注视：	vi. 聚焦；集中于焦点, 注视：；(照相机)对准焦点(于)；调焦距
 fodder	6	'fɒdә	n. 饲料, 草料, 素材, 弹药	vt. 喂
-foddered	10	'fɒdə	n. 饲料；素材	vt. 喂
+foddered	6	'fɒdə	n. 饲料；素材	vt. 喂
 fodderer	10	'fɒdə	n. (喂养牛、马、羊的)粗饲料, 秸秆；饲草；(文艺创作的)素材	vt. (用粗饲料)喂
 fodderless	10	'fɔdәlis	a. 没有饲料的
 fodens	10	'fɔdәnz	福登布(蓝地白条子细斜纹)
@@ -5271,7 +5271,7 @@ foe	5	fou	n. 仇敌, 反对者, 敌人, 对手
 foeman	10	'fәumәn	n. 敌兵, 敌人
 foemen	10	'fəʊmən	n. 敌兵, 敌人( foeman的名词复数 )
 foeniculin	10	fi:'nikjulin	茴香苷
-foes	10	fəuz	n. 敌人, 仇敌( foe的复数形式 )
+foes	5	fəuz	n. 敌人, 仇敌( foe的复数形式 )	n. 仇敌, 反对者, 敌人, 对手
 foetal	7	'fi:tl	a. 似胎儿的, 胎儿的
 foetation	10	fi:'teiʃәn	n. 怀孕, 胚胎发育
 foeticide	10	'fi:tisaid	n. 残杀胎儿, 堕胎
@@ -5293,23 +5293,23 @@ fogbroom	10	'fɔ^bru:m	n. 除雾机,驱雾器
 fogdog	10	'fɔ^dɔ^	n. 雾虹
 fogeater	10	'fɔ^,i:tә(r)	n. 雾虹, 雾中升起的满月
 fogey	9	'fәu^i	n. (思想)守旧者, 抱残守缺的人
-fogeys	10	ˈfəuɡiz	n. （思想）守旧者, 抱残守缺的人( fogey的复数形式 )
+fogeys	9	ˈfəuɡiz	n. （思想）守旧者, 抱残守缺的人( fogey的复数形式 )
 fogg	9		福格（人名）
 foggage	10	'fɔ^idʒ	n. <主苏格兰> =fog&{2}
 foggara	10	'fɔ^әrә	沙漠地区用于供水的地下水管
-fogged	9	fɔɡd	a. 有灰雾的；不清晰的
+fogged	4	fɔɡd	a. 有灰雾的；不清晰的
 fogger	10	'fɔ^ә(r)	n. 雾警信号手, 照顾牛马者
-foggier	10	ˈfɔ:gi:ə	a. 有雾的( foggy的比较级 ); 雾气朦胧的; 模糊的; 混乱的
+foggier	6	ˈfɔ:gi:ə	a. 有雾的( foggy的比较级 ); 雾气朦胧的; 模糊的; 混乱的
 foggy	6	'fɒgi	a. 雾深的, 模糊的
 foghorn	8	'fɒghɒ:n	n. 雾号, 响而尖的声音
-foghorns	10	ˈfɔɡˌhɔ:nz	n. （大雾时发出响亮而低沉的声音以警告其他船只的）雾角, 雾喇叭( foghorn的复数形式 )
-fogies	10	'fəʊdʒɪz	n. （思想）守旧者, 抱残守缺的人( fogey的名词复数 ); 守旧者, 赶不上时代的人( fogy的名词复数 )
+foghorns	8	ˈfɔɡˌhɔ:nz	n. （大雾时发出响亮而低沉的声音以警告其他船只的）雾角, 雾喇叭( foghorn的复数形式 )
+fogies	9	'fəʊdʒɪz	n. （思想）守旧者, 抱残守缺的人( fogey的名词复数 ); 守旧者, 赶不上时代的人( fogy的名词复数 )
 fogle	10	'fәugl	n. 丝绸手帕
 fogless	10	'fɔ^lis	a. 无雾的
 foglight	10	'fɒɡlaɪt	雾灯（汽车在大雾中用的头灯）
 fogon	10	'fɔ^әn	墙角壁炉
 fogram	10	'fәj^ræm	n. 过时的人, 守旧的人
-fogs	10	fɔɡz	n. 雾( fog的名词复数 ); 迷惘, 困惑
+fogs	4	fɔɡz	n. 雾( fog的名词复数 ); 迷惘, 困惑
 fogsignal	10	'fɒɡsɪɡnəl	浓雾信号
 fogy	9	'fәugi	n. 守旧者, 赶不上时代的人
 fogyish	10	'fәugiiʃ	a. 守旧的, 旧头脑的
@@ -5317,20 +5317,20 @@ fogyism	10	'fәugiizm	n. 守旧, 保守思想(或行为)
 foh	10	fɔ:	int. 呸
 fohn	10	'fɒn	n. 焚风
 foible	7	'fɒibl	n. 弱点, 缺点
-foibles	10	ˈfɔɪbəlz	n. 小缺点, 小癖好( foible的复数形式 )
+foibles	7	ˈfɔɪbəlz	n. 小缺点, 小癖好( foible的复数形式 )
 foids	10	fɔidz	似长石类
 foig	10	fɔi^	顶板裂缝
 foil	4	fɒil	n. 箔, 烘托, 衬托	vt. 贴箔于, 衬托, 阻止, 挡开, 挫败
-foiled	8	fɒild	a. 有叶形装饰的
-foiling	10	'fɔiliθ	n. 叶形饰
-foils	10	fɔilz	n. 箔( foil的名词复数 ); 陪衬; （击剑运动用的）花剑; （船）翼	v. 挫败, 使受挫折( foil的第三人称单数 )
+foiled	4	fɒild	a. 有叶形装饰的
+foiling	4	'fɔiliθ	n. 叶形饰
+foils	4	fɔilz	n. 箔( foil的名词复数 ); 陪衬; （击剑运动用的）花剑; （船）翼	v. 挫败, 使受挫折( foil的第三人称单数 )
 foilsman	10	'fɔilzmәn	n. (用钝头剑的)击剑手
 foin	10	fɔin	n. 刺穿
 foison	10	'fɔizn	n. 丰收, 大量, 丰饶, (苏格兰)营养, (苏格兰)智力, (苏格兰)力气, (苏格兰)精力
 foist	7	fɒist	vt. 硬卖给, 偷偷插入, 使混入
-foisted	10	fɔɪstid	v. 强迫接受, 把…强加于( foist的过去式和过去分词 )
-foisting	10	fɔɪstɪŋ	v. 强迫接受, 把…强加于( foist的现在分词 )
-foists	10	fɔɪsts	v. 强迫接受, 把…强加于( foist的第三人称单数 )
+foisted	7	fɔɪstid	v. 强迫接受, 把…强加于( foist的过去式和过去分词 )
+foisting	7	fɔɪstɪŋ	v. 强迫接受, 把…强加于( foist的现在分词 )
+foists	7	fɔɪsts	v. 强迫接受, 把…强加于( foist的第三人称单数 )
 fokker	9	'fɔkə	[人名] 福克
 fol	10	'fɒl	abbr. follow 跟随; free-on-lorry oil and lubricants 卡车加油和润滑油免费; fu
 folate	8	'fәuleit	[医] 叶酸盐
@@ -5350,10 +5350,10 @@ foldboat	10	'fәjldbәjt	n. 折叠舟,折艇, 涂胶帆布艇
 foldboater	10	'fәjld,bәjtә(r)	n. 折叠式舟艇驾驶者
 foldboating	10	'fәjld,bәjtiθ	n. 乘折叠式舟艇旅行, (驾驶)折艇运动
 foldcourse	10	'fәuldkɔ:s	附有牧地积肥权的土地
-folded	5		v. 折叠；交叉合拢；失败垮台；把牲畜关在栏中（fold的过去分词）
+folded	3		v. 折叠；交叉合拢；失败垮台；把牲畜关在栏中（fold的过去分词）
 folder	5	'fәuldә	n. 文件夹, 折纸机, 折叠式书本, 卷宗	[计] 文件夹
 folderol	9	'fɒldәrɒl	n. 无用物, 废话
-folding	5	'fәuldiŋ	a. 可折叠的	[化] 折叠; 折叠效应
+folding	3	'fәuldiŋ	a. 可折叠的	[化] 折叠; 折叠效应
 foldout	10	'fәuldaut	n. 插页, 折页
 foldover	10	ˊfouldouvә	n. 折过
 foldup	10	ˈfəʊldˌʌp	垮台
@@ -5383,7 +5383,7 @@ folinerin	10	fәu'lainәrin	欧夹竹桃苷
 folio	7	'fәuliәu	n. 对开纸, 页码, (原稿的)一页	a. 对折的, 对开的	vt. 编页码
 foliolate	10	'fәuliәleit	a. 具小叶的
 foliole	10	'fәuliәul	n. 小叶	[医] 小叶
-folios	10	ˈfəuliəuz	n. 对开的纸, （原稿的）一页, 页码或张数( folio的名词复数 )
+folios	7	ˈfəuliəuz	n. 对开的纸, （原稿的）一页, 页码或张数( folio的名词复数 )
 foliose	10	'fәuliәus	a. 多叶的, 叶子覆盖的
 foliot	10	'fәuliәt	原始平衡摆(两端挂有可调荷重的水平杆, 它与冕状轮擒纵机构 配合, 用于古代的计时机构中)
 foliozidine	10	,fәuliәu'zidi:n	叶兹定(生物碱)
@@ -5396,7 +5396,7 @@ folk art	2	fəuk ɑ:t	民间艺术
 folk custom	3		n. 民间习俗
 folk dance	2		民间舞蹈
 folk dancer	3		民间舞蹈演员
-folk dancing	4		民间舞
+folk dancing	2		民间舞
 folk hero	2		民间英雄
 folk mass	2	fəuk mæs	民歌弥撒曲；民歌摇滚舞曲
 folk music	2	fəuk ˈmju:zik	n. 民间音乐; 民谣; 民族音乐
@@ -5434,14 +5434,14 @@ follacro	10	'fɔlәkrәu	福拉克罗(17 -丙酸雌二醇制剂)
 follett	9		n. (Follett)人名；(英、西)福利特
 folliberin	10	fɔli'berin	促滤泡素释放素
 follicle	7	'fɒlikl	n. 小囊, 滤泡	[医] 滤泡, 小囊; 卵泡; ńň(植)
-follicles	10	ˈfɔlɪkəlz	n. 小囊, （头发的）毛囊( follicle的复数形式 )
+follicles	7	ˈfɔlɪkəlz	n. 小囊, （头发的）毛囊( follicle的复数形式 )
 follicole	10	'fɔlikәul	叶生的
 follicular	9	fә'likjulә	a. 小囊的, 滤泡的, 卵泡的	[医] 滤泡的, 小囊的; 卵泡的; ńň的
 folliculitis	9	fә,likju'laitis	[医] 滤泡炎; 毛囊炎
 folliculoma	10	fә,likju'lәumә	卵泡瘤
 folliculosis	10	fә,likju'lәusis	n. 毛囊病, 滤胞增殖过度
 folliculus	10	fә'likjulәs	滤泡, 小囊
-follies	10	'fɔli:z	n. 罪恶；时事讽刺剧（folly的复数形式）
+follies	4	'fɔli:z	n. 罪恶；时事讽刺剧（folly的复数形式）	n. 愚蠢, 荒唐事, 讽刺剧
 follitropin	10	fә'litrәpin	促滤泡素
 follow	1	'fɒlәu	vt. 跟随, 沿行, 遵循, 追求	vi. 跟随, 接着	n. 跟随, 追随
 follow a career	1		从事某种生涯
@@ -5456,7 +5456,7 @@ follow like sheep	3		盲从
 follow me	1		跟我来
 follow on	1		继续下去
 follow out	1		把...查到底, 贯彻, 执行
-follow shot	2	ˈfɔləu ʃɔt	跟踪摄影, 全景镜头
+follow shot	1	ˈfɔləu ʃɔt	跟踪摄影, 全景镜头
 follow suit	2		跟着做, 跟着出同花色的牌
 follow the crowd	2		随大流
 follow the drum	4		当兵
@@ -5473,11 +5473,11 @@ follow-my-leader	10	ˈfɔləu mai ˈli:də	<英>跟领袖或猴子学样
 follow-on	10	ˈfɔləʊˌɔn, -ˌɔ:n	n. 随后发生的事; 继任者; （板球）继续击球	a. 后续的, 随后发生的
 follow-through	7		n. 持久的贯彻, 持续
 follow-up	7		a. 继续的, 作为重复的
-follow-ups	10	'fɒləʊ'ʌps	n. 后续行动, 后续事物( follow-up的复数形式 )
+follow-ups	7	'fɒləʊ'ʌps	n. 后续行动, 后续事物( follow-up的复数形式 )
 follower	4	'fɒlәuә	n. 从者, 属下, 追补者	[电] 随动机
 followership	10	'fɒləʊəʃɪp	追随品质
 following	1	'fɒlәuiŋ	n. 下列各项, 部下, 追随者	a. 下列的, 其次的
-followings	10	ˈfɔləuiŋz	n. 一群追随者[拥护者]( following的复数形式 ); 下列; 如下
+followings	1	ˈfɔləuiŋz	n. 一群追随者[拥护者]( following的复数形式 ); 下列; 如下
 follutein	10	fɔ'lju:tiin	福利提因, 绒(毛)膜促性腺激素
 folly	4	'fɒli	n. 愚蠢, 荒唐事, 讽刺剧
 follyer	10	'fɔliә	[英]一种小渔船, 拉网渔船横杆帆
@@ -5485,9 +5485,9 @@ folsom	10	'fɔlsәm	a. 福尔松（文化）的（落基山脉东部的史前文
 fomecin	10	'fәumisin	层孔菌素
 foment	7	fәu'ment	vt. 热敷, 煽动
 fomentation	10	.fәumen'teiʃәn	n. 热敷, 热敷剂, 煽动	[医] 热敷, 热罨; 罨剂
-fomented	10	fəʊˈmentid	v. 激起, 煽动（麻烦等）( foment的过去式和过去分词 )
-fomenting	10	fəʊˈmentɪŋ	v. 激起, 煽动（麻烦等）( foment的现在分词 )
-foments	10	fəʊˈments	v. 激起, 煽动（麻烦等）( foment的第三人称单数 )
+fomented	7	fəʊˈmentid	v. 激起, 煽动（麻烦等）( foment的过去式和过去分词 )
+fomenting	7	fəʊˈmentɪŋ	v. 激起, 煽动（麻烦等）( foment的现在分词 )
+foments	7	fəʊˈments	v. 激起, 煽动（麻烦等）( foment的第三人称单数 )
 fomes	10	'fәumi:z	n. 传毒物(如病人衣物床褥等)
 fomite	10	'fәumait	污染物
 fon	8	fɔn	n. 丰人, 丰语（西非洲达荷美, 多哥及象牙海岸）
@@ -5498,17 +5498,17 @@ fond dream	4		黄粱美梦
 fond of	4	fɔnd ɔv	喜爱
 fonda	7	'fɔndɑ:	n. 旅馆
 fondant	6	'fɔndәnt	n. 软糖料
-fondants	10	'fɒnd(ə)nt	n. 方旦糖（一种软糖）；软糖料
+fondants	6	'fɒnd(ə)nt	n. 方旦糖（一种软糖）；软糖料
 fondle	7	'fɒndl	vt. 爱, 爱抚, 溺爱	vi. 爱抚
-fondled	10	ˈfɔndld	v. 爱抚, 抚弄( fondle的过去式和过去分词 )
-fondles	10	ˈfɔndlz	v. 爱抚, 抚弄( fondle的第三人称单数 )
-fondling	9	'fɒndliŋ	n. 被溺爱的人, 爱子, 宠爱的动物
+fondled	7	ˈfɔndld	v. 爱抚, 抚弄( fondle的过去式和过去分词 )
+fondles	7	ˈfɔndlz	v. 爱抚, 抚弄( fondle的第三人称单数 )
+fondling	7	'fɒndliŋ	n. 被溺爱的人, 爱子, 宠爱的动物
 fondly	6	'fɒndli	adv. 溺爱地, 怜爱地, 情柔地
 fondness	6	'fɔndnis	n. 溺爱；爱好
 fondo	10	'fɔndәu	洋底
 fondu	10	'fɔndu:	n. 蛋白乳酪酥
 fondue	7	'fɔndu:	n. 蛋白乳酪酥
-fondues	10	ˈfɔndu:z	n. 溶化奶油, 干酪( fondue的复数形式 )
+fondues	7	ˈfɔndu:z	n. 溶化奶油, 干酪( fondue的复数形式 )
 fonduta	10	fɔn'dju:tә	n. (通常加牛奶、黄油、蛋黄、白块菌片等的) 热融制干酪
 fonsetorigo	10	'fɔnz et ә'rai^әu	[拉]本源, 根源
 font	5	fɒnt	n. 字体, 字形, 洗礼盘, 泉	[计] 字体
@@ -5541,7 +5541,7 @@ food for powder	3		炮灰
 food for thought	1		值得思索的问题,耐人寻味的道理
 food grain	3	fu:d ɡrein	粮食
 food market	1	fu:d ˈmɑ:kit	菜场；菜市
-food poisoning	5	fu:d ˈpɔɪznɪŋ	na. 食物中毒
+food poisoning	4	fu:d ˈpɔɪznɪŋ	na. 食物中毒
 food processor	3	fu:d ˈprɔsˌesə	n. 食品加工机
 food product	1	fu:d ˈprɔdʌkt	食（物产）品
 food pyramid	4	fu:d ˈpirəmid	食物金字塔
@@ -5568,12 +5568,12 @@ fool's cap	3	fu:lz	(宫廷弄臣或小丑戴的)滑稽帽
 fool's gold	3		<美>黄铁矿，黄铜矿
 fool's paradise	4		黄粱美梦, 虚幻的乐境
 fool's parsley	4		毒芹
-fooled	10	fu:ld	v. 愚弄, 耍弄( fool的过去式和过去分词 ); 欺骗; 开玩笑; 说蠢话, 干傻事（常为逗乐）
+fooled	3	fu:ld	v. 愚弄, 耍弄( fool的过去式和过去分词 ); 欺骗; 开玩笑; 说蠢话, 干傻事（常为逗乐）
 fooleries	10	ˈfu:ləriz	n. 愚蠢的行为( foolery的名词复数 )
 foolery	10	'fu:lәri	n. 愚蠢行为, 愚事, 愚蠢
 foolhardiness	9	'fu:lhɑ:dinis	n. 愚勇, 蛮勇, 有勇无谋
 foolhardy	7	'fu:lhɑ:di	a. 愚勇的, 有勇无谋的
-fooling	10	'fu:liŋ	n. 开玩笑的言行；戏谑
+fooling	3	'fu:liŋ	n. 开玩笑的言行；戏谑
 foolish	4	'fu:liʃ	a. 愚蠢的, 傻的
 foolish powder	4		海洛因
 foolishly	6	'fu:liʃli	adv. 愚笨地, 无聊地
@@ -5615,56 +5615,56 @@ football minute	2		口头说“等一分钟”，实际会花更久的时间
 football season	2		橄榄球赛季；足球赛季
 football stadium	4	ˈfutbɔ:l ˈsteidjəm	n. 大型露天足球场
 footballer	5	'futbɒ:lә	n. 足球员, 足球选手
-footballers	10	ˈfʊtˌbɔ:ləz	n. （尤指职业的）足球运动员( footballer的复数形式 )
+footballers	5	ˈfʊtˌbɔ:ləz	n. （尤指职业的）足球运动员( footballer的复数形式 )
 footballing	7	ˈfʊtbɔ:lɪŋ	a. 足球的；和足球运动有关的
-footballs	10	'fʊtbɔ:lz	n. 足球( football的复数形式 ); 足球运动; 屡屡引起争论（或分歧）的问题; 被踢来踢去的难题
+footballs	2	'fʊtbɔ:lz	n. 足球( football的复数形式 ); 足球运动; 屡屡引起争论（或分歧）的问题; 被踢来踢去的难题
 footband	10	'fʊtbnd	下缘复带, 书籍下端的堵头布
 footbath	10	'fjtbɑ:θ	n. 洗脚, 脚盆
 footboard	8	'futbɒ:d	n. 踏脚板, 放脚台, 竖板
 footboy	10	'futbɒi	n. 小仆, 小厮
 footbridge	7	'futbridʒ	n. 人行桥
-footbridges	10	ˈfutbridʒz	n. 人行桥( footbridge的复数形式 )
+footbridges	7	ˈfutbridʒz	n. 人行桥( footbridge的复数形式 )
 footcandle	10	'fut'kændl	n. 英尺-烛光(光照度单位)
 footcloth	10	'futklɒθ	n. 地毯
 footdragging	10	fʊtd'ræɡɪŋ	<美俗>迟疑不决，拖延
-footed	9	'futid	a. 有脚的, 脚步...的, 有...脚的
+footed	1	'futid	a. 有脚的, 脚步...的, 有...脚的
 footedness	10	fʊ'tɪdnəs	利足性
 footeite	10	'fut,ait	铜氯矾
 footer	9	'futә	n. 墩基, 墙基, 足球比赛	[计] 页脚
 footfall	7	'futfɒ:l	n. 脚声, 踏步, 脚步
-footfalls	10	ˈfutfɔ:lz	n. 脚步, 脚步声( footfall的复数形式 )
+footfalls	7	ˈfutfɔ:lz	n. 脚步, 脚步声( footfall的复数形式 )
 footfault	10	ˊfutfɒːlt	n. 发球犯规
 footgear	9	'futgiә	n. 鞋袜
 footglove	10	'fʊtɡlʌv	女套袜, 内套鞋, 内长袜
 foothill	5	'futhil	n. 山麓小丘
-foothills	7	'fʊthɪlz	n. 山麓丘陵地带; 前陆
+foothills	5	'fʊthɪlz	n. 山麓丘陵地带; 前陆
 foothold	6	'futhәuld	n. 立足处, 据点, 根据地
-footholds	10	ˈfʊtˌhəʊldz	n. 立足处（攀登时脚踩的地方）( foothold的复数形式 ); （在事业等方面可以进一步发展的）稳固地位
+footholds	6	ˈfʊtˌhəʊldz	n. 立足处（攀登时脚踩的地方）( foothold的复数形式 ); （在事业等方面可以进一步发展的）稳固地位
 foothot	10	'fʊθɒt	adv. 毫不延迟地, 匆忙地
 footie	9		= football (1)
-footing	5	'futiŋ	n. 站稳, 立足点, 立场, 关系	[化] 脚子(糖浆下脚的结晶)
+footing	1	'futiŋ	n. 站稳, 立足点, 立场, 关系	[化] 脚子(糖浆下脚的结晶)
 footle	8	'fu:tl	n. 废话, 傻话, 愚蠢的做法, 呓语, 呆话	vi. 说呆话, 做笨事
-footled	10	ˈfu:tld	v. <非正>闲混( footle的过去式和过去分词 )
-footles	10	ˈfu:tlz	v. <非正>闲混( footle的第三人称单数 )
+footled	8	ˈfu:tld	v. <非正>闲混( footle的过去式和过去分词 )
+footles	8	ˈfu:tlz	v. <非正>闲混( footle的第三人称单数 )
 footless	10	'futlis	a. 无足的, 无基础的, 笨拙的
 footlight	8		n. 脚光, 舞台生涯
-footlights	10	'futlaits	n. 脚灯, 舞台
-footling	10	'fu:tliŋ	a. 无能的, 无价值的, 无用的, 缺乏判断力的	[医] 足位产儿
+footlights	8	'futlaits	n. 脚灯, 舞台
+footling	8	'fu:tliŋ	a. 无能的, 无价值的, 无用的, 缺乏判断力的	[医] 足位产儿
 footlocker	9	'futlɒkә	n. 军人用床脚柜
 footloose	8	'futlu:s	a. 自由自在的, 能做所要做的, 不受束缚的
 footman	7	'futmәn	n. 马夫, 仆役
 footmanship	10	'fʊtmənʃɪp	徒步行走的速度
 footmark	9	'futmɑ:k	n. 足迹
-footmarks	10	'fʊtmɑːk	n. 足迹
-footmen	10	'formən	n. （常穿制服的）男仆, 侍者( footman的名词复数 )
+footmarks	9	'fʊtmɑːk	n. 足迹
+footmen	7	'formən	n. （常穿制服的）男仆, 侍者( footman的名词复数 )
 footnote	5	'futnәut	n. 脚注	[计] 脚注
 footpace	10	'fjtpeis	n. 一般的步行速度, 梯台, 步测
 footpad	9	'futpæd	n. 拦路强盗
 footpath	5	'futpæθ	n. 步道, 人行道, 小路
-footpaths	10	ˈfʊtˌpæθs	n. 人行小径, 人行道( footpath的名词复数 )
+footpaths	5	ˈfʊtˌpæθs	n. 人行小径, 人行道( footpath的名词复数 )
 footplate	8	'futpleit	n. 踏板, 地板
 footplateman	10	'fuːt,pleɪtmən	n. [英国英语]火车司机(或司炉)
-footplates	10	ˈfutpleits	n. 踏板( footplate的复数形式 )
+footplates	8	ˈfutpleits	n. 踏板( footplate的复数形式 )	n. 踏板, 地板
 footprint	5	'futprint	n. 足迹	[计] 印迹
 footrace	9	'fjtreis	n. 竞走
 footrest	8	'futrest	n. 搁脚物
@@ -5677,7 +5677,7 @@ footstalk	10	'futstɒ:k	n. 叶柄, 花梗
 footstep	4	'futstep	n. 脚步, 脚步声, 足迹
 footstone	10	'futstәun	n. 基石
 footstool	8	'futstu:l	n. 脚凳
-footstools	10	ˈfutstu:lz	n. 脚凳( footstool的复数形式 )
+footstools	8	ˈfutstu:lz	n. 脚凳( footstool的复数形式 )	n. 脚凳
 footsure	10	'futʃuә	a. 脚跟稳的
 footswitch	8	fʊts'wɪtʃ	脚踏开关
 footsy	10	'fjtsi	n. 调情, 挑逗, 脚
@@ -5783,19 +5783,19 @@ for the occasion	2		临时
 for the present	1		暂时
 for the rest	1		至于其他
 for the saddle	4		供骑的
-for the worse	4		向坏的方面,恶化
+for the worse	1		向坏的方面,恶化
 for want of	1		因缺乏…,由于…不足
 for what	1		为什么,为何
 for-instance	10	fəˈɪnstəns	adv. 例如
 for-pay	10	fɔ: pei	adj. 需要付钱的
 for-profit	10	'fɔ:rpr'ɒfɪt	a. 以盈利为目的的
-fora	10	'fɔ:rә	pl. 论坛, 讨论会, 座谈会, 广播专题讲话节目, 电视专题讲话节目, 法庭
+fora	3	'fɔ:rә	pl. 论坛, 讨论会, 座谈会, 广播专题讲话节目, 电视专题讲话节目, 法庭
 forage	6	'fɒridʒ	n. 粮草, 饲料, 搜寻粮草	vt. 喂, 掠夺, 搜寻粮秣	vi. 搜寻粮草, 掠夺
-foraged	10	ˈfɔ:rɪdʒd	v. 搜寻（食物）, 尤指动物觅（食）( forage的过去式和过去分词 ); （尤指用手）搜寻（东西）
+foraged	6	ˈfɔ:rɪdʒd	v. 搜寻（食物）, 尤指动物觅（食）( forage的过去式和过去分词 ); （尤指用手）搜寻（东西）
 forager	8	'fɒridʒә	n. 粮秣征收员, 抢劫者
-foragers	10	'fɔridʒə	n. 抢劫者；强征队员
-forages	10	ˈfɔ:rɪdʒz	n. 牛马饲料( forage的名词复数 ); 寻找粮草
-foraging	8	'fɒrɪdʒɪŋ	v. 搜寻（食物）, 尤指动物觅（食）( forage的现在分词 ); （尤指用手）搜寻（东西）
+foragers	8	'fɔridʒə	n. 抢劫者；强征队员
+forages	6	ˈfɔ:rɪdʒz	n. 牛马饲料( forage的名词复数 ); 寻找粮草
+foraging	6	'fɒrɪdʒɪŋ	v. 搜寻（食物）, 尤指动物觅（食）( forage的现在分词 ); （尤指用手）搜寻（东西）
 foramacoria	10	fɔ:rә'mækәriә	头孔膜
 foramen	10	fә'reimәn	n. 孔, 小孔, 胚孔	[医] 孔
 foraminal	10	fə'ræminl	a. 孔的
@@ -5812,24 +5812,24 @@ forasmuch	10	fәrәz'mʌtʃ	conj.鉴于..., 所以
 forate	10	'fɔ:reit	有圆面孔的
 foration	10	fә'reiʃәn	环钻术
 foray	5	'fɒrei	vi. 侵略, 劫掠, 袭击	n. 侵掠, 侵略, 攻击
-forayed	10	ˈfɔ:rˌeɪd	v. （为了掠夺而）进行突袭( foray的过去式和过去分词 )
+forayed	5	ˈfɔ:rˌeɪd	v. （为了掠夺而）进行突袭( foray的过去式和过去分词 )
 forayer	10	'fɔreiə	n. 盗匪；抢掠者
-foraying	10	ˈfɔ:rˌeɪŋ	v. （为了掠夺而）进行突袭( foray的现在分词 )
-forays	10	ˈfɔ:rˌeɪz	n. 突袭, 袭击( foray的名词复数 ); 从事非本行的短暂尝试活动
+foraying	5	ˈfɔ:rˌeɪŋ	v. （为了掠夺而）进行突袭( foray的现在分词 )
+forays	5	ˈfɔ:rˌeɪz	n. 突袭, 袭击( foray的名词复数 ); 从事非本行的短暂尝试活动
 forb	10	fɔ:b	n<美>非禾本草本植物
 forbad	10	fә'bæd	forbid的过去式
-forbade	10	fә'bæd, -'beid	forbid的过去式
+forbade	4	fә'bæd, -'beid	forbid的过去式	vt. 禁止, 不准, 妨碍	[法] 不许, 禁止, 阻止
 forbear	8	fɒ:'bєә	v. 忍耐, 克制, 容忍	n. 祖先
 forbearance	7	fɒ:'bєәrәns	n. 节制, 自制, 忍耐	[法] 债务偿还期的延展, 忍耐, 宽容
-forbearing	10	fɔ:'beәrinŋ	a. 宽容的, 能忍耐的
+forbearing	8	fɔ:'beәrinŋ	a. 宽容的, 能忍耐的
 forbes	6	'fɔ:bz, 'fɔ:bis	n. 福布斯（美国出版及媒体集团）；福布斯（美国著名财经杂志）；福布斯（姓氏）
 forbesite	10	'fɔ:bisait	纤砷钴镍矿
 forbid	4	fә'bid	vt. 禁止, 不准, 妨碍	[法] 不许, 禁止, 阻止
 forbiddance	10	fә:'bidәns	n. 禁止, 禁令
-forbidden	6	fә'bidn	a. 被禁止的, 严禁的	forbid的过去分词
-forbidding	6	fә'bidiŋ	a. 严峻的, 可怕的, 令人难亲近的
+forbidden	4	fә'bidn	a. 被禁止的, 严禁的	forbid的过去分词
+forbidding	4	fә'bidiŋ	a. 严峻的, 可怕的, 令人难亲近的
 forbiddingly	9	fə'bidiŋli	adv. 令人生畏地；严峻地
-forbids	10	fəˈbidz	v. 禁止( forbid的第三人称单数 ); 妨碍; 阻碍; 阻止
+forbids	4	fəˈbidz	v. 禁止( forbid的第三人称单数 ); 妨碍; 阻碍; 阻止
 forbode	10	fɔ:'bәjd	v. 预示, 预言, 预兆, 预感
 forbore	9	fɔ:'bɔ:	forbear的过去式
 forborne	@forbear
@@ -5852,10 +5852,10 @@ force-landed	10	'fɔ:slænd	vi. 紧急降落；强行登陆
 force-landing	10	'fɔ:slænd	vi. 紧急降落；强行登陆
 force-lands	10	'fɔ:slænd	vi. 紧急降落；强行登陆
 force-out	10	'fɔ:sajt	n. 封杀, 封杀出局
-forced	4	fɒ:st	a. 被迫的, 强迫的, 用力的	[法] 强制的, 法定的, 强迫的
-forced entry	4		（非法）强行闯入（建筑物）
-forced landing	4	fɔ:st ˈlændɪŋ	n. 紧急降落, 迫降
-forced march	4	fɔ:st mɑ:tʃ	n. 强行军
+forced	1	fɒ:st	a. 被迫的, 强迫的, 用力的	[法] 强制的, 法定的, 强迫的
+forced entry	2		（非法）强行闯入（建筑物）
+forced landing	1	fɔ:st ˈlændɪŋ	n. 紧急降落, 迫降
+forced march	1	fɔ:st mɑ:tʃ	n. 强行军
 forcedly	10	'fɒ:sidli	adv. 强迫地, 牵强地
 forceful	5	'fɒ:sful	a. 有力的, 强烈的, 有说服力的
 forcefully	5		adv. 激烈地；强有力地；有说服力地
@@ -5863,24 +5863,24 @@ forcefulness	9	'fɔ:sflnəs	[医]强有力, 坚强
 forceless	10	'fɔ:slis	a. 无力的, 软弱的
 forcemeat	10	'fɔ:smi:t	n. 五香碎肉	[化] 加料肉馅
 forcep	7	fɔ:'sep	n. 焊钳, 钳状体, 钳子; 钳状骨针
-forceps	8	'fɒ:seps	n. 镊子, 钳子, 钳子状器官	[医] 钳, 镊, 钳状体
+forceps	7	'fɒ:seps	n. 镊子, 钳子, 钳子状器官	[医] 钳, 镊, 钳状体
 forcer	10	'fɔ:sә	n. 强迫的人；冲头；活塞；蜗杆压榨机
 forcherite	10	'fɔ:kәrait	橙黄蛋白石
 forcible	7	'fɒ:sәbl	a. 强制的, 强迫的, 有气力的	[法] 强制的, 强迫的, 有势力的
 forcibly	5	'fɒ:sәbli	adv. 强制地, 用力地
-forcing	8	'fɔ:siŋ	n. 强迫, 培育, 夺取, 施加压力	a. 强迫的, 促成(植物早熟)的, 施加压力的	[计] 强制的, 强迫的
+forcing	1	'fɔ:siŋ	n. 强迫, 培育, 夺取, 施加压力	a. 强迫的, 促成(植物早熟)的, 施加压力的	[计] 强制的, 强迫的
 forcipate	10	'fɔ:sipeit	a. 钳形的	[医] 钳形的
 ford	3	fɒ:d	n. 浅滩, 福特汽车	v. 涉过, 涉水
 ford family	3		坐汽车到处找工作的家庭,轮子上的一家人,到处流浪的家庭
 forde	9	fɔ:d	n. 峡湾	n. (Forde)人名；(英)福德；(法)福尔德
-forded	10	fɔ:did	v. 涉（水）( ford的过去式和过去分词 )
+forded	3	fɔ:did	v. 涉（水）( ford的过去式和过去分词 )	n. 浅滩, 福特汽车	v. 涉过, 涉水
 fordham	8		福特汉姆	福德姆
-fording	10	fɔ:dɪŋ	v. 涉（水）( ford的现在分词 ); 渡口
+fording	3	fɔ:dɪŋ	v. 涉（水）( ford的现在分词 ); 渡口	n. 浅滩, 福特汽车	v. 涉过, 涉水
 fordize	10	'fɔ:daiz	v. 大量生产, 使...标准化以提高大量生产的效率
 fordless	10	'fɔ:dlis	a. 无涉水处的, 不能涉过的
 fordo	10	fɒ:'du:	vt. 杀, 毁灭, 破坏
 fordone	10	fɒ:'dʌn	a. 筋疲力尽的	fordo的过去分词
-fords	10	fɔ:dz	v. 涉（水）( ford的第三人称单数 )
+fords	3	fɔ:dz	v. 涉（水）( ford的第三人称单数 )	n. 浅滩, 福特汽车	v. 涉过, 涉水
 fore	5	fɒ:	a. 在前的, 以前的	adv. 在前面, 在船头	prep. 在...前
 fore-and-aft	10	'fɔ:rәnd'ɑ:ft	a. 从船首到船尾的, 纵向的
 fore-bear	10	'fɔːbeə	n. 祖先；祖宗
@@ -5894,18 +5894,18 @@ fore-topmast	10	'fɔ:rt'ɒpmɑ:st	n. 前桅的中桅
 fore-topsail	10	fɔ:'tɔpseil	n. 前中桅的帆
 fore-wing	10	'fɔ:rw'ɪŋ	前翅
 forearm	5	'fɒ:rɑ:m	n. 前臂	vt. 预先武装, 准备
-forearmed	9	fɔː'ɑːmd	phr. 凡事预则立；有备无患
-forearms	10	fɔ:rˈɑ:mz	n. 前臂( forearm的名词复数 )
+forearmed	5	fɔː'ɑːmd	phr. 凡事预则立；有备无患
+forearms	5	fɔ:rˈɑ:mz	n. 前臂( forearm的名词复数 )
 forebay	10	'fɔ:bei	n. (从中引水驱动水轮或叶轮的)前池
 forebear	6	'fɒ:bєә	n. 祖先, 祖宗
 forebearer	10	'fɔːbeə	n. [通常作 forebears]祖先,祖宗[亦作 forbear]
-forebears	10	ˈfɔ:ˌbeəz	n. 祖先, 祖宗( forebear的复数形式 )
+forebears	6	ˈfɔ:ˌbeəz	n. 祖先, 祖宗( forebear的复数形式 )
 forebitt	10	'fɔ:bit	前系柱
 forebode	8	fɒ:'bәud	v. 预示, 预兆, 预感
-foreboded	10	fɔ:ˈbəʊdid	v. <正>预示（灾祸等）( forebode的过去式和过去分词 )
-forebodes	10	fɔ:ˈbəʊdz	v. <正>预示（灾祸等）( forebode的第三人称单数 )
+foreboded	8	fɔ:ˈbəʊdid	v. <正>预示（灾祸等）( forebode的过去式和过去分词 )
+forebodes	8	fɔ:ˈbəʊdz	v. <正>预示（灾祸等）( forebode的第三人称单数 )
 foreboding	6	fɒ:'bәudiŋ	n. 预感, 先兆, 预兆
-forebodings	10	fɔ:ˈbəʊdɪŋz	n. （对不祥之事的）预感, 预知( foreboding的复数形式 )
+forebodings	6	fɔ:ˈbəʊdɪŋz	n. （对不祥之事的）预感, 预知( foreboding的复数形式 )
 forebody	10	'fɔ:,bɔdi	n. 船体前半部, 弹体前部, 水上飞机的前机身
 forebrain	9	'fɒ:brein	n. 前脑	[医] 前脑
 forebreast	10	'fɔ:,brest	前胸
@@ -5913,25 +5913,25 @@ forebridge	10	'fɔ:rbrɪdʒ	船首，前桥楼
 forecabin	10	'fɒ:kæbin	n. 前舱
 forecaddie	10	'fɔ:,kædi	n. [高尔夫](站在平坦球道上指示球的位置的)球道球童
 forecast	3	'fɒ:kɑ:st	n. 预想, 预测, 预报	vt. 预想, 预测, 预报	[计] 趋势预测
-forecasted	9		forecast的过去式和过去分词
+forecasted	3		forecast的过去式和过去分词	n. 预想, 预测, 预报	vt. 预想, 预测, 预报	[计] 趋势预测
 forecaster	6	'fɔ:kɑ:stә	n. 预报员
-forecasters	10	ˈfɔ:kɑ:stəz	n. 预报员( forecaster的复数形式 )
-forecasting	6	'fɔ:kɑ:stiŋ	[计] 预报, 预测	[经] 预测
+forecasters	6	ˈfɔ:kɑ:stəz	n. 预报员( forecaster的复数形式 )
+forecasting	3	'fɔ:kɑ:stiŋ	[计] 预报, 预测	[经] 预测
 forecastle	10	'fәuksl	n. 前甲板下面的水手舱, 船头船楼, 前甲板
 forecastles	10	ˈfəukslz	n. 前甲板，船头的船楼，前甲板下面的水手舱( forecastle的名词复数 )
-forecasts	10	ˈfɔ:-kɑ:sts	n. 预测, 预报( forecast的名词复数 )	v. 预言, 预报( forecast的第三人称单数 )
+forecasts	3	ˈfɔ:-kɑ:sts	n. 预测, 预报( forecast的名词复数 )	v. 预言, 预报( forecast的第三人称单数 )
 forecheck	10	'fɔ:tʃek	vi.[冰]在对方守区内阻截对方球员,前场阻截
 forecited	10	frɪ'saɪtɪd	a. 前面会引用的, 前述的
 foreclose	7	fɒ:'klәus	vt. 阻止, 排除, 预先处理, 取消抵押品赎回权	vi. 取消抵押品赎回权
-foreclosed	8	fɔ:ˈkləʊzd	v. 取消（抵押品）赎回权( foreclose的过去式和过去分词 ); 取消（抵押人的）赎回抵押品的权利; 排除; 阻止
-forecloses	10	fɔ:ˈkləʊziz	v. 取消（抵押品）赎回权( foreclose的第三人称单数 ); 取消（抵押人的）赎回抵押品的权利; 排除; 阻止
-foreclosing	10	fɔ:ˈkləʊzɪŋ	v. 取消（抵押品）赎回权( foreclose的现在分词 ); 取消（抵押人的）赎回抵押品的权利; 排除; 阻止
+foreclosed	7	fɔ:ˈkləʊzd	v. 取消（抵押品）赎回权( foreclose的过去式和过去分词 ); 取消（抵押人的）赎回抵押品的权利; 排除; 阻止
+forecloses	7	fɔ:ˈkləʊziz	v. 取消（抵押品）赎回权( foreclose的第三人称单数 ); 取消（抵押人的）赎回抵押品的权利; 排除; 阻止
+foreclosing	7	fɔ:ˈkləʊzɪŋ	v. 取消（抵押品）赎回权( foreclose的现在分词 ); 取消（抵押人的）赎回抵押品的权利; 排除; 阻止
 foreclosure	5	fɔ:'klәjʒә(r)	n. 取消抵押品赎回权	[经] 取消抵押品赎回权的法律手续
-foreclosures	10	fɔ:ˈkləuʒəz	n. 丧失抵押品赎回权, 排斥( foreclosure的复数形式 )
+foreclosures	5	fɔ:ˈkləuʒəz	n. 丧失抵押品赎回权, 排斥( foreclosure的复数形式 )
 forecooler	10	'fɔ:,ku:lә	食品预冷间
 forecourse	10	'fɔ:kɔ:s	n. (船)前桅大横帆
 forecourt	6	'fɒ:kɒ:t	n. 前院
-forecourts	10	ˈfɔ:kɔ:ts	n. 前院, <美>（篮球）前（场）球( forecourt的复数形式 )
+forecourts	6	ˈfɔ:kɔ:ts	n. 前院, <美>（篮球）前（场）球( forecourt的复数形式 )
 foredate	10	fɔ:'deit	vt. 倒填(契约)的日期
 foredeck	8	'fɔ:dek	n. 前甲板
 foredeep	10	'fɔ:di:p	[地质]前渊, 外枝准地槽
@@ -5942,14 +5942,14 @@ foredoomed	10	fɔ:ˈdu:md	a. 命中注定…的	v. 预定命运, 注定, 预先�
 foreedge	10	'fɔ:'edʒ	书前边, 右边(书页展开那一边)
 foreface	10	'fɔ:,feis	n. 前颜面(四足动物头部的眼前面部分)
 forefather	7	'fɒ:fɑ:ðә	n. 祖先
-forefathers	10	'fɔ:	n. 祖先; 祖宗（ forefather的名词复数 ）
+forefathers	7	'fɔ:	n. 祖先; 祖宗（ forefather的名词复数 ）
 forefeel	10	fɔ:'fi:l	n. 预感	v. 预感到
 forefeeling	10	fɔ:'fi:liŋ	预感
 forefeet	10	'fɔ:fi:t	n. 船龙骨的前端部分; （四足动物的）前足, 前脚( forefoot的复数形式 )
 forefend	10	fɔ:'fend	v. 防止, 避免
 forefield	10	'fɔ:,fi:ld	(视域或战场的)最近部分
 forefinger	6	'fɒ:fiŋgә	n. 食指	[医] 食指, 示指
-forefingers	10	ˈfɔ:ˌfɪŋgəz	n. 食指( forefinger的复数形式 )
+forefingers	6	ˈfɔ:ˌfɪŋgəz	n. 食指( forefinger的复数形式 )	n. 食指	[医] 食指, 示指
 foreflow	10	'fɔ:,flәu	前驱流动
 forefoot	7	'fɒ:fut	n. 前脚	[医] 前肢(四肢动物), 足前段
 forefront	5	'fɒ:frʌnt	n. 最前部, 最前线
@@ -5962,22 +5962,22 @@ foregleam	10	'fɔ:^li:m	预兆, 先兆
 foreglimpse	10	'fɔ:^limps	n. (对未来的)预见, (对未来的)启示
 forego	7	fɒ:'gәu	vt. 放弃, 在...之前, 居先
 foregoer	10	fɔ:'^әuә	n. 前驱者, 祖先
-foregoes	10	fɔ:ˈɡəuz	v. （在位置时间或程度方面）走在…之前, 居先( forego的第三人称单数 )
+foregoes	7	fɔ:ˈɡəuz	v. （在位置时间或程度方面）走在…之前, 居先( forego的第三人称单数 )
 foregoing	7	'fɒ:'gәuiŋ	a. 前面的, 先前的, 前述的
 foregone	7	fɒ:'gʌn	a. 预先决定的, 逝去的	forego的过去分词
 foregrinding	10	fɔ:'^raindiŋ	预粉碎
 foreground	5	'fɒ:graund	n. 前景, 最显著的位置	[计] 前景, 前台
-foregrounded	9	ˈfɔ:ɡraundid	v. 前景( foreground的过去式和过去分词 ); 突出的地方, 最显著的位置
-foregrounding	9		n. 前台操作, 前台设制	[计] 前台设置
-foregrounds	10	ˈfɔ:ɡraundz	v. 前景( foreground的第三人称单数 ); 突出的地方, 最显著的位置
+foregrounded	5	ˈfɔ:ɡraundid	v. 前景( foreground的过去式和过去分词 ); 突出的地方, 最显著的位置
+foregrounding	5		n. 前台操作, 前台设制	[计] 前台设置
+foregrounds	5	ˈfɔ:ɡraundz	v. 前景( foreground的第三人称单数 ); 突出的地方, 最显著的位置
 foregut	10	'fɔ:^ʌt	n. 前肠
 forehammer	10	'fɔ:hæmә	手用大锤, 先行锤
 forehand	8	'fɒ:hænd	n. 正打, 正击	a. 正打的
 forehanded	10	'fɒ:'hændid	a. 对将来有预备的, 节约的, 及时的
-forehands	10	ˈfɔ:ˌhændz	n. （网球等的）正手一击, 正手击球( forehand的复数形式 )
+forehands	8	ˈfɔ:ˌhændz	n. （网球等的）正手一击, 正手击球( forehand的复数形式 )
 forehatch	10	'fɔ:hætʃ	前舱口
 forehead	3	'fɒ:rid	n. 额, 前额, 前部	[医] 额
-foreheads	10	ˈfɔridz	n. 额( forehead的复数形式 )
+foreheads	3	ˈfɔridz	n. 额( forehead的复数形式 )	n. 额, 前额, 前部	[医] 额
 forehearth	10	'fɔ:hɑ:θ	前炉[床]
 foreheater	10	'fɔ:,hi:tә	预热锅
 forehock	10	'fɔ:hɔk	n. (猪肉或火腿的)前腿肉
@@ -6007,7 +6007,7 @@ foreign-body	10	'fɒrənb'ɒdɪ	异物
 foreign-born	10	'fɔrәnbɔ:n	a. 出生在外国的
 foreign-flag	10	'fɔrin,flæɡ	adj. (船只或飞机等)登记为外籍的
 foreigner	4	'fɒ:rinә	n. 外国人, 外地人	[法] 外国人, 进口货, 外国货
-foreigners	10	'fɒrənəz	n. 外国人( foreigner的复数形式 ); 外来人, 外地人; 老外; 蕃
+foreigners	4	'fɒrənəz	n. 外国人( foreigner的复数形式 ); 外来人, 外地人; 老外; 蕃
 foreignism	10	'fɔ:rinizm	n. 外国风俗习惯, 外国语中的语言现象
 foreignize	10	'fɔrәnaiz	vt. (使)外国化
 foreignness	8		n. 外国（人）的特性
@@ -6024,12 +6024,12 @@ forelady	10	'fɔ:,leidi	a. 女工头, 女领班
 foreland	9	'fɒ:lәnd	n. 沿海地区, 海角, 海岸地
 foreleech	10	'fɔ:li:tʃ	前帆缘
 foreleg	8	'fɒ:leg	n. 前腿, 前脚
-forelegs	10	fɔ:lezɡ	n. （兽）前腿( foreleg的复数形式 )
+forelegs	8	fɔ:lezɡ	n. （兽）前腿( foreleg的复数形式 )	n. 前腿, 前脚
 forelift	10	'fɔ:lift	前桅帆桁吊索
 forelimb	8	'fɒ:lim	n. 前肢
 forellenstein	10	'fɔ:linstain	[地质]橄长岩
 forelock	8	'fɒ:lɒk	n. 额发, 额毛, 销	vt. 用销销住
-forelocks	10	ˈfɔ:lɔks	n. 额发, 额毛( forelock的复数形式 )
+forelocks	8	ˈfɔ:lɔks	n. 额发, 额毛( forelock的复数形式 )
 foreman	5	'fɒ:mәn	n. 领班, 工头, 陪审长	[经] 领班, 工头
 foremast	9	'fɒ:mæst	n. 前桅
 foremastman	10	'fɔ:mɑ:stmәn,-mәst-;-mæst-	n. 普通水手
@@ -6039,7 +6039,7 @@ foremost	4	'fәumәust	a. 最初的, 最重要的	adv. 在最前
 foremother	10	'fɒ:mʌðә	n. 女祖先
 forename	9	'fɒ:neim	n. 名
 forenamed	10	'fɒ:neimd	a. 前面所提的, 前述的
-forenames	10	ˈfɔ:neimz	n. 名( forename的复数形式 )
+forenames	9	ˈfɔ:neimz	n. 名( forename的复数形式 )	n. 名
 forend	10	'fɔrənd	[体]前护木
 foreneck	10	'fɔ:nek	前颈
 forenight	10	'fɔ:nait	(=forenicht)从黄昏到就寝的一段时间
@@ -6047,7 +6047,7 @@ forenoon	9	'fɒ:nu:n	n. 午前, 上午
 forenotice	10	'fɔ:'nәutis	n. 预告, 预先的警告
 forensic	5	fә'rensik	a. 辩论的, 法院的, 关于法庭的	n. 辩论练习
 forensically	10	fɔ'rensik	adv. forensic（法庭的, 法庭用的；法医的；公开辩论的, 论争的）的变形
-forensics	7		n. 辩论学, 辩论术
+forensics	5		n. 辩论学, 辩论术
 foreordain	10	.fɒ:rɒ:'dein	vt. 注定, 预定命运
 foreordained	10	ˌfɔ:rɔ:ˈdeɪnd	v. <正>预先注定( foreordain的过去式和过去分词 )
 foreordaining	10	ˌfɔ:rɔ:ˈdeɪnɪŋ	v. <正>预先注定( foreordain的现在分词 )
@@ -6078,38 +6078,38 @@ foreright	10	frə'raɪt	优先继承权
 foreroom	10	'fɔ:rjm	n. 起居室, 客厅
 forerun	10	fɒ:'rʌn	vt. 预告, 预报, 预示, 走在...之前
 forerunner	6	fɒ:'rʌnә	n. 先驱, 前兆
-forerunners	10	'fɔ:rʌnəz	n. 先驱( forerunner的复数形式 ); 开路人; 先兆; 前兆
+forerunners	6	'fɔ:rʌnəz	n. 先驱( forerunner的复数形式 ); 开路人; 先兆; 前兆
 forerunning	10	'fɔ:,rʌniŋ	(石油的)初馏, 稳定
 foresaddle	10	'fɔ:,sædl	n. (牛、羊等的)前部胴体,前脊肉
 foresaid	10	'fɔ:,sed	a. 上述的, 前述的
 foresail	10	'fɒ:seil	n. 前桅帆
-foresaw	10	fɒ: 'sɒ:	foresee的过去式
+foresaw	4	fɒ: 'sɒ:	foresee的过去式	vt. 预见, 预知
 forescattered	10	fɔ:'skætәd	向前散射的
 foresee	4	fɒ:'si:	vt. 预见, 预知
 foreseeability	9		[法] 预知性
 foreseeable	5	'fɒ:'si:әbl	a. 可预知的, 能预测的	[法] 可预见的, 可预料的
 foreseeably	9		可预知地	能预测地
-foreseeing	10	fɔ:ˈsi:ɪŋ	v. 预知, 预见( foresee的现在分词 )
+foreseeing	4	fɔ:ˈsi:ɪŋ	v. 预知, 预见( foresee的现在分词 )
 foreseeingly	10	fɔ:'si:iθli	adv. 有预见地
-foreseen	10	fɒ:'si:n	foresee的过去分词
+foreseen	4	fɒ:'si:n	foresee的过去分词	vt. 预见, 预知
 foreseer	10	'fɒ:si:ә	n. 有先见之明的人
-foresees	10	fɔ:ˈsi:z	v. 预知, 预见( foresee的第三人称单数 )
+foresees	4	fɔ:ˈsi:z	v. 预知, 预见( foresee的第三人称单数 )
 foreset	10	'fɔ:,set	临时超前支护
 foresey	10	'fɔ:,si:	前肋牛肉
 foreshadow	6	fɒ:'ʃædәu	vt. 成为前兆, 预示
-foreshadowed	10	fɔ:ˈʃædəud	v. 预示, 是…的先兆( foreshadow的过去式和过去分词 )
-foreshadowing	8	fɔ:'ʃædəʊɪŋ	v. 预示, 是…的先兆( foreshadow的现在分词 ); 伏笔
-foreshadows	10	fɔ:ˈʃædəuz	v. 预示, 是…的先兆( foreshadow的第三人称单数 )
+foreshadowed	6	fɔ:ˈʃædəud	v. 预示, 是…的先兆( foreshadow的过去式和过去分词 )
+foreshadowing	6	fɔ:'ʃædəʊɪŋ	v. 预示, 是…的先兆( foreshadow的现在分词 ); 伏笔
+foreshadows	6	fɔ:ˈʃædəuz	v. 预示, 是…的先兆( foreshadow的第三人称单数 )
 foreshank	10	'fɒ:ʃæŋk	n. 牛前腿上部(的肉)
 foresheet	10	'fɒ:ʃi:t	n. 前桅帆角索
 foreship	10	'fɔ:ʃip	n. 船的前部
 foreshock	10	'fɔ:ʃɔk	n. (地震的)前震
 foreshore	8	'fɒ:ʃɒ:	n. 前滩, 海滩
-foreshores	10	ˈfɔ:ʃɔ:z	n. 前滩, 海滩( foreshore的复数形式 )
+foreshores	8	ˈfɔ:ʃɔ:z	n. 前滩, 海滩( foreshore的复数形式 )
 foreshorten	8	fɒ:'ʃɒ:tn	vt. 照透视法缩短, 缩短
-foreshortened	9	fɔ:ˈʃɔ:tnd	v. 按照透视法缩短（描绘对象）( foreshorten的过去式和过去分词 )
-foreshortening	10	fɔ:'ʃɔ:tnɪŋ	v. 按照透视法缩短（描绘对象）( foreshorten的现在分词 )
-foreshortens	10	fɔ:ˈʃɔ:tnz	v. 按照透视法缩短（描绘对象）( foreshorten的第三人称单数 )
+foreshortened	8	fɔ:ˈʃɔ:tnd	v. 按照透视法缩短（描绘对象）( foreshorten的过去式和过去分词 )
+foreshortening	8	fɔ:'ʃɔ:tnɪŋ	v. 按照透视法缩短（描绘对象）( foreshorten的现在分词 )
+foreshortens	8	fɔ:ˈʃɔ:tnz	v. 按照透视法缩短（描绘对象）( foreshorten的第三人称单数 )
 foreshot	10	'fɔ:ʃɔt	n. (蒸馏酒时的)头馏分,酒头
 foreshow	10	fɒ:'ʃәu	vt. 预示, 预告
 foreshower	10	fɔː'ʃəʊ	vt. 预示, 预告, 是…的预兆
@@ -6122,7 +6122,7 @@ foresighted	10	'fɒ:saitid	a. 有先见之明的, 深谋远虑的
 foresightedness	10	ˊfɒːsaitidnis	n. 先见之明
 foresite	10	'fɔ:ri,sait	辉沸石
 foreskin	8	'fɔ:skin	n. 包皮	[医] 包皮
-foreskins	10	ˈfɔ:skinz	n. （阴茎）包皮( foreskin的复数形式 )
+foreskins	8	ˈfɔ:skinz	n. （阴茎）包皮( foreskin的复数形式 )
 foresleeve	10	'fɔ:sli:v	n. 前袖, 可取下的前袖
 foreslope	10	'fɔ:,slәup	前坡
 foresound	10	'fɔ:,saund	震前声
@@ -6140,8 +6140,8 @@ forestage	10	'fɔ:,steidʒ	n. 舞台幕布以前的部分
 forestair	10	'fɔ:,steә	露天楼梯
 forestal	7		a. forest（森林）的变形
 forestall	7	fɒ:'stɒ:l	vt. 预先阻止, 先...一步行动, 占先一步, 垄断, 阻碍	[法] 先采取行动预防或阻止, 垄断
-forestalled	10	fɔ:ˈstɔ:ld	v. 先发制人, 预先阻止( forestall的过去式和过去分词 )
-forestalls	10	fɔ:ˈstɔ:lz	v. 先发制人, 预先阻止( forestall的第三人称单数 )
+forestalled	7	fɔ:ˈstɔ:ld	v. 先发制人, 预先阻止( forestall的过去式和过去分词 )
+forestalls	7	fɔ:ˈstɔ:lz	v. 先发制人, 预先阻止( forestall的第三人称单数 )
 forestation	10	.fɒri'steiʃәn	n. 造林, 植林, 护林
 forestay	10	'fɒ:stei	n. 前桅支索
 forestaysail	10	fɔ:'steiseil, -sәi	n. 挂在前支索上的三角帆
@@ -6154,7 +6154,7 @@ forestock	10	'fɔ:,stɔk	下护木, 前托
 forestomach	10	'fɔ:,stʌmәk	前胃
 forestope	10	'fɔ:,stәup	前探梁
 forestry	4	'fɒristri	n. 林学, 森林地	[法] 林地, 林学, 林业
-forests	10	ˈfɔrists	n. 森林( forest的名词复数 ); 丛林; （森林似的）一丛; 一片
+forests	2	ˈfɔrists	n. 森林( forest的名词复数 ); 丛林; （森林似的）一丛; 一片
 foreswear	10	fɔ:'sweə	v. 幸运
 foreswearing	10	'fɔ:swεə	vt. 放弃；发誓抛弃	vi. 作伪证；背弃誓言（等于forswear）
 foreswears	10	'fɔ:swεə	vt. 放弃；发誓抛弃	vi. 作伪证；背弃誓言（等于forswear）
@@ -6166,7 +6166,7 @@ foretaster	10	'fɔ:teistә	预尝者, 先尝者
 foretastes	10	ˈfɔ:teists	n. 预示( foretaste的复数形式 )
 foretell	7	fɒ:'tel	vt. 预言, 预告, 预示
 foretelling	10	fɔ:telɪŋ	v. 预言, 预示( foretell的现在分词 )
-foretells	10	fɔ:ˈtelz	v. 预言, 预示( foretell的第三人称单数 )
+foretells	7	fɔ:ˈtelz	v. 预言, 预示( foretell的第三人称单数 )
 forethigh	10	'fɔ:,θai	前臂部, 四足动物(如马)前肢的一部分
 forethought	8	'fɒ:θɒ:t	n. 事先的考虑, 事先的筹划, 深虑, 先见	[法] 预谋
 forethoughtful	10	'fɔ:,θɔ:tful	a. 深谋远虑的
@@ -6190,25 +6190,25 @@ forewarm	10	fɔ:'wɔ:m	预热
 forewarmer	10	fɔ:'wɔ:mә	预热器
 forewarming	10	fɔ:'wɔ:miŋ	预热
 forewarn	7	fɒ:'wɒ:n	vt. 预先警告
-forewarned	9	fɔ:ˈwɔ:nd	v. 预先警告, 事先告知( forewarn的过去式和过去分词 )
-forewarning	9	fɔ:'wɔ:nɪŋ	a. 预先警告的	v. 预先警告, 事先告知( forewarn的现在分词 )
-forewarns	10	fɔ:ˈwɔ:nz	v. 预先警告, 事先告知( forewarn的第三人称单数 )
+forewarned	7	fɔ:ˈwɔ:nd	v. 预先警告, 事先告知( forewarn的过去式和过去分词 )
+forewarning	7	fɔ:'wɔ:nɪŋ	a. 预先警告的	v. 预先警告, 事先告知( forewarn的现在分词 )
+forewarns	7	fɔ:ˈwɔ:nz	v. 预先警告, 事先告知( forewarn的第三人称单数 )
 forewaters	10	'fɔ:wɔ:tәz	前羊水
 forewent	10	fɔ:'went	forego的过去式
 forewing	9	'fɔ:wiŋ	n. [昆虫]前翅
 forewinning	10	'fɔ:winiŋ	采(煤)房, 第一阶段回采
 forewoman	9	'fɒ:wumәn	n. 女工头, 女工监督, 妇女陪审长	[法] 女陪审团主席, 女陪审长
 foreword	6	'fɒ:wә:d	n. 前言, 序
-forewords	10	ˈfɔ:wədz	n. 前言, 序（言）( foreword的复数形式 )
+forewords	6	ˈfɔ:wədz	n. 前言, 序（言）( foreword的复数形式 )
 foreworn	10	fɔ:'wɔ:n	a. 极疲倦的
 forex	9		[经] 外汇
 foreyard	10	'fɒ:jɑ:d	n. 前桅下帆横桁
 forfar	9		n. (Forfar)人名；(英)福法
 forfeit	6	'fɒ:fit	n. 没收物, 罚金, 丧失	vt. 没收, 丧失	a. 丧失了的
-forfeited	9	ˈfɔ:fitid	v. （因违反协议、犯规、受罚等）丧失, 失去( forfeit的过去式和过去分词 )
-forfeiting	10	'fɔ:rfɪt	v. （因违反协议、犯规、受罚等）丧失, 失去( forfeit的现在分词 )
+forfeited	6	ˈfɔ:fitid	v. （因违反协议、犯规、受罚等）丧失, 失去( forfeit的过去式和过去分词 )
+forfeiting	6	'fɔ:rfɪt	v. （因违反协议、犯规、受罚等）丧失, 失去( forfeit的现在分词 )
 forfeiture	7	'fɒ:fitʃә	n. 没收物, 罚金, 丧失	[经] 没收, 没收物, 罚金
-forfeitures	10	ˈfɔ:fɪˌtʃʊəz	n. （财产等的）没收, （权利、名誉等的）丧失( forfeiture的复数形式 )
+forfeitures	7	ˈfɔ:fɪˌtʃʊəz	n. （财产等的）没收, （权利、名誉等的）丧失( forfeiture的复数形式 )
 forfend	10	fɒ:'fend	vt. 防止, 防避, 防护
 forfex	10	'fɔ:feks	n. 剪刀
 forficate	10	'fɔ:fikit, -keit	a. 分叉的
@@ -6218,22 +6218,22 @@ forgather	10	fɒ:'gæðә	vi. 聚会, 偶然遇见
 forgathered	10	fɔ:ˈɡæðəd	v. 聚会, 偶然遇见, 结交( forgather的过去式和过去分词 )
 forgathering	10	fɔ:ˈɡæðərɪŋ	v. 聚会, 偶然遇见, 结交( forgather的现在分词 )
 forgathers	10	fɔ:ˈɡæðəz	v. 聚会, 偶然遇见, 结交( forgather的第三人称单数 )
-forgave	10	fә'geiv	forgive的过去式
+forgave	3	fә'geiv	forgive的过去式	vt. 原谅, 宽恕, 免除	[法] 免除, 宽恕, 原谅
 forge	4	fɒ:dʒ	n. 熔炉, 铁工厂	vt. 打制, 锻造, 伪造	vi. 锻造, 伪造
 forge ahead	4		迅勐发展,突飞勐进,稳步发展
 forgeability	10	.fɒ:dʒә'biliti	n. 可锻性	[机] 可锻性
 forgeable	10	'fɔ:dʒәbl	a. 可锻造的	[机] 可锻的, 有锻造性的
-forged	6		a. 锻的；锻造的
+forged	4		a. 锻的；锻造的
 forgenin	10	'fɔ:dʒenin	甲酸四甲铵
 forger	8	'fɒ:dʒә	n. 铁匠, 伪造者, 赝造者	[法] 伪造者, 伪造犯
-forgeries	10	ˈfɔ:dʒəriz	n. 伪造( forgery的名词复数 ); 伪造的文件、签名等
-forgers	10	'fɔːdʒə(r)	n. 铁匠；伪造者	n. (Forger)人名；(英)福杰
+forgeries	6	ˈfɔ:dʒəriz	n. 伪造( forgery的名词复数 ); 伪造的文件、签名等
+forgers	8	'fɔːdʒə(r)	n. 铁匠；伪造者	n. (Forger)人名；(英)福杰
 forgery	6	'fɒ:dʒәri	n. 伪造, 伪造罪, 伪造物	[经] 伪造签字, 伪造品
-forges	10	fɔ:dʒz	v. 锻造( forge的第三人称单数 ); 伪造; 艰苦干成; 努力加强
+forges	4	fɔ:dʒz	v. 锻造( forge的第三人称单数 ); 伪造; 艰苦干成; 努力加强
 forget	1	fә'get	vt. 忘记, 忽略, 忘	vi. 忘记
 forget about	1		忘记,忘却
 forget about it	1		算了,别再提了!
-forget doing	4		忘记(曾做过)...
+forget doing	1		忘记(曾做过)...
 forget it	1		算了,别再提了!
 forget oneself	5		先人后己, 不自私, 忘乎所以, 失去知觉
 forget oneself in	5		沉浸于…,对…入迷了
@@ -6243,26 +6243,26 @@ forgetful	7	fә'getful	a. 健忘的, 易忘的
 forgetfully	10	fə'ɡetfəlɪ	adv. 不注意地, 健忘地
 forgetfulness	7		[计] 忽视
 forgetive	10	'fɔ:dʒәtiv	a. 能创造发明的, 富有想象力的
-forgets	10	fəˈɡets	link-v. 忘记; 遗忘; 遗漏; 看漏	v. 忘记( forget的第三人称单数 ); 不再想; 忘记做（或带、买等）; 不再考虑…的可能
+forgets	1	fəˈɡets	link-v. 忘记; 遗忘; 遗漏; 看漏	v. 忘记( forget的第三人称单数 ); 不再想; 忘记做（或带、买等）; 不再考虑…的可能
 forgettable	7	fә'getәbl	a. 容易被忘的, 可忘记的
 forgetter	10	fә'^etә	n. 健忘者
-forgetting	10	fә'^etiŋ	v. 遗忘；忘记（forget的ing形式）
-forging	7	'fɒ:dʒiŋ	n. 锻炼, 伪造	[机] 锻造, 锻件
+forgetting	1	fә'^etiŋ	v. 遗忘；忘记（forget的ing形式）
+forging	4	'fɒ:dʒiŋ	n. 锻炼, 伪造	[机] 锻造, 锻件
 forgivable	8	fә'givәbl	a. 可宽恕的	[法] 可宽恕的
 forgive	3	fә'giv	vt. 原谅, 宽恕, 免除	[法] 免除, 宽恕, 原谅
 forgive and forget	3		不念旧恶
 forgiven	@forgive
 forgiveness	4	fә'givnis	n. 宽恕, 宽仁之心
-forgives	10	fəˈɡivz	v. 原谅( forgive的第三人称单数 ); 饶恕; 对不起; 请原谅
-forgiving	5	fә'giviŋ	a. 宽大的, 容许有错误的
+forgives	3	fəˈɡivz	v. 原谅( forgive的第三人称单数 ); 饶恕; 对不起; 请原谅
+forgiving	3	fә'giviŋ	a. 宽大的, 容许有错误的
 forgivingly	10	fə'gɪvi:ŋlɪ	adv. 宽大地; 宽容地; 慈悲地
 forgivingness	10	fə'ɡɪvɪŋnes	仁慈
 forgo	6	fɒ:'gәu	vt. 摒绝, 放弃
 forgoes	10	fɔ:ˈgəʊz	v. 没有也行, 放弃( forgo的第三人称单数 )
-forgoing	10	fɔ:'gəʊɪŋ	v. 没有也行, 放弃( forgo的现在分词 )
-forgone	9	fɔ:ˈgɒn	v. 没有也行, 放弃( forgo的过去分词 )
-forgot	10	fә'gɒt	forget的过去式和过去分词
-forgotten	5	fә'gɒtn	forget的过去分词
+forgoing	6	fɔ:'gəʊɪŋ	v. 没有也行, 放弃( forgo的现在分词 )
+forgone	6	fɔ:ˈgɒn	v. 没有也行, 放弃( forgo的过去分词 )
+forgot	1	fә'gɒt	forget的过去式和过去分词	vt. 忘记, 忽略, 忘	vi. 忘记
+forgotten	1	fә'gɒtn	forget的过去分词	vt. 忘记, 忽略, 忘	vi. 忘记
 forification	10	fɔ:rifi'keiʃәn	(食品)强化(增加某种营养素)
 forint	8	'fɒ:rint	n. 福林(匈牙利的货币单位)
 forjudge	10	fɔ:'dʒʌdʒ	vt.预断, 臆断, 推断, [律]驱逐
@@ -6272,16 +6272,16 @@ fork over	3	fɔ:k ˈəuvə	整平, 移动; 付钱
 fork up	3	fɔ:k ʌp	耙出; 付钱
 fork-like	10	'fɔ:klaik	a. 像叉一样的
 forkball	9		指叉球
-forked	7	fɒ:kt	a. 成叉的, 叉的, 叉状的	[医] 叉状的
+forked	3	fɒ:kt	a. 成叉的, 叉的, 叉状的	[医] 叉状的
 forker	10	'fɔ:kər	用叉者
 forkful	9	'fɔ:kfjl	n. 一叉的量
 forkguide	10	'fɔ:k,^aid	叉形导丝器
 forkhead	10	'fɔ:k,hed	带两个有时带三个前指尖头的箭头
 forkiness	10	'fɔ:kinis	分岔的性质或状态
-forking	10	'fɔkiŋ	v. 分支；分叉；河流分岔作用（fork的ing形式）
+forking	3	'fɔkiŋ	v. 分支；分叉；河流分岔作用（fork的ing形式）
 forklift	7	'fɔ:klift	n. 铲车, 叉式升降机
 forkman	10	'fɔ:kmæn	叉车
-forks	10	fɔ:ks	n. 叉（挖掘用的园艺工具）( fork的名词复数 ); 餐叉; 叉状物; （自行车或摩托车的）车叉子
+forks	3	fɔ:ks	n. 叉（挖掘用的园艺工具）( fork的名词复数 ); 餐叉; 叉状物; （自行车或摩托车的）车叉子
 forktail	10	'fəkteɪl	n. 尾巴开叉的鱼, 尾巴开叉的鸟
 forky	10	'fɒ:ki	a. 分叉的, 分歧的
 forlorn	6	fә'lɒ:n	a. 孤独的, 悲惨的, 凄凉的
@@ -6304,17 +6304,17 @@ formale	10	'fɔ:meil	聚乙烯
 formalin	8	'fɒ:mәlin	n. 福尔马林	[化] 福尔马林
 formalisation	9	,fɔ:məlai'zeiʃən	n. 正规化（等于formalization）
 formalise	7	'fɔ:məlaɪz	vt. 使（协议、计划等）成书面文字形式; 使成为正式, 使具有一定形式
-formalised	8		使成为正式
+formalised	7		使成为正式
 formalism	7	'fɒ:mәlizm	n. 拘泥形式, 形式主义	[法] 形式主义
 formalist	8	'fɒ:mәlist	n. 拘泥形式的人, 形式主义者
 formalistic	8	.fɒ:mә'listik	a. 形式主义的
-formalities	10	fɔ:ˈmælɪti:z	n. 拘泥形式( formality的名词复数 ); 正式手续; 例行公事; 形式上的措施
+formalities	4	fɔ:ˈmælɪti:z	n. 拘泥形式( formality的名词复数 ); 正式手续; 例行公事; 形式上的措施
 formality	4	fɒ:'mæliti	n. 礼节, 拘谨, 正式手续	[化] 克式浓度
 formalization	8	.fɒ:mәlai'zeiʃәn	n. 定型, 形式化, 礼仪化
 formalize	7	'fɒ:mәlaiz	vt. 使正式, 使整形, 形式化	vi. 拘泥于形式
 formalized	7	'fɔ:məlaizd	v. 使（协议、计划等）成书面文字形式( formalize的过去式和过去分词); 使成为正式, 使具有一定形式
-formalizes	10	ˈfɔ:məlaiziz	v. 使（协议、计划等）成书面文字形式( formalize的第三人称单数 ); 使成为正式, 使具有一定形式
-formalizing	10	ˈfɔ:məlaizɪŋ	v. 使（协议、计划等）成书面文字形式( formalize的现在分词 ); 使成为正式, 使具有一定形式
+formalizes	7	ˈfɔ:məlaiziz	v. 使（协议、计划等）成书面文字形式( formalize的第三人称单数 ); 使成为正式, 使具有一定形式
+formalizing	7	ˈfɔ:məlaizɪŋ	v. 使（协议、计划等）成书面文字形式( formalize的现在分词 ); 使成为正式, 使具有一定形式
 formally	3	'fɒ:mәli	adv. 正式地, 形式上
 formaloin	10	'fɔ:mәlɔin	甲醛缩芦荟素
 formals	10	ˈfɔ:məlz	n. （学校教育或培训）正规的( formal的名词复数 ); 方式上的; 礼仪上的
@@ -6333,16 +6333,16 @@ format	3	'fɒ:mæt	n. 开本, 版式, 形式, 格式	vt. 格式化	[计] 格式;
 format painter	3		复制格式
 formate	10	'fɒ:meit	n. 甲酸盐, 编队飞行	[医] 甲酸盐
 formation	3	fɒ:'meiʃәn	n. 形成, 构造, 编队	[医] 形成, 结构
-formation dancing	4		集体舞（由数对参与者组成, 常为比赛）
+formation dancing	3		集体舞（由数对参与者组成, 常为比赛）
 formative	5	'fɒ:mәtiv	a. 有助于形成的, 造型的, 形成的	n. 构词要素
-formatted	9		a. 格式化（的）；格式化了的；有格式的
-formatting	9	'fɔ:mætiŋ	[计] 格式化
+formatted	3		a. 格式化（的）；格式化了的；有格式的
+formatting	3	'fɔ:mætiŋ	[计] 格式化
 formazan	10	'fɔ:mә,zæn	甲
 formazane	10	'fɔ:mәzein	甲
 formazyl	10	'fɔ:mәzil	苯基, 偕苯偶氮基, 偕苯肼基代甲基
 formby	8		n. (Formby)人名；(英)丰比
 forme	8	fɒ:m	n. 印版
-formed	8		a. 成形的, 成形
+formed	1		a. 成形的, 成形
 formenkreis	10	'fɔ:mәn,krais	多型种(如鸟的)
 former	1	'fɒ:mә	a. 从前的, 前者的	n. 起形成作用的人(或物), 模型, 样板
 formerly	3	'fɒ:mәli	adv. 从前, 以前
@@ -6366,7 +6366,7 @@ formicin	10	'fɔ:misin	(formaldehyde-ace-tamide)甲醛乙酰胺
 formicine	10	'fɔ:mi,sain	蚁
 formidable	4	'fɒ:midәbl	a. 巨大的, 优秀的, 可怕的, 艰难的
 formidably	8	'fɒ:midәbli	adv. 可怕地, 敌不住, 强大地
-forming	8	'fɔ:miŋ	[电] 形成
+forming	1	'fɔ:miŋ	[电] 形成
 formkreis	10	'fɔ:mkreis	(=formenkreis)地貌成因区
 formkreisen	10	'fɔ:mkreizәn	形态发生区
 formless	8	'fɒ:mlis	a. 无定形的, 形体不明的, 没有形状的
@@ -6384,14 +6384,14 @@ formothion	10	fɔ:mә'θaiɔn	[有化]安果
 formoxime	10	fɔ:'mɔksaim	甲醛肟
 formoxyl	10	'fɔ:mәzil	甲酰基
 formpiston	10	'fɔ:m,pistәn	(=formplunger)模塞, 阳模
-forms	8		n. 窗体；表单；表格（form的复数形式）
+forms	1		n. 窗体；表单；表格（form的复数形式）	n. 形状, 形体, 类型, 方式, 表格, 形式	v. 形成, 排列, (使)组成	n. 表单
 formula	3	'fɒ:mjulә	n. 客套语, 公式, 准则	[计] 公式
 formula milk	3		配方乳
 formulable	10	'fɔ:mjjlәbl	a. 可公式化的,可用公式表示的
-formulae	10	'fɒ:mjuli:	pl. 客套话, 公式, 规则
+formulae	3	'fɒ:mjuli:	pl. 客套话, 公式, 规则
 formulaic	7	-'leiik	a. (根据)公式的,用俗套话堆砌成的,刻板的
 formular	10	'fɔ:mju:lә	a. 公式的
-formularies	10	ˈfɔ:mjuləriz	n. 公式集, 处方一览表, 公式( formulary的名词复数 )
+formularies	8	ˈfɔ:mjuləriz	n. 公式集, 处方一览表, 公式( formulary的名词复数 )
 formularise	10	'fɔ:mjjlәraiz	vt.<主英> = formularize
 formularism	10	'fɔ:mjjlәraizәm	n. 呆板地紧守公式, 墨守成规
 formularization	10	,fɔ:mjjlәrai'zeiʃәn; -n'z-	n. 公式化
@@ -6400,10 +6400,10 @@ formulary	8	'fɒ:mjulәri	n. 公式集, 处方集, 套话	a. 规定的, 公式�
 formulate	4	'fɒ:mjuleit	vt. 用公式表示, 明确叙述, 制订	[机] 公式化, 公式表示
 formulate a regulation	4		制定规章制度
 formulate a theory	4		系统地阐说一种理论
-formulated	9	ˈfɔ:mjuleitid	v. 构想出( formulate的过去式和过去分词 ); 规划; 确切地阐述; 用公式表示
-formulates	10	ˈfɔ:mjuleits	v. 构想出( formulate的第三人称单数 ); 规划; 确切地阐述; 用公式表示
+formulated	4	ˈfɔ:mjuleitid	v. 构想出( formulate的过去式和过去分词 ); 规划; 确切地阐述; 用公式表示
+formulates	4	ˈfɔ:mjuleits	v. 构想出( formulate的第三人称单数 ); 规划; 确切地阐述; 用公式表示
 formulation	4	.fɒ:mju'leiʃәn	n. 系统陈述, 公式化, 配制	[化] 表述; 数学表述; 数式化; 数学表述
-formulations	10	fɔ:mjʊ'leɪʃnz	n. 公式化（的表述）( formulation的复数形式 ); 规划, 构想
+formulations	4	fɔ:mjʊ'leɪʃnz	n. 公式化（的表述）( formulation的复数形式 ); 规划, 构想
 formulise	10	'fɔ:mjjlaiz	vt.<主英> = formulize
 formulism	10	'fɒ:mjulizm	n. 公式主义, 公式的体系
 formulist	10	'fɒ:mjulist	n. 公式主义者
@@ -6421,9 +6421,9 @@ formylmethionine	10	,fɔ:mil,me'θaiәuni:n	甲酰甲硫氨酸
 fornent	10	'fɜːnɪnst	adj. 在 ... 对面(靠近)
 fornical	10	'fɔ:nikәl	a. 穹窿的, 拱形空间的
 fornicate	8	'fɒ:nikeit	vi. 通奸	[医] 穹窿状的, 非法性交
-fornicated	10	ˈfɔ:nɪˌkeɪtid	v. 私通( fornicate的过去式 )
-fornicates	10	ˈfɔ:nɪˌkeɪts	v. 私通( fornicate的第三人称单数 )
-fornicating	10	ˈfɔ:nɪˌkeɪtɪŋ	v. 私通( fornicate的现在分词 )
+fornicated	8	ˈfɔ:nɪˌkeɪtid	v. 私通( fornicate的过去式 )	vi. 通奸	[医] 穹窿状的, 非法性交
+fornicates	8	ˈfɔ:nɪˌkeɪts	v. 私通( fornicate的第三人称单数 )
+fornicating	8	ˈfɔ:nɪˌkeɪtɪŋ	v. 私通( fornicate的现在分词 )	vi. 通奸	[医] 穹窿状的, 非法性交
 fornication	8	.fɒ:ni'keiʃәn	n. 通奸, 乱伦	[医] 非法性交
 fornicator	9	'fɒ:nikeitә	n. 私通者	[法] 私通者, 通奸者
 fornices	10	ˈfɔ:niksiz	n. 穹窿, 穹( fornix的名词复数 )
@@ -6438,20 +6438,20 @@ forres	9		n. (Forres)人名；(英)福里斯
 forrest	7		n. 佛利斯特（人名, 或美国电影阿甘正传）
 forrester	8		n. 福雷斯特（姓氏）
 forsake	6	fә'seik	vt. 放弃, 断念, 抛弃	[法] 遗弃, 抛弃, 摒绝
-forsaken	8	fә'seikәn	a. 被抛弃的, 孤独的	forsake的过去分词
-forsakes	10	fəˈseiks	v. 放弃( forsake的第三人称单数 ); 弃绝; 抛弃; 摒弃
-forsaking	10	fəˈseikɪŋ	v. 放弃( forsake的现在分词 ); 弃绝; 抛弃; 摒弃
+forsaken	6	fә'seikәn	a. 被抛弃的, 孤独的	forsake的过去分词
+forsakes	6	fəˈseiks	v. 放弃( forsake的第三人称单数 ); 弃绝; 抛弃; 摒弃
+forsaking	6	fəˈseikɪŋ	v. 放弃( forsake的现在分词 ); 弃绝; 抛弃; 摒弃
 forseeable	9	fɔ:'si:əbl	a. 可预见到的
 forskolin	10	fɔ:s'kəʊlɪn	毛喉素；毛喉萜；二萜衍生物
-forsook	9	fә'suk	forsake的过去式
+forsook	6	fә'suk	forsake的过去式	vt. 放弃, 断念, 抛弃	[法] 遗弃, 抛弃, 摒绝
 forsooth	10	fә'su:θ	adv. 实在, 的确, 真的
 forspent	10	fɒ:'spent	a. 疲倦极了的
 forster	5	'fɔ:stә	福斯特(姓氏)
 forsterite	10	'fɔ:stә,rait	镁橄榄石
 forsteronine	10	fɔstә'rәuni:n	佛绕宁(生物碱)
 forswear	9	fɒ:'swєә	vt. 发誓抛弃, 发誓否定	vi. 发伪誓, 作伪证
-forswearing	10	fɔ:'sweərɪŋ	v. 发誓抛弃( forswear的现在分词 ); 坚决放弃; 发伪誓; 作伪证
-forswears	10	fɔ:ˈsweəz	v. 发誓抛弃( forswear的第三人称单数 ); 坚决放弃; 发伪誓; 作伪证
+forswearing	9	fɔ:'sweərɪŋ	v. 发誓抛弃( forswear的现在分词 ); 坚决放弃; 发伪誓; 作伪证
+forswears	9	fɔ:ˈsweəz	v. 发誓抛弃( forswear的第三人称单数 ); 坚决放弃; 发伪誓; 作伪证
 forswore	@forswear
 forsworn	9	fɒ:'swɒ:n	a. 不守誓的, 伪誓的	forswear的过去分词
 forsyth	7		n. 福赛斯（美国地名）
@@ -6471,7 +6471,7 @@ forte	6	fɔ:t	n. 长处, 特长, 拿手, 优点
 forte-piano	10	,pɔ:tipi:'ænəu	a. & adv. [音乐]强即转弱的(地)
 forted	10	fɔːt	n. 堡垒；要塞；（美）边界贸易站	vt. 设要塞保卫	vi. 构筑要塞	n. (Fort)人名；(法)福尔；(德、英、西、葡、匈)福特
 fortepiano	10	fɔ:tipi'ænәj	n. (18世纪末流行的)钢琴
-fortes	10	ˈfɔ:tisiz	n. 特长, 专长, 强项( forte的复数形式 ); 强音( fortis的复数形式 )
+fortes	6	ˈfɔ:tisiz	n. 特长, 专长, 强项( forte的复数形式 ); 强音( fortis的复数形式 )
 fortescue	9	'fɔ:tә,skju:	澳洲鳞
 forth	2	fɒ:θ	adv. 往前, 以后, 向外
 forthcoming	4	'fɒ:θ'kʌmɑŋ	a. 即将来临的	n. 来临
@@ -6489,21 +6489,21 @@ fortifiable	10	'fɔ:tifaiәbl	a. 宜于设防的
 fortification	7	.fɒ:tifi'keiʃәn	n. 筑城, 防御工事, 要塞
 fortified	6	'fɒ:tifaid	a. 加强的
 fortifier	10	'fɒ:tifaiә	n. 筑城者, 强化物	[化] 增强剂; 补强剂
-fortifies	10	ˈfɔ:tifaiz	v. 筑防御工事于( fortify的第三人称单数 ); 筑堡于; 增强; 强化（食品）
+fortifies	6	ˈfɔ:tifaiz	v. 筑防御工事于( fortify的第三人称单数 ); 筑堡于; 增强; 强化（食品）
 fortify	6	'fɒ:tifai	vt. 设要塞于, 加强, 使坚强, 增加	vi. 筑防御工事
-fortifying	10	ˈfɔ:tifaiŋ	v. 筑防御工事于( fortify的现在分词 ); 筑堡于; 增强; 强化（食品）
+fortifying	6	ˈfɔ:tifaiŋ	v. 筑防御工事于( fortify的现在分词 ); 筑堡于; 增强; 强化（食品）
 fortis	10	'fɔ:tis	n. 强音	a. 强音的
 fortissimo	9	fɔ:'tisimәu	a. 非常嘹亮的, 最强音的	adv. 非常响亮地
 fortitude	7	'fɒ:titju:d	n. 刚毅, 坚毅, 不屈不挠
 fortitudinous	10	,fɔ:ti'tju:dinәs	a. 坚忍的, 刚毅的
 fortnight	4	'fɒ:tnait	n. 两星期
 fortnightly	7	'fɒ:tnaitli	a. 每两星期一次的, 隔周发行的	n. 双周刊	adv. 隔周, 每两星期一次地
-fortnights	10	ˈfɔ:tnaits	n. 两星期, 十四天( fortnight的复数形式 )
+fortnights	4	ˈfɔ:tnaits	n. 两星期, 十四天( fortnight的复数形式 )
 fortnum	9		[人名] [英格兰人姓氏] 福特纳姆绰号, 四肢发达头脑简单的人, 来源于古法语
 fortoin	10	'fɔ:tɔ:n	甲醛缩可土树皮素
 fortran	8	'fɔ:træn	FORTRAN语言	[计] FORTRAN语言, 公式翻译语言
 fortress	5	'fɒ:tris	n. 城堡, 要塞	vt. 筑要塞, 以要塞防守
-fortresses	10	ˈfɔ:trisiz	n. 堡垒, 要塞( fortress的名词复数 )
+fortresses	5	ˈfɔ:trisiz	n. 堡垒, 要塞( fortress的名词复数 )
 fortuitism	10	fɒ:'tju:itizm	n. 偶然论
 fortuitist	10	fɒ:'tju:itist	n. 偶然论者
 fortuitous	7	fɒ:'tju:itәs	a. 偶然的	[医] 偶然的, 机会的
@@ -6518,7 +6518,7 @@ fortune hunter	3		追求有钱女子的男人
 fortune's wheel	3		命运
 fortune-hunting	10	'fɔ:tʃәn,hʌntiθ	n. 追求有钱女子
 fortuneless	10	'fɔ:tʃәnlis	a. 不幸的, 无财产的
-fortunes	10	ˈfɔ:tʃənz	n. （某人的）命运( fortune的复数形式 ); 富有; 幸运; [常作复数]（人生事件中的）时运
+fortunes	3	ˈfɔ:tʃənz	n. （某人的）命运( fortune的复数形式 ); 富有; 幸运; [常作复数]（人生事件中的）时运
 fortunetelling	10	'fɔ:tʃәn,teliθ	n. 算命
 fortunite	10	'fɔ:tʃәnait	金云粗面岩
 forty	2	'fɒ:ti	num. 四十, 四十个
@@ -6538,13 +6538,13 @@ forward motion	2	ˈfɔ:wəd ˈməuʃən	工作进程，移动，前进运动
 forward observer	3		前进观察员
 forward pass	1	ˈfɔ:wəd pɑ:s	n. <美>（橄榄球）前进传球, 传球前进
 forwarder	9	'fɔ:wәdә	[计] 传送器	[经] 转运商, 运输代理
-forwarding	8	'fɔ:wәdiŋ	[计] 转发	[经] 转入下页, 信件转寄(投)发运
+forwarding	1	'fɔ:wәdiŋ	[计] 转发	[经] 转入下页, 信件转寄(投)发运
 forwardly	10	'fɒ:wәdli	adv. 在前方, 热心地
 forwardness	10	'fɒ:wәdnis	n. 提前, 提早, 早熟, 热心
-forwards	4	'fɔ:wәdz	adv. 向前；今后
+forwards	1	'fɔ:wәdz	adv. 向前；今后
 forwardtracking	10	ˊfɒːwәdtrækiŋ	正向追踪
 forwearied	10	fɔ:'wiәrid	a. 极疲倦的, 筋疲力尽的
-forwent	10	fɔ:'went	vbl.forgo的过去式
+forwent	6	fɔ:'went	vbl.forgo的过去式	vt. 摒绝, 放弃
 forwhy	10	fɔ:'wai, -'hwai	adv. 为什么	int. 因为
 forworn	10	fɔ:'wɔ:n	a. 极疲倦的
 forzando	10	fɔ:'tsɑ:ndәu	n. 强调音符[音调]	a. 加强的	adv. 加强地
@@ -6576,11 +6576,11 @@ fossilist	10	'fɒsɪlɪst	n. 化石学家, 化石生物学家
 fossilization	9	.fɒsilai'zeiʃәn	n. 化石化, 固定化, 使陈腐
 fossilize	8	'fɒsilaiz	vt. 使成化石, 使陈腐	vi. 变成化石, 变陈腐
 fossilized	7	'fɔsilaizd	v. 使成化石( fossilize的过去式和过去分词); 使陈腐; 变成化石; 变陈腐
-fossilizes	10	ˈfɔsəˌlaɪziz	v. 使成化石( fossilize的第三人称单数 ); 使陈腐; 变成化石; 变陈腐
-fossilizing	10	ˈfɔsəˌlaɪzɪŋ	v. 使成化石( fossilize的现在分词 ); 使陈腐; 变成化石; 变陈腐
+fossilizes	8	ˈfɔsəˌlaɪziz	v. 使成化石( fossilize的第三人称单数 ); 使陈腐; 变成化石; 变陈腐
+fossilizing	8	ˈfɔsəˌlaɪzɪŋ	v. 使成化石( fossilize的现在分词 ); 使陈腐; 变成化石; 变陈腐
 fossillin	10	'fɔsilin	(=vaselin)凡士林
 fossilology	10	fɔsi'lɔlәdʒi	n. 化石学, 古生物学
-fossils	8	'fɒslz	n. 化石( fossil的名词复数 ); 老顽固; 食古不化的人; 老古董（老人）
+fossils	4	'fɒslz	n. 化石( fossil的名词复数 ); 老顽固; 食古不化的人; 老古董（老人）
 fossorial	10	fɒ'sɒ:riәl	a. 掘地的, 适于掘地的
 fossulate	10	'fɒsjʊleɪt	具沟的, 有小窝的
 foster	4	'fɒstә	a. 收养的, 养育的	vt. 养育, 抚育, 培养, 鼓励, 抱(希望)
@@ -6588,11 +6588,11 @@ foster brother	4	ˈfɔstə ˈbrʌðə	同奶兄弟
 foster father	4		养父
 foster-mother	10	'fɔstә,mʌðә(r)	n. 育雏器	vt. 收养
 fosterage	10	'fɒ:stәridʒ	n. 领养, 收养, 养子身份
-fostered	10	ˈfɔstəd	v. 培养, 促进( foster的过去式和过去分词 ); 收养, 养育
+fostered	4	ˈfɔstəd	v. 培养, 促进( foster的过去式和过去分词 ); 收养, 养育
 fosterer	10	'fɔstәrә(r)	n. 养育者, 鼓励者	[法] 养育者, 教养人
-fostering	6		v. 哺育；养育（foster的现在分词）
+fostering	4		v. 哺育；养育（foster的现在分词）	a. 收养的, 养育的	vt. 养育, 抚育, 培养, 鼓励, 抱(希望)
 fosterling	10	'fɔstәliθ	n. 养子, 养女
-fosters	10	ˈfɔstəz	v. 培养, 促进( foster的第三人称单数 ); 收养, 养育
+fosters	4	ˈfɔstəz	v. 培养, 促进( foster的第三人称单数 ); 收养, 养育
 fother	10	'fɔðә	海上堵漏, 铅的重量单位(一个现代单位, 等于 19.5 英担)
 fothered	10	'fɔðə	n. 海上堵漏；铅的重量单位；临时堵漏的用防水软垫
 fothergill	8		n. (Fothergill)人名；(英、西)福瑟吉尔
@@ -6609,7 +6609,7 @@ fouchard	8		n. (Fouchard)人名；(英)福查德；(法)富沙尔
 foucherite	10	fu'ʃe,rait	土磷铁钙矿
 foudroyant	10	fu:'drɒiәnt	a. 闪电式的, 爆发的, 急性的	[医] 暴发的
 fougere	10	'fu:dʒiә	馥奇(香型)
-fought	10	fɒ:t	fight的过去式和过去分词
+fought	1	fɒ:t	fight的过去式和过去分词	n. 打架, 争吵, 斗志	v. 对抗, 打架
 foughten	10	fɔ:tn	a. 曾为战场的
 foul	4	faul	a. 污秽的, 邪恶的, 恶臭的, 肮脏的, 恶劣的, 淤塞的	vt. 弄脏, 妨害, 污蔑, 犯规, 淤塞	vi. 腐烂, 犯规, 缠结	adv. 违反规则地, 不正当地
 foul ball	4	faul bɔ:l	n. <美>（橄榄球）界外球
@@ -6626,23 +6626,23 @@ foulard	10	fu:'lɑ:d	n. 薄软绸, 薄软绸围巾(或领带等)
 foulbrood	10	'faul,bru:d	n. 污仔病(蜜蜂幼虫的疫病)
 foulds	9		(fould 的复数) [人名] 福尔德
 foule	10	faul	糙面粗哔叽, 缩绒梳毛呢
-fouled	8	fauld	v. 使污秽( foul的过去式和过去分词 ); 弄脏; 击球出界; （通常用废物）弄脏
+fouled	4	fauld	v. 使污秽( foul的过去式和过去分词 ); 弄脏; 击球出界; （通常用废物）弄脏
 fouled-up	10	'fauld,ʌp	adj. 混乱的，弄乱的，搞糟的；做错的，做坏的；无组织的，无秩序的[亦作fould up， fouledup]
-fouler	10	faulə	a. 恶劣的( foul的比较级 ); 邪恶的; 难闻的; 下流的
-fouling	9	'fauliŋ	n. 污垢	[计] 污染
+fouler	4	faulə	a. 恶劣的( foul的比较级 ); 邪恶的; 难闻的; 下流的
+fouling	4	'fauliŋ	n. 污垢	[计] 污染
 foulke	9		n. (Foulke)人名；(英)福克
 foully	9	'fauli	adv. 肮脏地, 下流地, 卑鄙地, 邪恶地
 foulmouthed	10	faʊl'maʊðd	a. 口出粗俗的, 出言不逊的
 foulness	9	faʊlnəs	n. 纠缠, 卑鄙
-fouls	10	faulz	n. 犯规；煤层尖灭
+fouls	4	faulz	n. 犯规；煤层尖灭
 foumart	10	'fu:mɑ:t	n. 臭貂
-found	3	faund	vt. 建立, 创立, 铸造	find的过去式和过去分词
-found a family	3		建立家庭
+found	1	faund	vt. 建立, 创立, 铸造	find的过去式和过去分词
+found a family	1		建立家庭
 found a fort	5		修筑堡垒
-found a fund	3		设立基金
-found object	3		自然艺术品；偶然拾得的天然艺术品（等于objet trouvé）
-found on	3		基于, 使有根据
-found out	3		搜索; 发现; 找出; 把…揭发出来
+found a fund	1		设立基金
+found object	2		自然艺术品；偶然拾得的天然艺术品（等于objet trouvé）
+found on	1		基于, 使有根据
+found out	1		搜索; 发现; 找出; 把…揭发出来
 found poem	3		(把散文体文字重新编排而成的)改编诗, 自然诗, 拾得诗
 foundation	2	faun'deiʃәn	n. 基础, 根据, 建立	[化] 地基
 foundation course	2	faunˈdeiʃən kɔː(r)s	基层
@@ -6651,24 +6651,24 @@ foundation stone	2		基石, 基础, 根源
 foundational	7		a. 基础的, 基本的
 foundationalism	8		基础主义
 foundationer	10	faun'deiʃәnә	n. 领奖学金的人, 领助学金的学生
-founded	7	'faundid	a. 有基础的	v. 创办, 成立(found的过去式和过去分词)
+founded	1	'faundid	a. 有基础的	v. 创办, 成立(found的过去式和过去分词)
 founder	3	'faundә	n. 创立者, 建立者	vt. 使沉没, 使摔倒, 弄跛, 浸水, 破坏	vi. 沉没, 摔到, 变跛, 倒塌, 失败
 founder effect	3	ˈfaʊndə iˈfekt	创建者效应
 founder member	3	ˈfaʊndə ˈmembə	n. 创办人；发起者
 founder-member	10	'fajndә'membә(r)	n. 创办人之一, 发起人之一
-foundered	10	ˈfaʊndəd	v. 失败（ founder的过去式和过去分词 ）; 破产; 沉没
-foundering	8		[经] 沉没, 全船沉没
+foundered	3	ˈfaʊndəd	v. 失败（ founder的过去式和过去分词 ）; 破产; 沉没
+foundering	3		[经] 沉没, 全船沉没
 founderous	10	'faundәrәs	a. 泥泞的, 沼泽地般的
-founders	10	ˈfaʊndəz	n. 创始人( founder的名词复数 )
-founding	5	'faundiŋ	[计] 铸造
-founding father	5	ˈfaundiŋ ˈfɑ:ðə	n. 开国者, 创立人
+founders	3	ˈfaʊndəz	n. 创始人( founder的名词复数 )
+founding	1	'faundiŋ	[计] 铸造
+founding father	1	ˈfaundiŋ ˈfɑ:ðə	n. 开国者, 创立人
 foundling	8	'faundliŋ	n. 弃儿, 拾来的孩儿
-foundlings	10	ˈfaundliŋz	n. 弃儿, 育婴堂( foundling的复数形式 )
+foundlings	8	ˈfaundliŋz	n. 弃儿, 育婴堂( foundling的复数形式 )
 foundress	9	'faundris	n. 女创立者
-foundries	10	ˈfaʊndri:z	n. 铸造厂( foundry的名词复数 )
+foundries	6	ˈfaʊndri:z	n. 铸造厂( foundry的名词复数 )
 foundrous	10	'fajndrәs	a. 易使人摔倒的, 泥泞的
 foundry	6	'faundri	n. 铸造, 铸造厂, 铸造类	[机] 铸造厂, 铸造
-founds	10	faundz	v. 创办, 成立, 建立( found的第三人称单数 )
+founds	1	faundz	v. 创办, 成立, 建立( found的第三人称单数 )
 fount	7	faunt	n. 泉, 源泉, 墨水缸, 一副铅字
 fountain	4	'fauntin	n. 水源, 源, 喷泉, 泉水, 本源	[医] 泉
 fountain of wisdom	4		知识的源泉
@@ -6678,7 +6678,7 @@ fountain valley	4		n. 芳泉谷 (加利福尼亚州)
 fountaingrass	10	'fauntin,^rɑ:s	喷泉草
 fountainhead	9	'fauntinhed	n. 水源, 源, 本源
 fountainous	10	,fajntinәs	a. (有)泉水的, (有)泉源的
-fountains	10	ˈfauntinz	n. 喷水( fountain的复数形式 ); 喷泉; 来源; 人工喷泉
+fountains	4	ˈfauntinz	n. 喷水( fountain的复数形式 ); 喷泉; 来源; 人工喷泉
 fountful	10	'faʊntfəl	a. 多泉水的, 多喷泉的
 four	1	fɒ:	num. 四, 四个	[机] 四冲程循环
 four flush	4	fɔ: flʌʃ	n. <美>四张同花的牌
@@ -6745,7 +6745,7 @@ fourragere	10	fɔ:ɪd'ʒeə	n. <法>军服的彩色饰带
 fours	9	fɔ:z	n. 双打比赛；灯笼裤；四人舞；四人单桨无舵手（four的复数）
 fourscore	10	'fɒ:'skɒ:	a. 八十的, 八十个的	n. 八十, 八十个, 八十岁
 foursome	7	'fɒ:sәm	n. 四人的一组, 四人对抗赛	a. 四人做的, 由四组成的
-foursomes	10	ˈfɔ:səmz	n. 四人一球赛; 两对, 四人一组( foursome的复数形式 )
+foursomes	7	ˈfɔ:səmz	n. 四人一球赛; 两对, 四人一组( foursome的复数形式 )
 foursquare	8	'fɒ:'skwєә	a. 正方形的, 直爽的, 坚定的	adv. 正方形地, 正直地	n. 正方形, 四角
 fourteen	3	'fɒ:'ti:n	num. 十四, 十四个
 fourteener	10	,fɔ:'ti:nә(r)	n. 一行有十四个音节的诗
@@ -6762,7 +6762,7 @@ fourth-class	10	'fɔ:θklɑ:s	a. 第四等的, 第四级的
 fourth-degree	10	fɔ:θ diˈɡri:	四度
 fourth-rate	10	'fɔ:θr'eɪt	adj. 没有什么价值的
 fourthly	7	'fɔ:θli	adv. 第四(列举条目等时用)
-fourths	8	fɔ:θs	n. 第四( fourth的名词复数 )
+fourths	2	fɔ:θs	n. 第四( fourth的名词复数 )
 fouter	10	'fuːtə	无价值的东西
 fovantini	10	fәuvæn'tini	细管状通心粉
 fovea	9	'fәuviә	n. 窝, 凹	[医] 凹
@@ -6778,9 +6778,9 @@ fowl	6	faul	n. 鸟, 飞禽, 家禽	vi. 打鸟
 fowle	9		n. (Fowle)人名；(英)福尔
 fowler	5	'faulә	n. 捕鸟者
 fowlerite	10	'faulә,rait	锌锰辉石
-fowling	9	'fauliŋ	n. 捕鸟, 打鸟
+fowling	6	'fauliŋ	n. 捕鸟, 打鸟
 fowlpox	10	'faulpɔks	鸟痘, 传染性上皮瘤, 触染性上皮癌
-fowls	10	faʊlz	n. 鸟( fowl的名词复数 ); 禽肉; 既不是这; 非驴非马
+fowls	6	faʊlz	n. 鸟( fowl的名词复数 ); 禽肉; 既不是这; 非驴非马
 fox	4	fɒks	n. 狐狸, 狡猾的人	vi. 奸狡地行动, (书页)生斑, 变酸	vt. 欺骗, 使变酸, 为(鞋等)换面, 使生黄斑
 fox earth	4		狐穴
 fox fire	4	fɔks ˈfaiə	狐火
@@ -6796,20 +6796,20 @@ fox-hunt	10	'fɔkshʌnt	vi. 猎狐	n. 猎狐
 fox-hunting	10	fɔks ˈhʌntɪŋ	n. 猎狐
 foxbat	10	'fɒksbæt	狐蝠
 foxberry	10	fɒks'berɪ	狐桨果
-foxed	10	fɒkst	a. 变了色的, 有褐斑的, 变酸了的
+foxed	4	fɒkst	a. 变了色的, 有褐斑的, 变酸了的
 foxer	10	'fɔksә	为皮鞋或胶鞋换新鞋面的工人
 foxery	10	'fɒksərɪ	n. 狡猾, 诈欺
-foxes	10	fɔksiz	n. 狐( fox的名词复数 ); 狐狸; 狡猾的人; 狐皮
+foxes	4	fɔksiz	n. 狐( fox的名词复数 ); 狐狸; 狡猾的人; 狐皮
 foxfire	10	'fɔks^faiә(r)	n. 狐火
 foxglove	8	'fɒksglʌv	n. 毛地黄	[化] 洋地黄; 毛地黄
-foxgloves	10	ˈfɔksˌɡlʌvz	n. 毛地黄( foxglove的复数形式 )
+foxgloves	8	ˈfɔksˌɡlʌvz	n. 毛地黄( foxglove的复数形式 )	n. 毛地黄	[化] 洋地黄; 毛地黄
 foxhole	7	'fɒkshәul	n. 散兵坑
 foxhound	9	'fɒkshaund	n. 猎狐狗
 foxhunt	10	fɒks'hʌnt	n. （猎人）猎狐
 foxhunter	10	'fɔks,hʌntә(r)	n. (携猎犬的)猎狐者
 foxier	10	ˈfɔksiə	a. 狡猾的( foxy的比较级 ); 奸诈的; （女子）性感的; 狐媚的（非正式美式英语）
 foxiness	10	'fɒksinis	n. 似狐性, 狡猾, 有褐斑
-foxing	10	'fɔksiŋ	n. 鞋面修补用皮, 鞋面皮
+foxing	4	'fɔksiŋ	n. 鞋面修补用皮, 鞋面皮
 foxnut	10	ˊfɒksnʌt	n. 鸡头
 foxtail	9	'fɒksteil	n. 狐尾, 狐尾草
 foxton	8		福克斯顿
@@ -6817,7 +6817,7 @@ foxtrot	9	'fɔkstrɔt	n. 狐步舞	vi. 跳狐步舞
 foxy	7	'fɒksi	a. 如狐的, 狡猾的, 赤褐色的
 foy	9	fɒi	n. 饯行宴会
 foyer	5	'fɔiei	n. 门厅, 入门大堂
-foyers	10	ˈfɔɪəz	n. <法>（剧场等的）门厅( foyer的复数形式 ); 休息室; （私宅或公寓的）前厅
+foyers	5	ˈfɔɪəz	n. <法>（剧场等的）门厅( foyer的复数形式 ); 休息室; （私宅或公寓的）前厅
 foyle	8		n. (Foyle)人名；(英)福伊尔
 foziness	10	'fəʊzɪnəs	n. 肥胖, 愚笨
 fozy	10	'fəʊzɪ	a. 肥胖的, 愚笨的
@@ -6841,13 +6841,13 @@ fractionalize	10	'frækʃәnәlaiz	vt. 把...分成几部分
 fractionally	7		adv. 稍许, 一点点
 fractionary	10	'frækʃәnәri	a. 微少的, 断片的, 零碎的
 fractionate	9	'frækʃәneit	vt. 分别, 使分馏
-fractionated	10	ˈfrækʃəneitid	v. 把…分成几部分( fractionate的过去式和过去分词 ); （用分馏法等）分解（混合物）; 分级; [医]分次的
-fractionates	10	ˈfrækʃəneits	v. 把…分成几部分( fractionate的第三人称单数 ); （用分馏法等）分解（混合物）; 分级
-fractionating	10	'frækʃәneitiŋ	分馏, 精馏
+fractionated	9	ˈfrækʃəneitid	v. 把…分成几部分( fractionate的过去式和过去分词 ); （用分馏法等）分解（混合物）; 分级; [医]分次的
+fractionates	9	ˈfrækʃəneits	v. 把…分成几部分( fractionate的第三人称单数 ); （用分馏法等）分解（混合物）; 分级
+fractionating	9	'frækʃәneitiŋ	分馏, 精馏
 fractionation	8	.frækʃә'neiʃәn	n. 分别, 分馏法	[化] 分级; 分馏; 分凝
 fractionator	10	'frækʃәneitә	n. 分馏器	[计] 分馏回流
 fractionize	10	'frækʃәnaiz	v. 化为分数, 分为几部分
-fractions	10	f'rækʃnz	n. <数>分数( fraction的名词复数 ); 小部分; 分裂; [化学]（分）馏（部）分
+fractions	3	f'rækʃnz	n. <数>分数( fraction的名词复数 ); 小部分; 分裂; [化学]（分）馏（部）分
 fractious	7	'frækʃәs	a. 易怒的, 倔强的, 脾气不好的
 fractograph	10	'fræktәu^rɑ:f	断口组织(金属断面)的显微镜照片
 fractographic	10	,fræktә'^ræfik	a. 金属断面的显微镜观察的
@@ -6856,9 +6856,9 @@ fractorite	10	'fræktәrait	分级炸药, 福来克赖特
 fractory	10	'fræktәri	中铝粘土质耐火材料
 fracture	4	'fræktʃә	n. 破碎, 骨折	v. (使)破碎, (使)破裂
 fracture zone	4	ˈfræktʃə zəun	破裂带; 破碎带; 断裂带; 断裂区
-fractured	6		a. 断裂的；挫伤的；折裂的
-fractures	10	ˈfræktʃəz	n. （指状态）骨折( fracture的名词复数 ); 断裂; （指事实）骨折	v. （使）折断, 破碎( fracture的第三人称单数 )
-fracturing	8	'fræktʃәriŋ	[化] 压裂
+fractured	4		a. 断裂的；挫伤的；折裂的
+fractures	4	ˈfræktʃəz	n. （指状态）骨折( fracture的名词复数 ); 断裂; （指事实）骨折	v. （使）折断, 破碎( fracture的第三人称单数 )
+fracturing	4	'fræktʃәriŋ	[化] 压裂
 fradicin	10	'frædisin	新霉素, 弗氏菌素
 fradiomycin	10	,frædiә'maisin	(=neomycin)弗氏霉素, 新霉素
 frae	10	frei	prep. <苏> (=from)从, 自
@@ -6880,23 +6880,23 @@ fragmental	10	fræ^'mentәl	a. 破片的, 断片的
 fragmentary	6	'fræ^mәntәri	a. 碎片的, 碎屑的, 片断的, 断片的, 碎块的, 不完全的, 不连续的, 不完整的
 fragmentate	10	'fræ^mәnteit	vt. (使)裂成碎片
 fragmentation	5	.frægmәn'teiʃәn	n. 分裂, 破碎	[计] 在IP层将打包文件切成适当大小的程序
-fragmented	5	'fræɡmentid	a. 成碎片的；片断的
+fragmented	3	'fræɡmentid	a. 成碎片的；片断的
 fragmentimurate	10	fræ^men'timjurit	具断裂网脊的
 fragmentise	10	'fræɡmentaiz	vt., vi. [主英国英语] = fragmentize
 fragmentize	10	'fræ^mәntaiz	vt. (使)裂成碎片, (使)分裂
 fragmentized	10	'frægmənˌtaɪzd	a. 破碎的, 破片的	v. （使）裂成碎片, （使）分裂( fragmentize的过去式和过去分词 )
 fragmentography	10	fræ^men'tɔ^rәfi	碎片谱(法)
-fragments	10	ˈfræɡmənts	n. 碎片( fragment的名词复数 ); 片段; （将文件内容）分段; （文艺作品等）未完成的部分
+fragments	3	ˈfræɡmənts	n. 碎片( fragment的名词复数 ); 片段; （将文件内容）分段; （文艺作品等）未完成的部分
 fragrance	5	'freigrәns	n. 芬芳, 香味
-fragrances	10	ˈfreiɡrənsiz	n. 芳香, 香味( fragrance的复数形式 ); 香水
+fragrances	5	ˈfreiɡrənsiz	n. 芳香, 香味( fragrance的复数形式 ); 香水
 fragrancy	10	'freɪgrənsɪ	n. 芬芳, 芳香
 fragrant	5	'freigrәnt	a. 芬香的, 馥郁的, 愉快的
 fragrantly	10	ˊfreigrәntli	adv. 芬香地;愉快地
 frail	5	freil	a. 脆弱的, 虚弱的, 意志薄弱的	n. 少女, 少妇, 灯心草篓
-frailer	10	freilə	a. 脆弱的( frail的比较级 ); 易损的; 易碎的
+frailer	5	freilə	a. 脆弱的( frail的比较级 ); 易损的; 易碎的
 frailly	10	'freili	adv. 脆弱地, 不坚实地
 frailness	10	'freɪlnɪs	n. 脆弱, 不坚定
-frailties	10	ˈfreɪlti:z	n. 脆弱( frailty的名词复数 ); 虚弱; （性格或行为上的）弱点; 缺点
+frailties	6	ˈfreɪlti:z	n. 脆弱( frailty的名词复数 ); 虚弱; （性格或行为上的）弱点; 缺点
 frailty	6	'freilti	n. 弱点, 脆弱, 意志薄弱	[法] 虚弱, 意志薄弱, 因意志薄弱而犯的错误
 fraiponite	10	'freipә,nait	丝锌铝石
 fraise	10	freiz	n. 障碍物	[医] 爪棱钻
@@ -6923,14 +6923,14 @@ frame-by-frame	10	f'reɪmb'aɪfr'eɪm	n. 逐帧动画
 frame-saw	10	'freim,sɔ:	n. 框锯
 frame-transfer	10	f'reɪmtr'ænsfɜ:r	帧传递
 frameable	10	'freiməbl	a. = framable
-framed	5		a. 遭到陷害的；有构架的
+framed	2		a. 遭到陷害的；有构架的
 frameless	9		[计] 无框架的
 framer	7	'freimә	n. 组成者, 构成者, 筹划者	[电] 调帧器
 frameset	10	f'reɪmi:set	框式支架
 frameshift	10	'freimʃift	a. 移码的
 framework	3	'freimwә:k	n. 结构, 骨架, 参照标准, 准则, 观点	[医] 构架组织
-frameworks	10	ˈfreimwə:ks	n. 构架( framework的复数形式 ); 结构; （体系的）结构; （作为判断、决定等基础的）信仰
-framing	7	'freimiŋ	[计] 成帧
+frameworks	3	ˈfreimwə:ks	n. 构架( framework的复数形式 ); 结构; （体系的）结构; （作为判断、决定等基础的）信仰
+framing	2	'freimiŋ	[计] 成帧
 framlingham	9		n. 弗瑞林姆学院
 framycetin	10	frә'maisitin	(=neomycin B)新霉素B, 弗氏菌丝
 framycin	10	frә'maisin	弗拉霉素
@@ -6945,11 +6945,11 @@ frances	5	'frɑ:nsis	n. 弗朗西丝（女子名）
 francesca	7	fræn'seskә, -'tʃeskә	n. 弗朗西斯卡（女名）
 francesco	8		n. 弗朗西斯科（意大利文艺复兴时期著名作家）；弗朗西斯科（意大利著名导演）
 franchise	4	'fræntʃaiz	n. 公民权, 特权, 特许经营权, 免赔额	vt. 给以特权, 给以...公民权
-franchised	9	ˈfrænˌtʃaɪzd	v. 给…以特许权, 出售特许权( franchise的过去式和过去分词 )
+franchised	4	ˈfrænˌtʃaɪzd	v. 给…以特许权, 出售特许权( franchise的过去式和过去分词 )
 franchisee	7	.fræntʃai'zi:	n. 有代销权的人(或团体)	[经] 特许证持有人
 franchiser	8	'fræntʃai'zә(r)	[经] 给与特许者
-franchises	10	ˈfrænˌtʃaɪziz	n. （尤指选举议员的）选举权( franchise的名词复数 ); 参政权; 获特许权的商业机构（或服务）; （公司授予的）特	v. 给…以特许权, 出售特许权( franchise的第三人称单数 )
-franchising	9	'fræntʃaɪzɪŋ	v. 给…以特许权, 出售特许权( franchise的现在分词 )
+franchises	4	ˈfrænˌtʃaɪziz	n. （尤指选举议员的）选举权( franchise的名词复数 ); 参政权; 获特许权的商业机构（或服务）; （公司授予的）特	v. 给…以特许权, 出售特许权( franchise的第三人称单数 )
+franchising	4	'fræntʃaɪzɪŋ	v. 给…以特许权, 出售特许权( franchise的现在分词 )
 franchisor	8	,fræntʃai'zɔ:(r)	n. 授予特许者
 francicize	10	'frænsisaiz	vt.<加拿大>使采用法语, 使改用法语
 francie	8		弗朗西	弗朗茜
@@ -6982,16 +6982,16 @@ frank lloyd wright	3		（人名）弗兰克·劳埃德·赖特
 frank stella	4		n. 弗兰克·斯特拉
 frank stockton	4		n. 沃兰克·斯托克顿
 franke	9		n. (Franke)人名；(英、捷、法、瑞典、德、匈、芬、罗)弗兰克
-franked	10	fræŋkt	v. （在信件上）盖邮资已付印记, 盖免付邮资印记( frank的过去式和过去分词 )
+franked	3	fræŋkt	v. （在信件上）盖邮资已付印记, 盖免付邮资印记( frank的过去式和过去分词 )
 frankel	9		n. (Frankel)人名；(英、捷、法、意、葡、瑞典、德、匈、罗、以)弗兰克尔	弗兰克尔
 franken	10	'fræŋkən	n. 弗兰肯（德国地区）
 frankenstein	6	'fræŋkәnstain	n. 自己所创造而无法控制的事物, 人形的怪物, 作法自毙者
 frankenthal	10	'fræŋkәn,tɑ:l	弗兰肯塔尔陶瓷
-franker	10	fræŋkə	a. 坦白的, 直率的( frank的比较级 )
+franker	3	fræŋkə	a. 坦白的, 直率的( frank的比较级 )	a. 坦白的, 率直的, 老实的	vt. 免费邮寄	n. 免费邮寄特权
 frankforter	10	'fræŋkfәtә(r)	n. 法兰克福香肠
 frankfurt	5	'fræŋkfәt	n. 牛肉香肠, 猪牛肉混合香肠
 frankfurter	8	'fræŋk,f\\\\:tә(r)	n. 法兰克福香肠
-frankfurters	10	ˈfræŋkfə:təz	n. 薰肠( frankfurter的复数形式 )
+frankfurters	8	ˈfræŋkfə:təz	n. 薰肠( frankfurter的复数形式 )
 frankie	5		n. 弗兰基（姓名）
 frankincense	8	'fræŋkin.sens	n. 乳香	[化] 乳香
 frankish	6	'fræŋkiʃ	a. 法兰克语的, 法兰克人的	n. 法兰克语
@@ -7004,7 +7004,7 @@ franklinization	10	,fræŋklinai'zeiʃәn	静电疗法
 frankly	3	'fræŋkli	adv. 坦白地
 frankness	7	'fræŋknis	n. 率直, 坦白
 frankpledge	10	'fræŋkpledʒ	n. 十家联保制	[法] 十户联保制, 十户联保制的成员
-franks	5	fræŋks	弗兰克斯(姓氏)
+franks	3	fræŋks	弗兰克斯(姓氏)
 franquanite	10	'frænkwɔ,nait	水镁铁矾
 frans	8		n. 法兰斯（女子名, 等于Frances）
 franseria	10	frɑ:n'siәriә	n. 佛伦塞属植物
@@ -7025,13 +7025,13 @@ frate	10	'frɑ:tei	<意>n.修道士(常用作称呼)[原义：brother]
 frater	10	'freitә, 'frɑ:tә	n. 兄弟, 会友
 fraternal	6	frә'tә:nl	a. 兄弟的, 兄弟似的, 友爱的
 fraternise	9	'frætәnaiz	vi. 亲如兄弟, 友好, 友善, 亲善
-fraternities	10	frəˈtə:nitiz	n. 同业工人( fraternity的名词复数 ); 兄弟会; （美国男学生的）大学联谊会; <正>兄弟关系
+fraternities	5	frəˈtə:nitiz	n. 同业工人( fraternity的名词复数 ); 兄弟会; （美国男学生的）大学联谊会; <正>兄弟关系
 fraternity	5	frә'tә:niti	n. 友爱, 互助会, 大学生联谊会
 fraternization	8	.frætәnai'zeiʃәn	n. 结有深交, 友善
 fraternize	8	'frætәnaiz	vi. 结有深交, 友善
-fraternized	10	ˈfrætəˌnaɪzd	v. 结交, 交友, （尤指）亲敌( fraternize的过去式和过去分词 )
-fraternizes	10	ˈfrætəˌnaɪziz	v. 结交, 交友, （尤指）亲敌( fraternize的第三人称单数 )
-fraternizing	10	ˈfrætəˌnaɪzɪŋ	v. 结交, 交友, （尤指）亲敌( fraternize的现在分词 )
+fraternized	8	ˈfrætəˌnaɪzd	v. 结交, 交友, （尤指）亲敌( fraternize的过去式和过去分词 )
+fraternizes	8	ˈfrætəˌnaɪziz	v. 结交, 交友, （尤指）亲敌( fraternize的第三人称单数 )
+fraternizing	8	ˈfrætəˌnaɪzɪŋ	v. 结交, 交友, （尤指）亲敌( fraternize的现在分词 )
 fratricidal	9	.freitri'saidl	a. 杀兄弟的, 同族互杀的	[法] 杀害兄弟姐妹的, 杀害亲属或同胞的
 fratricide	8	'freitrisaid	n. 兄弟杀害的行为, 杀害兄弟者	[法] 杀害兄弟者, 杀害兄弟的行为
 frats	10	f'ræts	abbr. fraternities 互助会，兄弟会
@@ -7040,7 +7040,7 @@ frau	6	frau	n. （德）夫人；已婚的女人
 fraud	3	frɒ:d	n. 欺骗, 欺诈, 诡计, 骗子	[经] 欺诈, 舞弊, 骗子
 fraud squad	3	frɔ:d skwɔd	n. （警队中的）欺诈案调查小组, 反诈骗科
 fraudful	10	'frɔːdfʊl	a. 充满欺骗的, 欺骗的, 出卖的；诡诈的；不诚实的
-frauds	10	f'rɔ:dz	n. 欺诈( fraud的复数形式 ); 骗子; 伪劣品; 冒牌货
+frauds	3	f'rɔ:dz	n. 欺诈( fraud的复数形式 ); 骗子; 伪劣品; 冒牌货
 fraudster	8	ˈfrɔ:dstə(r)	n. 行骗者
 fraudulence	9	'frɒ:djulәns	n. 欺诈, 不诚实	[法] 欺诈, 欺骗性
 fraudulency	10	f'rɔ:djʊlənsɪ	n. 欺诈, 骗诈
@@ -7058,31 +7058,31 @@ fraxinol	10	'fræksinɔl	皮酚, 白蜡树粉
 fray	6	frei	n. 磨损, 打架, 争论	vt. 使磨损	vi. 被磨损
 fraye	9		n. (Fraye)人名；(法)弗雷
 frayed	6	freɪd	a. 磨损的	v. （使布、绳等）磨损, 磨破( fray的过去式和过去分词 )
-fraying	9		n. 织物磨损后落下的碎片, 磨擦后落下的东西
+fraying	6		n. 织物磨损后落下的碎片, 磨擦后落下的东西
 frayn	9		n. (Frayn)人名；(英)弗雷恩
-frays	10	freɪz	n. （使布、绳等）磨损, 磨破( fray的名词复数 )	v. （使布、绳等）磨损, 磨破( fray的第三人称单数 )
+frays	6	freɪz	n. （使布、绳等）磨损, 磨破( fray的名词复数 )	v. （使布、绳等）磨损, 磨破( fray的第三人称单数 )
 fraze	10	freiz	v. 磨损或减小(齿轮)直径
 frazer	7		n. (Frazer)人名；(英)弗雷泽；(德)弗拉策	弗雷泽
 frazier	9		n. (Frazier)人名；(法)弗拉齐耶；(英)弗雷泽	弗雷泽
 frazil	10	'freizil	n片冰,屑冰
 frazzle	8	'fræzl	v. (使)磨损, (使)磨破, (使)破烂	n. 磨破, 破烂, 疲惫, 磨损的边缘
 frazzled	8	'fræzld	a. 穿破了的, 磨损了的, 疲惫的, (美)(非正式)喝醉了的
-frazzles	10	ˈfræzlz	v. （使）磨损, （使）疲惫( frazzle的第三人称单数 )
-frazzling	10	ˈfræzlɪŋ	v. （使）磨损, （使）疲惫( frazzle的现在分词 )
+frazzles	8	ˈfræzlz	v. （使）磨损, （使）疲惫( frazzle的第三人称单数 )
+frazzling	8	ˈfræzlɪŋ	v. （使）磨损, （使）疲惫( frazzle的现在分词 )
 frc	9		abbr. 货物交与承运人价格（Free Carrier-Named Point）；阻燃粘胶纤维
 fre	10	f're	倍频器
 freak	5	fri:k	n. 畸形人, 畸形物, 不正常的事物, 反复无常	a. 奇异的, 反常的
 freakier	10	ˈfri:kiə	a. 畸形的, 捉摸不定的( freaky的比较级 )
 freakiness	10	'friːkɪnɪs	逃避现实; 行为反常; 古怪
-freaking	10	ˈfri:kɪŋ	a. （用以加强语气）该死的, 使人憎厌的, 糟透的	adv. 非常, 十分, 极	v. （使）强烈反应, 震惊, 畏惧( freak的现在分词 )
+freaking	5	ˈfri:kɪŋ	a. （用以加强语气）该死的, 使人憎厌的, 糟透的	adv. 非常, 十分, 极	v. （使）强烈反应, 震惊, 畏惧( freak的现在分词 )
 freakish	8	'fri:kiʃ	a. 朝三暮四的, 见异思迁的, 畸形的
 freakishly	9	'fri:kiʃli	adv. 反常地；见异思迁地
 freakishness	10	'fri:kɪʃnɪs	异想
 freaky	7	'fri:ki	a. (=freakish)畸形的, 捉摸不定的
 freboldite	10	'frebәul,dait	六方硒钴矿
 freckle	6	'frekl	n. 雀斑, 斑点	[医] 非曝露部雀斑
-freckled	7		a. 雀斑, 斑点, 晒斑, (使)生雀斑, (使)生斑点
-freckling	10	f'reklɪŋ	n. 斑点	v. 雀斑, 斑点( freckle的现在分词 )
+freckled	6		a. 雀斑, 斑点, 晒斑, (使)生雀斑, (使)生斑点
+freckling	6	f'reklɪŋ	n. 斑点	v. 雀斑, 斑点( freckle的现在分词 )
 freckly	10	'frekli	a. 多雀斑的
 fred	3	fred	n. 佛瑞德（男子名）
 freda	7	'fri:dә	n. 弗雷达（女子名）
@@ -7122,7 +7122,7 @@ free ride	2	fri: raid	坐享其成, 无本获利
 free rider	3	fri: ˈraɪdə	免费享用公共货物者; 搭便车者
 free safety	2	fri: ˈseifti	（美式足球）游卫
 free spirit	2	fri: ˈspirit	n. 无拘无束的人
-free standing	3		自由身分
+free standing	1		自由身分
 free thought	1		n. 自由思想
 free throw	1	fri: θrəu	（篮球）罚球
 free trader	3	'fri:'treidə(r)	n. 自由贸易；自由贸易主义者；走私者
@@ -7154,7 +7154,7 @@ free-wheel	10	f'ri:w'i:l	vi. 靠惯性滑行随心所欲行事
 freebase	10	'fri:beis	vi.<美俚>加热吸用精炼可卡因
 freebee	10	ˊfriːbiː	n. 不花钱的东西
 freebie	7	'fri:bi:	n. 免费的东西；免费赠品（尤指戏院赠券）
-freebies	10	f'ri:bɪz	abbr. free services 免费服务; free things 免费东西; free tickets 免票	n. <非正><尤美>免费赠品（礼物、膳食等）( freebie的复数形式 )
+freebies	9	f'ri:bɪz	abbr. free services 免费服务; free things 免费东西; free tickets 免票	n. <非正><尤美>免费赠品（礼物、膳食等）( freebie的复数形式 )
 freeboard	9	'fri:bɒ:d	n. 干舷	[化] 自由空间; 分离空间
 freeboot	10	'fri:bu:t	vi. 做海盗
 freebooter	9	'fri:bu:tә	n. 海盗	[法] 海盗, 强盗
@@ -7162,14 +7162,14 @@ freebooting	10	'fri:bu:tɪŋ	n. 强盗行为, 掠夺	v. 做海盗( freeboot的�
 freebooty	10	fri:'bu:tɪ	n. 掠夺, 海盗行为
 freeborn	9	'fri:'bɒ:n	a. 生而自由的, 自由民的, 适合于自由民的
 freeby	9	'fri:bi	n. 免费赠品(尤指戏院赠券)
-freed	7		a. 释放的
+freed	1		a. 释放的
 freedman	7	'fri:dmæn	n. 自由民, 被解放的奴隶
-freedmen	10	f'ri:dmən	n. 自由民, 解除了约束的人; 自由民, 被解放的奴隶( freedman的名词复数 )
+freedmen	7	f'ri:dmən	n. 自由民, 解除了约束的人; 自由民, 被解放的奴隶( freedman的名词复数 )
 freedom	2	'fri:dәm	n. 自由, 坦率, 特权	[法] 自由, 自主, 免除
 freedom fighter	3		争取自由的战士
 freedom from	2		免于,没有…
 freedom rider	3	ˈfri:dəm ˈraɪdə	<美>乘坐公共汽车或火车到南方各州进行反种族隔离的游行示威者
-freedoms	10	ˈfri:dəmz	n. （指权利或状态）自由自在( freedom的复数形式 ); 自由权; 没有…的情况; 不受…影响的状态
+freedoms	2	ˈfri:dəmz	n. （指权利或状态）自由自在( freedom的复数形式 ); 自由权; 没有…的情况; 不受…影响的状态
 freedwoman	10	'fri:d.wumәn	n. 女自由民
 freefall	9	f'ri:fɔ:l	a. 自由落体的	n. 自由降落式（跳伞）
 freeflow	10	fri:f'ləʊ	自由流通
@@ -7179,17 +7179,17 @@ freehearted	10	'fri:'hɑ:tid	a. 坦白的, 爽朗的
 freeheartedly	10	fri:'hɑ:tɪdlɪ	adv. 坦白地, 爽朗地
 freehold	6	'fri:hәuld	n. 自由保有, 不动产, 自由保有官职	[经] 不动产所有权
 freeholder	7		[法] 世袭地产保有人, 自由保有不动产权者
-freeing	8	'fri:iŋ	[计] 释放
+freeing	1	'fri:iŋ	[计] 释放
 freelance	5		n. 自由作家, 自由投稿, 自由职业者	a. 自由投稿的
-freelanced	10	ˈfri:lɑ:nst	v. 当自由职业者( freelance的过去式和过去分词 )
+freelanced	5	ˈfri:lɑ:nst	v. 当自由职业者( freelance的过去式和过去分词 )
 freelancer	8		n. 自由记者；自由作家
-freelances	10	ˈfri:lɑ:nsiz	n. 当自由职业者( freelance的名词复数 ); 特约的, 自由职业（者）的
-freelancing	10	ˈfri:lɑ:nsɪŋ	v. 当自由职业者( freelance的现在分词 )
+freelances	5	ˈfri:lɑ:nsiz	n. 当自由职业者( freelance的名词复数 ); 特约的, 自由职业（者）的
+freelancing	5	ˈfri:lɑ:nsɪŋ	v. 当自由职业者( freelance的现在分词 )
 freeload	9	'fri:'lәjd	v. 吃白食, 不劳而获, [计]一种离线浏览主页的工具软件
-freeloaded	10	'fri:ləud	vi. 吃白食；不劳而获；一种离线浏览主页的工具软件
+freeloaded	9	'fri:ləud	vi. 吃白食；不劳而获；一种离线浏览主页的工具软件
 freeloader	8	ˈfri:ləʊdə(r)	n. 不速之客, 揩油的人
-freeloading	10	'fri:ləʊdɪŋ	利用别人慷慨而占便宜的
-freeloads	10	'fri:ləud	vi. 吃白食；不劳而获；一种离线浏览主页的工具软件
+freeloading	9	'fri:ləʊdɪŋ	利用别人慷慨而占便宜的
+freeloads	9	'fri:ləud	vi. 吃白食；不劳而获；一种离线浏览主页的工具软件
 freely	4	'fri:li	adv. 自由地, 随意地, 无拘束地, 直率地, 坦白地, 慷慨地, 免费地, 大量地	[计] 浮动地
 freeman	4	'fri:mәn	n. 自由民, 公民, 正会员	[法] 自由民, 公民, 有公民权的人
 freemans	9	'friːmən	n. 自由民, 自由人(非奴隶、农奴)；享有民权的人；公民
@@ -7198,17 +7198,17 @@ freemartin	10	'fri:mɑ:tin	n. 雄化雌犊	[医] 冰冻, 冻结
 freemason	8	'fri:meisn	n. 互济会会员	[法] 互济会
 freemasonic	10	fri:'meɪsɒnɪk	a. 互助团的, 共济会的
 freemasonry	9	'fri:meisәnri	n. 同病相怜, 共济会的组织会员
-freemen	10	ˈfri:mən	n. 自由民, 享有市民权的人( freeman的名词复数 )
+freemen	4	ˈfri:mən	n. 自由民, 享有市民权的人( freeman的名词复数 )
 freeminded	10	'fri:maindid	a. 无精神负担的
 freemium	10	'friːmɪəm	n. 免费增值
 freeness	10	'fri:nis	n. 自由, 不拘泥
 freephone	8	'frɪ:fəʊn	n. 话费总付电话, 免费电话
 freepost	9	'fri:pəust	n. 免费邮递；邮资总付
-freer	10	'fri:ә(r)	n. 给予自由的人或事物
+freer	1	'fri:ә(r)	n. 给予自由的人或事物
 freerunning	10	'fri:rʌniŋ	v. 自由航行；空转（freerun的现在分词）
 freesheet	10	'fri:ʃi:t	n. (以广告收入支付开支的)免费报纸,赠阅报纸
 freesia	9	'fri:ziә	n. 小苍兰
-freesias	10	ˈfri:ʒiəz	n. 小苍兰属植物( freesia的复数形式 )
+freesias	9	ˈfri:ʒiəz	n. 小苍兰属植物( freesia的复数形式 )
 freeside	10	'fri:said	adv. <美俚>在监狱围墙的外面,牢墙之外
 freest	10	ˈfri:ɪst	a. 自由的( free的最高级 ); 免费的; 空闲的; 摆脱…的
 freestanding	9	'fri:stændiŋ	a. 独立式的, 不需依靠支撑物的
@@ -7222,12 +7222,12 @@ freetown	9	'fri:taun	弗里敦[塞拉利昂首都]
 freetrader	10	'fri:'treidә(r)	n. 自由贸易主义者, 走私者,自由贸易
 freeware	8		[计] 免费软件, 自由软件
 freeway	4	'fri:wei	n. 高速公路
-freeways	10	ˈfri:ˌweɪz	n. 高速公路, 快车道( freeway的复数形式 )
+freeways	4	ˈfri:ˌweɪz	n. 高速公路, 快车道( freeway的复数形式 )
 freewheel	8	'fri:'hwi:l	n. 自由飞轮	vi. 随心所欲, 凭惯性滑行
-freewheeled	10	f'ri:wi:ld	v. 轻快地行动, 凭惯性前进( freewheel的过去式和过去分词 )
+freewheeled	8	f'ri:wi:ld	v. 轻快地行动, 凭惯性前进( freewheel的过去式和过去分词 )
 freewheeler	10	f'ri:wi:lər	n. 可滑行的车辆, 挥金如土者
 freewheeling	9	'fri:'hwi:liŋ	n. 惯性滑行	a. 惯性滑行的, 随心所欲的
-freewheels	10	ˈfri:ˈhwi:lz	v. 轻快地行动, 凭惯性前进( freewheel的第三人称单数 )
+freewheels	8	ˈfri:ˈhwi:lz	v. 轻快地行动, 凭惯性前进( freewheel的第三人称单数 )
 freewill	10	'fri:'wil	a. 自由意志的, 任意的, 自愿的
 freeze	3	fri:z	vi. 冻结, 冷冻, 僵硬, 楞住	vt. 使结冰, 使冻住, 使呆住	n. 结冰, 凝固	[计] 冻结
 freeze off	3	fri:z ɔf	拒绝…, 拒绝接受
@@ -7243,8 +7243,8 @@ freeze-ups	10	'fri:z,ʌp	n. 严寒期, 冰冻期
 freezeout	10	'fri:zaut	n. 淘汰
 freezer	5	fri:zә	n. 冰库, 冰箱, 冷冻库
 freezer burn	5	ˈfri:zə bə:n	冷冻食品表面干燥变硬, （冷）冻灼（伤）
-freezers	10	'fri:zəz	n. （冰箱的）冷藏室, 冷藏车, 冷藏库( freezer的复数形式 )
-freezing	4	'fri:ziŋ	a. 冰冻的, 冷冻用的, 严寒的	[化] 冻结; 冻结作用; 凝固; 凝固作用
+freezers	5	'fri:zəz	n. （冰箱的）冷藏室, 冷藏车, 冷藏库( freezer的复数形式 )
+freezing	3	'fri:ziŋ	a. 冰冻的, 冷冻用的, 严寒的	[化] 冻结; 冻结作用; 凝固; 凝固作用
 freezingly	10	ˊfriːziiŋli	adv. 冰冻般地;冷淡地
 frei	9		n. 弗雷（瑞士足球运动员）
 freibergite	10	'fraibә:^ait	银黝铜矿
@@ -7254,11 +7254,11 @@ freight	4	'freit	n. 船货, 运费, 货运	vt. 装货, 使充满, 以货运运�
 freight agent	4	freit ˈeidʒənt	货运经理人
 freight train	4		运货列车,货车
 freightage	10	'freitidʒ	n. 租用货船, 货物运输, 运费	[经] 货运, 运费, 船费
-freighted	9		vbl. 运输
+freighted	4		vbl. 运输
 freighter	6	'freitә	n. 租船人, 承运人, 托运人, 货船, 运输机	[经] 装货人, 货主, 承运人
-freighters	10	ˈfreɪtəz	n. 货船( freighter的复数形式 )
+freighters	6	ˈfreɪtəz	n. 货船( freighter的复数形式 )	n. 租船人, 承运人, 托运人, 货船, 运输机	[经] 装货人, 货主, 承运人
 freightliner	10	f'reɪtlaɪnər	n. 集装箱货运列车
-freights	10	freits	n. 货运, 货物( freight的名词复数 )
+freights	4	freits	n. 货运, 货物( freight的名词复数 )
 freira	10	'freirə	n. 【鸟类】马德拉岛海燕(Pterodroma madeira)
 fremd	10	f'remd	a. 外国的, 陌生的
 fremitus	10	'fremitәs	n. 震颤	[医] 震颤
@@ -7273,7 +7273,7 @@ french canadian	3		n. 法裔加拿大人
 french community	2		法兰西共同市场
 french cuff	4		双袖口；双层袖口；法式克夫
 french door	2		落地双扇玻璃门
-french dressing	4		法式生菜调味酱, 法式凉菜调味汁
+french dressing	2		法式生菜调味酱, 法式凉菜调味汁
 french fry	5		油炸马铃薯条,炒土豆丝
 french grey	2		浅灰色
 french guinea	5		法属几内亚(几内亚的旧称, 前法属殖民地)
@@ -7316,9 +7316,9 @@ frenquel	10	'frenkwil	笨哌醇
 frenum	10	'fri:nәm	n. 系带	[医] 系带
 frenums	10	ˈfri:nəmz	n. 系带( frenum的名词复数 )
 frenzelite	10	'frenzә,lait	硒铋矿
-frenzied	6	'frenzid	a. 狂热的, 狂乱的, 激怒的
+frenzied	5	'frenzid	a. 狂热的, 狂乱的, 激怒的
 frenziedly	9	'frenzidli	adv. 极其激动地；狂乱地
-frenzies	10	ˈfrenziz	n. 狂乱( frenzy的名词复数 ); 极度的激动
+frenzies	5	ˈfrenziz	n. 狂乱( frenzy的名词复数 ); 极度的激动
 frenzy	5	'frenzi	n. 疯狂, 狂暴, 狂怒	[医] 暴怒, 狂乱
 freon	10	'fri:ɒn	n. 氟利昂	[计] 氟里昂
 frequence	10	'fri:kwәns	n. 频率, 频繁；频数
@@ -7328,23 +7328,23 @@ frequent-flier	10	ˈfri:kwənt ˈflaɪə	n. （航空公司的）常飞顾客; �
 frequent-flyer	10	ˈfri:kwənt ˈflaiə	飞行常客
 frequentation	10	.fri:kwen'teʃәn	n. 常访, 常往某地的习惯
 frequentative	10	fri'kwentәtiv	a. 表示反复的	n. 反复动词, 反复形, 反复相
-frequented	10	ˈfri:kwəntid	v. 常到, 光顾, 常与…交往( frequent的过去式和过去分词 )
+frequented	3	ˈfri:kwəntid	v. 常到, 光顾, 常与…交往( frequent的过去式和过去分词 )
 frequenter	10	fri'kwentә	n. 常常来访者, 常客
 frequentin	10	'fri:kwәntin	常见青霉菌素
-frequenting	10	ˈfri:kwəntɪŋ	v. 常到, 光顾, 常与…交往( frequent的现在分词 )
+frequenting	3	ˈfri:kwəntɪŋ	v. 常到, 光顾, 常与…交往( frequent的现在分词 )
 frequentist	10	'fri:kwәntist	n. 频率论者	a. 频率论(者)的
 frequentit	10	'fri:kwәntit	弗列宽蒂(绝缘物的一种)
 frequently	2	'fri:kwәntli	adv. 频繁, 经常地
-frequents	10	ˈfri:kwənts	v. 常到, 光顾, 常与…交往( frequent的第三人称单数 )
+frequents	3	ˈfri:kwənts	v. 常到, 光顾, 常与…交往( frequent的第三人称单数 )
 frere	8		n. 兄弟；团友；修道士	n. (Frere)人名；(英)弗里尔；(西)弗雷雷
 frerret	10	'frerit	电子侦察机, 电子间谍
 frescan	10	'freskәn	频率扫描器
 frescannar	10	'fri:skәnә	频率扫描雷达
 fresco	5	'freskәu	n. 湿壁画, 湿壁画技法	vt. 作湿壁画于
 frescoed	9	'freskəʊ	n. 壁画	n. (Fresco)人名；(英、意、西、葡)弗雷斯科
-frescoes	10	ˈfreskəʊz	n. 壁画( fresco的名词复数 ); 温壁画技法, 湿壁画
+frescoes	5	ˈfreskəʊz	n. 壁画( fresco的名词复数 ); 温壁画技法, 湿壁画
 frescoing	10	f'reskəʊɪŋ	n. 作壁画的程序或方法, 壁画装饰
-frescos	10	ˈfreskəʊz	n. 壁画( fresco的名词复数 ); 温壁画技法, 湿壁画
+frescos	5	ˈfreskəʊz	n. 壁画( fresco的名词复数 ); 温壁画技法, 湿壁画
 fresh	2	freʃ	a. 新鲜的, 新奇的, 另外的, 淡的, 精神饱满的, 冒失的	adv. 最新地, 刚刚	n. 开始, 泛滥
 fresh air	2		新鲜空气	[化] 新鲜空气
 fresh bean	3	freʃ bi:n	嫩刀豆
@@ -7358,18 +7358,18 @@ fresh-air	10	,freʃ'εə	adj. 户外的；户外生活的
 fresh-run	10	'freʃrʌn	a. 刚溯游到淡水中的
 freshel	10	'freʃil	[美](萎蔫)蔬菜复鲜装置
 freshen	7	'freʃn	v. (使)显得新鲜, (使)精神饱满, (使)减少咸味
-freshened	10	ˈfreʃənd	v. 梳洗打扮( freshen的过去式和过去分词 ); 使某物新鲜; （使）洁净; 使清爽或鲜亮
+freshened	7	ˈfreʃənd	v. 梳洗打扮( freshen的过去式和过去分词 ); 使某物新鲜; （使）洁净; 使清爽或鲜亮
 freshener	8	'freʃәnә(r)	n. 清凉剂
-freshening	9	f'reʃnɪŋ	v. 梳洗打扮( freshen的现在分词 ); 使某物新鲜; （使）洁净; 使清爽或鲜亮
-freshens	10	ˈfreʃənz	v. 梳洗打扮( freshen的第三人称单数 ); 使某物新鲜; （使）洁净; 使清爽或鲜亮
-fresher	9		n. 大学一年级生
-freshers	10	f'reʃəz	n. 大学一年级新生, 新鲜人( fresher的复数形式 )
+freshening	7	f'reʃnɪŋ	v. 梳洗打扮( freshen的现在分词 ); 使某物新鲜; （使）洁净; 使清爽或鲜亮
+freshens	7	ˈfreʃənz	v. 梳洗打扮( freshen的第三人称单数 ); 使某物新鲜; （使）洁净; 使清爽或鲜亮
+fresher	2		n. 大学一年级生
+freshers	2	f'reʃəz	n. 大学一年级新生, 新鲜人( fresher的复数形式 )
 freshes	10	freʃ	a. 新鲜的；清新的；淡水的；无经验的	n. 开始；新生；泛滥	adv. 刚刚, 才；最新地
 freshet	9	'freʃit	n. 流入海中的淡水流, 洪水, 泛滥, 河水暴涨
 freshly	4	'freʃli	adv. 新, 新近, 精神饱满
 freshman	3		n. 新手, 生手, 大学一年级学生, (美)中学一年级学生
 freshman class	3	ˈfreʃmən klɑ:s	新生班
-freshmen	10	'freʃmən	n. 大学一年级新生；新手（freshman的复数）
+freshmen	3	'freʃmən	n. 大学一年级新生；新手（freshman的复数）
 freshness	6	'freʃnis	n. 新, 新鲜, 精神饱满
 freshperson	10	'freʃ,p\\\\:sәn	n. <美>(无性别之分的)大学一年级生
 freshwater	5	'freʃwɔ:tә(r)	a. 江河湖泊的, 淡水的
@@ -7381,10 +7381,10 @@ fretboard	8		指板
 fretful	8	'fretful	a. 烦燥的, 焦噪的, 起波纹的
 fretfully	9	'fretflɪ	adv. 烦躁不安地; 焦躁地, 焦急地
 fretfulness	10	'fretfəlnɪs	n. 烦躁不安
-frets	10	frets	基质间片
+frets	5	frets	基质间片
 fretsaw	10	'fretsɒ:	n. 线锯
-fretted	9	'fretid	a. 焦躁的, 腐蚀的
-fretting	9		[机] 磨损, 侵蚀
+fretted	5	'fretid	a. 焦躁的, 腐蚀的
+fretting	5		[机] 磨损, 侵蚀
 fretum	10	'fretәm	峡
 fretwork	9	'fretwә:k	n. 回纹装饰, 浮凸雕工
 freud	4	frɔid	n. 佛洛伊德（856-1939, 奥地利心理分析学家及精神病学家）
@@ -7399,16 +7399,16 @@ friableness	10	ˊfraiәblnis	n. 易碎;易成粉末
 friar	5	'fraiә	n. 修道士
 friarbird	10	'fraibә:d	n. 采蜜鸟(产于澳洲)
 friarly	10	'fraiәli	a. (像)托钵修士的
-friars	10	ˈfraɪəz	n. 天主教会修士( friar的复数形式 )
+friars	5	ˈfraɪəz	n. 天主教会修士( friar的复数形式 )	n. 修道士
 friary	8	'fraiәri	n. 男修道院, 寺院
 fribble	10	'fribl	n. 浪费时间的人, 无聊行为	vi. 做无聊事, 浪费时间
 fribourg	9	fri:'bu:	n. 弗里堡（瑞士西部一都市）
 fricandeau	10	'frikәndәu	n. 煨小牛肉
 fricando	10	'frikәndәu	n. 炖小牛肉
 fricassee	9	.frikә'si:	n. 原汁炖鸡鸡块(或肉块)	vi. 炖肉块(或鸡块)
-fricasseed	10	ˌfrikəˈsi:d	v. 做炖肉丁( fricassee的过去式和过去分词 )
-fricasseeing	10	frɪkə'si:ɪŋ	v. 做炖肉丁( fricassee的现在分词 )
-fricassees	10	ˌfrikəˈsi:z	n. 炖重汁肉丁( fricassee的名词复数 )
+fricasseed	9	ˌfrikəˈsi:d	v. 做炖肉丁( fricassee的过去式和过去分词 )
+fricasseeing	9	frɪkə'si:ɪŋ	v. 做炖肉丁( fricassee的现在分词 )
+fricassees	9	ˌfrikəˈsi:z	n. 炖重汁肉丁( fricassee的名词复数 )
 frication	10	frɪ'keɪʃən	n. 摩擦
 fricative	9	'frikәtiv	a. 由摩擦产生的, 摩擦音的	n. 摩擦音
 frick	8	frik	n. 弗里克（男子名）
@@ -7420,12 +7420,12 @@ frictionally	10	'frɪkʃənəlɪ	adv. 摩擦地, 带有摩擦地
 frictionate	10	'frikʃәneit	摩擦
 frictioning	10	'frikʃәniŋ	擦胶, 刮胶
 frictionless	8	f'rɪkʃnles	无摩擦的
-frictions	10	f'rɪkʃnz	n. 摩擦( friction的复数形式 ); 摩擦力; 冲突; 不和
+frictions	5	f'rɪkʃnz	n. 摩擦( friction的复数形式 ); 摩擦力; 冲突; 不和
 frida	9		n. 弗里达（电影名、女子名）
 friday	2	'fraidi	n. 星期五
 fridge	4	fridʒ	n. 电冰箱
 fridge-freezer	10	fridʒ ˈfri:zə	n. 双门冰箱, 冷冻冷藏箱
-fridges	10	fridʒz	n. 冰箱( fridge的复数形式 )
+fridges	4	fridʒz	n. 冰箱( fridge的复数形式 )	n. 电冰箱
 fried	4	fraid	a. 油炸的
 fried chicken	4		炸鸡
 fried egg	4	fraid eɡ	n. 荷包蛋
@@ -7444,7 +7444,7 @@ friend high	1		与亲密朋友相处时兴奋愉快、像微醺般的感觉
 friend zone	2		朋友界限（歌曲名，Friend Zone）	朋友区间（指的是两个人之间的柏拉图式的友谊，其中一个人希望能和对方发展出浪漫恋情）
 friended	10	f'rendɪd	a. 有朋友的, 有朋友陪伴的
 friendless	8	'frendlis	a. 没有朋友的, 无依无靠的
-friendlies	10	'fren(d)lɪ	a. 友好的；亲切的；支持的；融洽的, 和睦的	adv. 友善地；温和地	n. (Friendly)人名；(英)弗兰德利
+friendlies	3	'fren(d)lɪ	a. 友好的；亲切的；支持的；融洽的, 和睦的	adv. 友善地；温和地	n. (Friendly)人名；(英)弗兰德利
 friendliness	6	'frendlinis	n. 友谊, 亲切, 亲密
 friendly	3	'frendli	a. 友好的, 亲切的, 互助的	adv. 友善地, 温和地
 friendly fire	3	ˈfrendli ˈfaiə	n. 误杀, 误伤（战争中由己方或友军造成的死伤）
@@ -7454,7 +7454,7 @@ friendly society	3	ˈfrendli səˈsaiəti	互助组织, 互相保险协会, 友�
 friendly soil	3		友好的国度,友邦
 friendship	3	'frendʃip	n. 友谊, 友爱, 友善
 friendship society	3		友好协会
-friendships	10	f'rendʃɪps	n. 友情( friendship的复数形式 ); 友谊; 朋友关系
+friendships	3	f'rendʃɪps	n. 友情( friendship的复数形式 ); 友谊; 朋友关系
 friente	10	fri'enti	(=frien disease)伐木工皮炎(大半由于黑穗菌所致)
 frier	10	'fraiә	n. 做油炸食品的人, 煎锅
 friesian	8	'fri:ʒәn	n. （荷兰种）弗里斯兰奶牛, 黑白花奶牛
@@ -7462,15 +7462,15 @@ friesite	10	'fri:sait	杂硫银铁矿
 frieze	6	fri:z	n. 饰带, 带状物, 起绒粗呢	vt. 使起绒毛
 friezed	10	friːz	n. 带状物；起绒粗呢	vt. 使起绒毛	n. (Frieze)人名；(英)弗里兹
 friezer	10	friːz	n. 【建筑学】横饰带(墙与天花板之间装饰用板带)；【建筑学】雕带(古典建筑柱石横梁与挑檐之间的部分)
-friezes	10	fri:ziz	n. （柱顶过梁和挑檐间的）雕带, （墙顶的）饰带( frieze的复数形式 )
+friezes	6	fri:ziz	n. （柱顶过梁和挑檐间的）雕带, （墙顶的）饰带( frieze的复数形式 )
 frig	10	fridʒ	n. 冰箱	v. 与(女子)发生性行为
 frigate	7	'frigit	n. 装有大炮的快速帆船, 护卫舰
-frigates	10	ˈfrɪgɪts	n. 快速军舰( frigate的复数形式 )
+frigates	7	ˈfrɪgɪts	n. 快速军舰( frigate的复数形式 )	n. 装有大炮的快速帆船, 护卫舰
 frigged	10	fridʒ	vt. 与…发生性行为；手淫	vi. 性交；手淫	n. 冰箱（等于refrigerator）
 frigger	10	'fri^ә	n. 玻璃制小装饰品(或试验样品)
 frigging	8	'frigiŋ	a. 受诅咒的, 可恨的, 要命的
 fright	5	frait	n. 惊骇, 吃惊	[医] 惊吓
-frighted	10	fraɪt	n. 惊吓；惊骇	vt. 使惊恐
+frighted	5	fraɪt	n. 惊吓；惊骇	vt. 使惊恐
 frighten	4	'fraitn	vt. 使惊吓	vi. 惊恐
 frighten away	4	ˈfraitən əˈwei	吓跑, 吓走
 frighten off	4	ˈfraitən ɔf	吓走（某人）
@@ -7478,12 +7478,12 @@ frightened	3	'frait(ә)nd	a. 受惊吓的, 受惊的, (非正式)害怕...的
 frightener	9		n. frighten的变形
 frightening	4	'fraitәniŋ	a. 令人恐惧的；引起突然惊恐的
 frighteningly	7	'fraɪtnɪŋlɪ	adv. 吓人地; 令人恐惧地, 引起突然惊恐地
-frightens	10	ˈfraitənz	v. （使）惊恐( frighten的第三人称单数 ); 吓唬
+frightens	4	ˈfraitənz	v. （使）惊恐( frighten的第三人称单数 ); 吓唬
 frightful	6	'fraitful	a. 可怕的, 惊人的, 丑的, 非常的
 frightfully	7		adv. 可怕地, (非正式)非常地
 frightfulness	10	'fraitfulnis	n. 可怕, 令人毛骨悚然
 frighting	10	fraɪt	n. 惊吓；惊骇	vt. 使惊恐
-frights	10	fraɪts	n. 惊恐( fright的复数形式 ); 吓死了; 吓了一大跳; 被…吓着
+frights	5	fraɪts	n. 惊恐( fright的复数形式 ); 吓死了; 吓了一大跳; 被…吓着
 frigid	6	'frigid	a. 寒冷的, 严寒的, 冷淡的	[医] 寒冷的, 冷淡的, 性感缺失的
 frigidaire	10	.fridʒi'dєә	n. 电冰箱之一种
 frigidaria	10	frɪdʒɪ'deərɪə	保持低温房间
@@ -7505,8 +7505,8 @@ frigotherapy	10	,fri^ә'θerәpi	冷疗法
 frilals	10	'frilәls	饰边, 饰带
 frill	6	fril	n. (衣饰上的)皱边, 皱边纸饰	vi. 起边皱	vt. 折成皱边
 frilled	8		a. 有饰边的
-frilling	10	'friliŋ	n. 皱边
-frills	10	frils	n. 臭架子, 虚饰
+frilling	6	'friliŋ	n. 皱边
+frills	6	frils	n. 臭架子, 虚饰
 frilly	7	'frili	a. 有饰边的, 多饰边的
 frim	10	frim	潜艇浮力配平
 frina	10	'frinә	东方疖, 皮肤利什曼病
@@ -7515,11 +7515,11 @@ fringe benefit	4	frindʒ ˈbenifit	n. 额外福利
 fringe medicine	4		边缘疗法（不为多数人所接受的非西医疗法）
 fringe theatre	4		边缘戏剧（常由新作家写）；边缘剧院
 fringe tree	4	frindʒ tri:	美国流苏树
-fringed	7	frindʒd	a. 具流苏的, 具的（等于fringy）；加穗的；带边饰的
+fringed	4	frindʒd	a. 具流苏的, 具的（等于fringy）；加穗的；带边饰的
 fringepod	10	frɪndʒ'pɒd	缨络果属植物
 fringer	10	f'rɪndʒər	装饰的人或制作边饰的人
-fringes	10	frindʒz	n. （头发的）刘海( fringe的名词复数 ); （外衣, 小地毯等的）饰边; 毛边; 边缘
-fringing	10	'frindʒiŋ	边缘现象, 散射现象, 边缘通量(的形成)
+fringes	4	frindʒz	n. （头发的）刘海( fringe的名词复数 ); （外衣, 小地毯等的）饰边; 毛边; 边缘
+fringing	4	'frindʒiŋ	边缘现象, 散射现象, 边缘通量(的形成)
 fringy	9	'frindʒi	a. 穗状的, 有缘饰的
 fripper	10	'fripә	n. 旧衣商, 买卖旧衣者
 frippery	9	'fripәri	n. 便宜而俗艳的服装, 无用的东西
@@ -7531,17 +7531,17 @@ frisee	10	ˈfri:zeɪ	n. 苦苣，菊苣
 frisette	10	fri'zet	发缨
 friseur	10	fri'zә:	<法>n.(为女子理发的)美发师
 frisk	7	frisk	n. 乱跳, 欢闹, 活跃	vi. 欢跃, 蹦跳	vt. 轻摇
-frisked	10	frɪskt	v. （用手）搜（某人）的身( frisk的过去式和过去分词 ); （动物）活蹦乱跳
+frisked	7	frɪskt	v. （用手）搜（某人）的身( frisk的过去式和过去分词 ); （动物）活蹦乱跳
 frisket	9	'friskit	n. 夹纸框, 固定架
 friskful	10	f'rɪskfəl	a. 活泼的, 有生气的
-friskier	10	ˈfrɪski:ə	a. 活泼的, 闹着玩的( frisky的比较级 )
+friskier	7	ˈfrɪski:ə	a. 活泼的, 闹着玩的( frisky的比较级 )
 friskily	10	'friskili	adv. 欢跃地,活泼地
-frisking	10	f'rɪskɪŋ	v. （用手）搜（某人）的身( frisk的现在分词 ); （动物）活蹦乱跳
-frisks	10	frɪsks	v. （用手）搜（某人）的身( frisk的第三人称单数 ); （动物）活蹦乱跳
+frisking	7	f'rɪskɪŋ	v. （用手）搜（某人）的身( frisk的现在分词 ); （动物）活蹦乱跳
+frisks	7	frɪsks	v. （用手）搜（某人）的身( frisk的第三人称单数 ); （动物）活蹦乱跳
 frisky	7	'friski	a. 乱跳的, 欢闹的
 frison	10	fri:'zɔ:ŋ	长吐, 茧衣(从蚕外层剥下的废丝)
 frisson	7	fri'sɔn	n. <法>(因激动,恐惧等产生的)颤抖
-frissons	10	friˈsɔnz	n. <法>（因激动, 恐惧等产生的）颤抖( frisson的复数形式 )
+frissons	7	friˈsɔnz	n. <法>（因激动, 恐惧等产生的）颤抖( frisson的复数形式 )
 frisure	10	'friʒә	n. 鬈发发式,(女子的)理发
 frit	10	frik	n. 玻璃原料, 软质瓷用料, 玻璃质的陶器原料	vt. 使熔为玻璃原料
 frites	10	fri:t	薯条; 炸薯条; 油炸土豆
@@ -7557,15 +7557,15 @@ frito	10	'fritәu	n. 油炸玉米饼
 frittata	8	fri'tɑ:tә	n. 菜肉馅煎蛋饼
 fritted	10	'fritid	a. (玻璃)烧结的,熔块的
 fritter	7	'fritә	vt. 浪费, 细切, 剁碎	n. 细片, 屑
-frittered	10	ˈfrɪtəd	v. 消耗( fritter的过去式和过去分词 ); 浪费; （在…上）浪费金钱; 浪费时间
-frittering	10	ˈfrɪtərɪŋ	v. 消耗( fritter的现在分词 ); 浪费; （在…上）浪费金钱; 浪费时间
-fritters	10	ˈfrɪtəz	n. 油炸果馅[肉馅]饼( fritter的名词复数 )	v. 消耗( fritter的第三人称单数 ); 浪费; （在…上）浪费金钱; 浪费时间
+frittered	7	ˈfrɪtəd	v. 消耗( fritter的过去式和过去分词 ); 浪费; （在…上）浪费金钱; 浪费时间
+frittering	7	ˈfrɪtərɪŋ	v. 消耗( fritter的现在分词 ); 浪费; （在…上）浪费金钱; 浪费时间
+fritters	7	ˈfrɪtəz	n. 油炸果馅[肉馅]饼( fritter的名词复数 )	v. 消耗( fritter的第三人称单数 ); 浪费; （在…上）浪费金钱; 浪费时间
 fritting	10	'fritiŋ	v. 烧结
 fritz	7	frits	n. 德国兵, 德国人
 fritzcheite	10	'fritʃe,ait	磷锰铀矿
 frivol	10	'frivl	vt. 糟蹋, 浪费	vi. 虚度日子, 做无聊事
 frivolite	10	'frivәlait	棱结花边工艺
-frivolities	10	frɪˈvɔlɪti:z	n. 轻松的乐事, 兴高采烈( frivolity的名词复数 ); 轻浮的举止
+frivolities	7	frɪˈvɔlɪti:z	n. 轻松的乐事, 兴高采烈( frivolity的名词复数 ); 轻浮的举止
 frivolity	7	fri'vɒliti	n. 轻薄, 轻率, 不足取的事
 frivolled	10	ˈfrivəld	v. 糟蹋( frivol的过去式和过去分词 ); 浪费; 虚度日子
 frivolling	10	ˈfrivəlɪŋ	v. 糟蹋( frivol的现在分词 ); 浪费; 虚度日子
@@ -7578,7 +7578,7 @@ frizette	10	fri'zet	发缨
 frizz	8	friz	n. 拳发, 拳曲	v. (使)拳曲
 frizzed	10	frɪzd	v. <非正>使（头发）卷曲( frizz的过去式和过去分词 )
 frizzell	8		n. (Frizzell)人名；(瑞典)弗里塞尔；(英)弗里泽尔
-frizzes	10	frɪziz	v. <非正>使（头发）卷曲( frizz的第三人称单数 )
+frizzes	8	frɪziz	v. <非正>使（头发）卷曲( frizz的第三人称单数 )
 frizzier	10	ˈfriziə	a. 卷曲的( frizzy的比较级 )
 frizziness	10	f'rɪzɪnəs	卷曲的性质或状态
 frizzing	10	f'rɪzɪŋ	v. <非正>使（头发）卷曲( frizz的现在分词 )
@@ -7593,9 +7593,9 @@ fro-yo	10	.fraʊ 'jəʊ	[网络] 冰冻酸奶
 froben	10	'frәubәn	氟甲基联苯菜乙酸
 frobnitz	10	'frɔbnits	n. <俚>(计算机操作人员用语)小东西,小玩意儿
 frock	6	frɒk	n. 女礼服, 连衣裙, 工装, 罩袍, 僧衣
-frocked	10	frɒk	n. 女装；连衣裙；僧袍；罩袍	n. (Frock)人名；(英)弗罗克
-frocking	10	f'rɒkɪŋ	n. 做男礼服用的衣料
-frocks	10	f'rɒks	n. 僧袍, 教士服( frock的名词复数 ); 连衣裙
+frocked	6	frɒk	n. 女装；连衣裙；僧袍；罩袍	n. (Frock)人名；(英)弗罗克
+frocking	6	f'rɒkɪŋ	n. 做男礼服用的衣料
+frocks	6	f'rɒks	n. 僧袍, 教士服( frock的名词复数 ); 连衣裙
 frodo	8		[人名]弗罗多
 froe	10	frәu	n. 劈板斧, 锛
 froebel	9	'frә:bәl	福禄培尔(Friedrich, 1782-1852, 德国教育家、幼儿园创办人)
@@ -7606,14 +7606,14 @@ frog-hopper	10	'frɒghɒpə	n. 沫蝉；吹泡虫
 frogbit	10	f'rɒɡbɪt	n. 马尿花（一种热带美洲水生飘浮植物）
 frogeye	10	'frɔ^ai	n. 蛙眼病
 frogfish	10	'frɒgfiʃ	n. 璧鱼
-frogged	10	frɒg	n. 青蛙；[铁路] 辙叉；饰扣	vi. 捕蛙	n. (Frog)人名；(俄)弗罗格
+frogged	4	frɒg	n. 青蛙；[铁路] 辙叉；饰扣	vi. 捕蛙	n. (Frog)人名；(俄)弗罗格
 frogger	10	f'rɒɡə	辙叉工，道叉工
-frogging	10	'frɔ^iŋ	交叉现象
+frogging	4	'frɔ^iŋ	交叉现象
 froggings	10	'fʌɔɡiŋ	n. 互换；纺锤形纽扣	v. 捕蛙（frog的ing形式）
 froggy	8	'frɒgi	a. 多蛙的, 法国的	n. 法国人
 frogman	9	'frɒgmәn	n. 蛙人
 frogmarch	9	ˈfrɒgmɑ:tʃ	vt. 迫使人举起双手放脑后前进
-frogmen	10	'frɒɡmən	n. 蛙人, 潜水员( frogman的复数形式 )
+frogmen	9	'frɒɡmən	n. 蛙人, 潜水员( frogman的复数形式 )
 frogmouth	10	f'rɒɡmaʊθ	n. 蛙嘴夜鹰
 frogspawn	10	ˈfrɒgspɔ:n	n. 蛙卵
 frohbergite	10	'frɔbә:^ait	斜方蹄铁矿
@@ -7623,11 +7623,11 @@ froise	10	'frɔiz	大厚烙饼
 frolement	10	'frɔlәmәnt	轻按摩
 frolic	7	'frɒlik	n. 嬉戏	vi. 嬉戏	a. 嬉戏的, 欢乐的
 frolick	8		vi. 嬉戏, 玩耍
-frolicked	10	ˈfrɔlɪkt	v. 嬉戏( frolic的过去式和过去分词 )
-frolicking	10	f'rɒlɪkɪŋ	v. 嬉戏( frolic的现在分词 )
+frolicked	8	ˈfrɔlɪkt	v. 嬉戏( frolic的过去式和过去分词 )	vi. 嬉戏, 玩耍
+frolicking	8	f'rɒlɪkɪŋ	v. 嬉戏( frolic的现在分词 )	vi. 嬉戏, 玩耍
 frolicky	10	'frɔliki	a. 爱闹着玩的, 嬉戏的
 frolicly	10	f'rɒlɪklɪ	adv. 嬉戏地, 玩乐地
-frolics	10	ˈfrɔlɪks	n. 无忧无虑的快乐时光( frolic的名词复数 )	v. 嬉戏( frolic的第三人称单数 )
+frolics	7	ˈfrɔlɪks	n. 无忧无虑的快乐时光( frolic的名词复数 )	v. 嬉戏( frolic的第三人称单数 )
 frolicsome	9	'frɒliksәm	a. 嬉戏的, 爱闹着玩的
 from	1	frɒm	prep. 从, 来自, 根据
 from a child	1		自幼
@@ -7652,7 +7652,7 @@ from scratch	4	frɔm skrætʃ	<非正>从头做起, 从零开始
 from sheer ability	3		完全由于自己的能力,凭本事
 from snapshot	5		取自快照
 from text	2		距正文
-from the beginning	2		从一开始
+from the beginning	1		从一开始
 from the flat	2		按照图样,照葫芦画瓢,临摹
 from the floor	1		由与会者提出的
 from the heart	1		发自内心
@@ -7680,7 +7680,7 @@ frondiferous	10	f'rɒndɪfərəs	a. 生叶子的
 frondlet	10	f'rɒndlet	小叶（一般指蕨类, 棕榈类, 苏铁类的叶）
 frondome	10	'frɔndәum	叶
 frondose	10	'frɒndәus	a. 多叶的, 叶状的	[医] 叶状的
-fronds	10	frɔndz	n. 蕨类或棕榈类植物的叶子( frond的复数形式 )
+fronds	6	frɔndz	n. 蕨类或棕榈类植物的叶子( frond的复数形式 )
 frons	10	frɔnz	n. (昆虫的)额
 front	2	frʌnt	n. 前面, 开头, 前线, 阵线, 态度	vt. 面对, 朝向, 对抗	vi. 朝向
 front and rear	4		在前后
@@ -7710,7 +7710,7 @@ front-running	10	frʌnt ˈrʌnɪŋ	n. 莽撞交易
 front-wheel	10	f'rʌntw'i:l	前束
 frontad	10	'frʌn,tæd	adv. 向前, 朝前
 frontage	6	'frʌntidʒ	n. 房子的正面, 前方, 临街地
-frontages	10	ˈfrʌntidʒz	n. （建筑的）正面( frontage的复数形式 ); 前面; 建筑前面的空地面积; 空地的宽度
+frontages	6	ˈfrʌntidʒz	n. （建筑的）正面( frontage的复数形式 ); 前面; 建筑前面的空地面积; 空地的宽度
 frontal	5	'frʌntәl	a. 前面的, 正面的, 额的	n. 额骨, 祭坛(前面的)帏帘, (建筑物的)正面
 frontalia	10	frәn'teiliә	(蝇)额中条
 frontalis	10	'frʌntәlis	额的
@@ -7719,15 +7719,15 @@ frontally	8		前面地	（前）额地	坦率地
 frontbench	10	ˌfrʌnt'bentʃ	n. （英国议会席中政府大臣或反对党领袖的）前（排）座（位）
 frontbencher	9	ˌfrʌntˈbentʃə(r)	n. （英国议会中的）前座议员（政府大臣或反对党领袖）
 frontcourt	8	'frʌnt'kɔ:t	n. [篮]前场
-fronted	10	'frɔntid	a. 移首的；前移的
+fronted	2	'frɔntid	a. 移首的；前移的
 frontenis	10	frɔn'tenis	n. (起源于墨西哥,球场有三面围墙的) 网拍回力球
 frontier	4	'frʌntjә	n. 边界, 边境	[法] 国境, 边境, 边界
 frontiered	10	'frʌntɪə; frʌn'tɪə	n. 国境, 国界, 边界；[美国英语](靠近未开发地带的)边远地区, 边境, 边疆	a. 国境的, 边界的, 边疆的；开拓的, 探索的
-frontiers	7	ˈfrʌnˌtiəz	n. 边界( frontier的名词复数 ); 边境; 开发地区的边缘; 尚待开发的领域
+frontiers	4	ˈfrʌnˌtiəz	n. 边界( frontier的名词复数 ); 边境; 开发地区的边缘; 尚待开发的领域
 frontiersman	8	'frʌn,tiәzmәn	n. 边疆居民
-frontiersmen	10	'frʌntjəzmən	n. <美>（靠近未开发地带的）边远的居民, 边远者( frontiersman的名词复数 )
+frontiersmen	8	'frʌntjəzmən	n. <美>（靠近未开发地带的）边远的居民, 边远者( frontiersman的名词复数 )
 frontispiece	8	'frʌntispi:s	n. 卷头插画, 标题页, 主正面
-frontispieces	10	ˈfrʌntispi:siz	n. 卷首插画( frontispiece的复数形式 ); 标题页; 正面; 正门
+frontispieces	8	ˈfrʌntispi:siz	n. 卷首插画( frontispiece的复数形式 ); 标题页; 正面; 正门
 frontlash	10	'frʌntlæʃ	n. <美>(抵消或中和政治上不利反应的)逆反应
 frontless	10	'frʌntlis	a. 无前部的, 无正面的
 frontlessly	10	f'rʌntləslɪ	adv. 没有前部地, 没有正面地
@@ -7737,7 +7737,7 @@ frontman	8	ˈfrʌntmæn	n. 主唱; 出面人物：是名义上的负责人, 但�
 frontoclypeal	10	'frʌnә,klipi:l	额唇基的
 fronton	10	'frʌntɔn;frәun'tәun	n. 山墙
 frontrunner	9	'aʊt,rʌnɚ	n. 领跑者
-fronts	10	frʌnts	n. 前面( front的名词复数 ); 前线; 一面; 幌子
+fronts	2	frʌnts	n. 前面( front的名词复数 ); 前线; 一面; 幌子
 frontside	9		n. 正视图；进料侧
 frontstall	10	frʌnts'tɔ:l	前护甲
 frontways	10	'frʌnt,weiz	前面的, 正面的
@@ -7756,15 +7756,15 @@ frostbiter	10	'frɔst,baitә(r)	n. <美口>冬季赛艇运动用的赛艇,冬季
 frostbiting	10	'frɔst,baitiŋ	n. 驾滑冰船
 frostbitten	9	'frɒstbitn	a. 受霜害的, 生冻疮的
 frostbound	10	'frɔstbajnd	a. 冰冻的
-frosted	6	'frɔstid	a. 结霜的, 冻伤的, 无光泽的, 磨砂的, 因年老而变白的, 冷淡的
+frosted	4	'frɔstid	a. 结霜的, 冻伤的, 无光泽的, 磨砂的, 因年老而变白的, 冷淡的
 froster	10	'frɔstә	起霜的人, 速冻机
 frostfish	10	'frɒstfiʃ	n. 大西洋小鳕
-frostier	10	ˈfrɔ:sti:ə	a. 寒冷的( frosty的比较级 ); 盖有霜的; 冷淡的; 冷漠的
+frostier	6	ˈfrɔ:sti:ə	a. 寒冷的( frosty的比较级 ); 盖有霜的; 冷淡的; 冷漠的
 frostily	9	'frɒstɪlɪ	adv. 寒冷地, 冷漠地; 冷峻地
 frostiness	10	frɒs'tɪnəs	n. 寒冷; 冷漠; 酷寒; 无情
-frosting	6	'frɒstiŋ	n. 霜状白糖, 无光泽面, 装饰玻璃粉	[化] 起霜(塑料制品表面缺陷); 毛面蚀刻
+frosting	4	'frɒstiŋ	n. 霜状白糖, 无光泽面, 装饰玻璃粉	[化] 起霜(塑料制品表面缺陷); 毛面蚀刻
 frostrok	10	'frɔstrɔk	冻烟
-frosts	10	frɔsts	n. 霜冻, 严寒天气( frost的名词复数 )
+frosts	4	frɔsts	n. 霜冻, 严寒天气( frost的名词复数 )
 frostted	10	frɒst	n. 冰冻(期), 结冰, 结冻；严寒天气；冰点以下的温度	vt. 以霜覆盖, 结霜于…上：；(霜)冻坏, 冻伤, 冻死(植物等)：	vi. 受冻；起霜；结冰(常与over和up连用)：；(油漆、清漆等)干成霜状薄膜
 frostweed	10	f'rɒstwi:d	n. 岩蔷薇
 frostwork	10	'frɒstwә:k	n. 霜花花纹, (银器等上的)霜花纹装饰
@@ -7772,12 +7772,12 @@ frosty	6	'frɒsti	a. 霜冻的, 严寒的, 冷淡的
 frotation	10	frә'teiʃәn	纤维离解
 froth	7	frɒθ	n. 泡, 泡沫, 琐物	vt. 使生泡沫	vi. 发泡, 吹泡
 froth-blower	10	'frɔθ,blәjә(r)	n. 爱喝啤酒的人
-frothed	10	frɔ:θt	v. （使）起泡沫( froth的过去式和过去分词 )
-frothier	10	ˈfrɔθiə	a. 起泡的, 多泡的, 空洞的( frothy的比较级 )
+frothed	7	frɔ:θt	v. （使）起泡沫( froth的过去式和过去分词 )
+frothier	7	ˈfrɔθiə	a. 起泡的, 多泡的, 空洞的( frothy的比较级 )
 frothily	10	'frɒθili	adv. 起泡地, 如泡地, 浅薄地
 frothiness	10	f'rɒθɪnəs	起泡沫性
-frothing	9	'frɔθiŋ	[计] 起泡	[医] 起沫, 起泡
-froths	10	frɔ:θs	n. 泡, 泡沫( froth的名词复数 ); 无意义的空谈	v. （使）起泡沫( froth的第三人称单数 )
+frothing	7	'frɔθiŋ	[计] 起泡	[医] 起沫, 起泡
+froths	7	frɔ:θs	n. 泡, 泡沫( froth的名词复数 ); 无意义的空谈	v. （使）起泡沫( froth的第三人称单数 )
 frothy	7	'frɒθi	a. 有泡的, 起泡的, 多泡的
 frottage	10	'frɔtidʒ	擦, 摩擦
 frotton	10	'frɔrәn	磨棒
@@ -7793,16 +7793,16 @@ frower	10	fraʊ	/frəu/	n. = froe
 frown	3	fraun	n. 皱眉	vi. 皱眉头	vt. 皱眉表示
 frown on	3	fraun ɔn	以蹙额或蹙眉而露出不悦之色; 不赞成; 不同意; 不许可
 frown upon	3	fraun əˈpɔn	蹙眉而露出不悦之色, 表示不赞成; 看不惯
-frowned	10	fraund	v. 皱眉( frown的过去式和过去分词 )
-frowning	9	fraunɪŋ	v. 皱眉( frown的现在分词 )
-frowns	10	fraunz	v. 皱眉( frown的第三人称单数 )
+frowned	3	fraund	v. 皱眉( frown的过去式和过去分词 )	n. 皱眉	vi. 皱眉头	vt. 皱眉表示
+frowning	3	fraunɪŋ	v. 皱眉( frown的现在分词 )	n. 皱眉	vi. 皱眉头	vt. 皱眉表示
+frowns	3	fraunz	v. 皱眉( frown的第三人称单数 )	n. 皱眉	vi. 皱眉头	vt. 皱眉表示
 frowst	10	fraust	n. 不通气, 闷人的空气	vi. 闷居室内
 frowsty	10	'frausti	a. 闷的, 霉臭的
 frowsy	9	'frauzi	a. 霉臭的；难闻的；不整洁的（等于frowzy）
 frowzily	10	'frauzili	adv. 闷地, 肮脏地
 frowziness	10	'frauzinis	n. 不整洁, 有臭味, 闷热
 frowzy	8	'frauzi	a. 不整洁的, 有臭味的, 很闷的
-froze	10	frәuz	freeze的过去式
+froze	3	frәuz	freeze的过去式	vi. 冻结, 冷冻, 僵硬, 楞住	vt. 使结冰, 使冻住, 使呆住	n. 结冰, 凝固
 frozen	3	'frәuzn	a. 冻结的, 冰冷的, 严寒的, 冻伤的, 冷酷的	freeze的过去分词
 frozen dessert	4		冷冻甜食
 frozen food	3	ˈfrəʊzən fu:d	冰冻食物
@@ -7814,9 +7814,9 @@ fruchtschieste	10	'frʌkt,ʃi:st	粒班片岩
 fructescence	10	,frʌk'tesәns	果实成熟期
 fructiferous	10	frʌk'tifәrәs	a. 结果实的, 产果实的
 fructification	10	.frʌktifi'keiʃәn	n. 结果实, 果实, 结实器官	[医] 结实
-fructified	10	ˈfrʌktəˌfaɪd	v. 结果实( fructify的过去式和过去分词 ); 使结果实, 使多产, 使土地肥沃
+fructified	8	ˈfrʌktəˌfaɪd	v. 结果实( fructify的过去式和过去分词 ); 使结果实, 使多产, 使土地肥沃
 fructify	8	'frʌktifai	vi. 结果实	vt. 使结果实, 使肥沃
-fructifying	10	ˈfrʌktəˌfaɪŋ	v. 结果实( fructify的现在分词 ); 使结果实, 使多产, 使土地肥沃
+fructifying	8	ˈfrʌktəˌfaɪŋ	v. 结果实( fructify的现在分词 ); 使结果实, 使多产, 使土地肥沃
 fructigenin	10	'frʌktә,dʒinin	果镰刀菌素
 fructivorous	10	frʌk'tivәrәs	a. 吃果实为生的
 fructohexokinase	10	,frʌktә,heksә'kineis	果己糖激酶
@@ -7855,7 +7855,7 @@ fruitade	10	'fru:tid	浓缩果汁
 fruitage	10	'fru:tidʒ	n. 果实, 水果, 结果实
 fruitarian	10	fru:'tєәriәn	n. 靠吃水果为生的人, 果食主义者	[医] 果实者
 fruitcake	7	'fru:tkeik	n. 掺有干果的糕饼
-fruitcakes	10	ˈfru:tˌkeɪks	n. 掺有干果的糕饼( fruitcake的复数形式 )
+fruitcakes	7	ˈfru:tˌkeɪks	n. 掺有干果的糕饼( fruitcake的复数形式 )
 fruited	9		a. 结有果实的, 加水果(调味)的
 fruiter	10	'fru:tә	n. 运水果的船, 果树
 fruiterer	9	'fru:tәrә	n. 水果商, 运水果船
@@ -7864,9 +7864,9 @@ fruitery	10	f'ru:tərɪ	n. 果实, 贮存水果的地方
 fruitful	5	'fru:tful	a. 结果实的, 多实的, 产量多的
 fruitfully	8		adv. 产量多地；肥沃地
 fruitfulness	8		n. 丰收, 丰硕；多实, 肥沃
-fruitier	10	ˈfru:ti:ə	a. 有果味的( fruity的比较级 ); （粗俗而常含色情内容）逗笑的
+fruitier	6	ˈfru:ti:ə	a. 有果味的( fruity的比较级 ); （粗俗而常含色情内容）逗笑的
 fruitiness	9		果味浓郁
-fruiting	9	f'ru:tɪŋ	[医]结果的, 具子实体的
+fruiting	2	f'ru:tɪŋ	[医]结果的, 具子实体的
 fruition	6	fru:'iʃәn	n. 成就, 实现, 结果实
 fruitive	10	f'ru:tɪv	a. 能产果实的, 能享受的
 fruitless	6	'fru:tlis	a. 不结果的, 不长果实的, 无子的
@@ -7890,11 +7890,11 @@ frustoconic	10	,frʌstә'kɔnik	截头圆锥体的
 frustrate	4	'frʌstreit	vt. 挫败, 击败, 破坏	a. 无益的, 挫败的, 挫折的
 frustrated	4	frʌ'streitid	a. 失意的, 挫败的；泄气的
 frustratedly	9		失意地	挫败地	泄气地
-frustrates	10	ˈfrʌstreits	v. 使不成功( frustrate的第三人称单数 ); 挫败; 使受挫折; 令人沮丧
+frustrates	4	ˈfrʌstreits	v. 使不成功( frustrate的第三人称单数 ); 挫败; 使受挫折; 令人沮丧
 frustrating	4	frʌ'streitiŋ	a. 令人沮丧的
 frustratingly	8	'frʌstreitiŋli	adv. 令人泄气地；使人沮丧地（frustrate的副词形式）
 frustration	3	frʌs'treiʃәn	n. 挫折, 顿挫	[医] 挫折
-frustrations	10	frʌst'reɪʃnz	n. 挫折( frustration的复数形式 ); 失败; 挫败; 失意
+frustrations	3	frʌst'reɪʃnz	n. 挫折( frustration的复数形式 ); 失败; 挫败; 失意
 frustulation	10	frʌstju'leiʃәn	螅芽压缩
 frustule	10	'frʌstju:l	n. 硅藻细胞壳
 frustulose	10	'frʌstjulәus	网状裂的
@@ -7939,7 +7939,7 @@ fubsy	10	'fʌbzi	a. 肥胖的, 矮胖的
 fucan	10	'fʌkæn	脱氧半乳聚糖
 fuchs	9		n. 福克斯（德国企业）
 fuchsia	7	fju:ʃә	n. 倒挂金钟属植物
-fuchsias	10	ˈfju:ʃəz	n. 倒挂金钟属植物( fuchsia的名词复数 ); 紫红色
+fuchsias	7	ˈfju:ʃəz	n. 倒挂金钟属植物( fuchsia的名词复数 ); 紫红色
 fuchsinophilia	10	fu:k,sinә'filiә	亲品红性
 fuchsite	10	'fu:ksait	铬云母
 fuchsone	10	'fu:ksәun	品红酮, 对二苯亚甲基环己二烯酮
@@ -7962,10 +7962,10 @@ fuck you	4		int. 混蛋
 fuck you mean	4		“你他妈什么意思？”的缩略说法，表示不满或误解
 fuck you tax	4		购买时额外收取、与具体成本无关的费用
 fuck-all	10	'fʌk'ɔ:l	n. 丝毫没有，什么也没有
-fucked	9	fʌkt	a. 受骗的
+fucked	4	fʌkt	a. 受骗的
 fucked-up	10	'fʌkt'ʌp	混乱的
 fucker	7	'fʌkә	n. 笨蛋, 傻瓜
-fuckers	10	ˈfʌkəz	n. 傻瓜, 笨蛋( fucker的复数形式 )
+fuckers	7	ˈfʌkəz	n. 傻瓜, 笨蛋( fucker的复数形式 )	n. 笨蛋, 傻瓜
 fucking	3	'fʌkiŋ	a. 该死的, 难完成的, 难做的, 低劣的, 讨厌的, 丑恶的, 混乱的, 乱糟糟的
 fucking hell mate	3		表示愤怒或挫折的英式粗口感叹语
 fuckup	10	'fʌkʌp	n. [俚语、鄙俗语]；一团糟；做得一团糟的事(或活)；大错误
@@ -7990,9 +7990,9 @@ fuddles	10	ˈfʌdlz	v. 灌醉( fuddle的第三人称单数 ); 使迷糊; 使烂�
 fuddling	10	ˈfʌdlɪŋ	v. 灌醉( fuddle的现在分词 ); 使迷糊; 使烂醉; 狂饮
 fuddy-duddy	10	'fʌdi,dʌdi	n. 自命不凡的人, 唠叨的人, 守旧者
 fudge	6	fʌdʒ	n. 虚构的故事, 谎言, 胡说	interj. 胡说八道	vi. 蒙混, 做傻事	vt. 粗制滥造, 捏造, 逃避职责
-fudged	10	fʌdʒd	v. 搪塞( fudge的过去式和过去分词 ); 篡改; 含混其词; 回避
-fudges	10	fʌdʒz	n. 乳脂（巧克力）软糖( fudge的名词复数 ); 敷衍, 装模作样（没有真正解决问题）	v. 搪塞( fudge的第三人称单数 ); 篡改; 含混其词; 回避
-fudging	9	fʌdʒɪŋ	v. 搪塞( fudge的现在分词 ); 篡改; 含混其词; 回避
+fudged	6	fʌdʒd	v. 搪塞( fudge的过去式和过去分词 ); 篡改; 含混其词; 回避
+fudges	6	fʌdʒz	n. 乳脂（巧克力）软糖( fudge的名词复数 ); 敷衍, 装模作样（没有真正解决问题）	v. 搪塞( fudge的第三人称单数 ); 篡改; 含混其词; 回避
+fudging	6	fʌdʒɪŋ	v. 搪塞( fudge的现在分词 ); 篡改; 含混其词; 回避
 fuds	10	fʌdz	(=fuddles)(梳理机)落棉, 落毛
 fuego	9		n. 富果（汽车品牌）
 fuehrer	9		n. 元首（德国）
@@ -8011,8 +8011,8 @@ fueled	8		v. 加燃料（fuel的过去分词）
 fueler	10	fju:əl:ɜ	供油船
 fueling	9		[化] 加燃料; 加油; 燃料转注
 fuelizer	10	'fjuәlaizә	燃料加热装置
-fuelled	10	'fjuːəld	a. （以…）作为燃料的
-fuels	10	fjuәlz	n. 燃料, 供给燃料（fuel 复数形式）
+fuelled	2	'fjuːəld	a. （以…）作为燃料的
+fuels	2	fjuәlz	n. 燃料, 供给燃料（fuel 复数形式）
 fuelwood	8	f'ju:əlwʊd	薪材, 薪炭材
 fuff	10	fʌf	一阵, 突然一阵
 fug	9	fʌg	n. 闷浊空气	vi. 呆在闷室中	vt. 使闷热
@@ -8030,14 +8030,14 @@ fugin	10	'fju:dʒin	河豚毒
 fugio	10	f'ju:dʒi:əʊ	n. 福吉欧（由美国首次审定发行的一种铜币）
 fugitive	5	'fju:dʒitiv	a. 逃亡的, 短暂的, 难捉摸的	n. 逃亡者, 亡命者, 难捕捉之物
 fugitiveness	10	f'ju:dʒətɪvnəs	易逝性, 不耐久性, 不稳定性
-fugitives	10	'fjʊdʒətɪv	n. 亡命者, 逃命者( fugitive的复数形式 )
+fugitives	5	'fjʊdʒətɪv	n. 亡命者, 逃命者( fugitive的复数形式 )
 fugitometer	10	,fju:^i'tɔmi:tә	染料试验计, 褪色度试验, 耐晒牢度试验仪
 fugle	10	'fju:gl	vi. 做向导, 做指导人
 fugleman	10	'fju:glmæn	n. 向导, 指导者, 示范的人
 fugs	10	fʌɡz	n. 室内的闷浊空气( fug的名词复数 )
 fugu	10	'fu:gu:	n. 河豚
 fugue	7	fju:g	n. 赋格曲, 神游	v. 谱赋格曲
-fugues	10	fju:ɡz	n. 赋格曲, 朦胧状态, 记忆丧失症( fugue的复数形式 )
+fugues	7	fju:ɡz	n. 赋格曲, 朦胧状态, 记忆丧失症( fugue的复数形式 )
 fuguism	10	'fju:^i,zәm	河豚中毒
 fuguist	10	fju:'ɡɪst	n. 赋格曲之作曲家
 fugutoxin	10	,fu:^u:'tɔksin	(=fugin)河豚毒素
@@ -8062,12 +8062,12 @@ fulfil oneself as	5		发挥…才能,担当…重任
 fulfil the quota	4		完成定额
 fulfill	4	ful'fil	vt. 实践, 履行, 实行, 完成, 结束, 满足	[法] 履行, 完成, 达到
 fulfill oneself	5		完全实现自己的抱负
-fulfilled	7	fʊlˈfɪld	a. 满足的, 个人志向得以实现的	v. 满足( fulfil的过去式和过去分词 ); 执行; 尽到; 应验
-fulfilling	7		a. 能实现个人抱负的；令人高兴的；令人满意的
+fulfilled	3	fʊlˈfɪld	a. 满足的, 个人志向得以实现的	v. 满足( fulfil的过去式和过去分词 ); 执行; 尽到; 应验
+fulfilling	3		a. 能实现个人抱负的；令人高兴的；令人满意的
 fulfillment	5	ful'filmәnt	n. 履行, 结束, 完成, 实现, 满意, 称心
-fulfills	10	fulˈfilz	v. 履行（诺言等）( fulfill的第三人称单数 ); 执行（命令等）; 达到（目的）; 使结束
+fulfills	4	fulˈfilz	v. 履行（诺言等）( fulfill的第三人称单数 ); 执行（命令等）; 达到（目的）; 使结束
 fulfilment	5		n. 履行, 结束, 完成, 实现, 满意, 称心	[法] 履行, 实现, 完成
-fulfils	10	fulˈfilz	v. 满足( fulfil的第三人称单数 ); 执行; 尽到; 应验
+fulfils	3	fulˈfilz	v. 满足( fulfil的第三人称单数 ); 执行; 尽到; 应验
 fulford	9		n. (Fulford)人名；(德、英)富尔福德
 fulgent	10	'fʌldʒәnt	a. 光辉的, 灿烂的
 fulgerize	10	'fʌl^әraiz	(=fulgurize)电灼
@@ -8088,7 +8088,7 @@ fuligonin	10	fju:'lai^әnin	烟垢粘液菌素
 full	1	ful	n. 全部, 完整	a. 充满的, 完全的, 丰富的, 完美的, 丰满的, 详尽的	adv. 完全地, 整整, 十分	vt. 把(衣服等)缝得宽松, 漂洗
 full and by	1		扯满篷
 full board	1	ful bɔ:d	全膳; 包膳宿
-full bore	4	ful bɔ:	贯眼
+full bore	2	ful bɔ:	贯眼
 full complement	4		全船定员	全部船员
 full dress	2		礼服, 晚礼服
 full face	1	ful feis	n. 正面照片
@@ -8097,7 +8097,7 @@ full fling	4		鲁莽地,轻率地
 full forward	1		（站在进攻方得分线前的）大前锋
 full general	1		na. 四星上将
 full house	1	ful haus	三张相同和二张相同的牌
-full marks	4		n. （考试等中的）满分; 赞扬；赞誉
+full marks	2		n. （考试等中的）满分; 赞扬；赞誉
 full measure	1	ful ˈmeʒə	通栏排
 full moon	3	ful mu:n	满月; 望月; 盈月; 月轮
 full of	1	ful ɔv	充满; 牣; 尽是
@@ -8151,7 +8151,7 @@ full-time	7		a. 全部时间的, 专任的
 fullback	7	'fulbæk	n. 后卫
 fullblown	10	'ful'bləun	成熟的；盛开的；张满的（等于full-blown）
 fulled	10	fʊl	a. 完全的, 完整的；满的, 充满的；丰富的；完美的；丰满的；详尽的	adv. 十分, 非常；完全地；整整	vt. 把衣服缝得宽大	n. 全部；完整
-fuller	7	'fulә	n. 漂洗工, 套柄铁锤	[机] 半圆型锤
+fuller	1	'fulә	n. 漂洗工, 套柄铁锤	[机] 半圆型锤
 fullerene	8		[化] 富勒烯
 fulleries	10	'fuləri	n. 漂布工场
 fullerton	8	'fʊlətən	n. 富勒顿（美国加州）
@@ -8166,16 +8166,16 @@ fullpath	10	ˊfulpaːθ	完整路径
 fulls	10	fuls	(=beach ridge)滩脊
 fulltime	9	fu:ltaɪm	全职
 fully	2	'fuli	adv. 十分地, 完全地, 充分地
-fully paid	4		全部付讫
+fully paid	2		全部付讫
 fully-fledged	7		a. 成熟的, 训练有素的
 fulmar	8	'fulmә	n. [动]管鼻藿
 fulmargin	10	'fʌlmɑ:dʒin	银胶
 fulmenite	10	'fʌlmәnait	俘门炸药, 福明那特
 fulminant	9	'fʌlminәnt	a. 突然闪亮的, 轰响的, 爆炸的	[医] 暴发的
 fulminate	8	'fʌlmineit	vt. 使爆发, 以严词谴责	vi. 爆炸, 怒喝, 电闪	n. 雷酸盐, 烈性炸药
-fulminated	10	ˈfʊlməˌneɪtid	v. 强烈批评( fulminate的过去式和过去分词 )
-fulminates	10	ˈfʊlməˌneɪts	n. 强烈批评( fulminate的名词复数 )	v. 强烈批评( fulminate的第三人称单数 )
-fulminating	10	'fʌlmineitiŋ	a. 爆炸发光的, 暴发性的, 疾病暴发性的, 呵斥的, 起爆的
+fulminated	8	ˈfʊlməˌneɪtid	v. 强烈批评( fulminate的过去式和过去分词 )
+fulminates	8	ˈfʊlməˌneɪts	n. 强烈批评( fulminate的名词复数 )	v. 强烈批评( fulminate的第三人称单数 )
+fulminating	8	'fʌlmineitiŋ	a. 爆炸发光的, 暴发性的, 疾病暴发性的, 呵斥的, 起爆的
 fulmination	9	.fʌlmi'neiʃәn	n. 闪电, 爆鸣, 爆发	[化] 雷爆; 爆燃
 fulminatory	10	'fʌlminәtәri	a. 雷鸣的, 爆鸣的, 怒号的
 fulmine	10	'fʌlmin	v. 使爆发, 以严词责备
@@ -8217,11 +8217,11 @@ fumarophycine	10	,fju:mәrәu'fisain	蓝堇非辛
 fumatorium	10	,fju:mә'tɔ:riәm	n. (杀灭植物害虫等的) 密封熏蒸室,熏蒸消毒室
 fumatory	10	'fju:mәtәri	n. 烟薰室	a. 烟薰的
 fumble	5	'fʌmbl	n. 摸索, 笨拙的行动, 漏球	vt. 摸索, 乱摸, 笨拙的处理, 漏接(球)	vi. 摸索, 笨手笨脚, 漏球
-fumbled	9	ˈfʌmbld	v. （笨拙地）摸索或处理（某事物）( fumble的过去式和过去分词 ); 乱摸, 笨拙地弄; 使落下
-fumbles	10	ˈfʌmblz	n. 摸索, 笨拙的处理( fumble的名词复数 )	v. （笨拙地）摸索或处理（某事物）( fumble的第三人称单数 ); 乱摸, 笨拙地弄; 使落下
-fumbling	8	ˈfʌmblɪŋ	v. （笨拙地）摸索或处理（某事物）( fumble的现在分词 ); 乱摸, 笨拙地弄; 使落下
+fumbled	5	ˈfʌmbld	v. （笨拙地）摸索或处理（某事物）( fumble的过去式和过去分词 ); 乱摸, 笨拙地弄; 使落下
+fumbles	5	ˈfʌmblz	n. 摸索, 笨拙的处理( fumble的名词复数 )	v. （笨拙地）摸索或处理（某事物）( fumble的第三人称单数 ); 乱摸, 笨拙地弄; 使落下
+fumbling	5	ˈfʌmblɪŋ	v. （笨拙地）摸索或处理（某事物）( fumble的现在分词 ); 乱摸, 笨拙地弄; 使落下
 fume	5	fju:m	n. 臭气, 烟, 激怒	vt. 熏	vi. 冒烟
-fumed	10	fju:md	v. 愤怒( fume的过去式和过去分词 ); 大怒; 发怒; 冒烟
+fumed	5	fju:md	v. 愤怒( fume的过去式和过去分词 ); 大怒; 发怒; 冒烟
 fumeless	10	f'ju:mles	无烟的
 fumet	10	'fju:mit	n. 原汁
 fumid	10	'fju:mid	烟色的
@@ -8230,12 +8230,12 @@ fumigachlorin	10	,fju:mi^ә'klɔrin	刺烟氯菌素
 fumigacin	10	fju:'mi^әsin	(=helvolic acid)蜡黄酸, 烟曲霉酸
 fumigant	9	'fju:migәnt	n. 薰剂	[化] 熏蒸剂
 fumigate	8	'fju:migeit	vt. 熏制	[医] 熏烟
-fumigated	10	ˈfju:mɪˌgeɪtid	v. 用化学品熏（某物）消毒( fumigate的过去式和过去分词 )
-fumigates	10	ˈfju:mɪˌgeɪts	v. 用化学品熏（某物）消毒( fumigate的第三人称单数 )
+fumigated	8	ˈfju:mɪˌgeɪtid	v. 用化学品熏（某物）消毒( fumigate的过去式和过去分词 )
+fumigates	8	ˈfju:mɪˌgeɪts	v. 用化学品熏（某物）消毒( fumigate的第三人称单数 )
 fumigatin	10	'fju:mi^eitin	烟曲霉醌
-fumigating	10	'fju:mɪˌgeɪtɪŋ	v. 用化学品熏（某物）消毒( fumigate的现在分词 )
+fumigating	8	'fju:mɪˌgeɪtɪŋ	v. 用化学品熏（某物）消毒( fumigate的现在分词 )
 fumigation	8		n. 熏蒸(法), 焚香, 烟熏法	[化] 熏蒸作用; 熏蒸法; 烟熏法
-fuming	9		[医] 熏的, 熏蒸的
+fuming	5		[医] 熏的, 熏蒸的
 fumitory	10	'fu:mitәri	n. 蓝堇
 fumose	10	'fju:mәus	烟色的
 fumulus	10	'fju:mjulәs	n. 一层薄雾
@@ -8263,10 +8263,10 @@ functionalist	6	'fʌŋkʃәnәlist	n. 机能主义者
 functionality	6	,fʌŋkәʃә'næliti	[计] 功能性, 泛函性	[化] 官能度
 functionalize	10	'fʌŋkʃәnәlaiz	vt.<美>使职能化,根据工作人员特定职能分派(工作)
 functionally	6		adv. 官能, 有功能, 职务, 机能, 在起作用, 从使用/实用的观点设计, 函数	[计] 功能地
-functionaries	10	ˈfʌŋkʃəˌneri:z	n. <贬>公职人员, 官员( functionary的名词复数 )
+functionaries	7	ˈfʌŋkʃəˌneri:z	n. <贬>公职人员, 官员( functionary的名词复数 )
 functionary	7	'fʌŋkʃәnәri	n. 职员, 负责人员, 官员	a. 机能的, 作用的, 职务的
 functionate	10	'fʌŋkʃәneit	n. 官能, 功能, 作用, 职责, 典礼, 仪式, [数]函数
-functioning	5	'fʌŋkʃәniŋ	n. 运行, 运作；功能；机能；起酌（function的动名词）
+functioning	1	'fʌŋkʃәniŋ	n. 运行, 运作；功能；机能；起酌（function的动名词）
 functionless	9		无功能的
 functor	10	'fʌŋktә	n. 起功能作用的东西, 函子, 功能词
 fund	1	fʌnd	n. 基金, 资金, 存款, 财源, 贮藏	vt. 提供资金, 积累
@@ -8281,20 +8281,20 @@ fundamental force	3		基本力（宇宙万物所具有的特性, 包括引力和
 fundamental quantity	3	ˌfʌndəˈmentəl ˈkwɔntiti	基本量
 fundamentalism	6	.fʌndә'mentәlizm	n. 基要主义
 fundamentalist	5	.fʌndә'mentәlist	n. 基要主义者
-fundamentalists	10	ˌfʌndəˈmentlˌɪzəmz	n. <宗>原教旨主义( fundamentalism的复数形式 )
+fundamentalists	5	ˌfʌndəˈmentlˌɪzəmz	n. <宗>原教旨主义( fundamentalism的复数形式 )
 fundamentality	10	.fʌndәmen'tæliti	n. 基本性, 根本, 根本原理
 fundamentally	4	fʌndә'mentәli	adv. 基础, 首要, 主要, 十分重要, 基本, 根本, 原始, 基频, 基音, 基谐波
-fundamentals	9		n. 基本面；基本原理（fundamental的复数）
+fundamentals	3		n. 基本面；基本原理（fundamental的复数）
 fundamentum	10	,fʌndә'mentәm	基本法则
 fundatrigenia	10	fʌn,deitrә'dʒi:niә	(蚜虫)干雌
-funded	5		a. 成为有固定利息的长期借款的	[法] 提供资金的, 有固定利息的, 长期借款的
+funded	1		a. 成为有固定利息的长期借款的	[法] 提供资金的, 有固定利息的, 长期借款的
 funder	7	ˈfʌndə(r)	n. 投资者
 fundholder	7	'fʌndhәuldә	n. 公债所有者	[法] 公债持有人, 证券持有人
 fundholding	7		费用负责制（英国政府发给全科医生支付某些医院服务费用的制度）
 fundi	10	'fʌndai	n. (东非和南非用语)匠人,手艺人,专家
 fundic	8	'fʌndik	[医] 底的, 基底的
 fundies	10	'fʌndɪz	abbr. fundamentalists 基本性，根本，重要性
-funding	3	'fʌndiŋ	[经] 债务转期
+funding	1	'fʌndiŋ	[经] 债务转期
 fundo	10	'fʌndәu	(智利大农业的)地产或庄园
 fundoplication	10	fʌn'dɒplɪkeɪʃn	胃底折叠术
 fundraise	9	'fʌnd,reiz	n. 募捐
@@ -8312,25 +8312,25 @@ funeral march	3	ˈfju:nərəl mɑ:tʃ	葬礼进行曲
 funeral parlor	4	ˈfju:nərəl ˈpɑ:lə	n. 殡仪馆
 funeral parlour	5	ˈfju:nərəl ˈpɑ:lə	n. <美>殡仪馆
 funeral procession	4		送葬队伍
-funerals	10	ˈfju:nərəlz	n. 葬礼, 丧礼( funeral的复数形式 )
+funerals	3	ˈfju:nərəlz	n. 葬礼, 丧礼( funeral的复数形式 )
 funerary	7	'fju:nәrәri	a. 葬礼的, 埋葬的
 funereal	8	fju:'niәriәl	a. 送葬的, 适合葬礼的, 悲哀的
 funest	10	'fʌnɪst	a. 凶恶的, 致命的
 funfair	8		n. 游乐园, 游乐场
-funfairs	10	ˈfʌnfeəz	n. 游乐场( funfair的复数形式 )
+funfairs	8	ˈfʌnfeəz	n. 游乐场( funfair的复数形式 )	n. 游乐园, 游乐场
 fungaceous	10	fʌŋ'^eiʃәs	真菌状的, 似真菌的
 fungal	6	'fʌŋ^әl	a. 真菌, 突然发生而迅速生长的东西, 真菌类植物, 海绵肿, 真菌类病害	[医] 真菌的, 霉菌的
 fungales	10	,fʌŋ'^eilz	真菌共生者
 fungate	10	'fʌn^eit	霉菌状生长
 fungemia	10	fʌn'dʒi:miә	真菌血症
-fungi	8	'fʌndʒai, 'fʌŋ^ai	pl. 真菌, 突然发生而迅速生长的东西	[医] 真菌, 霉菌, 蕈, 海绵肿
+fungi	5	'fʌndʒai, 'fʌŋ^ai	pl. 真菌, 突然发生而迅速生长的东西	[医] 真菌, 霉菌, 蕈, 海绵肿
 fungible	8	'fʌndʒibl	a. 可取代的, 代替的	n. 代替物
 fungibles	10	'fʌndʒɪbl	a. 代替的；可取代的	n. 代替物
 fungic	10	'fʌndʒik	霉菌的
 fungichromin	10	,fʌndʒi'krɔmin	制霉色基素
 fungicidal	10	.fʌndʒi'saidl	a. 杀真菌的	[医] 杀真菌的, 杀霉菌的
 fungicide	7	'fʌndʒisaid	n. 杀真菌剂	[化] 杀菌剂; 防霉剂
-fungicides	10	'fʌndʒɪsaɪdʒ	n. 杀真菌剂( fungicide的复数形式 )
+fungicides	7	'fʌndʒɪsaɪdʒ	n. 杀真菌剂( fungicide的复数形式 )
 fungid	10	'fʌndʒid	石芝
 fungiform	10	'fʌndʒifɒ:m	a. 真菌状的	[医] 真菌样的, 蕈状的
 fungimycin	10	fʌndʒi'maisin	真菌霉素
@@ -8367,19 +8367,19 @@ funiculus	10	fju(:)'nikjulәs	n. 索, 精索, 脐带	[医] 索, 精索, 脐带
 funiferine	10	'fju:nifәri:n	索状碱
 funis	10	'fju:nis	拟气管棍
 funk	6	fʌŋk	n. 怯懦, 恐惧, 臭味	vt. 畏缩, 害怕, 使闻到臭味	vi. 惊恐, 发出臭味
-funked	10	'fʌŋkt	a. 发霉的	v. （因恐惧）避开（某事物）( funk的过去式和过去分词 )
-funkier	10	ˈfʌŋki:ə	a. 时髦的( funky的比较级 ); 有臭味的; 节奏强适宜跳舞的; 激起情感的
+funked	6	'fʌŋkt	a. 发霉的	v. （因恐惧）避开（某事物）( funk的过去式和过去分词 )
+funkier	5	ˈfʌŋki:ə	a. 时髦的( funky的比较级 ); 有臭味的; 节奏强适宜跳舞的; 激起情感的
 funkiness	10	'fʌŋkɪnɪs	n. [美国俚语]；好；极好；绝妙；时髦
-funking	10	fʌŋkɪŋ	v. （因恐惧）避开（某事物）( funk的现在分词 )
-funks	10	fʌŋks	n. 惊惶( funk的名词复数 ); 恐惧; 懦夫; 乡土爵士乐	v. （因恐惧）避开（某事物）( funk的第三人称单数 )
+funking	6	fʌŋkɪŋ	v. （因恐惧）避开（某事物）( funk的现在分词 )
+funks	6	fʌŋks	n. 惊惶( funk的名词复数 ); 恐惧; 懦夫; 乡土爵士乐	v. （因恐惧）避开（某事物）( funk的第三人称单数 )
 funky	5	'fʌŋki	a. 畏缩的, 怯懦的, 恶臭的
 funnel	5	'fʌnl	n. 漏斗, 漏斗状的东西, 烟囱	[化] 漏斗
 funnel-shaped	10	'fʌnlʃ'eɪpt	a. 漏斗形的; 漏斗状
 funnelform	10	'fʌnәlfɔ:m	a. 漏斗状的
-funnelling	10	'fʌnnelɪŋ	v. 倾销( funnel的现在分词 )
-funnels	10	ˈfʌnəlz	n. 漏斗( funnel的名词复数 ); （轮船, 火车等的）烟囱	v. 倾销( funnel的第三人称单数 )
+funnelling	5	'fʌnnelɪŋ	v. 倾销( funnel的现在分词 )	n. 漏斗, 漏斗状的东西, 烟囱	[化] 漏斗
+funnels	5	ˈfʌnəlz	n. 漏斗( funnel的名词复数 ); （轮船, 火车等的）烟囱	v. 倾销( funnel的第三人称单数 )
 funnest	9		滑稽的（fun的最高级）
-funnies	10	ˈfʌniz	n. 连环图画, 报上登载连环图画的版面; 滑稽的( funny的名词复数 ); 可疑的; 疯疯癫癫的; 稀奇的
+funnies	2	ˈfʌniz	n. 连环图画, 报上登载连环图画的版面; 滑稽的( funny的名词复数 ); 可疑的; 疯疯癫癫的; 稀奇的
 funnily	7	'fʌnili	adv. 滑稽可笑地
 funniment	10	'fʌnimәnt	n. 滑稽动作, 笑谈
 funniosity	10	,fʌni'ɔsәti	n. <谑>滑稽, 可笑的事
@@ -8435,10 +8435,10 @@ furball	9	'fə:bɔ:l	n. (长在动物喉头上的)柔毛球；粘在羊毛织物
 furbearer	10	'f\\\\:,beәrә(r)	n. 长毛皮的动物(尤指其毛皮具有商业价值者)
 furbelow	10	'fә:bilәu	n. 褶子, 俗气的装饰, 边饰, 裙饰
 furbish	8	'fә:biʃ	vt. 擦亮, 研磨, 磨光
-furbished	10	ˈfɜ:bɪʃt	v. 改进, 擦亮, 更新( furbish的过去式和过去分词 )
+furbished	8	ˈfɜ:bɪʃt	v. 改进, 擦亮, 更新( furbish的过去式和过去分词 )
 furbisher	10	'fɜ:bɪʃər	抛光工, 磨工
-furbishes	10	ˈfɜ:bɪʃiz	v. 改进, 擦亮, 更新( furbish的第三人称单数 )
-furbishing	10	'fɜ:bɪʃɪŋ	v. 改进, 擦亮, 更新( furbish的现在分词 )
+furbishes	8	ˈfɜ:bɪʃiz	v. 改进, 擦亮, 更新( furbish的第三人称单数 )
+furbishing	8	'fɜ:bɪʃɪŋ	v. 改进, 擦亮, 更新( furbish的现在分词 )
 furby	8		n. (Furby)人名；(法)菲尔比；(英)弗比
 furcal	10	'fә:kәl	a. 开叉的, 开叉形状的
 furcarbanide	10	fә:'kɑ:bәnaid	二甲基苯基呋喃羧酰胺
@@ -8469,7 +8469,7 @@ furfurol	10	'fә:fәrɔl	(=furfural)糠醛
 furfuryladenine	10	fә:fjuri'lædini:n	呋喃甲基腺嘌呤, 激动素
 furfurylidene	10	fә:fә'rili,di:n	亚糠基, 呋喃亚甲基
 furidazol	10	fjuәri'dæzɔl	麦穗宁
-furies	10	'fjuәriz	n. 复仇女神三姐妹（希腊神话中的形象）
+furies	4	'fjuәriz	n. 复仇女神三姐妹（希腊神话中的形象）
 furil	10	'fju:ril	糠偶酰, 联糠酰
 furioso	10	'fjuri,әusәu	a. 演奏得很有力的	adv. 强有力地
 furious	4	'fjuәriәs	a. 狂怒的, 激烈的, 吵闹的
@@ -8477,32 +8477,32 @@ furiously	5		adv. 狂暴地；猛烈地
 furiousness	10	ˊfjuәriәsnis	n. 狂暴;勐然
 furison	10	'fju:rәsәn	打火刀
 furl	8	fә:l	vt. 卷收, 叠, 收拢	vi. 卷起, 收拢	n. 卷收, 卷起, 卷起的方式
-furled	9	fə:ld	v. 卷收( furl的过去式和过去分词 ); 叠; 卷起; 收拢
-furling	10	fə:lɪŋ	v. 卷收( furl的现在分词 ); 叠; 卷起; 收拢
+furled	8	fə:ld	v. 卷收( furl的过去式和过去分词 ); 叠; 卷起; 收拢
+furling	8	fə:lɪŋ	v. 卷收( furl的现在分词 ); 叠; 卷起; 收拢
 furlong	7	'fә:lɒŋ	n. 弗隆(英国长度单位)
-furlongs	10	ˈfə:lɔŋz	n. 弗隆, 浪（相当于0。2公里）( furlong的复数形式 )
+furlongs	7	ˈfə:lɔŋz	n. 弗隆, 浪（相当于0。2公里）( furlong的复数形式 )
 furlough	7	'fә:lәu	n. 休假, 放假, 暂时解雇	vt. 准假, (暂时)解雇
-furloughed	10	ˈfɜ:ləʊd	v. 准…休假( furlough的过去式和过去分词 )
-furloughing	10	ˈfɜ:ləʊɪŋ	v. 准…休假( furlough的现在分词 )
-furloughs	10	ˈfɜ:ləʊz	n. （军队的）休假( furlough的名词复数 )	v. 准…休假( furlough的第三人称单数 )
-furls	10	fə:lz	n. 卷收, 卷起之物, 卷起( furl的名词复数 )	v. 卷收( furl的第三人称单数 ); 叠; 卷起; 收拢
+furloughed	7	ˈfɜ:ləʊd	v. 准…休假( furlough的过去式和过去分词 )
+furloughing	7	ˈfɜ:ləʊɪŋ	v. 准…休假( furlough的现在分词 )	n. 休假, 放假, 暂时解雇	vt. 准假, (暂时)解雇
+furloughs	7	ˈfɜ:ləʊz	n. （军队的）休假( furlough的名词复数 )	v. 准…休假( furlough的第三人称单数 )
+furls	8	fə:lz	n. 卷收, 卷起之物, 卷起( furl的名词复数 )	v. 卷收( furl的第三人称单数 ); 叠; 卷起; 收拢
 furmetamid	10	fә:'metәmid	环己基甲氧基二甲基呋喃羧酰胺
 furmety	10	'fә:mәti, -mәn-	n. 牛奶麦粥
 furmint	10	'fә:mint	福尔明葡萄(法国酿酒用葡萄品种)
 furnace	5	'fә:nis	n. 火炉, 熔炉, 考验	vt. 在炉中烧
 furnaceman	10	fɜ:nɪs'mæn	n. 炉前工; 炉工
-furnaces	10	ˈfə:nisiz	n. 熔炉, 火炉( furnace的复数形式 )
+furnaces	5	ˈfə:nisiz	n. 熔炉, 火炉( furnace的复数形式 )
 furnacing	10	'fә:nisiŋ	用炉子处理, 用炉子加热(包括熔炼、焙烧、焙解等操作)
 furnacite	10	'fә:nә,sait	铬砷铜铅矿
 furnage	10	'fә:nidʒ	炉灶费, 烤面包税
 furness	7		n. (Furness)人名；(英)弗内斯
 furnish	4	'fә:niʃ	vt. 供给, 提供, 装设	[化] 供应; 供给; 配料
 furnish accommodation to	4		为…提供贷款
-furnished	6		a. 家具, 有家具的
+furnished	4		a. 家具, 有家具的
 furnisher	9	'fә:niʃә	n. 供给者, 家具商
-furnishes	10	ˈfə:niʃiz	v. 陈设, 布置( furnish的第三人称单数 ); 提供
-furnishing	5	'fә:niʃiŋ	n. 家具, 服饰品, 陈设品, 设备
-furnishings	5	'fә:niʃiŋz	n. 家具；供应；穿戴用品（furnishing的复数）
+furnishes	4	ˈfə:niʃiz	v. 陈设, 布置( furnish的第三人称单数 ); 提供
+furnishing	4	'fә:niʃiŋ	n. 家具, 服饰品, 陈设品, 设备
+furnishings	4	'fә:niʃiŋz	n. 家具；供应；穿戴用品（furnishing的复数）
 furnishment	10	'fɜ:nɪʃmənt	n. 装备, 装置
 furniture	3	'fәnitʃә	n. 家具, 帆具
 furniture beetle	5	ˈfə:nitʃə ˈbi:tl	窃蠹
@@ -8522,31 +8522,31 @@ furostenediol	10	fjuәrә,steni'daiәul	呋甾烯二醇
 furoyl	10	'fjurәil	糠酰, 呋喃甲酰
 furphy	10	'f\\\\:fi	n. <澳俚>假报道,无稽之谈,谎言,谣传
 furr	10	'fɜ:	水垢
-furred	9	fә:d	a. 长着软毛的, 毛皮制的, 穿毛皮的	[医] 有苔的
-furrier	9	'fә:riә	n. 毛皮商, 毛皮衣制作工
-furriers	10	'fʌrɪəz	n. 皮货商, 毛皮裁缝( furrier的复数形式 )
+furred	4	fә:d	a. 长着软毛的, 毛皮制的, 穿毛皮的	[医] 有苔的
+furrier	6	'fә:riә	n. 毛皮商, 毛皮衣制作工
+furriers	6	'fʌrɪəz	n. 皮货商, 毛皮裁缝( furrier的复数形式 )
 furriery	10	'fә:riәri	n. 皮货业, 皮衣, 皮货商店
 furrin	10	'fʌrin	a. <谑><方>=foreign
 furriner	10	'fʌrinә(r)	n. <谑><方>=foreigner
 furriness	10	'fә:rinis	n. 似毛皮, 生水垢
-furring	10	'fә:riŋ	n. 毛皮, 水垢, 板条
+furring	4	'fә:riŋ	n. 毛皮, 水垢, 板条
 furrow	6	'fʌrәu	n. 犁沟, 车辙, 皱纹	vt. 犁, 耕, 弄绉	vi. 起波纹
-furrowed	8	'fʌrəʊd	v. 犁田, 开沟( furrow的过去式和过去分词 )
-furrowing	10	'fʌrəʊɪŋ	v. 犁田, 开沟( furrow的现在分词 )
-furrows	10	ˈfɜ:rəʊz	n. 犁沟( furrow的名词复数 ); （脸上的）皱纹	v. 犁田, 开沟( furrow的第三人称单数 )
+furrowed	6	'fʌrəʊd	v. 犁田, 开沟( furrow的过去式和过去分词 )
+furrowing	6	'fʌrəʊɪŋ	v. 犁田, 开沟( furrow的现在分词 )	n. 犁沟, 车辙, 皱纹	vt. 犁, 耕, 弄绉	vi. 起波纹
+furrows	6	ˈfɜ:rəʊz	n. 犁沟( furrow的名词复数 ); （脸上的）皱纹	v. 犁田, 开沟( furrow的第三人称单数 )
 furry	6	'fә:ri	a. 毛皮的, 盖着毛皮的, 似毛皮的
 further	1	'fә:ðә	a. 更远的, 此外的, 更多的	vt. 促进, 增进, 助长	adv. 更进一步地, 更远地, 此外
 further education	1	ˈfə:ðə ˌedju:ˈkeiʃən	n. 进修, 继续教育
 further on	1		再向前
 further to	1	ˈfə:ðə tu:	再加, 又及
 furtherance	7	'fә:ðәrәns	n. 助成, 促进, 援助的方法, 提供援助者
-furthered	10	ˈfə:ðəd	v. 促进( further的过去式和过去分词 ); 对…给予援助; 赞助; 增进
-furthering	10	ˈfə:ðərɪŋ	v. 促进( further的现在分词 ); 对…给予援助; 赞助; 增进
+furthered	1	ˈfə:ðəd	v. 促进( further的过去式和过去分词 ); 对…给予援助; 赞助; 增进
+furthering	1	ˈfə:ðərɪŋ	v. 促进( further的现在分词 ); 对…给予援助; 赞助; 增进
 furthermore	3	'fә:ðә'mɒ:	adv. 此外, 而且
 furthermost	10	'fә:ðәmәust	a. 最远方的, 最远的
-furthers	10	ˈfə:ðəz	v. 促进( further的第三人称单数 ); 对…给予援助; 赞助; 增进
+furthers	1	ˈfə:ðəz	v. 促进( further的第三人称单数 ); 对…给予援助; 赞助; 增进
 furthersome	10	'fә:ðәsәm	a. 有利的
-furthest	7	'fә:ðist	a. 最远的, 最遥远的	adv. 最远, 最大, 最
+furthest	1	'fә:ðist	a. 最远的, 最遥远的	adv. 最远, 最大, 最
 furtive	7	'fә:tiv	a. 秘密的, 隐密的, 偷偷摸摸的
 furtively	7	'fɜ:tɪvlɪ	adv. 偷偷地, 秘密地
 furtiveness	9	'fə:tivnis	n. 偷偷摸摸, 鬼鬼祟祟
@@ -8580,12 +8580,12 @@ fuscomycin	10	,fʌskә'maisin	褐霉素
 fuscous	10	'fʌskәs	a. 暗褐色的, 黑棕色的
 fuse	5	fju:z	n. 保险丝, 导火线	v. 熔化, 融合
 fuse-box	10	f'ju:zb'ɒks	闸盒
-fused	8	fju:zd	a. 熔化的, 熔凝的
+fused	5	fju:zd	a. 熔化的, 熔凝的
 fusee	10	fju:'zi:	n. 耐风火柴, 引信	[机] 螺椎形蜗轮
 fusel	10	'fju:zәl	n. 杂醇(油)
 fuselage	6	'fju:zilɑ:dʒ	n. 机身
-fuselages	10	f'ju:zəlɑ:ʒɪz	n. <空>（飞机的）机身( fuselage的复数形式 )
-fuses	10	fju:ziz	n. 保险丝( fuse的名词复数 ); 导火线; 引信
+fuselages	6	f'ju:zəlɑ:ʒɪz	n. <空>（飞机的）机身( fuselage的复数形式 )
+fuses	5	fju:ziz	n. 保险丝( fuse的名词复数 ); 导火线; 引信
 fusibility	10	.fju:zi'biliti	n. 熔性, 熔度	[电] 熔性
 fusible	10	'fju:zibl	a. 熔解的, 可熔的	[医] 可熔的
 fusidin	10	'fju:sidin	(=fusidic acid)梭链孢酸
@@ -8596,11 +8596,11 @@ fusileer	10	fju:saɪ'lər	n. （英国的）燧发枪团士兵
 fusilier	9	,fju:zi'liə	n. 燧发枪手	n. (Fusilier)人名；(法)菲西利耶
 fusiliers	8	,fju:zi'liə	n. (旧时的)燧发枪手, 明火枪手；[英国英语][Fusiliers]燧发枪团, 明火枪团
 fusillade	8	.fju:zi'leid	n. 枪炮的齐射, 以连续齐发的炮火攻击, 猛射	vt. 齐射
-fusilladed	10	ˈfju:səˌlɑ:did	v. 一齐射击, 快速连续射击, （批评等）连续猛烈的迸发( fusillade的过去式和过去分词 )
-fusillades	10	ˈfju:səˌlɑ:dz	n. 一齐射击, 快速连续射击, （批评等）连续猛烈的迸发( fusillade的名词复数 )	v. 一齐射击, 快速连续射击, （批评等）连续猛烈的迸发( fusillade的第三人称单数 )
-fusillading	10	ˈfju:səˌlɑ:dɪŋ	v. 一齐射击, 快速连续射击, （批评等）连续猛烈的迸发( fusillade的现在分词 )
+fusilladed	8	ˈfju:səˌlɑ:did	v. 一齐射击, 快速连续射击, （批评等）连续猛烈的迸发( fusillade的过去式和过去分词 )
+fusillades	8	ˈfju:səˌlɑ:dz	n. 一齐射击, 快速连续射击, （批评等）连续猛烈的迸发( fusillade的名词复数 )	v. 一齐射击, 快速连续射击, （批评等）连续猛烈的迸发( fusillade的第三人称单数 )
+fusillading	8	ˈfju:səˌlɑ:dɪŋ	v. 一齐射击, 快速连续射击, （批评等）连续猛烈的迸发( fusillade的现在分词 )
 fusimotor	10	'fju:zimәjtә(r)	a. [生理]肌梭运动神经的
-fusing	9	'fju:ziŋ	[计] 熔断, 熔化, 定影
+fusing	5	'fju:ziŋ	[计] 熔断, 熔化, 定影
 fusinization	10	,fju:zini'zeiʃәn	丝炭化
 fusion	4	'fju:ʒәn	n. 熔合物, 结合, 熔合	[化] 熔融; 熔化; 聚变
 fusion administration	4		联合政府
@@ -8609,7 +8609,7 @@ fusion cuisine	4		无国界的融合菜肴；世界料理
 fusional	10	'fju:ʒәnәl	a. 熔化的,熔解的, 熔合的
 fusionism	10	'fju:ʒәnizәm	n. 联合主义, 联合论
 fusionist	10	'fju:ʒәnist	联合主义论者	a. 联合论(者), 联合主义(者)的
-fusions	10	ˈfju:ʒənz	n. 熔合( fusion的复数形式 ); 核聚变; 联合; 合并
+fusions	4	ˈfju:ʒənz	n. 熔合( fusion的复数形式 ); 核聚变; 联合; 合并
 fusisporous	10	,fju:zi'spɔ:rәs	具纺锤形孢子的
 fusit	10	'fju:zit	丝炭, 乌煤
 fusite	10	'fju:zait	丝炭型
@@ -8626,12 +8626,12 @@ fuss up	4		打扮,装饰
 fuss with	4		过分讲究
 fuss-budget	10	'fʌsbʌdʒət	n. 大惊小怪的人
 fussbudget	9	'fʌsbʌdʒit	n. 大惊小怪的人
-fussed	9	fʌst	a. 关心的; 在意的
-fusses	10	fʌsiz	n. 忙乱( fuss的名词复数 ); 抱怨; 焦急	v. 小题大做, 大惊小怪( fuss的第三人称单数 ); 烦恼, 激动（尤指对小事）; 瞎忙一气, 过分关心
-fussier	10	'fʌsɪər	a. 瞎忙的( fussy的比较级 ); 紧张不安的; 过分琐碎的; 装饰太多的
+fussed	4	fʌst	a. 关心的; 在意的
+fusses	4	fʌsiz	n. 忙乱( fuss的名词复数 ); 抱怨; 焦急	v. 小题大做, 大惊小怪( fuss的第三人称单数 ); 烦恼, 激动（尤指对小事）; 瞎忙一气, 过分关心
+fussier	6	'fʌsɪər	a. 瞎忙的( fussy的比较级 ); 紧张不安的; 过分琐碎的; 装饰太多的
 fussily	9	'fʌsili	adv. 无事空扰地, 小题大做地, 大惊小怪地
 fussiness	9		[医]易激怒
-fussing	10	fʌsɪŋ	v. 小题大做, 大惊小怪( fuss的现在分词 ); 烦恼, 激动（尤指对小事）; 瞎忙一气, 过分关心
+fussing	4	fʌsɪŋ	v. 小题大做, 大惊小怪( fuss的现在分词 ); 烦恼, 激动（尤指对小事）; 瞎忙一气, 过分关心
 fussock	10	'fʌsәk	n. 肥胖而高大的女人
 fusspot	10	'fʌspɒt	n. 小题大做者, 吹毛求疵的人
 fusspots	10	'fʌspɒt	n. 吹毛求疵的人；小题大做者	vi. 唠叨；寻衅找事
@@ -8686,7 +8686,7 @@ futurist	7	'fju:tʃәrist	n. 未来派画家, 未来主义者
 futuristic	6	.fju:tʃә'ristik	a. 未来派的
 futuristically	10	,fju:tʃə'ristikəli	adv. 在将来, 在未来
 futuristics	10	,fju:tʃə'ristiks	n. [复数, 动词用单数]未来学
-futurities	10	fjuˈtjuəritiz	n. 未来( futurity的名词复数 ); 未来的事
+futurities	9	fjuˈtjuəritiz	n. 未来( futurity的名词复数 ); 未来的事
 futurity	9	fju:'tjuәriti	n. 将来, 未来, 未来的事, 远景
 futurize	10	f'ju:təraɪz	vt.&vi. 根据对未来发展的预测制订（或实施）（计划等）; 使显得现代化和标新立异
 futurological	10	fjuːtʃərə'lɒdʒɪkəl	a. 未来学的, 科技预测的
@@ -8704,7 +8704,7 @@ fuzzbuster	10	'fʌz,bʌstә(r)	n. <美俚>(用以对付警方测速雷达的)挫
 fuzzbuzz	10	'fʌzbʌz	n. <美俚>忙乱,喧闹
 fuzzed	10	fʌzd	v. 绒毛, 轻柔的物质( fuzz的过去式和过去分词 ); 竖起来的短细的毛发
 fuzzes	10	fʌziz	n. 绒毛，轻柔的物质( fuzz的名词复数 ); 竖起来的短细的毛发	v. 绒毛，轻柔的物质( fuzz的第三人称单数 ); 竖起来的短细的毛发
-fuzzier	10	ˈfʌzi:ə	a. 模糊的( fuzzy的比较级 ); 绒毛般的; 糊涂的; 紧鬈的
+fuzzier	5	ˈfʌzi:ə	a. 模糊的( fuzzy的比较级 ); 绒毛般的; 糊涂的; 紧鬈的
 fuzzily	9	'fʌzili	adv. 模糊不清地, 不明确地；绒毛般地, 毛茸茸地
 fuzziness	8		[计] 模糊度, 模糊性
 fuzznuts	10	'fʌznʌts	[复]n.[用作单]<美俚>讨厌鬼,小子

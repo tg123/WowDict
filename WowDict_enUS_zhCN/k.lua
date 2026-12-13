@@ -81,7 +81,7 @@ kaldor	9		n. (Kaldor)人名；(英、罗)卡尔多
 kale	7	keil	n. 无头甘蓝类, 甘蓝菜, 蔬菜	[医] 羽衣甘蓝
 kaleidophone	10	kә'laidәfәun	n. 发音体振动显像仪
 kaleidoscope	7	kә'laidәskәup	n. 万花筒
-kaleidoscopes	10	kəˈlaɪdəˌskəʊps	n. 万花筒( kaleidoscope的复数形式 ); 千变万化, 瞬息万变
+kaleidoscopes	7	kəˈlaɪdəˌskəʊps	n. 万花筒( kaleidoscope的复数形式 ); 千变万化, 瞬息万变
 kaleidoscopic	8	kә,laidә'skɔpik	a. 万花筒似的, 千变万化的
 kalemia	10	kæ'li:mjə	血钾过多
 kalendar	10	'kælәndә	时间表,日历
@@ -171,7 +171,7 @@ kang	9	kɑ:ŋ	n. （汉）炕
 kanga	9	kɑ:ŋɡɔ	n. 肯加女服（非洲女子裹身布）；袋鼠	n. (Kanga)人名；(日)菅雅 (姓)；(喀、刚(金)、刚)坎加
 kangaroo	6	.kæŋgә'ru:	n. 袋鼠	[医] 袋鼠(澳洲产)
 kangarooing	10	,kæŋ^ә'ru:iŋ	n. 猎袋鼠, 猎袋鼠之方法
-kangaroos	10	ˌkæŋgəˈru:z	n. <动>袋鼠( kangaroo的复数形式 )
+kangaroos	6	ˌkæŋgəˈru:z	n. <动>袋鼠( kangaroo的复数形式 )
 kanirin	10	'kænirin	氧化三甲胺
 kanji	8	'kɑ:ndʒi:	[计] 汉字
 kankrinite	10	'kæŋkrinait	钙霞石
@@ -414,7 +414,7 @@ kay	5	kei	n. 字母K, K字形物
 kayak	5	'kaiæk	n. 爱斯基摩人划子
 kayaker	7		n. （用帆布或塑料做的类似因纽特人独木舟的）小划艇(kayak的变形)
 kayaking	9		n. [体]皮艇运动
-kayaks	10	ˈkaɪˌæks	n. 爱斯基摩单人划子( kayak的复数形式 )
+kayaks	5	ˈkaɪˌæks	n. 爱斯基摩单人划子( kayak的复数形式 )
 kaye	7		n. 凯耶（姓氏）
 kayf	10	keif	n. <俚><谑> = café
 kayo	10	'kei'әu	n. 击倒	vt. 击倒
@@ -454,7 +454,7 @@ keating	6		n. 基廷（姓氏, 男子名）
 keaton	8		基顿（人名）
 keats	7	ki:ts	n. 济慈（英国诗人）
 kebab	8	kә'bɑ:b	n. 烤肉串配蔬菜
-kebabs	10	kəˈbɑ:bz	n. （印度）烤腌羊肉串, 肉串上的肉块( kebab的复数形式 )
+kebabs	8	kəˈbɑ:bz	n. （印度）烤腌羊肉串, 肉串上的肉块( kebab的复数形式 )
 kebbock	10	'kebɒk	n. <英><方>纯干酪; 一整块干酪
 kebbuck	10	'kebәk	n. <英方>纯干酪
 kebele	10	kә'beilei	n. (于1974年推翻Haile Selassie皇帝的埃塞俄比亚军人政府在乡镇与城市中建立的)自治街坊联合会
@@ -482,15 +482,15 @@ keelblock	10	'ki:lblɔk	n. 龙骨墩
 keelboat	9	'ki:lbәut	n. 龙骨式艇
 keelboatman	10	'ki:l,bәjtmәn	n. 平底货船之船员
 keele	8		n. (Keele)人名；(英)基尔
-keeled	10	ki:ld	a. 备有龙骨的
+keeled	7	ki:ld	a. 备有龙骨的
 keeler	9	'ki:lә(r)	n. (=keelman)驳船船员, 用来测量液体的容器
 keeley	9		姬莉（女子名）
 keelhaul	10	'ki:lhɒ:l	vt. 使爬进船底, 严责
-keeling	9		n. 防擦索	v. 给船装龙骨；倾覆（keel的ing形式）
+keeling	7		n. 防擦索	v. 给船装龙骨；倾覆（keel的ing形式）
 keelivine	10	'ki:livain	n. <苏格兰>铅笔
 keelless	10	'ki:llis	a. 无龙骨的, 无龙骨瓣的, 无龙骨突起的
 keelman	10	'ki:lmәn	n. 驳船船员
-keels	10	ki:lz	n. （船的）龙骨( keel的名词复数 )	v. 翻身, 倾覆( keel的第三人称单数 )
+keels	7	ki:lz	n. （船的）龙骨( keel的名词复数 )	v. 翻身, 倾覆( keel的第三人称单数 )
 keelson	10	'kelsn, ki:lsn	n. 内龙骨
 keelyvine	10	'ki:livain	n. <苏格兰>铅笔
 keen	3	ki:n	a. 锋利的, 敏锐的, 强烈的, 敏捷的, 热心的, 渴望的	n. 挽歌, 痛哭	v. 唱挽歌, 痛哭
@@ -499,19 +499,19 @@ keen-eyed	10	'ki:n'aɪd	a. 眼光尖锐的
 keen-sighted	10	'ki:ns'aɪtɪd	锐眼
 keenan	8		基南（人名）
 keene	9		n. 基恩（人名）；美好
-keened	10	ki:nd	v. （为死者）恸哭, 哀号( keen的过去式和过去分词 )
-keener	10	'ki:nә	n. 痛哭者
-keening	9	'ki:nɪŋ	n. 哭丧, 哀恸	v. （为死者）恸哭, 哀号( keen的现在分词 )
+keened	3	ki:nd	v. （为死者）恸哭, 哀号( keen的过去式和过去分词 )
+keener	3	'ki:nә	n. 痛哭者
+keening	3	'ki:nɪŋ	n. 哭丧, 哀恸	v. （为死者）恸哭, 哀号( keen的现在分词 )
 keenly	6	'ki:nli	adv. 锐利地, 敏捷地, 激烈地
 keenness	8	'ki:nnis	n. 锐利, 尖锐, 敏感
 keeno	10	'ki:nәj	n. 一种赌博
-keens	10	ki:nz	v. （为死者）恸哭, 哀号( keen的第三人称单数 )
+keens	3	ki:nz	v. （为死者）恸哭, 哀号( keen的第三人称单数 )
 keep	1	ki:p	n. 生计, 维持, 保持	vt. 保持, 保存, 遵守, 看守, 整理, 维持, 履行, 经营, 拘留, 记帐	vi. 保持, 继续不断
 keep a fast	2		守斋,禁食,斋戒
 keep a record	1		保持记录
 keep a secret	2		保守秘密
 keep a shop	1		做店主, 开店兼管店务
-keep a shot	2		做店主
+keep a shot	1		做店主
 keep a watch	1		守望, 值班, 放哨
 keep after	1		追踪,跟踪追击
 keep an agreement	1		遵守协议
@@ -590,7 +590,7 @@ keep still	1		保持不动
 keep straight on	2		一直走下去, 一直做下去
 keep stroke	3		有节奏地划桨
 keep tab on	4		记录, 监视
-keep terms with	2		与某人有交往,与某人保持友好关系
+keep terms with	1		与某人有交往,与某人保持友好关系
 keep the bed	1		卧床
 keep the field	1		继续作战, 继续比赛
 keep the house	1		居家不外出
@@ -611,11 +611,11 @@ keep with	1		把…和…放在一起,陪伴…
 keep with next	1		与下段同页
 keep-fit	7	ki:p fit	n. 体操
 keeper	4	'ki:pә	n. 监护人, 管理人, 看守人	[机] 保管人, 看守人, 保持片
-keepers	10	ˈki:pəz	n. 饲养员( keeper的复数形式 ); 保管人; 管理人; 负责人
+keepers	4	ˈki:pəz	n. 饲养员( keeper的复数形式 ); 保管人; 管理人; 负责人
 keepership	10	'ki:pəʃɪp	看守；看护；饲养员
-keeping	6	'ki:piŋ	n. 保管, 供养, 一致	[法] 保管, 保护, 管理
+keeping	1	'ki:piŋ	n. 保管, 供养, 一致	[法] 保管, 保护, 管理
 keepsake	7	'ki:pseik	n. 纪念品
-keepsakes	10	ˈki:pˌseɪks	n. 纪念品( keepsake的复数形式 )
+keepsakes	7	ˈki:pˌseɪks	n. 纪念品( keepsake的复数形式 )	n. 纪念品
 keester	10	'ki:stә(r)	n. (=keister) 手提皮箱, 屁股
 keeve	10	ki:v, kiv	n. (尤指酿酒,漂白用的)大桶, 洗矿桶
 keeved	10	ki:v	n. 大桶, 大盆；酿酒桶；漂白桶
@@ -631,7 +631,7 @@ kegeree	10	,kedʒә'ri:	n. (印度)鸡蛋葱豆饭,欧洲烩饭的一种
 kegger	9	'keɡə	n. 啤酒聚会
 kegler	10	'keglә	n. 打保龄球者
 kegling	10	'ke^liŋ	n. <美口>滚木球戏
-kegs	10	kegz	n. 小桶( keg的复数形式 )
+kegs	7	kegz	n. 小桶( keg的复数形式 )	n. 小桶
 kehoeite	10	'ki:әu,ait	土磷锌铝矿
 keighley	7		n. 基思利（姓氏、英国地名）
 keihauite	10	'kei,hau,ait	钇铈榍石
@@ -696,8 +696,8 @@ kenned	10	'kend	v. <苏格兰>知道( ken的过去式和过去分词 ); 懂得; 
 kennedy	4	'kenidi	n. 肯尼迪（姓氏, 美国第35任总统）
 kennel	5	'kenl	n. 狗舍, 狗屋, 阴沟	vt. 置于狗舍, 宿于狗舍	vi. 进狗窝
 kenneled	10	ˈkenəld	v. 狗窝( kennel的过去式和过去分词 ); 养狗场
-kennelled	10	ˈkenəld	v. 狗窝( kennel的过去式和过去分词 ); 养狗场
-kennelling	10	ˈkenəlɪŋ	v. 狗窝( kennel的第三人称单数 ); 养狗场; 狗窝( kennel的现在分词 ); 养狗场
+kennelled	5	ˈkenəld	v. 狗窝( kennel的过去式和过去分词 ); 养狗场
+kennelling	5	ˈkenəlɪŋ	v. 狗窝( kennel的第三人称单数 ); 养狗场; 狗窝( kennel的现在分词 ); 养狗场
 kennelman	10	'kenəlmәn	n. 养狗场主人, 养狗场管理员
 kennelmaster	10	'kenәl,mɑ:stә(r);-,mæs-	n. 养狗场管理员
 kennet	9		n. (Kennet)人名；(英)肯尼特	大型缆耳
@@ -744,7 +744,7 @@ kephyr	10	'kefә	山羊乳酪
 kepi	10	'kepi	n. 法国军用平顶帽
 kepler	8	'keplә	n. 开普勒（德国天文学家, 物理学家, 开普勒定律的发现者）；开普勒环形山（在月球东北象限, 直径为35公里）
 keppen	10	'kepәn	vbl.为kep之过去分词
-kept	8	kept	keep的过去式和过去分词
+kept	1	kept	keep的过去式和过去分词	n. 生计, 维持, 保持	vt. 保持, 保存, 遵守, 看守, 整理, 维持, 履行, 经营, 拘留, 记帐	vi. 保持, 继续不断
 ker	9		abbr. 角蛋白（Keratin Ker）；动能（Kinetic Energy）；核（kernel）
 kerabitumen	10	,kerә'bitumin	[地质]油母岩质
 keracele	10	'kerә,si:l	角质瘤
@@ -795,12 +795,12 @@ keratosis	9	,kerә'tәusis	n. 角化病
 keraunograph	10	kɪə'rɔ:nəɡrɑ:f	雷暴仪
 kerb	6	kә:b	n. 街头的边石	[经] 路边
 kerbau	10	'kә:bau	水牛
-kerbs	10	'kɜ:bz	n. （姓氏）克雷布斯; 侧石( kerb的复数形式 ); 边石; 限制; 克制
+kerbs	6	'kɜ:bz	n. （姓氏）克雷布斯; 侧石( kerb的复数形式 ); 边石; 限制; 克制
 kerbside	9	'kә:bsaid	n. (=curbside)街道边, 马路边
 kerbstone	9	'kә:bstәun	[经] 场外(交易所)
 kerchenite	10	'kә:tʃinait	纤磷铁矿
 kerchief	7	'kә:tʃif	n. 头巾, 围巾, 手帕
-kerchiefs	10	ˈkə:tʃifs	n. 方巾( kerchief的名词复数 )
+kerchiefs	7	ˈkə:tʃifs	n. 方巾( kerchief的名词复数 )
 kerchoo	10	kә'tʃu:	v. 打喷嚏	n. 人打喷嚏的声音
 keren	9		n. 克伦（女名）
 kerenes	10	kә'ri:nz	煤油烯
@@ -826,7 +826,7 @@ kernaghan	8		n. (Kernaghan)人名；(英)克纳汉
 kernbut	10	'kә:nbʌt	断层外侧丘
 kerncol	10	'kә:nkәl	断层外侧洼
 kerne	10	k\\\\:n	n. [爱尔兰] 轻装步兵, 乡下人
-kerned	10	kɜːn	vi. 使铅字上下突出；将…做平	n. 仁, 核；颗粒；（铅字面之）上下的突出部分	n. (Kern)人名；(德、英、匈、波、罗、捷)克恩；(瑞典)谢恩
+kerned	9	kɜːn	vi. 使铅字上下突出；将…做平	n. 仁, 核；颗粒；（铅字面之）上下的突出部分	n. (Kern)人名；(德、英、匈、波、罗、捷)克恩；(瑞典)谢恩
 kernel	6	'kә:nl	n. 核心, 中心, 精髓, 内核	[计] 内核
 kerneled	10	'kɜːn(ə)l	n. 核心, 要点；[计] 内核；仁；麦粒, 谷粒；精髓
 kerneling	10	'kɜːn(ə)l	n. 核心, 要点；[计] 内核；仁；麦粒, 谷粒；精髓
@@ -849,7 +849,7 @@ kersanton	10	'kә:sәntәn	云斜煌岩
 kersey	8	'kә:zi	n. 克尔赛粗绒厚呢, 克尔赛呢衣服
 kerseymere	10	'kә:zimiә	n. (=cashmere,=cassimere)克什米尔羊毛料
 kerseynet	10	,kә:zi'net	棉毛交织呢
-kerseys	10	'kɜːzɪ	n. 克尔赛呢衣服；一种粗绒布	a. 克尔赛呢做的
+kerseys	8	'kɜːzɪ	n. 克尔赛呢衣服；一种粗绒布	a. 克尔赛呢做的
 kershaw	9		n. (Kershaw)人名；(英)克肖
 kerupok	10	,keru'pɔk	加虾或鱼制成的糕饼
 kerve	10	kә:v	底槽, 掏槽, 拉槽
@@ -860,14 +860,14 @@ kerzinte	10	'kә:zint	镍褐煤
 kessler	9		喀斯乐
 kestose	10	'kestәus	蔗果三糖
 kestrel	7	'kestrәl	n. 红隼
-kestrels	10	ˈkestrəlz	n. （产于欧洲的）茶隼（一种鹰）( kestrel的复数形式 )
+kestrels	7	ˈkestrəlz	n. （产于欧洲的）茶隼（一种鹰）( kestrel的复数形式 )
 keswick	7		n. (Keswick)人名；(英)凯瑟克
 ket	10	ket	态矢, 刃
 keta	10	'ki:tә	大麻哈鱼
 ketal	10	'ki:tæl	酮缩醇, 缩酮
 ketch	9	ketʃ	n. 双桅纵帆船
 ketch-rigged	10	'ketʃ'ri^d	a. 有双桅帆船的装备的
-ketches	10	ketʃiz	n. 双桅纵帆船( ketch的复数形式 )
+ketches	9	ketʃiz	n. 双桅纵帆船( ketch的复数形式 )	n. 双桅纵帆船
 ketchup	6	'ketʃәp	n. 蕃茄酱
 keteleeria	10	,ketәl'iәriә	油杉属
 ketembilla	10	,ketәm'bilә	开坦姆皮拉果
@@ -926,10 +926,10 @@ kettle hole	4	ˈketl həul	锅形陷洞，锅穴，壶穴
 kettle of fish	4	ˈketl ɔv fiʃ	n. 两码事; 野炊; 糟糕; 尴尬局面：很麻烦或棘手的尴尬局面
 kettledrum	9	'ketldrʌm	n. 半球形铜鼓, 午后茶会
 kettledrummer	10	ketldrʌm:ɜ	n. 定音鼓鼓手
-kettledrums	10	ˈketldrʌmz	n. 半球形铜鼓, 午后茶会( kettledrum的复数形式 )
+kettledrums	9	ˈketldrʌmz	n. 半球形铜鼓, 午后茶会( kettledrum的复数形式 )
 kettleholder	10	'ketl,hәuldә	壶柄,釜[勺]柄
 kettleman	10	'ketlmәn	锅炉工
-kettles	10	ˈketlz	n. （烧水用的）壶( kettle的复数形式 )
+kettles	4	ˈketlz	n. （烧水用的）壶( kettle的复数形式 )
 kettlestitch	10	'ketl,stitʃ	锁线打结装订, 束结装订
 kettnerite	10	'ketnә,rait	氟碳酸盐铋钙石
 kettung	10	'ketʌŋ	(山脉)连锁
@@ -980,12 +980,12 @@ keybutton	10	'ki:,bʌtən	n. 键钮
 keycap	10	kiːkæp	n. 键帽
 keycode	10	kiːkoud	键码
 keye	7	'ki:	[医]键控器, 定时器
-keyed	10	ki:d	a. 锁着的, 用拱顶石连住的, 乐器有键的, 已调节音调的, 已被定于某调的	[计] 键的
+keyed	2	ki:d	a. 锁着的, 用拱顶石连住的, 乐器有键的, 已调节音调的, 已被定于某调的	[计] 键的
 keyed-up	10	'ki:d'ʌp	a. 激昂的, 激烈的
 keyer	10	ki:ә	n. 键控器	[计] 键控器
 keyes	9		n. 凯斯（姓氏）
 keyhole	7	'ki:hәul	n. 键孔, 栓孔, 锁眼	a. 显示内情的
-keyholes	10	ˈki:ˌhəʊlz	n. 锁眼, 钥匙孔( keyhole的复数形式 )
+keyholes	7	ˈki:ˌhəʊlz	n. 锁眼, 钥匙孔( keyhole的复数形式 )
 keyless	9	'ki:lis	a. 无键的, 不用钥匙上发条的
 keylogger	10	'ki:lɒgə(r)	n. 键盘记录器; 键盘侧录（程序名称）
 keymaker	10	ˊkiːmeikә	n. 一种加密软件
@@ -995,28 +995,28 @@ keynes	4	keinz	n. 凯恩斯（英国经济学家）
 keynesian	5	'keinziәn	a. 凯因斯主义的	n. 凯因斯主义的追随者, 凯因斯主义的鼓吹者
 keynesianism	9	'keinziәnizəm	n. 凯因斯主义
 keynote	6	'ki:nәut	n. 主调音, 基音, 基调	vt. 说明基本政策, 定基调
-keynoted	10	ˈki:ˌnəʊtid	v. 要旨( keynote的过去式和过去分词 ); 主题; <音>主音; 定基调的人
+keynoted	6	ˈki:ˌnəʊtid	v. 要旨( keynote的过去式和过去分词 ); 主题; <音>主音; 定基调的人
 keynoter	9	'ki:nәutә	n. 政党基调演说人
-keynotes	10	'ki:nəʊts	n. 要旨( keynote的名词复数 ); 主题; <音>主音; 定基调的人
-keynoting	10	ˈki:ˌnəʊtɪŋ	v. 要旨( keynote的现在分词 ); 主题; <音>主音; 定基调的人
+keynotes	6	'ki:nəʊts	n. 要旨( keynote的名词复数 ); 主题; <音>主音; 定基调的人
+keynoting	6	ˈki:ˌnəʊtɪŋ	v. 要旨( keynote的现在分词 ); 主题; <音>主音; 定基调的人
 keypad	7	'ki:pæd	n. 键区	[计] 键区
 keypal	10	ˈki:pæl	n. 键友; 网友
 keyphone	10	'ki:fәjn	n. <英>键盘式电话机,按钮式电话机
 keypunch	10	'ki:pʌntʃ	vi. (用打孔机)打孔	[电] 按键打孔机
 keyring	9	'ki:rɪŋ	n. 钥匙圈
-keys	8		n. 关键帧；（钢琴等的）键；密钥（key的复数）
+keys	2		n. 关键帧；（钢琴等的）键；密钥（key的复数）
 keyseat	10	ki:'zi:t	销槽; 铣键槽; 键座
 keyseater	10	'ki:,si:tә	键槽插床, 键槽铣床, 键槽铣刀
 keyset	10	'ki:set	n. (打字机等的)键盘
 keyshelf	10	'ki:,ʃelf	键盘, 键架, 电键盘
 keystoke	10	kiːstouk	n. 按键
 keystone	7	'ki:stәun	n. 拱顶石, 楔石, 重点
-keystones	10	ˈki:stəunz	n. 重点( keystone的复数形式 ); 要旨; 基本原理; 拱心石
+keystones	7	ˈki:stəunz	n. 重点( keystone的复数形式 ); 要旨; 基本原理; 拱心石
 keystroke	7	'ki:strәuk	n. 键击	[计] 按键, 击键
-keystrokes	10	ˈki:strəuks	n. 键击, 按键( keystroke的复数形式 )
+keystrokes	7	ˈki:strəuks	n. 键击, 按键( keystroke的复数形式 )
 keyway	10	'ki:wei	n. 扁形钥孔, 键沟	[化] 键槽
 keyword	5	'ki:wәd	[计] 关键字
-keywords	8	'ki:wә:dz	n. 关键字	[计] 关键字
+keywords	5	'ki:wә:dz	n. 关键字	[计] 关键字
 ]=])
 B("kg", [=[
 kg	5		n. 千克, 公斤	[医] 千克, 公斤
@@ -1032,7 +1032,7 @@ khadi	10	'kɑ:di:	n. 印度土布
 khaf	10	hɑ:f, hɔ:f	n. 希伯莱语第十一个字母(kaf)的变体
 khakassite	10	'kɑ:kɑ:,sait	铝水钙石
 khaki	6	'kɑ:ki	a. 卡其色的, 土黄色的	n. 卡其色, 卡其色军服
-khakis	7	'ka:kiz	n. 卡其裤；卡其服装；卡其黄（khaki的复数）
+khakis	6	'ka:kiz	n. 卡其裤；卡其服装；卡其黄（khaki的复数）
 khaled	9		n. 卡勒德（人名）
 khalid	8		n. 哈利德（男子名）
 khalif	10	kɑ:'li:f	n. (=caliph)哈里发(伊斯兰教国家政教领袖的尊称)
@@ -1103,16 +1103,16 @@ kibisso	10	'kibisәu	(=kibizzi)丝吐
 kibitka	10	ki'bitkә	n. 鞑靼人的圆顶帐篷, 俄国有篷顶的乡下雪车
 kibitkas	10	ki'bitkə	n. [俄语]；(鞑靼人的)圆顶帐篷
 kibitz	8	'kibits	vi. 管闲事, 乱插嘴	vt. 乱提意见
-kibitzed	10	ˈkibitst	v. 乱出主意, 多管闲事( kibitz的过去式和过去分词 )
+kibitzed	8	ˈkibitst	v. 乱出主意, 多管闲事( kibitz的过去式和过去分词 )
 kibitzer	10	'kibitsә(r)	n. 乱出主意者
-kibitzes	10	ˈkibitsiz	v. 乱出主意, 多管闲事( kibitz的第三人称单数 )
-kibitzing	10	ˈkibitsɪŋ	v. 乱出主意, 多管闲事( kibitz的现在分词 )
+kibitzes	8	ˈkibitsiz	v. 乱出主意, 多管闲事( kibitz的第三人称单数 )
+kibitzing	8	ˈkibitsɪŋ	v. 乱出主意, 多管闲事( kibitz的现在分词 )
 kibla	10	ˈkiblɑ:	n. 伊斯兰教徒的礼拜方向（即朝麦加殿堂的方向）
 kiblah	10	'kiblɑ:	n. 穆斯林朝觐的方向(即麦加殿堂的方向)
 kibosh	9	'kaibɒʃ	n. 胡说
-kiboshed	10	'kaɪbɒʃ	n. 胡说
-kiboshes	10	'kaɪbɒʃ	n. 胡说
-kiboshing	10	'kaɪbɒʃ	n. 胡说
+kiboshed	9	'kaɪbɒʃ	n. 胡说
+kiboshes	9	'kaɪbɒʃ	n. 胡说
+kiboshing	9	'kaɪbɒʃ	n. 胡说
 kibutz	10	ki'bu:ts	n. (=kibbutz)集体农场, 聚居区
 kichel	10	'kitʃil	半甜菱形小烙饼
 kick	2	kik	n. 踢, 反冲, 后座力, 凹底	vi. 踢, 反抗, 反冲	vt. 踢, 反冲
@@ -1144,19 +1144,19 @@ kick-down	10	'kɪkd'aʊn	调低速
 kick-off	7		[计] 分离, 剔除
 kick-start	7	ˈkɪkˌstɑ:t	vt. 强力启动; 提供最初推动力	n. （摩托车的）脚踏启动器; 迅速开始（采取行动）, 快速启动
 kick-starter	10	'kɪkst'ɑ:tər	反冲式起动机, 脚踏起动器, 跳动式起动机
-kick-starting	10	kik ˈstɑ:tiŋ	v. 用脚踏启动（摩托车）( kick-start的现在分词 ); 促使…开始, 使尽快启动
+kick-starting	7	kik ˈstɑ:tiŋ	v. 用脚踏启动（摩托车）( kick-start的现在分词 ); 促使…开始, 使尽快启动
 kickapoo	10	'kikәpu:	n. 基卡普人；基卡普语
 kickass	10	'kikæs	adj. [美国俚语]粗暴的，强大的	n. 精力，活力
 kickback	7	'kikbæk	n. 回答, 反扑, 退还	[电] 蹴后
-kickbacks	10	'kɪkbæks	n. 激烈反应( kickback的复数形式 ); 佣金, 回扣
+kickbacks	7	'kɪkbæks	n. 激烈反应( kickback的复数形式 ); 佣金, 回扣
 kickball	8	'kikbɒ:l	n. 踢球
 kickboard	10	'kɪkbɔ:d	n. 踢水板
 kickboxer	10	'kɪkbɒksər	自由搏击选手
 kickboxing	9	'kik.bɔksiŋ	n. [体]跆拳道
 kickdown	10	'kikdajn	n. (汽车,摩托车的)换低挡, 换低挡装置
-kicked	10	kikt	v. 踢( kick的过去式和过去分词 ); 踢蹬, 踢（腿）; （因干了蠢事、失去良机等）对（自己）生气; 体育运动
+kicked	2	kikt	v. 踢( kick的过去式和过去分词 ); 踢蹬, 踢（腿）; （因干了蠢事、失去良机等）对（自己）生气; 体育运动
 kicker	6	'kikә	n. 踢者, 善踢的人, 爱踢的马	[化] 抖动器
-kicking	7	'kikiŋ	n. 踢腿；反撞
+kicking	2	'kikiŋ	n. 踢腿；反撞
 kickoff	6	'kikɒf	n. 开球, 开始, 肇始
 kickout	10	'kikajt	n. 踢球出界, (非正式)撵走, 解雇, 撤职
 kickplate	10	'kikpleit	n. 踢板
@@ -1178,14 +1178,14 @@ kid-glove	10	'kid'^lʌv	a. 过分文雅的, 小心谨慎的, 温和的
 kid-gloved	10	'kid^lʌvd	a. 温和的, 过分讲究的, 考虑周到的
 kidamycin	10	,kidә'maisin	贵田霉素
 kidd	8		n. 基德（姓名）
-kidded	10	kɪd	n. 小孩；小山羊	v. 欺骗；取笑；戏弄	a. 小山羊皮制的；较年幼的	n. (Kid)人名；(英)基德
+kidded	1	kɪd	n. 小孩；小山羊	v. 欺骗；取笑；戏弄	a. 小山羊皮制的；较年幼的	n. (Kid)人名；(英)基德
 kidder	9		[人名] 基德尔; [地名] [美国] 基德
 kidderminster	7	'kidәminstә	n. 基德明斯特地毯
 kiddie	7	'kidi	n. 小孩, 小家伙
 kiddier	10	'kɪdɪ	n. = kiddy
-kiddies	9	'kidi	n. [口语]小家伙；小孩；小山羊
+kiddies	7	'kidi	n. [口语]小家伙；小孩；小山羊
 kiddiewinkie	10	'kidi,wiŋki	n. <口><谑>小家伙,小孩
-kidding	6		n. 开玩笑；山羊产羔
+kidding	1		n. 开玩笑；山羊产羔
 kiddle	10	'kidl	n. 鱼梁, 鱼簖(捕鱼的工具)
 kiddo	7	'kidәu	n. 老兄, 老姐
 kiddush	10	ki'du:ʃ, 'kiduʃ	n. 祁福式(节日和安息日前夕的祝福仪式)
@@ -1198,19 +1198,19 @@ kidlington	8		基德灵顿（地名, Kidlington）
 kidnap	4	'kidnæp	vt. 绑架, 诱拐, 拐骗	[法] 拐带, 诱拐, 绑架
 kidnaped	10	ˈkidnæpt	v. 诱拐, 绑架, 劫持( kidnap的过去式和过去分词 )
 kidnapee	10	,kidnæ'pi:	n. 被绑架的人, 肉票
-kidnapped	8		[电影]历劫孤星
+kidnapped	4		[电影]历劫孤星
 kidnapper	6		n. 拐子, 绑架者	[法] 诱拐者, 拐骗犯, 绑架者
-kidnapping	5		n. 绑架；诱拐
-kidnappings	10	'kɪdnæpɪŋ	n. 绑架；诱拐	v. 绑架（kidnap的ing形式）；诱拐
-kidnaps	10	ˈkidnæps	v. 诱拐, 绑架, 劫持( kidnap的第三人称单数 )
+kidnapping	4		n. 绑架；诱拐
+kidnappings	4	'kɪdnæpɪŋ	n. 绑架；诱拐	v. 绑架（kidnap的ing形式）；诱拐
+kidnaps	4	ˈkidnæps	v. 诱拐, 绑架, 劫持( kidnap的第三人称单数 )
 kidney	4	'kidni	n. 肾, 个性	[医] 肾
 kidney bean	4		菜豆,四季豆
 kidney machine	4	ˈkidni məˈʃi:n	n. 人工肾
 kidney stone	4	ˈkidni stəun	n. 肾结石; 肾石; 肾形石; 软玉
 kidney-shaped	10	'kɪdni:ʃ'eɪpt	a. 肾形的
-kidneys	10	'kidniz	n. 肾脏；转炉的附着物；肾形矿脉（kidney的复数）
+kidneys	4	'kidniz	n. 肾脏；转炉的附着物；肾形矿脉（kidney的复数）
 kidology	10	ki'dɔlәdʒi	n. 儿童心理学
-kids	8		n. 小山羊；儿童（kid的复数）
+kids	1		n. 小山羊；儿童（kid的复数）	n. 小山羊, 小山羊肉, 小孩, 欺骗	a. 小山羊皮制的	v. 哄骗, 嘲弄
 kidskin	9	'kidskin	n. 小山羊皮
 kidstuff	10	,kid,stʌf	儿戏, 适合于小孩的事物
 kidult	10	ˈkɪdʌlt	a. （电影、电视等）同时迎合儿童和成人兴趣的, 长少皆宜的	n. 儿童和成人/JX>长少皆宜的节目
@@ -1276,7 +1276,7 @@ killas	10	'kilәs	板岩
 killax	10	'kilæks	特普
 killdee	10	'kɪldi:	n. 喧鸻（小水鸟的一种, 产于北美洲）
 killdeer	9	'kildiә	n. [动] 小水鸟的一种(产于北美)
-killed	6	'kild	a. 被杀死的, 被屠宰的, 镇静的
+killed	1	'kild	a. 被杀死的, 被屠宰的, 镇静的
 killeen	9		n. (Killeen)人名；(英)基利恩	角叉菜
 killefer	10	'kilәfә	(=killifer)牵引深耕机
 killer	3	'kilә	n. (非正式)杀人者, 屠杀者, 猛兽, 致死(疾病), 杀手, 止痛药, 限制器, 瞄准器	[计] 删除程序; 断路器
@@ -1285,15 +1285,15 @@ killer bee	4	ˈkɪlə bi:	n. <美>杀人蜂, 设法使收购者作罢的投资�
 killer cell	3	ˈkɪlə sel	杀伤细胞
 killer instinct	3	ˈkɪlə ˈinstiŋkt	n. 杀人本性, 杀生本性
 killer-diller	10	,kilә'dilә(r)	n. 非常之人或事
-killers	10	ˈkɪləz	n. 凶手( killer的复数形式 ); 消灭…者; 致命物; <非正>极难的事
+killers	3	ˈkɪləz	n. 凶手( killer的复数形式 ); 消灭…者; 致命物; <非正>极难的事
 killick	9	'kilik	n. 小艇锚, 小锚
 killifish	9	'kili,fiʃ	[医] 克鲤鱼
-killing	3	'kiliŋ	n. 谋杀, 杀戮	a. 杀害的, 疲惫的, 迷人的
-killing field	3		死亡地带	杀戮战场
-killings	10	ˈkɪlɪŋz	n. 谋杀( killing的复数形式 ); 突然发大财, 暴发
+killing	1	'kiliŋ	n. 谋杀, 杀戮	a. 杀害的, 疲惫的, 迷人的
+killing field	1		死亡地带	杀戮战场
+killings	1	ˈkɪlɪŋz	n. 谋杀( killing的复数形式 ); 突然发大财, 暴发
 killinite	10	'kilә,nait	块云母
 killjoy	9	'kildʒɒi	n. 令人扫兴的人, 煞风景
-killjoys	10	ˈkildʒɔiz	n. 扫兴的人, 煞风景( killjoy的复数形式 )
+killjoys	9	ˈkildʒɔiz	n. 扫兴的人, 煞风景( killjoy的复数形式 )
 killo	10	'kilәu	黑斑
 killock	10	'kilәk	n. 小艇锚, 小锚
 killogie	10	'kilәu^i:	窑火掩蔽区
@@ -1306,7 +1306,7 @@ kilnboy	10	,kiln'bɔi	干燥程序自动控制记录器
 kilneye	10	'kiln,ai	窑孔, 窑口, 出(石)灰孔
 kilning	10	'kilniŋ	窑烧, 窑烘
 kilnman	10	'kilnmәn,'kil-	n. 烧窑工人
-kilns	10	kɪlnz	n. 窑( kiln的复数形式 ); 烧窑工人
+kilns	6	kɪlnz	n. 窑( kiln的复数形式 ); 烧窑工人	n. 窑, 炉, 干燥炉	vt. 烧窑, (在干燥炉)烘干
 kilo	6	'kilәu	n. 千	[计] 千
 kilobar	10	'kilәubɑ:	n. 千巴(气压单位)
 kilobarn	10	'kilәu,bɑ:n	千靶(压强单位)
@@ -1321,7 +1321,7 @@ kilogram	6	'kilәgræm	n. 千克, 公斤	[医] 千克, 公斤
 kilogramme	9	'kilәj^ræm	n. 公斤, 千克
 kilogrammeter	10	'kɪləɡræmɪtə	n. 公斤米
 kilogrammetre	10	'kɪləɡræmetər	n. 千克米
-kilograms	8	'kɪləgræm	n. 千克( kilogram的名词复数 )
+kilograms	6	'kɪləgræm	n. 千克( kilogram的名词复数 )
 kilohertz	9	'kilәhә:ts	n. 千赫	[电] 千赫
 kilohyl	10	'kilәu,hil	千基尔(公制工程质量单位)
 kilolambda	10	'kilәu,læmbdә	千微升
@@ -1330,10 +1330,10 @@ kiloliter	10	'kilәu.li:tә	n. 千升	[医] 千升
 kilolitre	10	'kilәj,li:tә(r)	n. 千升
 kilolux	10	'kilәu,lʌks	千勒(克司)
 kilometer	9	'kilәmi:tә	n. 千米, 公里	[医] 千米, 公里
-kilometers	10	ˈkiləˌmi:təz	n. <美>千米, 公里( kilometer的复数形式 )
+kilometers	9	ˈkiləˌmi:təz	n. <美>千米, 公里( kilometer的复数形式 )
 kilometrage	10	'kilәu,metridʒ	n. 以公里计算的行程
 kilometre	4	'kilәjmi:tә(r)	n. 公里, 千米
-kilometres	10	ˈkiləˌmi:təz	n. 千米, 公里( kilometre的复数形式 )
+kilometres	4	ˈkiləˌmi:təz	n. 千米, 公里( kilometre的复数形式 )
 kilometric	10	,kilә'metrik	a. 公里的, 以公里衡量的
 kilomol	10	'kilәu,mәul	(kilomole)千摩尔
 kilon	10	'kilɔn	千克
@@ -1351,15 +1351,15 @@ kilovolt	10	'kilәvәult	n. 千伏特	[电] 千伏
 kilovolt-ampere	10	'kilәjvәjlt'æmpeә(r)	n. 千伏安, 千伏特安培	[医] 千伏[特]安
 kilowatt	8	'kilәwɒt	n. 千瓦	[医] 千瓦[特]
 kilowatt-hour	10	'kilәjwɔt'ajә(r)	n. 千瓦小时	[医] 千瓦[特小]时
-kilowatts	10	ˈkɪləˌwɔts	n. 千瓦( kilowatt的复数形式 )
+kilowatts	8	ˈkɪləˌwɔts	n. 千瓦( kilowatt的复数形式 )	n. 千瓦	[医] 千瓦[特]
 kilpatrick	8		n. 基尔帕特里克（姓氏）
 kilroy	9	'kilrɔi	n. 吉劳埃, 热爱旅行的人
 kilt	7	kilt	n. 苏格兰式短裙	vt. 卷起	vi. 移动
-kilted	9	ˈkɪltɪd	打褶的
+kilted	7	ˈkɪltɪd	打褶的
 kilter	8	'kiltә	n. 良好状态, 顺利, 平衡
 kiltie	10	'kilti	n. 苏格兰高地兵士
 kilting	10	kɪlt	n. 苏格兰式短裙	vt. （苏格兰）卷起（群等）；给...穿短裙	vi. 动作灵敏
-kilts	10	kɪlts	n. 苏格兰褶裥短裙( kilt的复数形式 )
+kilts	7	kɪlts	n. 苏格兰褶裥短裙( kilt的复数形式 )	n. 苏格兰式短裙	vt. 卷起	vi. 移动
 kim	4		n. 金姆（人名）
 kimberley	8	'kimbәli	金伯利[南非(阿扎尼亚)中部城市]
 kimberlite	9	'kimbәlait	[化] 金伯利岩; 角砾云橄岩(含钻石火成岩)
@@ -1369,7 +1369,7 @@ kimkhwa	10	'kimkwә	(=kincoh, kinkhaub)[印]金考布锦
 kimm	10	kim	[英方]厨用大木桶
 kimon	8		基蒙（人名）
 kimono	7	ki'mәunәu	n. 和服, (妇女穿着的)宽大晨衣
-kimonos	10	kəˈməʊnəz	n. （日本的）和服( kimono的复数形式 ); 和服式女晨衣
+kimonos	7	kəˈməʊnəz	n. （日本的）和服( kimono的复数形式 ); 和服式女晨衣
 kimputu	10	ki:m'pu:tu	[非]回归热
 kimvuline	10	'kimvuli:n	金沃灵(生物碱)
 kin	4	kin	n. 亲戚, 同族, 血缘关系, 家族	a. 有亲属关系的, 性质类似的, 同类的
@@ -1391,27 +1391,27 @@ kind-hearted	10	'kaind'hɑ:tid	a. 好心肠的, 好心的, 善心的, 仁慈的
 kind-looking	10	kaind ˈlukiŋ	菩萨低眉
 kinda	5	'kaindә	adv. 有几分；有一点
 kindal	10	'kindәl	圆锥榄仁树(印度的一种乔木)
-kinder	9	'kindәr	adv. 有几分；有一点
+kinder	1	'kindәr	adv. 有几分；有一点
 kindergarten	4	'kindә.gɑ:tn	n. 幼稚园
-kindergartens	10	'kɪndəɡɑ:tnz	n. 幼儿园( kindergarten的复数形式 ); 学前班
+kindergartens	4	'kɪndəɡɑ:tnz	n. 幼儿园( kindergarten的复数形式 ); 学前班
 kindergartner	7		n. 幼儿园教师, 幼儿园里的小孩
 kindersley	8		金德斯利
-kindest	10	kaɪnd	a. 亲切的, 和蔼的, 友善的；富于同情心的, 仁慈的
+kindest	1	kaɪnd	a. 亲切的, 和蔼的, 友善的；富于同情心的, 仁慈的
 kindhearted	10	'kaind'hɑ:tid	a. 亲切的, 好心肠的, 仁慈的
 kindheartedly	10	ˊkaindˊhaːtidli	好心的,有同情心的,亲切的
 kindheartedness	10	ˊkaindˊhaːtidnis	n. 仁德
 kindjal	10	'kinddʒɑ:l	n. 高加索双刃刀
 kindle	7	'kindl	vt. 点燃, 使着火, 引起, 照亮	vi. 着火, 激动, 发亮
-kindled	10	ˈkɪndld	v. （使某物）燃烧, 着火( kindle的过去式和过去分词 ); 激起（感情等）; 发亮, 放光
+kindled	7	ˈkɪndld	v. （使某物）燃烧, 着火( kindle的过去式和过去分词 ); 激起（感情等）; 发亮, 放光
 kindleness	10	ˊkindlnis	亲切,好心
-kindles	10	ˈkɪndlz	v. （使某物）燃烧, 着火( kindle的第三人称单数 ); 激起（感情等）; 发亮, 放光
+kindles	7	ˈkɪndlz	v. （使某物）燃烧, 着火( kindle的第三人称单数 ); 激起（感情等）; 发亮, 放光
 kindless	10	'kaindlis	a. 薄情的, 冷酷的
 kindlessly	10	'kɪndlɪslɪ	adv. 薄情地, 冷酷地
 kindliness	8	'kaindlinis	n. 亲切, 慈爱, 亲切行为
 kindling	7	'kindliŋ	n. 点火, 发火, 兴奋
 kindly	4	'kaindli	a. 和蔼的, 温和的, 爽快的	adv. 温和地, 亲切地
 kindness	4	'kaindnis	n. 仁慈, 亲切, 和蔼
-kindnesses	10	ˈkaindnisiz	n. 亲切( kindness的复数形式 ); 仁慈; 好意; 友好的行为
+kindnesses	4	ˈkaindnisiz	n. 亲切( kindness的复数形式 ); 仁慈; 好意; 友好的行为
 kindred	7	'kindrid	n. 家族, 相似, 亲戚关系	a. 同族的, 同类的, 血缘的
 kindy	10	'kindi	n. <澳新口>幼儿园
 kine	10	kain	n. 雌牛；电视显像管
@@ -1499,11 +1499,11 @@ kingcup	10	'kiŋkʌp	n. 金凤花
 kingdom	3	'kiŋdәm	n. 王国, 领域	[医] 界(动物,植物,矿物)
 kingdom come	3		天国,西天
 kingdomed	10	'kɪŋdəm	n. 王国；领域, 范围
-kingdoms	10	ˈkiŋdəmz	n. 王国( kingdom的复数形式 ); 界; 领域
+kingdoms	3	ˈkiŋdəmz	n. 王国( kingdom的复数形式 ); 界; 领域
 kinged	10	kɪŋ	n. 国王；最有势力者；王棋	vi. 统治；做国王	vt. 立…为王	a. 主要的, 最重要的, 最大的
 kingfish	9	'kiŋfiʃ	n. 大海鱼, (美)(非正式)首领, 头子
 kingfisher	6	'kiŋfiʃә	n. 鱼狗, 翠鸟
-kingfishers	10	ˈkɪŋˌfɪʃəz	n. <动>翠鸟( kingfisher的复数形式 )
+kingfishers	6	ˈkɪŋˌfɪʃəz	n. <动>翠鸟( kingfisher的复数形式 )
 kingham	9		n. (Kingham)人名；(英)金厄姆
 kinghood	10	'kɪŋhʊd	n. 国王的王位
 kinghorn	8		n. (Kinghorn)人名；(英)金霍恩
@@ -1518,8 +1518,8 @@ kingly	8	'kiŋli	a. 国王的, 高贵的, 威严的	[法] 王的, 国王的, 适
 kingmaker	8	'kiŋmeikә	n. 拥立国王者, 有权支配要职的任命者
 kingman	8		[人名] [英格兰人姓氏] 金曼来源于King
 kingpin	7	'kiŋpin	n. 中心立轴, (非正式)中心人物, 首脑, 关键人物, (非正式)主要成分
-kingpins	10	ˈkiŋpinz	n. 中央木柱, 主脑人物( kingpin的复数形式 )
-kings	5		n. 《列王纪》（《圣经》中的篇章）
+kingpins	7	ˈkiŋpinz	n. 中央木柱, 主脑人物( kingpin的复数形式 )
+kings	1		n. 《列王纪》（《圣经》中的篇章）
 kingsbury	9		n. (Kingsbury)人名；(英)金斯伯里
 kingship	7	'kiŋʃip	n. 君主身分, 王位, 王权	[法] 王权, 帝王统治, 君王的身分
 kingside	10	'kiŋsaid	n. 王翼(指国际象棋对局开始时"王" 以右四直行组成的半边棋盘)
@@ -1535,16 +1535,16 @@ kinji	10	'kindʒi:	[日]金地(日本的一种上漆技法, 直接将彩色漆�
 kink	7	kiŋk	n. 扭结, 蜷缩	v. (使)扭结, (使)绞缠
 kinkajou	10	'kiŋkәdʒu:	n. 蜜熊
 kinkcough	10	'kiŋkkɔf	n. 百日咳
-kinked	9	kiŋkt	v. （使）纠结, （使）纽绞( kink的过去式和过去分词 )
+kinked	7	kiŋkt	v. （使）纠结, （使）纽绞( kink的过去式和过去分词 )
 kinker	10	'kiŋkә	扭结轴
 kinkhaub	10	'kiŋkhɔ:b	金考布锦
-kinkier	10	ˈkiŋkiə	a. 卷曲的, 古怪的( kinky的比较级 ); 变态的
+kinkier	7	ˈkiŋkiə	a. 卷曲的, 古怪的( kinky的比较级 ); 变态的
 kinkily	10	ˊkiŋkili	adv. 纠结地;绻毛地;古怪地
 kinkinessn	10	ˊkiŋkinis	n. 纠结的;性情乖僻
-kinking	10	'kiŋkiŋ	n. 扭结；缠线
+kinking	7	'kiŋkiŋ	n. 扭结；缠线
 kinkle	10	'kiŋkl	n. 小扭结
 kinkled	10	'kiŋkld	a. 有小扭结的
-kinks	10	kiŋks	n. 奇想乐队（乐队名）
+kinks	7	kiŋks	n. 奇想乐队（乐队名）
 kinky	7	'kiŋki	a. 弯曲的, 古怪的
 kinky-head	10	'kiŋkihed	n. 黑人
 kinless	10	'kinlis	a. 无亲戚的	[法] 无亲属的, 无亲戚的
@@ -1579,25 +1579,25 @@ kinshasa	9	kin'ʃɑ:sә	金沙萨[扎伊尔首都](旧称利奥波德维尔)
 kinship	5	'kinʃip	n. 亲属关系	[法] 亲属关系, 家族关系, 关系
 kinsman	7	'kinzmәn	n. 男亲戚, 亲属
 kinsmanship	10	'kinzmәnʃip	类似, 酷似
-kinsmen	10	'kinzmən	n. 亲戚（kinsman的复数）
+kinsmen	7	'kinzmən	n. 亲戚（kinsman的复数）	n. 男亲戚, 亲属
 kinswoman	9	'kinzwumәn	n. 女亲戚
-kinswomen	10	'kɪnzwɪmɪn	n. 女性亲戚( kinswoman的名词复数 )
+kinswomen	9	'kɪnzwɪmɪn	n. 女性亲戚( kinswoman的名词复数 )
 kintal	10	'kintl	n. (=quintal)公担(重量单位)
 kintoscope	10	'kintәskәup	(活动)电影放映机
 kintyre	9		n. 琴泰半岛（位于苏格兰西海岸）
 kiosk	6	ki'ɒsk	n. 亭, 凉亭, 报摊
-kiosks	10	ˈki:ˌɔsks	n. 小摊棚, 售货亭( kiosk的复数形式 ); 公用电话亭
+kiosks	6	ˈki:ˌɔsks	n. 小摊棚, 售货亭( kiosk的复数形式 ); 公用电话亭
 kiotomy	10	kai'ɔtәmi	悬雍垂部分切除术
 kiowa	10	'kaiәuwɑ:, -әwә	n. 基奥瓦人；基奥瓦语
 kip	7	kip	n. 小牛皮, 小客栈, 吊床, 千磅	vi. 住客栈
 kipfel	10	'kipfәl	新月形小酥饼[卷饼]
 kipling	6	'kipliŋ	n. 吉卜林（姓氏）；吉卜林（英国作家, 1865-1936, 1907年获诺贝尔文学奖）
-kipped	10	kɪpt	v. 在某处过夜, 在（自己的床以外的地方）睡觉( kip的过去式和过去分词 )
+kipped	7	kɪpt	v. 在某处过夜, 在（自己的床以外的地方）睡觉( kip的过去式和过去分词 )
 kipper	7	'kipә	n. 腌鱼	vt. 腌
-kippered	10	'kipәd	熏制的(指咸鲑鱼或鲱鱼)
-kippering	10	'kɪpə	n. 腌鱼；家伙	vt. 腌	n. (Kipper)人名；(德、法、俄)基佩尔；(英)基珀
-kippers	10	ˈkipəz	n. 腌鱼( kipper的复数形式 )
-kipping	10	kɪpɪŋ	v. 在某处过夜, 在（自己的床以外的地方）睡觉( kip的现在分词 )
+kippered	7	'kipәd	熏制的(指咸鲑鱼或鲱鱼)
+kippering	7	'kɪpə	n. 腌鱼；家伙	vt. 腌	n. (Kipper)人名；(德、法、俄)基佩尔；(英)基珀
+kippers	7	ˈkipəz	n. 腌鱼( kipper的复数形式 )	n. 腌鱼	vt. 腌
+kipping	7	kɪpɪŋ	v. 在某处过夜, 在（自己的床以外的地方）睡觉( kip的现在分词 )
 kippur	9		[电影]赎罪日
 kir	10	kә:	n. 干白葡萄酒
 kirby	7		n. 卡比（男子名）
@@ -1614,7 +1614,7 @@ kirkham	9		n. (Kirkham)人名；(英)柯卡姆
 kirkifier	10	'kә:kifaiә	三极管线性整流器
 kirkland	9		柯克兰
 kirkman	9	'kә:kmәn	n. 苏格兰教会教徒
-kirkmen	10	'kə:kmən	n. 苏格兰教会会员；教徒	n. (Kirkman)人名；(英)柯克曼
+kirkmen	9	'kə:kmən	n. 苏格兰教会会员；教徒	n. (Kirkman)人名；(英)柯克曼
 kirkpatrick	8		柯克帕特里克（人名）
 kirksite	10	'kә:k,sait	(模具用)锌合金
 kirkwood	8		n. (Kirkwood)人名；(英)柯克伍德
@@ -1670,7 +1670,7 @@ kiss-off	10	'kis,ɔf	n. 粗暴无礼的开除, 粗暴无礼的遣走, 死亡
 kissable	10	'kɪseɪbl	a. 美丽而令人想吻的
 kissar	10	'kisә	基瑟琴
 kisser	8	'kisә	n. 接吻的人
-kissing	6	'kisiŋ	a. 接吻的
+kissing	3	'kisiŋ	a. 接吻的
 kissinger	8	'kisәndʒә	n. [姓氏] 基辛格
 kissogram	10	ˈkɪsəgræm	n. 带吻电报
 kissuto	10	ki'sutәu	棉印花布
@@ -1687,7 +1687,7 @@ kitar	10	ki'tɑ:	(=kittar)齐他琴
 kitasamycin	10	,kitәsә'maisin	北里霉素
 kitazine	10	'kitәzi:n	稻瘟净(农药)
 kitbag	9	'kitbæ^	n. 旅行皮包, 行囊,背包
-kitbags	10	ˈkitbæɡz	n. 旅行皮包, 行囊, 背包( kitbag的复数形式 )
+kitbags	9	ˈkitbæɡz	n. 旅行皮包, 行囊, 背包( kitbag的复数形式 )
 kitchen	2	'kitʃin	n. 厨房, 全套炊具	[医] 厨房
 kitchen appliance	4	ˈkitʃin əˈplaiəns	厨房电器
 kitchen cabinet	2		碗橱,碗柜;非官方的智囊团
@@ -1705,9 +1705,9 @@ kitchen towel	3		厨房用纸；洗碗布
 kitchen-maid	10	'kɪtʃɪnmeɪd	n. 烧饭女佣
 kitchener	8	'kitʃinә	n. 厨师
 kitchenette	7	,kitʃi'net	n. 小厨房, 房间内用作厨房的一部分
-kitchenettes	10	ˌkitʃiˈnets	n. 小厨房( kitchenette的复数形式 )
+kitchenettes	7	ˌkitʃiˈnets	n. 小厨房( kitchenette的复数形式 )
 kitchenmaid	10	'kitʃinmeid	n. 厨房女佣, 烧饭女佣
-kitchens	10	ˈkitʃinz	n. 厨房( kitchen的复数形式 )
+kitchens	2	ˈkitʃinz	n. 厨房( kitchen的复数形式 )	n. 厨房, 全套炊具	[医] 厨房
 kitchensink	10	ˊkitʃinsiŋk	a. 刻划现代生活不光明的一面的
 kitchenware	8	'kitʃinwєә	n. 厨房用具
 kite	4	kait	n. 风筝, 筝帆, 空头支票, 骗子	vi. 象风筝一样飞, 轻快地移动, 使用空头支票	vt. 使上升, 骗钱
@@ -1727,17 +1727,17 @@ kitimine	10	'kitә,mi:n	酮亚胺(类)
 kitling	10	'kitliŋ	n. 小猫	a. 如小猫的, 顽皮的
 kitman	10	'kitmæn	(汽车器材)配套员
 kitol	10	'kitәul	鲸醇(鲸鱼肝中非活性型维生素A)
-kits	8		n. 装备；小桶；锦囊（kit的复数）
+kits	3		n. 装备；小桶；锦囊（kit的复数）	n. 装备, 工具箱, 成套工具	[计] 成套部件; 成套零件
 kitsch	7	kitʃ	n. 粗劣作品；迎合低级趣味的作品
 kitschy	8	'kitʃi	艺术上浅薄鄙俗但技巧娴熟的
 kitson	8		n. (Kitson)人名；(英)基特森
-kitted	10	kɪt	n. 工具箱；成套工具	v. 装备	n. (Kit)人名；(俄)基特；(东南亚国家华语)吉
+kitted	3	kɪt	n. 工具箱；成套工具	v. 装备	n. (Kit)人名；(俄)基特；(东南亚国家华语)吉
 kittel	10	'kitl	(东正教犹太人在节日所穿的)基特尔白袍
 kitten	5	'kitn	n. 小猫, 淘气姑娘	vt. 产仔, 卖弄风情
-kittened	10	ˈkitnd	v. 小猫( kitten的过去式和过去分词 )
-kittening	10	ˈkitnɪŋ	v. 小猫( kitten的现在分词 )
+kittened	5	ˈkitnd	v. 小猫( kitten的过去式和过去分词 )	n. 小猫, 淘气姑娘	vt. 产仔, 卖弄风情
+kittening	5	ˈkitnɪŋ	v. 小猫( kitten的现在分词 )	n. 小猫, 淘气姑娘	vt. 产仔, 卖弄风情
 kittenish	9	'kitniʃ	a. 小猫似的, 耍闹的, 献媚的
-kittens	10	ˈkitnz	n. 小猫( kitten的名词复数 )	v. 小猫( kitten的第三人称单数 )
+kittens	5	ˈkitnz	n. 小猫( kitten的名词复数 )	v. 小猫( kitten的第三人称单数 )
 kittereen	10	,kitә'ri:n	单马双轮马车
 kitties	10	'kɪtɪz	n. 赌注( kitty的复数形式 ); 共同的资金; <口>小猫
 kittiwake	9	'kitiweik	n. 三趾鸥
@@ -1753,7 +1753,7 @@ kivite	10	'kivait	白榴碧玄岩
 kivuite	10	'kivu,ait	水磷钍铀矿
 kiwi	6	'ki:wi:	n. 鹬鸵, 地勤人员, 新西兰人
 kiwifruit	10	'ki:wi:fru:t	n. 奇异果, 猕猴桃
-kiwis	10	ˈki:wi:z	n. <动>几维( kiwi的复数形式 ); 鹬鸵; 新西兰人; 猕猴桃
+kiwis	6	ˈki:wi:z	n. <动>几维( kiwi的复数形式 ); 鹬鸵; 新西兰人; 猕猴桃
 kiyi	10	'ki:ji	吉伊白鲑
 ]=])
 B("kj", [=[
@@ -1806,7 +1806,7 @@ klerk	5		n. (Klerk)人名；(南非)克勒克
 klezmer	9	k'lezmər	n. 演奏（东欧）乐曲的犹太人, 犹太人演奏的（东欧）乐曲
 kliachite	10	'kliәtʃait	胶铝矿
 klick	8	klik	n. <俚>公里(东南亚国家用语)
-klicks	10	k'lɪks	abbr. kilometers 千米, 公里
+klicks	8	k'lɪks	abbr. kilometers 千米, 公里
 kliegshine	10	'kli:^ʃain	强弧光灯的光
 klik	10	klik	n. <俚>公里(东南亚国家用语)
 klimaktopedion	10	,klimæk'tɔpәdiәn	梯状平原
@@ -1887,7 +1887,7 @@ knapper	10	'næpә	n. 破碎器, 碎石槌
 knapping	10	næpɪŋ	v. 敲击, 打碎, 猛咬( knap的现在分词 )
 knapsack	7	'næpsæk	n. 背包
 knapsacked	10	'næpsæk	n. (军用、旅行用的帆布或皮制)背包
-knapsacks	10	ˈnæpˌsæks	n. （士兵或旅行者的）背包( knapsack的复数形式 )
+knapsacks	7	ˈnæpˌsæks	n. （士兵或旅行者的）背包( knapsack的复数形式 )
 knapweed	9	'næpwi:d	n. 黑矢车菊
 knar	10	nɑ:	n. 木瘤, 木节
 knarl	10	'nɑ:l	v. 咆啸, 使变形
@@ -1896,15 +1896,15 @@ knauffite	10	'nɔ:fait	钡钒铜矿
 knave	7	neiv	n. 恶棍, 骗徒, (纸牌的)杰克	[法] 流氓行为, 无赖, 恶棍
 knaveries	10	ˈneivəriz	n. 流氓行为( knavery的名词复数 )
 knavery	10	'neivәri	n. 恶棍行为, 欺诈, 恶行	[法] 流氓行为, 无赖行为, 欺诈
-knaves	10	neɪvz	n. 恶棍, 无赖( knave的复数形式 ); （纸牌中的）杰克
+knaves	7	neɪvz	n. 恶棍, 无赖( knave的复数形式 ); （纸牌中的）杰克
 knavish	10	'neiviʃ	a. 无赖的, 欺诈的, 不正直的
 knavishly	10	'neɪvɪʃlɪ	adv. 恶棍地, 不正地
 knead	6	ni:d	vt. 揉, 按摩, 捏	[机] 揉合
 kneadable	10	'ni:deɪbl	可搓捏的, 可塑造的
-kneaded	9	'ni:dɪd	v. 揉( knead的过去式和过去分词 ); 捏（面团、湿粘土等）; 按摩; 揉捏（肌肉等）
+kneaded	6	'ni:dɪd	v. 揉( knead的过去式和过去分词 ); 捏（面团、湿粘土等）; 按摩; 揉捏（肌肉等）
 kneader	10	'ni:dә	面团捏和机, 揉面团机
-kneading	9	'ni:diŋ	[化] 捏和; 捏合	[医] 揉捏法
-kneads	10	ni:dz	v. 揉( knead的第三人称单数 ); 捏（面团、湿粘土等）; 按摩; 揉捏（肌肉等）
+kneading	6	'ni:diŋ	[化] 捏和; 捏合	[医] 揉捏法
+kneads	6	ni:dz	v. 揉( knead的第三人称单数 ); 捏（面团、湿粘土等）; 按摩; 揉捏（肌肉等）
 knebelite	10	'nebә,lait	锰铁橄榄石
 kneck	10	nek	籽晶与晶体的接口处
 knee	2	ni:	n. 膝, 膝盖	vt. 膝行, 用膝盖碰
@@ -1920,8 +1920,8 @@ knee-sprung	10	'ni:sprʌŋ	a. 膝关节弯曲的, 膝关节向前弯的
 kneebrush	10	'ni:krʌʃ	n. (羚羊等动物的)膝上毛簇
 kneecap	7	'ni:kæp	n. 膝盖骨, 护膝
 kneecapped	10	ˈni:kæpt	v. 膝盖骨, 护膝( kneecap的过去式和过去分词 )
-kneecapping	10	'ni:,kæpiŋ	n. 用枪击穿膝盖骨(或腿部)(恐怖分子的一种报复行为)
-kneecaps	10	ˈni:kæps	n. 膝盖骨, 护膝( kneecap的名词复数 )
+kneecapping	7	'ni:,kæpiŋ	n. 用枪击穿膝盖骨(或腿部)(恐怖分子的一种报复行为)
+kneecaps	7	ˈni:kæps	n. 膝盖骨, 护膝( kneecap的名词复数 )
 kneed	10	ni:d	a. 有膝一般的关节的, 有节的
 kneehigh	10	ˊhiːˊhai	高及膝的
 kneehole	10	'ni:hәul	n. (桌下)可容双膝的地方
@@ -1929,28 +1929,28 @@ kneel	4	ni:l	vi. 跪下
 kneel down	4		跪下
 kneel-in	10	'ni:lin	n. 祈祷示威
 kneeler	9	'ni:lә	n. 跪者, 跪拜者, 跪台
-kneeling	8		n. 跪着, 跪下
-kneels	10	ni:lz	v. 跪( kneel的第三人称单数 )
+kneeling	4		n. 跪着, 跪下
+kneels	4	ni:lz	v. 跪( kneel的第三人称单数 )	vi. 跪下
 kneepad	10	'ni:pæd	n. 护膝
 kneepan	10	'ni:pæn	n. 膝盖骨
 kneepiece	10	'ni:pi:s	n. (盔甲的)护膝部分, 护膝甲
 kneeroom	10	'ni:ru:m	n. (汽车、飞机等座位前)容膝的空间,座前档
-knees	10	ni:z	n. 膝( knee的复数形式 ); 膝盖; （裤子的）膝部; 坐下时)大腿朝上的面
+knees	2	ni:z	n. 膝( knee的复数形式 ); 膝盖; （裤子的）膝部; 坐下时)大腿朝上的面
 kneesie	10	'ni:zi	n. <口>(调情或以示亲昵的)碰膝盖, 到碰膝盖地步的亲昵关系
 kneesy	10	'ni:zi	n. <口>(调情或以示亲昵的)碰膝盖, 到碰膝盖地步的亲昵关系
 kneippism	10	'knaipizm	克奈普氏法, 践露疗法
 knell	7	nel	n. 丧钟声, 哀伤的声音, 凶兆	v. 鸣丧钟
-knelled	10	neld	v. 丧钟声( knell的过去式和过去分词 ); 某事物结束的象征
+knelled	7	neld	v. 丧钟声( knell的过去式和过去分词 ); 某事物结束的象征
 knelling	10	nelɪŋ	v. 丧钟声( knell的现在分词 ); 某事物结束的象征
-knells	10	nelz	n. 丧钟声( knell的名词复数 ); 某事物结束的象征
-knelt	10	nelt	v. 跪下（kneel的过去式）
+knells	7	nelz	n. 丧钟声( knell的名词复数 ); 某事物结束的象征
+knelt	4	nelt	v. 跪下（kneel的过去式）	vi. 跪下
 knephopelagic	10	,ni:fәupi'lædʒik	深海中层的
 knesset	8	'kneset	n. (以色列)议会
-knew	10	nju:	know的过去式
+knew	1	nju:	know的过去式	v. 知道, 了解, 认识, 确信
 knib	10	nib	小粒(生丝疵点)
 knicker	9		女裤
 knickerbocker	9	'nikәbɔkә	n. 荷兰移民的后代, 纽约人, 灯笼裤
-knickerbockers	10	'nikәbɔkәz	灯笼裤
+knickerbockers	9	'nikәbɔkәz	灯笼裤
 knickers	5	'nikәz	n. 短裤, 灯笼裤
 knickknack	10	'niknæk	n. 小衣饰, 小玩具
 knickknackery	10	'nik,nækәri	n. 小家具[小玩意,小饰品]之类
@@ -1961,14 +1961,14 @@ knife-board	10	'naifbɔ:d	n. 磨餐刀板
 knife-edged	10	'naifedʒd	a. 锋利的, 锐利的
 knife-edges	10	'naifedʒ	n. 刀刃；锐利物；处于紧要关头；十分焦虑
 knifeboard	10	'naifbɒ:d	n. 磨刀板
-knifed	10	naift	v. 刮涂( knifing的过去式和过去分词 ); 刮膜; 切深; 切割
+knifed	3	naift	v. 刮涂( knifing的过去式和过去分词 ); 刮膜; 切深; 切割
 knifefish	10	'naiffiʃ	n. [鱼类]小刀鱼
 knifepoint	8	'naifpɔint	n. 刀尖
 knifer	10	'naifә	搅土器, 剖土机
 kniferest	10	'naifrest	n. (餐桌上的)刀叉架
-knifes	10	ˈnaifiŋz	v. 刮涂( knifing的第三人称单数 ); 刮膜; 切深; 切割
+knifes	3	ˈnaifiŋz	v. 刮涂( knifing的第三人称单数 ); 刮膜; 切深; 切割
 knifesmith	10	'naifsmiθ	n. 刀匠
-knifing	10	'naifiŋ	刮涂, 刮膜, 切深, 切割
+knifing	3	'naifiŋ	刮涂, 刮膜, 切深, 切割
 knight	4	nait	n. 骑士, 爵士	vt. 授以爵位
 knight bachelor	4		(英国)最低勋位爵士
 knight commander	4		第二级爵士
@@ -1976,11 +1976,11 @@ knight of fortune	4		冒险家
 knight-errant	10	'nait'erәnt	n. 游侠骑士, 侠客, 堂吉诃德式的人
 knight-errantry	10	'nait'erәntri	n. 骑士风尚, 侠义行为, 堂吉诃德式的行为
 knightage	10	'naitidʒ	n. 爵士, 爵士名录
-knighted	10	naɪt	n. 骑士, 武士；爵士	vt. 授以爵位	n. (Knight)人名；(英)奈特
+knighted	4	naɪt	n. 骑士, 武士；爵士	vt. 授以爵位	n. (Knight)人名；(英)奈特
 knighthead	10	'naithed	n. 支撑杆
 knighthood	7	'naithud	n. 骑士身分, 骑士气质, 骑士
-knighthoods	10	ˈnaɪtˌhʊdz	n. 爵士[骑士]头衔[品位、身份]( knighthood的复数形式 )
-knighting	10	naɪt	n. 骑士, 武士；爵士	vt. 授以爵位	n. (Knight)人名；(英)奈特
+knighthoods	7	ˈnaɪtˌhʊdz	n. 爵士[骑士]头衔[品位、身份]( knighthood的复数形式 )
+knighting	4	naɪt	n. 骑士, 武士；爵士	vt. 授以爵位	n. (Knight)人名；(英)奈特
 knightley	9		奈特利（姓氏）
 knightliness	10	'naɪtlɪnəs	n. 骑士的, 勋爵士的, 骑士似的
 knightly	8	'naitli	a. 骑士的, 勇敢的, 侠义的
@@ -1995,21 +1995,21 @@ knit up	3		织补, 结束
 knitback	10	'nit,bæk	接骨多毛草
 knitgoods	10	'nit^jdz	n. 针织品
 knitmesh	10	'nit,meʃ	织网
-knits	10	nits	v. （使）愈合( knit的第三人称单数 ); 编结; （使）紧密地结合; 织平针
-knitted	6		knit的过去式和过去分词
+knits	3	nits	v. （使）愈合( knit的第三人称单数 ); 编结; （使）紧密地结合; 织平针
+knitted	3		knit的过去式和过去分词	v. 编织, 结合
 knitter	5	'nitә	n. 编结者, 编织工人, 编织机, 针织机	[化] 编织机
-knitting	4	'nitiŋ	n. 编结, 针织法, 针织, 编结法, 编结物, 针织品	[医] 骨愈合
-knitting machine	4	ˈnɪtɪŋ məˈʃi:n	n. 编织机，针织机
-knitting needle	4	ˈnɪtɪŋ ˈni:dl	n. 编织品, 针织
+knitting	3	'nitiŋ	n. 编结, 针织法, 针织, 编结法, 编结物, 针织品	[医] 骨愈合
+knitting machine	3	ˈnɪtɪŋ məˈʃi:n	n. 编织机，针织机
+knitting needle	3	ˈnɪtɪŋ ˈni:dl	n. 编织品, 针织
 knittles	10	'nitlz	[pl. ]双股绳索
 knitwear	7	'nit,weә	n. 针织品
 knitwork	10	nɪtwɜ:k	n. 编织业，编织品
-knives	10	naivz	pl. 刀子
+knives	3	naivz	pl. 刀子
 kno	9		abbr. Kano, Nigeria (tracking station) 卡努搜查局, 尼日利亚
 knob	5	nɒb	n. 把手, 瘤, 旋钮, 球形突出物	vt. 使有球形突出物	vi. 鼓起
 knobber	10	'nɔbә	[英]二岁(牡)鹿
 knobbiness	10	'nɒbinis	n. 多节, 多瘤
-knobbing	10	'nɒbɪŋ	粗琢块石
+knobbing	5	'nɒbɪŋ	粗琢块石
 knobble	10	'nɒbl	n. 小节, 小瘤
 knobbler	10	'nɔbl	n. 小节, 小瘤；疙瘩；小的球形突出物	vt. 从采出的石料中去除(碎块)
 knobbling	10	'nɔbliŋ	制铁坯(搅炼法一步操作)
@@ -2046,22 +2046,22 @@ knockabout	9	'nɒkәbaut	a. 乱打的, 喧嚣的, 放荡性的	n. 喧闹的争�
 knockback	10	ˊnɒkbæk	n. 拒绝
 knockbal	10	'nɔk,bәl	叔丁威, 特灭威
 knockdown	8	'nɒkdaun	a. 击倒的, 可拆卸的, 廉价的	n. 压倒, 可拆卸家具
-knocked	10	nɔkt	v. 敲, 击, 打( knock的过去式和过去分词 ); （心）怦怦跳; 把…撞击成（某种状态）; 批评
+knocked	2	nɔkt	v. 敲, 击, 打( knock的过去式和过去分词 ); （心）怦怦跳; 把…撞击成（某种状态）; 批评
 knocked-down	10	'nɔktdajn	a. 未装配的,拆装的
 knocker	7	'nɒkә	n. 敲击者(或物), 敲门者, 门环	[电] 开锤
-knockers	10	'nɒkəz	n. <俚>（女人的）一对乳房（用此词会冒犯女性）; 门环( knocker的复数形式 ); 吹毛求疵的人
-knocking	7	'nɔkiŋ	[机] 爆震内燃机
-knockings	10	nɒkɪŋz	泥浆筛余物; 爆震
+knockers	7	'nɒkəz	n. <俚>（女人的）一对乳房（用此词会冒犯女性）; 门环( knocker的复数形式 ); 吹毛求疵的人
+knocking	2	'nɔkiŋ	[机] 爆震内燃机
+knockings	2	nɒkɪŋz	泥浆筛余物; 爆震
 knockoff	7	'nɒkɔ:f	n. 名牌仿制品; 冒牌服装
 knockout	6	'nɔ'kaut	n. (拳击)击倒对方, 被击倒, 击倒, (非正式)令人倾慕的人/物, 轰动的事物	a. 击倒的, 引人注目的, 轰动的, 使昏迷的
-knockouts	10	'nɒkaʊts	n. 击昏( knockout的复数形式 ); 击倒; 摧毁性; 淘汰赛
-knocks	10	nɔks	n. 短促的敲打（声）( knock的名词复数 ); 爆震声; 敲击声; 敲门（或窗等）声	v. 敲, 击, 打( knock的第三人称单数 ); （心）怦怦跳; 把…撞击成（某种状态）; 批评
+knockouts	6	'nɒkaʊts	n. 击昏( knockout的复数形式 ); 击倒; 摧毁性; 淘汰赛
+knocks	2	nɔks	n. 短促的敲打（声）( knock的名词复数 ); 爆震声; 敲击声; 敲门（或窗等）声	v. 敲, 击, 打( knock的第三人称单数 ); （心）怦怦跳; 把…撞击成（某种状态）; 批评
 knockup	10	nɒkʌp	n. [竞赛] 暖身练习
 knockwurst	10	'nɔkw\\\\:st	n. (knackwurst之变体)大香肠
 knoff	10	nɔf	一种荷兰小型二桅渔船
 knoll	7	nәul	n. 小山, 圆丘	vt. 敲钟	vi. 敲响
 knollite	10	'nɔlait	叶沸石
-knolls	10	'nəʊlz	n. 小圆丘, 小土墩( knoll的复数形式 )
+knolls	7	'nəʊlz	n. 小圆丘, 小土墩( knoll的复数形式 )
 knoop	10	nu:p	努普显微压痕硬度试验仪
 knop	10	nɒp	n. 球形手把, 蕾形装饰, 流苏
 knopf	9		n. (Knopf)人名；(德、瑞典、捷)克诺普夫；(英)克诺夫
@@ -2079,12 +2079,12 @@ knotgrass	10	'nɒtgræs	n. 两耳草
 knothole	8	'nɒthәul	n. 节孔
 knotless	10	nɒt'les	a. 没有结的, 没有节的
 knott	8		n. (Knott)人名；(德)克诺特；(英)诺特
-knotted	7	'nɔtid	a. 多节的, 有节的；棘手的
+knotted	4	'nɔtid	a. 多节的, 有节的；棘手的
 knotter	10	'nɔtә	n. 打结的人[物], 解结的人[物]
 knotterman	10	'nɔtәmәn	粗筛工
-knottier	10	ˈnɔti:ə	a. （指木材）多结节的( knotty的比较级 ); 多节瘤的; 困难的; 棘手的
+knottier	7	ˈnɔti:ə	a. （指木材）多结节的( knotty的比较级 ); 多节瘤的; 困难的; 棘手的
 knottiness	10	'nɒtinis	n. 多节, 纠纷, 难题
-knotting	10	'nɔtiŋ	n. 结形花边, 打结；结绳
+knotting	4	'nɔtiŋ	n. 结形花边, 打结；结绳
 knotty	7	'nɒti	a. 有结的, 多节的, 多瘤的, 棘手的
 knotwork	10	'nɒtwә:k	n. 编结工艺
 knotwort	10	'nɒtwɜːt	n. knotgrass
@@ -2119,7 +2119,7 @@ knowall	10	ˊnouɒːl	万事通
 knower	8		n. 认识者；理解者
 knowest	10	nəʊ	vt. 知道, 了解, 懂得, 通晓, 掌握…的知识(或技能)：；确知, 确信, 确认：	vi. 知道, 了解, 懂得, 确知, 知情：	n. [口语]知道, 知晓, 知情[主要用于习语]
 knowhow	9		n. 情报；实际的能力；专门技术；诀窍, 技巧
-knowing	6	'nәuiŋ	a. 博学的, 聪颖的, 精明的
+knowing	1	'nәuiŋ	a. 博学的, 聪颖的, 精明的
 knowingly	6	'nәjiŋli	adv. 会意地, 心照不宣地, 故意地, 有意地, 老练地	[法] 心照不宣地, 故意地, 有意地
 knowingness	9		n. 知道
 knowledgable	9	'nɔlidʒәbl	a. 知识渊博的, 有见识的
@@ -2132,8 +2132,8 @@ knowledgeable	5	'nɒlidʒәbl	a. 聪明的, 有知识的
 knowledgeably	8		adv. 有知识地；聪明地
 knowles	7		n. 美国楼氏电子
 knowlton	9		诺尔顿
-known	3	nәun	a. 已知的, 有名的	know的过去分词
-known as	3		被称为, 公认为
+known	1	nәun	a. 已知的, 有名的	know的过去分词
+known as	1		被称为, 公认为
 knowsley	8		诺斯利
 knox	6	nɔks	n. 诺克斯（姓氏）
 knoxville	10	'nɔksvil	n. 诺克斯维尔（地名, 美国田纳西州东部城市）
@@ -2145,14 +2145,14 @@ knuckle-dusters	10	'nʌkld'ʌstəz	n. 指节铜套（一种打架时用的凶器
 knuckleball	9	'nʌklbɔ:l	n. [棒](投手投出的)不旋转球
 knuckleballer	9	'nʌkl,bɔ:lә(r)	n. [棒]不旋转球投手
 knucklebone	10	'nʌklbәjn	n. 指关节骨, 骨
-knuckled	10	ˈnʌkld	v. （指人）指关节( knuckle的过去式和过去分词 ); （指动物）膝关节, 踝
+knuckled	5	ˈnʌkld	v. （指人）指关节( knuckle的过去式和过去分词 ); （指动物）膝关节, 踝
 knuckleduster	9	'nʌkl,dʌstә(r)	n. [常作～s]=brass knuckles
 knucklehead	8	'nʌklhed	n. <美> 蠢人, 傻瓜
 knuckleheaded	10	'nʌklhedɪd	a. 愚笨无知的
-knuckleheads	10	'nʌk(ə)lhed	n. 蠢人；傻瓜
+knuckleheads	8	'nʌk(ə)lhed	n. 蠢人；傻瓜
 knuckler	10	'nʌklә	n. (=knuckle ball)[棒球] 慢速变化球
-knuckles	10	ˈnʌklz	n. （指人）指关节( knuckle的名词复数 ); （指动物）膝关节, 踝	v. （指人）指关节( knuckle的第三人称单数 ); （指动物）膝关节, 踝
-knuckling	10	'nʌkliŋ	突球
+knuckles	5	ˈnʌklz	n. （指人）指关节( knuckle的名词复数 ); （指动物）膝关节, 踝	v. （指人）指关节( knuckle的第三人称单数 ); （指动物）膝关节, 踝
+knuckling	5	'nʌkliŋ	突球
 knudsen	10	'nu:dsən	n. 努森（M·H·C, 1871-1949, 丹麦物理学家）
 knur	10	n\\\\:(r)	n. 硬节, 瘤, 木球
 knurl	10	nә:l	n. 木节, 木瘤, 隆起
@@ -2170,7 +2170,7 @@ koa	10	'kәuә	n. 寇阿相思树
 koagamin	10	,kәuә'^æmin	可阿加明(止血用注射剂)
 koagulen	10	,kәuә'^ulin	(=cogulen)科阿古伦(止血剂)
 koala	8	kә'ɑ:lә	n. 袋熊
-koalas	10	kəʊˈɑ:ləz	n. 树袋熊( koala的复数形式 )
+koalas	8	kəʊˈɑ:ləz	n. 树袋熊( koala的复数形式 )	n. 袋熊
 koali	10	kәu'ɑ:li	番薯
 koalmobile	10	,kәul'mәubail	自行式井下无轨矿车
 koan	8	'kәuɑ:n	n. [佛教] 心印, 以心传心
@@ -2345,7 +2345,7 @@ koodilite	10	'ku:di,lait	杆沸石
 kook	8	ku:k	n. 怪人, 疯子
 kookie	10	'kuki	a. [美国口语]；古怪的；愚蠢的
 kookiness	10	'kʊkɪnəs	n. 傻, 发狂
-kooks	10	ku:ks	n. <美口>怪人( kook的复数形式 ); 疯子; 怪癖的; 疯狂的
+kooks	8	ku:ks	n. <美口>怪人( kook的复数形式 ); 疯子; 怪癖的; 疯狂的
 kooky	8	'ku:ki	a. 古怪的, 乖僻的, 疯狂的, 讨厌的
 koolokamba	10	,ku:lә'kæmbә	西非黑猩猩
 koombar	10	'ku:mbә	云南石梓
@@ -2364,7 +2364,7 @@ kootcha	10	'ku:tʃә	库查蜜蜂
 kootnee	10	'ku:tni:	库特尼花布(有光印花棉布)
 kop	8	kɔp	n. (南非的)小山, 山, 山岳
 kopeck	9	'kәupek	n. 苏联小铜板, 货币单位
-kopecks	10	'kəupek	n. 戈比；苏联小铜板；货币单位（等于copeck）
+kopecks	9	'kəupek	n. 戈比；苏联小铜板；货币单位（等于copeck）
 kopek	10	'kәupek	n. 苏联小铜板, 苏联的货币单位
 kopflichtbad	10	kәupf'liʃtbɑ:d	[德]头部电光浴
 kopfring	10	'kɔ:pfriŋ	n. 弹端环
@@ -2396,7 +2396,7 @@ korda	8		n. (Korda)人名；(塞、匈、捷、罗)科尔达；(英)科达
 korea	3	kә'riә	n. 朝鲜, 韩国
 korea bay	3		朝鲜湾（朝鲜半岛西北岸同中国辽东半岛之间）
 korean	3	kә'riәn	n. 朝鲜人, 朝鲜语	a. 朝鲜人的, 朝鲜语的
-koreans	10	kəˈri:ənz	n. 朝鲜人, 朝鲜国民( Korean的复数形式 ); 朝鲜语
+koreans	3	kəˈri:ənz	n. 朝鲜人, 朝鲜国民( Korean的复数形式 ); 朝鲜语
 koreas	10	kə'rɪə	n. 韩国；朝鲜
 korimako	10	,kәurә'mɑ:kәu	黑尾钟鸣鸟
 korin	10	'kәurin	赤额瞪羚
@@ -2456,9 +2456,9 @@ kow-tow	10	kaʊ'taʊ	vi. 叩头；卑躬屈膝	n. 叩头
 kowhai	10	'kәuai	n. (新西兰)四翅槐树
 kowloon	9	'kaj'lu:n	n. 九龙（香港对面的半岛）；九龙港埠
 kowtow	8	.kәu'tau	n. 磕头	vi. 叩头
-kowtowed	10	kaʊˈtaʊd	v. 叩头( kowtow的过去式和过去分词 ); 顺从; 惟命是从; （对…）卑躬屈膝
-kowtowing	10	kaʊˈtaʊɪŋ	v. 叩头( kowtow的现在分词 ); 顺从; 惟命是从; （对…）卑躬屈膝
-kowtows	10	kaʊˈtaʊz	v. 叩头( kowtow的第三人称单数 ); 顺从; 惟命是从; （对…）卑躬屈膝
+kowtowed	8	kaʊˈtaʊd	v. 叩头( kowtow的过去式和过去分词 ); 顺从; 惟命是从; （对…）卑躬屈膝
+kowtowing	8	kaʊˈtaʊɪŋ	v. 叩头( kowtow的现在分词 ); 顺从; 惟命是从; （对…）卑躬屈膝
+kowtows	8	kaʊˈtaʊz	v. 叩头( kowtow的第三人称单数 ); 顺从; 惟命是从; （对…）卑躬屈膝
 koza	10	'kәjzә	<日>n.(日本大学内由一名教授、一名副教授、数名助手和技术员组成的)教研组
 kozai	10	kəʊ'zaɪ	[体]劫材
 kozhanovite	10	kә'ʒɑ:nә,vait	水硅磷钛镧矿
@@ -2496,7 +2496,7 @@ kraus	9		n. (Kraus)人名；(罗、西、捷、法、塞、俄、瑞典、波、
 krausite	10	'krәu,sait	钾铁矾
 krauss	9		n. (Krauss)人名；(德、英、罗、瑞典、西)克劳斯	克劳斯
 kraut	8	kraut	n. 德国佬
-krauts	10	kraut	n. 酸泡菜；德国人
+krauts	8	kraut	n. 酸泡菜；德国人
 kray	8		[地名] 边疆区（俄语）
 kreatin	10	'kri:tin	肌酸, 甲胍基乙酸
 kreatinase	10	'kri:tineis	肌酸(脱水)酶
@@ -2743,7 +2743,7 @@ kuttern	10	'kʌtәn	铜碲合金
 kuvasz	10	'ku:vɑ:s	白警犬
 kuwait	4	kә'wait	n. 科威特
 kuwaiti	5	ku'weiti, kә'waiti	a. 科威特的, 科威特人的	n. 科威特人
-kuwaitis	10	kuˈweitiz	n. 科威特人( Kuwaiti的复数形式 )
+kuwaitis	5	kuˈweitiz	n. 科威特人( Kuwaiti的复数形式 )	a. 科威特的, 科威特人的	n. 科威特人
 kuweh	10	kә'wei	沟
 ]=])
 B("kv", [=[

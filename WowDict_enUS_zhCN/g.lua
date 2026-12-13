@@ -18,17 +18,17 @@ gaa	9		abbr. ground-aided acquisition 地面辅助接收
 gab	8	gæb	n. 空谈, 爱说话, 多嘴	vi. 空谈, 瞎扯, 唠叨
 gabarage	10	'ɡæbærɪdʒ	<爱>打包用粗布
 gabardine	8	'gæbәdi:n	n. 华达呢, 粗布
-gabardines	10	ˈɡæbədi:nz	n. 一种斜纹防水布料, 一种宽松的长袍, 华达呢( gabardine的复数形式 )
+gabardines	8	ˈɡæbədi:nz	n. 一种斜纹防水布料, 一种宽松的长袍, 华达呢( gabardine的复数形式 )
 gabbard	10	'^æbәd	苏格兰昔时的帆船
 gabbed	10	ɡæbd	v. 空谈, 唠叨, 瞎扯( gab的过去式和过去分词 )
 gabber	10	'gæbә	n. 唠叨的人
 gabbies	10	'^æbiz	[pl. ] [美俚](=talkie)有声电影
-gabbing	10	ɡæbɪŋ	v. 空谈, 唠叨, 瞎扯( gab的现在分词 )
+gabbing	8	ɡæbɪŋ	v. 空谈, 唠叨, 瞎扯( gab的现在分词 )
 gabble	8	'gæbl	vi. 七嘴八嘴地说, 喋喋不休地说	vt. 急促地说	n. 急促讲出而叫人听不清的话, 废话
-gabbled	10	ˈgæbəld	v. 急促地说, 不清地说( gabble的过去式和过去分词 )
+gabbled	8	ˈgæbəld	v. 急促地说, 不清地说( gabble的过去式和过去分词 )
 gabblement	10	'^æblmәnt	n. <古>=gabble
-gabbles	10	ˈgæbəlz	v. 急促地说, 不清地说( gabble的第三人称单数 )
-gabbling	10	ˈgæbəlɪŋ	v. 急促地说, 不清地说( gabble的现在分词 )
+gabbles	8	ˈgæbəlz	v. 急促地说, 不清地说( gabble的第三人称单数 )
+gabbling	8	ˈgæbəlɪŋ	v. 急促地说, 不清地说( gabble的现在分词 )
 gabbrite	10	'^æbrait	淡辉长细晶岩
 gabbromycin	10	^æbrәu'maisin	(=paromomycin)[商]巴龙霉素
 gabby	9	'^æbi	a. 饶舌的
@@ -45,7 +45,7 @@ gabioned	10	'geɪbɪən	n. (旧时筑堡垒盛土石用的)篾筐, 堡篮, 泥�
 gable	6	'geibl	n. 山形墙, 人字板
 gabled	8	'geibld	a. 有山形墙的, 人字板制作的
 gabler	9		n. 加布勒（人名）
-gables	10	ˈɡeiblz	n. 尖顶屋两端的山形墙( gable的复数形式 )
+gables	6	ˈɡeiblz	n. 尖顶屋两端的山形墙( gable的复数形式 )
 gablock	10	'^eiblɔk	铁杆, 铁钎, 铁梃
 gabon	8	^a'b	n. 加蓬（非洲中西部国家）
 gaboon	10	^ә'bu:n	n. 痰盂
@@ -65,12 +65,12 @@ gadarene	10	.gædә'ri:n	a. 朝下的, 猛冲的
 gadbee	10	'^ædbi:	n. 牛虻,马虻,(以尖锐批评)讨人厌者,有意搅得他人不得安宁者
 gadd	9		n. (Gadd)人名；(英、法、意、葡、芬、瑞典)加德
 gaddafi	8		n. (Gaddafi)人名；(阿拉伯)卡扎菲
-gadded	10	ɡædid	v. 闲逛( gad的过去式和过去分词 ); 游荡; 找乐子; 用铁棒刺
+gadded	9	ɡædid	v. 闲逛( gad的过去式和过去分词 ); 游荡; 找乐子; 用铁棒刺
 gadder	10	'^ædә	凿岩机
 gaddi	10	'^ʌdi	n. (君王坐的)垫子, 王座
-gadding	10	'^ædiŋ	叮搔症, 蔓生的
+gadding	9	'^ædiŋ	叮搔症, 蔓生的
 gade	10	^eid	鳕类鱼
-gadflies	10	ˈgædˌflaɪz	n. 牛虻( gadfly的名词复数 )
+gadflies	8	ˈgædˌflaɪz	n. 牛虻( gadfly的名词复数 )
 gadfly	8	'gædflai	n. 形似苍蝇, 牛虻, 讨厌的人	[医] 虻
 gadget	5	'gædʒit	n. 小配件, 小玩意, 诡计
 gadgeteer	10	.gædʒi'tiә	n. 摆弄小玩意的人
@@ -86,7 +86,7 @@ gadolinium	9	.gædә'liniәm	n. 钆	[化] 钆
 gadose	10	'^ædәus	鳕肝油脂
 gadroon	10	^ә'dru:n	n. 圆模雕刻装饰
 gadrooning	10	gə'druːn	n. 圆模雕刻装饰；卵形或杏仁形刻纹	vt. 饰串珠状缘饰于…；饰凹槽装饰于…
-gads	10	ɡædz	v. 闲逛( gad的第三人称单数 ); 游荡; 找乐子; 用铁棒刺
+gads	9	ɡædz	v. 闲逛( gad的第三人称单数 ); 游荡; 找乐子; 用铁棒刺
 gadwall	9	'^ædwɔ:l	n. 赤膀鸭
 gadzookery	10	'ɡædzu:kərɪ	n. <英>运用古语
 gae	10	^ei	[苏] give 的过去式
@@ -96,11 +96,11 @@ gaelic	6	'geilik	n. 盖尔语	a. 盖尔人的
 gaff	8	gæf	n. 鱼叉, 斜桁	vt. 用鱼叉捉, 用鱼钩拖上来, 欺骗
 gaff-topsail	10	'^æf'tɔpseil,-sәl	n. 斜桁中帆
 gaffe	7	gæf	n. 过失, 失态, 出丑
-gaffed	10	gæf	n. 鱼叉；斜桁；低级娱乐场所	vt. 用鱼叉捉；用鱼钩拖上来；欺骗	vi. 赌博	n. (Gaff)人名；(英)加夫
+gaffed	8	gæf	n. 鱼叉；斜桁；低级娱乐场所	vt. 用鱼叉捉；用鱼钩拖上来；欺骗	vi. 赌博	n. (Gaff)人名；(英)加夫
 gaffer	8	'gæfә	n. 乡下老头, 老人, 领班, 照明工
-gaffers	10	ˈɡæfəz	n. 老人, 乡下老头, 领班( gaffer的复数形式 )
-gaffes	10	gæfs	n. 失礼, 出丑( gaffe的复数形式 )
-gaffing	10	'^æfiŋ	剥蚀, 剥落, 擦伤
+gaffers	8	ˈɡæfəz	n. 老人, 乡下老头, 领班( gaffer的复数形式 )
+gaffes	7	gæfs	n. 失礼, 出丑( gaffe的复数形式 )	n. 过失, 失态, 出丑
+gaffing	8	'^æfiŋ	剥蚀, 剥落, 擦伤
 gaffkemia	10	,^æf'ki:miә	高夫败血症
 gaffney	9		n. (Gaffney)人名；(英)加夫尼
 gaffsail	10	'^æfseil,-sәl	n. [船](上缘张在斜桁上的)斜桁帆
@@ -116,14 +116,14 @@ gagbit	10	'^æ^bit	n. 马衔
 gage	8	geidʒ	n. 抵押品, 挑战	vt. 以...为担保, 以...为赌注	n. 抵押品, 标准度量, 计量器	vt. 精确计量, 估计
 gaged	10	geɪdʒ	vt. 以…为担保；以…为赌注	n. 计量器；挑战；抵押品	n. (Gage)人名；(塞)加格；(英)盖奇；(葡)加热
 gager	10	'^eidʒә	n. 计量者[物], 检量官
-gages	10	'ɡeɪdʒɪz	计量器
+gages	8	'ɡeɪdʒɪz	计量器
 gagger	10	'gægә	n. 塞住别人的口, 笑料的作者, (善于插科打浑的)喜剧演员	[机] 吊骨, 撑条, 插条
 gaggery	10	'^æ^әri	n. 开玩笑
-gagging	9		n. 矫正, 冷矫正
+gagging	5		n. 矫正, 冷矫正
 gaggle	7	'gægl	n. 鹅群, 一群, 嘎嘎叫声	vi. 嘎嘎地叫
-gaggled	10	'gæg(ə)l	n. 一群；鹅群；咯咯声	vi. 嘎嘎叫
-gaggles	10	ˈgægəlz	n. （鹅）群( gaggle的名词复数 ); <口>散乱的一群, 缺乏组织的团体
-gaggling	10	'gæg(ə)l	n. 一群；鹅群；咯咯声	vi. 嘎嘎叫
+gaggled	7	'gæg(ə)l	n. 一群；鹅群；咯咯声	vi. 嘎嘎叫
+gaggles	7	ˈgægəlz	n. （鹅）群( gaggle的名词复数 ); <口>散乱的一群, 缺乏组织的团体
+gaggling	7	'gæg(ə)l	n. 一群；鹅群；咯咯声	vi. 嘎嘎叫
 gaggy	10	'^æ^i	a. <美>插科打诨很多(尤指过多)的
 gagman	10	'gægmәn	n. 笑料作者, (善于插科打浑的)喜剧演员
 gagster	10	'gægstә	n. 笑料作者, (善于插科打浑的)喜剧演员
@@ -165,19 +165,19 @@ gain weight	2		体重增加
 gainable	10	'geinәbl	a. 可得到的
 gaine	10	^ein	(只刻出头部的) 半身雕像的下半部
 gainer	8	'geinә	n. 获得者, 得利者, 胜利者	[经] 获利者
-gainers	10	ˈɡeinəz	n. 得利者, 胜利者, 获得者( gainer的复数形式 )
+gainers	8	ˈɡeinəz	n. 得利者, 胜利者, 获得者( gainer的复数形式 )
 gainful	8	'geinful	a. 有利益的, 唯利是图的
 gainfully	8	'ɡeɪnfəlɪ	adv. 有利益地, 有收入地
 gaingiving	10	'^ein,^iviŋ	n. 疑虑, 疑惧
-gaining	8	'^einiŋ	n. 增进单向开槽；单向开槽
+gaining	2	'^einiŋ	n. 增进单向开槽；单向开槽
 gainings	10	'^einiŋz	n. 收入, 赢得的东西, 收益
 gainless	10	'^einlis	a. 无利可图的, 没有进展的, 一无所获的	[经] 无利可图的, 一无所获的
 gainly	10	'geinli	a. 优美的, 清秀的
-gains	10	ɡeinz	n. 收益；利益；腰槽；榫眼（gain的复数）
+gains	2	ɡeinz	n. 收益；利益；腰槽；榫眼（gain的复数）	n. 增益, 获得, 利润, 收获, 增加	vt. 得到, 增进, 赚到	vi. 获利, 增加
 gainsaid	@gainsay
 gainsay	8	gein'sei	vt. 否定, 反驳	n. 否认, 反驳, 反对
-gainsaying	10	geɪnˈseɪŋ	v. 否认, 反驳( gainsay的现在分词 )
-gainsays	10	ˌgeɪnˈsez	v. 否认, 反驳( gainsay的第三人称单数 )
+gainsaying	8	geɪnˈseɪŋ	v. 否认, 反驳( gainsay的现在分词 )
+gainsays	8	ˌgeɪnˈsez	v. 否认, 反驳( gainsay的第三人称单数 )
 gainsborough	7		n. (Gainsborough)人名；(英)盖恩斯伯勒
 gainst	10	^einst	prep. 反抗, 抵抗(=against)
 gairfowl	10	'ɡeəfaul	n. =great auk
@@ -186,7 +186,7 @@ gait	5	geit	n. 步法, 步态	vt. 训练...的步法
 gaita	10	'^aitә	<西>n.西班牙风笛
 gaited	10	'ɡeitid	a. 某种步态的
 gaiter	8	'geitә	n. 绑腿, 长统橡胶靴
-gaits	10	geɪts	n. 步态, 步法( gait的复数形式 )
+gaits	5	geɪts	n. 步态, 步法( gait的复数形式 )	n. 步法, 步态	vt. 训练...的步法
 gaitskell	8	'^eitskәl	盖茨克尔(姓氏)
 gaize	10	^eiz	<法>n.[地]海绿云母细砂岩
 gajite	10	'^eijait	羟菱钙镁矿
@@ -242,12 +242,12 @@ galapago	9	^ә'lɑ:pә,^әu	加拉帕戈斯陆龟[象龟]
 galapagos	8		n. 加拉帕戈斯群岛（厄瓜多尔）
 galapectite	10	^ә'læpik,tait	埃洛石
 galarastra	10	^ә'læræstrә	外颚叶毛列
-galas	10	ˈgeɪləz	n. 节日, 庆祝, 盛会( gala的复数形式 )
+galas	5	ˈgeɪləz	n. 节日, 庆祝, 盛会( gala的复数形式 )
 galatea	10	.gælә'ti:ә	n. 盖拉提布
 galatian	8	^ә'leiʃәn	n. (位于小亚细亚中部的古国)迦拉太人	a. 迦拉太的, 迦拉太人的
 galatine	10	'^ælәti:n	n. (=galantine)一种滤去骨的冷冻食品
 galavant	10	'^ælәvænt	vi.闲逛, 与异性闲荡
-galaxies	10	'gæləksi	n. 星系( galaxy的名词复数 ); 银河系; 一群（杰出或著名的人物）
+galaxies	3	'gæləksi	n. 星系( galaxy的名词复数 ); 银河系; 一群（杰出或著名的人物）
 galaxite	10	'^ei,læk,said	锰尖晶石
 galaxoid	10	'^ælәk,sɔid	星系体
 galaxolide	10	'^ælәksә,laid	加乐麝香
@@ -318,14 +318,14 @@ gallant	6	'gælәnt	a. 英勇的, 壮丽的, 华丽的
 gallanted	10	'gæl(ə)nt; gə'lænt	a. 英勇的, 勇敢的；华丽的；雄伟的	n. (Gallant)人名；(法)加朗；(英)加伦特
 gallanting	10	'gæl(ə)nt; gə'lænt	a. 英勇的, 勇敢的；华丽的；雄伟的	n. (Gallant)人名；(法)加朗；(英)加伦特
 gallantly	8	'gælәntli	adv. 漂亮地, 勇敢地, 献殷勤地
-gallantries	10	ˈgæləntri:z	n. 勇敢( gallantry的名词复数 ); （对女子的）殷勤; 礼貌的言行
+gallantries	7	ˈgæləntri:z	n. 勇敢( gallantry的名词复数 ); （对女子的）殷勤; 礼貌的言行
 gallantry	7	'gælәntri	n. 华丽, 豪勇, 勇敢行为
 gallbladder	8	'gɒ:lblædә	n. 胆囊	[医] 胆囊
 galle	9	^ɑ:l	n. 加勒（斯里兰卡西南部港市）
 galleass	10	'ɡælɪəs	n. (16-17世纪地中海的)三桅帆装军舰
 gallego	10	ɡəl'jeiɡəu	n. [气象] 加耶果风
 galleon	7	'^æliәn	n. 大帆船
-galleons	10	ˈɡæliənz	n. 大型帆船( galleon的复数形式 )
+galleons	7	ˈɡæliənz	n. 大型帆船( galleon的复数形式 )	n. 大帆船
 galleria	8	ˌgælə'rɪə	n. 风雨商业街廊
 gallerid	10	'^ælәrid	多层洞穴
 galleried	9	'^ælәrid	a. 有长廊的
@@ -338,7 +338,7 @@ gallet	10	'^ælit	n. 石片, 碎片
 galleta	10	^ә'jetә	n. <美>(美国西南部和墨西哥用作饲料的)牧草
 galley	6	'gæli	n. 战舰, 军舰
 galley-west	10	'^æliwest,,^æli'w-	adv. 混乱, 彻底地
-galleys	10	ˈgæli:z	n. 平底大船, 战舰( galley的名词复数 ); （船上或航空器上的）厨房
+galleys	6	ˈgæli:z	n. 平底大船, 战舰( galley的名词复数 ); （船上或航空器上的）厨房
 gallfly	10	'gɒ:lflai	n. 瘿蚊
 galliambic	10	,^æli'æmbik	a. & n.由两个抑扬格音步组成的( 诗句)
 galliano	9	gæli'a:nəu	n. 加利安奴香草甜酒
@@ -371,8 +371,8 @@ gallisize	10	'^ælәsaiz	v. (=gallize)加水和糖于...
 gallite	10	'^ælait	硫镓铜矿
 gallium	8	'gæliәm	n. 镓	[化] 镓
 gallivant	9	.gæli'vænt	vi. 与异性闲荡, 闲逛
-gallivanted	10	ˌɡæliˈvæntid	v. 闲逛, 与异性闲荡( gallivant的过去式和过去分词 )
-gallivants	10	ˌɡæliˈvænts	v. 闲逛, 与异性闲荡( gallivant的第三人称单数 )
+gallivanted	9	ˌɡæliˈvæntid	v. 闲逛, 与异性闲荡( gallivant的过去式和过去分词 )
+gallivants	9	ˌɡæliˈvænts	v. 闲逛, 与异性闲荡( gallivant的第三人称单数 )
 galliwasp	10	'^æliwɔsp	n. 数种长蜥蜴
 gallization	10	,^ælai'zeiʃәn;-li'z-	n. 加水和糖
 gallize	10	'^ælaiz	v. 加水和糖于...
@@ -395,10 +395,10 @@ gallop	5	'gælәp	n. 疾驰, 飞奔	vi. 飞驰, 急速进行, 急急忙忙地说
 gallopade	10	.gælә'peid	n. 加洛配德舞
 gallopaded	10	,ɡælə'peɪd	n. = galop [亦作 galopade]
 gallopading	10	,ɡælə'peɪd	n. = galop [亦作 galopade]
-galloped	10	ˈɡæləpt	v. （使马）飞奔, 奔驰( gallop的过去式和过去分词 ); 快速做[说]某事
+galloped	5	ˈɡæləpt	v. （使马）飞奔, 奔驰( gallop的过去式和过去分词 ); 快速做[说]某事
 galloper	10	'^ælәpә	n. 骑马疾驰的人, 飞跑的马, 传令官, 轻野炮, 轻便炮车
-galloping	7	'^ælәpiŋ	[计] 跃步地	[化] 驰振
-gallops	10	ˈɡæləps	n. （马等）奔驰, 骑马奔驰( gallop的名词复数 )	v. （使马）飞奔, 奔驰( gallop的第三人称单数 ); 快速做[说]某事
+galloping	5	'^ælәpiŋ	[计] 跃步地	[化] 驰振
+gallops	5	ˈɡæləps	n. （马等）奔驰, 骑马奔驰( gallop的名词复数 )	v. （使马）飞奔, 奔驰( gallop的第三人称单数 ); 快速做[说]某事
 gallotannin	10	^ælәu'tænin	没食子丹宁, 丹宁
 gallow	10	'ɡælәu	vt. 恐吓；使害怕
 galloway	7	'gælәwei	n. 盖勒韦马(苏格兰产)
@@ -408,10 +408,10 @@ gallows-ripe	10	'^ælәjzraip	a. 即将受绞刑的, 应判处绞刑的	[法] �
 gallowses	10	'^ælәuzәz	n. (裤子)的背带, 吊带
 galloxanthin	10	,^ælә'zænθin	黄质, 鸡视网膜黄素
 galloyl	10	'^ælɔil	酰, 3, 4, 5-三羟苯甲酰
-galls	10	gɔ:lz	v. 使…擦痛( gall的第三人称单数 ); 擦伤; 烦扰; 侮辱
+galls	4	gɔ:lz	v. 使…擦痛( gall的第三人称单数 ); 擦伤; 烦扰; 侮辱
 gallsickness	10	'^ɔ:lsiknis	牛胆病
 gallstone	8	'^ɔ:lstәun	n. 胆结石	[医] 胆石
-gallstones	10	'ɡɔ:lstəʊnz	n. 胆（结）石( gallstone的复数形式 )
+gallstones	8	'ɡɔ:lstəʊnz	n. 胆（结）石( gallstone的复数形式 )
 gallup	7	'^ælәp	n. 盖洛普（姓氏）；盖洛普（George Horace, 1901-美国统计学家, 盖洛普民意测验的创始人）
 gallus	10	'^ælәs	n. (裤子的)背带,吊带
 gallused	10	'ɡæləst	a. [主方言]穿背带裤的
@@ -438,16 +438,16 @@ galvanic	8	gæl'vænik	a. 电流的, 电流引起的, 使人震惊的	[医] 伽�
 galvanical	10	gælˊvænikәl	a. 通电的
 galvanise	7	'^ælvәnaiz	vt. 通电流于, 给...镀锌, 电镀, 刺激, 使兴奋, 激动, 激励, 惊起
 galvanised	7		v. 镀锌（galvanise的过去分词）；给…通电
-galvanising	10	'ɡælvənaiz	vt. 激励；镀锌；通电流于（等于galvanize）
+galvanising	7	'ɡælvənaiz	vt. 激励；镀锌；通电流于（等于galvanize）
 galvanism	10	'gælvәnizm	n. 伏打电, 伏打电学, 电疗法	[医] 流电, 流电疗法
 galvanist	10	'gælvәnist	n. 伏打电学家
 galvanistical	10	^ælvә'nistikәl	a. 电疗的, 精于电疗的
 galvanization	8	.gælvәnai'zeiʃәn	n. 通电, 镀锌, 震惊	[化] 镀锌; 镀锌作用
 galvanize	6	'gælvәnaiz	vt. 通电, 镀锌, 使...感到震惊
-galvanized	7	'ɡælvənaɪzd	v. 用锌镀（铁）( galvanize的过去式和过去分词 ); 激起某人行动起来
+galvanized	6	'ɡælvənaɪzd	v. 用锌镀（铁）( galvanize的过去式和过去分词 ); 激起某人行动起来
 galvanizer	10	'^ælvәnaizә(r)	n. 电镀工, 激励者
-galvanizes	10	ˈgælvəˌnaɪziz	v. 用锌镀（铁）( galvanize的第三人称单数 ); 激起某人行动起来
-galvanizing	8	'^ælvә'naiziŋ	[电] 镀锌
+galvanizes	6	ˈgælvəˌnaɪziz	v. 用锌镀（铁）( galvanize的第三人称单数 ); 激起某人行动起来
+galvanizing	6	'^ælvә'naiziŋ	[电] 镀锌
 galvanneal	10	'ɡælvəni:l	镀锌扩散处理
 galvannealing	10	'^ælvәni:liŋ	锌镀层退火处理
 galvanomagnetism	10	,^ælvәnәu'mæ^netizm	电磁
@@ -483,12 +483,12 @@ gambia	8	'gæmbiә	n. 冈比亚
 gambian	9	'gæmbiәn	a. 冈比亚的	n. 冈比亚
 gambier	10	'gæmbiә	n. 黑儿茶, 棕儿茶	[化] 日本蟾蜍毒
 gambit	7	'gæmbit	n. 以取得优势的开局棋法, 开场白, 话题
-gambits	10	ˈɡæmbits	n. 开局让棋法( gambit的复数形式 ); 策略, 诡计
+gambits	7	ˈɡæmbits	n. 开局让棋法( gambit的复数形式 ); 策略, 诡计
 gamble	5	'gæmbl	n. 赌博, 冒险	v. 赌博, 孤注一掷
-gambled	10	ˈɡæmbld	v. 赌博, 冒风险( gamble的过去式和过去分词 )
+gambled	5	ˈɡæmbld	v. 赌博, 冒风险( gamble的过去式和过去分词 )
 gambler	5	'gæmblә	n. 赌博者, 赌徒	[法] 赌徒, 投机商人
-gamblers	10	ˈgæmbəlz	n. 赌博者, 赌徒( gambler的复数形式 )
-gambles	10	ˈɡæmblz	n. 赌博( gamble的名词复数 ); 打赌; 投机; 冒险	v. 赌博, 冒风险( gamble的第三人称单数 )
+gamblers	5	ˈgæmbəlz	n. 赌博者, 赌徒( gambler的复数形式 )
+gambles	5	ˈɡæmblz	n. 赌博( gamble的名词复数 ); 打赌; 投机; 冒险	v. 赌博, 冒风险( gamble的第三人称单数 )
 gamblesome	10	'^æmblsәm	a. 喜欢赌博/投机的
 gambling	4	'gæmbliŋ	n. 赌博
 gambling contract	4	ˈgæmblɪŋ kənˈtrækt	赌博契约
@@ -496,9 +496,9 @@ gambling den	4		赌窟,赌窝
 gambling hell	4	ˈgæmblɪŋ hel	赌场
 gamboge	9	gæm'bu:dʒ	n. 藤黄	[化] 藤黄
 gambol	8	'gæmbәl	n. 跳跃, 雀跃, 嬉戏	vi. 跳跃, 雀跃, 耍闹
-gambolled	10	ˈgæmbəld	v. 蹦跳, 跳跃, 嬉戏( gambol的过去式和过去分词 )
-gambolling	10	ˈgæmbəlɪŋ	v. 蹦跳, 跳跃, 嬉戏( gambol的现在分词 )
-gambols	10	ˈgæmbəlz	v. 蹦跳, 跳跃, 嬉戏( gambol的第三人称单数 )
+gambolled	8	ˈgæmbəld	v. 蹦跳, 跳跃, 嬉戏( gambol的过去式和过去分词 )
+gambolling	8	ˈgæmbəlɪŋ	v. 蹦跳, 跳跃, 嬉戏( gambol的现在分词 )
+gambols	8	ˈgæmbəlz	v. 蹦跳, 跳跃, 嬉戏( gambol的第三人称单数 )
 gambrel	10	'gæmbrәl	n. 跗关节, 马脚状铁钩, 斜析形屋顶
 gambroon	10	'ɡæmbru:n	甘布龙布
 game	1	geim	n. 比赛, 玩耍, 比分, 得胜, 比赛规则, 策略, 游戏, 野味	vi. 赌博	a. 勇敢的, 有胆量的, 关于野味的, 跛的	[计] 博弈; 对策
@@ -558,12 +558,12 @@ gamin	10	'ɡæmin	n. 讨人喜欢的娇小的顽皮姑娘；流浪儿
 gamine	9	^æ'mi:n	[法]女流浪儿, 女顽童, 妖冶的女人
 gaminerie	10	^ɑ:,mi:nә'ri:	n. 顽童行径(或特点),顽童作风(或性格)
 gaminess	10	'^eiminis	野味的风味
-gaming	5	'geimiŋ	n. 赌博, 赌胜负	[法] 赌博, 赌赛
+gaming	1	'geimiŋ	n. 赌博, 赌胜负	[法] 赌博, 赌赛
 gamma	5	'^æmә	n. 希腊语的第三个字母(Γ,γ)	[医] γ(希腊文第三个字母), 丙种, 微克(千分之一毫克)
 gammadia	10	gæˊmeidiә	gammadion的复数形
 gammadion	10	^ә'meidiәn	n. 希腊十字形, 万字形
 gammarid	10	'^æmәrid	钩虾
-gammas	10	ˈɡæməz	n. 希腊字母表的第三个字母( gamma的复数形式 )
+gammas	5	ˈɡæməz	n. 希腊字母表的第三个字母( gamma的复数形式 )
 gammasonde	10	'^æmәsɔnd	n. γ探空仪(一种测定高层大气中γ辐射强度的无线电探空仪)
 gamme	10	^æm	n. [音乐]全音阶, 长音阶, 全音域
 gammelost	10	'^æmәlɔst	γ挪威青霉干酪
@@ -599,7 +599,7 @@ gancidin	10	'^ænsidin	(=cancidin)灭癌素
 ganda	10	'ɡændə	n. 干达人（乌干达南部的农民）；干达语（属班图语系）
 gandalf	8		甘道夫（人名）
 gander	8	'gændә	n. 雄鹅, 笨人, 呆子
-ganders	10	ˈgændəz	n. 雄鹅( gander的复数形式 ); 看一看, 瞧一眼
+ganders	8	ˈgændəz	n. 雄鹅( gander的复数形式 ); 看一看, 瞧一眼
 gandhi	5	'gændi:	n. 甘地
 gandhian	9	'^ændiәn	a. 甘地的, 甘地主义的
 gandy	10	'^ændi	dancer [俚](美国)铁路工人, 季节流动工
@@ -609,7 +609,7 @@ gang bang	4	ɡæŋ bæŋ	重击; 轮奸
 gang fight	3		帮派斗争	群架
 gang hook	3	ɡæŋ huk	簇钩
 gang rape	3	ɡæŋ reip	n. 集体强奸, 轮奸
-gang saw	4		排锯, 框锯
+gang saw	3		排锯, 框锯
 gang show	3		（女）童子军音乐表演
 gang together	3	ɡæŋ təˈɡeðə	结合在一起, 符合
 gang up	3		聚集, 结成一伙
@@ -627,17 +627,17 @@ gangboard	10	'^æŋbɔ:d	n. 跳板
 gangbuster	8	'^æŋ,bʌstә(r)	[法] 取缔流氓组织的执法人员
 gangdom	10	'^æŋdәm	n. (=gangsterdom)黑社会, 匪徒及其行为
 gange	10	^ændʒ	v. 以细铁丝保护
-ganged	10	'ɡæŋd	成组的, 联动
+ganged	3	'ɡæŋd	成组的, 联动
 gangen	10	'^ændʒәn	支线(延绳钓), 钓钩线
 ganger	10	'gæŋә	n. 工头, 领班, 快马
 ganges	8	'^ændʒi:z	n. 恒河（位于亚洲, 发源于喜马拉雅山, 流经印度和孟加拉）
 gangfish	10	'^æŋ,fiʃ	白鲑
-ganging	10	'^ændʒiŋ	机械连接
+ganging	3	'^ændʒiŋ	机械连接
 gangion	10	'^ændʒiәn	钓钩线
 gangland	8	'^æŋlænd	n. 黑社会, 强盗世界	[法] 黑社会, 强盗世界
 gangle	10	'^æŋ^l	v. 笨拙的移动
 gangleader	10	'^æŋ,li:dә(r)	n. 黑社会头目
-ganglia	10	'^æŋ^liә	pl. 神经节, 力量/活动/兴趣的中心, 腱鞘囊肿	[医] 神经节, 腱鞘囊肿
+ganglia	7	'^æŋ^liә	pl. 神经节, 力量/活动/兴趣的中心, 腱鞘囊肿	[医] 神经节, 腱鞘囊肿
 gangliasthenia	10	,^æŋ^liәs'θi:niә	神经节性衰弱
 gangligerous	10	'^æŋ^li^әrәs	具结节的
 ganglike	10	'^æŋlaik	a. 似流氓的
@@ -652,25 +652,25 @@ gangman	10	'^æŋmәn	n. 劳动班组成员,一起工作的人,劳动伙伴
 gangmaster	10	'^æŋ,mɑ:stә(r);-,mæs-	n. 工长, 把头	[法] 工头
 gangosa	10	^æŋ'^әusә	毁形性鼻咽炎
 gangplank	8	'gæŋplæŋk	n. 跳板, 踏板
-gangplanks	10	ˈgæŋˌplæŋks	n. （上下船用的）跳板( gangplank的复数形式 )
+gangplanks	8	ˈgæŋˌplæŋks	n. （上下船用的）跳板( gangplank的复数形式 )
 gangplough	10	'^æŋplaj	n. 多铧犁,联犁
 gangplow	10	'gæŋplau	n. 复合犁, 多铧犁
 gangrel	10	'^æn^rәl	n. 流浪汉,瘦长的人
 gangrene	7	'gæŋgri:n	n. 坏疽, 腐败堕落	vi. 生坏疽, 腐败	vt. 使生坏疽
-gangrened	10	ˈgæŋˌgri:nd	v. 坏疽( gangrene的过去式和过去分词 )
-gangrening	10	ˈgæŋˌgri:nɪŋ	v. 坏疽( gangrene的现在分词 )
+gangrened	7	ˈgæŋˌgri:nd	v. 坏疽( gangrene的过去式和过去分词 )
+gangrening	7	ˈgæŋˌgri:nɪŋ	v. 坏疽( gangrene的现在分词 )	n. 坏疽, 腐败堕落	vi. 生坏疽, 腐败	vt. 使生坏疽
 gangrenous	9	'gæŋgrinәs	a. 坏疽的, 腐败的	[医] 坏疽性的
 gangsa	10	'^æŋsә	n. [音]甘瑟琴(产于印度尼西亚巴厘岛的金属琴)
 gangsta	7	ˈgæŋstə	n. 冈斯特说唱乐（歌词常涉及犯罪和暴力）
 gangster	5	'gæŋstә	n. 流氓, 歹徒	[法] 暴徒, 恶棍, 打手
 gangsterdom	10	'^æŋstәdәm	n. 强盗或流氓行为,[总称]黑社会
 gangsterism	9	'^æŋstәrizәm	n. 强盗行为, 强盗行径
-gangsters	10	'ɡæŋstəz	n. 匪徒, 歹徒( gangster的复数形式 )
+gangsters	5	'ɡæŋstəz	n. 匪徒, 歹徒( gangster的复数形式 )
 gangstress	10	'^æŋstris	n. 女匪徒
 gangtomycin	10	^æŋtә'maisisn	(=gangtokumycin)甘托克霉素
 gangue	10	gæŋ	n. 脉石	[化] 脉石; 矸石
 gangway	7	'gæŋwei	n. 通道, 通路, 跳板	interj. 让路
-gangways	10	ˈgæŋˌweɪz	n. 跳板( gangway的复数形式 ); 梯板; 舷梯; 舷门
+gangways	7	ˈgæŋˌweɪz	n. 跳板( gangway的复数形式 ); 梯板; 舷梯; 舷门
 ganiometer	10	^æni'ɔmitә	测角器
 ganja	9	ˈgændʒə	n. 大麻, 大麻雌花顶部
 ganjah	10	'^ændʒә	(=marijuana)印度大麻
@@ -694,7 +694,7 @@ gantelope	10	'^æntәlәjp	n. <古>=gauntlet
 gantlet	8	'^ɔ:ntlit	n. 长手套, 夹笞刑
 gantline	10	'^ænt,lain	n. 通于桅顶滑车之索
 gantlope	10	'^æntlәjp	n. <古>=gauntlet	n. <古>=gantelope
-gantries	10	ˈɡæntriz	n. 构台, 桶架( gantry的复数形式 )
+gantries	7	ˈɡæntriz	n. 构台, 桶架( gantry的复数形式 )	n. 桶架, 龙门起重架, (跨轨)信号架, (起重架的)构台/门架, 导弹拖车
 gantry	7	'^æntri	n. 桶架, 龙门起重架, (跨轨)信号架, (起重架的)构台/门架, 导弹拖车
 ganymede	10	'ɡænimi:d	n. 木星的最大卫星；伽倪墨得斯（为众神酌酒的美少年, 等于Ganymedes）；侍童
 ganzfeld	10	'^ɑ:ntsfelt	a. ( 中和视听等外界刺激因素的) 超感官知觉全域试验的
@@ -702,22 +702,22 @@ gao	9		abbr. 总审计局（General Accounting Office）
 gaol	6	dʒeil	n. 监禁, 监狱	vt. 监禁
 gaolbird	10	'dʒeilbә:d	n. 囚犯, 流氓
 gaolbreak	10	'dʒeɪlbreɪk	n. 越狱
-gaoled	10	dʒeild	v. 监禁( gaol的过去式和过去分词 )
+gaoled	6	dʒeild	v. 监禁( gaol的过去式和过去分词 )	n. 监禁, 监狱	vt. 监禁
 gaoler	8	'dʒeilә	n. 监狱看守	[法] 监狱看守
 gaoleress	10	-әris	n. 监狱女看守	[法] 监狱女看守
-gaolers	10	ˈdʒeɪlə(r)	n. <英>狱卒( gaoler的复数形式 )
-gaoling	10	dʒeilɪŋ	v. 监禁( gaol的现在分词 )
+gaolers	8	ˈdʒeɪlə(r)	n. <英>狱卒( gaoler的复数形式 )	n. 监狱看守	[法] 监狱看守
+gaoling	6	dʒeilɪŋ	v. 监禁( gaol的现在分词 )	n. 监禁, 监狱	vt. 监禁
 gaolor	10	ˊdʒeilә	n. 看守;狱卒
-gaols	10	dʒeilz	n. 监狱, 拘留所( gaol的名词复数 )	v. 监禁( gaol的第三人称单数 )
+gaols	6	dʒeilz	n. 监狱, 拘留所( gaol的名词复数 )	v. 监禁( gaol的第三人称单数 )
 gap	2	gæp	n. 缝隙, 缺口, 间断, 间距, 通用汇编程序	vt. 打开缺口, 造成缝隙	vi. 豁开	[计] 通用汇编程序, 图形应用程序, 间距
 gap junction	3	ɡæp ˈdʒʌnkʃən	缝管隙连接, 缝隙连接
 gap year	2	ɡæp jə:	n. 空档年, 间隔年（指中学毕业生在上大学前去旅游, 做义工或者做临时工的一段时间）
 gap-toothed	10	'^æptu:θt	a. 牙齿不齐全的, 牙齿间隙大的
 gape	6	geip	n. 裂口, 张嘴, 打哈欠	vi. 裂开, 张嘴, 打哈欠
-gaped	10	geɪpt	v. 目瞪口呆地凝视( gape的过去式和过去分词 ); 张开, 张大
+gaped	6	geɪpt	v. 目瞪口呆地凝视( gape的过去式和过去分词 ); 张开, 张大
 gapemouthed	10	'^eipmajðd,'^æp-	a. 张大嘴的,目瞪口呆的
 gaper	10	'^eipә(r),'^æp-	n. 打呵欠的人, 目瞪口呆的人
-gapes	10	ɡeips	n. 家禽张口病
+gapes	6	ɡeips	n. 家禽张口病
 gapeseed	10	'^eipsi:d	n. 注目, 引人注目的事物
 gapesing	10	ɡeips	n. [用作单数]；【兽病理学】(家禽、鸟类的)张口病, 开嘴症[参见 gapeworm]
 gapeworm	10	'geipwә:m	n. 张口病线虫	[医] 张口病线虫, 气管比翼线虫
@@ -732,7 +732,7 @@ garage band	3		随身录音室（数码音乐创作软件）
 garage rock	3		车库摇滚
 garage sale	3		宅前旧货出售
 garageman	10	'^ærɑ:dʒmәn;^ә'r-	n. 汽车库工人, 汽车修理场工人
-garages	10	ˈɡærɑ:ʒɪz	n. 车库（ garage的名词复数 ）; 汽车修理站; 加油站; （兼营汽车修理、销售的）加油站
+garages	3	ˈɡærɑ:ʒɪz	n. 车库（ garage的名词复数 ）; 汽车修理站; 加油站; （兼营汽车修理、销售的）加油站
 garagist	10	'^ærɑ:dʒist;^ә'r-	n. 汽车库(或汽车修理厂、加油站)老板(或雇员)
 garb	6	gɑ:b	n. 打扮, 装束	vt. 打扮, 穿衣
 garbage	3	'gɑ:bidʒ	n. 垃圾, 废物	[计] 无用信息
@@ -746,8 +746,8 @@ garbageman	9	'ɡɑːbɪdʒmən	n. 清洁工
 garbageology	10	,^ɑ:bidʒi'ɔlәdʒi	n. (通过垃圾内容来了解一种文化或一个社会的)垃圾社会学
 garbanzo	8	^ɑ:'bænzәu	n. [植]鹰嘴豆
 garbanzos	10	ɡɑ:ˈbænzəuz	n. 鹰嘴豆( garbanzo的名词复数 )
-garbed	10	gɑ:bd	v. <正, 幽>（尤指某类人穿的特定）服装, 衣服, 制服( garb的过去式和过去分词 )
-garbing	10	gɑ:bɪŋ	v. <正, 幽>（尤指某类人穿的特定）服装, 衣服, 制服( garb的现在分词 )
+garbed	6	gɑ:bd	v. <正, 幽>（尤指某类人穿的特定）服装, 衣服, 制服( garb的过去式和过去分词 )
+garbing	6	gɑ:bɪŋ	v. <正, 幽>（尤指某类人穿的特定）服装, 衣服, 制服( garb的现在分词 )
 garbiologist	10	,^ɑ:bi'ɔlәdʒist	n. 垃圾清除工人
 garble	8	'gɑ:bl	vt. 断章取义, 混淆	[电] 曲解
 garbled	7		a. 断章取义的, 曲解的, 篡改的, 歪曲事实的, 混淆不清的	[计] 错乱的
@@ -789,10 +789,10 @@ garden-fresh	10	'ɡɑ:dnfr'eʃ	新掘出的
 garden-variety	10	'^ɑ:dәnvә,raiәti	a. 普通品种的, 普通的, 平凡的
 gardened	10	'ɡɑ:dnd	有花园的
 gardener	4	'gɑ:dәnә	n. 园丁, 花匠, 园艺家
-gardeners	10	ˈɡɑ:dnəz	n. 园丁, 园艺爱好者( gardener的名词复数 )
+gardeners	4	ˈɡɑ:dnəz	n. 园丁, 园艺爱好者( gardener的名词复数 )
 gardenesque	10	^ɑ:dә'nesk	a. 花园般的
 gardenia	7	gɑ:'di:njә	n. 栀子
-gardenias	10	gɑ:ˈdi:njəz	n. 栀子属植物, 栀子花( gardenia的复数形式 )
+gardenias	7	gɑ:ˈdi:njəz	n. 栀子属植物, 栀子花( gardenia的复数形式 )
 gardenin	10	'^ɑ:dnin	栀子宁
 gardening	4	'gɑ:dniŋ	n. 园艺(学)
 gardening leave	4	ˈgɑ:dnɪŋ li:v	n. 园艺假（指为离职者继续支付薪水但一定时间内禁止其在别处供职）
@@ -814,12 +814,12 @@ gargantua	10	gaːˊgæntjuә	n. 小说里的巨人
 gargantuan	7	gɑ:'gæntʃuәn	a. 巨大的, 庞大的
 garget	10	'^ɑ:^it	n. (猪等家畜的)咽喉肿胀, (奶牛,奶羊等的)乳房炎
 gargle	8	'gɑ:gl	vt. 漱	vi. 漱口	n. 漱口药
-gargled	10	ˈɡɑ:ɡld	v. 漱, 漱口( gargle的过去式和过去分词 )
-gargles	10	ˈɡɑ:ɡlz	n. 含漱剂, 漱口药( gargle的名词复数 )	v. 漱, 漱口( gargle的第三人称单数 )
-gargling	10	ˈɡɑ:ɡlɪŋ	v. 漱, 漱口( gargle的现在分词 ); 漱出液
+gargled	8	ˈɡɑ:ɡld	v. 漱, 漱口( gargle的过去式和过去分词 )
+gargles	8	ˈɡɑ:ɡlz	n. 含漱剂, 漱口药( gargle的名词复数 )	v. 漱, 漱口( gargle的第三人称单数 )
+gargling	8	ˈɡɑ:ɡlɪŋ	v. 漱, 漱口( gargle的现在分词 ); 漱出液
 gargouillade	10	^ɑ:r^u:'jɑ:d	<法>n.加古拉德
 gargoyle	7	'ɡɑ:ɡɔil	n. 滴水嘴
-gargoyles	10	'ɡɑ:ɡɔɪlz	n. 怪兽状滴水嘴( gargoyle的复数形式 )
+gargoyles	7	'ɡɑ:ɡɔɪlz	n. 怪兽状滴水嘴( gargoyle的复数形式 )
 garibaldi	9	.gæri'bɒ:ldi	n. 加里波第宽大衬衫, 莆萄干饼干, 小雀鲷
 garimpeiro	10	ɡɑ:rim'peii:rɔ	n. （葡）掘钻人；露天矿勘探者
 garish	7	'gєәriʃ	a. 穿着花哨的, 炫耀的, 过分装饰的
@@ -827,10 +827,10 @@ garishly	8	'ɡeərɪʃlɪ	adv. 鲜艳夺目地, 俗不可耐地; 华丽地
 garishness	10	'gɛəriʃnis	n. 鲜艳夺目, 炫耀
 garland	6	'gɑ:lәnd	n. 花环, 荣誉	vt. 戴花环
 garlandage	10	'^ɑ:lәndidʒ	n. 以花圈做的装饰品
-garlanded	9	ˈgɑ:ləndid	v. 花环, 花冠, 花圈( garland的过去式和过去分词 )
-garlanding	10	ˈgɑ:ləndɪŋ	v. 花环, 花冠, 花圈( garland的现在分词 )
+garlanded	6	ˈgɑ:ləndid	v. 花环, 花冠, 花圈( garland的过去式和过去分词 )
+garlanding	6	ˈgɑ:ləndɪŋ	v. 花环, 花冠, 花圈( garland的现在分词 )
 garlandry	10	'^ɑ:lәndri	n. <罕>[总称]花环,花环装饰品,花环状装饰品
-garlands	10	ˈgɑ:ləndz	n. 花环, 花冠, 花圈( garland的名词复数 )	v. 花环, 花冠, 花圈( garland的第三人称单数 )
+garlands	6	ˈgɑ:ləndz	n. 花环, 花冠, 花圈( garland的名词复数 )	v. 花环, 花冠, 花圈( garland的第三人称单数 )
 garlic	3	'gɑ:lik	n. 大蒜	[化] 大蒜
 garlic bread	3	ˈɡɑ:lik bred	n. 蒜蓉面包, 香蒜面包
 garlic butter	3		蒜香奶油	奶油大蒜酱	大蒜黄油
@@ -847,23 +847,23 @@ garment industry	4	ˈɡɑ:mənt ˈindəstri	制衣业，成衣业
 garmenture	10	-tʃә	n. 服装,衣着
 garn	10	^ɑ:n	int. <英俚> 接着说下去! (用以表示怀疑)
 garner	6	'gɑ:nә	n. 谷仓, 积蓄	vt. 储存, 贮藏
-garnered	10	'ɡɑ:nəd	v. 收集并（通常）贮藏（某物）, 取得, 获得( garner的过去式和过去分词 )
-garnering	10	ˈgɑ:nərɪŋ	v. 收集并（通常）贮藏（某物）, 取得, 获得( garner的现在分词 )
-garners	10	'ɡɑ:nəz	v. 收集并（通常）贮藏（某物）, 取得, 获得( garner的第三人称单数 )
+garnered	6	'ɡɑ:nəd	v. 收集并（通常）贮藏（某物）, 取得, 获得( garner的过去式和过去分词 )
+garnering	6	ˈgɑ:nərɪŋ	v. 收集并（通常）贮藏（某物）, 取得, 获得( garner的现在分词 )
+garners	6	'ɡɑ:nəz	v. 收集并（通常）贮藏（某物）, 取得, 获得( garner的第三人称单数 )
 garnet	7	'gɑ:nit	n. 石榴石, 深红色	[化] 石榴子石; 石榴石; 子牙乌(石榴子石类矿物宝石的工艺名称)
 garnetiferous	10	,^ɑ:nә'tifәrәs	a. 含柘榴石的
-garnets	10	ˈɡɑ:nits	n. 石榴石( garnet的复数形式 )
+garnets	7	ˈɡɑ:nits	n. 石榴石( garnet的复数形式 )	n. 石榴石, 深红色	[化] 石榴子石; 石榴石; 子牙乌(石榴子石类矿物宝石的工艺名称)
 garnett	8	'ɡɑ:nit	vt. 扯松（废料）
 garnham	9		n. (Garnham)人名；(英)加纳姆
 garni	10	^ɑ:'ni:	a. [烹](菜肴)配有饰菜的
 garnier	9		n. 加尼尔（法国化妆品品牌）；加尼叶（法国建筑师）
 garnish	5	'gɑ:niʃ	n. 装饰, 装饰品	vt. 装饰
-garnished	9	ˈgɑ:nɪʃt	v. 给（上餐桌的食物）加装饰( garnish的过去式和过去分词 )
+garnished	5	ˈgɑ:nɪʃt	v. 给（上餐桌的食物）加装饰( garnish的过去式和过去分词 )
 garnishee	10	.gɑ:ni'ʃi:	n. 第三债务人	vt. 下达扣押令, 扣押
 garnisheed	10	ˌɡɑ:niˈʃi:d	v. 扣押( garnishee的过去式和过去分词 )
-garnisheeing	10	ˌɡɑ:niˈʃi:ɪŋ	v. 扣押( garnishee的现在分词 )
-garnishes	10	ˈgɑ:nɪʃiz	n. （为色香味而添加的）装饰菜( garnish的名词复数 ); 装饰, 装饰品	v. 给（上餐桌的食物）加装饰( garnish的第三人称单数 )
-garnishing	10	ˈgɑ:nɪʃɪŋ	v. 给（上餐桌的食物）加装饰( garnish的现在分词 )
+garnisheeing	10	ˌɡɑ:niˈʃi:ɪŋ	v. 扣押( garnishee的现在分词 )	n. 第三债务人	vt. 下达扣押令, 扣押
+garnishes	5	ˈgɑ:nɪʃiz	n. （为色香味而添加的）装饰菜( garnish的名词复数 ); 装饰, 装饰品	v. 给（上餐桌的食物）加装饰( garnish的第三人称单数 )
+garnishing	5	ˈgɑ:nɪʃɪŋ	v. 给（上餐桌的食物）加装饰( garnish的现在分词 )
 garnishment	9	'gɑ:niʃmәnt	n. 装饰(品), (对第三债务人)扣押债权通知, (对第三债务人)出庭传票	[经] 扣押令
 garnishry	10	'^ɑ:niʃri	n. 装饰品, 装饰
 garniture	10	'gɑ:nitʃә	n. 附属品, 添加物, 服装
@@ -877,15 +877,15 @@ garrelsite	10	'^æril,sait	硅硼镁石
 garret	8	'gærәt	n. 层顶层, 阁楼, 顶楼, 头
 garreteer	10	.gærә'tiә	n. 住在阁楼的人, 穷作家
 garreting	10	'ɡæretɪŋ	碎石片嵌缝, 填塞石缝
-garrets	10	ˈgærɪts	n. 顶楼, 阁楼( garret的复数形式 )
+garrets	8	ˈgærɪts	n. 顶楼, 阁楼( garret的复数形式 )	n. 层顶层, 阁楼, 顶楼, 头
 garrett	6	'^ærәt	n. 加勒特（男子名）
 garri	10	'^ɑ:,ri:	n. 加里(非洲尼日利亚人的主食,用木薯粉制成)[土著语]
 garrick	7	'^ærik	灰吕
 garrigue	10	^ɑ:'ri:^	<法>n.=garigue
 garrison	5	'gærisn	n. 守备队, 驻军, 要塞	vt. 守备, 派兵驻守
-garrisoned	10	ˈɡærisnd	v. 卫戍部队守备( garrison的过去式和过去分词 ); 派部队驻防
-garrisoning	10	ˈɡærisnɪŋ	v. 卫戍部队守备( garrison的现在分词 ); 派部队驻防
-garrisons	10	ˈɡærisnz	n. 守备部队, 卫戍部队( garrison的名词复数 )	v. 卫戍部队守备( garrison的第三人称单数 ); 派部队驻防
+garrisoned	5	ˈɡærisnd	v. 卫戍部队守备( garrison的过去式和过去分词 ); 派部队驻防
+garrisoning	5	ˈɡærisnɪŋ	v. 卫戍部队守备( garrison的现在分词 ); 派部队驻防
+garrisons	5	ˈɡærisnz	n. 守备部队, 卫戍部队( garrison的名词复数 )	v. 卫戍部队守备( garrison的第三人称单数 ); 派部队驻防
 garrocha	10	^ә'rәjtʃә	<西>n.赶牛棒
 garron	10	'^ærәn	n. (尤指苏格兰或爱尔兰种)矮小结实的载重马
 garrote	9	^ә'rɔt	n. 西班牙的绞刑具, 上述绞刑	v. 绞死
@@ -899,7 +899,7 @@ garrulously	10	'gæruləsli	adv. 啰嗦地；饶舌地
 garry	5	'^æri	n. 奥里根白栎（植物）
 garryowen	10	,^eәri'әjәn	n. [橄]悬空高球
 garter	7	'gɑ:tә	n. 袜带	vt. 用袜带系紧, 授嘉德勋位
-garters	10	ˈɡɑ:təz	n. 吊袜带( garter的名词复数 )
+garters	7	ˈɡɑ:təz	n. 吊袜带( garter的名词复数 )
 garth	7	gɑ:θ	n. 中庭, 庭院
 garton	9		n. (Garton)人名；(英、葡)加顿
 garuda	10	'^ɑ:rjdɑ:	n. 揭路荼(印度神话中鹰头人身的金翅鸟, 印度尼西亚的国徽图案)
@@ -915,7 +915,7 @@ gas chamber	3		毒气室
 gas company	2	ɡæs ˈkʌmpəni	煤气公司
 gas cooker	5	ɡæs ˈkukə	n. 煤气炉，煤气灶
 gas fire	2		n. 煤气取暖器
-gas fitting	4	ɡæs ˈfitiŋ	n. 煤气装置的工作，煤气装置; 接管
+gas fitting	2	ɡæs ˈfitiŋ	n. 煤气装置的工作，煤气装置; 接管
 gas fixture	4		煤气装置
 gas gauge	4	ɡæs ɡeidʒ	气体压力计
 gas giant	3	ɡæs ˈdʒaiənt	n. 气体巨星, 主要由气体组成的巨行星, 如木星、土星、天王星和海王星。
@@ -950,12 +950,12 @@ gas-tight	10	'ɡæst'aɪt	气密的, 不透气的; 气闭
 gasahol	10	'^æsәhɔl	汽油精(由汽油和酒精混合而成的汽车燃料)
 gasateria	10	,^æsә'tiәriә	[美俚]汽车的自动加油站
 gasbag	8	'gæsbæg	n. 气囊, 废话连篇的人
-gasbags	10	'gæsbæg	n. 气囊；废话连篇的人
+gasbags	8	'gæsbæg	n. 气囊；废话连篇的人
 gascoigne	5		加斯科因（人名）
 gascon	8	'gæskәn	n. 加斯科涅人, 吹牛者
 gasconade	10	.gæskә'neid	n. 吹牛, 夸口	vi. 夸口, 吹牛
 gasconaded	10	ˌɡæskəˈneidid	v. 吹牛( gasconade的过去式和过去分词 )
-gasconading	10	ˌɡæskəˈneidɪŋ	v. 吹牛( gasconade的现在分词 )
+gasconading	10	ˌɡæskəˈneidɪŋ	v. 吹牛( gasconade的现在分词 )	n. 吹牛, 夸口	vi. 夸口, 吹牛
 gascony	8	'^æskәni	加斯科涅[法国西南部一地区]
 gasdynamic	10	,^æsdai'næmik	laser气动激光器,气体动力激光器
 gasdynamics	10	,^æsdai'næmiks	[复]n.[用作单] [物]气体动力学
@@ -965,9 +965,9 @@ gaseous	7	'gæsiәs	a. 气体的, 气态的, 无实质的	[医] 气[体]的
 gaser	10	'^eizә	γ射线微波激射器, γ激光, γ射线激射器
 gasetron	10	'^æsitrɔn	汞弧整流器, 水银整流器
 gash	6	gæʃ	n. 深长的伤口, 很深的裂缝	v. (使)负深伤, 划开, 砍入很深
-gashed	10	ɡæʃt	v. 划伤, 割破( gash的过去式和过去分词 )
-gashes	10	ɡæʃiz	n. 深长的切口（或伤口）( gash的名词复数 )	v. 划伤, 割破( gash的第三人称单数 )
-gashing	10	ɡæʃɪŋ	v. 划伤, 割破( gash的现在分词 )
+gashed	6	ɡæʃt	v. 划伤, 割破( gash的过去式和过去分词 )
+gashes	6	ɡæʃiz	n. 深长的切口（或伤口）( gash的名词复数 )	v. 划伤, 割破( gash的第三人称单数 )
+gashing	6	ɡæʃɪŋ	v. 划伤, 割破( gash的现在分词 )	n. 深长的伤口, 很深的裂缝	v. (使)负深伤, 划开, 砍入很深
 gasholder	10	'^æshәjldә(r)	n. 煤气容器,储(煤)气罐 [化]储气器
 gasholders	10	'gæshəʊldə	n. 储气器
 gashouse	10	'gæshaus	n. 煤气厂
@@ -982,7 +982,7 @@ gasjet	10	'^æs'dʒet	煤气灯口[喷咀], 气灯火焰
 gaskell	8	'^æskәl	加斯克尔(姓氏)
 gasket	8	'gæskit	n. 衬垫, 垫圈, 束帆索	[化] 垫圈; 垫片; 密封衬垫; 密封填料
 gasketed	10	'^æskitid	填密的, 用衬垫装配的
-gaskets	10	ˈɡæskits	n. 束帆索, 垫圈, 衬垫( gasket的复数形式 )
+gaskets	8	ˈɡæskits	n. 束帆索, 垫圈, 衬垫( gasket的复数形式 )
 gasless	10	'^æslis	a. 无气体的, 不用气体的
 gaslight	8	'gæslait	n. 煤气灯光, 煤气灯
 gaslit	9	'gæslit	a. 以煤气灯照明的
@@ -1014,22 +1014,22 @@ gasp up	4		咽气,断气
 gasp with rage	4		气得直喘气
 gasp with surprise	4		惊得倒吸一口气
 gaspar	10	'^ɑ:spә	[材]加斯帕
-gasped	10	ɡɑ:spt	v. 喘气( gasp的过去式和过去分词 ); 喘息; 倒抽气; 很想要
+gasped	4	ɡɑ:spt	v. 喘气( gasp的过去式和过去分词 ); 喘息; 倒抽气; 很想要
 gasper	10	'gæspә	n. 喘气者, 廉价香烟
 gaspereau	10	,^æspә'rәu	n. <加拿大>[鱼] 鯷状锯腹鲱
-gasping	9	'gæspiŋ	a. 痉挛的, 阵发性的
+gasping	4	'gæspiŋ	a. 痉挛的, 阵发性的
 gaspingly	10	'gæspiŋli	adv. 痉挛地
 gasproof	10	'gæspru:f	a. 防毒气的, 不透气的
-gasps	10	ɡɑ:sps	v. 喘气( gasp的第三人称单数 ); 喘息; 倒抽气; 很想要
+gasps	4	ɡɑ:sps	v. 喘气( gasp的第三人称单数 ); 喘息; 倒抽气; 很想要
 gass	8		abbr. generic administration software (support) system 通用管理软件（支持
-gassed	9	gæst	a. 中毒气毒的, 喝醉酒的	[医] 气体中毒的, 中毒气的
+gassed	8	gæst	a. 中毒气毒的, 喝醉酒的	[医] 气体中毒的, 中毒气的
 gassendi	8		n. (Gassendi)人名；(法)伽桑狄
 gasser	10	'^æsә	n. 气井, 夸夸其谈的人, 出类拔萃的东西	[化] 气井; 煤气井
-gasses	10	ɡæsiz	n. 气( gas的名词复数 ); 毒气; （用于照明、加热、烧饭等的）可燃气体; 麻醉气	v. [美国俚语]使激动( gas的第三人称单数 ); 使…吸入毒气; 向…供应气体（如可燃气、煤气、沼气等）; （如在战争中）
+gasses	8	ɡæsiz	n. 气( gas的名词复数 ); 毒气; （用于照明、加热、烧饭等的）可燃气体; 麻醉气	v. [美国俚语]使激动( gas的第三人称单数 ); 使…吸入毒气; 向…供应气体（如可燃气、煤气、沼气等）; （如在战争中）
 gasset	9		n. (Gasset)人名；(法)加塞；(西)加塞特
 gassier	10	ˈɡæsiə	a. 气体的( gassy的比较级 ); 气状的; 含气的; <口>夸夸其谈的
 gassiness	10	'^æsinis	n. 充满气体状态
-gassing	9	'gæsiŋ	n. 放气, 排气, 气体生成, 气体处理, 毒气攻击	[医] 放毒气, 气体中毒
+gassing	2	'gæsiŋ	n. 放气, 排气, 气体生成, 气体处理, 毒气攻击	[医] 放毒气, 气体中毒
 gassy	8	'gæsi	a. 气体的, 气状的, 含气的
 gast	10	^æst	v. 使惊讶
 gastaldite	10	'^æstәl,dait	铝蓝闪石
@@ -1132,22 +1132,22 @@ gateaux	9	ˈgætəʊ	n. 奶油蛋糕( gateau的名词复数 )
 gatecrash	8		vi.vt. 擅自进入, 不请自来, 无票进入, 擅自闯入
 gatecrasher	10	'ɡeɪtkræʃə(r)	n. （招待会等的）
 gatecrashers	10	'geit,kræʃə	n. 混入场者；不速之客
-gated	7	'ɡeitid	a. 有关卡的；带栅门的
+gated	2	'ɡeitid	a. 有关卡的；带栅门的
 gatefold	10	'geitfәuld	n. 大张折叠插页
 gatehouse	7	'geithaus	n. 警卫室, 门房
-gatehouses	10	ˈgeɪtˌhaʊsiz	n. 警卫室, 门房( gatehouse的复数形式 )
+gatehouses	7	ˈgeɪtˌhaʊsiz	n. 警卫室, 门房( gatehouse的复数形式 )
 gatekeeper	6	'geitki:pә	n. 看门人
-gatekeepers	10	ˈɡeitˌki:pəz	n. 看门人( gatekeeper的复数形式 )
+gatekeepers	6	ˈɡeitˌki:pəz	n. 看门人( gatekeeper的复数形式 )
 gatekeeping	9		守门
 gateleg	10	ɡeɪte'leɡ	折叠式桌子
 gateman	10	'^eitmәn	n. 看门人
 gatemouth	10	'^eitmajθ	n. <美俚>(专好传播他人闲话的)"关不住的话匣子
 gatepost	8	'geitpәust	n. 门柱
-gates	6		n. 大门；关口（gate的复数形式）
+gates	2		n. 大门；关口（gate的复数形式）	n. 门, 牌楼, 大门, 通道, 闸	vt. 装门于	[计] 门; 栅
 gateshead	5	'ɡeits,hed	n. 盖茨黑德（英国城市）
 gatetender	10	'^eit,tendә(r)	n. 看管铁路平交道栅栏的人
 gateway	4	'geitwei	n. 门, 通路	[计] 网关
-gateways	10	'ɡeɪtweɪz	n. 网关( gateway的复数形式 ); 门径; 方法; 大门口
+gateways	4	'ɡeɪtweɪz	n. 网关( gateway的复数形式 ); 门径; 方法; 大门口
 gath	10	ɡɑ:θ	n. 迦特（基督教《圣经》中腓力斯五大城市之一）
 gather	2	'gæðә	n. 集合, 聚集	vi. 聚集, 集合, 渐增	vt. 使聚集, 搜集, 积聚
 gather breath	2		喘过气来
@@ -1166,13 +1166,13 @@ gather up	2		收集起, 蜷曲, 概括
 gather volume	2		增大,变大
 gather way	2		(船)开始前进
 gatherable	10	'ɡæðəeɪbl	可收集的, 可计[测]量的, 可推测的
-gathered	6	'gaðəd	v. （使）聚集（ gather的过去式和过去分词 ）; 集合; 推断; 了解
+gathered	2	'gaðəd	v. （使）聚集（ gather的过去式和过去分词 ）; 集合; 推断; 了解
 gatherer	7	'^æðәrә	n. 采集者, 收集器
-gatherers	10	ˈɡæðərəz	n. 收集器, 收集者( gatherer的复数形式 )
-gathering	3	'gæðәriŋ	n. 聚集, 集中, 采集	[化] 富集
-gathering cry	3		战斗召集令
-gathering place	3		聚集地
-gatherings	10	'ɡæðərɪŋz	n. 聚集( gathering的复数形式 ); 收集; 采集; 搜集
+gatherers	7	ˈɡæðərəz	n. 收集器, 收集者( gatherer的复数形式 )
+gathering	2	'gæðәriŋ	n. 聚集, 集中, 采集	[化] 富集
+gathering cry	2		战斗召集令
+gathering place	2		聚集地
+gatherings	2	'ɡæðərɪŋz	n. 聚集( gathering的复数形式 ); 收集; 采集; 搜集
 gator	6	'ɡeitә	n. 短吻鳄
 gatorade	10	,ɡeitə'reid	n. 佳得乐（一种运动饮料）
 gatsby	9		n. 杰士派（品牌名）；盖茨比（姓）
@@ -1186,14 +1186,14 @@ gaucherie	8	'gәuʃәri:	n. 笨拙, 不老练, 无礼
 gauchesco	10	^ɑj'tʃeskәj	a. 加乌乔诗体的
 gauchist	10	'^әjʃist	<法>n.激进分子,左派分子
 gaucho	8	'gautʃәu	n. 加骄牧人
-gauchos	10	ˈɡautʃəuz	n. 南美牧人( gaucho的名词复数 )
+gauchos	8	ˈɡautʃəuz	n. 南美牧人( gaucho的名词复数 )
 gaud	10	gɒ:d	n. 俗丽装饰, 俗丽仪式
 gaudeamus	10	,^audei'ɑ:mu:s, ,^ɔ:di:'eimәs	n. 尽情狂欢
 gauded	10	gɔːd	n. 低廉而俗丽的装饰品(或小件饰物、首饰等), 好看而无价值的小玩意儿；[常用复数]庸俗的排场(或仪式)
 gaudery	10	'^ɔ:dәri	n. 华丽的服饰
 gaudi	9		n. 高迪（西班牙著名建筑师）
-gaudier	10	ˈgɔ:di:ə	a. 花哨的, 俗气的( gaudy的比较级 )
-gaudies	10	'gɔːdɪ	a. 华而不实的；俗丽的	n. 盛大宴会	n. (Gaudy)人名；(法)戈迪
+gaudier	6	ˈgɔ:di:ə	a. 花哨的, 俗气的( gaudy的比较级 )	a. 俗丽的, 华而不实的	n. 盛大宴会
+gaudies	6	'gɔːdɪ	a. 华而不实的；俗丽的	n. 盛大宴会	n. (Gaudy)人名；(法)戈迪
 gaudily	9	'gɒ:dili	adv. 俗丽地
 gaudiness	10	'gɒ:dinis	n. 华美, 俗丽
 gauding	10	gɔːd	n. 低廉而俗丽的装饰品(或小件饰物、首饰等), 好看而无价值的小玩意儿；[常用复数]庸俗的排场(或仪式)
@@ -1204,10 +1204,10 @@ gauffering	10	'ɡɔ:fəriŋ	n. =goffering
 gauffre	10	'ɡɔ:fr	拷花；轧花
 gauge	4	geidʒ	n. 标准度量, 计量器	vt. 精确计量, 估计	[计] 线规
 gauge theory	4		规范场论
-gauged	10	'^eidʒid	a. 标准的, 校准的；测量的
+gauged	4	'^eidʒid	a. 标准的, 校准的；测量的
 gauger	10	'geidʒә	n. 测量者, 检量官, 收税官	[经] (国入货物税的)征税员
-gauges	10	ɡeidʒz	n. 规格( gauge的名词复数 ); 厚度; 宽度; 标准尺寸	v. （用仪器）测量( gauge的第三人称单数 ); 估计; 计量; 划分
-gauging	10	'^eidʒiŋ	测量[试], 测定, 计量
+gauges	4	ɡeidʒz	n. 规格( gauge的名词复数 ); 厚度; 宽度; 标准尺寸	v. （用仪器）测量( gauge的第三人称单数 ); 估计; 计量; 划分
+gauging	4	'^eidʒiŋ	测量[试], 测定, 计量
 gauguin	8		高更（人名）
 gaul	8	^ɔ:l	n. 高卢（位于欧洲西部）；高卢人
 gaulle	4		高尔（人名）
@@ -1220,7 +1220,7 @@ gaum	10	^ɔ:m	涂以油脂或粘性物
 gaumless	10	'ɡɔːmlɪs	a. [英国口语]愚蠢的；笨的[亦作 gormless]
 gaunt	6	gɒ:nt	a. 瘦削的, 憔悴的, 荒凉的
 gauntlet	6	'gɒ:ntlit	n. 铁手套, 长手套, 夹击	[医] 手套形绷带
-gauntlets	10	'ɡɔ:ntlɪts	n. （中世纪武士用的）金属手套( gauntlet的复数形式 ); 长手套; 防护手套; 挑战
+gauntlets	6	'ɡɔ:ntlɪts	n. （中世纪武士用的）金属手套( gauntlet的复数形式 ); 长手套; 防护手套; 挑战
 gauntletted	10	'gɔːntlɪt	n. 【盔甲】(中世纪骑士戴的)金属护手；铁手套；臂铠；长手套；宽口大手套；防护手套
 gauntly	10	'ɡɔ:ntlɪ	adv. 贫瘠地, 荒凉地
 gauntness	10	'gɔ:ntnis	n. 憔悴, 荒凉
@@ -1235,13 +1235,13 @@ gauzily	10	ˊgɒːzili	adv. 纱似地;薄地
 gauziness	10	'ɡɔ:zɪnəs	n. 似薄纱的状态
 gauzy	7	'gɒ:zi	a. 纱似的, 薄的
 gav	7		年度总产值（gross annual value）
-gave	10	geiv	give的过去式
+gave	1	geiv	give的过去式	n. 弹性, 适应性	vt. 给, 授予, 供给, 产生, 发表, 付出, 献出, 让出	vi. 捐赠, 支持不住, 让步
 gavel	7	'gævәl	n. 槌	[法] 赋税或租金, 议事槌, 小木槌
 gavel-to-gavel	10	'ɡævəltə'ɡævəl	a. （会议等）从头到尾的, 自始至终的	adv. 从头到尾地, 自始至终地
 gavelkind	10	'gævәlkaind	n. (无遗嘱时)死者土地均分制	[法] 平均继承制或习惯
 gaveller	10	'gæv(ə)l	n. (石工用的)大木槌；(会议主席、法官或拍卖商用以敲击桌子的)小木槌, 议事槌	vt. (会议主席敲小木槌)强行裁决；专断地宣布	vi. 击小木槌
 gavelock	10	'^ævәlɔk	n. 标枪, 铁撬
-gavels	10	ˈgævəlz	n. （拍卖商、会议主席或法官用的）小木槌( gavel的复数形式 )
+gavels	7	ˈgævəlz	n. （拍卖商、会议主席或法官用的）小木槌( gavel的复数形式 )
 gavial	10	'geiviәl	n. 长吻鳄
 gavin	5		n. 加文（男子名）
 gavot	10	^ә'vɔt	n. <法>(法国17世纪流行的一种法国农民舞)加伏特舞, 加伏特舞曲
@@ -1249,17 +1249,17 @@ gavotte	9	^ә'vɔt	n. <法>加伏特舞, 加伏特舞曲
 gaw	10	^ɔ:	n. 地上的低陷处, 衣服上的破处
 gawd	8	^ɔ:d	n. <俚>上帝
 gawk	7	gɒ:k	n. 笨人, 呆子, 笨拙的人	vi. 痴呆着看
-gawked	10	ɡɔ:kt	v. 呆呆地看着( gawk的过去式和过去分词 )
+gawked	7	ɡɔ:kt	v. 呆呆地看着( gawk的过去式和过去分词 )
 gawkily	10	gɒːkili	adv. 鲁钝地;笨拙地;痴呆地
 gawkiness	10	ˊgɒːkinis	n. 鲁钝;笨拙;痴呆
-gawking	9	ɡɔ:kɪŋ	v. 呆呆地看着( gawk的现在分词 )
+gawking	7	ɡɔ:kɪŋ	v. 呆呆地看着( gawk的现在分词 )	n. 笨人, 呆子, 笨拙的人	vi. 痴呆着看
 gawkish	10	'gɒ:kiʃ	a. 鲁钝的, 笨拙的, 痴呆的
-gawks	10	ɡɔ:ks	v. 呆呆地看着( gawk的第三人称单数 )
+gawks	7	ɡɔ:ks	v. 呆呆地看着( gawk的第三人称单数 )	n. 笨人, 呆子, 笨拙的人	vi. 痴呆着看
 gawky	8	'^ɔ:ki	a. 愚笨的, 腼腆的, 粗笨的, 笨拙的
 gawp	7	gɒ:p	vi. 呆头呆脑地凝视	n. 呆人, 笨蛋
-gawped	10	ɡɔ:pt	v. 直瞪瞪地注视( gawp的过去式和过去分词 )
-gawping	10	ɡɔ:pɪŋ	v. 直瞪瞪地注视( gawp的现在分词 )
-gawps	10	ɡɔ:ps	v. 直瞪瞪地注视( gawp的第三人称单数 )
+gawped	7	ɡɔ:pt	v. 直瞪瞪地注视( gawp的过去式和过去分词 )
+gawping	7	ɡɔ:pɪŋ	v. 直瞪瞪地注视( gawp的现在分词 )	vi. 呆头呆脑地凝视	n. 呆人, 笨蛋
+gawps	7	ɡɔ:ps	v. 直瞪瞪地注视( gawp的第三人称单数 )	vi. 呆头呆脑地凝视	n. 呆人, 笨蛋
 gay	3	gei	a. 欢快的, 艳丽的, 快乐的, 放荡的
 gay buffer	4		为避免被误认为同性恋而故意与同性隔开一个座位
 gay cat	3	'geikæt	新流浪汉
@@ -1279,7 +1279,7 @@ gayle	8		[医] 羊产后热
 gayly	10	'ɡeili	adv. 快乐地；华美地
 gayness	9	ˈgeɪnəs	n. 欢乐, （尤指）同性恋
 gayola	10	^ei'әulә	n. <美俚>(为开业不受犯罪集团干预)同性恋淫乱业者私下交付的贿赂
-gays	10	ɡeiz	n. 同性恋者（尤指男性）( gay的复数形式 )
+gays	3	ɡeiz	n. 同性恋者（尤指男性）( gay的复数形式 )
 gaywings	10	'^ei,wiŋz	[复]n.[用作单或复][植]少叶远志
 gaz	9		n. 嘎斯（俄罗斯汽车品牌名称）
 gaza	6	'^ɑ:zә	n. 加沙（地中海岸港市）
@@ -1294,16 +1294,16 @@ gaze away	3		遥望,眺望
 gaze into vacancy	4		凝视天空
 gaze out of	3		从…向外凝视,凝视着…的外面
 gazebo	7	gә'zi:bәu	n. 眺望台, 阳台
-gazed	10	ɡeizd	v. 凝视, 注视( gaze的过去式和过去分词 )
+gazed	3	ɡeizd	v. 凝视, 注视( gaze的过去式和过去分词 )
 gazelle	7	gә'zel	n. 瞪羚
 gazelle-boy	10	^ә'zelbɔi	n. [传说]被瞪羚扶养长大的男孩
-gazelles	10	gəˈzelz	n. 羚羊（ gazelle的复数形式 ）
-gazes	10	ɡeiziz	v. 凝视, 注视( gaze的第三人称单数 )
+gazelles	7	gəˈzelz	n. 羚羊（ gazelle的复数形式 ）	n. 瞪羚
+gazes	3	ɡeiziz	v. 凝视, 注视( gaze的第三人称单数 )	n. 注视, 凝视	vi. 注视, 凝视
 gazeta	9		n. (Gazeta)人名；(波)加泽塔
 gazette	6	gә'zet	n. 报, 公报, 报纸	vt. 在公报上宣布, 刊载于公报
 gazetteer	9	.gæzә'tiә	n. 地名辞典, 公报作者
-gazettes	10	ɡəˈzets	n. 公报( gazette的名词复数 ); （用作报纸名称）
-gazetting	10	ɡəˈzetiŋ	n. 销售或发行限制
+gazettes	6	ɡəˈzets	n. 公报( gazette的名词复数 ); （用作报纸名称）
+gazetting	6	ɡəˈzetiŋ	n. 销售或发行限制
 gazillion	8	gəˈzɪljən	n. <口>许许多多
 gazingstock	10	'^eiziŋstɔk	n. 众所注目的人或物
 gazob	10	^ә'zɔb	n. <澳俚>傻子,老是闹笑话的人
@@ -1311,7 +1311,7 @@ gazogene	10	'gæzәdʒi:n	n. 煤气发生装置, 汽水制造机
 gazoomph	10	^ә'zjmf	vt., vi. 房价谈妥后又抬价改售给
 gazpacho	8	^ɑ:z'pɑ:tʃәu; ^ɑ:θ'pɑ:tʃә u	n. gazpachos 西班牙凉菜汤
 gazump	9	^ә'zʌmp	vi.vt. 房主抬价敲诈
-gazumping	10	ɡə'zʌmpɪŋ	n. <英><口><贬>抬价敲诈	v. 房价谈妥后又抬价改售给( gazump的现在分词 )
+gazumping	9	ɡə'zʌmpɪŋ	n. <英><口><贬>抬价敲诈	v. 房价谈妥后又抬价改售给( gazump的现在分词 )
 gazunder	10	gəˈzʌndə(r)	vt. 在临签合同之前压价
 gazundering	10	ɡəˈzʌndəriŋ	n. 压价敲诈
 gazza	6		n. (Gazza)人名；(意)加扎；(阿拉伯)加沙
@@ -1353,12 +1353,12 @@ gear with	3		适合, 一致
 gear-box	10	'ɡɪərb'ɒks	n. 变速箱
 gear-driven	10	'^iә,drivәn	a. 齿轮传动的
 gearbox	6	'^iәbɔks	n. 变速箱	[化] 齿轮箱; 变速箱
-gearboxes	10	ˈɡiəbɔksiz	n. 变速箱, 变速器( gearbox的复数形式 )
+gearboxes	6	ˈɡiəbɔksiz	n. 变速箱, 变速器( gearbox的复数形式 )
 gearcase	10	'^iәkeis	n. 齿轮箱, 变速箱壳体, (自行车)齿轮罩
 gearchange	10	'^iәtʃeindʒ	变速杆
-geared	10	^iәd	a. 齿轮传动的, 变速螺旋桨
+geared	3	^iәd	a. 齿轮传动的, 变速螺旋桨
 gearhead	8	'ɡiəhed	n. 计算机迷；计算机程式设计者
-gearing	7	'giәriŋ	n. 传动装置	[经] 比例结合, 齿轮作用
+gearing	3	'giәriŋ	n. 传动装置	[经] 比例结合, 齿轮作用
 gearless	10	'^iәlis	a. 无齿轮的	[机] 无齿轮装置的
 gearlever	10	'giәlevә	n. 变速杆
 gearset	10	'^iәset	齿轮组
@@ -1372,7 +1372,7 @@ geck	10	gek	n. 卑鄙的人, 鄙视的表情	v. 戏弄
 gecko	8	'gekәu	n. 壁虎	[医] 蛤蚧
 geckoes	10	ˈɡekəuz	n. 壁虎( gecko的名词复数 )
 geckotian	10	ɡe'kəʊtn	a. 壁虎类的, 守宫科的
-ged	9		abbr. 普通教育开发（General Educational Development ）
+ged	8		abbr. 普通教育开发（General Educational Development ）
 gedanite	10	'^edәn,ait	软琥珀, 脂状琥珀
 gedanken	7	ɡə'dɑ:ŋkən	n. （德）思想	a. 轻率的
 geddes	8		n. (Geddes)人名；(英)格迪斯；(西)赫德斯
@@ -1386,7 +1386,7 @@ gee-gee	10	dʒi: dʒi:	n. 马
 gee-string	10	'dʒi:striŋ	n. <美口>(印第安人或歌女,脱衣舞女等当三角裤穿的)遮羞布
 gee-whiz	10	dʒiː 'wɪz	a. 惊人的, 夸大其辞的
 gee-whizzer	10	dʒi:'hwiz	vt. 引起…的激动
-geed	10	dʒi:d	驭马快走或向右(gee的过去式, 过去分词)
+geed	5	dʒi:d	驭马快走或向右(gee的过去式, 过去分词)	n. 马, 家伙	interj. 向右, 前进, 哎呀(惊讶时所发声音)	v. (使)向右转
 geegaw	10	'dʒi:^ɔ:,'^i:-	a. (=gewgaw)虚华而无价值的
 geeho	10	'dʒi:hәu	(=geeho-up)驾驭牛、马的吆喝声
 geek	6	gi:k	n. 做低级滑稽表演的人
@@ -1394,13 +1394,13 @@ geeked	10	giːk	n. [美国俚语]；“野人”(巡回流动的游艺团体低�
 geeky	8	'ɡiːkɪ	a. <俚>令人讨厌的
 geelhout	10	'^i:haut	黄色木
 geepound	10	'^i:paund	n. 斯勒格(一种质量单位)
-gees	8		n. （美俚）一千元（gee的复数形式）	v. 驭马快走或向右（gee的第三人称单数形式）
-geese	10	^i:s	n. 鹅, 鹅肉, 呆头鹅, 傻瓜
-geest	10	ɡi:st	n. 地表古积
+gees	5		n. （美俚）一千元（gee的复数形式）	v. 驭马快走或向右（gee的第三人称单数形式）	n. 马, 家伙	interj. 向右, 前进, 哎呀(惊讶时所发声音)	v. (使)向右转
+geese	4	^i:s	n. 鹅, 鹅肉, 呆头鹅, 傻瓜
+geest	5	ɡi:st	n. 地表古积
 geewhillikins	10	'dʒi:'hwilikinz	n. 字母G	int. (驾驭马牛等的吆喝声)向右!, 前进!快！, 惊讶时所发声音	v. (使)向右转	n. <美俚>一千美元
 geez	10	ɡi:'ez	vt. 注射麻醉品	vi. 注射
 geezer	7	'gi:zә	n. 怪人, 古怪老头
-geezers	10	ˈɡi:zəz	n. 人, 老头儿( geezer的复数形式 )
+geezers	7	ˈɡi:zəz	n. 人, 老头儿( geezer的复数形式 )	n. 怪人, 古怪老头
 geffen	9		格芬（人名）
 geffrey	10	'dʒefri	杰弗里(男子名)
 gefuffle	10	^ә'fʌfl	n. 混乱, 动乱	v. 使混乱,弄乱
@@ -1416,7 +1416,7 @@ geigerscope	10	'^ai^әskәup	闪烁镜(计算质点数用的)
 geikielite	10	'^i:ki,lait	镁钛矿
 gein	10	^ein	水杨梅苷, 土壤有机质
 geisha	7	'geiʃә	n. 艺妓
-geishas	10	ˈɡeiʃəz	n. <日>艺妓, 歌妓( geisha的复数形式 )
+geishas	7	ˈɡeiʃəz	n. <日>艺妓, 歌妓( geisha的复数形式 )
 geisoma	10	^ai'sәumә	眉
 geisothermal	10	dʒi:,aisәu'θә:mәl	等地温线
 geissospermine	10	,^aisә'spә:min	缝籽碱
@@ -1436,7 +1436,7 @@ gelatinated	10	dʒə'lætineit	vi. 使成胶状	vt. 成胶状
 gelatinating	10	dʒə'lætineit	vi. 使成胶状	vt. 成胶状
 gelatinbromide	10	,dʒelәtin'brәumaid	溴化银凝胶
 gelatine	8	'dʒelәtin, 'dʒelә'ti:n	n. 明胶, 凝胶体, 动物胶, 果子冻, 彩色透明滤光板	[电] 胶质
-gelatines	10	ˈdʒelətinz	n. 胶质, 白明胶( gelatine的复数形式 )
+gelatines	8	ˈdʒelətinz	n. 胶质, 白明胶( gelatine的复数形式 )
 gelating	10	'dʒileitiŋ	凝胶化
 gelatiniferous	10	,dʒelәtә'nifәrәs	a. 产树胶的
 gelatiniform	10	,dʒelә'tinifɔ:m	a. 胶状的
@@ -1458,7 +1458,7 @@ gelcoat	10	d'ʒelkəʊt	凝胶漆
 geld	10	geld	n. 税, 贡赋, 支付款	vt. 去势, 阉割, 剥夺
 gelder	8		n. 阉割者
 gelding	7	'^eldiŋ	n. 阉割的动物, 太监, 去势的人, 去势的雄马
-geldings	10	ˈɡeldiŋz	n. 阉割过的动物( gelding的复数形式 )
+geldings	7	ˈɡeldiŋz	n. 阉割过的动物( gelding的复数形式 )
 geldof	8		n. (Geldof)人名；(英、法)格尔多夫
 gele	10	'^eli:	n. 非洲女用头巾或头饰
 gelechiid	10	dʒә'lekiid	麦蛾
@@ -1485,7 +1485,7 @@ geloppy	10	'^elәpi	巨型运输机
 gelosis	10	dʒi'lәuziz	(pl. -ses)凝块, 硬块
 gelsemicine	10	dʒelsi'maisin	钩吻素
 gelsemine	10	'dʒelsimain	钩吻无定形碱
-gelt	10	^elt	vbl.geld的过去式及过去分词
+gelt	10	^elt	vbl.geld的过去式及过去分词	n. 税, 贡赋, 支付款	vt. 去势, 阉割, 剥夺
 gelutong	10	'dʒelәtɔŋ	节路顿(树)脂, 节路顿胶
 gem	5	dʒem	n. 珠宝, 宝石, 珍贵之物	vt. 饰以宝石
 gem-studded	10	'dʒem,stʌdid	a. 镶满宝石的
@@ -1532,7 +1532,7 @@ gemsbok	10	'gemzbɒk	n. 好望角大羚羊
 gemsbuck	10	d'ʒemzbʌk	n. 大羚羊
 gemshorn	10	'dʒemzhɔ:n	风管类音栓
 gemstone	8	'dʒem,stәun	n. 经雕琢的宝石
-gemstones	10	d'ʒemstəʊnz	n. 经雕琢的宝石( gemstone的复数形式 )
+gemstones	8	d'ʒemstəʊnz	n. 经雕琢的宝石( gemstone的复数形式 )
 gemutlich	10	ɡɪ'mʌtlɪk	adj. 和善的，安逸的
 gen	4	dʒen	n. 消息, 真相, 情报	[医] 基因, 遗传因子
 gen x	4		= Generation X
@@ -1541,16 +1541,16 @@ genbakusho	10	'^en,bɑ:ku:'ʃәj	<日>n.=radiation sickness[日文汉字：原�
 genco	10	d'ʒenkəʊ	n. 发电公司
 gendarme	8	'ʒɑ:ndɑ:m	n. 宪兵, 警官
 gendarmerie	9	ʒɔŋ'dɑ:rmәri	[法] 宪兵队, 宪兵警察
-gendarmes	10	ˈʒɑ:ndɑ:mz	n. 宪兵, 警官( gendarme的名词复数 )
+gendarmes	8	ˈʒɑ:ndɑ:mz	n. 宪兵, 警官( gendarme的名词复数 )
 gender	2	'dʒendә	n. 性	vt. 产生
 gender identity	2	ˈdʒendə aiˈdentiti	性别同一性
 gender role	2	ˈdʒendə rəul	性别角色
 gender-bender	10	d'ʒendərb'endər	n. <俚>（歌手或艺人）男扮女装者或女扮男装者
 gender-neutral	10	d'ʒendərnj'u:trəl	不分性别的，随中性化
-gendered	7	'dʒendəd	a. 依照性别而分类的
+gendered	2	'dʒendəd	a. 依照性别而分类的
 gendering	9	'dʒendə	n. 性；性别；性交	vt. 生（过去式gendered, 过去分词gendered, 现在分词gendering, 第三人称单数genders
 genderless	9		a. 无性的
-genders	10	ˈdʒendəz	n. <语>性某些语言的（阳性、阴性和中性
+genders	2	ˈdʒendəz	n. <语>性某些语言的（阳性、阴性和中性
 gene	3	dʒi:n	n. 基因	[化] 基因(遗传因子)
 gene chip	3	dʒi:n tʃip	基因芯片
 gene conversion	3	dʒi:n kənˈvə:ʃən	基因转换
@@ -1563,7 +1563,7 @@ gene therapy	3	dʒi:n ˈθerəpi	n. 基因治疗
 gene-altered	10	d'ʒi:n'ɔ:ltəd	adj. 转基因的
 gene-therapy	10	d'ʒi:nθ'erəpɪ	基因疗法
 genealogical	7	.dʒi:niә'lɒdʒikl	a. 宗谱的, 家系的, 系谱的
-genealogies	10	ˌdʒi:niˈælədʒiz	n. 系谱, 家系, 宗谱( genealogy的名词复数 )
+genealogies	6	ˌdʒi:niˈælədʒiz	n. 系谱, 家系, 宗谱( genealogy的名词复数 )
 genealogist	8	.dʒi:ni'ælәdʒist	n. 系谱学者, 系谱专家
 genealogize	10	.dʒi:ni'ælәdʒaiz	vt. 追溯...的系谱, 制定系谱
 genealogy	6	.dʒi:ni'ælәdʒi	n. 系谱, 宗谱, 家系, 世系, 血统	[医] 家系, 血统, 家系学
@@ -1573,7 +1573,7 @@ genecology	10	dʒi:ni'kɔlәdʒi	遗传[种群]生态学
 genel	10	d'ʒenl	基因要素
 geneogenous	10	,dʒeniә'dʒenәs	先天性的
 genepistasis	10	dʒeni'pistәsis	进化静止说
-genera	10	'dʒenәrә	pl. 类, 种, 属, 种类	[医] 属(分类)
+genera	5	'dʒenәrә	pl. 类, 种, 属, 种类	[医] 属(分类)
 generability	10	'dʒenərəbiliti	n. generable的变形
 general	1	'dʒenәrәl	n. 一般, 将军, 大体	a. 全面的, 大体的, 总的, 一般的, 普遍的	n. 常规	[计] 常规
 general american	1		通用美国英语
@@ -1588,7 +1588,7 @@ general information	1	ˈdʒenərəl ˌɪnfəˈmeiʃən	总说明
 general knowledge	1		常识
 general medicine	2	ˈdʒenərəl ˈmedisin	n. 一般内科
 general officer	1	ˈdʒenərəl ˈɔfisə	n. 将官
-general officer commanding	5		总指挥官
+general officer commanding	3		总指挥官
 general post office	1		邮政总局, 邮政机构
 general practice	1	ˈdʒenərəl ˈpræktis	n. 普通医师的医业, 全科医生的医业
 general practitioner	3		普通医师, 普通医生开业医生
@@ -1612,16 +1612,16 @@ generalised	6	'dʒenərəlaɪzd	a. 广泛的; 普遍的; 非具体的; 整体的
 generalissimo	8	.dʒenәrә'lisimәu	n. 大元帅, 大总统, 总司令
 generalissimos	10	ˌdʒenərəˈlisiməuz	n. 大元帅, 最高统帅( generalissimo的复数形式 )
 generalist	7	'dʒenәrәlist	n. 多面手, 通才
-generalities	10	ˌdʒenəˈrælɪti:z	n. 概括性的话( generality的名词复数 ); 一般性; 大多数
+generalities	6	ˌdʒenəˈrælɪti:z	n. 概括性的话( generality的名词复数 ); 一般性; 大多数
 generality	6	.dʒenә'ræliti	n. 概论, 概说, 大要	[计] 相关率
 generalizability	7	dʒenərəlaɪzə'bɪlɪtɪ	n. 普遍性
 generalizable	10	'dʒenәrәlaizәbl	a. 可概括的,可归纳的
 generalization	5	,dʒenәrәlai'zeiʃәn	n. 一般化, 普遍化, 概括	[化] 推广; 普适化
-generalizations	10	ˌdʒenərəlɪˈzeɪʃənz	n. 一般化( generalization的复数形式 ); 普通化; 归纳; 概论
+generalizations	5	ˌdʒenərəlɪˈzeɪʃənz	n. 一般化( generalization的复数形式 ); 普通化; 归纳; 概论
 generalize	5	'dʒenәrәlaiz	vt. 一般化, 概括, 推广	vi. 形成概念, 笼统讲
 generalized	6	'dʒenәrәlaizd	a. 广义的, 普遍的；无显著特点的
-generalizes	10	ˈdʒenərəlaiziz	v. 概括, 归纳, 推论( generalize的第三人称单数 ); 推广, 普及
-generalizing	9	ˈdʒenərəlaizɪŋ	v. 概括, 归纳, 推论( generalize的现在分词 ); 推广, 普及
+generalizes	5	ˈdʒenərəlaiziz	v. 概括, 归纳, 推论( generalize的第三人称单数 ); 推广, 普及
+generalizing	5	ˈdʒenərəlaizɪŋ	v. 概括, 归纳, 推论( generalize的现在分词 ); 推广, 普及
 generally	1	'dʒenәrәli	adv. 通常, 逐渐地, 普遍地
 generalship	9	'dʒʌnәrәlʃip	n. 将军的才能, 将军职, 将军任期
 generant	10	'dʒenәrәnt	a. 发生的, 产生的
@@ -1630,9 +1630,9 @@ generate a sensation	3		引起哄动
 generate electricity	3		发电
 generate hatred	4		引起仇恨
 generate income	2		挣到收入,增加收入
-generated	8		a. 生成的；发生的
-generates	10	ˈdʒenəreits	v. 生（儿、女）( generate的第三人称单数 ); （通过物理或化学过程）发生; 生成; 引起
-generating	5	'dʒenә,reitiŋ	a. 产生的, 生成的	[计] 生成
+generated	2		a. 生成的；发生的
+generates	2	ˈdʒenəreits	v. 生（儿、女）( generate的第三人称单数 ); （通过物理或化学过程）发生; 生成; 引起
+generating	2	'dʒenә,reitiŋ	a. 产生的, 生成的	[计] 生成
 generation	2	.dʒenә'reiʃәn	n. 一代, 一世, 产生	[医] 生殖, 世代
 generation gap	2	ˌdʒenəˈreiʃən ɡæp	n. 代沟
 generation x	2		n. 无名一代；X一代；被遗忘的一代（出生于1970年代的美国人）
@@ -1678,13 +1678,13 @@ genetic inheritance	4		遗传
 genetic load	3	dʒiˈnetik ləud	遗传负荷
 genetic map	3	dʒiˈnetik mæp	遗传学图
 genetic relationship	3		亲缘关系
-genetic screening	4	dʒiˈnetik ˈskri:niŋ	基因测试; 遗传病筛查
+genetic screening	3	dʒiˈnetik ˈskri:niŋ	基因测试; 遗传病筛查
 genetical	10	dʒi'netikәl	a. 遗传的, 起源的
 genetically	4		adv. 创始, 遗传学, 生殖, 基因, 遗传, 发生
 genetically modified	4	dʒe'netikəli ˈmɔdifaid	转基因的
 geneticism	10	dʒi'netisizəm	n. 【心理学】遗传主义(认为人的个性、性格与民族历史等都由遗传因素所决定)
 geneticist	6	dʒi'netisist	n. 遗传学家	[医] 遗传学家
-geneticists	10	dʒiˈnetisists	n. 遗传学者( geneticist的复数形式 )
+geneticists	6	dʒiˈnetisists	n. 遗传学者( geneticist的复数形式 )
 genetics	5	dʒi'netiks	n. 遗传学	[化] 遗传学
 genetopathy	10	dʒenә'tɔpәθi	生殖机能病
 genetotrophic	10	,dʒenәtә'trɔfik	遗传性营养的
@@ -1746,7 +1746,7 @@ genoise	10	'dʒen'wɑ:z	n. 清蛋糕
 genolectotype	10	,dʒenә'lektә,taip	属选模
 genome	5	'dʒi:nәum	[化] 基因组	[医] 染色体组
 genomere	10	'dʒi:nәmiә	基因粒
-genomes	10	d'ʒənəmz	n. 基因组, 染色体组( genome的复数形式 )
+genomes	5	d'ʒənəmz	n. 基因组, 染色体组( genome的复数形式 )
 genomic	7	dʒi:'ŋəʊmɪk	染色体组的
 genomics	7	dʒə'nəʊmɪks	基因组学
 genonema	10	,dʒi:nә'ni:mә	(pl. genonemata)基因线
@@ -1765,9 +1765,9 @@ genova	10	'dʒenəvə	n. 热那亚（意大利一城市名, 等于Genoa）
 genovese	8	,dʒenә'vi:z	a. (=Genoese)热那亚(人)的
 genre	4	'ʒɒŋrә	n. 类型, 流派
 genre painting	4	ʒɑ:r ˈpeintiŋ	n. 风俗画, 浮世绘
-genres	10	'ʒɑ:nrəz	n. <法>（文学、艺术等的）类型, 体裁, 风格( genre的复数形式 )
+genres	4	'ʒɑ:nrəz	n. <法>（文学、艺术等的）类型, 体裁, 风格( genre的复数形式 )
 genro	10	'^en'rәj	n. 元老政治家,政界元老
-gens	10	dʒenz	n. 氏族, 宗族, 部落
+gens	4	dʒenz	n. 氏族, 宗族, 部落
 genseng	10	'dʒen'seŋ	n. 人参, 高丽参
 gent	6	dʒent	n. 绅士
 gentamicin	8	,dʒentә'maisin	n. 庆大霉素	[化] 庆大霉素
@@ -1780,11 +1780,11 @@ gentiamarin	10	'dʒenʃiәmærin	龙胆苦苷
 gentian	8	'dʒenʃiәn	n. 龙胆属植物, 黄龙胆根	[化] 龙胆
 gentianine	10	'dʒeʃәnin	龙胆宁
 gentianose	10	'dʒenʃә,nәus	龙胆三糖
-gentians	10	ˈdʒenʃiənz	n. 龙胆属的植物, 龙胆根( gentian的复数形式 )
+gentians	8	ˈdʒenʃiənz	n. 龙胆属的植物, 龙胆根( gentian的复数形式 )
 gentiin	10	'dʒenʃiin	龙胆苷
 gentil	10	'ʒentil	a. （法）有教养的；亲切的
 gentile	7	'dʒentail	n. 非犹太人, 异邦人, 非伊斯兰教徒	a. 非犹太人的, 异教徒的, 非摩门教徒的
-gentiles	10	'dʒentaɪlz	n. 非犹太人, 异教徒（gentile的复数形式）
+gentiles	7	'dʒentaɪlz	n. 非犹太人, 异教徒（gentile的复数形式）
 gentilesse	10	'dʒentiles	n. 温柔, 礼貌
 gentilism	10	'dʒentilizәm	非犹太教,非摩门教,异教
 gentilitial	10	,dʒenti'liʃәl	a. 国家的, 家族的, 部落的, 民族的
@@ -1813,7 +1813,7 @@ gentlemanliness	9		n. gentlemanly的变形
 gentlemanly	7	'dʒentlmәnli	a. 绅士的, 绅士派头的
 gentlemans	10	ˈdʒentlmənz	n. 上等人( gentleman的名词复数 ); 绅士; 男人; 富贵闲人
 gentlemanship	10	'dʒentlmәnʃip	n. 绅士的身分(品格)
-gentlemen	10	'dʒentlmәn	pl. 出身高贵的人, 有教养的人, 绅士, 有身分的人, 阁下, 先生, (雅)男人	n. 男厕所
+gentlemen	2	'dʒentlmәn	pl. 出身高贵的人, 有教养的人, 绅士, 有身分的人, 阁下, 先生, (雅)男人	n. 男厕所
 gentleness	6	'dʒentlnis	n. 温顺, 柔和, 亲切
 gentlepeople	10	'dʒentl,pi:pl	[复]n.=geIItlefolk(s)
 gentleperson	10	'dʒentl,pə:sən	n. [常用作讽刺或幽默语]；=gentleman
@@ -1823,7 +1823,7 @@ gentlewomanlike	10	'dʒentl,wjmәnlaik	a. 贵妇人的, 淑女似的
 gentlewomanly	10	'dʒentl,wjmәnli	a. 贵妇人的, 淑女似的
 gently	3	'dʒentli	adv. 温和地, 温柔地, 轻轻地, 逐渐地
 gentoo	9	'dʒentu:	n. 巴布亚企鹅
-gentoos	10	'dʒentu:	n. 巴布亚企鹅
+gentoos	9	'dʒentu:	n. 巴布亚企鹅
 gentrice	10	'dʒentris	n. [苏格兰英语、古语]；贵族出身, 高贵的出身
 gentrification	8	ˌdʒentrifiˈkeiʃən	n. 中产阶级化
 gentrified	8	ˈdʒentrifaid	v. （使）中产阶级化( gentrify的过去式和过去分词 )
@@ -1836,11 +1836,11 @@ genu	10	'dʒenju:	n. 膝	[医] 膝
 genual	10	'dʒenjjәl	a. 膝的, 膝部关节的
 genuala	10	'dʒenjuәlә	膝毛
 genuflect	8	'dʒenjuflekt	vi. 曲膝, 跪, 屈服
-genuflected	10	ˈdʒenjəˌflektid	v. 屈膝（尤指宗教礼节中）( genuflect的过去式和过去分词 )
-genuflecting	10	ˈdʒenjəˌflektɪŋ	v. 屈膝（尤指宗教礼节中）( genuflect的现在分词 )
+genuflected	8	ˈdʒenjəˌflektid	v. 屈膝（尤指宗教礼节中）( genuflect的过去式和过去分词 )
+genuflecting	8	ˈdʒenjəˌflektɪŋ	v. 屈膝（尤指宗教礼节中）( genuflect的现在分词 )
 genuflection	9	.dʒenju:'flekʃәn	n. 曲膝, 屈服
 genuflector	10	'dʒenjuflektә	n. 曲膝者, 屈服者
-genuflects	10	ˈdʒenjəˌflekts	v. 屈膝（尤指宗教礼节中）( genuflect的第三人称单数 )
+genuflects	8	ˈdʒenjəˌflekts	v. 屈膝（尤指宗教礼节中）( genuflect的第三人称单数 )
 genuflexion	10	,dʒenju:'flekʃәn	n. 曲膝, 跪拜
 genuine	3	'dʒenjuin	a. 真正的, 真实的, 诚恳的	[医] 真性的
 genuinely	4		adv. 真诚地；诚实地
@@ -1920,7 +1920,7 @@ geogonic	10	,dʒi:әj'^ɔnik	a. 地球成因学的
 geogony	10	dʒi:'ɔ^әni	n. 地球成因学论
 geogram	10	'dʒi(:)әu^ræm	地球环境制图
 geographer	6	dʒi'ɒgrәfә	n. 地理学者
-geographers	10	dʒiˈɔgrəfəz	n. 地理学家( geographer的复数形式 )
+geographers	6	dʒiˈɔgrəfəz	n. 地理学家( geographer的复数形式 )
 geographic	4	,dʒiә'^ræfik	a. 地理(学)的, 地区(性)的
 geographic location	4		地理定位	地理位置
 geographic pole	4		地极
@@ -1931,7 +1931,7 @@ geographical area	4		地理区域
 geographical mile	4	dʒɪəˈgræfɪkɵl mail	n. 地理英里（赤道1分的弧长）
 geographical zone	4	dʒɪəˈgræfɪkɵl zəun	地理带
 geographically	6		[计] 自通地
-geographies	10	dʒiˈɔɡrəfiz	n. 地理（学）( geography的名词复数 ); 地形, 地势
+geographies	3	dʒiˈɔɡrəfiz	n. 地理（学）( geography的名词复数 ); 地形, 地势
 geographize	10	dʒi'ɔ^ræ,faiz	研究地理学
 geography	3	dʒi'ɒgrәfi	n. 地理学, 地理	[医] 地理
 geohelminthes	10	dʒi:әu,hel'minθiz	土源性蠕虫
@@ -1954,9 +1954,9 @@ geological survey	4		地质测量
 geological time	4	dʒɪəˈlɔdʒɪkəl taim	地质时期; 地史时期
 geologically	8	ˌdʒi:ə'lɒdʒɪklɪ	adv. 从地质上来说
 geologician	10	,dʒiәlәj'dʒiʃәn	n. (=geologist)地质学者, 地质学家
-geologies	10	dʒiˈɔlədʒiz	n. 地质学( geology的名词复数 ); 地质情况
+geologies	5	dʒiˈɔlədʒiz	n. 地质学( geology的名词复数 ); 地质情况
 geologist	5	dʒi'ɔlәdʒist	n. 地质学家, 地质学者
-geologists	10	dʒɪˈɔlədʒɪsts	n. 地质学家, 地质学者( geologist的复数形式 )
+geologists	5	dʒɪˈɔlədʒɪsts	n. 地质学家, 地质学者( geologist的复数形式 )
 geologize	10	dʒi'ɒlәdʒaiz	vi. 研究地质, 地质调查
 geolograph	10	dʒi'ɔlә,^rɑ:f	钻速记录仪, 地质记录器
 geology	5	dʒi'ɒlәdʒi	n. 地质学, 地质情况
@@ -1977,9 +1977,9 @@ geometric	5	.dʒiәu'metrik	a. 几何学的, 几何学上的, 几何学图形的
 geometrical	7	.dʒiәu'metrikl	a. 几何学的, 几何的	[机] 几何学的
 geometrically	8	dʒiә'metrikli	adv. 用几何学, 几何学上
 geometrician	8	.dʒiәumә'triʃәn	n. 几何学者
-geometrics	9	dʒiә'metriks	[计] 几何学图形
+geometrics	5	dʒiә'metriks	[计] 几何学图形
 geometrid	10	'dʒi'ɒmitrid	n. 尺蠖科	a. 尺蠖的
-geometries	10	dʒiˈɔmitriz	n. <数>几何（学）( geometry的名词复数 ); 几何形状; 几何图形; 几何结构
+geometries	5	dʒiˈɔmitriz	n. <数>几何（学）( geometry的名词复数 ); 几何形状; 几何图形; 几何结构
 geometrise	10	dʒi'ɔmitraiz	v. <主英>=geometrize
 geometrism	10	dʒi'ɔmitrizm	n. 几何画派
 geometrist	10	dʒi'ɔmitrist	n. (=geometrician)几何学家
@@ -2111,7 +2111,7 @@ geramine	10	'dʒerәmin	洁尔灭, 氯化烷
 geramorphism	10	,dʒerә'mɔ:fizәm	早老形象
 geranene	10	'dʒerәni:n	香叶烯
 geranium	6	dʒi'reiniәm	n. 老鹳草属植物, 天竺葵	[化] 老鹳草
-geraniums	10	dʒiˈreinjəmz	n. 天竺葵( geranium的复数形式 )
+geraniums	6	dʒiˈreinjəmz	n. 天竺葵( geranium的复数形式 )	n. 老鹳草属植物, 天竺葵	[化] 老鹳草
 gerantotherapy	10	,dʒerәntә'θerәpi	老年治疗(学)
 geranyllinalool	10	'dʒerәnili,nælәul	四甲基十六碳 四烯醇
 gerard	5	'dʒerɑ:d,dʒә'rɑ:d	n. 杰勒德（男子名, Gerald的异体）
@@ -2122,7 +2122,7 @@ geratology	10	dʒerә'tɔlәdʒi	n. 衰老学,老年医学
 gerber	10	gɛbə	n. 美国格柏公司；戈伯（男子名）
 gerbera	10	'gә:bәrә	n. 非洲菊, 大丁草花	[医] 大丁草属
 gerbil	8	'dʒ\\\\:bil	[医] 沙土鼠(南非传播鼠疫的啮齿动物)
-gerbils	10	ˈdʒə:bilz	n. 沙鼠( gerbil的复数形式 )
+gerbils	8	ˈdʒə:bilz	n. 沙鼠( gerbil的复数形式 )	[医] 沙土鼠(南非传播鼠疫的啮齿动物)
 gerd	10	gə:d	abbr. 胃食管反流病（gastroesophageal reflux disease）	n. (Gerd)人名；(英、德)格尔德；(西)赫尔德；(瑞典)耶德
 gerda	9		格尔达（人名）
 gere	9		盖尔（人名）
@@ -2136,7 +2136,7 @@ gerhardt	9		n. (Gerhardt)人名；(英、德)格哈特；(法)热拉尔；(瑞�
 gerhardtite	10	'dʒә:,hɑ:tait	铜硝石
 geriatric	6	,dʒeri'ætrik	a. 老年病学的, 衰老的, 老年的	[医] 老年医学的, 老年病学的, 老人学的
 geriatrician	8	,dʒeriә'triʃәn	n. 老年病学家	[医] 老年病学家, 老人学家
-geriatrics	10	.dʒeri'ætriks	n. 老年人, 老年病人	[医] 老年医学, 老年病学, 老人学
+geriatrics	6	.dʒeri'ætriks	n. 老年人, 老年病人	[医] 老年医学, 老年病学, 老人学
 geriatrist	10	,dʒeri'ætrist	n. 老年病学家	[医] 老年病学家, 老人学家
 germ	5	dʒә:m	n. 细菌, 种子, 生殖细胞, 根源	[医] 芽胞, 胚, 胚芽, 病菌
 germ-free	10	d'ʒɜ:mfr'i:	无菌的
@@ -2163,7 +2163,7 @@ germanicol	10	dʒә:'mænikәl	日耳曼醇
 germanium	8	dʒә:'meiniәm	n. 锗	[化] 锗
 germanocene	10	dʒә:'mænәsi:n	二茂锗
 germanomolybdate	10	,dʒә:mәnәmәu'libdeit	锗钼酸盐
-germans	10	ˈdʒɜ:mənz	n. 德国人, 德语( German的名词复数 ); [医]德国人; [人名] 杰曼斯
+germans	2	ˈdʒɜ:mənz	n. 德国人, 德语( German的名词复数 ); [医]德国人; [人名] 杰曼斯
 germany	1	'dʒә:mәni	n. 德国
 germarite	10	'dʒә:mәrait	紫苏辉石
 germarium	10	dʒә:'meәriәm	卵巢
@@ -2181,9 +2181,9 @@ germinable	10	'dʒ\\\\:minәbl	a. 可萌芽的, 可发育的
 germinal	9	'dʒә:minәl	a. 幼芽的, 胚种的	[医] 胚的, 生发的
 germinant	10	'dʒә:minәnt	a. 发芽的, 有发育能力的
 germinate	7	'dʒә:mineit	vi. 发芽, 萌芽, 开始发育	vt. 使发芽, 使发育
-germinated	10	ˈdʒɜ:məˌneɪtid	v. （使）发芽( germinate的过去式和过去分词 )
-germinates	10	ˈdʒɜ:məˌneɪts	n. （使）发芽( germinate的名词复数 )	v. （使）发芽( germinate的第三人称单数 )
-germinating	10	'dʒә:mineitiŋ	发芽(的)
+germinated	7	ˈdʒɜ:məˌneɪtid	v. （使）发芽( germinate的过去式和过去分词 )
+germinates	7	ˈdʒɜ:məˌneɪts	n. （使）发芽( germinate的名词复数 )	v. （使）发芽( germinate的第三人称单数 )
+germinating	7	'dʒә:mineitiŋ	发芽(的)
 germination	7	.dʒә:mi'neiʃәn	n. 发芽, 萌芽, 发育	[医] 出芽, 生芽, 发芽
 germinative	10	'dʒәmineitiv	a. 发芽的, 有发育能力的	[医] 出芽的, 生芽的, 发芽的
 germinator	10	'dʒә:mi,neitә	n. 使发芽之人或物, 种子发芽力试验器
@@ -2226,9 +2226,9 @@ gerovital	10	,dʒerәj'vaitәl	n. 益康宁,维生素H&+{-3},防老维他,葆春
 gerrard	8		n. 杰拉德（男子名）
 gerry	4	'^eri	n. 格里（男名）
 gerrymander	8	'dʒerimændә	vt. 为政党利益改划选区	vi. 不公正地划分选区	n. 改变选举区
-gerrymandered	9	ˈdʒerimændəd	v. 为本党利益改划选举区分, 不公正操纵, 欺骗( gerrymander的过去式和过去分词 )
-gerrymandering	9	ˈdʒerimændərɪŋ	v. 为本党利益改划选举区分, 不公正操纵, 欺骗( gerrymander的现在分词 )
-gers	10	ʒeәr	n. 热尔省（法国省份）
+gerrymandered	8	ˈdʒerimændəd	v. 为本党利益改划选举区分, 不公正操纵, 欺骗( gerrymander的过去式和过去分词 )
+gerrymandering	8	ˈdʒerimændərɪŋ	v. 为本党利益改划选举区分, 不公正操纵, 欺骗( gerrymander的现在分词 )
+gers	9	ʒeәr	n. 热尔省（法国省份）
 gersbyite	10	'^ә:z,biait	磷镁铝石
 gersdorffite	10	'^ә:z,dɔ:fait	n. 辉砷镍矿
 gershwin	9	'^ә:ʃwin	格什温(姓氏)
@@ -2245,7 +2245,7 @@ gerundgrinder	10	'dʒerәnd,^raindә(r)	n. <古>拉丁语(或语法)教师, 学�
 gerundial	10	dʒi'rʌndiәl	a. 动名词的
 gerundival	10	dʒi'rʌndivәl	a. 动形词的
 gerundive	10	dʒi'rʌndiv	n. 动形词
-gerunds	10	ˈdʒerəndz	n. 动名词( gerund的复数形式 )
+gerunds	10	ˈdʒerəndz	n. 动名词( gerund的复数形式 )	n. 动名词
 gervais	10	ʒeә'vei	n. 没加盐的法国软干酪
 gervit	10	'dʒә:vit	乙基脲基汞
 gesellschaft	9	^ә'zelʃɑ:ft	n. [社]法理社会
@@ -2259,8 +2259,8 @@ gestagenic	10	,dʒestә'dʒenik	妊娠的
 gestalt	8	^ә'ʃtɑ:lt	n. [心]完全形态, 完形
 gestapo	7	^es'tɑ:pәu	n. <德>盖世太保, 纳粹秘密警察
 gestate	8	'dʒesteit	vt. 孕育
-gestated	10	ˈdʒesteitid	v. 孕育, 创案( gestate的过去式和过去分词 )
-gestating	10	ˈdʒesteitɪŋ	v. 孕育, 创案( gestate的现在分词 )
+gestated	8	ˈdʒesteitid	v. 孕育, 创案( gestate的过去式和过去分词 )
+gestating	8	ˈdʒesteitɪŋ	v. 孕育, 创案( gestate的现在分词 )
 gestation	7	dʒes'teiʃәn	n. 妊娠, 妊娠期, 孕育, 酝酿	[医] 妊娠, [受]孕
 gestational	8		[医] 妊娠的, 受[孕]的
 geste	9	dʒest	n. 手势, 示意动作; 行为, 举止
@@ -2268,9 +2268,9 @@ gestic	10	'dʒestik	a. 与身体动作有关的(尤指跳舞时)的
 gesticulant	10	dʒe'stikjjlәnt	a. 做着手势的, 做着示意动作的
 gesticular	10	dʒe'stikjjlә(r)	a. 做手势(或示意动作)的
 gesticulate	7	dʒes'tikjuleit	v. 用手势谈话, 用姿势表达
-gesticulated	10	dʒes'tɪkjʊleɪtɪd	v. 做手势示意或强调( gesticulate的过去式和过去分词 )
-gesticulates	10	dʒeˈstɪkjəˌleɪts	n. 做手势, 做示意动作, 手势( gesticulate的名词复数 )	v. 做手势示意或强调( gesticulate的第三人称单数 )
-gesticulating	10	dʒeˈstɪkjəˌleɪtɪŋ	v. 做手势示意或强调( gesticulate的现在分词 ); 指指点点
+gesticulated	7	dʒes'tɪkjʊleɪtɪd	v. 做手势示意或强调( gesticulate的过去式和过去分词 )
+gesticulates	7	dʒeˈstɪkjəˌleɪts	n. 做手势, 做示意动作, 手势( gesticulate的名词复数 )	v. 做手势示意或强调( gesticulate的第三人称单数 )
+gesticulating	7	dʒeˈstɪkjəˌleɪtɪŋ	v. 做手势示意或强调( gesticulate的现在分词 ); 指指点点
 gesticulation	9	dʒe.stikju'leiʃәn	n. 姿势, 手势, 用姿势表达
 gesticulative	10	dʒe'stikjjleitiv	a. 姿势的, 做手势的
 gesticulatory	10	dʒe'stikjjlәtəri	a. 做着手势(或示意动作)的
@@ -2282,9 +2282,9 @@ gestumor	10	,dʒes'tju:mә	地瘤
 gestural	8	'dʒestʃərəl	a. 用手势的, 通过手势的
 gesture	3	'dʒestʃә	n. 手势, 姿态	vi. 作手势, 作姿态
 gesture language	3		手语
-gestured	10	ˈdʒestʃəd	v. 做手势( gesture的过去式和过去分词 )
-gestures	10	'dʒɛstʃɚ	n. 手势( gesture的名词复数 ); 姿势; 姿态; 表示	v. 做手势( gesture的第三人称单数 )
-gesturing	9	ˈdʒestʃərɪŋ	v. 做手势( gesture的现在分词 )
+gestured	3	ˈdʒestʃəd	v. 做手势( gesture的过去式和过去分词 )
+gestures	3	'dʒɛstʃɚ	n. 手势( gesture的名词复数 ); 姿势; 姿态; 表示	v. 做手势( gesture的第三人称单数 )
+gesturing	3	ˈdʒestʃərɪŋ	v. 做手势( gesture的现在分词 )	n. 手势, 姿态	vi. 作手势, 作姿态
 get	1	get	vt. 得到, 获得, 变成, 使得, 收获, 接通, 抓住, 染上	vi. 到达, 成为, 变得	n. (网球等)救球, 生殖, 幼兽	[计] 取得指令, 获取文件
 get a cold	1		患感冒
 get a fall	1		跌倒
@@ -2343,17 +2343,17 @@ get into debt	2		负债
 get into knot	4		困惑不解
 get into shape	2		健美,减肥,使健康状况良好
 get into trouble	1		招致不幸, 陷入困境, 被捕
-get involved in	2	ɡet ɪnˈvɔlvd in	涉及
-get involved with	2		被…缠住了
+get involved in	1	ɡet ɪnˈvɔlvd in	涉及
+get involved with	1		被…缠住了
 get it	1	ɡet it	了解, 懂得
 get it on	1	ɡet it ɔn	<美俚>兴奋, 激动
 get it wrong	1		误解, 误会, 曲解
 get left	1		被遗弃, 被击败
 get loose	3	ɡet lu:s	松脱
-get lost	3		迷路,迷失方向
+get lost	1		迷路,迷失方向
 get mad	3		生气,发火
 get married	2	ɡet ˈmærid	结婚; 结亲; 成家立室
-get moving	4	ɡet ˈmu:vɪŋ	开始行动, 赶快开始（或离开等）
+get moving	1	ɡet ˈmu:vɪŋ	开始行动, 赶快开始（或离开等）
 get nowhere	3		无进展
 get off	1		下来, 脱下, 出发, 动身, 开始, 被容忍
 get off cheap	2		佔了便宜
@@ -2368,7 +2368,7 @@ get out	1		出去, 离开, 逃脱, 摆脱, 泄露, 说出, 出版, 弄出来
 get out of	1		离开,摆脱
 get outside of	1		吃, 喝
 get over	1		爬过, 克服, 熬过, 恢复, 原谅
-get paid for	4		拿到…的报酬
+get paid for	1		拿到…的报酬
 get possession of	3		获得,弄到,佔有,佔领…
 get quit of	3		摆脱,脱离,免除,消除,偿清…
 get ready	1		准备好
@@ -2377,7 +2377,7 @@ get religion	2		变得非常敬畏上帝, , 变得非常认真
 get revenge	4		报复,报仇
 get rid of	3		摆脱, 除去
 get right	1		恢复正常
-get rolling	4		开始做某事（rolling是roll的现在分词）	着手做某事（rolling是roll的现在分词）
+get rolling	2		开始做某事（rolling是roll的现在分词）	着手做某事（rolling是roll的现在分词）
 get round	1		避免, 说服, 走动, 传开来
 get round to	1	ɡet raund tu:	设法找到足够的时间去做（某事）; 说服
 get scent of	4		闻出嗅蹟,找到….的线索
@@ -2388,8 +2388,8 @@ get somewhere	2	ɡet ˈsʌm(h)wɛə	略有进展; 有所成就
 get somewhere with	2		在…有所进展
 get square with	2		还清债主的帐, 向...报仇
 get straight	2		了解, 搞通, 办好
-get stuck	4	ɡet stʌk	v. 受骗; 卡; 揢
-get stuck in	4		被卡在里面动弹不得
+get stuck	2	ɡet stʌk	v. 受骗; 卡; 揢
+get stuck in	2		被卡在里面动弹不得
 get the air	1		被解雇, (求受)被拒
 get the axe	5		被斩首, 被解雇, 被抛弃
 get the bird	2		被喝倒采, 被解雇
@@ -2416,7 +2416,7 @@ get the push	1		被解雇
 get the sack	4		被解雇
 get the shaft	4		受骗
 get the word	1		理解意思
-get the works	2		吃苦头, 受折磨, 被杀害
+get the works	1		吃苦头, 受折磨, 被杀害
 get there	1		成功,取得进展
 get through	1		做完, 通过, 度过
 get through to	1		打通…电话;使自己被…理解,把自己的意思对…讲明白
@@ -2442,7 +2442,7 @@ get wind of	2		得到...的风声
 get wise to	3		知道, 了解
 get with it	1		警觉, 留神, 赶上时髦
 get word	1	ɡet wə:d	获得消息, 听说, 得知
-get worse	4	ɡet wə:s	v. 转坏
+get worse	1	ɡet wə:s	v. 转坏
 get wrong	1		弄错
 get-at-able	10	'ɡet'æt'eɪbl	a. 易取得的, 易得到的, 能进入的
 get-away	10	'ɡetəw'eɪ	n. 逃跑
@@ -2454,7 +2454,7 @@ geta	10	'^etә, -ɑ:	n. 日本式木屐
 getable	10	'^etәbl	a. (=gettable)能得到的
 getatable	10	get'ætәbl	a. 可到达的, 可接近的, 可获得的
 getaway	5	'^etә,wei	n. 逃走, 起步
-getaways	10	ˈgetəˌweɪz	n. （尤指犯罪后的）逃跑( getaway的复数形式 ); 短假; 假日休闲地; 适合度假的地方
+getaways	5	ˈgetəˌweɪz	n. （尤指犯罪后的）逃跑( getaway的复数形式 ); 短假; 假日休闲地; 适合度假的地方
 getdate	10	ˊgetdeit	获取日期
 getdrive	10	ˊgetdraiv	获取驱动器
 gethsemane	9	geθ'semәni	n. 客西马尼(耶稣蒙难地), 蒙难地, 蒙难时刻
@@ -2462,7 +2462,7 @@ getpath	10	ˊgetpaːθ	获取路径
 gettable	10	'^etәbl	a. 可以获得的
 getter	8	'getә	n. 获取的人, 吸气剂, 毒饵	[医] 收气剂, 减压剂(真空管内残气压力)
 gettering	10	'^etәriŋ	采煤, 采掘工作, 收气, 吸气, 吸气法(真空技术)
-getting	10	'^etiŋ	n. 采煤, 采掘；获得
+getting	1	'^etiŋ	n. 采煤, 采掘；获得
 getty	7		n. 盖提（姓氏）
 gettysburg	9	'getizbә:g	n. 葛底斯堡(美国地名)
 geum	10	'dʒi:әm	n. 水杨梅属植物
@@ -2475,7 +2475,7 @@ gewgaws	9	'gjuːgɔː	a. 华而不实的；便宜货的	n. 华而不实的东西
 gey	10	ɡei	a. 可以的；相当的
 geyser	7	'gaizә	n. 喷泉, 间歇泉
 geyserite	10	'^aizәrait	n. 间歇泉周围的沉积物
-geysers	10	ˈgaɪzəz	n. 间歇喷泉( geyser的复数形式 ); （厨房、洗澡间的）煤气热水器[炉]
+geysers	7	ˈgaɪzəz	n. 间歇喷泉( geyser的复数形式 ); （厨房、洗澡间的）煤气热水器[炉]
 ]=])
 B("gf", [=[
 gf	9		[化] 凝胶过滤法; 凝胶过滤色谱法; 生长因子
@@ -2507,7 +2507,7 @@ ghent	8	gent	n. 根特(比利时城市)
 ghenting	10	'^entiŋ	根特布
 gherao	10	^e'raj	n. 挟持雇主	v. 挟持
 gherkin	9	'gә:kin	n. (腌食用)小黄瓜, 西印度黄瓜	[化] 醋渍小黄瓜
-gherkins	10	ˈɡə:kinz	n. 腌食用小黄瓜, 嫩黄瓜( gherkin的复数形式 )
+gherkins	9	ˈɡə:kinz	n. 腌食用小黄瓜, 嫩黄瓜( gherkin的复数形式 )
 ghetto	5	'getәu	n. 犹太人区
 ghettoes	10	'getəʊ	n. 犹太人区；贫民区	vt. 使集中居住
 ghettoise	10	'ɡetəuaiz	vt. [英国英语]= ghettoize
@@ -2533,7 +2533,7 @@ ghostbuster	10	'ɡəʊstbʌstə	n. 驱鬼者；不惧怕鬼魂的人
 ghostbusters	9		n. 捉鬼敢死队（美国电影名, 又译魔鬼克星）
 ghostdom	10	'^әjstdәm	n. 鬼域,鬼魂世界,冥界
 ghostfish	10	'ɡəust,fiʃ	n. = wrymouth [参较 ghost]
-ghosting	10	'ɡәustiŋ	n. 重影；拖毛；鬼影
+ghosting	3	'ɡәustiŋ	n. 重影；拖毛；鬼影
 ghostlike	8	'^әjstlaik	a. 象鬼样的
 ghostliness	10	'gәustlinis	n. 幽灵, 影子
 ghostly	6	'gәustli	a. 幽灵的, 影子似的, 精神的
@@ -2548,7 +2548,7 @@ ghosty	10	'gәusti	a. 鬼的, 幽灵的
 ghoul	7	gu:l	n. 食尸鬼, 饿鬼, 盗墓者
 ghoulish	7	'gu:liʃ	a. 食尸鬼似的, 残忍的
 ghoulishly	10	ˊguːliʃli,  ˊgauliʃli	adv. 残忍地
-ghouls	10	ɡu:lz	n. 盗尸者( ghoul的复数形式 )
+ghouls	7	ɡu:lz	n. 盗尸者( ghoul的复数形式 )	n. 食尸鬼, 饿鬼, 盗墓者
 ghq	9		统帅部, 总司令部
 ghrelin	10	rə'lɪn	n. 胃内产生的一种肽，它能够调节食欲、进食和身体构成。; 饥饿激素; [医]生长素是从胃中分离出的一种新的能促进垂体生长激素分
 ghs	8		abbr. 全球协调系统（Globally Harmonized System）
@@ -2579,7 +2579,7 @@ giantess	9	'dʒaiәntis	n. 女巨人
 giantism	10	'dʒaiәntizm	n. 巨大症	[医] 巨大畸形, 巨型
 giantkiller	10	d'ʒaɪəntkɪlər	[体]能打败强手的运动员
 giantlike	10	'dʒaiәntlaik	a. 巨人般的
-giants	10	'dʒaiәnts	n. 巨人（giant的复数形式）；癸干忒斯；巨人族（希腊神话中常与天上诸神作战的种族）
+giants	3	'dʒaiәnts	n. 巨人（giant的复数形式）；癸干忒斯；巨人族（希腊神话中常与天上诸神作战的种族）
 giaour	10	'dʒauә	n. 非伊斯兰教徒, 异教徒
 giardia	8		[医] 贾第虫属
 giardiasis	9	dʒiɑ:'daiәsis	[医] 贾第虫病, 梨形鞭毛虫病
@@ -2589,18 +2589,18 @@ gibba	10	'^ibә	圆瘤
 gibbane	10	'dʒibein	赤霉素烷
 gibbed	10	^ibd	a. [兽医]阉割的
 gibber	8	'dʒibә	vi. 急促而不清楚地说话, 傻乎乎地说话	[计] 混乱信息, 无用数据
-gibbered	10	ˈdʒibəd	v. （由于害怕或震惊而）急促不清地说, 叽里咕噜地说( gibber的过去式和过去分词 )
+gibbered	8	ˈdʒibəd	v. （由于害怕或震惊而）急促不清地说, 叽里咕噜地说( gibber的过去式和过去分词 )
 gibberellane	10	,dʒibә'relein	赤霉素烷
 gibberene	10	'dʒibәri:n	赤霉芴, 1, 7-二甲基芴
-gibbering	9	ˈdʒibərɪŋ	v. （由于害怕或震惊而）急促不清地说, 叽里咕噜地说( gibber的现在分词 )
+gibbering	8	ˈdʒibərɪŋ	v. （由于害怕或震惊而）急促不清地说, 叽里咕噜地说( gibber的现在分词 )
 gibberish	7	'dʒibәriʃ	n. 快而不清的语, 胡扯
 gibberone	10	'dʒibәrәun	赤霉素酮
-gibbers	10	ˈdʒibəz	v. （由于害怕或震惊而）急促不清地说, 叽里咕噜地说( gibber的第三人称单数 )
+gibbers	8	ˈdʒibəz	v. （由于害怕或震惊而）急促不清地说, 叽里咕噜地说( gibber的第三人称单数 )
 gibbery	10	'dʒibәri	姜并
 gibbet	8	'dʒibit	n. 绞首台, 绞刑	vt. 枭首示众, 当众侮辱(或嘲弄), 处绞刑
 gibbeted	10	'dʒɪbɪt	vt. 绞死；吊死；使当众出丑	n. 绞刑架；绞死；支架
-gibbeting	10	'dʒɪbɪt	vt. 绞死；吊死；使当众出丑	n. 绞刑架；绞死；支架
-gibbets	10	ˈdʒibits	n. 绞刑架, 绞台( gibbet的名词复数 )
+gibbeting	8	'dʒɪbɪt	vt. 绞死；吊死；使当众出丑	n. 绞刑架；绞死；支架
+gibbets	8	ˈdʒibits	n. 绞刑架, 绞台( gibbet的名词复数 )
 gibbing	10	ɡib	n. 拉销；凹形楔；雄猫	vt. 用扁栓固定
 gibble-gabble	10	'^ibl,^æbl	n. (=gibberish)快而不清的话
 gibblegabble	10	'^ibl,^æbl	n. 快速而不清说的言语, 乱语
@@ -2613,12 +2613,12 @@ gibbs	5	^ibz	n. 吉布斯（姓氏）
 gibbsitogelite	10	,^ibsaitә'dʒe,lait	三水胶铝矿
 gibbus	10	'dʒibәs	驼背
 gibe	8	dʒaib	v. 嘲笑	n. 嘲笑
-gibed	10	dʒaɪbd	v. 嘲笑, 嘲弄( gibe的过去式和过去分词 )
+gibed	8	dʒaɪbd	v. 嘲笑, 嘲弄( gibe的过去式和过去分词 )
 gibelite	10	'^ibәlait	歪长粗面岩
 giber	10	d'ʒaɪbə	n. 讥笑者, 愚弄者
-gibing	10	'dʒaibiŋ	a. 讥刺的, 嘲弄的
+gibing	8	'dʒaibiŋ	a. 讥刺的, 嘲弄的
 giblet	8	'dʒiblit	[常用复](禽类的)内脏杂碎, 横隔膜肌肉部分
-giblets	10	'dʒiblits	n. (鸡/鸭的)内脏, 杂碎
+giblets	8	'dʒiblits	n. (鸡/鸭的)内脏, 杂碎
 gibraltar	5	dʒi'brɒltә	n. 直布罗陀
 gibson	4	'^ibsn	[计] 吉布森
 gibson girl	4		吉卜森少女；吉布森发射机
@@ -2627,7 +2627,7 @@ gibus	10	'dʒaibәs	n. 折叠礼帽
 giddap	10	^i'dæp	int. 向前跑, 快跑
 giddens	8		吉登斯
 gidderite	10	'^idә,rait	细晶片麻岩
-giddier	10	ˈgɪdi:ə	a. 眩晕的( giddy的比较级 ); 头晕的; 令人眩晕的; 轻浮的
+giddier	6	ˈgɪdi:ə	a. 眩晕的( giddy的比较级 ); 头晕的; 令人眩晕的; 轻浮的
 giddify	10	'^idifai	v. 使头昏眼花
 giddily	8	'gidili	adv. 眼花地, 头晕地, 轻率地
 giddiness	8	'gidinis	n. 眼花, 轻率	[医] 眩晕, 头晕
@@ -2654,7 +2654,7 @@ gift wrap	3		n. 以缎带做的包装
 gift-wrap	10	ˈgɪftˌræp	n. 礼物包装的包装纸	v. 用美丽的纸张及缎带包装
 gift-wrapping	10	ɡift ˈræpɪŋ	v. 用美丽的纸张及缎带包装( gift-wrap的现在分词 )
 giftbook	10	'giftbuk	n. 寄赠本, 赠阅本, 供赠阅的书
-gifted	3	'giftid	a. 有天才的
+gifted	2	'giftid	a. 有天才的
 giftedness	6	ɡɪf'tɪdnəs	假资优, 天才, 资赋优异
 giftie	10	'^ifti	n. <苏>能力
 giftware	10	'^iftweә(r)	n. 可当礼品之物
@@ -2690,9 +2690,9 @@ gigawatt	9	'dʒai^әwɔt	[电] 十万万瓦
 gigger	10	'^i^ә	起绒工
 giggit	10	'^i^it	v. 快运, 急运
 giggle	4	'gigl	v. 吃吃地笑, 咯咯地笑	n. 咯咯笑, 傻笑
-giggled	10	ˈɡiɡld	v. 咯咯地笑( giggle的过去式和过去分词 )
-giggles	10	ˈɡiɡlz	n. 咯咯的笑( giggle的名词复数 ); 傻笑; <英·非正>玩笑; the giggles 止不住的格格笑	v. 咯咯地笑( giggle的第三人称单数 )
-giggling	8	ˈɡiɡlɪŋ	v. 咯咯地笑( giggle的现在分词 )
+giggled	4	ˈɡiɡld	v. 咯咯地笑( giggle的过去式和过去分词 )
+giggles	4	ˈɡiɡlz	n. 咯咯的笑( giggle的名词复数 ); 傻笑; <英·非正>玩笑; the giggles 止不住的格格笑	v. 咯咯地笑( giggle的第三人称单数 )
+giggling	4	ˈɡiɡlɪŋ	v. 咯咯地笑( giggle的现在分词 )	v. 吃吃地笑, 咯咯地笑	n. 咯咯笑, 傻笑
 gigglish	10	'^i^liʃ	a. 好咯咯笑的, 喜欢傻笑的
 giggly	9	'^i^li	a. 傻笑的, 吃吃笑的
 giggs	8		n. (Giggs)人名；(英)吉格斯
@@ -2704,7 +2704,7 @@ gigman	10	'^i^mәn	n. 有二轮自用马车的人, 庸俗的人
 gigmanity	10	^i^'mæniti	n. 市侩阶层, 庸夫俗子
 gigolette	10	,dʒi^ә'let	(受男子雇佣的)女舞伴(或女伴)
 gigolo	8	'dʒi^әlәu	n. 舞男, 靠女人生活的男人
-gigolos	10	ˈdʒiɡələuz	n. 舞男, 靠女人生活的男人( gigolo的复数形式 )
+gigolos	8	ˈdʒiɡələuz	n. 舞男, 靠女人生活的男人( gigolo的复数形式 )
 gigot	10	'dʒi^әt	n. (多指熟的)羊腿, 羊腿形袖子
 gigsman	10	'^i^zmәn	n. 轻便快艇水手
 gigue	10	dʒi:^	n. 吉格舞,[音]吉格
@@ -2722,8 +2722,8 @@ gildas	8		n. (Gildas)人名；(英)吉尔达斯；(法)吉尔达
 gilded	6	'gildid	a. 镀金的, 有钱的, 装饰的	gild的过去式和过去分词
 gilder	9	'^ildә(r)	n. 镀金工人
 gildhall	10	'^ildhɔ:l	n. 同业公会集会所, 市府,<英>市政厅
-gilding	9	'^ildiŋ	n. 镀金, 镀金材料, 涂金, 虚饰的外观, 假象	[计] 镀金, 装金
-gilds	10	gɪldz	v. 把…镀金( gild的第三人称单数 ); 给…上金色; 作多余的修饰（反而破坏原已完美的东西）; 画蛇添足
+gilding	7	'^ildiŋ	n. 镀金, 镀金材料, 涂金, 虚饰的外观, 假象	[计] 镀金, 装金
+gilds	7	gɪldz	v. 把…镀金( gild的第三人称单数 ); 给…上金色; 作多余的修饰（反而破坏原已完美的东西）; 画蛇添足
 gildsman	10	'^ildzmәn	n. 基尔特公会会员
 giles	4	dʒailz	n. 贾尔斯（男子名）；圣伊莱斯（7世纪在法兰西的希腊隐士, 残疾人, 乞丐以及被社会遗弃者的主保圣人）
 gilet	10	dʒi'lei	n. 背心, 马甲
@@ -2747,9 +2747,9 @@ gilliam	9		吉列姆（人名）	吉利厄姆（美国地名）
 gillian	5	'dʒiliәn	n. 吉莉安(Juliana的异体)(f.)
 gillick	9		n. (Gillick)人名；(英)吉利克
 gillie	10	'^ili:	n. 侍从, 仆役
-gillies	9		(Gilly 的第三人称 -s形式) n.侍从, 男仆
+gillies	8		(Gilly 的第三人称 -s形式) n.侍从, 男仆
 gilligan	8		吉利根（人名）
-gilling	10	'^iliŋ	针梳
+gilling	5	'^iliŋ	针梳
 gillingham	8	'^iliŋәm	吉林厄姆(姓氏)
 gillingite	10	'^ilin^ait	水硅铁矿
 gillion	10	'^iliɔn	n. <英>十亿(=<美>billion)
@@ -2782,14 +2782,14 @@ gimlet	8	'gimlit	n. 手钻, 螺丝锥	vt. 用螺丝锥钻洞	a. 锐利的, 有�
 gimlet-eyed	10	'^imlitaid	a. 眼光锐利的
 gimleted	10	'gɪmlɪt	n. 手钻, 螺丝锥；鸡尾酒	a. 锐利的；有钻洞能力的	vt. 用螺丝锥钻洞
 gimleting	10	'gɪmlɪt	n. 手钻, 螺丝锥；鸡尾酒	a. 锐利的；有钻洞能力的	vt. 用螺丝锥钻洞
-gimlets	10	ˈɡimlits	n. 手钻( gimlet的复数形式 )
+gimlets	8	ˈɡimlits	n. 手钻( gimlet的复数形式 )	n. 手钻, 螺丝锥	vt. 用螺丝锥钻洞	a. 锐利的, 有钻洞能力的
 gimmal	10	'^iml, 'dʒiml	n. 双连环
 gimme	10	'^imi	<口>=give me(或give it to me)
 gimmer	10	'^imә	小母羊
 gimmick	6	'gimik	n. 暗机关	vt. 耍花招改变, 使暗机关
 gimmickery	10	'^imikәri	n. 巧妙的装置
 gimmickry	9	'^imikri	花招, 伎俩
-gimmicks	10	ˈgɪmɪks	n. 花招, 诡计, 骗人的玩意儿( gimmick的复数形式 )
+gimmicks	6	ˈgɪmɪks	n. 花招, 诡计, 骗人的玩意儿( gimmick的复数形式 )
 gimmicky	9	'^imiki	a. 巧妙手法的
 gimmie	10	'^imi:	<口>=give me(或give it to me)
 gimp	9	gimp	n. 绒丝带, 花边, (用金属丝做心的)丝制钓绳, 精神, 瘸子	vi. 跛行	vt. 用镶边带装饰
@@ -2812,14 +2812,14 @@ gingerade	10	,dʒindʒә'reid	n. <英>=ginger beer
 gingerbread	6	'dʒindʒәbred	n. 姜饼, 俗艳的装饰	a. 俗艳的, 华而不实的
 gingerbreaded	10	'dʒɪndʒəbred	n. 姜饼；华而不实的装饰(如家具、墙壁等上的俗气的雕塑品)；俗艳而无用的饰物	a. [亦作gingerbready]俗丽的,华而不实的
 gingerbready	10	'dʒindʒә,bredi	a. 俗艳的,华而不实的
-gingered	9		(ginger 的过去分词) n. 姜, 精力, 姜黄色	a. 姜黄色的	vt. 用姜调味, 使活泼, 使有生气
+gingered	5		(ginger 的过去分词) n. 姜, 精力, 姜黄色	a. 姜黄色的	vt. 用姜调味, 使活泼, 使有生气
 gingerin	10	'dʒindʒirin	姜油脂
-gingering	10	'dʒɪndʒə	n. 姜；姜黄色；精力；有姜味	vt. 用姜给…调味；使某人有活力	a. 姜黄色的	n. (Ginger)人名；(法)然热；(英)金杰
+gingering	5	'dʒɪndʒə	n. 姜；姜黄色；精力；有姜味	vt. 用姜给…调味；使某人有活力	a. 姜黄色的	n. (Ginger)人名；(法)然热；(英)金杰
 gingerliness	10	'dʒindʒәlinis	n. 小心翼翼, 慎重
 gingerly	6	'dʒindʒәli	adv. 小心翼翼地, 慎重地	a. 慎重的, 谨慎的
 gingernut	10	d'ʒɪnɡənʌt	姜汁饼干
 gingerroot	9		n. 姜根
-gingers	10	ˈdʒindʒəz	n. 姜, 生姜( ginger的名词复数 ); 姜黄色
+gingers	5	ˈdʒindʒəz	n. 姜, 生姜( ginger的名词复数 ); 姜黄色
 gingersnap	8	'dʒindʒәsnæp	n. 姜味小甜饼
 gingery	9	'dʒindʒәri	a. 姜似的, 辛辣的
 gingham	8	'giŋәm	n. 条纹(或方格纹)棉布, 伞
@@ -2838,13 +2838,13 @@ ginkgo	7	'^iŋk^әu	[化] 银杏属
 ginkgoes	10	'ɡɪŋkɡəʊz	n. 银杏树( ginkgo的名词复数 )
 ginkgol	10	'^iŋk^ɔl	银杏酚
 ginkgotoxin	10	'^iŋk^әu,tɔksin	银杏毒
-ginned	10	dʒɪnd	v. 杜松子酒, 荷兰酒( gin的过去式和过去分词 )
+ginned	5	dʒɪnd	v. 杜松子酒, 荷兰酒( gin的过去式和过去分词 )
 ginnee	10	'^ini:	n. [亦作G-]=ginee
 ginnel	10	'^inәl,'dʒin-	n. <英方>小巷
 ginner	10	'dʒinә	n. 轧棉工人
 ginnery	10	'dʒinәri	n. 轧棉厂
 ginney	10	'^ini	自重滑行坡, 轨道上山
-ginning	10	'dʒiniŋ	轧棉, 轧花
+ginning	5	'dʒiniŋ	轧棉, 轧花
 ginnings	10	'dʒiniŋz	n. 轧棉机的棉产量
 ginnol	10	'dʒinɔl	银杏醇
 ginny	7	'dʒini	n. 意大利人	a. 杜松子酒的,有杜松子酒味的
@@ -2875,21 +2875,21 @@ gippy	10	'dʒipi	n. 埃及兵, 吉卜赛人
 gipsy	7	'dʒipsi	vi. 流浪
 gipsydom	10	'dʒipsidәm	n. 流浪生涯, 流浪汉的势力范围
 giraffe	6	dʒi'rɑ:f	n. 长颈鹿, 鹿豹座
-giraffes	10	dʒəˈræfs	n. 长颈鹿( giraffe的复数形式 )
+giraffes	6	dʒəˈræfs	n. 长颈鹿( giraffe的复数形式 )	n. 长颈鹿, 鹿豹座
 giraffine	10	dʒi'ræfin,-fain	a. 长颈鹿的, 像长颈鹿的
 girandola	10	dʒɪrən'dələ	n. 装饰烛台; 旋射焰火
 girandole	10	'dʒirәndәul	n. (装饰用的)枝形烛台, 旋转烟火, 旋转喷水嘴
 gird	7	gә:d	n. 嘲笑	vt. 用带束, 佩带, 围绕, 嘲笑	vi. 准备, 嘲笑
 girder	7	'gә:dә	n. 大梁, 主梁	[化] 撑杆
-girders	10	ˈgɜ:dəz	n. 大梁( girder的复数形式 )
-girding	10	ɡə:dɪŋ	v. 束缚( gird的现在分词 ); 束带
+girders	7	ˈgɜ:dəz	n. 大梁( girder的复数形式 )	n. 大梁, 主梁	[化] 撑杆
+girding	7	ɡə:dɪŋ	v. 束缚( gird的现在分词 ); 束带	n. 嘲笑	vt. 用带束, 佩带, 围绕, 嘲笑	vi. 准备, 嘲笑
 girdle	7	'gә:dl	n. 腰带, 围绕物	vt. 用腰带束缚, 围绕
 girdlecake	10	'gә:dlkeik	n. 烘饼
-girdled	10	'ɡɜ:dld	a. 有环带的, 环绕的	v. 围绕, 包围( girdle的过去式和过去分词 )
+girdled	7	'ɡɜ:dld	a. 有环带的, 环绕的	v. 围绕, 包围( girdle的过去式和过去分词 )
 girdler	10	'^\\\\:dlә(r)	n. 做腰带的人
-girdles	10	ˈgɜ:dlz	n. （支持四肢的）带( girdle的名词复数 ); 腰带; 环形物; 妇女紧身褡	v. 围绕, 包围( girdle的第三人称单数 )
-girdling	10	'^ә:dliŋ	束腰
-girds	10	ɡə:dz	v. 束缚( gird的第三人称单数 )
+girdles	7	ˈgɜ:dlz	n. （支持四肢的）带( girdle的名词复数 ); 腰带; 环形物; 妇女紧身褡	v. 围绕, 包围( girdle的第三人称单数 )
+girdling	7	'^ә:dliŋ	束腰
+girds	7	ɡə:dz	v. 束缚( gird的第三人称单数 )	n. 嘲笑	vt. 用带束, 佩带, 围绕, 嘲笑	vi. 准备, 嘲笑
 girgensonine	10	'^ә:dʒәnsә,nain	盐蓬碱
 giri	9		[人名] 吉里; [地名] [刚果民主共和国] 吉里河
 girl	1	gә:l	n. 女孩, 少女, 女佣
@@ -2923,13 +2923,13 @@ girocap	10	'dʒairәu,kæp	组装钻的一种结构
 girocheque	10	dʒɪrət'ʃek	转账支票
 giron	10	'dʒɑirɔn	n. (纹章学用语)(顶点在纹章中心的)三角形副章
 gironny	10	dʒai'rɔni	a. [常作后置定语](纹章学用语)有三角形副章的
-giros	10	ˈdʒairəuz	n. 银行[邮局]直接转账（电脑）系统( giro的复数形式 )
+giros	8	ˈdʒairəuz	n. 银行[邮局]直接转账（电脑）系统( giro的复数形式 )
 girouard	9		n. (Girouard)人名；(法)吉鲁阿尔
 girsh	10	k\\\\:ʃ,^\\\\:ʃ	[单复同]n.=qursh
-girt	10	gә:t	vt. 用带子围绕	vi. 围长为	gird的过去式和过去分词
+girt	7	gә:t	vt. 用带子围绕	vi. 围长为	gird的过去式和过去分词
 girted	10	ɡɜːt	vt. 用带子围绕；围绕（gird 的过去式与过去分词）	vi. 围长为
 girth	7	gә:θ	n. (树的)干围, 周长, 肚带	vt. 围绕, 包围	vi. 围长为
-girths	10	ɡə:θs	n. 周长, （马等的）肚带, 腰身( girth的名词复数 )
+girths	7	ɡə:θs	n. 周长, （马等的）肚带, 腰身( girth的名词复数 )
 girting	10	ɡɜːt	vt. 用带子围绕；围绕（gird 的过去式与过去分词）	vi. 围长为
 girtline	10	'ɡə:tlain	n. 【航海学】 = gantline
 girton	9		n. (Girton)人名；(英)格顿
@@ -3055,7 +3055,7 @@ give short measure	1		短少分量, 扣斤压两
 give suck	3	ɡiv sʌk	（古）喂奶, 哺乳
 give suck to	3		给…喂奶,让…吸吮
 give support to	1		支持,支撑,扶持…
-give thanks	2	ɡiv θæŋks	（饭前或饭后）做感恩祷告
+give thanks	1	ɡiv θæŋks	（饭前或饭后）做感恩祷告
 give the battle	2		认输
 give the eye	1	ɡiv ðə ai	注目, 给以白眼; 丢眼色
 give the floor	1		给予发言权
@@ -3067,9 +3067,9 @@ give to	1	ɡiv tu:	vt. 送给，赠给，提供; 传染给; 把（时间）用�
 give tone to	2		给…定下调子,确定…的性质,为…增加活力
 give tongue	3	ɡiv tʌŋ	（尤指猎狗闻到气味时）吠叫
 give tongue to	3		（热情地）讲, 大声说; 发表
-give up doing	4		放弃(做)..., 中止(做)..., 停止尝试...
+give up doing	1		放弃(做)..., 中止(做)..., 停止尝试...
 give up on	1	ɡiv ʌp ɔn	不再相信，不再信任
-give up teaching	2		弃教
+give up teaching	1		弃教
 give up to	1		陷入
 give vent	5	ɡiv vent	闹
 give vent to	5		发泄, 吐露
@@ -3081,20 +3081,20 @@ give wing to	2		使添翼高飞
 give-and-take	10	'^ivәn'teik	n. 互让, 交换, 妥协
 give-away	10	'ɡɪvəw'eɪ	n. 暴露的疑点
 giveaway	6	'givә.wei	n. 泄漏, 免费赠品
-giveaways	10	ˈɡivəweiz	n. 泄漏, 免费样品( giveaway的复数形式 )
+giveaways	6	ˈɡivəweiz	n. 泄漏, 免费样品( giveaway的复数形式 )
 giveback	9	'^ivbæk	n. <美>福利归还
-given	3	'givәn	a. 赠予的, 沉溺的, 约定的	give的过去分词
-given name	3		教名
-given that	3	ˈɡivən ðæt	考虑到; 假定; 已知
+given	1	'givәn	a. 赠予的, 沉溺的, 约定的	give的过去分词
+given name	1		教名
+given that	1	ˈɡivən ðæt	考虑到; 假定; 已知
 givenchy	9		n. 纪梵希（品牌名称）
 giver	6	'givә	n. 给予者, 赠予人
-givers	10	ˈɡivəz	n. 送礼者( giver的复数形式 )
+givers	6	ˈɡivəz	n. 送礼者( giver的复数形式 )	n. 给予者, 赠予人
 givey	10	'^ivi	a. 易塌陷的, 易弯曲的
-giving	6	'giviŋ	n. 礼物, 给予物	[法] 给予物, 礼物
+giving	1	'giviŋ	n. 礼物, 给予物	[法] 给予物, 礼物
 giza	9	'ɡi:zə	n. 吉萨（地名）；吉萨棉；吉萨金字塔
 gizmo	7	'gizmәu	n. 小发明, 小玩意儿
 gizzard	8	'gizәd	n. (鸟的)砂囊, 胃	[医] 砂囊
-gizzards	10	ˈɡizədz	n. （鸟的）砂囊( gizzard的复数形式 ); （鸟的）胃; <俗>喉咙; （人的）胃
+gizzards	8	ˈɡizədz	n. （鸟的）砂囊( gizzard的复数形式 ); （鸟的）胃; <俗>喉咙; （人的）胃
 gizzy	10	'ɡɪzɪ	n. 大麻(毒品相关用语)
 ]=])
 B("gj", [=[
@@ -3121,7 +3121,7 @@ glacier	5	'gleiʃә	n. 冰川
 glacier bay	5		n. 冰川湾
 glacier-covered	10	ɡ'læsɪərk'ʌvəd	冰川覆盖的
 glacieret	10	^leiʃә'ret	n. 小冰川,小冰河
-glaciers	10	ɡ'læsɪəz	n. 冰河, 冰川( glacier的复数形式 )
+glaciers	5	ɡ'læsɪəz	n. 冰河, 冰川( glacier的复数形式 )
 glacilimnetic	10	,^leisilim'netik	冰湖的
 glacimarine	10	,^leisimә'ri:n	冰海的
 glaciofluvial	10	^leisiә'fluviәl	冰水的
@@ -3140,20 +3140,20 @@ glad-hand	10	'^lædhænd	v. 虚伪地欢迎, 热烈欢迎
 glad-handed	10	ɡlæd ˈhændid	v. 表示过分热烈或虚伪地欢迎，招呼( glad-hand的过去分词 )
 gladded	10	ɡlædid	v. 高兴的( glad的过去式和过去分词 ); 感激; 乐意的; 使人高兴的
 gladden	8	'glædәn	vt. 使喜悦	vi. 喜悦
-gladdened	10	ˈglædnd	v. 使高兴, 使快乐( gladden的过去式和过去分词 )
-gladdening	10	ˈglædnɪŋ	v. 使高兴, 使快乐( gladden的现在分词 )
-gladdens	10	ˈglædnz	v. 使高兴, 使快乐( gladden的第三人称单数 )
+gladdened	8	ˈglædnd	v. 使高兴, 使快乐( gladden的过去式和过去分词 )
+gladdening	8	ˈglædnɪŋ	v. 使高兴, 使快乐( gladden的现在分词 )
+gladdens	8	ˈglædnz	v. 使高兴, 使快乐( gladden的第三人称单数 )
 gladdest	10	ɡlæ'dɪst	a. glad 的最高级
 gladding	10	ɡlædɪŋ	v. 高兴的( glad的现在分词 ); 感激; 乐意的; 使人高兴的
 glade	7	gleid	n. 林间空地, 沼泽地
 gladed	9	gleɪd	n. 林中空地；林中通道；[美国英语]沼泽地, 湿地
-glades	10	gleɪdz	n. 林中空地( glade的复数形式 )
+glades	7	gleɪdz	n. 林中空地( glade的复数形式 )	n. 林间空地, 沼泽地
 gladfulness	10	'glædfəlnɪs	n. 高兴；喜悦；欢喜
 gladhand	10	ɡ'lædhænd	软管接头
 gladiate	10	'^lædieit, '^leidiit	a. (叶子)剑状的
 gladiator	7	'glædieitә	n. 斗士, 斗剑者, 争论者
 gladiatorial	9	.glædiә'tɒ:riәl	a. 斗剑者的, 争论的
-gladiators	10	ˈglædi:ˌeɪtəz	n. <史>斗剑士, 格斗士( gladiator的复数形式 )
+gladiators	7	ˈglædi:ˌeɪtəz	n. <史>斗剑士, 格斗士( gladiator的复数形式 )
 gladioli	9	ˌɡlædɪ'əʊlaɪ	n. 剑兰, 唐菖蒲( gladiolus的名词复数 )
 gladioline	10	^lә'daiәlin	脑组织碱
 gladiolus	8	.glædi'әulәs	n. 唐菖蒲属植物	[医] 胸骨体
@@ -3186,10 +3186,10 @@ glamorisation	10	ˌglæməraɪ'zeɪʃən	n. 美化; 渲染
 glamorise	9		vt. 使有迷惑力/魅力, 美化
 glamorization	9		美化	增光
 glamorize	8	'^læmәraiz	vt. 使有迷惑力/魅力, 美化
-glamorized	10	ˈglæməˌraɪzd	v. 粉饰, 渲染( glamorize的过去式和过去分词 )
+glamorized	8	ˈglæməˌraɪzd	v. 粉饰, 渲染( glamorize的过去式和过去分词 )
 glamorizer	10	'glæməraɪz	vt. 使有迷惑力, 使有魅力, 使迷人；美化, 赞美；使光荣；使理想化, 使浪漫化, 使幻想化
-glamorizes	10	ɡ'læməraɪzɪz	v. 粉饰, 渲染( glamorize的第三人称单数 )
-glamorizing	10	ˈglæməˌraɪzɪŋ	v. 粉饰, 渲染( glamorize的现在分词 )
+glamorizes	8	ɡ'læməraɪzɪz	v. 粉饰, 渲染( glamorize的第三人称单数 )
+glamorizing	8	ˈglæməˌraɪzɪŋ	v. 粉饰, 渲染( glamorize的现在分词 )
 glamorous	5	'glæmәrәs	a. 富有魅力的, 迷人的
 glamorously	9	'glæmərəsli	adv. 令人向往地；富有魅力地
 glamour	5	'glæmә	n. 魅力, 迷人的美, 魔法	vt. 迷惑
@@ -3205,9 +3205,9 @@ glance at	3		提到, 影射
 glance off	3		擦过
 glance over	3		浏览
 glance through	3		浏览
-glanced	10	ɡlɑ:nst	v. 一瞥( glance的过去式和过去分词 ); 略视; 闪耀; 浏览
-glances	10	ɡlɑ:nsiz	v. 一瞥( glance的第三人称单数 ); 略视; 闪耀; 浏览
-glancing	8	'glɑ:nsiŋ	a. 斜的, 附带的, 随便的
+glanced	3	ɡlɑ:nst	v. 一瞥( glance的过去式和过去分词 ); 略视; 闪耀; 浏览
+glances	3	ɡlɑ:nsiz	v. 一瞥( glance的第三人称单数 ); 略视; 闪耀; 浏览
+glancing	3	'glɑ:nsiŋ	a. 斜的, 附带的, 随便的
 glancingly	9	'ɡlɑːnsɪŋlɪ	adv. 随便地；粗略地
 gland	5	glænd	n. 腺, 密封套	[化] 衬片; 密封垫
 glandaceous	10	^læn'deiʃәs	腺状的
@@ -3227,12 +3227,12 @@ glans	10	glænz	n. 龟头, 阴茎头	[医] 阴茎头
 glanville	8		n. (Glanville)人名；(英)格兰维尔
 glare	4	glєә	n. 闪耀光, 刺眼	vi. 发眩光, 瞪视	vt. 瞪眼表示
 glare at	4		怒视
-glared	10	ɡlɛəd	v. 怒目而视( glare的过去式和过去分词 ); 发强光
+glared	4	ɡlɛəd	v. 怒目而视( glare的过去式和过去分词 ); 发强光
 glareous	10	'ɡlæriəs	a. 【生态学】生长于砾土的
 glareproof	10	'^leәpru:f	a. 防眩的
-glares	10	ɡlɛəz	v. 怒目而视( glare的第三人称单数 ); 发强光
+glares	4	ɡlɛəz	v. 怒目而视( glare的第三人称单数 ); 发强光
 glarimeter	10	^leә'rimitә	(纸面)光泽计, 闪光计
-glaring	6	'glєәriŋ	a. 闪耀的, 炫目的, 瞪视的
+glaring	4	'glєәriŋ	a. 闪耀的, 炫目的, 瞪视的
 glaringly	8	'ɡleərɪŋlɪ	adv. 显而易见地; 耀目地, 显目地
 glaringness	10	ɡ'leərɪŋnes	n. 显著, 耀眼
 glarney	10	'^lɑ:ni	n. (游戏用的)玻璃弹子
@@ -3262,20 +3262,20 @@ glass-like	10	ɡ'lɑ:sl'aɪk	玻璃样的
 glass-maker	10	'ɡlɑːs,meɪkə	n. 玻璃工人
 glassblower	8	'glɑ:sblauә	n. 吹玻璃的人(或机器)
 glassblowing	10	'ɡlɑ:sbləuiŋ	玻璃吹制法, (玻璃)灯工吹制
-glassed	9		vt. 给某物加玻璃（glass的过去式与过去分词形式）
+glassed	1		vt. 给某物加玻璃（glass的过去式与过去分词形式）
 glassed-in	10	ɡ'lɑ:st'ɪn	adj. 四周用玻璃围住的
 glasser	10	ɡ'lɑ:sər	磨光机
-glasses	5	'glɑ:siz	n. 眼镜；双筒望远镜；玻璃（glass的复数形式）
+glasses	1	'glɑ:siz	n. 眼镜；双筒望远镜；玻璃（glass的复数形式）
 glassful	9	'glɑ:sful	n. 一玻璃杯的容量
-glassfuls	10	'ɡlɑːsfʊl	n. 一杯的容量
+glassfuls	9	'ɡlɑːsfʊl	n. 一杯的容量
 glasshouse	7	'glɑ:shaus	n. 温室, 玻璃工场, 禁闭房
-glasshouses	10	ˈglæsˌhaʊsiz	n. 玻璃暖房, 温室( glasshouse的复数形式 )
+glasshouses	7	ˈglæsˌhaʊsiz	n. 玻璃暖房, 温室( glasshouse的复数形式 )
 glassie	10	'^lɑ:si;'^læs-	n. (游戏用的)玻璃弹子
 glassify	10	'^lɑ:sifai;'^læsi-	v. 用玻璃包围或覆盖
 glassily	10	'glæsili	adv. 玻璃似地
 glassine	9	glæ'si:n	n. 薄玻璃纸	[化] 玻璃纸; 透明纸; 赛璐玢; 半透明纸
 glassiness	10	'glɑ:sinis	n. 玻璃质
-glassing	10	'^lɑ:siŋ	装配玻璃
+glassing	1	'^lɑ:siŋ	装配玻璃
 glassless	10	'^lɑ:slis;'^læs-	a. 没有玻璃的, 未装上玻璃的
 glasslike	9		a. glass的变形
 glassmaker	8	'^lɑ:s,meikә(r);'^læs-	n. 玻璃工人
@@ -3318,27 +3318,27 @@ glaunine	10	'^lɔ:ni:n	羟基三甲氧基二苯并喹啉酮
 glave	10	ɡ'leɪv	n. 剑, （特指）阔剑
 glaxo	7		葛兰素
 glaze	5	'gleiz	n. 釉, 上光, 光滑面	vt. 装以玻璃, 上釉于	vi. 变得光滑, (目光)变呆滞
-glazed	6	ɡleizd	a. 像玻璃的；光滑的；上过釉的；呆滞无神的
+glazed	5	ɡleizd	a. 像玻璃的；光滑的；上过釉的；呆滞无神的
 glazer	10	'^leizә(r)	n. 上釉工人, 打光工人, 轧光机, 上光机
-glazes	10	ɡleiziz	n. 上釉的表面( glaze的名词复数 ); 釉料; （浇在糕点上增加光泽的）蛋浆	v. 装玻璃( glaze的第三人称单数 ); 上釉于, 上光; （目光）变得呆滞无神
+glazes	5	ɡleiziz	n. 上釉的表面( glaze的名词复数 ); 釉料; （浇在糕点上增加光泽的）蛋浆	v. 装玻璃( glaze的第三人称单数 ); 上釉于, 上光; （目光）变得呆滞无神
 glazier	9	'gleiʒә	n. 装玻璃工, 上釉工
 glaziery	10	'^leizjәri,-ʒәri	n. 安装玻璃, 玻璃工人之工作
 glazing	5	'gleiziŋ	n. 玻璃装配业, 玻璃窗, 上光, 上釉	[机] 起釉, 变滑
 glazy	9	'gleizi	a. 玻璃似的, 上过釉的, (目光)无神的
 glc	6		[化] 气液色谱法
 gleam	5	gli:m	n. 光束, 微光, 反光	vi. 闪烁, 隐约地闪现	vt. 使发微光, 使闪烁
-gleamed	10	ɡli:md	v. （使）闪烁, （使）闪亮( gleam的过去式和过去分词 )
+gleamed	5	ɡli:md	v. （使）闪烁, （使）闪亮( gleam的过去式和过去分词 )
 gleaming	5	ˈgli:mɪŋ	a. 闪闪发光的	v. （使）闪烁, （使）闪亮( gleam的现在分词 )
 gleamingly	10	ɡ'li:mɪŋlɪ	adv. 若隐若现地
-gleams	10	ɡli:mz	n. 闪光( gleam的名词复数 ); 闪现; 流露	v. （使）闪烁, （使）闪亮( gleam的第三人称单数 )
+gleams	5	ɡli:mz	n. 闪光( gleam的名词复数 ); 闪现; 流露	v. （使）闪烁, （使）闪亮( gleam的第三人称单数 )
 gleamy	10	'gli:mi	a. 发光的, 闪光的
 glean	5	gli:n	v. 拾落穗, 收集
-gleaned	10	gli:nd	v. 一点点地收集（资料、事实）( glean的过去式和过去分词 ); （收割后）拾穗
+gleaned	5	gli:nd	v. 一点点地收集（资料、事实）( glean的过去式和过去分词 ); （收割后）拾穗
 gleaner	8		n. 拾落穗的人, 搜集者
-gleaners	10	'ɡli:nə	n. 拾穗的人
-gleaning	9	'gli:niŋ	n. 拾落穗, 落穗, 收拾零星材料
-gleanings	9	'^li:niŋz	n. 搜集物, 拾遗
-gleans	10	gli:nz	v. 一点点地收集（资料、事实）( glean的第三人称单数 ); （收割后）拾穗
+gleaners	8	'ɡli:nə	n. 拾穗的人
+gleaning	5	'gli:niŋ	n. 拾落穗, 落穗, 收拾零星材料
+gleanings	5	'^li:niŋz	n. 搜集物, 拾遗
+gleans	5	gli:nz	v. 一点点地收集（资料、事实）( glean的第三人称单数 ); （收割后）拾穗
 glebe	9	gli:b	n. 土, 土地
 glebula	10	'^lebjulә	小产孢组织
 glebulose	10	'^lebjulәus	具产孢组织的, 似产孢组织的
@@ -3376,7 +3376,7 @@ glenn	5	^len	n. 格伦（男子名）
 glenny	10	'^leni	克兰涅型矿用火焰安全灯
 glenoid	10	'gli:nɒid	a. 浅窝的, 关节窝的	[医] 盂样的, 关节盂的
 glenrothes	9		格伦罗西斯
-glens	10	ɡlenz	n. 峡谷, 幽谷( glen的复数形式 )
+glens	4	ɡlenz	n. 峡谷, 幽谷( glen的复数形式 )	n. 峡谷, 幽谷
 glenys	8		n. (Glenys)人名；(英、西)格莱尼丝
 gleocystidium	10	,^li:ә'sistidәm	胶囊体, 薄壁间胞
 glessite	10	'^le,sait	棕琥珀, 圆粒树脂石[地]
@@ -3392,31 +3392,31 @@ glidder	10	'^lidә	松动石头
 glide	5	glaid	n. 滑动, 滑过, 流水	vi. 滑动, 滑翔, 溜走, 流逝	vt. 使滑动
 glide by	5	ɡlaid bai	经过, 掠过
 glide-bomb	10	'^laidbɔm	vt. 下滑轰炸
-glided	10	ɡlaidid	v. 滑动( glide的过去式和过去分词 ); 掠过; （鸟或飞机 ） 滑翔
+glided	5	ɡlaidid	v. 滑动( glide的过去式和过去分词 ); 掠过; （鸟或飞机 ） 滑翔
 glider	5	'glaidә	n. 滑翔员, 滑翔机
 gliderport	10	ɡ'laɪdəpɔ:t	滑翔机机场
-gliders	10	ˈglaɪdəz	n. 滑翔机( glider的复数形式 )
-glides	10	ɡlaidz	n. 滑行( glide的名词复数 ); 滑音; 音渡; 过渡音	v. 滑动( glide的第三人称单数 ); 掠过; （鸟或飞机 ） 滑翔
+gliders	5	ˈglaɪdəz	n. 滑翔机( glider的复数形式 )	n. 滑翔员, 滑翔机
+glides	5	ɡlaidz	n. 滑行( glide的名词复数 ); 滑音; 音渡; 过渡音	v. 滑动( glide的第三人称单数 ); 掠过; （鸟或飞机 ） 滑翔
 glidewell	9		n. (Glidewell)人名；(英)格莱德韦尔
-gliding	7	'glaidiŋ	a. 游动的, 滑顺的, 滑行的
+gliding	5	'glaidiŋ	a. 游动的, 滑顺的, 滑行的
 glidingly	10	'glaidiŋli	adv. 游动地, 滑顺地, 滑行地
 glim	10	glim	n. 灯火, 蜡烛, 灯笼, 些许
 glimmer	6	'glimә	n. 一丝光线, 微光, 少许	vi. 发微光
-glimmered	10	ˈglɪməd	v. 发闪光, 发微光( glimmer的过去式和过去分词 )
-glimmering	8	'glɪmərɪŋ	n. 微光, 隐约的一瞥	a. 薄弱地发光的	v. 发闪光, 发微光( glimmer的现在分词 )
-glimmerings	10	ɡ'lɪmərɪŋz	n. 微光, 一丝光线; 微光, 隐约的一瞥( glimmering的复数形式 )
+glimmered	6	ˈglɪməd	v. 发闪光, 发微光( glimmer的过去式和过去分词 )
+glimmering	6	'glɪmərɪŋ	n. 微光, 隐约的一瞥	a. 薄弱地发光的	v. 发闪光, 发微光( glimmer的现在分词 )
+glimmerings	6	ɡ'lɪmərɪŋz	n. 微光, 一丝光线; 微光, 隐约的一瞥( glimmering的复数形式 )
 glimmerite	10	'^limә,rait	云母岩
-glimmers	10	ˈglɪməz	n. 微光, 闪光( glimmer的名词复数 )	v. 发闪光, 发微光( glimmer的第三人称单数 )
+glimmers	6	ˈglɪməz	n. 微光, 闪光( glimmer的名词复数 )	v. 发闪光, 发微光( glimmer的第三人称单数 )
 glimmery	10	ɡ'lɪmərɪ	a. 轻微发亮的
 glimpse	4	glimps	n. 一瞥, 一闪	vi. 投以一瞥, 闪烁不定	vt. 瞥见
 glimpse at	4		看到
-glimpsed	9	ɡlimpst	v. 瞥见( glimpse的过去式和过去分词 ); 开始领悟到, 开始认识到
-glimpses	10	ɡlimpsiz	n. 一瞥( glimpse的名词复数 ); 一看; 短暂的感受; 大致了解	v. 瞥见( glimpse的第三人称单数 ); 开始领悟到, 开始认识到
-glimpsing	10	ɡlimpsɪŋ	v. 瞥见( glimpse的现在分词 ); 开始领悟到, 开始认识到
+glimpsed	4	ɡlimpst	v. 瞥见( glimpse的过去式和过去分词 ); 开始领悟到, 开始认识到
+glimpses	4	ɡlimpsiz	n. 一瞥( glimpse的名词复数 ); 一看; 短暂的感受; 大致了解	v. 瞥见( glimpse的第三人称单数 ); 开始领悟到, 开始认识到
+glimpsing	4	ɡlimpsɪŋ	v. 瞥见( glimpse的现在分词 ); 开始领悟到, 开始认识到
 glint	6	glint	n. 闪光, 一闪	vi. 闪耀, 闪闪发光, 反射, 迅速移动	vt. 使发光, 使闪光
-glinted	10	glɪntid	v. （使）闪烁, 闪光( glint的过去式和过去分词 )
-glinting	8	glɪntɪŋ	v. （使）闪烁, 闪光( glint的现在分词 )
-glints	10	glɪnts	n. 闪光( glint的名词复数 )	v. （使）闪烁, 闪光( glint的第三人称单数 )
+glinted	6	glɪntid	v. （使）闪烁, 闪光( glint的过去式和过去分词 )
+glinting	6	glɪntɪŋ	v. （使）闪烁, 闪光( glint的现在分词 )
+glints	6	glɪnts	n. 闪光( glint的名词复数 )	v. （使）闪烁, 闪光( glint的第三人称单数 )
 gliobacteria	10	,^laiәubæk'tiәriә	胶细菌
 glioblastoma	9		[医] 成胶质细胞瘤, 恶性胶质瘤
 gliocladin	10	,^laiәu'kleidin	胶枝菌素
@@ -3427,28 +3427,28 @@ gliosa	10	'^laiәusә	胶灰质
 gliosome	10	'^laiәsәm	神经胶质体
 glirid	10	'^lirid	睡鼠
 glissade	9	gli'sɑ:d	n. 制动滑降, 滑步	vi. 制动滑降, (芭蕾)滑步
-glissaded	10	ɡliˈsɑ:did	v. 下滑( glissade的过去式和过去分词 )
-glissades	10	ɡliˈsɑ:dz	n. 下滑( glissade的名词复数 )
-glissading	10	ɡliˈsɑ:dɪŋ	v. 下滑( glissade的现在分词 )
+glissaded	9	ɡliˈsɑ:did	v. 下滑( glissade的过去式和过去分词 )
+glissades	9	ɡliˈsɑ:dz	n. 下滑( glissade的名词复数 )
+glissading	9	ɡliˈsɑ:dɪŋ	v. 下滑( glissade的现在分词 )	n. 制动滑降, 滑步	vi. 制动滑降, (芭蕾)滑步
 glissando	9	gli'sɑ:ndәu	n. 滑奏, 滑奏声部	[电] 滑音
 glisse	10	ɡ'lɪs	n. （芭蕾舞中的）滑步，擦地
 glissette	10	ɡ'lɪset	推成曲线
 glist	10	^list	n. 云母
 glisten	5	'glisn	vi. 闪亮, 辉耀	n. 闪光, 闪耀
-glistened	10	ˈglɪsənd	v. 湿物闪耀, 闪亮( glisten的过去式和过去分词 )
-glistening	6	'^li:sniŋ	a. 白花花的；闪亮的；闪耀的
-glistens	10	ˈglɪsənz	v. 湿物闪耀, 闪亮( glisten的第三人称单数 )
+glistened	5	ˈglɪsənd	v. 湿物闪耀, 闪亮( glisten的过去式和过去分词 )
+glistening	5	'^li:sniŋ	a. 白花花的；闪亮的；闪耀的
+glistens	5	ˈglɪsənz	v. 湿物闪耀, 闪亮( glisten的第三人称单数 )
 glister	10	'^listә	n. <古>灿烂, 光辉
 glistered	10	ˈɡlistəd	v. <古>灿烂, 光辉( glister的过去式和过去分词 )
 glistering	10	ˈɡlistərɪŋ	v. <古>灿烂, 光辉( glister的现在分词 )
 glitch	6	^litʃ	[计] 假信号
-glitches	10	ɡlitʃiz	n. 小过失, 差错( glitch的复数形式 )
+glitches	6	ɡlitʃiz	n. 小过失, 差错( glitch的复数形式 )
 glitter	5	'glitә	n. 灿烂, 闪烁, 辉耀	vi. 灿烂, 闪烁, 辉耀
 glitterati	9	ˌglɪtəˈrɑ:ti	n. 上层人士
-glittered	10	ˈɡlitəd	v. 闪烁, 闪耀, 闪光( glitter的过去式和过去分词 ); 眼睛闪现（某种强烈情感）
+glittered	5	ˈɡlitəd	v. 闪烁, 闪耀, 闪光( glitter的过去式和过去分词 ); 眼睛闪现（某种强烈情感）
 glittering	5		a. 闪闪发光的, 光辉灿烂的, 华丽的, 极好的, 光彩夺目的, 炫耀的
 glitteringly	10	'glɪtərɪŋlɪ	adv. 闪闪发亮地
-glitters	10	ˈɡlitəz	v. 闪烁, 闪耀, 闪光( glitter的第三人称单数 ); 眼睛闪现（某种强烈情感）
+glitters	5	ˈɡlitəz	v. 闪烁, 闪耀, 闪光( glitter的第三人称单数 ); 眼睛闪现（某种强烈情感）
 glitterwax	10	'^litәwæks	n. (供儿童玩的)彩色模型蜡
 glittery	7	'glitәri	a. 闪光的, 闪烁的
 glitz	7	glɪts	n. 闪光, 炫目, 浮华
@@ -3456,14 +3456,14 @@ glitzy	7	'^litsi	a. <美><加> 闪光的, 耀眼的, 眩目的
 gloam	10	^lәum	n. <古>黄昏, 薄暮	v. 变朦胧
 gloaming	9	'glәumiŋ	n. 夕幕, 黄昏, 薄明
 gloat	7	glәut	vi. 满足地看, 幸灾乐祸, 贪婪地盯视	n. 贪婪的盯视, 满足的注视, 幸灾乐祸
-gloated	10	gləʊtid	v. 幸灾乐祸地看[想], 贪婪地看[想]( gloat的过去式和过去分词 )
-gloating	9	'^lәutiŋ	心满意足的, 沾沾自喜的
+gloated	7	gləʊtid	v. 幸灾乐祸地看[想], 贪婪地看[想]( gloat的过去式和过去分词 )
+gloating	7	'^lәutiŋ	心满意足的, 沾沾自喜的
 gloatingly	10	ɡ'ləʊtɪŋlɪ	adv. 沾沾自喜地
-gloats	10	gləʊts	v. 幸灾乐祸地看[想], 贪婪地看[想]( gloat的第三人称单数 )
+gloats	7	gləʊts	v. 幸灾乐祸地看[想], 贪婪地看[想]( gloat的第三人称单数 )
 glob	7	^lɔb	n. 一滴,一小滴水珠, (可塑性物质的)一团
 global	2	'glәubl	a. 通用的, 全球的, 球形的, 综合的, 普遍的	[计] 共用
 global village	2	ˈɡləubəl ˈvilidʒ	地球村
-global warming	4	ˈɡləubəl ˈwɔ:miŋ	n. 全球变暖
+global warming	2	ˈɡləubəl ˈwɔ:miŋ	n. 全球变暖
 globalisation	9	,gləubəlai'zeiʃən	n. 全球化, =globalization
 globalism	8	'^lәubәlizm	n. 全球主义,全球政策
 globalist	10	-list	n. 支持全球主义者
@@ -3483,7 +3483,7 @@ globe-trot	10	ɡ'ləʊbtr'ɒt	v. 环球旅行；周游世界
 globefish	10	'glәubfiʃ	n. 河豚
 globeflower	10	'glәubflauә	n. 金莲花属植物
 globentyl	10	^lәu'bentil	乙酰氧苯甲酸
-globes	10	ɡləubz	n. 地球( globe的复数形式 ); 球体; 球状物; 地球仪
+globes	4	ɡləubz	n. 地球( globe的复数形式 ); 球体; 球状物; 地球仪
 globetrot	10	'ɡləubtrɔt	vi. 环球旅行；周游世界
 globetrotter	10	'^lәjbtrɔtә(r)	n. 环球旅行者, 周游世界者, 环球游览者
 globetrotters	10	'ɡləub,trɔtə	n. 环球旅行者；世界观光旅行家
@@ -3496,13 +3496,13 @@ globose	10	'glәubәus	a. 球状的, 球形的	[医] 球形的, 球状的
 globoside	10	'^lәubәu,said	红细胞糖苷酯
 globosity	10	glәu'bɒsiti	n. 球形, 球状
 globous	10	'^lәjbәs	a. (=globose)球状的, 球形的
-globs	10	ɡlɔbz	n. 一滴, 一小滴水珠, （可塑性物质的）一团( glob的复数形式 )
+globs	7	ɡlɔbz	n. 一滴, 一小滴水珠, （可塑性物质的）一团( glob的复数形式 )
 globucid	10	'^lәubjusid	球磺胺, 磺胺乙基硫二氮杂环戊二烯
 globular	6	'glɒbjulә	a. 球状的, 小球状的, 由小球形成的	[医] 球形的, 红细胞的
 globularity	10	.ɡlɔbju'lærәti	n. 球状；球形
 globulation	10	,^lɔbju'leiʃәn	成球作用
 globule	7	'^lɔbju:l	n. 小球, 血球, 药丸, 液滴	[医] 球剂, 血细胞, 小体
-globules	10	ˈɡlɔbju:lz	n. 小球, 水珠( globule的复数形式 )
+globules	7	ˈɡlɔbju:lz	n. 小球, 水珠( globule的复数形式 )
 globulet	10	'^lɔbjjlit	n. 极小的一滴
 globulicide	10	'^lɔbjuli,said	破坏血细胞剂
 globuliferous	10	,^lɔbjj'lifәrәs	a. 产生极小球体或小滴的
@@ -3539,23 +3539,23 @@ glommed	10	ɡlɔmd	v. <俚>偷( glom的过去式和过去分词 ); 抢; 看; 瞪
 glomming	10	ɡlɔmɪŋ	v. <俚>偷( glom的现在分词 ); 抢; 看; 瞪
 gloms	10	ɡlɔmz	v. <俚>偷( glom的第三人称单数 ); 抢; 看; 瞪
 gloom	4	glu:m	n. 忧郁, 暗处, 幽暗	vi. 变忧沉, 变黑暗	vt. 使忧郁, 使黑暗
-gloomed	10	ɡlu:md	v. 昏暗( gloom的过去式和过去分词 ); 阴暗; 忧郁; 沮丧
+gloomed	4	ɡlu:md	v. 昏暗( gloom的过去式和过去分词 ); 阴暗; 忧郁; 沮丧
 gloomily	7	'ɡlu:mɪlɪ	adv. 阴暗地; 阴沉地; 阴郁地; 忧郁地
 gloominess	9	'ɡlu:mɪnəs	n. 黑暗, 沮丧
-glooming	10	'glu:mɪŋ	n. 怒容, 皱眉	v. 昏暗( gloom的现在分词 ); 阴暗; 忧郁; 沮丧
+glooming	4	'glu:mɪŋ	n. 怒容, 皱眉	v. 昏暗( gloom的现在分词 ); 阴暗; 忧郁; 沮丧
 gloomster	10	ɡ'lu:mstə	n. <非正>悲观主义者
 gloomy	4	'glu:mi	a. 抑沉的, 忧闷的, 黑暗的, 悲观的
 glop	8	^lɔp	n. 粘糊糊的东西
 glopped	10	ɡlɔpt	v. 软胶质物，浓流体物( glop的过去式和过去分词 )
 gloppy	9	'ɡlɒpɪ	黏糊糊的
 gloria	5	'^lɔ:riә	n. 地质用远程斜向[指示]声纳（Geological LongLORIA Range Inclined [Indicating
-glories	10	ˈɡlɔ:riz	n. 光荣( glory的名词复数 ); 美丽; （对上帝的）赞颂; 非常美的事物
+glories	3	ˈɡlɔ:riz	n. 光荣( glory的名词复数 ); 美丽; （对上帝的）赞颂; 非常美的事物
 gloriette	10	,^lɔ:ri'et	n. 亭子, 凉亭
 glorification	8	.glɒ:rifi'keiʃәn	n. 美化了的东西
-glorified	7		a. 变荣耀的, 美其名的
-glorifies	10	ˈglɔ:rəˌfaɪz	v. 赞美( glorify的第三人称单数 ); 颂扬; 美化; 使光荣
+glorified	6		a. 变荣耀的, 美其名的
+glorifies	6	ˈglɔ:rəˌfaɪz	v. 赞美( glorify的第三人称单数 ); 颂扬; 美化; 使光荣
 glorify	6	'glɒ:rifai	vt. 赞美, 美化, 赞扬, 使辉煌
-glorifying	10	ˈglɔ:rəˌfaɪŋ	v. 赞美( glorify的现在分词 ); 颂扬; 美化; 使光荣
+glorifying	6	ˈglɔ:rəˌfaɪŋ	v. 赞美( glorify的现在分词 ); 颂扬; 美化; 使光荣
 gloriole	10	'glɒ:riәul	n. 光环, 光轮
 gloriosa	9	ɡlɔ:'ri:əʊsə	棉经丝纬伞绸
 glorious	4	'glɒ:riәs	a. 光荣的
@@ -3570,21 +3570,21 @@ gloss	5	glɒs	n. 光彩, 假象, 注释	vt. 使光彩, 掩盖, 上光于, 注释
 glossal	10	'glɒsl	a. 舌的	[医] 舌的
 glossaria	10	^lɔ'seәriә	舌间区
 glossarial	10	glɒ'sєәriәl	a. 词表的
-glossaries	10	ˈglɔ:səri:z	n. （书尾的）词汇表, 难词汇编( glossary的复数形式 )
+glossaries	7	ˈglɔ:səri:z	n. （书尾的）词汇表, 难词汇编( glossary的复数形式 )
 glossarist	10	'glɒsәrist	n. 注解者, 专业词典编纂者
 glossarium	10	'^lɔsәriәm	(双翅目)唇针
 glossary	7	'glɒsәri	n. 专业词典, 术语集, 词表	[计] 图文集
 glossator	10	^lɔ'seitә	(=glossarist)评注者, 注解者, 注释者
 glosscollite	10	'^lɔskә,lit	粘埃洛石
-glossed	9	glɔ:st	v. 注解( gloss的过去式和过去分词 ); 掩饰（错误）; 粉饰; 把…搪塞过去
+glossed	5	glɔ:st	v. 注解( gloss的过去式和过去分词 ); 掩饰（错误）; 粉饰; 把…搪塞过去
 glossematic	10	,^lɔsi'mætik	a. [语]语符学的
 glossematics	10	^lɔsi'mætiks	n. 语符学
 glosseme	10	'^lɔsi:m	n. [语]语符,义位
-glosses	10	glɔ:siz	n. （页末或书后的）注释( gloss的名词复数 ); （表面的）光滑; 虚假的外表; 用以产生光泽的物质	v. 注解( gloss的第三人称单数 ); 掩饰（错误）; 粉饰; 把…搪塞过去
+glosses	5	glɔ:siz	n. （页末或书后的）注释( gloss的名词复数 ); （表面的）光滑; 虚假的外表; 用以产生光泽的物质	v. 注解( gloss的第三人称单数 ); 掩饰（错误）; 粉饰; 把…搪塞过去
 glossily	10	'glɒ:sili	adv. 光滑地
 glossimeter	10	^lɔ'simitә	单向反射率计, 光泽计
 glossiness	10	'glɒ:sinis	n. 有光泽的
-glossing	10	ɡ'lɒsɪŋ	v. 注解( gloss的现在分词 ); 掩饰（错误）; 粉饰; 把…搪塞过去
+glossing	5	ɡ'lɒsɪŋ	v. 注解( gloss的现在分词 ); 掩饰（错误）; 粉饰; 把…搪塞过去
 glossinid	10	'^lɔsinid	拟舌蝇
 glossitis	10	glɒ'saitis	n. 舌炎
 glossodesmus	10	,^lɔsәu'desmәs	(=frenum linguae)舌系带
@@ -3641,15 +3641,15 @@ glover	7	^lʌvә(r)	n. 做手套/卖手套的人
 glow	4	glәu	n. 赤热, 光辉, 热情, 热烈, 红光	vi. 发红光, 红光焕发, 发热, 洋溢, 激动
 glow plug	4	ɡləu plʌɡ	电热塞
 glowboy	10	'^lәjbɔi	n. "发光仔"(指在核电厂危险区域内修理设备而常处于强辐射下的工人)
-glowed	10	ɡləud	v. （无焰地）燃烧( glow的过去式和过去分词 ); 脸红; 尤指热的物体发出微弱而稳定的光; 喜形于色
+glowed	4	ɡləud	v. （无焰地）燃烧( glow的过去式和过去分词 ); 脸红; 尤指热的物体发出微弱而稳定的光; 喜形于色
 glower	7	'glәuә	vi. 瞪眼, 怒目而视, 凝视	n. 怒视, 热切的注视, 灯丝
-glowered	10	ˈglaʊəd	v. 怒视( glower的过去式和过去分词 )
-glowering	9	ˈglaʊərɪŋ	v. 怒视( glower的现在分词 )
+glowered	7	ˈglaʊəd	v. 怒视( glower的过去式和过去分词 )	vi. 瞪眼, 怒目而视, 凝视	n. 怒视, 热切的注视, 灯丝
+glowering	7	ˈglaʊərɪŋ	v. 怒视( glower的现在分词 )	vi. 瞪眼, 怒目而视, 凝视	n. 怒视, 热切的注视, 灯丝
 gloweringly	10	ɡləuə	adv. glower（沉着脸, 怒视, 凝视；皱眉, 怒视, 怒容；皱眉头）的变形
-glowers	10	ˈglaʊəz	v. 怒视( glower的第三人称单数 )
-glowing	5	'glәuiŋ	a. 白热的, 灼热的, 通红的, 鲜艳的	[化] 辉光
+glowers	7	ˈglaʊəz	v. 怒视( glower的第三人称单数 )	vi. 瞪眼, 怒目而视, 凝视	n. 怒视, 热切的注视, 灯丝
+glowing	4	'glәuiŋ	a. 白热的, 灼热的, 通红的, 鲜艳的	[化] 辉光
 glowingly	8		adv. 热心地；白热地；灼热地
-glows	10	ɡləuz	v. （无焰地）燃烧( glow的第三人称单数 ); 脸红; 尤指热的物体发出微弱而稳定的光; 喜形于色
+glows	4	ɡləuz	v. （无焰地）燃烧( glow的第三人称单数 ); 脸红; 尤指热的物体发出微弱而稳定的光; 喜形于色
 glowworm	9	'glәuwә:m	n. 萤火虫
 gloxinia	10	glɒk'siniә	n. 大岩桐
 gloze	10	glәuz	vt. 掩饰, 注释	vi. 谄媚, 伪装
@@ -3713,11 +3713,11 @@ glue	5	glu:	n. 胶, 粘性物	vt. 粘合, 胶合
 glue ear	5	ɡlu: iə	n. （儿童的）咽鼓管堵塞
 glue stick	5	ɡlu: stik	n. 胶棒
 glue-line	10	ɡ'lu:l'aɪn	胶缝
-glued	9	ɡluːd	v. 用胶水将物体粘合( glue的过去式和过去分词 )
-glueing	10	ɡ'lu:ɪŋ	胶合；施胶；涂胶
+glued	5	ɡluːd	v. 用胶水将物体粘合( glue的过去式和过去分词 )
+glueing	5	ɡ'lu:ɪŋ	胶合；施胶；涂胶
 gluepot	10	'glu:pɒt	n. 熔胶锅
 gluer	10	'^lu:ә	涂胶器 tail gluer 胶粘机
-glues	10	ɡlu:z	n. 胶, 胶水( glue的名词复数 )	v. 用胶水将物体粘合( glue的第三人称单数 )
+glues	5	ɡlu:z	n. 胶, 胶水( glue的名词复数 )	v. 用胶水将物体粘合( glue的第三人称单数 )
 gluewater	10	'glu:wɒ:tә	n. 胶水
 gluey	10	'glu:i	a. 胶的, 胶质的, 粘着的
 glueyness	10	ɡlu':aɪnes	黏性, 黏度, 胶黏性
@@ -3726,7 +3726,7 @@ glulam	10	'^lju:læm	n. 胶合层积材,胶合层木(一种建筑材料)
 glum	7	glʌm	a. 愁闷的, 阴沉的
 glume	10	glu:m	n. 颖(片)	[医] 颖[片]
 glumly	7	'glʌmli	adv. 忧郁地, 闷闷不乐地; 阴郁地
-glummer	10	glʌmə	a. 闷闷不乐的, 忧郁的( glum的比较级 )
+glummer	7	glʌmə	a. 闷闷不乐的, 忧郁的( glum的比较级 )
 glumpy	10	'^lʌmpi	a. <古>闷闷不乐的, 忧郁的, 脾气坏的
 glunch	10	ɡlʊntʃ	[苏格兰英语]	vi. 闷闷不乐；绷着脸	n. 愠怒的面孔
 gluon	8	'^lu:ɔn	n. [核]胶子(一种理论上假设的无质量的粒子)
@@ -3758,9 +3758,9 @@ glutinousness	10	ɡ'lu:tɪnəsnəs	黏（滞）性
 glutoid	10	'^lu:tɔid	硬明胶, 甲醛硬化明胶
 glutoscope	10	'^lu:tә,skәup	凝集检查镜
 glutose	10	'^lu:tәus	酮基已糖, 人造糖
-gluts	10	glʌts	n. <经>供过于求( glut的名词复数 ); 过量供应; 放纵; 尽量	v. 吃得过多( glut的第三人称单数 ); （对胃口、欲望等）纵情满足; 使厌腻; 塞满
-glutted	9	glʌtid	v. 吃得过多( glut的过去式和过去分词 ); （对胃口、欲望等）纵情满足; 使厌腻; 塞满
-glutting	10	ɡ'lʌtɪŋ	v. 吃得过多( glut的现在分词 ); （对胃口、欲望等）纵情满足; 使厌腻; 塞满
+gluts	7	glʌts	n. <经>供过于求( glut的名词复数 ); 过量供应; 放纵; 尽量	v. 吃得过多( glut的第三人称单数 ); （对胃口、欲望等）纵情满足; 使厌腻; 塞满
+glutted	7	glʌtid	v. 吃得过多( glut的过去式和过去分词 ); （对胃口、欲望等）纵情满足; 使厌腻; 塞满
+glutting	7	ɡ'lʌtɪŋ	v. 吃得过多( glut的现在分词 ); （对胃口、欲望等）纵情满足; 使厌腻; 塞满
 glutton	8	'glʌtn	n. 暴食者, 酷爱...的人
 gluttonies	10	'glʌt(ə)nɪ	n. 暴食, 暴饮暴食；贪食, 贪吃
 gluttonise	10	'ɡlʌtənaiz	vt., vi. [主英国英语]= gluttonize
@@ -3768,7 +3768,7 @@ gluttonize	10	'glʌtnaiz	v. 暴食
 gluttonized	10	'ɡlʌtənaiz	vt. 暴食；贪心地吃	vi. 狼吞虎咽
 gluttonizing	10	'ɡlʌtənaiz	vt. 暴食；贪心地吃	vi. 狼吞虎咽
 gluttonous	9	'glʌtnәs	a. 暴食的, 贪吃的, 贪心的
-gluttons	10	ˈglʌtnz	n. 贪食者( glutton的复数形式 ); <口>贪图者; 酷爱…的人; 狼獾
+gluttons	8	ˈglʌtnz	n. 贪食者( glutton的复数形式 ); <口>贪图者; 酷爱…的人; 狼獾
 gluttony	8	'glʌtәni	n. 暴食, 贪食	[医] 善饥
 glyc	10	:	(=glycerin)甘油, 丙三醇
 glycal	10	'^laikәl	烯糖(脱去了两个HO的糖)
@@ -3904,10 +3904,10 @@ gnarly	8	'nɑ:li	a. 多瘤的, 粗糙的
 gnarr	10	nɑ:	v. (狗等)吠,吼, 咆哮
 gnars	@gnarl
 gnash	8	næʃ	v. 咬牙切齿	n. 咬
-gnashed	10	næʃ	v. 咬牙切齿	n. 咬
+gnashed	8	næʃ	v. 咬牙切齿	n. 咬
 gnasher	10	næʃ	vt. (尤指在愤怒或痛苦时)咬(牙), 切(齿), 磨(牙)；用牙咬	vi. 咬牙切齿；磨牙；(上下牙)互相叩击	n. 咬牙切齿(的动作), 磨牙
-gnashes	10	næʃ	v. 咬牙切齿	n. 咬
-gnashing	9	'næʃiŋ	v. 气得咬牙（gnash的ing形式）	n. 气得咬牙
+gnashes	8	næʃ	v. 咬牙切齿	n. 咬
+gnashing	8	'næʃiŋ	v. 气得咬牙（gnash的ing形式）	n. 气得咬牙
 gnat	7	næt	n. 小昆虫, 蚊子, 小烦扰	[医] 蚊, 蚋
 gnatcatcher	9	'næt,kætʃә(r)	n. [动]食虫鸣禽
 gnathal	10	'næθәl	颚的, 颌的
@@ -3929,14 +3929,14 @@ gnathospasmus	10	,næθә'spæsmәs	颌痉挛, 牙关紧闭
 gnathotheca	10	,næθә'θekә	(鸟)下嘴鞘
 gnathothoracic	10	,næθәθɔ:'ræsik	(昆虫)颚胸的
 gnathothorax	10	,næθә'θɔ:ræks	颚胸
-gnats	10	næts	n. 叮人小虫( gnat的复数形式 )
+gnats	7	næts	n. 叮人小虫( gnat的复数形式 )	n. 小昆虫, 蚊子, 小烦扰	[医] 蚊, 蚋
 gnatsnap	10	'næt,snæp	捕蚊鸟
 gnatty	10	'næti	a. 多蚊蚋的, 像蚊蚋的
 gnaw	6	nɒ:	v. 咬, 啃, 侵蚀, 消耗, 折磨
 gnawer	10	'nɒ:ә	n. 咬的人, 腐食物, 臼齿动物
-gnawing	8	'nɒ:iŋ	n. 咬, 不断的苦痛	a. 咬的, 令人苦恼的
-gnawn	10	nɔ:n	gnaw的过去分词
-gnaws	10	nɔ:z	v. 咬( gnaw的第三人称单数 ); （长时间） 折磨某人; （使）苦恼; （长时间）危害某事物
+gnawing	6	'nɒ:iŋ	n. 咬, 不断的苦痛	a. 咬的, 令人苦恼的
+gnawn	6	nɔ:n	gnaw的过去分词	v. 咬, 啃, 侵蚀, 消耗, 折磨
+gnaws	6	nɔ:z	v. 咬( gnaw的第三人称单数 ); （长时间） 折磨某人; （使）苦恼; （长时间）危害某事物
 gneiss	9	nais	n. 片麻岩	[化] 片麻岩
 gneissic	10	'naisik	a. [地质]片麻岩的, 像片麻岩的,有片麻岩石性质的
 gneissoid	10	'naisɔid	a. [地质](指结构等)像片麻岩的
@@ -3944,7 +3944,7 @@ gneissose	10	'naisәus	a. [地质](=gneissic)片麻岩的, 像片麻岩的
 gnocchi	10	'nɔki:, 'nɔ:-	[复]n.(面粉或马铃薯做的)汤团,团子
 gnochi	10	'nɔki	意大利汤团
 gnome	7	nәum	n. 格言, 箴言, 侏儒, 土地神
-gnomes	10	nəʊmz	n. 矮子( gnome的复数形式 ); 侏儒; <口>（尤指金融市场上搞投机的）银行家; 守护神
+gnomes	7	nəʊmz	n. 矮子( gnome的复数形式 ); 侏儒; <口>（尤指金融市场上搞投机的）银行家; 守护神
 gnomic	9	'nәumik	a. 格言的, 含格言的
 gnomical	10	'nәumikәl	a. 格言的
 gnomish	10	'nәumiʃ	a. 侏儒的
@@ -3964,7 +3964,7 @@ gnotobiote	10	,nәutәu'baiәut	不受已知微小动植物污染或与之有关
 gnotobiotics	10	,nәjtәjbai'ɔtiks	[复]n.[用作单]限菌生物学,无菌生物学
 gnp	5	dʒi:en'pi:	国民生产总值	[经] 国民生产毛额
 gnu	9	nju:	n. 牛羚, 角马
-gnus	10	nu:z	n. 角马（南非产的像牛的大羚羊）( gnu的复数形式 )
+gnus	9	nu:z	n. 角马（南非产的像牛的大羚羊）( gnu的复数形式 )
 gnvq	10	ˌdʒi: en vi: ˈkju:	n. 全国通用职业资格; General National Vocational Qualification
 ]=])
 B("go", [=[
@@ -3972,7 +3972,7 @@ go	1	gou	vi. 去, 走, 达到, 运转, 查阅, 消失, 结束, 放弃, 花费, �
 go a round	1		漫步,闲逛,绕圈子
 go aboard	4		上船,上车,登机
 go about	1		从事, 走动, 传开
-go about doing	4		着手, 开始工作
+go about doing	1		着手, 开始工作
 go above	1		超过,超越
 go abroad	3		出国
 go across	1	ɡəu əˈkrɔs	穿过, 横过
@@ -4013,7 +4013,7 @@ go bust	4		失败,破产
 go by	1		走过, 依照, 顺便走访
 go by aeroplane	4		v. 乘飞机去
 go by land	1		从陆路去, 由陆路
-go camping	5		去野营
+go camping	2		去野营
 go chase yourself	3		走开,滚开,别胡闹
 go commando	5	ɡəu kəˈmændəʊ	穿裤子但不穿内裤。语源：据报道, 英国皇家陆战队突击队(Royal Marine Commandos)队员的工作服底下通常不穿内
 go daft	5		疯狂,发疯;傻里傻气
@@ -4032,9 +4032,9 @@ go far toward	1		大有助于
 go far towards	1		大大有助于
 go figure	1		猜猜看, 想想看吧
 go fish	1		叻女钓鱼记趣（电影名称）
-go fishing	3		去钓鱼
+go fishing	1		去钓鱼
 go flat out	2		全力以赴, 鼓足干劲
-go flying	3	ɡəu ˈflaɪɪŋ	滑倒, 绊倒
+go flying	1	ɡəu ˈflaɪɪŋ	滑倒, 绊倒
 go for	1		去找, 努力获取, 被认为, 主张, 拥护
 go for it	1	ɡəu fɔ: it	放手向前，努力争取
 go for little	1		被认为不大有用处
@@ -4079,7 +4079,7 @@ go large	1		顺风航行;生活阔绰,讲排场
 go live	1	ɡəu liv	（计算机）（系统）启动
 go mad	3		生气,发火;发疯,发狂
 go marketing	2		到市场去买东西, 到市场去卖东西, 赶集
-go missing	3		失踪；不见；丢失
+go missing	1		失踪；不见；丢失
 go nap on	5		孤注一掷
 go native	2		为当地人所同化,採取当地人的生活方式,入乡随俗
 go near to	1		几乎
@@ -4101,10 +4101,10 @@ go on vacation	3		去度假
 go on with	1		暂时使用
 go one better	1		稍稍胜过,比某人略高一筹
 go out	1		出去, 熄灭, 过时, 辞职, 倒塌, 罢工
-go out doing	4		出去(做)...
+go out doing	1		出去(做)...
 go out for	1		努力争取,力争
 go out of	1		从…出来，离开
-go outing	4		去远足,去郊游
+go outing	1		去远足,去郊游
 go over	1		转变, 仔细检查, 润色, 复习
 go over big	1		十分成功,大受欢迎
 go past	1		经过；路过
@@ -4113,11 +4113,11 @@ go right	1		进展顺利
 go right home	1		直接回家
 go rotten	4		腐败, 堕落
 go round	1		到处走动, 顺便去, 流传
-go sailing	4		出航,乘船去游览
+go sailing	3		出航,乘船去游览
 go security	1		为...作保
 go security for	1		做…的保证人,为…担保
 go share	1		分摊
-go shopping	3		去买东西
+go shopping	1		去买东西
 go short of	1		缺乏
 go sick	2		去看病, 生病告假
 go slick	5		运转自如
@@ -4129,7 +4129,7 @@ go some	1		做了不少, 得了不少
 go sour	4		变酸, 出漏子, 不再受欢迎
 go sour on	4		不再抱幻想
 go spare	3	ɡəu spɛə	烦恼, 难过
-go sporting	4		去寻欢作乐
+go sporting	1		去寻欢作乐
 go steady	3		成为关系相当确定的情侣
 go steady with	3		与…约会外出
 go strong	1		强健, 体力强健, 情况良好, 兴旺, 有力地继续
@@ -4184,7 +4184,7 @@ go whole hog	5		全力以赴；干脆彻底地做一件事
 go wild	2		兴奋,高兴,发疯
 go with	1		伴随, 与...相配
 go without	1		没有也行
-go without saying	4		理所当然
+go without saying	1		理所当然
 go wrong	1		走错路, 出毛病, 失败
 go-ahead	7		a. 前进着的	n. 进取心, 放行信号
 go-aheadism	10	,^әjә'hedizәm	n. <口>进取的精神,主动性,积极性
@@ -4205,9 +4205,9 @@ go-slow	10	'^әu'slәu	n. 怠工	[法] 消极怠工
 go-to-meeting	10	'^әutә'mi:tiŋ	a. 上教堂(或参加喜庆)穿戴的, 常去教堂的
 goa	8	'gәuә	n. 西藏原羚, 西藏小羚羊	[化] 柯桠粉
 goad	7	gәud	n. 赶牛棒, 激励, 刺激	vt. 用刺棒驱赶, 激励, 刺激, 唆使, 煽动
-goaded	10	gəʊdid	v. 刺激( goad的过去式和过去分词 ); 激励; （用尖棒）驱赶; 驱使（或怂恿、刺激）某人
-goading	9	gəʊdɪŋ	v. 刺激( goad的现在分词 ); 激励; （用尖棒）驱赶; 驱使（或怂恿、刺激）某人
-goads	10	gəʊdz	n. 赶牲口的尖棒( goad的名词复数 )	v. 刺激( goad的第三人称单数 ); 激励; （用尖棒）驱赶; 驱使（或怂恿、刺激）某人
+goaded	7	gəʊdid	v. 刺激( goad的过去式和过去分词 ); 激励; （用尖棒）驱赶; 驱使（或怂恿、刺激）某人
+goading	7	gəʊdɪŋ	v. 刺激( goad的现在分词 ); 激励; （用尖棒）驱赶; 驱使（或怂恿、刺激）某人
+goads	7	gəʊdz	n. 赶牲口的尖棒( goad的名词复数 )	v. 刺激( goad的第三人称单数 ); 激励; （用尖棒）驱赶; 驱使（或怂恿、刺激）某人
 goaf	10	^әuf	n. 废矿
 goal	1	gәul	n. 目标, 终点, 得分, 球门, 守门员	vi. 攻门, 射门得分
 goal area	1	ɡəul ˈɛəriə	球门区
@@ -4224,13 +4224,13 @@ goaler	10	'ɡəʊlər	[体]守门员
 goalie	6	'^әjli	n. 守门员
 goalies	10	ˈɡəuliz	n. 守门员( goalie的复数形式 )
 goalkeeper	4	'gәulki:pә	n. 守门员
-goalkeepers	10	ˈgəʊlki:pəz	n. <英><非正>（足球队的）守门员( goalkeeper的复数形式 )
+goalkeepers	4	ˈgəʊlki:pəz	n. <英><非正>（足球队的）守门员( goalkeeper的复数形式 )
 goalkeeping	8	'ɡəʊlki:pɪŋ	[体]守门
 goalless	8	ˈgəʊlləs	a. （比赛结果）零比零的
 goalmouth	8	ˈgəʊlmaʊθ	n. （足球）球门
 goalpost	7	'gәulpәust	n. 球门柱
-goalposts	10	ˈgəʊpəʊsts	n. （足球、曲棍球的）球门柱( goalpost的复数形式 )
-goals	8		n. 目标, 目的；进球, 射中次数
+goalposts	7	ˈgəʊpəʊsts	n. （足球、曲棍球的）球门柱( goalpost的复数形式 )
+goals	1		n. 目标, 目的；进球, 射中次数
 goalscorer	8	ˈgəʊlskɔ:rə(r)	[体]得分者
 goaltender	7	'^әjl,tendә(r)	n. (=goalkeeper)(足球等运动的)守门员
 goaltending	9	ɡəʊl'tendɪŋ	n. [体]干扰投篮得分
@@ -4245,11 +4245,11 @@ goatee	7	gәu'ti:	n. 山羊胡子
 goateed	10	'ɡəʊti:d	a. 蓄有山羊胡须的
 goatees	10	ɡəuˈti:z	n. 山羊胡子, （只留于下颚的）胡子( goatee的复数形式 )
 goatherd	9	'gәuthә:d	n. 牧羊人, 牧羊者
-goatherds	10	'gəʊthɜːd	n. 牧羊人
+goatherds	9	'gəʊthɜːd	n. 牧羊人
 goatish	10	'^әjtiʃ	a. 山羊似的, 淫荡的, 好色的
 goatmiker	10	'^әutmikә	(=goatowl)蚊母鸟
 goatskin	8	'gәutskin	n. 山羊皮
-goatskins	10	'gəʊtskɪn	n. 山羊皮
+goatskins	8	'gəʊtskɪn	n. 山羊皮
 goatsucker	10	'gәutsʌkә	n. 夜鹰
 goaty	10	'^әjti	a. 山羊似的, 淫荡的, 好色的
 goaves	10	ɡəuf	n. 废矿
@@ -4259,33 +4259,33 @@ gobang	10	^әu'bæŋ	n. 五子棋
 gobb	10	^ɔb	木板垛层间的垫
 gobber	10	'^ɔbә	废料充填装置, 废料清理工
 gobbet	8	'gɒbit	n. 块, 小片, 一口, 引文, 片段
-gobbing	10	'ɡɒbɪŋ	v. 吐唾沫( gob的现在分词 ); 充填
+gobbing	7	'ɡɒbɪŋ	v. 吐唾沫( gob的现在分词 ); 充填	n. 凝块, 水兵	vi. 吐, 啐
 gobble	5	'gɒbl	n. 火鸡叫声	vt. 狼吞虎咽	vi. 贪食, 咯咯叫
-gobbled	10	ˈgɔbəld	v. 狼吞虎咽地吃( gobble的过去式和过去分词 ); （火鸡）咯咯地叫; 赶快吃; 很快耗掉（尤指金钱）
+gobbled	5	ˈgɔbəld	v. 狼吞虎咽地吃( gobble的过去式和过去分词 ); （火鸡）咯咯地叫; 赶快吃; 很快耗掉（尤指金钱）
 gobbledegook	9	ˈgɒbldigu:k	n. 冗长的官样文章, 冗繁而难解的文字或语言
 gobbledygook	9	'gɒbldi.guk	n. 官样文章
 gobblefish	10	'^ɔblfiʃ	短吻丝
 gobbler	7	'gɒblә	n. 雄火鸡
 gobblers	10	gɒblə	n. 雄火鸡；狼吞虎咽的人
-gobbles	10	ˈgɔbəlz	v. 狼吞虎咽地吃( gobble的第三人称单数 ); （火鸡）咯咯地叫; 赶快吃; 很快耗掉（尤指金钱）
-gobbling	9	ˈgɔbəlɪŋ	v. 狼吞虎咽地吃( gobble的现在分词 ); （火鸡）咯咯地叫; 赶快吃; 很快耗掉（尤指金钱）
+gobbles	5	ˈgɔbəlz	v. 狼吞虎咽地吃( gobble的第三人称单数 ); （火鸡）咯咯地叫; 赶快吃; 很快耗掉（尤指金钱）
+gobbling	5	ˈgɔbəlɪŋ	v. 狼吞虎咽地吃( gobble的现在分词 ); （火鸡）咯咯地叫; 赶快吃; 很快耗掉（尤指金钱）
 gobby	10	'^ɔbi	脂肪层不均匀的胴体
 gobemouche	10	'^ɔbmu:ʃ	n. 轻易听信的人
 gobetween	10	'^әubi,twi:n	掮客, 媒人, 中间人
 gobi	9	'^әjbi	n. 戈壁沙漠, 戈壁滩
 gobioid	10	'^әubi:,ɔid	虾虎鱼, 鲅
 goblet	7	'gɒblit	n. 高脚杯, 酒杯
-goblets	10	ˈgɔblɪts	n. 高脚酒杯( goblet的复数形式 )
+goblets	7	ˈgɔblɪts	n. 高脚酒杯( goblet的复数形式 )	n. 高脚杯, 酒杯
 goblin	5	'gɒblin	n. 小妖精
 gobline	10	'^ɔblain	船首斜桁撑杆支索
 goblinize	10	'^ɔblinaiz	v. 变成恶鬼或小妖怪
 goblinry	10	'^ɔblinri	n. [总称]小妖精行为(指恶行或恶作剧)
-goblins	10	ˈgɔblɪnz	n. 小妖精, 丑妖精( goblin的复数形式 )
+goblins	5	ˈgɔblɪnz	n. 小妖精, 丑妖精( goblin的复数形式 )
 gobo	10	'^әubәu	n. 遮光黑布, (排除杂音用的)遮布
 goboon	10	^ɔ'bu:n	n. 痰盂
-gobs	10	gɒbz	n. 凝块, 口, <俚>美国水兵( gob的复数形式 )	v. 吐唾沫( gob的第三人称单数 )
+gobs	7	gɒbz	n. 凝块, 口, <俚>美国水兵( gob的复数形式 )	v. 吐唾沫( gob的第三人称单数 )
 gobsmack	9	ɡɒbz'mæk	vt. <英><非正>使完全不知所措, 使窘困
-gobsmacked	10	ˈgɒbsmækt	a. 大吃一惊的, 目瞪口呆的
+gobsmacked	9	ˈgɒbsmækt	a. 大吃一惊的, 目瞪口呆的
 gobstopper	10	ˈgɒbstɒpə(r)	n. （英）大块硬糖
 goby	9	'gәubi	n. 虾虎鱼
 gocart	10	'^әjkɑ:t	n. 童车, 手推车
@@ -4319,10 +4319,10 @@ goddard	7	'^ɔdә:d	[计] 戈达德
 goddaughter	9	ɡɒd'dɔ:tər	n. 教女
 godden	9		n. (Godden)人名；(葡、英)戈登
 goddess	4	'gɒdis	n. 女神, 美女, 受崇拜的女性
-goddesses	10	ˈgɔdɪsiz	n. 女神( goddess的复数形式 ); 被崇拜的女人
+goddesses	4	ˈgɔdɪsiz	n. 女神( goddess的复数形式 ); 被崇拜的女人
 godet	10	gәu'de	n. 三角形布, 导丝辊	[医] 黄癣痂, 肩胛
 godfather	6	'gɒdfɑ:ðә	n. 教父	vt. 当教父
-godfathers	10	ˈgɔdˌfɑ:ðəz	n. 教父( godfather的复数形式 )
+godfathers	6	ˈgɔdˌfɑ:ðəz	n. 教父( godfather的复数形式 )	n. 教父	vt. 当教父
 godforsaken	8		a. 被上帝抛弃的, 堕落的, 邪恶的, 倒霉的, 凄凉的, 荒凉的
 godfrey	6	'^ɔdfri	n. 戈弗雷（男人名）
 godgiven	10	ɡɒd'ʒɪvn	天赐的; 倍受欢迎的; 恰当的; 应时的
@@ -4338,17 +4338,17 @@ godliness	8	'gɒdlinis	n. 虔诚, 敬神, 信仰
 godling	10	'^ɔdliŋ	n. 小神, 地方神灵
 godly	7	'gɒdli	a. 敬神的, 虔诚的, 神的
 godmother	7	'gɒdmʌðә	n. 教母, 女监护人
-godmothers	10	ˈgɔdˌmʌðəz	n. 教母( godmother的复数形式 ); 意想不到的恩人, 危难时提供帮助的救星
+godmothers	7	ˈgɔdˌmʌðəz	n. 教母( godmother的复数形式 ); 意想不到的恩人, 危难时提供帮助的救星
 godolphin	8	^ә'dɔlfin	戈多尔芬(姓氏)
 godown	10	'gәudaun	n. 仓库	[化] 堆栈; 仓库
 godparent	8	'gɒdperәnt	n. 教父或教母
-godparents	10	ˈgɔdˌpeərənts	n. 教父, 教母( godparent的复数形式 )
+godparents	8	ˈgɔdˌpeərənts	n. 教父, 教母( godparent的复数形式 )
 godroon	10	'^ɔdru:n	椭圆形线饰, 椭圆形浮雕饰, 串珠饰(多用于装饰圆瓶或圆的凸面)
-gods	10	ɡɔdz	n. 上帝们；众神, 诸神, 泛指神灵（god的复数）
+gods	1	ɡɔdz	n. 上帝们；众神, 诸神, 泛指神灵（god的复数）
 godsend	7	'^ɔdsend	n. 意外的幸运机会, 意外地来得正好的事物, 天赐
 godship	10	'gɒdʃip	n. 神性, 神的地位
 godson	8	'gɒdsʌn	n. 教子
-godsons	10	ˈgɔdˌsʌnz	n. 教子, （天主教）代子( godson的复数形式 )
+godsons	8	ˈgɔdˌsʌnz	n. 教子, （天主教）代子( godson的复数形式 )
 godspeed	10	gɒd'spi:d	n. 成功, 幸运
 godward	10	'^ɔdwәd	adv. 向上帝, 关于上帝	a. 向上帝的, 关于上帝的
 godwards	10	'^ɔdwәdz	adv. 向上帝, 关于上帝
@@ -4358,7 +4358,7 @@ goe	10	^әui	海蚀洞
 goebbel	8		n. (Goebbel)人名；(德)格贝尔
 goer	8	'gәuә	n. 离去的游人(或客人), 走动的东西
 goering	8		n. 戈林（姓氏）
-goes	10	ɡәus	v. 前进；行走（go的第三人称单数形式）
+goes	1	ɡәus	v. 前进；行走（go的第三人称单数形式）	vi. 去, 走, 达到, 运转, 查阅, 消失, 结束, 放弃, 花费, 流传, 趋于, 打算, 剩下	vt. 以...打赌, 对付, 忍受, 出产, 为被捕者出(保释金)	n. 去, 尝试, 进行
 goest	10	'^әjist	<古>go的第二人称单数现在式
 goeth	10	'^әjiθ	<古>go的第三人称单数现在式
 goethe	7	'gә:tә	n. 歌德
@@ -4375,17 +4375,17 @@ gog	8		abbr. 美国妇科肿瘤学组（Gynecologic Oncology Group）
 goggle	6	'gɒgl	n. 眼睛瞪视, 护目镜	a. 突出的, 瞪眼的	vi. 瞪眼看, 眼珠转动	vt. 使瞪眼, 使眼珠转动
 goggle-eye	10	'ɡɒɡl'aɪ	n. 不掺水的劣等威士忌酒; [复数]-eyes, eye 弹突鱼类
 goggle-eyed	10	'^ɔ^laid	a. 突眼的, 眼珠突出的
-goggled	10	'ɡɒɡld	a. 戴护目镜的	v. 睁大眼睛瞪视, （惊讶的）转动眼珠( goggle的过去式和过去分词 )
+goggled	6	'ɡɒɡld	a. 戴护目镜的	v. 睁大眼睛瞪视, （惊讶的）转动眼珠( goggle的过去式和过去分词 )
 goggler	10	'ɡɒɡlə	n. 瞪大眼的人, 转动眼珠的人; 用鱼叉捕鱼的人
 gogglet	10	'^ɔ^lit	(=guglet, gurglet)[印]冷水瓶
-goggling	10	ˈɡɔɡlɪŋ	v. 睁大眼睛瞪视, （惊讶的）转动眼珠( goggle的现在分词 )
+goggling	6	ˈɡɔɡlɪŋ	v. 睁大眼睛瞪视, （惊讶的）转动眼珠( goggle的现在分词 )
 gogh	6		n. 高赫（姓氏）
 goglet	10	'^ɔ^lit	n. <印>(冷却热水用的有气孔的)陶制长颈瓶
 gogol	9	'^ɔ^әl	果戈理(①姓氏 ②Nikolai Vasilievich, 1809—1852, 俄国小说家、剧作家)
 goi	10	ɡɔi	n. (Goi)人名；(法)古瓦	abbr. 绝缘体上锗（Germanium On Insulator）
 goin	9		abbr. 全球观测信息网络（Global Observation Information Network）
 going	1	'gәuiŋ	n. 去, 离去, 工作情况, 地面状况, 行为	a. 进行中的, 流行的, 成功的, 现存的
-going and coming	4		走投无路
+going and coming	1		走投无路
 going away	1	ˈgəʊɪŋ əˈwei	出发度蜜月，（体育比赛）领先甚多
 going down	1	ˈgəʊɪŋ daun	下钻
 going forward	1	ˈgəʊɪŋ ˈfɔ:wəd	向前
@@ -4476,19 +4476,19 @@ goldfinger	9	'ɡəuldfiŋə	n. 金手指（电影名）
 goldfish	5	'gәuldfiʃ	n. 金鱼
 goldie	8	'^әuldi:	n. <美>金奖唱片, 金奖唱片集
 goldilocks	10	'gәuldilɒks	n. 金发的人, 金发状毛莨
-golding	6		戈尔丁（人名）
+golding	2		戈尔丁（人名）
 goldleaf	10	'gәuldli:f	a. 金叶的
 goldless	10	'^әjldlis	a. 无金的
 goldman	7		n. 高曼（姓氏）
 goldmark	10	'^әuldmɑ:k	[俚]记录搜索接收机
 goldmine	8		n. 金矿, 成功的企业, 赢得巨利的活动
 goldminer	10	'^әjld,mainә(r)	n. 采金者,金矿工人
-goldmines	10	'gəuldmain	n. 金矿；大财源；宝库	n. (Goldmine)人名；(法)戈德米纳
+goldmines	8	'gəuldmain	n. 金矿；大财源；宝库	n. (Goldmine)人名；(法)戈德米纳
 goldplate	10	ɡəʊldp'leɪt	金（制容）器
-golds	10	ɡəuldz	n. 金( gold的复数形式 ); 金色; 金币; 金饰品
+golds	2	ɡəuldz	n. 金( gold的复数形式 ); 金色; 金币; 金饰品
 goldsmith	5	'gәuldsmiθ	n. 金匠
 goldsmithing	10	'ɡəʊldsmɪθɪŋ	金匠的技术或行业
-goldsmiths	10	ˈgəʊldˌsmɪθs	n. 金匠, 金器商( goldsmith的复数形式 )
+goldsmiths	5	ˈgəʊldˌsmɪθs	n. 金匠, 金器商( goldsmith的复数形式 )
 goldstein	8		戈德斯坦
 goldstone	10	'^әjldstәjn	n. 金星玻璃, 嵌有黄铜粉的茶色玻璃
 goldsworthy	9		n. (Goldsworthy)人名；(英)戈兹沃西
@@ -4510,7 +4510,7 @@ golf course	2	ɡɔlf kɔː(r)s	n. 高尔夫球场
 golf widow	3	ɡɔlf ˈwidəu	n. 高尔夫球迷的妻子
 golf-course	10	'ɡɒlfk'ɔ:s	n. 高尔夫球场
 golfer	4	'gɒlfә	n. 打高尔夫球的人
-golfers	10	ˈgɔlfəz	n. 高尔夫球手( golfer的复数形式 )
+golfers	4	ˈgɔlfəz	n. 高尔夫球手( golfer的复数形式 )	n. 打高尔夫球的人
 golfing	6	ˈgɒlfɪŋ	n. 打高尔夫球	vi. 打高尔夫球(golf的ing形式)
 golfotron	10	'^ɔlfәtrәn	高尔夫球式电子器件
 golgotha	10	'gɒlgәθә	n. 受难的场所, 墓地
@@ -4519,7 +4519,7 @@ goliardery	10	^әjl'jɑ:dәri	n. 放纵派吟游书生的行为(或诗歌)
 goliath	7	gәu'laiәθ	n. 哥利亚(<<圣经>>中人物)
 gollies	10	'gɒlɪ	n. 神；（澳）唾沫；怪人（等于golliwog）	int. 天哪！（表示惊奇、困惑、高兴等, God的委婉语）	v. （澳）吐痰	n. (Golly)人名；(法)戈利
 golliwog	9	'gɒliwɒg	n. 奇怪相貌的木偶, 怪物, 脸形奇丑的人
-golliwogs	10	'gɒlɪwɒg	n. 怪物；奇怪相貌的木偶；脸形奇丑的人
+golliwogs	9	'gɒlɪwɒg	n. 怪物；奇怪相貌的木偶；脸形奇丑的人
 gollop	10	'^ɔlәp	vt,vi.& n.<口>大口吞咽
 golly	7	'gɒli	n. 神	interj. 呀, 天哪, 发誓
 gollywog	10	'^ɔliwɔ^	n. 奇怪相貌的木偶, 脸形奇丑的人, 怪物
@@ -4559,25 +4559,25 @@ gonarthritis	10	^ɔnɑ:'θraitis	膝关节炎
 gondite	10	'^ɔndait	锰榴石英岩
 gondoina	10	^ɔn'dәuinә	薄料女式长衣
 gondola	6	'gɒndәlә	n. 狭长小船, 两头尖的平底船, 吊监, 吊舱, 无盖货车
-gondolas	10	ˈɡɔndələz	n. 狭长小船( gondola的复数形式 ); 货架（一般指商店, 例如化妆品店）; 吊船工作台
+gondolas	6	ˈɡɔndələz	n. 狭长小船( gondola的复数形式 ); 货架（一般指商店, 例如化妆品店）; 吊船工作台
 gondole	10	^ɔn'dәjl	vi.乘(意大利威尼斯的)凤尾船旅行	vt.划( 凤尾船)
 gondolet	10	'^ɔndәlit	n. (意大利威尼斯的)小型凤尾船
 gondoletta	10	,^ɔndә'letә	n. (意大利威尼斯的)小型凤尾船
 gondolier	8	,^ɔndә'liә	n. 威尼斯平底艇的船夫
-gondoliers	10	,gɒndə'lɪə	n. 威尼斯小划船的船夫	vt. 用凤尾船运送
-gone	5	gɒn	a. 离去的, 死去的, 用完的	go的过去分词
+gondoliers	8	,gɒndə'lɪə	n. 威尼斯小划船的船夫	vt. 用凤尾船运送
+gone	1	gɒn	a. 离去的, 死去的, 用完的	go的过去分词
 gonecyst	10	'^ɔnisist	精囊
 gonef	10	'^ɔnif	n. <俚>小偷, 骗子, 扒手
 goneness	10	'ɡɒnnes	n. 衰弱, 软弱
 gonepoiesis	10	'^ɔni'pɔi'i:sis	精液生成, 精液分泌
 goner	8	'gɒnә	n. 已死者, 无法挽救的人
-goners	10	ˈɡɔnəz	n. <俗>将死者, 落魄的人, 无望的人( goner的复数形式 )
+goners	8	ˈɡɔnəz	n. <俗>将死者, 落魄的人, 无望的人( goner的复数形式 )
 gonfalon	10	'gɒnfәlәn	n. 旌旗
 gonfalonier	10	.gɒnfәlә'niә	n. 旌旗手
 gonfanon	10	'^ɔnfәnәn	n. <废>=gonfalon
 gong	7	gɒŋ	n. 铜锣, 皿形钟	vt. 鸣锣召唤
 gongoristic	10	,ɡɔŋɡə'ristik	a. Gongorism的变形
-gongs	10	gɔ:ŋz	n. 锣( gong的复数形式 )
+gongs	7	gɔ:ŋz	n. 锣( gong的复数形式 )	n. 铜锣, 皿形钟	vt. 鸣锣召唤
 gongster	10	'^ɔŋstә	[俚]用锣声指挥交通的警察
 gongylite	10	'^ɔndʒi,lait	黄块云母
 gongyloid	10	'^ɔndʒi,lɔid	圆形样的
@@ -4677,7 +4677,7 @@ good guy	1	ɡud ɡaɪ	n. 正面人物；好人
 good harvest	4		丰收
 good humor	3	ɡud ˈhju:mə	n. 高兴, 心情好
 good humour	3		愉快的心情；好脾气
-good living	2		讲究吃喝的生活
+good living	1		讲究吃喝的生活
 good luck	3	ɡud lʌk	祝您好运; 大吉大利; 鸿运; 顺风
 good morning	1		早上好
 good name	1	ɡud neim	美称；美名；令名
@@ -4694,7 +4694,7 @@ good temper	4	ɡud ˈtempə	好性儿
 good turn	1		亲切,好意
 good weather	2		好天气
 good word	1	ɡud wə:d	好话； 好消息
-good works	2		n. 善举, 慈善行为
+good works	1		n. 善举, 慈善行为
 good yield	3		好收成,丰收
 good-bye	10	'^ud'bai	interj. 再见, 再会	n. 告别
 good-fellowship	10	,^jd'felәjʃip	n. 友情, 亲密, 善于交际
@@ -4710,7 +4710,7 @@ good-sized	10	'^jd'saizd	a. 大号的
 goodall	8		古道尔（人名）
 goodby	9	.ɡud'bai	int. 再见（等于goodbye）
 goodbye	4	gud'bai	interj. 再见
-goodbyes	10	ˌɡudˈbaiz	n. 再见( goodbye的复数形式 )
+goodbyes	4	ˌɡudˈbaiz	n. 再见( goodbye的复数形式 )	interj. 再见
 goodchild	9		n. (Goodchild)人名；(英)古德柴尔德
 goode	8		古德（姓）
 gooder	10	'ɡudə	n. 受人尊敬的人(或事)
@@ -4743,12 +4743,12 @@ goof	7	gu:f	n. 呆子, 傻瓜	vt. 弄糟	vi. 混, 打发时间, 出差错
 goof-proof	10	'ɡu:f,pru:f	vt. [美国口语]确保…不出(或少出)大错(或差错), 预防(某人)出错
 goof-up	10	'ɡu:fʌp	n. (因粗心大意、不负责任等)经常把事情搞糟的人[亦作 goofup]
 goofball	8		n. 催眠药片, 兴奋剂, 镇静剂, 神经失常的人, 怪人
-goofed	10	ɡu:ft	v. 弄糟( goof的过去式和过去分词 ); 混; 打发时间; 出大错
+goofed	7	ɡu:ft	v. 弄糟( goof的过去式和过去分词 ); 混; 打发时间; 出大错
 goofier	10	ˈɡu:fiə	a. 愚笨的, 傻瓜的( goofy的比较级 )
 goofiness	9		n. 愚笨
-goofing	10	ɡu:fɪŋ	v. 弄糟( goof的现在分词 ); 混; 打发时间; 出大错
+goofing	7	ɡu:fɪŋ	v. 弄糟( goof的现在分词 ); 混; 打发时间; 出大错
 goofproof	10	'ɡu:fpru:f	vt. <美><非正>使（某人）避免出大错
-goofs	10	ɡu:fs	n. 呆瓜( goof的名词复数 )	v. 弄糟( goof的第三人称单数 ); 混; 打发时间; 出大错
+goofs	7	ɡu:fs	n. 呆瓜( goof的名词复数 )	v. 弄糟( goof的第三人称单数 ); 混; 打发时间; 出大错
 goofus	10	'^u:fʌs	n. [音]谷弗斯管(类似萨克管,有25个指孔,每个指孔有簧片)
 goofy	6	'gu:fi	a. 愚笨的, 傻瓜的
 googles	10	ˈɡuːɡl	n. 【网】谷歌；【企】谷歌公司	v. 【网】用谷歌搜索	[网络] 丶谷歌；泳镜；潜水镜
@@ -4758,7 +4758,7 @@ googol	8	'^u:^ɔl	n. 巨大的数字
 googoo	10	'^u:^u:	[美][贬]政治改良派成员, 爱慕的, 色情的 googoo eyes 媚眼
 gooier	10	ˈɡu:iə	a. 胶粘的, 感伤的( gooey的比较级 )
 gook	8	'guk	n. 污物, 粘性物质, 畸形人, 亚洲佬(对韩、日等国人的轻蔑称呼)
-gooks	10	guːk; gʊk	n. 对韩国人, 日本人, 菲律宾人的蔑称
+gooks	8	guːk; gʊk	n. 对韩国人, 日本人, 菲律宾人的蔑称
 gooky	10	'^jki,'^u:-	a. <美俚>粘的,滑腻的,肮脏的
 goole	9		n. 古耳（英国一港市）
 gooly	9	'ɡu:li	n. （澳）小石块；睾丸
@@ -4769,7 +4769,7 @@ goondie	10	'^jndi	n. 澳洲原居民的小屋, 土人的小屋
 gooner	10	'ɡu:nər	n. 阿森纳的外号是gunner; 而gooner是对阿森纳球迷最正宗的称呼; 英国俚语; 所以说gunner代表阿森纳
 goonery	10	'^u:nәri	n. <俚>(英国)戆剧演员式的滑稽
 goongarrite	10	^u:n'^ærait	纤硫铋铅矿
-goons	10	ɡu:nz	n. 受雇暴徒, 呆子, 愚笨者( goon的复数形式 )
+goons	7	ɡu:nz	n. 受雇暴徒, 呆子, 愚笨者( goon的复数形式 )
 goony	10	'ɡu:ni	n. =gooney bird [亦作 gooney]
 goop	8	gu:p	n. 笨蛋, 无礼貌之人, 粘糊的东西
 gooper	10	guːp	n. [口语]愚蠢的人；傻瓜, 笨蛋；[口语]大老粗, 举止粗鲁的人
@@ -4788,7 +4788,7 @@ goose liver	4	ɡu:s ˈlivə	鹅肝
 goose step	4		正步, 鹅步
 goose-step	10	'^jsstep	n. 正步走, 正步	vi. 正步走
 goose-stepping	10	ɡu:s ˈstepiŋ	a. 正步走	v. 以正步走, 踢正步( goose-step的现在分词 )
-gooseberries	10	ˈgu:sˌberi:z	n. 醋栗( gooseberry的名词复数 ); 醋栗树丛; （陪伴年轻女人到交际场所的）女伴; 当电灯泡（夹在两个情侶之间的
+gooseberries	7	ˈgu:sˌberi:z	n. 醋栗( gooseberry的名词复数 ); 醋栗树丛; （陪伴年轻女人到交际场所的）女伴; 当电灯泡（夹在两个情侶之间的
 gooseberry	7	'gu:sbәri	n. 醋栗, 醋栗酒
 goosebump	10	g	n. 鸡皮疙瘩
 goosefish	10	'ɡu:sfiʃ	n. [鱼类]美洲鮟鱇 (Lophius americanus) [亦称作 angler, anglerfish
@@ -4827,30 +4827,30 @@ gordon	3	'^ɔ:dn	[计] 哥尔丹
 gordon bennett	4		n. 高登·班涅特
 gordonite	10	'^ɔ:dәn,ait	磷镁铝矿
 gore	7	gɒ:	n. 流出的血, 淤血, 三角形布	vt. 把...剪成楔形三角布, 缝以补裆, 刺伤, 抵
-gored	9	gɔ:d	v. （动物）用角撞伤, 用牙刺破( gore的过去式和过去分词 )
-gores	10	gɔ:z	n. （动物）用角撞伤, 用牙刺破( gore的名词复数 )	v. （动物）用角撞伤, 用牙刺破( gore的第三人称单数 )
+gored	7	gɔ:d	v. （动物）用角撞伤, 用牙刺破( gore的过去式和过去分词 )
+gores	7	gɔ:z	n. （动物）用角撞伤, 用牙刺破( gore的名词复数 )	v. （动物）用角撞伤, 用牙刺破( gore的第三人称单数 )
 gorevan	10	'^ɔ:rivәn	(伊朗)戈热万地毯
 gorge	5	gɒ:dʒ	n. 峡谷, 凹槽, 塞饱, 咽喉	vi. 狼吞虎咽	vt. 塞饱, 狼吞虎咽地吃
-gorged	10	gɔ:dʒd	v. （用食物把自己）塞饱, 填饱( gorge的过去式和过去分词 ); 作呕
+gorged	5	gɔ:dʒd	v. （用食物把自己）塞饱, 填饱( gorge的过去式和过去分词 ); 作呕
 gorgeous	4	'gɒ:dʒәs	a. 华丽的, 灿烂的
 gorgeously	8		adv. 华美地；辉煌地
 gorgeousness	9		n. 豪华；华丽
 gorgeret	10	'^ɔ:dʒәrit	(蜜蜂的)螫刺
-gorges	10	gɔ:dʒz	n. 山峡, 峡谷( gorge的名词复数 ); 咽喉	v. （用食物把自己）塞饱, 填饱( gorge的第三人称单数 ); 作呕
+gorges	5	gɔ:dʒz	n. 山峡, 峡谷( gorge的名词复数 ); 咽喉	v. （用食物把自己）塞饱, 填饱( gorge的第三人称单数 ); 作呕
 gorget	9	'gɒ:dʒit	n. 护喉甲胃, (妇女用)肩布, 项链	[医] 有槽导子
 gorgeyite	10	'^ɔ:dʒi,ait	斜水钙钾矾
-gorging	10	gɔ:dʒɪŋ	v. （用食物把自己）塞饱, 填饱( gorge的现在分词 ); 作呕
+gorging	5	gɔ:dʒɪŋ	v. （用食物把自己）塞饱, 填饱( gorge的现在分词 ); 作呕
 gorgon	9	'gɒ:gәn	n. 戈耳戈(三个蛇发女怪之一), 可怕的事情, 丑妇
 gorgonin	10	'^ɔ:^әnin	珊瑚硬蛋白
 gorgonize	10	'gɒ:gәnaiz	vt. 使变成石头, 使吓呆
 gorgonzola	8	.gɒ:gәn'zәulә	n. 戈尔根朱勒干酪
 gorgy	10	'^ɔ:dʒi	a. 多(山)峡的, 多峡谷的
-gorier	10	ˈgɔ:ri:ə	a. 沾满血污的, 充满暴力和血腥的( gory的比较级 )
+gorier	7	ˈgɔ:ri:ə	a. 沾满血污的, 充满暴力和血腥的( gory的比较级 )
 gorilla	5	gә'rilә	n. 大猩猩, 残暴的男人, 歹徒
-gorillas	10	ɡəˈriləz	n. 大猩猩( gorilla的复数形式 ); 暴徒, 打手
+gorillas	5	ɡəˈriləz	n. 大猩猩( gorilla的复数形式 ); 暴徒, 打手
 gorilloid	10	^ә'rilɔid	a. & n.似大猩猩的(动物)
 gorily	10	'^ɔ: rili	adv. 血淋淋地, 骇人听闻地, 残忍地
-goring	9		n. 戈林（德国纳粹党的二号人物, 希特勒指定的接班人）
+goring	7		n. 戈林（德国纳粹党的二号人物, 希特勒指定的接班人）
 gorite	10	'^ɔ:rait	脱氢松香的一种
 gork	10	^ɔ:k	n. 植物人
 gorky	9		n. (Gorky)人名；(俄)高尔基	高尔基
@@ -4862,10 +4862,10 @@ gormand	10	'^ɔ:mәnd	n. 美食者
 gormander	10	'ɡɔːmənd	n. =gourmand
 gormandism	10	'ɡɔ:məndizəm	n. =gourmandism
 gormandize	8	'gɒ:mәndaiz	v. 狼吞虎咽	n. 讲究饮食, 大吃大喝
-gormandized	10	ˈgɔ:mənˌdaɪzd	v. 大吃大喝( gormandize的过去式和过去分词 )
+gormandized	8	ˈgɔ:mənˌdaɪzd	v. 大吃大喝( gormandize的过去式和过去分词 )
 gormandizer	10	'gɒ:mәndaizә	n. 老饕, 狼吞虎咽的人
-gormandizes	10	ˈgɔ:mənˌdaɪziz	v. 大吃大喝( gormandize的第三人称单数 )
-gormandizing	10	ˈgɔ:mənˌdaɪzɪŋ	v. 大吃大喝( gormandize的现在分词 )
+gormandizes	8	ˈgɔ:mənˌdaɪziz	v. 大吃大喝( gormandize的第三人称单数 )
+gormandizing	8	ˈgɔ:mənˌdaɪzɪŋ	v. 大吃大喝( gormandize的现在分词 )
 gormless	8	'gɒ:mlis	a. 笨头笨脑的
 gormley	9		n. (Gormley)人名；(英)戈姆利
 gorp	9	^ɔ:p	n. <美>(由干果、坚果仁等拌成的)高能量小吃食品
@@ -4885,14 +4885,14 @@ goshenite	10	'^әuʃә,nait	透绿柱石
 goshpeck	10	'^әuʃpek	戈什佩克羊绒织物
 goslarite	10	'^әuslɔrait	皓矾
 gosling	8	'gɒzliŋ	n. 小鹅, 年轻无知的人
-goslings	10	'ɡɒzlɪŋz	n. 小鹅( gosling的复数形式 ); 愚蠢而无经验的人
+goslings	8	'ɡɒzlɪŋz	n. 小鹅( gosling的复数形式 ); 愚蠢而无经验的人
 gosmore	10	'ɡɔsmɔ:	n. =cat's-ear
 gospel	4	'gɒspәl	n. 福音, 信仰, 真理
 gospel music	4	ˈɡɔspəl ˈmju:zik	n. 福音音乐（美国黑人的一种宗教音乐）
 gospel truth	4		福音书中的真理; 绝对真理；无可置疑的事物
 gospeler	10	'^ɔspәlә	n. <美>传福音的人, 诵读福音书的人
 gospeller	10	'^ɔspәlә	n. 传福音者, 传道师
-gospels	10	ˈɡɔspəlz	n. 真理( gospel的复数形式 ); 福音音乐; <新约>四福音书; 原则
+gospels	4	ˈɡɔspəlz	n. 真理( gospel的复数形式 ); 福音音乐; <新约>四福音书; 原则
 gospodin	10	^ɔspa'dʒin	<俄>n.先生(相当于Mr. 或 mister)
 gosport	8	'^ɔspɔ:t	n. (飞机座舱间的)通话软管
 goss	9	^ɔs	a. (瓷器)用戈斯氏瓷料制的
@@ -4904,12 +4904,12 @@ gosseletite	10	^ɔ'seli,tait	锰红柱石
 gossip	4	'gɒsip	n. 闲聊, 随笔, 流言, 爱讲闲话的人	vi. 说闲话, 闲聊
 gossip column	4	ˈɡɔsip ˈkɔləm	n. 报纸上的随笔专栏
 gossiped	10	'gɒsɪp	n. 小道传闻；随笔；爱说长道短的人	vi. 闲聊；传播流言蜚语
-gossiping	9		n. 流言蜚语；闲聊
+gossiping	4		n. 流言蜚语；闲聊
 gossipist	10	'^ɔsipist	n. 闲话栏作者
 gossipmonger	10	'gɒsipmʌŋgә	n. 爱说闲话的人
 gossipmongering	10	'ɡɒsɪp,mʌŋɡə	n. 散布流言蜚语者；搬弄是非者；特别爱闲聊的人
 gossipry	10	'ɡɒsɪprɪ	n. 闲谈；闲聊；流言蜚语; [总称]传播流言蜚语的人, 说长道短的人
-gossips	10	ˈɡɔsips	n. 流言( gossip的名词复数 ); 闲谈; 爱拨弄是非的人; 八卦
+gossips	4	ˈɡɔsips	n. 流言( gossip的名词复数 ); 闲谈; 爱拨弄是非的人; 八卦
 gossipy	8	'gɒsipi	a. 喜饶舌的, 漫谈式的
 gossoon	10	^ɔ'su:n	n. <爱尔兰>少年, 小伙子
 gossypii	10	'^ɔsipi:	棉(花)
@@ -4919,7 +4919,7 @@ gossypitol	10	^ә'sipitɔl	棉子皮醇
 gossypitone	10	^ә'sipitәun	棉子皮酮
 gossyplure	10	'^ɔsip,ljә(r)	n. 棉红铃虫性诱剂
 gossypoid	10	'^ɔsipɔid	棉根皮素
-got	9	gɒt	get的过去式和过去分词	[化] 谷草转氨酶; 谷氨酸草酰乙酸转氨酶
+got	1	gɒt	get的过去式和过去分词	[化] 谷草转氨酶; 谷氨酸草酰乙酸转氨酶
 got-up	10	'^ɔtʌp	a. 修饰的, 打扮的, 矫揉造作的
 gotch	10	'^ɔtʃ	大鼓腹陶壶[罐]
 gotcha	8	'^ɔtʃә	<口>=(I have)got you
@@ -4941,7 +4941,7 @@ gothicizing	10	'ɡɔθisaiz	vt. 使成为哥特式；使外表具中世纪特征
 gothickry	10	'^ɔpikri	n. <英>(文学的)哥特式主题,哥特式氛围(指神秘恐怖、凄凉衰败)
 gothish	10	'^ɔθiʃ	a. 野蛮的, 粗野的
 gothite	10	'^әutait	(=goethite)针铁矿
-goths	10	'ɡɒθs	煤的突出
+goths	8	'ɡɒθs	煤的突出
 gotobed	8		[人名] 戈特贝德
 gott	9		n. (Gott)人名；(英、俄)戈特
 gotta	10	'^ɔtә	必须, 有, 拥有
@@ -4955,15 +4955,15 @@ gouache	7	ɡu'ɑ:ʃ	n. 树胶水彩画；水粉画；水粉颜料
 goudron	10	'^әudrәn	焦油, 沥青 goudronhighway 沥青路
 gouge	6	gaudʒ	n. 圆凿, 用圆凿凿成的槽, 挖, 掘	vt. 用圆凿削, 挖出, 欺骗
 gougebit	10	'^audʒbit	套式扩孔钻头, 空心钻头, 槽钻头
-gouged	9	gaʊdʒd	v. 凿( gouge的过去式和过去分词 ); 乱要价; （在…中）抠出…; 挖出…
+gouged	6	gaʊdʒd	v. 凿( gouge的过去式和过去分词 ); 乱要价; （在…中）抠出…; 挖出…
 gouger	10	ˈɡaudʒə	n. <爱尔兰>小流氓; 掠夺式采矿者
-gouges	10	gaʊdʒz	n. 凿( gouge的名词复数 ); 乱要价; （在…中）抠出…; 挖出…	v. 凿( gouge的第三人称单数 ); 乱要价; （在…中）抠出…; 挖出…
+gouges	6	gaʊdʒz	n. 凿( gouge的名词复数 ); 乱要价; （在…中）抠出…; 挖出…	v. 凿( gouge的第三人称单数 ); 乱要价; （在…中）抠出…; 挖出…
 gough	7	^ɔf	高夫(姓氏)
-gouging	9	'^audʒiŋ	[机] 熔刮
+gouging	6	'^audʒiŋ	[机] 熔刮
 goujon	10	'ɡu:dʒən	n. 扁头鲶鱼（等于flathead catfish）
 goulash	8	'gu:læʃ	n. 菜炖牛肉
 gould	4		n. 古尔德（姓氏）
-goulding	8		古尔丁（人名）
+goulding	4		古尔丁（人名）
 goumier	10	^u:'mjei	n. 参加北非士兵小分队的北非人
 goup	10	^u:p	n. <美俚>粘稠液体(如巧克力糖浆)
 gourami	10	'^urәmi, ^u'rɑ:mi	丝足鱼, 吻口鱼(产于东南亚)
@@ -4971,16 +4971,16 @@ gourbi	10	'^u:әrbi	n. (北非的)帐篷, 简陋的住处
 gourd	6	guәd	n. 葫芦
 gourde	10	guәd	n. 古德(海地货币单位)	[经] 古德
 gourdful	10	'^jәdfjl	n. 一葫芦的量
-gourds	10	gɔ:dz	n. 葫芦( gourd的复数形式 )
+gourds	6	gɔ:dz	n. 葫芦( gourd的复数形式 )	n. 葫芦
 gourdshaped	10	'^jәdʃeipt	a. 葫芦状的
 gourmand	8	'guәmәnd	n. 美食家
 gourmandise	10	^uәmә:n'di:z	n. 暴食, 暴饮, 贪吃
 gourmandism	10	'guәmәndizm	n. 美食主义, 贪吃, 暴食
 gourmandize	10	'ɡuəməndaiz	n. , vt., vi. -dized,-dizing [主美国英语] =gourmandise
-gourmands	10	gʊəˈmɑ:ndz	n. 喜欢吃喝的人, 贪吃的人( gourmand的复数形式 ); 美食主义
+gourmands	8	gʊəˈmɑ:ndz	n. 喜欢吃喝的人, 贪吃的人( gourmand的复数形式 ); 美食主义
 gourment	10	ˈgʊəmənt	n. 美食家	[网络] 关於味蕾的小确幸；台湾美食天堂特辑；美味佳肴
 gourmet	5	'guәmei	n. 美食家
-gourmets	10	gʊəˈmeɪz	n. 讲究吃喝的人, 美食家( gourmet的复数形式 )
+gourmets	5	gʊəˈmeɪz	n. 讲究吃喝的人, 美食家( gourmet的复数形式 )
 gout	7	gaut	n. 味, 趣味, 嗜好, 痛风, 麦秆病, 一滴, 一团	[医] 痛风
 goutwater	10	'^aut,wɔ:tә	含硫化氢的矿水
 gouty	10	'gauti	a. 痛风的, 患了痛风的, 易患痛风的	[医] 痛风的
@@ -4988,12 +4988,12 @@ govan	8		戈万（人名）
 govern	3	'gʌvәn	v. 统治, 支配, 管理
 governable	9	'gʌvәnәbl	a. 可统治的, 可支配的, 可控制的	[法] 可统治的, 可控制的
 governance	4	'gʌvәnәns	n. 统治, 统辖, 管理	[法] 统治, 管理, 支配
-governed	9	ˈɡʌvənd	v. 统治( govern的过去式和过去分词 ); 管理; 治理; 支配（词或短语的形式或用法）
+governed	3	ˈɡʌvənd	v. 统治( govern的过去式和过去分词 ); 管理; 治理; 支配（词或短语的形式或用法）
 governess	7	'gʌvәnis	n. 女家庭教师
-governesses	10	ˈgʌvənɪsiz	n. 女家庭教师( governess的复数形式 )
+governesses	7	ˈgʌvənɪsiz	n. 女家庭教师( governess的复数形式 )
 governessy	10	'^ʌvәnisi	a. 家庭女教师似的,古板的,一本正经的,大惊小怪的
-governing	4	'^ʌvәniŋ	[计] 调节, 控制
-governing body	4	ˈɡʌvəniŋ ˈbɔdi	主管团体
+governing	3	'^ʌvәniŋ	[计] 调节, 控制
+governing body	3	ˈɡʌvəniŋ ˈbɔdi	主管团体
 government	1	'gʌvәnmәnt	n. 政府, 内阁	[经] 政府, 政治, 政体
 government body	1		政府机构
 government budget	2		政府预算
@@ -5006,13 +5006,13 @@ governmentalist	10	,ɡʌvən'mentəlɪst	n. 政府至上主义者
 governmentalize	10	,^ʌvən'mentəlaiz	vt.使受政府管理
 governmentally	9		adv. governmental的变形
 governmentese	10	,^ʌvәnmen'ti:z	n. 官腔,官话
-governments	8		n. 政权；政府；可转让政府证券（government的复数）
+governments	1		n. 政权；政府；可转让政府证券（government的复数）
 governor	2	'gʌvәnә	n. (美)州长, (英)总督, 统治者, 管理者, 理事	[医] 节制器, 调节器
 governor general	2		（大英帝国国协内独立国家或殖民地等的）总督
 governorate	9	'ɡʌvnɔ:reɪt	n. 省
-governors	10	ˈɡʌvənəz	n. 主管( governor的复数形式 ); 理事; （美国的）州长; （学校、学院、医院等机构的）董事
+governors	2	ˈɡʌvənəz	n. 主管( governor的复数形式 ); 理事; （美国的）州长; （学校、学院、医院等机构的）董事
 governorship	7	'^ʌvənәʃip	n. 统治者的职位/任期
-governs	10	ˈɡʌvənz	v. 统治( govern的第三人称单数 ); 管理; 治理; 支配（词或短语的形式或用法）
+governs	3	ˈɡʌvənz	v. 统治( govern的第三人称单数 ); 管理; 治理; 支配（词或短语的形式或用法）
 gow	8	ɡau	n. 麻醉品（鸦片之类）
 gowan	10	'gauәn	n. 雏菊
 gowany	10	'ɡaʊənɪ	a. [苏格兰和英格兰北部英语] =gowaned
@@ -5020,8 +5020,8 @@ gowd	10	ɡaʊd	n. [苏格兰英语] =gold
 gower	5	^ɔә	高尔半岛[英国威尔士南部]
 gowk	10	gauk	n. 杜鹃鸟, 呆子
 gown	4	gaun	n. 睡衣, 法衣, 大学全体师生	vt. 使穿睡衣
-gowned	9	gaʊnd	vt.&vi. 穿长袍（gown的过去式与过去分词形式）
-gowns	10	ɡaunz	n. （法官、英国律师、大学学生在特别仪式上穿的）长袍( gown的名词复数 ); 女长服; （尤指在医院穿的）罩衣; 宽松长外
+gowned	4	gaʊnd	vt.&vi. 穿长袍（gown的过去式与过去分词形式）
+gowns	4	ɡaunz	n. （法官、英国律师、大学学生在特别仪式上穿的）长袍( gown的名词复数 ); 女长服; （尤指在医院穿的）罩衣; 宽松长外
 gownsman	10	'gaunzmәn	n. 可穿长袍表示其职位者(如法官律师等)	[法] 穿长袍式外衣的人
 gowrie	9		n. (Gowrie)人名；(英)高里
 gowster	10	'^austә	n. 吸大麻的人, 吸毒品者
@@ -5060,7 +5060,7 @@ grab session	2		非正式讨论会,漫谈会
 grab-and-go	10	ɡræb ænd ɡəu	adj. 随时取用的
 grab-bag	10	ɡræb bæɡ	n. 摸彩袋; 通常指女士随身带的一种小包
 grabber	8	'græbә	n. 贪心者, 强夺者, 强取者	[计] 爪钩
-grabbing	9		v. 抓；夺走；强烈吸引（grab的ing形式）
+grabbing	2		v. 抓；夺走；强烈吸引（grab的ing形式）
 grabble	10	'græbl	vi. 搜索, 爬	vt. 抓住
 grabbled	10	ˈɡræbld	v. 搜索( grabble的过去式和过去分词 ); 匍匐搜索; 爬; 夺取
 grabbling	10	ˈɡræblɪŋ	v. 搜索( grabble的现在分词 ); 匍匐搜索; 爬; 夺取
@@ -5097,9 +5097,9 @@ gradating	10	ɡrəˈdeitɪŋ	v. （使）逐渐转化, 顺次排列( gradate的�
 gradation	7	grei'deiʃәn	n. 逐渐变化, 分等级, 阶级, 顺序	[电] 阶度
 gradational	10	grei'deiʃәnl	a. 有等级的, 渐次的
 gradationally	10	grәˊdeiʃәnәli	adv. 有等级[阶级] 地
-gradations	10	ɡrəˈdeiʃənz	n. （从一事物到另一事物的）渐变( gradation的复数形式 ); （事物划分的）阶段; 等级; 刻度
+gradations	7	ɡrəˈdeiʃənz	n. （从一事物到另一事物的）渐变( gradation的复数形式 ); （事物划分的）阶段; 等级; 刻度
 grade	2	greid	n. 等级, 年级, 阶段, 成绩, 程度, 坡度, 斜坡	vt. 分等, 分级, 评分	vi. 属于某等级, 逐渐变化
-grade crossing	4	ɡreid ˈkrɔsiŋ	n. 平面交叉, 平交道
+grade crossing	2	ɡreid ˈkrɔsiŋ	n. 平面交叉, 平交道
 grade inflation	3		分数贬值；分数通胀(指因评分过高, 导致得高分者激增而使教学质量下降)；(为提高质量的)标准改变
 grade point	2	ɡreid pɔint	坡度点
 grade point average	2	ɡreid pɔint ˈævəridʒ	年级平均成绩，平均积分点
@@ -5110,16 +5110,16 @@ grade up	2	ɡreid ʌp	上坡
 grade-schooler	10	'ɡreid,sku:lə	n. 小学生
 gradeability	10	,^reidә'bilәti	n. (机动车辆的)爬坡能力
 gradebuilder	10	'^reid,bildә	推拉推土机, 整坡机
-graded	7	'ɡreidid	a. 分等级的；按年级分的
+graded	2	'ɡreidid	a. 分等级的；按年级分的
 gradeless	10	'ɡreɪdlɪs	a. 无坡度的
 gradely	10	'^reidli	a. 极好的, 真正的, 恰当的, 好看的, 漂亮的, 十足的
 grademark	10	'^reidmɑ:k	n. (木材等上的)货品质量等级标记
 grader	5	'^reidә	n. 把东西分类别的人/机器, 平路机, 推土机
 gradient	5	'greidiәnt	n. 倾斜度, 梯度, 坡度, 斜率	a. 渐升的, 渐降的, 步行的
 gradienter	10	'greidiәntә	n. 测斜仪, 倾料计
-gradients	10	ˈgreɪdi:ənts	n. 道路的斜度( gradient的复数形式 ); 坡度; 变化程度; （温度、压力等的）变化率
+gradients	5	ˈgreɪdi:ənts	n. 道路的斜度( gradient的复数形式 ); 坡度; 变化程度; （温度、压力等的）变化率
 gradin	10	'greidin	n. 梯级, 架子
-grading	6	'^reidiŋ	[经] 分级, 归类
+grading	2	'^reidiŋ	[经] 分级, 归类
 gradiomanometer	10	,^reidiәmә'nɔmitә	压差密度计
 gradual	4	'grædʒuәl	a. 逐渐的, 渐增的	n. 弥撒升阶圣歌
 gradualism	8	'^rædʒuәlizәm	n. 渐进主义
@@ -5134,12 +5134,12 @@ graduate from	3		从...毕业
 graduate into	3		渐渐变为
 graduate school	3		研究生院
 graduate student	3		研究生
-graduated	7		a. 毕业了的, 分等级的, 分度的, 刻度的	[医] 有刻度的
-graduates	8	ˈɡrædjuits	n. <美>毕业生( graduate的名词复数 ); <英>大学毕业生; （已经取得学士学位正在攻读高级学位的）研究生; 量筒	v. 渐变( graduate的第三人称单数 ); 渐渐变为（与into连用）; 渐渐消逝（与away连用）; 取得资格（与as
+graduated	3		a. 毕业了的, 分等级的, 分度的, 刻度的	[医] 有刻度的
+graduates	3	ˈɡrædjuits	n. <美>毕业生( graduate的名词复数 ); <英>大学毕业生; （已经取得学士学位正在攻读高级学位的）研究生; 量筒	v. 渐变( graduate的第三人称单数 ); 渐渐变为（与into连用）; 渐渐消逝（与away连用）; 取得资格（与as
 graduateship	10	ɡ'rædʒʊətʃɪp	研究生联谊会
-graduating	10	ˈɡrædjuitɪŋ	v. 渐变( graduate的现在分词 ); 渐渐变为（与into连用）; 渐渐消逝（与away连用）; 取得资格（与as连用
+graduating	3	ˈɡrædjuitɪŋ	v. 渐变( graduate的现在分词 ); 渐渐变为（与into连用）; 渐渐消逝（与away连用）; 取得资格（与as连用
 graduation	4	.grædʒu'eiʃәn	n. 毕业, 得学位, 分划, 刻度, 分等级	[医] 刻度, 分度, 毕业
-graduations	10	ˈgrædʒu:ˈeɪʃənz	n. 毕业, 毕业典礼( graduation的复数形式 )
+graduations	4	ˈgrædʒu:ˈeɪʃənz	n. 毕业, 毕业典礼( graduation的复数形式 )
 graduator	10	'grædʒueitә	n. 分度器, 刻度员
 gradus	10	'greidәs	n. 韵律典, 练习曲集	[法] 亲等
 grady	9		n. 格雷迪（男子名）
@@ -5149,15 +5149,15 @@ graff	10	^rɑ:f	n. 壕, 沟；河渠
 graffiti	5		n. 墙上乱写乱画的东西
 graffitist	10	^rә'fi:tist	(在公共场所的墙壁等处)乱涂乱写者
 graffito	9	grә'fi:tәu	n. 乱画, 粗糙雕刻
-grafs	10	ɡrɑ:f	n. [德语](德国、奥地利、瑞典的)伯爵(相当于英国的earl)
+grafs	8	ɡrɑ:f	n. [德语](德国、奥地利、瑞典的)伯爵(相当于英国的earl)
 graft	6	grɑ:ft	n. 嫁接, 贪污	v. 嫁接, 移植, 贪污
 graftage	10	'^rɑ:ftidʒ	接枝法
-grafted	9	ɡrɑ:ftid	v. <农>移植( graft的过去式和过去分词 ); 嫁接; 使（思想、制度等）成为（…的一部份）; 植根
+grafted	6	ɡrɑ:ftid	v. <农>移植( graft的过去式和过去分词 ); 嫁接; 使（思想、制度等）成为（…的一部份）; 植根
 grafter	10	'grɑ:ftә	n. 嫁接的人, 收贿者, 贪污者	[法] 贪污分子, 受贿者, 骗子
-grafting	7	'^rɑ:ftiŋ	n. 嫁接法, 移植法	[医] 移植[术], 嫁接
+grafting	6	'^rɑ:ftiŋ	n. 嫁接法, 移植法	[医] 移植[术], 嫁接
 grafton	7		n. 格拉夫顿（位于澳大利亚新南威尔士州北部）
 graftonite	10	'^ræftә,nait	钙磷铁锰矿
-grafts	10	ɡrɑ:fts	n. <医>移植( graft的名词复数 ); 行贿; <农>接穗; 行贿得到的利益	v. <农>移植( graft的第三人称单数 ); 嫁接; 使（思想、制度等）成为（…的一部份）; 植根
+grafts	6	ɡrɑ:fts	n. <医>移植( graft的名词复数 ); 行贿; <农>接穗; 行贿得到的利益	v. <农>移植( graft的第三人称单数 ); 嫁接; 使（思想、制度等）成为（…的一部份）; 植根
 graham	3	'ɡreiәm	a. 全麦的；粗面粉的；全麦粉制成的
 graham cracker	5	ˈgreɪəm krækə(r)	全麦饼干
 graham land	3		格雷厄姆地（南极半岛北部英国南极领地一部分）
@@ -5169,14 +5169,14 @@ grain bin	4		谷桶,谷仓
 grain coast	3		谷物海岸（非洲西部利比里亚的帕尔马斯角至塞拉利昂之间的海岸, 又称胡椒海岸）
 grain field	3	ɡrein fi:ld	种粮食的田
 graine	10	^rein	蚕卵, 蚕种
-grained	9	greind	a. 有木纹的, 漆成花纹的, 去毛的
+grained	3	greind	a. 有木纹的, 漆成花纹的, 去毛的
 grainer	10	'^reinә	n. 刮毛刀, 脱毛器, 鞣皮剂, 漆木纹/画木纹(者)
 grainfield	10	'greinfi:ld	n. 粮田
 grainger	8		n. (Grainger)人名；(英)格兰杰
 graininess	9	'greininis	n. 粒状的, 多粒的, 木纹状的	[医] 微粒状态(胶片乳膜不匀象)
-graining	10	'greiniŋ	n. 漆纹理, 漆成纹理的方法	[化] 析开
+graining	3	'greiniŋ	n. 漆纹理, 漆成纹理的方法	[化] 析开
 grainne	7		n. (Grainne)人名；(英)格兰妮
-grains	10	^reinz	n. 双齿/多齿鱼叉	[化] 糟; 酒糟
+grains	3	^reinz	n. 双齿/多齿鱼叉	[化] 糟; 酒糟
 grainsick	10	'^reinsik	n. & adj.[兽医](牛)瘤胃积食(的)
 grainstone	10	ɡ'reɪnstəʊn	粒状灰岩
 grainy	6	'greini	a. 有纹理的, 粒状的, 多粒的, 木纹状的
@@ -5216,9 +5216,9 @@ grammar nazi	4		执着纠正他人语法或拼写错误的人
 grammar of politics	3		政治要义学
 grammar school	3		(美)小学或初级中学, (英)文法学校
 grammarian	8	grә'mєәriәn	n. 语法家, 语法教师
-grammarians	10	ɡvəˈmɛəriənz	n. 文法家, 文法教师, 文法学者( grammarian的复数形式 )
+grammarians	8	ɡvəˈmɛəriənz	n. 文法家, 文法教师, 文法学者( grammarian的复数形式 )
 grammarless	10	'ɡræməlɪs	a. 无语法形式的；不符合语法规则的
-grammars	10	ˈɡræməz	n. 语法( grammar的复数形式 ); 语法书; 语法学; （人的）语言知识及运用能力
+grammars	3	ˈɡræməz	n. 语法( grammar的复数形式 ); 语法书; 语法学; （人的）语言知识及运用能力
 grammatical	4	grә'mætikl	a. 语法的, 合乎语法的	[法] 语法上的, 符合语法规则的, 文法上的
 grammatical category	4	grəˈmætɪkəl ˈkætiɡəri	语法范畴
 grammatical construction	4		语法结构
@@ -5241,7 +5241,7 @@ grammol	10	'^ræ,mәul	克分子
 grammy	6	'græmi	n. 格兰密唱片奖
 gramophile	10	'^ræmәfail	n. 唱片迷
 gramophone	6	'græmәfәun	n. 留声机
-gramophones	10	ˈgræməˌfəʊnz	n. 留声机( gramophone的复数形式 )
+gramophones	6	ˈgræməˌfəʊnz	n. 留声机( gramophone的复数形式 )
 gramp	10	^ræmp	[复]n.<口>[用作单]爷爷,外公,老爷子
 grampa	8		[计]= GRAphical Manipulating PAckage,图解处理程序包
 grampian	6	'^ræmpiәn	格兰扁区[英国苏格兰行政区名]
@@ -5254,7 +5254,7 @@ grana	10	'ɡrænә. 'ɡreinә	n. 基粒（granum的复数形式）
 granada	5	^rɑ:'nɑ:dɑ:	格兰纳达薄呢
 granadero	10	,^rɑ:nɑ:'ðeirәj	n. (墨西哥的)防暴队员
 granadilla	10	.grænә'dilә	n. 鸡蛋果, 大果西番莲
-granaries	10	ˈgrænəri:z	n. 谷仓, 粮仓( granary的名词复数 )
+granaries	8	ˈgrænəri:z	n. 谷仓, 粮仓( granary的名词复数 )
 granary	8	'grænәri	n. 谷仓, 谷物仓, 主要来源, 主要贮藏所
 granatal	10	,^rә'neitәl	石榴皮醛
 granatanine	10	^ræ'nɑ:tәni:n	石榴皮单宁
@@ -5295,7 +5295,7 @@ grand-ducal	10	grænd'dju:kl	a. 大公的, 女大公的, 大公夫人的
 grand-scale	10	'^rænd'skeil	a. 大规模的, 盛大的
 grandad	6	'^rændæd	n. 爷爷, 老太爷, 外公
 grandaddy	9	ɡ'rændædɪ	n. <非正>祖师爷, 老祖宗； 爷爷, 祖父
-grandads	10	ˈɡrændædz	n. 爷爷( grandad的复数形式 )
+grandads	6	ˈɡrændædz	n. 爷爷( grandad的复数形式 )	n. 爷爷, 老太爷, 外公
 grandam	10	'^rændæm	n. 祖母, 老太婆
 grandaunt	10	'grændænt	n. 叔祖母, 伯祖母, 舅婆, 姑婆
 grandbaby	9	'^rænd,beibi	n. 小孙儿, 小孙女儿
@@ -5304,17 +5304,17 @@ grandchildren	5	.tʃildrәn	n. 孙子, 孙辈
 granddad	6		爷爷, 老太爷, 外公
 granddaddy	7	ˈgrændædi	n. <非正>祖师爷, 老祖宗； 爷爷, 祖父
 granddaughter	5	'^rændɔ:tә(r)	n. 孙女, 外孙女
-granddaughters	10	ˈgrænˌdɔ:təz	n. （外）孙女( granddaughter的复数形式 )
+granddaughters	5	ˈgrænˌdɔ:təz	n. （外）孙女( granddaughter的复数形式 )
 grande	7	^rɑ:nd	a. 重大的, 显要的
 grandee	8	græn'di:	n. 大公, 显贵之人
-grandees	10	ɡrænˈdi:z	n. 贵族, 大公, 显贵者( grandee的复数形式 )
+grandees	8	ɡrænˈdi:z	n. 贵族, 大公, 显贵者( grandee的复数形式 )
 grandeur	5	'grændʒә	n. 庄严, 伟大, 壮丽
 grandfather	3	'grændfɑ:ðә	n. 祖父, 始祖	[电] 原始资料组
 grandfather clause	3	ˈɡrændˌfɑ:ðə klɔ:z	保留条款, 不追索条款
 grandfather clock	3	ˈɡrændˌfɑ:ðə klɔk	n. 有摆的落地大座钟
 grandfathered	9		a. 祖父级的	v. 给…特权；不受新法律规定的约束（grandfather的过去分词）
 grandfatherly	8	'^rænd,fɑ:ðәli	a. 老祖父的, 慈祥的, 老祖父似的
-grandfathers	10	ˈɡrændˌfɑ:ðəz	n. （外）祖父( grandfather的复数形式 )
+grandfathers	3	ˈɡrændˌfɑ:ðəz	n. （外）祖父( grandfather的复数形式 )
 grandidentatus	10	,^rændi'dentәtәs	巨牙者
 grandidierite	10	,^rændi'diә,rait	复合矿(硅硼镁铝矿)
 grandiflora	10	ɡræn'daɪflɔ:rə	大花蔷薇；开大花的植物
@@ -5330,12 +5330,12 @@ grandly	7	'grændli	adv. 宏伟地, 盛大地
 grandma	5	'grændmɑ:	n. 奶奶, 外婆
 grandmama	8	'^rændmә,mɑ:	n. 奶奶, 外祖母
 grandmamma	10	'^rændmә,mɑ:	n. 奶奶, 外婆
-grandmas	10	ˈɡrænmɑ:z	n. <非正>奶奶, 外婆( grandma的复数形式 )
+grandmas	5	ˈɡrænmɑ:z	n. <非正>奶奶, 外婆( grandma的复数形式 )
 grandmaster	8	ɡ'rændm'ɑ:stə	大师（最高棋手等的称号）
 grandmother	3	'grændmʌðә	n. 祖母, 女祖先
 grandmother clock	3		小型落地摆钟
 grandmotherly	8	'^rænd,mʌðәli	a. 老祖母的, 唠叨的, 溺爱的, 慈祥的, 老祖母似的
-grandmothers	10	ˈɡrændˌmʌðəz	n. （外）祖母( grandmother的复数形式 )
+grandmothers	3	ˈɡrændˌmʌðəz	n. （外）祖母( grandmother的复数形式 )
 grandnephew	9	'^rænd,nevju:;-,nefju:	n. 侄孙, 甥外孙, 甥孙, 侄外孙
 grandness	9	'grændnis	n. 宏伟, 壮大, 伟大
 grandniece	9	'grændni:s	n. 侄孙女, 侄外孙女
@@ -5344,16 +5344,16 @@ grandpa	6	'^rænpɑ:, '^rændpɑ:	爷爷, 老太爷, 外公
 grandpappy	10	'ɡrænd'pæpɪ	n. [方言、口语] =grandfather [亦作 grandpap]
 grandparent	4	'grændperәnt	n. 祖父母
 grandparental	10	,ɡrændpə'rentəl	a. (外)祖父的；(外)祖母的；(外)祖父母的
-grandparents	8		n. 外祖父母；祖父母（grandparent的复数）
-grandpas	10	ˈɡrænpɑ:z	n. <非正>爷爷, 外公, 老太爷( grandpa的复数形式 )
-grands	9	ɡrændz	n. 一千美元, 一千英镑( grand的名词复数 )
+grandparents	4		n. 外祖父母；祖父母（grandparent的复数）
+grandpas	6	ˈɡrænpɑ:z	n. <非正>爷爷, 外公, 老太爷( grandpa的复数形式 )
+grands	2	ɡrændz	n. 一千美元, 一千英镑( grand的名词复数 )
 grandsire	10	'grændsaiә	n. 祖父, 祖先
 grandson	4	'grændsʌn	n. 孙子, 外孙
-grandsons	10	ˈgrændˌsʌnz	n. （外）孙( grandson的复数形式 )
+grandsons	4	ˈgrændˌsʌnz	n. （外）孙( grandson的复数形式 )	n. 孙子, 外孙
 grandstand	7	'grændstænd	n. 正面看台, 观众
 grandstander	10	ɡ'rænstændər	卖弄技巧的运动员
-grandstanding	8	ˈgrænstændɪŋ	n. 哗众取宠；作秀
-grandstands	10	ˈgrændˌstændz	n. （运动场等的）看台( grandstand的名词复数 )
+grandstanding	7	ˈgrænstændɪŋ	n. 哗众取宠；作秀
+grandstands	7	ˈgrændˌstændz	n. （运动场等的）看台( grandstand的名词复数 )
 granduncle	10	'grændʌŋkl	n. 伯祖, 叔祖
 granegillin	10	^ræ'nedʒilin	谷霉菌素
 grange	5	'greindʒ	n. 农庄, 田庄
@@ -5362,7 +5362,7 @@ granger	9	'greindʒә	n. 农夫, 农民
 grangerise	10	'^reindʒәraiz	vt.<主英>=grangerize
 grangerism	10	'^reindʒәrizәm	转载别本书上的插图
 grangerize	10	'^reindʒәraiz	v. 插入, 剪插图
-granges	10	ɡreindʒz	n. 农庄( grange的复数形式 )
+granges	5	ɡreindʒz	n. 农庄( grange的复数形式 )	n. 农庄, 田庄
 grangesite	10	'^rændʒi,sait	锰铁绿泥石
 graniferous	10	grә'nifәrәs	a. 生谷粒的, , 具谷粒的
 graniferus	10	^ræ'nifәrәs	单子叶植物
@@ -5372,7 +5372,7 @@ granita	9	^ræ'ni:tә	n. 格兰尼它冰糕(一种意大利的粗制冰糕)
 granite	4	'grænit	n. 花岗岩	[化] 花岗岩
 granite peak	4		n. 格拉尼特峰
 granitelle	10	'^rænitl	一种用于 建筑的灰色花岗岩
-granites	10	ɡ'rænɪts	n. 花岗岩, 花岗石( granite的复数形式 )
+granites	4	ɡ'rænɪts	n. 花岗岩, 花岗石( granite的复数形式 )
 graniteware	10	'grænitwєә	n. 花岗石纹的法琅铁器, 花岗石花纹的陶器
 granitic	9	græ'nitik	a. 花岗石的, 由花岗岩形成的
 granitification	10	ɡrænɪtɪfɪ'keɪʃn	花岗岩化作用
@@ -5382,7 +5382,7 @@ granitoid	10	'^rænitɔid	a. 似花岗岩的,具花岗岩结构的
 granivore	10	'^rænivɔ:(r)	n. 食谷(或种子)动物
 granivorous	10	grә'nivәrәs	a. 食谷类的
 grannie	9	'^ræni	n. 奶奶, 老奶奶, 老婆婆, 外婆, 婆婆妈妈的人, 唠叨挑剔的人, 接生婆
-grannies	10	ˈgræni:z	n. 奶奶, 外婆, 老奶奶( granny的复数形式 )
+grannies	5	ˈgræni:z	n. 奶奶, 外婆, 老奶奶( granny的复数形式 )
 granny	5	'^ræni	n. 奶奶, 老奶奶, 老婆婆, 外婆, 婆婆妈妈的人, 唠叨挑剔的人, 接生婆
 granny dress	5	ˈgræni: dres	长及踝部的宽大女服
 granny flat	5	ˈgræni: flæt	n. （住宅中的）老奶奶套间
@@ -5404,13 +5404,13 @@ grant-in-aid	10	,^rɑ:ntin'eid	n. 补助金, 赠予款	[法] 补助金, 中央�
 grant-maintained	7		a. （英国学校）由中央政府拨款（或出资）的（缩略形式为GM）
 granta	9	'ɡræntə	n. 格兰塔河（英格兰东部河流名, 等于Gam）；格兰塔出版社（出版社名）
 grantee	7	græn'ti:	n. 受让人, 被授予人	[经] 受让人, 被授与者
-grantees	10	ɡrɑːn'tiː	n. 受让人；被授与者
+grantees	7	ɡrɑːn'tiː	n. 受让人；被授与者
 grantham	7	'^rænθәm	格兰瑟姆(姓氏)
-granting	6	ɡ'rɑ:ntɪŋ	v. （退一步）承认( grant的现在分词 ); （尤指正式地或法律上）同意; 准许; 让渡
+granting	2	ɡ'rɑ:ntɪŋ	v. （退一步）承认( grant的现在分词 ); （尤指正式地或法律上）同意; 准许; 让渡
 grantman	10	'^rɑ:ntmәn	善于申请补助费的人, 擅于筹措捐款者
 granton	9		n. (Granton)人名；(瑞典)格兰顿	格兰顿
 grantor	8	'græntә	n. 授予者, 让渡人	[经] 让与人, 授与者
-grants	8		[经] 补助金, 拨款, 津贴
+grants	2		[经] 补助金, 拨款, 津贴
 grants-in-aid	10	ɡ'rɑ:nts'ɪn'eɪd	n. 资助款，为支持某计划的赠款( grant-in-aid的名词复数 ); [医]（中央给地方的）拨款，补助金
 grantsman	10	'^rɑ:ntsmәn;'^rænts-	n. 精于(为研究工作等从基金会或赞助人处)获得捐款者
 grantsmanship	10	'^rɑ:ntsmәnʃip;'^rænts-	n. ( 为研究工作等从基金会或赞助人处)获得捐款的本领
@@ -5419,12 +5419,12 @@ granular	7	'grænjulә	a. 颗粒的, 粒状的	[医] 粒状的, 颗粒状的
 granularity	9	.grænju'læriti	n. 间隔尺寸	[计] 间隔尺寸
 granulate	7	'grænjuleit	vi. 成粒状, 粗糙, 形成肉芽	vt. 使成粒状, 使表面粗糙
 granulated	7	'^rænjuleitid	a. 成颗粒的, 细粒的
-granulates	10	ˈgrænjəˌleɪts	v. 使成颗粒, 使成粒状( granulate的第三人称单数 ); 使表面粗糙
-granulating	10	'^rænjuleitiŋ	粒化
+granulates	7	ˈgrænjəˌleɪts	v. 使成颗粒, 使成粒状( granulate的第三人称单数 ); 使表面粗糙
+granulating	7	'^rænjuleitiŋ	粒化
 granulation	8	.grænju'leiʃәn	n. 使成粒状, 粗糙	[医] 肉芽, 肉芽发生, 制粒法(片剂),[颗]粒
 granulator	10	'^rænjuleitә	制粒机, 成粒机
 granule	6	'grænju:l	n. 小粒, 细粒, 颗粒	[计] 区组
-granules	10	grænju:ls	n. 小颗粒, 小硬粒( granule的复数形式 )
+granules	6	grænju:ls	n. 小颗粒, 小硬粒( granule的复数形式 )
 granulesten	10	^rænju'lestәn	大豆磷脂
 granuliferous	10	,^rænju'lifәrәs	具颗粒的
 granuliform	10	'^rænjuli:fɔ:m	a. 具颗粒状结构的
@@ -5448,13 +5448,13 @@ grape	4	greip	n. 葡萄, 葡萄树	[医] 葡萄
 grape vine	4	ɡreip vaɪn	葡萄藤
 grape-vine	10	ɡreip vaɪn	传播谣言
 grapefruit	6	'greipfru:t	n. 葡萄轴
-grapefruits	10	ɡ'reɪpfru:ts	n. 葡萄柚, 西柚, 柚子( grapefruit的复数形式 )
+grapefruits	6	ɡ'reɪpfru:ts	n. 葡萄柚, 西柚, 柚子( grapefruit的复数形式 )
 grapelet	10	'^reiplit	小葡萄
 grapery	10	'greipәri	n. 葡萄温室, 葡萄园
 grapeshot	9	'greipʃɒt	n. 霰弹, 葡萄弹
 grapestone	10	'greipstәun	n. 葡萄核, 葡萄种子
 grapevine	7	'greipvain	n. 葡萄藤, 葡萄树, 秘密情报网
-grapevines	10	ˈgreɪpˌvaɪnz	n. 传闻( grapevine的复数形式 ); 小道消息; 通过小道消息; 根据传闻
+grapevines	7	ˈgreɪpˌvaɪnz	n. 传闻( grapevine的复数形式 ); 小道消息; 通过小道消息; 根据传闻
 grapey	10	'^reipi	a. 葡萄的, 似葡萄的
 graph	4	græf	n. 曲线图, 图表, 图形	[计] 图形
 graph paper	4		方格纸
@@ -5478,7 +5478,7 @@ graphicate	10	'^ræfikit	a. 精通制版印刷工艺的, 善书画刻印的
 graphics	3	'græfiks	n. 制图法, 制图学, 图解算法, 图形显示	[计] 图形; DOS外部命令:打印图形方式下的屏幕内容
 graphics card	3	ˈgræfɪks kɑ:d	显卡
 graphics pad	3		图形输入板
-graphing	9		[计] 绘制图形
+graphing	4		[计] 绘制图形
 graphite	6	'græfait	n. 石墨	[化] 石墨
 graphited	10	'^ræfitid	石墨化的
 graphitic	10	ɡræ'fɪtɪk	a. 石墨的
@@ -5508,10 +5508,10 @@ grapnel	10	'græpnl	n. 多爪(小铁)锚, 抓钩
 grapnels	10	'græpn(ə)l	n. 抓钩；小锚
 grappa	9	'^rɑ:pɑ:	<意>n.格拉巴酒(用酒渣酿制的一种白兰地)
 grapple	5	græpl	v. 抓住, 掌握	n. 抓住, 系紧, 掌握, 与...扭打
-grappled	10	ˈgræpəld	v. 抓住( grapple的过去式和过去分词 ); 搏斗; 与…格斗; 努力应付困境（或解决难题）
+grappled	5	ˈgræpəld	v. 抓住( grapple的过去式和过去分词 ); 搏斗; 与…格斗; 努力应付困境（或解决难题）
 grappler	9	'^ræplә	n. 抓钩器, 格斗者
-grapples	10	ˈgræpəlz	v. 抓住( grapple的第三人称单数 ); 搏斗; 与…格斗; 努力应付困境（或解决难题）
-grappling	8	'^ræpliŋ	=grapnel grappling iron (打捞用的)抓机, 爪钩
+grapples	5	ˈgræpəlz	v. 抓住( grapple的第三人称单数 ); 搏斗; 与…格斗; 努力应付困境（或解决难题）
+grappling	5	'^ræpliŋ	=grapnel grappling iron (打捞用的)抓机, 爪钩
 grappling-iron	10	ɡ'ræplɪŋ'aɪən	n. （钩敌方船只的）挠钩
 graptolite	8	'^ræptәlait	n. [古生]笔石( 古元脊椎动物, 现存化石 )
 graptolitic	10	,ɡræptə'litik	a. graptolite的变形
@@ -5522,11 +5522,11 @@ grasmere	8	'^rɑ:smiә(r)	格拉斯米尔( 英格兰坎布里亚郡格拉斯米�
 grasp	3	græsp	n. 把握, 抓紧, 理解, 抓, 柄, 控制	vt. 抓住, 紧握, 领会	vi. 抓
 grasp at	3		想抓住, 攫取
 graspable	9		a. 能理解的, 可以懂的
-grasped	10	ɡrɑ:spt	v. 抓住( grasp的过去式和过去分词 ); 了解; 急忙抓住; 急切（或贪婪）地抓住
+grasped	3	ɡrɑ:spt	v. 抓住( grasp的过去式和过去分词 ); 了解; 急忙抓住; 急切（或贪婪）地抓住
 grasper	10	ɡ'rɑ:spə	抓紧器
-grasping	7	'græspiŋ	a. 抓的, 握的, 贪婪的
+grasping	3	'græspiŋ	a. 抓的, 握的, 贪婪的
 graspless	10	'ɡrɑːsplɪs	a. 理解力差的；未被领会的；不可理解的
-grasps	10	ɡrɑ:sps	v. 抓住( grasp的第三人称单数 ); 了解; 急忙抓住; 急切（或贪婪）地抓住
+grasps	3	ɡrɑ:sps	v. 抓住( grasp的第三人称单数 ); 了解; 急忙抓住; 急切（或贪婪）地抓住
 grass	3	græs	n. 草, 草原, 牧场	[医] 草, 禾本
 grass character	3		草体字
 grass cloth	3	ɡrɑ:s klɔθ	草编物; 夏布
@@ -5543,16 +5543,16 @@ grass-blade	10	'^rɑ:sbleid;'^ræs-	n. 草叶
 grass-roots	10	'^rɑ:sru:ts	a. 一般民众的, 基层的	[经] 基层, 基层群众, 农业区(企业的)
 grassbox	10	'^rɑ:sbɔks;'^ræs-	n. (割草机的)盛草箱
 grasseater	10	'^rɑ:s,i:tә(r);'^ræs-	n. <美俚>(不主动索贿然照样受贿的)"素" 警官(与meateater相对)
-grassed	9	grɑ:st	vt. 用草覆盖（grass的过去式与过去分词形式）
+grassed	3	grɑ:st	vt. 用草覆盖（grass的过去式与过去分词形式）
 grasset	10	ɡrɑ:'set	小草鸟
 grasshook	10	'^rɑ:shjk;'^ræs-	n. 镰刀
 grasshopper	6	'græshɒpә	n. 蚱蜢, 蝗虫
-grasshoppers	10	ˈgræsˌhɔpəz	n. 蚱蜢( grasshopper的复数形式 ); 蝗虫; 蚂蚱; （孩子）矮小的
-grassier	10	ˈgræsi:ə	a. 被草覆盖的, 长满草的( grassy的比较级 )
+grasshoppers	6	ˈgræsˌhɔpəz	n. 蚱蜢( grasshopper的复数形式 ); 蝗虫; 蚂蚱; （孩子）矮小的
+grassier	5	ˈgræsi:ə	a. 被草覆盖的, 长满草的( grassy的比较级 )
 grassiness	10	'græsinis	n. 草深, 长草
-grassing	10	ɡ'rɑ:sɪŋ	草上晒白法
+grassing	3	ɡ'rɑ:sɪŋ	草上晒白法
 grassland	5	'græslænd	n. 牧草地, 草原
-grasslands	10	ɡ'rɑ:slændz	n. 草原, 牧场( grassland的复数形式 )
+grasslands	5	ɡ'rɑ:slændz	n. 草原, 牧场( grassland的复数形式 )
 grassless	9	'græslis	a. 无草的
 grasslike	9		a. grass的变形
 grassplot	10	græs'plɒt	n. 草地
@@ -5560,35 +5560,35 @@ grassroots	7		a. 草根的；基层的；乡村的
 grassy	5	'græsi	a. 草绿色的, 象草的, 长满草的
 grat	10	^ræt	greet的过去式
 grate	5	^reit	n. 炉格, 炉篦, 炉栅, 火炉, 壁炉, 格栅	vt. 装格栅于, 磨擦, 轧碎, 磨碎, 使焦急, 触怒, 使人烦躁, 刺激, 激怒	vt.vi. 擦响, 发出刺耳的尖厉声
-grated	6	'^reitid	a. 有格栅的, 有炉格的
+grated	5	'^reitid	a. 有格栅的, 有炉格的
 gratee	10	^rei'ti:	接受资助的人, 领受研究津贴者
 grateful	3	'greitful	a. 感谢的, 感激的, 令人快意的, 受欢迎的
 gratefully	5	'greitfuli	adv. 感激地
 gratefulness	9		n. 感激, 感恩
 grater	8	'^reitә	n. 磨擦者, 磨光机, 粗齿木锉	[医] 锉屑器, 锉刀
-graters	10	ɡ'reɪtəz	n. 摩擦者, 擦菜板( grater的复数形式 )
-grates	10	greɪts	n. 炉格, 炉箅( grate的名词复数 )	v. 磨碎, 压碎( grate的第三人称单数 ); 发出刺耳的摩擦声; 使人烦恼难受
+graters	8	ɡ'reɪtəz	n. 摩擦者, 擦菜板( grater的复数形式 )
+grates	5	greɪts	n. 炉格, 炉箅( grate的名词复数 )	v. 磨碎, 压碎( grate的第三人称单数 ); 发出刺耳的摩擦声; 使人烦恼难受
 graticulate	10	^rә'tikju:leit	vt.把(图案等)分格放大(或缩小)
 graticulation	10	ɡræ'tɪkjʊleɪʃn	在设计图上画上方格, 在方格纸上作图（以便缩放）
 graticule	9	'grætikju:l	n. 制图格网, 格子线	[电] 草木
 gratification	6	.grætifi'keiʃәn	n. 令人满足的事(或物), 满足, 喜悦	[医] 愿望满足, 满意
-gratified	8	ˈgrætəˌfaɪd	v. 使高兴, 使满意( gratify的过去式和过去分词 )
-gratifies	10	ˈgrætəˌfaɪz	n. 使高兴, 使满意( gratify的名词复数 )	v. 使高兴, 使满意( gratify的第三人称单数 )
+gratified	7	ˈgrætəˌfaɪd	v. 使高兴, 使满意( gratify的过去式和过去分词 )
+gratifies	7	ˈgrætəˌfaɪz	n. 使高兴, 使满意( gratify的名词复数 )	v. 使高兴, 使满意( gratify的第三人称单数 )
 gratify	7	'grætifai	vt. 使满足
 gratifying	6	'grætifaiiŋ	a. 悦人的, 令人满足的
 gratifyingly	9	'grætifaiiŋli	adv. 令人满意地；使人满足地
 gratin	8	'^rætn	[法]在食物上涂面包和干酪屑的烹调法, 表面有一层焦黄面包和干酪屑的食物, 焦黄面包和干酪屑涂层
 gratinee	10	ɡ'reɪtɪneɪ	a. 上面有一层用面包和
-grating	7	'greitiŋ	n. 光栅, 摩擦, 摩擦声	a. 令人气恼的, 刺耳的
+grating	5	'greitiŋ	n. 光栅, 摩擦, 摩擦声	a. 令人气恼的, 刺耳的
 gratingly	10	ɡ'reɪtɪŋlɪ	adv. 使人急躁地
-gratings	10	ɡ'reɪtɪŋz	n. 格栅, 栅栏, 格子( grating的复数形式 )
+gratings	5	ɡ'reɪtɪŋz	n. 格栅, 栅栏, 格子( grating的复数形式 )
 gratins	10	ˈɡræt(ŋ)	n. （通常由面包屑和溶化的干酪制的浅棕色）脆皮( gratin的名词复数 ); 有脆皮的烘烤菜肴
 gratis	8	'greitis	adv. 免费地, 白送地	a. 免费的
 gratitude	4	'grætitju:d	n. 感激之情
 gratonite	10	'^rætә,nait	细硫砷铅矿
 grats	10	ɡ'ræts	abbr. congratulations 祝贺词
 grattan	9		n. (Grattan)人名；(英)格拉顿
-gratuities	10	grəˈtu:ɪti:z	n. 报酬( gratuity的复数形式 ); 小账; 小费; 养老金
+gratuities	7	grəˈtu:ɪti:z	n. 报酬( gratuity的复数形式 ); 小账; 小费; 养老金
 gratuitous	7	grә'tju:itәs	a. 免费的, 无理由的	[经] 无代价的
 gratuitously	8		adv. 不必要地；无缘无故地；无偿地；平白地
 gratuitousness	9	ɡrə'tju:itəs	n. gratuitous（免费的, 无偿的, 无报酬的, 不收酬劳的）的变形
@@ -5615,46 +5615,46 @@ gravel-blind	10	'^rævәlblaind	a. 几乎完全失明的
 gravelled	8		[经] 回升
 gravelly	8	'grævәli	a. 多碎石的, 铺有碎石的, 碎石构成的
 gravelrash	10	'^rævәl,ræʃ	由砂砾或其他粗糙面引起的皮肤擦伤
-gravels	10	ˈɡrævəlz	n. 沙砾( gravel的名词复数 ); 砾石; 石子; 结石
+gravels	4	ˈɡrævəlz	n. 沙砾( gravel的名词复数 ); 砾石; 石子; 结石
 gravelstone	10	ˊgrævlstoun	n. 小石
 gravely	6	'greivli	adv. 重大地, 严肃地, 庄重地
-graven	8	'greivәn	a. 雕刻的, 不可磨灭的	grave的过去分词
+graven	3	'greivәn	a. 雕刻的, 不可磨灭的	grave的过去分词
 graveness	10	'greivnis	n. 重大, 严肃
-graver	10	'greivә	n. 雕刻师, 雕刻刀	[医] 雕刻刀
+graver	3	'greivә	n. 雕刻师, 雕刻刀	[医] 雕刻刀
 graverobber	10	ɡrəv'rɒbər	盗墓人，偷尸供医学解剖的人
-graves	10	ɡrɑ:v	n. 坟墓（grave的复数）
+graves	3	ɡrɑ:v	n. 坟墓（grave的复数）	n. 墓穴, 坟墓, 终结, 死亡	a. 庄重的, 严肃的, 重大的, 低沉的	vt. 雕刻
 gravesend	8		格雷夫森德
 graveside	8	'^reivsaid	n. 坟墓边
 gravesite	8		n. 墓地；死网
 gravestone	7	'greivstәun	n. 墓石, 墓碑
-gravestones	10	ˈgreɪvˌstəʊnz	n. 墓碑( gravestone的复数形式 )
+gravestones	7	ˈgreɪvˌstəʊnz	n. 墓碑( gravestone的复数形式 )	n. 墓石, 墓碑
 graveward	10	'^reivwәd	adv. 向着坟墓	a. 向着坟墓的
 graveyard	5	'greivjɑ:d	n. 墓地
-graveyards	10	ˈgreɪvˌjɑ:dz	n. 墓地( graveyard的复数形式 ); 垃圾场; 废物堆积处; 收容所
+graveyards	5	ˈgreɪvˌjɑ:dz	n. 墓地( graveyard的复数形式 ); 垃圾场; 废物堆积处; 收容所
 gravicembalo	10	,^rævi'tʃembәlәj	n. [音]古钢琴,大键琴
 gravics	10	'^ræviks	重力场学, 引力场理论
 gravid	9	'grævid	a. 怀孕的, 妊娠的	[医] 妊娠的
 gravida	10	'^rævidә	n. 孕妇	[医] 孕妇
 gravidity	10	grә'viditi	n. 妊娠, 怀孕	[医] 妊娠, [受]孕
 gravidness	10	'ɡrævid	n. gravid（怀孕的，妊娠的）的变形
-gravies	10	ˈɡreiviz	n. 肉汁( gravy的名词复数 ); 肉卤; 意外之财; 飞来福
+gravies	5	ˈɡreiviz	n. 肉汁( gravy的名词复数 ); 肉卤; 意外之财; 飞来福
 gravific	10	^rә'vifik	a. 使变重的, (能)产生重量的
 gravigrade	10	ɡrævi:ɡ'reɪd	重足动物
 gravimeter	10	grә'vimitә	n. 比重计, 重力计	[医] 比重计, 比重测定器
 gravimetric	9	,^rævi'metrik	a. 测定重量的, 重量分析的
 gravimetry	10	^rә'vimitri	n. 重量测定(法), 密度测定(法)	[化] 重量法; 重量分析法
-graving	10	'^reiviŋ	n. 雕刻品
+graving	3	'^reiviŋ	n. 雕刻品
 gravipause	10	'^rævi,pɔ:z	[航空]重力分界
 gravireceptor	10	,^reiviri'septә	重力感受器
 gravitas	10	'^rævitæs	<拉>n.庄严的举止,庄严
 gravitate	6	'græviteit	vi. 被重力吸引, 沉下, 下降	vt. 使受重力吸引
-gravitated	10	ˈgrævɪˌteɪtid	v. 受重力作用( gravitate的过去式和过去分词 ); 被吸引
-gravitates	10	ˈgrævɪˌteɪts	v. 受重力作用( gravitate的第三人称单数 ); 被吸引
-gravitating	10	ɡ'rævɪteɪtɪŋ	v. 受重力作用( gravitate的现在分词 ); 被吸引
+gravitated	6	ˈgrævɪˌteɪtid	v. 受重力作用( gravitate的过去式和过去分词 ); 被吸引
+gravitates	6	ˈgrævɪˌteɪts	v. 受重力作用( gravitate的第三人称单数 ); 被吸引
+gravitating	6	ɡ'rævɪteɪtɪŋ	v. 受重力作用( gravitate的现在分词 ); 被吸引
 gravitation	8	.grævi'teiʃәn	n. 引力, 重力, 沉下	[化] 引力
 gravitational	5	.grævi'teiʃәnәl	a. 重力的
 gravitationally	8	,ɡrævi'teiʃənəli	adv. gravitational（万有引力的）的变形
-gravities	10	'grævɪtɪ	n. 重力, 地心引力；严重性；庄严
+gravities	3	'grævɪtɪ	n. 重力, 地心引力；严重性；庄严
 gravitometer	10	,^rævi'tɔmitә	重差计(测定比重用)
 graviton	9	'^rævitɔn	n. [核]引力子
 gravitron	10	'^rævi,trɔn	气体放电管
@@ -5683,7 +5683,7 @@ grayback	10	'^reibæk	n. 灰色动物(如：灰鲸, 黑头鸦,斑背潜鸭等)
 graybeard	8	'greibiәd	n. 老人, 土制酒壶
 grayed	9	greɪd	变灰的
 grayfish	10	'ɡreɪfɪʃ	n. =dogfish
-graying	7	'^reiiŋ	[化] 泛灰; 泛灰色
+graying	2	'^reiiŋ	[化] 泛灰; 泛灰色
 grayish	7	'greiiʃ	a. 浅灰色的, 微带灰色的
 grayite	10	'^rei,ait	磷钍矿
 grayling	9	'greiliŋ	n. 茴鱼, 眼蝶
@@ -5692,7 +5692,7 @@ graymail	10	'^reimeil	n. <美>(在起诉审讯中)扬言要公开政府机密的
 grayness	8	'greinis	n. 灰色, 阴暗
 grayout	10	'^reiaut	灰朦(因氧气缺乏而引起的暂时性视觉模糊)
 graypate	10	'^reipeit	灰头(在紫红色头羽长出前的幼金翅雀)
-grays	10	ɡreiz	n. 灰色( gray的名词复数 ); 灰马; 灰色颜料; 暗淡的光线
+grays	2	ɡreiz	n. 灰色( gray的名词复数 ); 灰马; 灰色颜料; 暗淡的光线
 graysby	10	'^reizbi	石额鱼
 grayson	8	'^reisn	格雷森(姓氏)
 graystone	10	'^reistәun	玄武石
@@ -5702,13 +5702,13 @@ grayware	10	'^reiweә	灰陶器
 graywater	7	'^rei,wɔ:tә(r)	n. <美>可再利用废水
 graz	9	^rɑ:ts	n. 格拉茨（奥地利东南部城市）
 graze	5	greiz	n. 吃草, 放牧, 擦伤, 轻擦	v. (使)吃草, 放牧, 轻擦, 擦伤
-grazed	9	ɡreizd	v. （让动物）吃草( graze的过去式和过去分词 ); 轻擦, 擦破; 擦过; 掠过
+grazed	5	ɡreizd	v. （让动物）吃草( graze的过去式和过去分词 ); 轻擦, 擦破; 擦过; 掠过
 grazer	9	'greizә	n. 食草动物
-grazers	10	'greizə	n. 吃草的动物, 食草动物
-grazes	10	ɡreiziz	v. （让动物）吃草( graze的第三人称单数 ); 轻擦, 擦破; 擦过; 掠过
+grazers	9	'greizə	n. 吃草的动物, 食草动物
+grazes	5	ɡreiziz	v. （让动物）吃草( graze的第三人称单数 ); 轻擦, 擦破; 擦过; 掠过
 grazier	10	'greiziә	n. 放牧人
 graziery	10	'^reizjәri	n. 畜牧业
-grazing	6	'greiziŋ	n. 放牧, 牧草, 草场, 放牧法
+grazing	5	'greiziŋ	n. 放牧, 牧草, 草场, 放牧法
 grazioso	10	,^rɑ:tsi'әusәu, ^rɑ:'tsjәusәu	a. 优美的, 幽雅的	adv. [乐]优美地
 gre	8		abbr. 美国研究生入学考试（Graduate Record Examination）
 grease	5	gri:s	n. 脂肪, 兽脂, 油脂, 贿赂	vt. 涂脂于, 贿赂
@@ -5716,17 +5716,17 @@ grease pencil	5	ɡri:s ˈpensəl	润滑脂铅笔
 grease-box	10	'^ri:sbɔks	n. 润滑油箱
 grease-paint	10	'griːspeɪnt	n. 演员化妆用的油彩
 greaseball	10	'ɡriːsbɔːl	n. [美国俚语]外国佬(尤指意大利、西班牙、葡萄牙、希腊等国血统的人)；狡诈的家伙；滑头小伙子；[兽医学](马用)药物油脂球
-greased	6	^ri:zd, ^ri:st	a. 灌足酒的；患踵炎症的；醉的；加过润滑脂的
+greased	5	^ri:zd, ^ri:st	a. 灌足酒的；患踵炎症的；醉的；加过润滑脂的
 greaseless	9	'^ri:slis	没有油脂的
 greasepaint	9	'gri:speint	n. 演员化妆用油
 greaseproof	8	'gri:spru:f	a. 不透油的, 耐脂的
 greaser	9	'^ri:sә	n. 加油脂/涂油脂的工人, 加润滑脂的器具, (美)(非正式)贿赂者	[化] 润滑器具
-greases	10	ɡri:siz	n. 动物油脂( grease的名词复数 ); 油膏, 油脂
+greases	5	ɡri:siz	n. 动物油脂( grease的名词复数 ); 油膏, 油脂
 greasewood	9	'gri:swud	n. 黑肉叶刺茎藜
-greasier	10	ˈgri:si:ə	a. 脂肪的( greasy的比较级 ); （人或其行为）圆滑的; 油腻的; （指人、举止）谄媚的
+greasier	5	ˈgri:si:ə	a. 脂肪的( greasy的比较级 ); （人或其行为）圆滑的; 油腻的; （指人、举止）谄媚的
 greasily	10	'gri:zili	adv. 多脂, 油腻腻, 滑溜溜地
 greasiness	10	'gri:zinis	n. 多脂, 油腻
-greasing	10	'^ri:siŋ	渗油, 污版, 脏版(印刷故障)
+greasing	5	'^ri:siŋ	渗油, 污版, 脏版(印刷故障)
 greasy	5	'gri:zi	a. 油腻的, 含脂肪多的
 greasy-looking	10	ˈgri:si: ˈlukiŋ	adj. （看起来）粘糊糊的
 great	1	greit	a. 大的, 非常的, 主要的, 重大的, 崇高的, 伟大的	adv. 顺利地, 得意地	n. 全部, 大人物, 大师
@@ -5778,15 +5778,15 @@ great-nephew	10	'^reit,nevju:;-,nefju:	n. 侄孙, 甥孙
 great-niece	10	'^reitni:s	n. 侄孙女,甥孙女
 great-uncle	10	'^reit'ʌŋkl	n. 叔祖父,伯祖父,舅老爷,姑老爷
 greatcoat	8	'^reitkәjt	n. 厚大衣
-greatcoats	10	ˈɡreitkəuts	n. （厚质的）外套, 大衣( greatcoat的复数形式 )
+greatcoats	8	ˈɡreitkəuts	n. （厚质的）外套, 大衣( greatcoat的复数形式 )
 greaten	10	'greitn	vt. 使变大, 使变得伟大	vi. 变伟大
-greater	4	'^reitә(r)	[计] 大的
-greater london	4		大伦敦
-greater manchester	4		大曼彻斯特（英格兰西北部的都市郡）
-greatest	2	'^reitist	[计] 最大的
+greater	1	'^reitә(r)	[计] 大的
+greater london	1		大伦敦
+greater manchester	2		大曼彻斯特（英格兰西北部的都市郡）
+greatest	1	'^reitist	[计] 最大的
 greatly	3	'greitli	adv. 很, 非常
 greatness	5	'greitnis	n. 大, 巨大, 广大
-greats	10	ɡreits	n. 大人物们( great的复数形式 ); 伟大人物; 重要人物：大师; 名家
+greats	1	ɡreits	n. 大人物们( great的复数形式 ); 伟大人物; 重要人物：大师; 名家
 greave	10	gri:v	n. 护胫, 胫甲
 greaves	7	gri:vz	n. 油渣
 greaving	10	ɡreiv	n. [常用复数]【盔甲】胫甲, 护胫[亦称作 jamb, jambeau]
@@ -5801,7 +5801,7 @@ gredag	10	'^redә^	石墨油膏, 石墨油脂, 胶体石墨
 gree	10	^ri:	n. 格力（品牌名）
 greece	3	gri:s	n. 希腊
 greed	4	gri:d	n. 贪欲, 贪婪
-greedier	10	ˈɡri:diə	a. 贪吃的( greedy的比较级 ); 贪心的; 贪婪的; 渴望的
+greedier	5	ˈɡri:diə	a. 贪吃的( greedy的比较级 ); 贪心的; 贪婪的; 渴望的
 greedily	7	'gri:dili	adv. 贪食地, 贪婪地
 greediness	9	'gri:dinis	n. 贪吃, 嘴馋, 贪欲
 greedy	5	'gri:di	a. 贪婪的, 贪得的, 贪吃的
@@ -5853,7 +5853,7 @@ green thumb	3	ɡri:n θʌm	n. 有特殊园艺才能
 green time	1	ɡri:n taim	绿灯时间
 green turtle	4	ɡri:n ˈtə:tl	海龟; 绿海龟
 green vegetable	2	ɡri:n ˈvedʒitəbl	青菜
-green wound	3		新伤,新创
+green wound	2		新伤,新创
 green zone	2		绿色地带；绿色区域；绿色管制区
 green-blind	10	'^ri:nblaind	a. 绿色色盲的
 green-fingered	10	'ɡri:n'fiŋɡəd	a. [英国英语]；具有精湛的种植花木蔬菜技能的, 擅长种植的, 精通园艺的, 有绿手指的
@@ -5863,7 +5863,7 @@ greenalite	10	'^ri:nә,lait	铁蛇纹石
 greenall	8		n. (Greenall)人名；(英)格里诺尔
 greenaway	8		格里纳韦（人名）
 greenback	8	'gri:nbæk	n. 美钞, 绿背动物	[法] 美钞
-greenbacks	10	ˈgri:nˌbæks	n. <美, 非正>美钞( greenback的复数形式 )
+greenbacks	8	ˈgri:nˌbæks	n. <美, 非正>美钞( greenback的复数形式 )
 greenbank	9		n. (Greenbank)人名；(英)格林班克
 greenbaum	9		n. (Greenbaum)人名；(英)戈林鲍姆
 greenbelt	5	'gri:nbelt	n. 绿色地带
@@ -5873,7 +5873,7 @@ greenbrier	9	'gri:nbraiә	n. 圆叶菝葜
 greenbul	10	ɡri:n'bʊl	绿鸭; 绿鹎
 greene	5		n. 格林（姓氏）
 greened	10	griːn	a. 绿色的；青春的	n. 绿色；青春	vt. 使…变绿色	vi. 变绿色
-greener	10	'gri:nә	n. 生手
+greener	1	'gri:nә	n. 生手
 greenery	6	'gri:nәri	n. 绿叶, 绿树, 装饰用的绿树枝或叶
 greenfeed	10	'^ri:nfi:d	n. <澳新>青绿饲料
 greenfield	8	ˈgri:nfi:ld	a. 未开发地区的；待开发地区的
@@ -5881,9 +5881,9 @@ greenfinch	10	'^ri:nfintʃ	n. 绿黄色科鸣鸟
 greenfly	9	'gri:nflai	n. 蚜
 greenford	9		格林福德（英国地名）
 greengage	10	'gri:ngeidʒ	n. 西洋李
-greengages	10	ˈɡri:nˈɡeidʒz	n. 青梅( greengage的复数形式 )
+greengages	10	ˈɡri:nˈɡeidʒz	n. 青梅( greengage的复数形式 )	n. 西洋李
 greengrocer	7	'gri:ngrәusә	n. 蔬菜水果商, 菜贩
-greengrocers	10	ˈɡri:nɡrəusəz	n. 蔬菜水果商, 菜贩( greengrocer的复数形式 )
+greengrocers	7	ˈɡri:nɡrəusəz	n. 蔬菜水果商, 菜贩( greengrocer的复数形式 )
 greengrocery	9	'gri:ngrәusәri	n. 蔬菜水果店, 蔬菜水果业
 greenhalgh	9		格林哈尔希（人名）
 greenham	8		n. (Greenham)人名；(英)格里纳姆
@@ -5891,11 +5891,11 @@ greenhead	10	'ɡri:nhed	n. [鸟类]雄绿头鸭(Anas platyrhynchos); 澳洲绿�
 greenheart	10	'gri:nhɑ:t	n. 绿心奥寇梯木
 greenhill	8		n. (Greenhill)人名；(英)格林希尔
 greenhorn	8	'gri:nhɒ:n	n. 生手, 无经验的人, 不懂世故的人
-greenhorns	10	'griːnhɔːn	n. 生手；不懂世故的人；易受骗的人
+greenhorns	8	'griːnhɔːn	n. 生手；不懂世故的人；易受骗的人
 greenhouse	4	'gri:nhaus	n. 温室
 greenhouse effect	4	ˈɡri:nhaus iˈfekt	n. 温室效应
 greenhouse gas	4	ˈɡri:nhaus ɡæs	n. 二氧化碳、甲烷等导致温室效应的气体
-greenhouses	10	ɡ'ri:nhaʊzɪz	n. 温室, 花房( greenhouse的复数形式 )
+greenhouses	4	ɡ'ri:nhaʊzɪz	n. 温室, 花房( greenhouse的复数形式 )
 greenie	10	'^ri:ni	[美俚]绿丸安非他命兴奋药片
 greening	8	'gri:niŋ	n. 绿皮苹果, 恢复活力
 greenish	7	'gri:niʃ	a. 呈绿色的
@@ -5937,12 +5937,12 @@ greeny	9	'gri:ni	a. 呈绿色的
 greenyard	10	'^ri:njɑ:d	n. <英>走失牲畜待领场
 greer	8		n. (Greer)人名；(英)格里尔
 greet	3	gri:t	vt. 问候, 致敬, 欢迎, 映入眼帘
-greeted	10	ɡ'ri:tɪd	v. 欢迎( greet的过去式和过去分词 ); 迎接; 致意; （以某种方式）对…作出反应
+greeted	3	ɡ'ri:tɪd	v. 欢迎( greet的过去式和过去分词 ); 迎接; 致意; （以某种方式）对…作出反应
 greeter	8	ˈgri:tə(r)	n. 欢迎人员
-greeting	4	'gri:tiŋ	n. 祝贺, 问候
-greeting card	4	ˈɡri:tiŋ kɑ:d	贺年片（用纸）
-greetings	10	ɡ'ri:tɪŋz	n. 问候; 招呼( greeting的复数形式 ); 问候; 祝贺; 祝词
-greets	10	ɡri:ts	v. 欢迎( greet的第三人称单数 ); 迎接; 致意; （以某种方式）对…作出反应
+greeting	3	'gri:tiŋ	n. 祝贺, 问候
+greeting card	3	ˈɡri:tiŋ kɑ:d	贺年片（用纸）
+greetings	3	ɡ'ri:tɪŋz	n. 问候; 招呼( greeting的复数形式 ); 问候; 祝贺; 祝词
+greets	3	ɡri:ts	v. 欢迎( greet的第三人称单数 ); 迎接; 致意; （以某种方式）对…作出反应
 greffier	10	'grefiә	n. 公证员, 登记员, 注册员
 greg	4	greg	n. 格雷格（男子名, 等于Gregory）
 gregaloid	10	'^re^ә,lɔid	集合样的, 簇聚的
@@ -5970,15 +5970,15 @@ greinerite	10	'^reinә,rait	钙菱锰矿
 greisenization	10	,^raizni'zeiʃәn	云英岩化
 gremial	10	'^ri:miәl	n. 司教用覆膝盖布
 gremlin	8	'gremlin	n. 小鬼, 造成烦的原因
-gremlins	10	ˈɡremlinz	n. 小鬼( gremlin的复数形式 )
+gremlins	8	ˈɡremlinz	n. 小鬼( gremlin的复数形式 )	n. 小鬼, 造成烦的原因
 gremmie	10	'^remi	n. <俚>(冲浪运动的)新手,技术拙劣的运动员
 grena	10	'^ri:nә	脏煤, 脏矿石
 grenada	8	^rә'neidә	n. 格林纳达
 grenade	5	gri'neid	n. 手榴弹
-grenades	10	grəˈneɪdz	n. <军>手榴弹( grenade的复数形式 )
+grenades	5	grəˈneɪdz	n. <军>手榴弹( grenade的复数形式 )
 grenadian	10	ɡrə'neɪdɪən	a. 格林纳达的
 grenadier	7	,^renә'diә	n. 手榴弹兵,[军]精锐部队的士兵
-grenadiers	10	ˌɡrenəˈdiəz	n. 手榴弹兵, 精锐部队的士兵( grenadier的复数形式 )
+grenadiers	7	ˌɡrenəˈdiəz	n. 手榴弹兵, 精锐部队的士兵( grenadier的复数形式 )
 grenadilla	10	,^renә'dilә	n. 百香果类之植物, 其果实
 grenadine	9	'^renәdi:n	n. 薄布料的一种, 糖浆的一种
 grendel	10	'ɡrendəl	n. 格伦德尔（盎格鲁-撒克逊古史诗《裴欧沃夫》中被裴欧沃夫杀死的男妖）
@@ -5995,7 +5995,7 @@ gretchen	10	'^retʃәn	n. 格雷琴（女子名, 等于Margaret）
 gretel	9		n. (Gretel)人名；(法)格雷泰尔, 格蕾泰尔(女名)
 grette	10	^ret	n. <美俚>(一支)纸烟,烟卷
 grevillol	10	^ri'vilɔl	银桦酚
-grew	10	gru:	grow的过去式
+grew	1	gru:	grow的过去式	vt. 种植, 使长满	vi. 生长, 变成, 发展
 grewsome	10	'^ru:sәm	a. 可怕的, 令人厌恶的
 grey	2	grei	n. 灰色	a. 灰色的, 阴沉的	v. (使)成灰色
 grey hair	2		灰白的头发
@@ -6010,15 +6010,15 @@ greycing	10	ˊgreisiŋ	n. 用狗赛跑的竞赛
 greycoat	10	ɡ'reɪkəʊt	穿灰色衣服的人
 greyhen	10	'ɡrei'hen	n. [鸟类]雌黑琴鸡(Lyrurus tetrix)
 greyhound	6	'greihaund	n. 快速船
-greyhounds	10	ˈɡreihaundz	n. 灰狗, 快速船( greyhound的复数形式 )
-greying	8	'ɡreiiŋ	a. 石墨化的；发灰色的
+greyhounds	6	ˈɡreihaundz	n. 灰狗, 快速船( greyhound的复数形式 )
+greying	2	'ɡreiiŋ	a. 石墨化的；发灰色的
 greyish	7	'^reiiʃ	a. 淡灰色的
 greyish-green	10	ɡ'reɪɪʃɡr'i:n	灰绿色
 greyish-white	10	ɡ'reɪɪʃw'aɪt	灰白色
 greylag	10	ɡ'reɪlæɡ	n. 灰雁
 greyly	10	ɡ'reɪlɪ	adv. 带灰地
 greyness	8	ɡreɪnəs	（钢板酸洗缺陷）灰斑
-greys	10	ɡreiz	n. 灰色( grey的名词复数 ); 灰色衣服; 灰马; 白马
+greys	2	ɡreiz	n. 灰色( grey的名词复数 ); 灰色衣服; 灰马; 白马
 greyscale	10	'ɡreɪ.skeɪl	n. 灰度级；灰度等级
 greystone	9	'^reistәjn	n. [地]玄武石
 grg	10	d'ʒi:'ɑ:rdʒ'i:	分级，分类
@@ -6027,20 +6027,20 @@ grice	8	^rais	仔猪
 gricer	10	ɡrais	n. [主苏格兰英语]猪, (尤指)幼猪
 grid	4	grid	n. 格子, 栅格	[计] 网格
 grid metal	4	grɪd ˈmetl	铅板合金
-gridded	9	grɪd	n. (烤炙食物用的)烤架, 铁篦子；(门窗等的)(铁)格栅, 格子；[电子学]栅极,控制栅极(=control grid)	a. [美国俚语]橄榄球的
+gridded	4	grɪd	n. (烤炙食物用的)烤架, 铁篦子；(门窗等的)(铁)格栅, 格子；[电子学]栅极,控制栅极(=control grid)	a. [美国俚语]橄榄球的
 gridder	10	'^ridә	n. 橄榄球运动员
 griddle	7	'gridl	n. 平底锅, 矿筛	vt. 筛, 用平底锅烹调
 griddlecake	10	ɡ'rɪdlkeɪk	n. 热饼
-griddled	10	ˈɡridld	v. 筛, 烘( griddle的过去式和过去分词 )
-griddles	10	ˈɡridlz	n. 煎饼用浅锅, 矿筛( griddle的名词复数 )	v. 筛, 烘( griddle的第三人称单数 )
-griddling	10	ˈɡridlɪŋ	v. 筛, 烘( griddle的现在分词 )
+griddled	7	ˈɡridld	v. 筛, 烘( griddle的过去式和过去分词 )
+griddles	7	ˈɡridlz	n. 煎饼用浅锅, 矿筛( griddle的名词复数 )	v. 筛, 烘( griddle的第三人称单数 )
+griddling	7	ˈɡridlɪŋ	v. 筛, 烘( griddle的现在分词 )	n. 平底锅, 矿筛	vt. 筛, 用平底锅烹调
 gride	10	graid	vi. 擦刮	n. 刺耳擦刮声
 grided	10	ɡraidid	v. 擦刮( gride的过去式和过去分词 )
-griding	10	ɡraidɪŋ	v. 擦刮( gride的现在分词 )
+griding	10	ɡraidɪŋ	v. 擦刮( gride的现在分词 )	vi. 擦刮	n. 刺耳擦刮声
 gridiron	7	'gridaiәn	n. 烤架, 格状物
 gridlock	6	ˈgrɪdlɒk	n. 交通全面大堵塞; 僵局	v. （交通等）堵塞
-gridlocked	9	'grɪdlɒk	vi. 交通阻塞	n. 僵局；极端严重的全面交通壅塞
-grids	10	ɡ'rɪdz	n. 格子( grid的复数形式 ); 地图上的坐标方格; （输电线路、天然气管道等的）系统网络; （汽车比赛）赛车起跑线
+gridlocked	6	'grɪdlɒk	vi. 交通阻塞	n. 僵局；极端严重的全面交通壅塞
+grids	4	ɡ'rɪdz	n. 格子( grid的复数形式 ); 地图上的坐标方格; （输电线路、天然气管道等的）系统网络; （汽车比赛）赛车起跑线
 grief	4	gri:f	n. 伤心, 忧愁, 悲痛, 不幸, 灾难
 grief-stricken	10	'^ri:f,strikәn	a. 极度忧伤的
 grieg	9		n. 葛利格（挪威音乐之父）；格里格（歌曲名）
@@ -6049,8 +6049,8 @@ grievance	5	'gri:vәns	n. 委屈, 冤情, 苦况	[经] 不满(对雇用条件的
 grievancer	10	'griːv(ə)ns	n. 不平的事, 委屈, 冤情, 苦情；(对不公正行为的)不平, 不满, 怨愤, 愤懑；不满的理由, 抱怨的缘由
 grievant	10	'^ri:vәnt	n. 申诉人,提出不满意见交付仲裁者
 grieve	5	gri:v	vt. 使悲伤	vi. 悲痛, 伤心
-grieved	9		a. 伤心的
-grieves	10	ɡri:vz	n. 悲伤( grief的名词复数 ); 悲痛; 悲伤的事; 担心	v. 感到悲痛, 伤心( grieve的第三人称单数 ); 使…伤心
+grieved	5		a. 伤心的
+grieves	5	ɡri:vz	n. 悲伤( grief的名词复数 ); 悲痛; 悲伤的事; 担心	v. 感到悲痛, 伤心( grieve的第三人称单数 ); 使…伤心
 grieving	5	ɡri:vɪŋ	v. 感到悲痛, 伤心( grieve的现在分词 ); 使…伤心
 grievous	6	'gri:vәs	a. 痛苦的, 严重的, 充满悲伤的	[法] 极大的, 严重的, 惨无人道的
 grievously	8	ˈgri:vəslɪ	adv. 严重地
@@ -6072,31 +6072,31 @@ grill	4	gril	n. 烤架, 铁格子, 烤肉	v. 烧, 烤, 严加盘问, 给...装�
 grillade	10	ɡri'lɑ:d	n. [法语]一盆烤肉, 一份烤肉	vt. 烤(肉)
 grillage	10	'^rilidʒ	n. 格床
 grille	6	gril	n. 格子, 铁格子, 格子窗
-grilled	5	grild	a. 烤的, 炙过的, 有格子的
-grilled fish	5		n. 烤鱼
-grilles	10	grɪlz	n. 格子, 格栅( grille的复数形式 ); （汽车散热器的）护栅
-grilling	8		n. 格栅
+grilled	4	grild	a. 烤的, 炙过的, 有格子的
+grilled fish	4		n. 烤鱼
+grilles	6	grɪlz	n. 格子, 格栅( grille的复数形式 ); （汽车散热器的）护栅
+grilling	4		n. 格栅
 grillroom	10	'^rilrjm,-ru:m	n. 专营炙烤肉食的饭店/餐室
-grills	10	ɡrilz	n. 烤架( grill的名词复数 ); （一盘）烤肉; 格板; 烧烤餐馆	v. 烧烤( grill的第三人称单数 ); 拷问, 盘问
+grills	4	ɡrilz	n. 烤架( grill的名词复数 ); （一盘）烤肉; 格板; 烧烤餐馆	v. 烧烤( grill的第三人称单数 ); 拷问, 盘问
 grillwork	8	'^rilw\\\\:k	n. 格子形图案, 花格形装置
 grilse	10	grils	n. (产卵期的)鲑
 grim	4	grim	a. 冷酷的, 坚强的, 残忍的, 可怕的, 讨厌的
 grim-faced	10	'grimfeist	adj. 面孔铁青的
 grimace	5	gri'meis	n. 鬼脸, 怪相	vi. 扮鬼脸, 作怪相
-grimaced	10	ˈgrɪmɪst	v. 扮鬼相, 做鬼脸( grimace的过去式和过去分词 )
-grimaces	10	ˈgrɪmɪsiz	n. （表蔑视、厌恶等）面部扭曲, 鬼脸( grimace的名词复数 )	v. 扮鬼相, 做鬼脸( grimace的第三人称单数 )
-grimacing	9	grɪ'meɪsɪŋ	v. 扮鬼相, 做鬼脸( grimace的现在分词 )
+grimaced	5	ˈgrɪmɪst	v. 扮鬼相, 做鬼脸( grimace的过去式和过去分词 )
+grimaces	5	ˈgrɪmɪsiz	n. （表蔑视、厌恶等）面部扭曲, 鬼脸( grimace的名词复数 )	v. 扮鬼相, 做鬼脸( grimace的第三人称单数 )
+grimacing	5	grɪ'meɪsɪŋ	v. 扮鬼相, 做鬼脸( grimace的现在分词 )
 grimalkin	10	gri'mælkin	n. 猫, 老猫, 老刁妇, 怪老妇
 grime	7	graim	n. 尘垢, 煤尘, 污点	vt. 使污秽, 使...弄脏
-grimed	10	graɪmd	v. 污垢( grime的过去式和过去分词 )
+grimed	7	graɪmd	v. 污垢( grime的过去式和过去分词 )	n. 尘垢, 煤尘, 污点	vt. 使污秽, 使...弄脏
 grimes	7		n. 格兰姆斯（广州电气公司名称）
 grimily	10	'graimili	adv. 污秽地, 肮脏地
 griminess	10	ɡ'raɪmɪnɪs	n. 污秽
-griming	10	graɪmɪŋ	v. 污垢( grime的现在分词 )
+griming	7	graɪmɪŋ	v. 污垢( grime的现在分词 )	n. 尘垢, 煤尘, 污点	vt. 使污秽, 使...弄脏
 grimley	9		n. (Grimley)人名；(英)格里姆利
 grimly	5	'grimli	adv. 严格地, 冷酷地, 可怕地
 grimm	7	^rim	n. 格林姆（姓氏）
-grimmer	10	ɡrimə	a. 严酷的( grim的比较级 ); 严厉的; 阴冷的; 讨厌的
+grimmer	4	ɡrimə	a. 严酷的( grim的比较级 ); 严厉的; 阴冷的; 讨厌的
 grimness	8	'grimnis	n. 严格, 冷酷, 严峻
 grimsby	6	'ɡrimzbi	n. 格里姆斯比（英国城市）；格里姆斯比（足球队名称）；格里姆（男子名）
 grimy	6	'graimi	a. 污秽的, 肮脏的
@@ -6108,37 +6108,37 @@ grind away at	4		苦干,苦学,孜孜不倦地学
 grind down	4	ɡraind daun	用磨等磨碎; 用牙嚼碎; 压迫; 折磨
 grind on	4	ɡraind ɔn	坚定地、无情地向前移动
 grind out	4		用功做出
-grinded	10	graɪnd	vt. 磨碎；磨快	vi. 磨碎；折磨	n. 磨；苦工作	n. (Grind)人名；(法、德)格林德
+grinded	4	graɪnd	vt. 磨碎；磨快	vi. 磨碎；折磨	n. 磨；苦工作	n. (Grind)人名；(法、德)格林德
 grinder	6	'graindә	n. 推磨的人, 研磨者	[化] 磨床; 磨木机; 研磨机
 grindery	10	'^raindәri	n. 磨坊
-grinding	6	'graindiŋ	a. 刺耳的, 沉重的, 剧烈的	[化] 研磨; 磨碎
+grinding	4	'graindiŋ	a. 刺耳的, 沉重的, 剧烈的	[化] 研磨; 磨碎
 grindingly	10	'graindiŋli	adv. 虐待地, 苛刻地
 grindle	10	ɡ'raɪndl	弓鳍鱼
-grinds	10	ɡraindz	v. 磨碎, 嚼碎( grind的第三人称单数 ); 旋转开动; 压迫, 折磨
+grinds	4	ɡraindz	v. 磨碎, 嚼碎( grind的第三人称单数 ); 旋转开动; 压迫, 折磨
 grindstone	8	'graindstәun	n. 磨石, 砂轮, 石磨	[机] 磨石
-grindstones	10	ˈgraɪndˌstəʊnz	n. 磨石( grindstone的复数形式 ); 砂轮; 持续辛勤地工作; 努力不懈
+grindstones	8	ˈgraɪndˌstəʊnz	n. 磨石( grindstone的复数形式 ); 砂轮; 持续辛勤地工作; 努力不懈
 gringa	9	'ɡriŋɡə	n. [贬义]外国女人(西班牙人和拉丁美洲人用以称美英血统的人)
 gringo	7	'griŋgәu	n. 外国佬(贬)
-grinning	6		笑嘻嘻
-grins	10	ɡrinz	v. 露齿而笑( grin的第三人称单数 ); 露齿笑着表示
+grinning	3		笑嘻嘻
+grins	3	ɡrinz	v. 露齿而笑( grin的第三人称单数 ); 露齿笑着表示
 griot	8		（西非, 尤指旧时的）部族史（或传统）说唱艺人
 grip	3	grip	n. 紧握, 柄, 握力, 握手方式, 手提包, 掌握, 支配, 控制	vt. 抓紧, 抱住, 吸住, 掌握	vi. 握牢, 有吸引力
 grip brake	4		手刹车
 gripe	7	graip	n. 紧握, 柄, 把手, 控制	vt. 抓紧, 抱住, 使肠痛, 激怒	vi. 肠绞痛, 抱怨
-griped	10	graɪpt	v. 感到或引起腹或肠绞痛( gripe的过去式和过去分词 ); 抱怨（某人[某事物]）, 发牢骚
+griped	7	graɪpt	v. 感到或引起腹或肠绞痛( gripe的过去式和过去分词 ); 抱怨（某人[某事物]）, 发牢骚
 griper	10	ɡ'raɪpər	<美俚>爱发牢骚的人
-gripes	10	ɡraips	n. <非正>腹部绞疼; 怨言( gripe的名词复数 ); 不平; 不满	v. 感到或引起腹或肠绞痛( gripe的第三人称单数 ); 抱怨（某人[某事物]）, 发牢骚
-griping	9	ˈgraɪpɪŋ	v. 感到或引起腹或肠绞痛( gripe的现在分词 ); 抱怨（某人[某事物]）, 发牢骚; 偏舵
+gripes	7	ɡraips	n. <非正>腹部绞疼; 怨言( gripe的名词复数 ); 不平; 不满	v. 感到或引起腹或肠绞痛( gripe的第三人称单数 ); 抱怨（某人[某事物]）, 发牢骚
+griping	7	ˈgraɪpɪŋ	v. 感到或引起腹或肠绞痛( gripe的现在分词 ); 抱怨（某人[某事物]）, 发牢骚; 偏舵
 gripman	10	ɡ'rɪpmæn	挂车工, 缆车司机
 grippage	10	'^ripidʒ	抓握性, 抓握能力
 grippe	10	grip	n. 流行性感冒	[医] 流行性感冒, 流感
-gripped	10	ɡript	v. 抓紧( grip的过去式和过去分词 ); 吸引; 引起; 使感兴趣
+gripped	3	ɡript	v. 抓紧( grip的过去式和过去分词 ); 吸引; 引起; 使感兴趣
 gripper	8	'^ripә	n. 握者, 抓爪, 抓器, 夹子	[计] 机械爪, 夹子
-gripping	6		a. 抓的, 吸引人的, 扣人心弦的, 夹的
+gripping	3		a. 抓的, 吸引人的, 扣人心弦的, 夹的
 gripple	10	'^ripl	a. <英方>贪婪的
 grippy	9	ˈɡripi	a. <口>患流行性感冒的
 gripsack	10	'^ripsæk	n. 手提包, 旅行包
-gript	10	^ript	v. grip的过去式及过去分词
+gript	3	^ript	v. grip的过去式及过去分词	n. 紧握, 柄, 握力, 握手方式, 手提包, 掌握, 支配, 控制	vt. 抓紧, 抱住, 吸住, 掌握	vi. 握牢, 有吸引力
 griqua	10	'ɡri:kwə	adj. 格里夸人的	n. 格里夸语; 格里夸人(欧非混血血统的南非人)
 gris	8		abbr. 网格资源信息服务（ Grid Resource Information Service）
 grisaille	8	^ri'zeil	n. 纯以灰色的装饰画法, 纯灰色画
@@ -6169,21 +6169,21 @@ gristly	10	'^risli	a. 软骨的, 似软骨的
 gristmill	9	'gristmil	n. 磨粉厂
 grit	5	grit	n. 砂砾, 粗砂石	vt. 覆以砂砾, 咬牙切齿地说	vi. 摩擦作声
 grith	10	ɡə'rɪθ	n. <古>避难所； 和平, 安全, 庇护
-grits	10	grits	n. 粗磨粉；粗燕麦粉；（美）粗玉米粉
+grits	5	grits	n. 粗磨粉；粗燕麦粉；（美）粗玉米粉
 gritstone	8	'^ritstәun	n. 粗砂岩
-gritted	8	grɪtid	v. 以沙砾覆盖（某物）, 撒沙砾于( grit的过去式和过去分词 ); 咬紧牙关
+gritted	5	grɪtid	v. 以沙砾覆盖（某物）, 撒沙砾于( grit的过去式和过去分词 ); 咬紧牙关
 gritter	10	'^ritә	铺砂机
-grittier	10	ˈɡritiə	a. 多沙的, 刚强的( gritty的比较级 )
+grittier	5	ˈɡritiə	a. 多沙的, 刚强的( gritty的比较级 )
 grittiness	9	'gritinis	n. 有砂砾, 坚韧不拔
-gritting	10	grɪtɪŋ	v. 以沙砾覆盖（某物）, 撒沙砾于( grit的现在分词 ); 咬紧牙关
+gritting	5	grɪtɪŋ	v. 以沙砾覆盖（某物）, 撒沙砾于( grit的现在分词 ); 咬紧牙关
 gritty	5	'griti	a. 有砂砾的, 坚韧不拔的
 grivation	10	^ri'veiʃәn	栅格差
 griz	10	ɡ'rɪz	abbr. grizzly 铁栅筛，棒栅筛
 grizzle	8	'grizl	n. 灰色, 灰色物, 斑白头发	vi. 变成灰色, 抱怨	vt. 使成灰色
 grizzled	7	'grizld	a. 灰色的, 头发斑白的
-grizzles	10	ˈɡrizlz	v. （尤指儿童）哭着不停地抱怨（某事）( grizzle的第三人称单数 )
-grizzlies	10	ˈgrɪzli:z	n. 北美洲灰熊( grizzly的名词复数 )
-grizzling	10	ˈɡrizlɪŋ	v. （尤指儿童）哭着不停地抱怨（某事）( grizzle的现在分词 )
+grizzles	8	ˈɡrizlz	v. （尤指儿童）哭着不停地抱怨（某事）( grizzle的第三人称单数 )
+grizzlies	6	ˈgrɪzli:z	n. 北美洲灰熊( grizzly的名词复数 )
+grizzling	8	ˈɡrizlɪŋ	v. （尤指儿童）哭着不停地抱怨（某事）( grizzle的现在分词 )
 grizzly	6	'grizli	a. 略为灰色的, 呈灰色的	n. 灰熊
 grizzlyman	10	'^rizlimәn	格筛工
 grm	10	d'ʒi:'ɑ:r'em	abbr. gram (me) 克（重量单位）; grammar 语法; germination 萌芽; gaseous rad
@@ -6192,15 +6192,15 @@ groan	4	grәun	n. 呻吟, 叹息	vi. 呻吟, 抱怨, 受压迫	vt. 呻吟地说
 groan for	4		渴望
 groan out	4		呻吟着说
 groan under	4		受虐待, 受压迫
-groaned	10	ɡrəund	v. 呻吟( groan的过去式和过去分词 ); 发牢骚; 抱怨; 受苦
-groaning	8		n. 呻吟；活塞在气缸内的不正常声；哼声
-groans	10	ɡrəunz	n. 呻吟, 叹息( groan的名词复数 ); 呻吟般的声音	v. 呻吟( groan的第三人称单数 ); 发牢骚; 抱怨; 受苦
+groaned	4	ɡrəund	v. 呻吟( groan的过去式和过去分词 ); 发牢骚; 抱怨; 受苦
+groaning	4		n. 呻吟；活塞在气缸内的不正常声；哼声
+groans	4	ɡrəunz	n. 呻吟, 叹息( groan的名词复数 ); 呻吟般的声音	v. 呻吟( groan的第三人称单数 ); 发牢骚; 抱怨; 受苦
 groat	9	grәut	n. 格罗特(英国古银币), 少量
 groatcake	10	'^rәutkeik	细燕麦粉蛋糕
 groats	9	^rәuts	n. 碾去壳的燕麦(小麦)
 grocer	6	'grәusә	n. 食品商
-groceries	5		n. 食品, 杂货
-grocers	10	ˈɡrəusəz	n. 食品杂货商( grocer的复数形式 )
+groceries	3		n. 食品, 杂货
+grocers	6	ˈɡrəusəz	n. 食品杂货商( grocer的复数形式 )	n. 食品商
 grocery	3	'grәusәri	n. 食品杂货店, 食品杂货业
 grocery bag	3	ˈgrəʊsəri: bæɡ	食品杂贷袋
 grocery list	3		购物清单
@@ -6218,31 +6218,31 @@ grogram	10	'grɒgrәm	n. 格罗格兰姆呢
 grogshop	10	'grɒgʃɒp	n. 酒店, 小酒馆
 groid	10	^rɔid	n. <美俚>黑人
 groin	5	^rɔin	n. 腹股沟, 交叉拱	[医] 腹股沟
-groined	10	grɒɪn	n. [解剖] 腹股沟；交叉拱	vt. 使成穹棱
-groins	10	ɡrɔinz	n. 腹股沟, （水利工程）交叉拱( groin的名词复数 )
+groined	5	grɒɪn	n. [解剖] 腹股沟；交叉拱	vt. 使成穹棱
+groins	5	ɡrɔinz	n. 腹股沟, （水利工程）交叉拱( groin的名词复数 )
 grok	10	^rɔk	v. <美俚>通过神入作用而理解,体验(神入)
 grommet	8	'grɒmit	n. 扣眼, 索环	[医] 金属孔眼(衣服、皮革中)
 gromwell	10	'^rɔmwәl	n. 紫草属植物(尤指药用紫草)
 groningen	9	'ɡrəuniŋən	n. 格罗宁根（荷兰城市）
 gronk	10	^rɔŋk	vi.<美口>[计]停止工作(out)
 groom	5	gru:m	n. 马夫, 新郎, 男仆	vt. 喂马, 使...整洁, 推荐	vi. 打扮, 穿戴
-groomed	8	gru:md	v. 照料或梳洗（马等）( groom的过去式和过去分词 ); 使做好准备; 训练; （给动物）擦洗
+groomed	5	gru:md	v. 照料或梳洗（马等）( groom的过去式和过去分词 ); 使做好准备; 训练; （给动物）擦洗
 groomer	8		美容师
-grooming	8		n. 修饰
-grooms	10	ɡrumz	n. 新郎( groom的名词复数 ); 马夫	v. 照料或梳洗（马等）( groom的第三人称单数 ); 使做好准备; 训练; （给动物）擦洗
+grooming	5		n. 修饰
+grooms	5	ɡrumz	n. 新郎( groom的名词复数 ); 马夫	v. 照料或梳洗（马等）( groom的第三人称单数 ); 使做好准备; 训练; （给动物）擦洗
 groomsman	8	'gru:mzmәn	n. 男傧相
 groomsmen	10	'ɡru:mzmən	n. 男傧相, 伴郎( groomsman的名词复数 )
 groove	5	gru:v	n. 凹槽, 惯例, 理想境况	vt. 开槽于
 grooveability	10	'^ru:vә'biliti	沟纹耐久性
-grooved	8	ɡru:vd	a. 带纹道的；表面有沟槽的
+grooved	5	ɡru:vd	a. 带纹道的；表面有沟槽的
 groovelike	10	'^ru:vlaik	a. 缺乏独创性的,老一套的,墨守成规的
 groover	10	'^ru:vә	n. 挖槽者, 挖槽机, 挖槽工具
-grooves	10	ɡru:vz	n. 沟( groove的名词复数 ); 槽; 老一套; （某种）音乐节奏	v. 沟( groove的第三人称单数 ); 槽; 老一套; （某种）音乐节奏
+grooves	5	ɡru:vz	n. 沟( groove的名词复数 ); 槽; 老一套; （某种）音乐节奏	v. 沟( groove的第三人称单数 ); 槽; 老一套; （某种）音乐节奏
 groovy	7	'gru:vi	a. 槽的, 墨守成规的
 grope	5	grәup	v. 摸索	n. 摸索
-groped	10	ɡrəupt	v. 暗中摸, 摸索( grope的过去式和过去分词 ); 探索, 搜寻
-gropes	10	ɡrəups	v. 暗中摸, 摸索( grope的第三人称单数 ); 探索, 搜寻
-groping	8	'ɡrɔpiŋ	a. 暗中摸索的；探索的
+groped	5	ɡrəupt	v. 暗中摸, 摸索( grope的过去式和过去分词 ); 探索, 搜寻
+gropes	5	ɡrəups	v. 暗中摸, 摸索( grope的第三人称单数 ); 探索, 搜寻
+groping	5	'ɡrɔpiŋ	a. 暗中摸索的；探索的
 gropingly	10	'grәupiŋli	adv. 摸索着, 暗中摸索地
 gros	9	ɡrәus	n. 横棱绸
 grosbeak	9	'grәusbi:k	n. 松雀
@@ -6253,10 +6253,10 @@ gross out	3		惹人讨厌；冒犯
 gross profit margin	3	ɡrəus ˈprɑfɪt ˈmɑ:dʒin	毛利额，毛利率
 gross ton	3	ɡrəus tʌn	n. 英吨; 重吨; 长吨
 grossdeutsch	10	'^rәjsdɔitʃ	<德>adj.(包括奥地利的)大德意志的
-grossed	10	ɡrəust	v. 获得（…的）总收入( gross的过去式和过去分词 )
-grosser	10	'ɡrәusә	n. 赚钱的产品或生产
-grosses	10	ɡrəusiz	v. 获得（…的）总收入( gross的第三人称单数 )
-grossing	10	ɡrəusɪŋ	v. 获得（…的）总收入( gross的现在分词 )
+grossed	3	ɡrəust	v. 获得（…的）总收入( gross的过去式和过去分词 )
+grosser	3	'ɡrәusә	n. 赚钱的产品或生产
+grosses	3	ɡrəusiz	v. 获得（…的）总收入( gross的第三人称单数 )
+grossing	3	ɡrəusɪŋ	v. 获得（…的）总收入( gross的现在分词 )
 grossly	5	'grәusli	adv. 非常, 很, 粗
 grossman	8		n. (Grossman)人名；(德、英、捷)格罗斯曼
 grossness	9	'grәusnis	n. 肥满, 粗杂, 粗劣
@@ -6271,13 +6271,13 @@ grotesquerie	9	grәu'teskәri	n. 怪异图案, 奇怪, 可笑
 grotesqueries	10	grəʊˈteskəri:z	n. 怪诞，古怪( grotesquery的名词复数 )
 grottier	10	ˈɡrɔtiə	a. 难看的, 令人不愉快的( grotty的比较级 )
 grotto	7	'grɒtәu	n. 洞穴, 岩穴, 洞室
-grottos	10	ɡ'rɒtəʊz	n. （吸引人的）岩洞, 洞穴, （人挖的）洞室( grotto的复数形式 )
+grottos	7	ɡ'rɒtəʊz	n. （吸引人的）岩洞, 洞穴, （人挖的）洞室( grotto的复数形式 )
 grotty	8	'^rɔti	a. 坏的, 恶劣的, 龌龊的
 grouch	8	grautʃ	n. 脾气的发作, 坏脾气, 不高兴的人, 心怀不满	vi. 闹脾气, 发牢骚
-grouched	10	graʊtʃ	n. 心怀不满；不高兴的人；抱怨	vi. 发牢骚；闹脾气；抱怨
-grouches	10	graʊtʃiz	n. 爱抱怨的人( grouch的名词复数 ); 脾气坏的人; 牢骚; 生气
+grouched	8	graʊtʃ	n. 心怀不满；不高兴的人；抱怨	vi. 发牢骚；闹脾气；抱怨
+grouches	8	graʊtʃiz	n. 爱抱怨的人( grouch的名词复数 ); 脾气坏的人; 牢骚; 生气
 grouchily	10	'grautʃili	adv. 不高兴地
-grouching	10	graʊtʃ	n. 心怀不满；不高兴的人；抱怨	vi. 发牢骚；闹脾气；抱怨
+grouching	8	graʊtʃ	n. 心怀不满；不高兴的人；抱怨	vi. 发牢骚；闹脾气；抱怨
 groucho	9		n. (Groucho)人名；(英)格劳乔
 grouchy	8	'grautʃi	a. 不高兴的, 不平的
 ground	1	graund	n. 土地, 战场, 场地, 地面, 范围	a. 土地的, 地面上的	vt. 放在地上, 使搁浅, 打基础, 给...以训练	vi. 搁浅, 落地, 根据, 基于
@@ -6326,7 +6326,7 @@ groundbreaker	10	'ɡraʊnd,breɪkə	n. 创始者；改进者
 groundbreaking	6	ˈgraʊndbreɪkɪŋ	a. 开创性的, 突破性的
 groundcloth	10	ɡraʊndk'lɒθ	n. （扎营时用的）防潮地席
 groundcrew	10	ɡraʊndk'ru:	地勤人员
-grounded	7	'^raundid	a. [物]接地的；有基础的
+grounded	1	'^raundid	a. [物]接地的；有基础的
 groundedly	10	'ɡrəʊndɪdlɪ	a. 有根据的, 理由充分的
 grounder	7	'graundә	n. 滚球, 创立者, 创业者
 groundfire	10	'^rajnd,faiә(r)	n. 地面对空火力,地面防空火力
@@ -6338,7 +6338,7 @@ groundless	7	'^aundlis	a. 无根据的, 无理由的	[法] 无根据的, 无理�
 groundlessly	10	'graundlisli	adv. 毫无根据地
 groundling	9	'^raundliŋ	匍匐植物, 没鉴赏力的低俗观众
 groundnut	9	'graundnʌt	n. 野豆, 落花生
-groundnuts	10	ˈɡraundnʌts	n. 落花生( groundnut的复数形式 )
+groundnuts	9	ˈɡraundnʌts	n. 落花生( groundnut的复数形式 )	n. 野豆, 落花生
 groundout	9	'^rajndajt	n. [棒](击球员击出内场地滚球后的)被杀出局
 groundprox	10	'^rajndprɔks	n. [空](为避免撞地而装在飞机上的)贴地飞行导航仪
 groundsel	10	'graundsl	n. 千里光属植物
@@ -6361,39 +6361,39 @@ group participation	3	ɡru:p pɑ:ˌtɪsəˈpeɪʃən	集体参与
 group therapy	3	ɡru:p ˈθerəpi	n. 集体治疗
 group work	1	ɡru:p wə:k	小组作业
 group-specific	10	ɡ'ru:pspəs'ɪfɪk	类属特异性的
-grouped	9		a. 化合的；分组的
+grouped	1		a. 化合的；分组的
 grouper	7	'gru:pә	n. 石斑鱼
 groupie	7		n. 追随歌星的年轻女子, 歌星倾慕者
-groupies	10	ˈgru:pi:z	n. 流行乐队迷, 想与流行乐队成员发生性关系的少女( groupie的复数形式 )
+groupies	9	ˈgru:pi:z	n. 流行乐队迷, 想与流行乐队成员发生性关系的少女( groupie的复数形式 )
 grouping	4	'gru:piŋ	n. 分组	[计] 组
-groupings	10	ˈgru:pɪŋz	n. 归类, 编组（工作）( grouping的复数形式 )
+groupings	4	ˈgru:pɪŋz	n. 归类, 编组（工作）( grouping的复数形式 )
 groupmail	10	ˊgruːpmeil	组邮件,(这是一种信件共享方法)
-groups	8		n. 群组, 组；用户组；团体（group的复数形式）
+groups	1		n. 群组, 组；用户组；团体（group的复数形式）
 groupthink	9	'^ru:pθiŋk	n. 小集团思想
 groupuscule	10	'^ru:pә,skju:l	n. 小团体,小派别
 groupware	9		[计] 集体件, 协同件, 组合件, 组用软件
 groupy	9	'ɡru:pi	a. 易于组合的；趋于归组的；合群的, 不搞个人英雄主义的
 grouse	6	graus	n. 松鸡, 牢骚	vi. 埋怨
-groused	10	graʊst	v. 抱怨, 发牢骚( grouse的过去式和过去分词 )
+groused	6	graʊst	v. 抱怨, 发牢骚( grouse的过去式和过去分词 )
 grouser	10	'^rausә	n. 惯出怨言的人, 老是发牢骚的人
-grouses	10	graʊsiz	n. 松鸡( grouse的名词复数 ); 松鸡肉	v. 抱怨, 发牢骚( grouse的第三人称单数 )
+grouses	6	graʊsiz	n. 松鸡( grouse的名词复数 ); 松鸡肉	v. 抱怨, 发牢骚( grouse的第三人称单数 )
 grousing	9	graʊsɪŋ	v. 抱怨, 发牢骚( grouse的现在分词 )
 grout	7	graut	n. 薄泥浆, 水泥浆	vt. 用薄泥浆填塞, (猪)用鼻子拱
-grouted	10	ɡrautid	v. 用薄泥浆填塞, （猪等）用鼻子拱( grout的过去式和过去分词 )
-grouting	9		n. 灌浆, 灌水泥浆	[机] 灌浆
-grouts	10	ɡrauts	n. 薄泥浆, 水泥浆( grout的名词复数 )	v. 用薄泥浆填塞, （猪等）用鼻子拱( grout的第三人称单数 )
+grouted	7	ɡrautid	v. 用薄泥浆填塞, （猪等）用鼻子拱( grout的过去式和过去分词 )
+grouting	7		n. 灌浆, 灌水泥浆	[机] 灌浆
+grouts	7	ɡrauts	n. 薄泥浆, 水泥浆( grout的名词复数 )	v. 用薄泥浆填塞, （猪等）用鼻子拱( grout的第三人称单数 )
 grouty	10	'^rauti	闷闷不乐的, 心情不佳的, 泥泞的, 脏的
 grove	4	grәuv	n. 小树林
 grovel	7	'grɒvl	vi. 趴, 匍匐, 卑躬屈膝
 groveling	10	'ɡrɔvәliŋ	a. 匍匐的；卑躬屈节的
 grovelingly	10	ˊgrɒvliŋli	adv. 匍匐地;卑躬折节地
-grovelled	10	ˈgrɔvəld	v. 卑躬屈节, 奴颜婢膝( grovel的过去式和过去分词 ); 趴
+grovelled	7	ˈgrɔvəld	v. 卑躬屈节, 奴颜婢膝( grovel的过去式和过去分词 ); 趴
 groveller	10	ˊgrɒvlә	n. 五体投地者;卑恭屈节者
-grovelling	9		a. 趴着的, 卑躬屈节的
+grovelling	7		a. 趴着的, 卑躬屈节的
 grovellingly	10	ˊgrɒvliŋli	adv. 匍匐地;卑躬折节地
-grovels	10	ˈgrɔvəlz	v. 卑躬屈节, 奴颜婢膝( grovel的第三人称单数 ); 趴
+grovels	7	ˈgrɔvəlz	v. 卑躬屈节, 奴颜婢膝( grovel的第三人称单数 ); 趴
 grover	8		n. 格鲁佛氏；调弦系统；卷弦器
-groves	7	grəuvz	n. 格罗夫斯（男子名）（女子名）或（姓氏）
+groves	4	grəuvz	n. 格罗夫斯（男子名）（女子名）或（姓氏）
 groving	10	grəʊv	n. 小树林, 树丛；果树林, 果园
 grovy	10	'^rәuvi	a. 树丛的,树丛般的,在树丛中的
 grow	1	grәu	vt. 种植, 使长满	vi. 生长, 变成, 发展
@@ -6410,40 +6410,40 @@ grow over	1	ɡrəu ˈəuvə	覆盖…
 grow up	1		成熟, 成年, 发展, 逐渐形成
 grow wild	2		野生,自然生长
 grower	4	'grәuә	n. 栽培者, 生长物
-growing	2	'grәuiŋ	a. 成长的
-growing point	2	ˈgrəʊɪŋ pɔint	生长点
-growing season	2	ˈgrəʊɪŋ ˈsi:zən	生长季节, 生育期
+growing	1	'grәuiŋ	a. 成长的
+growing point	1	ˈgrəʊɪŋ pɔint	生长点
+growing season	1	ˈgrəʊɪŋ ˈsi:zən	生长季节, 生育期
 growl	5	graul	n. 吠声, 咆哮声	v. 怒吠, 咆哮, 吼
-growled	10	ɡrauld	v. （动物）发狺狺声, （雷）作隆隆声( growl的过去式和过去分词 ); 低声咆哮着说
+growled	5	ɡrauld	v. （动物）发狺狺声, （雷）作隆隆声( growl的过去式和过去分词 ); 低声咆哮着说
 growler	10	'^raulә	n. 嗥叫的动物, 轰鸣的东西, 咆哮的人	[电] 咆哮器
 growlery	10	'^raulәri	n. 嗥叫, 轰鸣, 咆哮, 私室
-growling	8		a. 咆哮的, 隆隆响的
+growling	5		a. 咆哮的, 隆隆响的
 growlingly	10	'grauliŋli	adv. 怒吠地, 咆哮地, 气冲冲抱怨地
-growls	10	ɡraulz	v. （动物）发狺狺声, （雷）作隆隆声( growl的第三人称单数 ); 低声咆哮着说
+growls	5	ɡraulz	v. （动物）发狺狺声, （雷）作隆隆声( growl的第三人称单数 ); 低声咆哮着说
 growly	10	'^rajli	a. 咆哮的,轰隆的,似咆哮声的
-grown	6	grәun	a. 长大的, 成年的, 长满某物的	grow的过去分词
+grown	1	grәun	a. 长大的, 成年的, 长满某物的	grow的过去分词
 grown-up	7		a. 成熟的, 已经成人的	n. 成人, 大人
 grownup	9	'ɡrәun.ʌp	n. 成年人
-grownups	10	'ɡrəun,ʌp	n. 成年人	a. 已长成的
-grows	10	ɡrəuz	v. 种植( grow的第三人称单数 ); 扩大; 扩展; 增加
+grownups	9	'ɡrəun,ʌp	n. 成年人	a. 已长成的
+grows	1	ɡrəuz	v. 种植( grow的第三人称单数 ); 扩大; 扩展; 增加
 growth	1	grәuθ	n. 生长, 栽培, 增长	[计] 等比级数
 growth industry	1	ɡrəuθ ˈindəstri	增长行业; 发展中工业
 growthful	10	'ɡrəʊθfʊl	a. 生长旺盛的, 长势良好的；生机勃勃的
 growthman	10	'^rәjθmәn	n. 主张经济发展政策的人
 growthmanship	10	'^rәjθmәnʃip	n. 经济发展政策
-growths	10	ɡ'rəʊθs	n. 生长( growth的复数形式 ); 增加; 生长物; 经济增长
+growths	1	ɡ'rəʊθs	n. 生长( growth的复数形式 ); 增加; 生长物; 经济增长
 groyne	9	grɒin	n. 丁坝, 防波堤	vt. 筑造防波堤
 grozing	10	'^rәjziŋ	iron用于烫平铅管接头的烙铁
 grozny	10	'ɡrəuzni	n. 格罗兹尼（车臣共和国首府）
 grp	9		abbr. 接地继电器盘（ground relay panel）
 grub	6	grʌb	n. 幼虫, 乏味之人	v. 寻找, 翻掘
 grubb	8		n. (Grubb)人名；(英)格拉布；(瑞典)格鲁布
-grubbed	10	grʌbd	v. （急切地但通常为不得法地）寻找（尤指资料）( grub的过去式和过去分词 ); 挖土; 找到（不好的人或东西）; 掘出
+grubbed	6	grʌbd	v. （急切地但通常为不得法地）寻找（尤指资料）( grub的过去式和过去分词 ); 挖土; 找到（不好的人或东西）; 掘出
 grubber	10	'^rʌbә	n. 挖掘者, 孜孜工作的人
-grubbier	10	ˈɡrʌbiə	a. 肮脏的, 不洁的( grubby的比较级 )
-grubbing	10	ɡ'rʌbɪŋ	v. （急切地但通常为不得法地）寻找（尤指资料）( grub的现在分词 ); 挖土; 找到（不好的人或东西）; 掘出
+grubbier	6	ˈɡrʌbiə	a. 肮脏的, 不洁的( grubby的比较级 )
+grubbing	6	ɡ'rʌbɪŋ	v. （急切地但通常为不得法地）寻找（尤指资料）( grub的现在分词 ); 挖土; 找到（不好的人或东西）; 掘出
 grubby	6	'grʌbi	a. 污秽的, 肮脏的, 生蛆的
-grubs	10	grʌbz	n. 蛴螬, 蛆( grub的名词复数 ); <俚>食物	v. （急切地但通常为不得法地）寻找（尤指资料）( grub的第三人称单数 ); 挖土; 找到（不好的人或东西）; 掘出
+grubs	6	grʌbz	n. 蛴螬, 蛆( grub的名词复数 ); <俚>食物	v. （急切地但通常为不得法地）寻找（尤指资料）( grub的第三人称单数 ); 挖土; 找到（不好的人或东西）; 掘出
 grubstake	10	'^rʌbsteik	n. 贷款
 grubstaked	10	ˈɡrʌbsteikt	v. 以利益条件供给资金( grubstake的过去式和过去分词 )
 grubstakes	10	ˈɡrʌbsteiks	v. 以利益条件供给资金( grubstake的第三人称单数 )
@@ -6451,8 +6451,8 @@ grubstaking	10	ˈɡrʌbsteikɪŋ	v. 以利益条件供给资金( grubstake的现
 grubstreet	10	'^rʌbstri:t	a. 潦倒文人的,文丐的,文丐作品式的
 grubworm	10	ɡ'rʌbwɜ:m	蛆
 grudge	6	grʌdʒ	n. 怨恨, 恶意	vt. 怀恨, 嫉妒, 吝惜
-grudges	10	ɡrʌdʒz	n. 不满, 怨恨, 妒忌( grudge的名词复数 )
-grudging	7	'grʌdʒiŋ	a. 不愿的, 勉强的
+grudges	6	ɡrʌdʒz	n. 不满, 怨恨, 妒忌( grudge的名词复数 )
+grudging	6	'grʌdʒiŋ	a. 不愿的, 勉强的
 grudgingly	6	'grʌdʒiŋli	adv. 勉强地；不情愿地
 grue	10	gru:	vi. 发抖	n. 战栗
 grueing	10	ɡru:	n. 颤抖，战栗；可怕，可怖	vi. [苏格兰英语]战栗；感到恐怖
@@ -6468,17 +6468,17 @@ gruffness	9		生硬	粗鲁
 grugru	10	'ɡruːɡruː	n. 【植物】(西印度群岛的)格鲁格鲁棕榈(Acrocomia totai) [亦作grugru palm]
 grum	10	^rʌm	a. 闷闷不乐的,阴郁的
 grumble	5	'grʌmbl	n. 怨言, 满腹牢骚	vi. 抱怨, 发牢骚, 发隆隆声	vt. 抱怨
-grumbled	10	ˈɡrʌmbld	v. 抱怨( grumble的过去式和过去分词 ); 发牢骚; 咕哝; 发哼声
+grumbled	5	ˈɡrʌmbld	v. 抱怨( grumble的过去式和过去分词 ); 发牢骚; 咕哝; 发哼声
 grumbler	10	'grʌmblә	n. 发牢骚的人
-grumbles	10	ˈɡrʌmblz	v. 抱怨( grumble的第三人称单数 ); 发牢骚; 咕哝; 发哼声
-grumbling	8	'^rʌmbliŋ	a. 出怨言的；喃喃鸣不平的
+grumbles	5	ˈɡrʌmblz	v. 抱怨( grumble的第三人称单数 ); 发牢骚; 咕哝; 发哼声
+grumbling	5	'^rʌmbliŋ	a. 出怨言的；喃喃鸣不平的
 grumblingly	10	'grʌmbliŋli	adv. 抱怨着, 发牢骚着
 grume	10	gru:m	n. 凝块, 凝血	[医] 凝块, 小堆
 grumman	8		格鲁曼（美国安全公司）
 grummet	10	'^rʌmet, -mit	n. 绝缘垫圈, 〈航海〉索眼, 索环
 grumous	10	'gru:mәs	a. 由聚团颗粒而成的, 凝结的, 浓厚的
 grump	9	^rʌmp	n. 一阵坏脾气, 发火, 脾气坏的人	vi. 闹情绪, 发牢骚
-grumpier	10	ˈgrʌmpi:ə	a. 脾气坏的, 生气的( grumpy的比较级 )
+grumpier	7	ˈgrʌmpi:ə	a. 脾气坏的, 生气的( grumpy的比较级 )
 grumpily	8	'ɡrʌmpɪlɪ	adv. 生气地; 性情乖戾地, 脾气粗暴地
 grumpiness	9		n. 暴躁；乖戾
 grumpish	10	'^rʌmpiʃ	a. 脾气坏的, 性情乖戾的, 脾气暴躁的
@@ -6489,13 +6489,13 @@ grunger	10	ɡrʌndʒ	n. [俚语]；难看的东西；令人讨厌的东西；蹩
 grungy	8	'^rʌndʒi	a. <美俚>蹩脚的,低劣的,丑的,脏的,邋遢的
 grunion	10	'^rʌnjәn	n. (加利福尼亚)银汉鱼(一种上岸产卵的鲱形海鱼)
 grunt	5	grʌnt	vi. 作呼噜声	vt. 咕哝	n. 呼噜声, 咕哝
-grunted	10	ɡrʌntid	v. （猪等）作呼噜声( grunt的过去式和过去分词 ); （指人）发出类似的哼声; 咕哝着说
+grunted	5	ɡrʌntid	v. （猪等）作呼噜声( grunt的过去式和过去分词 ); （指人）发出类似的哼声; 咕哝着说
 grunter	10	'^rʌntә	n. 作猪哼者, 猪
-grunting	9	'^rʌntiŋ	a. 呼噜的, 咕哝的	[医] 嗯嗯声
+grunting	5	'^rʌntiŋ	a. 呼噜的, 咕哝的	[医] 嗯嗯声
 gruntle	10	'^rʌntl	vi.咕哝,嘀咕	vt.使高兴, 使满意
 gruntled	10	'^rʌntld	a. <口>高兴的,满意的
 gruntling	10	'^rʌntliŋ	n. 小猪
-grunts	10	ɡrʌnts	v. （猪等）作呼噜声( grunt的第三人称单数 ); （指人）发出类似的哼声; 咕哝着说; 石鲈
+grunts	5	ɡrʌnts	v. （猪等）作呼噜声( grunt的第三人称单数 ); （指人）发出类似的哼声; 咕哝着说; 石鲈
 gruppetto	10	^ru:'petәj	<意>n.[音]回音
 grutch	10	^rʌtʃ	vi.抱怨,发牢骚	vt.勉强地给, 勉强地准许
 grutten	10	'^rʌtən	greet的过去分词
@@ -6523,7 +6523,7 @@ guajira	10	^wɑ:'hiәrә	<西>n.瓜希拉舞曲(一种古巴农民舞舞曲)
 guam	8	'gwɑ:m	n. 关岛
 guan	9	ɡwɑ:n	n. 中南美所产的冠雉（外形似火鸡）
 guanaco	9	gwә'nɑ:kәu	n. 南美野生羊驼
-guanacos	10	ɡwəˈnɑ:kəuz	n. 产于南美安第斯山脉的骆马( guanaco的名词复数 )
+guanacos	9	ɡwəˈnɑ:kəuz	n. 产于南美安第斯山脉的骆马( guanaco的名词复数 )
 guanethidine	10	^wɑ:'neθidi:n, -din	n. 胍乙啶( 一种降血压药 )
 guangdong	9	'^wɑ:ŋ'djŋ	广东(位于中国南部)
 guangzhou	10	'ɡwɑ:ŋ'dʒəu	n. 广州（广东省省会）
@@ -6540,11 +6540,11 @@ guarana	9		[医] 瓜拉那, 巴西可可
 guarantee	3	.gærәn'ti:	n. 担保, 抵押品, 保证书	vt. 保证, 担保
 guarantee against	3		保证不
 guarantee from	3		保证不
-guaranteed	5		a. 有保证的, ；有人担保的
-guarantees	10	ˌɡærənˈti:z	n. 担保( guarantee的名词复数 ); 担保品; 保修单; 抵押品
+guaranteed	3		a. 有保证的, ；有人担保的
+guarantees	3	ˌɡærənˈti:z	n. 担保( guarantee的名词复数 ); 担保品; 保修单; 抵押品
 guarantied	10	ˈɡærəntid	v. 保证, 抵押, 担保( guaranty的过去式和过去分词 )
 guarantor	7	'gærәntә	n. 保证人	[经] 保证人, 担保人
-guarantors	10	ɡærən'tɔ:z	n. 保证人( guarantor的复数形式 )
+guarantors	7	ɡærən'tɔ:z	n. 保证人( guarantor的复数形式 )	n. 保证人	[经] 保证人, 担保人
 guaranty	8	'gærәnti	n. 保证, 保证品, 抵押	vt. 保证, 抵押, 担保
 guarantying	10	ˈɡærəntiŋ	v. 保证, 抵押, 担保( guaranty的现在分词 )
 guard	2	gɑ:d	n. 守卫者, 警戒, 护卫队, 防护装置	vt. 保卫, 看守, 当心	vi. 防止, 警惕, 警卫, 看守
@@ -6558,7 +6558,7 @@ guard ship	2	ɡɑ:d ʃip	警戒舰
 guard's van	3		n. （火车列车的）警卫车厢; 守车
 guard-boat	10	'^ɑ:dbәjt	n. 警戒艇, 监视船
 guardant	10	'^ɑ:dnt	(徽纹)兽面为正面而兽身为侧面的, [废]充当卫士或护卫者
-guarded	6	'gɑ:did	a. 被防护着的, 被监视着的, 警戒着的
+guarded	2	'gɑ:did	a. 被防护着的, 被监视着的, 警戒着的
 guardedly	8		adv. 被保卫着, 不多话, 谨慎, 安全, 被监视着, 被看守着
 guardee	10	'^ɑ:di:	n. <英口>(尤指象征英武、潇洒的)警卫,卫士
 guarder	10	'gɑ:dә	n. 守卫者, 看守者, 卫兵	[法] 守卫的人或物, 卫兵, 看守人
@@ -6567,19 +6567,19 @@ guardhouses	10	ˈgɑ:dˌhaʊsiz	n. 卫兵室，禁闭室( guardhouse的名词复
 guardia	9		n. (Guardia)人名；(英)瓜迪亚；(西、意)瓜尔迪亚
 guardian	3	'gɑ:diәn	n. 看守者, 监护人, 保护人	a. 保护的
 guardian angel	3		守护神,守护天使
-guardians	10	'ɡɑ:dɪənz	n. 监护人( guardian的复数形式 ); 保护者, 维护者
+guardians	3	'ɡɑ:dɪənz	n. 监护人( guardian的复数形式 ); 保护者, 维护者
 guardianship	7	'gɑ:diәnʃip	n. 监护, 保护, 守护	[法] 监护, 保护, 监护人的职责
-guarding	9	'^ɑ:diŋ	[计] 保险
+guarding	2	'^ɑ:diŋ	[计] 保险
 guardrail	7	'^ɑ:dreil	n. 护栏, 护轨
 guardroom	9	'gɑ:dru:m	n. 守候室, 卫兵室, 守卫室, 禁闭室
 guardship	10	'gɑ:dʃip	n. 守卫船, 哨舰
 guardsman	7	'gɑ:dzmәn	n. 卫兵, (英)近卫兵, (美)国民警卫队士兵
-guardsmen	10	'gɑːdzmən	n. 卫兵；（英）禁卫军官兵；（美）国民警卫队士兵
+guardsmen	7	'gɑːdzmən	n. 卫兵；（英）禁卫军官兵；（美）国民警卫队士兵
 guatemala	6	.gwɑ:tә'mɑ:lә	n. 危地马拉
 guatemalan	6	,ɡwæti'mɑ:lən	n. 危地马拉人	a. 危地马拉的（中美洲的一个国家）
 guava	7	'^wɑ:vә	n. 番石榴
 guavacine	10	^wɑ:'vesi:n	槟榔副碱
-guavas	10	ˈɡwɑ:vəz	n. 番石榴( guava的复数形式 )
+guavas	7	ˈɡwɑ:vəz	n. 番石榴( guava的复数形式 )	n. 番石榴
 guayabera	9	,ɡwaiə'berə	n. 瓜亚贝拉衬衣(宽松、舒适、胸前打褶的四兜衬衣, 在拉美和加勒比地区随处可见)[亦作 guayabera shirt]
 guayule	10	gwә'ju:li	n. 银胶菊
 gub	10	'ɡʌb	abbr. generalized upper boundary 模糊上限
@@ -6595,23 +6595,23 @@ guerdon	10	'gә:dn	n. 报酬, 奖赏	vt. 给以报酬, 奖赏
 guerdonless	10	ɡəɜ:'dɒnles	无报酬的
 guereza	10	ɡ'ju:ri:zə	疣猴
 guerilla	7	^ә'rilә	n. 游击队, 游击队员
-guerillas	10	ɡə'rɪlə	n. 游击队；游击队员	a. 游击的
+guerillas	7	ɡə'rɪlə	n. 游击队；游击队员	a. 游击的
 guerillero	10	,ɡerɪl'jeɪrəʊ	n. =guerrillero
 guerlain	9		n. 娇兰（法国化妆品）
 guernica	8	'ɡwεənikə	n. 格尔尼卡（西班牙中北部城镇）；格尔尼卡（毕加索的名画之一）
 guernsey	7	'^ә:nzi	n. （原产英吉利海峡格恩西岛的）格恩西奶牛
 guerriero	10	ɡrɪə'rəʊ	（音乐术语）勇敢的，威武的
 guerrilla	4	gә'rilә	n. 游击队
-guerrillas	10	ɡəˈriləz	n. 游击队员( guerrilla的复数形式 )
+guerrillas	4	ɡəˈriləz	n. 游击队员( guerrilla的复数形式 )
 guerrillero	10	,^eril'jeirәj	n. (尤指拉丁美洲国家的)游击队员(亦作guerillero)
 guess	1	ges	n. 猜测, 臆测	v. 猜测, 臆测
 guess from	1		根据…猜测
 guess what	1		告诉你一个好消息
 guessable	10	'^esәbl	a. 可猜测的, 可推测的
-guessed	10	ɡest	v. 猜( guess的过去式和过去分词 ); （引出令人惊奇或激动的事）你猜; 猜对; 猜中
+guessed	1	ɡest	v. 猜( guess的过去式和过去分词 ); （引出令人惊奇或激动的事）你猜; 猜对; 猜中
 guesser	9		n. 推测者；猜测者
-guesses	10	ɡesiz	n. 猜测, 估计, 猜想( guess的名词复数 )	v. 猜( guess的第三人称单数 ); （引出令人惊奇或激动的事）你猜; 猜对; 猜中
-guessing	7	'ɡesɪŋ	v. 猜( guess的现在分词 ); （引出令人惊奇或激动的事）你猜; 猜对; 猜中
+guesses	1	ɡesiz	n. 猜测, 估计, 猜想( guess的名词复数 )	v. 猜( guess的第三人称单数 ); （引出令人惊奇或激动的事）你猜; 猜对; 猜中
+guessing	1	'ɡesɪŋ	v. 猜( guess的现在分词 ); （引出令人惊奇或激动的事）你猜; 猜对; 猜中
 guessingly	10	'^esiŋli	adv. 凭猜测
 guesstimate	9	'^estimit	vt. 瞎猜, 瞎估计
 guesswork	7	'geswә:k	n. 臆测, 猜测, 凭猜测所作之工作
@@ -6631,15 +6631,15 @@ guesthouse	7	'^esthajs	n. 宾馆, 高级寄宿舍, 招待所
 guestimate	10	'^estimit	n. 依推测的估计, 推测
 guestly	10	'^estli	a. 客人的,像客人的,适于客人的
 guestroom	8		n. （家庭中的）来客住房
-guests	8		n. 客人；来宾（guest的复数）
+guests	2		n. 客人；来宾（guest的复数）	n. 客人, 来宾, 旅客	[化] 客体
 guestship	10	'^est-ʃip	n. 客人身分
 guevara	9	^e'vɑ:rɑ:	格瓦拉(Ernesto, 1928-1967, 出生于阿根廷的拉丁美洲革命家)
 gufa	10	'^u:fә	n. 圆形篮状船
 guff	8	gʌf	n. 胡说, 废话
 guffaw	8	gʌ'fɒ:	v. 哄笑, 狂笑	n. 哄笑, 狂笑
-guffawed	10	gəˈfɔ:d	v. 大笑, 狂笑( guffaw的过去式和过去分词 )
-guffawing	10	gəˈfɔ:ɪŋ	v. 大笑, 狂笑( guffaw的现在分词 )
-guffaws	10	gəˈfɔ:z	n. 大笑, 狂笑( guffaw的名词复数 )	v. 大笑, 狂笑( guffaw的第三人称单数 )
+guffawed	8	gəˈfɔ:d	v. 大笑, 狂笑( guffaw的过去式和过去分词 )
+guffawing	8	gəˈfɔ:ɪŋ	v. 大笑, 狂笑( guffaw的现在分词 )	v. 哄笑, 狂笑	n. 哄笑, 狂笑
+guffaws	8	gəˈfɔ:z	n. 大笑, 狂笑( guffaw的名词复数 )	v. 大笑, 狂笑( guffaw的第三人称单数 )
 guffer	10	gʌf	n. [美国口语、鄙俗语]；胡扯, 瞎说, 废话	vt. 胡扯；对…说大话；欺骗	vi. 胡扯；说大话；欺骗
 guggenheim	8	'^j^әnhaim	n. <口> = Guggenheim fellowship
 guggle	10	'^ʌ^l	v. 人高兴发出的咯咯声, 水流的潺潺声
@@ -6659,8 +6659,8 @@ guide word	2		书眉词, 眉题
 guide-dog	10	'ɡaɪdd'ɒɡ	n. 导盲犬
 guideboard	10	'^aidbɔ:d	n. 路牌
 guidebook	6	'gaidbuk	n. 指南, 手册, 要览
-guidebooks	10	'ɡaɪdbʊks	n. 旅行指南( guidebook的复数形式 )
-guided	5	'ɡaidid	a. 有指导的；有向导的
+guidebooks	6	'ɡaɪdbʊks	n. 旅行指南( guidebook的复数形式 )
+guided	2	'ɡaidid	a. 有指导的；有向导的
 guideline	3	'gaidlain	n. 指导路线, 方针, 指标	[经] 指导路线, 方针, 准则
 guidemark	10	'^aidmɑ:k	划行器印迹, 划印器印痕
 guidepost	8	'gaidpәust	n. 路标, 路牌
@@ -6676,11 +6676,11 @@ guild	4	gild	n. 团体, 协会, 行业协会	[经] 同业公会
 guild socialism	4	ɡild ˈsəuʃəlizəm	基尔特社会主义, 行会社会主义, 产业组合社会主义
 guild word	4		n. 眉题
 guilder	8	'gildә	n. 荷兰盾(荷兰货币单位)	[经] 质
-guilders	10	ˈɡildəz	n. 盾（荷兰货币单位）( guilder的复数形式 )
+guilders	8	ˈɡildəz	n. 盾（荷兰货币单位）( guilder的复数形式 )
 guildford	6		n. 吉尔福德（英国东南部萨里郡的郡府）
 guildhall	6	'^ild,hɔ:l	[法] 同业工会会所
-guildhalls	10	ˈɡildˌhɔ:lz	n. 同业公会集会所, 市府, <英>市政厅( guildhall的复数形式 )
-guilds	10	'ɡɪldz	n. 行会, 同业公会, 协会( guild的复数形式 )
+guildhalls	6	ˈɡildˌhɔ:lz	n. 同业公会集会所, 市府, <英>市政厅( guildhall的复数形式 )
+guilds	4	'ɡɪldz	n. 行会, 同业公会, 协会( guild的复数形式 )
 guildship	10	'ɡildʃip	n. (中世纪的)行会；同业公会; 协会, 联合会；互助会; 协会(或行会)会员的身份
 guildsman	10	'gildzmәn	n. 行会会员, 基尔特社会主义者
 guile	7	gail	n. 狡猾, 狡计
@@ -6694,9 +6694,9 @@ guillermo	8		n. (Guillermo)人名；(葡、西、英)吉列尔莫；(法)吉耶�
 guilloche	8	gi'lәuʃ	n. 扭索状装饰, 连结环
 guilloched	10	gɪ'ləʊʃ; -'lɒʃ	n. 【建筑学】扭索饰
 guillotine	7	'gilәti:n	n. 断头台, 截断机, 切除器	vt. 用断头台斩首, 用截断机切
-guillotined	10	'ɡɪləti:nd	v. 在断头台上处死( guillotine的过去式和过去分词 )
-guillotines	10	'ɡɪləti:nz	n. 断头台( guillotine的名词复数 ); （切纸的）铡刀; 切纸机; （英国议会中）截止辩论以付表决法	v. 在断头台上处死( guillotine的第三人称单数 )
-guillotining	10	ɡɪlə'ti:nɪŋ	v. 在断头台上处死( guillotine的现在分词 )
+guillotined	7	'ɡɪləti:nd	v. 在断头台上处死( guillotine的过去式和过去分词 )
+guillotines	7	'ɡɪləti:nz	n. 断头台( guillotine的名词复数 ); （切纸的）铡刀; 切纸机; （英国议会中）截止辩论以付表决法	v. 在断头台上处死( guillotine的第三人称单数 )
+guillotining	7	ɡɪlə'ti:nɪŋ	v. 在断头台上处死( guillotine的现在分词 )
 guilt	3	gilt	n. 罪行, 内疚	[法] 罪, 犯罪, 罪行
 guilt trip	3		罪恶感（非正式）	内疚感（非正式）	负疚之旅
 guilt wave	3		驾驶员插队或违规后向被影响的司机挥手致歉的动作
@@ -6715,7 +6715,7 @@ guinea gold vine	5	ˈɡini ɡəuld vaɪn	几内亚花
 guinea grass	5	ˈɡini ɡrɑ:s	羊草
 guinea pig	5	'^inipi^	天竺鼠
 guinean	9	'^iniәn	a. 几内亚的
-guineas	10	'gɪnɪ	n. 几尼（英国的旧金币, 值一镑一先令）( guinea的复数形式 )
+guineas	5	'gɪnɪ	n. 几尼（英国的旧金币, 值一镑一先令）( guinea的复数形式 )
 guinness	4	'ginis	n. 吉尼斯黑啤酒
 guinzo	10	'^inzәj	n. (轻蔑语)意大利人
 guipure	10	gi'pjuә	n. 凸花花边, 网带
@@ -6724,12 +6724,12 @@ guis	10	'ɡu:i:	abbr. 图形用户界面（Graphical User Interface）	n. (Gui)�
 guisard	10	'^aizәd	n. <苏格兰>戴假面具的人,化装的人
 guise	5	gaiz	n. 相似, 外观, 伪装	v. 穿戴, 伪装
 guiser	10	'ɡaizə	n. [英国方言](尤指对圣诞节、万圣节前夕的)化装游戏者
-guises	10	gaɪziz	n. 外观, 伪装( guise的复数形式 )	v. 外观, 伪装( guise的第三人称单数 )
+guises	5	gaɪziz	n. 外观, 伪装( guise的复数形式 )	v. 外观, 伪装( guise的第三人称单数 )
 guitar	3	gi'tɑ:	n. 吉他
 guitar pick	3		吉他拨片
 guitar player	3	ɡiˈtɑ: ˈpleɪə	n. 吉他手
 guitarist	4	gi'tɑ:rist	n. 吉他弹奏者
-guitarists	10	ɡiˈtɑ:rists	n. 吉他弹奏者( guitarist的复数形式 )
+guitarists	4	ɡiˈtɑ:rists	n. 吉他弹奏者( guitarist的复数形式 )
 guitermanite	10	'^itә:mә,nait	块硫砷铅矿
 gujarat	9	,ɡu:dʒe'rɑ:t	n. 古吉拉特邦（印度西部的邦）
 gul	10	gjl	<波斯语> n.蔷薇属植物
@@ -6760,27 +6760,27 @@ gull	5	gʌl	n. 鸥, 易受骗之人, 呆子	vt. 欺诈, 骗
 gull-wing	10	'ɡʌl:wiŋ	a. 鸥翼的；鸥翼形的
 gullable	10	'^ʌlәbl	a. <罕> = gullible
 gullah	10	'^ʌlә	n. 嘎勒语（格勒人说的, 带有西非语法和词汇的英语）；嘎勒人（居住在佐治亚州和南卡罗来纳州的黑人）
-gulled	10	gʌld	v. 欺骗某人( gull的过去式和过去分词 )
+gulled	5	gʌld	v. 欺骗某人( gull的过去式和过去分词 )	n. 鸥, 易受骗之人, 呆子	vt. 欺诈, 骗
 gullery	10	'ɡʌlərɪ	n. 鸥的繁殖地
 gullet	8	'gʌlit	n. 食道, 咽喉, 排水沟, 海峡	[医] 食管, 咽喉
 gulleting	10	'^ʌlitiŋ	切割锯齿
-gullets	10	ˈɡʌlits	n. 食管, 咽喉( gullet的复数形式 )
+gullets	8	ˈɡʌlits	n. 食管, 咽喉( gullet的复数形式 )	n. 食道, 咽喉, 排水沟, 海峡	[医] 食管, 咽喉
 gulley	8	'ɡʌlɪ	n. 隘谷, 溪沟
 gullibility	8	.gʌli'biliti	n. 易受骗
 gullible	7	'gʌlibl	a. 易受骗的	[法] 易受骗的, 轻信的
-gullied	10	ˈgʌli:d	v. 溪谷( gully的过去式和过去分词 ); （雨水冲击而成的）沟渠
-gullies	10	ˈgʌli:z	n. 溪谷( gully的名词复数 ); （雨水冲击而成的）沟渠	v. 溪谷( gully的第三人称单数 ); （雨水冲击而成的）沟渠
-gulling	10	gʌlɪŋ	v. 欺骗某人( gull的现在分词 )
+gullied	5	ˈgʌli:d	v. 溪谷( gully的过去式和过去分词 ); （雨水冲击而成的）沟渠
+gullies	5	ˈgʌli:z	n. 溪谷( gully的名词复数 ); （雨水冲击而成的）沟渠	v. 溪谷( gully的第三人称单数 ); （雨水冲击而成的）沟渠
+gulling	5	gʌlɪŋ	v. 欺骗某人( gull的现在分词 )	n. 鸥, 易受骗之人, 呆子	vt. 欺诈, 骗
 gullish	10	'^ʌliʃ	a. 笨的, 呆的
 gulliver	7	'^ʌlivә(r)	n. 格利佛(《格利佛游记》的主人公)
 gully	5	'gʌli	n. 小峡谷, 排水沟
-gullying	10	'ɡʌli:ɪŋ	v. 溪谷( gully的现在分词 ); （雨水冲击而成的）沟渠
+gullying	5	'ɡʌli:ɪŋ	v. 溪谷( gully的现在分词 ); （雨水冲击而成的）沟渠
 gullywasher	10	'^ʌli,wɔʃә(r)	n. <美>倾盆大雨,大暴雨
 gulosity	10	^ju:'lɔsiti	n. <罕>饕餮
 gulp	5	gʌlp	vt. 吞, 大口大口地吸气, 吸收, 抑制	vi. 吞咽	n. 吞咽	[计] 字节组
-gulped	10	ɡʌlpt	v. 狼吞虎咽地吃, 吞咽( gulp的过去式和过去分词 ); 大口地吸（气）; 哽住
-gulping	9	ɡʌlpɪŋ	v. 狼吞虎咽地吃, 吞咽( gulp的现在分词 ); 大口地吸（气）; 哽住
-gulps	10	ɡʌlps	n. 一大口（尤指液体）( gulp的名词复数 )	v. 狼吞虎咽地吃, 吞咽( gulp的第三人称单数 ); 大口地吸（气）; 哽住
+gulped	5	ɡʌlpt	v. 狼吞虎咽地吃, 吞咽( gulp的过去式和过去分词 ); 大口地吸（气）; 哽住
+gulping	5	ɡʌlpɪŋ	v. 狼吞虎咽地吃, 吞咽( gulp的现在分词 ); 大口地吸（气）; 哽住
+gulps	5	ɡʌlps	n. 一大口（尤指液体）( gulp的名词复数 )	v. 狼吞虎咽地吃, 吞咽( gulp的第三人称单数 ); 大口地吸（气）; 哽住
 guly	10	ɡ'jʊlɪ	a. 丑的, 邪恶的
 gum	4	gʌm	n. 树胶, 橡皮, 橡皮糖, 牙床, 老天	vt. 涂以树胶, 用胶粘, 使有粘性	vi. 分泌树胶, 发粘
 gum boot	4	'ɡʌmbu:t	n. 橡胶靴
@@ -6794,7 +6794,7 @@ gumbo	7	'^ʌmbәu	n. 大杂烩
 gumbo-limbo	10	'ɡʌmbəu'limbəu	n. [植物]裂榄(Buresera simaruba)[亦称作 gum elemi]
 gumboil	10	'gʌmbɒil	n. 龈脓肿
 gumboot	9	ˈgʌmbu:t	n. 橡胶靴
-gumboots	10	ɡʌm'bu:ts	n. 橡胶靴( gumboot的复数形式 )
+gumboots	9	ɡʌm'bu:ts	n. 橡胶靴( gumboot的复数形式 )	n. 橡胶靴
 gumbos	10	ˈɡʌmbəuz	n. 秋葵，加有秋葵的浓汤，坚硬黏土( gumbo的名词复数 )
 gumbotill	10	'^ʌmbәutil	[地质]林溶还原粘土, 风化底碛土, 粘韧冰碛
 gumbrine	10	'^ʌbrin	胶盐土
@@ -6804,11 +6804,11 @@ gumdrops	10	ˈgʌmˌdrɔps	n. 软糖, 橡皮糖（水果糖的一种）( gumdrop
 gumma	10	'^ʌmә	n. 梅毒瘤	[医] 梅毒瘤, 树胶肿
 gummase	10	'^ʌmeiz	漆酵素
 gummata	10	ɡʌ'mətə	n. 梅毒瘤, 树胶肿（梅毒性）( gumma的名词复数 )
-gummed	9	gʌmd	涂胶的
+gummed	4	gʌmd	涂胶的
 gummeline	10	'^ʌmәlin	糊精
 gummer	6	'^ʌmә	除粉器
 gummiferous	10	^ʌ'mifәrәs	a. 产树胶的,有树胶的
-gumming	10	'gʌmiŋ	n. 树胶分泌
+gumming	4	'gʌmiŋ	n. 树胶分泌
 gummose	10	'^ʌmәjs	a. 树胶的, 由树胶构成的似树胶的
 gummosity	10	^ʌ'mɔsiti	胶粘性, 粘滞性, 粘着性
 gummous	10	'^ʌmәs	a. 树胶的, 由树胶构成的, 似树胶的
@@ -6833,7 +6833,7 @@ gun-battle	10	'ɡʌn,bætl	n. 枪战
 gun-shy	10	'^ʌnʃai	a. 怕枪声的
 gunbattle	9	'^ʌn,bætl	n. 枪战
 gunboat	8	'gʌnbәut	n. 炮舰, 炮艇
-gunboats	10	'ɡʌnbəʊts	n. 炮舰, 炮艇( gunboat的复数形式 )
+gunboats	8	'ɡʌnbəʊts	n. 炮舰, 炮艇( gunboat的复数形式 )
 guncotton	10	'gʌnkɒtn	n. 棉火药	[化] 火棉; 纤维素六硝酸酯
 guncreting	10	'^ʌnkri:tiŋ	喷浆混凝土
 gundalow	10	'^ʌndəlәj	n. 狭长小船, 两头尖的平底船, 无盖货车
@@ -6852,18 +6852,18 @@ gunky	9		油腻的	黏性的
 gunlock	10	'gʌnlɒk	n. 炮机, 枪机
 gunmaker	8	'^ʌn,meikә(r)	n. 枪炮制造工,枪炮制造商
 gunman	5	'gʌnmәn	n. 枪手, 持枪的歹徒, 制造枪械者	[法] 持枪歹徒, 持枪抢劫或杀人者, 枪炮工人
-gunmen	10	'ɡʌnmәn	n. 枪手；制造枪械者；持枪的歹徒
+gunmen	5	'ɡʌnmәn	n. 枪手；制造枪械者；持枪的歹徒
 gunmetal	8	'gʌnmetl	n. 炮铜, 青铜, 炮铜色
 gunn	7	^ʌn	[计] 耿氏
 gunnage	10	'^ʌnidʒ	n. 火炮数量
 gunnar	9	'^jnɑ:(r)	n. [北欧神话]贡纳
-gunned	10	^ʌnd	a. 带枪的
+gunned	1	^ʌnd	a. 带枪的
 gunnel	9	'^ʌn(ә)l	n. 船舷上缘
 gunner	5	'gʌnә	n. 炮手, 炮长, 机关枪手, 带枪猎人
-gunners	10	ˈgʌnə(r)	n. 炮手( gunner的复数形式 ); 枪手; 射手; 炮兵
+gunners	5	ˈgʌnə(r)	n. 炮手( gunner的复数形式 ); 枪手; 射手; 炮兵
 gunnery	8	'gʌnәri	n. 火炮制造与射击学, 射击, 炮击, 枪炮制造
 gunneryship	10	ˊgʌnәriʃip	n. 砲术练习舰
-gunning	10	'gʌniŋ	n. 打猎, 枪杀	[机] 喷补
+gunning	1	'gʌniŋ	n. 打猎, 枪杀	[机] 喷补
 gunny	9	'gʌni	n. 粗麻布, 麻布袋
 gunnysack	9	'^ʌnisæk	n. 黄麻袋
 gunpaper	10	'^ʌn,peipә(r)	n. 经硝酸处理后能爆炸的纸
@@ -6877,7 +6877,7 @@ gunrunner	9	'gʌnrʌnә	n. 军火走私者
 gunrunning	10	'gʌnrʌniŋ	n. 军火走私
 gunship	7	'gʌnʃip	n. 武装直升机
 gunshot	5	'gʌnʃɒt	n. 枪弹, (枪炮)射击, 炮击, 射程	a. 射击的
-gunshots	10	ˈgʌnˌʃɔts	n. 枪炮射击, 枪炮声( gunshot的复数形式 ); 枪炮的射程
+gunshots	5	ˈgʌnˌʃɔts	n. 枪炮射击, 枪炮声( gunshot的复数形式 ); 枪炮的射程
 gunsight	9	'^ʌnsait	n. 瞄准器, 标尺
 gunslinger	8		n. 带枪的歹徒, 被收买来行凶的人	[法] 枪手, 带枪的歹徒, 被收买来行凶的人
 gunslinging	10	'^ʌn,sliŋiŋ	a. 带枪的
@@ -6892,7 +6892,7 @@ guntz	10	^ʌnts	n. <俚>整个,全部, 始终
 gunwale	7	'^ʌnl	n. 船舷上缘
 gunyah	10	'^ʌnjɑ:	n. 澳洲原居民的小屋, 土人的小屋
 guoethol	10	^wә'eθɔl	乙氧苯酚
-guppies	10	ˈɡʌpiz	n. 古比( guppy的复数形式 )
+guppies	8	ˈɡʌpiz	n. 古比( guppy的复数形式 )	n. 古比
 guppy	8	'^ʌpi	n. 古比
 gupta	9		n. (Gupta)人名；(德、意、印、孟、尼)古普塔	笈多
 gurdwara	10	'^\\\\:dwɑ:rә	n. 谒师所(印度锡克教徒的礼拜场所)
@@ -6900,8 +6900,8 @@ gurdy	10	'ɡɜ:dɪ	卷绳车
 gurge	10	^ә:dʒ	vi.造成旋涡,打旋
 gurgitation	10	^ә:dʒi'teiʃәn	n. 涡旋, 沸腾声, 沸腾, 汹涌
 gurgle	7	gә:gl	n. 汩汩声	vi. 汩汩地流, 作汩汩声
-gurgled	10	ˈgɜ:gəld	v. 作汩汩声, 作咯咯声( gurgle的过去式和过去分词 )
-gurgles	10	ˈgɜ:gəlz	n. 汩汩声（似水自窄颈瓶内流出的）, （尤指婴儿高兴时发出的）咯咯声( gurgle的名词复数 )	v. 作汩汩声, 作咯咯声( gurgle的第三人称单数 )
+gurgled	7	ˈgɜ:gəld	v. 作汩汩声, 作咯咯声( gurgle的过去式和过去分词 )
+gurgles	7	ˈgɜ:gəlz	n. 汩汩声（似水自窄颈瓶内流出的）, （尤指婴儿高兴时发出的）咯咯声( gurgle的名词复数 )	v. 作汩汩声, 作咯咯声( gurgle的第三人称单数 )
 gurglet	10	'^\\\\:^lit	n. <印>(冷却热水用的有气孔的)陶制长颈瓶
 gurgling	7		[医] 咕罗声, 气过水声
 gurjun	10	'^ә:dʒәn	古芸香
@@ -6917,15 +6917,15 @@ gurus	8	ˈɡuru:z	n. （个人的）宗教老师（或指导）( guru的名词�
 gus	7	^ʌs	n. 格斯（男子名）
 gusano	10	^u'sɑ:nәu	[古巴]虫豸, 蛆虫(指逃亡到美国的古巴人)
 gush	6	gʌʃ	n. 涌出, 滔滔不绝地讲话	v. 涌出, 迸出, 滔滔不绝的讲话
-gushed	10	ɡʌʃt	v. 喷, 涌( gush的过去式和过去分词 ); 滔滔不绝地说话
+gushed	6	ɡʌʃt	v. 喷, 涌( gush的过去式和过去分词 ); 滔滔不绝地说话
 gusher	8	'^ʌʃә(r)	[经] 喷油井, 自喷井
-gushes	10	ɡʌʃiz	n. 涌出, 迸发( gush的名词复数 )	v. 喷, 涌( gush的第三人称单数 ); 滔滔不绝地说话
-gushing	8	'gʌʃiŋ	a. 迸出的, 涌出的
+gushes	6	ɡʌʃiz	n. 涌出, 迸发( gush的名词复数 )	v. 喷, 涌( gush的第三人称单数 ); 滔滔不绝地说话
+gushing	6	'gʌʃiŋ	a. 迸出的, 涌出的
 gushy	9	'^ʌʃi	a. 过分多情的
 gusla	10	'^u:slә	n. [音]古斯勒琴(巴尔干半岛的一种独弦琴)
 gusset	8	'^ʌsit	[化] 角撑板
 gusseted	10	'ɡʌsɪtɪd	缝有三角形布料的
-gussets	10	'gʌsɪt	n. 衣袖, 甲胄；角板	vi. 接以三角片	n. (Gusset)人名；(法)居塞
+gussets	8	'gʌsɪt	n. 衣袖, 甲胄；角板	vi. 接以三角片	n. (Gusset)人名；(法)居塞
 gussie	10	'^ʌsi	vt.vi. (把...)打扮/装饰得花枝招展
 gussied	10	ˈɡʌsid	v. 装饰, 粉饰( gussy的过去式和过去分词 )
 gussy	10	'^ʌsi	vt.vi. (把...)打扮/装饰得花枝招展
@@ -6946,10 +6946,10 @@ gustful	10	'ɡʌstful	a. 美味的, 好吃的；赏心悦目的; 刮风的
 gustily	10	ˊgʌstili	adv. 暴风地;阵风地;突发地
 gustin	10	'ɡʌstɪn	[体]味觉素; [医]存在于唾液内含两个锌原子的一种多肽（分子量27，000），显然为味蕾正常发育所必需
 gustiness	10	'^ʌstinis	n. 狂风, 阵风
-gusting	9		vi. （风）猛刮（gust的现在分词形式）
+gusting	5		vi. （风）猛刮（gust的现在分词形式）	n. 突然一阵, 趣味, 爱好
 gusto	7	'gʌstәu	n. 爱好, 嗜好, 由衷的高兴
 gustos	10	ˈgʌstəʊz	n. 热情，乐趣，津津有味( gusto的名词复数 )
-gusts	10	ɡʌsts	n. 一阵强风( gust的复数形式 ); （怒、笑等的）爆发; （感情的）迸发; 发作
+gusts	5	ɡʌsts	n. 一阵强风( gust的复数形式 ); （怒、笑等的）爆发; （感情的）迸发; 发作
 gustsonde	10	'^ʌstsɔnd	阵风探空仪
 gusty	8	'gʌsti	a. 刮风的, 阵阵猛急的, 突发的, 津津有味的
 gut	4	gʌt	n. 剧情, 内容, 内脏, 肚子, 海峡, 勇气	vt. 取出内脏, 毁坏...的内部
@@ -6974,16 +6974,16 @@ guttameter	10	'^ʌtә'mi:tә	滴法张力计
 guttapercha	10	'^ʌtә'pә:tʃә	杜仲(树)胶, 古塔(波)胶, 马来树胶
 guttate	10	'gʌteit	a. 滴状的, 有斑点的	[医] 滴状的
 guttated	10	'ɡʌteɪtɪd	a. =guttate
-gutted	7	ˈgʌtɪd	a. 容易消化的	v. 毁坏（建筑物等）的内部( gut的过去式和过去分词 ); 取出…的内脏
+gutted	4	ˈgʌtɪd	a. 容易消化的	v. 毁坏（建筑物等）的内部( gut的过去式和过去分词 ); 取出…的内脏
 gutter	5	'gʌtә	n. 排水沟, 槽, 贫民区	vt. 开沟于	vi. 流	[计] 装订线
 gutter press	5	ˈɡʌtə pres	n. 黄色小报
 gutteral	10	'^ʌtәrәl	机载干扰台侦察器
-guttering	7		[医] 沟状切除术(骨)
+guttering	5		[医] 沟状切除术(骨)
 gutterman	10	'^ʌtәmәn	n. 卖便宜货的小贩, 清扫阴沟的工人
 guttersnipe	10	'^ʌtәsnaip	n. 街头流浪儿, 穷途末路的人
 guttiferous	10	^ʌ'tifәrәs	a. 产藤黄的,产树胶(或树脂)的
 guttiform	10	'^ʌtәfɔ:m	滴点形
-gutting	9	'^ʌtiŋ	n. 去内脏
+gutting	4	'^ʌtiŋ	n. 去内脏
 guttle	8	'gʌtl	v. 狼吞虎咽地吃喝
 guttler	10	'gʌltә	n. 贪吃者
 guttural	7	'gʌtәrәl	a. 喉咙的, 咽喉的, 喉音的	n. 喉音, 喉音字
@@ -6999,12 +6999,12 @@ guy	1	gai	n. 家伙, 支索	vt. 用支索撑住, 取笑, 嘲弄	vi. 逃跑
 guy rope	3	ɡai rəup	定绳, 支索, 钢缆
 guyana	8	gai'ænә	n. 圭亚那
 guyanese	9	^aiә'ni:z	n. 圭亚那居民	a. 圭亚那的
-guys	8		n. 各位, 朋友们；球员
+guys	1		n. 各位, 朋友们；球员
 guzzle	7	'gʌzl	v. 狂饮, 暴食, 喝酒化掉(钱)
-guzzled	10	ˈgʌzəld	v. 狂吃暴饮, 大吃大喝( guzzle的过去式和过去分词 )
+guzzled	7	ˈgʌzəld	v. 狂吃暴饮, 大吃大喝( guzzle的过去式和过去分词 )
 guzzler	8	'gʌzlә	n. 酒鬼, 酒量大的人
-guzzles	10	ˈgʌzəlz	v. 狂吃暴饮, 大吃大喝( guzzle的第三人称单数 )
-guzzling	10	ˈgʌzəlɪŋ	v. 狂吃暴饮, 大吃大喝( guzzle的现在分词 )
+guzzles	7	ˈgʌzəlz	v. 狂吃暴饮, 大吃大喝( guzzle的第三人称单数 )
+guzzling	7	ˈgʌzəlɪŋ	v. 狂吃暴饮, 大吃大喝( guzzle的现在分词 )
 ]=])
 B("gv", [=[
 gvo	10	ɡ'vəʊ	abbr. gross value of output 总产值
@@ -7040,7 +7040,7 @@ gym shoe	3	dʒim ʃu:	体操鞋
 gym suit	3		运动衣
 gym-slip	10	'dʒimslip	n. 吉母衫, 体操衫
 gymkhana	9	dʒim'kɑ:nә	n. 运动会, 比赛, 运动场, 体育馆
-gymkhanas	10	dʒimˈkɑ:nəz	n. 竞技场( gymkhana的复数形式 ); 比赛; 汽车障碍赛; 赛马会
+gymkhanas	9	dʒimˈkɑ:nəz	n. 竞技场( gymkhana的复数形式 ); 比赛; 汽车障碍赛; 赛马会
 gymnasia	9	dʒim'neiziә	pl. 体育馆, 健身房, 大学预科
 gymnasial	10	dʒim'neiziәl	a. 大学预科的
 gymnasiarch	10	dʒim'neiziɑ:k	(古希腊的体育, 竞技和学校的)体育官
@@ -7050,7 +7050,7 @@ gymnast	7	'dʒimnæst	n. 体操运动员
 gymnastic	8	dʒim'næstik	a. 体操的, 体育的
 gymnastical	10	dʒim'næstikəl	a. 体操的, 体育的	n. 训练课程
 gymnastics	5	dʒim'næstiks	n. 体操, 体育	[医] 体操, 体育
-gymnasts	10	d'ʒɪmnæsts	n. 体操家, 体操运动员( gymnast的复数形式 )
+gymnasts	7	d'ʒɪmnæsts	n. 体操家, 体操运动员( gymnast的复数形式 )
 gymnite	10	dʒi:m'naɪt	水蛇纹石
 gymnoblastea	10	,dʒimnəu'blæstiə	裸芽亚目
 gymnoblastic	10	dʒi:mnəb'læstɪk	裸芽的
@@ -7123,15 +7123,15 @@ gynoplasm	10	'dʒinә,plæzәm	雌质
 gyp	9	dʒip	n. 校工, 骗, 骗子	v. 骗, 欺诈	a. 不诚实的, 欺骗的
 gyplure	10	'dʒipljә(r)	n. 树虫杀(一种诱杀雄舞毒蛾的性诱剂)
 gypo	10	'dʒipəu	n. [俚语] = gyppo
-gypped	10	dʒipt	v. 骗, 欺诈( gyp的过去式和过去分词 )
+gypped	9	dʒipt	v. 骗, 欺诈( gyp的过去式和过去分词 )	n. 校工, 骗, 骗子	v. 骗, 欺诈	a. 不诚实的, 欺骗的
 gypper	10	'dʒipә(r)	n. <俚>骗子
-gypping	10	dʒipɪŋ	v. 骗, 欺诈( gyp的现在分词 )
+gypping	9	dʒipɪŋ	v. 骗, 欺诈( gyp的现在分词 )	n. 校工, 骗, 骗子	v. 骗, 欺诈	a. 不诚实的, 欺骗的
 gyppo	10	'dʒɪpəʊ	n. [美国俚语]流动工人；计件工；短工, 零工[亦作 gyppo logger]	vt. 诈骗, 欺骗	a. [美国口语]诈骗的
 gyppy	10	'dʒipi	n. 埃及兵
-gyps	10	d'ʒɪps	石膏
+gyps	9	d'ʒɪps	石膏
 gypse	10	dʒips	石膏(矿)
 gypseous	10	'dʒipsiәs	a. 石膏质的, 含石膏的
-gypsies	10	ˈdʒɪpsi:z	n. 吉普赛人( gypsy的名词复数 ); 吉普赛人的生活方式[状况]
+gypsies	5	ˈdʒɪpsi:z	n. 吉普赛人( gypsy的名词复数 ); 吉普赛人的生活方式[状况]
 gypsiferous	10	dʒip'sifərәs	a. 含石膏的, 产石膏的
 gypsography	10	dʒip'sɔ^rәfi	n. 石膏雕刻(术)
 gypsophila	10	dʒip'sɒfilә	n. 丝石竹, 满天星
@@ -7145,11 +7145,11 @@ gypsyism	10	dʒɪpsi':ɪzəm	n. 吉普赛人的生活方式[状况]
 gypsyweed	10	dʒɪpsaɪ'wi:d	舞莠草
 gyral	10	'dʒaiәrәl	a. 旋转的	[医] 脑回的
 gyrate	7	'dʒaireit	a. 旋涡状的	vi. 旋转, 不停地转动
-gyrated	10	ˈdʒaɪˌreɪtid	v. 旋转, 回旋( gyrate的过去式和过去分词 )
-gyrates	10	ˈdʒaɪˌreɪts	v. 旋转, 回旋( gyrate的第三人称单数 )
-gyrating	10	ˈdʒaɪˌreɪtɪŋ	v. 旋转, 回旋( gyrate的现在分词 )
+gyrated	7	ˈdʒaɪˌreɪtid	v. 旋转, 回旋( gyrate的过去式和过去分词 )
+gyrates	7	ˈdʒaɪˌreɪts	v. 旋转, 回旋( gyrate的第三人称单数 )
+gyrating	7	ˈdʒaɪˌreɪtɪŋ	v. 旋转, 回旋( gyrate的现在分词 )	a. 旋涡状的	vi. 旋转, 不停地转动
 gyration	8	dʒai'reiʃәn	n. 旋回, 回转, 旋转	[医] 回旋, 环旋
-gyrations	10	dʒaɪ'reɪʃ(ə)n	n. 旋转, [力] 回转；螺层
+gyrations	8	dʒaɪ'reɪʃ(ə)n	n. 旋转, [力] 回转；螺层
 gyratory	10	'dʒaiərәtəri	a. 旋转的
 gyre	9	'dʒaiә	n. 旋回, 回转, 旋转, 漩涡	vi. 旋回
 gyrene	10	'dʒairi:n	n. 美海军陆战队员
@@ -7192,7 +7192,7 @@ gyroresonance	10	'dʒaiәrәu,rezәnәns	回转共振, 旋磁共振, (等离子)
 gyroroom	10	'dʒaiәrәu,ru:m	电罗经室
 gyrorudder	10	'dʒaiәrәurʌdә	陀螺自动驾驶仪
 gyroscope	8	'dʒairәskәup	n. 陀螺仪, 回转仪	[化] 陀螺仪
-gyroscopes	10	d'ʒaɪrəskəʊps	n. 陀螺仪, 回转仪( gyroscope的复数形式 )
+gyroscopes	8	d'ʒaɪrəskəʊps	n. 陀螺仪, 回转仪( gyroscope的复数形式 )
 gyroscopic	9	.dʒairәs'kɒpik	a. 陀螺仪的
 gyroscopics	10	, dʒaiәrәu'skɔpiks	陀螺仪学
 gyrosight	10	'dʒaiәrәu,sait	陀螺瞄准具, 回转瞄准具

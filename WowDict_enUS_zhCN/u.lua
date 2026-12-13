@@ -56,10 +56,10 @@ udall	10	'ju:dәl	n. 尤德尔（姓氏）
 udaller	10	'ju:dәlә(r)	n. 拥有土地自由保有权者
 udalman	10	ju:'dælmən	n. 拥有土地自由保有权者
 udc	7		abbr. 国际十进位分类（universal decimal classification）
-udcs	8		abbr. Universal Decimal Classfication (图书、资料等的)国际十进分类法
+udcs	7		abbr. Universal Decimal Classfication (图书、资料等的)国际十进分类法
 udder	8	'ʌdә	n. (母牛等的)乳房	[医] 乳房(牛羊等)
 udderless	10	'ʌdәlis	a. 无乳房的, 失去母乳的, 无母的
-udders	10	ˈʌdəz	n. （牛、羊等的）乳房( udder的复数形式 )
+udders	8	ˈʌdəz	n. （牛、羊等的）乳房( udder的复数形式 )
 uddevallite	10	ju:'devә,lait	富铁钛铁矿
 udell	10	'udәl	冷凝水接受器
 udent	10	'ju:dәnt	湿新成土
@@ -155,9 +155,9 @@ ulan	9	'u:lɑ:n	n. 枪骑士
 ulatrophia	10	ju'lætrәfiә	(ulatrophy)龈萎缩
 ulcer	4	'ʌlsә	n. 溃疡, 腐烂物	[医] 溃疡
 ulcerate	8	'ʌlsәreit	vt. 使溃疡, 使腐败	vi. 溃烂, 腐败
-ulcerated	9	'ʌlsəreɪtɪd	a. 成为溃疡的, 形成溃疡的	v. （使某物）形成溃疡( ulcerate的过去式和过去分词 ); （使）腐败
-ulcerates	10	ˈʌlsəˌreɪts	v. （使某物）形成溃疡( ulcerate的第三人称单数 ); （使）腐败
-ulcerating	10	ˈʌlsəˌreɪtɪŋ	v. （使某物）形成溃疡( ulcerate的现在分词 ); （使）腐败
+ulcerated	8	'ʌlsəreɪtɪd	a. 成为溃疡的, 形成溃疡的	v. （使某物）形成溃疡( ulcerate的过去式和过去分词 ); （使）腐败
+ulcerates	8	ˈʌlsəˌreɪts	v. （使某物）形成溃疡( ulcerate的第三人称单数 ); （使）腐败
+ulcerating	8	ˈʌlsəˌreɪtɪŋ	v. （使某物）形成溃疡( ulcerate的现在分词 ); （使）腐败
 ulceration	7	.ʌlsә'reiʃәn	n. 溃疡	[医] 溃疡形成; 溃疡
 ulcerative	4		a. (使)形成溃疡, (使)溃烂, (使)腐败	[医] 溃疡的, 溃疡性的
 ulcered	10	'ʌlsərd	溃疡的
@@ -227,7 +227,7 @@ ultimating	10	'ʌltɪmət	a. 最后的；终极的；最大的；极限的	n. �
 ultimatism	10	'ʌltimәtizәm,-mi-	n. 极端主义
 ultimatistic	10	,ʌltimә'tistik,-mi-	a. 极端主义的
 ultimatum	6	.ʌlti'meitәm	n. 最后通牒, 基本原理	[法] 最后通牒, 哀的美敦书, 最后结论
-ultimatums	10	ˌʌltɪ'meɪtəms	n. 最后通牒( ultimatum的名词复数 )
+ultimatums	6	ˌʌltɪ'meɪtəms	n. 最后通牒( ultimatum的名词复数 )
 ultimo	10	'ʌltimәu	a. 上个月的	[经] 上月的
 ultimogenitary	10	,ʌltimәj'dʒenitәri	a. 幼子继承制的
 ultimogeniture	10	,ʌltimәu'dʒenitʃә	n. 幼子继承制
@@ -355,9 +355,9 @@ ulua	10	u:'lu:wә	竹荚鱼(Trachurus)
 ululance	10	'ju:ljjlәns,'ʌl-	n. 吠声, 啼声, 嗥（声）
 ululant	10	'ju:ljulәnt	a. 狂吠的, 呜呜叫的
 ululate	9	'ju:ljuleit	vi. 嚎叫, 鸣, 哀号, 悲泣
-ululated	10	ˈju:ljuleitid	v. 嚎( ululate的过去式和过去分词 ); 呜呜地叫; 啼; 哀鸣
-ululates	10	ˈju:ljuleits	v. 嚎( ululate的第三人称单数 ); 呜呜地叫; 啼; 哀鸣
-ululating	10	ˈju:ljuleitɪŋ	v. 嚎( ululate的现在分词 ); 呜呜地叫; 啼; 哀鸣
+ululated	9	ˈju:ljuleitid	v. 嚎( ululate的过去式和过去分词 ); 呜呜地叫; 啼; 哀鸣
+ululates	9	ˈju:ljuleits	v. 嚎( ululate的第三人称单数 ); 呜呜地叫; 啼; 哀鸣
+ululating	9	ˈju:ljuleitɪŋ	v. 嚎( ululate的现在分词 ); 呜呜地叫; 啼; 哀鸣
 ululation	9	.ju:lju'leiʃәn	n. 狂吠(声), 啸鸣(声), 哀号(声)	[医] 癔病性狂叫, 歇斯底里性狂叫
 uluru	10	'u:ləru:	n. 澳州艾尔斯岩; [地名] [澳大利亚] 乌卢鲁巨石
 ulvan	10	'ʌlvәn	石莼(胶)聚糖
@@ -416,7 +416,7 @@ umbrella plant	4	ʌmˈbrelə plɑ:nt	伞莎草
 umbrella tent	4	ʌmˈbrelə tent	伞形帐篷
 umbrella tree	4	ʌmˈbrelə tri:	伞形树, 伞状树
 umbrellalike	10	ʌmbre'ləlaɪk	如伞的, 伞状的
-umbrellas	10	ʌmˈbreləz	n. （雨）伞( umbrella的复数形式 ); 阳伞; 起保护作用的力量[势力]; 保护国（或体系）
+umbrellas	4	ʌmˈbreləz	n. （雨）伞( umbrella的复数形式 ); 阳伞; 起保护作用的力量[势力]; 保护国（或体系）
 umbrellawort	10	ʌm'brelә,wә:t	n. 紫茉莉属植物
 umbrept	10	'ʌmbrept	[地质]暗始成土
 umbrette	10	ʌm'bret	n. 锤头鹳
@@ -453,7 +453,7 @@ umph	10	u:mf	[美俚]=oomph
 umpirage	10	'ʌmpaiәridʒ	n. 仲裁人之地位, 裁判, 裁决	[法] 仲裁人的职权或地位, 仲裁, 公断
 umpire	5	'ʌmpaiә	n. 裁判员, 仲裁人	vt. 对...进行仲裁, 当...的裁判	vi. 当裁判
 umpire-in-chief	10	'ʌmpaiәrin,tʃi:f	n. (棒球,板球等中的)主审裁判员
-umpires	10	ˈʌmˌpaɪəz	n. 裁判员, 仲裁人, 裁决者( umpire的名词复数 )
+umpires	5	ˈʌmˌpaɪəz	n. 裁判员, 仲裁人, 裁决者( umpire的名词复数 )
 umpsteen	10	'ʌm(ps)ti:n	(=umpteen)[俚]大量的, 许多的, 无数的
 umpteen	7	.ʌmp'ti:n	a. 无数的
 umpteenth	7	,ʌmp'ti:nθ	a. <口>第无数次(个)的
@@ -675,8 +675,8 @@ unbailable	10	,ʌn'beilәbl	a. [律]不能保释的
 unbaked	8	'ʌn'beikt	a. 未熟的
 unbalance	7	.ʌn'bælәns	n. 失衡, 精神错乱	vt. 使失去平衡, 使错乱
 unbalanced	6	.ʌn'bælәnt	a. 不平衡的, 错乱的, 不稳定的, 收支不平衡的	[法] 不均衡的, 不平衡的, 精神错乱的
-unbalances	10	ˈʌnˈbælənsiz	v. 使能避免的, 使心情紊乱( unbalance的第三人称单数 )
-unbalancing	10	ˈʌnˈbælənsɪŋ	v. 使能避免的, 使心情紊乱( unbalance的现在分词 )
+unbalances	7	ˈʌnˈbælənsiz	v. 使能避免的, 使心情紊乱( unbalance的第三人称单数 )
+unbalancing	7	ˈʌnˈbælənsɪŋ	v. 使能避免的, 使心情紊乱( unbalance的现在分词 )
 unballast	10	'ʌn'bælәst	排压舱水, 卸压载(固体)
 unballasted	10	ʌn'bæləstɪd	（船）没有压舱物的, 卸去底货的
 unban	10	ˌʌnˈbæn	vt. 准许
@@ -711,7 +711,7 @@ unbelief	8	.ʌnbi'li:f	n. 不信, 疑惑, 不信仰
 unbelievable	4	.ʌnbi'li:vәbl	a. 难以置信的
 unbelievably	6	ˌʌnbɪˈli:vəblɪ	adv. 难以置信地, 不可信地
 unbeliever	8	.ʌnbi'li:vә	n. 不相信者, 无宗教信仰者
-unbelievers	10	ˌʌnbiˈli:vəz	n. 无信仰者, （尤指）不信上帝、宗教等的人( unbeliever的复数形式 )
+unbelievers	8	ˌʌnbiˈli:vəz	n. 无信仰者, （尤指）不信上帝、宗教等的人( unbeliever的复数形式 )
 unbelieving	8	.ʌnbi'li:viŋ	a. 不相信的, 不信教的, 多疑的
 unbelonging	10	,ʌnbi'lɔŋiŋ	a. 不属于…的(to)
 unbeloved	10	,ʌnbi'lʌvd	a. 无人爱的,不为人所爱的
@@ -721,10 +721,10 @@ unbelting	10	,ʌn'belt	解下…的带子
 unbelts	10	,ʌn'belt	解下…的带子
 unbend	8	.ʌn'bend	vt. 把...弄直, 使...伸直, 放松, 使松弛, 解开	vi. 变直, 松弛
 unbendable	10	,ʌn'bendәbl	a. 不屈不挠的,一心一意的,专心致志的,坚定不移的
-unbending	9	.ʌn'bendiŋ	a. 不易弯曲的, 坚定的, 不屈的, 冷漠的, 松弛的, 随意的	n. 不拘束, 随意
-unbends	10	ʌnˈbendz	v. 变直( unbend的第三人称单数 ); 变得不一本正经; 变得随意; 松弛
+unbending	8	.ʌn'bendiŋ	a. 不易弯曲的, 坚定的, 不屈的, 冷漠的, 松弛的, 随意的	n. 不拘束, 随意
+unbends	8	ʌnˈbendz	v. 变直( unbend的第三人称单数 ); 变得不一本正经; 变得随意; 松弛
 unbenefited	10	,ʌn'benifitid	a. 未得到好处的
-unbent	10	'ʌn'bent	unbend的过去式和过去分词
+unbent	8	'ʌn'bent	unbend的过去式和过去分词	vt. 把...弄直, 使...伸直, 放松, 使松弛, 解开	vi. 变直, 松弛
 unberthed	10	'ʌn'bә:θt	(船上)无铺位的, 没停泊泊位的
 unberufen	10	'unbә'ru:fәn	<德> int.但愿老走这种好运!
 unbeseem	10	,ʌnbi'si:m	vt.<古>对…不合适, 与…不相称, 与…不相配
@@ -737,7 +737,7 @@ unbiblical	10	,ʌn'biblikәl	a. 不按照《圣经》的,未恪守《圣经》�
 unbid	10	ʌn'bid	a. 未受邀请的
 unbidden	8	.ʌn'bidn	a. 未奉命的, 未受指使的, 自发的, 未受邀请的
 unbind	8	.ʌn'baind	vt. 解, 解开, 解放	[计] 协议撤消程序
-unbinds	10	ˈʌnˈbaindz	v. 解开, 解放( unbind的第三人称单数 )
+unbinds	8	ˈʌnˈbaindz	v. 解开, 解放( unbind的第三人称单数 )
 unbirthday	10	,ʌn'b\\\\:θdei	a. <谑>(礼物等)非生日当天送的,非生日那一天的
 unbishop	10	,ʌn'biʃәp	vt.剥夺…的主教职位(或身份)
 unbitted	10	ʌn'bitid	a. 不受控制的, 不受约束的
@@ -761,8 +761,8 @@ unboastful	10	,ʌn'bәjstfjl	a. 不自夸的,谦虚的
 unbodied	10	.ʌn'bɒdid	a. 脱离肉体的, 无实体的, 无形的
 unbolt	9	.ʌn'bәult	vt. 拔去门闩, 打开
 unbolted	9	.ʌn'bәultid	a. 未栓住的, 拔去了门闩的, 未筛过的, 粗糙的
-unbolting	10	ˈʌnbəultɪŋ	v. 拔去门闩, 打开( unbolt的现在分词 )
-unbolts	10	ˈʌnbəults	v. 拔去门闩, 打开( unbolt的第三人称单数 )
+unbolting	9	ˈʌnbəultɪŋ	v. 拔去门闩, 打开( unbolt的现在分词 )
+unbolts	9	ˈʌnbəults	v. 拔去门闩, 打开( unbolt的第三人称单数 )
 unbonded	10	'ʌn'bɔndid	未粘着[合]的, 未砌合的, 无束缚的, 自由的, 游离的
 unbonnet	10	.ʌn'bɒnit	vi. 脱帽	vt. 除去...的帽子
 unbonneted	10	ˌʌnˈbɔnitid	a. 未戴帽的
@@ -800,9 +800,9 @@ unbroke	10	'ʌn'brәuk	a. 未破损的,完整的,继续的
 unbroken	6	'ʌn'brәukәn	a. 未破损的, 未被征服的, 未打垮的, 不屈服的, 不涣散的, 整齐的, 未中断的	[法] 未被阻断的, 未破损的, 完好的
 unbrotherly	10	,ʌn'brʌðәli	a. 非兄弟般的, 不友爱的,不亲切的
 unbuckle	8	.ʌn'bʌkl	vt. 解开	vi. 解开搭扣
-unbuckled	9	ʌnˈbʌkəld	v. 解开…的搭扣( unbuckle的过去式和过去分词 )
-unbuckles	10	ʌnˈbʌkəlz	v. 解开…的搭扣( unbuckle的第三人称单数 )
-unbuckling	10	ʌnˈbʌkəlɪŋ	v. 解开…的搭扣( unbuckle的现在分词 )
+unbuckled	8	ʌnˈbʌkəld	v. 解开…的搭扣( unbuckle的过去式和过去分词 )
+unbuckles	8	ʌnˈbʌkəlz	v. 解开…的搭扣( unbuckle的第三人称单数 )
+unbuckling	8	ʌnˈbʌkəlɪŋ	v. 解开…的搭扣( unbuckle的现在分词 )
 unbudgeable	10	,ʌn'bʌdʒәbl	a. 不可动摇的,不可改变的
 unbudging	10	,ʌn'bʌdʒiŋ	a. 不动摇的,不改变的,坚定不移的
 unbugeability	10	ʌn,bʌdʒiә'biliti	不能丝毫移动的性质[状态]
@@ -813,9 +813,9 @@ unbundle	10	'ʌn'bʌndl	vt.对(不同产品、劳务)作分类交易	vi.( 将一
 unbundler	10	ˌʌnˈbʌndlə	n. 分拆出售子公司的人
 unbundling	9	'ʌn'bʌndliŋ	分类计价
 unburden	8	.ʌn'bә:dn	vt. 使卸去负荷, 使安心, 吐露心事消除思想负担
-unburdened	10	ʌn'bɜ:dnd	v. 卸去负荷( unburden的过去式和过去分词 ); 吐露心事, 消除（思想、心灵上的）负担
-unburdening	10	ʌnˈbɜ:dnɪŋ	v. 卸去负荷( unburden的现在分词 ); 吐露心事, 消除（思想、心灵上的）负担
-unburdens	10	ʌnˈbɜ:dnz	v. 卸去负荷( unburden的第三人称单数 ); 吐露心事, 消除（思想、心灵上的）负担
+unburdened	8	ʌn'bɜ:dnd	v. 卸去负荷( unburden的过去式和过去分词 ); 吐露心事, 消除（思想、心灵上的）负担
+unburdening	8	ʌnˈbɜ:dnɪŋ	v. 卸去负荷( unburden的现在分词 ); 吐露心事, 消除（思想、心灵上的）负担
+unburdens	8	ʌnˈbɜ:dnz	v. 卸去负荷( unburden的第三人称单数 ); 吐露心事, 消除（思想、心灵上的）负担
 unburied	9	'ʌn'berid	a. 未埋葬的
 unburned	8	.ʌn'bә:nd	a. 未燃的
 unburnedness	10	'ʌn'bә:ndnis	未燃尽(程)度
@@ -824,9 +824,9 @@ unbury	10	,ʌn'beri	v. 从坟墓中挖出, 挖掘
 unbusinesslike	10	.ʌn'biznislaik	a. 无条理的, 无效能的	[法] 不认真的, 无效能的, 无次序的
 unbuttered	10	,ʌn'bʌtәd	a. 未涂黄油的, 没有黄油的
 unbutton	7	.ʌn'bʌtn	vt. 解开...的钮扣	vi. 解开钮扣
-unbuttoned	8	,ʌn'bʌtәnd	a. 钮扣解开的, 无钮扣的, (喻)放松的, 不拘束的, 无约束的	[法] 无约束的, 放纵的, 肆意的肆无忌惮的
-unbuttoning	10	ʌnˈbʌtnɪŋ	v. 解开（纽扣）( unbutton的现在分词 ); 打开; 表露; 吐露
-unbuttons	10	ʌnˈbʌtnz	v. 解开（纽扣）( unbutton的第三人称单数 ); 打开; 表露; 吐露
+unbuttoned	7	,ʌn'bʌtәnd	a. 钮扣解开的, 无钮扣的, (喻)放松的, 不拘束的, 无约束的	[法] 无约束的, 放纵的, 肆意的肆无忌惮的
+unbuttoning	7	ʌnˈbʌtnɪŋ	v. 解开（纽扣）( unbutton的现在分词 ); 打开; 表露; 吐露
+unbuttons	7	ʌnˈbʌtnz	v. 解开（纽扣）( unbutton的第三人称单数 ); 打开; 表露; 吐露
 uncage	10	.ʌn'keidʒ	vt. 把...从笼中放出, 释放
 uncalculated	9	'ʌn'kælkjuleitid	a. 未经事先考虑的, 未经事先筹划的
 uncalculating	10	,ʌn'kælkjjleitiŋ	a. 未经过仔细分析(或打算)的,不审慎的, 没有心计的
@@ -873,7 +873,7 @@ unceremonious	9	'ʌn.seri'mәuniәs	a. 不拘礼节的, 随便的, 无礼貌的
 unceremoniously	7	ˌʌnˌserəˈməʊniəsli	adv. 无礼地, 粗鲁地, 唐突地
 uncertain	3	.ʌn'sә:tn	a. 不确定的, 无常的, 不确信的, 不可预测的	[法] 不确定的, 未定的, 不确信的
 uncertainly	6		adv. 没把握地；犹豫地；不确定地
-uncertainties	10	ʌnˈsɜ:tnti:z	n. 无把握( uncertainty的名词复数 ); 不确定; 变化不定; 无把握、不确定的事物
+uncertainties	3	ʌnˈsɜ:tnti:z	n. 无把握( uncertainty的名词复数 ); 不确定; 变化不定; 无把握、不确定的事物
 uncertainty	3	.ʌn'sә:tnti	n. 不确定, 不可靠, 不确定的事物	[化] 不确定度
 uncertificated	10	,ʌnsә'tifikeitid	a. 未发给证书的, 未持有证书的
 uncertified	8		[法] 未经证明的, 无证明书的
@@ -958,8 +958,8 @@ unclipped	9	,ʌn'klipt	a. 未剪(短)的
 uncloak	10	.ʌn'klәuk	vi. 脱去披风	vt. 除去...覆盖物, 揭露
 unclog	9	'ʌn'klɔ^	vt.使畅通,清除…的阻塞, 扫除…的阻碍
 unclogged	9	ˈʌnˈklɔɡd	v. 使畅通, 清除…的阻塞, 扫除…的阻碍( unclog的过去式和过去分词 )
-unclogging	10	ˈʌnˈklɔɡɪŋ	v. 使畅通, 清除…的阻塞, 扫除…的阻碍( unclog的现在分词 )
-unclogs	10	ˈʌnˈklɔɡz	v. 使畅通, 清除…的阻塞, 扫除…的阻碍( unclog的第三人称单数 )
+unclogging	9	ˈʌnˈklɔɡɪŋ	v. 使畅通, 清除…的阻塞, 扫除…的阻碍( unclog的现在分词 )
+unclogs	9	ˈʌnˈklɔɡz	v. 使畅通, 清除…的阻塞, 扫除…的阻碍( unclog的第三人称单数 )
 uncloister	10	,ʌn'klɔistә(r)	vt.使脱离隐修院, 使离开隐居生活, 解除…的禁闭,使自由
 unclose	10	.ʌn'klәuz	vt. 揭露, 打开	vi. 开
 unclothe	10	.ʌn'klәuð	vt. 使脱去衣服, 剥光, 暴露
@@ -981,8 +981,8 @@ uncoffined	10	,ʌn'kɔfind	a. 未入殓的,未放入棺材的, 从棺中移出�
 uncoil	8	.ʌn'kɒil	vt. 展开, 解开	vi. 展开, 伸开
 uncoiled	8	ʌnˈkɔɪld	a. [医]解缠绕的, 解螺旋的	v. 伸开, 展开（卷绕物）( uncoil的过去式和过去分词 )
 uncoiler	10	ʌn'kɔilә	开卷机, 拆卷机
-uncoiling	10	ʌn'kɔɪlɪŋ	v. 伸开, 展开（卷绕物）( uncoil的现在分词 )
-uncoils	10	ʌnˈkɔɪlz	v. 伸开, 展开（卷绕物）( uncoil的第三人称单数 )
+uncoiling	8	ʌn'kɔɪlɪŋ	v. 伸开, 展开（卷绕物）( uncoil的现在分词 )
+uncoils	8	ʌnˈkɔɪlz	v. 伸开, 展开（卷绕物）( uncoil的第三人称单数 )
 uncolike	10	'ʌŋkәjlaik	a. <苏格兰>陌生的, 新奇的
 uncollected	8	'ʌnkә'lektid	[法] 不安的, 狼狈的, 未收集的
 uncollectible	9	'ʌnkəlektəbl	[财]不能收回的款项
@@ -1112,9 +1112,9 @@ uncopiable	10	,ʌn'kɔpiәbl	a. 不能抄写的, 不能复制(或仿造)的, 无
 uncord	10	.ʌn'kɒ:d	vt. 解开...的绳子
 uncordial	10	,ʌn'kɔ:djәl	a. 不热诚的,冷淡的
 uncork	8	.ʌn'kɒ:k	vt. 拔去塞子, 放开, 泄漏, 透露
-uncorked	9	ˈʌnˈkɔ:kt	v. 拔去塞子, 开口, 泄漏( uncork的过去式和过去分词 )
-uncorking	10	ˈʌnˈkɔ:kɪŋ	v. 拔去塞子, 开口, 泄漏( uncork的现在分词 )
-uncorks	10	ˈʌnˈkɔ:ks	v. 拔去塞子, 开口, 泄漏( uncork的第三人称单数 )
+uncorked	8	ˈʌnˈkɔ:kt	v. 拔去塞子, 开口, 泄漏( uncork的过去式和过去分词 )
+uncorking	8	ˈʌnˈkɔ:kɪŋ	v. 拔去塞子, 开口, 泄漏( uncork的现在分词 )
+uncorks	8	ˈʌnˈkɔ:ks	v. 拔去塞子, 开口, 泄漏( uncork的第三人称单数 )
 uncorrect	10	,ʌnkə'rekt	vt. 使（真航向）转换为磁航向; 使（磁航向）转换为罗航向
 uncorrectably	10	,ʌnkә'rektәbli	adv. 无法改正地, 不能补救地, 无望地
 uncorrected	8	'ʌnkә'rektid	a. 未改正的, 未修正的, 未加管教的, 未调整的	[计] 漏校的
@@ -1130,15 +1130,15 @@ uncountable	8	.ʌn'kauntәbl	a. 无数的, 不可数的
 uncounted	8	.ʌn'kauntid	a. 无数的, 没有数过的
 uncouple	9	.ʌn'kʌpl	vt. 解开...的钩, 松开(狗等)的套索
 uncoupled	9	ʌn'kʌpld	v. 解开, 分开( uncouple的过去式和过去分词 )
-uncoupling	10	'ʌn'kʌpliŋ	拆开, 解钩, 解偶联, 退耦合
+uncoupling	9	'ʌn'kʌpliŋ	拆开, 解钩, 解偶联, 退耦合
 uncoursed	10	'ʌn'kɔ:st	不分层的, 乱砌的
 uncourteous	10	.ʌn'kә:tiәs	a. 不知礼仪的, 无礼貌的, 粗鲁的
 uncouth	7	.ʌn'ku:θ	a. 笨拙的, 粗野的, 荒凉的
 uncovenanted	10	ʌn'kʌvәnәntid	a. 盟约(尤指上帝与人所立之约)中未规定(或保证、认可)的,不受盟约(或条约)约束的
 uncover	4	.ʌn'kʌvә	vt. 揭露, 揭开, 暴露, 脱帽致敬	vi. 脱帽致敬, 揭去盖子
-uncovered	7	.ʌn'kʌvәd	a. 无遮盖的, 未戴帽子的, 未保险的	[经] 无担保的, 未补进的(空头), 未保险的
-uncovering	9	ʌn'kʌvәriŋ	a. 露出的；未覆盖的
-uncovers	10	ˌʌnˈkʌvəz	v. 揭开…的盖子( uncover的第三人称单数 ); 揭露, 发现
+uncovered	4	.ʌn'kʌvәd	a. 无遮盖的, 未戴帽子的, 未保险的	[经] 无担保的, 未补进的(空头), 未保险的
+uncovering	4	ʌn'kʌvәriŋ	a. 露出的；未覆盖的
+uncovers	4	ˌʌnˈkʌvəz	v. 揭开…的盖子( uncover的第三人称单数 ); 揭露, 发现
 uncovery	10	,ʌn'kʌvәri	n. 揭露,暴露
 uncowled	10	ʌn'kauld	无罩的, 无盖的
 uncracked	10	ʌn'krækt	a. 未裂开的, 无裂缝的
@@ -1336,7 +1336,7 @@ under the knife	3		在做手术
 under the line	1		adv. 在赤道
 under the night	1		在黑夜的掩护下,趁黑夜
 under the plough	4		正在耕种
-under the rose	3		秘密地, 私下地
+under the rose	1		秘密地, 私下地
 under the skin	2		在内心
 under the strain	3		处于紧张状态,受到压力
 under the sun	1		天下, 究竟
@@ -1382,8 +1382,8 @@ under-written	@under-write
 underabundant	10	,ʌndәrә'bʌndәnt	a. 不够丰富的,不够富裕的
 underachieve	7	'ʌndәrә'tʃi:v	vi. 未能充分发挥学习潜力, 学习成绩低于智力测验中所得分数
 underachievement	7	ˌʌndərə'tʃi:vmənt	低成就
-underachieves	10	ˈʌndərəˈtʃi:vz	n. 学习成绩不良, 未能发挥学习潜能( underachieve的名词复数 )
-underachieving	8	ˌʌndərə'tʃi:vɪŋ	v. 学习成绩不良, 未能发挥学习潜能（underachieve的现在分词形式）
+underachieves	7	ˈʌndərəˈtʃi:vz	n. 学习成绩不良, 未能发挥学习潜能( underachieve的名词复数 )
+underachieving	7	ˌʌndərə'tʃi:vɪŋ	v. 学习成绩不良, 未能发挥学习潜能（underachieve的现在分词形式）
 underact	10	.ʌndәr'ækt	v. 不充分地表演, 未尽力地演
 underaction	10	'ʌndәr'ækʃәn	附带的作用, 附带的效能, 辅助动作
 underactive	9	ʌndə'ræktɪv	a. 不够活跃的
@@ -1407,8 +1407,8 @@ underbellies	10	ˈʌndəˌbeliz	n. 下腹部的, 物体的下方, 易受攻击�
 underbelly	7	'ʌndә.beli	n. 下腹部, 薄弱部分
 underbid	9	.ʌndә'bid	vt. 出较低的价钱, 出价低于(他人)	vi. 喊价过低, 叫牌过低
 underbidder	9	.ʌndә'bidә	n. 出较低价钱的人, 出低价者, 叫牌低于实力者
-underbidding	10	ˈʌndəˈbidɪŋ	v. 出较低的价钱, 叫价过低, 叫牌过低( underbid的现在分词 )
-underbids	10	ˈʌndəˈbidz	v. 出较低的价钱, 叫价过低, 叫牌过低( underbid的第三人称单数 )
+underbidding	9	ˈʌndəˈbidɪŋ	v. 出较低的价钱, 叫价过低, 叫牌过低( underbid的现在分词 )
+underbids	9	ˈʌndəˈbidz	v. 出较低的价钱, 叫价过低, 叫牌过低( underbid的第三人称单数 )
 underbilling	10	'ʌndә'biliŋ	少算运费
 underbleached	10	'ʌndә'bli:tʃt	未充分漂白的
 underbleaching	10	'ʌdә'bli:tʃiŋ	漂白不完善
@@ -1439,7 +1439,7 @@ undercalculation	10	'ʌndә,kælkju'leiʃәn	下位计算, 下部计算
 undercapacity	10	'ʌndәkә'pæsiti	非饱和容量
 undercapitalize	10	.ʌndә'kæpitәlaiz	v. (对...)投资不足
 undercarriage	8	.ʌndә'kæridʒ	n. 底盘, 起落架
-undercarriages	10	ˈʌndəˌkæridʒz	n. （飞机的）起落架, 车盘, 着陆装置( undercarriage的复数形式 )
+undercarriages	8	ˈʌndəˌkæridʒz	n. （飞机的）起落架, 车盘, 着陆装置( undercarriage的复数形式 )
 undercart	10	'ʌndә,kɑ:t	n. <口>(飞机的)起落架
 undercasing	10	'ʌndә'keisiŋ	底箱
 undercast	10	'ʌndә,kɑ:st	地下气道
@@ -1463,9 +1463,9 @@ underclothes	8	'ʌndәklәuðz	n. 内衣, 衬衣
 underclothing	9	'ʌndәklәuðiŋ	n. 内衣裤, 贴身衣裤, 衬衣裤, 衬衣, 贴身衣, 内衣
 underclub	10	,ʌndә'klʌb	vi.[高尔夫]使用达不到射距要求的球棒
 undercoat	8	'ʌndәkәut	n. 下层绒毛, 底漆, 内涂层	[化] 底漆
-undercoated	10	'ʌndəkəʊt	n. (穿在外衣里的)上衣；(动物的长毛下面的)绒毛, 下层绒毛	vt.,vi. (给…)涂底漆, (给…)上内涂层
-undercoating	10	'ʌndəkəʊtɪŋ	n. 防水底涂层
-undercoats	10	ˈʌndəkəuts	n. 大衣内的上衣, 绒毛, 内层油漆( undercoat的名词复数 )
+undercoated	8	'ʌndəkəʊt	n. (穿在外衣里的)上衣；(动物的长毛下面的)绒毛, 下层绒毛	vt.,vi. (给…)涂底漆, (给…)上内涂层
+undercoating	8	'ʌndəkəʊtɪŋ	n. 防水底涂层
+undercoats	8	ˈʌndəkəuts	n. 大衣内的上衣, 绒毛, 内层油漆( undercoat的名词复数 )
 undercolored	10	,ʌndә'kʌlәd	欠染的
 undercommutation	10	'ʌndә,kɔmju'teiʃәn	欠转换, 整流不足
 undercompound	10	'ʌndә'kɔmpaund	欠复合的
@@ -1489,7 +1489,7 @@ undercrowding	10	'ʌndә,kraudiŋ	欠拥挤度, 过疏
 undercure	10	'ʌndәkjuә	欠硫化, 欠处治, 欠熟, 固化不完全
 undercuring	10	'ʌndәkjuәriŋ	欠处理, 欠处治
 undercurrent	7	'ʌndә.kʌrәnt	n. 暗流, 潜流, 电流不足
-undercurrents	10	'ʌndəkʌrənts	n. 潜流, 暗流( undercurrent的复数形式 ); 潜在的感情、影响或倾向（尤指与表面相反的）
+undercurrents	7	'ʌndəkʌrənts	n. 潜流, 暗流( undercurrent的复数形式 ); 潜在的感情、影响或倾向（尤指与表面相反的）
 undercut	5	'ʌndәkʌt	n. 底切, 牛腰部下侧嫩肉, 下口, 下旋削球	vt. 廉价出售, 底切, 雕出, 下旋削球	vi. 切除底部
 undercutter	10	'ʌndә'kʌtә	n. 擦伤
 underdamp	10	'ʌndә'dæmp	不完全衰减[减震]
@@ -1508,7 +1508,7 @@ underdoctored	10	,ʌndә'dɔktәd	a. (地区)医生不足的
 underdoer	10	,ʌndə'duː	vt.,vi. 不尽全力做, (使)做得不够；(使)不煮透, (把…)煮得嫩
 underdog	6	.ʌndә'dɒg	n. 斗败了的狗, 失败者, 受害者	[法] 受压迫者, 在不健全的社会的受害者
 underdogger	10	'ʌndә,dɔ^ә(r); -,dɔ:^ә(r)	n. 支持失败(或处于劣势)者的人
-underdogs	10	ˈʌndədɔɡz	n. 失败者( underdog的复数形式 ); 受苦人; 处于劣势的人（或团队、国家等）; 弱者
+underdogs	6	ˈʌndədɔɡz	n. 失败者( underdog的复数形式 ); 受苦人; 处于劣势的人（或团队、国家等）; 弱者
 underdone	10	'ʌndә'dʌn	underdo的过去分词
 underdose	10	'ʌndәdәus	n. (药物等的)不足剂时, Vt.给...用药剂量不足
 underdraft	10	'ʌndәdrɑ:ft	轧件(离轧辊时)下弯, 上压力
@@ -1536,9 +1536,9 @@ underemphasize	10	,ʌndәr'emfәsaiz	v. 对...强调不够,对...重视不够
 underemployed	8	,ʌndәrim'plɔid	a. 只有部分时间被雇用的, 就业不充分的
 underemployment	9	,ʌndәrim'plɔimәnt	n. 不充分就业, 部分时间被雇用, 才能和技术未充分利用
 underestimate	4	.ʌndәr'estimeit	n. 低估	vt. 低估, 看轻
-underestimated	9	,ʌndə'estimeitid	v. 对…估计不足, 低估( underestimate的过去式和过去分词 ); 对…认识不足（或重视不够）, 低估, 轻视
-underestimates	10	ˌʌndərˈestimeits	v. 对…估计不足, 低估( underestimate的第三人称单数 ); 对…认识不足（或重视不够）, 低估, 轻视
-underestimating	10	ˌʌndərˈestimeitɪŋ	v. 对…估计不足, 低估( underestimate的现在分词 ); 对…认识不足（或重视不够）, 低估, 轻视
+underestimated	4	,ʌndə'estimeitid	v. 对…估计不足, 低估( underestimate的过去式和过去分词 ); 对…认识不足（或重视不够）, 低估, 轻视
+underestimates	4	ˌʌndərˈestimeits	v. 对…估计不足, 低估( underestimate的第三人称单数 ); 对…认识不足（或重视不够）, 低估, 轻视
+underestimating	4	ˌʌndərˈestimeitɪŋ	v. 对…估计不足, 低估( underestimate的现在分词 ); 对…认识不足（或重视不够）, 低估, 轻视
 underestimation	8		n. 低估	[经] 对...估价过低
 underexcite	10	,ʌndәrik'sait	欠励磁, 励磁不足
 underexercise	10	'ʌndәr'eksәsaiz	vi.训练(或锻炼、练习)太少
@@ -1571,22 +1571,22 @@ underfunded	7	ˌʌndəˈfʌndɪd	a. 资金不足的
 underfunding	8	,ʌndə'fʌnd	vt. 对…提供的资金不足
 underfur	10	'ʌndәfә:	n. 细软绒毛
 undergarment	7	'ʌndәgɑ:mәnt	n. 内衣, 衬衣
-undergarments	10	ˈʌndəˌɡɑ:mənts	n. 内衣, 贴身衣( undergarment的复数形式 )
+undergarments	7	ˈʌndəˌɡɑ:mənts	n. 内衣, 贴身衣( undergarment的复数形式 )
 undergear	10	'ʌndә^iә	下部齿轮
 undergird	8	'ʌndә'^ә:d	vt. 从底层加固, 支持, 加强
-undergirded	10	ʌndəˈɡə:did	v. 在底部加固( undergird的过去式 ); 从底层支撑; 加强; 支持
-undergirding	10	ʌndəˈɡə:dɪŋ	v. 在底部加固( undergird的现在分词 ); 从底层支撑; 加强; 支持
+undergirded	8	ʌndəˈɡə:did	v. 在底部加固( undergird的过去式 ); 从底层支撑; 加强; 支持
+undergirding	8	ʌndəˈɡə:dɪŋ	v. 在底部加固( undergird的现在分词 ); 从底层支撑; 加强; 支持
 undergirth	10	'ʌndә^ә:θ	底层加固束带
 underglaze	8	'ʌndә^leiz	a. 釉底的
 undergo	3	.ʌndә'gәu	vt. 遭受, 经历, 忍受	[法] 经受, 经历, 忍受
 undergo surgery	3		进行手术
-undergoes	10	ˌʌndəˈɡəuz	v. 经历, 承受( undergo的第三人称单数 )
-undergoing	10	ˌʌndəˈɡəuɪŋ	v. 经历, 承受( undergo的现在分词 )
-undergone	10	.ʌndә'gɒn	undergo的过去分词
+undergoes	3	ˌʌndəˈɡəuz	v. 经历, 承受( undergo的第三人称单数 )
+undergoing	3	ˌʌndəˈɡəuɪŋ	v. 经历, 承受( undergo的现在分词 )
+undergone	3	.ʌndә'gɒn	undergo的过去分词	vt. 遭受, 经历, 忍受	[法] 经受, 经历, 忍受
 undergown	10	'ʌndә'^aun	衬袍
 undergrad	8	,ʌndә'^ræd	n. 大学肄业生, 尚未取得学位的大学生	a. 大学生的
 undergraduate	4	.ʌndә'grædjuit	n. 大学本科生, 大学肄业生	a. 大学生的
-undergraduates	10	ʌndəɡ'rædʒʊəts	n. （未获学士学位的）大学生, 大学肄业生( undergraduate的复数形式 ); 本科生
+undergraduates	4	ʌndəɡ'rædʒʊəts	n. （未获学士学位的）大学生, 大学肄业生( undergraduate的复数形式 ); 本科生
 undergraduette	10	,ʌndә,^rædʒu:'et	n. <英谑>大学本科女生
 undergreen	10	'ʌndә^ri:n	下部呈绿色的
 undergrip	10	'ʌndә^rip	反握
@@ -1618,14 +1618,14 @@ underkeeper	10	'ʌndә,ki:pә(r)	n. (森林或公园等的)助理管理员
 underkill	10	'ʌndәkil	n. 低量毁伤(力)(指缺乏所需的毁伤某物或敌人的力量)
 underkneading	10	,ʌndә'ni:diŋ	揉合不足
 underlagged	10	,ʌndә'læ^d	相位滞后欠调的
-underlaid	10	'ʌndә'leid	underlay的过去式和过去分词
+underlaid	8	'ʌndә'leid	underlay的过去式和过去分词	vt. 把...置于另一物之下, 垫起, 从下面支撑	vi. (矿脉)倾斜	n. 放在下面的东西, 衬底, 支撑之物, 衬垫物
 underlain	9	,ʌndә'lein	underlie的过去分词
 underlap	10	.ʌndә'læp	vt. 部分重叠于...之下	[电] 欠叠
-underlay	8	.ʌndә'lei	vt. 把...置于另一物之下, 垫起, 从下面支撑	vi. (矿脉)倾斜	n. 放在下面的东西, 衬底, 支撑之物, 衬垫物	underlie的过去式
+underlay	4	.ʌndә'lei	vt. 把...置于另一物之下, 垫起, 从下面支撑	vi. (矿脉)倾斜	n. 放在下面的东西, 衬底, 支撑之物, 衬垫物	underlie的过去式
 underlayer	9	'ʌndә,leiә(r)	n. 下层, 底层,衬层
-underlaying	10	ˈʌndəˈleiŋ	v. 铺在…下面, 垫起, 向下延伸( underlay的现在分词 )
+underlaying	4	ˈʌndəˈleiŋ	v. 铺在…下面, 垫起, 向下延伸( underlay的现在分词 )
 underlayment	9	,ɔndә'leimәnt	n. 地毯衬,屋面衬垫材料
-underlays	10	ˈʌndəˈleiz	v. 铺在…下面, 垫起, 向下延伸( underlay的第三人称单数 )
+underlays	4	ˈʌndəˈleiz	v. 铺在…下面, 垫起, 向下延伸( underlay的第三人称单数 )
 underlead	10	'ʌndәli:d	[牌]n.低出小牌
 underleaf	10	'ʌndәli:f	腹叶
 underlease	10	'ʌndә'li:s	vt.vi. 转租, 分租
@@ -1636,11 +1636,11 @@ underlie	4	.ʌndә'lai	vt. 位于...之下, 成为...的基础
 underlies	10	ˌʌndəˈlaiz	v. 位于或存在于（某物）之下( underlie的第三人称单数 ); 构成…的基础（或起因）, 引起
 underlife	10	'ʌndәlaif	n. 私(人)生活
 underline	4	'ʌndәlain	vt. 在...下面划线, 作...的衬里, 强调	n. 下划线, 图下说明文字	[计] 加下划线; 下划线
-underlined	8		a. 下划线的
+underlined	4		a. 下划线的
 underlinen	10	'ʌndә.linin	n. 内衣, 衬衣
-underlines	10	ˌʌndəˈlainz	v. 在…下面画线( underline的第三人称单数 ); 加强, 强调
+underlines	4	ˌʌndəˈlainz	v. 在…下面画线( underline的第三人称单数 ); 加强, 强调
 underling	7	'ʌndәliŋ	n. 部下, 下手, 下属
-underlining	9	,ʌndә'lainiŋ	[计] 加下线
+underlining	4	,ʌndә'lainiŋ	[计] 加下线
 underlip	10	'ʌndәlip	n. 下唇
 underlips	10	'ʌndəlɪp	n. 下唇
 underlit	10	,ʌndә'lit	a. 照明不足的
@@ -1658,9 +1658,9 @@ undermelting	10	'ʌndә,meltiŋ	冰融
 undermentioned	10	.ʌndә'menʃәnd	a. 下述的
 undermethylation	10	'ʌndә,meθi'leiʃәn	甲基化不足
 undermine	3	.ʌndә'main	vt. 在...下面挖, 渐渐破坏, 暗地里破坏	[法] 暗中破坏, 以阴谋中伤伤害
-undermined	9		v. 暗地里破坏；挖…的下面（undermine的过去分词）
-undermines	10	ˌʌndəˈmainz	v. 在某物下挖洞或挖通道( undermine的第三人称单数 ); 侵蚀…的基础; 暗中破坏; 逐渐削弱
-undermining	8	'ʌndəmaɪnɪŋ	v. 在某物下挖洞或挖通道( undermine的现在分词 ); 侵蚀…的基础; 暗中破坏; 逐渐削弱
+undermined	3		v. 暗地里破坏；挖…的下面（undermine的过去分词）
+undermines	3	ˌʌndəˈmainz	v. 在某物下挖洞或挖通道( undermine的第三人称单数 ); 侵蚀…的基础; 暗中破坏; 逐渐削弱
+undermining	3	'ʌndəmaɪnɪŋ	v. 在某物下挖洞或挖通道( undermine的现在分词 ); 侵蚀…的基础; 暗中破坏; 逐渐削弱
 undermixing	10	,ʌndә'miksiŋ	拌合[混合]不足
 undermoderated	10	,ʌndә'mɔdәreitid	慢化不足的, 弱慢化的
 undermodulate	10	,ʌndә'mɔdjuleit	调制不足, 欠调制
@@ -1675,18 +1675,18 @@ undernourishes	10	'ʌndə'nʌriʃ	vt. 使营养不足
 undernourishing	10	'ʌndə'nʌriʃ	vt. 使营养不足
 undernutrition	10	,ʌndәnu:'triʃәn	n. 营养不良
 underofficer	10	,ʌndәr'ɔfisә(r); - 'ɔ: f-	vt.使官员配备不足
-underpaid	8	,ʌndә'peid	underpay的过去式和过去分词	[经] 未足额支付
+underpaid	7	,ʌndә'peid	underpay的过去式和过去分词	[经] 未足额支付
 underpaint	10	'ʌndә'peint	n. [画]画底色
 underpainting	7	'ʌndә,peintiŋ	n. [画]底层色,画底色
 underpants	7	'ʌndәpænts	n. 衬裤, 短衬裤
 underpart	8	'ʌndәpɑ:t	n. 腹部, 辅属地位, 次要角色
 underpass	8	'ʌndәpɑ:s	n. 地道
-underpasses	10	ˈʌndəˌpæsiz	n. 地下通道( underpass的复数形式 ); 下穿道
+underpasses	8	ˈʌndəˌpæsiz	n. 地下通道( underpass的复数形式 ); 下穿道
 underpavement	10	,ʌndә'peivmәnt	下层路面
 underpay	7	'ʌndә'pei	vt. 少付...工资, 付给...不足额的工资	[经] 付给不足额的工资
-underpaying	10	ˌʌndəˈpeiŋ	v. 付给（雇员等）报酬过低( underpay的现在分词 )
+underpaying	7	ˌʌndəˈpeiŋ	v. 付给（雇员等）报酬过低( underpay的现在分词 )
 underpayment	9		n. 缴付不足；不足工资
-underpays	10	ˌʌndəˈpeiz	v. 付给（雇员等）报酬过低( underpay的第三人称单数 )
+underpays	7	ˌʌndəˈpeiz	v. 付给（雇员等）报酬过低( underpay的第三人称单数 )
 underpeopled	10	,ʌndә'pi:pld	a. 人口稀少的
 underperform	10	,ʌndәpә'fɔ:m	vi.表现不佳,工作不如预期(或同行)	vt.(股票等)运作差于(一般市场价格)
 underperformance	9		新股弱势
@@ -1694,17 +1694,17 @@ underperformed	10	,ʌndɚpɚ'fɔrm	vt. （股票等）运作差于（一般市�
 underperforming	9	,ʌndɚpɚ'fɔrm	vt. （股票等）运作差于（一般市场价格）	vi. 表现不佳；工作不如预期（或同行）
 underperforms	10	,ʌndɚpɚ'fɔrm	vt. （股票等）运作差于（一般市场价格）	vi. 表现不佳；工作不如预期（或同行）
 underpin	5	.ʌndә'pin	vt. 从下面支承, 支撑, 支持	[经] 支撑
-underpinned	10	ˌʌndəˈpɪnd	v. 用砖石结构等从下面支撑（墙等）( underpin的过去式和过去分词 ); 加固（墙等）的基础; 为（论据、主张等）打下基
+underpinned	5	ˌʌndəˈpɪnd	v. 用砖石结构等从下面支撑（墙等）( underpin的过去式和过去分词 ); 加固（墙等）的基础; 为（论据、主张等）打下基
 underpinner	10	'ʌndә,pinә(r)	n. 支承用的支撑,支柱
-underpinning	6	.ʌndә'piniŋ	n. 基础材料, 支承结构
-underpins	10	ˌʌndəˈpɪnz	n. 基础材料( underpin的名词复数 ); 基础结构; （学说、理论等的）基础; （人的）腿	v. 用砖石结构等从下面支撑（墙等）( underpin的第三人称单数 ); 加固（墙等）的基础; 为（论据、主张等）打下基础;
+underpinning	5	.ʌndә'piniŋ	n. 基础材料, 支承结构
+underpins	5	ˌʌndəˈpɪnz	n. 基础材料( underpin的名词复数 ); 基础结构; （学说、理论等的）基础; （人的）腿	v. 用砖石结构等从下面支撑（墙等）( underpin的第三人称单数 ); 加固（墙等）的基础; 为（论据、主张等）打下基础;
 underpitch	10	'ʌndәpitʃ	vault [建]( 由一个或几个缓坡穹窿与一中心穹窿交叉构成的)低坡穹窿
 underplanting	10	,ʌndә'plɑ:ntiŋ	(=undergrowth planting)下木栽植
 underplants	10	'ʌndә,plænts, 'ʌndә,plɑ:nts	下木
 underplay	8	.ʌndә'plei	vt. 表演不充分, 扣着大牌不出而出小牌, 对...轻描淡写	vi. 表演角色不充分	n. 秘密行动, 不充分的表演
-underplayed	10	ˌʌndəˈpleɪd	v. 淡化…的重要性( underplay的过去式和过去分词 ); 使显得不如其实际重要; 表演（角色）不充分; 为了不充分显示
-underplaying	10	ˌʌndəˈpleɪŋ	v. 淡化…的重要性( underplay的现在分词 ); 使显得不如其实际重要; 表演（角色）不充分; 为了不充分显示力量而小
-underplays	10	ˌʌndəˈpleɪz	v. 淡化…的重要性( underplay的第三人称单数 ); 使显得不如其实际重要; 表演（角色）不充分; 为了不充分显示力量
+underplayed	8	ˌʌndəˈpleɪd	v. 淡化…的重要性( underplay的过去式和过去分词 ); 使显得不如其实际重要; 表演（角色）不充分; 为了不充分显示
+underplaying	8	ˌʌndəˈpleɪŋ	v. 淡化…的重要性( underplay的现在分词 ); 使显得不如其实际重要; 表演（角色）不充分; 为了不充分显示力量而小
+underplays	8	ˌʌndəˈpleɪz	v. 淡化…的重要性( underplay的第三人称单数 ); 使显得不如其实际重要; 表演（角色）不充分; 为了不充分显示力量
 underplot	10	'ʌndәplɒt	n. 次要情节
 underpopulated	9	.ʌndә'pɒpjuleitid	a. 人口稀少的
 underpopulation	10	,ʌndә,pɔpju'leiʃәn	n. 人口稀少, 人口不足
@@ -1739,8 +1739,8 @@ underquoting	10	ʌndə'kwəʊt	v. 开出较市场价低之价格
 underrange	10	'ʌndә'reindʒ	欠范围
 underrate	7	.ʌndә'reit	vt. 低估, 对...估计过低, 看轻
 underrated	7	ˌʌndə'reɪtɪd	v. 对（某人或某事物）评价过低( underrate的过去式和过去分词 )
-underrates	10	ˌʌndəˈreɪts	v. 对（某人或某事物）评价过低( underrate的第三人称单数 )
-underrating	10	ʌndə'reɪtɪŋ	v. 对（某人或某事物）评价过低( underrate的现在分词 )
+underrates	7	ˌʌndəˈreɪts	v. 对（某人或某事物）评价过低( underrate的第三人称单数 )
+underrating	7	ʌndə'reɪtɪŋ	v. 对（某人或某事物）评价过低( underrate的现在分词 )
 underreach	10	'ʌndә,ri:tʃ	撬棍
 underreact	10	,ʌndәri'ækt, -ri:-	vi.反应不够有力,未作出应有的反应
 underreaction	10	,ʌndәri'ækʃәn, -ri:-	n. 不够有力的反应,不充分反应
@@ -1762,20 +1762,20 @@ undersanded	10	'ʌndә'sændid	a. (混凝土)掺沙太少的,含沙过少的
 undersaturated	10	'ʌndә'sætʃәreitid	欠饱和的
 undersaturation	10	'ʌndәsætʃә'reiʃәn	欠饱和, 未饱和
 underscore	4	.ʌndә'skɒ:	vt. 划线于...下	n. (表强调的)下划线	[计] 底线
-underscored	10	ˌʌndəˈskɔ:d	v. 划线于…下, 强调( underscore的过去式和过去分词 )
-underscores	10	ˌʌndəˈskɔ:z	v. 划线于…下, 强调( underscore的第三人称单数 )
-underscoring	10	ˌʌndəˈskɔ:ɪŋ	v. 划线于…下, 强调( underscore的现在分词 )
+underscored	4	ˌʌndəˈskɔ:d	v. 划线于…下, 强调( underscore的过去式和过去分词 )
+underscores	4	ˌʌndəˈskɔ:z	v. 划线于…下, 强调( underscore的第三人称单数 )
+underscoring	4	ˌʌndəˈskɔ:ɪŋ	v. 划线于…下, 强调( underscore的现在分词 )
 underscouring	10	,ʌndә'skauәriŋ	下冲, 下洗
 underscrub	10	'ʌndә,skrʌb	n. 下木, 林下灌丛
 undersea	7	'ʌndәsi:	a. 海面下的	adv. 在海面下
 underseal	10	'ʌndәsi:l	vt. （为防尘）密封（汽车）底部
 undersealed	10	'ʌndəsi:l	vt. （为防尘）密封（汽车）底部	n. [电子] 底封
-underseas	10	,ʌndә'si:z	adv. 在海底, 在海面下
+underseas	7	,ʌndә'si:z	adv. 在海底, 在海面下
 undersecretariat	10	'ʌndә,sekrә'teәriәt, -æt	n. 副部长(或次长)职务(或职位或其掌管的部门)
 undersecretary	7	'ʌndә'sekritәri	n. 次长, 副部长
 undersell	9	.ʌndә'sel	vt. 以低于市价售出, 抛售	[经] 廉价出售
 underselling	10	ˈʌndəˈselɪŋ	v. 以低于市价售出, 抛售( undersell的现在分词 )
-undersells	10	ˈʌndəˈselz	v. 以低于市价售出, 抛售( undersell的第三人称单数 )
+undersells	9	ˈʌndəˈselz	v. 以低于市价售出, 抛售( undersell的第三人称单数 )
 underserrated	10	'ʌndәsә'reitid	(动刀片)底面刻齿的
 underservant	10	'ʌndərsɜ:vənt	n. 帮手
 underserved	7	,ʌndә's\\\\:vd	a. 服务不周到的,服务水平低下的
@@ -1796,7 +1796,7 @@ undershot	10	'ʌndәʃɒt	a. 下颚突出的, 下射式的	undershoot的过去�
 undershrinking	10	'ʌndә,ʃriŋkiŋ	收缩不足
 undershrub	10	'ʌndәʃrʌb	n. 小灌木
 underside	5	'ʌndәsaid	n. 下面, 下侧, 底面
-undersides	10	ˈʌndəˌsaɪdz	n. 下侧( underside的复数形式 ); 下部表面; 底面; 底部
+undersides	5	ˈʌndəˌsaɪdz	n. 下侧( underside的复数形式 ); 下部表面; 底面; 底部
 undersign	10	.ʌndә'sain	vt. 签名于末尾
 undersigned	9	.ʌndә'saind	a. 下面签过名的
 undersigning	10	ˌʌndəˈsainɪŋ	v. 在…的下面签名, 签名于末尾( undersign的现在分词 )
@@ -1831,22 +1831,22 @@ understand trap	3		v. 聪明,机警
 understandable	4	.ʌndә'stændәbl	a. 可以理解的
 understandably	5		adv. 可懂, 可了解, 可理解
 understander	10	ʌndəs'tændər	[体]下面人; [计]理解程序
-understanding	2	.ʌndә'stændiŋ	n. 理解, 谅解	[法] 协商, 协议, 谅解
+understanding	1	.ʌndә'stændiŋ	n. 理解, 谅解	[法] 协商, 协议, 谅解
 understandingly	9	ˌʌndəˈstændɪŋlɪ	adv. 领悟地
-understandings	10	ʌndəs'tændɪŋz	n. 了解( understanding的复数形式 ); 相互理解; （非正式）协议; 理解（力）
-understands	10	ˌʌndəˈstændz	v. 懂, 理解( understand的第三人称单数 ); 了解; 默认; 听说
+understandings	1	ʌndəs'tændɪŋz	n. 了解( understanding的复数形式 ); 相互理解; （非正式）协议; 理解（力）
+understands	1	ˌʌndəˈstændz	v. 懂, 理解( understand的第三人称单数 ); 了解; 默认; 听说
 understate	6	.ʌndә'steit	v. 不完全地陈述, 保守地说, 有意轻描淡写
-understated	7	.ʌndә'steitid	a. 轻描淡写的；低调的；朴素的；不夸张的
+understated	6	.ʌndә'steitid	a. 轻描淡写的；低调的；朴素的；不夸张的
 understatement	6	ʌndә'steitmәnt	n. 软弱无力的陈述, 克制的说法	[经] 少报
-understatements	10	ˌʌndəˈsteɪtmənts	n. 有节制的陈述或表达( understatement的复数形式 ); 少说; 少报; 重事轻说
-understates	10	ˌʌndəˈsteɪts	v. 很有节制地陈述或表达（某事物）( understate的第三人称单数 ); 少说, 少报（某数目等）
-understating	10	ˌʌndəˈsteɪtɪŋ	v. 很有节制地陈述或表达（某事物）( understate的现在分词 ); 少说, 少报（某数目等）
+understatements	6	ˌʌndəˈsteɪtmənts	n. 有节制的陈述或表达( understatement的复数形式 ); 少说; 少报; 重事轻说
+understates	6	ˌʌndəˈsteɪts	v. 很有节制地陈述或表达（某事物）( understate的第三人称单数 ); 少说, 少报（某数目等）
+understating	6	ˌʌndəˈsteɪtɪŋ	v. 很有节制地陈述或表达（某事物）( understate的现在分词 ); 少说, 少报（某数目等）
 understeer	9	'ʌndәstiә	n. 操纵失灵	[法] 转向不足, 对驾驶盘反应迟纯
 understock	10	.ʌndә'stɒk	vt. 未充分供应存货	n. 供货不足
 understocked	10	,ʌndɚ'stɑk	v. 不充分进货而存货不足的( understock的过去式和过去分词 )
 understoke	10	'ʌndәstәuk	自下给(燃)料, 底部给煤
 understoker	10	'ʌndәstәukә	自下上煤机, 下饲煤炉排炉
-understood	8	.ʌndә'stud	understand的过去式和过去分词
+understood	1	.ʌndә'stud	understand的过去式和过去分词	vt. 理解, 了解, 领会, 听说, 懂	vi. 懂得, 认为
 understory	8	'ʌndә,stɔ:ri	林下叶层
 understrapper	10	'ʌndәstræpә	n. 仆从, 下人, 僚属, 下属
 understratum	10	.ʌndә'streitәm	n. 底层
@@ -1855,9 +1855,9 @@ understrength	10	'ʌndә'streŋθ	a. 力量不足的, 兵员不足的
 understress	10	'ʌndәstres	应力不足, 加压不足
 understructure	10	'ʌndә,strʌktʃә	n. 基础, 下层结构
 understudied	8	ˈʌndəstʌdid	v. 练习做临时演员( understudy的过去式和过去分词 )
-understudies	10	ˈʌndəstʌdiz	n. 预备演员, 替角, 代替之人( understudy的名词复数 )
+understudies	8	ˈʌndəstʌdiz	n. 预备演员, 替角, 代替之人( understudy的名词复数 )
 understudy	8	'ʌndәstʌdi	n. 预备演员, 替角	vt. 通过观察掌握某工作, 通过实习掌握某工作	vt.vi. 练习当替角
-understudying	10	ˈʌndəstʌdiŋ	v. 练习做临时演员( understudy的现在分词 )
+understudying	8	ˈʌndəstʌdiŋ	v. 练习做临时演员( understudy的现在分词 )
 undersupply	10	'ʌndәsә'plai	vt.对…供应不足
 undersurface	9	'ʌndә'sә:fis	n. 下面, 底面	a. 水面下的
 underswell	10	'ʌndә'swel	长浪, 余涌
@@ -1868,12 +1868,12 @@ undertake	2	.ʌndә'teik	vt. 试图, 从事, 保证, 承担, 同意, 接受	[化
 undertake a task	2		承担一件工作
 undertake an obligation	3		承担义务
 undertake to	2		答应,同意
-undertaken	10	.ʌndә'teikәn	undertake的过去分词
+undertaken	2	.ʌndә'teikәn	undertake的过去分词	vt. 试图, 从事, 保证, 承担, 同意, 接受	[化] 承包; 承担
 undertaker	5	'ʌndәteikә(r)	n. 承担者, 承办人, 企业家, 承办丧葬者, 殡仪员	[经] 承办商
-undertakers	10	ˌʌndəˈteikəz	n. 殡仪业人员( undertaker的复数形式 )
-undertakes	10	ˌʌndəˈteiks	v. 担任( undertake的第三人称单数 ); 保证; 着手; 承诺
-undertaking	4	.ʌndә'teikiŋ	n. 事业, 企业, 保证	[经] 企业, 事业, 承担
-undertakings	10	ˈʌndəˌteɪkɪŋz	n. 企业( undertaking的复数形式 ); 保证; 殡仪业; 任务
+undertakers	5	ˌʌndəˈteikəz	n. 殡仪业人员( undertaker的复数形式 )
+undertakes	2	ˌʌndəˈteiks	v. 担任( undertake的第三人称单数 ); 保证; 着手; 承诺
+undertaking	2	.ʌndә'teikiŋ	n. 事业, 企业, 保证	[经] 企业, 事业, 承担
+undertakings	2	ˈʌndəˌteɪkɪŋz	n. 企业( undertaking的复数形式 ); 保证; 殡仪业; 任务
 undertamping	10	'ʌndә,tæmpiŋ	夯实不足
 undertax	10	.ʌndә'tæks	vi. 课税太低
 undertaxed	10	,ʌndə'tæks	vi. 课税太低	vt. 对…征税不足
@@ -1885,11 +1885,11 @@ undertint	10	'ʌndә'tint	n. 淡色,浅色,柔和的颜色
 undertip	10	,ʌndә'tip	vt.对(服务人员)未给足小费, 给…不足的小费
 undertissue	10	,ʌndә'tisju:	下组织, (腹菌的)有色组织
 undertone	7	'ʌndәtәun	n. 低音, 浅色, 小声
-undertones	10	ˈʌndəˌtəʊnz	n. 低调( undertone的复数形式 ); 低声地; 淡色; 潜在的感情
-undertook	10	.ʌndә'tuk	undertake的过去式
+undertones	7	ˈʌndəˌtəʊnz	n. 低调( undertone的复数形式 ); 低声地; 淡色; 潜在的感情
+undertook	2	.ʌndә'tuk	undertake的过去式	vt. 试图, 从事, 保证, 承担, 同意, 接受	[化] 承包; 承担
 undertopping	10	,ʌndә'tɔpiŋ	(甜菜)切头不够, 切顶过高
 undertow	7	'ʌndәtәu	n. 回头浪
-undertows	10	ˈʌndətəuz	n. 回头浪( undertow的复数形式 )
+undertows	7	ˈʌndətəuz	n. 回头浪( undertow的复数形式 )	n. 回头浪
 undertrained	10	'ʌndərtreɪnd	训练不够
 undertread	10	'ʌndә,tred	n. 底胎面(指轮胎的加固层)
 undertreat	10	ʌndət'ri:t	治疗不足的
@@ -1906,9 +1906,9 @@ underutilize	10	.ʌndә'ju:tilaiz	vt. 未充分使用
 underutilized	8	ˌʌndəˈju:təlaɪzd	a. 未充分利用的
 undervaluation	9	'ʌndә.vælju'eiʃәn	n. 低估, 轻视	[经] 低估价值
 undervalue	6	.ʌndә'vælju:	vt. 低估...之价值, 低估, 看轻	[经] 低估, 降低...价值
-undervalued	8	ˌʌndəˈvælju:d	a. 售价过低的	v. 对（某人或某事物）评价过低, 低估（某人或某事物）( undervalue的过去式和过去分词 )
-undervalues	10	ˌʌndəˈvælju:z	v. 对（某人或某事物）评价过低, 低估（某人或某事物）( undervalue的第三人称单数 )
-undervaluing	10	ˌʌndəˈvælju:ɪŋ	v. 对（某人或某事物）评价过低, 低估（某人或某事物）( undervalue的现在分词 )
+undervalued	6	ˌʌndəˈvælju:d	a. 售价过低的	v. 对（某人或某事物）评价过低, 低估（某人或某事物）( undervalue的过去式和过去分词 )
+undervalues	6	ˌʌndəˈvælju:z	v. 对（某人或某事物）评价过低, 低估（某人或某事物）( undervalue的第三人称单数 )
+undervaluing	6	ˌʌndəˈvælju:ɪŋ	v. 对（某人或某事物）评价过低, 低估（某人或某事物）( undervalue的现在分词 )
 undervest	10	'ʌndәvest	n. 汗衫, 汗背心
 underwaist	10	'ʌndәweist	n. 衬里背心, 儿童内衣
 underwall	10	'ʌndә,wɔ:l	底帮, 底板, 下盘
@@ -1917,7 +1917,7 @@ underwater	5	'ʌndә'wɒ:tә	a. 在水中的	adv. 在水下
 underway	5	'ʌndә'wei	a. 航行中的；进行中的；起步的
 underwear	4	'ʌndәwєә	n. 内衣
 underweight	7	'ʌndәweit	n. 重量不足	a. 重量不足的
-underwent	10	.ʌndә'went	undergo的过去式
+underwent	3	.ʌndә'went	undergo的过去式	vt. 遭受, 经历, 忍受	[法] 经受, 经历, 忍受
 underwhelm	10	,ʌndә'hwelm	vt. 未留下深刻印象
 underwhelmed	10	ˌʌndəˈwelmd	a. 无动于衷的；不感到兴奋的
 underwhelming	9	ˌʌndəˈwelmɪŋ	a. （响应或回应）不热烈的
@@ -1931,8 +1931,8 @@ underwork	10	'ʌndә'wә:k	vi. 少做工作	vi.vt. 工作马虎, 对...草率从
 underworld	6	'ʌndәwә:ld	n. 下层社会, 地狱, 下流社会
 underwrite	6	'ʌndәrait	vt. 签名于下, 给...保险	vi. 经营保险业
 underwriter	6	'ʌndә.raitә	n. 保险业者, 证券包销者	[法] 承保人, 保险人, 保险商
-underwriters	10	ˈʌndəraitəz	n. 保险业者, 保险公司( underwriter的复数形式 )
-underwrites	10	ˈʌndəˌraɪts	v. 在（保险单, 尤指船舶保险单）下方签署并承担责任（承保损失或损坏之责）( underwrite的第三人称单数 ); 给…保
+underwriters	6	ˈʌndəraitəz	n. 保险业者, 保险公司( underwriter的复数形式 )
+underwrites	6	ˈʌndəˌraɪts	v. 在（保险单, 尤指船舶保险单）下方签署并承担责任（承保损失或损坏之责）( underwrite的第三人称单数 ); 给…保
 underwriting	6	'ʌndә.raitiŋ	n. 保险业	[经] (海上)保险业, 证券包销
 underwritten	7	'ʌndә,ritәn, ,ʌndә'r-	underwrite的过去分词
 underwrote	9	'ʌndәrәut	underwrite的过去式
@@ -1951,7 +1951,7 @@ undesignedly	10	.ʌndi'zaindli	adv. 非故意地, 无意中, 无心地
 undesigning	10	'ʌndi'zainiŋ	直爽的, 诚实的
 undesirability	9	'ʌndi,zaiәrә'biliti	不受欢迎, 不良, 不愉快, 不合需要
 undesirable	5	.ʌndi'zaiәrәbl	a. 不受欢迎的, 不合乎社会道德标准的	[法] 不受欢迎的人, 不良份子, 不法份子
-undesirables	10	ʌndɪ'zaɪərəblz	n. 不受欢迎的人, 不良分子( undesirable的复数形式 )
+undesirables	5	ʌndɪ'zaɪərəblz	n. 不受欢迎的人, 不良分子( undesirable的复数形式 )
 undesirably	10	,ʌndi'zaiərəbli	adv. 令人不快地；不受欢迎地
 undesired	8	,ʌndi'zaiәd	a. 不希望得到的, 非所要求的	[计] 不需要的
 undesirous	10	,ʌndi'zaiәrәs	a. 不存想望的,无欲望的(of)
@@ -1967,7 +1967,7 @@ undeveloped	6	.ʌndi'velәpt	a. 未充分发育的, 未开发的
 undeviating	10	.ʌn'di:vieitiŋ	a. 不离正道的, 不背离的, 坚定不移的
 undevout	10	'ʌndi'vaut	a. 不虔诚的
 undiagnosed	7	,ʌn'daiә^nәjzd, 'ʌn,daiә^'n-	a. 未确诊的,尚未找出原因的
-undid	10	.ʌn'did	undo的过去式
+undid	4	.ʌn'did	undo的过去式	vt. 解开, 取消, 破坏, 毁灭, 扰乱	vi. 松开	[计] 撤消
 undies	10	'ʌndiz	n. 内衣
 undifferentiated	7	'ʌn,difә'renʃieitid	a. 无差别的, 一致的, 尚未显出差别的
 undigested	8	'ʌndi'dʒestid, 'ʌndai-	a. 未消化的, 未充分理解的, 未经整理的, 证券未售出的, 尚未被市场吸收的
@@ -2035,9 +2035,9 @@ undoes	10	ʌnˈdʌz	v. 松开( undo的第三人称单数 ); 解开; 毁灭; 败�
 undog	10	'ʌn'dɔ^	松开夹扣[压马]
 undogmatic	10	,ʌndɔ^'mætik; -dɔ:^-	a. 非教条的, 非武断的
 undograph	10	'ʌndә,^rɑ:f	(自记)测波仪
-undoing	7	.ʌn'du:iŋ	n. 毁灭, 取消
+undoing	4	.ʌn'du:iŋ	n. 毁灭, 取消
 undomesticated	9	'ʌndә'mestikeitid	a. 未驯服的, 不适应家庭生活的, 不喜欢家庭的, 不善于做家务的, 不爱做家务的
-undone	8	.ʌn'dʌn	a. 没有做好, 未完成的, 破灭的, 解开的	undo的过去分词
+undone	4	.ʌn'dʌn	a. 没有做好, 未完成的, 破灭的, 解开的	undo的过去分词
 undonely	10	ˊʌnˊdʌnli	adv. 无疑的
 undope	10	'ʌn'dәup	不掺杂
 undor	10	'ʌn'dɔ:	广义旋量
@@ -2061,9 +2061,9 @@ undreamt	9		a. 梦想不到的, 意外的
 undreamt-of	10	,ʌn'dremtɔv	a. 梦想不到的, 意外的, 想象不到的
 undress	6	.ʌn'dres	vt. 使脱衣服, 暴露, 使卸去装饰	vi. 脱衣服
 undressable	10	,ʌn'dresәbl	a. (玩具娃娃)可脱去衣服的
-undressed	8	'ʌn'drest	a. 不穿衣服的, 便服的, 没加调味品的, 未梳理的, 未修剪的, 未加工的, 粗糙的	[化] 未经处理的
-undresses	10	ˌʌnˈdresiz	v. 脱衣服( undress的第三人称单数 )
-undressing	10	ʌnd'resɪŋ	v. 脱衣服( undress的现在分词 )
+undressed	6	'ʌn'drest	a. 不穿衣服的, 便服的, 没加调味品的, 未梳理的, 未修剪的, 未加工的, 粗糙的	[化] 未经处理的
+undresses	6	ˌʌnˈdresiz	v. 脱衣服( undress的第三人称单数 )	vt. 使脱衣服, 暴露, 使卸去装饰	vi. 脱衣服
+undressing	6	ʌnd'resɪŋ	v. 脱衣服( undress的现在分词 )	vt. 使脱衣服, 暴露, 使卸去装饰	vi. 脱衣服
 undrew	10	,ʌn'dru:	undraw的过去式
 undried	10	ʌnd'raɪd	未干燥的
 undrinkable	9		a. 不能喝的；不能饮用的
@@ -2072,8 +2072,8 @@ undulance	10	-lәns	n. 波状, 起伏
 undulant	9	'ʌndjulәnt	a. 波浪形的, 起伏的, 波动的	[医] 波动的, 波状的
 undulata	10	'ʌndjuleitә	带纹玛瑙
 undulate	8	'ʌndjuleit	a. 波动的, 起伏的	vi. 波动, 起伏, 呈波浪形	vt. 使起伏, 使波动
-undulated	10	'ʌndjjleitid; -dʒә-	a. 波状的, 波形的
-undulates	10	ˈʌndʒəˌleɪts	v. 波动, 起伏, 呈波浪形( undulate的第三人称单数 ); 使波动, 使起伏, 使成波浪形
+undulated	8	'ʌndjjleitid; -dʒә-	a. 波状的, 波形的
+undulates	8	ˈʌndʒəˌleɪts	v. 波动, 起伏, 呈波浪形( undulate的第三人称单数 ); 使波动, 使起伏, 使成波浪形
 undulating	6	'ʌndjəˌletɪŋ	v. 波动, 起伏, 呈波浪形( undulate的现在分词 ); 使波动, 使起伏, 使成波浪形; 波状
 undulation	8	.ʌndju'leiʃәn	n. 波动, 波状弯曲, 起伏	[医] 波动
 undulatory	10	'ʌndjulәtәri	a. 波动的, 起伏的, 因波动引起的
@@ -2091,11 +2091,11 @@ undynamic	10	,ʌndai'næmik	a. 精力不够的, 无生气的,无活力的
 une	7		abbr. 联合国欧洲总部（United Nations European Headquarters）
 unearned	8	.ʌn'ә:nd	a. 非劳动所得的, 通过投资赚得的, 不配的	[法] 不劳而获的, 不应得的, 份外的
 unearth	5	.ʌn'ә:θ	vt. 发掘, 掘出, 从洞中赶出, 揭露, 发现
-unearthed	9	ʌn'əθɪd	a. 出土的（考古）	v. 发掘或挖出某物( unearth的过去式和过去分词 ); 搜寻到某事物, 发现并披露
-unearthing	9	ʌnˈɜː(r)θɪŋ	v. 发掘或挖出某物( unearth的现在分词 ); 搜寻到某事物, 发现并披露
+unearthed	5	ʌn'əθɪd	a. 出土的（考古）	v. 发掘或挖出某物( unearth的过去式和过去分词 ); 搜寻到某事物, 发现并披露
+unearthing	5	ʌnˈɜː(r)θɪŋ	v. 发掘或挖出某物( unearth的现在分词 ); 搜寻到某事物, 发现并披露
 unearthliness	10	.ʌn'ә:θlinis	n. 神秘, 怪异, 可怕
 unearthly	7	.ʌn'ә:θli	a. 非世间的, 神秘的, 怪异的
-unearths	10	ʌnˈɜː(r)θs	v. 发掘或挖出某物( unearth的第三人称单数 ); 搜寻到某事物, 发现并披露
+unearths	5	ʌnˈɜː(r)θs	v. 发掘或挖出某物( unearth的第三人称单数 ); 搜寻到某事物, 发现并披露
 unease	5	.ʌn'i:z	n. 不安
 uneasily	5	,ʌn'i:zili	adv. 不自在地；不稳定地；心神不安地
 uneasiness	7	.ʌn'i:zinis	n. 不舒适, 不安, 局促
@@ -2260,9 +2260,9 @@ unfancy	10	,ʌn'fænsi	a. 不别致的,简单的,无装饰的
 unfashionable	7	.ʌn'fæʃәnәbl	a. 不流行的, 不时髦的, 过时的
 unfashioned	10	'ʌn'fæʃәnd	a. 未成形的, 未加工的
 unfasten	8	.ʌn'fɑ:sn	vt. 解开, 放松
-unfastened	10	ʌnˈfæsənd	v. 解开（尤指衣服或带子）( unfasten的过去式和过去分词 ); 松开; 解开, 脱开, 松开
-unfastening	10	ʌnˈfæsənɪŋ	v. 解开（尤指衣服或带子）( unfasten的现在分词 ); 松开; 解开, 脱开, 松开
-unfastens	10	ʌnˈfæsənz	v. 解开（尤指衣服或带子）( unfasten的第三人称单数 ); 松开; 解开, 脱开, 松开
+unfastened	8	ʌnˈfæsənd	v. 解开（尤指衣服或带子）( unfasten的过去式和过去分词 ); 松开; 解开, 脱开, 松开
+unfastening	8	ʌnˈfæsənɪŋ	v. 解开（尤指衣服或带子）( unfasten的现在分词 ); 松开; 解开, 脱开, 松开
+unfastens	8	ʌnˈfæsənz	v. 解开（尤指衣服或带子）( unfasten的第三人称单数 ); 松开; 解开, 脱开, 松开
 unfastidious	10	,ʌnfæs'tidiәs	a. 不爱挑剔的,不过分讲究的,不苛求的
 unfathered	10	.ʌn'fɑ:ðәd	a. 私生的, 出处不明的, 无父的	[法] 无父亲的, 私生的, 找不到作者的
 unfatherly	10	'ʌn'fɑ:ðәli	a. 不像父亲的,有失父亲身份的,严厉的,残酷的
@@ -2311,8 +2311,8 @@ unfishable	10	,ʌn'fiʃәbl	a. 不适合钓鱼(或捕鱼)的
 unfished	10	,ʌn'fiʃt	a. 非钓鱼(或捕鱼)用的
 unfit	5	.ʌn'fit	a. 不适当的, 不胜任的, 不健康的	vt. 使不相宜, 使不合格
 unfitness	9	ʌn'fɪtnəs	n. 不适当, 不胜任
-unfitted	9	.ʌn'fitid	a. 不适合的, 不合身的, 宽大的
-unfitting	10	.ʌn'fitiŋ	a. 不适当的, 不相称的
+unfitted	5	.ʌn'fitid	a. 不适合的, 不合身的, 宽大的
+unfitting	5	.ʌn'fitiŋ	a. 不适当的, 不相称的
 unfix	10	.ʌn'fiks	vt. 解开, 卸下, 使不安定
 unfixable	9	ʌn'fɪksəbl	不固定的
 unfixed	9	.ʌn'fikst	a. 被解开的, 放松了的, 不固定的	[化] 不固定的
@@ -2337,9 +2337,9 @@ unfocused	7	.ʌn'fәukәst	a. 不聚成焦点的
 unfocussed	9	ʌn'fəʊkəst	a. 未聚成焦点的； 不集中于一点的, 无一定目标的
 unfoiled	10	,ʌn'fɔild	a. 未被征服的,未被击退的,未受挫的,未受阻的
 unfold	4	.ʌn'fәuld	vt. 展开, 打开, 披露, 开展, 挑明	vi. 伸展, 开花, 呈现
-unfolded	9		a. 展开的；未折叠的；[石油]未褶皱的
-unfolding	7	ʌn'fәuldiŋ	[化] 解折叠; 开折; 伸展
-unfolds	10	ʌnˈfəuldz	v. 显露, 展现( unfold的第三人称单数 ); 展开, 打开
+unfolded	4		a. 展开的；未折叠的；[石油]未褶皱的
+unfolding	4	ʌn'fәuldiŋ	[化] 解折叠; 开折; 伸展
+unfolds	4	ʌnˈfəuldz	v. 显露, 展现( unfold的第三人称单数 ); 展开, 打开
 unforced	8	.ʌn'fɒ:st	a. 非强迫的, 自然的, 不勉强的	[法] 自动的, 自发的, 非强迫的
 unfordable	10	,ʌn'fɔ:dәbl	a. 不能涉水而过的,无法通过的
 unforeknowable	10	,ʌnfɔ:'nәjәbl	a. 无法预知的
@@ -2364,7 +2364,7 @@ unforthcoming	10	ˌʌnfɔ:θˈkʌmɪŋ	a. 不愿响应的
 unfortified	10	'ʌn'fɔ:tifaid	a. 未设防的, 不设防的, 体力不支的, 精力不支的, 不稳定的, 不牢靠的, 不浓的
 unfortunate	4	.ʌn'fɒ:tʃәnit	a. 不幸的, 不合适的, 不吉利的
 unfortunately	2	ʌn'fɔ:tjjnәtli	adv. 恐怕, 不幸的是
-unfortunates	8	ʌnˈfɔ:tʃənɪts	n. 不幸的人( unfortunate的名词复数 )
+unfortunates	4	ʌnˈfɔ:tʃənɪts	n. 不幸的人( unfortunate的名词复数 )
 unfound	10	,ʌn'fajnd	a. 尚未找到的,未被发现的
 unfounded	6	'ʌn'faundid	a. 没有事实根据的, 没有理由的, 虚幻的, 未建立的	[法] 无根据的, 无稽的, 没有理的
 unfpa	8		abbr. 联合国人口活动基金会（United Nations Fund for Population Activities）
@@ -2374,8 +2374,8 @@ unfranked	10	ʌn'fræŋkt	未贴邮票的
 unfree	9	'ʌn'fri:	[法] 不自由的
 unfreedom	9	,ʌn'fri:dәm	n. 无自由
 unfreeze	8	.ʌn'fri:z	vt. 使解冻, 解除(资金)的冻结
-unfreezes	10	ˈʌnˈfri:ziz	v. 融化, 使解冻( unfreeze的第三人称单数 )
-unfreezing	10	ʌnf'ri:zɪŋ	v. 融化, 使解冻( unfreeze的现在分词 )
+unfreezes	8	ˈʌnˈfri:ziz	v. 融化, 使解冻( unfreeze的第三人称单数 )
+unfreezing	8	ʌnf'ri:zɪŋ	v. 融化, 使解冻( unfreeze的现在分词 )
 unfrequent	10	ʌn'fri:kwәnt	a. 不常发生的,不常见的
 unfrequented	9	.ʌnfri'kwentid	a. 人迹罕至的, 行人稀少的, 荒僻的
 unfriend	10	ʌn'frend	vt. 删除好友, 即, 将某人从社交网站（如Facebook等）的‘好友’中删除
@@ -2395,9 +2395,9 @@ unfulfilled	7		[法] 未实现的, 未履行的, 未完成的
 unfunded	7	'ʌn'fʌndid	a. 未备基金的, 债务短期的	[经] 未设基金的
 unfunny	8	'ʌn'fʌni	a. 硬充滑稽的
 unfurl	6	.ʌn'fә:l	vt. 展开, 展示, 公开, 使临风招展	vi. 打开, 展开, 显露
-unfurled	9	ʌnˈfə:ld	v. 展开, 张开, 铺开（某物）( unfurl的过去式和过去分词 )
-unfurling	9	ʌnˈfə:lɪŋ	v. 展开, 张开, 铺开（某物）( unfurl的现在分词 )
-unfurls	10	ʌnˈfə:lz	v. 展开, 张开, 铺开（某物）( unfurl的第三人称单数 )
+unfurled	6	ʌnˈfə:ld	v. 展开, 张开, 铺开（某物）( unfurl的过去式和过去分词 )
+unfurling	6	ʌnˈfə:lɪŋ	v. 展开, 张开, 铺开（某物）( unfurl的现在分词 )
+unfurls	6	ʌnˈfə:lz	v. 展开, 张开, 铺开（某物）( unfurl的第三人称单数 )
 unfurnish	10	,ʌn'f\\\\:niʃ	vt.搬走(房屋、房间等)的家具,拆除…的家具
 unfurnished	8	'ʌn'fә:niʃt	a. 无供给的, 无装备的, 无家具设备的
 unfused	10	ʌn'fju:zd	未溶化的
@@ -2477,7 +2477,7 @@ ungulae	10	ʌŋjʊ'li:	n. 蹄, 爪
 ungular	10	'ʌŋgjulә	a. 爪的
 ungulate	8	'ʌŋgjuleit	a. 蹄状的, 有蹄的, 有蹄类哺乳动物的	n. 有蹄类动物
 ungulated	10	'ʌŋgjʊlət; -leɪt	【脊椎动物】	a. 有蹄的；蹄状的	n. 有蹄类(哺乳)动物
-ungulates	10	ʌŋɡjʊ'leɪts	有蹄类
+ungulates	8	ʌŋɡjʊ'leɪts	有蹄类
 unguled	10	'ʌŋ^ju:ld, -^jәld	a. (纹章动物图案)有不同于身体色泽的爪(或蹄)的
 ungvarite	10	'ʌŋ^vә,rait	绿脱石
 unhackneyed	10	ʌn'hæknid	a. 不陈腐的, 还没陈旧的, 不平凡的, 新鲜的, 有创造性的
@@ -2496,7 +2496,7 @@ unhandy	10	.ʌn'hændi	a. 不易操纵的, 笨拙的, 不灵巧的, 不近便的
 unhang	10	'ʌn'hæŋ	vt. 取下(悬挂物等), 从...拿掉悬挂物
 unhappen	10	,ʌn'hæpәn	vi.不发生,未发生	vt.使不发生,使未发生
 unhappied	10	ʌn'hæpɪ	a. 不幸福的；不快乐的；愁苦的；悲惨的
-unhappier	10	ʌnˈhæpi:ə	a. 不适当的( unhappy的比较级 ); 不高兴的; 不满意的; 不幸运的
+unhappier	3	ʌnˈhæpi:ə	a. 不适当的( unhappy的比较级 ); 不高兴的; 不满意的; 不幸运的
 unhappily	6	.ʌn'hæpili	adv. 不幸福地, 不幸地
 unhappiness	6		n. 苦恼；忧愁
 unhappy	3	.ʌn'hæpi	a. 不快乐的, 不幸的, 不适当的
@@ -2537,10 +2537,10 @@ unhewn	10	'ʌn'hju:n	a. 粗糙的, 粗犷的
 unhidden	10	,ʌn'hidәn	a. 不隐藏的,不掩盖的,不隐瞒的,公开的
 unhindered	7	ʌn'hindәd	a. 不受妨碍的, 不受阻碍的
 unhinge	7	.ʌn'hindʒ	vt. 取下...的绞链, 拉开, 搅乱, 使分开
-unhinged	9	ʌn'hɪndʒd	a. 精神错乱的	v. （把门等）从铰链上取下( unhinge的过去式和过去分词 ); 使移走; 使分开; 使失常
+unhinged	7	ʌn'hɪndʒd	a. 精神错乱的	v. （把门等）从铰链上取下( unhinge的过去式和过去分词 ); 使移走; 使分开; 使失常
 unhingement	10	ʌn'hɪndʒmənt	卸下铰链的行动[事例]
-unhinges	10	ʌnˈhɪndʒz	v. （把门等）从铰链上取下( unhinge的第三人称单数 ); 使移走; 使分开; 使失常
-unhinging	10	ʌnˈhɪndʒɪŋ	v. （把门等）从铰链上取下( unhinge的现在分词 ); 使移走; 使分开; 使失常
+unhinges	7	ʌnˈhɪndʒz	v. （把门等）从铰链上取下( unhinge的第三人称单数 ); 使移走; 使分开; 使失常
+unhinging	7	ʌnˈhɪndʒɪŋ	v. （把门等）从铰链上取下( unhinge的现在分词 ); 使移走; 使分开; 使失常
 unhip	9	'ʌn'hip	a. 非赶时髦派的,不谙时髦的,不符合集团其他成员所遵循的习俗的
 unhired	10	,ʌn'haiәd	a. 未租入的,未租用的,未雇用的
 unhistorical	9	'ʌnhis'tɔ:rikәl	a. 非历史的, 仅属传说的, 不符合历史事实的
@@ -2551,9 +2551,9 @@ unhomogeneity	10	,ʌnhɔmɔdʒe'ni:iti	不均匀性
 unhomogeneous	10	,ʌnhɔmәj'dʒi:njәs, -niәs	a. 不同类的, 不同族的,不均一的,异成分的
 unhood	10	,ʌn'hʊd	vt. 去掉掩盖物；去掉假面具；揭开面纱; 除去(鹰)的头罩
 unhook	7	.ʌn'huk	vt. 从...取下, 解开...的钩子
-unhooked	10	ʌnˈhʊkt	v. 从钩子上取下, 解开（衣物等）的搭扣( unhook的过去式和过去分词 )
-unhooking	10	ʌn'hʊkɪŋ	v. 从钩子上取下, 解开（衣物等）的搭扣( unhook的现在分词 )
-unhooks	10	ʌnˈhʊks	v. 从钩子上取下, 解开（衣物等）的搭扣( unhook的第三人称单数 )
+unhooked	7	ʌnˈhʊkt	v. 从钩子上取下, 解开（衣物等）的搭扣( unhook的过去式和过去分词 )
+unhooking	7	ʌn'hʊkɪŋ	v. 从钩子上取下, 解开（衣物等）的搭扣( unhook的现在分词 )
+unhooks	7	ʌnˈhʊks	v. 从钩子上取下, 解开（衣物等）的搭扣( unhook的第三人称单数 )
 unhoped	10	,ʌn'hәjpt	a. <罕> = unhoped-for
 unhoped-for	10	ʌn'hәjpt fɔ:(r)	a. 没有预期到的, 出乎意外的
 unhorse	10	.ʌn'hɒ:s	vt. 从马上卸下来, 使摔下马来, 推翻
@@ -2612,7 +2612,7 @@ uniconductor	10	'ju:nikәn'dʌktә	单导体
 unicontrol	10	'ju:nikәn'trәul	单向控制, 单向调整
 unicorn	7	'ju:nikɔ:n	n. 似马的独角兽	[医] 单角的
 unicornous	10	,ju:ni'kɔ:nәs	单角的
-unicorns	10	ˈju:nɪˌkɔ:nz	n. （传说中身体似马的）独角兽( unicorn的复数形式 ); <动>一角鲸; 独角兽标记
+unicorns	7	ˈju:nɪˌkɔ:nz	n. （传说中身体似马的）独角兽( unicorn的复数形式 ); <动>一角鲸; 独角兽标记
 unicouple	10	'ju:ni'kʌpl	单耦合
 unicum	10	'ju:nikәm	个别, 单体
 unicursal	10	'ju:nikә:sәl	一笔画
@@ -2638,7 +2638,7 @@ unification	5	.ju:nifi'keiʃәn	n. 统一, 联合, 一致	[医] 连结; 统一
 unification church	5		统一教会
 unified	5	'ju:nifaid	a. 统一的；一致标准的
 unifier	9	'ju:nifaiә	n. 统一者	[计] 一致置换符; 通代符
-unifies	10	ˈju:nifaiz	v. 使联合( unify的第三人称单数 ); 使相同; 使一致; 统一
+unifies	5	ˈju:nifaiz	v. 使联合( unify的第三人称单数 ); 使相同; 使一致; 统一
 unifilar	10	'ju:ni'failә	a. 单根线的	[医] 单丝的
 unifining	10	'ju:ni'fainiŋ	加氢精制
 uniflorous	10	.ju:ni'flɒ:rәs	a. 单花的
@@ -2647,7 +2647,7 @@ unifoliolate	10	'ju:ni'fәuliәleit, -lit	(复叶)具一小叶的
 unifollicular	10	'ju:nifә'likjulә	单泡的
 uniform	3	'ju:nifɒ:m	n. 制服	a. 统一的, 一律的, 始终如一的
 uniform velocity	4		匀速
-uniformed	5	'ju:nifɔ:md	a. 使成一样, 使一律化, 使一致
+uniformed	3	'ju:nifɔ:md	a. 使成一样, 使一律化, 使一致
 uniformitarian	9	,ju:ni,fɔ:mi'teәriәn	a. (地质)均变论的, (事物的)不变性的	n. 均变论者
 uniformity	5	.ju:ni'fɒ:mәti	n. 无差异, 同样, 划一, 一致	[医] 均匀性
 uniformizable	10	'ju:ni'fɔ:mizәbl	单值化的, 可一致化的
@@ -2657,7 +2657,7 @@ uniformly	6	'ju:nifɔ:mli	adv. 一样, 一致, 相同, 一直不变, 一贯, 始
 unifrequent	10	ju:ni'fri:kwәnt	单频的
 unifurcate	10	'ju:ni'fә:keit	单分叉的
 unify	5	'ju:nifai	v. 统一, 使成一体
-unifying	6		[计] 一致
+unifying	5		[计] 一致
 unigerminal	10	'ju:ni'dʒә:minl	单胚的
 unignited	10	'ju:ni^'naitid	未点燃的
 unigravida	10	,ju:ni'^rævidә	初孕妇
@@ -2770,12 +2770,12 @@ unionise	10	'ju:njәnaiz	v. <主英> = unionize
 unionised	9	,ʌn'aiәnaizd	a. <主英> = unionized
 unionism	5	'ju:njәnizm	n. 工会主义, 联合主义, 联邦主义
 unionist	4	'ju:njәnist	n. 工会会员, 工联主义者	[法] 工会会员, 工会主义者
-unionists	10	'juːnjənɪst; -ɪən-	n. 工会会员；联合主义者
+unionists	4	'juːnjənɪst; -ɪən-	n. 工会会员；联合主义者
 unionization	8	.ju:njәnai'zeiʃәn. -ni'z-	n. 联合；结合；工会化
 unionize	8	'ju:njәnaiz	vi.vt. (使)成立工会, (使)加入工会
 unionized	7	ʌn'aiәnaizd	a. 组织成工会的；未电离的
-unionizes	10	ˈju:njəˌnaɪziz	v. （使）加入工会, （使）成立工会( unionize的第三人称单数 )
-unionizing	10	ˈju:njəˌnaɪzɪŋ	v. （使）加入工会, （使）成立工会( unionize的现在分词 )
+unionizes	8	ˈju:njəˌnaɪziz	v. （使）加入工会, （使）成立工会( unionize的第三人称单数 )
+unionizing	8	ˈju:njəˌnaɪzɪŋ	v. （使）加入工会, （使）成立工会( unionize的现在分词 )
 uniovular	10	,ju:ni'әjvjjlә(r)	a. 单卵的
 uniovulate	10	'ju:ni'әuvju,leit	单卵的
 unipara	10	ju:'nipәrә	(=primipara)初产妇
@@ -2849,18 +2849,18 @@ united	1	ju:'naitid	a. 联合的, 团结的, 一致的, 和睦的	[法] 联合�
 united front	2		联合阵线
 united kingdom	3		n. 联合王国	[法] 联合王国
 united press international	1		合众国际社(美国)
-united states	2		美国, 合众国
-united states army	2		美国陆军
+united states	1		美国, 合众国
+united states army	1		美国陆军
 united states patent	4		美国专利
 united states senate	2		美国参议院
 unitedly	10	ju'naitidli	adv. 团结一致地；联合在一起地
 unitegmic	10	,ju:ni'te^mik	单珠被的
 uniter	10	ju:'naɪtə	n. 联合者, 统一者, uniter team
-unites	10	ju:ˈnaits	v. （使）联合, 合并, 统一( unite的第三人称单数 ); 团结; （为某事）联合, 联手, 团结
+unites	3	ju:ˈnaits	v. （使）联合, 合并, 统一( unite的第三人称单数 ); 团结; （为某事）联合, 联手, 团结
 unithiol	10	,ju:nә'θaiɔl	二巯基丙醇磺酸钠(解毒药)
 unitholder	10	'ju:nit'hәuldә	n. <英>单位信托证券持有者
-unities	10	ˈju:nitiz	n. 统一体( unity的名词复数 ); （艺术等） 完整; （文学、戏剧） （情节、时间和地点的）统一性; 团结一致
-uniting	8		[计] 联合, 综合
+unities	3	ˈju:nitiz	n. 统一体( unity的名词复数 ); （艺术等） 完整; （文学、戏剧） （情节、时间和地点的）统一性; 团结一致
+uniting	3		[计] 联合, 综合
 unitive	9	'ju:nitiv	a. 统一的, 联合的, 团结的
 unitize	10	'ju:nitaiz	使成为一单位或一整体
 unitized	9	'ju:nitaizd	组成的, 合成的, 成套的, 成组的, 组合的
@@ -2890,17 +2890,17 @@ universality	7	.ju:ni'sæliti	n. 普遍性, 一般性, 广泛性	[化] 普适性
 universalizable	10	,ju:niv\\\\:sә'laizәbl	a. [哲]可普遍应用的,可通用的
 universalization	9	,ju:nivә:sәlai'zeiʃәn	一般化, 普遍化
 universalize	8	.ju:ni'vә:sәlaiz	vt. 使一般化, 使普遍化, 普及
-universalized	9	ˌju:niˈvə:səlaizd	v. 使一般化, 使普遍化( universalize的过去式和过去分词 )
-universalizes	10	ˌju:niˈvə:səlaiziz	v. 使一般化, 使普遍化( universalize的第三人称单数 )
-universalizing	9	ˌju:niˈvə:səlaizɪŋ	v. 使一般化, 使普遍化( universalize的现在分词 )
+universalized	8	ˌju:niˈvə:səlaizd	v. 使一般化, 使普遍化( universalize的过去式和过去分词 )
+universalizes	8	ˌju:niˈvə:səlaiziz	v. 使一般化, 使普遍化( universalize的第三人称单数 )
+universalizing	8	ˌju:niˈvə:səlaizɪŋ	v. 使一般化, 使普遍化( universalize的现在分词 )
 universally	5	ju:ni'v\\\\:sәli	adv. 宇宙, 全世界, 普遍, 一般, 普通, 全体, 一致, 通用, 万能, 广用, 广泛
 universalness	10	,ju:ni'vә:sәlnis	宇宙性
-universals	10	ju:nɪ'vɜ:slz	n. [逻辑学]全称命题, 谓项( universal的复数形式 ); [哲学]一般概念
+universals	3	ju:nɪ'vɜ:slz	n. [逻辑学]全称命题, 谓项( universal的复数形式 ); [哲学]一般概念
 universe	3	'ju:nivә:s	n. 宇宙, 星系, (思想等)范围
 universe of discourse	3	ˈju:nivə:s ɔv ˈdiskɔ:s	n. 讨论或辩论的范围，论域
-universes	10	ˈju:nivə:siz	n. 宇宙( universe的复数形式 ); 天地万物; 星系; 某种经验体系
+universes	3	ˈju:nivə:siz	n. 宇宙( universe的复数形式 ); 天地万物; 星系; 某种经验体系
 universiade	10	,ju:ni'vә:siæd	(=the World University Games)[口]世界大学生运动会
-universities	8	ˌjuːnɪˈvɜː(r)sətiz	n. 大学( university的名词复数 )
+universities	1	ˌjuːnɪˈvɜː(r)sətiz	n. 大学( university的名词复数 )
 university	1	.ju:ni'vә:siti	n. 大学
 university city	1		大学城
 university extension	3	ˌjuːnɪˈvɜː(r)səti iksˈtenʃən	n. 大学附校
@@ -2956,19 +2956,19 @@ unlabeled	8		无标号的	未标记的	未贴标签的
 unlabelled	8		[计] 无标号的	[化] 未标记的
 unlaboured	10	ʌn'leibәd	a. 未经耕作的, 不费力的, 容易的, 自然的, 流利的
 unlace	8	.ʌn'leis	vt. 解开带子
-unlaced	9		v. 解开带子( unlace的过去式和过去分词 )
+unlaced	8		v. 解开带子( unlace的过去式和过去分词 )
 unlade	10	.ʌn'leid	vt. 卸下	vi. 卸货
 unladen	9	,ʌn'leidәn	unlade的过去分词
 unladylike	9	ʌn'leɪdɪˌlaɪk	a. 不像贵妇人的
-unlaid	10	'ʌn'leid	unlay的过去式和过去分词
+unlaid	10	'ʌn'leid	unlay的过去式和过去分词	v. 解开(绳股), 解掉(绳结)
 unlamented	9	'ʌnlә'mentid	a. 无人哀悼的, 无人惋惜的
 unlanded	10	,ʌn'lændid	a. 没有地的,不拥有土地的
 unlanguaged	10	,ʌn'læŋ^widʒd	a. 讲话不清楚的
 unlash	10	ʌn'læʃ	vt. 解开, 松开
 unlashing	10	ʌnˈlæʃɪŋ	v. 解开, 松开, 放开( unlash的现在分词 )
 unlatch	8	.ʌn'lætʃ	vt. 拉开门栓	vi. (闩等)被打开
-unlatched	10	ʌn'lætʃt	v. 拔掉门栓, 未栓上( unlatch的过去式和过去分词 )
-unlatching	10	ˈʌnˈlætʃɪŋ	v. 拔掉门栓, 未栓上( unlatch的现在分词 )
+unlatched	8	ʌn'lætʃt	v. 拔掉门栓, 未栓上( unlatch的过去式和过去分词 )
+unlatching	8	ˈʌnˈlætʃɪŋ	v. 拔掉门栓, 未栓上( unlatch的现在分词 )
 unlawful	4	.ʌn'lɒ:ful	a. 非法的, 不正当的	[法] 不法, 不法的, 非法的
 unlawful killing	4	ʌnˈlɔ:fəl ˈkɪlɪŋ	n. 非法杀人（罪）
 unlawfully	7		adv. 不正当地；不合法地
@@ -2978,19 +2978,19 @@ unleachable	10	ʌn'li:tʃәbl	不可浸出的
 unleaded	7	.ʌn'ledid	a. 无铅的；不包铅的；[印]不插铅条的
 unlearn	8	.ʌn'lә:n	vt. 使忘掉, 从脑中扫除掉, 抛掉以前的想法
 unlearned	8	.ʌn'lә:nid	a. 无学问的, 未受教育的, 不熟练的	unlearn的过去式和过去分词
-unlearning	10	ʌn'lɜ:nɪŋ	v. 忘却( unlearn的现在分词 )
-unlearns	10	ˈʌnˈlə:nz	v. 忘却( unlearn的第三人称单数 )
-unlearnt	10	ʌn'lә:nt	unlearn的过去式和过去分词
+unlearning	8	ʌn'lɜ:nɪŋ	v. 忘却( unlearn的现在分词 )	vt. 使忘掉, 从脑中扫除掉, 抛掉以前的想法
+unlearns	8	ˈʌnˈlə:nz	v. 忘却( unlearn的第三人称单数 )	vt. 使忘掉, 从脑中扫除掉, 抛掉以前的想法
+unlearnt	8	ʌn'lә:nt	unlearn的过去式和过去分词	vt. 使忘掉, 从脑中扫除掉, 抛掉以前的想法
 unleased	10	,ʌn'li:st	a. 未租出的
 unleash	5	.ʌn'li:ʃ	vt. 解开...的皮带, 发出, 发动
-unleashed	9	ˌʌnˈli:ʃt	v. 把（感情、力量等）释放出来, 发泄( unleash的过去式和过去分词 )
-unleashes	10	ˌʌnˈli:ʃiz	v. 把（感情、力量等）释放出来, 发泄( unleash的第三人称单数 )
-unleashing	9	ˌʌnˈli:ʃɪŋ	v. 把（感情、力量等）释放出来, 发泄( unleash的现在分词 )
+unleashed	5	ˌʌnˈli:ʃt	v. 把（感情、力量等）释放出来, 发泄( unleash的过去式和过去分词 )
+unleashes	5	ˌʌnˈli:ʃiz	v. 把（感情、力量等）释放出来, 发泄( unleash的第三人称单数 )
+unleashing	5	ˌʌnˈli:ʃɪŋ	v. 把（感情、力量等）释放出来, 发泄( unleash的现在分词 )
 unleavened	8	.ʌn'levәnd	a. 未经发酵的, 没放酵粉的, 未受激发的
 unleisured	10	,ʌn'leʒәd; -'li:-	a. 无闲空的
 unless	1	.ʌn'les	conj. 除非	prep. 除...之外
 unless and until	1		直到...才
-unless otherwise specified	4		除非另有说明
+unless otherwise specified	3		除非另有说明
 unlessened	10	,ʌn'lesәnd	a. 未减少的
 unlessoned	10	,ʌn'lesәnd	a. 未受教育的, 未受训练的
 unlet	10	,ʌn'let	a. 未出租的
@@ -3030,14 +3030,14 @@ unlively	10	,ʌn'laivli	a. 无生气的,不活跃的,沉闷的
 unlives	10	,ʌn'lɪv	vt. 使丧失生命；忘却（过去不愉快的经历等）
 unliving	10	,ʌn'liviŋ	a. 无生命的
 unload	5	.ʌn'lәud	vi. 卸货	vt. 从...卸下, 摆脱...之负担, 倾销, 卸(货)	[计] 卸载
-unloaded	8		a. 空载的
+unloaded	5		a. 空载的
 unloader	10	'ʌn'lәudә	卸载机, 卸车机, 卸料器, 卸车工, 减荷器
-unloading	8	'ʌn'lәudiŋ	[计] 转储, 转存, 卸载, 去载	[化] 放空; 卸料; 卸去负荷
-unloads	10	ˌʌnˈləudz	v. 从…卸下货物( unload的第三人称单数 ); 摆脱; 拆掉; 脱手
+unloading	5	'ʌn'lәudiŋ	[计] 转储, 转存, 卸载, 去载	[化] 放空; 卸料; 卸去负荷
+unloads	5	ˌʌnˈləudz	v. 从…卸下货物( unload的第三人称单数 ); 摆脱; 拆掉; 脱手
 unlock	4	.ʌn'lɒk	vt. 开...的锁, 开启, 表露, 放出	vi. 被开启, 揭开, 解放	[计] 解出锁定
-unlocked	8	ˌʌnˈlɒkt	v. 开锁( unlock的过去式和过去分词 ); 开启; 揭开; 开着, 解开
-unlocking	10	'ʌn'lɔkiŋ	n. 开锁；开放
-unlocks	10	ʌnˈlɔks	v. 开锁( unlock的第三人称单数 ); 开启; 揭开; 开着, 解开
+unlocked	4	ˌʌnˈlɒkt	v. 开锁( unlock的过去式和过去分词 ); 开启; 揭开; 开着, 解开
+unlocking	4	'ʌn'lɔkiŋ	n. 开锁；开放
+unlocks	4	ʌnˈlɔks	v. 开锁( unlock的第三人称单数 ); 开启; 揭开; 开着, 解开
 unlonely	10	,ʌn'lәjnli	a. 不孤独的,不寂寞的
 unlooked	10	,ʌn'ljkt	a. 未经检查(或调查、注意等)的
 unlooked-for	10	ʌn'luktfɔ:	a. 非寻求来的, 没有预料到的, 意外的
@@ -3049,7 +3049,7 @@ unlove	9	,ʌn'lʌv	v. 不再爱,停止爱
 unloved	7	ʌn'lʌvd	a. 不为人所爱的
 unloveliness	10	.ʌn'lʌvlinis	n. 不可爱, 不漂亮
 unlovely	8	.ʌn'lʌvli	a. 不可爱的, 不漂亮的, 丑的
-unloving	10	'ʌn'lʌviŋ	a. 无爱心的
+unloving	9	'ʌn'lʌviŋ	a. 无爱心的
 unlubricated	10	'ʌn'l(j)u:brikeitid	无润滑的
 unluckily	8	.ʌn'lʌkili	adv. 不幸地, 偏巧, 偏偏
 unlucky	5	.ʌn'lʌki	a. 不吉利的, 不祥的, 不幸的
@@ -3059,7 +3059,7 @@ unmachined	10	ʌnmә'ʃi:nd	未进行机械加工的
 unmade	8	ʌn'meid	unmake的过去式和过去分词
 unmaidenly	10	,ʌn'meidәnli	a. 非少女(或处女)的,不适合少女(或处女)身份的
 unmake	8	.ʌn'meik	vt. 使恢复原状, 撤...的职, 毁灭, 改变
-unmaking	9		v. 使消失( unmake的现在分词 ); 使恢复原状; 撤回; 毁灭
+unmaking	8		v. 使消失( unmake的现在分词 ); 使恢复原状; 撤回; 毁灭
 unmalicious	10	,ʌnmә'liʃәs	a. 非恶意的
 unman	10	.ʌn'mæn	vt. 使失去男子气概, 使怯懦, 使气馁
 unmanageable	7	.ʌn'mænidʒәbl	a. 难管理的, 难处理的, 难操纵的, 处理不了的	[化] 难以加工的; 难以控制的; 难以管理的
@@ -3081,9 +3081,9 @@ unmarried man	5	ʌnˈmæri:d mæn	光棍儿
 unmarry	10	.ʌn'mæri	vt. 离婚, 使离婚
 unmasculine	10	,ʌn'mæskjjlin	a. 非男性的,无男子汉气概的
 unmask	7	.ʌn'mɑ:sk	vi. 脱去假面具	vt. 暴露
-unmasked	10	ʌnˈmæskt	v. 除去（某人的）面具, 使（某人或某事）露出真相, 揭露( unmask的过去式和过去分词 )
-unmasking	9		[计] 无屏蔽, 中断屏蔽
-unmasks	10	ʌnˈmæsks	v. 除去（某人的）面具, 使（某人或某事）露出真相, 揭露( unmask的第三人称单数 )
+unmasked	7	ʌnˈmæskt	v. 除去（某人的）面具, 使（某人或某事）露出真相, 揭露( unmask的过去式和过去分词 )
+unmasking	7		[计] 无屏蔽, 中断屏蔽
+unmasks	7	ʌnˈmæsks	v. 除去（某人的）面具, 使（某人或某事）露出真相, 揭露( unmask的第三人称单数 )
 unmatchable	9	.ʌn'mætʃәbl	a. 不能匹敌的, 不能相配的
 unmatched	7	.ʌn'mætʃt	a. 无比的, 无匹敌的, 不相配的	[化] 不匹配的
 unmated	10	,ʌn'meitid	a. 未配对的,(鸟等)未交配的
@@ -3104,7 +3104,7 @@ unmelted	10	ʌn'meltid	a. 未融(或熔)化的,未融合的,未消散的
 unmemorable	9	,ʌn'memәrәbl	a. 不值得纪念的,不值得注意的,不容易记住的
 unmendable	10	ʌn'mendәbl	不可修缮的, 不可改正的
 unmentionable	8	.ʌn'menʃәnәbl	a. 不宜提及的, 说不出口的	n. 不宜说出口之事物, 内衣, 裤子
-unmentionables	10	ʌn'menʃənəblz	n. 内衣, 贴身衣
+unmentionables	8	ʌn'menʃənəblz	n. 内衣, 贴身衣
 unmentioned	8	ʌn'menʃәnd	a. 未提及的,未说起的
 unmercenary	10	ʌn'mә:sinәri	a. 不是仅仅为金钱的,非雇佣的
 unmerchantable	10	ʌn'mә:tʃәntәbl	a. 不可出售的,不适合市场销售的
@@ -3187,8 +3187,8 @@ unneeded	7	ʌn'ni:did	a. 不需要的
 unneighborly	10	'ʌn'neibәli	a. 不睦邻的, 不友好的
 unneighbourly	10	'ʌn'neibәli	a. 不睦邻的, 不友好的	[法] 不友善的, 不善交际的, 不似邻人的
 unnerve	6	.ʌn'nә:v	vt. 使失去勇气, 使胆怯, 使不能自制	[医] 除神经
-unnerves	10	ʌnˈnɜ:vz	v. 使气馁( unnerve的第三人称单数 ); 使丧失勇气; 使焦躁; 使失常
-unnerving	7		[医] 除神经法
+unnerves	6	ʌnˈnɜ:vz	v. 使气馁( unnerve的第三人称单数 ); 使丧失勇气; 使焦躁; 使失常
+unnerving	6		[医] 除神经法
 unnervingly	8	ʌn'nə:viŋli	adv. 令人胆怯地；使人紧张不安地
 unneurotic	10	'ʌnnjuә'rɔtik	a. 无神经官能症的, 神经不过敏的, 无神经质的, 神志健全的
 unneutral	10	ʌn'nju:trәl	a. 非中立的, 偏袒的,不公正的, 片面的
@@ -3242,10 +3242,10 @@ unowned	10	'ʌn'әund	a. 无主的, 没得到承认的	[法] 无主的, 未被�
 unox	10	ʌn'ɔks	过氧化聚烯烃类粘合剂
 unoxidizable	10	ʌn'ɔksidaizәbl	不可氧化的, 不锈的
 unpack	6	.ʌn'pæk	vt. 从包裹中取出, 卸下, 打开	vi. 打开包裹	[计] 拆开
-unpacked	9		a. 未包装的, 内空的	[计] 未压缩的
+unpacked	6		a. 未包装的, 内空的	[计] 未压缩的
 unpacker	10	'ʌn'pækә	解包器, 拆包器, 出箱机
-unpacking	9	'ʌn'pækiŋ	[计] 散开, 开包
-unpacks	10	ʌnˈpæks	v. 从（包裹等）中取出（所装的东西）, 打开行李取出( unpack的第三人称单数 ); 拆包; 解除…的负担; 吐露（心事等
+unpacking	6	'ʌn'pækiŋ	[计] 散开, 开包
+unpacks	6	ʌnˈpæks	v. 从（包裹等）中取出（所装的东西）, 打开行李取出( unpack的第三人称单数 ); 拆包; 解除…的负担; 吐露（心事等
 unpaged	9	ʌn'peidʒd	a. 未注明页码的
 unpaid	5	.ʌn'peid	a. 未付款的, 不支薪水的	[经] 未付的, 未缴纳的
 unpaid-for	10	,ʌn'peidfɔ:(r)	a. 尚未付款的,未付出代价的
@@ -3298,9 +3298,9 @@ unphysical	10	ʌn'fɪzɪkl	非物质的
 unphysiologic	10	,ʌnfiziә'lɔdʒik	a. 生理上不健全(或不正常)的,不符合生理规律的
 unphysiological	10	,ʌnfiziә'lɔdʒikәl	a. 生理上不健全(或不正常)的,不符合生理规律的
 unpick	8	.ʌn'pik	vt. 拆开(缝线、针脚等)
-unpicked	9	'ʌn'pikt	a. 拆缝的, 未拣过的, 未经挑选的, 未摘的
-unpicking	10	ˈʌnˈpikɪŋ	v. 拆开, 拆散( unpick的现在分词 )
-unpicks	10	ˈʌnˈpiks	v. 拆开, 拆散( unpick的第三人称单数 )
+unpicked	8	'ʌn'pikt	a. 拆缝的, 未拣过的, 未经挑选的, 未摘的
+unpicking	8	ˈʌnˈpikɪŋ	v. 拆开, 拆散( unpick的现在分词 )	vt. 拆开(缝线、针脚等)
+unpicks	8	ˈʌnˈpiks	v. 拆开, 拆散( unpick的第三人称单数 )
 unpicturesque	10	'ʌn,piktʃә'resk	a. 不似画的, 不生动的
 unpierceable	10	,ʌn'piәsәbl	a. 无法刺穿的,无法看穿的
 unpigmented	10	ʌnpɪɡ'məntɪd	无颜料的
@@ -3341,8 +3341,8 @@ unplowed	9		未整修过	未清扫	未耕的
 unplucked	10	ʌn'plʌkt	a. 未摘下的,未拔毛的,未扯掉的
 unplug	7	.ʌn'plʌg	vt. 拔开...的塞子, 拔去...的插头, 除掉...的障碍物
 unplugged	7	ˌʌn'plʌɡd	v. 拔去（电源）插头( unplug的过去式和过去分词 ); 拔去…的塞子; 去掉…的障碍物
-unplugging	10	ʌnp'lʌɡɪŋ	v. 拔去（电源）插头( unplug的现在分词 ); 拔去…的塞子; 去掉…的障碍物
-unplugs	10	ʌnˈplʌgz	v. 拔去（电源）插头( unplug的第三人称单数 ); 拔去…的塞子; 去掉…的障碍物
+unplugging	7	ʌnp'lʌɡɪŋ	v. 拔去（电源）插头( unplug的现在分词 ); 拔去…的塞子; 去掉…的障碍物
+unplugs	7	ʌnˈplʌgz	v. 拔去（电源）插头( unplug的第三人称单数 ); 拔去…的塞子; 去掉…的障碍物
 unplumbed	10	ʌn'plʌmd	a. 未经探测的
 unpoetic	10	'ʌnpәu'etik	a. 无诗意的,无想象力的
 unpoetical	10	'ʌnpәu'etikәl	a. 无诗意的, 平凡的	a. 无诗意的,无想象力的
@@ -3491,9 +3491,9 @@ unravel	5	.ʌn'rævl	vt. 阐明, 解决, 解开	vi. 散开
 unraveled	7	ʌnˈrævəld	v. 解开, 拆散, 散开( unravel的过去式和过去分词 ); 阐明; 澄清; 弄清楚
 unraveler	10	ʌn'rævlə	n. 解开者; 清理者; 解脱者
 unraveling	7	ʌnˈrævəlɪŋ	v. 解开, 拆散, 散开( unravel的现在分词 ); 阐明; 澄清; 弄清楚
-unravelled	10	ʌnˈrævəld	v. 解开, 拆散, 散开( unravel的过去式和过去分词 ); 阐明; 澄清; 弄清楚
-unravelling	9	ʌnˈrævəlɪŋ	v. 解开, 拆散, 散开( unravel的现在分词 ); 阐明; 澄清; 弄清楚
-unravels	10	ʌnˈrævəlz	v. 解开, 拆散, 散开( unravel的第三人称单数 ); 阐明; 澄清; 弄清楚
+unravelled	5	ʌnˈrævəld	v. 解开, 拆散, 散开( unravel的过去式和过去分词 ); 阐明; 澄清; 弄清楚
+unravelling	5	ʌnˈrævəlɪŋ	v. 解开, 拆散, 散开( unravel的现在分词 ); 阐明; 澄清; 弄清楚
+unravels	5	ʌnˈrævəlz	v. 解开, 拆散, 散开( unravel的第三人称单数 ); 阐明; 澄清; 弄清楚
 unrazored	10	,ʌn'reizәd	a. 未剃过的,未修过面的,未修剪过的
 unreachable	7	ʌn'ri:tʃәbl	a. 不能到达的, 不能得到的	[计] 执行不到的
 unreached	10	,ʌn'ri:tʃt	a. 未达到(或及到)的,未取到(或得到)的
@@ -3659,7 +3659,7 @@ unrobe	10	'ʌn'rәub	v. 使脱去外衣, 使脱衣服
 unroll	8	'ʌn'rәul	vt.vi. 铺开, 展开, 显示, 展现
 unrolled	9	ʌnˈrəʊld	v. 展开( unroll的过去式和过去分词 ); 铺开; 展现; 显示
 unrolling	10	ʌnˈrəʊlɪŋ	v. 展开( unroll的现在分词 ); 铺开; 展现; 显示
-unrolls	10	ʌnˈrəʊlz	v. 展开( unroll的第三人称单数 ); 铺开; 展现; 显示
+unrolls	8	ʌnˈrəʊlz	v. 展开( unroll的第三人称单数 ); 铺开; 展现; 显示
 unromantic	8	ʌnrә'mæntik	a. 平淡无奇的, 平庸的
 unroof	10	.ʌn'ru:f	vt. 拆去屋顶
 unroofed	10	ʌn'ru:ft	v. 除去屋顶( unroof的过去式和过去分词 )
@@ -3685,7 +3685,7 @@ unsaddles	10	ˈʌnˈsædlz	v. 解下马鞍, 使坠马( unsaddle的第三人称�
 unsaddling	10	ˈʌnˈsædlɪŋ	v. 解下马鞍, 使坠马( unsaddle的现在分词 )
 unsafe	5	.ʌn'seif	a. 不安全的, 不安稳的, 危险的	[经] 不安全
 unsafety	10	'ʌn'seifti	不安全, 不安全状态, 危险
-unsaid	8	'ʌn'sed	unsay的过去式和过去分词
+unsaid	7	'ʌn'sed	unsay的过去式和过去分词	vt. 取消, 撤回
 unsalable	9	.ʌn'seilәbl	a. 卖不掉的, 滞销的
 unsalaried	10	'ʌn'sælәrid	a. 不拿薪水的, 只有名义而不取报酬的
 unsaleable	8	'ʌn'seilәbl	[经] 卖不掉的, 无销路的
@@ -3709,8 +3709,8 @@ unsavory	7	ʌn'seivәri	a. 没有味道的, 没有香味的, 难吃的, 难闻�
 unsavoury	7	,ʌn'seivәri	a. 没有味道的, 没有香味的, 难吃的, 难闻的, 令人不快的, 不可接受的
 unsay	7	.ʌn'sei	vt. 取消, 撤回
 unsayable	9	,ʌn'seiәbl	a. 不可说出的,不易表达的
-unsaying	10	ˌʌnˈseiŋ	v. 取消, 收回, 撤回( unsay的现在分词 )
-unsays	10	ˌʌnˈseiz	v. 取消, 收回, 撤回( unsay的第三人称单数 )
+unsaying	7	ˌʌnˈseiŋ	v. 取消, 收回, 撤回( unsay的现在分词 )
+unsays	7	ˌʌnˈseiz	v. 取消, 收回, 撤回( unsay的第三人称单数 )
 unscalable	10	'ʌn'skeilәbl	a. 不能攀登的
 unscale	10	,ʌn'skeil	vt.刮去(鱼等)的鳞,除去…的鳞片
 unscanned	10	,ʌn'skænd	a. 未测量的, 未计算的
@@ -3724,25 +3724,25 @@ unschooled	8	.ʌn'sku:ld	a. 未受学校教育的, 生来的
 unscientific	7	'ʌn.saiәn'tifik	a. 不科学的, 不符合科学原理的
 unsclerotized	10	'ʌn'skliәrәutaizd	非硬化的
 unscramble	9	.ʌn'skræmbl	vt. 使恢复原状, 整理, 译出密码
-unscrambled	10	ʌnˈskræmbld	v. 整理, 使回复原状, 译出密码( unscramble的过去式和过去分词 )
+unscrambled	9	ʌnˈskræmbld	v. 整理, 使回复原状, 译出密码( unscramble的过去式和过去分词 )
 unscrambler	10	ʌn'skræmblә	倒频器, 矫正器, (坯料)自动堆垛台, 包装品自动推送台can unscrambler (=unscrambler) 罐身压扁
-unscrambles	10	ʌnˈskræmblz	v. 整理, 使回复原状, 译出密码( unscramble的第三人称单数 )
-unscrambling	10	ʌnˈskræmblɪŋ	v. 整理, 使回复原状, 译出密码( unscramble的现在分词 )
+unscrambles	9	ʌnˈskræmblz	v. 整理, 使回复原状, 译出密码( unscramble的第三人称单数 )
+unscrambling	9	ʌnˈskræmblɪŋ	v. 整理, 使回复原状, 译出密码( unscramble的现在分词 )
 unscratched	10	,ʌn'skrætʃt	a. 未被抓伤(或擦伤)的, 未被撕裂的
 unscreened	9	ʌn'skri:nd	a. 未筛过的, 未用帘幕遮住的, 未经检查过的
 unscrew	7	.ʌn'skru:	v. 旋开, 旋松
-unscrewed	10	ʌnsk'ru:d	v. 从…旋出螺丝, 旋开, 松开( unscrew的过去式和过去分词 )
-unscrewing	10	ʌnsk'ru:ɪŋ	v. 从…旋出螺丝, 旋开, 松开( unscrew的现在分词 )
-unscrews	10	ʌnˈskru:z	v. 从…旋出螺丝, 旋开, 松开( unscrew的第三人称单数 )
+unscrewed	7	ʌnsk'ru:d	v. 从…旋出螺丝, 旋开, 松开( unscrew的过去式和过去分词 )
+unscrewing	7	ʌnsk'ru:ɪŋ	v. 从…旋出螺丝, 旋开, 松开( unscrew的现在分词 )
+unscrews	7	ʌnˈskru:z	v. 从…旋出螺丝, 旋开, 松开( unscrew的第三人称单数 )
 unscripted	8	.ʌn'skriptid	a. 不用稿子的
 unscriptural	10	,ʌn'skriptʃәrәl	a. 非基督教《圣经》的, 基督教《圣经》中没有的, 不是根据基督教《圣经》的
 unscrupulous	6	.ʌn'skru:pjulәs	a. 无道德原则的, 不审慎的, 肆无忌惮的
 unscrupulously	8	ʌn'skru:pjələslɪ	adv. 不客气地, 无道德原则地
 unscrupulousness	8		n. 狂妄；不择手段
 unseal	8	.ʌn'si:l	vt. 开封, 开启, 使解除束缚
-unsealed	9	ʌn'si:ld	未密封的, 打开的
-unsealing	10	ʌn'si:liŋ	启封, 开启
-unseals	10	ˈʌnˈsi:lz	v. 开启( unseal的第三人称单数 )
+unsealed	8	ʌn'si:ld	未密封的, 打开的
+unsealing	8	ʌn'si:liŋ	启封, 开启
+unseals	8	ˈʌnˈsi:lz	v. 开启( unseal的第三人称单数 )	vt. 开封, 开启, 使解除束缚
 unseam	10	'ʌn'si:m	vt. 拆...的线缝, 拆开, 割开, 撕开
 unseamed	10	ʌn'si:md	v. 拆（缝）, 撕开, 使裂开( unseam的过去式和过去分词 )
 unsearchable	10	.ʌn'sә:tʃәbl	a. 找不出的, 不能探究的, 神秘的
@@ -3753,9 +3753,9 @@ unseasonably	8	ˌʌn'siːzənəbli	adv. 反季节地；不合季节地
 unseasonal	9	ʌnˈsi:zənl	a. 非季节性的
 unseasoned	8	'ʌn'si:znd	a. 未熟透的, 未干透的, 未成熟的, 无经验的, 没有调味的, 未加作料的
 unseat	7	'ʌn'si:t	vt. 剥夺...的席位, 使失去资格, 使退位, 罢免, 使去职, 使退职
-unseated	10	ʌnˈsi:tid	v. （马）把（骑手）摔下来( unseat的过去式和过去分词 ); 夺去（议员等的）席位; 革除（职位）; 使失去资格
-unseating	10	ʌnˈsi:tɪŋ	v. （马）把（骑手）摔下来( unseat的现在分词 ); 夺去（议员等的）席位; 革除（职位）; 使失去资格
-unseats	10	ʌnˈsi:ts	v. （马）把（骑手）摔下来( unseat的第三人称单数 ); 夺去（议员等的）席位; 革除（职位）; 使失去资格
+unseated	7	ʌnˈsi:tid	v. （马）把（骑手）摔下来( unseat的过去式和过去分词 ); 夺去（议员等的）席位; 革除（职位）; 使失去资格
+unseating	7	ʌnˈsi:tɪŋ	v. （马）把（骑手）摔下来( unseat的现在分词 ); 夺去（议员等的）席位; 革除（职位）; 使失去资格
+unseats	7	ʌnˈsi:ts	v. （马）把（骑手）摔下来( unseat的第三人称单数 ); 夺去（议员等的）席位; 革除（职位）; 使失去资格
 unseaworthy	10	.ʌn'si:wә:ði	a. 经不住海上风浪的, 不适于航海的	[法] 不适航的, 不堪航海的, 处于不适航状态的
 unseconded	10	,ʌn'sekәndid	a. 无人后援(或支持、赞同、附议)的
 unsectarian	10	,ʌnsek'teәriәn	a. 非宗派的,不闹宗派的
@@ -3791,10 +3791,10 @@ unserviceable	9	.ʌn'sә:visәbl	a. 无用的, 不适用的, 无耐用的
 unset	10	'ʌn'set	a. 未装配的, 未安装的, 未坚固的, (太阳)未落的	vt. 使松动, 使移动, 扰乱	[计] 复位, 置"0", 清除, 复原
 unsetting	10	ʌn'setiŋ	防沉扶壁
 unsettle	5	.ʌn'setl	vt. 使移动, 搅乱, 使动摇, 使不安宁	vi. 动荡不定, 离开固定位置
-unsettled	7	.ʌn'setld	a. 不整齐的, 未处理的, 未决定的	[法] 未决的, 未定的, 怀疑的
+unsettled	5	.ʌn'setld	a. 不整齐的, 未处理的, 未决定的	[法] 未决的, 未定的, 怀疑的
 unsettlement	10	ʌn'setlmәnt	未确定的行动、过程或事例
-unsettles	10	ʌnˈsetlz	v. 扰乱, 使不安宁( unsettle的第三人称单数 ); 震动
-unsettling	6	'ʌn'setliŋ	a. 扰乱的, 使人不安的
+unsettles	5	ʌnˈsetlz	v. 扰乱, 使不安宁( unsettle的第三人称单数 ); 震动
+unsettling	5	'ʌn'setliŋ	a. 扰乱的, 使人不安的
 unsevered	10	,ʌn'sevәd	a. 未切断(或分离、断绝)的
 unsew	10	,ʌn'səʊ	vt. 拆去(衣服等上面的)缝线; 拆开；分开
 unsewn	@unsew
@@ -3818,8 +3818,8 @@ unshaven	7	'ʌn'ʃeivn	a. 不剃须的, 未修面的
 unsheared	10	ʌn'ʃɪəd	未修剪的
 unsheathe	9	.ʌn'ʃi:ð	vt. 抽出鞘, 拔出
 unsheathed	8	ˈʌnˈʃi:ðd	v. 抽出鞘, 拔出( unsheathe的过去式和过去分词 )
-unsheathes	10	ˈʌnˈʃi:ðz	v. 抽出鞘, 拔出( unsheathe的第三人称单数 )
-unsheathing	10	ˈʌnˈʃi:ðɪŋ	v. 抽出鞘, 拔出( unsheathe的现在分词 )
+unsheathes	9	ˈʌnˈʃi:ðz	v. 抽出鞘, 拔出( unsheathe的第三人称单数 )
+unsheathing	9	ˈʌnˈʃi:ðɪŋ	v. 抽出鞘, 拔出( unsheathe的现在分词 )
 unshed	9	,ʌn'ʃed	a. 未流出的,未吐露的
 unshell	10	ʌn'ʃel	脱壳
 unshelled	9	ʌn'ʃeld	a. 未去壳的,未脱粒的,无壳的
@@ -3885,7 +3885,7 @@ unsocialized	10	,ʌn'sәjʃәlaizd	a. 缺乏社会教养的, 未受教化的
 unsoftened	10	,ʌn'sɔfәnd, -'sɔ:-	a. 未变(或弄)软的, 未软化的, 未变得柔和(或暗淡)的
 unsoiled	10	'ʌn'sɔild	a. 未弄脏的, 洁净的, 未玷污的, 清白的
 unsold	6	.ʌn'sәuld	a. 未售出的	[经] 未售出的
-unsolder	10	.ʌn'sɒldә	vt. 把...脱焊, 使分开, 使分离	[化] 拆焊
+unsolder	6	.ʌn'sɒldә	vt. 把...脱焊, 使分开, 使分离	[化] 拆焊
 unsoldering	10	'ʌn'sɔldәriŋ	焊开, 烫开
 unsoldierly	10	,ʌn'sәjldʒәli	a. 非军人的, 不符合军人身分的
 unsolicited	7	'ʌnsә'lisitid	a. 未经请求的, 主动提供的	[计] 任意型的
@@ -4063,15 +4063,15 @@ untameable	10	ʌn'teɪmeɪbl	adj. 不能被驯服的
 untamed	7	.ʌn'teimd	a. 未经驯服的, 不能抑制的, 难控驭的
 untamped	10	ʌn'tæmpt	未填实的, 未夯实的
 untangle	7	.ʌn'tæŋgl	vt. 解开纠结, 解开, 整顿
-untangled	8	ʌnˈtæŋgəld	v. 解开（某物的）结( untangle的过去式和过去分词 ); 使不再打结; 整顿; 解决（纠纷等）
-untangles	10	ʌnˈtæŋgəlz	v. 解开（某物的）结( untangle的第三人称单数 ); 使不再打结; 整顿; 解决（纠纷等）
-untangling	10	ʌnˈtæŋgəlɪŋ	v. 解开（某物的）结( untangle的现在分词 ); 使不再打结; 整顿; 解决（纠纷等）
+untangled	7	ʌnˈtæŋgəld	v. 解开（某物的）结( untangle的过去式和过去分词 ); 使不再打结; 整顿; 解决（纠纷等）
+untangles	7	ʌnˈtæŋgəlz	v. 解开（某物的）结( untangle的第三人称单数 ); 使不再打结; 整顿; 解决（纠纷等）
+untangling	7	ʌnˈtæŋgəlɪŋ	v. 解开（某物的）结( untangle的现在分词 ); 使不再打结; 整顿; 解决（纠纷等）
 untanned	10	'ʌn'tænd	a. 未晒黑的
 untapped	7	.ʌn'tæpt	a. 塞子未开的, 未利用的
 untarnished	9	ʌn'ta:nɪʃt	a. 未失去光泽的; 未受玷污的
 untarred	10	ʌn'tɑ:d	未浸沥青的, 没有涂焦油的
 untasted	10	,ʌn'teistid	a. 未被尝过的,未经辨味的,未体验过的
-untaught	10	'ʌn'tɔ:t	unteach的过去式和过去分词
+untaught	10	'ʌn'tɔ:t	unteach的过去式和过去分词	vt. 使忘却以前学过的东西
 untaxed	8	'ʌn'tækst	a. 免税的, 未完税的, 不负担过重的
 unteach	10	.ʌn'ti:tʃ	vt. 使忘却以前学过的东西
 unteachable	9	'ʌn'ti:tʃәbl	a. 不可教的, 不听教诲的, 固执的, 不适合教学的, 无法传授的
@@ -4145,7 +4145,7 @@ untomb	10	.ʌn'tu:m	vt. 由坟墓中掘出
 untorn	10	ʌn'tɔ:n	a. 未撕开(或扯裂、戳破)的
 untouchability	9	.ʌntʌtʃә'biliti	n. 不能触摸, 远不可及
 untouchable	7	ʌn'tʌtʃәbl	a. 达不到的, 碰不着的, 管不到的, 不可批评的, 碰不得的, 不可捉摸的, 无形的
-untouchables	9		n. 贱民（untouchable的复数）；被遗弃的人
+untouchables	7		n. 贱民（untouchable的复数）；被遗弃的人
 untouched	5	.ʌn'tʌtʃt	a. 未触摸过的, 未改变的, 未受影响的
 untoward	7	ʌn'tәuәd	a. 事与愿违的, 麻烦的, 困难的, 不幸的
 untraceable	8	'ʌn'treisәbl	a. 难追踪的, 难以发现的, 难以描绘的, 难以摹写的
@@ -4180,7 +4180,7 @@ untrusty	10	ʌn'trʌsti	a. 不可信赖的,不可靠的,不能信任的, 不忠�
 untruth	7	.ʌn'tru:θ	n. 不真实, 虚假, 谎言
 untruthful	8	.ʌn'tru:θful	a. 不真实的, 假的, 不诚实的
 untruthfully	9		adv. untruthful的变形
-untruths	10	ˌʌnˈtru:ðz	n. 谎言( untruth的复数形式 ); 不真实, 虚假
+untruths	7	ˌʌnˈtru:ðz	n. 谎言( untruth的复数形式 ); 不真实, 虚假
 untuck	10	.ʌn'tʌk	vt. 拆开, 放开
 untucked	8		v. 拆开, 分开( untuck的过去式和过去分词 )
 untune	10	ʌn'tju:n	vt. 使走调, 使不和谐； 使紊乱, 扰乱
@@ -4215,9 +4215,9 @@ unvaried	10	ʌn'veәrid	a. 不变的, 一贯的, 经常的, 千篇一律的, 乏
 unvarnished	8	.ʌn'vɑ:niʃt	a. 未涂清漆的, 无装饰的, 无掩饰的
 unvarying	8	.ʌn'vєәriiŋ	a. 从无变化的, 不变的
 unveil	4	.ʌn'veil	vt. 揭开, 揭幕, 除去...的面纱	vi. 显露, 除去面纱
-unveiled	8	.ʌn'veild	a. 裸露的；公布于众的
-unveiling	8	.ʌn'veiliŋ	a. 揭幕的
-unveils	10	ʌnˈveɪlz	v. 揭去…的面罩( unveil的第三人称单数 ); 拉开…的帷幔; 使公之于众; 揭露
+unveiled	4	.ʌn'veild	a. 裸露的；公布于众的
+unveiling	4	.ʌn'veiliŋ	a. 揭幕的
+unveils	4	ʌnˈveɪlz	v. 揭去…的面罩( unveil的第三人称单数 ); 拉开…的帷幔; 使公之于众; 揭露
 unvented	9	ʌn'ventid	未放气的
 unventilated	9	'ʌn'ventileitid	a. 不通风的, 空气不流畅的
 unveracious	10	,ʌnvә'reiʃәs	a. 不讲真话的,不诚实的,不真实的,假的
@@ -4280,7 +4280,7 @@ unweighed	10	ʌn'weid	未称量过的
 unweight	10	,ʌn'weit	vt.移去(或减少)…的重量	vi.减重
 unweighted	8	ʌn'weitid	[计] 未加权的
 unwelcome	5	ʌn'welkәm	a. 不受欢迎的, 讨厌的	n. 冷淡	vt. 冷淡地对待, 冷淡地接受
-unwelcoming	9	ʌnˈwelkəmɪŋ	a. 不受欢迎的, 不近人情的
+unwelcoming	5	ʌnˈwelkəmɪŋ	a. 不受欢迎的, 不近人情的
 unwell	6	.ʌn'wel	a. 不舒服的, 生病的, 身体不好的
 unwept	10	.ʌn'wept	a. 无人哀悼的, 无人悲泣的
 unwetted	10	,ʌn'wetid	a. 未润湿的,(眼睛)无泪水的
@@ -4299,8 +4299,8 @@ unwillingness	6		n. 不情愿；不愿意
 unwincing	10	ʌn'winsiŋ	a. 不畏缩的,不退缩的,无畏的
 unwind	6	.ʌn'waind	vt. 展开	[化] 拆卷; 开卷
 unwinder	10	ʌn'waindә	开卷机, 拆卷机
-unwinding	9		[计] 循环	[化] 解旋
-unwinds	10	ʌnˈwaɪndz	v. 展开, 从缠绕中解开( unwind的第三人称单数 ); （使）心情轻松; 放松
+unwinding	6		[计] 循环	[化] 解旋
+unwinds	6	ʌnˈwaɪndz	v. 展开, 从缠绕中解开( unwind的第三人称单数 ); （使）心情轻松; 放松
 unwindy	10	ʌn'windi	无风的
 unwinking	10	.ʌn'wiŋkiŋ	a. 不眨眼的, 时刻警觉的
 unwinnable	8	,ʌn'winәbl	a. 不能赢得的,不能取胜的,攻不破的
@@ -4339,8 +4339,8 @@ unwove	10	'ʌn'wәuv	unweave过去式
 unwoven	10	'ʌn'wәuvәn	unweave过去分词
 unwrap	7	.ʌn'ræp	vt. 打开
 unwrapped	7		a. 解缠的
-unwrapping	10	ʌn'ræpɪŋ	v. 移去…的包裹物, 打开, 展开( unwrap的现在分词 )
-unwraps	10	'ʌnræps	v. 移去…的包裹物, 打开, 展开( unwrap的第三人称单数 )
+unwrapping	7	ʌn'ræpɪŋ	v. 移去…的包裹物, 打开, 展开( unwrap的现在分词 )
+unwraps	7	'ʌnræps	v. 移去…的包裹物, 打开, 展开( unwrap的第三人称单数 )
 unwreathe	10	,ʌn'ri:ð	vt.解开,展开(卷绕物),使解缠
 unwrinkle	10	,ʌn'riŋkl	v. 将(皱纹)弄平
 unwrinkled	9	,ʌn'rɪŋkl	vt. 将（皱纹）弄平
@@ -4354,11 +4354,11 @@ unyieldingness	10	ʌnˊjiːldiŋnis	n. 不屈服
 unyoke	10	.ʌn'jәuk	vt. 卸除轭, 解除束缚
 unzealous	10	,ʌn'zelәs	a. 不热心的,不热情的,不积极的
 unzip	6	.ʌn'zip	vi. 拉开拉链	vt. 拉开
-unzipped	9	,ʌn'zipt	a. 未拉上拉链的
+unzipped	6	,ʌn'zipt	a. 未拉上拉链的
 unzipper	10	,ʌn'zipә(r)	vt.拉开…上的拉链
 unzippered	10	,ʌn'zipәd	a. 未拉上拉链的
-unzipping	10	ʌn'zɪpɪŋ	v. 拉开…的拉链( unzip的现在分词 )
-unzips	10	ʌnˈzɪps	v. 拉开…的拉链( unzip的第三人称单数 )
+unzipping	6	ʌn'zɪpɪŋ	v. 拉开…的拉链( unzip的现在分词 )	vi. 拉开拉链	vt. 拉开
+unzips	6	ʌnˈzɪps	v. 拉开…的拉链( unzip的第三人称单数 )
 unzoned	10	'ʌn'zәund	a. 未划分区域的, 不受限制的
 ]=])
 B("uo", [=[
@@ -4369,8 +4369,8 @@ up	1	ʌp	a. 向上的, 起床的, 涨的	adv. 向上, 上涨	prep. 在...上面,
 up a stump	5		adv. 处境尴尬
 up against	1		面临
 up and about	1		(病后)起床走动
-up and coming	4		积极进取的,奋发有为的
-up and doing	4		积极肯干的, 忙碌的
+up and coming	1		积极进取的,奋发有为的
+up and doing	1		积极肯干的, 忙碌的
 up and down	1		上下地, 到处
 up close	1	ʌp kləuz	adv. 靠近地
 up dog	1		“up dog”双关笑话的引子，借此诱使对方问“What’s up, dog?”
@@ -4437,10 +4437,10 @@ upborne	10	ʌp'bɒ:n	a. 被托起的, 被支撑着的
 upbound	10	ʌ'baʊnd	上水的
 upbow	10	'ʌpbәu	n. 上弓
 upbraid	8	ʌp'breid	vt. 谴责, 责骂, 申斥
-upbraided	10	ʌpˈbreɪdid	v. 责备, 申斥, 谴责( upbraid的过去式和过去分词 )
-upbraiding	10	ʌp'breidiŋ	a. 叱责的, 谴责的	n. 叱责, 谴责
+upbraided	8	ʌpˈbreɪdid	v. 责备, 申斥, 谴责( upbraid的过去式和过去分词 )
+upbraiding	8	ʌp'breidiŋ	a. 叱责的, 谴责的	n. 叱责, 谴责
 upbraidingly	10	ʌpˊbreidiŋli	adv. 叱责地;谴责地
-upbraids	10	ʌpˈbreɪdz	v. 责备, 申斥, 谴责( upbraid的第三人称单数 )
+upbraids	8	ʌpˈbreɪdz	v. 责备, 申斥, 谴责( upbraid的第三人称单数 )
 upbreed	10	'ʌpbri:d	v. 改良的质量
 upbringing	5	'ʌp.briŋiŋ	n. 教养
 upbuild	10	ʌp'bild	vt. 建立
@@ -4461,18 +4461,18 @@ updatable	10	'ʌp,deitәbl	a. 可更新的
 update	3	ʌp'deit	vt. 更新, 使现代化	n. 更新	[计] 更新
 update day	3		每隔一段时间集中更新电脑上的多种软件（戏称）
 update request	3		更新请求,(当向另一个BBS站请求文件时,如果对方文件比当前版新,则请求成功)
-updated	5	ʌp'deitid	a. 更新的；现代化的
-updates	10	ʌp'deits	n. 升级, 更新；补充资料（update复数形式）
-updating	7	ʌp'deitiŋ	[计] 校正, 更新	[化] 使现代化
+updated	3	ʌp'deitid	a. 更新的；现代化的
+updates	3	ʌp'deits	n. 升级, 更新；补充资料（update复数形式）
+updating	3	ʌp'deitiŋ	[计] 校正, 更新	[化] 使现代化
 updike	9		n. (Updike)人名；(英)厄普代克	厄普代克
 updo	10	ʌp'dəʊ	n. 高髻（一种头发在头顶盘起的女子发式）
 updraft	8	'ʌpdrɑ:ft	a. 向上通风的
 updraught	10	ʌpd'rɑ:ft	上吸; 上曳气流
 upend	7	ʌp'end	v. 颠倒, 倒放
-upended	8	ʌ'pendɪd	v. 颠倒, 倒放( upend的过去式和过去分词 ); 顶锻
+upended	7	ʌ'pendɪd	v. 颠倒, 倒放( upend的过去式和过去分词 ); 顶锻
 upender	10	'ʌp'endә	调头[竖立, 翻转]装置, 翻料机, (卸料)翻转机
-upending	10	ʌpˈendɪŋ	v. 颠倒, 倒放( upend的现在分词 )
-upends	10	ʌpˈendz	v. 颠倒, 倒放( upend的第三人称单数 )
+upending	7	ʌpˈendɪŋ	v. 颠倒, 倒放( upend的现在分词 )	v. 颠倒, 倒放
+upends	7	ʌpˈendz	v. 颠倒, 倒放( upend的第三人称单数 )
 uperization	10	,ju:pәri'zeiʃәn	高压蒸汽喷射(升温 150 C°) 杀菌法, 蒸汽喷射杀菌, 超速消毒, 瞬间消毒
 uperize	10	'ju:pәraiz	直接喷射蒸汽杀菌, 喷射蒸汽
 uperlip	10	'ju:pәlip	(吹奏乐器)管唇
@@ -4487,14 +4487,14 @@ upgather	10	ʌp'^æðә(r)	vt.集拢
 upgoing	10	'ʌp,^әjiŋ	a. 向上行进的,向上移动的
 upgradable	10	ʌp'^reidәbl	a. 能提到更高一级标准的(=upgradeable)
 upgrade	4	'ʌpgreid	n. 上坡, 升级, 上升	adv. 往上	vt. 使升级, 提升, 改良品种	vi. 升级
-upgraded	7	'ʌp^reidid	a. 更新的；提升的；加固的
+upgraded	4	'ʌp^reidid	a. 更新的；提升的；加固的
 upgrader	10	'ʌp.ɡreidә	质量改善装置；升级程序
-upgrades	10	ˌʌpˈɡreidz	v. 提升( upgrade的第三人称单数 ); 使（机器、计算机系统等）升级; 提高（设施、服务等的）档次; 提高（飞机乘客、
-upgrading	7	'ʌp^reidiŋ	v. 升级；提高品位（upgrade的现在分词）
+upgrades	4	ˌʌpˈɡreidz	v. 提升( upgrade的第三人称单数 ); 使（机器、计算机系统等）升级; 提高（设施、服务等的）档次; 提高（飞机乘客、
+upgrading	4	'ʌp^reidiŋ	v. 升级；提高品位（upgrade的现在分词）	n. 上坡, 升级, 上升	adv. 往上	vt. 使升级, 提升, 改良品种
 upgrowth	10	'ʌpgrәuθ	n. 生长, 发育, 发展
 upheaped	10	'ʌphi:pt	a. 堆积的, 累积的, 积聚的
 upheaval	5	ʌp'hi:vl	n. 举起, 隆起, 大变动, 剧变
-upheavals	10	ʌpˈhi:vəlz	n. 突然的巨变( upheaval的复数形式 ); 大动荡; 大变动; 胀起
+upheavals	5	ʌpˈhi:vəlz	n. 突然的巨变( upheaval的复数形式 ); 大动荡; 大变动; 胀起
 upheave	10	ʌp'hi:v	v. 举起, 使上升, 隆起
 upheaved	10	ʌpˈhi:vd	v. 举起, 推上去使上升, 隆起( upheave的过去式和过去分词 )
 upheaving	10	ʌpˈhi:vɪŋ	v. 举起, 推上去使上升, 隆起( upheave的现在分词 )
@@ -4503,14 +4503,14 @@ uphill	6	'ʌp'hil	a. 上坡的, 向上的	adv. 往上坡, 向上地
 uphold	4	ʌp'hәuld	vt. 支撑, 赞成, 鼓励, 举起, 坚持	[法] 确认, 赞成, 支持
 uphold a promise	4		坚持诺言,不食言
 upholder	8	ʌp'hәuldә	n. 支持者, 拥护者, 赞成者, 支撑物
-upholders	10	ʌpˈhəuldəz	n. 抬高者( upholder的复数形式 ); 支撑物; 链钩; 绳钩
-upholding	10	ʌpˈhəuldɪŋ	v. 支持( uphold的现在分词 ); 维持; 赞成; 支撑
-upholds	10	ʌpˈhəuldz	v. 支持( uphold的第三人称单数 ); 维持; 赞成; 支撑
+upholders	8	ʌpˈhəuldəz	n. 抬高者( upholder的复数形式 ); 支撑物; 链钩; 绳钩
+upholding	4	ʌpˈhəuldɪŋ	v. 支持( uphold的现在分词 ); 维持; 赞成; 支撑
+upholds	4	ʌpˈhəuldz	v. 支持( uphold的第三人称单数 ); 维持; 赞成; 支撑
 upholster	7	ʌp'hәulstә	vt. 为(沙发等)装上垫, 装饰, 装璜
 upholstered	7	ʌp'hәulstәd	a. 装上软垫的；经过布置的
 upholsterer	8	ʌp'hәulstәrә	n. 室内装璜商, 家具商
-upholstering	10	ʌp'həʊlstərɪŋ	v. 为…装上垫子[套子、弹簧等], 布置, 装潢( upholster的现在分词 )
-upholsters	10	ʌpˈhəʊlstəz	v. 为…装上垫子[套子、弹簧等], 布置, 装潢( upholster的第三人称单数 )
+upholstering	7	ʌp'həʊlstərɪŋ	v. 为…装上垫子[套子、弹簧等], 布置, 装潢( upholster的现在分词 )
+upholsters	7	ʌpˈhəʊlstəz	v. 为…装上垫子[套子、弹簧等], 布置, 装潢( upholster的第三人称单数 )
 upholstery	6	ʌp'hәulstәri	n. 家具被覆材料, 家具装饰用品业
 uphove	10	-'hәjv	upheave的过去式和过去分词
 uphroe	10	'ju:frәj	n. [船]绳索收紧器
@@ -4519,17 +4519,17 @@ upkeep	6	'ʌpki:p	n. 维持, 维修费	[经] 维修费, 养护费, 保养
 upland	5	'ʌplәnd	n. 山地, 高地, 高原	a. 高地的, 山地的
 upland cotton	5	ˈʌplənd ˈkɔtən	陆地棉
 uplift	6	ʌp'lift	n. 抬起, 道德的向上, 精神的高涨	vt. 提高, 抬起	vi. 上升
-uplifted	8	ʌp'liftid	a. 举起的, 上升的
+uplifted	6	ʌp'liftid	a. 举起的, 上升的
 uplifting	6	ˌʌpˈlɪftɪŋ	a. 令人振奋的; 使人开心的	v. 举起(uplift的现在分词)
-uplifts	10	ʌpˈlɪfts	n. 进步( uplift的名词复数 ); 乳罩	v. 举起( uplift的第三人称单数 ); 振作; （社会、道德等）发展; 使上升
+uplifts	6	ʌpˈlɪfts	n. 进步( uplift的名词复数 ); 乳罩	v. 举起( uplift的第三人称单数 ); 振作; （社会、道德等）发展; 使上升
 uplight	10	'ʌplait	n. 向上的照明器,向上照射的灯
 uplighter	10	ˈʌplaɪtə(r)	n. 向上的照明器, 向上照射的灯
 uplighting	10	'ʌplaɪtɪŋ	向上照明
 upline	10	'ʌp,lain	上行线路
 uplink	8	'ʌp,liŋk	[计] 上行链路
 upload	7	'ʌp,lәud	[计] 上装, 加载, 储入
-uploaded	9	ˈʌpˌləudid	v. 上传, 上载( upload的过去式和过去分词 )
-uploading	10	'ʌp'lәudiŋ	v. 上传；上载（upload的ing形式）
+uploaded	7	ˈʌpˌləudid	v. 上传, 上载( upload的过去式和过去分词 )
+uploading	7	'ʌp'lәudiŋ	v. 上传；上载（upload的ing形式）
 uploads	10	ˈʌpˌləudz	v. 上传, 上载( upload的第三人称单数 )
 uplock	10	ʌp'lɒk	上位锁
 uplook	10	'ʌp,luk	向上方的观看
@@ -4556,7 +4556,7 @@ upon the die	1		在危急存亡的关头
 upon the look	1		在找寻着
 upon the spot	2		在困难中, 在危险中, 处于良好的竞技状态, 处于负责地位
 upon this	1		这时候
-upped	10	ʌpt	v. 站起身, 提高（价格等）( up的过去式和过去分词 ); 突然移动, 突然（做意想不到的事）
+upped	1	ʌpt	v. 站起身, 提高（价格等）( up的过去式和过去分词 ); 突然移动, 突然（做意想不到的事）
 upper	2	'ʌpә	a. 上面的, 较高的, 上级的, 上院的, 穿在外面的, 北部的, 地表的, 后期的	n. 鞋帮, 上齿
 upper canada	3		上加拿大（加拿大地名）
 upper case voice	2		用较大音量或重读来强调句中重点（戏称）
@@ -4584,13 +4584,13 @@ upperclassman	8	'ʌpә'klɑ:smәn	n. 高年级学生, 大学四年级学生, 大
 uppercut	8	'ʌpәkʌt	n. 上钩拳	v. 用上钩拳击
 uppermost	6	'ʌpәmәust	a. 最高的, 最上面的	adv. 在最上面, 在最高处
 upperpart	10	'ʌpәpɑ:t	n. (鸟、兽等)位于上身的部分
-uppers	10	'ʌpəz	n. 鞋帮, 靴面( upper的复数形式 ); 兴奋剂
+uppers	2	'ʌpəz	n. 鞋帮, 靴面( upper的复数形式 ); 兴奋剂
 uppertendom	10	'ʌpә.tendәm	n. 社会最高阶层
 upperworks	10	'ʌpәwә:ks	n. 干舷
 uppicker	10	ʌ'pikә	收针器
 uppie	10	'ʌpi	n. <俚>兴奋剂(尤指安非他明)
 uppiled	10	ʌp'paild	a. 堆积起来的
-upping	10	ʌpɪŋ	v. 站起身, 提高（价格等）( up的现在分词 ); 突然移动, 突然（做意想不到的事）
+upping	1	ʌpɪŋ	v. 站起身, 提高（价格等）( up的现在分词 ); 突然移动, 突然（做意想不到的事）
 uppish	10	'ʌpiʃ	a. 高傲的, 自以为了不起的, 傲慢的
 uppishly	10	'ʌpɪʃlɪ	adv. 傲慢地
 uppishness	10	'ʌpiʃ	n. uppish（傲慢的, 盛气凌人的）的变形
@@ -4599,11 +4599,11 @@ uppsala	9	'ʌpsɑ:lә,'jpsɑ:lɑ:	乌普萨拉[瑞典东南部城市]
 upquenching	10	ʌp'kwentʃiŋ	分级等温淬火, 升温等温淬火(先低温淬火, 后迅速加热, 再在恒温槽内等温淬火)
 upraise	9	ʌp'reiz	vt. 举起, 提高
 upraised	8	ˌʌpˈreɪzd	v. 举起, 提高( upraise的过去式和过去分词 )
-upraises	10	ʌpˈreiziz	v. 举起, 提高( upraise的第三人称单数 )
-upraising	10	ʌp'reɪzɪŋ	v. 举起, 提高( upraise的现在分词 )
+upraises	9	ʌpˈreiziz	v. 举起, 提高( upraise的第三人称单数 )
+upraising	9	ʌp'reɪzɪŋ	v. 举起, 提高( upraise的现在分词 )
 uprate	8	ʌp'reit,'ʌpreit	vt.提高…的等级(或品级、标准),改进(机械设备等)的性能,提高(商品等)的价值
-uprated	10	ʌp'reitid	大功率的, 提高功率的, 高定额的
-uprating	9	'ʌpreɪtɪŋ	提高出力
+uprated	8	ʌp'reitid	大功率的, 提高功率的, 高定额的
+uprating	8	'ʌpreɪtɪŋ	提高出力
 uprear	10	ʌp'riә	vt. 举起, 养育	vi. 升起
 upregulate	10	ʌpregjuleit	vt. 上调；正调节
 upright	4	'ʌprait	a. 正直的, 诚实的, 公正的, 垂直的, 竖式的	[化] 立杆
@@ -4612,12 +4612,12 @@ uprighter	10	ʌp'raitә	(制瓶机的)顶车器
 uprighting	10	'ʌp,raitiŋ	直立法, 直立, 竖直, (钟)孔修正
 uprightly	10	'ʌpˌraɪtlɪ	adv. 笔直地, 正直地
 uprightness	9		n. 垂直；正直, 诚实
-uprights	10	ˈʌpraits	n. （支撑用的）直柱, 立柱, 立放构件( upright的复数形式 )
+uprights	4	ˈʌpraits	n. （支撑用的）直柱, 立柱, 立放构件( upright的复数形式 )
 uprise	10	ʌp'raiz	n. 升起, 起立, 上山坡, 出现	vi. 上升, 起义, 出现
 uprisen	@uprise
 uprises	10	ʌpˈraiziz	v. 起义( uprise的第三人称单数 ); 暴动; 上升; 起床
 uprising	5	'ʌpraiziŋ	n. 起义, 升起	[法] 起义, 暴动
-uprisings	10	ʌpˈraiziŋz	n. 起义, 暴动( uprising的复数形式 )
+uprisings	5	ʌpˈraiziŋz	n. 起义, 暴动( uprising的复数形式 )
 upriver	7	'ʌp'rivә	a. 上游的, 向水源的
 uproar	6	'ʌprɒ:	n. 骚动, 喧嚣
 uproarious	8	ʌp'rɒ:riәs	a. 喧嚣的, 热闹的, 骚动的
@@ -4627,9 +4627,9 @@ uproot	6	ʌp'ru:t	vt. 连根拔起, 根除
 uprootal	10	ʌp'ru:tәl,-'rj-	n. (被)连根拔除,(被)根除,灭绝,离开家园
 uprooted	6	ʌpˈru:tid	v. 把（某物）连根拔起( uproot的过去式和过去分词 ); 根除; 赶走; 把…赶出家园
 uprooter	10	ʌp'ru:tər	挖根机
-uprooting	9	ʌp'ru:tiŋ	倒根, 挖除伐根
-uproots	10	ʌpˈru:ts	v. 把（某物）连根拔起( uproot的第三人称单数 ); 根除; 赶走; 把…赶出家园
-uprose	10	ʌp'rәjz	uprise的过去式
+uprooting	6	ʌp'ru:tiŋ	倒根, 挖除伐根
+uproots	6	ʌpˈru:ts	v. 把（某物）连根拔起( uproot的第三人称单数 ); 根除; 赶走; 把…赶出家园
+uprose	10	ʌp'rәjz	uprise的过去式	n. 升起, 起立, 上山坡, 出现	vi. 上升, 起义, 出现
 uprouse	10	ʌp'rauz	vt. 唤醒, 激起, 使觉醒
 uprush	10	'ʌprʌʃ	n. 上冲, 向上涌, 突发
 ups-a-daisy	10	ˈʊpsə deɪzi	int. （扶起跌倒的小孩或将儿童高举时的用语）起来没事啦！
@@ -4639,13 +4639,13 @@ upset	3	ʌp'set	a. 弄翻的, 混乱的, 心烦的	vt. 弄翻, 颠覆, 推翻, �
 upset a balance	3		打破平衡
 upset stomach	3		肚子痛
 upsetter	10	'ʌpsetə	（冷）镦锻机, 镦粗机, 镦锻工
-upsetting	7	ʌp'setiŋ	[化] 镦(粗); 镦锻
+upsetting	3	ʌp'setiŋ	[化] 镦(粗); 镦锻
 upshift	10	'ʌpʃift	vi. 换高速档, 加速
 upshot	6	'ʌpʃɒt	n. 结果, 结局, (论证的)要点
 upside	6	'ʌpsaid	n. 上侧, 上段, 上部	[机] 上侧, 上部
 upside down	6	ʌpsaid'dajn	颠倒着, 混乱
 upside-down	8	'ʌpsaid'daun	a. 颠倒的, 乱七八糟的
-upsides	10	'ʌpsaidz	adv. 不相上下, 平等地
+upsides	6	'ʌpsaidz	adv. 不相上下, 平等地
 upsilon	9	'ju:psilɒn	n. 希腊语第20个字母
 upsize	10	'ʌps'aɪz	vt. <婉>扩大…的规模
 upski	10	'ʌp,ski:	使滑雪者上山的运送设备
@@ -4656,14 +4656,14 @@ upsoar	10	ʌp'sɔ:(r)	vi.高飞,翱翔, 增长,上升
 upspout	10	'ʌp,spaut	升流管
 upspring	10	ʌp'spriŋ	v. 向上弹,跃起
 upstage	7	'ʌp'steidʒ	a. 在舞台后部的, 傲慢的, 自负的	adv. 在舞台后方	vt. 抢戏
-upstaged	10	ˈʌpˈsteɪdʒd	v. 抢…镜头, 使相形见绌( upstage的过去式和过去分词 )
-upstages	10	ˈʌpˈsteɪdʒz	v. 抢…镜头, 使相形见绌( upstage的第三人称单数 )
-upstaging	10	ˈʌpˈsteɪdʒɪŋ	v. 抢…镜头, 使相形见绌( upstage的现在分词 )
+upstaged	7	ˈʌpˈsteɪdʒd	v. 抢…镜头, 使相形见绌( upstage的过去式和过去分词 )
+upstages	7	ˈʌpˈsteɪdʒz	v. 抢…镜头, 使相形见绌( upstage的第三人称单数 )
+upstaging	7	ˈʌpˈsteɪdʒɪŋ	v. 抢…镜头, 使相形见绌( upstage的现在分词 )
 upstair	10	'ʌp'stєә	a. 在楼上的, 高级的
 upstairs	3	'ʌp'stєәz	a. 楼上的	adv. 在楼上, 向楼上, 处于更高地位	n. 楼层
 upstanding	7	ʌp'stændiŋ	a. 直立的, 姿势笔直的, 正直的
 upstart	6	'ʌpstɑ:t	n. 新贵, 暴发户, 自命不凡者	a. 暴富的
-upstarts	10	ˈʌpˌstɑ:ts	n. 暴发户, 新贵( upstart的复数形式 ); 傲慢自负的人
+upstarts	6	ˈʌpˌstɑ:ts	n. 暴发户, 新贵( upstart的复数形式 ); 傲慢自负的人
 upstate	5	'ʌp'steit	a. 偏僻的, 州的北部的	n. 州的北部	adv. 在州的北部
 upstater	10	'ʌpst'eɪtɜ:	<美>内地人, 纽约州北部的人
 upstream	6	'ʌp'stri:m	adv. 向上游, 逆流地	a. 向上游的, 逆流而上的
@@ -4679,7 +4679,7 @@ upswell	10	ʌp'swel	vi.肿起, 隆起,凸起, 鼓起, 上涨
 upswelling	10	'ʌpswel	vt. 使涨起；使肿起	vi. 隆起；肿起
 upswept	9	'ʌp,swept	upsweep的过去式和过去分词
 upswing	7	'ʌpswiŋ	n. 回升时期, 上升, 向上摆动, 跃进	[经] 上升, 向上摆动
-upswings	10	ˈʌpˌswɪŋz	v. 提高, 进步, 改进( upswing的第三人称单数 )
+upswings	7	ˈʌpˌswɪŋz	v. 提高, 进步, 改进( upswing的第三人称单数 )
 upsy-daisy	10	'ʌpsi'deizi, 'ʌpsi,dezi	int. (扶起跌倒的小孩或将儿童高举时的用语)起来没事啦!
 uptake	5	'ʌpteik	n. 举起, 拿起, 理解, 上风井, 摄入, 吸收	[化] 摄取
 uptalk	10	'ʌp'tɔ:k	vi. 用升调说话	n. 升调发言 [亦作 up-talk]
@@ -4701,7 +4701,7 @@ uptrain	10	'ʌp,trein	上行列车
 uptrend	10	'ʌptrend	n. 上升趋势, 好转趋势
 upturn	6	ʌp'tә:n	n. 情况好转, 向上趋势	v. (使)向上, 转朝上, 翻转
 upturned	6	ʌp'tә:nd	a. 朝上的, 翻过来的, 翻转的
-upturns	10	ˈʌpˌtɜ:nz	n. 好转, 上升趋势( upturn的复数形式 )
+upturns	6	ˈʌpˌtɜ:nz	n. 好转, 上升趋势( upturn的复数形式 )
 uptwister	10	'ʌp,twistә	上行式捻线机
 uptwisting	10	'ʌp,twistiŋ	上行式捻线(工艺)
 upvaluation	10	'ʌpvælju'eiʃәn	n. （货币）升值
@@ -4816,8 +4816,8 @@ urbanity	8	ә:'bæniti	n. 彬彬有礼, 都市性, 文雅的举止
 urbanization	6	.ә:bәnai'zeiʃәn	n. 都市化	[医] 都市化, 人口城市集中
 urbanize	8	'ә:bәnaiz	vt. 使都市化, 使成都市式, 使文雅
 urbanized	7	ˈɜ:bənaɪzd	v. 使都市化, 使文雅( urbanize的过去式和过去分词 )
-urbanizes	10	ˈə:bənaiziz	v. 使都市化, 使文雅( urbanize的第三人称单数 )
-urbanizing	10	ˈə:bənaizɪŋ	v. 使都市化, 使文雅( urbanize的现在分词 )
+urbanizes	8	ˈə:bənaiziz	v. 使都市化, 使文雅( urbanize的第三人称单数 )
+urbanizing	8	ˈə:bənaizɪŋ	v. 使都市化, 使文雅( urbanize的现在分词 )
 urbanoid	10	'ә:bәnɔid	具有大城市特点的
 urbanologist	10	.ә:bә'nɒlәdʒist	n. 都市问题专家, 都市学家
 urbanology	10	,ә:bә'nɔlәdʒi	n. 城市学, 都市学
@@ -4833,7 +4833,7 @@ urceoline	10	'ә:siәli:n	壶蒜碱
 urceolus	10	'ә:siәlәs	坛形的
 urceus	10	'ә:siәs	单柄水罐
 urchin	6	'ә:tʃin	n. 淘气鬼, 顽童
-urchins	10	ˈɜ:tʃɪnz	n. 顽童( urchin的复数形式 ); 淘气鬼; <主英><动>猬; <动>海胆
+urchins	6	ˈɜ:tʃɪnz	n. 顽童( urchin的复数形式 ); 淘气鬼; <主英><动>猬; <动>海胆
 urd	10	ә:d	n. (印度产的)黑绿豆
 urdite	10	'uәdait	独居石
 urdu	8	'uәdu:	n. 乌尔都语
@@ -4859,7 +4859,7 @@ ureteropyelitis	10	,juәri:tәrәupaiә'laitis	输尿管肾盂炎
 ureteropyelogram	10	juә,ri:tәrәu'paiәlә,^ræm	输尿管肾盂造影照片
 ureterotomy	10	juә,ri:tә'rɔtәmi	输尿管切开术
 urethane	8		[化] 尿烷; 氨基甲酸乙酯; 乌拉坦
-urethanes	10	'juәriθeinz	聚氨酯橡胶
+urethanes	8	'juәriθeinz	聚氨酯橡胶
 urethano	10	juәri'θeinәu	氨酯基
 urethra	8	.juә'ri:θrә	n. 尿道	[医] 尿道
 urethral	10	.juә'ri:θrәl	a. 尿道的	[医] 尿道的
@@ -4879,9 +4879,9 @@ urgenome	10	'ә:dʒinәum	原始基因组, 原始染色体组
 urgent	3	'ә:dʒәnt	a. 紧急的, 急迫的, 催逼的	[经] 紧急的, 急迫的
 urgently	4		adv. 急切地；迫切地；紧急地
 urger	10	'ә:dʒә	n. 催促者, 督促者, 倡导者
-urges	10	ə:dʒz	n. 强烈的愿望( urge的名词复数 ); 强烈的欲望; 冲动	v. 力劝( urge的第三人称单数 ); 强烈要求; 推进; 驱策
+urges	3	ə:dʒz	n. 强烈的愿望( urge的名词复数 ); 强烈的欲望; 冲动	v. 力劝( urge的第三人称单数 ); 强烈要求; 推进; 驱策
 urgh	5		= ugh
-urging	7		v. 说服, 催促；激励, 驱策；清除（urge的ing形式）
+urging	3		v. 说服, 催促；激励, 驱策；清除（urge的ing形式）
 urheen	10	'ә:hi:n	<汉>n.二弦,二胡,胡琴(亦作urhheen,urhien)
 urhite	10	'ә:hait	水铀矿
 uri	9		abbr. 上呼吸道感染（Upper Respiratory Infection）
@@ -4900,15 +4900,15 @@ uride	10	'juәrid	酰脲
 uridylate	10	'juәridileit	尿(嘧啶核)苷酸
 uriesthesis	10	,juәri'esθisis	排尿感觉
 urinal	7	'juәrinl	n. 尿壶, 小便处	[医] 尿壶, 贮尿器
-urinals	10	'jʊraɪnəlz	n. 尿壶( urinal的复数形式 ); 小便处, 小便池
+urinals	7	'jʊraɪnəlz	n. 尿壶( urinal的复数形式 ); 小便处, 小便池
 urinalysis	8	.juәri'nælisis	n. 尿分析, 验尿	[医] 尿分析
 urinant	10	'jjәrinәnt	a. (纹章学用语)头朝下的
 urinary	7	'juәrinәri	a. 尿的, 泌尿的	n. 小便处
 urinaserum	10	,juәri'næsәrәm	尿(蛋白)免疫血清
 urinate	6	'juәrineit	vi. 小便, 撒尿	[医] 排尿
-urinated	10	ˈjʊərəˌneɪtid	v. 排尿, 撒尿( urinate的过去式和过去分词 )
-urinates	10	ˈjʊərəˌneɪts	v. 排尿, 撒尿( urinate的第三人称单数 )
-urinating	10	ˈjʊərəˌneɪtɪŋ	v. 排尿, 撒尿( urinate的现在分词 )
+urinated	6	ˈjʊərəˌneɪtid	v. 排尿, 撒尿( urinate的过去式和过去分词 )
+urinates	6	ˈjʊərəˌneɪts	v. 排尿, 撒尿( urinate的第三人称单数 )
+urinating	6	ˈjʊərəˌneɪtɪŋ	v. 排尿, 撒尿( urinate的现在分词 )
 urination	8	.juәri'neiʃәn	n. 撒尿	[医] 排尿
 urinative	10	'juәri,neitiv	利尿的
 urinator	10	'juәrineitә	潜水员, 为某事潜入水下者
@@ -4937,7 +4937,7 @@ urnflower	10	'\\\\:n,flajә(r)	n. 瓮花草属植物(南美产球茎状植物,�
 urniform	10	'ә:nifɔ:m	坛形
 urning	10	'ә:niŋ	n. (尤指男子)同性恋者
 urnormal	10	ә:'nɔ:mәl	标准海水
-urns	10	ɜ:nz	n. 壶( urn的复数形式 ); 瓮; 缸; 骨灰瓮
+urns	6	ɜ:nz	n. 壶( urn的复数形式 ); 瓮; 缸; 骨灰瓮
 urobilin	10	,juәrәu'bailin	尿胆素
 urobilinogen	10	,juәrәbai'linәdʒin	尿后胆色素原, 尿胆素原
 urocanase	10	juәrә'keineis	尿刊酸酶
@@ -5069,11 +5069,11 @@ ush	10	ʌʃ	vi. 作招待员, 作引座员
 usher	4	'ʌʃә	n. 引座员, 招待员	vt. 引导, 招待	vi. 作招待员
 usher in	4		迎接..., 开创...
 usher out	4		领出,引出,送出
-ushered	10	ˈʌʃəd	v. 引, 领, 陪同( usher的过去式和过去分词 )
+ushered	4	ˈʌʃəd	v. 引, 领, 陪同( usher的过去式和过去分词 )
 usherette	9	.ʌʃә'ret	n. 女引座员
-usherettes	10	ʌʃə'ret	n. 女服务员, 女引座员
-ushering	10	ˈʌʃərɪŋ	v. 引, 领, 陪同( usher的现在分词 )
-ushers	10	ˈʌʃəz	n. 引座员( usher的名词复数 ); 招待员; 门房; 助理教员	v. 引, 领, 陪同( usher的第三人称单数 )
+usherettes	9	ʌʃə'ret	n. 女服务员, 女引座员
+ushering	4	ˈʌʃərɪŋ	v. 引, 领, 陪同( usher的现在分词 )
+ushers	4	ˈʌʃəz	n. 引座员( usher的名词复数 ); 招待员; 门房; 助理教员	v. 引, 领, 陪同( usher的第三人称单数 )
 ushership	10	'ʌʃәʃip	n. 招待员的职务
 usk	8		n. (Usk)人名；(英)厄斯克
 usl	5		abbr. 用户专门语言（UNIX）
@@ -5095,17 +5095,17 @@ usucapion	10	.ju:zju'keipiәn	n. 凭时效取得财产权
 usufruct	9	'ju:zjufrʌkt	n. 用益权, 使用权, 行使用益权	[经] 用益权
 usufructuary	10	,ju:sju(:)'frʌktjuәri	n. 用益权使用者, 有用益权者	[法] 享有用益权的人, 有用益权的人; 使用权的, 受益权的, 有用益权的
 usurer	8	'ju:ʒәrә	n. 高利贷者	[经] 高利贷者
-usurers	10	'juːʒ(ə)rə	n. 高利贷者；贷款人
+usurers	8	'juːʒ(ə)rə	n. 高利贷者；贷款人
 usurious	9	ju:'zjuәriәs	a. 收取高利的, 高利贷的	[经] 取高利的, 高利贷的
 usuriously	10	ju:z'jʊərɪəslɪ	adv. 放高利贷地; 取高利地, 高利贷地
 usurp	6	ju:'zә:p	vt. 篡夺, 侵占, 夺取	vi. 篡夺, 侵占
 usurpation	8	.ju:zә'peiʃәn	n. 篡夺, 霸占, 夺取	[法] 篡夺, 强夺, 霸占
 usurpative	10	ju:'z\\\\:pәtiv,-'s\\\\:-	a. 篡夺的,夺取的,侵占的
 usurpatory	10	ju(:)'zә:pәtәri	a. 篡夺的, 夺取的, 侵占的
-usurped	10	ju:ˈsɜ:pt	v. 篡夺, 霸占( usurp的过去式和过去分词 ); 盗用; 篡夺, 篡权
+usurped	6	ju:ˈsɜ:pt	v. 篡夺, 霸占( usurp的过去式和过去分词 ); 盗用; 篡夺, 篡权
 usurper	8	ju:'zә:pә	n. 篡夺者, 夺取者	[法] 篡位者, 篡夺权者
-usurping	10	ju:ˈsɜ:pɪŋ	v. 篡夺, 霸占( usurp的现在分词 ); 盗用; 篡夺, 篡权
-usurps	10	ju:ˈsɜ:ps	v. 篡夺, 霸占( usurp的第三人称单数 ); 盗用; 篡夺, 篡权
+usurping	6	ju:ˈsɜ:pɪŋ	v. 篡夺, 霸占( usurp的现在分词 ); 盗用; 篡夺, 篡权
+usurps	6	ju:ˈsɜ:ps	v. 篡夺, 霸占( usurp的第三人称单数 ); 盗用; 篡夺, 篡权
 usury	8	'ju:ʒuri	n. 高利贷	[经] 高利贷, 高利
 ]=])
 B("ut", [=[
@@ -5117,7 +5117,7 @@ utdictum	10	'diktәm	(处方)照(医生)所嘱, 照指示
 ute	10	'ju:t, 'ju:ti	n. 犹特人（美洲印第安人的一种）
 uten	10	'ju:tən	abbr. utensil 器皿，用具; utensil(s) 器具
 utensil	6	ju:'tensl	n. 器皿, 用具
-utensils	8	ju:'tensɪlz	n. 器具, 用具, 器皿( utensil的名词复数 ); 器物
+utensils	6	ju:'tensɪlz	n. 器具, 用具, 器皿( utensil的名词复数 ); 器物
 uteri	10	'ju:tә,rai	子宫	[医] 子宫
 uterine	7	'ju:tәrin	a. 子宫的, 同母异父的	[医] 子宫的
 uteritis	10	,ju:tә'raitis	n. 子宫炎	[医] 子宫炎
@@ -5147,14 +5147,14 @@ utility vehicle	3	juˈtiliti ˈvi:ɪkl	n. 多用途运载车
 utilizable	10	'ju:tilaizәbl	a. 可利用的
 utilization	5	.ju:tilai'zeiʃәn	n. 利用	[医] 利用
 utilize	4	'ju:tilaiz	vt. 利用
-utilized	9		a. 被利用的
-utilizes	10	ˈju:tilaiziz	v. 利用, 使用( utilize的第三人称单数 )
-utilizing	10	ˈju:tilaizɪŋ	v. 利用, 使用( utilize的现在分词 )
+utilized	4		a. 被利用的
+utilizes	4	ˈju:tilaiziz	v. 利用, 使用( utilize的第三人称单数 )
+utilizing	4	ˈju:tilaizɪŋ	v. 利用, 使用( utilize的现在分词 )
 utmost	5	'ʌtmәust	n. 极限, 最大限度, 极度	a. 极度的, 最远的
 utopia	6	ju:'tәupiә	n. 乌托邦, 理想国
 utopian	6	ju:'tәupiәn	a. 乌托邦的, 空想社会主义的	n. 理想社会主义者
 utopianism	8	ju:'tәupiәnizm	n. 乌托邦思想, 空想的社会改良方案
-utopians	10	ju:'təʊpɪənz	n. 乌托邦居民( utopian的复数形式 ); 空想的社会主义者, 空想家
+utopians	6	ju:'təʊpɪənz	n. 乌托邦居民( utopian的复数形式 ); 空想的社会主义者, 空想家
 utopism	10	ju:'tәjpizəm	n. 乌托邦的理想, 空想的社会改革案
 utrecht	7	'ju:trekt	n. 乌特勒支（荷兰一城市名）
 utricle	10	'ju:trikl	n. 小囊, 胞囊, 胞果	[医] 小囊; 椭圆囊
@@ -5164,12 +5164,12 @@ utriculus	10	jj'trikjjlәs,ju:-	n. 小囊, 小胞, [植]胞果
 utter	4	'ʌtә	a. 全然的, 绝对的, 完全的	vt. 发出声音, 做声, 发表, 发射, 流通
 utter a cry	4		发出一声叫喊
 utterance	4	'ʌtәrәns	n. 发声, 言辞, 表达, 说话的方式, 死	[医] 发言, 言语, 语调
-utterances	10	'ʌtərənsɪz	n. 发声( utterance的复数形式 ); 说话方式; 语调; 言论
-uttered	10	ˈʌtəd	v. 以口发出声音( utter的过去式和过去分词 ); 说, 讲
-uttering	9		[法] 有意的使用
+utterances	4	'ʌtərənsɪz	n. 发声( utterance的复数形式 ); 说话方式; 语调; 言论
+uttered	4	ˈʌtəd	v. 以口发出声音( utter的过去式和过去分词 ); 说, 讲
+uttering	4		[法] 有意的使用
 utterly	4	'ʌtәli	adv. 完全地, 全然, 绝对
 uttermost	9	'ʌtәmәust, -mәst	a. 最远的, 最大的, 极限的, 极度的	n. [the]极限, 最大努力, 最大可能, 最大限度, 极端, 极度
-utters	10	ˈʌtəz	v. 以口发出声音( utter的第三人称单数 ); 说, 讲
+utters	4	ˈʌtəz	v. 以口发出声音( utter的第三人称单数 ); 说, 讲
 utterson	8		n. (Utterson)人名；(英)厄特森
 ]=])
 B("uv", [=[

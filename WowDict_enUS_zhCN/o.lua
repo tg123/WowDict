@@ -32,7 +32,7 @@ oakes	8		n. (Oakes)人名；(英)奥克斯
 oakland	8	'әuklәnd	n. 奥克兰（美国加州西部城市）
 oaklet	10	'әuklit	n. 小橡树
 oakley	7	'әukli	n. [俚]赠券（等于Annie Oakley）；奥克利眼镜
-oaks	10	әuks	n. 橡树（oak的复数）
+oaks	3	әuks	n. 橡树（oak的复数）	n. 橡树, 橡木	a. 橡木制的
 oakum	10	'әukәm	n. 填絮	[医] 麻絮
 oakwood	9		[地名] [澳大利亚、美国、英国] 奥克伍德
 oap	8	ˌəʊ eɪ ˈpi:	abbr. Old Age Pension 养老金
@@ -44,13 +44,13 @@ oarfish	10	'ɔ:fiʃ	(pl. oarfish, oarfishes)皇带鱼属 动物
 oaring	10	ɔ:ɪŋ	v. 划（行）( oar的现在分词 )
 oarless	10	'ɔ:lis;'әjr-	a. 无桨的
 oarlock	9	'ɔ:lɔk;'әjr-	n. 桨架
-oars	10	ɔ:z. әuz	n. 桨；桨手（oar的复数）
+oars	6	ɔ:z. әuz	n. 桨；桨手（oar的复数）	n. 桨, 桨手, 搅棒	vi. 划桨	vt. 划动
 oarsman	8	'ɒ:zmәn	n. 划手
 oarsmanship	10	'ɔ:zmәnʃip;'әjrz-	n. 划艇法
 oarswoman	10	'ɔ:zwumәn	n. 女桨手, 女划桨能手
 oary	10	'ɔ:ri	a. <诗>有桨的,桨状的
 oas	7		abbr. 美洲国家组织（Organization of American States）
-oases	10	әu'eisis. 'әuәsi:z	n. 绿洲（oasis的复数形式）
+oases	5	әu'eisis. 'әuәsi:z	n. 绿洲（oasis的复数形式）	n. 绿洲, 舒适的地方	[医] 绿洲(沙漠中), 健岛(病变区中的健康组织)
 oasis	5	әu'eisis	n. 绿洲, 舒适的地方	[医] 绿洲(沙漠中), 健岛(病变区中的健康组织)
 oast	9	әust	n. 烘干窑
 oasthouse	10	ˈəusthaus	n. 忽布烘干房; 烘炉; 烘房
@@ -87,12 +87,12 @@ obedientiary	10	әj,bi:di'enʃәri	n. [宗]隐修院执事
 obediently	7	әu'bi:diәntli	adv. 顺从地；服从地；忠顺地
 obeid	10	'ɑbɪɪt	n. 欧贝得（照明电器公司名）
 obeisance	8	әu'beisns	n. 敬礼, 鞠躬, 敬重
-obeisances	10	əʊˈbeɪsənsiz	n. 敬礼, 行礼( obeisance的复数形式 ); 敬意
+obeisances	8	əʊˈbeɪsənsiz	n. 敬礼, 行礼( obeisance的复数形式 ); 敬意
 obeli	10	əʊ'belaɪ	n. 短剑号, 疑问记号( obelus的名词复数 )
 obelisk	7	'ɒbәlisk	n. 方尖塔, 剑号, 疑问记号
 obelisked	10	'ɒb(ə)lɪsk	n. 方尖塔, 方尖碑；方尖碑形物
 obelisking	10	'ɒb(ə)lɪsk	n. 方尖塔, 方尖碑；方尖碑形物
-obelisks	10	ˈɔbilisks	n. 方尖石塔, 短剑号, 疑问记号( obelisk的复数形式 )
+obelisks	7	ˈɔbilisks	n. 方尖石塔, 短剑号, 疑问记号( obelisk的复数形式 )
 obelize	10	'ɒbәlaiz	vt. 指出...为谬误, 加疑问号
 obelus	10	'ɒbilәs	n. 剑号, 存疑记号
 oberon	9	'әubәrɒn	n. 奥伯龙(民间传说的仙王), 天卫四
@@ -103,15 +103,15 @@ obex	10	'әubeks	(脑)障, (脑)闩
 obey	4	ә'bei	vt. 服从, 遵从, 顺从	vi. 服从
 obey an order	4		服从命令
 obey under protest	4		不情愿服从
-obeyed	10	əuˈbeid	vt. obey的过去式	v. 服从, 听从( obey的过去式和过去分词 ); 遵守, 遵循
-obeying	10	əuˈbeiŋ	v. 服从, 听从( obey的现在分词 ); 遵守, 遵循
-obeys	10	əuˈbeiz	v. 服从, 听从( obey的第三人称单数 ); 遵守, 遵循
+obeyed	4	əuˈbeid	vt. obey的过去式	v. 服从, 听从( obey的过去式和过去分词 ); 遵守, 遵循
+obeying	4	əuˈbeiŋ	v. 服从, 听从( obey的现在分词 ); 遵守, 遵循
+obeys	4	əuˈbeiz	v. 服从, 听从( obey的第三人称单数 ); 遵守, 遵循
 obforms	10	'ɔbfɔ:mz	倒形, 倒式
 obfusc	10	'ɒbfəsk	abbr. obfuscated 昏迷的，困惑的
 obfuscate	8	ɒb'fʌskeit	vt. 弄暗, 使模糊, 使迷惑
-obfuscated	10	ˈɔbfəˌskeɪtid	v. 使模糊, 使混乱( obfuscate的过去式和过去分词 ); 使糊涂
-obfuscates	10	ˈɔbfəˌskeɪts	v. 使模糊, 使混乱( obfuscate的第三人称单数 ); 使糊涂
-obfuscating	10	ˈɔbfəˌskeɪtɪŋ	v. 使模糊, 使混乱( obfuscate的现在分词 ); 使糊涂
+obfuscated	8	ˈɔbfəˌskeɪtid	v. 使模糊, 使混乱( obfuscate的过去式和过去分词 ); 使糊涂
+obfuscates	8	ˈɔbfəˌskeɪts	v. 使模糊, 使混乱( obfuscate的第三人称单数 ); 使糊涂
+obfuscating	8	ˈɔbfəˌskeɪtɪŋ	v. 使模糊, 使混乱( obfuscate的现在分词 ); 使糊涂
 obfuscation	8	.ɒbfʌ'skeiʃәn	n. 困惑, 模糊	[医] 模糊化, 发暗
 obfusticate	10	әb'fʌstikeit	[美]使困惑, 使为难
 obfusticated	10	ɔb'fʌstikeitid,әb-	a. 被困惑住的, 不知所措的
@@ -120,7 +120,7 @@ obiit	10	'әubiit	v. <拉>卒, 逝世
 obit	8	'ɔbit, 'әubit	n. 讣告, 忌辰	[法] 死亡, 葬礼
 obiter	8	'ɔbitә	[法] 顺便, 附带
 obituarese	10	әu.bitjuә'ri:z	n. 讣告体, 讣告语言
-obituaries	10	əʊˈbɪtʃu:ˌeri:z	n. 讣告, 讣闻( obituary的名词复数 )
+obituaries	5	əʊˈbɪtʃu:ˌeri:z	n. 讣告, 讣闻( obituary的名词复数 )
 obituarist	10	ә'bitjuәrist	n. 讣告作者
 obituary	5	ә'bitjuәri	a. 关于死亡的, 讣告的	n. 讣告
 object	2	'ɒbdʒekt	n. 物体, 目标, 目的, 对象, 宾语, 客体	vi. 反对, 抱反感	vt. 提出...来反对	[计] 对象
@@ -129,14 +129,14 @@ object lesson	2		实物教学课, 直观教学课
 object package	2		对象程序包
 object staff	2		水准标尺
 object to	2		反对,不赞成
-objected	10	ˈɔbdʒiktid	v. 不赞成( object的过去式和过去分词 ); 抗议; 拒绝接受; 抱反感
+objected	2	ˈɔbdʒiktid	v. 不赞成( object的过去式和过去分词 ); 抗议; 拒绝接受; 抱反感
 objecthood	10	'ɔbdʒikthud	n. 实物艺术
 objectification	8	əbˌdʒektɪfɪˈkeɪʃn	客观化, 对象化
-objectified	9	əbˈdʒektifaid	v. 使客体化, 使客观化, 使具体化( objectify的过去式和过去分词 )
-objectifies	10	əbˈdʒektifaiz	v. 使客体化, 使客观化, 使具体化( objectify的第三人称单数 )
+objectified	7	əbˈdʒektifaid	v. 使客体化, 使客观化, 使具体化( objectify的过去式和过去分词 )
+objectifies	7	əbˈdʒektifaiz	v. 使客体化, 使客观化, 使具体化( objectify的第三人称单数 )
 objectify	7	ɒb'dʒektifai	vt. 使客观化
-objectifying	10	əbˈdʒektifaiŋ	v. 使客体化, 使客观化, 使具体化( objectify的现在分词 )
-objecting	10	ˈɔbdʒiktɪŋ	v. 不赞成( object的现在分词 ); 抗议; 拒绝接受; 抱反感
+objectifying	7	əbˈdʒektifaiŋ	v. 使客体化, 使客观化, 使具体化( objectify的现在分词 )
+objecting	2	ˈɔbdʒiktɪŋ	v. 不赞成( object的现在分词 ); 抗议; 拒绝接受; 抱反感
 objection	3	әb'dʒekʃәn	n. 异议, 反对, 不喜欢, 缺点, 缺陷, 妨碍, 拒绝之理由	[法] 异议, 反对, 抗议
 objectionable	6	әb'dʒekʃәnәbl	a. 会引起反对的, 令人讨厌的
 objectivate	10	әb'dʒektiveit,ɔb-	vt.使客观化
@@ -144,7 +144,7 @@ objective	2	әb'dʒektiv	n. 目的, 目标, 宗旨, 宾格, 实物	a. 客观的,
 objective case	2	əbˈdʒektiv keis	n. 宾格
 objective complement	4	əbˈdʒektiv ˈkɔmplimənt	n. 宾语补语
 objectively	6	әb'dʒektivli,ɔb-	adv. 客观地
-objectives	8	əbd'ʒektɪvz	n. 目标( objective的名词复数 ); [光学]（望远镜、显微镜、照相机及其他光学仪器上的）物镜; [语法学]1)。
+objectives	2	əbd'ʒektɪvz	n. 目标( objective的名词复数 ); [光学]（望远镜、显微镜、照相机及其他光学仪器上的）物镜; [语法学]1)。
 objectivism	9	әb'dʒektivizәm,ɔb-	n. 客观主义
 objectivist	10	əb'dʒektivist	n. 客观主义者
 objectivity	5	,ɔbdʒek'tivәti	n. 客观, 客观现实, 客观性	[经] 客观性
@@ -152,7 +152,7 @@ objectivize	10	әb'dʒektivaiz,ɔb-	vt.使客观化
 objectless	10	'ɒbdʒektlis	a. 无目的的, 无宗旨的
 objecto	10	əbd'ʒektəʊ	[拉]抗议，异议
 objector	6	әb'dʒektә	n. 反对者, 提出异议的人	[法] 反对者, 表示异议者
-objectors	10	əbˈdʒektəz	n. 反对者( objector的复数形式 )
+objectors	6	əbˈdʒektəz	n. 反对者( objector的复数形式 )	n. 反对者, 提出异议的人	[法] 反对者, 表示异议者
 objurgate	10	'ɒbdʒә:geit	vt. 痛骂, 训斥, 非难
 objurgated	10	'ɒbdʒəgeɪt	vt. 痛骂；训斥
 objurgating	10	'ɒbdʒəgeɪt	vt. 痛骂；训斥
@@ -165,32 +165,32 @@ oblation	9	әu'bleiʃәn	n. 向上帝的供奉, 祭献, (对宗教、慈善业�
 oblationer	10	ə'bleɪʃ(ə)n	n. 供物, 祭品；向上帝的供奉
 oblatory	10	'ɒblәtәri	a. 祭献的, 供奉物的
 obligate	6	'ɒbligeit	vt. 使负义务, 强使, 使感激, 施恩惠于	a. 有责任的, 必须的
-obligated	8	ˈɒblɪgeɪtɪd	a. 有义务的; 必须的; 有责任的	v. 使负有责任或义务（ obligate的过去式和过去分词 ）
-obligates	10	ˈɔblɪˌgeɪts	v. 使（在法律或道义上）负有责任或义务( obligate的第三人称单数 ); 对…施以恩惠
-obligating	10	ˈɔblɪˌgeɪtɪŋ	v. 使（在法律或道义上）负有责任或义务( obligate的现在分词 ); 对…施以恩惠
+obligated	6	ˈɒblɪgeɪtɪd	a. 有义务的; 必须的; 有责任的	v. 使负有责任或义务（ obligate的过去式和过去分词 ）
+obligates	6	ˈɔblɪˌgeɪts	v. 使（在法律或道义上）负有责任或义务( obligate的第三人称单数 ); 对…施以恩惠
+obligating	6	ˈɔblɪˌgeɪtɪŋ	v. 使（在法律或道义上）负有责任或义务( obligate的现在分词 ); 对…施以恩惠
 obligation	3	.ɒbli'geiʃәn	n. 义务, 责任, 约束, 契约, 恩惠, 债务	[经] 待付款, 债务, 义务
 obligato	10	,ɔbli'^ɑ:tәu	n. 助奏, 助唱	a. 不能省略的
 obligatory	6	ɒb'ligәtәri	a. 义务的, 必须的, 强制性的	[法] 有拘束的, 强制的, 必须的
 oblige	4	ә'blaidʒ	vt. 强制, 施恩惠于, 使感激	vi. 施恩惠, 帮忙
 obliged	3		a. 感激的；有责任的；必须的
 obligee	10	.ɒbli'dʒi:	n. 权利人, 债权人, 受惠人	[经] 债权人, 权利, 债主
-obliges	10	əˈblaidʒz	v. 迫使做( oblige的第三人称单数 ); 使负义务; 满足请求; 施惠
-obliging	7	ә'blaidʒiŋ	a. 乐于施惠的, 体贴的, 有礼貌的
+obliges	4	əˈblaidʒz	v. 迫使做( oblige的第三人称单数 ); 使负义务; 满足请求; 施惠
+obliging	4	ә'blaidʒiŋ	a. 乐于施惠的, 体贴的, 有礼貌的
 obligingly	7	ə'blaɪdʒɪŋlɪ	adv. 亲切地
 obligingness	10	әˊblaidʒiŋnis	n. 亲切;乐意助人
 obligor	10	.ɒbli'gɒ:	n. 义务人, 债务人	[经] 债务人, 义务人, 欠债者
 oblique	6	ә'bli:k	a. 斜的, 倾斜的, 间接的, 不光明正大的, 躲躲闪闪的	[医] 斜的
 obliqued	10	əʊˈbli:kt	v. 歪的( oblique的过去式和过去分词 ); 倾斜的; 拐弯抹角的; 间接的
 obliquely	7		adv. 斜, 倾斜, 间接, 不光明正大, 躲躲闪闪
-obliques	10	əʊˈbli:ks	n. 歪的( oblique的复数形式 ); 倾斜的; 拐弯抹角的; 间接的	v. 歪的( oblique的第三人称单数 ); 倾斜的; 拐弯抹角的; 间接的
+obliques	6	əʊˈbli:ks	n. 歪的( oblique的复数形式 ); 倾斜的; 拐弯抹角的; 间接的	v. 歪的( oblique的第三人称单数 ); 倾斜的; 拐弯抹角的; 间接的
 obliquing	10	əʊˈbli:kɪŋ	v. 歪的( oblique的现在分词 ); 倾斜的; 拐弯抹角的; 间接的
-obliquities	10	əˈblikwitiz	n. 倾斜度( obliquity的名词复数 )
+obliquities	9	əˈblikwitiz	n. 倾斜度( obliquity的名词复数 )
 obliquitous	10	ә'blikwitәs	a. 倾斜的, 转弯抹角的
 obliquity	9	ә'blikwәti	n. 倾斜, 精神错乱, 不坦率, 偏斜度	[医] 倾斜, 斜度
 obliterate	5	ә'blitәreit	vt. 擦去, 冲刷(掉), 消灭, 忘掉, 盖销(邮票等)	[法] 灭迹, 消灭, 涂抹
-obliterated	10	ə'blɪtəreɪtɪd	v. 除去( obliterate的过去式和过去分词 ); 涂去; 擦掉; 彻底破坏或毁灭
-obliterates	10	əˈblɪtəˌreɪts	v. 除去( obliterate的第三人称单数 ); 涂去; 擦掉; 彻底破坏或毁灭
-obliterating	10	əˈblɪtəˌreɪtɪŋ	v. 除去( obliterate的现在分词 ); 涂去; 擦掉; 彻底破坏或毁灭
+obliterated	5	ə'blɪtəreɪtɪd	v. 除去( obliterate的过去式和过去分词 ); 涂去; 擦掉; 彻底破坏或毁灭
+obliterates	5	əˈblɪtəˌreɪts	v. 除去( obliterate的第三人称单数 ); 涂去; 擦掉; 彻底破坏或毁灭
+obliterating	5	əˈblɪtəˌreɪtɪŋ	v. 除去( obliterate的现在分词 ); 涂去; 擦掉; 彻底破坏或毁灭
 obliteration	8	ә.blitә'reiʃәn	n. 抹消, 灭迹, 忘却	[医] 消灭, 消失, 闭塞(管腔)
 oblivescence	10	,ɔbli'vesәns	n. 遗忘(过程),健忘(过程)
 oblivion	6	ә'bliviәn	n. 遗忘, (头脑的)一片空白状, 湮没, 大赦, 赦免	[法] 忘却, 被忘却的事, 大赦
@@ -202,7 +202,7 @@ obliviscence	10	,ɔbli'visәns	n. 遗忘,遗忘倾向
 oblomov	10	ɔb'ləumɔv	n. 奥勃洛莫夫（俄国作家冈察洛夫的同名小说中的主人公, 一个昏庸懒惰的地主）
 oblomovism	10	ɔb'lәjmәvizәm	n. 奥勃洛莫夫作风,懒惰, 懒散
 oblong	7	'ɒblɒŋ	n. 长方形, 长椭圆形	a. 长方形的, 长椭圆形的
-oblongs	10	ˈɔbˌlɔ:ŋz	n. 长方形( oblong的复数形式 )
+oblongs	7	ˈɔbˌlɔ:ŋz	n. 长方形( oblong的复数形式 )	n. 长方形, 长椭圆形	a. 长方形的, 长椭圆形的
 oblongum	10	'ɒblɒŋɡʌm	纵室
 obloquy	9	'ɒblәkwi	n. 辱骂, 毁谤, 耻辱
 obmutescence	10	.ɒbmju:'tesns	n. 死不吭声	[医] 失音, 失声
@@ -213,7 +213,7 @@ obnoxiousness	10	əbnɒkʃəs'nəs	n. 讨厌, 可恶
 obnubilate	10	əb'nʌbɪleɪt	vt. 以云遮暗； 使模糊, 使糊涂
 obnubilation	10	ɔb,njubi'leiʃәn	云遮, 遮暗, 蒙蔽, [医]神志不清
 oboe	7	'әubәu	n. 双簧管
-oboes	10	ˈəʊbəʊz	n. 欧巴, 双簧管( oboe的复数形式 )
+oboes	7	ˈəʊbəʊz	n. 欧巴, 双簧管( oboe的复数形式 )	n. 双簧管
 oboist	9	'әubәuist	n. 双簧管吹奏者
 obol	10	'ɒbl	n. 奥波勒斯(古希腊银币)
 obole	10	'ɔbәjl	n. 奥波尔(中世纪法国的一种银币)
@@ -226,7 +226,7 @@ obruchevite	10	ɔ'bru:tʃe,vait	钇铀烧绿石
 obrute	10	'ɔbru:t	覆盖的, 埋藏的
 obscene	5	ɒb'si:n	a. 淫秽的, 猥亵的, 讨人厌的, 可憎的	[法] 猥亵的, 海洋的, 污秽的
 obscenely	8	əb'si:nli	adv. 下流地；淫秽地
-obscenities	10	ɔbˈsenɪti:z	n. 淫秽( obscenity的名词复数 ); 猥亵; 下流; 淫秽的词语或行为
+obscenities	6	ɔbˈsenɪti:z	n. 淫秽( obscenity的名词复数 ); 猥亵; 下流; 淫秽的词语或行为
 obscenity	6	ɒb'si:niti	n. 淫秽, 淫秽的语言(或行为、动作), 可憎的事	[法] 猥亵, 淫诲, 猥亵的言语或行动
 obscurant	10	әb'skjurәnt	n. 蒙昧主义者, 混淆的人
 obscurantic	10	,ɔbskju'ræntik	a. 蒙昧主义的
@@ -234,11 +234,11 @@ obscurantism	9	әb'skjurәntizm	n. 蒙昧主义, 文盲政策, 朦胧(风格)
 obscurantist	9	,ɔbskjjә'ræntist,әb'skjjәrәn-	a. 蒙昧主义的
 obscuration	10	.ɒbskjuә'reiʃәn	n. 遮蔽, 晦涩, 费解, 掩星
 obscure	4	әb'skjuә	a. 模糊的, 昏暗的, 难解的, 晦涩的, 偏僻的, 微贱的, 无名的	vt. 使变暗, 隐藏, 使变模糊, 使难解
-obscured	9		a. 遮蔽的；湮没的
+obscured	4		a. 遮蔽的；湮没的
 obscurely	8		adv. 费解地, 晦涩地；隐匿地
-obscurer	10	əbˈskjuəə	a. 不出名的( obscure的比较级 ); 不重要的; 费解的; 模糊不清的
-obscures	10	əbˈskjuəz	v. 使…模糊不清, 掩盖( obscure的第三人称单数 )
-obscuring	8	əbˈskjuərɪŋ	v. 使…模糊不清, 掩盖( obscure的现在分词 )
+obscurer	4	əbˈskjuəə	a. 不出名的( obscure的比较级 ); 不重要的; 费解的; 模糊不清的
+obscures	4	əbˈskjuəz	v. 使…模糊不清, 掩盖( obscure的第三人称单数 )
+obscuring	4	əbˈskjuərɪŋ	v. 使…模糊不清, 掩盖( obscure的现在分词 )
 obscurity	6	әb'skjuәriti	n. 阴暗, 朦胧, 晦涩, 费解, 身份低微
 obsecrate	10	'ɔbsikreit	v. 恳求
 obsecrated	10	'ɒbsɪkreɪt	vt. 恳求
@@ -255,7 +255,7 @@ observ	10	ɒb'zɜ:v	abbr. observation 观察; 观测; observatory 天文台; 气
 observable	6	әb'zә:vәbl	a. 可遵守的, 可庆祝的, 看得见的, 可辨别的, 观测得到的, 值得注意的, 显著的	n. 感觉到的事物, 现象
 observably	10	әb'zә:vәbli	adv. 显著地, 醒目地
 observance	6	әb'zә:vәns	n. 观察, 遵守, 仪式, 风俗习惯	[法] 遵守, 奉行, 惯例
-observances	10	əbˈzɜ:vənsiz	n. 遵守, 奉行, 庆祝( observance的复数形式 )
+observances	6	əbˈzɜ:vənsiz	n. 遵守, 奉行, 庆祝( observance的复数形式 )
 observant	7	әb'zә:vәnt	a. 严格遵守...的, 留心的, 当心的, 观察力敏锐的, 注意观察的	[法] 注意的, 留心的, 严格遵守的
 observantly	10	əb'zɜ:vəntlɪ	adv. 敏锐地
 observation	2	.ɒbzә:'veiʃәn	n. 观察, 注意, 观测, 观察力	[化] 观察
@@ -266,7 +266,7 @@ observation station	2	ˌɔbzə:ˈveiʃən ˈsteiʃən	观测站
 observation tower	3	ˌɔbzə:ˈveiʃən ˈtauə	瞭望塔
 observational	6	,ɔbzә'veiʃәnәl	a. 观察的, 观测的	[计] 观察的
 observationally	10	ɒbzә(ː)ˊveiʃәnli	adv. 根据观察
-observatories	10	əbˈzɜ:vəˌtɔ:ri:z	n. 天文台, 气象台( observatory的名词复数 )
+observatories	5	əbˈzɜ:vəˌtɔ:ri:z	n. 天文台, 气象台( observatory的名词复数 )
 observatory	5	әb'zә:vәtәri	n. 天文台, 气象台, 了望台
 observe	2	әb'zә:v	vt. 觉察到, 遵守, 注意到, 庆祝	vi. 注意, 评论
 observe a discipline	2		遵守纪律
@@ -274,20 +274,20 @@ observe a holiday	2		庆祝节日
 observe a rule	2		遵守规则
 observe discipline	2		遵守纪律
 observe on	2		评论
-observed	5		a. 观测的；观察的
+observed	2		a. 观测的；观察的
 observer	3	әb'zә:vә	n. 观察者, 遵守者, 观察员	[法] 观察者, 观察员, 监场员
-observers	10	əb'zɜ:vəz	n. 观察者( observer的复数形式 ); 遵守者; 观测者; 目击者
-observes	10	əbˈzə:vz	v. 观察, 研究( observe的第三人称单数 ); 遵守; （尤指为科学目的的）观察; 看到
-observing	10	әb'zә:viŋ	a. 注意观察的, 留心的, 观察力敏锐的
+observers	3	əb'zɜ:vəz	n. 观察者( observer的复数形式 ); 遵守者; 观测者; 目击者
+observes	2	əbˈzə:vz	v. 观察, 研究( observe的第三人称单数 ); 遵守; （尤指为科学目的的）观察; 看到
+observing	2	әb'zә:viŋ	a. 注意观察的, 留心的, 观察力敏锐的
 observingly	10	əbzɜ:'vɪŋlɪ	adv. 注意地
 obsess	6	әb'ses	vt. 迷住, 使困扰
 obsessed	4		a. 着迷的；无法摆脱的
-obsesses	10	əbˈsesiz	v. 时刻困扰( obsess的第三人称单数 ); 缠住; 使痴迷; 使迷恋
-obsessing	10	əbˈsesɪŋ	v. 时刻困扰( obsess的现在分词 ); 缠住; 使痴迷; 使迷恋
+obsesses	6	əbˈsesiz	v. 时刻困扰( obsess的第三人称单数 ); 缠住; 使痴迷; 使迷恋
+obsessing	6	əbˈsesɪŋ	v. 时刻困扰( obsess的现在分词 ); 缠住; 使痴迷; 使迷恋
 obsession	4	әb'seʃәn	n. 困扰, 困扰人的情绪	[医] 强迫观念
 obsessional	7	әb'seʃәnәl	摆脱不了的
 obsessionalism	10	əb'seʃənəlizəm	n. (对某种活动、思想等的)着魔，痴迷
-obsessions	10	əbˈseʃənz	n. 使人痴迷的人（或物）( obsession的复数形式 ); 着魔; 困扰
+obsessions	4	əbˈseʃənz	n. 使人痴迷的人（或物）( obsession的复数形式 ); 着魔; 困扰
 obsessive	5	әb'sesiv,ɔb-	a. 着迷的
 obsessively	7		adv. 过分地；着迷地, 着魔似地
 obsessiveness	9		n. 执念
@@ -307,12 +307,12 @@ obsoletism	10	'ɒbsәli:tizm	n. 废词, 已废的习俗, 废弃
 obstacle	3	'ɒbstәkl	n. 障碍, 妨害物, 阻碍
 obstacle course	3		障碍比赛的场地
 obstacle race	3		障碍赛跑
-obstacles	10	'ɒbstəklz	n. 障碍（物）( obstacle的复数形式 ); 障碍物; 绊脚石; 障碍栅栏
+obstacles	3	'ɒbstəklz	n. 障碍（物）( obstacle的复数形式 ); 障碍物; 绊脚石; 障碍栅栏
 obstet	10	ɒbs'tet	abbr. obstetric 产科（学）的; obstetrical 产科的; obstetrics 产科学; obstetr
 obstetric	8	ɒb'stetrik	a. 产科的, 分娩的	[医] 产科学的, 产科的
 obstetrical	8	ɔbs'tetrikәl	a. 产科的, 助产的
 obstetrician	7	.ɒbste'triʃәn	n. 产科医师	[医] 产科医师
-obstetricians	10	ˌɔbsteˈtriʃənz	n. 产科医师( obstetrician的复数形式 )
+obstetricians	7	ˌɔbsteˈtriʃənz	n. 产科医师( obstetrician的复数形式 )
 obstetrics	7	әb'stetriks	n. 产科学	[医] 产科学
 obstinacy	7	'ɒbstinәsi	n. 倔强, 顽固, 固执行为, (疼痛等)难治
 obstinate	7	'ɒbstinit	a. 倔强的, 顽固的, 不让步的
@@ -320,18 +320,18 @@ obstinately	7	'ɒbstɪnətlɪ	adv. 顽固地, 固执地
 obstinateness	10	'ɒbstɪnətnɪs	固执; 顽固; 执拗; 顽强
 obstreperous	8	әb'strepәrәs	a. 吵闹的, 喧嚣的, 骚乱的, 不守秩序的
 obstruct	5	әb'strʌkt	vt. 阻隔, 妨碍, 阻塞, 遮没	vi. 设障碍
-obstructed	9		a. 阻塞的；梗阻的, 不通的
+obstructed	5		a. 阻塞的；梗阻的, 不通的
 obstructer	10	əb'strʌktə	n. 障碍物；妨碍者
 obstruction	5	әb'strʌʃәn	n. 障碍, 妨碍, 闭塞物	[医] 梗阻, 不通
 obstruction of justice	5	əbˈstrʌkʃən ʌv ˈdʒʌstɪs	阻碍司法
 obstructionism	8	әb'strʌkʃәnizәm,ɔb-	n. 妨碍议程的手段,蓄意阻挠
 obstructionist	8	әb'strʌkʃә'nistik,ɔb-	[法] 妨碍会议议事者
-obstructions	10	əbst'rʌkʃnz	n. 障碍物( obstruction的复数形式 ); 阻碍物; 阻碍; 阻挠
+obstructions	5	əbst'rʌkʃnz	n. 障碍物( obstruction的复数形式 ); 阻碍物; 阻碍; 阻挠
 obstructive	6	әb'strʌktiv	a. 引起阻塞的, 阻碍的, 妨碍的	n. 妨碍物
 obstructively	10	əbst'rʌktɪvlɪ	adv. 妨碍地, 引起阻塞地
 obstructiveness	10	әbˊstrʌktivnis	n. 妨害;阻碍
 obstructor	10	әb'strʌktә	n. 妨害者, 妨碍物, 阻碍者	[法] 阻碍者, 妨害者, 阻碍物
-obstructs	10	əbˈstrʌkts	v. 阻塞( obstruct的第三人称单数 ); 堵塞; 阻碍; 阻止
+obstructs	5	əbˈstrʌkts	v. 阻塞( obstruct的第三人称单数 ); 堵塞; 阻碍; 阻止
 obstruent	10	'ɔbstruәnt	n. [罕][解](体内通道的)堵塞物(例如肾石), 止泻剂	a. [罕]闭塞的, 阻碍的
 obstupefy	10	әb'stju:pifai	vt.使愚钝
 obstupefying	10	əb'stju:pifai	vt. 使愚钝
@@ -339,8 +339,8 @@ obtain	1	әb'tein	vt. 获得, 达到	vi. 流行, 得到公认
 obtain a grant	2		得到资助
 obtain the floor	1		有发言权, 取得发言权
 obtainable	6	әb'teinәbl. ɔb-	a. 能得到的
-obtaining	9		[法] 获得, 得到
-obtains	10	əbˈteinz	v. 获得( obtain的第三人称单数 ); 买到; （规则、制度、习俗等）存在; 流行
+obtaining	1		[法] 获得, 得到
+obtains	1	əbˈteinz	v. 获得( obtain的第三人称单数 ); 买到; （规则、制度、习俗等）存在; 流行
 obtected	10	əb'tektɪd	a. 有角质外壳的, 有皮壳的
 obtend	10	əb'tend	对照
 obtest	10	әb'test	vt. 恳请, 反对, 祈求(上帝或神灵)作证	vi. 恳求, 抗议
@@ -348,9 +348,9 @@ obtestation	10	.ɒbtes'teiʃәn	n. 恳请, 庄严的确认	[法] 请求作证, �
 obtested	10	ɔbˈtestid	v. 恳求( obtest的过去式和过去分词 )
 obtesting	10	ɔbˈtestɪŋ	v. 恳求( obtest的现在分词 )
 obtrude	9	әb'tru:d	vt. 逼使, 强迫, 伸出	vi. 打扰, 强行闯入
-obtruded	10	ɔbˈtru:did	v. 强行向前, 强行, 强迫( obtrude的过去式和过去分词 )
-obtrudes	10	ɔbˈtru:dz	v. 强行向前, 强行, 强迫( obtrude的第三人称单数 )
-obtruding	10	ɔbˈtru:dɪŋ	v. 强行向前, 强行, 强迫( obtrude的现在分词 )
+obtruded	9	ɔbˈtru:did	v. 强行向前, 强行, 强迫( obtrude的过去式和过去分词 )
+obtrudes	9	ɔbˈtru:dz	v. 强行向前, 强行, 强迫( obtrude的第三人称单数 )
+obtruding	9	ɔbˈtru:dɪŋ	v. 强行向前, 强行, 强迫( obtrude的现在分词 )
 obtruncate	10	әb'trʌŋkeit	vt. 砍去头部
 obtrusion	10	әb'tru:ʒәn	n. 强迫接受, 强制, 强加的东西	[法] 闯入者, 强行提出, 强迫接受
 obtrusive	7	әb'tru:siv	a. 强迫人的, 冒失的, 莽撞的, 伸出的
@@ -375,9 +375,9 @@ obverse	8	'ɒbvә:s	n. (钱币、奖章等)正面, 主要的一面, 对立面	a.
 obversion	10	ɒb'vә:ʃәn	n. 转向, 形成对立
 obvert	10	әb'vә:t	vt. 将...之正面转向
 obviate	6	'ɒbvieit	vt. 除去, 排除, 使成为不必要, 避免
-obviated	10	ˈɔbvi:ˌeɪtid	v. 避免, 消除（贫困、不方便等）( obviate的过去式和过去分词 )
-obviates	10	ˈɔbvi:ˌeɪts	v. 避免, 消除（贫困、不方便等）( obviate的第三人称单数 )
-obviating	10	ˈɔbvi:ˌeɪtɪŋ	v. 避免, 消除（贫困、不方便等）( obviate的现在分词 )
+obviated	6	ˈɔbvi:ˌeɪtid	v. 避免, 消除（贫困、不方便等）( obviate的过去式和过去分词 )
+obviates	6	ˈɔbvi:ˌeɪts	v. 避免, 消除（贫困、不方便等）( obviate的第三人称单数 )
+obviating	6	ˈɔbvi:ˌeɪtɪŋ	v. 避免, 消除（贫困、不方便等）( obviate的现在分词 )
 obviation	10	.ɒbvi'eiʃәn	n. 除去, 避免
 obviative	10	ɔb'vieitiv	另指他, 第二个他(如：“他拿他的书”中的第二个“他”)
 obviosity	10	,ɔbvi'ɔsiti	n. 显然的事物(如话语、推断等)
@@ -399,7 +399,7 @@ occasionalism	10	ә'keiʒәnәlizәm,әj-	n. 偶因论
 occasionalist	10	ә'keiʒәnәlist,әj-	n. 偶因论者
 occasionality	10	ә,keiʒә'næliti	n. 偶然性, 非经常性
 occasionally	3	ә'keiʒәnli	adv. 有时候, 偶而
-occasions	10	əˈkeiʒənz	n. 机会( occasion的名词复数 ); 时刻; 原因; 需要
+occasions	2	əˈkeiʒənz	n. 机会( occasion的名词复数 ); 时刻; 原因; 需要
 occhleare	10	kɔkli'æri:	匙
 occident	10	'ɒksidәnt	n. 西方, 欧美, 西欧诸国, 西部
 occidental	7	.ɒksi'dentәl	n. 欧美人, 西方人	a. 欧美的, 西方的, 西方国家的
@@ -410,22 +410,22 @@ occipital	8	ɒk'sipitl	a. 枕部的, 枕骨的	n. 枕骨
 occiput	10	'ɒksipʌt	n. 枕部	[医] 枕[骨]部
 occiputs	10	ˈɔksipʌts	n. 后头部, 枕骨部( occiput的名词复数 )
 occlude	8	ә'klu:d	vt. 使闭塞, 隔断, 挡住	vi. 咬合
-occluded	9	əˈklu:did	v. 堵塞( occlude的过去式和过去分词 ); 阻隔; 吸收（气体）
+occluded	8	əˈklu:did	v. 堵塞( occlude的过去式和过去分词 ); 阻隔; 吸收（气体）
 occludent	10	ә'klu:dәnt	a. 咬合的	n. 咬合物, 关闭物
-occludes	10	əˈklu:dz	v. 堵塞( occlude的第三人称单数 ); 阻隔; 吸收（气体）
+occludes	8	əˈklu:dz	v. 堵塞( occlude的第三人称单数 ); 阻隔; 吸收（气体）
 occlusion	8	ә'klu:ʒәn	n. 闭塞, 咬合, 包藏	[化] 包藏
 occlusive	9	ә'klu:siv	a. 闭塞的, 咬合的, 闭塞音的	[医] Ж的, 咬合的, 闭塞的, 闭合的
 occlusor	10	ә'klu:zә	n. 闭肌
 occult	7	ә'kʌlt	a. 神秘的, 不可思议的, 超自然的	v. 掩蔽, 隐藏	n. 神秘之事, 神秘学
 occultation	7	.ɒkʌl'teiʃәn	n. 掩蔽, 遮掩, 掩星
-occulted	10	əˈkʌltid	v. 玄奥的( occult的过去式和过去分词 ); 神秘的; 隐秘的; 超自然的
-occulting	10	əˈkʌltɪŋ	v. 玄奥的( occult的现在分词 ); 神秘的; 隐秘的; 超自然的
+occulted	7	əˈkʌltid	v. 玄奥的( occult的过去式和过去分词 ); 神秘的; 隐秘的; 超自然的
+occulting	7	əˈkʌltɪŋ	v. 玄奥的( occult的现在分词 ); 神秘的; 隐秘的; 超自然的
 occultism	9	ә'kʌltizm	n. 神秘学
 occultist	9	'ɔkәltist,-kʌl-,ә'kʌl-	n. 神秘学者,术士
-occults	10	əˈkʌlts	v. 玄奥的( occult的第三人称单数 ); 神秘的; 隐秘的; 超自然的
+occults	7	əˈkʌlts	v. 玄奥的( occult的第三人称单数 ); 神秘的; 隐秘的; 超自然的
 occupancy	6	'ɒkjupәnsi	n. 占有, 居住, 占用	[法] 占据, 据有, 占用
 occupant	4	'ɒkjupәnt	n. 占有者, 居住者, 占用者
-occupants	8		n. 居住者；购买者；租赁人（occupant的复数）
+occupants	4		n. 居住者；购买者；租赁人（occupant的复数）
 occupation	3	.ɒkju'peiʃәn	n. 职业, 占有, 占有期, 占领, 占领军	[经] 占有, 占用, 职业
 occupation bridge	3		n. 专用桥梁
 occupational	4	.ɒkju'peiʃәnl	a. 职业的, 军事占领的	[医] 职业的
@@ -434,20 +434,20 @@ occupational therapist	4	ˌɔkjəˈpeɪʃənəl ˈθerəpɪst	职能治疗师
 occupational therapy	4	ˌɔkjəˈpeɪʃənəl ˈθerəpi	n. 职业治疗法
 occupationally	9		adv. 职业引起地
 occupationist	10	,ɔkjj'peiʃәnist	n. 军事占领者	[法] 军事占领者
-occupations	10	ˌɒkjʊ'peɪʃnz	n. 占领( occupation的复数形式 ); 消遣; （土地、房屋、建筑等的）使用; 工作
-occupied	5		a. 已占用的；使用中的；无空闲的
+occupations	3	ˌɒkjʊ'peɪʃnz	n. 占领( occupation的复数形式 ); 消遣; （土地、房屋、建筑等的）使用; 工作
+occupied	2		a. 已占用的；使用中的；无空闲的
 occupier	5	'ɔkjjpaiә(r)	n. 占用者, 居住者, 军事占领者	[法] 占用者, 居住者, 军事占领者
-occupiers	10	'ɒkjʊpaɪəz	n. 占有者, 占用者, 居住人( occupier的复数形式 )
-occupies	10	ˈɔkjupaiz	v. 占领( occupy的第三人称单数 ); 使用; 使从事; 任职
+occupiers	5	'ɒkjʊpaɪəz	n. 占有者, 占用者, 居住人( occupier的复数形式 )
+occupies	2	ˈɔkjupaiz	v. 占领( occupy的第三人称单数 ); 使用; 使从事; 任职
 occupy	2	'ɒkjupai	vt. 占领, 占(时间、空间等), 住进, 担任, 使从事, 使全神贯注	[法] 占领, 占据, 占有
 occupy oneself with	5		忙于…;专注于…
-occupying	7	ˈɔkjupaiŋ	v. 占领( occupy的现在分词 ); 使用; 使从事; 任职
+occupying	2	ˈɔkjupaiŋ	v. 占领( occupy的现在分词 ); 使用; 使从事; 任职
 occur	1	ә'kә:	vi. 发生, 被想到, 存在
 occured	10	əˈkɜ:(r)d	v. 发生（ occur的过去式和过去分词 ）; 被想起; 被发现; （尤指基督教节日与别的节日）适逢同日
 occurrence	4	ә'kʌrәns	n. 发生, 事件, 出现	[医] 发生
-occurrences	10	ə'kʌrənsɪz	n. 发生( occurrence的复数形式 ); 出现; 事件; 发生的事
+occurrences	4	ə'kʌrənsɪz	n. 发生( occurrence的复数形式 ); 出现; 事件; 发生的事
 occurrent	10	ә'kʌrәnt	a. 正在发生的, 偶然发生的
-occurring	9	ә'kә:riŋ	n. 事件；事故；事变
+occurring	1	ә'kә:riŋ	n. 事件；事故；事变
 ocean	2	'әuʃәn	n. 海洋, 广阔, 许多, 一大片	[法] 海洋, 海
 ocean bottom	2	ˈəuʃən ˈbɔtəm	洋底
 ocean current	2	ˈəuʃən ˈkʌrənt	海流，洋流
@@ -466,7 +466,7 @@ oceanfront	8	'әjʃәnfrʌnt	n. 海滨
 oceangoing	10	'әuʃәngәuiŋ	a. 远洋航行的, 海上旅行的
 oceania	9	.әuʃi'æniә	n. 大洋洲
 oceanic	6	.әuʃi'ænik	a. 海洋的, 产于海洋的, 在海洋中生活的, 广阔的
-oceanics	10	.әuʃi'æniks	n. 海洋学
+oceanics	6	.әuʃi'æniks	n. 海洋学
 oceanographer	8	.әuʃiә'nɒgrәfә	n. 海洋学家
 oceanographic	7	,әjʃiәnәj'^ræfik	a. 海洋学
 oceanographical	10	əʊʃjənəʊɡ'ræfɪkəl	a. 海洋学的, 有关海洋学的
@@ -515,7 +515,7 @@ octadiene	10	,ɔktә'daii:n	辛二烯
 octagon	8	'ɒktәgɒn	n. 八边形, 八角形
 octagonal	7	ɒk'tægәnәl	a. 八边形的, 八角形的
 octagonally	10	ɒkˊtægәnli	adv. 八角形地;八边形地
-octagons	10	'ɒktəɡənz	n. <几>八边形, 八角形( octagon的复数形式 )
+octagons	8	'ɒktəɡənz	n. <几>八边形, 八角形( octagon的复数形式 )
 octahedra	10	,ɔktә'hedrә,-'hi:-	octahedron 的复数
 octahedral	10	.ɒktә'hi:drәl	a. 八面的, 八面体的
 octahedron	10	.ɒktә'hi:drәn	n. 八面体
@@ -532,7 +532,7 @@ octarchy	10	'ɔktɑ:ki	八人执政
 octaroon	10	,ɔktә'ru:n	n. 黑人血统有八分之一的混血儿
 octastyle	10	'ɔktәstail	n. 八柱式建筑	a. 八柱式的
 octave	6	'ɔkteiv, -tiv	n. 八音度, 低八度音, 高八度音	[电] 八音度
-octaves	10	'ɒktɪvz	n. <音>八度音( octave的复数形式 ); 八度音阶; 高八度音; 八度和音
+octaves	6	'ɒktɪvz	n. <音>八度音( octave的复数形式 ); 八度音阶; 高八度音; 八度和音
 octavia	8	ɔk'teiviә	n. 奥克塔维亚（女子名）
 octavian	10	ɔk'teiviən	n. 屋大维（即Augustus）
 octaving	10	'ɒktɪv	n. 【音乐】；八度	adj. 【音乐】高八度音的；发出高八度音的；(诗)八行的，(尤指意大利式)十四行诗的前八行的
@@ -553,7 +553,7 @@ octodecillion	10	ɒktəʊde'sɪljən	n. & adj. （英、德）10#1#0#8（的）�
 octodecimo	10	.ɒktәu'desimәu	n. 十八开纸, 十八开
 octofollin	10	,ɔktәu'fɔlin	辛叶素, 异辛雌酚
 octogenarian	8	.ɒktәudʒә'nєәriәn	a. 80岁到90岁(的人)的	n. 80岁到90岁的人
-octogenarians	10	ˌɔktədʒəˈneəri:ənz	n. 80到89岁的人( octogenarian的复数形式 )
+octogenarians	8	ˌɔktədʒəˈneəri:ənz	n. 80到89岁的人( octogenarian的复数形式 )
 octonal	10	'ɒktәnl	a. 八进制的
 octonarian	10	.ɒktә'nєәriәn	a. 八音步诗的	n. 八音步诗
 octonarius	10	,ɔktә'neәriәs	n. 八音步诗
@@ -607,12 +607,12 @@ odd-looking	10	'ɒdl'ʊkɪŋ	adj. 相貌奇特的；外表怪异的；奇形怪�
 odd-numbered	10	'ɒdn'ʌmbəd	adj. 奇数的，单数的
 odd-pinnate	10	'ɒdp'ɪneɪt	奇数羽状的
 oddball	7	'ɒdbɒ:l	a. 古怪的, 奇怪的	n. 古怪的人
-oddballs	10	ˈɔdbɔ:lz	n. 古怪的人( oddball的复数形式 )
+oddballs	7	ˈɔdbɔ:lz	n. 古怪的人( oddball的复数形式 )	a. 古怪的, 奇怪的	n. 古怪的人
 odder	8	ɔdə	a. 奇怪的( odd的比较级 ); 临时的; 奇数的; 不固定的
 oddfish	10	'ɔdfiʃ	n. <口>古怪的人,怪人
 oddie	9		n. (Oddie)人名；(英)奥迪
 oddish	10	'ɒdiʃ	a. 有点怪的
-oddities	10	ˈɔdɪti:z	n. 奇特( oddity的名词复数 ); 古怪; 怪人; 怪事
+oddities	6	ˈɔdɪti:z	n. 奇特( oddity的名词复数 ); 古怪; 怪人; 怪事
 oddity	6	'ɒditi	n. 奇异, 奇特, 怪人, 怪事, 怪僻
 oddly	4	'ɒdli	adv. 奇怪地
 oddly enough	4		说来也奇怪
@@ -669,18 +669,18 @@ odorless	8	'әudәlis	a. 无嗅的, 没有气味的
 odorous	8	'әudәrәs	a. 芬芳的, 臭的, 有气味的
 odorously	10	ˊoudәrәsli	adv. 芬芳地
 odorousness	10	'əʊdərəsnəs	气味浓度
-odors	10	ˈəudəz	n. 气味, 名声( odor的复数形式 )
+odors	4	ˈəudəz	n. 气味, 名声( odor的复数形式 )	n. 气味, 香味, 名声, 意味	[医] 气味
 odour	4	'әudә	n. 气味, 臭气, 香气, 味道, 迹象, 名誉, 声誉	[医] 气味
 odourless	8	'әjdәlis	[化] 无气味的
-odours	10	ˈəudəz	n. 气味, 臭气( odour的复数形式 )
+odours	4	ˈəudəz	n. 气味, 臭气( odour的复数形式 )	n. 气味, 臭气, 香气, 味道, 迹象, 名誉, 声誉	[医] 气味
 odovacar	10	,әjdәj'veikә(r)	奥多维克(即Odoacer)
-ods	10	ˈəʊˈdi:z	abbr. oxide dispersion strengthened 氧化物散布强化
+ods	9	ˈəʊˈdi:z	abbr. oxide dispersion strengthened 氧化物散布强化
 odyl	10	'ɔdil	n. 自然力, OD 过量毒品
 odynometer	10	ɔdi'nɔmitә	痛觉计
 odynophagia	9		[医] 吞咽痛
 odysseus	9	ә'disju:s	n. 奥德修斯（荷马史诗《奥德赛》中的主人公； 曾指挥特洛伊战争, 献木马计, 使希腊获胜）
 odyssey	6	'ɒdisi	n. 奥德赛(古希腊史诗)
-odysseys	10	ˈɔdɪsi:z	n. 长途的冒险行程( odyssey的复数形式 )
+odysseys	6	ˈɔdɪsi:z	n. 长途的冒险行程( odyssey的复数形式 )
 ]=])
 B("oe", [=[
 oe	8		abbr. （常印在账单上）遗漏不在此限（omissions excepted）；古英语（Old English）
@@ -776,7 +776,7 @@ of kin	4		近亲的
 of late	1		最近
 of little amount	1		不重要,无足轻重
 of little value	1		价值不高
-of long standing	3		长期的,悠久的
+of long standing	1		长期的,悠久的
 of moment	1	ɔv ˈməumənt	a. 重要的, 有意义的
 of name	1		有名的
 of necessity	3		必然地
@@ -931,23 +931,23 @@ offcut	9	ˈɒfkʌt	n. （木材等的）斜料, 纸边; 边角料
 offenbach	9	'ɔ:fәnbɑ:k	n. 奥芬巴赫（德意志联邦共和国中部城市）
 offence	2	ә'fens	n. 犯罪, 冒犯, 违反, 罪过, 过错, 攻击	[法] 犯法, 罪过, 过错
 offenceful	10	ә'fensfjl	a. 有罪的
-offences	10	ə'fensɪz	n. 犯规( offence的复数形式 ); 违法行为; 罪行; 冒犯
+offences	2	ə'fensɪz	n. 犯规( offence的复数形式 ); 违法行为; 罪行; 冒犯
 offend	4	ә'fend	v. 犯罪, 冒犯, 违反, 进攻
 offend against	4		违犯, 犯罪
-offended	8		a. 不舒服, 生气
+offended	4		a. 不舒服, 生气
 offendedly	10	ә'fendidli	adv. 生气地
 offender	3	ә'fendә	n. 罪犯, 无礼的人, 得罪人的人
-offenders	10	əˈfendəz	n. 冒犯者( offender的复数形式 ); 犯规者; 罪犯; 妨害…的人（或事物）
-offending	5	ә'fendiŋ	a. 不愉快的；厌恶的
-offends	10	əˈfendz	v. 触怒( offend的第三人称单数 ); 得罪; 冒犯; 使反感令人不适
+offenders	3	əˈfendəz	n. 冒犯者( offender的复数形式 ); 犯规者; 罪犯; 妨害…的人（或事物）
+offending	4	ә'fendiŋ	a. 不愉快的；厌恶的
+offends	4	əˈfendz	v. 触怒( offend的第三人称单数 ); 得罪; 冒犯; 使反感令人不适
 offense	3	ә'fens	n. 犯罪, 伤感情, 攻击
 offenseful	10	ә'fensfjl	a. <美>=offenceful
 offenseless	10	ә'fenslis	a. 不得罪人的, 无攻击力的
-offenses	10	əˈfensiz	n. 进攻( offense的复数形式 ); （球队的）前锋; 进攻方法; 攻势
+offenses	3	əˈfensiz	n. 进攻( offense的复数形式 ); （球队的）前锋; 进攻方法; 攻势
 offensive	3	ә'fensiv	a. 令人不快的, 侮辱的, 攻击性的	[法] 攻击的, 进攻的, 冒犯的
 offensively	7		adv. 冒犯地；讨厌地
 offensiveness	9	ə'fensivnis	n. 冒犯；令人讨厌；进攻
-offensives	10	ə'fensɪvz	n. 进攻, 攻势( offensive的复数形式 )
+offensives	3	ə'fensɪvz	n. 进攻, 攻势( offensive的复数形式 )
 offer	1	'ɒfә	n. 给予(物), 出价, 提议, 意图, 报价	vt. 提供, 出价, 奉献, 试图, 使出现, 演出	vi. 出现, 献祭, 提议, 求婚
 offer a degree	1		授学位
 offer a pray	3		做祷告,祈祷
@@ -959,8 +959,8 @@ offer oneself	5		自我推荐,自告奋勇
 offer opposition to	2		反对,反抗…
 offer resistance to	3		抵抗,抗拒…
 offer up	1	ˈɔfə ʌp	献上
-offered	7		v. 提供, 提议；奉献（offer过去时态）
-offering	3	'ɒfәriŋ	n. 提供, 奉献物, 牲礼, 上市的股票(或证券等)	[经] 出售物
+offered	1		v. 提供, 提议；奉献（offer过去时态）
+offering	1	'ɒfәriŋ	n. 提供, 奉献物, 牲礼, 上市的股票(或证券等)	[经] 出售物
 offeror	6		[经] 报价(盘)人
 offertory	9	'ɒfәtәri	n. 奉献仪式, 捐款, 奉献曲
 offhand	7	'ɒf'hænd	a. 即时的, 即席的, 无准备的, 随便的, 简慢的, 不友好的	adv. 即时地, 即席地, 随便地
@@ -980,7 +980,7 @@ office worker	1		上班族
 office-bearer	10	'ɔfis,beәrә(r),'ɔ:-	n. 官员	[经] 公务员, 机员
 office-worker	10	'ɔfɪs,wɝkɚ	n. (工商企业中的)职员, 办事员
 officeholder	7	'ɔfis,hәjldә(r),'ɔ:-	n. 官员
-officeholders	10	'ɒfɪshəʊldəz	n. 官员( officeholder的复数形式 )
+officeholders	7	'ɒfɪshəʊldəz	n. 官员( officeholder的复数形式 )
 officer	1	'ɒfisә	n. 军官, 主管, 官员, 公务员	vt. 指挥
 official	1	ә'fiʃәl	n. 官员, 公务员, 职员	a. 公务的, 官方的, 正式的
 official family	1		全体阁僚
@@ -994,13 +994,13 @@ officialism	10	ә'fiʃәlizm	n. 机关制度, 官僚主义, 文牍主义	[法] �
 officialize	10	ә'fiʃәlaiz	vt. 使官方化, 使成为正式, 置于政府机关管辖下
 officialized	10	ə'fɪʃəlaɪz	vt. 使官方化；使成为正式；置在政府机关管辖下
 officially	3	ә'fiʃәli	adv. 作为公务员, 职务上, 官方地
-officials	10	ə'fɪʃls	n. 行政官员( official的复数形式 )
+officials	1	ə'fɪʃls	n. 行政官员( official的复数形式 )	n. 官员, 公务员, 职员	a. 公务的, 官方的, 正式的
 officiant	9	ә'fiʃiәnt	n. 宗教仪式的司仪
 officiary	10	ә'fiʃiәri	n. (pl. -aries)官员团, 与职务有关的, 由任职而得来的
 officiate	7	ә'fiʃieit	vt. 执行, 司仪, 担任(体育比赛)裁判	vi. 主持宗教仪式, 行使职务
-officiated	10	əˈfɪʃi:ˌeɪtid	v. 行使（职务）( officiate的过去式和过去分词 ); 主持（宗教仪式）
-officiates	10	əˈfɪʃi:ˌeɪts	v. 行使（职务）( officiate的第三人称单数 ); 主持（宗教仪式）
-officiating	8	əˈfɪʃi:ˌeɪtɪŋ	v. 行使（职务）( officiate的现在分词 ); 主持（宗教仪式）
+officiated	7	əˈfɪʃi:ˌeɪtid	v. 行使（职务）( officiate的过去式和过去分词 ); 主持（宗教仪式）
+officiates	7	əˈfɪʃi:ˌeɪts	v. 行使（职务）( officiate的第三人称单数 ); 主持（宗教仪式）
+officiating	7	əˈfɪʃi:ˌeɪtɪŋ	v. 行使（职务）( officiate的现在分词 ); 主持（宗教仪式）
 officina	10	ɔ'fisinә	药房
 officinal	10	ɒ'fisinl	a. 药房常备有售的, 药用的, 药典许可的	n. 成药, 药用植物
 officinale	9		铁皮石斛（植物名）
@@ -1011,9 +1011,9 @@ offish	8	'ɒ:fiʃ	a. 不亲热的, 冷漠的, 疏远的, 健康较差的
 offlet	10	'ɒ:flit	n. 放水管
 offline	5		[计] 挂线, 脱机
 offload	7	'ɔflәjd, ɔf'lәjd; (?@) 'ɔ:flәjd	v. 卸下, 卸货
-offloaded	10	ˈɔfləudid	v. 卸下, 卸货( offload的过去式和过去分词 )
-offloading	10	ˈɔfləudɪŋ	v. 卸下, 卸货( offload的现在分词 )
-offloads	10	ˈɔfləudz	v. 卸下, 卸货( offload的第三人称单数 )
+offloaded	7	ˈɔfləudid	v. 卸下, 卸货( offload的过去式和过去分词 )
+offloading	7	ˈɔfləudɪŋ	v. 卸下, 卸货( offload的现在分词 )
+offloads	7	ˈɔfləudz	v. 卸下, 卸货( offload的第三人称单数 )
 offprint	10	'ɒ:fprint	n. 选刊, 单独重刊	vt. 印成单行本
 offput	10	'ɔfpjt,'ɔ:-	vt.<英口>使困窘, 使气恼,使倒胃口
 offramp	10	'ɔfræmp,'ɔ:-	n. (主要公路或高速公路上的)驶出坡道,驶出匝道
@@ -1023,15 +1023,15 @@ offscreen	7	u:fsk'ri:n	a. 画面以外的, 实际生活中的	adv. 在电影摄�
 offseason	5	ɔ:f'si:zn	n. 淡季
 offset	4	'ɒ:fset	n. 抵消, 把...并列, 旁系, 支管, 用胶印法印	vt. 弥补, 抵消, 胶印	vi. 装支管	n. 偏移量
 offset printing	4	ˈɔfset ˈprɪntɪŋ	橡皮版印刷，胶印; 胶版印刷
-offsets	10	ˈɔfsets	n. 开端( offset的名词复数 ); 出发	v. 抵消( offset的第三人称单数 ); 补偿; （为了比较的目的而）把…并列（或并置）; 为（管道等）装支管
-offsetting	8	'ɔ:f,setiŋ	n. 位移；位移指线路；斜率, 不均匀性
+offsets	4	ˈɔfsets	n. 开端( offset的名词复数 ); 出发	v. 抵消( offset的第三人称单数 ); 补偿; （为了比较的目的而）把…并列（或并置）; 为（管道等）装支管
+offsetting	4	'ɔ:f,setiŋ	n. 位移；位移指线路；斜率, 不均匀性
 offshoot	6	'ɒ:fʃu:t	n. 分支, 旁系, 衍生事物
-offshoots	10	ˈɔ:fˌʃu:ts	n. 枝条, 枝杈( offshoot的复数形式 )
+offshoots	6	ˈɔ:fˌʃu:ts	n. 枝条, 枝杈( offshoot的复数形式 )
 offshore	5	ɒ:f'ʃɒ:	a. 海面的, 吹向海面的, 近海的	adv. 向海面
 offshoring	10	ˌɒfˈʃɔ:rɪŋ	离岸外包
 offside	7	'ɒ:f'said	n. 外侧, 越位
 offsider	10	ɒfˈsaɪdə(r)	n. 伙伴, 助手, 帮手; 支持者, 拥护者, 追随者
-offsides	10	ɒf'saɪd	n. 越位	a. 越位的	adv. 越位地
+offsides	7	ɒf'saɪd	n. 越位	a. 越位的	adv. 越位地
 offskip	10	əfs'kɪp	风景画中的远处
 offspeed	10	'ɔf'spi:d,'ɔ:-	a. 比正常(或预料)速度慢的
 offspring	4	'ɒ:fspriŋ	n. 子孙, 后代, 产物	[法] 后辈, 子孙, 后裔
@@ -1065,14 +1065,14 @@ ogilvy	8		n. 奥美（美国著名传媒集团, 旗下拥有奥美广告、奥�
 ogival	10	әu'dʒaivl	a. 有尖顶拱的
 ogive	10	'әudʒaiv	n. 尖顶拱	[医] S形曲线
 ogle	7	'әugl	n. 眉目传情	vt. 挑逗地注视	vi. 做媚眼
-ogled	10	ˈəʊgəld	v. （向…）抛媚眼, 送秋波( ogle的过去式和过去分词 )
+ogled	7	ˈəʊgəld	v. （向…）抛媚眼, 送秋波( ogle的过去式和过去分词 )
 ogler	9		n. ogle的变形
-ogles	10	ˈəʊgəlz	v. （向…）抛媚眼, 送秋波( ogle的第三人称单数 )
+ogles	7	ˈəʊgəlz	v. （向…）抛媚眼, 送秋波( ogle的第三人称单数 )
 oglethorpe	8	'әu^lθɔ:p	奥格尔索普(姓氏)
-ogling	10	ˈəʊgəlɪŋ	v. （向…）抛媚眼, 送秋波( ogle的现在分词 )
+ogling	7	ˈəʊgəlɪŋ	v. （向…）抛媚眼, 送秋波( ogle的现在分词 )
 ogre	7	'әugә	n. 食人魔鬼, 怪物, 象鬼的人, 可怕的东西
 ogreish	10	'әugәriʃ	a. 鬼似的, 妖魔似的
-ogres	10	ˈəʊgəz	n. 吃人巨妖( ogre的复数形式 ); 极可怕的人; 女妖魔
+ogres	7	ˈəʊgəz	n. 吃人巨妖( ogre的复数形式 ); 极可怕的人; 女妖魔
 ogress	10	'әugris	n. 食人女妖
 ogrish	10	'әj^riʃ	a. 魔鬼似的, 恐怖的
 ogy	10	əd'ʒɪ	农业气象学
@@ -1087,7 +1087,7 @@ ohmal	10	'әumәl	欧姆铜合金
 ohmer	10	'әumә	欧姆表, 欧姆计
 ohmic	10	'әumik	a. 欧姆的, 以欧姆测定的, 电阻性的
 ohmmeter	10	'әummi:tә	n. 欧姆计, 电阻表	[化] 欧姆计
-ohms	10	əʊmz	n. <电>欧姆（电阻单位）( ohm的复数形式 ); 欧姆定律
+ohms	8	əʊmz	n. <电>欧姆（电阻单位）( ohm的复数形式 ); 欧姆定律
 oho	9	әu'hәu	interj. (表示惊讶、喜悦、嘲弄)哦嗬, 啊哈
 ohone	10	әj'hәjn	int. <苏格兰><爱尔兰>[表示遗憾、哀伤或感叹]唉, 哎呀
 ohp	8		abbr. overhead projection 高架发射
@@ -1114,9 +1114,9 @@ oil palm	3	ɔil pɑ:m	油椰子
 oil price	1		油价
 oil slick	5	ɔil slik	n. 浮油; 漂浮在水面上的油膜
 oil tanker	5		油轮	[经] 油轮, 油罐车, 加油非机
-oil the works	2		给机器加油, 使用手段使事情顺利
+oil the works	1		给机器加油, 使用手段使事情顺利
 oil well	1	ɔil wel	n. 油井
-oil wells	4		油井
+oil wells	1		油井
 oil-absorbing	10	'ɔɪləbs'ɔ:bɪŋ	吸油的
 oil-based	10	'ɔɪlb'eɪst	adj. 油基的
 oil-bearing	10	'ɔil,beәriŋ	a. 含有石油的
@@ -1136,24 +1136,24 @@ oilcans	10	'ɒɪlkæn	n. 油壶, 油罐
 oilcloth	8	'ɒilklɒθ	n. 油布, 油地毡
 oilcup	10	'ɔilkʌp	n. (用以灌注润滑油的)油杯
 oildag	10	'ɔil,dæ^	石墨润滑剂, 胶体石墨
-oiled	7	ɒild	a. 涂油的, 用油防水的, 浸油的	[机] 涂油的, 擦油
+oiled	1	ɒild	a. 涂油的, 用油防水的, 浸油的	[机] 涂油的, 擦油
 oiler	8	'ɒilә	n. 油商, 加油工, 涂油者, 注油壶	[化] 加油器; 加油者
 oilery	10	'ɔɪlərɪ	油库
 oilfield	8	ˈɔɪlfi:ld	n. 油田
-oilfields	10	ˈɔilfi:ldz	n. 油田( oilfield的复数形式 )
+oilfields	8	ˈɔilfi:ldz	n. 油田( oilfield的复数形式 )	n. 油田
 oilhole	10	'ɔilhәjl	n. 油孔
-oilier	10	ˈɔɪli:ə	a. 涂有油的( oily的比较级 ); 油腻的; 过于奉承的; 油滑的
+oilier	6	ˈɔɪli:ə	a. 涂有油的( oily的比较级 ); 油腻的; 过于奉承的; 油滑的
 oilily	10	'ɒilili	adv. 油似地, 光滑地, 马屁十足地
 oiliness	9	'ɒilinis	n. 油质, 滑溜, 圆滑, 浸油
 oillet	10	'ɔɪlɪt	孔眼, 视孔
 oilman	8	'ɒilmәn	n. 石油工人, 石油商
-oilmen	10	'ɒɪlmən	n. 石油商；石油工人
+oilmen	8	'ɒɪlmən	n. 石油商；石油工人
 oilnut	10	'ɔilnʌt	n. 油用坚果(如花生、蓖麻籽等)；产油用坚果植物
 oilpaper	10	'ɒilpeipә	n. 油纸, 桐油纸
 oilseed	8	'ɔilsi:d	[经] 油籽
-oilseeds	10	'ɔɪlsi:dz	油籽
+oilseeds	8	'ɔɪlsi:dz	油籽
 oilskin	8	'ɔilskin	n. 油布, 油布雨衣
-oilskins	10	'ɔɪlskɪnz	n. （一套）油布衣裤
+oilskins	8	'ɔɪlskɪnz	n. （一套）油布衣裤
 oilstone	10	'ɒilstәun	n. 油磨刀石	[机] 油磨石
 oilstove	10	'ɔilstәjv	n. 煤油炉, 石油炉
 oily	6	'ɒili	a. 油的, 油滑的, 油嘴的	[化] 油的; 含油的; 油性的; 油质的; 多油的; 油腻的; 油滑的
@@ -1163,7 +1163,7 @@ oinking	10	ɔiŋkɪŋ	v. <美>（猪的）呼噜声( oink的现在分词 )
 oinks	10	ɔiŋks	v. <美>（猪的）呼噜声( oink的第三人称单数 )
 oinochoe	10	ɔi'nɔkәji:	n. (古希腊和古罗马的)陶酒坛(具有弧状把手和圆形或三叶状嘴)
 ointment	7	'ɒintmәnt	n. 软膏, 油膏	[化] 软膏; 药膏
-ointments	10	ˈɔɪntmənts	n. 软膏( ointment的复数形式 ); 扫兴的人; 煞风景的事物; 药膏
+ointments	7	ˈɔɪntmənts	n. 软膏( ointment的复数形式 ); 扫兴的人; 煞风景的事物; 药膏
 ]=])
 B("oj", [=[
 oj	10	'әjdʒei	abbr. 橙汁（Orange Juice）
@@ -1177,9 +1177,9 @@ okamoto	10	'okʌmoto	冈本株式会社
 okapi	8	әu'kɑ:pi	n. [动]霍加皮(产于非洲东部)
 okay	1	әj'kei	a. 好, 可以, 行, 对, 好吗, 很好	adv. 好, 可以, 行, 对, 好吗, 很好	n. 同意, 签认, 批准, 认可	vt. 同意, 签认, 批准, 认可
 okayama	10	'ɔkɑ:'jɑ:mɑ:	n. 日本冈山
-okayed	10	ˌəuˈkeid	v. 同意, 认可( okay的过去式和过去分词 )
-okaying	10	ˌəuˈkeiŋ	v. 同意, 认可( okay的现在分词 )
-okays	10	ˌəuˈkeiz	v. 同意, 认可( okay的第三人称单数 )
+okayed	1	ˌəuˈkeid	v. 同意, 认可( okay的过去式和过去分词 )
+okaying	1	ˌəuˈkeiŋ	v. 同意, 认可( okay的现在分词 )	a. 好, 可以, 行, 对, 好吗, 很好	adv. 好, 可以, 行, 对, 好吗, 很好	n. 同意, 签认, 批准, 认可
+okays	1	ˌəuˈkeiz	v. 同意, 认可( okay的第三人称单数 )	a. 好, 可以, 行, 对, 好吗, 很好	adv. 好, 可以, 行, 对, 好吗, 很好	n. 同意, 签认, 批准, 认可
 okazaki	10	'ɔ:ka:'za:ki:	n. 冈崎（日本本州岛中南部城市）
 oke	9	әuk	a. 好的, 没问题的
 okeh	10	'әj'kei,,әj'kei	n. 认可, 赞同	a. 好的
@@ -1221,7 +1221,7 @@ old dear	3		老太太；老婆婆
 old dragon	4		撒旦, 魔鬼
 old english	2		古英语（略作OE）；黑体铅字
 old faithful	4		老忠实泉（位于黄石公园）
-old fashioned	7		古典鸡尾酒
+old fashioned	2		古典鸡尾酒
 old flame	3	əuld fleim	旧情人
 old folk	2		老人
 old folk remedy	3		民间秘方
@@ -1243,9 +1243,9 @@ old money	1	əuld ˈmʌni	原有资金
 old nick	3		撒旦, 妖魔
 old order	1		旧秩序
 old persian	4		（公元前六世纪至五世纪的）古波斯语；古西伊朗语（等于OPers）
-old rose	3	əuld rəuz	略带紫或灰的玫瑰色
+old rose	1	əuld rəuz	略带紫或灰的玫瑰色
 old salt	2		老水手,经验丰富的水手
-old saying	4		老话,名言,格言,谚语
+old saying	1		老话,名言,格言,谚语
 old school	1		守旧派
 old school tie	2	əuld sku:l tai	n. 母校领带，校友间的互助之情
 old scratch	4		魔鬼, 撒旦
@@ -1256,7 +1256,7 @@ old sport	1		老朋友,老伙计
 old style	1		西洋旧历, 儒略历
 old testament	4		基督教的《旧约全书》
 old thing	1		老朋友,老伙计,老兄
-old times	5	əuld taɪmz	旧时
+old times	1	əuld taɪmz	旧时
 old wife	1		老妇人,长舌妇
 old witch grass	4	əuld witʃ ɡrɑ:s	毛线稷
 old woman	1	əuld ˈwumən	n. 妻子; 母亲; 挑剔而胆小的人; 婆婆妈妈的人
@@ -1271,13 +1271,13 @@ old-timey	10	'әjld'taimi	a. (=old-time)<口>旧时的,过去的,古色古香的
 olde	8	əʊld	a. （用于地名或广告）古的, 老的
 olden	8	әuldn	a. 古时的, 从前的	vt. 使衰老	vi. 变老
 oldenburg	9	'əuldənbə:ɡ; -buk	n. 奥尔登堡（德国西南部城市名）
-older	10	'әuldә	a. 年长的；较旧的
-oldest	10	'әuldist	a. 最旧的；最老的（old的最高级）
+older	1	'әuldә	a. 年长的；较旧的
+oldest	1	'әuldist	a. 最旧的；最老的（old的最高级）	n. 以前, 往昔	a. 老的, 旧的, 古老的, 年长的, 老练的
 oldfangled	10	'әjld'fæŋ^ld	a. 老式的, 守旧的
 oldfield	7		奥德菲尔德
 oldham	5		n. 奥尔德姆（英国一座城市）
 oldie	8	'әjldi	n. 老人, 陈旧之物
-oldies	10	'əʊldi:z	n. 老人, 陈旧之物( oldie的复数形式 )
+oldies	8	'əʊldi:z	n. 老人, 陈旧之物( oldie的复数形式 )
 oldish	9	'әuldiʃ	a. 稍老的, 稍旧的
 oldland	10	'əuldlənd	古结晶岩区；侵蚀古陆块
 oldman	9		n. 奥德曼（姓）
@@ -1291,7 +1291,7 @@ ole	7		对象链接和嵌入	[计] 对象链接和嵌入
 olea	10	'әuliә	oleum的复数
 oleaginous	10	.әuli'ædʒinәs	a. 油质的, 油腻的, 油嘴的	[医] 油脂性的, 油状的
 oleander	8	.әuli'ændә	n. 欧洲夹竹桃	[医] 夹竹桃
-oleanders	10	ˌəuliˈændəz	n. 夹竹桃( oleander的复数形式 )
+oleanders	8	ˌəuliˈændəz	n. 夹竹桃( oleander的复数形式 )	n. 欧洲夹竹桃	[医] 夹竹桃
 oleanol	10	әu'li:әnɔl	石竹酸, 鱼肝油醇
 olease	10	'әulieis	油酸脂酶
 oleaster	10	.әuli'æstә	n. 胡颓子属植物, 野齑墩果	[医] 野生橄榄, 胡颓子属植物
@@ -1300,7 +1300,7 @@ olefiant	10	'әulifaiәnt	成油的, 生油的
 oleficin	10	'әulifaisin	烯烃菌素
 olefin	9	'әulifin	n. 石蜡, 烯烃	[化] 烯烃
 olefination	10	,әulәfi'neiʃәn	烯化作用, 成烯作用
-olefins	10	'əʊlɪfɪnz	n. 烯烃; 链烯
+olefins	9	'əʊlɪfɪnz	n. 烯烃; 链烯
 oleg	8		n. 奥列格（俄罗斯名）
 oleic	10	әu'li:ik	a. 油的, 含于油中的	[医] 油的
 oleiferous	10	әu'lifәrәs	a. 产油的, 油性的
@@ -1348,7 +1348,7 @@ oliganthous	10	'ɒlɪɡənthəs	少花的
 oligarch	8	'ɒligɑ:k	n. 寡头政治执政者
 oligarchic	8	,ɔli'^ɑ:kik	[计] 少数的, 寡头的
 oligarchical	10	'ɒlɪɡɑ:kɪkəl	a. 寡头政治的, 主张寡头政治的
-oligarchies	10	ˈɔlɪˌgɑ:ki:z	n. 寡头统治的政府( oligarchy的名词复数 ); 寡头政治的执政集团; 寡头统治的国家
+oligarchies	7	ˈɔlɪˌgɑ:ki:z	n. 寡头统治的政府( oligarchy的名词复数 ); 寡头政治的执政集团; 寡头统治的国家
 oligarchy	7	'ɒligɑ:ki	n. 寡头政治, 寡头政治的政府	[法] 寡头政治, 寡头政治集团, 少数人垄断的组织
 oligemia	10	,ɔli'^i:miә,-'dʒi:-	n. 血量减少	[医] 血量减少
 oligochaete	10	'ɔli^әuki:t	n. & adj.寡毛纲( 环节) 动物( 的)
@@ -1411,7 +1411,7 @@ olwen	10	'ɔlwen	n. (威尔士传说中的)奥尔温公主
 olympia	6	әu'limpiә	n. 奥林匹亚
 olympiad	8	әu'limpiæd	n. (四年一次的)奥林匹克世界运动大会, 四年周期
 olympian	7	әu'limpiәn	a. 威严的；奥林匹克竞赛的；奥林匹斯山的
-olympians	10	əuˈlimpiənz	n. 奥运会选手; <主美>奥运会选手( Olympian的复数形式 )
+olympians	7	əuˈlimpiənz	n. 奥运会选手; <主美>奥运会选手( Olympian的复数形式 )
 olympic	3	әu'limpik	a. 奥林匹亚的, 奥林匹斯山的, 强有力的, 巨大的
 olympic games	3		奥运会
 olympic peninsula	5		奥林匹克岛
@@ -1439,17 +1439,17 @@ ombrometer	10	ɔm'brɔmitә	n. 雨量计, 雨计
 ombrophyte	10	'ɔmbrәfait	适[喜]雨植物, 适阴植物
 ombu	10	ɔm'bju:	树商陆
 ombudsman	6	'ɒmbudzmæn	n. (专查官员舞弊的)调查官	[法] 调查专员, 监察专员, 司法专员
-ombudsmen	10	'ɒmbʊdzmen	n. 调查官员舞弊情况的政府官员( ombudsman的复数形式 )
+ombudsmen	6	'ɒmbʊdzmen	n. 调查官员舞弊情况的政府官员( ombudsman的复数形式 )
 omega	7	'әumigә	n. 希腊字母的最后一个字, 终了, 最后	[医] ω(希腊文第二十四个字母)
 omegatron	10	'әumi^әtrɔn	奥米加器(高频质谱仪), 回旋质谱计
 omelet	6	'ɔmlit, -let	n. 煎蛋卷, 煎蛋饼, 炒蛋
 omelets	10	ˈɔməlɪts	n. 煎蛋饼, 煎蛋卷( omelet的复数形式 )
 omelette	6	'ɒmlit	n. 煎蛋卷, 炒蛋
-omelettes	10	ˈɔməlɪts	n. 煎蛋饼, 煎蛋卷( omelette的复数形式 )
+omelettes	6	ˈɔməlɪts	n. 煎蛋饼, 煎蛋卷( omelette的复数形式 )
 omen	6	'әumәn	n. 预兆, 前兆, 征兆	vt. 预示, 有...的前兆, 显出...的预兆
-omened	10	'əʊmən	n. 预兆；征兆	vt. 预示；有…的前兆；预告
-omening	10	'əʊmən	n. 预兆；征兆	vt. 预示；有…的前兆；预告
-omens	10	ˈəʊmənz	n. 前兆, 预兆( omen的名词复数 )
+omened	6	'əʊmən	n. 预兆；征兆	vt. 预示；有…的前兆；预告
+omening	6	'əʊmən	n. 预兆；征兆	vt. 预示；有…的前兆；预告
+omens	6	ˈəʊmənz	n. 前兆, 预兆( omen的名词复数 )
 omenta	10	әj'mentә	omentum的复数
 omeprazole	7	əʊ'meprəˌzəʊl	[医]奥美拉唑洛赛克, H2受体拮抗剂, 治疗消化道溃疡。
 omer	9	'әumә	欧麦(古希伯来的干量)
@@ -1462,14 +1462,14 @@ ominous	5	'ɒminәs	a. 恶兆的, 不吉利的, 预兆的
 ominously	6	'ɒmɪnəslɪ	adv. 恶兆地, 不吉利地; 预示地
 omissible	10	әu'misibl	a. 可省略的, 可删节的
 omission	4	әu'miʃәn	n. 省略, 遗漏, 疏忽	[化] 省略
-omissions	10	ə'mɪʃnz	n. 省略( omission的复数形式 ); 删节; 遗漏; 略去或漏掉的事（或人）
+omissions	4	ə'mɪʃnz	n. 省略( omission的复数形式 ); 删节; 遗漏; 略去或漏掉的事（或人）
 omissive	10	әu'misiv	a. 省略的, 遗漏的, 删节的, 疏忽的, 失职的	[法] 遗漏的, 删节的, 省略的
 omit	4	әu'mit	vt. 省略, 删除, 疏忽, 遗漏	[化] 省略
 omitis	10	әu'maitis	肩炎
-omits	10	əuˈmits	v. 省略( omit的第三人称单数 ); 遗漏; 删掉; 忘记做
+omits	4	əuˈmits	v. 省略( omit的第三人称单数 ); 遗漏; 删掉; 忘记做
 omittance	10	'әumitәns	n. <古>=omission
-omitted	8		a. 省略了的；省去的
-omitting	10	əuˈmitɪŋ	v. 省略( omit的现在分词 ); 遗漏; 删掉; 忘记做
+omitted	4		a. 省略了的；省去的
+omitting	4	əuˈmitɪŋ	v. 省略( omit的现在分词 ); 遗漏; 删掉; 忘记做
 ommatidia	10	,ɒmə'tiːə	n. 小眼( ommatidium的名词复数 )
 ommochrome	10	'әumәkrәum	眼色素
 omneity	10	ɔm'ni:әti	包罗万象
@@ -1603,7 +1603,7 @@ on gross	3		按毛计算
 on ground of	1		以…为根据,以…为理由,因为…
 on guard	2		在岗, 警惕
 on high	1		在高处, 在天堂
-on his understanding	2		根据这个条件, 在此条件下
+on his understanding	1		根据这个条件, 在此条件下
 on hold	1	ɔn həuld	等着通电话; 暂缓; 推迟; 搁置
 on holiday	1		在度假
 on ice	2		在狱中
@@ -1621,7 +1621,7 @@ on my shit	3		状态在线、保持警觉并把事情处理妥当
 on news	1		关于新闻
 on no account	1		决不
 on no consideration	2		决不
-on no terms	2		决不, 无论如何不
+on no terms	1		决不, 无论如何不
 on occasion	2		有时
 on one hand	1		一方面
 on one pattern	1		按照一种模式
@@ -1813,7 +1813,7 @@ on this	1		这时候
 on this account	1		由于这个原因, 因此
 on this condition	1		在此条件下
 on this sheet	2		在原工作表中嵌入
-on this understanding	2		在这个条件下,条件是…
+on this understanding	1		在这个条件下,条件是…
 on to	1	ɔn tu:	（移动到）…上; 登上（公共交通工具）
 on top	1		在上面, 成功, 领先, 另外
 on top gear	3		以最快的速度
@@ -1831,7 +1831,7 @@ on with	1		穿上, 戴上, 开始
 on yesterday	1		在昨天
 on your guard	2		严防	警戒	警惕
 on your life	1		在任何情况下, 无论如何
-on your marks	4		各就各位
+on your marks	2		各就各位
 on your own	1	ɔn jɔ: əun	独立地，自愿地
 on-air	10	ˈɔnˈeə, ˈɔ:n-	a. 现场直播的
 on-camera	10	'ɔn'kæmərɚ	adj.& adv. 在电影摄影机（或电视摄像机）拍摄范围之内的（地）
@@ -1921,7 +1921,7 @@ one or other	1		或者这个, 或者别个
 one or two	1		一、二个, 很少的
 one piece	1		n. （日本动漫名称）海贼王
 one reply bitch	4		只用“好”“嗯”等简短词语回复的人（贬称）
-one shot	2	wʌn ʃɔt	一次使用; 单次对焦
+one shot	1	wʌn ʃɔt	一次使用; 单次对焦
 one time	1	wʌn taim	一倍；一下
 one too many	1		多余的一个
 one up on	1		胜过,超过;优于
@@ -2017,7 +2017,7 @@ online help	3		联机帮助
 onliness	10	ɒn'laɪnəs	独子地位
 onload	10	'ɔnlәjd,'ɔ:n-	vt. 装置
 onlooker	6	'ɔnljkә(r)	n. 旁观者, 袖手旁观者
-onlookers	10	'ɒnlʊkəz	n. 旁观者, 观看者( onlooker的复数形式 )
+onlookers	6	'ɒnlʊkəz	n. 旁观者, 观看者( onlooker的复数形式 )
 only	1	'әunli	a. 唯一的, 仅有的, 最佳的	adv. 只有, 仅仅, 只能	conj. 但是, 不过
 only child	1	ˈəunli tʃaild	独生子
 only for	1		要是没有…,要是不…
@@ -2057,7 +2057,7 @@ onside	10	'ɒn'said	n. 不越位
 onsides	10	ɒn'saɪd; 'ɒnsaɪd	adj. 【足球、冰球、曲棍球等】不越位的，非越位的；【美式橄榄球】在位的	adv. 【足球】不越位，非越位；【美式橄榄球】在规定位置上
 onsite	10	'ɔnsait	a. 在场的, 就地的
 onslaught	6	'ɒnslɒ:t	n. 突击, 猛击, 猛攻
-onslaughts	10	ˈɔnˌslɔ:ts	n. 猛攻, 攻击( onslaught的复数形式 )
+onslaughts	6	ˈɔnˌslɔ:ts	n. 猛攻, 攻击( onslaught的复数形式 )
 onslow	8		n. (Onslow)人名；(英)翁斯洛
 onstage	5	'ɔn'steidʒ	adv. 在前台	a. 在前台的
 onstream	10	'ɒnstri:m	a. （工序、设备等）投入生产（的）
@@ -2128,10 +2128,10 @@ oot	9		abbr. out of tolerance 无法忍受; out of town 不在城里
 ootheca	10	,әuә'θi:kә	n. 卵巢	[医] 卵巢, 卵鞘, 卵巢
 ootid	10	'әuәtid	n. 卵细胞	[医] 卵细胞
 ooze	6	u:z	n. 渗流, 分泌物	v. 渗出, 泄漏
-oozed	10	u:zd	v. （浓液等）慢慢地冒出, 渗出( ooze的过去式和过去分词 ); 使（液体）缓缓流出; （浓液）渗出, 慢慢流出
-oozes	10	u:ziz	v. （浓液等）慢慢地冒出, 渗出( ooze的第三人称单数 ); 使（液体）缓缓流出; （浓液）渗出, 慢慢流出
+oozed	6	u:zd	v. （浓液等）慢慢地冒出, 渗出( ooze的过去式和过去分词 ); 使（液体）缓缓流出; （浓液）渗出, 慢慢流出
+oozes	6	u:ziz	v. （浓液等）慢慢地冒出, 渗出( ooze的第三人称单数 ); 使（液体）缓缓流出; （浓液）渗出, 慢慢流出
 oozie	10	'u:zi	n. (缅甸的)驯象人,驭象者
-oozing	8	'u:zɪŋ	v. （浓液等）慢慢地冒出, 渗出( ooze的现在分词 ); 使（液体）缓缓流出; （浓液）渗出, 慢慢流出
+oozing	6	'u:zɪŋ	v. （浓液等）慢慢地冒出, 渗出( ooze的现在分词 ); 使（液体）缓缓流出; （浓液）渗出, 慢慢流出
 oozy	9	'u:zi	a. 潮湿的, 湿淋淋的, 渗出的
 ]=])
 B("op", [=[
@@ -2159,7 +2159,7 @@ opalisin	10	'әupælisin	乳光素(人乳中的一种光蛋白质)
 opalize	10	'әupәlaiz	vt. 使成乳色, 使成蛋白石状
 opalized	10	'əupəlaiz	vt. 使成乳色；使发乳白光
 opalizing	10	'əupəlaiz	vt. 使成乳色；使发乳白光
-opals	10	əʊplz	n. 蛋白石, 猫眼石, 乳色玻璃（ opal的复数形式 ）
+opals	7	əʊplz	n. 蛋白石, 猫眼石, 乳色玻璃（ opal的复数形式 ）
 opalwax	10	'әupәl,wæks	乳白蜡(一种氢化植物蜡)
 opaque	5	әu'peik	n. 不透明物	a. 不透明的, 不传热的, 不传导的, 阴暗的	[计] 白底
 opaquely	9	ə'peɪklɪ	adv. 不透明地, 无光泽地
@@ -2181,7 +2181,7 @@ open and shut	2		一清二楚,明明白白
 open as	1		以...打开
 open bar	1	ˈəupən bɑːr	免费酒吧间
 open city	1	ˈəupən ˈsiti	n. 不设防之城市
-open dating	4		(在包装食品上)印上最后保鲜日, 标注包装日期(或保鲜截止期)
+open dating	1		(在包装食品上)印上最后保鲜日, 标注包装日期(或保鲜截止期)
 open day	1	ˈəupən dei	n. 接待日, 可参观的日子
 open door	1	ˈəupən dɔ:	开放门户, 门户开放
 open enrollment	4		大学免试入学制；开放登记
@@ -2242,19 +2242,19 @@ open-type	10	'əʊpənt'aɪp	n. 开启式; 敞开式
 openable	10	'әupәnәbl	a. 能开的
 opencast	7	'әupәnkɑ:st	a. 露天开采的
 opencut	10	'әjpən'kʌt	a. 露天开采的
-opened	7		v. 打开, 开启（open过去分词形式）
+opened	1		v. 打开, 开启（open过去分词形式）
 opener	5	'әupәnә	n. 开...的人, 开局人, 开创人, 开具, 开启工具, 首项	[经] 申请开证人
-openers	10	'əʊpənəz	n. 开启者, 开启工具( opener的复数形式 )
+openers	5	'əʊpənəz	n. 开启者, 开启工具( opener的复数形式 )
 openhearted	10	'әjpәnhɑ:tid	a. 坦率的, 慈善的, 和善的, 直率的
 openheartedness	10	'əʊpən'hɑ:tɪdnɪs	肝胆
-opening	2	'әupәniŋ	n. 开始, 口子, 穴, 揭幕	a. 开始的
+opening	1	'әupәniŋ	n. 开始, 口子, 穴, 揭幕	a. 开始的
 opening ceremony	3		开幕式
-opening line	2	ˈəupəniŋ lain	开缝线
-opening move	2	ˈəupəniŋ mu:v	开局着法
-opening night	2	ˈəupəniŋ nait	（戏等）上演的第一夜
+opening line	1	ˈəupəniŋ lain	开缝线
+opening move	1	ˈəupəniŋ mu:v	开局着法
+opening night	1	ˈəupəniŋ nait	（戏等）上演的第一夜
 opening speech	2		开幕词
-opening time	2	ˈəupəniŋ taim	n. 营业时间
-opening up	2	ˈəupəniŋ ʌp	疏通, 打通, 开发矿山
+opening time	1	ˈəupəniŋ taim	n. 营业时间
+opening up	1	ˈəupəniŋ ʌp	疏通, 打通, 开发矿山
 opening-up	10	'əʊpənɪŋ'ʌp	n. 对外开放
 openly	4	'әjpәnli	adv. 公开地, 坦率地, 直率地, 公然地
 openmouthed	10	'əʊpənmaʊðd	a. 张嘴的, 惊讶的
@@ -2275,19 +2275,19 @@ operameter	10	ɔpә'ræmitә	运转计, 运数计
 operand	7	'ɔpә,rænd	[计] 运算对象	[经] 操作数, 运算数, 运算对象
 operandi	10	ɔpə'rændai	a. （拉丁）运作的
 operant	8	'ɔpәrənt	n. 发生作用之人或物, 工作之人或物	a. 动作的
-operas	10	'ɒprəz	n. 歌剧( opera的复数形式 ); 歌剧艺术, 歌剧业
+operas	3	'ɒprəz	n. 歌剧( opera的复数形式 ); 歌剧艺术, 歌剧业
 operate	1	'ɒpәreit	v. 操作, 运转, 动手术, 活动
 operate on	1		对...施手术
-operates	10	ˈɔpəreits	v. 运转( operate的第三人称单数 ); 操作; 经营; 管理
+operates	1	ˈɔpəreits	v. 运转( operate的第三人称单数 ); 操作; 经营; 管理
 operateur	10	'ɔpəreitiə	n. 强调物美价廉的经营者
 operatic	6	.ɒpә'rætik	a. 歌剧的, 歌剧风格的
 operatically	10	ɒpәˊrætikәli	adv. 歌剧[风格] 地
-operating	3	'ɔpәreitiŋ	a. 操作的, 工作的, 营业上的, 业务的, 关于收支的, 关于损益的, 外科手术的	[机] 运转费用
+operating	1	'ɔpәreitiŋ	a. 操作的, 工作的, 营业上的, 业务的, 关于收支的, 关于损益的, 外科手术的	[机] 运转费用
 operating capability	3	ˈɔpəˌreɪtɪŋ ˌkeɪpəˈbɪlɪti:	管理能力
 operating microscope	5	ˈɔpəˌreɪtɪŋ ˈmaikrəskəup	手术显微镜
-operating system	3		操作系统	[计] 操作系统
-operating theater	3	ˈɔpəˌreɪtɪŋ ˈθiətə	手术室
-operating theatre	3	ˈɔpəˌreɪtɪŋ ˈθiətə	手术室
+operating system	1		操作系统	[计] 操作系统
+operating theater	2	ˈɔpəˌreɪtɪŋ ˈθiətə	手术室
+operating theatre	2	ˈɔpəˌreɪtɪŋ ˈθiətə	手术室
 operation	1	.ɒpә'reiʃәn	n. 操作, 动作, 手术, 运算, 作用, 业务	[计] 运算
 operation chaos	3		（美国政治）“混乱行动”：2008年鼓动共和党选民参加民主党初选、延长其党内竞争的行动名
 operational	4	.ɒpә'reiʃәnl	a. 操作的, 运作的	[法] 操作上的, 业务上的, 可起作用的
@@ -2299,12 +2299,12 @@ operationally	7		运作上	操作上
 operationism	10	ɒpə'reɪʃnɪzəm	操作主义
 operatise	10	'ɔpərәtaiz	vt.<主英>=operatize
 operative	5	'ɒpәrәtiv	a. 动作的, 运转的, 有效的, 关键的, 手术的	n. 技工, 侦探
-operatives	10	ˈɔpərətɪvz	n. 工作人员( operative的复数形式 ); （尤指）体力劳动者; 密探; （尤指政府的）特工人员
+operatives	5	ˈɔpərətɪvz	n. 工作人员( operative的复数形式 ); （尤指）体力劳动者; 密探; （尤指政府的）特工人员
 operatize	10	'ɒpәrәtaiz	vt. 编成歌剧
 operatized	10	'ɒpərətaɪz	vt. 编成歌剧
 operator	3	'ɒpәreitә	n. 操作员, 行家, 经纪人, 算子, 运算符	[计] 运算符
 operatorless	10	'ɒpəreɪtəlɪs	a. (电话)自动的；无接线员的
-operators	10	'ɒpəreɪtəz	n. （某企业的）经营者( operator的复数形式 ); （机器、设备等的）操作员; 电话接线员; 投机取巧者
+operators	3	'ɒpəreɪtəz	n. （某企业的）经营者( operator的复数形式 ); （机器、设备等的）操作员; 电话接线员; 投机取巧者
 operatory	10	'ɔpərətəri	a. = operative	n. 实验室; 手术室, 手术间
 opercle	10	'әupәkl	盖, 孔盖
 opercula	10	әj'p\\\\:kjjlә	operculum的复数
@@ -2312,7 +2312,7 @@ operculate	10	'əʊpəkjʊleɪt	a. 有鳃盖骨的, 有盖的； 有叶盖的
 operculiform	10	әj'p\\\\:kjjlifɔ:m	a. 盖状的,鳃盖骨状的,厣状的
 operculum	10	әu'pә:kjulәm	n. 叶盖, 鳃盖骨	[医] 盖, 岛盖, 盖(昆虫), 厣(软体动物), 鳃盖(鱼)
 operetta	8	.ɒpә'retә	n. 小歌剧, 轻歌剧
-operettas	10	ˌɔpəˈretəz	n. 轻歌剧, 小歌剧( operetta的复数形式 )
+operettas	8	ˌɔpəˈretəz	n. 轻歌剧, 小歌剧( operetta的复数形式 )
 operette	10	ɒpәˊretә	n. 小歌剧
 operettist	10	,ɒpə'retɪst	n. 小(或轻)歌剧作曲家
 operose	10	'ɒpәrәus	a. 费力的, 吃力的, 勤勉的, 用功的, 冗长乏味的
@@ -2347,15 +2347,15 @@ ophthalmotomy	10	,ɔfθæl'mɔtәmi	n. 眼球切开术	[医] 眼球切开术
 ophthalmotrope	10	ɔf'θælmәtrәup	机械眼(演示眼肌的运动), 眼肌模型
 opiate	7	'әupiit	n. 鸦片制剂, 镇静剂	a. 含鸦片的, 催眠的	vt. 使麻醉, 使缓和
 opiated	10	'əʊpɪət	n. 鸦片制剂；麻醉剂；镇静剂	a. 含鸦片的；安眠的	vt. 用鸦片麻醉；使缓和
-opiates	10	ˈəʊpi:ɪts	n. 鸦片制剂（通常用于镇痛或催眠）( opiate的复数形式 ); 缓和, 减轻
+opiates	7	ˈəʊpi:ɪts	n. 鸦片制剂（通常用于镇痛或催眠）( opiate的复数形式 ); 缓和, 减轻
 opiatic	10	,әjpi'ætik	a. 鸦片制剂的,似鸦片麻醉剂的,由鸦片制剂引起的
 opie	9		n. (Opie)人名；(英)奥佩
 opine	7	әu'pain	v. 想, 以为
-opined	10	əuˈpaind	v. 认为, 以为( opine的过去式和过去分词 )
-opines	10	əuˈpainz	v. 认为, 以为( opine的第三人称单数 )
+opined	7	əuˈpaind	v. 认为, 以为( opine的过去式和过去分词 )
+opines	7	əuˈpainz	v. 认为, 以为( opine的第三人称单数 )
 opiniative	10	ә'pinieitiv,-әtiv	a. 固执己见的, 武断的
 opinicus	10	əu'pinikəs	n. 【纹章学】怪兽(长有狮身、鹰头、熊尾、有翼的怪兽)
-opining	10	əuˈpainɪŋ	v. 认为, 以为( opine的现在分词 )
+opining	7	əuˈpainɪŋ	v. 认为, 以为( opine的现在分词 )	v. 想, 以为
 opinion	2	ә'pinjәn	n. 意见, 评价, 主张	[经] 意见
 opinion poll	2	əˈpinjən pəul	n. 选举投票, 民意测验
 opinion-maker	10	əˈpinjən ˈmeɪkə	n. 舆论引导者, 舆论制造者
@@ -2382,7 +2382,7 @@ opopanax	10	ә'pɒpәnæks	n. 愈伤草树脂	[化] 红没药; 防风药
 opophilus	10	,ɔpә'filәs	适液的, 喜液的
 oporto	9	әu'pɔ:tu:	(=Porto)波尔图(葡萄牙港市)
 opossum	8	ә'pɒsәm	n. 负鼠科	[医] 负鼠
-opossums	10	əˈpɔsəmz	n. 尾有卷握力的小有袋动物( opossum的复数形式 ); 负鼠; <美口>装死; 装蒜
+opossums	8	əˈpɔsəmz	n. 尾有卷握力的小有袋动物( opossum的复数形式 ); 负鼠; <美口>装死; 装蒜
 oppenheim	8	'ɔpәnhaim	奥本海姆(姓氏)
 oppenheimer	9	'ɔpәnhaimә	奥本海默(①姓氏 ②Julius Robert, 1904-1967, 美国原子物理学家, 原子弹计划主持人)
 oppidan	10	'ɒpidәn	n. 城里人	a. 城里的
@@ -2398,8 +2398,8 @@ opportunism	7	.ɒpә'tju:nizm	n. 机会主义
 opportunist	7	.ɒpә'tju:nist	n. 机会主义者, 投机取巧者
 opportunistic	6	.ɒpәtju:'nistik	a. 机会主义的, 投机取巧的
 opportunistically	9		adv. opportunistic的变形
-opportunists	10	ˌɔpəˈtu:nɪsts	n. <贬>机会主义者( opportunist的复数形式 )
-opportunities	8	ˌɒpə'tju:nɪtɪs	n. 机会( opportunity的名词复数 ); 适当的时机; 条件; 就业（或晋升、进步等）的良机
+opportunists	7	ˌɔpəˈtu:nɪsts	n. <贬>机会主义者( opportunist的复数形式 )
+opportunities	1	ˌɒpə'tju:nɪtɪs	n. 机会( opportunity的名词复数 ); 适当的时机; 条件; 就业（或晋升、进步等）的良机
 opportunity	1	.ɒpә'tju:niti	n. 机会, 时机
 opportunity shop	1		义卖商店（为慈善事业募资）
 opporunity	10	ɒpәˊtjuːniti	n. 机会,时机
@@ -2408,17 +2408,17 @@ opposable	8	ә'pәuzәbl	a. 可反对的, 可对抗的, 可对立的
 oppose	2	ә'pәuz	vt. 反对, 以...对抗, 抗争	vi. 反对
 oppose to	2	əˈpəuz tu:	<正>反对
 oppose with	2		用...反对
-opposed	4	ә'pәuzd	a. 反对的, 敌对的, 对抗的, 相对的	[机] 反对的, 相反的, 对立的
-opposed to	4		反对；反对…的
+opposed	2	ә'pәuzd	a. 反对的, 敌对的, 对抗的, 相对的	[机] 反对的, 相反的, 对立的
+opposed to	2		反对；反对…的
 opposeless	10	ә'pәuzlis	a. 不可抵抗的, 不容反对的
-opposes	10	əˈpəuziz	v. 反对( oppose的第三人称单数 ); 使相对; 反对（计划、政策等）; 抵制
-opposing	4	ә'pәuziŋ	a. 对面的, 反对的, 相反的, 相对的
+opposes	2	əˈpəuziz	v. 反对( oppose的第三人称单数 ); 使相对; 反对（计划、政策等）; 抵制
+opposing	2	ә'pәuziŋ	a. 对面的, 反对的, 相反的, 相对的
 opposite	3	'ɒpәzit	a. 相对的, 相反的, 对面的	prep. 对面	n. 对立面
 opposite marriage	3		异性婚姻的委婉说法
 opposite number	3	ˈɔpəzit ˈnʌmbə	n. 对应的人, 对应的物
 opposite sex	3	ˈɔpəzit seks	异性
 oppositely	9		adv. 对面, 对立, 相反, 相对
-opposites	10	'ɑpəzɪt	n. 对立面, 对立物, 相反的人[事物]( opposite的复数形式 ); 反义词; [数学]对边
+opposites	3	'ɑpəzɪt	n. 对立面, 对立物, 相反的人[事物]( opposite的复数形式 ); 反义词; [数学]对边
 oppositifolious	10	ɒpə'zɪti:fəʊljəs	对生叶的
 opposition	2	.ɒpә'ziʃәn	n. 反对, 敌对, 相反, 在野党	[医] 对生, 对向, 反抗, 反对症
 oppositional	7	,ɔpә'ziʃənәl	a. 反对的, 对抗的
@@ -2426,15 +2426,15 @@ oppositionist	9	,ɔpә'ziʃənist	n. 反对党人,反对派成员
 oppositive	10	ә'pɔzitiv	a. 反对的；相反的
 oppress	6	ә'pres	vt. 压迫, 压抑, 使烦恼
 oppressed	6		a. 受压制的, 受压迫的
-oppresses	10	əˈpresiz	v. 使烦恼( oppress的第三人称单数 ); 压迫, 压制
-oppressing	10	əˈpresɪŋ	v. 使烦恼( oppress的现在分词 ); 压迫, 压制
+oppresses	6	əˈpresiz	v. 使烦恼( oppress的第三人称单数 ); 压迫, 压制
+oppressing	6	əˈpresɪŋ	v. 使烦恼( oppress的现在分词 ); 压迫, 压制
 oppression	4	ә'preʃәn	n. 压抑, 沉闷, 压迫手段	[医] 压迫, 压抑
-oppressions	10	əˈpreʃənz	n. 压迫( oppression的复数形式 ); 压制; 压抑; 郁闷
+oppressions	4	əˈpreʃənz	n. 压迫( oppression的复数形式 ); 压制; 压抑; 郁闷
 oppressive	5	ә'presiv	a. 压制性的, 压迫的, 沉重的
 oppressively	8	ə'presɪvlɪ	adv. 沉重地; 烦闷地; 压迫地
 oppressiveness	9		压迫
 oppressor	7	ә'presә	n. 压迫者, 压制者	[法] 压迫者, 压制者, 强迫者
-oppressors	10	ə'presəs	n. 压迫者, 暴君( oppressor的复数形式 )
+oppressors	7	ə'presəs	n. 压迫者, 暴君( oppressor的复数形式 )
 opprobrious	8	ә'prәubriәs	a. 嘴不干净的, 无礼的, 粗野的, 辱骂的, 该骂的
 opprobriousness	10	əp'rəʊbrɪəsnəs	n. 无礼, 骂人
 opprobrium	8	ә'prәubriәm	n. 污名, 耻辱, 咒骂	[法] 轻蔑, 责骂, 不名誉
@@ -2448,7 +2448,7 @@ oppy	10	'ɒpɪ	abbr. opportunity 机会，时机
 oprah	9		n. 奥普拉（美国电视节目主持人）
 opressive	10	ә'presiv	压制的, 压迫的, 暴虐的
 opryland	10	'əuprailənd	奥普赖乐园(美国田纳西州的乡村音乐乐园)
-ops	10	ɔps	abbr. （美国）物价管制局（Office of Price Stabilization）
+ops	5	ɔps	abbr. （美国）物价管制局（Office of Price Stabilization）
 opsearch	10	,ɔp'sә:tʃ	运筹学
 opsimath	10	'ɔpsimæθ	n. 晚年开始学习的人
 opsimathy	10	ɔp'simәθi	晚学, 接受教育晚
@@ -2468,7 +2468,7 @@ opt-out	7	ɔpt aut	n. 自愿退出; 不参加
 optate	10	'ɔpteit	vi.选择,作出抉择
 optation	10	ɒp'teɪʃn	纳入
 optative	10	'ɒptәtiv	a. 表愿望的, 希求的	n. 祈愿语气, 祈愿语气动词
-opted	10	ɔptid	v. 选择, 挑选( opt的过去式和过去分词 )
+opted	3	ɔptid	v. 选择, 挑选( opt的过去式和过去分词 )
 optic	6	'ɒptik	a. 眼睛的, 视觉的, 光学的	n. 镜片
 optical	4	'ɒptikl	a. 眼睛的, 视觉的, 光学的	[机] 光学上的, 光学的
 optical art	4	ˈɔptikəl ɑ:t	n. 光效应绘画艺术, 欧普艺术
@@ -2482,7 +2482,7 @@ optical telescope	4	ˈɔptikəl ˈteliskəup	光学望远镜
 optically	8		adv. 眼睛地；视力地；光学地
 opticator	10	'ɔptikeitә	(仪器的)光学系统部分, 光学扭簧测微仪
 optician	7	ɒp'tiʃәn	n. 光学仪器商, 眼镜商, 光学仪器制造厂	[医] 眼镜师
-opticians	10	ɔpˈtɪʃənz	n. 眼镜（制造）商, 配制眼镜技师( optician的复数形式 )
+opticians	7	ɔpˈtɪʃənz	n. 眼镜（制造）商, 配制眼镜技师( optician的复数形式 )
 opticist	10	'ɔptisist	n. 光学家	[医] 光学家
 opticity	10	ɔp'tisiti	旋光性, 光偏振性
 optics	5	'ɒptiks	n. 光学	[化] 光学
@@ -2497,28 +2497,28 @@ optimeter	10	ɔp'timitә	n. 光电比色计	[医] 视力计
 optiminimeter	10	ɔptimi'nimitә	光学测微计
 optimisation	8	ɒptɪmaɪ'seɪʃən	[医]最佳化, 最优法; 最优化
 optimise	6	'ɒptɪmaɪz	vt. 使最优化, 使尽可能有效
-optimised	9		a. 优化的, 最佳的
+optimised	6		a. 优化的, 最佳的
 optimism	4	'ɒptimizm	n. 乐观主义, 乐观, 乐天	[医] 乐观主义, 乐观
 optimist	6	'ɔptimist	n. 乐观者, 乐观主义者
 optimistic	4	.ɒpti'mistik	a. 乐观的, 乐观主义的, 乐天的
 optimistical	10	,ɔpti'mistikәl	a. 乐观的, 乐观主义的
 optimistically	7		adv. 乐观地；乐天地
-optimists	10	ˈɔptəmɪsts	n. 乐观主义者( optimist的复数形式 )
+optimists	6	ˈɔptəmɪsts	n. 乐观主义者( optimist的复数形式 )
 optimization	7	.ɒptimai'zeiʃәn	n. 最佳化, 最优化	[计] 优化
 optimize	6	'ɒptimaiz	vt. 使完美, 使完善, 充分利用, 乐观地对待, 优化	vi. 持乐观态度	[计] 优化
-optimized	8		a. 最佳化的；尽量充分利用
-optimizes	10	ˈɔptəˌmaɪziz	v. 使最优化, 使尽可能有效( optimize的第三人称单数 )
-optimizing	9		[计] 优化, 最佳化
+optimized	6		a. 最佳化的；尽量充分利用
+optimizes	6	ˈɔptəˌmaɪziz	v. 使最优化, 使尽可能有效( optimize的第三人称单数 )
+optimizing	6		[计] 优化, 最佳化
 optimum	5	'ɒptimәm	n. 最适条件, 最佳效果	a. 最优的, 最适宜的
 optimus	10	'ɒptɪməs	n. 一款过程集成与优化设计平台
-opting	10	ɔptɪŋ	v. 选择, 挑选( opt的现在分词 )
+opting	3	ɔptɪŋ	v. 选择, 挑选( opt的现在分词 )	vi. 选择
 optio	10	'ɒpti:əʊ	[拉]选择
 option	2	'ɒpʃәn	n. 选择权, 挑选, 选项	[计] 选项
 optional	4	'ɒpʃәnl	a. 可选择的, 随意的	[化] 选购的
 optionality	10	'ɒpʃənælɪtɪ	n. 期权性风险
 optionally	9		adv. 随意地
 optioned	10	'ɔpʃənd	得到或获准进行选择(option的过去式，过去分词); 调动球员
-options	8		n. 选择；期权；选择项（option的复数）
+options	2		n. 选择；期权；选择项（option的复数）	n. 选择权, 挑选, 选项	[计] 选项
 optiphone	10	'ɔptifәun	特种信号灯
 optiplex	10	optiplɛks	n. 商用台式机
 optochin	10	'ɔptәuθin	奥普托欣(乙基氢化叩卜林)
@@ -2527,14 +2527,14 @@ optoelectronic	9	,ɔptәuilek'trɔnik	[计] 光电子的
 optogram	10	'ɔptә^ræm	视网膜象
 optometer	10	ɒp'tɒmitә	n. 视力计, 视力检定装置	[医] 视力计
 optometrist	7	ɒp'tɒmitrist	n. 验光师, 配镜师	[医] 验光师
-optometrists	10	ɔpˈtɔmitrists	n. 验光师, 视力测定者( optometrist的复数形式 )
+optometrists	7	ɔpˈtɔmitrists	n. 验光师, 视力测定者( optometrist的复数形式 )
 optometry	9	ɒp'tɒmitri	n. 视力测定(法), 验光配镜(法)	[医] 视力测定法, 验光[法]
 optophone	10	'ɔptәufәun	n. 光声机,盲人光电阅读装置
 optotransistor	10	,ɔptә,træn'sistә	光晶体管
 optotype	10	'ɔptәutaip	n. (视力表上的)试视力字体
 optron	10	'ɔptrɔn	光导发光元件
 optronics	10	ɔp'trɔniks	光电子学, 光导发光学
-opts	10	ɔpts	v. 选择, 挑选( opt的第三人称单数 )
+opts	3	ɔpts	v. 选择, 挑选( opt的第三人称单数 )	vi. 选择
 opulence	7	'ɒpjulәns	n. 富裕, 丰富, 大量
 opulent	7	'ɒpjulәnt	a. 富裕的, 豪华的, 奢侈的, 丰富的, 大量的
 opulently	10	'ɒpjələntlɪ	adv. 富裕地; 豪华地; 丰裕地
@@ -2565,7 +2565,7 @@ orach	10	'ɔ:rәtʃ	n. <主美>=orache
 orache	10	'ɔ:rәtʃ	n. 滨藜属植物(尤指法国菠菜)
 oracle	4	'ɒ:rәkl	n. 神谕, 神谕处, 预言
 oracled	10	'ɔrəkl; 'ɔ:-	n. 电视文本传输(传播)系统 [Optional Reception of Announcements by Coded Li
-oracles	10	ˈɔ:rəkəlz	n. 神示所( oracle的复数形式 ); 神谕; 圣贤; 哲人
+oracles	4	ˈɔ:rəkəlz	n. 神示所( oracle的复数形式 ); 神谕; 圣贤; 哲人
 oracling	10	'ɔrəkl; 'ɔ:-	n. 电视文本传输(传播)系统 [Optional Reception of Announcements by Coded Li
 oraconaris	10	,ɔ:rәkә'næris	口锥
 oracular	8	ɒ:'rækjulә	a. 神谕的, 神谕似的, 谜似的, 玄妙深奥的
@@ -2585,7 +2585,7 @@ oralism	10	ˈɔ:rəlɪzəm	口授法
 oralist	10	-ɪst	a. 口语教学的; 学习口教法的	n. 口语教学法的拥护者（或赞成者、支持者）
 orality	10	ɔ:'rælɪtɪ	口头形态
 orally	6		adv. 口头, 口语, 口述, 口, 用口发声, 口部
-orals	10	ɔ:'rəlz	n. （尤指外语考试中的）口试 ( oral的复数形式 ); （大学里的）口试
+orals	3	ɔ:'rəlz	n. （尤指外语考试中的）口试 ( oral的复数形式 ); （大学里的）口试
 oran	9	ɔ:'rɑ:n	n. 奥兰（阿尔及利亚一座城市）
 orang	8	'ɔ:rәŋ. ɔ:'ræŋ	n. 猩猩（等于orangutan）
 orang-utan	10	ɔ:ˌræŋ u:ˈtæn	n. 猩猩
@@ -2613,40 +2613,40 @@ orated	10	ɔ:ˈreitid	v. 演说, 大言不惭的演说( orate的过去式和过�
 orates	10	ɔ:ˈreits	v. 演说, 大言不惭的演说( orate的第三人称单数 )
 orating	10	ɔ:ˈreitɪŋ	v. 演说, 大言不惭的演说( orate的现在分词 )
 oration	7	ɒ:'reiʃәn	n. 演说, 致辞, 引语
-orations	10	ɔ:ˈreɪʃənz	n. （正式仪式中的）演说, 演讲( oration的复数形式 )
+orations	7	ɔ:ˈreɪʃənz	n. （正式仪式中的）演说, 演讲( oration的复数形式 )
 orator	7	'ɒ:rәtә	n. 演说者, 演讲者, 雄辩家, 原告, 请愿人	[法] 请愿人, 原告, 雄辩者
 oratorial	10	,ɔrә'tɔ:riәl	a. 演说的, 雄辩的
 oratorical	8	.ɒ:rә'tɒ:rikl	a. 演说的, 雄辩的, 演说家的, 高谈阔论的
 oratorically	10	ɒrәˊtɒrikәli	adv. 演说似地
-oratories	10	ˈɔ:rəˌtɔ:ri:z	n. 演讲术( oratory的名词复数 ); （用长词或正式词语的）词藻华丽的言辞
+oratories	7	ˈɔ:rəˌtɔ:ri:z	n. 演讲术( oratory的名词复数 ); （用长词或正式词语的）词藻华丽的言辞
 oratorio	8	,ɔrә'tɔriәu	n. 圣乐, 清唱剧, 神剧
-oratorios	10	ˌɔ:rəˈtɔ:ri:ˌəʊz	n. （以宗教为主题的）清唱剧, 神剧( oratorio的复数形式 )
+oratorios	8	ˌɔ:rəˈtɔ:ri:ˌəʊz	n. （以宗教为主题的）清唱剧, 神剧( oratorio的复数形式 )
 oratorize	10	'ɔrәtәraiz;'ɔ:-	vi.演讲, 高谈阔论
-orators	10	ˈɔ:rətəz	n. 演说者, 演讲家( orator的复数形式 )
+orators	7	ˈɔ:rətəz	n. 演说者, 演讲家( orator的复数形式 )
 oratory	7	'ɔrәtәri	n. 演讲, 雄辩术, 演讲术, 雄辩
 oratress	10	'ɒ:rәtris	n. 女演说家
 oratrix	10	'ɔrətriks; 'ɔ:-	n. =oratress
 orature	10	'ɒrətʃər	n. 口头文学
 orb	7	ɒ:b	n. 球, 天体, 球状物	vt. 成圆形, 成球形
-orbed	10	ɔ:bd	a. 球状的, 圆形的
+orbed	7	ɔ:bd	a. 球状的, 圆形的
 orbenin	10	'ɔ:bәnin	甲氯苯异唑青霉素
 orbfish	10	'ɔ:bfiʃ	圆白鲳
 orbic	10	'ɔ:bɪk	abbr. orbicular 圆的; 环状的; 完整的; orbicularis 轮匝肌
 orbicular	10	ɒ:'bikjulә	a. 圆的, 环状的, 完整的, 球形的	[医] 环状的, 轮匝状的
 orbiculate	10	ɔ:'bikjulit	a. 球状的, 完整的
 orbiculated	10	ɔː'bɪkjʊlɪt	a. =orbicular [亦作 orbiculated]
-orbing	10	ɔːb	n. 球；天体；圆形物	vt. 成球形；弄圆；围着	vi. 沿轨道运行
+orbing	7	ɔːb	n. 球；天体；圆形物	vt. 成球形；弄圆；围着	vi. 沿轨道运行
 orbit	4	'ɒ:bit	n. 轨道, 常轨, 眼眶	vt. 绕...轨道而行	vi. 进入轨道, 盘旋
 orbit period	4	ˈɔ:bit ˈpiəriəd	轨道周期
 orbita	10	'ɔ:bitә	眼眶, 眼窝
 orbital	5	'ɒ:bitәl	a. 轨道的, 眼眶的	[化] 轨道
-orbited	10	ˈɔ:bitid	v. 在…轨道上运行, 环绕轨道运行( orbit的过去式和过去分词 )
+orbited	4	ˈɔ:bitid	v. 在…轨道上运行, 环绕轨道运行( orbit的过去式和过去分词 )
 orbiter	7	'ɒ:bitә	n. 轨道飞行器, 人造卫星
-orbiting	7		v. 轨道运行；轨道运动；转圈（orbit的ing形式）
+orbiting	4		v. 轨道运行；轨道运动；转圈（orbit的ing形式）
 orbitoid	10	'ɔ:bitɔid	小穴孔虫
 orbitostat	10	'ɔ:bitә,stæt	眶轴计
-orbits	10	ˈɔ:bits	n. 轨道( orbit的名词复数 ); 势力范围	v. 在…轨道上运行, 环绕轨道运行( orbit的第三人称单数 )
-orbs	10	ɔ:bz	abbr. off-reservation boarding school 在校寄宿学校	n. 球, 天体, 圆形物( orb的名词复数 )
+orbits	4	ˈɔ:bits	n. 轨道( orbit的名词复数 ); 势力范围	v. 在…轨道上运行, 环绕轨道运行( orbit的第三人称单数 )
+orbs	7	ɔ:bz	abbr. off-reservation boarding school 在校寄宿学校	n. 球, 天体, 圆形物( orb的名词复数 )
 orby	10	'ɔ:bi	[古]如球状[形]的
 orc	7	ɔ:k	n. 虎鲸；乐队；妖魔（等于orca）
 orca	8	ɔ:kә	n. 逆戟鲸,类逆戟鲸,魔鬼,兽人
@@ -2656,19 +2656,19 @@ orchard grass	5	ˈɔ:tʃəd ɡrɑ:s	鸭茅, 野茅
 orcharding	10	ɔ:t'ʃədɪŋ	果树栽培
 orchardist	9	'ɒ:tʃәdist	n. 果园主, 果树栽培者
 orchardman	10	'ɔ:tʃәdmәn	n. 果树栽培者, 果园主
-orchards	10	ˈɔ:tʃədz	n. （通常指围起来的）果园( orchard的复数形式 )
+orchards	5	ˈɔ:tʃədz	n. （通常指围起来的）果园( orchard的复数形式 )
 orchestic	10	ɒ:'kestik	a. 舞蹈的
 orchestra	4	'ɒ:kistrә	n. 管弦乐队, 乐队演奏处
 orchestra conductor	4		管弦乐队指挥
 orchestra pit	4	ˈɔ:kistrə pit	（剧场舞台前面的）乐池
 orchestral	6	ɒ:'kestrәl	a. 管弦乐队的
-orchestras	10	ˈɔ:kistrəz	n. 管弦乐队( orchestra的复数形式 )
+orchestras	4	ˈɔ:kistrəz	n. 管弦乐队( orchestra的复数形式 )
 orchestrate	5	'ɒ:kistreit	v. 编管弦乐曲
-orchestrated	8	ˈɔ:kɪˌstreɪtid	v. 把（乐曲）编成管弦乐( orchestrate的过去式和过去分词 ); 和谐地安排, 精心策划
-orchestrates	10	ˈɔ:kɪˌstreɪts	n. 把（乐曲）编成管弦乐( orchestrate的名词复数 ); 和谐地安排, 精心策划	v. 把（乐曲）编成管弦乐( orchestrate的第三人称单数 ); 和谐地安排, 精心策划
-orchestrating	10	ˈɔ:kɪˌstreɪtɪŋ	v. 把（乐曲）编成管弦乐( orchestrate的现在分词 ); 和谐地安排, 精心策划
+orchestrated	5	ˈɔ:kɪˌstreɪtid	v. 把（乐曲）编成管弦乐( orchestrate的过去式和过去分词 ); 和谐地安排, 精心策划
+orchestrates	5	ˈɔ:kɪˌstreɪts	n. 把（乐曲）编成管弦乐( orchestrate的名词复数 ); 和谐地安排, 精心策划	v. 把（乐曲）编成管弦乐( orchestrate的第三人称单数 ); 和谐地安排, 精心策划
+orchestrating	5	ˈɔ:kɪˌstreɪtɪŋ	v. 把（乐曲）编成管弦乐( orchestrate的现在分词 ); 和谐地安排, 精心策划
 orchestration	7	.ɒ:kes'treiʃәn	n. 协调的结合, 管弦乐编曲
-orchestrations	10	ˌɔ:kiˈstreiʃənz	n. 管弦乐编曲, 管弦乐作曲法( orchestration的复数形式 )
+orchestrations	7	ˌɔ:kiˈstreiʃənz	n. 管弦乐编曲, 管弦乐作曲法( orchestration的复数形式 )
 orchestrator	9		[医]管弦乐演奏家
 orchestrelle	10	,ɔ:ki'strel	机械簧风琴
 orchestrina	10	,ɔ:ki'stri:nә	(=orchestrion) n.[音]奥开斯特里翁琴(能模仿管弦乐队各种音色的机械乐器)
@@ -2680,7 +2680,7 @@ orchidology	10	,ɔki'dɔlәdʒi	n. 兰学, 兰园艺
 orchidomania	10	,ɔ:kidә'meiniә	爱兰癖
 orchidomaniac	10	,ɔ:kidә'meiniæk	兰迷
 orchidopexy	10	'ɔ:kidәu,peksi	睾丸固定术
-orchids	10	ˈɔ:kɪdz	n. 兰花( orchid的复数形式 )
+orchids	5	ˈɔ:kɪdz	n. 兰花( orchid的复数形式 )	n. 兰花, 淡紫色	[医] 兰科植物
 orchil	10	'ɒ:tʃil	n. 苔色素, 染料衣(产生苔色素之地衣)	[化] 苔色素
 orchis	10	'ɒ:kis	n. 兰花	[医] 睾丸
 orchises	10	'ɔːkɪs	n. 红门兰；兰花
@@ -2688,16 +2688,16 @@ orchitis	10	ɒ:'kaitis	n. 睾丸炎	[医] 睾丸炎
 orcs	7		n. 奥克斯（半兽人）
 ord	4		abbr. 研究与开发处（Office for Research and Development）
 ordain	6	ɒ:'dein	vt. 注定, 规定, 任命	vi. 颁布命令
-ordained	7	ɔ:ˈdeɪnd	v. 任命（某人）为牧师( ordain的过去式和过去分词 ); 授予（某人）圣职; （上帝、法律等）命令; 判定
-ordaining	10	ɔ:ˈdeɪnɪŋ	v. 任命（某人）为牧师( ordain的现在分词 ); 授予（某人）圣职; （上帝、法律等）命令; 判定
-ordains	10	ɔ:ˈdeɪnz	v. 任命（某人）为牧师( ordain的第三人称单数 ); 授予（某人）圣职; （上帝、法律等）命令; 判定
+ordained	6	ɔ:ˈdeɪnd	v. 任命（某人）为牧师( ordain的过去式和过去分词 ); 授予（某人）圣职; （上帝、法律等）命令; 判定
+ordaining	6	ɔ:ˈdeɪnɪŋ	v. 任命（某人）为牧师( ordain的现在分词 ); 授予（某人）圣职; （上帝、法律等）命令; 判定
+ordains	6	ɔ:ˈdeɪnz	v. 任命（某人）为牧师( ordain的第三人称单数 ); 授予（某人）圣职; （上帝、法律等）命令; 判定
 ordeal	5	ɒ:'di:l	n. 严酷考验, 痛苦经历, 煎熬	[法] 神裁判法, 严酷的考验, 痛苦的经验
-ordeals	10	ɔ:ˈdi:lz	n. 严峻的考验, 苦难的经历( ordeal的复数形式 )
+ordeals	5	ɔ:ˈdi:lz	n. 严峻的考验, 苦难的经历( ordeal的复数形式 )
 order	1	'ɒ:dә	n. 次序, 规则, 命令	vi. 命令, 定货	vt. 整理, 命令, 定购	n. 顺序, 阶数
 order of nature	1		自然规律
 order-processing	10	ˈɔ:də prəʊˈsesɪŋ	订单处理
-ordered	6		a. 安排好的, 有规律的, 有条理的, 整齐的	[计] 顺序的
-ordering	5	'ɔ:dәriŋ	n. 有序化	[计] 定序; 排序
+ordered	1		a. 安排好的, 有规律的, 有条理的, 整齐的	[计] 顺序的
+ordering	1	'ɔ:dәriŋ	n. 有序化	[计] 定序; 排序
 orderless	10	'ɔ:dәlis	a. 无条理的,不整齐的
 orderliness	8	'ɒ:dәlinis	n. 整齐状态, 条理性, 秩序井然
 orderly	5	'ɒ:dәli	a. 有秩序的, 整齐的, 值班的	n. 护理员, 清道夫, 传令兵, 勤务兵	adv. 依次地, 顺序地
@@ -2709,7 +2709,7 @@ ordinand	10	.ɒ:di'nænd	n. 神职候选人
 ordinands	10	'ɔ:dinænd, ,ɔ:di'nænd	n. 圣职候选人
 ordinant	10	'ɔ:dinәnt	a. 命令的,指示的,规定的
 ordinariate	10	,ɔ:dә'neriit	主教等的辖区
-ordinaries	10	ˈɔ:dinəriz	n. 普通的( ordinary的名词复数 ); 平常的; 平庸的; 平淡的
+ordinaries	2	ˈɔ:dinəriz	n. 普通的( ordinary的名词复数 ); 平常的; 平庸的; 平淡的
 ordinarily	5	'ɒ:dinәrili	adv. 通常, 普通, 一般地
 ordinariness	7		n. 平凡；平常(ordinary的变形)
 ordinary	2	'ɒ:dinәri	a. 平常的, 普通的, 平凡的	n. 平常的人(或事)
@@ -2720,7 +2720,7 @@ ordinary national certificate	3		(英国的)国家普通考试合格证书
 ordinary seaman	5	ˈɔ:dinəri ˈsi:mən	n. 见习水兵, 普通海员
 ordinate	9	'ɒ:dineit	n. 纵线, 纵座标	[医] 纵座标
 ordination	6	.ɒ:di'neiʃәn	n. 任命, 授神职(礼), 颁布法令, 排列
-ordinations	10	ˌɔ:dinˈeɪʃənz	n. 授予神职( ordination的复数形式 ); 授圣职
+ordinations	6	ˌɔ:dinˈeɪʃənz	n. 授予神职( ordination的复数形式 ); 授圣职
 ordinator	9		[医]苯？唑酮[中枢兴奋药]
 ordinee	10	.ɒ:di'ni:	n. 新任教会执事
 ordines	10	'ɔ:dini:z	ordo的复数
@@ -2778,17 +2778,17 @@ organify	10	ɔ:'^ænifai	使有机化, 变成有机物
 organisation	1	,ɔ: ^әnaizeiʃən; - ni'z-	n. 组织, 团体, 体制, 编制
 organisational	4		a. organise的变形
 organisationally	9		adv. organise的变形
-organisations	10	,ɔːɡənaɪ'zeɪʃən	n. 组织；团体（等于organization）
+organisations	1	,ɔːɡənaɪ'zeɪʃən	n. 组织；团体（等于organization）
 organise	2	'ɒ:gәnaiz	vt. 组织, 有机化, 给予生机
-organised	4		a. 有组织的, 组织起来的
+organised	2		a. 有组织的, 组织起来的
 organiser	4		[经] 组织者, 创立人, 发起人
-organising	7		组织
+organising	2		组织
 organism	3	'ɒ:gәnizm	n. 生物, 有机体, 社会组织	[医] 生物[体],[有]机体
 organismal	9	ɔ:^ә'nizmәl	有机体的, 生物的
 organismic	9		[医]有机体的, 生物的
-organisms	10	'ɔrgən,ɪzəm	n. 有机物( organism的复数形式 ); 有机体; 生物; 有机体系
+organisms	3	'ɔrgən,ɪzəm	n. 有机物( organism的复数形式 ); 有机体; 生物; 有机体系
 organist	6	'ɒ:gәnist	n. 风琴弹奏者
-organists	10	ˈɔ:ɡənists	n. 风琴演奏者, 风琴手( organist的复数形式 )
+organists	6	ˈɔ:ɡənists	n. 风琴演奏者, 风琴手( organist的复数形式 )
 organizable	10	'ɒ:gәnaizәbl	a. 可变为有机体的, 可组织化的
 organization	1	.ɒ:gәnai'zeiʃәn	n. 组织, 结构, 团体, 体制	[医] 组织, 机构, 机化(血栓或坏死组织)
 organization man	1	ˌɔ:ɡənaiˈzeiʃən mæn	（组织机构内）驯顺的成员，（大公司内）听话的职员
@@ -2796,13 +2796,13 @@ organizational	4	.ɒ:gәnai'zeiʃәnәl	a. 组织的	[法] 组织的, 编制的,
 organizationally	8		adv. organizational的变形
 organizator	10	'ɔ:^әnaizeitә	形成体, 组织者
 organize	2	'ɒ:gәnaiz	vt. 组织, 有机化, 给予生机	vi. 组织起来
-organized	4	'ɔ:^әnaizd	a. 有组织的, 组织起来的
-organized crime	4	ˈɔ:ɡənaizd kraɪm	有组织的罪行, 犯罪集团（的活动）
-organized labor	4	ˈɔ:ɡənaizd ˈleibə	n. 隶属工会的工人
+organized	2	'ɔ:^әnaizd	a. 有组织的, 组织起来的
+organized crime	2	ˈɔ:ɡənaizd kraɪm	有组织的罪行, 犯罪集团（的活动）
+organized labor	2	ˈɔ:ɡənaizd ˈleibə	n. 隶属工会的工人
 organizer	4	'ɒ:gәnaizә	n. 组织者, 编制者, 创立者, 组织导体	[医] 组织导体, 机化中心(胚)
-organizers	10	'ɔ:ɡənaɪzəz	n. 组织者( organizer的复数形式 ); 备忘记事本, 电子笔记本
-organizes	10	ˈɔrɡəˌnaɪziz	v. 组织( organize的第三人称单数 ); 成立; 安排; 规划
-organizing	6		[经] 组织
+organizers	4	'ɔ:ɡənaɪzəz	n. 组织者( organizer的复数形式 ); 备忘记事本, 电子笔记本
+organizes	2	ˈɔrɡəˌnaɪziz	v. 组织( organize的第三人称单数 ); 成立; 安排; 规划
+organizing	2		[经] 组织
 organo	10	'ɔ:ɡәnәu. ɔ:'ɡænәu	a. 有机金属的
 organo-chlorine	10	,ɔːɡənəʊ'klɔːriːn	n. 有机氯；有机氯杀虫剂	a. 有机氯的；有机氯杀虫剂的
 organobentonite	10	,ɔ:^әnәu'bentәnait	有机膨润土
@@ -2842,7 +2842,7 @@ orgiac	10	'ɔ:dʒiæk	a. 狂欢的, 放荡的
 orgiast	10	'ɔ:dʒiæst	n. (古希腊、古罗马时)参加秘密祭神仪式者
 orgiastic	9	.ɒ:dʒi'æstik	a. 狂欢的
 orgie	10	'ɔ:dʒi	n. 纵酒狂欢,纵欲,放荡
-orgies	10	ˈɔ:dʒi:z	n. 狂欢宴会( orgy的名词复数 ); 无节制的活动
+orgies	6	ˈɔ:dʒi:z	n. 狂欢宴会( orgy的名词复数 ); 无节制的活动
 orgman	10	'ɔ:^mәn	[美口]=organization man
 orgone	10	'ɔ:^әjn	n. & adj.[心]生命力(的)
 orgue	10	ɔ:^	千斤闸
@@ -2867,25 +2867,25 @@ oriental rug	5		东方地毯
 orientalism	8	.ɒ:ri'entәlizm	n. 东方式, 东方语风格, 东方知识, 东方学
 orientalist	8	.ɒ:ri'entәlist	n. 东方通, 研究东方学者
 orientalize	10	.ɒ:ri'entәlaiz	v. (使)东方化
-orientals	10	ˌɔ:riˈentəlz	n. 东方的, 东方人的, 东方文化的( oriental的复数形式 )
+orientals	5	ˌɔ:riˈentəlz	n. 东方的, 东方人的, 东方文化的( oriental的复数形式 )
 orientate	6	'ɔ:rienteit	v. 向东, 朝向
-orientated	9	ˈɔ:ri:enˌteɪtid	v. 朝向( orientate的过去式和过去分词 ); 面向; 确定方向; 使适应
-orientates	10	ˈɔ:ri:enˌteɪts	v. 朝向( orientate的第三人称单数 ); 面向; 确定方向; 使适应
-orientating	10	ˈɔ:ri:enˌteɪtɪŋ	v. 朝向( orientate的现在分词 ); 面向; 确定方向; 使适应
+orientated	6	ˈɔ:ri:enˌteɪtid	v. 朝向( orientate的过去式和过去分词 ); 面向; 确定方向; 使适应
+orientates	6	ˈɔ:ri:enˌteɪts	v. 朝向( orientate的第三人称单数 ); 面向; 确定方向; 使适应
+orientating	6	ˈɔ:ri:enˌteɪtɪŋ	v. 朝向( orientate的现在分词 ); 面向; 确定方向; 使适应
 orientation	3	.ɒ:rien'teiʃәn	n. 定方位, 适应, 向东方	n. 方向	[计] 方向
 orientational	10	ɔ:rɪen'teɪʃənl	a. 定向的, 定位的
-orientations	10	ɔ:rɪen'teɪʃnz	n. 方向( orientation的复数形式 ); 定位; （任职等前的）培训; 环境判定
+orientations	3	ɔ:rɪen'teɪʃnz	n. 方向( orientation的复数形式 ); 定位; （任职等前的）培训; 环境判定
 orientator	10	'ɔ:rienteitә	飞行感觉模拟器, 定向器
-oriented	6	'ɒ:rientid	a. 导向的	[电] 定向的
+oriented	4	'ɒ:rientid	a. 导向的	[电] 定向的
 orienteer	9	,ɔ:rien'tiә(r),,әj-	vi.进行定向赛跑
 orienteering	8	.ɒ:rien'tiәriŋ	n. 定向越野比赛
-orienting	9		[计] 确定方向
+orienting	4		[计] 确定方向
 orientometer	10	,ɔ:riәn'tɔmitә	结构取向性测定器
 orientomycin	10	,ɔ:riәntә'maisin	东方霉素
-orients	10	ɔ:rɪənst	n. 东方, 亚洲( orient的名词复数 ); [the Orient] 东半球
+orients	4	ɔ:rɪənst	n. 东方, 亚洲( orient的名词复数 ); [the Orient] 东半球
 orifice	7	'ɒrifis	n. 孔口	[医] 口, 管口
 orificemeter	10	,ɔrifi'semitә	锐孔流速计, 测流孔
-orifices	10	ˈɔ:rəfɪsiz	n. 孔( orifice的复数形式 ); 洞口; 孔口
+orifices	7	ˈɔ:rəfɪsiz	n. 孔( orifice的复数形式 ); 洞口; 孔口
 orificial	10	ɔ:ri'fiʃәl	口的, 孔的
 orificium	10	,ɔri'fiʃjәm	孔, 口
 oriflamme	10	'ɒriflæm	n. 军旗, 旗帜
@@ -2899,17 +2899,17 @@ original sin	3		n. 原罪
 originalism	9		原意主义
 originality	6	ә.ridʒә'næliti	n. 创意, 新奇, 独创能力, 原始
 originally	2	ә'ridʒәnli	adv. 本来, 原来, 最初, 就起源而论, 独创地
-originals	10	ә'ridʒәnәlz	n. 原稿；原件（original的复数）
+originals	1	ә'ridʒәnәlz	n. 原稿；原件（original的复数）	a. 最初的, 原始的, 有创意的	n. 原物, 原作
 originate	4	ә'ridʒineit	vt. 创始, 发明, 发起	vi. 发源, 发生, 起航	[计] 发自
 originate from	4		发源于
 originate in	4	əˈridʒineit in	归因于…, 产生于…; 起源
 originate with	4		由某人发起
-originated	10	əˈridʒineitid	v. 起源于, 来自, 产生( originate的过去式和过去分词 ); 创造; 创始; 开创
-originates	10	əˈridʒineits	v. 起源于, 来自, 产生( originate的第三人称单数 ); 创造; 创始; 开创
-originating	8		[计] 起源, 始发, 发信
+originated	4	əˈridʒineitid	v. 起源于, 来自, 产生( originate的过去式和过去分词 ); 创造; 创始; 开创
+originates	4	əˈridʒineits	v. 起源于, 来自, 产生( originate的第三人称单数 ); 创造; 创始; 开创
+originating	4		[计] 起源, 始发, 发信
 origination	8	ә.ridʒi'neiʃәn	n. 开始, 起始, 起源
 originator	6	ә'ridʒәneitә(r)	n. 创始人, 发明者, 起源, 起因, 来源	[计] 源发站, 始发站, 始发者
-originators	10	əˈrɪdʒəˌneɪtəz	n. 创作者( originator的复数形式 ); 发起人; 开山祖; 起因
+originators	6	əˈrɪdʒəˌneɪtəz	n. 创作者( originator的复数形式 ); 发起人; 开山祖; 起因
 origo	10	'ɔ:ri^әu	起点
 orileyite	10	ɔ:'rili,ait	砷铜铁矿
 orinasal	10	,ɔ:ri'neizl	n. & adj.[语]鼻化元音(的)
@@ -2917,7 +2917,7 @@ orinase	10	'ɔrineis	(降血糖剂)山地酶, 甲糖宁, 甲苯磺丁脲
 orinoco	9	,ɔri'nәjkәj	奥里诺科河[南美洲北部]
 orinotherapy	10	ɔ,rainә'θerәpi	高山疗法
 oriole	8	'ɒ:riәul	n. 金黄鹂
-orioles	10	ˈɔ:riəulz	n. 金莺类, 白头翁科的小鸟( oriole的复数形式 )
+orioles	8	ˈɔ:riəulz	n. 金莺类, 白头翁科的小鸟( oriole的复数形式 )
 orion	6	әu'raiәn	n. 俄里翁(希腊神话人物), 猎户星座
 orison	10	'ɒ:rizn	n. 祈祷
 ork	10	ɔ:k	[美口]=orchestra
@@ -2941,9 +2941,9 @@ ornamental	5	.ɒ:nә'mentl	n. 装饰物, 观赏植物	a. 装饰性的, 装饰的
 ornamentalist	10	,ɔ:nә'mentәlist	n. 装饰家
 ornamentally	10	ˌɔ:nə'mentəlɪ	adv. 装饰地, 用作装饰品地
 ornamentation	7	,ɔ:nәmen'teiʃәn	n. 装饰, 装饰术, 装饰品, 修饰
-ornamented	9	'ɔ:nəməntɪd	a. 花式字体的	v. 装饰, 点缀, 美化( ornament的过去式和过去分词 )
+ornamented	5	'ɔ:nəməntɪd	a. 花式字体的	v. 装饰, 点缀, 美化( ornament的过去式和过去分词 )
 ornamenter	10	'ɔ:nəmentər	装饰者
-ornamenting	10	ˈɔ:nəməntɪŋ	v. 装饰, 点缀, 美化( ornament的现在分词 )
+ornamenting	5	ˈɔ:nəməntɪŋ	v. 装饰, 点缀, 美化( ornament的现在分词 )
 ornamycin	10	,ɔ:nә'maisin	装饰霉素
 ornate	5	ɒ:'neit	a. 装饰的, 华丽的
 ornately	8	ɔ:'neitli	adv. 装饰过分地；词藻华丽地
@@ -3010,11 +3010,11 @@ orph	10	'ɔ:f	abbr. orphan 孤儿; 失去生母的幼小动物; orphanage 孤儿
 orphan	5	'ɒ:fәn	n. 孤儿	a. 无双亲的, 孤儿的	vt. 使成孤儿	[计] 弧体
 orphan drug	5	ˈɔ:fən drʌɡ	用来治疗罕见疾病的药物
 orphanage	5	'ɒ:fәnidʒ	n. 孤儿院, 孤儿身份	[法] 孤儿身份, 孤儿, 孤儿院
-orphanages	10	ˈɔ:fənɪdʒz	n. 孤儿院( orphanage的复数形式 )
+orphanages	5	ˈɔ:fənɪdʒz	n. 孤儿院( orphanage的复数形式 )	n. 孤儿院, 孤儿身份	[法] 孤儿身份, 孤儿, 孤儿院
 orphaned	6	ˈɔ:fənd	[计][修]孤立
 orphanhood	10	'ɒ:fәnhud	n. 孤儿的身份, 孤儿
 orphanize	10	'ɔ:fənaiz	vt. 使成孤儿
-orphans	10	'ɔrfən	n. 孤儿( orphan的名词复数 )
+orphans	5	'ɔrfən	n. 孤儿( orphan的名词复数 )
 orpharion	10	ɔ:'færiәn	n. [音]奥法里昂琴
 orpheus	7	'ɒ:fiәs	n. 奥菲士(希腊神话人物)
 orphic	9	'ɒ:fik	a. 奥菲士的, 奥菲士教的, 神秘的
@@ -3075,7 +3075,7 @@ orthodox	4	'ɒ:θәdɒks	a. 正统的, 传统的, 惯常的
 orthodox church	4		n. 希腊正教；东正教
 orthodox judaism	5		正统派犹太教
 orthodox sleep	4	ˈɔ:θədɔks sli:p	正相睡眠
-orthodoxies	10	ˈɔ:θəˌdɔksi:z	n. <正>正统观念( orthodoxy的复数形式 ); 普遍接受的观点; 正统的信仰[做法]; 正教会
+orthodoxies	5	ˈɔ:θəˌdɔksi:z	n. <正>正统观念( orthodoxy的复数形式 ); 普遍接受的观点; 正统的信仰[做法]; 正教会
 orthodoxy	5	'ɒ:θәdɒksi	n. 正统说法, 正教, 信奉正教
 orthodrome	10	'ɔ:θәdrәum	大圆弧, 大圆圈线, 大圆航线
 orthodromic	10	,ɔ:θә'drɔmik	a. [生理](神经纤维等)顺行的, 顺向传导的
@@ -3123,9 +3123,9 @@ orthomolecular	9	,ɔ:θәjmәj'lekjjlә(r)	a. [医]调整分子(法)的
 orthomorphism	10	,ɔ:θә'mɔ:fizәm	正交射
 orthomutation	10	ɔ:θәmju:'teiʃәn	定向突变
 orthopaedic	6	,ɔ:θәu'pi:dik	a. 整形术的, 整形学的
-orthopaedics	9	,ɔ:θәu'pi:diks	n. 矫形术, 矫形外科学, 矫形学, 矫正术
+orthopaedics	6	,ɔ:θәu'pi:diks	n. 矫形术, 矫形外科学, 矫形学, 矫正术
 orthopedic	6	,ɔ:θәu'pi:dik	a. 整形术的, 整形学的	[医] 矫形的, 矫正的, 矫形外科的
-orthopedics	8	,ɔ:θәu'pi:diks	n. 矫形术, 矫形外科学, 矫形学, 矫正术	[医] 矫形外科学
+orthopedics	6	,ɔ:θәu'pi:diks	n. 矫形术, 矫形外科学, 矫形学, 矫正术	[医] 矫形外科学
 orthopedist	8	,ɔ:θәj'pi:dist	[医] 矫形外科医师
 orthophony	10	ɔ:'θɔfәni	发音正常
 orthophyre	10	'ɔ:θәfaiә	正长斑岩
@@ -3211,13 +3211,13 @@ osborne	5		n. 奥斯本（男子名）
 osbourne	9		奥斯本（人名）
 oscar	4	'ɔskә	n. 奥斯卡金像奖, 钱, 现金
 oscar mike	4		（军事字母表）Oscar Mike，表示正在移动或执行任务
-oscars	10	ˈɒskəs	abbr. one-way synchronous collision avoidance and ranging system
+oscars	4	ˈɒskəs	abbr. one-way synchronous collision avoidance and ranging system
 oscedo	10	ɔ'si:dәu	呵欠
 osciducer	10	,ɔsi'dʌsә	中频偏移传感器, 振荡传感器
 oscillate	6	'ɒsileit	vi. 振动, 彷徨, 犹豫	vt. 使振动, 使动摇
-oscillated	10	ˈɔsəˌleɪtid	v. （使）摆动( oscillate的过去式和过去分词 )
-oscillates	10	ˈɔsəˌleɪts	n. （使）摆动( oscillate的名词复数 )	v. （使）摆动( oscillate的第三人称单数 )
-oscillating	8		[计] 振荡的
+oscillated	6	ˈɔsəˌleɪtid	v. （使）摆动( oscillate的过去式和过去分词 )
+oscillates	6	ˈɔsəˌleɪts	n. （使）摆动( oscillate的名词复数 )	v. （使）摆动( oscillate的第三人称单数 )
+oscillating	6		[计] 振荡的
 oscillation	6	ɒsi'leiʃәn	n. 振动, 动摇, 变动, 彷徨, 电波	[医] 振动, 摆动
 oscillator	8	'ɒsileitә	n. 动摇的人, 摆动物, 振动器	[化] 振动式输送机
 oscillatory	9	'ɒsilәtәri	a. 振动的, 动摇的, 变动的	[电] 振荡的
@@ -3254,7 +3254,7 @@ osculum	10	'ɒskjulәm	n. 排水孔, 出水口, 吸附器官, 吸盘	[医] 小�
 osf	7		[计] 开放软件基金会
 osgood	9		奥斯古德
 osier	10	'әuʒә	n. 柳, 柳条	a. 柳条做的
-osiers	10	ˈəuʒəz	n. 柳树, 柳条( osier的复数形式 )
+osiers	10	ˈəuʒəz	n. 柳树, 柳条( osier的复数形式 )	n. 柳, 柳条	a. 柳条做的
 osiery	10	'əʊzɪərɪ	柳条制品, 柳树区; 柳林
 osifer	10	'ɔsifә	[美俚]军官, 官吏
 osiris	8	әu'sairis	n. 奥西里斯(司阴府之神)
@@ -3329,7 +3329,7 @@ ossific	10	ɔ'sifik	a. [生理]骨化的,成骨的
 ossificatio	10	,ɔsifi'keiʃiәu	[拉]骨化
 ossification	9	.ɒsifi'keiʃәn	n. 成骨, 变骨, 骨化, (思想的)僵化	[医] 骨化
 ossified	9	'ɔsifaid	a. 已骨化的；僵化的
-ossifies	10	ˈɔsəˌfaɪz	v. 骨化, 硬化, 使僵化( ossify的第三人称单数 )
+ossifies	9	ˈɔsəˌfaɪz	v. 骨化, 硬化, 使僵化( ossify的第三人称单数 )
 ossiform	10	'ɔsifɔ:m	骨形的, 顶端突起的
 ossifrage	10	'ɒsifridʒ	n. 鱼鹰
 ossify	9	'ɒsifai	vt. 使骨化, 使硬化, 使僵化	vi. 骨化, 硬化, 变得极端保守
@@ -3387,7 +3387,7 @@ osteonecrosis	10	ɔstiәune'krәusis	骨坏死
 osteopath	9	'ɒstiәpæθ	n. 整骨医生	[医] 按骨术医士
 osteopathic	9	.ɒstiә'pæθik	a. 整骨术的	[医] 骨病的, 按骨术的
 osteopathist	10	,ɔsti'ɔpәθist	(=osteopath) n.接骨医生,正骨医生
-osteopaths	10	ˈɔstiəupæθs	n. 整骨疗法家( osteopath的复数形式 )
+osteopaths	9	ˈɔstiəupæθs	n. 整骨疗法家( osteopath的复数形式 )
 osteopathy	9	.ɒsti'ɒpәθi	n. 整骨术	[医] 骨病, 按骨术, 整骨术
 osteopenia	10	ɒsti:əʊ'pi:nɪə	骨质减少
 osteoperiostitis	10	,ɔstiәu,periәs'taitis	骨膜炎
@@ -3426,9 +3426,9 @@ ostracise	8	'ɔstrәsaiz	vt. 流放, 与...绝交, 隔离, 孤立, 排斥
 ostracism	8	'ɒstrәsizm	n. 流放, 放逐, 排斥	[法] 流放, 放逐, 排斥
 ostracization	10	,ɔstrəsai'zeiʃən; -si'z-	n. ostracize的变形
 ostracize	7	'ɒstrәsaiz	vt. 流放, 放逐, 排斥
-ostracized	9	ˈɔstrəˌsaɪzd	v. 放逐( ostracize的过去式和过去分词 ); 流放; 摈弃; 排斥
-ostracizes	10	ˈɔstrəˌsaɪziz	v. 放逐( ostracize的第三人称单数 ); 流放; 摈弃; 排斥
-ostracizing	10	ˈɔstrəˌsaɪzɪŋ	v. 放逐( ostracize的现在分词 ); 流放; 摈弃; 排斥
+ostracized	7	ˈɔstrəˌsaɪzd	v. 放逐( ostracize的过去式和过去分词 ); 流放; 摈弃; 排斥
+ostracizes	7	ˈɔstrəˌsaɪziz	v. 放逐( ostracize的第三人称单数 ); 流放; 摈弃; 排斥
+ostracizing	7	ˈɔstrəˌsaɪzɪŋ	v. 放逐( ostracize的现在分词 ); 流放; 摈弃; 排斥
 ostracod	10	'ɔstrә,kɔd	n. 介形亚纲动物
 ostracode	10	ɒstrə'kəʊd	n. 介形亚纲动物
 ostracoderm	10	'ɔstrәkәj,d\\\\:m, ɔs'trækә-	[古生]n.& adj.甲胄鱼(的)
@@ -3439,7 +3439,7 @@ ostrea	10	'ɔstriə	n. [古生物]牡蛎属
 ostreasterol	10	,ɔstri'æstәrɔl	牡蛎甾醇
 ostrejculture	10	'ɔstrii,kʌitʃә( r)	n. 牡蛎养殖
 ostrich	7	'ɒstritʃ	n. 鸵鸟
-ostriches	10	ˈɔstrɪtʃiz	n. 鸵鸟( ostrich的复数形式 ); 逃避现实的人, 不愿正视现实者
+ostriches	7	ˈɔstrɪtʃiz	n. 鸵鸟( ostrich的复数形式 ); 逃避现实的人, 不愿正视现实者
 ostrichlike	10	'ɔstritʃlaik	a. 鸵鸟般的
 ostruthin	10	'ɔstruθin	欧前胡精, 王草黄
 osvaldo	8		奥斯瓦尔多（人名）
@@ -3504,10 +3504,10 @@ ottawa	7	'ɔtәwә	n. 渥太华
 ottawas	10	'ɒtəwə	n. 渥太华（加拿大首都）
 otter	6	'ɒtә	n. 水獭, 水獭皮
 ottered	10	'ɒtə	n. 【动物】水獭(Lutra canadensis)；=sea otter
-otters	10	ˈɔtəz	n. （水）獭( otter的复数形式 ); 獭皮
+otters	6	ˈɔtəz	n. （水）獭( otter的复数形式 ); 獭皮
 otto	5	'ɒtәu	n. 玫瑰油
 ottoman	6	'ɔtәmәn	a. 土耳其人的；土耳其民族的；土耳其帝国的（等于Turkish）
-ottomans	10	'ɒtəmənz	n. （无靠背、无扶手的）长软椅( ottoman的名词复数 ); （装有厚垫靠背的）褥榻; 软垫搁脚凳; [纺织业]粗横棱纹织
+ottomans	6	'ɒtəmənz	n. （无靠背、无扶手的）长软椅( ottoman的名词复数 ); （装有厚垫靠背的）褥榻; 软垫搁脚凳; [纺织业]粗横棱纹织
 ottos	10	ˈɔtəuz	n. 玫瑰油( otto的名词复数 )
 ottrelite	10	ɒtrɪ'laɪt	粒硬绿泥石
 ]=])
@@ -3545,7 +3545,7 @@ oulopholite	10	u'lәufә,lait	石膏
 oulorrhagia	10	,ulә'reidʒiә	(=ulorrhagia)齿龈出血
 ounce	5	auns	n. 盎司, 少量, 雪豹	[医] 英两, Г
 ouncedal	10	'aunsdәl	[力]盎斯达耳(英制力单位)
-ounces	10	aunsiz	n. 盎司( ounce的复数形式 ); <口>少量, 一点儿
+ounces	5	aunsiz	n. 盎司( ounce的复数形式 ); <口>少量, 一点儿
 oundle	9		昂德尔
 oup	8		abbr. 牛津大学出版社（Oxford University Press）
 ouphe	10	'u:fi:	n. 小精灵; 矮人; 淘气鬼; 恶人
@@ -3563,10 +3563,10 @@ ousbeckite	10	'u:zbe,kait	水钒铜矿
 ousel	10	'u:zl	(=ouzel) n.鹤类的小鸟,乌鸫
 ousia	10	u:'si:ɑ:	[希]=essence
 oust	5	aust	vt. 逐出, 罢黜, 剥夺, 驱逐	[法] 驱逐, 剥夺, 免职
-ousted	7	austid	v. 驱逐( oust的过去式和过去分词 ); 革职; 罢黜; 剥夺
+ousted	5	austid	v. 驱逐( oust的过去式和过去分词 ); 革职; 罢黜; 剥夺
 ouster	7	'ajstә(r)	n. 驱逐, 撵走, 剥夺	[法] 驱逐, 撵走, 剥夺
-ousting	9	austɪŋ	v. 驱逐( oust的现在分词 ); 革职; 罢黜; 剥夺
-ousts	10	austs	v. 驱逐( oust的第三人称单数 ); 革职; 罢黜; 剥夺
+ousting	5	austɪŋ	v. 驱逐( oust的现在分词 ); 革职; 罢黜; 剥夺
+ousts	5	austs	v. 驱逐( oust的第三人称单数 ); 革职; 罢黜; 剥夺
 out	1	aut	a. 外面的, 熄灭的, 结束的	adv. 在外, 熄灭, 出现	prep. 出自, 离去, 向
 out and about	1		能够外出走动
 out and away	1		远远地, 大大地
@@ -3595,7 +3595,7 @@ out of count	2		不计其数的
 out of curiosity	4	aut ɔv ˌkjuəriˈɔsiti	出于好奇心
 out of danger	2		脱离危险
 out of door	1		在户外
-out of drawing	2		画得不精确的, 不协调的
+out of drawing	1		画得不精确的, 不协调的
 out of employ	2		失业
 out of fashion	2		不合时尚,不时兴的,过时
 out of fix	2		摆脱困境;已损坏,需要修理;心绪不好,身体欠佳
@@ -3636,7 +3636,7 @@ out of question	1		毫无疑问
 out of range	1		在射程外
 out of reach	1	aut ɔv ri:tʃ	手够不着, 达不到
 out of revenge	4		报复性的,出于报复
-out of running	3		不参加比赛, 没有赢的希望
+out of running	1		不参加比赛, 没有赢的希望
 out of scale	2		不合规定比例
 out of season	1		过时, 不合时令
 out of shape	2		走形了,变样了,不成样子;身体不佳,竞技状态不佳
@@ -3647,7 +3647,7 @@ out of spite	4		出于恶意
 out of square	2		不成直角, 不一致
 out of store	1		耗尽
 out of straight	2		不直,歪歪斜斜,脱离正道
-out of stuck	4		摆脱困境
+out of stuck	2		摆脱困境
 out of style	1		过时,不时兴,不时髦
 out of sympathy	3		出于同情
 out of taste	3		没有鑑赏力的,粗俗的,缺乏风味的
@@ -3730,15 +3730,15 @@ outa	9	'u:tə	[医]龈
 outachieve	10	,autә'tʃi:v	vt.在成就上超过,胜过
 outact	10	.aut'ækt	vt. 在演技上胜过
 outage	6	'autidʒ	n. (水、电、煤)断供, 储运损耗	[化] (蓄水池为了水膨胀)预留的容量; 排出量
-outages	10	ˈaʊtɪdʒz	n. （尤指电力的）断供期, 断供( outage的复数形式 )
+outages	6	ˈaʊtɪdʒz	n. （尤指电力的）断供期, 断供( outage的复数形式 )
 outargue	10	aut'ɑ:^ju:	vt.在辩论中胜过,驳倒
 outate	10	aut'et	outeat的过去式
 outback	7	'aut'bæk	n. 内地	a. 内地的	adv. 在内地
 outbade	10	aut'beid	outbid的过去式
 outbalance	10	.aut'bælәns	vt. 在重量上超过, (价值、影响)超过, 较为重要
 outbid	8	.aut'bid	vt. 出高于...的价钱
-outbidding	10	aʊtˈbɪdɪŋ	v. 出价高于（别人）( outbid的现在分词 )
-outbids	10	aʊtˈbɪdz	v. 出价高于（别人）( outbid的第三人称单数 )
+outbidding	8	aʊtˈbɪdɪŋ	v. 出价高于（别人）( outbid的现在分词 )
+outbids	8	aʊtˈbɪdz	v. 出价高于（别人）( outbid的第三人称单数 )
 outblaze	10	aut'bleiz	vi.发光芒,迸发热情	vt.亮光超过
 outbloom	10	aut'blu:m	开花比....茂盛
 outbluff	10	aut'blʌf	vt.[牌](打扑克时)用下大注的办法吓退对手
@@ -3749,36 +3749,36 @@ outbound	8	'autbaund	a. 开往国外的	[计] 出站
 outbox	10	'autbɒks	n. 待发箱	[计] 待发箱
 outbrave	10	aut'breiv	vt. 勇敢地面对..., 在勇气方面胜于, 压倒
 outbreak	4	'autbreik	n. 爆发, 暴动	[医] 暴发
-outbreaks	10	ˈautbreiks	n. 爆发, 突然发生( outbreak的复数形式 )
+outbreaks	4	ˈautbreiks	n. 爆发, 突然发生( outbreak的复数形式 )
 outbreed	10	.aut'bri:d	vt. 使远系繁殖, 使实行族外婚, 繁殖得比...快
 outbreeding	10	'autbri:diŋ	n. 远系繁殖
 outbuild	10	aut'bild	v. 比...建得更多(或更好)
 outbuilded	10	,aʊt'bɪld	vt. 比…建得更多（或更好）
 outbuilding	7	'aut.bildiŋ	n. 外屋	[经] 附属建筑物
-outbuildings	10	aʊt'bɪldɪŋz	n. 外屋（指车库、谷仓等）( outbuilding的复数形式 )
+outbuildings	7	aʊt'bɪldɪŋz	n. 外屋（指车库、谷仓等）( outbuilding的复数形式 )
 outburn	10	aut'bә:n	比...燃烧得更久
 outburst	5	'autbә:st	n. 爆发, 突发, 破裂, 暴乱
-outbursts	10	ˈaʊtˌbɜ:sts	n. （蒸汽, 怒气等的）爆发, 突发( outburst的复数形式 )
+outbursts	5	ˈaʊtˌbɜ:sts	n. （蒸汽, 怒气等的）爆发, 突发( outburst的复数形式 )
 outbye	10	,aut'bai	adv. [苏格兰英语]；在不远的地方
 outcamp	10	'autkæmp	n. 偏远的营地
 outcast	6	'autkæst	a. 被逐出的, 被遗弃的, 无家可归的	n. 被驱逐的人, 流浪者
 outcaste	10	'autkæst	n. 被逐出种姓的人	a. 被剥夺种姓的, 贱民的	vt. 使成为贱民
 outcasting	10	'aʊtkɑːst	n. 流浪的人；被驱逐的人	a. 被遗弃的；无家可归的；被逐出的
-outcasts	10	ˈaʊtˌkæsts	n. 被抛弃者, 被排斥者( outcast的复数形式 )
+outcasts	6	ˈaʊtˌkæsts	n. 被抛弃者, 被排斥者( outcast的复数形式 )
 outclass	7	.aut'klɑ:s	vt. 比...更高级, 远高于, 远胜于, 轻易击败
-outclassed	9	autˈklɑ:st	v. 比…高一等, 大大超过( outclass的过去式和过去分词 )
-outclasses	10	autˈklɑ:siz	v. 比…高一等, 大大超过( outclass的第三人称单数 )
-outclassing	10	autˈklɑ:sɪŋ	v. 比…高一等, 大大超过( outclass的现在分词 )
+outclassed	7	autˈklɑ:st	v. 比…高一等, 大大超过( outclass的过去式和过去分词 )
+outclasses	7	autˈklɑ:siz	v. 比…高一等, 大大超过( outclass的第三人称单数 )
+outclassing	7	autˈklɑ:sɪŋ	v. 比…高一等, 大大超过( outclass的现在分词 )
 outclearing	10	'autkliәriŋ	n. <英>[商]银行经票据交换所交换后应收入的总额
 outclimb	10	aut'klaim	vt.比…爬得高,比…高
 outcome	2	'autkʌm	n. 结果, 出口
 outcomer	10	'aut,kʌmә	n. 外来者, 外国人
-outcomes	10	ˈautkʌmz	n. 结果( outcome的复数形式 )
+outcomes	2	ˈautkʌmz	n. 结果( outcome的复数形式 )	n. 结果, 出口
 outcorner	10	'autkɔ:nә	(棒球)外角
-outcries	10	ˈaʊtˌkraɪz	n. 高声叫喊, 尖叫, 公开反对( outcry的名词复数 )
+outcries	6	ˈaʊtˌkraɪz	n. 高声叫喊, 尖叫, 公开反对( outcry的名词复数 )
 outcrop	6	'autkrɒp	n. 露出, 露头, 爆发	vi. 露出地表, 出现
-outcropping	7	aʊtk'rɒpɪŋ	出露地表; 矿苗
-outcrops	10	ˈautkrɔps	n. 露出地面的岩层( outcrop的名词复数 )
+outcropping	6	aʊtk'rɒpɪŋ	出露地表; 矿苗
+outcrops	6	ˈautkrɔps	n. 露出地面的岩层( outcrop的名词复数 )
 outcrossing	10	'autkrɔsiŋ	n. 异型杂交, 外交
 outcry	6	'autkrai	n. 尖叫, 倒彩, 强烈抗议, 喊价	vi. 喊叫	vt. 叫得比...响
 outcurve	10	'autkә:v	n. 外曲, 外曲线球	v. (使)外曲
@@ -3789,12 +3789,12 @@ outdated	5	.aut'deitid	a. 旧式的, 落伍的, 过时的
 outdid	8	aut'did	outdo的过去式
 outdiffuse	10	autdi'fju:s	向外漫射
 outdistance	8	aut'distәns	vt. 把...远远抛在后面, 大大超越
-outdistanced	10	aʊtˈdɪstənst	v. 把（竞争者）远远抛在后面( outdistance的过去式和过去分词 )
-outdistances	10	aʊtˈdɪstənsiz	v. 把（竞争者）远远抛在后面( outdistance的第三人称单数 )
-outdistancing	10	aʊtˈdɪstənsɪŋ	v. 把（竞争者）远远抛在后面( outdistance的现在分词 )
+outdistanced	8	aʊtˈdɪstənst	v. 把（竞争者）远远抛在后面( outdistance的过去式和过去分词 )
+outdistances	8	aʊtˈdɪstənsiz	v. 把（竞争者）远远抛在后面( outdistance的第三人称单数 )
+outdistancing	8	aʊtˈdɪstənsɪŋ	v. 把（竞争者）远远抛在后面( outdistance的现在分词 )
 outdo	6	.aut'du:	vt. 超越, 胜过, 战胜
 outdoes	10	ˌaʊtˈdʌz	v. 胜过( outdo的第三人称单数 )
-outdoing	10	aʊtˈdu:ɪŋ	v. 胜过( outdo的现在分词 )
+outdoing	6	aʊtˈdu:ɪŋ	v. 胜过( outdo的现在分词 )	vt. 超越, 胜过, 战胜
 outdone	7	aut'dʌn	outdo的过去分词
 outdoor	3	'autdɒ:	a. 户外的, 屋外的, 露天的
 outdoor sport	3	ˈautdɔ: spɔ:t	户外运动
@@ -3810,7 +3810,7 @@ outdrive	10	aut'draiv	驾车快于, 驾车技术胜过
 outdrop	10	autˊdrɒp	n. [棒球] 界外
 outdweller	10	'autdwelə	n. 外来居民, 非长期住户
 outeat	10	.aut'i:t	vt. 吃得比...多
-outed	10	autid	v. 伸出( out的过去式和过去分词 ); 揭露; 驱逐; 使熄灭
+outed	1	autid	v. 伸出( out的过去式和过去分词 ); 揭露; 驱逐; 使熄灭
 outen	10	'ajtən	prep. <方>从……里面
 outer	3	'autә	a. 外部的, 外面的, 在外的, 远离中心的	[机] 外部的, 外面的, 外侧的
 outer belt	3		= ring road
@@ -3826,38 +3826,38 @@ outermost	7	'autәmәust	a. 最外面的, 最远离中心的
 outerplanar	10	'autә,pleinә	外平面的
 outerwear	8	'ajtәweә(r)	n. 外衣, 外套
 outface	9	.aut'feis	vt. 无畏惧地面对, 蔑视
-outfaced	10	aʊtˈfeɪst	v. 盯得…局促不安, 睥睨( outface的过去式和过去分词 )
-outfaces	10	aʊtˈfeɪsiz	v. 盯得…局促不安, 睥睨( outface的第三人称单数 )
-outfacing	10	aʊtˈfeɪsɪŋ	v. 盯得…局促不安, 睥睨( outface的现在分词 )
+outfaced	9	aʊtˈfeɪst	v. 盯得…局促不安, 睥睨( outface的过去式和过去分词 )
+outfaces	9	aʊtˈfeɪsiz	v. 盯得…局促不安, 睥睨( outface的第三人称单数 )
+outfacing	9	aʊtˈfeɪsɪŋ	v. 盯得…局促不安, 睥睨( outface的现在分词 )
 outfall	8	'autfɒ:l	n. 河口, 排水口, 袭击
 outfield	6	'autfi:ld	n. 外场, (思想中的)未知世界, 边境
 outfielder	5	'ajtfi:ldә(r)	n. 外野手
-outfielders	10	ˈautfi:ldəz	n. 外场手( outfielder的复数形式 )
+outfielders	5	ˈautfi:ldəz	n. 外场手( outfielder的复数形式 )
 outfight	9	.aut'fait	vt. 打败
-outfighting	10	'autfaitiŋ	n. 远距离作战
+outfighting	9	'autfaitiŋ	n. 远距离作战
 outfile	10	ˊautfail	输出文件
 outfire	10	aut'faiә	灭火
 outfit	4	'autfit	n. 用具, 配备, 机构	vt. 配备, 供应	vi. 得到装备
-outfitted	9	ˈautfitid	v. 装备, 配置设备, 供给服装( outfit的过去式和过去分词 )
+outfitted	4	ˈautfitid	v. 装备, 配置设备, 供给服装( outfit的过去式和过去分词 )
 outfitter	6	'autfitә	n. 服饰用品商店
-outfitters	10	ˈautfitəz	n. 旅行用品商, 运动用具商( outfitter的复数形式 )
-outfitting	9	ˈautfitɪŋ	v. 装备, 配置设备, 供给服装( outfit的现在分词 )
+outfitters	6	ˈautfitəz	n. 旅行用品商, 运动用具商( outfitter的复数形式 )
+outfitting	4	ˈautfitɪŋ	v. 装备, 配置设备, 供给服装( outfit的现在分词 )
 outflank	8	.aut'flæŋk	vt. 包抄, 迂回, 智胜
-outflanked	10	autˈflæŋkt	v. 翼侧包围( outflank的过去式和过去分词 )
-outflanking	10	autˈflæŋkɪŋ	v. 翼侧包围( outflank的现在分词 )
-outflanks	10	autˈflæŋks	v. 翼侧包围( outflank的第三人称单数 )
+outflanked	8	autˈflæŋkt	v. 翼侧包围( outflank的过去式和过去分词 )
+outflanking	8	autˈflæŋkɪŋ	v. 翼侧包围( outflank的现在分词 )	vt. 包抄, 迂回, 智胜
+outflanks	8	autˈflæŋks	v. 翼侧包围( outflank的第三人称单数 )
 outflow	6	'autflәu	n. 流出, 流出物	[医] 流出, 传出, 流出物
-outflowing	10	'aʊtfləʊɪŋ	泄出
-outflows	10	ˈautfləuz	n. 流出, 外流( outflow的复数形式 )
+outflowing	6	'aʊtfləʊɪŋ	泄出
+outflows	6	ˈautfləuz	n. 流出, 外流( outflow的复数形式 )
 outflung	9	'autflʌŋ	a. 扔出的, 张开的
 outflux	10	'aut,flʌks	外向通量, 外流, 流出口, 出口
 outfly	10	.aut'flai	vt. 在飞行速度上胜过
 outfoot	10	.aut'fut	vt. 驶得比...快, (走、跑、跳)比...快
 outfought	10	aut'fɔ:t	outfight的过去式和过去分词
 outfox	8	.aut'fɒks	vt. 以计取胜
-outfoxed	10	aʊtˈfɔkst	v. <非正>智胜, 以计谋胜过, 比…更狡猾( outfox的过去式和过去分词 )
-outfoxes	10	aʊtˈfɔksiz	v. <非正>智胜, 以计谋胜过, 比…更狡猾( outfox的第三人称单数 )
-outfoxing	10	aʊtˈfɔksɪŋ	v. <非正>智胜, 以计谋胜过, 比…更狡猾( outfox的现在分词 )
+outfoxed	8	aʊtˈfɔkst	v. <非正>智胜, 以计谋胜过, 比…更狡猾( outfox的过去式和过去分词 )
+outfoxes	8	aʊtˈfɔksiz	v. <非正>智胜, 以计谋胜过, 比…更狡猾( outfox的第三人称单数 )
+outfoxing	8	aʊtˈfɔksɪŋ	v. <非正>智胜, 以计谋胜过, 比…更狡猾( outfox的现在分词 )
 outfront	10	,aut'frʌnt	adj. 坦白的; 直率的; 真诚的
 outfrown	10	,ajt'frajn	vt.以皱起眉头的愠怒表情使不再出声(或停止)
 outgame	10	aut'^eim	vt.在勇气(或精力)方面胜过
@@ -3870,53 +3870,53 @@ outgo	10	.aut'gәu	n. 外出, 支出, 出口	vt. 胜过, 优于
 outgoer	10	'aut,ɡəuə	n. 外出者, 出去者, 离去者
 outgoes	10	autˈɡəuz	v. 走得比…远或快, 优于( outgo的第三人称单数 )
 outgoing	5	'autgәuiŋ	n. 外出, 开支, 流出	a. 喜欢外出的, 即将离职的, 乐于助人的
-outgone	10	aut'^ɔn	outgo的过去分词
-outgrew	9		outgrow的过去式
+outgone	10	aut'^ɔn	outgo的过去分词	n. 外出, 支出, 出口	vt. 胜过, 优于
+outgrew	6		outgrow的过去式	vt. 过大而不适于, 长得比...高(或大、快), 成长得不再具有...
 outgroup	10	'aʊtɡru:p	n. 外集团, 外围集团
 outgrow	6	.aut'grәu	vt. 过大而不适于, 长得比...高(或大、快), 成长得不再具有...
-outgrowing	10	aʊtˈgrəʊɪŋ	v. 长[发展] 得超过（某物）的范围( outgrow的现在分词 ); 长[发展]得不能再要（某物）; 长得比…快; 生长速度
-outgrown	9		outgrow的过去分词
-outgrows	10	aʊtˈgrəʊz	v. 长[发展] 得超过（某物）的范围( outgrow的第三人称单数 ); 长[发展]得不能再要（某物）; 长得比…快; 生长
+outgrowing	6	aʊtˈgrəʊɪŋ	v. 长[发展] 得超过（某物）的范围( outgrow的现在分词 ); 长[发展]得不能再要（某物）; 长得比…快; 生长速度
+outgrown	6		outgrow的过去分词	vt. 过大而不适于, 长得比...高(或大、快), 成长得不再具有...
+outgrows	6	aʊtˈgrəʊz	v. 长[发展] 得超过（某物）的范围( outgrow的第三人称单数 ); 长[发展]得不能再要（某物）; 长得比…快; 生长
 outgrowth	7	'autgrәuθ	n. 自然的发展, 结果, 副产物, 分枝	[医] 赘疣
-outgrowths	10	ˈaʊtˌgrəʊθs	n. 自然结果, 副产物, 生长物( outgrowth的复数形式 )
+outgrowths	7	ˈaʊtˌgrəʊθs	n. 自然结果, 副产物, 生长物( outgrowth的复数形式 )
 outguard	10	'aut^ɑ:d	n. 警戒哨
 outguess	9	.aut'ges	vt. 看透, 看清, 胜过
-outguessed	10	autˈɡest	v. 看透, 智胜( outguess的过去式和过去分词 )
+outguessed	9	autˈɡest	v. 看透, 智胜( outguess的过去式和过去分词 )
 outguesses	10	autˈɡesiz	v. 看透, 智胜( outguess的第三人称单数 )
-outguessing	10	autˈɡesɪŋ	v. 看透, 智胜( outguess的现在分词 )
+outguessing	9	autˈɡesɪŋ	v. 看透, 智胜( outguess的现在分词 )
 outgun	9	aut'^ʌn	在武器上超过
 outgunned	9		v. 在武器上超过( outgun的过去式和过去分词 )
 outgush	10	aut'^ʌʃ	vi.涌出,喷出
 outhit	10	.aut'hit	vt. 在击球技术上胜过
 outhouse	7	'authaus	n. 外屋, 户外厕所
-outhouses	10	ˈauthausiz	n. 外屋, 厕所( outhouse的复数形式 )
-outing	4	'autiŋ	n. 郊游, 远足	a. 远足适用的
-outings	10	ˈaʊtɪŋz	n. 远足, 郊游, 短途旅行( outing的复数形式 )
+outhouses	7	ˈauthausiz	n. 外屋, 厕所( outhouse的复数形式 )
+outing	1	'autiŋ	n. 郊游, 远足	a. 远足适用的
+outings	1	ˈaʊtɪŋz	n. 远足, 郊游, 短途旅行( outing的复数形式 )
 outisland	10	'aut,ailәnd	n. 附属小岛(指群岛中主岛以外的岛屿),外围岛屿
 outjockey	10	.aut'dʒɒki	vt. 骗, 哄人上当, 用诡计骗
 outjom	10	'autdʒәm	发酵花生饼
 outjump	10	,ajt'dʒʌmp	vt.比…跳得高(或远)
 outkitchen	10	'aut,kitʃәn	n. (设在另一幢房屋里的)外厨房
-outlaid	10	,ajt'leid	outlay的过去式和过去分词
+outlaid	6	,ajt'leid	outlay的过去式和过去分词	n. 费用, 经费, 支出	vt. 花费
 outlain	10	ajt'lein	vbl.outlie的过去分词
 outland	10	'autlænd. -lәnd	n. 靠近边界之土地, 边境地区
 outlander	9	'autlәndә	n. 外国人, 外地人
 outlandish	6	aut'lændiʃ	a. 外国气派的, 偏僻的, 古怪的
 outlandishly	9	aut'lændiʃli	adv. 怪异地
 outlast	7	.aut'lɑ:st	vt. 比...长久, 从...中逃生
-outlasted	10	autˈlɑ:stid	v. 比…长久, 比…活得长( outlast的过去式和过去分词 )
-outlasting	10	autˈlɑ:stɪŋ	v. 比…长久, 比…活得长( outlast的现在分词 )
-outlasts	10	autˈlɑ:sts	v. 比…长久, 比…活得长( outlast的第三人称单数 )
+outlasted	7	autˈlɑ:stid	v. 比…长久, 比…活得长( outlast的过去式和过去分词 )
+outlasting	7	autˈlɑ:stɪŋ	v. 比…长久, 比…活得长( outlast的现在分词 )
+outlasts	7	autˈlɑ:sts	v. 比…长久, 比…活得长( outlast的第三人称单数 )
 outlaugh	10	aut'lɑ:f	讥笑, 嘲笑
 outlaw	5	'autlɒ:	n. 被剥夺法律保护的人, 罪犯	vt. 使...失去法律保护, 将...逐出社会, 宣告非法, 取缔
-outlawed	8		vt. 宣布…为不合法（outlaw的过去式与过去分词形式）
-outlawing	9		vt. 宣布…为不合法（outlaw的现在分词形式）
+outlawed	5		vt. 宣布…为不合法（outlaw的过去式与过去分词形式）
+outlawing	5		vt. 宣布…为不合法（outlaw的现在分词形式）
 outlawries	10	'aʊtlɔːrɪ	n. 被宣布为非法；非法化；逍遥法外
 outlawry	10	'autlɔ:ri	n. 逍遥法外
-outlaws	10	'aʊtlɔ:z	n. 歹徒, 亡命之徒( outlaw的名词复数 ); 逃犯
+outlaws	5	'aʊtlɔ:z	n. 歹徒, 亡命之徒( outlaw的名词复数 ); 逃犯
 outlay	6	'autlei	n. 费用, 经费, 支出	vt. 花费
 outlaying	10	ˈaʊtˌleɪŋ	v. 支出, 费用( outlay的现在分词 )
-outlays	10	ˈaʊtˌleɪz	v. 支出, 费用( outlay的第三人称单数 )
+outlays	6	ˈaʊtˌleɪz	v. 支出, 费用( outlay的第三人称单数 )
 outleakage	10	'aut,li:kidʒ	泄漏
 outleap	10	aut'li:p	向外跳, 跃出...之外
 outlearn	10	aut'lә:n	vt.学得比…快
@@ -3926,14 +3926,14 @@ outlet water	4		废水
 outlie	10	aut'lai	v. 露营, 放在...外面
 outlier	7	'autlaiә	n. 露宿者	[化] 异常值
 outline	3	'autlain	n. 大纲, 轮廓, 概要	vt. 描画轮廓, 描述要点	n. 大纲, 分级, 轮廓	[计] 大纲, 分级, 轮廓
-outlined	9	ˈautlaind	v. 画[标]出…的轮廓( outline的过去式和过去分词 ); 概述, 列提纲
+outlined	3	ˈautlaind	v. 画[标]出…的轮廓( outline的过去式和过去分词 ); 概述, 列提纲
 outlive	6	aut'liv	vt. 比...经久, 比...活得长, 度过(风暴)而健在
-outlived	10	aʊtˈlɪvd	v. 比（某人）长寿, 活到（某事）已被遗忘( outlive的过去式和过去分词 )
-outlives	10	aʊtˈlɪvz	v. 比（某人）长寿, 活到（某事）已被遗忘( outlive的第三人称单数 )
-outliving	10	aʊtˈlɪvɪŋ	v. 比（某人）长寿, 活到（某事）已被遗忘( outlive的现在分词 )
+outlived	6	aʊtˈlɪvd	v. 比（某人）长寿, 活到（某事）已被遗忘( outlive的过去式和过去分词 )
+outlives	6	aʊtˈlɪvz	v. 比（某人）长寿, 活到（某事）已被遗忘( outlive的第三人称单数 )
+outliving	6	aʊtˈlɪvɪŋ	v. 比（某人）长寿, 活到（某事）已被遗忘( outlive的现在分词 )
 outloading	10	aut'lәudiŋ	卸下, 卸料, 卸载, 卸荷
 outlook	4	'autluk	n. 观点, 景色, 前途, 了望	[经] 展望
-outlooks	10	ˈautluks	n. 观点( outlook的复数形式 ); 展望; 眺望; 眺望处
+outlooks	4	ˈautluks	n. 观点( outlook的复数形式 ); 展望; 眺望; 眺望处
 outlying	6	'aut.laiiŋ	a. 在外的, 边远的, 偏僻的, 题外的
 outman	10	,aut'mæn	(outmanned, outmanning)人数胜过, 在数量上超过
 outmaneuver	8	ajtmә'nu:vә(r)	vt. 对(敌手)机动制胜, 智胜, 在谋略上胜过(敌人)
@@ -3945,9 +3945,9 @@ outmanoeuvre	8		vt. 对(敌手)机动制胜, 智胜, 在谋略上胜过(敌人)
 outmarch	10	.aut'mɑ:tʃ	vt. 比...前进更快, 行军更快
 outmarry	10	'autmæri	vt.使(自己)在婚姻上高攀	vi.族外结亲
 outmatch	9	.aut'mætʃ	vt. 优于..., 胜过, 凌驾于, 击败
-outmatched	10	autˈmætʃt	v. 胜过, 优于( outmatch的过去式和过去分词 )
-outmatches	10	autˈmætʃiz	v. 胜过, 优于( outmatch的第三人称单数 )
-outmatching	10	autˈmætʃɪŋ	v. 胜过, 优于( outmatch的现在分词 )
+outmatched	9	autˈmætʃt	v. 胜过, 优于( outmatch的过去式和过去分词 )
+outmatches	9	autˈmætʃiz	v. 胜过, 优于( outmatch的第三人称单数 )
+outmatching	9	autˈmætʃɪŋ	v. 胜过, 优于( outmatch的现在分词 )
 outmeasure	10	,ajt'meʒә(r), -'mei-	vt.在分量(或广度)方面超过
 outmigrate	10	'aut'mai^reit	迁徙, 迁走, 他迁
 outmode	10	.aut'mәud	vt. 使…过时；使…不流行
@@ -3958,50 +3958,50 @@ outmost	10	'autmәust	a. 最外面的	[化] 最外层的
 outmuscle	10	aut'mʌsəl	[体]体力超过对手
 outness	10	'autnis	[哲]外在性, 客观存在性
 outnumber	5	.aut'nʌmbә	vt. 数目超过, 比...多
-outnumbered	9	aʊtˈnʌmbəd	v. 数量多于, 比…多( outnumber的过去式和过去分词 )
-outnumbering	10	'aʊtnʌmbərɪŋ	v. 数量多于, 比…多( outnumber的现在分词 )
-outnumbers	10	aʊtˈnʌmbəz	v. 数量多于, 比…多( outnumber的第三人称单数 )
+outnumbered	5	aʊtˈnʌmbəd	v. 数量多于, 比…多( outnumber的过去式和过去分词 )
+outnumbering	5	'aʊtnʌmbərɪŋ	v. 数量多于, 比…多( outnumber的现在分词 )
+outnumbers	5	aʊtˈnʌmbəz	v. 数量多于, 比…多( outnumber的第三人称单数 )
 outpace	6	.aut'peis	vt. 超过...速度, 赶过
-outpaced	10	autˈpeist	v. 超过…速度, 赶过( outpace的过去式和过去分词 )
-outpaces	10	autˈpeisiz	v. 超过…速度, 赶过( outpace的第三人称单数 )
-outpacing	10	autˈpeisɪŋ	v. 超过…速度, 赶过( outpace的现在分词 )
+outpaced	6	autˈpeist	v. 超过…速度, 赶过( outpace的过去式和过去分词 )
+outpaces	6	autˈpeisiz	v. 超过…速度, 赶过( outpace的第三人称单数 )
+outpacing	6	autˈpeisɪŋ	v. 超过…速度, 赶过( outpace的现在分词 )
 outparish	10	'autpɑ:riʃ	n. 境外教区
 outpatient	5	'autpeiʃәnt	n. 门诊病人	[医] 门诊病人
 outpension	10	'aut ,penʃәn	n. (救济院等的)院外年金
 outpensioner	10	'ajt,penʃәnә(r)	n. 院外领受年金的人, 院外领受津贴的人
 outperform	6	.autpә'fɔ:m	vt. 胜过；做得比……好
 outperformance	10	,autpə'fɔ:məns	n. 优胜；业绩出色
-outperformed	10	ˌaʊtpəˈfɔ:md	v. 做得比…更好, 胜过( outperform的过去式和过去分词 )
-outperforming	10	ˌaʊtpəˈfɔ:mɪŋ	v. 做得比…更好, 胜过( outperform的现在分词 )
-outperforms	10	ˌaʊtpəˈfɔ:mz	v. 做得比…更好, 胜过( outperform的第三人称单数 )
+outperformed	6	ˌaʊtpəˈfɔ:md	v. 做得比…更好, 胜过( outperform的过去式和过去分词 )
+outperforming	6	ˌaʊtpəˈfɔ:mɪŋ	v. 做得比…更好, 胜过( outperform的现在分词 )
+outperforms	6	ˌaʊtpəˈfɔ:mz	v. 做得比…更好, 胜过( outperform的第三人称单数 )
 outplace	10	aut'pleis	取代, 挤出, [美](在正式解雇之前)帮助...谋 新职
 outplacement	8	ˈaʊtpleɪsmənt	n. （被解雇后的）新职介绍; （解雇后的）新职介绍
 outplay	8	.aut'plei	vt. 技术优于..., 胜过, 打败
-outplayed	10	autˈpleid	v. 胜过, 击败( outplay的过去式和过去分词 )
-outplaying	10	autˈpleiŋ	v. 胜过, 击败( outplay的现在分词 )
-outplays	10	autˈpleiz	v. 胜过, 击败( outplay的第三人称单数 )
+outplayed	8	autˈpleid	v. 胜过, 击败( outplay的过去式和过去分词 )
+outplaying	8	autˈpleiŋ	v. 胜过, 击败( outplay的现在分词 )
+outplays	8	autˈpleiz	v. 胜过, 击败( outplay的第三人称单数 )
 outpocketing	10	'aut,pɔkitiŋ	外包缝合法
 outpoint	9	.aut'pɒint	vt. 得分多于..., 比...更能逆风航行
 outpolar	10	'autpәulә	外配极的
 outpoll	10	aut'pәul	vt.所得选票超过
 outport	10	'autpɔ:t	n. 外港, 输出港	[经] 输出港, (远离贸易中心的)外港
 outpost	5	'autpәust	n. 前哨, 前哨部队, 前哨基地
-outposts	10	ˈaʊtˌpəʊsts	n. 前哨( outpost的复数形式 ); 哨兵; 哨站; 边远居民点
+outposts	5	ˈaʊtˌpəʊsts	n. 前哨( outpost的复数形式 ); 哨兵; 哨站; 边远居民点
 outpour	10	.aut'pɒ:	v. (使)注出, (使)流出	n. 注出, 流出, 流出物
 outpouring	6	.aut'pɒ:riŋ	n. 注出, 流出, 流露
-outpourings	10	ˈautpɔ:riŋz	n. 倾泄, 流出, 流露( outpouring的复数形式 )
+outpourings	6	ˈautpɔ:riŋz	n. 倾泄, 流出, 流露( outpouring的复数形式 )
 outproduce	10	,ajtprә'dju:s	vt.在生产上超过
 outpull	10	aut'pul	vt.比…有更大吸引力,比…吸引更多人
 output	2	'autput	n. 输出, 产品, 产量	[计] 输出
 output file	2	ˈautput fail	输出文件
 outrace	9	.aut'reis	vt. 胜过；超过…速度（等于outpace）
 outrage	4	'autreidʒ	n. 暴行, 侮辱, 愤怒	vt. 凌辱, 虐待, 触犯
-outraged	5		a. 义愤填膺的；愤慨的, 气愤的
+outraged	4		a. 义愤填膺的；愤慨的, 气愤的
 outrageous	4	aut'reidʒәs	a. 暴虐的, 极无礼的, 可恶的
 outrageously	7	aʊt'reɪdʒəslɪ	adv. 凶残地; 肆无忌惮地; 令人不能容忍地; 不寻常地
 outrageousness	9		n. outrageous的变形
-outrages	10	ˈautreidʒz	v. 引起…的义愤, 激怒( outrage的第三人称单数 )
-outraging	10	ˈautreidʒɪŋ	v. 引起…的义愤, 激怒( outrage的现在分词 )
+outrages	4	ˈautreidʒz	v. 引起…的义愤, 激怒( outrage的第三人称单数 )
+outraging	4	ˈautreidʒɪŋ	v. 引起…的义愤, 激怒( outrage的现在分词 )
 outran	9	,aut'ræn	outrun的过去式
 outrance	10	u:'tә:ns	<法> n.终极,极端
 outrange	10	aut'reindʒ	vt. 超过, 胜过
@@ -4009,9 +4009,9 @@ outranged	10	autˈreindʒd	v. 在射程上胜过, 超过( outrange的过去式�
 outranges	10	autˈreindʒz	v. 在射程上胜过, 超过( outrange的第三人称单数 )
 outranging	10	autˈreindʒɪŋ	v. 在射程上胜过, 超过( outrange的现在分词 )
 outrank	8	aut'ræŋk	vt. 在级别方面比...高, 在地位方面比...高, 在身分方面比...高
-outranked	10	autˈræŋkt	v. 居…的上位, 地位高于( outrank的过去式和过去分词 )
-outranking	10	autˈræŋkɪŋ	v. 居…的上位, 地位高于( outrank的现在分词 )
-outranks	10	autˈræŋks	v. 居…的上位, 地位高于( outrank的第三人称单数 )
+outranked	8	autˈræŋkt	v. 居…的上位, 地位高于( outrank的过去式和过去分词 )
+outranking	8	autˈræŋkɪŋ	v. 居…的上位, 地位高于( outrank的现在分词 )
+outranks	8	autˈræŋks	v. 居…的上位, 地位高于( outrank的第三人称单数 )
 outre	9		a. 越出常轨的；过度的；荒诞的
 outreach	5	aut'ri:tʃ	vt. 超出...的范围, 作超出能力所及的事而害及自己, 占...的上风, 胜过	vi. 走得太远, 伸出, 展开
 outrecuidance	10	,u:t\\\\:'kwi:dәns	n. 极端自大,目空一切
@@ -4019,7 +4019,7 @@ outrelief	10	'autri,li:f	n. 救济院外的贫民救济, 院外救济
 outridden	10	aʊt'rɪdn	v. 骑得比…更好, 安然度过风暴( outride的过去分词 )
 outride	10	.aut'raid	vt. 较...骑得更好(或快、远), 赶过, 经受住(风暴等)
 outrider	9	'aut,raidә	n. 骑马侍从, 先驱者,摩托车警卫
-outriders	10	ˈautˌraidəz	n. 骑马侍从, 先驱者, 摩托车警卫( outrider的复数形式 )
+outriders	9	ˈautˌraidəz	n. 骑马侍从, 先驱者, 摩托车警卫( outrider的复数形式 )
 outrigged	10	'ajtri^d	a. 装有外伸支架的
 outrigger	8	'autri^ә	n. 舷外支架, 突出的梁,桁等
 outriggered	10	'ajt,ri^әd	a. 装有舷外支架的
@@ -4029,13 +4029,13 @@ outrival	10	.aut'raivl	vt. 打败, 胜过
 outro	10	'u:trəʊ	n. 结尾部分
 outroad	10	'autrәud	n. <古>出击,突袭
 outroar	10	aut'rәuә	vt.咆哮声音高于,吼叫得比…响
-outrode	10	aut'rәud	outride的过去式
+outrode	10	aut'rәud	outride的过去式	vt. 较...骑得更好(或快、远), 赶过, 经受住(风暴等)
 outroot	10	.aut'ru:t	vt. 根绝, 肃清
 outrow	10	aut'rәu	vt.划船胜过,比…划得快
 outrun	7	.aut'rʌn	vt. 超过, 逃脱
 outrunner	10	'aut,rʌnә	n. 跑在前面的人,跑在外侧的人,(跑在马车前面和或旁边的)马车侍从,流出物,先驱者
-outrunning	10	aʊtˈrʌnɪŋ	v. 跑得比…快( outrun的现在分词 ); 逃脱; 逃走; 超出
-outruns	10	aʊtˈrʌnz	v. 跑得比…快( outrun的第三人称单数 ); 逃脱; 逃走; 超出
+outrunning	7	aʊtˈrʌnɪŋ	v. 跑得比…快( outrun的现在分词 ); 逃脱; 逃走; 超出
+outruns	7	aʊtˈrʌnz	v. 跑得比…快( outrun的第三人称单数 ); 逃脱; 逃走; 超出
 outrush	10	'autrʌʃ	n. 冲出,涌出
 outrushing	10	aut'rʌʃ, 'autrʌʃ	n. 涌出
 outsail	10	.aut'seil	vt. 较...航行得快
@@ -4045,22 +4045,22 @@ outsails	10	,ant'seil	vt. 较...航行得快
 outsang	10	,ajt'sæŋ	vbl.outsing 的过去式
 outsat	10	aut'sæt	outsit的过去式和过去分词
 outscore	7	aut'skɔ:	vt.得分超过
-outscored	10	autˈskɔ:d	v. 得分超过( outscore的过去式和过去分词 )
+outscored	7	autˈskɔ:d	v. 得分超过( outscore的过去式和过去分词 )
 outscores	10	autˈskɔ:z	v. 得分超过( outscore的第三人称单数 )
-outscoring	10	autˈskɔ:ɪŋ	v. 得分超过( outscore的现在分词 )
+outscoring	7	autˈskɔ:ɪŋ	v. 得分超过( outscore的现在分词 )	vt.得分超过
 outscorn	10	aut'skɔ:n	vt.以轻视制服(或挫败)
 outseam	10	'aut,si:m	明缝, 裤长
 outseg	10	aut'se^	vt.<美俚> 主张比…更强烈的种族隔离政策
 outsell	8	.aut'sel	vt. 卖得比...多, 比...更畅销
 outselling	10	autˈselɪŋ	v. 卖得比…多( outsell的现在分词 )
-outsells	10	autˈselz	v. 卖得比…多( outsell的第三人称单数 )
+outsells	8	autˈselz	v. 卖得比…多( outsell的第三人称单数 )
 outsentry	10	'aut,sentri	n. <古>警戒哨
 outsert	10	'autsə:t	n. (贴于产品或包装外部的)外部广告；【装订】外折本 [亦称作 outset, wraparound]
 outset	4	'autset	n. 着手, 开头, 最初
 outsettlement	10	'ajt,setlmәnt	n. 边远的居民点
 outshine	7	.aut'ʃain	vt. 光亮强过..., 使相形见绌, 使失色	vi. 发光
-outshines	10	aʊtˈʃaɪnz	v. 比…更出色, 更优异( outshine的第三人称单数 )
-outshining	10	aʊtˈʃaɪnɪŋ	v. 比…更出色, 更优异( outshine的现在分词 )
+outshines	7	aʊtˈʃaɪnz	v. 比…更出色, 更优异( outshine的第三人称单数 )
+outshining	7	aʊtˈʃaɪnɪŋ	v. 比…更出色, 更优异( outshine的现在分词 )
 outshone	8		outshine的过去式和过去分词
 outshoot	10	aut'ʃu:t	vt. 在射击效果上超过, 射出	vi. 射出来, 突出	n. 射出的东西, 突出物
 outshot	10	'autʃɔt	outshoot的过去式和过去分词
@@ -4075,7 +4075,7 @@ outside of	1		在...的外面, 超出...的范围, 除了...之外
 outside-in	10	'aʊts'aɪd'ɪn	从外侧向内侧
 outsideness	10	'aʊts'aɪdnɪs	在外，在局外，不熟悉
 outsider	4	' aut'saidә	n. 外人, 局外人, 非会员, 外行, 门外汉, 比赛中获胜可能性不大的选手	[经] 外船公司
-outsiders	10	aʊt'saɪdəz	n. 局外人, 圈外人, 门外汉( outsider的复数形式 ); 局外企业
+outsiders	4	aʊt'saɪdəz	n. 局外人, 圈外人, 门外汉( outsider的复数形式 ); 局外企业
 outsides	10	ˌautˈsaidz	n. （弯曲路面或轨道的）外道( outside的复数形式 ); （靠近路中央的）外侧; （建筑物等的）周围
 outsight	10	'autsait	n. 对外界事物的观察
 outsing	10	,aut'siŋ	(-sang, -sung)比...唱得好[响],唱出来
@@ -4088,16 +4088,16 @@ outskirts	5	'autskә:ts	n. 近郊, 市郊
 outsleep	10	aut'sli:p	睡过(某一时间)
 outslick	10	ˌautˈslik	vt. 用诡计制胜
 outsmart	7	.aut'smɑ:t	vt. 比...更聪明, 打败, 瞒过
-outsmarted	10	autˈsmɑ:tid	v. 比…更聪明, 智胜( outsmart的过去式和过去分词 )
-outsmarting	10	autˈsmɑ:tɪŋ	v. 比…更聪明, 智胜( outsmart的现在分词 )
-outsmarts	10	autˈsmɑ:ts	v. 比…更聪明, 智胜( outsmart的第三人称单数 )
+outsmarted	7	autˈsmɑ:tid	v. 比…更聪明, 智胜( outsmart的过去式和过去分词 )
+outsmarting	7	autˈsmɑ:tɪŋ	v. 比…更聪明, 智胜( outsmart的现在分词 )
+outsmarts	7	autˈsmɑ:ts	v. 比…更聪明, 智胜( outsmart的第三人称单数 )
 outsoar	10	aut'sɔ:	vt. 飞到...的上方
-outsold	10	aut'sәuld	outsell的过去式和过去分词
+outsold	8	aut'sәuld	outsell的过去式和过去分词	vt. 卖得比...多, 比...更畅销
 outsole	8	'autsәul	n. 皮鞋的鞋跟
 outsource	6	aut'sɔ:s	vt. 把…外包
 outsourced	9	autˈsɔ:st	v. 外购（指从外国供应商等处获得货物或服务）； 外包（工程）( outsource的过去式和过去分词 )
 outsources	10	autˈsɔ:siz	v. 外购（指从外国供应商等处获得货物或服务）； 外包（工程）( outsource的第三人称单数 )
-outsourcing	8	'ajt,sɔ:siŋ	[计] 外部资源利用
+outsourcing	6	'ajt,sɔ:siŋ	[计] 外部资源利用
 outspan	10	.aut'spæn	vt. 给牛车卸轭, 卸马具	n. 卸轭
 outspans	10	'aʊtspæn	vt. 卸马具；给牛车卸轭	vi. 卸下马具；解除牛轭	n. 去轭
 outsparkle	10	ajt'spɑ:kl	vt.比…闪耀得更亮
@@ -4127,9 +4127,9 @@ outstretch	10	aut'stretʃ	vt. 伸出, 伸展
 outstretched	5	.aut'stretʃt	a. 伸开的, 扩张的, 延伸的
 outstride	10	aut'straid	vt.大踏步地走在…的前面
 outstrip	6	.aut'strip	vt. 追过, 胜过, 凌驾
-outstripped	10	aʊtˈstrɪpt	v. 做得比…更好, （在赛跑等中）超过( outstrip的过去式和过去分词 )
-outstripping	10	aʊtˈstrɪpɪŋ	v. 做得比…更好, （在赛跑等中）超过( outstrip的现在分词 )
-outstrips	10	aʊtˈstrɪps	v. 做得比…更好, （在赛跑等中）超过( outstrip的第三人称单数 )
+outstripped	6	aʊtˈstrɪpt	v. 做得比…更好, （在赛跑等中）超过( outstrip的过去式和过去分词 )
+outstripping	6	aʊtˈstrɪpɪŋ	v. 做得比…更好, （在赛跑等中）超过( outstrip的现在分词 )
+outstrips	6	aʊtˈstrɪps	v. 做得比…更好, （在赛跑等中）超过( outstrip的第三人称单数 )
 outstroke	10	'aut,strәuk	向外冲程, 排气冲程
 outsung	10	,ajt'sʌŋ	vbl.outsing 的过去分词
 outsurge	10	'autsә:dʒ	向外推进的浪
@@ -4173,19 +4173,19 @@ outwears	10	autˈwɛəz	v. 比…经久, 使筋疲力尽, 用旧( outwear的第�
 outweary	10	ajt'wiәri	vt.使筋疲力尽
 outweep	10	ajt'wi:p	vt.比…更会哭, 比…哭得更久
 outweigh	5	.aut'wei	vt. 比...重, 比...重要, 比...有价值
-outweighed	10	aʊtˈweɪd	v. 在重量上超过( outweigh的过去式和过去分词 ); 在重要性或价值方面超过
-outweighing	10	aʊtˈweɪŋ	v. 在重量上超过( outweigh的现在分词 ); 在重要性或价值方面超过
-outweighs	10	aʊtˈweɪz	v. 在重量上超过( outweigh的第三人称单数 ); 在重要性或价值方面超过
+outweighed	5	aʊtˈweɪd	v. 在重量上超过( outweigh的过去式和过去分词 ); 在重要性或价值方面超过
+outweighing	5	aʊtˈweɪŋ	v. 在重量上超过( outweigh的现在分词 ); 在重要性或价值方面超过
+outweighs	5	aʊtˈweɪz	v. 在重量上超过( outweigh的第三人称单数 ); 在重要性或价值方面超过
 outwell	10	'autwel	vi.涌出, 喷出
-outwent	10	aut'went	outgo的过去式
+outwent	10	aut'went	outgo的过去式	n. 外出, 支出, 出口	vt. 胜过, 优于
 outwind	10	aut'wind	vt.使喘不过气
 outwinter	10	'ajt,wintә(r)	vt.放牧(牲畜)越冬,将(牲畜)放在舍外越冬
 outwit	7	.aut'wit	vt. 瞒骗, 以智取胜
 outwith	8	'ajtwið, -wiθ	prep. <苏格兰> = outside
-outwits	10	aʊtˈwɪts	v. 以智取胜, 以计击败( outwit的第三人称单数 )
-outwitted	10	aʊtˈwɪtid	v. 以智取胜, 以计击败( outwit的过去式和过去分词 )
-outwitting	10	aʊtˈwɪtɪŋ	v. 以智取胜, 以计击败( outwit的现在分词 )
-outwore	10	aut'wɔ:	outwear的过去式
+outwits	7	aʊtˈwɪts	v. 以智取胜, 以计击败( outwit的第三人称单数 )
+outwitted	7	aʊtˈwɪtid	v. 以智取胜, 以计击败( outwit的过去式和过去分词 )
+outwitting	7	aʊtˈwɪtɪŋ	v. 以智取胜, 以计击败( outwit的现在分词 )
+outwore	10	aut'wɔ:	outwear的过去式	vt. 穿坏, 用旧, 耗尽(力气等)
 outwork	8	'autwә:k	n. 户外工作, 外勤工作	vt. 工作比...做得更好, 圆满地完成
 outworker	9	'autwә:kә	n. 外勤工作人员	[法] 屋外工作者, 在所属机关外工作的人
 outworn	9	aut'wɔ:n	outwear过去分词	[化] 过时的
@@ -4207,11 +4207,11 @@ ovality	10	әu'væliti	椭圆度, 椭圆变形, 椭圆形
 ovalling	10	'əʊv(ə)l	adj. 卵形的；椭圆形的， 长圆形的	n. 卵形(物)；椭圆形；椭圆形物；卵形体
 ovally	10	'əʊvəlɪ	adv. 卵形地
 ovaloid	10	'әuvәlɔid	a. 椭圆形的, 卵形的
-ovals	10	əʊvzl	n. 椭圆形( oval的复数形式 )
+ovals	4	əʊvzl	n. 椭圆形( oval的复数形式 )	n. 椭圆形	a. 卵形的, 椭圆形的
 ovaltine	9		n. 阿华田（营养品）
 ovarian	6	әu'vєәriәn	a. 子房的, 卵巢的, 果核的	[医] 卵巢的
 ovariectomy	10	әu,veәri'ektәmi	n. 卵巢切除术	[医] 卵巢切除术
-ovaries	10	əʊvərɪz	n. （妇女或雌性动物的）卵巢( ovary的名词复数 ); （植物的）子房
+ovaries	6	əʊvərɪz	n. （妇女或雌性动物的）卵巢( ovary的名词复数 ); （植物的）子房
 ovarin	10	'әuvәrin	卵巢素
 ovariolutein	10	,әuveәriә'lutiin	黄体内泌素
 ovariotestis	10	әu,veәri'testis	卵睾体
@@ -4225,7 +4225,7 @@ ovarotherapy	10	,әuvәrә'θerәpi	卵巢制剂疗法
 ovary	6	'әuvәri	n. 卵巢, 子房, 果核	[医] 卵巢, 子房
 ovate	10	'әuveit	a. 卵形的	[医] 卵圆形的(叶)
 ovation	6	әu'veiʃәn	n. 热烈欢迎, 大喝采, 小凯旋式
-ovations	10	əʊˈveɪʃənz	n. 热烈欢迎( ovation的复数形式 )
+ovations	6	əʊˈveɪʃənz	n. 热烈欢迎( ovation的复数形式 )	n. 热烈欢迎, 大喝采, 小凯旋式
 ovc	10	'əʊvk	abbr. other valuable consideration(s) 其他有价值的考虑; ovarian carcinom
 ove	9		abbr. 奥地利电气技术协会
 oven	3	'ʌvәn	n. 烤箱, 灶, 子宫	[化] 烘箱
@@ -4235,7 +4235,7 @@ oven-ready	10	ˈʌvən ˈredi	a. 可立即烹调的, 可立即烤制的（食物
 ovenbird	10	'ʌvәnbә:d	n. 灶鸟
 ovenchyma	10	,ʌvәn'kaimә	卵状细胞组织
 ovenproof	8	'ʌvәn,pru:f	a. 耐热的
-ovens	10	'ʌvnz	n. 烤箱, 炉( oven的复数形式 )
+ovens	3	'ʌvnz	n. 烤箱, 炉( oven的复数形式 )	n. 烤箱, 灶, 子宫	[化] 烘箱
 ovenstone	10	'ʌvәn,stәun	耐火石
 ovenware	10	'ʌvәnwєә	n. 烤箱器皿
 ovenwood	10	'ʌvәnwjd	n. 木柴
@@ -4385,26 +4385,26 @@ overannealing	10	,әuvәrә'ni:liŋ	过(度)退火
 overanxiety	10	'әuvәræŋ'zaiәti	过虑,杞忧
 overanxious	9	əʊvə'ræŋkʃəs	[体]过度焦虑
 overarch	9	.әuvәr'ɑ:tʃ	vt. 在...上做拱, 使弯成拱形, 在...中起决定作用	vi. 成拱形
-overarched	10	ˌəʊvəˈɑ:tʃt	v. 在…上方成拱形( overarch的过去式和过去分词 )
-overarches	10	ˌəʊvəˈɑ:tʃiz	v. 在…上方成拱形( overarch的第三人称单数 )
+overarched	9	ˌəʊvəˈɑ:tʃt	v. 在…上方成拱形( overarch的过去式和过去分词 )
+overarches	9	ˌəʊvəˈɑ:tʃiz	v. 在…上方成拱形( overarch的第三人称单数 )
 overarching	6	ˌəʊvərˈɑ:tʃɪŋ	a. 首要的	v. 在…上方成拱形( overarch的现在分词 )
 overarm	10	'әuvәrɑ:m	a. 上手传球的, 单臂出水的	[化] 横臂; 横杆
 overassessment	10	әuvәrә'sesmәnt	n. 估价过高
-overate	10	'әuvә'et	overeat的过去式
+overate	7	'әuvә'et	overeat的过去式	vt. (使)吃过量
 overawe	8	.әuvәr'ɒ:	vt. 威慑, 吓服
 overawed	8	ˌəʊvəˈɔ:d	v. 吓倒, 吓住( overawe的过去式和过去分词 )
-overawes	10	ˌəʊvəˈɔ:z	v. 吓倒, 吓住( overawe的第三人称单数 )
-overawing	10	ˌəʊvəˈɔ:ɪŋ	v. 吓倒, 吓住( overawe的现在分词 )
+overawes	8	ˌəʊvəˈɔ:z	v. 吓倒, 吓住( overawe的第三人称单数 )
+overawing	8	ˌəʊvəˈɔ:ɪŋ	v. 吓倒, 吓住( overawe的现在分词 )
 overbake	10	'әuvә'beik	烘烤过度
 overbalance	9	.әuvә'bælәns	vt. 使倾覆, (重量、价值)超过, 使失去均衡, 跌倒	vi. 失去平衡	n. 超重, 超量, 失去平衡
-overbalanced	10	ˌəuvəˈbælənst	v. （使）失去平衡而歪倒( overbalance的过去式和过去分词 )
-overbalances	10	ˌəuvəˈbælənsiz	v. （使）失去平衡而歪倒( overbalance的第三人称单数 )
-overbalancing	10	ˌəuvəˈbælənsɪŋ	v. （使）失去平衡而歪倒( overbalance的现在分词 )
+overbalanced	9	ˌəuvəˈbælənst	v. （使）失去平衡而歪倒( overbalance的过去式和过去分词 )
+overbalances	9	ˌəuvəˈbælənsiz	v. （使）失去平衡而歪倒( overbalance的第三人称单数 )
+overbalancing	9	ˌəuvəˈbælənsɪŋ	v. （使）失去平衡而歪倒( overbalance的现在分词 )
 overbank	10	'әuvә,bæŋk	大坡度转弯, 倾斜过度, 河滩
 overbate	10	'әuvәbeit	过度软化[减弱]
 overbear	10	.әuvә'bєә	vt. 威压, 压服, 压抑	vi. 结果实过多, 繁殖过度
 overbearing	7	.әuvә'bєәriŋ	a. 傲慢的, 骄傲自大的, 蛮横的, 压倒一切的	[法] 自大的, 专制的, 压倒的
-overbears	10	ˌəuvəˈbɛəz	v. 压服( overbear的第三人称单数 )
+overbears	10	ˌəuvəˈbɛəz	v. 压服( overbear的第三人称单数 )	vt. 威压, 压服, 压抑	vi. 结果实过多, 繁殖过度
 overbending	10	'әuvә'bendiŋ	过度弯曲
 overbias	10	'әuvә,baiәs	过偏压
 overbid	10	.әuvә'bid	vt. 出价较...为高, 报谎价	vi. 过高出价	n. 谎价, 高价
@@ -4421,7 +4421,7 @@ overbold	10	'әuvә,bәuld	a. 过于胆大的, 鲁莽的
 overbook	9	.әuvә'buk	vt. 使过量预订；超额订出
 overbooked	9	əuvəˈbukt	v. 超额订出, 预订过多( overbook的过去式和过去分词 )
 overboot	10	'әuvә,bu:t	n. 胶皮套鞋,高腰套靴
-overbore	10	,әuvә'bɔ:	overbear的过去式
+overbore	10	,әuvә'bɔ:	overbear的过去式	vt. 威压, 压服, 压抑	vi. 结果实过多, 繁殖过度
 overborne	10	,әuvә'bɔ:n	overbear的过去分词
 overborrowed	10	ˌəuvəˈbɔrəud	a. 借钱过多的
 overbought	10	,әuvә'bɔ:t	overbuy的过去式和过去分词	[经] 过多地买进, 买空
@@ -4437,15 +4437,15 @@ overbudget	10	'əuvəbʌdʒit	adj. 超出预算的	adv. 超预算地	vt. 计划�
 overbuild	8	.әuvә'bild	vt. 建造过多, 建造在...上面, 超额建设
 overbuilding	9		v. 建造过多, 建造在…上面, 过于讲究地建造( overbuild的现在分词 )
 overburden	7	.әuvә'bә:dn	vt. 装载过多, 负担过多, 使过劳	[经] 过重的货物, 重担, 过度的负担
-overburdened	8	ˌəuvəˈbə:dnd	v. 装载过多, 负担过多, 使过劳( overburden的过去式和过去分词 )
-overburdening	10	ˌəuvəˈbə:dnɪŋ	v. 装载过多, 负担过多, 使过劳( overburden的现在分词 )
-overburdens	10	ˌəuvəˈbə:dnz	v. 装载过多, 负担过多, 使过劳( overburden的第三人称单数 )
+overburdened	7	ˌəuvəˈbə:dnd	v. 装载过多, 负担过多, 使过劳( overburden的过去式和过去分词 )
+overburdening	7	ˌəuvəˈbə:dnɪŋ	v. 装载过多, 负担过多, 使过劳( overburden的现在分词 )
+overburdens	7	ˌəuvəˈbə:dnz	v. 装载过多, 负担过多, 使过劳( overburden的第三人称单数 )
 overburdensome	10	'әjvә'b\\\\:dәnsәm	a. 过于沉重的,不胜负担的,过于累赘的
 overburn	10	,әuvә'bә:n	燃烧得太多, 过分热衷于...
 overbusy	10	'әuvә'bizi	a. 太忙的, 多管闲事的
 overbuy	10	.әuvә'bai	vt. 买得过多, 过度购买(股票、债券)
 overcall	10	.әuvә'kɒ:l	v. (桥牌中)争叫	n. 争叫
-overcame	10	,әuvә'keim	overcome的过去式
+overcame	3	,әuvә'keim	overcome的过去式	vt. 战胜, 克服, 胜过	vi. 得胜
 overcanopy	10	.әuvә'kænәpi	vt. 以帐蓬覆盖
 overcapacity	8	.әuvәkә'pæsәti	n. 生产能力过剩	[经] 生产能力过利, 设备过利
 overcapitalise	10	,əuvə'kæpitəlaiz	vt. [主英国英语]=overcapitalize
@@ -4458,7 +4458,7 @@ overcarriage	10	'әuvә,kæridʒ	越港[越程]运输
 overcarry	10	ˌəuvəˈkæri	vt. 超远运货
 overcarrying	10	'әuvәkæriiŋ	结转下期
 overcast	7	'әuvәkɑ:st	a. 阴天的, 阴暗的, 愁闷的
-overcasting	10	'əʊvəˌkæstɪŋ	v. 天阴的, 多云的( overcast的现在分词 )
+overcasting	7	'əʊvəˌkæstɪŋ	v. 天阴的, 多云的( overcast的现在分词 )
 overcasts	10	ˈəʊvəˌkæsts	v. 天阴的, 多云的( overcast的第三人称单数 )
 overcaution	10	'әuvә,kɔ:ʃәn	n. 过分小心, 过分谨慎
 overcautious	10	әjvә'kɔ:ʃәs	a. 过于谨慎的
@@ -4466,9 +4466,9 @@ overceiling	10	әuvә'si:liŋ	a. 超过最高限度的,超出最高限额的
 overcentralized	10	'әuvә,sentrәlaizd	a. 过分集中的,过于集权的
 overcertify	10	,әjvә's\\\\:tifai	vt.证明(支票) 所支款额超出存款额
 overcharge	7	.әuvә'tʃɑ:dʒ	v. 讨价过高, 装载过多, 过度充电, 渲染	n. 超载, 装药过多, 过度充电
-overcharged	10	'əʊvə'tʃa:dʒd	v. 对…要价过高( overcharge的过去式和过去分词 )
-overcharges	10	ˌəʊvəˈtʃɑ:dʒz	v. 对…要价过高( overcharge的第三人称单数 )
-overcharging	10	ˌəʊvəˈtʃɑ:dʒɪŋ	v. 对…要价过高( overcharge的现在分词 )
+overcharged	7	'əʊvə'tʃa:dʒd	v. 对…要价过高( overcharge的过去式和过去分词 )
+overcharges	7	ˌəʊvəˈtʃɑ:dʒz	v. 对…要价过高( overcharge的第三人称单数 )
+overcharging	7	ˌəʊvəˈtʃɑ:dʒɪŋ	v. 对…要价过高( overcharge的现在分词 )
 overchoice	10	'әuvәtʃɔis	n. 过多的选择余地
 overchurched	10	'әjvә'tʃ\\\\:tʃt	a. 设有过多教堂的
 overchurned	10	'әuvә,tʃә:nd	搅乳过度的
@@ -4484,21 +4484,21 @@ overcloud	10	.әuvә'klaud	vt. 使阴暗, 使阴沉, 使忧郁	vi. 变阴暗, �
 overcoat	5	'әuvәkәut	n. 外套大衣
 overcoatability	10	,әuvәkәutә'biliti	再涂性, 配套性
 overcoating	10	'әuvәkәutiŋ	为保护而涂的一层外敷层, 保护涂层, 大衣料子
-overcoats	10	ˈəuvəkəuts	n. 大衣( overcoat的复数形式 )
+overcoats	5	ˈəuvəkəuts	n. 大衣( overcoat的复数形式 )	n. 外套大衣
 overcoil	10	'әuvә,kɔil	摆轮游丝的末圈
 overcolor	10	'әuvә'kʌlә, ,әuvә'kʌlә	v. 着色过浓, 过份润色
 overcolour	10	'әuvә'kʌlә, ,әuvә'kʌlә	v. 着色过浓, 过份润色
 overcoloured	10	,əuvə'kʌlə	vt. 过份润色；着色过浓
 overcome	3	.әuvә'kʌm	vt. 战胜, 克服, 胜过	vi. 得胜
 overcome an obstacle	3		克服障碍
-overcomes	10	ˌəuvəˈkʌmz	v. 战胜, 克服( overcome的第三人称单数 ); 被（烟、感情等）熏[压]倒, 使受不了; 受到…的极大影响
-overcoming	9	ˌəuvəˈkʌmɪŋ	v. 战胜, 克服( overcome的现在分词 ); 被（烟、感情等）熏[压]倒, 使受不了; 受到…的极大影响
+overcomes	3	ˌəuvəˈkʌmz	v. 战胜, 克服( overcome的第三人称单数 ); 被（烟、感情等）熏[压]倒, 使受不了; 受到…的极大影响
+overcoming	3	ˌəuvəˈkʌmɪŋ	v. 战胜, 克服( overcome的现在分词 ); 被（烟、感情等）熏[压]倒, 使受不了; 受到…的极大影响
 overcommited	10	'әuvәkә'mitid	过分受束缚的
 overcommitment	10	əʊvəkə'mɪtmənt	负债过度
 overcompensate	8	,әuvә'kɔmpәnseit	vi. 给予过多的补偿, 过度补偿
-overcompensated	10	ˌəuvəˈkɔmpənseitid	v. 过度代偿( overcompensate的过去式和过去分词 )
-overcompensates	10	ˌəuvəˈkɔmpənseits	v. 过度代偿( overcompensate的第三人称单数 )
-overcompensating	10	ˌəuvəˈkɔmpənseitɪŋ	v. 过度代偿( overcompensate的现在分词 )
+overcompensated	8	ˌəuvəˈkɔmpənseitid	v. 过度代偿( overcompensate的过去式和过去分词 )
+overcompensates	8	ˌəuvəˈkɔmpənseits	v. 过度代偿( overcompensate的第三人称单数 )
+overcompensating	8	ˌəuvəˈkɔmpənseitɪŋ	v. 过度代偿( overcompensate的现在分词 )
 overcompensation	9	'әjvә,kɔmpen'seiʃәn	n. 过度补偿	[医] 代偿过度
 overconfidence	8	.әuvә'kɒnfidәns	n. 自信过强, 自负
 overconfident	8	.әuvә'kɒnfidәnt	a. 过于自信的, 自负的	[法] 过于自信的, 过于自恃的
@@ -4507,9 +4507,9 @@ overconstrained	10	'әuvә,kәn'streind	约束过多的, 无解的
 overcontain	10	әuvәkәn'tein	vt.过分控制,过于抑制
 overconvergence	10	'әuvәkәn'vә:dʒәns	过会聚, 过度收敛
 overcook	7	'әuvә'kuk	vt 烹调过分的, 烹调过度的
-overcooked	8	,әjvә'kjkt	a. 煮得过久的
-overcooking	10	,əuvə'kuk	vt. 烹调过度
-overcooks	10	,əuvə'kuk	vt. 烹调过度
+overcooked	7	,әjvә'kjkt	a. 煮得过久的
+overcooking	7	,əuvə'kuk	vt. 烹调过度
+overcooks	7	,əuvə'kuk	vt. 烹调过度
 overcool	10	'әuvәku:l	过冷却
 overcooling	10	'әuvәkuliŋ	极低的经济发展速度, 减退, 下降
 overcorrect	10	.әuvәkә'rekt	v. 对...矫枉过正, 对...惩治过度
@@ -4526,8 +4526,8 @@ overcrossing	10	'әuvә'krɔsiŋ	上跨交叉
 overcrow	10	'әuvә'krәu	vt. 对...自鸣得意, 夸耀
 overcrowd	6	.әuvә'kraud	vt. 容纳过多的人, 使过度拥挤
 overcrowded	6	ˌəʊvəˈkraʊdɪd	a. 挤满的; 过度拥挤的	v. 拥挤(overcrowd的过去式和过去分词)
-overcrowding	7		[法] 过公拥挤
-overcrowds	10	ˌəʊvəˈkraʊdz	v. 使过度拥挤, 把…塞得太满( overcrowd的第三人称单数 )
+overcrowding	6		[法] 过公拥挤
+overcrowds	6	ˌəʊvəˈkraʊdz	v. 使过度拥挤, 把…塞得太满( overcrowd的第三人称单数 )
 overcrust	10	,әuvә'krʌst	vt.用外壳覆盖
 overculture	10	'әjvә,kʌltʃә(r)	n. 主导文化
 overcunning	10	'әuvә'kʌniŋ	a. 过分狡猾的
@@ -4565,25 +4565,25 @@ overdisperse	10	'әuvәdis'pә:s	过度散布, 不平均分布
 overdo	6	.әuvә'du:	vt. 做得过分, 过度, 夸张, 使过分劳累	vi. 过火
 overdoes	10	ˌəʊvəˈdʌz	v. 做得过分( overdo的第三人称单数 ); 太夸张; 把…煮得太久; （工作等）过度
 overdog	10	'әuvәdɔ^	属于统治阶级或特权阶级者, 占上风者
-overdoing	10	ˌəʊvəˈdu:ɪŋ	v. 做得过分( overdo的现在分词 ); 太夸张; 把…煮得太久; （工作等）过度
-overdone	8	'әuvә'dʌn	overdo的过去分词
+overdoing	6	ˌəʊvəˈdu:ɪŋ	v. 做得过分( overdo的现在分词 ); 太夸张; 把…煮得太久; （工作等）过度
+overdone	6	'әuvә'dʌn	overdo的过去分词	vt. 做得过分, 过度, 夸张, 使过分劳累	vi. 过火
 overdosage	10	'әjvә'dәjsidʒ	n. 过剂量
 overdose	6	'әuvәdәus	n. 配药量过多	vt. 配药过量, 使过分沉溺
-overdosed	10	ˈəʊvəˈdəʊst	v. 使…用药过量( overdose的过去式和过去分词 )
-overdoses	10	ˈəʊvəˈdəʊsiz	v. 使…用药过量( overdose的第三人称单数 )
-overdosing	10	ˈəʊvəˈdəʊsɪŋ	v. 使…用药过量( overdose的现在分词 )
+overdosed	6	ˈəʊvəˈdəʊst	v. 使…用药过量( overdose的过去式和过去分词 )
+overdoses	6	ˈəʊvəˈdəʊsiz	v. 使…用药过量( overdose的第三人称单数 )
+overdosing	6	ˈəʊvəˈdəʊsɪŋ	v. 使…用药过量( overdose的现在分词 )
 overdraft	5	'әjvәdrɑ:ft; (?@) -dræft	n. 透支, 透支额, 气流, 过度通风	[经] 透支
-overdrafts	10	ˈəʊvəˌdræfts	n. 透支, 透支额( overdraft的复数形式 )
+overdrafts	5	ˈəʊvəˌdræfts	n. 透支, 透支额( overdraft的复数形式 )
 overdramatise	10	,əuvə'dræmətaiz	vt. [主英国英语] =overdramatize
 overdramatize	9	,әjvә'dræmәtaiz	vt.过分戏剧性地表达,过分夸大
 overdraught	10	'әjvәdrɑ:ft; -dræft	n. 透支, 透支额, 气流, 过度通风
 overdraw	9	.әuvә'drɒ:	vt. 透支(银行帐户), 把(弓等)拉得过度, 夸大, 夸张	vi. 透支
-overdrawing	10	ˌəʊvəˈdrɔ:ɪŋ	v. 透支( overdraw的现在分词 )
-overdrawn	7	,әjvә'drɔ:n	overdraw的过去分词
-overdraws	10	ˌəʊvəˈdrɔ:z	v. 透支( overdraw的第三人称单数 )
+overdrawing	9	ˌəʊvəˈdrɔ:ɪŋ	v. 透支( overdraw的现在分词 )	vt. 透支(银行帐户), 把(弓等)拉得过度, 夸大, 夸张	vi. 透支
+overdrawn	7	,әjvә'drɔ:n	overdraw的过去分词	vt. 透支(银行帐户), 把(弓等)拉得过度, 夸大, 夸张	vi. 透支
+overdraws	9	ˌəʊvəˈdrɔ:z	v. 透支( overdraw的第三人称单数 )	vt. 透支(银行帐户), 把(弓等)拉得过度, 夸大, 夸张	vi. 透支
 overdress	8	.әuvә'dres	v. 穿得过分讲究, (使)过度装饰	n. 外衣
-overdressed	9	ˌəʊvəˈdrest	v. （使）穿得太讲究( overdress的过去式和过去分词 )
-overdressing	10	ˈəuvəˈdresɪŋ	v. （使）穿得太讲究( overdress的现在分词 )
+overdressed	8	ˌəʊvəˈdrest	v. （使）穿得太讲究( overdress的过去式和过去分词 )
+overdressing	8	ˈəuvəˈdresɪŋ	v. （使）穿得太讲究( overdress的现在分词 )
 overdrew	@overdraw
 overdried	10	'әuvә,draid	过干的
 overdrifted	10	'әjvә'driftid	a. 被吹积物(如雪等)覆盖的
@@ -4591,8 +4591,8 @@ overdrilling	10	'әuvә,driliŋ	超钻
 overdrink	10	.әuvә'driŋk	vt. 饮过量
 overdrive	7	.әuvә'draiv	vt. 驱使过度, 使工作过度	n. 超速档
 overdriven	@overdrive
-overdrives	10	ˈəuvəˈdraivz	v. 驱使过度, 虐待, 超速传动( overdrive的第三人称单数 )
-overdriving	10	ˈəuvəˈdraivɪŋ	v. 驱使过度, 虐待, 超速传动( overdrive的现在分词 ); 过激励
+overdrives	7	ˈəuvəˈdraivz	v. 驱使过度, 虐待, 超速传动( overdrive的第三人称单数 )
+overdriving	7	ˈəuvəˈdraivɪŋ	v. 驱使过度, 虐待, 超速传动( overdrive的现在分词 ); 过激励
 overdrop	10	,әjvә'drɔp	vt.掉在…的上面, 悬于…的上方,遮暗,使相形见绌
 overdrove	@overdrive
 overdry	10	,әjvә'drai	vt.使过干
@@ -4604,8 +4604,8 @@ overeager	8	'әuvә'i:^ә	a. 过于热切的, 过于渴望的
 overearnest	10	,әjvәr'\\\\:nist	a. 过于认真的,过于热切的
 overeat	7	.әuvәr'i:t	vt. (使)吃过量
 overeaten	@overeat
-overeating	9	ˌəʊvər'i:tɪŋ	v. （使）吃得过多( overeat的现在分词 )
-overeats	10	ˌəuvərˈi:ts	v. （使）吃得过多( overeat的第三人称单数 )
+overeating	7	ˌəʊvər'i:tɪŋ	v. （使）吃得过多( overeat的现在分词 )
+overeats	7	ˌəuvərˈi:ts	v. （使）吃得过多( overeat的第三人称单数 )
 overedger	10	'әuvә,edʒә	包缝机
 overeducate	10	,әjvәr'edju:keit	vt.使接受(超过职业需要的)过多教育
 overegg	10	әuvә'e^	放太多的蛋于...里
@@ -4614,9 +4614,9 @@ overelectrolysis	10	'әuvә,ilek'trɔlisis	过度电解
 overemphasis	8	.әuvәr'emfәsis	n. 过分强调
 overemphasise	9	,əuvər'emfəsis	vt.,vi. [主英国英语]=overemphasize
 overemphasize	7	.әuvәr'emfәsaiz	v. 过分强调
-overemphasized	10	əʊvə'remfəsaɪzd	a. 过分强调的	v. 过分强调( overemphasize的过去式和过去分词 )
-overemphasizes	10	ˈəuvəˈemfəsaiziz	v. 过分强调( overemphasize的第三人称单数 )
-overemphasizing	10	ˈəuvəˈemfəsaizɪŋ	v. 过分强调( overemphasize的现在分词 )
+overemphasized	7	əʊvə'remfəsaɪzd	a. 过分强调的	v. 过分强调( overemphasize的过去式和过去分词 )
+overemphasizes	7	ˈəuvəˈemfəsaiziz	v. 过分强调( overemphasize的第三人称单数 )
+overemphasizing	7	ˈəuvəˈemfəsaizɪŋ	v. 过分强调( overemphasize的现在分词 )
 overemployment	10	.әuvәrim'plɒimәnt	n. 雇佣过多, 就业过多, 劳力不足
 overend	9		n. (Overend)人名；(英)奥弗伦
 overendowed	10	'әuvәrin'daud	a. 大量拥有的,充分具有的
@@ -4625,9 +4625,9 @@ overentreat	10	,әuvәrin'tri:t	vt.以恳求说服,以恳求把…争取到自�
 overequipment	10	'әuvәi'kwipmәnt	设备过度
 overest	10	'əʊvə	prep. 在…的上面；在…的上方；在…的上空：；(在职位、权势等)高于, 在…之上；对…起支配作用：	adv. 在上空；在上方；在顶上；遍及；处处, 到处	a. 在上的；上方的；上部的；上级的, 上司的
 overestimate	6	.әuvәr'estimeit	vt. 评价过高, 过高估价	n. 估计过高, 评价过高
-overestimated	10	ˌəʊvəˈestəˌmeɪtid	v. 对（数量）估计过高, 对…作过高的评价( overestimate的过去式和过去分词 )
-overestimates	10	ˌəʊvəˈestəˌmeɪts	v. 对（数量）估计过高, 对…作过高的评价( overestimate的第三人称单数 )
-overestimating	10	ˌəʊvəˈestəˌmeɪtɪŋ	v. 对（数量）估计过高, 对…作过高的评价( overestimate的现在分词 )
+overestimated	6	ˌəʊvəˈestəˌmeɪtid	v. 对（数量）估计过高, 对…作过高的评价( overestimate的过去式和过去分词 )
+overestimates	6	ˌəʊvəˈestəˌmeɪts	v. 对（数量）估计过高, 对…作过高的评价( overestimate的第三人称单数 )
+overestimating	6	ˌəʊvəˈestəˌmeɪtɪŋ	v. 对（数量）估计过高, 对…作过高的评价( overestimate的现在分词 )
 overestimation	8		[经] 过高的估计
 overetched	10	'әuvә,etʃid	过蚀刻的, 蚀刻过度的
 overexcitation	10	әuvә,iksai'teiʃәn	过激励, 超激磁
@@ -4647,7 +4647,7 @@ overexposure	8	.әuvәrik'spәuʒә	n. 曝光过度	[医] 感光过度, 露光�
 overexpression	9	əʊvərɪksp'reʃn	超表达
 overexquisite	10	'әjvәr'ekskwizit, -ik'skwizit	a. 过分精美的,过于精确的, 过于完善的
 overextend	7	.әuvәrik'stend	vt. 过分扩展, 过分延长
-overextended	8	ˌəʊvərɪkˈstendɪd	a. 冒过多风险的, 放账过多的	v. 过分张开, 过分扩展, 使（自己或别人）承担过多的工作( overextend的过去式和过去分词 )
+overextended	7	ˌəʊvərɪkˈstendɪd	a. 冒过多风险的, 放账过多的	v. 过分张开, 过分扩展, 使（自己或别人）承担过多的工作( overextend的过去式和过去分词 )
 overextending	10	ˌəʊvərɪkˈstendɪŋ	v. 过分张开, 过分扩展, 使（自己或别人）承担过多的工作( overextend的现在分词 )
 overextends	10	ˌəʊvərɪkˈstendz	v. 过分张开, 过分扩展, 使（自己或别人）承担过多的工作( overextend的第三人称单数 )
 overextension	9		[医] 伸展过度
@@ -4657,7 +4657,7 @@ overfatigued	10	əʊvəfə'tiːg	vt. 使疲劳过度	n. 过度疲劳
 overfault	10	'әuvә,fɔ:lt	[地质]上冲断层, 离心(逆)断层
 overfed	9		overfeed的过去式和过去分词
 overfeed	9	.әuvә'fi:d	vt. 对...过量喂饲	vi. 吃得太多	a. 从上方加料的
-overfeeds	10	ˈəuvəˈfi:dz	v. 给吃得过多, 吃得太多( overfeed的第三人称单数 )
+overfeeds	9	ˈəuvəˈfi:dz	v. 给吃得过多, 吃得太多( overfeed的第三人称单数 )
 overfield	10	'әuvә,fi:ld	扩张域
 overfill	10	.әuvә'fil	vt. 装得太多, 装到满溢, 充满	vi. 满溢
 overfilled	9	əʊvə'fɪld	v. 把…装得溢出( overfill的过去式和过去分词 )
@@ -4673,16 +4673,16 @@ overfished	9	ˈəuvəfiʃt	v. 对（鱼、渔场）捕捞过度( overfish的过�
 overfishing	8	ˌəʊvəˈfɪʃɪŋ	v. 对（鱼、渔场）捕捞过度( overfish的现在分词 ); 渔捞过度
 overflap	10	'әuvәflæp	保护艺术作品的罩纸
 overfleshed	10	'әjvә'fleʃt	a. 过肥的,肥育过度的
-overflew	10	,әuvә'flu:	overfly的过去式
-overflies	10	ˌəuvəˈflaiz	v. 飞跃( overfly的第三人称单数 )
+overflew	9	,әuvә'flu:	overfly的过去式	vt. 飞行在...上空, 飞越, 在(外国)上空飞行侦察
+overflies	9	ˌəuvəˈflaiz	v. 飞跃( overfly的第三人称单数 )	vt. 飞行在...上空, 飞越, 在(外国)上空飞行侦察
 overflight	8	'әuvәflait	n. 飞越上空
 overflow	5	.әuvә'flәu	n. 溢值, 超值, 泛滥	v. (使)泛滥, (使)溢出, (使)充溢	[计] 上溢; 溢出
-overflowing	8	,әuvә'flәuiŋ	a. 溢出的, 充沛的, 过剩的	n. 溢出, 溢出物, 剩余, 洋溢, 充沛
+overflowing	5	,әuvә'flәuiŋ	a. 溢出的, 充沛的, 过剩的	n. 溢出, 溢出物, 剩余, 洋溢, 充沛
 overflown	@overfly
-overflows	10	ˌəuvəˈfləuz	v. 溢出, 淹没( overflow的第三人称单数 ); 充满; 挤满了人; 扩展出界, 过度延伸
+overflows	5	ˌəuvəˈfləuz	v. 溢出, 淹没( overflow的第三人称单数 ); 充满; 挤满了人; 扩展出界, 过度延伸
 overflux	10	'әuvә'flʌks	超通量
 overfly	9	,әuvә'flai	vt. 飞行在...上空, 飞越, 在(外国)上空飞行侦察
-overflying	10	ˌəuvəˈflaiŋ	v. 飞跃( overfly的现在分词 )
+overflying	9	ˌəuvəˈflaiŋ	v. 飞跃( overfly的现在分词 )	vt. 飞行在...上空, 飞越, 在(外国)上空飞行侦察
 overfoaming	10	'әuvә'fәumiŋ	溢泡(现象)
 overfocus	10	'әuvә'fәukәs	过焦点
 overfond	10	ˌəʊvəˈfɒnd	a. （常与of连用）过于喜欢的
@@ -4715,39 +4715,39 @@ overgraze	10	.әuvә'ɡreiz	vi. 过度放牧
 overgrazed	9	ˈəuvəˈɡreizd	v. 在（土地等）上实行过度放牧, 过度放牧( overgraze的过去式和过去分词 )
 overgrazing	9	ˈəuvəˈɡreizɪŋ	v. 在（土地等）上实行过度放牧, 过度放牧( overgraze的现在分词 )
 overgreat	10	'әjvә'^reit	a. 过大的,过于重大的
-overgrew	10	'әuvә'^ru:	overgrow的过去式
+overgrew	7	'әuvә'^ru:	overgrow的过去式	vt. 在...上长满, 长得太大使...不适用	vi. 长满, 长得过大
 overgrind	10	'әuvә^raind	过度粉碎
 overgrip	10	'әuvә^rip	正握
 overground	9	'әuvәgraund	a. 地上的, 为社会所接受的
 overgrow	7	.әuvә'grәu	vt. 在...上长满, 长得太大使...不适用	vi. 长满, 长得过大
-overgrowing	10	ˈəuvəˈɡrəuɪŋ	v. 长满, 长得超过, 长得过大( overgrow的现在分词 )
+overgrowing	7	ˈəuvəˈɡrəuɪŋ	v. 长满, 长得超过, 长得过大( overgrow的现在分词 )
 overgrown	6	.әuvә'grәun	a. 发育过度的, 生长过大的, 不合身的, 植被蔓生的	overgrow的过去分词
-overgrows	10	ˈəuvəˈɡrəuz	v. 长满, 长得超过, 长得过大( overgrow的第三人称单数 )
+overgrows	7	ˈəuvəˈɡrəuz	v. 长满, 长得超过, 长得过大( overgrow的第三人称单数 )
 overgrowth	8	'әuvәgrәuθ	n. 繁茂, 蔓延, 过度发育, 增生	[医] 生长过度, 肥大
 overhand	8	'әuvәhænd	a. 超手的, 肩上的	adv. 举手过肩	vt. 平式缝纫
 overhanded	10	ˈəuvəhændid	v. 重复缝纫, 锁边( overhand的过去式和过去分词 )
 overhang	7	.әuvә'hæŋ	n. 突出部份, 悬垂部份	vt. 悬于...之上, (危险等)逼近	vi. 悬垂, 逼近
 overhanged	10	əʊvə'hæŋ	vi. 悬垂；逼近	vt. 悬于…之上；（危险、邪恶等）逼近	n. （船首或船尾）突出部分；悬垂部分
 overhanging	6	əʊvə'hæŋɪŋ	v. 伸出, 悬挂于…之上( overhang的现在分词 )
-overhangs	10	ˌəʊvəˈhæŋz	v. 伸出, 悬挂于…之上( overhang的第三人称单数 )
+overhangs	7	ˌəʊvəˈhæŋz	v. 伸出, 悬挂于…之上( overhang的第三人称单数 )
 overhappy	10	'әjvә'hæpi	a. 过于快乐的,过于幸福的
 overhaste	10	,әjvә'heist	n. 过于急速(或仓促),过于草率
 overhasty	10	'әuvә'heisti	a. 过于性急的, 轻率的
 overhaul	6	.әuvә'hɒ:l	vt. 分解检查, 翻修, 精细检查, 彻底革新	n. 分解检查, 精细检查, 大检修
-overhauled	10	ˌəʊvəˈhɔ:ld	v. 彻底检查( overhaul的过去式和过去分词 ); 大修; 赶上; 超越
-overhauling	10	,әuvә'hɔ:liŋ	n. 彻底检修, 彻底检查	[化] 大修; 拆修; 卸修; 翻修
-overhauls	10	ˌəʊvəˈhɔ:lz	v. 彻底检查( overhaul的第三人称单数 ); 大修; 赶上; 超越
+overhauled	6	ˌəʊvəˈhɔ:ld	v. 彻底检查( overhaul的过去式和过去分词 ); 大修; 赶上; 超越
+overhauling	6	,әuvә'hɔ:liŋ	n. 彻底检修, 彻底检查	[化] 大修; 拆修; 卸修; 翻修
+overhauls	6	ˌəʊvəˈhɔ:lz	v. 彻底检查( overhaul的第三人称单数 ); 大修; 赶上; 超越
 overhead	4	'әuvәhed	n. 经常开支, 普通用费, 天花板	a. 在头上的, 高架的	adv. 在头顶上, 在空中, 在高处, 从头到脚全部没入地	[计] 总开销; 额外开销
 overhead railway	4	ˈəuvəhed ˈreilwei	高架铁道
-overheads	7		n. 企业的经常开支, 企业的日常管理费用
+overheads	4		n. 企业的经常开支, 企业的日常管理费用
 overhear	5	.әuvә'hiә	vt. 无意中听到, 偷听
-overheard	9		overhear的过去式和过去分词
+overheard	5		overhear的过去式和过去分词	vt. 无意中听到, 偷听
 overhearer	10	'əʊvəh'ɪərɜ:	偷听者, 无意中听到的人
-overhears	10	ˌəuvəˈhiəz	v. 偶然听到( overhear的第三人称单数 )
+overhears	5	ˌəuvəˈhiəz	v. 偶然听到( overhear的第三人称单数 )
 overheat	7	.әuvә'hi:t	vt. 使过热	vi. 变得过热
 overheated	7	ˌəʊvəˈhi:tɪd	a. 过热的	v. 使过热, 变得过热( overheat的过去式和过去分词 )
 overheating	7		[经] 过分的经济活动
-overheats	10	ˌəʊvəˈhi:ts	v. 使过热, 变得过热( overheat的第三人称单数 )
+overheats	7	ˌəʊvəˈhi:ts	v. 使过热, 变得过热( overheat的第三人称单数 )
 overhigh	10	'әjvә'hai	a. & adv.过高的(地)
 overhit	10	,әjvә'hit	v. [体](把…)击得过重(或过远)
 overhoused	10	'әuvә'hauzd	房子太大的, 人少屋大的
@@ -4756,10 +4756,10 @@ overhyped	9		a. 吹捧过度的; 吹嘘过度的
 overidentified	10	'әuvәai'dentifaid	过分识别的
 overindebtedness	10	'әuvәrin'detidnis	负债过多
 overindulge	8	.әuvәrin'dʌldʒ	vi. 溺爱	vt. 过度沉溺, 放纵
-overindulged	10	ˈəuvərinˈdʌldʒd	v. 溺爱, 过度放纵( overindulge的过去式和过去分词 )
+overindulged	8	ˈəuvərinˈdʌldʒd	v. 溺爱, 过度放纵( overindulge的过去式和过去分词 )
 overindulgence	8	.әuvәrin'dʌldʒәns	n. 放纵, 任性, 沉溺
-overindulges	10	ˈəuvərinˈdʌldʒz	v. 溺爱, 过度放纵( overindulge的第三人称单数 )
-overindulging	10	ˈəuvərinˈdʌldʒɪŋ	v. 溺爱, 过度放纵( overindulge的现在分词 )
+overindulges	8	ˈəuvərinˈdʌldʒz	v. 溺爱, 过度放纵( overindulge的第三人称单数 )
+overindulging	8	ˈəuvərinˈdʌldʒɪŋ	v. 溺爱, 过度放纵( overindulge的现在分词 )
 overinflated	10	'әuvәrin'fleitid	a. 过于膨胀的,特大的
 overings	10	'әuvәriŋs	车帮加高
 overinsurance	10	'әuvәrin'ʃuәrәns	保额过高的保险, 超额保险
@@ -4770,36 +4770,36 @@ overissue	10	'әuvәr'isju:	vt. 过度发行, 滥发(公债)	[经] 过度发行,
 overite	10	'әuvә,rait	水磷铝钙石
 overjoy	10	.әuvә'dʒɒi	vt. 使大喜
 overjoyed	7	әjvә'dʒɔid	a. 狂喜的, 非常高兴的
-overjoying	10	ˌəuvəˈdʒɔiŋ	v. 使大喜( overjoy的现在分词 )
-overjoys	10	ˌəuvəˈdʒɔiz	v. 使大喜( overjoy的第三人称单数 )
+overjoying	10	ˌəuvəˈdʒɔiŋ	v. 使大喜( overjoy的现在分词 )	vt. 使大喜
+overjoys	10	ˌəuvəˈdʒɔiz	v. 使大喜( overjoy的第三人称单数 )	vt. 使大喜
 overkill	7	'әuvәkil	n. 超量毁伤, 过度杀伤威力	vt. 过度地杀伤
 overkilling	10	'əʊvəkɪl	vt. 过度地杀伤	n. 过度的杀伤威力
 overkind	10	'әuvә'kaind	a. 过于友好的, 过分仁慈的
 overknee	10	'әuvәni:	a. 过膝的
 overlade	10	'әuvә'leid	vt. 使超载, 使负载过重
 overladen	10	.әuvә'leidn	a. 装载过多的, 过分的, 负担过重的	overlade的过去分词
-overlaid	10	,әuvә'leid	overlay的过去式和过去分词
+overlaid	6	,әuvә'leid	overlay的过去式和过去分词	n. 覆盖, 覆盖图, 使负担过重	overlie的过去式	[计] 覆盖, 覆盖图
 overlain	9	,әuvә'lein	overlie的过去分词
 overland	7	'әuvәlænd	a. 经由陆路的, 经过陆地的	adv. 经由陆路地
 overlap	4	.әuvә'læp	n. 重叠, 重复, 部分的同时发生	vt. 重叠, 重复, 与...同时发生	vi. 迭盖, 部分的同时发生	[计] 重叠
-overlapped	10	əʊvə'læpt	a. 重叠的	v. 部分重叠（ overlap的过去式和过去分词 ）; （物体）部份重叠; 交叠; （时间上）部份重叠
-overlapping	6	'әuvә'læpiŋ	[计] 重叠, 覆盖	[医] 重迭
-overlaps	10	ˌəuvəˈlæps	v. 部分重叠( overlap的第三人称单数 ); （物体）部份重叠; 交叠; （时间上）部份重叠
+overlapped	4	əʊvə'læpt	a. 重叠的	v. 部分重叠（ overlap的过去式和过去分词 ）; （物体）部份重叠; 交叠; （时间上）部份重叠
+overlapping	4	'әuvә'læpiŋ	[计] 重叠, 覆盖	[医] 重迭
+overlaps	4	ˌəuvəˈlæps	v. 部分重叠( overlap的第三人称单数 ); （物体）部份重叠; 交叠; （时间上）部份重叠
 overlarge	9	əʊvə'lɑ:dʒ	a. 过大的, 超大的
 overlay	6	.әuvә'lei	n. 覆盖, 覆盖图, 使负担过重	overlie的过去式	[计] 覆盖, 覆盖图
 overlayer	10	'əuvəleiə	n. 重迭层；覆盖物
-overlaying	10	'əʊvəleɪɪŋ	v. 在…上铺或盖( overlay的现在分词 ); （尤指以感情或品质）撒满, 遮掩
+overlaying	6	'əʊvəleɪɪŋ	v. 在…上铺或盖( overlay的现在分词 ); （尤指以感情或品质）撒满, 遮掩
 overleaf	7	'әuvәli:f	adv. 在背面, 在次页
 overleap	10	.әuvә'li:p	vt. 跳过, 看漏, 省略
-overleaping	10	ˌəuvəˈli:pɪŋ	v. 越过( overleap的现在分词 )
-overleaps	10	ˌəuvəˈli:ps	v. 越过( overleap的第三人称单数 )
+overleaping	10	ˌəuvəˈli:pɪŋ	v. 越过( overleap的现在分词 )	vt. 跳过, 看漏, 省略
+overleaps	10	ˌəuvəˈli:ps	v. 越过( overleap的第三人称单数 )	vt. 跳过, 看漏, 省略
 overleapt	@overleap
 overlearn	10	,әjvә'l\\\\:n	vt.超量学习(指学习或熟记到能立即回忆起的程度)
 overlearned	10	,əuvə'lə:n	vt. 超量学习（指学习或熟记到能立即回忆起的程度）
 overlend	10	ˌəuvəˈlend	n. 过量贷款
 overlength	10	'әuvәleŋθ	过长
 overlie	8	,әuvә'lai	vt. 躺在...上面, 压在...上面, 盖得使窒息, 压得...闷死
-overlies	10	ˌəʊvəˈlaɪz	v. 躺在…上面( overlie的第三人称单数 )
+overlies	4	ˌəʊvəˈlaɪz	v. 躺在…上面( overlie的第三人称单数 )
 overlift	10	'әuvәlift	锁闩上拉限位装置
 overlight	10	,әuvә'lait	vt.使受强光照明, 用强光给…照明
 overline	10	'әuvәlain	a. 跨路[线]的	n. 眉题
@@ -4807,17 +4807,17 @@ overling	10	'әuvәliŋ	高高在上者(不友好的用语)
 overlining	10	'əuvəlain	n. 【电信学】重叠行；【印刷、新闻学】上划线
 overlive	10	,әuvә'liv	vt.活得比…长	vi.活得过长,继续活下去
 overload	6	.әuvә'lәud	vt. 超载, 过载, 超过负荷	n. 超载, 负荷过多
-overloaded	7		a. 超负荷的；超载的；超重的
-overloading	9	'әuvә'lәudiŋ	v. 超负荷, 过载（overload的现在分词形式）
-overloads	10	ˌəʊvəˈləʊdz	v. 使负担太重( overload的第三人称单数 ); 使超载; 使过载; 给…增加负担
+overloaded	6		a. 超负荷的；超载的；超重的
+overloading	6	'әuvә'lәudiŋ	v. 超负荷, 过载（overload的现在分词形式）
+overloads	6	ˌəʊvəˈləʊdz	v. 使负担太重( overload的第三人称单数 ); 使超载; 使过载; 给…增加负担
 overloak	10	'әuvәlәuk	覆盖挡水板
 overlong	9	'әuvәlɔŋ	adv. 太长	a. 太长的
 overlook	3	.әuvә'luk	vt. 俯瞰, 远眺, 没注意到	n. 眺望, 俯瞰到的景色
-overlooked	8	ˌəuvəˈlukt	v. 忽视( overlook的过去式和过去分词 ); 监督; 俯视; （对不良现象等）不予理会
-overlooking	10	ˌəuvəˈlukɪŋ	v. 忽视( overlook的现在分词 ); 监督; 俯视; （对不良现象等）不予理会
-overlooks	10	ˌəuvəˈluks	v. 忽视( overlook的第三人称单数 ); 监督; 俯视; （对不良现象等）不予理会
+overlooked	3	ˌəuvəˈlukt	v. 忽视( overlook的过去式和过去分词 ); 监督; 俯视; （对不良现象等）不予理会
+overlooking	3	ˌəuvəˈlukɪŋ	v. 忽视( overlook的现在分词 ); 监督; 俯视; （对不良现象等）不予理会
+overlooks	3	ˌəuvəˈluks	v. 忽视( overlook的第三人称单数 ); 监督; 俯视; （对不良现象等）不予理会
 overlord	7	'әuvәlɒ:d	n. 大君主, 最高君主, 霸主	[法] 霸权, 霸主地位, 封建君主
-overlords	10	ˈəʊvəˌlɔ:dz	n. 最高领主, 霸主( overlord的复数形式 )
+overlords	7	ˈəʊvəˌlɔ:dz	n. 最高领主, 霸主( overlord的复数形式 )
 overlordship	9		n. 霸主地位, 霸权
 overlubricate	10	,әuvә'lju:brikeit	过量润滑
 overlusty	10	,әuvә'lʌsti	a. 精力过于充沛的,过分强健的
@@ -4861,28 +4861,28 @@ overoccupied	10	'әuvә'ɔkjupaid	a. 过于拥挤的
 overoptimism	10	'әuvә'ɔpti,mizәm	n. 过分的乐观,无根据的乐观
 overoxidation	10	'әuvә,ɔksi'deiʃәn	过氧化
 overpack	10	'әuvә'pæk	第二层包装
-overpaid	9	'әuvә'peid	overpay的过去式和过去分词
+overpaid	7	'әuvә'peid	overpay的过去式和过去分词	vt. 多付, 多给报酬	vi. 付得过多
 overpainting	9	'әuvәpeintiŋ	(油画)复盖色, 复绘
 overparted	10	'әjvә'pɑ:tid	a. 分配担任力不胜任的角色的,演过多个角色的
 overpass	7	'әuvәpɑ:s	n. 天桥, 旱桥, 立交桥	vt. 超越, 胜过, 通过, 忽略, 侵犯
 overpassed	10	,әjvә'pɑ:st; -'pæst	a. 过去了的, 结束了的
-overpasses	10	ˈəuvəpɑ:siz	n. 立交桥, 天桥, 高架道路( overpass的复数形式 )
+overpasses	7	ˈəuvəpɑ:siz	n. 立交桥, 天桥, 高架道路( overpass的复数形式 )
 overpassing	10	'əʊvəpɑːs	vt. 超越；胜过；忽略	n. 天桥；陆桥
 overpast	10	ˊouvәˊpaːst	a. 过去了的;已废止的
 overpay	7	.әuvә'pei	vt. 多付, 多给报酬	vi. 付得过多
-overpaying	10	ˌəʊvəˈpeɪŋ	v. 多付给（某人）钱, 给（某人）过高报酬( overpay的现在分词 )
+overpaying	7	ˌəʊvəˈpeɪŋ	v. 多付给（某人）钱, 给（某人）过高报酬( overpay的现在分词 )
 overpayment	8		[法] 多付, 过付, 逾额付款
-overpayments	10	,əuvə'peimənt	n. 多付的款项
-overpays	10	ˌəʊvəˈpeɪz	v. 多付给（某人）钱, 给（某人）过高报酬( overpay的第三人称单数 )
+overpayments	8	,əuvə'peimənt	n. 多付的款项
+overpays	7	ˌəʊvəˈpeɪz	v. 多付给（某人）钱, 给（某人）过高报酬( overpay的第三人称单数 )
 overpeer	10	'әuvә'piә	高度在...之上
 overpeople	10	'әuvәpi:pl	vt.使人口过剩, 使人口过密
 overperform	10	,әjvәpә'fɔ:m	vt.超乐谱演奏,偏离乐谱演奏,超剧本表演,偏离剧本表演
 overpersuade	10	.әuvәpә'sweid	vt. 强行说服
 overpitch	10	,әuvә'pitʃ	(板球)扔(球)过分接近三柱门, 扔(球)过度
 overplay	7	,әuvә'plei	vt. 把...做得过分, 过分依赖...的力量, 夸张, 把...演得过火
-overplayed	10	ˌəuvəˈpleid	v. 夸大…的重要性, 表演过火, 打（或踢）得比…好( overplay的过去式和过去分词 )
-overplaying	10	ˌəuvəˈpleiŋ	v. 夸大…的重要性, 表演过火, 打（或踢）得比…好( overplay的现在分词 )
-overplays	10	ˌəuvəˈpleiz	v. 夸大…的重要性, 表演过火, 打（或踢）得比…好( overplay的第三人称单数 )
+overplayed	7	ˌəuvəˈpleid	v. 夸大…的重要性, 表演过火, 打（或踢）得比…好( overplay的过去式和过去分词 )
+overplaying	7	ˌəuvəˈpleiŋ	v. 夸大…的重要性, 表演过火, 打（或踢）得比…好( overplay的现在分词 )
+overplays	7	ˌəuvəˈpleiz	v. 夸大…的重要性, 表演过火, 打（或踢）得比…好( overplay的第三人称单数 )
 overplease	10	,әuvә'pli:z	vt.使过分高兴
 overplow	10	,әuvә'plau	vt.对…犁耕(或开垦)过度
 overplugging	10	'әuvәplʌ^iŋ	[信]额外插入
@@ -4895,10 +4895,10 @@ overpopulation	7	әjvәpɔpjj'leiʃ(ә)n	n. 人口过剩	[经] 人口过剩
 overpot	10	,әjvә'pɔt	vt.栽(花)用盆过大
 overpotential	10	'әuvәpә'tenʃәl	超电势,过电压[极化]
 overpower	6	.әuvә'pauә	vt. 击败, 打胜, 克服
-overpowered	10	ˌəʊvəˈpaʊəd	v. 压服( overpower的过去式和过去分词 ); 击败; （感情等）压倒; 使无法忍受
-overpowering	7	.әuvә'pauәriŋ	a. 无法抵抗的, 压倒性的, 强烈得使人无法忍受的
+overpowered	6	ˌəʊvəˈpaʊəd	v. 压服( overpower的过去式和过去分词 ); 击败; （感情等）压倒; 使无法忍受
+overpowering	6	.әuvә'pauәriŋ	a. 无法抵抗的, 压倒性的, 强烈得使人无法忍受的
 overpoweringly	9		adv. overpowering的变形
-overpowers	10	ˌəʊvəˈpaʊəz	v. 压服( overpower的第三人称单数 ); 击败; （感情等）压倒; 使无法忍受
+overpowers	6	ˌəʊvəˈpaʊəz	v. 压服( overpower的第三人称单数 ); 击败; （感情等）压倒; 使无法忍受
 overpraise	10	.әuvә'preiz	vt. 过度夸奖, 过奖	n. 过奖
 overpraised	10	ˈəuvəˈpreizd	v. 过度称赞, 过奖( overpraise的过去式和过去分词 )
 overpraising	10	ˈəuvəˈpreizɪŋ	v. 过度称赞, 过奖( overpraise的现在分词 )
@@ -4909,11 +4909,11 @@ overpress	10	'әuvә'pres	过大压力, 合缝线突出, 飞刺(玻璃制品的�
 overpressure	9	'әuvә'preʃә	n. 过压, 超压力	[化] 过压; 超压
 overprice	9	,әuvә'prais	vt. 对...定价过高, 对...估价过高	[经] 对...定价过高
 overpriced	7	ˌəʊvəˈpraɪst	a. 价格过高的; 定价太高的	v. 将…标价过高, 索价过高（ overprice的过去式和过去分词 ）
-overpricing	10	ˌəuvəˈpraisɪŋ	v. 将…标价过高, 索价过高( overprice的现在分词 )
+overpricing	9	ˌəuvəˈpraisɪŋ	v. 将…标价过高, 索价过高( overprice的现在分词 )
 overprime	10	,әuvә'praim	燃料过量注入
 overprint	9	.әuvә'print	vt. 套印, 重印, 晒印过度	n. 套印, (邮票上)加盖
-overprinted	10	əʊvə'prɪnt	vt. 套印；添印	n. 套印；印戳
-overprints	10	əʊvə'prɪnt	vt. 套印；添印	n. 套印；印戳
+overprinted	9	əʊvə'prɪnt	vt. 套印；添印	n. 套印；印戳
+overprints	9	əʊvə'prɪnt	vt. 套印；添印	n. 套印；印戳
 overprivileged	10	əʊvəp'rɪvəlɪdʒd	（指经济收入）超水准
 overprize	10	'әuvә'praiz	vt.过于珍视, 对…评价过高
 overproduce	8	.әuvәprә'dju:s	v. 过度地生产, 超额生产
@@ -4922,10 +4922,10 @@ overpronounce	10	,әuvәprә'nauns	过分强调发音, 说话太做作
 overproof	10	.әuvә'pru:f	a. 酒精含量超标的
 overproportion	10	,әjvәprә'pɔ:ʃәn	n. 过大的比例, 不平衡
 overprotect	9	.әuvәprә'tekt	vt. 过分地保护, 溺爱
-overprotecting	10	,əʊvəprə'tekt	vt. 溺爱；过分地保护
+overprotecting	9	,əʊvəprə'tekt	vt. 溺爱；过分地保护
 overprotection	9	.әuvәprә'tekʃәn	n. 过度保护, 溺爱
 overprotective	8		过分保护的；袒护的；溺爱有加的
-overprotects	10	,əʊvəprə'tekt	vt. 溺爱；过分地保护
+overprotects	9	,əʊvəprə'tekt	vt. 溺爱；过分地保护
 overproud	10	,әuvә'praud	a. 太骄傲的, 过分自豪的
 overpull	10	'әuvәpul	套衫
 overqualified	9	ˌəʊvəˈkwɒlɪfaɪd	a. 资历过高的
@@ -4936,17 +4936,17 @@ overraking	10	,əuvə'reik	vt. 浪过艏部（海浪越过船的艏部）
 overran	8	,әuvә'ræn	overrun的过去式
 overrate	8	.әuvә'reit	vt. 评价过高, 高估, 估价过高	[经] 对...估价过高, 高估
 overrated	7	ˌəʊvəˈreɪtid	v. 对（质量、能力等）估价过高( overrate的过去式和过去分词 )
-overrates	10	ˌəʊvəˈreɪts	v. 对（质量、能力等）估价过高( overrate的第三人称单数 )
-overrating	10	əʊvə'reɪtɪŋ	v. 对（质量、能力等）估价过高( overrate的现在分词 )
+overrates	8	ˌəʊvəˈreɪts	v. 对（质量、能力等）估价过高( overrate的第三人称单数 )
+overrating	8	əʊvə'reɪtɪŋ	v. 对（质量、能力等）估价过高( overrate的现在分词 )
 overreach	7	.әuvә'ri:tʃ	vt. 扩展...以上, 过度伸张, 走过头	vi. 伸得过远, 过分, 过火
-overreached	10	ˌəʊvəˈri:tʃt	v. 因过于雄心勃勃而失败( overreach的过去式和过去分词 )
-overreaches	10	ˌəʊvəˈri:tʃiz	v. 因过于雄心勃勃而失败( overreach的第三人称单数 )
-overreaching	9	ˌəʊvəˈri:tʃɪŋ	v. 因过于雄心勃勃而失败( overreach的现在分词 )
+overreached	7	ˌəʊvəˈri:tʃt	v. 因过于雄心勃勃而失败( overreach的过去式和过去分词 )
+overreaches	7	ˌəʊvəˈri:tʃiz	v. 因过于雄心勃勃而失败( overreach的第三人称单数 )
+overreaching	7	ˌəʊvəˈri:tʃɪŋ	v. 因过于雄心勃勃而失败( overreach的现在分词 )
 overreact	6	,әuvәri'ækt	vi. 反应过度, 反作用过强
-overreacted	10	ˌəʊvəri:ˈæktid	v. 反应过火( overreact的过去式和过去分词 )
-overreacting	10	ˌəʊvəri:ˈæktɪŋ	v. 反应过火( overreact的现在分词 )
+overreacted	6	ˌəʊvəri:ˈæktid	v. 反应过火( overreact的过去式和过去分词 )
+overreacting	6	ˌəʊvəri:ˈæktɪŋ	v. 反应过火( overreact的现在分词 )
 overreaction	7		[经] 反应过度
-overreacts	10	ˌəʊvəri:ˈækts	v. 反应过火( overreact的第三人称单数 )
+overreacts	6	ˌəʊvəri:ˈækts	v. 反应过火( overreact的第三人称单数 )
 overread	10	'әuvә'ri:d	从头读完, 通读
 overred	10	'əʊvə	prep. 在…的上面；在…的上方；在…的上空：；(在职位、权势等)高于, 在…之上；对…起支配作用：	adv. 在上空；在上方；在顶上；遍及；处处, 到处	a. 在上的；上方的；上部的；上级的, 上司的
 overreduction	10	,әuvәri'dʌkʃәn	过度还原
@@ -4963,7 +4963,7 @@ overrich	10	'әuvәritʃ	过浓的
 overridden	7		override的过去分词
 override	5	.әuvә'raid	vt. 推翻, 无视, 对...有最后发言权, 制服, 践踏, 奔越过	[经] 代理佣金, 代销佣金
 overrider	10	əʊvə'raɪdə	n. 保险杠挡块; 转分手续费
-overrides	10	ˌəuvəˈraidz	v. 越控( override的第三人称单数 ); （以权力）否决; 优先于; 比…更重要
+overrides	5	ˌəuvəˈraidz	v. 越控( override的第三人称单数 ); （以权力）否决; 优先于; 比…更重要
 overriding	5		[医] [骨折端]重迭, 架迭
 overrigid	10	,әjvә'ridʒid	a. 过于僵硬的,刻板过度的
 overripe	8	'әuvә'raip	a. 过熟的, 衰萎的, 颓废的
@@ -4974,16 +4974,16 @@ overrode	8		override的过去式
 overroof	10	,әjvә'ru:f, -'rjf	vt.给…盖上屋顶, 给…装顶盖
 overruff	10	,әjvә'rʌf	[牌] v.王牌盖吃
 overrule	6	.әuvә'ru:l	vt. 统治, 威压, 打败, 驳回	[法] 否决, 驳回, 批驳
-overruled	10	ˌəʊvəˈru:ld	v. 批驳, 推翻, 拒绝( overrule的过去式和过去分词 )
-overrules	10	ˌəʊvəˈru:lz	v. 批驳, 推翻, 拒绝( overrule的第三人称单数 )
-overruling	10	ˌəʊvəˈru:lɪŋ	v. 批驳, 推翻, 拒绝( overrule的现在分词 )
+overruled	6	ˌəʊvəˈru:ld	v. 批驳, 推翻, 拒绝( overrule的过去式和过去分词 )
+overrules	6	ˌəʊvəˈru:lz	v. 批驳, 推翻, 拒绝( overrule的第三人称单数 )
+overruling	6	ˌəʊvəˈru:lɪŋ	v. 批驳, 推翻, 拒绝( overrule的现在分词 )
 overrun	6	.әuvә'rʌn	n. 蔓延, 风行一时, 超过限度	vt. 蔓延, 蹂躏, 超过, 泛滥	vi. 泛滥, 超载限度	[计] 超限
-overrunning	10	'әnvә'rʌniŋ	n. 超过额定界限；凌驾；过度运转；超曳现象
-overruns	10	ˌəʊvəˈrʌnz	v. 超过（范围）( overrun的第三人称单数 ); （尤指坏事或不欲之事）泛滥; 蔓延; 多用（时间、钱财等）
-overs	10	'әuvәz	n. 筛渣；筛除物；补加纸张；伸放纸
+overrunning	6	'әnvә'rʌniŋ	n. 超过额定界限；凌驾；过度运转；超曳现象
+overruns	6	ˌəʊvəˈrʌnz	v. 超过（范围）( overrun的第三人称单数 ); （尤指坏事或不欲之事）泛滥; 蔓延; 多用（时间、钱财等）
+overs	1	'әuvәz	n. 筛渣；筛除物；补加纸张；伸放纸
 oversalting	10	'әuvәsɔ:ltiŋ	加盐过多
 oversaturated	10	'әuvә'sætʃә,reitid	过饱和的
-oversaw	9	'әuvә'sɔ:	oversee的过去式
+oversaw	4	'әuvә'sɔ:	oversee的过去式	vt. 向下看, 了望, 监督, 偷看到	[法] 监察, 监督, 俯瞰
 overscale	10	əʊvəs'keɪl	a. 过大的, 超大型的
 overscaled	10	ˈəuvəskeild	a. 过大的, 超大型的
 overscore	10	,әuvә'skɔ:	在(字、句等上或中间)划一条线,字句等上或中间的线
@@ -4999,8 +4999,8 @@ oversecretion	8	əʊvəsek'ri:ʃən	[医] 分泌过多
 oversee	4	.әuvә'si:	vt. 向下看, 了望, 监督, 偷看到	[法] 监察, 监督, 俯瞰
 overseen	7		oversee的过去分词
 overseer	6	.әuvә'si:ә	n. 监督, 工头	[经] 管理人, 监督, 盘工
-overseers	10	ˈəʊvəˌsi:əz	n. 监工, 监督者( overseer的复数形式 )
-oversees	10	ˌəʊvəˈsi:z	v. 监督, 监视( oversee的第三人称单数 )
+overseers	6	ˈəʊvəˌsi:əz	n. 监工, 监督者( overseer的复数形式 )
+oversees	4	ˌəʊvəˈsi:z	v. 监督, 监视( oversee的第三人称单数 )
 oversell	8	.әuvә'sel	vt. 销售过多, 卖空, 过分吹嘘	vi. 卖空, 吹嘘过分
 overselling	10	ˈəuvəˈselɪŋ	v. 销售过多, 卖空, 吹嘘过度( oversell的现在分词 )
 oversells	10	ˈəuvəˈselz	v. 销售过多, 卖空, 吹嘘过度( oversell的第三人称单数 )
@@ -5009,36 +5009,36 @@ overset	10	.әuvә'set	vt. 打翻, 推翻, 使失败, 使心烦意乱	vi. 翻倒
 oversets	10	ˈəuvəˈsets	v. 打翻( overset的第三人称单数 ); 颠覆; 推翻; 为…排版过密
 oversetting	10	ˈəuvəˈsetɪŋ	v. 打翻( overset的现在分词 ); 颠覆; 推翻; 为…排版过密
 oversew	10	.әuvә'sәu	vt. 平式缝合
-oversewing	10	ˈəuvəsəuɪŋ	v. 缝合( oversew的现在分词 )
+oversewing	10	ˈəuvəsəuɪŋ	v. 缝合( oversew的现在分词 )	vt. 平式缝合
 oversewn	@oversew
-oversews	10	ˈəuvəsəuz	v. 缝合( oversew的第三人称单数 )
+oversews	10	ˈəuvəsəuz	v. 缝合( oversew的第三人称单数 )	vt. 平式缝合
 oversexed	9	.әuvә'sekst	a. 性欲过炽的
 overshade	10	,әjvә'ʃeid	v. 遮蔽, 使...失色
 overshadow	5	.әuvә'ʃædәu	vt. 遮阴, 使阴暗, 使失色, 使相形见绌, 使蒙上阴影
-overshadowed	10	ˌəʊvəˈʃædəʊd	v. 使（某物）被遮暗( overshadow的过去式和过去分词 ); 使阴暗; 使（某事物）令人不快或减少乐趣; 使（某人）相
-overshadowing	10	əʊvə'ʃædəʊɪŋ	v. 使（某物）被遮暗( overshadow的现在分词 ); 使阴暗; 使（某事物）令人不快或减少乐趣; 使（某人）相形见绌或
-overshadows	10	ˌəʊvəˈʃædəʊz	v. 使（某物）被遮暗( overshadow的第三人称单数 ); 使阴暗; 使（某事物）令人不快或减少乐趣; 使（某人）相形见
+overshadowed	5	ˌəʊvəˈʃædəʊd	v. 使（某物）被遮暗( overshadow的过去式和过去分词 ); 使阴暗; 使（某事物）令人不快或减少乐趣; 使（某人）相
+overshadowing	5	əʊvə'ʃædəʊɪŋ	v. 使（某物）被遮暗( overshadow的现在分词 ); 使阴暗; 使（某事物）令人不快或减少乐趣; 使（某人）相形见绌或
+overshadows	5	ˌəʊvəˈʃædəʊz	v. 使（某物）被遮暗( overshadow的第三人称单数 ); 使阴暗; 使（某事物）令人不快或减少乐趣; 使（某人）相形见
 oversharp	10	'әuvә'ʃɑ:p	a. 过于敏锐的, 轮廓过于清晰的
 overshine	10	,әuvә'ʃain	照射...之上
 overshirt	10	'әjvәʃ\\\\:t	n. (通常穿在衬衫外的)外套式衬衫
 overshoe	9	'әuvәʃu:	n. 套鞋
-overshoes	10	əʊvə'ʃu:z	套鞋
+overshoes	9	əʊvə'ʃu:z	套鞋
 overshoot	8	.әuvә'ʃu:t	vt. 打过头, 越过	vi. 射击越标, 过火	n. 超越目标, 讲话(或行动)过火	[计] 过冲
-overshooting	10	'әuvә'ʃu:tiŋ	过幅射
-overshoots	10	ˌəʊvəˈʃu:ts	v. 超过( overshoot的第三人称单数 ); 言过其实, 夸张
+overshooting	8	'әuvә'ʃu:tiŋ	过幅射
+overshoots	8	ˌəʊvəˈʃu:ts	v. 超过( overshoot的第三人称单数 ); 言过其实, 夸张
 overshot	8	'әuvәʃɒt	a. 上射式的, 上颚突出的	overshoot的过去式和过去分词
 overshotability	10	'әuvә,ʃɔtә'biliti	超越[滑出]跑道的可能性
 overshoulder	10	'әuvә'ʃәuldә	回头, 转过头来
 overside	10	'әuvәsaid	adv. 从船边, 在唱片的反面	[经] 从船边(装货或卸货)
 oversight	4	'әuvәsait	n. 勘漏, 失察, 失败, 照料	[经] 监督权
 oversighting	10	'əʊvəsaɪt	n. 失察；疏忽，忽略；疏忽出错；(在提升等时)不予考虑的人
-oversights	10	ˈəʊvəˌsaɪts	n. 疏忽( oversight的复数形式 ); 忽略; 失察; 负责
+oversights	4	ˈəʊvəˌsaɪts	n. 疏忽( oversight的复数形式 ); 忽略; 失察; 负责
 oversimple	10	,әjvә'simpl	a. 过于简单的
 oversimplification	7		n. 过分简单, 过分简单化
-oversimplified	8	ˌəʊvər'sɪmplɪfaɪd	v. （使）过分地单纯化( oversimplify的过去式和过去分词 )
-oversimplifies	10	ˈəuvəˈsimplifaiz	v. （使）过分地单纯化( oversimplify的第三人称单数 )
+oversimplified	7	ˌəʊvər'sɪmplɪfaɪd	v. （使）过分地单纯化( oversimplify的过去式和过去分词 )
+oversimplifies	7	ˈəuvəˈsimplifaiz	v. （使）过分地单纯化( oversimplify的第三人称单数 )
 oversimplify	7	.әuvә'simplifai	v. (使)过分地单纯化
-oversimplifying	10	ˈəuvəˈsimplifaiŋ	v. （使）过分地单纯化( oversimplify的现在分词 )
+oversimplifying	7	ˈəuvəˈsimplifaiŋ	v. （使）过分地单纯化( oversimplify的现在分词 )
 oversing	10	,әjvә'siŋ	vi.唱得太响, 做作地唱
 oversize	6	'әuvә'saiz	a. 太大的, 超大型的	n. 特大型
 oversized	5	'әuvә'saizd	a. 过大的, 极大的
@@ -5046,8 +5046,8 @@ oversizing	10	әuvә'saiziŋ	选择参数的裕度
 overskirt	10	'әuvәskә:t	n. 罩裙
 overslaugh	10	'әuvәslɒ:	vt. 免去(军职), 忽视, 遗漏, 妨碍
 oversleep	9	.әuvә'sli:p	v. (使)睡过头
-oversleeping	10	ˌəʊvəˈsli:pɪŋ	v. 睡得太久, 睡过头( oversleep的现在分词 )
-oversleeps	10	ˌəʊvəˈsli:ps	v. 睡得太久, 睡过头( oversleep的第三人称单数 )
+oversleeping	9	ˌəʊvəˈsli:pɪŋ	v. 睡得太久, 睡过头( oversleep的现在分词 )
+oversleeps	9	ˌəʊvəˈsli:ps	v. 睡得太久, 睡过头( oversleep的第三人称单数 )
 oversleeve	10	'әuvәsli:v	n. 袖套
 overslept	9	.әuvә'slept	oversleep的过去式和过去分词
 overslip	10	'әuvә'slip	滑过, 错过(机会等)
@@ -5062,8 +5062,8 @@ overspeculate	10	,әjvә'spekjjleit	vi.投机过度
 overspeculation	10	'әuvәspekju'leiʃәn	过度投机
 overspeed	10	'әuvәspi:d	n. 超速	a. 超速的	v. (使)超速运转
 overspend	7	.әuvә'spend	vt. 过度使用, 花费过多, 使筋疲力尽	vi. 超支
-overspending	9	ˌəuvəˈspendiŋ	a. 超支的, 花钱过多的	v. 超支( overspend的现在分词 )
-overspends	10	ˌəʊvəˈspendz	v. 超支( overspend的第三人称单数 )
+overspending	7	ˌəuvəˈspendiŋ	a. 超支的, 花钱过多的	v. 超支( overspend的现在分词 )
+overspends	7	ˌəʊvəˈspendz	v. 超支( overspend的第三人称单数 )
 overspent	9		overspend的过去式和过去分词
 overspill	8	'әuvәspil	n. 溢落的东西, 过剩人口
 overspin	10	'əʊvəspɪn	过自旋
@@ -5076,42 +5076,42 @@ overstaff	10	'әuvә'stɑ:f	vt.为…配备人员过多
 overstaffed	9	ˌəʊvəˈstɑ:ft	a. （指办公室等）超编的, 人浮于事的
 overstand	10	'әuvәstænd	定向
 overstate	5	.әuvә'steit	vt. 夸大的叙述, 夸张, 过分强调	[经] 多计, 高估
-overstated	9	ˌəʊvəˈsteɪtid	v. 夸大（某事）( overstate的过去式和过去分词 )
+overstated	5	ˌəʊvəˈsteɪtid	v. 夸大（某事）( overstate的过去式和过去分词 )
 overstatement	7		[经] 估值过高, 夸大
-overstates	10	ˌəʊvəˈsteɪts	v. 夸大（某事）( overstate的第三人称单数 )
-overstating	10	ˌəʊvəˈsteɪtɪŋ	v. 夸大（某事）( overstate的现在分词 )
+overstates	5	ˌəʊvəˈsteɪts	v. 夸大（某事）( overstate的第三人称单数 )
+overstating	5	ˌəʊvəˈsteɪtɪŋ	v. 夸大（某事）( overstate的现在分词 )
 overstay	8	'әuvә'stei	vt. 呆得超过...的限度	vi. 在(市场)上耽误过久而坐失良机
-overstayed	10	ˈəuvəˈsteid	v. 逗留过久, 停留超过（时间）( overstay的过去式和过去分词 )
-overstaying	10	əʊvəs'teɪɪŋ	v. 逗留过久, 停留超过（时间）( overstay的现在分词 )
-overstays	10	ˈəuvəˈsteiz	v. 逗留过久, 停留超过（时间）( overstay的第三人称单数 )
+overstayed	8	ˈəuvəˈsteid	v. 逗留过久, 停留超过（时间）( overstay的过去式和过去分词 )
+overstaying	8	əʊvəs'teɪɪŋ	v. 逗留过久, 停留超过（时间）( overstay的现在分词 )
+overstays	8	ˈəuvəˈsteiz	v. 逗留过久, 停留超过（时间）( overstay的第三人称单数 )
 oversteepening	10	'әuvә'sti:pәniŋ	(=overstepening)[地质]削峭作用
 oversteeping	10	'әuvә'sti:piŋ	(谷物)浸泡过度
 oversteer	10	'әuvәstiә	vi. 对方向盘反应过敏
 oversteering	10	,әjvә'stiәriŋ	n. (汽车的)过度转向
 overstep	7	.әuvә'step	vt. 踏过, 逾越, 超出...的限度	[法] 违犯, 逾越
-overstepped	10	ˈəuvəstept	v. 踏过, 逾越, 超出…的限度( overstep的过去式和过去分词 )
-overstepping	10	ˈəuvəstepɪŋ	v. 踏过, 逾越, 超出…的限度( overstep的现在分词 )
-oversteps	10	ˈəuvəsteps	v. 踏过, 逾越, 超出…的限度( overstep的第三人称单数 )
+overstepped	7	ˈəuvəstept	v. 踏过, 逾越, 超出…的限度( overstep的过去式和过去分词 )
+overstepping	7	ˈəuvəstepɪŋ	v. 踏过, 逾越, 超出…的限度( overstep的现在分词 )
+oversteps	7	ˈəuvəsteps	v. 踏过, 逾越, 超出…的限度( overstep的第三人称单数 )
 overstimulation	9	əʊvəstɪmjʊ'leɪʃən	过度刺激
 overstock	9	.әuvә'stɒk	vt. 供给过多, 进货过多, 过剩	n. 供给过多, 库存过剩
 overstocked	9	'əʊvəst'ɒkt	a. 过密的	v. 进货过多( overstock的过去式和过去分词 ); 过多的进货, 库存过剩
-overstocking	10	'əʊvəst'ɒkɪŋ	v. 进货过多( overstock的现在分词 ); 过多的进货, 库存过剩
-overstocks	10	ˌəuvəˈstɔks	n. 过剩存货	v. 进货过多( overstock的第三人称单数 ); 过多的进货, 库存过剩
+overstocking	9	'əʊvəst'ɒkɪŋ	v. 进货过多( overstock的现在分词 ); 过多的进货, 库存过剩
+overstocks	9	ˌəuvəˈstɔks	n. 过剩存货	v. 进货过多( overstock的第三人称单数 ); 过多的进货, 库存过剩
 overstorage	10	'әjvә'stɔ:ridʒ	n. 贮藏过多
 overstored	10	'əuvə'stɔ:d	a. 库存积压的	n. 贮存太多, 库存积压
 overstory	9	'әuvә'stɔ:ri	n. [农]上层林冠,上层林
 overstowing	10	'әuvә'stәuiŋ	过载, 装货不当
 overstrain	9	.әuvә'strein	vt. 伸张过度, 使过度紧张, 使工作过度	vi. 过度紧张	n. 过度紧张, 过劳
-overstrained	10	əʊvəst'reɪnd	v. 使过度紧张, 使工作过度, 过度紧张( overstrain的过去式和过去分词 )
-overstraining	10	ˈəuvəˈstreinɪŋ	v. 使过度紧张, 使工作过度, 过度紧张( overstrain的现在分词 ); 逾限应变
-overstrains	10	ˈəuvəˈstreinz	v. 使过度紧张, 使工作过度, 过度紧张( overstrain的第三人称单数 )
+overstrained	9	əʊvəst'reɪnd	v. 使过度紧张, 使工作过度, 过度紧张( overstrain的过去式和过去分词 )
+overstraining	9	ˈəuvəˈstreinɪŋ	v. 使过度紧张, 使工作过度, 过度紧张( overstrain的现在分词 ); 逾限应变
+overstrains	9	ˈəuvəˈstreinz	v. 使过度紧张, 使工作过度, 过度紧张( overstrain的第三人称单数 )
 overstrength	10	'әuvәstreŋθ	a. 超编制的	n. 力量过剩
 overstress	8	'әuvә'stres	[计] 过载, 超载	[医] 紧张过度
-overstressing	10	'әuvә'stresiŋ	过(度)[超限]应力, 超负载
+overstressing	8	'әuvә'stresiŋ	过(度)[超限]应力, 超负载
 overstretch	8	'әuvә'stretʃ	vt 延伸过长
-overstretched	9	ˈəuvəˈstretʃt	v. 延伸过长( overstretch的过去式和过去分词 )
+overstretched	8	ˈəuvəˈstretʃt	v. 延伸过长( overstretch的过去式和过去分词 )
 overstretches	10	ˈəuvəˈstretʃiz	v. 延伸过长( overstretch的第三人称单数 )
-overstretching	10	əʊvəst'retʃɪŋ	v. 延伸过长( overstretch的现在分词 )
+overstretching	8	əʊvəst'retʃɪŋ	v. 延伸过长( overstretch的现在分词 )
 overstrict	10	'әuvә'strikt	a. 过于严厉的,过于严格的
 overstride	10	,әuvә'straid	(=bestride)跨过, 超过, 越过
 overstrike	10	,әuvә'straik	(-struck)将新的图样、价值印在钱币上
@@ -5120,14 +5120,14 @@ overstrung	10	'әuvә'strʌŋ	a. 绷得太紧的, 神经过敏的, 紧张过度�
 overstudy	10	.әuvә'stʌdi	n. 过度用功	v. (使)用功过度
 overstuff	8	'әuvә'stʌf	vt. 装填...过度, 给...装以厚厚的填料
 overstuffed	7		a. 垫得又软又厚的	[化] 多油的; 涂油过多的
-overstuffing	10	ˈəuvəˈstʌfɪŋ	v. 装填过度, 给（软椅、沙发等）加厚软垫( overstuff的现在分词 )
-overstuffs	10	ˈəuvəˈstʌfs	v. 装填过度, 给（软椅、沙发等）加厚软垫( overstuff的第三人称单数 )
+overstuffing	8	ˈəuvəˈstʌfɪŋ	v. 装填过度, 给（软椅、沙发等）加厚软垫( overstuff的现在分词 )
+overstuffs	8	ˈəuvəˈstʌfs	v. 装填过度, 给（软椅、沙发等）加厚软垫( overstuff的第三人称单数 )
 oversubscribe	9	.әuvәsәb'skraib	vt. 超额认购(公债等), 过量预订	[经] 超额认购(公债等), 订购(某物)过多
 oversubscribed	9	ˌəʊvəsəbˈskraɪbd	a. 过多订购的	v. 认购超额( oversubscribe的过去式和过去分词 )
 oversubscription	10	.әuvәsәb'skripʃәn	n. 认购超额
 oversubtle	10	'әuvә'sʌtl	a. 过于精细的,过于微妙的
 oversulfonate	10	'әuvә'sʌlfәneit	使过磺化
-oversupplied	10	ˈəuvəsəˈplaid	v. 过度供给( oversupply的过去式和过去分词 )
+oversupplied	8	ˈəuvəsəˈplaid	v. 过度供给( oversupply的过去式和过去分词 )
 oversupply	8	.әuvәsә'plai	vt. 过度供给	n. 过多的供应品
 oversupplying	10	ˈəuvəsəˈplaiŋ	v. 过度供给( oversupply的现在分词 )
 oversway	10	'әuvә'swei	支配, 控制
@@ -5140,29 +5140,29 @@ oversynthesis	10	'әuvә'sinθisis	过度合成
 overt	5	'әuvә:t	a. 明显的, 公然的, 蓄意的	[法] 明显的, 公开的
 overt operation	5		un. 公开收集情报
 overtake	4	.әuvә'teik	vt. 赶上, 突然降临于, 压倒, 代替
-overtaken	10	.әuvә'teikn	overtake的过去分词
-overtakes	10	ˌəuvəˈteiks	v. 追上, 赶上, 超过( overtake的第三人称单数 ); （不愉快的事情）突然发生; 突然降临; （在数量或重要性方面
-overtaking	8	ˌəʊvə'teɪkɪŋ	v. 追上, 赶上, 超过( overtake的现在分词 ); （不愉快的事情）突然发生; 突然降临; （在数量或重要性方面）大
+overtaken	4	.әuvә'teikn	overtake的过去分词	vt. 赶上, 突然降临于, 压倒, 代替
+overtakes	4	ˌəuvəˈteiks	v. 追上, 赶上, 超过( overtake的第三人称单数 ); （不愉快的事情）突然发生; 突然降临; （在数量或重要性方面
+overtaking	4	ˌəʊvə'teɪkɪŋ	v. 追上, 赶上, 超过( overtake的现在分词 ); （不愉快的事情）突然发生; 突然降临; （在数量或重要性方面）大
 overtalk	10	'әjvәtɔ:k	n. 讲话太多
 overtamping	10	'әuvә'tæmpiŋ	捣固过度
 overtanned	10	'әuvә'tænd	鞣过了度的
 overtask	10	.әuvә'tɑ:sk	vt. 使工作过度
 overtax	8	.әuvә'tæks	vt. 课税过重, 使负担过度	[经] 抽税过重, 负担过度
 overtaxed	8	,əuvə'tæksd	v. 使负担过重, 使过度疲劳( overtax的过去式和过去分词 ); 对…征税过重
-overtaxes	10	ˌəuvəˈtæksiz	v. 使负担过重, 使过度疲劳( overtax的第三人称单数 ); 对…征税过重
-overtaxing	10	ˌəuvəˈtæksɪŋ	v. 使负担过重, 使过度疲劳( overtax的现在分词 ); 对…征税过重
+overtaxes	8	ˌəuvəˈtæksiz	v. 使负担过重, 使过度疲劳( overtax的第三人称单数 ); 对…征税过重
+overtaxing	8	ˌəuvəˈtæksɪŋ	v. 使负担过重, 使过度疲劳( overtax的现在分词 ); 对…征税过重
 overtechnologize	10	,әjvәtek'nɔlәdʒaiz	vt.使过于技术化,使过分工艺化
 overtemperature	10	'әuvә'tempә,ritʃә	过热(温度)
 overtension	10	'әuvә'tenʃәn	过度紧张
 overthrew	8	.әuvә'θru:	overthrow的过去式
 overthrow	5	.әuvә'θrәu	n. 推翻, 瓦解, 倾覆	vt. 打倒, 推翻, 倾覆
-overthrowing	10	ˌəuvəˈθrəuɪŋ	v. 打倒, 推翻( overthrow的现在分词 ); 使终止
-overthrown	10	.әuvә'θrәun	overthrow的过去分词
-overthrows	10	ˌəuvəˈθrəuz	n. 推翻, 终止, 结束( overthrow的名词复数 )	v. 打倒, 推翻( overthrow的第三人称单数 ); 使终止
+overthrowing	5	ˌəuvəˈθrəuɪŋ	v. 打倒, 推翻( overthrow的现在分词 ); 使终止
+overthrown	5	.әuvә'θrәun	overthrow的过去分词	n. 推翻, 瓦解, 倾覆	vt. 打倒, 推翻, 倾覆
+overthrows	5	ˌəuvəˈθrəuz	n. 推翻, 终止, 结束( overthrow的名词复数 )	v. 打倒, 推翻( overthrow的第三人称单数 ); 使终止
 overtides	10	'әuvәtaidz	倍潮, 二级潮
 overtime	5	'әuvәtaim	n. 超时, 加班, 延长时间	a. 超时的, 加班的	adv. 加班地	vt. 使超过时间
 overtire	9	'әuvә'taiә	vt.使过度疲劳
-overtired	10	ˌəʊvəˈtaɪəd	v. 使（尤指病人等）过度疲劳( overtire的过去式和过去分词 )
+overtired	9	ˌəʊvəˈtaɪəd	v. 使（尤指病人等）过度疲劳( overtire的过去式和过去分词 )
 overtiring	10	əʊvəˈtaɪərɪŋ	v. 使（尤指病人等）过度疲劳( overtire的现在分词 )
 overtitration	10	'әuvәti'treiʃәn	滴过了头
 overtly	6	'әuvә:tly. әu'vә:tly	adv. 明显地；公开地, 公然地
@@ -5170,11 +5170,11 @@ overtoil	10	'әuvә'tɔil	vt.使过度疲劳	n. 过度疲劳
 overtoiling	10	'əuvə'tɔil	vt. 使过度疲劳	n. 过度疲劳
 overton	9		奥弗屯（英国城市）
 overtone	6	'әuvәtәun	n. 泛音, 暗示, 弦外之音, 折光的色彩	[医] 陪音, 泛音
-overtones	10	'əʊvəˌtəʊnz	n. 暗示, 含意, 弦外之音; 暗示, 含义, 弦外之音( overtone的复数形式 )
-overtook	10	,әuvә'tuk	overtake的过去式
+overtones	6	'əʊvəˌtəʊnz	n. 暗示, 含意, 弦外之音; 暗示, 含义, 弦外之音( overtone的复数形式 )
+overtook	4	,әuvә'tuk	overtake的过去式	vt. 赶上, 突然降临于, 压倒, 代替
 overtop	8	.әuvә'tɒp	vt. 高耸...之上, 凌驾, 超出
-overtopped	10	'əʊvətɒpt	v. 高出, 高耸…之上( overtop的过去式和过去分词 )
-overtopping	10	əʊvə'tɒpɪŋ	v. 高出, 高耸…之上( overtop的现在分词 )
+overtopped	8	'əʊvətɒpt	v. 高出, 高耸…之上( overtop的过去式和过去分词 )
+overtopping	8	əʊvə'tɒpɪŋ	v. 高出, 高耸…之上( overtop的现在分词 )
 overtrade	10	'әuvә'treid	vi.(企业)贸易过度
 overtrain	10	.әuvә'trein	v. (使)训练过度
 overtravel	10	'әuvә,trævәl	超行程
@@ -5184,23 +5184,23 @@ overtrump	10	'әuvә'trʌmp	vt. 王牌盖吃
 overture	6	'әuvә.tʃuә	n. 主动表示, 事件的开端, 序言, 提议, 提案, 初步交涉	vt. 提议, 为...奏前奏曲
 overturn	4	.әuvә'tә:n	n. 倾覆, 破灭, 革命	vt. 推翻, 颠倒	vi. 翻倒
 overturn a decision	4		推翻决定
-overturned	7	'əʊvətɜ:nd	v. （使）翻倒( overturn的过去式和过去分词 ); 使垮台, 推翻; 撤销（判决等）
-overturning	9		a. 颠覆性的
-overturns	10	ˌəuvəˈtə:nz	v. （使）翻倒( overturn的第三人称单数 ); 使垮台, 推翻; 撤销（判决等）
+overturned	4	'əʊvətɜ:nd	v. （使）翻倒( overturn的过去式和过去分词 ); 使垮台, 推翻; 撤销（判决等）
+overturning	4		a. 颠覆性的
+overturns	4	ˌəuvəˈtə:nz	v. （使）翻倒( overturn的第三人称单数 ); 使垮台, 推翻; 撤销（判决等）
 overunder	10	'әuvә'ʌndә	(叠筒枪)双筒上下重叠的
 overuse	7	.әuvәr'ju:z	vt. 使用过度	n. 过度使用, 任意驱使
-overused	8	ˌəʊvəˈju:zd	v. 使用过度( overuse的过去式和过去分词 )
+overused	7	ˌəʊvəˈju:zd	v. 使用过度( overuse的过去式和过去分词 )
 overuses	10	ˌəʊvəˈju:ziz	v. 使用过度( overuse的第三人称单数 )
-overusing	10	ˌəʊvəˈju:zɪŋ	v. 使用过度( overuse的现在分词 )
+overusing	7	ˌəʊvəˈju:zɪŋ	v. 使用过度( overuse的现在分词 )	vt. 使用过度	n. 过度使用, 任意驱使
 overvaluation	9	,әuvәvælju'eiʃәn	过高估价, 定价过高
 overvalue	7	.әuvә'vælju:	vt. 估价过高, 过分尊重, 估计过高
-overvalued	8	ˌəʊvə'væljʊd	v. 对…估价过高( overvalue的过去式和过去分词 ); 对…看得过重
-overvalues	10	ˌəʊvəˈvælju:z	v. 对…估价过高( overvalue的第三人称单数 ); 对…看得过重
-overvaluing	10	ˌəʊvəˈvælju:ɪŋ	v. 对…估价过高( overvalue的现在分词 ); 对…看得过重
+overvalued	7	ˌəʊvə'væljʊd	v. 对…估价过高( overvalue的过去式和过去分词 ); 对…看得过重
+overvalues	7	ˌəʊvəˈvælju:z	v. 对…估价过高( overvalue的第三人称单数 ); 对…看得过重
+overvaluing	7	ˌəʊvəˈvælju:ɪŋ	v. 对…估价过高( overvalue的现在分词 ); 对…看得过重
 overventilation	10	'әuvә,venti'leiʃәn	换气过度
 overview	4	'әuvәvju:	n. 概述, 概观, 总的看法	[计] 概述
 overview reading	4		略读,浏览
-overviews	10	ˈəʊvəˌvju:z	n. 综览, 概观, 概述( overview的复数形式 )
+overviews	4	ˈəʊvəˌvju:z	n. 综览, 概观, 概述( overview的复数形式 )
 overvulcanize	10	'әuvә'vʌlkәnaiz	过度硫化
 overwalk	10	.әuvә'wɒ:k	v. (使)行走过度, 走得筋疲力尽
 overwarm	10	'әuvә'wɔ:m	a. 过于暖热的,过于热情的
@@ -5214,32 +5214,32 @@ overween	10	,əuvə'wi:n	vi. [古语]自负, 傲慢, 自以为了不起
 overweening	9	.әuvә'wi:niŋ	a. 骄傲的, 自负的, 过于自信的, 过分的
 overweigh	10	.әuvә'wei	vt. 重于..., 价值超出..., 压倒, 使感沉重, 使苦恼
 overweight	4	'әuvә'weit	n. 超过重量, 过重, 优势	a. 超过重量的, 超重的	vt. 使超重, 重于, 过于重视
-overweighted	10	.әuvә'weitid	a. 重量超过的, 超载的
+overweighted	4	.әuvә'weitid	a. 重量超过的, 超载的
 overwhelm	4	.әuvә'hwelm	vt. 淹没, 受打击, 制服, 压倒, 使不知所措	[法] 打翻, 倾覆, 覆盖
-overwhelmed	6	,əʊvə'welmd	v. 淹没( overwhelm的过去式和过去分词 ); 压倒; 覆盖; 压垮
+overwhelmed	4	,əʊvə'welmd	v. 淹没( overwhelm的过去式和过去分词 ); 压倒; 覆盖; 压垮
 overwhelming	3	.әuvә'hwelmiŋ	a. 压倒性的, 无法抵抗的
 overwhelmingly	4	.әuvә'hwelmiŋli	adv. 压倒性地, 不可抵抗地
-overwhelms	10	ˌəuvəˈhwelmz	v. 淹没( overwhelm的第三人称单数 ); 压倒; 覆盖; 压垮
+overwhelms	4	ˌəuvəˈhwelmz	v. 淹没( overwhelm的第三人称单数 ); 压倒; 覆盖; 压垮
 overwind	10	.әuvә'waind	vt. (把发条等)旋得太紧
 overwinding	10	'әuvә'waindiŋ	附加绕组
 overwinter	8	.әuvә'wintә	v. 过冬
-overwintered	10	ˈəuvəˈwintəd	v. 过冬, 把…保存过冬( overwinter的过去式和过去分词 )
-overwintering	9	'əʊvəwɪntərɪŋ	v. 过冬, 把…保存过冬( overwinter的现在分词 ); 越冬
-overwinters	10	ˈəuvəˈwintəz	v. 过冬, 把…保存过冬( overwinter的第三人称单数 )
+overwintered	8	ˈəuvəˈwintəd	v. 过冬, 把…保存过冬( overwinter的过去式和过去分词 )
+overwintering	8	'əʊvəwɪntərɪŋ	v. 过冬, 把…保存过冬( overwinter的现在分词 ); 越冬
+overwinters	8	ˈəuvəˈwintəz	v. 过冬, 把…保存过冬( overwinter的第三人称单数 )
 overwise	10	'әuvә'waiz	a. 聪明过分的
 overwithhold	10	,әjvәwið'hәjld,-wiθ-	vt.过多扣留(雇员应交所得税)
 overword	10	'әuvәwә:d	n. <苏格兰>重复的词(或句)(如歌曲中的叠句)
 overwore	10	,әjvә'wɔ:(r)	overwear的过去式
 overwork	8	.әuvә'wә:k	n. 过度操劳的工作, 额外工作	v. (使)工作过度, 使过分劳累
 overworked	6		a. 工作过度的；劳累过度的
-overworking	10	ˌəʊvəˈwɜ:kɪŋ	v. 工作过度或时间过长( overwork的现在分词 ); 滥用（词等）
-overworks	10	ˌəʊvəˈwɜ:ks	n. 工作过度或时间过长( overwork的名词复数 )	v. 工作过度或时间过长( overwork的第三人称单数 ); 滥用（词等）
+overworking	8	ˌəʊvəˈwɜ:kɪŋ	v. 工作过度或时间过长( overwork的现在分词 ); 滥用（词等）
+overworks	8	ˌəʊvəˈwɜ:ks	n. 工作过度或时间过长( overwork的名词复数 )	v. 工作过度或时间过长( overwork的第三人称单数 ); 滥用（词等）
 overworld	10	'әuvә'wә:ld	上流社会
 overworn	10	,әjvә'wɔ:n	overwear的过去分词
 overwound	10	'әuvә'waund	overwind的过去式和过去分词
 overwrap	10	'әuvә'ræp	n. (香烟、面包等的)透明外包装纸
 overwrite	8	.әuvә'rait	vi. 写得过多(或长)	vt. 写得过多, 用华丽文体写, 写在...上面	[计] 改写
-overwrites	10	ˈəuvəˈraits	v. 写在…上面, 写得过多( overwrite的第三人称单数 )
+overwrites	8	ˈəuvəˈraits	v. 写在…上面, 写得过多( overwrite的第三人称单数 )
 overwriting	10	əʊvə'raɪtɪŋ	n. 盖写法, 重写法	v. 写在…上面, 写得过多( overwrite的现在分词 )
 overwritten	9		overwrite的过去分词
 overwrote	@overwrite
@@ -5299,9 +5299,9 @@ ovula	10	'әuvjulә	原卵, 卵泡内卵
 ovular	10	'әuvjulә	a. 胚珠的, 卵子的
 ovulary	10	'әuvjulәri	a. 胚珠的, 卵子的
 ovulate	8	'әuvjuleit	vi. 排卵, 产卵
-ovulated	10	ˈəuvjuleitid	v. 排卵( ovulate的过去式和过去分词 )
-ovulates	10	ˈəuvjuleits	v. 排卵( ovulate的第三人称单数 )
-ovulating	10	ˈəuvjuleitɪŋ	v. 排卵( ovulate的现在分词 )
+ovulated	8	ˈəuvjuleitid	v. 排卵( ovulate的过去式和过去分词 )
+ovulates	8	ˈəuvjuleits	v. 排卵( ovulate的第三人称单数 )	vi. 排卵, 产卵
+ovulating	8	ˈəuvjuleitɪŋ	v. 排卵( ovulate的现在分词 )	vi. 排卵, 产卵
 ovulation	8	,ɔvjj'leiʃәn,,әj-	[医] 排卵
 ovulatory	10	'ɔvjjlәtәri,'әj-	a. 产卵的, 排卵的
 ovule	9	'әuvju:l	[医] 原卵, 卵泡内卵, 卵状小体, 小卵
@@ -5324,7 +5324,7 @@ owelty	10	'әjәlti	n. [律](尤指经济事务中的) 平等
 owen	3	'әuin	n. 欧文（男子名）
 owenism	10	'әjinizәm	n. 欧文主义
 owens	7		n. 欧文斯（姓氏）
-owing	6	'әuiŋ	a. 未付的, 亏欠的, 受惠的, 归因于...的	[经] 应付的, 欠着的, 未付的
+owing	3	'әuiŋ	a. 未付的, 亏欠的, 受惠的, 归因于...的	[经] 应付的, 欠着的, 未付的
 owl	4	aul	n. 猫头鹰	[法] 走私
 owl-eyed	10	'aulaid	adj. 具猫头鹰眼睛般的，在黑暗中看得十分清楚的; 瞪大眼睛的，吃惊注视的
 owled	10	aʊl	n. 猫头鹰；枭；惯于晚上活动的人
@@ -5334,7 +5334,7 @@ owlet	9	'aulit	n. 小猫头鹰
 owlish	8	'auliʃ	a. 猫头鹰般的, 面孔严肃的, 看似聪明的
 owlishly	9		adv. owlish的变形
 owllight	10	'ajllait	n. 微明, 薄暮
-owls	10	aulz	n. 猫头鹰( owl的复数形式 )
+owls	4	aulz	n. 猫头鹰( owl的复数形式 )	n. 猫头鹰	[法] 走私
 owlwise	10	'ajlwaiz	a. 像猫头鹰一样聪慧的
 owly	10	'ajli	a. 像鸮的,像猫头鹰的
 own	1	әun	n. 自己的	a. 自己的, 嫡亲的, 同胞的	vt. 拥有, 支配, 自认, 承认, 顺从于	vi. 承认, 供认
@@ -5344,7 +5344,7 @@ own up	1		坦白
 own up to	1		对某人坦白交待,向某人承认
 own-brand	10	əun brænd	a. 使用自己牌子的, 使用自己商标的
 own-brander	10	'əun'brænd	a. [英国英语](商品上仅有售货商店名称)采用零售商店牌子(或商标)的, 用零售商店标签标识的[亦作 own-label]
-owned	7		v. 拥有；承认（own的过去分词）
+owned	1		v. 拥有；承认（own的过去分词）	n. 自己的	a. 自己的, 嫡亲的, 同胞的	vt. 拥有, 支配, 自认, 承认, 顺从于
 owner	2	'әunә	n. 拥有者, 物主, 所有人	[经] 所有者, 物主, 业主
 owner driver	2		开自己车的司机
 owner-driver	10	'әjnә,draivә(r)	n. 驾驶自备汽车的人
@@ -5352,7 +5352,7 @@ owner-occupier	10	ˈəʊnə(r) ˈɒkjupaɪə(r)	n. <英>业主居住者, 住在�
 owner-operator	10	'əunə'ɔpəreitə	n. (尤指出租车等的)车主驾驶者；业主经营人
 ownerless	10	'әjnәlis	a. 无主的	[法] 无主的
 ownership	3	'әunәʃip	n. 所有权, 物主身份	[经] 所有权, 所有制
-owning	10	əunɪŋ	v. 承认( own的现在分词 ); 拥有; 服从于; 认领
+owning	1	əunɪŋ	v. 承认( own的现在分词 ); 拥有; 服从于; 认领
 owse	10	əus	鞣液
 owt	7	aʊt	pron. 任何事
 ]=])
@@ -5406,13 +5406,13 @@ oxblood	10	'ɒksblʌd	n. 无光泽的深红色, 棕红色
 oxbow	8	ˈɒksbəʊ	n. 牛轭U字形部分, U字形弯曲	a. 呈U字形弯曲的
 oxbridge	7	'ɔksbridʒ	n. 牛津和剑桥大学, 牛津或剑桥大学
 oxcart	9	'ɒkskɑ:t	n. 牛车
-oxcarts	10	ˈɔkskɑ:ts	n. 牛车( oxcart的复数形式 )
+oxcarts	9	ˈɔkskɑ:ts	n. 牛车( oxcart的复数形式 )	n. 牛车
 oxdiazine	10	ɔksi'daiәzi:n	二嗪, 一氧二氮杂苯
 oxdiazole	10	,ɔksi'daiәzәul	二唑, 一氧二氮杂茂
 oxdizer	10	'ɔksi,daizә	氧化剂
-oxen	8	'ɔksәn	牛, 公牛
+oxen	6	'ɔksәn	牛, 公牛
 oxene	10	'ɔksi:n	环氧乙烯
-oxer	10	'ɔksә	[英]牛栏
+oxer	6	'ɔksә	[英]牛栏
 oxethyl	10	ɔk'seθil	乙氧基
 oxetone	10	'ɔksitәun	螺[4.4] 二氧己烷
 oxeye	10	'ɒksai	n. 牛眼, 牛眼菊, 牛鼓眼
@@ -5450,18 +5450,18 @@ oxidating	10	'ɒksɪdeɪtɪŋ	氧化
 oxidation	7	.ɒksi'deiʃәn	n. 氧化	[化] 氧化
 oxidative	8	'ɔksideitiv	a. 氧化的
 oxide	5	'ɒksaid	n. 氧化物	[医] 氧化物
-oxides	10	'ɒksaɪdz	n. 氧化物( oxide的复数形式 )
+oxides	5	'ɒksaɪdz	n. 氧化物( oxide的复数形式 )	n. 氧化物	[医] 氧化物
 oxidiferous	10	ɔksi'difәrәs	含氧化物的
 oxidise	8	'ɔksidaiz	vi.vt. (使)氧化, (使)生锈
-oxidised	9	'ɔksidaiz	vt. （英）使氧化；使生锈	vi. 氧化；生锈（等于oxidize）
+oxidised	8	'ɔksidaiz	vt. （英）使氧化；使生锈	vi. 氧化；生锈（等于oxidize）
 oxidiser	10	'ɔksi,daizə	n. 氧化剂
 oxidizability	10	,ɔksi,daizә'biliti	氧化性
 oxidization	10	,ɔksidai'zeiʃәn;-di'z-	n. 氧化作用	[医] 氧化[作用]
 oxidize	7	'ɒksidaiz	vt. 使氧化, 使生锈	vi. 氧化
-oxidized	8	'ɑksə,daɪz	v. （使某物）氧化, （使某物）生锈( oxidize的过去式和过去分词 )
+oxidized	7	'ɑksə,daɪz	v. （使某物）氧化, （使某物）生锈( oxidize的过去式和过去分词 )
 oxidizer	9	'ɒksidaizә	n. 氧化剂	[化] 氧化剂
-oxidizes	10	ˈɔksɪˌdaɪziz	v. （使某物）氧化, （使某物）生锈( oxidize的第三人称单数 )
-oxidizing	9		[机] 氧
+oxidizes	7	ˈɔksɪˌdaɪziz	v. （使某物）氧化, （使某物）生锈( oxidize的第三人称单数 )
+oxidizing	7		[机] 氧
 oxidoreduction	10	ɒk'sɪdrɪdʒʌkʃn	氧化还原
 oxidosis	10	,ɔksi'dәusis	酸中毒
 oxigram	10	'ɔksi^ræm	血氧谱
@@ -5548,8 +5548,8 @@ oxygen-free	10	'ɒksɪdʒənfr'i:	不含氧
 oxygenant	10	'ɔksidʒinәnt	氧化剂
 oxygenate	8	'ɔksidʒineit	vt. 氧合, 充氧	[医] 氧合, 充氧
 oxygenated	8	.ɔksidʒәn'eitid	a. 充了氧的；氧化的；充满氧气的
-oxygenates	10	'ɒksɪdʒəneɪts	v. 以氧处理, 氧化( oxygenate的第三人称单数 )
-oxygenating	9	ˈɔksidʒineitɪŋ	v. 以氧处理, 氧化( oxygenate的现在分词 )
+oxygenates	8	'ɒksɪdʒəneɪts	v. 以氧处理, 氧化( oxygenate的第三人称单数 )
+oxygenating	8	ˈɔksidʒineitɪŋ	v. 以氧处理, 氧化( oxygenate的现在分词 )
 oxygenation	8	.ɒksidʒә'neiʃәn	n. 以氧气处理, 氧化	[化] 氧合作用
 oxygenator	10	'ɔksidʒәneitә	充氧器, 氧合器
 oxygenic	10	,ɔksi'dʒenik	a. 含氧的	[医] 含氧的
@@ -5658,7 +5658,7 @@ oxyvaseline	10	,ɔksi'væsilin	氧化凡土林
 ]=])
 B("oy", [=[
 oy	7	ɔi	abbr. 橙黄色（Orange Yellow）
-oyer	10	'ɒiә	n. 听讼, 听审	[法] 审理, 听审
+oyer	7	'ɒiә	n. 听讼, 听审	[法] 审理, 听审
 oyez	10	әj'jes	int. 听, 静听(宣传者或法警促人注意的呼声)
 oylet	10	'ɔɪlɪt	孔眼
 oyster	4	'ɒistә	n. 牡蛎, 蚝, 沉默者
@@ -5674,9 +5674,9 @@ oyster sauce	4	ˈɔistə sɔ:s	蚝油
 oyster shell	4	ˈɔistə ʃel	牡砺壳
 oysterage	10	'ɔistәridʒ	n. 牡蛎养殖场
 oystercatcher	9		n. 蛎鹬
-oystercatchers	10	ˈɔɪstəˌkætʃəz	n. 蛎鹬( oystercatcher的复数形式 )
+oystercatchers	9	ˈɔɪstəˌkætʃəz	n. 蛎鹬( oystercatcher的复数形式 )
 oysterfish	10	'ɔistəfiʃ	毒棘豹蟾鱼
-oystering	10	'ɔistəriŋ	n. 采牡蛎, 牡蛎采集业; (家具的)拼花贴面	a. 采牡蛎的; 牡蛎养殖的
+oystering	4	'ɔistəriŋ	n. 采牡蛎, 牡蛎采集业; (家具的)拼花贴面	a. 采牡蛎的; 牡蛎养殖的
 oysterman	8		n. 采牡蛎者
 oystershell	10	'ɔistәʃel	n. 牡蛎壳
 oysterwoman	10	'ɔistә,wjmәn	n. <主美>采[养殖]牡蛎的妇女

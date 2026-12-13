@@ -21,7 +21,7 @@ naafi	9	'næfi, 'nɑ:-	n. (英国)海陆空军小吃部及小卖部经营机构,
 naan	9	nɑ:n	n. 奶奶（小孩儿语）
 nab	6	næb	vt. 捉住, 逮捕, 抢夺	[电] 国际广播协会的简写
 nabataean	10	næbə'ti:ən	a. 纳巴泰的；纳巴泰人的；纳巴泰语的	n. 纳巴泰人；纳巴泰王国
-nabbed	10	næbd	v. 逮住, 捉住（某人）( nab的过去式和过去分词 )
+nabbed	6	næbd	v. 逮住, 捉住（某人）( nab的过去式和过去分词 )
 nabber	10	'næbә(r)	n. 抓人者
 nabbie	10	'næbi	n. 苏格兰捕鲱船
 nabe	10	neib	n. 邻近地区, 居住区内的电影院
@@ -37,7 +37,7 @@ nabobism	10	'neibɔbizәm	n. 巨富, 荣华富贵
 nabobship	10	'neibɔbʃip	n. (印度莫卧儿帝国时代)地方行政长官的职位(或管辖区)
 nabokov	9		纳博科夫（人名）
 naboom	10	nә'bu:m	巨大戟
-nabs	10	næbz	<俚>家伙,人, 小伙子,哥们
+nabs	6	næbz	<俚>家伙,人, 小伙子,哥们
 nac	9		abbr. 网络准入控制（Network Admission Control）
 nacarat	10	'nækәræt	n. 桔红色	[化] 胭脂红; 洋红
 nacelle	9	nә'sel	n. 飞机的引擎机舱, 飞机的驾驶员室, 吊篮
@@ -82,7 +82,7 @@ nagel	9		n. 纳高（德国拍卖行）
 nagelfluh	10	'nɑ:^әlflu:	(=gompholite)泥砾石(杂色块状砾石)
 nagelschmidtite	10	nә'^eiʃmidtait	(炼钢)平炉炉渣磷酸体
 nager	10	'nei^ә	杆子
-nagged	10	næɡd	a. 经常遭责怪的；被激怒的；感到厌烦的
+nagged	6	næɡd	a. 经常遭责怪的；被激怒的；感到厌烦的
 nagger	10	'næ^ә(r)	n. 爱唠叨的人, 尽找岔子的人
 nagging	6	'nægiŋ	a. 唠叨的, 责备挑剔的
 naggish	10	'næ^iʃ	a. 有些爱唠叨的
@@ -90,7 +90,7 @@ naggy	10	'næɡɪ	小马
 nagkassar	10	næ^'kæsә	铁力木
 nagoya	9	nɑ:'^әujɑ:	n. 名古屋（日本本州岛中南岸港市）
 nagrams	10	'nei^rɑ:mz	[美俚]忧郁, 悲观
-nags	10	nægz	n. 不断地挑剔或批评（某人）( nag的名词复数 ); 不断地烦扰或伤害（某人）; 无休止地抱怨; 不断指责	v. 不断地挑剔或批评（某人）( nag的第三人称单数 ); 不断地烦扰或伤害（某人）; 无休止地抱怨; 不断指责
+nags	6	nægz	n. 不断地挑剔或批评（某人）( nag的名词复数 ); 不断地烦扰或伤害（某人）; 无休止地抱怨; 不断指责	v. 不断地挑剔或批评（某人）( nag的第三人称单数 ); 不断地烦扰或伤害（某人）; 无休止地抱怨; 不断指责
 nagsman	10	'næ^zmәn	n. 驯马的骑师, (出售马匹时)受雇显示马匹特性的骑师
 nagual	10	nɑ:'^wɑ:l	n. (墨西哥和中美洲印第安人信奉的)守护神
 nagy	9		纳吉（人名）
@@ -116,14 +116,14 @@ nail-biting	10	'neil,baitiŋ	n. 咬指甲, 没有办法的状态, 束手无策	[
 nail-polish	10	'neɪlp'ɒlɪʃ	n. 指甲油
 nailable	10	'neilәbl	可打钉的, 能受钉的
 nailbrush	10	'neilbrʌʃ	n. 指甲刷
-nailed	9	neild	a. 用钉钉牢的
+nailed	3	neild	a. 用钉钉牢的
 nailer	9	'neilә	n. 制钉者, 敲钉者, 自动敲钉机
 naileries	10	'neiləri	n. 制钉工厂
 nailery	10	'neilәri	n. 制钉工厂
 nailfile	10	ˊneilfail	n. 指甲锉刀
 nailhead	9	'neilhed	n. 钉头, 钉头状装饰
 nailhole	10	'neilhәul	n. 钉眼, 指甲槽
-nailing	10	'neiliŋ	a. 敲钉用的, 极好的, 出色的	[医] 插钉术
+nailing	3	'neiliŋ	a. 敲钉用的, 极好的, 出色的	[医] 插钉术
 nailless	10	'neillis	a. 没指甲的, 不用钉的
 naillike	10	'neilaik	a. 像指甲的, 像钉的
 nailon	10	'neilәn	聚酰胺纤维
@@ -192,7 +192,7 @@ nameable	10	'neimәbl	a. 可指名的, 可命名的；值得注意的；值得�
 nameboard	10	'neimbɒ:d	n. 站名牌
 namecalling	10	neɪ'mekælɪŋ	骂人，中伤
 namecheck	10	ˈneɪmtʃek	vt. <美><非正>指名道姓地提及（某人）
-named	5	neimd	a. 被指名的, 指定的	[计] 命名的, 指定的, 有名的
+named	1	neimd	a. 被指名的, 指定的	[计] 命名的, 指定的, 有名的
 namedrop	10	'neim,drɔp	vi. 言谈中常提到知名人士以吹嘘自己
 nameless	6	'neimlis	a. 无名的, 匿名的, 不可名状的
 namelist	10	ˊneimlist	名字表
@@ -202,14 +202,14 @@ nameplate	7	'neimpleit	n. 名牌, 标示牌
 namer	10	'neimә	n. 命名者, 指名者
 namesake	6	'neimseik	n. 同名人, 同名物
 namesaked	10	'neɪmseɪk	n. 以他人的名字取名的人；同名(或同姓、同姓名)的人；同名物
-namesakes	10	ˈneɪmˌseɪks	n. 同姓的人( namesake的复数形式 ); 同名的人; 同姓名的人; 同名的事物
+namesakes	6	ˈneɪmˌseɪks	n. 同姓的人( namesake的复数形式 ); 同名的人; 同姓名的人; 同名的事物
 namesaking	10	'neɪmseɪk	n. 以他人的名字取名的人；同名(或同姓、同姓名)的人；同名物
 namesmanship	10	'neimzmәnʃip	n. <口>抬出名人显要以提高身价的做法
 namestring	10	ˊneimstriŋ	名字串
 nametag	8	'neim,tæɡ	n. 名牌；用户标签
 namibia	5	nә'mi:biә	n. 纳米比亚
 namibian	8	nə'mibiən	n. 纳米比亚人	a. 纳米比亚的（非洲西南部国家）；纳米比亚人的
-naming	6	'neimiŋ	n. 命名	[计] 命名
+naming	1	'neimiŋ	n. 命名	[计] 命名
 namma	10	'næmә	n. <澳>水泉, 水井
 nammet	10	'næmit	n. <英方>午饭,便餐
 nan	5	næn	n. 奶奶（小孩儿语）；印度, 巴基斯坦式的微微发酵的面包
@@ -232,7 +232,7 @@ nanlingite	10	'næn'liŋait	南岭石
 nanmu	10	'nænmu:	楠木
 nanna	10	'nænә	n. 奶奶, 保姆
 nannie	10	'næni	n. 乳母, 奶妈
-nannies	10	ˈnæni:z	n. （儿童的）保姆( nanny的复数形式 ); <口>奶奶; 姥姥; 保姆式国家（指过分干涉国民生活并对其实行家长式管治的国
+nannies	5	ˈnæni:z	n. （儿童的）保姆( nanny的复数形式 ); <口>奶奶; 姥姥; 保姆式国家（指过分干涉国民生活并对其实行家长式管治的国
 nannoplankton	10	,nænәu'plæŋktәn	n. 微型浮游生物
 nannorelief	10	,nænәri'li:f	微地形, 微起伏
 nannospore	10	'nænәspɔ:	微孢子
@@ -290,22 +290,22 @@ nao	9		abbr. 国家审计署（National Audit Office）
 naoh	8	ne'ɪə	[医][=norethisterone acetate-3-oxime]醋炔诺酮肟
 naoi	10	'neiɔi	naos 的复数
 naomi	7	'neiәmi	n. 内奥米（女子名, 圣经中人物）
-naos	10	'neiɔs, 'nɑ:-	n. 古寺院, 内殿
+naos	9	'neiɔs, 'nɑ:-	n. 古寺院, 内殿
 nap	5	næp	n. 小睡, 稍睡, 细毛, 孤注一掷	vi. 小睡, 疏忽	vt. 使拉毛, 打盹度过, 预测...为获胜马
 nap hand	5		连赢五分；五连胜
 nap mouth	5		午睡醒来后口中的异味或不适感
 napa	7		abbr. 全国演员协会（National Association of Performing Artists）
 napalin	10	'neipәlin	月桂酸和环烷酸铝
 napalm	8	'neipɑ:m	n. 纳旁(一种铝皂), 凝固汽油	vt. 用凝固汽油炸
-napalmed	10	ˈneipɑ:md	v. 用凝固汽油炸( napalm的过去式和过去分词 )
+napalmed	8	ˈneipɑ:md	v. 用凝固汽油炸( napalm的过去式和过去分词 )
 napalming	10	ˈneipɑ:mɪŋ	v. 用凝固汽油炸( napalm的现在分词 )
-napalms	10	ˈneipɑ:mz	n. 凝固汽油, 凝固汽油弹( napalm的复数形式 )	v. 用凝固汽油炸( napalm的第三人称单数 )
+napalms	8	ˈneipɑ:mz	n. 凝固汽油, 凝固汽油弹( napalm的复数形式 )	v. 用凝固汽油炸( napalm的第三人称单数 )
 nape	7	neip	n. 项, 颈背	[医] 项, 颈背
 napecrest	10	'neip,krest	项冠蕉鹃
 napelline	10	nә'peli:n	欧乌头碱, 苫乌头碱
 naperies	10	'neɪp(ə)rɪ	n. 餐桌用布；家用亚麻布
 napery	10	'neipәri	n. 餐桌用布
-napes	10	'næps	(鱼去鳃开腹后)腹壁
+napes	7	'næps	(鱼去鳃开腹后)腹壁
 naphtha	9	'næfθә	n. 石脑油	[化] 石脑油; 挥发油; 粗挥发油; 粗汽油
 naphthacene	10	'næfθә,si:n	萘并萘, 丁省
 naphthacridine	10	'næfθә,kridi:n	萘并吖啶
@@ -373,7 +373,7 @@ naphthyridine	10	næf'θiridin	二氮杂萘, 萘啶, 吡啶并, 吡啶
 napier	6	'neipiә	纳皮尔[新西兰北岛东岸港市] , grass [植]紫狼尾草,象草
 napkin	5	'næpkin	n. 餐巾, 餐巾纸, 尿布
 napkin ring	5	ˈnæpkin riŋ	n. 套餐巾用的小环
-napkins	10	'næpkɪnz	n. 餐巾( napkin的复数形式 ); <英·正> 尿布
+napkins	5	'næpkɪnz	n. 餐巾( napkin的复数形式 ); <英·正> 尿布
 naples	6	'neiplz	n. 那不勒斯
 napless	10	'næplis	a. 没有绒毛的, 磨破了的
 napoleon	4	nә'pәuljәn	n. 拿破仑
@@ -383,14 +383,14 @@ napolite	10	nә'pɔlait	蓝方石
 napoo	10	nɑ:'pu:	a. 完蛋了的, 没用的
 nappa	10	'nɑ:pә	软羊革(服装), 纳帕手套羊皮
 nappe	10	næp	n. (圆锥曲面的)叶
-napped	10	'næpt	a. 有绒毛的
+napped	5	'næpt	a. 有绒毛的
 napper	10	'næpә	n. 打盹的人, 拉毛工人
 napperkids	10	'næpәkidz	[pl. ][美俚]拐子, 诱拐(儿童)
 napperon	10	'næpәrɔn	小台布
 nappie	10	'næpi	一种玻璃碟子
 nappied	10	'næpɪ	[英国方言]	n. 酒；淡啤酒	adj. (啤酒)起泡沫的；(酒)浓烈的，醉人的
-nappies	10	ˈnæpi:z	n. 尿布( nappy的名词复数 )
-napping	9	'næpiŋ	起绒, 拉绒, 拉毛
+nappies	5	ˈnæpi:z	n. 尿布( nappy的名词复数 )
+napping	5	'næpiŋ	起绒, 拉绒, 拉毛
 nappy	5	'næpi	n. 尿布, 菜盆	a. 起毛的, 多毛的, 酒精含量高的
 naprapath	10	'næprәpæθ	n. 推拿治疗患者, 按摩治疗者
 naprapathy	10	nә'præpәθi	n. 矫正疗法, 推拿疗法	[医] 推拿疗病派
@@ -472,29 +472,29 @@ naris	10	'nєәris	n. 鼻孔	[医] 鼻孔
 narita	10	nɑ:'ritɑ:	n. 成田机场
 naritheracin	10	nɑ:ri'θerәsin	成田菌素
 nark	9	nɑ:k	n. 警察的眼线, 密探	v. 作眼线, 密告
-narked	10	nɑ:kt	a. 恼火的；烦恼的
-narking	10	nɑːk	vi. 密告；作眼线	n. 密探, 告密者；警察的眼线	vt. 密告；作线民
-narks	10	nɑːk	vi. 密告；作眼线	n. 密探, 告密者；警察的眼线	vt. 密告；作线民
+narked	9	nɑ:kt	a. 恼火的；烦恼的
+narking	9	nɑːk	vi. 密告；作眼线	n. 密探, 告密者；警察的眼线	vt. 密告；作线民
+narks	9	nɑːk	vi. 密告；作眼线	n. 密探, 告密者；警察的眼线	vt. 密告；作线民
 narky	10	'nɑ:ki	a. 脾气坏的, 易动怒的
 narmco	10	'nɑ:mkәu	环氧树脂类粘合剂
 narobomycin	10	,nærәubә'maisin	那波霉素
 narra	10	'nɑ:rә	[Narra ]紫檀属
 narragansetts	10	,nærə'ɡænsit	n. 纳拉干西特（旧时美国的纳拉干族）
 narrate	5	nә'reit	v. 说故事, 说明, 叙述
-narrated	8	ˈnærˌeɪtid	v. 故事( narrate的过去式和过去分词 )
+narrated	5	ˈnærˌeɪtid	v. 故事( narrate的过去式和过去分词 )
 narrater	10	nә'reitә(r), 'næ-	n. 讲故事者, 叙述者
-narrates	10	ˈnærˌeɪts	v. 故事( narrate的第三人称单数 )
-narrating	9	ˈnærˌeɪtɪŋ	v. 故事( narrate的现在分词 )
+narrates	5	ˈnærˌeɪts	v. 故事( narrate的第三人称单数 )	v. 说故事, 说明, 叙述
+narrating	5	ˈnærˌeɪtɪŋ	v. 故事( narrate的现在分词 )	v. 说故事, 说明, 叙述
 narration	5	nә'reiʃәn	n. 叙述, 故事, 叙述文	[法] 陈诉, 原告陈述者事实
 narrational	9		a. narration的变形
-narrations	10	nə'reɪʃnz	n. 叙述事情的经过, 故事( narration的复数形式 )
+narrations	5	nə'reɪʃnz	n. 叙述事情的经过, 故事( narration的复数形式 )
 narrative	3	'nærәtiv	n. 叙述, 故事	a. 叙述的, 叙事的, 故事体的
 narratively	9	'nærətɪvlɪ	用故事体
-narratives	10	'nærətɪvz	n. 记叙文( narrative的复数形式 ); 故事; 叙述; 叙述部分
+narratives	3	'nærətɪvz	n. 记叙文( narrative的复数形式 ); 故事; 叙述; 叙述部分
 narratology	10	,nærә'tɔlәdʒi	n. (文学中的)叙述学
 narrator	4		n. 讲述者, 叙述者	[法] 陈述者, 叙述者
 narratorial	8		叙述的
-narrators	10	næˈreɪtəz	n. （故事的）讲述者, （戏剧、电影等的）解说员( narrator的复数形式 )
+narrators	4	næˈreɪtəz	n. （故事的）讲述者, （戏剧、电影等的）解说员( narrator的复数形式 )
 narrow	2	'nærәu	n. 狭窄部分, 隘路	a. 狭窄的, 仔细的, 有限的, 勉强的, 狭隘的, 手紧的	vi. 变窄	vt. 使变狭窄
 narrow bed	2		墓
 narrow boat	2	ˈnærəu bəut	n. （狭长的）运河小船
@@ -514,12 +514,12 @@ narrow-leaved	10	'nærəʊl'i:vd	狭叶的
 narrow-minded	10	'nærәu'maindid	a. 气量小的, 小心眼的
 narrowback	10	'nærәjbæk	n. <美>爱尔兰裔美国公民
 narrowcast	10	'nærәjkɑ:st; -kæst	v. ( 为少量特定听众)小范围播送,用电缆电视播送
-narrowed	8	ˈnærəud	a. [医]狭窄的	v. （使）变窄( narrow的过去式和过去分词 )
-narrowing	7	'nærәuiŋ	[计] 缩小性
+narrowed	2	ˈnærəud	a. [医]狭窄的	v. （使）变窄( narrow的过去式和过去分词 )
+narrowing	2	'nærәuiŋ	[计] 缩小性
 narrowly	4	'nærәuli	adv. 狭窄地, 严密地, 仔细地, 几乎不, 勉强地, 仅仅
 narrowminded	10	nærəʊ'maɪndɪd	气量小的，极端保守的，心胸狭小的
 narrowness	7	'nærәunis	n. 狭小, 小气
-narrows	10	'nærәjz	n. 纽约湾海峡（位于美国）
+narrows	2	'nærәjz	n. 纽约湾海峡（位于美国）
 narry	10	'neәri	酒毒性胃病
 narstimulan	10	nɑ:'stimjulәn	麻醉兴奋剂
 narthex	8	'nɑ:θәks	n. 古代礼拜堂的前廊, 教堂前厅
@@ -567,12 +567,12 @@ nasser	7	'na:sə	n. 纳塞尔（埃及总统, 1918-1970）
 nasserism	10	'nɑ:sərizəm; 'næ-	n. (埃及前总统)纳赛尔主义
 nasslood	10	'næslu:d	冰上冰, 冰上新冰层, 覆加薄冰层
 nastalik	10	,næstә'li:k	<阿拉伯> n.波斯文草体
-nastier	10	ˈnɑ:stiə	a. 下流的( nasty的比较级 ); 严重的; 恶意的; 令人讨厌的
+nastier	3	ˈnɑ:stiə	a. 下流的( nasty的比较级 ); 严重的; 恶意的; 令人讨厌的
 nastily	8	'nɑ:stili	adv. 污秽地, 不洁地, 讨厌地
 nastin	10	'næstin	分枝菌脂
 nastiness	7	'nɑ:stinis	n. 污秽, 不洁, 烦人
 nasturtium	8	nә'st\\\\:ʃәm; (?@) næ-	n. 旱金莲属植物, 旱金莲花
-nasturtiums	10	nəˈstə:ʃəmz	n. 旱金莲属植物, 旱金莲花( nasturtium的复数形式 )
+nasturtiums	8	nəˈstə:ʃəmz	n. 旱金莲属植物, 旱金莲花( nasturtium的复数形式 )
 nasty	3	'nɑ:sti	a. 污秽的, 下流的, 险恶的
 nasus	10	'neisәs	鼻
 nasute	10	nei'su:t	n. 鼻形兵蚁(指白蚁)	a. 头部有鼻形突出的
@@ -601,7 +601,7 @@ natatory	10	'neitәtәri	a. 游泳的	[医] 游泳的
 natch	10	nætʃ	adv. <口>当然地
 natchez	10	'nætʃiz	n. 那切兹人；那切兹语	a. 那切兹人的；那切兹语的
 nate	8		abbr. 全国英语教师协会（ National Association of Teachers of English）
-nates	10	'neiti:z	n. 臀部	[医] 臀; 上丘(四迭体)
+nates	8	'neiti:z	n. 臀部	[医] 臀; 上丘(四迭体)
 nath	9		n. (Nath)人名；(柬)纳；(德、印、尼、斯里、孟、毛里求)纳特
 nathan	4	'neiθәn	n. 南森（男子名）
 nathaniel	8	nә'θænjәl	n. 纳撒尼尔（男子名）
@@ -619,7 +619,7 @@ national allegiance	4		对于国家的忠诚,爱国之心
 national anthem	5		国歌	[法] 国歌
 national army	1		国民军
 national assistance	3	ˈnæʃənəl əˈsistəns	国民救助
-national broadcasting company	4		全国广播公司(美国)
+national broadcasting company	3		全国广播公司(美国)
 national city	1		国民城市银行；纳欣诺市（美国加利福尼亚州西南部城市）
 national committee	1		全国委员会
 national convention	2		（尤指美国政党推选总统候选人的）全国代表大会
@@ -655,17 +655,17 @@ nationalised	7		v. 国有化；收归国有（nationalise的过去分词）
 nationalism	4	'næʃәnәlizm	n. 民族主义, 民族特性
 nationalist	4	'næʃәnәlist	n. 国家主义者, 民族主义者
 nationalistic	6	.næʃәnә'listik	a. 国家主义的
-nationalists	10	'næʃnəlɪsts	n. 民族主义者, 国家主义者( nationalist的复数形式 )
-nationalities	8		n. 国籍, 民族（nationality的复数）
+nationalists	4	'næʃnəlɪsts	n. 民族主义者, 国家主义者( nationalist的复数形式 )
+nationalities	4		n. 国籍, 民族（nationality的复数）
 nationality	4	.næʃә'nælәti	n. 国籍, 国家, 民族性	[法] 国家, 民族, 国民
 nationalization	7	.næʃәnәlai'zeiʃәn	n. 同化, 归化, 国有化	[经] 国有化
 nationalize	7	'næʃәnәlaiz	vt. 使归化, 使国有化, 使成国家, 使民族化
 nationalized	6		a. 国有化的；国营的；国有的
 nationalizer	10	'næʃənəlaizə	n. 主张国有化的人, 国有化的鼓吹者
-nationalizes	10	ˈnæʃənəˌlaɪziz	v. 收归国有, 国有化( nationalize的第三人称单数 )
-nationalizing	10	ˈnæʃənəˌlaɪzɪŋ	v. 收归国有, 国有化( nationalize的现在分词 )
+nationalizes	7	ˈnæʃənəˌlaɪziz	v. 收归国有, 国有化( nationalize的第三人称单数 )
+nationalizing	7	ˈnæʃənəˌlaɪzɪŋ	v. 收归国有, 国有化( nationalize的现在分词 )
 nationally	4	'næʃәnәli	adv. 作为整个民族, 举国一致地, 全国性地
-nationals	10	'næʃnəlz	n. [常用复数]全国性比赛( national的复数形式 ); 某国国民; 全国性报刊; （机构等的）全国总部
+nationals	1	'næʃnəlz	n. [常用复数]全国性比赛( national的复数形式 ); 某国国民; 全国性报刊; （机构等的）全国总部
 nationhood	8	'neiʃәnhud	n. 国家地位	[法] 成为国家的事实或状态, 民族主义
 nationwide	4	'neiʃәnwaid	a. 全国性的	[法] 全国的, 全国范围的
 native	2	'neitiv	n. 本地人, 土产, 当地人	a. 本国的, 与生俱来的, 自然的
@@ -680,7 +680,7 @@ native sulphur	4	ˈneitiv ˈsʌlfə	自然硫
 native-born	10	'neitiv'bɔ:n	a. 土著的, 本地生的, 土生土长的
 native-speaking	10	'neɪtɪvsp'i:kɪŋ	说本族语的；讲本国话的
 natively	9	'neitivli	adv. 生来地, 天然地
-natives	10	'neɪtɪvz	n. 当地人( native的复数形式 ); （旧时欧洲人用以称呼先于白人居住在某地的人）土著; 出生于某国（或某地）的人; 本
+natives	2	'neɪtɪvz	n. 当地人( native的复数形式 ); （旧时欧洲人用以称呼先于白人居住在某地的人）土著; 出生于某国（或某地）的人; 本
 nativism	8	'neitivizm	n. 先天论, 乡土主义, 本土主义
 nativist	7	'neitivist	n. 先天论者, 乡土主义者, 本土主义者
 nativities	10	nəˈtɪvɪti:z	n. （尤指）基督的诞生，圣诞节( nativity的名词复数 ); 出生
@@ -703,13 +703,13 @@ natronkalk	10	'neitrәn'kɔ:k	烧碱石灰
 natrophilite	10	nә'trɔfilait	磷钠锰矿
 natrosol	10	'nætrәsɔl	纤维素羟乙基醚
 natte	10	nә'tei	色织席纹绸
-natter	9	'nætә	vi. 抱怨, 唠叨, 瞎扯
-nattered	10	ˈnætəd	v. 唠叨, 瞎扯( natter的过去式和过去分词 )
-nattering	10	ˈnætərɪŋ	v. 唠叨, 瞎扯( natter的现在分词 )
+natter	7	'nætә	vi. 抱怨, 唠叨, 瞎扯
+nattered	7	ˈnætəd	v. 唠叨, 瞎扯( natter的过去式和过去分词 )
+nattering	7	ˈnætərɪŋ	v. 唠叨, 瞎扯( natter的现在分词 )	vi. 抱怨, 唠叨, 瞎扯
 natterjack	10	'nætәdʒæk	n. 黄条蟾蜍
-natters	10	ˈnætəz	v. 唠叨, 瞎扯( natter的第三人称单数 )
+natters	7	ˈnætəz	v. 唠叨, 瞎扯( natter的第三人称单数 )
 natthex	10	'nɑ:θeks	教堂西门(指早期基督教堂的西门, 非忏悔者不许进入)
-nattier	10	'nætiә(r)	blue 淡蓝色
+nattier	8	'nætiә(r)	blue 淡蓝色
 nattierblue	10	ˊnætiәbluː	n. 柔和的蓝色
 nattily	9	'nætili	adv. 整洁地, 帅地
 nattiness	10	'nætinis	n. 整洁, 帅
@@ -734,9 +734,9 @@ natural phenomenon	3	ˈnætʃərəl fiˈnɔminən	自然现象
 natural philosopher	4		自然哲学家,物理学家
 natural philosophy	3		自然哲学,自然科学
 natural resource	1	ˈnætʃərəl riˈsɔ:s	自然资源
-natural resources	8		n. 天然资源; 自然资源; 富源
+natural resources	1		n. 天然资源; 自然资源; 富源
 natural scientist	2	ˈnætʃərəl ˈsaiəntist	自然科学家
-natural setting	2		自然环境
+natural setting	1		自然环境
 natural theology	3	ˈnætʃərəl θi:ˈɔlədʒi:	自然神论
 natural virtue	3	ˈnætʃərəl ˈvə:tju:	自然美德（人的基本美德）
 naturalisation	10	,nætʃәrәlai'zeiʃәn; -li'z-	n. 归化, 移入
@@ -746,13 +746,13 @@ naturalism	7	'nætʃәrәlizm	n. 自然主义, 本能行动
 naturalist	5	'nætʃәrәlist	n. 自然主义者
 naturalistic	6	.nætʃәrә'listik	a. 自然的, 自然主义的
 naturalistically	9		adv. naturalistic的变形
-naturalists	10	ˈnætʃərələsts	n. 博物学家( naturalist的复数形式 ); （文学艺术的）自然主义者
+naturalists	5	ˈnætʃərələsts	n. 博物学家( naturalist的复数形式 ); （文学艺术的）自然主义者
 naturality	10	'nætʃrəlɪtɪ	自然性
 naturalization	7	nætʃәrәlai'zeiʃәn	n. 归化, 移入, 移植	[法] 入籍, 归化
 naturalize	8	'nætʃәrәlaiz	vt. 授与...以国籍, 使入国籍, 移植, 移养, 采纳, 顺化, 归化
 naturalized	7	'nætʃərəlaɪzd	a. 自然化的, 归化的	v. 接收（外国人）入籍( naturalize的过去式和过去分词 ); 使归化; 将（植物等）引进异域种植; 吸收
-naturalizes	10	ˈnætʃərəˌlaɪziz	v. 接收（外国人）入籍( naturalize的第三人称单数 ); 使归化; 将（植物等）引进异域种植; 吸收
-naturalizing	10	'nætʃrəlaɪzɪŋ	v. 接收（外国人）入籍( naturalize的现在分词 ); 使归化; 将（植物等）引进异域种植; 吸收
+naturalizes	8	ˈnætʃərəˌlaɪziz	v. 接收（外国人）入籍( naturalize的第三人称单数 ); 使归化; 将（植物等）引进异域种植; 吸收
+naturalizing	8	'nætʃrəlaɪzɪŋ	v. 接收（外国人）入籍( naturalize的现在分词 ); 使归化; 将（植物等）引进异域种植; 吸收
 naturally	3	'nætʃәrәli	adv. 自然地, 以自然力, 天生地
 naturalness	7	'nætʃәrәlnis	n. 自然, 当然
 naturals	10	ˈnætʃərəlz	n. 非常适合或肯定成功的人或事物( natural的复数形式 )
@@ -780,7 +780,7 @@ nauch	10	nɔ:tʃ	n. (印度职业舞女的)舞蹈表演
 naucoris	10	'nɔkәris	潜蝽
 naucum	10	'nɔ:kәm	核果肉
 naught	7	nɒ:t	n. 无, 零	a. 无价值的, 无用的
-naughtier	10	ˈnɔ:tiə	a. 顽皮的( naughty的比较级 ); 不听话的; 粗俗的; 下流的
+naughtier	5	ˈnɔ:tiə	a. 顽皮的( naughty的比较级 ); 不听话的; 粗俗的; 下流的
 naughtiness	9	'nɔ:tinis	n. 顽皮；淘气；无礼
 naughton	9		n. (Naughton)人名；(英)诺顿	诺顿
 naughty	5	'nɒ:ti	a. 顽皮的, 没规矩的, 不适当的, 下流的
@@ -800,8 +800,8 @@ naurodite	10	'nɔ:rәdait	似蓝闪石
 nauru	8	nɑ:'u:ru:	瑙鲁(岛)[西太平洋岛国](在赤道附近)
 nausea	5	'nɒ:ʃjә	n. 反胃, 晕船, 恶心, 厌恶	[医] 恶心
 nauseate	7	'nɒ:sieit	vi. 作呕, 产生恶感, 厌恶	vt. 使厌恶, 使恶心
-nauseated	8	'nɔ:zieitid, -ʃi-	a. 作呕的, 厌恶的
-nauseates	10	ˈnɔ:zi:ˌeɪts	v. 使恶心, 作呕( nauseate的第三人称单数 )
+nauseated	7	'nɔ:zieitid, -ʃi-	a. 作呕的, 厌恶的
+nauseates	7	ˈnɔ:zi:ˌeɪts	v. 使恶心, 作呕( nauseate的第三人称单数 )
 nauseating	7	'nɒ:sieitiŋ	a. 作呕的, 恶心的, 厌恶的
 nauseatingly	9	'nɔ:zieitiŋli	adv. 使人恶心地
 nauseation	10	,nɔ:zi'eiʃən; -si-; -ʃi-	n. nauseate的变形
@@ -849,8 +849,8 @@ navaspector	10	,neivә'spektә	导航谱(指示装置)
 nave	5	neiv	n. (教堂)中殿, 中央广场, 轮毂	[机] 轮毂
 naved	10	neɪv	n. (教堂的)中殿；(火车站等建筑物的)中间广场
 navel	6	'neivl	n. 脐, 肚脐, 中央, 中心	[医] 脐
-navels	10	ˈneɪvəlz	n. 脐, 肚脐( navel的复数形式 )
-naves	10	neɪvz	n. 教堂正厅( nave的复数形式 ); 本堂; 中央部; 车轮的中心部
+navels	6	ˈneɪvəlz	n. 脐, 肚脐( navel的复数形式 )	n. 脐, 肚脐, 中央, 中心	[医] 脐
+naves	5	neɪvz	n. 教堂正厅( nave的复数形式 ); 本堂; 中央部; 车轮的中心部
 navew	10	'neivju:	n. 【植物】芜菁；芜菁的根
 navicert	10	'nævisә:t	n. 准运证	[经] 准运证, 特准运照
 navicula	10	nә'vikjulә	舟形窝
@@ -858,14 +858,14 @@ navicular	10	nә'vikjuәlә	a. 舟状的, 船状的	n. 舟状骨
 naviculare	10	nә,vikjj'leәri	a. 舟状的, 船状的	n. 舟骨
 naviders	10	'nævidә:z	航海比例规
 navidrex	10	'nævidreks	环戊氯噻嗪
-navies	10	ˈneiviz	n. 海军( navy的名词复数 )
+navies	3	ˈneiviz	n. 海军( navy的名词复数 )
 navigability	10	.nævigә'biliti	n. 适航性, 耐航性
 navigable	7	'nævigәbl	a. 可航行的, 可通船的, 适于航行的	[法] 可航行的, 可通航的
 navigate	4	'nævigeit	vi. 航行	vt. 航行于, 驾驶, 操纵, 使通过
 navigate home	4		返航
 navigate the stair	4		上台阶
-navigated	10	ˈnævɪˌgeɪtid	v. 给（船舶、飞机等）引航, 导航( navigate的过去式和过去分词 ); （从海上、空中等）横越; 横渡; 飞跃
-navigates	10	ˈnævɪˌgeɪts	v. 给（船舶、飞机等）引航, 导航( navigate的第三人称单数 ); （从海上、空中等）横越; 横渡; 飞跃
+navigated	4	ˈnævɪˌgeɪtid	v. 给（船舶、飞机等）引航, 导航( navigate的过去式和过去分词 ); （从海上、空中等）横越; 横渡; 飞跃
+navigates	4	ˈnævɪˌgeɪts	v. 给（船舶、飞机等）引航, 导航( navigate的第三人称单数 ); （从海上、空中等）横越; 横渡; 飞跃
 navigation	5	.nævi'geiʃәn	n. 航行, 航海, 导航	[经] 航空, 航海, 航船
 navigation coal	5		锅炉煤,蒸汽煤
 navigation light	5		航空灯,灯塔
@@ -873,7 +873,7 @@ navigational	7		[计] 导航的	[经] 船舶的
 navigator	6	'nævigeitә	n. 航海家	[法] 领航员, 驾驶员, 航海者
 navio	10	'nævɪəʊ	船首形建筑物
 navratilova	8		n. (Navratilova)人名；(英)纳夫拉蒂洛娃
-navvies	10	ˈnæviz	abbr. navigators (unskilled canal builders	n. 工人, 挖土机( navvy的复数形式 )
+navvies	8	ˈnæviz	abbr. navigators (unskilled canal builders	n. 工人, 挖土机( navvy的复数形式 )
 navvy	8	'nævi	n. 苦工, 挖土机
 navy	3	'neivi	n. 海军, 海军人员, 海军军力, 烟蒂
 navy bean	3	ˈneivi bi:n	n. 菜豆
@@ -890,7 +890,7 @@ naylor	6		n. (Naylor)人名；(英)内勒
 nays	10	neɪz	n. 反对票, 投反对票者( nay的名词复数 )
 naysay	8	'neisei	n. 拒绝, 否认	vt. 拒绝, 否认
 naysayer	7		n. 拒绝者, 否认者, 老是唱反调的人	[法] 否定者, 投反对票者
-naysayers	10	'neiseiə	n. 否定者; 拒绝者; 老是唱反调的人
+naysayers	7	'neiseiə	n. 否定者; 拒绝者; 老是唱反调的人
 naysaying	10	ˈneiseiŋ	v. 拒绝( naysay的现在分词 )
 nazar	10	'næzɑ:(r)	<兴都斯坦语> n.(尤指进见时的)礼物, 贡品
 nazarene	9	.næzә'ri:n	n. 拿撒勒人, 拿撒勒画派成员
@@ -970,9 +970,9 @@ near-space	10	'nɪərsp'eɪs	近空
 near-synonym	10	'nɪərs'ɪnənɪm	近义词
 near-term	10	'nɪərt'ɜ:m	n. 短期，近期
 nearby	3	'niәbai	a. 附近的, 近旁的	adv. 在附近, 近旁地	prep. 在...附近
-neared	10	nɪə	a. 近的；亲近的；近似的	adv. 近；接近	prep. 靠近；近似于
-nearer	5		a. 较近
-nearest	4		a. 最近的（near的最高级）
+neared	1	nɪə	a. 近的；亲近的；近似的	adv. 近；接近	prep. 靠近；近似于
+nearer	1		a. 较近
+nearest	1		a. 最近的（near的最高级）	a. 近的, 近亲的, 近似的	adv. 接近, 亲近	prep. 靠近, 近似于
 nearly	1	'niәli	adv. 几乎, 密切地
 nearness	7	'niәnis	n. 接近；密切；近似
 nearshore	10	'niәʃɔ:(r)	a. (研究)近岸水域的
@@ -983,9 +983,9 @@ neat	3	ni:t	a. 整洁的, 巧妙的, 匀称的, 简洁的	n. 牛
 neat weight	3		净重
 neat-handed	10	'ni:t'hændid	a. 手指灵巧的
 neaten	9	'ni:tn	vt. 整理, 整顿
-neatened	10	ˈni:tnd	v. 整理, 整顿( neaten的过去式和过去分词 )
-neatening	10	ˈni:tnɪŋ	v. 整理, 整顿( neaten的现在分词 )
-neatens	10	ˈni:tnz	v. 整理, 整顿( neaten的第三人称单数 )
+neatened	9	ˈni:tnd	v. 整理, 整顿( neaten的过去式和过去分词 )
+neatening	9	ˈni:tnɪŋ	v. 整理, 整顿( neaten的现在分词 )	vt. 整理, 整顿
+neatens	9	ˈni:tnz	v. 整理, 整顿( neaten的第三人称单数 )
 neath	6	ni:θ	adv. 在...之下
 neatherd	10	'ni:thә:d	n. 牧牛人
 neathouse	10	ˈni:thaus	n. 牛棚
@@ -1004,7 +1004,7 @@ nebraska	8	ni'bræskә	[经] 内布拉斯加州, (美国中西部的一州)
 nebraskan	10	nib'ræskæn	a. 内布拉斯加的
 nebuchadnezzar	10	,nebjukəd'nezə	n. 尼布甲尼撒二世（古巴比伦王, 等于Nebuchadrezzar）；大酒瓶（尤指用作摆设的）
 nebula	5	'nebjulә	n. 星云, 角膜云翳	[医] 薄翳; 角膜翳, 角膜云翳; 喷雾剂
-nebulae	10	'nebjulә	pl. 星云
+nebulae	5	'nebjulә	pl. 星云
 nebular	8	'nebjulә	a. 星云的
 nebularine	10	'nebjulәrin	水粉蕈素, 烟云杯伞素
 nebulated	10	'nebjjleitid	a. 朦胧的, 有不明显斑纹的
@@ -1019,17 +1019,17 @@ nebuly	10	'nebjuli	a. = nebulé
 nec	5		日本电气公司
 necatoriasis	10	nikeitә'raiәsis	板口线虫病
 necessarian	10	nesi'seәriәn	a. (=necessitarian)[哲]必然论(认为任何事物均有其产生和变化的原因,都是合乎规律发展的必然结果的)
-necessaries	10	ˈnesəsəriz	n. 必需品; 必需品( necessary的名词复数 ); 必要物; 必要, 必须; [用复数][法律]生活必需品
+necessaries	1	ˈnesəsəriz	n. 必需品; 必需品( necessary的名词复数 ); 必要物; 必要, 必须; [用复数][法律]生活必需品
 necessarily	2	'nesisәrili	adv. 必然地, 必须地, 必要地
 necessary	1	'nesisәri	a. 必要的；必然的；必需的
 necessitarian	10	ni.sesi'tєәriәn	a. 必然论的	n. 必然论者
 necessitarianism	10	nisesi'teәriәniz(ә)m	n. 必然论
 necessitate	5	ni'sesiteit	vt. 迫使, 使成为必需, 需要
-necessitated	10	niˈsesiteitid	v. 使…成为必要, 需要( necessitate的过去式和过去分词 )
-necessitates	10	niˈsesiteits	v. 使…成为必要, 需要( necessitate的第三人称单数 )
-necessitating	10	nɪ'sesɪteɪtɪŋ	v. 使…成为必要, 需要( necessitate的现在分词 )
+necessitated	5	niˈsesiteitid	v. 使…成为必要, 需要( necessitate的过去式和过去分词 )
+necessitates	5	niˈsesiteits	v. 使…成为必要, 需要( necessitate的第三人称单数 )
+necessitating	5	nɪ'sesɪteɪtɪŋ	v. 使…成为必要, 需要( necessitate的现在分词 )
 necessitied	10	nɪ'sesɪtɪ	n. 必需品, 必不可少之物, 必要的事物；必然；必然的事物
-necessities	10	nɪ'sesɪtɪz	n. 必要（性）( necessity的名词复数 ); （迫切）需要; 必需品; 自然规律
+necessities	3	nɪ'sesɪtɪz	n. 必要（性）( necessity的名词复数 ); （迫切）需要; 必需品; 自然规律
 necessitous	8	ni'sesitәs	a. 贫乏的, 穷困的, 紧迫的, 必需的
 necessitude	10	ni'sesitju:d, nә-	n. <古> = necessity
 necessity	3	ni'sesәti	n. 需要, 必需品, 必然	[法] 必要性, 必然性, 必要
@@ -1044,16 +1044,16 @@ neck-rein	10	'nekreɪn	v. 用马缰绳控制方向
 neckband	9	'nekbænd	n. 衬衫领子, (作装饰用的)领圈
 neckbreaking	10	'nek,breikiŋ	a. 要使颈骨折断似的, 非常危险的
 neckcloth	10	'nekklɒθ	n. 围巾, 领饰
-necked	9	nekt	a. (衣服)有...式样的领圈的
+necked	2	nekt	a. (衣服)有...式样的领圈的
 neckerchief	8	'nekәtʃif	n. 围巾, 颈巾
-neckerchiefs	10	ˈnekətʃifs	n. 围巾, 颈巾( neckerchief的复数形式 )
-necking	10	'nekiŋ	n. 柱颈, 柱颈线脚, 搂脖子接吻	[化] 颈缩; 冷拉颈缩; 细颈现象
+neckerchiefs	8	ˈnekətʃifs	n. 围巾, 颈巾( neckerchief的复数形式 )
+necking	2	'nekiŋ	n. 柱颈, 柱颈线脚, 搂脖子接吻	[化] 颈缩; 冷拉颈缩; 细颈现象
 necklace	4	'neklis	n. 项链
-necklaced	10	'neklɪs	n. 项链
-necklaces	10	ˈneklisiz	n. 项链( necklace的复数形式 )
+necklaced	4	'neklɪs	n. 项链
+necklaces	4	ˈneklisiz	n. 项链( necklace的复数形式 )	n. 项链
 necklet	10	'neklit	n. 项链, 皮围巾
 neckline	7	'neklain	n. 领口, 领圈
-necklines	10	ˈnekˌlaɪnz	n. （女装的）领口, 开领( neckline的复数形式 )
+necklines	7	ˈnekˌlaɪnz	n. （女装的）领口, 开领( neckline的复数形式 )
 neckpiece	9	'nekpi:s	n. 皮围巾
 neckrein	10	'nekrein	v. 用马缰绳控制方向
 necktie	7	'nektai	n. 领带
@@ -1136,7 +1136,7 @@ need not	1	ni:d nɔt	不必; 无须; 毋庸; 无庸
 need the spur	4		需要鞭策
 need to	1		需要；需要做
 need-to-know	10	ni:d tu: nəʊ	n. 须知（原则）
-needed	7		a. 需要的
+needed	1		a. 需要的
 needfire	10	'ni:dfaiә	n. 驱邪之火, 篝火
 needful	8	'ni:dful	a. 必要的, 需要的
 needfully	10	'ni:dfəlɪ	在贫穷中
@@ -1144,7 +1144,7 @@ needfulness	10	ni:d'fəlnəs	穷困, 贫穷
 needham	7	'ni:dәm	尼达姆(姓氏)
 needier	9		a. 贫困的；贫穷的；生活艰苦的 (needy的变形)
 neediness	8	'ni:dinis	n. 穷困, 贫穷
-needing	10	ni:dɪŋ	v. 需要, 必须( need的现在分词 ); （表示应该或不得不做）有必要
+needing	1	ni:dɪŋ	v. 需要, 必须( need的现在分词 ); （表示应该或不得不做）有必要
 needle	3	'ni:dl	n. 针, 尖	vt. 用针缝	vi. 缝纫	[计] 探针
 needle biopsy	4	ˈni:dl baiˈɔpsi	针吸活检
 needle bush	3	ˈni:dl buʃ	滚针套
@@ -1167,14 +1167,14 @@ needless	5	'ni:dlis	a. 不需要的, 不必要的
 needless to say	5		不用说, 当然, 不出所料
 needlessly	7		adv. 不必要地；无用地
 needlewoman	9	'ni:dlwumәn	n. 缝纫女工
-needlewomen	10	'ni:dlwɪmɪn	n. 缝纫女工( needlewoman的名词复数 )
+needlewomen	9	'ni:dlwɪmɪn	n. 缝纫女工( needlewoman的名词复数 )
 needlework	7	'ni:dlwә:k	n. 刺绣, 缝纫
 needleworker	10	ni:dlwɜ:'kər	刺绣工
-needling	9	'ni:dliŋ	[医] 针刺, 针术
+needling	3	'ni:dliŋ	[医] 针刺, 针术
 needly	10	'ni:dli	a. 如针的, 充满针的
 needments	10	'ni:dmәnts	n. (旅途随身的)必需品
 needn't	10	'ni:dnt	need not之缩写
-needs	10	ni:dz	adv. （只与must连用）必须地
+needs	1	ni:dz	adv. （只与must连用）必须地
 needy	5	'ni:di	a. 贫穷的, 贫困的, 生活艰苦的
 neem	9		[地名] 角（爱沙尼亚语）
 neep	10	ni:p	n. <英方>萝卜
@@ -1193,9 +1193,9 @@ nefud	10	ne'fu:d	沙丘荒漠, 大沙漠
 negamycin	10	,ne^ә'maisin	负霉素
 negapillin	10	ni'^eipilin	负青霉素
 negate	6	ni'geit	vt. 否定, 否认, 取消	[计] 非
-negated	10	nɪˈgeɪtid	v. 取消( negate的过去式和过去分词 ); 使无效; 否定; 否认
-negates	10	nɪˈgeɪts	v. 取消( negate的第三人称单数 ); 使无效; 否定; 否认
-negating	10	nɪˈgeɪtɪŋ	v. 取消( negate的现在分词 ); 使无效; 否定; 否认
+negated	6	nɪˈgeɪtid	v. 取消( negate的过去式和过去分词 ); 使无效; 否定; 否认
+negates	6	nɪˈgeɪts	v. 取消( negate的第三人称单数 ); 使无效; 否定; 否认
+negating	6	nɪˈgeɪtɪŋ	v. 取消( negate的现在分词 ); 使无效; 否定; 否认
 negation	7	ni'geiʃәn	n. 否定, 反面, 不存在	[医] 否定, 否认
 negational	10	nɪ'ɡeɪʃənəl	否定的, 否认的, 拒绝的
 negationist	10	ni'^eiʃәnist	n. 虚无主义者,否定论者
@@ -1207,7 +1207,7 @@ negative identification	3		un. 负的倚同作用
 negative stimulus	3	ˈneɡətiv ˈstimjuləs	负性刺激
 negative tax	2		低收入补助
 negative transfer	2	ˈneɡətiv trænsˈfə:	负迁移
-negatived	10	ˈneɡətivd	v. 消极的( negative的过去式和过去分词 ); <数>负的; 拒绝的; 无预期结果的
+negatived	2	ˈneɡətivd	v. 消极的( negative的过去式和过去分词 ); <数>负的; 拒绝的; 无预期结果的
 negatively	5	'ne^әtivli	adv. 否定地, 消极地
 negativing	10	ˈneɡətivɪŋ	v. 消极的( negative的现在分词 ); <数>负的; 拒绝的; 无预期结果的
 negativism	8	'negәtivizm	n. 否定论, 否定态度, 抗拒性	[医] 违拗症, 抗拒症
@@ -1221,15 +1221,15 @@ negawatt	10	neɡə'wæt	vi. 节省一兆瓦（电）; 因为能效的提高，�
 negev	9	'ne^ev	内盖夫(西南亚巴勒斯坦南部一地区)
 neglect	4	ni'glekt	n. 疏忽, 忽略, 漏做	vt. 疏忽, 忽视, 不顾
 neglectable	10	ni'^lektәbl	a. 可忽视的
-neglected	5	ni'^lektid	a. 被忽视的, 未被好好照管的	[法] 未被好好照管的, 被忽视的
+neglected	4	ni'^lektid	a. 被忽视的, 未被好好照管的	[法] 未被好好照管的, 被忽视的
 neglectful	8	ni'glektful	a. 不小心的, 疏忽的
 neglectfully	10	nɪɡ'lektfəlɪ	adv. 怠慢地, 不注意地
-neglecting	10	niˈɡlektɪŋ	v. 疏忽( neglect的现在分词 ); 忽略; 遗漏; 疏于照顾
-neglects	10	niˈɡlekts	v. 疏忽( neglect的第三人称单数 ); 忽略; 遗漏; 疏于照顾
+neglecting	4	niˈɡlektɪŋ	v. 疏忽( neglect的现在分词 ); 忽略; 遗漏; 疏于照顾
+neglects	4	niˈɡlekts	v. 疏忽( neglect的第三人称单数 ); 忽略; 遗漏; 疏于照顾
 neglige	10	ˊnegliːʒei	n. 家常服;睡衣;便服
 negligeable	10	'ne^lidʒәbl	[罕]=negligible
 negligee	8	.negli:'ʒei	n. 随便的衣着, 休闲服, 女便服
-negligees	10	ˌneglɪˈʒeɪz	n. （轻柔质料的）女便服( negligee的复数形式 )
+negligees	8	ˌneglɪˈʒeɪz	n. （轻柔质料的）女便服( negligee的复数形式 )
 negligence	4	'neglidʒәns	n. 疏忽, 粗心大意, 忽视	[经] 疏忽, 过失
 negligent	5	'neglidʒәnt	a. 疏忽的, 粗心的, 不在意的
 negligently	8	'neglidʒəntli	adv. 疏忽地；粗心大意地
@@ -1242,10 +1242,10 @@ negotiate	3	ni'gәuʃieit	vi. 商议, 谈判, 交涉	vt. 谈妥, 转让, 处理
 negotiate about	3		谈判, 协商
 negotiate over	3		就…进行谈判,谈判…
 negotiate with	3		与…谈判
-negotiated	6	niˈɡəuʃieitid	v. 谈判, 协商, 议定( negotiate的过去式和过去分词 ); 兑现（支票等）; 通过, 越过（险要路段）
-negotiates	10	niˈɡəuʃieits	v. 谈判, 协商, 议定( negotiate的第三人称单数 ); 兑现（支票等）; 通过, 越过（险要路段）
-negotiating	5		n. 谈判
-negotiating table	5		n. 谈判桌
+negotiated	3	niˈɡəuʃieitid	v. 谈判, 协商, 议定( negotiate的过去式和过去分词 ); 兑现（支票等）; 通过, 越过（险要路段）
+negotiates	3	niˈɡəuʃieits	v. 谈判, 协商, 议定( negotiate的第三人称单数 ); 兑现（支票等）; 通过, 越过（险要路段）
+negotiating	3		n. 谈判
+negotiating table	3		n. 谈判桌
 negotiation	2	ni.gәuʃi'eiʃәn	n. 谈判, 磋商, 交涉	[经] 谈判, 协商
 negotiator	5	ni'gәuʃieitә	n. 磋商者, 交涉者, 议定者	[经] 谈判者, 交易者, 协商者
 negotiatory	10	nɪ'ɡəʊʃɪeɪtərɪ	a. 协商的, 交涉的
@@ -1272,7 +1272,7 @@ neighborhood	2	'neibәhud	n. 附近, 邻近
 neighborhood newspaper	2		地方报纸
 neighborhood unit	2		住宅区
 neighborhood watch	2	ˈneɪbəˌhʊd wɔtʃ	n. 邻里监督组织
-neighborhoods	10	'neɪbɔ:hʊdz	n. 地区( neighborhood的复数形式 ); 某地区的人; 与某处邻近的地区; 临近街坊
+neighborhoods	2	'neɪbɔ:hʊdz	n. 地区( neighborhood的复数形式 ); 某地区的人; 与某处邻近的地区; 临近街坊
 neighboring	4	'neibәriŋ	a. 附近的, 邻近的, 邻接的
 neighborless	10	'neibәlis	a. 无邻居的
 neighborliness	8		n. 睦邻, 亲近, 和睦
@@ -1281,16 +1281,16 @@ neighborship	10	'neibәʃip	n. (=neighbourship)结邻
 neighbour	2	'neibә	n. 邻居, 邻接的东西, 邻国, 邻座, 邻人, 世人	a. 邻接的, 邻近的	vi.vt. 邻近, 与...结邻, 邻接
 neighbourhood	3	'neibәhud	n. 邻接, 周围, 附近一带, 邻近, 邻居关系, 地区, 街道, 街坊, 四邻	[计] 邻域
 neighbourhood watch	3		邻里守望（邻居定期相互照看住宅, 防止犯罪）
-neighbourhoods	10	ˈneibəhudz	n. 地区, 某地区的人, 与某处邻近的地区( neighbourhood的复数形式 )
-neighbouring	4	'neibәriŋ	a. 邻近的, 接壤的, 附近的	[法] 邻近的, 附近的, 接壤的
+neighbourhoods	3	ˈneibəhudz	n. 地区, 某地区的人, 与某处邻近的地区( neighbourhood的复数形式 )
+neighbouring	2	'neibәriŋ	a. 邻近的, 接壤的, 附近的	[法] 邻近的, 附近的, 接壤的
 neighbourless	10	'neibәlis	a. 无邻居的
 neighbourliness	8		n. 睦邻, 亲近, 和睦
 neighbourly	8	'neibәli	a. 邻人似的, 友好的, 睦邻的
-neighbours	10	ˈneibəz	n. 邻居( neighbour的名词复数 ); 邻近的人[物]; 邻国; 世人
+neighbours	2	ˈneibəz	n. 邻居( neighbour的名词复数 ); 邻近的人[物]; 邻国; 世人
 neighbourship	10	'neibәʃip	n. 结邻
-neighed	10	neɪd	v. （马）嘶( neigh的过去式和过去分词 )
-neighing	10	neɪŋ	v. （马）嘶( neigh的现在分词 )
-neighs	10	neɪz	n. 马嘶声( neigh的名词复数 )
+neighed	8	neɪd	v. （马）嘶( neigh的过去式和过去分词 )
+neighing	8	neɪŋ	v. （马）嘶( neigh的现在分词 )	n. 马嘶声	vi. 马嘶
+neighs	8	neɪz	n. 马嘶声( neigh的名词复数 )
 neil	3		n. 尼尔（男子名）
 neill	7		n. (Neill)人名；(法)内伊；(英)尼尔
 neiloid	10	'neilɔid	凹面体
@@ -1327,7 +1327,7 @@ nematocidal	10	,nemәtә'saidәl, ni,mætә-	a. 杀线虫的
 nematocide	10	'nemәtәsaid	n. 杀线虫剂
 nematocystic	10	,nemәtә'sistik, ni,mætә-	a. 刺细胞的
 nematode	7	'nemәtәud	n. 线虫	a. 线虫纲的
-nematodes	10	ne'meɪtəʊdi:z	线虫类
+nematodes	7	ne'meɪtəʊdi:z	线虫类
 nematodiasis	10	nemәtә'daiәsis	线虫病
 nematodiriasis	10	,nemәtәjdi'raiәsis, ni,mætәj-	n. [兽医](小羊的)细颈线虫病
 nematogen	10	'nemәtәdʒen	线形体(中生动物)
@@ -1488,7 +1488,7 @@ neophiliac	10	-'filiæk	n. 喜新成癖者,追求新奇者
 neophyosis	10	ni:ә,fai'әusis	新植株复壮
 neophytadiene	10	,ni:ә'faitәdai,i:n	新植二烯
 neophyte	7	'ni:әufait	n. 新入教者, 新信徒
-neophytes	10	'ni:əfaɪts	新引入植物类
+neophytes	7	'ni:əfaɪts	新引入植物类
 neopiperitol	10	,ni:әu'paipәritɔl	新胡椒醇
 neoplasia	8	'ni(:)әu'pleizʒә, -ʒiә	n. 瘤形成	[医] 瘤形成
 neoplasm	8	'ni(:)әuplæzәm	n. 赘生物, 瘤	[医] 新生物, [肿]瘤, 赘生物
@@ -1550,7 +1550,7 @@ nepheloid	10	'nefәlɔid	n. 雾状层	a. 雾状的
 nephelometer	10	.nefi'lɒmitә	n. 能见度测定表, 悬浮体散射仪	[化] 浊度计; 比浊计
 nephelometry	10	-tri	n. 用悬液计测量悬液
 nephew	4	'nefju:	n. 侄子, 外甥
-nephews	10	ˈnefju:z	n. 侄子, 外甥( nephew的复数形式 )
+nephews	4	ˈnefju:z	n. 侄子, 外甥( nephew的复数形式 )	n. 侄子, 外甥
 nephology	10	ne'fɒlәdʒi	n. 云学
 nephralgia	10	ne'frældʒiә	n. 肾痛	[医] 肾痛
 nephrectomy	9	ne'frektәmi	n. 肾切除术	[医] 肾切除术
@@ -1613,7 +1613,7 @@ nerc	8		abbr. （英国）全国环境研究委员会（National Environment Res
 nerchinskite	10	ne'tʃinskait	埃洛石
 nerd	6	nә:d	n. 讨厌的人；呆子
 nerdish	10	ˈnə:diʃ	n. <美><俚>笨得令人讨厌的
-nerds	10	nɜ:dz	n. 讨厌的人, 卑微的人( nerd的复数形式 )
+nerds	6	nɜ:dz	n. 讨厌的人, 卑微的人( nerd的复数形式 )
 nerdy	8	'nɜːdi	a. 傻瓜似的；蠢的
 nereides	10	ni'ri:ədi:z	n. Nereis的变形
 nerf	10	n\\\\:f	vi.<美俚>(把汽车拆卸减重后举行的短程高速驾驶比赛中) 冲撞别的汽车
@@ -1645,7 +1645,7 @@ nerve oneself	5		振作, 鼓起勇气
 nerve trunk	3	nə:v trʌŋk	神经干
 nerve-end	10	'nə:v,end	n. 【解剖学】神经末梢[亦作nerve-ending]
 nerve-wracking	10	'n\\\\:v,rækiŋ	a. 使人心烦的, 使人十分紧张的, 伤脑筋的
-nerved	10	n\\\\:vd	a. 有勇气的,有精力的, [植]有叶脉的,[昆]有翅膀的
+nerved	3	n\\\\:vd	a. 有勇气的,有精力的, [植]有叶脉的,[昆]有翅膀的
 nerveless	9	'nә:vlis	a. 无力的, 无力气的, 松懈的
 nervelet	10	'nә:vlet	小神经
 nervicole	10	'nә:vikәul	(=nervicolous)在叶脉上生的
@@ -1653,7 +1653,7 @@ nerviduct	10	'nә:vidʌkt	神经管
 nervily	10	nɜ:'vɪlɪ	adv. 神经过敏地, 大胆地, 强壮地
 nervine	10	'nә:vi:n	a. 神经的, 有镇定作用的	n. 健神经剂
 nerviness	10	'nә:vinis	n. 肌肉发达, 有勇气, 厚颜
-nerving	10	'nә:viŋ	n. 部分神经切除
+nerving	3	'nә:viŋ	n. 部分神经切除
 nervisequent	10	,nә:vi'sekwәnt	沿脉的
 nervism	10	'nә:vizәm	神经论
 nervosa	7		n. 神经衰弱
@@ -1693,23 +1693,23 @@ nest box	3	nest bɔks	巢箱
 nest egg	3	nest eɡ	n. 养老金, 储备金; 留窝鸡蛋
 nest-building	10	'nestb'ɪldɪŋ	筑巢
 nestantalite	10	nes'tæntәlait	黄钽铁矿
-nested	7	'nestid	a. 嵌套的	[计] 嵌套的
+nested	3	'nestid	a. 嵌套的	[计] 嵌套的
 nesteia	10	ne'steiә	(=nestia)饥饿, 禁食
 nester	8	'nestә	n. 穴居的兽；筑巢的鸟；放牧地自耕农；试验筛组的单位筛
 nestful	10	'nestfjl	n. 满巢
 nestiatria	10	,nesti'eitriә	(=nestiatry)饥饿疗法
-nesting	6	'nestiŋ	[计] 嵌套
+nesting	3	'nestiŋ	[计] 嵌套
 nestiostomy	10	,nesti'ɔstәmi	空肠造口术
 nestitherapy	10	,nesti'θerәpi	(=nestotherapy)饥饿疗法
 nestle	5	'nesl	vi. 舒适地坐定, 挨靠, 偎依	vt. 抱, 安置
-nestled	9	ˈnesəld	v. 舒适而温暖地安定下来( nestle的过去式和过去分词 ); 依偎; 温暖舒服地靠拢; 偎依
-nestles	10	ˈnesəlz	v. 舒适而温暖地安定下来( nestle的第三人称单数 ); 依偎; 温暖舒服地靠拢; 偎依
+nestled	5	ˈnesəld	v. 舒适而温暖地安定下来( nestle的过去式和过去分词 ); 依偎; 温暖舒服地靠拢; 偎依
+nestles	5	ˈnesəlz	v. 舒适而温暖地安定下来( nestle的第三人称单数 ); 依偎; 温暖舒服地靠拢; 偎依
 nestlike	10	'nestlaik	a. 巢状的
-nestling	8	'nesliŋ	n. 刚孵出的雏, 未离巢的雏, 幼儿
-nestlings	10	'nes(t)lɪŋ	n. 婴儿；未离巢的雏鸟	v. 安顿下来；筑巢；把…安置于巢中（nestle的ing形式）
+nestling	5	'nesliŋ	n. 刚孵出的雏, 未离巢的雏, 幼儿
+nestlings	5	'nes(t)lɪŋ	n. 婴儿；未离巢的雏鸟	v. 安顿下来；筑巢；把…安置于巢中（nestle的ing形式）
 nestocalyx	10	,nestә'kæliks	泳器
 nestor	9	'nestɔ:, -tә	n. 内斯特；聪明的长者
-nests	10	nests	n. （鸟）窝( nest的名词复数 ); 温床; （套叠在一起的）一套物件; 藏匿处	v. 筑巢( nest的第三人称单数 )
+nests	3	nests	n. （鸟）窝( nest的名词复数 ); 温床; （套叠在一起的）一套物件; 藏匿处	v. 筑巢( nest的第三人称单数 )
 net	3	net	n. 网, 网状物, 罗网, 净利, 净价	a. 净的, 最终的	vt. 用网捕, 撒网, 净赚, 得到	vi. 编网
 net ball	3		落网球
 net curtain	3	net ˈkə:tn	网眼窗帘
@@ -1743,26 +1743,26 @@ netplankton	10	'net,plæŋktәn	中型浮游生物
 netpreneur	10	,netprə'nə:	n. 网络企业家
 netraneurysm	10	net'rænjuәrizәm	梭形动脉瘤
 netropsin	10	ne'trɔpsin	纺锤菌素
-nets	8		n. 网（net的复数）
+nets	3		n. 网（net的复数）	n. 网, 网状物, 罗网, 净利, 净价	a. 净的, 最终的	vt. 用网捕, 撒网, 净赚, 得到
 netsman	10	'netsmәn	用网(捕鱼等)的人
 netsuke	10	'netsu:'kei	n. 悬锤, 坠子
 nett	9	net	[经] 净余, 净额
 netta	10	'netə	n. 内特（女子名, 等于Nettie）
-netted	9	'netid	a. 用网捕获的, 张网的, 网状的
+netted	3	'netid	a. 用网捕获的, 张网的, 网状的
 netter	9	'netә	n. 网客；网友；网虫
 nettie	10	'neti	n. 内蒂（女子名, Janet的昵称）
-netting	6	'netiŋ	n. 网, 结网, 网鱼
+netting	3	'netiŋ	n. 网, 结网, 网鱼
 nettle	6	'netl	n. 荨麻	vt. 以荨麻刺, 激怒
 nettlegrasper	10	'netl,^rɑ:spә(r);-,^ræs-	n. 迎着艰险上的人,大胆抓棘手问题的人
-nettles	10	ˈnetlz	n. 荨麻( nettle的名词复数 )
+nettles	6	ˈnetlz	n. 荨麻( nettle的名词复数 )
 nettlesome	8	'netlsәm	a. 令人激恼的, 烦人的, 易怒的
 netty	10	'neti	a. 网状的
 netware	5		[计] NetWare网络操作系统
 network	1	'netwә:k	n. 网络, 广播网, 网状物	[计] 网络
-network programming	4	ˈnetwə:k ˈprəuɡræmiŋ	网络程序设计
-networked	7		a. 网路的；广播电视联播的
+network programming	1	ˈnetwə:k ˈprəuɡræmiŋ	网络程序设计
+networked	1		a. 网路的；广播电视联播的
 networker	9	ˈnetwə:kə	n. 致力于建立关系网的人
-networking	5		[计] 连网, 建网
+networking	1		[计] 连网, 建网
 neue	8		尼（姓氏）
 neuilly	10	nə:'ji:	n. 纳伊（法国巴黎的郊区）
 neuk	10	nju:k	n. <苏格兰>=nook
@@ -1896,7 +1896,7 @@ neurosurgical	9	ˌnjʊərəʊˈsɜ:dʒɪkl	a. <医>神经外科的
 neurotic	6	nju'rɒtik	n. 神经症患者	a. 神经质的, 神经症的
 neurotically	9	njuə'rɔtikəli	adv. 神经质地；神经过敏地
 neuroticism	8		[医] 神经过敏症
-neurotics	10	nʊˈrɔtɪks	n. 神经官能症的( neurotic的复数形式 ); 神经质的; 神经过敏的; 极为焦虑的
+neurotics	6	nʊˈrɔtɪks	n. 神经官能症的( neurotic的复数形式 ); 神经质的; 神经过敏的; 极为焦虑的
 neurotization	10	,njuәrәti'zeiʃәn	神经移植术
 neurotomical	10	,njuərə'tɔmikəl	a. neurotomy的变形
 neurotomy	10	nju'rɔtәmi	n. 神经切除, 神经解剖学, 神经切除术	[医] 神经切断术; 神经解剖学
@@ -1913,29 +1913,29 @@ neurulation	10	,njuәrә'leiʃәn	神经胚形成
 neuston	10	'nju:stɔn, 'nu:-	n. 漂浮生物
 neut	10	nju:t	[美口]中子弹
 neuter	8	'nju:tә	a. 中性的, 不及物的, 生殖器不完全的	n. 中性词, 无性动物, 阉割动物
-neutered	9	'njuːtə	n. 无性动物；中性名词；阉割动物	a. 中性的；不及物的；无性的
+neutered	8	'njuːtə	n. 无性动物；中性名词；阉割动物	a. 中性的；不及物的；无性的
 neutering	8	'njuːtə	n. 无性动物；中性名词；阉割动物	a. 中性的；不及物的；无性的
-neuters	10	'njuːtə	n. 无性动物；中性名词；阉割动物	a. 中性的；不及物的；无性的
+neuters	8	'njuːtə	n. 无性动物；中性名词；阉割动物	a. 中性的；不及物的；无性的
 neutral	4	'nju:trәl	n. 中立者, 中立国, 非彩色, 空档	a. 中立的, 中性的, 无色的
 neutral position	4		空档,中立位置
 neutral-tone	10	n'ju:trəlt'əʊn	中和色调
 neutralisation	7	,nju:trәlai'zeiʃәn;-li'z-	n. 中立状态,[军]压制,[化]中和(作用),[电]中和,平衡
 neutralise	6	'nju:trәlaiz	vt. 使中立化, 使成为无效	vt.vi. 抵销, (使)中和
-neutralised	9	'nju:trəlaiz	vt. 中和；使中立；使无效	vi. 中和
+neutralised	6	'nju:trəlaiz	vt. 中和；使中立；使无效	vi. 中和
 neutralism	10	'nju:trәlizm	n. 中立, 中立主义	[法] 中立主义, 中立政策, 中立
 neutralist	10	'nju:trәlist	n. 中立主义者	[法] 中立主义者, 采取中立主义的政府
 neutrality	5	nju:'træliti	n. 中立, 不偏不倚, 中间状态	[医] 中性; 无作用[性]
 neutralization	8	,nju:trәlai'zeiʃәn	n. 中立化, 中立状态, 中和	[化] 中和; 中和作用; 抵消; 使失效
 neutralize	5	'nju:trәlaiz	vt. 使中立, 使成中立地带, 使中和, 抵销	vi. 中立化, 变无效, 中和
-neutralized	9	ˈnu:trəˌlaɪzd	v. 使失效( neutralize的过去式和过去分词 ); 抵消; 中和; 使（一个国家）中立化
+neutralized	5	ˈnu:trəˌlaɪzd	v. 使失效( neutralize的过去式和过去分词 ); 抵消; 中和; 使（一个国家）中立化
 neutralizer	9	'nju:trәlaizә	[化] 中和器; 中和剂
-neutralizes	10	ˈnu:trəˌlaɪziz	v. 使失效( neutralize的第三人称单数 ); 抵消; 中和; 使（一个国家）中立化
-neutralizing	9		[电] 中和
+neutralizes	5	ˈnu:trəˌlaɪziz	v. 使失效( neutralize的第三人称单数 ); 抵消; 中和; 使（一个国家）中立化
+neutralizing	5		[电] 中和
 neutrally	8	'nju:trәli	adv. 中立, 保持中立
-neutrals	10	n'ju:trəlz	n. （汽车或其他机器的）空挡位置( neutral的复数形式 ); 中立人士; 中立国; 素净色
+neutrals	4	n'ju:trəlz	n. （汽车或其他机器的）空挡位置( neutral的复数形式 ); 中立人士; 中立国; 素净色
 neutretto	10	nju:'tretәu	n. 中介子, 中性介子	[化] 中子; 中性子
 neutrino	6	nju:'tri:nәu	n. 中微子	[化] 中微子; 微中子
-neutrinos	10	nu:ˈtri:nəʊz	n. 中微子( neutrino的名词复数 )
+neutrinos	6	nu:ˈtri:nəʊz	n. 中微子( neutrino的名词复数 )
 neutroceptor	10	,nju:trәu'septә	中性感受器
 neutroclusion	10	,nju:trәu'klu:ʒәn	中性咬合
 neutrocyte	10	'nju:trәsait	中性白细胞
@@ -1944,7 +1944,7 @@ neutrodon	10	'nju:trәudәn	中和电容器
 neutrogena	9		n. 露得清（化妆品品牌）
 neutron	5	'nju:trɒn	n. 中子	[化] 中子
 neutron-rich	10	n'ju:trɒnr'ɪtʃ	中子过剩的
-neutrons	10	'nju:trɒnz	n. <物>中子( neutron的复数形式 )
+neutrons	5	'nju:trɒnz	n. <物>中子( neutron的复数形式 )	n. 中子	[化] 中子
 neutropenia	9	,nju:trәu'pi:niә	n. 嗜中性白血球减少症	[医] 中性白细胞减少[症]
 neutrophil	7	'nju:trәfil	a. 嗜中性的	n. 嗜中性白细胞, 嗜中性白血球
 neutrophile	10	n'ju:trəfaɪl	n. 嗜中性
@@ -2010,7 +2010,7 @@ new england	1		新英格兰
 new english	2		新英语；近代英语（等于modern English）
 new english dictionary	3		牛津大词典
 new face	1		新面孔
-new found	3	'nju:faund	a. 新发现的；新得到的
+new found	1	'nju:faund	a. 新发现的；新得到的
 new france	1		新法兰西（北美洲的法属殖民地）
 new from	1		刚从…到来,来自…
 new georgia	4		n. 新乔治亚
@@ -2039,7 +2039,7 @@ new south wales	2		n. 新威尔士
 new star	1		新星（等于nova）
 new sweden	4		n. 新瑞典
 new testament	4		n. 新约全书
-new thinking	2		新思维	新思考
+new thinking	1		新思维	新思考
 new to	1		刚知道的, 刚开始做的, 不熟悉的
 new town	1	nju: taun	n. <英>新市镇; 新区; 卫星城
 new wave	2	nju: weiv	n. 新潮流, 新风尚, 新趋势
@@ -2083,7 +2083,7 @@ newcombe	9		n. (Newcombe)人名；(英)纽科姆
 newcome	10	'nju:kʌm	a. 新到的, 新来的
 newcomen	8		n. (Newcomen)人名；(英)纽科门
 newcomer	4	nju:'kʌmә	n. 新来者
-newcomers	10	ˈnu:ˌkʌməz	n. 新来的人, 新手( newcomer的复数形式 )
+newcomers	4	ˈnu:ˌkʌməz	n. 新来的人, 新手( newcomer的复数形式 )
 newcreate	10	,nju:kri'eit	重新创造
 newel	9	'nju:әl	n. (螺旋型楼梯的)中心柱, 楼梯端柱	[化] 盘旋柱
 newell	8	'nju:әl	n. 纽厄尔（男子名）
@@ -2143,18 +2143,18 @@ news-stand	10	nju:z stænd	书报亭; 报摊
 news-vendor	10	n'ju:zv'endər	n. 经销报纸的人，报贩
 newsagency	10	nju:'zeɪdʒənsɪ	通讯社
 newsagent	6	'nju:zeidʒәnt	n. 报刊经销商
-newsagents	10	ˈnju:zˌeɪdʒɵnts	n. 报刊经销人( newsagent的复数形式 )
+newsagents	6	ˈnju:zˌeɪdʒɵnts	n. 报刊经销人( newsagent的复数形式 )
 newsbeat	10	'nju:zbi:t	n. 新闻记者的采访区域
 newsboard	10	'nju:zbɔ:d	n. 布告牌
 newsboy	8	'nju:zbɒi	n. 报童, 送报人
 newsbreak	10	'nju:zbreik	n. 有报导价值的事件
 newscast	6	'nju:zkɑ:st	n. 新闻广播
 newscaster	7	'nju:z.kɑ:stә	n. 新闻广播员, 新闻评论广播员
-newscasters	10	'nuzkæstɚ	n. 新闻广播员；新闻评论广播员
+newscasters	7	'nuzkæstɚ	n. 新闻广播员；新闻评论广播员
 newsdealer	10	'nju:z,di:lә(r)	n. 报刊经售人
 newsdesk	9	'nju:zdesk	n. (报社、电视台等的)新闻组
 newsflash	9	'nju:zflæʃ	n. 简明新闻
-newsflashes	10	'nuzflæʃ	n. 简明新闻
+newsflashes	9	'nuzflæʃ	n. 简明新闻
 newsgirl	10	'nju:z^\\\\:l	n. 女报童
 newsgroup	8		[计] 新闻组
 newshawk	10	'nju:zhɒ:k	n. 记者
@@ -2164,11 +2164,11 @@ newshound	9	'nju:zhajnd	n. 新闻记者
 newsie	10	'nju:zi	n. <美口><澳口>=newsboy
 newsless	10	'nju:zlis	a. 没有新闻的
 newsletter	4	'nju:z.letә	n. 时事通讯, 业务通讯, 时事传报	[法] 时事通讯, 时事信札
-newsletters	10	ˈnu:zˌletəz	n. 时事通讯(newsletter的复数
+newsletters	4	ˈnu:zˌletəz	n. 时事通讯(newsletter的复数	n. 时事通讯, 业务通讯, 时事传报	[法] 时事通讯, 时事信札
 newsmagazine	10	'njuːz,mæɡə'ziːn	n. 新闻杂志
 newsmaker	7	'nju:z.meikә	n. 值得报道的事件, 新闻人物
 newsman	7	'nju:zmæn	n. 报童, 送报人, 新闻记者
-newsmen	10	'njuːzmæn	n. 新闻记者；送报者
+newsmen	7	'njuːzmæn	n. 新闻记者；送报者
 newsmonger	10	'nju:z.mʌŋgә	n. 爱传播新闻的人, 饶舌者
 newsmongering	10	'njuːz,mʌŋɡə	n. (积极)传播新闻的人；爱传播流言蜚语的人，饶舌者
 newsome	7		n. (Newsome)人名；(英)纽瑟姆
@@ -2177,8 +2177,8 @@ newspaper man	2		新闻记者
 newspaper office	2		报社
 newspapering	10	'nju:s,peipәriŋ,'nju:z-	n. 报业, 新闻业
 newspaperman	7	'nju:s,peipәmæn,'nju:z-	n. 新闻记者
-newspapermen	10	'njuːzpeɪpə,mæn; -'njuːs-	n. 新闻记者；新闻工作者
-newspapers	8		n. 报纸, 报章（newspaper的复数）
+newspapermen	7	'njuːzpeɪpə,mæn; -'njuːs-	n. 新闻记者；新闻工作者
+newspapers	2		n. 报纸, 报章（newspaper的复数）	n. 报纸
 newspaperwoman	10	'nju:s,peipә,wjmәn,'nju:z-	n. 报社的女从业人员(尤指女编辑),女记者等
 newspeak	9	'nju:spi:k	n. (以规避,迂回,含混为特点的)官方宣传语言
 newspeople	9	'nju:z,pi:pl	[复]n.记者
@@ -2187,10 +2187,10 @@ newsprint	7	'nju:zprint	n. 新闻纸	[化] 新闻纸
 newsreader	7	'nju:zri:dә	n. 新闻广播员	[计] 新闻阅读器
 newsreel	7	'nju:zri:l	n. 新闻影片
 newsroom	6	'nju:zru:m	n. 新闻编辑部, 报刊阅览室, 售报处
-newsrooms	10	ˈnju:zrumz	n. （报社、广播电台的）新闻编辑室( newsroom的复数形式 )
+newsrooms	6	ˈnju:zrumz	n. （报社、广播电台的）新闻编辑室( newsroom的复数形式 )
 newssheet	9		n. 单张报纸
 newsstand	6	'nju:zstænd	n. 报摊, 报刊出售处
-newsstands	10	'njuːzstænd	n. 报摊；杂志摊
+newsstands	6	'njuːzstænd	n. 报摊；杂志摊
 newstead	9		n. (Newstead)人名；(赞)纽斯特德
 newsvendor	10	nju:z'vendər	n. 书报摊贩，报纸经销人
 newsweek	8	nju:zwi:k	n. 新闻周刊（美国一杂志）
@@ -2207,7 +2207,7 @@ newtonian	7	nju:'tәuniәn	a. 牛顿的, 牛顿学说的	n. 信仰牛顿学说�
 newtonite	10	'nju:tәnait	块矾石
 newtonium	10	'nju:tәniәm	原元素
 newtown	7		n. 纽镇（地名）
-newts	10	nju:ts	n. 蝾螈( newt的复数形式 )
+newts	7	nju:ts	n. 蝾螈( newt的复数形式 )	n. 水螈
 nexine	10	'neksain	外壁内层
 next	1	'nekst	n. 下一个	a. 下一个的, 其次的, 贴近的	adv. 然后, 下次, 次于	[计] 近邻干扰
 next but one	1		下下一个
@@ -2267,14 +2267,14 @@ nib	8	nib	n. 嘴, 笔尖	vt. 装尖头, 削尖, 修换(笔)尖
 nibbed	10	'nɪbbed	装了尖头的
 nibbing	10	nɪb	n. 钢笔尖；嘴；鹅管笔的尖端	vt. 装尖头；削尖；插入
 nibble	6	'nibl	n. 少量食物, 细咬, 轻咬, 啃	v. 一点一点地咬, 细咬, 吹毛求疵	[计] 半字节
-nibbled	10	ˈnɪbəld	v. 啃, 一点一点地咬（吃）( nibble的过去式和过去分词 ); 啃出（洞）, 一点一点咬出（洞）; 慢慢减少; 小口咬
+nibbled	6	ˈnɪbəld	v. 啃, 一点一点地咬（吃）( nibble的过去式和过去分词 ); 啃出（洞）, 一点一点咬出（洞）; 慢慢减少; 小口咬
 nibbler	9	'niblә	n. 切片机；毛坯下料机, 步冲轮廓机
-nibbling	9	'nibliŋ	n. 步冲轮廓法；抗偏驶性；分段剪切
+nibbling	6	'nibliŋ	n. 步冲轮廓法；抗偏驶性；分段剪切
 nibbly	10	'nibli	带钩的杆
 niberlox	10	'nibәlɔks	氧化铍陶瓷材料
 niblet	10	'niblit	玉米粒
 niblick	9	'niblik	n. 九号铁头球棒
-nibs	10	nibz	n. 上司, 大人物
+nibs	8	nibz	n. 上司, 大人物
 nibyl	10	'nibil	铌氧基
 nic	8	nik	[计] 网络接口卡, 网络信息中心
 nicad	9	'nikæd	镍镉蓄电池
@@ -2291,14 +2291,14 @@ nice guy syndrome	4		异性恋男性把女性不与自己约会归因于“自�
 nice-looking	10	'nais'ljkiŋ	a. 好看的
 nicely	4	'naisli	adv. 漂亮地, 谨慎地, 恰好地
 niceness	8	naɪsnəs	n. 美好的事物
-nicest	10	'naɪsɪst	最美好的, 最令人愉快的（nice的最高级）
-niceties	10	ˈnaɪsɪti:z	n. 微妙( nicety的名词复数 ); 细微; 细微之处; 细节
+nicest	1	'naɪsɪst	最美好的, 最令人愉快的（nice的最高级）	a. 美好的, 和蔼的, 正派的, 做得好的, 精密的, 细微的, 挑剔的, 谨慎的
+niceties	7	ˈnaɪsɪti:z	n. 微妙( nicety的名词复数 ); 细微; 细微之处; 细节
 nicety	7	'naisәti	n. 美好, 准确, 精密, 拘泥细节, 纤细
 nicey	10	'naisi	a. <口>=nice
 nich	7		abbr. 新生儿颅内出血（neonatal intracranial hemorrhage）
 niche	4	nitʃ	n. 壁龛	vt. 放入壁龛, 安顿
-niched	10	'nɪtʃt	放在适当位置的
-niches	10	nɪtʃiz	n. 壁龛( niche的复数形式 ); 合适的位置[工作等]; （产品的）商机; 生态位（一个生物所占据的生境的最小单位）
+niched	7	'nɪtʃt	放在适当位置的
+niches	7	nɪtʃiz	n. 壁龛( niche的复数形式 ); 合适的位置[工作等]; （产品的）商机; 生态位（一个生物所占据的生境的最小单位）
 niching	10	niːʃ; nɪtʃ	n. 壁龛；合适的职业	vt. 放入壁龛	n. (Niche)人名；(罗)尼凯；(德)尼歇
 nichlotest	10	'nitʃlɔtәst	氯硝氧基雄甾烯酮
 nichol	8		尼科尔（人名）
@@ -2316,7 +2316,7 @@ nick an opportunity	3		抓住机会
 nick carter	4		n. 尼克·卡特
 nick it	3		猜中, 说中
 nick-nack	10	'nɪkn'æk	n. 小装饰品, 小摆设
-nicked	9		a. 带切口的
+nicked	3		a. 带切口的
 nickel	5	'nikl	n. 镍, 镍币, 五分镍币	vt. 镀镍于
 nickel bag	5		5元钱一袋的毒品
 nickel note	5		5元纸币
@@ -2333,19 +2333,19 @@ nickelized	10	'nikəlaiz	vt. 镀镍于…
 nickelocene	10	nikә'lɔsi:n	二茂镍
 nickelodeon	10	,nikә'lәudiәn	n. 五分钱娱乐场, 一种旧式自动点唱机
 nickelplate	10	'niklpleit	镀镍
-nickels	10	ˈnikəlz	n. <化>镍( nickel的名词复数 ); （美国和加拿大的）五分镍币, 五分钱
+nickels	5	ˈnikəlz	n. <化>镍( nickel的名词复数 ); （美国和加拿大的）五分镍币, 五分钱
 nicker	9	'nikә	vi. 嘶叫, 闷笑	n. 马嘶, 闷笑
-nickered	10	ˈnikəd	v. 嘶, 闷笑( nicker的过去式和过去分词 )
-nickering	10	ˈnikərɪŋ	v. 嘶, 闷笑( nicker的现在分词 )
-nickers	10	ˈnikəz	v. 嘶, 闷笑( nicker的第三人称单数 )
+nickered	9	ˈnikəd	v. 嘶, 闷笑( nicker的过去式和过去分词 )
+nickering	9	ˈnikərɪŋ	v. 嘶, 闷笑( nicker的现在分词 )	vi. 嘶叫, 闷笑	n. 马嘶, 闷笑
+nickers	9	ˈnikəz	v. 嘶, 闷笑( nicker的第三人称单数 )
 nickey	10	'niki	[美]=Nick
 nicki	9		尼基
 nicklaus	8		n. (Nicklaus)人名；(德)尼克劳斯
 nickle	10	'nikl	n. 尼科尔（男子名）
 nicknack	10	'niknæk	n. 零星的装饰物, 小玩意儿, 小摆设, 小装饰品
 nickname	4	'nikneim	n. 绰号, 昵称	vt. 给...取绰号, 叫错名字	[计] 绰号
-nicknamed	9		vt. 给…起绰号（nickname的过去式与过去分词形式）
-nicknames	10	ˈnikneimz	n. 绰号, 诨名, 昵称( nickname的名词复数 )
+nicknamed	4		vt. 给…起绰号（nickname的过去式与过去分词形式）
+nicknames	4	ˈnikneimz	n. 绰号, 诨名, 昵称( nickname的名词复数 )
 nickpoint	10	'nikpɔint	n. <主美>=knickpoint
 nicky	5		n. 尼基（男子名, 等于Nicholas）；妮基（女子名, 等于Nicola或Nicole）
 nico	8		n. 尼科, 妮可（人名）
@@ -2385,7 +2385,7 @@ nictitant	10	'niktiteitənt	adj. nictitate的变形
 nictitate	10	'niktiteit	vi. 眨眼	[医] 瞬眼
 nictitated	10	ˈniktiteitid	v. 眨眼( nictitate的过去式和过去分词 )
 nictitates	10	ˈniktiteits	v. 眨眼( nictitate的第三人称单数 )
-nictitating	10	ˈniktiteitɪŋ	v. 眨眼( nictitate的现在分词 )
+nictitating	10	ˈniktiteitɪŋ	v. 眨眼( nictitate的现在分词 )	vi. 眨眼	[医] 瞬眼
 nicy	10	'naisi	n. 糖果糕饼
 nid-nod	10	'nidnɔd	vi. (因打盹)不断点头
 nidal	9		[医] 巢的
@@ -2418,7 +2418,7 @@ nidulate	10	'nidjuleit	巢形的
 nidulin	10	'nidjulin	构巢曲菌素
 nidus	10	'naidәs	n. 孳生地, 孵卵所, 发生处	[医] 巢, 核; 病灶
 niece	5	ni:s	n. 侄女, 甥女
-nieces	10	ni:siz	n. 侄女, 外甥女( niece的复数形式 )
+nieces	5	ni:siz	n. 侄女, 外甥女( niece的复数形式 )	n. 侄女, 甥女
 niel	9		n. (Niel)人名；(英、荷)尼尔；(法)尼埃尔
 niellatori	10	ni'elәtәri	乌金版雕刻师
 nielli	10	niˊeliː	niello的复数形
@@ -2462,8 +2462,8 @@ niggerize	10	'ni^әraiz	vt.使黑人化,轻蔑地对待(黑人)	vi.像黑人一�
 niggertoe	10	'ni^әtәu	n. <美俚>巴西果
 niggerwool	10	'ni^әwu:l	丝叶苔草
 niggle	7	'nigl	vi. 闲混, 为琐事费时, 吹毛求疵, 拘泥小节	vt. 玩忽, 小气地给...
-niggled	10	ˈnɪgəld	v. 为小事操心, 吹毛求疵( niggle的过去式和过去分词 ); 不断地烦扰
-niggles	10	ˈnɪgəlz	v. 为小事操心, 吹毛求疵( niggle的第三人称单数 ); 不断地烦扰
+niggled	7	ˈnɪgəld	v. 为小事操心, 吹毛求疵( niggle的过去式和过去分词 ); 不断地烦扰
+niggles	7	ˈnɪgəlz	v. 为小事操心, 吹毛求疵( niggle的第三人称单数 ); 不断地烦扰
 niggliite	10	'ni^liait	碲铂矿
 niggling	7	'ni^liŋ	a. 细小的, 琐屑的, 小心翼翼的, 缺乏魄力的, 过于精细的
 niggra	10	'ni^rә	n. <美俚>老黑,黑人
@@ -2503,45 +2503,45 @@ night-watchman	10	'naɪtw'ɒtʃmən	n. 夜间守卫员, 值夜班的警卫员
 nightbird	10	'naɪtbɜ:d	n. 夜猫子, 夜间活动的鸟, 夜间工作的人
 nightcap	8	'naitkæp	n. 临睡前喝的酒, 睡帽
 nightcapped	10	'naitkæpt	a. 戴着睡帽的
-nightcaps	10	ˈnaitkæps	n. 睡帽, 睡前饮料( nightcap的复数形式 )
+nightcaps	8	ˈnaitkæps	n. 睡帽, 睡前饮料( nightcap的复数形式 )
 nightchurr	10	'naittʃә	欧洲夜鹰
 nightclothes	9	'naitklәjðz	n. 睡衣
 nightclub	5	'naitklʌb	n. 夜总会
-nightclubs	10	ˈnaɪtˌklʌbz	n. 夜总会( nightclub的复数形式 )
+nightclubs	5	ˈnaɪtˌklʌbz	n. 夜总会( nightclub的复数形式 )	n. 夜总会
 nightdress	7	'naitdres	n. 女式睡衣, 孩子穿的睡衣, 妇女穿的睡衣
-nightdresses	10	'naɪtdres	n. 女式睡衣；孩子穿的睡衣
+nightdresses	7	'naɪtdres	n. 女式睡衣；孩子穿的睡衣
 nighted	10	'naitid	a. 入夜的, 黑暗像夜的
 nighter	10	naɪt	n. 夜, 夜间, 夜晚；日暮, 晚上, 黄昏	a. 夜间的, 夜晚的；夜间发生(或出现、看见)的
 nightfall	6	'naitfɒ:l	n. 傍晚, 黄昏, 日暮
 nightgown	6		n. 女式睡衣, 孩子穿的睡衣, 妇女穿的睡衣
-nightgowns	10	ˈnaɪtˌgaʊnz	n. 女睡袍( nightgown的复数形式 ); 男用长睡衣
+nightgowns	6	ˈnaɪtˌgaʊnz	n. 女睡袍( nightgown的复数形式 ); 男用长睡衣
 nighthawk	9	'naithɔ:k	n. 夜鹰, 夜生活者
 nightie	7	'naiti:	n. 女式睡衣, 孩子穿的睡衣, 妇女穿的睡衣
-nighties	10	ˈnaitiz	n. <口>睡袍( nightie的复数形式 ); 睡衣( nighty的复数形式 )
+nighties	7	ˈnaitiz	n. <口>睡袍( nightie的复数形式 ); 睡衣( nighty的复数形式 )
 nightingale	7	'naitingeil	n. 夜莺
-nightingales	10	ˈnaɪtnˌgeɪlz	n. 夜莺( nightingale的复数形式 )
+nightingales	7	ˈnaɪtnˌgeɪlz	n. 夜莺( nightingale的复数形式 )
 nightjar	9	'naitdʒә(r)	n. [鸟]欧夜鹰, 蚊母鹰
 nightlife	7		n. 夜生活
 nightlong	10	'naitlɒŋ	a. 通宵的
 nightly	5	'naitli	a. 每夜的, 夜间的	adv. 每夜
 nightman	10	'naitmәn	n. (夜里工作的)掏粪工
 nightmare	3	'naitmєә	n. 梦魇, 恶梦, 可怕的事物(或情景、人物)	[医] 梦魇, 恶梦
-nightmares	10	'naɪtmeəz	n. 噩梦( nightmare的复数形式 ); <口>可怕的事情, 无法摆脱的恐惧
+nightmares	3	'naɪtmeəz	n. 噩梦( nightmare的复数形式 ); <口>可怕的事情, 无法摆脱的恐惧
 nightmarish	7	'nait,meәriʃ	a. 梦魇似的, 可怕的, 经常使人恐惧的
 nightmen	10	'naitmæn	n. 清厕工；掏粪工
 nightrider	10	'nait,raidә(r)	n. 美国南部夜间骑马为非作歹的人, 三K党员
-nights	10	naits	n. 每夜, 在任何夜晚
+nights	1	naits	n. 每夜, 在任何夜晚
 nightscape	10	naɪts'keɪp	夜景
 nightshade	8	'naitʃeid	n. 茄属植物	[医] 茄属植物
 nightshift	9	'naɪtʃɪft	夜班, 夜班工人
 nightshirt	8	'naitʃә:t	n. (男用)衬衫式长睡衣
-nightshirts	10	'naɪtʃɜːt	n. 衬衫式长睡衣；男用长睡衣
+nightshirts	8	'naɪtʃɜːt	n. 衬衫式长睡衣；男用长睡衣
 nightside	10	'naitsaid	n. 夜面, 阴面
 nightsight	10	'naɪtsaɪt	（装在枪上的）夜间瞄准具
 nightspot	8	ˈnaɪtspɒt	n. 夜总会; 夜点
 nightstand	6	'naitstænd	n. <美>床头几
 nightstick	8	'naitstik	n. 警棍
-nightsticks	10	'naɪtstɪk	n. 看更人或警察的木棒；警棍
+nightsticks	8	'naɪtstɪk	n. 看更人或警察的木棒；警棍
 nightstool	10	'naitstu:l	n. (夜间使用的)便桶
 nighttide	10	'naittaid	n. 夜潮
 nighttime	5		n. 夜间
@@ -2638,7 +2638,7 @@ nin	10	nin	n. 祖母；外祖母
 nina	4	'ni:nә	n. 尼娜（女名）
 nincompoop	9	'ninkәmpu:p	n. 笨人, 傻子
 nincompoopery	10	'nɪŋkəmpu:pərɪ	n. 愚蠢, 傻瓜
-nincompoops	10	'nɪŋkəmpuːp	n. 傻子, 笨人
+nincompoops	9	'nɪŋkəmpuːp	n. 傻子, 笨人
 nine	1	nain	num. 九, 九个
 nine-fold	10	'naɪnfəʊld	adv. 九倍地；九重地	a. 九重的；九倍的
 nine-pin	10	'nainpin	n. 九柱球戏的木柱
@@ -2666,7 +2666,7 @@ ninety-nine	10	'nainti'nain	n. 烧烤部厨司长; 主调酒师; (需付佣金�
 nineveh	9	'ninivi	[史]尼尼微(古代亚述的首都)
 niningerite	10	'ninin^әrait	陨硫镁铁锰石
 ninja	7	'nindʒә	n. （受过偷窃技术专门训练被雇作间谍或刺客的）日本武士
-ninnies	10	ˈniniz	n. 笨人, 傻子( ninny的名词复数 )
+ninnies	8	ˈniniz	n. 笨人, 傻子( ninny的名词复数 )
 ninny	8	'nini	n. 笨人, 傻子
 ninnyhammer	10	'nini,hæmә(r)	n. 笨人, 傻子
 nino	9		n. 尼诺（男子名）
@@ -2695,11 +2695,11 @@ nipocer	10	'nipәsә	一种棕黄色的合成蜡(用于保护绘画和雕塑的�
 nipped-in	10	'nipt'in	adj. (服装)腰部窄紧的，缩身的，紧身的
 nipper	9	'nipә	n. 镊子, 手铐	[医] 马切牙; 钳, 镊子
 nipperkin	10	'nɪpəkɪn	尼波京小酒杯
-nippers	8		n. 钳子（nipper的复数形式）
-nipping	8	'nipiŋ	a. 刺骨的, 刺人肌肤的, 讥刺的
+nippers	8		n. 钳子（nipper的复数形式）	n. 镊子, 手铐	[医] 马切牙; 钳, 镊子
+nipping	5	'nipiŋ	a. 刺骨的, 刺人肌肤的, 讥刺的
 nippitaty	10	ni'pi:tәti	(=-tate, -tato, -tatum)优质烈性蒸馏酒
 nipple	5	'nipl	n. 乳头, 奶头, 奶嘴	[化] 螺纹接口; 螺纹接套
-nipples	10	ˈnɪpəlz	n. 乳头( nipple的复数形式 ); <美>（奶品的）橡皮奶头; （机器上的）乳头状注油口; 加油嘴
+nipples	5	ˈnɪpəlz	n. 乳头( nipple的复数形式 ); <美>（奶品的）橡皮奶头; （机器上的）乳头状注油口; 加油嘴
 nipplewort	10	nɪpl'wɜ:t	n. 稻槎菜
 nippon	8	ni'pɔn, 'nip-	n. 日本（等于Japan）
 nipponbells	10	'nipɔnbelz	单花岩扇
@@ -2741,14 +2741,14 @@ nitratase	10	'naitreiteis	硝酸还原酶
 nitrate	5	'naitreit	n. 硝酸盐	[化] 硝酸盐(或酯)
 nitrate bacterium	5	ˈnaɪˌtreɪt bækˈtɪəri:əm	硝酸盐细菌
 nitrated	10	'naɪtreɪtɪd	a. 硝化了的	v. 硝酸盐( nitrate的过去式和过去分词 )
-nitrates	10	ˈnaɪˌtreɪts	n. 硝酸盐( nitrate的名词复数 )
+nitrates	5	ˈnaɪˌtreɪts	n. 硝酸盐( nitrate的名词复数 )
 nitrating	10	'naɪtreɪtɪŋ	v. 硝酸盐( nitrate的现在分词 )
 nitration	10	nai'treiʃәn	n. 用硝酸处理, 硝化, 硝基置换	[化] 硝化; 硝化作用
 nitriary	10	'naɪtrɪɑ:rɪ	硝化床
 nitric	8	'naitrik	a. 氮的, 含氮的, 硝石的
 nitride	9	'naitraid	n. 氮化物	[化] 氮化物
 nitrides	10	'nɪtraɪdz	氮化物
-nitriding	10	'naitraidiŋ	v. 渗氮
+nitriding	9	'naitraidiŋ	v. 渗氮
 nitriferous	10	,nai'trifәrәs	硝化了的, 用硝酸处理了的
 nitrification	8	.naitrifi'keiʃәn	n. 氮化合, 氮饱和, 硝化作用	[化] 硝酸化作用
 nitrified	10	ˈnaitrifaid	v. 使与氮化合, 用氮饱和, 硝化( nitrify的过去式和过去分词 )
@@ -2805,12 +2805,12 @@ nitrosulphuric	10	'naitrәusʌl'fjuәrik	硝酸和硫酸混合而成的
 nitrourea	10	,naitrәu'juәriә	硝基脲
 nitrous	7	'naitrәs	a. 氮的, 含氮的, 硝石的	[化] 亚硝的
 nitroxide	10	nai'trɔksaid	硝基氧
-nits	10	nits	n. （虱等的）幼虫( nit的复数形式 ); 卵; <英口>糊涂虫; 傻瓜
+nits	8	nits	n. （虱等的）幼虫( nit的复数形式 ); 卵; <英口>糊涂虫; 傻瓜
 nitsky	10	'nitski	[美俚]=no
 nitty	9	'niti	a. 多虱卵的
 nitty-gritty	10	'niti'griti	n. 事实真相, 本质
 nitwit	8	'nitwit	n. 笨人, 傻子
-nitwits	10	'nɪtwɪt	n. 傻子；笨人
+nitwits	8	'nɪtwɪt	n. 傻子；笨人
 nitwitted	10	nit'witid	a. 傻的, 笨的
 niu	10	nju:	n. 一种单浮体小艇
 nival	10	'naivәl	a. 雪的, 多雪的
@@ -2825,7 +2825,7 @@ niveous	10	'niviәs	a. 似雪的, 纯白的
 nivometer	10	ni'vɔmitә	雪量器
 nivometric	10	nivɔ'metrik	测雪的
 nix	7	niks	n. 无, 皆无, 水中精灵	interj. 停, 不要, 不行	vt. 禁止, 拒绝
-nixed	10	nikst	[美俚]被禁止 的
+nixed	7	nikst	[美俚]被禁止 的
 nixey	10	'niksi	[美俚]=no, not at all
 nixon	5	'niksn	n. 尼克松（美国第37任总统）
 nixonian	9	nik'sәjniәn	a. (关于)(美国第三十七任总统)尼克松(或其政策)的,像尼克松似的
@@ -2889,7 +2889,7 @@ no less	1		不少于,不亚于,同样…,依然…
 no less than	1		正如
 no litter	4	nəʊ ˈlitə	勿乱扔杂物
 no little	1		许多的, 不少的
-no longer	3		不再
+no longer	1		不再
 no manner of	2		一点…也不,丝毫没有…
 no matter	1		无论, 没关系
 no matter how	1		不管如何
@@ -2907,7 +2907,7 @@ no one	1	nəu wʌn	n. 没有人
 no one but	1		除了…谁也不
 no other than	1		只有, 正是
 no panic	3		不愉快的
-no parking	3		不许停车,禁止停车
+no parking	1		不许停车,禁止停车
 no picnic	4		不是轻松事儿,够辛苦的
 no place	1	nəu pleis	出版处不明, 无地址, 地址不详
 no play	1		不休息
@@ -2923,7 +2923,7 @@ no soup	3		不行,不顶用,不会成功
 no such	1		没有这样的
 no sweat	3		不费力地
 no thank to	1		并非由于
-no thanks to	2		并非由于
+no thanks to	1		并非由于
 no through road	1		此路不通
 no time	1	nəu taim	<口>一会儿工夫
 no use	1		没用, 没有用
@@ -2976,10 +2976,10 @@ nobbie	10	'nɔbiә	一种英国尖尾渔帆船
 nobbily	10	'nɒbili	adv. 贵族似地, 时髦地, 华丽地
 nobbing	10	'nɔbiŋ	挤压
 nobble	8	'nɒbl	vt. 诈骗	[法] 捉住, 逮住, 偷
-nobbled	10	ˈnɔbld	v. （暗中破坏）使其不能取胜, 诈骗( nobble的过去式和过去分词 )
+nobbled	8	ˈnɔbld	v. （暗中破坏）使其不能取胜, 诈骗( nobble的过去式和过去分词 )
 nobbler	10	'nɒblә	n. 毒马者, 诈骗者, 击昏
-nobbles	10	ˈnɔblz	v. （暗中破坏）使其不能取胜, 诈骗( nobble的第三人称单数 )
-nobbling	10	ˈnɔblɪŋ	v. （暗中破坏）使其不能取胜, 诈骗( nobble的现在分词 )
+nobbles	8	ˈnɔblz	v. （暗中破坏）使其不能取胜, 诈骗( nobble的第三人称单数 )
+nobbling	8	ˈnɔblɪŋ	v. （暗中破坏）使其不能取胜, 诈骗( nobble的现在分词 )
 nobbut	10	'nɔbәt	adv. 只是, 不过是
 nobby	9	'nɒbi	a. 贵族似的, 时髦的, 华丽的
 nobeing	10	'nәj'bi:iŋ	n. <古>不存在
@@ -2997,17 +2997,17 @@ noble savage	5		高尚的野蛮人（指未开化原始人的善良、天真、�
 noble-minded	10	,nәjbl'maindid	a. 高尚的, 宽宏大量的
 noble-mindedness	10	,nəubl'maindid	n. noble-minded（思想高尚的；宽宏大度的）的变形
 nobleman	6	'nәublmәn	n. 贵族
-noblemen	10	'nəʊb(ə)lmən	n. 贵族
+noblemen	6	'nəʊb(ə)lmən	n. 贵族
 nobleness	10	'nәublnis	n. 高贵, 高洁, 高尚
-nobles	10	ˈnəublz	n. 尊贵的人( noble的复数形式 ); （中世纪后期的）英国金币（约合英国旧币六先令八便士或半马克）; （英国）爵士
+nobles	4	ˈnəublz	n. 尊贵的人( noble的复数形式 ); （中世纪后期的）英国金币（约合英国旧币六先令八便士或半马克）; （英国）爵士
 noblesse	8	nәu'bles	n. 贵族阶级
 noblest	10	'nəublist	a. 高贵的（noble的最高级）；华丽的
 noblewoman	8	'nәublwumәn	n. 女贵族, 贵妇人
 noblewomen	10	'nəʊblwɪmɪn	n. 贵族的妇女, 贵妇人( noblewoman的名词复数 )
 nobly	7	'nәubli	adv. 华丽地, 高尚地, 豪爽地
-nobodies	10	ˈnəubədiz	n. 小人物, 无足轻重的人( nobody的名词复数 )
+nobodies	2	ˈnəubədiz	n. 小人物, 无足轻重的人( nobody的名词复数 )
 nobody	2	'nәubɒdi	n. 小人物, 无名小卒	pron. 无人, 没有人
-nobs	10	nɔbz	n. 头, <俚>大人物, 有钱人( nob的复数形式 )
+nobs	8	nɔbz	n. 头, <俚>大人物, 有钱人( nob的复数形式 )
 nocake	10	'nәukeik	n. 炒玉米粉
 nocardiasis	10	-'daiәsis	诺卡氏菌病 -din
 nocent	10	'nәusnt	a. 有害的, 伤害的
@@ -3017,9 +3017,9 @@ nociceptive	10	,nәusi'septiv	疼痛的, 有疼痛反映的
 nociceptor	10	,nәusi'septә	伤害感受器
 nocifensor	10	,nәusi'fensә	防伤害系统
 nock	9	nɔk	作凹痕于
-nocked	10	nɔkt	v. 作凹痕于( nock的过去式和过去分词 )
-nocking	10	nɔkɪŋ	v. 作凹痕于( nock的现在分词 )
-nocks	10	nɔks	n. 作凹痕于( nock的名词复数 )
+nocked	9	nɔkt	v. 作凹痕于( nock的过去式和过去分词 )	作凹痕于
+nocking	9	nɔkɪŋ	v. 作凹痕于( nock的现在分词 )	作凹痕于
+nocks	9	nɔks	n. 作凹痕于( nock的名词复数 )
 noctal	10	'nɔktl	溴丙烯基甲乙基嘧啶三酮
 noctalbuminuria	10	,nɔktæl,bju:mi'njuәriә	(=nyctalluminuria)[医]夜蛋白尿
 noctalopia	10	,nɔktә'lәupiә	夜盲病, 夜盲
@@ -3062,8 +3062,8 @@ nodal	8	'nәudl	a. 节的, 结节的, 节似的	[化] 节点
 nodality	10	nəu'dæləti	n. 波节性（原形是nodal）
 nodalizer	10	'nәudәlaizә	波节显示器
 noddie	10	'nɔdi	n. 笨人,傻瓜
-noddies	10	ˈnɔdiz	n. 笨人, 傻瓜, 燕鸥类( noddy的名词复数 )
-nodding	8	'nɔdiŋ	a. 点头的, 低垂的；昏昏欲睡的
+noddies	9	ˈnɔdiz	n. 笨人, 傻瓜, 燕鸥类( noddy的名词复数 )
+nodding	2	'nɔdiŋ	a. 点头的, 低垂的；昏昏欲睡的
 noddle	10	'nɒdl	n. 头	vt. 点头
 noddles	10	'nɒd(ə)l	n. 头；脑袋	v. 点头
 noddy	9	'nɒdi	n. 笨人, 傻瓜, 黑燕鸥
@@ -3077,13 +3077,13 @@ nodoc	10	'nәudɔk	密码子补体, 反密码子
 nodose	10	nәu'dәus	a. 有节的, 结节多的	[医] 有结的, 结节状的
 nodositas	10	nәu'dɔsitәs	结节(性, 状)
 nodosity	10	nәu'dɒsiti	n. 有结节, 多结节, 节	[医] 结节性, 结节状; 结节
-nods	10	nɔdz	v. 点头( nod的第三人称单数 ); 打盹; 打瞌睡; 点头致意
+nods	2	nɔdz	v. 点头( nod的第三人称单数 ); 打盹; 打瞌睡; 点头致意
 nodular	9	'nɒdjulә	a. 小节的, 地核状的, 小结节的	[医] 小结的, 结的; 小结状的
 nodularity	10	'nɔdjj'lærәti;-dʒә-	n. 结节状态, 结核状态
 nodulated	10	'nɔdjjleitid;-dʒә-	a. 小节的, 有结节的, 有小节的, 结节的	[医] 有小结的, 有结的
 nodulation	10	,nɔdju'leiʃәn	n. 生节, 有节	[医] 小结形成, 小结化
 nodule	7	'nɒdʒu:l	n. 小节, 小瘤, 小结节	[医] 结, 小结
-nodules	10	'nɒdju:lz	n. （尤指植物上的）节结, 小瘤( nodule的复数形式 )
+nodules	7	'nɒdju:lz	n. （尤指植物上的）节结, 小瘤( nodule的复数形式 )
 nodulize	10	'nɔdju:laiz	v. 烧结, 粘结, 熔结	n. 团矿, 烧结, 熔结, (回转窖)粒铁法
 nodulose	10	'nɔdjjlәjs;-dʒә-	a. 有小结的, 结节的
 nodus	10	'nәudәs	n. 节, 结节, 难点	[医] 结, 结节
@@ -3094,7 +3094,7 @@ noel	5	nәu'el	n. 圣诞节, 圣诞颂歌
 noelle	10	nəu'el; 'nəuəl	n. 诺艾尔（女子名）
 noematachograph	10	nәu,i:mә'tækә^rɑ:f	思考速度描记器
 noematachometer	10	nәu,i:mәtæ'kɔmitә	(=noematachymeter) 思考速度检验器
-noes	10	nəʊz	n. 不, 拒绝, 否决票(no的复数); 不( no的名词复数 ); 拒绝; 反对票; 投反对票者
+noes	9	nəʊz	n. 不, 拒绝, 否决票(no的复数); 不( no的名词复数 ); 拒绝; 反对票; 投反对票者
 noesis	10	nәu'i:sis	n. 理智, 认识	[医] 认识, 识别, 智力
 noetic	9	nәu'etik	a. 智力的, 纯理智的, 纯粹理性的	n. 有智力的人, 理智论
 noetics	10	nәu'etiks	n. 纯理性论, 智能论
@@ -3106,7 +3106,7 @@ nogalamycin	10	,nәu^әlә'maisin	诺加霉素
 nogg	10	nɔ^	v. 用木钉钉牢, 砌木砖
 noggin	8	'nɒgin	n. 小杯, 一杯饮料
 nogging	10	'nɒgiŋ	n. 木架砖壁
-noggins	10	'nɒgɪn	n. 小杯；少量饮料
+noggins	8	'nɒgɪn	n. 小杯；少量饮料
 nogizawalite	10	,nɔdʒi'zæwәlait	磷硅稀土矿
 noguchi	10	nəu'gu:tʃi:	n. 野口
 noh	10	nəu	n. 能剧（日本古典剧）
@@ -3124,7 +3124,7 @@ noiseless	8	'nɒizlis	a. 无声的, 寂静的	[化] 无噪声
 noiselessly	8	'nɔɪzləslɪ	adv. 无声地, 静静地
 noisemaker	8	'nɒiz.meikә	n. 发出嘈杂声的人, 噪音发生器
 noiseproof	10	'nɒizpru:f	a. 防噪音的
-noises	10	'nɒizis	n. 噪音
+noises	2	'nɒizis	n. 噪音
 noisette	9	nwɑ:'zet	n. 诺伊斯特蔷薇, 小片精肉
 noisies	10	'nɔiziz	[美俚]有声电影
 noisily	6	'nɒizili	adv. 吵闹地
@@ -3151,7 +3151,7 @@ nomadism	10	nәu'mædizm	n. 游牧, 流浪
 nomadize	10	'nɔmәdaiz	(使)流浪
 nomadized	10	'nəumædaiz, 'nɔ-	vi. 过游牧生活；过流浪生活	vt. 使过游牧生活；使过流浪生活
 nomadizing	10	'nəumædaiz, 'nɔ-	vi. 过游牧生活；过流浪生活	vt. 使过游牧生活；使过流浪生活
-nomads	10	ˈnəʊˌmædz	n. 游牧部落的一员( nomad的复数形式 ); 流浪者; 游牧生活; 流浪生活
+nomads	6	ˈnəʊˌmædz	n. 游牧部落的一员( nomad的复数形式 ); 流浪者; 游牧生活; 流浪生活
 nomady	10	'nɔmәdi	游牧生活[状态]
 nomarch	10	'nɔmɑ:k	n. 省长, 州长
 nomarchies	10	'nɔmɑ:ki, -əki	n. 州长管区；省长管区
@@ -3178,17 +3178,17 @@ nominalization	10	,nɔminəlai'zeiʃən, -li'z-	n. 名词化；名物化
 nominalize	10	'nɔminә,laiz	v. 使转变为名词, 使名词化
 nominally	6	'nɒminәli	adv. 有名无实地, 名义上地, 名称上
 nominate	4	'nɒmineit	vt. 提名, 任命, 命名	[法] 提名...为候选人, 指定, 推荐
-nominated	7		a. 被任命的；被提名的
-nominates	10	ˈnɔmineits	v. 提名…为候选人( nominate的第三人称单数 ); 任命; 挑选; 指定（时间、日期、名称等）
-nominating	9	ˈnɔmineitɪŋ	v. 提名…为候选人( nominate的现在分词 ); 任命; 挑选; 指定（时间、日期、名称等）
+nominated	4		a. 被任命的；被提名的
+nominates	4	ˈnɔmineits	v. 提名…为候选人( nominate的第三人称单数 ); 任命; 挑选; 指定（时间、日期、名称等）
+nominating	4	ˈnɔmineitɪŋ	v. 提名…为候选人( nominate的现在分词 ); 任命; 挑选; 指定（时间、日期、名称等）
 nomination	3	.nɒmi'neiʃәn	n. 提名, 任命, 提名权
-nominations	10	ˌnɔməˈneɪʃənz	n. 提名, 任命( nomination的复数形式 )
+nominations	3	ˌnɔməˈneɪʃənz	n. 提名, 任命( nomination的复数形式 )
 nominatival	10	.nɒminә'taivl	a. 主格的
 nominative	10	'nɒminәtiv	n. 主格, 主格语	a. 主格的, 被提名的, 记名的
 nominator	9	'nɒmineitә	n. 提名者, 任命者	[经] 指定人
 nominatum	10	,nɔmi'neitәm	n. [语]指称
 nominee	4	.nɒmi'ni:	n. 被提名者, 被任命者	[经] 被指定人
-nominees	10	nɒmɪ'ni:z	n. 被提名者, 被任命者( nominee的复数形式 )
+nominees	4	nɒmɪ'ni:z	n. 被提名者, 被任命者( nominee的复数形式 )
 nomism	10	'nәjmizәm	n. 严守宗教律法的行为
 nomistic	10	nәj'mistik	a. 以经典中之法则为基础的
 nomocracy	10	nәu'mɔkrәsi	n. 依法成立的政府,法治
@@ -3313,7 +3313,7 @@ non-settling	10	'nɒns'etlɪŋ	不沉降的
 non-sexist	10	,nɒn'seksɪst	a. 非性歧视的
 non-skid	10	'nɒnsk'ɪd	adj. 防滑的，不滑的
 non-smoker	7	nɔnˈsməukə	n. 不吸烟的人; （火车等的）禁烟车厢
-non-smokers	10	nɔn'sməukə	n. 不吸烟的人
+non-smokers	7	nɔn'sməukə	n. 不吸烟的人
 non-smoking	10	nɒn 'sməʊkɪŋ	a. （公共场所）禁止吸烟的; （人）不吸烟的
 non-special	10	'nɒnsp'eʃl	非特殊的
 non-specialist	10	'nɒnsp'eʃəlɪst	n. 非专门人员, 非专家
@@ -3540,7 +3540,7 @@ nonconformance	10	'nɔnkәn'fɔmәns	n. 不信奉国教, 不顺从
 nonconforming	10	'nɔnkәn'fɔ:miŋ	非一致性的
 nonconformism	10	'nɔnkәn'fɔmizәm	n. 不信奉国教(尤指英国国教), 不墨守成规, 不一致
 nonconformist	6	'nɔnkәn'fɔmist	n. 不相信英国国教的人, 不符合通常准则的人, 不落俗套的人	a. 违反准则的, 不落俗套的, 违反规范的
-nonconformists	10	ˌnɔnkənˈfɔ:mɪsts	n. 不信奉英国国教的新教教徒( nonconformist的复数形式 ); 不墨守成规者
+nonconformists	6	ˌnɔnkənˈfɔ:mɪsts	n. 不信奉英国国教的新教教徒( nonconformist的复数形式 ); 不墨守成规者
 nonconformity	8	.nɒnkәn'fɒ:miti	n. 不适合, 不一致, 不信奉国教
 noncongruent	10	'nɔn'kɔŋ^ruәnt	不同余的
 nonconjugated	10	'nɔn'kɔndʒu^eitid	不变位的, 不能结合的, 不能成对的
@@ -3668,7 +3668,7 @@ none of	2		千万别…
 none other than	2		不是别人而正是..., 不是他物而正是...
 none the	2		一点也不
 none the less	2		依然
-none the worse	4		一点也不差
+none the worse	2		一点也不差
 none too	2		不很
 none too soon	2		一点也不早
 nonearning	10	'nɔn'ә:niŋ	无收益的
@@ -3690,7 +3690,7 @@ nonempirical	10	'nɔnem'pirikәl	非经验的
 nonene	10	'nәuni:n	壬烯
 nonenforceable	10	,nɔnin'fɔ: sәbl	a. 不可实施的,不可强制执行的
 nonentanglement	10	.nɒnin'tæŋglmәnt	n. 不卷入, 不牵连
-nonentities	10	nɔnˈentɪti:z	n. 无足轻重的人( nonentity的名词复数 ); 蝼蚁
+nonentities	8	nɔnˈentɪti:z	n. 无足轻重的人( nonentity的名词复数 ); 蝼蚁
 nonentity	8	nɒn'entiti	n. 不存在, 非实在, 虚无
 nonepitaxial	10	'nɔnepi'tæksiәl	非外延(生长)的
 nonequilibrium	10	'nɔnikwi'libriәm	a. 不平衡的	n. 非平衡态, 不平衡
@@ -3957,7 +3957,7 @@ nonplused	10	nɔnˈplʌst	v. 使迷惑( nonplus的过去式和过去分词 )
 nonplusing	10	nɔnˈplʌsɪŋ	v. 使迷惑( nonplus的现在分词 )
 nonplussed	8		a. 惊讶不止的, 不知所措的
 nonplusses	@nonplus
-nonplussing	10	nɔnˈplʌsɪŋ	v. 使迷惑( nonplus的现在分词 )
+nonplussing	8	nɔnˈplʌsɪŋ	v. 使迷惑( nonplus的现在分词 )	vt. 使困惑	n. 迷惑, 困惑
 nonpoint	10	nɔn'pɔint	a. 非点源的
 nonpoisonous	10	'nɔn'pɔiznәs	无毒性的
 nonpolarity	10	'nɔnpәu'læriti	无极性
@@ -4095,7 +4095,7 @@ nonskid	8	nɒn'skid	a. 不滑的
 nonskidding	10	'nɔn'skidiŋ	a. 不滑的
 nonslip	10	'nɔn'slip	不滑的
 nonsmoker	8	nɒn'smәukә	n. 不抽烟的人
-nonsmokers	10	nɔn'sməukə	n. 不抽烟的人；禁止吸烟列车车厢
+nonsmokers	8	nɔn'sməukə	n. 不抽烟的人；禁止吸烟列车车厢
 nonsmoking	10	nɔn'sməukiŋ	adj. (人)不吸烟的; (商店等公共场所)严禁吸烟的 [亦作 non-smoking, no-smoking]
 nonsocial	10	'nɔn'sәuʃәl	a. 非社会性的
 nonsociety	10	'nɔnsәu'saiәti	无工会等组织关系的(人、团体)
@@ -4250,7 +4250,7 @@ nook	6	nuk	n. 角落, 躲蔽处, 隐匿处, 凹处
 nooked	10	nʊk	n. (尤指房间的)角落；隐蔽处，偏僻处，幽静处
 nookery	10	'nukәri	n. 舒适安稳的地方
 nookie	9	'njki	n. <粗>性交, 交配,性交时的女性	a. 多角隅的
-nooks	10	nʊks	n. 角落( nook的复数形式 ); 隐蔽处; 每个角落; 到处
+nooks	6	nʊks	n. 角落( nook的复数形式 ); 隐蔽处; 每个角落; 到处
 nooky	10	'nuki	n. <粗>性交, 交配,性交时的女性	a. 多角隅的
 noology	10	nәu'ɔlәdʒi	n. 精神学
 noon	3	nu:n	n. 正午, 中午, 全盛期
@@ -4264,8 +4264,8 @@ noontime	7	'nu:ntaim	n. 中午
 noopsyche	10	'nu:psaiki:	智能, 智力精神
 noor	9		n. 努尔（男子名）
 noose	6	nu:s	n. 套索, 束缚, 陷阱	vt. 用套索捉
-noosed	10	nu:st	v. 绞索, 套索( noose的过去式和过去分词 )
-nooses	10	nu:siz	n. 绞索, 套索( noose的名词复数 )
+noosed	6	nu:st	v. 绞索, 套索( noose的过去式和过去分词 )
+nooses	6	nu:siz	n. 绞索, 套索( noose的名词复数 )
 noosing	10	nu:sɪŋ	v. 绞索, 套索( noose的现在分词 )
 noosphere	10	'nәuәsfiә	人类圈, 人类知识的总和
 noothymopsychic	10	'nu:,θaimә'saikik	智能情感的
@@ -4331,12 +4331,12 @@ normal school	1		师范学校
 normalcy	6	'nɒ:mlsi	n. 常态
 normalisation	8	,nɔ:məlai'zeiʃən	n. normalise的变形
 normalise	8	'nɔ:mәlaiz	vt.vi. 使正常化, 恢复友好状态, 使标准化
-normalised	10	'nɔ:məlaɪzd	vt. （使）正常化（normalise的过去式与过去分词形式）
+normalised	8	'nɔ:məlaɪzd	vt. （使）正常化（normalise的过去式与过去分词形式）
 normality	6	nɒ:'mæliti	n. 常态	[化] 规定浓度; 当量浓度
 normalization	7	.nɒ:mәlai'zeiʃәn	n. 常态化, 正常化, 正规化	[化] 归一化; 正态化; 正火; 正火处理
 normalize	6	'nɒ:mәlaiz	vt. 使常态化, 使合标准, 使合规格	[计] 规格化
-normalized	8		a. 规格化的；标准化的；正规化的
-normalizes	10	ˈnɔ:məˌlaɪziz	v. （尤指国家间的关系）（使）正常化, 恢复友好状态( normalize的第三人称单数 )
+normalized	6		a. 规格化的；标准化的；正规化的
+normalizes	6	ˈnɔ:məˌlaɪziz	v. （尤指国家间的关系）（使）正常化, 恢复友好状态( normalize的第三人称单数 )
 normally	2	'nɒ:mәli	adv. 正规地, 合规则, 正常地
 norman	3	'nɔ:mәn	a. 诺曼第语的；诺曼第人的
 norman architecture	3		【建筑学】诺曼式建筑
@@ -4371,7 +4371,7 @@ norse	7	nɔ:s	a. 挪威人的；挪威的；斯堪的纳维亚语的
 norsel	10	'nɔ:sәl	扎线(结扎渔网或钓钩的短线)
 norsells	10	'nɔ:sәlz	网衣和浮子纲装配法
 norseman	8	'nɒ:smәn	n. 古斯堪的纳维亚人
-norsemen	10	'nɔ:smən	n. 古代挪威人, 古代斯堪地那维亚人( Norseman的名词复数 )
+norsemen	8	'nɔ:smən	n. 古代挪威人, 古代斯堪地那维亚人( Norseman的名词复数 )
 norsk	9	nɔ:sk	a. 挪威人的	n. 挪威人[语]
 norsymoatol	10	nɔ:,simәu'ætɔl	(=octopamine)[药]胺
 nortada	10	'nɔ:tәdә	北风
@@ -4442,7 +4442,7 @@ northern hemisphere	4		北半球
 northern ireland	2		北爱尔兰自治区（在爱尔兰东北部）
 northern territory	3		北领地, 北部领地；北部地方
 northerner	7	'nɔ:ðәnә	n. 北方人
-northerners	10	'nɔːð(ə)nə	n. 北方人
+northerners	7	'nɔːð(ə)nə	n. 北方人
 northernmost	7	'nɒ:ðәnmәust	a. 最北的
 northfield	9	'nɔ:θ'fi:ld	n. 诺思菲尔德（美国明尼苏达州东南部城镇）
 northing	10	'nɒ:θiŋ	n. 北向纬度差, (天体的)北偏, 北航
@@ -4509,17 +4509,17 @@ nose-picking	10	nəuz ˈpikiŋ	n. 挖鼻子
 nose-to-tail	10	'nəʊzt'ət'eɪl	（汽车）首尾相连的（地）
 nose-up	10	'nəʊz'ʌp	机头上仰
 nosebag	9		n. 草料袋
-nosebags	10	'nəuzbæɡ	n. 马粮袋；挂在马等颈上的饲料袋
+nosebags	9	'nəuzbæɡ	n. 马粮袋；挂在马等颈上的饲料袋
 noseband	10	'nәuzbænd	n. 鼻羁
 nosebleed	8	'nәuzbli:d	n. 鼻出血	[医] 鼻出血, 衄血
 nosebleeder	10	'nəʊzbliːd	n. 鼻衄，鼻出血；=red trillium
 nosecone	10	'nəʊzkəʊn	n. （太空飞船或导弹的）头部, 前锥体
-nosed	10	'nәuzd	a. 有...鼻子的
+nosed	2	'nәuzd	a. 有...鼻子的
 nosedive	8		vi. 俯冲, (价格)猛跌, 暴落
-nosedived	10	'nozdaɪv	vi. 俯冲；暴跌；突然变坏	n. （价格等的）急降, 暴跌；（飞机的）俯冲；（名声）低落；（情况）突然变坏
-nosediving	10	'nozdaɪv	vi. 俯冲；暴跌；突然变坏	n. （价格等的）急降, 暴跌；（飞机的）俯冲；（名声）低落；（情况）突然变坏
+nosedived	8	'nozdaɪv	vi. 俯冲；暴跌；突然变坏	n. （价格等的）急降, 暴跌；（飞机的）俯冲；（名声）低落；（情况）突然变坏
+nosediving	8	'nozdaɪv	vi. 俯冲；暴跌；突然变坏	n. （价格等的）急降, 暴跌；（飞机的）俯冲；（名声）低落；（情况）突然变坏
 nosegay	9	'nәuzgei	n. 花束
-nosegays	10	'nəʊzgeɪ	n. 花束
+nosegays	9	'nəʊzgeɪ	n. 花束
 noseguard	10	'nәjz^ɑ:d	n. [美橄]鼻卫,中卫[因与攻方中锋鼻对鼻而得名]
 noseless	10	'nәjzlis	a. 无鼻子的, 无喷嘴的
 noselite	10	'nәuzәlait	黝方石
@@ -4537,13 +4537,13 @@ nosewing	10	'nәjzwiŋ	n. 鼻翼
 nosey	8	'nәuzi	a. 大鼻子的, (非正式)(贬)爱管闲事的, 爱探听的, 好打听的
 nosh	8	nɒʃ	n. 小吃, 点心	v. 吃点心
 nosh-up	10	nɔʃ ʌp	n. 盛筵, 美餐
-noshed	10	nɒʃ	vi. 吃点心	n. 点心, 小吃	vt. 吃
+noshed	8	nɒʃ	vi. 吃点心	n. 点心, 小吃	vt. 吃
 nosher	10	'nɔʃә(r)	n. 吃小吃的人, 吃快餐的人
-noshes	10	nɒʃ	vi. 吃点心	n. 点心, 小吃	vt. 吃
-noshing	10	nɒʃ	vi. 吃点心	n. 点心, 小吃	vt. 吃
+noshes	8	nɒʃ	vi. 吃点心	n. 点心, 小吃	vt. 吃
+noshing	8	nɒʃ	vi. 吃点心	n. 点心, 小吃	vt. 吃
 nosily	10	'nәuzili	adv. 好打听地, 爱管闲事地
 nosiness	10	'nәuzinis	n. 好打听, 爱管闲事
-nosing	10	'nәuziŋ	n. 楼梯踏级的前缘
+nosing	2	'nәuziŋ	n. 楼梯踏级的前缘
 nosite	10	'nәuzait	黝方石
 nosocomial	9	,nɔsә'kɔmiәl	[医] 医院的
 nosocomium	10	,nɔsәu'kәumiәm	(=hospital)医院
@@ -4569,10 +4569,10 @@ nostology	10	nɔs'tɔlәdʒi	n. 老人病学
 nostopathy	10	nɔs'tɔpәθi	[心理]怀乡病
 nostradamus	9	,nɔstrә'deimәs	n. 占卜者, 语意含混的预言家
 nostril	5	'nɒstril	n. 鼻孔	[医] 鼻孔
-nostrils	10	'nɒstrəlz	n. 鼻孔( nostril的复数形式 )
+nostrils	5	'nɒstrəlz	n. 鼻孔( nostril的复数形式 )	n. 鼻孔	[医] 鼻孔
 nostro	10	'nɔstrәu	往来帐
 nostrum	8	'nɒstrәm	n. 万能药, 成药, 妙方	[医] 秘方
-nostrums	10	ˈnɔstrəmz	n. 骗人的疗法, 有专利权的药品( nostrum的名词复数 ); 妙策
+nostrums	8	ˈnɔstrəmz	n. 骗人的疗法, 有专利权的药品( nostrum的名词复数 ); 妙策
 nosy	7	'nәuzi	a. 大鼻子的, 好管闲事的, 爱打听的	n. 大鼻者
 nosydrast	10	'nәuzidræst	碘司特(注射用的泌尿系或血管造影剂)
 nosykombite	10	,nɔsi'kɔmbait	斜霞正长岩
@@ -4591,7 +4591,7 @@ not absolutely	2		不绝对
 not all	1		并非所有的
 not all that	1		不那么...(地)
 not any account	1		adv. 决不
-not any longer	3		不再
+not any longer	1		不再
 not any more	1		不再, 不比...多
 not applicable	4		不适用
 not at all	1		一点也不
@@ -4614,7 +4614,7 @@ not hear of	1		拒绝考虑
 not in it	1		不足以成其为对手的;差的,不足道的
 not least	1		在一定程度上, 相当重要地
 not less than	1		至少..., 不少于...
-not listed	4		未记入的
+not listed	1		未记入的
 not long after	1		不久以后
 not long ago	1		不久前
 not look back	1		勇往直前,不断前进,不断进步
@@ -4649,10 +4649,10 @@ not-for-profit	10	'nɒtf'ɔ:rpr'ɒfɪt	n. 非营利
 not-seeing	10	'nɔt'si:iŋ	n. [书面语](看)不见
 nota	10	'nәutә	n. 背板（notum的复数）
 notabilia	10	,nәutә'biliә	[复] n.值得注意的事物(或事件)
-notabilities	10	ˌnəʊtəˈbɪlɪti:z	n. 显著( notability的名词复数 ); 值得注意; 显著的人; 名人
+notabilities	8	ˌnəʊtəˈbɪlɪti:z	n. 显著( notability的名词复数 ); 值得注意; 显著的人; 名人
 notability	8	.nәutә'biliti	n. 显著, 著名, 著名人物
 notable	4	'nәutәbl	n. 著名人士, 值得注意之事物	a. 值得注意的, 显著的
-notables	10	'nəʊtəbəlz	n. 名人, 要人( notable的复数形式 )
+notables	4	'nəʊtəbəlz	n. 名人, 要人( notable的复数形式 )
 notably	3	'nәjtbәli	adv. 显著地, 著名地, 尤其, 特别
 notal	10	'nәutl	背的, 背侧的
 notalgia	10	nәu'tældʒiә	n. 背痛	[医] 背痛
@@ -4662,43 +4662,43 @@ notancephalia	10	nәutәnsi'fɑ:liә	无后颅(畸形)
 notandum	10	nәu'tændәm	n. 备忘录, 值得注意的事项(记录)
 notaphily	10	nәj'tæfili	n. 集钞票癖
 notarial	9	nәu'tєәriәl	a. 公证人的, 由公证人经办的	[经] 公证人的, 由公证人经办的
-notaries	10	ˈnəʊtəri:z	n. 公证人, 公证员( notary的名词复数 )
+notaries	8	ˈnəʊtəri:z	n. 公证人, 公证员( notary的名词复数 )
 notarikon	10	nәj'tærikɔn	n. (犹太文学)拼词法(撷取句中词语的起首、居中或结尾字母创造新词的技巧)
 notarise	10	'nәjtәraiz	vt.<主英>= notarize
 notarization	10	.nәutәrai'zeiʃәn	n. 公证	[法] 公证人的证实, 公证书
 notarize	10	'nәutәraiz	vt. 证明, 确认	[经] 以公证人资格证实
 notarized	9	ˈnəʊtəˌraɪzd	v. 对…公证( notarize的过去式和过去分词 )
 notarizes	10	ˈnəʊtəˌraɪziz	v. 对…公证( notarize的第三人称单数 )
-notarizing	10	ˈnəʊtəˌraɪzɪŋ	v. 对…公证( notarize的现在分词 )
+notarizing	10	ˈnəʊtəˌraɪzɪŋ	v. 对…公证( notarize的现在分词 )	vt. 证明, 确认	[经] 以公证人资格证实
 notary	8	'nәutәri	n. 公证人	[经] 公证人, 公证员
 notate	8	'nәuteit	vt.以符号表示,把.....写成记号(或标志)
-notated	9	ˈnəuteitid	v. 以符号表示, 把…写成记号（或标志）( notate的过去式和过去分词 )
-notates	10	ˈnəuteits	v. 以符号表示, 把…写成记号（或标志）( notate的第三人称单数 )
-notating	10	ˈnəuteitɪŋ	v. 以符号表示, 把…写成记号（或标志）( notate的现在分词 )
+notated	8	ˈnəuteitid	v. 以符号表示, 把…写成记号（或标志）( notate的过去式和过去分词 )
+notates	8	ˈnəuteits	v. 以符号表示, 把…写成记号（或标志）( notate的第三人称单数 )
+notating	8	ˈnəuteitɪŋ	v. 以符号表示, 把…写成记号（或标志）( notate的现在分词 )
 notation	5	nәu'teiʃәn	n. 记号, 符号表示法, 注释	[计] 记数法
 notational	8		[计] 记数的
-notations	10	nəʊ'teɪʃnz	n. 记号, 标记法( notation的复数形式 )
+notations	5	nəʊ'teɪʃnz	n. 记号, 标记法( notation的复数形式 )
 notch	5	nɒtʃ	n. 刻痕, 等级, 峡谷	vt. 刻凹痕, 用刻痕计算, 赢得
 notchback	10	'nɔtʃbæk	n. 客货两用车
-notched	8	nɔtʃt	a. 有凹口的	[医] 切迹状的, 有缺口的
+notched	5	nɔtʃt	a. 有凹口的	[医] 切迹状的, 有缺口的
 notcher	10	'nɔtʃә	断屑器
 notchery	10	'nɔtʃәri	n. <美俚>妓院
-notches	10	nɔtʃiz	n. （边缘或表面上的）V型痕迹( notch的名词复数 ); 刻痕; 水平; 等级
+notches	5	nɔtʃiz	n. （边缘或表面上的）V型痕迹( notch的名词复数 ); 刻痕; 水平; 等级
 note	1	nәut	n. 笔记, 记录, 注解, 票据, 符号, 显要, 注重, 便笺, 照会	vt. 记录, 注解, 注意
 note down	1		记录,记下来
 note well	1		注意, 留心
 notebook	4	'nәutbuk	n. 笔记本, 手册, 期票簿
-notebooks	10	ˈnəutbuks	n. 笔记簿( notebook的复数形式 ); 笔记本计算机, 笔记本电脑
+notebooks	4	ˈnəutbuks	n. 笔记簿( notebook的复数形式 ); 笔记本计算机, 笔记本电脑
 notecard	10	ˈnəʊtkɑ:d	n. 卡式邮筒
 notecase	10	'nәjtkeis	n. 皮夹子
-noted	5	'nәutid	a. 著名的, 显著的, 扬名的
+noted	1	'nәutid	a. 著名的, 显著的, 扬名的
 notedly	10	ˊnoutidli	adv. 显着地;醒目地
 notehead	10	ˊnouthed	n. 小型的信笺上方印刷文句
 noteless	10	'nәutlis	a. 不引人注目的, 无名的, 无声音的
 notelet	10	'nәutlit	n. 短柬
 notepad	7		n. 记事本	[计] 记事本
 notepaper	7	'nәut.peipә	n. 信纸, 便条纸, 笔记用纸
-notes	8		n. 票据；注释, 说明（note复数）
+notes	1		n. 票据；注释, 说明（note复数）
 noteworthily	10	'nәutwә:ðili	adv. 显著地
 noteworthy	5	'nәutwә:ði	a. 值得注目的, 显著的
 notexin	10	'nәuteksin	虎蛇毒素
@@ -4708,7 +4708,7 @@ nother	10	'nʌθә. -ðә	a. [俚]各异的, 不同的
 nothing	1	'nʌθiŋ	n. 无, 不关紧要之事, 零	adv. 毫不, 决不	interj. 什么也没有, 无
 nothing better than	1		只,仅仅
 nothing but	1		只
-nothing doing	4		不干,不行
+nothing doing	1		不干,不行
 nothing else but	1		除了...以外什么也不, 仅仅..., 只有..., 只不过...
 nothing else than	1		除了...以外什么也不, 仅仅..., 只有..., 只不过...
 nothing for it	1		别无其他办法
@@ -4733,17 +4733,17 @@ notice-board	10	'noʊtɪs 'bɔ:d	n. 布告牌
 noticeable	4	'nәutisәbl	a. 显而易见的, 显著的, 值得注意的
 noticeably	6		adv. 显而易见, 值得注意, 重要, 显著
 noticeboard	7	ˈnəʊtɪsbɔ:d	n. 布告牌
-noticeboards	10	'notɪsbɔrd	n. 布告栏；警告牌
-noticed	10	'nəʊtɪst	v. 注意（ notice的过去式和过去分词 ）; 觉察
+noticeboards	7	'notɪsbɔrd	n. 布告栏；警告牌
+noticed	2	'nəʊtɪst	v. 注意（ notice的过去式和过去分词 ）; 觉察
 noticer	10	'nəʊtɪs	n. 通知(书), 布告；预告；招牌；警告；警告书	vt. 注意；注意到, 察觉到：；礼貌对待；招呼：	vi. 引起注意；引人注目
-noticing	9	ˈnəutisɪŋ	v. 介绍( notice的现在分词 ); 关注; 关照; 说到
+noticing	2	ˈnəutisɪŋ	v. 介绍( notice的现在分词 ); 关注; 关照; 说到
 notifiable	9	'nәutifaiәbl	a. 须申报的	[医] 应报告的
 notification	5	.nәutifi'keiʃәn	n. 通知, 通告, 告示	[经] 通知, 通知书
-notified	9	ˈnəutifaid	v. 通知, 告知, 报告( notify的过去式和过去分词 )
-notifies	10	ˈnəutifaiz	v. 通知, 告知, 报告( notify的第三人称单数 )
+notified	4	ˈnəutifaid	v. 通知, 告知, 报告( notify的过去式和过去分词 )
+notifies	4	ˈnəutifaiz	v. 通知, 告知, 报告( notify的第三人称单数 )
 notify	4	'nәutifai	vt. 通知, 通告, 报告	[计] 通知
-notifying	10	ˈnəutifaiŋ	v. 通知, 告知, 报告( notify的现在分词 )
-noting	10	'nәutiŋ	n. 注释, 注释法；公证文件；提示
+notifying	4	ˈnəutifaiŋ	v. 通知, 告知, 报告( notify的现在分词 )
+noting	1	'nәutiŋ	n. 注释, 注释法；公证文件；提示
 notion	2	'nәuʃәn	n. 概念, 观念, 想法, 打算, 别致的小东西	[经] 概念, 打算, 想法
 notional	6	'nәuʃәnәl	a. 概念的, 想像的	[经] 名义上的
 notionalist	10	'nәjʃәnәlist	n. 纯理论家
@@ -4751,7 +4751,7 @@ notionality	10	,nəuʃə'næləti	国籍
 notionally	8	'nəuʃənəli	adv. 想象地
 notionate	10	'nәjʃәnit	a. 倔强的, 充满幻想的
 notionist	10	'nәjʃәnist	n. <古>宗教观点偏激的人
-notions	10	'nəʊʃnz	n. <美>缝纫用的杂货（如针、线等）; 概念( notion的复数形式 ); 观念; 突然的念头; 意图
+notions	2	'nəʊʃnz	n. <美>缝纫用的杂货（如针、线等）; 概念( notion的复数形式 ); 观念; 突然的念头; 意图
 notitia	10	nәj'tiʃiә	n. (尤指教区的)记录簿
 notly	10	nɒtli	adv. 显着地,醒目地
 notocentrum	10	,nәutәu'sentrәm	背椎体
@@ -4791,7 +4791,7 @@ nougat	9	'nu:gɑ:	n. 牛轧糖, 杏仁蛋白糖
 nougatine	10	,nu:^ә'ti:n	n. 巧克力牛轧糖
 nought	5	nɒ:t	n. 没有, 零, 无
 noughties	10	'nɔtiz	n. 21 世纪头十年（即从 2000 年到 2009 年的十年）
-noughts	10	nɔ:ts	n. 零, 无, 没有( nought的复数形式 )
+noughts	5	nɔ:ts	n. 零, 无, 没有( nought的复数形式 )
 noumeite	10	'nu:miait	(=Noumeaite, nameite)硅镁镍矿
 noumena	10	'nu:mәnә, 'naj-	noumenon 的复数
 noumenal	10	'nauminl	a. 本体的	[医] 本体的, 实体的
@@ -4800,15 +4800,15 @@ noumenon	10	'nauminәn	n. 本体	[医] 本体, 实体
 noun	4	naun	n. 名词
 nounal	10	'naunl	n. 名词
 nounou	10	nu:'nu:	<法> n.<儿>奶妈
-nouns	10	'naʊnz	n. 名词; 名词( noun的复数形式 )
+nouns	4	'naʊnz	n. 名词; 名词( noun的复数形式 )	n. 名词
 nouny	10	'najni	a. <罕>[语]多名词的,使用许多名词的, 具有名词性质的
 noup	10	nu:p	高耸陡峭的岬角
 nour	8		n. (Nour)人名；(阿拉伯)努尔
 nourice	10	'nu:ris	n. <主苏格兰>= nurse
 nourish	5	'nә:riʃ	vt. 滋养, 使健壮, 怀有
-nourished	9	'nʌrɪʃt	a. 滋养的	v. 养育( nourish的过去式和过去分词 ); 喂养; 保持; 增长（情绪等）
-nourishes	10	ˈnʌriʃiz	v. 养育( nourish的第三人称单数 ); 喂养; 保持; 增长（情绪等）
-nourishing	7	'nә:riʃiŋ	a. 有营养的, 滋养多的
+nourished	5	'nʌrɪʃt	a. 滋养的	v. 养育( nourish的过去式和过去分词 ); 喂养; 保持; 增长（情绪等）
+nourishes	5	ˈnʌriʃiz	v. 养育( nourish的第三人称单数 ); 喂养; 保持; 增长（情绪等）
+nourishing	5	'nә:riʃiŋ	a. 有营养的, 滋养多的
 nourishment	6	'nә:riʃmәnt	n. 滋养品, 养料, 营养	[医] 营养, 营养品
 nous	8	naus	n. 精神, 常识	[医] 智力, 理智
 noust	10	najst,nu:st	n. <苏格兰方>船只停泊处(亦作 noost)
@@ -4835,13 +4835,13 @@ novel experience	2		新奇的经历
 novel idea	2		新奇的想法
 novelese	10	,nɔvә'li:z	n. <贬>拙劣小说的写作文体
 novelette	9	.nɒvә'let	n. 中篇小说
-novelettes	10	nɒvə'let	n. 中篇小说
+novelettes	9	nɒvə'let	n. 中篇小说
 novelettish	10	nɒvə'letɪʃ	a. <贬>柔情小说的, 伤感的
 noveling	10	'nɒv(ə)l	n. (长篇)小说；[常用复数][旧用法]=novella
 novelise	10	'nɔvәlaiz	vt.<主英>= novelize
 novelist	4	'nɒvәlist	n. 小说家
 novelistic	8	.nɒvә'listik	a. 小说的
-novelists	10	'nɒvəlɪsts	n. （长篇）小说家( novelist的复数形式 )
+novelists	4	'nɒvəlɪsts	n. （长篇）小说家( novelist的复数形式 )
 novelization	9	,nɔvəlai'zeiʃən	n. novelize（使小说化）的变形
 novelize	10	'nɒvәlaiz	vt. 使小说化, 编成小说
 novell	4	nəu'vel	n. 美国网络产品公司名称
@@ -4849,8 +4849,8 @@ novella	7	nɒ:'velә	n. 短篇故事, 中篇小说
 novelle	10	noˊvєlle	novella的复数形
 novello	9		n. (Novello)人名；(英、意)诺韦洛
 novelly	10	'nɔvәli	adv. 使用新方法, 用新作风
-novels	10	'nɔvәlz	n. 小说（novel的复数）
-novelties	10	ˈnɔvəltiz	n. 新颖( novelty的名词复数 ); 新奇性; 新奇的人[事物]; 新颖小巧而价廉的物品
+novels	2	'nɔvәlz	n. 小说（novel的复数）	n. 小说, 长篇故事	a. 新奇的, 异常的
+novelties	5	ˈnɔvəltiz	n. 新颖( novelty的名词复数 ); 新奇性; 新奇的人[事物]; 新颖小巧而价廉的物品
 novelty	5	'nɒvәlti	n. 新奇, 新鲜, 新奇的事物
 novelwright	10	'nɔvәlrait	[蔑]小说家
 november	2	nәu'vembә	n. 十一月
@@ -4863,7 +4863,7 @@ novennial	10	nәu'veniәl	a. 每九年的
 novercal	10	nәu'vә:kәl	a. 继母的, 似继母的
 novgorod	9	'nɔv^әrɔd	诺夫哥罗德(苏联城市)
 novice	5	'nɒvis	n. 新手, 初学者
-novices	10	ˈnɔvɪsiz	n. 新手( novice的复数形式 ); 初学修士（或修女）; （修会等的）初学生; 尚未赢过大赛的赛马
+novices	5	ˈnɔvɪsiz	n. 新手( novice的复数形式 ); 初学修士（或修女）; （修会等的）初学生; 尚未赢过大赛的赛马
 noviceship	10	'nɔvisʃip	n. 见习期
 noviciate	10	nә'viʃiәt	n. 见习,修道期间, 初学者
 noviembre	10	'nəʊvɪəmbrə	abbr. noviembre (Spanish=November) （西班牙语）十一月
@@ -4907,7 +4907,7 @@ noyer	10	nɔi	n. 【物理学】纳(感觉噪声的单位)
 noz	10	'nɒz	abbr. nozzle 管口，喷嘴
 nozzle	6	'nɒzl	n. 管口, 喷嘴	[化] 喷口
 nozzled	10	'nɒz(ə)l	n. 喷嘴，管嘴；(火箭发动机等的)喷管；烛台插座
-nozzles	10	'nɒzlz	n. 管嘴, 喷嘴( nozzle的复数形式 ); 火嘴
+nozzles	6	'nɒzlz	n. 管嘴, 喷嘴( nozzle的复数形式 ); 火嘴
 nozzling	10	'nɔzliŋ	打尖, 锤头
 ]=])
 B("np", [=[
@@ -4941,7 +4941,7 @@ nth	8	enθ	a. 第n个的；n倍的；[口]最近的
 B("nu", [=[
 nu	7	nju:	n. 希腊字母第13字
 nuance	5	nju:'ɑ:ns	n. 细微差别
-nuanced	7	'nju:ɔnst, 'nu:-';nju:'ɔnst	(色彩、音调、措词、意味、香韵、感情等)有细微差别的
+nuanced	5	'nju:ɔnst, 'nu:-';nju:'ɔnst	(色彩、音调、措词、意味、香韵、感情等)有细微差别的
 nub	7	nʌb	n. 小块, 瘤, 结节, 要点
 nubar	10	'nju:bɑ:	平均裂变中子数
 nubbed	10	nʌb	n. 节，瘤；(煤等的)小块，小片
@@ -4999,11 +4999,11 @@ nuclearization	9	,nju:kliәrai'zeiʃәn; -ri'z-	n. 提供核武器[核动力]
 nuclearize	10	'nju:kliәraiz	vt.为...提供赋予核武器[核动力]
 nucleate	8	'nju:klieit	v. (使)成核	a. 有核的
 nucleated	9	etɪd	v. （使）成核( nucleate的过去式和过去分词 )
-nucleates	10	ˈnjuklieits	v. （使）成核( nucleate的第三人称单数 )
+nucleates	8	ˈnjuklieits	v. （使）成核( nucleate的第三人称单数 )
 nucleating	10	ˈnjuklieitɪŋ	v. （使）成核( nucleate的现在分词 )
 nucleation	8	,nju:kli'eiʃәn	[化] 成核作用
 nucleator	10	nju:kli:'tə	成核剂, 核
-nuclei	8	'nju:kliai	pl. 核心, 核子, 原子核	[医] 核
+nuclei	4	'nju:kliai	pl. 核心, 核子, 原子核	[医] 核
 nucleic	8	nju:'kli:ik	a. 核的
 nucleid	10	'nju:kliid	原子核类
 nucleiform	10	'nju:kli,fɔ:m	似核形的
@@ -5036,7 +5036,7 @@ nucleon	8	'nju:kliɒn	n. 核子	[化] 核子
 nucleonema	10	,nju:kliәu'ni:mә	核丝
 nucleonic	10	,nju:kli'ɔnik	核子的, 核物理的
 nucleonics	10	.nju:kli'ɒniks	n. 核子学	[医] 核子学
-nucleons	10	'njuːklɪɒn	n. [高能] 核子
+nucleons	8	'njuːklɪɒn	n. [高能] 核子
 nucleophilic	10	,nju:kliəu'filik	a. 亲核的；亲质子的
 nucleophilically	10	,nju:kliəu'filikli	adv. nucleophilic（亲核的）的变形
 nucleophilicity	10	,nju:kliәfi'lisiti	亲核性
@@ -5062,18 +5062,18 @@ nucula	10	n'ju:kjʊlə	小坚果
 nuculanium	10	njukju'leinjәm	(=nuculane)多核浆果, 肉浆果
 nudation	10	nju:'deɪʃn	裸地
 nude	5	nju:d	a. 裸的, 肉色的, 无装饰的	n. 裸体画, 裸体
-nudes	10	n'ju:dz	n. （绘画、照片或雕塑）裸体( nude的复数形式 )
+nudes	5	n'ju:dz	n. （绘画、照片或雕塑）裸体( nude的复数形式 )
 nudey	10	'nju:di	n. 裸体黄色影片, 裸体照片, 裸体表演
 nudge	5	nʌdʒ	n. 用肘轻推, 推动, 讨厌家伙
 nudge at	5		用肘轻推,靠近,接近
 nudge outline	5		轻推轮廓
-nudged	10	nʌdʒd	v. （朝某方向）轻推( nudge的过去式和过去分词 ); （使）达到; （暗指与性有关的事）搂搂抱抱
-nudges	10	nʌdʒz	n. 用肘轻推( nudge的名词复数 ); 讨厌的人; （暗指与性行为有关的事）眉来眼去
-nudging	10	'nʌdʒɪŋ	v. （朝某方向）轻推( nudge的现在分词 ); （使）达到; （暗指与性有关的事）搂搂抱抱
+nudged	5	nʌdʒd	v. （朝某方向）轻推( nudge的过去式和过去分词 ); （使）达到; （暗指与性有关的事）搂搂抱抱
+nudges	5	nʌdʒz	n. 用肘轻推( nudge的名词复数 ); 讨厌的人; （暗指与性行为有关的事）眉来眼去
+nudging	5	'nʌdʒɪŋ	v. （朝某方向）轻推( nudge的现在分词 ); （使）达到; （暗指与性有关的事）搂搂抱抱
 nudie	10	'nju:di	n. 裸体电影
 nudism	10	'nju:dizm	n. 裸体主义	[医] 裸体主义
 nudist	8	'nju:dist	n. 裸体主义者
-nudists	10	'nju:dist	a. 裸体主义的；裸体主义者的	n. 裸体主义者
+nudists	8	'nju:dist	a. 裸体主义的；裸体主义者的	n. 裸体主义者
 nuditas	10	'nju:ditәs	裸露
 nudity	6	'nju:diti	n. 裸露, 裸露物, 裸体像
 nudnik	10	'nudnik	n. 无聊的人
@@ -5089,28 +5089,28 @@ nugatory	9	'nju:gәtәri	a. 无价值的, 无用的, 无效的, 琐碎的
 nugent	9		n. (Nugent)人名；(英)纽金特
 nuggar	10	'nʌ^ә	n. (尼罗河上载货或运兵的)大驳船
 nugget	6	'nʌgit	n. 金块, 贵金属块, 小块	[化] 熔核
-nuggets	10	ˈnʌgɪts	n. （天然）块金, 块( nugget的复数形式 )
+nuggets	6	ˈnʌgɪts	n. （天然）块金, 块( nugget的复数形式 )
 nuisance	4	'nju:sns	n. 讨厌的东西, 讨厌的人, 损害	[医] 损害, 讨厌
-nuisances	10	ˈnju:sənsiz	n. 讨厌的东西[人, 行为] 麻烦事( nuisance的复数形式 ); 非法妨害, 滋扰行为
+nuisances	4	ˈnju:sənsiz	n. 讨厌的东西[人, 行为] 麻烦事( nuisance的复数形式 ); 非法妨害, 滋扰行为
 nuit	9		n. 努特（埃及神话中的天空之神）
 nuj	9		abbr. （英）全国记者协会（National Union of Journalists）
 nujol	10	'nju:dʒɔl	医药用润滑油
 nuke	7	nju:k	n. 核武器, 核电厂, 原子核	vt. 以核武器攻击, 把...打垮	a. 核武器的
-nuked	10	nju:kt	v. 以核武器攻击, , 以核武器摧毁( nuke的过去式和过去分词 )
-nukes	10	nju:ks	abbr. nuclear explosives 核爆炸; nuclear power plants 核能发电站	n. 核武器, 核能发电厂, 核潜艇( nuke的名词复数 )
-nuking	10	nju:kɪŋ	v. 以核武器攻击, , 以核武器摧毁( nuke的现在分词 )
+nuked	7	nju:kt	v. 以核武器攻击, , 以核武器摧毁( nuke的过去式和过去分词 )
+nukes	7	nju:ks	abbr. nuclear explosives 核爆炸; nuclear power plants 核能发电站	n. 核武器, 核能发电厂, 核潜艇( nuke的名词复数 )
+nuking	7	nju:kɪŋ	v. 以核武器攻击, , 以核武器摧毁( nuke的现在分词 )
 null	6	nʌl	a. 无效力的, 无效的, 无价值的	n. 零, 空, 零位	[计] 空
 null-space	10	'nʌlspeis	n. [数学]零空间
 nullah	10	'nʌlә	n. 流水, 水路, 峡谷
-nulled	10	nʌl	a. 无效的, 无价值的；等于零的	n. 零, [数] 空
+nulled	6	nʌl	a. 无效的, 无价值的；等于零的	n. 零, [数] 空
 nullification	8	.nʌlifi'keiʃәn	n. 无效, 废弃, 取消	[法] 无效, 废弃, 取消
 nullificationist	10	,nʌlifi'keiʃәnist	n. (美国)主张(或赞同)州有权拒绝执行联邦法令者
 nullifidian	10	,nʌli'fidiәn	n. 无宗教信仰的人
-nullified	10	ˈnʌləˌfaɪd	v. 使抵消( nullify的过去式和过去分词 ); 使无效
+nullified	7	ˈnʌləˌfaɪd	v. 使抵消( nullify的过去式和过去分词 ); 使无效
 nullifier	10	'nʌlifaiә	n. 使无效者, 取消者
-nullifies	10	ˈnʌləˌfaɪz	v. 使抵消( nullify的第三人称单数 ); 使无效
+nullifies	7	ˈnʌləˌfaɪz	v. 使抵消( nullify的第三人称单数 ); 使无效
 nullify	7	'nʌlifai	vt. 使无效, 废弃, 取消	[化] 使等于零; 作废
-nullifying	10	ˈnʌləˌfaɪŋ	v. 使抵消( nullify的现在分词 ); 使无效
+nullifying	7	ˈnʌləˌfaɪŋ	v. 使抵消( nullify的现在分词 ); 使无效
 nullihaploid	10	'nʌlihæplɔid	缺数单倍体
 nullipara	10	nʌ'lipәrә	n. 从未生育过的人, 未产妇
 nulliparity	10	,nʌli'pærәti	n. (=nullipara)从未生育过的人, 未产妇
@@ -5123,7 +5123,7 @@ nullo	10	'nʌlәu	n. 不拿墩(五百分扑克牌戏中的一种叫牌法), 零
 nully	10	'nʌli	n. <苏格兰俚>傻瓜,笨蛋
 num	7		abbr. 号码（number）；数字（numeral）
 numb	5	nʌm	a. 麻木的, 失去知觉的	vt. 使麻木, 使昏迷, 使失去知觉
-numbed	9	nʌmd	v. 使麻木, 使麻痹( numb的过去式和过去分词 )
+numbed	5	nʌmd	v. 使麻木, 使麻痹( numb的过去式和过去分词 )
 number	1	'nʌmbә	n. 数, 数字, 数目, 号码	vt. 数, 计算, 共计	vi. 计算, 报数	[计] 数字
 number off	1		报数
 number one	1		自己, 自己的利益, 头号, 头等
@@ -5135,19 +5135,19 @@ number-cruncher	10	'nʌmbərkr'ʌntʃər	n. <非正>精算师, 统计员； 数�
 number-crunching	10	'nʌmbərkr'ʌntʃɪŋ	n. <非正>（用计算机进行的）特大数量的数字计算
 number-plate	10	'nʌmbərpl'eɪt	n. 车辆牌照, 汽车号牌
 numberable	10	'nʌmbəreɪbl	可（计）数的
-numbered	6	'nʌmbәd	a. 计数的, 编号的
-numbering	7	'nʌmbәriŋ	n. 编号方式	[计] 编号方式
+numbered	1	'nʌmbәd	a. 计数的, 编号的
+numbering	1	'nʌmbәriŋ	n. 编号方式	[计] 编号方式
 numberless	8	'nʌmbәlis	a. 无数的, 无号数的	[机] 无数的, 数不清的
-numbers	10	'nʌmbәz	n. 数字（number的复数）；算术
+numbers	1	'nʌmbәz	n. 数字（number的复数）；算术	n. 数, 数字, 数目, 号码	vt. 数, 计算, 共计	vi. 计算, 报数
 numbfish	10	'nʌmfiʃ	n. 电鳐
 numbhead	10	'nʌmhed	n. <美口>=numskull
-numbing	8	'nʌmiŋ	a. 使失去感觉的；使麻木的
+numbing	5	'nʌmiŋ	a. 使失去感觉的；使麻木的
 numbingly	10	'nʌmɪŋlɪ	adv. 使麻木地, 使失去感觉地
 numbles	10	'nʌmblz	[复]n.<古>(尤指鹿等供食用的动物的)内脏,下水
 numbless	10	'nʌmb(ə)lz	n. [复数] [古语](尤指鹿等的)内脏, 下水
 numbly	8	'nʌmli	adv. 失去知觉, 麻木
 numbness	7	'nʌmnis	n. 麻木, 麻痹	[医] 麻木
-numbs	10	nʌmz	v. 使麻木, 使麻痹( numb的第三人称单数 )
+numbs	5	nʌmz	v. 使麻木, 使麻痹( numb的第三人称单数 )
 numbskull	9	'nʌmskʌl	n. (=numskull)笨蛋, 傻瓜
 numdah	10	'nʌmdɑ:	毡子鞍垫
 numen	10	'nju:mәn	n. 神, 天才, 守护神
@@ -5157,9 +5157,9 @@ numeracy	7	'njumәrәsi	n. 识数,计算能力
 numeral	7	'nju:mәrәl	n. 数字, 数	a. 数字的, 表示数字的	[计] 数字
 numerary	10	'nju:mәrәri	a. 数目的
 numerate	9	'nju:mәreit	vt. 算出来, 列举, 读出
-numerated	10	ˈnu:məˌreɪtid	v. 识数的, 有计算能力的( numerate的过去式和过去分词 )
-numerates	10	ˈnu:məˌreɪts	n. 识数的, 有计算能力的( numerate的名词复数 )	v. 识数的, 有计算能力的( numerate的第三人称单数 )
-numerating	10	ˈnu:məˌreɪtɪŋ	v. 识数的, 有计算能力的( numerate的现在分词 )
+numerated	9	ˈnu:məˌreɪtid	v. 识数的, 有计算能力的( numerate的过去式和过去分词 )
+numerates	9	ˈnu:məˌreɪts	n. 识数的, 有计算能力的( numerate的名词复数 )	v. 识数的, 有计算能力的( numerate的第三人称单数 )
+numerating	9	ˈnu:məˌreɪtɪŋ	v. 识数的, 有计算能力的( numerate的现在分词 )
 numeration	9	.nju:mә'reiʃәn	n. 计算, 命数法, 数字的读法
 numerative	10	'nju:mərətiv	a. numeration的变形
 numerator	8	'nju:mәreitә	n. 分子, 计算者, 计算的东西
@@ -5208,10 +5208,10 @@ nuneaton	9		n. 纽尼顿（英国城市）
 nunhood	10	'nʌnhjd	n. 修女的身分[职务责任]
 nunn	8		n. (Nunn)人名；(英)纳恩；(匈)努恩
 nunnation	10	nʌ'neiʃәn	n. 名词词尾变化
-nunneries	10	'nʌn(ə)rɪ	n. 尼姑庵；女修道院	n. (Nunnery)人名；(英)农纳里
+nunneries	7	'nʌn(ə)rɪ	n. 尼姑庵；女修道院	n. (Nunnery)人名；(英)农纳里
 nunnery	7	'nʌnәri	n. 女修道院, 尼姑庵
 nunome	10	'nju:nәum	在绘画或陶瓷上摹拟纺织物纹路的花纹
-nuns	10	nʌnz	n. （通常指基督教的）修女, （佛教的）尼姑( nun的复数形式 )
+nuns	4	nʌnz	n. （通常指基督教的）修女, （佛教的）尼姑( nun的复数形式 )
 nunu	10	'nu:nu:	n. 努努（埃及神话中的海洋之神）
 nupe	7	'nu:pei	abbr.National Union of Public Employees(英国)全国公务员联合会
 nupharidine	10	nju:fә'ridi:n	萍蓬汀
@@ -5233,15 +5233,15 @@ nurse a fire	2		烤火, 看着火
 nurse shark	4	nə:s ʃɑ:k	沙锥齿鲨
 nurse's aide	3		(医院中的)护士助理
 nurse-maid	10	'nɜːsmeɪd	n. 育婴女佣
-nursed	10	nə:st	v. 护理( nurse的过去式和过去分词 ); 照料; 喂; 吃奶
+nursed	2	nə:st	v. 护理( nurse的过去式和过去分词 ); 照料; 喂; 吃奶
 nursegirl	10	maid	年轻保姆
 nursehound	10	'nə:shaund	n. 【鱼类】猫鲨
 nursekeeper	10	'n\\\\:s,ki:pә(r)	n. <古>护士
 nurseling	10	'nә:sliŋ	n. (=nursling)奶妈养育的婴幼儿, 养子
 nursemaid	8	'nә:smeid	n. 保姆
-nursemaids	10	'nɜːsmeɪd	n. 育婴女佣
+nursemaids	8	'nɜːsmeɪd	n. 育婴女佣
 nurser	10	'nә:sә	n. 奶瓶
-nurseries	10	ˈnə:səriz	n. 婴儿室( nursery的名词复数 ); 苗圃; （供游戏的）儿童室
+nurseries	3	ˈnə:səriz	n. 婴儿室( nursery的名词复数 ); 苗圃; （供游戏的）儿童室
 nursery	3	'nә:sәri	n. 托儿所, 苗圃, 温床	[医] 婴儿室, 托儿所
 nursery nurse	3	ˈnə:səri nə:s	n. 保育员
 nursery school	3		幼儿园
@@ -5249,19 +5249,19 @@ nursery-maid	10	'nɜːsərɪmeɪd	n. 保姆
 nurserygirl	10	'n\\\\:sәri^\\\\:l	n. 保姆
 nurserymaid	10	'n\\\\:sәrimeid	n. 保姆
 nurseryman	8	'n\\\\:sәrimәn	n. 苗木培养工
-nursing	4	'nә:siŋ	n. 看护, 养育	[医] 护理[法], 喂乳[法]
-nursing care	4	ˈnɜ:sɪŋ kɛə	护理
-nursing home	4		私人疗养院
-nursing officer	4		护士长
-nursing school	4		护理学院
+nursing	2	'nә:siŋ	n. 看护, 养育	[医] 护理[法], 喂乳[法]
+nursing care	2	ˈnɜ:sɪŋ kɛə	护理
+nursing home	2		私人疗养院
+nursing officer	2		护士长
+nursing school	2		护理学院
 nursling	10	'nә:sliŋ	n. 婴儿, 被精心培育的东西或人	[医] 乳婴, 婴儿
 nurturance	8	'nә:tʃәrәns	n. 养育, 养成, 培育
 nurturant	9	'nətʃərənt	a. 抚育的；抚养的
 nurture	4	'nә:tʃә	n. 养育, 营养物, 培育	vt. 养育, 供给营养物, 教养
-nurtured	10	ˈnə:tʃəd	v. 养育( nurture的过去式和过去分词 ); 培育; 滋长; 助长
+nurtured	4	ˈnə:tʃəd	v. 养育( nurture的过去式和过去分词 ); 培育; 滋长; 助长
 nurturer	8	'nɜ:tʃərə	养育者, 营养物
-nurtures	10	ˈnə:tʃəz	n. 教养, 培育( nurture的名词复数 )	v. 养育( nurture的第三人称单数 ); 培育; 滋长; 助长
-nurturing	6	ˈnə:tʃərɪŋ	v. 养育( nurture的现在分词 ); 培育; 滋长; 助长
+nurtures	4	ˈnə:tʃəz	n. 教养, 培育( nurture的名词复数 )	v. 养育( nurture的第三人称单数 ); 培育; 滋长; 助长
+nurturing	4	ˈnə:tʃərɪŋ	v. 养育( nurture的现在分词 ); 培育; 滋长; 助长
 nut	3	nʌt	n. 坚果, 核心, 螺帽	[计] Novell NetWare服务器实用程序
 nut and bolt	4	nʌt ænd bəult	螺母及螺栓
 nut butter	3		果仁奶油
@@ -5283,7 +5283,7 @@ nutbrown	10	'nʌt'braun	a. 深棕色的
 nutburger	10	'nʌt,b\\\\:^ә(r)	n. (常夹在两片烘饼间食用的)碎果仁馅饼, 坚果牛肉饼
 nutcake	10	nʌt'keɪk	油煎圈饼
 nutcase	8		n. 疯子
-nutcases	10	'nʌtkeis	n. 疯子
+nutcases	8	'nʌtkeis	n. 疯子
 nutcracker	8	'nʌt.krækә	n. 轧碎坚果的钳子, 星鸦
 nutgall	10	'nʌtgɒ:l	n. 核果瘤	[化] ┢子; 五倍子
 nuthatch	9	'nʌthætʃ	n. [鸟]五子雀
@@ -5300,7 +5300,7 @@ nutraceutical	9	ˌnju:trəˈsu:tɪkl	n. 营养食品, 保健食品
 nutria	8	'nju:triә	n. 海狸鼠, 海狸鼠毛皮
 nutrient	4	'nju:triәnt	a. 营养的, 滋养的	n. 营养物, 滋养物
 nutrient-dense	10	ˈnju:triənt dens	高密度营养
-nutrients	10	'nju:trɪənts	n. （食品或化学品）营养物, 营养品( nutrient的复数形式 )
+nutrients	4	'nju:trɪənts	n. （食品或化学品）营养物, 营养品( nutrient的复数形式 )
 nutrilit	10	'nju:trilit	生长因子, 营养因子
 nutrilite	10	'nju:tri,lait	n. 营养物
 nutriment	8	'nju:trimәnt	n. 营养物, 食物, 营养素
@@ -5316,25 +5316,25 @@ nutritiously	9		adv. 有营养成份地；营养丰富地
 nutritiousness	10	nju(ː)ˊtriʃәsnis	n. 有营养成份
 nutritive	9	'nju:tritiv	a. 有营养的, 滋养的, 与营养有关的	n. 富有营养的食物
 nutrose	10	'nju:trәus	钠酪蛋白
-nuts	6	nʌts	a. 狂热的, 发狂的, 疯的	interj. 呸, 胡说
+nuts	3	nʌts	a. 狂热的, 发狂的, 疯的	interj. 呸, 胡说
 nuts-and-bolts	10	'nʌtsənd'bəults	a. 有关具体细节的; 具体的
 nutshell	7	'nʌtʃel	n. 坚果壳, 极小的东西
 nutso	10	'nʌtsәj	a. <口>痴狂的,发疯的,发狂的
 nutsy	10	'nʌtsi	a. <口>痴狂的,发疯的,发狂的
 nuttall	8		n. (Nuttall)人名；(英)纳托尔	纳托尔
-nutted	10	'nʌtid	a. 用螺帽固定的
+nutted	3	'nʌtid	a. 用螺帽固定的
 nutter	8	'nʌtә	n. 疯子；拾坚果的人
-nutters	10	ˈnʌtəz	n. 拾坚果的人, 疯狂的人( nutter的复数形式 )
+nutters	8	ˈnʌtəz	n. 拾坚果的人, 疯狂的人( nutter的复数形式 )
 nuttier	9		nutty（多坚果的, 产坚果的）的比较级形式
 nuttily	10	'nʌtɪlɪ	adv. 坚果般地, 疯狂地
 nuttiness	9	'nʌtɪnəs	n. 疯狂, 潇洒
-nutting	9	'nʌtiŋ	采拾坚果
+nutting	3	'nʌtiŋ	采拾坚果
 nutty	6	'nʌti	a. 产坚果的
 nux	10	nʌks	[美俚]茶
 nuzzle	7	'nʌzl	v. 将鼻插入, 用鼻掘, 蜷卧
-nuzzled	10	ˈnʌzəld	v. （用鼻）掘( nuzzle的过去式和过去分词 ); 擦; 依偎; （用头或脸）紧挨
-nuzzles	10	ˈnʌzəlz	v. （用鼻）掘( nuzzle的第三人称单数 ); 擦; 依偎; （用头或脸）紧挨
-nuzzling	10	ˈnʌzəlɪŋ	v. （用鼻）掘( nuzzle的现在分词 ); 擦; 依偎; （用头或脸）紧挨
+nuzzled	7	ˈnʌzəld	v. （用鼻）掘( nuzzle的过去式和过去分词 ); 擦; 依偎; （用头或脸）紧挨
+nuzzles	7	ˈnʌzəlz	v. （用鼻）掘( nuzzle的第三人称单数 ); 擦; 依偎; （用头或脸）紧挨
+nuzzling	7	ˈnʌzəlɪŋ	v. （用鼻）掘( nuzzle的现在分词 ); 擦; 依偎; （用头或脸）紧挨
 ]=])
 B("nv", [=[
 nv	8		[电] 十亿分之一伏
@@ -5384,7 +5384,7 @@ nympholept	10	'nimfәlept	n. 处于狂乱状态的人, 狂热者
 nympholeptic	10	nimfə'leptik	a. nympholepsy的变形
 nymphomania	10	.nimfәu'meiniә	n. 慕男狂	[医] 慕男狂
 nymphomaniac	9	-'meiniæk	n. 性欲强烈的女人
-nymphomaniacs	10	,nimfəu'meiniæk	n. 女色情狂；花痴	a. 女子淫狂的
+nymphomaniacs	9	,nimfəu'meiniæk	n. 女色情狂；花痴	a. 女子淫狂的
 nymphoncus	10	nim'fɔŋkәs	小阴唇肿
 nymphos	10	ˈnimfəuz	n. （女子）慕男狂( nympho的复数形式 )
 nyphimycin	10	nifi'maisin	尼菲霉素

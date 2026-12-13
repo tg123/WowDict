@@ -28,11 +28,11 @@ labara	10	'læbərə	n. 罗马帝国后期的军旗[皇旗]( labarum的名词复
 labarum	10	'læbәrәm	n. 罗马帝国后期的军旗[皇旗]
 labefaction	10	.læbi'fækʃәn	n. 动摇, 衰弱, 崩溃
 label	3	'leibl	n. 标签, 称号, 商标, 标志	vt. 贴标签于, 标注	[计] 标志; 标注; DOS外部命令:用于建立改变或删除磁盘卷标号
-labeled	6		a. 有标签的；示踪的
+labeled	3		a. 有标签的；示踪的
 labeling	7		[经] 贴标签
 labellar	10	'læbilә	唇瓣的
-labelled	7		a. 贴上标签的
-labelling	5		[计] 标号的, 标明, 标记	[医] 贴标签, 标记
+labelled	3		a. 贴上标签的
+labelling	3		[计] 标号的, 标明, 标记	[医] 贴标签, 标记
 labellum	10	lә'belәm	n. 唇瓣	[医] 唇瓣
 labellums	10	lə'beləm	n. （兰花的）[植][昆] 唇瓣
 labelmate	10	læ'belmeɪt	n. 同属一唱片公司的艺人; a singer or musician who records for the same com
@@ -89,18 +89,18 @@ labor with child	2		分娩,生孩子
 labor-intensive	10	'læbərɪnt'ensɪv	a. 劳动密集型的
 laboratorial	10	,læbәrә'tɔ:riәl	a. 实验的, 实验室的
 laboratorian	10	,læbәrә'tɔ:riәn	n. 实验室工作人员	a. =laboratorial
-laboratories	10	ləˈbɔrətəriz	n. 实验室( laboratory的名词复数 )
+laboratories	3	ləˈbɔrətəriz	n. 实验室( laboratory的名词复数 )
 laboratory	3	'læbrәtәri	n. 实验室, 研究室, 化工厂	[医] 实验室, 检验室, 化验室
 laboratory bench	3	ləˈbɔrətəri bentʃ	实验工作台
 labored	7	'leibәd	a. 吃力的, 缓慢的, 不自然的, 矫揉造作的
 laborer	4	'leibәrә	n. 体力劳动者, 辅助工	[机] 劳动者
-laborers	10	'læbɔ:ərz	n. 体力劳动者, 工人( laborer的复数形式 ); （熟练工人的）辅助工
+laborers	4	'læbɔ:ərz	n. 体力劳动者, 工人( laborer的复数形式 ); （熟练工人的）辅助工
 laboring	8	'leibәriŋ	a. 劳动的
 laborious	6	lә'bɒ:riәs	a. 艰苦的, 费劲的, 勤劳的
 laboriously	7		adv. 辛苦地；费力地；不流畅地
 laboriousness	10	lәˊbɒːriәsnis	n. 辛苦
 laborless	10	'leɪbəlɪs	a. labor的变形；不费劲的, 不花力气的
-labors	10	ˈleibəz	v. 努力争取(for)( labor的第三人称单数 ); 苦干; 详细分析; （指引擎）缓慢而困难地运转
+labors	2	ˈleibəz	v. 努力争取(for)( labor的第三人称单数 ); 苦干; 详细分析; （指引擎）缓慢而困难地运转
 laborsaving	10	'leibә.seiviŋ	a. 节省劳力的, 省力气的
 laborsome	10	'leibәsәm	a. 费力的, 吃力的
 labour	1	'leibә	n. 劳动, 努力, 工作, 劳工, 分娩	vi. 劳动, 努力, 苦干	vt. 详细分析, 使厌烦
@@ -110,14 +110,14 @@ labour market	1		劳动力市场	[经] 劳动力市场
 labour under	1		为...苦恼
 labour-intensive	10	ˈleibə inˈtensiv	a. 劳动密集型的; 劳力密集
 labour-saving	10	ˈleibə ˈseiviŋ	n. 节省劳动力
-laboured	8	'leibәd	a. 吃力的, 缓慢的, 不自然的, 矫揉造作的
+laboured	1	'leibәd	a. 吃力的, 缓慢的, 不自然的, 矫揉造作的
 labourer	4	'leibәrә	n. 劳动者, 干体力工作的工人, 劳工	[机] 劳动者
-labourers	10	ˈleɪbrəz	n. （尤指户外的）体力劳动者, 劳工, 工人( labourer的复数形式 )
-labouring	7	'leibәriŋ	n. 劳动, 操劳
+labourers	4	ˈleɪbrəz	n. （尤指户外的）体力劳动者, 劳工, 工人( labourer的复数形式 )
+labouring	1	'leibәriŋ	n. 劳动, 操劳
 labourism	8	'leibərizəm	n. 工党(尤指英国工党)的政策, 工党原则, 工党宗旨；[l-]工党
 labourist	10	'leibərist	n. (尤指英国)工党党员(＝Labourite)；(英国)工党追随者
 labourite	10	'leibәrait	n. 英国劳工工党党员[支持者]
-labours	10	ˈleibəz	n. 劳动( labour的名词复数 ); 劳工; 分娩; 任务
+labours	1	ˈleibəz	n. 劳动( labour的名词复数 ); 劳工; 分娩; 任务
 laboursaving	10	'leibәseiviŋ	a. 省劳力的
 laboursome	10	'leibәsәm	a. 费力的, 吃力的
 labra	10	'leibrә, 'læbrә	n. (labrum的复数)外唇, 唇状边缘
@@ -131,19 +131,19 @@ labrobite	10	'leibrә,bait	钙长石
 labrocyte	10	'læbrә,sait	肥大细胞
 labrum	9	'leibrәm	n. 上唇	[医] 唇, 缘, 上唇(昆虫)
 labrums	10	'leɪbrəm	n. [无脊椎] 上唇
-labs	10	læbs	n. 实验室
+labs	3	læbs	n. 实验室
 labuntsovite	10	,lɑ:bu:n'tsɔ:vait	硅钛钾钡矿
 labunzovite	10	,lɑ:bu:n'zɔ:vait	水硅铌钛矿
 laburnine	10	lә'bә:ni:n	毒豆碱
 laburnum	8	lә'bә:nәm	n. 金链花
-laburnums	10	ləˈbə:nəmz	n. 金链花( laburnum的复数形式 )
+laburnums	8	ləˈbə:nəmz	n. 金链花( laburnum的复数形式 )	n. 金链花
 labyrinth	6	'læbәrinθ	n. 迷宫, 难解事物, 迷路	[化] 迷宫; 曲径
 labyrinthian	10	'læbәrinθiәn	a. 迷宫的, 难解的, 曲折的
 labyrinthic	10	,læbә'rinθik	a. 迷宫的, 迷宫似的, 错综复杂的, 费解的, 曲折的
 labyrinthical	10	,læbə'rinθik;-kəl	a. ＝labyrinthine
 labyrinthine	7	,læbә'rinθain, -θin	[医] 迷路的
 labyrinthodont	10	,læbә'rinθәdɔnt	n. & adj.[古生]迷齿亚纲动物(的)
-labyrinths	10	ˈlæbəˌrɪnθs	n. 迷宫( labyrinth的复数形式 ); （文字, 建筑）错综复杂的
+labyrinths	6	ˈlæbəˌrɪnθs	n. 迷宫( labyrinth的复数形式 ); （文字, 建筑）错综复杂的
 lac	8	læk	n. 紫胶, 十万, 许多	[医] 虫胶, 虫漆, 乳
 lacan	8		拉康
 lacca	10	'lækә	虫漆, 虫胶, 虫脂
@@ -161,7 +161,7 @@ lace-curtain	10	'leis'k\\\\:tәn	a. 模仿中产阶级的
 lace-up	10	leis ʌp	a. 系带的	n. 系带靴（或鞋）
 lace-ups	10	'leɪs'ʌps	n. 系带鞋；绑带鞋
 lacebark	10	'leis,bɑ:k	花树皮
-laced	9	leist	a. 用带子束紧了的, 饰有花边的
+laced	4	leist	a. 用带子束紧了的, 饰有花边的
 laceless	10	'leislis	a. 无花边的, 无带子的
 lacelike	10	'leislaik	a. 带子般的, 花边状的
 lacemaking	10	'leis,meikiŋ	n. 饰带(或花边)制造(术), 鞋带制造(术)
@@ -170,10 +170,10 @@ lacerable	10	'læsәrәbl	a. 撕得碎的	[医] 可撕裂的
 lacerant	10	'læsәrәnt	a. 令人痛苦的,折磨人的
 lacerate	8	'læsәreit	vt. 划破, 割破, 使痛心, 撕碎	a. 撕碎的, 受折磨的
 lacerated	8	'læsәreitid	a. 撕裂的, 割碎的,受伤的
-lacerates	10	ˈlæsəˌreɪts	v. 撕伤, 刮伤( lacerate的第三人称单数 ); 伤害（感情等）
-lacerating	10	ˈlæsəˌreɪtɪŋ	v. 撕伤, 刮伤( lacerate的现在分词 ); 伤害（感情等）
+lacerates	8	ˈlæsəˌreɪts	v. 撕伤, 刮伤( lacerate的第三人称单数 ); 伤害（感情等）
+lacerating	8	ˈlæsəˌreɪtɪŋ	v. 撕伤, 刮伤( lacerate的现在分词 ); 伤害（感情等）
 laceration	7	.læsә'reiʃәn	n. 划破, 割破, 裂伤撕碎	[医] 撕裂, 裂伤
-lacerations	10	læsə'reɪʃnz	n. 撕裂( laceration的复数形式 ); 割破; 裂痕; 苦恼
+lacerations	7	læsə'reɪʃnz	n. 撕裂( laceration的复数形式 ); 割破; 裂痕; 苦恼
 lacerative	10	'læsәreitiv	a. 有伤害或撕裂力的, 割碎的
 lacerna	10	lә's\\\\:nә, lɑ:'keәnә	n. (古罗马)短披风
 lacertid	10	lә'sә:tid	蜥蜴
@@ -198,7 +198,7 @@ lacier	10	ˈleisiə	a. 花边的( lacy的比较级 )
 lacily	10	'leisili	adv. 有穗边地
 lacinella	10	,leisi'nelә	内颚侧片
 laciness	10	'leisinis	n. 花边,有花边,有边,花边壮
-lacing	9	'leisiŋ	[计] 全穿孔
+lacing	4	'leisiŋ	[计] 全穿孔
 lacinia	10	lә'siniә	(胸)叉丝
 laciniate	10	lә'sinieit	a. 有穗边的
 laciniated	10	lə'sɪnɪeɪtɪd	a. 有边的；穗状的；成锯齿状的
@@ -218,15 +218,15 @@ lack-in-office	10	'lækin'ɔfis	n. 求官职的人
 lackadaisical	8	.lækә'deizikәl	a. 懒洋洋的, 愁闷的, 伤感的
 lackadaisically	10	lækə'deɪzɪklɪ	adv. 无精打采地, 不决断地, 不热心地
 lackaday	10	'lækәdei	interj. 悲哉, 哀哉
-lacked	10	lækt	v. 缺乏, 缺少( lack的过去式和过去分词 )
+lacked	2	lækt	v. 缺乏, 缺少( lack的过去式和过去分词 )
 lackey	8	'læki	n. 仆人, 侍从, 马屁精	vt. 服侍, 侍候, 奉承
 lackeyed	10	'lækɪ	n. 男仆；侍从；马屁精	vt. 侍候, 服侍；奉承	n. (Lackey)人名；(英)拉基
 lackeying	10	'lækɪ	n. 男仆；侍从；马屁精	vt. 侍候, 服侍；奉承	n. (Lackey)人名；(英)拉基
-lackeys	10	ˈlæki:z	n. 听差( lackey的名词复数 ); 男仆（通常穿制服）; 卑躬屈膝的人; 被待为奴仆的人
-lacking	9	'lækiŋ	a. 缺乏的, 不足的
+lackeys	8	ˈlæki:z	n. 听差( lackey的名词复数 ); 男仆（通常穿制服）; 卑躬屈膝的人; 被待为奴仆的人
+lacking	2	'lækiŋ	a. 缺乏的, 不足的
 lackluster	7		a. 没有光泽的, 无生气的, 平凡的	n. 无光泽, 无生气, 暗淡
 lacklustre	7	'læklʌstә	a. 无光泽的, 无生气的	n. 无光泽, 无生气
-lacks	10	læks	n. 缺乏, 不足, 没有( lack的名词复数 )	v. 缺乏, 缺少( lack的第三人称单数 )
+lacks	2	læks	n. 缺乏, 不足, 没有( lack的名词复数 )	v. 缺乏, 缺少( lack的第三人称单数 )
 lackwit	10	'lækwit	n. 笨蛋,傻瓜
 lacmosol	10	læk'mәusɔl	石蕊萃
 lacmus	10	'lækmәs	(=litmus)石蕊
@@ -238,10 +238,10 @@ laconicum	10	lә'kɔnikәm	n. 蒸汽浴室
 laconism	10	'lækәnizәm	n. 简洁, 简洁的语句/表达方式
 lacovo	10	lә'kәuvә	乐口福(麦乳精)(用乳粉、蛋粉、奶油、砂糖、麦精、可可等配制而成的一种速溶调制乳粉)
 lacquer	7	'lækә	n. 瓷漆, 漆, 漆器	vt. 涂漆
-lacquered	8	ˈlækəd	v. 涂漆于( lacquer的过去式和过去分词 )
+lacquered	7	ˈlækəd	v. 涂漆于( lacquer的过去式和过去分词 )
 lacquerer	10	'lækәrә	n. 漆匠	[机] 漆匠
-lacquering	10	'lækәriŋ	n. 上漆, 漆涂层	[机] 上漆, 漆涂层
-lacquers	10	ˈlækəz	n. 漆( lacquer的名词复数 ); （固定发型的）发蜡, 定型剂
+lacquering	7	'lækәriŋ	n. 上漆, 漆涂层	[机] 上漆, 漆涂层
+lacquers	7	ˈlækəz	n. 漆( lacquer的名词复数 ); （固定发型的）发蜡, 定型剂
 lacquerware	10	'lækәweә	n. [总称]漆器
 lacquerwork	10	'lækәw\\\\:k	n. 漆器, 漆器制作
 lacquey	10	'læki	n. (=lackey)仆从, 侍从,走狗,谄媚者
@@ -278,8 +278,8 @@ lactary	10	'læktәri	a. 奶的, 奶似的	n. 牛奶房
 lactase	9	'lækteis	n. 乳糖酶	[化] 乳糖酶
 lactasidase	10	,læktә'saideis	乳糖酸化酶
 lactate	8	'lækteit	vi. 分泌乳汁, 授乳	n. 乳酸盐
-lactated	10	ˈlækˌteɪtid	v. （指哺乳动物）分泌乳汁( lactate的过去式和过去分词 )
-lactating	9	ˈlækˌteɪtɪŋ	v. （指哺乳动物）分泌乳汁( lactate的现在分词 )
+lactated	8	ˈlækˌteɪtid	v. （指哺乳动物）分泌乳汁( lactate的过去式和过去分词 )
+lactating	8	ˈlækˌteɪtɪŋ	v. （指哺乳动物）分泌乳汁( lactate的现在分词 )
 lactation	8	læk'teiʃәn	n. 分泌乳汁, 授乳, 哺乳	[医] 哺乳, 授乳, 泌乳
 lactazone	10	'læktәzәun	酯肟
 lacteal	10	'læktiәl	a. 乳的, 乳状的, 输入乳糜的	n. 乳糜管
@@ -370,19 +370,19 @@ ladder tournament	4	ˈlædə ˈtuənəmənt	梯次比赛（西方体育组织中
 ladder truck	4		云梯消防车
 ladder-back	10	'lædərb'æk	n. 梯式靠背椅
 ladderback	10	'lædɜ:bæk	a. 椅背成梯状的
-laddered	10	'lædәd	a. 设有梯子的, 有规则的
-laddering	10	'lædərɪŋ	纵向脱散
+laddered	4	'lædәd	a. 设有梯子的, 有规则的
+laddering	4	'lædərɪŋ	纵向脱散
 ladderlike	10	'lædәlaik	a. 梯状的
 ladderman	10	'lædәmәn	n. 云梯消防队员
 ladderproof	10	'lædәpru:f	a. (编织品)不会抽丝的
-ladders	10	ˈlædəz	n. 梯子( ladder的名词复数 ); 阶梯; 途径; （紧身裤袜或长筒袜的）滑丝
+ladders	4	ˈlædəz	n. 梯子( ladder的名词复数 ); 阶梯; 途径; （紧身裤袜或长筒袜的）滑丝
 laddertruck	10	ˊlædәtrʌk	n. 装备长梯的救火车
 laddie	7	'lædi	n. <主苏>少年, 年青人,老弟(表示亲密的称呼)
 laddies	10	ˈlædiz	n. <主苏>少年, 年轻人, 老弟（表示亲密的称呼）( laddie的复数形式 )
 laddish	10	'lædiʃ	a. 男孩的,稚气的
 lade	10	leid	vt. 装满, 装载	vi. 装货
 laded	@laden
-laden	6	'leidn	a. 装满的, 负载的, 苦恼的	lade的过去分词
+laden	3	'leidn	a. 装满的, 负载的, 苦恼的	lade的过去分词
 ladenol	10	'ledinɔl	十氢四甲基亚甲基萘
 lades	10	leidz	v. 装载（货物）, 装（船）, （用勺子）舀出( lade的第三人称单数 )
 ladette	10	lædˈet	n. 野丫头；豪放女孩
@@ -393,10 +393,10 @@ lading	6	'leidiŋ	n. 装载, 装船, 船货	[经] 装货
 ladinos	10	lə'diːnəʊ	n. 拉地诺方言(地中海沿岸一些国家的西班牙及葡萄牙籍犹太人所讲的一种西班牙语方言)[亦作Judeo-Spanish Judez
 ladislav	8		n. (Ladislav)人名；(捷)拉吉斯拉夫；(塞、法)拉迪斯拉夫；(俄)拉季斯拉夫
 ladle	7	'leidl	n. 勺子, 长柄勺	vt. 以勺舀取, 以勺掬, 不分对象予以赠送
-ladled	10	ˈleɪdld	v. （用勺）舀或盛很多（食物）( ladle的过去式和过去分词 ); 慷慨地施予某物
+ladled	7	ˈleɪdld	v. （用勺）舀或盛很多（食物）( ladle的过去式和过去分词 ); 慷慨地施予某物
 ladleful	9	'leidlful	n. 满勺
 ladlefuls	10	'leidlful	n. 一满杓
-ladles	10	ˈleɪdlz	n. 长柄勺( ladle的名词复数 )	v. （用勺）舀或盛很多（食物）( ladle的第三人称单数 ); 慷慨地施予某物
+ladles	7	ˈleɪdlz	n. 长柄勺( ladle的名词复数 )	v. （用勺）舀或盛很多（食物）( ladle的第三人称单数 ); 慷慨地施予某物
 ladob	10	'leidɔb	甲丙基二硝基苯酚
 ladrone	10	lә'drәun	n. <西> 强盗, 土匪, 贼
 lady	1	'leidi	n. 淑女, 夫人, 女士, 贵妇
@@ -413,7 +413,7 @@ lady's maid	4		n. 侍婢，女仆人
 lady's-finger	10	'leɪdi:zf'ɪŋɡər	n. 指状小松糕，疗伤绒毛花
 lady's-maid	10	'leidizmeid	n. 侍婢, 侍女
 ladybird	7	'leidibә:d	n. 瓢虫
-ladybirds	10	'leɪdɪbɜ:dz	n. 瓢虫( ladybird的复数形式 )
+ladybirds	7	'leɪdɪbɜ:dz	n. 瓢虫( ladybird的复数形式 )	n. 瓢虫
 ladybug	8	'leidibʌg	n. 瓢虫
 ladyfied	10	'leidifaid	a. 有贵妇人风度的
 ladyfinger	10	'leidifiŋgә	n. 小松糕
@@ -459,11 +459,11 @@ lager	5	'lɑ:gә	n. 贮陈啤酒
 lagerfeld	8		拉格斐（人名）
 laggard	8	'lægәd	n. 迟钝者, 落后者	a. 迟钝的, 落后的
 laggardly	10	'læɡədlɪ	a. 缓慢的, 落后的	adv. 行动缓慢地
-laggards	10	'læɡədz	n. 落后者( laggard的复数形式 )
-lagged	8	læɡd	v. 走得极慢, 落后( lag的过去式和过去分词 ); 给（管道等）加防冻保暖层
+laggards	8	'læɡədz	n. 落后者( laggard的复数形式 )	n. 迟钝者, 落后者	a. 迟钝的, 落后的
+lagged	5	læɡd	v. 走得极慢, 落后( lag的过去式和过去分词 ); 给（管道等）加防冻保暖层
 lagger	10	'læ^ә(r)	n. 落伍者, 惯犯, 懒散的人
 laggin	10	'læ^in	[苏](=laggen)加箍容器
-lagging	8	'lægiŋ	n. 迟钝, 落后, 防护套	a. 迟钝的, 落后的
+lagging	5	'lægiŋ	n. 迟钝, 落后, 防护套	a. 迟钝的, 落后的
 lagnesis	10	læ^'ni:sis	. (=lagneia, lagnosis)色情狂
 lagniappe	9	læn'jæp	n. 小赠品	[法] 免费赠品, 商人给顾客的小赠品
 lago	9		n. 湖泊
@@ -473,7 +473,7 @@ lagon	10	'læɡɒn	咸水湖
 lagonite	10	'læ^ә,nait	水硼铁矿
 lagoon	5	lә'^u:n	n. 环礁湖, 近海岸的浅水区, 泻湖, 咸水湖
 lagoonal	10	lə'ɡu:nl	写湖的
-lagoons	10	lə'ɡu:nz	n. 污水池( lagoon的复数形式 ); 潟湖; （大湖或江河附近的）小而浅的淡水湖; 温泉形成的池塘
+lagoons	5	lə'ɡu:nz	n. 污水池( lagoon的复数形式 ); 潟湖; （大湖或江河附近的）小而浅的淡水湖; 温泉形成的池塘
 lagophthalmos	10	,læ^ɔf'θælmɔs	(=lagophthalmus)兔眼症
 lagoriolite	10	lә'^ɔ:riә,lait	硅酸铝钠
 lagos	7	'lɑ:gәs	n. 拉各斯(尼日利亚的首都)
@@ -494,13 +494,13 @@ laical	10	'leiikәl	a. 俗人的, 外行人的	n. 俗人, 外行人
 laicise	10	'leiisaiz	vt. 使还俗, 让外行担任
 laicism	10	'leiisizm	n. 世俗权力
 laicize	10	'leiisaiz	vt. 使还俗, 让外行担任
-laid	7	leid	lay的过去式和过去分词
+laid	1	leid	lay的过去式和过去分词	vt. 放置, 产, 铺设, 布置, 提出, 平息	vi. 下蛋, 打赌	n. 位置, 层, 隐藏处
 laid-back	7	ˌleidˈbæk	a. 懒散的; 悠闲的
 laid-off	10	'leidɔf	a. 被解雇的
 laidlaw	8		莱德劳（人名）
 laidlomycin	10	leidlɔ'maisin	莱特洛霉素
 laigh	10	leih	a. 低的, 低矮的
-lain	10	lein	lie的过去分词
+lain	1	lein	lie的过去分词	n. 谎言, 假象, 位置	vi. 躺着, 说谎, 位于, 展现, 存在, 停泊	vt. 谎骗
 laine	9		n. 莱恩（姓氏）
 laing	6		n. 莱恩（姓氏）
 laiose	10	'laiәus	莱奥糖
@@ -508,8 +508,8 @@ lair	7	lєә	n. 兽穴, 兽窝, 泥潭	vi. 进入兽穴, 在泥中打滚	vt. 放
 lairage	10	'leәridʒ	n. <英>(赶牲口)入栏,进圈,关牲口的围栏
 laird	7	lєәd	n. 地主, 领主	[法] 地主
 lairdly	10	'leədlɪ	a. 地主的
-lairds	10	lɛədz	n. （苏格兰）地主( laird的复数形式 )
-lairs	10	leəz	n. （野兽的）巢穴, 窝( lair的复数形式 ); （人的）藏身处
+lairds	7	lɛədz	n. （苏格兰）地主( laird的复数形式 )	n. 地主, 领主	[法] 地主
+lairs	7	leəz	n. （野兽的）巢穴, 窝( lair的复数形式 ); （人的）藏身处
 lairy	10	'leәri	a. <澳俚>艳俗的,华丽而俗气的
 laisser-aller	10	'lɑ:sə'æleɪ	n. 放任, 自由
 laisser-faire	10	'lɑ:səf'eər	n. <法>自由放任政策
@@ -542,7 +542,7 @@ lakelet	10	'leiklit	n. 小湖
 lakelike	10	'leɪklaɪk	a. 似湖的
 lakeport	10	'leikpɔ:t	n. 湖畔港埠
 laker	8	'leikә(r)	n. 湖畔派诗人；习惯于在湖上居住（或工作, 航行）的人；湖鱼（尤指鲑鱼）；湖船（尤指北美洲五大湖上的船）
-lakes	8		n. 色淀；湖泊, 湖畔
+lakes	2		n. 色淀；湖泊, 湖畔
 lakeshore	7	'leikʃɔ:(r)	n. 湖岸
 lakeside	7	'leiksaid	n. 湖边
 lakeward	10	'leikwәd	a. 向着湖的
@@ -575,7 +575,7 @@ lamaistic	10	,lɑ:mə'istik	a. 喇嘛教徒的; 与喇嘛教有关的
 lamar	10	lә'mɑ:	n. 拉马尔（男名, 姓氏）
 lamarckian	9	lә'mɑ:kiәn	[医] 拉马克氏的
 lamarckism	8	lә'mɑ:kizәm	[医] 拉马克氏学说(后天特性可能遗传)
-lamas	10	ˈlɑ:məz	n. 喇嘛（中国西藏或蒙古的佛教僧侣）( lama的复数形式 )
+lamas	8	ˈlɑ:məz	n. 喇嘛（中国西藏或蒙古的佛教僧侣）( lama的复数形式 )
 lamasery	10	'lɑ:mәsәri	n. 喇嘛庙
 lamaster	10	'læmæstər	逃兵，逃犯
 lamayo	10	lә'meiiәu	[菲]掺有咸干虾的鱼制品
@@ -585,14 +585,14 @@ lamb chop	4	læm tʃɔp	羊排
 lambada	9	læmˈbɑ:də	n. 兰巴达（巴西的一种贴身舞）
 lambast	7		vt. 鞭打, 狠打, 严厉责骂	[机] 害草净
 lambaste	9	læm'beist	vt. 痛打, 严责
-lambasted	10	læmˈbeɪstid	v. 不断地狠打某人, 鞭打( lambaste的过去式和过去分词 ); 严厉斥责某人
-lambasting	10	læmˈbeɪstɪŋ	v. 不断地狠打某人, 鞭打； 严厉斥责某人( lambast的现在分词 ); 不断地狠打某人
-lambasts	10	læmˈbeists	v. 不断地狠打某人, 鞭打； 严厉斥责某人( lambast的第三人称单数 )
+lambasted	7	læmˈbeɪstid	v. 不断地狠打某人, 鞭打( lambaste的过去式和过去分词 ); 严厉斥责某人
+lambasting	7	læmˈbeɪstɪŋ	v. 不断地狠打某人, 鞭打； 严厉斥责某人( lambast的现在分词 ); 不断地狠打某人
+lambasts	7	læmˈbeists	v. 不断地狠打某人, 鞭打； 严厉斥责某人( lambast的第三人称单数 )
 lambda	7	'læmdә	n. 希腊语的第11个字母(Λλ)	[医] 人字缝尖
 lambdacism	10	'læmdәsizәm	n. [语] 将/r/发音成/l/的错误,把/l/读作/r/(或/w/)的错误发音
 lambdoid	10	'læmdɔid	a. 似希腊语第十一个字母的人字形的
 lambdoidal	10	læm'dɔɪdl	a. 人字形的
-lambed	10	læm	n. 小羊；羔羊；小羊肉；羔羊肉	vi.,vt. 生小羊；产羊羔
+lambed	4	læm	n. 小羊；羔羊；小羊肉；羔羊肉	vi.,vt. 生小羊；产羊羔
 lambency	10	'læmbәnsi	n. 柔光, 巧妙
 lambent	9	'læmbәnt	a. 轻轻摇曳的, 柔和而光亮的, 巧妙的
 lamber	10	'læmər	琥珀
@@ -610,9 +610,9 @@ lamboanite	10	'læmbәu,nait	暗色混合岩
 lamborghini	9		n. 公司创建于1962年; 以创建人兰伯基尼命名; 兰博基尼(LAMBORGHINI)的标志是一头公牛; 意大利世界名车：兰博
 lamboys	10	'læmbɔiz	n. (15-16世纪从腰至膝的)甲胄裙
 lambrequin	10	'læmbrikin	n. (装饰用的)垂纬, 钢盔盖布
-lambs	10	læmz	n. 羔羊肉( lamb的名词复数 ); （慈爱或怜悯地描述或称呼某人）宝贝; 像羔羊般柔顺的人
+lambs	4	læmz	n. 羔羊肉( lamb的名词复数 ); （慈爱或怜悯地描述或称呼某人）宝贝; 像羔羊般柔顺的人
 lambskin	9	'læmskin	n. 小羊皮, 羊皮纸
-lambskins	10	'læmskɪn	n. 羔羊皮；羊皮纸
+lambskins	9	'læmskɪn	n. 羔羊皮；羊皮纸
 lambswool	9		[化] 羔毛织物
 lambton	9		n. (Lambton)人名；(英)兰布顿
 lambut	10	'læmbәt	[印尼]帆艇
@@ -620,7 +620,7 @@ lamby	10	'læmi	a. 羔羊似的, 多毛如羊的
 lame	5	leim	a. 跛足的, 僵痛的, 不完全的, 金属薄板, 不知内情的人	vi. 变跛	vt. 使成残废, 使无用
 lame-duck	10	leim dʌk	跛脚鸭
 lamebrain	10	'leimbrein	n. 笨蛋, 呆子
-lamed	10	'lɑ:med	n. 希伯莱语中的第十二个字母
+lamed	5	'lɑ:med	n. 希伯莱语中的第十二个字母
 lamel	10	'læmәl	薄片[板]
 lamella	10	lә'melә	n. 薄板, 薄层, 薄片	[化] 片晶
 lamellar	10	lә'melә	a. 片状的, 层状的	[医] 板的, 层的
@@ -640,14 +640,14 @@ lament	5	lә'ment	n. 悲叹, 悔恨, 恸哭, 挽歌, 悼词	vt. 哀悼	vi. 悔�
 lamentable	7	'læmәntәbl	a. 可悲的, 哀伤的, 可怜的
 lamentably	8	'læməntəblɪ	adv. 哀伤地, 拙劣地
 lamentation	7	.læmәn'teiʃәn	n. 悲叹, 哀悼
-lamentations	10	,læmen'teiʃәnz	n. 耶利米哀歌（简称《哀歌》, 系《旧约圣经》中一卷）
-lamented	9	lә'mentid	a. 令人遗憾的；被哀悼的
+lamentations	7	,læmen'teiʃәnz	n. 耶利米哀歌（简称《哀歌》, 系《旧约圣经》中一卷）
+lamented	5	lә'mentid	a. 令人遗憾的；被哀悼的
 lamentedly	10	lə'mentɪdlɪ	adv. 令人遗憾地
-lamenting	10	lә'mentiŋ	a. 悲伤的, 悲哀的
+lamenting	5	lә'mentiŋ	a. 悲伤的, 悲哀的
 lamentoso	10	,lɑ:men'tәjsәj	<意>adv.& adj.[音]哀怨地(的),悲哀地(的)
-laments	10	ləˈments	n. 悲恸, 哀歌, 挽歌( lament的名词复数 )	v. （为…）哀悼, 痛哭, 悲伤( lament的第三人称单数 )
-lamer	10	leimə	a. 瘸的( lame的比较级 ); 站不住脚的; 差劲的; 蹩脚的
-lames	10	leimz	v. 瘸的( lame的第三人称单数 ); 站不住脚的; 差劲的; 蹩脚的
+laments	5	ləˈments	n. 悲恸, 哀歌, 挽歌( lament的名词复数 )	v. （为…）哀悼, 痛哭, 悲伤( lament的第三人称单数 )
+lamer	5	leimə	a. 瘸的( lame的比较级 ); 站不住脚的; 差劲的; 蹩脚的
+lames	5	leimz	v. 瘸的( lame的第三人称单数 ); 站不住脚的; 差劲的; 蹩脚的
 lameter	10	'leimitә	[苏]跛子
 lametta	10	'leimәtә	细金属线
 lamia	10	'leimiә	n. 女怪, 妖妇
@@ -667,11 +667,11 @@ laminarinase	10	,læmi'neәrineis	昆布多糖酶, 地衣多糖酶
 laminarization	10	,læminәrai'zeiʃәn; -ri'z-	n. [空]分层
 laminarize	10	'læminәraiz	vt.[空]使层化
 laminary	10	'læminәri	a. (=laminar)由薄片组成的
-laminas	10	ˈlæminəz	n. 薄板, 薄层, 叶片( lamina的名词复数 )
+laminas	7	ˈlæminəz	n. 薄板, 薄层, 叶片( lamina的名词复数 )
 laminate	8	'læmineit	vt. 制成薄板, 制成箔	vi. 分成薄片	a. 薄板状的	n. 层积塑胶板, 薄片制品
 laminated	7	'læmineitid	a. 用薄片层压制成, 切成薄片, 把...分成薄片, 由薄片迭成/覆盖的, 层压板	[计] 层压的, 叠层的
-laminates	10	ˈlæməˌneɪts	n. 层压材料( laminate的名词复数 ); 叠层, 层压
-laminating	10	'læmineitiŋ	层压(法), 层合(法)
+laminates	8	ˈlæməˌneɪts	n. 层压材料( laminate的名词复数 ); 叠层, 层压
+laminating	8	'læmineitiŋ	层压(法), 层合(法)
 lamination	9	.læmi'neiʃәn	n. 层积, 薄板	[化] 层裂; 分层
 laminative	10	'læmineitiv	a. 叠层(或层积、层压)结构的
 laminator	10	'læmineitә	层合机
@@ -691,9 +691,9 @@ laminwood	10	,læmin'wu:d	叠层木, 胶合木
 lamipore	10	'læmәpɔ:	一种层压多孔金属材料(商名)
 lamish	10	'leimiʃ	a. 有点瘸的, 有点跛的
 lamister	10	'læmistә	n. (=lamister)逃亡者,逃命者(尤指逃避法律制裁者)
-lammed	10	læmd	v. 鞭打, 潜逃( lam的过去式和过去分词 )
+lammed	8	læmd	v. 鞭打, 潜逃( lam的过去式和过去分词 )
 lammie	10	'læmi	n. (水手在寒冷天气穿的衬有垫料的)短上衣, ( 部队官兵在严寒天气穿的)连帽厚呢大衣
-lamming	10	læmɪŋ	v. 鞭打, 潜逃( lam的现在分词 )
+lamming	8	læmɪŋ	v. 鞭打, 潜逃( lam的现在分词 )	v. 打, 鞭笞, 逃脱	n. 逃亡
 lammister	10	'læmistә(r)	n. 逃亡者,逃命者(尤指逃避法律制裁者)
 lammy	10	'læmi	n. (水手在寒冷天气穿的衬有垫料的)短上衣, ( 部队官兵在严寒天气穿的)连帽厚呢大衣
 lamont	4		拉蒙特	马尼拉麻
@@ -725,25 +725,25 @@ lamplight	7	'læmplait	n. 灯火
 lamplighter	9	'læmplaitә	n. (点燃街灯的)灯夫, 点灯器
 lamplit	9	'læmplit	a. 用灯光照明的
 lampoon	7	læm'pu:n	n. 讽刺文	vt. 讽刺
-lampooned	10	læmˈpu:nd	v. 冷嘲热讽, 奚落( lampoon的过去式和过去分词 )
+lampooned	7	læmˈpu:nd	v. 冷嘲热讽, 奚落( lampoon的过去式和过去分词 )
 lampooner	10	læm'pu:nә(r)	n. 讽刺文作家, 冷嘲热讽者
 lampoonery	10	læm'pu:nәri	n. 讽刺诗[文]的写作, 讽刺性质
-lampooning	10	læmˈpu:nɪŋ	v. 冷嘲热讽, 奚落( lampoon的现在分词 )
+lampooning	7	læmˈpu:nɪŋ	v. 冷嘲热讽, 奚落( lampoon的现在分词 )
 lampoonist	10	læm'pu:nist	n. 讽刺文作家
-lampoons	10	læmˈpu:nz	n. 讽刺文章或言辞( lampoon的名词复数 )	v. 冷嘲热讽, 奚落( lampoon的第三人称单数 )
+lampoons	7	læmˈpu:nz	n. 讽刺文章或言辞( lampoon的名词复数 )	v. 冷嘲热讽, 奚落( lampoon的第三人称单数 )
 lamppost	7	'læmpәust	n. 街灯柱
 lamprey	8	'læmpri	n. 八目鳗
-lampreys	10	'læmprɪz	n. 七鳃鳗( lamprey的名词复数 )
+lampreys	8	'læmprɪz	n. 七鳃鳗( lamprey的名词复数 )
 lamprobolite	10	,læmprә'bɔlait	玄武岩角闪石
 lamprophony	10	læm'prɔfәni	n. 声音的响亮和清晰
 lampshade	7	'læmpʃeid	n. 灯罩
-lampshades	10	ˈlæmpˌʃeɪdz	n. 灯罩( lampshade的复数形式 )
+lampshades	7	ˈlæmpˌʃeɪdz	n. 灯罩( lampshade的复数形式 )	n. 灯罩
 lampshell	10	'læmpʃel	n. 腕足动物(尤指酸浆贝)
 lampstand	10	'læmpstænd	n. 灯台
 lampterin	10	'læmptәrin	月夜蕈素
 lampterol	10	'læmptәrɔl	(=lunamycin)月夜蕈醇
 lampwick	10	'læmpwik	n. 灯芯
-lams	10	læmz	v. 鞭打, 潜逃( lam的第三人称单数 )
+lams	8	læmz	v. 鞭打, 潜逃( lam的第三人称单数 )	v. 打, 鞭笞, 逃脱	n. 逃亡
 lamster	10	'læmstә	n. 逃亡者	[法] 逃亡者, 逃犯
 lamut	10	lə'mu:t	n. 拉姆特（地名）；拉姆特人；拉穆特语
 lan	6		局部区域网络, 局域网, 本地网	[计] 局部区域网络, 局部网, 局网, 局域网
@@ -765,7 +765,7 @@ lancastrian	9	læŋ'kæstriәn	a. 兰开斯特王朝的, 兰开夏人的	n. 兰�
 lance	6	lɑ:ns	n. 长矛, 柳叶刀, 执矛战士	vt. 以长矛攻击, 冲进	vi. 急进
 lance-corporal	10	'lɑ:nsk'ɔ:pərəl	n. （美国海军陆战队的）准下士
 lanceate	10	'lɑ:nsi:t	似披针状的
-lanced	10	lænst	v. <医>用柳叶刀切开( lance的过去式和过去分词 )
+lanced	6	lænst	v. <医>用柳叶刀切开( lance的过去式和过去分词 )
 lancelet	10	'lɑ:nslit	n. 文昌鱼
 lancelike	10	'lɑːnslaɪk	a. 长矛状的；标枪似的；矛尖状的；【植物学】披针形的
 lancelot	8	'lɑ:nsәlәt	n. 兰斯洛特(亚瑟王武士)
@@ -774,10 +774,10 @@ lanceolar	10	'lænsiәlә(r), læn'si-	a. 矛尖状的, [植] 披针形的
 lanceolate	10	'lɑ:nsiәlәt	a. 矛尖形的, 披针状的
 lanceolated	10	'lænsiәleitid	a. (=lanceolate)枪尖形的, 披针形的
 lancer	8	'lɑ:nsә	n. 使用长矛的骑兵, 兰谢舞
-lancers	10	'lɑ:nsəz	n. 枪骑兵方块舞, 枪骑兵方块舞曲
-lances	10	lænsiz	n. 鱼叉( lance的名词复数 ); 骑士、骑兵等的长矛	v. <医>用柳叶刀切开( lance的第三人称单数 )
+lancers	8	'lɑ:nsəz	n. 枪骑兵方块舞, 枪骑兵方块舞曲
+lances	6	lænsiz	n. 鱼叉( lance的名词复数 ); 骑士、骑兵等的长矛	v. <医>用柳叶刀切开( lance的第三人称单数 )
 lancet	7	'lɑ:nsit	n. 刺血针, 小枪, 尖顶窗	[医] 柳叶刀, 小刀
-lancets	10	'lɑːnsɪt	n. [外科] 小刀, 柳叶刀；尖顶窗；小枪
+lancets	7	'lɑːnsɪt	n. [外科] 小刀, 柳叶刀；尖顶窗；小枪
 lancetta	10	,læn'setә	[意]一种横拖网风帆渔艇
 lancewood	10	'lɑ:nswud	n. 枪木
 lancha	10	'læntʃә	扬帆摇桨艇
@@ -788,7 +788,7 @@ lancinate	10	'lɑ:nsineit	vt. 戮, 刺	[医] 撕裂, 刺, 刀割
 lancinated	10	ˈlænsɪneɪtid	v. 刺, 撕裂( lancinate的过去式和过去分词 )
 lancinating	10	'lɑ:nsineitiŋ	a. 象枪刺般的, 刺痛的	[医] 撕裂的, 刺的, 刀割的
 lancination	10	,lɑ:nsi'neiʃәn; ,læn-	n. 刺,刀割般的剧痛
-lancing	9	'lɑ:nsiŋ	切缝, 气切割
+lancing	6	'lɑ:nsiŋ	切缝, 气切割
 lancs	7		兰开夏郡（Lancashire）
 land	1	lænd	n. 陆地, 地面, 地界, 地产, 国土, 土地	vi. 登陆, 登岸, 到达	vt. 使上岸, 使登陆, 使到达	[计] 连接盘; 焊盘
 land bridge	2		地桥,地崃
@@ -816,41 +816,41 @@ land-value	10	'lænd,vælju:	n. 地价
 landammann	10	'lændәmәn	n. [有时作L-](瑞士的)州政府主席
 landau	8	'lændɒ:	n. 双排座四轮马车, 双排座敞篷轿车
 landaulet	10	,lændɔ:'let	n. landau 形的小型车, 小型之 landau 轿式汽车
-landaus	10	'lændɔː; -aʊ	n. 一种四轮马车	n. (Landau)人名；(英、以)兰多；(法)朗多；(德、西、俄、葡、罗、匈、瑞典)兰道
+landaus	8	'lændɔː; -aʊ	n. 一种四轮马车	n. (Landau)人名；(英、以)兰多；(法)朗多；(德、西、俄、葡、罗、匈、瑞典)兰道
 landcreep	10	'lændkri:p	坍坡
 landdrost	10	'lænddrɔst	n. [史](南非的)农村行政官( 到英国管辖时该职已取消)
 lande	10	lɑ:ŋd	贫瘠的荒野
-landed	5	'lændid	a. 拥有土地的, 有田地的	[法] 不动产的, 拥有土地的, 地皮的
+landed	1	'lændid	a. 拥有土地的, 有田地的	[法] 不动产的, 拥有土地的, 地皮的
 lander	6	'lændә	n. 出铁槽；着陆器；把钩工人
 landerite	10	'lændәrait	蔷薇榴石
 landes	9		n. 兰德斯（姓氏）
 landesite	10	'lændәsait	褐磷锰铁矿
 landevanite	10	'lændәvәnait	淡红蒙脱石
 landfall	7	'lændfɒ:l	n. 初见陆地, 到达陆地, 着陆
-landfalls	10	ˈlændfɔ:lz	n. 着陆( landfall的复数形式 )
+landfalls	7	ˈlændfɔ:lz	n. 着陆( landfall的复数形式 )	n. 初见陆地, 到达陆地, 着陆
 landfast	10	'lændfɑ:st; -fæst	a. 附着于陆地的
 landfill	4	'lændfil	n. 垃圾堆；垃圾填埋地
 landfilling	9		v. 用垃圾填（landfill的现在分词）
-landfills	10	ˈlændˌfɪlz	n. 废弃物填埋场, 废弃物填埋, 填埋的废弃物( landfill的复数形式 )
+landfills	4	ˈlændˌfɪlz	n. 废弃物填埋场, 废弃物填埋, 填埋的废弃物( landfill的复数形式 )
 landform	7	'lændfɒ:m	n. 地形
 landgrave	10	'lændgreiv	n. 伯爵领主
 landgraviate	10	lænd'greivieit	n. 伯爵领主地位
 landgravine	10	'lændgrәvi:n	n. 伯爵领主夫人, 女伯爵领主
 landholder	8	'lændhәuldә	n. 地主, 借地人
 landholding	8	'lændhәuldiŋ	a. 土地所有的
-landing	3	'lændiŋ	n. 登陆, 码头, 降落	[经] 上岸, 登陆, 降落
+landing	1	'lændiŋ	n. 登陆, 码头, 降落	[经] 上岸, 登陆, 降落
 landing craft	3		登陆艇
 landing deck	3	ˈlændɪŋ dek	降落甲板
-landing field	3	ˈlændɪŋ fi:ld	n. 飞机场
-landing force	3		登陆部队
+landing field	1	ˈlændɪŋ fi:ld	n. 飞机场
+landing force	1		登陆部队
 landing gear	3	ˈlændɪŋ ɡiə	n. 起落装置
 landing net	3	ˈlændɪŋ net	n. （钓鱼时用来盛鱼的）袋网，手网
-landing page	3		n. 登录页面；着陆页
-landing party	3	ˈlændɪŋ ˈpɑ:ti	n. 先头登陆部队; 特遣登陆队
+landing page	1		n. 登录页面；着陆页
+landing party	1	ˈlændɪŋ ˈpɑ:ti	n. 先头登陆部队; 特遣登陆队
 landing strip	3	ˈlændɪŋ strip	n. 飞机的起落跑道
 landing-gear	10	'lændɪŋɡ'ɪər	n. （飞机的）起落架
 landjaeger	10	'lændji:^ә	兰也格香肠
-landladies	10	ˈlændˌleɪdi:z	n. 女房东, 女店主, 女地主( landlady的名词复数 )
+landladies	5	ˈlændˌleɪdi:z	n. 女房东, 女店主, 女地主( landlady的名词复数 )
 landlady	5	'lændleidi	n. 女房东, 女地主
 landless	7	'lændlis	a. 无土地的, 无土地所有权的
 landline	8	'lændlain	n. 输送路线, 地上通讯线, 地平线	[电] 陆线
@@ -859,23 +859,23 @@ landlocked	8	'lændlɔkt	a. 被陆地围住的
 landloper	10	'lænd,lәjpә(r)	n. 流浪者, 冒险者
 landlord	3	'lændlɒ:d	n. 房东, 地主	[经] 业主, 地主, 房东
 landlordism	9	'lændlɔ:dizәm	[经] 地主所有制
-landlords	10	'lændlɔ:dz	n. 房东; 房东, 地主( landlord的复数形式 ); 店主
+landlords	3	'lændlɔ:dz	n. 房东; 房东, 地主( landlord的复数形式 ); 店主
 landlouper	10	'lænd,lajpә(r)	n. 流浪者, 冒险者
 landlubber	9	'lændlʌbә	n. 新水手, 不习惯航海的人
 landlubberly	10	'lænd,lʌbәli	a. 只限于陆上的,不惯于海上生活的
 landlubbing	10	'lænd,lʌbiŋ	a. 只限于陆上的	n. 陆上生活,陆上活动
 landman	10	'lændmәn	n. 生活在陆上的人,乡下人, 农夫,(尤指为取得钻探权的)租地人
 landmark	4	'lændmɑ:k	n. 陆标, 划时代的事, 地界标	[医] 界标
-landmarks	10	'lændmɑ:ks	n. 陆标( landmark的复数形式 ); 目标; （标志重要阶段的）里程碑 ~ (in sth); 有历史意义的建筑物（或
+landmarks	4	'lændmɑ:ks	n. 陆标( landmark的复数形式 ); 目标; （标志重要阶段的）里程碑 ~ (in sth); 有历史意义的建筑物（或
 landmass	8	'lændmæs	n. 陆块
 landmine	8	ˈlændmaɪn	n. 地雷, 投伞水雷
-landmines	10	'lændmaɪnz	n. 潜在的冲突; 地雷, 投伞水雷( landmine的复数形式 )
+landmines	8	'lændmaɪnz	n. 潜在的冲突; 地雷, 投伞水雷( landmine的复数形式 )
 landocracy	10	læn'dɒkrәsi	n. 地主阶级
 landocrat	10	'lændәkræt	n. <谑>地主
 landon	9	'lændәn	n. [姓氏] 兰德勒
 landor	8	'lændɔ:	n. [姓氏] 兰道
 landowner	4	'lændәunә	n. 地主	[法] 土地所有人, 地主
-landowners	10	ˈlændˌəʊnəz	n. 土地拥有者, 地主( landowner的复数形式 )
+landowners	4	ˈlændˌəʊnəz	n. 土地拥有者, 地主( landowner的复数形式 )
 landownership	9	'lænd,әjnәʃip	n. 土地所有
 landowning	7	'lænd,әjniŋ	a. 拥有土地的, 有关土地所有权的	n. 作为地主
 landplane	10	'lændplein	n. 陆上飞机
@@ -889,10 +889,10 @@ landscape architecture	3		园林建筑学
 landscape gardener	4	ˈlændskeip ˈɡɑ:dnə	n. 庭园美化师, 造园家
 landscape gardening	4	ˈlændskeip ˈgɑ:dnɪŋ	n. 庭园法
 landscape painting	2		风景画,山水画
-landscaped	7		vt. 对…做景观美化, 给…做园林美化（landscape的过去式与过去分词形式）
+landscaped	2		vt. 对…做景观美化, 给…做园林美化（landscape的过去式与过去分词形式）
 landscaper	7	'lænd.skeipә	n. 庭园设计家
-landscapes	10	ˈlændskeips	n. 风景( landscape的名词复数 ); 风景画; 乡村风景画; 地形
-landscaping	6	'lænd.skeipiŋ	n. 景观美化
+landscapes	2	ˈlændskeips	n. 风景( landscape的名词复数 ); 风景画; 乡村风景画; 地形
+landscaping	2	'lænd.skeipiŋ	n. 景观美化
 landscapist	9	'lændskeipist	n. 风景画家
 landseer	9		n. （姓氏）兰西尔
 landshard	10	'lændʃɑ:d	[英]漏耕地
@@ -901,9 +901,9 @@ landside	10	'lændsaid	n. 犁侧板
 landskip	10	'lændskip	n. (=landscape)陆上景色, 山水
 landsknecht	10	'læntskә,nekt	n. (15世纪后期至17世纪欧洲的)雇佣步兵( 尤指德国长矛兵)
 landslide	6	'lændslaid	n. 山崩	[化] 滑坡
-landslides	10	'lændslaɪdz	n. 山崩( landslide的复数形式 ); （山坡、悬崖等的）崩塌; 滑坡; （竞选中）一方选票占压倒性多数
+landslides	6	'lændslaɪdz	n. 山崩( landslide的复数形式 ); （山坡、悬崖等的）崩塌; 滑坡; （竞选中）一方选票占压倒性多数
 landslip	9	'lændslip	n. 山崩
-landslips	10	ˈlændslips	n. 山崩( landslip的复数形式 ); 地滑; 崩塌; 塌方
+landslips	9	ˈlændslips	n. 山崩( landslip的复数形式 ); 地滑; 崩塌; 塌方
 landsman	8	'lændzmәn	n. 同胞, 未出过海的人
 landsnan	10	'lændznәn	陆生贝类
 landspout	10	'lænd,spaut	陆龙卷风
@@ -920,7 +920,7 @@ landwind	10	'lændwind	n. 陆地吹向海上的风
 landworker	10	'lænd,w\\\\:kә(r)	n. 农夫, 农业工人,农场工人
 lane	2	lein	n. 小路, 巷, 弄, 单行道
 laneite	10	'lei,nait	黑钠闪石
-lanes	10	leinz	n. 小路( lane的复数形式 ); 车道; 航道; 分道
+lanes	2	leinz	n. 小路( lane的复数形式 ); 车道; 航道; 分道
 lanestenyl	10	lәnes'tenil	羊毛甾醇基
 laneway	10	'leinwei	n. 巷道, 通路
 lanfranc	8	'lænfræŋk	兰费朗克(1005?～1089), 苏格兰坎特伯雷主教(1070～1089)
@@ -953,10 +953,10 @@ langton	7	'læŋtәn	n. [姓氏] 兰顿
 language	1	'læŋgwidʒ	n. 语言, 文字, 措辞	[计] 语言
 language acquisition	3		语言习得,掌握语言
 language laboratory	3	ˈlæŋɡwidʒ ləˈbɔrətəri	n. 语言实验室
-language learning	2	ˈlæŋɡwidʒ ˈlə:niŋ	语言学习
+language learning	1	ˈlæŋɡwidʒ ˈlə:niŋ	语言学习
 language master	2		语言教师
 language school	1	ˈlæŋɡwidʒ sku:l	n. （教授外语的私立）语言学校
-language teaching	2	ˈlæŋɡwidʒ ˈti:tʃɪŋ	语言教学
+language teaching	1	ˈlæŋɡwidʒ ˈti:tʃɪŋ	语言教学
 language transfer	2		语言转移, 语言介入（学习者在使用目标语时用第一语言或其他语言的知识）
 language-based	10	ˈlæŋɡwidʒ beɪst	adj. 基于语言的
 languaged	10	'læŋgwɪdʒ	n. 语言；文字；语言表达能力
@@ -970,10 +970,10 @@ languid	7	'læŋgwid	a. 疲倦的, 无力的, 阴沉的
 languidly	8	'læŋɡwɪdlɪ	adv. 疲倦地; 阴沉地; 不感兴趣地; 不活泼地
 languidness	10	'læŋɡwɪdnes	n. 疲倦
 languish	6	'læŋgwiʃ	vi. 憔悴, 凋萎, 苦思
-languished	10	ˈlæŋgwɪʃt	v. 长期受苦( languish的过去式和过去分词 ); 受折磨; 变得（越来越）衰弱; 因渴望而变得憔悴或闷闷不乐
+languished	6	ˈlæŋgwɪʃt	v. 长期受苦( languish的过去式和过去分词 ); 受折磨; 变得（越来越）衰弱; 因渴望而变得憔悴或闷闷不乐
 languisher	10	'læŋɡwɪʃər	n. 衰弱、憔悴的人
-languishes	10	ˈlæŋgwɪʃiz	v. 长期受苦( languish的第三人称单数 ); 受折磨; 变得（越来越）衰弱; 因渴望而变得憔悴或闷闷不乐
-languishing	9	'læŋ^wiʃiŋ	a. (疾病)长期拖延的, 焦思的, 苦苦渴望的, 含情脉脉的
+languishes	6	ˈlæŋgwɪʃiz	v. 长期受苦( languish的第三人称单数 ); 受折磨; 变得（越来越）衰弱; 因渴望而变得憔悴或闷闷不乐
+languishing	6	'læŋ^wiʃiŋ	a. (疾病)长期拖延的, 焦思的, 苦苦渴望的, 含情脉脉的
 languishingly	10	'læŋɡwɪʃɪŋlɪ	adv. 渐渐变弱地, 脉脉含情地
 languishment	10	'læŋ^wiʃmәnt	n. 衰弱, 无力, 呆滞
 languor	8	'læŋgә	n. 怠惰, 疲倦, 无气力	[医] 疲倦, 无力
@@ -1032,7 +1032,7 @@ lantern	5	'læntәn	n. 灯笼, 提灯, 航标灯	vt. 装上提灯
 lanterned	10	'læntən	n. 灯笼, 提灯；(灯塔顶上的)灯室
 lanterning	10	'læntən	n. 灯笼, 提灯；(灯塔顶上的)灯室
 lanternist	10	'læntәnist	n. <主英>幻灯放映员
-lanterns	10	'læntənz	n. 灯笼( lantern的复数形式 ); 灯塔
+lanterns	5	'læntənz	n. 灯笼( lantern的复数形式 ); 灯塔
 lanthana	10	'lænθәnә	氧化镧
 lanthanide	10	'lænθәnaid	n. 镧系元素	[化] 镧系元素; 镧系
 lanthanides	10	lanθənɪdz	镧族稀土元素, 镧系元素
@@ -1049,7 +1049,7 @@ lanuginous	10	lә'nju: dʒinәs	a. 盖满绒毛的, 如绒毛的
 lanugo	10	lә'nju:^әu, -'nu:-	n. 胎毛, 汗毛, 柔毛
 lanus	10	lɑ:'nu:s	拉努斯(阿根廷城市)
 lanyard	8	'lænjәd	n. 系索	[电] 拉索
-lanyards	10	'lænjəd	n. 系索（等于laniard）；勋带
+lanyards	8	'lænjəd	n. 系索（等于laniard）；勋带
 lanzarote	8		n. (Lanzarote)人名；(西)兰萨罗特
 lanzones	10	'lænzәunz	(=Langsat)榔色木属
 lao	8	lau, 'lɑ:әu	n. 老挝语；老挝人
@@ -1059,7 +1059,7 @@ laotian	8	lei'әuʃiәn	n. 老挝的, 老挝人, 老挝语
 lap	3	læp	n. 膝盖, 舔, 一圈, 下摆, 衣兜, 山坳	vi. 重叠, 围住, 轻拍, 舔	vt. 包围, 抱...在膝上, 使重叠, 舔, 拍打, 泼溅	[计] 链接访问程序
 lap belt	3	læp belt	n. 安全腰带
 lap dance	3		大腿舞
-lap dancing	4	læp ˈdænsɪŋ	在顾客膝盖上表演的色情脱衣舞。
+lap dancing	3	læp ˈdænsɪŋ	在顾客膝盖上表演的色情脱衣舞。
 lap of honour	3	læp ɔv ˈɔnə	n. 光荣的一圈（指得胜者绕场一圈接受观众欢呼）
 lap oneself in	5		用…把自己裹住;沉浸在,生活在…
 lap over	3		重叠
@@ -1083,11 +1083,11 @@ lapd	10	ileipidi	abbr. 洛杉矶警察局（Los Angeles Police Department）
 lapdog	8	'læpdɒg	n. 供玩赏用的小狗
 lapel	6	lә'pel	n. 翻领
 lapeled	10	lə'pel	n. (西服上衣的)翻领
-lapels	10	lə'pelz	n. （西服上衣或夹克的）翻领( lapel的复数形式 )
+lapels	6	lə'pelz	n. （西服上衣或夹克的）翻领( lapel的复数形式 )
 lapful	10	'læpful	n. 满膝, 满兜
 lapicide	10	'læpisaid	n. 石工,石匠,碑文雕刻工
 lapidarian	10	.læpi'dєәriәn	a. 石的, 与石有关的, 石刻的
-lapidaries	10	ˈlæpɪˌderi:z	n. 宝石匠, 玉石雕刻师( lapidary的名词复数 )
+lapidaries	9	ˈlæpɪˌderi:z	n. 宝石匠, 玉石雕刻师( lapidary的名词复数 )
 lapidarist	10	læpi'deәrist	n. (=lapidary)宝石工艺, 宝石商	a. (=lapidary)玉石雕刻的
 lapidary	9	'læpidәri	n. 宝石工艺匠, 宝石鉴定家	a. 宝石雕刻的, 宝石的
 lapidate	10	'læpideit	vt. 以石投击, 投石击毙
@@ -1117,25 +1117,25 @@ lapointe	8		n. (Lapointe)人名；(葡)拉波因特；(法、英)拉普安特
 laporte	9		n. (Laporte)人名；(英、法)拉波特
 lappa	10	'læpә	n. (利比里亚和塞拉里昂妇女用一长段布制的)披巾(或裙子)[土著语]
 lapparentite	10	'læpәrәntait	基性铝钒
-lapped	10	læpt	搭接的, 重叠的
+lapped	3	læpt	搭接的, 重叠的
 lapper	10	'læpә	n. 舐食流体食物的人或动物
 lappet	10	'læpit	n. 垂片, 垂饰, 垂布
 lappeting	10	'læpɪt	n. (衣服、帽子等的)垂饰, 垂片, 垂边；(牛、火鸡等的)垂肉, 肉垂；耳垂
-lapping	8	'læpiŋ	[计] 研磨, 抛光	[化] 研磨
+lapping	3	'læpiŋ	[计] 研磨, 抛光	[化] 研磨
 lapsable	10	'læpsәbl	a. 易变的, 易犯错的
 lapse	5	læps	n. 过失, 流逝, 失效	vi. 犯错, 堕落, 减退, 消失, 流逝	vt. 使失效
-lapsed	8	læpst	a. 丧失的, 堕落的	[法] 失效的, 过期的
-lapses	10	læpsiz	n. 失误, 过失( lapse的名词复数 ); 小毛病; 行为失检; 偏离正道	v. 退步( lapse的第三人称单数 ); 陷入; 倒退; 丧失
+lapsed	5	læpst	a. 丧失的, 堕落的	[法] 失效的, 过期的
+lapses	5	læpsiz	n. 失误, 过失( lapse的名词复数 ); 小毛病; 行为失检; 偏离正道	v. 退步( lapse的第三人称单数 ); 陷入; 倒退; 丧失
 lapsible	10	'læpsəbl	a. 易变的, 应消失的
-lapsing	10	læpsɪŋ	v. 退步( lapse的现在分词 ); 陷入; 倒退; 丧失
+lapsing	5	læpsɪŋ	v. 退步( lapse的现在分词 ); 陷入; 倒退; 丧失
 lapstone	10	'læpstәjn	n. (木匠干活时)放在膝上的垫石(或垫铁)
 lapstrake	10	'læpstreɪk	a. [造船]; 搭接列板的；重叠搭造的; 玻璃纤维模压的	n. 船板叠搭的小船[亦作 lapstreak]
 lapsus	10	'læpsәs	n. <拉> 失误, 过失
 lapsuslinguae	10	'læpsәs'liŋ^wi:,'lɑ:psjs'liŋ^wai	<拉>口误, 失言
 laptop	4		[计] 膝上型的
-laptops	10	'læptɒps	n. 便携式电脑( laptop的复数形式 )
+laptops	4	'læptɒps	n. 便携式电脑( laptop的复数形式 )	[计] 膝上型的
 lapwing	9	'læpwiŋ	n. 鸟头麦鸡
-lapwings	10	ˈlæpwiŋz	n. 田凫( lapwing的复数形式 )
+lapwings	9	ˈlæpwiŋz	n. 田凫( lapwing的复数形式 )	n. 鸟头麦鸡
 lapwork	10	'læpwɜ:k	搭接工
 lar	10	lɑ:	n. 家庭守护神
 lara	8	'lærә,'lɑ:rә	n. 拉腊（Laura的异体, 女子名）
@@ -1144,28 +1144,28 @@ larane	10	'lærein	廿烷
 larbish	10	'lɑ:biʃ	匐行疹, 幼虫移行病
 larboard	10	'lɑ:bәd	n. 左舷	a. 左舷的	adv. 朝左舷
 larcener	10	'lɑ:sәnә	n. 盗窃犯	[法] 盗窃犯, 窃贼
-larcenies	10	ˈlɑ:səni:z	n. 盗窃（罪）( larceny的名词复数 )
+larcenies	7	ˈlɑ:səni:z	n. 盗窃（罪）( larceny的名词复数 )
 larcenous	9	'lɑ:sәnәs	a. 盗窃的	[法] 构成盗窃罪的, 犯盗窃罪的, 偷窃的
 larceny	7	'lɑ:sәni	n. 盗窃罪	[经] 盗窃
 larch	8	lɑ:tʃ	n. 落叶松属植物	[医] 落叶松
 larchen	10	'lɑ:tʃәn	a. 落叶松的
-larches	10	'lɑ:tʃɪz	n. 落叶松（木材）( larch的复数形式 )
+larches	8	'lɑ:tʃɪz	n. 落叶松（木材）( larch的复数形式 )	n. 落叶松属植物	[医] 落叶松
 larchwood	10	'lɑ:tʃwjd	n. 落叶松木材
 lard	7	lɑ:d	n. 猪油	vt. 涂加猪油, 夹杂, 润色
 lard-bucket	10	'lɑ:d,bʌkit	n. 胖子
 lard-head	10	'lɑ:dhed	n. 蠢人
 lardaceous	10	lɑ:'deiʃәs	a. 猪油状的, 腊状的, 脂肪状的	[医] 豚脂状的, 含有豚脂状蛋白的
 lardass	10	ˈlɑ:dɑ:s	n. 胖子; 饭桶
-larded	10	lɑ:did	v. 润色( lard的过去式和过去分词 ); 涂猪油于; 将肥猪肉片嵌于（牛肉或禽肉）中; （在讲话或文章中）夹杂大量（某类词
+larded	7	lɑ:did	v. 润色( lard的过去式和过去分词 ); 涂猪油于; 将肥猪肉片嵌于（牛肉或禽肉）中; （在讲话或文章中）夹杂大量（某类词
 larder	6	'lɑ:dә	n. 食物橱, 家用食品, 食物储藏室
 larderer	10	'lɑ:dərə	n. [古语]食品贮藏员, 管理贮藏食品的人
-larders	10	ˈlɑ:dəz	n. （家中的）食物贮藏室, 食物橱( larder的复数形式 )
+larders	6	ˈlɑ:dəz	n. （家中的）食物贮藏室, 食物橱( larder的复数形式 )
 lardine	10	'lɑ:di:n	代豚脂
-larding	10	'lɑ:diŋ	填肥肉陷
+larding	7	'lɑ:diŋ	填肥肉陷
 lardite	10	'lɑ:dait	[地质]寿山石, 冻石, 猪脂石
 lardon	10	'lɑ:dәn	n. 肥腊肉片,肥碱肉片
 lardoon	10	lɑ:'du:n	n. 肥腊肉[碱肉]片
-lards	10	lɑ:dz	n. 猪油( lard的名词复数 )	v. 润色( lard的第三人称单数 ); 涂猪油于; 将肥猪肉片嵌于（牛肉或禽肉）中; （在讲话或文章中）夹杂大量（某类词语）
+lards	7	lɑ:dz	n. 猪油( lard的名词复数 )	v. 润色( lard的第三人称单数 ); 涂猪油于; 将肥猪肉片嵌于（牛肉或禽肉）中; （在讲话或文章中）夹杂大量（某类词语）
 lardy	10	'lɑ:di	a. 猪油的, 脂肪多的, 猪油丰富的
 lardy-dardy	10	'lɑ:di'dɑ:di	a. 装模作样的, 怪模怪样的
 laredo	10	lə'reidəu	n. 拉雷多（美国得克萨斯州南部城市）
@@ -1213,13 +1213,13 @@ larisa	9	lə'risə	n. 拉里萨（希腊色萨利州东部城市）
 larithmic	10	lә'riðmik	n. [pl. ][用作单]人口统计学	a. 人口学的,有关人口学的
 larixine	10	læ'riksi:n	(落叶)松皮素
 lark	6	lɑ:k	n. 云雀, 百灵鸟, 欢乐, 嬉耍	vi. 嬉耍, 骑马玩乐	vt. 愚弄
-larked	10	lɑ:kt	v. 百灵科鸟（尤指云雀）( lark的过去式和过去分词 ); 一大早就起床; 鸡鸣即起; （因太费力而不想干时说）算了
+larked	6	lɑ:kt	v. 百灵科鸟（尤指云雀）( lark的过去式和过去分词 ); 一大早就起床; 鸡鸣即起; （因太费力而不想干时说）算了
 larker	10	'lɑ:kər	n. 嬉戏者, 嘲弄者
 larkin	6	'lɑ:kin	拉金(男子名)
 larkiness	10	'lɑ:kinis	n. 爱耍闹
-larking	10	lɑ:kɪŋ	v. 百灵科鸟（尤指云雀）( lark的现在分词 ); 一大早就起床; 鸡鸣即起; （因太费力而不想干时说）算了
+larking	6	lɑ:kɪŋ	v. 百灵科鸟（尤指云雀）( lark的现在分词 ); 一大早就起床; 鸡鸣即起; （因太费力而不想干时说）算了
 larkish	10	'lɑ:kiʃ	a. 嬉戏的, 好嬉戏的
-larks	10	lɑ:ks	n. 百灵科鸟（尤指云雀）( lark的名词复数 ); 一大早就起床; 鸡鸣即起; （因太费力而不想干时说）算了	v. 百灵科鸟（尤指云雀）( lark的第三人称单数 ); 一大早就起床; 鸡鸣即起; （因太费力而不想干时说）算了
+larks	6	lɑ:ks	n. 百灵科鸟（尤指云雀）( lark的名词复数 ); 一大早就起床; 鸡鸣即起; （因太费力而不想干时说）算了	v. 百灵科鸟（尤指云雀）( lark的第三人称单数 ); 一大早就起床; 鸡鸣即起; （因太费力而不想干时说）算了
 larksome	10	'lɑ:ksәm	a. 好嬉戏的, 嬉戏的
 larkspur	8	'lɑ:kspә:	n. 翠雀属植物	[医] 飞燕草子
 larky	10	'lɑ:ki	a. 爱耍闹的
@@ -1245,7 +1245,7 @@ larson	9		拉森
 larsson	9		n. 拉尔森（人名）；中国红（wap浏览器首页）	n. (Larsson)人名；(葡、芬、挪、瑞典)拉松
 larum	10	'lærәm	n. 警报, 警钟
 larva	5	'lɑ:vә	n. 幼虫	[医] 幼虫(昆虫), 蚴(蠕虫)
-larvae	8		幼虫(昆虫), 幼体, 蚴(蠕虫)	[医] 幼虫(昆虫), 蚴(蠕虫)
+larvae	5		幼虫(昆虫), 幼体, 蚴(蠕虫)	[医] 幼虫(昆虫), 蚴(蠕虫)
 larval	7	'lɑ:vәl	a. 幼虫的, 幼虫状态的	[医] 幼虫的, 蚴的, 隐蔽的, 潜在的
 larvas	10	ˈlɑ:vəz	n. （昆虫的）幼虫, 幼体( larva的名词复数 )
 larvate	10	'lɑ:veit	遮掩的
@@ -1275,7 +1275,7 @@ laryngotracheal	10	,lәriŋ^әu,trә'kiәl	a. 喉气管的
 laryngoxerosis	10	lә,riŋ^әuzi'rәusis	喉干燥
 larynx	7	'læriŋks	n. 喉头	[医] 喉
 larynxes	10	læ'rɪŋksɪz	n. 喉( larynx的复数形式 )
-las	6		abbr. 阿拉伯国家联盟（League of Arab States）
+las	3		abbr. 阿拉伯国家联盟（League of Arab States）
 lasability	10	,leisә'biliti	可激射性
 lasable	10	'leizәbl	a. 可受激光照射的
 lasagna	7	lә'zɑ:njә	(=lasagne)烤宽面条(上浇肉末番茄汁)
@@ -1300,11 +1300,11 @@ laserdisc	9		激光光盘；激光影碟
 laserjet	8		n. 激光打印机
 lash	5	læʃ	n. 鞭子, 鞭打, 睫毛, 责骂, 讽刺	vt. 鞭打, 摆动, 扎捆, 冲击, 讽刺, 煽动	vi. 冲洗, 鞭打, 责骂
 lash-up	10	'læʃʌp	a. 应急的	n. 应急的东西
-lashed	10	læʃt	a. 具睫毛的	v. 鞭打( lash的过去式和过去分词 ); 煽动; 紧系; 怒斥
+lashed	5	læʃt	a. 具睫毛的	v. 鞭打( lash的过去式和过去分词 ); 煽动; 紧系; 怒斥
 lasher	10	'læʃә	n. 堰, 堰下的水塘, 鞭打者
-lashes	10	læʃiz	n. 鞭挞( lash的名词复数 ); 鞭子; 突然猛烈的一击; 急速挥动	v. 鞭打( lash的第三人称单数 ); 煽动; 紧系; 怒斥
-lashing	8	'læʃiŋ	n. 鞭打, 痛骂, 叱责
-lashings	10	'læʃiŋz. -inz	n. （主英）大量；很多
+lashes	5	læʃiz	n. 鞭挞( lash的名词复数 ); 鞭子; 突然猛烈的一击; 急速挥动	v. 鞭打( lash的第三人称单数 ); 煽动; 紧系; 怒斥
+lashing	5	'læʃiŋ	n. 鞭打, 痛骂, 叱责
+lashings	5	'læʃiŋz. -inz	n. （主英）大量；很多
 lashins	10	'læʃiŋz; -inz	n. [复数] [英国口语]大量；许多(多指酒和饮料)
 lashkar	10	'læʃkɑ:	n. (=lascar)东印度的水手, 勤务兵
 lashless	10	'læʃlis	a. 无睫毛的
@@ -1321,17 +1321,17 @@ lass	5	læs	n. 少女, 爱人, 情妇
 lassalite	10	'læsә,lait	甲坡缕石
 lassenite	10	'læsә,nait	新鲜粗玻岩
 lasserane	10	'læsәrein	白龙胆烷
-lasses	10	læsiz	n. 小女孩, 少女, 女朋友( lass的复数形式 )
+lasses	5	læsiz	n. 小女孩, 少女, 女朋友( lass的复数形式 )
 lassi	10	ˈlæsi	n. 印度风味, 用酸奶制的甜品
 lassie	8	'læsi	n. 少女, 姑娘, 恋人
-lassies	10	ˈlæsiz	n. 少女( lassie的复数形式 )
+lassies	9	ˈlæsiz	n. 少女( lassie的复数形式 )	n. (Lassy)人名；(芬)拉叙
 lassitude	8	'læsitju:d	n. 疲倦, 疲乏, 无精神	[医] 倦怠
 lasso	8	'læsәu	n. 套索, 以套索捕	vt. 以套索捕
 lassock	10	'læsәk	n. <苏>小女孩,少女
 lassoed	10	ˈlæsəʊd	v. <美>用套索套捕( lasso的过去式和过去分词 )
 lassoer	10	'læsu:ər	使用套索的人
 lassoes	10	ˈlæsəʊz	n. <美>（套捕马、牛等用的）套索( lasso的复数形式 )	v. <美>用套索套捕( lasso的第三人称单数 )
-lassoing	10	ˈlæsəʊɪŋ	v. <美>用套索套捕( lasso的现在分词 )
+lassoing	8	ˈlæsəʊɪŋ	v. <美>用套索套捕( lasso的现在分词 )
 lassy	9		n. (Lassy)人名；(芬)拉叙
 last	1	lɑ:st	a. 最后的, 末尾的, 最近的	vi. 持续, 支持, 维持	vt. 使维持, 够...用	adv. 最后, 后来
 last but one	1		倒数第二
@@ -1367,7 +1367,7 @@ lastanox	10	'læstәnɔks	六丁基二锡烷
 lastblock	10	ˊlaːstˊblɒk	上一块
 laster	10	'lɑ:stә(r);'læstә(r)	n. 持久之人；上鞋楦的人
 lastex	10	'læsteks	n. 橡皮松紧线
-lasting	4	'lɑ:stiŋ	a. 永久的, 永恒的, 持久的	n. 厚实斜纹织物
+lasting	1	'lɑ:stiŋ	a. 永久的, 永恒的, 持久的	n. 厚实斜纹织物
 lastingly	9		[医]有残留性, 持久地, 耐久地
 lastly	5	'lɑ:stli	adv. 最后, 终于
 lastname	10	ˊlaːstneim	n. 姓
@@ -1384,9 +1384,9 @@ laszlo	9		拉斯洛（人名）
 lat	8	læt	n. 拉特(拉脱维亚货币单位)	[计] 本地传输协议
 latasuture	10	,lætә'sju:tʃә	侧缝
 latch	6	lætʃ	n. 门闩	vi. 上闩, 抓住, 占有	vt. 闩上	[计] 门闩线路; 锁存器
-latched	10	lætʃt	v. 理解( latch的过去式和过去分词 ); 纠缠; 用碰锁锁上（门等）; 附着（在某物上）
+latched	6	lætʃt	v. 理解( latch的过去式和过去分词 ); 纠缠; 用碰锁锁上（门等）; 附着（在某物上）
 latchet	10	'lætʃit	n. 鞋带
-latching	10	'lætʃiŋ	n. 封闭；封锁
+latching	6	'lætʃiŋ	n. 封闭；封锁
 latchkey	8	'lætʃki:	n. 弹簧锁钥匙
 latchkeys	10	ˈlætʃki:z	n. 闩锁钥匙, 弹簧锁钥匙( latchkey的复数形式 )
 latchstring	10	'lætʃstriŋ	n. 栓锁带
@@ -1404,7 +1404,7 @@ late-night	7	'leitnait	a. 深夜的,午夜的
 latebra	10	'lætibrә	卵黄心
 latebrose	10	'lætibrәuz	隐藏的
 latecomer	8	'leitkʌmә	n. 迟到者
-latecomers	10	ˈleitˌkʌməz	n. 迟到者( latecomer的复数形式 )
+latecomers	8	ˈleitˌkʌməz	n. 迟到者( latecomer的复数形式 )	n. 迟到者
 lated	10	'leitid	a. 迟到的；迟来的
 lateen	10	lә'ti:n	a. 大三角帆的	n. 大三角帆船
 lateener	10	læ'tiːn	a. (地中海上航行的)大三角帆船的；有大三帆的	n. 大三角帆船[亦作 lateener]
@@ -1447,7 +1447,7 @@ lateroversion	10	,lætәrәj'v\\\\:ʃәn	n. (尤指子宫的)侧倾
 laters	10	'leɪtə	adv. late的变形	adj. late 的一种比较级形式；稍迟的，较晚的	adv. late 的比较级 稍迟；后来；随后；较晚地
 latescence	10	leɪ'tesəns	n. 不明显状态；潜伏状态
 latescent	10	lei'tesәnt	a. 隐而不显的
-latest	5	'leitist	a. 最近的
+latest	1	'leitist	a. 最近的
 latewood	10	'leitwjd	n. 夏材
 latex	6	'leiteks	n. 乳液, 胶乳	[化] 胶乳
 lath	8	læθ. lɑ:θ	n. 板条
@@ -1458,16 +1458,16 @@ lathed	10	'lɑ:θt	v. 车床( lathe的过去式和过去分词 )
 lathee	10	'lɑ:ti:	n. 铁箍棒(印度人作武器的)
 latheman	10	'leiðmәn	n. 车床操作工人,车工
 lather	7	'læðә. 'lɑ:ðә	n. 肥皂泡	vt. 涂以肥皂泡
-lathered	10	ˈlæðəd	v. （指肥皂）形成泡沫( lather的过去式和过去分词 ); 用皂沫覆盖; <口>狠狠地打
-lathering	10	'lɑ:ðәriŋ;'læð-	n. 痛打, 怒骂
+lathered	7	ˈlæðəd	v. （指肥皂）形成泡沫( lather的过去式和过去分词 ); 用皂沫覆盖; <口>狠狠地打
+lathering	7	'lɑ:ðәriŋ;'læð-	n. 痛打, 怒骂
 latherometer	10	,lɑ:ðә'rɔmitә	泡沫仪
-lathers	10	ˈlæðəz	n. 肥皂泡( lather的名词复数 ); 紧张; 激动; （马的）汗沫	v. （指肥皂）形成泡沫( lather的第三人称单数 ); 用皂沫覆盖; <口>狠狠地打
+lathers	7	ˈlæðəz	n. 肥皂泡( lather的名词复数 ); 紧张; 激动; （马的）汗沫	v. （指肥皂）形成泡沫( lather的第三人称单数 ); 用皂沫覆盖; <口>狠狠地打
 lathery	10	'læðәri	a. 肥皂泡的, 充满泡沫的
-lathes	10	leɪðz	n. 车床( lathe的复数形式 )	v. 车床( lathe的第三人称单数 )
+lathes	7	leɪðz	n. 车床( lathe的复数形式 )	v. 车床( lathe的第三人称单数 )	n. 车床	vt. 用车床加工
 lathi	10	'lɑ:ti	n. (印度军警用的)包铁粗杖, 警棍
 lathing	10	'læθiŋ	n. 板条
 lathosterol	10	læθә'sterɔl	7-烯胆(甾)烷醇
-laths	10	lɑ:θs	n. 木板条, 条板( lath的名词复数 )
+laths	8	lɑ:θs	n. 木板条, 条板( lath的名词复数 )
 lathwork	10	'læθwә:k	n. 板条
 lathy	10	'læθi	a. 板条似的, 细长的
 lathyrism	10	'læθirizәm	n. 山黧豆中毒
@@ -1515,10 +1515,10 @@ latorex	10	'lætә,reks	红土砖壤性土, 红土砖块建材
 latrappite	10	'lætrә,pait	钙钛铌矿
 latria	10	lә'traiә	n. 专对天主的礼拜,专对天主的最高敬拜
 latrine	7	lә'tri:n	n. 厕所	[医] 坑厕, 沟厕
-latrines	10	ləˈtri:nz	n. （尤指营地）公共厕所( latrine的复数形式 )
+latrines	7	ləˈtri:nz	n. （尤指营地）公共厕所( latrine的复数形式 )
 latrobite	10	'lætrә,bait	淡红钙长石
 latrodectism	10	,lætrә'dektizm	毒蛛中毒
-lats	10	læts	[复]n.背阔肌
+lats	8	læts	[复]n.背阔肌
 latte	7	ˈlɑ:teɪ	n. 拿铁咖啡; （意大利语）牛奶
 latteen	10	læ'ti:n	a. (有)大三角帆的	n. 三角帆船
 latten	10	'lætn	n. 黄铜薄片, 锡板
@@ -1530,8 +1530,8 @@ latterly	6	'lætәli	adv. 近来, 最近
 lattermost	10	'lætәmәust	a. 最后的, 排在最后的
 lattice	5	'lætis	n. 格子, 组合格子, 格子状东西	vt. 制做格子, 使成格子状	[计] 格
 lattice-work	10	'lætɪsw'ɜ:k	晶格构造
-latticed	9	'lætist	a. 制成格状的, 装有格子的
-lattices	10	ˈlætɪsiz	n. 格子框架( lattice的复数形式 ); 类似格子框架的设计
+latticed	5	'lætist	a. 制成格状的, 装有格子的
+lattices	5	ˈlætɪsiz	n. 格子框架( lattice的复数形式 ); 类似格子框架的设计
 latticework	8	'lætiswә:k	n. 格子
 latticing	10	'lætisiŋ	n. 做格子, 装格子
 latticinio	10	,læti'tʃi:njәu	n. 不透明乳白玻璃
@@ -1558,11 +1558,11 @@ laudation	10	lɒ:'deiʃәn	n. 赞美, 赞赏
 laudative	10	'lɔ:dәtiv	a. 赞扬的, 颂扬性的, 表示赞美的
 laudator	10	lɔ:'deitә(r)	n. 赞美者,称赞者
 laudatory	8	'lɒ:dәtәri	a. 赞美的, 赞赏的
-lauded	9	lɔ:did	v. 称赞, 赞美( laud的过去式和过去分词 )
+lauded	6	lɔ:did	v. 称赞, 赞美( laud的过去式和过去分词 )
 lauder	7		n. 瞒汇漏税；洗矿槽（流槽, 出铁槽, 槽洗机）
 lauderdale	8		劳德戴尔
-lauding	10	lɔ:dɪŋ	v. 称赞, 赞美( laud的现在分词 )
-lauds	10	lɔ:dz	v. 称赞, 赞美( laud的第三人称单数 )
+lauding	6	lɔ:dɪŋ	v. 称赞, 赞美( laud的现在分词 )	n. 赞美, 称赞	vt. 赞美, 称赞
+lauds	6	lɔ:dz	v. 称赞, 赞美( laud的第三人称单数 )	n. 赞美, 称赞	vt. 赞美, 称赞
 laue	10	'lauә	劳厄（姓氏）
 laugh	1	lɑ:f	n. 笑, 笑声	vi. 笑, 大笑	vt. 以笑表示
 laugh at	1		嘲笑, 漠视, 因...发笑
@@ -1577,13 +1577,13 @@ laugh track	2	lɑ:f træk	笑声声带
 laugh-out-loud	10	lɑ:f aut laud	abbr. [网络俚语]LOL（大声笑）
 laughable	7	'lɑ:fәbl	a. 可笑的, 有趣的
 laughably	8	'lɑ:fәbli	adv. 荒唐可笑地, 有趣地
-laughed	10	'lɑ:ft	v. 笑( laugh的过去式和过去分词 ); 发笑; 嘲笑; （特别表示因成功而）处于有利地位
+laughed	1	'lɑ:ft	v. 笑( laugh的过去式和过去分词 ); 发笑; 嘲笑; （特别表示因成功而）处于有利地位
 laugher	9	'lɑ:fә(r);'læf-	n. 笑者,哄笑者, 好笑的一边倒比赛
-laughing	6	'lɑ:fiŋ	a. 一笑置之的, 高兴的	n. 笑
+laughing	1	'lɑ:fiŋ	a. 一笑置之的, 高兴的	n. 笑
 laughing-stock	10	'la:fɪŋ stɒk	n. 笑柄
 laughingly	8	ˈlɑ:fɪŋli	adv. 笑着地, 可笑地; 笑哈哈
 laughingstock	8	'lɑ:fiŋstɒk	n. 笑柄
-laughs	10	lɑ:fs	n. 笑声( laugh的名词复数 ); 笑态; 笑料	v. 笑( laugh的第三人称单数 ); 发笑; 嘲笑; （特别表示因成功而）处于有利地位
+laughs	1	lɑ:fs	n. 笑声( laugh的名词复数 ); 笑态; 笑料	v. 笑( laugh的第三人称单数 ); 发笑; 嘲笑; （特别表示因成功而）处于有利地位
 laughter	3	'lɑ:ftә	n. 笑, 笑声	[医] 笑, 大笑
 laughton	8	'lɔ:tn	n. [姓氏]劳顿
 laughy	10	'lɑ:fi;'læfi	a. 想笑的, 好笑的	n. 闹剧
@@ -1601,25 +1601,25 @@ launch out into	2		开始认真, 着手进行
 launch pad	3		发射台
 launch vehicle	2		运载火箭
 launch window	2	lɔ:ntʃ ˈwindəu	n. （为完成特定任务而发射宇宙飞船时的）发射时限, 发射窗
-launched	10	lɔ:ntʃt	v. 发射( launch的过去式和过去分词 ); [计算机]开始（应用程序）; 发动; 开展（活动、计划等）
+launched	2	lɔ:ntʃt	v. 发射( launch的过去式和过去分词 ); [计算机]开始（应用程序）; 发动; 开展（活动、计划等）
 launcher	6	'lɒ:ntʃә	n. 发射者, 发射台
-launchers	10	'lɔːn(t)ʃə	n. 发射器；发射台；发射者
-launching	6	'lɔ:ntʃiŋ, 'lɑ:ntʃiŋ	n. 发射, 船下水, 下水典礼, 开办
+launchers	6	'lɔːn(t)ʃə	n. 发射器；发射台；发射者
+launching	2	'lɔ:ntʃiŋ, 'lɑ:ntʃiŋ	n. 发射, 船下水, 下水典礼, 开办
 launchman	10	'lɔ:ntʃmәn	艇员, 水手
 launchpad	9		[计][OS/2]快速启动板
 launchways	10	'lɔ:ntʃweiz	(船的)下水滑[溜放]台
 laund	10	'lɔ:nd	abbr. launder 流水槽; 洗涤; laundry 洗衣店; 要洗的衣服
 launder	6	'lɒ:ndә	n. 流水槽	v. 洗衣, 烫衣
 launderability	10	'lɔ:ndәrә'biliti	可[耐]洗涤性
-laundered	9	ˈlɔ:ndəd	v. 洗（衣服等）, 洗烫（衣服等）( launder的过去式和过去分词 ); <非正>洗（黑钱）（把非法收入改头换面
+laundered	6	ˈlɔ:ndəd	v. 洗（衣服等）, 洗烫（衣服等）( launder的过去式和过去分词 ); <非正>洗（黑钱）（把非法收入改头换面
 launderer	8		n. 洗衣工
 launderette	7	.lɒ:ndә'ret	n. 自助洗衣店
-launderettes	10	,lɔ:ndə'ret, ,lɑ:n-	n. 自助洗衣店
+launderettes	7	,lɔ:ndə'ret, ,lɑ:n-	n. 自助洗衣店
 laundering	6	'lɔ:ndәriŋ. 'lɑ:n-	n. 洗烫
-launders	10	ˈlɔ:ndəz	v. 洗（衣服等）, 洗烫（衣服等）( launder的第三人称单数 ); <非正>洗（黑钱）（把非法收入改头换面
+launders	6	ˈlɔ:ndəz	v. 洗（衣服等）, 洗烫（衣服等）( launder的第三人称单数 ); <非正>洗（黑钱）（把非法收入改头换面
 laundress	8	'lɒ:ndris	n. 洗衣女工
 laundrette	9	'lɔ:ndret	n. （装有投币洗衣机的）自动洗衣店
-laundries	10	ˈlɔ:ndriz	n. 洗衣店( laundry的名词复数 ); 洗好的衣服; 待洗的衣服; 洗衣物
+laundries	4	ˈlɔ:ndriz	n. 洗衣店( laundry的名词复数 ); 洗好的衣服; 待洗的衣服; 洗衣物
 laundromat	7	'lɑ:ndrә,mæt, lɔ:n-	n. 自助洗衣店, 自动洗衣店
 laundry	4	'lɒ:ndri	n. 洗衣店, 洗好的衣服, 洗涤	[机] 洗衣作, 洗衣店, 洗衣房
 laundry basket	4	ˈlɔ:ndri ˈbɑ:skit	洗衣筐
@@ -1643,7 +1643,7 @@ laurel-green	10	'lɔrәl^ri:n;'lɔ:-	a. 浅绿色的,浅橄榄色的
 laureline	10	'lɔ:rәli:n	月桂碱, 劳瑞灵
 laurelled	10	'lɔr(ә)ld	a. 戴桂冠的, 获得荣誉的
 laurelliptine	10	'lɔ:rәlipti:n	劳瑞亭
-laurels	8		n. 荣誉, 胜利, 名声
+laurels	6		n. 荣誉, 胜利, 名声
 lauren	7		n. 劳伦（姓氏）
 laurence	6	'lɔrәns	n. 劳伦斯（男子名）；闪烁景
 laurent	7	'lɔrәnt	n. 劳伦（法国数学家）
@@ -1690,10 +1690,10 @@ lavalliere	10	lævəlɪ'əeə	n. （项链上的）宝石垂饰
 lavash	10	'lɑ:,vɑ:ʃ	n. 亚美尼亚式面包(细长、扁平、松脆)
 lavation	10	lә'veiʃәn	n. 洗涤	[医] 灌洗, 洗出法
 lavatorial	9	lævә'tɔ:riәl	a. 厕所的, 洗涤的, 低级粗俗的
-lavatories	10	ˈlævətəriz	n. 厕所( lavatory的名词复数 ); 抽水马桶; 公共厕所（或卫生间、洗手间、盥洗室）; 浴室水池
+lavatories	5	ˈlævətəriz	n. 厕所( lavatory的名词复数 ); 抽水马桶; 公共厕所（或卫生间、洗手间、盥洗室）; 浴室水池
 lavatory	5	'lævәtәri	n. 洗脸盆, 厕所
 lave	9	leiv	vt. 沐浴, 洗	n. 剩余物
-laved	10	leɪvd	v. <文> 洗涤( lave的过去式和过去分词 ); 给…沐浴; （水）冲刷; 沿…流淌
+laved	9	leɪvd	v. <文> 洗涤( lave的过去式和过去分词 ); 给…沐浴; （水）冲刷; 沿…流淌
 laveer	10	lə'viə	vi. [古语]迎风驶帆
 lavement	10	'leivmәnt	n. 灌洗	[医] 灌洗, 洗出法
 lavena	10	'levәnә	拉维纳原色薄呢
@@ -1707,13 +1707,13 @@ laverne	8	lә'v\\\\:n	n. 拉维恩(Verna的异体)(f.)
 laverock	10	'lævәrәk	n. 云雀
 lavery	9		n. (Lavery)人名；(瑞典)拉韦吕；(英)莱弗里
 lavialite	10	'læviә,lait	残拉角闪岩
-laving	10	leɪvɪŋ	v. <文> 洗涤( lave的现在分词 ); 给…沐浴; （水）冲刷; 沿…流淌
+laving	9	leɪvɪŋ	v. <文> 洗涤( lave的现在分词 ); 给…沐浴; （水）冲刷; 沿…流淌
 lavinia	8	lə'viniə	n. 拉维尼娅（拉丁努斯之女）；（拉）拉维妮娅（女子名）
 lavipeditum	10	,lævi'peditәm	足浴
 lavish	5	'læviʃ	a. 大方的, 丰富的, 浪费的	vt. 浪费, 滥用, 慷慨给予
-lavished	10	ˈlæviʃt	v. 过分给予, 滥施( lavish的过去式和过去分词 )
-lavishes	10	ˈlæviʃiz	v. 过分给予, 滥施( lavish的第三人称单数 )
-lavishing	10	ˈlæviʃɪŋ	v. 过分给予, 滥施( lavish的现在分词 )
+lavished	5	ˈlæviʃt	v. 过分给予, 滥施( lavish的过去式和过去分词 )
+lavishes	5	ˈlæviʃiz	v. 过分给予, 滥施( lavish的第三人称单数 )
+lavishing	5	ˈlæviʃɪŋ	v. 过分给予, 滥施( lavish的现在分词 )
 lavishly	6	'læviʃli	adv. 浪费地, 丰富地
 lavishment	10	'læviʃmәnt	n. 浪费, 滥花
 lavishness	9	'lævɪʃnəs	n. 浪费, 过度
@@ -1758,10 +1758,10 @@ lawlessly	10	'lɔ:ləslɪ	adv. 非法地
 lawlessness	7	'lɔ:ləsnəs	n. 不服从法律; 不受法律制约; 未实施法律; 目无法纪
 lawlor	9		n. (Lawlor)人名；(英)劳勒
 lawmaker	4	lɒ:'meikә	n. 立法者
-lawmakers	10	ˈlɔ:meikəz	n. 立法者( lawmaker的复数形式 )
+lawmakers	4	ˈlɔ:meikəz	n. 立法者( lawmaker的复数形式 )	n. 立法者
 lawmaking	8	lɒ:'meikiŋ	n. 立法
 lawman	7	'lɔ:mәn	n. [律] 执法官, 警察, 警官
-lawmen	10	'lɔːmən	n. 执法者；警官；警察
+lawmen	7	'lɔːmən	n. 执法者；警官；警察
 lawmonger	10	'lɔ:,mʌŋ^ә(r)	n. 讼棍,恶讼师
 lawn	3	lɒ:n	n. 草地, 草坪, 上等细麻布	[机] 细筛
 lawn chair	3		（美）草坪躺椅
@@ -1769,7 +1769,7 @@ lawn party	3	lɔ:n ˈpɑ:ti	游园会
 lawn tennis	3	lɔ:n ˈtenis	n. 草地网球
 lawn-mower	10	'lɔ:nm'əʊər	割草机; 割草机式记录器
 lawnmower	7		n. 刈割者, 草坪割草机, 割草机	[电] 剪草机型放大器
-lawns	10	'lɔ:nz	n. 草地, 草坪( lawn的复数形式 ); 上等细棉布（或麻布）
+lawns	3	'lɔ:nz	n. 草地, 草坪( lawn的复数形式 ); 上等细棉布（或麻布）
 lawny	10	'lɒ:ni	a. 草坪的, 似草坪的, 似细麻布的
 lawrence	3	'lɔrәns	n. 劳伦斯（男子名）
 lawrencium	10	lɒ'rensiәm	n. 铹	[化] 铹Lr
@@ -1789,7 +1789,7 @@ lax	6	læks	a. 松的, 不严格的, 腹泻的, 松弛的	n. 腹泻, 松元音
 laxation	10	læk'seiʃәn	n. 松弛, 驰缓, 轻泻剂	[医] 排粪, 松驰
 laxative	7	'læksәtiv	a. 通便的, 轻度腹泻的	n. 通泻剂, 缓泻药
 laxativeness	10	'læksətɪvnəs	n. 轻度腹泻, 放肆
-laxatives	10	'læksətɪvz	n. 轻泻剂, 通便剂( laxative的复数形式 )
+laxatives	7	'læksətɪvz	n. 轻泻剂, 通便剂( laxative的复数形式 )
 laxer	10	læksə	a. 不严格的( lax的比较级 ); 马虎的; 松懈的; <医>（肠）宽松的
 laxitas	10	'læksitәs	松弛, 无紧张
 laxite	10	'læksait	机械碎屑岩
@@ -1852,7 +1852,7 @@ lay-by	10	'leibai	n. 路侧停车带
 lay-out	10	lei aut	规划
 lay-woman	10	'leɪ,wʊmən	n. 女信徒
 layabout	8	'leiәbajt	n. 懒汉
-layabouts	10	ˈleɪəˌbaʊts	n. 无业游民, 游手好闲之徒( layabout的复数形式 )
+layabouts	8	ˈleɪəˌbaʊts	n. 无业游民, 游手好闲之徒( layabout的复数形式 )
 layard	9	leәd	莱亚德(姓氏)
 layaway	9	ˈleɪəweɪ	保留供将来客户付清货款的商品
 layback	10	'leɪbæk	返回距离
@@ -1865,22 +1865,22 @@ layer change	3		图层变化
 layer order	3		图层顺序
 layer upon layer	3		一层又一层,层层叠叠
 layerage	10	'leiәridʒ	n. 压条法
-layered	6	'leiәd	a. 层状的；分层的
-layering	7	'leiәriŋ	[计] 分层	[医] 分层
+layered	3	'leiәd	a. 层状的；分层的
+layering	3	'leiәriŋ	[计] 分层	[医] 分层
 layette	9	lei'et	[医] 新生儿衣被
 layettes	10	leɪ'jet	n. 婴儿的全套服装；初生婴儿的全套用品
 layfield	8		n. (Layfield)人名；(英)莱菲尔德
 layfolk	10	'leifәuk	n. 俗人,普通人
-laying	7	'leiiŋ	[计] 布置, 敷设	[化] 敷设; 铺设(管道等)
+laying	1	'leiiŋ	[计] 布置, 敷设	[化] 敷设; 铺设(管道等)
 layman	6	'leimәn	n. 俗人, 门外汉, 凡人	[医] 外行, 业外人
-laymen	10	'leimәn	n. 非专业人员（外行）
+laymen	6	'leimәn	n. 非专业人员（外行）
 layoff	5	'leiɒf	n. 临时解雇, 操作停止, 活动停止期间
-layoffs	10	ˈleɪɔ:fs	n. 临时解雇( layoff的复数形式 ); 停工, 停止活动
+layoffs	5	ˈleɪɔ:fs	n. 临时解雇( layoff的复数形式 ); 停工, 停止活动
 layout	4	'leiaut	n. 布局, 陈列, 规划图, 页面布局, 版面编排	[计] 页面布局, 版面
 layover	8	'leiәuvә	n. 中途短暂的停留
 laypeople	8	'leɪpi:pl	n. 外行, 非专业人员, 未担任神职的一般信徒
 layperson	7	'leip\\\\:sәn	n. 外行
-lays	10	leiz	v. 打赌( lay的第三人称单数 ); 提出; 放置; 铺
+lays	1	leiz	v. 打赌( lay的第三人称单数 ); 提出; 放置; 铺
 layshaft	10	'leiʃæft	n. 副轴
 laystall	10	'leistɔ:l	n. 垃圾堆
 layton	8		n. (Layton)人名；(英、德)莱顿
@@ -1895,15 +1895,15 @@ lazaretto	10	,læzә'retәu	n. 传染病医院, 检疫所	[法] 检疫船, 检�
 lazarevicite	10	,læzә'evi,sait	方辉砷铜矿
 lazarus	8	'læzәrәs	n. 乞丐, 穷人
 laze	7	leiz	vi. 偷懒, 混日子	vt. 消磨	n. 懒散
-lazed	10	leɪzd	v. 混日子( laze的过去式和过去分词 ); 懒散; 闲散; 闲散地打发时间
+lazed	7	leɪzd	v. 混日子( laze的过去式和过去分词 ); 懒散; 闲散; 闲散地打发时间
 lazenby	9		n. (Lazenby)人名；(英)拉曾比
-lazes	10	leɪziz	v. 混日子( laze的第三人称单数 ); 懒散; 闲散; 闲散地打发时间
+lazes	7	leɪziz	v. 混日子( laze的第三人称单数 ); 懒散; 闲散; 闲散地打发时间
 lazialite	10	'leiziә,lait	蓝方石
-lazier	10	ˈleiziə	a. 无精打采的( lazy的比较级 ); 不愿工作的; 行进缓慢的; 没下工夫的
-laziest	10	'leɪzɪɪst	a. 无精打采的( lazy的最高级 ); 不愿工作的; 行进缓慢的; 没下工夫的
+lazier	4	ˈleiziə	a. 无精打采的( lazy的比较级 ); 不愿工作的; 行进缓慢的; 没下工夫的
+laziest	4	'leɪzɪɪst	a. 无精打采的( lazy的最高级 ); 不愿工作的; 行进缓慢的; 没下工夫的
 lazily	7	'leizili	adv. 懒洋洋地
 laziness	7	'leizinis	n. 怠惰, 无精打采
-lazing	10	leɪzɪŋ	v. 混日子( laze的现在分词 ); 懒散; 闲散; 闲散地打发时间
+lazing	7	leɪzɪŋ	v. 混日子( laze的现在分词 ); 懒散; 闲散; 闲散地打发时间
 lazio	8	'lɑ:tsiәj	拉齐奥区[意大利行政区名]
 lazuli	8	'læzjulai	n. (=lapis lazuli)天青石, 青金石
 lazuline	10	'læzjuli:n	a. 青金石蓝的,天青石蓝的
@@ -1949,10 +1949,10 @@ leach	6	li:tʃ	vt. 过滤, 萃取	vi. 滤掉	n. 过滤, 过滤器, 沥出物
 leachability	10	,li:tʃә'biliti	n. 可滤取, 可滤去
 leachable	10	'li:tʃәbl	a. 可滤取的, 可滤去的
 leachate	8	'li:tʃeit	[机] 沥滤液
-leached	10	'li:tʃt	v. <术>（将化学品、矿物质等）过滤( leach的过去式和过去分词 ); （液体）过滤, 滤去
+leached	6	'li:tʃt	v. <术>（将化学品、矿物质等）过滤( leach的过去式和过去分词 ); （液体）过滤, 滤去
 leacher	10	'li:tʃә	浸出器
-leaches	10	li:tʃiz	n. <术>（将化学品、矿物质等）过滤( leach的名词复数 ); （液体）过滤, 滤去
-leaching	8	'li:tʃiŋ	[计] 浸提, 浸析	[化] 浸取; 浸提; 沥滤; 沥取; 液固萃取
+leaches	6	li:tʃiz	n. <术>（将化学品、矿物质等）过滤( leach的名词复数 ); （液体）过滤, 滤去
+leaching	6	'li:tʃiŋ	[计] 浸提, 浸析	[化] 浸取; 浸提; 沥滤; 沥取; 液固萃取
 leachy	10	'li:tʃi	a. 有气孔的, 能渗透的
 lead	1	li:d. led	n. 铅, 铅条, 领导, 超前量, 领引, 榜样, 主角, 导线	vt. 引导, 带领, 领导, 指挥, 致使, 加铅于, 用铅包	vi. 领导, 带头, 导致, 用测深锤测深, 被铅覆盖	a. 带头的, 最重要的
 lead a life	1		过活,过日子
@@ -1966,7 +1966,7 @@ lead on	1	li:d ɔn	劝诱, 哄骗; 带领…继续前进; 走在前面
 lead out	1		开始
 lead pencil	4	li:d ˈpensəl	n. （石墨）铅笔
 lead role	1		主要角色,主角
-lead shot	2	ˌled ˈʃɒt	铅粒
+lead shot	1	ˌled ˈʃɒt	铅粒
 lead singer	3	li:d ˈsɪŋə	n. 主唱, 领唱
 lead story	1		重要新闻；头条新闻
 lead the fashion	2		创立新式样,开创新风尚
@@ -1991,19 +1991,19 @@ leaderboard	8	'li:dərbɔ:d	n. （尤指高尔夫锦标赛的）选手积分榜
 leaderette	10	.li:dә'ret	n. 简短社论, 编者按
 leaderless	8		a. 无领袖的, 无领导的
 leadership	2	'li:dәʃip	n. 领导能力, 领导阶层
-leaderships	10	ˈli:dəʃips	n. 领导( leadership的复数形式 ); 领导权; 领导阶层; 领导才能
+leaderships	2	ˈli:dəʃips	n. 领导( leadership的复数形式 ); 领导权; 领导阶层; 领导才能
 leaderstone	10	'li:dәstәun	脉壁泥
 leadfair	10	'li:dfeә	导缆装置
 leadhillite	10	'ledhi,lait	硫碳酸铅矿
-leading	2	'li:diŋ	n. 领导, 指挥, 神示, 铅板	a. 领导的, 主要的, 在前的
-leading article	2		主要文章	[经] 吸引顾客的特别廉价商品
-leading figure	2		领导人物,主要人物
-leading lady	2	ˈli:diŋ ˈleidi	n. 饰女主角的演员
-leading light	2		要人,显贵
-leading man	2	ˈli:diŋ mæn	n. 饰男主角的演员
-leading note	2	ˈli:diŋ nəut	n. 导音
-leading off	2	ˈli:diŋ ɔf	衍生
-leading part	2		主要角色,主角
+leading	1	'li:diŋ	n. 领导, 指挥, 神示, 铅板	a. 领导的, 主要的, 在前的
+leading article	1		主要文章	[经] 吸引顾客的特别廉价商品
+leading figure	1		领导人物,主要人物
+leading lady	1	ˈli:diŋ ˈleidi	n. 饰女主角的演员
+leading light	1		要人,显贵
+leading man	1	ˈli:diŋ mæn	n. 饰男主角的演员
+leading note	1	ˈli:diŋ nəut	n. 导音
+leading off	1	ˈli:diŋ ɔf	衍生
+leading part	1		主要角色,主角
 leading seaman	5		（英国）上等水兵
 leading-edge	10	ˈli:dɪŋ	a. （技术上）最先进的
 leading-zero	10	'ledɪŋz'ɪərəʊ	前导零
@@ -2044,38 +2044,38 @@ leaf-shaped	10	'li:fʃ'eɪpt	adj. 叶子形的，叶状的
 leaf-stalk	10	'li:fst'ɔ:k	n. 叶柄
 leafage	10	'li:fidʒ	n. 叶子
 leafcutter	10	'li:f,kʌtә(r)	ant[昆]南美切叶蚁
-leafed	9	lift	a. 有叶的
+leafed	2	lift	a. 有叶的
 leafhopper	9	'li:f,hɔpә(r)	n. [昆]叶蝉
 leafiness	10	'li:finis	n. 多叶, 叶茂盛
-leafing	10	'li:fiŋ	n. 发叶；金属粉末悬浮现象 出叶；叶浮
+leafing	2	'li:fiŋ	n. 发叶；金属粉末悬浮现象 出叶；叶浮
 leafit	10	'li:fit	小叶
 leafless	7	'li:flis	a. 无叶的
 leaflet	3	'li:flit	n. 小叶, 传单	[医] 小叶
 leafleteer	10	,li:fli'tiә(r)	n. 发传单的人
-leaflets	10	ˈli:flits	n. 传单, 散页印刷品( leaflet的复数形式 )
+leaflets	3	ˈli:flits	n. 传单, 散页印刷品( leaflet的复数形式 )
 leaflike	10	'li:flaɪk	a. 像叶子的, 成薄片的
-leafs	10	liːf	n. 叶子；（书籍等的）一张；扇页	vi. 生叶；翻书页	vt. 翻…的页, 匆匆翻阅	n. (Leaf)人名；(英)利夫
+leafs	2	liːf	n. 叶子；（书籍等的）一张；扇页	vi. 生叶；翻书页	vt. 翻…的页, 匆匆翻阅	n. (Leaf)人名；(英)利夫
 leafstalk	10	'li:fstɔ:k	n. 叶柄
 leafy	5	'li:fi	a. 叶茂盛的, 多叶的, 叶状的
 league	2	li:g	n. 同盟, 联盟, 盟约	v. 组联盟, (使)加盟
 league member	2		团员
 league table	2	li:ɡ ˈteibl	n. 比赛成绩表, 比赛名次表
-leagued	10	'li:ɡd	v. 联盟( league的过去式和过去分词 ); 等级; （运动）俱乐部的联合会; 里格（长度单位, 约等于 3 英里）
+leagued	2	'li:ɡd	v. 联盟( league的过去式和过去分词 ); 等级; （运动）俱乐部的联合会; 里格（长度单位, 约等于 3 英里）
 leaguer	7	'li:gә	n. 围攻, 盟员	vt. 围攻
 leaguerer	10	'liːgə	[古语]	n. 周围；包围；围攻；围城；围攻期间；围攻部队	vt. 围困；围攻
-leagues	10	'li:ɡz	n. 联盟( league的名词复数 ); 等级; （运动）俱乐部的联合会; 里格（长度单位, 约等于 3 英里）	v. 联盟( league的第三人称单数 ); 等级; （运动）俱乐部的联合会; 里格（长度单位, 约等于 3 英里）
-leaguing	10	'li:ɡɪŋ	v. 联盟( league的现在分词 ); 等级; （运动）俱乐部的联合会; 里格（长度单位, 约等于 3 英里）
+leagues	2	'li:ɡz	n. 联盟( league的名词复数 ); 等级; （运动）俱乐部的联合会; 里格（长度单位, 约等于 3 英里）	v. 联盟( league的第三人称单数 ); 等级; （运动）俱乐部的联合会; 里格（长度单位, 约等于 3 英里）
+leaguing	2	'li:ɡɪŋ	v. 联盟( league的现在分词 ); 等级; （运动）俱乐部的联合会; 里格（长度单位, 约等于 3 英里）
 leah	8	liә	n. 利亚(<<圣经>>故事人物)
 leak	4	li:k	n. 漏洞, 漏处, 漏出, 泄漏	vi. 漏, 泄漏	vt. 使渗漏
 leak out	4		漏出, 泄漏
 leakage	6	'li:kidʒ	n. 漏, 漏出物, 泄漏	[化] 漏电; 漏水; 漏气; 渗漏; 漏失量; 漏出量
-leakages	10	'li:kɪdʒɪz	n. 泄露; 漏( leakage的复数形式 ); 漏出; 漏出物; 渗漏物
-leaked	7		vbl. 漏的
+leakages	6	'li:kɪdʒɪz	n. 泄露; 漏( leakage的复数形式 ); 漏出; 漏出物; 渗漏物
+leaked	4		vbl. 漏的
 leaker	8		[机] 漏水铸件, 漏箱
 leakey	9	'li:ki:	n. 李基（姓氏）
 leakier	10	ˈli:ki:ə	a. 有漏洞的, 有漏隙的, 渗漏的( leaky的比较级 )
 leakiness	10	'li:kinis	n. 泄漏, 易泄漏秘密, 爱哭	[化] 漏泄程度
-leaking	7	'li:kiŋ	[机] 漏, 漏泄
+leaking	4	'li:kiŋ	[机] 漏, 漏泄
 leakproof	10	'li:kpru:f	a. 防漏的, 不漏的	[化] 防漏的
 leaky	6	'li:ki	a. 有漏洞的, 易泄漏秘密的, 爱哭的	[电] 漏的
 leal	9	li:l	a. 忠实的, 诚实的
@@ -2095,11 +2095,11 @@ lean towards	2		朝…倾斜,倾向于…
 lean-burn	10	'li:nb'ɜ:n	稀燃
 lean-to	10	'li:ntu:	n. 披屋	a. 单坡的
 leander	9	li: 'ændә( r)	n. 利安得（希腊传说中海洛的情人）
-leaning	7	'li:niŋ	n. 倾斜, 倾向, 爱好
-leanings	10	ˈli:nɪŋz	n. 倾向, 爱好, 偏爱( leaning的复数形式 )
+leaning	2	'li:niŋ	n. 倾斜, 倾向, 爱好
+leanings	2	ˈli:nɪŋz	n. 倾向, 爱好, 偏爱( leaning的复数形式 )
 leanne	8		n. 琳恩（女子名）
 leanness	9	'li:nnis	n. 贫瘠, 无脂肪, 贫弱
-leant	10	lent	lean的过去式和过去分词
+leant	2	lent	lean的过去式和过去分词	n. 瘦肉, 倾斜, 倾斜度	a. 瘦的, 贫乏的, 歉收的	vi. 倚靠, 倾斜, 依赖
 leap	3	li:p	n. 跳跃, 剧增, 急变, 被越过之物	vi. 跳跃, 突然经过	vt. 跃过, 使跃过
 leap against	3		靠着...
 leap at	3		急于接受,欣然接受,抢着…
@@ -2111,12 +2111,12 @@ leap year	3		闰年
 leap-frogging	10	'li:pfr'ɒɡɪŋ	跳蛙式
 leaper	8		n. 跳跃者
 leapfrog	7	'li:pfrɒg	n. 跳背游戏, 竞相提高	vi. 跳背, 交替前进	vt. 跃过
-leapfrogged	10	ˈli:pˌfrɔɡd	v. 跳背, 交替前进, 跃过( leapfrog的过去式和过去分词 )
-leapfrogs	10	ˈli:pˌfrɔɡz	v. 跳背, 交替前进, 跃过( leapfrog的第三人称单数 )
-leaping	8	'li:piŋ	a. 跳跃的, 跳跃而行的
+leapfrogged	7	ˈli:pˌfrɔɡd	v. 跳背, 交替前进, 跃过( leapfrog的过去式和过去分词 )
+leapfrogs	7	ˈli:pˌfrɔɡz	v. 跳背, 交替前进, 跃过( leapfrog的第三人称单数 )
+leaping	3	'li:piŋ	a. 跳跃的, 跳跃而行的
 leapingly	10	'li:pɪŋlɪ	adv. 跳跃地, 用于跳跃地
-leaps	10	li:ps	n. 跳跃, 飞跃( leap的名词复数 ); 激增	v. 跳( leap的第三人称单数 ); 猛然行动; 骤增; 剧增
-leapt	10	lept	leap的过去式和过去分词
+leaps	3	li:ps	n. 跳跃, 飞跃( leap的名词复数 ); 激增	v. 跳( leap的第三人称单数 ); 猛然行动; 骤增; 剧增
+leapt	3	lept	leap的过去式和过去分词	n. 跳跃, 剧增, 急变, 被越过之物	vi. 跳跃, 突然经过	vt. 跃过, 使跃过
 leapyear	10	'li:pjә:	闰年
 lear	5	liә	n. 李尔
 learn	1	lә:n	vt. 学习；认识到；得知
@@ -2128,34 +2128,34 @@ learn of	1		听说..., 获悉...
 learn off	1		牢记,背熟
 learn the rope	3		熟悉情况
 learnable	9	'l\\\\:nәbl	a. 可学会的, 可习得的
-learned	4	'lә:nid	a. 有学问的, 学术上的	learn的过去式和过去分词
-learned profession	4		需要高深学问的职业（尤指牧师、律师、医生等职业）
-learned response	4	ˈlə:nid riˈspɔns	习得反应
+learned	1	'lә:nid	a. 有学问的, 学术上的	learn的过去式和过去分词
+learned profession	3		需要高深学问的职业（尤指牧师、律师、医生等职业）
+learned response	1	ˈlə:nid riˈspɔns	习得反应
 learner	4	'lә:nә	n. 学习者, 初学者
 learner driver	4	ˈlɜ:nə ˈdraivə	学习司机
-learners	10	'lɜ:nəz	n. 学习者, 初学者, 见习驾驶员( learner的复数形式 )
+learners	4	'lɜ:nəz	n. 学习者, 初学者, 见习驾驶员( learner的复数形式 )
 learnery	10	'lә:nәri	[美]女子寄宿学校
-learning	2	'lә:niŋ	n. 学问, 学识, 学习	[计] 学习
-learning ability	2	ˈlə:niŋ əˈbiliti	学习能力，迷津学习能力
+learning	1	'lә:niŋ	n. 学问, 学识, 学习	[计] 学习
+learning ability	1	ˈlə:niŋ əˈbiliti	学习能力，迷津学习能力
 learning disability	3	ˈlə:niŋ ˌdisəˈbiliti	无学习能力
 learning disabled	3		有学习障碍的; 无学习能力的
 learning disorder	3	ˈlə:niŋ disˈɔ:də	学习障碍
-learns	10	lə:nz	v. 学习( learn的第三人称单数 ); 学会; 得知; 记住
-learnt	10	lә:nt	learn的过去式和过去分词
+learns	1	lə:nz	v. 学习( learn的第三人称单数 ); 学会; 得知; 记住
+learnt	1	lә:nt	learn的过去式和过去分词	vt. 学习；认识到；得知
 leary	9	'liәri	a. 猜疑的（等于leery）
 leas	10	'li:z	abbr. leading-edge actuation system 翼或螺旋桨之前缘刺激系统; lower-echelon
 lease	3	li:s	n. 租约, 租期, 租	vt. 出租, 租出, 租得
 lease-lend	10	'li:s'lend	a. (=lend-lease)资金援助的
 leaseback	10	'li:sbæk	n. 回[反]租,售后回租
-leased	7		[计] 租用的
+leased	3		[计] 租用的
 leasehold	7	'li:shәuld	a. 租赁的	n. 租赁权, 租赁
 leaseholder	8	'li:shәuldә	n. 租赁人	[法] 租借人, 承租人, 租地人
-leaseholders	10	ˈli:sˌhəʊldəz	n. 租贷人( leaseholder的复数形式 )
+leaseholders	8	ˈli:sˌhəʊldəz	n. 租贷人( leaseholder的复数形式 )
 leash	5	li:ʃ	n. (拴狗颈的)皮带	vt. 以皮带束缚, 束缚
-leashed	9	liːʃ	n. 皮带；束缚	vt. 束缚；用皮带绑住
-leashes	10	li:ʃiz	n. 拴猎狗的皮带( leash的名词复数 )
-leashing	10	liːʃ	n. 皮带；束缚	vt. 束缚；用皮带绑住
-leasing	7	'li:siŋ	n. 说谎
+leashed	5	liːʃ	n. 皮带；束缚	vt. 束缚；用皮带绑住
+leashes	5	li:ʃiz	n. 拴猎狗的皮带( leash的名词复数 )
+leashing	5	liːʃ	n. 皮带；束缚	vt. 束缚；用皮带绑住
+leasing	3	'li:siŋ	n. 说谎
 least	1	li:st	n. 最少, 最小, 最小限度	a. 最少的, 最小的	adv. 最小, 最少
 least of all	1		最不
 leastways	10	'li:stweiz	adv. 至少, 无论如何
@@ -2170,17 +2170,17 @@ leatherback	9	'leðәbæk	n. 棱皮龟
 leatherboard	10	'leðәbɔ:d	n. 仿皮革纸板
 leatherbound	9	leðər'baʊnd	皮面精装的
 leathercraft	10	'leðәkrɑ:ft;-kræft	n. 皮革艺品, 皮革手工技巧
-leathered	9	'leðə	n. 皮革；皮革制品	vt. 用皮革包盖；抽打	a. 皮的；皮革制的	n. (Leather)人名；(英)莱瑟
+leathered	3	'leðə	n. 皮革；皮革制品	vt. 用皮革包盖；抽打	a. 皮的；皮革制的	n. (Leather)人名；(英)莱瑟
 leatherette	8	,leðә'ret	n. 人造革	[化] 人造革
 leatherhead	8	'leðәhed	n. 呆头, 更夫
 leatheriness	10	ˊleðәrinis	n. 皮似;皮质
-leathering	10	'leðәriŋ	皮革面
+leathering	3	'leðәriŋ	皮革面
 leatherjacket	10	'leðә,dʒækit	长脚蝇的蛆
 leatherleaf	10	'leðәli:f	n. 羽叶
 leathern	10	'leðәn	a. 皮的, 皮制的
 leatherneck	10	'leðәnek	n. 海军陆战队员
 leatheroid	10	'leðәrɒid	n. 人造革, 纸皮	[机] 纸皮, 薄钢纸
-leathers	10	ˈleðəz	n. 皮, 皮革( leather的名词复数 )
+leathers	3	ˈleðəz	n. 皮, 皮革( leather的名词复数 )
 leatherware	10	'leðәweә(r)	n. [总称]皮革制品
 leatherwork	10	'leðəwɜ:k	皮革制品, 皮革装璜
 leatherworker	10	'leðә,w\\\\:kә(r)	n. 皮革工人
@@ -2212,14 +2212,14 @@ leave word	1		留言
 leave word with	1		给…留言
 leaved	9	li:vd	a. 有叶的
 leaven	8	'levn	n. 酵母, 促使渐变的因素	vt. 使发酵, 渐变
-leavened	9	ˈlevənd	a. 加酵母的	v. 使（面团）发酵( leaven的过去式和过去分词 ); 在…中掺入改变的因素
-leavening	9	'levniŋ	n. 发酵, 发酵剂, 引起渐变的因素, 影响, 气味, 色彩	[机] 发酵, 使发酵
-leavens	10	ˈlevənz	v. 使（面团）发酵( leaven的第三人称单数 ); 在…中掺入改变的因素
+leavened	8	ˈlevənd	a. 加酵母的	v. 使（面团）发酵( leaven的过去式和过去分词 ); 在…中掺入改变的因素
+leavening	8	'levniŋ	n. 发酵, 发酵剂, 引起渐变的因素, 影响, 气味, 色彩	[机] 发酵, 使发酵
+leavens	8	ˈlevənz	v. 使（面团）发酵( leaven的第三人称单数 ); 在…中掺入改变的因素
 leavenworth	10	'levnwə:θ	n. 莱文沃斯（美国堪萨斯州东北部城市名, 是位于西雅图东边约2小时车程的一个德国村, 在那里有德国啤酒, 音乐和传统服装）
 leaver	6	'li:vә	n. 离开者（常指学校毕业生）
-leaves	10	li:vz	pl. 树叶, 花瓣
-leaving	6	'li:viŋ	n. 离开；残余；渣滓
-leavings	10	'li:viŋz	n. 剩余, 残渣	[机] 残渣
+leaves	1	li:vz	pl. 树叶, 花瓣
+leaving	1	'li:viŋ	n. 离开；残余；渣滓
+leavings	1	'li:viŋz	n. 剩余, 残渣	[机] 残渣
 leavis	7		n. (Leavis)人名；(英)利维斯	利维斯
 leavisite	10	'li:visən; 'li:visait	n. (英国文学评论家)利维斯的信徒	a. 利维斯的；利维斯派的；利维斯信徒的
 leavy	10	'li:vi	a. 多叶的, 叶茂盛的
@@ -2238,9 +2238,9 @@ lechered	10	'letʃə	n. 好色之徒；纵欲的人	vi. 纵欲	n. (Lecher)人名
 lecherer	10	'letʃə	n. 好色之徒, 色鬼, 淫棍, 色情狂, 纵欲的人	vi. 纵欲, 耽于色情
 lechering	10	'letʃə	n. 好色之徒；纵欲的人	vi. 纵欲	n. (Lecher)人名；(罗)莱克尔；(德)莱歇尔
 lecherous	8	'letʃәrәs	a. 好色的, 引起淫欲的, 纵欲的, 淫荡的
-lechers	10	ˈletʃəz	n. 好色之徒( lecher的复数形式 )
+lechers	9	ˈletʃəz	n. 好色之徒( lecher的复数形式 )	n. 好色之徒
 lechery	9	'letʃәri	n. 好色	[法] 淫荡, 淫荡行为
-leching	10	'letʃiŋ	a. 淫荡的, 好色的,纵欲的
+leching	8	'letʃiŋ	a. 淫荡的, 好色的,纵欲的
 lechodochium	10	,lekә'dәukiәm	产室
 lechon	10	'letʃɔn	炭火烤乳猪
 lechopyra	10	'letʃɔpirә	产褥热
@@ -2258,7 +2258,7 @@ leconte	9		n. (Leconte)人名；(法)勒孔特
 lecotropal	10	lә'kɔtrәpәl	马蹄形的
 lecter	9		n. 莱克特（人名）
 lectern	7	'lektә:n	n. 诵经台
-lecterns	10	ˈlektənz	n. （教堂中的）读经台( lectern的复数形式 ); （演说时放讲稿的）小讲台
+lecterns	7	ˈlektənz	n. （教堂中的）读经台( lectern的复数形式 ); （演说时放讲稿的）小讲台
 lection	10	'lekʃәn	n. 经文
 lectionary	9	'lekʃәnәri	n. 圣经选句集
 lector	8	'lektә	n. 读经者, 讲师
@@ -2273,15 +2273,15 @@ lecture on	3		作有关…的讲座
 lecture room	3	ˈlektʃə ru:m	讲堂
 lecture theater	3	ˈlektʃə ˈθiətə	n. 阶梯教室
 lecture theatre	3		阶梯教室
-lectured	10	ˈlektʃəd	v. （向…）演讲, （给…）讲课( lecture的过去式和过去分词 ); 责备; 教训; （尤指恼人地）指责
+lectured	3	ˈlektʃəd	v. （向…）演讲, （给…）讲课( lecture的过去式和过去分词 ); 责备; 教训; （尤指恼人地）指责
 lecturee	10	,lektʃә'ri:	n. 听演讲者
 lecturer	4	'lektʃәrә	n. 演讲者, 讲师	[法] 讲演人, 讲课人, 讲师
-lecturers	10	ˈlektʃəəz	n. （大学或学院中的）讲课者, 授课者, （英美大学中的）讲师( lecturer的复数形式 )
-lectures	10	ˈlektʃəz	n. 演讲, 讲课( lecture的名词复数 ); 冗长的训斥[谴责]	v. （向…）演讲, （给…）讲课( lecture的第三人称单数 ); 责备; 教训; （尤指恼人地）指责
+lecturers	4	ˈlektʃəəz	n. （大学或学院中的）讲课者, 授课者, （英美大学中的）讲师( lecturer的复数形式 )
+lectures	3	ˈlektʃəz	n. 演讲, 讲课( lecture的名词复数 ); 冗长的训斥[谴责]	v. （向…）演讲, （给…）讲课( lecture的第三人称单数 ); 责备; 教训; （尤指恼人地）指责
 lectureship	8	'letʃәʃip	n. 讲师职务
-lecturing	9	ˈlektʃərɪŋ	v. （向…）演讲, （给…）讲课( lecture的现在分词 ); 责备; 教训; （尤指恼人地）指责
+lecturing	3	ˈlektʃərɪŋ	v. （向…）演讲, （给…）讲课( lecture的现在分词 ); 责备; 教训; （尤指恼人地）指责
 lecythus	10	'lesiθәs	n. (古希腊的)细颈有柄长油瓶(或装饰瓶)
-led	6	led	lead的过去式和过去分词	[计] 发光二极管
+led	1	led	lead的过去式和过去分词	[计] 发光二极管
 leda	10	'li:də	n. 勒达（女子名）
 ledaloyl	10	'ledәlɔil	铅石墨和油的合金
 ledbit	10	'ledbit	有铅垫板的沥青防水纸
@@ -2294,8 +2294,8 @@ ledermycin	10	leidә'maisin	去甲基金霉素
 ledge	5	ledʒ	n. 突出部分, 暗礁, 矿层
 ledgement	10	'ledʒmәnt	上口方板
 ledger	5	'ledʒә	n. 分类帐, 分户总帐, 盖墓石板, 横木	[经] 分户帐, 分类帐
-ledgers	10	ˈledʒəz	n. 分类账( ledger的复数形式 )
-ledges	10	ledʒz	n. （墙壁, 悬崖等）突出的狭长部分( ledge的复数形式 ); （平窄的）壁架; 横档; （尤指）窗台
+ledgers	5	ˈledʒəz	n. 分类账( ledger的复数形式 )	n. 分类帐, 分户总帐, 盖墓石板, 横木	[经] 分户帐, 分类帐
+ledges	5	ledʒz	n. （墙壁, 悬崖等）突出的狭长部分( ledge的复数形式 ); （平窄的）壁架; 横档; （尤指）窗台
 ledgy	10	'ledʒi	a. 突出物很多的, 有暗礁的
 ledixanthin	10	'lediksænθin	喇叭茶色素
 ledkore	10	'ledkɔ:	有铅垫板的沥青防水层
@@ -2304,7 +2304,7 @@ ledmorite	10	'ledmә,rait	榴霞正长岩
 ledol	10	'ledɔl	喇叭茶醇
 ledouxite	10	'ledәuk,sait	杂砷铜矿
 ledrite	10	'ledrait	铅黄铜
-leds	8		abbr. lateral-energy density slope 横向能量密度倾斜
+leds	1		abbr. lateral-energy density slope 横向能量密度倾斜
 lee	3	li:	n. 背风处, 避风处, 下风处, 保护, 庇护	a. 避风的, 背风的, 下风的, 保护的
 lee shore	3	li: ʃɔ:	n. 下风岸
 lee tide	3	li: taid	n. 顺风潮
@@ -2315,24 +2315,24 @@ leechcraft	10	'li:tʃkrɑ:ft;-kræft	n. 医术, 医学
 leechdom	10	'li:tʃdәm	n. 药品, 医药
 leechee	10	'li:tʃi:	荔枝
 leechlike	10	'li:tʃlaɪk	a. 寄生的
-leed	8		[化] 低能电子衍射
+leed	7		[化] 低能电子衍射
 leeds	2	li:dz	n. 利兹市（英国城市名）
 leedsite	10	'li:dsait	杂重晶石
 leeflange	10	'li:,flændʒ	甲板π形驶帆架
 leek	6	li:k	n. 韭
 leek-green	10	'li:k,^ri:n	a. 韭菜绿的
-leeks	10	li:ks	n. <植>韭葱( leek的复数形式 )
+leeks	6	li:ks	n. <植>韭葱( leek的复数形式 )	n. 韭
 leelite	10	'li:lait	肉红正长岩
 leeming	8		n. (Leeming)人名；(英)利明
 leer	7	liә	n. 秋波, 媚眼, 恶意的瞥视	vi. 送秋波, 抛媚眼, 斜睨
-leered	10	lɪəd	v. 斜眼看, 飞媚眼( leer的过去式和过去分词 )
+leered	7	lɪəd	v. 斜眼看, 飞媚眼( leer的过去式和过去分词 )
 leerily	10	ˊliәrili	adv. 机敏地;细心地
 leeriness	10	ˊliәrinis	n. 机敏;细心
-leering	8	lɪərɪŋ	v. 斜眼看, 飞媚眼( leer的现在分词 )
+leering	7	lɪərɪŋ	v. 斜眼看, 飞媚眼( leer的现在分词 )	n. 秋波, 媚眼, 恶意的瞥视	vi. 送秋波, 抛媚眼, 斜睨
 leeringly	10	'liәriŋli	adv. 以斜眼看
-leers	10	lɪəz	n. 含恶意的一瞥, 不怀好意的一瞥( leer的复数形式 )	v. 斜眼看, 飞媚眼( leer的第三人称单数 )
+leers	7	lɪəz	n. 含恶意的一瞥, 不怀好意的一瞥( leer的复数形式 )	v. 斜眼看, 飞媚眼( leer的第三人称单数 )
 leery	7	'liәri	a. 机敏的, 猜疑的, 狡猾的
-lees	10	li:z	pl. (酒缸等中的)沉淀物, 渣滓	[医] [酒]渣滓, 糟
+lees	3	li:z	pl. (酒缸等中的)沉淀物, 渣滓	[医] [酒]渣滓, 糟
 leese	8		[人名] [英格兰人、苏格兰人姓氏] 利斯 Lees的变体; [地名] [德国] 莱瑟
 leet	10	li:t	n. 民事法庭	[法] 领地刑事法庭, 刑事法庭管辖区, 候选人名单
 leeuwenhoek	10	'leivən,hu:k	n. 列文虎克（荷兰博物学家）
@@ -2381,11 +2381,11 @@ leftfield	9	'left,fiːld	n. [美国英语]；活动中心之外的对方
 lefthanded	10	ˊleftˊhændid	a. 左撇子
 lefthander	10	.left 'hændə(r)	na. 左撇子；(在拳击中)用左手的一击；意外的打击	[网络] 左手运动员
 leftie	10	'leftai	n. 左撇子, 左翼分子
-lefties	10	ˈleftiz	n. 左撇子, 左翼分子( lefty的复数形式 )
+lefties	6	ˈleftiz	n. 左撇子, 左翼分子( lefty的复数形式 )
 leftish	9	'leftɪʃ	a. 左派的, 左倾的
 leftism	9	'leftizәm	n. 左派观点, 在倾行为
 leftist	5	'leftist	n. 左翼的人, 左派	a. 左派的
-leftists	10	'leftɪsts	n. 左派的支持者( leftist的复数形式 )
+leftists	5	'leftɪsts	n. 左派的支持者( leftist的复数形式 )
 leftlaid	10	ˊleftleid	a. 左搓的
 leftmost	9	'leftmәust	a. 最左边的
 leftover	5	'leftәuvә	n. 剩货, 残留物, 剩饭	a. 残余的
@@ -2404,7 +2404,7 @@ leg-of-mutton	10	'le^әv'mʌtən	a. 羊腿形的, 近似三角形的
 leg-pull	10	'le^pjl	n. 恶作剧, 愚弄
 leg-pulling	10	'leɡp'ʊlɪŋ	扳腿推拿手法
 leg-up	10	'le^ʌp	n. <口>帮助,援助
-legacies	10	ˈleɡəsiz	n. 遗产( legacy的名词复数 ); 遗留之物; 遗留问题; 后遗症
+legacies	3	ˈleɡəsiz	n. 遗产( legacy的名词复数 ); 遗留之物; 遗留问题; 后遗症
 legacy	3	'legәsi	n. 祖先传下来之物, 遗赠物	[经] 遗产, 遗赠物
 legal	1	'li:gәl	a. 法律的, 法定的, 合法的	[经] 法定权利; 法律(上)的, 合法的
 legal aid	2	ˈli:ɡəl eid	n. 法律援助（指对无钱聘请律师或进行诉讼者给予的经济援助）
@@ -2422,26 +2422,26 @@ legal-size	10	'li:^әlsaiz	a. (纸张)大小适于书写法律文件的
 legalese	8	,li:^ә'li:z	n. 法律措辞, 法律术语
 legalisation	9	ˌli:gəlaɪ'zeɪʃən	n. 合法化, 法律上认可
 legalise	7	'li:^әlaiz	vt. 使合法化, 使成为法定, 法律上认可
-legalised	9	'li:ɡəlaiz	vt. 使合法化（等于legalize）
+legalised	7	'li:ɡəlaiz	vt. 使合法化（等于legalize）
 legalism	8	'li:^әlizәm	n. 文牍主义	[法] 条文主义, 墨守法律条文, 合法主义
 legalist	10	'li:^әlist	n. 法律学家, (中国古代的)法家	[法] 法律学家, 条文主义者, 守法主义者
 legalistic	7	.li:gә'listik	a. 尊重法律的
 legality	6	li:'gæliti	n. 合法, 正当	[经] 合法性
 legalization	6	.li:gәlai'zeiʃәn	n. 合法化, 法律认可	[经] 立法, 合法化
 legalize	5	'li:gәlaiz	vt. 法律上认为正当, 使合法化	[法] 使合法化, 法律上认可, 使符法律
-legalized	7	'li:ɡәlaizd	合法的
-legalizes	10	ˈli:gəˌlaɪziz	v. 使合法化, 使得到法律认可( legalize的第三人称单数 )
-legalizing	10	ˈli:gəˌlaɪzɪŋ	v. 使合法化, 使得到法律认可( legalize的现在分词 )
+legalized	5	'li:ɡәlaizd	合法的
+legalizes	5	ˈli:gəˌlaɪziz	v. 使合法化, 使得到法律认可( legalize的第三人称单数 )
+legalizing	5	ˈli:gəˌlaɪzɪŋ	v. 使合法化, 使得到法律认可( legalize的现在分词 )
 legally	4	'li:gәli	adv. 法律上, 合法地	[法] 法律上, 合法地, 法定地
 legantine	10	'le^әntin,-tain	a. 教宗使节的
 legasthenia	10	,le^ә'θi:niә	读书困难(症)
 legatary	10	'le^әtәri	n. 遗产承受人, 受遗赠人	a. 遗产的
 legate	8	li'geit	vt. 当做遗产让与	n. 罗马教皇使节, 特使, 使节, 使者
 legatee	9	.legә'ti:	n. 遗产受赠人	[经] 遗产承受人, 受遗赠者
-legates	10	liˈɡeits	n. 使节( legate的复数形式 )
+legates	8	liˈɡeits	n. 使节( legate的复数形式 )	vt. 当做遗产让与	n. 罗马教皇使节, 特使, 使节, 使者
 legatine	10	'legәtain	a. 教宗使节的
 legation	8	li'geiʃәn	n. 使者的派遣
-legations	10	lɪˈgeɪʃənz	n. 公使馆全体人员( legation的复数形式 )
+legations	8	lɪˈgeɪʃənz	n. 公使馆全体人员( legation的复数形式 )
 legato	8	lә'ɡɑ:tәu	a. 连奏的
 legator	10	li'geitә	n. 遗赠者	[法] 遗赠人, 立遗嘱人
 legcholeglobin	10	le^,kɔli'^lәubin	豆胆绿蛋白
@@ -2453,7 +2453,7 @@ legendist	10	'ledʒәndist	n. 传奇文学作家
 legendize	10	'ledʒәndaiz	v. 使传奇化, 使富有传奇色彩
 legendre	10	lə'ʒa:ŋdə	n. 勒让德（法国数学家）
 legendry	10	'ledʒәndri	n. 传说集, 传奇
-legends	10	'ledʒəndz	n. 传说( legend的复数形式 ); 民间传说; （地图或书中图表的）图例; 传奇人物
+legends	3	'ledʒəndz	n. 传说( legend的复数形式 ); 民间传说; （地图或书中图表的）图例; 传奇人物
 leger	8	'ledʒә(r)	n. 底饵；分类帐（等于ledger）
 legerdemain	9	.ledʒәdә'mein	n. 戏法, 骗术, 诡辩
 legerdemainist	10	ledʒədə'meɪnɪst	n. 魔术师, 变戏法者
@@ -2464,7 +2464,7 @@ legged	8	'le^id, le^d	a. 有...腿的
 legger	10	'le^ә	n. 织袜统工人
 legginess	10	'leginis	n. 长腿, 腿细长, 茎长
 legging	6	'legiŋ	n. 绑腿, 裹腿
-leggings	7		n. 护胫, 护腿
+leggings	6		n. 护胫, 护腿
 leggo	10	'le^әu	[俚](=let go)放开!
 leggy	8	'legi	a. 长腿的, 腿细长的, 茎长的
 legharness	10	'le^,hɑ:nis	n. 护腿甲
@@ -2475,17 +2475,17 @@ legible	7	'ledʒәbl	a. 清晰的, 易读的
 legibly	9	'ledʒәbli	adv. 易读地, 明了地
 legion	4	'li:dʒәn	n. 军团, 军队, 众多的人
 legionaire	10	.li:dʒә'nєә	n. 美国退伍军人协会会员, 外籍军团的兵士
-legionaries	10	'liːdʒ(ə)n(ə)rɪ	a. 军队的；很多的；古罗马军团的	n. 军团士兵
+legionaries	9	'liːdʒ(ə)n(ə)rɪ	a. 军队的；很多的；古罗马军团的	n. 军团士兵
 legionary	9	'li:dʒәnәri	a. 军团的, 军队的	n. 军团士兵
 legioned	10	'li:dʒənd	a. 组成军团的
 legionnaire	8	li:dʒi'neә(r)	n. 美国退伍军人协会会员,军团的士兵
-legionnaires	10	,liːdʒə'neə	n. 美国退伍军人协会会员；军团的士兵
-legions	10	ˈli:dʒənz	n. 古罗马军团( legion的复数形式 ); 众多, 大量
+legionnaires	8	,liːdʒə'neə	n. 美国退伍军人协会会员；军团的士兵
+legions	4	ˈli:dʒənz	n. 古罗马军团( legion的复数形式 ); 众多, 大量
 legiron	10	'le^,aiәn	n. 脚镣
 legislate	6	'ledʒisleit	vi. 制定法律	vt. 用立法规定
-legislated	8	ˈledʒɪˌsleɪtid	v. 立法, 制定法律( legislate的过去式和过去分词 )
-legislates	10	ˈledʒɪˌsleɪts	v. 立法, 制定法律( legislate的第三人称单数 )
-legislating	10	ˈledʒɪˌsleɪtɪŋ	v. 立法, 制定法律( legislate的现在分词 )
+legislated	6	ˈledʒɪˌsleɪtid	v. 立法, 制定法律( legislate的过去式和过去分词 )
+legislates	6	ˈledʒɪˌsleɪts	v. 立法, 制定法律( legislate的第三人称单数 )
+legislating	6	ˈledʒɪˌsleɪtɪŋ	v. 立法, 制定法律( legislate的现在分词 )
 legislation	2	.ledʒis'leiʃәn	n. 立法, 法律	[医] 立法, 法规
 legislative	3	'ledʒislәtiv	n. 立法机构	a. 立法的, 有立法权的
 legislative assembly	3	ˈledʒɪˌsleɪtɪv əˈsembli	议院
@@ -2494,20 +2494,20 @@ legislative council	3	ˈledʒɪˌsleɪtɪv ˈkaunsl	英国议会上院
 legislatively	8	'ledʒɪslətɪvlɪ	adv. 立法地
 legislator	4	'ledʒisleitә	n. 立法者, 立法官, 立法委员	[法] 立法者, 立法机关成员, 立法委员
 legislatorial	10	ledʒislә'tɔ:riәl	a. 立法者的, 议会的
-legislators	10	'ledʒɪsleɪtəz	n. 立法委员, 议员, 立法者( legislator的复数形式 )
+legislators	4	'ledʒɪsleɪtəz	n. 立法委员, 议员, 立法者( legislator的复数形式 )
 legislatress	10	'ledʒisleitris	n. (=legislatrix)女性立法者, 女国会议员
 legislatrix	10	,ledʒis'leitriks	n. 女性立法者, 女国会议员
 legislature	4	'ledʒisleitʃә	n. 立法机关, 议会, 立法院	[法] 立法机构, 立法机关
-legislatures	10	ˈledʒɪˌsleɪtʃəz	n. 立法机关, 立法团体( legislature的复数形式 )
+legislatures	4	ˈledʒɪˌsleɪtʃəz	n. 立法机关, 立法团体( legislature的复数形式 )
 legist	10	'li:dʒist	n. 法律学者, 法律通	[法] 法律学者, 法律学家
 legit	9	l ә'dʒit	a. 合法的, 正统的, 守法的
 legitimacy	4	li'dʒitimәsi	n. 合法, 正统, 正当	[法] 合法性, 正统性, 婚生
 legitimate	3	li'dʒitimәt	a. 合法的, 正当的, 婚生的	vt. 认为正当, 立为嫡嗣, 使合法
-legitimated	10	liˈdʒitimitid	v. 合情合理的( legitimate的过去式和过去分词 ); 合法的; 法律认可的; 法定的
+legitimated	3	liˈdʒitimitid	v. 合情合理的( legitimate的过去式和过去分词 ); 合法的; 法律认可的; 法定的
 legitimately	6		adv. 正当地；合理地
 legitimateness	10	li,dʒiti'meiʃən	n. legitimate的变形
-legitimates	10	liˈdʒitimits	v. 合情合理的( legitimate的第三人称单数 ); 合法的; 法律认可的; 法定的
-legitimating	9	liˈdʒitimitɪŋ	v. 合情合理的( legitimate的现在分词 ); 合法的; 法律认可的; 法定的
+legitimates	3	liˈdʒitimits	v. 合情合理的( legitimate的第三人称单数 ); 合法的; 法律认可的; 法定的
+legitimating	3	liˈdʒitimitɪŋ	v. 合情合理的( legitimate的现在分词 ); 合法的; 法律认可的; 法定的
 legitimation	8	li.dʒiti'meiʃәn	n. 合法化, 认为嫡出	[法] 使合法, 合法化, 正统化
 legitimatise	10	li'dʒitimətaiz	vt. [主英国英语]=legitimatize
 legitimatize	10	li'dʒitimәtaiz	v. 使合法化, 立为嫡嗣
@@ -2516,9 +2516,9 @@ legitimism	10	li'dʒitimizm	n. 正统主义
 legitimist	10	li'dʒitimist	n. 正统主义者, 君主政体拥护者
 legitimization	8	lɪdʒɪtɪmaɪ'zeɪʃn	n. 合法化, 认为正当
 legitimize	6	li'dʒitimaiz	vt. 使…合法；立为嫡嗣
-legitimized	9	liˈdʒitimaizd	v. 使合法, 给…以合法地位( legitimize的过去式和过去分词 )
-legitimizes	10	liˈdʒitimaiziz	v. 使合法, 给…以合法地位( legitimize的第三人称单数 )
-legitimizing	9	liˈdʒitimaizɪŋ	v. 使合法, 给…以合法地位( legitimize的现在分词 )
+legitimized	6	liˈdʒitimaizd	v. 使合法, 给…以合法地位( legitimize的过去式和过去分词 )
+legitimizes	6	liˈdʒitimaiziz	v. 使合法, 给…以合法地位( legitimize的第三人称单数 )
+legitimizing	6	liˈdʒitimaizɪŋ	v. 使合法, 给…以合法地位( legitimize的现在分词 )
 leglen	10	'le^lәn	n. 牛奶桶
 legless	8	ˈlegləs	a. 无腿的
 leglet	10	'le^lit	n. 脚饰带,脚镯
@@ -2527,13 +2527,13 @@ lego	8		n. 乐高积木（商标名）
 legong	10	'lei^ɔ:ŋ	n. 黎弓舞(印尼巴厘的一种传统女子双人舞), 黎弓舞表演者
 legrandite	10	lә'^ræn,dait	基性砷锌矿
 legroom	8	'le^ru:m	n. 放脚空间, 踏脚处
-legs	10	leɡz	n. 木头支架；腿（leg的复数）
+legs	1	leɡz	n. 木头支架；腿（leg的复数）	n. 腿, 假腿, 路程	vi. 走, 跑
 leguleian	10	,le^ju'li:әn	n. 非正式律师
 legume	7	'legju:m	n. 豆类, 豆荚	[医] 豆, [豆]荚
 legumelin	10	,le^ju'mi:lin	豆白蛋白, 豆清蛋白
 legumen	10	li'^ju:mәn	n. (=legume)荚, 豆
 legumens	10	li'ɡjumin	n. 豆, 荚
-legumes	10	'leɡju:mz	abbr. legumbres (Spanish-American truncation—beans, greenstuff	n. 豆科植物, 豆类蔬菜( legume的复数形式 )
+legumes	7	'leɡju:mz	abbr. legumbres (Spanish-American truncation—beans, greenstuff	n. 豆科植物, 豆类蔬菜( legume的复数形式 )
 legumin	10	li'gju:min	n. 豆球蛋白	[化] 豆球蛋白
 legumina	10	lɪɡ'ju:mɪnə	豆, 豆科植物
 leguminous	9	le'gju:minәs	a. 豆的, 类似豆科植物的, 豆科的
@@ -2582,7 +2582,7 @@ leisure	3	'li:ʒә	n. 空闲, 闲暇, 悠闲	a. 空闲的, 有闲的
 leisure centre	3	ˈleʒə ˈsentə	na. 娱乐中心
 leisure suit	3	ˈleʒə sju:t	简便套装
 leisure-time	10	'leʒә'taim	a. 业余时间(出现或发生)的
-leisured	8	'leʒәd; 'li:ʒәd	a. 有许多空闲时间的
+leisured	3	'leʒәd; 'li:ʒәd	a. 有许多空闲时间的
 leisureful	10	'leʒәfjl	a. (=leisurely)不匆忙的, 从容不迫的
 leisureliness	8	'li:ʒәlinis	n. 悠然, 从容
 leisurely	6	'li:ʒәli	a. 悠闲的, 从容的	adv. 从容地, 悠闲地
@@ -2613,7 +2613,7 @@ lemmata	10	ˈlemətə	n. 前提, 题词, lemma的复数形式
 lemmatize	10	'lemәtaiz	vt.把(文中的词)按屈折变化形式 (或异体形式) 进行归类
 lemme	10	'lemi	<口>=let me
 lemming	7	'lemiŋ	n. 旅鼠
-lemmings	10	ˈlemiŋz	n. 旅鼠( lemming的复数形式 )
+lemmings	7	ˈlemiŋz	n. 旅鼠( lemming的复数形式 )	n. 旅鼠
 lemmoblast	10	,lemәu'blɑ:st	成 神经膜细胞
 lemmoblastoma	10	,lemәublæs'tәumә	成神经膜细胞瘤
 lemmocyte	10	'lemәusait	神经膜细胞
@@ -2648,7 +2648,7 @@ lemures	10	'lemjjri:z	[复] n.[罗神]勒穆瑞斯(夜游魂的总称,又分善�
 lemurid	10	'lemjurid	狐猴类
 lemurine	10	'lemjurain	a. lemur的变形
 lemuroid	10	li:mʊə'rɔɪd	a. 类似狐猴的, 狐猴的
-lemurs	10	ˈli:məz	n. <动>狐猴( lemur的复数形式 )
+lemurs	8	ˈli:məz	n. <动>狐猴( lemur的复数形式 )	n. 狐猴
 len	5		n. 伦恩（男子名）
 lena	8	'li:nә	n. 莉娜（女子名, 等于Helena）；勒拿河（西伯利亚中部河流）
 lenacil	10	'linәsil	[有化]环草定
@@ -2663,27 +2663,27 @@ lend support to	3		向...提供支持
 lend wing	3		加快速度
 lend-lease	10	'lend'li:s	n. 租借	vt. 租借给	a. 租借法的
 lender	4	'lendә	n. 出借人, 贷方	[经] 出借者, 贷方, 贷款人
-lenders	10	ˈlendəz	n. 出借人, 贷方( lender的复数形式 )
-lending	4	'lendiŋ	n. 出借, 出借物	a. 出借
-lending library	4	ˈlendiŋ ˈlaibrəri	n. 租赁图书店
-lending rate	4	ˈlendiŋ reit	n. 贷款利率; 借款利率
+lenders	4	ˈlendəz	n. 出借人, 贷方( lender的复数形式 )
+lending	3	'lendiŋ	n. 出借, 出借物	a. 出借
+lending library	3	ˈlendiŋ ˈlaibrəri	n. 租赁图书店
+lending rate	3	ˈlendiŋ reit	n. 贷款利率; 借款利率
 lendl	8		n. (Lendl)人名；(德、匈、捷)伦德尔
-lends	10	lendz	v. 把…借给( lend的第三人称单数 ); 贷（款）; 增加; 增添
+lends	3	lendz	v. 把…借给( lend的第三人称单数 ); 贷（款）; 增加; 增添
 lenetic	10	li'netik	静水群落(的)
 leng	9		冷（汉语拼音）
 lengenbachite	10	'leŋ^әn,bɑ:kait	辉砷银铅矿
 length	2	leŋθ	n. 长度, 长, 期间, 一段	[计] 记录长度; 块长; 字长
 length of service	2	leŋθ ɔv ˈsɜːvɪs	服务年限; 工龄
 lengthen	5	'leŋθәn	vt. 加长, 使延长	vi. 变长
-lengthened	9	ˈleŋkθənd	v. （时间或空间）延长, 伸长( lengthen的过去式和过去分词 )
+lengthened	5	ˈleŋkθənd	v. （时间或空间）延长, 伸长( lengthen的过去式和过去分词 )
 lengthener	10	'leŋθәnә	伸长器
-lengthening	8		[计] 长度属性
-lengthens	10	ˈleŋkθənz	v. （时间或空间）延长, 伸长( lengthen的第三人称单数 )
-lengthier	10	ˈleŋkθi:ə	a. 长的, 漫长的, 啰嗦的( lengthy的比较级 )
+lengthening	5		[计] 长度属性
+lengthens	5	ˈleŋkθənz	v. （时间或空间）延长, 伸长( lengthen的第三人称单数 )
+lengthier	4	ˈleŋkθi:ə	a. 长的, 漫长的, 啰嗦的( lengthy的比较级 )
 lengthily	10	'leŋθili	adv. 长, 冗长地
 lengthiness	10	'leŋθinis	n. 冗长
 lengthman	10	'leŋkθmәn	n. 路段养路工
-lengths	10	leŋθs	n. 长( length的复数形式 ); （持续）时间的长短; 一段; （马或船的）自身长度
+lengths	2	leŋθs	n. 长( length的复数形式 ); （持续）时间的长短; 一段; （马或船的）自身长度
 lengthways	8	'leŋθweiz	adv. 纵向	[机] 长, 竖
 lengthwise	6	'leŋθwaiz	a. 纵长的	adv. 纵长地
 lengthy	4	'leŋθi	a. 冗长的, 漫长的
@@ -2718,11 +2718,11 @@ lens cover	3	lenz ˈkʌvə	透镜盖
 lens nucleus	4	lenz ˈnju:kliəs	晶状体核
 lenscale	10	'lenskeil	大滨藜
 lense	5		n. (Lense)人名；(德)伦泽
-lenses	10	'lensiz	柔性焦距透镜组
-lensing	9	'lenzɪŋ	透镜化
+lenses	5	'lensiz	柔性焦距透镜组
+lensing	5	'lenzɪŋ	透镜化
 lensman	9	'lenzmәn	n. 摄影师
 lensoid	10	'lenzɔid	a. 透镜状的	n. 透镜状结构
-lent	7	lent	lend的过去式和过去分词
+lent	3	lent	lend的过去式和过去分词	vt. 借, 贷款给, 增添, 提供, 出租	vi. 贷款
 lentamente	10	.lentә'mentei	adv. 缓慢地
 lentando	10	len'tɑ:ndәu	adv. 渐慢地
 lenten	9	'lentәn	a. 大斋节的, 大斋节期间的, 不丰盛的
@@ -2784,15 +2784,15 @@ leopard	6	'lepәd	n. 豹, 美洲豹
 leopardess	10	'lepәdis	n. 雌豹
 leopardine	10	'lepәdi:n	假豹皮
 leopardite	10	'lepә,dait	豹斑石英斑岩
-leopards	10	ˈlepədz	n. 豹( leopard的复数形式 ); 本性难移
+leopards	6	ˈlepədz	n. 豹( leopard的复数形式 ); 本性难移
 leopold	5	'li:әpәjld	n. 利奥波德（男子名）
 leotard	7	'li:әutɑ:d	n. 紧身衣
 leotarded	10	'liːətɑːd	n. (杂技、舞蹈演员等穿的)紧身连衣裤, 紧身衣[参较 tights]
-leotards	10	'li:ətɑ:d	n. （杂技、舞蹈等演员穿的）紧身连衣裤( leotard的复数形式 )
+leotards	7	'li:ətɑ:d	n. （杂技、舞蹈等演员穿的）紧身连衣裤( leotard的复数形式 )
 lep	9		abbr. lepton 轻子; lepton (collective terra embracing anti-neutrin
 leper	7	'lepә	n. 麻疯病患者, 受蔑视的人	[医] 麻风病人
 lepered	10	'lepə	n. 【医学】麻风病患者；(由于道德及社会原因)大家不愿接触的人；别人避之惟恐不及的人
-lepers	10	ˈlepəz	n. 麻风病患者( leper的复数形式 ); （由于道德和社会原因）别人避之唯恐不及的人
+lepers	7	ˈlepəz	n. 麻风病患者( leper的复数形式 ); （由于道德和社会原因）别人避之唯恐不及的人
 lepid	10	'lepid	a. [古语]引起乐趣的, 唤起愉快感的
 lepidine	10	'lepidi:n	勒皮啶, 4-甲基喹啉
 lepidoblastic	10	,lepәdәu'blæstik	鳞片变晶状的
@@ -2884,11 +2884,11 @@ lesbian	4	'lezbiәn	a. 女同性恋的	n. 女同性恋者
 lesbian sex	4		女同性恋者之间的性行为
 lesbianism	8	'lezbiәnizəm	[医] 女子同性恋爱的
 lesbo	9	'lesbәj	n. <口>=Lesbian
-lesbos	10	'lezbɔs	n. 莱斯博斯岛（即希腊的米蒂利尼岛）
+lesbos	9	'lezbɔs	n. 莱斯博斯岛（即希腊的米蒂利尼岛）
 leschenema	10	'leskinimә	冗谈, 饶舌
 lese-majeste	10	'leɪzmədʒ'est	n. 冒犯君主罪，叛逆罪
 lesion	4	'li:ʒәn	n. 损害, 身体上的伤害	[医] 损害
-lesions	10	'li:ʒnz	n. 损害, 损伤( lesion的复数形式 ); 身体器官组织的损伤
+lesions	4	'li:ʒnz	n. 损害, 损伤( lesion的复数形式 ); 身体器官组织的损伤
 lesley	5		n. 莱斯利（女子名）
 lesleyite	10	'lesli,ait	钾珠云母
 leslie	4	'lezli, 'lisli	n. 莱斯利（男子名）
@@ -2899,9 +2899,9 @@ less but better	1		少而精
 less than	1	les ðæn	小于, 决不; 以内; 没有; 不足
 lessee	7	le'si:	n. 承租人, 租地人, 租屋人	[经] 承租人
 lessen	5	'lesn	vt. 减少, 缩小, 减轻	vi. 变小
-lessened	8	'lesnd	a. 减少的, 减弱的	v. 变少( lessen的过去式和过去分词 ); 减少（某事物）
-lessening	7	'lesәniŋ	n. 减轻, 减少；变小
-lessens	10	ˈlesənz	v. 变少( lessen的第三人称单数 ); 减少（某事物）
+lessened	5	'lesnd	a. 减少的, 减弱的	v. 变少( lessen的过去式和过去分词 ); 减少（某事物）
+lessening	5	'lesәniŋ	n. 减轻, 减少；变小
+lessens	5	ˈlesənz	v. 变少( lessen的第三人称单数 ); 减少（某事物）
 lesser	3	'lesә	a. 较少的, 较小的, 次要的
 lesser-known	10	'lesərn'əʊn	adj. 鲜为人知的
 lesses	10	les	adv. 较少地；较小地；更小地	a. 较少的；较小的	prep. 减去	n. 较少；较小
@@ -2910,9 +2910,9 @@ lessness	10	'lesnes	n. 初等，下级
 lesson	2	'lesn	n. 课, 课业, 教训
 lessoned	10	'les(ə)n	n. 教训；课	vt. 教训；上课
 lessoning	10	'les(ə)n	n. 教训；课	vt. 教训；上课
-lessons	8	ˈlesənz	n. 功课( lesson的名词复数 ); 课程; 教训; 一堂课
+lessons	2	ˈlesənz	n. 功课( lesson的名词复数 ); 课程; 教训; 一堂课
 lessor	7	le'sɒ:	n. 出租人	[经] 出租人
-lessors	10	leˈsɔ:z	n. 出租人( lessor的复数形式 )
+lessors	7	leˈsɔ:z	n. 出租人( lessor的复数形式 )	n. 出租人	[经] 出租人
 lest	5	lest	conj. 以免, 唯恐, 免得
 lester	5	'lestә	n. 莱斯特（男子名）；喻指显赫的人
 lestiwarite	10	'lestәwә,rait	辉闪细正长岩
@@ -2999,27 +2999,27 @@ letter-of-intent	10	ˈletə ɔv inˈtent	n. 意向书，意愿书
 letter-perfect	10	,letә'p\\\\:fikt	a. 字字正确的, 无讹的
 letterbox	7		n. 邮筒, 邮箱, 投信口, 信箱
 letterboxed	10	'letəbɒkst	a. 信箱式播放的
-letterboxes	10	ˈletəˌbɔksiz	n. 邮筒, 邮政信箱( letterbox的复数形式 )
+letterboxes	7	ˈletəˌbɔksiz	n. 邮筒, 邮政信箱( letterbox的复数形式 )
 letterboxing	10	'letəbɒksɪŋ	n. （电影、电视等的）宽银幕式
 lettercard	10	'letәkɑ:d	n. 封缄明信片, 简便邮简
-lettered	8	'letәd	a. 标有字母的, 有学问的, 有文化修养的
+lettered	1	'letәd	a. 标有字母的, 有学问的, 有文化修养的
 letterform	10	'letәfɔ:m	n. 字体, 信纸
 lettergram	10	'letәgræm	n. 信件电报
 letterhead	7	'letәhed	n. 信笺上方的印刷文字, 印有抬头的信笺
-letterheads	10	ˈletəhedz	n. 信笺上方的印刷文字, 印有抬头的信笺( letterhead的复数形式 )
-lettering	6	'letәriŋ	n. 写字, 印字, 刻字
+letterheads	7	ˈletəhedz	n. 信笺上方的印刷文字, 印有抬头的信笺( letterhead的复数形式 )
+lettering	1	'letәriŋ	n. 写字, 印字, 刻字
 letterless	10	'letәlis	a. 没有信件的, 没有刻印文字的
 letterman	8	'letәmæn	n. (得奖的)运动员
 letterpress	9	'letәpres	n. 文字部分, 正文, 书信复印器	[化] 活版印刷
 letterset	10	'letәset	n. 凸版胶印
 letterspacing	10	'letә,speisiŋ	n. 字间隔空
 letterweight	10	'letәweit	n. 镇纸
-letting	6	'letiŋ	[法] 租金
-lettings	10	'letiŋ	n. 出租；租金	v. 让, 允许（let的现在分词）
+letting	1	'letiŋ	[法] 租金
+lettings	1	'letiŋ	n. 出租；租金	v. 让, 允许（let的现在分词）
 lettrism	10	'letrizәm	n. 字母派(法国现代诗歌流派, 认为诗歌的单位不是有意义的词而是字母)
 lettsomite	10	'letsә,mait	绒铜矿
 lettuce	4	'letis	n. 莴苣, 生菜, 纸币	[医] 莴苣
-lettuces	10	'letɪsɪz	n. 莴苣, 生菜（ lettuce的复数形式 ）; 生菜叶
+lettuces	4	'letɪsɪz	n. 莴苣, 生菜（ lettuce的复数形式 ）; 生菜叶
 letty	10	'leti	n. 莱蒂（女子名, 等于Letitia和Lettie）
 letup	10	'letʌp	n. 停止, 中止, 放松
 leu	10	'leiu:	n. 列伊(罗马尼亚货币单位)	[化] 亮氨酸
@@ -3133,11 +3133,11 @@ lev	9	lef	n. 列弗（保加利亚的货币单位）
 leva	10	ˊlevә	lev的复数形
 levair	10	'leveә	磷酸铝、钾、钠盐
 levant	8	li'vænt	vi. 躲债	[法] 逃亡, 躲避, 躲债
-levanted	10	lɪ'vænt	vi. 躲债；逃亡；躲避	n. (Levant)人名；(法)勒旺；(俄)列万特
+levanted	8	lɪ'vænt	vi. 躲债；逃亡；躲避	n. (Levant)人名；(法)勒旺；(俄)列万特
 levanter	10	li'væntә	n. 累范特风, 躲债者	[法] 逃亡者, 躲债者
 levantera	10	,leivɑ:n'terɑ:	[意][气]累范太腊风
 levantine	9	'levәntain	a. 地中海东部的, 地中海东部人的	n. 地中海东部人
-levanting	10	lɪ'vænt	vi. 躲债；逃亡；躲避	n. (Levant)人名；(法)勒旺；(俄)列万特
+levanting	8	lɪ'vænt	vi. 躲债；逃亡；躲避	n. (Levant)人名；(法)勒旺；(俄)列万特
 levantinism	10	'levәntainizәm	n. 黎凡特精神文化(指地中海东部地区人特有的风俗、观念、态度等)
 levanto	10	li'væntәu	累范托东南风
 levarterenol	10	,levɑ:'tiәrәnɔl	[有化]左旋去甲肾上腺素
@@ -3156,33 +3156,33 @@ leveler	8	'levәlә	[计] 校平器
 levelheaded	8	'levәl'hedid	a. 稳健的, 头脑冷静的；明智的
 levelheadedness	10	'levəl'hedidnis	n. 清醒；头脑冷静
 leveling	8	'levәliŋ	n. 水准测量
-levelled	9		vt. 使同等（level的过去式与过去分词形式）
+levelled	1		vt. 使同等（level的过去式与过去分词形式）
 leveller	7	'levәlә	[计] 校平器
-levelling	9	'levәliŋ	n. 水准测量, 整平, 测平	[计] 使均匀, 校平, 平整, 调整
+levelling	1	'levәliŋ	n. 水准测量, 整平, 测平	[计] 使均匀, 校平, 平整, 调整
 levelly	8	ˈlevəli	adv. 水准地, 不动心地
 levelman	10	'levәlmәn	n. 水平仪器操作员, 水平测量员
 levelness	10	levl'nes	水平度
 levelpeg	10	'levәlpe^	vi.<英口>( 比赛或竞争双方)保持势均力敌
-levels	8		n. 色阶调整；控制色阶；水平, 标准（level复数形式）
+levels	1		n. 色阶调整；控制色阶；水平, 标准（level复数形式）
 leven	8		n. 利文湖（英国苏格兰东部湖泊）
 levene	9		n. 列文（姓氏）
 lever	4	'levә	n. 杠杆, 似杠杆之工具	vt. 撬开	vi. 使用杠杆
 lever scale	4	ˈli:və skeil	杆秤; 杠秤
 leverage	4	'levәridʒ	n. 杠杆作用, 杠杆装置, 杠杆效率	[医] 杠杆率
-leveraged	7	ˈli:vəridʒd	v. 促使…改变( leverage的过去式和过去分词 ); [美国英语]杠杆式投机, （使）举债经营, （使）利用贷款进行投机
-leverages	10	ˈli:vəridʒz	v. 促使…改变( leverage的第三人称单数 ); [美国英语]杠杆式投机, （使）举债经营, （使）利用贷款进行投机
-leveraging	9	ˈli:vəridʒɪŋ	v. 促使…改变( leverage的现在分词 ); [美国英语]杠杆式投机, （使）举债经营, （使）利用贷款进行投机
-levered	10	'liːvə	n. 杠杆；控制杆	vt. 用杠杆撬动；把…作为杠杆	vi. 用杠杆撬	n. (Lever)人名；(法)勒韦；(英)利弗；(德)莱韦尔
+leveraged	4	ˈli:vəridʒd	v. 促使…改变( leverage的过去式和过去分词 ); [美国英语]杠杆式投机, （使）举债经营, （使）利用贷款进行投机
+leverages	4	ˈli:vəridʒz	v. 促使…改变( leverage的第三人称单数 ); [美国英语]杠杆式投机, （使）举债经营, （使）利用贷款进行投机
+leveraging	4	ˈli:vəridʒɪŋ	v. 促使…改变( leverage的现在分词 ); [美国英语]杠杆式投机, （使）举债经营, （使）利用贷款进行投机
+levered	4	'liːvə	n. 杠杆；控制杆	vt. 用杠杆撬动；把…作为杠杆	vi. 用杠杆撬	n. (Lever)人名；(法)勒韦；(英)利弗；(德)莱韦尔
 leveret	10	'levәrit	n. 小兔
 leverets	10	'lev(ə)rɪt	n. 小兔, 小野兔
 leverhulme	9		n. (Leverhulme)人名；(英)利弗休姆
 levi	5	'li:vai	n. 利瓦伊（男子名）
 leviable	10	'leviәbl	a. 可征收的	[法] 可课税的, 可课的
 leviathan	8	li'vaiәθәn	n. 海中怪兽, 巨轮
-leviathans	10	ləˈvaɪəθənz	n. <圣经>海中怪兽( leviathan的复数形式 ); 庞然大物
-levied	10	ˈli:vid	v. 征（兵）( levy的过去式和过去分词 ); 索取; 发动（战争）; 征税
+leviathans	8	ləˈvaɪəθənz	n. <圣经>海中怪兽( leviathan的复数形式 ); 庞然大物
+levied	5	ˈli:vid	v. 征（兵）( levy的过去式和过去分词 ); 索取; 发动（战争）; 征税
 levier	10	'leviә	n. 征收捐税的人	[法] 征税人, 强征人
-levies	10	ˈli:viz	n. （部队）征兵( levy的名词复数 ); 募捐; 被征募的军队	v. 征（兵）( levy的第三人称单数 ); 索取; 发动（战争）; 征税
+levies	5	ˈli:viz	n. （部队）征兵( levy的名词复数 ); 募捐; 被征募的军队	v. 征（兵）( levy的第三人称单数 ); 索取; 发动（战争）; 征税
 levigable	10	'levi^әbl	可研末的, 可研碎的
 levigate	10	'levigeit	vt. 把...磨细, 澄清, 琢磨	[医] 研末, 研碎, 磨光
 levigated	10	ˈleviɡeitid	v. 捻成细粉, 挑选( levigate的过去式和过去分词 )
@@ -3198,9 +3198,9 @@ leviratical	10	,levi'rætikəl	a. levirate的变形
 levis	10	'li:vaiz	n. 利维斯牛仔裤	[医] 平滑的, 轻的
 levisticum	10	li'vistikәm	欧当归属
 levitate	7	'leviteit	v. (使)轻轻浮起, (使)飘浮空中
-levitated	10	ˈlevɪˌteɪtid	v. （使）升空, （使）漂浮( levitate的过去式和过去分词 )
-levitates	10	ˈlevɪˌteɪts	v. （使）升空, （使）漂浮( levitate的第三人称单数 )
-levitating	9	'levɪteɪtɪŋ	v. （使）升空, （使）漂浮( levitate的现在分词 )
+levitated	7	ˈlevɪˌteɪtid	v. （使）升空, （使）漂浮( levitate的过去式和过去分词 )
+levitates	7	ˈlevɪˌteɪts	v. （使）升空, （使）漂浮( levitate的第三人称单数 )
+levitating	7	'levɪteɪtɪŋ	v. （使）升空, （使）漂浮( levitate的现在分词 )
 levitation	8	,levi'teiʃәn	[计] 悬浮	[医] 飘浮感
 leviticus	8	li'vitikәs	n. <<利未记>>(<<圣经>>的一部分)
 levitt	8		莱维特（人名）
@@ -3238,7 +3238,7 @@ levy a rate	5		课税,征收地方税
 levy in mass	5		(国家战时)总动员
 levy toll on	5		对…征收通行费
 levy upon	5		征收, 扣押, 发动
-levying	9	ˈli:viŋ	v. 征（兵）( levy的现在分词 ); 索取; 发动（战争）; 征税
+levying	5	ˈli:viŋ	v. 征（兵）( levy的现在分词 ); 索取; 发动（战争）; 征税
 levynite	10	le'vɪnaɪt	插晶菱沸石
 lew	9	lu:	n. 卢（等于Louis, 男子名）
 lewd	7	lu:d	a. 淫荡的	[法] 淫荡的, 猥亵的
@@ -3272,7 +3272,7 @@ lexicological	10	,leksikəu'lɔdʒikəl	a. 词汇学的
 lexicology	10	.leksi'kɒlәdʒi	n. 词汇学
 lexicon	5	'leksikәn	n. 词汇, 词典, 辞典	[计] 辞典
 lexiconize	10	'leksikәnaiz	v. 编辑的辞典, 将...编入辞典
-lexicons	10	ˈleksɪˌkɔnz	n. 词典( lexicon的复数形式 ); 专门词汇
+lexicons	5	ˈleksɪˌkɔnz	n. 词典( lexicon的复数形式 ); 专门词汇
 lexicostatistic	10	,leksɪkəʊstə'tɪstɪk	a. lexicostatistics的变形
 lexigram	10	'leksi^ræm	n. 图形字,符号字(以图形或符号表示意义的字)
 lexigraphic	10	leksɪɡ'ræfɪk	a. 词素文字的
@@ -3284,7 +3284,7 @@ ley	6	lei	n. 草地, 轮作草地	[化] 废皂碱水
 leyden	9	'laidn	n. 莱顿(荷兰都市)
 leyland	6		n. (Leyland)人名；(英、法)莱兰
 leypewter	10	'leipju:tә	锡铅合金
-leys	8	lei; li:	n. lea的变体
+leys	6	lei; li:	n. lea的变体
 leyte	10	'leitei	n. 莱特岛（菲律宾中东部, 在吕宋岛同棉兰老岛之间）
 leyton	8	'leitən	n. 雷敦（英国以前的城市）；莱顿（男子名）
 lez	10	lez	abbr. [美俚]女同性恋者（lesbian）
@@ -3312,9 +3312,9 @@ liab	10	'laɪəb	abbr. liability 责任，债务，不利条件
 liability	2	laiә'biliti	n. 责任, 债务, 倾向	[经] 责任, 义务, 负债
 liable	3	'laiәbl	a. 有义务的, 应负责的, 有...倾向的	[法] 有责任的, 可受处理的, 应受罚的
 liaise	6	li'eiz	vi. 保持联络, 担任联络官
-liaised	10	li:ˈeɪzd	v. 做联络人, 联络( liaise的过去式和过去分词 ); （与某人）联络, 联系
-liaises	10	li:ˈeɪziz	v. 做联络人, 联络( liaise的第三人称单数 ); （与某人）联络, 联系
-liaising	10	li:ˈeɪzɪŋ	v. 做联络人, 联络( liaise的现在分词 ); （与某人）联络, 联系
+liaised	6	li:ˈeɪzd	v. 做联络人, 联络( liaise的过去式和过去分词 ); （与某人）联络, 联系
+liaises	6	li:ˈeɪziz	v. 做联络人, 联络( liaise的第三人称单数 ); （与某人）联络, 联系
+liaising	6	li:ˈeɪzɪŋ	v. 做联络人, 联络( liaise的现在分词 ); （与某人）联络, 联系
 liaison	4	li:'eizɒn	n. 联络
 liaison officer	4	ˈli:eɪˌzɔn ˈɔfisə	n. 联络官
 liam	5	liæm	n. 利亚姆（男子名）
@@ -3323,14 +3323,14 @@ liane	10	li'a:n	n. 藤本植物；蔓生植物（等于liana）	n. (Liane)人名
 liang	10	liɑ:ŋ	n. 两（中国衡量单位）
 liar	4	'laiә	n. 说谎者
 liard	10	'li:ɑ:d	利亚德河(加拿大西部河流, 自育空地区南部流入马更些河)
-liars	10	ˈlaɪəz	n. 说谎者( liar的复数形式 )
+liars	4	ˈlaɪəz	n. 说谎者( liar的复数形式 )	n. 说谎者
 liatris	10	lai'ætris	鹿舌草
 lib	7	lib	a. [口]解放的（等于liberal）；解放论者的
 lib dem	7	,lib'dem	abbr. Liberal Democrat 自由民主党党员(或支持者)
 libate	10	'laibeit	v. 向...祭酒, 喝酒
 libation	8	lai'beiʃәn	n. 献酒, 奠酒, 饮酒
 libationer	10	lai'beiʃәnә(r)	n. 把酒泼洒在地上祭神者
-libations	10	laɪˈbeɪʃənz	n. 奠酒( libation的复数形式 ); 祭奠用的酒; 饮酒
+libations	8	laɪˈbeɪʃənz	n. 奠酒( libation的复数形式 ); 祭奠用的酒; 饮酒
 libber	9	'libә	n. 拥护解放者
 libbie	10	'libi	n. <美俚>妇女解放论者
 libby	8	'libi	n. 莉比（等于Elizabeth, 女子名）
@@ -3345,13 +3345,13 @@ libelee	10	laibә'li:	n. 被诽谤者, 被控告者
 libeler	10	'laiblә	n. 诽谤者
 libeling	10	ˈlaɪbəlɪŋ	v. <律>（发表文字等）诽谤, 中伤( libel的现在分词 )
 libellant	10	'laibәlәnt	n. 诽谤者	[法] 诽谤者, 控告人, 原告
-libelled	10	ˈlaɪbəld	v. <律>（发表文字等）诽谤, 中伤( libel的过去式和过去分词 )
+libelled	4	ˈlaɪbəld	v. <律>（发表文字等）诽谤, 中伤( libel的过去式和过去分词 )
 libellee	10	.laibә'li:	n. 被诽谤者	[法] 被诽谤者, 被控告者, 被告
 libeller	10	'laibәlә	n. 诽谤者	[法] 诽谤者
-libelling	10	ˈlaɪbəlɪŋ	v. <律>（发表文字等）诽谤, 中伤( libel的现在分词 )
+libelling	4	ˈlaɪbəlɪŋ	v. <律>（发表文字等）诽谤, 中伤( libel的现在分词 )
 libellous	9	'laibәlәs	a. 诽谤的, 败坏名誉的, 爱诽谤的, 诽谤性的	[法] 诽谤的, 诽谤性的, 中伤的
 libelous	8	'laibәlәs	a. 诽谤的, 败坏名誉的, 爱诽谤的, 诽谤性的
-libels	10	ˈlaɪbəlz	v. <律>（发表文字等）诽谤, 中伤( libel的第三人称单数 )
+libels	4	ˈlaɪbəlz	v. <律>（发表文字等）诽谤, 中伤( libel的第三人称单数 )
 liber	9	'laibә, 'li:beә	[医] 韧皮的, 自由的, 游离的
 liberace	9	'li:bəreis	n. 列勃拉斯（美国钢琴演奏家）
 liberal	2	'libәrәl	n. 自由主义者	a. 慷慨的, 不拘泥的, 宽大的, 自由主义的
@@ -3364,7 +3364,7 @@ liberal translation	3		意译
 liberal-minded	10	'lɪbərəlm'aɪndɪd	弘量；胸怀宽广；胸襟豁达
 liberalisation	7	,libərəlai'zeiʃən, -li'z-	n. 自由化；开放
 liberalise	8	'lɪbərəlaɪz	vt. 使自由化
-liberalising	9		使自由化
+liberalising	8		使自由化
 liberalism	5	'libәrәlizm	n. 自由主义
 liberalist	10	'libәrәlist	n. 自由主义者
 liberalistic	10	.libәrә'listik	a. 自由主义的
@@ -3372,36 +3372,36 @@ liberalities	10	ˌlɪbəˈrælɪti:z	n. 慷慨（礼物）( liberality的名词�
 liberality	9	,libә'ræliti	n. 慷慨, 宽宏大量, 心胸宽大, 胸怀广阔, 公正, 丰富, 宽阔, 丰满
 liberalization	5	.libәrәlai'zeiʃәn	n. 自由主义化, 宽大	[法] 自由化
 liberalize	7	'libәrәlaiz	vt. 宽大, 使自由主义化	vi. 自由主义化
-liberalized	8	ˈlibərəlaizd	v. 使自由化( liberalize的过去式和过去分词 )
+liberalized	7	ˈlibərəlaizd	v. 使自由化( liberalize的过去式和过去分词 )
 liberalizer	10	'li'z-	n. liberalize的变形
-liberalizes	10	ˈlibərəlaiziz	n. 使自由化( liberalize的名词复数 )	v. 使自由化( liberalize的第三人称单数 )
-liberalizing	8		[经] 自由化
+liberalizes	7	ˈlibərəlaiziz	n. 使自由化( liberalize的名词复数 )	v. 使自由化( liberalize的第三人称单数 )
+liberalizing	7		[经] 自由化
 liberally	6	'libәrәli	adv. 宽大地, 大方地, 自由地
 liberaloid	10	'libәrәlɔid	a. (看法,态度等)假宽容的,假开明的
-liberals	10	ˈlibərəlz	n. 自由主义者( liberal的复数形式 ); 宽容大度的人; 支持（社会、政治或宗教）变革的人; （旧时）英国自由党成员
+liberals	2	ˈlibərəlz	n. 自由主义者( liberal的复数形式 ); 宽容大度的人; 支持（社会、政治或宗教）变革的人; （旧时）英国自由党成员
 liberate	5	'libәreit	vt. 解放, 释放, 使自由	[机] 释出, 放出
-liberated	7		a. 解放的, 自由的
-liberates	10	ˈlibəreits	v. 解放, 释放( liberate的第三人称单数 )
-liberating	6	ˈlibəreitɪŋ	v. 解放, 释放( liberate的现在分词 )
+liberated	5		a. 解放的, 自由的
+liberates	5	ˈlibəreits	v. 解放, 释放( liberate的第三人称单数 )
+liberating	5	ˈlibəreitɪŋ	v. 解放, 释放( liberate的现在分词 )
 liberation	3	.libә'reiʃәn	n. 释放, 解放	[化] 发出; 释放; 放出
 liberation theology	3	ˌlɪbəˈreɪʃən θi:ˈɔlədʒi:	解放神学
 liberationist	9	,libә'reiʃәnist	n. (尤指妇女)解放论者	a. 主张(妇女)解放论的
 liberative	10	'lɪbərətɪv	adj. 释放的，同意释放的
 liberator	7	'libәreitә	n. 解放者, 释放者
-liberators	10	ˈlɪbəreɪtəz	n. （民族）解放者, 解救者( liberator的复数形式 )
+liberators	7	ˈlɪbəreɪtəz	n. （民族）解放者, 解救者( liberator的复数形式 )
 liberatory	9	'lɪbərətərɪ	a. 释放的, 同意释放的
 liberia	7	lai'biәriә	n. 利比里亚	[经] 利比利亚
 liberian	7	lai'biәriәn	n. 利比里亚人	a. 利比里亚人的
 libero	9	lɪ'bɪərəʊ	n. （足球赛中在后场最后一道防线左右来回跑动的）自由防守型选手, 自由后卫
 libertarian	6	.libә'tєәriәn	n. 自由意志主义支持者, 行动自由者	a. 自由意志主义支持者的, 主张个人思想的
 libertarianism	9	ˌlɪbə'teərɪənɪzəm	自由意志论, 公民拥有充分自由权论, 自由主义
-libertarians	10	ˌlibəˈtɛəriənz	n. （思想或行动等的）自由论者( libertarian的复数形式 )
+libertarians	6	ˌlibəˈtɛəriənz	n. （思想或行动等的）自由论者( libertarian的复数形式 )
 liberticidal	10	li,bә:ti'saidl	a. 破坏自由的
 liberticide	10	li'bә:tisaid	n. 破坏自由(者)	a. 破坏自由的
-liberties	10	ˈlibətiz	n. 自由( liberty的名词复数 ); <正式>许可权; 自由（自己选择生活方式而不受政府及权威限制）; 自由（不受关押或
+liberties	3	ˈlibətiz	n. 自由( liberty的名词复数 ); <正式>许可权; 自由（自己选择生活方式而不受政府及权威限制）; 自由（不受关押或
 libertinage	10	'libәtinidʒ	n. (=libertine)放荡, 自由观点
 libertine	8	'libәti:n	n. 放荡者, 玩乐者, 浪子, 自由思想家	a. 放荡的
-libertines	10	ˈlɪbəˌti:nz	n. 放荡不羁的人, 淫荡的人( libertine的复数形式 )
+libertines	8	ˈlɪbəˌti:nz	n. 放荡不羁的人, 淫荡的人( libertine的复数形式 )
 libertinism	10	'libәtinizm	n. 放荡, 玩乐, 自由思想
 liberty	3	'libәli	n. 自由, 特权, 许可, 冒失	[法] 自由, 自由权, 自由区域
 liberty cap	3	ˈlibəti kæp	n. 自由帽（一种无檐锥形帽, 原为古罗马被释放的奴隶所代, 18世纪法国大革命时期被用作自由的标志）
@@ -3412,16 +3412,16 @@ libethenite	10	laɪbe'θenɪt	磷铜矿
 libidinal	8	li'bidinәl	a. 性欲的	[医] 性欲的, 色情的
 libidinous	8	li'bidinәs	a. 好色的
 libido	7	li'bi:dәu	n. 性的冲动, 性欲
-libidos	10	lɪˈbi:dəʊz	n. 本能冲动, 性欲( libido的复数形式 )
+libidos	7	lɪˈbi:dəʊz	n. 本能冲动, 性欲( libido的复数形式 )
 libor	8		n. (Libor)人名；(法、匈)利博尔	abbr. 伦敦银行间拆放款利率
 libra	8	'laibrә	n. 磅, 天秤座	[医] 磅
 libraire	10	li'breә	n. <法>书店, 书商
 libramycin	10	,laibrә'maisin	磅霉素
 librarain	10	laiˊbrєәriәn	n. 图书馆员
 librarian	4	lai'brєәriәn	n. 图书馆员, 图书管理员	[计] 程序库管理程序; 程序库生成程序
-librarians	10	laɪb'reərɪənz	n. 图书馆馆长, 图书馆管理员( librarian的复数形式 )
+librarians	4	laɪb'reərɪənz	n. 图书馆馆长, 图书馆管理员( librarian的复数形式 )
 librarianship	8	lɪ'brɛərɪənʃɪp	图书馆长[图书管理学专家]的职位[资格]
-libraries	8		n. 图书馆查询系统；函数库；图书馆（library的复数）
+libraries	1		n. 图书馆查询系统；函数库；图书馆（library的复数）
 library	1	'laibrәri	n. 图书馆, 藏书, 库	[计] 库
 library card	1		图书卡,借书卡
 library catalogue	3	ˈlaibrəri ˈkætəlɔɡ	图书目录
@@ -3435,30 +3435,30 @@ librating	10	'laɪbreɪt	vt. 摆动；平均
 libration	9	lai'breiʃәn	n. 摆动, 天平动
 libratory	10	'laibrәtәri	a. 摆动的, 振动的
 libre	9		n. （法）自由泳；（西）自由
-libretti	10	lɪ'breti:	n. （歌剧等的）剧本( libretto的名词复数 )
+libretti	7	lɪ'breti:	n. （歌剧等的）剧本( libretto的名词复数 )
 librettist	8	li'bretist	n. 歌词作者
 libretto	7	li'bretәu	n. 歌词集, 剧本
-librettos	10	lɪˈbretəʊz	n. （歌剧等的）剧本( libretto的名词复数 )
+librettos	7	lɪˈbretəʊz	n. （歌剧等的）剧本( libretto的名词复数 )
 libri	10	'laibrai	liber的复数
 libriform	10	'laibrә,fɔ:m	a. 如韧皮的, 韧型的
 librium	10	'libriәm	n. 利眠宁	[化] 氯氮┳; 利眠宁
 libya	5	'libiә	n. 利比亚
 libyan	5	'libiәn	a. 利比亚的	n. 利比亚人, 古代利比亚语
-lice	10	lais	n. 虱, 寄生虫, 小虫, (非正式)低贱的人, 不受欢迎的人, 卑鄙的人	[医] 虱
+lice	6	lais	n. 虱, 寄生虫, 小虫, (非正式)低贱的人, 不受欢迎的人, 卑鄙的人	[医] 虱
 liceity	10	lai'si:әti	n. 合法,合法性
 licence	3	'laisns	n. 执照, 许可证, 特许	vt. 许可, 特许, 认可
 licencee	9	,laisәn'si:	n. 领有许可证/执照者
-licences	10	ˈlaisənsiz	n. 许可( licence的名词复数 ); 许可证; 放纵; 放荡
-licencing	9	'laɪsnsɪŋ	许可证交易
+licences	3	ˈlaisənsiz	n. 许可( licence的名词复数 ); 许可证; 放纵; 放荡
+licencing	3	'laɪsnsɪŋ	许可证交易
 license	3	'laisns	n. 执照, 许可证, 特许	vt. 许可, 特许
 license plate	3		牌照
 license tag	4		牌照
-licensed	5	'laisnst	a. 得到许可的	[经] 领有执照的, 领到许可证的
+licensed	3	'laisnst	a. 得到许可的	[经] 领有执照的, 领到许可证的
 licensee	7	.laisn'si:	n. 获许可的人, 领到执照的人	[经] 领有执照(或许可证)者的人
-licensees	10	ˌlaisənˈsi:z	n. 售酒执照持有者（英式英语）( licensee的复数形式 ); 特许制作（或使用）…的人（或公司）
+licensees	7	ˌlaisənˈsi:z	n. 售酒执照持有者（英式英语）( licensee的复数形式 ); 特许制作（或使用）…的人（或公司）
 licenser	10	'laisәnsә(r)	n. 发许可证/执照者	[经] 许可者, 认可者
-licensing	4		v. 许可；批准（license的ing形式）
-licensing fee	4		牌照费
+licensing	3		v. 许可；批准（license的ing形式）
+licensing fee	3		牌照费
 licensure	7	'laisnʃuә	n. 发给许可证	[法] 发给执照, 特许, 许可
 licente	10	li'senti:	n. 莱森梯( 莱索托王国的辅币名)
 licentiate	9	lai'senʃiәt	n. 领有开业证书的人	[医] 开业证持有人
@@ -3492,11 +3492,11 @@ lick into shape	4		塑造, 使有效
 lick off	4		舔掉
 lick the dust	4		卑躬屈膝, 被打败
 lick up	4		舔净, 吞没
-licked	10	likt	v. 舔( lick的过去式和过去分词 ); <口>打败; （波浪）轻拍; （火焰）吞卷
+licked	4	likt	v. 舔( lick的过去式和过去分词 ); <口>打败; （波浪）轻拍; （火焰）吞卷
 lickerish	10	'likәriʃ	a. 讲究吃的, 渴望的, 好色的
 lickety-split	10	'likәti'split	adv. 全速地, 极快地	a. 敏捷的
-licking	8	'likiŋ	n. 舔, 挫折, 鞭打
-lickings	10	ˈlikiŋz	n. 舔, 舔一舔, 鞭打( licking的复数形式 )
+licking	4	'likiŋ	n. 舔, 挫折, 鞭打
+lickings	4	ˈlikiŋz	n. 舔, 舔一舔, 鞭打( licking的复数形式 )
 lickspittle	10	'likspitl	n. 奉承者
 licopersicin	10	,likә'pә:sisәn	(=tomatin)番茄素
 licopin	10	'laikәpin	番茄色素
@@ -3504,13 +3504,13 @@ licorice	7	'likәris	n. 甘草	[医] 甘草
 lictor	10	'liktә	n. 执束杆侍从
 lid	4	lid	n. 盖子, 限制, 眼睑	vt. 给...盖盖子
 lidar	9	'laidɑ:	n. 激光雷达
-lidded	8	'lidid	a. 有盖子的, 长着...眼睑的, 盖着的
+lidded	4	'lidid	a. 有盖子的, 长着...眼睑的, 盖着的
 liddell	8		利德尔（人名）
 liddle	9		n. (Liddle)人名；(英)利德尔
 lidless	9	'lidlis	a. 无盖的, 无眼睑的, 注视的
 lido	9	'li:dәu	n. 公共露天游泳池
 lidocaine	8	'lidәjkein	[化] 利多卡因	[医] 利多卡因, 塞罗卡因
-lidos	10	ˈli:dəʊz	n. 露天游泳池, 海滨浴场( lido的复数形式 )
+lidos	9	ˈli:dəʊz	n. 露天游泳池, 海滨浴场( lido的复数形式 )
 lie	1	lai	n. 谎言, 假象, 位置	vi. 躺着, 说谎, 位于, 展现, 存在, 停泊	vt. 谎骗
 lie about	1		懒散, 无所事事
 lie around	1	lai əˈraund	到处散放, 闲着不干事
@@ -3552,7 +3552,7 @@ liebethenite	10	'li:bәθә,nait	磷铜矿
 liebigite	10	'li:bi^ait	铀钙矿
 liechtenstein	8	'liktәn,stain	a. (中欧国家)列支敦士登的
 liechtensteiner	10	'lɪktenstaɪnə(r)	n. （中欧国家）列支敦士登人
-lied	10	li:t	n. (德国)歌曲
+lied	1	li:t	n. (德国)歌曲
 lieder	9	'li:dә(r)	民谣, 抒情曲
 lief	10	li:f	adv. 欣喜, 宁愿	a. 乐意的, 亲爱的
 liefly	10	'li:fli	adv. 愿意地, 高兴地
@@ -3564,7 +3564,7 @@ lienculus	10	lai'eŋkjulәs	副脾
 lienomycin	10	,laiәnә'maisin	烯霉素
 lienopathia	10	,laiәnә'pæθiә	(=splenopathy)脾病
 lienotoxin	10	,lainә'tɔksin	脾毒素
-liens	10	li:nz	n. <法>留置权, 扣押权( lien的复数形式 )
+liens	7	li:nz	n. <法>留置权, 扣押权( lien的复数形式 )
 liensinine	10	,laiәn'sini:n	莲心碱
 lier	10	'laiә	n. 玻璃退火窑；躺卧者
 liernerib	10	,laiә'nә:rib	枝肋
@@ -3579,7 +3579,7 @@ lieutenant commander	4	luˈtɛnənt kəˈmændɚ	少校
 lieutenant general	4	luˈtɛnənt ˈdʒɛnərəl	中将
 lieutenant governor	4	lefˈtenənt ˈɡʌvənə	n. 副总督, 副州长
 lieutenant junior grade	4	luˈtɛnənt ˈdʒunjɚ ɡred	中尉
-lieutenants	10	lefˈtenənts	n. 陆军中尉( lieutenant的复数形式 ); 副职官员; 空军; 仅低于…官阶的官员
+lieutenants	4	lefˈtenənts	n. 陆军中尉( lieutenant的复数形式 ); 副职官员; 空军; 仅低于…官阶的官员
 lieve	10	li:v	adv. (=lief)乐意地, 欣然地
 lievrite	10	'li:vrait	黑柱石
 life	1	laif	n. 生活, 生命, 人生, 世事, 生物, 寿命, 一生, 生命力, 灵魂, 无期徒刑	[医] 生活, 生存, 生命, 寿命
@@ -3601,7 +3601,7 @@ life net	3	laif net	救生网（用于在火灾时接救从楼上跳下来的人
 life peer	3	laif piə	n. （爵位不能世袭的）终身贵族
 life raft	5		救生筏
 life ring	2	laif riŋ	n. 救生圈
-life saving	3	'laif,seiviŋ	救生
+life saving	1	'laif,seiviŋ	救生
 life science	1		生命科学
 life sentence	2	laif ˈsentəns	n. 无期徒刑的判决
 life story	1	laif ˈstɔ:ri	n. 生命轨迹; 传记
@@ -3631,14 +3631,14 @@ lifebelt	9	ˈlaɪfbelt	n. 救生带, 救生圈
 lifeblood	7	'laifblʌd	n. 鲜血, 血, 生机的根源
 lifeboat	5	'laifbәjt	n. 救生艇
 lifeboatman	10	'laif,bәjtmәn	n. 救生艇人员
-lifeboats	10	ˈlaɪfbəʊts	n. 救生艇, 救生船( lifeboat的复数形式 )
+lifeboats	5	ˈlaɪfbəʊts	n. 救生艇, 救生船( lifeboat的复数形式 )
 lifebuoy	10	ˈlaɪfbɔɪ	救生圈
 lifebuoys	10	'laifbɔi	n. 救生圈
 lifecycle	10	'laifsaikl	n. 生活周期, 生命循环, 生活过程
 lifeful	10	'laɪffəl	a. 充满活力的, 充满生气的
 lifeguard	6	'laifgɑ:d	n. 卫兵, 禁卫军, 救生员
 lifeguarded	10	'laɪfgɑːd	n. 救生员；警卫	vt. 护卫，保护	vi. 当救生员
-lifeguards	10	ˈlaɪfˌgɑ:dz	n. 救生员( lifeguard的复数形式 )
+lifeguards	6	ˈlaɪfˌgɑ:dz	n. 救生员( lifeguard的复数形式 )	n. 卫兵, 禁卫军, 救生员
 lifehold	10	'laif,həuld	a. 终身享有的
 lifejacket	10	'laɪfɪdʒækɪt	救生衣
 lifejackets	10	'laifdʒækit	n. 救生衣
@@ -3648,23 +3648,23 @@ lifelessness	9	'laiflisnis	n. 枯燥无味）；无生命（死
 lifelike	7	'laiflaik	a. 栩栩如生的, 逼真的, 酷象实物的
 lifelikeness	10	'laɪflaɪknəs	n. 生动, 逼真
 lifeline	6	'laiflain	n. 救生索, 生命线
-lifelines	10	ˈlaɪfˌlaɪnz	n. 救生索, 生命线( lifeline的复数形式 )
+lifelines	6	ˈlaɪfˌlaɪnz	n. 救生索, 生命线( lifeline的复数形式 )
 lifelong	4	'laiflɒŋ	a. 终身的, 毕生的
 lifeman	10	'laifmәn	n. 先发制人者, 虚张声势者
 lifemanship	10	'laifmәnʃip	n. 先发制人, 虚张声势
 lifer	8	'laifә	n. 无期徒刑者, 职业军人	[法] 无期徒刑犯
-lifers	10	ˈlaifəz	n. <俚>无期徒刑犯, 职业军人( lifer的复数形式 )
+lifers	8	ˈlaifəz	n. <俚>无期徒刑犯, 职业军人( lifer的复数形式 )
 lifesaver	7	'laifseivә	n. 救命者, 救生员, 济急的人
 lifesaving	7	'laifseiviŋ	a. 救命的, 救生用的
 lifesize	9		a. 原尺寸的
 lifesome	10	'laɪfsəm	a. 生动的, 有力的
 lifespan	3	'laifspæn	n. 预期生命期限；寿命；预期使用期限
-lifespans	10	ˈlaɪfˌspænz	n. （人或动物的）寿命( lifespan的复数形式 ); 存在期; 使用期; 有效期
+lifespans	3	ˈlaɪfˌspænz	n. （人或动物的）寿命( lifespan的复数形式 ); 存在期; 使用期; 有效期
 lifespring	10	'laifspriŋ	n. 生命的源泉
 lifestyle	3	'laifstail	n. 生活方式
 lifestyler	10	'laɪfstaɪl	a. (产品)迎合顾客生活品味的, 符合顾客生活方式的营销策略的；属于(或运用)生活方式营销策略的
 lifetime	3	'laiftaim	n. 一生, 终生	a. 一生的, 终生的
-lifetimes	10	ˈlaifˌtaimz	n. 一生, 寿命( lifetime的复数形式 ); 有生之年
+lifetimes	3	ˈlaifˌtaimz	n. 一生, 寿命( lifetime的复数形式 ); 有生之年
 lifeway	10	'laifwei	n. 生活方式, 生活
 lifework	9	'laif'w\\\\:k	n. 毕生的事业, 一生中最重要的工作
 liffe	7		abbr. 伦敦国际金融期货交易所（London International Financial Futures and Opt
@@ -3686,13 +3686,13 @@ liftback	10	'liftbæk	n. 提升式流线型后背车身汽车[仿hatchback]
 liftboy	10	'liftbɔl	n. 开电梯的工人
 lifter	7	'liftә	n. 举起的人, 贼, 升降机	[机] 提砂钩, 夹钳, 升降杆
 liftgate	10	'lift^eit	n. 提升式门(如旅行车的后端车门)
-lifting	5	'liftiŋ	[化] 吊装; 提升
+lifting	2	'liftiŋ	[化] 吊装; 提升
 liftman	10	'liftmәn	n. 电梯司机
 liftoff	7	'lɪftˌɒf	n. （火箭发射时）起飞, 启动
 lig	10	li^	vi.<口>闲逛[方言,lie的变体]
 ligaloes	10	'li^әlәus	(=lignaloo)沉香, 伽罗木
 ligament	6	'ligәmәnt	n. 结带, 纽带, 韧带	[医] 韧带
-ligaments	10	'lɪɡəmənts	n. 韧带( ligament的复数形式 ); 灯丝
+ligaments	6	'lɪɡəmənts	n. 韧带( ligament的复数形式 ); 灯丝
 ligamentum	10	,li^ә'mentәm	n. (=ligament)韧带
 ligan	10	'lai^әn	n. (商船失事时) 系浮标投海的货物
 ligancy	10	'lai^әnsi	配位数
@@ -3700,9 +3700,9 @@ ligand	7	'li^әnd, 'lai^әnd	[化] 配体; 配基
 ligandolysis	10	,lai^әn'dɔlisis	配位体解离
 ligasoid	10	'li^ә,sɔid	液气悬胶
 ligate	9	lai'geit	vt. 结扎, 绑	[医] 结扎
-ligated	10	ˈlaiɡeitid	v. 结扎, 绑( ligate的过去式和过去分词 )
-ligates	10	ˈlaiɡeits	v. 结扎, 绑( ligate的第三人称单数 )
-ligating	10	ˈlaiɡeitɪŋ	v. 结扎, 绑( ligate的现在分词 )
+ligated	9	ˈlaiɡeitid	v. 结扎, 绑( ligate的过去式和过去分词 )
+ligates	9	ˈlaiɡeits	v. 结扎, 绑( ligate的第三人称单数 )
+ligating	9	ˈlaiɡeitɪŋ	v. 结扎, 绑( ligate的现在分词 )	vt. 结扎, 绑	[医] 结扎
 ligation	8	lai'geiʃәn	n. 结扎, 绑	[化] 络合物形成; 络合物形成作用
 ligature	8	'ligәtʃuә	n. 绳, 索, 缚带	vt. 缚, 捆, 结扎
 ligeance	10	'laidʒәns;'li-	n. [律](臣民对君主的)忠诚,封地,领地
@@ -3741,7 +3741,7 @@ light table	1	lait ˈteibl	看版台
 light therapy	3	lait ˈθerəpi	光疗法
 light time	1	lait taim	光时，光行时
 light touch	2	lait tʌtʃ	n. （弹钢琴的）轻触法; 灵巧的处事能力
-light trading	3		n. 交易清淡
+light trading	1		n. 交易清淡
 light unit	1	lait ˈju:nit	光度单位
 light upon	1	lait əˈpɔn	（偶然）发现
 light year	1	lait jə:	n. 光年
@@ -3769,14 +3769,14 @@ light-years	10	'laitjə:	n. 光年
 lightboat	10	'laitbәjt	n. (=light ship)(停泊在危险水域作导航用的)灯塔船
 lighted	6		light的过去式和过去分词
 lighten	5	'laitn	vt. 照亮, 点亮, 减轻, 使轻松, 闪出	vi. 发亮, 打闪, 变轻
-lightened	10	ˈlaɪtnd	v. 使（某物）更明亮( lighten的过去式和过去分词 ); 变得更光明
-lightening	8	'laitniŋ	[医] 孕腹轻松(产前数星期子宫下降所致的感觉)
-lightens	10	ˈlaɪtnz	v. 使（某物）更明亮( lighten的第三人称单数 ); 变得更光明
-lighter	5	'laitә	n. 点火者, 点灯工人, 打火机, 驳船	vt. 以驳船搬运
+lightened	5	ˈlaɪtnd	v. 使（某物）更明亮( lighten的过去式和过去分词 ); 变得更光明
+lightening	5	'laitniŋ	[医] 孕腹轻松(产前数星期子宫下降所致的感觉)
+lightens	5	ˈlaɪtnz	v. 使（某物）更明亮( lighten的第三人称单数 ); 变得更光明
+lighter	1	'laitә	n. 点火者, 点灯工人, 打火机, 驳船	vt. 以驳船搬运
 lighterage	10	'laitәridʒ	n. 驳运, 驳运费	[经] 驳船费
 lightering	10	'laitәriŋ	驳运
 lighterman	10	'laitәmәn	n. 驳船夫
-lighters	10	ˈlaɪtəz	n. 打火机, 点火器( lighter的复数形式 )
+lighters	1	ˈlaɪtəz	n. 打火机, 点火器( lighter的复数形式 )
 lightfast	10	'laitfɑ:st	a. 耐晒的, 不褪色的
 lightfastness	10	'laɪtfɑ:stnəs	n. 耐光
 lightfoot	9		莱特福特（人名）
@@ -3788,10 +3788,10 @@ lightheartedly	9	'laɪthɑ:tɪdlɪ	adv. 自由自在地, 无忧无虑地
 lightheartedness	9	'laɪt'hɑ:tɪdnɪs	n. 自由自在, 无忧无虑
 lighthouse	5	'laithaus	n. 灯塔
 lighthouseman	10	'laɪthaʊzmæn	n. 灯塔守望人
-lighthouses	10	ˈlaɪtˌhaʊsiz	n. 灯塔( lighthouse的名词复数 )
-lighting	3	'laitiŋ	n. 照明, 照明设备, 舞台灯光
+lighthouses	5	ˈlaɪtˌhaʊsiz	n. 灯塔( lighthouse的名词复数 )
+lighting	1	'laitiŋ	n. 照明, 照明设备, 舞台灯光
 lighting circuit	3	ˈlaɪtɪŋ ˈsə:kit	照明电路
-lighting engineer	3	ˈlaɪtɪŋ ˌendʒiˈniə	灯光师
+lighting engineer	2	ˈlaɪtɪŋ ˌendʒiˈniə	灯光师
 lighting-up	10	'laɪtɪŋ'ʌp	点燃
 lightish	10	'laitiʃ	a. (颜色)有点淡的, 不太重的
 lightkeeper	10	laɪt'ki:pə	n. 灯塔的看守人
@@ -3807,13 +3807,13 @@ lightningproof	10	'laitniŋ'pru:f	a. 防雷的
 lightpen	10	'laɪtpən	n. 光笔（计算机的一种输入设备）
 lightplane	10	'lait'plein	n. 轻型飞机
 lightproof	10	'laitpru:f	a. 防光的, 不透光的
-lights	8	laits	n. （供食用的）家畜的肺脏；灯光（light的复数）
+lights	1	laits	n. （供食用的）家畜的肺脏；灯光（light的复数）
 lightship	9	'laitʃip	n. 航路标志灯船, 灯塔船
 lightsome	10	'laitsәm	a. 畅快的, 轻率的, 轻盈的
 lightstruck	10	'laitstrʌk	a. 意外曝光的
 lighttight	10	'laittait	a. 防光的, 不透光的
 lightweight	5	'laitweit	n. 不到平均重量的人/物, 轻量级, 无足轻重的人, 性格不够强的人	a. 平均重量以下的, 重量轻的	[计] 轻便的, 轻量的
-lightweights	10	ˈlaɪtˌweɪts	n. 轻量级拳击手（体重在57至61公斤之间）( lightweight的复数形式 ); 体重低于通常重量的人; 比通常重量轻的
+lightweights	5	ˈlaɪtˌweɪts	n. 轻量级拳击手（体重在57至61公斤之间）( lightweight的复数形式 ); 体重低于通常重量的人; 比通常重量轻的
 lightwood	10	'laitwud	n. 引燃用木材, 含脂材
 lightyear	10	ˊlaitjә	n. 光年
 lignaloes	10	lai'nælәuz, li^-	[复]n.[用作单]沉香木
@@ -3828,7 +3828,7 @@ lignify	10	'li^ni,fai	v. (变)木质化
 lignin	9	'lignin	n. 木质素	[化] 木质素; 木素
 ligniperdous	10	,li^ni'p\\\\:dәs	a. 对木材有害的
 lignite	8	'lignait	n. 褐煤	[化] 褐煤
-lignites	10	'lɪgnaɪt	n. [矿物] 褐煤
+lignites	8	'lɪgnaɪt	n. [矿物] 褐煤
 lignitic	10	li^'nitik	a. 褐煤的, 含褐煤的
 lignitize	10	'li^nitaiz	v. 使变为褐煤
 lignivorous	10	li^'nivәrәs	a. (昆虫的幼虫)吃树的, 以树为食的
@@ -3862,7 +3862,7 @@ like a dream	1		轻而易举地,毫不费力地
 like a flash	3		一刹那间, 瞬间, 即刻
 like a lamb	4		驯顺地, 怯弱地, 天真地
 like a log	3		象木头一样不动
-like a shot	2		飞快地, 立刻
+like a shot	1		飞快地, 立刻
 like a streak	4		闪电般地, 飞快地
 like all nature	1		非常地,无比地;拼命地,勐烈地,极端地
 like an arrow	4		飞快地
@@ -3887,22 +3887,22 @@ like the wind	2		飞快地
 like to	1		差点儿就要；近乎
 like water	1	laik ˈwɔ:tə	大量地, 无节制地
 likeable	7	'laikәbl	a. 可爱的, 值得喜欢的, 迷人的
-liked	9		v. 喜欢（like的过去式）
+liked	1		v. 喜欢（like的过去式）	a. 相似的, 同样的	vt. 喜欢, 愿意, 想	vi. 喜欢, 希望
 likelier	10	ˈlaikliə	likely（很可能的）的比较级形式
 likelihood	4	'laiklihud	n. 可能, 可能性
 likeliness	10	'laɪklaɪnəs	n. 可能
 likely	1	'laikli	a. 有可能的, 合适的, 前途有望的	adv. 或许, 可能
 liken	5	'laikәn	vt. 比喻, 比拟
-likened	10	ˈlaɪkənd	v. 把…比作( liken的过去式和过去分词 ); 把…比作…
+likened	5	ˈlaɪkənd	v. 把…比作( liken的过去式和过去分词 ); 把…比作…
 likeness	5	'laiknis	n. 相象, 相似物, 样子
-likening	10	ˈlaɪkənɪŋ	v. 把…比作( liken的现在分词 ); 把…比作…
-likens	10	ˈlaɪkənz	v. 把…比作( liken的第三人称单数 ); 把…比作…
+likening	5	ˈlaɪkənɪŋ	v. 把…比作( liken的现在分词 ); 把…比作…
+likens	5	ˈlaɪkənz	v. 把…比作( liken的第三人称单数 ); 把…比作…
 liker	10	'laikә(r)	n. 喜欢的人, 爱好者
 likesome	10	'laiksәm	a. 讨人喜欢的
 likewake	10	'laik,weik	[古]夜间守尸
 likewise	4	'laikwaiz	adv. 同样地, 也
 likin	10	'li:'ki:n	<汉>n.厘金(旧时中国的一种商业税, 主要由水陆交通要道的关卡征收)
-liking	6	'laikiŋ	n. 爱好, 嗜好
+liking	1	'laikiŋ	n. 爱好, 嗜好
 likud	7	li:'ku:d	n. 利库德集团(以色列右翼党派的政治联盟,长期为以色列执政党)
 likuta	10	li'ku:tɑ:	n. 里库塔(扎伊尔辅币名)
 lil	7	lil	abbr. 国际月球实验室（Lunar International Laboratory）
@@ -3913,7 +3913,7 @@ lilaceous	10	lai'leiʃәs	淡紫色的
 lilacin	10	'lailәsin	丁香配基
 lilacinin	10	,lailә'sainin	淡紫青霉素
 lilacky	10	'lailәki	a. 丁香紫的,淡紫色的,淡雪青的
-lilacs	10	ˈlaɪləks	n. 丁香花; 丁香( lilac的复数形式 ); 丁香紫, 淡紫色
+lilacs	7	ˈlaɪləks	n. 丁香花; 丁香( lilac的复数形式 ); 丁香紫, 淡紫色
 lilacy	10	'lailәki	a. 丁香紫的,淡紫色的,淡雪青的
 lilangeni	10	'laɪlənɡəni:	n. 里兰吉尼（斯威士兰货币名）
 lili	5		n. 莉莉（女子名）
@@ -3921,7 +3921,7 @@ liliaceous	10	.lili'eiʃәs	a. 百合的, 属百合科的
 lilial	10	'lɪlɪəl	铃兰醛
 lilian	7	'liliәn	n. 莉莲（女子名）
 lilied	10	'lilid	a. 多百合花的, 百合花覆盖的, 纯洁的
-lilies	10	ˈliliz	n. 百合花( lily的名词复数 )
+lilies	4	ˈliliz	n. 百合花( lily的名词复数 )
 lilion	10	'liliәn	[商]聚酰胺合成纤维
 lilith	10	'liliθ	n. 住在荒野而拐掠小孩的魔女
 lilium	10	'liliәm	n. 百合属植物
@@ -3936,9 +3936,9 @@ lilliputian	8	.lili'pju:ʃjәn	a. 小人国的, 小的	n. 小人, 侏儒
 lilly	8		n. 莉莉（女子名）；丽莱（香港时装公司）
 lilolidine	10	,lilәu'laidi:n	四氢吡咯并[1,2,3-i,j]四氢喹啉
 lilt	7	lilt	v. 唱轻快的调子, 轻快地动	n. 轻快活泼的调子, 轻快的动作
-lilted	10	liltid	v. 唱轻快的调子, 轻快地动( lilt的过去式和过去分词 )
-lilting	8	liltɪŋ	a. 像音乐般美妙的（声音）	v. 唱轻快的调子, 轻快地动( lilt的现在分词 )
-lilts	10	lilts	v. 唱轻快的调子, 轻快地动( lilt的第三人称单数 )
+lilted	7	liltid	v. 唱轻快的调子, 轻快地动( lilt的过去式和过去分词 )
+lilting	7	liltɪŋ	a. 像音乐般美妙的（声音）	v. 唱轻快的调子, 轻快地动( lilt的现在分词 )
+lilts	7	lilts	v. 唱轻快的调子, 轻快地动( lilt的第三人称单数 )
 lily	4	'lili	n. 百合, 百合花	a. 洁白的, 纯白色的, 纯洁的
 lily family	4	ˈlili ˈfæmili	百合科
 lily pad	4	ˈlili pæd	n. 睡莲叶子
@@ -3955,13 +3955,13 @@ limb	3	lim	n. 四肢, 枝干, 翼, 边缘	vt. 切断...之手足
 limbachite	10	'limbәkait	似蜡石
 limbate	10	'limbeit	a. 有边的
 limbeck	10	'lɪmbek	n. 蒸馏器
-limbed	10	limd	a. 有...肢体的
+limbed	3	limd	a. 有...肢体的
 limber	8	'limbә	a. 柔软的, 敏捷的, 富于弹性的	vt. 使柔软	vi. 做准备活动
-limbered	10	ˈlɪmbəd	v. （做运动）使身体灵活( limber的过去式和过去分词 ); （赛前）做准备活动; 把（火炮）系在前车上; （体育运动、比
-limbering	10	ˈlɪmbərɪŋ	v. （做运动）使身体灵活( limber的现在分词 ); （赛前）做准备活动; 把（火炮）系在前车上; （体育运动、比赛等前）
+limbered	8	ˈlɪmbəd	v. （做运动）使身体灵活( limber的过去式和过去分词 ); （赛前）做准备活动; 把（火炮）系在前车上; （体育运动、比
+limbering	8	ˈlɪmbərɪŋ	v. （做运动）使身体灵活( limber的现在分词 ); （赛前）做准备活动; 把（火炮）系在前车上; （体育运动、比赛等前）
 limberly	10	'limbәli	adv. 柔软地, 灵活地
 limberneck	10	'limbәnek	n. [兽医](家禽的)肉毒棱菌中毒,腐肉中毒,鸡垂颈病
-limbers	10	'limbәz	n. [船]污水道, 通水孔
+limbers	8	'limbәz	n. [船]污水道, 通水孔
 limbic	8	'limbik	[医] 缘的
 limbless	9	'limlis	a. 无肢的, 无枝叉的, 无翼的
 limbo	6	'limbәu	n. 地狱边缘, 监狱, 忘却	[法] 监狱, 拘禁, 忘却
@@ -3974,7 +3974,7 @@ lime tree	4		n. 菩提树
 lime-hater	10	'laim,heitə	n. 厌钙植物
 lime-juicer	10	'laɪm,dʒuːsə	n. 英国海军；英国船；英国水手
 limeade	9	'laimeid	n. 用酸橙所调的饮料, 酸橙汽水
-limed	9	'laɪmd	vt. 撒石灰于（lime的过去式与过去分词形式）
+limed	4	'laɪmd	vt. 撒石灰于（lime的过去式与过去分词形式）
 limehouse	8	'laimhajs	n. 莱姆豪斯(伦敦区名, 旧时为华人聚居区)
 limejuicer	10	'laimdʒu:sә	n. 英国海军, 英国船, 英国人
 limekiln	10	'laimkiln	n. 石灰窑	[医] 石灰窑
@@ -3982,16 +3982,16 @@ limelight	6	'laimlait	n. 石灰光, 石灰光灯, 以石灰光灯照射的舞台
 limen	10	'laimen	n. 阈限	[医] 阀
 limer	10	'laimə	n. 在街上溜达的年轻人
 limerick	8	'limәrik	n. 五行打油诗
-limericks	10	ˈlɪmərɪks	n. 五行打油诗（通常幽默）( limerick的复数形式 )
+limericks	8	ˈlɪmərɪks	n. 五行打油诗（通常幽默）( limerick的复数形式 )
 limescale	10	ˈlaɪmskeɪl	n. 水垢; 垢石
 limestone	4	'laimstәun	n. 石灰石	[化] 石灰石; 石灰岩
-limestones	10	ˈlaɪmˌstəʊnz	n. 石灰岩( limestone的复数形式 )
+limestones	4	ˈlaɪmˌstəʊnz	n. 石灰岩( limestone的复数形式 )	n. 石灰石	[化] 石灰石; 石灰岩
 limewash	10	'laimwɔʃ	n. 粉刷墙壁用的稀石灰粉	v. 用稀石灰粉刷
 limewater	10	'laimwɒ:tә	n. 石灰水	[医] 石灰水
 limewood	10	'laimwjd	n. 椴(树)木
 limeworks	10	'laimw\\\\:ks	[复]n.[用作单]石灰厂
 limey	9	'laimi	n. 英国海军, 英国人
-limeys	10	ˈlaimiz	n. <美俚><贬>英国佬, 英国海军, 英国人( limey的复数形式 )
+limeys	9	ˈlaimiz	n. <美俚><贬>英国佬, 英国海军, 英国人( limey的复数形式 )
 limic	10	'limik	饥饿的
 limina	10	'liminә	limen的复数
 liminal	8	'liminl	a. 阈限的	[医] 阀的
@@ -4010,7 +4010,7 @@ limited edition	3	ˈlimitid iˈdiʃən	n. 发行额有限的限定版
 limited review	2	ˈlimitid riˈvju:	限制性审计，中间财务报表审计
 limiter	9	'limitә	n. 限制物, 限幅器	[计] 限幅器
 limites	10	'limiti:z	limit的复数
-limiting	5	'limitiŋ	a. 限制的	[电] 极限
+limiting	2	'limitiŋ	a. 限制的	[电] 极限
 limitless	6	'limitlis	a. 无限的, 无界限的
 limitlessly	10	ˊlimitlisli	adv. 无限地;无限制地
 limitlessness	9	'lɪmɪtləsnəs	n. limitless（无限的）的变形
@@ -4021,14 +4021,14 @@ limitrophic	10	,limi'trɔfik	管制营养的
 limivorous	10	lai'mivәrәs	a. (蚯蚓等动物)吞食泥土的
 limma	10	'limә	[音]半(音)度
 limn	8	lim	vt. 描写, 描绘
-limned	10	lɪmd	v. 画( limn的过去式和过去分词 ); 勾画; 描写; 描述
+limned	8	lɪmd	v. 画( limn的过去式和过去分词 ); 勾画; 描写; 描述
 limnemia	10	lim'ni:miә	疟疾恶病质
 limner	8	'limnә	n. 画家, 画匠
 limnetic	10	lim'netik	a. 淡水的
 limnic	10	'limnik	a. 湖泊的,湖沼的,湖栖的
 limnigraph	10	'limni,^rɑ:f	自记水位计
 limnimeter	10	lim'nimitә	自记湖泊水位计
-limning	10	'lɪmɪŋ	v. 画( limn的现在分词 ); 勾画; 描写; 描述
+limning	8	'lɪmɪŋ	v. 画( limn的现在分词 ); 勾画; 描写; 描述
 limnite	10	'lim,nait	沼铁磺
 limnium	10	'limniәm	湖沼群落
 limnobiology	10	,limnәjbai'ɔlәdʒi	n. 湖泊生物学, 湖沼生物学, 淡水生物学
@@ -4039,7 +4039,7 @@ limnological	10	,limnәj'lɔdʒikәl	a. 湖泊学的,湖沼学的
 limnologist	10	lim'nɔlәdʒist	n. 湖泊学家,湖沼学家
 limnology	9	lim'nɒlәdʒi	n. 湖沼学, 湖泊学	[医] 淡水生物学
 limnoplankton	10	,limnәu'plæŋktәn	池沼浮游生物
-limns	10	lɪmz	v. 画( limn的第三人称单数 ); 勾画; 描写; 描述
+limns	8	lɪmz	v. 画( limn的第三人称单数 ); 勾画; 描写; 描述
 limo	5	'limәu	[医] 柠檬
 limocrocine	10	,limә'krɔsi:n	泥红菌素
 limoge	8		n. (Limoge)人名；(法)利摩日
@@ -4058,24 +4058,24 @@ limosus	10	'laimәusәs	淤泥的, 生于淤泥的
 limous	10	'lɪməs	混浊的
 limousin	8		[地名] [法国] 利穆赞（地区）
 limousine	5	'limәzi:n	n. 轿车
-limousines	10	ˈlimuzi:nz	n. 豪华轿车( limousine的复数形式 ); （往返机场接送旅客的）中型客车, 小型公共汽车
+limousines	5	ˈlimuzi:nz	n. 豪华轿车( limousine的复数形式 ); （往返机场接送旅客的）中型客车, 小型公共汽车
 limp	5	limp	n. 跛行	a. 柔软的, 无力的, 软弱的	vi. 跛行
 limpa	10	'limpә	n. 甜黑麦面包
-limped	10	limpt	v. 一瘸一拐地走( limp的过去式和过去分词 ); 困难地航行
+limped	5	limpt	v. 一瘸一拐地走( limp的过去式和过去分词 ); 困难地航行
 limpen	10	'limpәn	v. (使)变得柔软的, (使)变得四肢无力的,(使)变得弯曲
 limpet	7	'limpit	n. 纠缠者
-limpets	10	ˈlimpits	n. 帽贝, 坚守岗位的职员( limpet的复数形式 )
+limpets	7	ˈlimpits	n. 帽贝, 坚守岗位的职员( limpet的复数形式 )
 limpid	7	'limpid	a. 清澈的, 透明的, 平静的
 limpidity	10	lim'piditi	n. 清澈, 透明
 limpidly	10	'lɪmpɪdlɪ	adv. 清澈地, 透明地
 limpidness	10	'lɪmpɪdnəs	n. 清澈, 透明
-limping	8		[医] 跛行
+limping	5		[医] 跛行
 limpingly	10	'limpiŋli	adv. 跛行地, 勉强地
 limpkin	10	'limpkin	n. 秧鹤
 limply	7	'limpli	adv. 跛行地, 勉强地
 limpness	9	'lɪmpnɪs	n. 柔弱, 疲倦
 limpo	10	'limpәu	[巴西]稀 树草原
-limps	10	limps	v. 一瘸一拐地走( limp的第三人称单数 ); 困难地航行
+limps	5	limps	v. 一瘸一拐地走( limp的第三人称单数 ); 困难地航行
 limpsy	10	'limpsi	a. 易弯的, 柔软的
 limurite	10	'limijә,rait	斧辉岩
 limy	10	'laimi	a. 含石灰的, 石灰质的, 涂粘鸟胶的	[机] 胶粘的
@@ -4091,7 +4091,7 @@ linarite	10	'lainә,rait	青铅矿
 linatex	10	'lainәteks	防锈胶乳
 linatron	10	'lainәtrɔn	利纳特郎波导加速器
 linchpin	7	'lintʃpin	n. 制轮楔, 关键
-linchpins	10	ˈlintʃpinz	n. 关键( linchpin的复数形式 )
+linchpins	7	ˈlintʃpinz	n. 关键( linchpin的复数形式 )	n. 制轮楔, 关键
 lincoln	4	'liŋkәn	n. 林肯
 lincoln center	4		林肯中心（纽约市最大的表演艺术中心）
 lincoln green	4		n. 林肯绿呢；林肯绿
@@ -4109,20 +4109,20 @@ lindane	9	'lindein	[化] 林旦; 林丹; 高丙体666	[医] 林丹, γ-六六六
 lindbergh	9	'lindbә:^	林德伯格(姓氏)
 lindelofidine	10	lindәlәu'fidi:n	长柱琉璃草定
 linden	8	'lindәn	n. 椴, 菩提树	[医] 椴树(菩提树)
-lindens	10	ˈlindənz	n. 菩提树( linden的复数形式 )
+lindens	8	ˈlindənz	n. 菩提树( linden的复数形式 )	n. 椴, 菩提树	[医] 椴树(菩提树)
 linderane	10	'lindәrein	钓樟素
 linderazulene	10	lindәrә'zuli:n	钓樟
 linderene	10	'lindәrәn	钓樟烯
 lindi	9		n. (Lindi)人名；(意)林迪	林迪
 lindisfarne	8		林迪斯法恩（Lindisfarne, 地名）
 lindley	9		n. (Lindley)人名；(英、西、葡)林德利
-linds	10	lind	n. 【植物】欧椴
+linds	9	lind	n. 【植物】欧椴
 lindsay	6		n. 琳赛〔女子名）
 lindsey	5		n. 林德赛（人名）
 lindy	9	'lindi	vi. 跳林迪舞
 line	1	lain	n. 列, 线, 绳, 电线, 线路, 路线, 航线, 作业线, 界线, 战线, 外形, 排, 家系	vt. 排成一行, 顺...排列, 划线于, 加衬里, 使有线条, 使起皱纹	vi. 排队	[计] 线路
 line block	2	lain blɔk	线路码组，线条凸版
-line dancing	4	lain ˈdænsɪŋ	n. 队列舞（一种由乡村和西部音乐伴奏、跳舞者排成一行的舞蹈）
+line dancing	2	lain ˈdænsɪŋ	n. 队列舞（一种由乡村和西部音乐伴奏、跳舞者排成一行的舞蹈）
 line item	1	lain ˈaitəm	排列项, 项目
 line judge	2	lain dʒʌdʒ	（自由体操）视线员
 line manager	1	lain ˈmænidʒə	n. 部门经理
@@ -4133,7 +4133,7 @@ line of descent	4	lain ɔv diˈsent	系谱
 line of fire	1	lain ɔv ˈfaiə	n. 发射线
 line of flight	2	lain ɔv flait	飞行航线
 line of march	1	lain ɔv mɑ:tʃ	行军路线
-line of reasoning	4	lain ɔv ˈri:zənɪŋ	推理路线
+line of reasoning	1	lain ɔv ˈri:zənɪŋ	推理路线
 line of vision	2	lain ɔv ˈviʒən	n. 视线
 line of work	1		行业,职业
 line officer	1	lain ˈɔfisə	n. 指挥部队的军官, 部队长
@@ -4150,10 +4150,10 @@ line-shooter	10	'lain,ʃu:tә(r)	n. 吹牛专家
 line-shooting	10	'lain,ʃu:tiŋ	n. 吹牛
 line-to-line	10	'laɪnt'əl'aɪn	相间，两线间
 line-up	7	lain ʌp	n. 一排人; 一组人; （用途相同的）一批东西; （比赛时）球员的阵容	v. 排成行, 排成直线
-line-ups	10	'laɪn'ʌps	n. 一排人( line-up的复数形式 )
+line-ups	7	'laɪn'ʌps	n. 一排人( line-up的复数形式 )	n. 一排人; 一组人; （用途相同的）一批东西; （比赛时）球员的阵容	v. 排成行, 排成直线
 lineable	10	'lainәbl	a. 成直线排列的
 lineage	5	'liniidʒ	n. 血统, 直系	[法] 血统, 世系
-lineages	10	ˈliniidʒz	n. 血统, 世系( lineage的复数形式 )
+lineages	5	ˈliniidʒz	n. 血统, 世系( lineage的复数形式 )
 lineal	8	'liniәl	a. 直系的, 正统的, 嫡出的	[法] 直系的, 世袭的, 继承的
 lineality	10	,lini'æləti	n. lineal的变形
 lineally	10	'lɪnɪəlɪ	adv. 直系地, 嫡系地
@@ -4182,24 +4182,24 @@ lineate	10	'liniit	a. 划线的, 标线的
 lineation	10	.lini'eiʃәn	n. 划线
 lineback	10	'lain,bæk	背线
 linebacker	4	'lainbækә	n. 中后卫球员
-linebackers	10	ˈlainˌbækəz	n. 后卫球员( linebacker的复数形式 )
+linebackers	4	ˈlainˌbækəz	n. 后卫球员( linebacker的复数形式 )
 linebacking	9	'lain,bækiŋ	n. 后卫球员,中后卫的技术
 linebred	10	'lain'bred	a. [牧]品系繁育的
 linebreed	10	'lainbri:d	v. [牧](使)作品系繁育,(使)作系统育种
 linebreeding	10	'lainbri:diŋ	n. (使)作品系繁育
-lined	6	laind	a. 有内衬的；具线纹的
+lined	1	laind	a. 有内衬的；具线纹的
 linedraw	10	laindrɒː	画线
 linefeed	10	'lain,fi:d	换行
 linellae	10	'lainәli:	线条
 lineman	5	'lainmәn	n. 线务员, 线路工人, 护路工, 养路工
-linemen	10	'laɪnmən	n. 线务员；线路工人
+linemen	5	'laɪnmən	n. 线务员；线路工人
 linen	4	'linin	n. 亚麻布, 亚麻线, 亚麻制品	a. 亚麻布制的, 亚麻的
 linendraper	10	'linindreipә	n. 亚麻织品零售商, 报纸
 linene	10	'lini:n	[美]充亚麻平纹棉布
 linener	10	'lɪnɪn	n. 亚麻布(或纱、线)；亚麻织物；[常用复数]亚麻制品(如服装、床上用品等)	a. 亚麻制的；用亚麻布纺成的
 linenette	10	,lini'net	n. 充亚麻织物
 linenfold	10	'lininfәjld	a. 折布式的,布轴式的
-linens	10	ˈlininz	n. 亚麻布( linen的复数形式 ); 家庭日用织品
+linens	4	ˈlininz	n. 亚麻布( linen的复数形式 ); 家庭日用织品
 lineograph	10	'lainә,^rɑ:f	描线规
 lineoid	10	'lainɔid	超平面
 lineolate	10	'liniә,leit	a. 有细条纹的
@@ -4213,7 +4213,7 @@ lineside	10	'lainsaid	a. 铁路沿线的
 linesider	10	'lainsaid	a. 铁路线旁的
 lineskipper	10	'lain,skipә(r)	n. 不按排队顺序抢先的人,插队的人
 linesman	8	'lainzmәn	n. 常备步兵, 线路保养工, 边线裁判员
-linesmen	10	'lainzmən	n. 巡边员；边线裁判（linesman的复数）
+linesmen	8	'lainzmən	n. 巡边员；边线裁判（linesman的复数）	n. 常备步兵, 线路保养工, 边线裁判员
 lineup	4	'lainʌp	n. 阵容, 阵形, 布阵, 一组人
 linewalker	10	'lain,wɔ:kә(r)	n. (石油管线的)管道巡查工,护管道工
 linewidth	10	'lainwidθ	行距, 行宽, 线幅, 线宽
@@ -4229,11 +4229,11 @@ linger about	4		徘徊,闲荡,缠绵不去
 linger on	4		停留,存留,逗留,拖延
 linger out	4		慢慢地捱过,苟延残喘
 linger over	4	ˈliŋɡə ˈəuvə	慢慢地进行
-lingered	10	ˈliŋɡəd	v. 逗留( linger的过去式和过去分词 ); 缓慢消失; 苟延残喘; 持续看（或思考）
+lingered	4	ˈliŋɡəd	v. 逗留( linger的过去式和过去分词 ); 缓慢消失; 苟延残喘; 持续看（或思考）
 lingerie	6	,lænʒә'ri:, 'læn-	n. 女式内衣
-lingering	5	'liŋɡәriŋ	a. 拖延的
+lingering	4	'liŋɡәriŋ	a. 拖延的
 lingeringly	9	'lɪŋɡərɪŋlɪ	adv. 延迟地, 逗留不去地
-lingers	10	ˈliŋɡəz	v. 逗留( linger的第三人称单数 ); 缓慢消失; 苟延残喘; 持续看（或思考）
+lingers	4	ˈliŋɡəz	v. 逗留( linger的第三人称单数 ); 缓慢消失; 苟延残喘; 持续看（或思考）
 lingo	7	'liŋgәu	n. 外国话, 隐语	[经] 行话, 航业暗语
 lingonberries	10	ˈliŋɡənˌbəriz	n. 越橘( lingonberry的名词复数 )
 lingua	8	'liŋgwә	n. 舌	[医] 舌
@@ -4263,15 +4263,15 @@ linguistically	7	liŋ'gwistikəli	adv. 语言学方面
 linguistician	10	,liŋ^wis'tiʃәn	n. 语言学家, 通晓外国语言的人
 linguistics	4	liŋ'gwistiks	n. 语言学
 linguistry	10	'liŋ^wistri	n. 语言知识, 语言学知识
-linguists	10	ˈlɪŋgwɪsts	n. 通晓数国语言的人( linguist的复数形式 ); 语言学家
+linguists	5	ˈlɪŋgwɪsts	n. 通晓数国语言的人( linguist的复数形式 ); 语言学家
 lingulate	10	'liŋgjuleit	a. 舌状的	[医] 舌状的
 linguodental	10	,liŋkwәu'dentl	a. 舌齿的	n. [语]舌齿音
 linguostylistic	10	,liŋwәu,stai'listik	语言修辞的, 语言风格的
 linhay	10	'lini	n. <英方>(前部敞开的)农舍,(单坡屋顶的)外屋
 liniment	8	'linimәnt	n. 涂敷药	[化] 搽剂
-liniments	10	'lɪnɪmənts	n. 擦剂, 涂抹油( liniment的复数形式 )
-lining	5	'lainiŋ	n. 衬里, 内层, 衬垫	[化] 衬里; 衬垫; 衬套; 衬层
-linings	10	ˈlaɪnɪŋz	n. 衬里( lining的复数形式 ); 里子; 衬料; 组织
+liniments	8	'lɪnɪmənts	n. 擦剂, 涂抹油( liniment的复数形式 )
+lining	1	'lainiŋ	n. 衬里, 内层, 衬垫	[化] 衬里; 衬垫; 衬套; 衬层
+linings	1	ˈlaɪnɪŋz	n. 衬里( lining的复数形式 ); 里子; 衬料; 组织
 linish	10	'lɪnɪʃ	n. 砂带磨光
 link	2	liŋk	n. 环, 连结物, 链接, 火把	vt. 连结, 联合, 挽住	vi. 连接起来	[计] 连接, 链路
 link to	2	liŋk tu:	与…连接， 联系
@@ -4280,14 +4280,14 @@ link with	2		与…联合
 link-up	7	liŋk ʌp	n. 联系; 连接; 联接
 linkage	5	'liŋkidʒ	n. 联合, 连锁, 结合, 联动	[计] 连接
 linkage group	5	ˈliŋkidʒ ɡru:p	连锁群
-linkages	10	'lɪŋkɪdʒɪz	n. 连接( linkage的复数形式 ); 结合; 联系; 联动装置
+linkages	5	'lɪŋkɪdʒɪz	n. 连接( linkage的复数形式 ); 结合; 联系; 联动装置
 linkboy	10	'liŋkbɔi	n. (古时)持火炬的人
-linked	5	liŋkt	a. 连接的；显示连环遗传的；联合的
+linked	2	liŋkt	a. 连接的；显示连环遗传的；联合的
 linkedin	10	'lɪŋktɪn	n. 商务化人际关系网
 linker	8	'liŋkә	[计] 连接程序, 链接程序
-linking	6	'liŋkiŋ	[计] 连接, 链接
+linking	2	'liŋkiŋ	[计] 连接, 链接
 linkman	10	'liŋkmәn	n. 中间人, 掮客
-links	9	liŋks	n. 高尔夫球场
+links	2	liŋks	n. 高尔夫球场
 links-and-links	10	'liŋksәnd'liŋks	a. 双反面组织的
 linksland	10	'liŋkslænd	n. 海边沙丘地带
 linksman	10	'liŋksmәn	n. 打高尔夫球的人
@@ -4316,7 +4316,7 @@ linsey-woolsey	10	linzi'wjlzi	n. 棉毛织品, 亚麻毛织品
 linstock	10	'linstɒk	n. 火绳杆
 lint	7	lint	n. 绷带用麻布, 皮棉	[医] 绒布(外科用布)
 lintel	7	'lintәl	n. 过梁
-lintels	10	'lɪntlz	n. 楣, 过梁( lintel的复数形式 )
+lintels	7	'lɪntlz	n. 楣, 过梁( lintel的复数形式 )	n. 过梁
 linter	10	'lintә	n. 剥绒机, 棉籽绒	[机] 棉绒除去器
 lintine	10	'linti:n	脱脂绒布
 linton	7		林顿
@@ -4340,7 +4340,7 @@ lion-hunter	10	'laiәn,hʌntә(r)	n. 猎狮者, 巴结名流的人
 lionel	6	'laiәnl	n. 莱昂内尔（男子名）
 lionesque	10	'laiәnisk	a. 如狮的
 lioness	8	'laiәnis	n. 雌狮
-lionesses	10	ˈlaiənisiz	n. 母狮( lioness的复数形式 )
+lionesses	8	ˈlaiənisiz	n. 母狮( lioness的复数形式 )	n. 雌狮
 lionet	10	'laiәnit	n. 小狮子
 lionfish	9	'laiәn,fiʃ	n. [鱼]蓑鲉
 lionhearted	10	'laiәn'hɑ:tid	a. 勇猛的, 豪胆的
@@ -4350,14 +4350,14 @@ lionism	10	'laiәnizm	n. 捧社会名流
 lionite	10	'laiә,nait	钨钼铅矿
 lionization	10	,laiənai'zeiʃən; -ni'z-	n. lionize的变形
 lionize	8	'laiәnaiz	vt. 将...以名人待之, 游览...的名胜	vi. 结交名流
-lionized	10	ˈlaɪəˌnaɪzd	v. 把…视做要人, 捧人( lionize的过去式和过去分词 )
+lionized	8	ˈlaɪəˌnaɪzd	v. 把…视做要人, 捧人( lionize的过去式和过去分词 )
 lionizer	10	'laɪənaɪzər	专事巴结名流的人
-lionizes	10	ˈlaɪəˌnaɪziz	v. 把…视做要人, 捧人( lionize的第三人称单数 )
-lionizing	10	ˈlaɪəˌnaɪzɪŋ	v. 把…视做要人, 捧人( lionize的现在分词 )
+lionizes	8	ˈlaɪəˌnaɪziz	v. 把…视做要人, 捧人( lionize的第三人称单数 )
+lionizing	8	ˈlaɪəˌnaɪzɪŋ	v. 把…视做要人, 捧人( lionize的现在分词 )
 lionlike	10	'laiәnlaik	a. 狮子般的
 lionly	10	'laiәnli	a. <古>狮子似的
 lionmask	10	'laiәnmɑ:sk;-mæsk	n. (家具等上的)狮头形装饰
-lions	8		n. 腰角；雄狮；狮子（lion的复数）
+lions	3		n. 腰角；雄狮；狮子（lion的复数）	n. 狮子, 狮子(星)座, 国际狮子会会员
 lionship	10	'laiәnʃip	n. 社会名流的地位
 lip	2	lip	n. 唇, 口缘, 唇状构造	vt. 以嘴唇碰, 轻轻说出	a. 口头上的	[计] 大型互连网信息包
 lip language	2		唇语
@@ -4420,7 +4420,7 @@ lipotropic	10	.lipәu'trɒpik	a. 抗脂肪肝的	[医] 亲脂肪的, 促脂肪�
 lipotropism	10	,lipәj'trɔpizәm,,lai-	n. 抗脂(肪), 亲脂
 lipotuberculin	10	,lipәtju'bә:kjulin	脂肪结核菌素
 lipovitellin	10	,lipәvi'telin	卵黄磷蛋白
-lipped	9	lipt	a. 有嘴的, 长着嘴唇的
+lipped	2	lipt	a. 有嘴的, 长着嘴唇的
 lippen	10	'lipәn	vi. 相信, 依靠	vt. 把...托付给
 lipper	10	'lipә	n. 涟漪, 浪花
 lippie	10	'lipi	n. <澳口>口红,唇膏
@@ -4430,14 +4430,14 @@ lippy	9	'lipi	a. 爱顶嘴的, 无礼的
 lipread	10	lɪp'red	观唇辨意（聋哑人根据讲话人的唇动去理解其意）
 lipreading	10	'lipri:diŋ	n. 读唇术, 视话
 liprouge	10	'lipru:ʒ	n. 口红,唇膏
-lips	10	lips	n. 嘴唇（lip的复数）
+lips	2	lips	n. 嘴唇（lip的复数）	n. 唇, 口缘, 唇状构造	vt. 以嘴唇碰, 轻轻说出	a. 口头上的
 lipsalve	10	'lipsælv	n. 护唇油膏, 谀词
 lipspeaker	10	'lip,spi:kә(r)	n. ( 善于通过嘴唇动作与聋哑人交流的) 唇谈者
 lipstick	5	'lipstik	n. 口红, 唇膏	[机] 口红
 lipstick lesbian	5		外表或气质较女性化的女同性恋
 lipstick plant	5		口红花
-lipsticked	9	'lɪpstɪk	n. 口红；唇膏	v. 涂口红
-lipsticks	10	'lɪpstɪks	n. 口红, 唇膏( lipstick的复数形式 )
+lipsticked	5	'lɪpstɪk	n. 口红；唇膏	v. 涂口红
+lipsticks	5	'lɪpstɪks	n. 口红, 唇膏( lipstick的复数形式 )
 lipsticky	10	'lip,stiki	a. 搽满口红的
 lipstrike	10	'lipstraik	栓板眼
 lipton	8	'liptәn	n. 李普顿（姓氏）；立顿公司（英国公司名, 出品茶饮料等）
@@ -4450,7 +4450,7 @@ liquefactive	10	,likwi'fæktiv	a. 引起液化的, 液化(作用)的
 liquefiable	10	'likwifaiәbl	a. 可溶解的, 液化的
 liquefied	8	'lɪkwɪfaɪd	a. 液化的	v. 液化, 溶解( liquefy的过去式和过去分词 )
 liquefier	10	'likwi,faiә	n. 液化器	[化] 液化器
-liquefies	10	ˈlɪkwəˌfaɪz	v. 液化, 溶解( liquefy的第三人称单数 )
+liquefies	8	ˈlɪkwəˌfaɪz	v. 液化, 溶解( liquefy的第三人称单数 )
 liquefon	10	'likwifɔn	淀粉酶活性单位
 liquefrozen	10	,likwi'frәuzәn	液氮冷冻的
 liquefy	8	'likwifai	v. (使)溶解, (使)液化
@@ -4458,19 +4458,19 @@ liquesce	10	li'kwes	vi.变成液体,液化
 liquescence	10	'likwesns	n. 液化
 liquescent	10	'likwesnt	a. 易液化的	[医] 变液的, 液化的
 liqueur	7	li'kjuә	n. 利口酒	[医] 香酒
-liqueurs	10	lɪˈkɜ:z	n. 烈性酒( liqueur的复数形式 )
+liqueurs	7	lɪˈkɜ:z	n. 烈性酒( liqueur的复数形式 )	n. 利口酒	[医] 香酒
 liquid	4	'likwid	n. 液体, 流体, 流音	a. 液体的, 透明的, 明亮的, 流动的, 易变的
 liquid-cooled	10	'lɪkwɪdk'u:ld	液冷式
 liquid-fueled	10	'lɪkwɪdfju:əld	n. 用液体燃料推进
 liquidate	7	'likwideit	vt. 偿付, 清算, 扫除, 整理, 变卖, 消灭	vi. 清算, 清理
-liquidated	9	'lɪkwɪdeɪtɪd	v. 清算( liquidate的过去式和过去分词 ); 清除（某人）; 清偿; 变卖
-liquidates	10	ˈlɪkwɪˌdeɪts	n. 清算( liquidate的名词复数 ); 清除（某人）; 清偿; 变卖	v. 清算( liquidate的第三人称单数 ); 清除（某人）; 清偿; 变卖
-liquidating	10	ˈlɪkwɪˌdeɪtɪŋ	v. 清算( liquidate的现在分词 ); 清除（某人）; 清偿; 变卖
+liquidated	7	'lɪkwɪdeɪtɪd	v. 清算( liquidate的过去式和过去分词 ); 清除（某人）; 清偿; 变卖
+liquidates	7	ˈlɪkwɪˌdeɪts	n. 清算( liquidate的名词复数 ); 清除（某人）; 清偿; 变卖	v. 清算( liquidate的第三人称单数 ); 清除（某人）; 清偿; 变卖
+liquidating	7	ˈlɪkwɪˌdeɪtɪŋ	v. 清算( liquidate的现在分词 ); 清除（某人）; 清偿; 变卖
 liquidation	5	.likwi'deiʃәn	n. 偿还, 偿付, 清算	[化] 液化; 溶离法; 溶化分离法
 liquidationism	10	,likwi'deiʃәnizәm	取消主义
-liquidations	10	lɪkwɪ'deɪʃ(ə)n	n. 清算；偿还；液化；清除
+liquidations	5	lɪkwɪ'deɪʃ(ə)n	n. 清算；偿还；液化；清除
 liquidator	6	'likwideitә	n. 清算人	[经] 清算人
-liquidators	10	ˈlɪkwɪdeɪtəz	n. （公司债务）清算人( liquidator的复数形式 )
+liquidators	6	ˈlɪkwɪdeɪtəz	n. （公司债务）清算人( liquidator的复数形式 )
 liquidise	9	'likwidaiz	vt.<主英>=liquidize
 liquidiser	10	'lɪkwɪˌdaɪzə	n. （通常指电动的）果汁机
 liquidity	5	li'kwiditi	n. 流动性, 流畅	[经] 流动性
@@ -4480,22 +4480,22 @@ liquidizes	10	ˈlɪkwɪˌdaɪziz	v. 把（尤指水果或蔬菜等）榨成汁( 
 liquidizing	10	ˈlɪkwɪˌdaɪzɪŋ	v. 把（尤指水果或蔬菜等）榨成汁( liquidize的现在分词 )
 liquidly	10	'likwidli	adv. 清脆地, 流畅地
 liquidometer	10	,likwi'dɔmitә	液面测量计, 液面计, 液体流量计
-liquids	10	'lɪkwɪdz	n. 液体( liquid的复数形式 )
-liquified	10	'likwifai	v. 液化；溶解（等于liquefy）
+liquids	4	'lɪkwɪdz	n. 液体( liquid的复数形式 )	n. 液体, 流体, 流音	a. 液体的, 透明的, 明亮的, 流动的, 易变的
+liquified	9	'likwifai	v. 液化；溶解（等于liquefy）
 liquifier	10	'likwifaiә	液化器
-liquifies	10	'likwifai	v. 液化；溶解（等于liquefy）
+liquifies	9	'likwifai	v. 液化；溶解（等于liquefy）
 liquify	9	'likwifai	v. (使)溶解, (使)液化
-liquifying	10	'likwifai	v. 液化；溶解（等于liquefy）
+liquifying	9	'likwifai	v. 液化；溶解（等于liquefy）
 liquor	4	'likә	n. 酒, 液体, 汁, 溶液	vt. 浸水	vi. 喝酒
 liquor store	4		酒店
 liquorice	8	'likәris	n. 甘草	[化] 甘草
 liquorish	10	'likәriʃ	a. 讲究吃的, 美味的
 liquorous	10	'likәrәs	a. 好酒的, 酒醉的
-liquors	10	ˈlikəz	n. 酒, 烈性酒( liquor的复数形式 ); 含酒精饮料
+liquors	4	ˈlikəz	n. 酒, 烈性酒( liquor的复数形式 ); 含酒精饮料
 liquorstriction	10	,likә'strikʃәn	液浸变形
 liquory	10	'likәri	a. 烈酒所引起的
 lira	8	'liәrә	n. 里拉
-liras	10	'lɪərəz	n. （意大利和土耳其的货币单位）里拉( lira的复数形式 )
+liras	8	'lɪərəz	n. （意大利和土耳其的货币单位）里拉( lira的复数形式 )
 lire	7	ˈlɪərə	n. （意大利和土耳其的货币单位）里拉( lira的名词复数 )
 lirella	10	lɪə'relə	条眷子囊盘
 liripipe	10	'liripaip	n. 帽上的长尾
@@ -4507,10 +4507,10 @@ lise	9		n. 丽丝（库肯霍夫郁金香公园名）
 lisianthus	10	'lɪznθəs	n. 洋桔梗
 lisle	9	lail	n. 莱尔线, 莱尔线织物	a. 莱尔线的
 lisp	8	lisp	v. 咬着舌说	n. 口齿不清
-lisped	10	lɪspt	v. （说话）咬舌（把s音发成th音）( lisp的过去式和过去分词 )
+lisped	8	lɪspt	v. （说话）咬舌（把s音发成th音）( lisp的过去式和过去分词 )
 lispendens	10	lis'pendenz	[拉][律]未决的诉讼, 悬案
 lispingly	10	'lispiŋli	adv. 口齿不清地
-lisps	10	lɪsps	n. 咬舌, 口齿不清（把s音发成th音）( lisp的名词复数 )	v. （说话）咬舌（把s音发成th音）( lisp的第三人称单数 )
+lisps	8	lɪsps	n. 咬舌, 口齿不清（把s音发成th音）( lisp的名词复数 )	v. （说话）咬舌（把s音发成th音）( lisp的第三人称单数 )
 lissa	7		n. (Lissa)人名；(意、瑞典、斯里)利萨；(德)莉萨
 lissom	10	'lisәm	a. 柔软的, 轻捷的, 优美的, 轻快的, 敏捷的
 lissome	9	'lisәm	a. 柔软的, 敏捷的
@@ -4518,8 +4518,8 @@ lissotrichous	10	li'sɔtrikәs	a. (人类学用语) 头发直的
 list	1	list	n. 目录, 名单, 明细表, 布条, 条纹, 列表, 序列, 数据清单	vt. 列出, 列于表上, 记入名单内, 装布条	vi. 列于表上	[计] 列表, 序列, 数据清单
 list file by	2		清单排序依据
 list system	1	list ˈsistəm	按名单选举制
-listed	4	'listid	a. 列出的	[经] 上市的, 已登录的, 表列的
-listed building	4		正式列入文物保护范围的建筑物
+listed	1	'listid	a. 列出的	[经] 上市的, 已登录的, 表列的
+listed building	1		正式列入文物保护范围的建筑物
 listee	10	lis'ti:	n. 登记簿上列名者
 listel	10	'listel	n. 扁带饰,平线脚
 listen	1	'lisn	vi. 听, 倾听, 听从	n. 听, 倾听
@@ -4529,29 +4529,29 @@ listen to	1		听
 listen to reason	1		服从理智
 listen up	1		听好了
 listenable	9	'lisәnәbl	a. 值得一听的
-listened	10	ˈlisnd	v. 倾听( listen的过去式和过去分词 ); 留心听; 听信; （让对方注意）听着
+listened	1	ˈlisnd	v. 倾听( listen的过去式和过去分词 ); 留心听; 听信; （让对方注意）听着
 listener	4	'lisnә	n. 收听者, 听众
 listenership	9	'lisәnәʃip	n. 听众(人数)
-listening	5	'lisniŋ	n. 听, 监听	a. 助听用的
-listening gear	5		n. 听音器
-listening post	5		情报通讯站
-listens	10	ˈlisnz	v. 倾听( listen的第三人称单数 ); 留心听; 听信; （让对方注意）听着
+listening	1	'lisniŋ	n. 听, 监听	a. 助听用的
+listening gear	3		n. 听音器
+listening post	1		情报通讯站
+listens	1	ˈlisnz	v. 倾听( listen的第三人称单数 ); 留心听; 听信; （让对方注意）听着
 lister	7	'listә	n. 双耕犁, 制表人
 listeria	9		[医] 李司忒氏菌属
 listeriosis	9	lis,tiәri'әjsis	[医] 李司忒氏菌病
 listerize	10	'listәraiz	vt. 消毒
-listing	4	'listiŋ	[计] 列表, 清单, 编目	[经] 挂牌, 上市, 编表
+listing	1	'listiŋ	[计] 列表, 清单, 编目	[经] 挂牌, 上市, 编表
 listless	7	'listlis	a. 倦怠的, 无精打采的	[经] 交易清淡的
 listlessly	8	'lɪstləslɪ	adv. 无精打采地, 冷淡地
 listlessness	9		n. 精神萎靡；无精打采
 liston	9		利斯顿	狭丝带
 listrium	10	'listriәm	缘板
-lists	10	lists	n. 竞技场
+lists	1	lists	n. 竞技场
 listserv	8		[计] 邮寄名单服务程序
 liszt	8	list	李斯特(Franz, 1811-1886, 匈牙利钢琴家、作曲家)
-lit	6	lit	light的过去式和过去分词
+lit	1	lit	light的过去式和过去分词	n. 光, 光亮, 灯, 日光, 发光体, 光源, 杰出人物, 火花, 眼光	a. 轻的, 少量的, 轻微的, 轻快的, 轻浮的, 明亮的, 淡色的, 容易的	vt. 点燃, 照亮
 lit-crit	10	'lit'krit	n. 文学批评,文学评论[literary criticism的缩略]; 文学批评家
-litanies	10	ˈlitəniz	n. 连祷( litany的名词复数 ); 启应式祈祷; （英国国教公祷书中的）连祷文; 唠唠叨叨的抱怨
+litanies	6	ˈlitəniz	n. 连祷( litany的名词复数 ); 启应式祈祷; （英国国教公祷书中的）连祷文; 唠唠叨叨的抱怨
 litany	6	'litәni	n. 连祷, 连续
 litarex	10	'litәreks	羟基丙三甲酸三锂盐
 litchi	10	'li:tʃi:	n. 荔枝, 荔枝果
@@ -4605,11 +4605,11 @@ lithodialysis	10	,liθәdai'ælisis	溶石术
 lithoglyph	10	lɪ'θɒɡlɪf	石刻
 lithoglyphy	10	li'θɔ^lifi	宝石雕刻术
 lithograph	7	'liθәugræf	n. 平版印刷品, 石版画	vt. 以平版印刷
-lithographed	9	'lɪθəgrɑːf; 'laɪ-	n. [印刷]石印；平版画(指石版或金属版画)；石版印刷品, 平版印刷品	vt.,vi. 用石版印刷, 用平版印刷术印刷
+lithographed	7	'lɪθəgrɑːf; 'laɪ-	n. [印刷]石印；平版画(指石版或金属版画)；石版印刷品, 平版印刷品	vt.,vi. 用石版印刷, 用平版印刷术印刷
 lithographer	9	li'θɒgrәfә	n. 石版家, 石印工
 lithographic	8	.liθә'græfik	a. 平版印刷的, 石版的	[化] 平版的; 平版印刷的; 石印的
-lithographing	10	'lɪθəgrɑːf; 'laɪ-	n. 【印刷】石印；平版画(指石版或金属版画)；石版印刷品, 平版印刷品	vt.,vi. 用石版印刷, 用平版印刷术印刷
-lithographs	10	ˈliθəɡrɑ:fs	n. 平版印刷品( lithograph的名词复数 )
+lithographing	7	'lɪθəgrɑːf; 'laɪ-	n. 【印刷】石印；平版画(指石版或金属版画)；石版印刷品, 平版印刷品	vt.,vi. 用石版印刷, 用平版印刷术印刷
+lithographs	7	ˈliθəɡrɑ:fs	n. 平版印刷品( lithograph的名词复数 )
 lithography	7	li'θɒgrәfi	n. 平版印刷术	[化] 平版印刷; 石印术
 lithoid	10	'liθɔid	a. 石质的, 石头似的
 lithoidal	10	'lɪthɔɪdl	石质的
@@ -4646,15 +4646,15 @@ lithotyping	10	'liθə,taip	n. 【地质学】岩型
 lithoxyl	10	'lɪtɒksɪl	石化木
 lithuania	5	,liθju(:)'einjә, -niә	n. 立陶宛
 lithuanian	6	.liθju:'einiәn	n. 立陶宛人	a. 立陶宛的, 立陶宛人的, 立陶宛语的
-lithuanians	10	ˌliθju(:)ˈeiniənz	n. 立陶宛（前苏联加盟共和国）人( Lithuanian的复数形式 )
+lithuanians	6	ˌliθju(:)ˈeiniənz	n. 立陶宛（前苏联加盟共和国）人( Lithuanian的复数形式 )
 lithy	10	'laiði,'li-	a. 易弯的, 柔软的
 litigable	10	'litigәbl	a. 可诉讼的	[法] 可诉讼的
 litigant	7	'litigәnt	a. 诉讼的	n. 诉讼当事人, 诉讼关系人
-litigants	10	'lɪtɪɡənts	n. 诉讼当事人( litigant的复数形式 )
+litigants	7	'lɪtɪɡənts	n. 诉讼当事人( litigant的复数形式 )
 litigate	7	'litigeit	vi. 对簿法庭	vt. 在法庭相争, 诉讼
-litigated	9	ˈlitiɡeitid	v. 提出诉讼( litigate的过去式和过去分词 )
-litigates	10	ˈlitiɡeits	v. 提出诉讼( litigate的第三人称单数 )
-litigating	10	'lɪtɪɡeɪtɪŋ	v. 提出诉讼( litigate的现在分词 )
+litigated	7	ˈlitiɡeitid	v. 提出诉讼( litigate的过去式和过去分词 )
+litigates	7	ˈlitiɡeits	v. 提出诉讼( litigate的第三人称单数 )
+litigating	7	'lɪtɪɡeɪtɪŋ	v. 提出诉讼( litigate的现在分词 )	vi. 对簿法庭	vt. 在法庭相争, 诉讼
 litigation	4	.liti'geiʃәn	n. 诉讼, 起诉	[经] 诉讼, 纠葛
 litigator	7	'lɪtɪgeɪtə	n. 诉讼律师
 litigious	8	li'tidʒәs	a. 好诉讼的, 好争论的	[法] 关于诉讼的, 可引起诉讼的, 好诉讼的
@@ -4663,7 +4663,7 @@ litmus	7	'litmәs	n. 石蕊	[化] 石蕊
 litoral	10	'litәrәl	a. 海滨的, 沿海的	n. 沿海地, 沿海地区
 litotes	10	'laitәuti:z	n. 反叙法, 曲言法
 litre	4	li:tә(r)	n. 升, 公升	[计] 升
-litres	10	ˈli:təz	n. 升( litre的复数形式 )
+litres	4	ˈli:təz	n. 升( litre的复数形式 )	n. 升, 公升	[计] 升
 litten	10	'litәn	a. 点燃的, 闪亮的
 litter	4	'litә	n. 垃圾, 杂乱, 轿, 担架	vt. 乱丢, 铺草, 弄乱	vi. 产仔, 乱丢垃圾
 litter bin	4		废物箱,垃圾箱
@@ -4674,10 +4674,10 @@ litterbag	10	'litәbæ^	n. <美>废物袋(汽车等处用以盛放果壳碎纸�
 litterbin	10	'litәbin	n. <英>(公共场所的)废物箱
 litterbug	10	'litәbʌg	n. 乱丢垃圾的人	[法] 乱丢废物者, 破坏清洁者
 litterbugs	10	'lɪtəbʌg	n. 在街道或公共场所乱丢垃圾的人
-littered	9	ˈlitəd	v. 使杂乱( litter的过去式和过去分词 ); 乱丢杂物; 乱扔; 使饱含
+littered	4	ˈlitəd	v. 使杂乱( litter的过去式和过去分词 ); 乱丢杂物; 乱扔; 使饱含
 litteriness	10	'litәrinis	杂乱
 littermate	9	'litәmeit	n. 同窝出生仔畜
-litters	10	ˈlitəz	n. （旧时抬要人的）轿( litter的名词复数 ); 杂乱; 废弃物; 一窝	v. 使杂乱( litter的第三人称单数 ); 乱丢杂物; 乱扔; 使饱含
+litters	4	ˈlitəz	n. （旧时抬要人的）轿( litter的名词复数 ); 杂乱; 废弃物; 一窝	v. 使杂乱( litter的第三人称单数 ); 乱丢杂物; 乱扔; 使饱含
 littery	10	'litәri	a. 有褥草的, 杂乱的, 弄乱的, 碎屑的
 little	1	'litl	n. 一点点, 少许, 一会儿, 短时间	a. 小的, 很少的, 幼小的, 琐碎的, 短暂的, 矮小的	adv. 很少, 稍微, 完全不
 little barley	5	ˈlitl ˈbɑ:li	小大麦
@@ -4728,7 +4728,7 @@ liturgic	10	li'tә:dʒik	a. 礼拜仪式的
 liturgical	6	li'tә:dʒikl	a. 礼拜仪式的
 liturgician	10	,litә'dʒiʃәn	n. 礼拜仪式学家, 祭典学家
 liturgics	10	li't\\\\:dʒiks	n. 礼拜学, 祭典学
-liturgies	10	ˈlɪtədʒi:z	n. 礼拜仪式( liturgy的名词复数 ); （英国国教的）祈祷书
+liturgies	6	ˈlɪtədʒi:z	n. 礼拜仪式( liturgy的名词复数 ); （英国国教的）祈祷书
 liturgiologist	10	li,t\\\\:dʒi'ɔlәdʒist	n. [宗]礼拜仪式学家
 liturgiology	10	li,t\\\\:dʒi'ɔlәdʒi	n. 礼拜学, 祭典学
 liturgism	10	'litәdʒizәm	n. 仪式主义
@@ -4744,7 +4744,7 @@ live a lie	1		做人虚伪
 live action	1	ˌlaɪv ˈækʃn	n. （与动画等相区别的）真人（或实景）电影
 live aid	2		拯救生命（旨在消除全球贫困及援助非洲的慈善演唱会组织）
 live by	1		靠…为生
-live by doing	4		靠...过活, 以...为行为准则
+live by doing	1		靠...过活, 以...为行为准则
 live down	1		通过行动使人们原谅
 live drama	3		现场表演的戏剧
 live fast	2		过放纵的生活
@@ -4763,7 +4763,7 @@ live on	1		继续生活, 以...为主食, 靠...生活
 live on air	1		不吃东西
 live out	1		活过(某一段时间), 住在外面
 live over	1	liv ˈəuvə	重温; 重新过（某种日子）; 住在高于…的地方
-live parking	3		司机在车内的停车
+live parking	1		司机在车内的停车
 live rough	3	liv rʌf	风餐露宿, 过艰苦生活
 live show	1		现场演出,实况表演
 live stock	1		牲口,牲畜,家畜
@@ -4784,21 +4784,21 @@ live-wire	10	'laiv,waiə	a. 精力充沛的；活跃的；富有进取心的
 liveability	10	,livә'bilәti	n. (家禽,牲畜的)存活率, (住宅,环境的)适于居住性
 liveable	9	'livәb(ә)l	a. 生活过得有价值的, (生活)过得去的, 值得过的, 适于居住的
 liveaction	10	laiv'ækʃәn	(影片)直接从大自然或以真人表演摄制的
-lived	10	livd. 'laivd	a. 有生命的
+lived	1	livd. 'laivd	a. 有生命的
 livedo	10	li'vi:,dәu	青斑
-liveliest	10	'laɪvlɪɪst	a. 充满活力的( lively的最高级 ); 剧烈的; 充满趣味的; 逼真的
+liveliest	4	'laɪvlɪɪst	a. 充满活力的( lively的最高级 ); 剧烈的; 充满趣味的; 逼真的
 livelihood	5	'laivlihud	n. 生计, 营生, 生活
-livelihoods	10	'laɪvlɪhʊdz	n. 生计, 谋生之道( livelihood的复数形式 )
+livelihoods	5	'laɪvlɪhʊdz	n. 生计, 谋生之道( livelihood的复数形式 )
 livelily	10	'laivlili	adv. 生气勃勃地, 活泼地, 快活地
 liveliness	7	'laivlinis	n. 活泼, 快活, 热闹
 livelock	10	ˊlaivlɒk	活锁
 livelong	9	'livlɒŋ	a. 整个的
 lively	4	'laivli	a. 活泼的, 鲜明的, 生动的
 liven	8	'laivәn	vt. 使高兴, 使快活	vi. 快活起来
-livened	10	ˈlaɪvənd	v. （使）有生气, 活跃( liven的过去式和过去分词 ); 使…活跃（或活泼）起来
+livened	8	ˈlaɪvənd	v. （使）有生气, 活跃( liven的过去式和过去分词 ); 使…活跃（或活泼）起来
 liveness	10	'laivnis	n. 活性, 活跃度；现场感
-livening	10	ˈlaɪvənɪŋ	v. （使）有生气, 活跃( liven的现在分词 ); 使…活跃（或活泼）起来
-livens	10	ˈlaɪvənz	v. （使）有生气, 活跃( liven的第三人称单数 ); 使…活跃（或活泼）起来
+livening	8	ˈlaɪvənɪŋ	v. （使）有生气, 活跃( liven的现在分词 ); 使…活跃（或活泼）起来
+livens	8	ˈlaɪvənz	v. （使）有生气, 活跃( liven的第三人称单数 ); 使…活跃（或活泼）起来
 liver	4	'livә	n. 肝脏, 生活者, 居民	[医] 肝
 liver bird	4		利物鸟
 liver brown	4	ˈlivə braun	肝棕色
@@ -4807,8 +4807,8 @@ liver chestnut	5		深栗色
 liver pudding	4	ˈlivə ˈpudiŋ	肝馅布丁; 肝香肠
 liver sausage	4	ˈlivə ˈsɔsidʒ	n. 肝肠; 肝香肠
 livered	10	'lɪvə	a. live的变形
-liveried	9	'livәrid	a. 穿制服的, 穿号衣的
-liveries	10	ˈlivəriz	n. （大户人家的男仆或伦敦同业公会的）制服( livery的名词复数 ); 装束
+liveried	6	'livәrid	a. 穿制服的, 穿号衣的
+liveries	6	ˈlivəriz	n. （大户人家的男仆或伦敦同业公会的）制服( livery的名词复数 ); 装束
 liverish	10	'livәriʃ	a. 像肝的, 肝病的, 坏脾气的
 livermore	8	'livə,mɔ:	n. 利弗莫尔（美国加利福尼亚州西部城市）
 liverpool	2	'livәpu:l	n. 利物浦
@@ -4817,7 +4817,7 @@ liverwort	9	'livәwә:t	n. 叶苔	[医] 苔类植物, 地钱
 liverwurst	9	'livәwә:st	n. 肝泥香肠
 livery	6	'livәri	n. 制服, 侍从	a. 象肝的, 有肝病症状的
 liveryman	10	'livәrimәn	n. 出租马车的人, 穿制服的仆役
-lives	10	laivz	life的复数
+lives	1	laivz	life的复数	n. 生活, 生命, 人生, 世事, 生物, 寿命, 一生, 生命力, 灵魂, 无期徒刑	[医] 生活, 生存, 生命, 寿命
 livesey	8		n. (Livesey)人名；(英)利夫西
 livesteam	10	,laiv'sti:m	新蒸汽, 活性蒸汽(直接从锅炉出来的高压蒸汽)
 livestock	4	'laivstɒk	n. 家畜	[经] 牲畜, 家畜
@@ -4826,30 +4826,30 @@ livetrap	10	'laivtræp	vt.用生擒陷阱活捉(野兽)
 liveweight	10	'laivweit	n. 活重(牲畜被宰前的重量)
 livid	7	'livid	a. 铁青的	[医] 青紫的
 lividity	9	'lividiti	n. 铁青	[医] 绀, 青紫
-living	2	'liviŋ	n. 生活, 生计, 生存	a. 活的, 逼真的, 现存的
-living death	2	ˈliviŋ deθ	活受罪, 阴惨的生活
+living	1	'liviŋ	n. 生活, 生计, 生存	a. 活的, 逼真的, 现存的
+living death	1	ˈliviŋ deθ	活受罪, 阴惨的生活
 living fossil	4	ˈliviŋ ˈfɔsl	n. 活化石
-living growth	2		生长物,生物
+living growth	1		生长物,生物
 living hell	2		活受煎熬；活地狱；活受罪；人间地狱
 living mode	3		生活方式
-living rock	2	ˈliviŋ rɔk	原生岩石
-living room	2		客厅, 起居室
-living space	2		生存空间, 可居住面积
+living rock	1	ˈliviŋ rɔk	原生岩石
+living room	1		客厅, 起居室
+living space	1		生存空间, 可居住面积
 living species	2		物种,生命形式
-living standard	2	ˈliviŋ ˈstændəd	n. 生活标准; 生活水平
+living standard	1	ˈliviŋ ˈstændəd	n. 生活标准; 生活水平
 living substance	3	ˈliviŋ ˈsʌbstəns	（生）活（物）质
 living theatre	2		舞台剧院
-living thing	2	ˈliviŋ θiŋ	生物
-living unit	2	ˈliviŋ ˈju:nit	居住单元
-living will	2	ˈliviŋ wil	n. （预先声明病危时希望采取何种措施的）生前预嘱
+living thing	1	ˈliviŋ θiŋ	生物
+living unit	1	ˈliviŋ ˈju:nit	居住单元
+living will	1	ˈliviŋ wil	n. （预先声明病危时希望采取何种措施的）生前预嘱
 living-in	10	'liviŋin	a. 住在东家的, 住院的
 living-out	10	'lɪvɪŋ'aʊt	n. （被雇用者）住在外面
 living-room	8		n. 起居室
-living-rooms	10	'liviŋ'ru:mz	n. 客厅, 起居室( living-room的复数形式 )
+living-rooms	8	'liviŋ'ru:mz	n. 客厅, 起居室( living-room的复数形式 )
 livingly	10	'liviŋli	adv. 充满活力地, 生动地,逼真地
 livingness	10	lɪvɪŋ'nes	n. 活力, 鲜明
 livingroom	10	ˊliviŋrum	n. 客厅
-livings	10	ˈliviŋz	n. 生计, 生存之道( living的复数形式 ); 生活方式
+livings	1	ˈliviŋz	n. 生计, 生存之道( living的复数形式 ); 生活方式
 livingston	7	'liviŋstən	n. 利文斯顿（美国新泽西州东北部城镇）
 livingstone	6	'liviŋstәn	利文斯敦[赞比亚西南部城市]
 livorno	10	li'vɔ:nəu	n. 里窝那（城市）
@@ -4865,7 +4865,7 @@ lixivium	10	lik'siviәm	n. 浸出液,灰汁, 碱汁
 liz	4		n. 莉斯（女子名）
 liza	6	'laizә	n. 莉莎（女子名）
 lizard	5	'lizәd	n. 蜥蜴	[医] 蜥蜴
-lizards	10	ˈlɪzədz	n. 蜥蜴( lizard的复数形式 )
+lizards	5	ˈlɪzədz	n. 蜥蜴( lizard的复数形式 )	n. 蜥蜴	[医] 蜥蜴
 lizzie	6	'lizi	n. 莉齐（女子名）
 lizzy	7		n. 利齐（女名）
 ]=])
@@ -4878,7 +4878,7 @@ ljubljana	9	'lju:bljɑ:nɑ:	卢布尔雅那[南斯拉夫西北部城市]
 B("ll", [=[
 ll	9		[计] 低电瓶逻辑
 llama	7	'lɑ:mә	n. 美洲驼
-llamas	10	ˈlɑ:məz	n. 美洲驼( llama的复数形式 )
+llamas	7	ˈlɑ:məz	n. 美洲驼( llama的复数形式 )	n. 美洲驼
 llandovery	9		n. 蓝达夫里阶；兰多维利
 llandudno	7		n. 兰迪德诺
 llanero	10	ljɑ:'neәrәj	n. 大草原居民
@@ -4901,7 +4901,7 @@ lms	6		abbr. lambs 小羊, 羔羊; least mean square 最小均方
 ]=])
 B("ln", [=[
 ln	8		abbr. 自然对数（Napierian Logarithm）；液态氮（Liquid Nitrogen）
-lner	9		abbr. London North-Eastern Railway <英>伦敦东北铁路
+lner	8		abbr. London North-Eastern Railway <英>伦敦东北铁路
 lng	8		abbr. 液化天然气（Liquefied Natural Gas）
 lnr	10	'el'en'ɑ:r	abbr. liner 画线者; 衬垫; 航线客机; 定期航班
 lnu	10	l'nʌ	abbr. last name unknown 未知姓
@@ -4924,11 +4924,11 @@ loadable	10	'lәudәbl	适于承载的, 可受载的
 loadage	10	'lәudidʒ	n. 装载量
 loadamatic	10	lәudә'mætik	随负载变化自动作用的
 loadascreen	10	'lәudә,skri:n	筛分装载机
-loaded	5	'lәudid	a. 有负载的, 有含蓄的, 加重的, 不公正的, 偏袒的, 喝醉了的, 富有的	[计] 有负载的
+loaded	3	'lәudid	a. 有负载的, 有含蓄的, 加重的, 不公正的, 偏袒的, 喝醉了的, 富有的	[计] 有负载的
 loader	7	'lәudә	n. 载入程序, 载入者, 装货的人	[计] 装入程序
-loading	5	'lәudiŋ	n. 装载, 装填	[化] 填充剂; 填料; 装载; 装料; 填充; 载液; 填充量; 装模; 装载
-loading dock	5	ˈləʊdɪŋ dɔk	码头
-loading zone	5	ˈləʊdɪŋ zəun	装载区
+loading	3	'lәudiŋ	n. 装载, 装填	[化] 填充剂; 填料; 装载; 装料; 填充; 载液; 填充量; 装模; 装载
+loading dock	3	ˈləʊdɪŋ dɔk	码头
+loading zone	3	ˈləʊdɪŋ zəun	装载区
 loadmaster	9	'lәjd,mɑ:stә(r);-mæstә(r)	n. [空](货运运输机)装卸长
 loadometer	10	lәu'dɔmitә	n. 地磅,测荷仪,轮载测定仪
 loadstar	10	'lәudstɑ:	(=lodestar) n.指示方向之星, 指导原则
@@ -4938,8 +4938,8 @@ loaf away	4		消磨
 loaf of bread	4	ləuf ɔv bred	长面包，面包片
 loaf sugar	4	ləuf ˈʃuɡə	n. 块状糖; 块糖
 loafer	6	'lәufә	n. 游手好闲的人, 懒人, 懒汉鞋	[法] 无业游民, 不务正业者, 二流子
-loafers	10	'ləʊfəz	n. 虚度光阴者( loafer的复数形式 ); 游手好闲者; 无业游民; 平底便鞋
-loafing	9		v. 游荡（loaf的现在分词形式）
+loafers	6	'ləʊfəz	n. 虚度光阴者( loafer的复数形式 ); 游手好闲者; 无业游民; 平底便鞋
+loafing	4		v. 游荡（loaf的现在分词形式）	n. 一条面包, 块, 游荡	v. 游手好闲, 虚度光阴
 loalin	10	'lәulin	牢灵, 聚苯乙烯塑料
 loam	7	lәum	n. 壤土	vt. 用土填
 loamed	10	ləʊmd	v. （尤指适合植物生长的）壤土, 沃土( loam的过去式和过去分词 )
@@ -4955,17 +4955,17 @@ loan shark	4	ləun ʃɑ:k	n. <口>放高利贷者
 loan translation	3		借译
 loanable	10	'lәunәbl	a. 可借出的
 loanblend	10	'lәun,blend	n. 混合词
-loaned	9	ləund	v. 借出, 贷与（尤指钱）( loan的过去式和过去分词 ); 出借（贵重物品给博物馆等）
+loaned	2	ləund	v. 借出, 贷与（尤指钱）( loan的过去式和过去分词 ); 出借（贵重物品给博物馆等）
 loanee	10	lәu'ni:	n. 借入者, 债务人	[法] 借入者, 债务人
 loaner	8	'lәunә	n. 借出者, 债权人	[法] 借出者, 债权人
-loaning	10	'lәuniŋ	n. 田间小路；村边空地
-loans	8		n. 借贷；贷款（loan的复数形式）
+loaning	2	'lәuniŋ	n. 田间小路；村边空地
+loans	2		n. 借贷；贷款（loan的复数形式）	n. 贷款, 借出	v. 借, 供应货款, 借给
 loanshift	10	'lәun,ʃift	n. 字,词变义[变义字,词]
 loanword	10	'lәjnw\\\\:d	n. 外来语
 loath	7	lәuθ	a. 不情愿的, 厌恶的
 loathe	6	lәuð	vt. 厌恶, 憎恶
-loathed	10	ləʊðd	v. 憎恨, 厌恶( loathe的过去式和过去分词 ); 极不喜欢
-loathes	10	ləʊðz	v. 憎恨, 厌恶( loathe的第三人称单数 ); 极不喜欢
+loathed	6	ləʊðd	v. 憎恨, 厌恶( loathe的过去式和过去分词 ); 极不喜欢
+loathes	6	ləʊðz	v. 憎恨, 厌恶( loathe的第三人称单数 ); 极不喜欢
 loathful	10	'lәuðful	可厌的, 令人讨厌的
 loathing	6	'lәuðiŋ	n. 非常讨厌, 嫌恶, 极不情愿
 loathliness	10	'lәuðlinis	厌恶
@@ -4974,40 +4974,40 @@ loathsome	7	'lәuðsәm	a. 讨厌的, 可恶的, 令人憎恶的
 loathsomely	10	'ləʊðsəmlɪ	adv. 令人讨厌地, 可厌地
 loathy	10	'lәuði	a. 可厌的, 令人讨厌的
 loaved	10	lәuvd	[英](卷心菜等)结成球的
-loaves	10	lәjvz	长面包
+loaves	4	lәjvz	长面包
 lob	7	lɒb	vt. 把球挑高	vi. 蹒跚地走	n. 笨人, 高球
 lobar	10	'lәubә	a. 叶的	[医] 叶的
 lobate	10	lәu'beit	a. 叶状的	[医] 有叶的, 叶状的
 lobated	10	'lәubeitid	a. 有裂片的, 有叶状膜的
 lobately	10	'ləubeitli	adv. lobate的变形
 lobation	10	lәu'beiʃәn	n. 叶状
-lobbed	10	lɔbd	v. 打缓慢的球, 蹒跚地走( lob的过去式和过去分词 ); 投掷
-lobbies	10	ˈlɔbiz	n. （公共建筑物进口处的）门厅( lobby的名词复数 ); （英国议会的）民众接待厅; 议会休息室; （就某问题企图影响政治
+lobbed	7	lɔbd	v. 打缓慢的球, 蹒跚地走( lob的过去式和过去分词 ); 投掷
+lobbies	3	ˈlɔbiz	n. （公共建筑物进口处的）门厅( lobby的名词复数 ); （英国议会的）民众接待厅; 议会休息室; （就某问题企图影响政治
 lobby	3	'lɒbi	n. 大厅, 休息室, 游说议员者	vi. 游说议员, 游说	vt. 游说
-lobbying	5		vi. 为了支持或抵制某项特定目标游说（lobby的现在分词形式）
+lobbying	3		vi. 为了支持或抵制某项特定目标游说（lobby的现在分词形式）
 lobbyism	10	'lɒbiizm	n. 院外活动, 游说, 疏通	[法] 院外活动
 lobbyist	4	'lɔbiist	n. 说客	[法] 院外活动集团成员
-lobbyists	10	ˈlɔbɪɪsts	n. 游说议员者( lobbyist的复数形式 )
+lobbyists	4	ˈlɔbɪɪsts	n. 游说议员者( lobbyist的复数形式 )
 lobbyman	10	'lɔbimәn	n. 收票员
 lobe	6	lәub	n. 叶, 耳垂, 裂片	[医] 叶
 lobe-finned	10	'ləubfind	a. lobefin的变形
 lobectomy	9	lәu'bektәmi	n. 叶切除术	[医] 叶切除术(切除肝、脑、肺或甲状腺的一叶)
-lobed	10	lәubd	a. 分裂的, 有叶的
+lobed	6	lәubd	a. 分裂的, 有叶的
 lobelanine	10	,lәubi'læni:n	山梗酮碱
 lobelia	8	lәu'bi:liә	n. 半边莲	[医] 半边莲属
 lobelianin	10	,lәubi'liәnin	半边莲辣油
 lobelidine	10	lәu'bi:lidin	山梗碱
-lobes	10	ləʊbz	n. 耳垂( lobe的复数形式 ); （器官的）叶; 肺叶; 脑叶
+lobes	6	ləʊbz	n. 耳垂( lobe的复数形式 ); （器官的）叶; 肺叶; 脑叶
 loblollies	10	ˈlɔblɔliz	n. <美方>泥泞，水洼，火炬松( loblolly的名词复数 )
 loblolly	9	'lɒblɒli	n. 泥泞, 水洼
 lobo	10	'lәubәu	n. 狼
 lobola	10	'lәubәlә	n. (南非土人的习俗)男方在婚前送给新娘的财礼
 lobosa	10	lɒ'bəʊzə	变形虫目
-lobotomies	10	ləuˈbɔtəmiz	n. 前脑叶白质切除术( lobotomy的复数形式 )
+lobotomies	8	ləuˈbɔtəmiz	n. 前脑叶白质切除术( lobotomy的复数形式 )
 lobotomise	10	ləu'bɔtəmaiz	vt.,vi. [主英国英语]=lobotomize
 lobotomized	10	lәu'bɔtәmaizd	迟钝的(好象是切除了前额脑叶似的)
 lobotomy	8	lәu'bɒtәmi	n. 前脑叶白质切除术	[医] 叶切断术
-lobs	10	lɔbz	n. <英方>笨重的人, 高球( lob的名词复数 )	v. 打缓慢的球, 蹒跚地走( lob的第三人称单数 ); 投掷
+lobs	7	lɔbz	n. <英方>笨重的人, 高球( lob的名词复数 )	v. 打缓慢的球, 蹒跚地走( lob的第三人称单数 ); 投掷
 lobscouse	10	'lɒbskaus	n. 肉、蔬菜等烧成的杂烩
 lobster	4	'lɒbstә	n. 龙虾
 lobster pot	4	ˈlɔbstə pɔt	n. 诱捕龙虾的笼
@@ -5020,7 +5020,7 @@ lobsterback	10	'lɔbstәbæk	n. [史]红外套英国兵
 lobstering	10	'lɔbstәriŋ	n. 捉龙虾
 lobsterling	10	'lɔbstәliŋ	n. 小龙虾
 lobsterman	8	'lɔbstәmәn	n. 捕龙虾的渔夫
-lobsters	10	ˈlɔbstəz	n. 龙虾( lobster的复数形式 ); 龙虾肉
+lobsters	4	ˈlɔbstəz	n. 龙虾( lobster的复数形式 ); 龙虾肉
 lobtail	10	'lɔbteil	vi.(鲸)用尾叶拍打水面
 lobular	9	'lɒbjulә	a. 有小叶的	[医] 小叶的
 lobulate	10	'lɔbjuleit	a. 由小叶片组成的, 分成小裂片的
@@ -5047,35 +5047,35 @@ localiser	10	'lәjkәlaizә(r)	n. <主英>=localizer
 localism	8	'lәukәlizm	n. 有地方色彩, 土话, 方言, 地方主义	[法] 地方主义, 地方观念
 localist	10	'ləʊkəlɪst	地方主义者
 localite	10	'lәjkәlait	n. 本地人, 当地居民
-localities	10	ləuˈkælitiz	n. （出事的）位置, 地区, 地点( locality的复数形式 )
+localities	4	ləuˈkælitiz	n. （出事的）位置, 地区, 地点( locality的复数形式 )
 localitis	10	,lәjkә'laitis	n. <口>局部利益症(指军事指挥官或外交家过分强调局部地区或局部情况而看不到整体或全局的毛病)
 locality	4	lәu'kæliti	n. 地方, 所在, 位置	[法] 位置, 场所, 地区
 localizable	10	'lәukәlaizәbl	a. 能地方化的, 可以定域的
 localization	7	.lәukәlai'zeiʃәn	n. 局限, 地方化	[化] 定位化
 localize	7	'lәjkәlaiz	vt.vi. 使地方化, 使具有地方性, 使限制于局部, 确定起源, 集中, 局限	[计] 局部化, 定位, 定域
 localized	6		a. 小范围的；局部的；地区的
-localizes	10	ˈləʊkəˌlaɪziz	v. 使局部化( localize的第三人称单数 ); 使具地方色彩
-localizing	10	ˈləʊkəˌlaɪzɪŋ	v. 使局部化( localize的现在分词 ); 使具地方色彩
+localizes	7	ˈləʊkəˌlaɪziz	v. 使局部化( localize的第三人称单数 ); 使具地方色彩
+localizing	7	ˈləʊkəˌlaɪzɪŋ	v. 使局部化( localize的现在分词 ); 使具地方色彩
 locally	3	'lәukәli	adv. 地方性地, 局部性地, 在当地
 localtime	10	ˊloukәltaim	当地时间
 locate	2	'lәukeit	vt. 找出, 设于, 位于	vi. 定居
 locate in	2	ləuˈkeit in	在某一点设置; 在…定居
-located	9		a. 处于, 位于；坐落的
+located	2		a. 处于, 位于；坐落的
 locater	9	lәu'keitә	[英]=locator
-locates	10	ləuˈkeits	v. 找出, 指出（地点或位置）( locate的第三人称单数 ); （在…）设置, 坐落于; 创办于（某地）
-locating	10	lәu'keitiŋ	n. 定位；定位查找
+locates	2	ləuˈkeits	v. 找出, 指出（地点或位置）( locate的第三人称单数 ); （在…）设置, 坐落于; 创办于（某地）
+locating	2	lәu'keitiŋ	n. 定位；定位查找
 location	2	lәu'keiʃәn	n. 位置, 场所, 特定区域	[计] 位置
-location shooting	3		外景拍摄
+location shooting	2		外景拍摄
 location-based	10	ləʊ'keɪʃnb'eɪst	基于位置
 locational	8	lәu'keiʃәnәl	a. 位置上的
-locations	8		n. 位置；定位件；地点（location的复数）
+locations	2		n. 位置；定位件；地点（location的复数）
 locative	10	'lɒkәtiv	a. 方位格的, 表示位置的	n. 方位格
 locator	7	lәu'keitә	n. 定位器, 雷达, 无线电定位器	[计] 定位输入器
 loch	4	lɒk	n. 湖, 海湾
 lochaber	9		[地名] [英国] 洛哈伯（地区）
 lochage	10	'lɔkidʒ	n. ( 古希腊军队的) 小分队指挥官
 lochan	8	'lɔkәn	n. <苏>小湖, 小内海
-lochs	10	lɔ’	n. 湖( loch的复数形式 ); 狭长的海湾
+lochs	4	lɔ’	n. 湖( loch的复数形式 ); 狭长的海湾	n. 湖, 海湾
 lochus	10	'lɔkәs	n. 中队(约100-200人)
 loci	8	'lәusai	[医] 部位, 部, 地
 lociation	10	,lәusi'eiʃәn	小区社会
@@ -5097,15 +5097,15 @@ lockbox	8	'lɔkbɔks	n. 有锁的箱子
 lockdown	7	'lɔkdajn	n. <美>(对囚犯的)一级防范禁闭, 一级防范禁闭期
 locke	5	lɔk	n. 洛克（姓氏）
 lockean	8	'lɔkiәn	a. (英国哲学家)洛克的	n. 洛克派哲学家
-locked	5	lɔkt	a. 上锁的；不灵活的；下定决心的
+locked	3	lɔkt	a. 上锁的；不灵活的；下定决心的
 locked-in	10	'lɔkt'in	a. 牢固的, 不上市证券的
 locker	4	'lɒkә	n. 抽屉, 小柜, 上锁人	[机] 锁柜
 locker paper	4		冷藏包装纸
 locker room	4		衣帽间
 lockerbie	6		洛克比
-lockers	10	ˈlɔkəz	n. 寄物柜( locker的复数形式 )
+lockers	4	ˈlɔkəz	n. 寄物柜( locker的复数形式 )	n. 抽屉, 小柜, 上锁人	[机] 锁柜
 locket	7	'lɔkit	n. 金属装饰小盒, (挂在项链下的保藏纪念品的贵重)金属小盒
-lockets	10	ˈlɔkits	n. 小盒, 纪念品盒( locket的复数形式 )
+lockets	7	ˈlɔkits	n. 小盒, 纪念品盒( locket的复数形式 )
 lockett	9		n. (Lockett)人名；(英)洛基特；(西)洛克特
 lockfast	10	'lɔkfɑ:st;-fæst	n. 保险箱	a. 锁牢的
 lockgate	10	'lɔk'^eit	n. (运河等的)闸门
@@ -5114,7 +5114,7 @@ lockheed	8		n. 美国洛克希德马丁公司（世界军用飞机市场的领�
 lockhole	10	'lɔkhәjl	n. 锁孔
 lockhouse	10	'lɔkhajs	n. (运河的)船闸管理人值班房
 lockian	10	'lɔkiәn	a. 洛克的；洛克学派的
-locking	7	'lɔkiŋ	[计] 锁定; 加锁
+locking	3	'lɔkiŋ	[计] 锁定; 加锁
 lockjaw	9	'lɒkdʒɒ:	n. 破伤风, 牙关紧闭	[医] 牙关紧闭, 破伤风
 lockkeeper	10	'lɒk.ki:pә	n. 水闸看守人
 lockless	10	'lɔklis	a. 无锁的, 无船闸的
@@ -5153,7 +5153,7 @@ locomotion	7	.lәukә'mәuʃәn	n. 运动, 移动, 旅行	[医] 行动, 运动
 locomotive	4	.lәukә'mәutiv	n. 火车头, 机车	a. 运转的, 火车头的, 移动的
 locomotive engineer	4		火车司机
 locomotiveness	10	ləʊkə'məʊtɪvnəs	变换位置方法, 位置变换性能
-locomotives	10	ləʊkə'məʊtɪvz	n. 火车头, 机车( locomotive的复数形式 )
+locomotives	4	ləʊkə'məʊtɪvz	n. 火车头, 机车( locomotive的复数形式 )
 locomotivity	10	,lәjkәmәj'tivәti	n. 移动力, 运动力
 locomotor	10	.lәukә'mәutә	a. 运动的, 移动的, 运转的	n. 有运动力之物
 locomotory	10	,lәjkә'mәjtəri	a. 运动的, 移动的
@@ -5165,16 +5165,16 @@ loculed	10	'lɒkjuːl	n. =loculus
 loculose	10	'lɔkjulәs	a. 分室的, 分为室的
 loculus	10	'lɒkjulәs	n. 室, 胞, 房	[医] 小腔
 locum	8	'lәukәm	n. 临时代理	[医] 代理开业人员(医生、律师等)
-locums	10	ˈləukəmz	n. 临时代理( locum的复数形式 )
+locums	8	ˈləukəmz	n. 临时代理( locum的复数形式 )	n. 临时代理	[医] 代理开业人员(医生、律师等)
 locus	5	'lәukәs	n. 轨迹；地点, 所在地
 locust	6	'lәukәst	n. 蝗虫, 蚱蜢, 蝉
 locusta	10	lәu'kʌstә	n. 草之小穗,状花序
 locustberry	10	'lәukәst,beri	贝森尼木属植物
 locusting	10	'ləʊkəst	n. 【昆虫】蝗虫[蝗科(Acrididae) 若干种蝗虫][亦称作 acridid
-locusts	10	ˈləʊkəsts	n. 蝗虫( locust的复数形式 ); 贪吃的人; 破坏者; 槐树
+locusts	6	ˈləʊkəsts	n. 蝗虫( locust的复数形式 ); 贪吃的人; 破坏者; 槐树
 locution	8	lәu'kju:ʃәn	n. 语言表达方式, 语言风格
 locutionary	10	lәj'kju:ʃәnәri	a. [语][哲]非语内表现行为的
-locutions	10	lə'kjuːʃ(ə)n	n. 说话风格；惯用语
+locutions	8	lə'kjuːʃ(ə)n	n. 说话风格；惯用语
 locutorium	10	,lәjkjj'tɔ:riәm	n. 修道院的谈话室
 locutory	10	'lɒkjutәri	n. (修道院的)谈话室
 lode	7	lәud	n. 矿脉, 水路, 排水沟
@@ -5187,12 +5187,12 @@ lodge a protest	4		提出抗议
 lodge information against	4		告发…,检举…
 lodge with	4		和…同住;向…告发
 lodgeable	10	'lɔdʒәbl	a. 适合居住的, 可寄宿的
-lodged	10	lɔdʒd	v. 存放( lodge的过去式和过去分词 ); 暂住; 埋入; （权利、权威等）归属
+lodged	4	lɔdʒd	v. 存放( lodge的过去式和过去分词 ); 暂住; 埋入; （权利、权威等）归属
 lodgement	9	'lɔdʒmәnt	n. 住所, 住宿, 沉积, 存放物, 存放, 沉积物	[经] 交存(担保品等), 寄存, 储金
 lodgepole	8	'lɔdʒpəul	[地名] [美国] 洛奇波尔
 lodger	6	'lɔdʒә(r)	n. 寄宿者, 房客	[法] 寄宿人
-lodgers	10	ˈlɔdʒəz	n. 房客, 租住者( lodger的复数形式 )
-lodging	6	'lɒdʒiŋ	n. 寄宿处, 寄宿	[法] 提起, 住所
+lodgers	6	ˈlɔdʒəz	n. 房客, 租住者( lodger的复数形式 )
+lodging	4	'lɒdʒiŋ	n. 寄宿处, 寄宿	[法] 提起, 住所
 lodgings	6		n. 出租的房舍, 寄宿舍
 lodgments	10	'lɔdʒmənt	n. 沉淀；贮存
 lodz	9	lu:ʒ	罗兹(波兰城市)
@@ -5207,12 +5207,12 @@ loewigite	10	'leiwi,^ait	(=loeweite)钠镁钒
 lofi	10	'lәj'fai	a. (收音机、电视机等放声的)低保真度的
 loft	5	lɒft	n. 阁楼, 鸽房, 楼上	vt. 储存于阁楼上	vi. 将球高击
 loft bombing	5	lɔ:ft ˈbɔmiŋ	上仰投弹
-lofted	9	lɔ:ftid	v. 击、踢、掷高弧球( loft的过去式和过去分词 )
+lofted	5	lɔ:ftid	v. 击、踢、掷高弧球( loft的过去式和过去分词 )
 lofter	10	'lɒftә	n. (挑高球用的)高击球棒
-loftier	10	ˈlɔftiə	a. 高耸的( lofty的比较级 ); 极高的; 高尚的; 高傲的
+loftier	5	ˈlɔftiə	a. 高耸的( lofty的比较级 ); 极高的; 高尚的; 高傲的
 loftily	8	'lɒftili	adv. 高尚地, 傲慢地
 loftiness	9	'lɒftinis	n. 高尚, 崇高
-lofts	10	lɔ:fts	n. 阁楼( loft的名词复数 ); （由工厂等改建的）套房; 上层楼面; 房间的越层	v. 击、踢、掷高弧球( loft的第三人称单数 )
+lofts	5	lɔ:fts	n. 阁楼( loft的名词复数 ); （由工厂等改建的）套房; 上层楼面; 房间的越层	v. 击、踢、掷高弧球( loft的第三人称单数 )
 loftsman	10	'lɒftsmәn	n. 放样员
 loftus	8		洛夫特斯（人名）
 lofty	5	'lɒfti	a. 高的, 傲慢的, 崇高的, 高级的, 玄虚的
@@ -5229,28 +5229,28 @@ logaoedic	10	,lɔ^ә'i:dik, -lɔ^-	a. (诗行)混含扬抑抑格和扬抑格(或
 logarithm	8	'lɒ:gәriðәm	n. 对数	[经] 对数
 logarithmic	8	.lɒ:gә'riðmik	a. 对数的	[计] 对数
 logarithmically	9		adv. 用对数
-logarithms	10	'lɒgərɪθmz	n. 对数( logarithm的复数形式 )
+logarithms	8	'lɒgərɪθmz	n. 对数( logarithm的复数形式 )	n. 对数	[经] 对数
 logbook	8	'lɒgbuk	n. 航海日志, 航空日志, 飞机航程表	[电] 记录册
 loge	9	lәuʒ	n. (集市上的)蓬摊,(剧场等的)包厢, 池座
 logetronography	10	,lɔ^әtrә'nɔ^rәfi	电子滤波术, 电子选频术
 loggats	10	'lɔ^әts	[复]n.=loggets
-logged	9	lɒgd	a. 笨重的, 湿透的
+logged	3	lɒgd	a. 笨重的, 湿透的
 logger	6	'lɒgә	n. 樵夫, 圆木装车机	[计] 记录器; 注册器; 登记器
 loggerhead	7	'lɔ^әhed	n. 傻瓜, 笨蛋
 loggerheaded	10	'lɒgəhed	n. (棒端有一铁球、烧烫后用以融解柏油等的)铁球棒；(捕鲸船尾的)索圆柱
-loggerheads	10	ˈlɒgəhedz	n. 笨蛋; 铁头棒; 红海龟
+loggerheads	7	ˈlɒgəhedz	n. 笨蛋; 铁头棒; 红海龟
 loggets	10	'lɔ^әts	[复]n.[用作单或复]掷木游戏( 旧时英国的一种向木桩抛木块的游戏)
 loggia	8	'lɔdʒә, 'lɔdʒiә	n. 凉廊, 房屋敞向花园的部份
-loggias	10	ˈlɔdʒəz	n. 凉廊, 房屋敞向花园的部分( loggia的复数形式 )
+loggias	8	ˈlɔdʒəz	n. 凉廊, 房屋敞向花园的部分( loggia的复数形式 )
 logginess	10	'lɔ^inis;'lɔ:^-	n. 迟钝,缺乏生气
-logging	5	'lɒgiŋ	n. (木材)采运作业, (事物状况的)记录	[经] 测井
+logging	3	'lɒgiŋ	n. (木材)采运作业, (事物状况的)记录	[经] 测井
 loggy	10	'lɔ^i;'lɔ:^i	a. 迟缓的, 呆呆的
 logia	10	'lɔ^iә	[pl. ] (sing. logion)(宗教家的)箴言集, [拉]《圣经》上未记载的耶稣语录
 logic	3	'lɒdʒik	n. 逻辑, 逻辑学, 推理的方法, 推理, 逻辑性	[计] 逻辑
 logic bomb	3	ˈlɔdʒik bɔm	逻辑炸弹（程序）
 logic gate	3	ˈlɔdʒik ɡeit	逻辑门, 逻辑闸
 logic operation	3	ˈlɔdʒik ˌɔpəˈreiʃən	逻辑运算
-logic programming	4	ˈlɔdʒik ˈprəuɡræmiŋ	逻辑程序设计法
+logic programming	3	ˈlɔdʒik ˈprəuɡræmiŋ	逻辑程序设计法
 logical	3	'lɒdʒikәl	a. 合乎逻辑的, 合理的	[法] 逻辑的, 符合逻辑的
 logical implication	3	ˈlɔdʒikəl ˌɪmpliˈkeiʃən	逻辑隐含
 logical necessity	3		逻辑的必然
@@ -5261,11 +5261,11 @@ logical thinking	3	ˈlɔdʒikəl ˈθiŋkiŋ	逻辑思维; 常理
 logicality	10	.lɒdʒi'kæliti	n. 逻辑性
 logically	5	'lɔdʒikәli	adv. 逻辑, 合乎逻辑, 符合逻辑, 逻辑上, 有逻辑, 有逻辑头脑, 合理, 明智
 logician	9	lәu'dʒiʃәn	n. 论理学者, 逻辑学家
-logicians	10	ləʊˈdʒɪʃənz	n. 逻辑学家( logician的复数形式 )
+logicians	9	ləʊˈdʒɪʃənz	n. 逻辑学家( logician的复数形式 )	n. 论理学者, 逻辑学家
 logicise	10	'lɔdʒisaiz	v. <主英>=logicize
 logicism	10	'lɒdʒɪsɪzəm	逻辑主义
 logicize	10	'lɔdʒisaiz	v. 使合乎逻辑, 运用逻辑
-logics	10	'lɒdʒɪks	n. 逻辑（学）( logic的名词复数 ); 逻辑学; （做某事的）道理; 推理方法
+logics	3	'lɒdʒɪks	n. 逻辑（学）( logic的名词复数 ); 逻辑学; （做某事的）道理; 推理方法
 logie	9	'lәuɡi	n. 假珠宝饰物
 logion	10	'lɒgiɒn	n. 耶稣语录, 箴言集
 logistic	6	lәu'dʒistik	a. 逻辑的, 后勤学的
@@ -5311,16 +5311,16 @@ loimia	10	'lɔimiә	疫病
 loin	6	lɒin	n. 腰部, 腰肉	[医] 腰[部]
 loin-cloth	10	'lɒɪnklɒθ	n. 缠腰带；腰布
 loincloth	8	'lɒinklɒθ	n. 腰布, 缠腰带
-loincloths	10	ˈlɔinklɔθs	n. 缠腰带( loincloth的复数形式 )
+loincloths	8	ˈlɔinklɔθs	n. 缠腰带( loincloth的复数形式 )	n. 腰布, 缠腰带
 loir	10	lɒiә	n. 睡鼠
 loire	7	lwɑ:	卢瓦尔河[法国中部](或译罗亚尔河, 发源于塞文山脉,经中央高原,西流注入大西洋的比斯开湾,是法国最长的河流)
 lois	8	'lәuis	n. 洛伊斯（女子名）
 loiter	7	'lɒitә	v. 闲荡, 虚度, 徘徊
-loitered	10	ˈlɔɪtəd	v. （在公共场所）走走停停( loiter的过去式和过去分词 ); 闲逛; 游荡; 磨蹭
+loitered	7	ˈlɔɪtəd	v. （在公共场所）走走停停( loiter的过去式和过去分词 ); 闲逛; 游荡; 磨蹭
 loiterer	9		n. 闲逛的人, 混日子的人	[法] 游手好闲者, 不务正业者
-loitering	9		[法] 游荡
+loitering	7		[法] 游荡
 loiteringly	10	'lɔitәriŋli	adv. 懒散地, 吊儿郎当地
-loiters	10	ˈlɔɪtəz	v. （在公共场所）走走停停( loiter的第三人称单数 ); 闲逛; 游荡; 磨蹭
+loiters	7	ˈlɔɪtəz	v. （在公共场所）走走停停( loiter的第三人称单数 ); 闲逛; 游荡; 磨蹭
 lok	7		abbr. 洛卡米尔·伊洛曼希斯（游戏魔兽世界中的武器, Lok'amir il Romathis）
 lokal	10	lәj'kɑ:l	<德>n.酒吧(间), 夜总会
 lokanta	10	lәj'kæntә	<土耳其语>n.饭店,酒家
@@ -5330,15 +5330,15 @@ lola	8	'lәjlә	n. 洛拉（女子名）
 lolita	9		n. 洛丽塔（女子名）
 loll	7	lɒl	vi. 懒散地闲荡, 垂下头, 伸舌	vt. 垂, 伸, 靠着
 lollapalooza	10	,lɔlәpә'lu:zә	n. 非常出色的人[物]
-lolled	10	lɔld	v. 懒洋洋地躺着[坐着、站着]( loll的过去式和过去分词 ); （头、舌等耷拉
+lolled	7	lɔld	v. 懒洋洋地躺着[坐着、站着]( loll的过去式和过去分词 ); （头、舌等耷拉
 loller	10	'lɔlə	n. 下垂的东西；（老了）游手好闲的人
-lollies	10	ˈlɔli:z	n. <口>棒糖, 冰棍儿( lolly的复数形式 ); <俚>钱
-lolling	10	lɔlɪŋ	v. 懒洋洋地躺着[坐着、站着]( loll的现在分词 ); （头、舌等耷拉
+lollies	8	ˈlɔli:z	n. <口>棒糖, 冰棍儿( lolly的复数形式 ); <俚>钱
+lolling	7	lɔlɪŋ	v. 懒洋洋地躺着[坐着、站着]( loll的现在分词 ); （头、舌等耷拉
 lollipop	7	'lɒlipɒp	n. 棒棒糖
-lollipops	10	'lɒlɪpɒps	n. 棒糖, 棒棒糖( lollipop的复数形式 ); <口>（用交通指挥牌让车辆暂停以便儿童安全通过马路的）交通纠察
+lollipops	7	'lɒlɪpɒps	n. 棒糖, 棒棒糖( lollipop的复数形式 ); <口>（用交通指挥牌让车辆暂停以便儿童安全通过马路的）交通纠察
 lollop	10	'lɒlәp	vi. 懒散地闲荡
 lollopy	10	'lɒləp	v. 摇晃着走	n. 摇晃的步伐
-lolls	10	lɔlz	v. 懒洋洋地躺着[坐着、站着]( loll的第三人称单数 ); （头、舌等耷拉
+lolls	7	lɔlz	v. 懒洋洋地躺着[坐着、站着]( loll的第三人称单数 ); （头、舌等耷拉
 lolly	8	'lɔli	n. 棒糖, 硬糖, 类似棒糖的东西, 冰棍
 lollygag	10	'lɔli^æ^	vi. 闲逛, 浪费光阴
 lollypop	10	'lɔlipɔp	n. 糖果, 棒棒糖
@@ -5377,7 +5377,7 @@ loneliness	5	'lәunlinis	n. 寂寞, 孤独, 清静
 lonely	3	'lәunli	a. 孤单的, 孤寂的, 荒凉的
 loneness	10	'ləʊnɪs	n. 幽静, 孤寂
 loner	6	'lәunә	n. 喜孤独的人, 不合群的动物
-loners	10	'ləʊnərz	n. 喜孤独者, 不合群者( loner的复数形式 )
+loners	6	'ləʊnərz	n. 喜孤独者, 不合群者( loner的复数形式 )
 lonesome	6	'lәunsәm	a. 寂寞的
 lonesomely	10	ˊlounsәmli	adv. 孤独地;寂寞地
 long	1	lɒŋ	a. 长的, 长久的, 冗长的, 做多头的	vi. 渴望, 热望, 极想	adv. 长久, 始终	n. 长时间, 长信号, 长整型
@@ -5408,7 +5408,7 @@ long robe	4		法律(职)业
 long sight	2	lɔŋ sait	远视
 long since	1		很久以前, 早已
 long sleeve	4	lɔŋ sli:v	长袖
-long standing	3		维持；存在已久的
+long standing	1		维持；存在已久的
 long suit	2		长套, 长处
 long term	1	lɔŋ tə:m	长期的
 long time	1		adj. 长期的（持久的）；长时间；好久好久
@@ -5467,16 +5467,16 @@ longbill	10	'lɒŋbil	n. 长嘴的鸟
 longboat	9	'lɒŋbәut	n. (商船附载的)大艇
 longbow	8	'lɒŋbәu	n. 大弓, 长弓
 longbowman	10	'lɔŋ,bәjmәn;'lɔ:ŋ-	n. 使用大弓的人,大弓手
-longbows	10	'lɒŋbəʊ	n. 长弓；大弓
+longbows	8	'lɒŋbəʊ	n. 长弓；大弓
 longchamp	9		n. 隆尚（法国的行宫之一）
 longcloth	10	'lɒŋklɒθ	n. 漂白细棉布
 longden	9		n. (Longden)人名；(英)朗登
 longdrawn	10	'lɔŋ'drɔ:n	持续很久的, 久延的, 延长的
 longe	10	'lʌndʒ	n. 练马长绳
-longed	10	lɔŋd	v. 用练马绳训练马的各种步态( longe的过去式和过去分词 )
-longer	3	'lɔŋɡә. 'lɔ:ŋ-	adv. 比较久
+longed	1	lɔŋd	v. 用练马绳训练马的各种步态( longe的过去式和过去分词 )
+longer	1	'lɔŋɡә. 'lɔ:ŋ-	adv. 比较久
 longeron	10	'lɒndʒәrәn	n. 纵梁
-longest	6	'lɔŋɡist. 'lɔ:ŋ-	a. 最长的
+longest	1	'lɔŋɡist. 'lɔ:ŋ-	a. 最长的
 longeur	10	lɔ:ŋ'^\\\\:(r)	n. 小说,剧本或乐谱等冗长而枯燥无味的章节
 longeval	10	lɒn'dʒivәl	a. 长命的
 longevity	5	lɒn'dʒeviti	n. 长命, 长寿, 寿命	[医] 长寿
@@ -5490,20 +5490,20 @@ longhead	10	'lɔŋhed;'lɔ:ŋ-	n. 头颅长的人
 longheaded	10	'lɒŋ'hedid	a. 长头的, 头脑好的, 聪明的
 longhole	10	'lɔŋ,hәul	深(炮)眼
 longhorn	8	'lɒŋhɒ:n	n. 长角牛
-longhorns	10	'lɒŋhɔːn	n. 音乐探测器；长角牛
+longhorns	8	'lɒŋhɔːn	n. 音乐探测器；长角牛
 longhouse	8		（英国旧式人畜共居的）长屋
 longicaudal	10	,lɔdʒә'kɔ:dәl	a. 有长尾巴的
 longicorn	10	'lɔndʒikɔ:n	有长角的, 有长触角的(如某些甲虫)
 longies	10	'lɔŋi:z	n. 长内衣裤
 longifolene	10	,lɔndʒi'fәuli:n	长叶烯, 长叶松萜烯
-longing	5	'lɒŋiŋ	n. 渴望, 热望, 憧憬	a. 渴望的, 热望的
+longing	1	'lɒŋiŋ	n. 渴望, 热望, 憧憬	a. 渴望的, 热望的
 longingly	7	'lɒŋɪŋlɪ	a. 渴望地, 切望地
-longings	10	ˈlɔ:ŋɪŋz	n. 渴望, 盼望( longing的复数形式 )
+longings	1	ˈlɔ:ŋɪŋz	n. 渴望, 盼望( longing的复数形式 )
 longinquity	10	lɔn'dʒiŋkwәti	n. <口>长久,久远
 longirostral	10	lɒɡaɪ'rɒstrəl	a. 有长喙的, 长嘴类的
 longish	7	'lɒŋiʃ	a. 稍长的, 略长的
 longitude	7	'lɒndʒitju:d	n. 经度, 经线	[电] 经度
-longitudes	10	ˈlɔndʒitju:dz	n. 经度( longitude的复数形式 )
+longitudes	7	ˈlɔndʒitju:dz	n. 经度( longitude的复数形式 )	n. 经度, 经线	[电] 经度
 longitudinal	5	.lɒndʒi'tju:dinәl	a. 经度的, 经线的, 纵的	[医] 纵的
 longitudinally	8	ˌlɒndʒɪ'tju:dɪnəlɪ	adv. 纵向地
 longland	9		[人名] 朗兰
@@ -5548,9 +5548,9 @@ looed	10	luː	n. 厕所, 洗手间；赌金；卢牌戏（一种纸牌赌博）	
 looey	10	'lu:i	n. 中尉, 少尉
 loof	10	lu:f	v. 转舵
 loofah	8	'lu:fә	n. [植] 丝瓜
-loofahs	10	ˈlu:fəz	n. 丝瓜( loofah的复数形式 )
+loofahs	8	ˈlu:fəz	n. 丝瓜( loofah的复数形式 )	n. [植] 丝瓜
 looie	10	'lu:i	n. 中尉, 少尉
-looing	10	luː	n. 厕所, 洗手间；赌金；卢牌戏（一种纸牌赌博）	vt. 使罚赌金	n. (Loo)人名；(德、法)洛
+looing	5	luː	n. 厕所, 洗手间；赌金；卢牌戏（一种纸牌赌博）	vt. 使罚赌金	n. (Loo)人名；(德、法)洛
 look	1	luk	n. 一看, 神色, 样子, 面容	vi. 看, 注意, 朝着, 显得	vt. 打量, 看上去与...一样, 以眼色(或脸色)显示, 期待
 look about	1		四处寻找, 考虑, 察看
 look about one	1		v. 察看自己的情况
@@ -5611,46 +5611,46 @@ look-over	10	'ljk,әjvә(r)	n. 检查
 look-see	10	'ljksi:	n. 调查, 视察旅行
 lookafor	10	'lukәfә	电话线故障检定器
 lookalike	7	ˈlʊkəlaɪk	n. 酷似…的人
-looked	10	lʊkt	v. 看, 瞧( look的过去式和过去分词 ); 注意; 面向; 寻找
+looked	1	lʊkt	v. 看, 瞧( look的过去式和过去分词 ); 注意; 面向; 寻找
 lookee	10	'ljki	int. [用以唤起注意]看哪!你注意!
 looker	8	'lukә	n. 观看的人, 检查员	[计] 查找程序
 looker-in	10	,ljkәr'in	n. 收看电视者
 looker-on	10	'lukәr'ɔn	n. 旁观者
 lookforward	10	luk ˈfɔ:wəd	na. 向前看；期待	[网络] 企足而待；曲协盼望；前视
-looking	6	'lukiŋ	a. 有…相貌的；有…样子的
+looking	1	'lukiŋ	a. 有…相貌的；有…样子的
 looking-glass	10	'lʊkɪŋɡl'ɑ:s	n. 镜子
 looking-glasses	10	'lukiŋɡlɑ:s, -ɡlæs	a. 正好相反的；完全颠倒的	n. 镜子
 lookism	10	'lʊkɪzəm	n. <美>容貌歧视
 lookit	10	'ljkit	int. 听着!
 lookout	5	'lukaut	n. 注意, 前途, 了望台, 景色	[法] 看守, 守望
-lookouts	10	ˈlʊkˌaʊts	n. 寻找（ 某人/某物）( lookout的复数形式 ); 是某人（自己）的问题; 警戒; 瞭望台
+lookouts	5	ˈlʊkˌaʊts	n. 寻找（ 某人/某物）( lookout的复数形式 ); 是某人（自己）的问题; 警戒; 瞭望台
 lookum	10	'lu:kәm	n. (遮蔽起重机等的)棚子, 吊车棚
 lookup	8	'ljkʌp	n. 查找, 检查
 looky	10	'ljki	int. (=lookee)看, 瞧
 loom	4	lu:m	n. 织布机, 若隐若现的景象	vi. 朦胧地出现, 隐约可见, 可怕地出现
 loom large	4		显得突出
-loomed	10	lu:md	v. 隐约出现, 阴森地逼近( loom的过去式和过去分词 ); 隐约出现, 阴森地逼近
-looming	6	'lu:miŋ	n. 上现蜃景；庞视；幽影
-looms	10	lu:mz	n. 织布机( loom的名词复数 )	v. 隐约出现, 阴森地逼近( loom的第三人称单数 ); 隐约出现, 阴森地逼近
+loomed	4	lu:md	v. 隐约出现, 阴森地逼近( loom的过去式和过去分词 ); 隐约出现, 阴森地逼近
+looming	4	'lu:miŋ	n. 上现蜃景；庞视；幽影
+looms	4	lu:mz	n. 织布机( loom的名词复数 )	v. 隐约出现, 阴森地逼近( loom的第三人称单数 ); 隐约出现, 阴森地逼近
 loon	7	lu:n	n. 懒人, 潜鸟, 笨蛋
 looney	9	'lu:ni	n. 疯人, 大傻瓜
 loong	10	lu:ŋ	n. 龙; 中国龙; 吉祥物; 中华民族的图腾和象征
 loonie	9	ˈlu:ni	n. 加元的一元硬币, 可指加元
 loonier	10	ˈlu:niə	a. 疯狂的( loony的比较级 ); 怪诞的; 疯子; 狂人
-loonies	10	ˈlu:niz	n. 疯狂的( loony的复数形式 ); 怪诞的; 疯子; 狂人
+loonies	7	ˈlu:niz	n. 疯狂的( loony的复数形式 ); 怪诞的; 疯子; 狂人
 loony	7	'lu:ni	a. 发狂的, 极蠢的	n. 疯子
 loony-bin	10	'lu:ni:b'ɪn	n. 精神病院，疯人院
 loop	4	lu:p	n. 环, 圈, 弯曲部分, 循环	vt. 使成环, 以圈结, 以环连结	vi. 打环, 翻筋斗	[计] 循环
 loop knot	4	lu:p nɔt	环圈结
 loop the loop	4		翻筋斗
-looped	8	lu:pt	a. 有圈的, 成环的, 成圈的, 有环的, 酷酊大醉的
+looped	4	lu:pt	a. 有圈的, 成环的, 成圈的, 有环的, 酷酊大醉的
 looper	9	'lu:pә	n. 打环的人, 套口机
 loophole	5	'lu:phәul	n. 枪眼, 小窗, 换气孔
-loopholed	10	'luːphəʊl	n. 漏洞；枪眼；换气孔；射弹孔
-loopholes	10	'lu:phəʊlz	n. 漏洞( loophole的复数形式 ); 空子; 观察孔; 枪眼
-looping	8		[电] 回路法
+loopholed	5	'luːphəʊl	n. 漏洞；枪眼；换气孔；射弹孔
+loopholes	5	'lu:phəʊlz	n. 漏洞( loophole的复数形式 ); 空子; 观察孔; 枪眼
+looping	4		[电] 回路法
 loopy	7	'lu:pi	a. 多圈的, 呆头呆脑的, 糊涂的
-loos	7		n. 损耗, 洗手间（loo复数形式）
+loos	5		n. 损耗, 洗手间（loo复数形式）
 loose	3	lu:s	n. 发射, 放任, 放纵	a. 宽松的, 松的, 宽的, 不牢固的, 散漫的, 自由的, 不精确的	vt. 释放, 放枪, 开船	vi. 变松, 开火
 loose box	3	lu:s bɔks	单厩间
 loose cannon	5	lu:s ˈkænən	<美>（不属于任何派别）我行我素的人, 变得无法控制的人
@@ -5664,45 +5664,45 @@ loose-bodied	10	'lu:s,bɔdid	a. 宽大的
 loose-box	10	'lu:sbɔks	n. 放饲厩
 loose-jointed	10	'lu:s'dʒɔintid	a. 关节松弛的, 自由行动的
 loose-tongued	10	'lu:s'tʌŋd	a. 饶舌的
-loosed	10	lu:st	v. 释放( loose的过去式和过去分词 ); 不受约束地表达; 松开; 射出（子弹、箭等）
+loosed	3	lu:st	v. 释放( loose的过去式和过去分词 ); 不受约束地表达; 松开; 射出（子弹、箭等）
 looseleaf	9	'lu:sli:f	a. 活页式的, 各页可任意装拆的
 loosely	4	'lu:sli	adv. 松弛地, 宽松地, 不紧
 loosen	4	lu:sn	vt. 放松, 松开, 解除	vi. 变松, 松弛
 loosen up	4		信口开河, 慷慨解囊, 松弛下来, 活动肌肉, 做准备动作
-loosened	8		a. 松的；分散的, 疏松的
+loosened	4		a. 松的；分散的, 疏松的
 loosener	10	'lu:snər	松土机, 浅耕机
 looseness	8	'lu:snis	n. 松, 松弛, 漠然	[医] 松驰
-loosening	7	'lu:snɪŋ	v. 解开( loosen的现在分词 ); 放松; 松弛; （使）放松
-loosens	10	ˈlu:sənz	v. 解开( loosen的第三人称单数 ); 放松; 松弛; （使）放松
-looses	10	lu:siz	v. 释放( loose的第三人称单数 ); 不受约束地表达; 松开; 射出（子弹、箭等）
+loosening	4	'lu:snɪŋ	v. 解开( loosen的现在分词 ); 放松; 松弛; （使）放松
+loosens	4	ˈlu:sənz	v. 解开( loosen的第三人称单数 ); 放松; 松弛; （使）放松
+looses	3	lu:siz	v. 释放( loose的第三人称单数 ); 不受约束地表达; 松开; 射出（子弹、箭等）
 loosestrife	8	'lu:s,straif	n. [植] 珍珠菜,千屈菜	a. 千屈科植物的
 loosey-goosey	10	'lu:sɪɡ'u:sɪ	a. 极松的, 十分松弛的
-loosing	10	'lu:siŋ	n. 赦免的行为；（英）21岁生日庆祝会
+loosing	3	'lu:siŋ	n. 赦免的行为；（英）21岁生日庆祝会
 loot	5	lu:t	n. 赃物, 洗劫, 抢夺	v. 洗劫, 抢夺
-looted	8	lu:tid	v. 抢劫, 掠夺( loot的过去式和过去分词 )
+looted	5	lu:tid	v. 抢劫, 掠夺( loot的过去式和过去分词 )
 looter	6		n. 掠夺者, 抢劫者	[法] 掠夺, 抢劫者
-looters	10	'lu:təz	n. 掠夺者, 抢劫者, 强夺者( looter的复数形式 )
-looting	6	lu:tɪŋ	v. 抢劫, 掠夺( loot的现在分词 )
-loots	10	lu:ts	n. 掠夺物( loot的名词复数 ); 钱; 赃物; 被盗物	v. 抢劫, 掠夺( loot的第三人称单数 )
+looters	6	'lu:təz	n. 掠夺者, 抢劫者, 强夺者( looter的复数形式 )
+looting	5	lu:tɪŋ	v. 抢劫, 掠夺( loot的现在分词 )	n. 赃物, 洗劫, 抢夺	v. 洗劫, 抢夺
+loots	5	lu:ts	n. 掠夺物( loot的名词复数 ); 钱; 赃物; 被盗物	v. 抢劫, 掠夺( loot的第三人称单数 )
 lop	7	lɒp	vt. 剪, 砍伐, 斩	vi. 下垂, 闲荡	a. 垂下的	n. 砍伐, 剪下的树枝
 lop-ear	10	'lɔp,iә(r)	n. 垂耳兔, 垂耳
 loparite	10	'lɔpә,rait	铈铌钙钛矿
 lope	7	lәup	v. (使)大步慢跑	n. 大步慢跑
-loped	10	ləʊpt	v. （尤指动物）轻跳着奔跑( lope的过去式和过去分词 )
-lopes	10	ləʊps	v. （尤指动物）轻跳着奔跑( lope的第三人称单数 )
+loped	7	ləʊpt	v. （尤指动物）轻跳着奔跑( lope的过去式和过去分词 )
+lopes	7	ləʊps	v. （尤指动物）轻跳着奔跑( lope的第三人称单数 )
 lopez	8		n. 洛佩斯（姓氏）
 lopezite	10	'lәupә,zait	铬钾矿
 lophine	10	'lәufin	洛粉碱, 2,4,5-三苯基咪唑
-loping	9	'lәupiŋ	[化] 脉动(泵送石油产品时)
+loping	7	'lәupiŋ	[化] 脉动(泵送石油产品时)
 lopolith	10	'lɔpәliθ	[地质]岩盆
-lopped	10	lɔpt	v. 砍伐( lop的过去式和过去分词 ); 剪（枝）; 削减; （从…）砍掉
+lopped	7	lɔpt	v. 砍伐( lop的过去式和过去分词 ); 剪（枝）; 削减; （从…）砍掉
 lopper	9	'lɒpə	修剪树木的工人; 修剪树木的长柄剪刀; 吹除器; 斩波器
 loppered	10	'lɔpə	n. 截枝工；(柄长2英尺的)修枝剪
 loppering	10	'lɔpə	n. 截枝工；(柄长2英尺的)修枝剪
-lopping	10	'lɒpɪŋ	v. 砍伐( lop的现在分词 ); 剪（枝）; 削减; （从…）砍掉
+lopping	7	'lɒpɪŋ	v. 砍伐( lop的现在分词 ); 剪（枝）; 削减; （从…）砍掉
 loppy	10	'lɒpi	a. 无力地下垂的
 loprotron	10	'lɔprәtrɔn	射束开关管
-lops	10	lɔps	v. 砍伐( lop的第三人称单数 ); 剪（枝）; 削减; （从…）砍掉
+lops	7	lɔps	v. 砍伐( lop的第三人称单数 ); 剪（枝）; 削减; （从…）砍掉
 lopside	9		n. 倾向一方
 lopsided	6	lɒp'saidid	a. 倾向一方的, 不平衡的
 lopsidedly	9		adv. lopsided的变形
@@ -5725,8 +5725,8 @@ lord it over	1	lɔ:d it ˈəuvə	向…逞威风, 对…称王称霸; 高踞; �
 lord jim	3		吉姆老爷
 lord lieutenant	4		n. 郡首席治安长官；爱尔兰总督
 lord's table	3		圣餐台
-lorded	10	'lɔ:dɪd	vi. 逞威风（lord的过去式与过去分词形式）
-lording	10	'lɔ:dɪŋ	vi. 逞威风（lord的现在分词形式）
+lorded	1	'lɔ:dɪd	vi. 逞威风（lord的过去式与过去分词形式）	n. 统治者, 阁下, 上帝	vi. 称王, 作威作福	vt. 使成贵族
+lording	1	'lɔ:dɪŋ	vi. 逞威风（lord的现在分词形式）	n. 统治者, 阁下, 上帝	vi. 称王, 作威作福	vt. 使成贵族
 lordliness	10	'lɒ:dlinis	n. 贵族式, 贵族气派, 权势
 lordling	10	'lɒ:dliŋ	n. 小公子, 小贵族
 lordly	8	'lɒ:dli	a. 有威严的, 贵族似的, 高傲的	adv. 贵族般地, 有气派地, 傲然地
@@ -5766,7 +5766,7 @@ lorna	6	'lɔ:nә	n. 洛纳（女子名）
 lorne	8		罗恩（澳大利亚城市）	洛恩（人名）
 lorraine	6	lɔ'rein	n. 洛林（法国东北部的一个地区）；罗琳（人名）
 lorrie	10	'lɔ:ri	n. 洛丽（女子名, 等于Lorraine）
-lorries	10	'lɒrɪz	n. 运货汽车, 卡车( lorry的名词复数 )
+lorries	3	'lɒrɪz	n. 运货汽车, 卡车( lorry的名词复数 )
 lorry	3	'lɒri	n. 卡车, 货车	[化] 载重汽车
 lorry-load	10	'lɒrɪləʊd	n. （英）一卡车载量
 lorryhop	10	'lɔrihɔp;'lɔ:-	vi.<英>沿途免费搭乘卡车旅行
@@ -5829,10 +5829,10 @@ lose way	1		减速
 lose weight	1		体重减轻
 losel	10	'lәuzl, 'lu:-	n. 没有价值之人, 无用之人
 loser	4	'lu:zә	n. 失败者, 遗失者	[法] 失败者, 失物者, 遗失者
-losers	10	ˈlu:zəz	n. 受损失者, 失败者( loser的复数形式 ); 屡屡失败的人（尤指评价较低者）
-loses	10	lu:ziz	v. 遗失, 失去( lose的第三人称单数 ); （使）失去（所需要的东西, 尤指钱）; （因事故、年老、死亡等）损失; 浪费
+losers	4	ˈlu:zəz	n. 受损失者, 失败者( loser的复数形式 ); 屡屡失败的人（尤指评价较低者）
+loses	1	lu:ziz	v. 遗失, 失去( lose的第三人称单数 ); （使）失去（所需要的东西, 尤指钱）; （因事故、年老、死亡等）损失; 浪费
 loseyite	10	'lәuziait	蓝锌锰矿
-losing	5	'lu:ziŋ	a. 损失的, 输的	n. 失败, 损失
+losing	1	'lu:ziŋ	a. 损失的, 输的	n. 失败, 损失
 losos	10	'ləʊsəʊz	蓝宝石上硅局部氧化
 loss	1	lɒs	n. 损失, 遗失, 失败, 输, 错过, 伤亡	[化] 损失; 损耗
 loss of consciousness	3	lɔs ɔv ˈkɔnʃəsnɪs	意识丧失，失去知觉
@@ -5842,11 +5842,11 @@ lossless	9	ˈlɒsləs	a. 无损的; 无损耗; 无耗
 lossmaker	10	'lɔs,meikә(r);'lɔ:s-	n. <英>老是亏损的企业
 lossmaking	10	'lɔs,meikiŋ;'lɔ:s-	a. <英>老是亏损的
 lossy	9	'lɔsi;'lɔ:si	[计] 有损耗的, 有损失的
-lost	3	lɒst	a. 失去的, 遗失的, 迷惑的	lose的过去式和过去分词
-lost cause	3		失败的事业;注定会失败的事情
-lost generation	3		迷惘的一代
-lost item	3		丢失的物品,失物
-lost labour	3		徒劳
+lost	1	lɒst	a. 失去的, 遗失的, 迷惑的	lose的过去式和过去分词
+lost cause	1		失败的事业;注定会失败的事情
+lost generation	2		迷惘的一代
+lost item	1		丢失的物品,失物
+lost labour	1		徒劳
 lost-and-found	10	'lɒst'ændf'aʊnd	失物招领
 lostness	9		迷惘
 lot	1	lɒt	n. 运气, 签, 抽签, 份额, 许多, 一堆	vt. 划分	vi. 抽签, 抓阄
@@ -5863,18 +5863,18 @@ loti	10	'ləʊtaɪ	n. 鲁梯（菜索托王国货币名）
 lotic	10	'lәutik	a. 激流的
 lotiform	10	'lәutәfɔ:m	a. 莲花形的, 莲花状的
 lotion	5	'lәuʃәn	n. 洗液	[化] 洗剂
-lotions	10	ˈləuʃənz	n. 洗液, 洗剂, 护肤液( lotion的复数形式 )
+lotions	5	ˈləuʃənz	n. 洗液, 洗剂, 护肤液( lotion的复数形式 )
 lotline	10	'lɔtlain	地界线
 lotoflavin	10	,lәutә'fleivin	牛角花黄素
 lotos	10	'lәjtәs	n. (=lotus)[希神]忘忧树或其果实, [植]莲属植物,埃及白睡莲
-lots	2	lɔts	n. 大量, 许多；一堆；命运（lot的复数）
-lots and lots	2		许许多多
-lots of	2		许多的..., 大量的...
+lots	1	lɔts	n. 大量, 许多；一堆；命运（lot的复数）	n. 运气, 签, 抽签, 份额, 许多, 一堆	vt. 划分	vi. 抽签, 抓阄
+lots and lots	1		许许多多
+lots of	1		许多的..., 大量的...
 lotsa	10	'lɔtsә	<口>很多,许多(=lots of)
 lott	9		n. 洛特（人名）
 lotta	8	'lɔtә	<口>许多(=lot of)
 lotte	9		n. 乐天（品牌名）
-lotteries	10	ˈlɔtəriz	n. 抽彩给奖法( lottery的名词复数 ); 碰运气的事; 彩票; 彩券
+lotteries	4	ˈlɔtəriz	n. 抽彩给奖法( lottery的名词复数 ); 碰运气的事; 彩票; 彩券
 lottery	4	'lɒtәri	n. 奖券, 彩票, 运气	[经] 抽彩给奖法
 lottie	9	'lɔti	n. 洛蒂（女子名）
 lotto	8	'lɒtәu	n. 抽数码游戏
@@ -5892,19 +5892,19 @@ loud	3	laud	a. 大声的, 不断的, 喧吵的	adv. 高声地, 大声地
 loud speaker	3		扩音器
 loud-speaker	10	'laʊdsp'i:kər	n. 扩音机; 扩音器
 louden	10	'lajdәn	v. (使声音)变响亮
-louder	8		adv. 大声一点
-loudest	8		loud（响亮的, 大声的, 高声的）的最高级形式
+louder	3		adv. 大声一点
+loudest	3		loud（响亮的, 大声的, 高声的）的最高级形式
 loudhailer	9	'laud'heilә	n. 喇叭筒, 扬声器
-loudhailers	10	'laʊd'helɚ	n. 扬声器；喇叭筒
+loudhailers	9	'laʊd'helɚ	n. 扬声器；喇叭筒
 loudish	10	'laudiʃ	a. 声音稍高的, 稍嫌艳丽庸俗的
 loudly	4	'laudli	adv. 高声地, 大声地, 吵闹地
 loudmouth	8	'lajdmajθ	n. 咭咭呱呱说个不停的人, 多嘴的人
 loudmouthed	10	'laud'mauðd	a. 高声讲话的, 吼叫的
-loudmouths	10	'laʊdmaʊθ	n. 高声讲话的人
+loudmouths	8	'laʊdmaʊθ	n. 高声讲话的人
 loudness	8	'laudnis	n. 响度, 高声, 大声, 吵闹	[电] 响度
 loudon	8		n. (Loudon)人名；(英、意、荷)劳登
 loudspeaker	6	'laud'spi:kә	n. 扩音器, 喇叭	[电] 扬声器
-loudspeakers	10	'laʊdspi:kərz	n. 扩音器, 扬声器, 喇叭( loudspeaker的复数形式 )
+loudspeakers	6	'laʊdspi:kərz	n. 扩音器, 扬声器, 喇叭( loudspeaker的复数形式 )
 lough	7	lɒk	n. 湖, 港湾
 loughborough	6		n. 拉夫伯勒（英国一城镇）
 loughlin	9		n. (Loughlin)人名；(英)洛克林
@@ -5930,16 +5930,16 @@ lounge chair	4	laundʒ tʃɛə	安乐椅
 lounge lizard	5	laundʒ ˈlɪzəd	n. 喜欢在社交圈厮混追逐女人的男人; 舞男; 花花公子; 二流子
 lounge suit	4	laundʒ sju:t	n. 普通西装
 lounger	9	'laundʒә	n. 闲荡的人
-lounges	10	laundʒz	n. 休息厅( lounge的名词复数 ); 客厅; （机场等的）等候室; （私宅中的）起居室
+lounges	4	laundʒz	n. 休息厅( lounge的名词复数 ); 客厅; （机场等的）等候室; （私宅中的）起居室
 loungewear	10	'lajndʒweә(r)	n. [总称]家常便服
-lounging	9		vi. 闲逛（lounge的现在分词形式）
+lounging	4		vi. 闲逛（lounge的现在分词形式）	n. 闲逛, 休闲室, 长沙发	vi. 闲混, (懒洋洋地)躺	vt. 闲混
 loup	10	lu:, lu	n. 女用丝质面罩, 跳跃	v. 跳跃
 loupe	8	lu:p	[医] 放大镜
 loups	10	lu:z	v. 跳跃( loup的第三人称单数 )
 lour	9	lauә	vi. 皱眉, 变阴沉	n. 不悦之色, 阴沉
 lourdes	7	luəd	n. 卢尔德（法国西南部城市）
-loured	10	'laʊə	vi. 皱眉头；现怒容；变阴沉	n. 阴沉；不悦之色	n. (Lour)人名；(法)卢尔
-louring	10	'laʊə	vi. 皱眉头；现怒容；变阴沉	n. 阴沉；不悦之色	n. (Lour)人名；(法)卢尔
+loured	9	'laʊə	vi. 皱眉头；现怒容；变阴沉	n. 阴沉；不悦之色	n. (Lour)人名；(法)卢尔
+louring	9	'laʊə	vi. 皱眉头；现怒容；变阴沉	n. 阴沉；不悦之色	n. (Lour)人名；(法)卢尔
 loury	10	'lauәri	a. 阴沉的, 昏暗的
 louse	6	laus	n. 虱子, 寄生虫	[医] 虱
 lousily	10	'laʊzɪlɪ	adv. 不洁地, 讨厌地
@@ -5953,7 +5953,7 @@ louvered	9	'lu:vәd	a. 装有百叶窗板的, 像百叶窗板一般安排的
 louvi	10	'lu:vi	无刺篱木
 louvre	7	lu:vr, 'lu:vә	n. 天窗
 louvred	9	'lu:vәd	a. <主英>=louvered
-louvres	10	'lu:vəz	遮光栅格
+louvres	7	'lu:vəz	遮光栅格
 lovable	6	'lʌvәbl	a. 可爱的, 惹人爱的
 lovableness	10	'lʌvəblnəs	lovable的变形
 lovage	9	'lʌvidʒ	n. 拉维纪草	[医] 欧当归
@@ -5988,9 +5988,9 @@ love-philtre	10	'lʌv,filtə	n. 春药
 love-token	10	'lʌvt'əʊkən	爱情纪念品
 loveable	9	'lʌvəbl	a. 可爱的, 惹人爱的
 lovebird	8	'lʌvbә:d	n. 小鹦鹉类
-lovebirds	10	'lʌvbɜ:dz	n. 爱侣；鸳鸯
+lovebirds	8	'lʌvbɜ:dz	n. 爱侣；鸳鸯
 loveboats	10	lʌvbәjts	[复]n."爱舟"(指大麻与"天使粉"混合剂)
-loved	4	lʌvd	v. 热爱（love的过去分词）
+loved	1	lʌvd	v. 热爱（love的过去分词）	n. 爱, 恋爱, 爱情, 爱好, 性爱	vt. 爱, 爱好, 爱慕	vi. 爱
 loveday	9		n. (Loveday)人名；(英)洛芙迪(女子教名)
 lovejoy	8		拉夫乔伊（人名）
 lovelace	9	'lʌvleis	n. 浪子, 色鬼
@@ -6005,7 +6005,7 @@ lovenite	10	'lʌvә,nait	钽锆钠石
 lover	3	'lʌvә	n. 爱人, 爱好者
 loverboy	10	'lʌvәbɔi	n. <美俚>情夫,美男子,追求女色的人
 loverly	10	'lʌvəli	a. 情人应有的, 情人应做的；可爱的；美好的	adv. 情人般地
-loves	10	lʌvz	v. 爱, 热爱( love的第三人称单数 ); 喜爱; 喜好; 喜欢
+loves	1	lʌvz	v. 爱, 热爱( love的第三人称单数 ); 喜爱; 喜好; 喜欢
 loveseat	9	'lʌvsi:t	n. 双人座沙发
 lovesick	8	'lʌvsik	a. 害相思病的, 苦恋的
 lovesickness	10	'lʌvsiknis	n. 相思病
@@ -6016,8 +6016,8 @@ loveworthy	10	'lʌv,w\\\\:ði	a. 值得爱的, 可爱的
 lovey	8	'lʌvi	n. 宝贝；亲爱的（对爱人的昵称）
 lovey-dovey	10	'lʌvi'dʌvi	a. 多情的
 lovie	10	'lɒvɪ	n. 爱情影片，爱情电影
-loving	4	'lʌviŋ	a. 亲爱的, 钟情的, 忠诚的
-loving cup	4	ˈlʌvɪŋ kʌp	n. 爱杯（有两个杯柄以便轮饮的大银酒杯）, 纪念杯
+loving	1	'lʌviŋ	a. 亲爱的, 钟情的, 忠诚的
+loving cup	1	ˈlʌvɪŋ kʌp	n. 爱杯（有两个杯柄以便轮饮的大银酒杯）, 纪念杯
 lovingkindness	10	'lʌviŋ'kaindnis	n. 慈爱,怜爱
 lovingly	6	'lʌviŋli	adv. 钟爱地, 亲切地
 lovingness	10	'lʌviŋnis	n. 爱, 有爱情, 钟情
@@ -6111,17 +6111,17 @@ lowcost	10	loukɒst	a. 低成本
 lowdown	7	'lәjdajn	n. 内幕, 真相
 lowe	5		n. 劳氏（世界知名跨国公司）；灵狮（全球第4大广告代理机构）
 lowell	7	'lәuәl	n. 洛厄尔（男子名, 等于Lovell）
-lower	3	'lәuә	a. 低的, 下级的, 下层的	vi. 降低, 跌落, 减弱	vt. 放下, 降下, 减弱, 贬低
+lower	1	'lәuә	a. 低的, 下级的, 下层的	vi. 降低, 跌落, 减弱	vt. 放下, 降下, 减弱, 贬低
 lower canada	3		下加拿大（魁北克旧称）
 lower chamber	3	ˈləuə ˈtʃeimbə	下闸室; 下议院
-lower class	3	ˈləuə klɑ:s	n. 下层社会
-lower criticism	3		（对照《圣经》原文的）校勘, 考订
+lower class	1	ˈləuə klɑ:s	n. 下层社会
+lower criticism	2		（对照《圣经》原文的）校勘, 考订
 lower deck	3	ˈləuə dek	n. 下甲板
 lower jaw	3	ˈləuə dʒɔ:	下颌
 lower mantle	5	ˈləuə ˈmæntl	下地幔
 lower oneself	5	ˈləuə wʌnˈself	降低自己的身份, 自甘下流
 lower respiratory tract	5	ˈləuə ˈrespərəˌtɔ:ri: trækt	下呼吸道
-lower school	3		低年级学校, 低年级班（学生年龄通常在11至14岁之间）
+lower school	1		低年级学校, 低年级班（学生年龄通常在11至14岁之间）
 lower the flag	3		降旗表示投降
 lower-case	10	'ləuə'keis	adj. 小写字母的
 lower-class	10	'ləuə'klɑ:s	a. 下层社会的；下等阶层的; 下等的, 劣等的, 低级的; 低年级的
@@ -6131,17 +6131,17 @@ lower-scoring	10	ˌləʊə'skɔ:rɪŋ	adj. 得分较低的
 lowerbound	10	ˊlouәbaund	下界
 lowercase	8	'lәuәkeis	n. 小写字母
 lowerclassman	10	'lәjә'klɑ:smәn;-'klæsmәn	n. (大学/中学的)一年级/二年级学生
-lowered	6		v. 降低；削弱（lower的过去分词）
-lowering	6	'lәuәriŋ	a. 皱眉的, 愠怒的, 昏暗的
+lowered	1		v. 降低；削弱（lower的过去分词）	a. 低的, 下级的, 下层的	vi. 降低, 跌落, 减弱	vt. 放下, 降下, 减弱, 贬低
+lowering	1	'lәuәriŋ	a. 皱眉的, 愠怒的, 昏暗的
 lowermost	9	'lәuәmәust	a. 最低的, 最底下的
 lowery	10	'lәuәri	a. 阴暗的, 阴霾的
-lowest	6	'lәuist	[法] 最低的, 基层的
+lowest	1	'lәuist	[法] 最低的, 基层的
 lowestoft	7	'lәjstɔft	n. 洛斯托夫特瓷[英格兰城名]
 lowing	9	'lәuiŋ	n. 牛鸣
 lowish	9	'lәuiʃ	a. 有点儿低的, 小声的
 lowland	5	'lәulәnd	n. 低地, 苏格兰低地	a. 低地的
 lowlander	10	'lәulәndә	n. 低地的人, 苏格兰低地的人
-lowliest	10	'ləʊlɪɪst	最贫贱的
+lowliest	6	'ləʊlɪɪst	最贫贱的
 lowlife	8	'lәulaif	n. 下层阶级的人, 卑劣人, 罪犯
 lowlight	9	'ləʊlaɪt	低潮
 lowlihead	10	'lәjlihed	n. <古>谦卑,低下
@@ -6171,7 +6171,7 @@ loyalism	10	'lɒiәlizm	n. 忠诚, 忠义
 loyalist	5	'lɒiәlist	n. 忠诚的人, 反对独立者, 反佛朗哥派的人
 loyalize	10	'lɔiәlaiz	vt.使忠诚,使效忠
 loyally	7	'lɒiәli	adv. 忠诚地, 忠义地, 诚实地
-loyalties	10	ˈlɔiəltiz	n. 忠诚( loyalty的复数形式 ); 忠心; 忠于…感情; 要忠于…的强烈感情
+loyalties	3	ˈlɔiəltiz	n. 忠诚( loyalty的复数形式 ); 忠心; 忠于…感情; 要忠于…的强烈感情
 loyalty	3	'lɒiәlti	n. 忠贞, 忠诚, 忠实	[法] 忠诚, 忠心
 loyalty card	3	ˈlɔiəlti kɑ:d	n. （商店的）积分卡
 loynes	10	'lɔinis	洛尼斯(浅色印花)薄呢
@@ -6191,7 +6191,7 @@ lrra	10	l'rə	abbr. low-range radio altimeter 低空无线电高度计
 lrt	9		abbr. 激光环形车削（laser ring turning）；长程输送（Long Range Transportation）
 ]=])
 B("ls", [=[
-ls	9		[计] 目录显示命令
+ls	4		[计] 目录显示命令
 lsd	6		n. 迷幻剂烈性麻醉药	[计] 最小有效位
 lse	8		abbr. 伦敦证券交易所（London Stock Exchange）
 lsh	10	'el'es'etʃ	激光冲徊化
@@ -6231,11 +6231,11 @@ lubric	10	'lu:brik.-kәl	a. [古]光滑的（等于lubricous）
 lubricable	10	'lu:brikәbl, 'lju:-	可以涂油的, 可弄润滑的
 lubrical	10	'lu:brɪkl	a. <古>光滑的, 难捉摸的
 lubricant	7	'lu:brikәnt	a. 润滑的	n. 润滑物, 润滑油, 润滑剂
-lubricants	10	'lu:brɪkənts	机器油
+lubricants	7	'lu:brɪkənts	机器油
 lubricate	7	'lu:brikeit	vt. 使润滑, 涂油	vi. 润滑
-lubricated	9		a. 喝醉了的
-lubricates	10	ˈlu:brikeits	v. 加油润滑( lubricate的第三人称单数 )
-lubricating	9	'lu:brikeitiŋ	润滑的
+lubricated	7		a. 喝醉了的
+lubricates	7	ˈlu:brikeits	v. 加油润滑( lubricate的第三人称单数 )
+lubricating	7	'lu:brikeitiŋ	润滑的
 lubrication	7	,lu:bri'keiʃәn	n. 润滑, 注油, 润滑作用	[计] 润滑
 lubricator	10	'lju:brikeitә	n. 润滑剂, 润滑器, 加润滑剂的人	[化] 注油器; 润滑器
 lubricious	9	lu:'briʃәs	a. 滑的, 光滑的, 淫荡的, 不稳定的
@@ -6258,7 +6258,7 @@ lucent	10	'lju:sәnt	a. 透明的, 光亮的；美国朗讯科技公司（原AT&
 lucern	10	lu:'sә:n	n. 苜蓿(美作：alfalfa)
 lucerne	9	lu:'sә:n	n. 苜蓿
 lucero	10	lu'serәu	英国IFF 及Eureka Rebecca 导航系统中应用的询问器-应答器
-luces	10	'lu:si:z	lux 的复数
+luces	5	'lu:si:z	lux 的复数	n. 白斑狗鱼
 luchensin	10	'lu:tʃәnsin	琉球曲菌素
 luchuan	10	lu:'tʃu:әn	n. (日本)琉球人
 lucia	7	'lu:sjә	n. 露西娅（女子名）
@@ -6314,8 +6314,8 @@ lucrative employment	4		肥缺,有利可图的职业
 lucre	9	'lu:kә	n. 收益, 钱财
 lucretia	9	lu:'kri:ʃiә	n. 卢克丽霞(罗马传说中的贞妇名)
 lucubrate	8	'lu:kju:breit	vi. 在灯下用功, 深入研究, 专心著作
-lucubrated	10	ˈlu:kjʊˌbreɪtid	v. （尤指挑灯）攻读[写作]( lucubrate的过去式和过去分词 ); 把心得书写成文
-lucubrating	10	ˈlu:kjʊˌbreɪtɪŋ	v. （尤指挑灯）攻读[写作]( lucubrate的现在分词 ); 把心得书写成文
+lucubrated	8	ˈlu:kjʊˌbreɪtid	v. （尤指挑灯）攻读[写作]( lucubrate的过去式和过去分词 ); 把心得书写成文
+lucubrating	8	ˈlu:kjʊˌbreɪtɪŋ	v. （尤指挑灯）攻读[写作]( lucubrate的现在分词 ); 把心得书写成文
 lucubration	10	,lju:kju(:)'breiʃәn	n. (在灯下)刻苦钻研, 冥思苦想
 lucubrator	10	'lju:kju(:),breitә	n. 刻苦钻研者
 luculent	10	'lu:kjulәnt	a. 清楚的, 光亮的, 透明的
@@ -6344,10 +6344,10 @@ lues	10	'lu:i:z	n. (=syphilis)[医]梅毒, 疫病
 luetic	10	lu:'etik	a. 梅毒的	[医] 梅毒的
 luff	9	lʌf	n. 逆风航行, 纵帆前缘, 船首弯曲部	vt. 将船首朝上风	vi. 驶出上风
 luffanine	10	'lʌfәni:n	丝瓜碱
-luffed	10	lʌft	v. 转舵( luff的过去式和过去分词 )
+luffed	9	lʌft	v. 转舵( luff的过去式和过去分词 )	n. 逆风航行, 纵帆前缘, 船首弯曲部	vt. 将船首朝上风	vi. 驶出上风
 luffer	10	'lʌfər	变幅机构
-luffing	10	'lʌfiŋ	俯仰运动, 上下摆动, 起重机臂的转动
-luffs	10	lʌfs	v. 转舵( luff的第三人称单数 )
+luffing	9	'lʌfiŋ	俯仰运动, 上下摆动, 起重机臂的转动
+luffs	9	lʌfs	v. 转舵( luff的第三人称单数 )	n. 逆风航行, 纵帆前缘, 船首弯曲部	vt. 将船首朝上风	vi. 驶出上风
 luft	9		n. （德）空气；勒夫特（男子名）
 lufthansa	9	'ljft,hænsә	n. (联邦德国)汉莎航空公司
 luftmensch	10	'luft,menʃ	n. 不切实际的空想家, 梦想家
@@ -6363,13 +6363,13 @@ luggage	5	'lʌgidʒ	n. 行李, 皮箱
 luggage carrier	5	ˈlʌɡidʒ ˈkæriə	n. 载物架，行囊架
 luggage rack	5	ˈlʌɡidʒ ræk	行李架
 luggage van	5	ˈlʌɡidʒ væn	行李车
-lugged	9		vt. 用力拖拉（lug的过去式与过去分词形式）
+lugged	6		vt. 用力拖拉（lug的过去式与过去分词形式）	v. 拖, 拉	n. 一拖, 一拉, 耳朵, 耳状物, 装腔作势, 勒索
 lugger	9	'lʌgә	n. 斜桁四角帆帆船
 luggie	10	'lʌ^i	n. 带耳状拎环的木桶
-lugging	10	'lʌɡɪŋ	超载运转能力
+lugging	6	'lʌɡɪŋ	超载运转能力
 lugholes	10	'lʌɡhəul	n. [英国口语]耳朵
 luging	10	luːʒ	n. (竞赛用单人或双人)平底雪橇	v. 雪橇竞赛	[网络] 去玩滚透明球
-lugs	10	lʌg	钎柄
+lugs	6	lʌg	钎柄
 lugsail	10	'lʌgseil	n. 斜桁四角帆
 lugubrious	7	lu:'gju:briәs	a. 忧郁的, 悲惨的, 悲哀的
 lugubriously	9	lu:'gju:briəsli	adv. 悲哀地；伤心地
@@ -6386,7 +6386,7 @@ lulab	10	'lu:,lɑ:b	(=lulav, lulov)棕榈枝
 luliberin	10	,luli'berin	促黄体素释放素
 lull	6	lʌl	n. 暂停, 间歇, 稍息, 使人安静的东西	vt. 使平静, 哄骗, 使安静	vi. 变平静
 lullaby	7	'lʌlәbai	n. 摇篮曲, 催眠曲, 轻柔的音乐
-lulling	9		vt. 使镇静, 使安静（lull的现在分词形式）
+lulling	6		vt. 使镇静, 使安静（lull的现在分词形式）
 lully	8	'lʌli	,Raymond[re`mJN]卢利(即Lull,Ramón)
 lulu	8	'lu:lu:	n. 卓越的人, 俊秀
 luluai	10	'ljljai	n. (新几内亚的)村长[土著语]
@@ -6402,11 +6402,11 @@ lumbar	7	'lʌmbә	a. 腰的, 腰部的	n. 腰动脉, 腰神经, 腰椎
 lumber	4	'lʌmbә	n. 木材, 破旧家俱, 废物, 隆隆声	vt. 砍伐木材, 乱堆	vi. 笨拙地移动, 喧闹地向前走, 隆隆地移动
 lumberer	10	'lʌmbәrә	n. 伐木人
 lumberg	10	'lʌm,bә^	光尔格(光强度单位=10的-7次方流明秒)
-lumbering	7	'lʌmbәriŋ	n. 伐木, 伐木业	a. 外形笨重的, 笨拙的, 步子沉重的, 动作迟缓的, 表达不流畅的
+lumbering	4	'lʌmbәriŋ	n. 伐木, 伐木业	a. 外形笨重的, 笨拙的, 步子沉重的, 动作迟缓的, 表达不流畅的
 lumberjack	8	'lʌmbәdʒæk	n. 伐木工人, 板材上垛装置
 lumberly	10	'lʌmbәli	a. 迟缓的, 笨重的
 lumberman	9	'lʌmbәmәn	n. 伐木者
-lumbermen	10	'lʌmbəmən	n. 伐木工人；木材商
+lumbermen	9	'lʌmbəmən	n. 伐木工人；木材商
 lumbermill	10	'lʌmbəmɪl	n. 锯木厂
 lumbersome	10	'lʌmbәsәm	a. 沉重的
 lumberyard	8	'lʌmbәjɑ:d	n. 木材堆置场, 木场
@@ -6450,7 +6450,7 @@ luminol	9	'lu:minɔl	[化] 鲁米诺; 3-氨基邻苯二甲酰环肼	[医] 鲁米
 luminometer	10	,lu:mi'nɔmitә	n. 照度计	[化] 发光计
 luminophor	10	'lu:minәfɒ:	n. 发光体	[化] 发光团; (室温)发光物; 荧光体; 荧光材料; 发光物质
 luminoscope	10	'lu:minә,skәup	荧光仪
-luminosities	10	ˌluːmɪˈnɒsətiz	n. 发光( luminosity的复数形式 ); 光明; 光度; 发光体
+luminosities	7	ˌluːmɪˈnɒsətiz	n. 发光( luminosity的复数形式 ); 光明; 光度; 发光体
 luminosity	7	.lu:mi'nɒsiti	n. 光明, 光辉, 光度, 亮度	[计] 亮度
 luminotron	10	'lu:minә,trɔn	发光管, 辉光管
 luminous	5	'lu:minәs	a. 发光的, 明亮的	[医] 发光的
@@ -6469,7 +6469,7 @@ lump down	4		重重坐下
 lump it	4		无怨言地接受, 勉强容忍
 lump sum	4		[计] 总额, 总结算
 lumpectomy	8	ˌlʌmˈpektəmi	n. 乳房肿瘤切除术
-lumped	9		a. 总集的；集中的；成块的
+lumped	4		a. 总集的；集中的；成块的
 lumpen	9	'lʌmpәn	a. 失业流浪的, 破落户的
 lumpenprole	10	'lʌmpәnprәjl,'ljm-	n. 流氓无产者
 lumper	9	'lʌmpә	n. 装卸工, 小承包商, 小包工头, 码头工人	[经] 码头工人, 小承包商
@@ -6477,16 +6477,16 @@ lumpfish	10	'lʌmpfiʃ	n. 圆鳍鱼
 lumphead	10	'lʌmp,hed	n. 傻瓜, 笨人
 lumpily	10	ˊlʌmpili	adv. 多瘤地;波浪起伏地
 lumpiness	9	'lʌmpɪnəs	块度, 团块结构
-lumping	10	'lʌmpiŋ	a. 结成一团的, 重的, 大的	[化] 结块
+lumping	4	'lʌmpiŋ	a. 结成一团的, 重的, 大的	[化] 结块
 lumpingly	10	'lʌmpiŋli	adv. 笨拙地, 笨重地
 lumpish	9	'lʌmpiʃ	a. 块状的, 笨重的, 不中用的
-lumps	10	lʌmps	n. 金丝鸟病；块煤；肿块（lump的复数）
+lumps	4	lʌmps	n. 金丝鸟病；块煤；肿块（lump的复数）	n. 块, 瘤, 很多, 肿块, 笨人	vt. 使成块状, 混在一起	vi. 结块
 lumpur	8		n. 吉隆坡
 lumpy	6	'lʌmpi	a. 多瘤的, 波浪起伏的, 粗笨的
 lumulon	10	'lʌmәlәn	(=lupulic acid)蛇麻 酸, 忽布酸
 luna	8	'lu:nә	n. 卢娜(月神), 月
 lunabase	10	'lju:nәbeis	a. 月球上低平面的
-lunacies	10	ˈlu:nəsi:z	n. 精神失常( lunacy的名词复数 ); 极蠢
+lunacies	7	ˈlu:nəsi:z	n. 精神失常( lunacy的名词复数 ); 极蠢
 lunacy	7	'lu:nәsi	n. 精神失常, 精神病, 疯狂愚蠢的行为	[医] 精神错乱(精神病的旧名)
 lunanaut	10	'lju:nәnɔ:t	n. 登月宇航员
 lunar	4	'lu:nә	a. 阴历的, 月的, 微亮的(指光)	[医] 月的, 银的
@@ -6527,8 +6527,8 @@ lunchbox	8	'lʌntʃ,bɔks	n. 饭盒；便当
 luncheon	5	'lʌntʃәn	n. 午宴, 午餐会
 luncheon meat	5	ˈlʌntʃən mi:t	na. 午餐肉
 luncheonette	9	.lʌntʃә'net	n. 便餐厅, 便餐
-luncheons	10	ˈlʌntʃənz	n. 午餐, 午宴( luncheon的复数形式 )
-lunches	10	lʌntʃiz	n. 午餐( lunch的名词复数 )
+luncheons	5	ˈlʌntʃənz	n. 午餐, 午宴( luncheon的复数形式 )
+lunches	2	lʌntʃiz	n. 午餐( lunch的名词复数 )
 luncheteria	10	, lʌntʃi'tiәriә	n. 自助小吃馆
 lunchpail	10	'lʌntʃ,peil	n. (工人盛热饭菜的)饭盒
 lunchroom	7	'lʌntʃrum	n. 便餐厅
@@ -6546,19 +6546,19 @@ lung cancer	3	lʌŋ ˈkænsə	肺癌
 lung-power	10	'lʌŋ,pajә(r)	n. 发声力, 声量
 lungan	10	'lʌŋ^әn	n. 龙眼
 lunge	5	lʌndʒ	n. 刺, 刺进, 跃进, 套马索	v. 突进, 刺
-lunged	10	lʌŋd	a. 有肺的, 有...肺的
+lunged	5	lʌŋd	a. 有肺的, 有...肺的
 lungee	10	'ljŋ^i:,'lʌŋ-	n. 腰布, 头巾
 lungeous	10	'lʌndʒəs	adj. [方言]；(运动中)动作粗野的
 lunger	10	'lʌŋә	n. 肺病患者
-lunges	10	lʌn(d)ʒ	n. 刺；跃进；刺进；套马索	vt. 刺；戳；使前冲	vi. 刺；突进	n. (Lunge)人名；(德)隆格
+lunges	5	lʌn(d)ʒ	n. 刺；跃进；刺进；套马索	vt. 刺；戳；使前冲	vi. 刺；突进	n. (Lunge)人名；(德)隆格
 lungfish	10	'lʌŋfiʃ	n. 肺鱼
 lungful	8	'lʌŋfjl	n. 两肺的容量
 lungi	10	'luŋ^i	n. 腰布, 头巾
-lunging	8		[体]前后分腿站立姿势
+lunging	3		[体]前后分腿站立姿势
 lungis	10	'lʊŋgiː	n. 腰布；头巾（等于lungyi）
 lungmotor	10	'lʌŋ,mәutә	肺灌气机
 lungoor	10	lʌŋn'ɡɔ:r	叶猴
-lungs	10	'lʌŋz	n. 肺( lung的复数形式 ); 肺脏
+lungs	3	'lʌŋz	n. 肺( lung的复数形式 ); 肺脏	n. 肺, 肺脏, 空地	[医] 肺
 lungworm	10	'lʌŋwɜ:m	肺蠕虫
 lungyi	10	'ljŋ^i:,-dʒi:	n. (=lungi)腰布, 头巾
 luniform	10	'lu:nifɒ:m	a. 月状的	[医] 月状的
@@ -6601,10 +6601,10 @@ lupuline	10	'lju:pju,lain	(=lupulinous)果状的
 lupulus	10	'lu:pjulәs	蛇麻花, 啤酒花
 lupus	7	'lu:pәs	n. 狼疮, 豺狼座	[医] 狼疮
 lurch	5	lә:tʃ	n. 惨败, 倾斜, 挫折, 举步蹒跚, 徘徊	vi. 惨败, 倾斜, 徘徊	vt. 击败
-lurched	10	lɜːtʃ	n. 突然倾斜；蹒跚；挫折	vi. 倾斜；蹒跚	vt. 击败	n. (Lurch)人名；(德)卢尔希
+lurched	5	lɜːtʃ	n. 突然倾斜；蹒跚；挫折	vi. 倾斜；蹒跚	vt. 击败	n. (Lurch)人名；(德)卢尔希
 lurcher	9	'lә:tʃә	n. 小偷, 骗子, 间谍
-lurches	10	lɜːtʃ	n. 突然倾斜；蹒跚；挫折	vi. 倾斜；蹒跚	vt. 击败	n. (Lurch)人名；(德)卢尔希
-lurching	9	'lә:tʃiŋ	东倒西歪地行驶, 不稳行驶
+lurches	5	lɜːtʃ	n. 突然倾斜；蹒跚；挫折	vi. 倾斜；蹒跚	vt. 击败	n. (Lurch)人名；(德)卢尔希
+lurching	5	'lә:tʃiŋ	东倒西歪地行驶, 不稳行驶
 lurdan	10	'lɜ:dæn	n. <古>又懒又笨的人	a. 迟钝的, 笨的, 懒惰的
 lurdane	10	lɜ:r'deɪn	n. <古>又懒又笨的人	a. 迟钝的, 笨的, 懒惰的
 lure	4	luә	n. 饵, 诱惑	vt. 引诱, 诱惑
@@ -6616,7 +6616,7 @@ luridine	10	'luridi:n	胆碱
 luridly	9	'ljuəridli	adv. 耀眼地, 骇人听闻地
 lurk	4	lә:k	n. 潜伏, 潜行	vi. 暗藏, 潜伏, 埋伏	[计] 隐匿阅读
 lurker	9	'lә:kә	n. 潜伏者	[法] 潜伏者
-lurking	8	'l\\\\:kiŋ	n. （新用户的）“潜伏”（在USENET上作为旁观者, 不参加讨论）
+lurking	4	'l\\\\:kiŋ	n. （新用户的）“潜伏”（在USENET上作为旁观者, 不参加讨论）
 lurking-place	10	'l\\\\:kiŋpleis	n. 潜伏所
 lurve	10	lɜ:v	n. 爱（尤多用于指爱情或情爱时）
 lusaka	8	lu:'sɑ:kә	n. 卢萨卡（赞比亚首都）
@@ -6653,7 +6653,7 @@ lustral	10	'lʌstrәl	a. 去垢的, 去邪的
 lustramentum	10	,lʌstrә'mentәm	泻药, 清肠药
 lustrate	10	'lʌstreit	vt. 驱除
 lustrated	10	ˈlʌstreitid	v. 驱除( lustrate的过去式和过去分词 )
-lustrating	10	ˈlʌstreitɪŋ	v. 驱除( lustrate的现在分词 )
+lustrating	10	ˈlʌstreitɪŋ	v. 驱除( lustrate的现在分词 )	vt. 驱除
 lustration	10	lʌs'treiʃәn	n. 清净, 洁净
 lustre	6	'lʌstә(r)	n. 光彩, 荣誉, 光泽	vi. 有光泽, 发亮	vt. 使发光泽
 lustred	10	'lʌstə	n. 光泽, 光彩	vi. 有光泽, 发亮	vt. 使有光泽
@@ -6750,11 +6750,11 @@ luxuriancy	10	lʌ^'zjjәriәnsi,-'ʒjә-	n. 茂盛, 丰富, 丰饶, 华丽, 精�
 luxuriant	7	lʌg'zjuәriәnt	a. 繁茂的, 丰富的, 肥沃的, 华丽的	[医] 过盛的, 过多的
 luxuriantly	9	lʌgˈʒʊəriəntli	蔚然
 luxuriate	8	lʌg'zjuәrieit	vi. 繁茂, 过奢侈生活, 沉溺
-luxuriated	10	lʌg'ʒʊərɪeɪt; lʌg'zjʊə-; lʌk'sjʊə-	vi. 沉溺；繁茂；生活奢侈
-luxuriates	10	lʌg'ʒʊərɪeɪt; lʌg'zjʊə-; lʌk'sjʊə-	vi. 沉溺；繁茂；生活奢侈
-luxuriating	10	lʌg'ʒʊərɪeɪt; lʌg'zjʊə-; lʌk'sjʊə-	vi. 沉溺；繁茂；生活奢侈
+luxuriated	8	lʌg'ʒʊərɪeɪt; lʌg'zjʊə-; lʌk'sjʊə-	vi. 沉溺；繁茂；生活奢侈
+luxuriates	8	lʌg'ʒʊərɪeɪt; lʌg'zjʊə-; lʌk'sjʊə-	vi. 沉溺；繁茂；生活奢侈
+luxuriating	8	lʌg'ʒʊərɪeɪt; lʌg'zjʊə-; lʌk'sjʊə-	vi. 沉溺；繁茂；生活奢侈
 luxuriation	10	lʌɡ,zjuəri'eiʃən; -ʒuə-	n. luxuriate的变形
-luxuries	10	ˈlʌkʃəriz	n. 奢侈( luxury的名词复数 ); 豪华; 奢侈品; 不常有的乐趣（或享受、优势）
+luxuries	4	ˈlʌkʃəriz	n. 奢侈( luxury的名词复数 ); 豪华; 奢侈品; 不常有的乐趣（或享受、优势）
 luxurious	5	lʌg'zjuәriәs	a. 豪华的, 奢侈的, 放纵的
 luxuriously	8		adv. 豪华地；奢侈地
 luxuriousness	10	lʌgˊzjuәriәsnis	n. 奢侈;豪华
@@ -6818,7 +6818,7 @@ lygosine	10	'li^ɔsin	利果辛(外用制菌药)
 lygotype	10	'lai^ә,taip	属模标本
 lygranum	10	'lai^reinәm	淋巴肉芽肿皮肤试验抗原
 lygus	10	'lɑi^әs	bug[昆]草盲蝽
-lying	6	'laiiŋ	n. 说谎	a. 横躺的, 说谎的
+lying	1	'laiiŋ	n. 说谎	a. 横躺的, 说谎的
 lying-in	10	'laiiŋ'in	n. 临盆, 生产, 分娩	[医] 产期, 产后的
 lyingly	10	'laɪɪŋlɪ	adv. 虚伪地, 说着谎地
 lykewake	10	'laikweik	n. <主苏格兰>在遗体旁守夜
@@ -6845,7 +6845,7 @@ lymphoma	6	lim'fәumә	n. 淋巴瘤, 淋巴组织瘤, 淋巴腺瘤	[医] 淋巴[
 lyn	7		n. 林恩（男子名）
 lyncean	10	lin'si:әn	a. 猞猁的, 猞俐似的, 目光锐利的
 lynch	6	lintʃ	n. 私刑, 私罚	vt. 处以私刑处死, 加私刑
-lynched	10	lɪn(t)ʃ	n. 私刑；私刑处死；（英）田埂	vt. 处以私刑；以私刑处死	n. (Lynch)人名；(法)兰什；(英、德、西)林奇
+lynched	6	lɪn(t)ʃ	n. 私刑；私刑处死；（英）田埂	vt. 处以私刑；以私刑处死	n. (Lynch)人名；(法)兰什；(英、德、西)林奇
 lyncher	10	'lintʃә	n. 处私刑的人	[法] 施用私刑者
 lynchet	10	'lintʃit	n. <英>=lynch
 lynchets	10	'lintʃits	(linchet, linch)梯田崖, 田埂坎
@@ -6867,7 +6867,7 @@ lynne	7		n. 琳妮（女子名）
 lynnhaven	10	lin'heivәn	兰厚牡蛎
 lynton	9		n. (Lynton)人名；(英)林顿
 lynx	7	liŋks	n. 猞猁	[计] LYNX客户程序
-lynxes	10	lɪŋks	n. 猞猁；山猫
+lynxes	7	lɪŋks	n. 猞猁；山猫
 lyocephalin	10	laiә'sefәlin	溶血脑磷脂
 lyochromes	10	'laiәkrәumz	水溶性植物色素
 lyocytosis	10	,laiәsai'tәusis	溶泡作用
@@ -6897,13 +6897,13 @@ lyrated	10	'laɪərɪtɪd	大头羽裂的
 lyre	8	'laiә	n. 里拉(古希腊乐器), 琵琶类乐器	[医] 琴, 琴形物
 lyre-bird	10	'laɪəbɜːd	n. 琴鸟
 lyrebird	10	'laiәbә:d	n. 琴鸟
-lyres	10	laɪə	n. （古希腊的）七弦竖琴
+lyres	8	laɪə	n. （古希腊的）七弦竖琴
 lyric	5	'lirik	n. 抒情诗, 歌词	a. 抒情的
 lyrical	6	'lirikәl	a. 抒情诗调的, 有抒情味的, 感情丰富的
 lyrically	8		adv. 抒情地；诗意地；狂热地
 lyricism	8	'lirisizm	n. 抒情风格, 抒情诗体, 抒情方式抒情
 lyricist	7	'lirisist	n. 抒情诗人, 歌曲作者
-lyricists	10	'lɪrɪsɪst	n. 抒情诗人；（流行歌曲等的）歌词作者
+lyricists	7	'lɪrɪsɪst	n. 抒情诗人；（流行歌曲等的）歌词作者
 lyricize	10	'lirisaiz	v. 写抒情诗(歌), 用抒情手法书写
 lyrics	4		n. 歌词
 lyriform	10	'laiәrifɔ:m	a. 竖琴状的

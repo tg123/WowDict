@@ -26,7 +26,7 @@ habdabs	10	'hæb,dæbz	[复]n.<俚>紧张不安
 haber	10	'hɑ: bә	n. 哈伯（姓氏）
 haberdash	10	'hæbәdæʃ	vt.<美>做(衣服),设计(衣服)
 haberdasher	8	'hæbәdæʃә	n. 男子服饰经售商, 杂货商人
-haberdashers	10	ˈhæbədæʃəz	n. 男子服饰经销商, 缝纫用品商人( haberdasher的复数形式 )
+haberdashers	8	ˈhæbədæʃəz	n. 男子服饰经销商, 缝纫用品商人( haberdasher的复数形式 )
 haberdashery	9	'hæbәdæʃәri	n. 男子服饰经售店, 杂货商店
 habergeon	10	'hæbәdʒәn	n. 中世纪的高领无袖短铠甲, 一件衣服(=hauberk)
 habijabi	10	,hæbi'dʒæbi	乱麻
@@ -51,18 +51,18 @@ habitant	10	'hæbitәnt	n. 居住者, 居民
 habitants	10	ˈhæbitənts	n. 居住者( habitant的名词复数 )
 habitat	3	'hæbitæt	n. 栖息地, 居留地, 自生地, 聚集处	[医] 习生地, 产地, 生境, 栖所
 habitation	6	.hæbi'teiʃәn	n. 居住, 住所
-habitations	10	ˌhæbɪˈteɪʃənz	n. 居住( habitation的复数形式 ); 住宅, 家
-habitats	10	'hæbɪtæts	n. （动物的）栖息地, 住处( habitat的复数形式 )
-habited	10	'hæbitid	a. 穿着衣服的, 穿着法衣的
+habitations	6	ˌhæbɪˈteɪʃənz	n. 居住( habitation的复数形式 ); 住宅, 家
+habitats	3	'hæbɪtæts	n. （动物的）栖息地, 住处( habitat的复数形式 )
+habited	3	'hæbitid	a. 穿着衣服的, 穿着法衣的
 habitmaker	10	'hæbit,meikә	n. 女用骑马装的裁缝师
-habits	8		n. 习性；习惯（habit的复数）
+habits	3		n. 习性；习惯（habit的复数）	n. 习惯, 嗜好, 习性	vt. 使穿衣
 habitual	6	hә'hitʃuәl	a. 习惯的, 惯常的, 平常的	[法] 习惯的, 以习惯为常业的, 惯常的
 habitually	6	hә'bitjjәli	adv. 习惯(性), 惯常, 习以为常, 出于习惯, 已成规则
 habitualness	10	hə'bitjuəl	n. habitual（习惯性的）的变形
 habituate	8	hә'bitjueit	vt. 使习惯于, 使熟习于
-habituated	9	həˈbɪtʃueɪtɪd	v. 使习惯于( habituate的过去式和过去分词 )
-habituates	10	həˈbɪtʃu:ˌeɪts	v. 使习惯于( habituate的第三人称单数 )
-habituating	10	həˈbɪtʃu:ˌeɪtɪŋ	v. 使习惯于( habituate的现在分词 )
+habituated	8	həˈbɪtʃueɪtɪd	v. 使习惯于( habituate的过去式和过去分词 )
+habituates	8	həˈbɪtʃu:ˌeɪts	v. 使习惯于( habituate的第三人称单数 )
+habituating	8	həˈbɪtʃu:ˌeɪtɪŋ	v. 使习惯于( habituate的现在分词 )
 habituation	8	hә.bitju'eiʃәn	n. 使习惯, 习惯, 熟习	[医] 习惯[作用], 习惯化, 成瘾
 habitude	10	'hæbitju:d	n. 习俗, 习惯
 habitue	9	hә'bitjjei	n. 常客；有毒瘾的人
@@ -81,7 +81,7 @@ hackberries	10	ˈhækbəriz	n. 朴属植物，朴树木，朴树果( hackberry�
 hackberry	9	'hækberi	n. 朴树, 朴树果, 朴树材
 hackbut	10	'hækbʌt	n. (=hagbut)一种老式手枪, 火绳枪
 hackbuteer	10	,hækbә'tiә(r)	n. (=hackbutter)火枪手,火绳枪射手
-hacked	10	hækt	生气
+hacked	5	hækt	生气
 hackensack	10	'hækənsæk	n. 哈肯萨克河（位于美国）；哈肯萨克市（美国城市名）
 hacker	5	'hækә	[计] 计算机窃贼, 计算机新技术挑战者, 黑客
 hackery	10	'hækәri	n. <印>两轮牛车
@@ -91,24 +91,24 @@ hackette	10	hæ'ket	n. [戏谑语、贬义]女记者
 hackhammer	10	'hæk,hæmә(r)	n. (修琢石头用的)劈石斧,斧形锤
 hackia	10	'hækiә	破斧木
 hackie	10	'hæki	n. 出租汽车司机
-hacking	8	'hækiŋ	[计] 程序"挖口"不轨用机
+hacking	5	'hækiŋ	[计] 程序"挖口"不轨用机
 hackle	7	hækl	vt. 梳理, 乱砍	n. 锯齿形裂痕, 针排, 颈羽
 hackleback	10	'hæklbæk	n. = shovelnose sturgeon
-hackled	10	ˈhækld	v. 梳理, 乱砍( hackle的过去式和过去分词 )
+hackled	7	ˈhækld	v. 梳理, 乱砍( hackle的过去式和过去分词 )
 hackler	10	'hæklər	n. 梳麻的人
-hackling	10	'hæklɪŋ	n. <非正>年轻的记者	v. 梳理, 乱砍( hackle的现在分词 )
+hackling	7	'hæklɪŋ	n. <非正>年轻的记者	v. 梳理, 乱砍( hackle的现在分词 )
 hackly	10	'hækli	a. 粗糙的, 锯齿形的, 参差不齐的
 hackman	9	'hækmәn	n. 出租马车夫, 出租车司机
 hackney	6	'hækni	n. 乘用马, 出租马车	vt. 出租, 役使, 过于频繁使用	a. 出租的, 陈腐的
 hackneyed	8	'hæknid	a. 使用过于频繁的, 常见的, 陈腐的
 hackneying	10	'hæknɪ	n. 乘用马；出租马车；出租汽车；操贱役的人	vt. 役使；出租	a. 供出租的	n. (Hackney)人名；(英)哈克尼
-hackneys	10	ˈhækniz	n. 乘用马, 出租马车, 操贱役的人( hackney的名词复数 )
-hacks	10	hæks	n. 骑用马( hack的名词复数 ); 用靴头踢	v. 劈, 砍( hack的第三人称单数 ); 狠踢, 乱踢; 能╱不能应付（某情形）; （以普通速度）骑马
+hackneys	6	ˈhækniz	n. 乘用马, 出租马车, 操贱役的人( hackney的名词复数 )
+hacks	5	hæks	n. 骑用马( hack的名词复数 ); 用靴头踢	v. 劈, 砍( hack的第三人称单数 ); 狠踢, 乱踢; 能╱不能应付（某情形）; （以普通速度）骑马
 hacksaw	8	'hæksɒ:	n. 弓锯, 钢锯	[化] 弓锯
-hacksaws	10	ˈhæksɔ:z	n. 可锯金属的弓形锯, 钢锯( hacksaw的复数形式 )
+hacksaws	8	ˈhæksɔ:z	n. 可锯金属的弓形锯, 钢锯( hacksaw的复数形式 )
 hackwork	10	'hækw\\\\:k	n. 粗劣文学作品
 hacky	10	'hæki	n. 出租汽车司机
-had	10	hæd	have的过去式和过去分词
+had	1	hæd	have的过去式和过去分词	vt. 有, 怀有, 拿, 进行	aux. 已经
 hadal	10	'heidl	a. 超深渊的,离海面6000米以上深水中的
 hadaway	10	,hædә'wei	int. <英方>快干!抓紧干!
 hadda	10	'hædə	n. 哈达（阿富汗喀布尔河流域一地区）
@@ -135,7 +135,7 @@ hadrian	7	'heidriən	n. 哈德良（罗马皇帝）
 hadrogenization	10	,haidrәdʒәnai'zeiʃәn	加氢作用, 氢化作用
 hadron	8	'hædrɔn	[化] 强子(强相互作用粒子)
 hadronic	9		a. hadron的变形
-hadrons	10	'hædrɒn	n. [高能] 强子（参与强相互作用的基本粒子）
+hadrons	8	'hædrɒn	n. [高能] 强子（参与强相互作用的基本粒子）
 hadrosaur	9	'hædrә'sɔ:ә	n. [古生]鸭嘴龙(一种嘴像鸭嘴的恐龙)
 hadrosaurus	10	hədr'sɔ:rəs	n. 鸭嘴龙（一种嘴像鸭嘴的恐龙）
 hadst	10	hædst, hәdst	v. have的第二人称单数过去式
@@ -215,10 +215,10 @@ haemopoiesis	10	,hi:mәjpɔi'i:sis,,hem-	n. 造血作用, 生血作用
 haemoprotein	10	hi:məp'rəʊti:n	血红素蛋白
 haemoptysis	10	hi'mɔptisis,he-	n. (=hemoptysis)[医]咳血, 咯血
 haemorrhage	6	'hemәridʒ	n. 出血(尤指大出血), 溢血
-haemorrhaged	10	ˌhemərɪdʒd	v. 大出血( haemorrhage的过去式和过去分词 )
-haemorrhages	10	ˌhemərɪdʒz	n. （尤指大量的）出血, 失血( haemorrhage的复数形式 )	v. 大出血( haemorrhage的第三人称单数 )
+haemorrhaged	6	ˌhemərɪdʒd	v. 大出血( haemorrhage的过去式和过去分词 )
+haemorrhages	6	ˌhemərɪdʒz	n. （尤指大量的）出血, 失血( haemorrhage的复数形式 )	v. 大出血( haemorrhage的第三人称单数 )
 haemorrhagic	9		体内出血的；出血引起的
-haemorrhaging	9	ˌhemərɪdʒɪŋ	v. 大出血( haemorrhage的现在分词 )
+haemorrhaging	6	ˌhemərɪdʒɪŋ	v. 大出血( haemorrhage的现在分词 )
 haemorrhoid	9	'hemәrɔid	n. [常作～s][医]痔
 haemospasia	10	,hi:mәu'speiziә	n. (=hemospasia)[医]血液诱导法, 杯吸导血法
 haemostasis	10	hi:mәj'steizis,,hem-	n. (=hemostasis)[医]止血法
@@ -240,7 +240,7 @@ haft	8	hɑ:ft	n. 柄, 把手	vt. 装上柄
 hafta	10	'hæftә	<主美口>=have to
 haftarah	10	hɑ:f'tɑ:rə	n. 哈夫塔拉（旧约预言书中的一课）
 hafter	10	hɑːft	n. 柄, 把	vt. 给…安上把, 给…装柄：
-hafts	10	hæfts	n. （刀、剑等的）柄( haft的复数形式 )
+hafts	8	hæfts	n. （刀、剑等的）柄( haft的复数形式 )	n. 柄, 把手	vt. 装上柄
 hag	7	hæg	n. 女巫, 丑老太婆, 魔女, 沼地, 砍伐	vt. 砍, 劈
 hag-ridden	10	'hæɡrɪdən	a. 受恶梦惊扰的；困于恶梦的	v. 受…的困扰；因…而烦恼（hagride的过去分词形式）
 hagan	8		黑根（人名）
@@ -266,9 +266,9 @@ haggises	10	ˈhæɡisiz	n. 将羊的心、肺、肝等内脏和燕麦粉煮成�
 haggish	10	'hægiʃ	a. 老妖似的, 女巫似的
 haggite	10	hægit	黑斜钒矿
 haggle	7	hægl	vi. 争论, 杀价	vt. 乱砍, 乱劈	n. 杀价, 讨论, 争论
-haggled	10	ˈhægəld	v. 讨价还价( haggle的过去式和过去分词 )
-haggles	10	ˈhægəlz	n. 讨价还价( haggle的名词复数 )	v. 讨价还价( haggle的第三人称单数 )
-haggling	8	ˈhægəlɪŋ	v. 讨价还价( haggle的现在分词 )
+haggled	7	ˈhægəld	v. 讨价还价( haggle的过去式和过去分词 )
+haggles	7	ˈhægəlz	n. 讨价还价( haggle的名词复数 )	v. 讨价还价( haggle的第三人称单数 )
+haggling	7	ˈhægəlɪŋ	v. 讨价还价( haggle的现在分词 )	vi. 争论, 杀价	vt. 乱砍, 乱劈	n. 杀价, 讨论, 争论
 hagiarchy	10	'hægiɑ:ki	n. 神权政治, 圣徒等级组织
 hagiocracy	10	.hægi'ɒkrәsi	n. 神权政治, 神权政治的政府
 hagiographer	9	.hægi'ɒgrәfә	n. 圣徒传作者
@@ -284,7 +284,7 @@ hagiology	10	.hægi'ɒlәdʒi	n. 圣徒文学, 圣徒传, 圣徒录
 hagioscope	10	'hæ^iәskәup	n. (十字形教堂的)内壁小窗
 hagridden	10	'hægridn	a. 受(女巫)折磨的, 受恶梦惊扰的, 困于恶梦的
 hagride	10	'hæ^raid	vt.(梦魇、 恐惧心理等)困扰,折磨
-hags	10	hæɡz	n. 女巫( hag的复数形式 ); 丑婆; 魔女; 沼地
+hags	7	hæɡz	n. 女巫( hag的复数形式 ); 丑婆; 魔女; 沼地
 hagseed	10	'hæ^si:d	n. 女巫的子女们
 hague	5	hei^	[法] 海牙
 hah	7	hɑ:	int. 哈, 嘿
@@ -304,16 +304,16 @@ hail from	4		来自
 hail mary	4		n. 万福马利亚
 hail-fellow	10	'heil,felәj	a. 亲热随便的, 友好的	n. 好友, 友情
 haile	8		n. (Haile)人名；(西)艾莱；(阿拉伯、索、埃塞)海尔；(英)黑尔
-hailed	10	heild	v. 下雹子( hail的过去式和过去分词 ); 如冰雹般地降下; 致敬; 打招呼
+hailed	4	heild	v. 下雹子( hail的过去式和过去分词 ); 如冰雹般地降下; 致敬; 打招呼
 hailer	9		n. 欢呼的人, 打招呼的人
 hailes	8		n. (Hailes)人名；(英)黑尔斯
-hailing	10	heilɪŋ	v. 下雹子( hail的现在分词 ); 如冰雹般地降下; 致敬; 打招呼
-hails	10	heilz	v. 下雹子( hail的第三人称单数 ); 如冰雹般地降下; 致敬; 打招呼
+hailing	4	heilɪŋ	v. 下雹子( hail的现在分词 ); 如冰雹般地降下; 致敬; 打招呼
+hails	4	heilz	v. 下雹子( hail的第三人称单数 ); 如冰雹般地降下; 致敬; 打招呼
 hailsham	8		n. (Hailsham)人名；(英)黑尔什姆
 hailstone	8	'heilstәun	n. 冰雹块
-hailstones	10	ˈheɪlˌstəʊnz	n. 雹块( hailstone的复数形式 )
+hailstones	8	ˈheɪlˌstəʊnz	n. 雹块( hailstone的复数形式 )	n. 冰雹块
 hailstorm	8	'heilstɒ:m	n. 雹暴
-hailstorms	10	ˈheɪlˌstɔ:mz	n. 雹暴( hailstorm的复数形式 )
+hailstorms	8	ˈheɪlˌstɔ:mz	n. 雹暴( hailstorm的复数形式 )	n. 雹暴
 haily	10	'heili	a. 冰雹的, 夹有冰雹的
 hain	9		围起用作牧场
 hainault	9		n. (Hainault)人名；(法)艾诺
@@ -340,46 +340,46 @@ hairbell	10	'heәbel	n. (=harebell)[植]钓钟柳, 山小菜
 hairbrained	10	'heәbreind	a. (=harebrained)轻率的,浮躁的,粗心的
 hairbreadth	9	'hєәbredθ	n. 距离极短的, 间不容发的宽度
 hairbrush	8	'hєәbrʌʃ	n. 发刷
-hairbrushes	10	'heəbrʌʃɪz	n. 梳子, 发刷( hairbrush的复数形式 )
+hairbrushes	8	'heəbrʌʃɪz	n. 梳子, 发刷( hairbrush的复数形式 )
 haircare	9		n. 头发的护理
 hairclip	10	'heәklip	n. 发夹
 haircloth	10	'heәklɔθ	n. 毛织品, 马尾织品
 haircords	10	'heәkɔ:dz	麻纱
 haircurling	10	'heәkә:liŋ	a. 可怕的, 骇人的
 haircut	5	'hєәkʌt	n. 理发, (男子的)发式
-haircuts	10	'h?әkʌts	n. 微裂痕；理发；粘丝（haircut的复数）
+haircuts	5	'h?әkʌts	n. 微裂痕；理发；粘丝（haircut的复数）	n. 理发, (男子的)发式
 haircutter	10	heə'kʌtə	理发员
 hairdo	7	'hєәdu:	n. 束发, 发式, 作头发
-hairdos	10	ˈhɛəˌdu:z	n. （尤指女子的）发式, 发型( hairdo的复数形式 )
+hairdos	7	ˈhɛəˌdu:z	n. （尤指女子的）发式, 发型( hairdo的复数形式 )
 hairdress	10	'heәdres	n. <美>（好）发型 , 发式
 hairdresser	5	'hєәdresә	n. 美发师, 理发师
-hairdressers	10	ˈheəˌdresəz	n. 理发师( hairdresser的复数形式 )
+hairdressers	5	ˈheəˌdresəz	n. 理发师( hairdresser的复数形式 )
 hairdressing	6	'hєәdresiŋ	n. 理发, 美发
 hairdryer	8	ˈheədraɪə(r)	n. （吹干头发的）吹风机
-hairdryers	10	ˈheədraɪəz	n. （吹干头发的）吹风机( hairdryer的复数形式 )
+hairdryers	8	ˈheədraɪəz	n. （吹干头发的）吹风机( hairdryer的复数形式 )
 hairdye	10	'heәdai	n. 染发药水
 haired	7		a. 有毛发的, 长着...头发的
-hairier	10	ˈheəri:ə	a. 多毛的( hairy的比较级 ); 惊险的; 令人恐惧的; 粗壮的
+hairier	5	ˈheəri:ə	a. 多毛的( hairy的比较级 ); 惊险的; 令人恐惧的; 粗壮的
 hairiness	9	'hєәrinis	n. 有毛, 多毛	[医] 多毛, 多发
 hairless	7	'hєәlis	a. 无毛的
 hairlessness	9		[医]秃发症, 无毛发症
 hairlike	9	'hєәlaik	a. 毛发似的, 细长的
 hairline	6	'heәlain	n. 发际线, 细缝, 细微的区别	[机] 细标线
-hairlines	10	ˈheəlainz	n. 极细的织物( hairline的复数形式 )
+hairlines	6	ˈheəlainz	n. 极细的织物( hairline的复数形式 )
 hairnet	8	'hєәnet	n. 发网
-hairnets	10	ˈheəˌnets	n. （尤指女用的）发网( hairnet的复数形式 )
+hairnets	8	ˈheəˌnets	n. （尤指女用的）发网( hairnet的复数形式 )
 hairologist	10	heә'rɔlәdʒist	n. <美>头发保养专家
 hairpiece	8	'hєәpi:s	n. 假发
-hairpieces	10	heə'pi:sɪz	n. 假发, 假眉毛( hairpiece的复数形式 )
+hairpieces	8	heə'pi:sɪz	n. 假发, 假眉毛( hairpiece的复数形式 )
 hairpin	7	'hєәpin	n. 簪, 束发夹, 夹发针
-hairpins	10	'heəpɪnz	n. 发夹( hairpin的复数形式 )
+hairpins	7	'heəpɪnz	n. 发夹( hairpin的复数形式 )	n. 簪, 束发夹, 夹发针
 hairsplitter	10	'hєәsplitә	n. 拘泥于琐事的人, 强词夺理的人
 hairsplitting	10	'hєәsplitiŋ	a. 做无益的细小区别的, 吹毛求疵的	n. 拘泥于细节
 hairspray	8		n. 头发定型剂
 hairspring	10	'hєәspriŋ	n. 细弹簧, 游丝
 hairstreak	9	'hєәstri:k	n. 小灰蝶
 hairstyle	6	'hєәstail	n. 发型
-hairstyles	10	ˈheəˌstaɪlz	n. 发型, 发式( hairstyle的复数形式 )
+hairstyles	6	ˈheəˌstaɪlz	n. 发型, 发式( hairstyle的复数形式 )
 hairstylist	8	'hεә.stailist	n. 发型师（等于hair stylist）
 hairtail	10	'hєәteil	n. 带鱼
 hairtician	10	heә'tiʃәn	n. <美>高级理发师,发式师
@@ -430,8 +430,8 @@ half a moment	1		稍等
 half a tick	4		片刻,一瞬间,霎那间,一会儿;立即,马上
 half an hour	1	hɑ:f æn ˈauə	半小时
 half back	1		足球中卫
-half baked	5		半熟的,没有经验的
-half binding	4	hɑ:f ˈbaɪndɪŋ	半革装订（一种书籍装帧法, 仅书脊及四隅用皮）; 半精装
+half baked	3		半熟的,没有经验的
+half binding	2	hɑ:f ˈbaɪndɪŋ	半革装订（一种书籍装帧法, 仅书脊及四隅用皮）; 半精装
 half blood	1	hɑ:f blʌd	同父异母或同母异父的关系
 half board	1	hɑ:f bɔ:d	半膳; 贴风行驶
 half boot	3	hɑ:f bu:t	n. 半长统靴
@@ -477,7 +477,7 @@ half-court	10	'hɑ:fkɔ:t	n. (球场的)半场
 half-crown	10	ˈhæfˈkraʊn, ˈhɑ:f-	n. 二先令六便士
 half-cut	10	'hɑ:fk'ʌt	adj. 喝得相当多的
 half-day	7	'hɑ:fd'eɪ	n. 半日制; 半天
-half-days	10	hɑ:f deɪz	n. 半日制( half-day的复数形式 )
+half-days	7	hɑ:f deɪz	n. 半日制( half-day的复数形式 )	n. 半日制; 半天
 half-dead	10	hɑ:f ded	半死不活
 half-dollar	10	'hɑ:fd'ɒlər	n. 半美元银币
 half-done	10	'hɑ:fd'ʌn	adj. 半完成的，半熟的
@@ -548,12 +548,12 @@ halfnelson	10	'hɑ:fnelsәn	(摔跤中的)扼颈
 halford	8		n. (Halford)人名；(英、德)哈尔福德
 halfpace	10	'hɑ:peɪs	半层休息板; 梯台
 halfpence	10	'heipәns	半便士之值
-halfpennies	10	ˈheipəniz	n. 半便士铜币, 半便士之值( halfpenny的复数形式 )
+halfpennies	8	ˈheipəniz	n. 半便士铜币, 半便士之值( halfpenny的复数形式 )
 halfpenny	8	'heipәni	n. 半便士硬币, 半便士价值
 halfpennyworth	10	'heipәniwә:θ	n. 仅值半便士的东西, 无价值之物
 halftime	5		n. 中场休息
 halftone	8	'hɑ:ftәun	n. 网板, 中间色, 半音
-halftones	10	'hɑ:ftəun	n. 半音；中间色；网板
+halftones	8	'hɑ:ftəun	n. 半音；中间色；网板
 halfvolley	10	,hɑ:f'vɔli	v. (网球、足球、板球等运动中)一落地弹起即击(或踢)(球)
 halfway	4	'hɑ:f'wei	a. 中途的, 不彻底的, 部分的	adv. 半路地, 在中途, 在半途
 halfway house	4	ˈhæfˈweɪ haus	n. 两地间中途歇脚的小客栈, 路程之中途地点
@@ -598,34 +598,34 @@ halliard	10	'hæljәd	n. 升降索(帆,旗等升降之用)
 halliday	7		n. 哈利迪（姓氏）
 hallie	10	'hæli	n. 哈利；哈莉（人名）
 hallimondite	10	,hæli'mɔn,dait	砷铀铅矿
-halling	7	'hæliŋ	n. 哈林舞(一种三拍子的挪威民间舞蹈), 哈林舞曲
+halling	1	'hæliŋ	n. 哈林舞(一种三拍子的挪威民间舞蹈), 哈林舞曲
 halliwell	9		哈利韦尔（苏格兰人姓氏）
 hallman	10	'hɔ:lmæn	门侍
 hallmark	5	'hɑ:lmɑ:k	n. 纯度检验证明, 品质证明	vt. 加盖纯度检验证明
-hallmarks	10	ˈhɔ:lˌmɑ:ks	n. （金银制品上的）纯度印记( hallmark的复数形式 ); 特点; 特征; 标志	v. 给（金、银）打上纯度印记( hallmark的第三人称单数 )
+hallmarks	5	ˈhɔ:lˌmɑ:ks	n. （金银制品上的）纯度印记( hallmark的复数形式 ); 特点; 特征; 标志	v. 给（金、银）打上纯度印记( hallmark的第三人称单数 )
 hallo	8	hә'lәu	interj. 嘿, 喂, 哈罗
 halloa	10	hә'lәu	n. 喂, 啊呀	v. 喊叫
 halloing	10	həˈləuɪŋ	v. 喂, 哈罗( hallo的现在分词 )
 halloo	9	hә'lu:	interj. 嘿, 嗬	v. 高呼, 高声喊叫
 hallooed	10	həˈlu:d	v. 高呼, 喊叫着追赶, 高声招呼喊叫( halloo的过去式和过去分词 )
-hallooing	10	həˈlu:ɪŋ	v. 高呼, 喊叫着追赶, 高声招呼喊叫( halloo的现在分词 )
-halloos	10	həˈlu:z	n. 狩猎时招呼猎犬的喊声( halloo的名词复数 )
+hallooing	9	həˈlu:ɪŋ	v. 高呼, 喊叫着追赶, 高声招呼喊叫( halloo的现在分词 )
+halloos	9	həˈlu:z	n. 狩猎时招呼猎犬的喊声( halloo的名词复数 )
 halloran	9		n. (Halloran)人名；(英)哈洛伦
 hallow	9	'hælәu	vt. 使...神圣, 视为神圣	n. 圣徒
 hallowed	7	'hælәuid	a. 神圣化的, 神圣的
 halloween	4	.hælәu'i:n	n. (基督教)万圣节前夕
-hallowing	10	'hæləʊ	vt. 使...神圣；把…视为神圣	n. 圣徒
+hallowing	9	'hæləʊ	vt. 使...神圣；把…视为神圣	n. 圣徒
 halloysite	10	hә'lɔi,sait	多水高岭石, 叙永石, [地质](准)埃洛石
 hallstand	10	'hɔ:lstænd	n. 衣帽架
 hallstands	10	'hɔ:lstænd	n. 衣帽架（等于hat tree）
 halluces	10	'hæljjsi:z	n. (人)大拇趾, (鸟)后趾
 hallucinant	10	hә'lu:sinәnt	n. 引起幻觉的事物
 hallucinate	7	hә'lu:sineit	vt. 使产生幻觉
-hallucinated	9	həˈlu:sineitid	v. 使产生幻觉( hallucinate的过去式和过去分词 )
-hallucinates	10	həˈlu:sineits	v. 使产生幻觉( hallucinate的第三人称单数 )
-hallucinating	10	həˈlu:sineitɪŋ	v. 使产生幻觉( hallucinate的现在分词 )
+hallucinated	7	həˈlu:sineitid	v. 使产生幻觉( hallucinate的过去式和过去分词 )
+hallucinates	7	həˈlu:sineits	v. 使产生幻觉( hallucinate的第三人称单数 )
+hallucinating	7	həˈlu:sineitɪŋ	v. 使产生幻觉( hallucinate的现在分词 )
 hallucination	6	hә.lu:si'neiʃәn	n. 幻觉, 幻想	[医] 幻觉
-hallucinations	10	həˌlu:səˈneɪʃənz	n. 幻觉（因患病或吸毒而产生）( hallucination的复数形式 )
+hallucinations	6	həˌlu:səˈneɪʃənz	n. 幻觉（因患病或吸毒而产生）( hallucination的复数形式 )
 hallucinator	10	hə'lu:sineitə	n. hallucinate的变形；有幻觉感的人；幻觉者
 hallucinatory	8	hәlu:'sineitәri	a. 幻觉的, 引起幻觉的
 hallucinogen	8	hә'lu:sinәdʒin	n. 迷幻剂	[化] 致幻剂
@@ -633,7 +633,7 @@ hallucinogenic	8		[医] 引起幻觉的
 hallucinosis	10	hәlu:sә'nәusis	n. 幻觉病, 幻觉性精神病
 hallux	10	'hælәks	n. (鸟)后趾, (人)大拇趾
 hallway	3	'hɔ:lwei	n. 门厅；玄关；走廊
-hallways	10	ˈhɔ:lˌweɪz	n. 走廊, 过道, 门厅( hallway的复数形式 )
+hallways	3	ˈhɔ:lˌweɪz	n. 走廊, 过道, 门厅( hallway的复数形式 )
 halm	10	hɑ:m	n. 茎, 稻草
 halma	10	'hælmә	n. 跳棋
 halmas	10	'hælmə	n. 哈尔马棋（一种跳棋）	n. (Halma)人名；(芬、捷)哈尔马
@@ -645,17 +645,17 @@ halobiont	10	,hælәj'baiɔnt	n. 适盐生物, 喜盐生物
 halobiotic	10	,hælәjbai'ɔtik	a. 生长于海滨等盐质环境的
 halochromy	10	,hælәu'krәumi	加酸显色现象
 halocline	10	'hælәklain	n. (海洋的)盐(度)跃层
-haloed	9	ˈheɪləʊd	v. （图画中圣人头上的）光环, 灵光( halo的过去式和过去分词 )
+haloed	5	ˈheɪləʊd	v. （图画中圣人头上的）光环, 灵光( halo的过去式和过去分词 )
 haloeremion	10	,hælәui'ri:miәn	盐生荒漠, 盐漠
-haloes	10	ˈheɪləʊz	n. （图画中圣人头上的）光环, 灵光( halo的复数形式 )
+haloes	5	ˈheɪləʊz	n. （图画中圣人头上的）光环, 灵光( halo的复数形式 )
 halogen	7	'hælәdʒin	n. 卤素	[化] 卤素
 halogenated	10	ˈhælədʒəneitid	v. 卤化( halogenate的过去式和过去分词 )
 halogenohydrin	10	,hælәudʒәnә'haidrin	卤醇
 halogenosulfanes	10	,hәlәudʒәnә'sʌlfeinz	卤代硫烷
 halogenous	10	hә'lәu^әnәs	含卤的
-halogens	10	'hælədʒənz	卤族
+halogens	7	'hælədʒənz	卤族
 haloid	10	'hælɒid	a. 卤素的	n. 卤素盐, 卤素衍生物
-haloing	10	ˈheɪləʊɪŋ	v. （图画中圣人头上的）光环, 灵光( halo的现在分词 )
+haloing	5	ˈheɪləʊɪŋ	v. （图画中圣人头上的）光环, 灵光( halo的现在分词 )
 halomethylation	10	,hælәumeθi'leiʃәn	卤甲基化作用
 halomicin	10	hælәu'maisin	卤霉素
 halomorphic	10	,hælә'mɔ:fik	a. (土壤)盐成的
@@ -668,7 +668,7 @@ halophyte	10	'hælәfait	n. 盐土植物
 halophytic	10	,hælә'faitik	含盐基质上生的
 haloplankton	10	,hælә'plæŋktәn	n. 生长在盐质环境的浮游生物, 海洋浮游生物
 halopolymer	10	,hælә'pɔlimә	卤代聚合物
-halos	10	ˈheɪləʊz	n. （图画中圣人头上的）光环, 灵光( halo的名词复数 )	v. （图画中圣人头上的）光环, 灵光( halo的第三人称单数 )
+halos	5	ˈheɪləʊz	n. （图画中圣人头上的）光环, 灵光( halo的名词复数 )	v. （图画中圣人头上的）光环, 灵光( halo的第三人称单数 )
 halosere	10	'hælә,siә	盐生[海洋]演替系列
 halostachine	10	,hælәu'stækin	盐穗草碱
 halosteresis	10	hә,lɔstә'ri:sis	骨质软化
@@ -678,27 +678,27 @@ halsbury	8		n. (Halsbury)人名；(英)霍尔斯伯里
 halsey	9		n. (Halsey)人名；(英)哈尔西
 halstead	8		霍尔斯特德
 halt	4	hɒ:lt	n. 停止, 立定, 休息	vt. 使停止, 使立定	vi. 立定, 停止, 蹒跚, 踌躇, 有缺点	[计] 停止
-halted	10	hɔ:ltid	v. （使）停下来( halt的过去式和过去分词 )
+halted	4	hɔ:ltid	v. （使）停下来( halt的过去式和过去分词 )
 halter	7	'hɒ:ltә	n. 缰绳, 笼头	[法] 绞刑, 绞索
 halterbreak	10	'hɔ:ltәbreik	v. 使小马带惯笼头
 haltere	10	'hɔ:ltiә(r),'hæl-	n. 缰绳, （马）笼头
-haltered	10	ˈhɔ:ltəd	v. （马的）笼头, 缰绳( halter的过去式和过去分词 ); （女用的在颈和背后系带的）袒肩露背上装
+haltered	7	ˈhɔ:ltəd	v. （马的）笼头, 缰绳( halter的过去式和过去分词 ); （女用的在颈和背后系带的）袒肩露背上装
 halteres	10	ˈhɔ:ltəz	n. （马的）笼头, 缰绳( halter的名词复数 ); （女用的在颈和背后系带的）袒肩露背上装
 haltering	10	ˈhɔ:ltərɪŋ	v. （马的）笼头, 缰绳( halter的现在分词 ); （女用的在颈和背后系带的）袒肩露背上装
-halters	10	ˈhɔ:ltəz	n. （马的）笼头, 缰绳( halter的复数形式 ); （女用的在颈和背后系带的）袒肩露背上装	v. （马的）笼头, 缰绳( halter的第三人称单数 ); （女用的在颈和背后系带的）袒肩露背上装
-halting	7	'hɒ:ltiŋ	a. 跛的, 蹒跚的, 犹豫的
+halters	7	ˈhɔ:ltəz	n. （马的）笼头, 缰绳( halter的复数形式 ); （女用的在颈和背后系带的）袒肩露背上装	v. （马的）笼头, 缰绳( halter的第三人称单数 ); （女用的在颈和背后系带的）袒肩露背上装
+halting	4	'hɒ:ltiŋ	a. 跛的, 蹒跚的, 犹豫的
 haltingly	8	'hɔ:ltiŋli	adv. 迟疑不决地；犹豫地
 halton	8		n. (Halton)人名；(英)霍尔顿
-halts	10	hɔ:lts	v. （使）停下来( halt的第三人称单数 )
+halts	4	hɔ:lts	v. （使）停下来( halt的第三人称单数 )	n. 停止, 立定, 休息	vt. 使停止, 使立定	vi. 立定, 停止, 蹒跚, 踌躇, 有缺点
 halurgite	10	'hælju,^ait	哈卤石, 五水硼镁矿
 halutz	10	hɑ:'lu:ts	<希伯来>n.(前往巴勒斯坦或以色列的)犹太拓荒者
 halva	10	'hɑ:və	n. 哈尔瓦（糕）
 halvah	10	'hɑ:vɑ:	n. 土耳其的碎芝麻蜂蜜糖
 halvans	10	'hælvәns	杂质多的矿石
 halve	5	hɑ:v	vt. 二等分, 对半分享, 把...减半
-halved	8	hævd	v. 把…分成两半( halve的过去式和过去分词 ); 把…减半; 对分; 平摊
-halves	10	hɑ:vz	pl. 半, 一半, (球赛的)半场, (英)半学年, 学期, (美)(非正式)(足球)中卫
-halving	8	'hɑ:viŋ	对分, 二等分, 减半, [航空、 航海]等分
+halved	5	hævd	v. 把…分成两半( halve的过去式和过去分词 ); 把…减半; 对分; 平摊
+halves	1	hɑ:vz	pl. 半, 一半, (球赛的)半场, (英)半学年, 学期, (美)(非正式)(足球)中卫
+halving	5	'hɑ:viŋ	对分, 二等分, 减半, [航空、 航海]等分
 halyard	9	'hɒljәd	n. 吊索, 升降索
 ham	4	hæm	n. 火腿, 后腿, 笨拙演员	a. 过火的, 做作的	v. 演得过火
 ham it up	4	hæm it ʌp	<俚>表演不佳, 演得过火
@@ -729,7 +729,7 @@ hambro	8		n. (Hambro)人名；(英、挪)汉布罗
 hamburg	5	'hæmbә:^	n. 汉堡（德国城市）
 hamburger	5	'hæmbә:gә	n. 汉堡(德国港口), 肉饼, 汉堡包, 纯精牛肉, 汉堡牛排
 hamburger steak	5		n. 碎牛肉, 牛肉饼, 汉堡包, 汉堡牛排, 夹牛肉饼的面包片
-hamburgers	10	'hæmbɜ:ɡəz	n. 汉堡包( hamburger的复数形式 )
+hamburgers	5	'hæmbɜ:ɡəz	n. 汉堡包( hamburger的复数形式 )	n. 汉堡(德国港口), 肉饼, 汉堡包, 纯精牛肉, 汉堡牛排
 hamdan	9		哈姆丹（苏丹城市, 东经 28º40' 北纬 12º30'）
 hame	10	heim	n. 颈轭(驾车时附加在马颈上)
 hamel	9	'hæmәl	n. <南非>阉羊
@@ -748,7 +748,7 @@ hamipneustic	10	,hæmi'nju:stik	半气门式呼吸的
 hamish	7		哈米什（人名）
 hamlet	5	'hæmlit	n. 小村, 部落
 hamleted	10	'hæmlɪt	n. 《哈姆雷特》(莎士比亚四大悲剧之一)；哈姆雷特(同名悲剧中的主人公丹麦王子)
-hamlets	10	ˈhæmlɪts	n. 小村庄( hamlet的复数形式 )
+hamlets	5	ˈhæmlɪts	n. 小村庄( hamlet的复数形式 )	n. 小村, 部落
 hamley	9		n. (Hamley)人名；(英)哈姆利
 hamlin	9	'hæmlin	n. 哈姆林（姓氏）；哈姆林（英国传感器制造公司）
 hamlyn	8		n. (Hamlyn)人名；(英)哈姆林
@@ -767,33 +767,33 @@ hammer-beam	10	'hæmərb'i:m	木拱脚悬臂托梁
 hammer-lock	10	ˈhæmə lɔk	n. 锁臂，将对方手臂反扭到背后
 hammerblow	10	'hæmәblәu	n. 锤打
 hammercloth	10	'hæmәklɔθ	n. 马车车夫座上的布篷
-hammered	8	'hæmәd	a. 锤成的；铸打成的
+hammered	4	'hæmәd	a. 锤成的；铸打成的
 hammerer	10	'hæmərər	锻工
 hammerhead	8	'hæmәhed	n. 锤头, 笨人
-hammering	7	'hæmәriŋ	n. 锤打；锤击；抨击
+hammering	4	'hæmәriŋ	n. 锤打；锤击；抨击
 hammerkop	10	'hæməkəp	n. 【鸟类】 = hammerhead [亦作hamerkop]
 hammerless	10	'hæmәlis	a. 无锤的
 hammerlock	9	ˈhæməlɒk	n. （摔跤）将对方手臂扭到背后
 hammermen	10	'hæməmən	n. 锻工；铁腕人物
 hammermill	9	'hæmərmɪl	锤磨机
-hammers	10	ˈhæməz	n. 锤( hammer的名词复数 ); 链球; （拍卖时用的）木槌; 音槌	v. 锤打( hammer的第三人称单数 ); 反复敲打, 连续击打（尤指发出大声）; 击败; 猛踢
+hammers	4	ˈhæməz	n. 锤( hammer的名词复数 ); 链球; （拍卖时用的）木槌; 音槌	v. 锤打( hammer的第三人称单数 ); 反复敲打, 连续击打（尤指发出大声）; 击败; 猛踢
 hammersmith	6	'hæmәsmiθ	n. 锻工
 hammerstein	9		哈默斯坦(男子名)
 hammerstone	10	'hæməztəʊn	石锤
 hammertoe	10	'hæmәtәu	n. 槌状脚趾
 hammett	9		哈米特
-hamming	10	'hæmiŋ	v. 过火地表演；拙劣做作地表演（ham的ing形式）
+hamming	4	'hæmiŋ	v. 过火地表演；拙劣做作地表演（ham的ing形式）
 hammock	6	'hæmәk	n. 吊床	[医] 吊床, 吊带
-hammocks	10	ˈhæməks	n. 吊床( hammock的复数形式 )
+hammocks	6	ˈhæməks	n. 吊床( hammock的复数形式 )	n. 吊床	[医] 吊床, 吊带
 hammond	5	'hæmәnd	n. 哈蒙德（美国城市）
 hammy	9	'hæmi	a. 有火腿香味的, (非正式)表演过火的
 hamnett	8		n. (Hamnett)人名；(英)哈姆内特
 hamous	10	'hæməs	a. 具钩的
 hampden	8	'hæmpdәn	汉普登(姓氏)
 hamper	5	'hæpә	n. 食篮, 阻碍物, 食盒	vt. 阻碍, 使困累, 妨碍, 牵制
-hampered	9	ˈhæmpəd	v. 妨碍, 束缚, 限制( hamper的过去式和过去分词 )
-hampering	10	ˈhæmpərɪŋ	v. 妨碍, 束缚, 限制( hamper的现在分词 )
-hampers	10	ˈhæmpəz	v. 妨碍, 束缚, 限制( hamper的第三人称单数 )
+hampered	5	ˈhæmpəd	v. 妨碍, 束缚, 限制( hamper的过去式和过去分词 )
+hampering	5	ˈhæmpərɪŋ	v. 妨碍, 束缚, 限制( hamper的现在分词 )
+hampers	5	ˈhæmpəz	v. 妨碍, 束缚, 限制( hamper的第三人称单数 )
 hampshire	4	'hæmpʃiә	n. 汉普郡（英国南部之一郡）
 hampshire down	4		汉普夏种羊
 hampson	8		n. (Hampson)人名；(英)汉普森
@@ -801,10 +801,10 @@ hampstead	5		汉普斯特德（英国）
 hampton	6	'hæmptәn	n. 汉普顿（姓氏）
 hamshackle	10	'hæmʃækl	vt. 将头和前足绑在一起, 束缚
 hamster	7	'hæmstә	n. 仓鼠	[医] 仓鼠
-hamsters	10	'hæmstəz	n. <动>仓鼠( hamster的复数形式 )
+hamsters	7	'hæmstəz	n. <动>仓鼠( hamster的复数形式 )	n. 仓鼠	[医] 仓鼠
 hamstring	6	'hæmstriŋ	n. 后腿腱	vt. 切断腿腱使成跛腿, 使瘫痪
-hamstringing	10	ˈhæmstriŋɪŋ	v. 使无能为力, 使不起作用, 削弱…的活动能力( hamstring的现在分词 )
-hamstrings	10	'hæmstrɪŋz	v. 使无能为力, 使不起作用, 削弱…的活动能力( hamstring的第三人称单数 )
+hamstringing	6	ˈhæmstriŋɪŋ	v. 使无能为力, 使不起作用, 削弱…的活动能力( hamstring的现在分词 )
+hamstrings	6	'hæmstrɪŋz	v. 使无能为力, 使不起作用, 削弱…的活动能力( hamstring的第三人称单数 )
 hamstrung	9		hamstring的过去式和过去分词
 hamulate	10	'hæmjuleit	a. 弯曲的, 顶端弯折的
 hamule	10	hæm'ju:l	翅钩
@@ -890,35 +890,35 @@ hand-stand	10	'hæn(d)stænd	n. 手倒立
 hand-tool	10	'hænd'tu:l	vt. 用工具加工
 hand-wringer	10	'hænd,rɪŋə	n. 手摇搓衣机
 handbag	5	'hændbæg	n. 手提包
-handbags	10	ˈhændbæɡz	n. （女用）手提包, 手提袋( handbag的复数形式 )
+handbags	5	ˈhændbæɡz	n. （女用）手提包, 手提袋( handbag的复数形式 )
 handball	8	'hændbɒ:l	n. 墙手球, 墙手球运动
 handbarrow	10	'hændbærәj	n. 手推小车
 handbasket	8		= go to the dogs at dog n.
 handbell	9	'hændbel	n. 手摇铃
 handbill	8	'hændbil	n. 传单, 招贴
-handbills	10	'hændbɪlz	n. 传单( handbill的复数形式 )
+handbills	8	'hændbɪlz	n. 传单( handbill的复数形式 )	n. 传单, 招贴
 handblown	10	'hænd'blәjn	a. (玻璃器皿)人工吹制的
 handbook	5	'hænd,buk	n. 手册	[计] 手册
 handbooking	10	'hænd,bukiŋ	[美](赛马)打赌
-handbooks	10	ˈhændbuks	n. 手册, 便览( handbook的复数形式 )
+handbooks	5	ˈhændbuks	n. 手册, 便览( handbook的复数形式 )
 handbound	10	'hænd,baund	a. 用手装订的
 handbrake	8		n. 手煞车
 handbreadth	10	'hændbredθ	n. 一手宽
 handcar	10	'hændkɑ:	n. 手泵式四轮车
 handcart	8	'hændkɑ:t	n. 手推车
-handcarts	10	ˈhændkɑ:ts	n. 手车, 手推车( handcart的复数形式 )
+handcarts	8	ˈhændkɑ:ts	n. 手车, 手推车( handcart的复数形式 )
 handclap	10	'hændklæp	n. 拍手
 handclasp	9	'hændklæsp	n. 握手
 handcraft	8	'hændkrɑ:ft	vt. 用手工造
 handcrafted	7	ˈhændkrɑ:ftɪd	v. 手工, 手艺( handcraft的过去式和过去分词 )
-handcrafting	10	ˈhændkrɑ:ftɪŋ	v. 手工, 手艺( handcraft的现在分词 )
-handcrafts	10	ˈhændkrɑ:fts	n. 手工, 手艺( handcraft的名词复数 )
+handcrafting	8	ˈhændkrɑ:ftɪŋ	v. 手工, 手艺( handcraft的现在分词 )
+handcrafts	8	ˈhændkrɑ:fts	n. 手工, 手艺( handcraft的名词复数 )
 handcuff	6	'hændkʌf	vt. 给...戴上手铐	n. 手铐
-handcuffed	8	ˈhændˌkʌft	v. 给…戴上手铐( handcuff的过去式和过去分词 ); 束缚…的手脚, 限制
-handcuffing	10	ˈhændˌkʌfɪŋ	v. 给…戴上手铐( handcuff的现在分词 ); 束缚…的手脚, 限制
-handcuffs	10	'hændkʌfs	n. 手铐	[法] 手铐
+handcuffed	6	ˈhændˌkʌft	v. 给…戴上手铐( handcuff的过去式和过去分词 ); 束缚…的手脚, 限制
+handcuffing	6	ˈhændˌkʌfɪŋ	v. 给…戴上手铐( handcuff的现在分词 ); 束缚…的手脚, 限制
+handcuffs	6	'hændkʌfs	n. 手铐	[法] 手铐
 hande	10	'hænd	abbr. hydrofoil analysis and design 水翼艇分析和设计
-handed	10	'hændid	a. 有手的, 用手的
+handed	1	'hændid	a. 有手的, 用手的
 handedness	8	'hændidnis	[医] 左利或右利(偏于用一侧手工作)
 handel	7	'hændl	n. 汉德尔（生于德国的英国作曲家）
 hander	8		n. [机械]支持器；夹头
@@ -927,20 +927,20 @@ handfasted	10	'hændfɑːst	n. 婚约；抓牢
 handfasting	10	'hænd,fɑ:stiŋ;-,fæ-	n. <古>婚约, 抓牢
 handfree	10	ˊhændfriː	n. 电话机上的免提键
 handful	3	'hændful	n. 少数, 一把, 棘手事
-handfuls	10	ˈhændfulz	n. 一把（的量）( handful的复数形式 ); 用手抓起的数量; 少数人（或事物）; 难以控制的人（或动物）
+handfuls	3	ˈhændfulz	n. 一把（的量）( handful的复数形式 ); 用手抓起的数量; 少数人（或事物）; 难以控制的人（或动物）
 handgrip	8	'hændgrip	n. 握, 抓, 手把, 柄
 handguard	10	'hænd^ɑ:d	n. (剑、匕首等的)护手盘
 handgun	5	'hændɡʌn	n. 手枪
-handguns	10	ˈhændˌgʌnz	n. 手枪( handgun的复数形式 )
+handguns	5	ˈhændˌgʌnz	n. 手枪( handgun的复数形式 )	n. 手枪
 handheld	8	hændheld	a. 掌上型；手持型
 handhold	7	'hændhәuld	n. 掌握, 握住, 把柄, 线索
 handicap	4	'hændikæp	n. 障碍, 困难, 不利条件	vt. 加障碍于, 妨碍
 handicapped	4	'hændikæpt	a. 残疾的	[法] 有生理缺陷的, 残废的
 handicapper	8	'hændi,kæpә(r)	n. 主管 handicap 的裁判人员
-handicapping	8	ˈhændikæpɪŋ	[体]机会均等化比赛法
-handicaps	10	ˈhændikæps	v. 妨碍, 使不利( handicap的第三人称单数 ); 使（某人）行动和生活不正常
+handicapping	4	ˈhændikæpɪŋ	[体]机会均等化比赛法
+handicaps	4	ˈhændikæps	v. 妨碍, 使不利( handicap的第三人称单数 ); 使（某人）行动和生活不正常
 handicraft	7	'hændikræft	n. 手工艺, 手艺	[经] 手工业, 手工
-handicrafts	10	'handi:ˌkræfts	n. 手工艺( handicraft的复数形式 ); 手工艺品; 手工业者; 手工艺人
+handicrafts	7	'handi:ˌkræfts	n. 手工艺( handicraft的复数形式 ); 手工艺品; 手工业者; 手工艺人
 handicraftsman	10	'hændikræftsmәn	n. 手艺工匠, 巧手
 handicuff	10	'hændikʌf	n. 扭打
 handie-talkie	10	'hændi,tɔ:ki	n. 手提式步话机	[电] 手提对讲机
@@ -959,12 +959,12 @@ handle without glove	3		严厉对待,大刀阔斧地处理
 handleability	10	,hændlә'biliti	n. 可操纵性
 handleable	10	'hændləbl	a. 可操作的
 handlebar	6	'hændlbɑ:	n. 手把, 八字胡
-handlebars	10	'hændlbɑ:z	n. （自行车等的）把手; 手把, 八字胡( handlebar的复数形式 )
+handlebars	6	'hændlbɑ:z	n. （自行车等的）把手; 手把, 八字胡( handlebar的复数形式 )
 handler	5	'hændlә	n. 处理者, 操作者, 拳击教练	[经] 管理者
 handless	10	'hændlis	a. 无手的, 手笨拙的
 handley	8		n. (Handley)人名；(英)汉德利
 handline	10	'hændlain	n. 无杆钓丝
-handling	4	'hændliŋ	n. 处理	a. 操作的
+handling	2	'hændliŋ	n. 处理	a. 操作的
 handlist	10	'hændlist	n. (书、报等的)简明参考目录
 handload	10	hænd'ləʊd	用手装填弹药
 handloader	10	'hænd'lәjdә(r)	n. 自己装子弹的猎人
@@ -972,14 +972,14 @@ handloom	10	'hændlu:m	n. 手摇纺织机
 handmade	5	'hændmeid	a. 手工的, 手制的
 handmaid	9	'hændmeid	n. 侍女, 女仆
 handmaiden	8	'hændmeid(ә)n	n. 侍女, 女仆
-handmaidens	10	ˈhændmeid(ə)nz	n. 侍女, 女仆( handmaiden的复数形式 )
+handmaidens	8	ˈhændmeid(ə)nz	n. 侍女, 女仆( handmaiden的复数形式 )
 handoff	8	'hændɔf	n. [美橄]手递手传球
 handout	6	'hændaut	n. 施舍物, 救济品, 分发的印刷品资料, 广告物品
-handouts	10	'hændˌɑʊts	n. 救济品( handout的复数形式 ); 施舍物; 印刷品; 讲义
+handouts	6	'hændˌɑʊts	n. 救济品( handout的复数形式 ); 施舍物; 印刷品; 讲义
 handover	7	'hændәuvә	[计] 转移, 转换
 handphone	10	ˈhændfəʊn	n. 手机; 移动电话
 handpick	7	'hændpik	vt. 精选, 用手采摘
-handpicked	10	'hænd'pikt	a. 用手采摘的, 精选的, 非公正选出的
+handpicked	7	'hænd'pikt	a. 用手采摘的, 精选的, 非公正选出的
 handpicking	10	ˈhændˈpɪkɪŋ	v. 用手采摘( handpick的现在分词 ); 仔细挑选; 精选; 亲自挑选
 handpiece	9		[医] 机头
 handplay	10	'hændplei	n. 互殴, 扭打	[法] 互殴, 殴打
@@ -987,7 +987,7 @@ handpress	10	'hændpres	n. 手动操作印刷机
 handprint	8	'hændprint	n. 手印
 handpump	10	hænd'pʌmp	手压泵
 handrail	7	'hændreil	n. 栏杆, 扶手
-handrails	10	ˈhændreilz	n. 栏杆, 扶手( handrail的复数形式 )
+handrails	7	ˈhændreilz	n. 栏杆, 扶手( handrail的复数形式 )
 handraulic	10	hænd'rɔ:lik	a. 手动的,手力的
 hands-down	10	'hændz'dajn	a. 唾手可得的, 无疑的
 hands-on	7		[计] 动手上机, 实际训练
@@ -997,25 +997,25 @@ handseled	10	'hænsəl	n. 贺礼；彩金	vt. 给…送贺礼
 handseling	10	'hænsəl	n. 贺礼；彩金	vt. 给…送贺礼
 handselling	10	ˈhænsəlɪŋ	v. 贺礼, 彩金( handsel的现在分词 )
 handset	7	'hændset	n. 电话听筒
-handsets	10	ˈhændsets	n. 电话听筒( handset的复数形式 ); 手机; 手持机; （电视等的）遥控器
+handsets	7	ˈhændsets	n. 电话听筒( handset的复数形式 ); 手机; 手持机; （电视等的）遥控器
 handsew	10	'hænd'sәj	vt.用手缝
 handsewn	10	hænd'səʊn	手工缝制的
 handsfree	10	'hændzfri:	adj. 无需用手的，不用手的，(电话)免提的[亦作handfree]
 handshake	5	'hændʃeik	n. 握手
-handshakes	10	ˈhændˌʃeɪks	n. 握手( handshake的复数形式 ); （大笔的）退职金, 解雇费
+handshakes	5	ˈhændˌʃeɪks	n. 握手( handshake的复数形式 ); （大笔的）退职金, 解雇费
 handshaking	8		[计] 信号交换, 握手信号, 信息交换
 handsome	3	'hænsәm	a. 英俊的, 大方的, 慷慨的, 相当可观的, 美观的, 灵敏的
 handsome contribution	3		可观的捐款;慷慨捐献
 handsome treatment	3		优待,款待
 handsomely	6	'hænsәmli	adv. 漂亮地, 整齐地, 当心地, 慢慢地, 优厚地, 慷慨地, 美观地
 handsomeness	9	'hænsəmnəs	n. 英俊, 漂亮
-handsomer	10	'hæns(ə)m	a. (体形、体态)漂亮的, 好看的, 眉清目秀的；(男子)英俊的, 美丽的；(女子)端庄健美的	adv. [方言]= handsomely
-handsomest	10	'hæns(ə)m	a. (体形、体态)漂亮的, 好看的, 眉清目秀的；(男子)英俊的, 美丽的；(女子)端庄健美的	adv. [方言]= handsomely
+handsomer	3	'hæns(ə)m	a. (体形、体态)漂亮的, 好看的, 眉清目秀的；(男子)英俊的, 美丽的；(女子)端庄健美的	adv. [方言]= handsomely
+handsomest	3	'hæns(ə)m	a. (体形、体态)漂亮的, 好看的, 眉清目秀的；(男子)英俊的, 美丽的；(女子)端庄健美的	adv. [方言]= handsomely
 handspike	10	'hændspaik	n. 手杆, 推杆
 handspring	8	'hændspriŋ	n. 手翻, 前手翻腾越
 handstaff	10	'hændstɑ:f;-stæf	n. 连枷柄
 handstand	8	'hændstænd	n. 手倒立
-handstands	10	ˈhændˌstændz	n. 倒立( handstand的复数形式 )
+handstands	8	ˈhændˌstændz	n. 倒立( handstand的复数形式 )	n. 手倒立
 handstitch	10	'hændstitʃ	vt. 手工缝制
 handstitched	10	'hændstitʃ	vt. 手工缝制
 handstone	10	'hændstәun	鹅卵石, 用手操作的碾磨石
@@ -1035,7 +1035,7 @@ handwrought	10	'hænd'rɔ:t	a. 手工制成的
 handy	4	'hændi	a. 便利的, 敏捷的, 容易取得的	[化] 便于使用的; 易操作的
 handy-dandy	10	'hændi,dændi	n. 猜游戏
 handyman	7	'hændimæn	n. 杂务工, 手巧的人, 水手
-handymen	10	'hændɪmen	n. 受雇做杂事的人, 做零活的人( handyman的复数形式 )
+handymen	7	'hændɪmen	n. 受雇做杂事的人, 做零活的人( handyman的复数形式 )
 handyperson	10	'hændi,pə:sən	n. 手巧者
 hanefiyeh	10	,hɑ:ne'fi:je	n. (清真寺院子中供教徒在礼拜前用的)洗沐喷泉
 hanepoot	10	'hɑ:nә,pu:t	n. 非洲白葡萄, 非洲白葡萄酒
@@ -1072,25 +1072,25 @@ hang-glider	10	hæŋ ˈglaɪdə	n. 悬挂式滑翔机
 hang-out	10	hæŋ aut	n. 某人常去的地方
 hang-over	10	'hæŋ'əʊvər	释放延迟
 hang-up	7		n. 障碍, 烦恼, 大难题	[计] 意外停机
-hang-ups	10	'hæŋ'ʌps	n. <美><口>（精神或感情上的）烦恼( hang-up的复数形式 ); 焦虑; 困难; 问题
+hang-ups	7	'hæŋ'ʌps	n. <美><口>（精神或感情上的）烦恼( hang-up的复数形式 ); 焦虑; 困难; 问题
 hangar	6	'hæŋә	n. 棚厂, 飞机库
 hangarage	10	'hæŋәridʒ	n. 机库容量, 机库停放
-hangars	10	ˈhæŋəz	n. 飞机库( hangar的复数形式 )
+hangars	6	ˈhæŋəz	n. 飞机库( hangar的复数形式 )	n. 棚厂, 飞机库
 hangbird	10	'hæŋbә:d	n. 悬巢鸟
 hangdog	9	'hæŋdɒg	a. 鬼鬼祟祟的, 卑躬屈膝的, 低贱的	n. 卑微的人
-hanged	9		hang的过去式和过去分词
+hanged	1		hang的过去式和过去分词	n. 悬挂, 诀窍, 意义	vt. 悬挂, 附着, 装饰, 垂下, 踌躇, 绞死, 使悬而未决	vi. 悬着, 垂下, 被绞死, 悬而不决
 hanger	6	'hæŋә	n. 挂钩, 吊架, 衣架, 挂衣钩	[经] (挂在店内的)广告牌
-hangers	10	'hænɡəz	n. 衣架( hanger的复数形式 ); 挂耳
+hangers	6	'hænɡəz	n. 衣架( hanger的复数形式 ); 挂耳	n. 挂钩, 吊架, 衣架, 挂衣钩	[经] (挂在店内的)广告牌
 hangfire	10	'hæŋfaiә	n. (炸药)延时爆炸, 延时发火
-hanging	5	'hæŋiŋ	n. 绞死, 绞杀, 悬挂	[法] 绞刑, 绞死
+hanging	1	'hæŋiŋ	n. 绞死, 绞杀, 悬挂	[法] 绞刑, 绞死
 hangman	7	'hæŋmәn	n. 绞刑吏, 刽子手	[法] 执行绞刑者
 hangnail	8	'hæŋneil	n. (指甲旁的)倒拉刺
 hangnest	10	'hæŋnest	n. 悬巢, 悬巢鸟
 hangout	6		n. 常去的地方, 聚集处
-hangouts	10	ˈhæŋˌaʊts	n. （流氓）住所, 巢穴( hangout的复数形式 )
+hangouts	6	ˈhæŋˌaʊts	n. （流氓）住所, 巢穴( hangout的复数形式 )
 hangover	6	'hæŋәuvә	n. 宿醉, 残留物, 遗物	[电] 残存物
-hangovers	10	ˈhæŋˌəʊvəz	n. 宿醉（酒后醒来的头痛和不舒服）( hangover的复数形式 ); 遗留的感觉（或风俗、习惯等）
-hangs	10	hæŋz	v. 悬( hang的过去分词 ); （被）绞死; 贴; 逗留
+hangovers	6	ˈhæŋˌəʊvəz	n. 宿醉（酒后醒来的头痛和不舒服）( hangover的复数形式 ); 遗留的感觉（或风俗、习惯等）
+hangs	1	hæŋz	v. 悬( hang的过去分词 ); （被）绞死; 贴; 逗留
 hangtag	10	'hæŋtæg	n. 飘带式使用说明标签
 hangtime	10	'hæŋtaim	n. [美橄](悬空球的)悬空时间
 hangul	10	'hɑ:ŋɡul	n. 朝鲜语字母表书写符(含14个辅音和11个元音)
@@ -1100,16 +1100,16 @@ hangzhou	10	'hɑ:ŋ'dʒәj	n. 杭州
 hani	9		n. 哈尼族（中国少数民族之一）
 haniwa	10	'hɑ:ni'wɑ:	[单复同]<日>n.埴轮(日本古坟时代陪葬品)
 hank	6	hæŋk	n. 一束, 一圈	vt. 用帆眼圈(将帆)系牢
-hanker	7	'hæŋkә	vi. 渴望, 热切希望
-hankered	10	ˈhæŋkəd	v. 渴望( hanker的过去式和过去分词 ); 渴望得到, 渴求
-hankering	8	'hæŋkәriŋ	n. 渴望, 切望
+hanker	6	'hæŋkә	vi. 渴望, 热切希望
+hankered	6	ˈhæŋkəd	v. 渴望( hanker的过去式和过去分词 ); 渴望得到, 渴求
+hankering	6	'hæŋkәriŋ	n. 渴望, 切望
 hankeringly	10	'hæŋkərɪŋlɪ	adv. 渴望地
 hankerings	10	ˈhæŋkəriŋz	n. 渴望( hankering的复数形式 )
-hankers	10	ˈhæŋkəz	v. 渴望( hanker的第三人称单数 ); 渴望得到, 渴求
+hankers	6	ˈhæŋkəz	v. 渴望( hanker的第三人称单数 ); 渴望得到, 渴求
 hankie	9	'hæŋki	n. 手帕
-hankies	10	ˈhæŋkɪz	n. <口>手帕( hanky的复数形式 )
+hankies	7	ˈhæŋkɪz	n. <口>手帕( hanky的复数形式 )	n. 手帕
 hankin	8		n. (Hankin)人名；(英)汉金
-hanks	8		n. 把数（hank的复数形式）；纵帆前缘帆环
+hanks	6		n. 把数（hank的复数形式）；纵帆前缘帆环	n. 一束, 一圈	vt. 用帆眼圈(将帆)系牢
 hanky	7	'hæŋki	n. 手帕
 hanky-panky	10	'hæŋki'pæŋki	n. 愚弄, 欺诈, 捣鬼, 诡计
 hanley	7		n. (Hanley)人名；(德)汉莱；(英)汉利
@@ -1134,7 +1134,7 @@ hanseatic	9	.hænsә'ætik	a. 汉萨同盟的
 hansel	9	'hænsәl	n. 新年礼物, 贺礼
 hansen	8	'hænsәn	n. 汉森（姓氏）
 hansom	9	'hænsәm	汉瑟姆(姓氏)
-hansoms	10	ˈhænsəmz	n. 一马二轮的有盖双座小马车( hansom的复数形式 )
+hansoms	9	ˈhænsəmz	n. 一马二轮的有盖双座小马车( hansom的复数形式 )
 hanson	5		n. 韩氏兄弟合唱团（美国乐队组合）；汉森（姓氏）
 hant	10	hænt	n. 鬼；常到之处
 hantavirus	8		[医]汉坦病毒属
@@ -1193,7 +1193,7 @@ haplotype	9	'hæplәutaip	单模标本
 haplotypite	10	'hæplәuti,pait	钛赤铁矿
 haploxylic	10	,hæplәu'zailik	单维管束的
 haply	10	'hæpli	adv. 偶然地, 大致上, 或许
-happed	10	hæpt	v. 偶然发生( hap的过去式和过去分词 )
+happed	8	hæpt	v. 偶然发生( hap的过去式和过去分词 )	n. 偶然, 机会, 运气	vi. 偶然发生
 happen	1	'hæpәn	vi. 发生, 发生, 恰巧
 happen along	1		碰巧出现,正好到来
 happen in	1		偶然来到;发生在…
@@ -1204,17 +1204,17 @@ happen to be	1		碰巧是，恰巧是
 happen upon	1	ˈhæpən əˈpɔn	巧遇, 偶然发现
 happen what may	1		不论发生什么事,无论如何,不管怎样
 happenchance	10	'hæpәntʃɑ:ns	n. 偶然事件	[法] 偶然事件
-happening	4	'hæpәniŋ	n. 事件, 意外发生的事
-happens	10	ˈhæpənz	v. 发生( happen的第三人称单数 ); 碰巧; 产生结果; （向对方表示异议或不悦等）
+happening	1	'hæpәniŋ	n. 事件, 意外发生的事
+happens	1	ˈhæpənz	v. 发生( happen的第三人称单数 ); 碰巧; 产生结果; （向对方表示异议或不悦等）
 happenstance	7	'hæpәnstæns	n. 偶然事件
 happenstantial	10	,hæpәn'stænʃәl	a. <美>偶然的,偶然发生的[仿circumstantial]
 happi	10	'hæpɪ	n. （日常穿的）宽松外衣
 happify	10	'hæpifai	vt.<美>使高兴
 happily	3	'hæpili	adv. 幸福地, 快乐地, 幸好
 happiness	3	'hæpinis	n. 快乐, 幸运, 适当
-happing	10	hæpɪŋ	v. 偶然发生( hap的现在分词 )
+happing	8	hæpɪŋ	v. 偶然发生( hap的现在分词 )	n. 偶然, 机会, 运气	vi. 偶然发生
 happy	1	'hæpi	a. 快乐的, 幸福的, 愉快的, 恰当的
-happy ending	4		美丽结局（歌曲名）
+happy ending	1		美丽结局（歌曲名）
 happy event	1	ˈhæpi iˈvent	喜事（指子女出生）
 happy hour	1	ˈhæpi ˈauə	n. 快乐时间, 减价供应饮料等的时间
 happy medium	1		中庸之道
@@ -1222,12 +1222,12 @@ happy new year	1	ˈhæpi nju: jə:	新年快乐；新春快乐
 happy slap	4		随机掌掴路人并用手机录像的袭击行为
 happy talk	1		(话题轻松、方式随便的)新闻广播趣谈
 happy time	1		n. 欢乐时光
-haps	10	hæps	粗厚毛披巾
+haps	8	hæps	粗厚毛披巾
 hapsburg	8	'hæpsbә:^	n. 哈布斯堡王朝(欧洲最古老的王室家族)	a. 哈布斯堡王朝(或王室家族)的
 hapten	10	'hæpten	n. 半抗原, 不全抗原	[化] 半抗原
 haptic	8	'hæptik	a. 触觉的	[医] 触的, 触觉的
 haptical	10	'hæptikәl	a. 触觉的
-haptics	9	'hæptiks	[医] 触觉学
+haptics	8	'hæptiks	[医] 触觉学
 hapto	10	'hæptәu	络合点
 haptodysphoria	10	,hæptәu,dis'fәuriә	不愉快触觉
 haptogen	10	'hæptәdʒәn	凝膜
@@ -1245,23 +1245,23 @@ harald	8	'hɑ:ræld	n. 哈拉尔德（丹麦国王）
 haram	10	'heәrәm	n. (=harem)(伊斯兰教徒)女眷居住的内室,闺房, (伊斯兰教徒的)女眷,共配一雄的一群雌性动物
 harambee	10	hɑ:'rɑ:mbi:	<斯瓦希里>n.& int.哈兰比(齐心协力的意思)
 harangue	7	hә'ræŋ	n. 演讲, 热烈讨论, 长篇大论, 夸夸其谈	vt. 向...夸夸其谈地讲话
-harangued	10	həˈræŋd	v. 高谈阔论( harangue的过去式和过去分词 )
+harangued	7	həˈræŋd	v. 高谈阔论( harangue的过去式和过去分词 )
 haranguer	10	hə'ræŋ	n. (长篇)演讲, 慷慨激昂的演说；高谈阔论, 冗长的说教(或训话、文章等)	vt. 向…作长篇演讲；大声训斥:	vi. 高谈阔论；慷慨陈词
-harangues	10	həˈræŋz	n. 高谈阔论的长篇演讲( harangue的名词复数 )	v. 高谈阔论( harangue的第三人称单数 )
-haranguing	10	həˈræŋɪŋ	v. 高谈阔论( harangue的现在分词 )
+harangues	7	həˈræŋz	n. 高谈阔论的长篇演讲( harangue的名词复数 )	v. 高谈阔论( harangue的第三人称单数 )
+haranguing	7	həˈræŋɪŋ	v. 高谈阔论( harangue的现在分词 )	n. 演讲, 热烈讨论, 长篇大论, 夸夸其谈	vt. 向...夸夸其谈地讲话
 harappan	10	hə'ræpən	adj. (巴基斯坦古城)哈拉帕的; (青铜器时代)哈拉帕文化的
 harare	8	hә'rɑ:rei	哈拉雷[津巴布韦首都](旧称索尔兹伯里)
 harass	5	'hærәs	vt. 使困扰, 使烦恼, 折磨
-harassed	7	'hærәst. hә'ræst	a. 疲倦的；厌烦的
+harassed	5	'hærәst. hә'ræst	a. 疲倦的；厌烦的
 harasser	8		n. 骚扰者；袭扰者导弹车
-harasses	10	ˈhærəsiz	v. 侵扰, 骚扰( harass的第三人称单数 ); 不断攻击（敌人）
-harassing	10	ˈhærəsɪŋ	v. 侵扰, 骚扰( harass的现在分词 ); 不断攻击（敌人）
+harasses	5	ˈhærəsiz	v. 侵扰, 骚扰( harass的第三人称单数 ); 不断攻击（敌人）
+harassing	5	ˈhærəsɪŋ	v. 侵扰, 骚扰( harass的现在分词 ); 不断攻击（敌人）
 harassment	4	'hærәsmәnt	n. 困扰, 烦扰, 烦恼	[法] 折磨, 骚扰, 侵扰
 harbin	10	'hɑ:rbin	n. 哈尔滨（黑龙江省会）
 harbinger	7	'hɑ:bindʒә	n. 通告者, 预告者, 先驱, 预兆	vt. 预告, 充做...的前驱
-harbingered	10	ˈhɑ:bɪndʒəd	v. 预言者, 预兆( harbinger的过去式和过去分词 )
-harbingering	10	ˈhɑ:bɪndʒərɪŋ	v. 预言者, 预兆( harbinger的现在分词 )
-harbingers	10	ˈhɑ:bɪndʒəz	n. 预言者, 预兆( harbinger的名词复数 )	v. 预言者, 预兆( harbinger的第三人称单数 )
+harbingered	7	ˈhɑ:bɪndʒəd	v. 预言者, 预兆( harbinger的过去式和过去分词 )
+harbingering	7	ˈhɑ:bɪndʒərɪŋ	v. 预言者, 预兆( harbinger的现在分词 )
+harbingers	7	ˈhɑ:bɪndʒəz	n. 预言者, 预兆( harbinger的名词复数 )	v. 预言者, 预兆( harbinger的第三人称单数 )
 harbolite	10	'hɑ:bәlait	硬辉沥青
 harbor	4	'hɑ:bә	n. 港, 避难所	v. 庇护, 藏匿, (使)入港停泊
 harbor seal	4	ˈhɑ:bə si:l	n. 斑海豹
@@ -1275,10 +1275,10 @@ harborside	10	'hɑ:bəsaid	[美国英语]	a. 海港边界的	adv. (近、向)海
 harbour	3	'hɑ:bә	n. 港, 避难所	v. 庇护, 藏匿, (使)入港停泊
 harbour master	3	ˈhɑ:bə ˈmɑ:stə	港口主任（负责指定船舶泊位等工作）
 harbour resentment against	4		对…怀恨在心
-harboured	10	ˈhɑ:bəd	v. 庇护( harbour的过去式和过去分词 ); 怀着; 包含; 藏有
+harboured	3	ˈhɑ:bəd	v. 庇护( harbour的过去式和过去分词 ); 怀着; 包含; 藏有
 harbourless	10	ˊhaːbәlis	a. 无港的;无避难所的
 harbourmaster	10	hɑ:'bɔ:mɑ:stər	n. 港务长
-harbours	10	ˈhɑ:bəz	n. 海港, 港口( harbour的名词复数 )	v. 庇护( harbour的第三人称单数 ); 怀着; 包含; 藏有
+harbours	3	ˈhɑ:bəz	n. 海港, 港口( harbour的名词复数 )	v. 庇护( harbour的第三人称单数 ); 怀着; 包含; 藏有
 harcourt	7	'hɑ:kәt	n. 哈考特（姓氏）；哈科特港（尼日利亚）
 harcus	10	'hɑ:kәs	哈卡斯铬锰钢
 hard	1	hɑ:d	a. 坚硬的, 硬的, 难的, 艰苦的, 困难的, 坚固的, 猛烈的, 艰难的, 结实的, 确实的	adv. 坚硬地, 努力地, 辛苦地, 接近地, 猛烈地, 牢固地
@@ -1298,14 +1298,14 @@ hard going	1	hɑrd ˈgəʊɪŋ	难懂的, 难欣赏的, 令人厌烦的; 戛戛
 hard grace	4		恶运,厄运;恶意,严厉
 hard hat	3	hɑrd hæt	安全帽
 hard labor	2	hɑrd ˈleibə	强迫劳役
-hard landing	3		硬着陆
+hard landing	1		硬着陆
 hard left	1	hɑrd left	n. （政治）极左派成员
 hard light	1		强光
 hard line	1		强硬路线, 强硬立场
 hard luck	3	hɑrd lʌk	int. & n. <非正>厄运, 真倒霉
 hard maple	4	hɑrd ˈmeipl	银槭; 糖槭; 岩槭; 硬木
 hard news	1	hɑrd nju:z	n. 重要新闻; 硬新闻
-hard of hearing	2		听力不佳
+hard of hearing	1		听力不佳
 hard on	1		对…很苛刻;对…损害得很厉害
 hard pine	3	hɑrd pain	硬松类
 hard put	1	hɑrd put	陷入困境
@@ -1325,7 +1325,7 @@ hard up for	1		缺乏…
 hard upon	1		接近于
 hard work	1	hɑrd wə:k	繁重的工作; 劳苦; 苦工; 苦功
 hard worker	1		勤奋工作者
-hard working	2		辛勤工作的
+hard working	1		辛勤工作的
 hard-ass	10	'hɑ:dæs	[粗俗语]	n. 凶悍的人, 厉害的家伙	a. 凶悍的, 强横的
 hard-assed	10	'hɑ:dæs	[粗俗语]	n. 凶悍的人, 厉害的家伙	a. 凶悍的, 强横的
 hard-boil	10	'hɑ:dbɔil	v. 把(蛋)煮熟硬
@@ -1361,8 +1361,8 @@ hard-wire	10	'hɑ:dw'aɪər	硬拔线
 hard-won	10	'hɑ:d'wʌn	a. 难得的, 来之不易的
 hard-working	8		(hard-work 的现在分词) 努力工作；[劳经] 繁重的工作
 hardback	6	'hɑ:dbæk	a. 硬封面的	n. 精装本
-hardbacked	10	'hɑ:dbækt	a. 硬封面的, 精装的
-hardbacks	10	ˈhɑ:dˌbæks	n. 精装书( hardback的复数形式 )
+hardbacked	6	'hɑ:dbækt	a. 硬封面的, 精装的
+hardbacks	6	ˈhɑ:dˌbæks	n. 精装书( hardback的复数形式 )	a. 硬封面的	n. 精装本
 hardbake	10	'hɑ:dbeik	n. 杏仁乳脂糖
 hardball	7	'hɑ:dbɔ:l	n. 硬式棒球（等于baseball）；（为达到某种目的而采取的）强硬手段；[俚]刀剑搏杀
 hardbitten	8	ˌhɑ:dˈbɪtn	a. 顽强的, 坚韧的
@@ -1379,12 +1379,12 @@ harden into	4		被烧锻成,变硬而成为
 harden off	4		锻鍊;使耐寒
 harden the neck	4		变得顽固
 hardenability	10	,hɑ:dәnә'biliti	n. 可硬化性, 可淬性	[化] 淬透性; 可淬性; 可淬硬性
-hardened	6	'hɑ:dәnd	a. 变硬的；坚定的
+hardened	4	'hɑ:dәnd	a. 变硬的；坚定的
 hardener	9	'hɑ:dәnә	n. 硬化剂	[计] 固化剂, 硬化剂
-hardening	7	'hɑ:dәniŋ	n. 硬化, 淬火	[计] 硬化, 固化, 淬火
-hardens	10	ˈhɑ:dnz	v. （使）变硬( harden的第三人称单数 ); （使）坚固; （使）硬化; （使）变得坚强
-harder	4		a. 更难的；更努力的；更坚固的（hard的比较级）
-hardest	6		a. 极难
+hardening	4	'hɑ:dәniŋ	n. 硬化, 淬火	[计] 硬化, 固化, 淬火
+hardens	4	ˈhɑ:dnz	v. （使）变硬( harden的第三人称单数 ); （使）坚固; （使）硬化; （使）变得坚强
+harder	1		a. 更难的；更努力的；更坚固的（hard的比较级）
+hardest	1		a. 极难
 hardfern	10	'hɑ:dfɜ:n	n. 硬羊齿植物
 hardfisted	10	'hɑ:dfistid	a. 吝惜的, 强硬的
 hardgoods	10	'hɑ:d^jdz	[复]n.耐用(消费)品
@@ -1397,7 +1397,7 @@ hardheaded	8	'hɑ:d'hedid	a. 不易激动的, 冷静的, 脚踏实地的, 无懈
 hardheadedly	10	ˊhaːdˊhedidli	adv. 冷静地
 hardhearted	10	'hɑ:d'hɑ:tid	a. 无情的, 心肠硬的, 冷酷的
 hardie	8	'hɑ:di	a. 难的, 艰苦的, 勇敢的	adv. 努力地, 辛苦地, 坚硬地
-hardier	10	ˈhɑ:diə	a. 能吃苦耐劳的, 坚强的( hardy的比较级 ); （植物等）耐寒的
+hardier	5	ˈhɑ:diə	a. 能吃苦耐劳的, 坚强的( hardy的比较级 ); （植物等）耐寒的
 hardihood	8	'hɑ:dihud	n. 胆大无敌, 刚毅, 厚颜, 强壮
 hardily	10	'hɑ:dili	adv. 耐劳地, 蛮勇地, 大胆地
 hardiment	10	'hɑ:dimənt	n. [废语]勇敢行为
@@ -1408,7 +1408,7 @@ hardish	10	'hɑ:dɪʃ	较硬的
 hardite	10	'hɑ:dait	哈迪特镍铁合金
 hardline	7		n. 强硬路线	[电] 硬线
 hardliner	8	ˌhɑ:d'laɪnə(r)	n. 强硬路线者
-hardliners	10	'hɑ:dlaɪnəz	n. 强硬路线者( hardliner的复数形式 )
+hardliners	8	'hɑ:dlaɪnəz	n. 强硬路线者( hardliner的复数形式 )
 hardly	2	'hɑ:dli	adv. 刚刚, 几乎不, 勉强是
 hardly any	2		几乎没有
 hardly anybody	2		简直没有什么人
@@ -1425,7 +1425,7 @@ hards	10	hɑ:dz	n. 亚麻屑；硬质煤；毛屑
 hardscape	9		硬景观	人造景观
 hardscrabble	10	'hɑ:d'skræbl	[美]贫脊的, 非常穷困的
 hardship	4	'hɑ:dʃip	n. 艰难, 辛苦, 苦难	[法] 受苦, 吃苦, 苦难
-hardships	10	'hɑ:dʃɪps	n. 艰难( hardship的复数形式 ); 困苦; 艰难情况; 艰辛
+hardships	4	'hɑ:dʃɪps	n. 艰难( hardship的复数形式 ); 困苦; 艰难情况; 艰辛
 hardsite	10	'hɑ:dsait	防原子发射基地
 hardstand	10	'hɑ:dstænd	n. 硬地面, 停机坪
 hardstuff	10	'hɑ:dstʌf	n. 麻醉药, 毒品
@@ -1443,7 +1443,7 @@ hardwave	10	ˊhaːdweiv	n. 硬体
 hardwearing	9		a. 经久耐穿的
 hardwicke	9		n. (Hardwicke)人名；(英)哈德威克
 hardwood	5	'hɑ:dwud	n. 硬木, 硬木材, 阔叶材, 落叶树	[机] 硬木
-hardwoods	10	ˈhɑ:dˌwʊdz	n. 硬（木）材, 硬木树, 阔叶树( hardwood的复数形式 )
+hardwoods	5	ˈhɑ:dˌwʊdz	n. 硬（木）材, 硬木树, 阔叶树( hardwood的复数形式 )
 hardworking	7	'hɑ:d.wә:kiŋ	a. 苦干的, 不辞辛劳的
 hardy	5	'hɑ:di	a. 难的, 艰苦的, 坚硬的, 勇敢的	adv. 努力地, 辛苦地, 坚硬地
 hare	5	hєә	n. 野兔	vi. 飞跑
@@ -1455,8 +1455,8 @@ harefoot	10	'hεəfut	n. (美洲猎狐犬的)野兔状足；[H-]“兔子腿”(
 harelip	9	.hєә'lip	n. 兔唇	[医] 唇裂
 harelipped	10	.hєә'lipt	a. 兔唇的
 harem	6	'herәm	n. 闺房, (闺房里的)妻妾
-harems	10	ˈheərəmz	n. （伊斯兰教徒的）女眷( harem的复数形式 ); 女眷居室, 后宫
-hares	10	heəz	n. 野兔( hare的名词复数 )
+harems	6	ˈheərəmz	n. （伊斯兰教徒的）女眷( harem的复数形式 ); 女眷居室, 后宫
+hares	5	heəz	n. 野兔( hare的名词复数 )
 harewood	8	'heәwjd	n. (做家具用的)染色槭木
 harford	8		n. (Harford)人名；(英)哈福德
 hargreaves	7		哈格里夫
@@ -1469,13 +1469,13 @@ harimycin	10	hæri'maisin	下里霉素
 haringey	8	'hɑ:riŋ,ɡei	n. 哈林盖（英国伦敦地名）
 harissa	9		（北非）辣椒橄榄油酱
 hark	6	hɑ:k	vi. 倾听
-harked	10	hɑ:kt	v. <文>听( hark的过去式和过去分词 ); 回想; （只用于hark at sb的形式）听听某人的蠢话; 重提
+harked	6	hɑ:kt	v. <文>听( hark的过去式和过去分词 ); 回想; （只用于hark at sb的形式）听听某人的蠢话; 重提
 harken	8	'hɑ:kәn	v. 倾听
 harker	7		n. 吸血鬼杀手哈克（游戏名）；哈克（姓氏）
 harkerite	10	'hɑ:kәrait	硼硅钙镁石
-harking	10	hɑ:kɪŋ	v. <文>听( hark的现在分词 ); 回想; （只用于hark at sb的形式）听听某人的蠢话; 重提
+harking	6	hɑ:kɪŋ	v. <文>听( hark的现在分词 ); 回想; （只用于hark at sb的形式）听听某人的蠢话; 重提
 harkness	9		n. (Harkness)人名；(英)哈克尼斯
-harks	10	hɑ:ks	v. <文>听( hark的第三人称单数 ); 回想; （只用于hark at sb的形式）听听某人的蠢话; 重提
+harks	6	hɑ:ks	v. <文>听( hark的第三人称单数 ); 回想; （只用于hark at sb的形式）听听某人的蠢话; 重提
 harl	10	hɑ:l	n. 麻的纤维, 羽上的细毛
 harlan	10	'hɑ:lən	n. 哈伦（男子名）；哈尔纶聚偏氯乙烯纤维
 harland	8		n. (Harland)人名；(英、德、瑞典)哈兰；(法)阿兰
@@ -1489,18 +1489,18 @@ harleston	9		n. (Harleston)人名；(英)哈尔斯顿
 harley	5	'hɑ:li	n. 哈利（男子名）
 harlot	8	'hɑ:lәt	n. 妓女	[法] 妓女
 harlotry	10	'hɑ:lәtri	n. 卖淫	[法] 卖淫行为, 娼妇
-harlots	10	ˈhɑ:ləts	n. 妓女, 人尽可夫的女人( harlot的复数形式 ); 路柳墙花
+harlots	8	ˈhɑ:ləts	n. 妓女, 人尽可夫的女人( harlot的复数形式 ); 路柳墙花
 harlow	5	'hɑ:lәu	哈洛(男子名)
 harm	3	hɑ:m	n. 伤害, 害处	vt. 伤害, 损害
 harman	7		[化] 哈尔满; 阿锐宾
 harmanine	10	'hɑ:mәni:n	哈马宁
 harmattan	10	.hɑ:mә'tæn	n. 哈麦丹风
-harmed	10	hɑ:md	v. （使）受到损害, 伤害( harm的过去式和过去分词 )
+harmed	3	hɑ:md	v. （使）受到损害, 伤害( harm的过去式和过去分词 )
 harmel	10	'hɑ:mel	哈美骆驼蓬, 肉叶芸香
 harmer	9		哈默（人名）
 harmful	4	'hɑ:mful	a. 有害的, 伤害的
 harmfulness	9		n. 有害；伤害
-harming	10	hɑ:mɪŋ	v. （使）受到损害, 伤害( harm的现在分词 )
+harming	3	hɑ:mɪŋ	v. （使）受到损害, 伤害( harm的现在分词 )
 harmless	4	'hɑ:mlis	a. 无害处的, 未受损害的, 无辜的, 无恶意的	[法] 无害的, 无恶意的, 无损害的
 harmlessly	7		adv. 无害地；无恶意地
 harmlessness	9	'hɑ:mləsnəs	无害化
@@ -1514,27 +1514,27 @@ harmonic	6	hɑ:'mɒnik	a. 和谐的, 音乐般的, 和声的	n. 泛音, 谐波
 harmonica	7	hɑ:'mɒnikә	n. 口琴, 玻璃钟琴	[医] 氢气发音管
 harmonical	10	hɑ:'mɔnikәl	a. (=harmonic)调和的, 音乐般的
 harmonically	9	hɑ:'mɒnikli	adv. 调和地, 和声地
-harmonicas	10	hɑ:ˈmɔnɪkəz	n. 口琴( harmonica的复数形式 )
+harmonicas	7	hɑ:ˈmɔnɪkəz	n. 口琴( harmonica的复数形式 )	n. 口琴, 玻璃钟琴	[医] 氢气发音管
 harmonicity	10	hɑ:mɔ'nisiti	调和性
 harmonicon	10	hɑ:'mɔnikәn	n. 口琴, (=orchestrion)一种自动风琴
-harmonics	10	hɑ:'mɒniks	n. 乐音学
-harmonies	10	ˈhɑ:məniz	n. 和睦( harmony的名词复数 ); 融洽; 和谐; 和声
+harmonics	6	hɑ:'mɒniks	n. 乐音学
+harmonies	4	ˈhɑ:məniz	n. 和睦( harmony的名词复数 ); 融洽; 和谐; 和声
 harmonious	6	hɑ:'mәuniәs	a. 和睦的, 调和的, 和谐的, 协调的
 harmoniously	7	hɑ:'məʊnɪəslɪ	adv. 和谐地, 调和地
 harmoniousness	10	hɑ:r'məʊnɪəsˌnɪs	n. 和谐
 harmonisation	7	ˌha:mənaɪ'zeɪʃən	n. 和谐, 协调, 相称	[医]调谐
 harmonise	6	'hɑ:mәnaiz	vi.vt. 以和声歌唱/演奏, (使)协调, (使)一致, (使)相称, (使)调和
-harmonised	9	'hɑ:mənaiz	vt. 使和谐	vi. 和谐（等于harmonize）
+harmonised	6	'hɑ:mənaiz	vt. 使和谐	vi. 和谐（等于harmonize）
 harmoniser	10	'hɑ:mәnaizә(r)	n. <主英>=harmonizer
 harmonist	10	'hɑ:mәnist	n. 乐音学家, 对照研究家
 harmonistic	10	,hɑ:mә'nistik	a. 调和的, 悦耳的
 harmonium	9	hɑ:'mәuniәm	n. 簧风琴
 harmonization	8	.hɑ:mәnai'zeiʃәn	n. 调和化, 融洽, 一致
 harmonize	6	'hɑ:mәnaiz	vi. 协调, 以和声唱	vt. 使一致, 使和谐
-harmonized	9	ˈhɑ:məˌnaɪzd	v. （使）和谐( harmonize的过去式和过去分词 ); （使…与…）协调; （使）相称; 以和声唱歌或演奏
+harmonized	6	ˈhɑ:məˌnaɪzd	v. （使）和谐( harmonize的过去式和过去分词 ); （使…与…）协调; （使）相称; 以和声唱歌或演奏
 harmonizer	10	'hɑ:məˌnɑɪzə	n. 使和谐协调的人
-harmonizes	10	ˈhɑ:məˌnaɪziz	v. （使）和谐( harmonize的第三人称单数 ); （使…与…）协调; （使）相称; 以和声唱歌或演奏
-harmonizing	10	ˈhɑ:məˌnaɪzɪŋ	v. （使）和谐( harmonize的现在分词 ); （使…与…）协调; （使）相称; 以和声唱歌或演奏
+harmonizes	6	ˈhɑ:məˌnaɪziz	v. （使）和谐( harmonize的第三人称单数 ); （使…与…）协调; （使）相称; 以和声唱歌或演奏
+harmonizing	6	ˈhɑ:məˌnaɪzɪŋ	v. （使）和谐( harmonize的现在分词 ); （使…与…）协调; （使）相称; 以和声唱歌或演奏
 harmonograph	10	hɑ:'mɔnә^rɑ:f	谐振记录器
 harmonometer	10	,hɑ:mә'nɔmitә	n. 和声计
 harmony	4	'hɑ:mәni	n. 协调, 和睦, 调和	[电] 和声学
@@ -1542,9 +1542,9 @@ harmost	10	hɑ:'məʊst	n. 古希腊时斯巴达殖民地的军事统治者
 harmsworth	9		n. (Harmsworth)人名；(英)哈姆斯沃思
 harn	10	hɑ:n	[英]低质粗支亚麻纱(织物)
 harness	5	'hɑ:nis	n. 马具, 挽具状带子, 甲胄	vt. 给...上挽具, 驾驭, 披上甲胄, 利用...以产生动力
-harnessed	10	ˈhɑ:nist	v. 给（马等）装上挽具( harness的过去式和过去分词 ); 治理, 利用
-harnesses	10	ˈhɑ:nisiz	n. 马具( harness的名词复数 ); 挽具; （防止坠落或摔倒的）背带; 保护带
-harnessing	9	ˈhɑ:nisɪŋ	v. 给（马等）装上挽具( harness的现在分词 ); 治理, 利用
+harnessed	5	ˈhɑ:nist	v. 给（马等）装上挽具( harness的过去式和过去分词 ); 治理, 利用
+harnesses	5	ˈhɑ:nisiz	n. 马具( harness的名词复数 ); 挽具; （防止坠落或摔倒的）背带; 保护带
+harnessing	5	ˈhɑ:nisɪŋ	v. 给（马等）装上挽具( harness的现在分词 ); 治理, 利用
 harnpan	10	'hɑ:(n),pæn	颅骨
 harns	10	'hɑ:nz	n. 脑
 harold	4	'hærәld	n. 哈罗德（男子名）
@@ -1556,28 +1556,28 @@ harp	6	hɑ:p	n. 竖琴	vi. 弹奏竖琴, 不停地说
 harpactophagous	10	,hɑ:pæk'tɔfә^әs	捕食的
 harpaxophobia	10	hɑ:pæksәu'fәubiә	盗贼恐怖
 harper	5	'hɑ:pә	n. 哈珀（英语姓氏）
-harpies	10	ˈhɑ:piz	n. <希神><罗神>哈耳皮埃（身是女人, 而翅膀、尾巴及爪似鸟的怪物）( harpy的名词复数 )
+harpies	8	ˈhɑ:piz	n. <希神><罗神>哈耳皮埃（身是女人, 而翅膀、尾巴及爪似鸟的怪物）( harpy的名词复数 )
 harpin	10	'hɑ:pin	(造船用)临时牵条
-harping	9		n. 反复述说, 唠唠叨叨地反复讲
+harping	6		n. 反复述说, 唠唠叨叨地反复讲
 harpings	10	'hɑ:pɪŋz	船首部外侧腰板
 harpist	8	'hɑ:pist	n. 竖琴师
-harpists	10	'hɑːpɪst	n. 竖琴师；弹竖琴者
+harpists	8	'hɑːpɪst	n. 竖琴师；弹竖琴者
 harpoon	7	hɑ:'pu:n	n. 鱼叉	vt. 用鱼叉叉, 用鱼叉捕获
-harpooned	10	hɑ:ˈpu:nd	v. 鱼镖, 鱼叉( harpoon的过去式和过去分词 )
-harpooning	10	hɑ:ˈpu:nɪŋ	v. 鱼镖, 鱼叉( harpoon的现在分词 )
-harpoons	10	hɑ:ˈpu:nz	n. 鱼镖, 鱼叉( harpoon的名词复数 )	v. 鱼镖, 鱼叉( harpoon的第三人称单数 )
-harps	10	hɑ:ps	abbr. harpsichord 拨弦古钢琴	n. 竖琴( harp的名词复数 )
+harpooned	7	hɑ:ˈpu:nd	v. 鱼镖, 鱼叉( harpoon的过去式和过去分词 )
+harpooning	7	hɑ:ˈpu:nɪŋ	v. 鱼镖, 鱼叉( harpoon的现在分词 )
+harpoons	7	hɑ:ˈpu:nz	n. 鱼镖, 鱼叉( harpoon的名词复数 )	v. 鱼镖, 鱼叉( harpoon的第三人称单数 )
+harps	6	hɑ:ps	abbr. harpsichord 拨弦古钢琴	n. 竖琴( harp的名词复数 )
 harpsichord	7	'hɑ:psikɒ:d	n. 羽管键琴
 harpsichordist	9	ˈhɑ:psɪkɔ:dɪst	演奏大键琴者
-harpsichords	10	ˈhɑ:psɪˌkɔ:dz	n. 有键竖琴, 羽管键琴, 大键琴( harpsichord的复数形式 )
+harpsichords	7	ˈhɑ:psɪˌkɔ:dz	n. 有键竖琴, 羽管键琴, 大键琴( harpsichord的复数形式 )
 harpy	8	'hɑ:pi	n. 哈比(希腊神话中残酷贪婪者)
 harquebus	10	'hɑ:kwibәs	n. 火绳枪
 harquebuses	10	ˈhɑ:kwibəsiz	n. 火绳枪( harquebus的名词复数 )
 harquebusier	10	,hɑ:kwibә'siә(r)	n. 火绳枪兵
 harridan	9	'hæridәn	n. 凶恶的老妇, 丑婆, 鬼婆
-harried	7	'hærid	a. 被掠夺的；受折磨的
+harried	2	'hærid	a. 被掠夺的；受折磨的
 harrier	6	'hæriә(r)	n. 越野赛马者, 抢劫者, 蹂躏者
-harries	10	ˈhæri:z	n. 使苦恼( harry的名词复数 ); 不断烦扰; 一再袭击; 侵扰	v. 使苦恼( harry的第三人称单数 ); 不断烦扰; 一再袭击; 侵扰
+harries	2	ˈhæri:z	n. 使苦恼( harry的名词复数 ); 不断烦扰; 一再袭击; 侵扰	v. 使苦恼( harry的第三人称单数 ); 不断烦扰; 一再袭击; 侵扰
 harriet	4		n. 哈里特（女子名）
 harriman	9	'hærimәn	哈里曼(姓氏)
 harrington	7		n. 哈林顿（姓；人名）	n. 哈灵顿（澳大利亚等国家的地名）
@@ -1592,13 +1592,13 @@ harrogate	5	'hærəɡeit	n. 哈罗盖特（英国英格兰北部约克郡城镇�
 harrold	9		n. (Harrold)人名；(英)哈罗德
 harrop	9		n. (Harrop)人名；(英)哈罗普
 harrow	6	'hærәu	n. 哈罗公学, 耙	vt. 耙掘, 伤害, 使苦恼	vi. 被耙松
-harrowed	10	ˈhærəud	a. 忧伤的, 痛苦的	v. 耙地( harrow的过去式和过去分词 ); 折磨, 使苦恼
+harrowed	6	ˈhærəud	a. 忧伤的, 痛苦的	v. 耙地( harrow的过去式和过去分词 ); 折磨, 使苦恼
 harrower	10	'hærəʊər	耙土人[机]
-harrowing	7	'hærәuiŋ	a. 痛心的, 悲惨的	[医] 神经纤维松解法
-harrows	10	ˈhærəʊz	n. 耙( harrow的名词复数 )	v. 耙地( harrow的第三人称单数 ); 折磨, 使苦恼
+harrowing	6	'hærәuiŋ	a. 痛心的, 悲惨的	[医] 神经纤维松解法
+harrows	6	ˈhærəʊz	n. 耙( harrow的名词复数 )	v. 耙地( harrow的第三人称单数 ); 折磨, 使苦恼
 harrumph	10	hә'rʌmf	n. 哼声, 鼻息	v. 发哼声
 harry	2	'hæri	vt. 掠夺, 使苦恼, 强使前行, 折磨, 骚扰
-harrying	10	ˈhæri:ɪŋ	v. 使苦恼( harry的现在分词 ); 不断烦扰; 一再袭击; 侵扰
+harrying	2	ˈhæri:ɪŋ	v. 使苦恼( harry的现在分词 ); 不断烦扰; 一再袭击; 侵扰
 harsh	3	hɑ:ʃ	a. 粗糙的, 刺耳的, 严厉的	[法] 粗糙的, 严厉的, 苛刻的
 harshen	10	'hɑ:ʃәn	v. 使(变)粗糙, 使(变)荒凉
 harshing	10	ˈhɑ:ʃiŋ	n. 犬兔追逐游戏
@@ -1637,15 +1637,15 @@ harvest moon	4	ˈhɑ:vist mu:n	n. 秋分前后的满月; 获月
 harvest mouse	4	ˈhɑ:vist maus	n. 巢鼠, 禾鼠
 harvest time	4	ˈhɑ:vist taim	收割期; 秋
 harvestable	8	'ha:vistəbl	a. 随时可收获的；收获的
-harvested	8	ˈhɑ:vistid	v. 收割, 收成( harvest的过去式和过去分词 ); 收到; 收割（庄稼）, 捕猎（动物、鱼）
+harvested	4	ˈhɑ:vistid	v. 收割, 收成( harvest的过去式和过去分词 ); 收到; 收割（庄稼）, 捕猎（动物、鱼）
 harvester	7	'hɑ:vistә	n. 收获者, 收割机
-harvesters	10	'hɑ:vɪstəz	n. 收割庄稼的人, 收割机( harvester的复数形式 )
-harvesting	7	'hɑ:vistiŋ	v. 收割；收获（harvest的ing形式）
+harvesters	7	'hɑ:vɪstəz	n. 收割庄稼的人, 收割机( harvester的复数形式 )
+harvesting	4	'hɑ:vistiŋ	v. 收割；收获（harvest的ing形式）
 harvestish	10	'hɑ:vistiʃ	银鲳
 harvestless	10	'hɑ:vɪstles	a. 不生产的, 无收获的
 harvestman	10	'hɑ:vistmæn	n. 收获季节的雇工
 harvestry	10	'hɑ:vistri	n. 收割(物)
-harvests	10	ˈhɑ:vists	n. 收割( harvest的名词复数 ); 收获季节; 收成; 结果	v. 收割, 收成( harvest的第三人称单数 ); 收到; 收割（庄稼）, 捕猎（动物、鱼）
+harvests	4	ˈhɑ:vists	n. 收割( harvest的名词复数 ); 收获季节; 收成; 结果	v. 收割, 收成( harvest的第三人称单数 ); 收到; 收割（庄稼）, 捕猎（动物、鱼）
 harvesttime	10	'hɑ:visttaim	n. 收割期,收获季节
 harvey	4	'hɑ:vi	n. 哈维（男子名）
 harveyizing	10	'hɑ:viaiziŋ	哈尔维法钢硬化, 哈尔维法渗碳硬化
@@ -1656,17 +1656,17 @@ harwood	8		哈伍德
 haryana	8	,hɑ:ri'ɑ:nә	哈里亚纳邦[印度邦名]
 harz	9	hɑ:rts	哈尔茨山[中欧](在德意志联邦共和国东北部和德意志民主共和国西南部)
 harzburgite	10	'hɑ:z,bә:^ait	斜方辉橄岩
-has	10	hæz	have的第三人称单数现在式
+has	1	hæz	have的第三人称单数现在式	vt. 有, 怀有, 拿, 进行	aux. 已经
 has-been	10	'hæzbin	n. 曾经盛极一时的人, 过时的人
 hasan	7		n. (Hasan)人名；(芬、阿拉伯、罗、土、波黑、阿尔巴)哈桑	哈桑
 hasenpfeffer	10	'hɑ:zen.fefә	n. 渍过再炖的兔肉
 hash	7	hæʃ	n. 剁碎的食物, 杂乱无章的的一大堆, 杂烩, 复述	vt. 切碎, 搞糟
-hashed	10	hæʃt	v. 肉末( hash的过去式和过去分词 ); 肉丁土豆泥; （尤指电话上的）#号
+hashed	7	hæʃt	v. 肉末( hash的过去式和过去分词 ); 肉丁土豆泥; （尤指电话上的）#号
 hasheesh	10	'hæʃi:ʃ	n. 麻醉品	[医] 大麻, 印度大麻
 hashemi	8		n. (Hashemi)人名；(阿拉伯、伊朗)哈希米
 hasher	10	'hæʃә	n. 侍者, 厨师下手, 厨师
 hashery	10	'hæʃәri	n. 廉价小饭馆
-hashes	10	hæʃiz	n. 肉末( hash的名词复数 ); 肉丁土豆泥; （尤指电话上的）#号	v. 肉末( hash的第三人称单数 ); 肉丁土豆泥; （尤指电话上的）#号
+hashes	7	hæʃiz	n. 肉末( hash的名词复数 ); 肉丁土豆泥; （尤指电话上的）#号	v. 肉末( hash的第三人称单数 ); 肉丁土豆泥; （尤指电话上的）#号
 hashhead	10	'hæʃhed	n. <俚>吸食(印度)大麻麻醉剂者
 hashigakari	10	,hɑ:ʃi:^ɑ:'kɑ:ri:	n. 桥廊(日本能剧舞台上通向彩幕的通道,供演员进出舞台用)
 hashish	8	'hæʃi:ʃ	n. 大麻麻醉剂	[化] (印度)大麻; (印度)大麻浸膏
@@ -1680,32 +1680,32 @@ haslam	8		n. (Haslam)人名；(西)阿斯兰；(英)哈斯拉姆
 haslet	10	'heizlet	n. 内脏, 肚杂
 hasn't	5	ˈhæznt	=has not
 hasp	9	hæsp	n. 搭扣	vt. 把搭扣扣上
-hasped	10	hɑ:spt	v. 把铁扣扣上( hasp的过去式和过去分词 )
-hasping	10	hɑ:spɪŋ	v. 把铁扣扣上( hasp的现在分词 )
-hasps	10	hɑ:sps	n. （门、窗、盖子等的）搭扣( hasp的名词复数 )	v. 把铁扣扣上( hasp的第三人称单数 )
+hasped	9	hɑ:spt	v. 把铁扣扣上( hasp的过去式和过去分词 )
+hasping	9	hɑ:spɪŋ	v. 把铁扣扣上( hasp的现在分词 )	n. 搭扣	vt. 把搭扣扣上
+hasps	9	hɑ:sps	n. （门、窗、盖子等的）搭扣( hasp的名词复数 )	v. 把铁扣扣上( hasp的第三人称单数 )
 hassan	5		n. 哈山（男子名）
 hassel	10	'hæsәl	n. 激战
 hassidic	9	hә'sidik	a. [宗](犹太教)哈西德派的
 hassium	10	ˈhæsiəm	n. 钅黑（第108号元素）▽
 hassle	5	'hæsl	n. 激烈而持久的争论	vi. 争论	vt. 与...争辩, 使烦恼
-hassled	9	ˈhæsəld	v. 不断烦扰( hassle的过去式和过去分词 )
-hassles	10	ˈhæsəlz	n. 困难的事情( hassle的名词复数 ); 麻烦的事情; 争论	v. 不断烦扰( hassle的第三人称单数 )
-hassling	10	ˈhæsəlɪŋ	v. 不断烦扰( hassle的现在分词 )
+hassled	5	ˈhæsəld	v. 不断烦扰( hassle的过去式和过去分词 )
+hassles	5	ˈhæsəlz	n. 困难的事情( hassle的名词复数 ); 麻烦的事情; 争论	v. 不断烦扰( hassle的第三人称单数 )
+hassling	5	ˈhæsəlɪŋ	v. 不断烦扰( hassle的现在分词 )	n. 激烈而持久的争论	vi. 争论	vt. 与...争辩, 使烦恼
 hassock	9	'hæsәk	n. 当座凳用的厚垫子, 跪垫, 草丛
-hassocks	10	ˈhæsəks	n. 当座凳用的厚垫, 跪垫, 草丛( hassock的复数形式 )
+hassocks	9	ˈhæsəks	n. 当座凳用的厚垫, 跪垫, 草丛( hassock的复数形式 )
 hast	8	hæst	have的第二人称单数现在式
 hastate	10	'hæsteit	a. 戟状的	[医] 戟形的(叶基)
 hastated	10	'hæsteɪt	a. 三角形的, 箭头状的, 戟状的；【植物学】(叶)戟形的
 haste	5	heist	n. 匆忙, 急忙
-hasted	10	heistid	v. 急忙, 匆忙( haste的过去式和过去分词 )
+hasted	8	heistid	v. 急忙, 匆忙( haste的过去式和过去分词 )
 hasten	5	'heisn	vt. 催促, 加紧	vi. 赶快, 急忙
-hastened	10	ˈheɪsənd	v. 加速, 催促, 赶快( hasten的过去式和过去分词 ); 快速赶往某地
-hastening	10	ˈheɪsənɪŋ	v. 加速, 催促, 赶快( hasten的现在分词 ); 快速赶往某地
-hastens	10	ˈheɪsənz	v. 加速, 催促, 赶快( hasten的第三人称单数 ); 快速赶往某地
-hastier	10	ˈheistiə	a. 仓促完成的( hasty的比较级 ); 急忙的; 草率的; 轻率的
+hastened	5	ˈheɪsənd	v. 加速, 催促, 赶快( hasten的过去式和过去分词 ); 快速赶往某地
+hastening	5	ˈheɪsənɪŋ	v. 加速, 催促, 赶快( hasten的现在分词 ); 快速赶往某地
+hastens	5	ˈheɪsənz	v. 加速, 催促, 赶快( hasten的第三人称单数 ); 快速赶往某地
+hastier	6	ˈheistiə	a. 仓促完成的( hasty的比较级 ); 急忙的; 草率的; 轻率的
 hastily	4	'heistili	adv. 匆忙地, 急速地, 急躁地
 hastiness	10	'heistinis	n. 火急, 轻率, 性急
-hasting	10	heistɪŋ	v. 急忙, 匆忙( haste的现在分词 )
+hasting	8	heistɪŋ	v. 急忙, 匆忙( haste的现在分词 )	have的第二人称单数现在式
 hastings	4	'heistiŋz	n. 黑斯廷斯（姓氏）
 hastite	10	'hæstait	白硒钴矿
 hasty	6	'heisti	a. 匆匆的, 轻率的, 性怠的
@@ -1723,61 +1723,61 @@ hatchability	10	hætʃə'bɪlɪtɪ	孵化能力
 hatchable	10	'hætʃәbl	可孵出幼仔的
 hatchard	9		[人名] [英格兰人姓氏] 哈查德 Achard的变体
 hatchback	8	'hætʃ'bæk	n. 有向上打开的后门的汽车
-hatchbacks	10	ˈhætʃˌbæks	n. 装有向上开的后车门的小轿车( hatchback的复数形式 )
+hatchbacks	8	ˈhætʃˌbæks	n. 装有向上开的后车门的小轿车( hatchback的复数形式 )
 hatchcover	10	'hætʃ'kʌvә	舱(口)盖
 hatcheck	10	'hætʃek	存放衣帽的
-hatched	9	'hætʃid	a. [计]阴影线的
+hatched	5	'hætʃid	a. [计]阴影线的
 hatchel	10	'hætʃәl	n. 麻梳, 麻栉
 hatcher	10	'hætʃә	n. 孵卵器, 出谋策划的人
-hatcheries	10	ˈhætʃəriz	n. （尤指鱼的）孵化场( hatchery的复数形式 )
+hatcheries	6	ˈhætʃəriz	n. （尤指鱼的）孵化场( hatchery的复数形式 )
 hatchery	6	'hætʃәri	n. 孵卵处
 hatchet	7	'hætʃit	n. 斧头, 手斧, 战斧	[机] 小斧, 手斧
-hatchets	10	ˈhætʃɪts	n. 短柄小斧( hatchet的复数形式 ); 恶毒攻击; 诽谤; 休战
+hatchets	7	ˈhætʃɪts	n. 短柄小斧( hatchet的复数形式 ); 恶毒攻击; 诽谤; 休战
 hatchettolite	10	'hætʃәtәu,lait	铀钽铌矿(铀、钙等的钽铌酸盐)
 hatchibator	10	'hætʃibeitә	孵卵器, 孵化器
-hatching	7	'hætʃiŋ	n. 阴影, 影线	[机] 剖面线
+hatching	5	'hætʃiŋ	n. 阴影, 影线	[机] 剖面线
 hatchling	8	'hætʃliŋ	n. 人工孵化的鱼苗或小鸟
 hatchment	10	'hætʃmәnt	n. 死者纹章匾
 hatchures	10	'hætʃәz	阴影线, 短线
 hatchway	8	'hætʃwei	n. 舱口, 地窑口, 天窗
-hatchways	10	ˈhætʃweiz	n. 舱口, 地板, 天花板出入口( hatchway的复数形式 )
+hatchways	8	ˈhætʃweiz	n. 舱口, 地板, 天花板出入口( hatchway的复数形式 )
 hate	2	heit	n. 憎恨, 恨, 厌恶	vt. 憎恨, 憎恶	vi. 仇恨
 hate crime	2	heit kraɪm	n. （尤指针对同性恋者和少数民族的）仇恨犯罪, 仇视性犯罪
 hate like poison	4		痛恨,深恶痛绝
 hate mail	3	heit meil	n. 恶意信件；恐吓信
 hateable	10	'heitәbl	a. 该受怨恨的
-hated	6	heitid	v. 憎恨( hate的过去式和过去分词 ); 讨厌; 不愿; 为…感到抱歉
+hated	2	heitid	v. 憎恨( hate的过去式和过去分词 ); 讨厌; 不愿; 为…感到抱歉
 hateful	6	'heitful	a. 憎恨的, 可恨的, 可恶的
 hatefully	9	'heɪtfəlɪ	adv. 可憎地, 憎恨地
 hatemonger	10	'heit,mʌŋ^ә(r)	n. 煽动仇恨者
 hater	7	'heitә(r)	n. 怀恨者
-haters	10	ˈheitəz	n. 怀恨在心者( hater的复数形式 )
-hates	10	heits	v. 憎恨( hate的第三人称单数 ); 讨厌; 不愿; 为…感到抱歉
+haters	7	ˈheitəz	n. 怀恨在心者( hater的复数形式 )	n. 怀恨者
+hates	2	heits	v. 憎恨( hate的第三人称单数 ); 讨厌; 不愿; 为…感到抱歉
 hateworthy	10	'heit,w\\\\:ði	a. (=hateful)可恶的, 讨厌的
 hatfield	6	'hætfi:ld	n. 哈特菲尔德（英国一城市）
 hatful	9	'hætful	n. 很多, 一帽所装的量
 hath	6	hæθ; hәθ, әθ	vbl.<废>have的第三人称单数现在式
 hatha	10	'hɑ:tә	yoga瑜伽气功
 hathaway	9		n. 哈撒韦（衬衫品牌）；海瑟薇（人名）
-hating	10	heitɪŋ	v. 憎恨( hate的现在分词 ); 讨厌; 不愿; 为…感到抱歉
+hating	2	heitɪŋ	v. 憎恨( hate的现在分词 ); 讨厌; 不愿; 为…感到抱歉
 hatless	8	'hætlis	a. 不戴帽子的
 hatmaker	9	'hæt,meikә(r)	n. 制帽匠
 hatmoney	10	'hætmʌni	奖金
 hatpin	10	'hætpin	n. 帽针
 hatrack	10	'hætræk	n. 帽架
 hatred	4	'heitrid	n. 憎恨, 仇恨, 憎恶	[法] 敌意, 憎恨, 憎恶
-hatreds	10	ˈheitridz	n. 仇恨, 憎恶( hatred的复数形式 ); 厌恶的事
-hats	8		abbr. 转换终端应用程序（Host Access Transformation Services）
+hatreds	4	ˈheitridz	n. 仇恨, 憎恶( hatred的复数形式 ); 厌恶的事
+hats	3		abbr. 转换终端应用程序（Host Access Transformation Services）
 hatshepsut	10	hæt'ʃepsu:t	哈特谢普苏特(? ～公元前1482)，埃及第18王朝女王(公元前1503～前1482)[亦作 Hatasu]
 hatstands	10	'hæt,stænd	n. 帽架
 hatt	8		n. (Hatt)人名；(法)阿特；(匈)豪特；(英)哈特
-hatted	10	'hætid	a. 戴着帽子的
+hatted	3	'hætid	a. 戴着帽子的
 hatter	8	'hætә	n. 帽子制造者, 帽商
 hatterikite	10	'hætәri,kait	钇钽矿
 hattersley	7		n. (Hattersley)人名；(英)哈特斯利
 hattery	10	'hætәri	帽店, 帽商的货品
 hattie	9	'hæti	n. 哈蒂（女子名, 等于Harriet）
-hatting	10	'hætiŋ	n. 制帽
+hatting	3	'hætiŋ	n. 制帽
 hatton	6		n. (Hatton)人名；(英)哈顿；(法)阿东
 haubergeon	10	'hɔ:bәdʒәn	n. 中世纪的无袖衣
 hauberk	10	'hɒ:bә:k	n. 锁子甲
@@ -1797,24 +1797,24 @@ haul off	4		退却, 撤退
 haulabout	10	'hɔ:lәbaut	n. <美>煤船
 haulage	6	'hɒ:lidʒ	n. 拖曳, 运费, 牵引量	[经] 公路运输, 拖运费
 haulageway	10	'hɔ:lidʒ,wei	n. (煤矿中的)运输(巷)道
-hauled	10	hɔ:ld	v. 拖, 拉（ haul的过去式和过去分词 ）
+hauled	4	hɔ:ld	v. 拖, 拉（ haul的过去式和过去分词 ）	n. 用力拖拉, 拖运, 强拉, 捕获量, 拖运距离	vi. 拖, 拉, 改变方向, 改变主意	vt. 拖拉, 拖运
 hauler	7	'hɔ:lә	[化] 绞盘
 haulers	10	ˈhɔ:ləz	n. 运输业者, 搬运工( hauler的复数形式 )
 haulier	8	'hɔ:ljә, -liә	[经] 承运人, 接运人
-hauliers	10	ˈhɔ:liəz	n. 拖曳者, 货运马车夫( haulier的复数形式 )
-hauling	9		n. 搬运；牵引；拖运
+hauliers	8	ˈhɔ:liəz	n. 拖曳者, 货运马车夫( haulier的复数形式 )
+hauling	4		n. 搬运；牵引；拖运
 haulm	10	hɒ:m	n. 茎, 稻草
 haulmiser	10	'hɔ:lmaizә	茎叶切碎机
 haulyard	10	'hɔ:ljed	n. （旗帆等的）升降索
 haunch	7	hɒ:ntʃ	n. 腰腿, 臀部, 腰腿肉	[医] 臀部, 胯部
-haunches	10	'hɔ:ntʃɪz	n. 腰腿( haunch的复数形式 ); （鹿等供食用的）腰腿肉; 股
+haunches	7	'hɔ:ntʃɪz	n. 腰腿( haunch的复数形式 ); （鹿等供食用的）腰腿肉; 股
 haunt	4	hɒ:nt	n. 常到的地方, 生息地	vt. 常到, 出没于, 萦绕于	vi. 出没, 作祟
 haunt about	4		经常出没于
-haunted	6	'hɔ:ntid	a. 常出现鬼的, 闹鬼的
+haunted	4	'hɔ:ntid	a. 常出现鬼的, 闹鬼的
 haunter	10	hɔ:nt	n. haunt（常去, 常到；经常逗留）的变形
-haunting	6	'hɒ:ntiŋ	a. 常浮现于脑海中的, 不易忘怀的
+haunting	4	'hɒ:ntiŋ	a. 常浮现于脑海中的, 不易忘怀的
 hauntingly	8	'hɔ:ntiŋli	adv. 萦绕于心头地；难以忘怀地
-haunts	10	hɔ:nts	v. （鬼魂）出没( haunt的第三人称单数 ); 经常出没于; （不快的事情）萦绕于脑际; 长期不断地缠扰（某人）
+haunts	4	hɔ:nts	v. （鬼魂）出没( haunt的第三人称单数 ); 经常出没于; （不快的事情）萦绕于脑际; 长期不断地缠扰（某人）
 hauptmann	10	'hauptma:n	n. 豪普特曼（姓氏）
 hausa	8	'hausә	n. 豪萨族, 豪萨语
 hauser	7		豪泽； 霍瑟
@@ -1867,7 +1867,7 @@ have a rest	1	hæv ə rest	休息一下; 歇
 have a sale	2		廉售
 have a say	1		有发言权,有理由说话
 have a seat	1		就座,入座,请坐;拥有一个席位
-have a shot	2		试一试
+have a shot	1		试一试
 have a show	1		有一个机会, 有一个较渺茫的机会
 have a shower	3		下阵雨;洗淋浴
 have a smoke	3		抽支烟
@@ -1906,7 +1906,7 @@ have interest in	1		有兴趣
 have it	1		真美丽,真动人,性感;有能力,有天分,真厉害
 have it all	1		拥有一切
 have it away	1	hæv it əˈwei	<俚>（同某人）乱搞男女关系, 私通
-have it coming	4		是应得的
+have it coming	1		是应得的
 have it hard	1		处境艰难,困苦不堪
 have it off	1	hæv it ɔf	<俚>（同某人）乱搞男女关系, 私通
 have it out	1	hæv it aut	<口>（同某人）一决雌雄，（同某人）讲个明白; 争个明白
@@ -1949,7 +1949,7 @@ have the floor	1		有发言权, 取得发言权
 have the initiative	2		掌握主动
 have the needle	3		急躁,恼火,发怒
 have the say	1		有最后决定权,有定论
-have the worse	4		遭到失败
+have the worse	1		遭到失败
 have to	1	ˈhæv tə	不得不, 只好; 只得; 必须; 不得已
 have trouble	1		在...麻烦
 have trouble with	1		与...有纠纷, 有...的病痛
@@ -1966,18 +1966,18 @@ havels	10	'ha:fəl	n. 哈弗尔河（位于德国东北部）
 haven	4	'heivn	n. 港, 避难所, 安息所	vt. 安置...于港中, 庇护, 入港
 haven't	5	ˈhævnt	=have not
 havened	10	ˈheivnd	v. 港口, 安全地方( haven的过去式和过去分词 )
-havens	10	ˈheivnz	n. 港口, 安全地方( haven的复数形式 )	v. 港口, 安全地方( haven的第三人称单数 )
+havens	4	ˈheivnz	n. 港口, 安全地方( haven的复数形式 )	v. 港口, 安全地方( haven的第三人称单数 )
 haver	10	'heivә	vi. 瞎唠叨	n. 多嘴, 废话	n. 同志
 haverfordwest	9		n. 哈弗福韦斯特
 havering	9		n. 黑弗灵, 哈化令
 havers	9		n. (Havers)人名；(英、德)哈弗斯
 haversack	9	'hævәsæk	n. 粗帆布背包
-haversacks	10	ˈhævəˌsæks	n. 粗帆布背包( haversack的复数形式 )
+haversacks	9	ˈhævəˌsæks	n. 粗帆布背包( haversack的复数形式 )
 haversian	10	hә'v\\\\:ʃәn	a. ( 英国解剖学家) 哈弗斯的, 哈弗斯发现的
 haves	10	hævz	n. 富人；富国
 havildar	10	'hævildɑ:	n. 印度军士
 havilder	10	'hævildɑ:	(旧时印度兵的)中士
-having	10	'hæviŋ	n. 财产, 所有物
+having	1	'hæviŋ	n. 财产, 所有物
 havoc	5	'hævәk	n. 大破坏, 蹂躏	vt. 严重破坏
 havre	8	'hɑ:vrə; 'hɑ:və	n. 勒阿弗尔（法国的港市, 等于Le Havre）
 havurah	10	hɑ:'vu:rɑ:	n. 犹太教团体
@@ -1989,10 +1989,10 @@ hawaiian goose	5		夏威夷鹅
 hawaiian guitar	5		夏威夷吉他
 hawaiian shirt	5		花衬衫；夏威夷衬衫
 hawala	10	h'wɑ:lə	n. 哈瓦拉，地下钱庄
-hawed	10	hɒd:	v. （使）向左转, 支吾( haw的过去式和过去分词 )
+hawed	8	hɒd:	v. （使）向左转, 支吾( haw的过去式和过去分词 )
 hawes	8		n. (Hawes)人名；(英)霍斯
 hawfinch	10	'hɔ:fintʃ	n. 蜡嘴鸟(产于欧洲)
-hawing	10	'hɔ:ɪŋ	v. （使）向左转, 支吾( haw的现在分词 )
+hawing	8	'hɔ:ɪŋ	v. （使）向左转, 支吾( haw的现在分词 )
 hawk	5	hɒ:k	n. 鹰, 掠夺者, 鹰派成员	vi. 放鹰行猎, 像鹰一般地袭击, 清嗓, 咳嗽	vt. 捕捉, 咳出, 兜售, 叫卖, 散播
 hawk nose	5	hɔ:k nəuz	鹰钩鼻
 hawk up	5		咳出
@@ -2001,11 +2001,11 @@ hawk-nosed	10	'hɔ:knәjzd	a. 鹰钩鼻子的
 hawkbill	10	'hɔ:kbil	(坩埚用)铁钳, 坩埚钳
 hawke	7		n. 霍克（英格兰人名）
 hawker	7	'hɒ:kә	n. 饲鹰者, 以鹰行猎者, 叫卖小贩	[经] 推车叫卖小贩
-hawkers	10	ˈhɔ:kəz	n. 沿街叫卖者( hawker的复数形式 )
+hawkers	7	ˈhɔ:kəz	n. 沿街叫卖者( hawker的复数形式 )	n. 饲鹰者, 以鹰行猎者, 叫卖小贩	[经] 推车叫卖小贩
 hawkery	10	'hɔ:kәri	鹰舍
 hawkes	7		n. (Hawkes)人名；(英)霍克斯	霍克斯
 hawkeyed	10	'hɔ:ki:d	眼光敏锐的
-hawking	9	'hɔ:kiŋ	n. 利用鹰行猎
+hawking	5	'hɔ:kiŋ	n. 利用鹰行猎
 hawkins	5	'hɔ:kinz	n. 霍金斯（姓氏）
 hawkish	7	'hɒ:kiʃ	a. 像鹰的, 鹰派的, 强硬派的
 hawkite	10	'hɔ:kait	豪卡特炸药
@@ -2017,15 +2017,15 @@ hawkweed	10	'hɒ:kwi:d	n. 山柳菊属植物
 hawley	9		n. (Hawley)人名；(英)霍利
 hawleyite	10	'hɔ:li,ait	方硫镉矿
 haworth	8	'hɔ:әθ, 'hɔ:wәθ	霍沃思(①姓氏 ②Sir Walter Norman, 1883-1950, 英国化学家, 曾获1937年诺贝尔化学奖)
-haws	10	hɔ:z	n. 山楂( haw的名词复数 ); 吆喝牲畜左转; 瞬膜; 呃	v. （使）向左转, 支吾( haw的第三人称单数 )
+haws	8	hɔ:z	n. 山楂( haw的名词复数 ); 吆喝牲畜左转; 瞬膜; 呃	v. （使）向左转, 支吾( haw的第三人称单数 )
 hawse	10	hɒ:z	n. 锚链孔
 hawsehole	10	'hɒ:zhәul	n. 锚链孔
 hawsepipe	10	'hɔ:zpaip	n. (航海)锚链管
 hawser	9	'hɒ:zә	n. 大缆, 系船索, 曳船索
-hawsers	10	ˈhɔ:zəz	n. （供系船或下锚用的）缆索, 锚链( hawser的复数形式 )
+hawsers	9	ˈhɔ:zəz	n. （供系船或下锚用的）缆索, 锚链( hawser的复数形式 )
 hawthorn	6	'hɒ:θɒ:n	n. 山楂
 hawthorne	8		n. 霍桑（男子名）；霍桑（美国加利福尼亚州西南部城市）
-hawthorns	10	ˈhɔ:θɔ:nz	n. <植>山楂树( hawthorn的复数形式 )
+hawthorns	6	ˈhɔ:θɔ:nz	n. <植>山楂树( hawthorn的复数形式 )
 hay	4	hei	n. 干草	vt. 制干草, 供给干草	vi. 晒干草
 hay fever	4	hei ˈfi:və	n. 花粉热; 干草热; 枯草热
 hayashi	10	hɑ:'jɑ:ʃi:	n. 助兴乐(日本的一种独特艺术形式, 是笛和打击乐器合奏的总称)
@@ -2055,12 +2055,12 @@ hayrack	10	'heiræk	n. 草料槽
 hayrake	10	'heɪəreɪk	n. 干草耙, 马拉干草耙
 hayrick	10	'heirik	n. 干草堆
 hayride	8	'heiraid	n. <美>(尤指夜间)乘坐装有干草的大车(或拖橇等)出游
-hays	9	heiz	海斯（姓氏）
+hays	4	heiz	海斯（姓氏）
 hayseed	8	'heisi:d	n. 乡下佬
 haysel	10	'heisl	晒干草季节
 hayshaker	10	ˊheiʃeikә	n. 乡下佬
 haystack	7	'heistæk	n. 干草堆
-haystacks	10	ˈheɪˌstæks	n. 干草堆( haystack的复数形式 )
+haystacks	7	ˈheɪˌstæks	n. 干草堆( haystack的复数形式 )	n. 干草堆
 hayter	9		n. (Hayter)人名；(法)艾泰；(英)海特
 hayward	6	'heiwәd	n. 看管市镇的家畜围篱管理员
 haywire	7	'heiwaiә	[计] 临时的
@@ -2070,26 +2070,26 @@ hazan	10	'hɑ:zn; hɑ'zɑ:n	(=hazzan)(犹太人教堂)合唱指挥, 领唱者
 hazard	4	'hæzәd	n. 冒险, 危险, 机会	vt. 冒...的危险, 赌运气, 使冒危险	[计] 相关危险; 冒险
 hazard insurance	4		灾害险
 hazard pay	4		= danger money
-hazarded	10	ˈhæzədid	v. 冒险做（无把握之事）( hazard的过去式和过去分词 ); 冒险做出; 尝试着做[提出]; 冒…的风险
-hazarding	10	ˈhæzədɪŋ	v. 冒险做（无把握之事）( hazard的现在分词 ); 冒险做出; 尝试着做[提出]; 冒…的风险
+hazarded	4	ˈhæzədid	v. 冒险做（无把握之事）( hazard的过去式和过去分词 ); 冒险做出; 尝试着做[提出]; 冒…的风险
+hazarding	4	ˈhæzədɪŋ	v. 冒险做（无把握之事）( hazard的现在分词 ); 冒险做出; 尝试着做[提出]; 冒…的风险
 hazardous	4	'hæzәdәs	a. 危险的, 冒险的, 碰运气的	[法] 危险的, 冒险的, 碰运气的
 hazardously	10	'hæzədəslɪ	adv. 冒险地, 有危险地
-hazards	10	ˈhæzədz	n. 危险( hazard的名词复数 ); 冒险的事; 危害物; 危险的根源	v. 冒险做（无把握之事）( hazard的第三人称单数 ); 冒险做出; 尝试着做[提出]; 冒…的风险
+hazards	4	ˈhæzədz	n. 危险( hazard的名词复数 ); 冒险的事; 危害物; 危险的根源	v. 冒险做（无把握之事）( hazard的第三人称单数 ); 冒险做出; 尝试着做[提出]; 冒…的风险
 haze	5	heiz	n. 薄雾, 阴霾, 疑惑	vt. 使变朦胧, 使变糊涂	vi. 变朦胧, 变糊涂
-hazed	10	heizd	v. （使）笼罩在薄雾中( haze的过去式和过去分词 ); 戏弄, 欺凌（新生等, 有时作为加入美国大学生联谊会的条件）
+hazed	5	heizd	v. （使）笼罩在薄雾中( haze的过去式和过去分词 ); 戏弄, 欺凌（新生等, 有时作为加入美国大学生联谊会的条件）
 hazel	5	'heizl	n. 榛子, 榛树, 淡褐色	a. 榛树的, 淡褐色的
 hazel hen	5		= hazel grouse
 hazell	8		哈泽尔（人名）
 hazelly	10	heɪ'zelɪ	榛多的
 hazelnut	7	'heizlnʌt	n. 榛实	[医] 榛实
-hazelnuts	10	ˈheɪzəlˌnʌts	n. 榛实( hazelnut的复数形式 )
-hazels	10	ˈheɪzəlz	n. 榛树( hazel的复数形式 ); 榛木
+hazelnuts	7	ˈheɪzəlˌnʌts	n. 榛实( hazelnut的复数形式 )	n. 榛实	[医] 榛实
+hazels	5	ˈheɪzəlz	n. 榛树( hazel的复数形式 ); 榛木	n. 榛子, 榛树, 淡褐色	a. 榛树的, 淡褐色的
 hazemeter	10	'heizimitә	n. (=transmissometer)透程仪(用来测定能见度)
-hazes	10	heiziz	n. （烟尘等的）雾霭( haze的名词复数 ); 迷蒙; 迷糊; （尤指热天引起的）薄雾	v. （使）笼罩在薄雾中( haze的第三人称单数 ); 戏弄, 欺凌（新生等, 有时作为加入美国大学生联谊会的条件）
-hazier	10	ˈheɪzi:ə	a. 有薄雾的( hazy的比较级 ); 模糊的; 不清楚的; 糊涂的
+hazes	5	heiziz	n. （烟尘等的）雾霭( haze的名词复数 ); 迷蒙; 迷糊; （尤指热天引起的）薄雾	v. （使）笼罩在薄雾中( haze的第三人称单数 ); 戏弄, 欺凌（新生等, 有时作为加入美国大学生联谊会的条件）
+hazier	6	ˈheɪzi:ə	a. 有薄雾的( hazy的比较级 ); 模糊的; 不清楚的; 糊涂的
 hazily	9	'heizili	adv. 朦胧地, 模糊地
 haziness	9	'heizinis	n. 朦胧之性质(或状态)	[化] 混浊性; 混浊度
-hazing	8	'heiziŋ	n. 受辱, 被欺侮
+hazing	5	'heiziŋ	n. 受辱, 被欺侮
 hazlitt	8		黑兹利特（人名）
 hazy	6	'heizi	a. 朦胧的, 模糊的, 烟雾弥漫的
 ]=])
@@ -2170,22 +2170,22 @@ head-shrinker	10	'hedʃrɪŋkə	n. 精神病医师
 head-to-head	10	'hedtә'hed	n. 肉搏战, 白刃战
 head-to-toe	10	'hedt'ət'əʊ	adj. 从头到脚的，彻底的
 headache	4	'hedeik	n. 头痛, 令人头痛之事	[医] 头痛
-headaches	10	ˈhedeikiz	n. 头痛( headache的复数形式 ); 令人头痛的事
+headaches	4	ˈhedeikiz	n. 头痛( headache的复数形式 ); 令人头痛的事
 headachy	10	'hed.eiki	a. 头痛的, 令人头痛的
 headage	10	'hedidʒ	n. (动物的)头数
 headband	7	'hedbænd	n. 头巾, 头饰带	[医] 额镜带
-headbands	10	ˈhedˌbændz	n. （扎在额头上的）束发带, 扎头带( headband的复数形式 )
+headbands	7	ˈhedˌbændz	n. （扎在额头上的）束发带, 扎头带( headband的复数形式 )
 headbanger	9	ˈhedbæŋə(r)	n. 随着音乐猛烈摇头晃脑的人, 大声音乐迷
 headboard	7	'hedbɒ:d	n. 床头板
-headboards	10	ˈhedbɔ:dz	n. 床头板( headboard的复数形式 )
+headboards	7	ˈhedbɔ:dz	n. 床头板( headboard的复数形式 )	n. 床头板
 headborough	10	'hed,bʌrә	n. (英国旧时的)下级警官
 headcam	10	'hed.kæm	[网络] 头戴式的设备
 headcheese	10	'hedtʃi:z	n. <美>头肉冻,头肉香肠(常用猪头,猪脚,猪舌等肉制成)
 headcloth	10	'hedklɔθ	n. 包头巾
 headcount	9	ˈhedkaʊnt	n. 点人头数总人数, 职员总数
 headdress	6	'heddres	a. 饰头巾, 头式
-headdresses	10	ˈheddresiz	n. 饰头巾, 头发编梳的式样( headdress的复数形式 )
-headed	6	'hedid	a. 列有标题的, 具有某种类型的头(脑)或头发的
+headdresses	6	ˈheddresiz	n. 饰头巾, 头发编梳的式样( headdress的复数形式 )
+headed	1	'hedid	a. 列有标题的, 具有某种类型的头(脑)或头发的
 header	4	'hedә	n. 收割台	n. 顶梁, 域名	[计] 页眉, 域名, 数据头, 电子邮件头
 headfast	10	'hedfɑ:st;-fæst	n. [船]艏系索
 headfirst	7		adv. 头在前
@@ -2198,39 +2198,39 @@ headgear	7	'hedgiә	n. 头饰, 马首挽具, 井架	[医] 头网, 连轮装置
 headguard	10	hed'ɡɑ:d	n. 橄榄球员[拳击者]的头盔
 headhunt	9	'hedhʌnt	n. 野蛮人猎取人头的出征	v. 出外猎取人头
 headhunter	7	'hedhʌntә	n. (原始社会中)猎取人头者, 物色人才的人
-headhunters	10	ˈhedhʌntəz	n. 猎头; 猎取人头的蛮人, 猎头者; （ headhunter的复数形式 ）
+headhunters	7	ˈhedhʌntəz	n. 猎头; 猎取人头的蛮人, 猎头者; （ headhunter的复数形式 ）
 headhunting	7	ˈhedhʌntɪŋ	v. 出外猎取人头( headhunt的现在分词 )
-headier	10	ˈhedi:ə	a. 易使人醉[发晕]的, 令人陶醉的( heady的比较级 )
+headier	6	ˈhedi:ə	a. 易使人醉[发晕]的, 令人陶醉的( heady的比较级 )
 headily	10	'hedili	adv. 性急地, 任性地
 headiness	10	'hedinis	n. 顽固, 任性, 性急
-heading	3	'hediŋ	n. 标题, 起始字, 方向	[计] 上标题
+heading	1	'hediŋ	n. 标题, 起始字, 方向	[计] 上标题
 headington	8		n. (Headington)人名；(英)黑丁顿
 headkerchief	10	'hed,k\\\\:tʃif	n. 头巾
 headlamp	7	'hedlæmp	n. (汽车的)前灯, (矿工头上的)照明灯, 桅灯
-headlamps	10	ˈhedlæmps	n. （矿工）头上戴的小型照明灯( headlamp的复数形式 )
+headlamps	7	ˈhedlæmps	n. （矿工）头上戴的小型照明灯( headlamp的复数形式 )
 headland	6	'hedlәnd	n. 陆岬, 未耕地
-headlands	10	ˈhedləndz	n. 向水中突出的陆地, 畦头未耕的一条地, 岬( headland的复数形式 )
+headlands	6	ˈhedləndz	n. 向水中突出的陆地, 畦头未耕的一条地, 岬( headland的复数形式 )
 headless	7	'hedlis	a. 无头的, 无领导者的, 无知的
 headley	8		n. (Headley)人名；(英)黑德利
 headlight	5	'hedlait	n. 前灯, 桅灯	[电] 车前灯
-headlights	10	'hedlaɪts	n. （汽车等）的前灯( headlight的复数形式 )
+headlights	5	'hedlaɪts	n. （汽车等）的前灯( headlight的复数形式 )
 headlike	10	'hedlaɪk	a. 似头的, 头状的
 headline	3	'hedlain	n. 大标题, 新闻摘要	vt. 为...做标题, 写标题
-headlined	9		vt. 给…加标题（headline的过去式与过去分词形式）
+headlined	3		vt. 给…加标题（headline的过去式与过去分词形式）
 headliner	7	'hed,lainә(r)	n. (报纸)写标题的记者
-headlines	10	ˈhedlainz	n. 大字标题( headline的名词复数 ); 新闻提要
-headlining	9		n. 顶蓬；顶盖内衬
+headlines	3	ˈhedlainz	n. 大字标题( headline的名词复数 ); 新闻提要
+headlining	3		n. 顶蓬；顶盖内衬
 headlock	8	'hedlɒk	n. (摔跤中的)夹头
 headlong	7	'hedlɒŋ	a. 头向前的, 仓猝而用力的, 轻率的	adv. 头向前地, 猛然地, 用力地
 headman	7	'hedmәn	n. 队长, 首领, 酋长	[经] 领班, 工头
 headmaster	4	'hed'mɑ:stә	n. (中小学)校长, 监工
-headmasters	10	'hedm'ɑ:stərz	n. 私立学校的男校长( headmaster的复数形式 )
+headmasters	4	'hedm'ɑ:stərz	n. 私立学校的男校长( headmaster的复数形式 )
 headmistress	6	'hed'mistris	n. (中小学)女校长
-headmistresses	10	ˈhedˌmɪstrɪsiz	n. 私立学校的女校长( headmistress的复数形式 )
+headmistresses	6	ˈhedˌmɪstrɪsiz	n. 私立学校的女校长( headmistress的复数形式 )
 headmost	10	'hedmәust	a. 最先的
 headnote	5	'hednәut	n. 前言, 眉注, (写在判决书或报告前面的)提要
 headphone	6	'hedfәun	n. 戴在头上的收话器, 耳机	[电] 头载数话器
-headphones	7		n. 听筒；耳机；头戴式受话器（headphone的复数形式）
+headphones	6		n. 听筒；耳机；头戴式受话器（headphone的复数形式）
 headpiece	8	'hedpi:s	n. 头巾, 耳机, 盔, 帽子, (书的)扉页, 头脑, 才智
 headpin	10	'hedpin	n. (保龄球中的)头号木柱
 headplate	10	'hedpleɪt	n. 磁头板
@@ -2238,19 +2238,19 @@ headquarter	6	,hed'kwɔ:tә	vt. 将...的总部设在
 headquarters	3	hed'kwɒ:tәz	n. 总部, 司令部, 总部人员	[经] 本部, 总部, 总署
 headrace	10	'hedreis	n. 导水渠, 送水渠
 headrest	7	'hedrest	n. 头靠, 弹性头垫	[医] 头靠
-headrests	10	ˈhedrests	n. 靠头之物( headrest的复数形式 )
+headrests	7	ˈhedrests	n. 靠头之物( headrest的复数形式 )	n. 头靠, 弹性头垫	[医] 头靠
 headroom	8	'hedru:m	n. 净空, 车身内部高度
 headrope	10	'hedrəʊp	头绳; 帆顶边绳
-heads	10	hedz	a. 正面朝上的
+heads	1	hedz	a. 正面朝上的
 heads-up	10	'hedz'ʌp	a. 足智多谋的
 headsail	10	'hedsәl,-seil	n. (航海)前桅前方的帆
 headscarf	7	ˈhedskɑ:f	n. 女人的头巾
-headscarves	10	ˈhedˌskɑ:fs	n. 女人的头巾( headscarf的复数形式 )
+headscarves	7	ˈhedˌskɑ:fs	n. 女人的头巾( headscarf的复数形式 )
 headset	6	'hedset	n. (一副)耳机	[电] 头载机组
-headsets	10	ˈhedsets	n. 戴在头上的耳机或听筒( headset的复数形式 )
+headsets	6	ˈhedsets	n. 戴在头上的耳机或听筒( headset的复数形式 )
 headshake	10	'hedʃeik	n. (表示拒绝、否定、蔑视、 悲伤等的)摇头
 headship	8	'hedʃip	n. 领导人地位, 能力, 校长职务
-headships	10	ˈhedʃips	n. 领导者或主管人的地位, 职务, 能力( headship的复数形式 )
+headships	8	ˈhedʃips	n. 领导者或主管人的地位, 职务, 能力( headship的复数形式 )
 headshot	9	hed'ʃɒt	拍摄头部
 headshrinker	10	'hedʃriŋkә	n. 精神病医师
 headsman	10	'hedzmәn	n. 刽子手, 捕鲸船船长, 坑内运煤工
@@ -2264,11 +2264,11 @@ headstands	10	'hedstænd	n. 头手倒立	vi. 作头手倒立
 headstart	9		n. 抢先
 headstock	8	'hedstɒk	n. 头座, 机头座	[机] 车头, 主轴台
 headstone	6	'hedstәun	n. 墓石, 基石
-headstones	10	ˈhedˌstəʊnz	n. 墓碑( headstone的复数形式 )
+headstones	6	ˈhedˌstəʊnz	n. 墓碑( headstone的复数形式 )	n. 墓石, 基石
 headstream	10	'hedstri:m	n. 源流
 headstrong	7	'hedstrɒŋ	a. 顽固的, 刚愎的, 任性的
 headteacher	5	hed'ti:tʃər	n. 中小学的校长
-headteachers	9	'hedtiːtʃə	n. [主英国英语]校长
+headteachers	5	'hedtiːtʃə	n. [主英国英语]校长
 headup	10	'hedʌp	na. 指挥；给…加盖子；同“head”	[网络] 车头向上；昂首无惧
 headwaiter	9	hed'weitә	n. 服务员领班
 headwall	9	'hedwɔ:l	斗壁, 端墙
@@ -2278,9 +2278,9 @@ headwaters	7	'hedwɔ:tә(r)	n. 源头, 上游
 headway	6	'hedwei	n. 前进, 航行速度, 进展	[经] 进尺, 钻井
 headwear	9	'hedwɪər	n. 头饰, 吊索
 headwind	8		n. 逆风, 顶风
-headwinds	10	ˈhedˌwɪndz	n. 顶头风, 逆风( headwind的复数形式 )
+headwinds	8	ˈhedˌwɪndz	n. 顶头风, 逆风( headwind的复数形式 )
 headword	8	'hedwә:d	n. 标题字
-headwords	10	ˈhedwə:dz	n. 标题字, 中心词( headword的复数形式 )
+headwords	8	ˈhedwə:dz	n. 标题字, 中心词( headword的复数形式 )
 headwork	10	'hedwә:k	n. 头球能力, 脑力劳动
 heady	6	'hedi	a. 顽固的, 任性的, 性急的, 猛烈的
 heah	10	hiә	adv. <口>=here 多用于黑人英语
@@ -2292,9 +2292,9 @@ heal-all	10	'hi:lɔ:l	n. 万灵药
 healable	10	'hi:leɪbl	a. 可治好的
 healant	10	'hi:lənt	修补剂
 heald	9	hi:ld	n. 综；综框；综线	n. (Heald)人名；(英)希尔德
-healed	9	hi:ld	v. （使）愈合( heal的过去式和过去分词 ); 治愈; （使）结束; 较容易忍受
+healed	4	hi:ld	v. （使）愈合( heal的过去式和过去分词 ); 治愈; （使）结束; 较容易忍受
 healer	5	'hi:lә	n. 医治者, 治疗物	[医] 治病者, 医生, 治病术土, 江湖医
-healers	10	ˈhi:ləz	n. 医治者( healer的复数形式 )
+healers	5	ˈhi:ləz	n. 医治者( healer的复数形式 )	n. 医治者, 治疗物	[医] 治病者, 医生, 治病术土, 江湖医
 healey	6		n. (Healey)人名；(英)希利
 healing	4	'hi:liŋ	a. 治愈的, 恢复健康的	[计] 修复, 恢复
 healingly	10	'hi:lɪŋlɪ	adv. 康复中地, 复原中地
@@ -2326,10 +2326,10 @@ healy	8		希利 Healey的变体	希利
 heaney	9		n. (Heaney)人名；(英)希尼
 heano	10	'bi:nәu	(pl. heanos) [英俚] =beanfeast
 heap	4	hi:p	n. 堆, 许多, 累积	vt. 堆积, 装满	[计] 堆
-heap of times	5		无数次地
+heap of times	4		无数次地
 heapcheck	10	ˊhiːptʃek	堆检查
-heaped	8	hi:pt	a. 盛满的, 满满的	v. 堆积, 聚集(heap的过去式和过去分词)
-heaps	10	hi:ps	adv. 非常, 极其
+heaped	4	hi:pt	a. 盛满的, 满满的	v. 堆积, 聚集(heap的过去式和过去分词)
+heaps	4	hi:ps	adv. 非常, 极其
 heapsort	10	ˊhiːpsɒːt	堆排序
 hear	1	hiә	vt. 听到, 倾听, 听说, 审理	vi. 听见, 听
 hear about	1		听说,听到过
@@ -2341,24 +2341,24 @@ hear reason	1		服从理智,听从忠告
 hear say of	1		据说,听说…
 hear talk of	1		听说,听人谈起
 hear tell of	1		据说,听说…
-heard	10	hә:d	hear的过去式和过去分词
+heard	1	hә:d	hear的过去式和过去分词	vt. 听到, 倾听, 听说, 审理	vi. 听见, 听
 hearer	6	'hiәrә	n. 听者, 听众
-hearers	10	ˈhiərəz	n. 听者, 听众( hearer的复数形式 )
-hearing	2	'hiәriŋ	n. 听, 听觉, 听讯	[医] 听, 听觉
+hearers	6	ˈhiərəz	n. 听者, 听众( hearer的复数形式 )	n. 听者, 听众
+hearing	1	'hiәriŋ	n. 听, 听觉, 听讯	[医] 听, 听觉
 hearing aids	2		助听器
 hearing disorder	3	ˈhiəriŋ disˈɔ:də	听觉障碍
-hearing dog	2	ˈhiəriŋ dɔɡ	n. （经过专门训练为聋人提供帮助的）助聋犬
+hearing dog	1	ˈhiəriŋ dɔɡ	n. （经过专门训练为聋人提供帮助的）助聋犬
 hearing examiner	5	ˈhiəriŋ ɪɡˈzæmɪnə(r)	政府特派调查员
 hearing impairment	4	ˈhiəriŋ imˈpɛəmənt	听力损伤
 hearing-impaired	10	'hɪərɪŋɪmp'eəd	听觉受损的；有听力障碍的
-hearings	10	ˈhiəriŋz	n. 听力( hearing的复数形式 ); 听觉; 听力所及的距离; 听证会
+hearings	1	ˈhiəriŋz	n. 听力( hearing的复数形式 ); 听觉; 听力所及的距离; 听证会
 hearken	8	'hɑ:kәn	vi. 倾听
-hearkened	10	ˈhɑ:kənd	v. 倾听( hearken的过去式和过去分词 )
-hearkening	10	ˈhɑ:kənɪŋ	v. 倾听( hearken的现在分词 )
+hearkened	8	ˈhɑ:kənd	v. 倾听( hearken的过去式和过去分词 )
+hearkening	8	ˈhɑ:kənɪŋ	v. 倾听( hearken的现在分词 )	vi. 倾听
 hearn	8	hә:n	赫恩(Lafcadio, 1850-1904, 加入爱尔兰籍的日本作家, 即小泉八云 Koizumi Yakumo)
 hearsay	6	'hiәsei	n. 传闻, 谣言
 hearse	7	hә:s	n. 灵车
-hearses	10	hə:siz	n. 柩车, 灵车( hearse的复数形式 )	v. 柩车, 灵车( hearse的第三人称单数 )
+hearses	7	hə:siz	n. 柩车, 灵车( hearse的复数形式 )	v. 柩车, 灵车( hearse的第三人称单数 )
 hearst	9	hә:st	n. 赫斯特（姓氏）
 hearstling	10	'hә:stliŋ	[美口]赫斯特报系的人
 heart	1	hɑ:t	n. 心, 心脏, 中心, 内心, 感情, 精神, 心情, 宝贝儿	vt. 鼓励
@@ -2389,43 +2389,43 @@ heart-warming	10	ˈhɑ:tˌwɔ:mɪŋ	a. 激发同情心的, 暖人心房的
 heartache	7	'hɑ:teik	n. 心痛, 悲叹
 heartaches	10	ˈhɑ:teikiz	n. 伤心, 悲痛( heartache的复数形式 )
 heartbeat	5	'hɑ:tbi:t	n. 心跳
-heartbeats	10	ˈhɑ:tbi:ts	n. 心跳, 中心( heartbeat的复数形式 )
+heartbeats	5	ˈhɑ:tbi:ts	n. 心跳, 中心( heartbeat的复数形式 )
 heartbreak	6	'hɑ:tbreik	n. 心碎, 伤心事
 heartbreaker	8	'ha:tbreɪkə	n. 令人伤悲的人[事物]; [戏谑语]（女人的）一绺卷发; 权志龙solo专辑名
 heartbreaking	6	'hɑ:tbreikiŋ	a. 令人悲伤的, 极其累人的, 令人动情的
 heartbreakingly	8		adv. 心碎地
-heartbreaks	10	ˈhɑ:tˌbreɪks	n. 心碎, 断肠( heartbreak的复数形式 )	v. 心碎, 断肠( heartbreak的第三人称单数 )
+heartbreaks	6	ˈhɑ:tˌbreɪks	n. 心碎, 断肠( heartbreak的复数形式 )	v. 心碎, 断肠( heartbreak的第三人称单数 )
 heartbroken	7	'hɑ:tbrәukәn	a. 心碎的
 heartburn	7	'hɑ:tbә:n	n. 胃灼热, 心痛, 妒忌	[医] 胃灼热
 heartburned	10	'hɑːtbɜːn	n. 【病理学】烧心, 胃痛；= heartburning [亦作 brash, cardialgia, pyrosis
 heartburning	10	'hɑ:tbә:niŋ	n. 不满, 强烈的妒忌
 hearted	7	'hɑ:tid	a. 有...心(肠)的
 hearten	7	'hɑ:tn	vt. 使振作, 激励	vi. 振作
-heartened	9	ˈhɑ:tnd	v. 鼓励, 使振作( hearten的过去式和过去分词 )
+heartened	7	ˈhɑ:tnd	v. 鼓励, 使振作( hearten的过去式和过去分词 )
 heartening	7	'hɑ:tәniŋ	a. 鼓舞人心的, 令人振奋的
-heartens	10	ˈhɑ:tnz	v. 鼓励, 使振作( hearten的第三人称单数 )
+heartens	7	ˈhɑ:tnz	v. 鼓励, 使振作( hearten的第三人称单数 )
 heartfelt	6	'hɑ:tfelt	a. 衷心的, 真心真意的
 heartful	10	'hɑ:tfjl	a. 热诚的, 真诚的
 hearth	5	hɑ:θ	n. 炉床, 灶台, 炉边	[化] 锻造炉; 敞炉; 炉缸; 炉床; 火床; 炉膛
 hearthrug	9	'hɑ:θrʌg	n. 壁炉前的地毯
 hearthrugs	10	'hɑːθrʌg	n. 炉前的地毯	a. 如炉边地毯的
-hearths	10	hɑ:θs	n. 壁炉前的地板, 炉床, 壁炉边( hearth的复数形式 )
+hearths	5	hɑ:θs	n. 壁炉前的地板, 炉床, 壁炉边( hearth的复数形式 )
 hearthside	9	'hɑ:θsaid	n. 炉边, 家
 hearthstone	9	'hɑ:θstәun	n. 炉底石, 砌炉石块, 家庭
 hearthstoning	10	'hɑːθstəʊn	n. 壁炉承煤石，炉底石板；(冶矿炉的)底石
-heartier	10	ˈhɑ:ti:ə	a. 亲切的( hearty的比较级 ); 热诚的; 健壮的; 精神饱满的
-hearties	10	ˈhɑ:ti:z	n. 亲切的( hearty的名词复数 ); 热诚的; 健壮的; 精神饱满的
+heartier	5	ˈhɑ:ti:ə	a. 亲切的( hearty的比较级 ); 热诚的; 健壮的; 精神饱满的
+hearties	5	ˈhɑ:ti:z	n. 亲切的( hearty的名词复数 ); 热诚的; 健壮的; 精神饱满的
 heartily	6	'hɑ:tili	adv. 衷心地, 真实地, 热心地
 heartiness	9	'hɑ:tinis	n. 诚实, 热心
 hearting	10	'hɑ:tiŋ	n. 石墙的衬心
 heartland	5	'hɑ:tlænd	n. 心脏地区, 中心地带
-heartlands	10	ˈhɑ:tˌlændz	n. 心脏地带, 中心区域( heartland的复数形式 )
+heartlands	5	ˈhɑ:tˌlændz	n. 心脏地带, 中心区域( heartland的复数形式 )
 heartless	7	'hɑ:tlis	a. 无情的, 无勇气的
 heartlessly	9	'ha:tlisli	adv. 无情地；冷酷地
 heartlessness	9		残酷	无情	冷酷
 heartquake	10	'hɑ:tkweik	n. 惊心动魄,震撼心灵
 heartrending	8	'hɑ:t.rendiŋ	a. 令人心碎的, 悲惨的
-hearts	9		n. 心；中心；内心；同情心；心形物（heart的复数）
+hearts	1		n. 心；中心；内心；同情心；心形物（heart的复数）
 heartsease	10	'hɑ:ts,i:z	n. 心平气和, [植]三色堇
 heartshaped	10	'hɑːtʃeɪpt	a. 心形的
 heartsick	8	'hɑ:tsik	a. 悲痛的, 苦恼的
@@ -2433,7 +2433,7 @@ heartsome	10	'hɑ:tsəm	精神振作的, 欢快的
 heartsore	10	'hɑ:tsɒ:	a. 悲痛的, 忧伤的
 heartstricken	10	'hɑ:tstrikn	a. 悲痛欲绝的
 heartstring	9	'hɑ:tstriŋ	n. 心弦, 内心深外的感情
-heartstrings	10	'hɑ:tstriŋs	n. 心弦
+heartstrings	9	'hɑ:tstriŋs	n. 心弦
 heartthrob	8	'hɑ:tθrɔb	n. 心脏的跳动, 热情, 柔情, (美)(非正式)情人
 heartthrobs	10	'hɑːtθrɒb	n. 柔情；心跳；激情；迷恋的对象
 heartwarming	7	'ha:tˌwɔ:mɪŋ	a. 暖人心房的, 感人的
@@ -2454,10 +2454,10 @@ heat-sensing	10	'hi:ts'ensɪŋ	热灵敏
 heat-set	10	'hi:tset	vt. 对...热定形
 heat-trapping	10	'hi:ttr'æpɪŋ	adj. 吸热的
 heat-treat	10	'hi:ttri:t	vt. 对...热处理
-heated	4	'hi:tid	a. 热的, 激昂的, 兴奋的
+heated	2	'hi:tid	a. 热的, 激昂的, 兴奋的
 heatedly	8	'hi:tidli	adv. 加热地；激昂地, 热情的
 heater	4	'hi:tә	n. 加热器, 灯丝, 加热工	[化] 加热器
-heaters	10	ˈhi:təz	n. 加热器, 炉子( heater的复数形式 )
+heaters	4	ˈhi:təz	n. 加热器, 炉子( heater的复数形式 )
 heath	4	hi:θ	n. 石南荒原, 低矮灌木
 heath hen	4	hi:θ hen	雌黑禽
 heath robinson	4		结构精巧而不实用的
@@ -2474,7 +2474,7 @@ heathenize	10	'hi:ðәnaiz	vi. 使做异教徒	vt. 使成异教徒
 heathenized	10	'hiːðənaɪz	vt. 使成异教徒	vi. 做异教徒
 heathenizing	10	'hiːðənaɪz	vt. 使成异教徒	vi. 做异教徒
 heathenry	10	'hi:ðәnri	n. 信仰异教,[总称]异教徒
-heathens	10	ˈhi:ðənz	n. 不信上帝的人( heathen的名词复数 ); 异教徒; 野蛮人; 未开化的人（常贬）
+heathens	7	ˈhi:ðənz	n. 不信上帝的人( heathen的名词复数 ); 异教徒; 野蛮人; 未开化的人（常贬）
 heather	5	'heðә	n. 石南花	a. 似石南的, 杂色的
 heather bell	5		= bell heather
 heather mixture	5	ˈheðə ˈmikstʃə	n. 杂色毛织品
@@ -2483,16 +2483,16 @@ heathfield	9		n. (Heathfield)人名；(英)希思菲尔德
 heathfowl	10	'hi:θfajl	n. <古>=black grouse
 heathland	8	'hi:θlænd	n. <英>欧石南丛生的荒野
 heathrow	5	'hi:θrәj	n. 希思罗机场（位于英国伦敦）
-heaths	10	hi:θs	n. 满是小石头的荒地( heath的复数形式 ); [植]石南
+heaths	4	hi:θs	n. 满是小石头的荒地( heath的复数形式 ); [植]石南
 heathy	10	'hi:θi	a. 石南的, 灌木丛生的
-heating	3	'hi:tiŋ	n. 加热, 供热, 暖气设备, 供暖系统, 暖气装置	a. 加热的, 供暖的
-heating oil	3	ˈhi:tɪŋ ɔil	民用燃料油
-heating plant	3	ˈhi:tɪŋ plɑ:nt	供暖设备，加热装置
+heating	2	'hi:tiŋ	n. 加热, 供热, 暖气设备, 供暖系统, 暖气装置	a. 加热的, 供暖的
+heating oil	2	ˈhi:tɪŋ ɔil	民用燃料油
+heating plant	2	ˈhi:tɪŋ plɑ:nt	供暖设备，加热装置
 heatings	10	ˈhi:tɪŋz	n. 暖气装置[设备]( heating的名词复数 )
 heaton	8		n. (Heaton)人名；(英)希顿
 heatproof	8	'hi:t'pru:f	a. 抗热的
 heatronic	10	hi:'trɒnik	a. 高频介质加热的
-heats	10	hi:ts	n. 高温( heat的名词复数 ); 压力; （身体的）热度; 激动	v. （使）热( heat的第三人称单数 ); 使激动; 激发; 使兴奋
+heats	2	hi:ts	n. 高温( heat的名词复数 ); 压力; （身体的）热度; 激动	v. （使）热( heat的第三人称单数 ); 使激动; 激发; 使兴奋
 heatshield	10	hi:ts'hi:ld	（太空飞船返回地球时用的）挡热板
 heatstroke	8	'hi:tstrәuk	n. 中暑
 heatwave	8	ˈhi:tweɪv	n. 热浪[波], 酷暑期
@@ -2508,7 +2508,7 @@ heave out of	4		驶出…
 heave to	4	hi:v tu:	使（船）顶风停航, （船）停航
 heave with	4		随着…而上下起伏
 heave-ho	10	'hi:v'hәu	n. 免职, 开除
-heaved	10	hi:vd	v. 举( heave的过去式和过去分词 ); 拉; 扔; 抛
+heaved	4	hi:vd	v. 举( heave的过去式和过去分词 ); 拉; 扔; 抛
 heaven	3	'hevn	n. 天堂, 上帝, 天空
 heaven forbid	4		上天不容, 决无此事
 heaven-born	10	'hevәnbɔ:n	a. 源出上天的, 神圣的
@@ -2522,17 +2522,17 @@ heavenlyminded	10	hevnli:'maɪndɪd	虔诚的, 笃信的
 heavenward	8	'hevnwәd	adv. 朝向天空地, 朝向天国地	a. 朝向天空的, 朝向天国的
 heavenwards	9	'hevәnwәdz	adv. 向天空, 向着天空
 heaver	10	'hi:vә	n. 举物者, 挑夫, 举物装置
-heaves	10	'hi:vz	n. <美>马慢性肺气肿	v. 举( heave的第三人称单数 ); 拉; 扔; 抛
+heaves	4	'hi:vz	n. <美>马慢性肺气肿	v. 举( heave的第三人称单数 ); 拉; 扔; 抛
 heavier-duty	10	'hevɪərdj'u:tɪ	加强式
 heavier-than-air	10	'heviәðәn'eә(r)	a. 比空气重的, 重于空气飞行器的
-heavies	10	ˈheviz	n. 保镖( heavy的复数形式 ); 打手; 烈性啤酒; （尤指）苦啤酒
-heaviest	10	'hevist	a. 最重的（heavy的最高级）
+heavies	1	ˈheviz	n. 保镖( heavy的复数形式 ); 打手; 烈性啤酒; （尤指）苦啤酒
+heaviest	1	'hevist	a. 最重的（heavy的最高级）	a. 重的, 巨大的, 沉重的, 笨重的, 过度的	adv. 沉重地	n. 重物, 严肃角色
 heavily	3	'hevili	adv. 很重地, 严重地, 难以忍受地
 heaviness	7	'hevinis	n. 重, 沉闷, 情绪低落, 忧伤, 迟钝, 笨拙
-heaving	7	'hi:vinŋ	v. 举起（重物）；举起抛出；使起伏；恶心（heave的ing形式）
+heaving	4	'hi:vinŋ	v. 举起（重物）；举起抛出；使起伏；恶心（heave的ing形式）
 heavy	1	'hevi	a. 重的, 巨大的, 沉重的, 笨重的, 过度的	adv. 沉重地	n. 重物, 严肃角色
 heavy bag	2	ˈhevi bæɡ	n. （拳击的）练习袋
-heavy breathing	4	ˈhevi ˈbri:ðɪŋ	哮；大气
+heavy breathing	3	ˈhevi ˈbri:ðɪŋ	哮；大气
 heavy cream	3	ˈhevi kri:m	重力稀奶油
 heavy going	1	ˈhevi ˈgəʊɪŋ	n. 缓慢的进展, 艰难的进展
 heavy hand	1	ˈhevi hænd	高压手段, 强硬措施
@@ -2556,7 +2556,7 @@ heavy-lift	10	'hevi:l'ɪft	重件
 heavy-set	10	ˈhevi set	a. （体格）粗壮的, 敦实的
 heavyset	10	'hevi'set	a. 体格魁伟的
 heavyweight	5	'heviweit	n. 重量级拳击运动员, (非正式)有影响的要人	a. 最重量级的
-heavyweights	10	ˈhevi:ˌweɪts	n. 特别重的人或物( heavyweight的复数形式 ); 要人, 重要的人物
+heavyweights	5	ˈhevi:ˌweɪts	n. 特别重的人或物( heavyweight的复数形式 ); 要人, 重要的人物
 hebden	8		n. (Hebden)人名；(英)赫布登
 hebdo	10	'hebdəʊ	abbr. hebdomadal 七天（的）; 一周（的）; hebdomadaries 七日; hebdomadary 七天的
 hebdomad	10	'hebdәmæd	n. 七天, 一周
@@ -2570,7 +2570,7 @@ hebetic	10	hi'betik	a. 青春期的, 青春期发生的
 hebetude	10	'hebitju:d	n. 无精打采, 愚蠢	[医] 迟钝, 精神迟钝
 hebraization	10	,hi'breiai'zeiʃən; -i'z-	n. Hebraize的变形
 hebrew	5	'hi:bru:	n. 希伯来人, 希伯来语, 犹太人	a. 希伯来人的, 希伯来语的
-hebrews	10	'hi:bru:z	n. [圣经]希伯来书（新约之一卷）
+hebrews	5	'hi:bru:z	n. [圣经]希伯来书（新约之一卷）
 hebridean	8	,hebri'di:әn	a. & n.(英国)赫布里底群岛的(土著或居民)
 hebrides	6	'hebridi:z	赫布里底群岛[英国苏格兰西部]( 被小明奇海峡分为内赫布里底群岛)
 hebron	9	'hi:brәn	希布伦(即哈利勒)
@@ -2581,14 +2581,14 @@ hecht	10	hekt	n. [姓氏]赫奇特; [人名] 赫克特
 heck	4	hek	int. 真见鬼（hell的委婉说法）
 heckelphone	10	'hekәlfәjn	n. [音](比双簧管低八度的)黑克尔管
 heckle	7	'hekl	vt. 诘问, 以麻梳梳理, 激烈质问	n. 针排
-heckled	10	ˈhekəld	v. 责问演说者, 对…起哄( heckle的过去式和过去分词 )
+heckled	7	ˈhekəld	v. 责问演说者, 对…起哄( heckle的过去式和过去分词 )
 heckler	7	'heklә	n. 激烈质问者
-hecklers	10	'heklə	n. 激烈质问者	n. (Heckler)人名；(英)赫克勒；(法)埃克莱；(德)黑克勒
-heckles	10	ˈhekəlz	n. 诘问者( heckle的名词复数 )	v. 责问演说者, 对…起哄( heckle的第三人称单数 )
-heckling	9	ˈhekəlɪŋ	v. 责问演说者, 对…起哄( heckle的现在分词 )
+hecklers	7	'heklə	n. 激烈质问者	n. (Heckler)人名；(英)赫克勒；(法)埃克莱；(德)黑克勒
+heckles	7	ˈhekəlz	n. 诘问者( heckle的名词复数 )	v. 责问演说者, 对…起哄( heckle的第三人称单数 )
+heckling	7	ˈhekəlɪŋ	v. 责问演说者, 对…起哄( heckle的现在分词 )
 heckuva	10	'hekәvә	a. 很难的, 很大的
 hectare	4	'hektɑ:	n. 公顷	[经] 公顷
-hectares	10	ˈhektɛəz	n. 公顷（等于2。471英亩）( hectare的复数形式 )
+hectares	4	ˈhektɛəz	n. 公顷（等于2。471英亩）( hectare的复数形式 )
 hectic	5	'hektik	a. 脸上发红, 发热的, 潮热的, 肺病的	n. 脸红, 潮热病人
 hectically	9		adv. hectic的变形
 hectobar	10	'hektәbɑ:	百巴(气压单位, 1 hbar=10牛顿/米)
@@ -2604,7 +2604,7 @@ hector	5	'hektә	n. 威吓者, 虚张声势的人	vt.vi. 说大话, 吓唬, 折�
 hectored	10	'hektəd	v. 吓唬, 欺凌( hector的过去式和过去分词 )
 hectoring	9	ˈhektərɪŋ	v. 吓唬, 欺凌( hector的现在分词 )
 hectorite	10	'hektә,rait	锂蒙脱石(旧名水辉石), 汉克特石
-hectors	10	'hektəz	n. 暴徒, 威吓者, 作威作福的人( hector的名词复数 )	v. 吓唬, 欺凌( hector的第三人称单数 )
+hectors	5	'hektəz	n. 暴徒, 威吓者, 作威作福的人( hector的名词复数 )	v. 吓唬, 欺凌( hector的第三人称单数 )
 hectostere	10	'hektәstiә	n. 百立方米
 hectowatt	10	'hektәwɔt	百瓦
 hed	@h
@@ -2620,18 +2620,18 @@ hedge in	4	hedʒ in	把…用树篱围起来; 限制, 束缚
 hedge off	4		用树篱隔开, 两面下注
 hedge out	4		用树篱隔开
 hedge-fund	10	hedʒ fʌnd	对冲基金
-hedged	9	hedʒ	vt. 用树篱笆围住；避免作正面答复	vi. 用树篱围住；避免作正面答复	n. 树篱；障碍	n. (Hedge)人名；(英)赫奇
+hedged	4	hedʒ	vt. 用树篱笆围住；避免作正面答复	vi. 用树篱围住；避免作正面答复	n. 树篱；障碍	n. (Hedge)人名；(英)赫奇
 hedgefund	10	hɪdʒ'fʌnd	n. 对冲基金
 hedgehog	5	'hedʒhɒg	n. 豪猪, 刺猬, 难交朋友的人, 防卫森严的阵地
-hedgehogs	10	ˈhedʒˌhɔ:gz	n. 刺猬( hedgehog的复数形式 )
+hedgehogs	5	ˈhedʒˌhɔ:gz	n. 刺猬( hedgehog的复数形式 )	n. 豪猪, 刺猬, 难交朋友的人, 防卫森严的阵地
 hedgehop	10	'hedʒhɒp	vi. 超低空飞行, 话题变来变去
 hedgehopper	10	hedʒ'hɒpə	掠地飞行的飞机[驾驶员]
 hedgepig	10	'hedʒpi^	n. (=hedgehog)[动]刺猬,<美>豪猪	n. [军]棱型拒马障碍物,刺猬弹,反潜火箭,环形筑垒阵地
 hedger	9	'hedʒә(r)	n. 种植(修整)树篱者, 推卸回避的人,骑墙派,作套期保值的人,两方下注者
 hedgerow	5	'hedʒrәu	n. 灌木篱墙
-hedgerows	9	'hedʒrəʊ	n. 灌木树篱
-hedges	10	hedʒz	n. 树篱( hedge的名词复数 ); 保护手段; 防止损失（尤指金钱）的手段
-hedging	8		[经] 平衡交易, 套头交易
+hedgerows	5	'hedʒrəʊ	n. 灌木树篱
+hedges	4	hedʒz	n. 树篱( hedge的名词复数 ); 保护手段; 防止损失（尤指金钱）的手段
+hedging	4		[经] 平衡交易, 套头交易
 hedgy	10	'hedʒi	a. 多灌木树篱的
 hedis	10	hi:'dɪs	abbr. health-care employer data information sets 保健雇员数据信息装置
 hedley	8		n. (Hedley)人名；(英)赫德利
@@ -2646,24 +2646,24 @@ hee-haw	10	ˈhi: hɔ:	n. 驴叫声
 hee-haws	10	hi:hɔ:	n. 驴叫声
 heebie-jeebies	10	'hi:bi'dʒi:biz	n. 神经过敏, 战栗
 heed	5	hi:d	n. 注意, 留心	v. 注意, 留心
-heeded	10	hi:did	v. 听某人的劝告, 听从( heed的过去式和过去分词 ); 变平, 使（某物）变平( flatten的过去式和过去分词 )
+heeded	5	hi:did	v. 听某人的劝告, 听从( heed的过去式和过去分词 ); 变平, 使（某物）变平( flatten的过去式和过去分词 )
 heedful	10	'hi:dful	a. 注意的, 留心的
 heedfully	10	'hi:dfəlɪ	adv. 深切注意地
 heedfulness	10	ˊhiːdfulnis	n. 深切注意
-heeding	10	hi:dɪŋ	v. 听某人的劝告, 听从( heed的现在分词 )
+heeding	5	hi:dɪŋ	v. 听某人的劝告, 听从( heed的现在分词 )
 heedless	7	'hi:dlis	a. 不注意的, 不留心的, 不谨慎的
 heedlessly	9	'hi:dlisli	adv. 掉以轻心地；不加注意地
 heedlessness	9	hi:dlisnis	n. 不注意
-heeds	10	hi:dz	n. 留心, 注意, 听从( heed的名词复数 )	v. 听某人的劝告, 听从( heed的第三人称单数 )
+heeds	5	hi:dz	n. 留心, 注意, 听从( heed的名词复数 )	v. 听某人的劝告, 听从( heed的第三人称单数 )
 heehaw	10	.hi:'hɒ:	n. 驴叫, 狂笑, 傻笑	vi. 驴叫, 狂笑, 傻笑
 heel	3	hi:l	n. 脚后跟, 踵, 后部, 倾侧	vt. 尾随, 装以鞋跟, 倾侧, 追赶	vi. 紧随, 用脚后跟传球
 heel bar	3		立等可取的修鞋店（或修鞋摊）
 heel over	3		倾侧
 heel-dragging	10	'hi:l,dræ^iŋ	n. 迟疑不决, 延滞
 heelball	10	'hi:lbɒ:l	n. 蜡墨上光丸
-heeled	9	hi:ld	a. 有后跟的, 带着钱的, 带手枪的
+heeled	3	hi:ld	a. 有后跟的, 带着钱的, 带手枪的
 heeler	9	'hi:lә	n. 制做鞋跟的工人, 手下, 一帮捧场的人
-heeling	10	'hi:liŋ	n. 倾斜	[化] 后跟革; 鞋后跟革
+heeling	3	'hi:liŋ	n. 倾斜	[化] 后跟革; 鞋后跟革
 heelpiece	9	'hi:lpi:s	n. 鞋后跟	[电] 尖块
 heelplate	10	'hi:lpleit	鞋跟铁片
 heelpost	10	'hi:lpәjst	n. 门柱
@@ -2676,12 +2676,12 @@ hefei	10	'hә'fei	n. 合肥（中国安徽省省会城市）
 heffalump	10	'hefәlʌmp	n. 大象
 heffer	9		n. (Heffer)人名；(德)黑费尔；(法)埃费；(英、瑞典)赫弗
 heft	7	heft	n. 重量, 影响, 重要性	vt. 举起试重量, 举起	vi. 称重量
-hefted	10	heftid	v. 举…以掂重量( heft的过去式和过去分词 ); 举起
-heftier	10	ˈhefti:ə	a. 健壮的( hefty的比较级 ); 高大有力的; 大量的; 数额巨大的
+hefted	7	heftid	v. 举…以掂重量( heft的过去式和过去分词 ); 举起
+heftier	5	ˈhefti:ə	a. 健壮的( hefty的比较级 ); 高大有力的; 大量的; 数额巨大的
 heftily	10	ˊheftili	adv. 重地;肌肉发达地
 heftiness	10	ˊheftinis	n. 重;肌肉发达
-hefting	10	heftɪŋ	v. 举…以掂重量( heft的现在分词 ); 举起
-hefts	10	hefts	v. 举…以掂重量( heft的第三人称单数 ); 举起
+hefting	7	heftɪŋ	v. 举…以掂重量( heft的现在分词 ); 举起
+hefts	7	hefts	v. 举…以掂重量( heft的第三人称单数 ); 举起
 hefty	5	'hefti	a. 重的, 肌肉发达的
 hegarty	8		赫加蒂（人名）
 hegel	7	'hei^l	n. 黑格尔（德国古典唯心主义哲学家）
@@ -2701,14 +2701,14 @@ heidegger	9		海德格尔（人名）
 heidelberg	8	'haidlbә:^	海德尔堡[德意志联邦共和国西南部城市]
 heidi	7	'haidi	n. 海蒂（Adalheid的昵称）
 heifer	7	'hefә	n. 小母牛
-heifers	10	'hefəz	n. 小母牛( heifer的复数形式 )
+heifers	7	'hefəz	n. 小母牛( heifer的复数形式 )	n. 小母牛
 heigh	10	hei	interj. 嗨
 heigh-ho	10	'hei'hәu	interj. 嗨
 height	2	hait	n. 高度, 海拔, 高地, 顶点	[化] 高度
 heighten	5	'haitn	vt. 增高, 提高, 加强	vi. 升高, 变大
 heightened	5	ˈhaitənd	v. （使）变高, （使）增大( heighten的过去式和过去分词 ); （使）提高; （使）加强[重]
-heightening	9		v. 升高（heighten的ing形式）
-heightens	10	ˈhaitənz	v. （使）变高, （使）增大( heighten的第三人称单数 ); （使）提高; （使）加强[重]
+heightening	5		v. 升高（heighten的ing形式）
+heightens	5	ˈhaitənz	v. （使）变高, （使）增大( heighten的第三人称单数 ); （使）提高; （使）加强[重]
 heil	9	'haiәl	int. 嗨(表示欢迎或欢呼)
 heim	9		n. (Heim)人名；(西、法)埃姆；(英、德、匈、罗、捷、瑞典)海姆	海姆
 heimisch	10	'haimiʃ	<德> adj.家常的 , 朴实的 , 不拘礼节的 , 不装模作样的
@@ -2729,18 +2729,18 @@ heir	4	єә	n. 继承人, 嗣子, 后嗣	[法] 继承人, 后嗣
 heir at law	4		法定继承人
 heirdom	10	'eәdәm	n. 继承权, 继承的财产
 heiress	6	'eәris	n. 嗣女, 女继承人	[法] 女继承人
-heiresses	10	ˈeərɪsiz	n. 女继承人, 嗣女( heiress的复数形式 )
+heiresses	6	ˈeərɪsiz	n. 女继承人, 嗣女( heiress的复数形式 )
 heirless	10	'eәlis	a. 无后嗣的, 无继承人的	[法] 无继承人的, 无后嗣的
 heirloom	6	'єәlum	n. 传家宝, 动产继承物	[法] 祖传动产, 传家宝
-heirlooms	10	ˈeəˌlu:mz	n. 祖传遗物, 传家宝( heirloom的复数形式 )
+heirlooms	6	ˈeəˌlu:mz	n. 祖传遗物, 传家宝( heirloom的复数形式 )
 heirship	10	'eәʃip	n. 继承权	[法] 继承, 继承权, 继承资格
 heisenberg	8	'haizәnbә:^	n. 海森堡（德国物理学家）
 heishe	10	'hi:ʃi:	n. (北美印第安人用圆盘形贝壳或银色长珠制成的) 贝壳项链
 heist	7	haist	n. 强夺, 拦劫, 抢劫	vt. 强夺, 拦劫, 抢劫
-heisted	10	haistid	v. 强夺, 拦劫, 抢劫( heist的过去式和过去分词 )
+heisted	7	haistid	v. 强夺, 拦劫, 抢劫( heist的过去式和过去分词 )
 heister	10	'haistә	n. 强盗, 贼
-heisting	10	haistɪŋ	v. 强夺, 拦劫, 抢劫( heist的现在分词 )
-heists	10	haists	n. 强夺, 拦劫, 抢劫( heist的名词复数 )	v. 强夺, 拦劫, 抢劫( heist的第三人称单数 )
+heisting	7	haistɪŋ	v. 强夺, 拦劫, 抢劫( heist的现在分词 )
+heists	7	haists	n. 强夺, 拦劫, 抢劫( heist的名词复数 )	v. 强夺, 拦劫, 抢劫( heist的第三人称单数 )
 heitiki	10	hei'ti:ki	<毛利语>n.(新西兰毛利人的)绿玉人像颈饰
 heize	10	hi:z	v. 升起, 举起
 hejira	10	hɪˈdʒaɪərə, ˈhedʒərə	n. 伊斯兰教纪元
@@ -2753,7 +2753,7 @@ hektostere	10	'hektәstiә(r)	n. 百立方米
 hela	8	'hi:lә,'he-	n. =Hel , cell( 保持在组织培养中的 ) 海拉细胞 ,人宫颈癌传代细胞
 helcology	10	hel'kɔlәdʒi	溃疡学
 helcoma	10	hel'kәumә	角膜溃疡
-held	7	held	hold的过去式和过去分词
+held	1	held	hold的过去式和过去分词	n. 把握, 把持力, 柄, 控制, 掌握, 监禁	vt. 保存, 握住, 拿住, 占据, 持有, 拥有	vi. 支持, 持续, 有效
 heldentenor	10	'heldәn'tenә	<德> n.[音]英雄男高音(歌手)
 heldiver	10	'heldivә	联合掘进机
 hele	10	hi:l	vt. 把…栽入土中
@@ -2782,7 +2782,7 @@ helicar	10	'helikɑ:(r)	n. (陆空两用)直升(飞)机汽车
 helice	8		厚蟹
 heliced	10	'helist,'hi:	a. 以螺旋装饰的
 helicene	10	'helisi:n	螺烯
-helices	10	'helisi:z	helix的复数形式
+helices	8	'helisi:z	helix的复数形式	厚蟹
 helichromy	10	helә'krәumi	天然色照相术
 helichrysum	10	,heli'kraisәm	n. 蜡菊属植物
 helicidin	10	he'lisidin	螺杀菌素
@@ -2805,7 +2805,7 @@ helicopter	3	'helikɒptә	n. 直升机	vt. 由直升机运送	vi. 乘直升机
 helicopter pad	3	ˈhelikɔptə pæd	直升机起落坪
 helicopter view	3	ˈhelikɔptə vju:	（商业用语）通盘检视或检讨某问题
 helicopterist	10	'heli,kɔptәrist	n. 直升机驾驶员
-helicopters	10	'helɪkɒptəz	n. 直升机( helicopter的复数形式 )
+helicopters	3	'helɪkɒptəz	n. 直升机( helicopter的复数形式 )
 helicrystalline	10	,heli'kristәlain	半晶质的, 半结晶的
 helide	10	'hi:lid	氦化物(假想物)
 helidrome	10	'helidrәum	n. 直升飞机机场
@@ -2872,7 +2872,7 @@ heliozoan	10	,hi:liәu'zәuәn	n. & adj.太阳虫目动物(的)
 helipad	8	'helipæd	n. 直升机起飞及降落场,直升机停机坪
 helipod	10	'helipɔd	n. 直升(飞)机吊舱
 heliport	9	'helipɒ:t	n. 直升机机场	[法] 直升机场
-heliports	10	ˈhelipɔ:ts	n. 直升飞机场( heliport的复数形式 )
+heliports	9	ˈhelipɔ:ts	n. 直升飞机场( heliport的复数形式 )
 heliskiing	10	'heli,ski:iŋ	n. 由直升机送上山顶的高山滑雪
 helisoma	10	,hi:lә'sәumә	旋节螺
 helispherical	10	,heli'sferikәl	a. 在球体上成螺旋状缠绕的
@@ -2882,7 +2882,7 @@ helitank	10	'heli,tæŋk	直升水罐飞机
 helium	6	'hi:liәm	n. 氦	[化] 氦
 heliweld	10	'heliweld	赫利焊接(氦气保护焊接)
 helix	7	'hi:liks	n. 螺旋, 螺旋状物, 耳轮	[化] 螺旋
-helixes	10	ˈhi:liksiz	n. 螺旋结构( helix的名词复数 )
+helixes	7	ˈhi:liksiz	n. 螺旋结构( helix的名词复数 )
 helixin	10	'hi:liksin	螺菌素
 helixometer	10	,hi:lik'sɔmitә	窥膛镜
 helixor	10	'hi:liksә	螺旋充气装置
@@ -2928,7 +2928,7 @@ hellkite	10	'helkait	n. 残忍的人
 hello	3	hә'lәu	interj. 喂, 嘿
 hello girl	3	heˈləu ɡə:l	女话务员; 女电话接线员
 hello world	3		你好世界
-hellos	10	heˈləuz	n. 喂( hello的复数形式 )
+hellos	3	heˈləuz	n. 喂( hello的复数形式 )	interj. 喂, 嘿
 helluva	7	'helәvә	a. 很难的, 很大的
 hellward	10	'helwәd	adv. 向地狱
 hellweed	10	'helwi:d	n. 菟丝子属植物
@@ -2938,9 +2938,9 @@ helm	5	helm	n. 舵, 驾驶盘, 枢机, 头盔	vt. 给...掌舵, 指挥, 给...�
 helmet	4	'helmit	n. 钢盔, 盔, 防护帽	vt. 给...戴头盔
 helmeted	8	ˈhelmɪtɪd	头盔状的; 戴头盔
 helmetflower	10	hel'metfləʊə	盔花
-helmets	10	ˈhelmits	n. 头盔( helmet的复数形式 )
+helmets	4	ˈhelmits	n. 头盔( helmet的复数形式 )	n. 钢盔, 盔, 防护帽	vt. 给...戴头盔
 helmholtz	9	'helmhәults	赫尔姆霍茨(①姓氏 ②Hermann Ludwig Ferdinand von, 1821-1894, 德国生理学家
-helming	10	helmɪŋ	v. 舵( helm的现在分词 ); 掌舵; 掌管; 接管
+helming	5	helmɪŋ	v. 舵( helm的现在分词 ); 掌舵; 掌管; 接管
 helminth	9	'helminθ	n. 寄生虫, 蠕虫	[医] 蠕虫, 肠虫
 helminthiasis	10	,helmin'θaiәsis	n. 蠕虫病, 肠虫病	[医] 蠕虫病
 helminthic	10	hel'minθik	a. 肠虫的, 驱虫的	n. 驱虫剂, 杀虫药
@@ -2954,7 +2954,7 @@ helminthosporin	10	hel,minθә'spɔ:rin	长蠕孢素, 三羟基甲基蒽醌
 helminthosporoid	10	helminθә'spɔrɔid	长蠕孢菌状的
 helminthosporol	10	hel,minθә'spɔ:rɔl	长蠕孢(菌)醇
 helmintin	10	'hel,mintin	长蠕菌素
-helms	9		n. 赫尔姆斯（姓氏）
+helms	5		n. 赫尔姆斯（姓氏）
 helmsley	8		n. (Helmsley)人名；(英)赫尔姆斯利
 helmsman	8	'helmzmәn	n. 舵手
 helmut	5		赫尔穆特
@@ -2986,16 +2986,16 @@ help with	1	help wið	帮助（某人）做…; 用…来帮助
 help yourself	1		请自己动手用餐吧
 help-yourself	10	'helpjɔ:'self	adj. (饭馆等)自助的，由顾客自取饭菜的	n. 自助餐
 helpdesk	10	help'desk	n. 帮助台
-helped	7		v. 帮助（help的过去分词）
+helped	1		v. 帮助（help的过去分词）	n. 帮忙, 帮助者, 补救办法, 有益的东西	vt. 帮助, 帮忙, 接济, 治疗, 款待	vi. 有用, 救命, 招待
 helper	4	'helpә	n. 帮忙者, 有益的东西	[机] 助手
 helper cell	4	ˈhelpə sel	协助细胞
 helpful	3	'helpful	a. 有帮助的, 有益的, 有用的
 helpfully	6		adv. 有用地；有益地
 helpfulness	8		n. 有益；有助
-helping	5	'helpiŋ	n. 帮助, 协助, 一份
-helping hand	5	ˈhelpɪŋ hænd	向（需要帮助的人）提供帮助
-helping verb	5	ˈhelpɪŋ və:b	n. 助动词
-helpings	10	ˈhelpɪŋz	n. （食物）的一份( helping的复数形式 ); 帮助, 支持
+helping	1	'helpiŋ	n. 帮助, 协助, 一份
+helping hand	1	ˈhelpɪŋ hænd	向（需要帮助的人）提供帮助
+helping verb	4	ˈhelpɪŋ və:b	n. 助动词
+helpings	1	ˈhelpɪŋz	n. （食物）的一份( helping的复数形式 ); 帮助, 支持
 helpless	4	'helplis	a. 无助的, 无能为力的, 无依无靠的
 helplessly	5		adv. 无能为力地；无助地
 helplessness	6	'helpləsnəs	n. 无可奈何状态, 无能为力; 无助的状态
@@ -3238,7 +3238,7 @@ hemisect	10	'hemisekt	v. 切成对半, 直切成对半
 hemispasm	10	,hemi'spæzm	偏侧痉挛
 hemisphaerium	10	,hemi'sfi:riәm	半球
 hemisphere	4	'hemisfiә	n. 半球, 地球的半面, 大脑半球	[医] 半球
-hemispheres	10	ˈhemiˌsfiəz	n. 半球( hemisphere的复数形式 ); 地球的半球
+hemispheres	4	ˈhemiˌsfiəz	n. 半球( hemisphere的复数形式 ); 地球的半球
 hemispheric	7	'hemɪˌsfɪrɪk	半球形的
 hemispherical	9		[化] 半球形的
 hemispheroid	10	hemi'sfiәrɔid	n. 半球体
@@ -3251,12 +3251,12 @@ hemitrope	10	'hemitrәup	a. 半体双晶的
 hemitropous	10	'hemɪtrəpəs	横生的
 hemitropy	10	'hemɪtrəpɪ	半体双晶
 hemline	8	'hemlain	n. 底缘, 底边
-hemlines	10	ˈhemlainz	n. 底缘, 底边( hemline的复数形式 )
+hemlines	8	ˈhemlainz	n. 底缘, 底边( hemline的复数形式 )
 hemlock	7	'hemlɒk	n. 毒芹属植物, 铁杉	[医] 毒茴类毒草(如毒茴、毒芹), 铁杉属植物, 铁杉
-hemmed	9	hemd	v. 缝…的褶边( hem的过去式和过去分词 ); 包围
+hemmed	6	hemd	v. 缝…的褶边( hem的过去式和过去分词 ); 包围
 hemmel	10	'hemiәl	田间干草棚
 hemmer	10	'hemә	n. 缝边者, 缝边器
-hemming	8	'hemiŋ	[机]卷边
+hemming	6	'hemiŋ	[机]卷边
 hemoagglutinin	10	,hi:mәuә'^lu:tinin	血红素凝结素
 hemoblast	10	'hi:mәblæst	n. 血小板, 成血细胞	[医] 成血细胞, 血原细胞
 hemochrome	10	'hi:mәkrәjm,'hem-	n. <美>=haemochrome
@@ -3335,7 +3335,7 @@ hemorheology	10	,hi:mɔri'ɔlәdʒi	血液流变学
 hemorrhachis	10	hi:'mɔrәkis	(=hematorrhachis)椎管内出血
 hemorrhage	7	'hemәridʒ	n. 出血	[医] 出血
 hemorrhagic	8		a. 出血	[医] 出血的
-hemorrhaging	8		n. 出血, 溢血	v. 大出血; 损失(hemorrhage的ing形式)
+hemorrhaging	7		n. 出血, 溢血	v. 大出血; 损失(hemorrhage的ing形式)
 hemorrhinia	10	,hemә'rainiә	鼻出血, 衄血
 hemorrhoea	10	,hemә'ri:ә	(=hemorrhea)大出血
 hemorrhoid	8	'hemәrɔid	n. 痔, 痔疮	[医] 痔
@@ -3365,7 +3365,7 @@ hempen	10	'hempәn	a. 大麻制的, 大麻的
 hempseed	10	'hempsi:d	n. <俚>该处绞刑的人,无恶不做的人, 大麻籽(可作鸟食)
 hempstead	8	'hempsted	n. 亨普斯特德（美国地名）
 hempy	10	'hempi	a. <苏>爱恶作剧的, 似麻的
-hems	10	hemz	n. 布的褶边, 贴边( hem的名词复数 ); 短促的咳嗽	v. 缝…的褶边( hem的第三人称单数 ); 包围
+hems	6	hemz	n. 布的褶边, 贴边( hem的名词复数 ); 短促的咳嗽	v. 缝…的褶边( hem的第三人称单数 ); 包围
 hemstitch	10	'hemstitʃ	n. 抽丝线迹	vt. 用抽丝法做花边
 hemstitched	10	ˈhemstitʃt	v. 抽丝做花边, 结垂迹( hemstitch的过去式和过去分词 )
 hemstitcher	10	'hemstɪtʃər	缝纫机上用于抽绣的附加装置
@@ -3386,7 +3386,7 @@ henceforth	6	hens'fɒ:θ	adv. 自此以后, 今后
 henceforward	8	hents'fɔ:wәd	adv. 从今以后, 今后
 hench	10	hɛn(t)ʃ	a. 健美：这个词多被用来形容身材强壮、健美、肌肉发达的男士
 henchman	7	'hentʃmәn	n. 忠实追随者, 党羽, 跟踪者	[法] 亲信, 心腹, 顺从者
-henchmen	10	'hentʃmən	n. 追随者（henchman复数）；亲信；心腹
+henchmen	7	'hentʃmən	n. 追随者（henchman复数）；亲信；心腹
 hencoop	10	'henku:p	n. 鸡笼, (大学)女生宿舍
 hendecagon	10	hen'dekәgɒn	n. 十一边形, 十一角形
 hendecahedral	10	-drәl	a. 十一面体的
@@ -3411,7 +3411,7 @@ hendry	5		n. (Hendry)人名；(英)亨德里
 henge	9	hendʒ	n. （史前英格兰人的）圆形石结构, 圆形木结构
 henhearted	10	'hen,hɑ:tid	a. 懦弱的, 胆小的
 henhouse	8	'henhaus	n. 鸡舍
-henhouses	10	ˈhenhausiz	n. 鸡舍( henhouse的名词复数 )
+henhouses	8	ˈhenhausiz	n. 鸡舍( henhouse的名词复数 )
 heniquen	10	'henikin	n. =henequen
 henkel	9		n. 德国汉高（德国化学公司）
 henley	5	'henli	n. 亨利（姓氏）；亨里（英国诗人）
@@ -3445,7 +3445,7 @@ henry vi	4		un. 亨利六世
 henry vii	4		亨利七世（人名）
 henry viii	5		n. 亨利八世 (戏剧)
 henrys	10	'henri:z	n. 亨利（电感单位）( henry的名词复数 )
-hens	8	henz	n. 母鸡( hen的名词复数 ); 雌禽
+hens	4	henz	n. 母鸡( hen的名词复数 ); 雌禽
 henson	8		亨森（英格兰人姓氏）
 hent	10	hent	vt. 抓；捕获
 hentriacontane	10	'hen,traiә'kɔn,tein	三十一(碳)烷
@@ -3590,12 +3590,12 @@ hepzibah	7	'hepzəbə	赫普泽伯(女子名)
 her	1	hә:	pron. 她的, 她
 hera	9	'hiәrә	n. 赫拉(<<宙斯神之妻)
 herald	5	'herәld	n. 使者, 传令官, 先驱	vt. 预报, 宣布, 传达, 欢呼
-heralded	10	ˈherəldid	v. 预示( herald的过去式和过去分词 ); 宣布（好或重要）
+heralded	5	ˈherəldid	v. 预示( herald的过去式和过去分词 ); 宣布（好或重要）
 heraldic	7	he'rældik	a. 纹章学的, 纹章的, 传令官的
-heralding	10	ˈherəldɪŋ	v. 预示( herald的现在分词 ); 宣布（好或重要）
+heralding	5	ˈherəldɪŋ	v. 预示( herald的现在分词 ); 宣布（好或重要）
 heraldist	10	'herәldist	n. 纹章学家
 heraldry	8	'herәldri	n. 纹章学, 纹章, 家徽
-heralds	10	ˈherəldz	n. 使者( herald的名词复数 ); 预报者; 预兆; 传令官	v. 预示( herald的第三人称单数 ); 宣布（好或重要）
+heralds	5	ˈherəldz	n. 使者( herald的名词复数 ); 预报者; 预兆; 传令官	v. 预示( herald的第三人称单数 ); 宣布（好或重要）
 herb	3	hә:b	n. 药草, 香草	[医] 草, 草本, 草药
 herb christopher	3		累叶升麻
 herb doctor	3	hə:b ˈdɔktə	n. 草药医生
@@ -3607,7 +3607,7 @@ herbage	9	'hә:bidʒ	n. 草本, 草, 草的柔软部分	[医] 草本植物, 多�
 herbal	5	'hә:bәl	a. 草药的	[医] 本草书
 herbalism	9	'hә:bәlism	n. 药草学
 herbalist	7	'hә:bәlist	n. 草药医生	[医] 草药医
-herbalists	10	ˈɜ:bəlɪsts	n. 种草药的人, 草药商, 草药医生( herbalist的复数形式 )
+herbalists	7	ˈɜ:bəlɪsts	n. 种草药的人, 草药商, 草药医生( herbalist的复数形式 )
 herbaria	10	hɜ:'beərɪə	n. 腊叶集, 干燥标本集( herbarium的名词复数 )
 herbarium	8	hә:'beәriәm	[医] 植物标本室, 蜡叶标本
 herbariums	10	hə:ˈbɛəriəmz	n. 腊叶集, 干燥标本集( herbarium的名词复数 )
@@ -3618,10 +3618,10 @@ herbert	4	'hә:bәt	n. 赫伯特（男人名）
 herbescent	10	h\\\\:'besәnt,'\\\\:-	a. (植物)草本的, 似草的
 herbicidal	10	'hə:bisaid, 'hə:bə.said	a. 灭草的, 除莠的(herbicide的变形)
 herbicide	6	'hә:bisaid	n. 除草剂	[化] 除草剂
-herbicides	10	'hɜ:bɪsaɪdz	n. 灭草剂( herbicide的复数形式 )
+herbicides	6	'hɜ:bɪsaɪdz	n. 灭草剂( herbicide的复数形式 )	n. 除草剂	[化] 除草剂
 herbiferous	10	hә:'bifәrәs	a. 长草的
 herbivore	7	'hә:bivɒ:	n. 草食动物
-herbivores	10	'hɜ:bɪvɔ:z	n. 食草动物( herbivore的复数形式 )
+herbivores	7	'hɜ:bɪvɔ:z	n. 食草动物( herbivore的复数形式 )
 herbivorous	8	hә'bivәrәs	a. 食草的	[医] 草食的, 食草的
 herbivory	10	'hɜ:bɪvərɪ	n. 食草, 食植物（习惯）
 herbless	10	'h\\\\:blis,'\\\\:-	a. 无草的,缺乏草本植物的
@@ -3645,16 +3645,16 @@ herd	4	hә:d	n. 兽群, 人群, 牧人	vt. 群集, 使成群, 放牧	vi. 聚在�
 herd back	4		把…赶回
 herd together	4		成群
 herdbook	8	'hә:dbuk	n. 良种登记册
-herded	10	hə:did	v. 群集, 纠结( herd的过去式和过去分词 ); 放牧; （使）向…移动
+herded	4	hə:did	v. 群集, 纠结( herd的过去式和过去分词 ); 放牧; （使）向…移动
 herder	7	'h\\\\:dә(r)	n. 牧人, (美)(非正式)监狱看守	[计] 首部, 首标, 标题, 头标, 报头, 管座, 端板
 herderite	10	'hәdә,rait	磷铍钙石
-herders	10	'hə:də	n. 牧人；（美俚）监狱看守
+herders	7	'hə:də	n. 牧人；（美俚）监狱看守
 herdic	10	'hә:dik	n. <美>赫狄克式马车(一种两旁有座位,车门在后的两轮或四轮马车)
-herding	8		n. 集中畜群；畜牧
+herding	4		n. 集中畜群；畜牧
 herdman	10	'h\\\\:dmәn	n. <废>牧人
-herds	10	hə:dz	n. 兽群( herd的名词复数 ); 牧群; 人群; 群众	v. 群集, 纠结( herd的第三人称单数 ); 放牧; （使）向…移动
+herds	4	hə:dz	n. 兽群( herd的名词复数 ); 牧群; 人群; 群众	v. 群集, 纠结( herd的第三人称单数 ); 放牧; （使）向…移动
 herdsman	7	'hә:dzmәn	n. 牧人, 牧主
-herdsmen	10	'hɜːdzmən	n. 牧人
+herdsmen	7	'hɜːdzmən	n. 牧人
 here	1	hiә	adv. 在这里, 此时, 这里	n. 这里
 here and now	1		此时此地
 here and there	1		各处, 到处, 四处
@@ -3699,14 +3699,14 @@ hereof	9	.hiәr'ɒv	adv. 于此, 关于此点
 hereon	10	.hiәr'ɒn	adv. 关于此, 在此, 从此
 heres	10	'hiәri:z	n. 继承者
 heresiarch	10	he'ri:ziɑ:k	n. 异教创始人, 异教首领
-heresies	10	ˈherɪsi:z	n. 异端邪说, 异教( heresy的名词复数 )
+heresies	6	ˈherɪsi:z	n. 异端邪说, 异教( heresy的名词复数 )
 heresimach	10	he'ri:zimæk	n. 与异教 ( 或异教徒 ) 积极斗争的人
 heresiography	10	he,ri:zi'ɔ^rәfi	n. 关于异教的论著
 heresiologist	10	he,rizi'ɔlәdʒist	n. 异教研究者, 论述异教者
 heresy	6	'herәsi	n. 异端, 异教	[法] 异端邪说, 异教, 信奉异教
 heretic	7	'herәtik	n. 异教徒, 异端者
 heretical	7	hi'retikәl	a. 异教的, 异端的
-heretics	10	ˈherɪtɪks	n. 持异端者( heretic的复数形式 )
+heretics	7	ˈherɪtɪks	n. 持异端者( heretic的复数形式 )	n. 异教徒, 异端者
 hereto	8	.hiәr'tu:	adv. 到此为止, 关于这个	[法] 至此为止, 至此
 heretofore	7	.hiәtu'fɒ:	adv. 直到此时, 此时以前, 迄今
 hereunder	10	hiәr'ʌndә	adv. 在下面	[法] 在下面
@@ -3735,7 +3735,7 @@ hermaic	10	h\\\\:'meiik	a. 赫尔密斯方形石柱的
 herman	6	'hә:mәn	n. 赫尔曼（男子名）
 hermann	7		n. 赫尔曼（男子名）
 hermaphrodite	8	hә:'mæfrәdait	n. 具有两性者, 阴阳人, 两性体	a. 雌雄同体的
-hermaphrodites	10	hə:ˈmæfrədaits	n. <动>两性体, 雌雄同体( hermaphrodite的复数形式 )
+hermaphrodites	8	hə:ˈmæfrədaits	n. <动>两性体, 雌雄同体( hermaphrodite的复数形式 )
 hermaphroditic	9	hә:.mæfrә'ditik	a. 两性的, 雌雄同体的	[医] 两性畸形的, 半阴阳的, 雌雄同体的
 hermaphroditism	10	hә:'mæfrә.daitizm	n. 雌雄同体性	[医] 两性畸形, 半阴阳, 雌雄同体性
 hermathene	10	hә:'mæθi:n	置于柱顶的希腊智慧女神雅典娜头像
@@ -3755,7 +3755,7 @@ hermione	10	hə:'maiəni	n. 赫尔迈厄尼（女子名）；希腊神话Menelzu
 hermit	7	'hә:mit	n. 隐士, 隐居者
 hermitage	7	'hә:mitidʒ	n. 隐士住处, 茅庐, 冷落僻静的住处, 修道院, 隐士生活
 hermitry	10	'h\\\\:mitri	n. 隐居(生活),遁世
-hermits	10	ˈhə:mits	n. （尤指早期基督教的）隐居修道士, 隐士, 遁世者( hermit的复数形式 )
+hermits	7	ˈhə:mits	n. （尤指早期基督教的）隐居修道士, 隐士, 遁世者( hermit的复数形式 )
 hern	10	hә:n	n. 苍鹭；青鹭
 hernandez	9		n. 赫尔南德斯（墨西哥足球运动员）
 hernando	9		埃尔南（人名）	赫尔南多（美国城市）
@@ -3780,12 +3780,12 @@ heroically	7	hə'rəʊɪklɪ	adv. 英雄地; 超人地; 冒险地; 庞大地
 heroicize	10	hi'rəuisaiz	vt. ＝ heroize
 heroicomic	10	hi,rәui'kɔmik	a. (诗文)英雄喜剧的,滑稽讽刺的,戏谑性的
 heroicomical	10	hi,rәui'kɔmikәl	a. (诗文)英雄喜剧的,滑稽讽刺的,戏谑性的
-heroics	7		n. 英雄壮语
+heroics	4		n. 英雄壮语
 heroify	10	hi'rәuifai	使英雄化
 heroin	4	'herәuin	n. 海洛因, 吗啡	[化] 海洛因; 二醋吗啡; 二乙酰吗啡
 heroin addiction	4	ˈherəʊɪn əˈdɪkʃən	白粉毒瘾
 heroine	5	'herәuin	n. 巾帼英雄, 烈妇, 女主角	[化] 海洛因; 二醋吗啡; 二乙酰吗啡
-heroines	10	'herəʊɪnz	n. 女英雄, 女主角( heroine的复数形式 )
+heroines	5	'herəʊɪnz	n. 女英雄, 女主角( heroine的复数形式 )
 heroinomania	10	herәinәu'meinjә	(=heroinism)海洛因瘾
 heroise	10	'hiәrәjaiz	v. <主英>=heroize
 heroism	6	'herәuizm	n. 英勇, 勇敢事迹, 豪侠行为
@@ -3794,7 +3794,7 @@ heron	5	'herәn	n. 鹭
 heroner	10	'her(ə)n	希伦(男子名)[亦作 Hero]
 heronite	10	'herә,nait	正球霓沸岩
 heronry	10	'herәnri	n. 鹭巢群
-herons	10	'herənz	n. <动>鹭( heron的复数形式 )
+herons	5	'herənz	n. <动>鹭( heron的复数形式 )	n. 鹭
 heronsew	10	'herәnsәj	n. <英方>= hernshaw
 herophilus	10	hi'rɔfiləs	希罗菲勒斯(公元前335?～前280?，古希腊外科医师、解剖学家)
 herp	10	hɜːp	abbr. herpetologist 爬虫学家; herpetology 爬虫学
@@ -3813,7 +3813,7 @@ herrerite	10	'herә:rait	铜菱锌矿
 herrick	8	'herik	赫里克(姓氏)
 herring	5	'heriŋ	n. 青鱼, 鲱
 herringbone	8	'heriŋbәun	n. 鲱鱼鱼骨, 交叉缝式, 人字形	a. 人字形的	v. (使)成人字形
-herrings	10	ˈherɪŋz	n. 鲱鱼( herring的复数形式 ); 转移注意力的话题
+herrings	5	ˈherɪŋz	n. 鲱鱼( herring的复数形式 ); 转移注意力的话题
 herriot	8	er'jәu	赫里欧(①姓氏 ②Edouard, 1872-1957, 法国政治家, 1924-1925及1932任法国总理)
 herry	10	'heri	vt. 掠夺；折磨
 hers	3	hә:z	pron. 她的
@@ -3840,11 +3840,11 @@ hesitant	5	'hezitәnt	a. 迟疑的, 踌躇的, 犹豫不定的
 hesitantly	7		adv. 迟疑地；踌躇地
 hesitate	3	'heziteit	vi. 犹豫, 迟疑, 踌躇, 支吾, 停顿
 hesitate at nothing	3		对什么事都毫不迟疑
-hesitated	10	'hezɪteɪtɪd	v. 犹豫( hesitate的过去式和过去分词 ); 吞吞吐吐; 顾虑; 停顿
-hesitates	10	ˈheziteits	v. 犹豫( hesitate的第三人称单数 ); 吞吞吐吐; 顾虑; 停顿
+hesitated	3	'hezɪteɪtɪd	v. 犹豫( hesitate的过去式和过去分词 ); 吞吞吐吐; 顾虑; 停顿
+hesitates	3	ˈheziteits	v. 犹豫( hesitate的第三人称单数 ); 吞吞吐吐; 顾虑; 停顿
 hesitatingly	9		adv. 踌躇地, 含糊地, 犹豫地
 hesitation	4	.hezi'teiʃәn	n. 犹豫, 踌躇, 含糊, 口吃, 暂停	[计] 暂停
-hesitations	10	ˌhezɪˈteɪʃənz	n. 犹豫( hesitation的复数形式 ); 踌躇; 犹豫（之事或行为）; 口吃
+hesitations	4	ˌhezɪˈteɪʃənz	n. 犹豫( hesitation的复数形式 ); 踌躇; 犹豫（之事或行为）; 口吃
 hesitative	10	'heziteitiv	a. 支吾其辞的
 heslop	8		n. (Heslop)人名；(英)赫斯洛普
 hesped	10	'hesped	n. (犹太人葬礼上的)悼词
@@ -3859,7 +3859,7 @@ hest	10	hest	n. <古>命令, 训谕
 hester	8	'hestә	n. 海丝特（女子名, 等于Esther）
 hesternal	10	hes't\\\\:nәl	a. 昨天的, 昔日的
 heston	8		赫斯顿
-het	10	het	abbr. 重型设备运输车（Heavy Equipment Transporter）
+het	2	het	abbr. 重型设备运输车（Heavy Equipment Transporter）
 hetaera	10	hi'tiәrә	n. 古希腊的高级妓女, 名妓,妾,交际花
 hetaerism	10	hi'ti:rizәm	n. 纳妾制, (原始社会的)群婚
 hetaerolite	10	hi'ti:rә,lait	棵炭
@@ -3921,7 +3921,7 @@ heterocomplex	10	,hetәrә'kɔmpleks	杂合物
 heteroconjugate	10	,hetәrә'kɔndʒu^it	复共轭对配合物
 heterocrine	10	'hetәrәkrain,-krin	a. (腺)多种分泌的
 heterocyclic	9	.hetәrәu'saiklik	a. 杂环的, 不同环式的	[医] 杂环的
-heterocyclics	10	,hetәrә'saikliks	杂环族化合物
+heterocyclics	9	,hetәrә'saikliks	杂环族化合物
 heterocytolysin	10	,hetәrә,sai'tɔlisin	异种细胞溶素
 heterodactyl	10	hetərə'dæktɪl	a. 异趾的	n. 异趾足鸟
 heterodesmic	10	,hetәrәu'desmik	a. [晶]杂键的
@@ -4030,7 +4030,7 @@ heterosexist	9		蔑视同性恋者的异性恋主义者
 heterosexual	5	.hetәrә'sekʃuәl	a. 异性的, 异性爱的	n. 异性恋的人
 heterosexuality	8	,hetәrәu,seksju'æliti	n. 异性爱	[医] 异性性欲
 heterosexually	9		异性恋的
-heterosexuals	10	ˌhetərəuˈseksjuəlz	a. 异性恋的; 不同性别的	n. <心>异性恋的（ heterosexual的复数形式 ）
+heterosexuals	5	ˌhetərəuˈseksjuəlz	a. 异性恋的; 不同性别的	n. <心>异性恋的（ heterosexual的复数形式 ）
 heteroside	10	'hetәrәusaid	葡萄(糖)苷, 配糖物, 异糖苷
 heterosis	10	,hetә'rәusis	n. 杂种优势	[医] 杂种优势
 heterosmia	10	hetә'rɔsmiә	嗅觉异常
@@ -4077,17 +4077,17 @@ heuchera	9	'hju:kәrә, 'hɔi-	n. [植]矾根属植物
 heurism	10	'hjjәrizәm	n. 启发式教育法
 heuristic	7	hju'ristik	a. 启发式的, 探索的	n. 启发式教育法
 heuristically	9		启发式地
-heuristics	8		[计] 启发式方法, 探试法	[化] 启发式
+heuristics	7		[计] 启发式方法, 探试法	[化] 启发式
 heveene	10	hi'vi:n	劈枋(材)(削去圆材四周所造成的木材)
 hew	7	hju:	vt. 砍, 砍倒, 砍成	vi. 砍, 劈, 坚持
-hewed	10	hju:d	v. （用斧、刀等）砍、劈( hew的过去式和过去分词 ); 砍成; 劈出; 开辟
+hewed	7	hju:d	v. （用斧、刀等）砍、劈( hew的过去式和过去分词 ); 砍成; 劈出; 开辟
 hewer	9	'hju:ә	n. 砍伐者, 煤矿工
 hewett	9	'hju:it	n. 休伊特（男子名）
-hewing	10	hju:ɪŋ	v. （用斧、刀等）砍、劈( hew的现在分词 ); 砍成; 劈出; 开辟
+hewing	7	hju:ɪŋ	v. （用斧、刀等）砍、劈( hew的现在分词 ); 砍成; 劈出; 开辟
 hewitt	6		n. 翰威特（公司名）；休伊特（姓氏）
 hewlett	7		n. 休利特（姓氏）
-hewn	7	'hju:n	vbl.hew的过去分词
-hews	10	hju:z	v. （用斧、刀等）砍、劈( hew的第三人称单数 ); 砍成; 劈出; 开辟
+hewn	7	'hju:n	vbl.hew的过去分词	vt. 砍, 砍倒, 砍成	vi. 砍, 劈, 坚持
+hews	7	hju:z	v. （用斧、刀等）砍、劈( hew的第三人称单数 ); 砍成; 劈出; 开辟
 hewson	9		n. (Hewson)人名；(英)休森
 hex	7	heks	n. 十六进制, 巫婆, 妖法	vt. 施魔法于	vi. 施魔法	[计] 十六进制
 hexa	10	'heksə	n. 六
@@ -4100,7 +4100,7 @@ hexaemeron	10	,heksә'emәrɔn	n. 创世之六日, 关于创世之论说
 hexafluoride	10	,heksə'flju:ərid, -'flɔ:-	n. 六氟化物
 hexagon	8	'heksәgәn	n. 六角形, 六边形	[机] 六角, 六角形, 六角边
 hexagonal	7	hek'sægәnәl	a. 六角形的, 六边的, 底面为六角的	[医] 六角形的
-hexagons	10	'heksəɡənz	n. 六边形, 六角形( hexagon的复数形式 )
+hexagons	8	'heksəɡənz	n. 六边形, 六角形( hexagon的复数形式 )
 hexagram	10	'heksә^ræm	六角星形,[数]六线形
 hexagynous	10	hek'seɪdʒaɪnəs	六雌蕊的
 hexahedra	10	heksə'hedrə	n. 六面体( hexahedron的名词复数 )
@@ -4136,7 +4136,7 @@ hexenoic	10	'heksinɔik	己烯的
 hexenol	10	'heksinɔl	己烯醇
 hexenone	10	'heksinәun	己烯酮
 hexerei	10	,heksә'rai	n. 巫术
-hexes	10	heksiz	n. 十六进制, 巫婆, 妖法( hex的名词复数 )
+hexes	7	heksiz	n. 十六进制, 巫婆, 妖法( hex的名词复数 )
 hexestrol	10	hek'sestrәl	己雌酚
 hexham	8		n. 赫克瑟姆 (英国国会选区)
 hexichol	10	'heksikɔl	二(三氯甲基)苯
@@ -4185,7 +4185,7 @@ hi	3	hai	interj. 喂
 hi-fi	10	'haifai	n. 高保真度	a. 高保真度的
 hi-hat	10	hai hæt	n. 踩钹
 hi-jack	10	hai dʒæk	劫道
-hi-jacking	10	'hɑɪdʒækɪŋ	n. 劫持（hijack的现在分词）
+hi-jacking	10	'hɑɪdʒækɪŋ	n. 劫持（hijack的现在分词）	劫道
 hi-lite	10	'haɪl'ɪt	图像最亮部分; 高亮度
 hi-lo	10	hai ləu	abbr. high-low 高-低光（汽车头灯的）
 hi-tech	10	'haɪ'tek	a. 高技术的
@@ -4203,9 +4203,9 @@ hibernaculum	10	,haibә'nækjulәm	n. 冬眠场所, 越冬芽
 hibernal	10	hai'bә:nl	a. 冬天的, 寒冷的
 hibernant	10	'haibәnәnt	a. 冬眠的	n. 冬眠动物
 hibernate	7	'haibәneit	vi. 过冬, 冬眠, 避寒
-hibernated	10	ˈhaɪbəˌneɪtid	v. （某些动物）冬眠, 蛰伏( hibernate的过去式和过去分词 )
-hibernates	10	ˈhaɪbəˌneɪts	v. （某些动物）冬眠, 蛰伏( hibernate的第三人称单数 )
-hibernating	9	ˈhaɪbəˌneɪtɪŋ	v. （某些动物）冬眠, 蛰伏( hibernate的现在分词 )
+hibernated	7	ˈhaɪbəˌneɪtid	v. （某些动物）冬眠, 蛰伏( hibernate的过去式和过去分词 )
+hibernates	7	ˈhaɪbəˌneɪts	v. （某些动物）冬眠, 蛰伏( hibernate的第三人称单数 )
+hibernating	7	ˈhaɪbəˌneɪtɪŋ	v. （某些动物）冬眠, 蛰伏( hibernate的现在分词 )
 hibernation	7	.haibә'neiʃәn	n. 过冬, 冬眠, 避寒	[医] 冬眠, 冬蛰
 hibernator	10	'haɪbəneɪtə	冬眠的动物
 hibernian	9	hai'bә:niәn	a. 爱尔兰的	n. 爱尔兰人
@@ -4214,15 +4214,15 @@ hibiscuses	10	hɪ'bɪskəs	n. 木槿；芙蓉花
 hibulking	10	'haibʌlkiŋ	高膨体(变形)
 hic	9	hik	[计] 混合集成电路
 hiccough	9	'hikʌp	n. 打嗝	v. 打嗝
-hiccoughed	10	'hɪkʌp	vi. 打嗝	n. 打嗝
-hiccoughing	10	'hɪkʌp	vi. 打嗝	n. 打嗝
-hiccoughs	10	'hɪkʌp	vi. 打嗝	n. 打嗝
+hiccoughed	9	'hɪkʌp	vi. 打嗝	n. 打嗝
+hiccoughing	9	'hɪkʌp	vi. 打嗝	n. 打嗝
+hiccoughs	9	'hɪkʌp	vi. 打嗝	n. 打嗝
 hiccup	6	'hikʌp	n. 打嗝	v. 打嗝
 hiccuped	10	ˈhɪkəpt	v. 嗝( hiccup的过去式和过去分词 ); 连续地打嗝; 暂时性的小问题; 短暂的停顿
 hiccuping	10	ˈhɪkəpɪŋ	v. 嗝( hiccup的现在分词 ); 连续地打嗝; 暂时性的小问题; 短暂的停顿
-hiccupped	10	ˈhɪkəpt	v. 嗝( hiccup的过去式和过去分词 ); 连续地打嗝; 暂时性的小问题; 短暂的停顿
-hiccupping	10	ˈhɪkəpɪŋ	v. 嗝( hiccup的现在分词 ); 连续地打嗝; 暂时性的小问题; 短暂的停顿
-hiccups	10	ˈhɪkəps	n. 嗝( hiccup的名词复数 ); 连续地打嗝; 暂时性的小问题; 短暂的停顿	v. 嗝( hiccup的第三人称单数 ); 连续地打嗝; 暂时性的小问题; 短暂的停顿
+hiccupped	6	ˈhɪkəpt	v. 嗝( hiccup的过去式和过去分词 ); 连续地打嗝; 暂时性的小问题; 短暂的停顿
+hiccupping	6	ˈhɪkəpɪŋ	v. 嗝( hiccup的现在分词 ); 连续地打嗝; 暂时性的小问题; 短暂的停顿
+hiccups	6	ˈhɪkəps	n. 嗝( hiccup的名词复数 ); 连续地打嗝; 暂时性的小问题; 短暂的停顿	v. 嗝( hiccup的第三人称单数 ); 连续地打嗝; 暂时性的小问题; 短暂的停顿
 hiccupy	10	'hikʌpi,-kә-	a. 打呃似的
 hick	7	hik	n. 乡下人, 土头土脑的人, 反应迟钝的人
 hickey	8	'hiki	n. [口]器械；[俚]唇印；螺纹接合器；弯管器
@@ -4233,11 +4233,11 @@ hicks	6		n. 希克斯（姓氏）
 hicksite	10	'hiksait	n. (美国)贵格会成员
 hickson	8		n. (Hickson)人名；(英)希克森；(西)伊克松；(德、瑞典)希克松
 hicore	10	'hikɔ:	不锈铬钼钢
-hid	10	hid	hide的过去式和过去分词
+hid	2	hid	hide的过去式和过去分词	n. 兽皮, 迹象, 躲藏处	vt. 藏, 隐瞒, 遮避, 剥...的皮, 隐藏	vi. 躲藏
 hidage	10	'hɪdɪdʒ	n. 国王征收的土地税
 hidalga	10	hi'dæl^ә	n. (次于最高贵族的)西班牙女贵族
 hidalgo	8	hi'dælgәu	n. 西班牙贵族, (西班牙语国家的)绅士
-hidden	3	'hidn	a. 隐藏的	hide的过去分词	[计] 隐藏的
+hidden	2	'hidn	a. 隐藏的	hide的过去分词	[计] 隐藏的
 hidden agenda	3	ˈhɪdn əˈdʒendə	n. 隐秘的议程, 幕后的动机; 潜在议程表
 hiddenite	10	'hidәnait	n. 希登石
 hiddenness	9		隐藏	隐含
@@ -4251,18 +4251,18 @@ hide out	2		躲藏
 hide up	2		包庇
 hide-and-seek	10	'haidәn'si:k	n. 捉迷藏
 hideaway	7	'haidә.wei	n. 隐匿处, 潜伏处, 退隐处
-hideaways	10	ˈhaidəweiz	n. 隐避处( hideaway的复数形式 )
+hideaways	7	ˈhaidəweiz	n. 隐避处( hideaway的复数形式 )	n. 隐匿处, 潜伏处, 退隐处
 hidebound	8	'haidbaund	a. 思想偏狭顽固的, 死板的, 量小的	[医] 绷紧的, 包紧的(皮肤)
 hideosity	10	,hɪdɪ'ɒsətɪ	n. 丑陋；可怕；丑陋的东西；可怕的东西 [亦作 hideousness]
 hideous	5	'hidiәs	a. 丑恶的, 可憎的, 令人沮丧的
 hideously	7	'hɪdɪəslɪ	adv. 可怕地, 非常讨厌地
 hideousness	9		n. 可怕
 hideout	7	'haidaut	n. 隐匿处
-hideouts	10	ˈhaɪdˌaʊts	n. 隐匿处( hideout的复数形式 )
+hideouts	7	ˈhaɪdˌaʊts	n. 隐匿处( hideout的复数形式 )	n. 隐匿处
 hidey	10	'haidi	int. <澳><美>[表示问候]喂
 hidey-hole	10	ˈhaɪdi həʊl	n. <口>躲藏处, 隐藏处
-hiding	6	'haidiŋ	n. 隐匿, 隐藏之事, 隐匿之所, 痛打	[法] 躲藏, 躲藏处
-hiding place	6	ˈhaɪdɪŋ pleis	n. 躲藏处
+hiding	2	'haidiŋ	n. 隐匿, 隐藏之事, 隐匿之所, 痛打	[法] 躲藏, 躲藏处
+hiding place	2	ˈhaɪdɪŋ pleis	n. 躲藏处
 hidings	10	ˈhaɪdɪŋz	n. 躲藏( hiding的复数形式 ); <口>打; 鞭打; 毫无成功机会
 hidradenoma	10	,haidrædi'nәumә	汗腺腺瘤
 hidropoiesis	10	,hidrәupɔi'i:sis	n. 流汗
@@ -4272,7 +4272,7 @@ hidrosis	10	hai'drәusis	n. 排汗	[医] 多汗, 出汗
 hidrotic	10	hai'drɔtik	n. 发汗剂	a. 发汗的
 hidy	10	'haidi	int. <澳><美>[表示问候]喂
 hie	9	hai	vt. 使急行, 催促
-hied	10	haɪd	v. 快走( hie的过去式和过去分词 )
+hied	9	haɪd	v. 快走( hie的过去式和过去分词 )	vt. 使急行, 催促
 hielamon	10	'hi:lәmәn	n. <澳>(土著居民使用的)木制盾,树皮盾
 hieland	10	'hi:lәnd	a. <苏格兰>易受骗的,易上当的
 hielmite	10	'hi:lmait	钙铌钽矿
@@ -4286,7 +4286,7 @@ hierarchial	10	ˌhaɪə'rɑ:kɪkl	adj. 体系的	[网络] 阶级；阶式；等�
 hierarchic	9		[计] 分级的, 分层的, 层次的
 hierarchical	5	,haiә'rɑ:kikәl	[计] 分级的, 分层的, 层次的
 hierarchically	8	,haiə'rækikəli	adv. 分等级地, 分级体系地
-hierarchies	10	ˈhaiərɑ:kiz	n. 等级制度( hierarchy的名词复数 ); 统治集团; 领导层; 层次体系
+hierarchies	3	ˈhaiərɑ:kiz	n. 等级制度( hierarchy的名词复数 ); 统治集团; 领导层; 层次体系
 hierarchism	10	haɪə'rɑ:kɪzəm	n. 圣职阶级制度, 僧侣政治
 hierarchize	10	'haiә,rɑ:kaiz	v. 按级别排列, 按等级排列
 hierarchy	3	'haiәrɑ:ki	n. 等级制度, 僧侣统治, 等级体系	[计] 分级结构; 分层结构; 新闻组, 新闻组分层
@@ -4303,7 +4303,7 @@ hieroglyphic	8	.haiәrәu'ɡlifik	n. 象形文字；象形文字写的文章
 hieroglyphical	10	,haiәrә'^lifikәl	n. 象形文字, 象形文字的文章
 hieroglyphist	10	,haiәrә'^lifist	n. 象形文字研究者, 书写象形文字者
 hieroglyphology	10	,haiәrә^li'fɔlәdʒi	n. 象形文字学
-hieroglyphs	10	haɪə'rəɡlɪfs	n. 象形字（如古埃及等所用的）( hieroglyph的复数形式 ); 秘密的或另有含意的书写符号
+hieroglyphs	8	haɪə'rəɡlɪfs	n. 象形字（如古埃及等所用的）( hieroglyph的复数形式 ); 秘密的或另有含意的书写符号
 hierogram	10	'haiәrә^ræm	n. 神符, 圣符
 hierogrammat	10	,haiәrә'^ræmәt	n. 画圣符者
 hierogrammatic	10	-^rә'mætik	a. 画圣符的
@@ -4367,7 +4367,7 @@ high jumper	5	hai ˈdʒʌmpə	跳高运动员
 high lands	1	'hailəndz	n. 高原地区；山岳地带（highland的复数形式）
 high life	1	hai laif	上流社会的生活, 上流社会
 high light	1	hai lait	图像最亮部分，高度光泽，高亮度
-high living	2	hai ˈliviŋ	奢侈阔绰的生活
+high living	1	hai ˈliviŋ	奢侈阔绰的生活
 high mass	2	hai mæs	（天主教的）大弥散
 high noon	3		正午
 high on	1		热衷于
@@ -4500,24 +4500,24 @@ highbred	10	'haibred	a. 纯种的, 出身高贵, 有教养的
 highbrow	7	'haibrau	n. (自以为)文化修养高的人, 卖弄知识的人	a. 自炫博学的, 知识分子的, 不切实际的
 highbrowed	10	'haɪbraʊ	a. 不切实际的；自炫博学的；知识分子的	n. 卖弄知识的人；知识分子
 highbrowism	10	haɪbra'ʊɪzəm	自以为有学问, 炫耀学问
-highbrows	10	ˈhaɪˌbraʊz	n. 文化修养高的人( highbrow的复数形式 )
+highbrows	7	ˈhaɪˌbraʊz	n. 文化修养高的人( highbrow的复数形式 )
 highbury	7		n. 海布里球场
 highbush	10	'haibjʃ	a. 形成高(挺)灌木的, (果实)产在高(挺)灌木上的
 highchair	9		n. 小孩吃饭时用的高脚椅子
 highday	10	'haidei	节日
 highdey	10	'haidi	int. <澳><美>[表示问候]喂
-higher	5	'haiә	[经] 上扬
-higher critic	5		higher criticism的变形
-higher criticism	5		高等考证(对文学作品、尤指对《圣经》的科学研究)
-higher degree	5		高等学位
-higher education	5	ˈhaɪə ˌedju:ˈkeiʃən	na. 高等教育
-higher learning	5	ˈhaɪə ˈlə:niŋ	高等教育
-higher up	5		更高
+higher	1	'haiә	[经] 上扬
+higher critic	2		higher criticism的变形
+higher criticism	2		高等考证(对文学作品、尤指对《圣经》的科学研究)
+higher degree	1		高等学位
+higher education	1	ˈhaɪə ˌedju:ˈkeiʃən	na. 高等教育
+higher learning	1	ˈhaɪə ˈlə:niŋ	高等教育
+higher up	1		更高
 higher-order	10	'haɪər'ɔ:dər	高位
 higher-up	10	'haiәr'ʌp	n. 上级, 上司, 大人物
 highering	10	ˈhaɪə(r)	a. high的变形
-highers	9	ˈhaɪə(r)	a. high的变形
-highest	7	'haiist	[计] 最高
+highers	1	ˈhaɪə(r)	a. high的变形
+highest	1	'haiist	[计] 最高
 highfalutin	10	haifә'lu:ti:n	n. 大话, 夸张的言词
 highfaluting	10	haɪfə'lu:tɪŋ	骄傲的
 highfield	7		n. 强电场；高磁场
@@ -4535,12 +4535,12 @@ highland fling	5		苏格兰高地舞
 highland park	5		海兰帕克（美国城市）；高地公园（芝加哥富人区）
 highlander	6	'hailәndә	n. 高地人, 苏格兰高地人
 highlandman	10	'hailəndmən	n. 高原居民, 山地居民; [H-](英国)苏格兰高地人
-highlands	10	'haɪləndz	n. 高原地区; 苏格兰高地
+highlands	5	'haɪləndz	n. 高原地区; 苏格兰高地
 highlight	3	'hailait	n. 加亮区, 精彩场面	vt. 加亮, 使显著, 以强光照射, 突出	[计] 突出
-highlighted	8	'hailaitid	a. 突出的	[计] 突出的
+highlighted	3	'hailaitid	a. 突出的	[计] 突出的
 highlighter	8	'hai.laitә	n. 萤光笔, 亮光笔；轮廓色
 highlighters	10	ˈhaɪˌlaɪtəz	n. 轮廓色崐( highlighter的名词复数 )
-highlighting	8		[计] 突出性, 醒目性, 高明亮部分, 图象最亮处
+highlighting	3		[计] 突出性, 醒目性, 高明亮部分, 图象最亮处
 highline	10	'haɪlaɪn	高缆索
 highly	2	'haili	adv. 非常, 非常赞许地	[电] 大大地
 highly sensitive	3	ˈhaili ˈsensitiv	高灵敏度的
@@ -4550,7 +4550,7 @@ highpower	10	'haɪpəʊər	adj. 大功率的
 highrise	9	haɪ'raɪz	高层建筑
 highroad	10	'hairәjd	n. 公路, 大道
 highroads	10	'haɪrəʊd	n. 公路；最容易的途径
-highs	10	haɪ	a. 高的；高级的；崇高的；高音调的	n. 高水平；天空；由麻醉品引起的快感；高压地带	adv. 高；奢侈地	n. (High)人名；(英)海伊
+highs	1	haɪ	a. 高的；高级的；崇高的；高音调的	n. 高水平；天空；由麻醉品引起的快感；高压地带	adv. 高；奢侈地	n. (High)人名；(英)海伊
 highstick	10	'hai'stik	[冰]vi.举杆过肩,举杆过肩阻截对方	vt.举杆过肩阻截
 highstrikes	10	'haistraiks	[复] n.<口><谑>歇斯底里的发作
 hight	10	hait	a. 被称为；名为…的
@@ -4559,28 +4559,28 @@ highty-tighty	10	,haiti'taiti	n. (=hoity-toity)轻佻的行为, 傲慢
 highway	3	'haiwei	n. 公路, 大道, 捷径	[法] 公路, 大路
 highway system	3	ˈhaiwei ˈsistəm	公路系统
 highwayman	8	'haiweimәn	n. 路劫, 拦路强盗	[法] 强盗
-highwaymen	10	'haiweimən	n. （旧时）拦路抢劫的强盗（通常骑马持械）( highwayman的名词复数 )
+highwaymen	8	'haiweimən	n. （旧时）拦路抢劫的强盗（通常骑马持械）( highwayman的名词复数 )
 highwire	10	ˊhaiwaiә	n. 高空绳索;钢索
 highwood	10	'haiwjd	n. 乔木林
 higlif	10	'i^lif	n. 上流社会
 hijab	8	hɪˈdʒɑ:b	n. 穆斯林妇女戴的面纱或头巾
 hijack	6	'haidʒæk	vt. 抢劫, 劫持, 敲诈	[法] 挡路抢劫, 抢劫, 绑架
-hijacked	7	ˈhaidʒækt	v. 劫持( hijack的过去式和过去分词 ); 绑架; 拦路抢劫; 操纵（会议等, 以推销自己的意图）
+hijacked	6	ˈhaidʒækt	v. 劫持( hijack的过去式和过去分词 ); 绑架; 拦路抢劫; 操纵（会议等, 以推销自己的意图）
 hijackee	10	,haidʒæ'ki:	劫持事件的受害者, 被劫持者
 hijacker	6	'haidʒækә	n. 强盗, 劫盗, 劫持犯	[法] 劫持者, 绑架者, 抢劫者
-hijackers	10	ˈhaɪdʒækəz	n. 抢劫者, 劫持者( hijacker的复数形式 )
-hijacking	7		[法] 劫持, 绑架
-hijacks	10	ˈhaidʒæks	n. 劫持( hijack的名词复数 ); 绑架; 拦路抢劫; 操纵（会议等, 以推销自己的意图）	v. 劫持( hijack的第三人称单数 ); 绑架; 拦路抢劫; 操纵（会议等, 以推销自己的意图）
+hijackers	6	ˈhaɪdʒækəz	n. 抢劫者, 劫持者( hijacker的复数形式 )
+hijacking	6		[法] 劫持, 绑架
+hijacks	6	ˈhaidʒæks	n. 劫持( hijack的名词复数 ); 绑架; 拦路抢劫; 操纵（会议等, 以推销自己的意图）	v. 劫持( hijack的第三人称单数 ); 绑架; 拦路抢劫; 操纵（会议等, 以推销自己的意图）
 hijinks	9	'haidʒiŋks	[复]n.= high jinks
 hijra	9	'hɪdʒrə	n. 逃亡; （印度的）中性人
 hijrah	10	ˈhidʒrə	n. 逃亡
 hike	4	haik	n. 徒步旅行, 远足, 涨价, 提高	vi. 步行, 徒步旅行, 上升	vt. 使高涨, 拉起
 hike up	4		飘起
-hiked	10	haikt	v. 徒步旅行( hike的过去式和过去分词 ); <口>提高（价格等）
+hiked	4	haikt	v. 徒步旅行( hike的过去式和过去分词 ); <口>提高（价格等）
 hiker	5	'haikә	n. 徒步旅行者
-hikers	10	ˈhaikəz	n. 远足者, 长途旅行者( hiker的复数形式 )
-hikes	10	haiks	v. 徒步旅行( hike的第三人称单数 ); <口>提高（价格等）
-hiking	6	'haikiŋ	n. 徒步旅行
+hikers	5	ˈhaikəz	n. 远足者, 长途旅行者( hiker的复数形式 )
+hikes	4	haiks	v. 徒步旅行( hike的第三人称单数 ); <口>提高（价格等）
+hiking	4	'haikiŋ	n. 徒步旅行
 hila	10	'hailә	n. 种脐；淀粉粒的核
 hilacayote	10	,hailә'keiәt	光滑葫芦
 hilaire	8		希莱尔（人名）
@@ -4604,35 +4604,35 @@ hill station	2		山中避暑地
 hill-climbing	10	'hɪlkl'aɪmɪŋ	登山
 hill-fort	10	'hilfɔ:t	n. 【考古学】山堡, 山上要塞
 hillary	7	'hiləri:	n. 希拉里（美国现任国务卿）
-hillbillies	10	ˈhɪlˌbɪli:z	n. <美>乡巴佬, 土包子( hillbilly的复数形式 )
+hillbillies	8	ˈhɪlˌbɪli:z	n. <美>乡巴佬, 土包子( hillbilly的复数形式 )
 hillbilly	8	'hil.bili	n. 乡下人, 乡巴佬；山地内部的贫农, 山地人
 hillcrest	10	'hilkrest	n. 山顶
-hilled	10	hɪl	n. 小山；丘陵；斜坡；山冈	n. (Hill)人名；(法、西)伊尔；(德、英、匈、捷、罗、芬、瑞典)希尔
+hilled	2	hɪl	n. 小山；丘陵；斜坡；山冈	n. (Hill)人名；(法、西)伊尔；(德、英、匈、捷、罗、芬、瑞典)希尔
 hillel	10	'hilel	n. 希勒尔（男子名）
 hiller	10	'hilə	n. [农机] 培土器
 hilliard	9		n. (Hilliard)人名；(英)希利亚德
-hillier	8		n. (Hillier)人名；(法、葡)伊利耶；(德、英、匈)希利尔	多坡的（hilly的比较级）	多小山的（hilly的比较级）
+hillier	6		n. (Hillier)人名；(法、葡)伊利耶；(德、英、匈)希利尔	多坡的（hilly的比较级）	多小山的（hilly的比较级）
 hilliness	10	'hilinis	n. 多丘陵
 hillingdon	8		希灵登
 hillman	9		n. 住在山区的人
 hillock	7	'hilәk	n. 小丘, 小高处, 土堆	[医] 丘, 阜
-hillocks	10	'hɪləks	n. 小丘( hillock的复数形式 )
+hillocks	7	'hɪləks	n. 小丘( hillock的复数形式 )	n. 小丘, 小高处, 土堆	[医] 丘, 阜
 hillocky	10	'hɪləkɪ	a. 多小山的
-hills	9		n. 丘陵（hill的复数形式）
+hills	2		n. 丘陵（hill的复数形式）	n. 小山, 丘陵, 小土堆	vt. 作成土堆, 堆成小丘
 hillsales	10	'hilseilz	矿山当地售煤
 hillsborough	7		n. (Hillsborough)人名；(斯里)希尔斯伯勒
 hillside	4	'hilsaid	n. 山坡, 山腹
-hillsides	10	ˈhɪlˌsaɪdz	n. （小山的）山坡( hillside的复数形式 )
+hillsides	4	ˈhɪlˌsaɪdz	n. （小山的）山坡( hillside的复数形式 )
 hillsite	10	'hilsait	n. 位于山顶或山坡之所在
 hilltop	6	'hiltɒp	n. 小山顶
-hilltops	10	ˈhɪlˌtɔps	n. （小山的）山顶( hilltop的复数形式 )
+hilltops	6	ˈhɪlˌtɔps	n. （小山的）山顶( hilltop的复数形式 )
 hillwalking	10	ˈhɪlwɔ:kɪŋ	n. 丘陵地带的徒步旅行者
 hilly	6	'hili	a. 多丘陵的, 多山岗的, 险峻的
 hillyard	9		n. (Hillyard)人名；(英)希利亚德
 hilt	6	hilt	n. 柄, 刀把
 hilted	10	hɪltid	v. （刀剑、匕首等的）柄( hilt的过去式和过去分词 ); 全力（ 支持某人等）; 彻底; 到最大程度
 hilton	5	'hiltәn	n. 希尔顿（姓氏）；希尔顿集团（主营酒店和香烟等）
-hilts	10	hɪlts	n. （刀剑、匕首等的）柄( hilt的复数形式 ); 全力（ 支持某人等）; 彻底; 到最大程度	v. （刀剑、匕首等的）柄( hilt的第三人称单数 ); 全力（ 支持某人等）; 彻底; 到最大程度
+hilts	6	hɪlts	n. （刀剑、匕首等的）柄( hilt的复数形式 ); 全力（ 支持某人等）; 彻底; 到最大程度	v. （刀剑、匕首等的）柄( hilt的第三人称单数 ); 全力（ 支持某人等）; 彻底; 到最大程度
 hilum	10	'hailәm	n. 核, 粒心, 脐	[医] 门, 种脐(种子), 皮片蒂(整形手术)
 him	1	him	pron. 他
 himachalane	10	hi'mækәlein	雪松烷
@@ -4654,10 +4654,10 @@ hindbrain	10	'haindbrein	n. 后脑	[医] 菱脑
 hinde	9		n. (Hinde)人名；(英)欣德
 hindenburg	9	'hindәnbjrk	兴登堡(波兰南部城市扎布热)
 hinder	5	'hindә	a. 后面的	v. 阻碍, 打扰
-hindered	9	ˈhindəd	v. 阻碍, 妨碍( hinder的过去式和过去分词 )
-hindering	10	ˈhindərɪŋ	v. 阻碍, 妨碍( hinder的现在分词 )
+hindered	5	ˈhindəd	v. 阻碍, 妨碍( hinder的过去式和过去分词 )
+hindering	5	ˈhindərɪŋ	v. 阻碍, 妨碍( hinder的现在分词 )	a. 后面的	v. 阻碍, 打扰
 hindermost	10	'haindәmәjst	a. 最后面的
-hinders	10	ˈhindəz	v. 阻碍, 妨碍( hinder的第三人称单数 )
+hinders	5	ˈhindəz	v. 阻碍, 妨碍( hinder的第三人称单数 )
 hindgut	10	'haind^ʌt	n. 后肠	[医] 后肠
 hindi	8	'hindi:	a. 印地语的, 印度北部的	n. 印地语
 hindle	9		n. (Hindle)人名；(英)欣德尔
@@ -4669,12 +4669,12 @@ hindooism	10	'hinduizəm	n. ＝Hinduism
 hindoos	10	ˈhinˌdu:z	n. 印度人, 印度教教徒( Hindoo的名词复数 )
 hindquarter	8	'haind.kwɒ:tә	n. 后腿, 臀部
 hindrance	6	'hindrәns	n. 妨害, 障碍, 阻碍物
-hindrances	10	ˈhɪndrənsiz	n. 阻碍者( hindrance的复数形式 ); 障碍物; 受到妨碍的状态
-hinds	9		n. (Hinds)人名；(瑞典)欣兹；(英)海因兹
+hindrances	6	ˈhɪndrənsiz	n. 阻碍者( hindrance的复数形式 ); 障碍物; 受到妨碍的状态
+hinds	6		n. (Hinds)人名；(瑞典)欣兹；(英)海因兹
 hindsight	5	'haindsait	n. 枪的表尺, 事后聪明
 hindu	5	'hindu:	a. 印度教教徒的	n. 印度教教徒
 hinduism	7	'hinduizm	n. 印度教
-hindus	10	ˈhɪndu:z	n. 印度人, （尤指印度北部的）印度斯坦人（信奉印度教）( Hindu的名词复数 ); [人名] 欣德斯
+hindus	5	ˈhɪndu:z	n. 印度人, （尤指印度北部的）印度斯坦人（信奉印度教）( Hindu的名词复数 ); [人名] 欣德斯
 hindward	10	'haindwәd	a. 往后的	adv. 往后地
 hine	9		n. 海恩（哈扎比人神话中的神）
 hinelight	10	hain'lait	高强度荧光灯
@@ -4682,9 +4682,9 @@ hines	8		海恩斯（人名）
 hiney	10	hɪnɪ	n. 肛门（肛门的俚语，较粗俗，但也很流行。）
 hing	9		abbr. high intensity noise generator 高强度噪声发生器
 hinge	5	hindʒ	n. 铰链, 关键, 枢纽	vt. 装铰链	vi. 靠铰链移动, 依...而转移
-hinged	7		a. 有铰链的
+hinged	5		a. 有铰链的
 hingeless	10	'hindʒlis	a. 无铰链的
-hinges	10	'hɪndʒɪz	n. 铰链( hinge的名词复数 )
+hinges	5	'hɪndʒɪz	n. 铰链( hinge的名词复数 )
 hinkley	7		n. (Hinkley)人名；(英)欣克利
 hinkty	10	'hiŋkti	a. <美俚>神气活现的
 hinnie	10	'hini	n. 公马和母驴所生的骡子
@@ -4694,9 +4694,9 @@ hinoki	10	hi'nәjki	cypress [植]日本扁柏
 hint	3	hint	n. 暗示, 提示	v. 暗示, 示意
 hint at	3		暗示
 hinterland	6	'hintәlænd	n. 内地, 腹地, 偏僻地区	[经] 腹地
-hinterlands	10	'hɪntəlændz	n. 内陆地区( hinterland的复数形式 ); 内地; 腹地; （由某一港口或某些其他中心城市供应物资的）内陆贸易区
+hinterlands	6	'hɪntəlændz	n. 内陆地区( hinterland的复数形式 ); 内地; 腹地; （由某一港口或某些其他中心城市供应物资的）内陆贸易区
 hinton	7		欣顿
-hints	8		n. 暗示, 提示（hint的复数形式）
+hints	3		n. 暗示, 提示（hint的复数形式）	n. 暗示, 提示	v. 暗示, 示意
 hintzeite	10	'hin(t)sә,ait	硼钾镁石
 hiortdahlite	10	'jɔ:t,dɑ:,lait	片榍石
 hiostation	10	,baiәu'steiʃәn	生物学处理站
@@ -4730,7 +4730,7 @@ hippic	10	'hipik	a. 马的, 赛马的
 hippie	5	'hipi:	n. 嬉皮士
 hippiedom	10	'hipidәm	n. 嬉皮士世界
 hippieness	10	'hipinis	n. 嬉皮士特性(或特点、表现)[亦作 hippiness]
-hippies	10	'hɪpɪz	n. （尤指20世纪60年代晚期的）嬉皮士（与社会现实格格不入的人
+hippies	5	'hɪpɪz	n. （尤指20世纪60年代晚期的）嬉皮士（与社会现实格格不入的人
 hippish	10	'hipiʃ	a. 有点忧郁的, 悲伤的
 hippo	7	'hipәu	n. 河马	[化] 吐根(的别名)
 hippoboscid	10	'hipә,bɔsid	虱蝇科的, 与虱蝇科有关的
@@ -4765,7 +4765,7 @@ hippopotami	10	ˌhɪpəˈpɒtəmaɪ	n. 河马
 hippopotamic	10	,hipәpә'tæmik	形如河马的
 hippopotamus	8	.hipә'pɒtәmәs	n. 河马
 hippopotamuses	10	ˌhɪpəˈpɒtəməsɪz	n. 河马（产于非洲）( hippopotamus的名词复数 )
-hippos	10	ˈhipəuz	n. 河马( hippo的复数形式 )
+hippos	7	ˈhipəuz	n. 河马( hippo的复数形式 )	n. 河马	[化] 吐根(的别名)
 hippotigrine	10	,hipә'tai^rin	斑马的
 hippotomy	10	hi'pɔtәmi	马解剖 学
 hippulin	10	'hipjulin	马尿灵, 异马烯雌(甾)酮
@@ -4795,14 +4795,14 @@ hire oneself to	5		受雇于
 hire out	2	ˈhaiə aut	出租; 受雇; 贳
 hire-purchase	10	'haɪərp'ɜ:tʃəs	n. 分期付款购买（美作：installment plan）
 hireable	10	'haiәrәbl	a. 能租用的, 能雇用的
-hired	5		v. 租用；雇用（hire的过去式及过去分词形式）
+hired	2		v. 租用；雇用（hire的过去式及过去分词形式）
 hireling	9	'haiәliŋ	n. 雇工, 可被雇用者, 佣工, 雇员	a. 被雇用的
-hirelings	10	ˈhaiəliŋz	n. 雇员, 专为金钱而工作者( hireling的复数形式 )
+hirelings	9	ˈhaiəliŋz	n. 雇员, 专为金钱而工作者( hireling的复数形式 )
 hirer	8	'haiәrә	n. 租借者, 雇主	[经] 雇主, 租借者
-hires	10	ˈhaiəz	n. 租用( hire的名词复数 ); 雇用; 租金; 工钱	v. 聘用( hire的第三人称单数 ); 录用; 雇用; 租用
-hiring	5	'haiәriŋ	[法] 租用, 雇用
-hiring freeze	5	ˈhaiəriŋ fri:z	n. 社会上到处都停止招聘的时期
-hiring hall	5	ˈhaiəriŋ hɔ:l	n. 职业介绍所
+hires	2	ˈhaiəz	n. 租用( hire的名词复数 ); 雇用; 租金; 工钱	v. 聘用( hire的第三人称单数 ); 录用; 雇用; 租用
+hiring	2	'haiәriŋ	[法] 租用, 雇用
+hiring freeze	3	ˈhaiəriŋ fri:z	n. 社会上到处都停止招聘的时期
+hiring hall	2	ˈhaiəriŋ hɔ:l	n. 职业介绍所
 hirnantite	10	'hә:nәntait	绿钠角斑岩
 hirohito	9	'hi:rɔ:'hi:tɔ:	n. 裕仁（日本天皇）
 hiroshi	9		n. 藤原浩（男子名）
@@ -4828,14 +4828,14 @@ his very own	1		完全属他所有
 hiscock	9		n. (Hiscock)人名；(英)希斯科克
 hislopite	10	'hislәpait	海绿方解石
 hispanic	3	his'pænik	a. 西班牙的
-hispanics	10	hisˈpæniks	n. 西班牙和葡萄牙的( Hispanic的复数形式 ); 西班牙及其他说西班牙语国家的
+hispanics	3	hisˈpæniks	n. 西班牙和葡萄牙的( Hispanic的复数形式 ); 西班牙及其他说西班牙语国家的
 hispanism	10	'hispәnizәm	n. 西班牙文明至上主义, 来自西班牙语的语言特征
 hispid	10	'hispid	a. 有硬毛的, 多刚毛的
 hiss	4	his	n. 嘘声, 嘶嘶声	vi. 发出嘘声, 发嘶嘶声	vt. 发嘶嘶声表示
-hissed	10	hist	v. 发嘶嘶声( hiss的过去式和过去分词 ); 发嘘声表示反对
+hissed	4	hist	v. 发嘶嘶声( hiss的过去式和过去分词 ); 发嘘声表示反对
 hisself	9	hi'self	pron. <非规范><方>=himself
-hisses	10	hisiz	n. 嘶嘶声( hiss的名词复数 )	v. 发嘶嘶声( hiss的第三人称单数 ); 发嘘声表示反对
-hissing	7	'hisiŋ	[电] 嘶嘶声
+hisses	4	hisiz	n. 嘶嘶声( hiss的名词复数 )	v. 发嘶嘶声( hiss的第三人称单数 ); 发嘘声表示反对
+hissing	4	'hisiŋ	[电] 嘶嘶声
 hist	10	hist	interj. 嘘
 histaffine	10	his'tæfin	亲组织的
 histamine	7	'histәmi:n	n. 组胺	[化] 麦胺; 组胺
@@ -4886,7 +4886,7 @@ histoplasmoma	10	,histә,plæz'mәumә	结节型组织胞浆菌病
 histoplasmosis	9	,histәuplæz'mәusis	[医] 组织胞浆菌病, 网状内皮细胞真菌病
 historadiography	10	,histә,reidi'ɔ^rәfi	(生物物理)组织射线照相术
 historian	3	hi'stɒ:riәn	n. 历史学家, 记事者
-historians	10	hɪs'tɔ:rɪənz	n. 历史学家, 史学工作者( historian的复数形式 )
+historians	3	hɪs'tɔ:rɪənz	n. 历史学家, 史学工作者( historian的复数形式 )
 historiated	10	his'tɔ:rieitid	(书页每段开头、每页的边或手稿等)用人[动物]的图像装饰的, 有图案的
 historic	3	hi'stɒrik	a. 历史上著名的, 有历史性的
 historic period	3	hisˈtɔrik ˈpiəriəd	历史时代
@@ -4984,17 +4984,17 @@ hitch-hiking	10	'hitʃ'haik	vi. 免费搭便车
 hitchcock	7	'hitʃkɔk	n. 希契科克（姓氏）
 hitchcockian	9	hitʃ'kɔkiәn	a. (英国电影导演、悬念大师)希区柯克( Sir Alfred )
 hitchcockite	10	'hitʃkәukait	水磷铝铅矿
-hitched	8	hitʃt	v. （免费）搭乘他人之车( hitch的过去式和过去分词 ); 搭便车; 攀上; 跃上
+hitched	6	hitʃt	v. （免费）搭乘他人之车( hitch的过去式和过去分词 ); 搭便车; 攀上; 跃上
 hitchen	9		[人名] 希钦
 hitcher	10	'hɪtʃə	把钩工；钩具
-hitches	8		n. 套结；挂钩（hitch的复数）
+hitches	6		n. 套结；挂钩（hitch的复数）	n. 猛拉, 急推, 蹒跚, 故障	vt. 猛拉, 系住	vi. 蹒跚, 被钩住
 hitchhike	7	'hitʃhaik	vi. 搭便车	vt. 要求(搭便车)
-hitchhiked	10	ˈhɪtʃˌhaɪkt	v. <美><口>作搭便车式的旅行( hitchhike的过去式和过去分词 )
+hitchhiked	7	ˈhɪtʃˌhaɪkt	v. <美><口>作搭便车式的旅行( hitchhike的过去式和过去分词 )
 hitchhiker	7	'hitʃ'haikә	n. 搭便车的旅行者
-hitchhikes	10	ˈhɪtʃˌhaɪks	v. <美><口>作搭便车式的旅行( hitchhike的第三人称单数 )
-hitchhiking	9	'hɪtʃhaɪkɪŋ	v. 搭乘; <美><口>作搭便车式的旅行( hitchhike的现在分词 )
+hitchhikes	7	ˈhɪtʃˌhaɪks	v. <美><口>作搭便车式的旅行( hitchhike的第三人称单数 )
+hitchhiking	7	'hɪtʃhaɪkɪŋ	v. 搭乘; <美><口>作搭便车式的旅行( hitchhike的现在分词 )
 hitchin	8		希钦（英国地名）	希钦（人名, 英格兰姓氏） Hick的昵称
-hitching	9	'hitʃiŋ	v. 搭乘
+hitching	6	'hitʃiŋ	v. 搭乘
 hitchrack	10	hɪtʃ'ræk	拴马杆
 hitchy	10	'hitʃi	a. 蹒跚的, 急跳的
 hitec	10	'hitek	硝酸钾、硝酸钠、亚硝酸混合物
@@ -5010,17 +5010,17 @@ hitless	8		a. hit的变形
 hitman	8	'hɪtmæn	n. 职业杀手
 hito	10	'hitәu	n. 蟾胡子鲇
 hitoon	10	'hitu:n	系留气球(无人驾驶的观测气球)
-hits	8		n. 击打；网页点击数；采样数（hit的复数）
+hits	1		n. 击打；网页点击数；采样数（hit的复数）	n. 打击, 打, 冲撞, 讽刺	vt. 打, 打击, 碰撞, 打中, 袭击, 偶然碰上	vi. 打, 打中, 打击, 碰撞, 偶然碰上
 hitter	4	'hitә	n. 打手, 打击的人
-hitters	10	ˈhitəz	n. 打者, 击手, （棒球）击球员( hitter的复数形式 )
-hitting	7		n. 压缩；拉伸；击中
+hitters	4	ˈhitəz	n. 打者, 击手, （棒球）击球员( hitter的复数形式 )
+hitting	1		n. 压缩；拉伸；击中
 hittite	9	'hitait	n. 赫梯人, 赫梯人语	a. 赫梯人的
 hiv	4		abbr. 艾滋病病毒（human immunodeficiency virus）
 hiv-positive	10	ˌeɪtʃaɪˈvi: ˈpɔzitiv	n. HIV 阳性
 hive	6	haiv	n. 蜂房, 闹区, 蜜蜂群	vi. 进入蜂房, 储藏蜜于蜂房, 如蜂般群居	vt. 使进蜂房, 储备	[计] 蜂巢
-hived	10	haɪvd	v. 使（蜂）入蜂箱( hive的过去式和过去分词 ); （蜂）进入蜂箱; 把一部份分离出来, 卖掉公司的一部分
-hives	10	haivz	n. 荨麻疹	[医] 荨麻疹
-hiving	10	haɪvɪŋ	v. 使（蜂）入蜂箱( hive的现在分词 ); （蜂）进入蜂箱; 把一部份分离出来, 卖掉公司的一部分
+hived	6	haɪvd	v. 使（蜂）入蜂箱( hive的过去式和过去分词 ); （蜂）进入蜂箱; 把一部份分离出来, 卖掉公司的一部分
+hives	6	haivz	n. 荨麻疹	[医] 荨麻疹
+hiving	6	haɪvɪŋ	v. 使（蜂）入蜂箱( hive的现在分词 ); （蜂）进入蜂箱; 把一部份分离出来, 卖掉公司的一部分
 hiwax	10	'hiwæks	乙烯均聚物
 hiya	8	'haijә	int. 你好!
 ]=])
@@ -5065,11 +5065,11 @@ hoangnan	10	'hwɑ:ŋ'nɑ:n	马钱子皮
 hoar	9	hɒ:	a. 白的, 灰色的, 发白的	n. 灰白, 灰白色, 白霜
 hoar-frost	10	hɔ: frɒst	n. 白霜，草、叶子、房顶等上面的霜
 hoard	6	hɒ:d	n. 贮藏物, 密藏的金钱	v. 囤积, 贮藏
-hoarded	10	hɔ:did	v. 积蓄并储藏（某物）( hoard的过去式和过去分词 )
+hoarded	6	hɔ:did	v. 积蓄并储藏（某物）( hoard的过去式和过去分词 )
 hoarder	8	'hɒ:dә	n. 囤积者, 贮藏者	[经] 囤户
-hoarding	7	'hɒ:diŋ	n. 贮藏, 积蓄, 囤积, 临时围墙	[经] 囤积
-hoardings	10	ˈhɔ:diŋz	n. 贮藏( hoarding的复数形式 ); 积蓄; 临时围墙; 囤积
-hoards	10	hɔ:dz	n. （钱财、食物或其他珍贵物品的）储藏, 积存( hoard的名词复数 )	v. 积蓄并储藏（某物）( hoard的第三人称单数 )
+hoarding	6	'hɒ:diŋ	n. 贮藏, 积蓄, 囤积, 临时围墙	[经] 囤积
+hoardings	6	ˈhɔ:diŋz	n. 贮藏( hoarding的复数形式 ); 积蓄; 临时围墙; 囤积
+hoards	6	hɔ:dz	n. （钱财、食物或其他珍贵物品的）储藏, 积存( hoard的名词复数 )	v. 积蓄并储藏（某物）( hoard的第三人称单数 )
 hoare	7		[计] 霍尔
 hoared	10	hɔː	n. 灰白色；发白；白霜	a. 白的, 灰白的；(毛发)灰白的, 花白的
 hoarfrost	9	'hɒ:frɒst	n. 白霜
@@ -5079,65 +5079,65 @@ hoarse	6	hɒ:s	a. 沙哑的, 嘶哑的	[医] 声嘶的
 hoarsely	7	hɔ:slɪ	adv. 嘶哑地, 刺耳地
 hoarsen	10	'hɔ:sn	vt.vi. (使)变哑
 hoarseness	8		n. 粗哑, 嘶哑	[医] 声嘶
-hoarser	10	hɔ:sə	a. （指声音）粗哑的, 嘶哑的( hoarse的比较级 )
+hoarser	6	hɔ:sə	a. （指声音）粗哑的, 嘶哑的( hoarse的比较级 )
 hoarstone	10	'hɒ:stәun	n. 界石
 hoary	8	'hɒ:ri	a. 灰白的, 陈旧的	[医] 灰发的, 白发的
 hoary-headed	10	'hɔ:ri'hedid	a. 白头发的
 hoaryheaded	10	'hɔ:rihedid	白发苍苍的
 hoatching	10	'hәjtʃiŋ	a. <苏格兰>挤满的,密集的
 hoax	6	hәuks	vt. 欺骗, 哄骗, 愚弄	n. 愚弄人, 恶作剧
-hoaxed	10	həʊkst	v. 开玩笑骗某人, 戏弄某人( hoax的过去式和过去分词 )
+hoaxed	6	həʊkst	v. 开玩笑骗某人, 戏弄某人( hoax的过去式和过去分词 )
 hoaxer	9		n. 欺骗者
-hoaxes	10	həʊksiz	n. 恶作剧, 戏弄( hoax的名词复数 )	v. 开玩笑骗某人, 戏弄某人( hoax的第三人称单数 )
-hoaxing	10	həʊksɪŋ	v. 开玩笑骗某人, 戏弄某人( hoax的现在分词 )
+hoaxes	6	həʊksiz	n. 恶作剧, 戏弄( hoax的名词复数 )	v. 开玩笑骗某人, 戏弄某人( hoax的第三人称单数 )
+hoaxing	6	həʊksɪŋ	v. 开玩笑骗某人, 戏弄某人( hoax的现在分词 )
 hob	7	hɒb	n. 滚刀, 铁架, 捉弄人的精灵	[机] 滚齿刀
 hob-and-nob	10	'hɔbәn'nɔb	a. 亲近的, 亲密的
 hob-nob	10	hɔb nɔb	vi. （与某人）过从甚密, 交往密切
 hobart	8	'hәubɑ:t	n. 霍巴特（澳大利亚地名）
-hobbed	10	hɔbd	v. 炉盘（炉具上部供放置锅、壶等以加热的平面）( hob的过去式和过去分词 ); （尤指旧时）（壁炉侧面供锅、壶等加温用的）平
+hobbed	7	hɔbd	v. 炉盘（炉具上部供放置锅、壶等以加热的平面）( hob的过去式和过去分词 ); （尤指旧时）（壁炉侧面供锅、壶等加温用的）平
 hobber	10	'hɔbә	n. 在靴上钉平头钉的工人
 hobbes	7	hɔbz	n. 霍布斯（姓氏, 特指英国哲学家托马斯·霍布斯）
 hobbesian	8	'hɔbziәn	a. (英国政治哲学家)霍布斯的, 霍布斯哲学的
-hobbies	8		n. 嗜好；兴趣爱好；燕隼；[英方]小马（hobby的复数）
+hobbies	4		n. 嗜好；兴趣爱好；燕隼；[英方]小马（hobby的复数）
 hobbit	7	'hɑbət	n. （英国作家J R R Tolkien笔下的）
 hobble	6	'hɒbl	vi. 蹒跚	vt. 使跛行, 阻碍	n. 跛行
 hobblebush	10	'hɔblbuʃ	n. <美>[植]桤叶荚■
-hobbled	9	ˈhɔbəld	v. 跛行, 蹒跚, 一瘸一拐地走( hobble的过去式和过去分词 ); 捆缚（马等）之两腿（以防走失）
+hobbled	6	ˈhɔbəld	v. 跛行, 蹒跚, 一瘸一拐地走( hobble的过去式和过去分词 ); 捆缚（马等）之两腿（以防走失）
 hobbledehoy	10	'hɔbldi'hɔi	n. 青少年, (笨拙的)小伙子
 hobbler	10	'hɔblә	n. 跛行之人或动物, (=hobbling pilot)无照领港员
-hobbles	10	'hɔblz	n. 足枷；跛行；束缚（hobble的复数）
-hobbling	10	ˈhɔbəlɪŋ	v. 跛行, 蹒跚, 一瘸一拐地走( hobble的现在分词 ); 捆缚（马等）之两腿（以防走失）
+hobbles	6	'hɔblz	n. 足枷；跛行；束缚（hobble的复数）	vi. 蹒跚	vt. 使跛行, 阻碍	n. 跛行
+hobbling	6	ˈhɔbəlɪŋ	v. 跛行, 蹒跚, 一瘸一拐地走( hobble的现在分词 ); 捆缚（马等）之两腿（以防走失）
 hobbs	7	hɔbz	n. 霍布斯（人名）
 hobby	4	'hɒbi	n. 嗜好, 癖好, 爱好
 hobby horse	4		热衷谈论的话题
 hobby-horse	10	'hɒbi:h'ɔ:s	n. 马头杆子（玩具）, 竹马； （讨论、交谈中）喜爱的话题
 hobbyhorse	10	'hɔbihɔ:s	n. 摇动木马, 竹马, 反复讲的话题, 老调重弹
 hobbyist	7	'hɔbiist	n. 有业余癖好者	[计] 业余爱好者
-hobbyists	10	ˈhɔbiists	n. 沉溺于某种癖好者, 嗜某爱好成癖的人( hobbyist的复数形式 )
+hobbyists	7	ˈhɔbiists	n. 沉溺于某种癖好者, 嗜某爱好成癖的人( hobbyist的复数形式 )
 hobgoblin	9	'hɒbgɒblin	n. 妖怪, 幽灵
 hobhouse	8		霍布豪斯
 hobnail	10	'hɒbneil	n. 鞋钉, 乡下佬
 hobnailed	10	'hɔbneild	a. 土里土气的
 hobnob	8	'hɒbnɒb	vi. 过从甚密, 共饮, 交谈	n. 共饮, 交谈
-hobnobbed	10	ˈhɔbnɔbd	v. 对酌, 共饮, （亲切）交谈( hobnob的过去式和过去分词 )
-hobnobbing	10	ˈhɔbnɔbɪŋ	v. 对酌, 共饮, （亲切）交谈( hobnob的现在分词 )
-hobnobs	10	ˈhɔbnɔbz	v. 对酌, 共饮, （亲切）交谈( hobnob的第三人称单数 )
+hobnobbed	8	ˈhɔbnɔbd	v. 对酌, 共饮, （亲切）交谈( hobnob的过去式和过去分词 )
+hobnobbing	8	ˈhɔbnɔbɪŋ	v. 对酌, 共饮, （亲切）交谈( hobnob的现在分词 )
+hobnobs	8	ˈhɔbnɔbz	v. 对酌, 共饮, （亲切）交谈( hobnob的第三人称单数 )
 hobo	7	'hәubәu	n. 无业游民, 流浪汉, 流动人口	vi. 过流浪生涯
 hobohemia	10	,hәjbәj'hi:miә	n. 游民所居之贫民窟, (=hobodom)流浪者生活
-hobos	10	ˈhəubəuz	n. 流动的失业工人( hobo的复数形式 ); 无业游民; 流浪者; 漂泊者
-hobs	10	hɔbz	n. 炉盘（炉具上部供放置锅、壶等以加热的平面）( hob的名词复数 ); （尤指旧时）（壁炉侧面供锅、壶等加温用的）平面金属架	v. 炉盘（炉具上部供放置锅、壶等以加热的平面）( hob的第三人称单数 ); （尤指旧时）（壁炉侧面供锅、壶等加温用的）平面金
+hobos	7	ˈhəubəuz	n. 流动的失业工人( hobo的复数形式 ); 无业游民; 流浪者; 漂泊者
+hobs	7	hɔbz	n. 炉盘（炉具上部供放置锅、壶等以加热的平面）( hob的名词复数 ); （尤指旧时）（壁炉侧面供锅、壶等加温用的）平面金属架	v. 炉盘（炉具上部供放置锅、壶等以加热的平面）( hob的第三人称单数 ); （尤指旧时）（壁炉侧面供锅、壶等加温用的）平面金
 hobsbawm	9		n. (Hobsbawm)人名；(英)霍布斯鲍姆
 hobson	7	'hɔbsn	霍布森(姓氏)
 hoc	9		abbr. 下议院, 众议院（House of Commons）；肝卵圆细胞（Hepaticoval Cells）
 hoch	9		n. (Hoch)人名；(英、瑞典)霍克；(德、罗、捷)霍赫；(法)奥克
 hock	7	hɒk	n. 踝关节, 德国产白葡萄酒, 服刑所	vt. 典当, 割断踝腱使成残废
-hocked	10	hɔkt	v. 典当( hock的过去式和过去分词 ); （犬、马等后腿的）跗关节, （鸡的）腿关节; （德国莱茵河地区产的）白葡萄酒
+hocked	7	hɔkt	v. 典当( hock的过去式和过去分词 ); （犬、马等后腿的）跗关节, （鸡的）腿关节; （德国莱茵河地区产的）白葡萄酒
 hockey	4	'hɒki	n. 冰球, 曲棍球
 hockey skate	4	ˈhɔki skeit	冰球鞋
 hockey stick	4	ˈhɔki stik	曲棍
 hockley	9		n. (Hockley)人名；(英)霍克利
 hockney	8		霍克尼（人名）
-hocks	10	hɔks	n. （犬、马等后腿的）跗关节, （鸡的）腿关节( hock的名词复数 ); （德国莱茵河地区产的）白葡萄酒
+hocks	7	hɔks	n. （犬、马等后腿的）跗关节, （鸡的）腿关节( hock的名词复数 ); （德国莱茵河地区产的）白葡萄酒
 hockshop	10	'hɔkʃɔp	n. <美俚>当铺
 hocky	10	'hɔki	n. 曲棍球
 hocus	10	'hәukәs	vt. 欺骗, 麻醉
@@ -5165,21 +5165,21 @@ hodometer	10	hɒ'dɒmitә	n. 行程表, 路程表
 hodoneuromere	10	,hәudә'nju:rәmiә	神经分支节(胚胎)
 hodophobia	10	,hɔdә'fәubiә	旅行恐怖
 hodorine	10	'hɔdәri:n	百部碱III
-hods	10	hɔdz	n. 灰浆桶( hod的复数形式 )
+hods	9	hɔdz	n. 灰浆桶( hod的复数形式 )	n. 木制容器, 煤斗, 装木炭容器
 hodson	8		n. (Hodson)人名；(英)霍德森
 hodydamycin	10	hɔdidә'maisin	郝迪达霉素
 hoe	6	hәu	n. 锄头	v. 用锄耕地, 锄
 hoecake	10	'hәukeik	n. 锄头玉米饼
 hoechst	9		赫斯特（德国公司）
-hoed	10	həud	v. 锄( hoe的过去式和过去分词 )
+hoed	6	həud	v. 锄( hoe的过去式和过去分词 )	n. 锄头	v. 用锄耕地, 锄
 hoedown	9	'hәudaun	n. 方形舞, 方形舞舞会
 hoeferite	10	'hәufәrait	铁绿脱石
 hoegbomite	10	'hәu^bәmait	黑铝镁铁矿
-hoeing	10	'həʊɪŋ	v. 锄( hoe的现在分词 ); 扒装; 锄地
+hoeing	6	'həʊɪŋ	v. 锄( hoe的现在分词 ); 扒装; 锄地	n. 锄头	v. 用锄耕地, 锄
 hoek	10	'hu:k	隐谷
 hoelite	10	'hәulait	烟晶石
 hoer	10	'hәjә(r)	n. 锄地者
-hoes	10	həuz	n. 锄头( hoe的名词复数 )	v. 锄( hoe的第三人称单数 )
+hoes	6	həuz	n. 锄头( hoe的名词复数 )	v. 锄( hoe的第三人称单数 )
 hoey	9		n. (Hoey)人名；(英)霍伊；(德)赫伊
 hof	9	hɔf	[医] 核窝(核所在处的胞浆空腔)
 hoffman	7		[计] 霍夫曼
@@ -5201,7 +5201,7 @@ hogcote	10	hɒɡ'kəʊt	猪圈; 猪栏
 hogfish	10	'hɒgfiʃ	n. 猪(头)鱼
 hogg	7	hɔ^	霍格(姓氏)
 hoggart	9		[人名] 霍格特
-hogged	10	hɔ^d	a. (船)中拱的,(路)拱曲的
+hogged	5	hɔ^d	a. (船)中拱的,(路)拱曲的
 hogger	10	'hɔ^ә(r)	n. 木材切碎机, 火车司机
 hoggerel	10	'hɔ^әrel	n. <英>小羊
 hoggery	10	'hɒgәri	n. 养猪场, 贪婪
@@ -5219,7 +5219,7 @@ hogmanay	9	'hɔ^mәnei	n. 大年夜, 除夕礼物
 hognose	10	'hɔ^nәjz	a. (刀具等)切削刃磨圆的
 hognut	10	'hɔ^nʌt	n. 花生米, 山胡桃果
 hogpen	10	'hɒgpen	n. 猪圈
-hogs	10	hɔ:gz	n. （尤指喂肥供食用的）猪( hog的名词复数 ); （供食用的）阉公猪; 彻底地做某事; <口>自私的或贪婪的人
+hogs	5	hɔ:gz	n. （尤指喂肥供食用的）猪( hog的名词复数 ); （供食用的）阉公猪; 彻底地做某事; <口>自私的或贪婪的人
 hogshead	9	'hɔ^zhed	n. 大桶	[化] 猪头桶(装酒用52.5加仑容量桶)
 hogskin	10	'hɒgskin	n. 猪皮
 hogsty	10	'hɔ^stai	猪舍, 猪圈
@@ -5238,8 +5238,8 @@ hoiden	10	'hɔidәn	n. (=hoyden)野丫头, 淘气姑娘,假小子
 hoik	10	hɔik	v. 急剧上升
 hoise	10	hɔiz	n. 提升间, 升起
 hoist	5	hɒist	n. 升高, 起重机, 推动	v. 升起, 升高, 举起
-hoisted	10	hɔistid	v. 把…吊起, 升起( hoist的过去式和过去分词 )
-hoists	10	hɔists	v. 把…吊起, 升起( hoist的第三人称单数 )
+hoisted	5	hɔistid	v. 把…吊起, 升起( hoist的过去式和过去分词 )
+hoists	5	hɔists	v. 把…吊起, 升起( hoist的第三人称单数 )
 hoistway	10	'hɔistwei	n. (货物)起卸口
 hoity-toity	10	'hɒiti'tɒiti	a. 傲慢的, 作态的, 轻浮的	n. 横蛮的态度, 装腔作势	interj. 嗬-吠(表轻蔑的惊奇)
 hoje	10	'hәuje	灰岩大洼地, 坡立谷
@@ -5278,7 +5278,7 @@ hold a cabinet	2		举行内阁会议
 hold a celebration	3		举行庆祝
 hold a dinner	2		举行宴会
 hold a fair	2		举行交易会
-hold a hearing	2		举行听证会
+hold a hearing	1		举行听证会
 hold a meeting	1		举行会议
 hold a poll	2		举行民意调查
 hold a post	1		担任职务,任职
@@ -5344,20 +5344,20 @@ hold-all	10	'həʊld'ɔ:l	n. 工具箱, 手提箱
 hold-harmless	10	'həuld'hɑ:mlis	adj. 使免遭恶化的
 hold-over	10	'həʊld'əʊvər	保残木; 保持故障; 迟出个体; 迟出孢树
 hold-up	7		[化] 塔藏量; 滞留量
-hold-ups	10	'həʊld'ʌps	n. 停车( hold-up的复数形式 ); 停顿; 停止; 支持
+hold-ups	7	'həʊld'ʌps	n. 停车( hold-up的复数形式 ); 停顿; 停止; 支持
 holdall	7	'hәjldɔ:l	n. 旅行手提包, 手提箱
-holdalls	10	ˈhəuldɔ:lz	n. （旅行用的）手提箱或手提袋( holdall的复数形式 )
+holdalls	7	ˈhəuldɔ:lz	n. （旅行用的）手提箱或手提袋( holdall的复数形式 )
 holdback	9	'hәuldbæk	n. 妨害, 障碍
 holddown	10	'hәuldaun	n. 缩减
 holden	6	'hәuldәn	v. 留下；抱住；拿住（hold的过去分词）
 holdenite	10	'hәuldәnait	红砷锌锰矿
 holder	3	'hәuldә	n. 持有人, 所有人, 支持物	[化] 夹持器; 夹具; 贮罐
 holdfast	10	'hәuldfɑ:st	n. 可夹紧之用物, 紧握	[机] 制动器
-holding	3	'hәuldiŋ	n. 把持, 支持, 保持	[法] 租借地, 占有物, 拥有的财产
-holding operation	3		维持现状的行动；使局势不致恶化的做法
-holding pattern	3	ˈhəʊldɪŋ ˈpætən	等待航线
+holding	1	'hәuldiŋ	n. 把持, 支持, 保持	[法] 租借地, 占有物, 拥有的财产
+holding operation	1		维持现状的行动；使局势不致恶化的做法
+holding pattern	1	ˈhəʊldɪŋ ˈpætən	等待航线
 holding pen	3	ˈhəʊldɪŋ pen	候宰栏
-holding yard	3		un. 停车站线
+holding yard	2		un. 停车站线
 holdman	10	'hәjldmәn	n. 舱内装卸工人
 holdout	7	'hәuldaut	n. 抵抗, 坚持, 支持
 holdouts	10	ˈhəuldauts	n. 坚持( holdout的复数形式 )
@@ -5365,7 +5365,7 @@ holdover	7	'hәuldәuvә	n. 延期, 剩余物, 任期届满后仍占据同样地
 holdovers	10	'həʊldəʊvə(r)	n. 延期；任期届满后仍占据同样地位的人；剩余物
 holdsworth	8		n. (Holdsworth)人名；(英)霍尔兹沃思
 holdup	7	'hәuldʌp	n. 拦劫行人的强盗行为, 劫盗, 停顿, 索高价	[经] 索高价, 阻碍, 停顿
-holdups	10	'həʊldʌp	n. 持枪抢劫；交通阻塞
+holdups	7	'həʊldʌp	n. 持枪抢劫；交通阻塞
 hole	2	hәul	n. 孔, 洞, 穴, 漏洞	vt. 挖洞, 掘坑	vi. 进洞, 凿洞
 hole in one	2		一击入洞
 hole out	2		击球入洞
@@ -5386,13 +5386,13 @@ holiday season	1	ˈhɔlədi ˈsi:zən	休假（旅游）的旺季; 节日季节
 holiday speech	2		冠冕堂皇的言语,好听话
 holiday task	1		假期作业
 holidaymaker	6	'hɒlәdi.meikә	n. 度假者
-holidaymakers	10	ˈhɔlɪdeɪˌmeɪkəz	n. <英>度假者( holidaymaker的复数形式 )
-holidays	10	'hɔlә,deiz	adv. 在假日, 每逢假日
+holidaymakers	6	ˈhɔlɪdeɪˌmeɪkəz	n. <英>度假者( holidaymaker的复数形式 )
+holidays	1	'hɔlә,deiz	adv. 在假日, 每逢假日
 holidic	10	hәu'lidik	a. 主要成分经化学方法分析过的
 holier-than-thou	10	'hәuliәðәn'ðau	a. 假仁假义的
 holily	10	'hәulili	adv. 神圣地
 holiness	7	'hәulinis	n. 神圣；圣座（大写, 对教宗等的尊称）
-holing	10	'hәuliŋ	[采矿]掏槽落煤法, [建]石板瓦钻孔
+holing	2	'hәuliŋ	[采矿]掏槽落煤法, [建]石板瓦钻孔
 holism	8	'hәulizm	[医] 机能整体性
 holisopic	10	hәuli'sɔpik	全生物带
 holist	8	'hәulist	整体论者
@@ -5407,9 +5407,9 @@ holland	4	'hɒlәnd	n. 荷兰
 hollandaise	8	,hɔlәn'deiz	(= hollandaise sauce)蛋黄奶油酸辣酱, 荷兰式的
 hollandas	10	'hɔlәdәs	充亚麻条子棉布
 holler	5	'hɒlә	vi. 叫喊, 发牢骚, 抱怨	vt. 大声叫喊	n. 叫喊
-hollered	10	ˈhɔləd	v. 喊出（某事物）, 叫喊( holler的过去式和过去分词 )
-hollering	9	ˈhɔlərɪŋ	v. 喊出（某事物）, 叫喊( holler的现在分词 )
-hollers	10	ˈhɔləz	n. 喊出（某事物）, 叫喊( holler的名词复数 )	v. 喊出（某事物）, 叫喊( holler的第三人称单数 )
+hollered	5	ˈhɔləd	v. 喊出（某事物）, 叫喊( holler的过去式和过去分词 )
+hollering	5	ˈhɔlərɪŋ	v. 喊出（某事物）, 叫喊( holler的现在分词 )
+hollers	5	ˈhɔləz	n. 喊出（某事物）, 叫喊( holler的名词复数 )	v. 喊出（某事物）, 叫喊( holler的第三人称单数 )
 holliday	8		n. 霍利迪（姓氏）
 hollingsworth	9		n. (Hollingsworth)人名；(英)霍林斯沃思
 hollins	8		n. (Hollins)人名；(英)霍林斯
@@ -5424,8 +5424,8 @@ hollow-eyed	10	'hɔlәjaid	a. 眼窝凹陷的
 hollow-hearted	10	'hɔlәj,hɑ:tid	a. 不诚实的, 虚伪的
 holloware	9	'hɔlәu,weә	n. 锅, 盘子
 holloway	6		霍洛韦（人名）
-hollowed	9	ˈhɔləud	v. 挖洞( hollow的过去式和过去分词 ); 挖空（某物）, 挖出（孔、洞）
-hollowing	9	'hɔlәuiŋ	n. 打凹成形（雕塑技法）
+hollowed	5	ˈhɔləud	v. 挖洞( hollow的过去式和过去分词 ); 挖空（某物）, 挖出（孔、洞）
+hollowing	5	'hɔlәuiŋ	n. 打凹成形（雕塑技法）
 hollowly	8	'hɒlәuli	adv. 凹陷地, 空心地, 不诚实地
 hollowness	8	'hɒlәunis	n. 凹窝, 空旷, 空虚
 hollowware	10	'hɒlәuwєә	n. 凹形器皿
@@ -5451,7 +5451,7 @@ holocarboxylase	10	,hɔlә,kɑ:'bɔksileis	羧化全酶
 holocard	10	'hɔlәkɑ:d	全息卡
 holocarpic	10	,hɔlә'kɑ:pik	(=holocarpous)整体生果的
 holocaust	6	'hɔlәkɔ:st	n. 大屠杀, 大火灾, 毁灭, 大规模烧杀
-holocausts	10	ˈhɔləˌkɔ:sts	n. 大屠杀( holocaust的复数形式 )
+holocausts	6	ˈhɔləˌkɔ:sts	n. 大屠杀( holocaust的复数形式 )	n. 大屠杀, 大火灾, 毁灭, 大规模烧杀
 holocellulose	10	,hɔlә' seljulәus	综纤维素
 holocentric	10	'hɔlә'sentrik	全着丝粒的, 散漫着丝粒的, 单心的
 holocentrid	10	,hɔlә'sentrid	科的鱼
@@ -5482,7 +5482,7 @@ hologenetic	10	,hɔlә^i'netik	全体发生的, 整体发生的
 hologenic	10	,hɔlәu'dʒenik	限雄因子
 hologeny	10	hɔ'lɔdʒeni	个体系统发生
 hologram	7	'hɔlәu^ræm	n. 全息照相图	[计] 全息照相, 全息图
-holograms	10	'hɒləɡræmz	n. 全息图( hologram的复数形式 ); 全息照片; 综合衍射图; 原样录象
+holograms	7	'hɒləɡræmz	n. 全息图( hologram的复数形式 ); 全息照片; 综合衍射图; 原样录象
 holograph	9	'hɒlәugræf	n. 亲笔文件	a. 亲笔的
 holographic	7	,hɔlәu'^ræfik	[计] 全息的
 holographical	10	hɒləɡ'ræfɪkəl	全息
@@ -5543,14 +5543,14 @@ holotrichous	10	hɔ'lɔtrikәs	遍生纤毛的, 全鞭毛的
 holp	10	hәulp	vbl.<废>help的过去式
 holpen	10	'hәulpәn	vbl.<废>help的过去分词
 holroyd	8		n. (Holroyd)人名；(英)霍尔罗伊德
-hols	10	hɔlz	n. 假期, 休假
+hols	8	hɔlz	n. 假期, 休假
 holsom	10	'hɔlsәm	稳态锚泊
 holst	9		霍尔斯特（人名）
 holsteel	10	'hɔl,sti:l	.空心 钻钢
 holstein	9	'hɔlstain	n. 荷兰的一种乳牛；黑白花牛
 holster	6	'hәulstә	n. 手枪皮套
-holstered	9	'həʊlstə; 'hɒl-	n. 手枪皮套	n. (Holster)人名；(瑞典)霍尔斯特
-holsters	10	ˈhəʊlstəz	n. （系在腰带等上的）手枪皮套( holster的复数形式 )
+holstered	6	'həʊlstə; 'hɒl-	n. 手枪皮套	n. (Holster)人名；(瑞典)霍尔斯特
+holsters	6	ˈhəʊlstəz	n. （系在腰带等上的）手枪皮套( holster的复数形式 )
 holt	6	hәult	n. 小林, 林丘
 holton	9		n. 霍尔顿（姓）；霍尔顿（英国, 美国地名）
 holy	3	'hәuli	a. 神圣的, 圣洁的, 至善的	n. 神圣的东西
@@ -5600,10 +5600,10 @@ home alone	2		小鬼当家（电影名）
 home and away	1		聚散离合（澳大利亚电视剧，Home and Away）	主客场（体育赛事中，轮流在双方场地进行的）
 home appliance	4	həum əˈplaiəns	家电用品
 home assignment	3		家庭作业
-home banking	3	həum ˈbæŋkɪŋ	家庭银行业务
+home banking	1	həum ˈbæŋkɪŋ	家庭银行业务
 home base	1	həum beis	n. 本垒, 总部
 home cinema	3		家庭影院
-home counties	10		（英）伦敦周围各郡
+home counties	1		（英）伦敦周围各郡
 home delivery	3		送货上门
 home ec	2		abbr. home economics 本国经济
 home economist	3		家政学家;勤俭持家者
@@ -5621,7 +5621,7 @@ home range	1	həum reindʒ	动物的活动范围
 home run	1	həum rʌn	n. 本垒打
 home screen	2	həum skri:n	首页, 主屏幕
 home secretary	1		（英国）内政大臣
-home shopping	3	həum ˈʃɔpɪŋ	n. （借助商品目录、电视频道或计算机等渠道的）家居购物
+home shopping	1	həum ˈʃɔpɪŋ	n. （借助商品目录、电视频道或计算机等渠道的）家居购物
 home stand	1		【棒球】(在球队主场上进行的)主场连续棒球赛, 在主场连续进行的比赛
 home straight	2	həum streit	终点直道
 home study	1	həum ˈstʌdi	家庭作业
@@ -5640,7 +5640,7 @@ homebase	10	'həumbeis	n. 美国城市银行家庭储蓄系统
 homebody	8	'hәumbɒdi	n. 重视家庭生活的人, 喜欢在家消遣的男人
 homebound	8	'hәjmbajnd	a. 回家(乡)的, 回本国的
 homeboy	7	ˈhəʊmbɔɪ	n. 老乡, 同乡; 宅男
-homeboys	10	ˈhəʊmˌbɔɪz	n. 帮派成员( homeboy的复数形式 )
+homeboys	7	ˈhəʊmˌbɔɪz	n. 帮派成员( homeboy的复数形式 )	n. 老乡, 同乡; 宅男
 homebred	10	hәum'bred	a. 家养的, 国产的, 土产的, 不懂世故的
 homebrew	10	'həʊmbru:	n. 自酿（啤）酒; 公司自产自用
 homebrewed	10	'hәjm'bru:d	a. 家酿的
@@ -5649,15 +5649,15 @@ homebuilding	10	'hәjm,bildiŋ	n. 住宅建筑(或设计)
 homebuilt	10	'hәjm'bilt	a. 家里做的, 自制的
 homebuyer	8	ˈhəʊmbaɪə(r)	n. 购房者
 homecoming	6	'hәumkʌmiŋ	n. 归国, 省亲回家, 同学会
-homecomings	10	ˈhəumˌkʌmiŋz	n. （长期离开后）回到家里[故乡, 祖国]( homecoming的复数形式 ); 校友返校的聚会, 校友日
-homed	9		vi. 回家（home的过去式与过去分词形式）
+homecomings	6	ˈhəumˌkʌmiŋz	n. （长期离开后）回到家里[故乡, 祖国]( homecoming的复数形式 ); 校友返校的聚会, 校友日
+homed	1		vi. 回家（home的过去式与过去分词形式）	n. 家, 避难所, 故乡	a. 家庭的, 国内的, 打中目标的	adv. 在家, 在本国, 打中目标地
 homefelt	10	'hәumfelt	a. 痛切感到的, 舒适自在的
 homegirl	9	ˈhəʊmgɜ:l	n. 闺蜜
 homegrown	9	hәum'grәun	a. 自家种植的, 国产的
 homekeeping	10	ˊhoumkiːpiŋ	a. 居家不外出的
 homeland	4	'hәumlænd	n. 本国, 故国
 homeland security	4		国土安全；国家安全
-homelands	10	ˈhəʊmˌlændz	n. 祖国, 家乡( homeland的复数形式 ); （南非种族隔离制度下的）黑人家园
+homelands	4	ˈhəʊmˌlændz	n. 祖国, 家乡( homeland的复数形式 ); （南非种族隔离制度下的）黑人家园
 homeless	3	'hәumlis	a. 无家的, 无养主的
 homelessness	6		n. 无家可归
 homelike	8	'hәumlaik	a. 在自己家似的, 舒适的, 自在的
@@ -5679,7 +5679,7 @@ homeomorphous	10	,hәumiәu'mɔ:fәs	同胚的, 同拓扑的
 homeopath	8	'hәumiәpɑ:θ	[医] 顺势医疗者
 homeopathic	7	'hәumiәu,pæθik	[医] 顺势医疗的
 homeopathist	10	,hәumi'ɔpәθist	n. 同种疗法医师, 顺势医疗论者
-homeopaths	10	ˈhəumiəpɑ:θs	n. 同种疗法医师, 顺势医疗论者( homeopath的复数形式 )
+homeopaths	8	ˈhəumiəpɑ:θs	n. 同种疗法医师, 顺势医疗论者( homeopath的复数形式 )
 homeopathy	8	.hәumi'ɒpәθi	n. 顺势疗法	[医] 顺势疗法
 homeoplasia	10	,hәumiә'pleiʃә	n. 同质成形术, 同质更生
 homeoplastic	10	,hәumiәu'plæstik	a. 同质成形术的, 同质更生的
@@ -5723,9 +5723,9 @@ homestall	10	'hәumstɔ:l	n. 农家庭院, 宅地
 homestay	10	'hәumstei	n. （在国外的访问者）在当地居民家居住的时期
 homestead	6	'hәumsted	n. 家园, 田产	[法] 宅基地, 住宅
 homesteader	8	'hәjm,stedә(r)	[法] 占有宅地的人, 承领开垦的公地的人
-homesteaders	10	'həʊm,stedə	n. 农场所有人；分得土地之定居者；自耕农
-homesteading	9	'həʊmsted	n. 宅地；家园；田产
-homesteads	10	ˈhəʊmˌstedz	n. 家宅, 宅地, 农庄( homestead的复数形式 )
+homesteaders	8	'həʊm,stedə	n. 农场所有人；分得土地之定居者；自耕农
+homesteading	6	'həʊmsted	n. 宅地；家园；田产
+homesteads	6	ˈhəʊmˌstedz	n. 家宅, 宅地, 农庄( homestead的复数形式 )
 homestretch	8	'hәumstretʃ	n. (比赛)决胜跑道
 hometown	4	hәum'taun	n. 故乡, 家乡
 hometowns	10	ˈhəʊmˈtaʊnz	n. 家乡, 故乡( hometown的复数形式 )
@@ -5739,14 +5739,14 @@ homichlin	10	'hәumiklin	斑黄铜矿
 homichlophobia	10	,hәumiklә'fәubiә	[心理]雾恐怖
 homicidal	7	.hɒmi'saidl	a. 杀人的	[法] 杀人犯的, 有杀人癖好的
 homicide	4	'hɒmisaid	n. 杀人, 杀人者	[医] 杀人, 杀人者
-homicides	10	ˈhɑmɪˌsaɪdz	n. <律>杀人（行为）( homicide的复数形式 ); 杀人犯
+homicides	4	ˈhɑmɪˌsaɪdz	n. <律>杀人（行为）( homicide的复数形式 ); 杀人犯
 homicidomania	10	,hɔmi,saidә'meiniә	杀人狂
 homiculture	10	,hɔmi'kʌltʃә	体格培育
 homie	9	'hәjmi	a. 家庭似的, 舒适的, 自在的
 homiletic	9	.hɒmi'letik	a. 说教术的, 说教的, 教训的
 homiletics	9	.hɒmi'letiks	n. 说教术
 homiliary	10	hɔ'miliәri	n. 讲道选粹
-homilies	10	ˈhɔmiliz	n. （长篇）说教( homily的名词复数 ); 讲道, 宣道
+homilies	7	ˈhɔmiliz	n. （长篇）说教( homily的名词复数 ); 讲道, 宣道
 homilist	10	'hɔmilist	n. 怖道者, 说教者
 homilite	10	'hәumilait	硅硼钙铁矿
 homily	7	'hɒmili	n. 说教, 训诫
@@ -5855,10 +5855,10 @@ homogenisation	9	ˌhəʊmədʒənɑɪ'zeɪʃən	均化
 homogenise	9		vt. 使均匀
 homogenization	8	,hәumәdʒәnai'zeiʃәn	[计] 均匀性, 均化作用	[化] 均化; 均化作用
 homogenize	7	hɒ'mɒdʒәnaiz	vi. 变均匀	vt. 使均匀
-homogenized	8	həˈmɒdʒənaɪzd	a. （牛奶中的油脂粒）均匀分布的, 均质的	v. 使类同( homogenize的过去式和过去分词 ); 使…均质
+homogenized	7	həˈmɒdʒənaɪzd	a. （牛奶中的油脂粒）均匀分布的, 均质的	v. 使类同( homogenize的过去式和过去分词 ); 使…均质
 homogenizer	10	hә'mɔdʒinaizә	均化器, 均质器, 高速搅拌器
-homogenizes	10	həˈmɔdʒəˌnaɪziz	n. 使类同( homogenize的名词复数 ); 使…均质	v. 使类同( homogenize的第三人称单数 ); 使…均质
-homogenizing	9		[机] 均质化
+homogenizes	7	həˈmɔdʒəˌnaɪziz	n. 使类同( homogenize的名词复数 ); 使…均质	v. 使类同( homogenize的第三人称单数 ); 使…均质
+homogenizing	7		[机] 均质化
 homogenous	7	hә'mɔdʒinәs	a. 同质的, 相似的	[医] 同源的, 纯系的, 同质的
 homogentisate	10	,hәumә'dʒentiseit	尿黑酸, 2, 5-二羟苯乙酸
 homoglomerine	10	,hәumә,^lɔ'meri:n	高形马陆碱
@@ -5970,7 +5970,7 @@ homosex	10	'hɔmәseks	n. 同性恋（等于homosexuality）
 homosexual	4	.hɒmәu'sekjuәl	a. 同性恋的	n. 同性恋者
 homosexualism	10	hɒməsekʃʊə'lɪzəm	同性恋
 homosexuality	4	-'æliti	n. 同性恋	[医] 同性性欲, 同性恋爱
-homosexuals	10	hɒmə'sekʃʊəlz	n. 同性恋者( homosexual的复数形式 ); 同性恋关系
+homosexuals	4	hɒmə'sekʃʊəlz	n. 同性恋者( homosexual的复数形式 ); 同性恋关系
 homosporangium	10	,hәumәu,spә'rændʒiәm	同形孢子囊
 homospore	10	'hәumә,spɔ:	同形孢子
 homostachydrine	10	,hәumә'stækidri:n	高水苏碱
@@ -6018,7 +6018,7 @@ hondurasite	10	hɔn'djurә,sait	硒碲矿
 hondziekte	10	hɔnd'zi:ktei	犬巴贝虫病
 hone	5	hәun	n. 磨刀石, 抱怨, 想念	vt. 用磨刀石磨, 磨练
 honecker	7		n. (Honecker)人名；(法、德)昂纳克
-honed	10	həʊnd	v. 把（刀、剑等）磨光( hone的过去式和过去分词 )
+honed	5	həʊnd	v. 把（刀、剑等）磨光( hone的过去式和过去分词 )
 honeorhesis	10	,hәuniә'ri:sis	体力调节
 honessite	10	'hɔni,sait	镍铁矾
 honest	3	'ɒnist	a. 诚实的, 坦直的, 可靠的
@@ -6036,12 +6036,12 @@ honey trap	3		n. 美人计
 honey-gold	10	'hʌni:ɡ'əʊld	蜜黄色
 honey-tongued	10	'hʌni'tʌŋd	a. 甜言蜜语的
 honeybee	7	'hʌnibi:	n. 蜜蜂
-honeybees	10	ˈhʌni:ˌbi:z	n. 蜜蜂( honeybee的复数形式 )
+honeybees	7	ˈhʌni:ˌbi:z	n. 蜜蜂( honeybee的复数形式 )	n. 蜜蜂
 honeybunch	10	'hʌnibʌntʃ	n. 亲爱的人
 honeycomb	7	'hʌnikәum	n. 蜂巢, 蜂房, 蜂窝	a. 蜂巢的	vt. 使成蜂巢状	vi. 变成蜂巢状
-honeycombed	9	ˈhʌnikəʊmd	a. 蜂窝结构的	v. 蜂窝, 蜂巢( honeycomb的过去式和过去分词 )
-honeycombing	10	'hʌnɪkəʊmɪŋ	v. 蜂窝, 蜂巢( honeycomb的现在分词 )
-honeycombs	10	ˈhʌnɪkəʊmz	n. 蜂窝, 蜂巢( honeycomb的名词复数 )
+honeycombed	7	ˈhʌnikəʊmd	a. 蜂窝结构的	v. 蜂窝, 蜂巢( honeycomb的过去式和过去分词 )
+honeycombing	7	'hʌnɪkəʊmɪŋ	v. 蜂窝, 蜂巢( honeycomb的现在分词 )
+honeycombs	7	ˈhʌnɪkəʊmz	n. 蜂窝, 蜂巢( honeycomb的名词复数 )
 honeycreeper	10	hənɪk'ri:pər	n. 蜜旋木雀, 型似蜜旋木雀的鸟; 蜜鸟
 honeydew	8	'hʌnidju:	n. 蜜汁, 蜜露
 honeyeater	10	həʊni':i:tər	n. 蜜雀
@@ -6050,11 +6050,11 @@ honeyfuggle	10	'hʌni,fʌ^l	vi.<美俚><忌>骗奸未成年少女
 honeylipped	10	'hʌnilipt	a. 甜言蜜语的
 honeymoon	5	'hʌnimu:n	n. 蜜月, 蜜月假期	vi. 渡蜜月
 honeymooner	8	'hʌni,mu:nə	n. 度蜜月的人
-honeymooners	10	'hʌni,mu:nə	n. 度蜜月的人
-honeymoons	10	ˈhʌni:ˌmu:nz	n. 蜜月( honeymoon的名词复数 ); 短暂的和谐时期; 蜜月期; 最初的和谐时期
+honeymooners	8	'hʌni,mu:nə	n. 度蜜月的人
+honeymoons	5	ˈhʌni:ˌmu:nz	n. 蜜月( honeymoon的名词复数 ); 短暂的和谐时期; 蜜月期; 最初的和谐时期
 honeymouthed	10	'hʌnimajðd	a. 嘴甜的, 甜言蜜语的
 honeypot	9	ˈhʌnipɒt	n. 装蜜的罐子; 极有吸引力的事物
-honeys	10	ˈhʌniz	n. 蜂蜜( honey的名词复数 ); <口>亲爱的; 花蜜; 蜜（黄）色
+honeys	3	ˈhʌniz	n. 蜂蜜( honey的名词复数 ); <口>亲爱的; 花蜜; 蜜（黄）色
 honeysucker	10	'hʌnɪ,sʌkə	蜜鸟; 蜜雀
 honeysuckle	7	'hʌnisʌkl	n. 忍冬, 杜鹃花
 honeysweet	10	'hʌniswi:t	a. 甜如蜜的
@@ -6063,19 +6063,19 @@ honeywort	10	'hʌniwɔ:t; -wə:t	n. 【植物】蜜草(Cerinthe retort)
 hong	3	hɔŋ	n. （中国、日本的）行, 商行
 hongi	10	ˊhɒŋi	n. 毛利族人的以鼻相触的见面礼
 hongkong	8		n. 香港
-honied	10	'hʌnid	a. 多蜜的, 甜如蜜的
+honied	3	'hʌnid	a. 多蜜的, 甜如蜜的
 honier	10	'hʌniә(r)	honey的比较级
 honies	10	'hʌniz	honey的复数
 honiest	10	'hʌniist	honey的最高级
 honiton	9	'hɔnitən	n. 霍尼顿（英国一座城镇）
 honk	6	hɒŋk	n. 雁鸣, 汽车的喇叭声	vi. 雁鸣叫, 按汽车喇叭	vt. 揿(喇叭)
-honked	10	hɔ:ŋkt	v. （使）发出雁叫似的声音, 鸣（喇叭）, 按（喇叭）( honk的过去式和过去分词 )
+honked	6	hɔ:ŋkt	v. （使）发出雁叫似的声音, 鸣（喇叭）, 按（喇叭）( honk的过去式和过去分词 )
 honker	9	'hɒŋkə	发出雁号声的人或物
-honkers	10	'hɔŋkәz	a. <俚>喝醉的
+honkers	9	'hɔŋkәz	a. <俚>喝醉的
 honkey	10	'hɔŋki	n. <美俚>[贬]白人	n. <美俚>白鬼子(黑人对白人的蔑称)
 honkie	10	ˊhɒŋki	n. 白种人[含有轻蔑之意]
-honking	8	hɔ:ŋkɪŋ	v. （使）发出雁叫似的声音, 鸣（喇叭）, 按（喇叭）( honk的现在分词 )
-honks	10	hɔ:ŋks	n. 雁叫声( honk的名词复数 ); 汽车的喇叭声	v. （使）发出雁叫似的声音, 鸣（喇叭）, 按（喇叭）( honk的第三人称单数 )
+honking	6	hɔ:ŋkɪŋ	v. （使）发出雁叫似的声音, 鸣（喇叭）, 按（喇叭）( honk的现在分词 )
+honks	6	hɔ:ŋks	n. 雁叫声( honk的名词复数 ); 汽车的喇叭声	v. （使）发出雁叫似的声音, 鸣（喇叭）, 按（喇叭）( honk的第三人称单数 )
 honky	8	'hɒnki	n. 白鬼子
 honky-tonk	10	'hɔŋkitɔŋk	n. 下等酒馆
 honkytonk	10	'hɔŋkitɔŋk	n. 低级的娱乐中心区; 小镇的蹩脚剧院; 妓院; (在竖琴上演奏的)拉格泰姆乐曲	adj. 低级夜总会(或酒吧等)的
@@ -6101,15 +6101,15 @@ honoree	7	,ɔnә'ri:	n. 领奖人, 主宾
 honorees	10	,ɒnə'riː	n. 主宾；领奖人
 honoria	10	həu'nɔ:riə	n. 霍诺丽亚（女子名）
 honorific	8	.ɒnә'rifik	a. 尊敬的, 表示敬意的, 敬称的	n. 敬语
-honoring	9	ˈɔnərɪŋ	v. 尊敬, 给以荣誉( honor的现在分词 )
+honoring	3	ˈɔnərɪŋ	v. 尊敬, 给以荣誉( honor的现在分词 )
 honorius	9		n. (Honorius)人名；(法)奥诺里于斯
 honour	3	'ɒnә	n. 荣誉, 头衔, 信用, 尊敬, 名誉, 阁下, 勋章	vt. 尊敬, 授予荣誉, 承兑, 实践
 honour degree	3		荣誉学位,授给优等生的学位
 honourable	4	'ɒnәrәbl	a. 值得尊敬的, 荣耀的, 高贵的	[法] 荣誉的, 正直的, 体面的
 honourably	7	'ɒnərəblɪ	adv. 可尊敬地, 光荣地, 体面地
-honoured	6		vt. 尊敬（honour的过去式与过去分词形式）
+honoured	3		vt. 尊敬（honour的过去式与过去分词形式）
 honouree	10	'ɔnəri:	n. 被邀请的贵宾
-honouring	9		vt. 尊敬（honour的现在分词形式）
+honouring	3		vt. 尊敬（honour的现在分词形式）	n. 荣誉, 头衔, 信用, 尊敬, 名誉, 阁下, 勋章	vt. 尊敬, 授予荣誉, 承兑, 实践
 honzon	10	'hɔnzɔn	本尊
 hoo	8	hu:	int. 呼！（表示高兴, 轻蔑, 赞同, 激动等）
 hoo-ha	10	'hu:,hɑ:	n. 激动, 大惊小怪
@@ -6117,27 +6117,27 @@ hooch	8	hu:tʃ	n. 私酒, 烈酒
 hoochie	10	'hu:tʃi	n. 私酒, 私运入的酒
 hood	4	hud	n. 头巾, 兜帽, 覆盖, 强盗	vt. 罩上, 覆盖
 hood rat	4		与社区内多名男性发生性关系的女性（贬义俚语）
-hooded	6	'hudid	a. 有罩盖的, 戴头巾的
+hooded	4	'hudid	a. 有罩盖的, 戴头巾的
 hoodette	10	'hu:det	女流氓, 女阿飞, 女强盗
 hoodie	8	'hjdi	n. 有冠乌鸦
-hooding	10	hudɪŋ	v. 兜帽( hood的现在分词 ); 头巾; （汽车、童车等的）折合式车篷; 汽车发动机罩
+hooding	4	hudɪŋ	v. 兜帽( hood的现在分词 ); 头巾; （汽车、童车等的）折合式车篷; 汽车发动机罩
 hoodle	10	'hu:dl	n. (游戏用的)弹珠
 hoodlum	7	'hu:dlәm	n. 暴徒, 年轻无赖
-hoodlums	10	ˈhu:dləmz	n. 流氓, 暴徒( hoodlum的复数形式 )
+hoodlums	7	ˈhu:dləmz	n. 流氓, 暴徒( hoodlum的复数形式 )
 hoodman	10	'hjdmәn	n. (捉迷藏游戏中的)蒙眼人
 hoodman-blind	10	'hjdmәnblaind	n. 捉迷藏游戏
 hoodmold	10	'hʊdməʊld	披水（饰）
 hoodoo	8	'hu:du:	n. 不祥之物	vt. 使倒霉
-hoodooed	10	ˈhu:du:d	v. 使（某人）倒霉( hoodoo的过去式和过去分词 )
-hoodooing	10	ˈhu:du:ɪŋ	v. 使（某人）倒霉( hoodoo的现在分词 )
+hoodooed	8	ˈhu:du:d	v. 使（某人）倒霉( hoodoo的过去式和过去分词 )
+hoodooing	8	ˈhu:du:ɪŋ	v. 使（某人）倒霉( hoodoo的现在分词 )
 hoodooism	10	'huːduːɪzəm	n. =voodooism
-hoodoos	10	ˈhu:du:z	n. 不祥的人或物( hoodoo的名词复数 ); 石林
-hoods	10	hudz	n. 兜帽( hood的名词复数 ); 头巾; （汽车、童车等的）折合式车篷; 汽车发动机罩	v. 兜帽( hood的第三人称单数 ); 头巾; （汽车、童车等的）折合式车篷; 汽车发动机罩
+hoodoos	8	ˈhu:du:z	n. 不祥的人或物( hoodoo的名词复数 ); 石林
+hoods	4	hudz	n. 兜帽( hood的名词复数 ); 头巾; （汽车、童车等的）折合式车篷; 汽车发动机罩	v. 兜帽( hood的第三人称单数 ); 头巾; （汽车、童车等的）折合式车篷; 汽车发动机罩
 hoodwink	8	'hudwiŋk	vt. 遮眼, 蒙蔽, 欺骗
-hoodwinked	10	ˈhʊdˌwɪŋkt	v. 欺诈, 哄骗( hoodwink的过去式和过去分词 )
+hoodwinked	8	ˈhʊdˌwɪŋkt	v. 欺诈, 哄骗( hoodwink的过去式和过去分词 )
 hoodwinker	10	'hʊdwɪŋkər	欺骗者, 骗子
-hoodwinking	10	ˈhʊdˌwɪŋkɪŋ	v. 欺诈, 哄骗( hoodwink的现在分词 )
-hoodwinks	10	ˈhʊdˌwɪŋks	v. 欺诈, 哄骗( hoodwink的第三人称单数 )
+hoodwinking	8	ˈhʊdˌwɪŋkɪŋ	v. 欺诈, 哄骗( hoodwink的现在分词 )
+hoodwinks	8	ˈhʊdˌwɪŋks	v. 欺诈, 哄骗( hoodwink的第三人称单数 )
 hoody	10	ˈhʊdi	n. 年轻小混混
 hooey	8	'hu:i	n. 胡言乱语, 傻事	interj. 真傻, 骗人
 hoof	5	hu:f	n. 蹄, (人的)脚	vt. 以蹄踢, 行走, 步行	vi. 走, 踢, 踏
@@ -6145,14 +6145,14 @@ hoof-beat	10	'huːfbiːt	n. 蹄声
 hoof-print	10	'huːfprɪnt	n. 蹄印
 hoofbeat	10	'hu:fbi:t	n. 蹄声
 hoofbound	10	'hu:fbajnd	a. 兽蹄因病而感到疼痛紧缩的
-hoofed	9	hu:ft	a. 有蹄的, 装蹄的, 蹄形状的
+hoofed	5	hu:ft	a. 有蹄的, 装蹄的, 蹄形状的
 hoofer	9	'hu:fә(r)	n. 职业舞蹈家(尤指跳踢踏舞)
-hoofing	10	hu:fɪŋ	v. （兽的）蹄, 马蹄( hoof的现在分词 )
+hoofing	5	hu:fɪŋ	v. （兽的）蹄, 马蹄( hoof的现在分词 )
 hooflet	10	'hu:flit,'hjf-	n. (鹿, 猪等的)小蹄
 hoofpad	10	'hu:fpæd	n. (防止两蹄相击的)蹄垫
 hoofpick	10	'hu:fpik	n. (剔去蹄缝中异物的)蹄签
 hoofprint	9	'hu:fprint	n. 蹄印
-hoofs	10	hu:fs	n. （兽的）蹄, 马蹄( hoof的名词复数 )	v. （兽的）蹄, 马蹄( hoof的第三人称单数 )
+hoofs	5	hu:fs	n. （兽的）蹄, 马蹄( hoof的名词复数 )	v. （兽的）蹄, 马蹄( hoof的第三人称单数 )
 hoogaars	10	'hәu,^ɑ:s	荷兰单桅帆船
 hoogeveld	10	'hu:^әvild	无树区
 hooibergite	10	'hәuibә:,^ait	闪正辉长岩
@@ -6167,14 +6167,14 @@ hook shot	3	huk ʃɔt	钩射投篮; 钩手投篮
 hook up	3		以钩钩住
 hook-nosed	10	'hjknәjzd	a. 鹰钩鼻的
 hookah	8	'hukә, -kɑ:	n. 水烟筒
-hookahs	10	ˈhukəz	n. 水烟袋( hookah的复数形式 )
+hookahs	8	ˈhukəz	n. 水烟袋( hookah的复数形式 )	n. 水烟筒
 hooke	8	huk	n. 万向接头, 虎克
-hooked	7	hukt	a. 钩状的, 有钩的, 用钩针编织的
+hooked	3	hukt	a. 钩状的, 有钩的, 用钩针编织的
 hooker	5	'hukә	n. 用钩子的人, 渔船
-hookers	10	ˈhukəz	n. 渔船( hooker的复数形式 ); 妓女
+hookers	5	ˈhukəz	n. 渔船( hooker的复数形式 ); 妓女	n. 用钩子的人, 渔船
 hookey	10	'hu:ki	n. 逃学者	vt. 偷	a. 多钩的
 hookie	10	'huki	n. [美国英语、黑人用语]白鬼子[亦作honky]
-hooking	9		[计] 挂钩
+hooking	3		[计] 挂钩
 hooklet	10	'hjklit	n. 小钩子	[医] 小钩
 hooknose	10	'huknәuz	n. 鹰钩鼻
 hookshop	10	'hjkʃɔp	n. 妓院
@@ -6184,19 +6184,19 @@ hookworm	9	'hukwә:m	n. 钩虫	[医] 钩虫
 hooky	10	'huki	n. 逃学者	vt. 偷	a. 多钩的
 hooligan	5	'hu:ligәn	n. 小流氓	[法] 阿飞, 流氓, 街头恶棍
 hooliganism	7		n. 流氓行为	[法] 流氓行为
-hooligans	10	ˈhu:lɪgənz	n. 小流氓, 街头恶棍( hooligan的复数形式 )
+hooligans	5	ˈhu:lɪgənz	n. 小流氓, 街头恶棍( hooligan的复数形式 )
 hooly	10	'hu:h	a. 谨慎的, 温和的	adv. 谨慎地
 hoon	10	hun	n. [澳大利亚英语]拉皮条者
 hoop	5	hu:p	n. 箍, 铁环, 呼呼声	vt. 加箍于, 包围	vi. 发呼呼声
 hoop pine	5	hu:p pain	肯宁南洋杉
 hoop-la	10	'hu:pl'ɑ:	n. 投环套物游戏
-hooped	9	hu:pt	a. 以环作装饰的；带横纹的；带有环的
+hooped	5	hu:pt	a. 以环作装饰的；带横纹的；带有环的
 hooper	6	'hu:pә	n. 桶匠
-hooping	10	'hu:pɪŋ	箍筋; 月堤
+hooping	5	'hu:pɪŋ	箍筋; 月堤
 hoopla	7	'hu:plɑ:	n. 喧闹, 大吹大擂的宣传, 投环套物游戏
 hoopman	10	'hu:pmәn	n. 篮球运动员
 hoopoe	9	'hu:pu:	n. 戴胜鸟
-hoops	10	hu:ps	n. 箍( hoop的名词复数 ); （篮球）篮圈; （旧时儿童玩的）大环子; （两端埋在地里的）小铁弓
+hoops	5	hu:ps	n. 箍( hoop的名词复数 ); （篮球）篮圈; （旧时儿童玩的）大环子; （两端埋在地里的）小铁弓
 hoopskirt	10	'hu:pskә:t	n. 有裙撑的裙子
 hoopster	9	'hu:pstә(r)	n. 篮球运动员
 hooray	7	hu'rei	interj. 万岁	n. 万岁	v. 呼万岁
@@ -6207,21 +6207,21 @@ hoot	6	hu:t	n. 叫嚣, 嘲骂声, 鸣响	vi. 大声叫嚣, 鸣响, 猫头鹰叫	
 hootananny	10	'hu:tәnæni	n. 乡间音乐, 民谣的合唱会
 hootch	9	hu:tʃ	n. 私酒, 私运入的酒
 hootchykootchy	10	'hu:tʃi'ku:tʃi	n. 胡奇库奇舞(一种色情的女子舞蹈)
-hooted	10	hu:tid	v. （使）作汽笛声响, 作汽车喇叭声( hoot的过去式和过去分词 )
+hooted	6	hu:tid	v. （使）作汽笛声响, 作汽车喇叭声( hoot的过去式和过去分词 )
 hootenanny	10	'hu:tәnæni	n. 乡间音乐, 民谣合唱会
 hooter	8	'hu:tә	n. 呼喊的人, 汽笛, 号笛, 警笛
-hooters	10	ˈhu:təz	n. 汽笛( hooter的复数形式 )
-hooting	8		v. 喊叫；鸣响；摄制（hoot的ing形式）
+hooters	8	ˈhu:təz	n. 汽笛( hooter的复数形式 )	n. 呼喊的人, 汽笛, 号笛, 警笛
+hooting	6		v. 喊叫；鸣响；摄制（hoot的ing形式）
 hootnanny	10	'hu:tnæni	n. 乡间音乐, 民谣的合唱会
 hooton	9	'hu:tәn	胡顿(姓氏)
-hoots	10	hu:ts	int. (=pshaw)咄, 啐
+hoots	6	hu:ts	int. (=pshaw)咄, 啐
 hoove	10	hu:v	n. 家畜的胃气胀	[医] 胃气胀(牛羊等)
 hooved	10	hu:v	n. 【兽病理学】(牲畜的)胃气胀
 hoover	6	'hu:vә	n. 胡佛电动吸尘器	vi. 用真空吸尘器打扫
-hoovered	10	ˈhu:vəd	v. 用真空吸尘器打扫( hoover的过去式和过去分词 )
-hoovering	10	ˈhu:vərɪŋ	v. 用真空吸尘器打扫( hoover的现在分词 )
-hoovers	10	ˈhu:vəz	n. 真空吸尘器( hoover的名词复数 )	v. 用真空吸尘器打扫( hoover的第三人称单数 )
-hooves	10	hu:vz	n. 蹄脚；蹄（hoof的复数）
+hoovered	6	ˈhu:vəd	v. 用真空吸尘器打扫( hoover的过去式和过去分词 )
+hoovering	6	ˈhu:vərɪŋ	v. 用真空吸尘器打扫( hoover的现在分词 )
+hoovers	6	ˈhu:vəz	n. 真空吸尘器( hoover的名词复数 )	v. 用真空吸尘器打扫( hoover的第三人称单数 )
+hooves	5	hu:vz	n. 蹄脚；蹄（hoof的复数）	n. 蹄, (人的)脚	vt. 以蹄踢, 行走, 步行	vi. 走, 踢, 踏
 hop	4	hɒp	n. 单脚跳, 跳跃, 舞会, 飞行	vi. 单脚跳, 跳跃	vt. 跃过, 跳上, 加蛇麻子于, 服麻醉药	[计] 跳跃式传输
 hop along	4		单足跳前进;走,离开
 hop garden	4	hɔp ˈɡɑ:dn	蛇麻园
@@ -6246,7 +6246,7 @@ hope for	1		希望,期望
 hopeful	4	'hәupful	n. 有希望之人, 有前途之人	a. 有希望的, 怀抱希望的, 保持乐观的
 hopefully	3	'hәjpfjli	adv. 有希望地, 如果希望能实现的话
 hopefulness	8		n. 抱有希望
-hopefuls	10	ˈhəupfulz	n. 有成功希望的人( hopeful的复数形式 )
+hopefuls	4	ˈhəupfulz	n. 有成功希望的人( hopeful的复数形式 )
 hopeite	10	'hәu,pait	磷锌矿
 hopeless	4	'hәuplis	a. 无希望的, 绝望的, 不可救药的
 hopeless romantic	4		极度相信爱情、容易理想化恋爱的人
@@ -6261,13 +6261,13 @@ hopkin	9		n. (Hopkin)人名；(英)霍普金
 hopkins	5	'hɔpkinz	n. 霍普金（姓氏）
 hopkinson	9	'hɔpkinsn	霍普金森(姓氏)
 hoplite	9	'hɒplait	n. (古希腊)重甲步兵
-hopped	10	hɔpt	v. 跳上[下]( hop的过去式和过去分词 ); 单足蹦跳; 齐足（或双足）跳行; 摘葎草花
+hopped	4	hɔpt	v. 跳上[下]( hop的过去式和过去分词 ); 单足蹦跳; 齐足（或双足）跳行; 摘葎草花
 hopped-up	10	'hɔpt'ʌp	a. 毒品引起的, (吸毒后)兴奋的, 狂喜的; 激动的
 hopper	6	'hɒpә	n. 跳跃的东西, 单足跳者, 跳虫	[化] 漏斗; 贮斗; 料斗; 集尘箱; 集尘斗
 hoppergrass	10	'hɔpә^rɑ:s;-^ræs	n. 蚱蜢, 蝗虫
-hoppers	10	'hɒpəz	n. 加料斗( hopper的复数形式 )
+hoppers	6	'hɒpəz	n. 加料斗( hopper的复数形式 )	n. 跳跃的东西, 单足跳者, 跳虫	[化] 漏斗; 贮斗; 料斗; 集尘箱; 集尘斗
 hoppet	10	'hɔpit	提升吊桶
-hopping	9	'hɔpiŋ	[计] 跳跃
+hopping	4	'hɔpiŋ	[计] 跳跃
 hoppingite	10	'hɔpiŋ,ait	方磺汞矿
 hoppit	10	'hɔpit	[采矿]提升大吊桶
 hopple	10	hɒpl	vt. 把脚拴在一起	n. 脚栓
@@ -6291,7 +6291,7 @@ horatio	8	hɔ'reiʃiәu	n. 霍雷肖（男子名）
 horbachite	10	hɔ:'bɑ:,kait	镍硫铁矿
 hordatine	10	'hɔ:dәtin	大麦亭
 horde	5	hɒ:d	n. (一)群, 游牧部落, 移动群	vi. 成群结队
-hordes	10	'hɔ:dz	n. 移动着的一大群( horde的复数形式 ); 部落
+hordes	5	'hɔ:dz	n. 移动着的一大群( horde的复数形式 ); 部落
 horehound	9	'hɔ:haund	[化] 欧夏至草; 苦汁薄荷	[医] 夏至草
 horicycle	10	,hɔri'saikl	极限圆
 horigraph	10	'hɔri,^rɑ:f	简易立体测图仪
@@ -6299,7 +6299,7 @@ horismascope	10	hɔ'rizmә,skәup	尿蛋白测定器
 horismology	10	,hɔris'mɔlәdʒi	术语学
 horizon	3	hә'raizәn	n. 地平线, 眼界, (天)视地平
 horizonless	10	hə'raɪznlɪs	a. 无希望的
-horizons	10	hə'raɪznz	n. 地平线( horizon的复数形式 ); 范围; 界限; 眼界
+horizons	3	hə'raɪznz	n. 地平线( horizon的复数形式 ); 范围; 界限; 眼界
 horizontal	4	.hɒri'zɒntәl	n. 水平线, 水平面, 水平位置	a. 水平线的, 平坦的, 横的	n. 水平	[计] 水平
 horizontal section	4	ˌhɔriˈzɔntəl ˈsekʃən	水平断面，水平剖面
 horizontal surface	4	ˌhɔriˈzɔntəl ˈsə:fis	水平面
@@ -6341,13 +6341,13 @@ hornblowing	10	'hɔ:n,blәjiŋ	n. <口>自吹自擂的广告宣传
 hornbook	10	'hɒ:nbuk	n. 角贴书, 入门书
 hornby	7	'hɔ:nbi	霍恩比(姓氏)
 horne	6		霍恩（人名）
-horned	7	hɒ:nd	a. 有角的, 角状的
+horned	3	hɒ:nd	a. 有角的, 角状的
 hornedness	10	'hɔ:nɪdnes	有角的性质或状态
 horner	8	'hɔ:nә(r)	n. 吹号角者, (非正式)服海洛因的人
 hornesite	10	'hɔ:ni,sait	砷镁石
 hornessite	10	'hɔ:ni,sait	水镍铁矾
 hornet	7	'hɒ:nit	n. 大黄蜂
-hornets	10	'hɔ:nɪts	n. 大黄蜂( hornet的复数形式 ); 马蜂; 马蜂窝; 一大堆麻烦
+hornets	7	'hɔ:nɪts	n. 大黄蜂( hornet的复数形式 ); 马蜂; 马蜂窝; 一大堆麻烦
 hornfels	10	'hɔ:nfels	n. 角页岩
 hornfish	10	'hɔ:n,fiʃ	扁颌针鱼
 hornful	10	'hɔ:nfjl	n. 一个角制容器所容纳的量,一角制(酒)杯的量
@@ -6381,7 +6381,7 @@ horology	8	hɒ'rɒlәdʒi	n. 测时法, 钟表制造术
 horometer	10	'hɒrɒmɪtə	测时器
 horopter	10	hә'rɔptә	n. 两眼视界, 同视点
 horoscope	7	'hɔrәskәup	n. 星占, 算命天宫图
-horoscopes	10	ˈhɔ:rəˌskəʊps	n. 星占, 算命天宫图( horoscope的复数形式 )
+horoscopes	7	ˈhɔ:rəˌskəʊps	n. 星占, 算命天宫图( horoscope的复数形式 )
 horoscopical	10	.hɒrә'skɒpikәl	a. 天宫图的, 星位的, 星占的
 horoscopy	10	hɒ'rɒskәpi	n. 占星术, 星象
 horosphere	10	'hɔrәsfiә	极限球面
@@ -6400,7 +6400,7 @@ horrific	5	hɒ'rifik	a. 令人毛骨悚然的, 感到恐惧的
 horrifically	9	hɔ'rifikəli	adv. 极其可怕地；令人恐惧地
 horrification	10	,hɔrifi'keiʃən	n. horrify的变形
 horrified	5	'hɒrifaid	a. 惊骇的, 带有恐怖感的
-horrifies	10	ˈhɔrifaiz	v. 使震惊, 使感到恐怖( horrify的第三人称单数 )
+horrifies	5	ˈhɔrifaiz	v. 使震惊, 使感到恐怖( horrify的第三人称单数 )
 horrify	5	'hɒrifai	vt. 使恐惧, 使震惊
 horrifying	6		a. 令人恐惧的；使人惊骇的
 horrifyingly	9	'hɔrifaiiŋli	adv. 令人恐惧地；叫人毛骨悚然地
@@ -6410,7 +6410,7 @@ horror	3	'hɒrә	n. 惊骇, 恐怖, 惨状	[医] 恐怖, 恐惧
 horror fiction	3		n. 恐怖小说
 horror story	3		恐怖故事
 horror-struck	10	'hɔrәstrʌk	a. (=horror-stricken)惊恐的
-horrors	10	'hɒrəz	n. 恐怖( horror的复数形式 ); 憎恶; 令人感到恐怖的事; 讨厌鬼
+horrors	3	'hɒrəz	n. 恐怖( horror的复数形式 ); 憎恶; 令人感到恐怖的事; 讨厌鬼
 hors	10	ɔ:r	prep. 不必；在…之外
 horse	1	hɒ:s	n. 马, 骑兵, 脚架	vi. 骑马, 取笑	vt. 使骑马, 系马于
 horse about	1		＝horse around
@@ -6427,7 +6427,7 @@ horse mushroom	4	hɔ:s ˈmʌʃrum	田野伞菌
 horse opera	3	hɔ:s ˈɔpərə	n. <美俚>西部片（尤指反映19世纪下半叶美国西部生活的电影, 电视剧等）
 horse pistol	4	hɔ:s ˈpistl	n. 马上用的大型短枪
 horse race	1		赛马
-horse racing	5	hɔ:s ˈreisiŋ	n. 赛马
+horse racing	1	hɔ:s ˈreisiŋ	n. 赛马
 horse sense	1	hɔ:s sens	n. 普通常识
 horse trade	1	hɔ:s treid	<美>马匹买卖, 讨价后互相让步的交易
 horse trader	3		做马匹生意的人, 马贩子; 精于讨价还价的人, 生意老手; 海洛因贩子
@@ -6451,7 +6451,7 @@ horsefaced	10	'hɔ:sfeist	a. 马脸的, 脸长而难看的
 horsefeathers	10	'hɔ:s,feðәz	n. 胡说, 梦话
 horsefish	10	'hɔ:sfɪʃ	绒蛹
 horseflesh	9	'hɒ:sfleʃ	n. 马肉, 马
-horseflies	10	'hɔːsflaɪ	n. 马蝇；虻
+horseflies	9	'hɔːsflaɪ	n. 马蝇；虻
 horsefly	9	'hɒ:sflai	n. 马蝇	[医] 虻
 horsehair	8	'hɔ:sheә(r)	n. 马毛, 马鬃	[医] 马鬃
 horsehead	10	'hɔ:shed	马头门
@@ -6463,7 +6463,7 @@ horseless	9	'hɒ:slis	a. 无马的, 不用马的
 horseman	5	'hɒ:smәn	n. 骑马者, 马术师, 养马者
 horsemanship	8	'hɒ:smәnʃip	n. 马术
 horsemeat	9	'hɒ:smi:t	n. 马肉
-horsemen	10	'hɔ:smən	n. 骑兵；骑士（horseman的复数）
+horsemen	5	'hɔ:smən	n. 骑兵；骑士（horseman的复数）	n. 骑马者, 马术师, 养马者
 horsemint	10	hɔ:se'mɪnt	n. 香蜂草属植物, 美洲薄荷
 horsenapping	10	'hɔ:s,næpiŋ	n. 盗马(尤指盗比赛用马)
 horseplay	8	'hɒ:splei	n. 喧闹的嬉戏
@@ -6474,13 +6474,13 @@ horsepower-hour	10	'hɔ:spaʊər'aʊər	马力小时
 horsepox	10	'hɔ:spɔks	n. [兽医]马痘,马天花
 horseradish	7	hɒ:s'rædiʃ	n. 辣根, 辣根所制调味剂
 horserake	10	'hɔ:səreɪk	马拉搂耙
-horses	8		n. 马；马匹（horse的复数形式）
+horses	1		n. 马；马匹（horse的复数形式）	n. 马, 骑兵, 脚架	vi. 骑马, 取笑	vt. 使骑马, 系马于
 horseshit	8	'hɔ:sʃit,'hɔ:ʃ-	n. 胡说, 谎话
 horseshoe	6	'hɒ:sʃu:	n. 马蹄铁	vt. 装蹄铁于
 horseshoe-shaped	10	'hɔ:sʃu:ʃ'eɪpt	马蹄形的
-horseshoeing	10	'hɔːsʃuː; -ʃʃ-	vt. 装蹄铁于	n. 马蹄铁；U形物
+horseshoeing	6	'hɔːsʃuː; -ʃʃ-	vt. 装蹄铁于	n. 马蹄铁；U形物
 horseshoer	10	'hɒ:sʃu:ә	n. 马蹄铁工
-horseshoes	10	ˈhɔ:ʃʃu:z	n. 马蹄铁( horseshoe的名词复数 )
+horseshoes	6	ˈhɔ:ʃʃu:z	n. 马蹄铁( horseshoe的名词复数 )
 horsetail	9	'hɒ:steil	n. 马尾, 马尾旗, 马尾式发型
 horseway	10	'hɔ:s,wei	n. 马之通路
 horsewhip	10	'hɒ:swip	vt. 用马鞭鞭打, 惩罚	n. 马鞭
@@ -6490,7 +6490,7 @@ horsey	8	'hɔ:si	a. 马的；似马的（等于sorsy）
 horsfordite	10	'hɔ:sfә:,dait	锑铜矿
 horsham	8		霍舍姆
 horsily	10	'hɒ:sili	adv. 似马地, 爱马地
-horsing	10	'hɔ:siŋ	n. 乘马之供应, 通读校样
+horsing	1	'hɔ:siŋ	n. 乘马之供应, 通读校样
 horsley	8	'hɔ:sli	霍斯利(姓氏)
 horst	8	'hɒ:st	n. 地垒
 horsy	9	'hɒ:si	a. 马的, 爱马的
@@ -6522,7 +6522,7 @@ hosea	9	hәu'zi:ә	n. 何西阿(希伯来先知), <<何西阿书>>
 hosel	9	'hәjzmәn	n. 使用水龙带的消防人员
 hosen	10	'hejzәn	短袜, 蛇管
 hosepipe	7	'hәjzpaip	n. 软管, 水龙软管
-hoses	10	həuziz	n. 连裤袜( hose的名词复数 ); 长统袜; 软管; 胶管
+hoses	4	həuziz	n. 连裤袜( hose的名词复数 ); 长统袜; 软管; 胶管
 hoshana	10	hәu'ʃɑ:nә	(=hoshanah)结茅节期间
 hosiery	7	'hәjziәri, 'hәjʒәri	n. 袜, 内衣裤
 hoskins	7		霍斯金斯	霍斯金斯
@@ -6530,7 +6530,7 @@ hoskyns	8		[计] 霍士金斯
 hosmometry	10	ɔz'mɔmitri	渗透压(力)测定法
 hosni	8		n. (Hosni)人名；(阿拉伯)胡斯尼
 hospice	5	'hɒspis	n. 旅客住宿处, 收容所
-hospices	10	ˈhɔspisiz	n. （宗教团体开办的）旅客招待所( hospice的复数形式 ); （晚期病人的）安养院
+hospices	5	ˈhɔspisiz	n. （宗教团体开办的）旅客招待所( hospice的复数形式 ); （晚期病人的）安养院
 hospitable	6	'hɒspitәbl	a. 好客的, 招待周到的
 hospitably	9	'hɒspitәbli	adv. 招待周到地, 善于款待地, 亲切地
 hospital	1	'hɒspitәl	n. 医院	[医] 医院
@@ -6544,18 +6544,18 @@ hospitalisation	8	,hɔspitәlai'zeiʃәn;-li'z-	n. <主英>=hospitalization
 hospitalise	8		vt. 使住院, 把...送进医院治疗
 hospitalism	10	'hɔspitәlizәm	n. 医院制度, 不卫生状态
 hospitalist	10	'hɒspɪtəlɪst	n. 仅在医院工作的医师。亦称为 hospital-based specialist or internist
-hospitalities	10	ˌhɔspiˈtælitiz	n. 殷勤( hospitality的名词复数 ); （提供给客人的）食宿招待; （款待客人、顾客等的）食物
+hospitalities	4	ˌhɔspiˈtælitiz	n. 殷勤( hospitality的名词复数 ); （提供给客人的）食宿招待; （款待客人、顾客等的）食物
 hospitality	4	.hɒspi'tæliti	n. 款待, 亲切, 殷勤
 hospitality industry	4		酒店业；服务业
 hospitality suite	4	ˌhɔspiˈtæliti swi:t	n. 用于款待的多功能小套间
 hospitalization	6	,hɔspitәlai'zeiʃәn	n. 医院收容, 住院治疗	[医] 住院, 入院
 hospitalize	5	'hɒspitәlaiz	vt. 送...进医院治疗	[医] 入院
-hospitalized	8	ˈhɔspɪtlˌaɪzd	v. 送…住院, 使留医( hospitalize的过去式和过去分词 )
-hospitalizes	10	ˈhɔspɪtlˌaɪziz	v. 送…住院, 使留医( hospitalize的第三人称单数 )
-hospitalizing	10	'hɒspɪt(ə)laɪz	vt. 就医；送…进医院治疗
+hospitalized	5	ˈhɔspɪtlˌaɪzd	v. 送…住院, 使留医( hospitalize的过去式和过去分词 )
+hospitalizes	5	ˈhɔspɪtlˌaɪziz	v. 送…住院, 使留医( hospitalize的第三人称单数 )
+hospitalizing	5	'hɒspɪt(ə)laɪz	vt. 就医；送…进医院治疗
 hospitaller	8	'hɔspitәlә	n. 医院牧师
 hospitalman	10	'hɔspitәl,mæn	n. 海军医务兵
-hospitals	10	'hɒspɪtlz	n. 医院( hospital的复数形式 )
+hospitals	1	'hɒspɪtlz	n. 医院( hospital的复数形式 )	n. 医院	[医] 医院
 hospitium	10	hɔs'piʃiәm	n. 旅客住宿处, 收容所, 济贫院
 hospltaler	10	'hɔspitәlә(r)	n. <美>=hospitaller
 hospodar	10	'hɔspәdɑ:(r)	n. [史](奥斯曼帝国统治下的Moldavia及Wallachia两公国)的大公,总督
@@ -6563,25 +6563,25 @@ host	2	hәust	n. 主人, 旅馆老板, 节目主持人	vt. 当主人招待, 作.
 host team	2		主队
 hosta	8	'hɔstә	n. 玉簪属草本植物
 hostage	3	'hɒstidʒ	n. 人质, 抵押品	[经] 人质, 抵押品
-hostages	10	ˈhɔstidʒz	n. 人质( hostage的复数形式 )
+hostages	3	ˈhɔstidʒz	n. 人质( hostage的复数形式 )	n. 人质, 抵押品	[经] 人质, 抵押品
 hostageship	10	'hɔstidʒʃip	n. 充当人质, 被抵押状态	[法] 充当人质, 被抵押状态
 hostel	4	'hɒstәl	n. 青年招待所, 宿舍, 旅店
 hosteler	10	'hɒstlər	n. 旅馆主人
 hosteller	10	hɒstl:ɜ	n. 旅馆主人
 hostelry	7	'hɔstәlri	n. (幽默)旅馆, 客栈, 旅店
-hostels	10	ˈhɔstəlz	n. 旅舍, 招待所( hostel的复数形式 ); 青年宿舍
+hostels	4	ˈhɔstəlz	n. 旅舍, 招待所( hostel的复数形式 ); 青年宿舍
 hostess	5	'hәustis	n. 女主人, 女房东, 女老板
-hostesses	10	ˈhəʊstɪsiz	n. 女主人( hostess的复数形式 ); （夜总会的）女招待; （电视或广播节目的）女主持人; （餐馆的）迎宾女招待
+hostesses	5	ˈhəʊstɪsiz	n. 女主人( hostess的复数形式 ); （夜总会的）女招待; （电视或广播节目的）女主持人; （餐馆的）迎宾女招待
 hostie	10	'hәjsti	n. <澳口>=air hostess
 hostile	4	'hɒstail	a. 敌人的, 怀敌意的, 敌对的	n. 敌对分子
 hostile takeover	4	ˈhɔstail ˈteɪkˌəʊvə	敌意接管; 怀有敌意的接管
-hostilities	7		n. 战争行动, 战争
+hostilities	3		n. 战争行动, 战争
 hostility	3	hɒs'tiliti	n. 敌意, 敌对, 反对
-hosting	9	'hәustiŋ	n. 作战；群众或部队的集合
+hosting	2	'hәustiŋ	n. 作战；群众或部队的集合
 hostler	10	'ɔslә, 'hәslә	n. 马夫,<美>车辆维修工
 hostless	10	'ɒstles	a. host（主人；款待）的变形
 hostly	10	'hәjsth	a. 主人的, 符合东道主身份的
-hosts	10	həusts	n. [计算机]主机( host的名词复数 ); 军队; （寄生动植物的）寄主; 主办人[地方, 机构等]
+hosts	2	həusts	n. [计算机]主机( host的名词复数 ); 军队; （寄生动植物的）寄主; 主办人[地方, 机构等]
 hot	1	hɒt	a. 热的, 热心的, 辣的, 热情的, 激动的, 猛烈的, 紧迫的	adv. 热, 紧迫地
 hot air	1		吹牛
 hot and heavy	1		激烈的,热烈的
@@ -6639,7 +6639,7 @@ hot-wired	10	hɔt ˈwaiəd	v. 热线( hot-wire的过去式和过去分词 )
 hot-wiring	10	hɔt ˈwaɪərɪŋ	v. 热线( hot-wire的现在分词 )
 hotair	10	hɒtєә	n. 空话,浮夸的文章
 hotbed	7	'hɒtbed	n. 温床
-hotbeds	10	ˈhɔtˌbedz	n. （坏事、暴力等的）温床( hotbed的复数形式 )
+hotbeds	7	ˈhɔtˌbedz	n. （坏事、暴力等的）温床( hotbed的复数形式 )
 hotblood	10	'hɔtblʌd	n. 易激动者, 热情者
 hotbox	10	'hɒtbɒks	n. 热轴
 hotch	10	hɔtʃ	v. (使)坐立难安, 使摇摆
@@ -6648,26 +6648,26 @@ hotchpot	10	'hɔtʃ,pɔt	n. 财产混同(为求平等分配)
 hotchpotch	8	'hɒtʃpɒtʃ	n. 什锦浓汤, 杂烩	[法] 财产混同
 hotdog	8		v. 卖弄
 hotdogger	10	'hɔt,dɔ^ә(r)	n. 卖弄
-hotdogs	10	ˈhɒtˌdɒɡ	v. 卖弄	n. 热狗（面包）
+hotdogs	8	ˈhɒtˌdɒɡ	v. 卖弄	n. 热狗（面包）
 hotel	1	hәu'tel	n. 旅馆, 客栈
 hotel manager	1	həuˈtel ˈmænidʒə	饭店经理
 hotel-keeper	10	həʊ'tel,kiːpə	n. 旅馆经营者
 hotelier	7	hәj'teliә(r)	n. 旅馆老板
-hoteliers	10	həuˈteliəz	n. 旅馆经营者( hotelier的复数形式 )
+hoteliers	7	həuˈteliəz	n. 旅馆经营者( hotelier的复数形式 )
 hoteling	10	'həʊtelɪŋ	一种新的工作型态，意为提供员工临时的工作空间。有时亦写成 hotelling
 hotelkeeper	10	hәj'tel,ki:pә(r)	n. 旅馆经营者
 hotelman	10	hәj'telmæn	n. <美>旅馆老板, 旅馆经理
 hotfix	10	'hɔtfiks	n. 热修复补丁
 hotfoot	9	'hɔtfjt	adv. 急忙地；火急地
-hotfooted	10	ˈhɔtˌfʊtid	v. <非正>急行( hotfoot的过去式和过去分词 ); 疾走, 快跑（到某处）
-hotfooting	10	ˈhɔtˌfʊtɪŋ	v. <非正>急行( hotfoot的现在分词 ); 疾走, 快跑（到某处）
-hotfoots	10	ˈhɔtˌfʊts	v. <非正>急行( hotfoot的第三人称单数 ); 疾走, 快跑（到某处）
+hotfooted	9	ˈhɔtˌfʊtid	v. <非正>急行( hotfoot的过去式和过去分词 ); 疾走, 快跑（到某处）
+hotfooting	9	ˈhɔtˌfʊtɪŋ	v. <非正>急行( hotfoot的现在分词 ); 疾走, 快跑（到某处）
+hotfoots	9	ˈhɔtˌfʊts	v. <非正>急行( hotfoot的第三人称单数 ); 疾走, 快跑（到某处）
 hothead	8	'hɒthed	n. 性急人
-hotheaded	10	hɒt'hedid	a. 性急的, 鲁莽的, 易激动的
+hotheaded	8	hɒt'hedid	a. 性急的, 鲁莽的, 易激动的
 hotheadedness	10	'hɔt'hedid	n. hotheaded（急性子的, 鲁莽的）的变形
-hotheads	10	ˈhɔthedz	n. 急性子的人, 鲁莽的人( hothead的复数形式 )
+hotheads	8	ˈhɔthedz	n. 急性子的人, 鲁莽的人( hothead的复数形式 )
 hothouse	7	'hɒthaus	n. 温室, 温床, 浴室
-hothouses	10	ˈhɔtˌhaʊsiz	n. 温室( hothouse的复数形式 )
+hothouses	7	ˈhɔtˌhaʊsiz	n. 温室( hothouse的复数形式 )	n. 温室, 温床, 浴室
 hotline	6	'hɔtlain	n. 热线电话, 咨询电话；热线
 hotliner	10	'hɔt,lamә(r)	n. <美><加拿大>电话咨询广播(或电视)节目主持人
 hotlink	10	ˈhɒtlɪŋk	热键
@@ -6675,18 +6675,18 @@ hotly	6	'hɒtli	adv. 暑热地, 激烈地, 热心地
 hotness	9	'hɒtnis	n. 暑热, 热烈, 热心
 hotplate	8		n. 电炉
 hotpot	10	'hɒtpɒt	n. 罐焖土豆牛肉, 罐焖土豆羊肉
-hotpots	10	ˈhɔtpɔts	n. 罐焖土豆烧肉( hotpot的复数形式 )
+hotpots	10	ˈhɔtpɔts	n. 罐焖土豆烧肉( hotpot的复数形式 )	n. 罐焖土豆牛肉, 罐焖土豆羊肉
 hotpress	10	'hɔtpres	n. (造纸、纺织等行业用的)热压机
 hotpressed	10	'hɔtpres	n. 热压机	vt. 使轧光
 hotshot	7	'hɒtʃɒt	n. 艺高而自负的人, 货物快车, 快速交通工具, 大人物
-hotshots	10	ˈhɔt-ʃɔts	n. 快车( hotshot的复数形式 )
+hotshots	7	ˈhɔt-ʃɔts	n. 快车( hotshot的复数形式 )	n. 艺高而自负的人, 货物快车, 快速交通工具, 大人物
 hotspot	8		n. 热区；热点
 hotspur	7	'hɒtspә:	n. 性急的人, 暴躁的人
 hotspurred	10	'hɒtspɜː; -spə	n. 性子急的人, 暴躁的人
 hotted	10	hɔtid	v. hot up 激烈起来, 更加活跃( hot的过去式和过去分词 )
-hotter	10	'hɔtә(r)	a. 热的；热烈的
+hotter	1	'hɔtә(r)	a. 热的；热烈的
 hottie	8	'hɔti	n. [口]=hot-water bottle
-hotting	10	hɔtɪŋ	v. hot up 激烈起来, 更加活跃( hot的现在分词 )
+hotting	1	hɔtɪŋ	v. hot up 激烈起来, 更加活跃( hot的现在分词 )
 hottish	10	'hɔtiʃ	a. 尚热的,热乎乎的
 hou	9		abbr. 休斯顿（Houston）
 houdah	10	'haudә	n. (=howdah)象轿(象背上设置有篷盖的座席)
@@ -6699,7 +6699,7 @@ houghton	6		n. 霍顿（城市名, 位于密歇根北部）
 houmous	10	'hu:məs	n. 鹰嘴豆泥, 鹰嘴豆沙
 hounce	10	hauns	驾车马颈上的一种装饰品
 hound	5	haund	n. 猎犬	vt. 带猎犬狩猎, 追捕, 激励, 使追逐
-hounds	10	haundz	n. 猎狗, 猎犬( hound的名词复数 )
+hounds	5	haundz	n. 猎狗, 猎犬( hound的名词复数 )
 houndstooth	10	'hɑjndztu:θ	n. & adj.[纺]犬牙织纹(的), 犬牙花纹(的)
 hounslow	7		n. 豪恩斯洛区
 houppelande	10	'hu:plɑ:nd	胡普兰衫
@@ -6733,7 +6733,7 @@ house music	1	haus ˈmju:zik	n. 家庭音乐
 house of commons	3		（英国、加拿大的）下议院
 house of correction	4		教养院,改造所
 house of lords	3		（英议会的）上议院
-house of representatives	10		众议院
+house of representatives	2		众议院
 house officer	1		（英国的）见习医生；实习医生
 house painter	3	haus ˈpeintə	房屋政策；房屋油漆匠
 house painting	2	haus ˈpeintiŋ	建筑壁画
@@ -6760,25 +6760,25 @@ house-training	10	'haustrein	[主英国英语]=housebreak
 house-trains	10	'haustrein	[主英国英语]=housebreak
 houseboat	7	'hausbәut	n. 居住船, 游艇
 houseboater	10	'haʊsbəʊtə	n. 居住在船上的人, 船户, 水上人家
-houseboats	10	ˈhɑusbəuts	n. 形如房子的船, 游艇( houseboat的复数形式 )
+houseboats	7	ˈhɑusbəuts	n. 形如房子的船, 游艇( houseboat的复数形式 )
 housebody	10	'hɑjs,bɔdi	n. <美>=homebody
 housebote	10	'hausbəut	n. 【法律】(租户的)房屋修缮采木权
 housebound	7	'hajsbajnd	a. 闭门不出的
 houseboy	9	'hɑjsbɔi	n. 男仆, 僮仆
 housebreak	10	'hɑjsbreik	v. 侵入家庭盗取, 拆屋
 housebreaker	9	'hausbreikә	n. 侵入家宅者, 强盗, 拆屋者
-housebreakers	10	ˈhausbreikəz	n. 侵入家宅者( housebreaker的复数形式 ); 拆屋者; 强盗侵入家宅者; 强盗
+housebreakers	9	ˈhausbreikəz	n. 侵入家宅者( housebreaker的复数形式 ); 拆屋者; 强盗侵入家宅者; 强盗
 housebreaking	10	'hausbreikiŋ	n. 侵入家宅, 盗取, 拆屋
 housebroke	10	'hɑjsbrәjk	housebreak的过去式
 housebroken	9	'hɑjs,brәjkәn	a. (经训练的家养小动物)会到房外便溺的
 housebuilder	8		[医]造房工
-housebuilders	10	'haʊs,bɪldə	n. 住宅建筑工程师
+housebuilders	8	'haʊs,bɪldə	n. 住宅建筑工程师
 housecarl	10	haʊs'kɑ:l	n. 侍卫
 houseclean	10	'hauskli:n	v. 扫除, 整顿
 housecleaner	9	'haʊzkli:nə	n. 打扫房屋
 housecleaning	8	'hauskli:niŋ	n. 清扫房屋, 肃清, 革除
 housecoat	8	'hauskәut	n. 家常服
-housecoats	10	ˈhauskəuts	n. 家常服( housecoat的复数形式 )
+housecoats	8	ˈhauskəuts	n. 家常服( housecoat的复数形式 )	n. 家常服
 housecraft	10	'hajskrɑ:ft	n. <英>管家的技能, 家政学
 housedress	8	'hɑjsdres	n. (尤指从事家务劳动时穿的)女便服
 housefather	10	'hajsfɑ:ðә(r)	n. 男家长,(学生宿舍)男舍监,男管理员
@@ -6795,12 +6795,12 @@ household policy	2		n. 家害保险单
 household survey	2		户口调查
 household word	2	ˈhaushəuld wə:d	n. 家喻户晓的词
 householder	5	'haushәuldә	n. 一家之主, 家长, 户长	[法] 户主, 家长, 住
-householders	10	'haʊshəʊldəz	n. 住户, 户主( householder的复数形式 )
-households	8	'haʊshəʊldz	n. 同住在一所房子里的人, 一家人, 户( household的名词复数 )
+householders	5	'haʊshəʊldəz	n. 住户, 户主( householder的复数形式 )
+households	2	'haʊshəʊldz	n. 同住在一所房子里的人, 一家人, 户( household的名词复数 )
 househusband	10	'hɑjs,hʌzbәnd	n. <美>操持家务的丈夫
 housekeep	10	'hauski:p	vi. 自立门户, 主持家务
 housekeeper	5	'hauski:pә	n. 主妇, 女管家
-housekeepers	10	ˈhaʊsˌki:pəz	n. （女）管家( housekeeper的复数形式 )
+housekeepers	5	ˈhaʊsˌki:pəz	n. （女）管家( housekeeper的复数形式 )
 housekeeping	5	'hauski:piŋ	n. 家事, 家政, 持家	[计] 内务处理
 housekept	10	'hɑjskept	housekeep的过去式及过去分词
 housel	10	'hɑjzәl	n. 圣餐, 圣餐物
@@ -6811,13 +6811,13 @@ houselet	10	'hɑjslit	n. 小房子
 houselights	9	haʊs'laɪts	n. （剧场）观众席的照明灯光; 观众席座灯光
 houseline	10	'hɑjslɑin	n. 三股小绳
 housemaid	7	'hausmeid	n. 女佣
-housemaids	10	ˈhaʊsˌmeɪdz	n. （尤指旧时打扫房屋的）女佣, 女仆( housemaid的复数形式 )
+housemaids	7	ˈhaʊsˌmeɪdz	n. （尤指旧时打扫房屋的）女佣, 女仆( housemaid的复数形式 )
 houseman	9	'hajsmәn	n. 实习医生	[化] 石油炼厂控制室操作者
 housemaster	8	'hausmɑ:stә	n. 男舍监
 housemasterly	10	'hɑjs,mɑ:stәli	a. 像男舍监的, 男舍监式的
-housemasters	10	ˈhausmɑ:stəz	n. 舍监( housemaster的复数形式 )
+housemasters	8	ˈhausmɑ:stəz	n. 舍监( housemaster的复数形式 )
 housemate	8	'hɑjsmeit	n. 住在同一所房子里的人
-housemen	10	'hausməm	n. <美>（家庭或旅馆等的）男勤杂工, 男仆( houseman的复数形式 )
+housemen	9	'hausməm	n. <美>（家庭或旅馆等的）男勤杂工, 男仆( houseman的复数形式 )
 housemistress	10	'hausmistris	n. 主妇, 女舍监
 housemistresses	10	'haʊs,mɪstrɪs	n. 主妇；女舍监；女主人
 housemother	9	'hausmʌðә	n. 女家长, 女舍监
@@ -6827,13 +6827,13 @@ houseperson	10	'hɑjs,p\\\\:sәn	n. 料理家务的人,管家的人
 housephone	10	'hɑjsfәjn	n. (旅馆、公寓等内由总机转接的)内线电话(机)
 houseplace	10	'hɑjspleis	n. <方>(农场住房或村舍中的)大起居室
 houseplant	7	'hɑʊsˌplænt	室内植物
-houseplants	10	'hausplɑ:nt, -plænt	n. 室内植物；盆栽植物
+houseplants	7	'hausplɑ:nt, -plænt	n. 室内植物；盆栽植物
 houser	10	'haʊsər	筹划或管理造房规化的人; 建房者
 houseroom	10	'hausru:m	n. 容纳的地方, 放东西的地方
-houses	10	'hauziz	n. 住宅；房子的总称；家园；洋房 （house的复数）
-houses of parliament	10		n. 英国的国会大厦
+houses	1	'hauziz	n. 住宅；房子的总称；家园；洋房 （house的复数）
+houses of parliament	1		n. 英国的国会大厦
 housetop	9	'haustɒp	n. 屋顶
-housetops	10	'haʊstɒps	n. 屋顶( housetop的复数形式 )
+housetops	9	'haʊstɒps	n. 屋顶( housetop的复数形式 )	n. 屋顶
 houseware	10	'haʊswer	家用品
 housewares	10	'hɑjsweәz	n. 家用器皿
 housewarming	9	'hauswɒ:miŋ	n. 乔迁庆宴
@@ -6845,15 +6845,15 @@ housewrecker	10	'haʊsrekər	拆屋人
 housewright	10	'haʊzraɪt	建房木工
 housey	10	'hɑjzi	n. 一种象 lotto 的牌戏
 housey-housey	10	hajzi'hajzi	n. "回家"游戏
-housing	2	'hausiŋ	n. 遮盖, 住房供给, 居留(处), 房屋, 装饰	[化] 外壳
-housing association	2	ˈhauziŋ əˌsəuʃiˈeiʃən	na. 住房协会
-housing benefit	2	ˈhauziŋ ˈbenifit	n. （英国政府为无收入或低收入人群提供的）住房补助
-housing development	2		住宅开发；房屋建设
+housing	1	'hausiŋ	n. 遮盖, 住房供给, 居留(处), 房屋, 装饰	[化] 外壳
+housing association	1	ˈhauziŋ əˌsəuʃiˈeiʃən	na. 住房协会
+housing benefit	1	ˈhauziŋ ˈbenifit	n. （英国政府为无收入或低收入人群提供的）住房补助
+housing development	1		住宅开发；房屋建设
 housing estate	2	ˈhauziŋ isˈteit	n. 居民村, 居住区; 住宅区, 住宅群; 住房费用
-housing industry	2	ˈhauziŋ ˈindəstri	房屋建筑业
-housing project	2	ˈhauziŋ prəˈdʒekt	n. 住房建造计划; 住房计划; 住房建筑方案
-housing start	2		住房工程,安居工程
-housings	10	'haʊzɪŋz	n. 住房( housing的复数形式 ); 房屋; 外壳; 外罩
+housing industry	1	ˈhauziŋ ˈindəstri	房屋建筑业
+housing project	1	ˈhauziŋ prəˈdʒekt	n. 住房建造计划; 住房计划; 住房建筑方案
+housing start	1		住房工程,安居工程
+housings	1	'haʊzɪŋz	n. 住房( housing的复数形式 ); 房屋; 外壳; 外罩
 housman	8		n. (Housman)人名；(英)豪斯曼	豪斯曼（英格兰人姓氏）
 houston	5	'hju:stәn	n. 休斯敦
 houstonia	10	hju:s'tәjniә	n. 茜草科小植物(北美产,开蓝、白或紫色花)
@@ -6865,24 +6865,24 @@ hovel	7	'hʌvәl	n. 简陋小屋, 杂物间, 家畜小屋
 hoveled	10	'hɒv(ə)l	n. 小屋；栅舍；茅舍	vt. 使…住在茅屋；把…拴入棚舍
 hoveler	10	'hɔvәlә	n. 无执照领港员, 无执照难船救助员
 hoveling	10	'hɒv(ə)l	n. 小屋；栅舍；茅舍	vt. 使…住在茅屋；把…拴入棚舍
-hovelled	10	'hɒv(ə)l	n. 茅舍, 陋室；肮脏杂乱的住处	vt. 使住在茅屋(或陋室、脏乱的住所)；把(牲畜)拴入棚舍；把…置于杂物间内：
+hovelled	7	'hɒv(ə)l	n. 茅舍, 陋室；肮脏杂乱的住处	vt. 使住在茅屋(或陋室、脏乱的住所)；把(牲畜)拴入棚舍；把…置于杂物间内：
 hoveller	10	'hɔvәlә	n. 无执照领港员, 无执照难船救助员
 hovelling	10	'hɒv(ə)l	n. 茅舍, 陋室；肮脏杂乱的住处	vt. 使住在茅屋(或陋室、脏乱的住所)；把(牲畜)拴入棚舍；把…置于杂物间内：
-hovels	10	ˈhʌvəlz	n. 不适宜居住的小屋( hovel的复数形式 )
+hovels	7	ˈhʌvəlz	n. 不适宜居住的小屋( hovel的复数形式 )
 hover	4	'hʌvә	vi. 盘旋, 翱翔, 徘徊	vt. 孵	n. 翱翔
 hoverbarge	10	'hɔvәbɑ:dʒ	n. 气垫驳船
 hoverbed	10	'hɔvәbed	n. (供烧伤病人等使用的)气垫床
 hoverboard	10	hʌvəbɔ:d	n. 悬滑板
 hovercraft	8	'hʌvәkræft	n. 气垫船
 hovercrafts	10	ˈhʌvəˌkræfts	n. 气垫船( hovercraft的复数形式 )
-hovered	10	ˈhɔvəd	v. 鸟( hover的过去式和过去分词 ); 靠近（某事物）; （人）徘徊; 犹豫
+hovered	4	ˈhɔvəd	v. 鸟( hover的过去式和过去分词 ); 靠近（某事物）; （人）徘徊; 犹豫
 hoverer	10	'hɒvərər	育雏器
 hoverferry	10	'hɔvә,feri	n. <英>气垫渡船
 hoverfly	10	'hɔvəflai	n. 食蚜蝇；食蚜虻
 hoverheight	10	'hɔvәhɑit	n. (气垫船等的)垫升高度, 悬浮高度
-hovering	8		n. 停悬；空中悬停
+hovering	4		n. 停悬；空中悬停
 hoverpad	10	'hɔvәpæd	n. <英>气垫船(或气垫火车等)的金属底板
-hovers	10	ˈhɔvəz	v. 鸟( hover的第三人称单数 ); 靠近（某事物）; （人）徘徊; 犹豫
+hovers	4	ˈhɔvəz	v. 鸟( hover的第三人称单数 ); 靠近（某事物）; （人）徘徊; 犹豫
 hovertrailer	10	'hɔvә,treilә(r)	n. (在沼泽、泥滩等处载重用的)气垫拖运车
 hovertrain	10	'hɔvәtrein	n. 气垫列车
 hovis	8	'hәuvis	霍维斯小麦面粉
@@ -6907,7 +6907,7 @@ howardite	10	'hәuә,dait	[地质]古铜钙长无球粒陨石
 howards	10	'haʊəd	n. 霍华德（男子名）
 howbeit	10	.hau'bi:it	adv. 然而, 仍然	conj. 虽然
 howdah	9	'haudә	n. 象轿(象背上设置有篷盖的座席), 象舆
-howdahs	10	'haʊdə	n. （印度的）象轿
+howdahs	9	'haʊdə	n. （印度的）象轿
 howden	8		豪登
 howdie	10	'hajdi	n. <苏>接生婆
 howdy	7	'haudi	int. 您好(招呼用语)
@@ -6923,17 +6923,17 @@ howgill	9		n. (Howgill)人名；(英)豪吉尔
 howie	8	'haji	n. 豪伊 (Howard 的异体)(m.)
 howitt	9		n. (Howitt)人名；(英)豪伊特
 howitzer	8	'hauitsә	n. 榴弹炮
-howitzers	10	ˈhauitsəz	n. 榴弹炮( howitzer的复数形式 )
+howitzers	8	ˈhauitsəz	n. 榴弹炮( howitzer的复数形式 )	n. 榴弹炮
 howl	5	haul	n. 嗥叫, 吠声, 号叫	vi. 狂吠, 咆哮, 呼啸	vt. 对...吼叫, 狂喊着说
 howland	9		n. (Howland)人名；(英)豪兰
-howled	10	hauld	v. 嗥叫( howl的过去式和过去分词 ); 咆哮; 吼叫; 哀号
+howled	5	hauld	v. 嗥叫( howl的过去式和过去分词 ); 咆哮; 吼叫; 哀号
 howler	8	'haulә	n. 咆哮者, 号哭的人	[电] 啸鸣电路
-howlers	10	ˈhaʊləz	n. <英, 非正>（尤指言谈或行文中的）愚蠢的错误( howler的复数形式 )
+howlers	8	ˈhaʊləz	n. <英, 非正>（尤指言谈或行文中的）愚蠢的错误( howler的复数形式 )
 howlet	10	'haulit	n. 猫头鹰
 howlett	9		n. (Howlett)人名；(英)豪利特
-howling	6	'hauliŋ	a. 咆哮的, 极大的, 荒凉的	n. 啸声
+howling	5	'hauliŋ	a. 咆哮的, 极大的, 荒凉的	n. 啸声
 howlite	10	'haulait	硅硼钙石
-howls	10	haulz	n. 嗥叫( howl的名词复数 ); 吼叫, 高声叫喊	v. 嗥叫( howl的第三人称单数 ); 咆哮; 吼叫; 哀号
+howls	5	haulz	n. 嗥叫( howl的名词复数 ); 吼叫, 高声叫喊	v. 嗥叫( howl的第三人称单数 ); 咆哮; 吼叫; 哀号
 howsoever	9	,hausәu'evә	adv. 无论如何, 不管怎样
 howson	9		n. (Howson)人名；(英)豪森
 howtowdie	10	haj'tajdi	n. 配有水煮荷包蛋和菠菜的白汁鸡(为苏格兰菜)
@@ -6993,7 +6993,7 @@ hub	4	hʌb	n. 毂, 木片, 中心	[计] 插座; 插孔; 集线器, 集中器, �
 hub-and-spoke	10	'hʌb'ændsp'əʊk	（空中交通）辐射状的
 hubbard	8	'hʌbәd	n. 哈伯德（人名）
 hubber	10	'hʌbә	冲压工, 冲压机
-hubbies	10	ˈhʌbiz	n. 丈夫( hubby的复数形式 )
+hubbies	7	ˈhʌbiz	n. 丈夫( hubby的复数形式 )	n. 丈夫
 hubbing	10	'hʌbiŋ	压制阴模法, 压模制模法, 切压制模法
 hubble	8	'hʌbl	n. 小凸起, 小瘤
 hubble-bubble	10	'hʌbl'bʌbl	n. 沸腾声, 吵闹声
@@ -7001,7 +7001,7 @@ hubbly	10	'hʌbli	a. 崎岖的, 多坑的
 hubbub	7	'hʌbʌb	n. 吵闹声, 叫嚷声, 混乱
 hubby	7	'hʌbi	n. 丈夫
 hubcap	8	'hʌbkæp	n. 毂盖, (美)(非正式)骄傲自大的人
-hubcaps	10	ˈhʌbkæps	n. 轮毂罩( hubcap的复数形式 )
+hubcaps	8	ˈhʌbkæps	n. 轮毂罩( hubcap的复数形式 )	n. 毂盖, (美)(非正式)骄傲自大的人
 huber	9		n. 胡贝尔（姓氏）
 hubert	5	'hju:bә(:)t	n. 休伯特（男子名）
 hubless	10	'hʌblis	a. 无轮毂的
@@ -7014,10 +7014,10 @@ huckle	10	'hʌkl	n. 臀部, 腰, 大腿部
 huckleberry	8	'hʌklbәri	n. 黑果木
 hucklebone	10	'hʌklbәun	n. 坐骨, 距骨
 huckster	8	'hʌkstә	n. 小商人, 叫卖的小贩, 吃广告饭的人	vt. 贩卖, 叫卖, 还价	vi. 叫卖, 讨价还价
-huckstered	10	'hʌkstə	vt. 叫卖；讨价还价	n. 叫卖的小贩；小商人；吃广告饭的人	vi. 叫卖；做小商贩
+huckstered	8	'hʌkstə	vt. 叫卖；讨价还价	n. 叫卖的小贩；小商人；吃广告饭的人	vi. 叫卖；做小商贩
 hucksterer	10	'hʌkstərə	n. [古语] =huckster
 hucksterism	10	'hʌkstərizəm	n. 大吹大擂(或强行)推销商品的言论(或做法)
-hucksters	10	ˈhʌkstəz	n. 大声叫卖的小贩( huckster的名词复数 ); 大吹大擂的推销商
+hucksters	8	ˈhʌkstəz	n. 大声叫卖的小贩( huckster的名词复数 ); 大吹大擂的推销商
 huckstery	10	'hʌkstəri	n. 小本经营，叫卖；做小商贩；小商贩的货摊
 hud	10	hʌd	abbr. 住房和城市发展部（Housing and Urban Development）
 hudd	9		赫德(人名)
@@ -7028,8 +7028,8 @@ huddle oneself up	5		把身体缩成一团
 huddle through	5		草草做完…
 huddle together	5		挤作一团
 huddle up	5		蜷缩,缩成一团;胡乱堆积;草率完成
-huddled	8		vi. 挤在一起（huddle的过去式与过去分词形式）
-huddles	10	ˈhʌdlz	n. （尤指杂乱地）挤在一起的人（或物品、建筑）( huddle的名词复数 ); （美式足球）队员靠拢（磋商战术）
+huddled	5		vi. 挤在一起（huddle的过去式与过去分词形式）
+huddles	5	ˈhʌdlz	n. （尤指杂乱地）挤在一起的人（或物品、建筑）( huddle的名词复数 ); （美式足球）队员靠拢（磋商战术）
 huddup	10	,hә'dʌp	用作使马或牛向前走或加快走的命令
 hudge	10	hʌdʒ	吊桶
 hudson	5	'hʌdsn	n. 哈得孙河
@@ -7038,22 +7038,22 @@ hudson river school	5		哈得逊画派
 hudson seal	5	ˈhʌdsn si:l	n. 染成海豹色之兔皮或麝鼠皮
 hudsonite	10	'hʌdsә,nait	黑铁辉石
 hue	5	hju:	n. 样子, 色度, 色彩, 叫声, 色调	[计] 色调
-hued	9	hju:d	a. 有某种色调的
+hued	5	hju:d	a. 有某种色调的
 huegelite	10	'hju^ә,lait	水钒锌铅矿
 huelga	10	'wel^ɑ:	<西> n.罢工
 huelvite	10	'wel,vait	杂锰矿
 huerfano	10	'weәfәnәu	老岩丘(美西南部)
 huerta	10	'weәtә	灌溉冲积平原
-hues	10	hju:z	n. 色彩( hue的复数形式 ); 色调; 信仰; 观点
+hues	5	hju:z	n. 色彩( hue的复数形式 ); 色调; 信仰; 观点
 huey	9		n. 休伊（男子名）
 huff	6	hʌf	vt. 激怒, 发怒, 提高价格, 吹胀	vi. 吹气, 恫吓, 发怒	n. 发怒
-huffed	10	hʌft	v. 深呼吸( huff的过去式和过去分词 ); 气喘吁吁; 上气不接下气; 空发脾气
+huffed	6	hʌft	v. 深呼吸( huff的过去式和过去分词 ); 气喘吁吁; 上气不接下气; 空发脾气
 huffer	10	'hʌfər	n. 法式夹心硬面包
 huffier	10	'hʌfi	a. huffy（傲慢的, 自大的；生气, 发怒）的变形
 huffily	9	'hʌfili	adv. 发怒地；暴躁的
-huffing	9	hʌfɪŋ	v. 深呼吸( huff的现在分词 ); 气喘吁吁; 上气不接下气; 空发脾气
+huffing	6	hʌfɪŋ	v. 深呼吸( huff的现在分词 ); 气喘吁吁; 上气不接下气; 空发脾气
 huffish	10	'hʌfiʃ	a. 发怒的, 傲慢的
-huffs	10	hʌfs	v. 深呼吸( huff的第三人称单数 ); 气喘吁吁; 上气不接下气; 空发脾气
+huffs	6	hʌfs	v. 深呼吸( huff的第三人称单数 ); 气喘吁吁; 上气不接下气; 空发脾气
 huffy	9	'hʌfi	a. 怒冲冲的
 hug	3	hʌg	n. 紧抱, 拥抱	vt. 紧抱, 坚持, 使沾沾自喜
 hug oneself	5		使沾沾自喜, 使深自庆幸
@@ -7067,20 +7067,20 @@ hugeness	9	'hju:dʒnis	n. 巨大, 庞大, 广大
 hugeous	10	'hju:dʒәs	a. 巨大的, 庞大的
 huger	10	hju:dʒə	a. 巨大的, 庞大的( huge的比较级 )
 huggable	9	'hʌɡɡeɪbl	a. 逗人喜爱的, 令人想拥抱的
-hugged	10	hʌgɪd	v. 热烈地拥抱, 抱住, 紧抱( hug的过去式和过去分词 ); 紧靠…走; 抱有, 持有; 缠紧, 缚紧（某物, 尤指人体）
+hugged	3	hʌgɪd	v. 热烈地拥抱, 抱住, 紧抱( hug的过去式和过去分词 ); 紧靠…走; 抱有, 持有; 缠紧, 缚紧（某物, 尤指人体）
 hugger	8	'hʌɡər	极端派; 割理
 hugger-mugger	10	'hʌgә'mʌgә	a. 秘密的, 杂乱的	adv. 秘密地, 杂乱地	n. 秘密, 杂乱	vt. 保守...的秘密
 huggermugger	10	'hʌ^ә,mʌ^ә(r)	n. 杂乱, 混乱
-huggers	10	'hʌɡə	n. 劈理；极端派；拥抱者
+huggers	8	'hʌɡə	n. 劈理；极端派；拥抱者
 huggery	10	'hʌgәri	n. 紧抱, 拉扰活动	[法] 律师为抢生意而进行的活动
-hugging	9	hʌɡɪŋ	v. 热烈地拥抱, 抱住, 紧抱( hug的现在分词 ); 紧靠…走; 抱有, 持有; 缠紧, 缚紧（某物, 尤指人体）
+hugging	3	hʌɡɪŋ	v. 热烈地拥抱, 抱住, 紧抱( hug的现在分词 ); 紧靠…走; 抱有, 持有; 缠紧, 缚紧（某物, 尤指人体）
 huggins	9	'hʌ^inz	n. 哈金斯（姓氏）
 hugh	3	hju:	n. 休（男子名）
 hugh grant	3		休·格兰特（知名电影演员）
 hughes	4		[计] 体斯
 hughie	8	'hju:i	n. <澳口>雨神
 hugo	5	'hju:^әu	n. 雨果（男子名, 等于Hugh）
-hugs	10	hʌɡz	n. 紧抱, 热烈拥抱( hug的名词复数 )	v. 热烈地拥抱, 抱住, 紧抱( hug的第三人称单数 ); 紧靠…走; 抱有, 持有; 缠紧, 缚紧（某物, 尤指人体）
+hugs	3	hʌɡz	n. 紧抱, 热烈拥抱( hug的名词复数 )	v. 热烈地拥抱, 抱住, 紧抱( hug的第三人称单数 ); 紧靠…走; 抱有, 持有; 缠紧, 缚紧（某物, 尤指人体）
 huguenot	8	'hju:gәnɒt	n. 胡格诺派教徒
 huh	3	hʌ	interj. 哼, 哈
 huhu	10	'hju'hju:	蚕蛾
@@ -7096,20 +7096,20 @@ hula-hula	10	'hu:ləh'u:lə	草裙舞
 hulahula	10	'hu:lә'hu:lә	n. 呼拉圈舞, 草裙舞
 huldah	10	'hʌldə	[女子名] 赫尔达来源于希伯来语，含义是“鼬鼠”(weasel)
 hulk	6	hʌlk	n. 船体, 笨重的船, 废然大物
-hulking	7	'hʌlkiŋ	a. 笨重的, 粗陋的
-hulks	10	hʌlks	n. 身躯巨大笨重的人( hulk的名词复数 ); 旧船或废船的船体
+hulking	6	'hʌlkiŋ	a. 笨重的, 粗陋的
+hulks	6	hʌlks	n. 身躯巨大笨重的人( hulk的名词复数 ); 旧船或废船的船体
 hulky	10	'hʌlkɪ	笨重的
 hull	4	hʌl	n. 壳, 皮, 船体	vt. 去壳
 hull down	4	hʌl daun	（作修饰语用）（船只）远在只见桅杆, 看不到船身的地方（因船身在地平线之下）, （坦克等）隐蔽在能观察敌人并能向其射击的地方
 hullabaloo	8	.hʌlәbә'lu:	n. 喧嚣, 喧哗, 吵闹
 hullabaloos	10	ˈhʌləbəˌlu:z	n. 喧嚣( hullabaloo的复数形式 )
-hulled	9	hʌld	a. 有壳的, 有船身的
+hulled	4	hʌld	a. 有壳的, 有船身的
 huller	10	'hʌlә	脱壳机, 脱粒机, 去壳机, 去皮机
 hulling	10	'hʌliŋ	n. 造船身之材料
 hullo	7	hә'lәu	int. 喂, 哈啰（等于hello）
 hulloa	10	hә'lәj, ,hʌ-	int. , n., v.<主英> = hello
 hulloo	10	hʌ'lur, 'hʌlu:	int. 喂, 哈罗
-hulls	10	hʌlz	n. 船体( hull的名词复数 ); 船身; 外壳; 豆荚
+hulls	4	hʌlz	n. 船体( hull的名词复数 ); 船身; 外壳; 豆荚
 hully	10	'hʌli	n. [美国俚语、黑人用语]胖子, 胖得出奇的人
 hulme	8		n. (Hulme)人名；(英)休姆
 hulsite	10	'hʌlsait	黑硼锡铁矿
@@ -7117,7 +7117,7 @@ huly	10	'hu:li	a. & adv.<苏格兰> = hooly
 hum	4	hʌm	n. 嗡嗡声, 哼声, 杂声	vi. 发低哼声	vt. 哼, 用哼声表示	interj. 哼, 嗯
 human	1	'hju:mәn	n. 人, 人类	a. 人类的, 似人类的, 人性的, 有同情心的
 human action	1	ˈhju:mən ˈækʃən	人类行动
-human being	2		人类	[法] 自然人, 人类
+human being	1		人类	[法] 自然人, 人类
 human ecology	4	ˈhju:mən iˈkɔlədʒi	人类生态学
 human growth hormone	4	ˈhju:mən ɡrəuθ ˈhɔ:ˌməʊn	人生长激素
 human interest	1	ˈhju:mən ˈintrist	n. 人情味。。。
@@ -7125,7 +7125,7 @@ human kind	1		人类
 human nature	1	ˈhju:mən ˈneitʃə	n. 人性, 人情; 人之常情
 human race	1	ˈhju:mən reis	人种
 human relationship	1	ˈhjumən rɪˈleʃənˌʃɪp	人情
-human resources	8		人力资源, 人文资源, 劳力资源
+human resources	1		人力资源, 人文资源, 劳力资源
 human-readable	10	h'ju:mənr'i:dəbl	adj. 可读的
 human-to-human	10	ˈhju:mən tu: ˈhju:mən	人对人的，人类之间的
 humane	5	hju:'mein	a. 有人情的, 人道的, 仁慈的
@@ -7139,22 +7139,22 @@ humanist	6	'hju:mәnist	n. 人道主义者, 人文学者
 humanistic	7	.hju:mә'nistik	a. 人本主义的, 人道主义的	[法] 人道主义的, 人文主义的, 人本主义的
 humanitarian	4	hju:.mæni'tєәriәn	n. 人道主义者, 博爱者, 基督凡人论者	a. 人道主义的, 博爱的, 凡人论的
 humanitarianism	8	hju:mæni'teәriәniz(ә)m	n. 人道主义, 博爱主义
-humanitarians	10	hju:ˌmænɪˈteəri:ənz	n. 慈善家( humanitarian的复数形式 )
+humanitarians	4	hju:ˌmænɪˈteəri:ənz	n. 慈善家( humanitarian的复数形式 )
 humanitas	10	hju:'mænitɑ:s	<拉> n.= humanity
 humanities	5		n. 人文学科
 humanity	3	hju:'mæniti	n. 人性, 人类, 博爱
 humanization	9	.hju:mәnai'zeiʃәn	n. 人类化, 教化
 humanize	7	'hju:mәnaiz	vt. 赋予人性, 教化, 使通人情	vi. 变为有人性, 变得有情, 有教化
-humanized	9	'hju:məˌnaɪzd	a. 人化的	v. 赋予人性( humanize的过去式和过去分词 ); 使通人情; 变为有人性; 变为有情
-humanizes	10	ˈhju:mənaiziz	v. 赋予人性( humanize的第三人称单数 ); 使通人情; 变为有人性; 变为有情
-humanizing	9		赋予人性	教化	使通人情（humanize的现在分词）
+humanized	7	'hju:məˌnaɪzd	a. 人化的	v. 赋予人性( humanize的过去式和过去分词 ); 使通人情; 变为有人性; 变为有情
+humanizes	7	ˈhju:mənaiziz	v. 赋予人性( humanize的第三人称单数 ); 使通人情; 变为有人性; 变为有情
+humanizing	7		赋予人性	教化	使通人情（humanize的现在分词）
 humankind	6	'hju:mәnkaind	n. 人类
 humanly	7	'hju:mәnli	adv. 从人的角度, 充满人性地, 在人力所及范围
 humanness	8	'hju:mәnis	n. 为人, 人性
 humanoid	8	'hju:mәnɒid	a. 类人的
-humanoids	10	'hjuːmənɒɪd	a. 像人的	n. 类人动物
+humanoids	8	'hjuːmənɒɪd	a. 像人的	n. 类人动物
 humanoscope	10	hju'mænә,skәup	连续解剖图谱
-humans	8		n. 人类（human的复数形式）
+humans	1		n. 人类（human的复数形式）	n. 人, 人类	a. 人类的, 似人类的, 人性的, 有同情心的
 humber	6		n. 亨伯河（英国的一条河流）；英国一汽车公司（后并入英国鲁兹集团）；汉伯学院（加拿大大学）
 humberside	5	'hʌmbәsaid	亨伯赛德郡[英国英格兰郡名]
 humbert	9	'hʌmbәt	n. 亨伯特(m.)
@@ -7164,20 +7164,20 @@ humble pie	4	ˈhʌmbl pai	n. （狩猎后供仆人吃的）内脏做的煎馅饼
 humble plant	4	ˈhʌmbl plɑ:nt	含羞草
 humble-bee	10	ˈhʌmbl bi:	n. 野蜂
 humblebee	10	'hʌmblbi:	n. (=bumblebee)大黄蜂, 土蜂
-humbled	8	ˈhʌmbld	v. 使谦恭( humble的过去式和过去分词 ); 轻松打败（尤指强大的对手）; 低声下气
+humbled	4	ˈhʌmbld	v. 使谦恭( humble的过去式和过去分词 ); 轻松打败（尤指强大的对手）; 低声下气
 humbleness	9	'hʌmblnis	n. 谦逊, 卑贱, 粗鄙
 humbler	10	ˈhʌmblə(r)	自感低卑的
-humbles	10	ˈhʌmblz	v. 使谦恭( humble的第三人称单数 ); 轻松打败（尤指强大的对手）; 低声下气
+humbles	4	ˈhʌmblz	v. 使谦恭( humble的第三人称单数 ); 轻松打败（尤指强大的对手）; 低声下气
 humblest	10	'hʌmbl	a. 谦卑的, 谦虚的, 谦恭的, 恭顺的；(等级、身份、重要性等)低下的；粗劣的, 粗陋的；微末的	vt. 使谦恭, 使谦卑；使温顺：；压下…的锐气, 使威风扫地：
-humbling	7		a. 令人羞辱的
+humbling	4		a. 令人羞辱的
 humblingly	10	'hʌmblɪŋlɪ	adv. 令人羞辱地
 humbly	7	'hʌmbli	adv. 谦逊地, 卑贱地, 低声下气地
 humboldt	9	'hʌmbәult	洪堡, 洪保德(①姓氏 ②Baron Friedrich Heinrich Alexander von, 1769-1858
 humbug	7	'hʌmbʌg	vt. 欺骗, 哄骗	vi. 行骗	n. 骗子, 欺骗, 欺诈
 humbuggery	10	'hʌmbʌgәri	n. 欺骗行为
-humbugs	10	ˈhʌmˌbʌgz	n. 欺骗( humbug的名词复数 ); 虚伪; 骗子; 薄荷硬糖
+humbugs	7	ˈhʌmˌbʌgz	n. 欺骗( humbug的名词复数 ); 虚伪; 骗子; 薄荷硬糖
 humdinger	9	hʌm'diŋgә	n. 极出色的人
-humdingers	10	ˈhʌmˈdɪŋəz	n. <俚>非同寻常的人[事物]( humdinger的复数形式 )
+humdingers	9	ˈhʌmˈdɪŋəz	n. <俚>非同寻常的人[事物]( humdinger的复数形式 )
 humdrum	7	'hʌmdrʌm	a. 平凡的, 单调的, 令人厌烦的	n. 平凡, 单调, 无聊	vi. 单调令味地进行
 hume	6	hju:m	n. 休姆（人名, 姓氏）
 humectant	10	hju:'mektәnt	n. 湿润剂, 保湿剂	a. 湿润的
@@ -7190,7 +7190,7 @@ humicolous	10	'hju:mi,kɔlәs	[生态]中干生的
 humics	10	'hju:miks	腐殖质
 humid	5	'hju:mid	a. 潮湿的, 湿润的, 多湿气的
 humidification	10	hju:,midifi'keiʃәn	n. 潮湿	[化] 增湿; 增湿作用
-humidified	10	hju(:)ˈmidifaid	v. 使潮湿( humidify的过去式和过去分词 )
+humidified	9	hju(:)ˈmidifaid	v. 使潮湿( humidify的过去式和过去分词 )
 humidifier	8	hju:'midifaiә	n. 增湿器, 湿润器	[化] 增湿器
 humidify	9	hju:'midifai	vt. 使潮湿
 humidiometer	10	hju:midi'ɔmitә	湿度计
@@ -7204,12 +7204,12 @@ humified	10	h'ju:mɪfaɪd	腐殖化的
 humifuse	10	'hju:mi,fju:s	地面扩散的, 摊在地上的, 仰卧的
 humify	10	'hju:mifai	v. 使潮湿, 使湿润
 humiliate	5	hju:'milieit	vt. 使丢脸, 使蒙羞, 屈辱
-humiliated	7	hjuˈmilieitid	a. 感到羞愧的	v. 使蒙羞, 羞辱, 使丢脸( humiliate的过去式和过去分词 )
-humiliates	10	hjuˈmilieits	v. 使蒙羞, 羞辱, 使丢脸( humiliate的第三人称单数 )
+humiliated	5	hjuˈmilieitid	a. 感到羞愧的	v. 使蒙羞, 羞辱, 使丢脸( humiliate的过去式和过去分词 )
+humiliates	5	hjuˈmilieits	v. 使蒙羞, 羞辱, 使丢脸( humiliate的第三人称单数 )
 humiliating	5	hju:'milieitiŋ	a. 丢脸的, 耻辱的, 羞愧的
 humiliatingly	9		adv. humiliating的变形
 humiliation	5	hju:.mili'eiʃәn	n. 耻辱, 丢脸, 谦卑
-humiliations	10	hju:ˌmɪli:ˈeɪʃənz	n. 丢脸( humiliation的复数形式 ); 羞辱; 耻辱; 蒙羞
+humiliations	5	hju:ˌmɪli:ˈeɪʃənz	n. 丢脸( humiliation的复数形式 ); 羞辱; 耻辱; 蒙羞
 humiliator	10	hju:'milieitә(r)	n. 羞辱者	[法] 侮辱他人者, 侮蔑他人者
 humilities	10	hjʊ'mɪlɪtɪ	n. 谦卑, 谦逊
 humility	5	hju:'militi	n. 谦逊, 谦虚, 谦卑
@@ -7218,13 +7218,13 @@ humite	10	'hju:mait	硅镁石
 humiture	10	'hju:mitʃә	n. 温湿度	[化] 温湿指数
 humivore	10	'hju:mivɔ:	[生态]食腐殖质的生物
 hummaul	10	hә'mɔ:l	n. (土耳其和地中海以东国家的)搬运工
-hummed	10	hʌmd	v. 发出嗡嗡声, 哼唱( hum的过去式和过去分词 ); 忙碌, 活跃
+hummed	4	hʌmd	v. 发出嗡嗡声, 哼唱( hum的过去式和过去分词 ); 忙碌, 活跃
 hummel	9	'hʌmәl	a. 无芒的, 无角的
 hummeler	10	'hʌmlə	去芒器, 除芒器
 hummer	9	'hʌmә	n. 发哼哼声的人, 发嗡嗡声的东西, 蜂鸣器	[电] 蜂音器
-humming	8	'hʌmiŋ	a. 发嗡嗡声的, 哼着唱的, 精力旺盛的, 热气腾腾的, (酒)起泡的	[电] 交流声
+humming	4	'hʌmiŋ	a. 发嗡嗡声的, 哼着唱的, 精力旺盛的, 热气腾腾的, (酒)起泡的	[电] 交流声
 hummingbird	6	'hʌmiŋb\\\\:d	n. 蜂鸟
-hummingbirds	10	ˈhʌmɪŋˌbɜ:dz	n. 蜂鸟( hummingbird的复数形式 )
+hummingbirds	6	ˈhʌmɪŋˌbɜ:dz	n. 蜂鸟( hummingbird的复数形式 )
 hummock	8	'hʌmәk	n. 圆丘, 小丘, 山岗
 hummocking	10	'hʌmək	n. 小圆丘, 冈；冰丘, 堆积冰	a. 多山丘(或冰丘)的；像山丘的
 hummocky	10	'hʌmәki	a. 圆丘般的, 多圆丘的
@@ -7239,32 +7239,32 @@ humoring	10	ˈhju:mərɪŋ	v. 迎合, 牵就, 顺应( humor的现在分词 )
 humorism	10	h'ju:mərɪzəm	体液学说
 humorist	7	'hju:mәrist	n. 幽默家, 幽默作家
 humoristic	10	,hju:mә'ristik	a. 幽默的, 诙谐的
-humorists	10	ˈhju:mərists	n. 幽默作家( humorist的复数形式 ); 富于幽默感的人; 谈吐诙谐者; 滑稽演员
+humorists	7	ˈhju:mərists	n. 幽默作家( humorist的复数形式 ); 富于幽默感的人; 谈吐诙谐者; 滑稽演员
 humorless	7	'hju:mәlis	a. 缺乏幽默感的, 非常严肃的, 一本正经的
 humorlessly	9	h'ju:mərlezslaɪ	adv. 缺乏幽默感地, 非常严肃地, 一本正经地
 humorlessness	10	h'ju:mərlesnes	n. 缺乏幽默感, 非常严肃, 一本正经
 humorous	5	'hju:mәrәs	a. 富幽默感的, 滑稽的, 诙谐的
 humorously	8		adv. 滑稽地；幽默地
 humorousness	10	h'juːmərəsnəs	n. 滑稽; 幽默
-humors	10	ˈhju:məz	v. 迎合, 牵就, 顺应( humor的第三人称单数 )
+humors	3	ˈhju:məz	v. 迎合, 牵就, 顺应( humor的第三人称单数 )
 humorsome	10	'hju:mәsәm	a. 情绪不定的, 易怒的, 性情反复无常的, 想入非非的
 humour	3	'hju:mә	n. 幽默, 诙谐, 情绪, 体液	vt. 使满足, 迁就
-humoured	9	'hjuːmə	n. 幽默（等于humor）；诙谐	vt. 迁就；使满足
-humouring	10	'hjuːmə	n. 幽默（等于humor）；诙谐	vt. 迁就；使满足
+humoured	3	'hjuːmə	n. 幽默（等于humor）；诙谐	vt. 迁就；使满足
+humouring	3	'hjuːmə	n. 幽默（等于humor）；诙谐	vt. 迁就；使满足
 humourist	10	'hju:mәrist	n. 滑稽者, 幽默家
 humouristic	10	hjuːmәˊristik	a. 滑稽的;幽默式的
 humourless	7	'hju:mәlis	a. 缺乏幽默感的, 一本正经的
 humourous	9	'hju:mәrәs	a. 富幽默感的, 滑稽的
 humourously	10	hjuːmәrәsli	adv. 滑稽地;幽默地
 humourousness	10	hjuːmәrәsnis	n. 滑稽;幽默
-humours	10	ˈhju:məz	n. 幽默( humour的名词复数 ); 诙谐; 心境; 体液（旧时认为存在人体内, 有四种, 可影响健康和性格）
+humours	3	ˈhju:məz	n. 幽默( humour的名词复数 ); 诙谐; 心境; 体液（旧时认为存在人体内, 有四种, 可影响健康和性格）
 humoursome	10	'hju: mәsәm	a. 幽默滑稽的, 古怪的
 humous	10	'hju:mәs	a. 腐殖土的, 腐殖质的
 hump	6	hʌmp	n. 驼背, 圆形隆起物, 鸵峰	vi. 隆起, 急速行进, 努力	vt. 使弓起, 使烦恼, 使努力干
 humpback	7	'hʌmpbæk	n. 驼背(者), 细鳞大马哈鱼	[医] 脊柱后突, 驼背
-humpbacked	9	'hʌmpbækt	a. 驼背的, 弓起的
-humpbacks	10	ˈhʌmpbæks	n. 驼背( humpback的复数形式 )
-humped	9	'hʌmpt	a. 有隆肉的, 驼背的
+humpbacked	7	'hʌmpbækt	a. 驼背的, 弓起的
+humpbacks	7	ˈhʌmpbæks	n. 驼背( humpback的复数形式 )	n. 驼背(者), 细鳞大马哈鱼	[医] 脊柱后突, 驼背
+humped	6	'hʌmpt	a. 有隆肉的, 驼背的
 humper	10	'hʌmpә	n. 保险杆
 humpery	10	'hʌmpәri	n. <美俚>性交,交媾
 humph	9	'hʌmf	interj. 哼	vi. 发哼声
@@ -7273,9 +7273,9 @@ humphreys	7		n. (Humphreys)人名；(英)汉弗莱斯
 humphries	7		n. (Humphries)人名；(英)汉弗莱斯
 humphry	9		汉弗莱
 humphrys	9		n. (Humphrys)人名；(英)汉弗莱斯
-humping	10	'hʌmpiŋ	n. 溜放；向前移动；呈驼峰状
+humping	6	'hʌmpiŋ	n. 溜放；向前移动；呈驼峰状
 humpless	10	'hʌmplis	a. 无驼峰的, 无隆肉的
-humps	10	hʌmps	n. （人的）驼背( hump的名词复数 ); （使）恼怒; 动物背部的隆肉; （平面上的）大隆起物
+humps	6	hʌmps	n. （人的）驼背( hump的名词复数 ); （使）恼怒; 动物背部的隆肉; （平面上的）大隆起物
 humpty	8	'hʌmpti	n. 软垫矮座椅
 humpty-dumpty	10	'hʌmpti'dʌmpti	a. 矮胖的, 粗短的
 humpy	10	'hʌmpi	a. 多隆肉的, 隆起的
@@ -7286,10 +7286,10 @@ hun	7	hʌn	n. 匈奴人, 德国佬, 野蛮人
 hunan	10	'hu:'næn	n. 湖南（位于中国中南部、长江中游的省名）
 hunch	5	hʌntʃ	n. 肉峰, 预感, 大块	vt. 弯腰驼背, 预感到, 耸肩	vi. 向前移动, 隆起
 hunchback	7	'hʌntʃbæk	n. 驼背	[医] 驼背, 脊柱后突
-hunchbacked	9	'hʌntʃbækt	a. 驼背的
-hunchbacks	10	ˈhʌntʃˌbæks	n. 驼背, 驼背者( hunchback的复数形式 )
-hunched	7	hʌntʃt	a. （常指因寒冷、生病或愁苦）耸肩弓身的, 伏首前倾的
-hunches	10	hʌntʃiz	n. 预感, 直觉( hunch的名词复数 )
+hunchbacked	7	'hʌntʃbækt	a. 驼背的
+hunchbacks	7	ˈhʌntʃˌbæks	n. 驼背, 驼背者( hunchback的复数形式 )
+hunched	5	hʌntʃt	a. （常指因寒冷、生病或愁苦）耸肩弓身的, 伏首前倾的
+hunches	5	hʌntʃiz	n. 预感, 直觉( hunch的名词复数 )
 hunchy	10	hʌntʃi	a. 有隆起物的;驼背的
 hundred	1	'hʌndrәd	n. 百, 百个东西	num. 百, 百个	a. 一百的, 许多的
 hundred-odd	10	ˈhʌndrəd ɔd	adj. 一百多个
@@ -7298,8 +7298,8 @@ hundredfold	8	'hʌndrәdfәuld	a. 百倍的	adv. 百倍地	n. 百倍
 hundredth	6	'hʌndrәdθ	a. 第一百的
 hundredths	8	ˈhʌndrɪdθs	n. 第100个( hundredth的名词复数 ); 百分之一	v. 第100个( hundredth的第三人称单数 ); 百分之一
 hundredweight	8	'hʌndrәdweit	n. (英)一百一十二磅, (美)一百磅
-hung	7	hʌŋ	hang的过去式和过去分词
-hung up	7	hʌŋ ʌp	念念不忘的; 过于担心的; 过分介意的
+hung	1	hʌŋ	hang的过去式和过去分词	n. 悬挂, 诀窍, 意义	vt. 悬挂, 附着, 装饰, 垂下, 踌躇, 绞死, 使悬而未决	vi. 悬着, 垂下, 被绞死, 悬而不决
+hung up	1	hʌŋ ʌp	念念不忘的; 过于担心的; 过分介意的
 hung-over	10	'hʌŋ'əʊvər	adj. 余醉未醒而难受的
 hungarian	4	hʌŋ'gєәriәn	a. 匈牙利的, 匈牙利人的, 匈牙利语的	n. 匈牙利人, 匈牙利语
 hungary	4	'hʌŋgәri	n. 匈牙利
@@ -7314,7 +7314,7 @@ hunger-strike	10	'hʌŋ^әstraik	vi. 举行绝食罢工	[法] 绝食斗争, 绝�
 hungerford	7		n. (Hungerford)人名；(英)亨格福德
 hungeringly	10	'hʌŋ^әriŋli	adv. 饥饿地, 渴望地
 hungerly	10	'hʌŋ^әli	a. 面有饥色的
-hungers	10	ˈhʌŋɡəz	n. 饿, 饥饿( hunger的名词复数 ); 欲望
+hungers	4	ˈhʌŋɡəz	n. 饿, 饥饿( hunger的名词复数 ); 欲望
 hungover	8	'hʌŋ'әjvә(r)	a. 因余醉未醒感到难受的, 心里难受的
 hungrily	7	'hʌŋɡrəlɪ	adv. 饥饿地; 渴望地, 贪婪地
 hungriness	10	'hʌŋgrinis	n. 饥饿, 渴望, 荒漠
@@ -7322,11 +7322,11 @@ hungry	3	'hʌŋgi	a. 饥饿的, 荒年的, 渴望的, 不毛的	[化] 欠鞣皮
 hungry-looking	10	ˈhʌŋɡri ˈlukiŋ	面有菜色
 hunk	6	hʌŋk	n. 大块	a. 行的, 好的
 hunker	6	'hʌŋkә	vi. 蹲座	n. 守旧者
-hunkered	10	ˈhʌŋkəd	v. 盘坐( hunker的过去式和过去分词 )
-hunkering	10	'hʌŋkərɪŋ	v. 盘坐( hunker的现在分词 )
-hunkers	10	'hʌŋkәs	n. 腿臀部
+hunkered	6	ˈhʌŋkəd	v. 盘坐( hunker的过去式和过去分词 )	vi. 蹲座	n. 守旧者
+hunkering	6	'hʌŋkərɪŋ	v. 盘坐( hunker的现在分词 )	vi. 蹲座	n. 守旧者
+hunkers	6	'hʌŋkәs	n. 腿臀部
 hunkey	10	'hʌŋki	n. 匈牙利人
-hunks	10	hʌŋks	n. 守财奴, 吝啬鬼
+hunks	6	hʌŋks	n. 守财奴, 吝啬鬼
 hunky	8	'hʌŋki	n. 来自中欧(或东欧)的移民
 hunky-dory	10	.hʌŋki'dɒ:ri	a. 平安无事的, 了不起的, 顶好的
 hunt	3	hʌnt	n. 狩猎, 追捕, 搜寻, 猎区	vt. 狩猎, 打猎, 搜索	vi. 打猎, 猎食, 搜寻
@@ -7337,7 +7337,7 @@ hunt grass	3		一败涂地
 hunt out	3		搜寻出
 hunt up	3		猎取
 hunte	9		[人名] 亨特
-hunted	7	'hʌntid	a. 被捕猎的；受迫害的
+hunted	3	'hʌntid	a. 被捕猎的；受迫害的
 hunter	3	'hʌntә	n. 猎人, 猎犬, 追求者
 hunter green	3	ˈhʌntə ɡri:n	猎人绿
 hunter-gatherer	10	ˈhʌntə ˈɡæðərə(r)	n. （多指原始社会）依靠狩猎和采集生活的人
@@ -7359,7 +7359,7 @@ huntington	8	'hʌntiŋtәn	n. 亨廷顿（男子名, 美国地名）
 huntley	8		n. (Huntley)人名；(英)亨特利
 huntly	9		n. (Huntly)人名；(英)亨特利
 huntress	9	'hʌntris	n. 女猎人
-hunts	10	hʌnts	n. 狩猎, 追捕（hunt的复数形式）
+hunts	3	hʌnts	n. 狩猎, 追捕（hunt的复数形式）	n. 狩猎, 追捕, 搜寻, 猎区	vt. 狩猎, 打猎, 搜索	vi. 打猎, 猎食, 搜寻
 huntsman	7	'hʌntsmәn	n. 猎人, 管猎犬者
 huntsmanship	10	'hʌntsmәnʃip	n. 打猎术
 hup	10	hʌp	a. 消息很灵通的, 熟知的	int. (行进时为使步伐一致的吆喝声)	n. 玫瑰, 蔷薇之实
@@ -7374,39 +7374,39 @@ hurdle rate	4	ˈhə:dl reit	（投资预算）最低预期资本回收率
 hurdleed	10	'hɜːd(ə)l	n. (跨栏赛跑用)栏架；(马术比赛等用的)跳栏(或矮墙等)	vt. 跨越(栏架等)；跳越(障碍物等)：；用(临时)围栏围住(常与 off 连用)；修筑(围栏、篱笆等)：	vi. 克服困难, 跨越障碍：；参加跨栏赛跑, 跳栏
 hurdleing	10	'hɜːd(ə)l	n. (跨栏赛跑用)栏架；(马术比赛等用的)跳栏(或矮墙等)	vt. 跨越(栏架等)；跳越(障碍物等)：；用(临时)围栏围住(常与 off 连用)；修筑(围栏、篱笆等)：	vi. 克服困难, 跨越障碍：；参加跨栏赛跑, 跳栏
 hurdler	8	'hә:dlә	n. 跳栏比赛选手, 制造竹篱笆者
-hurdles	10	ˈhə:dlz	n. 障碍( hurdle的名词复数 ); 跳栏; （供人或马跳跃的）栏架; 跨栏赛
+hurdles	4	ˈhə:dlz	n. 障碍( hurdle的名词复数 ); 跳栏; （供人或马跳跃的）栏架; 跨栏赛
 hurdlework	10	'hɜ:dlwɜ:k	编条制品, 柳条制品
-hurdling	10	'hә:dliŋ	n. 跳栏赛跑
+hurdling	4	'hә:dliŋ	n. 跳栏赛跑
 hurds	10	hә:dz	[复] n.= hards
 hurdy-gurdy	10	'hә:di'^ә:di	n. 手摇风琴
 hureaulite	10	'hju:rәu,lait	红磷锰矿
 hurl	5	hә:l	n. 用力的投掷	vt. 用力投掷, 发射, 愤慨地说出, 丢下	vi. 猛投, 猛掷
 hurlbat	10	'h\\\\:lbæt	n. (爱尔兰式曲棍球的)打球棒, 爱尔兰式曲棍球戏
-hurled	10	hə:ld	v. 猛投, 用力掷( hurl的过去式和过去分词 ); 大声叫骂
+hurled	5	hə:ld	v. 猛投, 用力掷( hurl的过去式和过去分词 ); 大声叫骂
 hurler	9	'hә:lә	n. 投掷者, 投手
 hurley	7	'hә:li	赫尔利(姓氏)
-hurling	10	'hә:liŋ	n. 爱尔兰式曲棍球；猛投
+hurling	5	'hә:liŋ	n. 爱尔兰式曲棍球；猛投
 hurlingham	9	'hә:liŋәm	英国马球总会
-hurls	10	hə:lz	v. 猛投, 用力掷( hurl的第三人称单数 ); 大声叫骂
+hurls	5	hə:lz	v. 猛投, 用力掷( hurl的第三人称单数 ); 大声叫骂
 hurly	10	'hә:li	n. 骚动, 喧嚣
 hurly-burly	10	'hә:li'bә:li	n. 骚动, 喧嚣
 huron	9	'hjurәn	n. 休伦湖
-hurons	10	ˈhjuərənz	n. 休伦湖（北美五大湖中的第二大湖）( Huron的名词复数 )
+hurons	9	ˈhjuərənz	n. 休伦湖（北美五大湖中的第二大湖）( Huron的名词复数 )
 hurrah	8	hu'rɑ:	n. 欢呼声, 骚动, 欢乐	v. 欢呼, 呼万岁, 以欢呼迎接	interj. 万岁
-hurrahed	10	hʊˈrɑ:d	v. 好哇( hurrah的过去式和过去分词 )
-hurrahing	10	hʊˈrɑ:ɪŋ	v. 好哇( hurrah的现在分词 )
-hurrahs	10	hʊ'rɑː	n. 欢呼声；激动；混乱	vi. 欢呼；叫好	vt. 欢呼；为…喝采	int. 万岁；好哇（等于hurray）
+hurrahed	8	hʊˈrɑ:d	v. 好哇( hurrah的过去式和过去分词 )	n. 欢呼声, 骚动, 欢乐	v. 欢呼, 呼万岁, 以欢呼迎接	interj. 万岁
+hurrahing	8	hʊˈrɑ:ɪŋ	v. 好哇( hurrah的现在分词 )	n. 欢呼声, 骚动, 欢乐	v. 欢呼, 呼万岁, 以欢呼迎接	interj. 万岁
+hurrahs	8	hʊ'rɑː	n. 欢呼声；激动；混乱	vi. 欢呼；叫好	vt. 欢呼；为…喝采	int. 万岁；好哇（等于hurray）
 hurray	8	hj'rei	interj. 好哇
 hurricane	4	'hә:rikәn	n. 飓风, 暴风, 暴风雨
 hurricane deck	4	ˈhʌrikən dek	n. 上层轻甲板
 hurricane lamp	4	ˈhʌrikən læmp	n. 马灯, 防风
-hurricanes	10	'hʌrɪkənz	n. 飓风, （尤指西印度群岛的）旋风( hurricane的复数形式 )
+hurricanes	4	'hʌrɪkənz	n. 飓风, （尤指西印度群岛的）旋风( hurricane的复数形式 )
 hurricoon	10	'hә:rәku:n	n. 侦测飓风气球
-hurried	7	'hʌrid	a. 匆忙的, 仓促的, 草率的
+hurried	3	'hʌrid	a. 匆忙的, 仓促的, 草率的
 hurriedly	5		adv. 仓促地；匆忙地
 hurriedness	10	ˊhʌridnis	n. 仓促;慌忙;草率
 hurrier	10	'hʌriә(r)	n. 匆忙的人, 催促者
-hurries	10	ˈhʌriz	v. 仓促（做某事）( hurry的第三人称单数 ); 催促; （朝某方向）迅速移动; 迅速处理
+hurries	3	ˈhʌriz	v. 仓促（做某事）( hurry的第三人称单数 ); 催促; （朝某方向）迅速移动; 迅速处理
 hurrock	10	'hʌrәk	一堆石子或垃圾
 hurry	3	'hʌri	n. 匆忙, 急忙, 急促	vt. 急派, 催促	vi. 匆忙, 赶快
 hurry along	3		赶紧走,匆匆赶路
@@ -7421,7 +7421,7 @@ hurry up	3		赶快, 匆匆完成
 hurry with	3		加快
 hurry-scurry	10	'hʌri'skʌri	n. 慌张	a. 慌张的	vi. 慌慌张张地行事	adv. 慌张地
 hurry-up	10	'hʌri'ʌp	a. 匆忙的, 紧急的, 应付紧急事故的
-hurrying	9	ˈhʌriŋ	v. 仓促（做某事）( hurry的现在分词 ); 催促; （朝某方向）迅速移动; 迅速处理
+hurrying	3	ˈhʌriŋ	v. 仓促（做某事）( hurry的现在分词 ); 催促; （朝某方向）迅速移动; 迅速处理
 hursinghar	10	'hә:siŋ^ɑ:	染料夜花
 hurst	6	hә:st	n. 小丘, 小树林, 沙洲
 hurt	2	hә:t	n. 伤害, 创伤, 损害	v. 伤害, (使)伤心, 危害, 刺痛
@@ -7429,15 +7429,15 @@ hurter	10	'hә:tә	n. 引起损害之人或事物
 hurtful	6	'hә:tful	a. 造成损害的, 伤感情的, 伤害的
 hurtfully	10	ˊhәːtfuli	adv. 有害地
 hurtfulness	10	ˊhәːtfulnis	n. 有害
-hurting	9	hə:tɪŋ	v. 弄痛( hurt的现在分词 ); 使受伤; 使伤心; 使受皮肉之苦
+hurting	2	hə:tɪŋ	v. 弄痛( hurt的现在分词 ); 使受伤; 使伤心; 使受皮肉之苦
 hurtle	6	'hә:tl	vi. 猛冲, 碰撞, 突进	vt. 猛撞, 猛投	n. 投掷, 碰撞, 碰撞声
 hurtleberry	10	'hɜːtlbərɪ	n. = whortleberry；= huckleberry
-hurtled	10	ˈhɜ:tld	v. 猛冲, 疾飞( hurtle的过去式和过去分词 )
-hurtles	10	ˈhɜ:tlz	n. 猛冲, 疾飞( hurtle的名词复数 )	v. 猛冲, 疾飞( hurtle的第三人称单数 )
+hurtled	6	ˈhɜ:tld	v. 猛冲, 疾飞( hurtle的过去式和过去分词 )
+hurtles	6	ˈhɜ:tlz	n. 猛冲, 疾飞( hurtle的名词复数 )	v. 猛冲, 疾飞( hurtle的第三人称单数 )
 hurtless	10	'hә:tlis	a. 无害的, 不会受伤的
 hurtlessly	10	ˊhәːtlisli	adv. 无害地;没受伤地
 hurtlessness	10	ˊhәːtlisnis	n. 无害
-hurtling	9	'h\\\\:tliŋ	a. 疾驰的, 飞奔的
+hurtling	6	'h\\\\:tliŋ	a. 疾驰的, 飞奔的
 hurumite	10	'hju:rә,mait	钾英辉正长岩
 husayn	8	hu'sain	n. 侯赛因（等于Husain）
 husband	1	'hʌzbәnd	n. 丈夫, 管理人, 节俭的人	vt. 节俭, 使成丈夫, 持有
@@ -7445,43 +7445,43 @@ husband chair	1		服装店里供陪同购物的男性休息等待的椅子
 husbandage	10	'hʌzbәndidʒ	n. 船主付给船舶管理人的佣金	[经] 船舶管理费(佣金)
 husbandlike	10	'hʌzbәndlaik	a. 善于管理农活的
 husbandman	8	'hʌzbәnmәn	n. 农夫, 百姓, 饲养专家
-husbandmen	10	'hʌzbəndmən	n. 农夫( husbandman的名词复数 )
+husbandmen	8	'hʌzbəndmən	n. 农夫( husbandman的名词复数 )
 husbandry	6	'hʌzbәndri	n. 农事, 饲养业, 家政
 hush	6	hʌʃ	n. 肃静, 安静, 沉默	vt. (使)肃静, (使)安静, (使)缄默	interj. 嘘, 别作声
 hush-hush	10	'hʌʃ'hʌʃ	n. 机密的	a. 极秘密的	vt. 守秘, 遮盖
 hushaby	10	'hʌʃәbai	interj. 乖乖睡
 hushabye	10	'hʌʃəbai	interj. [哄婴儿睡觉的发声]嗯嗯!	n. 催眠；催眠歌曲	vi. 哄睡：
 hushed	6	hʌʃt	a. （地方）异常安静的, 寂静的; （声音、谈话）小声的, 低声的
-hushes	10	hʌʃiz	n. 安静, 寂静( hush的名词复数 )
+hushes	6	hʌʃiz	n. 安静, 寂静( hush的名词复数 )
 hushful	10	'hʌʃfjl	a. 寂静的
 hushpuppy	10	hʌʃ'pʌpɪ	n. 油炸玉米饼	adj. 南部的，南部乡下的
 husk	6	hʌsk	n. 外壳, 皮, 无价值之物	vt. 剥...的壳, 削皮
-husked	10	hʌsk	n. 皮；外壳；无价值之物	vt. 削皮；以粗哑的嗓音说	vi. 嗓音变得嘶哑
+husked	6	hʌsk	n. 皮；外壳；无价值之物	vt. 削皮；以粗哑的嗓音说	vi. 嗓音变得嘶哑
 husker	10	'hʌskә	n. 玉米去苞叶机
 huskily	7	'hʌskili	adv. 嘎声地
 huskiness	10	'hʌskinis	n. 粗嘎声
-husking	10	'hʌskiŋ	n. 剥玉米壳的工作,外壳的去除
-husks	10	hʌsks	n. 茧衣；外皮（husk的复数形式）
+husking	6	'hʌskiŋ	n. 剥玉米壳的工作,外壳的去除
+husks	6	hʌsks	n. 茧衣；外皮（husk的复数形式）	n. 外壳, 皮, 无价值之物	vt. 剥...的壳, 削皮
 husky	6	'hʌski	n. 强壮结实之人, 爱斯基摩人	a. 有壳的, 声音沙哑的, 强壮的
 huss	10	hʌs	n. （作为食品的）鲨鱼肉
 hussain	8		n. (Hussain)人名；(阿拉伯)侯赛因
 hussar	9	hu'zɑ:	n. 轻骑兵
 hussein	4		n. 侯赛因（姓氏）
 hussey	7		n. (Hussey)人名；(法)于塞；(英)赫西
-hussies	10	ˈhʌsiz	n. 贱妇, 轻佻或粗野的女子( hussy的复数形式 )
+hussies	8	ˈhʌsiz	n. 贱妇, 轻佻或粗野的女子( hussy的复数形式 )
 hussif	10	'hʌzif	n. <英>针线盒(亦作house wife)
 hussy	8	'hʌsi	n. 粗野女子, 轻佻女子
 hustings	10	'hʌstiŋz	n. 议员竟选演说坛, 讲台	[法] 选举程序, 议员竞选演说场, 地方法院
 hustle	5	'hʌsl	n. 心碌, 挤, 推, 拥挤喧嚷	vt. 催促, 乱挤活动, 硬逼, 强夺	vi. 赶紧, 硬挤过去
 hustler	6	'hʌslә	n. 催促者, 拉客的人, 骗子	[法] 乱推乱挤的人, 非法赚钱的
-hustlers	10	ˈhʌsləz	n. <美, 非正>耍诡计骗钱的人( hustler的复数形式 ); 精力充沛、能干的人; <美, 俚>妓女
-hustles	10	ˈhʌslz	n. 忙碌, 奔忙( hustle的名词复数 )
-hustling	9		vt.& vi. 催促（hustle的现在分词形式）
+hustlers	6	ˈhʌsləz	n. <美, 非正>耍诡计骗钱的人( hustler的复数形式 ); 精力充沛、能干的人; <美, 俚>妓女
+hustles	5	ˈhʌslz	n. 忙碌, 奔忙( hustle的名词复数 )
+hustling	5		vt.& vi. 催促（hustle的现在分词形式）
 huston	8		n. 休斯顿（美国城市名）
 hut	4	hʌt	n. 小屋, 茅舍, 临时军营	v. (使)住在茅舍
 hutch	7	hʌtʃ	n. 箱, 厨, 笼, 小屋	vt. 把...装箱
-hutched	10	hʌtʃ	n. 笼；小屋；贮藏箱；矿车	vt. 把…装箱
-hutches	10	hʌtʃiz	n. 养小动物的圈栏（尤指兔箱）( hutch的复数形式 ); 笼; 茅屋; 小舍
+hutched	7	hʌtʃ	n. 笼；小屋；贮藏箱；矿车	vt. 把…装箱
+hutches	7	hʌtʃiz	n. 养小动物的圈栏（尤指兔箱）( hutch的复数形式 ); 笼; 茅屋; 小舍
 hutcheson	9		n. (Hutcheson)人名；(英)哈奇森
 hutchie	10	'hjtʃi	n. <澳>临时帐篷(把铺地防潮布盖在竖起的木棒上搭成的帐篷,用以临时挡风雨或阳光等)
 hutching	10	hʌtʃ	n. 笼；小屋；贮藏箱；矿车	vt. 把…装箱
@@ -7492,7 +7492,7 @@ hutchison	8		n. 和记电讯（香港企业名）
 hutia	10	hu:'tiә	硬毛鼠
 hutment	10	'hʌtmәnt	n. 棚屋, 扎营
 hutong	9	'hʌtɒŋ	胡同
-huts	10	hʌts	n. 小屋, 棚屋( hut的复数形式 )
+huts	4	hʌts	n. 小屋, 棚屋( hut的复数形式 )	n. 小屋, 茅舍, 临时军营	v. (使)住在茅舍
 hutson	9		n. (Hutson)人名；(英)赫特森
 hutt	9	hʌt	赫特(姓氏)
 hutted	10	'hʌtid	a. 设在小屋里的
@@ -7527,7 +7527,7 @@ B("hy", [=[
 hy	10	hai	abbr. 亨利（Henry, 男子名）；高产（high yield）
 hyacinth	7	'haiәsinθ	n. 风信子, 风信子石, 红锆石	[化] 风信子石; 红锆石
 hyacinthine	10	haiә'sinθain	a. 风信子的, 紫青色的, 风信子色的
-hyacinths	10	ˈhaiəsinθs	n. 风信子( hyacinth的复数形式 ); 洋水仙; 红锆英石; 红风信子石
+hyacinths	7	ˈhaiəsinθs	n. 风信子( hyacinth的复数形式 ); 洋水仙; 红锆英石; 红风信子石
 hyacintin	10	,haiә'sintin	苯乙醛, 风信子质
 hyaena	10	hai'i:nә	n. 鬣狗
 hyaenarctos	10	,hiә'nɑ:ktɔs	鬣熊
@@ -7590,11 +7590,11 @@ hybridity	8	hai'briditi	[医] 杂种状态
 hybridizable	10	'haibri,daizәbl	a. 能产生杂种的, 能杂混的,能混成的
 hybridization	7	.haibridai'zeiʃәn	n. 杂交, 配种, 杂种培殖	[化] 杂化; 杂交
 hybridize	8	'haibridaiz	v. (使)杂交, 混合
-hybridized	9	ˈhaibridaizd	v. （使）杂交( hybridize的过去式和过去分词 )
+hybridized	8	ˈhaibridaizd	v. （使）杂交( hybridize的过去式和过去分词 )
 hybridizer	10	'haɪbrɪdaɪzə	杂交者
-hybridizes	10	ˈhaibridaiziz	n. （使）杂交( hybridize的名词复数 )	v. （使）杂交( hybridize的第三人称单数 )
-hybridizing	10	ˈhaibridaizɪŋ	v. （使）杂交( hybridize的现在分词 )
-hybrids	10	ˈhaibridz	n. 杂交生成的生物体( hybrid的复数形式 ); 杂交植物（或动物）; 杂种; （不同事物的）混合物
+hybridizes	8	ˈhaibridaiziz	n. （使）杂交( hybridize的名词复数 )	v. （使）杂交( hybridize的第三人称单数 )
+hybridizing	8	ˈhaibridaizɪŋ	v. （使）杂交( hybridize的现在分词 )
+hybrids	4	ˈhaibridz	n. 杂交生成的生物体( hybrid的复数形式 ); 杂交植物（或动物）; 杂种; （不同事物的）混合物
 hybridsimulation	10	,haibrid,simju'leiʃәn	混合模拟, 用模拟数字混合式电子计算机模拟, 复合模拟
 hydatic	10	hai'dætik	棘球囊的
 hydatid	10	'haidәtid	n. 囊, 包虫	[医] 囊, 棘球囊, 棘球蚴囊, 包虫囊
@@ -7642,11 +7642,11 @@ hydram	10	'haidrәm	氨[胺]化水溶紫胶
 hydramatic	10	,haidrә'mætik	油压[液压]自动式的
 hydramnion	10	hai'dræmniɔn	羊水过多
 hydrangea	7	hai'dreindʒә	n. 八仙花属植物	[化] 绣球花; 绣球花属
-hydrangeas	10	haɪdreɪnd'ʒəz	n. 八仙花属( hydrangea的复数形式 )
+hydrangeas	7	haɪdreɪnd'ʒəz	n. 八仙花属( hydrangea的复数形式 )
 hydrangeitis	10	hai,drændʒi'aitis	淋巴管炎
 hydrangiology	10	hai,drændʒi'ɔlɔdʒi	淋巴管学
 hydrant	7	'haidrәnt	n. 给水栓, 水龙头, 消火栓
-hydrants	10	ˈhaɪdrənts	n. 给水栓, 消防龙头( hydrant的复数形式 )
+hydrants	7	ˈhaɪdrənts	n. 给水栓, 消防龙头( hydrant的复数形式 )
 hydrapulpter	10	,haidrә'pʌlptә	水力碎浆机
 hydrarch	10	'haidrɑ:k	[生态]水生演替的
 hydrargyria	10	hai'drɑ:dʒ әriә	汞中毒, 水银中毒
@@ -7656,9 +7656,9 @@ hydrase	10	'haidreis	n. 水化酶	[化] 水化酶
 hydrasorter	10	'haidrә,sɔ:tә(r)	n. 液态分离机(一种将可回收的金属、玻璃等固体垃圾从液态垃圾中分离出来并同时产生蒸汽供发电的装置)
 hydratation	10	haidrә'teiʃәn	水合(作用), 水化(作用)
 hydrate	7	'haidreit	n. 水合物, 水化合物, 氢氧化物	vt. 使成水化合物
-hydrated	8	'haidreitid	a. [化]含水的,与水结合的
-hydrates	10	ˈhaɪˌdreɪts	n. 水合物( hydrate的名词复数 )
-hydrating	9		[医]吸水
+hydrated	7	'haidreitid	a. [化]含水的,与水结合的
+hydrates	7	ˈhaɪˌdreɪts	n. 水合物( hydrate的名词复数 )
+hydrating	7		[医]吸水
 hydration	7	hai'dreiʃәn	n. 水合	[化] 水合
 hydratisomery	10	,haidreitai'sɔmәri	水合同分异构(现象)
 hydrator	10	'hai,dreitә	水化器
@@ -7728,7 +7728,7 @@ hydrobrusher	10	,haidrә'brʌʃә	水刷洗机
 hydrocalycosis	10	,haidrә,kæli'kәusis	肾盏积水
 hydrocarbon	6	.haidrәu'kɑ:bәn	n. 碳氢化合物	[化] 烃; 碳氢化合物
 hydrocarbonate	10	,haidrә'kɑ:bә,neit	碳酸氢盐, 酸性碳酸盐
-hydrocarbons	10	haɪdrə'kɑ:bənz	n. <化>碳氢化合物, 烃( hydrocarbon的复数形式 )
+hydrocarbons	6	haɪdrə'kɑ:bənz	n. <化>碳氢化合物, 烃( hydrocarbon的复数形式 )
 hydrocarbostyril	10	,haidrә,kɑ:bә'stiril	氢化喹诺酮
 hydrocarbyl	10	,haidrə'ka:bil	n. 烃基
 hydrocardia	10	,haidrә'kɑ:diә	(=hydropericardium)心包积水
@@ -7794,7 +7794,7 @@ hydroduct	10	'haidrәdʌkt	水汽波导
 hydrodynamic	8	.haidrәudai'næmik	a. 水动力学, 水力的, 水压的
 hydrodynamical	10	haɪdrəʊdaɪ'næmɪkəl	水动
 hydrodynamicist	10	,haidrәjdai'næmisist	n. 流体动力学者
-hydrodynamics	9	'haidrәudai'næmiks	n. 流体力学, 水动力学	[化] 流体动力学
+hydrodynamics	8	'haidrәudai'næmiks	n. 流体力学, 水动力学	[化] 流体动力学
 hydrodynamometer	10	,haidrә,dainә'mɔmitә	流速计,流量计, 水速计
 hydroecium	10	,haidrә'i:siәm	水室
 hydroejector	10	,haidrә,i'dʒektә	(冲灰的)水力喷射器, 水抽子
@@ -7818,7 +7818,7 @@ hydrofluoric	10	,haidrəuflu'ɔrik	a. 氢氟酸的
 hydrofluoride	10	haidrә'fluәraid	氢氟化物
 hydrofluorinator	10	,haidrә'flu:ɔrineitә	氟氢化器
 hydrofoil	9	'haidrәu,fɔil	n. 水翼艇	[化] 水翼
-hydrofoils	10	ˈhaɪdrəˌfɔɪlz	n. 水翼( hydrofoil的复数形式 ); 水上飞机
+hydrofoils	9	ˈhaɪdrəˌfɔɪlz	n. 水翼( hydrofoil的复数形式 ); 水上飞机
 hydroform	10	'haidrә,fɔ:m	液压成形
 hydrofracture	10	'haidrә,fræktʃә	水力破碎, 水压破碎, 水力压裂
 hydrofranklinite	10	,haidrә'fræŋkli,nait	黑锌锰矿
@@ -7909,7 +7909,7 @@ hydrolyst	10	'haidrәlist	水解催化剂
 hydrolytic	10	,haidrә'litik	a. 水解(作用)	[医] 水解的
 hydrolyze	10	'haidrәlaiz	vi. 水解	[医] 水解
 hydrolyzed	9	ˈhaidrəlaizd	v. 水解( hydrolyze的过去式和过去分词 )
-hydrolyzing	10	haɪd'rɒlaɪzɪŋ	v. 水解( hydrolyze的现在分词 )
+hydrolyzing	10	haɪd'rɒlaɪzɪŋ	v. 水解( hydrolyze的现在分词 )	vi. 水解	[医] 水解
 hydroma	10	hai'drәumә	水囊瘤
 hydromagnesite	10	,haidrә'mæ^ni,sait	水菱镁矿
 hydromagnetic	10	,haidrә,mæ^'netik	磁流体动力学的
@@ -8009,9 +8009,9 @@ hydropic	10	hai'drɔpik	a. 水肿的, 浮肿的	[医] 水肿的
 hydropical	10	haɪd'rɒpɪkəl	a. 水肿的
 hydropitchblende	10	,haidrә'pitʃ,blend	水沥青铀矿
 hydroplane	9	'haidrәplein	n. 水上飞机, 水上滑艇, 水平舵
-hydroplaned	10	'haɪdrəpleɪn	n. 水上滑艇；水上飞机；水平舵
-hydroplanes	10	ˈhaidrəupleinz	n. 水上滑艇, 水上飞机( hydroplane的名词复数 )
-hydroplaning	10	'haidrә,pleiniŋ	湿路滑胎, 打滑
+hydroplaned	9	'haɪdrəpleɪn	n. 水上滑艇；水上飞机；水平舵
+hydroplanes	9	ˈhaidrəupleinz	n. 水上滑艇, 水上飞机( hydroplane的名词复数 )
+hydroplaning	9	'haidrә,pleiniŋ	湿路滑胎, 打滑
 hydroplankton	10	,haidrә'plæŋktәn	水中浮游生物
 hydroplasma	10	,haidrә'plæzmә	透明质
 hydroplasmia	10	,haidrә'plæzmiә	血浆变稀症, 血浆稀薄
@@ -8085,7 +8085,7 @@ hydrostarter	10	,haidrә'stɑ:tә	液压起动机
 hydrostat	10	'haidrәstæt	n. 锅炉防炸器, 电动水量指示器	[医] 水压调节器
 hydrostatic	8	,haidrәu'stætik	a. 流体静力学的	[医] 流体静力的
 hydrostatical	10	,haidrәu'stætikәl	a. 流体静力学的
-hydrostatics	10	.haidrә'stætiks	n. 流体静力学	[化] 流体静力学
+hydrostatics	8	.haidrә'stætiks	n. 流体静力学	[化] 流体静力学
 hydrostomia	10	,haidrә'stәumiә	流涎
 hydrostone	10	'haidrәustәun	石膏
 hydrosudopathy	10	,haidrәsju:'dɔpәθi	水浴发汗疗法
@@ -8191,7 +8191,7 @@ hyelophobia	10	,haiәlәu'fәubiә	(=hyalophobia)玻璃恐怖
 hyena	7	hai'i:nә	n. 袋狼, 残酷的人, 贪婪的人
 hyenabane	10	hai'i:nәbein	好望角毒漆
 hyenanchin	10	haii'næntʃin	南非野葛素
-hyenas	10	haɪˈi:nəz	n. 鬣狗( hyena的名词复数 )
+hyenas	7	haɪˈi:nəz	n. 鬣狗( hyena的名词复数 )
 hyetal	10	'haiifәl	a. 雨的,雨量的
 hyetogram	10	hai'i:tә,^ræm	降雨历时线, 雨量图
 hyetograph	10	'haiitәu^rɑ:f	n. 雨量图
@@ -8206,7 +8206,7 @@ hygiene	4	'haidʒi:n	n. 卫生保健, 卫生学, 保健法	[医] 卫生, 卫生�
 hygienic	7	hai'dʒi:nik	a. 卫生学的, 卫生的, 促进健康的, 清洁的	[医] 卫生的
 hygienical	10	hai'dʒi:nik(әl)	a. 卫生学的, 卫生的, 促进健康的, 清洁的
 hygienically	9	haɪ'dʒi:nɪklɪ	adv. 卫生地
-hygienics	10	.haidʒi'eniks	n. 卫生学	[医] 卫生学
+hygienics	7	.haidʒi'eniks	n. 卫生学	[医] 卫生学
 hygienism	10	hai'dʒi:nizm	卫生, 摄生
 hygienist	8	'haidʒi:nist	n. 卫生学者	[医] 卫生学家
 hygiogenesis	10	,haidʒiә'dʒenisis	保健机理
@@ -8257,7 +8257,7 @@ hygrothermal	10	,hai^rә'θә:mәl	温湿的
 hygrothermograph	10	,hai^rәu'θә:mә^rɑ:f	n. 温湿计
 hygrothermoscope	10	,hai^rә'θә:mәskәup	温湿仪
 hygrotropism	10	,hai^rә'trɔpizm	向湿性
-hying	10	'haiiŋ	vbl.hie的现在分词及动名词
+hying	9	'haiiŋ	vbl.hie的现在分词及动名词	vt. 使急行, 催促
 hyla	10	'hailә	n. 雨蛙	[医] 中脑水管旁支, 副中脑水管
 hyland	9		海兰 Wheelan的变体（人名, 爱尔兰姓氏）	海兰（人名, 英格兰姓氏）	地貌名称, 来源于中世纪英语, 含义是“高+地”（high+land）
 hylas	10	ˈhailəz	n. 雨蛙( hyla的名词复数 )
@@ -8284,16 +8284,16 @@ hymenopteran	10	,haimi'nɔptәrәn	n. [动物]膜翅目昆虫	a. 膜翅目的, �
 hymenopterans	10	hi:me'nɒptərənz	膜翅类
 hymenopteron	10	,haimi'nɔptәrɔn	n. [动物]膜翅目昆虫
 hymenopterous	10	.haimә'nɒptәrәs	a. 膜翅类的
-hymens	10	ˈhaimenz	n. 处女膜( hymen的复数形式 )
+hymens	8	ˈhaimenz	n. 处女膜( hymen的复数形式 )	n. 结婚, 处女膜, 许门(婚姻之神)	[医] 处女膜
 hymn	5	him	n. 赞美诗, 圣歌	v. 唱赞美歌
 hymn book	5		赞美诗集
 hymnal	8	'himnәl	n. 赞美诗集	a. 赞美诗的, 圣歌的
-hymnals	10	ˈhimnəlz	n. 赞美诗集( hymnal的复数形式 )
+hymnals	8	ˈhimnəlz	n. 赞美诗集( hymnal的复数形式 )	n. 赞美诗集	a. 赞美诗的, 圣歌的
 hymnarium	10	him'neәriәm	n. 美诗集
 hymnary	10	'himnәri	n. 赞美诗集
 hymnbook	9	'himbuk	n. 赞美诗集
-hymned	10	hɪm	n. 赞美诗；圣歌；欢乐的歌	vt. 唱赞美歌	vi. 唱赞歌
-hymning	10	hɪm	n. 赞美诗；圣歌；欢乐的歌	vt. 唱赞美歌	vi. 唱赞歌
+hymned	5	hɪm	n. 赞美诗；圣歌；欢乐的歌	vt. 唱赞美歌	vi. 唱赞歌
+hymning	5	hɪm	n. 赞美诗；圣歌；欢乐的歌	vt. 唱赞美歌	vi. 唱赞歌
 hymnist	10	'himnist	n. 赞美诗集
 hymnodist	10	'himnәdist	n. 赞美诗学者
 hymnody	10	'himnәdi	n. 赞美诗, 歌唱赞美诗, 赞美诗研究
@@ -8301,7 +8301,7 @@ hymnographer	10	him'nɔ^rәfә	n. 赞美诗作者
 hymnography	10	him'nɔ^rәfi	n. 赞美诗写作
 hymnologist	10	him'nɒlәdʒist	n. 赞美诗作者, 圣歌作者, 赞美歌学者
 hymnology	10	him'nɒlәdʒi	n. 赞美诗学, 赞美诗, 赞美诗创作
-hymns	10	himz	n. 赞美诗, 圣歌, 颂歌( hymn的名词复数 )
+hymns	5	himz	n. 赞美诗, 圣歌, 颂歌( hymn的名词复数 )
 hynes	9		n. (Hynes)人名；(英)海因斯
 hyoid	8	'haiɒid	a. 舌骨的	n. 舌骨
 hyopereurypia	10	,haipә,rjuәri'әupiә	脸裂过大, 眼过度开大
@@ -8379,7 +8379,7 @@ hyperbase	10	'haipәbeis	超基
 hyperbatic	10	haɪpɜ:'bətɪk	a. 倒装法的
 hyperbaton	10	hai'pә:bәtɔn	n. [修辞]倒装法
 hyperbola	10	hai'pә:bәlә	n. 双曲线	[电] 双曲线
-hyperbolas	10	haiˈpə:bələz	n. 双曲线( hyperbola的复数形式 )
+hyperbolas	10	haiˈpə:bələz	n. 双曲线( hyperbola的复数形式 )	n. 双曲线	[电] 双曲线
 hyperbole	7	hai'pә:bәli	n. 夸张法
 hyperbolic	7	,haipә:'bɔlik	a. 双曲线的, 夸张法的	[计] 双曲线的
 hyperbolically	9		夸张地	双曲线地
@@ -8569,7 +8569,7 @@ hypermakroskelic	10	,haipә,mækrә'skelik	(人)超长腿型的
 hypermal	10	hai'pә:mәl	海波摩尔(高导磁率铁铝合金)
 hypermanganate	10	,haipә'mæŋ^ә,neit	高锰酸盐
 hypermarket	8	.haipә'mɑ:kit	n. 大规模超级市场	[经] 特大超级市场
-hypermarkets	10	'haɪpəmɑ:kɪts	n. 超大型自助商场( hypermarket的复数形式 )
+hypermarkets	8	'haɪpəmɑ:kɪts	n. 超大型自助商场( hypermarket的复数形式 )
 hypermastia	10	,haipә'mæstiә	乳腺肥大
 hypermatic	10	,haipә'mætik	过粘的(润滑剂)
 hypermature	10	,haipәmә'tjuә	过成熟的
@@ -8721,10 +8721,10 @@ hypertrichosis	10	,haipә:tri'kәusis	多毛(症), 毛过多
 hypertron	10	'haipә:trɔn	超小型电子射线加速器
 hypertrophia	10	,haipә'trәufiә	肥大
 hypertrophic	8		a. 肥大的, 过度膨胀的, 肥厚的	[医] 肥大的
-hypertrophied	9	haiˈpə:trəfid	v. 肥大, 过度生长, 过度增大( hypertrophy的过去式和过去分词 )
-hypertrophies	10	haiˈpə:trəfiz	n. 肥大, 过度生长, 过度增大( hypertrophy的名词复数 )
+hypertrophied	8	haiˈpə:trəfid	v. 肥大, 过度生长, 过度增大( hypertrophy的过去式和过去分词 )
+hypertrophies	8	haiˈpə:trəfiz	n. 肥大, 过度生长, 过度增大( hypertrophy的名词复数 )
 hypertrophy	8	hai'pә:trәfi	n. 肥大, 过度增大, 过度膨胀	[医] 肥大
-hypertrophying	10	haiˈpə:trəfiŋ	v. 肥大, 过度生长, 过度增大( hypertrophy的现在分词 )
+hypertrophying	8	haiˈpə:trəfiŋ	v. 肥大, 过度生长, 过度增大( hypertrophy的现在分词 )
 hypertrophyte	10	,haipә'trәufait	引致肿胀的寄生菌
 hypertropia	10	,haipә:'trәupiә	上斜眼
 hyperurbanism	10	,haipә'rә:bәnizm	装模作样的都市腔, 过份文雅
@@ -8753,13 +8753,13 @@ hyphen	8	'haifәn	n. 连字符	vt. 用连字符连接
 hyphenate	9	'haifәneit	vt. 用连字号连接
 hyphenated	8	'haifәneitid	a. 归化入籍的, 带有连字符的
 hyphenation	9	,haifә'neiʃәn	[计] 断字
-hyphened	10	'haɪf(ə)n	vt. 以连字号连接	n. 连字号
-hyphening	10	'haɪf(ə)n	vt. 以连字号连接	n. 连字号
+hyphened	8	'haɪf(ə)n	vt. 以连字号连接	n. 连字号
+hyphening	9	'haɪf(ə)n	vt. 以连字号连接	n. 连字号
 hyphenise	10	'haifәnaiz	vt.<主英>= hyphenize
 hyphenism	10	'haifәnizәm	n. 归化美国的公民之精神或风范
 hyphenization	10	,haifәnai'zeiʃәn;-ni'z-	n. 用连字号(-)连接
 hyphenize	10	'haifәnaiz	v. 用连字号(-)连接
-hyphens	10	ˈhaifənz	n. 连字符, 连（字）号( hyphen的名词复数 )
+hyphens	8	ˈhaifənz	n. 连字符, 连（字）号( hyphen的名词复数 )
 hyphidrosis	10	,haifi'drәusis	少汗
 hyphodromous	10	haifә'drәumәs	隐脉的
 hyphoid	10	'haifɔid	菌丝状的
@@ -8808,10 +8808,10 @@ hypnotist	8	'hipnәtist	n. 催眠术士	[医] 催眠术士
 hypnotizability	10	hɪpnətaɪzə'bɪlɪtɪ	催眠易受性
 hypnotizable	10	hipnә'taizәbl	可被催眠的
 hypnotize	7	'hipnәtaiz	vt. 施催眠术, 使恍惚, 使着迷	[医] 催眠
-hypnotized	9	ˈhɪpnəˌtaɪzd	v. 对…施催眠术( hypnotize的过去式和过去分词 ); 使着迷, 使精神恍惚
+hypnotized	7	ˈhɪpnəˌtaɪzd	v. 对…施催眠术( hypnotize的过去式和过去分词 ); 使着迷, 使精神恍惚
 hypnotizer	10	hɪpnə'taɪzə	催眠术者
-hypnotizes	10	ˈhɪpnəˌtaɪziz	v. 对…施催眠术( hypnotize的第三人称单数 ); 使着迷, 使精神恍惚
-hypnotizing	10	ˈhɪpnəˌtaɪzɪŋ	v. 对…施催眠术( hypnotize的现在分词 ); 使着迷, 使精神恍惚
+hypnotizes	7	ˈhɪpnəˌtaɪziz	v. 对…施催眠术( hypnotize的第三人称单数 ); 使着迷, 使精神恍惚
+hypnotizing	7	ˈhɪpnəˌtaɪzɪŋ	v. 对…施催眠术( hypnotize的现在分词 ); 使着迷, 使精神恍惚
 hypnozygote	10	,hipnә'zai^әut	休眠合子
 hypo	9	'haipәu	[化] 硫代硫酸钠; 五水合硫代硫酸钠; (俗称)海波	[医] 疑病, 海波, 硫代硫酸钠, 皮下注射, 皮下注射
 hypoachene	10	,hipәu'ætʃi:n	下位瘦果
@@ -8854,7 +8854,7 @@ hypochnoid	10	'haipәuknɔid	似纹枯菌丝的
 hypochondria	8	haipә'kɔndriә	[医] 疑病[症], 季肋部
 hypochondriac	8	,haipәu'kɔndriæk	n. 疑病症患者, 忧郁症患者	[医] 疑病患者, 疑病的, 季肋部的
 hypochondriacal	9	,haipәukɔn'draiәkәl	[医] 疑病的
-hypochondriacs	10	ˌhaɪpəˈkɔndri:ˌæks	n. 疑病症患者( hypochondriac的复数形式 )
+hypochondriacs	8	ˌhaɪpəˈkɔndri:ˌæks	n. 疑病症患者( hypochondriac的复数形式 )
 hypochondriasis	10	,haipәjkɔn'draiәsis	n. 疑病(症状)
 hypochondriums	10	,haɪpəʊ'kɒndrɪəm	n. 季肋部；忧郁症；疑病症
 hypochordal	10	,haipәu'kɔ:dәl	底索的, 脊索腹侧的
@@ -8877,10 +8877,10 @@ hypocotyl	10	.haipә'kɒtil	n. 下胚轴	[医] [下]胚轴
 hypocotyledonary	10	,haipәu,kɔti'ledәnәri	属下胚轴的
 hypocrateriform	10	,haipәu'kreitәrifɔ:m	高脚碟形的, 托盘形的, 低托杯形的
 hypocreaceous	10	,haipәu'kri:siәs	肉座菌状的
-hypocrisies	10	hiˈpɔkrəsiz	n. 伪善, 虚伪( hypocrisy的名词复数 )
+hypocrisies	5	hiˈpɔkrəsiz	n. 伪善, 虚伪( hypocrisy的名词复数 )
 hypocrisy	5	hi'pɒkrәsi	n. 伪善	[法] 伪善, 虚伪
 hypocrite	6	'hipәkrit	n. 伪君子, 伪善者
-hypocrites	10	ˈhɪpəˌkrɪts	n. 伪君子, 伪善者( hypocrite的复数形式 )
+hypocrites	6	ˈhɪpəˌkrɪts	n. 伪君子, 伪善者( hypocrite的复数形式 )
 hypocritical	6	.hipә'kritikl	a. 伪善的, 伪善者的
 hypocritically	9	ˌhɪpə'krɪtɪklɪ	假惺惺
 hypocrystalline	10	,haipәu'kristәlain	亚结晶的, 亚晶质的
@@ -8894,7 +8894,7 @@ hypodermatic	10	,haipәudә'mætik	皮下的
 hypodermiasis	10	,haipәudә:'maiәsis	皮下蝇蛆病
 hypodermic	7	.haipә'dә:mik	a. 皮下的, 真皮的	n. 皮下注射, 皮下注射器
 hypodermically	10	.haipә'dә:mikәli	adv. 皮下地
-hypodermics	10	haɪpə'dɜ:mɪks	n. 皮下注射, 皮下注射器( hypodermic的复数形式 )
+hypodermics	7	haɪpə'dɜ:mɪks	n. 皮下注射, 皮下注射器( hypodermic的复数形式 )
 hypodermoclysis	10	,haipәudә:'mɔklisis	皮下灌注术, 皮下输液
 hypodermosis	10	,haipәudә:'mɔsis	(牛)皮瘤蝇蛆病
 hypodesmus	10	,haipәu'desmәs	结扎, 扎法, 缚术
@@ -9093,13 +9093,13 @@ hypothenuse	10	hai'pɔθinju:z	n. 斜边,弦
 hypothermal	10	,haipәu'θә:mәl	a. 不冷不热的, 温热的
 hypothermia	7	.haipә'θә:miә	n. 低体温	[医] 低温, 降温
 hypothermic	9	,haipәj'θ\\\\:mik	a. 低体温的, 体温过低的
-hypotheses	8		pl. 假说, 前提, 假设, 假定
+hypotheses	3		pl. 假说, 前提, 假设, 假定
 hypothesis	3	hai'pɒθәsis	n. 假设	[化] 假设
 hypothesise	7	haɪ'pɒθɪsaɪz	v. （英）假定；设定；假设（等于hypothesize）
 hypothesize	5	hai'pɔθisaiz	vt. 假设, 假定
-hypothesized	7	haiˈpɔθisaizd	v. 假设, 假定, 猜测( hypothesize的过去式和过去分词 )
-hypothesizes	10	haiˈpɔθisaiziz	v. 假设, 假定, 猜测( hypothesize的第三人称单数 )
-hypothesizing	10	haiˈpɔθisaizɪŋ	v. 假设, 假定, 猜测( hypothesize的现在分词 )
+hypothesized	5	haiˈpɔθisaizd	v. 假设, 假定, 猜测( hypothesize的过去式和过去分词 )
+hypothesizes	5	haiˈpɔθisaiziz	v. 假设, 假定, 猜测( hypothesize的第三人称单数 )
+hypothesizing	5	haiˈpɔθisaizɪŋ	v. 假设, 假定, 猜测( hypothesize的现在分词 )
 hypothetic	10	,haipәu'θetik	a. 假设的, 有待证实的, 假定的, 有前提的
 hypothetical	5	,haipәu'θetikәl	a. 假设的, 有待证实的, 假定的, 有前提的	[计] 理想的
 hypothetically	7	ˌhaɪpə'θetɪklɪ	adv. 假设地, 假想地
@@ -9185,7 +9185,7 @@ hysteranthus	10	,histә'rænθәs	花后展叶的
 hysterauxesis	10	,histәrɔ:k'si:sis	子宫增大
 hysterauxin	10	,histә'rɔ:ksin	女性促长素
 hysterectomia	10	,histәrek'tәumiә	(=hysterectomy)子宫切除
-hysterectomies	10	ˌhɪstəˈrektəmi:z	n. 子宫切除术( hysterectomy的复数形式 )
+hysterectomies	7	ˌhɪstəˈrektəmi:z	n. 子宫切除术( hysterectomy的复数形式 )
 hysterectomy	7	.histә'rektәmi	n. 子宫切除	[医] 子宫切除术
 hysteresis	8	.histә'ri:sis	n. 滞后, 磁滞现象	[化] 滞后(现象,效应)
 hysteresisograph	10	,histә'ri:sisә,^rɑ:f	磁滞回线记录仪, 磁滞回线测绘器

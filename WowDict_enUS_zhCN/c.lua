@@ -24,18 +24,18 @@ cabaletta	10	,kæbә'letә	<意> n.[音]卡巴列塔(咏叹调或二重唱的结
 cabalism	10	'kæbәlizm	n. 犹太教神秘哲学
 cabalist	10	'kæbәlist	n. 犹太教神秘哲学家, 秘法家
 cabalistic	9	,kæbә'listik	a. 神秘的, 有神秘含义的
-caballed	10	kə'bæl	n. 阴谋（尤指政治上的）；阴谋集团	vi. 策划阴谋	n. (Cabal)人名；(西)卡瓦尔；(葡)卡巴尔
+caballed	7	kə'bæl	n. 阴谋（尤指政治上的）；阴谋集团	vi. 策划阴谋	n. (Cabal)人名；(西)卡瓦尔；(葡)卡巴尔
 caballero	8	.kæbә'lєәrәu	n. 西班牙绅士, 骑士, 骑手
 caballine	10	'kæbәlin	a. 马的,与马有关的
-caballing	10	kә'bæliŋ	[航海]混合增密
+caballing	7	kә'bæliŋ	[航海]混合增密
 caballo	10	kә'baiәj	n. <美俚>海洛因
-cabals	10	kəˈbælz	n. （政治）阴谋小集团, （尤指政治上的）阴谋( cabal的名词复数 )
+cabals	7	kəˈbælz	n. （政治）阴谋小集团, （尤指政治上的）阴谋( cabal的名词复数 )
 cabamide	10	'kæbәmaid	N-氯甲苯基丙酰胺
 cabana	8	kә'bɑ:nә	n. 小屋
 cabane	10	kә'bæn	n. (飞机的)机翼顶架
 cabardine	10	kә'bɑ:din	麝香
 cabaret	6	'kæbәrei	n. 卡巴莱(有歌舞表演的餐馆或夜总会), 卡巴莱歌舞表演
-cabarets	10	ˌkæbəˈreɪz	n. 卡巴莱, 有歌舞表演的夜总会( cabaret的复数形式 ); （餐馆、夜总会等处的）歌舞表演
+cabarets	6	ˌkæbəˈreɪz	n. 卡巴莱, 有歌舞表演的夜总会( cabaret的复数形式 ); （餐馆、夜总会等处的）歌舞表演
 cabas	10	'kæbә, kә'bɑ:	n. 女用手提包, 提篮
 cabasite	10	'kæbәsait	(=chabazite)菱沸石
 cabasset	10	'kəbəsɪt	n. 十六、七世纪时的一种钢盔
@@ -45,11 +45,11 @@ cabbage palm	4	ˈkæbidʒ pɑ:m	n. （任何末端菜芽可食用的）棕榈
 cabbage tree	4	ˈkæbidʒ tri:	巨朱蕉
 cabbage white	4	ˈkæbidʒ hwait	n. 菜粉蝶
 cabbage worm	4	ˈkæbidʒ wə:m	菜粉蝶幼虫
-cabbaged	10	ˈkæbɪdʒ	n. [园艺] 卷心菜, 甘蓝菜, （俚)脑袋
+cabbaged	4	ˈkæbɪdʒ	n. [园艺] 卷心菜, 甘蓝菜, （俚)脑袋
 cabbagehead	10	'kæbidʒhed	n. 卷心菜心, 笨蛋
-cabbages	10	ˈkæbidʒz	n. 洋白菜, 卷心菜( cabbage的名词复数 )
+cabbages	4	ˈkæbidʒz	n. 洋白菜, 卷心菜( cabbage的名词复数 )
 cabbagetown	10	'kæbidʒtajn	n. <加拿大>城市贫民区
-cabbaging	10	ˈkæbɪdʒ	n. [园艺] 卷心菜, 甘蓝菜, （俚)脑袋
+cabbaging	4	ˈkæbɪdʒ	n. [园艺] 卷心菜, 甘蓝菜, （俚)脑袋
 cabbagy	10	'kæbɪdʒɪ	a. 甘蓝的；卷心菜的；卷心菜似的[亦作 cabbagey]
 cabbala	10	kæ'bɑ:lə	n. （中世纪）犹太神秘哲学, 秘法
 cabbalism	10	ˊkæbәlizәm	n. 犹太神秘哲学
@@ -58,7 +58,7 @@ cabbalistic	10	kæbәˊlistik	a. 犹太神秘哲学的
 cabbalistical	10	kæbәˊlistikәl	a. 犹太秘学的
 cabbed	10	kæbd	v. 出租车( cab的过去式和过去分词 ); （公共汽车、火车等的）司机室; 驾驶室; 出租马车
 cabbie	7	ˈkæbi	n. 出租马车车夫; 出租汽车司机
-cabbies	10	'kæbɪz	n. 计程车司机, 出租马车的车夫; <口>出租马车车夫
+cabbies	7	'kæbɪz	n. 计程车司机, 出租马车的车夫; <口>出租马车车夫
 cabbing	10	kæbɪŋ	v. 出租车( cab的现在分词 ); （公共汽车、火车等的）司机室; 驾驶室; 出租马车
 cabble	10	'kæbәl	v. 将(铁条或钢条)切成短条
 cabbling	10	'kæbəl	vt. 将（铁条或钢条）切成短条
@@ -80,7 +80,7 @@ cabin fever	4	ˈkæbin ˈfi:və	n. 幽居病
 cabin liner	5	ˈkæbin ˈlainə	定期货轮
 cabinet	2	'kæbinit	n. 橱柜, 内阁	a. 内阁的, 细木工做的	[计] 机柜
 cabinet edition	3		中型版,中型本
-cabinet making	4		细木工,家具制造;组阁
+cabinet making	2		细木工,家具制造;组阁
 cabinet office	2		n. 内阁府
 cabinet pudding	4		干果热布丁
 cabinet-maker	10	'kæbɪnətm'eɪkər	n. 细木工, 家具木匠
@@ -88,9 +88,9 @@ cabineting	10	'kæbɪnɪt	n. (有抽屉或架子的)橱柜；(唱机、收音机
 cabinetmaker	7	'kæbinit.meikә	n. 家具师, 细工木匠
 cabinetmaking	10	'kæbinit,meikiŋ	组阁
 cabinetry	7	'kæbɪnətrɪ	n. （总称）内阁; [总称]细木工家具
-cabinets	10	'kæbɪnəts	n. 内阁( cabinet的复数形式 ); 橱; （有特殊用途的）小房间; 展览艺术品的小陈列室
+cabinets	2	'kæbɪnəts	n. 内阁( cabinet的复数形式 ); 橱; （有特殊用途的）小房间; 展览艺术品的小陈列室
 cabinetwork	10	'kæbinit,w\\\\:k	n. 细木工
-cabins	10	ˈkæbinz	n. <美>小木屋( cabin的名词复数 ); （飞机上的）驾驶舱; 客舱; （轮船上工作或生活的）隔间
+cabins	3	ˈkæbinz	n. <美>小木屋( cabin的名词复数 ); （飞机上的）驾驶舱; 客舱; （轮船上工作或生活的）隔间
 cable	3	'keibl	n. 电缆, 海底电报, 缆, 索	vi. 打海底电报	vt. 发海底电报, 缚住	[计] 电缆
 cable a message	3		发电报,拍电报
 cable length	3	ˈkeibl leŋθ	n. 链（海上测距单位）
@@ -111,7 +111,7 @@ cableship	10	'keiblʃip	n. 海底电缆敷设船
 cablet	10	'keiblit	n. 细缆
 cablevision	10	'keibl,viʒәn	有线电视
 cableway	10	'keiblwei	n. 索道	[机] 索道
-cabling	8	'keibliŋ	[电] 接缆
+cabling	3	'keibliŋ	[电] 接缆
 cabman	10	'kæbmәn	n. 出租车司机, 出租马车的车夫
 cabo	10	'kɑ:bәu	n. （烟草）叶柄
 cabob	10	kә'bɔb	n. 烤肉的一种
@@ -135,7 +135,7 @@ cabriolet	8	.kæbriәu'lei	n. 蓬式汽车
 cabrit	10	'kæbrit	美洲羚羊
 cabrite	10	'kæbrɪt	n. 蜥蜴（产于印度中南部）
 cabrito	10	'kæbritәu	熟小山羊肉
-cabs	10	kæbz	n. 出租车( cab的名词复数 ); （公共汽车、火车等的）司机室; 驾驶室; 出租马车	v. 出租车( cab的第三人称单数 ); （公共汽车、火车等的）司机室; 驾驶室; 出租马车
+cabs	4	kæbz	n. 出租车( cab的名词复数 ); （公共汽车、火车等的）司机室; 驾驶室; 出租马车	v. 出租车( cab的第三人称单数 ); （公共汽车、火车等的）司机室; 驾驶室; 出租马车
 cabstand	10	'kæbstænd	n. 出租车停车场
 cabtrack	10	'kæbtræk	n. 高架环道出租汽车(拟议中的一种固定线路高速电动出租车)
 cacaerometer	10	kækә'rәumitә	空气污染检查器
@@ -157,7 +157,7 @@ cachalot	10	'kæʃәlɒt	n. 抹香鲸
 cachaza	10	kә'tʃɑ:sә	[西]滤泥, 滤饼
 cache	5	kæʃ	n. 隐藏所, 隐藏的粮食或物资, 贮藏物, 高速缓冲存储器	vt. 隐藏, 窖藏	[计] 高速缓冲存储器, 高速缓冲
 cachectic	10	kә'kektik	a. 恶病的, 极瘦弱的	[医] 恶病质的
-cached	10	kæʃt	v. 贮藏起来；隐藏起来（cache 的过去分词形式）
+cached	8	kæʃt	v. 贮藏起来；隐藏起来（cache 的过去分词形式）
 cachepot	10	'kæʃpɔt	n. 放置花盆的装饰性托盆
 cachet	7	kæ'ʃei	n. 公章, 私人印戳, 标记, 威望, 纪念邮戳	[医] 扁囊剂
 cacheutaite	10	kә'kjutait	硒铜铅矿
@@ -175,9 +175,9 @@ caciquism	10	kæsi:k'wɪzəm	（党魁操纵的）腐败的地方政治
 cack	10	kæk	n. 小儿用平底靴
 cack-handed	10	ˌkæk ˈhændɪd	a. 笨拙的左撇子的
 cackle	7	'kækl	n. 咯咯声, 高笑声, 饶舌, 闲谈	vi. 咯咯地叫, 咯咯地笑, 喋喋不休
-cackled	10	ˈkækəld	v. 发出咯咯声( cackle的过去式和过去分词 ); 饶舌, 叽叽呱呱地讲; 格格笑着表示
-cackles	10	ˈkækəlz	n. （母鸡的）咯咯声( cackle的名词复数 ); 咯咯的笑声; 刺耳的谈笑声; 停止闲谈开始做事	v. 发出咯咯声( cackle的第三人称单数 ); 饶舌, 叽叽呱呱地讲; 格格笑着表示
-cackling	9	ˈkækəlɪŋ	v. 发出咯咯声( cackle的现在分词 ); 饶舌, 叽叽呱呱地讲; 格格笑着表示
+cackled	7	ˈkækəld	v. 发出咯咯声( cackle的过去式和过去分词 ); 饶舌, 叽叽呱呱地讲; 格格笑着表示
+cackles	7	ˈkækəlz	n. （母鸡的）咯咯声( cackle的名词复数 ); 咯咯的笑声; 刺耳的谈笑声; 停止闲谈开始做事	v. 发出咯咯声( cackle的第三人称单数 ); 饶舌, 叽叽呱呱地讲; 格格笑着表示
+cackling	7	ˈkækəlɪŋ	v. 发出咯咯声( cackle的现在分词 ); 饶舌, 叽叽呱呱地讲; 格格笑着表示
 cacodaemon	10	kækә'di:mәn	n. 恶鬼, 恶人
 cacodemon	10	,kækә'di:mәn	n. 恶魔
 cacodorous	10	kæk'әudәrәs	a. 有恶臭的
@@ -203,7 +203,7 @@ cacorhythmic	10	,kækә'riðmik	节奏不和谐的
 cacotype	10	'kækәtaip	[刷]拙劣的翻印或复制
 cacoxenite	10	kә'kɔksә,nait	黄磷铁矿
 cactaceous	10	kæk'teiʃәs	a. 仙人掌科的
-cacti	8	'kæktai	pl. 仙人掌
+cacti	5	'kæktai	pl. 仙人掌
 cactiformis	10	'kæktifɔ:miz	仙人掌形的
 cactin	10	'kæktin	仙人掌素
 cactoblastis	10	,kæktә'blæstis	仙人掌螟
@@ -222,12 +222,12 @@ cadaver	7	kә'deivә	n. 死尸, 尸体	[医] 尸体
 cadaveric	8		[医] 尸体的
 cadavericole	10	kә'dævәrikәul	(=cadavericolous)尸体上生的, 死物上生的
 cadaverous	8	kә'dævәrәs	a. 象尸体的, 惨白的	[医] 似尸体的, 尸体样的
-cadavers	10	kəˈdævəz	n. 尸体( cadaver的复数形式 )
+cadavers	7	kəˈdævəz	n. 尸体( cadaver的复数形式 )	n. 死尸, 尸体	[医] 尸体
 cadbury	5	'kædbəri	n. 吉百利（公司及其产品名）；凯德伯里（姓氏）
 caddice	10	'kædis	毛线
 caddie	7	'kædi	n. 球童	vi. 当球童
-caddied	10	ˈkædid	v. 供差遣, 当球僮( caddy的过去式和过去分词 )
-caddies	10	ˈkædiz	n. 受佣替人背高尔夫球棒的人, 球童( caddie的名词复数 ); 茶叶罐( caddy的名词复数 ); 小盒子; 杂役;	v. 受佣替人背高尔夫球棒的人, 球童( caddie的第三人称单数 ); 供差遣, 当球僮( caddy的第三人称单数 )
+caddied	7	ˈkædid	v. 供差遣, 当球僮( caddy的过去式和过去分词 )
+caddies	7	ˈkædiz	n. 受佣替人背高尔夫球棒的人, 球童( caddie的名词复数 ); 茶叶罐( caddy的名词复数 ); 小盒子; 杂役;	v. 受佣替人背高尔夫球棒的人, 球童( caddie的第三人称单数 ); 供差遣, 当球僮( caddy的第三人称单数 )
 caddis	8	'kædis	[医] 毛翅蝇
 caddis-fly	10	'kædɪsfl'aɪ	n. 石蛾
 caddisfly	10	'kædis,flai	石蛾
@@ -235,27 +235,27 @@ caddish	10	'kædiʃ	a. 下流的, 卑鄙的
 caddisworm	10	'kædis,wə:m	n. 【昆虫】毛翅目幼虫;石蚕[亦称作 caddis,caddice,strawworm]
 caddow	10	kæ'daʊ	n. 花式毛圈布
 caddy	7	'kædi	n. 小盒子, 小罐, 茶叶罐	[计] 光盘盒
-caddying	10	ˈkædiŋ	v. 受佣替人背高尔夫球棒的人, 球童( caddie的现在分词 ); 供差遣, 当球僮( caddy的现在分词 )
+caddying	7	ˈkædiŋ	v. 受佣替人背高尔夫球棒的人, 球童( caddie的现在分词 ); 供差遣, 当球僮( caddy的现在分词 )
 cade	9	keid	[机] 杜松, 桶
 cadence	6	'keidns	n. 韵律, 抑扬, 调子, 节奏	[电] 步调
 cadenced	9	'keidәnst	a. 音调抑扬顿挫的
-cadences	10	ˈkeidənsiz	n. （声音的）抑扬顿挫( cadence的复数形式 ); 节奏; 韵律; 调子
+cadences	6	ˈkeidənsiz	n. （声音的）抑扬顿挫( cadence的复数形式 ); 节奏; 韵律; 调子
 cadency	10	'keidәnsi	有节奏的调子, 幼子之后裔
 cadenet	9		n. (Cadenet)人名；(法)卡德内
 cadent	10	'keidnt	a. 有节奏的, 降落的
 cadential	10	kei'denʃәl	a. 节奏的
 cadenza	9	kә'denzә	n. [乐]装饰乐段,华彩乐段
-cadenzas	10	kəˈdenzəz	n. 装饰乐段, 华彩乐段( cadenza的复数形式 )
+cadenzas	9	kəˈdenzəz	n. 装饰乐段, 华彩乐段( cadenza的复数形式 )
 cadet	5	kә'det	n. 军官学校学生	[法] 军校学生
 cadetcy	10	kә'detsi	n. (=cadetship)军校学员的地位
-cadets	10	kəˈdets	n. 候补军官( cadet的复数形式 ); （常作名词修饰语）次子; （常作名词修饰语）培训生; 陆军或海军学校学员
+cadets	5	kəˈdets	n. 候补军官( cadet的复数形式 ); （常作名词修饰语）次子; （常作名词修饰语）培训生; 陆军或海军学校学员
 cadetship	10	kә'detʃip	n. 军校学员的地位
 cadette	10	kә'det	n. 政府机关中之女性职员,(12-14岁的)女童子军
 cadge	9	kædʒ	v. 行乞, 乞讨, 贩卖
-cadged	10	kædʒd	v. <英非正>乞讨, 乞得, 索取( cadge的过去式和过去分词 )
+cadged	9	kædʒd	v. <英非正>乞讨, 乞得, 索取( cadge的过去式和过去分词 )
 cadger	10	'kædʒә	n. 小贩, 游手好闲的人, 乞丐	[机] 小的油容量
-cadges	10	kædʒz	v. <英非正>乞讨, 乞得, 索取( cadge的第三人称单数 )
-cadging	10	kædʒɪŋ	v. <英非正>乞讨, 乞得, 索取( cadge的现在分词 )
+cadges	9	kædʒz	v. <英非正>乞讨, 乞得, 索取( cadge的第三人称单数 )
+cadging	9	kædʒɪŋ	v. <英非正>乞讨, 乞得, 索取( cadge的现在分词 )
 cadgy	10	'kædʒi	放荡的, 好色的, 淫猥的
 cadherin	10	'kədhərɪn	钙黏着蛋白
 cadi	10	'kɑ:di	n. 卡迪(伊斯兰法官)	[法] 下级法官
@@ -268,8 +268,8 @@ cadmium	6	'kædmiәm	n. 镉	[化] 镉Cd
 cadmus	9	'kædmәs	n. [希神]卡德摩斯(腓尼基王子)
 cadogan	8		卡多根
 cadre	5	'kædri.'kɑ:dә	n. 框架, 干部	[经] 干部
-cadres	10	ˈkædri:z	n. 干部( cadre的复数形式 ); 骨架; 核心; 骨干
-cads	10	kædz	n. Computer Aided Design 计算机辅助设计( cad的复数形式 ); （尤指对女性）卑鄙的男人; 下流人;
+cadres	5	ˈkædri:z	n. 干部( cadre的复数形式 ); 骨架; 核心; 骨干
+cads	6	kædz	n. Computer Aided Design 计算机辅助设计( cad的复数形式 ); （尤指对女性）卑鄙的男人; 下流人;
 caducary	10	kæ'dʌkərɪ	a. （财产）被充公或转归的
 caducei	10	kә'dju:sai	pl. 墨丘利节杖
 caduceus	10	kә'dju:siәs	n. 墨丘利节杖	[医] 使者杖, 神使杖(医学的一种标志)
@@ -310,7 +310,7 @@ caesar	5	'si:zә	n. 恺撒, 暴君
 caesarean	8	si'zєәriәn	a. 恺撒的, 帝国的	n. 专制独裁者
 caesarian	8	si'zεәriәn	a. 凯撒的；皇帝的；剖腹产的
 caesaropapism	10	,si:zәrәu'peipizәm	n. 君王对教会及国家的绝对控制, 国家高于教会
-caesars	9		n. 凯撒大帝；独裁者
+caesars	5		n. 凯撒大帝；独裁者
 caesiation	10	,si:si'eiʃәn	铯激活
 caesious	10	'si:ziәs	a. 青灰色的
 caesium	9	'si:ziәm	[医] 铯(55号元素)
@@ -339,13 +339,13 @@ caftan	8	'kæftәn	n. 土耳其长袍
 cage	4	keidʒ	n. 笼, 牢房, 战俘营	vt. 关进笼内
 cage in	4		把...收监,将...关在笼里
 cage of elevator	4		电梯厢
-caged	7		a. 关在笼子里的
+caged	4		a. 关在笼子里的
 cageful	10	'keɪdʒfʊl	n. 一笼；一笼的容量；笼中所装物
 cageier	10	ˊkeidʒiә	谨慎的,狡猾的,精明的 (比较级)
 cageiest	10	ˊkeidʒiist	谨慎的,狡猾的,精明的 (最高级)
 cageling	10	'keidʒliŋ	n. 笼中鸟
 cager	10	'keidʒә	n. 篮球选手
-cages	8	keidʒz	n. 笼子( cage的名词复数 )
+cages	4	keidʒz	n. 笼子( cage的名词复数 )
 cagey	7	'keidʒi	a. 狡猾的, 机警的, 有戒心的, 不敢表态的, 小心谨慎的, 不甚友善的
 cagily	9	'keɪdʒɪlɪ	adv. 谨慎小心地, 精明地
 caginess	10	'keɪdʒɪnəs	n. 小心, 狡诈
@@ -354,14 +354,14 @@ cagliari	8	kæ'ljɑ:ri	n. 卡利亚里(意大利港市,为撒丁岛首府)
 cagmag	10	'kæ^mæ^	a. 粗制滥造的, 半途而废的
 cagney	8		（人名）卡格尼
 cagoule	9	'kæ^әul	n. (登山时穿的)有帽薄防风衣
-cagoules	10	'kægəul	n. （登山时穿的）有帽薄防风衣
+cagoules	9	'kægəul	n. （登山时穿的）有帽薄防风衣
 cagy	10	'keidʒi	a. 谨慎的, 小心的	a. = cagey
 cahier	9	kɑ:'jei	会议记录, 笔记本
 cahiered	10	'kaɪjeɪ; kæje	n. [法语]本子, 笔记本；活页簿；(尤指议会机构的)政策报告(或纪要)
 cahill	9	'kɑ:hil	n. 垂钓用的假蝇饵
 cahn	9		n. (Cahn)人名；(英、法、德、西)卡恩
 cahoot	9	kә'hu:t	n. 合谋, 同伙
-cahoots	10	kә'hu:ts	与...共谋
+cahoots	9	kә'hu:ts	与...共谋
 caid	10	kɑ:'eð	n. 酋长, 伊斯兰教法官或市政官员
 caillerite	10	'kailәrait	钠板石
 cailloutis	10	'kailәutis	卵石
@@ -385,22 +385,22 @@ caisson	8	'keisn	n. 弹药箱, 弹药车, 沉箱(水下工程用)	[医] 沉箱
 caithness	7	'keiθnes	n. 凯思内斯郡（苏格兰草原郡名）
 caitiff	10	'keitif	a. 卑劣的	n. 卑鄙男人
 cajole	7	kә'dʒәul	vt. 以甜言蜜语哄骗, 勾引
-cajoled	10	kəˈdʒəʊld	v. （用甜言蜜语、虚假诺言等）劝诱, 哄骗( cajole的过去式和过去分词 ); 勾引
+cajoled	7	kəˈdʒəʊld	v. （用甜言蜜语、虚假诺言等）劝诱, 哄骗( cajole的过去式和过去分词 ); 勾引
 cajolement	10	keɪd'ʒɒlmənt	笼络, 诱骗
 cajoleries	10	kə'dʒəuləri	n. 甜言蜜语；诱骗；谄媚
 cajolery	9	kә'dʒәulәri	n. 诱骗, 甜言蜜语
-cajoles	10	kəˈdʒəʊlz	v. （用甜言蜜语、虚假诺言等）劝诱, 哄骗( cajole的第三人称单数 ); 勾引
-cajoling	9	kəˈdʒəʊlɪŋ	v. （用甜言蜜语、虚假诺言等）劝诱, 哄骗( cajole的现在分词 ); 勾引
+cajoles	7	kəˈdʒəʊlz	v. （用甜言蜜语、虚假诺言等）劝诱, 哄骗( cajole的第三人称单数 ); 勾引
+cajoling	7	kəˈdʒəʊlɪŋ	v. （用甜言蜜语、虚假诺言等）劝诱, 哄骗( cajole的现在分词 ); 勾引
 cajon	10	kəd'ʒəʊn	n. 狭谷; 窄峡谷
 cajun	6	'keidʒәn	n. 法人后裔（移居美国路易斯安纳州的）
 cajuputole	10	'kædʒәpәtәul	(=eucalyptole)白千层脑
 cake	3	keik	n. 蛋糕, 块, 饼	vt. 使结块, 加块状物于	vi. 结块
 cake mix	3	keik miks	n. 做糕饼用的盒装现成材料
-caked	10	keɪkt	a. 沾满（厚厚的）…的
+caked	3	keɪkt	a. 沾满（厚厚的）…的
 cakewalk	8	'keikwɒ:k	n. 步态竞赛, 阔步舞	vi. 举行步态竞赛
-cakewalked	10	ˈkeikˌwɔ:kt	v. 很容易做的事, 易如反掌的事( cakewalk的过去式和过去分词 )
+cakewalked	8	ˈkeikˌwɔ:kt	v. 很容易做的事, 易如反掌的事( cakewalk的过去式和过去分词 )
 cakewalking	10	ˈkeikˌwɔ:kɪŋ	v. 很容易做的事, 易如反掌的事( cakewalk的现在分词 )
-cakewalks	10	ˈkeikˌwɔ:ks	n. 很容易做的事, 易如反掌的事( cakewalk的名词复数 )	v. 很容易做的事, 易如反掌的事( cakewalk的第三人称单数 )
+cakewalks	8	ˈkeikˌwɔ:ks	n. 很容易做的事, 易如反掌的事( cakewalk的名词复数 )	v. 很容易做的事, 易如反掌的事( cakewalk的第三人称单数 )
 caky	10	'keiki	a. 饼状的, 凝固的
 cal	7	kæl	[化] 计算机辅助学习
 cala	10	'kælә	n. 熏腌猪肩下肉
@@ -427,7 +427,7 @@ calamine	9	'kælәmain	[化] 异极矿; 炉甘石	[医] 炉甘石, 异极石
 calaminthone	10	kælә'minθәun	风轮菜酮
 calamistrum	10	kələ'mɪstrəm	栉器; 跗毛
 calamite	10	'kælәmait	n. 芦木
-calamities	10	kəˈlæmitiz	n. 灾祸, 灾难( calamity的名词复数 ); 不幸之事
+calamities	6	kəˈlæmitiz	n. 灾祸, 灾难( calamity的名词复数 ); 不幸之事
 calamitous	8	kә'læmitәs	a. 灾难性的, 不幸的
 calamitously	10	kәˊlæmitәsli	adv. 灾难地;悲惨地
 calamitousness	10	kәˊlæmitәsnis	n. 灾难;极不幸
@@ -480,13 +480,13 @@ calciferous	10	kæl'sifәrәs	a. 含钙的, 含碳酸钙的	[化] 含钙的
 calciferrite	10	'kælsifәrait	钙磷铁矿
 calcific	10	kæl'sifik	a. 钙化的	[医] 钙化的, 石灰化的
 calcification	8	kælsәfi'keiʃәn	n. 钙化	[化] 钙化作用; 骨化作用
-calcifications	10	,kælsɪfɪ'keɪʃən	n. 钙化；石灰化
+calcifications	8	,kælsɪfɪ'keɪʃən	n. 钙化；石灰化
 calcified	8	ˈkælsəˌfaɪd	v. （使）钙化, （使）硬化( calcify的过去式和过去分词 )
-calcifies	10	ˈkælsəˌfaɪz	v. （使）钙化, （使）硬化( calcify的第三人称单数 )
+calcifies	9	ˈkælsəˌfaɪz	v. （使）钙化, （使）硬化( calcify的第三人称单数 )
 calciform	10	'kælsifɔ:m	a. 石灰状的
 calcifugous	10	'kælsɪfu:ɡəs	避钙的, 嫌钙的
 calcify	9	'kælsifai	vi. 变成石灰质, 钙化	vt. 使钙化
-calcifying	10	ˈkælsəˌfaɪŋ	v. （使）钙化, （使）硬化( calcify的现在分词 )
+calcifying	9	ˈkælsəˌfaɪŋ	v. （使）钙化, （使）硬化( calcify的现在分词 )
 calcigerous	10	'kælsi^әrәs	生钙的
 calcilutite	10	kæl'silәtait	灰泥岩
 calcimangite	10	kælsi'mæn^ait	锰方解石
@@ -533,11 +533,11 @@ calculary	10	'kælkjulәri	结石的
 calculate	3	'kælkjuleit	v. 计算, 预测, 计划, 打算
 calculate on	3		指望
 calculate upon	3		指望
-calculated	6	'kælkjuleitid	a. 有计划的, 适当的, 适合的, 计算出的	[机] 算清了的
+calculated	3	'kælkjuleitid	a. 有计划的, 适当的, 适合的, 计算出的	[机] 算清了的
 calculatedly	9	'kælkjʊleɪtɪdlɪ	adv. 故意地
 calculater	10	'kælkjʊleɪt	vt. 计算；核算：；估计, 估量；预计, 预测；推断：	vi. 计算；核算；考虑：；估计；打算；预期；预料；指望 (常与 on 或 upon 连用)：
-calculates	10	ˈkælkjuleits	v. 计算( calculate的第三人称单数 ); 估计; 打算; 旨在
-calculating	7	'kælkjuleitiŋ	a. 计算的, (贬)专为自己打算的, 深谋远虑的	[计] 计算
+calculates	3	ˈkælkjuleits	v. 计算( calculate的第三人称单数 ); 估计; 打算; 旨在
+calculating	3	'kælkjuleitiŋ	a. 计算的, (贬)专为自己打算的, 深谋远虑的	[计] 计算
 calculatingly	9		adv. calculating的变形
 calculation	3	.kælkju'leiʃәn	n. 计算, 考虑, 计算的结果	[经] 计算
 calculational	10	kælkjʊ'leɪʃnəl	a. 计算的
@@ -576,12 +576,12 @@ calembour	10	'kælәmbuә	n. 谐音之诙谐语, 双关妙语
 calendar	4	'kælindә	n. 日历, 日程表	vt. 列入表中	[计] 日历
 calendar week	4		日历周
 calendared	10	'kælɪndə	n. 日历；[天] 历法；日程表	vt. 将…列入表中；将…排入日程表
-calendars	10	ˈkælindəz	n. 日历( calendar的名词复数 ); 历法; 日程表; （一年之中的）重大事件（或重要日期）一览表
+calendars	4	ˈkælindəz	n. 日历( calendar的名词复数 ); 历法; 日程表; （一年之中的）重大事件（或重要日期）一览表
 calender	9	'kælindә	n. 轧光机	vt. 以轧光机压光
 calenderability	10	,kælindәrә'biliti	压延性能
-calendered	10	ˈkælindəd	v. 以砑光机砑光( calender的过去式和过去分词 ); [纸]轧光, [机]上轮压机
+calendered	9	ˈkælindəd	v. 以砑光机砑光( calender的过去式和过去分词 ); [纸]轧光, [机]上轮压机
 calenderer	10	kæ'lɪndərər	砑光工, 轧光机[压延机、轮压机]操作工-dry
-calenders	10	ˈkælindəz	n. 砑光机( calender的名词复数 ); （伊斯兰教）托钵游方僧	v. 以砑光机砑光( calender的第三人称单数 ); [纸]轧光, [机]上轮压机
+calenders	9	ˈkælindəz	n. 砑光机( calender的名词复数 ); （伊斯兰教）托钵游方僧	v. 以砑光机砑光( calender的第三人称单数 ); [纸]轧光, [机]上轮压机
 calendric	10	kæ'lendrik	a. 日历的,按日历的,历法的
 calendrical	9	kə'lendrikəl	a. 日历的；历法的（calendar的形容词形式）
 calendry	10	'kælindri	n. 轧光车间, 压光车间
@@ -606,14 +606,14 @@ caliban	8	'kælibæn	n. 卡利班(莎士比亚剧本中丑陋凶残的奴仆), �
 caliber	5	'kælibә	n. 口径, 才干, 水准	[医] 管径, 口径
 calibra	8		n. 卡里布拉（一款进口车车名）
 calibrate	6	'kælibreit	vt. 测定口径, 校准, 使标准化, 调整	[化] 校准
-calibrated	8		v. 校准使...标准化；校准（calibrate的过去分词）
+calibrated	6		v. 校准使...标准化；校准（calibrate的过去分词）
 calibrater	10	ˊkælibreitә	n. 口径测定器
-calibrates	10	ˈkæləˌbreɪts	n. 校准( calibrate的名词复数 ); 使标准化; 使合标准; 测量（枪的）口径	v. 校准( calibrate的第三人称单数 ); 使标准化; 使合标准; 测量（枪的）口径
-calibrating	10	ˈkæləˌbreɪtɪŋ	v. 校准( calibrate的现在分词 ); 使标准化; 使合标准; 测量（枪的）口径
+calibrates	6	ˈkæləˌbreɪts	n. 校准( calibrate的名词复数 ); 使标准化; 使合标准; 测量（枪的）口径	v. 校准( calibrate的第三人称单数 ); 使标准化; 使合标准; 测量（枪的）口径
+calibrating	6	ˈkæləˌbreɪtɪŋ	v. 校准( calibrate的现在分词 ); 使标准化; 使合标准; 测量（枪的）口径
 calibration	7	.kæli'breiʃәn	n. 口径测定, 刻度, 校准	[化] 校准
 calibrator	9	'kælibreitә	n. 校准器	[计] 校准器
 calibre	5	'kælibә	n. 口径, 才干, 水准
-calibres	10	ˈkæləbəz	n. 口径( calibre的复数形式 ); 能力; 水准; 枪弹的直径
+calibres	5	ˈkæləbəz	n. 口径( calibre的复数形式 ); 能力; 水准; 枪弹的直径
 calice	10	'kælɪs	珊瑚杯
 calices	10	'kælisi:z	calix的复数
 caliche	9	kɑ:'li:tʃi	[化] 生硝; 智利硝
@@ -630,7 +630,7 @@ califate	10	'kælifeit	n. 伊斯兰教国王的地位[管区]
 california	3	.kæli'fɒ:njә	n. 加利福尼亚
 california sea lion	3		(马戏团中经过训练的)海狮
 californian	6	.kæli'fɒ:njәn	n. 加利福尼亚州人	a. 加利福尼亚的
-californians	10	,kæli'fɔ:njən	a. 加州的；加利福尼亚的	n. 加利福尼亚州人
+californians	6	,kæli'fɔ:njən	a. 加州的；加利福尼亚的	n. 加利福尼亚州人
 californium	10	.kæli'fɒ:niәm	n. 锎	[化] 锎Cf
 caliga	10	'kæli^ә	n. 士兵所穿的战靴, 主教穿的长统袜
 caliginosity	10	kə,lɪdʒɪ'nɒsətɪ	n. [古语]朦胧；模糊, 不清楚
@@ -643,10 +643,10 @@ caliomycin	10	kæliә'maisin	(=caryomycin)核霉素
 calipash	10	'kælipæʃ	n. 绿色胶质物
 calipee	10	'kælipi:	n. 黄色胶质物
 caliper	7	'kælipә	n. 测径规, 卡钳	vt. 用测径规测量
-calipers	8	'kælipәz	pl. 测径规, 卡钳	[化] 卡钳
+calipers	7	'kælipәz	pl. 测径规, 卡钳	[化] 卡钳
 caliph	8	'kælif	n. 哈里发(穆罕穆德的继承人)
 caliphate	8	'kælifeit	n. 伊斯兰教国王的职权或其领域
-caliphs	10	ˈkeɪlɪfs	n. <史>哈里发（伊斯兰领袖的称号）( caliph的复数形式 )
+caliphs	8	ˈkeɪlɪfs	n. <史>哈里发（伊斯兰领袖的称号）( caliph的复数形式 )
 calisthenic	10	kælis'θenik	a. 健美体操的, 健身体操的
 calisthenics	7	kælis'θeniks	n. 健身操, 健美操	[医] 健美操练法
 calix	10	'keiliks	n. 杯, 杯状结构	[医] 盏; 萼
@@ -714,17 +714,17 @@ callan	9	'kælәn	n. 青少年；少年们
 callander	9		n. (Callander)人名；(瑞典、英)卡兰德
 callanetics	10	ˌkæləˈnetiks	n. 卡伦健身法
 callant	10	'kælәnt	n. 青年, 少年们
-callas	10	ˈkæləz	abbr. calla lilies 马蹄莲	n. 马蹄莲, 水芋, 荷兰海芋( calla的复数形式 )
+callas	8	ˈkæləz	abbr. calla lilies 马蹄莲	n. 马蹄莲, 水芋, 荷兰海芋( calla的复数形式 )
 callatome	10	'kælәtәum	显微镜切片器
 callback	8	'kɒ:lbæk	n. 收回
 callboard	10	'kɒ:lbɒ:d	n. 通告板
 callboy	10	'kɔ:lbɔi	n. 旅馆男服务员
 calle	9		n. （西）街道
-called	5		a. 被呼叫的
+called	1		a. 被呼叫的
 callee	10	kɒ:'li:	n. 被召者
 caller	4	'kɒ:lә	n. 访客, 召集员, 传唤员	a. 新鲜的	[计] 呼叫方标识
 caller identification	4		主叫用户识别
-callers	10	ˈkɔ:ləz	n. 访问者( caller的复数形式 ); 呼叫者; 鸣叫物; 打电话者
+callers	4	ˈkɔ:ləz	n. 访问者( caller的复数形式 ); 呼叫者; 鸣叫物; 打电话者
 callet	10	'kælit	n. 荡妇,妓女,邋遢女人,(爱骂街的)泼妇
 callicrein	10	kæli'krein	(=kallikrein)血管舒缓素
 calligraph	10	'kæli^rɑ:f	漂亮的书写(或抄写)
@@ -733,12 +733,12 @@ calligrapher	8	kә'ligrәfә	n. 书法家
 calligraphic	8	.kæli'græfik	a. 书法的
 calligraphist	10	kә'li^rәfist	n. 书法家
 calligraphy	7	kә'ligrәfi	n. 笔迹, 书法
-calling	5	'kɒ:liŋ	n. 职业, 行业, 呼唤, 召集	[计] 呼叫
+calling	1	'kɒ:liŋ	n. 职业, 行业, 呼唤, 召集	[计] 呼叫
 calliope	8	kә'laiәpi	n. 卡利俄珀(主管雄辩和英雄史诗的女神), 汽笛风琴
 callipash	10	'kælipæʃ	n. [食]龟的背肉
 callipee	10	'kælipi:	n. [食]龟的腹肉
 calliper	9	'kælipә	n. 卡钳, 测径器, 两脚规, 金属撑架
-callipers	10	'kælipәs	n. 卡尺, 测径器	[化] 卡钳
+callipers	9	'kælipәs	n. 卡尺, 测径器	[化] 卡钳
 callipyga	10	'kælipi^ә	(古希腊美学中指具有美丽臀部的)女性形象
 callipygian	10	,kæli'pidʒiәn	a. 健美臀部的,臀部线条优美的
 callipygous	10	ˌkæliˈpaiɡəs	a. 臀部线条匀称的
@@ -754,7 +754,7 @@ callosity	10	kæ'lɒsiti	n. 硬皮, 老茧皮, 无情	[医] 胼胝
 callous	6	'kælәs	a. 麻木的, 无情的, 坚硬的, 硬皮的, 起老茧的	vt. 使生茧, 使变硬
 calloused	8	ˈkæləst	a. 粗糙的, 粗硬的, 起老茧的	v. （使）硬结, （使）起茧( callous的过去式和过去分词 ); （使）冷酷无情
 callouses	10	ˈkæləsiz	n. 硬皮, 老茧( callous的名词复数 )	v. （使）硬结, （使）起茧( callous的第三人称单数 ); （使）冷酷无情
-callousing	10	ˈkæləsɪŋ	v. （使）硬结, （使）起茧( callous的现在分词 ); （使）冷酷无情
+callousing	6	ˈkæləsɪŋ	v. （使）硬结, （使）起茧( callous的现在分词 ); （使）冷酷无情
 callously	8	'kæləsli	adv. 冷酷无情地；麻木不仁地
 callousness	8	'kæləsnis	n. 麻木不仁
 callow	7	'kælәu	a. 年轻而无经验的, (鸟)羽毛未丰的	[机] 无羽毛的
@@ -770,12 +770,12 @@ calm down	4		平静下来, 镇定下来
 calm it up	4		矫揉造作,忸怩作态
 calmalloy	10	'kælmәlɔi	铜镍铁合金, 热磁合金
 calmative	10	'kælmәtiv	a. 使镇静的	n. 镇静剂
-calmed	10	kɑ:md	v. （使）平静, （使）镇定( calm的过去式和过去分词 ); 使安静; 使冷静; 使镇定
-calming	6		a. 平静的
+calmed	4	kɑ:md	v. （使）平静, （使）镇定( calm的过去式和过去分词 ); 使安静; 使冷静; 使镇定
+calming	4		a. 平静的
 calmly	4	'kɑ:mli	adv. 平静地, 安静地, 冷静地
 calmness	7	'kɑ:mnis	n. 平静, 镇静, 冷静
 calmodulin	8		[化] 钙调蛋白; 钙结合调节剂蛋白
-calms	10	kɑ:mz	n. 安静( calm的名词复数 )	v. （使）平静, （使）镇定( calm的第三人称单数 ); 使安静; 使冷静; 使镇定
+calms	4	kɑ:mz	n. 安静( calm的名词复数 )	v. （使）平静, （使）镇定( calm的第三人称单数 ); 使安静; 使冷静; 使镇定
 calmy	10	'kɑ:mɪ	蛇蛇
 calnitro	10	'kælnaitrәu	钙硝肥
 calo	10	'kæləʊ	abbr. calando (Italian=softer and slower
@@ -820,13 +820,13 @@ caltrap	10	'kæltræp	n. 拦路钩, 三角钉； 矢车菊, 欧菱
 caltrop	10	'kæltrәp	蒺藜
 calumet	10	'kæljumet	n. 长管烟斗(印第安人用)
 calumniate	8	kә'lʌmnieit	vt. 中伤, 诽谤	[法] 诬蔑, 诽谤, 中伤
-calumniated	10	kəˈlʌmni:ˌeɪtid	v. 诽谤, 中伤( calumniate的过去式和过去分词 )
-calumniates	10	kəˈlʌmni:ˌeɪts	v. 诽谤, 中伤( calumniate的第三人称单数 )
-calumniating	10	kəˈlʌmni:ˌeɪtɪŋ	v. 诽谤, 中伤( calumniate的现在分词 )
+calumniated	8	kəˈlʌmni:ˌeɪtid	v. 诽谤, 中伤( calumniate的过去式和过去分词 )
+calumniates	8	kəˈlʌmni:ˌeɪts	v. 诽谤, 中伤( calumniate的第三人称单数 )
+calumniating	8	kəˈlʌmni:ˌeɪtɪŋ	v. 诽谤, 中伤( calumniate的现在分词 )
 calumniation	10	kә.lʌmni'eiʃәn	n. 诽谤, 中伤	[法] 诬告, 诽谤, 中伤
 calumniator	10	kә'lʌmnieitә	n. 中伤者, 诽谤者	[法] 诬告者, 诽谤者, 中伤者
 calumniatory	10	kә'lʌmniәtәri	a. 诽谤的, 中伤的	[法] 诬告的, 诽谤者, 中伤的
-calumnies	10	ˈkæləmni:z	n. 诬蔑, 诽谤, 中伤（的话）( calumny的名词复数 )
+calumnies	8	ˈkæləmni:z	n. 诬蔑, 诽谤, 中伤（的话）( calumny的名词复数 )
 calumnious	10	kә'lʌmniәs	a. 惯于中伤的, 惯于诬蔑的
 calumniously	10	kə'lʌmniəsli	adv. 诽谤地; 中伤地
 calumny	8	'kælәmni	n. 诽谤, 中伤	[法] 诬告, 诽谤, 中伤
@@ -836,13 +836,13 @@ calvaria	10	kæl'veәriә	n. 头顶, 颅顶
 calvarium	10	kæl'veiriәm	n. 颅盖
 calvary	8	'kælvәri	n. 骷髅地(耶稣蒙难地)
 calve	8	kɑ:v	v. 生小牛, 下仔, (使)崩解
-calved	10	kɑ:vd	a. 有腓部的, 有小腿肚的
+calved	8	kɑ:vd	a. 有腓部的, 有小腿肚的
 calver	9	'kɑ:vә	孕牛
 calvert	8	'kælvә(:)t, 'kɔ:lvәt	n. 卡尔弗特（姓氏）
-calves	10	kɑ:vz;kævz	小牛, 幼仔, 小牛皮, 腓, 小腿, (非正式)呆头呆脑的年轻人
+calves	4	kɑ:vz;kævz	小牛, 幼仔, 小牛皮, 腓, 小腿, (非正式)呆头呆脑的年轻人
 calvess	10	kɑːvz	n. calf的变形；calf的变形
 calvin	7	'kælvin	n. 卡尔文（男子名）；加尔文（法国神学家）
-calving	9	'kɑ:viŋ	裂冰(作用)
+calving	8	'kɑ:viŋ	裂冰(作用)
 calvinism	8	'kælvinizm	n. 加尔文主义
 calvinist	8	'kælvinist	n. 加尔文教徒
 calvinistic	9	,kælvi'nistik	a. (法国宗教改革者)加尔文主义的, 加尔文教派的
@@ -865,12 +865,12 @@ calyomycin	10	kæliәu'maisin	(=caryomycin) 核霉素
 calyphyomy	10	kæli'fiәumi	萼瓣粘附性
 calypso	7	kә'lipsәu	n. [希腊神话]海中女神（荷马《奥德赛》中人物）
 calypsonian	10	kə'lɪpsʌnjən	n. 唱即兴小调歌曲者
-calypsos	10	kə'lɪpsəʊz	n. 卡里普索（特立尼达岛上土人即兴演唱的歌曲）( calypso的复数形式 )
+calypsos	7	kə'lɪpsəʊz	n. 卡里普索（特立尼达岛上土人即兴演唱的歌曲）( calypso的复数形式 )
 calyptra	10	kә'liptrә	n[植].藓帽, 冠状部
 calyptrate	10	kә'liptreit	具帽状体的, 有盖的
 calyptrogen	10	kә'liptrәdʒәn	n. 根冠细胞层
 calyx	8	'keiliks	n. 花萼	[医] 盏, [花]萼
-calyxes	10	ˈkeiliksiz	n. 花萼( calyx的名词复数 ); 盏; 盂; 杯状部（或腔）
+calyxes	8	ˈkeiliksiz	n. 花萼( calyx的名词复数 ); 盏; 盂; 杯状部（或腔）
 calzada	10	kɑ:l'sɑ:ðɑ:	n. 公路, 大街
 calzirtite	10	kæl'zә:tait	钙锆钛矿
 calzone	9	'kælzәun	n. 半圆形烤(乳酪)馅饼
@@ -881,10 +881,10 @@ camaraderie	6	.kæmә'rɑ:dәri:	n. 友情；同志之爱
 camarilla	10	kæmә'rilә	n<西>.秘密顾问团, 奸党
 camass	10	kæ'mæs	n. 卡马夏（球茎可食用）
 camber	8	'kæmbә	n. 弧形, 中凸形, (机翼的)弯曲度	vi. 成弧形	vt. 使弯作弧形
-cambered	10	'kæmbəd	（成）曲线的, 弧形的
-cambering	10	'kæmbәriŋ	向上弯曲, 翘曲
+cambered	8	'kæmbəd	（成）曲线的, 弧形的
+cambering	8	'kæmbәriŋ	向上弯曲, 翘曲
 camberley	8		n. (Camberley)人名；(英)坎伯利
-cambers	10	ˈkæmbəz	n. 拱形( camber的名词复数 )
+cambers	8	ˈkæmbəz	n. 拱形( camber的名词复数 )
 camberwell	8	'kæmbәwәl	n. 坎伯威尔(原伦敦之一区)
 cambia	10	'kæmbɪə	n. 形成层，新生组织( cambium的名词复数 )
 cambial	10	'kæmbaɪəl	形成层的
@@ -896,7 +896,7 @@ camblet	10	'kæmblet	n. 仿驼毛呢
 cambo	10	'kæmbәj	n. 柬埔寨人
 cambodia	5	kæm'bәudiә	n. 柬埔寨
 cambodian	6	kæm'bәjdiәn	n. 柬埔寨人（高棉人）；柬埔寨语
-cambodians	10	kæm'bəʊdɪən	n. 柬埔寨人（高棉人）；柬埔寨语	a. 柬埔寨的；柬埔寨人的；柬埔寨语的
+cambodians	6	kæm'bəʊdɪən	n. 柬埔寨人（高棉人）；柬埔寨语	a. 柬埔寨的；柬埔寨人的；柬埔寨语的
 camboose	10	kæm'bu:s	n. (加拿大旧时的)伐木者棚屋
 camborne	9		坎伯恩（地名）
 cambowl	10	'kæmbaul	凸轮滚子, 踏盘转子
@@ -911,9 +911,9 @@ cambridgeshire	5	'keimbridʒʃә	n. 剑桥郡
 cambs	8		abbr. Cambridgeshire
 cambyses	10	kæm'baisi:z	冈比西斯(公元前?～公元前522), 古波斯帝国国王(前529～前522), 称冈比西斯二世, 为居鲁士大帝之子
 camcorder	6	kæm'kɔ:dә	n. 摄录像机；便携式摄像机
-camcorders	10	ˈkæmkɔ:dəz	n. (VCR)摄像机( camcorder的复数形式 )
+camcorders	6	ˈkæmkɔ:dəz	n. (VCR)摄像机( camcorder的复数形式 )
 camden	6	'kæmdәn	n. 卡姆登（姓）
-came	10	keim	come的过去式
+came	1	keim	come的过去式	vi. 过来, 来, 到达, 出现, 开始	interj. 喂
 cameist	10	'kæmiist	宝石雕刻者, 宝石浮雕的收藏家或鉴赏家
 camel	4	'kæml	n. 骆驼, 打捞浮筒
 camel hair	4	ˈkæməl hɛə	骆驼毛
@@ -928,16 +928,16 @@ camelhair	10	'kæməlhεə	n. ＝camel's hair	adj. ＝camel's-hair
 camelid	10	'kæməlid	n. 【脊椎动物】骆驼科 (Camelidae) 动物(如骆驼、羊驼、南美羊驼和南美野生羊驼等)
 camelina	10	kæmə'li:nə	n. 卡默利纳粗绒呢
 camellia	7	kә'mi:ljә	n. 山茶花, 山茶(树)
-camellias	10	kəˈmi:ljəz	n. 山茶, 山茶花, 山茶属植物( camellia的复数形式 )
+camellias	7	kəˈmi:ljəz	n. 山茶, 山茶花, 山茶属植物( camellia的复数形式 )
 camellin	10	kә'milin	山茶糖苷
 camelopard	10	'kæmilәpɑ:d	n. 鹿豹(星)座
 camelot	8	'kæmilɒt	n. 卡米洛特(传说中英国亚瑟王宫殿所在之地)
 camelry	10	'kæmәlri	n. 骆驼骑兵
-camels	10	'kæməlz	n. [造船]（打捞用的）浮筒( camel的复数形式 ); 骆驼; 工作作风官僚; [航海学]码头边的木靠把
+camels	4	'kæməlz	n. [造船]（打捞用的）浮筒( camel的复数形式 ); 骆驼; 工作作风官僚; [航海学]码头边的木靠把
 camembert	9	'kæmәmbeә(r)	n. 法国 Camembert 村所产的软质乳酪
 camenthol	10	kә'menθɔl	樟脑
 cameo	6	'kæmiәu	n. 刻有浮雕的宝石或贝壳
-cameos	10	ˈkæmi:ˌəʊz	n. 浮雕宝石( cameo的名词复数 )
+cameos	6	ˈkæmi:ˌəʊz	n. 浮雕宝石( cameo的名词复数 )
 camera	1	'kæmәrә	n. 照相机, 摄影机, 密谈室, 暗箱	[计] 摄影
 camera angle	3	ˈkæmərə ˈæŋɡl	照相镜头视角，摄像机物镜视角
 camera operator	3	ˈkæmərə ˈɔpəreitə	摄像师, 摄影师
@@ -951,7 +951,7 @@ cameral	10	'kæmәrәl	a. 有关立法或司法机构之一院的
 cameralistic	10	,kæmәrә'listik	a. 财政的, 财政或经济的
 cameralistics	10	.kæmәrә'listiks	n. 财政学
 cameraman	5	'kæmәrәmæn	n. 照相师, 摄影师
-cameramen	10	'kæmən	n. 摄影师, 摄影者；摄影记者（cameraman的复数）
+cameramen	5	'kæmən	n. 摄影师, 摄影者；摄影记者（cameraman的复数）
 cameraperson	10	'kæmərə,pə:sən	n. (尤指电影或电视)摄影师
 cameraphone	10	'kæmerəfəʊn	n. 照相手机，拍照手机
 camerated	10	'kæmәreitid	隔成小室的, 有隔板的
@@ -991,9 +991,9 @@ camorra	10	kə'mɔ:rə	n. （克莫拉式的）秘密组织；克莫拉（1820�
 camorrist	10	-ist	n. 秘密结社党员
 camorrista	10	,kɑ:mɔ:'ri:stә	n. (克莫拉式的)秘密组织的成员
 camouflage	6	'kæmuflɑ:ʒ	vt. 伪装, 掩饰	n. 伪装, 伪装物, 幌子
-camouflaged	8	ˈkæməˌflɑ:ʒd	v. 隐蔽( camouflage的过去式和过去分词 ); 掩盖; 伪装, 掩饰
-camouflages	10	'kæməflɑ:ʒɪz	v. 隐蔽( camouflage的第三人称单数 ); 掩盖; 伪装, 掩饰
-camouflaging	10	ˈkæməˌflɑ:ʒɪŋ	v. 隐蔽( camouflage的现在分词 ); 掩盖; 伪装, 掩饰
+camouflaged	6	ˈkæməˌflɑ:ʒd	v. 隐蔽( camouflage的过去式和过去分词 ); 掩盖; 伪装, 掩饰
+camouflages	6	'kæməflɑ:ʒɪz	v. 隐蔽( camouflage的第三人称单数 ); 掩盖; 伪装, 掩饰
+camouflaging	6	ˈkæməˌflɑ:ʒɪŋ	v. 隐蔽( camouflage的现在分词 ); 掩盖; 伪装, 掩饰
 camouflet	10	,kæmu'flei	地下爆炸
 camoufleur	10	'kæmәflә:	n. 伪装专家
 camp	2	kæmp	n. 露营, 帐篷	vi. 露营, 扎营	vt. 使扎营
@@ -1011,11 +1011,11 @@ campagus	10	'kæmpә^әs	n. 主教鞋, 罗马鞋
 campaign	1	kæm'pein	n. 战役, 运动, 竞选运动	vi. 参加运动, 作战
 campaign for	1		竞选…
 campaign hat	3		（以前美国陆军及海军陆战队戴的）宽边毡帽
-campaigned	10	kæm'peɪn	vi. 作战；参加竞选；参加活动	n. 运动；活动；战役
+campaigned	1	kæm'peɪn	vi. 作战；参加竞选；参加活动	n. 运动；活动；战役
 campaigner	4	kæm'peinә	n. 从军者, 老兵, 竞选者
-campaigners	10	kæmˈpeinəz	n. 从军者, 出征者, 竞选者( campaigner的复数形式 )
-campaigning	6	kæm'peɪn	vi. 作战；参加竞选；参加活动	n. 运动；活动；战役
-campaigns	10	kæmˈpeinz	n. 运动( campaign的名词复数 ); 竞选运动; 战役; 季节性竞赛
+campaigners	4	kæmˈpeinəz	n. 从军者, 出征者, 竞选者( campaigner的复数形式 )
+campaigning	1	kæm'peɪn	vi. 作战；参加竞选；参加活动	n. 运动；活动；战役
+campaigns	1	kæmˈpeinz	n. 运动( campaign的名词复数 ); 竞选运动; 战役; 季节性竞赛
 campana	10	'kæmpənə	n. 排钟
 campanero	10	kæmpeɪ'nɪərəʊ	n. 钟鸟
 campaniform	10	kæm'pænifɔ:m	a. 钟形的
@@ -1031,19 +1031,19 @@ campari	9	kæm'pɑ:ri	n. 堪培利开胃酒
 campbell	4	'kæmbl	n. 坎贝尔（姓氏）
 campcraft	10	'kæmpkrɑ:ft	n. 露营术
 campden	9		n. (Campden)人名；(英)坎普登
-camped	7		a. 露宿的
-camper	5	'kæmpә	n. 露营者
-campers	10	ˈkæmpəz	n. 露营者, 野营者( camper的复数形式 ); （装有露营设备的）露营车
+camped	2		a. 露宿的
+camper	2	'kæmpә	n. 露营者
+campers	2	ˈkæmpəz	n. 露营者, 野营者( camper的复数形式 ); （装有露营设备的）露营车
 campership	10	'kæmpәʃip	n. (资助青年参加夏令营的)野营补助金
 campese	8		n. (Campese)人名；(意)坎佩塞
 campesino	7	.kæmpә'si:nәu	n. 农夫, 农场工作人员
-campesinos	10	ˌkɑ:mpɪˈsi:nəʊz	n. <西>农夫( campesino的名词复数 )
+campesinos	7	ˌkɑ:mpɪˈsi:nəʊz	n. <西>农夫( campesino的名词复数 )
 campesterol	10	kæm'pestirәl	菜油甾醇, 菜油固醇
 campestral	10	kæm'pestrәl	a. 田野的, 农村的
 campestrian	10	kæm'pestriːən	a. =campestral
 campestris	10	kæm'pestris	野生的, 平原的
 campfire	6	'kæmpfaiә	n. 营火, 营火会
-campfires	10	ˈkæmpfaiəz	n. 营火, 篝火( campfire的复数形式 )
+campfires	6	ˈkæmpfaiəz	n. 营火, 篝火( campfire的复数形式 )
 campground	6	'kæmpɡrәund	n. 露营场所；野营地
 campgrounds	10	ˈkæmpɡraundz	n. 野营地, 露营场所( campground的复数形式 )
 camphanol	10	'kæm,finәl	莰烷醇
@@ -1059,11 +1059,11 @@ camphoraceous	10	,kæmfә'reiʃәs	a. 樟脑特有的
 camphorate	10	'kæmfәreit	v. 加入樟脑, 使和樟脑化合
 camphoric	10	kæm'fɒrik	a. 搀有樟脑的
 camphyl	10	'kæmfil	莰基
-camping	5	'kæmpiŋ	n. 野营, 露营
-camping ground	5	ˈkæmpiŋ ɡraund	营地
-camping trip	5		野营旅行
+camping	2	'kæmpiŋ	n. 野营, 露营
+camping ground	2	ˈkæmpiŋ ɡraund	营地
+camping trip	2		野营旅行
 campion	8	'kæmpiәn	n. 剪秋罗属植物
-campions	10	'kæmpɪən	n. 剪秋罗属植物	n. (Campion)人名；(英)坎皮恩；(法)康皮翁；(西)坎皮翁
+campions	8	'kæmpɪən	n. 剪秋罗属植物	n. (Campion)人名；(英)坎皮恩；(法)康皮翁；(西)坎皮翁
 campo	8	'kæmpәu	n. 南美草原
 campong	10	kæm'pɔŋ	n. 部落
 camporee	10	.kæmpә'ri:	n. 童子军野营会
@@ -1074,7 +1074,7 @@ campshedding	10	'kæmp,ʃediŋ	n. 以木铺成的(河川)护堤
 campshot	10	'kæmpʃɔt	n. 以木铺成的(河川)护堤
 campsie	9		恳思（悉尼的一个区）
 campsite	6	kæmp'sait	n. 营地
-campsites	10	kæmpˈsaits	n. 野营地, 露营预定地( campsite的复数形式 )
+campsites	6	kæmpˈsaits	n. 野营地, 露营预定地( campsite的复数形式 )
 campstool	10	'kæmpstu:l	n. 轻便折凳
 camptocormia	10	,kæmptә'kɔ:miә	躯干前曲症, 驼背
 camptodrome	10	'kæmptәdrәum	弓曲的
@@ -1089,7 +1089,7 @@ campylodromous	10	kæmpi'lɔdrәumәs	弧状(指脉)
 camra	7	'kæmrə	abbr. 争取散装啤酒运动（Campaign for Real Ale）
 camsellite	10	'kæmsilait	硼镁石
 camshaft	8	'kæmʃæft	n. 凸轮轴
-camshafts	10	'kæmʃɑ:fts	n. 凸轮轴( camshaft的复数形式 )
+camshafts	8	'kæmʃɑ:fts	n. 凸轮轴( camshaft的复数形式 )	n. 凸轮轴
 camsilate	10	'kæmsileit	樟脑磺酸盐
 camstone	10	'kæmstәun	n. 坚白石灰岩,漂白泥
 camsylate	10	'kæmsileit	[有化]右旋樟脑磺酸
@@ -1141,18 +1141,18 @@ canalisation	10	,kænәlai'zeiʃən;-li'z-	n. 开凿运河, 运河网, [医]造�
 canalise	10	'kænәlaiz	vt. 开掘运河, 开掘渠道, (喻)把...引向某一途径
 canalization	10	.kænәlai'zeiʃәn	n. 开运河, 运河网	[医] 穿通, 造管术, 成管
 canalize	9	'kænәlaiz	vt. 开掘运河, 开掘渠道, (喻)把...引向某一途径
-canalled	10	'kənælled	a. 开成运河的
+canalled	3	'kənælled	a. 开成运河的
 canaller	10	kә'nælә(r)	n. 运河船
-canals	10	kəˈnælz	n. 运河( canal的名词复数 ); 管道; 气管; 食道
+canals	3	kəˈnælz	n. 运河( canal的名词复数 ); 管道; 气管; 食道
 canalside	9	kə'nælsaɪd	a. 在运河边上的
 cananga	10	'kænæn^ә	卡南加油
 canape	8	kænә'pei	n. 夹鱼子或小鱼的烤面包
-canapes	10	kænəˈpeiz	n. 夹鱼子或小鱼的烤面包( canape的复数形式 )
+canapes	8	kænəˈpeiz	n. 夹鱼子或小鱼的烤面包( canape的复数形式 )
 canapina	10	'kænәpinә	卡那匹纳纤维
 canapone	10	'kænәpәun	低级雌株大麻
 canard	8	kæ'nɑ:d	n. 谣言, 误传
-canards	10	kæ'nɑ:dz	n. 谣传, 谎言( canard的复数形式 )
-canaries	10	kә'neәris	n. 特高频噪声；金丝雀（canary的复数）
+canards	8	kæ'nɑ:dz	n. 谣传, 谎言( canard的复数形式 )	n. 谣言, 误传
+canaries	6	kә'neәris	n. 特高频噪声；金丝雀（canary的复数）	n. 金丝雀, 淡黄色
 canarius	10	kә'neәriәs	黄雀菌素
 canary	6	kә'nєәri	n. 金丝雀, 淡黄色
 canarybird	10	kәˊnєәribәːd	n. 金丝雀
@@ -1174,12 +1174,12 @@ cancelation	10	,kænsә'ieiʃən	n. <美>=cancellation
 canceled	7	ˈkænsəld	v. 取消( cancel的过去式和过去分词 ); 废除; 注销; 删去
 cancellate	10	'kænsәleit	a. 格子状的, 网眼状的
 cancellation	5	kænsә'leiʃәn	n. 取消, 作废, 注销戳	[经] 注销, 取消, 保险单的注销
-cancellations	10	,kænsə'leɪʃ(ə)n	n. 取消；删除
-cancelled	8	'kænsəld	a. 被取消的	v. 取消( cancel的过去式和过去分词 ); 废除; 注销; 删去
+cancellations	5	,kænsə'leɪʃ(ə)n	n. 取消；删除
+cancelled	3	'kænsəld	a. 被取消的	v. 取消( cancel的过去式和过去分词 ); 废除; 注销; 删去
 cancelllation	10	kænsәˊleiʃәn	n. 取消
 cancellous	10	'kænsilәs	a. 网眼状的, 网状骨质的, 海绵状的, 多孔的	[医] 网状骨质的
 cancellus	10	kæn'selәs	(pl. -li)[解]网状骨质
-cancels	10	ˈkænsəlz	v. 取消( cancel的第三人称单数 ); 废除; 注销; 删去
+cancels	3	ˈkænsəlz	v. 取消( cancel的第三人称单数 ); 废除; 注销; 删去
 cancer	2	'kænsә	n. 癌, 恶性肿瘤	[医] 癌
 cancer cell	2	ˈkænsə sel	癌细胞
 cancer stick	2		癌棒
@@ -1194,7 +1194,7 @@ cancerogenic	10	,kænsәrә'dʒenik	a. 产生癌的	[医] 致癌的
 cancerology	10	kænsә'rɔlәdʒi	n. 癌学	[医] 癌学
 cancerophobia	10	,kænsәrә'fәubiә	n. 恐癌症
 cancerous	7	'kænsәrәs	a. 癌的, 似癌的, 生癌的	[医] 癌性的
-cancers	10	'kænsəz	n. 癌( cancer的复数形式 ); 迅速蔓延的恶劣的或危险的事物
+cancers	2	'kænsəz	n. 癌( cancer的复数形式 ); 迅速蔓延的恶劣的或危险的事物
 canch	10	kæntʃ	斜壁沟
 cancha	10	'kɑ:ntʃɑ:	n. 牲口圈,手球场,斗鸡场
 canchalagua	10	,kæntʃә'lɑ:^wә	药用百金花
@@ -1209,7 +1209,7 @@ candace	10	'kændis,'kændәsi:,kæn'deisi	n. 坎迪斯（男名）
 candareen	10	,kændә'ri:n	分(中国重量单位)
 candela	10	kæn'di:lә	n. 烛光；发光强度单位
 candelabra	7	.kændi'lɑ:brә	pl. 枝状大烛台
-candelabras	10	,kændə'lɑbrə	n. 枝状大烛台（candelabrum的复数）
+candelabras	7	,kændə'lɑbrə	n. 枝状大烛台（candelabrum的复数）	pl. 枝状大烛台
 candelabrum	9	.kændi'lɑ:brәm	n. 枝状大烛台
 candent	10	'kændәnt	a. 白热的, 灼热的
 candescence	10	kæn'desns	n. 白炽
@@ -1219,10 +1219,10 @@ candice	9	'kændis	n. 坎蒂丝（女子名）
 candicidin	10	,kændi'saidin	杀假丝菌素, 杀念珠菌素, 白地霉抗菌素
 candid	5	'kændid	a. 坦白的, 率直的, 公正的
 candida	8	'kændidә	[医] 念珠菌属
-candidacies	10	'kændɪdəsɪ	n. 候选资格；候选状态
+candidacies	5	'kændɪdəsɪ	n. 候选资格；候选状态
 candidacy	5	'kændidәsi	n. 候选人的地位, 候选资格	[法] 候选人的身份, 资格
 candidate	1	'kændideit	n. 候选人, 投考者	[法] 候选, 候补者
-candidates	10	'kændɪdeɪts	n. 报考者( candidate的复数形式 ); 申请求职者; 攻读学位者; 最后命运或结局如何已显然可见者
+candidates	1	'kændɪdeɪts	n. 报考者( candidate的复数形式 ); 申请求职者; 攻读学位者; 最后命运或结局如何已显然可见者
 candidateship	10	'kændɪdətʃɪp	候选（人）资格[身份]
 candidating	10	'kændɪdeɪt; -dət	n. 候选人, 候补者；应试者
 candidature	8	'kændidәtʃә	n. 候选人的地位, 候选人资格	[法] 候选资格
@@ -1232,7 +1232,7 @@ candidly	7	'kændidli	adv. 率直地, 坦白地
 candidness	10	'kændɪdnɪz	n. 耿直, 自然, 公正
 candidosis	10	kæn'dɪdəʊsɪs	念珠菌病
 candidous	10	'kændidәs	纯白色的, 有光泽的
-candied	7	'kændid	a. 糖制的, 甜蜜的
+candied	3	'kændid	a. 糖制的, 甜蜜的
 candimycin	10	kændi'maisin	假丝霉素
 candle	3	'kændl	n. 蜡烛	vt. 对着光检查
 candle flame	3		蜡烛火焰
@@ -1249,13 +1249,13 @@ candlepin	10	'kændlpin	n. 烛形小柱
 candlepins	10	'kændlpɪn	n. 保龄球棒；木瓶（用于保龄球游戏中）
 candlepower	10	'kændl.pauә	n. 烛光(光强度单位)	[电] 烛光
 candler	10	'kændlә	n. 烛台
-candles	8		n. 蜡烛, 烛台（candle复数形式）
+candles	3		n. 蜡烛, 烛台（candle复数形式）
 candlesnuffer	10	'kændl,snʌfə	n. [常用复数]熄烛器[亦称作 snuffer,参较 extinguisher]；(戏院等的)掌烛侍者
 candlestick	7	'kændlstik	n. 蜡杆, 蜡烛架
-candlesticks	10	ˈkændlˌstɪks	n. 烛台( candlestick的复数形式 )
+candlesticks	7	ˈkændlˌstɪks	n. 烛台( candlestick的复数形式 )
 candlewick	10	'kædlwik	n. 烛芯
 candlewood	10	'kændlwjd	n. 作火炬用的烛材, 蜡烛木
-candling	10	'kændlɪŋ	验蛋
+candling	3	'kændlɪŋ	验蛋
 candock	10	'kændək	n. 睡莲
 candor	6	'kændә	n. 坦白, 直率
 candour	7	'kændә	n. 坦率, 正直, 公正, 爽直, 白色, 光明
@@ -1269,7 +1269,7 @@ candy store	3	ˈkændi stɔ:	<美>糖果店
 candy strip	3		条纹图案
 candy-striped	10	ˈkændi straɪpt	a. 白底有条子花纹的
 candyfloss	9	ˈkændiflɒs	n. 棉花糖
-candying	10	'kændɪ	vt. 用糖煮；使结晶为砂糖；美化	vi. 糖煮；成为结晶	n. 糖果（等于sweets）；冰糖（等于sugar candy, rock candy）；毒品	a. 新潮的（服饰）；甜言蜜语的
+candying	3	'kændɪ	vt. 用糖煮；使结晶为砂糖；美化	vi. 糖煮；成为结晶	n. 糖果（等于sweets）；冰糖（等于sugar candy, rock candy）；毒品	a. 新潮的（服饰）；甜言蜜语的
 candys	10	'kændis	宽袖长袍
 candytuft	10	'kænditʌft	n. 伞形屈曲花
 cane	4	kein	n. 手杖, 细长的茎, 藤条	vt. 以杖击, 以藤编制
@@ -1277,14 +1277,14 @@ cane chair	4		藤椅
 cane rat	4	kein ræt	蔗鼠
 canebrake	9	'keinbreik	n. 藤丛, 甘蔗丛
 canebreak	10	'keinbreik	(=canebrake)藤丛, 竹丛
-caned	9		vt. 用苔杖打（cane的过去式与过去分词形式）
+caned	4		vt. 用苔杖打（cane的过去式与过去分词形式）
 canella	10	kә'nelә	n. 白桂皮
 canellaceous	10	kә'nelәsiәs	肉桂形的, 肉桂味的
 canephoros	10	kei'ni:fәrәs, kә'nef-	古希腊头顶(盛有祭物)篮子的少女
 canephorus	10	kә'nefәrәs	n. 古希腊之顶篮少女(特指祭神时头顶有圣物之篮的少女), [建]顶篮少女雕像(有时用作柱头)
 canepin	10	'kænәpin	精致皮革
 caner	10	'keinә	n. 藤椅编制工
-canes	10	keinz	n. （某些植物, 如竹或甘蔗的）茎( cane的名词复数 ); （用于制作家具等的）竹竿; 竹杖
+canes	4	keinz	n. （某些植物, 如竹或甘蔗的）茎( cane的名词复数 ); （用于制作家具等的）竹竿; 竹杖
 canescence	10	kә'nesəns	n. 灰白色,灰白绒毛
 canescent	10	kә'nesәnt	a. 变灰白的	[医] 带灰色的
 canescin	10	'keinsin	灰白菌素
@@ -1300,16 +1300,16 @@ canicular	10	kә'nikjulә	n. 天狼星的, (每年七八月)酷暑期的
 canicule	10	kənɪk'ju:l	n. 七八月期的酷暑
 canid	9	'kænid	n. [动]犬科动物(包括家犬、狼、狐等)
 canine	6	'keinain	n. 犬齿, 犬	a. 犬的, 似犬的, 犬科的
-canines	10	'kænaɪnz	n. 犬齿( canine的复数形式 ); 犬牙; 犬科动物
-caning	8	'keiniŋ	n. 鞭打	[法] 鞭打
+canines	6	'kænaɪnz	n. 犬齿( canine的复数形式 ); 犬牙; 犬科动物
+caning	4	'keiniŋ	n. 鞭打	[法] 鞭打
 canister	6	'kænistә	n. 罐, 筒, 霰弹	[机] 罐, 滤毒罐
-canisters	10	ˈkænistəz	n. （通常为金属的）小罐（装茶叶、咖啡等）( canister的复数形式 ); 霰弹筒
+canisters	6	ˈkænistəz	n. （通常为金属的）小罐（装茶叶、咖啡等）( canister的复数形式 ); 霰弹筒
 canite	10	'kænait	钾盐镁矾
 canker	8	'kæŋkә	n. 溃疡, 腐蚀因素	vi. 患溃疡, 腐蚀, 溃烂	vt. 使患溃疡, 使腐蚀
-cankered	10	'kæŋkәd	a. 害溃疡的, 恶性的, 恶毒的
-cankering	10	ˈkæŋkərɪŋ	v. 使溃疡( canker的现在分词 ); 受到腐蚀, 生黑腐病, 溃烂
+cankered	8	'kæŋkәd	a. 害溃疡的, 恶性的, 恶毒的
+cankering	8	ˈkæŋkərɪŋ	v. 使溃疡( canker的现在分词 ); 受到腐蚀, 生黑腐病, 溃烂
 cankerous	10	'kæŋkәrәs	a. 溃疡的, 使害溃疡的, 腐蚀的
-cankers	10	ˈkæŋkəz	n. （植物的）溃疡( canker的名词复数 ); （动物）耳溃疡; 腐败的影响; 腐蚀因素
+cankers	8	ˈkæŋkəz	n. （植物的）溃疡( canker的名词复数 ); （动物）耳溃疡; 腐败的影响; 腐蚀因素
 cankerworm	10	'kænŋkәwә:m	n. 尺蠖
 cankery	10	'kæŋkərɪ	a. 受到尺蠖之害的
 cann	8		n. (Cann)人名；(英、法)卡恩
@@ -1327,7 +1327,7 @@ cannelloni	9	,kæni'lәuni	n. （意大利的）烤碎肉卷子
 cannelon	10	'kænilɔn	锥形奶油面卷
 cannelure	10	'kænәljuә	n. 物体表面之细槽
 canner	10	'kænә	n. 罐头装制商
-canneries	10	ˈkænəri:z	n. 罐头食品厂( cannery的复数形式 )
+canneries	7	ˈkænəri:z	n. 罐头食品厂( cannery的复数形式 )	n. 罐头厂	[机] 罐头工厂
 cannery	7	'kænәri	n. 罐头厂	[机] 罐头工厂
 cannes	6	kæn	n. 戛纳
 cannette	10	'kænit	阔幅经棱细布, 单股绢丝
@@ -1336,12 +1336,12 @@ cannibalise	9	'kænibәlaiz	v. <主英>=cannibalize
 cannibalism	7	'kænibәlizm	n. 嗜食同类, 食人, 嗜血成性
 cannibalistic	8	,kænibә'listik	a. 食人肉的, 同类相食的
 cannibalize	7	'kænibәlaiz	vt. 同类相食, 拆用...的配件, 调拨...的人员	vi. 同类相食, 拆用配件, 调拨人员
-cannibalized	10	ˈkænibəlaizd	v. 吃同类的肉( cannibalize的过去式和过去分词 ); 拆用…的配件; 调拨…的人员吃人肉; 拆用配件
-cannibalizes	10	ˈkænibəlaiziz	v. 吃同类的肉( cannibalize的第三人称单数 ); 拆用…的配件; 调拨…的人员吃人肉; 拆用配件
-cannibalizing	10	ˈkænibəlaizɪŋ	v. 吃同类的肉( cannibalize的现在分词 ); 拆用…的配件; 调拨…的人员吃人肉; 拆用配件
-cannibals	10	ˈkænəbəlz	n. 食人肉者（ cannibal的复数形式 ）
+cannibalized	7	ˈkænibəlaizd	v. 吃同类的肉( cannibalize的过去式和过去分词 ); 拆用…的配件; 调拨…的人员吃人肉; 拆用配件
+cannibalizes	7	ˈkænibəlaiziz	v. 吃同类的肉( cannibalize的第三人称单数 ); 拆用…的配件; 调拨…的人员吃人肉; 拆用配件
+cannibalizing	7	ˈkænibəlaizɪŋ	v. 吃同类的肉( cannibalize的现在分词 ); 拆用…的配件; 调拨…的人员吃人肉; 拆用配件
+cannibals	7	ˈkænəbəlz	n. 食人肉者（ cannibal的复数形式 ）	n. 食人者, 吃同类的动物	a. 食同类的, 吃人肉的
 cannibis	10	'kænibis	印度大麻脂
-cannier	10	ˈkæni:ə	a. 精明的, 狡猾的( canny的比较级 )
+cannier	7	ˈkæni:ə	a. 精明的, 狡猾的( canny的比较级 )	a. 精明的, 谨慎的, 节约的
 cannikin	10	'kænikin	n. 小罐, 小杯
 cannily	9	'kænili	adv. 精明地, 机灵地, 节约地
 canniness	10	'kæninis	n. 精明, 谨慎, 机警
@@ -1363,7 +1363,7 @@ cannonballing	10	ˈkænənbɔ:lɪŋ	v. 炮弹( cannonball的现在分词 )
 cannoneer	10	.kænә'niә	n. 炮手
 cannonproof	10	'kænәnpru:f	a. 防弹的
 cannonry	10	'kænәnri	n. 炮击, 大炮
-cannons	10	ˈkænənz	n. 加农炮, 大炮, 火炮( cannon的名词复数 )
+cannons	5	ˈkænənz	n. 加农炮, 大炮, 火炮( cannon的名词复数 )
 cannot	5	'kænɒt	aux. 无法, 不能
 cannula	8	'kænjulә	n. 套管	[医] 套管, 插管
 cannulae	@cannula
@@ -1373,11 +1373,11 @@ cannulated	10	'kænjʊleɪt	a. 筒状的（等于cannular）	vt. 插管
 cannulation	9	-'leiʃәn	[医] 套管插入术
 canny	7	'kæni	a. 精明的, 谨慎的, 节约的
 canoe	4	kә'nu:	n. 独木舟, 轻舟	vi. 乘独木舟	vt. 用独木舟运
-canoeing	7	kә'nu:iŋ	n. 划独木舟, 玩独木舟
+canoeing	4	kә'nu:iŋ	n. 划独木舟, 玩独木舟
 canoeist	8	kә'nu:ist	n. 划独木舟的人
 canoeman	10	kə'nəʊemən	划艇[皮艇]运动员
 canoer	10	kə'nuː	n. 独木舟；开敞式小艇；[美国俚语] 女性阴部	vi. 划独木舟；乘独木舟：；调情	vt. 用独木舟运载：
-canoes	10	kəˈnu:z	n. 小而轻的舟, 独木舟( canoe的名词复数 )
+canoes	4	kəˈnu:z	n. 小而轻的舟, 独木舟( canoe的名词复数 )
 canola	7	kə'nəʊlə	n. 加拿大油菜
 canon	5	'kænәn	n. 教会法规, 圣典, 准则, 标准, 教士	[医] 规范, [加农]炮
 canoness	10	'kænәnis	n. 过修道生活的女子
@@ -1388,27 +1388,27 @@ canonicate	10	kә'nɔnikeit	n. 牧师或僧侣之职位
 canonicity	10	.kænә'nisiti	n. 符合教规, 合正典, 正宗
 canonisation	9	ˌkænənaɪ'zeɪʃn	n. 正式宣布为圣徒
 canonise	9	'kænәnaiz	vt.<主英>= canonize
-canonised	10	'kænənaiz	vt. （英）封为圣徒（等于canonize）
+canonised	9	'kænənaiz	vt. （英）封为圣徒（等于canonize）
 canonist	9	'kænәnist	n. 圣典学者, 宗规专家	[法] 教会法学派, 寺院法学派, 宗教法律学者
 canonistic	10	kænə'nɪstɪk	a. 宗教法学者的, 精通圣经的
 canonistical	10	ˊkænәnistikәl	a. 宗教法学者的
 canonization	8	.kænәnai'zeiʃәn	n. 追封为圣者, 视...为典范
 canonize	7	'kænәnaiz	vt. 封...死者为圣徒, 使加入圣徒之列, 褒扬
-canonized	9	ˈkænəˌnaɪzd	v. 正式宣布（某人）为圣徒( canonize的过去式和过去分词 )
-canonizes	10	ˈkænəˌnaɪziz	n. 正式宣布为圣徒( canonize的名词复数 )	v. 正式宣布（某人）为圣徒( canonize的第三人称单数 )
-canonizing	10	ˈkænəˌnaɪzɪŋ	v. 正式宣布（某人）为圣徒( canonize的现在分词 )
+canonized	7	ˈkænəˌnaɪzd	v. 正式宣布（某人）为圣徒( canonize的过去式和过去分词 )
+canonizes	7	ˈkænəˌnaɪziz	n. 正式宣布为圣徒( canonize的名词复数 )	v. 正式宣布（某人）为圣徒( canonize的第三人称单数 )
+canonizing	7	ˈkænəˌnaɪzɪŋ	v. 正式宣布（某人）为圣徒( canonize的现在分词 )
 canonry	10	'kænәnri	n. 牧师会会员, 教士职位
-canons	10	'kænənz	n. （某作家的）真作( canon的复数形式 ); 真经; （在大教堂任职的）教士; 总的规则
+canons	5	'kænənz	n. （某作家的）真作( canon的复数形式 ); 真经; （在大教堂任职的）教士; 总的规则
 canonship	10	'kænənʃɪp	n. 牧师或僧侣的职位
 canoodle	9	kә'nu:dl	vi. 搂颈亲热, 爱抚	vt. 爱抚而说服
-canoodled	10	kəˈnu:dld	v. 爱抚( canoodle的过去式和过去分词 ); 抚爱; 吻; 搂颈亲热
-canoodles	10	kəˈnu:dlz	v. 爱抚( canoodle的第三人称单数 ); 抚爱; 吻; 搂颈亲热
-canoodling	10	kəˈnu:dlɪŋ	v. 爱抚( canoodle的现在分词 ); 抚爱; 吻; 搂颈亲热
-canopied	8	'kænәpid	a. 遮有天篷的
-canopies	10	ˈkænəpi:z	n. （宝座或床等上面的）华盖( canopy的名词复数 ); （飞行器上的）座舱罩; 任何悬于上空的覆盖物; 森林中天棚似的树
+canoodled	9	kəˈnu:dld	v. 爱抚( canoodle的过去式和过去分词 ); 抚爱; 吻; 搂颈亲热
+canoodles	9	kəˈnu:dlz	v. 爱抚( canoodle的第三人称单数 ); 抚爱; 吻; 搂颈亲热
+canoodling	9	kəˈnu:dlɪŋ	v. 爱抚( canoodle的现在分词 ); 抚爱; 吻; 搂颈亲热
+canopied	5	'kænәpid	a. 遮有天篷的
+canopies	5	ˈkænəpi:z	n. （宝座或床等上面的）华盖( canopy的名词复数 ); （飞行器上的）座舱罩; 任何悬于上空的覆盖物; 森林中天棚似的树
 canopy	5	'kænәpi	n. 天篷, 遮篷, 苍穹	vt. 用天蓬遮盖
 canorous	10	kә'nɒ:rәs	a. 音乐般的, 音调优美的
-cans	10	kænz	n. 易拉罐；金属罐, 罐（can的复数）；耳机；头戴受话器
+cans	1	kænz	n. 易拉罐；金属罐, 罐（can的复数）；耳机；头戴受话器
 canst	9	kænst	<废>为can的第二人称单数现在式
 cant	8	kænt	n. 伪善之言, 黑话, 斜面, 角落	vi. 讲黑话, 倾斜
 cantabank	10	'kæntәbæŋk	n. 漫步的歌唱者
@@ -1425,19 +1425,19 @@ cantankerous	7	kæn'tæŋkәrәs	a. 专爱唱反调的, 爱吵架的
 cantankerously	10	kæn'tæŋkərəsli	adv. 不怀好意地；脾气不好地
 cantar	10	kæn'tɑ:(r)	n. 坎塔尔(穆斯林国家的重量单位)
 cantata	8	kæn'tɑ:tә	n. 康塔塔, 大合唱
-cantatas	10	kənˈtɑ:təz	n. 大合唱( cantata的复数形式 ); 清唱剧
+cantatas	8	kənˈtɑ:təz	n. 大合唱( cantata的复数形式 ); 清唱剧
 cantatrice	10	'kæntәtri:s, ,kænta'tri:tʃe	n. 职业女歌手
 cantaxanthin	10	,kæntæ^'zænθin	鸡油菌素
 cantaxin	10	kæn'tæksin	康塔克辛(成药, 合成的维生素C)
-canted	9		a. 有角的, 倾斜的
+canted	8		a. 有角的, 倾斜的
 canteen	5	kæn'ti:n	n. 水壶, 军中俱乐部, 临时流动餐馆, 小卖部
 canteen culture	5	kænˈti:n ˈkʌltʃə	“食堂”文化
-canteens	10	kænˈti:nz	n. 小卖部( canteen的复数形式 ); 食堂; （士兵、旅游者等用的）水壶; （装有一套刀、叉和勺的）餐具盒
+canteens	5	kænˈti:nz	n. 小卖部( canteen的复数形式 ); 食堂; （士兵、旅游者等用的）水壶; （装有一套刀、叉和勺的）餐具盒
 canter	7	'kæntә	n. 慢跑, 流浪汉	vi. 慢跑	vt. 使慢跑
 canterbury	4	'kæntәbәri	n. 坎特伯雷(中世纪时宗教朝圣地)
-cantered	10	ˈkæntəd	v. （使马）慢跑( canter的过去式和过去分词 )
-cantering	10	ˈkæntərɪŋ	v. （使马）慢跑( canter的现在分词 )
-canters	10	ˈkæntəz	v. （使马）慢跑( canter的第三人称单数 )
+cantered	7	ˈkæntəd	v. （使马）慢跑( canter的过去式和过去分词 )
+cantering	7	ˈkæntərɪŋ	v. （使马）慢跑( canter的现在分词 )	n. 慢跑, 流浪汉	vi. 慢跑	vt. 使慢跑
+canters	7	ˈkæntəz	v. （使马）慢跑( canter的第三人称单数 )
 cantharelloid	10	'kænθәrә,lɔid	鸡油菌
 cantharene	10	'kænθәri:n	二氢邻二甲苯
 canthariasis	10	kænθә'riәsis	甲虫病
@@ -1447,20 +1447,20 @@ canthoplasty	10	kænθә'plæsti	眦成形术
 canthorrhaphy	10	,kæn'θɔrәfi	眦缝术
 canthus	10	'kænθәs	n. 眼角, 眦	[医] 眦, 眼角
 canticle	9	'kæntikl	n. 圣歌, 颂歌
-canticles	10	'kæntɪk(ə)l	n. 颂歌；圣歌
+canticles	9	'kæntɪk(ə)l	n. 颂歌；圣歌
 cantiga	10	kæn'ti:gә	<西><葡>n.(13、14世纪西班牙或葡萄牙的)短抒情诗,民歌
 cantil	10	'kæntil	双线纹蝮蛇
 cantilena	10	.kænti'li:nә	n. 坎蒂列那(指旋律优美的抒情曲)
 cantilever	8	'kæntili:vә	n. 悬臂	[化] 悬臂梁
 cantilevered	8	'kæntɪli:vəd	a. 带悬臂的；带支架的
-cantilevers	10	ˈkæntili:vəz	n. 悬臂( cantilever的名词复数 )
+cantilevers	8	ˈkæntili:vəz	n. 悬臂( cantilever的名词复数 )
 cantillate	10	'kæntileit	v. 以单音调诵歌, 吟诵
 cantillated	10	'kæntɪleɪt	vt. 吟诵；以单音调诵歌	vi. 吟诵
 cantillates	10	'kæntɪleɪt	vt. 吟诵；以单音调诵歌	vi. 吟诵
 cantillating	10	'kæntɪleɪt	vt. 吟诵；以单音调诵歌	vi. 吟诵
 cantillation	10	,kæntɪ'leɪʃən	唱经	吟诵
 cantina	8	kæn'ti:nә	n. 小酒店, 酒吧,挂在鞍头的袋子
-canting	10	'kæntiŋ	a. 伪善的
+canting	8	'kæntiŋ	a. 伪善的
 cantle	10	'kæntl	n. 鞍后的弓起部分, 截剩的一片
 cantlet	10	'kæntlit	n. 小部分, 小段
 cantline	10	'kæntlain	绳索外部股间空隙
@@ -1474,8 +1474,8 @@ cantonite	10	'kæntәnit	方铜蓝
 cantonization	10	,kæntәnai'zeiʃən;-ni'z-	n. 划区, 区划化
 cantonize	10	'kæntәnaiz	vt.把…划成区
 cantonment	9	kæn'tu:nmәnt	n. 宿营地
-cantonments	10	kænˈtu:nmənts	n. 宿营地( cantonment的复数形式 ); （临时性的）军营; 兵营; （印度的）兵站
-cantons	10	ˈkæntɔnz	n. 州, 行政区（尤指瑞士的州, 法国的区）( canton的名词复数 )
+cantonments	9	kænˈtu:nmənts	n. 宿营地( cantonment的复数形式 ); （临时性的）军营; 兵营; （印度的）兵站
+cantons	7	ˈkæntɔnz	n. 州, 行政区（尤指瑞士的州, 法国的区）( canton的名词复数 )
 cantoon	10	'kæntu:n	厚斜纹棉布, 蓝色或紫色中国棉平布, 棱面缎背厚棉布
 cantor	8	'kæntɒ:	n. 祈祷文吟诵(或领诵)人, 领唱者
 cantorial	10	kæn'tɒ:riәl	a. 领唱圣歌的, 唱诗班席位北侧的
@@ -1497,16 +1497,16 @@ canvas opera	3		马戏
 canvas size	3		画布大小
 canvasback	9	'kænvәsbæk	n. (产于北美的)帆布潜鸭(因其背羽呈帆布色而得名)
 canvaser	10	'kænvəs	n. (制作帐篷、船帆等的)粗帆布；帆布制品	a. 帆布制的	vt., vi. 用帆布围起；用帆布遮盖
-canvases	10	ˈkænvəsiz	n. 帆布( canvas的名词复数 ); 油画（布）
+canvases	3	ˈkænvəsiz	n. 帆布( canvas的名词复数 ); 油画（布）
 canvass	7	'kænvәs	n. 细查, 讨论, 游说	vt. 彻底检查, 向...拉票或拉生意, 讨论	vi. 游说
-canvassed	10	ˈkænvəst	v. （在政治方面）游说( canvass的过去式和过去分词 ); 调查（如选举前选民的）意见; 为讨论而提出（意见等）; 详细
+canvassed	3	ˈkænvəst	v. （在政治方面）游说( canvass的过去式和过去分词 ); 调查（如选举前选民的）意见; 为讨论而提出（意见等）; 详细
 canvasser	8	'kænvәsә	n. 游说者, 检票员, 兜揽生意的人	[经] 推销员, 兜揽生意的人保险经纪人
-canvasses	10	ˈkænvəsiz	n. 检票员, 游说者, 推销员( canvass的名词复数 )	v. （在政治方面）游说( canvass的第三人称单数 ); 调查（如选举前选民的）意见; 为讨论而提出（意见等）; 详细检查
-canvassing	8	ˈkænvəsɪŋ	v. （在政治方面）游说( canvass的现在分词 ); 调查（如选举前选民的）意见; 为讨论而提出（意见等）; 详细检查
+canvasses	7	ˈkænvəsiz	n. 检票员, 游说者, 推销员( canvass的名词复数 )	v. （在政治方面）游说( canvass的第三人称单数 ); 调查（如选举前选民的）意见; 为讨论而提出（意见等）; 详细检查
+canvassing	3	ˈkænvəsɪŋ	v. （在政治方面）游说( canvass的现在分词 ); 调查（如选举前选民的）意见; 为讨论而提出（意见等）; 详细检查
 cany	10	'keini	a. 藤制的, 藤的
 canyon	4	'kænjәn	n. 峡谷, 海底悬崖
 canyoning	10	ˈkænjənɪŋ	蹦谷运动
-canyons	10	ˈkænjənz	n. 峡谷( canyon的复数形式 )
+canyons	4	ˈkænjənz	n. 峡谷( canyon的复数形式 )	n. 峡谷, 海底悬崖
 canzler	10	'kænzlә	勘兹雷尔铜合金
 canzona	10	kæn'zejnә	n. 合组歌
 canzone	10	kæn'tsәuni	n. 合组歌
@@ -1523,7 +1523,7 @@ cap sleeve	4	kæp sli:v	帽套
 cap the climax	4		达到极点,出乎意料,超过范围
 cap-a-pie	10	kæpә'pi:	adv. 全身地, 完全地
 cap-haitien	10	keip'heiʃən	海地角(海地北部港市)
-capabilities	10	ˌkeɪpəˈbɪlɪti:z	n. 能力( capability的名词复数 ); 可能; 容量; [复数]潜在能力
+capabilities	3	ˌkeɪpəˈbɪlɪti:z	n. 能力( capability的名词复数 ); 可能; 容量; [复数]潜在能力
 capability	3	.keipә'biliti	n. 能力, 性能, 约束力	[化] 能力
 capable	2	'keipәbl	a. 有能力的, 能的, 能干的
 capable of	2	ˈkeipəbl ɔv	有…能力（或技能）的，能…的
@@ -1535,18 +1535,18 @@ capacitate	10	kә'pæsiteit	vt. 使能够, 使适合	[法] 使在法律上合格
 capacitates	10	kə'pæsɪteɪt	vt. 使能够；赋予权力；使具有资格
 capacitating	10	kə'pæsɪteɪt	vt. 使能够；赋予权力；使具有资格
 capacitation	10	kəpæsɪ'teɪʃən	（精子）能育力获得（过程）; 获能
-capacities	10	kəˈpæsitiz	n. 容量( capacity的名词复数 ); 才能; 性能; 生产能力
+capacities	2	kəˈpæsitiz	n. 容量( capacity的名词复数 ); 才能; 性能; 生产能力
 capacitive	8	kә'pæsitiv	[电] 电容的
 capacitivity	10	kә,pæsi'tivәti	n. 电容率	[计] 电容率
 capacitor	6	kә'pæsitә	n. 电容器	[化] 电容器
-capacitors	10	kə'pæsɪtəz	n. 电容器, 电容( capacitor的复数形式 )
+capacitors	6	kə'pæsɪtəz	n. 电容器, 电容( capacitor的复数形式 )
 capacity	2	kә'pæsiti	n. 容量, 能力, 才能, 资格	[计] 容量
 capadyne	10	kә'pædain	电致伸缩继电器
 capapie	10	kə'pæpaɪ	adv. 全身地, 完全地
 caparison	9	kә'pærisәn	n. 马衣, 华丽的衣饰	vt. 覆以马衣, 使穿华丽的服饰
-caparisoned	10	kəˈpærɪsnd	v. 覆以马衣, 使穿华服( caparison的过去式和过去分词 )
-caparisoning	10	kəˈpærisnɪŋ	v. 覆以马衣, 使穿华服( caparison的现在分词 )
-caparisons	10	kəˈpærisnz	n. （装饰）马衣, 华丽衣服( caparison的名词复数 )	v. 覆以马衣, 使穿华服( caparison的第三人称单数 )
+caparisoned	9	kəˈpærɪsnd	v. 覆以马衣, 使穿华服( caparison的过去式和过去分词 )
+caparisoning	9	kəˈpærisnɪŋ	v. 覆以马衣, 使穿华服( caparison的现在分词 )
+caparisons	9	kəˈpærisnz	n. （装饰）马衣, 华丽衣服( caparison的名词复数 )	v. 覆以马衣, 使穿华服( caparison的第三人称单数 )
 capaswitch	10	'kæpә,switʃ	双电致伸缩继电器
 capcom	10	'kæpkɔm	n. 日本游戏公司
 cape	4	keip	n. 岬, 海角, 披肩, 斗蓬
@@ -1568,10 +1568,10 @@ capellini	9	,kæpə'li:ni:	n. 天使细面（意大利面的一种）	n. (Capell
 capellmeister	10	kɜː'pel,maɪstə	n. = Kapellmeister
 caper	6	'keipә	n. 跳跃	vi. 雀跃, 蹦跳
 capercailzie	10	'kæpəkeɪlzi:	n. 北欧产雷鸟的一种
-capered	10	ˈkeɪpəd	v. 跳跃, 雀跃( caper的过去式和过去分词 )
-capering	10	ˈkeɪpərɪŋ	v. 跳跃, 雀跃( caper的现在分词 ); 蹦蹦跳跳
+capered	6	ˈkeɪpəd	v. 跳跃, 雀跃( caper的过去式和过去分词 )
+capering	6	ˈkeɪpərɪŋ	v. 跳跃, 雀跃( caper的现在分词 ); 蹦蹦跳跳
 capernaum	10	kə'pə:niəm	n. 迦百农（古巴勒斯坦一城, 靠加利利海）
-capes	10	keips	n. 碎谷
+capes	4	keips	n. 碎谷
 capeskin	10	'keipskin	n. (产于好望角的)羔羊皮
 capetian	8	kə'pi:ʃən	n. 卡佩王朝; 卡佩王朝的成员
 capework	10	'keipw\\\\:k	n. (斗牛士斗牛时)舞弄斗篷的手法(或技艺)
@@ -1581,7 +1581,7 @@ capias	10	'keipiæs	n. 拘票
 capiat	10	'kæpiәt	腔内异物摘除器
 capillaceous	10	,kæpi'leiʃәs	a. 毛状的, 毛细管的
 capillamentosus	10	,kæpilә'mentәsәs	具丛毛的
-capillaries	10	'kəpɪlərɪz	n. 毛细管, 毛细血管( capillary的复数形式 )
+capillaries	7	'kəpɪlərɪz	n. 毛细管, 毛细血管( capillary的复数形式 )
 capillarity	10	.kæpi'læriti	n. 毛细作用, 毛细现象	[化] 毛细现象
 capillary	7	kæ'pilәri	n. 毛细管	a. 毛状的, 毛细管的
 capillate	10	'kæpileit	具细毛的
@@ -1603,7 +1603,7 @@ capital city	1	ˈkæpitl ˈsiti	都城
 capital commitment	2		资本承担
 capital equipment	2	ˈkæpitl iˈkwipmənt	资本设备，固定设备
 capital gain	2	ˈkæpitl ɡein	n. 资本利益, 资本收益
-capital gains	10		资本收益
+capital gains	2		资本收益
 capital loss	1	ˈkæpitl lɔs	资本损失
 capital offense	3		死刑
 capital punishment	3	ˈkæpitl ˈpʌnɪʃmənt	死刑
@@ -1615,16 +1615,16 @@ capitalism	3	'kæpitәlizәm	n. 资本主义	[经] 资本主义
 capitalist	3	'kæpitәlist	n. 资本家, 资本主义者	a. 资本主义的
 capitalist economy	3	ˈkæpɪtlɪst iˈkɔnəmi	资本主义经济
 capitalistic	8	.kæpitә'listik	a. 资本主义的, 资本家的
-capitalists	10	ˈkæpɪtlɪsts	n. 资本家( capitalist的复数形式 ); 资本主义者; 有钱人; 富翁
+capitalists	3	ˈkæpɪtlɪsts	n. 资本家( capitalist的复数形式 ); 资本主义者; 有钱人; 富翁
 capitalizable	10	'kæpitə'laizəbl	adj. 可作资本的；资本化的；提供资本的
 capitalization	7	.kæpitәlai'zeiʃәn	n. 资本化, 资本总额, 本金化, 大写	[经] (收益的)资本化, 资本总额
 capitalize	5	kә'pitәlaiz	vt. 以大写字母写, 使资本化, 估计...的价值	[经] 资本化, 收益的现值化
 capitalize on	5		利用
-capitalized	8		大写的
-capitalizes	10	ˈkæpɪtlˌaɪziz	n. 用大写字母写或印刷( capitalize的名词复数 ); 将（某事物）转作资本、用作资本或资本化	v. 用大写字母写或印刷( capitalize的第三人称单数 ); 将（某事物）转作资本、用作资本或资本化
-capitalizing	10	ˈkæpɪtlˌaɪzɪŋ	v. 用大写字母写或印刷( capitalize的现在分词 ); 将（某事物）转作资本、用作资本或资本化
+capitalized	5		大写的
+capitalizes	5	ˈkæpɪtlˌaɪziz	n. 用大写字母写或印刷( capitalize的名词复数 ); 将（某事物）转作资本、用作资本或资本化	v. 用大写字母写或印刷( capitalize的第三人称单数 ); 将（某事物）转作资本、用作资本或资本化
+capitalizing	5	ˈkæpɪtlˌaɪzɪŋ	v. 用大写字母写或印刷( capitalize的现在分词 ); 将（某事物）转作资本、用作资本或资本化
 capitally	10	'kæpitәli	adv. 极妙地, 极佳地	[法] 以死刑, 按死刑程序
-capitals	10	'kæpɪtəlz	n. 首都( capital的复数形式 ); 资本; 资源; 大写字母
+capitals	1	'kæpɪtəlz	n. 首都( capital的复数形式 ); 资本; 资源; 大写字母
 capitao	10	kæpi'tɑ:ә	n. (非洲的)工头, (一帮人的)头子(亦作capitow,capito)
 capitate	10	'kæpiteit	a. 头状的	[医] 头状的
 capitated	9	'kæpɪteɪt	a. 【植物学】头状的；头状花序的；【生物学】头状的；有圆头的	n. 【解剖学】头状骨, 腕部的大骨头
@@ -1642,9 +1642,9 @@ capitula	10	kә'pitjjlә	capitulum的复数
 capitular	10	kә'pitjulә	n. 牧师会法规, 牧师会会员	a. 牧师会的
 capitulary	10	kә'pitjulәri	a. 牧师会的	n. 牧师会会员, 法令汇编
 capitulate	7	kә'pitjuleit	vi. (有条件)投降	[法] 投降, 投降
-capitulated	10	kəˈpɪtʃəˌleɪtid	v. 投降( capitulate的过去式和过去分词 )
-capitulates	10	kəˈpɪtʃəˌleɪts	n. 投降( capitulate的名词复数 )	v. 投降( capitulate的第三人称单数 )
-capitulating	10	kəˈpɪtʃəˌleɪtɪŋ	v. 投降( capitulate的现在分词 )
+capitulated	7	kəˈpɪtʃəˌleɪtid	v. 投降( capitulate的过去式和过去分词 )
+capitulates	7	kəˈpɪtʃəˌleɪts	n. 投降( capitulate的名词复数 )	v. 投降( capitulate的第三人称单数 )
+capitulating	7	kəˈpɪtʃəˌleɪtɪŋ	v. 投降( capitulate的现在分词 )	vi. (有条件)投降	[法] 投降, 投降
 capitulation	7	kәpitju'leiʃәn	n. (有条件)投降, 投降书, 条约
 caplan	9		卡普兰（人名）
 caple	10	'keɪpl	石英质岩石
@@ -1665,7 +1665,7 @@ caponize	10	'keipәnaiz	vt. 阉鸡
 caponized	10	'keɪpə,naɪz	vt. 阉割
 caponizes	10	'keɪpə,naɪz	vt. 阉割
 caponizing	10	keɪ'pɒnaɪzɪŋ	阉鸡
-capons	10	ˈkeipənz	n. 阉（公）鸡（尤指养肥供食用的）( capon的复数形式 )
+capons	8	ˈkeipənz	n. 阉（公）鸡（尤指养肥供食用的）( capon的复数形式 )
 caporal	10	.kæpә'rɑ:l	n. 伍长烟草, 牧场监工
 caporcianite	10	keipɔ:'siәnait	红浊沸石
 caporegime	10	,kæpәjri'ʒi:m	n. (美国黑手党的)分支机构副头目,二大王
@@ -1677,13 +1677,13 @@ capotted	10	kə'pɔt	n. 全胜	vi. 独赢
 capouch	10	kə'paʊtʃ	n. (capuche的变体)罩头
 capp	9		[化] 计算机辅助生产计划
 cappa	10	'kæpә	披肩
-capped	7		vi. 脱帽致意（cap的过去式与过去分词形式）
+capped	3		vi. 脱帽致意（cap的过去式与过去分词形式）	n. 盖子, 帽子	vt. 戴帽子, 覆盖, 胜过	vi. 脱帽致意
 cappel	10	'kæpәl	(连接提升容器和钢丝绳的)接头
 cappelenite	10	'kæpәlә,nait	硼硅钡钇矿
 cappelletti	10	kæpә'leti	n. 意大利水饺
 capper	9	'kæpә	n. 诱骗者, 帽商, 封口机	[建] 封口机, 压盖机
 cappie	10	'kæpi	n. 小酒杯
-capping	7	'kæpiŋ	[医] 髓盖, 盖髓术, 盖髓物
+capping	3	'kæpiŋ	[医] 髓盖, 盖髓术, 盖髓物
 cappuccino	7	kæpj'tʃi:nәj	n. 热牛奶咖啡
 cappy	10	'kæpi	a. 如帽般的
 capra	9		n. (Capra)人名；(罗、英、法、德、西、意)卡普拉	卡普拉	山羊属
@@ -1693,7 +1693,7 @@ capric	10	'kæprik	a. 山羊的
 capriccio	9	kә'pritʃiәu	n. 恶作剧, 奇想, 随想曲
 capriccioso	10	kә,pri:tʃi:'әuzәu	a. <意>[音]活泼自由的,变幻无常的,随想的
 caprice	8	kә'pri:s	n. 反复无常, 多变, 任性
-caprices	10	kəˈpri:siz	n. 反复无常( caprice的复数形式 ); 任性的想法; 随想曲; 充满幻想力的作品
+caprices	8	kəˈpri:siz	n. 反复无常( caprice的复数形式 ); 任性的想法; 随想曲; 充满幻想力的作品
 capricious	7	kә'priʃәs	a. 反复无常的, 多变的, 任性的
 capriciously	8	kə'prɪʃəslɪ	adv. 任性地, 善变地
 capriciousness	9		[医] 心境变态
@@ -1716,13 +1716,13 @@ capsa	10	'kæpsә	n. (古罗马图书馆中的)圆筒形书帙
 capsaicin	8	kæp'seiәsin	[化] 辣椒碱; 辣椒素	[医] 辣椒辣素
 capsheaf	10	'kæpʃi:f	顶点, 极点
 capsicum	9	'kæpsikәm	n. 辣椒	[化] 辣椒属
-capsicums	10	kæpsɪ'kəmz	n. 辣椒属植物( capsicum的复数形式 ); 柿子椒, 灯笼椒
+capsicums	9	kæpsɪ'kəmz	n. 辣椒属植物( capsicum的复数形式 ); 柿子椒, 灯笼椒
 capsid	9	'kæpsid	n. 衣壳
 capsizal	10	kæp'saizəl	n. 倾覆
 capsize	7	kæp'saiz	v. 翻覆, 倾覆
-capsized	9	ˈkæpˌsaɪzd	v. （使船）翻, 倾覆( capsize的过去式和过去分词 )
-capsizes	10	ˈkæpˌsaɪziz	v. （使船）翻, 倾覆( capsize的第三人称单数 )
-capsizing	10	ˈkæpˌsaɪzɪŋ	n. （船）翻覆, 公司裁员瘦身到无法正常运作的情况	v. （使船）翻, 倾覆( capsize的现在分词 )
+capsized	7	ˈkæpˌsaɪzd	v. （使船）翻, 倾覆( capsize的过去式和过去分词 )
+capsizes	7	ˈkæpˌsaɪziz	v. （使船）翻, 倾覆( capsize的第三人称单数 )
+capsizing	7	ˈkæpˌsaɪzɪŋ	n. （船）翻覆, 公司裁员瘦身到无法正常运作的情况	v. （使船）翻, 倾覆( capsize的现在分词 )
 capsochrome	10	'kæpsәkrәum	辣椒红呋喃素
 capsorubin	10	'kæpsә,rubin	辣椒玉红素
 capstan	9	'kæpstәn	n. 绞盘, 卷扬机	[计] 主动轮
@@ -1749,27 +1749,27 @@ captance	10	'kæptәns	容抗
 captation	10	kæp'teiʃәn	n. 以狡猾手段谋取利益,沽名钓誉
 captax	10	'kæptæks	促进剂M, 间硫氮-2-茚硫醇(促进剂)
 caption	5	'kæpʃәn	n. 说明, 字幕, 标题	vt. 加上标题, 加上说明	[计] 标题
-captioning	10	ˈkæpʃənɪŋ	v. 给（图片、照片等）加说明文字( caption的现在分词 )
-captions	10	ˈkæpʃənz	n. 标题, 说明文字, 字幕( caption的名词复数 )	v. 给（图片、照片等）加说明文字( caption的第三人称单数 )
+captioning	5	ˈkæpʃənɪŋ	v. 给（图片、照片等）加说明文字( caption的现在分词 )
+captions	5	ˈkæpʃənz	n. 标题, 说明文字, 字幕( caption的名词复数 )	v. 给（图片、照片等）加说明文字( caption的第三人称单数 )
 captious	8	'kæpʃәs	a. 吹毛求疵的, 挑剔的
 captivate	6	'kæptiveit	vt. 迷住, 迷惑
-captivated	9	ˈkæptəˌveɪtid	v. 迷住（某人）, 迷惑( captivate的过去式和过去分词 )
-captivates	10	ˈkæptəˌveɪts	v. 迷住（某人）, 迷惑( captivate的第三人称单数 )
-captivating	7	'kæptiveitiŋ	a. 迷人的, 有魅力的
+captivated	6	ˈkæptəˌveɪtid	v. 迷住（某人）, 迷惑( captivate的过去式和过去分词 )
+captivates	6	ˈkæptəˌveɪts	v. 迷住（某人）, 迷惑( captivate的第三人称单数 )
+captivating	6	'kæptiveitiŋ	a. 迷人的, 有魅力的
 captivation	10	kæpti'veiʃәn	n. 迷惑, 着迷, 魅力
 captive	5	'kæptiv	n. 俘虏, 迷恋者	a. 被俘的, 被迷住的
 captived	10	'kæptɪv	n. 俘虏, 战俘；捕获物；被(美色或爱情等)迷住的人；着迷的人；(美色或爱情等的)俘虏	a. 被俘的；被捕获的；被监禁的；被奴役的；不能自主行动的；被迷住的, 着了迷的
-captives	10	ˈkæptivz	n. 战俘, 俘虏( captive的复数形式 )
+captives	5	ˈkæptivz	n. 战俘, 俘虏( captive的复数形式 )
 captiving	10	'kæptɪv	n. 俘虏, 战俘；捕获物；被(美色或爱情等)迷住的人；着迷的人；(美色或爱情等的)俘虏	a. 被俘的；被捕获的；被监禁的；被奴役的；不能自主行动的；被迷住的, 着了迷的
 captivity	5	kæp'tiviti	n. 囚禁, 被关	[法] 囚禁, 被俘, 俘虏
 captor	6	'kæptә	n. 捕捉者, 逮捕他人者	[法] 捕获者, 夺得者, 攻夺者
-captors	10	ˈkæptəz	n. 捕捉者, 捕获者( captor的复数形式 )
+captors	6	ˈkæptəz	n. 捕捉者, 捕获者( captor的复数形式 )
 captress	10	'kæptris	n. 女捕手
 capture	2	'kæptʃә	n. 抓取, 战利品, 捕获之物	vt. 抓取, 获得, 迷住	[计] 截获命令
 capture attention	2		引起注意
-captured	10	ˈkæptʃəd	v. 俘获( capture的过去式和过去分词 ); 夺取; 夺得; 引起（注意、想像、兴趣）
-captures	10	ˈkæptʃəz	v. 俘获( capture的第三人称单数 ); 夺取; 夺得; 引起（注意、想像、兴趣）
-capturing	9	'kæptʃәriŋ	v. 捕捉（capture的ing形式）
+captured	2	ˈkæptʃəd	v. 俘获( capture的过去式和过去分词 ); 夺取; 夺得; 引起（注意、想像、兴趣）
+captures	2	ˈkæptʃəz	v. 俘获( capture的第三人称单数 ); 夺取; 夺得; 引起（注意、想像、兴趣）
+capturing	2	'kæptʃәriŋ	v. 捕捉（capture的ing形式）
 capuche	10	kә'pu:ʃ	n. 尖顶风帽
 capuchin	8	'kæpjuʃin	[Capuchin ](天主教的)圣方济会托钵僧
 capulin	10	'kæpjulin	柳叶野黑樱
@@ -1840,21 +1840,21 @@ caramelised	9	'kærəməlaiz	v. 使成焦糖（等于caramelize）
 caramelization	10	,kærәmәlai'zeiʃən;-li'z-	n. 生产焦糖, 变成焦糖 ( 或焦糖色)
 caramelize	7	'kærәmәlaiz	v. 加熔(糖)使焦, (糖)熔化而变成焦糖
 caramelized	7	ˈkærəməlaizd	a. （食物）含焦糖的, 浇上焦糖的	v. 加熔（糖）使焦, （糖）熔化而变成焦糖( caramelize的过去式和过去分词 )
-caramelizes	10	ˈkærəməlaiziz	v. 加熔（糖）使焦, （糖）熔化而变成焦糖( caramelize的第三人称单数 )
-caramelizing	10	ˈkærəməlaizɪŋ	v. 加熔（糖）使焦, （糖）熔化而变成焦糖( caramelize的现在分词 )
-caramels	10	ˈkærəmelz	n. （食物着色或调味用的）焦糖( caramel的复数形式 ); （含焦糖味的）太妃糖; 焦糖色
+caramelizes	7	ˈkærəməlaiziz	v. 加熔（糖）使焦, （糖）熔化而变成焦糖( caramelize的第三人称单数 )
+caramelizing	7	ˈkærəməlaizɪŋ	v. 加熔（糖）使焦, （糖）熔化而变成焦糖( caramelize的现在分词 )
+caramels	6	ˈkærəmelz	n. （食物着色或调味用的）焦糖( caramel的复数形式 ); （含焦糖味的）太妃糖; 焦糖色
 carangoid	10	keə'ræŋnɡɔɪd	n. 参科鱼类
 carapace	7	'kærәpeis	n. 甲壳, 壳	[医] 甲, 甲壳, 介
 carat	7	'kærәt	n. 克拉	[化] 开; 克拉(宝石、金刚石重量单位,等于0.2克)
-carats	10	ˈkærəts	n. （宝石的重量单位）克拉( carat的复数形式 )
+carats	7	ˈkærəts	n. （宝石的重量单位）克拉( carat的复数形式 )
 caravaggio	9		卡拉瓦乔（地名）
 caravan	4	'kærәvæn	n. 旅行队, 有篷顶的大车	[经] 商队, 结队商贩
 caravan park	4		旅行车停车场
 caravaneer	10	,kærәvæ'niә(r)	n. 乘敞篷车旅行者
 caravaner	10	kærə'vænər	n. 乘敞篷车旅行者, 驾野营车露营者
 caravanner	10	kærə'vænɜ:	乘有篷马车旅行者, <英>活动房居住者
-caravanning	10	ˈkærəvænɪŋ	n. 乘旅行拖车外出度假
-caravans	10	'kærəvænz	n. （可供居住的）拖车（通常由机动车拖行）( caravan的名词复数 ); 篷车; （穿过沙漠地带的）旅行队（如商队）
+caravanning	4	ˈkærəvænɪŋ	n. 乘旅行拖车外出度假
+caravans	4	'kærəvænz	n. （可供居住的）拖车（通常由机动车拖行）( caravan的名词复数 ); 篷车; （穿过沙漠地带的）旅行队（如商队）
 caravansarai	10	.kærә'vænsәrai	n. 商队旅馆, 大旅舍
 caravansary	10	kærә'vænsәri	n. 商队旅馆, 大旅舍
 caravanserai	10	,kærә'vænsәrai	n. 商队旅馆, 大旅舍
@@ -1893,7 +1893,7 @@ carbide	8	'kɑ:baid	n. 碳化物	[化] 碳化物; 碳化钙; 电石
 carbimide	10	'kɑ:bimaid	碳酰亚胺, 异氰酸脂
 carbine	7	'kɑ:bain	n. 卡宾枪
 carbineer	10	,kɑ:bi'niә	n. 卡宾枪手
-carbines	10	ˈkɑ:bainz	n. （原为骑兵用的）卡宾枪, 轻型半自动或自动步枪( carbine的复数形式 )
+carbines	7	ˈkɑ:bainz	n. （原为骑兵用的）卡宾枪, 轻型半自动或自动步枪( carbine的复数形式 )
 carbinol	10	'kɑ:binɔl	n. 甲醇	[化] 甲醇
 carbinyl	10	'kɑ:binil	甲基
 carbite	10	'kɑ:bait	金刚石
@@ -1915,7 +1915,7 @@ carbohemia	10	,kɑ:bә'hi:miә	碳酸血症, 二氧化碳血症
 carbohemoglobin	10	'kɑ:bәu,hi:mәu'^lәubin	(=carbhemoglobin)[生化]碳酸血红蛋白
 carbohumin	10	,kɑ:bә'hjumin	[地质]碳胡敏素
 carbohydrate	3	.kɑ:bәu'haidreit	n. 碳水化合物, 糖类	[化] 糖类; 碳水化合物
-carbohydrates	10	kɑ:bə'haɪdreɪts	n. 碳水化合物, 糖类( carbohydrate的复数形式 ); 淀粉质或糖类食物
+carbohydrates	3	kɑ:bə'haɪdreɪts	n. 碳水化合物, 糖类( carbohydrate的复数形式 ); 淀粉质或糖类食物
 carbohydrazide	10	'kɑ:bәu'haidreizaid	碳酰肼, 卡巴肼, 均二氨基脲
 carboid	10	'kɑ:bɔid	油焦质
 carbolated	10	'kɑ:bәleitid	a. 浸以石炭酸的
@@ -1946,8 +1946,8 @@ carbonadoing	10	kɑ:bəˈneidəuɪŋ	v. 黑金刚石( carbonado的现在分词 )
 carbonados	10	kɑ:bəˈneidəuz	n. 黑金刚石( carbonado的名词复数 )
 carbonara	9	,kɑ:bә'nɑ:rә	<意>n.烤面条加干酪沙司
 carbonate	5	'kɑ:bәneit	n. 碳酸盐	vt. 使碳酸盐化, 使充满二氧化碳
-carbonated	8		a. 含二氧化碳的；碳化的, 碳酸的
-carbonates	10	ˈkɑ:bəneits	n. 碳酸盐( carbonate的名词复数 )	v. 充二氧化碳于( carbonate的第三人称单数 )
+carbonated	5		a. 含二氧化碳的；碳化的, 碳酸的
+carbonates	5	ˈkɑ:bəneits	n. 碳酸盐( carbonate的名词复数 )	v. 充二氧化碳于( carbonate的第三人称单数 )
 carbonation	9	.kɑ:bә'neiʃәn	n. 二氧化碳饱和, 碳化作用	[化] 碳酸化; 碳化
 carbonato	10	,kɑ:bә'neitәu	含碳酸盐的
 carbonemia	10	,kɑ:bә'ni:miә	碳酸血症, 一氧化碳血症
@@ -1967,7 +1967,7 @@ carbonized	9		v. 碳化
 carbonless	10	ˈkɑ:bənlis	a. 无碳的
 carbonnade	10	,kɑ:bә'nɑ:d	n. (洋葱啤酒)炖牛肉
 carbonolite	10	,kɑ:bә'nәulait	碳质岩
-carbons	10	'kɑ:bənz	n. <化>碳( carbon的复数形式 ); 复写纸
+carbons	3	'kɑ:bənz	n. <化>碳( carbon的复数形式 ); 复写纸
 carbonyl	9	'kɑ:bәnil	[医] 羰基, 碳酰
 carbophile	10	'kɑ:bәufail	亲碳性
 carboplatin	10	kɑ:bəp'lætɪn	n. 卡波铂
@@ -1987,8 +1987,8 @@ carboxylic	9	,kɑ:bɔk'silik	[机] 羧基的
 carboy	10	'kɑ:bɒi	n. (外有木箱保护的)小口大玻璃瓶	[化] 酸坛; 小口玻璃瓶
 carbromal	10	'kɑ:brәumәl	阿大林, 二乙代溴乙酰脲
 carbuncle	9	'kɑ:bʌŋkl	n. 痈, 红玉, 红榴石	[医] 痈
-carbuncled	10	'kɑ:bʌŋkld	a. 用红玉的
-carbuncles	10	ˈkɑ:bʌŋklz	n. 红榴石, 红宝石, 痈( carbuncle的复数形式 )
+carbuncled	9	'kɑ:bʌŋkld	a. 用红玉的
+carbuncles	9	ˈkɑ:bʌŋklz	n. 红榴石, 红宝石, 痈( carbuncle的复数形式 )
 carburan	10	'kɑ:bjuræn	铀铅沥青, 碳铀矿, 含铀烃
 carburant	10	'kɑ:bjurәnt	n. 渗碳剂,增碳剂,碳化剂
 carburet	10	'kɑ:bjuret	vt. 使与碳化合, 使渗碳	[医] 碳化物
@@ -1998,7 +1998,7 @@ carburetion	10	.kɑ:bju'reiʃәn	n. 与碳化合, 混以碳氢化合物等
 carburetor	7	kɑ:bә'retә(r); (?@) 'kɑ:rbәreitәr	[化] 增碳器; 汽化器; 化油器
 carburetted	10	kɑ:bjʊ'retɪd	v. 使与碳化合, 增碳( carburet的过去式和过去分词 )
 carburettor	8		n. 汽化器
-carburettors	10	ˈkɑ:bjʊretəz	n. <机>汽化器, 化油器( carburettor的复数形式 )
+carburettors	8	ˈkɑ:bjʊretəz	n. <机>汽化器, 化油器( carburettor的复数形式 )
 carburise	10	'kɑ:bjuraiz	vt. [主英国英语] = carburize
 carburization	10	,kɑ:bjjrai'zeiʃәn;-ri'z-	n. 渗碳
 carburizer	10	'kɑ:bjuraizә	渗碳剂[器]
@@ -2008,7 +2008,7 @@ carcake	10	'kɑ:keik	n. ( 苏格兰某些地方在四旬斋开始之前一日吃
 carcanet	10	'kɑ:kәnet	n. <古>有珠饰(或金饰)的领子(或束发带),金项圈
 carcase	7	'kɑ:kәs	n. 尸体, 架子
 carcass	5	'kɑ:kәs	n. 尸体	[医] 屠体(宰后除脏的畜体)
-carcasses	10	'kɑ:kəsɪz	n. （动物的）尸体( carcass的名词复数 ); 烹调过的禽鸟骨骼
+carcasses	5	'kɑ:kəsɪz	n. （动物的）尸体( carcass的名词复数 ); 烹调过的禽鸟骨骼
 carcassonnes	10	'kɑ:kəsʌnz	n. 卡尔卡松薄呢
 carcerular	10	kɑ:sә'rulә	小坚果群的
 carcholin	10	'kɑ:kәlin	(=carbachol)卡可林, 氯酰胆碱
@@ -2019,7 +2019,7 @@ carcinogen	6	kɑ:'sinәdʒәn	n. 致癌物质	[化] 致癌物
 carcinogenesis	9	,kɑ:sinәj'dʒenisis	n. 致癌作用, 癌发生	[医] 致癌作用, 癌发生
 carcinogenic	7	kɑ:sinә'dʒәnik	a. 致癌作用, 癌发生	[医] 致癌的
 carcinogenicity	9	,kɑ:sinәjdʒә'nisәti	[医] 类癌瘤
-carcinogens	10	kɑ:'sɪnədʒɪnz	n. 致癌物( carcinogen的复数形式 )
+carcinogens	6	kɑ:'sɪnədʒɪnz	n. 致癌物( carcinogen的复数形式 )
 carcinoid	9	'kɑ:si,nɔid	a. 良性肿瘤的	n. 良性肿瘤
 carcinologist	10	kɑ:si'nɔlәdʒist	甲壳动物学家, 癌学家
 carcinolysin	10	kɑ:si'nɔlisin	溶癌素
@@ -2052,7 +2052,7 @@ cardboard	5	'kɑ:dbɒ:d	n. 薄纸板	[化] 咭纸; 特等纸板; 卡纸板; 卡�
 cardboard city	5	ˈkɑ:dbɔ:d ˈsiti	n. 纸板屋棚户区, 贫民区
 cardcase	10	'kɑ:dkeis	n. 名片盒
 cardcastle	10	'kɑ:dkɑ:sl	n. 势必倾倒的建筑，即将失败的计划
-carded	10	'kɑ:dɪd	a. 经过梳毛机梳过的
+carded	1	'kɑ:dɪd	a. 经过梳毛机梳过的
 cardelmycin	10	,kɑ:dәl'maisin	(=novobiocin)新生霉素
 carder	10	'kɑ:dә	n. 梳刷的人, 起毛工人
 cardholder	8	'kɑ:d,hәjldә(r)	n. 持有信用卡的人,持有正式成员证的人,(持卡可获得某种权利的)持卡人
@@ -2069,7 +2069,7 @@ cardiectomy	10	kɑ:di'ektәmi	n. 心部分切除术, 贲门切除
 cardielcosis	10	kɑ:diәl'kәusis	贲门溃疡
 cardiff	3	'kɑ:dif	n. 加的夫（英国港市）
 cardigan	6	'kɑ:digәn	n. 卡迪根式开襟羊毛衫
-cardigans	10	ˈkɑ:dɪgənz	n. 毛衣, 羊毛衫( cardigan的复数形式 )
+cardigans	6	ˈkɑ:dɪgənz	n. 毛衣, 羊毛衫( cardigan的复数形式 )
 cardiganshire	9	'kɑ:di^әnʃә(r)	n. 卡的根郡(威尔士西部一郡)
 cardinal	5	'kɑ:dinәl	n. 红衣主教, 鲜红色	a. 主要的, 深红色的
 cardinal flower	5	ˈkɑ:dinl ˈflauə	红花半边莲
@@ -2077,11 +2077,11 @@ cardinal sin	5	ˈkɑ:dinl sin	n. 罪孽
 cardinal vein	5	ˈkɑ:dinl vein	主静脉
 cardinal vowel	5	ˈkɑ:dinl ˈvaʊəl	n. 基本元音（共有十六个）
 cardinalate	10	'kɑ:dinәleit	n. 红衣主教之职
-cardinals	10	ˈkɑ:dinlz	n. 红衣主教( cardinal的复数形式 ); 红衣凤头鸟（见于北美, 雄鸟为鲜红色）; 基数
+cardinals	5	ˈkɑ:dinlz	n. 红衣主教( cardinal的复数形式 ); 红衣凤头鸟（见于北美, 雄鸟为鲜红色）; 基数
 cardinalship	10	'kɑ:dɪnəlʃɪp	n. 红衣主教之职位或任期
 cardindex	10	'kɑ:d'indeks	vt.将…制成卡片索引,将…记入卡片
 cardines	10	'kɑ:dini:z	cardo的复数
-carding	10	'kɑ:diŋ	n. (毛、棉等的)梳理	[建] 起毛, 起绒
+carding	1	'kɑ:diŋ	n. (毛、棉等的)梳理	[建] 起毛, 起绒
 cardinosternal	10	,kɑ:dinәs'tә:nәl	轴唇腹的
 cardio	10	'kɑːdɪəʊ	n. 有氧运动	pref. 表示心
 cardio-vascular	10	kərdi':əʊv'æskjʊlə	adj. 心血管的
@@ -2124,7 +2124,7 @@ cardplayer	10	'kɑ:d,pleiә(r)	n. 玩牌的人
 cardplaying	10	'kɑ:d,pleiiŋ	n. 玩(扑克)牌
 cardpuncher	10	ˊkaːdpʌntʃә	n. 打孔机;打孔员
 cardroom	10	'kɑ:dru:m	n. 桥牌室
-cards	8		n. (playing cards)(正式)一副纸牌, 一副扑克牌, 纸牌游戏, 打扑克
+cards	1		n. (playing cards)(正式)一副纸牌, 一副扑克牌, 纸牌游戏, 打扑克
 cardsharp	10	'kɑ:dʃɑ:p	n. 打牌常作弊者
 cardsharper	10	'kɑ:dʃɑ:pә(r)	n. 以诈赌纸牌为生者
 cardwell	9		n. (Cardwell)人名；(英)卡德韦尔
@@ -2143,12 +2143,12 @@ care package	2	kɛə ˈpækidʒ	n. 关爱包裹, 爱心包裹
 care unit	1		护理小组
 care worker	1	kɛə ˈwə:kə	n. （护理中心等的）护理工, 护工
 carecloth	10	'keәklɔθ	n. (中世纪时婚礼上)罩在新婚夫妇头上的丝绸(或亚麻布)
-cared	10	kɛəd	v. 关心( care的过去式和过去分词 ); 担心; 在乎; 介意
+cared	1	kɛəd	v. 关心( care的过去式和过去分词 ); 担心; 在乎; 介意
 careen	7	kә'ri:n	vt. 倾斜, 倾, (为了修理或清洁)使倾侧	n. 船的倾侧
 careenage	10	kә'ri:nidʒ	n. 倾船, 修船处
-careened	10	kəˈri:nd	v. 将船倾侧, 将船倾倒（以清洗、捻缝或修理）( careen的过去式和过去分词 ); 倾斜; 倚靠; <美>（车辆）歪歪斜斜
-careening	9	kəˈri:nɪŋ	v. 将船倾侧, 将船倾倒（以清洗、捻缝或修理）( careen的现在分词 ); 倾斜; 倚靠; <美>（车辆）歪歪斜斜地行驶
-careens	10	kəˈri:nz	v. 将船倾侧, 将船倾倒（以清洗、捻缝或修理）( careen的第三人称单数 ); 倾斜; 倚靠; <美>（车辆）歪歪斜斜地行
+careened	7	kəˈri:nd	v. 将船倾侧, 将船倾倒（以清洗、捻缝或修理）( careen的过去式和过去分词 ); 倾斜; 倚靠; <美>（车辆）歪歪斜斜
+careening	7	kəˈri:nɪŋ	v. 将船倾侧, 将船倾倒（以清洗、捻缝或修理）( careen的现在分词 ); 倾斜; 倚靠; <美>（车辆）歪歪斜斜地行驶
+careens	7	kəˈri:nz	v. 将船倾侧, 将船倾倒（以清洗、捻缝或修理）( careen的第三人称单数 ); 倾斜; 倚靠; <美>（车辆）歪歪斜斜地行
 career	1	kә'riә	n. 事业, 生涯, 成功	[法] 职业, 专业, 履历
 career about	1		勐冲,飞奔,东奔西闯
 career break	1	kəˈriə breik	n. 事业中断；离职
@@ -2160,7 +2160,7 @@ career woman	1		职业妇女
 career-oriented	10	kə'rɪr'ɑrɪentɪd	adj. 与将来的事业相关的
 careerism	8	kә'riәrizm	n. 野心, 追求名利
 careerist	8	kә'riәrist	n. 妄想发迹的人, 野心家	[法] 妄想发迹者, 野心家
-careerists	10	kəˈriərists	n. 妄想发迹的人, 一心追求名利地位的人, 野心家( careerist的复数形式 )
+careerists	8	kəˈriərists	n. 妄想发迹的人, 一心追求名利地位的人, 野心家( careerist的复数形式 )
 careerman	10	kә'riәmәn	n. 野心家,专业人员
 carefree	6	'kєәfri:	a. 无忧无虑的, 不负责的
 careful	2	'kєәful	a. 小心的, 谨慎的
@@ -2175,15 +2175,15 @@ carelessness	6		n. 粗心大意
 carene	10	'kæri:n	n. 四旬斋(旧时由主教规定给教士、俗人或由修道院院长规定给修道士的斋戒,共40天,在此期间只许吃面包,喝水)
 carer	4	'kεәrә	n. 负责照顾（老人, 病人, 小孩）的人
 caress	5	kә'res	n. 爱抚, 拥抱	vt. 爱抚, 抱, 宠爱
-caressed	10	kəˈrest	v. 爱抚或抚摸…( caress的过去式和过去分词 )
-caresses	10	kə'resɪs	n. 爱抚, 抚摸( caress的名词复数 )	v. 爱抚或抚摸…( caress的第三人称单数 )
-caressing	9	kә'resiŋ	a. 爱抚的, 亲切的, 表现爱情的
+caressed	5	kəˈrest	v. 爱抚或抚摸…( caress的过去式和过去分词 )
+caresses	5	kə'resɪs	n. 爱抚, 抚摸( caress的名词复数 )	v. 爱抚或抚摸…( caress的第三人称单数 )
+caressing	5	kә'resiŋ	a. 爱抚的, 亲切的, 表现爱情的
 caressingly	9	kә'resiŋli	adv. 爱抚地, 亲切地
 caressive	10	kə'resɪv	a. 似爱抚的, 亲柔的
 caret	10	'kærәt	n. 脱字符	[计] ^符号
 caretake	10	'keәteik	vt.照管, 看管
 caretaker	5	'kєәteikә	n. 照顾者, 看管者, 看守人	[法] 看守员, 管理员, 看管人
-caretakers	10	ˈkɛəˌteikəz	n. 看门人( caretaker的复数形式 )
+caretakers	5	ˈkɛəˌteikəz	n. 看门人( caretaker的复数形式 )	n. 照顾者, 看管者, 看守人	[法] 看守员, 管理员, 看管人
 caretaking	8	'keəteɪkɪŋ	看管
 carew	7		n. (Carew)人名；(英)卡鲁
 careworn	9	'kєәwɒ:n	a. 忧心忡忡的
@@ -2202,7 +2202,7 @@ cargo door	4		货门
 cargo hatch	5	ˈkɑ:ɡəu hætʃ	货舱口
 cargo pants	5		工装裤（多口袋、宽松）
 cargo pocket	4		大口袋; 防护服外口袋
-cargoes	10	ˈkɑ:ɡəuz	n. （船或飞机装载的）货物( cargo的名词复数 ); 大量, 重负
+cargoes	4	ˈkɑ:ɡəuz	n. （船或飞机装载的）货物( cargo的名词复数 ); 大量, 重负
 cargoliner	10	ˊkaːgoulainә	大型货运专机
 cargoplane	10	kɑ:ɡəp'leɪn	运输（飞）机
 carhop	9	'kɑ:hɔp	n. 把饭菜端给汽车乘客的服务员
@@ -2216,9 +2216,9 @@ caribou	6	'kæribu:	n. 北美驯鹿
 caribous	10	ˈkærəˌbu:z	n. （北美洲产的）驯鹿( caribou的复数形式 )
 caricatural	9		a. 讽刺画的, 滑稽的
 caricature	5	'kærikәtʃә	n. 讽刺画, 漫画, 漫画手法	vt. 画成漫画讽刺
-caricatured	9	ˈkærɪkəˌtʃʊəd	v. 用漫画表现或夸张描述、模仿…( caricature的过去式和过去分词 )
-caricatures	10	ˈkærɪkəˌtʃʊəz	n. 漫画( caricature的名词复数 ); 夸张的描述或模仿; 漫画艺术; 滑稽或讽刺的模仿艺术	v. 用漫画表现或夸张描述、模仿…( caricature的第三人称单数 )
-caricaturing	10	ˈkærɪkəˌtʃʊərɪŋ	v. 用漫画表现或夸张描述、模仿…( caricature的现在分词 )
+caricatured	5	ˈkærɪkəˌtʃʊəd	v. 用漫画表现或夸张描述、模仿…( caricature的过去式和过去分词 )
+caricatures	5	ˈkærɪkəˌtʃʊəz	n. 漫画( caricature的名词复数 ); 夸张的描述或模仿; 漫画艺术; 滑稽或讽刺的模仿艺术	v. 用漫画表现或夸张描述、模仿…( caricature的第三人称单数 )
+caricaturing	5	ˈkærɪkəˌtʃʊərɪŋ	v. 用漫画表现或夸张描述、模仿…( caricature的现在分词 )
 caricaturist	8	'kærikәtjuәrist	n. 讽刺画家, 漫画家
 carices	10	'kærisi:z	carex的复数
 caricin	10	'kærisin	番木瓜苷
@@ -2227,7 +2227,7 @@ caries	9	'kєәrii:z	n. 龋, 骨疡	[医] 龋, 骨疡, 骨疽
 carignane	10	,kærә'njæn	佳利酿(酿酒葡萄品种名)
 carillon	8	'kæriljәn	n. 排钟, 钟乐	[电] 钟乐器
 carillonneur	10	.kәriljә'nә:	n. 钟琴演奏师
-carillons	10	'kærɪljən; -lɒn; kə'rɪljən	n. 钟琴；钟乐；钟乐器	n. (Carillon)人名；(法)卡里永
+carillons	8	'kærɪljən; -lɒn; kə'rɪljən	n. 钟琴；钟乐；钟乐器	n. (Carillon)人名；(法)卡里永
 carimbose	10	,kærim'bәus	卡林糖
 carina	9	kә'rainә	n. 隆线	[医] 隆凸
 carinae	10	kәˊrainiː	隆线,嵴,突(复数)
@@ -2235,7 +2235,7 @@ carinal	10	kə'raɪnəl	龙骨板
 carinamide	10	'kærinәmaid	卡林酰胺, 苄磺胺苯酸, 对苄磺酰胺基苯甲酸
 carinate	10	'kærineit	a. 有龙骨形的	[医] 隆凸的, 船骨状的
 carinated	10	'kærineitid	a. = carinate；(陶器)有棱纹的
-caring	4	'kεәriŋ	a. 有同情心的；表示或感到关怀或关心的
+caring	1	'kεәriŋ	a. 有同情心的；表示或感到关怀或关心的
 carinimurate	10	kærini'mjuәreit	有脊网壁, 具突网脊
 carinthia	9	kə'rinθiə	n. 卡林西亚（奥地利南部的州）
 carinthine	10	kә'rinθin	亚蓝闪石
@@ -2254,7 +2254,7 @@ cariostatic	10	,kæriәj'stætik	a. 止龋的
 carious	10	'kєәriәs	a. 龋的, 骨疡的, 腐烂的	[医] 龋的
 carissima	10	kә'risimә	<意> n.亲爱的(用于称呼女子)
 carita	9		n. (Carita)人名；(法、意、葡)卡里塔
-caritas	10	'kæritæs	n. 博爱
+caritas	9	'kæritæs	n. 博爱
 caritative	10	'kæriteitiv	a. 博爱的
 caritinoid	10	'kæritinɔid	(=Carotenoid)胡萝卜素
 caritive	10	'kæritiv	残缺的, 残缺格
@@ -2337,7 +2337,7 @@ carnarvon	9	kɑ:'nɑ:vәn	n. 卡那封郡(位于威尔斯), 卡那封(该郡之�
 carnassial	10	kɑ:'næsiәl	a. 食肉的
 carnation	6	kɑ:'neiʃәn	n. 康乃馨, 粉红色	[医] 肉色, 天然肉色
 carnationed	10	kɑː'neɪʃ(ə)n	n. 肉色, 粉红色；【植物】麝香石竹,康乃馨 (Dianthus caryophyllus)	a. 肉红色的, 粉红色的
-carnations	10	kɑ:ˈneɪʃənz	n. 麝香石竹, 康乃馨( carnation的复数形式 )
+carnations	6	kɑ:ˈneɪʃənz	n. 麝香石竹, 康乃馨( carnation的复数形式 )
 carnaubon	10	,kɑ:'naubәn	肾磷脂
 carnaval	9		n. （法）嘉年华会；狂欢节
 carne	9		n. 肉（西班牙语）
@@ -2365,9 +2365,9 @@ carnism	10	'kɑ:nizm	肉食癖, 肉食过多
 carnitine	9	'kɑ:niti:n	[化] 卡尼汀; 肉碱; 肉毒碱	[医] 肉毒硷, 三甲基羟基丁酰甜菜硷
 carnival	6	'kɑ:nivәl	n. 嘉年华会, 狂欢节, 饮宴狂欢
 carnivalesque	8	'kɑ:nɪveɪlesk	a. 好像过节的, 快乐的
-carnivals	10	ˈkɑ:nəvəlz	n. 狂欢节( carnival的复数形式 ); 嘉年华会; 激动人心的事物的组合; 五彩缤纷的颜色组合
+carnivals	6	ˈkɑ:nəvəlz	n. 狂欢节( carnival的复数形式 ); 嘉年华会; 激动人心的事物的组合; 五彩缤纷的颜色组合
 carnivore	6	'kɑ:nivɒ:	n. 食肉动物	[医] 食肉动物, 食虫植物
-carnivores	10	ka:nɪvɔ:z	n. 食肉动物, 食虫植物( carnivore的复数形式 )
+carnivores	6	ka:nɪvɔ:z	n. 食肉动物, 食虫植物( carnivore的复数形式 )
 carnivority	10	'kɑ:nivɔriti	食肉性
 carnivorous	7	kɑ:'nivәrәs	a. 食肉的	[医] 食肉的
 carnography	10	kɑ:'nɔ^rәfi	暴力镜头, 对暴力的描绘
@@ -2384,7 +2384,7 @@ caroa	10	kә'rәuә	(=coroa, crua, curaua)[巴西]卡罗阿叶纤维
 carob	9	'kærәb	n. 角豆树	[医] 卡罗布胶, 角豆胶
 carobbite	10	kә'rәubait	方氟钾石
 carobone	10	'kærәubәun	驱梅树叶脂
-carobs	10	ˈkærəbz	n. 长豆角( carob的复数形式 )
+carobs	9	ˈkærəbz	n. 长豆角( carob的复数形式 )	n. 角豆树	[医] 卡罗布胶, 角豆胶
 caroche	10	kә'rәutʃ	n. 十六,七世纪之一种豪华马车
 caroched	10	kə'rəʊtʃ	n. (17世纪赴盛会用的)华丽马车[亦作 caroch]
 carol	4	'kærәl	n. 颂歌, 欢乐的歌	v. 歌颂, 欢唱
@@ -2402,10 +2402,10 @@ caroling	10	ˈkærəlɪŋ	v. 欢乐地唱( carol的现在分词 ); 唱圣诞颂�
 carolingian	8	kærә'lindʒiәn	a. 卡洛林王朝的	n. 卡洛林王朝的帝王
 carolinian	8	kærә'liniәn	n. 美国北[南]卡罗莱纳州人
 carolite	10	'kærәulait	(=carrollite)硫铜钴矿
-carolled	10	ˈkærəld	v. 欢乐地唱( carol的过去式和过去分词 ); 唱圣诞颂歌
+carolled	4	ˈkærəld	v. 欢乐地唱( carol的过去式和过去分词 ); 唱圣诞颂歌
 caroller	10	'kærəl	卡罗尔(女子名)[亦作 Carole,Karol]
-carolling	10	ˈkærəlɪŋ	v. 欢乐地唱( carol的现在分词 ); 唱圣诞颂歌
-carols	10	ˈkærəlz	n. 圣诞颂歌; 圣诞之歌, （宗教）颂歌( carol的名词复数 )	v. 欢乐地唱( carol的第三人称单数 ); 唱圣诞颂歌
+carolling	4	ˈkærəlɪŋ	v. 欢乐地唱( carol的现在分词 ); 唱圣诞颂歌
+carols	4	ˈkærəlz	n. 圣诞颂歌; 圣诞之歌, （宗教）颂歌( carol的名词复数 )	v. 欢乐地唱( carol的第三人称单数 ); 唱圣诞颂歌
 carolyn	4		n. 卡洛琳（女子名）
 carom	9	'kærәm	n. 连着双球的一击, 碰击而反跳	vi. 一击连撞二球, 碰击而反跳
 caromed	10	ˈkærəmd	v. <美>碰击弹回, 一击连撞二球, 碰击而反跳( carom的过去式和过去分词 )
@@ -2431,12 +2431,12 @@ carotte	10	'kærɔt	胡萝卜
 caroubier	10	kә'ru:bi:ei	角豆树
 carousal	10	kә'rauzәl	n. 喧闹的酒宴
 carouse	8	kә'rauz	n. 喧闹的酒会或宴会	vi. 痛饮, 畅饮
-caroused	10	kəˈraʊzd	v. 痛饮, 闹饮欢宴( carouse的过去式和过去分词 )
+caroused	8	kəˈraʊzd	v. 痛饮, 闹饮欢宴( carouse的过去式和过去分词 )
 carousel	7	kә'rauzәl	n. 竞技比武大会
-carousels	10	ˌkærə'selz	n. 喧闹的酒会; 旋转木马( carousel的复数形式 )
+carousels	7	ˌkærə'selz	n. 喧闹的酒会; 旋转木马( carousel的复数形式 )
 carouser	10	kә'rauzә	n. 大喝大闹的人
-carouses	10	kəˈraʊziz	v. 痛饮, 闹饮欢宴( carouse的第三人称单数 )
-carousing	9	kəˈraʊzɪŋ	v. 痛饮, 闹饮欢宴( carouse的现在分词 )
+carouses	8	kəˈraʊziz	v. 痛饮, 闹饮欢宴( carouse的第三人称单数 )
+carousing	8	kəˈraʊzɪŋ	v. 痛饮, 闹饮欢宴( carouse的现在分词 )
 carp	5	kɑ:p	n. 鲤鱼	vi. 吹毛求疵, 挑剔
 carpaccio	8	kɑ:'pɑ:ttʃɔ:	n. (配有调味汁的) 生牛肉片, 白汁红肉 , 擅用红白两色而得名
 carpal	8	'kɑ:pәl	a. 腕的	n. 腕骨
@@ -2445,15 +2445,15 @@ carpamone	10	'kɑ:pәmәun	萘氧乙酸钠
 carpark	8		停车场
 carpathian	9	kɑ:'peiθiәn	a. 喀尔巴阡山脉的
 carpathite	10	kɑ:'peiθait	黄地蜡
-carped	10	kɑ:pt	v. 挑剔, 吹毛求疵, 找茬儿( carp的过去式和过去分词 )
+carped	5	kɑ:pt	v. 挑剔, 吹毛求疵, 找茬儿( carp的过去式和过去分词 )
 carpel	9	'kɑ:pәl	n. 心皮	[医] 心皮(植物)
 carpellary	10	kɑ:'pelərɪ	心皮的
 carpellate	10	kɑ:'pelɪt	a. 具有心皮的
 carpellotaxy	10	,kɑ:pilә'tæksi	心皮序列
 carpellum	10	'kɑ:pilәm	心皮
 carpenter	5	'kɑ:pintә	n. 木匠
-carpentering	10	ˈkɑːpəntə(r)	n. 木匠, 木工	vi. 当木匠, 做木匠工作	vt. 制作	n. (Carpenter)人名；(英、葡、法)卡彭特
-carpenters	10	ˈkɑ:pintəz	n. 木工, 木匠( carpenter的名词复数 )
+carpentering	5	ˈkɑːpəntə(r)	n. 木匠, 木工	vi. 当木匠, 做木匠工作	vt. 制作	n. (Carpenter)人名；(英、葡、法)卡彭特
+carpenters	5	ˈkɑ:pintəz	n. 木工, 木匠( carpenter的名词复数 )
 carpenterworm	10	'kɑ:pintәwә:m	毛毛虫
 carpentry	7	'kɑ:pintri	n. 木工手艺, 木工业, 木器
 carper	10	'kɑ:pә	n. 吹毛求疵者, 苛评者
@@ -2468,7 +2468,7 @@ carpet loom	4	ˈkɑ:pit lu:m	地毯织机
 carpet shark	4	ˈkɑ:pit ʃɑ:k	毯鲨
 carpetbag	9	'kɑ:pitbæg	n. 毯制的旅行袋
 carpetbagger	8		n. (美)南北战争后只带一个旅行袋去南方投机谋利的北方人, 非本地区的政客
-carpeted	7		vt. 在…上铺地毯（carpet的过去式与过去分词形式）
+carpeted	3		vt. 在…上铺地毯（carpet的过去式与过去分词形式）
 carpeting	6		n. 地毯料, 地毯
 carpetweed	10	'kɑ:pitwi:d	n. 粟米草
 carphologia	10	,kɑ:fә'lәudʒiә	(=carphology)摸索, 摸空, 捉空摸床, 用手紧握被盖的现象
@@ -2476,7 +2476,7 @@ carphology	10	kɑ:'fɔlәdʒi	n. 摹空
 carphostilbite	10	,kɑ:fә'stil,bait	杆沸石
 carpi	10	'kɑ:pai	腕
 carpincho	10	kɑ:'pintʃәu	水猪皮, 水猪皮手套革
-carping	9	'kɑ:piŋ	a. 吹毛求疵的, 挑毛病的
+carping	5	'kɑ:piŋ	a. 吹毛求疵的, 挑毛病的
 carpitron	10	'kɑ:pitrɔn	卡皮管
 carpocace	10	'kɑ:pә,keis	腕病
 carpocerite	10	kɑ:pә'serait	触腕节
@@ -2507,7 +2507,7 @@ carpospore	10	'kɑ:pәspɔ:	n. 果孢子	[医] 果孢子(植)
 carposporophyte	10	,kɑ:pә'spɔrә,fait	果孢(子)体
 carpostome	10	'kɑ:pә,stәum	孢囊口
 carpoxenia	10	kɑ:pә'zi:niә	果实直感, 心皮直感
-carps	10	kɑ:ps	n. 鲤鱼( carp的名词复数 ); 很挑剔的人	v. 挑剔, 吹毛求疵, 找茬儿( carp的第三人称单数 )
+carps	5	kɑ:ps	n. 鲤鱼( carp的名词复数 ); 很挑剔的人	v. 挑剔, 吹毛求疵, 找茬儿( carp的第三人称单数 )
 carpule	10	'kɑ:pju:l	卡普耳(安瓿)
 carpus	10	'kɑ:pәs	n. 腕, 腕骨	[医] 腕
 carr	5		n. 凯尔（挪威, 住在沼泽的人）
@@ -2528,18 +2528,18 @@ carriage drive	3		车道(可通往门口的)
 carriage house	3	ˈkæridʒ haus	n. 车房, 存放马车或汽车的地方
 carriage trade	3		有钱人
 carriageable	10	'kæridʒәbl	a. 手提的, 可通行马车的
-carriages	10	'kærɪdʒɪz	n. （火车的）客车厢( carriage的复数形式 ); （旧时载客的）四轮马车; 运输; 举止
+carriages	3	'kærɪdʒɪz	n. （火车的）客车厢( carriage的复数形式 ); （旧时载客的）四轮马车; 运输; 举止
 carriageway	5	'kæridʒwei	n. 车行道	[法] 车道, 马路
-carriageways	10	ˈkæridʒweiz	n. 车道, 马路( carriageway的复数形式 )
+carriageways	5	ˈkæridʒweiz	n. 车道, 马路( carriageway的复数形式 )
 carrick	7	'kærik	n. (=galleon)大帆船(15至18世纪初军舰商船两用的)
 carrickfergus	8		卡里克弗格斯
 carrie	4	'kæri	n. 卡丽（女名, Caroline的昵称）
-carried	8	'kærid	a. 入神的；被运的；忘我的
+carried	1	'kærid	a. 入神的；被运的；忘我的
 carrier	3	'kæriә	n. 运送者, 邮递员, 带菌者	[计] 载波
 carrier bag	3		装物的手提厚纸袋
 carrier pigeon	4		传信鸽
 carrierbased	10	'kæriәbeist	a. 以航空母舰为基地的, 舰载的
-carriers	10	'kærɪəz	n. （自身不受感染而传播疾病的）带菌者( carrier的复数形式 ); （尤指经营空运的）运输公司; 搬运人; 军输车
+carriers	3	'kærɪəz	n. （自身不受感染而传播疾病的）带菌者( carrier的复数形式 ); （尤指经营空运的）运输公司; 搬运人; 军输车
 carrington	5		n. (Carrington)人名；(英、西)卡林顿
 carriole	10	'kæriәul	n. 小单人马车, 小篷车, 狗拉的雪橇
 carrion	7	'kæriәn	n. 死肉, 腐肉	a. 腐肉的, 似腐肉的, 吃腐肉的
@@ -2597,7 +2597,7 @@ carryall	9	'kæriɔ:l	n. 一种四轮马车, 军用大轿车, 一种载客汽车
 carryback	10	'kæribæk	n. （上年度应税损益的）冲回（额）
 carrycot	9	'kærikɔt	n. 轻便婴儿床
 carryforward	10	kærɪfɔ:wəd	亏损预报措施, 延后, 过次
-carrying	6	'kæriiŋ	[法] 运载
+carrying	1	'kæriiŋ	[法] 运载
 carrying-on	10	'kærɪɪŋ'ən	n. 手提行李	a. 手提的
 carryon	10	ˊkæriɒn	n. 可随身携带的物品
 carryout	10	'kæriaut	n. 供打包的酒菜
@@ -2625,7 +2625,7 @@ cartel	5	kɑ:'tel	n. 卡特尔, 企业联合, 俘虏交换条约, 决斗挑战�
 cartelise	10	'kɑ:təlaiz	vt., vi. [主英国英语] ＝ cartelize
 cartelize	10	kɑ:'telaiz	v. 组成卡特尔,组成企业联盟
 cartellino	10	'kɑ:tәlinә	[意]作品角上画出的姓名标记
-cartels	10	kɑ:ˈtelz	n. <经>卡特尔, 企业联合( cartel的复数形式 )
+cartels	5	kɑ:ˈtelz	n. <经>卡特尔, 企业联合( cartel的复数形式 )
 carter	4	'kɑ:tә	n. 运货马车夫
 carter administration	4		卡特政府
 cartesian	7	kɑ:'ti:ziәn	a. 笛卡尔的, 笛卡尔哲学的	n. 笛卡尔主义者
@@ -2639,13 +2639,13 @@ carthusian	9	kɑ:'θju:zjәn	n. 天主教加尔都西会教士
 carticaine	10	'kɑ:tikein	卡铁卡因(局麻药)
 cartier	8	kɑː'tiːə	n. 卡蒂亚, 卡蒂埃（人名）	卡地亚（珠宝品牌）
 cartilage	6	'kɑ:tilidʒ	n. 软骨	[医] 软骨
-cartilages	10	ˈkɑ:tlɪdʒz	n. <解>软骨( cartilage的复数形式 ); 软骨结构
+cartilages	6	ˈkɑ:tlɪdʒz	n. <解>软骨( cartilage的复数形式 ); 软骨结构
 cartilagin	10	'kɑ:tileidʒin	软骨蛋白
 cartilaginous	8	,kɑ:ti'lædʒinәs	a. [解剖]软骨的, 软骨质的
 cartilago	10	,kɑ:ti'lei^әu	(=cartilagines)[解]软骨
 cartimat	10	'kɑ:timæt	自动精密坐标展点仪
 cartinellin	10	kɑ:'tinәlin	(=cortinellin)香菇菌素
-carting	9	'kɑ:tɪŋ	运出
+carting	4	'kɑ:tɪŋ	运出
 cartisane	10	,kɑ:ti'sein	镶金银线花边
 cartland	8		n. (Cartland)人名；(英)卡特兰
 cartload	9	'kɑ:tlәud	n. 一车的载量, 大量
@@ -2654,7 +2654,7 @@ cartoccio	10	kɑ:'tәutʃiәu	绘画、雕塑等艺术品上记载作者姓名�
 cartogram	10	'kɑ:tәgræm	n. 统计地图	[医] 统计图
 cartograph	10	'kɑ:tә^rɑ:f	地图, (特指)插画地图
 cartographer	8	kɑ:'tɒgrәfә	n. 地图制作者, 制图师
-cartographers	10	kɑ:ˈtɔgrəfəz	n. 制图者( cartographer的复数形式 )
+cartographers	8	kɑ:ˈtɔgrəfəz	n. 制图者( cartographer的复数形式 )
 cartographic	8		[计] 制图的
 cartographical	10	kaːˊtɒgrәfikәl	a. 地[制] 图的
 cartography	7	kɑ:'tɒgrәfi	n. 地图制作, 制图学, 制图
@@ -2663,12 +2663,12 @@ cartomancy	10	'kɑ:tәmænsi	n. 纸牌卜卦
 carton	5	'kɑ:tn	n. 硬纸盒, 纸板箱	[化] 卡纸
 cartoner	10	'kɑ:tәnә	n. 纸板包装机
 cartoning	10	'kɑ:tәniŋ	纸盒[箱]成形
-cartons	10	ˈkɑ:tənz	n. 尤指装食品或液体的)硬纸盒( carton的复数形式 ); 塑料盒; 硬纸盒（或塑料盒）所装物品; 纸板盒
+cartons	5	ˈkɑ:tənz	n. 尤指装食品或液体的)硬纸盒( carton的复数形式 ); 塑料盒; 硬纸盒（或塑料盒）所装物品; 纸板盒
 cartoon	4	kɑ:'tu:n	n. 卡通画, 漫画	v. 画漫画
 cartoon strip	4	kɑ:ˈtu:n strip	连环漫画
 cartoonish	8	kɑ:'tu:nɪʃ	a. 动画片似的
 cartoonist	6	kɑ:'tu:nist	n. 漫画家
-cartoonists	10	kɑ:ˈtu:nists	n. 漫画家( cartoonist的复数形式 )
+cartoonists	6	kɑ:ˈtu:nists	n. 漫画家( cartoonist的复数形式 )
 cartop	10	'kɑ:tɔp	a. (大小和重量)可置于车顶上运送的
 cartophily	10	kɑ:'tɔfili	n. 集香烟牌子(一种爱好,指收集、整理并研究香烟盒内所附的画片)
 cartopper	10	'kɑ:tɔpә	n. 可放在汽车顶之小舟
@@ -2676,15 +2676,15 @@ cartose	10	'kɑ:tәus	卡尔透斯(碳水化物混合液)
 cartouche	9	kɑ:'tu:ʃ	n. 涡卷饰, 椭圆形图形, 火药筒
 cartouches	10	kɑː'tuːʃ	n. 椭圆形轮廓；漩涡装饰；装饰镜板	n. (Cartouche)人名；(法)卡图什
 cartridge	5	'kɑ:tridʒ	n. 弹药筒, 弹药, 一卷软片, 墨粉鼓	[计] 盒式磁带机
-cartridges	10	'kɑ:trɪdʒɪz	n. 子弹( cartridge的复数形式 ); （打印机的）墨盒; 录音带盒; （唱机的）唱头
+cartridges	5	'kɑ:trɪdʒɪz	n. 子弹( cartridge的复数形式 ); （打印机的）墨盒; 录音带盒; （唱机的）唱头
 cartularies	10	'kɑ:tʃjʊlərɪz	n. 特许权登录簿, 房地产契据册, 档案保管处( cartulary的名词复数 )
 cartulary	10	'kɑ:tjulәri	n. 契据集, 契据登记簿
 cartvision	10	'kɑ:tviʒәn	卷盘式电视
 cartway	10	'kɑːtweɪ	n. ＝ cart-road
 cartwheel	8	'kɑ:thwi:l	n. 车轮(货车的车轮), 侧手翻
-cartwheeled	10	'kɑːtwiːl	n. 车轮；横翻筋斗；一元银币（美金）
-cartwheeling	10	'kɑːtwiːl	n. 车轮；横翻筋斗；一元银币（美金）
-cartwheels	10	ˈkɑ:twi:lz	n. （大车）车轮( cartwheel的名词复数 ); 侧手翻, 侧身筋斗
+cartwheeled	8	'kɑːtwiːl	n. 车轮；横翻筋斗；一元银币（美金）
+cartwheeling	8	'kɑːtwiːl	n. 车轮；横翻筋斗；一元银币（美金）
+cartwheels	8	ˈkɑ:twi:lz	n. （大车）车轮( cartwheel的名词复数 ); 侧手翻, 侧身筋斗
 cartwright	7	'kɑ:trait	n. 车匠
 carty	9		卡蒂（人名）
 carucage	10	'kærjjkidʒ	n. (旧时英国的)犁头税, 每一卡勒凯特的土地税
@@ -2704,17 +2704,17 @@ carve out	3		开辟
 carve up	3		瓜分, 划分
 carve-out	10	'kɑ:v'aʊt	公司的某一部门独立出来成立新公司并在首次发行股票时出售部分股票的过程
 carve-up	10	kɑ:v ʌp	n. 瓜分; 分赃
-carved	5		a. 有雕刻的
+carved	3		a. 有雕刻的
 carvel	10	'kɑ:vәl	(=caravel)n.轻快帆船
 carvel-built	10	'kɑ:vәl,bilt	a. 以平铺法钉造的,外板平接的
-carven	10	'kɑ:vn	caeve的过去分词
+carven	3	'kɑ:vn	caeve的过去分词	v. 雕刻, 切开
 carveol	10	'kɑ:viәul	香芹醇, 葛缕醇
 carver	6	'kɑ:vә	n. 雕刻匠, 雕工, 切肉刀	[医] 雕刻器
 carvery	9		烤肉餐馆
-carves	10	kɑ:vz	v. 切, 切碎( carve的第三人称单数 ); 雕刻; 艰苦创业, 奋斗取得（事业、名声等）
+carves	3	kɑ:vz	v. 切, 切碎( carve的第三人称单数 ); 雕刻; 艰苦创业, 奋斗取得（事业、名声等）
 carvestrene	10	,kɑ:'vestri:n	非活性枞萜, 消旋枞油烯, 香芹萜
 carveterpin	10	kɑ:'vetәpin	香芹萜二醇
-carving	5	'kɑ:viŋ	n. 雕刻品, 雕刻, 雕刻术
+carving	3	'kɑ:viŋ	n. 雕刻品, 雕刻, 雕刻术
 carvoeila	10	'kɑ:vәeilә	电气岩
 carvone	10	'kɑ:vәun	香芹酮
 carvoxime	10	'kɑ:vәksi:m	香芹(酮)肟
@@ -2759,7 +2759,7 @@ carzinocidin	10	,kɑ:zi'nɔsidin	(=carcinocidin)消癌菌素
 carzinomycin	10	'kɑ:zinәu'maisin	n. 癌霉素	[化] 癌霉素
 carzinophillin	10	kɑ:zinәu'filin	嗜癌菌素
 carzinostatin	10	,kɑ:zinәu'steitin	制癌菌素, 嗜癌素
-cas	8		abbr. 中国科学院（Chinese Academy of Sciences）
+cas	4		abbr. 中国科学院（Chinese Academy of Sciences）
 casa	7	'kɑ:sә	abbr. 天文学高级研究中心（Centre for Advanced Study of Astronomy）
 casaba	10	kә'sɑ:bә	n. 卡萨巴甜瓜
 casablanca	7	,kæsә'blæŋkә	n. 卡萨布蓝卡
@@ -2769,7 +2769,7 @@ casava	10	kә'sɑ:vә	n. (cassava之变体)木薯属植物, 树薯粉
 casbah	9	'kɑ:zbɑ:	n. 阿拉伯式之宫廷
 cascabel	10	'kæskәbel	n. 炮的尾钮, 响尾蛇, 球形穿孔的铃
 cascade	6	kæ'skeid	n. 小瀑布, 瀑布状物	vi. 成瀑布落下	[计] 层叠, 级联
-cascading	8		[计] 级联
+cascading	6		[计] 级联
 cascadite	10	'kæskә,dait	橄云煌岩
 cascado	10	kæs'kɑ:dәu	牛丝虫病
 cascalho	10	kɑ:'skɑ:ljәj	n. (巴西一带含钻石或金的)砂石沉积物
@@ -2782,13 +2782,13 @@ cascode	10	'kæskәud	射地-基地放大器, 共发共基放大器
 cascophen	10	'kæskәfәn	酚醛树脂粘合剂
 cascorez	10	'kæskәrez	聚乙酸乙烯酯悬浮体粘合剂
 case	1	keis	n. 情形, 情况, 箱, 容器, 事实, 病例, 案例, 框子	vt. 装箱, 包盖
-case bound	3		(书籍)精装的
+case bound	2		(书籍)精装的
 case by case	1	keis bai keis	n. 具体问题具体分析，就事论事
 case dough	4		(留出的)应急钱
 case in point	1	keis in pɔint	例证
 case knife	3		餐刀, 带鞘小刀
 case officer	1		案件负责人；情报机构官员
-case shot	2	keis ʃɔt	霰弹; 群子弹
+case shot	1	keis ʃɔt	霰弹; 群子弹
 case study	1		[计] 实例研究, 情况研究	[经] 案例研究
 case-by-case	10	'keɪsb'aɪk'eɪs	逐项给予
 case-control	10	'keɪskəntr'əʊl	病例对照
@@ -2803,7 +2803,7 @@ caseated	10	'keɪsɪeɪt	vi. 干酪化, 发生干酪样变；干酪性坏死
 caseates	10	'keɪsɪeɪt	vi. 干酪化, 发生干酪样变；干酪性坏死
 caseation	10	,keisi'eiʃәn	n. 干酪样变, 干酪化
 casebook	9	'keisbuk	n. 个案病例记录簿	[医] 病案簿
-casebooks	10	'keɪsbʊk	n. 个案记录簿；专题汇编集；病案簿
+casebooks	9	'keɪsbʊk	n. 个案记录簿；专题汇编集；病案簿
 casebound	10	'keisbajnd	a. (书籍)精装的
 cased	9	keist	v. 包装；装入（case的过去式和过去分词形式）
 casefy	10	'keisi,fai	v. (使)变成干酪一般
@@ -2815,7 +2815,7 @@ caseload	6	'keislәjd	[法] 工作量, 承办案件数
 casemate	10	'keismeit	n. 暗炮台, 炮塔
 casemated	10	'keis,meitid	a. 设有炮塔的, 有暗炮台的；设防坚固的
 casement	7	'keismәnt	n. 窗, 玻璃窗
-casements	10	ˈkeismənts	n. 窗扉( casement的复数形式 )
+casements	7	ˈkeismənts	n. 窗扉( casement的复数形式 )	n. 窗, 玻璃窗
 caseoma	10	'keisi'әumә	干酪状结核瘤
 caseophile	10	'keisiәfail	n. 嗜干酪者
 caseous	10	'keisiәs	a. 干酪的	[医] 干酪样的
@@ -2848,31 +2848,31 @@ cashbox	9	'kæʃbɒks	n. 钱箱
 cashboy	10	'kæʃbɒi	n. 传递现款的小孩
 cashcard	10	'kæʃkɑ:d	n. 现金卡，提款卡
 cashe	10	'kæʃә	藏镭器
-cashed	10	kæʃt	v. 把支票兑换成现金( cash的过去式 )
-cashes	10	kæʃiz	v. 把支票兑换成现金( cash的第三人称单数 )
+cashed	2	kæʃt	v. 把支票兑换成现金( cash的过去式 )	n. 现金	vt. 兑现
+cashes	2	kæʃiz	v. 把支票兑换成现金( cash的第三人称单数 )
 cashew	7	'kæʃu:	n. 腰果树, 腰果	[化] ┐如树; 腰果树
-cashews	10	ˈkæʃu:z	n. 腰果, 腰果树( cashew的复数形式 )
+cashews	7	ˈkæʃu:z	n. 腰果, 腰果树( cashew的复数形式 )
 cashflow	8	'kæʃfləʊ	vi. 现金流转
 cashier	6	kæ'ʃiә	n. 出纳员	[经] 司库, 出纳员, 收支员
-cashiered	10	kæˈʃiəd	v. 革除（军官）职务( cashier的过去式 )
+cashiered	6	kæˈʃiəd	v. 革除（军官）职务( cashier的过去式 )
 cashierer	10	kæ'ʃɪə; kə-	n. (商店等的)出纳员；出纳主任；(银行或公司的)司库
-cashiering	10	kæˈʃiərɪŋ	v. 革除（军官）职务( cashier的现在分词 )
-cashiers	10	kæˈʃiəz	n. 出纳员( cashier的名词复数 )
+cashiering	6	kæˈʃiərɪŋ	v. 革除（军官）职务( cashier的现在分词 )
+cashiers	6	kæˈʃiəz	n. 出纳员( cashier的名词复数 )
 cashless	9	'kæʃlis	a. 无现款的,无现金的,无钱的
 cashmere	6	'kæʃmiә	n. 开士米, 山羊绒	[化] 山羊绒; 开斯米绒
 cashpoint	9		[经] 一种电脑化的付现机
 casimire	10	'kæsimiә(r)	n. 薄毛呢
 casimiroine	10	,kæsimi'rәui:n	咖锡碱
 casing	6	'keisiŋ	n. 箱, 盒, 包装, 框, 套管	[化] 汽车外胎
-casings	10	'keɪsɪŋz	n. 框( casing的名词复数 ); 壳; 罩; 套
+casings	6	'keɪsɪŋz	n. 框( casing的名词复数 ); 壳; 罩; 套
 casino	4	kә'si:nәu	n. 卡西诺赌场, 卡西诺牌戏
 casio	9		n. 卡西欧（日本电子品牌）
 casita	10	kә'si:tә	n. 小屋
 casiumbiotite	10	,kæsiәmbi'ɔtait	铯黑云母
 cask	7	kæsk. kɑ:sk	n. 桶, 木桶	vt. 装入桶内
 casket	5	'kɑ:skit	n. 首饰盒, 小箱, 匣子, 棺材
-caskets	10	ˈkɑ:skits	n. 首饰盒, 匣子, <美>棺材( casket的复数形式 )
-casks	10	kæsks	n. （尤指盛酒精饮料的）桶( cask的复数形式 ); 一桶的量
+caskets	5	ˈkɑ:skits	n. 首饰盒, 匣子, <美>棺材( casket的复数形式 )
+casks	7	kæsks	n. （尤指盛酒精饮料的）桶( cask的复数形式 ); 一桶的量
 caslox	10	'kæzlɔks	合成树脂结合剂
 caspar	6	'kæspə	n. 卡斯帕（《圣经》中三哲士之一, 等于Gaspar）
 casper	10	'kæspә(r)	一个卡通造型, 为一可爱的小精灵
@@ -2896,13 +2896,13 @@ casse	10	kæs	<法>n.(某些酒的)变质
 cassel	9	'kæsәl	卡塞尔[德意志联邦共和国东部城市]
 cassell	8		n. (Cassell)人名；(法)卡塞尔；(英)卡斯尔；(西)卡塞利
 casserole	5	'kæsәrәul	n. 餐桌上用有盖的焙盘, 砂锅菜	[化] 勺皿
-casseroled	10	'kæsərəʊl	n. 勺皿；砂锅菜；餐桌上用有盖的焙盘	vi. 用焙盘焙
-casseroles	10	ˈkæsəˌrəʊlz	n. 焙盘( casserole的复数形式 ); 砂锅; 焙盘菜; 砂锅菜
-casseroling	10	'kæsərəʊl	n. 勺皿；砂锅菜；餐桌上用有盖的焙盘	vi. 用焙盘焙
+casseroled	5	'kæsərəʊl	n. 勺皿；砂锅菜；餐桌上用有盖的焙盘	vi. 用焙盘焙
+casseroles	5	ˈkæsəˌrəʊlz	n. 焙盘( casserole的复数形式 ); 砂锅; 焙盘菜; 砂锅菜
+casseroling	5	'kæsərəʊl	n. 勺皿；砂锅菜；餐桌上用有盖的焙盘	vi. 用焙盘焙
 cassette	4	kæ'set	n. 盒式磁带, 珠宝箱, 暗盒	[计] 字盒
 cassette player	4	kəˈset ˈpleɪə	n. 卡式录音
 cassette tape recorder	4		盒式磁带录音机
-cassettes	10	kəˈsets	n. 盒式录音带( cassette的复数形式 ); 盒式磁带; 卡式磁带; （胶片）暗盒
+cassettes	4	kəˈsets	n. 盒式录音带( cassette的复数形式 ); 盒式磁带; 卡式磁带; （胶片）暗盒
 cassia	9	'kæsiә	n. 肉桂	[医] 桂皮, 肉桂, 中国桂皮
 cassiachromone	10	kæsiә'krɔmɔn	决明色酮, 羟基甲基氧丙基苯并吡喃酮
 cassideous	10	kæ'sidiәs	盔状的
@@ -2923,8 +2923,8 @@ cassis	9	'kæsis	n. 产于欧洲的黑醋栗, 黑醋栗所酿的酒
 cassiterite	10	kә'sitәrait	n. 锡石	[化] 锡石
 cassius	9	'kæsjәs	n. 卡西乌斯（罗马共和国末期的将领）
 cassock	8	'kæsәk	n. 法衣, 袈裟
-cassocked	10	'kæsəkt	a. 身着法衣的
-cassocks	10	'kæsəks	n. （教士穿的黑色或红色的）长袍( cassock的复数形式 ); 法衣
+cassocked	8	'kæsəkt	a. 身着法衣的
+cassocks	8	'kæsəks	n. （教士穿的黑色或红色的）长袍( cassock的复数形式 ); 法衣
 casson	8		n. (Casson)人名；(法、西)卡松；(英)卡森
 cassoulet	8	,kæsu'lei	n. 豆焖肉
 cassowaries	10	ˈkæsəwɛəriz	n. 食火鸡( cassowary的名词复数 )
@@ -2960,10 +2960,10 @@ castalogne	10	kæstә'lɔ^nә	卡斯塔隆毛毯呢
 castana	10	kæ'stænә	巴西干果树
 castaneous	10	kæs'teiniәs	a. 栗色的
 castanet	8	.kæstә'net	n. 响板(用硬木或象牙制成的)
-castanets	10	,kæstә'nets	n. 响板
+castanets	8	,kæstә'nets	n. 响板
 castanite	10	'kæstәnait	褐铁矾
 castaway	8	'kɑ:stәwei	n. 被抛弃的人, 坐船遇难者	a. 被抛弃的, 遭难的
-castaways	10	ˈkɑ:stəweiz	n. 被抛弃的人, 坐船遇难者, 漂流者( castaway的复数形式 )
+castaways	8	ˈkɑ:stəweiz	n. 被抛弃的人, 坐船遇难者, 漂流者( castaway的复数形式 )
 caste	5	kæst. kɑ:st	n. 印度的种姓制度, (排他的)社会团体
 casteism	10	'kɑ:stɪzəm	n. （印度的）种性制度
 casteless	10	'kɑ:stles	a. 没有社会阶级的, （在印度）不属于任何阶级的
@@ -2980,12 +2980,12 @@ castello	9		n. (Castello)人名；(西)卡斯特略；(法、芬、意)卡斯泰
 castelnau	8		n. (Castelnau)人名；(法)卡斯泰尔诺
 caster	7	'kæstә. 'kɑ:stә	n. 投手, (家具的)脚轮, 调味瓶	[机] 后倾角
 caster sugar	7	ˈkɑ:stə ˈʃuɡə	n. 细白砂糖
-castes	10	'kɑ:sts	n. 印度的社会等级( caste的复数形式 ); 任何排他的社会阶层; 种姓（按照血统、阶级、财富等严格区分的社会制度）
+castes	5	'kɑ:sts	n. 印度的社会等级( caste的复数形式 ); 任何排他的社会阶层; 种姓（按照血统、阶级、财富等严格区分的社会制度）
 castice	10	'kæstis	n. 在东印度群岛出生和居住的葡萄牙人
 castigate	7	'kæstigeit	vt. 惩罚, 苛评, 修订
-castigated	10	ˈkæstɪˌgeɪtid	v. 严厉责骂、批评或惩罚（某人）( castigate的过去式 )
-castigates	10	ˈkæstɪˌgeɪts	v. 严厉责骂、批评或惩罚（某人）( castigate的第三人称单数 )
-castigating	10	ˈkæstɪˌgeɪtɪŋ	v. 严厉责骂、批评或惩罚（某人）( castigate的现在分词 )
+castigated	7	ˈkæstɪˌgeɪtid	v. 严厉责骂、批评或惩罚（某人）( castigate的过去式 )
+castigates	7	ˈkæstɪˌgeɪts	v. 严厉责骂、批评或惩罚（某人）( castigate的第三人称单数 )
+castigating	7	ˈkæstɪˌgeɪtɪŋ	v. 严厉责骂、批评或惩罚（某人）( castigate的现在分词 )
 castigation	9	.kæsti'geiʃәn	n. 惩罚, 苛评, 修订
 castigatory	10	'kæstigәtәri	a. 申斥的, 惩罚的, 修订的
 castile	8	kæs'ti:l	[常castile ]用橄榄油和碱制成的, 卡斯提尔(古代西班牙北部一王国)
@@ -2993,17 +2993,17 @@ castilian	8	kæ'stiljәn	a. 卡斯蒂利亚的	n. 卡斯蒂利亚人, 卡斯蒂�
 castillite	10	'kæsti,lait	杂斑铜矿
 castillo	9		n. 卡斯蒂略（人名）
 castilloa	10	kæsti'lәuә	美胶树
-casting	5	'kɑ:stiŋ	n. 投掷, 铸成品, 角色分配	[化] 浇铸; 铸品
-casting couch	5	ˈkæstɪŋ kautʃ	n. 本意就是“角色分配躺椅”, 是一种非正式的用法, 就相当于我们常说的“潜规则”
-casting director	5	ˈkæstɪŋ diˈrektə	n. 负责挑选演员的人, 星探
-castings	10	'kɑ:stɪŋs	n. 铸造（物）( casting的复数形式 ); 角色的分派; 投; 放弃
+casting	3	'kɑ:stiŋ	n. 投掷, 铸成品, 角色分配	[化] 浇铸; 铸品
+casting couch	3	ˈkæstɪŋ kautʃ	n. 本意就是“角色分配躺椅”, 是一种非正式的用法, 就相当于我们常说的“潜规则”
+casting director	3	ˈkæstɪŋ diˈrektə	n. 负责挑选演员的人, 星探
+castings	3	'kɑ:stɪŋs	n. 铸造（物）( casting的复数形式 ); 角色的分派; 投; 放弃
 castle	2	'kæsl. 'kɑ:sl	n. 城堡, 象棋中的车	vt. 置于城堡中, 盘踞于
 castle-guard	10	'kɑ:sl^ɑ:d	n. 佃农在战时防卫城堡之义务
-castled	10	'kɑ:sld	a. 有城堡的, 如城堡的
+castled	2	'kɑ:sld	a. 有城堡的, 如城堡的
 castlereagh	8		n. (Castlereagh)人名；(英)卡斯尔雷
-castles	10	ˈkɑ:slz	n. 城堡, 堡垒( castle的名词复数 )
+castles	2	ˈkɑ:slz	n. 城堡, 堡垒( castle的名词复数 )
 castleton	9		n. (Castleton)人名；(英)卡斯尔顿
-castling	10	'ka:stlɪŋ	n. 王车易位
+castling	2	'ka:stlɪŋ	n. 王车易位
 castnet	10	'kɑ:stnet	n. (撒出后又立即收回的)撒网
 castock	10	'kæstәk	n. <苏>白菜梗
 castoff	10	'kɑ:stɒf	n. 被丢弃的人	[计] 封锁消息
@@ -3016,14 +3016,14 @@ castoreum	10	kæs'tɔ:riәm	n. 海狸香( 海狸性腺产生的一种浓味香�
 castoria	10	kæs'tɔ:riә	卡斯托里阿(成药, 小儿轻泻剂)
 castorin	10	'kæstәrin	海狸香素
 castorite	10	'kæstә,rait	透锂长石
-castors	10	'kɑ:stəz	n. （家具的）小脚轮( castor的复数形式 ); 调味品瓶
+castors	7	'kɑ:stəz	n. （家具的）小脚轮( castor的复数形式 ); 调味品瓶
 castory	10	'kæstәri	海狸香
 castrametation	10	,kæstrәmә'teiʃәn	n. 设置军营, 营址设置术
 castrate	7	'kæstreit	vt. 阉割, 删除, 使丧失力量(或效果)	[医] 去生殖腺者, 阉者, 阉, 阉割
-castrated	9	ˈkæsˌtreɪtid	a. [医]去势的, 阉割的, 去雄的	v. 阉割（动物、人）( castrate的过去式 )
-castrates	10	ˈkæsˌtreɪts	v. 阉割（动物、人）( castrate的第三人称单数 )
+castrated	7	ˈkæsˌtreɪtid	a. [医]去势的, 阉割的, 去雄的	v. 阉割（动物、人）( castrate的过去式 )
+castrates	7	ˈkæsˌtreɪts	v. 阉割（动物、人）( castrate的第三人称单数 )
 castrati	10	kæ'strɑ:ti:	n. 阉人歌手（castrato的复数）	n. (Castrati)人名；(意)卡斯特拉蒂
-castrating	10	ˈkæsˌtreɪtɪŋ	v. 阉割（动物、人）( castrate的现在分词 )
+castrating	7	ˈkæsˌtreɪtɪŋ	v. 阉割（动物、人）( castrate的现在分词 )
 castration	7	kæ'streiʃәn	n. 去雄蕊, 修正, 阉割	[医] 阉, 阉割(睾丸或卵巢切除术)
 castrative	10	'kæstreitiv	a. 产生阉割效果的
 castrato	9	kæs'trɑ:tәu	n. 被阉的男歌手
@@ -3036,7 +3036,7 @@ casualization	10	,kæʒjjәlai'zeiʃәn; -li'z-	n. 转为雇用临时工制, 雇
 casualize	10	'kæʒjjәlaiz	vt.将(正式工)转为临时工
 casually	4	'kæʒjuәli	adv. 偶然地, 临时地, 随便地
 casualness	8		n. 偶然
-casuals	10	ˈkæʒjuəlz	n. [复数]便鞋( casual的复数形式 ); [军事]待命士兵; 没有固定工作的劳动者; [英国英语][亦作C-]（穿着休
+casuals	3	ˈkæʒjuəlz	n. [复数]便鞋( casual的复数形式 ); [军事]待命士兵; 没有固定工作的劳动者; [英国英语][亦作C-]（穿着休
 casualty	3	'kæʒjuәlti	n. 意外事故, 伤亡, 受害者	[化] 事故
 casualty department	3	ˈkæʒjuəlti diˈpɑ:tmənt	n. （医院专门负责救护事故、灾害伤者的部门）
 casuarina	10	.kæʒuә'ri:nә	n. 木麻黄
@@ -3097,9 +3097,9 @@ catacline	10	'kætә,klain	下倾型
 cataclysm	7	'kætәklizm	n. 大洪水, 地震, (社会政治的)大变动	[医] 渗出, 渗液, 猝变, 聚变
 cataclysmal	10	,kætә'klizmәl	a. 洪水的, 灾变的, 政治和社会大变动的
 cataclysmic	7	,kætә'klizmik	a. 洪水的, 灾变的, 政治和社会大变动的
-cataclysms	10	ˈkætəˌklɪzəmz	n. （突然降临的）大灾难( cataclysm的复数形式 )
+cataclysms	7	ˈkætəˌklɪzəmz	n. （突然降临的）大灾难( cataclysm的复数形式 )
 catacomb	8	'kætәkәum	n. 地下墓穴, 地窖
-catacombs	10	ˈkætəku:mz	n. 地下墓穴, 陵寝
+catacombs	8	ˈkætəku:mz	n. 地下墓穴, 陵寝
 catacorolla	10	,kætәkә'rɔlә	副花冠
 catacoustics	10	kætә'ku:stiks	n. 回音学
 catacrotism	10	kætә'krәutizm	降线-波脉(现象)
@@ -3130,10 +3130,10 @@ cataloger	9		[计] 编目程序
 catalogia	10	kætә'lɔdʒiә	言语重复
 cataloging	9		[计] 编目
 catalogue	3	'kætәlɒg	n. 目录, 大学情况一览	vt. 编入目录
-catalogued	10	'kætəlɒgd	v. 为…编目录( catalogue的过去式和过去分词 ); 登记分类; 记载; 登记（某人、某事等的详情）
+catalogued	3	'kætəlɒgd	v. 为…编目录( catalogue的过去式和过去分词 ); 登记分类; 记载; 登记（某人、某事等的详情）
 cataloguer	9		n. 编目人
-catalogues	10	ˈkætəlɔɡz	v. 为…编目录( catalogue的第三人称单数 ); 登记分类; 记载; 登记（某人、某事等的详情）
-cataloguing	8	'kætəlɒɡɪŋ	v. 为…编目录( catalogue的现在分词 ); 登记分类; 记载; 登记（某人、某事等的详情）
+catalogues	3	ˈkætəlɔɡz	v. 为…编目录( catalogue的第三人称单数 ); 登记分类; 记载; 登记（某人、某事等的详情）
+cataloguing	3	'kætəlɒɡɪŋ	v. 为…编目录( catalogue的现在分词 ); 登记分类; 记载; 登记（某人、某事等的详情）
 cataloid	10	'kætәlɔid	胶体二氧化硅
 catalonia	8	,kætә'lәjniә	n. 加泰罗尼亚（西班牙东北地方）
 catalonian	9	,kætə'ləuniən	n. 加泰罗尼亚；加泰罗尼亚人；加泰罗尼亚语	a. 加泰罗尼亚的
@@ -3145,17 +3145,17 @@ catalysagen	10	kә'tæli,seidʒәn	催化剂原, 触媒原
 catalysant	10	kә'tælisәnt	被催化物
 catalysate	10	kә'tæli,seit	催化产物
 catalyse	8	ˈkætəlaɪz	v. 催化, 促成
-catalyses	10	kəˈtælɪsɪsiz	v. 催化, 促成( catalyse的第三人称单数 )	n. 催化作用( catalysis的名词复数 )
+catalyses	8	kəˈtælɪsɪsiz	v. 催化, 促成( catalyse的第三人称单数 )	n. 催化作用( catalysis的名词复数 )
 catalysis	9	kә'tælisis	n. 刺激(或促进)作用, 催化作用	[化] 催化; 催化作用; 接触作用
 catalyst	5	'kætәlist	n. 触媒, 接触剂, 催化剂, 刺激因素, 促进因素	[计] 催化剂
-catalysts	10	'kætəlɪsts	n. <化>催化剂( catalyst的复数形式 ); 触媒; 促进因素; 有感染力的人
+catalysts	5	'kætəlɪsts	n. <化>催化剂( catalyst的复数形式 ); 触媒; 促进因素; 有感染力的人
 catalytic	6	.kætә'litik	a. 催化的	[医] 催化的
 catalyze	7	'kætәlaiz	vt. 催化, 促进, 刺激	[医] 催化
-catalyzed	10	ˈkætəlaizd	v. 催化, 促进( catalyze的过去式和过去分词 )
+catalyzed	7	ˈkætəlaizd	v. 催化, 促进( catalyze的过去式和过去分词 )
 catalyzer	10	'kætәlaizә	n. 催化剂	[化] 催化剂
-catalyzes	10	ˈkætəlaiziz	v. 催化, 促进( catalyze的第三人称单数 )
+catalyzes	7	ˈkætəlaiziz	v. 催化, 促进( catalyze的第三人称单数 )
 catamaran	8	.kætәmә'ræn	n. 双体船, 筏
-catamarans	10	kætəmə'rænz	n. 双体船, 筏( catamaran的复数形式 )
+catamarans	8	kætəmə'rænz	n. 双体船, 筏( catamaran的复数形式 )
 catamenia	10	.kætә'mi:niә	n. 月经	[医] 月经
 catamite	10	'kætәmait	n. 娈童
 catamnesis	10	,kætәm'ni:sis	n. 诊后病历
@@ -3190,11 +3190,11 @@ catapoint	10	'kætә,pɔint	回声点
 catapophysis	10	kætә'pɔfisis	骨突
 cataposis	10	kætә'pɔsis	咽下
 catapult	7	'kætәpʌlt	n. 弹射器, 弹弓, 弩炮	vt. 发射
-catapulted	10	ˈkætəˌpʌltid	v. 用弩炮发射( catapult的过去式 )
-catapulting	10	ˈkætəˌpʌltɪŋ	v. 用弩炮发射( catapult的现在分词 )
-catapults	10	ˈkætəˌpʌlts	n. （小孩玩的）弹弓( catapult的名词复数 ); 石弩, 弩炮
+catapulted	7	ˈkætəˌpʌltid	v. 用弩炮发射( catapult的过去式 )	n. 弹射器, 弹弓, 弩炮	vt. 发射
+catapulting	7	ˈkætəˌpʌltɪŋ	v. 用弩炮发射( catapult的现在分词 )
+catapults	7	ˈkætəˌpʌlts	n. （小孩玩的）弹弓( catapult的名词复数 ); 石弩, 弩炮
 cataract	6	'kætәrækt	n. 大瀑布, 奔流, 暴雨, 白内障	[医] 内障, 白内障
-cataracts	10	'kætərækts	n. 大瀑布( cataract的复数形式 ); <医>白内障
+cataracts	6	'kætərækts	n. 大瀑布( cataract的复数形式 ); <医>白内障
 cataricrotic	10	kætәrә'krɔtik	降线三波(脉)的
 catarinite	10	,kætә'ri:nait	镍铁陨星
 catarobia	10	kætә'rɔbaiә	清水生物
@@ -3205,7 +3205,7 @@ catastaltic	10	kætә'stæltik	抑制的, 抑制剂
 catastasis	10	kә'tæstәsis	n. (古代戏剧)高潮前的情节发展, (修辞中的)叙述, 高潮
 catastate	10	'kætәsteit	分解代谢产物
 catastrophe	4	kә'tæstrәfi	n. 大灾难, 大祸	[化] 突变
-catastrophes	10	kə'tæstrəfɪz	n. 灾祸( catastrophe的复数形式 ); 灾难; 不幸事件; 困难
+catastrophes	4	kə'tæstrəfɪz	n. 灾祸( catastrophe的复数形式 ); 灾难; 不幸事件; 困难
 catastrophic	5	.kætә'strɒfik	a. 悲惨的, 灾难的
 catastrophically	8		灾难性地
 catastrophism	9	kә'tæstrәfizәm	n. 灾变说
@@ -3224,7 +3224,7 @@ catawbas	10	kə'tɔ:bə	n. 卡托巴葡萄（产于美国东部）；卡托巴�
 catbird	9	'kætbә:d	n. 北美猫鸟
 catboat	10	'kætbәut	n. 单桅帆船
 catcall	8	'kætkɒ:l	n. 不满之声, 嘘声	v. 发嘘声
-catcalls	10	'kætkɔːl	n. 嘘声；不满之声；喝倒采	vi. 发嘘声；发尖叫声	vt. 发嘘声
+catcalls	8	'kætkɔːl	n. 嘘声；不满之声；喝倒采	vi. 发嘘声；发尖叫声	vt. 发嘘声
 catch	1	kætʃ	n. 捕捉, 陷阱, 捕捉之物, 抓, 拉手	vt. 捕捉, 赶上, 感染, 听清楚	vi. 抓住, 燃着
 catch a boat	2		赶上船
 catch a chill	4		感冒,着凉
@@ -3263,10 +3263,10 @@ catchcry	10	'kætʃkrai	n. 引起别人注意的话
 catchdrain	10	kætʃd'reɪn	集水沟, 截水沟
 catched	10	kætʃ	vt. 抓住, 握住：；捉住；逮捕；俘获：	vi. 接；抓住, 握住：；(被)抓住；(被)钩住；(被)夹住：	n. 抓；捕捉；捕获；捕获物
 catcher	5	'kætʃә	n. 捕手, 捕捉器	[化] 受器; 接受器
-catchers	10	ˈkætʃəz	n. 捕手, 捕捉器, [棒球]接球手( catcher的复数形式 )
+catchers	5	ˈkætʃəz	n. 捕手, 捕捉器, [棒球]接球手( catcher的复数形式 )
 catchfly	10	'kætʃflai	n. 捕蝇植物
-catchier	10	ˈkætʃiə	a. （曲调、歌曲）容易记住的( catchy的比较级 )
-catching	8	'kætʃiŋ	a. 易传染的, 有魅力的, 吸引人的
+catchier	7	ˈkætʃiə	a. （曲调、歌曲）容易记住的( catchy的比较级 )
+catching	1	'kætʃiŋ	a. 易传染的, 有魅力的, 吸引人的
 catchline	10	ˈkætʃlaɪn	n. 标语, 广告上或演讲词中用以吸引注意力的措辞
 catchment	6	'kætʃmәnt	n. 排水区, 集水, 流域
 catchpenny	10	'kætʃ.peni	a. 不值钱的, 招徕的	n. 不值钱的商品
@@ -3290,12 +3290,12 @@ catechin	9	'kætitʃin, -kin	[化] 儿茶素	[医] 儿茶素, 儿茶酸
 catechise	10	'kætikaiz	v. 问答式教授, 盘问
 catechism	7	'kætikizm	n. (基督教的)教理问答, 一套问答
 catechismal	10	,kæti'kizməl	a. catechism的变形
-catechisms	10	'kætəkɪzəmz	n. 教义问答（手册）( catechism的复数形式 ); 一系列提问
+catechisms	7	'kætəkɪzəmz	n. 教义问答（手册）( catechism的复数形式 ); 一系列提问
 catechist	8	'kætikist	n. 传授基本教义的人, 盘问者
 catechize	9	'kætikaiz	vt. 用问答法传授教义, 盘问
-catechized	10	ˈkætikaizd	v. 问答式讲授( catechize的过去式和过去分词 )
-catechizes	10	ˈkætikaiziz	v. 问答式讲授( catechize的第三人称单数 )
-catechizing	10	ˈkætikaizɪŋ	v. 问答式讲授( catechize的现在分词 )
+catechized	9	ˈkætikaizd	v. 问答式讲授( catechize的过去式和过去分词 )
+catechizes	9	ˈkætikaiziz	v. 问答式讲授( catechize的第三人称单数 )
+catechizing	9	ˈkætikaizɪŋ	v. 问答式讲授( catechize的现在分词 )
 catechol	10	'kætitʃәul	n. 儿茶酚, 苯邻二酚	[化] 儿茶酚
 catecholamine	9	,kæti'kәjlәmi:n	n. 儿茶酚胺, 邻苯二酚胺	[化] 儿茶酚胺
 catechu	10	'kætitʃu:	n. 儿茶	[医] 儿茶
@@ -3311,9 +3311,9 @@ categorise	6	'kæti^әraiz	vt. 分类, 归类
 categorist	10	,kætiɡərai'zeiʃən; -ri'z-	n. categorize的变形
 categorization	6		[计] 归类, 分类	[经] 分门别类
 categorize	5	'kæti^әraiz	vt. 分类, 归类
-categorized	9	ˈkætɪgəˌraɪzd	v. 把…归类, 把…列作( categorize的过去式和过去分词 )
-categorizes	10	ˈkætɪgəˌraɪziz	v. 把…归类, 把…列作( categorize的第三人称单数 )
-categorizing	10	ˈkætɪgəˌraɪzɪŋ	v. 把…归类, 把…列作( categorize的现在分词 )
+categorized	5	ˈkætɪgəˌraɪzd	v. 把…归类, 把…列作( categorize的过去式和过去分词 )
+categorizes	5	ˈkætɪgəˌraɪziz	v. 把…归类, 把…列作( categorize的第三人称单数 )
+categorizing	5	ˈkætɪgəˌraɪzɪŋ	v. 把…归类, 把…列作( categorize的现在分词 )
 category	2	'kætigәri	n. 种类, 类项	[计] 分类
 category a	2		un. A类
 catelectrotonus	10	,kætilek'trɔtәnәs	阴极(电)紧张
@@ -3337,17 +3337,17 @@ cater to	3		迎合
 cateran	10	'kætәrәn	n. 劫匪, 山贼
 catercorner	10	'kætә.kɒ:nә	a. 成对角线的, 斜的	adv. 成对角线地, 斜地
 catercornered	10	ˊkætәkɒːnәd	adv. 对角线的
-catered	10	ˈkeitəd	v. 提供饮食及服务( cater的过去式和过去分词 ); 满足需要, 适合
+catered	3	ˈkeitəd	v. 提供饮食及服务( cater的过去式和过去分词 ); 满足需要, 适合
 caterer	6	'keitәrә	n. 备办食物者, 备办宴席者
-caterers	10	ˈkeɪtɵrəz	n. （尤指职业的）酒席承办人, 提供饮食及服务的人( caterer的复数形式 )
+caterers	6	ˈkeɪtɵrəz	n. （尤指职业的）酒席承办人, 提供饮食及服务的人( caterer的复数形式 )
 cateress	10	'keɪtəes	n. 筹备伙食（或酒席）的妇女
 caterham	8		凯特汉姆（英国汽车品牌）
-catering	4	'keitәriŋ	n. 给养；承办酒席；[医]提供饮食及服务
+catering	3	'keitәriŋ	n. 给养；承办酒席；[医]提供饮食及服务
 caterpillar	5	'kætәpilә	n. 毛虫	[机] 履带车
-caterpillars	10	kætə'pɪləz	n. 毛虫( caterpillar的复数形式 ); 履带
-caters	10	ˈkeitəz	v. 提供饮食及服务( cater的第三人称单数 ); 满足需要, 适合
+caterpillars	5	kætə'pɪləz	n. 毛虫( caterpillar的复数形式 ); 履带
+caters	3	ˈkeitəz	v. 提供饮食及服务( cater的第三人称单数 ); 满足需要, 适合
 caterwaul	9	'kætәwɒ:l	n. 猫叫春声, 象猫叫春的声音	vi. 叫春, (象猫一样)号叫
-caterwauling	10	'kætә,θɔ:liʒ	n. 猫叫春声, 哀诉声,抱怨声	a. 叫春似的
+caterwauling	9	'kætә,θɔ:liʒ	n. 猫叫春声, 哀诉声,抱怨声	a. 叫春似的
 cates	10	keits	n. <古>佳肴, 美食( cate的名词复数 )
 catesby	8		n. (Catesby)人名；(英)凯茨比
 catface	10	'kætfeis	n. 畸形, 表面呈现的凹凸
@@ -3382,7 +3382,7 @@ cathcart	9		n. (Cathcart)人名；(英)卡思卡特
 cathead	10	'kæthed	n. 锚架
 cathedra	10	kә'θi:drә	n. 主教的座位, 主教的教区, 权威人士的地位
 cathedral	3	kә'θi:drәl	n. 大教堂
-cathedrals	10	kəˈθi:drəlz	n. 总教堂, 大教堂( cathedral的复数形式 )
+cathedrals	3	kəˈθi:drəlz	n. 总教堂, 大教堂( cathedral的复数形式 )
 cathepsin	10	kә'θepsin	n. 组织蛋白酶	[化] 组织蛋白酶
 cathepsis	10	kә'θepsis	细胞(组织)溶解
 cather	10	'kæðә	n. 卡瑟（姓氏）
@@ -3404,7 +3404,7 @@ cathleen	10	kæθ'li:n; 'kæθli:n	n. 凯思琳（女子名）
 cathodal	10	'kæθәudәl	a. 阴极的	[医] 阴极的, 负极的
 cathode	8	'kæθәud	n. 阴极	[化] 阴极
 cathode-ray	10	'kæθəʊdr'eɪ	阴极射线
-cathodes	10	'kæθəʊdz	n. <电>(-)阴极, 负极( cathode的复数形式 )
+cathodes	8	'kæθəʊdz	n. <电>(-)阴极, 负极( cathode的复数形式 )
 cathodic	9	kә'θɔdik	[计] 阴极的	[医] 阴极的, 负极的
 cathodochromic	10	'kæθәudә'krәumik	阴极射线致色的, 电子致色的
 cathodogram	10	,kә'θɔdә^ræm	电子衍射示波图, 阴极射线示波图
@@ -3442,7 +3442,7 @@ catisallobar	10	kæti'sælәbɑ:	卡迪斯(山区)高压区
 catish	10	'kætiʃ	[美俚]美的, 漂亮的
 cativo	10	kә'tivәu	卡蒂沃木
 catkin	9	'kætkin	n. 柔荑花序	[医] ì荑花序
-catkins	10	ˈkætkinz	n. 葇荑花（如柳絮等）( catkin的复数形式 )
+catkins	9	ˈkætkinz	n. 葇荑花（如柳絮等）( catkin的复数形式 )
 catlap	10	'kætlæp	n. 淡饮料
 catlick	10	'kætlik	n. 马虎的一洗
 catlike	8	'kætlaik	a. 象猫的, 偷偷摸摸的
@@ -3451,10 +3451,10 @@ catlinite	10	'kætli,nait	烟斗泥
 catmint	9	'kætmint	n. 假荆芥, 樟脑草	[医] 樟脑草(潞州荆芥)
 catnap	9	'kætnæp	n. 瞌睡, 假寐	vi. 打瞌睡, 假寐
 catnaper	10	'kætnæp	n. [美国英语]瞌睡, 打盹(=catsleep)	vi. 打瞌睡
-catnapped	10	ˈkætnæpt	v. 打瞌睡, 假寐( catnap的过去式和过去分词 )
+catnapped	9	ˈkætnæpt	v. 打瞌睡, 假寐( catnap的过去式和过去分词 )
 catnapper	10	'kæt,næpә(r)	n. 打瞌睡的人
-catnapping	10	ˈkætnæpɪŋ	v. 打瞌睡, 假寐( catnap的现在分词 )
-catnaps	10	ˈkætnæps	n. 小睡, 小憩( catnap的名词复数 )
+catnapping	9	ˈkætnæpɪŋ	v. 打瞌睡, 假寐( catnap的现在分词 )
+catnaps	9	ˈkætnæps	n. 小睡, 小憩( catnap的名词复数 )
 catnip	8	'kætnip	n. 假荆芥, 樟脑草	[医] 樟脑草(潞州荆芥)
 cato	8	'keitәu	加图(①姓氏 ②Marcus Porcius, 前234-前149, 罗马政治家, 将军
 catochus	10	kә'tәukәs	醒状昏迷
@@ -3484,7 +3484,7 @@ catsuit	9	'kætsju:t	n. 女式紧身连衣裤
 catsup	9	'kætsәp	n. 调味蕃茄酱
 cattail	7	'kætteil	n. 柔荑花, 香蒲
 cattalo	10	'kætәlәu	n. (catalo之变体)<美>[动](美洲野牛与家牛杂交的)杂种牛
-catted	10	'kætted	vt. 把（锚）吊放在锚架上（cat的过去式与过去分词形式）
+catted	2	'kætted	vt. 把（锚）吊放在锚架上（cat的过去式与过去分词形式）
 cattell	9	kæ'tel	卡特尔(姓氏)
 catter	10	'kætә	冰脚
 cattery	10	'kætәri	n. 养猫的处所
@@ -3493,7 +3493,7 @@ cattierite	10	kә'ti,әrait	方硫钴矿
 catties	10	'kætɪ	a. 阴险的；狡猾的；如猫的	n. 斤（中国和一些东南亚国家使用的重量单位）	n. (Catty)人名；(英、法)卡蒂
 cattily	10	'kætili	adv. 敏捷地, 恶毒地, 狡猾地
 cattiness	10	'kætinis	n. 如猫的性格, 恶毒
-catting	10	'kætɪŋ	vt. 把（锚）吊放在锚架上（cat的现在分词形式）
+catting	2	'kætɪŋ	vt. 把（锚）吊放在锚架上（cat的现在分词形式）
 cattish	10	'kætiʃ	a. 如猫的, 恶毒的
 cattle	3	kætl	n. 牛, 家畜	[法] 家畜
 cattle breeding	3		畜牧业
@@ -3511,7 +3511,7 @@ cattle trail	3		un. 运畜拖车
 cattle-truck	10	'kætltrʌk	n. [美国英语] 运牛卡车
 cattlelifter	10	'kætl,liftә(r)	n. <英>偷牛贼
 cattleman	7	'kætlmәn	n. 牧牛人, 养牛人
-cattlemen	10	'kæt(ə)lmən	n. 牧畜者；牧场主人
+cattlemen	7	'kæt(ə)lmən	n. 牧畜者；牧场主人
 cattleship	10	'kætlʃɪp	n. 载运牲畜的船
 cattlestop	10	'kætlstɔp	n. <新西兰>=cattle-grid
 cattleya	10	'kætliә	n. 卡特米兰
@@ -3520,16 +3520,16 @@ catty	8	'kæti	a. 恶毒的, 如猫的	[经] 斤
 catty-cornered	10	'kæti:k'ɔ:nəd	斜放的
 catulotic	10	kætә'lɔtik	促进结瘢的, 结瘢的
 catwalk	7	'kætwɒ:k	n. 狭小通道
-catwalks	10	ˈkætwɔ:ks	n. （桥侧的）步行小道, （机器房中的）狭窄过道, （时装表演时模特儿走的）伸展台( catwalk的复数形式 )
+catwalks	7	ˈkætwɔ:ks	n. （桥侧的）步行小道, （机器房中的）狭窄过道, （时装表演时模特儿走的）伸展台( catwalk的复数形式 )
 caucasian	6	kɒ:'keiziәn	n. 高加索人, 白种人	a. 高加索的, 白种人的
 caucasus	7	'kɔ:kәsәs	n. 高加索山脉
 cauce	10	kɔ:s	河床
 cauchillo	10	kau'tʃilәu	栲基洛木
 caucho	10	'kautʃәu	卡乌巧橡胶
 caucus	5	'kɒ:kәs	n. 领导人会议, 核心会议	vi. 开核心会议
-caucused	10	ˈkɔ:kəst	v. （政党决定政策或推举竞选人的）核心成员( caucus的过去式 ); 决策干部; 决策委员会; 秘密会议
+caucused	5	ˈkɔ:kəst	v. （政党决定政策或推举竞选人的）核心成员( caucus的过去式 ); 决策干部; 决策委员会; 秘密会议
 caucuses	10	ˈkɔ:kəsiz	n. （政党决定政策或推举竞选人的）核心成员( caucus的名词复数 ); 决策干部; 决策委员会; 秘密会议
-caucusing	10	ˈkɔ:kəsɪŋ	v. （政党决定政策或推举竞选人的）核心成员( caucus的现在分词 ); 决策干部; 决策委员会; 秘密会议
+caucusing	5	ˈkɔ:kəsɪŋ	v. （政党决定政策或推举竞选人的）核心成员( caucus的现在分词 ); 决策干部; 决策委员会; 秘密会议
 cauda	10	'kɔ:dә	n. 尾, 尾状物
 caudacoria	10	,kɔ:dә'kɔriә	后膜
 caudad	10	'kɒ:dæd	adv. 向尾部
@@ -3548,10 +3548,10 @@ caudle	10	'kɔ:dl	n. 病人吃的混合鸡蛋、酒、香料的热饮料/麦糊
 caudled	10	'kɔːdl	n. (病人喝的)热饮料, 半流体食物 (通常指在温啤酒或葡萄酒内加麦糊或面包、鸡蛋、糖和香料的半流质食品)
 caudling	10	'kɔːdl	n. (病人喝的)热饮料, 半流体食物 (通常指在温啤酒或葡萄酒内加麦糊或面包、鸡蛋、糖和香料的半流质食品)
 cauf	10	kɔ:f	养鱼场
-caught	7	kɒ:t	catch的过去式和过去分词
+caught	1	kɒ:t	catch的过去式和过去分词	n. 捕捉, 陷阱, 捕捉之物, 抓, 拉手	vt. 捕捉, 赶上, 感染, 听清楚	vi. 抓住, 燃着
 caul	9	kɒ:l	n. 胎头羊膜	[医] 大网膜, 胎头羊膜
 cauldron	6	'kɒ:ldrәn	n. 大锅	[化] 煮皂锅
-cauldrons	10	ˈkɔ:ldrənz	n. 大锅( cauldron的复数形式 )
+cauldrons	6	ˈkɔ:ldrənz	n. 大锅( cauldron的复数形式 )	n. 大锅	[化] 煮皂锅
 caulerpacin	10	,kɔ:lә'pæsin	蕨藻素
 caulescent	10	kɒ:'lesәnt	a. 有茎的
 caulfield	8		考尔菲尔德（澳大利亚地名）
@@ -3561,10 +3561,10 @@ caulidium	10	kɔ:'lidiәm	拟茎体
 cauliflorous	10	,kɔ:li'flɔ:rәs	花生于茎上的, 茎生花的
 cauliflory	10	,kɔ:li'flɔ:ri	老茎开花现象
 cauliflower	7	'kɒliflauә	n. 花椰菜	[医] 花椰菜(菜花)
-cauliflowers	10	ˈkɔliflauəz	n. <植>花椰菜, 菜花( cauliflower的复数形式 )
+cauliflowers	7	ˈkɔliflauəz	n. <植>花椰菜, 菜花( cauliflower的复数形式 )
 cauline	10	'kɒ:lain	a. 茎的, 茎生的	[医] 生于茎上的, 茎的
 caulk	7	kɒ:k	vt. 填...以防漏
-caulked	10	kɔ:kt	v. 堵（船的）缝( caulk的过去式和过去分词 ); 泥…的缝; 填塞; 使不漏水
+caulked	7	kɔ:kt	v. 堵（船的）缝( caulk的过去式和过去分词 ); 泥…的缝; 填塞; 使不漏水
 caulker	10	'kɒ:kә	n. 捻船缝工人	[机] 敛缝工具, 敛缝工人
 caulking	9	'kɔ:kiŋ	n. 堵缝, 敛缝, 捻缝	[机] 敛缝
 caulocaline	10	,kɔ:lәu'keili:n	n. 成茎素	[医] 促成茎素
@@ -3603,11 +3603,11 @@ cause-and-effect	10	'kɔ:zəndi'fekt	adj. 有因果关系的
 causeless	10	'kɒ:zlis	a. 无原因的, 偶然的
 causer	10	'kɔ:zә(r)	n. 引起者, 根由	[法] 惹起者, 原因物
 causerie	10	'kәuzәri(:)	n. 漫谈, 非正式的讨论, 随笔, 随感录
-causes	8		n. 原因
+causes	1		n. 原因
 causeuse	10	kәj'z\\\\:z	<法>n.双人小沙发[字面意义： talkative woman]
 causeway	7	'kɒ:zwei	n. 堤道, 公路
-causewayed	10	'kɔːzweɪ	n. 堤道；铺道	vt. 筑堤道于…
-causeways	10	ˈkɔ:zˌweɪz	n. 垫高的堤道( causeway的复数形式 )
+causewayed	7	'kɔːzweɪ	n. 堤道；铺道	vt. 筑堤道于…
+causeways	7	ˈkɔ:zˌweɪz	n. 垫高的堤道( causeway的复数形式 )
 causey	10	'kɔ:ziei	n. 堤道, (高于路面的)人行道
 causeyed	10	'kɔːzɪ; -sɪ	n. 堤道	vt. 砌堤道	n. (Causey)人名；(英)考西
 causse	10	kәjs	n. [常作～s][地]喀斯(法国南部石灰岩高原)
@@ -3628,16 +3628,16 @@ cauterise	9	'kɔ:təraɪz	vt.& vi. （用腐蚀性物质或烙铁）烧灼以消
 cauterium	10	'kɔ:tәriәm	金属制的圆头抹刀(古代绘画工具)
 cauterization	10	.kɒ:tәrai'zeiʃәn	n. 烧灼, 腐蚀	[医] 烙术, 烧烙术
 cauterize	8	'kɒ:tәraiz	vt. 烧灼, 使麻木不仁	[医] 烧灼, 烙
-cauterized	10	ˈkɔ:təraizd	v. （用腐蚀性物质或烙铁）烧灼以消毒( cauterize的过去式和过去分词 )
-cauterizes	10	ˈkɔ:təraiziz	n. （用腐蚀性物质或烙铁）烧灼以消毒( cauterize的名词复数 )	v. （用腐蚀性物质或烙铁）烧灼以消毒( cauterize的第三人称单数 )
-cauterizing	10	ˈkɔ:təraizɪŋ	v. （用腐蚀性物质或烙铁）烧灼以消毒( cauterize的现在分词 )
+cauterized	8	ˈkɔ:təraizd	v. （用腐蚀性物质或烙铁）烧灼以消毒( cauterize的过去式和过去分词 )
+cauterizes	8	ˈkɔ:təraiziz	n. （用腐蚀性物质或烙铁）烧灼以消毒( cauterize的名词复数 )	v. （用腐蚀性物质或烙铁）烧灼以消毒( cauterize的第三人称单数 )
+cauterizing	8	ˈkɔ:təraizɪŋ	v. （用腐蚀性物质或烙铁）烧灼以消毒( cauterize的现在分词 )
 cautery	9	'kɒ:tәri	n. 烧灼, 烧灼器, 腐蚀	[医] 烧灼术, 烙术, 烙器
 caution	4	'kɒ:ʃәn	n. 小心, 慎重, 警示	vt. 警告	[计] 警告
 caution light	4		警示灯
 cautionary	6	'kɒ:ʃәnәri	a. 警告的
-cautioned	10	ˈkɔ:ʃənd	v. 警告, 提醒, 劝…小心( caution的过去式和过去分词 )
-cautioning	10	ˈkɔ:ʃənɪŋ	v. 警告, 提醒, 劝…小心( caution的现在分词 )
-cautions	10	ˈkɔ:ʃənz	n. 小心( caution的名词复数 ); 谨慎; （对危险或风险的）警告; （警察向犯轻罪的人发出的）警告	v. 警告, 提醒, 劝…小心( caution的第三人称单数 )
+cautioned	4	ˈkɔ:ʃənd	v. 警告, 提醒, 劝…小心( caution的过去式和过去分词 )
+cautioning	4	ˈkɔ:ʃənɪŋ	v. 警告, 提醒, 劝…小心( caution的现在分词 )
+cautions	4	ˈkɔ:ʃənz	n. 小心( caution的名词复数 ); 谨慎; （对危险或风险的）警告; （警察向犯轻罪的人发出的）警告	v. 警告, 提醒, 劝…小心( caution的第三人称单数 )
 cautious	4	'kɒ:ʃәs	a. 谨慎的, 小心的
 cautiously	5	'kɒ:ʃәsli	adv. 慎重地
 cautiousness	9	'kɔ:ʃəsnis	n. 谨慎；小心
@@ -3645,11 +3645,11 @@ cava	9		[医] 腔, [空]洞, 腔静脉
 cavaera	10	'kævәrә	气门室
 cavaguinho	10	'kævә'^winhәu	卡瓦基诺琴
 cavalcade	8	.kævәl'keid	n. 行列, 骑马行列, 一系列
-cavalcades	10	ˌkævəlˈkeɪdz	n. 骑马队伍, 车队( cavalcade的复数形式 )
+cavalcades	8	ˌkævəlˈkeɪdz	n. 骑马队伍, 车队( cavalcade的复数形式 )
 cavaletti	10	kævə'lei:	n. （用于训练马的）高度可调整的栅栏障碍
 cavalier	6	.kævә'liә	n. 骑士, 骑手
 cavalierly	8	,kævə'lɪrli	adv. 像骑士般地, 傲慢地
-cavaliers	10	ˌkævə'lɪəz	n. 对女人彬彬有礼的绅士( cavalier的复数形式 ); 对女人献殷勤的男子; <古>骑士; <史>英内战时查理一世的支持
+cavaliers	6	ˌkævə'lɪəz	n. 对女人彬彬有礼的绅士( cavalier的复数形式 ); 对女人献殷勤的男子; <古>骑士; <史>英内战时查理一世的支持
 cavalla	10	'kævælə	n. 竹荚鱼科的鱼
 cavalletti	10	,kævә'leti	[复]n.[用作单或复](用于训练马的) 高度可调整的栅栏障碍(亦作 cavaletti)
 cavally	10	kә'væli	n. (=cavalla)竹荚鱼科之鱼
@@ -3676,12 +3676,12 @@ caveat	6	'keiviæt	n. 中止诉讼程序的申请, 警告	[经] 停止支付的�
 caveatee	10	,keiviæ'ti:	n. 被警告之人
 caveating	10	'kævɪæt; 'keɪ-	n. 【法律】中止诉讼手续的申请；警告, 告诫
 caveator	10	'keivieitә	n. 发出警告者, 申请中止诉讼手续者
-caveats	10	ˈkeɪvi:ˌæts	n. 警告, 附加说明( caveat的复数形式 )
+caveats	6	ˈkeɪvi:ˌæts	n. 警告, 附加说明( caveat的复数形式 )
 cavel	10	'keivil	带缆柱, 羊角
 cavelike	10	'kævlaɪk	adj. 似坑洞的，似穴的
 cavell	8	'kævl, kә'vel	卡维尔(姓氏)
 caveman	7		n. 穴居人
-cavemen	10	'keivmən	n. 洞穴人（caveman的复数）
+cavemen	7	'keivmən	n. 洞穴人（caveman的复数）	n. 穴居人
 cavendish	7	'kævәndiʃ	n. 板烟
 caver	9	'keivә	n. 探察洞穴的人, 研究穴窟的人
 cavern	6	'kævәn	n. 巨穴, 洞窟, 深处	vt. 放于山洞中, 挖空
@@ -3695,10 +3695,10 @@ cavernoscope	10	'kævәnәskәup	肺空洞镜
 cavernoscopy	10	kævә'nɔskɔpi	肺空洞镜检查
 cavernositis	10	,kævәnә'saitis	海绵体炎
 cavernous	6	'kævәnәs	a. 似巨穴的	[医] 空洞的
-caverns	10	ˈkævənz	n. 大山洞, 大洞穴( cavern的名词复数 )
+caverns	6	ˈkævənz	n. 大山洞, 大洞穴( cavern的名词复数 )
 cavernulous	10	,kә'vә:njulәs	(孢粉)具小穴的
 caversham	9		n. (Caversham)人名；(英)卡弗沙姆
-caves	8	keivz	n. 咖啡馆, 小餐厅( cafe的名词复数 ); 洞穴( cave的名词复数 )
+caves	3	keivz	n. 咖啡馆, 小餐厅( cafe的名词复数 ); 洞穴( cave的名词复数 )
 cavesson	10	keɪ'vesʌn	n. （马）鼻勒
 caviar	6	'kæviɑ:	n. 鱼子酱	[医] 鱼子酱
 caviare	9	'kæviɑ:	n. 鱼子酱
@@ -3711,35 +3711,35 @@ caviled	10	'kæv(ə)l	vi. 吹毛求疵；挑剔	vt. 吹毛求疵；无端指摘	
 caviling	10	'kæv(ə)l	vi. 吹毛求疵；挑剔	vt. 吹毛求疵；无端指摘	n. 吹毛求疵；苛责；无端的指责
 cavill	10	ˊkævil	v. 吹毛求疵;苛责
 cavilla	10	'kævilә	蝶骨
-cavilled	10	ˈkævəld	v. 挑剔, 吹毛求疵( cavil的过去式 )
+cavilled	9	ˈkævəld	v. 挑剔, 吹毛求疵( cavil的过去式 )	n. 无端的指责, 挑剔	v. 吹毛求疵
 caviller	10	kæ'vɪlə	n. 提出令人为难的问题的人
-cavilling	10	'kæviliŋ	(矿工的)工作地点抽签法
-cavils	10	ˈkævəlz	v. 挑剔, 吹毛求疵( cavil的第三人称单数 )
+cavilling	9	'kæviliŋ	(矿工的)工作地点抽签法
+cavils	9	ˈkævəlz	v. 挑剔, 吹毛求疵( cavil的第三人称单数 )
 cavim	10	'kævim	(巴西产)木薯烧酒
-caving	8	'keiviŋ	n. 洞穴探险
+caving	3	'keiviŋ	n. 洞穴探险
 cavitary	10	'kævitәri	腔的, 空洞的
 cavitas	10	'kævitæs	(pl. -tates)(=cavity)腔, (空)洞, 盂
 cavitate	10	'kæviteit	v. 成穴,空化
 cavitation	9	.kævi'teiʃәn	n. 成穴, 空化(作用)	[化] 空化; 空蚀; 气蚀; 汽蚀; 汽穴
-cavities	10	ˈkævitiz	n. 腔, 洞( cavity的名词复数 ); （龋齿的）洞
+cavities	5	ˈkævitiz	n. 腔, 洞( cavity的名词复数 ); （龋齿的）洞
 cavitis	10	kæ'vaitis	腔静脉炎
 cavitoma	10	,kævi'tәumә	棉花变质
 cavitron	10	'kævitrɔn	n. 一种无痛穿孔锥
 cavity	5	'kæviti	n. 洞, 空穴, 腔	[化] 空穴
 cavolinite	10	kә'vɔli,nait	霞石
 cavort	7	kә'vɒ:t	vi. 腾跃
-cavorted	10	kəˈvɔ:tid	v. 跳跃( cavort的过去式 )
-cavorting	10	kəˈvɔ:tɪŋ	v. 跳跃( cavort的现在分词 )
-cavortings	10	kә'vɔ:tiŋz	n. 下流不端的行为
-cavorts	10	kəˈvɔ:ts	v. 跳跃( cavort的第三人称单数 )
+cavorted	7	kəˈvɔ:tid	v. 跳跃( cavort的过去式 )	vi. 腾跃
+cavorting	7	kəˈvɔ:tɪŋ	v. 跳跃( cavort的现在分词 )	vi. 腾跃
+cavortings	7	kә'vɔ:tiŋz	n. 下流不端的行为
+cavorts	7	kəˈvɔ:ts	v. 跳跃( cavort的第三人称单数 )	vi. 腾跃
 cavum	10	'kɑ:vәm	n. 空腔(如耳腔)
 cavus	10	'keivәs	弓形足, 爪形足
 cavy	10	'keivi	n. 天竺鼠	[医] 豚鼠
 caw	8	kɒ:	n. 乌鸦的叫声	vi. 发出鸦叫声	[计] 通道地址字
-cawed	10	kɔ:d	v. Carbon-Arc Welding 碳弧焊( caw的过去式和过去分词 )
-cawing	9	kɔ:ɪŋ	v. Carbon-Arc Welding 碳弧焊( caw的现在分词 )
+cawed	8	kɔ:d	v. Carbon-Arc Welding 碳弧焊( caw的过去式和过去分词 )
+cawing	8	kɔ:ɪŋ	v. Carbon-Arc Welding 碳弧焊( caw的现在分词 )
 cawley	9		n. (Cawley)人名；(英)考利
-caws	10	kɔ:z	n. Carbon-Arc Welding 碳弧焊( caw的名词复数 )	v. Carbon-Arc Welding 碳弧焊( caw的第三人称单数 )
+caws	8	kɔ:z	n. Carbon-Arc Welding 碳弧焊( caw的名词复数 )	v. Carbon-Arc Welding 碳弧焊( caw的第三人称单数 )
 caxton	8	'kækstәn	卡克斯顿(姓氏, William, 1422?-1491, 英国第一位印刷家)
 cay	8	kei	n. 沙礁, 珊瑚礁, 沙洲
 cayaponine	10	,kɑ:jә'pәuni:n	泻瓜碱
@@ -3800,11 +3800,11 @@ cearin	10	,si:'ærin	西阿林(一种可用于软膏剂的地蜡混合物)
 cease	3	si:s	n. 停止	v. 停止, 终了
 cease from	3		停止
 ceasefire	4	ˈsi:sfaɪə(r)	n. （通常指永久性的）停火, 停战; 停火命令
-ceasefires	10	ˈsi:sfaiəz	n. （通常指永久性的）停火, 停战( ceasefire的复数形式 )
+ceasefires	4	ˈsi:sfaiəz	n. （通常指永久性的）停火, 停战( ceasefire的复数形式 )
 ceaseless	7	'si:slis	a. 不停的, 不断的
 ceaselessly	7	'si:slisli	adv. 不停地, 不断地
-ceases	10	si:siz	v. 停止, 终止, 结束( cease的第三人称单数 )
-ceasing	10	'si:siŋ	n. 停止, 中止, 终了
+ceases	3	si:siz	v. 停止, 终止, 结束( cease的第三人称单数 )
+ceasing	3	'si:siŋ	n. 停止, 中止, 终了
 ceasma	10	'si:smә	裂片, 断片
 cebar	10	'sebɑ:	abbr. chemical; biological; radiological warfare 化学; 生物
 cebid	10	'si:bid	悬猴类
@@ -3830,18 +3830,18 @@ cedarbird	10	'si:dәb\\\\:d	n. (=cedar waxwing)<美>[鸟]雪松太平鸟
 cedared	10	'siːdə	n. 【植物】；雪松,雪松属(Cedrus)树 [参较 cedar of Lebanon]	a. 雪松的；雪松木材制的
 cedarite	10	'si:dәrait	松脂岩
 cedarn	10	'si:dәn	a. 雪松的, 雪松木制造的	[建] 雪松的
-cedars	10	ˈsi:dəz	n. 雪松, 西洋杉( cedar的复数形式 )
+cedars	5	ˈsi:dəz	n. 雪松, 西洋杉( cedar的复数形式 )	n. 雪松, 香椿	[医] 香柏, 杉, 雪松
 cedarwood	9		n. 雪松属木料, 杉木
 cede	6	si:d	vt. 割让	[法] 割让, 让与, 放弃
-ceded	9	si:did	v. 让给, 割让, 放弃( cede的过去式 )
+ceded	6	si:did	v. 让给, 割让, 放弃( cede的过去式 )
 cedel	10	'sedl	票据交换中心
 ceder	10	siːdә	转让人
-cedes	10	si:dz	v. 让给, 割让, 放弃( cede的第三人称单数 )
+cedes	6	si:dz	v. 让给, 割让, 放弃( cede的第三人称单数 )
 cedi	10	'seidi	n. 塞地(加纳货币单位)
 cedilanid	10	si'dilәnid	毛花洋地黄苷C,西地兰,毛花苷丙,毛花一级丙苷
 cedilla	10	si'dilә	n. 下加符
 cedillas	10	siˈdiləz	n. 变音符号( cedilla的复数形式 )
-ceding	10	si:dɪŋ	v. 让给, 割让, 放弃( cede的现在分词 )
+ceding	6	si:dɪŋ	v. 让给, 割让, 放弃( cede的现在分词 )
 cedrane	10	'sedrein	柏木烷, 番松烷
 cedrat	10	'sedræt	枸橼
 cedrene	10	'sedri:n	柏木烯, 雪松烯, 番松烯
@@ -3862,7 +3862,7 @@ ceilidh	8	ˈkeɪli	n. 同乐会
 ceiling	3	'si:liŋ	n. 天花板	[经] 顶点, 顶线, 上限
 ceiling rose	3	ˈsi:liŋ rəuz	天花板灯线盒
 ceilinged	10	'si:liŋd	a. 有天花板的
-ceilings	10	'si:lɪŋz	n. 天花板( ceiling的复数形式 ); 最高限度; 高度; 云幕高度
+ceilings	3	'si:lɪŋz	n. 天花板( ceiling的复数形式 ); 最高限度; 高度; 云幕高度
 ceilometer	10	si:'lɔmitә	n. 云幕灯, 云高计
 ceils	10	si:lz	v. 装天花板, 装船内格子板( ceil的第三人称单数 )
 ceinture	10	'seintʃә	n. 腰带,束带
@@ -3882,13 +3882,13 @@ celature	10	'selәtʃә	n. 金属浮雕, 浮凸纹饰
 celeb	7	si'leb	n. 著明人士
 celebes	10	'selәbi:z	n. 西里伯斯岛（印尼苏拉威西岛之旧称）
 celebrant	7	'selibrәnt	n. 主持仪式的人, 主持弥撒的教父
-celebrants	10	ˈselibrənts	n. 司仪神父, 天主教主领弥撒的神父( celebrant的复数形式 )
+celebrants	7	ˈselibrənts	n. 司仪神父, 天主教主领弥撒的神父( celebrant的复数形式 )
 celebrate	3	'selibreit	v. 庆祝, 祝贺, 举行
-celebrated	5	'selibreitid	a. 驰名的, 有名的
-celebrates	10	ˈselibreits	v. 庆祝, 庆贺( celebrate的第三人称单数 ); 主持宗教仪式（尤指圣餐）; 颂扬; 赞美
-celebrating	8	ˈselibreitɪŋ	vt. 庆祝（现在进行时 ing形式）	v. 庆祝, 庆贺( celebrate的现在分词 ); 主持宗教仪式（尤指圣餐）; 颂扬; 赞美
+celebrated	3	'selibreitid	a. 驰名的, 有名的
+celebrates	3	ˈselibreits	v. 庆祝, 庆贺( celebrate的第三人称单数 ); 主持宗教仪式（尤指圣餐）; 颂扬; 赞美
+celebrating	3	ˈselibreitɪŋ	vt. 庆祝（现在进行时 ing形式）	v. 庆祝, 庆贺( celebrate的现在分词 ); 主持宗教仪式（尤指圣餐）; 颂扬; 赞美
 celebration	3	.seli'breiʃәn	n. 庆祝, 庆典
-celebrations	10	ˌselɪˈbreɪʃɵnz	n. 庆祝( celebration的复数形式 ); 庆祝会（仪式）
+celebrations	3	ˌselɪˈbreɪʃɵnz	n. 庆祝( celebration的复数形式 ); 庆祝会（仪式）
 celebrator	10	'selәbreitә	n. 祝贺的人
 celebratory	6	ˌseləˈbreɪtəri	a. 快乐的, 兴高采烈的
 celebre	10	siˊlebrә	a. 着名的
@@ -3919,7 +3919,7 @@ celialgia	10	,si:li'ældʒiә	(=coelialgia)腹痛
 celibacy	6	'selibәsi	n. 独身	[法] 独身状态, 独身生活
 celibatarian	10	.selibә'tєәriәn	n. 独身主义者
 celibate	7	'selibәt	n. 独身者, 独身主义者	a. 独身的, 独身主义的
-celibates	10	ˈseləbɪts	n. 独身者( celibate的复数形式 )
+celibates	7	ˈseləbɪts	n. 独身者( celibate的复数形式 )	n. 独身者, 独身主义者	a. 独身的, 独身主义的
 celica	9		n. 赛利卡（日本丰田汽车）
 celicomycin	10	,si:likә'maisin	(=coelicomycin)天蓝霉素
 celiocentesis	10	,si:liәusen'ti:sis	腹腔穿刺术
@@ -3953,7 +3953,7 @@ cellaret	10	selә'ret	n. 餐厅内放置瓶酒的橱
 cellarete	10	selәˊret	n. 葡萄酒柜
 cellariole	10	si'læriәul	薄壁贮胞
 cellarmaster	10	'sɛlə,mæstɚ	n. 酒窖管理员; 酿酒师
-cellars	10	ˈseləz	n. 地下室, 地窖( cellar的复数形式 ); 酒窖
+cellars	4	ˈseləz	n. 地下室, 地窖( cellar的复数形式 ); 酒窖
 cellarway	10	'selәwei	n. 通往地窖的路
 cellas	10	'selәs	杏仁酶
 cellblock	8	'selblɔk	n. 监狱中一组囚犯室
@@ -3963,7 +3963,7 @@ celliferous	10	se'lifәrәs	具细胞的
 cellini	10	'selini	赛里尼铬锰钢
 cellipetal	10	,seli'petәl	向细胞的
 cellist	7	'tʃelist	n. 大提琴演奏家
-cellists	10	ˈtʃelɪsts	n. 大提琴手( cellist的复数形式 )
+cellists	7	ˈtʃelɪsts	n. 大提琴手( cellist的复数形式 )	n. 大提琴演奏家
 cellmate	8	ˈselmeɪt	n. 狱友；同牢室友
 cello	6	'tʃelәu	n. 大提琴
 cellobiase	10	,selә'baieis	纤维二糖酶
@@ -3978,7 +3978,7 @@ cellon	10	'selɔn	四氯乙烷
 cellona	10	'selәnә	纤维素石膏绷带
 cellopentose	10	selәu'pentәus	纤维五糖
 cellophane	7	'selәufein	n. 玻璃纸	[化] 赛璐玢; 玻璃纸
-cellos	10	ˈtʃeləʊz	n. 大提琴( cello的名词复数 )
+cellos	6	ˈtʃeləʊz	n. 大提琴( cello的名词复数 )
 cellosilk	10	'selәu,silk	纤维丝
 cellosolve	10	'selәsɔlv	纤维素溶剂(无色液体, 油画中用作 溶解树脂、树胶的溶剂)
 cellostatin	10	'selәustætin	抑细胞素, 制胞素
@@ -3988,7 +3988,7 @@ cellothene	10	'selәuθi:n	赛璐森(包装薄膜), 透明聚乙烯薄膜
 cellotriose	10	,selәu'traiәus	纤维三糖
 celloyarn	10	'selәujɑ:n	n. 玻璃纸条
 cellphone	5	'selfәun	n. 蜂窝式便携无线电话；大哥大
-cellphones	10	'sel,fəʊn	n. 蜂窝式便携无线电话；大哥大
+cellphones	5	'sel,fəʊn	n. 蜂窝式便携无线电话；大哥大
 cellubitol	10	selju'baitɔl	纤维素二糖醇
 cellucotton	10	'seljukɔtn	纤维棉
 celluflour	10	'seljuflauә	粉状 纤维, 纤维粉末
@@ -4045,7 +4045,7 @@ cement block	4		水泥砖
 cemental	10	si'mentәl	a. 白垩质的
 cementation	8	.si:men'teiʃәn	n. 水泥接合, 黏结, 胶结	[医] 粘固[作用]
 cementatory	10	si'menteitәri	(牢固)结合的, 粘合的
-cemented	9		a. 注水泥的；渗碳的；粘合的
+cemented	4		a. 注水泥的；渗碳的；粘合的
 cementer	10	sɪ'mentər	n. 水泥工人, 做黏接工作的工人
 cementification	10	si,mentifi'keiʃәn	牙骨质形成
 cementite	10	si'mentait	n. 碳化铁	[化] 渗碳体; 碳化铁体
@@ -4053,10 +4053,10 @@ cementitious	10	,simen'tiʃiәs	a. 似水泥的, 有黏性的
 cementoblast	10	si'mentәblɑ:st	成牙骨质细胞, 成齿骨质细胞
 cementoclasia	10	si,mentә'kleisiә	牙骨质破坏
 cementocyte	10	si'mentәsait	牙骨质细胞
-cements	10	siˈments	v. 粘牢( cement的第三人称单数 ); 巩固; （用水泥、胶等）粘结; 在…上抹水泥
+cements	4	siˈments	v. 粘牢( cement的第三人称单数 ); 巩固; （用水泥、胶等）粘结; 在…上抹水泥
 cementum	10	si'mentәm	n. 牙骨质, 水门汀
 cemeterial	10	,semɪ'tɪərɪəl	a. 墓地的；公墓的
-cemeteries	10	ˈsemitriz	n. （非教堂的）墓地, 公墓( cemetery的名词复数 )
+cemeteries	4	ˈsemitriz	n. （非教堂的）墓地, 公墓( cemetery的名词复数 )
 cemetery	4	'semitәri	n. 墓地, 公墓	[法] 公墓, 墓地
 cenacle	10	'senәkl	n. 餐室
 cenaculo	10	tʃenә'kuәlәu	[意]最后的晚餐(基督教绘画题材)
@@ -4075,7 +4075,7 @@ cenosere	10	si:'nɔsiә	近生代演替系列
 cenosite	10	'si:nәusait	钙钇铒矿
 cenospecies	10	'si:nәspiʃi:z	n. [单复同][生]群型种,杂交种
 cenotaph	8	'senәutɑ:f	n. 纪念碑, 衣冠冢
-cenotaphs	10	ˈsenətɑ:fs	n. 纪念碑, 衣冠冢, 纪念塔( cenotaph的复数形式 )
+cenotaphs	8	ˈsenətɑ:fs	n. 纪念碑, 衣冠冢, 纪念塔( cenotaph的复数形式 )
 cenote	8	si'nәuti	n. 天然井
 cenotic	10	si'nәutik	(病理)排泄的
 cenotophobia	10	,si:nәutә'fәubiә	(=cainotophobia)新事物恐怖
@@ -4089,23 +4089,23 @@ censer	9	'sensә	n. 香炉
 censing	10	sensɪŋ	v. 焚香, 用香熏, （作为宗教仪式）燃香( cense的现在分词 )
 censor	5	'sensә	n. 检查员	vt. 检查, 审查, 删改
 censorable	10	'sensәrәbl	a. 须受检查的, 可诟病的
-censored	6	ˈsensəd	a. 受审查的, 被删剪的	v. 删剪（书籍、电影等中被认为犯忌、违反道德或政治上危险的内容）( censor的过去式和过去分词 )
+censored	5	ˈsensəd	a. 受审查的, 被删剪的	v. 删剪（书籍、电影等中被认为犯忌、违反道德或政治上危险的内容）( censor的过去式和过去分词 )
 censorial	10	sen'sɒ:riәl	a. 检查官的, 苛评的	[法] 监察官的, 检查官的, 非难的
 censoring	9	ˈsensərɪŋ	v. 删剪（书籍、电影等中被认为犯忌、违反道德或政治上危险的内容）( censor的现在分词 )
 censorious	8	sen'sɒ:riәs	a. 爱批判的, 挑剔的
 censoriously	10	senˊsɒːriәsli	adv. 好批评地
 censoriousness	10	senˊsɒːriәsnis	n. 好批评
-censors	10	ˈsensəz	v. 删剪（书籍、电影等中被认为犯忌、违反道德或政治上危险的内容）( censor的第三人称单数 )
+censors	5	ˈsensəz	v. 删剪（书籍、电影等中被认为犯忌、违反道德或政治上危险的内容）( censor的第三人称单数 )
 censorship	5	'sensәʃip	n. 检查制度	[医] 督察, 监察
 censual	10	'senʃu:əl	a. census的变形
 censurable	10	'senʃәrәbl	a. 可非难的, 该责备的
 censure	6	'senʃә	n. 责难	vt. 非难, 指责
-censured	10	ˈsenʃəd	v. 指责, 非难, 谴责( censure的过去式 )
-censures	10	ˈsenʃəz	v. 指责, 非难, 谴责( censure的第三人称单数 )
-censuring	10	ˈsenʃərɪŋ	v. 指责, 非难, 谴责( censure的现在分词 )
+censured	6	ˈsenʃəd	v. 指责, 非难, 谴责( censure的过去式 )
+censures	6	ˈsenʃəz	v. 指责, 非难, 谴责( censure的第三人称单数 )
+censuring	6	ˈsenʃərɪŋ	v. 指责, 非难, 谴责( censure的现在分词 )
 census	4	'sensәs	n. 户口普查	vt. 实施统计调查
 census bureau	4		人口统计局，人口调查局；人口普查局
-censuses	10	ˈsensəsiz	n. 人口普查, 统计( census的复数形式 )
+censuses	4	ˈsensəsiz	n. 人口普查, 统计( census的复数形式 )
 cent	5	sent	n. 分	[经] 美分
 centage	10	'sentidʒ	百分率
 cental	10	'sentl	n. 百磅
@@ -4113,12 +4113,12 @@ centare	10	'sentɑ:	n. 平方米, 平方公尺
 centaur	7	'sentɒ:	n. 半人半马的怪物, 半人马座
 centaurin	10	'sentɔ:rin	矢车菊苷
 centaurine	10	,sen'tɔ:rain	百花金碱
-centaurs	10	ˈsentɔ:z	n. （希腊神话中）半人半马怪物( centaur的复数形式 )
+centaurs	7	ˈsentɔ:z	n. （希腊神话中）半人半马怪物( centaur的复数形式 )
 centaury	10	'sentɒ:ri	n. 埃蕾	[化] 百金花; 埃蕾; 矢车菊; 美洲车前菊
 centavo	10	sen'tɑ:vәu	n. 分(菲律宾及拉美的货币单位)
 centenarian	8	senti'nєәriәn	n. 百岁老人	a. 百岁老人的
-centenarians	10	ˌsentiˈnɛəriənz	n. 百岁或逾百岁以上的（人）, 百岁老人（的）( centenarian的复数形式 )
-centenaries	10	senˈtenəri:z	n. 一百周年（纪念）( centenary的名词复数 )
+centenarians	8	ˌsentiˈnɛəriənz	n. 百岁或逾百岁以上的（人）, 百岁老人（的）( centenarian的复数形式 )
+centenaries	5	senˈtenəri:z	n. 一百周年（纪念）( centenary的名词复数 )
 centenary	5	sen'ti:nәri	n. 一百年	a. 一百年的
 centennial	5	sen'tenjәl	n. 百年纪念	a. 一百年的
 centennially	10	sen'tenɪəlɪ	adv. 每百年一次地
@@ -4141,12 +4141,12 @@ center-right	10	ˈsentə rait	n. 中右（翼）, 政治用语
 center-to-center	10	'sentət'əs'entə	中心距
 centerbit	10	'sentərbɪt	中心钻
 centerboard	9	'sentә,bɔ:d	n. (帆船的)活动船板,中插板
-centered	7	'sentәd	a. 居中的	[计] 居中的
+centered	1	'sentәd	a. 居中的	[计] 居中的
 centeredness	10	sentəd'nes	自我中心
 centerfield	9		[地名] [美国] 森特菲尔德
 centerfire	10	'sentəfaɪər	[体]中发式
 centerfold	8	'sentəˌfəʊld	n. （杂志的）中间插页, 裸体照片插页
-centering	9	'sentәriŋ, 'sentriŋ	[计] 定中心, 中心调整	[化] 打中心孔; 定(中,圆)心; 找中心; 找正
+centering	1	'sentәriŋ, 'sentriŋ	[计] 定中心, 中心调整	[化] 打中心孔; 定(中,圆)心; 找中心; 找正
 centerline	8	'sentәlain	[计] 中心线
 centerpiece	5	'sentәpi:s	n. 中心装饰品；放在餐桌中央的摆饰
 centerpieces	10	'sentə(r).piːs	na. 【建】中心装饰；放在(桌子等)中央的装饰	[网络] 中心装饰品；桌子装饰；枱花
@@ -4166,15 +4166,15 @@ centillion	10	sen'tiljәn	n. 百万的一百次幂, 千的一百零一次幂
 centime	10	'sә:nti:m	n. 生丁(法国货币)
 centimes	10	'sɒnti:mz	n. 生丁（法国货币单位）( centime的复数形式 )
 centimeter	5	'sentimi:tә	n. 厘米	[医] 厘米
-centimeters	10	'sentɪˌmi:təz	n. 厘米( centimeter的复数形式 )
+centimeters	5	'sentɪˌmi:təz	n. 厘米( centimeter的复数形式 )	n. 厘米	[医] 厘米
 centimetre	5	'senti,mi:tә(r)	n. 厘米, 公分
-centimetres	10	ˈsentiˌmi:təz	n. 厘米( centimetre的复数形式 )
+centimetres	5	ˈsentiˌmi:təz	n. 厘米( centimetre的复数形式 )	n. 厘米, 公分
 centimillionaire	10	'sen,timiljә'neә	n. 亿万富翁
 centimo	10	'senti'mou	n. 分(西班牙语系诸国的货币名)
 centinormal	10	,senti'nɔ:mәl	厘规的, 百分之一当量浓度的
 centipedal	10	sen'tipidl	adj. centipede的变形
 centipede	9	'sentipi:d	n. 百脚	[医] 蜈蚣
-centipedes	10	sentɪ'pi:dz	n. 蜈蚣( centipede的复数形式 )
+centipedes	9	sentɪ'pi:dz	n. 蜈蚣( centipede的复数形式 )	n. 百脚	[医] 蜈蚣
 centipoise	10	'sentipɔiz	n. 百分之一泊(黏滞性单位),厘泊
 centisecond	10	'senti,sekәnd	n. 百分之一秒,厘秒
 centisievert	10	'senti,siәvә:t	(cSv)厘西弗特(=0.01Sv=1 rem)
@@ -4192,10 +4192,10 @@ central american	1		中美洲的
 central banker	4		央行行长
 central body	1	ˈsentrəl ˈbɔdi	中心体
 central city	1	ˈsentrəl ˈsiti	中心城市
-central closing	4		n. 中间开口处
+central closing	1		n. 中间开口处
 central europe	1		中欧
 central government	1	ˈsentrəl ˈɡʌvənmənt	n. 中央政府
-central heating	3		集中采暖(法)
+central heating	2		集中采暖(法)
 central park	1		中央公园（位于美国纽约）
 central reservation	3	ˈsentrəl ˌrezəˈveiʃən	n. <英>（大公路的）中央分道区
 central standard time	1		中央标准时间
@@ -4207,17 +4207,17 @@ centralia	10	sen'treiliә	n. 澳大利亚中部偏远地区
 centralisation	7	,sentrәlɑi'zeiʃәn;-li'z-	n. <主英>=centralization
 centralise	7	'sentrәlɑiz	vt. 形成中心, 把统治权集中于中央, 把...集中起来, 成为...的中心, 集中
 centralised	6	'sentrəlaɪz	vt. 把…集中起来；形成中心
-centralising	9		(centralise 的现在分词) vt. 形成中心, 把统治权集中于中央, 把...集中起来, 成为...的中心, 集中
+centralising	7		(centralise 的现在分词) vt. 形成中心, 把统治权集中于中央, 把...集中起来, 成为...的中心, 集中
 centralism	8	'sentrәlizm	n. 中央集权制	[法] 中央集权制, 中央集权主义
 centralist	9	'sentrәlist	n. 中央集权主义者
-centralities	10	senˈtrælitiz	n. 中心( centrality的名词复数 ); 中央; 向心性; 集中性
+centralities	6	senˈtrælitiz	n. 中心( centrality的名词复数 ); 中央; 向心性; 集中性
 centrality	6	sen'træliti	n. 中心, 中央, 向心性	[医] 中央性, 归中性
 centralization	7	.sentrәlai'zeiʃәn	n. 集中, 中央集权化	[计] 集中式; 集中化
 centralize	7	'sentrәlaiz	vt. 集聚, 集中, 施行中央集权	vi. 集中
 centralized	5	'sentrәlaizd	a. 集中的；中央集权的
 centralizer	10	'sentrәlaizә	中心化子
-centralizes	10	ˈsentrəˌlaɪziz	v. 使处于中央的控制之下, 把…集中于中央( centralize的第三人称单数 )
-centralizing	9	ˈsentrəˌlaɪzɪŋ	v. 使处于中央的控制之下, 把…集中于中央( centralize的现在分词 )
+centralizes	7	ˈsentrəˌlaɪziz	v. 使处于中央的控制之下, 把…集中于中央( centralize的第三人称单数 )
+centralizing	7	ˈsentrəˌlaɪzɪŋ	v. 使处于中央的控制之下, 把…集中于中央( centralize的现在分词 )
 centrally	5	'sentrәli	adv. 在中心, 在中央
 centrals	10	ˈsentrəlz	n. 中心的( central的名词复数 ); 最重要的; 容易到达的; 有全部权力或控制力的
 centrarch	10	'sentrɑ:k	心始式(指原生中柱)
@@ -4235,14 +4235,14 @@ centre-forward	7	'sentərf'ɔ:wəd	n. （足球、曲棍球等的）中锋, 中�
 centre-piece	10	'sentəpi:s	n. 中心装饰品
 centre-right	10	ˈsentə rait	n. 中间偏右; 中右翼; 右翼联盟
 centrebit	10	sent'rebɪt	转柄钻
-centred	10	ˈsentəd	a. 位于中心的, 以某一对象为中心的	v. 置于中央( centre的过去式和过去分词 ); 集中; 把…当作中心; （使）成为中心
+centred	1	ˈsentəd	a. 位于中心的, 以某一对象为中心的	v. 置于中央( centre的过去式和过去分词 ); 集中; 把…当作中心; （使）成为中心
 centrefold	9		n. 一期报纸中最中间的一张
 centreless	10	'sentәlis	a. 无中心的
 centreline	9	'sentəlain	n. 中心线	vt. 划出中线（等于centerline）
 centremost	10	'sentәmәust	a. 在最中心的
 centrepiece	6	'sentәpi:s	n. 中心装饰品
-centrepieces	10	ˈsentəpi:siz	n. 置于桌子中央的装饰品（尤指鲜花）( centrepiece的复数形式 ); （整体中）最引人注目的部分
-centres	10	ˈsentəz	n. 中心( centre的名词复数 ); （市镇的）中心区; 中心点; 中枢	v. 置于中央( centre的第三人称单数 ); 集中; 把…当作中心; （使）成为中心
+centrepieces	6	ˈsentəpi:siz	n. 置于桌子中央的装饰品（尤指鲜花）( centrepiece的复数形式 ); （整体中）最引人注目的部分
+centres	1	ˈsentəz	n. 中心( centre的名词复数 ); （市镇的）中心区; 中心点; 中枢	v. 置于中央( centre的第三人称单数 ); 集中; 把…当作中心; （使）成为中心
 centric	9	'sentrik	a. 中心的, 中央的	[医] 中心的, 中枢的
 centrical	10	'sentrikәl	a. 在中心的, 神经中枢的, 指着中心的, 围绕着中心的, 有中心的, 中央的
 centricity	10	sen'trisiti	n. 中心, 中心性
@@ -4252,9 +4252,9 @@ centrifugally	10	senˊtrifjugәli	adv. 离心地
 centrifugate	10	,sen'trifju^eit	n. 以离心力分出之物	v. 使离心, 利用离心力分离
 centrifugation	8	sen,trifju'^eiʃәn	n. 离心/分离作用	[化] 离心法; 离心过滤
 centrifuge	8	'sentrifju:dʒ	n. 离心机	vt. 使受离心作用, 用离心机分离
-centrifuges	10	ˈsentrifju:dʒz	n. 离心机( centrifuge的名词复数 )
+centrifuges	8	ˈsentrifju:dʒz	n. 离心机( centrifuge的名词复数 )
 centrine	10	'sentrain	生特灵, 氨戊酰胺
-centring	10	'sentriŋ	对准中心, (对准)中心调整, 定(中)心, 打中心孔, 合轴调整
+centring	1	'sentriŋ	对准中心, (对准)中心调整, 定(中)心, 打中心孔, 合轴调整
 centriole	10	'sentriәul	n. 中心粒	[医] 中心粒
 centripetal	8	sen'tripitәl	a. 向心的	[医] 向心的, 向中的, 求中的
 centripetally	10	senˊtripitәli	adv. 向心地
@@ -4287,7 +4287,7 @@ centrotaxis	10	, sentrәu'tæksis	趋中性
 centrotheca	10	'sentrәθi:kә	中心鞘
 centrum	9	'sentrәm	n. 中心, 椎体, 中枢	[医] 中心, 中枢, 椎[骨]体
 centrums	10	ˈsentrəmz	n. 中心椎体, 中枢( centrum的名词复数 )
-cents	10	sents	n. 分, 一分钱的硬币( cent的复数形式 )
+cents	5	sents	n. 分, 一分钱的硬币( cent的复数形式 )
 cents-off	10	'sents'ɔf	a. 象征性优惠的
 centum	10	'sentәm	n. 一百
 centuple	10	'sentjupl	a. 百倍的
@@ -4296,9 +4296,9 @@ centuplicated	10	sen'tjuːplɪkeɪt	n. 百倍, 百分	a. 百倍的	vt. 用百乘
 centuplicating	10	sen'tjuːplɪkeɪt	n. 百倍, 百分	a. 百倍的	vt. 用百乘
 centurial	10	sen'tjuriәl, -'tur-	a. 一世纪的,百人队的
 centuried	10	'sentʃjrid	a. 维持了一百年或数百年的, 历史悠久的
-centuries	10	'sentʃərɪz	n. 100年, 一世纪( century的名词复数 ); 100分; 千秋
+centuries	1	'sentʃərɪz	n. 100年, 一世纪( century的名词复数 ); 100分; 千秋
 centurion	8	sen'tjuәriәn	n. 百人队队长
-centurions	10	senˈtjuəriənz	n. 百人队长, 百夫长（古罗马的军官, 指挥百人）( centurion的复数形式 )
+centurions	8	senˈtjuəriənz	n. 百人队长, 百夫长（古罗马的军官, 指挥百人）( centurion的复数形式 )
 century	1	'sentʃuri	n. 世纪, 百年
 century plant	1	ˈsentʃuri plɑ:nt	龙舌兰纤维
 centuryplant	10	ˊsenfʃuriplaːnt	龙舌兰
@@ -4463,8 +4463,8 @@ ceremonial	5	.seri'mәunjәl	n. 仪式	a. 正式的
 ceremonialism	10	,seri'mәjnjәlizəm	n. 拘泥于仪式, 过分讲究礼节
 ceremonialize	10	,seri'mәjnjәlaiz	vt.使典礼化,使仪式化	vi.举行典礼, 举行仪式
 ceremonially	8	.seri'mәunjәli	adv. 仪式上, 礼仪上
-ceremonials	10	ˌserəˈməʊni:əlz	n. 礼仪的, 仪式的( ceremonial的复数形式 ); 礼仪地, 仪式地
-ceremonies	10	ˈseriməniz	n. 典礼( ceremony的名词复数 ); 仪式; 礼节; 礼仪
+ceremonials	5	ˌserəˈməʊni:əlz	n. 礼仪的, 仪式的( ceremonial的复数形式 ); 礼仪地, 仪式地
+ceremonies	3	ˈseriməniz	n. 典礼( ceremony的名词复数 ); 仪式; 礼节; 礼仪
 ceremonious	9	.seri'mәunjәs	a. 讲究仪式的, 隆重的
 ceremoniously	8	.seri'mәunjәsli	adv. 隆重地
 ceremony	3	'serimәni	n. 典礼, 仪式, 礼节	[法] 典礼, 仪式
@@ -4521,7 +4521,7 @@ cert	7	sә:t	n. 必然的事情	[计] 计算机紧急反应小组
 certain	1	'sә:tәn	a. 确定的, 某一个的, 必然的	[法] 确凿的, 无疑的, 可靠的
 certainly	1	'sә:tәnli	adv. 确定地
 certainly not	1		不, 当然不行
-certainties	10	ˈsə:tntiz	n. 必然的事( certainty的名词复数 ); 确定的事; 确实; 确信
+certainties	4	ˈsə:tntiz	n. 必然的事( certainty的名词复数 ); 确定的事; 确实; 确信
 certainty	4	'sә:tәnti	n. 确定, 确实的事情	[法] 确定, 肯定, 必然的事
 certation	10	sә:'teiʃәn	花粉管竞生
 certes	10	'sә:tiz	adv. 的确, 诚然
@@ -4530,17 +4530,17 @@ certifiably	8		adv. 可证明地
 certificate	3	sә'tifikeit	n. 证书, 证明书	vt. 发给证明书, 用证书批准, 用证书证明
 certificate mail	3		挂号信
 certificate of compliance	4	səˈtifikeit ɔv kəmˈplaɪəns	符合证明，合格证
-certificated	9		a. 有授权证书的
-certificates	8	səˈtifikeits	n. 证明书, 执照( certificate的名词复数 )
+certificated	3		a. 有授权证书的
+certificates	3	səˈtifikeits	n. 证明书, 执照( certificate的名词复数 )
 certification	4	.sә:tifi'keiʃәn	n. 证明	[经] 证明
 certification mark	4	ˌsɜ:təfɪˈkeɪʃən mɑ:k	商品标志
 certified	4	'sә:tifaid	a. 证明合格的	[化] 检定的; 证明的; 书面证明的
 certified cheque	4	ˈsə:tifaid tʃek	保付支票
 certifier	10	'sә:tifaiә	n. 证明者	[法] 证明者
-certifies	10	ˈsə:tifaiz	v. （尤指书面）证明( certify的第三人称单数 ); 发证书给…; 证明（某人）患有精神病; 颁发（或授予）专业合格证书
+certifies	5	ˈsə:tifaiz	v. （尤指书面）证明( certify的第三人称单数 ); 发证书给…; 证明（某人）患有精神病; 颁发（或授予）专业合格证书
 certify	5	'sә:tifai	v. 证明, 保证
 certify to	5		v. 书面证明
-certifying	9	ˈsə:tifaiŋ	v. （尤指书面）证明( certify的现在分词 ); 发证书给…; 证明（某人）患有精神病; 颁发（或授予）专业合格证书
+certifying	5	ˈsə:tifaiŋ	v. （尤指书面）证明( certify的现在分词 ); 发证书给…; 证明（某人）患有精神病; 颁发（或授予）专业合格证书
 certiorari	8	,sә:tiɔ:'reәrai	n. 上级法院向下级法院/准司法机构调取案卷的令状	[经] 复审令
 certitude	7	'sә:titju:d	n. 确实性, 确信
 certosina	10	,tʃә:tә'si:nә	n. 镶嵌术
@@ -4586,7 +4586,7 @@ cessionary	10	'seʃәnәri	n. 受让人	[经] (财产,权利等的)受让人
 cessna	8		n. 赛斯纳（美国飞机公司）
 cesspipe	10	'sespɪp	n. 化粪池等的排水管
 cesspit	9	'sespit	n. 粪坑, 垃圾坑
-cesspits	10	ˈsespits	n. 污水坑( cesspit的复数形式 )
+cesspits	9	ˈsespits	n. 污水坑( cesspit的复数形式 )	n. 粪坑, 垃圾坑
 cesspool	8	'sespu:l	n. 污水坑, 化粪池	[医] 污水坑, 粪坑
 cesta	10	'sestә	(回力球运动中用来接球和投球、一种窄而弯曲的)柳条篮, 接[投]球篮
 cesti	10	'sestai	cestus的复数
@@ -4664,12 +4664,12 @@ chaetomin	10	'ki:tәmin	毛壳菌素
 chaetosema	10	ki:tә'semә	(蝶眼部)毛隆
 chaetotaxy	10	'ki:tә,tæksi	毛序
 chafe	6	tʃeif	n. 擦伤, 气恼	v. 摩擦, 擦痛, 激怒
-chafed	9	tʃeɪft	v. 擦热（尤指皮肤）( chafe的过去式 ); 擦痛; 发怒; 惹怒
+chafed	6	tʃeɪft	v. 擦热（尤指皮肤）( chafe的过去式 ); 擦痛; 发怒; 惹怒
 chafer	10	'tʃeifә	n. 金龟子	[建] 胎圈包布
-chafes	10	tʃeɪfs	v. 擦热（尤指皮肤）( chafe的第三人称单数 ); 擦痛; 发怒; 惹怒
+chafes	6	tʃeɪfs	v. 擦热（尤指皮肤）( chafe的第三人称单数 ); 擦痛; 发怒; 惹怒
 chaff	7	tʃæf	n. 谷壳, 糠, 揶揄	v. 开玩笑, 戏弄
 chaff-cutter	10	'tʃɑ:f,kʌtә(r)	n. 切草机
-chaffed	10	tʃɑːf; tʃæf	n. 糠；谷壳；无价值的东西	vi. 开玩笑；打趣	vt. 开玩笑；逗趣
+chaffed	7	tʃɑːf; tʃæf	n. 糠；谷壳；无价值的东西	vi. 开玩笑；打趣	vt. 开玩笑；逗趣
 chaffer	10	'tʃæfә	n. 讲价	v. 讲价, 讨价还价
 chaffered	10	ˈtʃæfəd	v. 讲价, 吹毛求疵( chaffer的过去式和过去分词 )
 chafferer	10	'tʃæfәrә	n. 讨价还价者, 闲聊者
@@ -4679,10 +4679,10 @@ chaffery	10	t'ʃɑ:fərɪ	买卖, 交易, 贸易
 chaffier	10	ˊtʃæfiә	chaffy的比较级
 chaffies	10	ˊtʃæfis	chaffy的最高级
 chaffinch	9	'tʃæfintʃ	n. 花鸡
-chaffinches	10	ˈtʃɑ:fintʃiz	n. 花鸡（一种欧洲鸣禽）( chaffinch的复数形式 )
-chaffs	10	tʃɑːf; tʃæf	n. 糠；谷壳；无价值的东西	vi. 开玩笑；打趣	vt. 开玩笑；逗趣
+chaffinches	9	ˈtʃɑ:fintʃiz	n. 花鸡（一种欧洲鸣禽）( chaffinch的复数形式 )
+chaffs	7	tʃɑːf; tʃæf	n. 糠；谷壳；无价值的东西	vi. 开玩笑；打趣	vt. 开玩笑；逗趣
 chaffy	10	'tʃæfi	a. 谷壳状的, 多谷壳的, 无价值的
-chafing	8		[医] [摩擦]刺激
+chafing	6		[医] [摩擦]刺激
 chafingdish	10	'tʃeifiŋdiʃ	火锅, 暖锅
 chagal	10	'tʃɑ:^әl	n. (帆布或皮革制的)水袋(亦作chaghal, chagul)
 chagall	8		夏加尔（俄国画家）
@@ -4692,8 +4692,8 @@ chagreen	10	ʃæɡ'ri:n	n. 仿皮革布
 chagrin	7	'ʃægrin	n. 懊恼	vt. 使懊恼
 chagrind	10	'ʃæ^rind	鲛皮状
 chagrined	9	'ʃæɡrɪnd	a. 懊恼的, 苦恼的	v. 使懊恼, 使懊丧, 使悔恨( chagrin的过去式和过去分词 )
-chagrining	10	ʃəˈgrɪnɪŋ	v. 使懊恼, 使懊丧, 使悔恨( chagrin的现在分词 )
-chagrins	10	ʃəˈgrɪnz	v. 使懊恼, 使懊丧, 使悔恨( chagrin的第三人称单数 )
+chagrining	7	ʃəˈgrɪnɪŋ	v. 使懊恼, 使懊丧, 使悔恨( chagrin的现在分词 )
+chagrins	7	ʃəˈgrɪnz	v. 使懊恼, 使懊丧, 使悔恨( chagrin的第三人称单数 )
 chagul	10	'tʃɑ:^әl	n. 羊皮做的水壶
 chai	10	tʃai	n. 印度奶茶, 印度茶；混合茶
 chaim	9		n. (Chaim)人名；(以)哈伊姆
@@ -4718,7 +4718,7 @@ chain-smoker	10	tʃein ˈsməʊkə	n. 一支接一支抽烟的人
 chain-smoking	10	tʃein ˈsməʊkɪŋ	v. 连续不断地抽香烟( chain-smoke的现在分词 )
 chainage	10	'tʃeinidʒ	n. 以测链量得的距离
 chaine	10	tʃ ein	n. 经纱
-chained	8	tʃeind	a. 装链的；链接的
+chained	2	tʃeind	a. 装链的；链接的
 chainette	10	'tʃ einit	钦纳特斜纹花呢
 chainless	10	'tʃeinlis	a. 无链的, 无束缚的
 chainlet	10	'tʃeinlit	n. 小链
@@ -4744,7 +4744,7 @@ chairmanship	5	'tʃєәmәnʃip	n. 主席的身份或资格
 chairone	10	'tfeә,wʌn	n. (=chairperson)主席(男或女)
 chairoplane	10	'tʃeәrәplein	n. 旋转飞椅(类似旋转木马,座椅悬于铁链上, 循着较大圆周旋转)
 chairperson	6	'tʃeәp\\\\:s(e)n	n. 主席
-chairpersons	10	ˈtʃeəpə:s(e)nz	n. 主席( chairperson的复数形式 )
+chairpersons	6	ˈtʃeəpə:s(e)nz	n. 主席( chairperson的复数形式 )
 chairside	10	'tʃeәsaid	a. 诊疗椅边的
 chairwarmer	10	'tʃeә'wɔ:mә(r)	n. 闲荡汉, 懒汉
 chairwoman	6	'tʃєәwumәn	n. 女主席, 女议长
@@ -4763,7 +4763,7 @@ chalazoidite	10	kælә'zɔidait	[地质]泥球, 凝灰球
 chalcanthite	10	kæl'kænθait	n. 胆矾, 五水合硫酸铜, 蓝矾	[化] 蓝矾; 胆矾; 五水硫酸铜; 五水合硫酸铜
 chalcedonian	9		a. Chalcedon的变形
 chalcedonic	10	'kælsedənɪk	a. 石髓的, 坚强的
-chalcedonies	10	kælˈsedəniz	n. 玉髓( chalcedony的名词复数 )
+chalcedonies	9	kælˈsedəniz	n. 玉髓( chalcedony的名词复数 )
 chalcedony	9	kæl'sedәni	n. 玉髓	[化] 玉髓
 chalcedonyx	10	kæl'sedәniks	带纹玉髓
 chalcenteric	10	kæl'sentәrik	a. 铁石心肠的,坚强的,铜筋铁骨的
@@ -4799,11 +4799,11 @@ chalcotype	10	'kælkәu,taip	铜面浮雕术
 chaldean	9	kæl'di:әn	n. 古代巴比伦的迦勒底人, 予言者, 占星者, 迦勒底人用的闪族语	n. 迦勒底文化的, 迦勒底语言的, 迦勒底人的, 迦勒底的
 chaldron	10	'tʃɔ:ldrәn	n. 旧重量单位
 chalet	6	'ʃælei	n. 瑞士山中的牧人小屋
-chalets	10	ʃæˈleɪz	n. （屋顶陡斜的）木造农舍, 小木屋, （尤指瑞士的）山地农舍式房子( chalet的复数形式 )
+chalets	6	ʃæˈleɪz	n. （屋顶陡斜的）木造农舍, 小木屋, （尤指瑞士的）山地农舍式房子( chalet的复数形式 )
 chalfont	9		n. (Chalfont)人名；(英)查尔方特
 chalice	7	'tʃælis	n. 酒杯, 圣餐杯
 chaliced	10	'tʃælist	a. 有杯状花的, 杯中的
-chalices	10	ˈtʃælɪsiz	n. 高脚酒杯( chalice的复数形式 ); 圣餐杯; 金杯毒酒; 看似诱人实则令人讨厌的事物
+chalices	7	ˈtʃælɪsiz	n. 高脚酒杯( chalice的复数形式 ); 圣餐杯; 金杯毒酒; 看似诱人实则令人讨厌的事物
 chalicosis	10	,kæli' kәusis	n. 石末沉着病, 石屑入肺病
 chalk	4	tʃɒ:k	n. 粉笔, 白垩	vt. 用粉笔写, 记录
 chalk it up	4		宣布, 记帐
@@ -4812,24 +4812,24 @@ chalk out	4		规划, 打...的草图
 chalk talk	4	tʃɔ:k tɔ:k	注入式教学法, 技术战术讲解（因讲解者常用粉笔作说明而得名）
 chalk up	4		记下, 得到
 chalkboard	7	'tʃɒ:kbɒ:d	n. 黑板
-chalked	10	tʃɔ:kt	a. 无光的；粉化的
+chalked	4	tʃɔ:kt	a. 无光的；粉化的
 chalker	8		乔克（英格兰人姓氏）
 chalkiness	10	'tʃɒ:kinis	n. 白垩, 白垩质, 白色
 chalkogenide	10	kæl'kɔ^ә,naid	硫属化物
 chalkography	10	kæl'kɔ^rәfi	金相学
 chalkostibite	10	'kælkәustibait	硫铜锑矿
-chalks	10	tʃɔ:ks	n. 制造白色或彩色粉笔的白垩( chalk的名词复数 )
+chalks	4	tʃɔ:ks	n. 制造白色或彩色粉笔的白垩( chalk的名词复数 )
 chalkstone	10	'tʃɒ:kstәun	n. 痛风石	[医] 白垩块, 痛风石(痛风病之结块)
 chalky	7	'tʃɒ:ki	a. 白垩的	[建] 白垩的
 challah	8	'hɑ:lә	白面包(=hallah)(犹太教在安息日或其他假日食用的)
 challenge	1	'tʃælindʒ	n. 挑战, 盘问	vt. 向...挑战, 要求, 怀疑	vi. 挑战, 对(证据等)表示异议
 challenge attention	1		引起注意
 challenge cup	1		优胜杯
-challenged	8	'tʃælindʒid	a. 受到挑战的
+challenged	1	'tʃælindʒid	a. 受到挑战的
 challenger	5	'tʃælindʒә	n. 挑战者	[经] 申请回避的人
-challengers	10	ˈtʃælindʒəz	n. 挑战者( challenger的复数形式 )
-challenges	10	ˈtʃælindʒz	n. 挑战( challenge的名词复数 ); 要求; （警卫等）查问口令; 怀疑
-challenging	4	'tʃælindʒiŋ	a. 挑战的, 引起争论的
+challengers	5	ˈtʃælindʒəz	n. 挑战者( challenger的复数形式 )
+challenges	1	ˈtʃælindʒz	n. 挑战( challenge的名词复数 ); 要求; （警卫等）查问口令; 怀疑
+challenging	1	'tʃælindʒiŋ	a. 挑战的, 引起争论的
 challengingly	9		adv. 刺激地; 挑战性地
 challis	8	'ʃælis; -li:	n. 一种毛/棉的薄织物
 chalmers	7		n. 查尔莫斯港（新西兰港口）；查尔默斯（姓氏）
@@ -4860,30 +4860,30 @@ chamber music	3		室内音乐
 chamber of commerce	4	ˈtʃeimbə ɔv ˈkɔmə:s	n. 商会
 chamber orchestra	4	ˈtʃeimbə ˈɔ:kistrə	n. 室内管弦乐队
 chamber pot	3		便壶
-chambered	8	'tʃeimbәd	a. 有小室的, 隔成多室的
+chambered	3	'tʃeimbәd	a. 有小室的, 隔成多室的
 chamberer	10	t'ʃeɪmbərər	出入女子闺房者; 常到女性卧房者; 喜与女子交往者; 向女子献媚者
-chambering	10	'tʃeimbәriŋ	内腔加工, 扩孔
+chambering	3	'tʃeimbәriŋ	内腔加工, 扩孔
 chamberlain	5	'tʃeimbәlin	n. 内侍, 管家, 掌管财物的人	[法] 管家, 国王侍从, 收款员
 chamberlaine	10	ˊtʃeimbәlin	n. 侍从,管家
-chamberlains	10	ˈtʃeimbəlinz	n. （国王的）侍从, （贵族的）管家, 收款人( chamberlain的复数形式 )
+chamberlains	5	ˈtʃeimbəlinz	n. （国王的）侍从, （贵族的）管家, 收款人( chamberlain的复数形式 )
 chamberlet	10	'tʃeimbәlit	小房
 chambermaid	8	'tʃeimbәmein	n. 女服务员
-chambermaids	10	ˈtʃeɪmbəˌmeɪdz	n. （打扫宾馆客房的）女服务员( chambermaid的复数形式 )
-chambers	5	'tʃeimbәz	n. 钱伯斯（姓氏）
+chambermaids	8	ˈtʃeɪmbəˌmeɪdz	n. （打扫宾馆客房的）女服务员( chambermaid的复数形式 )
+chambers	3	'tʃeimbәz	n. 钱伯斯（姓氏）
 chambersite	10	'tʃeimbә,sait	锰方硼石
 chambray	9	'ʃæmbrei	n. 钱布雷绸
 chamecephalic	10	,kæmәsi'fælik	(人)阔头型的, 扁头的
 chamecranial	10	,kæmә'kreiniәl	阔颅型的, 扁颅的
 chameleon	7	kә'mi:liәn	n. 美洲变色蜥蜴, 善变的人	[医] 避役属(蜴蜥之一属)
 chameleonic	10	kә.mi:li'ɒnik	a. 像变色蜥蜴般善变的, 反复无常的
-chameleons	10	kəˈmi:ljənz	n. 变色蜥蜴, 变色龙( chameleon的复数形式 )
+chameleons	7	kəˈmi:ljənz	n. 变色蜥蜴, 变色龙( chameleon的复数形式 )
 chamelirin	10	kә'melirin	(=chamaelirin)地百合(毒)苷
 chamene	10	'kæmi:n	扁柏烯
 chamenol	10	'kæminɔl	扁柏酚
 chameprosopic	10	kæmәprә'sɔpik	扁脸的, 阔面型的
 chamfer	9	'tʃæmfә	n. 斜面, 槽	vt. 将...削角, 挖槽
-chamfered	10	t'ʃæmfəd	斜边
-chamfering	10	'tʃæmfәriŋ	倒角, 切角, 倒棱, 切面, 削角
+chamfered	9	t'ʃæmfəd	斜边
+chamfering	9	'tʃæmfәriŋ	倒角, 切角, 倒棱, 切面, 削角
 chamfron	10	'tʃæmfrәn	n. 保护马头前部之盔甲
 chammies	10	'ʃæmɪ	n. 麂皮（等于chamois）；羚羊皮
 chammy	10	'ʃæmi	n. (=chamois)羚羊皮,麂皮
@@ -4904,18 +4904,18 @@ champagnization	10	ʃæm,peinai'zeiʃәn	香槟酒酿造
 champagnize	10	'ʃæmpeinaiz	酿成香槟酒
 champaign	9	'tʃæmpein	n. 原野, 平原	a. 广阔的
 champak	10	'tʃæmpæk	n. 金香木
-champed	10	tʃæmpt	v. （马）大声咀嚼( champ的过去式 )
+champed	5	tʃæmpt	v. （马）大声咀嚼( champ的过去式 )	v. 大声地嚼, 格格地咬	n. 格格地嚼, 咀嚼声
 champertor	10	'tʃæmpәtә	n. 助讼者
 champertous	10	'tʃæmpətəs	a. champerty的变形
 champerty	10	'tʃæmpәti	n. 包揽诉讼	[法] 包揽诉讼, 包揽诉讼罪
 champignon	10	tʃæm'pinjәm	n. 食用伞菌	[医] 蕈形炎肿(马精索)
-champing	10	tʃæmpɪŋ	v. （马）大声咀嚼( champ的现在分词 )
+champing	5	tʃæmpɪŋ	v. （马）大声咀嚼( champ的现在分词 )	v. 大声地嚼, 格格地咬	n. 格格地嚼, 咀嚼声
 champion	2	'tʃæmpiәn	n. 冠军, 拥护者, 战士	vt. 保卫, 拥护	a. 优胜的
 champion-ship	10	'tʃæmpɪənʃɪp	n. 锦标赛；冠军称号；冠军的地位
 championship	2	'tʃæmpiәnʃip	n. 冠军身份, 冠军称号, 捍卫
-championships	10	t'ʃæmpɪənʃɪps	n. 锦标赛( championship的复数形式 ); 冠军的地位（称号、等级、保持称号的时期）; 维护; 支持
+championships	2	t'ʃæmpɪənʃɪps	n. 锦标赛( championship的复数形式 ); 冠军的地位（称号、等级、保持称号的时期）; 维护; 支持
 champleve	10	.ʃæmplә'vei	a. 镶嵌珐琅的	n. 镶嵌珐琅制品
-champs	8		n. 冠军计划（肯德基）
+champs	5		n. 冠军计划（肯德基）
 chan	7		n. 通道（槽, 沟）
 chanalyst	10	'tʃænәlist	无线电接收机故障检查器
 chance	1	tʃæns. tʃɑ:ns	n. 机会, 意外, 可能性	vi. 偶然发生	vt. 冒险
@@ -4928,20 +4928,20 @@ chancel	7	'tʃɑ:nsl	n. 高坛
 chanceless	10	'tʃɑ:nslis	a. 无机会的, 无可能性的,[板](外场员) 无接球机会的
 chancellery	9	'tʃɑ:nsәlәri	n. 大臣
 chancellor	3	'tʃɑ:nsәlә	n. 大臣, 总理, 首相, 大使馆/领事馆的一等秘书, 司法官, 大学校长
-chancellors	10	ˈtʃɑ:nsələz	n. 大臣( chancellor的复数形式 ); （某些美国大学的）校长; （德国或奥地利的）总理; （英国大学的）名誉校长
+chancellors	3	ˈtʃɑ:nsələz	n. 大臣( chancellor的复数形式 ); （某些美国大学的）校长; （德国或奥地利的）总理; （英国大学的）名誉校长
 chancellorship	9	t'ʃɑ:nsələʃɪp	n. 长官的职位或任期
 chancellory	10	'tʃɑ:nsәlәri; 'tʃæn-	n. 大臣
-chancels	10	ˈtʃɑ:nsəlz	n. 高坛( chancel的复数形式 )
+chancels	7	ˈtʃɑ:nsəlz	n. 高坛( chancel的复数形式 )	n. 高坛
 chancer	9	ˈtʃɑ:nsə(r)	n. 投机分子
 chancery	6	'tʃænsәri	n. 大法官法庭
-chances	10	tʃɑ:nsiz	n. 机会( chance的名词复数 ); 偶然; 风险; 某事发生的可能性
+chances	1	tʃɑ:nsiz	n. 机会( chance的名词复数 ); 偶然; 风险; 某事发生的可能性
 chanciness	10	't ʃɑ:nsinis	n. 不确定性, 危险性
 chancre	10	'ʃæŋkә	n. 下疳, 初疮	[医] 下疳
 chancroid	10	'ʃæŋkrɒid	n. 软下疳	[医] 软下疳
 chancy	8	'tʃɑ:nsi	a. 不确定的, 偶然发生的
 chandelier	5	,ʃændi'liә	n. 枝形吊灯
 chandeliered	10	,sændə'lɪəd	a. 装有枝形吊灯的；盛大的；华丽的
-chandeliers	10	ˌʃændəˈlɪəz	n. 枝形吊灯( chandelier的复数形式 )
+chandeliers	5	ˌʃændəˈlɪəz	n. 枝形吊灯( chandelier的复数形式 )
 chandelle	10	ʃɑ:n'del	n. 加速后急上升转弯
 chandelled	10	ʃæn'del	n. 急上升方向变换	n. (Chandelle)人名；(法)尚代勒
 chandelling	10	ʃæn'del	n. 急上升方向变换	n. (Chandelle)人名；(法)尚代勒
@@ -4991,7 +4991,7 @@ changeability	9	..tʃeindʒә'biliti	n. 可变性	[建] 变易性
 changeable	7	'tʃeindʒәbl	a. 可改变的
 changeableness	10	t'ʃeɪndʒəbəlnɪs	易变, 三心二意
 changeably	10	'tʃeindʒәbli	adv. 易变地, 不安定地, 可变地
-changed	5		a. 变化的；改变的
+changed	1		a. 变化的；改变的
 changeful	10	'tʃeindʒful	a. 易变的, 不安定的, 富于变化的
 changefully	10	ˊtʃeindʒfәli	adv. 多变化地;易变地
 changefulness	10	t'ʃeɪndʒfəlnes	不确定性
@@ -4999,17 +4999,17 @@ changeless	8	'tʃeindʒlis	a. 不变的, 固定不变的
 changelessly	10	t'ʃeɪndʒlezslaɪ	adv. 不变地, 确定地, 单调地
 changelessness	10	ˊtʃeindʒilisnis	n. 不变;固定的
 changeling	7	'tʃeindʒliŋ	n. 被偷换后留下的孩童, 矮小丑陋的小孩, 低能儿
-changelings	10	ˈtʃeindʒliŋz	n. 矮小丑陋的小孩, 低能儿( changeling的复数形式 )
+changelings	7	ˈtʃeindʒliŋz	n. 矮小丑陋的小孩, 低能儿( changeling的复数形式 )
 changemaker	10	'tʃeindʒ,meikә(r)	n. 换零钱机
 changement	10	'tʃeindʒmәnt	n. 换向机构；转换设备
 changeover	7	'tʃeindʒәuvә	n. 转换, 逆转
-changeovers	10	ˈtʃeindʒˈəuvəz	n. （生产方法、装备等的）完全改变, （方针的）转变( changeover的复数形式 )
+changeovers	7	ˈtʃeindʒˈəuvəz	n. （生产方法、装备等的）完全改变, （方针的）转变( changeover的复数形式 )
 changepocket	10	'tʃeindʒ,pɔkit	n. 大口袋中装硬币之小口袋
 changer	7	'tʃeindʒә	[计] 变换器, 转换器, 转接开关	[经] 兑换店
 changeroom	10	tʃeɪndʒɪ'ru:m	n. （尤指运动场内的）更衣室
-changers	10	'tʃeɪn(d)ʒə	n. 转换开关装置；改变者（change的名词形式）
-changing	3	'tʃeindʒiŋ	v. 交换；兑换；改变（change的ing形式）
-changing room	3	ˈtʃeindʒiŋ ru:m	n. 更衣室
+changers	7	'tʃeɪn(d)ʒə	n. 转换开关装置；改变者（change的名词形式）
+changing	1	'tʃeindʒiŋ	v. 交换；兑换；改变（change的ing形式）
+changing room	1	ˈtʃeindʒiŋ ru:m	n. 更衣室
 chank	10	t'ʃæŋk	犬齿螺
 channel	2	'tʃænәl	n. 海峡, 航道, 频道	vt. 引导, 在...上挖沟, 形成河道	[计] 信道, 通道
 channel island	2		河间岛
@@ -5025,11 +5025,11 @@ channeling	9	'tʃænәliŋ	[计] 通道作用, 沟道作用	[化] 沟流
 channelise	10	'tʃænəlaiz	vt. [主英国英语]＝channelize
 channelization	9		[计] 通道化
 channell	10	ˊtʃænәl	v. 开水道;凿沟;开辟
-channelled	9		a. 有凹槽的, 有沟的
-channelling	9		[化] 沟流
+channelled	2		a. 有凹槽的, 有沟的
+channelling	2		[化] 沟流
 channeltron	10	'tʃænәltrɔn	通道倍增器
 channery	10	'tʃænәri	a. (土壤等)含15-90%砂石(或石灰石、片岩)薄片的
-channing	8	'tʃæniŋ	n. 钱宁（男子名）
+channing	7	'tʃæniŋ	n. 钱宁（男子名）
 chanoclavine	10	,tʃænә'klævin	裸麦角碱
 chanson	8	'ʃænsәn	n<法>歌曲,歌谣,小调
 chansonette	10	ʃɔŋsɔ'net	<法>n.小歌,小调
@@ -5042,7 +5042,7 @@ chantable	10	tʃæntәbl	可歌颂的,可咏唱的
 chantage	10	'tʃɑ:ntidʒ	n. 敲诈	[法] 敲诈, 勒索
 chantal	8		n. 傻女闯艺界（喜剧名称）；香塔尔（女子名）；尚塔尔
 chantant	10	'tʃæntənt	a. 易唱的；悦耳的；音乐性强的
-chanted	10	tʃɑ:ntid	v. 吟颂, 咏唱( chant的过去分词 ); 反复有节奏地喊叫（或唱等）
+chanted	4	tʃɑ:ntid	v. 吟颂, 咏唱( chant的过去分词 ); 反复有节奏地喊叫（或唱等）
 chanter	9	'tʃɑ:ntә	n. 吟唱者, 调旋律管, 唱诗班成员
 chanterelle	8	ʃɒŋtә'rel	n. 鸡油菌
 chanteur	10	ʃɔŋ't\\\\:r	n. <法>歌唱者
@@ -5051,7 +5051,7 @@ chantey	9	'ʃænti	n. 水手的劳动号子(或歌)
 chanteys	10	ˈʃæntiz	n. 船夫曲，水手歌（亦作chanty 或shanty）( chantey的名词复数 )
 chanticleer	10	.tʃænti'kliә	n. 雄鸡
 chantilly	9	ʃæn'tili	n. 尚蒂伊（位于法国北部）；尚蒂伊瓷器；尚蒂伊细花花边；奶油泡芙
-chanting	8		念咒
+chanting	4		念咒
 chantress	10	'tʃæntris	n. 女吟唱者
 chantry	8	'tʃɑ:ntri	n. 供祭司为施主作弥撒用的捐献, 附属小教堂
 chanty	10	'tʃɑ:nti	n. 水手起锚时的劳动号子, 劳动号子
@@ -5081,15 +5081,15 @@ chapelgoer	10	ˊtʃæplgouә	n. 非国教徒
 chapelle	9		n. (Chapelle)人名；(芬)卡佩勒；(英)夏佩尔；(法)沙佩勒
 chapelmaster	10	'tʃæpәl,mɑ:stә(r)	n. (王宫附属教堂等的)唱诗班(或管弦乐队)指挥
 chapelry	10	'tʃæpәlri	n. 礼拜堂的教区(辖区)或其管辖权
-chapels	10	ˈtʃæpəlz	n. 小教堂, （医院、监狱等的）附属礼拜堂( chapel的复数形式 ); （在小教堂和附属礼拜堂举行的）礼拜仪式
+chapels	3	ˈtʃæpəlz	n. 小教堂, （医院、监狱等的）附属礼拜堂( chapel的复数形式 ); （在小教堂和附属礼拜堂举行的）礼拜仪式
 chapeltown	9		查珀尔敦
 chaperon	8	'ʃæpәrәun	n. 年长女伴	vt. 伴护
 chaperonage	10	'ʃæpərəʊnɪdʒ	n. 伴随; 陪护
 chaperone	7	'ʃæpәrәun	n. 年长女伴	vt. 伴护
-chaperoned	10	ˈʃæpərəʊnd	v. 作女子陪伴人, 作监护人( chaperone的过去式 )
-chaperones	10	ˈʃæpərəʊnz	n. 年长女伴（以前在英国, 未婚女子出入社交场所必须有年长的女性陪同
-chaperoning	10	ˈʃæpərəʊnɪŋ	v. 陪伴, 伴随（未婚少女）( chaperon的现在分词 ); 作女子陪伴人, 作监护人( chaperone的现在分词 )
-chaperons	10	ˈʃæpəˌrəʊnz	n. （在社交场所陪伴未婚少女的）女监护人( chaperon的名词复数 )
+chaperoned	8	ˈʃæpərəʊnd	v. 作女子陪伴人, 作监护人( chaperone的过去式 )
+chaperones	7	ˈʃæpərəʊnz	n. 年长女伴（以前在英国, 未婚女子出入社交场所必须有年长的女性陪同
+chaperoning	8	ˈʃæpərəʊnɪŋ	v. 陪伴, 伴随（未婚少女）( chaperon的现在分词 ); 作女子陪伴人, 作监护人( chaperone的现在分词 )
+chaperons	8	ˈʃæpəˌrəʊnz	n. （在社交场所陪伴未婚少女的）女监护人( chaperon的名词复数 )
 chapess	10	'tʃæpis	n. [主英国口语、戏谑语]妇女, 女人
 chapfallen	10	'tʃæp.fɒ:lәn	a. 沮丧的
 chapin	10	tʃә'pin	箱
@@ -5097,7 +5097,7 @@ chapitel	10	'tʃæpitәl	柱头
 chapiter	10	'tʃæpitә	n. 柱头
 chaplain	5	'tʃæplin	n. 牧师
 chaplaincy	8	ˈtʃæplɪnsi	n. 礼拜堂牧师的职位或任期
-chaplains	10	t'ʃæplɪnz	n. （王宫等的）附属教堂牧师( chaplain的复数形式 ); （军队、医院、监狱等的）牧师; 犹太教教士; （在社团等会议
+chaplains	5	t'ʃæplɪnz	n. （王宫等的）附属教堂牧师( chaplain的复数形式 ); （军队、医院、监狱等的）牧师; 犹太教教士; （在社团等会议
 chaplet	10	'tʃæplit	n. 花冠, 串珠饰, 串珠, 项圈, 昆虫的刺冠	[医] 颈饰, 卵纽
 chapleted	10	'tʃæplitid	a. 戴花冠的
 chaplin	6	'tʃæplin	n. 卓别林（喜剧演员）
@@ -5108,13 +5108,13 @@ chapmanizing	10	,tʃæpmә'naiziŋ	切普曼氰化法
 chapote	10	tʃɑ:'pәutei	n. 墨西哥柿子
 chappa	10	'tʃæpә	查帕病
 chappal	10	'tʃʌpәl	n. (常用皮革制成的)印度凉鞋(或便鞋)
-chapped	8	tʃæpt	a. 裂开的, 有裂痕的	v. （使）疼痛, 变粗糙, 皲裂( chap的过去式和过去分词 )
+chapped	3	tʃæpt	a. 裂开的, 有裂痕的	v. （使）疼痛, 变粗糙, 皲裂( chap的过去式和过去分词 )
 chappell	9		n. (Chappell)人名；(法)沙佩尔；(英)查普尔
 chappie	8	'tʃæpi	n. 喜爱卖弄的人, 花花公子, 家伙, 小伙子
-chapping	10	tʃæpɪŋ	v. （使）疼痛, 变粗糙, 皲裂( chap的现在分词 )
+chapping	3	tʃæpɪŋ	v. （使）疼痛, 变粗糙, 皲裂( chap的现在分词 )
 chappow	10	tʃæ'pau	n. 侵袭, 袭击
 chappy	9	'tʃæpi	n. 喜爱卖弄的人, 花花公子, 家伙, 小伙子	a. 皲裂的, 龟裂的
-chaps	10	tʃæps	n. 皮套裤（指皮护腿套裤）
+chaps	3	tʃæps	n. 皮套裤（指皮护腿套裤）
 chapstick	9	'tʃæpstik	n. 无色唇膏
 chaptalize	10	'ʃæptәlaiz	v. (酿制葡萄酒工序中)给(葡萄葡萄汁)增加糖分
 chapter	1	'tʃæptә	n. 章, 篇, 重要章节	[计] 章; 段
@@ -5135,11 +5135,11 @@ characterise	4	'kærәktәraiz	vt. 表示...的特性, 成为/是...的特性, �
 characteristic	2	.kærәktә'ristik	n. 特性, 特征, 特色	a. 特性的, 特有的, 有特色的	[计] 阶; 指数
 characteristic vector	4	ˌkæriktəˈristik ˈvektə	特征向量
 characteristically	5	.kærәktә'ristikli	adv. 表示特性地
-characteristics	10	.kærәktә'ristiks	n. 特性, 特征；特质；特色（characteristic的复数）
+characteristics	2	.kærәktә'ristiks	n. 特性, 特征；特质；特色（characteristic的复数）
 characterization	5	,kæriktәrai'zeiʃәn	n. 特性描述, 人物之塑造	[建] 特性因数
 characterize	3	'kærәktәraiz	vt. 描绘...的特性, 刻划...的性格
-characterizes	10	ˈkæriktəraiziz	v. 是…的特征( characterize的第三人称单数 ); 以…为特征; 描述（人或物）的特性; 使…具有特点（或最引人注
-characterizing	10	ˈkæriktəraizɪŋ	v. 是…的特征( characterize的现在分词 ); 以…为特征; 描述（人或物）的特性; 使…具有特点（或最引人注目的
+characterizes	3	ˈkæriktəraiziz	v. 是…的特征( characterize的第三人称单数 ); 以…为特征; 描述（人或物）的特性; 使…具有特点（或最引人注
+characterizing	3	ˈkæriktəraizɪŋ	v. 是…的特征( characterize的现在分词 ); 以…为特征; 描述（人或物）的特性; 使…具有特点（或最引人注目的
 characterless	8	'kærәktәrlis	a. 无特征的, 无特点的, 无个性的
 characterological	9	,kærәktәrә'lɔdʒikəl	a. [心]性格的, 性格学的
 charactery	10	'kærәktәri	n. 字符, 用字符表达意思的方法
@@ -5154,8 +5154,8 @@ charbroil	10	'tʃɑ:brɔil	v. 用炭烧烤
 charcoal	5	'tʃɑ:kәul	n. 木炭	[化] 木炭
 charcoal gray	5	ˈtʃɑ:kəul ɡrei	n. 炭灰色
 charcoal grey	5	ˈtʃɑ:kəul ɡrei	深灰色
-charcoaling	10	ˈtʃɑ:kəulɪŋ	烧炭
-charcoals	10	ˈtʃɑ:kəulz	n. 炭, 木炭( charcoal的名词复数 ); 深灰色
+charcoaling	5	ˈtʃɑ:kəulɪŋ	烧炭
+charcoals	5	ˈtʃɑ:kəulz	n. 炭, 木炭( charcoal的名词复数 ); 深灰色
 charcuterie	9	ʃɑ:,kju:tә'ri:	n. 猪肉店, 熟食店
 charcutier	10	ʃɑ:ku:ti'ei	n. <法>食品商人
 chard	7	tʃɑ:d	n. 可供食用的甜菜
@@ -5173,17 +5173,17 @@ charge-a-plate	10	'tʃɑ:dʒә,pleit	n. 赊货牌
 charge-off	10	t'ʃɑ:dʒ'ɔ:f	冲销
 chargeable	7	'tʃɑ:dʒәbl	a. 应支付的	[经] 可记在某人帐上
 chargecap	10	'tʃɑ:dʒkæp	vt. (政府)给(地方)限定税额, 给…定人头税(或地方税) 限额；摊派人头税
-charged	6	tʃɑ:dʒd	a. 充满强烈感情的, 带电的, 气氛紧张的
+charged	1	tʃɑ:dʒd	a. 充满强烈感情的, 带电的, 气氛紧张的
 chargee	8		n. 承押记人
 chargehand	9	'tʃɑ:dʒhænd	n. <英>工头,领班
 chargeman	10	'tʃɑ:dʒmәn	装药工
 chargeometer	10	,tʃɑ:dʒ'ɔmitә	(电池用)硫酸比重 计
 chargepayer	9	tʃɑ:dʒɪ'peɪə	n. 人头税纳税人
 charger	7	'tʃɑ:dʒә	n. 充电器, 冲锋者, 战马	[化] 充电器; 装料机; 加料机
-chargers	10	ˈtʃɑ:dʒəz	n. 充电器( charger的复数形式 ); （旧时的）战马
-charges	8		n. 费用；手续费；运费
+chargers	7	ˈtʃɑ:dʒəz	n. 充电器( charger的复数形式 ); （旧时的）战马
+charges	1		n. 费用；手续费；运费
 chargiability	10	,tʃɑ:dʒiә'biliti	光电率
-charging	6	'tʃɑ:dʒiŋ	[计] 计费的	[化] 充电; 装料
+charging	1	'tʃɑ:dʒiŋ	[计] 计费的	[化] 充电; 装料
 chargistor	10	'tʃɑ:dʒistә	电荷管
 chargometer	10	tʃɑ:dʒ'ɔmitә	充电计, 充电表
 chargrilled	10	'tʃɑː(r).ɡrɪl	v. 高温烤炙	[网络] 铁架烤肉；炭烧
@@ -5195,8 +5195,8 @@ charing	6	'tʃɑ:riŋ	[建] 炭化
 chariot	6	'tʃæriәt	n. 二轮战车
 chariotee	10	,tʃæriә'ti:	n. 四轮双座小马车
 charioteer	9	.tʃæriә'tiә	n. 战车的御者
-charioteers	10	tʃærɪə'tɪə	n. 战车的御者；御夫座
-chariots	10	ˈtʃæri:əts	n. 敞篷双轮马车（古代用于战争或竞赛）, 战车( chariot的名词复数 )
+charioteers	9	tʃærɪə'tɪə	n. 战车的御者；御夫座
+chariots	6	ˈtʃæri:əts	n. 敞篷双轮马车（古代用于战争或竞赛）, 战车( chariot的名词复数 )
 charisma	6	kә'rizmә	n. 非凡的领导力, 神秘的个人魅力, 神授的能力
 charismata	10	kə'rizmətə	n. 魅力( charisma的名词复数 ); <宗>神授的力量或才能; 超凡的个人魅力; 感召力
 charismatic	5	,kæriz'mætik	a. 魅力, 能吸引大众的非凡能力, 神授的能力, 领袖人物感人的超凡魅力
@@ -5204,7 +5204,7 @@ charitable	4	'tʃæritәbl	a. 大慈大悲的, 宽厚的, 慈善的	[法] 慈善
 charitable trust	4	ˈtʃærɪtəbəl trʌst	公益信托
 charitably	8	'tʃærətəblɪ	adv. 慷慨地, 慈善地
 charitarian	10	,tʃæri'teәriәn	n. 慈善家
-charities	10	ˈtʃæritiz	n. 慈爱( charity的名词复数 ); 救济金; 慈善团体; 宽厚
+charities	3	ˈtʃæritiz	n. 慈爱( charity的名词复数 ); 救济金; 慈善团体; 宽厚
 charity	3	'tʃæriti	n. 慈悲, 博爱, 慈善团体, 施舍	[法] 宽大, 宽恕, 慈善机关
 charity shop	3	ˈtʃæriti ʃɔp	n. 慈善商店（廉价出售二手货, 利润用于慈善事业）
 charity shot	3		un. 罚球
@@ -5216,7 +5216,7 @@ charlatan	7	'ʃɑ:lәtәn	n. 庸医	[医] 庸医, 江湖医
 charlatanic	10	,ʃɑːlɜː'tænɪk	a. 冒充内行的;胡吹的;走江湖行骗的 [亦作 charlatanical,charlatanish
 charlatanically	10	ˊʃaːlәtәnikәli	江湖郎中,庸医,骗子,冒充内行者,蒙古大夫
 charlatanistic	10	ˊʃaːlәtәnistik	江湖郎中,庸医,骗子,冒充内行者,蒙古大夫
-charlatans	10	ˈʃɑ:lətənz	n. 冒充内行者, 骗子( charlatan的复数形式 )
+charlatans	7	ˈʃɑ:lətənz	n. 冒充内行者, 骗子( charlatan的复数形式 )
 charlemagne	6	'ʃɑ:lә'mein	查理曼大帝(742-814, 世称 Charles the Great或Charles I, 768-814为法兰克王
 charlene	9	ʃɑ:'li:n	n. 沙琳（女子名）
 charles	2	tʃɑ:lz	n. 查尔斯（人名）
@@ -5249,9 +5249,9 @@ charm offensive	4	tʃɑ:m əˈfensiv	n. （讨好对手等的）魅力攻势
 charm school	4		美姿学校
 charm snake	4		玩蛇人
 charman	8		n. 工友仆役
-charmed	7	tʃɑ:md	a. 喜悦的；着迷的
+charmed	4	tʃɑ:md	a. 喜悦的；着迷的
 charmer	7	'tʃɑ:mә	n. 巫士, 可爱的人
-charmers	10	ˈtʃɑ:məz	n. 对异性有吸引力的人( charmer的复数形式 )
+charmers	7	ˈtʃɑ:məz	n. 对异性有吸引力的人( charmer的复数形式 )
 charmeuse	10	ʃɑ:'mu:z	n. 查米尤斯绸缎
 charming	4	'tʃɑ:miŋ	a. 迷人的, 有吸引力的
 charmingly	7		adv. 迷人地；快乐地
@@ -5272,14 +5272,14 @@ charpoy	10	'tʃɑ:pɔi	n. (印度的)一种轻便床
 charpy	10	'ʃɑrpɪ	n. 夏比（男子名）
 charqui	10	'tʃɑ:ki	n. 晒干的牛肉
 charr	10	tʃɑ:	n. 嘉鱼
-charred	6	ˈtʃɑ:d	v. 把…烧成炭( char的过去式); 烧焦
+charred	6	ˈtʃɑ:d	v. 把…烧成炭( char的过去式); 烧焦	n. 家庭杂务, 炭	vi. 打杂, 烧焦
 charrette	10	ʃә'ret	n. 专家研讨会议
 chart	3	tʃɑ:t	n. 图表, 海图	vt. 制成图表	[计] 图表
 chart house	3		海图室
 chart support	3		图形上的支撑
 chartaceous	10	'kɑ:teiʃәs	似纸的, 纸质的
 chartbuster	10	'tʃɑ:t,bʌstә(r)	n. 畅销品(尤指唱片)
-charted	9		v. 绘制…的图；制订（chart的过去式）
+charted	3		v. 绘制…的图；制订（chart的过去式）	n. 图表, 海图	vt. 制成图表	[计] 图表
 charter	3	'tʃɑ:tә	n. 特许状, 执照, 宪章	vt. 特许, 发给特许执照
 charter bus	3		包车
 charter flight	3		包机
@@ -5287,13 +5287,13 @@ charter member	3	ˈtʃɑ:tə ˈmembə	n. <美>（尤指有执照的组织、社�
 charter membership	3		charter member的变形
 charter school	3		契约学校, 特许学校
 charterage	10	'tʃɑ:tәridʒ	n. 包租, 船务代理商之费用
-chartered	4	'tʃɑ:tәd	a. 特许的
-chartered member	4		发起人,原始会员
+chartered	3	'tʃɑ:tәd	a. 特许的
+chartered member	3		发起人,原始会员
 charterer	8	'tʃɑ:tәrә	n. 租船人, 租用者	[经] 租船人
 charterhouse	8	'tʃɑ:tәhaus	n. 卡尔特修道院
 charteris	9		n. (Charteris)人名；(英)查特里斯
-charters	10	ˈtʃɑ:təz	n. 许可证( charter的名词复数 ); 纲领; 宪章; 包租	v. 发给…许可证( charter的第三人称单数 )
-charting	9		[计] 图表	[医] 记录表格
+charters	3	ˈtʃɑ:təz	n. 许可证( charter的名词复数 ); 纲领; 宪章; 包租	v. 发给…许可证( charter的第三人称单数 )
+charting	3		[计] 图表	[医] 记录表格
 chartism	9	'tʃɑ:tizm	n. 宪章运动, 宪章主义
 chartist	9	'tʃɑ:tist	n. 宪章派, 宪章运动者	[经] 图解专家
 chartographer	10	kɑ:'tɔ^rәfә	制图家, 制表者
@@ -5301,11 +5301,11 @@ chartography	10	kɑ:'tɔ^rәfi	n. 绘图法
 chartometer	10	tʃɑ:'tɔmitә	n. 在地图上测量距离的仪器
 chartres	8		n. 沙特尔（法国博斯的首府）
 chartreuse	7	ʃɑ:'trә:z	n. (法国)卡尔特教团修道院, 荨麻酒, 黄绿色	[医] 滋补药酒
-charts	10	tʃɑ:ts	n. 图表；排行榜（chart的复数）
+charts	3	tʃɑ:ts	n. 图表；排行榜（chart的复数）	n. 图表, 海图	vt. 制成图表	[计] 图表
 chartula	10	'kɑ:tʃәlә	n. 包药粉的纸
 chartulary	10	'kɑ:tʃulәri	n. 房地产契据册
 charwoman	9	'tʃɑ:wumәn	n. 按日雇用的女佣
-charwomen	10	'tʃɑ:wɪmɪn	n. （按日雇用的）女佣( charwoman的名词复数 )
+charwomen	9	'tʃɑ:wɪmɪn	n. （按日雇用的）女佣( charwoman的名词复数 )
 chary	9	'tʃєәri	a. 细心的, 吝啬的, 谨慎的
 charybdis	9	kә'ribdis	n. [希神]卡律布迪斯
 chas	8		n. 底盘
@@ -5317,15 +5317,15 @@ chase away	3	tʃeis əˈwei	赶走, 驱逐
 chase down	3		找出
 chase up	3	tʃeis ʌp	追寻; 追查; 查核; 查证
 chaser	7	'tʃeisә	n. 猎人, 驱逐舰	[机] 螺纹钣刀
-chasers	10	ˈtʃeisəz	n. 解酒水( chaser的复数形式 )
-chasing	8	'tʃeisiŋ	[建] 周镂
+chasers	7	ˈtʃeisəz	n. 解酒水( chaser的复数形式 )	n. 猎人, 驱逐舰	[机] 螺纹钣刀
+chasing	3	'tʃeisiŋ	[建] 周镂
 chasm	6	'kæzәm	n. 陷窟, 裂口
 chasmal	10	'kæzmәl	a. 深陷的, 似裂罅的
 chasmatoplasson	10	,kæsmәtә'pleisәn	无核胞浆膨胀
 chasmic	10	'kæzmik	a. 如深壑般破裂的
 chasmogamy	10	kæz'mɔ^әmi	n. 开花受精
 chasmophyte	10	'kæzmә,fait	n. 在石缝中生长的植物
-chasms	10	ˈkæzəmz	n. 裂缝( chasm的复数形式 ); 裂口; 分歧; 差别
+chasms	6	ˈkæzəmz	n. 裂缝( chasm的复数形式 ); 裂口; 分歧; 差别
 chasmy	10	'kæzәmi	a. 裂口多的
 chasse	9	ʃɑ:s	n. 快滑步	vi. 跳快滑步
 chassepot	10	ʃәs'pәu	n. 后膛步枪(法国人夏塞波发明的一种步枪)
@@ -5337,17 +5337,17 @@ chastely	9	'tʃeistli	adv. 贞洁地, 纯正地, 朴素地
 chasten	8	'tʃeisәn	vt. 惩罚；磨炼；抑制
 chastened	7	'tʃeɪsnd	v. 惩罚（某人）（使之改正或改进）( chasten的过去式 ); 惩戒; 遏制（某人）; 制止
 chasteness	10	'tʃeistnis	n. 贞节, 纯洁, 简洁
-chastening	10	'tʃeisniŋ	a. 惩罚性的, 矫正性的, 精练的
-chastens	10	ˈtʃeɪsənz	v. 惩罚（某人）（使之改正或改进）( chasten的第三人称单数 ); 惩戒; 遏制（某人）; 制止
+chastening	8	'tʃeisniŋ	a. 惩罚性的, 矫正性的, 精练的
+chastens	8	ˈtʃeɪsənz	v. 惩罚（某人）（使之改正或改进）( chasten的第三人称单数 ); 惩戒; 遏制（某人）; 制止
 chaster	10	tʃeistә	纯洁的,贞节的,朴素的,正经的,chaste的比较级
 chastest	10	tʃeistist	纯洁的,贞节的,朴素的,正经的,chaste的最高级
 chastisable	10	tʃæ'staizәbl	a. 应惩罚的, 该惩戒的
 chastise	6	tʃæ'staiz	vt. 责骂, 惩罚	[法] 责罚, 惩戒, 严惩
-chastised	9	tʃæsˈtaɪzd	v. 严惩（某人）（尤指责打）( chastise的过去式 )
+chastised	6	tʃæsˈtaɪzd	v. 严惩（某人）（尤指责打）( chastise的过去式 )
 chastisement	8	tʃæ'staizmәnt	n. 惩罚	[经] 忝罚权
 chastiser	10	tʃæ'staizә(r)	n. 惩罚者, 责打者
-chastises	10	tʃæsˈtaɪziz	v. 严惩（某人）（尤指责打）( chastise的第三人称单数 )
-chastising	10	tʃæsˈtaɪzɪŋ	v. 严惩（某人）（尤指责打）( chastise的现在分词 )
+chastises	6	tʃæsˈtaɪziz	v. 严惩（某人）（尤指责打）( chastise的第三人称单数 )
+chastising	6	tʃæsˈtaɪzɪŋ	v. 严惩（某人）（尤指责打）( chastise的现在分词 )
 chastity	7	'tʃæstiti	n. 纯洁, 贞操	[法] 贞操, 纯洁
 chasuble	9	'tʃæzjubl	n. 十字褡(神父用长袍)
 chat	4	tʃæt	n. 闲谈	vi. 闲谈, 聊天
@@ -5371,22 +5371,22 @@ chatoyant	10	ʃә'tɒiәnt	a. 闪猫光的, 变彩的
 chatroom	10	'tʃætˌru:m	（电脑网络上的）聊天室，交谈室
 chatsworth	9		n. 查特斯沃思庄园
 chattanooga	10	,tʃætə'nu:ɡə	n. 查特怒加市（美国田纳西州东南部城市）
-chatted	10	tʃætid	v. 聊天( chat的过去式 ); 闲谈; 闲聊; 参加网络闲聊
+chatted	4	tʃætid	v. 聊天( chat的过去式 ); 闲谈; 闲聊; 参加网络闲聊
 chattel	7	'tʃætәl	n. 动产, 奴隶	[经] 动产
-chattels	10	tʃætlz	n. 动产, 奴隶( chattel的复数形式 )
+chattels	7	tʃætlz	n. 动产, 奴隶( chattel的复数形式 )
 chatter	5	'tʃætә	n. 饶舌, 啁啾, 喋喋不休	vi. 喋喋不休地谈, (鸟)啭鸣
 chatterbox	8	'tʃætәbɒks	n. 喋喋不休者
-chatterboxes	10	ˈtʃætəˌbɔksiz	n. <非正>喋喋不休的人, 话匣子( chatterbox的复数形式 )
-chattered	10	ˈtʃætəd	v. （人）喋喋不休( chatter的过去式 ); 唠叨; （牙齿）打战; （机器）震颤
+chatterboxes	8	ˈtʃætəˌbɔksiz	n. <非正>喋喋不休的人, 话匣子( chatterbox的复数形式 )
+chattered	5	ˈtʃætəd	v. （人）喋喋不休( chatter的过去式 ); 唠叨; （牙齿）打战; （机器）震颤
 chatterer	9	'tʃætәrә	n. 饶舌的人
-chattering	7	'tʃætәriŋ	n. 颤振, 震颤；颤动
+chattering	5	'tʃætәriŋ	n. 颤振, 震颤；颤动
 chatterley	8		查特利
 chattermark	10	'tʃætәmɑ:k	颤动擦痕, 振[跳]纹
-chatters	10	ˈtʃætəz	v. （人）喋喋不休( chatter的第三人称单数 ); 唠叨; （牙齿）打战; （机器）震颤
+chatters	5	ˈtʃætəz	v. （人）喋喋不休( chatter的第三人称单数 ); 唠叨; （牙齿）打战; （机器）震颤
 chatterton	8	'tʃætәtn	查特顿(姓氏)
 chattily	9	'tʃætili	adv. 饶舌地, 爱讲闲话地
 chattiness	10	t'ʃætɪnəs	n. 爽直; 爱讲闲话
-chatting	8		v. 聊天（chat的ing形式）
+chatting	4		v. 聊天（chat的ing形式）
 chatto	8		n. (Chatto)人名；(英)查托	查托
 chatty	7	'tʃæti	a. 饶舌的, 爱讲闲话的
 chaucer	7	'tʃɔ:sә	n. 乔叟（英国作家）
@@ -5395,10 +5395,10 @@ chaudfroid	10	'ʃәu'frwɑ:	n. 肉冻, 肉冻凉拌肉, 酱汁肉冷盘
 chauffage	10	'tʃɔ:feidʒ	温热(处理), 烙热法
 chauffer	10	'tʃɒ:fә	n. 小型轻便炉
 chauffeur	6	'ʃәufә	n. 司机
-chauffeured	8	ˈʃəufəd	v. 受雇于人的汽车司机( chauffeur的过去式 )
+chauffeured	6	ˈʃəufəd	v. 受雇于人的汽车司机( chauffeur的过去式 )
 chauffeurette	10	ʃәufә'ret	[美]女(汽车)司机
-chauffeuring	10	ˈʃəufərɪŋ	v. 受雇于人的汽车司机( chauffeur的现在分词 )
-chauffeurs	10	ˈʃəufəz	n. 受雇于人的汽车司机( chauffeur的名词复数 )
+chauffeuring	6	ˈʃəufərɪŋ	v. 受雇于人的汽车司机( chauffeur的现在分词 )
+chauffeurs	6	ˈʃəufəz	n. 受雇于人的汽车司机( chauffeur的名词复数 )
 chauffeuse	10	ʃәu'fә:z	n. 女司机
 chauffie	10	'tʃɔ:fiә	钩虫皮炎, 钩(口线)虫痒病
 chaulinoplasty	10	'tʃɔ:linә'plæsti	口角成形术
@@ -5423,10 +5423,10 @@ chavesite	10	'ʃɑ:vi:,ʃait	磷钙镁石
 chaw	9	tʃɒ:	v. 嚼, 咀嚼	n. 咀嚼, 一口, 咀嚼物
 chawbacon	10	'tʃɔ:,beikәn	n. <贬>乡下人,土佬儿
 chawdron	10	'tʃɔ:drәn	内脏
-chawed	10	tʃɔ:d	v. 嚼, 咀嚼( chaw的过去式和过去分词 )
-chawing	10	tʃɔ:ɪŋ	v. 嚼, 咀嚼( chaw的现在分词 )
+chawed	9	tʃɔ:d	v. 嚼, 咀嚼( chaw的过去式和过去分词 )
+chawing	9	tʃɔ:ɪŋ	v. 嚼, 咀嚼( chaw的现在分词 )	v. 嚼, 咀嚼	n. 咀嚼, 一口, 咀嚼物
 chawl	10	tʃɔ:l	n. (印度)分间出租的宿舍
-chaws	10	tʃɔ:z	v. 嚼, 咀嚼( chaw的第三人称单数 )
+chaws	9	tʃɔ:z	v. 嚼, 咀嚼( chaw的第三人称单数 )	v. 嚼, 咀嚼	n. 咀嚼, 一口, 咀嚼物
 chay	9	tʃei, tʃai	伞形花耳草
 chayote	9	tʃɑ:'jәuti	n. [植]佛手瓜, 佛手瓜之果
 chazan	10	'hɑ:zn	n. 独唱者
@@ -5444,10 +5444,10 @@ cheap rate	2		un. 低费率
 cheap shot	2	tʃi:p ʃɔt	n. 恶意中伤, 恶意攻讦; 暗算
 cheap skate	4		吝啬鬼,灵魂卑鄙者
 cheapen	8	'tʃi:pәn	v. 减价, 跌价
-cheapened	10	ˈtʃi:pənd	v. 减价( cheapen的过去式 ); 降低（自己[某事物]）的身价, 贬低
-cheapening	9	ˈtʃi:pənɪŋ	v. 减价( cheapen的现在分词 ); 降低（自己[某事物]）的身价, 贬低
-cheapens	10	ˈtʃi:pənz	v. 减价( cheapen的第三人称单数 ); 降低（自己[某事物]）的身价, 贬低
-cheaper	8		a. 成本更低, 比较便宜的
+cheapened	8	ˈtʃi:pənd	v. 减价( cheapen的过去式 ); 降低（自己[某事物]）的身价, 贬低
+cheapening	8	ˈtʃi:pənɪŋ	v. 减价( cheapen的现在分词 ); 降低（自己[某事物]）的身价, 贬低
+cheapens	8	ˈtʃi:pənz	v. 减价( cheapen的第三人称单数 ); 降低（自己[某事物]）的身价, 贬低
+cheaper	2		a. 成本更低, 比较便宜的
 cheapie	10	'tʃi:pi	n. [俚]便宜货；廉价品
 cheaply	5	'tʃipli	adv. 便宜地
 cheapness	7	'tʃi:pnis	n. 廉价
@@ -5464,10 +5464,10 @@ cheat on	4	tʃi:t ɔn	对…不忠实; 作弊
 cheat sheet	4	tʃi:t ʃi:t	n. “cheat sheet”原来是出自考试作弊; 但又不完全是作弊：“有些考试时可以带一张小抄; 通常老师会规定它的大小;
 cheat shot	4		利用伪造图片做商业广告
 cheat the journey	4		消磨旅途的无聊
-cheated	7	tʃi:tid	v. 欺骗, 哄骗( cheat的过去式和过去分词 ); （尤指在游戏、比赛、考试等中）欺诈; 作弊; 已婚或有固定性伙伴的人与
+cheated	4	tʃi:tid	v. 欺骗, 哄骗( cheat的过去式和过去分词 ); （尤指在游戏、比赛、考试等中）欺诈; 作弊; 已婚或有固定性伙伴的人与
 cheatee	10	'tʃi:ti:	[美]易受骗的人
 cheater	7	'tʃi:tә	n. 骗子, 诈手	[法] 骗子
-cheating	7	'tʃi:tiŋ	[经] 行骗
+cheating	4	'tʃi:tiŋ	[经] 行骗
 chebacco	10	ʃә'bækәu	[美]近岸小渔船
 chebec	10	tʃi'bek	n. <美>=least flycatcher
 chechako	10	tʃi'tʃɑ:kәj	n. <加拿大>=cheechako
@@ -5492,7 +5492,7 @@ check-in	7		n. 报到, 抵达, 签到
 check-list	7	t'ʃekl'ɪst	[医]校验表, 清单（算）
 check-off	10	t'ʃek'ɔ:f	验讫，验证性试验
 check-up	7	'tʃekʌp	n. 检查, 体格检查
-check-ups	10	t'ʃek'ʌps	n. 体检（check-up的复数形式）
+check-ups	7	t'ʃek'ʌps	n. 体检（check-up的复数形式）	n. 检查, 体格检查
 check-writing	10	tʃek ˈraitiŋ	n. 支票书写
 checkable	9		[计] 可检查的
 checkage	10	'tʃekidʒ	n. 核对, 查对
@@ -5500,31 +5500,31 @@ checkback	10	'tʃekbæk	核对
 checkbook	6	'tʃekbuk	n. 支票簿
 checkbooks	10	ˈtʃekˌbʊks	n. <美>支票本(=chequebook)( checkbook的名词复数 )
 checkbox	10	ˈtʃekbɒks	检验栏, 检验盒
-checked	7	tʃekt	a. 有格子图案的, 闭音节的, 选中的	[计] 选中的
+checked	1	tʃekt	a. 有格子图案的, 闭音节的, 选中的	[计] 选中的
 checker	6	'tʃekә	n. 制止者, 查对者, 阻止者	[计] 检查程序, 检验程序, 检验器, 西洋跳棋
 checkerberries	10	'tʃekəberɪ	n. 蔓虎刺之一种；鹿蹄草或果实；平铺白珠果
 checkerboard	7	'tʃekәbɔ:d	n. 棋盘, 方格图案	vt. 在...上面纵横交错地排列/分布	[计] 检测板, 西洋棋盘
-checkered	7	'tʃekәd	a. 盛衰无常的, 多波折的, 有格子花的, 有...交错着的, 变化多端的	[机] 网纹板[钢板]
+checkered	6	'tʃekәd	a. 盛衰无常的, 多波折的, 有格子花的, 有...交错着的, 变化多端的	[机] 网纹板[钢板]
 checkerman	10	'tʃekәmәn	n. 西洋跳棋棋子
-checkers	10	'tʃekәz	n. 国际跳棋
+checkers	6	'tʃekәz	n. 国际跳棋
 checkertree	10	'tʃekәtri:	治疝花楸
 checkerwork	10	'tʃekәwә:k	n. 方格花样, 彩格花样
 checkhead	10	'tʃekhed	(方形穴播装置)尺度索扣拨[过结]器
 checkin	10	t'ʃekɪn	记入工时，报到，登记
-checking	6	'tʃekiŋ	[计] 检查的	[化] 校核; 检验; 浅裂纹
+checking	1	'tʃekiŋ	[计] 检查的	[化] 校核; 检验; 浅裂纹
 checklist	5		n. 清单, (美)选举人名单, 名册, 目录册
 checkmark	9	'tʃek,ma:k	n. 选择目录；检查标志；注销记录
-checkmarks	10	'tʃekmɑ:ks	微裂纹, 发裂
+checkmarks	9	'tʃekmɑ:ks	微裂纹, 发裂
 checkmate	8	'tʃekmeit	n. 击破, 彻底失败	vt. 制止, 大败, 将死
-checkmated	10	ˈtʃekˌmeɪtid	v. （国际象棋）将死( checkmate的过去式和过去分词 ); 输棋; 败局; 败北
-checkmates	10	ˈtʃekˌmeɪts	v. （国际象棋）将死( checkmate的第三人称单数 ); 输棋; 败局; 败北
-checkmating	10	ˈtʃekˌmeɪtɪŋ	v. （国际象棋）将死( checkmate的现在分词 ); 输棋; 败局; 败北
+checkmated	8	ˈtʃekˌmeɪtid	v. （国际象棋）将死( checkmate的过去式和过去分词 ); 输棋; 败局; 败北
+checkmates	8	ˈtʃekˌmeɪts	v. （国际象棋）将死( checkmate的第三人称单数 ); 输棋; 败局; 败北
+checkmating	8	ˈtʃekˌmeɪtɪŋ	v. （国际象棋）将死( checkmate的现在分词 ); 输棋; 败局; 败北
 checknut	10	'tʃeknʌt	防松螺母, 保险螺帽, 锁紧螺母
 checkoff	9	'tʃekɒf	n. 工会会费扣款	[经] 经查对无误而在...上作记号
 checkout	6	'tʃekaut	n. 结帐台	[计] 检验
-checkouts	10	ˈtʃekauts	n. 检验, 校验( checkout的复数形式 )
+checkouts	6	ˈtʃekauts	n. 检验, 校验( checkout的复数形式 )
 checkpoint	5	'tʃekpɒint	n. 检查站	[计] 检查点
-checkpoints	10	t'ʃekpɔɪnts	n. 检查站, 车站的行李房( checkpoint的复数形式 )
+checkpoints	5	t'ʃekpɔɪnts	n. 检查站, 车站的行李房( checkpoint的复数形式 )
 checkpost	10	'tʃekpәjst	n. 检查哨所
 checkrail	10	'tʃekreil	n. <英>[铁]护(轮)轨
 checkrein	10	'tʃekrein	n. 马缰绳, 控制	vt. 控制
@@ -5534,12 +5534,12 @@ checkrow	10	'tʃekrәu	n. 棋盘式行列	vt. 用方型穴播法播种
 checkrowed	10	'tʃekrəʊ	[美国英语] 【农业】	n. 棋盘式行列(种植距离相等的树木或农作物的一列)；方格穴播法	vt. (谷物等)用方形穴播法播种, 把(谷物等)播种成方格形；栽植成等距行列
 checkrowing	10	'tʃekrəʊ	[美国英语] 【农业】	n. 棋盘式行列(种植距离相等的树木或农作物的一列)；方格穴播法	vt. (谷物等)用方形穴播法播种, 把(谷物等)播种成方格形；栽植成等距行列
 checkrows	10	'tʃekrəʊ	[美国英语] 【农业】	n. 棋盘式行列(种植距离相等的树木或农作物的一列)；方格穴播法	vt. (谷物等)用方形穴播法播种, 把(谷物等)播种成方格形；栽植成等距行列
-checks	8		n. 支票；格（check的复数形式）
+checks	1		n. 支票；格（check的复数形式）	n. 检查, 支票, 阻止物, 寄物牌, 象棋中将军	vt. 检查, 阻止, 核对, 寄存, 托运	vi. 逐项相符, 开支票
 checkstand	10	ˊtʃekstænd	收银台
 checkstring	10	'tʃekstriŋ	n. (要驾驶员停车的)号铃索
 checktaker	10	'tʃek,teikә(r)	n. 收票员
 checkup	6	'tʃekʌp	n. 审查, 鉴定, 健康检查
-checkups	10	ˈtʃekˌʌps	n. 检查, 核对( checkup的复数形式 ); 体格检查
+checkups	6	ˈtʃekˌʌps	n. 检查, 核对( checkup的复数形式 ); 体格检查
 checkweigher	10	'tʃekweiә	校重员
 checkweighman	10	'tʃek,weimәn	n. 代表矿工确认矿方所秤矿重的人,监秤人
 checkwork	10	t'ʃekwɜ:k	砌砖格, 方格式铺砌
@@ -5550,17 +5550,17 @@ cheechako	10	tʃi:'tʃɑ:kәu	n. 新来的人,无经验的人
 cheek	3	tʃi:k	n. 颊, 厚颜, 脸蛋	[医] 颊
 cheek tooth	3		颊牙
 cheekbone	6	'tʃi:kbәun	n. 颧骨
-cheekbones	10	ˈtʃiːkˌbəʊnz	n. 面颊骨, 颧骨( cheekbone的复数形式 )
-cheekier	10	ˈtʃi:ki:ə	a. 无礼的, 不要脸的, 厚颜无耻的( cheeky的比较级 )
+cheekbones	6	ˈtʃiːkˌbəʊnz	n. 面颊骨, 颧骨( cheekbone的复数形式 )
+cheekier	5	ˈtʃi:ki:ə	a. 无礼的, 不要脸的, 厚颜无耻的( cheeky的比较级 )
 cheekily	8	'tʃi:kili	adv. 厚脸皮地
 cheekiness	10	'tʃi:kinis	n. 厚脸皮
 cheekpiece	10	'tʃi:kpi:s	n. (连接嚼子和笼头顶部的)马勒带
 cheeky	5	'tʃi:ki	a. 厚颜的, 无耻的, 色情的
 cheep	9	tʃi:p	n. 吱吱的叫声	v. 吱吱地叫
-cheeped	10	tʃi:pt	v. 吱吱地叫( cheep的过去式和过去分词 )
+cheeped	9	tʃi:pt	v. 吱吱地叫( cheep的过去式和过去分词 )
 cheeper	10	'tʃi:pә(r)	n. 雏,婴儿,幼儿
-cheeping	10	tʃi:pɪŋ	v. 吱吱地叫( cheep的现在分词 )
-cheeps	10	tʃi:ps	v. 吱吱地叫( cheep的第三人称单数 )
+cheeping	9	tʃi:pɪŋ	v. 吱吱地叫( cheep的现在分词 )	n. 吱吱的叫声	v. 吱吱地叫
+cheeps	9	tʃi:ps	v. 吱吱地叫( cheep的第三人称单数 )	n. 吱吱的叫声	v. 吱吱地叫
 cheer	4	tʃiә	n. 愉快, 振奋, 欢呼	vi. 欢呼, 喝彩, 快活起来	vt. 使振奋, 欢呼
 cheer leader	4		啦啦队队长
 cheer squad	4		啦啦队
@@ -5570,21 +5570,21 @@ cheerer	10	'tʃiərə	n. 欢呼者；用欢呼声激励者
 cheerful	4	'tʃiәful	a. 快活的, 高兴的, 兴高采烈的
 cheerfully	5	'tʃiәfuli	adv. 高高兴兴地
 cheerfulness	7	'tʃiәfulnis	n. 高兴, 快活
-cheerier	10	ˈtʃɪəri:ə	a. 喜气洋洋的, 兴高采烈的, 欢乐的( cheery的比较级 )
+cheerier	6	ˈtʃɪəri:ə	a. 喜气洋洋的, 兴高采烈的, 欢乐的( cheery的比较级 )
 cheerily	8		adv. 高兴地, 爽快地, 活泼地
 cheeriness	9		n. 高兴, 爽快, 活泼
-cheering	7	'tʃiәriŋ	n. 欢呼, 喝彩	a. 令人振奋的, 令人高兴的
+cheering	4	'tʃiәriŋ	n. 欢呼, 喝彩	a. 令人振奋的, 令人高兴的
 cheeringly	10	t'ʃɪərɪŋlɪ	adv. 令人愉快地, 兴高采烈地
 cheerio	7	tʃiәri'әj	interj. 再会, 再见, 干杯
 cheerioh	10	,tʃiәri'әj	interj. 再会, 再见, 干杯
 cheerlead	10	'tʃiə,li:d	vt. 为…当拉拉队队长；(如拉拉队般)鼓励, 支持	vi. 当拉拉队队长
 cheerleader	5	'tʃiәli:dә	n. 啦啦队长
-cheerleaders	10	ˈtʃɪəˌli:dəz	n. 啦啦队队长( cheerleader的复数形式 )
+cheerleaders	5	ˈtʃɪəˌli:dəz	n. 啦啦队队长( cheerleader的复数形式 )
 cheerleading	8	'tʃɪəli:dɪŋ	n. 带领啦啦队
 cheerless	8	'tʃiәlis	a. 不愉快的
 cheerly	10	'tʃiәli	adv. 欣然, 兴高采烈地
 cheero	10	'tʃiәrәj	interj. 再会, 再见, 干杯
-cheers	5	tʃiәz	interj. 干杯, 再见
+cheers	4	tʃiәz	interj. 干杯, 再见
 cheery	6	'tʃiәri	a. 愉快的
 cheese	3	tʃi:z	n. 乳酪	[化] 干酪
 cheese dip	4		干酪蘸(在干酪里加上调料制成)
@@ -5600,21 +5600,21 @@ cheese-making	10	t'ʃi:zm'eɪkɪŋ	制干酪
 cheeseboard	9	ˈtʃi:zbɔ:d	n. 制干酪用的缸上的盖; 干酪缸的缸盖; 2。（干酪放在餐桌上用的）干酪板[亦称作cheese tray]
 cheesebox	10	tʃi:z'bɒks	盒形天线，饼形天线
 cheeseburger	7	'tʃi:zbә:gә	n. 干酪汉堡包
-cheeseburgers	10	ˈtʃi:zbə:ɡəz	n. 夹干酪和碎牛肉的三明治, 放有干酪的肉饼( cheeseburger的复数形式 )
+cheeseburgers	7	ˈtʃi:zbə:ɡəz	n. 夹干酪和碎牛肉的三明治, 放有干酪的肉饼( cheeseburger的复数形式 )
 cheesecake	6	'tʃi:zkeik	n. 干酪饼, 半裸体的女人照片
-cheesecakes	10	ˈtʃi:zˌkeɪks	n. 强调女性优美曲线的照片( cheesecake的复数形式 ); 泳装照; 性感迷人的年轻女性; 显现身体曲线的衣服 （泳装
+cheesecakes	6	ˈtʃi:zˌkeɪks	n. 强调女性优美曲线的照片( cheesecake的复数形式 ); 泳装照; 性感迷人的年轻女性; 显现身体曲线的衣服 （泳装
 cheesecloth	8	'tʃi:zklɒ:θ	n. 干酪包布
-cheesed	10	tʃi:zd	a. 厌烦的, 恼怒的
+cheesed	3	tʃi:zd	a. 厌烦的, 恼怒的
 cheeseflower	10	'tʃi:zflauә	锦葵
 cheeselike	10	t'ʃi:seɪlaɪk	a. 似干酪的, 有干酪味的
 cheesemaker	8	'tʃi:z,meikә(r)	n. 干酪制造者
 cheesemonger	10	'tʃi:z.mʌŋgә	n. 干酪商
 cheeseparing	10	'tʃi:zpeәriŋ	n. 吝啬, 爱钱如命
-cheeses	10	tʃi:ziz	n. 干酪, 奶酪( cheese的复数形式 ); “茄子”（要求照相的人说的口形词）
+cheeses	3	tʃi:ziz	n. 干酪, 奶酪( cheese的复数形式 ); “茄子”（要求照相的人说的口形词）
 cheesier	10	ˈtʃi:ziə	adj. 干酪质的( cheesy的比较级 ); <美俚>（质量）低劣的; 下等的; <英俚>俊俏的
 cheesy	6	'tʃi:zi	a. 干酪质的, 俊俏的, 优秀的	[医] 干酪样的
 cheetah	7	'tʃi:tә	n. 猎豹
-cheetahs	10	ˈtʃi:təz	n. <动>（奔跑极快的）非洲猎豹( cheetah的复数形式 )
+cheetahs	7	ˈtʃi:təz	n. <动>（奔跑极快的）非洲猎豹( cheetah的复数形式 )
 cheetham	9		n. (Cheetham)人名；(英)奇塔姆
 chef	3	ʃef	n. 厨师
 chef's salad	3		厨师色拉，(由莴苣、番茄、芹菜、煮鸡蛋、肉汁、干酪丝等做成的)大盘色拉
@@ -5715,7 +5715,7 @@ chemistries	10	ˈkemistriz	n. 化学( chemistry的名词复数 ); 物质的化�
 chemistry	3	'kemistri	n. 化学, 化学过程	[化] 化学
 chemistry lab	3		化学实验室
 chemistry laboratory	3	ˈkemistri ləˈbɔrətəri	化学试验室
-chemists	10	'kemɪsts	n. 化学家( chemist的复数形式 ); 药剂师; 药商; 药房
+chemists	4	'kemɪsts	n. 化学家( chemist的复数形式 ); 药剂师; 药商; 药房
 chemitype	10	'kemitaip	n. 蚀刻制版法
 chemization	10	,kemi'zeiʃәn	化学化
 chemkleen	10	'kemkli:n	烃油
@@ -5809,13 +5809,13 @@ cheque	3	tʃek	n. 支票
 cheque card	3	tʃek kɑ:d	英国银行发行的支票卡
 cheque-book	10	t'ʃekb'ʊk	n. 支票簿
 chequebook	8	'tʃekbuk	n. 支票簿
-chequebooks	10	'tʃekbuk	n. 支票本
+chequebooks	8	'tʃekbuk	n. 支票本
 chequer	9	'tʃekә	n. (一粒)棋子, 西洋跳棋, 方格图案, 格子花, 花楸果, 排列成方格式的石头	vt. 把...画/制成方格图案形, 交替变换
 chequerboard	9	'tʃekəbɔːd	n. [英国英语]；象棋棋盘；西洋跳棋棋盘
 chequered	7		a. 有格子花的, 有...交错着的, 盛衰无常的, 多波折的, 变化多端的
-chequering	10	'tʃekə	n. 棋子；检验器；西洋跳棋；方格图案	vt. 使…交替变化；把…画成方格图案形
+chequering	9	'tʃekə	n. 棋子；检验器；西洋跳棋；方格图案	vt. 使…交替变化；把…画成方格图案形
 chequers	9	'tʃekәz	n. 首相乡间别墅
-cheques	10	t'ʃeks	n. <英>支票( cheque的复数形式 )
+cheques	3	t'ʃeks	n. <英>支票( cheque的复数形式 )	n. 支票
 chequing	10	tʃek	n. [英国英语]支票；空白支票
 cher	8		n. 谢尔河（法国）
 cheracol	10	'tʃerәkәl	切腊科耳(祛痰剂)
@@ -5826,9 +5826,9 @@ chereme	10	'keri:m	n. (北美式手势语中的)语素
 cherie	10	ʃəri	n. 切丽（女子名）
 cherimoya	9	,tʃeri'mɔiә	n. [植]番荔枝(产于南美), 番荔枝之果
 cherish	5	'tʃeriʃ	vt. 珍爱, 怀有, 爱护
-cherished	6	ˈtʃeriʃt	v. 珍爱( cherish的过去式和过去分词 ); 怀有; 爱护; 抚育
-cherishes	10	ˈtʃeriʃiz	v. 珍爱( cherish的第三人称单数 ); 怀有; 爱护; 抚育
-cherishing	10	ˈtʃeriʃɪŋ	v. 珍爱( cherish的现在分词 ); 怀有; 爱护; 抚育
+cherished	5	ˈtʃeriʃt	v. 珍爱( cherish的过去式和过去分词 ); 怀有; 爱护; 抚育
+cherishes	5	ˈtʃeriʃiz	v. 珍爱( cherish的第三人称单数 ); 怀有; 爱护; 抚育
+cherishing	5	ˈtʃeriʃɪŋ	v. 珍爱( cherish的现在分词 ); 怀有; 爱护; 抚育
 chermeuse	10	'tʃә:mjus	休缪思绉[绢]
 chernenko	9		契尔年科（人名）
 chernikite	10	'tʃә:nikait	钽钨钛钙石
@@ -5838,7 +5838,7 @@ cherokee	5	,tʃerә'ki:	n. 彻罗基族人（北美印第安人之一族）
 cherokine	10	,tʃerә'kain	乳白铅矿
 cheroot	9	ʃә'ru:t	n. 方头雪茄烟
 cherried	10	'tʃerɪ	n. 樱桃；李属(Prunus)树	adj. 鲜红色的，樱桃色的；樱桃木制做的
-cherries	10	ˈtʃeri:z	n. 樱桃( cherry的复数形式 ); 樱桃树; 樱桃木; 樱桃色
+cherries	4	ˈtʃeri:z	n. 樱桃( cherry的复数形式 ); 樱桃树; 樱桃木; 樱桃色
 cherry	4	'tʃeri	n. 樱桃, 樱桃树, 樱桃色	[医] 樱桃
 cherry blossom	4	ˈtʃeri: ˈblɔsəm	n. 樱花
 cherry bomb	4		樱桃爆竹(球形红色鞭炮)
@@ -5860,9 +5860,9 @@ chertification	10	tʃә:tifi'keiʃәn	[地质]燧石化
 cherty	10	'tʃә:ti	燧石质, 石英质
 cherub	7	'tʃerәb	n. 二级天使, 小天使, 天真美丽的儿童
 cherubic	8	tʃe'ru:bik	a. 天使的, 无邪的, 可爱的
-cherubim	10	'tʃerәbim	n. 智天使,小天使
+cherubim	7	'tʃerәbim	n. 智天使,小天使
 cherubin	10	'tʃerәbin	[宗]高级天使(天堂乐园的守护者)
-cherubs	10	ˈtʃerəbz	n. 小天使, 胖娃娃( cherub的名词复数 )
+cherubs	7	ˈtʃerəbz	n. 小天使, 胖娃娃( cherub的名词复数 )
 cherup	10	t'ʃerəp	n. 吱喳鸣叫, 啧啧咂嘴（如催马前进的声音）	v. 吱喳鸣声
 chervil	8	'tʃә:vil	n. 雪维菜	[医] 香叶芹
 cherwell	8		n. (Cherwell)人名；(英)彻韦尔
@@ -5882,7 +5882,7 @@ chess piece	4		国际象棋棋子
 chess player	4		下象棋者,棋手
 chess set	4		象棋比赛的一盘
 chessboard	7	'tʃesbɒ:d	n. 西洋象棋盘
-chessboards	10	ˈtʃesbɔ:dz	n. 棋盘( chessboard的复数形式 )
+chessboards	7	ˈtʃesbɔ:dz	n. 棋盘( chessboard的复数形式 )	n. 西洋象棋盘
 chessel	10	'tʃesl	n. 干酪模子
 chesses	10	tʃesiz	n. 棋, 国际象棋( chess的名词复数 )
 chesset	10	'tʃesәt	凝酪锅[槽]
@@ -5905,9 +5905,9 @@ chesterton	7	'tʃestәtәn	切斯特顿(姓氏)
 chestful	10	'tʃestfjl	n. 一满箱之东西
 chestnut	5	'tʃesnʌt	n. 栗子, 栗树, 栗色	a. 栗色的
 chestnut tree	5	ˈtʃesˌnʌt tri:	栗树
-chestnuts	10	t'ʃesnʌts	n. 栗子( chestnut的复数形式 ); 栗色; 栗树; 栗色马
+chestnuts	5	t'ʃesnʌts	n. 栗子( chestnut的复数形式 ); 栗色; 栗树; 栗色马
 chestnutting	10	ˊtʃesnʌtiŋ	n. 拾栗子
-chests	10	tʃests	n. 胸部( chest的复数形式 ); （常为木制的）箱子; 有…胸的; 胸部…的
+chests	2	tʃests	n. 胸部( chest的复数形式 ); （常为木制的）箱子; 有…胸的; 胸部…的
 chesty	9	'tʃesti	a. 胸部大的, 胸部丰满的, 骄傲的
 chetah	10	'tʃi:tә	n. 印度豹(=cheetah)
 cheth	10	ket	n. 希伯来文第八个字母
@@ -5922,8 +5922,8 @@ chevaux-de-frise	10	ʃә'vәudә'fri:z	防栅
 chevening	10	'ʃevәniŋ	早期机制花边工艺
 cheverel	10	'ʃevәrәl	小山羊鞋面革
 chevet	10	ʃә'vei	n. (教堂的)多角室
-chevied	10	'tʃevi	雪佛兰（Chevrolet）	n. (Chevy)人名；(法)舍维
-chevies	10	'tʃevi	雪佛兰（Chevrolet）	n. (Chevy)人名；(法)舍维
+chevied	9	'tʃevi	雪佛兰（Chevrolet）	n. (Chevy)人名；(法)舍维
+chevies	9	'tʃevi	雪佛兰（Chevrolet）	n. (Chevy)人名；(法)舍维
 chevin	10	'tʃevin	欧洲圆鳍雅罗鱼
 cheviot	8	'tʃeviәt	(英国)切维厄特绵羊
 chevkinite	10	'tʃevki,nait	硅钛酸铈钇矿
@@ -5932,12 +5932,12 @@ chevret	10	'ʃev'rɑ:	山羊奶酪
 chevrette	10	ʃәv'ret	n. 薄软的小羊皮
 chevrolet	9	'ʃevrәulei	n. 美国雪佛兰牌汽车
 chevron	7	'ʃevrәn	n. V形袖章, 锯齿形花饰	[计] 人字形
-chevroned	10	'ʃevrənd	a. 带人字形花饰的；带锯齿形花饰的
-chevrons	10	ˈʃevrənz	n. （警察或士兵所佩带以示衔级的）∧形或∨形标志( chevron的复数形式 )
+chevroned	7	'ʃevrənd	a. 带人字形花饰的；带锯齿形花饰的
+chevrons	7	ˈʃevrənz	n. （警察或士兵所佩带以示衔级的）∧形或∨形标志( chevron的复数形式 )
 chevronwise	10	'ʃevrən,waɪz	adv. 【纹章学】呈人字形地；呈锯齿形地
 chevrotain	10	'ʃevrәtein	n. 鼷鹿
 chevy	9	tʃevi	n. 打猎时的叫喊, 追赶, 追猎	vt. 追赶, 追猎	vi. 奔跑
-chevying	10	'tʃevi	雪佛兰（Chevrolet）	n. (Chevy)人名；(法)舍维
+chevying	9	'tʃevi	雪佛兰（Chevrolet）	n. (Chevy)人名；(法)舍维
 chew	4	tʃu:	vt. 咀嚼, 嚼碎	vi. 咀嚼, 细想	n. 咀嚼, 咀嚼物
 chew on	4		寻思,细想,仔细考虑
 chew out	4	tʃu: aut	严厉责备
@@ -5947,13 +5947,13 @@ chew the food	4		寻思,玩味
 chew the rag	4		聊天, 争论, 发牢骚
 chew up	4	tʃu: ʌp	充分咀嚼; 弄坏; 罚; 申斥
 chewable	8		a. chew的变形
-chewed	8	tʃu:d	v. 咀嚼, 咬( chew的过去式和过去分词 ); （因为紧张等）咬住, 不停地啃, （为尝味道）不停地咀嚼
+chewed	4	tʃu:d	v. 咀嚼, 咬( chew的过去式和过去分词 ); （因为紧张等）咬住, 不停地啃, （为尝味道）不停地咀嚼
 chewer	9	'tʃu:ə	n. 反刍动物；咀嚼口香糖的人
 chewie	10	'tʃu:i	n. <澳口>胶姆糖,口香糖,橡皮糖
-chewier	10	ˈtʃu:iə	a. （食物）耐嚼的, 不易嚼碎的( chewy的比较级 )
-chewing	6		[医] [咀]嚼
+chewier	7	ˈtʃu:iə	a. （食物）耐嚼的, 不易嚼碎的( chewy的比较级 )
+chewing	4		[医] [咀]嚼
 chewink	10	tʃi'wiŋk	n. 红眼小鸟
-chews	10	tʃu:z	v. 咀嚼, 咬( chew的第三人称单数 ); （因为紧张等）咬住, 不停地啃, （为尝味道）不停地咀嚼; 中粒煤
+chews	4	tʃu:z	v. 咀嚼, 咬( chew的第三人称单数 ); （因为紧张等）咬住, 不停地啃, （为尝味道）不停地咀嚼; 中粒煤
 chewy	7	'tʃu:i	a. 需要多嚼的, 难嚼的
 cheyenne	10	ʃai'en	n. 夏安族；夏安族人；夏安语
 cheyennes	10	ʃaiˈenz	n. 夏安族（人）( Cheyenne的名词复数 )
@@ -5992,11 +5992,11 @@ chicago	4	ʃi'kɑ:gәu	n. 芝加哥
 chicagoan	10	ʃi'kɑ:^әjәn	n. 芝加哥人
 chicana	10	tʃi'kɑ:nә	n. 住在美国的墨西哥女人
 chicane	9	ʃɑ'kein	v. 诈骗	n. 诈骗, 无王牌的一手牌
-chicaned	10	ʃiˈkeind	v. 施诡计( chicane的过去式和过去分词 ); 诈骗
+chicaned	9	ʃiˈkeind	v. 施诡计( chicane的过去式和过去分词 ); 诈骗
 chicaneries	10	ʃɪˈkeɪnəri:z	n. 耍花招哄骗别人（尤指于法律事务中）( chicanery的复数形式 ); 不诚实的行为; 欺骗
 chicanery	8	ʃi'keinәri	n. 强词夺理, 狡辩, 欺骗
-chicanes	10	ʃiˈkeinz	n. 赛车道上的障碍物( chicane的名词复数 ); 诡骗, 诈骗	v. 施诡计( chicane的第三人称单数 ); 诈骗
-chicaning	10	ʃiˈkeinɪŋ	v. 施诡计( chicane的现在分词 ); 诈骗
+chicanes	9	ʃiˈkeinz	n. 赛车道上的障碍物( chicane的名词复数 ); 诡骗, 诈骗	v. 施诡计( chicane的第三人称单数 ); 诈骗
+chicaning	9	ʃiˈkeinɪŋ	v. 施诡计( chicane的现在分词 ); 诈骗
 chicanismo	10	tʃi,kɑ:'nizmәj	n. 墨西哥裔美国人的强烈民族自尊心
 chicano	7	tʃi:'kɑ:nәj	n. 住在美国的墨西哥男人, 奇卡诺人
 chicanos	10	tʃiˈkɑ:nəuz	n. <西>墨西哥裔美国人，在美国的墨西哥男人( chicano的名词复数 )
@@ -6046,19 +6046,19 @@ chicken-and-egg	10	'tʃikinənd'eɡ	a. 先有鸡还是先有蛋的, 鸡和蛋的
 chicken-breasted	10	'tʃikin,brestid	a. 患鸡胸病的
 chicken-head	10	'tʃikinhed	n. 笨蛋
 chicken-wire	10	t'ʃɪkɪnw'aɪər	n. （做鸡笼等的）六角形网眼轻质铁丝网
-chickened	10	'tʃɪkɪn	n. 鸡肉；小鸡；胆小鬼, 懦夫	a. 鸡肉的；胆怯的；幼小的
+chickened	2	'tʃɪkɪn	n. 鸡肉；小鸡；胆小鬼, 懦夫	a. 鸡肉的；胆怯的；幼小的
 chickenhearted	10	'tʃikinhɑ:tid	a. 胆小的
-chickening	10	'tʃɪkɪn	n. 鸡肉；小鸡；胆小鬼, 懦夫	a. 鸡肉的；胆怯的；幼小的
+chickening	2	'tʃɪkɪn	n. 鸡肉；小鸡；胆小鬼, 懦夫	a. 鸡肉的；胆怯的；幼小的
 chickenlivered	10	'tʃikinlivәd	a. 胆小的
 chickenpox	8		n. 水痘	[医] 水痘
-chickens	10	ˈtʃikinz	n. 鸡( chicken的复数形式 ); 鸡肉
+chickens	2	ˈtʃikinz	n. 鸡( chicken的复数形式 ); 鸡肉	n. 小鸡, 鸡肉
 chickenshit	9	'tʃikinʃit	n. 琐碎的细节, 不重要的工作	a. 渺小的
 chickie	10	'tʃiki	n. [俚语]年轻女子, 姑娘	interj. [纽约青少年用语]当心!快走掉!(表示当官的来时发出的警告)
 chicklet	10	'tʃiklit	n. <美俚>少妇, 姑娘
 chickling	10	'tʃikliŋ	n. 香草豌豆
 chickpea	7	'tʃikpi:	n. 鹰嘴豆
-chickpeas	10	tʃɪk'pi:z	n. 鹰嘴豆( chickpea的复数形式 )
-chicks	8	tʃiks	n. 雏鸡；小鸡（chick的复数形式）
+chickpeas	7	tʃɪk'pi:z	n. 鹰嘴豆( chickpea的复数形式 )	n. 鹰嘴豆
+chicks	5	tʃiks	n. 雏鸡；小鸡（chick的复数形式）	n. 小鸡, 小鸟, 竹帘
 chickweed	9	'tʃikwi:d	n. 繁缕
 chicle	9	'tʃikl	n. 糖胶树胶	[医] 糖胶树胶(南美山榄胶)
 chiclet	10	'ʃɪklɪt	n. 一种口香糖品牌
@@ -6069,8 +6069,8 @@ chicquer	10	'ʃi:kә(r)	chic的比较级
 chicquest	10	'ʃi:kist	chic的最高级
 chidded	10	tʃid	vt. chide的变形
 chide	6	tʃaid	v. 斥责, 责骂
-chides	10	tʃaɪdz	v. 责骂, 责备( chide的第三人称单数 )
-chiding	10	tʃaɪdɪŋ	v. 责骂, 责备( chide的现在分词 )
+chides	6	tʃaɪdz	v. 责骂, 责备( chide的第三人称单数 )
+chiding	6	tʃaɪdɪŋ	v. 责骂, 责备( chide的现在分词 )	v. 斥责, 责骂
 chief	2	tʃi:f	n. 领袖, 酋长, 长官, 主要部分	a. 主要的, 首位的
 chief administration	2		主管部门
 chief constable	3		（英国）郡警察局长
@@ -6087,11 +6087,11 @@ chiefdom	8	'tʃi:fdәm	n. 首领的地位, 酋长领地所辖居民, 酋长领�
 chiefess	10	'tʃi:fis	n. 女酋长,女首领
 chiefless	10	'tʃi:flis	a. 没有首领的
 chiefly	5	'tʃi:fli	adv. 主要地
-chiefs	10	tʃi:fs	n. 族长( chief的复数形式 ); 酋长; 首领; （公司或机构的）首领
+chiefs	2	tʃi:fs	n. 族长( chief的复数形式 ); 酋长; 首领; （公司或机构的）首领
 chiefship	10	'tʃi:fʃip	n. 首领的地位
 chieftain	6	'tʃi:ftәn	n. 酋长, 首领
 chieftaincy	9	'tʃi:ftәnsi	n. 酋长或首领的地位
-chieftains	10	ˈtʃi:ftənz	n. （部落）酋长, 族长, 首领( chieftain的复数形式 )
+chieftains	6	ˈtʃi:ftənz	n. （部落）酋长, 族长, 首领( chieftain的复数形式 )
 chieftainship	9	'tʃi:ftәnʃip	n. 酋长或首领的地位
 chiefy	10	'tʃi:fi	n. <英军俚>空军上士
 chiel	10	tʃi:l	[苏](=chield)小伙子, 青年
@@ -6113,16 +6113,16 @@ chignon	8	'ʃi:njɒŋ	n. 发髻	[医] [热带]毛孢子菌病, 拜格耳氏病
 chigoe	10	'tʃigәu	n. 穿皮潜蚤, 恙螨	[医] 沙蚤, 穿皮潜蚤
 chigre	10	ʃɪɡ'reɪ	穿皮潜蚤
 chihuahua	8	tʃi'wɑ:wә; (?@) tʃi'wɑ:wɑ:	n. 吉娃娃(一种产于墨西哥的狗)
-chihuahuas	10	tʃiˈwɑ:wɑ:z	n. 吉娃娃（一种产于墨西哥的狗）( Chihuahua的复数形式 )
+chihuahuas	8	tʃiˈwɑ:wɑ:z	n. 吉娃娃（一种产于墨西哥的狗）( Chihuahua的复数形式 )
 chik	10	tʃik	n. 即将孵出或刚孵出的小鸟, (尤指)小鸡
 chika	10	'tʃikә	糙斑(疵点)
 chilalgia	10	ki'lældʒiә	(=cheilagia)唇痛
 chilarium	10	ki'læriәm	唇状瓣
 chilauni	10	ki'lɔ:ni	乌叶何树
 chilblain	9	'tʃiblein	n. 冻疮	[医] 冻疮
-chilblains	10	t'ʃɪlbleɪnz	n. 冻疮( chilblain的复数形式 )
+chilblains	9	t'ʃɪlbleɪnz	n. 冻疮( chilblain的复数形式 )	n. 冻疮	[医] 冻疮
 child	1	tʃaild	n. 孩子, 产物, 追随者	[医] 儿童
-child bearing	4		生孩子,分娩
+child bearing	2		生孩子,分娩
 child bed	1		分娩
 child benefit	1	tʃaild ˈbenifit	n. （英国的）儿童津贴
 child care center	1		幼儿园
@@ -6150,7 +6150,7 @@ childe	9	tʃaild	n. 贵公子, 公子, 少爷
 childed	10	tʃaɪld	n. [古语]少爷, 公子, 贵公子, 贵族公子；(尤指)骑士的候补者
 childer	10	tʃaɪld	n. [古语]少爷, 公子, 贵公子, 贵族公子；(尤指)骑士的候补者
 childhood	3	'tʃaildhud	n. 孩童时期	[医] 儿童期
-childhoods	10	ˈtʃaildhudz	n. 童年, 儿童时代( childhood的复数形式 )
+childhoods	3	ˈtʃaildhudz	n. 童年, 儿童时代( childhood的复数形式 )
 childing	10	'tʃaildiŋ	a. 怀孕的
 childish	5	'tʃaildiʃ	a. 天真的, 孩子气的
 childishly	8	'tʃaɪldɪʃlɪ	adv. 天真地, 幼小地; 幼稚地
@@ -6165,9 +6165,9 @@ childminder	8	ˈtʃaɪldmaɪndə(r)	n. <英>（代人）照看孩子者, 托儿�
 childness	10	t'ʃaɪldnes	<古>童性
 childproof	10	'tʃaildpru:f	a. 能防止孩童瞎摸弄的,对孩童安全的,不会被孩童弄坏的
 childrearing	9	'tʃaildriəriŋ	n. 抚养孩子
-children	7	'tʃildrәn	pl. 孩子, 孩子们
+children	1	'tʃildrәn	pl. 孩子, 孩子们
 childrenese	10	,tʃildrә'ni:z	n. 儿语
-childrens	10	'tʃɪldrən	n. 孩子们（child的复数）
+childrens	1	'tʃɪldrən	n. 孩子们（child的复数）	pl. 孩子, 孩子们
 childs	9		n. 蔡尔兹（人名）
 chile	5	'tʃili	n. 智利	[化] 番椒; 辣椒
 chile pine	5		智利松
@@ -6199,14 +6199,14 @@ chill-out	10	t'ʃɪl'aʊt	adj. 让人放松的；让人精神松弛的
 chillagite	10	'tʃilә,^ait	钼钨铅矿
 chillator	10	tʃi'leitә	冷却器
 chillax	10	tʃɪ'læks	淡定
-chilled	6	tʃild	a. 已冷的, 冷硬了的, 冷冻了的	[建] 冷却了的, 冷凝了的, 淬火迟的
+chilled	4	tʃild	a. 已冷的, 冷硬了的, 冷冻了的	[建] 冷却了的, 冷凝了的, 淬火迟的
 chiller	8	'tʃilә	n. 惊险小说, 冰箱内的食物冷冻格, 脱蜡冷冻结晶器, 冷却装置, 冷冻工人	[化] 激冷器
 chilli	7	'tʃili	n. 红辣椒
-chillier	10	ˈtʃɪli:ə	a. 寒冷的, 冷得难受的( chilly的比较级 )
-chillies	10	t'ʃɪlɪz	n. （干）辣椒, 辣椒粉( chilli的复数形式 )
+chillier	5	ˈtʃɪli:ə	a. 寒冷的, 冷得难受的( chilly的比较级 )
+chillies	5	t'ʃɪlɪz	n. （干）辣椒, 辣椒粉( chilli的复数形式 )
 chillily	10	t'ʃɪlɪlɪ	adv. 冷漠地
 chilliness	10	'tʃilinis	n. 寒气, 寒冷, 严寒
-chilling	5	'tʃiliŋ	[计] 冷却, 致冷
+chilling	4	'tʃiliŋ	[计] 冷却, 致冷
 chillingly	8		adv. 冷淡地, 令人寒心地
 chillness	10	'tʃilnis	n. 寒冷, 冷淡
 chillout	10	'tʃilajt	n. <美>(燃料短缺造成的)供暖不足,室温过低
@@ -6230,16 +6230,16 @@ chimatlon	10	kai'mætlɔn	冻疮, 冻伤
 chimayo	10	'tʃimәjәu	奇马约横条纹毛毯
 chimb	10	tʃaim	n. 凸边, 桶板	[建] 桶的凹槽
 chime	6	tʃaim	n. 钟声, 钟, 和谐	vi. 鸣, 奏出谐和的乐声, 和谐	vt. 敲出和谐的声音, 打钟报时, 重复说
-chimed	10	tʃaɪmd	v. 敲出和谐的乐声( chime的过去式 ); 报（时）; 插嘴; （以…）打断谈话
+chimed	6	tʃaɪmd	v. 敲出和谐的乐声( chime的过去式 ); 报（时）; 插嘴; （以…）打断谈话
 chimera	7	kai'miәrә	n. 客迈拉(狮头、羊身、蛇尾的吐火女怪), 假想的妖怪, 妄想	[医] 嵌合体
-chimeras	10	kaɪˈmɪərəz	n. （由几种动物的各部分构成的）假想的怪兽( chimera的名词复数 ); 不可能实现的想法; 幻想; 妄想
+chimeras	7	kaɪˈmɪərəz	n. （由几种动物的各部分构成的）假想的怪兽( chimera的名词复数 ); 不可能实现的想法; 幻想; 妄想
 chimere	10	tʃi'miә	n. 主教穿的宽大的无袖长袍
 chimeric	9	kai'merik	a. 妄想的, 荒诞不经的
 chimerical	8	kai'miәrikәl	a. 空想的
 chimeron	10	kai'merɔn	子怪
-chimes	10	tʃaɪmz	v. 敲出和谐的乐声( chime的第三人称单数 ); 报（时）; 插嘴; （以…）打断谈话
+chimes	6	tʃaɪmz	v. 敲出和谐的乐声( chime的第三人称单数 ); 报（时）; 插嘴; （以…）打断谈话
 chimichanga	10	'kɪmɪtʃæɡə	n. 深油煎的面卷饼
-chiming	9	tʃaɪmɪŋ	v. 敲出和谐的乐声( chime的现在分词 ); 报（时）; 插嘴; （以…）打断谈话
+chiming	6	tʃaɪmɪŋ	v. 敲出和谐的乐声( chime的现在分词 ); 报（时）; 插嘴; （以…）打断谈话
 chimney	4	'tʃimni	n. 烟囱, 灯罩	[电] 烟囱
 chimney breast	4	ˈtʃimni brest	n. 壁炉腔
 chimney corner	4		壁炉角
@@ -6253,14 +6253,14 @@ chimney-stack	10	t'ʃɪmni:st'æk	n. 升出屋顶的高烟囱
 chimney-sweep	10	t'ʃɪmni:sw'i:p	n. 清扫烟囱的工人
 chimneynook	10	'tʃimninjk	n. 近壁炉的地方,壁炉边的暖和处所
 chimneypiece	9		n. 壁炉架
-chimneys	10	ˈtʃimniz	n. 烟囱( chimney的名词复数 ); 烟筒; （岩石间可供攀登的）狭孔; 狭缝
+chimneys	4	ˈtʃimniz	n. 烟囱( chimney的名词复数 ); 烟筒; （岩石间可供攀登的）狭孔; 狭缝
 chimonochlorous	10	,kaimә'nɔklәrәs	薄叶长绿的
 chimonophilous	10	kaimә'nɔfilәs	冬季发育的
 chimoto	10	'tʃimәtәu	(竿钓渔具)钩端部
 chimp	6	tʃimp	n. 黑猩猩
 chimpanzee	5	.tʃimpәn'zi:	n. 黑猩猩	[医] 黑猩猩
-chimpanzees	10	ˌtʃimpənˈzi:z	n. 黑猩猩( chimpanzee的复数形式 )
-chimps	10	tʃimps	n. （非洲）黑猩猩( chimp的复数形式 )
+chimpanzees	5	ˌtʃimpənˈzi:z	n. 黑猩猩( chimpanzee的复数形式 )
+chimps	6	tʃimps	n. （非洲）黑猩猩( chimp的复数形式 )	n. 黑猩猩
 chimurenga	10	,tʃi:mu:'reŋ^ә	n. (尤指旨在建立黑人统治的)(非洲)解放战争
 chin	3	tʃin	n. 下巴, 颏	[医] 颏
 chin music	3		闲谈
@@ -6272,14 +6272,14 @@ china	2	'tʃainә	n. 中国, 瓷器	a. 中国的
 china cabinet	2	ˈtʃainə ˈkæbinit	瞅
 china closet	3	ˈtʃainə ˈklɔzit	n. 陶瓷器陈列柜
 china grass	3		芒麻，苎麻
-china rose	3		月季, 朱槿
+china rose	2		月季, 朱槿
 china sea	2		中国海
 china syndrome	4		核事故灾难；《中国综合征》（电影名）
 china tree	2		楝树（等于chinaberry）
 chinaberry	9	'tʃainәbәri	n. 楝树
 chinagraph	10	'tʃainә^rɑ:f	n. 瓷器描笔(亦作chinagraph pencil)
 chinaman	8	'tʃainәmәn	n. 中国佬
-chinamen	10	'tʃainəmən	n. 中国佬
+chinamen	8	'tʃainəmən	n. 中国佬
 chinampa	10	tʃi'næmpә	墨西哥式人造草坪
 chinaphthol	10	tʃi'næfθɔl	鸡纳萘酚
 chinar	10	tʃi'nɑ:	n. 悬铃木
@@ -6298,7 +6298,7 @@ chinchorro	10	sin'kɔrәu	一种西班牙渔船
 chinchy	10	'tʃintʃi	a. 吝啬的, 便宜的
 chincough	10	'tʃinkɒ:f	n. 百日咳
 chine	8	tʃain	n. 脊骨, 脊柱, 山脊	vt. 沿...脊骨切开
-chined	10	tʃaɪn	n. 脊骨；脊柱	n. (Chine)人名；(柬)郑
+chined	8	tʃaɪn	n. 脊骨；脊柱	n. (Chine)人名；(柬)郑
 chinese	2	tʃai'ni:z	n. 中文, 中国话, 中国人	a. 中国的, 中国话的
 chinese cabbage	4		大白菜（等于celery cabbage）
 chinese cinnamon	4		n. 桂皮
@@ -6328,15 +6328,15 @@ chinidine	10	'tʃinidi:n	奎尼定
 chiniofon	10	ki'niәfәn	n. 喹碘方, 药特灵	[化] 喹碘方
 chink	7	tʃiŋk	n. 裂口, 裂缝, 弱点, 叮当声	vt. 使叮当响	vi. 堵裂缝, 叮当响
 chinkapin	10	'tʃiŋkәpin	n. 栗树的一种或其果实
-chinked	10	tʃɪŋkt	v. 裂缝( chink的过去分词 ); （论点、性格等中易成为攻击目标的）弱点; 叮当声; 中国佬
+chinked	7	tʃɪŋkt	v. 裂缝( chink的过去分词 ); （论点、性格等中易成为攻击目标的）弱点; 叮当声; 中国佬
 chinkerinchee	10	,tʃiŋkәrin'tʃi:	n. (chincherinchee之变体)球根植物
-chinking	10	tʃɪŋkɪŋ	v. 裂缝( chink的现在分词 ); （论点、性格等中易成为攻击目标的）弱点; 叮当声; 中国佬
+chinking	7	tʃɪŋkɪŋ	v. 裂缝( chink的现在分词 ); （论点、性格等中易成为攻击目标的）弱点; 叮当声; 中国佬
 chinkolobwite	10	,tʃinkә'lɔbwait	硅镁铀矿
-chinks	10	tʃɪŋks	n. 裂缝( chink的名词复数 ); （论点、性格等中易成为攻击目标的）弱点; 叮当声; 中国佬
+chinks	7	tʃɪŋks	n. 裂缝( chink的名词复数 ); （论点、性格等中易成为攻击目标的）弱点; 叮当声; 中国佬
 chinky	10	'tʃiŋki	a. 有裂缝的, 多裂缝的
 chinless	9	'tʃinlis	a. 无下颚的；优柔寡断的
 chinlon	10	'tʃinlәn	锦纶
-chinning	10	'tʃiniŋ	n. [体]引体向上
+chinning	3	'tʃiniŋ	n. [体]引体向上
 chino	7	'tʃi:nәu	n. 斜纹棉布裤；丝光斜纹棉布
 chinoform	10	'tʃinәfɔ:m	奎诺仿(肠内杀菌剂, 防腐剂)
 chinoin	10	'tʃinɔin	乙基苯基嘧啶三酮
@@ -6387,19 +6387,19 @@ chipless	10	t'ʃɪples	无切屑
 chipmaker	8	t'ʃɪpmeɪkə	n. 芯片制造商
 chipmaking	10	'tʃip,meikiŋ	adj. 半导体制造的	n. 半导体(元件)制造，集成块制造
 chipmunk	7	'tʃipmʌŋk	n. 金花鼠
-chipmunks	10	ˈtʃɪpˌmʌŋks	n. 金花鼠( chipmunk的复数形式 )
+chipmunks	7	ˈtʃɪpˌmʌŋks	n. 金花鼠( chipmunk的复数形式 )	n. 金花鼠
 chipolata	10	,tʃipә'lɑ:tә	n. 小香肠盘菜
 chipotle	7	ʃɪpɒtlə	n. 干红辣椒, 烟味辣椒, 墨西哥风味快速便餐
-chipped	7	t'ʃɪpt	a. 有缺口的, 用碎片组成的
+chipped	3	t'ʃɪpt	a. 有缺口的, 用碎片组成的
 chippendale	7	'tʃipәndeil	n. (18世纪的)齐本德尔式家具
 chippenham	8	'tʃipənhæm	n. 切本哈姆（英国一集镇）
 chipper	7	'tʃipә	a. 爽朗的, 活泼的, 爽快的	n. 凿子, 削者	vt. 使高兴起来	vi. 高兴起来, 吱吱叫, 喋喋不休
 chippewa	10	'tʃipiwɑ:	n. 齐佩瓦族
 chippie	9	'tʃipi	n. 荡妇, 娼妓
-chipping	7	'tʃipiŋ	n. 碎屑, 破片	[机] 凿平
+chipping	3	'tʃipiŋ	n. 碎屑, 破片	[机] 凿平
 chippy	8	'tʃipi	a. 枯燥无味的, 身体不舒服的, 易怒的	n. (美)(非正式)荡妇, 妓女
 chiprupter	10	'tʃipruptә	碎屑器, 断屑器
-chips	8	tʃips	n. 炸土豆条；小木片；（作赌注用的）圆形筹码；缺口（chip的复数形式）
+chips	3	tʃips	n. 炸土豆条；小木片；（作赌注用的）圆形筹码；缺口（chip的复数形式）
 chipset	9	'tʃɪpset	芯片集
 chipway	10	'tʃipwei	钻粉排出
 chiquita	10	tʃi'ki:tə	n. 彻姬塔（女子名）；奇基塔（公司名）
@@ -6426,7 +6426,7 @@ chiromancy	10	'kaiәrәmænsi	n. 手相术
 chironomid	9	kai'rɔnәmid	[昆]n.摇蚊
 chironym	10	'kairәnim	手稿名
 chiropodist	8	ki'rɒpәdist	n. 手足病医生	[医] 治鸡眼者, 手足医
-chiropodists	10	kiˈrɔpədists	n. 手足病医生( chiropodist的复数形式 )
+chiropodists	8	kiˈrɔpədists	n. 手足病医生( chiropodist的复数形式 )
 chiropody	9	ki'rɒpәdi	n. 足病学	[医] 手足医术
 chiropompholyx	10	,kairә'pɔmfәliks	(掌跖)汗疱
 chiropractic	7	.kaiәrә'præktik	n. (脊柱)按摩疗法	[医] 按摩疗法
@@ -6439,10 +6439,10 @@ chirosporous	10	kirә'spɔ:rәs	手状孢子的
 chirotype	10	'kairә,taip	稿型
 chiroxylographic	10	,kirɔksilә'^ræfik	附有木板插图的
 chirp	6	tʃә:p	n. 喳喳声, 唧唧声	v. 吱喳而鸣
-chirped	10	tʃɜ:pt	v. 鸟叫, 虫鸣( chirp的过去式 )
+chirped	6	tʃɜ:pt	v. 鸟叫, 虫鸣( chirp的过去式 )	n. 喳喳声, 唧唧声	v. 吱喳而鸣
 chirpier	10	ˈtʃə:piə	a. 嚓嚓叫的, 快活的, 活泼的( chirpy的比较级 )
 chirpily	10	'tʃә:pili	adv. 喳喳叫地, 快活地, 活泼地
-chirping	8		n. 啁啾声；鸟叫声；鸣叫
+chirping	6		n. 啁啾声；鸟叫声；鸣叫
 chirpy	8	'tʃә:pi	a. 喳喳叫的, 快活的, 活泼的
 chirr	10	tʃә:	vi. 唧唧叫	n. 唧唧叫声
 chirrup	10	'tʃirәp	n. 吱喳声	v. 吱喳地叫
@@ -6459,10 +6459,10 @@ chiseled	7	'tʃɪzld	a. 凿刻的, 轮廓分明的	v. 凿, 雕, 镌( chisel的�
 chiseler	10	'tʃizələ	n. 凿工
 chiseling	10	t'ʃɪzlɪŋ	v. 凿, 雕, 镌( chisel的现在分词 )
 chisell	10	ˊtʃizәl	v. 凿刻;凿成;雕琢;欺骗
-chiselled	9		a. 凿过的, 凿状的, 形如凿刀的, 轮廓清晰的, 凿光的
-chiselling	10	'tʃizәliŋ	錾
+chiselled	6		a. 凿过的, 凿状的, 形如凿刀的, 轮廓清晰的, 凿光的
+chiselling	6	'tʃizәliŋ	錾
 chiselly	10	'tʃizli	多砂砾的, 含砂砾的, 粗颗粒的
-chisels	10	ˈtʃɪzəlz	n. 凿子, 錾子( chisel的名词复数 ); 口凿
+chisels	6	ˈtʃɪzəlz	n. 凿子, 錾子( chisel的名词复数 ); 口凿
 chisholm	8		n. (Chisholm)人名；(英)奇泽姆
 chistera	10	tʃi'sterә	柳条杓
 chiswick	6		奇斯威克（地名）
@@ -6471,9 +6471,9 @@ chit-chat	10	tʃit tʃæt	n. 闲聊, 叽叽喳喳
 chital	10	'tʃi:tәl	n. (印度产的)白斑鹿
 chitarrone	10	,kitɑ:'rәjni	n. [音]基塔隆尼琴 , 长双颈诗琴
 chitchat	7	'tʃittʃæt	n. 闲谈, 聊天
-chitchats	10	ˈtʃittʃæts	n. 闲谈, 聊天( chitchat的名词复数 )	v. 闲谈, 聊天( chitchat的第三人称单数 )
-chitchatted	10	ˈtʃittʃætid	v. 闲谈, 聊天( chitchat的过去式和过去分词 )
-chitchatting	10	ˈtʃittʃætɪŋ	v. 闲谈, 聊天( chitchat的现在分词 )
+chitchats	7	ˈtʃittʃæts	n. 闲谈, 聊天( chitchat的名词复数 )	v. 闲谈, 聊天( chitchat的第三人称单数 )
+chitchatted	7	ˈtʃittʃætid	v. 闲谈, 聊天( chitchat的过去式和过去分词 )
+chitchatting	7	ˈtʃittʃætɪŋ	v. 闲谈, 聊天( chitchat的现在分词 )
 chitin	9	'kaitin	n. 几丁质, 壳多糖	[化] 壳多糖; 几丁质; 甲壳质
 chitinase	10	'kaiti,neis	几丁质酶, 甲壳质酶, 壳多糖酶
 chitinization	10	,kaitini'zeiʃәn	几丁化, 壳质化
@@ -6486,14 +6486,14 @@ chitonal	10	'tʃi,tәnәl	奇通铝合金
 chitoneure	10	'kaitәunjuә	神经膜鞘
 chitons	10	'kaitәns	多板类
 chitotriose	10	,tʃaitә'traiәus	壳三糖
-chits	10	tʃits	n. 幼儿( chit的复数形式 ); 便条; 欠条; 瘦小的少女
+chits	8	tʃits	n. 幼儿( chit的复数形式 ); 便条; 欠条; 瘦小的少女
 chittack	10	'tʃitæk	n. 印度的重量单位
 chittamwood	10	kɪ'tæmwʊd	n. 鼠李属之树，黄栌属植物
 chitter	8	'tʃitә	vi. (美)闲谈, 聊天, (英)(非正式)冷得发抖
-chittered	10	'tʃɪtə	vi. 聊天；啾啾而鸣；冷得发抖
-chittering	10	'tʃitәriŋ	细裂纹(在陶瓷边沿或底部)
+chittered	8	'tʃɪtə	vi. 聊天；啾啾而鸣；冷得发抖
+chittering	8	'tʃitәriŋ	细裂纹(在陶瓷边沿或底部)
 chitterlings	10	'tʃitәliŋz	n. 猪的小肠
-chitters	10	'tʃɪtə	vi. 聊天；啾啾而鸣；冷得发抖
+chitters	8	'tʃɪtə	vi. 聊天；啾啾而鸣；冷得发抖
 chitty	9	'tʃiti	[经] 单据, 证件, 证明书
 chiv	10	ʃaiv	<俚>n.匕首,刀
 chivalric	8	'ʃivәlrik	a. 骑士的
@@ -6512,7 +6512,7 @@ chivvied	@chivy
 chivvies	@chivy
 chivvy	8	'tʃivi	v. (使)烦扰, 耍花招
 chivy	10	'tʃivi	n. 打猎叫喊, 追逐	v. 追逐
-chivying	10	ˈtʃiviŋ	v. 追逐( chivy的现在分词 )
+chivying	10	ˈtʃiviŋ	v. 追逐( chivy的现在分词 )	n. 打猎叫喊, 追逐	v. 追逐
 chix	10	t'ʃɪks	abbr. chickens 小鸡，鸡肉
 chiz	10	tʃiz	n. & vt.<英俚>欺骗, 诈取
 chkalovite	10	tʃә'kɑ:lә,vait	硅铍钠石
@@ -6578,7 +6578,7 @@ chlorhydrin	10	klɔ:'haidrin	氯醇ethylene chlorhydrin 2-氯乙醇
 chloric	10	'klɒ:rik	a. 氯的, 含氯的	[医] 氯的
 chloridaemia	10	klәurә'di:miә	氯血症
 chloride	5	'klɒ:raid	n. 氯化物	[化] 氯化物; 盐酸盐
-chlorides	10	ˈklɔ:raidz	n. 氯化物( chloride的复数形式 )
+chlorides	5	ˈklɔ:raidz	n. 氯化物( chloride的复数形式 )	n. 氯化物	[化] 氯化物; 盐酸盐
 chloridimetry	10	,klɔ:rai'di:mitri	氯化物定量法
 chloridion	10	'klɔ:raidiɔn	氯离子
 chloridize	10	'klɒ:ridaiz	vt. 用氯化物处理, 氯化	[建] 氯化
@@ -6737,7 +6737,7 @@ chocice	10	tʃɔk'ais	n. 表面涂有巧克力的冰淇淋
 chock	8	tʃɒk	n. 塞块, 木楔, 楔形木垫	vt. 用楔子垫阻, 收放定盘上	adv. 满满地
 chock-full	10	'tʃɔkfjl	a. 塞满了的
 chockablock	10	'tʃɒk'blɒk	adv. 拥挤地
-chocked	10	tʃɔkt	v. 楔( chock的过去式和过去分词 ); 木楔; 楔形物用楔子垫; 收放定盘上满满地
+chocked	8	tʃɔkt	v. 楔( chock的过去式和过去分词 ); 木楔; 楔形物用楔子垫; 收放定盘上满满地
 chockstone	10	t'ʃɒkstəʊn	n. 山中裂缝中的岩石
 chocoholic	9	ˌtʃɔkəˈhɔ:lik	n. 嗜食巧克力的人, 吃巧克力上瘾的人
 chocolate	3	'tʃɒkәlit	n. 巧克力	a. 巧克力制的
@@ -6762,7 +6762,7 @@ choice	1	tʃɒis	n. 选择, 精选品, 选择权	a. 精选的, 挑三拣四的, 
 choiceless	10	t'ʃɔɪsləs	没什么选的
 choicely	10	'tʃɒisli	adv. 精选地, 七挑八选地
 choiceness	10	'tʃɒisnis	n. 精选, 优良
-choices	8		n. 选择（choice的复数）
+choices	1		n. 选择（choice的复数）	n. 选择, 精选品, 选择权	a. 精选的, 挑三拣四的, 上等的	[计] DOS内部命令:在批处理文件中
 choicest	8		choice（上等的, 精选的）的最高级形式
 choir	4	'kwaiә	n. 唱诗班, 唱诗班的席位	v. 合唱
 choir school	4	ˈkwaiə sku:l	（教堂附设的）唱诗班学校
@@ -6771,7 +6771,7 @@ choirgirl	10	'kwaiә^\\\\:l	n. 唱诗班之女童
 choirloft	10	'kwaiәlɔft	n. (某些教堂中的)唱诗班楼座
 choirman	10	'kwaɪəmən	n. 唱诗班成员；合唱队队员
 choirmaster	9	'kwaiәmɑ:stә	n. 唱诗班指挥
-choirs	10	ˈkwaiəz	n. 教堂的唱诗班( choir的复数形式 ); 唱诗队; 公开表演的合唱团; （教堂）唱经楼
+choirs	4	ˈkwaiəz	n. 教堂的唱诗班( choir的复数形式 ); 唱诗队; 公开表演的合唱团; （教堂）唱经楼
 choke	4	tʃәuk	vt. 窒息, 阻塞, 噎, 抑制	vi. 窒息, 阻塞, 噎	n. 窒息, 噎, 阻气门
 choke back	4		抑制
 choke chain	4	tʃəuk tʃein	n. （能够抽紧的）狗项圈
@@ -6788,15 +6788,15 @@ choke-full	10	'tʃәjk'fjl	a. (=chock-full)充满的, 塞满的
 chokeberry	10	'tʃәukbәri	n. 北美沙果(灌木)
 chokebore	10	'tʃәukbɒ:	n. (猎枪)绞筒
 chokecherry	9	'tʃәuk.tʃeri	n. 美国稠李
-choked	8	tʃәukt	a. 生气的, 恼怒的；堵塞的
+choked	4	tʃәukt	a. 生气的, 恼怒的；堵塞的
 chokedamp	10	'tʃәukdæmp	n. 窒息性气体	[医] 乌烟, 窒息毒气(矿内煤源所产生的毒气)
 chokehold	8	'tʃəʊkˌhəʊld	n. 掐脖子; 压制
 choker	8	'tʃәukә	n. 噎住的人, 窒息物, 宽领带
 chokerman	10	'tʃәukәmәn	捆木工
-chokers	10	ˈtʃəukəz	n. 噎住的人, 使人窒息之物, 宽领带( choker的复数形式 )
-chokes	10	tʃəuks	v. 填塞( choke的第三人称单数 ); （使）窒息; （尤指感情激动）而哽咽; 因紧张而失灵
+chokers	8	ˈtʃəukəz	n. 噎住的人, 使人窒息之物, 宽领带( choker的复数形式 )
+chokes	4	tʃəuks	v. 填塞( choke的第三人称单数 ); （使）窒息; （尤指感情激动）而哽咽; 因紧张而失灵
 chokey	10	'tʃәuki	a. 使人窒息的, 气闷的	n. 拘留所, 监狱
-choking	7	'tʃәukiŋ	a. 窒息的, 气闷的, 透不过气来的	[化] 壅塞; 噎塞
+choking	4	'tʃәukiŋ	a. 窒息的, 气闷的, 透不过气来的	[化] 壅塞; 噎塞
 choko	10	'tʃәjkәj	n. <澳新>[植]佛手瓜(或其果实)
 chokon	10	'tʃәukәn	高频隔直流电容器
 choky	10	'tʃәuki	a. 窒息的, 透不过气来的	n. 拘留所, 监狱
@@ -6858,10 +6858,10 @@ chololith	10	'kɔlәliθ	[病]胆石
 choma	10	'tʃәumә	口环, 旋脊
 chomophyte	10	'kәumә,fait	石生植物
 chomp	7	tʃɒmp	vi. 使劲地嚼, 格格地咬
-chomped	10	tʃɔmpt	v. 切齿, 格格地咬牙, 咬响牙齿( chomp的过去式和过去分词 )
+chomped	7	tʃɔmpt	v. 切齿, 格格地咬牙, 咬响牙齿( chomp的过去式和过去分词 )
 chomper	10	'kɒmpər	使劲咀嚼者
-chomping	10	tʃɔmpɪŋ	v. 切齿, 格格地咬牙, 咬响牙齿( chomp的现在分词 )
-chomps	10	tʃɔmps	v. 切齿, 格格地咬牙, 咬响牙齿( chomp的第三人称单数 )
+chomping	7	tʃɔmpɪŋ	v. 切齿, 格格地咬牙, 咬响牙齿( chomp的现在分词 )
+chomps	7	tʃɔmps	v. 切齿, 格格地咬牙, 咬响牙齿( chomp的第三人称单数 )
 chomsky	8	'tʃɔmski	[计] 乔姆斯基
 chomskyan	9	'tʃɔmskiən	a. [语言学]；乔姆斯基的
 chon	10	tʃɔn	n. 分（南韩币值单位）
@@ -6906,10 +6906,10 @@ choose	1	tʃu:z	vt. 选择, 宁愿, 欲	vi. 作出选择, 愿意	[计] 选取
 choose from	1		选择,从…中选择
 choose to	1		喜欢,宁愿,决心…
 chooser	9	'tʃu:zә	n. 选择者, 选举人
-choosers	10	'tʃu:zə	n. 选择器；选举人；选择者；投票者
-chooses	10	tʃu:ziz	v. 挑选( choose的第三人称单数 ); 选择; 选定; 喜欢
+choosers	9	'tʃu:zə	n. 选择器；选举人；选择者；投票者
+chooses	1	tʃu:ziz	v. 挑选( choose的第三人称单数 ); 选择; 选定; 喜欢
 choosey	10	'tʃu:zi	a. 慎重选择的, 好挑剔的
-choosing	6		v. 选择；决定（choose的ing形式）
+choosing	1		v. 选择；决定（choose的ing形式）
 choosy	7	'tʃu:zi	a. 慎重选择的, 好挑剔的
 chop	3	tʃɒp	n. 肋条肉, 排骨, 砍, 戳记, 商标	vt. 剁碎, 砍, 切击, 割断	vi. 砍, 突然转向
 chop about	3		变化无常,反复无常,朝三暮四
@@ -6935,14 +6935,14 @@ chopine	10	tʃәu'pi:n	n. 高底鞋
 choplogic	10	tʃɒp'lɒdʒɪk	n. 诡辩	a. 好辩的
 choplogical	10	'tʃɔp,lɔdʒikəl	a. 好诡辩的, 复杂而似是而非论证的, 琐细而无益分析的
 choppability	10	,tʃɔpә'biliti	短切性
-chopped	4	tʃɔpt	v. 砍；斩碎；大量削减（chop的过去分词）
+chopped	3	tʃɔpt	v. 砍；斩碎；大量削减（chop的过去分词）	n. 肋条肉, 排骨, 砍, 戳记, 商标	vt. 剁碎, 砍, 切击, 割断	vi. 砍, 突然转向
 chopper	5	'tʃɒpә	n. 切物之人, 斧头, 切肉大刀	[化] 切碎机; 切...机; 断裂剂(热原子化学); 断路器; 斩波器; 断续器
-choppers	10	ˈtʃɔpəz	n. 斧子, 斧头( chopper的复数形式 ); 直升机
-choppier	10	ˈtʃɔpi:ə	a. （指海洋）波浪起伏的( choppy的比较级 )
+choppers	5	ˈtʃɔpəz	n. 斧子, 斧头( chopper的复数形式 ); 直升机
+choppier	7	ˈtʃɔpi:ə	a. （指海洋）波浪起伏的( choppy的比较级 )
 choppiness	10	'tʃɔpinis	n. 波浪翻滚
-chopping	7	'tʃɔpiŋ	[电] 截断
+chopping	3	'tʃɔpiŋ	[电] 截断
 choppy	7	'tʃɒpi	a. 猛地一动一停的, 突变的	[经] 震荡的
-chops	10	tʃɔps	n. 摆簧夹；排骨；削球（chop的复数）
+chops	3	tʃɔps	n. 摆簧夹；排骨；削球（chop的复数）	n. 肋条肉, 排骨, 砍, 戳记, 商标	vt. 剁碎, 砍, 切击, 割断	vi. 砍, 突然转向
 chopsocky	10	'tʃɔp,sɔki	n. [电影](成本低廉的)功夫片
 chopstick	9	'tʃɔpstik	n. 筷子
 chopsticks	7	'tʃɒpstiks	n. 筷子
@@ -6961,9 +6961,9 @@ chorda	10	'kɔ:dә	n. 索, 腱, 带	[医] 索, 带
 chordal	9	'kɔ:dәl	a. 索的, 脊索的	[医] 索的
 chordapsus	10	kɔ:'dæpsәs	急性肠炎
 chordate	9	'kɒ:deit	a. 具有脊索的, 脊索动物门的	n. 脊索动物
-chorded	10	kɔ:did	v. （数学）弦( chord的过去式和过去分词 ); （乐器）弦; （音乐）和弦; <喻>心弦
+chorded	4	kɔ:did	v. （数学）弦( chord的过去式和过去分词 ); （乐器）弦; （音乐）和弦; <喻>心弦
 chordee	10	'kɔ:di:	n. 阴茎痛性勃起, 勃起性淋病
-chording	10	kɔ:dɪŋ	v. （数学）弦( chord的现在分词 ); （乐器）弦; （音乐）和弦; <喻>心弦
+chording	4	kɔ:dɪŋ	v. （数学）弦( chord的现在分词 ); （乐器）弦; （音乐）和弦; <喻>心弦
 chorditis	10	kɔ:'daitis	声带炎
 chordless	10	'kɔ:dlis	使用干电池的
 chordoblastoma	10	,kɔ:dәublæs'tәumә	成脊索细胞瘤
@@ -6979,16 +6979,16 @@ choreic	10	kɒ'ri:ik	a. 舞蹈病的	[医] 舞蹈病的
 choreman	10	'tʃɔ:mәn	n. 作短工的工人,打杂工
 choreodrama	10	,kɔriәj'drɑ:mә	n. 舞蹈剧
 choreograph	6	'kɒriәgrɑ:f	v. 设计舞蹈动作
-choreographed	8	ˈkɔ(:)riəɡrɑ:ft	v. 设计舞蹈动作( choreograph的过去式和过去分词 )
+choreographed	6	ˈkɔ(:)riəɡrɑ:ft	v. 设计舞蹈动作( choreograph的过去式和过去分词 )
 choreographer	6	.kɒri'ɒgrәfә	n. 舞蹈指导
-choreographers	10	ˌkɔri'ɔgrəfəz	n. 舞蹈动作的设计者( choreographer的复数形式 )
+choreographers	6	ˌkɔri'ɔgrəfəz	n. 舞蹈动作的设计者( choreographer的复数形式 )
 choreographic	8	.kɒriә'græfik	a. 舞蹈艺术的, 舞台舞蹈的
-choreographing	10	ˈkɔ(:)riəɡrɑ:fɪŋ	v. 设计舞蹈动作( choreograph的现在分词 )
-choreographs	10	ˈkɔ(:)riəɡrɑ:fs	v. 设计舞蹈动作( choreograph的第三人称单数 )
+choreographing	6	ˈkɔ(:)riəɡrɑ:fɪŋ	v. 设计舞蹈动作( choreograph的现在分词 )
+choreographs	6	ˈkɔ(:)riəɡrɑ:fs	v. 设计舞蹈动作( choreograph的第三人称单数 )
 choreography	6	.kɒriә'ɒgræfi	n. 舞蹈艺术, 舞台舞蹈
 choreology	10	,kɔri'ɔlәdʒi	n. 舞谱学 ( 通过舞谱研究所有形式的舞蹈)
 choreopoem	10	'kɔriә,pәjim	n. 配舞诗剧
-chores	10	t'ʃɔ:z	n. chore的复数; 零星工作（尤指家常杂务）( chore的复数形式 ); 零活儿
+chores	4	t'ʃɔ:z	n. chore的复数; 零星工作（尤指家常杂务）( chore的复数形式 ); 零活儿
 chorial	10	'kәuriәl	绒(毛)膜的
 choriamb	10	'kɔ(:)ri'æmb	n. ( 诗律中的 ) 扬抑抑扬格, 长短短长格
 choriambic	10	,kɔri'æmbik	n. [韵律]长短短长格, 扬抑抑扬格
@@ -7016,7 +7016,7 @@ chorisogram	10	'kɔ:risә^ræm	等值线图
 chorisporous	10	,kәuri'spɔ:rәs	冬夏孢子单生有柄的
 chorist	10	'kɒrist	n. 合唱队员
 chorister	8	'kɒristә	n. 唱诗班男童歌手, 唱诗队领队
-choristers	10	ˈkɔristəz	n. 唱诗班歌手, 唱诗队指挥( chorister的复数形式 )
+choristers	8	ˈkɔristəz	n. 唱诗班歌手, 唱诗队指挥( chorister的复数形式 )
 choristoma	10	,kɔ:ri'stәumә	迷芽瘤
 choristophyllous	10	,kɔ:ris'tɔfilәs	离叶的
 chorium	10	'kɔ:riәm	革域(昆虫)
@@ -7039,20 +7039,20 @@ chorometry	10	kə'rɔmitri	n. 土地测量
 choronosology	10	,kɔ:rәnә'sɔlәdʒi	疾病分布学, 疾病地域学
 chorten	10	tʃɔ:'ten	n. (喇嘛教的)神龛,(喇嘛的)圣骨冢, 纪念碑
 chortle	7	'tʃɒ:tl	vi. 咯咯笑	n. 咯咯的欢笑(声)
-chortled	10	ˈtʃɔ:tld	v. 哈哈大笑( chortle的过去式和过去分词 )
-chortles	10	ˈtʃɔ:tlz	n. 哈哈大笑( chortle的名词复数 )	v. 哈哈大笑( chortle的第三人称单数 )
-chortling	10	ˈtʃɔ:tlɪŋ	v. 哈哈大笑( chortle的现在分词 )
+chortled	7	ˈtʃɔ:tld	v. 哈哈大笑( chortle的过去式和过去分词 )
+chortles	7	ˈtʃɔ:tlz	n. 哈哈大笑( chortle的名词复数 )	v. 哈哈大笑( chortle的第三人称单数 )
+chortling	7	ˈtʃɔ:tlɪŋ	v. 哈哈大笑( chortle的现在分词 )	vi. 咯咯笑	n. 咯咯的欢笑(声)
 chortosterol	10	kɔ'tɔstәrәul	草甾醇, 草固醇
 chorus	4	'kɒ:rәs	n. 合唱队, 齐声	v. 齐声说道, 合唱
 chorus boy	4	ˈkɔ:rəs bɔi	n. 歌舞剧中男歌手或舞者
 chorus girl	4		歌舞团女团员
-chorused	10	ˈkɔ:rəst	v. 合唱, 齐声背诵, 异口同声地说( chorus的过去式和过去分词 )
-choruses	10	ˈkɔ:rəsiz	n. 合唱( chorus的名词复数 ); 齐声; 合唱曲; （歌曲的）副歌	v. 合唱, 齐声背诵, 异口同声地说( chorus的第三人称单数 )
-chorusing	10	ˈkɔ:rəsɪŋ	v. 合唱, 齐声背诵, 异口同声地说( chorus的现在分词 )
-chose	10	tʃәuz	n. 动产	choose的过去式
-chosen	4	'tʃouzn	choose的过去分词
-chosen people	4		上帝的选民, 犹太人
-choses	10	tʃəʊz	v. choose 的过去式, 选择	n. 【法律】物体；动产	n. (Chose)人名；(法)肖兹
+chorused	4	ˈkɔ:rəst	v. 合唱, 齐声背诵, 异口同声地说( chorus的过去式和过去分词 )
+choruses	4	ˈkɔ:rəsiz	n. 合唱( chorus的名词复数 ); 齐声; 合唱曲; （歌曲的）副歌	v. 合唱, 齐声背诵, 异口同声地说( chorus的第三人称单数 )
+chorusing	4	ˈkɔ:rəsɪŋ	v. 合唱, 齐声背诵, 异口同声地说( chorus的现在分词 )
+chose	1	tʃәuz	n. 动产	choose的过去式
+chosen	1	'tʃouzn	choose的过去分词	vt. 选择, 宁愿, 欲	vi. 作出选择, 愿意	[计] 选取
+chosen people	1		上帝的选民, 犹太人
+choses	1	tʃəʊz	v. choose 的过去式, 选择	n. 【法律】物体；动产	n. (Chose)人名；(法)肖兹
 chotapeg	10	'tʃәutә,pe^	威士忌苏打饮料
 chott	10	ʃɔt	n. 北非小盐湖盆地
 chou	9	dʒәj	n. 周；甘蓝；心爱的人
@@ -7106,10 +7106,10 @@ christcross	10	'kriskrɔs	n. 十字形的记号/签押
 christcrossrow	10	'kriskrɔs'rәj	n. <古>字母表
 christen	6	'krisәn	vt. 为...施洗礼, 命名
 christendom	7	'krisәndәm	n. 信奉基督教的国家
-christened	10	ˈkrɪsənd	v. 在洗礼时为（某人）命名( christen的过去式和过去分词 )
-christening	7	'krisәniŋ	n. 洗礼仪式
-christenings	10	ˈkrisniŋz	n. 洗礼仪式, 命名仪式( christening的复数形式 )
-christens	10	ˈkrɪsənz	v. 在洗礼时为（某人）命名( christen的第三人称单数 )
+christened	6	ˈkrɪsənd	v. 在洗礼时为（某人）命名( christen的过去式和过去分词 )
+christening	6	'krisәniŋ	n. 洗礼仪式
+christenings	6	ˈkrisniŋz	n. 洗礼仪式, 命名仪式( christening的复数形式 )
+christens	6	ˈkrɪsənz	v. 在洗礼时为（某人）命名( christen的第三人称单数 )
 christensen	9		n. 克里斯滕森（人名）
 christensenite	10	'kri,stensә,nait	霞鳞石英
 christi	8		n. (Christi)人名；(匈)克里斯蒂
@@ -7128,10 +7128,10 @@ christianity	3	.kristʃi'æniti	n. 基督教, 基督教精神
 christianization	8	,kristjәnai'zeiʃәn;-ni'z-	v. 基督教化, 信仰基督教
 christianized	8		使成为基督教徒	使基督教化（Christianize的过去式和过去分词）
 christianly	10	'kristʃənli	a. 如基督徒的, 有基督徒性质的	adv. 如基督徒地
-christians	10	ˈkristʃənz	n. 基督教徒( Christian的复数形式 )
+christians	2	ˈkristʃənz	n. 基督教徒( Christian的复数形式 )
 christiansen	9		克里斯蒂安森（人名）
 christie	4	'kristi	n. 克里斯蒂（姓氏）；挪威首都奥斯陆的旧称
-christies	9		n. 克丽丝蒂（品牌名）
+christies	8		n. 克丽丝蒂（品牌名）
 christina	5	kris'ti:nә	n. 克里斯蒂娜（女子名）
 christine	4	'kristi:n	n. 克莉丝汀（女子名）
 christmas	2	'krismәs	n. 圣诞节
@@ -7149,9 +7149,9 @@ christmas gift	2		圣诞礼品；圣诞礼物
 christmas island	2		n. 圣延岛（基里巴斯的岛屿）；圣诞岛（澳大利亚的岛屿）
 christmas present	2		圣诞礼物
 christmas pudding	4		圣诞布丁（一种干果布丁）
-christmas rose	3		n. 黑儿波
+christmas rose	2		n. 黑儿波
 christmas rush	2		圣诞节期间的购物高峰
-christmas stocking	4	ˈkrisməs ˈstɔkiŋ	n. 圣诞袜
+christmas stocking	2	ˈkrisməs ˈstɔkiŋ	n. 圣诞袜
 christmas time	2		耶诞节,圣诞节节期
 christmas tree	2		圣诞树
 christmases	10	ˈkrisməsiz	n. 圣诞节( Christmas的名词复数 )
@@ -7190,7 +7190,7 @@ chromate	10	'krәumeit	n. 铬酸盐	[医] 铬酸盐
 chromatic	7	krәu'mætik	a. 彩色的, 色品的, 易染色的	[医] 色的, 易染的, 核染质的
 chromatically	10	krәu'mætikli	adv. 有颜色地, 多彩地
 chromaticism	10	krәj'mætisizəm	n. 半音音阶之使用, 富有半音音阶的音乐作风
-chromatics	10	krәu'mætiks	n. 比色学, 色彩学	[化] 颜色学
+chromatics	7	krәu'mætiks	n. 比色学, 色彩学	[化] 颜色学
 chromatid	10	'krәumәtid	n. 染色单体	[医] 染色半体, 染色单体
 chromatin	9	'krәumәtin	n. 核染质, 染色质	[化] 染色质
 chromating	10	'krәumәtiŋ	染色处理
@@ -7235,8 +7235,8 @@ chromaturia	10	,krәumә'tjuәriә	色尿素, 色尿症
 chromatype	10	'krәumәtaip	n. 铬盐像片, 彩色像片
 chrome	6	krәum	n. 铬, 铬合金	[医] 铬(24号元素)
 chrome-plated	10	k'rəʊmpl'eɪtɪd	镀铬自动剥线器
-chromed	9		[医]镀铬的
-chromes	10	krəʊm	n. 铬, 铬合金；铬黄；谷歌浏览器
+chromed	6		[医]镀铬的
+chromes	6	krəʊm	n. 铬, 铬合金；铬黄；谷歌浏览器
 chromesthesia	10	,krәumes'θi:ziә	色联觉, 色幻觉
 chromet	10	'krәumit	铝硅合金
 chromic	10	'krәumik	a. 含三价铬的, 铬的	[医] 铬的
@@ -7287,7 +7287,7 @@ chromosin	10	'krәumәsin	胞核脱氧核糖核蛋白, 染色素
 chromosomal	8	,krәumә'sәumәl	a. 染色体	[医] 染色体的
 chromosome	4	'krәumәsәum	n. 染色体	[化] 染色体
 chromosome number	4	ˈkrəʊməˌsəʊm ˈnʌmbə	染色体数
-chromosomes	10	k'rəʊməsəʊmz	n. <生>染色体( chromosome的复数形式 )
+chromosomes	4	k'rəʊməsəʊmz	n. <生>染色体( chromosome的复数形式 )
 chromosomin	10	'krәumәsәumin	(组蛋白以外的)染色体蛋白
 chromosomology	10	,krәumәsә'mɔlәdʒi	染色体学
 chromosphere	9	'krәumәsfiә	n. 太阳的色球层	[电] 色球
@@ -7308,10 +7308,10 @@ chronically	6	'krɒnikli	adv. 慢性地, 长期地, 习惯性地
 chronicity	9	krә'nisiti	n. 慢性, 长期性	[医] 慢性
 chronicle	5	'krɒnikl	n. 年代记, 记录, 编年史	vt. 把...载入编年史
 chronicle play	5	ˈkrɔnɪkəl plei	n. 历史剧
-chronicled	10	ˈkrɔnɪkəld	v. 将（某事物）载入编年史( chronicle的过去式和过去分词 )
+chronicled	5	ˈkrɔnɪkəld	v. 将（某事物）载入编年史( chronicle的过去式和过去分词 )
 chronicler	7	'krɔniklә(r)	n. 年代史编者, 记录者
-chronicles	10	'krɔniklz	n. 历代记（旧约）
-chronicling	10	ˈkrɔnɪkəlɪŋ	v. 将（某事物）载入编年史( chronicle的现在分词 )
+chronicles	5	'krɔniklz	n. 历代记（旧约）
+chronicling	5	ˈkrɔnɪkəlɪŋ	v. 将（某事物）载入编年史( chronicle的现在分词 )
 chrono	10	'krәunәu	a. 慢性的, 长期的
 chronocomparator	10	,krɔnә'kɔmpәreitә	时间比较仪
 chronocoulometry	10	,krɔnә'kәulәmitri	计时库仑分析法, 计时电位法
@@ -7325,7 +7325,7 @@ chronolith	10	'krɔnәliθ	[地质]岩石年代单位
 chronologer	10	krә'nɔlәdʒә(r)	n. 年代学者, 年表编制者
 chronological	6	, krɔnә'lɔdʒikәl	a. 年代学的, 按时间顺序的, 按照年月顺序的	[计] 编年的, 按年月日顺序的
 chronologically	7	ˌkrɒnə'lɒdʒɪklɪ	adv. 按时间的前后顺序排列地
-chronologies	10	krəˈnɔlədʒi:z	n. 年代学( chronology的名词复数 ); 年表, （按时间排列的）大事记
+chronologies	6	krəˈnɔlədʒi:z	n. 年代学( chronology的名词复数 ); 年表, （按时间排列的）大事记
 chronologise	10	krə'nɔlədʒaiz	vt. [主英国英语]＝chronologize
 chronologist	10	krә'nɔlәdʒist	n. 年代学者
 chronologize	10	krә'nɔlәdʒaiz	vt. 按年代排列
@@ -7349,7 +7349,7 @@ chrysamine	10	'krisәmi:n	柯胺
 chrysanth	10	kri'sænθ	n. <口>=chrysanthemum(亦作chrysant)
 chrysanthemine	10	kri'sænθәmin	菊胺
 chrysanthemum	7	kri'sænθәmәm	n. 菊花
-chrysanthemums	10	kriˈsænθəməmz	n. <植>菊花( chrysanthemum的复数形式 )
+chrysanthemums	7	kriˈsænθəməmz	n. <植>菊花( chrysanthemum的复数形式 )
 chryselephantine	10	.kriseli'fæntain	a. 用金和象牙做成的
 chrysin	10	'kraisin	(=5.7-dihydroxy-flavone)柯因, 5,7-二羟黄酮
 chrysler	7		[经] 克莱斯勒
@@ -7370,7 +7370,7 @@ chub	6	tʃʌb	n. 白鲑
 chubasco	10	tʃu:'bɑ:skәj	n. 丘巴斯科雷雨(雨季在中美洲太平洋延岸常出现的雷雨)
 chubb	8	tʃʌb	n. 丘伯保险锁（商标名称）
 chubbed	10	tʃʌb	n. 【鱼类】；圆鳍雅罗鱼 (Leuciscus cephalus)
-chubbier	10	ˈtʃʌbi:ə	a. 胖乎乎的, 圆胖的, 丰满的( chubby的比较级 )
+chubbier	6	ˈtʃʌbi:ə	a. 胖乎乎的, 圆胖的, 丰满的( chubby的比较级 )
 chubbily	10	'tʃʌbili	adv. 敦实地,胖乎乎地
 chubbiness	10	'tʃʌbinis	n. 圆胖, 丰满
 chubby	6	'tʃʌbi	a. 圆胖的
@@ -7386,53 +7386,53 @@ chuck-a-luck	10	'tʃʌkәlʌk	n. 一种用三颗骰子的赌博
 chuck-farthing	10	'tʃʌk-'fɑ:θiŋ	n. 投币游戏
 chuck-full	10	tʃʌk-ful	a. (=chock-full)充满的, 塞满了的
 chuckawalla	10	'tʃʌkә,wɔlә	n. 大型蜥蜴
-chucked	10	tʃʌkt	v. 扔( chuck的过去式和过去分词 ); 抛; 抛弃; 丢弃
+chucked	5	tʃʌkt	v. 扔( chuck的过去式和过去分词 ); 抛; 抛弃; 丢弃
 chucker	10	'tʃʌkә	n. 投掷者(尤指棒球投手)
 chucker-out	10	'tʃʌkә'raut	n. 护卫人员
 chuckerout	10	,tʃʌkәr'ajt	n. <英>(会场、酒店等为撵走捣乱者等而雇用的) 护卫人员
 chuckhole	10	'tʃʌkhәul	n. 马路上的坑或凹处
-chucking	10	'tʃʌkiŋ	夹具
+chucking	5	'tʃʌkiŋ	夹具
 chuckle	4	'tʃʌkl	n. 咯咯的笑声, 轻笑	vi. 咯咯的笑, 咕咕叫
 chuckle to oneself	5		暗喜, 自笑
-chuckled	10	ˈtʃʌkld	v. 轻声地笑( chuckle的过去式和过去分词 )
+chuckled	4	ˈtʃʌkld	v. 轻声地笑( chuckle的过去式和过去分词 )
 chucklehead	10	'tʃʌklhed	n. 傻瓜
-chuckles	10	ˈtʃʌklz	n. 轻声地笑( chuckle的名词复数 )	v. 轻声地笑( chuckle的第三人称单数 )
+chuckles	4	ˈtʃʌklz	n. 轻声地笑( chuckle的名词复数 )	v. 轻声地笑( chuckle的第三人称单数 )
 chucklesome	10	'tʃʌklsəm	a. 令人暗自发笑的, 惹人发笑的
-chuckling	9	ˈtʃʌklɪŋ	v. 轻声地笑( chuckle的现在分词 )
-chucks	10	tʃʌks	n. （车床等的）夹头( chuck的名词复数 ); （固定钻头等用的）夹盘; （牛）颈部到肩部的肉; （熟人之间友好的称呼）小	v. 扔( chuck的第三人称单数 ); 抛; 抛弃; 丢弃
+chuckling	4	ˈtʃʌklɪŋ	v. 轻声地笑( chuckle的现在分词 )	n. 咯咯的笑声, 轻笑	vi. 咯咯的笑, 咕咕叫
+chucks	5	tʃʌks	n. （车床等的）夹头( chuck的名词复数 ); （固定钻头等用的）夹盘; （牛）颈部到肩部的肉; （熟人之间友好的称呼）小	v. 扔( chuck的第三人称单数 ); 抛; 抛弃; 丢弃
 chuckwalla	10	'tʃʌk.wɒlә	n. 食用大蜥蜴
 chucky	10	'tʃʌki	[英方]小鸡
 chuddar	10	'tʃʌdә	n. (印度北部妇女用的)方围巾,方形披巾
 chuff	9	tʃʌf	n. 乡下人, 粗人
 chuffed	8	tʃʌft	a. 高兴的,开心的
-chuffing	10	'tʃʌfiŋ	n. 火箭引擎燃料之间歇性燃烧
-chuffs	10	tʃʌf	n. 乡下人；粗人
+chuffing	9	'tʃʌfiŋ	n. 火箭引擎燃料之间歇性燃烧
+chuffs	9	tʃʌf	n. 乡下人；粗人
 chuffy	10	'tʃʌfi	a. 像农夫的, 不高兴的
 chug	6	tʃʌg	n. 嘎嚓声	vi. 发出嘎嚓声, 嘎嚓响着前进
 chugalug	10	'tʃʌ^әlʌ^	v. 一饮而尽, 咕嘟地长饮
-chugged	10	t'ʃʌɡd	v. 发出（持续而单调的）短声, 发出突突声( chug的过去式和过去分词 )
-chugging	9	'tʃʌ^iŋ	n. (=chuffing)引擎中燃料的间歇性燃烧
-chugs	10	tʃʌɡz	n. （发动机缓慢运转时发出的）突突声( chug的名词复数 )	v. 发出（持续而单调的）短声, 发出突突声( chug的第三人称单数 )
+chugged	6	t'ʃʌɡd	v. 发出（持续而单调的）短声, 发出突突声( chug的过去式和过去分词 )
+chugging	6	'tʃʌ^iŋ	n. (=chuffing)引擎中燃料的间歇性燃烧
+chugs	6	tʃʌɡz	n. （发动机缓慢运转时发出的）突突声( chug的名词复数 )	v. 发出（持续而单调的）短声, 发出突突声( chug的第三人称单数 )
 chukar	9	tʃә'kɑ:	n. 一种鹌鹑(原产于欧洲,后繁殖于北美西部)欧石鸡
 chukka	10	ˈtʃʌkə	n. 高帮皮马靴
 chukker	10	'tʃʌkә	n. 马球戏的一回(一场8回)
 chum	6	tʃʌm	n. 密友, 室友	vi. 结为密友
 chummage	10	'tʃʌmidʒ	n. 同宿, 同居, 房租
-chummed	10	tʃʌmd	v. （与某人）成为好友( chum的过去式和过去分词 )
+chummed	6	tʃʌmd	v. （与某人）成为好友( chum的过去式和过去分词 )
 chummery	10	'tʃʌmәri	n. 同房间, 同宿舍
 chummier	10	ˈtʃʌmiə	a. 非常友好的( chummy的比较级 )
 chumminess	10	'tʃʌminis	n. 亲密无间；友好
 chumming	10	tʃʌmɪŋ	v. （与某人）成为好友( chum的现在分词 )
 chummy	8	'tʃʌmi	a. 亲密的, 很友好的
 chump	8	tʃʌmp	n. 大木块, (羊)腰臀部的肉, 傻瓜
-chumps	10	tʃʌmps	n. 傻瓜, 笨蛋( chump的复数形式 ); 短而厚的木块
-chums	10	tʃʌmz	n. 与某人成为好朋友, 结交( chum的复数形式 )	v. （与某人）成为好友( chum的第三人称单数 )
+chumps	8	tʃʌmps	n. 傻瓜, 笨蛋( chump的复数形式 ); 短而厚的木块
+chums	6	tʃʌmz	n. 与某人成为好朋友, 结交( chum的复数形式 )	v. （与某人）成为好友( chum的第三人称单数 )
 chunder	10	'tʃʌndә(r)	vi.& n.<澳俚>呕吐(亦作chunda)
 chunderous	10	'tʃʌndәrәs	a. <澳俚>令人作呕的,令人厌恶的
 chung	8		n. 钟, 宗, 忠, 聪
 chungking	10	'tʃjŋ'kiŋ	重庆；重庆号
 chunk	4	tʃʌŋk	n. 大块, 矮胖的人(或物)	[经] 定样
-chunkier	10	ˈtʃʌŋki:ə	a. 身体短粗的( chunky的比较级 ); 矮胖的; 小块的; 厚厚的
+chunkier	6	ˈtʃʌŋki:ə	a. 身体短粗的( chunky的比较级 ); 矮胖的; 小块的; 厚厚的
 chunky	6	'tʃʌŋki	a. 矮矮胖胖的
 chunnel	9	'tʃʌnәl	n. 水底铁路隧道
 chunter	9	ˈtʃʌntə(r)	vi. 咕哝, 抱怨
@@ -7452,14 +7452,14 @@ church yard	2		教堂墓地
 church-goer	10	'tʃɜːtʃgəʊə	n. 经常去做礼拜的人
 church-man	10	'tʃɜːtʃmən	n. 牧师；教徒	n. (Churchman)人名；(英)丘奇曼
 church-warden	10	'tʃɜːtʃwɔːd(ə)n	n. 陶制的长烟斗；教会委员
-churches	10	tʃə:tʃiz	n. （基督教的）教堂( church的名词复数 ); 礼拜仪式; 教派; 基督教牧师
+churches	1	tʃə:tʃiz	n. （基督教的）教堂( church的名词复数 ); 礼拜仪式; 教派; 基督教牧师
 churchgoer	7	'tʃә:tʃgәuә	n. 经常去做礼拜的人
-churchgoers	10	ˈtʃə:tʃɡəuəz	n. 经常去做礼拜的人( churchgoer的复数形式 )
+churchgoers	7	ˈtʃə:tʃɡəuəz	n. 经常去做礼拜的人( churchgoer的复数形式 )
 churchgoing	10	'tʃә:tʃgәuiŋ	a. 经常上教堂做礼拜的	n. 上教堂做礼拜
 churchianity	10	,tʃ\\\\:tʃi'ænәti	n. (基督教)教派派性
 churchill	4	'tʃә:tʃil	n. 邱吉尔
 churchillian	9	tʃ\\\\:'tʃiliәn	a. 邱吉尔作风的
-churching	10	'tʃә:tʃiŋ	n. 安产感恩礼拜
+churching	1	'tʃә:tʃiŋ	n. 安产感恩礼拜
 churchism	10	'tʃ\\\\:tʃizəm	n. 墨守教会仪式
 churchite	10	'tʃә:tʃait	针磷钇铒矿
 churchless	10	'tʃ\\\\:tʃlis	a. 无教堂的, 不属于任何教派的
@@ -7467,12 +7467,12 @@ churchlike	10	t'ʃɜ:tʃlaɪk	a. 像教堂的
 churchly	9	'tʃә:tʃli	a. 教会的, 适于教会的
 churchman	6	'tʃә:tʃmәn	n. 牧师
 churchmanship	10	'tʃ\\\\:tʃmәnʃip	n. 教士的职位(或品质、行为、态度等)
-churchmen	10	t'ʃɜ:tʃmən	n. 牧师, 传教士( churchman的名词复数 )
+churchmen	6	t'ʃɜ:tʃmən	n. 牧师, 传教士( churchman的名词复数 )
 churchwarden	7	.tʃә:tʃ'wɒ:dn	n. 堂区俗人委员, 陶制的长烟斗
 churchwoman	9	'tʃә:tʃwumәn	n. 热心的女教会会员
 churchy	9	'tʃә:tʃi	a. 教堂的, 教会的, 忠于教会的, 恪守教会仪式的
 churchyard	5	'tʃә:tʃjɑ:d	n. 教堂墓地, 教堂庭院
-churchyards	10	ˈtʃə:tʃjɑ:dz	n. 墓地, 境内( churchyard的复数形式 )
+churchyards	5	ˈtʃə:tʃjɑ:dz	n. 墓地, 境内( churchyard的复数形式 )
 churel	10	tʃj'reil	n. 女鬼(因分娩而死的妇女鬼魂,某些印度人认为这种鬼魂出没于冷僻地方并传播疾病)
 churidars	10	'tʃu:ridɑ:z	[复]n.(印度人穿的)紧身长裤(亦作churidar pyjamas)
 churinga	10	tʃu:'riŋgә	n. 石质护身符
@@ -7480,23 +7480,23 @@ churl	8	tʃә:l	n. 下层自由民, 中世纪的农民, 出身低贱的人, 乡�
 churlish	7	'tʃә:liʃ	a. 粗野的
 churlishness	10	'tʃə:liʃnis	n. 粗暴；吝啬
 churn	5	tʃә:n	n. 搅乳器	v. 搅拌, 搅动
-churned	9	tʃɜ:nd	v. 搅拌（牛奶或乳脂）以制黄油( churn的过去式和过去分词 ); 搅动, 扰乱某物; （尤指液体）翻腾
+churned	5	tʃɜ:nd	v. 搅拌（牛奶或乳脂）以制黄油( churn的过去式和过去分词 ); 搅动, 扰乱某物; （尤指液体）翻腾
 churner	10	t'ʃɜ:nər	手摇式长钻
-churning	8	'tʃә:niŋ	n. 搅乳, 一次搅制的奶油(量)	[经] 在市场上不断购进售出
-churns	10	tʃɜ:nz	n. 奶桶, 搅拌桶( churn的名词复数 ); 搅乳器	v. 搅拌（牛奶或乳脂）以制黄油( churn的第三人称单数 ); 搅动, 扰乱某物; （尤指液体）翻腾
+churning	5	'tʃә:niŋ	n. 搅乳, 一次搅制的奶油(量)	[经] 在市场上不断购进售出
+churns	5	tʃɜ:nz	n. 奶桶, 搅拌桶( churn的名词复数 ); 搅乳器	v. 搅拌（牛奶或乳脂）以制黄油( churn的第三人称单数 ); 搅动, 扰乱某物; （尤指液体）翻腾
 churr	10	tʃә:	vi. 唧唧叫	n. 唧唧声
 churro	9		油炸饼
 chuse	10	tʃu:z	v. <古>=choose
 chut	10	tʃʌt	interj. 啧, 咄
 chute	5	ʃu:t	n. 瀑布, 斜槽	[化] 斜槽; 滑槽; 滑运道
 chute-the-chute	10	'ʃu:tðәʃu:t	n. <美>顺波下滑,坐滑梯,(乘小舟)顺急流而下
-chuted	10	ʃu:tid	v. 斜槽, 滑道( chute的过去式和过去分词 ); 降落伞
-chutes	10	ʃu:ts	n. 斜槽, 滑道( chute的名词复数 ); 降落伞	v. 斜槽, 滑道( chute的第三人称单数 ); 降落伞
-chuting	10	tʃ'tɪŋ	v. 斜槽, 滑道( chute的现在分词 ); 降落伞
+chuted	5	ʃu:tid	v. 斜槽, 滑道( chute的过去式和过去分词 ); 降落伞
+chutes	5	ʃu:ts	n. 斜槽, 滑道( chute的名词复数 ); 降落伞	v. 斜槽, 滑道( chute的第三人称单数 ); 降落伞
+chuting	5	tʃ'tɪŋ	v. 斜槽, 滑道( chute的现在分词 ); 降落伞
 chutist	10	'ʃu:tist	n. 跳伞者
 chutnee	10	t'ʃʌtni:	n. 印度酸辣调味料的一种
 chutney	7		n. 酸辣酱, 一种酸辣调味品
-chutneys	10	ˈtʃʌtni:z	n. 酸辣酱( chutney的复数形式 )
+chutneys	7	ˈtʃʌtni:z	n. 酸辣酱( chutney的复数形式 )	n. 酸辣酱, 一种酸辣调味品
 chutter	10	'tʃʌtә(r)	vi.发噼啪声,发轧轧声
 chuttie	10	'tʃʌti	n. <澳口>胶姆糖,口香糖,橡皮糖
 chutty	10	'tʃʌti	n. 口香糖
@@ -7531,7 +7531,7 @@ ciborium	10	si'bɒ:riәm	n. 祭坛上的天盖, 有盖圣杯
 cic	9		abbr. 最高司令官（commander-in-chief）
 cicada	7	si'kɑ:dә	n. 蝉
 cicadae	10	'sɪkədi:	n. 蝉( cicada的名词复数 )
-cicadas	10	siˈkeidəz	n. 蝉( cicada的名词复数 )
+cicadas	7	siˈkeidəz	n. 蝉( cicada的名词复数 )
 cicala	10	si'kɑ:lә	n. 蝉
 cicatrice	10	'sikәtris	n. 伤痕, 瘢痕, 疤痕
 cicatricle	10	'sikәtrikl	n. 疤点, 叶痕
@@ -7579,7 +7579,7 @@ cigarette end	3	ˌsiɡəˈret end	n. 烟蒂; 烟头
 cigarette holder	3		菸嘴
 cigarette-card	10	,siɡə'ret'kɑ:d	n. (装在香烟盒内的)香烟画片
 cigarette-end	10	,siɡə'ret'end	n. 烟蒂, 香烟头
-cigarettes	10	sɪɡə'rets	n. 纸烟, 香烟( cigarette的复数形式 )
+cigarettes	3	sɪɡə'rets	n. 纸烟, 香烟( cigarette的复数形式 )
 cigarillo	9	,si^ә'rilәu	(pl. cigarillos)小雪茄, 香烟
 cigarlet	10	si'^ɑ:lit	n. 细短雪茄,小雪茄
 cigarshaped	10	siˊgɑːʃeipt	a. 雪茄烟形状的
@@ -7612,8 +7612,8 @@ cimmerian	10	si'miәriәn	a. 族的, 黑暗的, 昏暗的
 cimolite	10	'simәlait	[地质]水磨土
 cincel	10	'sinsel	(南美印第安人用于雕刻的)石凿
 cinch	7	sintʃ	n. 肚带, 紧握, 必然(发生)的事情	vt. 给...系肚带, 紧握住, 抓牢
-cinched	9	sɪntʃt	v. 容易做的事情( cinch的过去式和过去分词 ); 必然发生的事
-cinches	10	sɪntʃiz	v. 容易做的事情( cinch的第三人称单数 ); 必然发生的事
+cinched	7	sɪntʃt	v. 容易做的事情( cinch的过去式和过去分词 ); 必然发生的事
+cinches	7	sɪntʃiz	v. 容易做的事情( cinch的第三人称单数 ); 必然发生的事
 cinchocaine	10	'sinkәukein	[有化]二丁卡因,辛可卡因,狄布卡因, 奴白卡因
 cinchomeronyl	10	,siŋkәmә'rɔnil	辛可部酰
 cinchona	10	siŋ'kәunә	n. 金鸡纳树, 金鸡纳树皮	[医] 金鸡纳[树]皮
@@ -7721,9 +7721,9 @@ cion	10	'saiәn	n. (接木用的)接穗, 嫩芽
 cioppino	9		意式海鲜汤
 cipher	7	'saifә	n. 零, 暗号, 密码, 无用的东西, 阿拉伯数字	v. 计算, 做算术
 cipherdom	10	'saifәdәm	n. (指人)无足轻重
-ciphered	10	'saɪfə	n. 密码；暗号；零	vi. 使用密码；计算；做算术	vt. 计算；做算术；将…译成密码
-ciphering	10	'saɪfərɪŋ	n. 计算, 算出
-ciphers	10	ˈsaɪfəz	n. 密码( cipher的名词复数 ); 零; 不重要的人; 无价值的东西
+ciphered	7	'saɪfə	n. 密码；暗号；零	vi. 使用密码；计算；做算术	vt. 计算；做算术；将…译成密码
+ciphering	7	'saɪfərɪŋ	n. 计算, 算出
+ciphers	7	ˈsaɪfəz	n. 密码( cipher的名词复数 ); 零; 不重要的人; 无价值的东西
 cipolin	10	'sipәlin	n. 云母大理石	[化] 云母大理石
 cippus	10	'sɪpəs	n. （古罗马、希腊的）纪念碑石
 ciprofloxacin	8		[医]环丙沙星：合成抗菌药, 对革兰氏阳性和阴性包括一些对青霉素类、头孢菌素灰和氨基糖苷类抗药的菌株, 亦可收效
@@ -7740,11 +7740,11 @@ circle	2	'sә:kl	n. 圆周, 社交圈, 循环, 范围	vt. 围着, 环绕	vi. 盘
 circle around	2	ˈsə:kl əˈraund	绕圈子, 盘旋, 传开
 circle jerk	4		多人互相手淫；也可比喻一群人互相吹捧
 circle round	2	ˈsə:kl raund	绕圈子, 盘旋, 传开; 周旋; 回翔; 打圈子
-circled	8	ˈsə:kld	均衡的
+circled	2	ˈsə:kld	均衡的
 circleround	10	ˊsәːklraund	环行,盘旋;传播;围绕…旋转
 circlet	8	'sә:klit	n. 小圈, 小的环, 环形饰物	[医] 小环
 circlewise	10	'sә:klwais	adv. 环形地
-circling	8	'sә:kliŋ	[医] 羊利斯特氏菌病
+circling	2	'sә:kliŋ	[医] 羊利斯特氏菌病
 circlip	10	'sә:klip	簧环, 弹性挡圈
 circs	10	s\\\\:ks	n. 境况, 境遇
 circuit	3	'sә:kit	n. 电路, 环(行)道, 巡回	[计] 线路; 电路
@@ -7774,13 +7774,13 @@ circularized	10	ˈsə:kjuləraizd	v. 分发传单( circularize的过去式和过
 circularizes	10	ˈsə:kjuləraiziz	v. 分发传单( circularize的第三人称单数 ); 通知; 分发民意测验单; 传阅
 circularizing	10	ˈsə:kjuləraizɪŋ	v. 分发传单( circularize的现在分词 ); 通知; 分发民意测验单; 传阅
 circularly	9	'sә:kjulәli	adv. 圆地, 圆形地, 循环地
-circulars	10	'sɜ:kjəlɚs	n. 通知, 通告( circular的复数形式 )
+circulars	4	'sɜ:kjəlɚs	n. 通知, 通告( circular的复数形式 )
 circulate	4	'sә:kjuleit	v. (使)流通, (使)循环, (使)传播
 circulate fiction	4		散布谎言
-circulates	10	ˈsə:kjuleits	v. （使）循环( circulate的第三人称单数 ); （使）流通; （使）流传; 散布
-circulating	7	.sә:kju'leitiŋ	a. 循环的, 流通的	[经] 流动
+circulates	4	ˈsə:kjuleits	v. （使）循环( circulate的第三人称单数 ); （使）流通; （使）流传; 散布
+circulating	4	.sә:kju'leitiŋ	a. 循环的, 流通的	[经] 流动
 circulation	4	.sә:kju'leiʃәn	n. 流通, 循环, 发行量	[化] 环流
-circulations	10	ˌsə:kjuˈleiʃənz	n. 流通( circulation的复数形式 ); 血液循环; 发行量; （某段时间的）社交活动
+circulations	4	ˌsə:kjuˈleiʃənz	n. 流通( circulation的复数形式 ); 血液循环; 发行量; （某段时间的）社交活动
 circulative	10	'sә:kjuleitiv	a. 循环性的, 促进循环的, 具有流通性的
 circulator	9	'sә:kjuleitә	n. 传布者, 循环器, 循环小数	[化] 循环机; 循环压缩机
 circulatory	7	'sә:kjulәtәri	a. 循环的	[医] 循环的
@@ -7802,15 +7802,15 @@ circumcircle	10	'sә:kәm'sә:kl	n. 外接圆	[计] 外接圆
 circumcise	8	'sә:kәmsaiz	vt. 割除...的包皮, 对...进行环切术, 割除...的阴蒂, 净(心)
 circumcised	8	ˈsə:kəmsaizd	v. <医>割除…包皮（由于宗教或健康理由）( circumcise的过去式和过去分词 )
 circumciser	9		n. circumcise的变形
-circumcises	10	ˈsə:kəmsaiziz	n. <医>割除…包皮（由于宗教或健康理由）( circumcise的名词复数 )	v. <医>割除…包皮（由于宗教或健康理由）( circumcise的第三人称单数 )
-circumcising	10	ˈsə:kəmsaizɪŋ	v. <医>割除…包皮（由于宗教或健康理由）( circumcise的现在分词 )
+circumcises	8	ˈsə:kəmsaiziz	n. <医>割除…包皮（由于宗教或健康理由）( circumcise的名词复数 )	v. <医>割除…包皮（由于宗教或健康理由）( circumcise的第三人称单数 )
+circumcising	8	ˈsə:kəmsaizɪŋ	v. <医>割除…包皮（由于宗教或健康理由）( circumcise的现在分词 )
 circumcision	7	,sә:kәm'siʒәn	n. 包皮环割术, 环切术, 犹太教的割礼, 净心, 犹太人	[医] 包皮环切术
 circumcolumnar	10	'sә:kәmkә'lʌmnә	a. 绕着圆柱的, 绕柱的
 circumdenudation	10	sɜ:kʌmdɪnju:'deɪʃn	环蚀; 环形剥蚀; 环状剥蚀; 环状侵蚀
 circumduction	10	,sә:kәm'dʌkʃәn	环行(运动)
 circument	10	'sә:kjumәnt	传单广告
 circumference	6	sә'kʌmfәrәns	n. 圆周, 周缘, 胸围	[医] 周缘, 环状面
-circumferences	10	səˈkʌmfərənsiz	n. 周围, 圆周( circumference的复数形式 )
+circumferences	6	səˈkʌmfərənsiz	n. 周围, 圆周( circumference的复数形式 )
 circumferential	9	sә.kʌmfә'renʃәl	a. 圆周的	[医] 周缘的, 环状面的
 circumferentor	10	sɜ:'kʌmfərentə	测周器, 圆周罗盘, 地质罗盘
 circumflect	10	,sә:kәm'flekt	v. 使弯成圆形, 加高低音符
@@ -7818,7 +7818,7 @@ circumflected	10	'sɜːkəmflekt	vt. 使弯成圆形；加高低音符；加音�
 circumflecting	10	'sɜːkəmflekt	vt. 使弯成圆形；加高低音符；加音调符号；加长音符号
 circumflex	9	'sә:kәmfleks	n. 声调符号, 长音符号	vt. 标声调符号	a. 有升降调特点的, 有声调符号的, 弯曲的, 旋转的, 卷曲的
 circumflexed	10	'sɜːkəmfleks	a. 弯曲的；有声调符号的	n. 抑扬符号；长音符号	vt. 标有抑扬音符；弯曲
-circumflexes	10	ˈsə:kəmfleksiz	n. （加在元音字母上的）音调符号( circumflex的复数形式 )
+circumflexes	9	ˈsə:kəmfleksiz	n. （加在元音字母上的）音调符号( circumflex的复数形式 )
 circumflexing	10	'sɜːkəmfleks	a. 弯曲的；有声调符号的	n. 抑扬符号；长音符号	vt. 标有抑扬音符；弯曲
 circumflexion	10	,sә:kәm'flekʃәn	弯曲, 弯成圆形
 circumfluence	10	sә'kʌmfluәns	n. 围绕, 环流
@@ -7838,16 +7838,16 @@ circumjacent	10	.sә:kәm'dʒeisәnt	a. 周边的, 邻接的, 围绕着的
 circumjovial	10	sɜ:ku:md'ʒəʊvɪəl	a. 绕着木星运转的, 环绕木星的
 circumlittoral	10	.sә:kәm'litәrәl	a. 沿海的
 circumlocution	8	.sә:kәmlә'kju:ʃәn	n. 迂回的说法
-circumlocutions	10	,sɜːkəmlə'kjuːʃ(ə)n	n. 婉转曲折的说法, 累赘的陈述；遁辞
+circumlocutions	8	,sɜːkəmlə'kjuːʃ(ə)n	n. 婉转曲折的说法, 累赘的陈述；遁辞
 circumlocutory	8	.sә:kәm'lɒkjutәri	a. 拐弯抹角的, 迂回的
 circumlunar	10	,sәkәm'lu:nә	a. 环月的, 绕月的
 circummeridian	10	,sә:kәmә'ridiәn	近子午圈的
 circummure	10	sɜ:kʌm'jʊə	v. 为…筑围墙; 墙围
 circumnavigable	10	,sɜːkəm'nævəɡəbl	a. 可环绕航行的
 circumnavigate	8	.sә:kәm'nævigeit	vt. 环绕航行
-circumnavigated	10	ˌsə:kəmˈnæviɡeitid	v. 环航( circumnavigate的过去式和过去分词 )
-circumnavigates	10	ˌsə:kəmˈnæviɡeits	n. 环航( circumnavigate的名词复数 )	v. 环航( circumnavigate的第三人称单数 )
-circumnavigating	10	ˌsə:kəmˈnæviɡeitɪŋ	v. 环航( circumnavigate的现在分词 )
+circumnavigated	8	ˌsə:kəmˈnæviɡeitid	v. 环航( circumnavigate的过去式和过去分词 )
+circumnavigates	8	ˌsə:kəmˈnæviɡeits	n. 环航( circumnavigate的名词复数 )	v. 环航( circumnavigate的第三人称单数 )
+circumnavigating	8	ˌsə:kəmˈnæviɡeitɪŋ	v. 环航( circumnavigate的现在分词 )
 circumnavigation	8		n. 环绕航行
 circumnavigator	10	sә:kәmnævi'geitә	n. 环绕航行者
 circumnuclear	10	,sә:kәm'nju:kliә	a. 围绕核心的
@@ -7862,9 +7862,9 @@ circumrotate	10	,sә:kәm,rәu'teit	v. 旋转, 循环
 circumrotation	10	,s\\\\ :kәmrәj'teiʃәn	n. 旋转, 循环
 circumrotatory	10	-tәtəri	a. 旋转的
 circumscribe	7	'sә:kәmskraib	vt. 在...周围画线, 限制
-circumscribed	8		a. 外接的；受限制的；局限的
-circumscribes	10	ˈsɜ:kəmˌskraɪbz	v. 在…周围划线( circumscribe的第三人称单数 ); 划定…范围; 限制; 限定
-circumscribing	10	ˈsɜ:kəmˌskraɪbɪŋ	v. 在…周围划线( circumscribe的现在分词 ); 划定…范围; 限制; 限定
+circumscribed	7		a. 外接的；受限制的；局限的
+circumscribes	7	ˈsɜ:kəmˌskraɪbz	v. 在…周围划线( circumscribe的第三人称单数 ); 划定…范围; 限制; 限定
+circumscribing	7	ˈsɜ:kəmˌskraɪbɪŋ	v. 在…周围划线( circumscribe的现在分词 ); 划定…范围; 限制; 限定
 circumscription	9	.sә:kәm'skripʃәn	n. 界限, 划界, 定义
 circumsolar	10	.sә:kәm'sәulә	a. 围绕太阳的, 太阳周边的
 circumspect	7	'sә:kәmspekt	a. 细心的, 慎重的
@@ -7883,10 +7883,10 @@ circumvallates	10	,sɜːkəm'væleɪt	vt. 用城墙围住	a. 用城墙围住的
 circumvallating	10	,sɜːkəm'væleɪt	vt. 用城墙围住	a. 用城墙围住的
 circumvallation	10	.sә:kәmvә'leiʃәn	n. 围以城墙
 circumvent	6	.sә:kәm'vent	vt. 绕行, 陷害, 包围, 智取
-circumvented	10	ˌsɜ:kəmˈventid	v. 设法克服或避免（某事物）, 回避( circumvent的过去式和过去分词 ); 绕过, 绕行, 绕道旅行
-circumventing	10	ˌsɜ:kəmˈventɪŋ	v. 设法克服或避免（某事物）, 回避( circumvent的现在分词 ); 绕过, 绕行, 绕道旅行
+circumvented	6	ˌsɜ:kəmˈventid	v. 设法克服或避免（某事物）, 回避( circumvent的过去式和过去分词 ); 绕过, 绕行, 绕道旅行
+circumventing	6	ˌsɜ:kəmˈventɪŋ	v. 设法克服或避免（某事物）, 回避( circumvent的现在分词 ); 绕过, 绕行, 绕道旅行
 circumvention	9	.sә:kәm'venʃәn	n. 陷害, 包围	[法] 陷害, 计谋
-circumvents	10	ˌsɜ:kəmˈvents	n. 设法克服或避免（某事物）, 回避( circumvent的名词复数 ); 绕过, 绕行, 绕道旅行	v. 设法克服或避免（某事物）, 回避( circumvent的第三人称单数 ); 绕过, 绕行, 绕道旅行
+circumvents	6	ˌsɜ:kəmˈvents	n. 设法克服或避免（某事物）, 回避( circumvent的名词复数 ); 绕过, 绕行, 绕道旅行	v. 设法克服或避免（某事物）, 回避( circumvent的第三人称单数 ); 绕过, 绕行, 绕道旅行
 circumvolant	10	sɜ:kəm'vəʊlənt	a. 环绕飞行的
 circumvolute	10	sә:'kʌmvәlju:t	v. 缠绕, 曲折
 circumvolution	10	.sә:kәmvә'lu:ʃәn	n. 旋转, 盘绕
@@ -7897,7 +7897,7 @@ circumvolving	10	ˌsə:kəmˈvɔlvɪŋ	v. 旋转( circumvolve的现在分词 )
 circumzenithal	10	,sә:kәm'zeniθәl	近天顶的
 circus	4	'sә:kәs	n. 马戏团, 马戏, 竞技场
 circus tent	4		圆形马戏帐篷
-circuses	10	ˈsə:kəsiz	n. 马戏( circus的名词复数 ); 环形广场; （用于某些地名）圆形广场; 马戏表演（常在大帐篷里进行）
+circuses	4	ˈsə:kəsiz	n. 马戏( circus的名词复数 ); 环形广场; （用于某些地名）圆形广场; 马戏表演（常在大帐篷里进行）
 circusiana	10	,s\\\\:kәsi'ɑ:nә	[复]n.马戏大全(指有关马戏或马戏团生活的一应材料或物品)
 cire	10	sә'rei	蜡光丝, 蜡光草
 cirencester	6		n. (Cirencester)人名；(英)赛伦塞斯特
@@ -7935,25 +7935,25 @@ cispadane	10	'sispәdein	a. 在波河这边(即南侧)的(从罗马观点而言)
 cisplatin	9	sɪs'pleɪtn	[医]顺-二氯二氨络铂, 顺铂, 顺氯氨铂, 氯氨铂
 cispontine	10	si'spɔntain	a. 在桥这边的
 cissie	7		茜茜（ 人名）
-cissies	10	'sɪsɪ	a. 有娘娘腔的, 柔弱胆小的	n. 脂粉气质的男人	n. (Cissy)人名；(英)锡西, 茜茜(女子教名Cecil、Cecilia、Cicely、Cecily、Sisley的昵称
+cissies	9	'sɪsɪ	a. 有娘娘腔的, 柔弱胆小的	n. 脂粉气质的男人	n. (Cissy)人名；(英)锡西, 茜茜(女子教名Cecil、Cecilia、Cicely、Cecily、Sisley的昵称
 cissoid	10	'sisɔid	凹边的,蔓叶线的
 cissus	10	'sisəs	粉藤
 cissy	9	'sisi	a. 有女人腔的, 懦弱的
 cist	10	sist	n. 石棺, 墓窖, 圣器箱
 cistercian	7	sis'tә:ʃjәn	n. [宗]西多会的修士[修女]
 cistern	5	'sistәn	n. 贮水器, 水塘, 水箱	[化] 槽车
-cisterns	10	'sɪstənz	n. 蓄水池, 储水箱( cistern的复数形式 ); 地下储水池
+cisterns	5	'sɪstənz	n. 蓄水池, 储水箱( cistern的复数形式 ); 地下储水池
 cistron	10	'sistrɔn	n. 顺反子, 作用子	[化] 顺反子
 cistus	10	'sistәs	n. 岩蔷薇	[医] 岩茨属, 岩蔷薇属
 cit	8	sit	加利福尼亚工学院
 citable	10	'saitәbl	a. 可引用的
 citadel	6	'sitәdәl	n. 城堡, 避难处
-citadels	10	ˈsɪtədəlz	n. 城堡, 堡垒( citadel的复数形式 )
+citadels	6	ˈsɪtədəlz	n. 城堡, 堡垒( citadel的复数形式 )
 citalopram	10	saɪtə'ləʊpræm	西酞普兰
 citation	5	sai'teiʃәn	n. 引用, 引证, 引用文	[建] 引证, 指引
-citations	10	saɪ'teɪʃnz	n. 引用( citation的复数形式 ); 引证; 引文; 表扬
+citations	5	saɪ'teɪʃnz	n. 引用( citation的复数形式 ); 引证; 引文; 表扬
 cite	2	sait	vt. 引用, 引证, 表彰	[建] 引证, 指引
-cited	8		v. 引用（cite的过去分词）
+cited	2		v. 引用（cite的过去分词）	vt. 引用, 引证, 表彰	[建] 引证, 指引
 cithara	10	'siθәrә	n. 西塔拉琴
 cither	10	'siθә	n. 齐特拉琴(古希腊一种类似竖琴的古乐器)
 cithern	10	'siθәn	n. 西特琴
@@ -7961,7 +7961,7 @@ citibank	8		[经] 花旗银行
 citic	10	,siaɪtiaɪ'si	中国国际信托投资公司
 citicorp	9	'sitikɔ:p	n. 花旗公司
 citied	10	'sitid	a. 都市的, 似都市的, 有都市的
-cities	8		n. 城市（city的复数）
+cities	1		n. 城市（city的复数）	n. 城市, 市	[法] 都市, 城市, 市
 citified	9	'sitifaid	a. 都市的, 有都市派头的
 citifies	10	ˈsitifaiz	v. 使都市化( citify的第三人称单数 )
 citify	10	'sitifai	vt. 使都市化
@@ -8015,7 +8015,7 @@ city of god	1		n. 《上帝之城》（电影名）
 city of light	1		n. 巴黎（法国首都）
 city of london	1		伦敦金融城；伦敦市
 city planner	4		规划师；城市规划者
-city planning	2		城市规划
+city planning	1		城市规划
 city room	1		本市新闻编辑人员; 本市新闻编辑室
 city university	1		n. 城市大学
 city view	1		城市景观
@@ -8039,7 +8039,7 @@ civic spirit	3		公民精神
 civic virtue	3		公德心
 civic-minded	10	'sivik'maindid	a. 有公德心的, 热心公益的
 civicism	10	'sivisizəm	n. 市政, 市民政治
-civics	7	'siviks	n. 公民学	[法] 公民学, 公民
+civics	3	'siviks	n. 公民学	[法] 公民学, 公民
 civie	10	'sivi	n. 平民, 便装, 便服
 civies	10	'siviz	n. (=civvies)便服
 civil	2	'sivәl	a. 市民的, 公民的, 有礼貌的	[法] 公民的, 国民的, 民用的
@@ -8048,7 +8048,7 @@ civil defence	2	ˈsivl diˈfens	n. （主指防空的）民间防卫（组织）
 civil defense	2	ˈsivl diˈfens	n. （尤指防核毁灭的）民防系统
 civil engineer	2		土木工程师
 civil leader	2		公民领袖
-civil liberties	10		[法]公民自由权; 民权
+civil liberties	3		[法]公民自由权; 民权
 civil partnership	3	ˈsivl ˈpɑ:tnəʃip	民事伴侣关系
 civil rights	2	ˈsivl raits	民事权利, 公民权利
 civil servant	2	ˈsivl ˈsə:vənt	n. 文职人员; 公务员; 公仆; 联合国等机构的行政人员
@@ -8060,27 +8060,27 @@ civilian	3	si'viljәn	n. 平民, 民法专家	a. 平民的, 百姓的, 民用的
 civilianise	10	si'viljənaiz	vt. [主英国英语] = civilianize
 civilianization	9	sɪ,vɪljənɪ'zeʃən	n. 平民化
 civilianize	10	si'viljәnaiz	vt. 使转为平民, 使转为民用
-civilians	10	siˈviljənz	n. 平民, 百姓( civilian的复数形式 ); 老百姓
+civilians	3	siˈviljənz	n. 平民, 百姓( civilian的复数形式 ); 老百姓
 civilisation	5	,sivilai'zeiʃən;-li'z-	n. 文明, 文明世界, 文化, 开化, 教化
-civilisations	10	,sɪvɪlaɪ'zeɪʃən	n. （英）文明（等于civilization）
+civilisations	5	,sɪvɪlaɪ'zeɪʃən	n. （英）文明（等于civilization）
 civilise	8	'sivilaiz	vt. 开化, 使文明, (非正式)教化, 使文雅, 教育, 教导	vi. 变成文明社会
 civilised	5	'sivilaizd	a. 文明的
-civilising	9		文明的
-civilities	10	sɪˈvɪlɪti:z	n. 礼貌( civility的名词复数 ); 客气; 礼仪; 客套
+civilising	8		文明的
+civilities	6	sɪˈvɪlɪti:z	n. 礼貌( civility的名词复数 ); 客气; 礼仪; 客套
 civility	6	si'viliti	n. 礼貌, 礼仪
 civilizable	10	sɪvɪ'laɪzəbl	a. 可教化的
 civilization	3	si.vilai'zeiʃәn	n. 文明, 教化	[法] 文明, 文化, 文明国家的总称
 civilizational	8		a. civilization的变形
-civilizations	10	sɪvɪlaɪ'zeɪʃnz	n. 文明( civilization的复数形式 ); 文明社会; （特定时期和地区的）社会文明; 人类文明的生活
+civilizations	3	sɪvɪlaɪ'zeɪʃnz	n. 文明( civilization的复数形式 ); 文明社会; （特定时期和地区的）社会文明; 人类文明的生活
 civilize	8	'sivilaiz	vt. 使开化, 使文明	vi. 变文明
 civilized	5	'sivilaizd	a. 文明的, 有礼的
-civilizes	10	ˈsivilaiziz	v. 使文明, 使开化( civilize的第三人称单数 )
+civilizes	8	ˈsivilaiziz	v. 使文明, 使开化( civilize的第三人称单数 )
 civilizing	8	ˈsivilaizɪŋ	v. 使文明, 使开化( civilize的现在分词 )
 civillian	10	siˊviljәn	平民,文官,民法学者,平民的
 civilly	8	'sivili	adv. 谦恭地, 根据民法	[法] 民事上, 法律上, 谦恭地
 civism	10	'sivizm	n. 公民模范品行, 公德
 civita	8		[地名] [意大利] 奇维塔
-civvies	10	'siviz	n. 便服, 平民
+civvies	8	'siviz	n. 便服, 平民
 civvy	8	'sivi	n. 平民, 百姓
 ]=])
 B("cj", [=[
@@ -8097,12 +8097,12 @@ clabbering	10	ˈklæbərɪŋ	v. （使）凝结, 变酸( clabber的现在分词 
 clabbers	10	ˈklæbəz	v. （使）凝结, 变酸( clabber的第三人称单数 )
 clachan	10	'klɑ:khәn	n. <苏格兰或爱尔兰>小村庄
 clack	7	klæk	v. 噼啪响	n. 噼啪响
-clacked	10	klækt	v. 噼啪响( clack的过去式和过去分词 )
-clacking	8	klækɪŋ	v. 噼啪响( clack的现在分词 )
-clacks	10	klæks	n. 噼啪声( clack的名词复数 )	v. 噼啪响( clack的第三人称单数 )
+clacked	7	klækt	v. 噼啪响( clack的过去式和过去分词 )	v. 噼啪响	n. 噼啪响
+clacking	7	klækɪŋ	v. 噼啪响( clack的现在分词 )	v. 噼啪响	n. 噼啪响
+clacks	7	klæks	n. 噼啪声( clack的名词复数 )	v. 噼啪响( clack的第三人称单数 )
 clacton	7		克拉克顿（地名）
 clad	5	klæd	vt. 在金属外包上另一种金属	a. 包层金属的	clothe的过去式和过去分词
-cladding	8	'klædiŋ	n. 包层	[计] 包层, 敷箔, 覆盖
+cladding	5	'klædiŋ	n. 包层	[计] 包层, 敷箔, 覆盖
 clade	9	kleid	n. [生]进化枝,分化枝
 cladiomycin	10	klædiә'maisin	萌霉素
 cladistics	10	klæ'distiks	n. 遗传分类学
@@ -8122,10 +8122,10 @@ claim jumper	5	kleim ˈdʒʌmpə	强占别人得到的土地
 claim kin with	4		和…攀亲
 claimable	10	'kleimәbl	a. 可要求的	[法] 可要求的, 可认领的
 claimant	5	'kleimәnt	n. 提出要求者, 原告	[经] 索赔人, 债权人
-claimants	10	ˈkleimənts	n. 申请者, 要求者( claimant的复数形式 )
-claimed	7		v. 宣称；声称；断言（claim的过去式）
+claimants	5	ˈkleimənts	n. 申请者, 要求者( claimant的复数形式 )
+claimed	1		v. 宣称；声称；断言（claim的过去式）	n. 要求, 要求权, 断言, 权利	vt. 要求, 认领, 主张	vi. 提出要求, 主张, 断言
 claimee	10	kleim'i:	被索赔人
-claiming	8	kleimɪŋ	v. 要求（应得权利）( claim的现在分词 ); 声称; 需要; 夺走
+claiming	1	kleimɪŋ	v. 要求（应得权利）( claim的现在分词 ); 声称; 需要; 夺走
 claimsman	10	'kleimzmәn	n. 意外险的调查员
 clair	7		abbr. 自治体国际化协会
 clair-obscure	10	'kleәrәb'skjuә	n. (=chiaroscuro)明暗对照法, 明暗对比
@@ -8136,22 +8136,22 @@ clairol	8		n. 伊卡璐（商标名）；克莱若（公司名, 已被宝洁公�
 clairvoyance	8	klєә'vɒiәns	n. 神视, 超人的视力, 洞察力	[医] 千里眼, 神视
 clairvoyant	8	klєә'vɒiәnt	a. 神视的, 有洞察力的	n. 有洞察力的人, 千里眼
 clairvoyante	10	klєәˊvɒiәnt	n. 女千里眼
-clairvoyants	10	klɛəˈvɔiənts	n. 透视者, 千里眼的人( clairvoyant的复数形式 )
+clairvoyants	8	klɛəˈvɔiənts	n. 透视者, 千里眼的人( clairvoyant的复数形式 )
 clam	5	klæm	n. 蛤, 沉默寡言的人	vi. 捞蛤
 clamant	10	'kleimәnt	a. 吵闹的, 喧嚷的, 紧急的
 clamato	10	klæ'mɑ:təʊ	abbr. clam-and-tomato juice 蛤肉番茄汁
 clamatorial	10	,klæmә'tɔ:riәl	a. (鸟)京燕的,叫禽类的
 clambake	9	'klæmbeik	n. 烤蛤野餐会
 clamber	5	'klæmbә	n. 攀登, 爬上	v. 爬上, 攀登
-clambered	10	ˈklæmbəd	v. （吃力地）攀登, 攀爬( clamber的过去式和过去分词 )
-clambering	10	ˈklæmbərɪŋ	v. （吃力地）攀登, 攀爬( clamber的现在分词 )
-clambers	10	ˈklæmbəz	v. （吃力地）攀登, 攀爬( clamber的第三人称单数 )
+clambered	5	ˈklæmbəd	v. （吃力地）攀登, 攀爬( clamber的过去式和过去分词 )
+clambering	5	ˈklæmbərɪŋ	v. （吃力地）攀登, 攀爬( clamber的现在分词 )
+clambers	5	ˈklæmbəz	v. （吃力地）攀登, 攀爬( clamber的第三人称单数 )
 clamlike	10	k'læmlaɪk	adj. 如蚌蛤的，一言不发的
 clamm	10	klæm	v. 捞捕蚶
-clammed	10	klæmd	v. （在沙滩上）挖蛤( clam的过去式和过去分词 )
+clammed	5	klæmd	v. （在沙滩上）挖蛤( clam的过去式和过去分词 )
 clammer	10	k'læmər	n. 蚌蛤捕拾者
 clammily	10	'klæmili	adv. 发粘地, 粘粘糊糊地
-clamming	10	k'læmɪŋ	v. （在沙滩上）挖蛤( clam的现在分词 )
+clamming	5	k'læmɪŋ	v. （在沙滩上）挖蛤( clam的现在分词 )	n. 蛤, 沉默寡言的人	vi. 捞蛤
 clammy	7	'klæmi	a. 湿粘的, 病态的
 clamor	6	'klæmә	n. 喧闹, 叫嚷, 大声的要求	v. 喧嚷, 大声地要求
 clamored	10	ˈklæməd	v. 喧哗, 吵闹( clamor的过去式和过去分词 ); 大声地要求或抗议
@@ -8160,15 +8160,15 @@ clamorous	8	'klæmәrәs	a. 吵闹的
 clamorously	10	'klæmərəslɪ	adv. 吵闹地, 鼓躁地
 clamors	10	ˈklæməz	v. 喧哗, 吵闹( clamor的第三人称单数 ); 大声地要求或抗议
 clamour	6	'klæmә	n. 喧闹	v. 大声地要求
-clamoured	10	ˈklæməd	v. 喧哗, 吵闹( clamour的过去式和过去分词 ); 大声地要求或抗议
-clamouring	10	'klæmərɪŋ	v. 喧哗, 吵闹( clamour的现在分词 ); 大声地要求或抗议
-clamours	10	ˈklæməz	n. 喧哗声, 喧闹( clamour的名词复数 ); 大声的要求或抗议	v. 喧哗, 吵闹( clamour的第三人称单数 ); 大声地要求或抗议
+clamoured	6	ˈklæməd	v. 喧哗, 吵闹( clamour的过去式和过去分词 ); 大声地要求或抗议
+clamouring	6	'klæmərɪŋ	v. 喧哗, 吵闹( clamour的现在分词 ); 大声地要求或抗议
+clamours	6	ˈklæməz	n. 喧哗声, 喧闹( clamour的名词复数 ); 大声的要求或抗议	v. 喧哗, 吵闹( clamour的第三人称单数 ); 大声地要求或抗议
 clamp	5	klæmp	n. 夹钳	vt. 夹紧, 强加
 clampdown	8	'klæmdaun	n. 压制, 取缔
-clampdowns	10	ˈklæmpˌdaʊnz	n. 压制, 取缔, 严禁( clampdown的复数形式 )
-clamped	10	klæmpt	v. 夹紧, 夹住( clamp的过去式和过去分词 ); 紧紧抓住; 紧夹住; 被抓住
+clampdowns	8	ˈklæmpˌdaʊnz	n. 压制, 取缔, 严禁( clampdown的复数形式 )
+clamped	5	klæmpt	v. 夹紧, 夹住( clamp的过去式和过去分词 ); 紧紧抓住; 紧夹住; 被抓住
 clamper	10	'klæmpә	n. 防滑的鞋底钉	[计] 钳位电路; 嵌位电路
-clamping	9	'klæmpiŋ	[计] 钳位
+clamping	5	'klæmpiŋ	[计] 钳位
 clamshell	8	'klæmʃәl	n. 蛤壳, 蛤壳状挖泥器
 clamworm	10	'klæmw\\\\:m	n. (沙蚕科之环节动物)沙蚕
 clan	4	klæn	n. 氏族, 宗族, 集团	[医] 支
@@ -8179,36 +8179,36 @@ clandestineness	10	klæn'destɪnnes	n. 暗中, 私下
 clang	7	klæŋ	n. 当当声, 铿锵声	vi. 发出当当声, 发铿锵声	vt. 使发铿锵声
 clanged	10	klæŋd	v. （使）叮当地响( clang的过去式和过去分词 )
 clanger	9	'klæŋә	n. 大失策, 过失
-clangers	10	ˈklæŋəz	n. <英, 非正>失言, 失礼( clanger的复数形式 )
-clanging	8	klæŋɪŋ	v. （使）叮当地响( clang的现在分词 )
+clangers	9	ˈklæŋəz	n. <英, 非正>失言, 失礼( clanger的复数形式 )
+clanging	7	klæŋɪŋ	v. （使）叮当地响( clang的现在分词 )	n. 当当声, 铿锵声	vi. 发出当当声, 发铿锵声	vt. 使发铿锵声
 clangor	9	'klæŋ^ә	vi. 发铿锵声, 发丁当声	n. 铿锵声, 丁当声
 clangorous	10	'klæŋәrәs	a. 当当响的, 响亮的
 clangour	10	'klæŋ^ә	vi. 发铿锵声, 发丁当声	n. 铿锵声, 丁当声
 clangoured	10	'klæŋɡə, 'klæŋə	n. 丁当声	vi. 丁当地响
 clangouring	10	'klæŋɡə, 'klæŋə	n. 丁当声	vi. 丁当地响
 clangours	10	'klæŋɡə, 'klæŋə	n. 丁当声	vi. 丁当地响
-clangs	10	klæŋz	n. 叮当声( clang的名词复数 )	v. （使）叮当地响( clang的第三人称单数 )
+clangs	7	klæŋz	n. 叮当声( clang的名词复数 )	v. （使）叮当地响( clang的第三人称单数 )
 clank	7	klæŋk	n. 叮当声	vi. 发叮当声, 发铿锵声	vt. 使铿然作响
-clanked	10	klæŋkt	v. （使某物）发出叮当声( clank的过去式和过去分词 )
-clanking	9		n. 发出丁当声
-clanks	10	klæŋks	n. 低沉的金属声, 叮当声( clank的名词复数 )	v. （使某物）发出叮当声( clank的第三人称单数 )
+clanked	7	klæŋkt	v. （使某物）发出叮当声( clank的过去式和过去分词 )
+clanking	7		n. 发出丁当声
+clanks	7	klæŋks	n. 低沉的金属声, 叮当声( clank的名词复数 )	v. （使某物）发出叮当声( clank的第三人称单数 )
 clannish	9	'klæniʃ	a. 氏族的, 宗族的, 团结心很强的
 clannishly	10	k'lænɪʃlɪ	adv. 派系地, 团结地
 clannishness	10	ˊklæniʃnis	a. 氏族心;党派心
-clans	10	k'lænz	n. 宗族( clan的复数形式 ); 氏族; 庞大的家族; 宗派
+clans	4	k'lænz	n. 宗族( clan的复数形式 ); 氏族; 庞大的家族; 宗派
 clanship	10	'klænʃip	n. 氏族归属状况, 氏族的团结, 氏族制度
 clansman	8	'klænzmәn	n. 族人, 同宗
-clansmen	10	'klænzmən	n. 同族的人, 族人, 同宗的人( clansman的名词复数 )
+clansmen	8	'klænzmən	n. 同族的人, 族人, 同宗的人( clansman的名词复数 )
 clanswoman	10	'klænz,wjmәn	n. 同氏族的女人
 clap	4	klæp	n. 拍手, 拍手声, 霹雳声, 花柳病	v. 鼓掌, (使)啪地关上
 clap on	4	klæp ɔn	鼓掌欢迎; 启用（某物）; 匆匆盖上; 猛踩
 clap together	4	klæp təˈɡeðə	匆匆建成, 拼凑成
 clapboard	7	'klæpbɒ:d	n. 护墙板, 护壁板, 桶板	vt. 给...覆盖护墙板
-clapboards	10	ˈklæpbɔ:dz	n. 墙板, 隔板, 桶板( clapboard的名词复数 )
+clapboards	7	ˈklæpbɔ:dz	n. 墙板, 隔板, 桶板( clapboard的名词复数 )
 clapham	6	'klæpәm	克拉彭[英国伦敦西南部一地区]
 clapnet	10	'klæpnet	n. 捕鸟网
 clapometer	10	klæ'pɔmitә(r)	n. 掌声测量计
-clapped	10	klæpt	v. 拍手( clap的过去式和过去分词 ); （常指友好地）轻拍某人的背（或肩）; 急速放置
+clapped	4	klæpt	v. 拍手( clap的过去式和过去分词 ); （常指友好地）轻拍某人的背（或肩）; 急速放置
 clapped-out	10	k'læpt'aʊt	a. 精疲力竭的, <英俚>（物）毁环了的, 破烂的
 clapper	8	'klæpә	n. 拍手者, 铃锤, 钟锤	[电] 铃锤
 clapperboard	10	ˈklæpəbɔ:d	n. （拍摄电影时用以确保声像同步的）拍板, 响板, 场记板
@@ -8217,9 +8217,9 @@ clapperclaw	10	'klæpәklɒ:	vi. 抓殴, 痛骂
 clapperclawed	10	'klæpəklɔː	vi. 痛骂；抓殴
 clapperclawing	10	'klæpəklɔː	vi. 痛骂；抓殴
 clapperclaws	10	'klæpəklɔː	vi. 痛骂；抓殴
-clappers	10	k'læpəz	拍板
-clapping	8		n. 掌声, 拍手声	[医] 拍打法(按摩的一种手法)
-claps	10	klæps	n. 鼓掌( clap的名词复数 ); 淋病; 善意的拍打; 砰然巨响	v. 拍手( clap的第三人称单数 ); （常指友好地）轻拍某人的背（或肩）; 急速放置
+clappers	8	k'læpəz	拍板
+clapping	4		n. 掌声, 拍手声	[医] 拍打法(按摩的一种手法)
+claps	4	klæps	n. 鼓掌( clap的名词复数 ); 淋病; 善意的拍打; 砰然巨响	v. 拍手( clap的第三人称单数 ); （常指友好地）轻拍某人的背（或肩）; 急速放置
 clapstick	10	'klæpstik	n. <美>=clapperboard
 clapton	7		n. 克莱普顿（音乐人）；克拉普顿（人名）
 claptrap	9	'klæptræp	n. 哗众取宠的空话(花招)	a. 哗众取宠的
@@ -8234,29 +8234,29 @@ clarence	6	'klærәns	n. 克拉伦斯马车(一种四轮马车)
 clarendon	7	'klærәndәn	n. 笔画较粗而字体略长的一种铅字	a. 笔画较粗而字体略长的一种铅字的
 claret	6	'klærәt	n. 红葡萄酒, 深紫红色	a. 深紫红色的
 claret-colored	10	klæ'rətk'ɒlərd	adj. 深紫红色的
-clarets	10	ˈklærəts	n. 红葡萄酒( claret的复数形式 ); 深红色
+clarets	6	ˈklærəts	n. 红葡萄酒( claret的复数形式 ); 深红色
 clarice	9	'klæris,klә'ri:s	n. 克拉丽斯(Clara的昵称)(f.)
 claridge	7		n. (Claridge)人名；(英)克拉里奇
 clarificant	10	'klærifikәnt	澄清剂, 净化剂
 clarification	5	.klærifi'keiʃәn	n. 澄清, 净化	[计] 澄清报告; 澄清
-clarifications	10	,klærɪfɪ'keɪʃ(ə)n	n. 澄清, 说明；净化
+clarifications	5	,klærɪfɪ'keɪʃ(ə)n	n. 澄清, 说明；净化
 clarificatory	10	'klærifi,keitәri	a. (有助于)澄清(或阐明)的,目的在于澄清(或阐明)的
-clarified	9	ˈklærifaid	v. 使清楚, 澄清( clarify的过去式和过去分词 ); （尤指通过加热使黄油）纯净; 说明; 使（头脑、神智等）清醒
+clarified	4	ˈklærifaid	v. 使清楚, 澄清( clarify的过去式和过去分词 ); （尤指通过加热使黄油）纯净; 说明; 使（头脑、神智等）清醒
 clarifier	9	'klærifaiә	n. 澄清剂, 净化剂	[化] 澄清器; 沉降器; 澄清剂
-clarifies	10	ˈklærifaiz	v. 使清楚, 澄清( clarify的第三人称单数 ); （尤指通过加热使黄油）纯净; 说明; 使（头脑、神智等）清醒
+clarifies	4	ˈklærifaiz	v. 使清楚, 澄清( clarify的第三人称单数 ); （尤指通过加热使黄油）纯净; 说明; 使（头脑、神智等）清醒
 clarify	4	'klærifai	vi. 澄清, 阐明	vt. 使明晰
-clarifying	8		[医] 澄清的
+clarifying	4		[医] 澄清的
 clarin	10	k'lærɪn	肝素钾
 clarinet	6	klæri'net	n. 竖笛, 单簧管, 黑管
 clarinetist	8	,klæri'netist	n. 吹木箫者
-clarinets	10	ˌklærəˈnets	n. 单簧管, 竖笛( clarinet的复数形式 )
+clarinets	6	ˌklærəˈnets	n. 单簧管, 竖笛( clarinet的复数形式 )
 clarinettist	9	ˌklærəˈnetɪst	n. 单簧管或竖笛吹奏者。
 clarino	10	klæ'ri:nәj	n. [乐]尖音,小号,号角声
 clarion	7	'klæriәn	n. 尖音号角	a. 清澈响亮的
-clarioned	10	'klærɪən	n. 号角	a. 清澈响亮的	n. (Clarion)人名；(法)克拉里翁
+clarioned	7	'klærɪən	n. 号角	a. 清澈响亮的	n. (Clarion)人名；(法)克拉里翁
 clarionet	10	'klæriә'net	n. [乐]木箫, 竖笛,单簧管
-clarioning	10	'klærɪən	n. 号角	a. 清澈响亮的	n. (Clarion)人名；(法)克拉里翁
-clarions	10	'klærɪən	n. 号角	a. 清澈响亮的	n. (Clarion)人名；(法)克拉里翁
+clarioning	7	'klærɪən	n. 号角	a. 清澈响亮的	n. (Clarion)人名；(法)克拉里翁
+clarions	7	'klærɪən	n. 号角	a. 清澈响亮的	n. (Clarion)人名；(法)克拉里翁
 clarissa	7	klә'risә	n. 克拉丽莎(f.)
 clarity	4	'klærәti	n. 清楚, 明晰	[化] 透明度; 透明性; 清晰性
 clark	4		n. 克拉克（男子名）
@@ -8272,15 +8272,15 @@ clash	3	klæʃ	n. 冲突, 撞击声, 抵触	vi. 冲突, 抵触	vt. 使发出撞�
 clash into	3		v. 勐撞
 clash with	3		v. 不调和
 clasher	10	k'læʃər	n. 撞击装置
-clashes	10	klæʃiz	n. 冲突( clash的名词复数 ); 不协调; （两群人之间的）打斗
-clashing	7	klæʃɪŋ	相反; 碰损险
+clashes	3	klæʃiz	n. 冲突( clash的名词复数 ); 不协调; （两群人之间的）打斗
+clashing	3	klæʃɪŋ	相反; 碰损险
 clasp	5	klɑ:sp	n. 扣子, 钩, 紧握	v. 扣紧, 紧握
 clasp knife	5		折刀
-clasped	8	klɑ:spt	v. 抱紧( clasp的过去式和过去分词 ); 紧紧拥抱; 握紧; 攥紧
+clasped	5	klɑ:spt	v. 抱紧( clasp的过去式和过去分词 ); 紧紧拥抱; 握紧; 攥紧
 clasper	8	'klɑ:spә	n. 扣子, 抱茎卷须, 鳍脚	[医] 抱握器, 交接突起, 鳍脚
 claspered	10	'klæspə	n. 抱握器；卷须
-clasping	10	klɑ:spɪŋ	v. 抱紧( clasp的现在分词 ); 紧紧拥抱; 握紧; 攥紧
-clasps	10	klɑ:sps	n. 钩( clasp的名词复数 ); 紧握	v. 抱紧( clasp的第三人称单数 ); 紧紧拥抱; 握紧; 攥紧
+clasping	5	klɑ:spɪŋ	v. 抱紧( clasp的现在分词 ); 紧紧拥抱; 握紧; 攥紧
+clasps	5	klɑ:sps	n. 钩( clasp的名词复数 ); 紧握	v. 抱紧( clasp的第三人称单数 ); 紧紧拥抱; 握紧; 攥紧
 class	1	klɑ:s	n. 班级, 阶级, 种类, 课	vt. 分类	[计] 类别; 类; 种类; 类程
 class act	1	klɑ:s ækt	（主北美）出类拔萃的人, 气质超群的人, 出色的事物
 class card	1		听课证
@@ -8318,19 +8318,19 @@ classicalness	10	'klæsəkəlnɪs	n. ＝ classicality
 classicise	10	'klæsisaiz	v. <主英>=classicize
 classicism	8	'klæsisizm	n. 古典主义, 古典风格, 古典崇拜, 古典知识, 古典成语
 classicist	8	'klæsist	n. 古典学者, 古典主义者
-classicists	10	ˈklæsisists	n. 古典学者, 古典主义者( classicist的复数形式 )
+classicists	8	ˈklæsisists	n. 古典学者, 古典主义者( classicist的复数形式 )
 classicize	10	'klæsisaiz	vt. 使成为古典, 模仿古典
 classicizing	9		v. 做成古典式, 模仿古典( classicize的现在分词 )
-classier	10	ˈklɑ:siə	a. 时髦的, 优等的( classy的比较级 )
+classier	6	ˈklɑ:siə	a. 时髦的, 优等的( classy的比较级 )
 classifiable	9	'klæsifaiәbl	a. 可分类的
 classification	3	.klæsifi'keiʃәn	n. 分类, 分级	[化] 分级; 分粒; 分类
 classification system	3	ˌklæsifiˈkeiʃən ˈsistəm	分类系统，分类制度
-classifications	10	klæsɪfɪ'keɪʃnz	n. 分类( classification的复数形式 ); 分级; 类别; （动植物等的）分类学
+classifications	3	klæsɪfɪ'keɪʃnz	n. 分类( classification的复数形式 ); 分级; 类别; （动植物等的）分类学
 classificatory	8	'klæsifikәtәri	a. 分类上的, 类别的
-classified	5	'klæsifaid	a. 分类的, 被归入某类的, 被指定为机密的	[建] 分了类的, 分了级的
-classifieds	8		n. 分类广告
+classified	4	'klæsifaid	a. 分类的, 被归入某类的, 被指定为机密的	[建] 分了类的, 分了级的
+classifieds	4		n. 分类广告
 classifier	9	'klæsifaiә	n. 分类者, 分粒器, 分级机, 汉语中的量词	[计] 分类符, 分类器
-classifies	10	ˈklæsifaiz	v. 分类( classify的第三人称单数 ); 归类; 划分; 区分
+classifies	4	ˈklæsifaiz	v. 分类( classify的第三人称单数 ); 归类; 划分; 区分
 classify	4	'klæsifai	vt. 分类, 归类, 分等	[建] 分类, 分级, 分粒
 classique	10	klɑ:'si:k	n. 粗平布
 classis	10	/'klæsis/	n. 长老监督会
@@ -8340,10 +8340,10 @@ classless	7	'klɑ:slis	a. 无阶级的
 classlessness	9		无阶级性
 classman	10	k'lɑ:smæn	n. …年级学生（用于复合词）
 classmate	4	'klɑ:smeit	n. 同班同学
-classmates	8	k'lɑ:smeɪts	n. （同班）同学( classmate的名词复数 ); 砚兄砚弟
+classmates	4	k'lɑ:smeɪts	n. （同班）同学( classmate的名词复数 ); 砚兄砚弟
 classmen	10	'klɑːsmən	n. 优等升级生；…年级学生
 classroom	2	'klɑ:sru:m	n. 教室
-classrooms	10	k'læsru:mz	n. 教室, 课堂( classroom的复数形式 )
+classrooms	2	k'læsru:mz	n. 教室, 课堂( classroom的复数形式 )
 classwork	8	'klɑ:s,w\\\\:k	n. 在教室做的功课, 老师与学生一起在教室做的功课
 classy	6	'klɑ:si	a. 上等的, 优等的, 漂亮的
 clastation	10	klæs'teiʃәn	风化
@@ -8353,9 +8353,9 @@ clastotype	10	'klæstәutaip	分离模式［标本］
 clathrate	9	'klæθreit	[化] 包合物
 clatter	6	'klætә	n. 咔嗒声, 哗啦声, 嘈杂的谈笑声	vi. 发出哗啦声, 喧闹的谈笑	vt. 使咔嗒咔嗒地响
 clatterer	10	'klætәrә	n. 饶舌家, 长舌者
-clattering	8		vt.& vi. 发出咔哒声（clatter的现在分词形式）
+clattering	6		vt.& vi. 发出咔哒声（clatter的现在分词形式）
 clatteringly	10	'klætәriŋli	adv. 咔嗒咔嗒地, 咭咭呱呱地
-clatters	10	ˈklætəz	n. 盘碟刀叉等相撞击时的声音( clatter的名词复数 )
+clatters	6	ˈklætəz	n. 盘碟刀叉等相撞击时的声音( clatter的名词复数 )
 claud	9	klɔ:d	n. 克劳德（男子名）
 claude	6	klɔ:d	n. 克劳德（男子名）
 claudel	7		n. (Claudel)人名；(法)克洛代尔；(英、西)克劳德尔
@@ -8388,7 +8388,7 @@ clavers	10	'kleɪvə	n. 闲话；闲谈	n. (Claver)人名；(英)克拉弗；(�
 claves	10	k'leɪvz	（音乐术语）音棒
 clavicembalo	10	,klævi'tʃembәlәj	n. 大键琴
 clavichord	9	'klævikɔ:d	n. 击弦古钢琴
-clavichords	10	k'lævɪkɔ:dz	n. 击弦古钢琴( clavichord的复数形式 )
+clavichords	9	k'lævɪkɔ:dz	n. 击弦古钢琴( clavichord的复数形式 )
 clavicle	8	'klævikl	n. 锁骨	[医] 锁骨
 clavicorn	10	'klævikɔ:n	a. 有棒状触角的,锤角组的
 clavicular	10	klә'vikjulә	a. 锁骨的	[医] 锁骨的
@@ -8410,13 +8410,13 @@ claw-back	10	k'lɔ:b'æk	n. 加税补偿, 缺点
 claw-hammer	10	k'lɔ:h'æmər	n. 拔钉锤，羊角锤
 clawandball	10	'klɔ:әn'bɔ:l	a. 有抓球爪式脚的,有抓球爪式脚的家具的(亦作ball-and-claw)
 clawback	9		已支付给民众钱款的收回；回收款
-clawed	8		a. 有爪/螯的
+clawed	4		a. 有爪/螯的
 clawfoot	9		[医] 爪形足, 弓形足
 clawhammer	10	'klɔ:,hæmә(r)	a. 抓奏的(指弹奏班卓琴的一种手法)
-clawing	8		vt.& vi. 用爪抓（claw的现在分词形式）
+clawing	4		vt.& vi. 用爪抓（claw的现在分词形式）
 clawless	10	k'lɔ:les	（花）无（瓣）爪的
 clawlike	10	k'lɔ:laɪk	爪状的
-claws	10	klɔ:z	n. 爪( claw的名词复数 ); （有壳水生动物的）螯; 爪形夹具; （机械的）爪
+claws	4	klɔ:z	n. 爪( claw的名词复数 ); （有壳水生动物的）螯; 爪形夹具; （机械的）爪
 claxon	10	'klæksn	n. 电喇叭商标名,电喇叭,高音喇叭；高音气笛
 claxton	9		n. (Claxton)人名；(英)克拉克斯顿
 clay	3	klei	n. 泥土, 肉体, 黏土	[化] 粘土
@@ -8455,14 +8455,14 @@ clean-handed	10	k'li:nh'ændɪd	a. 手脚干净的; 清正廉明的, 两袖清�
 clean-living	10	'kli:n'liviŋ	a. 生活严谨的, 不淫猥的
 clean-out	10	k'li:n'aʊt	n. 清除，扫荡
 clean-up	7		[计] 提纯, 净化, 调整	[经] 清洁, 赚钱, 获利
-cleaned	8	kli:nd	v. （使）清洁( clean的过去式和过去分词 ); 变干净; 除去…的灰尘; 使…干净
-cleaner	4	'kli:nә	n. 清洁工人, 清洁剂, 干洗商	[化] 滤清器; 除垢器; 洗净剂; 清洁剂
-cleaners	10	'kli:nәs	n. 干洗店
+cleaned	2	kli:nd	v. （使）清洁( clean的过去式和过去分词 ); 变干净; 除去…的灰尘; 使…干净
+cleaner	2	'kli:nә	n. 清洁工人, 清洁剂, 干洗商	[化] 滤清器; 除垢器; 洗净剂; 清洁剂
+cleaners	2	'kli:nәs	n. 干洗店
 cleanhanded	10	'kli:n'hændid	a. 清白的
-cleaning	4	'kli:niŋ	n. 清洁, 扫除, 家畜的胞衣, 扫除出来的垃圾, 大败, 输得精光, 除伐, 巨额利润	[计] 清洗, 清除
-cleaning lady	4	ˈkli:nɪŋ ˈleidi	清洁女工
-cleaning up	4	ˈkli:nɪŋ ʌp	清理
-cleaning woman	4	ˈkli:nɪŋ ˈwumən	n. 清洁房间的女仆
+cleaning	2	'kli:niŋ	n. 清洁, 扫除, 家畜的胞衣, 扫除出来的垃圾, 大败, 输得精光, 除伐, 巨额利润	[计] 清洗, 清除
+cleaning lady	2	ˈkli:nɪŋ ˈleidi	清洁女工
+cleaning up	2	ˈkli:nɪŋ ʌp	清理
+cleaning woman	2	ˈkli:nɪŋ ˈwumən	n. 清洁房间的女仆
 cleanlier	10	ˊkliːnliә	清洁地,有洁癖的,清清处处地,cleanlyd的比较级
 cleanliest	10	ˊkliːnliist	清洁地,有洁癖的,清清处处地,cleanlyd的最高级
 cleanlily	10	'klenlili	adv. 清爽, 干净
@@ -8473,10 +8473,10 @@ cleanout	9		n. 清除, 清洗	[化] 清除; 清焦(如裂化炉,分馏塔盘)
 cleanroom	10	'klinru:m	洁净车间
 cleansable	10	'klenzəbl	a. 可清洗的, 可净化的, 可纯净的
 cleanse	5	klenz	vt. 使清洁, 净化, 使纯净	[建] 纯化, 净化, 精炼
-cleansed	10	klenzd	v. 弄干净, 清洗( cleanse的过去式和过去分词 )
+cleansed	5	klenzd	v. 弄干净, 清洗( cleanse的过去式和过去分词 )
 cleanser	7	'klenzә	n. 使清洁的东西, 清洁剂, 清洁工	[建] 泸清器, 清洁器, 刮净器
-cleansers	10	ˈklenzəz	n. 洁面乳( cleanser的复数形式 ); 去污粉, 清洁剂	v. 洁面乳( cleanser的过去式 ); 去污粉, 清洁剂
-cleanses	10	klenziz	v. 弄干净, 清洗( cleanse的第三人称单数 )
+cleansers	7	ˈklenzəz	n. 洁面乳( cleanser的复数形式 ); 去污粉, 清洁剂	v. 洁面乳( cleanser的过去式 ); 去污粉, 清洁剂
+cleanses	5	klenziz	v. 弄干净, 清洗( cleanse的第三人称单数 )
 cleanshaven	10	kli:n'ʃeɪvn	刮光胡须的
 cleansing	5	'klenziŋ	[医] 洗净, 清洗法
 cleanup	4	'kli:nʌp	n. 清除, 暴利	[经] 清扫工作, 扫除
@@ -8502,20 +8502,20 @@ clear-out	10	ˈkli:əaut	n. 清理, 清除（不要的物品）
 clear-up	7	'kliəʌp	n. 整理; 破案; 治愈	a. （案件）已经了结的; （罪犯）已捉拿的
 clearage	10	'kliәridʒ	n. 清除, 出清, 清理
 clearance	4	'kliәrәns	n. 清除, 间隙	[化] 间隙; 空隙
-clearances	10	k'lɪərənsɪz	n. 清除( clearance的复数形式 ); 许可; （录用或准许接触机密以前的）审查许可; 净空
+clearances	4	k'lɪərənsɪz	n. 清除( clearance的复数形式 ); 许可; （录用或准许接触机密以前的）审查许可; 净空
 clearcole	10	'kliәkәul	n. 细白垩胶, 白铝胶	vt. 为...上细白垩胶, 为上...的铝胶
 clearcut	9	k'lɪəkʌt	小葱拌豆腐, 一清二白；小葱拌豆腐, 一清二白
 cleardevice	10	ˊkliәdivais	清除设备
-cleared	8		v. 使干净；清除（clear的过去分词）
+cleared	1		v. 使干净；清除（clear的过去分词）	a. 清楚的, 明确的, 澄清的	adv. 清晰地	vt. 澄清, 清除障碍
 cleared-out	10	k'lɪəd'aʊt	净出
 clearheaded	10	k'lɪəhedɪd	a. 头脑清楚的; 惺惺; 头脑清醒; 惺
-clearing	4	'kliәriŋ	n. 清扫, 空地, 票据清算	[经] 票据交换, 结算, 结帐
-clearing bank	4	ˈklɪərɪŋ bæŋk	n. 清算银行
-clearing hospital	4		战地医院,前方医院
+clearing	1	'kliәriŋ	n. 清扫, 空地, 票据清算	[经] 票据交换, 结算, 结帐
+clearing bank	1	ˈklɪərɪŋ bæŋk	n. 清算银行
+clearing hospital	1		战地医院,前方医院
 clearinghouse	7	'kliәriŋhaus	n. 票据交换所
 clearly	1	'kliәli	adv. 清楚地
 clearness	9	'kliәnis	n. 晴朗, 明白
-clears	10	kliəz	v. 变明朗( clear的第三人称单数 ); 明白; 离去; （通过票据交换所）交换票据
+clears	1	kliəz	v. 变明朗( clear的第三人称单数 ); 明白; 离去; （通过票据交换所）交换票据
 clearsighted	10	ˊkliәsaitid	a. 眼力好的,聪明的
 clearstarch	10	'kliәstɑ:tʃ	v. 给(衣服等)上浆
 clearstarched	10	'klɪəstɑːtʃ	vt.,vi. 【纺织】用无色淀粉浆水上浆	n. 无色淀粉浆(水)
@@ -8528,25 +8528,25 @@ clearweed	10	klɪə'wi:d	n. 美豆（产于北美洲东部）
 clearwing	10	'kliәwiŋ	n. 透明翅膀的蛾
 cleary	9		n. (Cleary)人名；(英)克利里
 cleat	6	kli:t	n. 楔子, 栓, 系缆墩	vt. 装上栓, 把索系在栓上
-cleating	10	kliːt	n. 楔子；系缆墩；栓	vt. 把…栓住；加栓于
-cleats	10	kli:ts	n. 夹板( cleat的名词复数 )
+cleating	6	kliːt	n. 楔子；系缆墩；栓	vt. 把…栓住；加栓于
+cleats	6	kli:ts	n. 夹板( cleat的名词复数 )
 cleavability	10	,kli:vә'bilәti	n. 可解理性, 耐火砖的可劈性
 cleavable	10	'kli:vәbl	a. 可分裂的
 cleavage	5	'kli:vidʒ	n. 劈开, 裂片, 分裂	[化] 解理
-cleavages	10	ˈkli:vɪdʒz	n. 裂缝( cleavage的复数形式 ); 裂痕; （妇女的）乳沟; （个人或集团之间的）差异
+cleavages	5	ˈkli:vɪdʒz	n. 裂缝( cleavage的复数形式 ); 裂痕; （妇女的）乳沟; （个人或集团之间的）差异
 cleave	7	kli:v	vt. 劈开, 分开	vi. 劈开, 分开, 粘着, 依恋
 cleavelandite	10	kli:vlæn'daɪt	叶钠长石
 cleaver	7	'kli:vә	n. 切肉刀, 切割者, 劈脊	[医] 劈刀
-cleavers	10	kli:vәz	n. 猪殃殃	[医] 猪殃殃
-cleaves	10	kli:vz	v. 劈开, 剁开, 割开( cleave的第三人称单数 )
+cleavers	7	kli:vәz	n. 猪殃殃	[医] 猪殃殃
+cleaves	7	kli:vz	v. 劈开, 剁开, 割开( cleave的第三人称单数 )
 clee	9		n. (Clee)人名；(英)克利
 cleek	10	kli:k	n. 铁钩, 铁头的高尔夫球棒
 cleese	8		n. (Cleese)人名；(英)克利斯
 cleethorpes	8		克利索普斯
 clef	8	klef	n. 谱号
-clefs	10	klefs	n. 音部记号( clef的复数形式 )
+clefs	8	klefs	n. 音部记号( clef的复数形式 )	n. 谱号
 cleft	7	kleft	n. 裂缝, 裂口	a. 劈开的	cleave的过去式和过去分词
-clefts	10	k'lefts	n. 裂缝( cleft的复数形式 ); 裂口; cleave的过去式和过去分词; 进退维谷
+clefts	7	k'lefts	n. 裂缝( cleft的复数形式 ); 裂口; cleave的过去式和过去分词; 进退维谷
 cleg	10	kleg	n. 虻
 clegg	7		克莱格
 cleidoic	10	klai'dәjik	a. 与环境隔离的
@@ -8572,12 +8572,12 @@ clement	5	'klemәnt	a. 仁慈的, 宽厚的, 温和的
 clemente	9		n. (Clemente)人名；(西、意、葡、罗、瑞典)克莱门特
 clementina	9	,klemәn'ti:nә	n. 克莱门蒂娜（女子名）
 clementine	9	'klemәntain	n. 克莱门氏小柑橘(为柑橘与酸柑杂交的品种)
-clements	7		n. 克莱门茨（美国生态学家）
+clements	5		n. 克莱门茨（美国生态学家）
 clench	5	klentʃ	n. 牢牢抓住, 钉紧, 敲弯钉尖	vt. 紧握, 牢牢地抓住, 确定, 敲弯	vi. 握紧, 钉牢
-clenched	6	klentʃd	v. 紧握, 抓紧, 咬紧( clench的过去式和过去分词 )
+clenched	5	klentʃd	v. 紧握, 抓紧, 咬紧( clench的过去式和过去分词 )
 clencher	10	'klentʃә	n. 敲弯钉头的用具, 紧钳
-clenches	10	klentʃiz	v. 紧握, 抓紧, 咬紧( clench的第三人称单数 )
-clenching	10	klentʃɪŋ	v. 紧握, 抓紧, 咬紧( clench的现在分词 )
+clenches	5	klentʃiz	v. 紧握, 抓紧, 咬紧( clench的第三人称单数 )
+clenching	5	klentʃɪŋ	v. 紧握, 抓紧, 咬紧( clench的现在分词 )
 cleo	6	'kli:әj	n. 克利奥(Cleopatra的昵称)(f.)
 cleon	10	'kli:ɔn	n. 克里昂（古雅典将军、政治领袖）
 cleopatra	7	kliә'pɑ:trә	克利奥帕特拉（女子名）
@@ -8601,15 +8601,15 @@ clericalization	10	,klerikәlai'zeiʃәn;-li'z-	n. 教权主义化
 clericalize	10	klerikәˊlaiz	v. 使教权化
 clerically	10	klerikәli	adv. 牧师[书记] 般地
 clericate	10	'klerikeit	n. 牧师(或教士)的职位
-clerics	10	ˈkleriks	n. 牧师, 教士, 神职人员( cleric的复数形式 )
+clerics	5	ˈkleriks	n. 牧师, 教士, 神职人员( cleric的复数形式 )
 clerid	10	'klerid	郭公虫
 clerihew	10	'klerihju:	n. 克莱里休4行打油诗(一种刻画人物特征的幽默讽刺诗,为英国作家所创)
 clerisy	10	'klerisi	n. 知识分子, 知识阶层
 clerk	3	klә:k	n. 办事员, 职员, 文书	vi. 当店员
 clerkess	10	'klɑ:kis,klɑ:'kes	n. <主苏格兰>女职员,女文书,女记帐员
-clerking	10	'klɑ:kiŋ	n. 记账工作
+clerking	3	'klɑ:kiŋ	n. 记账工作
 clerkly	9	'klә:kli	a. 办事员的, 办事员似的
-clerks	10	klɑ:ks	n. <美>店员( clerk的名词复数 ); <英>办事员; （议会、法院等的）书记员; 簿记员
+clerks	3	klɑ:ks	n. <美>店员( clerk的名词复数 ); <英>办事员; （议会、法院等的）书记员; 簿记员
 clerkship	8	'klә:kʃip	n. 文书的职位
 clermont	8		克莱蒙特（人名）
 cleromancy	10	klə'rəʊmænsɪ	n. 掷骰子占卜
@@ -8624,7 +8624,7 @@ cleverness	7		n. 机灵；聪明
 clevis	9	'klevis	n. U形钩, 马蹄钩
 clew	10	klu:	n. 线索, 线团	vt. 绕成线球, 提示
 clewed	10	klu:d	v. 绕成线球, 提示( clew的过去式和过去分词 )
-clewing	10	klu:ɪŋ	v. 绕成线球, 提示( clew的现在分词 )
+clewing	10	klu:ɪŋ	v. 绕成线球, 提示( clew的现在分词 )	n. 线索, 线团	vt. 绕成线球, 提示
 clews	10	klu:z	n. （解决问题的）线索, 线团( clew的名词复数 )
 cli	8		abbr. 命令行界面（Command Line Interface for batch scripting）
 clianthus	10	klai'ænpәs	n. 开穗状花朵的矮树
@@ -8636,12 +8636,12 @@ click beetle	5		扣甲
 click off	3		咔嗒地记录	迅速准确地列举
 click stop	3	klik stɔp	锁定光圈
 clickable	10	ˈklɪkəbl	a. 可以点击的；可以打开的
-clicked	10	klikt	v. 使发出咔哒声, 使咔哒（或咔嚓）响( click的过去式和过去分词 ); 突然明白; 配合默契; 在计算机荧光屏上用鼠标器
+clicked	3	klikt	v. 使发出咔哒声, 使咔哒（或咔嚓）响( click的过去式和过去分词 ); 突然明白; 配合默契; 在计算机荧光屏上用鼠标器
 clicker	8	'klikә	n. 鞋匠工头, (英)排字工头
 clicket	10	'klikit	n. 弹簧锁,弹簧锁钥匙
 clickety-clack	10	k'lɪkəti:kl'æk	n. 咔嗒咔嗒的声音
 clicketyclack	10	'klikti'klæk	n. (尤指行驶中火车发出的急促而有节奏的)咔哒咔哒声
-clicking	8		n. 微小静电干扰声
+clicking	3		n. 微小静电干扰声
 clickwork	10	'klikwә:k	闸轮机构
 clicquot	9		n. (Clicquot)人名；(法)克利科
 clidagra	10	klai'dæ^rә	锁骨痛风
@@ -8653,7 +8653,7 @@ cliented	10	'klaɪənt	n. 诉讼委托人, 委托律师诉讼的人；委托人�
 clientele	5	.kli:ɒn'tel	n. 诉讼委托人, 客户	[法] 委托人, 受保护者, 门徒
 clientelistic	9		侍从的
 clientitis	10	'klaiəntitis	n. (外交官)效忠于供职的所在国的倾向，偏袒供职的所在国的倾向，(对所驻国产生好感的)外交官综合征
-clients	8		n. 客户端；顾客；救济对象；应受账款；委托方（client的复数）
+clients	1		n. 客户端；顾客；救济对象；应受账款；委托方（client的复数）
 cliff	3	klif	n. 悬崖, 绝壁
 cliff dwelling	4		悬崖屋
 cliff swallow	3		崖燕
@@ -8665,7 +8665,7 @@ cliffhang	10	'klifhæŋ	v. 扣人心弦,悬疑
 cliffhanger	8		n. 惊险故事, 惊心动魄的比赛
 cliffhanging	10	'klifhæŋ	vt. 扣人心弦
 clifford	5	'klifәd	n. 克利福德（男子名）
-cliffs	10	klɪfs	n. 悬崖, 峭壁（cliff的复数形式）
+cliffs	3	klɪfs	n. 悬崖, 峭壁（cliff的复数形式）	n. 悬崖, 绝壁
 cliffside	8	klɪf'saɪd	n. 悬崖的边或面
 clifftop	8	ˈklɪftɒp	n. 悬崖顶部
 cliffy	10	'klifi	a. 多悬崖的, 陡峭的
@@ -8679,7 +8679,7 @@ climactic	7	klai'mæktik	a. 顶点的, 高潮的
 climat	10	klaɪ'mæt	abbr. climatological 气候学的; climatologist 气候学家; climatology 气候学;
 climate	3	'klaimit	n. 气候, 社会趋势, 气候区	[医] 气候
 climate change	3	ˈklaimit tʃeindʒ	气候变化
-climates	10	k'laɪməts	n. 气候( climate的复数形式 ); 气候区; 倾向; 思潮
+climates	3	k'laɪməts	n. 气候( climate的复数形式 ); 气候区; 倾向; 思潮
 climatic	5	klai'mætik	a. 气候的
 climatically	9	klai'mætikәli	adv. 气候上, 由气候引起地
 climatize	10	'klaimәtaiz	v. (使)顺应气候
@@ -8695,7 +8695,7 @@ climatotherapy	10	,klaimәtәu'θerәpi	n. 水土疗法, 气候疗法
 climatotype	10	'klaimәtәtaip	气候型（指植物）
 climatron	10	'klaimәtrәn	n. 大型不分隔的人工气候室
 climax	4	'klaimæks	n. 高潮, 极点, 层进法	v. (使)达到顶点, (使)达到高潮
-climaxes	10	ˈklaimæksiz	n. 顶点( climax的名词复数 ); 极点; 高潮; 性高潮
+climaxes	4	ˈklaimæksiz	n. 顶点( climax的名词复数 ); 极点; 高潮; 性高潮
 climazonal	10	,klaimә'zәunәl	气候带的
 climb	2	klaim	v. 攀登, 上升, 爬	n. 攀登, 爬升
 climb down	2		爬下, 让步, 屈服
@@ -8706,41 +8706,41 @@ climb up	2		爬上
 climb-downs	10	klaim daʊnz	n. 退让, 爬下, 屈服( climb-down的复数形式 )
 climbable	10	'klaimәbl	a. 爬得上去的
 climbdown	9		n. 爬下, 退让, 屈服
-climbed	10	klaɪmd	v. 爬（ climb的过去式和过去分词 ）; 攀登; （尤指吃力地向某处）爬; 登山
+climbed	2	klaɪmd	v. 爬（ climb的过去式和过去分词 ）; 攀登; （尤指吃力地向某处）爬; 登山
 climber	4	'klaimә	n. 登山者	[电] 登杆器
-climbing	4	'klaimiŋ	a. 攀缘而登的, 上升的	n. 攀登
-climbing frame	4	ˈklaimiŋ freim	n. （儿童玩的）攀登架
-climbing iron	4	ˈklaimiŋ ˈaiən	（登山用的）铁爪器, 钉鞋
+climbing	2	'klaimiŋ	a. 攀缘而登的, 上升的	n. 攀登
+climbing frame	2	ˈklaimiŋ freim	n. （儿童玩的）攀登架
+climbing iron	2	ˈklaimiŋ ˈaiən	（登山用的）铁爪器, 钉鞋
 climbing perch	4	ˈklaimiŋ pə:tʃ	攀鲈
 climbing-frame	10	k'laɪmɪŋfr'eɪm	n. （儿童玩的）攀缘架, 肋木架
 climbout	10	'klaimajt	n. (飞机)急剧陡直的爬升
-climbs	10	klaimz	v. 爬( climb的第三人称单数 ); 攀登; （尤指吃力地向某处）爬; 登山
+climbs	2	klaimz	v. 爬( climb的第三人称单数 ); 攀登; （尤指吃力地向某处）爬; 登山
 clime	7	klaim	n. 地方, 气候区
-climes	10	klaimz	n. 气候, 地方, 地域( clime的复数形式 )
+climes	7	klaimz	n. 气候, 地方, 地域( clime的复数形式 )
 climogram	10	'klaimә^ræm	气候图解, 气候图表
 climograph	10	'klaimәugrɑ:f	n. 气象图	[医] 气候(对人体)影响图
 climosequence	10	'klaimә'si:kwәns	气候序列
 clinandrium	10	kli'nændriәm	n. 花粉囊
 clinch	5	klintʃ	n. 钉牢	v. 敲弯, 用臂钳住
-clinched	10	klintʃt	v. （尤指两人）互相紧紧抱[扭]住( clinch的过去式和过去分词 ); <非正>解决（争端、交易）, 达成（协议）
+clinched	5	klintʃt	v. （尤指两人）互相紧紧抱[扭]住( clinch的过去式和过去分词 ); <非正>解决（争端、交易）, 达成（协议）
 clincher	7	'klintʃә	n. 敲弯钉尖的用具, 紧钳, 铆钉
 clincher-built	10	'klintʃəbilt	a. 【造船】＝clinker-built
 clinchers	10	ˈklintʃəz	n. 敲弯钉头的工具, 紧钳, 夹子( clincher的复数形式 )
 clincherwork	10	'klintʃәw\\\\:k	n. [船]瓦叠排列
-clinches	10	klintʃiz	n. （尤指两人）互相紧紧抱[扭]住( clinch的名词复数 ); <非正>解决（争端、交易）, 达成（协议）	v. （尤指两人）互相紧紧抱[扭]住( clinch的第三人称单数 ); <非正>解决（争端、交易）, 达成（协议）
-clinching	10	k'lɪntʃɪŋ	v. （尤指两人）互相紧紧抱[扭]住( clinch的现在分词 ); <非正>解决（争端、交易）, 达成（协议）
+clinches	5	klintʃiz	n. （尤指两人）互相紧紧抱[扭]住( clinch的名词复数 ); <非正>解决（争端、交易）, 达成（协议）	v. （尤指两人）互相紧紧抱[扭]住( clinch的第三人称单数 ); <非正>解决（争端、交易）, 达成（协议）
+clinching	5	k'lɪntʃɪŋ	v. （尤指两人）互相紧紧抱[扭]住( clinch的现在分词 ); <非正>解决（争端、交易）, 达成（协议）
 clindamycin	9	,klindә'maisin	[化] 克林霉素; 氯洁霉素; 氯林肯霉素
 clindrosymmetric	10	,klindrәsi'metrik	圆柱对称的
 cline	8	klain	n. 渐变群, 生态群
-clines	10	klaɪn	n. [生物] 渐变群, 生态群	n. (Cline)人名；(英)克莱因；(法)克利纳
+clines	8	klaɪn	n. [生物] 渐变群, 生态群	n. (Cline)人名；(英)克莱因；(法)克利纳
 cling	3	kliŋ	vi. 粘紧, 附着, 紧贴, 坚持
 cling film	3	kliŋ film	n. 食品薄膜
 cling to	3		依附, 依靠, 坚持
 clingfilm	8	klɪŋ'fɪlm	n. 保鲜膜
 clingfish	10	'kliŋfiʃ	n. Gobiesocidae属的小海鱼,喉盘鱼
-clinging	7	'kliŋiŋ	a. 执着的, 有粘性的
+clinging	3	'kliŋiŋ	a. 执着的, 有粘性的
 clingmanite	10	'kliŋmәnait	珍珠云母
-clings	10	kliŋz	v. 附着于( cling的第三人称单数 ); 抓紧或抱住; 坚持; 依恋, 依附于
+clings	3	kliŋz	v. 附着于( cling的第三人称单数 ); 抓紧或抱住; 坚持; 依恋, 依附于
 clingstone	10	'kliŋstәun	n. 粘核桃	a. 粘核的
 clingy	8	'kliŋi	a. 粘住的, 紧贴的
 clinic	3	'klinik	n. 诊所, 临床教学	[医] 诊所(门诊部); 临床(讲解); 临床(学)科
@@ -8751,16 +8751,16 @@ clinical psychology	3	ˈklɪnɪkəl saiˈkɔlədʒi	临床心理学
 clinical trial	3	ˈklɪnɪkəl ˈtraiəl	临床试验
 clinically	6		adv. 临床, 临诊, 冷静, 不偏不倚, 分析
 clinician	5	kli'niʃәn	[医] 临床医师, 临证医师
-clinicians	10	kliˈniʃənz	n. 临床医生, 临床教师( clinician的复数形式 )
-clinics	10	k'lɪnɪks	n. 诊所( clinic的复数形式 ); 门诊时间; 私人诊所; 临床实习
+clinicians	5	kliˈniʃənz	n. 临床医生, 临床教师( clinician的复数形式 )
+clinics	3	k'lɪnɪks	n. 诊所( clinic的复数形式 ); 门诊时间; 私人诊所; 临床实习
 clinique	9	kli'ni:k	n. 诊所, 门诊部（等于clinic）
 clink	7	kliŋk	n. 叮当声	v. (使)发叮当声
-clinked	10	klɪŋkt	v. （使）发出叮当声( clink的过去式和过去分词 )
+clinked	7	klɪŋkt	v. （使）发出叮当声( clink的过去式和过去分词 )
 clinker	8	'kliŋkә	n. 炼砖, 渣块	v. (使)炼成渣
-clinkered	10	'klɪŋkə	n. 渣块；炼砖	vi. 炼成渣	vt. 使炼成渣
-clinkers	10	'klɪŋkə	n. 渣块；炼砖	vi. 炼成渣	vt. 使炼成渣
-clinking	9	'kliŋkiŋ	a. 叮当响的, 无比的, 无上的	adv. 非常地
-clinks	10	k'lɪŋks	n. （使）发出叮当声( clink的名词复数 )
+clinkered	8	'klɪŋkə	n. 渣块；炼砖	vi. 炼成渣	vt. 使炼成渣
+clinkers	8	'klɪŋkə	n. 渣块；炼砖	vi. 炼成渣	vt. 使炼成渣
+clinking	7	'kliŋkiŋ	a. 叮当响的, 无比的, 无上的	adv. 非常地
+clinks	7	k'lɪŋks	n. （使）发出叮当声( clink的名词复数 )
 clinkstone	10	'kliŋkstәjn	n. 响岩	[建] 响岩, 响石
 clinocephaly	10	,klainә'sefәli	(=clinocephaism)鞍形头； 凹顶头
 clinocoris	10	,klainә'kɔris	臭虫
@@ -8810,14 +8810,14 @@ clip-clop	10	'klipklɔp	n. (=clippety-clop)似马蹄声的声音
 clip-fed	10	'klip'fed	a. 用弹夹装子弹的
 clip-joint	10	k'lɪpdʒ'ɔɪnt	n. 宰人的夜总会等场所, 索价极高的夜总会等场所
 clipboard	6	'klipbɒ:d	n. 有纸夹的写字板, 剪贴板	[计] 剪贴板
-clipboards	10	ˈklipbɔ:dz	n. 有纸夹的笔记板, 剪贴板( clipboard的复数形式 )
+clipboards	6	ˈklipbɔ:dz	n. 有纸夹的笔记板, 剪贴板( clipboard的复数形式 )
 cliphook	10	'kliphuk	抱钩, 抓钩
-clipped	7	klipt	a. 省略一部分的, 发音清楚的
+clipped	4	klipt	a. 省略一部分的, 发音清楚的
 clipper	7	'klipә	n. 大剪刀	[电] 截割器
 clipper-built	10	'klipәbilt	a. 快舰型构造的, 流线型的
 clippety-clop	10	'klipiti'klɔp	n. 马蹄声之类的声音
 clippie	10	'klipi	n. 女售票员
-clipping	5	'klipiŋ	n. 剪断, 剪裁, 剪下物, 剪报	a. 第一流的, 头等的, 极好的, 快速的	[计] 剪取; 削波
+clipping	4	'klipiŋ	n. 剪断, 剪裁, 剪下物, 剪报	a. 第一流的, 头等的, 极好的, 快速的	[计] 剪取; 削波
 clipsheet	10	'klipʃi:t	n. (为剪贴方便)只在单面排印的新闻
 clique	6	kli:k	n. 派系, 集团	vi. 结党	[计] 集团型
 cliquey	10	'kli:ki	a. 小集团的
@@ -8852,18 +8852,18 @@ cllr	8		abbr. 议员（councillor）
 clo	8	klәu	[医] 克漏(航空医学测量绝热的单位)
 cloaca	9	klәu'eikә	n. 泄殖腔, 阴沟	[医] 泄殖腔, 一穴肛; 骨瘘
 cloak	4	klәuk	n. 斗蓬, 大氅, 掩护	vt. 遮掩, 隐匿, 使披斗蓬
-cloaked	8	kləukt	v. 遮盖, 掩盖( cloak的过去式和过去分词 )
-cloaking	9	'kləʊkɪŋ	v. 遮盖, 掩盖( cloak的现在分词 )
+cloaked	4	kləukt	v. 遮盖, 掩盖( cloak的过去式和过去分词 )
+cloaking	4	'kləʊkɪŋ	v. 遮盖, 掩盖( cloak的现在分词 )	n. 斗蓬, 大氅, 掩护	vt. 遮掩, 隐匿, 使披斗蓬
 cloakroom	7	'klәukrum	n. 寄物间
-cloakrooms	10	ˈkləʊkˌru:mz	n. 衣帽间, 行李寄存处( cloakroom的复数形式 ); <英婉>厕所
-cloaks	10	kləuks	n. （尤指旧时的）披风( cloak的名词复数 ); 斗篷; 外衣; 战袍	v. 遮盖, 掩盖( cloak的第三人称单数 )
+cloakrooms	7	ˈkləʊkˌru:mz	n. 衣帽间, 行李寄存处( cloakroom的复数形式 ); <英婉>厕所
+cloaks	4	kləuks	n. （尤指旧时的）披风( cloak的名词复数 ); 斗篷; 外衣; 战袍	v. 遮盖, 掩盖( cloak的第三人称单数 )
 cloasma	10	'klәuzmә	(=chloasma)褐黄斑
 cloathing	@clothe
 clob	10	klɔb	泥炭田
 clobber	7	'klɒbә	n. 衣服, (鞋匠用来掩饰皮革缝的)软膏	vt. 痛打, 击倒, 拉垮
-clobbered	10	ˈklɔbəd	v. 狠揍, （不停）猛打( clobber的过去式和过去分词 ); 彻底击败
-clobbering	10	ˈklɔbərɪŋ	v. 狠揍, （不停）猛打( clobber的现在分词 ); 彻底击败
-clobbers	10	ˈklɔbəz	n. 狠揍, （不停）猛打( clobber的名词复数 ); 彻底击败	v. 狠揍, （不停）猛打( clobber的第三人称单数 ); 彻底击败
+clobbered	7	ˈklɔbəd	v. 狠揍, （不停）猛打( clobber的过去式和过去分词 ); 彻底击败
+clobbering	7	ˈklɔbərɪŋ	v. 狠揍, （不停）猛打( clobber的现在分词 ); 彻底击败
+clobbers	7	ˈklɔbəz	n. 狠揍, （不停）猛打( clobber的名词复数 ); 彻底击败	v. 狠揍, （不停）猛打( clobber的第三人称单数 ); 彻底击败
 clochard	10	klɔ'ʃɑ:	n. 流浪汉
 cloche	8	klɒʃ	n. 园艺用钟形玻璃盖, 钟形女帽
 cloches	10	k'lɒʃɪz	n. 园艺用钟形玻璃盖, 钟形女帽( cloche的复数形式 )
@@ -8883,7 +8883,7 @@ clock-watcher	10	ˈklɔkˌwɔ:tʃə	n. 混时间的人, 老是看钟等下班的
 clock-watching	10	'klɒk.wɒtʃɪŋ	[网络] 生物钟调控的关系
 clocker	10	'klɔkә(r)	n. 计时员
 clockface	10	'klɒkfeis	n. 钟面
-clocking	9		[计] 定时
+clocking	3		[计] 定时
 clocklike	10	'klɔklaik	a. 准时的, 有规律的
 clockmaker	9	'klɒkmeikә	n. 制造或修理钟表者
 clockwise	6	'klɒkwaiz	a. 顺时针方向的	adv. 顺时针方向地
@@ -8897,20 +8897,20 @@ clodhopping	10	'klɒdhɒpiŋ	a. 粗鲁的, 乡下佬似的, 呆笨的
 clodpate	10	'klɒdpeit	n. 笨人
 clodpated	10	'klɒd,peɪtɪd	a. 愚蠢的, 呆笨的
 clodpoll	10	'klɔdpәjl	n. 笨人, 呆子
-clods	10	klɔdz	n. 块( clod的复数形式 ); （尤指）土块; <非正>傻瓜; 笨蛋
+clods	7	klɔdz	n. 块( clod的复数形式 ); （尤指）土块; <非正>傻瓜; 笨蛋
 clog	5	klɒg	n. 障碍, 脚坠	v. 障碍, 阻塞
-clogged	7		a. 阻塞的；堵住的
+clogged	5		a. 阻塞的；堵住的
 clogger	9	k'lɒɡər	n. 木屐匠
-clogging	9	'klɔ^iŋ	[化] 堵塞
+clogging	5	'klɔ^iŋ	[化] 堵塞
 cloggy	10	'klɒgi	a. 易粘住的, 多块的
-clogs	10	klɔɡz	n. 木屐; 木底鞋, 木屐( clog的名词复数 )	v. （使）阻碍( clog的第三人称单数 )
+clogs	5	klɔɡz	n. 木屐; 木底鞋, 木屐( clog的名词复数 )	v. （使）阻碍( clog的第三人称单数 )
 cloison	10	'klɔizәn	景泰蓝瓷器上分开颜色用的金属细线
 cloisonne	9	klwɑ:zɒŋ'nei	a. 景泰蓝的	n. 景泰蓝瓷器
 cloister	6	'klɒistә	n. 修道院, 回廊	vt. 使与尘世隔绝
-cloistered	8	'klɔistәd	a. 居于修道院内的, 隐居的, 与世隔绝的, 有回廊的
+cloistered	6	'klɔistәd	a. 居于修道院内的, 隐居的, 与世隔绝的, 有回廊的
 cloisterer	10	k'lɔɪstərər	n. 修士或修女
-cloistering	10	ˈklɔɪstərɪŋ	v. 隐退, 使与世隔绝( cloister的现在分词 )
-cloisters	10	ˈklɔɪstəz	n. （学院、修道院、教堂等建筑的）走廊( cloister的名词复数 ); 回廊; 修道院的生活; 隐居	v. 隐退, 使与世隔绝( cloister的第三人称单数 )
+cloistering	6	ˈklɔɪstərɪŋ	v. 隐退, 使与世隔绝( cloister的现在分词 )
+cloisters	6	ˈklɔɪstəz	n. （学院、修道院、教堂等建筑的）走廊( cloister的名词复数 ); 回廊; 修道院的生活; 隐居	v. 隐退, 使与世隔绝( cloister的第三人称单数 )
 cloistral	10	'klɒistrәl	a. 修道院的, 遁世的, 修道院回廊似的
 cloistress	10	'klɔistris	n. <废>修女
 cloke	10	klәjk	n. <古>(=cloak)斗篷, 宽大外衣
@@ -8922,7 +8922,7 @@ clonal	9	'klәjnәl	a. 无性系的, 克隆的	[医] 无性系的, 纯系的
 clonally	10	k'ləʊnəlɪ	adv. 无性（繁殖）系地
 clone	5	klәun	n. 无性系	[计] 代用件
 cloned	7	kləund	v. （使某物）无性繁殖( clone的过去式和过去分词 )
-clones	10	kləunz	n. （动植物的）克隆( clone的名词复数 ); 无性繁殖系; 复制人（或动植物。）; 好像一模一样的人	v. （使某物）无性繁殖( clone的第三人称单数 )
+clones	5	kləunz	n. （动植物的）克隆( clone的名词复数 ); 无性繁殖系; 复制人（或动植物。）; 好像一模一样的人	v. （使某物）无性繁殖( clone的第三人称单数 )
 clonesome	10	'klәjnsәm	a. <美俚>模仿别人的,无独创性的,机器人般的
 clonic	10	'klɒnik	a. 阵挛的	[医] 阵挛性的
 clonidine	9	'klɔnidi:n	[化] 可乐定
@@ -8940,9 +8940,9 @@ clootie	10	'klu:ti	n. (=cloot)偶蹄, 魔鬼
 clop	8	klɒp	n. 马蹄声	vi. 发得得声
 clop-clop	10	'klɔpklɔp	n. (=clop)脚步声, 蹄声
 clopen	10	'klәupәn	闭开的
-clopped	10	klɒp	n. 马蹄声	vi. 发出得得声
-clopping	10	klɒp	n. 马蹄声	vi. 发出得得声
-clops	10	klɒp	n. 马蹄声	vi. 发出得得声
+clopped	8	klɒp	n. 马蹄声	vi. 发出得得声
+clopping	8	klɒp	n. 马蹄声	vi. 发出得得声
+clops	8	klɒp	n. 马蹄声	vi. 发出得得声
 cloque	10	klәu'kei	泡泡纱（状织物）
 clorafin	10	'klәurәfin	氯化石蜡
 clorocalcite	10	,klәurә'kæl,sait	氯钾钙石
@@ -8972,9 +8972,9 @@ close round	1		包围
 close season	1		禁猎季节
 close set	1	kləuz set	传近网球
 close shave	4	kləuz ʃeiv	<非正>（一次）侥幸的脱险, 幸免, 千钧一发
-close shot	2		n. 近景
+close shot	1		n. 近景
 close support	1		密接支援; 近距支援
-close supporting fire	4		un. 近距离支援火力
+close supporting fire	1		un. 近距离支援火力
 close the gap	2		缩小差距
 close to	1		接近于, 靠近于
 close to home	1		中肯;中要害;触及痛处
@@ -8989,8 +8989,8 @@ close-mouthed	10	'klәjs'majðd	a. 缄口不言的, 缄默的
 close-out	10	'kləʊzˌaʊt	n. 清仓大拍卖; 停止
 close-run	10	ˌkləʊs ˈrʌn	a. （比赛等）势均力敌的, 难分高下的
 close-up	7	'klәuzʌp	n. 特写镜头, 仔细的观察, 小传	[化] 闭合; 接通
-closed	3	klәuzd	a. 关闭的, 限于少数人的	[计] 关闭指令
-closed book	3	kləʊzd buk	n. 一无所知的东西; 已结束的事（计划、行动等）
+closed	1	klәuzd	a. 关闭的, 限于少数人的	[计] 关闭指令
+closed book	1	kləʊzd buk	n. 一无所知的东西; 已结束的事（计划、行动等）
 closed syllable	4	kləʊzd ˈsiləbl	n. 闭音节
 closed universe	3	kləʊzd ˈju:nivə:s	闭宇宙
 closed-cycle	10	k'ləʊzds'aɪkl	闭合循环
@@ -9009,23 +9009,23 @@ closemouthed	10	'klәus'mauðd	a. 寡言的, 沉默的, 口紧的
 closeness	5	'klәusnis	[建] 密闭, 紧密
 closeout	9	ˈkləʊzaʊt	n. 出清存货, 出清存货
 closeouts	10	ˈkləʊzˌaʊts	n. 出清存货，出清存货( closeout的名词复数 )
-closer	3	'klәuzә	n. 关闭者, 闭合器, 关闭器
-closes	10	kləuziz	v. （使）关, 关闭( close的第三人称单数 ); 终止; （使）缩小; 合上
-closest	4		a. 最靠近的（close的最高级）
+closer	1	'klәuzә	n. 关闭者, 闭合器, 关闭器
+closes	1	kləuziz	v. （使）关, 关闭( close的第三人称单数 ); 终止; （使）缩小; 合上
+closest	1		a. 最靠近的（close的最高级）	n. 结束, 完结	a. 靠近的, 亲近的, 亲密的, 严密的, 关闭的, 狭窄的, 秘密的	vt. 关, 结束, 使靠近, 封闭, 使接近
 closestool	10	'klәus.stu:l	n. 有盖便桶
 closet	3	'klɒzit	n. 壁橱, 小室	a. 秘密的, 空谈的	vt. 把...关入小室
 closet drama	3		书斋剧(只供阅读不适合演出的剧本)
-closeted	8	'klɒzɪtɪd	a. 秘密交谈的；私下会谈的
-closets	10	ˈklɔzits	n. 橱( closet的名词复数 ); 壁橱; <旧> 厕所; 贮藏室
+closeted	3	'klɒzɪtɪd	a. 秘密交谈的；私下会谈的
+closets	3	ˈklɔzits	n. 橱( closet的名词复数 ); 壁橱; <旧> 厕所; 贮藏室
 closeup	9		n. (电影的)特写镜头, 近景照片, 仔细的观察, 小传
 closh	10	klɔʃ	n. (捕鲸船上的)鲸脂切割板
 closilate	10	'klәusileit	对氯苯磺酸盐
-closing	4	'klәuziŋ	n. 结束	a. 结束的
-closings	10	ˈkləuziŋz	n. 结束（的）( closing的复数形式 ); 结束（的）, 结语, 论文末尾的结语; （使）关
+closing	1	'klәuziŋ	n. 结束	a. 结束的
+closings	1	ˈkləuziŋz	n. 结束（的）( closing的复数形式 ); 结束（的）, 结语, 论文末尾的结语; （使）关
 closter	10	k'lɒstər	修道院，归隐修道之处
 clostridium	9	klɔs'tridiәm	[医] 梭状芽胞杆菌
 closure	3	'klәuʒә	n. 关闭	vt. 使终止
-closures	10	ˈkləʊʒəz	n. （永久的）停业( closure的名词复数 ); 倒闭; 结束; （路或桥的）暂时封闭
+closures	3	ˈkləʊʒəz	n. （永久的）停业( closure的名词复数 ); 倒闭; 结束; （路或桥的）暂时封闭
 clot	6	klɒt	n. 凝块, 一团	v. (使)凝结, (使)聚集
 clotbuster	10	'klɔt'bʌstə	n. 血块溶解剂(一种能溶解血块的药物)
 cloth	3	klɒ:θ. klɒθ	n. 布料, 织品, 布	[建] 布
@@ -9036,7 +9036,7 @@ cloth-eared	10	'klɔθiəd	a. 听觉不灵的, 有点耳聋的, 轻度耳聋的,
 clothback	10	'klɔθbæk	n. 布面书
 clothbound	10	'klɒ:θbaund	a. 布面的, 精装的
 clothe	5	klәuð	vt. 给...穿衣, 盖上, 赋予
-clothed	8		clothe的过去式和过去分词
+clothed	5		clothe的过去式和过去分词	vt. 给...穿衣, 盖上, 赋予
 clothes	2	klәuðz	n. 衣服
 clothes basket	3	kləuðz ˈbɑ:skit	放待洗衣物的篮
 clothes brush	3	kləuðz brʌʃ	n. 衣刷
@@ -9066,17 +9066,17 @@ clothier	7	'klәuðiә	n. 布商, 衣商
 clothing	3	'klәuðiŋ	n. 衣服
 clothing store	3	ˈkləuðiŋ stɔ:	服装商店
 clotogen	10	'klәutәdʒәn	克洛托珍（成药, 维生素K制剂）
-clots	10	klɔts	n. 凝块( clot的名词复数 ); 血块; 蠢人; 傻瓜	v. 凝固( clot的第三人称单数 )
+clots	6	klɔts	n. 凝块( clot的名词复数 ); 血块; 蠢人; 傻瓜	v. 凝固( clot的第三人称单数 )
 clottage	10	'klɔteidʒ	血（凝）块阻塞
-clotted	8	'klɒtid	a. 为块状物阻塞的
+clotted	6	'klɒtid	a. 为块状物阻塞的
 clotter	10	klɒt	n. (泥土、粘土的)块；团；土块；泥块；【生理学】(液体的)凝块；(血的)凝块	vi. (血液等)凝结；凝结成块：；集结, 聚集：	vt. 使凝结：；使堵塞：
-clotting	9		[化] 块凝	[医] 凝固
+clotting	6		[化] 块凝	[医] 凝固
 clottish	10	'klɔtiʃ	a. <口>笨的,愚蠢的
 clotty	10	'klɒti	a. (易)凝成块的, 块多的	[建] 块凝的
 cloture	8	'klәutʃә	n. 讨论终结提付表决	vt. 以提付表决来结束辩论
-clotured	10	'kləʊtjʊə	vt. 结束辩论	n. 讨论终结
-clotures	10	'kləʊtjʊə	vt. 结束辩论	n. 讨论终结
-cloturing	10	'kləʊtjʊə	vt. 结束辩论	n. 讨论终结
+clotured	8	'kləʊtjʊə	vt. 结束辩论	n. 讨论终结
+clotures	8	'kləʊtjʊə	vt. 结束辩论	n. 讨论终结
+cloturing	8	'kləʊtjʊə	vt. 结束辩论	n. 讨论终结
 clou	10	klu:	n. 中心思想, 最引人处
 cloud	2	klaud	n. 云, 阴暗, 烟雾, 疑团	vt. 以云遮敝, 笼罩, 使黯然	vi. 乌云密布, 阴沉
 cloud bank	2	klaud bæŋk	云堤
@@ -9096,12 +9096,12 @@ cloudage	10	k'lu:dɪdʒ	n. 云量
 cloudbank	10	k'laʊdbæŋk	n. 云堤（低密的积云）
 cloudberry	10	'klaud.beri	n. 云莓
 cloudburst	8	'klaudbә:st	n. 倾盆大雨, 豪雨
-cloudbursts	10	ˈklaʊdˌbɜ:sts	n. （突然的）暴雨, 倾盆大雨( cloudburst的复数形式 )
-clouded	8	'klaudid	a. 阴的, 有暗影的
-cloudier	10	'klaudiә	人造云
+cloudbursts	8	ˈklaʊdˌbɜ:sts	n. （突然的）暴雨, 倾盆大雨( cloudburst的复数形式 )
+clouded	2	'klaudid	a. 阴的, 有暗影的
+cloudier	5	'klaudiә	人造云
 cloudily	10	'klaudili	adv. 云雾迷漫, 黯然, 朦胧
 cloudiness	8	'klaudinis	n. 多云, 阴暗, 光泽暗晦, 朦胧	[化] 浊度; 浑浊性
-clouding	9		n. 无光泽, 云状花纹, (图象上的)模糊, 云斑	[医] 混浊, 模糊
+clouding	2		n. 无光泽, 云状花纹, (图象上的)模糊, 云斑	[医] 混浊, 模糊
 cloudless	7	'klaudlis	a. 晴朗的, 无云的
 cloudlet	10	'klaudlit	n. 小云块, 碎云
 cloudlike	9	k'laʊdlaɪk	[医]云雾状的
@@ -9110,9 +9110,9 @@ cloudy	5	'klaudi	a. 多云的, 有愁容的, 云的, 浑浊的	[建] (混)浊的
 clough	5	klʌf	n. 深谷, 峡谷
 cloup	10	klʌp	灰岩坑, 石灰坑
 clout	5	klaut	n. 敲击, 破布	vt. 打补钉
-clouted	10	k'laʊtɪd	a. 缀补的, 凝固的	v. （尤指用手）猛击, 重打( clout的过去式和过去分词 )
-clouting	10	klaʊtɪŋ	v. （尤指用手）猛击, 重打( clout的现在分词 )
-clouts	10	klaʊts	n. 猛打( clout的名词复数 ); 敲打; （尤指政治上的）影响; （用手或硬物的）击	v. （尤指用手）猛击, 重打( clout的第三人称单数 )
+clouted	5	k'laʊtɪd	a. 缀补的, 凝固的	v. （尤指用手）猛击, 重打( clout的过去式和过去分词 )
+clouting	5	klaʊtɪŋ	v. （尤指用手）猛击, 重打( clout的现在分词 )
+clouts	5	klaʊts	n. 猛打( clout的名词复数 ); 敲打; （尤指政治上的）影响; （用手或硬物的）击	v. （尤指用手）猛击, 重打( clout的第三人称单数 )
 clove	4	klәuv	n. 丁香	cleave的过去式
 cloven	9	'klәuvn	cleave的过去分词
 cloven-footed	10	'klәjvәn'fjtid	a. 分趾蹄的, 偶蹄的,似撒旦般穷凶极恶的
@@ -9120,7 +9120,7 @@ cloven-hoofed	10	k'ləʊvnh'u:ft	a. 偶蹄的, 魔鬼的
 clover	6	'klәuvә	n. 红花草	[建] 三叶草
 cloverleaf	9	'klәuvәli:f	n. 四叶苜蓿形的立体道路交叉点
 cloverleafs	10	ˈkləuvəli:fs	n. （道路的）苜蓿叶式立体交叉，四叶式立体交叉( cloverleaf的名词复数 )
-clovers	10	ˈkləʊvəz	n. 三叶草( clover的复数形式 ); <非正>生活舒适而富裕; 养尊处优; 生活优裕
+clovers	6	ˈkləʊvəz	n. 三叶草( clover的复数形式 ); <非正>生活舒适而富裕; 养尊处优; 生活优裕
 clovery	10	'kləʊvərɪ	adj. 长满苜蓿的
 clovis	8	'kləuvis	n. 克罗维斯；克洛维斯；克洛维（法国国王）
 clowder	10	k'laʊdər	n. 一群（猫）
@@ -9129,15 +9129,15 @@ clown	4	klaun	n. 小丑, 乡下人
 clown around	4	klaun əˈraund	n. 胡闹
 clownage	10	klaʊ'neɪdʒ	n. 小丑的行为或工作
 clownery	10	'klaunәri	n. 滑稽, 丑角表演
-clowning	9		插科打诨；噱头
+clowning	4		插科打诨；噱头
 clownish	8	'klauniʃ	a. 滑稽的
-clowns	10	klaunz	n. 丑角( clown的名词复数 ); 行为荒诞滑稽的人; 蠢货; 笨蛋
+clowns	4	klaunz	n. 丑角( clown的名词复数 ); 行为荒诞滑稽的人; 蠢货; 笨蛋
 cloy	8	klɒi	vt. 使吃饱, 使过饱, 使厌腻	vi. 倒胃口
-cloyed	10	klɔɪd	v. <正>发腻, 倒胃口( cloy的过去式和过去分词 )
+cloyed	8	klɔɪd	v. <正>发腻, 倒胃口( cloy的过去式和过去分词 )
 cloying	7	'klɔiiŋ	a. 厌烦的；倒胃口的；因过量而厌烦的
 cloyingly	9		adv. cloy的变形
 cloyless	10	'klɔilis	a. 不会倒胃口的, 不会使人感到腻烦的
-cloys	10	klɔɪz	v. <正>发腻, 倒胃口( cloy的第三人称单数 )
+cloys	8	klɔɪz	v. <正>发腻, 倒胃口( cloy的第三人称单数 )
 cloze	9	klәuz	a. 完形的, 填充测验法的
 clr	8		[计] 清除
 cltv	10	'si:'elt'i:v'i:	abbr. closed-loop television 闭路电视
@@ -9152,25 +9152,25 @@ club soda	4	klʌb ˈsəudə	n. 汽水, 苏打水
 club together	1		合伙凑钱
 club-shaped	10	k'lʌbʃ'eɪpt	a. 棒状的
 clubbable	9	'klʌbәb(ә)l	a. 够俱乐部会员资格的, 爱好交际的
-clubbed	9	klʌbd	a. 棒状的
+clubbed	1	klʌbd	a. 棒状的
 clubber	10	'klʌbә(r)	n. 俱乐部会员, 挥棒的人
 clubbish	10	'klʌbɪʃ	a. ＝clubby
 clubby	8	'klʌbi	a. 象俱乐部的, 爱交际的, 排外的
 clubfoot	9	.klʌb'fut	n. 畸形足	[医] 畸形足
 clubhaul	10	'klʌbhɒ:l	vt. 抛背风锚使(船)转向上风
 clubhouse	5	'klʌbhaus	n. 俱乐部会所
-clubhouses	10	ˈklʌbhausiz	n. 俱乐部会所( clubhouse的复数形式 )
+clubhouses	5	ˈklʌbhausiz	n. 俱乐部会所( clubhouse的复数形式 )
 clubland	9	'klʌblænd	n. 俱乐部区
 clubman	10	'klʌbmәn	n. 俱乐部的会员, 爱好俱乐部活动的人
 clubmoss	10	kləb'mɒs	n. 石松
 clubroom	9	'klʌbrjm	n. 俱乐部聚会室
 clubroot	10	'klʌbru:t	n. 甘蓝根肿病
-clubs	8		n. （扑克牌）梅花；俱乐部；社团（club的复数）
+clubs	1		n. （扑克牌）梅花；俱乐部；社团（club的复数）
 clubwoman	10	'klʌbwumәn	n. 俱乐部女会员
 cluck	7	klʌk	n. 咯咯的叫声	v. 咯咯叫
-clucked	10	klʌkt	v. （母鸡）咯咯声( cluck的过去式和过去分词 ); <俚>傻瓜, 笨蛋
-clucking	9	klʌkɪŋ	v. （母鸡）咯咯声( cluck的现在分词 ); <俚>傻瓜, 笨蛋
-clucks	10	klʌks	v. （母鸡）咯咯声( cluck的第三人称单数 ); <俚>傻瓜, 笨蛋
+clucked	7	klʌkt	v. （母鸡）咯咯声( cluck的过去式和过去分词 ); <俚>傻瓜, 笨蛋
+clucking	7	klʌkɪŋ	v. （母鸡）咯咯声( cluck的现在分词 ); <俚>傻瓜, 笨蛋
+clucks	7	klʌks	v. （母鸡）咯咯声( cluck的第三人称单数 ); <俚>傻瓜, 笨蛋
 clue	3	klu:	n. 线索, 暗示	vt. 暗示, 提供线索
 clue in	3	klu: in	<俚>向某人提供情况
 clue on	3		提示
@@ -9180,27 +9180,27 @@ cluj	9	klu:ʒ	n. 克鲁日（罗马尼亚西北部城市）
 clumb	10	klʌmb	[采矿]严重冒顶
 clumber	9	'klʌmbә	n. 克伦伯长毛垂耳狗
 clump	5	klʌmp	n. 丛, 块, 笨重的脚步声	[计] 丛
-clumped	9	klʌmpt	a. [医]成群的	v. （树、灌木、植物等的）丛、簇( clump的过去式和过去分词 ); （土、泥等）团; 块; 笨重的脚步声
+clumped	5	klʌmpt	a. [医]成群的	v. （树、灌木、植物等的）丛、簇( clump的过去式和过去分词 ); （土、泥等）团; 块; 笨重的脚步声
 clumper	10	'klʌmpә	严重冒顶
-clumping	9		[计] 聚丛	[医] 团集, 凝集
-clumps	10	klʌmps	n. （树、灌木、植物等的）丛、簇( clump的名词复数 ); （土、泥等）团; 块; 笨重的脚步声	v. （树、灌木、植物等的）丛、簇( clump的第三人称单数 ); （土、泥等）团; 块; 笨重的脚步声
+clumping	5		[计] 聚丛	[医] 团集, 凝集
+clumps	5	klʌmps	n. （树、灌木、植物等的）丛、簇( clump的名词复数 ); （土、泥等）团; 块; 笨重的脚步声	v. （树、灌木、植物等的）丛、簇( clump的第三人称单数 ); （土、泥等）团; 块; 笨重的脚步声
 clumpy	8	'klʌmpi	a. 成块的, 成丛的, 多块的	[建] 笨重的, 块的
-clumsier	10	ˈklʌmziə	a. 笨拙的( clumsy的比较级 ); 复杂难懂的; 得罪人的
+clumsier	5	ˈklʌmziə	a. 笨拙的( clumsy的比较级 ); 复杂难懂的; 得罪人的
 clumsily	7	'klʌmzili	adv. 笨拙, 粗陋, 不漂亮
 clumsiness	8	'klʌmzinis	n. 笨拙, 粗陋, 不漂亮
 clumsy	5	'klʌmzi	a. 笨拙的, 不雅观的, 粗陋的
 clun	10	klʌn	(=clon)草地
 clunch	10	klʌntʃ	n. 硬化黏土	[化] 硬白垩
 cluneal	10	'klu:niәl	臀的
-clung	10	klʌŋ	cling的过去式和过去分词
+clung	3	klʌŋ	cling的过去式和过去分词	vi. 粘紧, 附着, 紧贴, 坚持
 clunis	10	'klu:niz	(pl. -nes)臀部
 clunise	10	'klunais	克鲁尼斯铜镍锌合金
 clunk	8	klʌnk	n. 沉闷的金属声	v. 发出沉闷声
-clunked	10	klʌŋkt	v. 发出沉闷声( clunk的过去式和过去分词 )
+clunked	8	klʌŋkt	v. 发出沉闷声( clunk的过去式和过去分词 )
 clunker	8	'klʌnkә	n. 年久失修的旧机器
 clunkers	10	ˈklʌŋkəz	n. 年久失修的旧机器( clunker的名词复数 ); 破旧不堪的汽车; 严重的错误; 大错
-clunking	10	klʌŋkɪŋ	v. 发出沉闷声( clunk的现在分词 )
-clunks	10	klʌŋks	n. 沉闷的金属声( clunk的名词复数 )	v. 发出沉闷声( clunk的第三人称单数 )
+clunking	8	klʌŋkɪŋ	v. 发出沉闷声( clunk的现在分词 )	n. 沉闷的金属声	v. 发出沉闷声
+clunks	8	klʌŋks	n. 沉闷的金属声( clunk的名词复数 )	v. 发出沉闷声( clunk的第三人称单数 )
 clunky	7	ˈklʌŋki	a. 粗笨的；笨重的
 cluny	9	'klu:ni	n. 克卢尼市（城市名）
 clupeoid	10	'klʌpiɔid	n. 鲱鱼
@@ -9211,19 +9211,19 @@ cluster	3	'klʌstә	n. 串, 丛, 群, 簇	vi. 成串, 丛生	vt. 使聚集	[计]
 cluster bean	3	ˈklʌstə bi:n	瓜尔豆，瓜胶豆
 cluster bomb	3	ˈklʌstə bɔm	n. （爆炸时迸射出许多小炸弹的）集束炸弹
 cluster headache	4	ˈklʌstə ˈhedeik	丛集性头痛
-clustered	8		a. 成群的, 集束的	[计] 成群的
+clustered	3		a. 成群的, 集束的	[计] 成群的
 clusterer	10	'klʌstə	n. 丛集, 丛, 串, 束, 簇；群集, 一群, 一帮	a. 密集型住宅群的	vt. 使群集；使成群：；成群地聚集于；成丛地覆盖：
-clustering	7	'klʌstәriŋ	[计] 分类归并; 聚类
+clustering	3	'klʌstәriŋ	[计] 分类归并; 聚类
 clutch	4	klʌtʃ	n. 抓紧, 掌握, 离合器, 一窝小鸡	vt. 抓住, 踩汽车离合器踏板	vi. 抓	[计] 联轴器; 离合器
 clutch at	4		企图抓住
 clutch bag	4	klʌtʃ bæɡ	n. 女用无带提包
 clutch the straw	4		捞救命稻草
-clutched	10	klʌtʃt	v. 抓住, 紧紧抓住( clutch的过去式和过去分词 ); （因害怕或痛苦）突然抓住
-clutches	10	klʌtʃiz	v. 抓住, 紧紧抓住( clutch的第三人称单数 ); （因害怕或痛苦）突然抓住
-clutching	10	klʌtʃɪŋ	v. 抓住, 紧紧抓住( clutch的现在分词 ); （因害怕或痛苦）突然抓住
+clutched	4	klʌtʃt	v. 抓住, 紧紧抓住( clutch的过去式和过去分词 ); （因害怕或痛苦）突然抓住
+clutches	4	klʌtʃiz	v. 抓住, 紧紧抓住( clutch的第三人称单数 ); （因害怕或痛苦）突然抓住
+clutching	4	klʌtʃɪŋ	v. 抓住, 紧紧抓住( clutch的现在分词 ); （因害怕或痛苦）突然抓住
 clutter	6	'klʌtә	n. 杂乱	vt. 弄乱, 使凌乱
 cluttered	6	ˈklʌtəd	v. 杂物, 零乱的东西<X>零乱<DDX>vt.( clutter的过去式和过去分词 ); 乱糟糟地堆满
-clutters	10	ˈklʌtəz	n. 杂物, 零乱的东西<X>零乱<DDX>vt.( clutter的名词复数 ); 乱糟糟地堆满	v. 杂物, 零乱的东西<X>零乱<DDX>vt.( clutter的第三人称单数 ); 乱糟糟地堆满
+clutters	6	ˈklʌtəz	n. 杂物, 零乱的东西<X>零乱<DDX>vt.( clutter的名词复数 ); 乱糟糟地堆满	v. 杂物, 零乱的东西<X>零乱<DDX>vt.( clutter的第三人称单数 ); 乱糟糟地堆满
 clwyd	6	'klu:id	克卢伊达郡[英国威尔士郡名]
 clx	10	'si:'el'eks	最高潮
 clyde	5	klaid	n. 克莱德（男子名）
@@ -9242,7 +9242,7 @@ cmc	8		[计] 命令模块计算机, 通信管理配置, 通信方式控制	[化]
 cmea	8		abbr. 经济互助理事会（Council for Mutual（Economic Assistance）
 cmn	10	'si:'em'en	abbr. column 柱; （报刊）栏; 纵队; commission 委任
 cmos	8		互补金属氧化物半导体	[计] 互补金属氧化物半导体
-cms	9		abbr. 教会传教士协会（Church Missionary Society）
+cms	3		abbr. 教会传教士协会（Church Missionary Society）
 ]=])
 B("cn", [=[
 cn	9		[计] 通信网络
@@ -9263,7 +9263,7 @@ co-accused	10	'kəʊəkj'u:zd	共同被告人
 co-act	10	kəʊ'ækt	vt. 协作, 共同行动	vi. 共同行动
 co-anchor	10	'kəʊ'æŋkər	v. 共同主持，联合主持（电视或广播节目）	n. （电视、广播节目的）共同主持人，联合主持人
 co-author	7		n. 合著者	vt. 合著
-co-authors	10	'kəʊ'ɔ:θəz	n. 合著者( co-author的名词复数 )	v. 合著者( co-author的第三人称单数 )
+co-authors	7	'kəʊ'ɔ:θəz	n. 合著者( co-author的名词复数 )	v. 合著者( co-author的第三人称单数 )
 co-belligerent	10	,kəʊbə'lɪdʒərənt	n. 共同参战国；战时盟国
 co-branding	10	'kəʊbr'ændɪŋ	n. 联合品牌
 co-chairman	10	'kəʊtʃ'eəmən	n. 联合主席, 共同主席
@@ -9296,7 +9296,7 @@ co-operating	10	'kəʊ'ɒpəreɪtɪŋ	协同操作
 co-operation	8		n. 合作
 co-operative	7	'kəʊ'ɒpərətɪv	a. 合作的；有协作精神的；愿意配合的; 齐心协力的；合作进行的	n. 合作社；合作机构
 co-operatively	10	kəu'ɔpəreitivli	adv. 合作地
-co-operatives	10	ko'ɑpə,retɪv	n. [农经] 合作社；合作企业；福利社（cooperative的复数）
+co-operatives	7	ko'ɑpə,retɪv	n. [农经] 合作社；合作企业；福利社（cooperative的复数）
 co-operator	10	kəu'ɔpə,reitə	n. 合作者；合作社社员
 co-opt	10	kәu'ɔpt	vt. (由现会员)选为, 指定
 co-optate	10	kәj'ɔpteit	v. (=co-opt)推选新委员, 吸收
@@ -9331,18 +9331,18 @@ coach-and-fours	10	'kəutʃən,fɔ:	n. 四马拉的大马车
 coach-load	10	'kəʊtʃləʊd	n. 一客车的旅客
 coachable	10	'kəutʃəbl	a. 可训练的, 可辅导的
 coachbuilder	10	kəʊtʃ'bɪldər	车身制造厂
-coached	10	kəutʃt	v. 训练, 辅导( coach的过去式和过去分词 )
+coached	2	kəutʃt	v. 训练, 辅导( coach的过去式和过去分词 )
 coachee	10	kәu'tʃi:	n. (=coachman)马车夫, 人造绳(垂钓用的鱼饵)
 coacher	10	'kәutʃә	n. 拉马车的马, (棒球运动中)指点跑垒及击球的球员
-coaches	10	kəutʃiz	n. 长途客运汽车( coach的复数形式 ); （铁路）旅客车厢; 教练; 指导	v. 训练, 辅导( coach的第三人称单数 )
+coaches	2	kəutʃiz	n. 长途客运汽车( coach的复数形式 ); （铁路）旅客车厢; 教练; 指导	v. 训练, 辅导( coach的第三人称单数 )
 coachfellow	10	'kəʊtʃfeləʊ	n. 伴侣, 伙伴, 同伙
-coaching	4	'kәutʃiŋ	n. 辅导；教练技术
-coaching inn	4		驿马旅馆, 驿站（旧时可换驿马的旅馆）
+coaching	2	'kәutʃiŋ	n. 辅导；教练技术
+coaching inn	3		驿马旅馆, 驿站（旧时可换驿马的旅馆）
 coachload	8	ˈkəʊtʃləʊd	n. 长途汽车的全体乘客
-coachloads	10	'kəʊtʃləʊd	n. 一客车的旅客
+coachloads	8	'kəʊtʃləʊd	n. 一客车的旅客
 coachmaker	10	'kəʊtʃmeɪkər	车身制造厂
 coachman	7	'kәutʃmәn	n. 马车夫
-coachmen	10	'kəutʃmən	n. 马车夫( coachman的名词复数 )
+coachmen	7	'kəutʃmən	n. 马车夫( coachman的名词复数 )
 coachwhip	10	'kәjtʃhwip	n. (赶马车用的)马鞭, [动]鞭蛇, 鸣鞭鸟
 coachwork	9	'kәjtʃw\\\\:k	n. 汽车车身的设计、制造和装配
 coact	10	kәu'ækt	vi. 共同合作
@@ -9369,8 +9369,8 @@ coagula	10	kәj'æ^jjlә	coagulum的复数
 coagulable	10	kәj'æ^jjlәbl	a. 可凝结的
 coagulant	9	kәu'ægjulәnt	n. 凝结剂	[化] 凝结剂
 coagulate	8	kәu'ægjuleit	v. (使)凝结	a. 凝结的
-coagulated	9	kəʊˈægjəˌleɪtid	v. 凝固( coagulate的过去式和过去分词 ); 使结块, 使变稠
-coagulates	10	kəʊˈægjəˌleɪts	n. 凝固( coagulate的名词复数 ); 使结块, 使变稠	v. 凝固( coagulate的第三人称单数 ); 使结块, 使变稠
+coagulated	8	kəʊˈægjəˌleɪtid	v. 凝固( coagulate的过去式和过去分词 ); 使结块, 使变稠
+coagulates	8	kəʊˈægjəˌleɪts	n. 凝固( coagulate的名词复数 ); 使结块, 使变稠	v. 凝固( coagulate的第三人称单数 ); 使结块, 使变稠
 coagulation	8	kәu.ægju'leiʃәn	n. 凝结, 凝结物	[化] 聚沉; 凝结作用; 凝聚法
 coagulative	10	kәu'ægjuleitiv	a. 凝结物的, 凝固物的	[医] 可凝固的, 促凝固的
 coagulometer	10	kәu,æ^ju'lɔmitә	n. 血凝度测量器, 测凝计
@@ -9380,7 +9380,7 @@ coak	10	kәuk	扣榫； 栓销 sunk coak (木工)凹榫槽
 coal	2	kәul	n. 煤, 木炭	v. 加煤
 coal black	2		煤黑色
 coal car	2	kəul kɑ:	煤车
-coal cutting	4		n. 採煤
+coal cutting	2		n. 採煤
 coal face	2		n. 煤的採掘现场
 coal house	2	kəul haus	煤库
 coal mine	2		煤矿	[化] 煤矿
@@ -9399,31 +9399,31 @@ coalbox	10	ˊkoulbɒks	n. 煤箱,发黑烟的炸弹
 coalcutter	10	'kәul'kʌtә	截煤机
 coaler	10	'kәulә	n. 运煤船, 运煤铁路, 煤商
 coalesce	6	.kәuә'les	vi. 合并, 联合, 合生	[计] 结合
-coalesced	10	ˌkəʊəˈlest	v. 联合, 合并( coalesce的过去式和过去分词 )
+coalesced	6	ˌkəʊəˈlest	v. 联合, 合并( coalesce的过去式和过去分词 )
 coalescence	8	.kәuә'lesns	n. 联合, 结合, 合并	[化] 聚并; 凝并
 coalescent	10	.kәuә'lesnt	n. 联合, 结合, 合并	a. 联合的, 结合的, 合并的
-coalesces	10	ˌkəʊəˈlesiz	v. 联合, 合并( coalesce的第三人称单数 )
-coalescing	9		[建] 聚结的
+coalesces	6	ˌkəʊəˈlesiz	v. 联合, 合并( coalesce的第三人称单数 )
+coalescing	6		[建] 聚结的
 coalface	9	ˈkəʊlfeɪs	n. （煤矿井里的）采煤工作面, 采掘面
 coalfield	6	'kәulfi:ld	n. 煤田
-coalfields	10	ˈkəulfi:ldz	n. 煤田( coalfield的复数形式 )
+coalfields	6	ˈkəulfi:ldz	n. 煤田( coalfield的复数形式 )	n. 煤田
 coalfish	10	'kәulfiʃ	n. 黑鳕
 coalgebra	10	kәu'ældʒibrә	上代数
 coalhole	10	'kәulhәul	n. (煤库的)煤炭投入口, 煤库
 coalification	10	,kәulifi'keiʃәn	n. 煤化
 coalignment	10	kәuә'lainmәnt	调准［校直, 匹配］装置
-coaling	9	'kәuliŋ	[建] 加煤, 装煤
+coaling	2	'kәuliŋ	[建] 加煤, 装煤
 coalite	9	'kәulait	n. 一种无烟燃料
 coalition	3	.kәuә'liʃәn	n. 结合体, 结合, 联合	[经] 联合, 联盟
 coalitional	9		a. coalition（联合, 结合；结合体）的变形
-coalitions	10	ˌkəʊə'lɪʃənz	n. 结合体, 同盟( coalition的复数形式 ); （两党或多党）联合政府
+coalitions	3	ˌkəʊə'lɪʃənz	n. 结合体, 同盟( coalition的复数形式 ); （两党或多党）联合政府
 coalman	9	ˈkəʊlmən	n. 煤商, 送煤工人
-coalmen	10	'kəʊlmən	n. 送煤工人；煤商
+coalmen	9	'kəʊlmən	n. 送煤工人；煤商
 coalmine	9		n. 煤坑, 竖井, 煤矿
 coalminer	9	'kəulmainə	n. 煤矿工人
-coalminers	10	'kəulmainə	n. 煤矿工人
+coalminers	9	'kəulmainə	n. 煤矿工人
 coalpit	10	'kәulpit	n. 煤坑, 炭窑
-coals	10	kəulz	n. 煤炭( coal的名词复数 ); 煤块
+coals	2	kəulz	n. 煤炭( coal的名词复数 ); 煤块
 coalsack	10	'kәulsæk	n. 装煤麻袋, 煤袋(南十字星座中的一个暗星云)
 coaly	10	'kәuli	a. 煤的, 煤状的, 含煤的	[建] 属煤的, 似煤的, 含煤的
 coaming	10	'kәumiŋ	n. 舱口栏板
@@ -9438,10 +9438,10 @@ coarse-fibred	10	'kɔ:s,faibәd	a. 粗纤维的
 coarse-grain	10	'kɔ:sɡr'eɪn	粗晶
 coarsely	6	'kɒ:sli	adv. 粗糙地, 粗俗地, 鄙俗地
 coarsen	9	'kɒ:sәn	v. (使)变粗
-coarsened	10	ˈkɔ:snd	v. （使）变粗糙( coarsen的过去式和过去分词 )
+coarsened	9	ˈkɔ:snd	v. （使）变粗糙( coarsen的过去式和过去分词 )
 coarseness	8	'kɒ:snis	n. 粗糙, 劣等, 粗
 coarsening	9	'kɔ:snɪŋ	v. （使）变粗糙( coarsen的现在分词 ); 粗化
-coarsens	10	ˈkɔ:snz	v. （使）变粗糙( coarsen的第三人称单数 )
+coarsens	9	ˈkɔ:snz	v. （使）变粗糙( coarsen的第三人称单数 )
 coast	2	kәust	n. 海岸, 滑坡	v. 沿海岸而行
 coast range	2		海岸山脉
 coast-down	10	'kəʊstd'aʊn	减速试验，滑行试验
@@ -9451,13 +9451,13 @@ coastal plain	4	ˈkəʊstl plein	滨海平原，沿岸平原
 coastdown	10	'kәustdaun	减, 减退, 下降
 coastel	10	kәjs'tel	n. 水上漂浮旅馆, 水上营房
 coaster	5	'kәustә	n. 沿海航行者/贸易者, 沿海航船, 带轮银盘, 杯托, (酒瓶)垫子	[经] 沿海贸易船
-coasters	10	ˈkəʊstəz	n. 沿海航行者( coaster的复数形式 ); 沿（近） 海航船; 飞轮; 垫子
+coasters	5	ˈkəʊstəz	n. 沿海航行者( coaster的复数形式 ); 沿（近） 海航船; 飞轮; 垫子
 coastguard	6	'kәustgɑ:d	n. 海岸警备队, 海岸警备队队员
-coastguards	10	ˈkəustɡɑ:dz	n. 海岸警卫队( coastguard的复数形式 ); 海岸警卫队队员
-coasting	9	'kәustiŋ	n. 海岸线；沿岸航行；沿海贸易
+coastguards	6	ˈkəustɡɑ:dz	n. 海岸警卫队( coastguard的复数形式 ); 海岸警卫队队员
+coasting	2	'kәustiŋ	n. 海岸线；沿岸航行；沿海贸易
 coastland	9	'kәustlænd	n. 沿海地区
 coastline	5	'kәustlain	n. 海岸线
-coastlines	10	ˈkəʊstˌlaɪnz	n. 海岸线, 海岸地形 （或轮廓）, 沿海地带( coastline的复数形式 )
+coastlines	5	ˈkəʊstˌlaɪnz	n. 海岸线, 海岸地形 （或轮廓）, 沿海地带( coastline的复数形式 )
 coastwaiter	10	'kәjst,weitә(r)	n. 监督沿岸货运的海关官员
 coastward	10	'kәustwәd	adv. 向海岸地, 朝着海岸地	a. 向海岸的, 朝着海岸
 coastways	10	'kәjstweiz	adv. 沿着海岸地, 近海地
@@ -9474,25 +9474,25 @@ coat-hanger	10	'kəʊth'ænɡər	n. 衣架
 coat-tail	10	'kəʊtt'eɪl	n. （男人上衣的）后摆
 coatbridge	8	'kəut,bridʒ	n. 科特布里治（苏格兰中部城市）
 coatdress	10	'kәjtdres	n. (前面从领口到下摆有一排钮扣的)女式紧身外衣
-coated	7	'kәutid	a. 穿外套的, 上涂料的	[建] 包著的, 套著的, 涂过
+coated	3	'kәutid	a. 穿外套的, 上涂料的	[建] 包著的, 套著的, 涂过
 coatee	10	'kәuti:	n. 紧身短上衣
 coates	7		n. 科茨（姓氏）；高氏（涂料公司名）
 coathanger	9	'kəut,hæŋə	n. 衣架
 coati	10	kәu'ɑ:ti	n. 南美浣熊
-coating	5	'kәutiŋ	n. 涂层, 上衣衣料	[计] 涂复, 涂层, 镀层, 敷层
+coating	3	'kәutiŋ	n. 涂层, 上衣衣料	[计] 涂复, 涂层, 镀层, 敷层
 coatis	10	kəuˈɑ:tiz	n. （中南美洲所产的）长鼻浣熊( coati的名词复数 )
 coatless	9	'kəʊtlɪs	a. 未穿外套的
 coatrack	9	'kәjtræk	n. 衣帽架
 coatroom	9	'kәjtru:m	n. 寄物处, 衣帽间
-coats	8		n. 外套（coat的复数）
+coats	3		n. 外套（coat的复数）	n. 外套	vt. 外面覆盖, 给...穿外套
 coattail	9	'kәutteil	n. 上衣后摆, 燕尾服的燕尾
 coattails	8		燕尾提举力
 coauthor	10	kәu'ɒ:θә	n. 合著者, 共同执笔者
 coax	5	kәuks	vt. 哄, 诱骗, 耐心地摆弄	vi. 哄骗	[计] 同轴电缆
-coaxed	10	kəukst	v. 哄, 用好话劝说( coax的过去式和过去分词 ); 巧言骗取; 哄劝, 劝诱
-coaxes	10	kəuksiz	v. 哄, 用好话劝说( coax的第三人称单数 ); 巧言骗取; 哄劝, 劝诱
+coaxed	5	kəukst	v. 哄, 用好话劝说( coax的过去式和过去分词 ); 巧言骗取; 哄劝, 劝诱
+coaxes	5	kəuksiz	v. 哄, 用好话劝说( coax的第三人称单数 ); 巧言骗取; 哄劝, 劝诱
 coaxial	8	.kәu'æksiәl	a. 共轴的	[计] 同轴的
-coaxing	8		a. 哄骗的
+coaxing	5		a. 哄骗的
 coaxingly	9	'kәuksiŋli	adv. 以巧言诱哄, 以甜言哄骗
 coaxswitch	10	kәu'ækswitʃ	同轴（线路）开关, 同轴（电路转换）开关
 cob	7	kɒb	n. 圆块	vt. 捣碎
@@ -9520,12 +9520,12 @@ cobbing	10	'kɔbiŋ	打碎, 捣碎	[机] 小块料
 cobble	6	'kɒbl	n. 圆石, 鹅卵石	vt. 铺鹅卵石, 修, 粗粗地修补
 cobbled	6		a. 用鹅卵石砌/铺成的
 cobbler	6	'kɒblә	n. 皮匠, 补鞋匠, 笨工匠
-cobblers	10	'kɒbləz	n. <俚>胡说, 废话; 酥皮水果馅饼( cobbler的复数形式 ); 修鞋匠; 胡说; 废话
-cobbles	10	ˈkɒblz	n. 粗劣地制作( cobble的名词复数 ); 修（鞋）; 匆匆制作; 胡乱拼凑	v. 粗劣地制作( cobble的第三人称单数 ); 修（鞋）; 匆匆制作; 胡乱拼凑
+cobblers	6	'kɒbləz	n. <俚>胡说, 废话; 酥皮水果馅饼( cobbler的复数形式 ); 修鞋匠; 胡说; 废话
+cobbles	6	ˈkɒblz	n. 粗劣地制作( cobble的名词复数 ); 修（鞋）; 匆匆制作; 胡乱拼凑	v. 粗劣地制作( cobble的第三人称单数 ); 修（鞋）; 匆匆制作; 胡乱拼凑
 cobblestone	6	'kɔblәstәjn	n. 圆石, 鹅卵石
 cobblestoned	9	'kɒbəl,stəʊnd	a. 圆石铺砌的
-cobblestones	10	ˈkɒblstəʊnz	n. 圆石, 鹅卵石( cobblestone的复数形式 )
-cobbling	10	'kɒbəlɪŋ	v. 粗劣地制作( cobble的现在分词 ); 修（鞋）; 匆匆制作; 胡乱拼凑
+cobblestones	6	ˈkɒblstəʊnz	n. 圆石, 鹅卵石( cobblestone的复数形式 )
+cobbling	6	'kɒbəlɪŋ	v. 粗劣地制作( cobble的现在分词 ); 修（鞋）; 匆匆制作; 胡乱拼凑
 cobbly	10	'kɒbli	a. 不平的, 用鹅卵石铺的
 cobbra	10	ˊkɒbrә	n. 头,头盖
 cobby	10	'kɔbi	a. 象结实的矮脚马似的, (英)(非正式)活跃的, 执拗的
@@ -9543,14 +9543,14 @@ cobol	7	'kәubәul	[计] 面向商业的通用语言
 cobordism	10	kә'bɔ:dizm	配边
 cobourg	10	kəʊ'bʊəɡ	n. 科伯斜纹呢
 cobra	6	'kәubrә	n. 眼镜蛇	[医] 眼镜蛇
-cobras	10	ˈkəubrəz	n. 眼镜蛇( cobra的复数形式 )
-cobs	10	kɔbz	(显示器上由调频引起的)钟形失真
+cobras	6	ˈkəubrəz	n. 眼镜蛇( cobra的复数形式 )	n. 眼镜蛇	[医] 眼镜蛇
+cobs	7	kɔbz	(显示器上由调频引起的)钟形失真
 coburg	8	'kɔbә:^	烤包（盘烤圆面包）
 coburn	9		n. (Coburn)人名；(英、西)科伯恩
 cobweb	6	'kɒbweb	n. 蜘蛛网, 蛛丝, 混乱	vt. 使布满蛛网
-cobwebbed	9	'kɔbwebd	a. 蛛网/蛛网状东西密布的
+cobwebbed	6	'kɔbwebd	a. 蛛网/蛛网状东西密布的
 cobwebby	9	'kɒbwebi	a. 蛛网似的, 蛛网密布的
-cobwebs	10	ˈkɔbˌwebz	n. 蜘蛛网( cobweb的复数形式 )
+cobwebs	6	ˈkɔbˌwebz	n. 蜘蛛网( cobweb的复数形式 )	n. 蜘蛛网, 蛛丝, 混乱	vt. 使布满蛛网
 cobwork	10	'kɒbwɜ:k	木笼建筑物
 coca	7	'kәukә	n. 古柯, 古柯叶	[医] 古柯
 cocaine	4	kә'kein	n. 可卡因, 古柯碱	[化] 可卡因; 古柯碱
@@ -9564,7 +9564,7 @@ cocalons	10	kәu'keilәns	大号茧, 大型茧
 cocarboxylase	10	'kәukɑ:'bɔksileis	n. 羧化辅酶	[化] 辅羧酶; 脱羧辅酶; 硫胺焦磷酸
 cocarcinogen	10	kәukә'sinәdʒәn	n. 助致癌原, 辅致癌物( 质)
 cocatalyst	10	kәu'kætәlist	助催化剂
-cocci	10	'kɔksai	分果爿(指果实), 球菌	[医] 球菌
+cocci	9	'kɔksai	分果爿(指果实), 球菌	[医] 球菌
 coccidia	10	kɔk'sidiә	coccidium的复数
 coccidiosis	10	kɔk,sidi'әusis	n. 球虫病	[医] 球虫病, 人体球虫病
 coccidiostat	10	kɔk,sidiә'stæt	n. 球虫抑制药
@@ -9624,55 +9624,55 @@ cockburn	7		n. (Cockburn)人名；(英)科伯恩；(德)科克布恩
 cockchafer	10	'kɒktʃeifә	n. 金龟
 cockcroft	8	'kәukrɔft	姓氏
 cockcrow	10	'kɔkkrәj	n. 鸡叫, 拂晓, 黎明
-cocked	8	kɔkt	a. 翘起的, 处于准备击发状态的, 竖起的
+cocked	5	kɔkt	a. 翘起的, 处于准备击发状态的, 竖起的
 cocker	8	'kɒkә	vt. 娇养, 溺爱, 放纵	n. 一种矮脚长耳猎犬, 斗鸡的人
-cockered	10	ˈkɔkəd	v. 娇养, 溺爱, 放纵( cocker的过去式和过去分词 )
+cockered	8	ˈkɔkəd	v. 娇养, 溺爱, 放纵( cocker的过去式和过去分词 )
 cockerel	7	'kɒkәrәl	n. 小公鸡
 cockerell	9		n. (Cockerell)人名；(英)科克雷尔	科克雷尔
 cockerill	9		n. (Cockerill)人名；(英)科克里尔
-cockering	10	ˈkɔkərɪŋ	v. 娇养, 溺爱, 放纵( cocker的现在分词 )
+cockering	8	ˈkɔkərɪŋ	v. 娇养, 溺爱, 放纵( cocker的现在分词 )
 cockermeg	10	'kɔkәme^	凹字楔, 长劈, 扁栓, 斜撑, 采煤工作面临时支柱
 cockermouth	9		科克茅斯（英国城市）
-cockers	10	ˈkɔkəz	n. 西班牙长耳猎犬, 喜好或举办斗鸡的人( cocker的名词复数 )
+cockers	8	ˈkɔkəz	n. 西班牙长耳猎犬, 喜好或举办斗鸡的人( cocker的名词复数 )
 cocket	10	'kɔkit	n. 海关之图记, 海关通行证
 cockeye	10	'kɔkai	a. 喝醉的, 扭曲的	n. 斜视
 cockeyed	8	'kɒkaid	a. 斗鸡眼的, 歪的, 荒唐的
 cockfight	9	'kɒkfait	n. 斗鸡
-cockfighting	10	'kɒkfaitiŋ	n. 斗鸡
-cockfights	10	'kɒkfaɪt	n. 斗鸡
+cockfighting	9	'kɒkfaitiŋ	n. 斗鸡
+cockfights	9	'kɒkfaɪt	n. 斗鸡
 cockhorse	10	.kɒk'hɒ:s	n. 木马	adv. 跨坐着
-cockier	10	ˈkɔki:ə	a. 狂妄自信的( cocky的比较级 )
+cockier	6	ˈkɔki:ə	a. 狂妄自信的( cocky的比较级 )	a. 骄傲的, 自大的, 太过自信的
 cockily	10	'kɒkili	adv. 趾高气扬地, 自高自大地
 cockiness	8	'kɒkinis	n. 骄傲自大
-cocking	9	'kɒkɪŋ	压簧杆; 拉紧; 扣紧
+cocking	5	'kɒkɪŋ	压簧杆; 拉紧; 扣紧
 cockle	8	'kɒkl	n. 鸟蛤, 鸟蛤壳, 小舟, 田间杂草, 褶皱	vi. 弄皱, 折皱, 起皱	vt. 使皱
 cockle-bur	10	'kɒk(ə)lbɜː	n. 苍耳子；苍耳属植物；芒刺类杂草
 cockleboat	10	'kɒklbәut	n. 轻舟, 小舟
 cocklebur	10	'kɒklbә:	n. 苍耳	[医] 苍耳属植物
 cockler	10	'kɒklər	贝类采集小船
-cockles	10	'kɒklz	n. 鸟蛤[海扇]壳( cockle的名词复数 ); <文>轻舟, 小船; 波纹; 皱皮
+cockles	8	'kɒklz	n. 鸟蛤[海扇]壳( cockle的名词复数 ); <文>轻舟, 小船; 波纹; 皱皮
 cockleshell	10	'kɔkl,ʃel	n. 鸟蛤壳, 轻舟
 cockleshells	10	'kɒkl,ʃel	n. 海扇；鸟蛤壳；小划艇
 cocklestairs	10	'kɔklsteәz	[复]n.[用作单或复]盘旋楼梯
 cocklifter	10	,kɔk'liftә	运垛机, 移堆机
-cockling	10	'kɒklɪŋ	绉面
+cockling	8	'kɒklɪŋ	绉面
 cockloft	10	'kɒklɒft	n. 小阁楼
 cockney	6	'kɒkni	n. 伦敦东区佬, 东伦敦话, 伦敦腔	a. 伦敦人的, 东伦敦话的
 cockneydom	10	'kɔknidәm	n. 伦敦佬, 伦敦佬聚居处
 cockneyese	10	,kɔkni'i:z	n. 伦敦方言
 cockneyfy	10	'kɔknifai	vt. 使带上伦敦派头(或腔调), 把...弄得花哨庸俗
 cockneyism	10	'kɔkniizәm	n. 伦敦佬派头, 伦敦方言中的语言现象
-cockneys	10	ˈkɔkni:z	n. （常大写）伦敦东区佬( cockney的名词复数 ); 伦敦佬; 伦敦东区土话; 伦敦土话
+cockneys	6	ˈkɔkni:z	n. （常大写）伦敦东区佬( cockney的名词复数 ); 伦敦佬; 伦敦东区土话; 伦敦土话
 cockpit	5	'kɒkpit	n. 驾驶员座舱, 战场
-cockpits	10	'kɒkpɪts	n. （飞机, 小船或赛艇的）驾驶室( cockpit的复数形式 ); 斗鸡场
+cockpits	5	'kɒkpɪts	n. （飞机, 小船或赛艇的）驾驶室( cockpit的复数形式 ); 斗鸡场
 cockroach	6	'kɒkrәutʃ	n. 蟑螂	[医] 蟑螂
-cockroaches	10	'kɒkrəʊtʃɪz	n. 蟑螂( cockroach的复数形式 )
+cockroaches	6	'kɒkrəʊtʃɪz	n. 蟑螂( cockroach的复数形式 )	n. 蟑螂	[医] 蟑螂
 cockscomb	10	'kɒkskәum	n. 鸡冠, 鸡冠花, 鸡冠帽
 cockscombs	10	'kɒkskəʊm	n. 鸡冠；鸡冠花；鸡冠帽
 cockshut	10	'kɔkʃʌt	n. <英方>黄昏,暮色
 cockspur	10	'kɒkspә:	n. 公鸡的距
 cocksucker	8		狗杂种, 浑蛋（通常指男人）
-cocksuckers	10	'kɔk,sʌkə	n. 混蛋；与男子进行口交者
+cocksuckers	8	'kɔk,sʌkə	n. 混蛋；与男子进行口交者
 cocksure	8	.kɒk'ʃuә	a. 确信的, 深信的, 过于自信的
 cockswain	10	'kɔkswein, 'kɔksәn	n. (=coxswain)舵手, 长船
 cocksy	10	'kɔksi	a. 傲慢的, 自负的
@@ -9706,10 +9706,10 @@ coconut shy	4	ˈkəukənʌt ʃai	n. 掷球击倒椰子游戏（玩者付钱, 胜
 coconut tree	4	ˈkəukənʌt tri:	n. 椰子树; 椰树
 coconut water	4	ˈkəukənʌt ˈwɔ:tə	n. 椰子汁
 cocoon	6	kә'ku:n	n. 茧	[医] 茧
-cocooned	10	kəˈku:nd	v. 茧, 蚕茧( cocoon的过去式和过去分词 )
+cocooned	6	kəˈku:nd	v. 茧, 蚕茧( cocoon的过去式和过去分词 )
 cocoonery	10	kә'ku:nәri	n. 养蚕室
-cocooning	10	kə'ku:nɪŋ	v. 茧, 蚕茧( cocoon的现在分词 ); 营茧; 结茧
-cocoons	10	kəˈku:nz	n. 茧, 蚕茧( cocoon的名词复数 )	v. 茧, 蚕茧( cocoon的第三人称单数 )
+cocooning	6	kə'ku:nɪŋ	v. 茧, 蚕茧( cocoon的现在分词 ); 营茧; 结茧
+cocoons	6	kəˈku:nz	n. 茧, 蚕茧( cocoon的名词复数 )	v. 茧, 蚕茧( cocoon的第三人称单数 )
 cocopan	10	'kәukәpәn	n. <南非>(在铁轨上行驶的)小型矿车,小型货车
 cocorico	10	,kәukә'ri:kәu	红尾冠雉
 cocotte	10	kɒ'kɒt	n. 妓女
@@ -9722,12 +9722,12 @@ cod	5	kɒd	n. 鳕, 欺骗, 愚弄	v. 欺骗, 愚弄
 coda	7	'kәudә	n. 尾音, 乐章结尾部, 结尾段
 codability	10	,kәjdә'bilәti	n. 编译成号码(或电码、密码等)的可能性
 codamine	10	'kәudәmi:n	可旦民碱
-codas	10	ˈkəʊdəz	n. 乐章结尾部, 完结部, 终曲( coda的复数形式 )
-codding	10	'kɒdɪŋ	捕鳕, 捕鳕业
+codas	7	ˈkəʊdəz	n. 乐章结尾部, 完结部, 终曲( coda的复数形式 )
+codding	5	'kɒdɪŋ	捕鳕, 捕鳕业
 coddle	7	'kɒdl	vt. 娇养, 溺爱, 用文火煮(蛋)
-coddled	9	ˈkɔdld	v. 悉心照料, 娇惯( coddle的过去式和过去分词 )
-coddles	10	ˈkɔdlz	v. 悉心照料, 娇惯( coddle的第三人称单数 )
-coddling	9	ˈkɔdlɪŋ	v. 悉心照料, 娇惯( coddle的现在分词 )
+coddled	7	ˈkɔdld	v. 悉心照料, 娇惯( coddle的过去式和过去分词 )
+coddles	7	ˈkɔdlz	v. 悉心照料, 娇惯( coddle的第三人称单数 )
+coddling	7	ˈkɔdlɪŋ	v. 悉心照料, 娇惯( coddle的现在分词 )
 code	2	kәud	n. 代码, 密码, 法规, 法典	vt. 把...编码	[计] 代码
 code of behavior	2		行为准则
 code of conduct	2	kəud ɔv kənˈdʌkt	行动守则, 管理法典
@@ -9738,7 +9738,7 @@ code-switching	10	'kәjd'switʃiŋ	代码转换
 codebook	9	'kəʊdbʊk	n. 电报密码本
 codebreaker	10	'kəʊdbreɪkər	n. 电码译员
 codec	9		[计] 编码译码器
-coded	6	'kәudid	a. 编码的；电码的；译成电码的
+coded	2	'kәudid	a. 编码的；电码的；译成电码的
 codefendant	10	'kәudi'fendәnt	n. 共同被告
 codehydrase	10	,kәudi'haidreis	辅脱氢酶
 codeine	8	'kәudi:in	n. 可卡因, 可待因	[化] 可待因
@@ -9753,22 +9753,22 @@ codetta	10	kәu'detә	n. 小尾声
 codex	7	'kәudeks	n. 手抄本, 法典, 药典	[计] 编译码器, 压缩/解压程序
 codfish	8	'kɒdfiʃ	n. 鳕
 codger	8	'kɒdʒә	n. 怪人, 家伙
-codgers	10	ˈkɔdʒəz	n. <俗>怪（老）人, 有怪癖的（老）人( codger的复数形式 )
-codices	10	'kәjdisi:z	n. 法律(codex的复数)
+codgers	8	ˈkɔdʒəz	n. <俗>怪（老）人, 有怪癖的（老）人( codger的复数形式 )
+codices	7	'kәjdisi:z	n. 法律(codex的复数)	n. 手抄本, 法典, 药典	[计] 编译码器, 压缩/解压程序
 codicil	8	'kɒdisil	n. 遗嘱的附录, 附录	[经] 遗嘱更改
 codicillary	10	.kɒdi'silәri	a. 遗嘱附录的	[法] 遗嘱附录
-codicils	10	ˈkɔdəsɪlz	n. 遗嘱的附件( codicil的复数形式 )
+codicils	8	ˈkɔdəsɪlz	n. 遗嘱的附件( codicil的复数形式 )	n. 遗嘱的附录, 附录	[经] 遗嘱更改
 codicology	10	,kәjdi'kɔlәdʒi	n. 手稿学
 codifferential	10	'kәu,difә'renʃiәl	上微分
 codifiability	10	kɒdɪfaɪə'bɪlɪtɪ	编码可能性
 codification	8	.kәudifi'keiʃәn	n. 法典编纂	[经] 编纂, 整理, 编号
-codified	8	ˈkɔdɪˌfaɪd	v. 把（法律）编成法典( codify的过去式和过去分词 )
-codifies	10	ˈkɔdɪˌfaɪz	n. 把（法律）编成法典( codify的名词复数 )	v. 把（法律）编成法典( codify的第三人称单数 )
+codified	6	ˈkɔdɪˌfaɪd	v. 把（法律）编成法典( codify的过去式和过去分词 )
+codifies	6	ˈkɔdɪˌfaɪz	n. 把（法律）编成法典( codify的名词复数 )	v. 把（法律）编成法典( codify的第三人称单数 )
 codify	6	'kәudifai	vt. 编成法典	[法] 使成文法化, 编成法典, 编纂
-codifying	10	ˈkɔdɪˌfaɪŋ	v. 把（法律）编成法典( codify的现在分词 )
+codifying	6	ˈkɔdɪˌfaɪŋ	v. 把（法律）编成法典( codify的现在分词 )
 codilla	10	kə'dɪlə	n. 亚麻下脚纤维
 codimension	10	'kәu,dai'menʃәn	余维数
-coding	6	'kәudiŋ	n. 译码	[计] 编码
+coding	2	'kәudiŋ	n. 译码	[计] 编码
 codirectional	10	,kәudi'rekʃәnәl	平行的
 codiscoverer	10	kəʊdi:s'kʌvərər	n. 共同发现者
 codissolved	10	'kәu,di'zɔlvd	共溶的
@@ -9800,10 +9800,10 @@ coef	10	'kəʊf	abbr. coefficient 系数
 coefficient	4	kәui'fiʃәnt	n. 系数	[计] 系数
 coefficient of drag	4	ˌkəʊəˈfɪʃənt ɔv dræɡ	阻力系数
 coefficient of reflection	4	ˌkəʊəˈfɪʃənt ɔv riˈflekʃən	反射系数
-coefficients	10	kəʊɪ'fɪʃənts	n. 系数( coefficient的复数形式 ); （测定某种质量或变化过程的）率; 程度
+coefficients	4	kəʊɪ'fɪʃənts	n. 系数( coefficient的复数形式 ); （测定某种质量或变化过程的）率; 程度
 coehorn	10	'ku:hɔ:n	n. 掷弹筒
 coelacanth	9	'si:lәkænθ	n. 腔棘鱼类的鱼	a. 腔棘鱼类的
-coelacanths	10	'siːləkænθ	n. 腔棘鱼	a. 腔棘鱼类的
+coelacanths	9	'siːləkænθ	n. 腔棘鱼	a. 腔棘鱼类的
 coelanaglyphic	10	si:'lænә,^lifik	空心浮雕
 coelarium	10	si'leәriәm	体腔膜, 间皮, 体腔上皮
 coelenchyme	10	si:'lenkimә	体腔间叶细胞
@@ -9855,10 +9855,10 @@ coequal	10	kәu'i:kwәl	a. 同等的	n. 相互同等的人(或事)
 coequality	10	kәui:'kwɒliti	n. 同等, 同权, 同地位
 coequally	10	kə'ʊi:kwəlɪ	adv. 平等地
 coerce	6	kәu'ә:s	vt. 强制, 强迫
-coerced	8	kəʊˈɜ:st	v. 迫使做( coerce的过去式和过去分词 ); 强迫; （以武力、惩罚、威胁等手段）控制; 支配
-coerces	10	kəʊˈɜ:siz	v. 迫使做( coerce的第三人称单数 ); 强迫; （以武力、惩罚、威胁等手段）控制; 支配
+coerced	6	kəʊˈɜ:st	v. 迫使做( coerce的过去式和过去分词 ); 强迫; （以武力、惩罚、威胁等手段）控制; 支配
+coerces	6	kəʊˈɜ:siz	v. 迫使做( coerce的第三人称单数 ); 强迫; （以武力、惩罚、威胁等手段）控制; 支配
 coercible	10	kәu'ә:sibl	a. 可强迫的, 可威压的	[医] 可凝结的, 可压凝的(气体)
-coercing	10	kəʊ'ɜ:sɪŋ	v. 迫使做( coerce的现在分词 ); 强迫; （以武力、惩罚、威胁等手段）控制; 支配
+coercing	6	kəʊ'ɜ:sɪŋ	v. 迫使做( coerce的现在分词 ); 强迫; （以武力、惩罚、威胁等手段）控制; 支配
 coercion	5	kәu'ә:ʃәn	n. 强迫, 威压, 高压统治	[法] 强迫, 强制, 高压统治
 coercionary	10	kәu'ә:ʃәnәri	a. 强制的, 强压的, 强迫的
 coercionist	10	kәu'ә:ʃәnist	n. 高压统治论者, 强制主义者
@@ -9883,11 +9883,11 @@ coevolution	8	,kәji:vә'lju:ʃәn	n. [生]共同进化
 coevolutionary	9		a. 共同进化的(coevolution的变形)
 coexecutor	10	.kәuig'zekjutә	n. 共同执行人	[法] 共同执行, 共同受托人
 coexist	5	.kәuig'zist	vi. 共存
-coexisted	10	ˈkəuiɡˈzistid	v. 同时共存, 和平共处( coexist的过去式和过去分词 )
+coexisted	5	ˈkəuiɡˈzistid	v. 同时共存, 和平共处( coexist的过去式和过去分词 )
 coexistence	6	.kәuig'zistәns	n. 共存, 和平共处, 并立
 coexistent	9	kәuig'zistәnt	a. 同时共存的, 和平共处的
-coexisting	9	ˈkəuiɡˈzistɪŋ	v. 同时共存, 和平共处( coexist的现在分词 )
-coexists	10	ˈkəuiɡˈzists	v. 同时共存, 和平共处( coexist的第三人称单数 )
+coexisting	5	ˈkəuiɡˈzistɪŋ	v. 同时共存, 和平共处( coexist的现在分词 )
+coexists	5	ˈkəuiɡˈzists	v. 同时共存, 和平共处( coexist的第三人称单数 )
 coexponent	10	,kәueks'pәunәnt	余指数
 coextend	10	.kәuik'stend	v. (使)作同等扩张, (使)作同等延伸
 coextension	10	.kәuik'stenʃәn	n. 同等扩张, 同等延伸
@@ -9929,20 +9929,20 @@ coffeecake	9	'kɔfikeik	n. 咖啡糕(一种常在喝咖啡时吃的松软糕点)
 coffeehouse	7		n. 咖啡馆
 coffeemaker	8	'kɔfi,meikә(r)	n. <美>煮咖啡器,咖啡壶
 coffeepot	8	'kɑfipɔt	n. 咖啡壶, 小饭店, 午餐柜
-coffees	10	ˈkɔfiz	n. 咖啡豆( coffee的复数形式 ); 咖啡粉; （一杯）咖啡
+coffees	2	ˈkɔfiz	n. 咖啡豆( coffee的复数形式 ); 咖啡粉; （一杯）咖啡
 coffeinum	10	'kɔfiinәm	咖啡因, 咖啡碱
 coffer	6	'kɒfә	n. 保险箱, 金库	vt. 把...锁进箱子
 cofferdam	9	'kɔfәdæm	n. 围堰, 隔离舱, 潜水箱
 coffered	9	'kɒfə	n. 围堰；保险箱；金库；资金	vt. 把…放进箱柜；用平顶镶板装饰
 cofferer	10	'kɒfə	n. (存放金钱或贵重物品的)箱子, 柜, 保险箱；[复数]金库；财源；资金	vt. 把…装入箱内；把…珍藏起来；用花格镶板装饰, 为(拱顶、天花板等)设计花格镶板
-coffering	10	'kɔfәriŋ	n. 格子平顶
+coffering	6	'kɔfәriŋ	n. 格子平顶
 coffey	9	'kɔfi	n. 科菲（姓氏）
 coffie	10	'kɔfl	n. 系成一串的人(或牲口), 连锁着被驱赶的一队奴隶
 coffin	4	'kɒfin	n. 棺材, 灵柩	vt. 把...装进棺材
 coffin corner	4	ˈkɔ:fɪn ˈkɔ:nə	危角
 coffin nail	4	ˈkɔ:fɪn neil	香烟
 coffinite	10	'kɔfinait	n. 水砖矿
-coffins	10	ˈkɔ:fɪnz	n. 棺材( coffin的名词复数 ); 使某人早亡[死, 完蛋, 垮台等]之物
+coffins	4	ˈkɔ:fɪnz	n. 棺材( coffin的名词复数 ); 使某人早亡[死, 完蛋, 垮台等]之物
 coffle	10	'kɔfl	n. (连锁着的)一队奴隶/一群兽类	vt. 把...连锁在一起
 coffret	10	'kɔfrit	小保险箱
 cofibration	10	,kәufi'breiʃәn	上纤维化
@@ -9966,19 +9966,19 @@ cogent	7	'kәudʒәnt	a. 使人首肯的, 使人信服的, 中肯切题的	[法]
 cogently	8	'kəʊdʒəntlɪ	adv. 痛切地, 中肯地
 cogeoid	10	'kɔdʒiɔid	虚拟大地水准面, 调整大地水准面
 coggea	10	'kɔ^i:	用榫头连接
-cogged	10	kɒgd	a. 有齿轮的
+cogged	7	kɒgd	a. 有齿轮的
 coggle	10	'kɔ^әl	成边器
 cogitable	10	'kɒdʒitәbl	a. 可以思考的, 可思维的
 cogitate	9	'kɒdʒiteit	v. 思考, 考虑
-cogitated	10	ˈkɔdʒɪˌteɪtid	v. <正>认真思考, 深思熟虑( cogitate的过去式和过去分词 )
-cogitates	10	ˈkɔdʒɪˌteɪts	v. <正>认真思考, 深思熟虑( cogitate的第三人称单数 )
-cogitating	10	ˈkɔdʒɪˌteɪtɪŋ	v. <正>认真思考, 深思熟虑( cogitate的现在分词 )
+cogitated	9	ˈkɔdʒɪˌteɪtid	v. <正>认真思考, 深思熟虑( cogitate的过去式和过去分词 )
+cogitates	9	ˈkɔdʒɪˌteɪts	v. <正>认真思考, 深思熟虑( cogitate的第三人称单数 )
+cogitating	9	ˈkɔdʒɪˌteɪtɪŋ	v. <正>认真思考, 深思熟虑( cogitate的现在分词 )
 cogitation	9	,kɔdʒi'teiʃәn	n. 考虑, 思想, 深思
 cogitative	10	'kɒdʒitәtiv	a. 深思熟虑的, 有思考能力的
 cogitator	10	'kɒdʒiteitә	n. 深思熟虑的人
 cogito	10	ˈkɔdʒitəu	n. <拉>我思故我在
 cognac	7	'kәunjæk	n. 科捏克上等白兰地	[医] 法国白兰地
-cognacs	10	ˈkəunjæks	n. 白兰地酒的一种（产于法国的柯纳克）( cognac的复数形式 )
+cognacs	7	ˈkəunjæks	n. 白兰地酒的一种（产于法国的柯纳克）( cognac的复数形式 )
 cognate	8	'kɔ^neit	a. 同族的, 同语系的, 同词源的, 母族的, 同性质的, 同类的, 同种的	n. 亲族, 同语系的语言, 同词源的词, 同性质的东西, 同源物	[计] 同性质的, 同类的, 同语族的
 cognateness	10	kɒɡ'neɪtenəs	n. 同源性
 cognation	10	kɒg'neiʃәn	n. 同族, 同源, 同根
@@ -10014,16 +10014,16 @@ cognovit	10	kɔ^'nәuvit	n. 被告承认书, 具结	[法] 被告自认者, 具�
 cogongrass	10	'kɔ^әn,^rɑ:s	白茅（茅针）
 cograft	10	kәu'^rɑ:ft	共接枝
 cogroup	10	kәu'^ru:p	上群
-cogs	10	kɔgz	n. （用假骰子）欺骗, 行贿( cog的名词复数 ); （大机构中的）无足轻重的成员	v. （用假骰子）欺骗, 行贿( cog的第三人称单数 ); （大机构中的）无足轻重的成员
+cogs	7	kɔgz	n. （用假骰子）欺骗, 行贿( cog的名词复数 ); （大机构中的）无足轻重的成员	v. （用假骰子）欺骗, 行贿( cog的第三人称单数 ); （大机构中的）无足轻重的成员
 cogwheel	10	'kɒghwi:l	n. 钝齿轮, 嵌齿轮
 cogwood	10	'kɔ^wud	绿木枣
 cohabit	7	kәu'hæbit	vi. 同居	[法] 同居
 cohabitant	10	kәj'hæbitәnt	n. 同居者	[法] 同居者
 cohabitation	7	,kәuhæbi'teiʃәn	[医] 同居
-cohabited	10	kəʊˈhæbɪtid	v. （未婚者）同居( cohabit的过去式和过去分词 )
+cohabited	7	kəʊˈhæbɪtid	v. （未婚者）同居( cohabit的过去式和过去分词 )
 cohabitee	9	kəu,hæbi'ti:	n. (未婚)同居者,同栖者 [亦作 cohabitant, cohabitor]
-cohabiting	9	kəʊˈhæbɪtɪŋ	v. （未婚者）同居( cohabit的现在分词 )
-cohabits	10	kəʊˈhæbɪts	v. （未婚者）同居( cohabit的第三人称单数 )
+cohabiting	7	kəʊˈhæbɪtɪŋ	v. （未婚者）同居( cohabit的现在分词 )
+cohabits	7	kəʊˈhæbɪts	v. （未婚者）同居( cohabit的第三人称单数 )
 coheir	10	'kәu'eә	n. 共同继承人	[法] 共同继承人
 coheiress	10	'kәu'eәris	n. 女性共同继承人	[法] 共同女继承人
 coheirship	10	kəʊ'heərʃɪp	共同继承
@@ -10050,7 +10050,7 @@ cohobated	10	'kəʊhəʊ,beɪt	vt. 再蒸馏
 cohobating	10	'kəʊhəʊ,beɪt	vt. 再蒸馏
 cohoe	10	'kәjhәj	n. (=coho salmon)银大马哈鱼(原产于太平洋海域)
 cohort	5	'kәuhɒ:t	n. 一群；步兵大队；支持者；共同特点的一群人
-cohorts	10	'kəʊhɔ:ts	n. 军团; （古罗马军队的）步兵大队( cohort的复数形式 ); 一群人; 同伙; 支持者
+cohorts	5	'kəʊhɔ:ts	n. 军团; （古罗马军队的）步兵大队( cohort的复数形式 ); 一群人; 同伙; 支持者
 cohosh	8	'kәjhɔʃ	[医] 升麻类药草(指多种毛莨科植物)
 cohousing	10	kəu'hauziŋ	n. 公共住宅；共住
 cohune	10	kәu'hu:n	n. 羽状叶棕榈树(产于热带美洲),巴西棕
@@ -10061,10 +10061,10 @@ coifed	10	kɔift	v. 盖以头巾, 戴紧帽( coif的过去式和过去分词 )
 coiffed	9	k'wɑ:feɪd	v. 盖以头巾, 戴紧帽( coif的过去式和过去分词 )
 coiffeur	10	kwɑ:'fә:	n. 男理发师
 coiffeuse	10	kwɑ:'f\\\\:z	n. <法>(为女子做头发的)女理发师
-coiffing	10	kɔifɪŋ	v. 盖以头巾, 戴紧帽( coif的现在分词 )
+coiffing	8	kɔifɪŋ	v. 盖以头巾, 戴紧帽( coif的现在分词 )
 coiffure	8	kwɑ:'fjuә	n. 头发式样, 妇女的发式, 头饰	vt. 把(头发)做成某种式样
-coiffures	10	kwɑ:ˈfjuəz	n. 以头饰戴的( coiffure的名词复数 )
-coifs	10	kɔifs	v. 盖以头巾, 戴紧帽( coif的第三人称单数 )
+coiffures	8	kwɑ:ˈfjuəz	n. 以头饰戴的( coiffure的名词复数 )
+coifs	8	kɔifs	v. 盖以头巾, 戴紧帽( coif的第三人称单数 )
 coign	10	kɒin	n. 突出之角, 隅, 隅石
 coigue	10	kɔi'^ei	南方假山毛榉
 coil	5	kɒil	n. 线圈, 盘绕, 骚动, 卷	vt. 盘绕, 卷
@@ -10072,11 +10072,11 @@ coil-over	10	'kɔɪl'əʊvər	螺簧与减振器同心布置
 coil-spring	10	'kɔɪlspr'ɪŋ	螺旋形弹簧; 螺簧
 coila	10	'kɔilә	关接头
 coilanaglyph	10	,kɔil'ænә^lif	浅浮雕
-coiled	7	kɔild	v. 将…卷[盘]成圈或螺旋形( coil的过去式和过去分词 ); （使）缠绕, 盘绕
+coiled	5	kɔild	v. 将…卷[盘]成圈或螺旋形( coil的过去式和过去分词 ); （使）缠绕, 盘绕
 coiler	10	'kɔilә	蛇形管
 coilia	10	'kɔiliә	凤鲚, 凤尾鱼
-coiling	9	'kɔiliŋ	[医] 螺旋
-coils	10	kɔilz	n. 卷；线圈（coil的复数）
+coiling	5	'kɔiliŋ	[医] 螺旋
+coils	5	kɔilz	n. 卷；线圈（coil的复数）	n. 线圈, 盘绕, 骚动, 卷	vt. 盘绕, 卷
 coimage	10	kәu'imidʒ	余象, 上象
 coin	3	kɒin	n. 硬币, 金钱, 货币	vt. 铸币, 创造, 杜撰
 coin a word	3		创造新字
@@ -10088,20 +10088,20 @@ coin slot	4	kɔin slɔt	投币孔
 coin-op	10	'kɔinɔp	n. (投入硬币机器即自行开动的)自动洗衣店
 coin-operated	10	'kɔin,ɔpәreitid	a. 投入硬币即发生作用的
 coinage	6	'kɒinidʒ	n. 造币	[经] 造币, 货币制度
-coinages	10	ˈkɔɪnɪdʒz	n. 货币制度( coinage的复数形式 )
+coinages	6	ˈkɔɪnɪdʒz	n. 货币制度( coinage的复数形式 )	n. 造币	[经] 造币, 货币制度
 coincide	4	.kәuin'said	vi. 一致, 符合	[化] 重合
 coincide with	4		符合
-coincided	10	ˌkəuinˈsaidid	v. 两件或更多的事情同时发生( coincide的过去式和过去分词 ); 想法、意见等相同; 相符; 极为类似
+coincided	4	ˌkəuinˈsaidid	v. 两件或更多的事情同时发生( coincide的过去式和过去分词 ); 想法、意见等相同; 相符; 极为类似
 coincidence	4	kәu'insidәns	n. 巧合, 同时发生	[电] 符合计数器
-coincidences	10	kə'ʊɪnsɪdənsɪz	n. （令人吃惊的）巧合( coincidence的复数形式 ); （意见等的）相同; 同时存在; 并存
+coincidences	4	kə'ʊɪnsɪdənsɪz	n. （令人吃惊的）巧合( coincidence的复数形式 ); （意见等的）相同; 同时存在; 并存
 coincident	8	kәu'insidәnt	a. 一致的, 符合的, 同时发生的
 coincidental	7	kәuinsi'dentәl	a. 一致的, 符合的, 巧合的
 coincidentally	6		adv. 巧合地；一致地
 coincidently	9		adv. 巧合地
-coincides	10	ˌkəuinˈsaidz	v. 两件或更多的事情同时发生( coincide的第三人称单数 ); 想法、意见等相同; 相符; 极为类似
-coinciding	10	ˌkəuinˈsaidɪŋ	v. 两件或更多的事情同时发生( coincide的现在分词 ); 想法、意见等相同; 相符; 极为类似
+coincides	4	ˌkəuinˈsaidz	v. 两件或更多的事情同时发生( coincide的第三人称单数 ); 想法、意见等相同; 相符; 极为类似
+coinciding	4	ˌkəuinˈsaidɪŋ	v. 两件或更多的事情同时发生( coincide的现在分词 ); 想法、意见等相同; 相符; 极为类似
 coinduced	10	,kәuin'dju:st	余导出的
-coined	10	kɔind	v. 制造硬币( coin的过去式和过去分词 ); 创造
+coined	3	kɔind	v. 制造硬币( coin的过去式和过去分词 ); 创造
 coiner	10	'kɒinә	n. 造币者, 伪造货币者, 创造者	[法] 造币者, 制造伪币者
 coinfect	10	kəuin'fekt	vt. (两种致命的微生物)同时感染(或传染) [亦作 co-infect]
 coinfection	9	'kɔɪnfekʃən	同时感染
@@ -10128,17 +10128,17 @@ coitus	8	'kәjitәs	n. 性交, 交媾	[医] 性交, 交媾
 cojones	9	kəuˈhəunəs	n. <西>睾丸； 通气, 胆量
 cokability	10	kәukә'biliti	(可)焦化性
 coke	5	kәuk	n. 可口可乐, 焦炭	v. (使)成焦炭
-coked	10	'kəʊkt	受麻醉品刺激的
+coked	5	'kəʊkt	受麻醉品刺激的
 cokehead	10	'kәjkhed	n. <美俚>可卡因瘾君子
 cokeite	10	'kәukait	天然焦
 coker	8	'kәukә	[建] 炼焦器
 cokernel	10	'kәukәnәl	上核, 余核
 cokernut	10	'kәukәnʌt	n. 椰子
 cokery	10	'kәukәri	n. (=coke oven)焦炭炉, 炼焦炉
-cokes	10	kәuks	n. 焦炭；焦煤；炭焦；薄锡层镀锡薄钢板
+cokes	5	kәuks	n. 焦炭；焦煤；炭焦；薄锡层镀锡薄钢板
 cokeslet	10	'kәukslit	领盘
 cokey	10	'kәjki	n. 可卡因瘾君子
-coking	10	'kәukiŋ	n. 烧焦, 焦化	a. 烧焦的, 粘结的
+coking	5	'kәukiŋ	n. 烧焦, 焦化	a. 烧焦的, 粘结的
 cokuloris	10	,kɔkә'lɔ:ris	n. [电影](置于灯光和摄影机之间遮挡眩光的)调光板
 col	4	kɒl	n. 出口, 山坳	[计] 列
 col.	7		[医] 漉过, 滤过
@@ -10150,7 +10150,7 @@ colalin	10	'kәulәlin	(=cholic acid)胆酸
 colalloy	10	'kәulәlɔi	考拉洛铝镁合金
 colamine	10	'kәulәmin	(=cholamine)胆胺； 2-羟乙胺
 colander	7	'kʌlәndә	n. 滤器	[建] 滤器
-colanders	10	ˈkʌləndəz	n. 滤锅, 漏勺( colander的复数形式 )
+colanders	7	ˈkʌləndəz	n. 滤锅, 漏勺( colander的复数形式 )
 colatein	10	'kɔlәtein	可拉酚
 colathar	10	kә'læθә	研磨膏
 colatin	10	'kәulәtin	可拉精； 可拉单宁
@@ -10221,7 +10221,7 @@ coleospastia	10	,kәuliә'spæstiә	阴道痉孪
 coleostenosis	10	,kәuliәsti'nәusis	阴道狭窄
 coleraine	6		n. (Coleraine)人名；(英)科尔雷因	科尔雷恩
 coleridge	4	'kәulridʒ	姓氏
-coles	7	kәuls	[医] 阴茎
+coles	5	kәuls	[医] 阴茎
 coleseed	10	'kәulsi:d	n. 油菜籽
 coleslaw	7	'kәulslɒ:	n. 酸卷心菜丝(凉拌生菜)
 coleta	10	kә'leitә	n. (斗牛士用作职业标志的)辫子
@@ -10267,50 +10267,50 @@ coll	9		n. 胶原；胶质（等于colloid）
 collaborate	4	kә'læbәreit	vi. 合作, 勾结	[法] 合作, 合著, 通敌
 collaborate on	4		在……方面合作
 collaborate with	4		合作, 协作
-collaborated	10	kəˈlæbəˌreɪtid	v. 合作( collaborate的过去式和过去分词 ); 勾结叛国
-collaborates	10	kəˈlæbəˌreɪts	v. 合作( collaborate的第三人称单数 ); 勾结叛国
+collaborated	4	kəˈlæbəˌreɪtid	v. 合作( collaborate的过去式和过去分词 ); 勾结叛国
+collaborates	4	kəˈlæbəˌreɪts	v. 合作( collaborate的第三人称单数 ); 勾结叛国
 collaborateur	10	kә,læbәrә't\\\\:(r)	n. 合作者
-collaborating	9		n. 协作；合作
+collaborating	4		n. 协作；合作
 collaboration	4	kә.læbә'ræʃәn	n. 合作, 勾结	[法] 通敌卖国者, 奸细
 collaborationism	10	kә,læbә'reiʃәnizәm	n. 鼓吹与敌人合作, 通敌(行为)
 collaborationist	9	kә.læbә'reiʃәnist	n. 通敌者
 collaborative	4	kә'læbәreitiv	a. 合作的, 协作的
 collaboratively	9	kə'læbərətivli	adv. 合作地；协作地
 collaborator	5	kә'læbәreitә	n. 合干者, 合作者, 通敌者	[法] 合作者, 协助者, 勾结者
-collaborators	10	kə'læbəreɪtəz	n. 协作者, 合作者, 勾结者( collaborator的复数形式 )
+collaborators	5	kə'læbəreɪtəz	n. 协作者, 合作者, 勾结者( collaborator的复数形式 )
 collage	6	kɒ'lɑ:ʒ	n. 拼贴画
-collaged	9		vt. 拼贴（collage的过去式与过去分词形式）
+collaged	6		vt. 拼贴（collage的过去式与过去分词形式）
 collagen	6	'kɒlәdʒin	n. 胶原	[化] 骨胶原; 胶原
-collages	10	kəʊˈlɑ:ʒz	n. 拼贴画( collage的复数形式 ); 杂烩
+collages	6	kəʊˈlɑ:ʒz	n. 拼贴画( collage的复数形式 ); 杂烩
 collagraph	10	'kɔlә^rɑ:f	抽象派美术画
 collapsar	10	kә'læpsɑ:	n. 为blackhole之别称,黑洞
 collapse	3	kә'læps	n. 崩溃, 倒塌, 虚脱	vi. 倒塌, 崩溃, 瓦解	vt. 使倒塌, 折叠	[计] 折叠
 collapse into	3		崩溃为…,瓦解为…,坍塌成…
-collapsed	7		a. 倒塌的；暴跌的；收缩的；倾陷了的
+collapsed	3		a. 倒塌的；暴跌的；收缩的；倾陷了的
 collapsible	7	kә'læpsibl	a. 可折叠的	[建] 可收缩的, 可折叠的
-collapsing	7	kә'læpsiŋ	v. 压扁；折叠；崩溃；塌陷（collapse的ing形式）
+collapsing	3	kә'læpsiŋ	v. 压扁；折叠；崩溃；塌陷（collapse的ing形式）
 collar	4	'kɒlә	n. 衣领, 颈圈	vt. 控制, 扭住衣领, 给...装上领子
 collar cell	4	ˈkɔlə sel	襟细胞; 领细胞
 collar work	4		n. 艰巨的工作
 collar-bone	10	'kɒlərb'əʊn	n. 锁骨
 collarband	10	'kɒlәbænd	n. 领子
 collarbone	7	'kɒlәbәun	n. 锁骨	[医] 锁骨
-collarbones	10	ˈkɔləbəunz	n. 锁骨( collarbone的复数形式 )
+collarbones	7	ˈkɔləbəunz	n. 锁骨( collarbone的复数形式 )	n. 锁骨	[医] 锁骨
 collard	7	'kɔlәd	n. [植]羽衣甘蓝
 collards	8	'kɒlɑːd	n. 羽衣甘蓝
 collare	8	'kɔlә	后颈
-collared	9		a. 有领圈的, 上了轭/颈圈的, (肉)成卷的
+collared	8		a. 有领圈的, 上了轭/颈圈的, (肉)成卷的
 collarette	10	,kɔlә'ret	n. (亚麻布或皮制)女用衣领/披肩	[医] 蜀黍红疹颈圈; 睫状区
 collarine	10	'kɔlәrin	柱颈
 collarless	9	'kɔlәlis	a. 无领的, 无轭/颈圈的
 collarwork	10	'kɔlәw\\\\:k	n. 艰巨的工作
 collate	6	kә'leit	vt. 校对, 校勘	[计] 整理
-collated	10	kəˈleɪtid	v. 校对( collate的过去式和过去分词 ); 整理; 核对; 整理（文件或书等）
+collated	6	kəˈleɪtid	v. 校对( collate的过去式和过去分词 ); 整理; 核对; 整理（文件或书等）
 collateral	5	kә'lætәrәl	a. 并行的, 附随的, 旁系的	n. 旁系亲属, 担保品
 collateralize	10	kә'lætәrәlaiz	v. 以...作抵押
 collateralized	9	kəˈlætərəlaizd	v. 以…作抵押( collateralize的过去式和过去分词 )
 collateralizing	10	kəˈlætərəlaizɪŋ	v. 以…作抵押( collateralize的现在分词 )
-collates	10	kəˈleɪts	v. 校对( collate的第三人称单数 ); 整理; 核对; 整理（文件或书等）
+collates	6	kəˈleɪts	v. 校对( collate的第三人称单数 ); 整理; 核对; 整理（文件或书等）
 collation	8	kɔ'leiʃәn	n. 核对, 小吃, 斋日的点心, 茶点, 零食, (牧师职位的)委任	[计] 整理
 collationer	10	kə'leɪʃ(ə)n	n. 校对, 核对；整理；(对书卷号码、编页等的)核实, 配页
 collations	10	kə'leɪʃ(ə)n	n. 校对；斋日的点心；牧师职务
@@ -10318,7 +10318,7 @@ collative	10	kɔ'leitiv	a. 校勘的, 整理的
 collator	10	kɒ'leitә	n. 校勘者, 校对者, (装订前)检点印张者	[计] 整理程序; 整理机
 collatoria	10	,kɔlә'tɔriә	粘管孔
 colleague	2	'kɒli:g	n. 同事, 同僚
-colleagues	8		n. 同事；同行（colleague的复数）
+colleagues	2		n. 同事；同行（colleague的复数）	n. 同事, 同僚
 colleagueship	10	'kɒliːɡʃɪp	n. 共事, 同事关系
 collect	2	kә'lekt	v. 收集, 聚集, 集中, 搜集	a. 由收到者付款的	adv. 由收到者付款地
 collect call	2	kəˈlekt kɔ:l	n. 对方付费电话
@@ -10326,11 +10326,11 @@ collect material	2		收集资料
 collect stamp	3		集邮
 collectable	8	kә'lektib(ә)l	a. 可收集的, 可搜集的, 可征收的
 collectanea	10	,kɔlek'tɑ:njә	n. 文选, 文集
-collected	6	kә'lektid	a. 收集成的, 镇定的
+collected	2	kә'lektid	a. 收集成的, 镇定的
 collectible	7		a. 可收集的, 可搜集的, 可征收的	[经] 可收回的
 collectibles	7	kəˈlektəbəlz	n. 可收集的, 可代收的( collectible的名词复数 )
 collectin	10	kə'lektɪn	胶原凝集素
-collecting	6	kəˈlektɪŋ	v. 收集( collect的现在分词 ); 收到; 收藏; 聚积
+collecting	2	kəˈlektɪŋ	v. 收集( collect的现在分词 ); 收到; 收藏; 聚积
 collection	2	kә'lekʃәn	n. 收集, 采集, (一批)收藏品, 募捐	[医] 收集; 收集品, 标本
 collection plate	2		奉献盘（教堂中的）
 collective	3	kә'leiktiv	a. 集体的, 聚集的, 共同的	[医] 集体的, 集合的
@@ -10338,7 +10338,7 @@ collective mark	3	kəˈlektiv mɑ:k	集体商标
 collective noun	4	kəˈlektiv naun	n. 集合名词
 collective unconscious	4	kəˈlektiv ʌnˈkɔnʃəs	集体无意识
 collectively	5		adv. 集合, 聚合性, 共同, 集体主义, 集团, 集体
-collectives	10	kəˈlektivz	n. 集体( collective的复数形式 )
+collectives	3	kəˈlektivz	n. 集体( collective的复数形式 )	a. 集体的, 聚集的, 共同的	[医] 集体的, 集合的
 collectivisation	9	kә,lektivai'zeiʃәn; - vi'z-	n. <主英> =collectivization
 collectivise	10	kә'lektivaiz	vt.<主英>= collectivize
 collectivism	8	kә'lektivizm	n. 集体主义(制度)	[经] 集体主义
@@ -10347,17 +10347,17 @@ collectivistic	9	kә.lekti'vistik	a. 集体主义的
 collectivity	8	.kɒlek'tiviti	n. 集体性, 总体, 集体
 collectivization	8	kә,lektivai'zeiʃәn; -vi'z-	n. 集体化
 collectivize	9	kә'lektivaiz	vt. 使集体化
-collectivized	10	kəˈlektəˌvaɪzd	v. 使公有化, 使集体化( collectivize的过去式和过去分词 )
-collectivizes	10	kəˈlektəˌvaɪziz	n. 使公有化, 使集体化( collectivize的名词复数 )	v. 使公有化, 使集体化( collectivize的第三人称单数 )
+collectivized	9	kəˈlektəˌvaɪzd	v. 使公有化, 使集体化( collectivize的过去式和过去分词 )
+collectivizes	9	kəˈlektəˌvaɪziz	n. 使公有化, 使集体化( collectivize的名词复数 )	v. 使公有化, 使集体化( collectivize的第三人称单数 )
 collectivizing	10	kəˈlektəˌvaɪzɪŋ	v. 使公有化, 使集体化( collectivize的现在分词 )
 collector	3	kә'lektә	n. 收集家, 收取款项的人	[化] 集电极; 捕收剂
 collector's item	3		n. 收藏家收集的对象
 collectorate	10	kә'lektәrit	n. 收税员的职位及管区
-collectors	10	kə'lektəz	n. 收集者, 收取者( collector的复数形式 )
+collectors	3	kə'lektəz	n. 收集者, 收取者( collector的复数形式 )
 collectorship	10	kә'lektәʃip	n. 收税员的职权, 收集
-collects	10	kəˈlekts	v. 收集( collect的第三人称单数 ); 收到; 收藏; 聚积
+collects	2	kəˈlekts	v. 收集( collect的第三人称单数 ); 收到; 收藏; 聚积
 colleen	9	'kɒli:n	n. 少女, 姑娘
-colleens	10	kɒ'liːn; 'kɒliːn	n. 姑娘；（爱尔兰）少女	n. (Colleen)人名；(英)科琳
+colleens	9	kɒ'liːn; 'kɒliːn	n. 姑娘；（爱尔兰）少女	n. (Colleen)人名；(英)科琳
 college	1	'kɒlidʒ	n. 学院, 大学, 学会
 college board	1		大学委员会；大学理事会
 college girl	1		女大学生
@@ -10367,7 +10367,7 @@ college reunion	4		校友联谊会
 college station	1		学院站
 college student	1	ˈkɔlidʒ ˈstju:dənt	大学生
 colleger	10	'kɒlidʒә	n. 学院学生, (英国伊顿公学)接受资助的学生
-colleges	8		n. 专科学院（college复数形式）
+colleges	1		n. 专科学院（college复数形式）
 collegia	10	kә'li:dʒiә	collegium 的复数
 collegial	7	kә'li:dʒiәl	a. 学校的, 大学的, 大学生的, 社团的
 collegiality	8	kә,li:dʒi'æliti	n. 共同掌权
@@ -10389,16 +10389,16 @@ colley	9		n. (Colley)人名；(法)科莱；(英)科利(教名Nicholas、Nicolas
 collide	5	kә'laid	vi. 碰撞, 互撞, 抵触
 collide with	5		冲突
 collider	7	kəˈlaɪdə(r)	碰撞机
-collides	10	kəˈlaidz	v. 相撞( collide的第三人称单数 ); 碰撞; 冲突; 抵触
+collides	5	kəˈlaidz	v. 相撞( collide的第三人称单数 ); 碰撞; 冲突; 抵触
 collidine	10	'kɔlidin	可力丁； 三甲基吡啶
-colliding	9		[计] 碰头的
+colliding	5		[计] 碰头的
 collie	7	'kɒli	n. 柯利牧羊狗
-collied	10	'kɒlɪ	vt. （英）把…弄黑	n. 锅灰；煤灰	n. (Colly)人名；(英、法)科利
+collied	9	'kɒlɪ	vt. （英）把…弄黑	n. 锅灰；煤灰	n. (Colly)人名；(英、法)科利
 collieite	10	'kɔlieit	钙钒磷铅矿
 collier	7	'kɒljә	n. 煤矿工人, 运煤船, 运煤船员
-collieries	10	ˈkɔljəriz	n. 煤矿( colliery的名词复数 )
+collieries	5	ˈkɔljəriz	n. 煤矿( colliery的名词复数 )
 colliery	5	'kɒljәri	n. 煤矿	[建] 煤井, 煤矿
-collies	10	ˈkɔliz	n. 牧羊狗（一种高大聪敏长毛的牧羊狗）( collie的名词复数 )
+collies	9	ˈkɔliz	n. 牧羊狗（一种高大聪敏长毛的牧羊狗）( collie的名词复数 )
 collieshangie	10	'kɔliʃæŋi	n. 争吵
 colliferous	10	kә'lifәrәs	具根颈的
 colligability	10	,kɔli^ә'bilәti	n. [语]可连性( 各类词连结成类连结的可能性)
@@ -10413,7 +10413,7 @@ colligative	10	'kɔli^әtiv	a. (物质的物理性质)依数的
 colligend	10	'kɔli^әnd	非表面活性的分离物
 collimate	8	'kɒlimeit	vt. 校准, 使成平行
 collimated	9	ˈkɔlimeitid	v. 校准( collimate的过去式和过去分词 )
-collimates	10	ˈkɔlimeits	v. 校准( collimate的第三人称单数 )
+collimates	8	ˈkɔlimeits	v. 校准( collimate的第三人称单数 )
 collimation	8	kɒli'meiʃәn	n. 校准, 准直	[化] 准直
 collimator	9	'kɒlimeitә	n. 准直仪	[化] 准直管; 平行光管
 collimators	10	kɒ'lɪmeɪtəz	n. 准直仪; 描准仪
@@ -10435,7 +10435,7 @@ collision	4	kә'liʒәn	n. 碰撞, 冲突, 抵触	[计] 冲突
 collision course	4	kəˈliʒən kɔː(r)s	碰撞航向
 collisional	10	kə'liʒənəl	a. 碰撞引起的
 collisionless	10	kə'lɪʒnles	无碰撞的
-collisions	10	kə'lɪʒnz	n. 碰撞( collision的复数形式 ); 冲突; （两人之间或对立意见、看法等之间的）冲突; 抵触
+collisions	4	kə'lɪʒnz	n. 碰撞( collision的复数形式 ); 冲突; （两人之间或对立意见、看法等之间的）冲突; 抵触
 colllywobbles	10	'kɔli'wɔblz	[pl. ][口、谑]肚子痛, 肚子不舒服
 colloblast	10	'kɒlәblɑ:st	n. 粘细胞
 collobrierite	10	,kɔlә'briә,rait	铁闪橄榴岩
@@ -10471,11 +10471,11 @@ collophore	10	'kɔlәfɔ:	粘管
 colloquia	10	kә'lәukwiә	n. (学术)讨论会, (学术讨论会上的)报告
 colloquial	7	kә'lәukwiәl	a. 会话的, 口语的, 口语体的
 colloquialism	8	kә'lәjkwiәliz(ә)m	n. 口语, 口语用法, 口语词, 方言, 口语体
-colloquialisms	10	kəˈləukwiəliz(ə)mz	n. 俗话, 白话, 口语( colloquialism的复数形式 )
+colloquialisms	8	kəˈləukwiəliz(ə)mz	n. 俗话, 白话, 口语( colloquialism的复数形式 )
 colloquialist	10	kә'lәjkwiәlist	n. 谈话的人
 colloquiality	10	kə,ləʊkwiː'ælɪtɪ	n. 会话体；口语风格；俗语；口语词
 colloquially	8	kә'lәukwiәli	adv. 用口语, 用通俗语
-colloquies	10	ˈkɔləkwiz	n. 谈话, 对话( colloquy的名词复数 )
+colloquies	8	ˈkɔləkwiz	n. 谈话, 对话( colloquy的名词复数 )
 colloquist	10	'kɒlәkwist	n. 会谈者, 对谈者
 colloquium	8	kә'lәukwiәm	n. 讨论会
 colloquy	8	'kɒlәkwi	n. 谈话, 会话, 讨论
@@ -10484,9 +10484,9 @@ collose	10	kә'lәus	木质胶
 collosol	10	'kɔlәusɔl	n. 溶胶	[化] 溶胶
 collotype	10	'kɒlәtaip	n. 珂罗版印刷法	[建] 珂罗版
 collude	7	kә'lu:d	vi. 共谋, 串通, 勾结
-colluded	10	kəˈlu:did	v. 密谋, 共谋( collude的过去式和过去分词 )
-colludes	10	kəˈlu:dz	v. 密谋, 共谋( collude的第三人称单数 )
-colluding	10	kəˈlu:dɪŋ	v. 密谋, 共谋( collude的现在分词 )
+colluded	7	kəˈlu:did	v. 密谋, 共谋( collude的过去式和过去分词 )
+colludes	7	kəˈlu:dz	v. 密谋, 共谋( collude的第三人称单数 )
+colluding	7	kəˈlu:dɪŋ	v. 密谋, 共谋( collude的现在分词 )
 collum	10	'kɔlәm	颈； 颈状组织
 collunarium	10	,kɔlju'næriәm	n. 鼻病专用药水, 点鼻剂
 collusion	6	kә'lu:ʃәn	n. 共谋, 勾结	[经] 勾结, 串通, 串同舞弊
@@ -10498,7 +10498,7 @@ colluvia	10	kә'lu:viә	n. [地质]崩积层(colluvium的复数)
 colluvial	10	kә'lu:viәl	a. 崩积的
 colluvium	10	kә'lu:viәm	n. [地质]崩积层
 colly	9	'kɔli	vt. 用煤烟把...弄黑
-collying	10	'kɒlɪ	vt. （英）把…弄黑	n. 锅灰；煤灰	n. (Colly)人名；(英、法)科利
+collying	9	'kɒlɪ	vt. （英）把…弄黑	n. 锅灰；煤灰	n. (Colly)人名；(英、法)科利
 collyrium	10	kә'liriәm	n. 洗眼剂	[医] 洗眼剂, 洗眼液
 collywobbles	10	'kɒliwɒblz	n. 肚子疼
 colm	8		abbr. 秋裂胺（colchicinamide）
@@ -10519,7 +10519,7 @@ cologne	5	kә'lәun	n. 科隆, 科隆香水
 colombia	5	kә'læmbiә	n. 哥伦比亚
 colombian	5	kә'læmbiәn	n. 哥伦比亚人	a. 哥伦比亚的
 colombianite	10	kә'lɔmbiәnait	金汞膏
-colombians	10	kəˈlɔmbiənz	n. 哥伦比亚人( Colombian的复数形式 )
+colombians	5	kəˈlɔmbiənz	n. 哥伦比亚人( Colombian的复数形式 )
 colombier	10	kə'lɒmbɪə	哥伦比尔裁
 colombo	7	kә'lʌmbәu	n. 科伦坡
 colombophile	10	kә'lʌmbәjfail	n. 鸽子爱好者, 养鸽者
@@ -10530,7 +10530,7 @@ colone	10	kәj'lәjn	n. 冒号
 colonel	3	'kә:nәl	n. 陆军上校, 长官
 colonel general	3		陆军一级上将
 colonelcy	10	'k\\\\:nәlsi	n. 上校衔
-colonels	10	ˈkə:nlz	n. 上校( colonel的复数形式 )
+colonels	3	ˈkə:nlz	n. 上校( colonel的复数形式 )	n. 陆军上校, 长官
 colonelship	10	'k\\\\:nәlʃip	n. 上校的身份或地位
 coloner	10	'kəʊlən	n. 冒号(：) (用于引语、说明、例证等之前)
 colonia	8		n. 墨西哥裔美国人社区；殖民地
@@ -10538,26 +10538,26 @@ colonial	3	kә'lәunjәl	a. 殖民的, 殖民地的	[法] 殖民地居民
 colonialism	5	kә'lәunjәlizm	n. 殖民主义
 colonialist	8	kә'lәjnjәlist	n. 殖民主义者	[法] 殖民主义者
 colonialistic	10	kә,lәjnjә'listik	n. 殖民主义者, 奉行殖民主义的国家
-colonialists	10	kəˈləʊnjəlɪsts	n. 殖民主义者( colonialist的复数形式 )
+colonialists	8	kəˈləʊnjəlɪsts	n. 殖民主义者( colonialist的复数形式 )
 colonialize	10	kə'ləuniə,laiz	vt. 使殖民地化 [英国英语亦作colonialise]
-colonials	10	kəˈləunjəlz	n. 生活在殖民地的宗主国居民( colonial的复数形式 )
+colonials	3	kəˈləunjəlz	n. 生活在殖民地的宗主国居民( colonial的复数形式 )
 colonic	4	kә'lɒnik	a. 结肠的	[医] 结肠的
-colonies	10	ˈkɔləniz	n. 殖民地( colony的名词复数 ); （侨民等）聚居区; （动植物的）群体; （来自同一地方
+colonies	3	ˈkɔləniz	n. 殖民地( colony的名词复数 ); （侨民等）聚居区; （动植物的）群体; （来自同一地方
 colonisation	7	,kɔlənai'zeiʃən	n. 定殖；殖民地化；集群现象
 colonise	6	'kɔlәnaiz	vi. 开拓殖民地；移民于殖民地
-colonised	9		(colonise 的过去分词) vi. 开拓殖民地；移民于殖民地
+colonised	6		(colonise 的过去分词) vi. 开拓殖民地；移民于殖民地
 colonist	5	'kɒlәnist	n. 殖民地居民, 移民
-colonists	10	ˈkɔlənɪsts	n. 殖民地开拓者, 移民, 殖民地居民( colonist的复数形式 )
+colonists	5	ˈkɔlənɪsts	n. 殖民地开拓者, 移民, 殖民地居民( colonist的复数形式 )
 colonitis	10	.kɒlә'naitis	n. 结肠炎	[医] 结肠炎
 colonization	5	,kɔlәnai'zeiʃәn	[医] 移生, 移地发育; 集中护理(精神病人)
 colonize	6	'kɒlәnaiz	vi. 开拓殖民地	vt. 殖民于, 移植于
-colonized	7	ˈkɔləˌnaɪzd	v. 开拓殖民地, 移民于殖民地( colonize的过去式和过去分词 )
+colonized	6	ˈkɔləˌnaɪzd	v. 开拓殖民地, 移民于殖民地( colonize的过去式和过去分词 )
 colonizer	7	'kɒlәnaizә	n. 殖民地开拓者, 殖民者, 移入选民
-colonizes	10	ˈkɔləˌnaɪziz	n. 开拓殖民地, 移民于殖民地( colonize的名词复数 )	v. 开拓殖民地, 移民于殖民地( colonize的第三人称单数 )
-colonizing	9	ˈkɔləˌnaɪzɪŋ	v. 开拓殖民地, 移民于殖民地( colonize的现在分词 )
+colonizes	6	ˈkɔləˌnaɪziz	n. 开拓殖民地, 移民于殖民地( colonize的名词复数 )	v. 开拓殖民地, 移民于殖民地( colonize的第三人称单数 )
+colonizing	6	ˈkɔləˌnaɪzɪŋ	v. 开拓殖民地, 移民于殖民地( colonize的现在分词 )
 colonnade	7	.kɒlә'neid	n. 柱廊
 colonnaded	9	.kɒlә'neidid	a. 有列柱的, 有柱廊的
-colonnades	10	ˌkɔləˈneɪdz	n. 石柱廊( colonnade的复数形式 )
+colonnades	7	ˌkɔləˈneɪdz	n. 石柱廊( colonnade的复数形式 )	n. 柱廊
 colonorrhea	10	,kәulәnә'ri:ә	结肠粘液溢, 粘液性结肠炎
 colonoscopy	7	,kәjlә'nɔskәpi	n. 结肠镜检查	[医] 结肠镜检查
 colonus	10	kә'lәjnәs	n. 封建时代初期之农奴
@@ -10578,7 +10578,7 @@ color force	1		【物理学】色力，色能，“色”胶力；黏合夸克�
 color guard	2		掌旗仪仗队
 color in	1	ˈkʌlə in	填色
 color line	1		种族界限
-color printing	4		彩印
+color printing	3		彩印
 color scheme	1		配色方案
 color separation	3	ˈkʌlə ˌsepəˈreɪʃən	色分离
 color sergeant	3	ˈkʌlə ˈsɑ:dʒənt	n. 护卫营旗或团旗的士官
@@ -10664,13 +10664,13 @@ colourbearer	10	'kʌlә,beәrә(r)	n. (检阅等时的)旗手
 colourbred	10	'kʌlәbred	a. (狗等)按特定毛色培育的
 colourbreed	10	'kʌlәbri:d	vi.培育…使具有特定毛色
 colourcast	10	ˊkʌlәkaːst	n. 彩色电视[播送.报导]
-coloured	3	'kʌlәd	a. 有色的, 有...色的, 经过渲染的, 有色彩的, 伪装的, 有色人种的, 混血种的	n. 有色人种的人, 混血人	[计] 着色的
-coloureds	9	'kʌləd	a. colored的变形；[英国英语]
+coloured	1	'kʌlәd	a. 有色的, 有...色的, 经过渲染的, 有色彩的, 伪装的, 有色人种的, 混血种的	n. 有色人种的人, 混血人	[计] 着色的
+coloureds	1	'kʌləd	a. colored的变形；[英国英语]
 colourfast	10	'kʌlәfɑ:st	a. 不退色的,不掉色的
 colourful	4	'kʌlәful	a. 颜色丰富的, 鲜艳的, 艳丽的, 多色的, 丰富多彩的, 吸引人的, 引人入胜的	[计] 有色的
 colourfully	9		色彩斑斓地	丰富多彩地
-colouring	5	'kʌlәriŋ	n. 着色, 色彩, 色调, 面色, 气色, 外貌, 伪装, 色素, 颜料, 染料, 着色剂, 特质	[计] 着色, 染色
-colouring material	5	ˈkʌlərɪŋ məˈtiəriəl	色素
+colouring	1	'kʌlәriŋ	n. 着色, 色彩, 色调, 面色, 气色, 外貌, 伪装, 色素, 颜料, 染料, 着色剂, 特质	[计] 着色, 染色
+colouring material	1	ˈkʌlərɪŋ məˈtiəriəl	色素
 colourist	8	'kʌlәrist	n. 善于运用色彩的画家, 配色师, 着色师
 colourize	10	'kʌlәraiz	vt.给…着色,使有色彩, 着彩色于(黑白影片)
 colourless	6	'kʌlәlis	a. 无色的, 无血色的, 无趣味的, 无特色的, 不生动的, 单调的, 不偏不倚的
@@ -10692,7 +10692,7 @@ colter	10	'kәultә	n. 犁刀
 coltish	9	'kәultiʃ	a. 小马似的, 蹦蹦跳跳的, 不守纪律的
 colton	9		科尔顿
 coltrane	9		n. (Coltrane)人名；(英)科尔特兰
-colts	10	'kəʊlts	n. 小雄马( colt的复数形式 )
+colts	6	'kəʊlts	n. 小雄马( colt的复数形式 )	n. 小马, 苔绳, 无经验的年轻人
 coltsfoot	10	'kәultsfut	n. 款冬	[医] 款冬
 colubrid	10	'kɔlubrid	n. 黄颔蛇
 colubrine	10	'kɒljubrain	a. 蛇的, 蛇似的	[化] 可鲁勃林(有α-、β-两种)
@@ -10706,7 +10706,7 @@ columbary	10	'kɒlәmbәri	n. 鸽棚
 columbia	5	kә'lʌmbiә	n. 哥伦比亚
 columbian	7	kә'lʌmbiәn	a. 哥伦比亚的, 哥伦布的, 美国的
 columbine	8	'kɒlәmbain	a. 鸽的, 鸽似的	n. 耧斗菜
-columbines	10	'kɒləmbaɪn	a. 鸽的；似鸽的；鸽色的	n. 耧斗菜
+columbines	8	'kɒləmbaɪn	a. 鸽的；似鸽的；鸽色的	n. 耧斗菜
 columbomicrolite	10	kә,lʌmbә'mikrәlait	铌细晶石
 columbus	6	kә'lʌmbәs	n. 哥伦布（美国一座城市）；哥伦布（意大利航海家）
 columella	10	kɒlju'melә	n. 小柱, 螺的轴柱, 蒴轴	[医] 小柱
@@ -10718,7 +10718,7 @@ columned	9	'kɒlәmd	a. 圆柱状的, 立有圆柱的
 columniation	10	kә.lʌmni'eiʃәn	n. 列柱, 列柱式
 columniform	10	kә'lʌmnifɔ:m	a. 圆柱形的
 columnist	4	'kɒlәmist	n. 专栏作家
-columnists	10	ˈkɔləmnists	n. 专栏作家( columnist的复数形式 )
+columnists	4	ˈkɔləmnists	n. 专栏作家( columnist的复数形式 )
 colure	10	kә'ljuә	n. 分至圈
 colures	10	kə'ljʊə	n. 分至圈；分至经线
 colusite	10	'kɔljusait	硫钒锡铜矿
@@ -10735,7 +10735,7 @@ comal	9	kәu'mɑ:l	烤盘
 comanagement	10	kәu'mæneidʒmәnt	n. 共同经营(指工人参与企业管理)
 comanchaca	10	,kәu'mæntʃækә	科芒恰卡雾
 comandante	9	kəʊmən'dænti:	n. 司令官, 指挥官
-comas	10	ˈkəʊməz	n. <医>昏迷( coma的复数形式 )
+comas	5	ˈkəʊməz	n. <医>昏迷( coma的复数形式 )	n. 昏迷, 麻木, 彗发	[化] 彗差; 彗形像差
 comate	10	kәu'meit	n. 伙伴	a. 有种缨的, 多毛的
 comatose	7	'kɒmәtәus	a. 昏睡的, 昏睡状态的	[医] 昏迷的
 comb	5	kәum	n. 头梳, 鸡冠	vt. 梳头发, 梳毛	vi. (浪)涌起
@@ -10756,15 +10756,15 @@ combat with	3		与...战斗
 combat zone	3	ˈkɔmbət zəun	战区作战地带
 combat-ready	10	'kɔmbæt,redi	a. 准备好战斗的
 combatant	5	'kɒmbәtәnt	n. 争斗者, 格斗者	[法] 战斗者, 参战者
-combatants	10	kəm'bætnts	n. 战斗员, 格斗者( combatant的复数形式 )
-combated	10	ˈkɔmbətid	v. 与…战斗( combat的过去式和过去分词 ); 与…斗争; 防止; 减轻
-combating	10	ˈkɔmbətɪŋ	v. 与…战斗( combat的现在分词 ); 与…斗争; 防止; 减轻
+combatants	5	kəm'bætnts	n. 战斗员, 格斗者( combatant的复数形式 )
+combated	3	ˈkɔmbətid	v. 与…战斗( combat的过去式和过去分词 ); 与…斗争; 防止; 减轻
+combating	3	ˈkɔmbətɪŋ	v. 与…战斗( combat的现在分词 ); 与…斗争; 防止; 减轻
 combative	7	kәm'bætiv	a. 好斗的, 好事的
 combatively	10	kɒm'bətɪvlɪ	a. 杀气腾腾地
 combativeness	9		n. 斗志；好斗性
-combats	10	ˈkɒmbæts	v. 与…战斗( combat的第三人称单数 ); 与…斗争; 防止; 减轻
+combats	3	ˈkɒmbæts	v. 与…战斗( combat的第三人称单数 ); 与…斗争; 防止; 减轻
 combe	8	ku:m	(=coomb) n.(三面皆山的)深陷的深谷, 狭谷
-combed	8	kəumd	n. 精梳	v. 梳理( comb的过去式和过去分词 ); 在…搜寻, 彻底搜查
+combed	5	kəumd	n. 精梳	v. 梳理( comb的过去式和过去分词 ); 在…搜寻, 彻底搜查
 combeite	10	'ku:mait	菱硅钙钠石
 comber	9	'kәumә	n. 梳刷者, 精梳机, 卷浪
 combi	10	'kɔmbi	n. [英口]结合；联合（等于combination）
@@ -10779,32 +10779,32 @@ combinatorics	10	,kɔmbinei'tɔriks	n. 组合学,组合数学
 combine	2	kәm'bain	v. (使)联合, (使)结合	n. (企业的)联合, 联合收割机
 combine into	2		合成…,合并成…
 combine with	2		与...结合
-combined	3	kәm'baind	a. 结合的；组合的
+combined	2	kәm'baind	a. 结合的；组合的
 combined fleet	3		联合舰队
-combined operation	3	kəmˈbaɪnd ˌɔpəˈreiʃən	联合操作
-combined with	3		化合，联合; 连同
-combines	10	kəmˈbainz	v. （使）联合( combine的第三人称单数 ); 兼有; 兼备; 使融合（或并存）
-combing	9	'kәumiŋ	n. 梳理, 梳下的毛或发	[医] 神经纤维松解法
-combining	8	kәm'bainiŋ	a. 结合性的, 化合的	[计] 组合
+combined operation	2	kəmˈbaɪnd ˌɔpəˈreiʃən	联合操作
+combined with	2		化合，联合; 连同
+combines	2	kəmˈbainz	v. （使）联合( combine的第三人称单数 ); 兼有; 兼备; 使融合（或并存）
+combing	5	'kәumiŋ	n. 梳理, 梳下的毛或发	[医] 神经纤维松解法
+combining	2	kәm'bainiŋ	a. 结合性的, 化合的	[计] 组合
 comble	10	'kɔŋblә	n. 顶点,高潮
 combo	6	'kɒmbәu	n. 小型爵士乐团
 comboloio	10	,kɔmbә'lәjjәj	n. (尤指伊斯兰教徒的)一串念珠
-combos	10	ˈkɔmbəʊz	n. 小型爵士乐队, 小型伴舞乐队( combo的复数形式 )
+combos	6	ˈkɔmbəʊz	n. 小型爵士乐队, 小型伴舞乐队( combo的复数形式 )
 comboys	10	'kɔmbɔis	条格披巾
 combridge	10	'kɔmbridʒ	锯状山脊
-combs	10	kɔmz	n. 梳子（comb的复数）
+combs	5	kɔmz	n. 梳子（comb的复数）	n. 头梳, 鸡冠	vt. 梳头发, 梳毛	vi. (浪)涌起
 comburant	10	kɒm'bɜ:rənt	燃烧料
 comburimeter	10	,kәmbju'rimitә	燃烧计
 combust	8	kәm'bʌst	[建] 燃料
-combusted	10	kəm'bʌst	vt. 燃烧；消耗	n. 燃料
+combusted	8	kəm'bʌst	vt. 燃烧；消耗	n. 燃料
 combustibility	10	kәm.bʌstә'biliti	n. 燃烧性, 可燃性	[化] 可燃性
 combustible	7	kәm'bʌstibl	a. 易燃的, 燃烧性的, 易动激情的	n. 易燃物, 可燃物
-combustibles	10	kəmbʌs'təblz	易燃物
-combusting	10	kəm'bʌst	vt. 燃烧；消耗	n. 燃料
+combustibles	7	kəmbʌs'təblz	易燃物
+combusting	8	kəm'bʌst	vt. 燃烧；消耗	n. 燃料
 combustion	5	kәm'bʌstʃәn	n. 燃烧, 骚动	[化] 燃烧
 combustive	10	kәm'bʌstiv	易［可］燃的
 combustor	8	kәm'bʌstә	n. 燃烧室	[机] 燃烧器
-combusts	10	kəm'bʌst	vt. 燃烧；消耗	n. 燃料
+combusts	8	kəm'bʌst	vt. 燃烧；消耗	n. 燃料
 comby	10	'kәumi	a. [地质]蜂巢状的
 comd	10	'kəmd	abbr. command 命令; 掌握; 司令部; 指挥
 comdex	8		abbr. 计算机分销商展览（Computer Distributor Exph）
@@ -10852,7 +10852,7 @@ come in on	1		参加,加入
 come in sight	2		进入视野之内,出现
 come in useful	1		可能有用,早晚会派上用场
 come in with	1		参加,加入
-come into being	2		形成, 产生
+come into being	1		形成, 产生
 come into bloom	4		开花,盛开
 come into existence	2		开始存在, 成立
 come into fashion	2		开始风行
@@ -10875,7 +10875,7 @@ come it over	1		趾高气扬,自以为高人一等
 come it strong	1		做得过分, 过于夸大
 come loose	3		松掉
 come near	1		几乎, 险些
-come near doing	4		几乎
+come near doing	1		几乎
 come new to	1		对…来说不熟悉
 come of	1		出身于, 由...引起
 come off	1		发生, 举行, 表现, 结果
@@ -10894,7 +10894,7 @@ come pat	3		来得正巧
 come pat to	3		正适合…
 come right	1		变得正确
 come round	1		顺便来访, 绕道而来, 转向, 改主意, 苏醒, 平息
-come running	3	kʌm ˈrʌnɪŋ	赶紧做某人喜欢的事, 欣然顺从某人的要求
+come running	1	kʌm ˈrʌnɪŋ	赶紧做某人喜欢的事, 欣然顺从某人的要求
 come short	1	kʌm ʃɔ:t	缺乏; 不足; 达不到（目标）; 不符合
 come through	1		经历...仍活着, 安然度过, 胜利, 表现
 come to	1		谈到, 被...继承, 苏醒, 停止
@@ -10932,7 +10932,7 @@ come under attack	1		遭抨击
 come under fire	1		遭到射击
 come under observation	2		受到监视,受到注意,被看见,被发现
 come up against	1		突然碰到
-come up smiling	4		重振精神
+come up smiling	1		重振精神
 come up to	1		达到, 等于
 come up with	1		赶上, 提出
 come upon	1		偶遇, 袭击, 要求, 成为...负担
@@ -10949,10 +10949,10 @@ come-outer	10	,kʌm'ajtә(r)	n. 脱离既成组织分子, 激进分子
 come-uppance	10	'kʌmʌp'ɑ:ns	n. 报应, 应得的惩罚
 comeback	4	'kʌmbæk	n. 复原, 复辟, 复位, 尖刻的对答, 抱怨的原因	[计] 复原的
 comebacker	10	'kʌmbækə	n. 【棒球】(直线击向投手的)地滚球, 回头球
-comebacks	10	ˈkʌmbæks	n. 恢复, 复原( comeback的复数形式 )
+comebacks	4	ˈkʌmbæks	n. 恢复, 复原( comeback的复数形式 )
 comecon	8	'kɔmәkɔn	n. 经济互助委员会, 经互会	[经] 经互会
 comedian	5	kә'mi:djәn	n. 喜剧演员
-comedians	10	kəˈmi:di:ənz	n. 喜剧演员, 丑角( comedian的复数形式 )
+comedians	5	kəˈmi:di:ənz	n. 喜剧演员, 丑角( comedian的复数形式 )
 comedic	7	kә'mi:dik	a. 喜剧的
 comedienne	8	kә.meidi'en	n. 喜剧女演员
 comediennes	10	kəˌmediˈenz	n. 喜剧女演员( comedienne的复数形式 )
@@ -10961,21 +10961,21 @@ comedist	10	'kɒmidist	n. 喜剧作家
 comedo	10	'kɒmidәu	n. 粉刺	[医] 粉刺, 黑头粉刺
 comedown	9	'kʌmdaun	n. 衰落, 失望, 落魄
 comedy	3	'kɒmidi	n. 喜剧, 有趣的事情
-comelier	10	ˈkʌmli:ə	a. <文>英俊的, 好看的( comely的比较级 )
+comelier	8	ˈkʌmli:ə	a. <文>英俊的, 好看的( comely的比较级 )
 comeliness	10	'kʌmlinis	n. 清秀, 美丽, 合宜
 comely	8	'kʌmli	a. 清秀的, 标致的, 美丽的
 comentropy	10	kә'mentrәpi	信息熵
 comer	5	'kʌmә	n. 来的人, 新来者, 有成功希望的人
-comers	7	'kʌməz	n. 来者( comer的名词复数 ); 有成功希望的人
-comes	10	'kɔmis	v. 来自；从…来（come的三单形式）
+comers	5	'kʌməz	n. 来者( comer的名词复数 ); 有成功希望的人
+comes	1	'kɔmis	v. 来自；从…来（come的三单形式）
 comestible	8	kә'mestibl	a. 可吃的	n. 食物
-comestibles	9	'kəmestəblz	n. 食物, 食品; 食物( comestible的名词复数 )
+comestibles	8	'kəmestəblz	n. 食物, 食品; 食物( comestible的名词复数 )
 comet	4	'kɒmit	n. 彗星
 cometary	8		a. 彗星的, 彗星似的
 comether	10	kәu'meðә	n. (=come-hither)引诱, 诱惑	a. (=come-hither)引诱的
 cometography	10	,kɔmi'tɔ^rәfi	彗星志
 comeuppance	8	.kʌm'ʌpәns	n. 应得的惩罚
-comfier	10	ˈkʌmfiə	a. 舒服的, 轻松的( comfy的比较级 )
+comfier	7	ˈkʌmfiə	a. 舒服的, 轻松的( comfy的比较级 )	a. 舒服的,轻松的
 comfily	10	'kʌmfili	adv. 舒服地
 comfit	10	'kʌmfit	n. 糖果, 蜜饯
 comfort	3	'kʌmfәt	n. 舒适, 安慰, 安慰者	vt. 安慰
@@ -10985,13 +10985,13 @@ comfort woman	3	ˈkʌmfət ˈwumən	慰安妇
 comfortable	2	'kʌmfәtәbl	a. 舒服的, 轻松的	n. 盖被
 comfortably	4	'kʌmfәtәbli	adv. 安乐地, 舒服地, 宽裕地
 comfortably off	4	ˈkʌmfətəblɪ ɔf	a. 相当富有的
-comforted	10	ˈkʌmfətid	v. 安慰, 使舒适( comfort的过去式和过去分词 )
+comforted	3	ˈkʌmfətid	v. 安慰, 使舒适( comfort的过去式和过去分词 )
 comforter	7	'kʌmfәtә	n. 安慰的人, 安慰者, 圣灵
-comforters	10	ˈkʌmfətəz	n. 安慰者( comforter的复数形式 ); 羊毛围巾; 增加对方痛苦的安慰者; 橡皮奶头
-comforting	5	'kʌmfәtiŋ	a. 安慰的, 令人鼓舞的
+comforters	7	ˈkʌmfətəz	n. 安慰者( comforter的复数形式 ); 羊毛围巾; 增加对方痛苦的安慰者; 橡皮奶头
+comforting	3	'kʌmfәtiŋ	a. 安慰的, 令人鼓舞的
 comfortingly	8	'kʌmfətiŋli	adv. 令人欣慰地；安慰地
 comfortless	9	'kʌmfәtlis	a. 无安慰的, 不舒服的, 不自在的
-comforts	10	ˈkʌmfəts	n. 安慰( comfort的名词复数 ); 舒适; 使人舒服的事物; 给予援助或安慰的人或事	v. 安慰, 使舒适( comfort的第三人称单数 )
+comforts	3	ˈkʌmfəts	n. 安慰( comfort的名词复数 ); 舒适; 使人舒服的事物; 给予援助或安慰的人或事	v. 安慰, 使舒适( comfort的第三人称单数 )
 comfrey	8	'kʌmfri	n. 聚合草	[医] 西门肺草
 comfy	7	'kʌmfi	a. 舒服的,轻松的
 comic	4	'kɒmik	n. 连环漫画, 喜剧演员, 滑稽的人	a. 滑稽的, 有趣的, 喜剧的
@@ -11003,14 +11003,14 @@ comical	6	'kɒmikәl	a. 好笑的, 滑稽的
 comicalities	10	,kɔmi'kæliti	n. 诙谐；滑稽
 comicality	10	,kɔmi'kæliti	n. 滑稽性, 诙谐的事
 comically	7		adv. 滑稽地；诙谐地
-comics	10	'kɔmiks	n. 连环画；漫画；喜剧演员（comic的复数形式）
-coming	4	'kʌmiŋ	n. 来临	a. 就要来的, 接着的
-coming back	4	ˈkʌmɪŋ bæk	回去
-coming in	4		进入, 开始
+comics	4	'kɔmiks	n. 连环画；漫画；喜剧演员（comic的复数形式）
+coming	1	'kʌmiŋ	n. 来临	a. 就要来的, 接着的
+coming back	1	ˈkʌmɪŋ bæk	回去
+coming in	1		进入, 开始
 coming-of-age	10	'kʌmɪŋ'əv'eɪdʒ	n. 成年, 成熟
 coming-out	10	'kʌmɪŋ'aʊt	n. 女子初入社交界
 comingle	10	'kʌmɪŋɡl	vt. 混合；vi
-comings	10	ˈkʌmɪŋz	n. （尤指新事物的）到来( coming的复数形式 )
+comings	1	ˈkʌmɪŋz	n. （尤指新事物的）到来( coming的复数形式 )
 comint	10	'kɔmint	n. 通信情报(系统)
 comintern	8	'kɔmintә:n	n. 共产国际
 comique	10	'kɔmik	n. 滑稽角色, 丑角
@@ -11035,29 +11035,29 @@ command-line	10	kə'mɑ:ndl'aɪn	n. 命令行
 commandable	10	kəmən'deɪbl	a. 可指挥的
 commandant	7	.kɒmәn'dænt	n. 司令官
 commandants	10	ˌkɔmənˈdænts	n. 司令官, 指挥官( commandant的复数形式 ); 军校校长
-commanded	10	kəˈmɑ:ndid	v. 指挥, 控制, 命令( command的过去式和过去分词 ); 掌握; 俯瞰; 应得
+commanded	3	kəˈmɑ:ndid	v. 指挥, 控制, 命令( command的过去式和过去分词 ); 掌握; 俯瞰; 应得
 commandeer	7	.kɒmәn'diә	vt. 征用, 霸占	[法] 强迫服役, 徵用
-commandeered	9	ˌkɔmənˈdɪəd	v. 征用( commandeer的过去式和过去分词 ); 强占
-commandeering	10	ˌkɔmənˈdɪərɪŋ	v. 征用( commandeer的现在分词 ); 强占
-commandeers	10	ˌkɔmənˈdɪəz	v. 征用( commandeer的第三人称单数 ); 强占
+commandeered	7	ˌkɔmənˈdɪəd	v. 征用( commandeer的过去式和过去分词 ); 强占
+commandeering	7	ˌkɔmənˈdɪərɪŋ	v. 征用( commandeer的现在分词 ); 强占
+commandeers	7	ˌkɔmənˈdɪəz	v. 征用( commandeer的第三人称单数 ); 强占
 commander	3	kә'mɑ:ndә	n. 司令官, 指挥官
 commander in chief	3		总司令
 commander-in-chief	7		n. 总司令
 commanderies	10	kə'mɑːndərɪ	n. 骑士团管理地；会所
-commanders	10	kəˈmɑ:ndəz	n. 指挥官( commander的复数形式 ); 海军中校
+commanders	3	kəˈmɑ:ndəz	n. 指挥官( commander的复数形式 ); 海军中校
 commandership	10	kә'mɑ:ndәʃip	n. 总司令之职
 commandery	10	kә'mɑ:ndәri	n. 骑士团辖区, 秘密社团的集会
-commanding	5	kә'mɑ:ndiŋ	a. 指挥的, 威风凛凛的, 居高临下的
-commanding general	5		将军级司令官
-commanding officer	5	kəˈmændɪŋ ˈɔfisə	n. 少尉至上校阶级的各指挥官
+commanding	3	kә'mɑ:ndiŋ	a. 指挥的, 威风凛凛的, 居高临下的
+commanding general	3		将军级司令官
+commanding officer	3	kəˈmændɪŋ ˈɔfisə	n. 少尉至上校阶级的各指挥官
 commandingly	9		adv. commanding的变形
 commandment	6	kә'mɑ:ndmәnt	n. 戒律
-commandments	10	kəˈmændmənts	n. 戒条( commandment的复数形式 )
+commandments	6	kəˈmændmənts	n. 戒条( commandment的复数形式 )
 commando	5	kә'mɑ:ndәu	n. 突击队, 突击队员, (南非)布尔人部队
 commandoes	10	kəˈmændəʊz	n. 突击队, 突击队员( commando的名词复数 )
-commandos	10	kəˈmændəʊz	n. 突击队, 突击队员( commando的复数形式 )
+commandos	5	kəˈmændəʊz	n. 突击队, 突击队员( commando的复数形式 )
 commandress	10	kə'mɑ:ndəres	n. 女司令员
-commas	10	ˈkɔməz	n. 逗号( comma的复数形式 )
+commas	5	ˈkɔməz	n. 逗号( comma的复数形式 )	n. 逗点, 逗号
 commaterial	10	kəmə'tɪərɪəl	同物质, 同一种材料
 comme	8		vt. （法）好像；（法）如同
 commeasurable	10	kə'meʃərəbl	a. 可相比的, 可成比例的
@@ -11065,31 +11065,31 @@ commeasure	10	kә'meʒә	v. 可与...相比
 commelinin	10	,kɔ:mә'linin	鸭跖草苷
 commemorable	10	kә'memәrәbl	a. 该记住的, 值得纪念的
 commemorate	5	kә'memәreit	vt. 纪念
-commemorated	10	kəˈmeməreitid	v. 纪念, 庆祝( commemorate的过去式和过去分词 )
-commemorates	10	kəˈmeməreits	n. 纪念, 庆祝( commemorate的名词复数 )	v. 纪念, 庆祝( commemorate的第三人称单数 )
-commemorating	10	kəˈmeməreitɪŋ	v. 纪念, 庆祝( commemorate的现在分词 )
+commemorated	5	kəˈmeməreitid	v. 纪念, 庆祝( commemorate的过去式和过去分词 )
+commemorates	5	kəˈmeməreits	n. 纪念, 庆祝( commemorate的名词复数 )	v. 纪念, 庆祝( commemorate的第三人称单数 )
+commemorating	5	kəˈmeməreitɪŋ	v. 纪念, 庆祝( commemorate的现在分词 )
 commemoration	6	kә.memә'reiʃәn	n. 纪念, 纪念物, 庆典
 commemorative	6	kә'memәrәtiv	a. 纪念的
 commemoratory	10	kә'memәrәtәri	a. 纪念的
 commence	4	kә'mens	v. (使)开始, 得学位
 commence with	4		开始,着手,一开始就有…
-commenced	10	kəˈmenst	v. <正>开始( commence的过去式和过去分词 )
+commenced	4	kəˈmenst	v. <正>开始( commence的过去式和过去分词 )
 commencement	6	kә'mensmәnt	n. 开始, 毕业典礼	[法] 开始, 毕业典礼
 commencements	10	kəˈmensmənts	n. 开始( commencement的复数形式 ); 开端; 毕业典礼; 学位授予典礼
-commences	10	kəˈmensiz	v. <正>开始( commence的第三人称单数 )
-commencing	10	kəˈmensɪŋ	v. <正>开始( commence的现在分词 )
+commences	4	kəˈmensiz	v. <正>开始( commence的第三人称单数 )
+commencing	4	kəˈmensɪŋ	v. <正>开始( commence的现在分词 )
 commend	5	kә'mend	vt. 嘉奖, 委托给, 推荐
 commend me to	5		请代我向...致意
 commendable	6	kә'mendәbl	a. 值得赞美的, 很好的
 commendably	8	kə'mendəblɪ	很好地
 commendam	10	kә'mendæm	（暂时代理牧师职务时所享受的）薪俸代领权
 commendation	7	.kɒmen'deiʃәn	n. 赞赏, 嘉奖, 推荐
-commendations	10	ˌkɔmənˈdeɪʃənz	n. 奖( commendation的复数形式 ); 表扬; 嘉奖状; 推荐
+commendations	7	ˌkɔmənˈdeɪʃənz	n. 奖( commendation的复数形式 ); 表扬; 嘉奖状; 推荐
 commendatory	10	kә'mendәtәri	a. 赞赏的, 推荐的
-commended	9	kəˈmendid	v. 推荐( commend的过去式和过去分词 ); 表扬; 托付; 受到赞同
+commended	5	kəˈmendid	v. 推荐( commend的过去式和过去分词 ); 表扬; 托付; 受到赞同
 commender	10	kə'mend	vt. 推举, 推荐, 给…说好话：；委托, 把…交托给：	vi. 表扬；称赞
-commending	10	kəˈmendɪŋ	v. 推荐( commend的现在分词 ); 表扬; 托付; 受到赞同
-commends	10	kəˈmendz	v. 推荐( commend的第三人称单数 ); 表扬; 托付; 受到赞同
+commending	5	kəˈmendɪŋ	v. 推荐( commend的现在分词 ); 表扬; 托付; 受到赞同
+commends	5	kəˈmendz	v. 推荐( commend的第三人称单数 ); 表扬; 托付; 受到赞同
 commensal	9	kә'mensәl	a. 共餐的, 同桌的, 共生的	n. 共餐者, 共生体
 commensalism	10	kә'mensәlizm	n. 共生, 共栖	[化] 共生现象
 commensality	10	.kɒmen'sæliti	n. 共生, 共栖
@@ -11103,15 +11103,15 @@ commensuration	10	kә,menʃә'reiʃәn	n. 同量, 相当的, 通约
 comment	2	'kɒment	n. 注解, 批评, 评论, 备注	vi. 评论, 注解	[计] 备注
 comment on	2		评论
 comment out	2		添加注释
-commentaries	10	ˈkɔmentəriz	n. 实况报道( commentary的名词复数 ); 评论; 评注; 批评
+commentaries	4	ˈkɔmentəriz	n. 实况报道( commentary的名词复数 ); 评论; 评注; 批评
 commentary	4	'kɒmәntәri	n. 注释, 评论, 说明	[法] 注释, 评注, 评论
 commentate	9	'kɒmәnteit	vt. 注释, 解说	vi. 评论时事
-commentated	10	ˈkɔmənˌteɪtid	v. 注释, 评述( commentate的过去式和过去分词 )
-commentates	10	ˈkɔmənˌteɪts	v. 注释, 评述( commentate的第三人称单数 )
-commentating	10	ˈkɔmənˌteɪtɪŋ	v. 注释, 评述( commentate的现在分词 )
+commentated	9	ˈkɔmənˌteɪtid	v. 注释, 评述( commentate的过去式和过去分词 )
+commentates	9	ˈkɔmənˌteɪts	v. 注释, 评述( commentate的第三人称单数 )
+commentating	9	ˈkɔmənˌteɪtɪŋ	v. 注释, 评述( commentate的现在分词 )
 commentator	4	'kɔmenteitә	n. 评论员, 实况广播员, 注释者, 时事评论员
 commentatorial	10	kə,mentə'tɔːriːəl	a. 评论员的, 评论家的；注释者的
-commentators	10	ˈkɔmənˌteɪtəz	n. 评论员( commentator的复数形式 ); 时事评论员; 注释者; 实况广播员
+commentators	4	ˈkɔmənˌteɪtəz	n. 评论员( commentator的复数形式 ); 时事评论员; 注释者; 实况广播员
 commenter	10	'kɒmentә	n. 评论家
 commerce	4	'kɒmә:s	n. 商业, 商务, 贸易	[经] 商业, 贸易, 商务
 commerce secretary	4		商务部长
@@ -11134,21 +11134,21 @@ commercialistic	10	kә,m\\\\:ʃә'listik	a. 商业主义者的, 重商主义者�
 commercialization	6		[计] 商业化
 commercialize	7	kә'mә:ʃәlaiz	vt. 使商业化, 使商品化, 使能营利, 在...发展商业	[经] 使商业化, 使商品化, 在...发展商业
 commercialized	8	kəˈmɜː(r)ʃəlaɪzd	a. 商业化的	v. （尤指不择手段地）利用…牟利, 商业化( commercialize的过去式和过去分词 )
-commercializes	10	kəˈmɜː(r)ʃəlaɪziz	n. （尤指不择手段地）利用…牟利, 商业化( commercialize的名词复数 )	v. （尤指不择手段地）利用…牟利, 商业化( commercialize的第三人称单数 )
-commercializing	10	kəˈmɜː(r)ʃəlaɪzɪŋ	v. （尤指不择手段地）利用…牟利, 商业化( commercialize的现在分词 )
+commercializes	7	kəˈmɜː(r)ʃəlaɪziz	n. （尤指不择手段地）利用…牟利, 商业化( commercialize的名词复数 )	v. （尤指不择手段地）利用…牟利, 商业化( commercialize的第三人称单数 )
+commercializing	7	kəˈmɜː(r)ʃəlaɪzɪŋ	v. （尤指不择手段地）利用…牟利, 商业化( commercialize的现在分词 )
 commercially	5		adv. 商业上；通商上
-commercials	8	kə'mɜ:ʃlz	n. （电台或电视播放的）广告 ( commercial的名词复数 ); 以大众欣赏为目的谱写的乐曲
+commercials	2	kə'mɜ:ʃlz	n. （电台或电视播放的）广告 ( commercial的名词复数 ); 以大众欣赏为目的谱写的乐曲
 commercing	10	'kɒmɜːs	n. 贸易, 商业
 commerciogenic	10	kә,m\\\\:ʃiәj'dʒenik	a. 有市场吸引力的
 commie	8	'kɒmi	n. 共产党员
-commies	10	ˈkɔmiz	n. <贬><口>共产主义者, 共产党员( commie的复数形式 )
+commies	8	ˈkɔmiz	n. <贬><口>共产主义者, 共产党员( commie的复数形式 )
 comminate	10	'kɔmineit	v. 威胁, 诅咒
 commination	10	.kɒmi'neiʃәn	n. 威吓
 comminatory	10	'kɒminәtәri	a. 威吓的
 commingle	8	kɒ'miŋgl	v. 混合
-commingled	9	kəˈmɪŋgəld	v. <文>混合, 掺和, 合并( commingle的过去式和过去分词 )
-commingles	10	kəˈmɪŋgəlz	v. <文>混合, 掺和, 合并( commingle的第三人称单数 )
-commingling	9	kəˈmɪŋgəlɪŋ	v. <文>混合, 掺和, 合并( commingle的现在分词 )
+commingled	8	kəˈmɪŋgəld	v. <文>混合, 掺和, 合并( commingle的过去式和过去分词 )
+commingles	8	kəˈmɪŋgəlz	v. <文>混合, 掺和, 合并( commingle的第三人称单数 )
+commingling	8	kəˈmɪŋgəlɪŋ	v. <文>混合, 掺和, 合并( commingle的现在分词 )
 comminute	10	'kɒminu:t	vt. 使成粉末, 粉碎, 分割财产
 comminuted	10	ˈkɔminju:tid	v. 使成粉末, 粉碎, 分割( comminute的过去式和过去分词 )
 comminutes	10	ˈkɔminju:ts	v. 使成粉末, 粉碎, 分割( comminute的第三人称单数 )
@@ -11157,31 +11157,31 @@ comminution	10	.kɒmi'nju:ʃәn	n. 粉碎	[化] 粉碎; 粉碎作用
 commis	9	kɔ:'mi:	n. <法>小职员, 副手
 commiserable	10	kә'mizәrәbl	a. 值得怜悯与同情的
 commiserate	7	kә'mizәreit	v. 怜悯, 同情
-commiserated	10	kəˈmɪzəˌreɪtid	v. 怜悯, 同情( commiserate的过去式和过去分词 )
-commiserates	10	kəˈmɪzəˌreɪts	n. 怜悯, 同情( commiserate的名词复数 )	v. 怜悯, 同情( commiserate的第三人称单数 )
-commiserating	10	kəˈmɪzəˌreɪtɪŋ	v. 怜悯, 同情( commiserate的现在分词 )
+commiserated	7	kəˈmɪzəˌreɪtid	v. 怜悯, 同情( commiserate的过去式和过去分词 )
+commiserates	7	kəˈmɪzəˌreɪts	n. 怜悯, 同情( commiserate的名词复数 )	v. 怜悯, 同情( commiserate的第三人称单数 )
+commiserating	7	kəˈmɪzəˌreɪtɪŋ	v. 怜悯, 同情( commiserate的现在分词 )
 commiseratingly	10	kə'mɪzəreɪtɪŋlɪ	adv. 同情地, 怜悯地
 commiseration	8	kә.mizә'reiʃәn	n. 怜悯, 同情
-commiserations	10	kə,mizə'reiʃən	n. 怜悯, 同情
+commiserations	8	kə,mizə'reiʃən	n. 怜悯, 同情
 commiserative	10	kә'mizәreitiv	a. 怜悯的, 同情的
 commiseratively	10	kәˊmizәreitivli	adv. 怜悯地
 commision	10	kəˈmɪʃn	委托, 授权, 佣金
 commissar	8	.kɒmi'sɑ:	n. 代表, 委员, 人民委员(前苏联部长的旧称)
 commissarial	10	.kɒmi'sєәriәl	a. 代表人的, 委员的, 代理主教的
 commissariat	8	.kɒmi'sєәriәt	n. 军需部, 给养, 军需部负责人
-commissariats	10	ˌkɔmiˈsɛəriəts	n. 军需部门, 粮食, 粮食补给( commissariat的复数形式 )
-commissaries	10	ˈkɔmisəriz	n. 代表, 物资供应所, 委员( commissary的名词复数 )
+commissariats	8	ˌkɔmiˈsɛəriəts	n. 军需部门, 粮食, 粮食补给( commissariat的复数形式 )
+commissaries	7	ˈkɔmisəriz	n. 代表, 物资供应所, 委员( commissary的名词复数 )
 commissary	7	'kɒmisәri	n. 代表, 委员, 杂货店	[经] 粮食, 粮食部, 食品供应部
 commission	1	kә'miʃәn	n. 委任状, 任官令, 所委职责, 佣金, 犯, 委托, 所托之事	vt. 委任, 委托制作, 使服役
 commission plan	1		市委员制(由选出的委员会管理市政的制度)
 commissionaire	9	kә,miʃә'neә	n. (电影院/剧院/旅馆等处的)门卫, 穿制服的看门人, 门警
-commissionaires	10	kə,mɪʃə'neə	n. 门警；看门人
+commissionaires	9	kə,mɪʃə'neə	n. 门警；看门人
 commissional	10	kə'mɪʃənəl	a. 委任的, 任命的；委托的；授权的
-commissioned	7		a. 受委任的, 现役的, 受任命的	[法] 经授权的, 委任的, 受任命的
+commissioned	1		a. 受委任的, 现役的, 受任命的	[法] 经授权的, 委任的, 受任命的
 commissioner	3	kә'miʃәnә	n. 委员, 理事, 行政长官	[法] 委员, 政府的特派员, 地方地官
-commissioners	10	kəˈmɪʃənəz	n. 专员( commissioner的复数形式 ); 长官; 委员; 政府部门的长官
-commissioning	6	kә'miʃәniŋ	[计] 试的	[化] 试运转; 试车; 投产; 投入生产
-commissions	10	kəˈmiʃənz	n. 委员会( commission的名词复数 ); 佣金; 任命; 职权
+commissioners	3	kəˈmɪʃənəz	n. 专员( commissioner的复数形式 ); 长官; 委员; 政府部门的长官
+commissioning	1	kә'miʃәniŋ	[计] 试的	[化] 试运转; 试车; 投产; 投入生产
+commissions	1	kəˈmiʃənz	n. 委员会( commission的名词复数 ); 佣金; 任命; 职权
 commissural	10	.kɒmi'sjuәrәl	a. 接缝处的	[医] 连合的
 commissure	10	'kɒmisjuә	n. 合缝处, 接索, 接合	[医] 连合
 commissurotomy	10	,kɔmiʃә'rɔtәmi	n. 连合部切开术	[医] 连合部切开术
@@ -11194,11 +11194,11 @@ commit no nuisance	4		禁止大小便,不许倒垃圾!
 commit violence towards	2		对…採用暴力,粗暴对待,伤害…
 commit-tee	10	kə'mɪtɪ	n. 委员会
 commitment	2	kә'mitmәnt	n. 委托, 交押, 承担义务, 赞助	[医] 院禁
-commitments	10	kə'mɪtmənts	n. 委托( commitment的复数形式 ); 任务; 承担的义务
-commits	10	kəˈmits	v. 保证（做某事、遵守协议或遵从安排等）( commit的第三人称单数 ); 把…托付给; 把…记（或写）下来; 承诺
+commitments	2	kə'mɪtmənts	n. 委托( commitment的复数形式 ); 任务; 承担的义务
+commits	2	kəˈmits	v. 保证（做某事、遵守协议或遵从安排等）( commit的第三人称单数 ); 把…托付给; 把…记（或写）下来; 承诺
 committ	10	kәˊmit	v. 犯[罪] ;委呜;下牢;损坏
 committal	6	kә'mitәl	n. 委托, 交押, 承担义务, 犯罪	[经] 评论
-committed	4		a. 献身于某种事业的	[计] 委托的
+committed	2		a. 献身于某种事业的	[计] 委托的
 committee	1	kә'miti	n. 委员会	[经] 委员会
 committee meeting	1		委员会会议	指导委员会
 committee member	1	kəˈmiti ˈmembə	委员
@@ -11206,24 +11206,24 @@ committee stage	1	kəˈmiti steidʒ	n. 英国上、下院委员会审查议案�
 committeeman	8	kә'mitimәn	n. 委员
 committeewoman	10	kә'miti,wjmәn	n. 女委员
 commix	10	kɒ'miks	v. 混合
-commixed	10	kɔˈmikst	v. 混合( commix的过去式和过去分词 )
-commixes	10	kɔˈmiksiz	v. 混合( commix的第三人称单数 )
-commixing	10	kɔˈmiksɪŋ	v. 混合( commix的现在分词 )
+commixed	10	kɔˈmikst	v. 混合( commix的过去式和过去分词 )	v. 混合
+commixes	10	kɔˈmiksiz	v. 混合( commix的第三人称单数 )	v. 混合
+commixing	10	kɔˈmiksɪŋ	v. 混合( commix的现在分词 )	v. 混合
 commixture	10	kɒ'mikstʃә	n. 混合
 commo	9	'kɒməʊ	abbr. communications 通信
 commode	8	kә'mәud	n. 洗脸台, 五斗橱, 便桶
-commodes	10	kəˈməudz	n. 有抽屉的小柜, 洗脸台, 便桶( commode的复数形式 )
+commodes	8	kəˈməudz	n. 有抽屉的小柜, 洗脸台, 便桶( commode的复数形式 )
 commodification	8	kə,mɔdifi'keiʃən	n. 商品化；商品性
 commodified	9		商品化的
 commodify	10	kə'mɒdəˌfɑɪ	vt. 使商品化
 commodious	8	kә'mәudjәs	a. 宽敞的, 方便的
 commodiously	10	kə'məʊdɪəslɪ	adv. 宽阔地, 方便地
-commodities	10	kəˈmɔditiz	n. 商品( commodity的名词复数 ); 农产品; 有价值的物品; 有用的东西
+commodities	4	kəˈmɔditiz	n. 商品( commodity的名词复数 ); 农产品; 有价值的物品; 有用的东西
 commoditization	9	kəmɒdɪtaɪ'zeɪʃn	n. 商品化
 commoditize	10	kə'mɔdətaiz	n. 商品化	vt. 使商品化
 commodity	4	kә'mɒditi	n. 农产品, 商品, 有用的物品	[经] 商品, 货物, 日用品
 commodore	7	'kɒmәdɒ:	n. 海军准将, 船队队长	[法] 船长, 舰队司令官
-commodores	10	ˈkɔməˌdɔ:z	n. （美国）海军准将( commodore的复数形式 ); <英>海军准将; 商船队中资深船长; 游艇俱乐部会长
+commodores	7	ˈkɔməˌdɔ:z	n. （美国）海军准将( commodore的复数形式 ); <英>海军准将; 商船队中资深船长; 游艇俱乐部会长
 common	1	'kɒmәn	a. 通常的, 共同的, 通俗的, 公共的	[计] 公用块
 common beam	3		普通秤,标准秤;准则
 common bean	3	ˈkɔmən bi:n	菜豆，云扁豆，<俗>刀豆
@@ -11273,12 +11273,12 @@ commonality	6	.kɒmә'næliti	n. 共同特性, 平民百姓
 commonalties	10	'kɒmən(ə)ltɪ	n. 平民；法人团体；团体
 commonalty	9	'kɒmәnәlti	n. 平民, 大众, 民众团体	[法] 法人团体, 平民, 大众
 commoner	6	'kɒmәnә	n. 平民, 自费学生, 有共用权的人	[法] 平民, 下议院议员, 有共有权的人
-commoners	10	ˈkɔmənəz	n. 平民( commoner的复数形式 ); （牛津大学等的）自费学生; 有公地使用权的人
+commoners	6	ˈkɔmənəz	n. 平民( commoner的复数形式 ); （牛津大学等的）自费学生; 有公地使用权的人
 commonhold	10	ˈkɒmənhəʊld	n. (在多住户的楼内拥有一套住房同时履行一定公共义务的)终生共有
 commonly	3	'kɒmәnli	adv. 一般, 普通, 通常
 commonness	9	'kɒmәnnis	n. 普通, 平凡, 共性
 commonplace	5	'kɒmәnpleis	n. 寻常事, 老生常谈, 普通的东西	a. 平凡的, 普通的
-commonplaces	10	ˈkɔmənpleisiz	n. 陈腔滥调( commonplace的复数形式 ); 老生常谈; 寻常的事物; 平常的东西
+commonplaces	5	ˈkɔmənpleisiz	n. 陈腔滥调( commonplace的复数形式 ); 老生常谈; 寻常的事物; 平常的东西
 commons	3	'kɒmәns	n. 平民, 下议院, 公共食堂	[法] 平民, 下议院议员, 下院
 commonsense	6	,kɔmәn'sens	a. 有常识的, 一望而知的, 明明白白的
 commonsensible	10	.kɒmәn'sesәbl	a. 常识的
@@ -11309,31 +11309,31 @@ communalizing	10	ˈkɔmjunəlaizɪŋ	v. 归市、镇等所有( communalize的现
 communally	8		adv. 社区地；公有地
 communard	9	'kɔmjunɑ:d	n. 巴黎公社社员, 巴黎公社的支持者
 commune	6	kә'mju:n	n. 恳谈, 社区, 公社	vi. 亲密交谈, (感情上)融为一体
-communed	10	ˈkɔmju:nd	v. 与…感觉一致( commune的过去式和过去分词 ); 感觉与…很亲近; 与…亲密地交谈; 与…相沟通
-communes	10	ˈkɔmju:nz	n. 公社( commune的名词复数 )	v. 与…感觉一致( commune的第三人称单数 ); 感觉与…很亲近; 与…亲密地交谈; 与…相沟通
+communed	6	ˈkɔmju:nd	v. 与…感觉一致( commune的过去式和过去分词 ); 感觉与…很亲近; 与…亲密地交谈; 与…相沟通
+communes	6	ˈkɔmju:nz	n. 公社( commune的名词复数 )	v. 与…感觉一致( commune的第三人称单数 ); 感觉与…很亲近; 与…亲密地交谈; 与…相沟通
 communicability	9		[医] 传染性
 communicable	7	kә'mju:nikәbl	a. 可传达的, 会传染的, 爱说话的	[医] 有传染性的
 communicant	8	kә'mju:nikәnt	n. 领圣餐的人, 传达信息者, 通知者	a. 共有的
-communicants	10	kə'mjuːnɪk(ə)nt	n. 通知者；报导者；领受圣餐者	a. 传达消息的
+communicants	8	kə'mjuːnɪk(ə)nt	n. 通知者；报导者；领受圣餐者	a. 传达消息的
 communicate	3	kә'mju:nikeit	vt. 显露, 传达, 感染	vi. 通讯
 communicate with	3		通话
-communicated	10	kəˈmju:nikeitid	v. 传达, 表达( communicate的过去式和过去分词 ); 通讯; 交际; 相连
+communicated	3	kəˈmju:nikeitid	v. 传达, 表达( communicate的过去式和过去分词 ); 通讯; 交际; 相连
 communicatee	10	kә,mju:nikә'ti:	交流对象
-communicates	10	kəˈmju:nikeits	v. 传达, 表达( communicate的第三人称单数 ); 通讯; 交际; 相连
-communicating	7		[计] 通信的
+communicates	3	kəˈmju:nikeits	v. 传达, 表达( communicate的第三人称单数 ); 通讯; 交际; 相连
+communicating	3		[计] 通信的
 communication	2	kә.mju:ni'keiʃәn	n. 交流, 交通, 通讯	[计] 通信
 communicational	9	kəmjuːnɪ'keɪʃənəl	a. 通信的；通讯的；交往的
-communications	10	kәmju:ni'keiʃ(ә)nz	n. 交通设施, 通讯系统
+communications	2	kәmju:ni'keiʃ(ә)nz	n. 交通设施, 通讯系统
 communicative	5	kә'mju:nikeitiv	a. 健谈的, 爱说话的, 交际的
 communicator	6	kә'mju:nikeitә	n. 传播者, 通信装置, 列车内通话装置
 communicatory	10	kә'mju:nikәtәri	a. 有关通信的
-communing	10	ˈkɔmju:nɪŋ	v. 与…感觉一致( commune的现在分词 ); 感觉与…很亲近; 与…亲密地交谈; 与…相沟通
+communing	6	ˈkɔmju:nɪŋ	v. 与…感觉一致( commune的现在分词 ); 感觉与…很亲近; 与…亲密地交谈; 与…相沟通
 communion	5	kә'mju:njәn	n. 共享, 交流, 恳谈, 宗教教派
 communion table	5	kəˈmju:njən ˈteibl	祭坛
 communionist	10	kәˊmjuːnjәnist	n. 领受圣餐者
-communions	10	kəˈmju:njənz	n. 交流( communion的复数形式 ); 宗教教派
+communions	5	kəˈmju:njənz	n. 交流( communion的复数形式 ); 宗教教派
 communique	7	kә'mju:nikei	n. 公报
-communiques	10	kə'mju:nɪkeɪ	n. 公报, 官报
+communiques	7	kə'mju:nɪkeɪ	n. 公报, 官报
 communise	10	'kɔmjjnaiz	vt.<主英> = communize
 communism	4	'kɒmjunizm	n. 共产主义
 communist	3	'kɒmjunist	n. 共产主义者, 共产党员	[法] 共产主义的, 共产党的
@@ -11341,7 +11341,7 @@ communist manifesto	4		共产党宣言（现代共产主义学说发展史上的
 communist party	3		n. 共产党
 communistic	9	.kɒmju'nistik	a. 共产主义的, 共产主义者的
 communistically	10	kɒmjuˊnistikәli	adv. 共产论地
-communists	10	ˈkɔmjunists	n. 共产主义者, 共产主义的支持者( communist的复数形式 ); 共产党党员
+communists	3	ˈkɔmjunists	n. 共产主义者, 共产主义的支持者( communist的复数形式 ); 共产党党员
 communitarian	8	kә,mju:ni'teәriәn	a. 公有社会的, 鼓吹公有社会的
 communitarianism	10	kəmju:nɪteə'rɪənɪzəm	社群主义
 community	1	kә'mju:niti	n. 社区, 公众, 共有, 共同体	[经] 公众, 共有, 社会
@@ -11364,15 +11364,15 @@ commutation	8	kɒmju'teiʃәn	n. 交换, 变换, 代替	[电] 整流
 commutative	10	kә'mju:tәtiv	a. 交替的, 交换的	[法] 交换的, 代替的, 互相的
 commutator	10	'kɒmjuteitә	n. 换向器, 整流器	[化] 对易式; 整流器
 commute	4	kә'mju:t	vt. 交换, 折偿, 减轻	vi. 代偿, 经常乘车来往
-commuted	10	kəˈmju:tid	v. 通勤( commute的过去式和过去分词 ); 减（刑）; 代偿
+commuted	4	kəˈmju:tid	v. 通勤( commute的过去式和过去分词 ); 减（刑）; 代偿
 commuter	4	kә'mju:tә	n. 乘公共车辆上下班者, 月季票乘客	[经] 非(当地)居民
 commuter time	4		上下班时间
 commuter train	4		使用定期票接送上下班人员的火车
 commuterland	10	kә'mju:tәlænd	n. (=commuterdom)月票市民集居的郊区
-commuters	10	kəˈmju:təz	n. （远距离）上下班往返的人( commuter的复数形式 )
+commuters	4	kəˈmju:təz	n. （远距离）上下班往返的人( commuter的复数形式 )
 commuterville	10	kә'mju:tәvil	n. 月票市民集居的郊区, 月票居民区
-commutes	10	kəˈmju:ts	n. 上下班路程( commute的名词复数 )	v. 通勤( commute的第三人称单数 ); 减（刑）; 代偿
-commuting	7	kә'mju:tiŋ	n. 乘公交车上下班；经常往来
+commutes	4	kəˈmju:ts	n. 上下班路程( commute的名词复数 )	v. 通勤( commute的第三人称单数 ); 减（刑）; 代偿
+commuting	4	kә'mju:tiŋ	n. 乘公交车上下班；经常往来
 commutual	10	kə'mju:tʃu:əl	a. [古语] = mutual
 commy	10	'kɔmi	n. (=communist)共产党员, 共产主义者
 como	8	'kәjmәj	n. 科摩（意大利北部城市）
@@ -11387,23 +11387,23 @@ compact	4	kәm'pækt	a. 紧凑的, 紧密的, 简洁的	vt. 使紧密结合, 压
 compact car	4	kəmˈpækt kɑ:	n. 小型汽车
 compact disc	4		n. 镭射碟, 镭射唱片	[计] 压缩盘, 光盘
 compact into	4		把…挤成,使…凝固成
-compacted	7		a. 压紧的, 紧紧连在一起的, 压实的
+compacted	4		a. 压紧的, 紧紧连在一起的, 压实的
 compactibility	10	kәm,pækti'biliti	压塑性, 成型性
 compactible	10	kәm'pæktәbl	a. 能被压实(或塞紧等)的
-compacting	9	kәm'pæktiŋ	[建] 压紧
+compacting	4	kәm'pæktiŋ	[建] 压紧
 compaction	8	kәm'pækʃәn	[计] 压缩, 浓缩, 精简, 简缩
 compactly	9	kәm'pæktli	adv. 紧密地, 简洁地
 compactness	8	kәm'pæktnis	n. 紧密, 紧密度, 简洁, 坚实	[计] 紧致性, 压缩性
 compactor	8	kәm'pæktә	n. 压土机；垃圾捣碎机；夯土机；压实器
-compacts	10	kəmˈpækts	v. 压紧, （使）坚实( compact的第三人称单数 )
+compacts	4	kəmˈpækts	v. 压紧, （使）坚实( compact的第三人称单数 )
 compactum	10	kәm'pæktәm	紧统, 紧致统［拓扑］
 compadre	8	kәm'pɑ:dri	n. 密友, 老友
 compages	10	kәm'peidʒi:z	n. 骨架, 综合结构
 compaginate	10	kәm'pædʒineit	vt. 牢固结合
 compagnie	8	kɔnpa'nji:	n. 公司（等于company）
 compalox	10	kәm'pælɔks	氧化铝
-companied	10	'kʌmp(ə)nɪ	n. 公司；陪伴, 同伴；连队	vi. 交往	vt. 陪伴	n. (Company)人名；(西)孔帕尼；(英)康帕尼
-companies	8		n. 公司, 企业；公司财产；伙伴（company的复数形式）
+companied	1	'kʌmp(ə)nɪ	n. 公司；陪伴, 同伴；连队	vi. 交往	vt. 陪伴	n. (Company)人名；(西)孔帕尼；(英)康帕尼
+companies	1		n. 公司, 企业；公司财产；伙伴（company的复数形式）
 companile	10	kәm'pænil	(车站)钟楼
 companion	3	kәm'pænjәn	n. 朋友, 陪伴, 指南, 升降口围罩	vt. 陪伴
 companion cell	3	kəmˈpænjən sel	伴（细）胞
@@ -11411,7 +11411,7 @@ companion piece	3		姊妹篇
 companionable	7	kәm'pænjәnәbl	a. 友善的, 好交际的
 companionably	8	kəm'pænɪənəblɪ	adv. 和善地
 companionate	9	kәm'pænjәnit	a. 伙伴的, 和谐的
-companions	10	kəmˈpænjənz	n. 同伴( companion的名词复数 ); [天]伴星(=~star); （用于书名）指南; 同甘共苦的伙伴
+companions	3	kəmˈpænjənz	n. 同伴( companion的名词复数 ); [天]伴星(=~star); （用于书名）指南; 同甘共苦的伙伴
 companionship	6	kәm'pænjәnʃip	n. 交往, 友谊, 一群同伴
 companionway	8	kәm'pænjәnwei	n. 升降口扶梯
 company	1	'kʌmpәni	n. 公司, 友伴, 交往, 连队, 朋友, 一群	vt. 陪伴	vi. 交往
@@ -11420,7 +11420,7 @@ company man	1	ˈkʌmpəni mæn	n. 公司人（指忠于公司资产胜于同事�
 company name	1		公司名称；注册之公司名称
 company officer	1	ˈkʌmpəni ˈɔfisə	n. 尉官
 company town	1	ˈkʌmpəni taun	企业生活区
-companying	10	'kʌmp(ə)nɪ	n. 公司；陪伴, 同伴；连队	vi. 交往	vt. 陪伴	n. (Company)人名；(西)孔帕尼；(英)康帕尼
+companying	1	'kʌmp(ə)nɪ	n. 公司；陪伴, 同伴；连队	vi. 交往	vt. 陪伴	n. (Company)人名；(西)孔帕尼；(英)康帕尼
 compaq	6		美国康柏电脑公司
 comparability	7	,kɔmpәrә'biliti	[计] 可比较性	[经] 可比性
 comparable	3	'kɒmpәrәbl	a. 可比较的, 比得上的
@@ -11436,7 +11436,7 @@ comparative degree	4	kəmˈpærətiv diˈɡri:	n. 比较级
 comparative linguistics	4	kəmˈpærətiv lɪŋˈgwɪstɪks	比较语言学
 comparative literature	4		比较文学(对各国文学进行的比较研究，强调它们相互间的影响以及相似形式、主题等的运用)
 comparatively	4	kәm'pærәtivli	adv. 比较地, 相对地
-comparatives	10	kəmˈpærətivz	n. （形容词或副词的）比较级形式( comparative的复数形式 )
+comparatives	4	kəmˈpærətivz	n. （形容词或副词的）比较级形式( comparative的复数形式 )
 comparativist	10	kәm'pærәtivist	n. 比较文学学者
 comparativistics	10	kәm,pærәti'vistiks	比较语言学
 comparator	8	'kɒmpәreitә	n. 比较仪	[计] 比较分类器; 比较器
@@ -11444,11 +11444,11 @@ compare	1	kәm'pєә	vt. 比较, 比喻, 对照	vi. 相比	n. 比较	[计] 比�
 compare and contrast	2		比较,对比
 compare to	1	kəmˈpɛə tu:	把…比作， 喻为; 与…相比
 compare with	1		比较…,跟…相比,比得上…
-compares	10	kəmˈpɛəz	v. 比较, 对照( compare的第三人称单数 ); 把…比做; 比喻; 比拟（常与 to连用）
+compares	1	kəmˈpɛəz	v. 比较, 对照( compare的第三人称单数 ); 把…比做; 比喻; 比拟（常与 to连用）
 comparison	2	kәm'pærisn	n. 比较, 对照, 比喻	[经] 比较, 对比
 comparison shopper	4		受命收集竞争对手商店情报的零售店雇员
 comparison-shop	10	kәm'pærisәn'ʃɔp	v. 边比较边采购
-comparisons	10	kəm'pærɪsnz	n. 比较( comparison的复数形式 ); [修辞学]比喻; [语法学]（形容词或副词的）比较等级; 类似
+comparisons	2	kəm'pærɪsnz	n. 比较( comparison的复数形式 ); [修辞学]比喻; [语法学]（形容词或副词的）比较等级; 类似
 comparoscope	10	kәm'pærәuskәup	显微比较镜
 compart	10	kәm'pɑ:t	vt. 分隔
 comparted	10	kəmˈpɑ:tid	v. 分隔( compart的过去式和过去分词 )
@@ -11459,9 +11459,9 @@ compartmental	10	,kɔmpɑ:t'mentәl	a. 分割为若干部分的, 区划的
 compartmentalise	9	,kɔmpɑ:t'mentəlaiz	vt. [主英国英语] = compartmentalize
 compartmentalization	8		[化] 区室化
 compartmentalize	7	kәm,pɑ:t'mentәlaiz	vt. 划分
-compartmentalized	8	kəmˌpɑ:tˈmentəlaizd	v. 划分( compartmentalize的过去式和过去分词 )
+compartmentalized	7	kəmˌpɑ:tˈmentəlaizd	v. 划分( compartmentalize的过去式和过去分词 )
 compartmentation	10	kәm,pɑ:tmen'teiʃәn	n. 分隔, 区分
-compartments	10	kəmˈpɑ:tmənts	n. 隔间（ compartment的复数形式 ）
+compartments	4	kəmˈpɑ:tmənts	n. 隔间（ compartment的复数形式 ）
 comparts	10	kəmˈpɑ:ts	v. 分隔( compart的第三人称单数 )
 compass	5	'kʌmpәs	n. 指南针, 范围, 音域	vt. 包围, 达到, 图谋, 理解
 compass card	5	ˈkʌmpəs kɑ:d	n. 罗经刻度盘, 罗经卡
@@ -11472,8 +11472,8 @@ compass point	5	ˈkʌmpəs pɔint	罗经（方位）点
 compass rose	5	ˈkʌmpəs rəuz	罗盘
 compass saw	5	ˈkʌmpəs sɔ:	钢丝锯
 compassable	10	'kʌmpәsәbl	a. 可围绕的, 可理解的, 可达到的
-compassed	10	'kʌmpəs	n. 指南针, 罗盘；圆规	vt. 包围
-compasses	10	'kʌmpәsis	n. 圆规	[机] 圆规
+compassed	5	'kʌmpəs	n. 指南针, 罗盘；圆规	vt. 包围
+compasses	5	'kʌmpәsis	n. 圆规	[机] 圆规
 compassion	4	kәm'pæʃәn	n. 同情, 怜悯
 compassionate	5	kәm'pæʃәnit	a. 慈悲的, 富于同情心的, 照顾性的	vt. 怜悯, 同情
 compassionate leave	5	kəmˈpæʃənɪt li:v	n. 照顾性准假; 事假
@@ -11485,7 +11485,7 @@ compatible	4	kәm'pætәbl	a. 能共处的, 可并立的, 适合的	[计] 相容
 compatibly	9	kәm'pætәbli	adv. 和气地, 适合地
 compatilizer	10	kәm'pætilaizә	相容剂
 compatriot	6	kәm'pætriәt	n. 同国人	a. 同国的, 同胞的
-compatriots	10	kəmˈpeɪtri:əts	n. 同胞, 同国人( compatriot的复数形式 )
+compatriots	6	kəmˈpeɪtri:əts	n. 同胞, 同国人( compatriot的复数形式 )
 compd	10	'kɒmpd	abbr. compound 了结付清（预约款等）; 互让解决（债务或争端）; 化合物; 化合的
 compeer	10	kɒm'piә	n. 地位相等的人, 同辈, 伙伴
 compel	4	kәm'pel	vt. 强迫, 迫使
@@ -11497,23 +11497,23 @@ compelling figure	4		引人注目的人物
 compellingly	8	kəm'pelinli	adv. 咄咄逼人地
 compend	10	'kɔmpend	n. (=compendium)手册概要, 概略
 compendency	10	kәm'pendәnsi	凝集［粘合, 粘结］性
-compendia	10	kəmˈpendiə	n. 概略; 摘要, 纲要( compendium的名词复数 )
+compendia	7	kəmˈpendiə	n. 概略; 摘要, 纲要( compendium的名词复数 )
 compendiary	10	kәm'pendiәri	a. (=compendious)简略的, 简明的
 compendious	10	kәm'pendiәs	a. 扼要的, 简明的
 compendiously	10	kəm'pendɪəslɪ	adv. 扼要地; 简要地; 摘要地; 简洁地
 compendiousness	10	kəm'pendɪəsnəs	n. 扼要, 简要
 compendium	7	kәm'pendiәm	n. 纲要, 概略	[电] 简述
-compendiums	10	kəmˈpendi:əmz	n. 摘要, 纲要( compendium的名词复数 )
+compendiums	7	kəmˈpendi:əmz	n. 摘要, 纲要( compendium的名词复数 )
 compensability	10	kәm,pensә'bilәti	n. 可补偿性
 compensable	9	kәm'pensәbl	a. 可补偿的	[法] 依法补偿的, 可赔偿的
 compensate	4	'kɒmpenseit	v. 偿还, 补偿, 付报酬
 compensate for	4		赔偿
-compensated	9	ˈkɔmpenseitid	v. 补偿, 报酬( compensate的过去式和过去分词 ); 给（某人）赔偿（或赔款）
-compensates	10	ˈkɔmpenseits	v. 补偿, 报酬( compensate的第三人称单数 ); 给（某人）赔偿（或赔款）
-compensating	8	'kɔmpenseitiŋ	[计] 补偿	[经] 抵销, 补偿
+compensated	4	ˈkɔmpenseitid	v. 补偿, 报酬( compensate的过去式和过去分词 ); 给（某人）赔偿（或赔款）
+compensates	4	ˈkɔmpenseits	v. 补偿, 报酬( compensate的第三人称单数 ); 给（某人）赔偿（或赔款）
+compensating	4	'kɔmpenseitiŋ	[计] 补偿	[经] 抵销, 补偿
 compensation	3	.kɒmpen'seiʃәn	n. 补偿, 赔偿金, 工资	[医] 代偿(机能), 补偿
 compensational	10	kɒmpenˊseiʃәnәl	a. 赔偿;报酬的
-compensations	10	ˌkɔmpenˈseiʃənz	n. （翻译学中的）代偿( compensation的复数形式 ); 补偿（或赔偿）物; [生物学]补偿机能; 使坏的情况变好的
+compensations	3	ˌkɔmpenˈseiʃənz	n. （翻译学中的）代偿( compensation的复数形式 ); 补偿（或赔偿）物; [生物学]补偿机能; 使坏的情况变好的
 compensative	10	kәm'pensәtiv	a. 赔偿的, 报酬的, 补偿的	[建] 补偿的, 补充的
 compensator	9	'kɒmpenseitә	n. 赔偿者, 自耦变压器, 补偿物	[化] 补偿器; 补偿剂; 张力调节器; 松紧调节辊
 compensators	10	ˈkɔmpenseitəz	n. 补偿者( compensator的名词复数 )
@@ -11522,39 +11522,39 @@ compensatrix	10	kɔmpen'sætriks	[地质]平衡水袋
 compenzine	10	'kɔmpenzain	三股线
 comper	9		[人名] 康珀
 compere	9	'kɒmpєә	n. 主持人	vt. 当...的主持人, 主持
-compered	10	ˈkɔmˌpeəd	v. 当（演出的）主持人( compere的过去式和过去分词 )
-comperes	10	ˈkɔmˌpeəz	n. <法>（表演会）节目主持人, 报幕员( compere的名词复数 )	v. 当（演出的）主持人( compere的第三人称单数 )
-compering	10	ˈkɔmˌpeərɪŋ	v. 当（演出的）主持人( compere的现在分词 )
+compered	9	ˈkɔmˌpeəd	v. 当（演出的）主持人( compere的过去式和过去分词 )
+comperes	9	ˈkɔmˌpeəz	n. <法>（表演会）节目主持人, 报幕员( compere的名词复数 )	v. 当（演出的）主持人( compere的第三人称单数 )
+compering	9	ˈkɔmˌpeərɪŋ	v. 当（演出的）主持人( compere的现在分词 )
 compete	3	kәm'pi:t	vi. 竞争, 对抗
 compete against	3		与…竞争
 compete for	3	kəmˈpi:t fɔ:	为夺取…比赛
 compete in	3		v. 参加…比赛（竞赛）
 compete with	3		与…竞争
-competed	10	kəmˈpi:tid	v. 竞赛( compete的过去式和过去分词 ); 竞争; 比得上; 参加比赛（或竞赛）
+competed	3	kəmˈpi:tid	v. 竞赛( compete的过去式和过去分词 ); 竞争; 比得上; 参加比赛（或竞赛）
 competence	4	'kɒmpitәns	n. 胜任, 职称, 能力	[医] 能力, 活性
 competency	5	'kɔmpit(ә)nsi	n. 足以使人过舒适生活的富裕收入, 充裕的生活条件	[法] 权能, 资格, 资产
 competent	4	'kɒmpitәnt	a. 能干的, 胜任的, 有效的, 足够的	[经] 有权的, 授权的, 胜任的
 competently	7		adv. 胜任地；适合地
-competes	10	kəmˈpi:ts	v. 竞赛( compete的第三人称单数 ); 竞争; 比得上; 参加比赛（或竞赛）
-competing	4		a. 相互矛盾的；抵触的
+competes	3	kəmˈpi:ts	v. 竞赛( compete的第三人称单数 ); 竞争; 比得上; 参加比赛（或竞赛）
+competing	3		a. 相互矛盾的；抵触的
 competition	1	.kɒmpi'tiʃәn	n. 竞争, 竞赛	[经] 竞争, 竞销, 比赛
 competitive	3	kәm'petitiv	a. 竞争的	[经] 竞争的
 competitively	7		adv. 好竞争地；有竞争力地
 competitiveness	5		[经] 竞争
 competitor	3	kәm'petitә	n. 竞争者	[经] 竞争者, 竞争对手
-competitors	10	kəm'petɪtəz	n. 竞争者( competitor的复数形式 ); 对手; 参赛者; 竞赛者
+competitors	3	kəm'petɪtəz	n. 竞争者( competitor的复数形式 ); 对手; 参赛者; 竞赛者
 competitory	10	kәm'petitәri	a. 竞争的
 competitress	10	kəm'petɪtrɪs	n. 女竞争者, 女对手
 competitve	10	kəmˈpetətɪv	adj. 好竞争的	[网络] 竞争化
 compilation	5	.kɒmpi'leiʃәn	n. 编辑, 编纂, 编辑(编纂)物	[计] 编译
-compilations	10	kɒmpɪ'leɪʃnz	n. 编辑, 编写( compilation的复数形式 ); 编辑物
+compilations	5	kɒmpɪ'leɪʃnz	n. 编辑, 编写( compilation的复数形式 ); 编辑物
 compilatory	10	kәm'pailәtәri	a. 编辑的, 编纂的
 compile	4	kәm'pail	vt. 编译, 编辑, 编纂, 收集	[计] 编译
 compile-time	10	kəm'pail,taim	n. [计算机]编译时间
-compiled	9		a. 编译的
+compiled	4		a. 编译的
 compiler	5	kәm'pailә	n. 编辑者	[计] 编译程序
-compiles	10	kəmˈpailz	v. 收集( compile的第三人称单数 ); 编辑; 编制; 编译
-comping	10	'kɔmpiŋ	n. 左手伴奏；参加有奖竞赛的嗜好
+compiles	4	kəmˈpailz	v. 收集( compile的第三人称单数 ); 编辑; 编制; 编译
+comping	6	'kɔmpiŋ	n. 左手伴奏；参加有奖竞赛的嗜好
 compital	10	'kɔmpitl	脉叉处生的
 complacence	9	kәm'pleisәns	n. 满足, 自鸣得意, 自满
 complacency	5	kәm'pleisәnsi	n. 满足, 自鸣得意, 自满
@@ -11564,14 +11564,14 @@ complain	2	kәm'plein	v. 抱怨, 抗议, 控诉
 complain about	2		抱怨
 complain of	2		抱怨, 抗议
 complainant	7	kәm'pleinәnt	n. 发牢骚的人, 原告	[法] 原告, 告诉人, 控诉人员
-complainants	10	kəmˈpleinənts	n. 发牢骚的人, 原告( complainant的复数形式 )
-complained	10	kəmˈpleind	v. 抱怨, 诉苦, 投诉( complain的过去式和过去分词 ); 申诉, 控诉, 抗议; 诉说, 申诉
+complainants	7	kəmˈpleinənts	n. 发牢骚的人, 原告( complainant的复数形式 )
+complained	2	kəmˈpleind	v. 抱怨, 诉苦, 投诉( complain的过去式和过去分词 ); 申诉, 控诉, 抗议; 诉说, 申诉
 complainer	8		n. 老是抱怨的人
-complaining	8	kәm'pleiniŋ	a. 抱怨的
+complaining	2	kәm'pleiniŋ	a. 抱怨的
 complainingly	10	kəmp'leɪnɪŋlɪ	adv. 诉苦地, 抱怨地
-complains	10	kəmˈpleinz	v. 抱怨, 诉苦, 投诉( complain的第三人称单数 ); 申诉, 控诉, 抗议; 诉说, 申诉, 控告[后面常跟从句]
+complains	2	kəmˈpleinz	v. 抱怨, 诉苦, 投诉( complain的第三人称单数 ); 申诉, 控诉, 抗议; 诉说, 申诉, 控告[后面常跟从句]
 complaint	2	kәm'pleint	n. 诉苦, 抱怨, 控诉	[医] 陈诉; 病
-complaints	10	kəm'pleɪnts	n. 抱怨( complaint的复数形式 ); 诉苦; 投诉; 疾病
+complaints	2	kəm'pleɪnts	n. 抱怨( complaint的复数形式 ); 诉苦; 投诉; 疾病
 complaisance	8	kәm'pleizәns	n. 谦恭, 殷勤, 顺从
 complaisant	9	kәm'pleizәnt	a. 谦恭的, 殷勤的, 顺从的
 complaisantly	10	kәmˊpleizntli	adv. 恳切地;亲切地
@@ -11594,24 +11594,24 @@ complementary colour	4	ˌkɔmpləˈmentəri: ˈkʌlə	补色
 complementary distribution	4	ˌkɔmpləˈmentəri: ˌdistriˈbju:ʃən	互补分布
 complementary medicine	4		辅助性医疗（不属于西方国家通常采用的科学疗法, 如针灸）
 complementation	10	,kɔmplimen'teiʃәn	n. 补充, 是...的补充物, 补足	[计] 求补, 补, 补码法, 补数法
-complemented	10	'kɔmplә.mentid	a. 有余格的；有补助物的
+complemented	4	'kɔmplә.mentid	a. 有余格的；有补助物的
 complementizer	10	'kɔmplimentaizә	n. [语](引导补语分句的) 补语化成分
 complete	1	kәm'pli:t	a. 完全的, 十足的, 完成的	vt. 完成, 完工, 使圆满
 complete edition	3		全集
 complete with	1		连同,包括,以及
-completed	5		a. 完整的；完全的
+completed	1		a. 完整的；完全的
 completely	2	kәm'pli:tli	adv. 完全地, 十分地, 圆满地
 completeness	6	kәm'pli:tnis	n. 完全	[经] 完整性
 completer	8		[计] 完成符
-completing	10	kəmˈpli:tɪŋ	v. 完成; 使完善( complete的现在分词 ); 使完整; 填写（表格）
+completing	1	kəmˈpli:tɪŋ	v. 完成; 使完善( complete的现在分词 ); 使完整; 填写（表格）
 completion	3	kәm'pli:ʃәn	n. 完成	[经] 完井, 结束, 完工
-completions	10	kəmˈpli:ʃənz	n. 完成( completion的复数形式 ); 结束; （房地产等的）完成交易; 完成交割
+completions	3	kəmˈpli:ʃənz	n. 完成( completion的复数形式 ); 结束; （房地产等的）完成交易; 完成交割
 completist	10	kәm'pli:tist	n. 完美主义者
 completive	10	kәm'pli:tiv	a. 完成的
 complex	2	kәm'pleks	n. 综合体, 情结, 络合物	a. 复杂的, 组合的
 complex sentence	2	ˈkɔmpleks ˈsentəns	复杂句
 complexant	10	kɔm'pleksænt	配位剂
-complexed	10	'kɒmpleks	a. 合成的；复合的；综合的；多元的；复杂的, 错综复杂的；难解的	n. 复合体, 综合体, 集合体；复合词, 合成词
+complexed	2	'kɒmpleks	a. 合成的；复合的；综合的；多元的；复杂的, 错综复杂的；难解的	n. 复合体, 综合体, 集合体；复合词, 合成词
 complexible	10	kɔm'pleksәbl	可配位的
 complexifier	10	kəm'pleksɪfaɪ	vt. 使复杂；使变得复杂化
 complexify	10	kəm'pleksɪfaɪ	vt. 使复杂；使变得复杂化
@@ -11619,8 +11619,8 @@ compleximetry	10	,kɔmplek'simitri	络合滴定, 配位滴定法
 complexion	5	kәm'plekʃn	n. 肤色, 情况, 局面	[医] 体质; 面色, 面容
 complexioned	10	kәm'plekʃәnd	a. 有...肤色的
 complexionless	10	kәm'plekʃәnlis	a. 苍白的
-complexions	10	kəmˈplekʃənz	n. 肤色( complexion的复数形式 ); 面色; 局面; 性质
-complexities	10	kəmˈpleksɪti:z	n. 复杂性(complexity的名词复数); 复杂的事物
+complexions	5	kəmˈplekʃənz	n. 肤色( complexion的复数形式 ); 面色; 局面; 性质
+complexities	3	kəmˈpleksɪti:z	n. 复杂性(complexity的名词复数); 复杂的事物
 complexity	3	kәm'pleksiti	n. 复杂, 复杂性, 复杂的事物
 complexly	8		复合地; 合成地; 复杂地
 complexon	10	kɔm'pleks(ә)n	配位酮（氨羧配位剂的商品名）
@@ -11635,23 +11635,23 @@ complicacy	10	'kɒmplikәsi	n. 复杂性
 complicant	10	kɔm'plikәnt	(鞘翅)覆盖的
 complicate	4	'kɒmplikeit	vt. 弄复杂, 使错综, 使恶化	vi. 变复杂
 complicated	3	'kɒmplikeitid	a. 复杂的	[医] 并发的
-complicates	10	ˈkɔmplɪˌkeɪts	v. 使复杂化( complicate的第三人称单数 )
-complicating	7	ˈkɔmplɪˌkeɪtɪŋ	v. 使复杂化( complicate的现在分词 )
+complicates	4	ˈkɔmplɪˌkeɪts	v. 使复杂化( complicate的第三人称单数 )
+complicating	4	ˈkɔmplɪˌkeɪtɪŋ	v. 使复杂化( complicate的现在分词 )
 complication	4	.kɒmpli'keiʃәn	n. 复杂化, 复杂情况	[医] 并发症, 并发病
 complice	10	'kɔmplis	n. <古>同伙, 共犯
 complices	10	'kɒmplɪs	n. 同谋者；帮凶
 complicit	9	kәm'plisit	a. 有同谋关系的,串通一气的[由 complicity 逆构]
-complicities	10	kəmˈplɪsɪti:z	n. 合谋, 串通( complicity的名词复数 )
+complicities	6	kəmˈplɪsɪti:z	n. 合谋, 串通( complicity的名词复数 )
 complicitous	9	kәm'plisitәs	a. 有同谋关系的,串通一气的[由 complicity 逆构]
 complicity	6	kәm'plisiti	n. 同谋, 串通, 复杂	[法] 共谋, 共犯关系
 complier	10	kәm'plaiә	n. 依从者
-complies	10	kəmˈplaiz	v. 遵从, 依从, 服从( comply的第三人称单数 )
+complies	3	kəmˈplaiz	v. 遵从, 依从, 服从( comply的第三人称单数 )
 compliment	4	'kɒmplimәnt	n. 称赞, 恭维, 敬意	vt. 称赞, 褒扬, 恭维
 compliment away	4		赠送
 complimental	10	,kɔmpli'mentәl	a. 恭维的
 complimentary	6	.kɒmpli'mentәri	a. 问候的, 称赞的, 夸奖的
-complimented	10	ˈkɔmpliməntid	v. 表扬, 恭维( compliment的过去式和过去分词 )
-complimenting	10	ˈkɔmpliməntɪŋ	v. 表扬, 恭维( compliment的现在分词 )
+complimented	4	ˈkɔmpliməntid	v. 表扬, 恭维( compliment的过去式和过去分词 )
+complimenting	4	ˈkɔmpliməntɪŋ	v. 表扬, 恭维( compliment的现在分词 )
 complin	10	'kɔmplin	n. 晚祷
 compline	9	'kɒmplin	n. 晚祷
 complon	10	'kɔmplәn	互补单位
@@ -11662,7 +11662,7 @@ complotting	10	ˈkɔmplɔtɪŋ	v. 共谋, 图谋( complot的现在分词 )
 compluvium	10	kәm'plu:viәm	n. 房顶洞
 comply	3	kәm'plai	vi. 顺从, 依从	[法] 遵守, 承诺, 照做
 comply with	3		照做
-complying	10	kəmˈplaiŋ	v. 遵从, 依从, 服从( comply的现在分词 )
+complying	3	kəmˈplaiŋ	v. 遵从, 依从, 服从( comply的现在分词 )
 compo	10	'kɒmpәu	n. 混合涂料, 组合物, 工伤赔偿费	[机] 熟粘土砂
 componendo	10	,kɔmpәu'nendәu	合比定理
 component	2	kәm'pәunәnt	n. 元件, 组件, 成分	a. 组成的, 构成的	[计] 组件
@@ -11671,21 +11671,21 @@ componentry	10	kәm'pәunәntri	n. 元件部分
 comport	7	kәm'pɒ:t	vt. 举动, 表现	vi. 相称, 适合
 comportable	10	kəm'pɔ:teɪbl	a. 合适的, 适当的
 comportance	10	kəm'pɔːtəns	n. [废语]=comportment
-comported	10	kəmˈpɔ:tid	v. 表现( comport的过去式和过去分词 )
-comporting	10	kəmˈpɔ:tɪŋ	v. 表现( comport的现在分词 )
+comported	7	kəmˈpɔ:tid	v. 表现( comport的过去式和过去分词 )
+comporting	7	kəmˈpɔ:tɪŋ	v. 表现( comport的现在分词 )	vt. 举动, 表现	vi. 相称, 适合
 comportment	8	kәm'pɒ:tmәnt	n. 行为, 举止, 习惯
-comports	10	kəmˈpɔ:ts	v. 表现( comport的第三人称单数 )
+comports	7	kəmˈpɔ:ts	v. 表现( comport的第三人称单数 )	vt. 举动, 表现	vi. 相称, 适合
 compose	3	kәm'pәuz	vt. 组成, 写作, 作曲, 使平静	vi. 创作, 排字	[计] 编写
 compose music	3		作曲
 compose oneself	5		镇静
 compose verse	3		作诗,写诗
-composed	8	kәm'pәuzd	a. 镇静的, 沉着的
+composed	3	kәm'pәuzd	a. 镇静的, 沉着的
 composedly	10	kәm'pәuzidli	adv. 镇定地, 沉着地, 自若地
 composedness	10	kәm'pәuzdnis	n. 镇定, 沉着
 composer	4	kәm'pәuzә	n. 作曲家, 作家, 调停者
-composers	10	kəm'pəʊzəz	n. （尤指古典音乐）作曲家( composer的复数形式 )
-composes	10	kəmˈpəuziz	v. 组成( compose的第三人称单数 ); 调解; [印刷]排（字）; 使安定
-composing	8	kәm'pәuziŋ	n. 排字
+composers	4	kəm'pəʊzəz	n. （尤指古典音乐）作曲家( composer的复数形式 )
+composes	3	kəmˈpəuziz	v. 组成( compose的第三人称单数 ); 调解; [印刷]排（字）; 使安定
+composing	3	kәm'pәuziŋ	n. 排字
 composite	4	kәm'pɒzit	a. 合成的, 混合成的, 菊科的	n. 合成物, 复合材料, 菊科
 composite number	4	ˈkɔmpəzit ˈnʌmbə	合数
 composite order	4		组合柱式
@@ -11696,7 +11696,7 @@ compositional	6		[计] 组合的
 compositionalism	10	kɔmpә'ziʃәnәliz(ә)m	(文艺)构成派
 compositive	10	kәm'pɒzitiv	a. 合成的, 综合的
 compositor	7	kәm'pɒzitә	n. 排字工人
-compositors	10	kəm'pɒzɪtəz	n. 排字工人, 排序( compositor的复数形式 )
+compositors	7	kəm'pɒzɪtəz	n. 排字工人, 排序( compositor的复数形式 )
 composmentis	10	'kɔmpәs'mentis	a. 精神健全的
 composograph	10	kəmpəsəɡ'rɑ:f	合成图像
 compossibility	10	kəmpɒsə'bɪlɪtɪ	共存性
@@ -11706,15 +11706,15 @@ compost bin	4		堆肥桶
 compost heap	4	ˈkɔmpɔst hi:p	堆肥堆
 compost pile	4		堆肥
 compostable	8		a. compost（混合物）的变形
-composted	8	ˈkɔmpɔstid	v. 混合肥料, 堆肥( compost的过去式和过去分词 )
+composted	4	ˈkɔmpɔstid	v. 混合肥料, 堆肥( compost的过去式和过去分词 )
 composter	8		n. 堆肥(compost的变形)
-composting	6	'kɔmpɔstiŋ	堆制肥料
-composts	10	ˈkɔmpɔsts	n. 混合肥料, 堆肥( compost的名词复数 )	v. 混合肥料, 堆肥( compost的第三人称单数 )
+composting	4	'kɔmpɔstiŋ	堆制肥料
+composts	4	ˈkɔmpɔsts	n. 混合肥料, 堆肥( compost的名词复数 )	v. 混合肥料, 堆肥( compost的第三人称单数 )
 composure	6	kәm'pәuʒә	n. 镇静, 沉着
 compotation	10	kɒmpә'teiʃәn	n. 共饮, 聚饮
 compotator	10	'kɒmpәteitә	n. 酒友
 compote	8	'kɒmpәut	n. 煮熟的糖渍水果, 高脚果盘
-compotes	10	kɒm'pɒts	n. 煮熟的糖渍水果, 果盘( compote的复数形式 )
+compotes	8	kɒm'pɒts	n. 煮熟的糖渍水果, 果盘( compote的复数形式 )
 compotier	10	,kɔmpә'tiә(r)	n. 高脚果盘,高脚果碟
 compound	3	kәm'paund	n. 混合物, 复合词, 化合物, 院子	a. 复合的, 混合的, 化合的	vi. 化合, 和解, 妥协	vt. 使复合, 使化合
 compound a debt	3		解决债务纠纷
@@ -11723,18 +11723,18 @@ compound lever	4	ˈkɔmpaund ˈli:və	复式杠杆; 复杆
 compound number	3	ˈkɔmpaund ˈnʌmbə	复名数
 compound protein	3	ˈkɔmpaund ˈprəuti:n	复合蛋白
 compound sentence	3	ˈkɔmpaund ˈsentəns	并列（复合）句
-compounded	8	'kɔmpaudid	a. 复合的, 化合的
+compounded	3	'kɔmpaudid	a. 复合的, 化合的
 compounder	10	kәm'paundә	n. 部分还款者, 起诉中止者, 混合者
-compounding	9	'kɔmpaundiŋ	[经] 复利计算
-compounds	10	ˈkɔmpaundz	n. 场地( compound的名词复数 ); 复合物; （筑有围墙的）院子; 复合词	v. 调和( compound的第三人称单数 ); 使混合; 使严重; 调停
+compounding	3	'kɔmpaundiŋ	[经] 复利计算
+compounds	3	ˈkɔmpaundz	n. 场地( compound的名词复数 ); 复合物; （筑有围墙的）院子; 复合词	v. 调和( compound的第三人称单数 ); 使混合; 使严重; 调停
 comprador	10	.kɒmprә'dɒ:	n. 买办	[经] 买办
 compral	10	'kɔmprәl	康普拉尔, 乙酰水杨酸安替比林
 compreg	10	'kɒmpreg	n. 胶压木	[化] 胶压木材; 渗胶压缩木材; 木材层积塑料
 comprehend	4	.kɒmpri'hend	vt. 理解, 包括
-comprehended	10	ˌkɔmpriˈhendid	v. 理解, 领会( comprehend的过去式和过去分词 ); 包括
-comprehending	10	ˌkɔmpriˈhendɪŋ	v. 理解, 领会( comprehend的现在分词 ); 包括
+comprehended	4	ˌkɔmpriˈhendid	v. 理解, 领会( comprehend的过去式和过去分词 ); 包括
+comprehending	4	ˌkɔmpriˈhendɪŋ	v. 理解, 领会( comprehend的现在分词 ); 包括
 comprehendingly	10	.kɒmpri'hendiŋli	adv. 理解地
-comprehends	10	ˌkɔmpriˈhendz	v. 理解, 领会( comprehend的第三人称单数 ); 包括
+comprehends	4	ˌkɔmpriˈhendz	v. 理解, 领会( comprehend的第三人称单数 ); 包括
 comprehensibility	9		n. 可了解性；能理解
 comprehensible	6	.kɒmpri'hensibl	a. 可理解的
 comprehensibly	10	.kɒmpri'hensibli	adv. 使能理解地
@@ -11745,10 +11745,10 @@ comprehensive examination	3	ˌkɔmpriˈhensiv iɡˌzæmiˈneiʃən	综合测验
 comprehensive school	3		n. 综合学校
 comprehensively	6		adv. 包括地；包括一切地
 comprehensiveness	8	ˌkɒmprɪ'hensɪvnəs	详尽; 综合性
-comprehensives	10	ˌkɔmpriˈhensivz	n. [常用复数]综合测验, 专业综合考试( comprehensive的复数形式 ); 综合学校, 综合性中学
+comprehensives	3	ˌkɔmpriˈhensivz	n. [常用复数]综合测验, 专业综合考试( comprehensive的复数形式 ); 综合学校, 综合性中学
 comprehensivize	10	,kɔmpri'hensivaiz	vt.使( 学校或教育制度) 综合化
 compress	5	kәm'pres	vt. 压缩, 压紧	vi. 受压缩小	[计] 压缩程序
-compressed	6	kәm'prest	a. 被压缩的, 扁平的
+compressed	5	kәm'prest	a. 被压缩的, 扁平的
 compressed-air	10	kəm'prest'εə	adj. 空气压缩的; 风动的
 compressibility	8	kәm.presә'biliti	n. 压缩系数, 压缩性, 压缩率	[化] 压缩率; 可压缩性
 compressible	8	kәm'presәbl	a. 可压缩的	[建] 可压缩的, 可压紧的
@@ -11756,21 +11756,21 @@ compression	5	kәm'preʃәn	n. 压缩, 压紧	[计] 压缩
 compressional	10	kəm'preʃənəl	a. 有压缩性的；与压缩有关的
 compressive	8	kәm'presiv	a. 有压缩力的	[机] 有压缩力, 压缩性的
 compressor	6	kәm'presә	n. 压缩物, 压缩机, 压肌	[化] 压缩机
-compressors	10	kəmp'resəz	n. 压气机, 压缩机( compressor的复数形式 )
+compressors	6	kəmp'resəz	n. 压气机, 压缩机( compressor的复数形式 )
 comprimario	10	,kɔmpri'mɑ:riәu	n. <意>(歌剧团中的)主要配角
 comprint	10	'kɔmprint	私印版（未经作者同意私印其作品）
 comprisable	10	kәm'praizәbl	a. 能被包含的
 comprisal	10	kәm'praizәl	n. 包含, 概要
 comprise	3	kәm'praiz	vt. 包含, 构成
-comprises	10	kəmˈpraiziz	v. 包含( comprise的第三人称单数 ); 包括; 组成; 构成
-comprising	10	kəmˈpraizɪŋ	v. 包含( comprise的现在分词 ); 包括; 组成; 构成
+comprises	3	kəmˈpraiziz	v. 包含( comprise的第三人称单数 ); 包括; 组成; 构成
+comprising	3	kəmˈpraizɪŋ	v. 包含( comprise的现在分词 ); 包括; 组成; 构成
 comprize	10	kәm'praiz	vt. 包含, 包括, 由...构成
 compromise	3	'kɒmprәmaiz	n. 妥协, 折中, 折中方案, 和解	vi. 妥协处理	vt. 危害
 compromise with	3		与…妥协
-compromised	7	ˈkɔmprəmaizd	[医]妥协, 让步的, 缺乏抵抗力的, 缺乏免疫力的, 妥协的
+compromised	3	ˈkɔmprəmaizd	[医]妥协, 让步的, 缺乏抵抗力的, 缺乏免疫力的, 妥协的
 compromiser	9		n. compromise的变形
-compromises	10	ˈkɔmprəmaiziz	n. 妥协( compromise的名词复数 ); （名誉等的）损害; 妥协（或折中）方案; 折中物
-compromising	8		a. 妥协的；让步的
+compromises	3	ˈkɔmprəmaiziz	n. 妥协( compromise的名词复数 ); （名誉等的）损害; 妥协（或折中）方案; 折中物
+compromising	3		a. 妥协的；让步的
 comprovincial	10	,kɔmprә'vinʃ(ә)l	a. 同地方的, 同一大主教管区的
 compsognathus	10	kɔmp'sɔɡnəθəs	n. 秀颌龙
 compt	10	kaunt	vt. 点数；计算（等于count）
@@ -11783,7 +11783,7 @@ comptrollership	10	kәnˊtroulәʃip	n. 监查官之职
 compulsator	10	kәm'pʌlseitә	强制器
 compulsion	5	kәm'pʌlʃәn	n. 强迫, 强制	[医] 强迫
 compulsionist	10	kәm'pʌlʃәnist	n. 主张采取强迫手段的人(尤指义务兵役制的鼓吹者)
-compulsions	10	kəmˈpʌlʃənz	n. 强迫( compulsion的复数形式 ); 被迫; 欲望; 冲动
+compulsions	5	kəmˈpʌlʃənz	n. 强迫( compulsion的复数形式 ); 被迫; 欲望; 冲动
 compulsive	6	kәm'pʌlsiv	a. 强制的, 强迫的	[医] 强迫性的
 compulsively	7		adv. 强制地, 强迫地
 compulsiveness	9		n. compulsive（强迫的, 有强制性的）的变形
@@ -11802,11 +11802,11 @@ computable	10	kәm'pju:tәbl	a. 可计算的
 computation	6	.kɒmpju'teiʃәn	n. 计算, 计数, 计算结果	[经] 计算, 估计, 计算法
 computational	6	.kɒmpju'teiʃәnәl	a. 计算的
 computationally	8		adv. computational的变形
-computations	10	kɒmpjʊ'teɪʃnz	n. 计算, 估计( computation的复数形式 )
+computations	6	kɒmpjʊ'teɪʃnz	n. 计算, 估计( computation的复数形式 )
 computative	10	kәm'pju:tәtiv	a. 使用计算的, 喜欢计算的
 computator	10	'kɔmpju(:)teitә	n. 计算机	[计] 计算装置, 计算员
 compute	5	kәm'pju:t	v. 计算, 估算	n. 计算, 估算
-computed	7	kәm'pju:tid	v. 计算（compute的过去式）
+computed	5	kәm'pju:tid	v. 计算（compute的过去式）	v. 计算, 估算	n. 计算, 估算
 computer	1	kәm'pju:tә	n. 电脑, 电子计算机	[计] 计算机
 computer circuit	3	kəmˈpju:tə ˈsə:kit	计算机回路，计算机电路
 computer class	1		电脑课
@@ -11839,13 +11839,13 @@ computerite	10	kәm'pju:tәrait	n. 电脑技术人员, 电脑迷
 computerization	8	kәm,pju:tәrai'zeiʃәn; -ri'z-	n. 给...装备电子计算机, 用计算机控制, (使)电子计算机化, 电脑化	[计] 计算机化
 computerize	8	kәm'pju:tәraiz	vt. 用电脑处理, 使电脑化	[经] 给...装备电脑, 用电脑计算
 computerized	5	kәm'pju:tәraizd	a. 电脑的；用电脑处理的；电脑化的
-computerizes	10	kəmˈpju:təˌraɪziz	n. 用计算机做, 使计算机化( computerize的名词复数 ); 将（资料）存入计算机
-computerizing	10	kəmˈpju:təˌraɪzɪŋ	v. 用计算机做, 使计算机化( computerize的现在分词 ); 将（资料）存入计算机
+computerizes	8	kəmˈpju:təˌraɪziz	n. 用计算机做, 使计算机化( computerize的名词复数 ); 将（资料）存入计算机
+computerizing	8	kəmˈpju:təˌraɪzɪŋ	v. 用计算机做, 使计算机化( computerize的现在分词 ); 将（资料）存入计算机
 computerlike	10	kәm'pju:tәlaik	a. 计算机似的
 computernik	10	kәm'pju:tәnik	n. 电脑人员, 电脑迷
-computers	8		n. 计算机, 电脑（computer的复数）
+computers	1		n. 计算机, 电脑（computer的复数）	n. 电脑, 电子计算机	[计] 计算机
 computery	10	kәm'pju:tәri	n. 电脑系统, 电脑(集合称)
-computes	10	kəmˈpju:ts	v. 计算, 估算( compute的第三人称单数 )
+computes	5	kəmˈpju:ts	v. 计算, 估算( compute的第三人称单数 )
 computing	3	kәm'pju:tiŋ	[计] 计算
 computing device	3		计算装置
 computistical	10	,kɔmpjj'tistikәl	a. 经统计计算的, 统计计算的
@@ -11853,7 +11853,7 @@ comrade	4	'kɒmreid	n. 同志, 伙伴
 comradeliness	10	kɒm'reɪdɪlaɪnɪs	n. 同志爱, 友情
 comradely	8	'kɔmreidli	a. 同志式的, 同志般的
 comradery	10	'kɔmreidri	n. 同志情谊
-comrades	10	'kɒmreɪdz	n. 亲密的伙伴( comrade的复数形式 ); 战友; 朋友; 同志
+comrades	4	'kɒmreɪdz	n. 亲密的伙伴( comrade的复数形式 ); 战友; 朋友; 同志
 comrades-in-arms	10	'kɒmreɪdz'ɪn'ɑ:mz	n. 战友( comrade-in-arms的名词复数 ); 同袍同泽
 comradeship	7	'kɔmreidʃip	n. 同志关系, 友谊, 伙伴情谊
 comrie	9		n. (Comrie)人名；(英)科姆里
@@ -11880,8 +11880,8 @@ conative	10	'kәunәtiv	a. 意动的	[医] 意志的, 意图的
 conatus	10	kәu'neitәs	n. 自然倾向
 conca	10	'kɔnkә	康卡构造, 贝壳状塌陷（构造）； 火口区同心状凹陷
 concatenate	8	kɒn'kætәneit	vt. 如锁链般连接, 使连锁, 连结	a. 连锁的, 连结的
-concatenated	10	kɔn'kætineitid	v. 把 （一系列事件、事情等）联系起来( concatenate的过去式和过去分词 )
-concatenates	10	kɔn'kætineits	v. 把 （一系列事件、事情等）联系起来( concatenate的第三人称单数 )
+concatenated	8	kɔn'kætineitid	v. 把 （一系列事件、事情等）联系起来( concatenate的过去式和过去分词 )
+concatenates	8	kɔn'kætineits	v. 把 （一系列事件、事情等）联系起来( concatenate的第三人称单数 )
 concatenation	8	.kɒnkæti'neiʃәn	n. 串联, 连结, 一系列相互联系的事物	[计] 级连
 concavation	10	kənkæ'veɪʃn	凹度
 concave	7	'kɒnkeiv	a. 凹的	[医] 凹的, 凹面的
@@ -11892,32 +11892,32 @@ concavity	9	kɒn'kæviti	n. 中央凹陷, 凹洼, 凹曲线	[医] 凹, 凹面
 concavo-concave	10	kɔn'keivәu'kɔnkeiv	a. 两凹的, 两面凹洼的	[建] 两面凹的
 concavo-convex	10	kɔn'keivәu'kɔnveks	a. 凹凸的, 一面凹一面凸的	[化] 凹凸的
 conceal	3	kәn'si:l	vt. 隐藏, 掩盖, 隐瞒	[法] 隐瞒, 隐匿, 保守秘密
-concealed	6		a. 隐蔽的, 隐匿的
+concealed	3		a. 隐蔽的, 隐匿的
 concealer	7		[法] 包庇者, 隐藏者
-concealing	9	kənˈsi:lɪŋ	v. 隐藏, 隐瞒, 遮住( conceal的现在分词 )
+concealing	3	kənˈsi:lɪŋ	v. 隐藏, 隐瞒, 遮住( conceal的现在分词 )
 concealment	7	kәn'si:lmәnt	n. 隐匿, 隐蔽, 躲藏	[经] 隐瞒, 匿报
-conceals	10	kənˈsi:lz	v. 隐藏, 隐瞒, 遮住( conceal的第三人称单数 )
+conceals	3	kənˈsi:lz	v. 隐藏, 隐瞒, 遮住( conceal的第三人称单数 )
 concede	3	kәn'si:d	vt. 承认, 退让	vi. 让步
 concede to	3		v. 让步
-conceded	10	kənˈsi:did	v. 承认( concede的过去式和过去分词 ); 出让, 容许; 承认(比赛、选举等失败
+conceded	3	kənˈsi:did	v. 承认( concede的过去式和过去分词 ); 出让, 容许; 承认(比赛、选举等失败
 concededly	10	kәn'si:didli	adv. 无可争辩地, 明白地
-concedes	10	kənˈsi:dz	v. 承认( concede的第三人称单数 ); 出让, 容许; 承认(比赛、选举等失败
-conceding	10	kənˈsi:dɪŋ	v. 承认( concede的现在分词 ); 出让, 容许; 承认(比赛、选举等失败
+concedes	3	kənˈsi:dz	v. 承认( concede的第三人称单数 ); 出让, 容许; 承认(比赛、选举等失败
+conceding	3	kənˈsi:dɪŋ	v. 承认( concede的现在分词 ); 出让, 容许; 承认(比赛、选举等失败
 conceit	7	kәn'si:t	n. 自负, 空想, 狂妄
 conceited	8	kәn'si:tid	a. 自负的, 逞能的, 狂想的
 conceitedly	10	kәn'si:tidli	adv. 自满地
 conceitedness	10	kən'si:tidnis	n. 自负
-conceits	10	kənˈsi:ts	n. 高傲( conceit的复数形式 ); 自以为; 巧妙的词语; 别出心裁的比喻
+conceits	7	kənˈsi:ts	n. 高傲( conceit的复数形式 ); 自以为; 巧妙的词语; 别出心裁的比喻
 conceivability	10	kәn.si:vә'biliti	n. 想得到, 可想象
 conceivable	5	kәn'si:vәbl	a. 想得到的, 可想象的, 可理解的
 conceivableness	10	kәnˊsiːvәblnis	n. 可想;可能
 conceivably	6	kәn'si:vәbli	adv. 想得到地, 想象上, 以为
 conceive	3	kәn'si:v	vt. 构思, 认为	vi. 怀孕
 conceive of	3		想象
-conceived	10	kənˈsi:vd	v. 想出( conceive的过去式和过去分词 ); 构想; 设想; 怀孕
+conceived	3	kənˈsi:vd	v. 想出( conceive的过去式和过去分词 ); 构想; 设想; 怀孕
 conceiver	10	kən'si:və	n. 构想者
-conceives	10	kənˈsi:vz	v. 想出( conceive的第三人称单数 ); 构想; 设想; 怀孕
-conceiving	9	kənˈsi:vɪŋ	v. 想出( conceive的现在分词 ); 构想; 设想; 怀孕
+conceives	3	kənˈsi:vz	v. 想出( conceive的第三人称单数 ); 构想; 设想; 怀孕
+conceiving	3	kənˈsi:vɪŋ	v. 想出( conceive的现在分词 ); 构想; 设想; 怀孕
 concelebrant	10	kɔn'selibrәnt	n. 共祝圣餐者, 共同主持弥撒的教士
 concelebrate	10	kɔn'selibreit	v. 共做弥撒
 concelebration	10	kɔn,seli'breiʃәn	n. 共祝圣餐
@@ -11928,11 +11928,11 @@ concentering	10	kən'sentə	vt. 集合	vi. 聚集于一点
 concentr	10	kɒn'sentə	abbr. concentrate 集中（的）, 浓缩（的）
 concentrate	2	'kɒnsәntreit	n. 浓缩, 精选	v. 集中, 专心
 concentrate on	2		集中, 全神贯注于
-concentrated	5	'kɒnsәntreitid	a. 集中的, 浓缩的	[建] 浓的
-concentrates	10	ˈkɔnsəntreits	v. 专心于( concentrate的第三人称单数 ); 注意; 集中; 聚集
+concentrated	2	'kɒnsәntreitid	a. 集中的, 浓缩的	[建] 浓的
+concentrates	2	ˈkɔnsəntreits	v. 专心于( concentrate的第三人称单数 ); 注意; 集中; 聚集
 concentration	2	.kɒnsәn'treiʃәn	n. 集中, 专心	[化] 浓度; 浓缩
 concentration camp	2	ˌkɔnsənˈtreiʃən kæmp	n. 集中营
-concentrations	10	kɒnsənt'reɪʃnz	n. 集中( concentration的复数形式 ); 专心; 关注; 浓度
+concentrations	2	kɒnsənt'reɪʃnz	n. 集中( concentration的复数形式 ); 专心; 关注; 浓度
 concentrative	10	'kɒnsәntreitiv	a. 集中性的, 使专心的
 concentrator	9	'kɒnsәntreitә	n. 集中者, 浓缩器, 选矿机	[计] 集线器, 集中器
 concentre	10	kɔn'sentә(r)	vt.vi. 集于同一中心, 集中
@@ -11947,7 +11947,7 @@ concept album	3		概念专辑, 主题唱片（有同一主题的流行音乐）
 conceptacle	10	kәn'septәkl	n. 生殖窠
 conception	3	kɒn'sepʃәn	n. 观念, 概念	[医] 妊娠, 受孕; 概念
 conceptional	10	kən'sepʃənl	概念的
-conceptions	10	kən'sepʃnz	n. 思想( conception的复数形式 ); 观念; 构想; 怀孕
+conceptions	3	kən'sepʃnz	n. 思想( conception的复数形式 ); 观念; 构想; 怀孕
 conceptive	10	kәn'septiv	a. 构想的, 有构想的	[医] 能受孕的
 conceptor	10	kən'septər	n. (主意、计划等的)构想者，设想者，设计者
 conceptual	4	kәn'septʃuәl	a. 概念的	[医] 概念的
@@ -11958,9 +11958,9 @@ conceptualism	9	kәn'septʃuәlizm	n. 概念论	[法] 概念论
 conceptualist	9	kәn'septjjәlist	a. 概念论者的, 概念论的	n. 概念论者
 conceptualization	6	kәn,septjjәlai'zeiʃәn; -li'z-	[计] 概念表达
 conceptualize	6	kәn'septjuәlaiz	vt. 使概念化	[计] 概念表达
-conceptualized	9	kənˈseptjuəlaizd	v. 使有概念( conceptualize的过去式和过去分词 )
-conceptualizes	10	kənˈseptjuəlaiziz	n. 使有概念( conceptualize的名词复数 )	v. 使有概念( conceptualize的第三人称单数 )
-conceptualizing	10	kənˈseptjuəlaizɪŋ	v. 使有概念( conceptualize的现在分词 )
+conceptualized	6	kənˈseptjuəlaizd	v. 使有概念( conceptualize的过去式和过去分词 )
+conceptualizes	6	kənˈseptjuəlaiziz	n. 使有概念( conceptualize的名词复数 )	v. 使有概念( conceptualize的第三人称单数 )
+conceptualizing	6	kənˈseptjuəlaizɪŋ	v. 使有概念( conceptualize的现在分词 )
 conceptually	6	kәn'septʃuәli	adv. 概念地
 concern	1	kәn'sә:n	n. 关心, 忧虑	vt. 与...有关, 使担心, 使挂念
 concern about	1	kənˈsə:n əˈbaut	使（自己）关心…
@@ -11969,7 +11969,7 @@ concern over	1		对…的忧虑,担忧
 concern with	1		使关心
 concerned	1	kәn'sә:nd	a. 关心的, 有关的, 参与的, 担心的
 concernedly	10	kәn'sә:nidli	adv. 担着心
-concerning	3	kәn'sә:niŋ	prep. 关于	[法] 关于
+concerning	1	kәn'sә:niŋ	prep. 关于	[法] 关于
 concernment	10	kәn'sә:nmәnt	n. 所关心的事, 重要性, 牵涉, 参与, 挂念
 concert	3	'kɒnsәt	n. 音乐会, 和声, 一致	vt. 协力, 协调	vi. 协力	[计] 美国北卡罗来纳州Internet网
 concert band	3	ˈkɔnsət bænd	管乐团
@@ -11987,9 +11987,9 @@ concertgoer	10	'kɔnsәt,^әjә(r)	n. 常参加音乐会者
 concerti	10	kən'tʃɝti	n. 协奏曲( concerto的名词复数 )
 concertina	8	.kɒnsә'ti:nә	n. 六角形手风琴
 concertinaed	10	,kɒnsə'tiːnə	n. 类似风琴的六角形乐器
-concertinaing	10	,kɒnsə'tiːnə	n. 类似风琴的六角形乐器
-concertinas	10	ˌkɔnsəˈti:nəz	n. 类似风琴的六角形的乐器( concertina的名词复数 )
-concerting	10	'kɒnsət	n. 音乐会；一致；和谐	vt. 使协调；协同安排	vi. 协调；协力	a. 音乐会用的；在音乐会上演出的
+concertinaing	8	,kɒnsə'tiːnə	n. 类似风琴的六角形乐器
+concertinas	8	ˌkɔnsəˈti:nəz	n. 类似风琴的六角形的乐器( concertina的名词复数 )
+concerting	3	'kɒnsət	n. 音乐会；一致；和谐	vt. 使协调；协同安排	vi. 协调；协力	a. 音乐会用的；在音乐会上演出的
 concertinist	10	,kɔnsә'ti:nist	n. 六角形手风琴
 concertino	10	'kɔntʃeә'ti:nәu	n. 大协奏曲中的独奏乐器, 小协奏曲
 concertise	10	'kɔnsətaiz	vi. [主英国英语]＝concertize
@@ -11997,21 +11997,21 @@ concertize	10	'kɔnsәtaiz	vi. 在音乐会上表演独唱/独奏
 concertmaster	9	'kɔnsәt,mɑ:stә(r)	n. (=concertmeister) (交响乐队的)首席小提琴手
 concertmeister	10	kɒnsɜ:t'mɪstə	n. （交响乐队的）首席小提琴手
 concerto	5	kәn'tʃєәtәu	n. 协奏曲
-concerts	10	ˈkɔnsəts	n. 音乐会; 演唱会; （音）协奏曲(concert的复数); 合奏（曲）; 音乐会( concert的复数形式 )
+concerts	3	ˈkɔnsəts	n. 音乐会; 演唱会; （音）协奏曲(concert的复数); 合奏（曲）; 音乐会( concert的复数形式 )
 concession	3	kәn'seʃәn	n. 特许, 让步, 认可	[经] 核准, 许可, 特殊(权)
 concessionaire	8	kәn,seʃә'neә	n. 让受人, 特许权所有人	[经] 让受人, 特许权所有人
-concessionaires	10	kənˌseʃəˈnɛəz	n. 受让人, 特许权获得者( concessionaire的复数形式 )
+concessionaires	8	kənˌseʃəˈnɛəz	n. 受让人, 特许权获得者( concessionaire的复数形式 )
 concessional	9	kәn'seʃәnl	a. 让步的, 容许的	[法] 让步的, 特许的, 优惠的
 concessionary	7	kәn'seʃәnәri	a. 让步的, 特许的	n. 特许权获得者
 concessioner	9	kәn'seʃәnә(r)	n. 让受人, 特许权所有人	[法] 受特许权者, 受让人
-concessions	8	kən'seʃənz	n. （尤指由政府或雇主给予的）特许权( concession的名词复数 ); 承认; 减价; （在某地的）特许经营权
+concessions	3	kən'seʃənz	n. （尤指由政府或雇主给予的）特许权( concession的名词复数 ); 承认; 减价; （在某地的）特许经营权
 concessive	10	kәn'sesiv	a. 让步的, 让与的, 表示让步的
 concessively	10	kən'sesɪvlɪ	adv. 让步地
 concetto	10	kən'setəʊ	n. 矫揉造作的文体
 conch	7	kɒŋk	n. 海螺壳
 concha	9	'kɔŋkә	n. 外耳, 壳, 鼻甲, 甲, 半圆屋顶	[医] 甲; 蛤壳
 conche	10	kɔntʃ	n. 巧克力搅拌揉捏机
-conches	10	kɔŋkiz	n. 贝壳, 海螺壳( conch的复数形式 )
+conches	7	kɔŋkiz	n. 贝壳, 海螺壳( conch的复数形式 )	n. 海螺壳
 conchie	10	'kɔntʃi	n. [宗教]因良心而逃避兵役者
 conchiferous	10	kɒŋ'kifәrәs	a. 有贝壳的, 生贝壳的
 conchite	10	kənt'ʃaɪt	多孔霞石
@@ -12022,14 +12022,14 @@ conchologist	10	kɒŋ'kɒlәdʒist	n. 贝壳学者, 贝类学家
 conchology	10	kɒŋ'kɒlәdʒi	n. 贝壳学, 贝类学
 conchy	10	'kɔntʃi	n. 拒绝服兵役者
 concierge	6	,kɔ:nsi'eәʒ	n. 看门人, 门房
-concierges	10	ˌkɔ:nsiˈɛəʒz	n. 看门人, 门房( concierge的复数形式 )
+concierges	6	ˌkɔ:nsiˈɛəʒz	n. 看门人, 门房( concierge的复数形式 )
 conciliar	10	kәn'siliә	a. 教会会议的
 conciliarism	10	kәn'siliәrizәm	n. 教会会议,至上主义
 conciliarist	10	-rist	n. 教会会议至上主义者
 conciliate	8	kәn'silieit	vt. 安抚, 说服, 博得...的支持, 调和	[法] 调解, 安抚, 抚慰
-conciliated	10	kənˈsɪli:ˌeɪtid	v. 使（某人）息怒或友好, 安抚, 劝慰( conciliate的过去式和过去分词 ); （使）意见一致, 调节
-conciliates	10	kənˈsɪli:ˌeɪts	n. 安抚者, 劝慰者( conciliate的名词复数 )	v. 使（某人）息怒或友好, 安抚, 劝慰( conciliate的第三人称单数 ); （使）意见一致, 调节
-conciliating	10	kənˈsɪli:ˌeɪtɪŋ	v. 使（某人）息怒或友好, 安抚, 劝慰( conciliate的现在分词 ); （使）意见一致, 调节
+conciliated	8	kənˈsɪli:ˌeɪtid	v. 使（某人）息怒或友好, 安抚, 劝慰( conciliate的过去式和过去分词 ); （使）意见一致, 调节
+conciliates	8	kənˈsɪli:ˌeɪts	n. 安抚者, 劝慰者( conciliate的名词复数 )	v. 使（某人）息怒或友好, 安抚, 劝慰( conciliate的第三人称单数 ); （使）意见一致, 调节
+conciliating	8	kənˈsɪli:ˌeɪtɪŋ	v. 使（某人）息怒或友好, 安抚, 劝慰( conciliate的现在分词 ); （使）意见一致, 调节
 conciliation	6	kәn.sili'eiʃәn	n. 说服, 安抚, 抚慰, 调和	[经] 调解
 conciliationism	10	kәn,sili'eiʃәnizәm	n. 调和主义
 conciliationist	10	kәn,sili'eiʃәnist	n. 调和主义者	a. 调和主义的
@@ -12044,36 +12044,36 @@ concisely	7	kən'saɪslɪ	adv. 简明地
 conciseness	9		[计] 简明性, 简洁性	[经] 简洁性
 concision	9	kәn'siʒәn	n. 切断, 简明, 简洁
 conclave	8	'kɒnkleiv	n. 秘密会议, 教皇选举会议, 红衣主教团
-conclaves	10	ˈkɔnkleivz	n. 秘密会议, 教皇选举会议, 红衣主教团( conclave的复数形式 )
+conclaves	8	ˈkɔnkleivz	n. 秘密会议, 教皇选举会议, 红衣主教团( conclave的复数形式 )
 conclavist	10	kɒnk'leɪvɪst	n. 红衣主教, 教皇所带的侍从
 conclude	2	kәn'klu:d	vt. 结束, 作结论, 推断	vi. 结束, 推断
 conclude to	2		决定…
-concluded	10	kənˈklu:did	v. 结束( conclude的过去式和过去分词 ); 得出结论; 断定; 推断出
-concludes	10	kənˈklu:dz	v. 结束( conclude的第三人称单数 ); 得出结论; 断定; 推断出
-concluding	6	kәn'klu:diŋ	a. 结束的, 最后的
+concluded	2	kənˈklu:did	v. 结束( conclude的过去式和过去分词 ); 得出结论; 断定; 推断出
+concludes	2	kənˈklu:dz	v. 结束( conclude的第三人称单数 ); 得出结论; 断定; 推断出
+concluding	2	kәn'klu:diŋ	a. 结束的, 最后的
 conclusion	2	kәn'klu:ʒәn	n. 结论, 结尾, 推论	[法] 缔结, 结论, 推论
-conclusions	10	kənk'lu:ʒnz	n. 结束( conclusion的复数形式 ); 结论; 推论; 签订
+conclusions	2	kənk'lu:ʒnz	n. 结束( conclusion的复数形式 ); 结论; 推论; 签订
 conclusive	5	kәn'klu:siv	a. 决定性的, 确定性的, 最后的	[法] 决定性的, 不容置疑的, 确实的
 conclusively	6		adv. 最后, 释疑, 确定性, 结论性
 conclusory	9		推断性的	没有证据的
 concn	10	'kɒnkn	abbr. concentration 集中; 集合; 专心; 浓缩
 concoct	6	kәn'kɒkt	vt. 调合, 捏造, 编造	[建] 调制, 混合
-concocted	9	kənˈkɔktid	v. 将（尤指通常不相配合的）成分混合成某物( concoct的过去式和过去分词 ); 调制; 编造; 捏造
-concocting	10	kənˈkɔktɪŋ	v. 将（尤指通常不相配合的）成分混合成某物( concoct的现在分词 ); 调制; 编造; 捏造
+concocted	6	kənˈkɔktid	v. 将（尤指通常不相配合的）成分混合成某物( concoct的过去式和过去分词 ); 调制; 编造; 捏造
+concocting	6	kənˈkɔktɪŋ	v. 将（尤指通常不相配合的）成分混合成某物( concoct的现在分词 ); 调制; 编造; 捏造
 concoction	6	kәn'kɒkʃәn	n. 调制, 调合, 调合物	[医] 加热合剂(药物); 消化
-concoctions	10	kənˈkɒkʃ(ə)nz	n. 编造, 捏造, 混合物( concoction的复数形式 )
+concoctions	6	kənˈkɒkʃ(ə)nz	n. 编造, 捏造, 混合物( concoction的复数形式 )
 concoctive	10	kәn'kɒktiv	a. 调合的, 捏造的, 策划的
-concocts	10	kənˈkɔkts	v. 将（尤指通常不相配合的）成分混合成某物( concoct的第三人称单数 ); 调制; 编造; 捏造
+concocts	6	kənˈkɔkts	v. 将（尤指通常不相配合的）成分混合成某物( concoct的第三人称单数 ); 调制; 编造; 捏造
 concolorous	10	kɒn'kʌlәrәs	a. 单色的, 同色的
 concomitance	10	kәn'kɒmitәns	n. 相伴, 伴随, 共存
 concomitancy	10	kən'kɒmɪtənsɪ	n. 伴随, 共存
 concomitant	6	kәn'kɒmitәnt	a. 相伴的, 伴随的, 共存的	n. 伴随物
 concomitantly	8	kən'kɒmɪtəntlɪ	[医]伴随地, 并发地
-concomitants	10	kən'kɒmɪtənts	n. 伴随发生的事( concomitant的复数形式 ); 伴随物; 共存
+concomitants	6	kən'kɒmɪtənts	n. 伴随发生的事( concomitant的复数形式 ); 伴随物; 共存
 concord	8	'kɒŋkɒ:d	n. 一致, 和睦, 协定
 concordance	7	kәn'kɒ:dәns	n. 调和, 一致, 用语索引	[计] 重要语汇索引
 concordancer	10	kən'kɔ:dənsər	n. 语词检索; 关键词排序的程式
-concordances	10	kən'kɔ:dənsɪz	n. 和谐, 一致性( concordance的复数形式 )
+concordances	7	kən'kɔ:dənsɪz	n. 和谐, 一致性( concordance的复数形式 )
 concordancy	10	kən'kɔ:dənsɪ	n. 和谐, 一致; 整合
 concordant	8	kәn'kɒ:dәnt	a. 和谐的, 相调和的, 一致的
 concordat	9	kɔn'kɔ:dæt	n. 契约, 协定	[法] 合同, 教廷条约, 协定
@@ -12082,7 +12082,7 @@ concordia	10	'kɔŋkɔ:diә	n. 肯考迪娅（女子名）
 concords	10	ˈkɔnˌkɔ:dz	n. 和谐，一致，和睦( concord的名词复数 )
 concours	9	kjŋ'ku:әr	[单复同] <法> n.比赛,竞赛
 concourse	7	'kɒŋkɒ:s	n. 集合, 总汇, 群集
-concourses	10	ˈkɔnˌkɔ:siz	n. 宽敞的大厅( concourse的复数形式 ); 广场; 聚集; 群众
+concourses	7	ˈkɔnˌkɔ:siz	n. 宽敞的大厅( concourse的复数形式 ); 广场; 聚集; 群众
 concrescence	10	kɒn'kresns	n. 愈合, 合生	[医] 结合; 结合牙
 concrete	3	'kɒnkri:t	n. 凝结物, 混凝土	a. 具体的, 实在的, 混凝土的	v. (使)凝结, 用混凝土浇筑
 concrete jungle	4	ˈkɔnkri:t ˈdʒʌŋɡl	n. “混凝土建成的野兽世界”（指资本主义国家弱肉强食的大城市）
@@ -12090,12 +12090,12 @@ concrete music	3		＝musique concrète
 concrete poetry	3	ˈkɔnkri:t ˈpəuitri	有形诗
 concrete representation	3		具体表示法
 concrete-lined	10	'kɒnkri:tl'aɪnd	混凝土衬砌的
-concreted	10	'kɒŋkriːt	a. 混凝土的；实在的, 具体的；有形的	vi. 凝结	vt. 使凝固；用混凝土修筑	n. 具体物；凝结物
+concreted	3	'kɒŋkriːt	a. 混凝土的；实在的, 具体的；有形的	vi. 凝结	vt. 使凝固；用混凝土修筑	n. 具体物；凝结物
 concretely	7		adv. 具体地
 concreteness	8	'kɒnkri:tnɪs	具体性
 concreter	10	'kɔnkri:tә	混凝土工
-concretes	10	ˈkɔnkri:ts	n. 混凝土( concrete的名词复数 ); 具体物; （图案式）有形诗; 图案诗体
-concreting	10	'kɒŋkri:tɪŋ	n. 凝固, 凝结
+concretes	3	ˈkɔnkri:ts	n. 混凝土( concrete的名词复数 ); 具体物; （图案式）有形诗; 图案诗体
+concreting	3	'kɒŋkri:tɪŋ	n. 凝固, 凝结
 concretion	8	kәn'kri:ʃәn	n. 凝固, 凝固物, 结石	[医] 凝结物, 结石; 粘连; 凝结(作用)
 concretional	10	kən'kriːʃənəl	a. ＝concretionary
 concretionary	10	kәn'kri:ʃәnәri	a. 凝固的, 凝固而成的, 含凝块的
@@ -12106,15 +12106,15 @@ concretive	10	kәn'kri:tiv	a. 凝结性的, 有凝固力的
 concretively	10	kɒŋk'ri:tɪvlɪ	adv. 有凝结力地, 凝结性地
 concretization	9	kɔn,kri:tai'zeiʃәn; -ti'z-	n. 具体化
 concretize	8	'kɒnkri:taiz	vt. 使具体化
-concretized	10	kɔnˈkri(:)taizd	v. 使具体化, 使有形化( concretize的过去式和过去分词 )
-concretizes	10	kɔnˈkri(:)taiziz	v. 使具体化, 使有形化( concretize的第三人称单数 )
-concretizing	10	'kɒnkri:taɪzɪŋ	v. 使具体化, 使有形化( concretize的现在分词 )
+concretized	8	kɔnˈkri(:)taizd	v. 使具体化, 使有形化( concretize的过去式和过去分词 )
+concretizes	8	kɔnˈkri(:)taiziz	v. 使具体化, 使有形化( concretize的第三人称单数 )
+concretizing	8	'kɒnkri:taɪzɪŋ	v. 使具体化, 使有形化( concretize的现在分词 )
 concubinage	9	kɒn'kju:binidʒ	n. 非法同居, 纳妾	[法] 纳妾, 妾制, 为妾
 concubinal	10	kɔn'kju:binәl	n. 同居者, 妾	a. 姘妇的
 concubinaries	10	kɔn'kju:binəri	n. 妾；同居者	a. 姘妇的
 concubinary	10	kɔn'kju:bi,nәri	n. 同居者, 妾	a. 姘妇的
 concubine	7	'kɒŋkjubain	n. 妾, 姘妇	[法] 妾, 姘妇, 情妇
-concubines	10	ˈkɔŋkjəˌbaɪnz	n. 妾, 妃子( concubine的复数形式 )
+concubines	7	ˈkɔŋkjəˌbaɪnz	n. 妾, 妃子( concubine的复数形式 )
 concupiscence	9	kәn'kju:pisәns	n. 色欲	[医] 色欲
 concupiscent	10	kәn'kju:pisәnt	a. 沉迷色欲的, 好色的, 贪欲的	[法] 食欲的, 色欲强的, 好色的
 concur	5	kәn'kә:	vi. 同意, 一致, 同时发生	[法] 同时发生, 并发, 同意
@@ -12122,11 +12122,11 @@ concurrence	7	kәn'kʌrәns	n. 赞同, 意见一致, 协力	[法] 协力, 同时
 concurrences	10	kənˈkɜ:rənsiz	n. 同意, 一致( concurrence的复数形式 ); 同时发生或出现
 concurrent	5	kәn'kʌrәnt	n. 同时发生的事件	a. 同时发生的, 一致的	[计] 并行的; 并发的; 同时发生的; 共行的
 concurrently	6		[计] 并行地
-concurring	8		[法] 赞同的, 赞成的, 并发的
+concurring	5		[法] 赞同的, 赞成的, 并发的
 concuss	9	kәn'kʌs	vt. 震动, 恐吓
-concussed	10	kənˈkʌst	v. 使震荡( concuss的过去式和过去分词 )
-concusses	10	kənˈkʌsiz	v. 使震荡( concuss的第三人称单数 )
-concussing	10	kənˈkʌsɪŋ	v. 使震荡( concuss的现在分词 )
+concussed	9	kənˈkʌst	v. 使震荡( concuss的过去式和过去分词 )
+concusses	9	kənˈkʌsiz	v. 使震荡( concuss的第三人称单数 )	vt. 震动, 恐吓
+concussing	9	kənˈkʌsɪŋ	v. 使震荡( concuss的现在分词 )	vt. 震动, 恐吓
 concussion	6	kәn'kʌʃәn	n. 剧烈摇动, 震荡	[医] 震荡
 concussive	9	kәn'kʌsiv	a. 有冲击力的, 震荡性的
 concutient	10	kәn'kju: ʃәnt	a. 受到震荡性撞击的, 受到震荡的
@@ -12135,10 +12135,10 @@ conde	9		n. 康德（西班牙葡萄牙地区贵族）
 condemn	3	kәn'dem	vt. 判刑, 责备, 谴责	[法] 定罪, 判刑, 宣告有罪
 condemnable	9	kәm'demnәbl	a. 该受责备的, 可非难的, 该罚的	[法] 可非难的, 该受责备的
 condemnation	5	kɒndem'neiʃәn	n. 非难, 宣告有罪, 非难的理由
-condemnations	10	ˌkɔndemˈneɪʃənz	n. 谴责( condemnation的复数形式 ); 定罪; 谴责（或定罪）的理由; 征用
+condemnations	5	ˌkɔndemˈneɪʃənz	n. 谴责( condemnation的复数形式 ); 定罪; 谴责（或定罪）的理由; 征用
 condemnatory	9	kәn'demnәtәri	a. 非难的, 处罚的	[法] 定罪的, 判罪的
-condemned	6	kәn'demd	a. 已被定罪的, 定了罪的人用的
-condemns	10	kənˈdemz	v. （通常因道义上的原因而）谴责( condemn的第三人称单数 ); 宣判; 宣布…不能使用; 迫使…陷于不幸的境地
+condemned	3	kәn'demd	a. 已被定罪的, 定了罪的人用的
+condemns	3	kənˈdemz	v. （通常因道义上的原因而）谴责( condemn的第三人称单数 ); 宣判; 宣布…不能使用; 迫使…陷于不幸的境地
 condensability	10	kәn.densә'biliti	n. 可压缩性, 可简约性	[医] 凝缩性
 condensable	10	kәn'densәbl	a. 可凝结的, 可压缩的	[建] 可以冷凝的
 condensance	10	kәn'densәns	容抗, 电容阻抗； (电)容量
@@ -12151,18 +12151,18 @@ condensator	10	kәn'denseitә	n. 聚光器, 凝结器	[化] 冷凝器
 condense	6	kәn'dens	vt. 使浓缩, 使压缩, 缩短	vi. 浓缩, 凝结
 condensed	6	kәn'denst	a. 浓缩的；扼要的
 condenser	8	kәn'densә	n. 凝结器, 冷凝器, 缩写者	[化] 聚光器; 电容器; 冷凝器; 冷凝塔
-condensers	10	kənˈdensəz	n. 冷凝器( condenser的复数形式 ); （尤指汽车发动机内的）电容器
+condensers	8	kənˈdensəz	n. 冷凝器( condenser的复数形式 ); （尤指汽车发动机内的）电容器
 condensery	10	kәn'densәri	n. 炼乳工厂
-condenses	10	kən'densɪz	v. 浓缩; （使）变稠或变浓, 浓缩( condense的第三人称单数 ); （使）凝结; 简说, 摘要, 简述
+condenses	6	kən'densɪz	v. 浓缩; （使）变稠或变浓, 浓缩( condense的第三人称单数 ); （使）凝结; 简说, 摘要, 简述
 condensibility	10	kәn.densә'biliti	n. 可压缩性, 可简约性
-condensing	9	kәn'densiŋ	[计] 聚光的
+condensing	6	kәn'densiŋ	[计] 聚光的
 conder	9		康德
 condescend	8	.kɒndi'send	vi. 谦逊, 屈就, 堕落
-condescended	10	ˌkɔndɪˈsendid	v. 屈尊, 俯就( condescend的过去式和过去分词 ); 故意表示和蔼可亲
+condescended	8	ˌkɔndɪˈsendid	v. 屈尊, 俯就( condescend的过去式和过去分词 ); 故意表示和蔼可亲
 condescendence	10	,kɔndi'sendәns	n. [律]原告陈述详情的起诉书
 condescending	6	.kɒndi'sendiŋ	a. 谦逊的, 故意屈尊的, 有优越感的
 condescendingly	8	,kɔndi'sendiŋli	adv. 谦逊地；俯就地；屈尊地
-condescends	10	ˌkɔndɪˈsendz	v. 屈尊, 俯就( condescend的第三人称单数 ); 故意表示和蔼可亲
+condescends	8	ˌkɔndɪˈsendz	v. 屈尊, 俯就( condescend的第三人称单数 ); 故意表示和蔼可亲
 condescension	7	.kɒndi'senʃәn	n. 屈尊, 傲慢态度
 condign	8	kәn'dain	a. (尤指惩罚)应得的, 适宜的
 condignly	10	kən'daɪnlɪ	adv. 应当地, 应受地
@@ -12173,43 +12173,43 @@ condition	1	kәn'diʃәn	n. 情况, 条件	vt. 使健康, 以...为条件, 决�
 conditional	5	kәn'diʃәnl	a. 有条件的, 有前提的	[电] 有条件的
 conditionality	8	kәn.diʃә'næliti	n. 受限制性, 制约性
 conditionally	8	kәn'diʃәnәli	adv. 有条件地
-conditioned	6	kәn'diʃәnd	a. 有条件的, 习惯于...的
+conditioned	1	kәn'diʃәnd	a. 有条件的, 习惯于...的
 conditioner	5	kәn'diʃәnә	n. 调节器, 土壤团粒结构促进剂	[计] 调节器, 整形器
-conditioners	10	kənˈdiʃənəz	n. 调理的物品或物质, 护发素( conditioner的复数形式 )
+conditioners	5	kənˈdiʃənəz	n. 调理的物品或物质, 护发素( conditioner的复数形式 )
 conditioning	4	kәn'diʃәniŋ	n. 调节, 条件作用, 整修	[计] 调节; 调整
-conditions	8		n. 形势, 情况, 环境
+conditions	1		n. 形势, 情况, 环境
 condo	5	kәn'dәu	n. 共同统治, 共管下的政府, 共管, 多层公寓大楼, 由个人占用的一套公寓房间
 condolatory	10	kәn'dәulәtәri	a. 吊唁的, 慰问的
 condole	8	kәn'dәul	vi. 哀悼, 慰问, 吊唁
-condoled	10	kənˈdəʊld	v. 表示同情, 吊唁( condole的过去式和过去分词 )
+condoled	8	kənˈdəʊld	v. 表示同情, 吊唁( condole的过去式和过去分词 )
 condolement	10	kәnˊdoulmәnt	n. 吊唁;吊慰;慰问
 condolence	6	kәn'dәulәns	n. 哀悼, 吊唁
-condolences	10	kənˈdəʊlənsiz	n. 同情, 吊唁( condolence的复数形式 )
+condolences	6	kənˈdəʊlənsiz	n. 同情, 吊唁( condolence的复数形式 )
 condolent	10	kən'dəʊlənt	a. 慰问的, 哀悼的
-condoles	10	kənˈdəʊlz	v. 表示同情, 吊唁( condole的第三人称单数 )
-condoling	10	kənˈdəʊlɪŋ	v. 表示同情, 吊唁( condole的现在分词 )
+condoles	8	kənˈdəʊlz	v. 表示同情, 吊唁( condole的第三人称单数 )
+condoling	8	kənˈdəʊlɪŋ	v. 表示同情, 吊唁( condole的现在分词 )
 condolore	10	kɔ:n dɔ:'lɔ:re	[意][音]悲哀地
 condom	4	'kɒndәm	n. 避孕套	[医] 阴茎套
 condominium	5	.kɒndә'miniәm	n. 共同统治	[经] 财产共有权
-condominiums	10	ˌkɒndə'mɪnɪəmz	n. （由另两国或多国）共管的国家( condominium的复数形式 ); （产权为居住者自有的）公寓（的单元）
-condoms	10	'kɒndɒmz	n. （男用）避孕套, 保险套( condom的复数形式 ); （女用）避孕套
+condominiums	5	ˌkɒndə'mɪnɪəmz	n. （由另两国或多国）共管的国家( condominium的复数形式 ); （产权为居住者自有的）公寓（的单元）
+condoms	4	'kɒndɒmz	n. （男用）避孕套, 保险套( condom的复数形式 ); （女用）避孕套
 condon	7	'kɔ ndәn	n. 康登（姓氏）
 condonable	10	kәn'dәunәbl	a. 宽恕的, 宽容的	[法] 可宽恕的, 可赦免的
 condonation	10	kɔndәu'neiʃәn	n. 宽恕, 赎罪
 condone	6	kәn'dәun	vt. 赦, 宽恕	[法] 宽恕, 不咎, 抵销
-condoned	10	kənˈdəʊnd	v. 容忍, 宽恕, 原谅( condone的过去式和过去分词 )
+condoned	6	kənˈdəʊnd	v. 容忍, 宽恕, 原谅( condone的过去式和过去分词 )
 condonement	10	kən'dəʊnmənt	n. 不咎，默许
-condones	10	kənˈdəʊnz	v. 容忍, 宽恕, 原谅( condone的第三人称单数 )
-condoning	10	kənˈdəʊnɪŋ	v. 容忍, 宽恕, 原谅( condone的现在分词 )
+condones	6	kənˈdəʊnz	v. 容忍, 宽恕, 原谅( condone的第三人称单数 )
+condoning	7	kənˈdəʊnɪŋ	v. 容忍, 宽恕, 原谅( condone的现在分词 )
 condor	7	'kɒndɒ:	n. 神鹰	[电] 一种等幅航行系统
-condors	10	ˈkɔnˌdɔ:z	n. <动>神鹰( condor的复数形式 )
+condors	7	ˈkɔnˌdɔ:z	n. <动>神鹰( condor的复数形式 )	n. 神鹰	[电] 一种等幅航行系统
 condottiere	10	,kondo'tje:rә	n. 雇佣兵队长, 雇佣兵
 condottieri	10	,kɔndɔ'tjεəri:	n. 驱逐领舰；雇佣军（condottiere的复数）
 conduce	9	kәn'dju:s	vi. 有助于, 有益于, 有贡献于, 导致
-conduced	10	kənˈdu:st	v. 有益, 有贡献于, 导致( conduce的过去式和过去分词 )
-conduces	10	kənˈdu:siz	v. 有益, 有贡献于, 导致( conduce的第三人称单数 )
+conduced	9	kənˈdu:st	v. 有益, 有贡献于, 导致( conduce的过去式和过去分词 )
+conduces	9	kənˈdu:siz	v. 有益, 有贡献于, 导致( conduce的第三人称单数 )
 conducible	10	kən'duːsɪbl	a. 有助于…的
-conducing	10	kənˈdu:sɪŋ	v. 有益, 有贡献于, 导致( conduce的现在分词 )
+conducing	9	kənˈdu:sɪŋ	v. 有益, 有贡献于, 导致( conduce的现在分词 )
 conducive	6	kәn'dju:siv	a. 有益于...的, 有助于...的, 助长的
 conducively	10	kәnˊdjuːsivli	adv. 有益地;有助地
 conduct	2	'kɔndʌkt, -dәkt	n. 行为, 举动, 指导	vt. 为人, 指挥, 管理, 实施	vi. 领导, 传导, 指挥
@@ -12222,24 +12222,24 @@ conduct an experiment	2		进行实验,做实验
 conduct electricity	3		导电
 conduct oneself	5		行动,表现
 conductance	8	kәn'dʌktәns	n. 电导, 电导率, 传导力	[化] 电导
-conducted	10	kənˈdʌktɪd	vt. 实施; 为人; 指挥（军队, 乐队等）; [物]传导（热, 电等）	vt.& vi. 引导, 带领	vi. 指挥乐队	v. 引导（ conduct的过去式和过去分词 ）; 带领; 控制; 传导
+conducted	2	kənˈdʌktɪd	vt. 实施; 为人; 指挥（军队, 乐队等）; [物]传导（热, 电等）	vt.& vi. 引导, 带领	vi. 指挥乐队	v. 引导（ conduct的过去式和过去分词 ）; 带领; 控制; 传导
 conductibility	10	kәndʌktә'biliti	n. 传导性	[医] 传导性
 conductible	10	kәn'dʌktәbl	a. 可传导的
 conductimetric	10	kən'dʌktɪmetrɪk	abbr. conductance+metric 电导的
-conducting	7	kənˈdʌktɪŋ	v. 引导( conduct的现在分词 ); 带领; 控制; 传导
+conducting	2	kənˈdʌktɪŋ	v. 引导( conduct的现在分词 ); 带领; 控制; 传导
 conduction	7	kәn'dʌkʃәn	n. 传导	[化] 传导
 conductive	7	kәn'dʌktiv	a. 传导性的, 有传导力的, 传导的	[机] 传导性的
 conductivity	7	.kɒndʌk'tiviti	n. 导电率, 传导率, 传导性	[化] 电导率
 conductometer	10	,kәndʌk'tɔmitә	n. 热导计, 电导计	[电] 电导计, 热导计
 conductometric	10	kən'dʌktɒmetrɪk	a. 热导计的, 电导计的, 电调测定的； 电导滴定（法）的
 conductor	4	kәn'dʌktә	n. 领导者, 指挥者, 售票员, 向导	[化] 导体
-conductors	10	kən'dʌktəz	n. <电>导体( conductor的复数形式 ); 售票员; （乐队）指挥; 导管（套管的一种）
+conductors	4	kən'dʌktəz	n. <电>导体( conductor的复数形式 ); 售票员; （乐队）指挥; 导管（套管的一种）
 conductress	10	kәn'dʌktris	n. 女向导, 女指挥, 女车长
 conductresses	10	kən'dʌktris	n. 女向导；女车长；女指挥；女售票员
 conductron	10	kәn'dʌktrɔn	光电导摄象管, 导象管
-conducts	10	kənˈdʌkts	n. 举止( conduct的名词复数 ); 行为; 管理（方式）; 实施（方式）	v. 引导( conduct的第三人称单数 ); 带领; 控制; 传导
+conducts	2	kənˈdʌkts	n. 举止( conduct的名词复数 ); 行为; 管理（方式）; 实施（方式）	v. 引导( conduct的第三人称单数 ); 带领; 控制; 传导
 conduit	6	'kɒndit	n. 导管, 水管, 沟渠	[电] 导管
-conduits	10	ˈkɔndits	n. <电>管道( conduit的复数形式 ); 中转人; 中转机构; 中转国
+conduits	6	ˈkɔndits	n. <电>管道( conduit的复数形式 ); 中转人; 中转机构; 中转国
 conduplicate	10	kɒn'dju:plikit	a. 对折的, 折合状的	[医] 折合状的, 纵迭的
 condurrite	10	'kɔndә,rait	砷铜矿
 condyle	9	'kɒndil	n. 骨节	[医] 髁
@@ -12249,17 +12249,17 @@ cone	4	kәun	n. 圆锥体, 球果	vt. 使成锥形
 cone cell	4	kəun sel	视锥细胞，圆锥细胞
 cone clutch	4	kəun klʌtʃ	锥式离合器，锥形离合器
 cone friction clutch	5	kəun ˈfrikʃən klʌtʃ	锥形摩擦离合器
-coned	10	kəʊnd	被探照灯光来照中的
+coned	4	kəʊnd	被探照灯光来照中的
 coneflower	8	'kәunflauә	n. 金光菊属植物, 金光菊
 conelike	10	'kəʊn,laɪk	a. 圆锥形的；球果似的
 conelrad	10	'kɔnәlræd	n. 电磁波辐射控制
 conenose	10	'kәunnәuz	n. 吸血猎蝽
-cones	10	kәunz	n. 锥形体；视锥细胞（cone的复数）
+cones	4	kәunz	n. 锥形体；视锥细胞（cone的复数）	n. 圆锥体, 球果	vt. 使成锥形
 coney	8	'kәuni	n. 兔毛皮；兔子
 confab	9	'kɔnfæb	n. confabulation 会议	v. 会谈
-confabbed	10	ˈkɔnfæbd	v. 会谈( confab的过去式和过去分词 )
-confabbing	10	ˈkɔnfæbɪŋ	v. 会谈( confab的现在分词 )
-confabs	10	ˈkɔnfæbz	v. 会谈( confab的第三人称单数 )
+confabbed	9	ˈkɔnfæbd	v. 会谈( confab的过去式和过去分词 )	n. confabulation 会议	v. 会谈
+confabbing	9	ˈkɔnfæbɪŋ	v. 会谈( confab的现在分词 )	n. confabulation 会议	v. 会谈
+confabs	9	ˈkɔnfæbz	v. 会谈( confab的第三人称单数 )	n. confabulation 会议	v. 会谈
 confabulate	10	kәn'fæbjuleit	vi. 交谈, 闲谈, 谈话
 confabulated	10	kən'fæbjʊleɪt	vi. 交谈, 闲谈；虚构
 confabulates	10	kənˈfæbjuleits	v. 交谈( confabulate的第三人称单数 )
@@ -12274,25 +12274,25 @@ confecting	10	kən'fekt	vt. 混合；调制	n. 糖果；西点
 confection	7	kәn'fekʃәn	n. 糖果, 蜜饯	[医] 糖膏(剂)
 confectionary	9	kәn'fekʃәnәri	a. 糖果的, 糖果业的, 糖果商的, 蜜饯的	n. 糖果店, 糖果, 蜜饯
 confectioner	7	kәn'fekʃәnә	n. 糖果制造人, 甜食商	[建] 糖果制造工, 糖果店
-confectioners	10	kənˈfekʃənəz	n. 糖果制造人, 糖果店( confectioner的复数形式 )
+confectioners	7	kənˈfekʃənəz	n. 糖果制造人, 糖果店( confectioner的复数形式 )
 confectionery	7	kәn'fekʃәnәri	n. 甜食, 糕饼制造业, 糖果店	[建] 糖食店
-confections	10	kənˈfekʃənz	n. 甜食, 糕点( confection的复数形式 )
+confections	7	kənˈfekʃənz	n. 甜食, 糕点( confection的复数形式 )
 confects	10	kən'fekt	vt. 混合；调制	n. 糖果；西点
 confederacies	10	kənˈfedərəsi:z	n. （尤指国家之间的）联盟, 同盟( confederacy的名词复数 )
 confederacy	8	kәn'fedәrәsi	n. 联盟, 邦联	[法] 共谋, 违法的结社, 联盟
 confederal	9	kәn'fedәrәl	a. 同盟的,联盟的,邦联的, 结成同盟( 或邦联) 的
 confederate	7	kәn'fedәrit	n. 同盟者, 同盟国	a. 同盟的, 联合的	v. (使)联盟, (使)联合
-confederated	9		v. 联合, 结盟（confederate的过去式与过去分词形式）
+confederated	7		v. 联合, 结盟（confederate的过去式与过去分词形式）
 confederater	10	kən'fed(ə)rət	n. 同盟者, 同盟国, 盟邦, 盟友；同谋者, 同党, 共犯, 帮凶, 党羽	a. 同盟的, 联盟的；联合的；密谋的；共谋的；[C-](美国南北战争时)南部邦联的	vt.,vi. (使)结成同盟, (使)结成联盟；(使)联合；(使)共谋；(使)结成帮派, (使)结党
-confederates	10	kənˈfedərəts	n. 同伙, 合谋者, 同党( confederate的名词复数 )
+confederates	7	kənˈfedərəts	n. 同伙, 合谋者, 同党( confederate的名词复数 )
 confederation	5	kәn.fedә'reiʃәn	n. 同盟, 联盟, 组织联盟
-confederations	10	kənˌfedəˈreɪʃənz	n. 结盟( confederation的复数形式 ); 同盟, 联邦
+confederations	5	kənˌfedəˈreɪʃənz	n. 结盟( confederation的复数形式 ); 同盟, 联邦
 confederative	10	kәn'fedәrәtiv	a. 同盟的, 联合的, 联邦的
 confer	4	kәn'fә:	vt. 授予, 带来	vi. 协商
 confer on	4		授予,赋予;商讨,商议,讨论
 confer with	4	kənˈfə: wið	和…商谈
 conferee	8	.kɒnfә'ri:	n. 参加会议者
-conferees	10	kɒnfə'riː	n. 参加会议者
+conferees	8	kɒnfə'riː	n. 参加会议者
 conference	1	'kɒnfәrәns	n. 会议	[经] 会议, 讨论会, 协商会
 conference center	1		会议中心
 conference room	1	ˈkɔnfərəns ru:m	会议室
@@ -12302,47 +12302,47 @@ conferer	10	kən'fɜː	vt. (称号、学位等的)授予, 赐予, 颁给：	vi. 
 conferment	10	kәn'fә:mәnt	n. 给予, 授予	[法] 授与, 颁给, 商量
 conferrable	10	kәn'fә:rәbl	a. 能授与的
 conferral	9	kәn'f\\\\:rәl	n. (称号、学位、权力等的)授予,赐给
-conferred	10	kənˈfə:d	v. <拉>商谈, 商议( confer的过去式和过去分词 ); 授予, 赋予
+conferred	4	kənˈfə:d	v. <拉>商谈, 商议( confer的过去式和过去分词 ); 授予, 赋予
 conferree	10	,kɔnfә'ri:	n. 参加会议者,被授予荣誉(或学位,称号)的人
 conferrence	10	kәn'f\\\\:rәns	n. (称号、学位、权力等的)授予,赐给
 conferrer	10	kәn'f\\\\:rә(r)	n. 授与人
-conferring	10	kənˈfə:ɪŋ	v. <拉>商谈, 商议( confer的现在分词 ); 授予, 赋予
-confers	10	kənˈfə:z	v. <拉>商谈, 商议( confer的第三人称单数 ); 授予, 赋予
+conferring	4	kənˈfə:ɪŋ	v. <拉>商谈, 商议( confer的现在分词 ); 授予, 赋予
+confers	4	kənˈfə:z	v. <拉>商谈, 商议( confer的第三人称单数 ); 授予, 赋予
 confervae	10	kən'fə:vi:	n. conferva的变形
 confess	3	kәn'fes	v. 承认, 坦白, 忏悔, 供认
 confessant	10	kәn'fesәnt	n. 忏悔者, 供认者
-confessed	7	kәn'fest	a. 公开的, 有定论的, 明白的, 众所周知的, 已认罪的, 自认的, 自称的	[法] 坦白的, 认罪的, 自己承认的
+confessed	3	kәn'fest	a. 公开的, 有定论的, 明白的, 众所周知的, 已认罪的, 自认的, 自称的	[法] 坦白的, 认罪的, 自己承认的
 confessedly	10	kәn'fesidli	adv. 明白地, 众所公认地
-confesses	10	kənˈfesiz	v. 承认( confess的第三人称单数 ); 聆听（某人的）忏悔（或告罪、告解）; （尤指罗马天主教会）忏悔; 悔过
-confessing	10	kənˈfesɪŋ	v. 承认( confess的现在分词 ); 聆听（某人的）忏悔（或告罪、告解）; （尤指罗马天主教会）忏悔; 悔过
+confesses	3	kənˈfesiz	v. 承认( confess的第三人称单数 ); 聆听（某人的）忏悔（或告罪、告解）; （尤指罗马天主教会）忏悔; 悔过
+confessing	3	kənˈfesɪŋ	v. 承认( confess的现在分词 ); 聆听（某人的）忏悔（或告罪、告解）; （尤指罗马天主教会）忏悔; 悔过
 confession	4	kәn'feʃәn	n. 承认, 坦白, 招供	[法] 自白, 招供, 自认有罪
 confessional	6	kәn'feʃәnl	a. 自白的, 忏悔的	n. 告解室
 confessionalism	10	kən'feʃənl,izəm	n. 坚持信仰声明的提倡
 confessionalist	10	kən'feʃənlist	n. 忏悔者, 自白者, 坦白者
-confessionals	10	kənˈfeʃənəlz	n. （教堂内的）告解室( confessional的复数形式 )
+confessionals	6	kənˈfeʃənəlz	n. （教堂内的）告解室( confessional的复数形式 )
 confessionary	10	kәn'feʃәnәri	n. 告解所, 忏悔室	a. 告罪的
-confessions	10	kən'feʃnz	n. 承认( confession的复数形式 ); 自首; 声明; （向神父的）忏悔
+confessions	4	kən'feʃnz	n. 承认( confession的复数形式 ); 自首; 声明; （向神父的）忏悔
 confessor	7	kәn'fesә(r)	n. 供认者, 忏悔者, 忏悔神父, 在遭迫害时声明坚守信仰的教徒
-confessors	10	kənˈfesəz	n. 自白者, 为信教而被迫害的教徒( confessor的复数形式 )
+confessors	7	kənˈfesəz	n. 自白者, 为信教而被迫害的教徒( confessor的复数形式 )
 confetti	7	kәn'feti	n. 糖果, 五彩纸屑
 confidant	6	.kɒnfi'dænt	n. 心腹朋友, 知己
 confidante	7	.kɒnfi'dænt	n. 知己的女友
-confidantes	10	ˌkɔnfiˈdænts	n. 知己的女友( confidante的复数形式 )
-confidants	10	'kɒnfɪdænts	n. 心腹朋友, 知己( confidant的复数形式 )
+confidantes	7	ˌkɔnfiˈdænts	n. 知己的女友( confidante的复数形式 )
+confidants	6	'kɒnfɪdænts	n. 心腹朋友, 知己( confidant的复数形式 )
 confide	5	kәn'faid	vt. 吐露, 委托	vi. 信赖
 confide in	5		信任
-confided	10	kənˈfaidid	v. 吐露（秘密, 心事等）( confide的过去式和过去分词 ); （向某人）吐露（隐私、秘密等）
+confided	5	kənˈfaidid	v. 吐露（秘密, 心事等）( confide的过去式和过去分词 ); （向某人）吐露（隐私、秘密等）
 confidence	2	'kɒnfidәns	n. 信心	[电] 可靠
 confidence man	2	ˈkɔnfidəns mæn	n. 骗子，诈欺者
 confidence trick	3	ˈkɔnfidəns trik	n. 骗局, 欺诈
-confidences	10	ˈkɔnfidənsiz	n. 信心( confidence的复数形式 ); 信任; 把握; 知心话
+confidences	2	ˈkɔnfidənsiz	n. 信心( confidence的复数形式 ); 信任; 把握; 知心话
 confident	3	'kɒnfidәnt	a. 有信心的, 有把握的
 confidential	4	.kɒnfi'denʃәl	a. 机密的, 获他人信赖的, 易于信任他人的	[经] 秘密件
 confidentiality	5		[计] 机密性	[经] 保密
 confidentially	7		adv. 秘密地；作为心腹话地
 confidently	5		adv. 自信地；安心地
-confides	10	kənˈfaidz	v. 吐露（秘密, 心事等）( confide的第三人称单数 ); （向某人）吐露（隐私、秘密等）
-confiding	9	kәn'faidiŋ	a. 深信不疑的, 易于相信别人的
+confides	5	kənˈfaidz	v. 吐露（秘密, 心事等）( confide的第三人称单数 ); （向某人）吐露（隐私、秘密等）
+confiding	5	kәn'faidiŋ	a. 深信不疑的, 易于相信别人的
 confidingly	9	kən'faɪdɪŋlɪ	adv. 信任地
 configural	9	kɒn'fɪɡjʊrəl	构形的
 configurate	10	kәn'fiɡjә.reit	vt. 形成, 使成形；配置
@@ -12350,31 +12350,31 @@ configurated	10	kәn'fi^jjreitid	a. (玻璃或金属)表面上有图案装饰的
 configuration	4	kәn.figju'reiʃәn	n. 结构, 表面配置, 外形, 配置	[计] 配置
 configurationism	10	kәn,fi^ә'reiʃә,nizm	(=Gestalt psychology)形态心理学； 格式心理学
 configure	6	kәn'figә	vt. 装配, 使成形
-configures	10	kənˈfiɡəz	v. 配置( configure的第三人称单数 ); 设定; 使成形; 使具一定形式
+configures	6	kənˈfiɡəz	v. 配置( configure的第三人称单数 ); 设定; 使成形; 使具一定形式
 confine	3	kәn'fain	vt. 限制, 使不外出, 禁闭	vi. 邻接, 交界	n. 边缘, 范围, 区域
 confine to	3	kənˈfain tu:	限于…之内
-confined	6	kәn'faind	a. 被限制的, 狭窄的, 在分娩中的, 坐月子的	[法] 有限的, 狭窄的
+confined	3	kәn'faind	a. 被限制的, 狭窄的, 在分娩中的, 坐月子的	[法] 有限的, 狭窄的
 confinement	5	kәn'fainmәnt	n. 限制, 被禁闭, 分娩	[医] 分娩, 生产
-confinements	10	kənˈfaɪnmənts	n. 限制, 被监禁( confinement的复数形式 ); 分娩
-confines	10	kәn'fains	n. 疆界, 界线, 范围
-confining	7	kәn'fainiŋ	a. 受限的, 限制的；拘束的；狭窄的, 偏狭的
+confinements	5	kənˈfaɪnmənts	n. 限制, 被监禁( confinement的复数形式 ); 分娩
+confines	3	kәn'fains	n. 疆界, 界线, 范围
+confining	3	kәn'fainiŋ	a. 受限的, 限制的；拘束的；狭窄的, 偏狭的
 confirm	2	kәn'fә:m	vt. 证实, 确定, 批准, 使巩固	[计] 确认
 confirm in	2		使更坚定
 confirmable	10	kәn'fә:mәbl	a. 可确定的, 可证实的, 可批准的	[法] 可确定的, 能证实的, 可批准的
 confirmand	10	'kɒnfәmænd	n. 领受坚信礼者
 confirmation	4	.kɒnfә'meiʃәn	n. 证实, 证明, 批准, 确认	[计] 确认
 confirmation hearing	4		审议听证会	听证会	证实听证会
-confirmations	10	ˌkɔnfəˈmeɪʃənz	n. 证实( confirmation的复数形式 ); 证据; 确认; （基督教中的）坚信礼
+confirmations	4	ˌkɔnfəˈmeɪʃənz	n. 证实( confirmation的复数形式 ); 证据; 确认; （基督教中的）坚信礼
 confirmative	10	kәn'f\\\\:mәtiv	a. 起确定作用的, 批准的	[法] 确实的, 证实的, 确定的
 confirmatory	7	kәn'f\\\\:mәtәri	起确定作用的, 坚信礼的, 证实的	[计] 证实
-confirmed	7	kәn'fә:md	a. 被证实的, 根深蒂固的, 坚定的	[经] 保兑的, 业经证实的
+confirmed	2	kәn'fә:md	a. 被证实的, 根深蒂固的, 坚定的	[经] 保兑的, 业经证实的
 confirmedly	10	kənfɜ:'medlɪ	adv. 坚定地, 根深蒂固地
-confirming	9	kənˈfə:mɪŋ	v. 批准( confirm的现在分词 ); 证实; 使有效; 使巩固
-confirms	10	kənˈfə:mz	vt. 确定; 批准; 确认; （基督教中）给…行按手礼	v. 批准( confirm的第三人称单数 ); 证实; 使有效; 使巩固
+confirming	2	kənˈfə:mɪŋ	v. 批准( confirm的现在分词 ); 证实; 使有效; 使巩固
+confirms	2	kənˈfə:mz	vt. 确定; 批准; 确认; （基督教中）给…行按手礼	v. 批准( confirm的第三人称单数 ); 证实; 使有效; 使巩固
 confiscable	10	kәn'fiskәbl	a. 可没收的	[法] 可没收的, 可充公的
 confiscate	5	'kɒnfiskeit	vt. 没收, 把...充公, 查抄	a. 被没收的
-confiscated	8	ˈkɔnfiskeitid	v. 没收, 充公( confiscate的过去式和过去分词 )
-confiscates	10	ˈkɔnfiskeits	n. 没收, 充公( confiscate的名词复数 )	v. 没收, 充公( confiscate的第三人称单数 )
+confiscated	5	ˈkɔnfiskeitid	v. 没收, 充公( confiscate的过去式和过去分词 )
+confiscates	5	ˈkɔnfiskeits	n. 没收, 充公( confiscate的名词复数 )	v. 没收, 充公( confiscate的第三人称单数 )
 confiscation	7	kɒnfis'keiʃәn	n. 没收, 充公	[法] 没收, 查抄, 徵用
 confiscator	10	.kɒnfis'keitә	n. 没收者, 充公者	[法] 没收人, 查抄人
 confiscatory	9	kәn'fiskәtәri	a. 没收的, 充公的	[法] 没收的, 征用的, 充公的
@@ -12384,22 +12384,22 @@ confix	10	kɒn'fɪks	连接起来
 conflagrant	10	kәn'flei^rәnt	a. 燃烧着的	[建] 速燃的
 conflagrate	10	'kɔnflә^reit	vi.燃烧,着火	vt.烧掉, 使燃烧起来
 conflagration	7	.kɒnflә'greiʃәn	n. 大火灾, 大火, 冲突	[化] 暴燃; 快速燃烧
-conflagrations	10	kɒnfləɡ'reɪʃnz	n. 大火（灾）( conflagration的复数形式 )
+conflagrations	7	kɒnfləɡ'reɪʃnz	n. 大火（灾）( conflagration的复数形式 )
 conflate	7	kәn'fleit	vt. 合并；异文合并
-conflated	10	kən'fleɪt	vt. 合并；异文合并
-conflates	10	kən'fleɪt	vt. 合并；异文合并
-conflating	10	kən'fleɪt	vt. 合并；异文合并
+conflated	7	kən'fleɪt	vt. 合并；异文合并
+conflates	7	kən'fleɪt	vt. 合并；异文合并
+conflating	7	kən'fleɪt	vt. 合并；异文合并
 conflation	8	kәn'fleiʃәn	n. 合并, 合成, 异文的合并, 异文合成本	[计] 归并, 合并
 conflex	10	'kɔnfleks	包层钢
 conflict	2	'kɒnflikt	n. 战斗, 冲突, 矛盾, 争执	vi. 争执, 战斗, 冲突, 抵触	[计] 冲突
 conflict with	2		战斗, 冲突
-conflicted	7	kənˈflɪktɪd	vi. 抵触（conflict的过去式与过去分词形式）
-conflicting	4	kәn'fliktiŋ	a. 冲突的, 不一致的, 相矛盾的
+conflicted	2	kənˈflɪktɪd	vi. 抵触（conflict的过去式与过去分词形式）
+conflicting	2	kәn'fliktiŋ	a. 冲突的, 不一致的, 相矛盾的
 conflictive	9	kən'flɪktɪv	矛盾的, 抵触的
-conflicts	10	ˈkɔnflikts	n. 冲突( conflict的名词复数 ); 战斗; 相互干扰; 矛盾
+conflicts	2	ˈkɔnflikts	n. 冲突( conflict的名词复数 ); 战斗; 相互干扰; 矛盾
 conflictual	8		a. 具有冲突的, 充满争议的
 confluence	6	'kɒnfluәns	n. 合流, 合流点, 集合, 人群	[医] 融合, 汇合
-confluences	10	ˈkɔnflu:ənsiz	n. <术>（河流的）汇合处( confluence的复数形式 ); 汇流处; <正>（事物的）汇合; 汇流
+confluences	6	ˈkɔnflu:ənsiz	n. <术>（河流的）汇合处( confluence的复数形式 ); 汇流处; <正>（事物的）汇合; 汇流
 confluent	9	'kɒnfluәnt	a. 合流的, 汇合的, 融合性的	n. 支流
 conflux	10	'kɔnflʌks	n. (=confluence)汇流, 合流点
 confocal	9	kɔn'fәukl	[医] 同焦点的
@@ -12416,16 +12416,16 @@ conformation	7	.kɒnfɒ:'meiʃәn	n. 构造, 形态, 完整的配置	[化] 构�
 conformational	8	,kɔnfɔ:'meiʃәnәl	a. [化]构象的
 conformism	9	kәn'fɔ:mizәm	n. 因循守旧；盲从因袭的态度
 conformist	7	kәn'fɒ:mist	n. 遵奉习俗, 遵纪守法者, 遵奉国教会惯例者
-conformists	10	kənˈfɔ:mists	n. 墨守成规的, 因循守旧的( conformist的复数形式 )
+conformists	7	kənˈfɔ:mists	n. 墨守成规的, 因循守旧的( conformist的复数形式 )
 conformity	5	kәn'fɒ:miti	n. 遵照, 适合, 一致, 相似	[计] 符合度
-conforms	10	kənˈfɔ:mz	v. 遵守( conform的第三人称单数 ); 顺应; 相一致; 相符合
+conforms	4	kənˈfɔ:mz	v. 遵守( conform的第三人称单数 ); 顺应; 相一致; 相符合
 confortable	10	kәnˊfɒːmәbl	a. 舒
 confound	5	kәn'faund	vt. 使混淆, 使狼狈, 挫败
-confounded	8	kәn'faundid	a. 狼狈的, 困惑的, 讨厌的
+confounded	5	kәn'faundid	a. 狼狈的, 困惑的, 讨厌的
 confoundedly	10	kәn'fajndidli	adv. 非常地, 十分地, 恼人地
-confounding	8		n. 混杂；混淆
-confounds	10	kənˈfaʊndz	v. 击败( confound的第三人称单数 ); 使惊惶; 使困惑惊讶; 搞乱
-confraternities	10	ˌkɔnfrəˈtə:nitiz	n. 团体, 帮会, 协会( confraternity的名词复数 )
+confounding	5		n. 混杂；混淆
+confounds	5	kənˈfaʊndz	v. 击败( confound的第三人称单数 ); 使惊惶; 使困惑惊讶; 搞乱
+confraternities	8	ˌkɔnfrəˈtə:nitiz	n. 团体, 帮会, 协会( confraternity的名词复数 )
 confraternity	8	.kɒnfrә'tә:niti	n. 兄弟般的关系, 团体, 协会
 confrere	9	'kɔnfreә	n. 同事, 同志, 同仁, 同一团体的成员, 同行
 confront	3	kәn'frʌnt	vt. 使面对, 对抗, 遭遇, 使对质, 比较	[法] 对证, 使对质, 比较
@@ -12433,12 +12433,12 @@ confront with	3	kənˈfrʌnt wið	使面对
 confrontation	4	.kɔnfrʌn'teiʃәn	n. 对抗；对质；面对
 confrontational	6	ˌkɒnfrʌnˈteɪʃnl	a. 挑衅的; 对抗的
 confrontationist	10	,kɔnfrʌn'teiʃәnist	a. 主张对抗的	n. 对抗主义者
-confrontations	10	kɒnfrʌn'teɪʃnz	n. 对抗, 对抗的事物( confrontation的复数形式 )
-confronted	10	kənˈfrʌntid	v. 面对( confront的过去式和过去分词 ); 使面对; 使对质; 处理
-confronting	10	kənˈfrʌntɪŋ	v. 面对( confront的现在分词 ); 使面对; 使对质; 处理
+confrontations	4	kɒnfrʌn'teɪʃnz	n. 对抗, 对抗的事物( confrontation的复数形式 )
+confronted	3	kənˈfrʌntid	v. 面对( confront的过去式和过去分词 ); 使面对; 使对质; 处理
+confronting	3	kənˈfrʌntɪŋ	v. 面对( confront的现在分词 ); 使面对; 使对质; 处理
 confrontive	10	kən'frʌntiv	adj. 直言不讳的，不加掩饰的
 confrontment	10	kәn'frʌntmәnt	n. 面对, 面对面, 对质
-confronts	10	kənˈfrʌnts	v. 面对( confront的第三人称单数 ); 使面对; 使对质; 处理
+confronts	3	kənˈfrʌnts	v. 面对( confront的第三人称单数 ); 使面对; 使对质; 处理
 confucian	7	kәn'fju:ʃ(ә)n	a. 孔子的, 儒家学说的, 儒家的, 孔夫子的, 孔丘的	n. 孔子的门徒, 儒家
 confucianism	9	kәn'fju:ʃjәnizm	n. 孔子思想, 儒家思想
 confucius	8	kәn'fju:ʃjәs	n. 孔子
@@ -12447,8 +12447,8 @@ confuse	3	kәn'fju:z	vt. 使混乱, 使狼狈, 使困惑	[法] 混淆
 confuse with	3		混淆
 confused	3	kәn'fju:zd	a. 困惑的, 混乱的
 confusedly	9	kәn'fju:zidli	adv. 受困惑地, 慌乱地, 混乱地
-confuses	10	kənˈfju:ziz	v. 混淆( confuse的第三人称单数 ); 混乱; 使困惑; 使更难于理解
-confusing	4		a. 令人困惑的；混淆的；混乱的
+confuses	3	kənˈfju:ziz	v. 混淆( confuse的第三人称单数 ); 混乱; 使困惑; 使更难于理解
+confusing	3		a. 令人困惑的；混淆的；混乱的
 confusingly	7		adv. confuse的变形
 confusion	3	kәn'fju:ʒәn	n. 混乱, 混淆, 无秩序	[计] 含混
 confutation	10	.kɒnfju:'teiʃәn	n. 驳倒, 驳斥
@@ -12458,16 +12458,16 @@ confutes	10	kənˈfju:ts	v. 驳斥, 驳倒( confute的第三人称单数 )
 confuting	10	kənˈfju:tɪŋ	v. 驳斥, 驳倒( confute的现在分词 )
 cong	9	kɔŋ	abbr. 会众的, 集会的（congregational）；代表大会, 国会（congress）
 conga	8	'kɒŋgә	n. 康茄舞, 康茄舞乐曲	vi. 跳康茄舞
-congaed	10	'kɒŋgə	n. 康茄舞	vi. 跳康茄舞
-congaing	10	'kɒŋgə	n. 康茄舞	vi. 跳康茄舞
-congas	10	ˈkɔnɡəz	n. （起源于拉丁美洲的）康茄舞, 康茄舞曲( conga的名词复数 )
+congaed	8	'kɒŋgə	n. 康茄舞	vi. 跳康茄舞
+congaing	8	'kɒŋgə	n. 康茄舞	vi. 跳康茄舞
+congas	8	ˈkɔnɡəz	n. （起源于拉丁美洲的）康茄舞, 康茄舞曲( conga的名词复数 )
 congdon	9		n. (Congdon)人名；(英)康登
 conge	10	'kɔ:nʒei	n. 撤职, 罢免, 告别, 彬彬有礼的一鞠躬, (正式)允许离开, 拇指圆饰
 congeal	7	kәn'dʒi:l	v. (使)冻结, (使)凝结
-congealed	8	kənd'ʒi:ld	v. 使凝结, 冻结( congeal的过去式和过去分词 ); （指血）凝结
+congealed	7	kənd'ʒi:ld	v. 使凝结, 冻结( congeal的过去式和过去分词 ); （指血）凝结
 congealer	10	kәn'dʒi:lә(r)	n. 冷却器, 冷藏箱	[建] 冷却器, 冷藏箱
 congealment	10	kənd'ʒi:lmənt	n. 冻结, 凝结
-congeals	10	kənˈdʒi:lz	v. 使凝结, 冻结( congeal的第三人称单数 ); （指血）凝结
+congeals	7	kənˈdʒi:lz	v. 使凝结, 冻结( congeal的第三人称单数 ); （指血）凝结
 congee	9	'kɒndʒi:	vi. 告别, 鞠躬告辞	n. 稀饭
 congeed	10	ˈkɔndʒi:d	v. 告别, 鞠躬( congee的过去式和过去分词 )
 congeeing	10	ˈkɔndʒi:ɪŋ	v. 告别, 鞠躬( congee的现在分词 )
@@ -12486,10 +12486,10 @@ congeries	9	kɔn'dʒiәri:z	n. 团集, 堆积, 聚集
 congery	10	'kɔndʒәri	n. 聚集体, 堆积
 congest	8	kәn'dʒest	vt. 使充满, 使拥塞, 使充血	vi. 充塞, 充血, 拥挤
 congested	6	kәn'dʒestid	a. 拥挤的, 堵塞的	[医] 充血的
-congesting	10	kənˈdʒestɪŋ	v. 充满, 拥挤( congest的现在分词 )
+congesting	8	kənˈdʒestɪŋ	v. 充满, 拥挤( congest的现在分词 )
 congestion	5	kәn'dʒestʃәn	n. 拥挤, 充血	[计] 拥挤, 拥塞
 congestive	7	kәn'dʒestiv	a. 充血的, 引起拥塞的	[医] 充血的
-congests	10	kənˈdʒests	v. 充满, 拥挤( congest的第三人称单数 )
+congests	8	kənˈdʒests	v. 充满, 拥挤( congest的第三人称单数 )
 congius	10	'kɔndʒiәs	n. 康吉斯(古罗马帝国的液量单位), [药]一加仑
 congleton	8		康格尔顿（英国城市）	康格尔顿（人名）
 conglobate	10	'kɒnglәubeit	v. (使)成球状	a. 球状的, 聚成球形的
@@ -12501,13 +12501,13 @@ conglobulate	10	kәn'^lɔbjjleit	v. 结聚成球状
 conglobulation	10	kәn,^lɔbjj'leiʃәn	n. 球状聚集,球形体
 conglomeracy	10	kәn'^lɔmәrәsi	n. 联合大企业的形成
 conglomerate	5	kәn'glɒmәrit	a. 聚成球形的, 砾岩性的	n. 集成物, 混合体, 砾岩	v. (使)凝聚成团
-conglomerated	10	kən'glɒm(ə)rət	vi. 凝聚成团	n. [岩] 砾岩；企业集团；聚合物	a. 成团的；砾岩性的	vt. 使聚结；凝聚成团
-conglomerates	10	kənˈglɔməˌreɪts	n. （多种经营的）联合大企业( conglomerate的名词复数 ); 砾岩; 合成物; 组合物
+conglomerated	5	kən'glɒm(ə)rət	vi. 凝聚成团	n. [岩] 砾岩；企业集团；聚合物	a. 成团的；砾岩性的	vt. 使聚结；凝聚成团
+conglomerates	5	kənˈglɔməˌreɪts	n. （多种经营的）联合大企业( conglomerate的名词复数 ); 砾岩; 合成物; 组合物
 conglomerateur	10	kən'ɡlɒməreɪtə	n. = conglomerator
 conglomeratic	10	kәn,^lɔmә'rætik	v. 聚结
-conglomerating	10	kən'glɒm(ə)rət	vi. 凝聚成团	n. [岩] 砾岩；企业集团；聚合物	a. 成团的；砾岩性的	vt. 使聚结；凝聚成团
+conglomerating	5	kən'glɒm(ə)rət	vi. 凝聚成团	n. [岩] 砾岩；企业集团；聚合物	a. 成团的；砾岩性的	vt. 使聚结；凝聚成团
 conglomeration	7	kәnglɒmә'reiʃәn	n. 团块, 混合物, 聚集	[建] 堆集(作用)
-conglomerations	10	kɔnˌɡlɔməˈreiʃənz	n. 团块, 聚集, 混合物( conglomeration的复数形式 )
+conglomerations	7	kɔnˌɡlɔməˈreiʃənz	n. 团块, 聚集, 混合物( conglomeration的复数形式 )
 conglomerator	10	kәn'^lɔmәreitә	n. 联合大企业的领导人
 conglomeritic	10	kәn,^lɔmә'ritik	v. 聚结
 conglutinate	10	kәn'glu:tineit	v. (使)黏连, (使)黏合
@@ -12519,26 +12519,26 @@ congrats	10	kәn'græts	interj. 祝贺词, 祝贺语	n. 祝贺词, 祝贺语
 congratulant	10	kәn'grætʃәlәnt	a. 祝贺的	n. 祝贺者
 congratulate	4	kәn'grætʃәleit	vt. 祝贺, 庆贺
 congratulate on	4		祝贺
-congratulated	10	kənˈɡrætjuleitid	v. 向（某人）道贺( congratulate的过去式和过去分词 ); 祝贺; （为成就或成功）感到高兴; 感到自豪
-congratulates	10	kənˈɡrætjuleits	v. 向（某人）道贺( congratulate的第三人称单数 ); 祝贺; （为成就或成功）感到高兴; 感到自豪
-congratulating	10	kənˈɡrætjuleitɪŋ	v. 向（某人）道贺( congratulate的现在分词 ); 祝贺; （为成就或成功）感到高兴; 感到自豪
+congratulated	4	kənˈɡrætjuleitid	v. 向（某人）道贺( congratulate的过去式和过去分词 ); 祝贺; （为成就或成功）感到高兴; 感到自豪
+congratulates	4	kənˈɡrætjuleits	v. 向（某人）道贺( congratulate的第三人称单数 ); 祝贺; （为成就或成功）感到高兴; 感到自豪
+congratulating	4	kənˈɡrætjuleitɪŋ	v. 向（某人）道贺( congratulate的现在分词 ); 祝贺; （为成就或成功）感到高兴; 感到自豪
 congratulation	7	kәn.grætʃә'leiʃәn	n. 祝贺, 恭喜
 congratulations	5		n. 祝贺词, 祝贺语
 congratulator	10	kәn'grætʃәleitә	n. 祝贺者, 庆贺者
 congratulatory	8	kәn'grætʃәlәtәri	a. 庆祝的, 祝贺的
 congregant	7	'kɔŋ^ri^әnt	n. 聚会者, 召集人
 congregate	6	'kɒŋgrigeit	v. (使)集合, (使)聚集	a. 集合在一起的, 集体的
-congregated	10	ˈkɔŋɡriɡeitid	v. （使）集合, 聚集( congregate的过去式和过去分词 )
-congregates	10	ˈkɔŋɡriɡeits	v. （使）集合, 聚集( congregate的第三人称单数 )
-congregating	10	ˈkɔŋɡriɡeitɪŋ	v. （使）集合, 聚集( congregate的现在分词 )
+congregated	6	ˈkɔŋɡriɡeitid	v. （使）集合, 聚集( congregate的过去式和过去分词 )
+congregates	6	ˈkɔŋɡriɡeits	v. （使）集合, 聚集( congregate的第三人称单数 )
+congregating	6	ˈkɔŋɡriɡeitɪŋ	v. （使）集合, 聚集( congregate的现在分词 )
 congregation	4	.kɒŋgri'geiʃәn	n. 集合, 聚集	[法] 集会, 人一, 红衣主教会议
 congregational	7	.kɒŋgri'geiʃәnl	a. 会众的, 公理教会的
 congregationalist	8	,kɔŋ^ri'^eiʃәnәlist	n. 公理会教友	a. 公理会的
-congregations	10	ˌkɔŋgrɪˈgeɪʃənz	n. （教堂里的）会众( congregation的复数形式 ); （从属某教堂并定期做礼拜的）教堂会众
+congregations	4	ˌkɔŋgrɪˈgeɪʃənz	n. （教堂里的）会众( congregation的复数形式 ); （从属某教堂并定期做礼拜的）教堂会众
 congress	1	'kɒŋgres	n. 国会, 会议, 讨论会	[医] 会议, 会合
 congress boot	3		议员靴（两侧有松紧布的半统靴，因19世纪末20世纪初在美国国会议员中风行而得名）
 congress shoe	2		na. 〈美〉两侧有松紧布的半统靴
-congresses	10	ˈkɔŋɡresiz	n. 国会( congress的名词复数 ); 代表大会; （用于某些国家的政党名称）国民大会; 性交
+congresses	1	ˈkɔŋɡresiz	n. 国会( congress的名词复数 ); 代表大会; （用于某些国家的政党名称）国民大会; 性交
 congressional	3	kәn'greʃәnl	a. 会议的, 议会的, 国会的	[法] 代表大会的, 大会的, 议会的
 congressional district	3		<美>选举区
 congressman	4	'kɒŋgresmәn	n. 国会议员, 众议院议员	[法] 国会议会
@@ -12562,7 +12562,7 @@ conicity	10	kәu'nisiti	n. 锥削度
 conicle	10	'kɔnikl	小圆锥
 conicograph	10	'kɔnikә,^rɑ:f	二次曲线规
 conicoid	10	'kɒnikɒid	n. 二次曲面
-conics	10	'kɒniks	n. 锥线法, 锥线论
+conics	9	'kɒniks	n. 锥线法, 锥线论
 conidia	10	kәj'nidiә	conidium 的复数
 conidial	10	kәu'nidiәl	a. 无性孢子的, 分生孢子的
 conidiospore	10	kәu'nidiәspɔ:	n. 分生孢子	[医] 分生狍子
@@ -12570,7 +12570,7 @@ conidium	10	kәu'nidiәm	n. 分生孢子	[医] 分生狍子
 conies	10	ˈkəuniz	n. 兔子，兔毛皮( coney的名词复数 ); 兔子（尤指欧洲兔），兔毛皮( cony的名词复数 )
 conifer	6	'kɒnifә	n. 松柏目植物, 针叶树
 coniferous	8	kәu'nifәrәs	a. 松柏目的, 结球果的
-conifers	10	'kɒnɪfəz	n. 针叶树( conifer的复数形式 )
+conifers	6	'kɒnɪfəz	n. 针叶树( conifer的复数形式 )	n. 松柏目植物, 针叶树
 conification	10	,kɔnifi'keiʃәn	n. 形成圆锥状
 coniform	10	'kәunifɒ:m	a. 圆锥形的
 coniine	10	'kәunii:n, -in	n. 毒芹碱	[化] 毒芹碱; 2-丙基六氢吡啶
@@ -12584,14 +12584,14 @@ conium	10	'kәuniәm	n. 毒参属植物
 conjecturable	10	kәn'dʒektʃәrәbl	a. 可推测的,可猜想的
 conjectural	8	kәn'dʒektʃәrәl	a. 推测的, 好推测的
 conjecture	6	kәn'dʒektʃә	n. 推测, 猜想, 揣摩	v. 推测, 猜想, 揣摩	[计] 推测; 猜测
-conjectured	10	kənˈdʒektʃəd	v. 推测, 猜测, 猜想( conjecture的过去式和过去分词 )
-conjectures	10	kənˈdʒektʃəz	n. 推测, 猜想( conjecture的名词复数 )	v. 推测, 猜测, 猜想( conjecture的第三人称单数 )
-conjecturing	10	kənˈdʒektʃərɪŋ	v. 推测, 猜测, 猜想( conjecture的现在分词 )
+conjectured	6	kənˈdʒektʃəd	v. 推测, 猜测, 猜想( conjecture的过去式和过去分词 )
+conjectures	6	kənˈdʒektʃəz	n. 推测, 猜想( conjecture的名词复数 )	v. 推测, 猜测, 猜想( conjecture的第三人称单数 )
+conjecturing	6	kənˈdʒektʃərɪŋ	v. 推测, 猜测, 猜想( conjecture的现在分词 )
 conjee	10	'kɔndʒi:	n. (=congee)稀饭,粥
 conjoin	7	kәn'dʒɒin	v. (使)结合, (使)连结, (使)联合
-conjoined	8	kәn'dʒɔind	a. 结合的；联合的
-conjoining	9	kənd'ʒɔɪnɪŋ	v. 结合, 联合( conjoin的现在分词 )
-conjoins	10	kənˈdʒɔinz	n. 结合, 联合( conjoin的名词复数 )
+conjoined	7	kәn'dʒɔind	a. 结合的；联合的
+conjoining	7	kənd'ʒɔɪnɪŋ	v. 结合, 联合( conjoin的现在分词 )
+conjoins	7	kənˈdʒɔinz	n. 结合, 联合( conjoin的名词复数 )
 conjoint	10	kәn'dʒɒint	a. 相连的, 连接的, 结合的	[法] 结合的, 联合的, 连带的
 conjointly	9	kən'dʒɔɪntlɪ	adv. 相连地, 结合地
 conjugacy	10	'kɔndʒu^әsi	共轭性
@@ -12599,8 +12599,8 @@ conjugal	7	'kɒndʒugәl	a. 婚姻的, 配偶的	[医] 夫妇的
 conjugality	10	.kɒndʒu'gæliti	n. 夫妇, 夫妇生活
 conjugant	10	'kɔndʒә^әnt	n. 配偶体,接合体
 conjugate	8	'kɒndʒugeit	vt. 结合, 配合, 使成对	vi. 结合, 结亲	a. 结合的, 成对的, 同根变形的	n. 同根变形词
-conjugated	9	'kɔndʒj^eitid	a. 共轭的,成对的
-conjugates	10	'kɒndʒʊɡeɪts	v. 列出（动词的）变化形式( conjugate的第三人称单数 ); 结合, 联合, 熔化
+conjugated	8	'kɔndʒj^eitid	a. 共轭的,成对的
+conjugates	8	'kɒndʒʊɡeɪts	v. 列出（动词的）变化形式( conjugate的第三人称单数 ); 结合, 联合, 熔化
 conjugation	8	.kɒndʒu'geiʃәn	n. 结合, 配合, 动词的词形变化	[化] 共轭
 conjunct	10	kәn'dʒʌŋkt	a. 结合的, 聚合的
 conjunction	5	kәn'dʒʌŋkʃәn	n. 连接词, 联合, 结合	[计] 合取
@@ -12617,18 +12617,18 @@ conjure	5	'kʌndʒә	vt. 念咒文召唤, 变戏法, 想象	vi. 变戏法, 施�
 conjure away	5		用魔法驱除
 conjure man	5	ˈkɔndʒə mæn	n. 巫医，恳请者
 conjure up	5		用魔法使出现
-conjured	10	ˈkɔndʒəd	v. 用魔术变出( conjure的过去式和过去分词 ); 祈求, 恳求; 变戏法; （变魔术般地） 使…出现
+conjured	5	ˈkɔndʒəd	v. 用魔术变出( conjure的过去式和过去分词 ); 祈求, 恳求; 变戏法; （变魔术般地） 使…出现
 conjurer	9	'kʌndʒәrә(r)	n. 恳求者, 施魔术者, 变戏法的人, 魔术师, 念咒的人, 非常聪明的人
-conjurers	10	ˈkɔndʒəəz	n. 魔术师( conjurer的复数形式 ); 巫师, 行妖术者
-conjures	10	ˈkɔndʒəz	v. 用魔术变出( conjure的第三人称单数 ); 祈求, 恳求; 变戏法; （变魔术般地） 使…出现
-conjuring	8	'kʌndʒәriŋ	n. 魔术
+conjurers	9	ˈkɔndʒəəz	n. 魔术师( conjurer的复数形式 ); 巫师, 行妖术者
+conjures	5	ˈkɔndʒəz	v. 用魔术变出( conjure的第三人称单数 ); 祈求, 恳求; 变戏法; （变魔术般地） 使…出现
+conjuring	5	'kʌndʒәriŋ	n. 魔术
 conjuror	8	'kʌndʒәrә(r)	n. 恳求者, 施魔术者, 变戏法的人, 魔术师, 念咒的人, 非常聪明的人
 conjury	10	'kʌndʒәri	n. 魔法, 变戏法
 conk	8	kɒŋk	n. 鼻, 头	vi. 坏掉, 出毛病, 昏迷	vt. 敲...的头
 conker	8	'kɔŋkә	n. 七叶树果实
-conkers	10	'kɒŋkәz	n. 康克戏(一种儿童游戏)
-conking	10	kɔŋkɪŋ	v. 突然失灵( conk的现在分词 ); 发生故障; 极度疲劳; 昏迷
-conks	10	kɔŋks	v. 突然失灵( conk的第三人称单数 ); 发生故障; 极度疲劳; 昏迷
+conkers	8	'kɒŋkәz	n. 康克戏(一种儿童游戏)
+conking	8	kɔŋkɪŋ	v. 突然失灵( conk的现在分词 ); 发生故障; 极度疲劳; 昏迷
+conks	8	kɔŋks	v. 突然失灵( conk的第三人称单数 ); 发生故障; 极度疲劳; 昏迷
 conky	10	'kɔŋki	a. 有大鼻子的	n. 有大鼻子的人
 conley	9		康利（人名）
 conlon	9		n. (Conlon)人名；(英)康伦
@@ -12643,19 +12643,19 @@ connaught	9		[人名] 康诺特; [地名] [加拿大] 康诺特
 connect	2	kә'nekt	v. 连接, 联合, 联系
 connect to	2	kəˈnekt tu:	使与…连接; 使与…接通电话
 connect with	2		连接, 联络
-connected	5	kә'nektid	a. 连接的, 连贯的, 有联系的, 关联的, 连结的, 有关系的	[计] 连接的
+connected	2	kә'nektid	a. 连接的, 连贯的, 有联系的, 关联的, 连结的, 有关系的	[计] 连接的
 connectedly	10	kə'nektɪdlɪ	adv. 有关联地
 connectedness	7		[计] 连通性
 connecter	10	kә'nektә(r)	n. 连接者, 联系者, 连接物, 连接器, 插塞和塞孔
 connectible	10	kə'nektəbl	a. 可联结的
 connecticut	7	kә'netikәt	n. 康涅狄格
-connecting	6	kә'nektiŋ	[计] 接线的
+connecting	2	kә'nektiŋ	[计] 接线的
 connection	2	kә'nekʃәn	n. 连接, 关系, 前后关系	[计] 连接
 connective	7	kә'nektiv	a. 易于连接的, 连接的	n. 连接物, 关联词	[计] 连接词
 connectivity	7	kәnek'tiviti	[计] 连通性, 连通度
 connector	6	kә'nektә	n. 连结者, 联系者, 连结物	[计] 连接口
-connects	10	kəˈnekts	v. 连接( connect的第三人称单数 ); 把…看作有关联; 由…联想到; 给…接通电话
-conned	10	kɔnd	a. 被骗了	v. 指挥操舵( conn的过去式和过去分词 )
+connects	2	kəˈnekts	v. 连接( connect的第三人称单数 ); 把…看作有关联; 由…联想到; 给…接通电话
+conned	4	kɔnd	a. 被骗了	v. 指挥操舵( conn的过去式和过去分词 )
 connell	8		n. 康奈尔大学；康乃尔；美商公利 （美国洋行）
 connelly	8		康奈利
 connemara	9		康尼马拉
@@ -12664,18 +12664,18 @@ connery	8		康纳利（姓氏）
 connex	10	'kɒneks	连通
 connexion	7	kә'nekʃәn	n. 连接, 团体, 生意合伙人, 亲戚
 connie	6	'kɔni	n. 康妮（女子名, Constance的昵称）
-conning	9	kɔnɪŋ	v. 诈骗, 哄骗( con的现在分词 ); 指挥操舵( conn的现在分词 )
+conning	4	kɔnɪŋ	v. 诈骗, 哄骗( con的现在分词 ); 指挥操舵( conn的现在分词 )
 conningtower	10	'kɔniŋtauә	(军舰的) 司令塔； (潜艇的)了望台, 指挥塔［出入口］
 conniption	9	kә'nipʃәn	n. 歇斯底里
 connivance	8	kә'naivәns	n. 默许, 纵容	[法] 纵容, 默许
 connive	7	kә'naiv	vi. 默许, 共谋, 纵容	[法] 默许, 纵容, 共谋
-connived	10	kəˈnaɪvd	v. 密谋 ( connive的过去式和过去分词 ); 搞阴谋; 默许; 纵容
+connived	7	kəˈnaɪvd	v. 密谋 ( connive的过去式和过去分词 ); 搞阴谋; 默许; 纵容
 connivence	10	kә'naivәns	n. 默许, 纵容
 connivent	10	kә'naivәnt	a. 会接的, 靠合的	[医] 辐辏的, 聚合的
-connives	10	kəˈnaɪvz	v. 密谋 ( connive的第三人称单数 ); 搞阴谋; 默许; 纵容
-conniving	8	kəˈnaɪvɪŋ	v. 密谋 ( connive的现在分词 ); 搞阴谋; 默许; 纵容
+connives	7	kəˈnaɪvz	v. 密谋 ( connive的第三人称单数 ); 搞阴谋; 默许; 纵容
+conniving	7	kəˈnaɪvɪŋ	v. 密谋 ( connive的现在分词 ); 搞阴谋; 默许; 纵容
 connoisseur	6	.kɒnә'sә:	n. 鉴赏家, 鉴定家, 内行
-connoisseurs	10	ˌkɔnəˈsɜ:z	n. 鉴赏家, 鉴定家, 行家( connoisseur的复数形式 )
+connoisseurs	6	ˌkɔnəˈsɜ:z	n. 鉴赏家, 鉴定家, 行家( connoisseur的复数形式 )
 connoisseurship	8	,kɔnә's\\\\:ʃip	n. 鉴赏的能力, 行家的地位
 connolly	6		n. 康诺利；康纳利（爱尔兰姓氏）	n. (Connolly)人名；(英)康诺利
 connon	7		n. (Connon)人名；(英)康农
@@ -12683,12 +12683,12 @@ connor	5		n. 康纳（男子名）
 connotate	10	kə'nəʊteɪt	v. 暗示, 容纳
 connotation	5	.kɒnәu'teiʃәn	n. 含蓄, 内涵
 connotational	10	,kɔnәj'teiʃәnәl	a. 含有内涵意义的,有隐含意义的, 含有转义的
-connotations	10	kɒnə'teɪʃnz	n. 含义( connotation的复数形式 ); 隐含意义; 言外之意; 内含
+connotations	5	kɒnə'teɪʃnz	n. 含义( connotation的复数形式 ); 隐含意义; 言外之意; 内含
 connotative	9	'kɔnәuteitiv, kә'nәutәtiv	a. 含蓄的, 内涵的
 connote	7	kɔ'nәut	vt. 含蓄着, 内涵着, 意味着
-connoted	10	kəˈnəʊtid	v. 隐含, 暗示, 意味着( connote的过去式和过去分词 )
-connotes	10	kəˈnəʊts	v. 隐含, 暗示, 意味着( connote的第三人称单数 )
-connoting	10	kəˈnəʊtɪŋ	v. 隐含, 暗示, 意味着( connote的现在分词 )
+connoted	7	kəˈnəʊtid	v. 隐含, 暗示, 意味着( connote的过去式和过去分词 )
+connotes	7	kəˈnəʊts	v. 隐含, 暗示, 意味着( connote的第三人称单数 )
+connoting	7	kəˈnəʊtɪŋ	v. 隐含, 暗示, 意味着( connote的现在分词 )
 connotive	10	kә'nәjtiv	a. 隐含的, 内涵的
 connubial	9	kә'nju:bjәl	a. 结婚的, 夫妇的, 配偶的
 connubiality	10	kә.nju:bi'æliti	n. 婚姻状况	[法] 婚姻, 有关婚姻之事
@@ -12702,14 +12702,14 @@ conoscope	10	'kәunәskәup	n. 锥光偏振仪
 conquer	4	'kɒŋkә	vt. 克服, 征服, 战胜	vi. 得胜
 conquer the field	4		获胜,佔优势,排除障碍,达到目的
 conquerable	10	'kɒŋkәrәbl	a. 可征服的, 可打胜的, 可击破的
-conquered	7	ˈkɔŋkəd	v. 攻克( conquer的过去式和过去分词 ); 征服; 破除; 克服
+conquered	4	ˈkɔŋkəd	v. 攻克( conquer的过去式和过去分词 ); 征服; 破除; 克服
 conqueress	10	'kɒŋkɪərəs	n. 女征服者
-conquering	7	ˈkɔŋkərɪŋ	v. 攻克( conquer的现在分词 ); 征服; 破除; 克服
+conquering	4	ˈkɔŋkərɪŋ	v. 攻克( conquer的现在分词 ); 征服; 破除; 克服
 conqueror	6	'kɒŋkәrә	n. 征服者, 胜利者
-conquerors	10	ˈkɔŋkɵrəz	n. 征服者, 占领者( conqueror的复数形式 )
-conquers	10	ˈkɔŋkəz	v. 攻克( conquer的第三人称单数 ); 征服; 破除; 克服
+conquerors	6	ˈkɔŋkɵrəz	n. 征服者, 占领者( conqueror的复数形式 )
+conquers	4	ˈkɔŋkəz	v. 攻克( conquer的第三人称单数 ); 征服; 破除; 克服
 conquest	4	'kɒŋkwest	n. 战胜, 征服, 战利品	[法] 征服, 赢得, 获得
-conquests	10	ˈkɔŋkwests	n. （对困难、危险等的）控制( conquest的复数形式 ); 占领（或征服）的地区; 攻取; （爱情或性方面）被俘虏的人
+conquests	4	ˈkɔŋkwests	n. （对困难、危险等的）控制( conquest的复数形式 ); 占领（或征服）的地区; 攻取; （爱情或性方面）被俘虏的人
 conquian	10	'kɔŋkiәn	n. 一种牌戏
 conquistador	7	kɒn'kwistәdɒ:	n. 西班牙征服者, 征服者
 conrad	5	'kɔnræd	n. 康拉德（男子名, 等于Konrad）
@@ -12726,7 +12726,7 @@ conscience	4	'kɒnʃәns	n. 良心	[法] 良心, 道德感, 正义感
 conscience money	4	ˈkɔnʃəns ˈmʌni	n. 心安钱, 赎罪金（为求得心安而付的钱）
 conscienced	10	'kɒnʃ(ə)ns	n. 良心, 道德心；道德意识；诚心, 诚意
 conscienceless	9	'kɒnʃәnslis	a. 没良心的, 不知廉耻的
-consciences	10	ˈkɔnʃənsiz	n. 良心( conscience的复数形式 ); 内疚; 愧疚; 凭良心
+consciences	4	ˈkɔnʃənsiz	n. 良心( conscience的复数形式 ); 内疚; 愧疚; 凭良心
 conscientious	6	.kɒnʃi'enʃәs	a. 有责任心的, 负责的, 本着良心的	[法] 凭良心做的, 有道德感的
 conscientiously	7		adv. 认真, 凭良心做, 尽心尽责, 谨慎, 诚心诚意
 conscientiousness	8	ˌkɒnʃɪ'enʃəsnɪs	责任心
@@ -12735,18 +12735,18 @@ conscionable	10	'kɔnʃnәbl	a. 凭良心的, 正直的
 conscious	3	'kɒnʃәs	a. 有意识的, 知觉的, 觉察的	[医] 有意识的, 清醒的
 consciously	5		adv. 自觉地；有意识地
 consciousness	3	'kɒnʃәsnis	n. 意识, 知觉, 自觉	[医] (有)意识, 清醒
-consciousnesses	10	ˈkɔnʃəsnɪsiz	n. 知觉( consciousness的复数形式 ); 意识; 观念; 察觉
+consciousnesses	3	ˈkɔnʃəsnɪsiz	n. 知觉( consciousness的复数形式 ); 意识; 观念; 察觉
 conscribe	10	kәn'skraib	vt. 征召入伍, 招募
 conscript	7	'kɒnskript	a. 被征入伍的, 被征召的	n. 征兵	vt. 征召
-conscripted	9	ˈkɔnˌskrɪptid	v. 征召（某人入伍）( conscript的过去式和过去分词 )
+conscripted	7	ˈkɔnˌskrɪptid	v. 征召（某人入伍）( conscript的过去式和过去分词 )
 conscriptee	10	,kɔnskri:p'ti:	[美口]被征入伍者
-conscripting	10	ˈkɔnˌskrɪptɪŋ	v. 征召（某人入伍）( conscript的现在分词 )
+conscripting	7	ˈkɔnˌskrɪptɪŋ	v. 征召（某人入伍）( conscript的现在分词 )
 conscription	7	kәn'skripʃәn	n. 征兵, 募兵, 征用(制度)	[法] 征兵, 征用
-conscripts	10	ˈkɔnˌskrɪpts	n. 应征入伍者( conscript的名词复数 )	v. 征召（某人入伍）( conscript的第三人称单数 )
+conscripts	7	ˈkɔnˌskrɪpts	n. 应征入伍者( conscript的名词复数 )	v. 征召（某人入伍）( conscript的第三人称单数 )
 consecrate	7	'kɒnsikreit	vt. 把...供祭祀用, 奉献, 使神圣	a. 被献给神的, 神圣的
 consecrated	7	'kən(t)səˌkrətɪd	a. 神圣的, 被视为神圣的	v. 把…奉为神圣, 给…祝圣( consecrate的过去式和过去分词 ); 奉献
-consecrates	10	ˈkɔnsɪˌkreɪts	n. 把…奉为神圣, 给…祝圣( consecrate的名词复数 ); 奉献	v. 把…奉为神圣, 给…祝圣( consecrate的第三人称单数 ); 奉献
-consecrating	10	ˈkɔnsɪˌkreɪtɪŋ	v. 把…奉为神圣, 给…祝圣( consecrate的现在分词 ); 奉献
+consecrates	7	ˈkɔnsɪˌkreɪts	n. 把…奉为神圣, 给…祝圣( consecrate的名词复数 ); 奉献	v. 把…奉为神圣, 给…祝圣( consecrate的第三人称单数 ); 奉献
+consecrating	7	ˈkɔnsɪˌkreɪtɪŋ	v. 把…奉为神圣, 给…祝圣( consecrate的现在分词 ); 奉献
 consecration	7	.kɒnsi'kreiʃәn	n. 祭祀, 奉献, 神圣化
 consecratory	10	'kɒnsikrәtәri	a. 使神圣化的, 奉献的
 consectary	10	kәn'sektәri	连续［顺序］的
@@ -12761,13 +12761,13 @@ consensuses	10	kənˈsensəsiz	n. （意见等）一致( consensus的名词复�
 consent	3	kәn'sent	n. 同意, 许可	vi. 同意, 赞同
 consent to	3		同意, 答应
 consentaneous	10	.kɒnsen'teiniәs	a. 一致的, 同意的, 一致同意的
-consented	10	kənˈsentid	v. 同意( consent的过去式和过去分词 ); 赞成; 允许; 顺从
+consented	3	kənˈsentid	v. 同意( consent的过去式和过去分词 ); 赞成; 允许; 顺从
 consentience	10	kәn'senʃәns	n. 一致, 同意
 consentient	10	kәn'senʃәnt	a. 同意的, 无异议的, 一致同意的
-consenting	7		a. 同意的；准许的
-consents	10	kənˈsents	n. 准许( consent的名词复数 ); 正式批准文件; 批文; （意见等的）一致	v. 同意( consent的第三人称单数 ); 赞成; 允许; 顺从
+consenting	3		a. 同意的；准许的
+consents	3	kənˈsents	n. 准许( consent的名词复数 ); 正式批准文件; 批文; （意见等的）一致	v. 同意( consent的第三人称单数 ); 赞成; 允许; 顺从
 consequence	2	'kɒnsikwәns	n. 结果, 重要性	[法] 结果, 后果, 推断
-consequences	10	ˈkɔnsikwənsiz	n. 重要（性）( consequence的复数形式 ); 结果; 重要地位; 因果关系
+consequences	2	ˈkɔnsikwənsiz	n. 重要（性）( consequence的复数形式 ); 结果; 重要地位; 因果关系
 consequencing	10	'kɒnsɪkw(ə)ns	n. 结果, 后果；影响；【逻辑学】(逻辑上的)结论, 推论, 推理
 consequent	4	'kɒnsikwәnt	n. 随后发生的事情, 结果	a. 作为结果的, 合乎逻辑的
 consequential	6	,kɔnsi'kwenʃәl	a. 作为结果的, 随之发生的, 推论的, 间接的, 重大的, 自大的, 傲慢的, 自傲的	[法] 结果的, 相应而生的, 接着发生的
@@ -12782,7 +12782,7 @@ conservation	3	.kɒnsә'veiʃәn	n. 保护, 保存	[医] 保存
 conservation of charge	3	ˌkɔnsəˈveiʃən ɔv tʃɑ:dʒ	电荷守恒
 conservational	10	kɒnsə'veɪʃənəl	a. 保存的
 conservationist	6	,kәnsә'veiʃәnist	n. 自然资源保护论者
-conservationists	10	ˌkɔnsɜ:ˈveɪʃənɪsts	n. 自然资源保护者, 生态环境保护者( conservationist的复数形式 )
+conservationists	6	ˌkɔnsɜ:ˈveɪʃənɪsts	n. 自然资源保护者, 生态环境保护者( conservationist的复数形式 )
 conservations	10	kɒnsə'veɪʃnz	n. 保存( conservation的名词复数 ); 保护; 避免浪费; 对自然环境的保护
 conservatism	5	kәn'sә:vәtizәm	n. 保守, 守旧性, 保守主义, [the]保守党的主张和政策, 保守党	[医] 保守性
 conservative	2	kәn'sә:vәtiv	a. 保守的, 守旧的, 有保存力的	[化] 防腐剂; 保存剂
@@ -12794,13 +12794,13 @@ conservativism	9		保守主义
 conservatize	10	kәn's\\\\:vәtaiz	v. (使)成为保守
 conservatoire	9	kәn'sә:vәtwɑ:	n. 公立艺术学校
 conservator	7	'kɒnsәveitә	n. 保护者, 管理员, 管理委员	[经] 保护人
-conservatories	10	kənˈsɜ:vəˌtɔ:ri:z	n. （培植植物的）温室, 暖房( conservatory的复数形式 )
+conservatories	5	kənˈsɜ:vəˌtɔ:ri:z	n. （培植植物的）温室, 暖房( conservatory的复数形式 )
 conservatorium	10	kәn,s\\\\:vә'tɔ:riәm	n. <澳> = conservatoire
 conservatory	5	kәn'sә:vәtәri	a. 保存性的, 有保存力的	n. 温室, 音乐学校
 conserve	5	kәn'sә:v	n. 蜜饯, 果酱	vt. 保存, 使(能量等)守恒
-conserved	8		a. 保守的
+conserved	5		a. 保守的
 conserver	9		[医]保存者, 管理者
-conserves	10	kənˈsə:vz	n. （含有大块或整块水果的）果酱, 蜜饯( conserve的名词复数 )	v. 保护, 保藏, 保存( conserve的第三人称单数 )
+conserves	5	kənˈsə:vz	n. （含有大块或整块水果的）果酱, 蜜饯( conserve的名词复数 )	v. 保护, 保藏, 保存( conserve的第三人称单数 )
 consett	8		康塞特
 consid	10	kən'sɪd	abbr. consideration 考虑，考虑因素，原因
 consider	1	kәn'sidŋ	v. 考虑, 思考, 认为
@@ -12810,39 +12810,39 @@ considerate	6	kәn'sidәrit	a. 体贴的, 体谅的, 考虑周到的
 considerately	9	kən'sɪdərətlɪ	adv. 体贴地, 体谅地
 considerateness	10	kәnˊsidәritnis	n. 体谅[贴]
 consideration	2	kәn.sidә'reiʃәn	n. 考虑, 原因	[法] 考虑, 思考, 报酬
-considerations	10	kənsɪdə'reɪʃnz	n. 考虑( consideration的复数形式 ); 报酬; 仔细考虑; （对他人的）考虑周到
-considered	6	kәn'sidәd	a. 考虑过的, 被尊重的
-considering	4	kәn'sidәriŋ	prep. 就...而论	conj. 考虑到
-considers	10	kənˈsɪdəz	v. 考虑( consider的第三人称单数 ); 想; 注意; 看重
+considerations	2	kənsɪdə'reɪʃnz	n. 考虑( consideration的复数形式 ); 报酬; 仔细考虑; （对他人的）考虑周到
+considered	1	kәn'sidәd	a. 考虑过的, 被尊重的
+considering	1	kәn'sidәriŋ	prep. 就...而论	conj. 考虑到
+considers	1	kənˈsɪdəz	v. 考虑( consider的第三人称单数 ); 想; 注意; 看重
 consigliere	9	kɒnsɪ'lɪərə	n. 顾问, 参谋
 consign	6	kәn'sain	vt. 交付, 储蓄, 委托, 寄存	[经] 托卖, 寄存, 寄销
 consignable	10	kәn'sainәbl	a. 可委托的
 consignation	10	.kɒnsai'neiʃәn	n. 交付, 委托, 寄存	[法] 交付, 委托, 寄存
-consigned	10	kənˈsaɪnd	v. 把…置于（令人不快的境地）( consign的过去式和过去分词 ); 把…托付给; 把…托人代售; 丟弃
+consigned	6	kənˈsaɪnd	v. 把…置于（令人不快的境地）( consign的过去式和过去分词 ); 把…托付给; 把…托人代售; 丟弃
 consignee	8	.kɒnsai'ni:	n. 受托者, 收件人, 承销人	[经] 收货人, 受托人, 承销人
 consigner	10	kәn'sainә(r)	n. 委托人, 寄售人, 发货人	[法] 发货人, 委托人, 寄售人
-consigning	10	kənˈsaɪnɪŋ	v. 把…置于（令人不快的境地）( consign的现在分词 ); 把…托付给; 把…托人代售; 丟弃
+consigning	6	kənˈsaɪnɪŋ	v. 把…置于（令人不快的境地）( consign的现在分词 ); 把…托付给; 把…托人代售; 丟弃
 consignment	5	kәn'sainmәnt	n. 委托	[经] 委托, 寄销, 寄销品
-consignments	10	kənˈsaɪnmənts	n. 托付货物( consignment的复数形式 ); 托卖货物; 寄售; 托运
+consignments	5	kənˈsaɪnmənts	n. 托付货物( consignment的复数形式 ); 托卖货物; 寄售; 托运
 consignor	9	kәn'sainә	n. 委托者, 发货人, 货主	[经] 寄销人, 发货人
-consigns	10	kənˈsaɪnz	v. 把…置于（令人不快的境地）( consign的第三人称单数 ); 把…托付给; 把…托人代售; 丟弃
+consigns	6	kənˈsaɪnz	v. 把…置于（令人不快的境地）( consign的第三人称单数 ); 把…托付给; 把…托人代售; 丟弃
 consilience	10	kɒn'siliәns	n. 符合, 一致
 consilient	10	kɒn'siliәnt	a. 符合的, 一致的
 consist	2	kәn'sist	vi. 组成, 存在于, 一致
 consist in	2		存在于
 consist of	2		由...组成
 consist with	2		与...一致
-consisted	10	kənˈsistid	v. 由…组成( consist的过去式和过去分词 ); 包括; 存在于; 表现为（常与 in 连用）
+consisted	2	kənˈsistid	v. 由…组成( consist的过去式和过去分词 ); 包括; 存在于; 表现为（常与 in 连用）
 consistence	10	kәn'sistәns	n. 坚硬性, 黏稠度	[医] 稠合, 协合
-consistencies	10	kənˈsɪstənsi:z	n. 一致性( consistency的复数形式 ); 连贯性; 坚实度; 浓度
+consistencies	4	kənˈsɪstənsi:z	n. 一致性( consistency的复数形式 ); 连贯性; 坚实度; 浓度
 consistency	4	kәn'sistәnsi	n. 坚硬性, 黏稠度, 一致性	[化] 稠度; 一致性
 consistent	3	kәn'sistәnt	a. 一致的, 坚持的, 并立的, 坚固的
 consistently	3		adv. 坚固, 坚实, 一致, 始终如一, 连贯	[计] 相容地
-consisting	10	kənˈsistɪŋ	v. 由…组成( consist的现在分词 ); 包括; 存在于; 表现为（常与 in 连用）
+consisting	2	kənˈsistɪŋ	v. 由…组成( consist的现在分词 ); 包括; 存在于; 表现为（常与 in 连用）
 consistodyne	10	kәn'sistәdain	稠度调节器
 consistorial	10	.kɒnsi'stɒ:riәl	a. 教会议会的, 教会法庭的
 consistory	10	kәn'sistәri	n. 宗教法庭, 议会会场, 教会议会	[法] 宗教法庭, 宗教会议
-consists	10	kənˈsists	v. 由…组成( consist的第三人称单数 ); 包括; 存在于; 表现为（常与 in 连用）
+consists	2	kənˈsists	v. 由…组成( consist的第三人称单数 ); 包括; 存在于; 表现为（常与 in 连用）
 consociate	10	kәn'sәuʃieit	v. (使)结合, (使)联盟
 consociated	10	kənˈsəuʃieitid	v. （使）结合, （使）联盟( consociate的过去式和过去分词 )
 consociates	10	kənˈsəuʃieits	v. （使）结合, （使）联盟( consociate的第三人称单数 )
@@ -12857,21 +12857,21 @@ consolation prize	5	ˌkɔnsəˈleɪʃən praiz	n. 安慰奖或精神奖
 consolatory	10	kәn'sɒlәtәri	a. 慰问的, 可慰藉的
 console	5	kәn'sәul	vt. 安慰, 藉慰	n. 控制台	[计] 控制台
 consoler	9		n. 控制台；操纵台 (console的变形)
-consoles	10	kənˈsəulz	n. （机器、电子设备等的）控制台( console的名词复数 ); 操纵台; 悬臂; 肘托
+consoles	5	kənˈsəulz	n. （机器、电子设备等的）控制台( console的名词复数 ); 操纵台; 悬臂; 肘托
 consolette	10	,kɔnsә'let	n. 小型落地式收音机(电视机)
 consolidate	4	kәn'sɒlideit	vt. 巩固, 使联合, 统一	vi. 巩固	[计] 合并计算
-consolidated	5	kәn'sɔlideitid	a. 整理过的；巩固的；统一的
-consolidates	10	kənˈsɔlideits	v. （使）巩固, （使）加强( consolidate的第三人称单数 ); （使）合并
-consolidating	8	kənˈsɔlideitɪŋ	v. （使）巩固, （使）加强( consolidate的现在分词 ); （使）合并
+consolidated	4	kәn'sɔlideitid	a. 整理过的；巩固的；统一的
+consolidates	4	kənˈsɔlideits	v. （使）巩固, （使）加强( consolidate的第三人称单数 ); （使）合并
+consolidating	4	kənˈsɔlideitɪŋ	v. （使）巩固, （使）加强( consolidate的现在分词 ); （使）合并
 consolidation	5	kәn.sɒli'deiʃәn	n. 巩固, 团结, 合并, 加强	[医] 实变
-consolidations	10	kənˌsɔlɪˈdeɪʃənz	n. 巩固( consolidation的复数形式 ); 联合; 合并; 变坚固
+consolidations	5	kənˌsɔlɪˈdeɪʃənz	n. 巩固( consolidation的复数形式 ); 联合; 合并; 变坚固
 consolidative	10	kən'sɒlɪdeɪtɪv	a. 统一的; 整体化的
 consolidator	9	kәn'sɔlideitә	[计] 统一程序
 consolidine	10	kәn'sɔlidi:n	坚固啶（生物碱）
 consolidometer	10	kәnsɔli'dɔmitә	固结［渗压］仪
-consoling	7		a. 可安慰的
+consoling	5		a. 可安慰的
 consolingly	9		感到安慰地（consoling的副词形式）
-consols	10	'kɒnsәlz	n. 无归偿期证券, 英国政府债券	[经] 英国统一公债
+consols	9	'kɒnsәlz	n. 无归偿期证券, 英国政府债券	[经] 英国统一公债
 consolute	10	'kɔnsәlju:t	a. 会溶质的, 混溶质的	[医] 完全可混合的
 consomme	8	kәn'sɔmei	n. 清炖汤, 清炖鸡汤, 清炖肉汤
 consommes	10	kən'sɔmei	n. 清炖肉汤；肉煮的清汤
@@ -12879,15 +12879,15 @@ consonance	8	'kɒnsәnәns	n. 一致, 调和, 辅音韵	[医] 谐和
 consonancy	10	'kɔnsәnәnsi	n. 协和, 调和
 consonant	6	'kɒnsәnәnt	n. 辅音	a. 一致的, 调和的
 consonantal	10	.kɒnsә'næntl	a. 辅音的, 带辅音性质的, 辅音一样的
-consonants	10	ˈkɔnsənənts	n. 辅音, 子音( consonant的复数形式 ); 辅音字母
+consonants	6	ˈkɔnsənənts	n. 辅音, 子音( consonant的复数形式 ); 辅音字母
 consort	6	'kɒnsɒ:t	n. 配偶, 夫妻	vi. 陪伴, 结交, 符合	vt. 使结合
-consorted	10	ˈkɔnˌsɔ:tid	v. 结伴( consort的过去式和过去分词 ); 交往; 相称; 调和
+consorted	6	ˈkɔnˌsɔ:tid	v. 结伴( consort的过去式和过去分词 ); 交往; 相称; 调和
 consortia	7	kən'sɒti:əm	n. 公会, 银行团; （数家公司或银行联合组成的）财团, 联营企业( consortium的名词复数 )
-consorting	10	ˈkɔnˌsɔ:tɪŋ	v. 结伴( consort的现在分词 ); 交往; 相称; 调和
+consorting	6	ˈkɔnˌsɔ:tɪŋ	v. 结伴( consort的现在分词 ); 交往; 相称; 调和
 consortion	10	kən'sɔ:taɪən	n. 联盟, 结合
 consortium	4	kәn'sɒ:tjәm	n. 协会, 合伙, (国际性)财团	[经] 合作, 联合, 财团
-consortiums	10	kənˈsɔ:ti:əmz	n. （数家公司或银行联合组成的）财团, 联营企业( consortium的复数形式 )
-consorts	10	ˈkɔnˌsɔ:ts	n. 配偶( consort的名词复数 ); （演奏古典音乐的）一组乐师; 一组古典乐器; 一起	v. 结伴( consort的第三人称单数 ); 交往; 相称; 调和
+consortiums	4	kənˈsɔ:ti:əmz	n. （数家公司或银行联合组成的）财团, 联营企业( consortium的复数形式 )
+consorts	6	ˈkɔnˌsɔ:ts	n. 配偶( consort的名词复数 ); （演奏古典音乐的）一组乐师; 一组古典乐器; 一起	v. 结伴( consort的第三人称单数 ); 交往; 相称; 调和
 conspecific	9	,kɔnspi'sifik	a. 同种的
 conspectus	8	kәn'spektәs	n. 概观, 一览表, 大纲
 conspicuity	10	,kɔnspi'kju:әti	a. 显著的
@@ -12895,7 +12895,7 @@ conspicuous	4	kәn'spikjuәs	a. 显著的, 显眼的, 出众的
 conspicuous consumption	4	kənˈspikjuəs kənˈsʌmpʃən	n. 炫耀性消费, 挥霍; 摆阔性消费
 conspicuously	6	kən'spɪkjʊəslɪ	adv. 显著地, 超群地
 conspicuousness	10	kәnˊspikjuәsnis	n. 显着显眼
-conspiracies	10	kənˈspirəsiz	n. 阴谋, 密谋( conspiracy的名词复数 )
+conspiracies	4	kənˈspirəsiz	n. 阴谋, 密谋( conspiracy的名词复数 )
 conspiracy	4	kәn'spirәsi	n. 同谋, 阴谋, 阴谋集团	[法] 阴谋, 通谋, 共谋
 conspiracy theorist	4		阴谋论 (conspiracy theory的变形)
 conspiracy theory	4	kənˈspirəsi ˈθiəri	n. 阴谋论
@@ -12903,19 +12903,19 @@ conspiration	10	kənspɪ'reɪʃn	n. 合作, 协力; [废语]共谋, 阴谋, 密�
 conspirator	6	kәn'spirәtә	n. 同谋者, 阴谋者, 反叛者	[法] 共谋者, 阴谋家
 conspiratorial	7	kәn.spirә'tɒ:riәl	a. 阴谋的, 阴谋者的	[法] 阴谋的, 共谋的
 conspiratorially	8		adv. conspiratorial的变形
-conspirators	10	kənˈspɪərətəz	n. 共谋者, 阴谋家( conspirator的复数形式 )
+conspirators	6	kənˈspɪərətəz	n. 共谋者, 阴谋家( conspirator的复数形式 )
 conspiratress	10	kәn'spirәtris	n. 女性共谋者(阴谋者, 谋叛者)
 conspire	5	kәn'spaiә	vi. 阴谋, 协力, 共谋	vt. 图谋
-conspired	10	kənˈspaiəd	v. 密谋( conspire的过去式和过去分词 ); 搞阴谋; （事件等）巧合; 共同导致
+conspired	5	kənˈspaiəd	v. 密谋( conspire的过去式和过去分词 ); 搞阴谋; （事件等）巧合; 共同导致
 conspirer	10	kəns'paɪərə	策划阴谋者
-conspires	10	kənˈspaiəz	v. 密谋( conspire的第三人称单数 ); 搞阴谋; （事件等）巧合; 共同导致
-conspiring	10	kənˈspaiərɪŋ	v. 密谋( conspire的现在分词 ); 搞阴谋; （事件等）巧合; 共同导致
+conspires	5	kənˈspaiəz	v. 密谋( conspire的第三人称单数 ); 搞阴谋; （事件等）巧合; 共同导致
+conspiring	5	kənˈspaiərɪŋ	v. 密谋( conspire的现在分词 ); 搞阴谋; （事件等）巧合; 共同导致
 conspirito	10	kɔn'spiritәu	[意][音]热烈地； 激昂地, 精神饱满地
 conspue	10	kәn'spju:	vt. 公然抨击, 唾弃
 constable	3	'kʌnstәbl	n. 治安官, 警官, 总管	[法] 警察, 警官, 巡警
-constables	10	ˈkɔnstəbəlz	n. <英>警察( constable的复数形式 )
+constables	3	ˈkɔnstəbəlz	n. <英>警察( constable的复数形式 )
 constabular	10	kәn'stæbjjlә(r)	a. 警察的, 保安队的
-constabularies	10	kənˈstæbjʊləri:z	n. （某地区、国家的）警察部队( constabulary的复数形式 )
+constabularies	7	kənˈstæbjʊləri:z	n. （某地区、国家的）警察部队( constabulary的复数形式 )
 constabulary	7	kәn'stæbjulәri	a. 警察的, 警官的	n. 警官队, 警察
 constance	4	'kɔnstәns	n. 康士坦茨湖（位于瑞士、德国和奥地利交界处）
 constancy	7	'kɒnstәnsi	n. 坚定不移, 持久不变
@@ -12941,18 +12941,18 @@ consternate	10	'kɒnstәneit	vt. 使惊愕, 使惊恐
 consternation	6	.kɒnstә'neiʃәn	n. 惊愕, 恐怖, 惊惶失措
 constipate	8	'kɒnstipeit	vt. 使秘结, 使便秘, 使迟钝	vi. 便秘
 constipated	8	'kɔnstipeitid	a. [医]患便秘症的
-constipates	10	ˈkɔnstipeits	v. 便秘( constipate的第三人称单数 )
-constipating	10	ˈkɔnstipeitɪŋ	v. 便秘( constipate的现在分词 )
+constipates	8	ˈkɔnstipeits	v. 便秘( constipate的第三人称单数 )
+constipating	8	ˈkɔnstipeitɪŋ	v. 便秘( constipate的现在分词 )	vt. 使秘结, 使便秘, 使迟钝	vi. 便秘
 constipation	6	.kɒnsti'peiʃәn	n. 便秘, 秘结	[医] 便秘
-constituencies	10	kənˈstɪtʃu:ənsi:z	n. （选举国会议员的）选区( constituency的名词复数 ); 选区的全体选民; （政客或政党的）支持者; 赞助者
+constituencies	3	kənˈstɪtʃu:ənsi:z	n. （选举国会议员的）选区( constituency的名词复数 ); 选区的全体选民; （政客或政党的）支持者; 赞助者
 constituency	3	kәn'stitjuәnsi	n. 选民, 顾客, 读者	[法] 选区, 全体选民, 选区内的选民
 constituent	4	kәn'stitjuәnt	n. 成分, 选民, 构成物	a. 构成的, 组织的, 选举的
 constituent assembly	4	kənˈstitjuənt əˈsembli	n. 制定或修改宪法的国民代表大会
 constitute	3	kәn'stitjut	vt. 构成, 组成, 任命	[建] 构造, 组成
 constitute a danger	3		构成威胁
 constitute an obstacle	3		构成障碍
-constituted	7	ˈkɔnstitju:tid	v. 建立( constitute的过去式和过去分词 ); 指定; （合法或正式地）成立; 构成
-constituting	10	ˈkɔnstitju:tɪŋ	v. 建立( constitute的现在分词 ); 指定; （合法或正式地）成立; 构成
+constituted	3	ˈkɔnstitju:tid	v. 建立( constitute的过去式和过去分词 ); 指定; （合法或正式地）成立; 构成
+constituting	3	ˈkɔnstitju:tɪŋ	v. 建立( constitute的现在分词 ); 指定; （合法或正式地）成立; 构成
 constitution	3	.kɒnsti'tju:ʃәn	n. 构成, 宪法, 体格	[医] 体质; 结构, 组织
 constitution day	3		n. 行宪纪念日
 constitution state	3		宪法州（美国康涅狄格州别名，另一别名为肉豆蔻州Nutmeg State）
@@ -12964,35 +12964,35 @@ constitutionalist	8	-ist	n. 立宪主义者, 拥护宪政者
 constitutionality	7	'kɔnsti,tju:ʃә'nælәti	n. 合宪法性	[法] 符合宪法, 合宪性, 立宪
 constitutionally	6	,kɔnsti'tju:ʃәnәli	adv. 本质地, 天生, 体质上
 constitutionals	10	ˌkɔnstɪˈtu:ʃənəlz	n. 合宪法性( constitutional的复数形式 )
-constitutions	10	kɒnstɪt'ju:ʃnz	n. 组成( constitution的复数形式 ); 宪法; 体格; 构成方式
+constitutions	3	kɒnstɪt'ju:ʃnz	n. 组成( constitution的复数形式 ); 宪法; 体格; 构成方式
 constitutive	7	'kɔnstitju:tiv	a. 有设立权的, 有制定权的, 组成的, 基本的	n. 要素
 constitutor	10	'kɒnstitju:tә	n. 构成者, 组织者, 制定者
 constrain	4	kәn'strein	vt. 强迫, 限制, 关押
-constrained	8	kәn'streind	a. 被强迫的, 被约束的, 不舒服的
+constrained	4	kәn'streind	a. 被强迫的, 被约束的, 不舒服的
 constrainedly	10	kәn'streinidli	adv. 强制地, 不自然地, 勉强地
-constraining	8	kənˈstreinɪŋ	v. 强迫( constrain的现在分词 ); 强使; 限制; 约束
-constrains	10	kənˈstreinz	v. 强迫( constrain的第三人称单数 ); 强使; 限制; 约束
+constraining	4	kənˈstreinɪŋ	v. 强迫( constrain的现在分词 ); 强使; 限制; 约束
+constrains	4	kənˈstreinz	v. 强迫( constrain的第三人称单数 ); 强使; 限制; 约束
 constraint	3	kәn'streint	n. 强制, 约束	[计] 约束
-constraints	10	kən'streɪnt	n. 强制( constraint的复数形式 ); 限制; 约束
+constraints	3	kən'streɪnt	n. 强制( constraint的复数形式 ); 限制; 约束
 constrict	6	kәn'strikt	vt. 压缩, 束紧, 使收缩	vi. 收缩
-constricted	8	'kənstriktid	v. 压缩, 压紧, 使收缩( constrict的过去式和过去分词)
-constricting	8	kənst'rɪktɪŋ	v. 压缩, 压紧, 使收缩( constrict的现在分词 )
+constricted	6	'kənstriktid	v. 压缩, 压紧, 使收缩( constrict的过去式和过去分词)
+constricting	6	kənst'rɪktɪŋ	v. 压缩, 压紧, 使收缩( constrict的现在分词 )
 constriction	7	kәn'strikʃәn	n. 压缩, 收缩, 紧压的感觉	[医] 狭窄, 缩窄; 紧窄感
-constrictions	10	kənˈstrɪkʃənz	n. 压缩( constriction的复数形式 ); 紧压的感觉; 束紧; 压缩物
+constrictions	7	kənˈstrɪkʃənz	n. 压缩( constriction的复数形式 ); 紧压的感觉; 束紧; 压缩物
 constrictive	9	kәn'striktiv	a. 紧缩的, 收缩的, 压缩性的	[医] 狭窄的, 缩窄的
 constrictor	8	kәn'striktә	n. 使压缩的东西, 缩肌, 大蟒	[医] 缩窄器; 缩肌
-constricts	10	kənˈstrikts	n. 压缩, 压紧, 使收缩( constrict的名词复数 )	v. 压缩, 压紧, 使收缩( constrict的第三人称单数 )
+constricts	6	kənˈstrikts	n. 压缩, 压紧, 使收缩( constrict的名词复数 )	v. 压缩, 压紧, 使收缩( constrict的第三人称单数 )
 constringe	8	kәn'strindʒ	vt. 压缩, 使收缩, 使收敛
-constringed	10	kənˈstrindʒd	v. 使收缩, 使收敛, 压缩( constringe的过去式和过去分词 )
+constringed	8	kənˈstrindʒd	v. 使收缩, 使收敛, 压缩( constringe的过去式和过去分词 )
 constringency	10	kәn'strindʒәnsi	n. 收缩, 收敛
 constringent	10	kәn'strindʒәnt	a. 引起收缩的, 收敛性的
-constringes	10	kənˈstrindʒz	v. 使收缩, 使收敛, 压缩( constringe的第三人称单数 )
-constringing	10	kənˈstrindʒɪŋ	v. 使收缩, 使收敛, 压缩( constringe的现在分词 )
+constringes	8	kənˈstrindʒz	v. 使收缩, 使收敛, 压缩( constringe的第三人称单数 )
+constringing	8	kənˈstrindʒɪŋ	v. 使收缩, 使收敛, 压缩( constringe的现在分词 )
 construable	10	kәn'stru:әbl	a. 能解释的
 construal	10	kәn'stru:әl	n. (对事实、资料等作出的)解释,说明
 construct	3	kәn'strʌkt	vt. 构造, 建造, 对...进行构思, 作图	n. 构成物
 construct a theory	3		建立理论,创立学说
-constructed	7	kənˈstrʌktid	v. 修建( construct的过去式和过去分词 ); 构成; 组成; （按照数学规则）编制
+constructed	3	kənˈstrʌktid	v. 修建( construct的过去式和过去分词 ); 构成; 组成; （按照数学规则）编制
 constructer	10	kən'strʌktər	n. 建设者; 设计者; 营造商
 construction	2	kәn'strʌkʃәn	n. 建筑, 构造, 建筑物	[化] 施工
 construction industry	2	kənˈstrʌkʃən ˈindəstri	建筑工业
@@ -13009,9 +13009,9 @@ constructivism	7	kәn'strʌktivizm	n. 构成主义, 构成派舞美艺术
 constructivist	7	kәn'strʌktivist	n. 构成派造型艺术家
 constructor	8	kәn'strʌktә	n. 建造者, 造船技师	[计] 结构符, 构造符, 构造器, 构造程序, 构造操作
 construe	5	kәn'stru:	vt. 解释, 分析, 对...逐字直译	vi. 作句法分析	n. 直译
-construed	10	kənˈstru:d	v. 解释（陈述、行为等）( construe的过去式和过去分词 ); 翻译, 作句法分析
-construes	10	kənˈstru:z	v. 解释（陈述、行为等）( construe的第三人称单数 ); 翻译, 作句法分析
-construing	10	kənˈstru:ɪŋ	v. 解释（陈述、行为等）( construe的现在分词 ); 翻译, 作句法分析
+construed	5	kənˈstru:d	v. 解释（陈述、行为等）( construe的过去式和过去分词 ); 翻译, 作句法分析
+construes	5	kənˈstru:z	v. 解释（陈述、行为等）( construe的第三人称单数 ); 翻译, 作句法分析
+construing	5	kənˈstru:ɪŋ	v. 解释（陈述、行为等）( construe的现在分词 ); 翻译, 作句法分析
 consubstantial	9	.kɒnsәb'stænʃәl	a. 同质的, 同体的
 consubstantiate	10	.kɒnsәb'stænʃieit	vt. 使成同体	vi. 成为同体, 宣称信奉同体论
 consuetude	10	'kɒnswitju:d	n. 习俗, 惯例	[经] 惯例
@@ -13021,32 +13021,32 @@ consul	6	'kɒnsәl	n. 领事, 执政官	[经] 领事
 consulage	10	'kɔnsjulidʒ	n. 签证手续费, 领事签证费
 consular	7	'kɒnsjulә	a. 领事的	[经] 领事的
 consulate	6	'kɒnsjulit	n. 领事, 领事任期, 领事馆	[经] 领事馆
-consulates	10	ˈkɔnsjulits	n. 领事馆( consulate的复数形式 )
-consuls	10	ˈkɔnsəlz	n. 领事( consul的复数形式 ); （古罗马共和国时期）执政官 （古罗马共和国及其军队的最高首长, 同时共有两位
+consulates	6	ˈkɔnsjulits	n. 领事馆( consulate的复数形式 )	n. 领事, 领事任期, 领事馆	[经] 领事馆
+consuls	6	ˈkɔnsəlz	n. 领事( consul的复数形式 ); （古罗马共和国时期）执政官 （古罗马共和国及其军队的最高首长, 同时共有两位
 consulship	10	'kɒnsәlʃip	n. 领事的职位, 领事的任期	[法] 领事的职位或任期
 consult	3	kәn'sʌlt	vi. 商讨, 商量, 协商, 会诊	vt. 向...请教, 查阅, 考虑
 consult a doctor	3		找医生诊治
 consult with	3		协商, 商量
-consultancies	10	kənˈsʌltnsi:z	n. 顾问（工作）( consultancy的复数形式 )
+consultancies	4	kənˈsʌltnsi:z	n. 顾问（工作）( consultancy的复数形式 )
 consultancy	4		n. 商量, 协商, 磋商, 会诊, 与...商量, 咨询, 请教, 找(医生)看病, 查阅, 考虑	[经] 咨询业务, 咨询服务
 consultant	3	kәn'sʌltәnt	n. 顾问, 征询意见者	[医] 顾问医师
-consultants	10	kən'sʌltənts	n. 顾问( consultant的复数形式 ); 高级顾问医生, 会诊医生
+consultants	3	kən'sʌltənts	n. 顾问( consultant的复数形式 ); 高级顾问医生, 会诊医生
 consultation	3	.kɒnsәl'teiʃәn	n. 请教, 咨询, 磋商会	[医] 会诊
-consultations	10	ˌkɔnsəlˈteɪʃənz	n. 磋商（会议）( consultation的复数形式 ); 商讨会; 协商会; 查找
+consultations	3	ˌkɔnsəlˈteɪʃənz	n. 磋商（会议）( consultation的复数形式 ); 商讨会; 协商会; 查找
 consultative	4	kәn'sʌltәtiv	a. 商议的, 协议的, 咨询的	[法] 咨询的, 商议的, 协议的
 consultatory	10	kәn'sʌltәtәri	a. 咨询的
-consulted	10	kənˈsʌltid	v. 商议, 商量( consult的过去式和过去分词 ); 请教; 翻阅; 求教于
+consulted	3	kənˈsʌltid	v. 商议, 商量( consult的过去式和过去分词 ); 请教; 翻阅; 求教于
 consultee	10	,kɔnsʌl'ti:	n. 被商量者, 顾问
 consulter	10	kәn'sʌltә(r)	n. 向人商量者, 查阅者
-consulting	4	kәn'sʌltiŋ	a. 商议的, 咨询的, 任专职顾问的
-consulting company	4		咨询公司，顾问公司；点子公司
-consulting firm	4		咨询公司
+consulting	3	kәn'sʌltiŋ	a. 商议的, 咨询的, 任专职顾问的
+consulting company	3		咨询公司，顾问公司；点子公司
+consulting firm	3		咨询公司
 consultive	10	kәn'sʌltiv	a. 咨询的
 consultor	10	kən'səltə	顾问, 顾问神父
-consults	10	kənˈsʌlts	v. 商议, 商量( consult的第三人称单数 ); 请教; 翻阅; 求教于
+consults	3	kənˈsʌlts	v. 商议, 商量( consult的第三人称单数 ); 请教; 翻阅; 求教于
 consumable	8	kәn'sju:mәbl	a. 可消耗的	n. 消耗品
 consume	3	kәn'sju:m	vt. 消耗, 消费, 消灭	vi. 耗尽, 毁灭
-consumed	9		a. 充满的；对…著迷的
+consumed	3		a. 充满的；对…著迷的
 consumedly	10	kәn'sju:midli	adv. 过量地, 非常
 consumer	2	kәn'sju:mә	n. 消费者	[经] 消费者, 用户
 consumer durable	5		耐用消费品
@@ -13061,14 +13061,14 @@ consumerist	8	kən'su:mərɪst	用户至上主义者, 主张消费主义的人
 consumeristic	10	kən,su:mə'ristik	a. 消费主义的
 consumerization	10	kәn,sju:mәrai'zeiʃәn; -ri'z-	n. 消费化,鼓励促进消费
 consumership	10	kən'sjuːməʃɪp	n. 购买力; 消费者; 购买；消费
-consumes	10	kənˈsju:mz	v. 消耗( consume的第三人称单数 ); 烧毁; 大吃; 使充满（强烈的感情）
-consuming	7	kәn'su:miŋ	a. 消费的
+consumes	3	kənˈsju:mz	v. 消耗( consume的第三人称单数 ); 烧毁; 大吃; 使充满（强烈的感情）
+consuming	3	kәn'su:miŋ	a. 消费的
 consumingly	10	kən'sju:mɪŋlɪ	adv. 强烈地
 consummate	6	'kɒnsәmeit	vt. 完成, 使完美	a. 无上的, 至上的, 完美的
-consummated	10	ˈkɔnsəˌmeɪtid	v. 使结束( consummate的过去式和过去分词 ); 使完美; 完婚; （婚礼后的）圆房
+consummated	6	ˈkɔnsəˌmeɪtid	v. 使结束( consummate的过去式和过去分词 ); 使完美; 完婚; （婚礼后的）圆房
 consummately	9	'kɑnsəmɪtli	adv. 完成地, 至上地
-consummates	10	ˈkɔnsəˌmeɪts	n. 使结束( consummate的名词复数 ); 使完美; 完婚; （婚礼后的）圆房	v. 使结束( consummate的第三人称单数 ); 使完美; 完婚; （婚礼后的）圆房
-consummating	10	ˈkɔnsəˌmeɪtɪŋ	v. 使结束( consummate的现在分词 ); 使完美; 完婚; （婚礼后的）圆房
+consummates	6	ˈkɔnsəˌmeɪts	n. 使结束( consummate的名词复数 ); 使完美; 完婚; （婚礼后的）圆房	v. 使结束( consummate的第三人称单数 ); 使完美; 完婚; （婚礼后的）圆房
+consummating	6	ˈkɔnsəˌmeɪtɪŋ	v. 使结束( consummate的现在分词 ); 使完美; 完婚; （婚礼后的）圆房
 consummation	7	.kɒnsә'meiʃәn	n. 完成, 成就, 圆满成功	[法] 完成, 结果, 完美
 consummative	10	'kɔnsәmeitiv	a. (能)使最终得以实现的, 最后完成的, 使完婚的
 consummator	10	'kɔnsʌmeitә	n. 完成者
@@ -13077,7 +13077,7 @@ consummerism	10	kәnˊsjuːmәrizәm	n. 消费主义
 consumption	3	kәn'sʌmpʃәn	n. 消费, 消费量, 痨病	[化] 消耗量; 耗量
 consumptions	10	kənˈsʌmpʃənz	n. 消费( consumption的名词复数 ); 肺病; 耗尽; [医学]消耗性疾病
 consumptive	8	kәn'sʌmptiv	a. 消费的, 浪费的, 消耗性的	n. 肺病患者
-consumptives	10	kən'sʌm(p)tɪv	a. 消耗性的；浪费的；肺病的	n. 肺病患者；痨病患者
+consumptives	8	kən'sʌm(p)tɪv	a. 消耗性的；浪费的；肺病的	n. 肺病患者；痨病患者
 contabescence	10	,kɔntә'besns	n. 雄蕊萎缩
 contact	2	'kɒntækt	n. 联系, 交际, 熟人, 接触	vi. 接触, 联系	vt. 使接触
 contact binary	5	ˈkɔntækt ˈbaɪnəri:	相接双星
@@ -13086,11 +13086,11 @@ contact lens	3	ˈkɔntækt lenz	n. 接触镜; 隐形镜
 contact print	3	ˈkɔntækt print	n. 接触印相照片
 contact sport	2	ˈkɔntækt spɔ:t	身体接触项目（足球、摔跤等）
 contactant	10	kәn'tæktәnt	n. 接触性过敏原
-contacted	10	ˈkɔntæktid	v. 联络（通过电话或信件）( contact的过去式和过去分词 ); 使接触; 与（某人）接触（或交往）
+contacted	2	ˈkɔntæktid	v. 联络（通过电话或信件）( contact的过去式和过去分词 ); 使接触; 与（某人）接触（或交往）
 contactee	10	,kɔntæk'ti:	n. 被接触者(尤指被所谓飞碟上的外星人所接触者)
 contactile	10	kәn'tæktil	接触的
 contactor	10	'kɒntæktә	n. 接触器	[化] 接触器
-contacts	8		n. 联系人；联络方式；触体（contact的复数形式）
+contacts	2		n. 联系人；联络方式；触体（contact的复数形式）
 contadina	10	kɔntә'di:nә	n. 农妇
 contadino	10	kɔntә'di:no	n. 农夫
 contagion	7	kәn'teidʒәn	n. 触染, 触染病, 蔓延, 歪风	[医] 接触传染; 接触染物
@@ -13102,7 +13102,7 @@ contagium	10	kәn'teidʒiәm	n. 接触传染物	[医] (接)触(传)染物
 contain	1	kәn'tein	vt. 包含, 容纳, 控制	vi. 自制
 contain oneself	5		克制自己,忍耐
 containable	9		a. 可控制的；可容纳的
-contained	7	kәn'teind	a. 泰然自若的, 从容的；被控制的
+contained	1	kәn'teind	a. 泰然自若的, 从容的；被控制的
 containedly	10	-'teinidli	adv. 泰然自若地, 从容不迫地
 container	3	kәn'teinә	n. 容器, 集装箱	[化] 集装箱; 贮存箱; 容器(任何一种)
 container ship	3	kənˈteinə ʃip	n. 货柜船，集装箱运货船
@@ -13116,15 +13116,15 @@ containerizes	10	kənˈteinəraiziz	v. 用集装箱装运（货物）( container
 containerizing	10	kənˈteinəraizɪŋ	v. 用集装箱装运（货物）( containerize的现在分词 ); 使（某处）集装箱化
 containerport	10	kәn'teinәpɔ:t	n. 集装箱货港
 containership	10	kәn'teinәʃip	n. 集装箱船
-containing	9		n. 包含
+containing	1		n. 包含
 containment	5	kәn'teinmәnt	n. 抑制, 牵制, 遏制	[法] 抑制, 牵制, 遏制
-containments	10	kən'teɪnm(ə)nt	n. 包含；牵制；容量；密闭度
+containments	5	kən'teɪnm(ə)nt	n. 包含；牵制；容量；密闭度
 contaminant	5	kәn'tæminәnt	n. 污染物, 沾染物	[计] 污染物
-contaminants	8	kən'tæmɪnənts	n. 污染物, 致污物( contaminant的名词复数 )
+contaminants	5	kən'tæmɪnənts	n. 污染物, 致污物( contaminant的名词复数 )
 contaminate	5	kәn'tæmineit	vt. 弄污, 弄脏, 污染, 毒害	[化] 污染
 contaminated	5	kәn'tæmineitid	a. 受污染的；弄脏的
-contaminates	10	kənˈtæmineits	v. 把…弄脏, 污染( contaminate的第三人称单数 ); 玷污, 毒害, 腐蚀（人的思想或品德）
-contaminating	9	kənˈtæmineitɪŋ	v. 把…弄脏, 污染( contaminate的现在分词 ); 玷污, 毒害, 腐蚀（人的思想或品德）
+contaminates	5	kənˈtæmineits	v. 把…弄脏, 污染( contaminate的第三人称单数 ); 玷污, 毒害, 腐蚀（人的思想或品德）
+contaminating	5	kənˈtæmineitɪŋ	v. 把…弄脏, 污染( contaminate的现在分词 ); 玷污, 毒害, 腐蚀（人的思想或品德）
 contamination	4	kәn.tæmi'neiʃәn	n. 污染, 污物	[化] 污染; 沾污
 contaminative	10	kәn'tæmineitiv	a. 污染的, 弄脏了的
 contaminator	10	kәn'tæmineitә	n. 污染物, 沾染物
@@ -13134,15 +13134,15 @@ contd	10	'kɒntɪd	abbr. contained 包含的; continued 继续的, 延续的
 conte	9	kuŋt	n. 短篇小说
 conteben	10	kɔn'ti:ben	缩氨基硫脲, 氨硫脲（抗结核药）； 结核安, 替比昂
 contemn	8	kәn'tem	vt. 侮辱, 蔑视
-contemned	10	kənˈtemd	v. 侮辱, 蔑视( contemn的过去式和过去分词 )
-contemning	10	kənˈtemɪŋ	v. 侮辱, 蔑视( contemn的现在分词 )
+contemned	8	kənˈtemd	v. 侮辱, 蔑视( contemn的过去式和过去分词 )
+contemning	8	kənˈtemɪŋ	v. 侮辱, 蔑视( contemn的现在分词 )
 contemnor	8		谴责者, 宣判者
-contemns	10	kənˈtemz	v. 侮辱, 蔑视( contemn的第三人称单数 )
+contemns	8	kənˈtemz	v. 侮辱, 蔑视( contemn的第三人称单数 )
 contemplable	10	kәn'templәbәl	a. 沉思的,能够被构思的
 contemplate	3	'kɒntempleit	vt. 注视, 沉思, 盘算	vi. 冥思苦想
-contemplated	9		a. 预期的
-contemplates	10	ˈkɔntempleits	v. 深思, 细想, 仔细考虑( contemplate的第三人称单数 ); 注视
-contemplating	10	ˈkɔntempleitɪŋ	v. 深思, 细想, 仔细考虑( contemplate的现在分词 ); 注视
+contemplated	3		a. 预期的
+contemplates	3	ˈkɔntempleits	v. 深思, 细想, 仔细考虑( contemplate的第三人称单数 ); 注视
+contemplating	3	ˈkɔntempleitɪŋ	v. 深思, 细想, 仔细考虑( contemplate的现在分词 ); 注视
 contemplation	6	.kɒntem'pleiʃәn	n. 注视, 沉思, 盘算	[法] 默察, 意图, 期待
 contemplative	6	'kɒntempleitiv	a. 沉思的, 爱默想的, 冥想的	[医] 沉思的
 contemplatively	9		adv. contemplative的变形
@@ -13166,25 +13166,25 @@ contemptuous	6	kәn'temptʃuәs	a. 轻蔑的, 鄙视的, 瞧不起人的
 contemptuously	7		adv. 轻蔑地
 contend	3	kәn'tend	vi. 奋斗, 斗争, 竞争	vt. 为...斗争
 contend with	3	kənˈtend wið	与（某人）竞争; 与（某事物）抗争，苦于应付; 争执
-contended	10	kənˈtendid	v. 争夺( contend的过去式和过去分词 ); 竞争; 搏斗; 争斗
+contended	3	kənˈtendid	v. 争夺( contend的过去式和过去分词 ); 竞争; 搏斗; 争斗
 contender	4	kәn'tendә(r)	n. 参赛者, 争论者, 斗争者, 竞争者
-contenders	10	kənˈtendəz	n. （冠军）争夺者, 竞争者( contender的复数形式 )
-contending	7		[计] 争先的
-contends	10	kənˈtendz	v. 争夺( contend的第三人称单数 ); 竞争; 搏斗; 争斗
+contenders	4	kənˈtendəz	n. （冠军）争夺者, 竞争者( contender的复数形式 )
+contending	3		[计] 争先的
+contends	3	kənˈtendz	v. 争夺( contend的第三人称单数 ); 竞争; 搏斗; 争斗
 content	2	kәn'tent	n. 内容, 满足, 意义, 要旨	a. 满足的, 满意的	vt. 使...满足, 使...安心	[计] 内容
 content oneself with	5		对…感到满意,甘愿
 content word	2	ˈkɔntent wə:d	实义词
-contented	6	kәn'tentid	a. 满足的, 心安的
+contented	2	kәn'tentid	a. 满足的, 心安的
 contentedly	7		adv. 满足地；安心地
 contentedness	10	kәnˊtentidnis	n. 满足;安份
 contention	4	kәn'teinʃәn	n. 争论, 争辩, 所持的论点	[计] 争用
-contentions	10	kən'tenʃnz	n. 竞争( contention的复数形式 ); 争夺; 争论; 论点
+contentions	4	kən'tenʃnz	n. 竞争( contention的复数形式 ); 争夺; 争论; 论点
 contentious	5	kәn'tenʃәs	a. 好争吵的, 爱争论的, 有异议的	[法] 诉讼的, 争执的, 引起争论的
 contentiousness	8		n. contentious的变形
 contentive	10	'kɔntentiv	实质的（Bach 用语）
 contentless	9		content的变形
 contentment	6	kәn'tentmәnt	n. 满足, 使人满意的事物, 满意
-contents	8	'kɒntents	n. 目录	[计] 目录
+contents	2	'kɒntents	n. 目录	[计] 目录
 conterbrace	10	'kәuntәbreis	副撑臂, 副对角撑
 conterminal	10	kɔn'tә:minl	a. 有共同边界的, 在共同边界内的, 相连的, 邻接的
 conterminous	9	kɔn'tә:minәs	a. 相接的, 连接的, 有共同边界的, 在共同边界内的
@@ -13195,17 +13195,17 @@ contest against	3		争夺
 contest with	3		争夺
 contestable	8	kәn'testәbl	a. 可争的, 争论的
 contestant	5	kәn'testәnt	n. 竞争者	[法] 争辩者, 竞争者
-contestants	10	kənˈtestənts	n. 竞争者, 参赛者( contestant的复数形式 )
+contestants	5	kənˈtestənts	n. 竞争者, 参赛者( contestant的复数形式 )
 contestation	7	kɒntes'teiʃәn	n. 争论, 竞赛
-contested	6	kənˈtestid	v. 争夺, 竞争( contest的过去式和过去分词 ); 争辩, 提出异议
+contested	3	kənˈtestid	v. 争夺, 竞争( contest的过去式和过去分词 ); 争辩, 提出异议
 contestee	10	,kɔntes'ti:	n. 受其他竞选人挑战的候选人	[法] 受挑战的候选人
-contesting	8		[法] 争执中的
-contests	10	kənˈtests	v. 争夺, 竞争( contest的第三人称单数 ); 争辩, 提出异议
+contesting	3		[法] 争执中的
+contests	3	kənˈtests	v. 争夺, 竞争( contest的第三人称单数 ); 争辩, 提出异议
 contetx	10	kәnˊteks	n. 上下文
 context	2	'kɒntekst	n. 上下文, 背景, 来龙去脉	n. 上下文	[计] 上下文
 context of use	2		使用情境
 contextless	10	'kɔntekstlis	a. 无上下文的, 无来龙去脉的,无连贯性的
-contexts	10	'kɒnteksts	n. 上下文( context的复数形式 ); 背景; 投资环境; 设备场境
+contexts	2	'kɒnteksts	n. 上下文( context的复数形式 ); 背景; 投资环境; 设备场境
 contextual	5	kɒn'tekstjuәl	a. 上下文的, 前后关系的
 contextualise	9	kən'tekstjuəlaiz	vt. [主英国英语] =contextualize
 contextuality	10	kən'tekstʃʊəlɪtɪ	文脉性
@@ -13234,16 +13234,16 @@ continentalism	10	.kɒnti'nentәlizm	n. 大陆主义, 大陆特性
 continentalist	10	,kɔnti'nentәlist	n. (尤指欧洲的)大陆主义鼓吹者(或支持者)
 continentality	10	,kɔntinәn'tæliti	n. 陆性率
 continentalize	10	.kɒnti'nentәlaiz	vt. 使大陆化
-continentals	10	ˌkɔntəˈnentlz	n. （欧洲）大陆人( continental的复数形式 )
+continentals	4	ˌkɔntəˈnentlz	n. （欧洲）大陆人( continental的复数形式 )
 continently	10	'kɒntɪnəntlɪ	adv. 节制地, 柔和地
-continents	10	ˈkɔntinənts	n. 洲, 大陆( continent的复数形式 ); 欧洲大陆（不包括英国和爱尔兰）
+continents	3	ˈkɔntinənts	n. 洲, 大陆( continent的复数形式 ); 欧洲大陆（不包括英国和爱尔兰）
 contingence	10	kәn'tindʒәns	n. 接触
 contingency	5	kәn'tindʒәnsi	n. 偶然性, 可能性, 意外事故	[经] 意外事故, 意外开支, 偶然事故
 contingency fee	5		（美国）成功酬金（胜诉才付给律师）
 contingency plan	5	kənˈtɪndʒənsi: plæn	应急方案，应急计划
 contingent	5	kәn'tindʒәnt	a. 或许发生的, 附随的, 偶然发生的	n. 偶然事件, 分遣队
 contingently	9	kən'tɪndʒəntlɪ	adv. 偶发地, 临时地
-contingents	10	kənˈtindʒənts	n. （志趣相投、尤指来自同一地方的）一组与会者( contingent的复数形式 ); 代表团; （军队的）分遣队; 小分队
+contingents	5	kənˈtindʒənts	n. （志趣相投、尤指来自同一地方的）一组与会者( contingent的复数形式 ); 代表团; （军队的）分遣队; 小分队
 continua	9	kәn'tinjjә	continuum 的复数
 continual	5	kәn'tinjuәl	a. 持续不断的, 继续的	[建] 连续的
 continually	4	kәn'tinjuәli	adv. 不断地, 频繁地
@@ -13251,17 +13251,17 @@ continuance	6	kәn'tinjuәns	n. 继续, 停留, 持续	[法] 继续, 延续, 诉
 continuant	10	kәn'tinjuәnt	a. 持续音的	n. 持续音
 continuate	10	kәn'tinjueit	a. 持续的, 不间断的
 continuation	4	kәn.tinju'eiʃәn	n. 继续, 续集, 补编	[医] 连续
-continuations	10	kənˌtɪnju:ˈeʃənz	n. 继续( continuation的复数形式 ); 连续; 持续; 延长部分
+continuations	4	kənˌtɪnju:ˈeʃənz	n. 继续( continuation的复数形式 ); 连续; 持续; 延长部分
 continuative	10	kәn'tinjuәtiv	a. 继续的
 continuator	10	kәn'tinjuәtә	n. 继续者
 continue	1	kәn'tinju:	vi. 继续, 延续, 延长	vt. 使继续, 使延长
 continue with	1		继续进行着
-continued	3	kәn'tinju:d	a. 继续的, 延续的	[医] 连续的
+continued	1	kәn'tinju:d	a. 继续的, 延续的	[医] 连续的
 continued fraction	3	kənˈtinju:d ˈfrækʃən	连分数
-continued story	3		连载小说
-continuing	3	kәn'tinjuiŋ	a. 继续的, 持续的, 连续的	[法] 继续的, 连续的, 持续的
-continuing education	3	kənˈtinjuiŋ ˌedju:ˈkeiʃən	继续教育
-continuities	10	ˌkɔntiˈnjuitiz	n. 连续（性）( continuity的名词复数 ); （逻辑上的）连接; [数学]连续性; （电影或电视节目场景中服装、物体
+continued story	1		连载小说
+continuing	1	kәn'tinjuiŋ	a. 继续的, 持续的, 连续的	[法] 继续的, 连续的, 持续的
+continuing education	1	kənˈtinjuiŋ ˌedju:ˈkeiʃən	继续教育
+continuities	4	ˌkɔntiˈnjuitiz	n. 连续（性）( continuity的名词复数 ); （逻辑上的）连接; [数学]连续性; （电影或电视节目场景中服装、物体
 continuity	4	.kɒnti'nju:iti	n. 连续性	[化] 连续性
 continuo	8	kәn'tinjuәu	n. 键盘乐器的低音部
 continuous	3	kәn'tinjuәs	a. 连续的, 继续的, 连续不断的	[计] 连续的
@@ -13274,21 +13274,21 @@ conto	10	'kɔntәu	n. (葡萄牙的)货币计算单位
 contoid	10	'kɔntɔid	n. 像辅音的声音	a. 像辅音的
 contorniate	10	kәn'tɔ:niәt	a. 边缘内有槽的
 contort	7	kәn'tɒ:t	vt. 扭弯, 曲解	vi. 扭弯
-contorted	8	kәn'tɔ:tid	a. 弯曲的, 扭曲的
-contorting	10	kənˈtɔ:tɪŋ	v. 扭曲, 扭弯( contort的现在分词 )
+contorted	7	kәn'tɔ:tid	a. 弯曲的, 扭曲的
+contorting	7	kənˈtɔ:tɪŋ	v. 扭曲, 扭弯( contort的现在分词 )
 contortion	8	kәn'tɒ:ʃәn	n. 扭弯, 扭歪, 曲解	[医] 扭歪, 扭转
 contortionist	9	kәn'tɔ:ʃәnist	n. 善作柔体表演的杂技演员
-contortionists	10	kənˈtɔ:ʃənists	n. 柔术[柔软体操]演员( contortionist的复数形式 )
+contortionists	9	kənˈtɔ:ʃənists	n. 柔术[柔软体操]演员( contortionist的复数形式 )
 contortive	10	kәn'tɒ:tiv	a. 扭歪的, 曲解的
-contorts	10	kənˈtɔ:ts	v. 扭曲, 扭弯( contort的第三人称单数 )
+contorts	7	kənˈtɔ:ts	v. 扭曲, 扭弯( contort的第三人称单数 )
 contour	5	'kɒntuә	n. 轮廓	vt. 画轮廓	a. 显示轮廓的	[计] 轮廓
 contour feather	5	ˈkɔnˌtʊə ˈfeðə	廓羽, 正羽
 contour pen	5		n. 曲线笔
 contour sheet	5	ˈkɔnˌtʊə ʃi:t	等高线图
 contour-chasing	10	'kɔntjә,tʃәisiŋ	n. (沿地形的)超低空航行
-contoured	7	'kɔntuәd	a. 波状外形的
+contoured	5	'kɔntuәd	a. 波状外形的
 contourite	10	'kɔntuәrait	平积层, 平积岩； 等深流沉积, 平流沉积
-contours	10	ˈkɔnˌtʊəz	n. 外形, 轮廓( contour的名词复数 ); 地图上表示相同海拔各点的)等高线
+contours	5	ˈkɔnˌtʊəz	n. 外形, 轮廓( contour的名词复数 ); 地图上表示相同海拔各点的)等高线
 contra	5	'kɒntrә	n. 反对, 相反	adv. 反对地, 相反地
 contraband	7	'kɒntrәbænd	n. 违禁品, 走私	a. 禁运的, 非法买卖的
 contrabandist	10	'kɔntrә,bændist	n. 走私者, 违禁品买卖者	[法] 走私者, 违禁品买卖者
@@ -13299,7 +13299,7 @@ contracept	10	'kɔntrәsept	vt.(使)避孕
 contracepted	10	kɒntrə'septɪd	adj. 避孕的
 contraception	5	.kɒntrә'sepʃәn	n. 避孕, 避孕法	[医] 节(制生)育, 避孕
 contraceptive	6	.kɒntrә'septiv	a. 避孕的	n. 避孕剂, 避孕用具
-contraceptives	10	kɒntrə'septɪvz	n. 避孕药, 避孕用具( contraceptive的复数形式 )
+contraceptives	6	kɒntrə'septɪvz	n. 避孕药, 避孕用具( contraceptive的复数形式 )
 contracid	10	'kɔntrәsid	康特拉西特镍铁铬钼合金
 contraclockwise	10	,kɔntrә'klɔkwaiz	a. 反时针方向的	adv. 反时针方向地
 contract	1	'kɒntrækt	n. 合约, 婚约, 契约	vt. 使皱缩, 使缩短, 感染, 订约, 缔结	vi. 皱缩, 订约, 收缩
@@ -13309,37 +13309,37 @@ contract territory	3		n. 订定合约的地区
 contract with	1		与…订约
 contractable	10	kən'træktəbl	a. 可感染的（疾病）
 contractant	10	kәn'træktәnt	n. 签契约的一方,订约人
-contracted	7	kәn'træktid	a. 收缩了的, 已定约的, 契约的
+contracted	1	kәn'træktid	a. 收缩了的, 已定约的, 契约的
 contracter	10	'kɒntrækt	n. 契约, 合同, 合约；婚约	vt. 使收缩, 使紧缩；使缩短；使皱缩：；缩约, 紧缩(词、短语等)：	vi. 缩小；收缩；缩短；皱缩：；订契约；承包：
 contractibility	10	kәn.træktә'bilәti	n. 收缩, 收缩性	[建] 收缩性
 contractible	10	kәn'træktәbl	a. 会缩的, 缩小的	[建] 可缩的
 contractile	8	kәn'træktail	a. 会缩的, 有收缩性的	[医] 收缩的
 contractility	9	.kɒntræk'tiliti	n. 收缩性, 缩小性, 伸缩力	[医] 收缩性, 收缩力
-contracting	5	'kɔntræktiŋ	[法] 缔约的, 承包的
+contracting	1	'kɔntræktiŋ	[法] 缔约的, 承包的
 contraction	4	kәn'trækʃәn	n. 收缩, 缩写式, 害病	[医] 收缩; 挛缩; 牙弓内缩
 contractionary	9	kənt'rækʃənrɪ	a. （如以抑制消费增长等方式）引起经济萎缩（或紧缩）的
-contractions	10	kənˈtrækʃənz	n. 收缩( contraction的复数形式 ); 缩减; 缩略词; （分娩时）子宫收缩
+contractions	4	kənˈtrækʃənz	n. 收缩( contraction的复数形式 ); 缩减; 缩略词; （分娩时）子宫收缩
 contractive	10	kәn'træktiv	a. 收缩的, 有收缩性的
 contractor	3	'kɒntræktә	n. 立契约的人, 承包商	[化] 承包者; 承包工厂
-contractors	10	kɒnt'ræktəz	n. （建筑、监造中的）承包人( contractor的复数形式 )
-contracts	8	kənˈtrækts	n. 契约( contract的名词复数 ); 婚约; [法律]契约法; 行贿
+contractors	3	kɒnt'ræktəz	n. （建筑、监造中的）承包人( contractor的复数形式 )
+contracts	1	kənˈtrækts	n. 契约( contract的名词复数 ); 婚约; [法律]契约法; 行贿
 contractual	4	kәn'træktʃuәl	a. 契约的	[经] 契约的, 契约性的
 contractually	8		adv. 合约地；合同性地；契约规定地
 contracture	9	kәn'træktʃә	n. 挛缩	[医] 挛缩
 contracyclical	10	,kɔntrә'saiklikәl	a. 反经济周期的
 contradance	10	'kɔntrәdɑ:ns	n. (contredanse之变体)对面舞, 对面舞曲
 contradict	4	.kɒntrә'dikt	vt. 反驳, 与...抵触, 与...矛盾	vi. 反驳
-contradicted	10	ˌkɔntrəˈdiktid	v. 反驳, 否认…的真实性( contradict的过去式和过去分词 ); 与…发生矛盾, 与…抵触
-contradicting	10	ˌkɔntrəˈdiktɪŋ	v. 反驳, 否认…的真实性( contradict的现在分词 ); 与…发生矛盾, 与…抵触
+contradicted	4	ˌkɔntrəˈdiktid	v. 反驳, 否认…的真实性( contradict的过去式和过去分词 ); 与…发生矛盾, 与…抵触
+contradicting	4	ˌkɔntrəˈdiktɪŋ	v. 反驳, 否认…的真实性( contradict的现在分词 ); 与…发生矛盾, 与…抵触
 contradiction	4	.kɒntrә'dikʃәn	n. 反驳, 矛盾	[法] 矛盾, 否认, 反驳
 contradiction in terms	4		自相矛盾的说法
-contradictions	10	kɒntrə'dɪkʃnz	n. 矛盾( contradiction的名词复数 ); 否认, 反驳
+contradictions	4	kɒntrə'dɪkʃnz	n. 矛盾( contradiction的名词复数 ); 否认, 反驳
 contradictious	10	.kɒntrә'dikʃәs	a. 爱反对的, 吹毛求疵的, 异议多的
 contradictive	10	,kɔntrә'diktiv	a. 倾向于矛盾的, 抵触的
-contradictories	10	ˌkɔntrəˈdɪktəri:z	n. 矛盾的, 抵触的( contradictory的名词复数 )
+contradictories	5	ˌkɔntrəˈdɪktəri:z	n. 矛盾的, 抵触的( contradictory的名词复数 )
 contradictorily	10	.kɒntrә'diktәrili	adv. 反驳地, 逆, 矛盾地
 contradictory	5	.kɒntrә'diktәri	a. 反驳的, 反对的, 抗辩的	n. 矛盾因素, 对立物
-contradicts	10	ˌkɔntrəˈdikts	v. 反驳, 否认…的真实性( contradict的第三人称单数 ); 与…发生矛盾, 与…抵触
+contradicts	4	ˌkɔntrəˈdikts	v. 反驳, 否认…的真实性( contradict的第三人称单数 ); 与…发生矛盾, 与…抵触
 contradistinction	8	,kɔntrәdis'tiŋkʃәn	n. 对比的区别
 contrafactual	10	,kɔntrә'fæktʃjәl	a. 违反事实的
 contrafactum	10	,kɔntrә'fæktәm	<拉> n.换词歌曲( 尤指中世纪和文艺复兴时期的以宗教颂诗替换世俗歌词的声乐曲)
@@ -13350,13 +13350,13 @@ contrafluxtion	10	,kɔntrә'flʌkʃәn	(医治时的)局部充血
 contragradience	10	,kɔntrә'^rædiәns	逆步, 反步
 contrail	8	'kɒntreil	n. 凝(结尾)迹
 contraindicate	8	kɔntrә'indikeit	vt. 禁忌
-contraindicated	10	kɔntrəˈindikeitid	v. 显示（治疗或处置）不当( contraindicate的过去式和过去分词 )
-contraindicates	10	kɔntrəˈindikeits	v. 显示（治疗或处置）不当( contraindicate的第三人称单数 )
-contraindicating	10	kɔntrəˈindikeitɪŋ	v. 显示（治疗或处置）不当( contraindicate的现在分词 )
+contraindicated	8	kɔntrəˈindikeitid	v. 显示（治疗或处置）不当( contraindicate的过去式和过去分词 )
+contraindicates	8	kɔntrəˈindikeits	v. 显示（治疗或处置）不当( contraindicate的第三人称单数 )
+contraindicating	8	kɔntrəˈindikeitɪŋ	v. 显示（治疗或处置）不当( contraindicate的现在分词 )
 contraindication	8	'kɔntrә,indi'keiʃәn	n. 禁忌症	[医] 禁忌证
 contralateral	8	,kɔntrә'lætәrәl	a. 对侧的	[医] 对侧的
 contralto	8	kәn'træltәu	n. 女低音, 女低音手
-contraltos	10	kənˈtræltəʊz	n. 女低音( contralto的复数形式 ); 女低音歌手
+contraltos	8	kənˈtræltəʊz	n. 女低音( contralto的复数形式 ); 女低音歌手
 contranatant	10	,kɔntrә'neitәnt	a. 逆流的
 contranatural	10	,kɔntrә'nætʃәrәl	a. 违背自然的
 contraoctave	10	,kɔntrә'ɔkteiv	n. [乐]中央C以下第二与第三C之间的八度
@@ -13368,13 +13368,13 @@ contrapposto	10	,kɔntrә'pɔstә	<意> n.(雕塑或绘画中以对立方式表�
 contraprop	10	'kɒntrәprɒp	n. 向对转螺旋桨
 contrapropeller	10	,kɔntrәprәpelә	整流（螺旋）推进器, 整流螺旋桨, 同轴反转式螺旋桨
 contraption	6	kәn'træpʃәn	n. 奇妙的装置, 稀奇古怪的玩意儿, 新发明的玩意儿, 外形奇怪的机器/装置
-contraptions	10	kənˈtræpʃənz	n. 奇妙的装置, 新发明( contraption的复数形式 )
+contraptions	6	kənˈtræpʃənz	n. 奇妙的装置, 新发明( contraption的复数形式 )
 contrapuntal	8	.kɒntrә'pʌntl	a. 对位的
 contrapuntally	10	,kɔntrə'pʌntəl	adv. [音乐]对位地
 contrapuntist	10	.kɒntrә'pʌntist	n. 对位法作曲家
 contrarian	8	kənt'reərɪən	n. & adj. 采取相反态度（或立场）者（的）, 背道而驰者（的）
 contrariant	10	kәn'treәriәnt	a. 反对的, 对立的
-contraries	10	ˈkɔntrəriz	n. 相反( contrary的名词复数 ); 反面; 对立面; 反对命题
+contraries	4	ˈkɔntrəriz	n. 相反( contrary的名词复数 ); 反面; 对立面; 反对命题
 contrarieties	10	ˌkɔntrəˈraiətiz	n. 反对, 矛盾, 相反物( contrariety的名词复数 )
 contrariety	10	.kɒntrә'raiәti	n. 对立, 矛盾, 相反物
 contrarily	9	'kɒntrәrili	adv. 反之, 相反地, 反对地
@@ -13387,20 +13387,20 @@ contrarotation	10	,kɔntrәrәu'teiʃәn	反向转动, 反旋, 反转
 contrary	4	'kɒntrәri	a. 相反的, 矛盾的, 对立的	n. 相反, 对立面	adv. 相反地
 contrary to	4		与…相反
 contrary to nature	4		非凡地, 奇迹般地
-contras	10	'kɔntrәz	n. 尼加拉瓜反抗军；反差
+contras	5	'kɔntrәz	n. 尼加拉瓜反抗军；反差
 contraseasonal	10	,kɔntrә'si: zәnәl	a. 违反季节性的
 contrasexual	10	kəntreɪsek'ʃʊəl	异性的
 contrast	2	kәn'træst	n. 差别, 对比, 对照物	vt. 使对比	vi. 成对照	[计] 反差; 对比度
 contrast sharply with	3		与...形成鲜明的对照
 contrast to	2		和...相对照, 与...形成对比
 contrast with	2		和...相对照, 与...形成对比
-contrasted	9	ˈkɔntræstid	v. （靠近或作比较时）显出明显的差异, 形成对比( contrast的过去式和过去分词 ); 对比, 对照
+contrasted	2	ˈkɔntræstid	v. （靠近或作比较时）显出明显的差异, 形成对比( contrast的过去式和过去分词 ); 对比, 对照
 contrastimulant	10	,kɔntrә'stimjulәnt	n. 亢奋剂, 镇静剂	a. 有镇静作用的
-contrasting	5	kənˈtrɑ:stɪŋ	v. （靠近或作比较时）显出明显的差异, 形成对比( contrast的现在分词 ); 对比, 对照
+contrasting	2	kənˈtrɑ:stɪŋ	v. （靠近或作比较时）显出明显的差异, 形成对比( contrast的现在分词 ); 对比, 对照
 contrastive	9	kɔn'trɑ:stiv, -'træ-	a. 对比的
 contrastively	10	kənt'rɑ:stɪvlɪ	adv. 对比地
 contrastol	10	kәn'træstɔl	溴化油造影剂
-contrasts	10	ˈkɔntræsts	n. 对比( contrast的名词复数 ); 差异; [摄影术]反差; [物理学]对比度	v. （靠近或作比较时）显出明显的差异, 形成对比( contrast的第三人称单数 ); 对比, 对照
+contrasts	2	ˈkɔntræsts	n. 对比( contrast的名词复数 ); 差异; [摄影术]反差; [物理学]对比度	v. （靠近或作比较时）显出明显的差异, 形成对比( contrast的第三人称单数 ); 对比, 对照
 contrasty	9	'kɒntrɑ:sti	a. 差别强烈的
 contrate	10	'kɔntreit	a. 横齿的
 contraterrene	10	,kɔntrә'teri:n	a. 非地球上的
@@ -13412,9 +13412,9 @@ contravallation	10	.kɒntrәvә'leiʃәn	n. 围城工事
 contravariance	10	,kɔntrә'væriәns	n. 反变性, 抗变性
 contravariant	10	,kɔntrә'væriәnt	反［抗, 逆］变式, 抗［逆］变量
 contravene	6	,kɔntrә'vi:n	vt. 违反, 触犯, 否认, 反驳, 抵触, 与...冲突	[法] 触法, 违反, 否定
-contravened	10	ˌkɔntrəˈvi:nd	v. 取消, 违反( contravene的过去式 )
-contravenes	10	ˌkɔntrəˈvi:nz	v. 取消, 违反( contravene的第三人称单数 )
-contravening	10	ˌkɔntrəˈvi:nɪŋ	v. 取消, 违反( contravene的现在分词 )
+contravened	6	ˌkɔntrəˈvi:nd	v. 取消, 违反( contravene的过去式 )
+contravenes	6	ˌkɔntrəˈvi:nz	v. 取消, 违反( contravene的第三人称单数 )
+contravening	6	ˌkɔntrəˈvi:nɪŋ	v. 取消, 违反( contravene的现在分词 )
 contravention	6	.kɒntrә'venʃәn	n. 违反, 违背, 矛盾	[法] 违反, 触犯, 抵触
 contrectation	10	,kɔntrek'teiʃn	接触欲
 contredanse	10	'kɔntrә,dɑ:ns, -dæns	n. 对面舞, 对面舞曲(三至四或六至八拍的)
@@ -13423,25 +13423,25 @@ contretemps	8	'kɔ:ntrәtә:ŋ	n. 来得不巧的事情, 不幸的意外事, 切
 contribute	2	kәn'tribju:t	vt. 有助于, 捐助, 投稿	vi. 出力, 捐献, 投稿
 contribute to	2		捐献
 contributer	10	kən'trɪbjuːt; 'kɒntrɪbjuːt	vt. 捐助；捐(款)：；贡献出：	vi. 捐献：；投稿；撰稿：
-contributes	10	kənˈtribjuts	v. 捐献( contribute的第三人称单数 ); 捐助; 撰稿; 投稿
-contributing	5		a. 贡献的, 起一份作用的
+contributes	2	kənˈtribjuts	v. 捐献( contribute的第三人称单数 ); 捐助; 撰稿; 投稿
+contributing	2		a. 贡献的, 起一份作用的
 contribution	2	.kɒntri'bju:ʃәn	n. 捐助, 捐助之物, 贡献	[经] 贡献, 捐款, 补助品
 contributive	10	kәn'tribjutiv	a. 贡献的, 促成的, 助长...的
 contributor	4	kәn'tribjutә	n. 贡献者, 捐助者, 赠送者, 投稿者	[法] 捐助人, 捐赠人, 投搞人
-contributories	10	kən'trɪbjʊt(ə)rɪ	a. 捐助的；贡献的；有助于…的	n. 捐助者；贡献人
-contributors	10	kənt'rɪbju:təz	n. 捐款人( contributor的复数形式 ); 捐助人; 促成因素; 投稿者
+contributories	5	kən'trɪbjʊt(ə)rɪ	a. 捐助的；贡献的；有助于…的	n. 捐助者；贡献人
+contributors	4	kənt'rɪbju:təz	n. 捐款人( contributor的复数形式 ); 捐助人; 促成因素; 投稿者
 contributory	5	kәn'tribjutәri	n. 贡献者, 捐助者	a. 贡献的, 捐助的
 contrite	7	'kɒntrait	a. 悔悟了的, 后悔的, 痛悔的
 contritely	9	'kɔntraitli	adv. 懊悔地
 contrition	7	kәn'triʃәn	n. 完全悔悟, 悔改, 悔罪
 contrivable	10	kәn'traivәbl	a. 可设法做到的, 可发明的, 可设计的
 contrivance	7	kәn'traivәns	n. 发明, 发明的才能, 想出的办法, 发明物	[化] 设计方案
-contrivances	10	kənˈtraivənsiz	n. 发明( contrivance的复数形式 ); 发明才能; 想出的办法; 发明物
+contrivances	7	kənˈtraivənsiz	n. 发明( contrivance的复数形式 ); 发明才能; 想出的办法; 发明物
 contrive	5	kәn'traiv	v. 发明, 设计, 图谋
-contrived	7	kәn'traivd	a. 人造的, 勉强的, 不自然的
+contrived	5	kәn'traivd	a. 人造的, 勉强的, 不自然的
 contriver	10	kәn'traivә	n. 发明者, 创制者, 筹谋者
-contrives	10	kənˈtraivz	v. （不顾困难地）促成某事( contrive的第三人称单数 ); 巧妙地策划, 精巧地制造（如机器）; 设法做到
-contriving	10	kənˈtraivɪŋ	v. （不顾困难地）促成某事( contrive的现在分词 ); 巧妙地策划, 精巧地制造（如机器）; 设法做到
+contrives	5	kənˈtraivz	v. （不顾困难地）促成某事( contrive的第三人称单数 ); 巧妙地策划, 精巧地制造（如机器）; 设法做到
+contriving	5	kənˈtraivɪŋ	v. （不顾困难地）促成某事( contrive的现在分词 ); 巧妙地策划, 精巧地制造（如机器）; 设法做到
 control	1	kәn'trәul	n. 控制, 管理, 克制, 控制器, 操纵装置	vt. 控制, 操纵, 抑制	[计] 控制; 控制器
 control center	1	kənˈtrəul ˈsentə	n. 控制中心，调度室
 control condition	1		控制条件
@@ -13452,23 +13452,23 @@ control stick	2	kənˈtrəul stik	控制杆，操纵杆; 驾驶杆
 control tower	3	kənˈtrəul ˈtauə	n. （机场）指挥塔台
 controllability	8		[计] 可控制性	[化] 可控性; 能控性
 controllable	7	kәn'trәulәbl	a. 可管理的, 能操纵的, 可控制的	[经] 可控制的
-controlled	4	kәn'trәuld	a. 受约束的, 克制的	[法] 受管制的, 受控制的, 受管辖的
+controlled	1	kәn'trәuld	a. 受约束的, 克制的	[法] 受管制的, 受控制的, 受管辖的
 controller	4	kәn'trәulә	n. 控制器, 管理者	[计] 控制器
-controllers	10	kənt'rəʊləz	n. （尤指大型机构或部门的）管理者( controller的复数形式 ); 控制者; （机器的）控制器; （公司的）财务总管
+controllers	4	kənt'rəʊləz	n. （尤指大型机构或部门的）管理者( controller的复数形式 ); 控制者; （机器的）控制器; （公司的）财务总管
 controllership	10	kənt'rəʊləʃɪp	n. 主计员或管理员的职位或任期
-controlling	6		[计] 控制的	[经] 控制
+controlling	1		[计] 控制的	[经] 控制
 controlment	10	kən'trəʊlment	n. 控制
 controversial	3	.kɒntrә'vә:ʃәl	a. 争论的, 论争的, 被议论的
 controversialist	10	,kɔntrә'v\\\\:ʃәlist	n. 争论者
 controversially	7	,kɔntrə'və:ʃəli	adv. 颇有争议地；引起争议地
-controversies	10	ˈkɔntrəvə:siz	n. 公开辩论, 论战( controversy的名词复数 )
+controversies	3	ˈkɔntrəvə:siz	n. 公开辩论, 论战( controversy的名词复数 )
 controversy	3	'kɒntrәvә:si	n. 论争, 辩论, 论战, 争论	[法] 论战, 争论, 争吵
 controvert	9	'kɒntrәvә:t	vt. 议论, 辩驳, 驳击	vi. 参加辩论
-controverted	10	ˈkɔntrəˌvɜ:tid	v. 争论, 反驳, 否定( controvert的过去式和过去分词 )
+controverted	9	ˈkɔntrəˌvɜ:tid	v. 争论, 反驳, 否定( controvert的过去式和过去分词 )
 controvertible	10	.kɒntrә'vә:tibl	a. 可争论的, 可辩论的, 有辩论余地的
-controverting	10	ˈkɔntrəˌvɜ:tɪŋ	v. 争论, 反驳, 否定( controvert的现在分词 )
+controverting	9	ˈkɔntrəˌvɜ:tɪŋ	v. 争论, 反驳, 否定( controvert的现在分词 )
 controvertist	10	'kɔntrәv\\\\:tist	n. 辩驳者, 争论者
-controverts	10	ˈkɔntrəˌvɜ:ts	v. 争论, 反驳, 否定( controvert的第三人称单数 )
+controverts	9	ˈkɔntrəˌvɜ:ts	v. 争论, 反驳, 否定( controvert的第三人称单数 )
 contubernal	10	kɔn'tju:bәnәl	a. 一起生活的, 亲密的
 contumacies	10	ˈkɔntu:məsi:z	n. 拒不服从, 固执( contumacy的名词复数 )
 contumacious	8	.kɒntju:'meiʃәs	a. 不听命令的, 反抗权威的, 反抗法院命令的	[法] 反抗法院命令的, 不听命令的
@@ -13480,20 +13480,20 @@ contused	10	kənˈtu:zd	v. 使（皮肉）挫伤( contuse的过去式和过去�
 contuses	10	kənˈtu:ziz	v. 使（皮肉）挫伤( contuse的第三人称单数 )
 contusing	10	kənˈtu:zɪŋ	v. 使（皮肉）挫伤( contuse的现在分词 )
 contusion	8	kәn'tju:ʒәn	n. 捣碎, 碾碎, 挫伤	[医] 挫伤
-contusions	10	kənt'ju:ʒnz	n. 挫伤, 擦伤, 撞伤( contusion的复数形式 )
+contusions	8	kənt'ju:ʒnz	n. 挫伤, 擦伤, 撞伤( contusion的复数形式 )
 conundrum	6	kә'nʌndrәm	n. 谜语, 难题
-conundrums	10	kəˈnʌndrəmz	n. 谜, 猜不透的难题, 难答的问题( conundrum的复数形式 )
+conundrums	6	kəˈnʌndrəmz	n. 谜, 猜不透的难题, 难答的问题( conundrum的复数形式 )
 conurban	10	,kɔn'\\\\:bәn	a. 大都市的,集合城市的
 conurbation	7	.kɒnә:'beiʃәn	n. 大都市, 集合城市
-conurbations	10	ˌkɔnəˈbeiʃənz	n. 有卫星城的大都市( conurbation的复数形式 )
+conurbations	7	ˌkɔnəˈbeiʃənz	n. 有卫星城的大都市( conurbation的复数形式 )
 convair	10	kɒn'veər	abbr. conveyed by air 空中运输
 convalesce	7	.kɒnvә'les	vi. 渐渐康复, 渐愈
-convalesced	10	ˌkɔnvəˈlest	v. 康复( convalesce的过去式 )
+convalesced	7	ˌkɔnvəˈlest	v. 康复( convalesce的过去式 )	vi. 渐渐康复, 渐愈
 convalescence	7	.kɒnvә'lesns	n. 渐愈, 恢复期	[医] 恢复(期), 康复(期)
 convalescent	7	,kɔnvә'lesnt	a. 恢复健康的, 恢复期的, 渐愈的, 康复的	n. 恢复中的病人, 康复的人
-convalescents	10	ˌkɔnvəˈlesɵnts	n. 恢复期的病人( convalescent的复数形式 )
-convalesces	10	ˌkɔnvəˈlesiz	v. 康复( convalesce的第三人称单数 )
-convalescing	10	ˌkɔnvəˈlesɪŋ	v. 康复( convalesce的现在分词 )
+convalescents	7	ˌkɔnvəˈlesɵnts	n. 恢复期的病人( convalescent的复数形式 )
+convalesces	7	ˌkɔnvəˈlesiz	v. 康复( convalesce的第三人称单数 )
+convalescing	7	ˌkɔnvəˈlesɪŋ	v. 康复( convalesce的现在分词 )	vi. 渐渐康复, 渐愈
 convallaria	10	kɒn'vələrɪə	铃兰草
 convect	10	kәn'vekt	vi.vt. 对流传热, 使对流循环
 convected	10	kənˈvektid	v. 使热空气对流, 借对流传热( convect的过去式和过去分词 )
@@ -13502,26 +13502,26 @@ convection	7	kәn'vekʃәn	n. 传送, 对流, 传导	[化] 对流
 convectional	10	kәn'vekʃәnәl	a. 对流的, 对流引起的
 convective	8	kәn'vektiv	a. 传送性的, 对流的
 convector	9	kәn'vektә	n. 换流器
-convectors	10	kən'vektə	n. 对流式暖房器；对流散热器；[建] 换流器
+convectors	9	kən'vektə	n. 对流式暖房器；对流散热器；[建] 换流器
 convects	10	kənˈvekts	v. 使热空气对流, 借对流传热( convect的第三人称单数 )
 convenable	10	kәn'vi:nәbl	a. 可召集的, 可召唤的
 convenance	10	'kɔ:ŋvinә:ns	n. 惯例, 习俗
 convene	5	kәn'vi:n	vt. 集合, 召集, 召唤	vi. 聚集, 集合
-convened	10	kənˈvi:nd	v. 召开( convene的过去式 ); 召集; （为正式会议而）聚集; 集合
+convened	5	kənˈvi:nd	v. 召开( convene的过去式 ); 召集; （为正式会议而）聚集; 集合
 convener	8	kәn'vi:nә(r)	n. 会议召集的人
-conveners	10	kənˈvi:nəz	n. 会议召集人( convener的复数形式 )
-convenes	10	kənˈvi:nz	v. 召开( convene的第三人称单数 ); 召集; （为正式会议而）聚集; 集合
+conveners	8	kənˈvi:nəz	n. 会议召集人( convener的复数形式 )
+convenes	5	kənˈvi:nz	v. 召开( convene的第三人称单数 ); 召集; （为正式会议而）聚集; 集合
 convenience	4	kә'vi:njәns	n. 方便, 便利的事物, 方便的时候
 convenience food	4	kənˈvi:njəns fu:d	n. 方便食品
 convenienced	10	kən'viːnɪəns	n. 便利, 方便, 合适, 适宜；方便的时候, 方便的机会	a. 易得到的, 易使用的, 易达到的；使便利的；(制作)快而(使用)方便的
-conveniences	10	kәn'vi:njәnsis	n. 方便性
+conveniences	4	kәn'vi:njәnsis	n. 方便性
 conveniencing	10	kən'viːnɪəns	n. 便利, 方便, 合适, 适宜；方便的时候, 方便的机会	a. 易得到的, 易使用的, 易达到的；使便利的；(制作)快而(使用)方便的
 conveniency	10	kәn'vi:njәnsi	n. 方便, 便宜
 convenient	3	kәn'vi:njәnt	a. 方便的, 合宜的	[法] 适当的, 合理而可行的, 方便的
 conveniently	5		a. 方便, 合宜
 convening	9	kənˈvi:nɪŋ	v. 召开( convene的现在分词 ); 召集; （为正式会议而）聚集; 集合
 convenor	7		[法] 召集人
-convenors	10	kən'vi:nə	n. 会议召集人
+convenors	7	kən'vi:nə	n. 会议召集人
 convent	5	'kɒnvәnt	n. 女修道会	[法] 召集, 召开, 开会
 conventicle	10	kәn'ventikl	n. 集会, 非国教徒的秘密聚会
 conventicling	10	kən'ventɪk(ə)l	n. 秘密集会, (尤指)秘密宗教集会；集会场所, 会堂
@@ -13538,17 +13538,17 @@ conventionalizes	10	kənˈvenʃənəlaiziz	v. 使成为惯例, 使习俗化, 使
 conventionally	6	kәn'venʃәnәli	adv. 照惯例, 照常套, 照老例
 conventioneer	8	kәn,venʃә'niә	n. 到会的人
 conventioner	10	kən'venʃnər	n. <美>与会者, 会议代表
-convents	10	ˈkɔnvənts	n. 修女( convent的复数形式 ); 女修道院
+convents	5	ˈkɔnvənts	n. 修女( convent的复数形式 ); 女修道院
 conventual	10	kәn'ventjuәl	a. 女修道院的, 似女修道院的	n. 修女, 方济各会会员
 converge	5	kәn'vә:dʒ	vi. 聚合, 集中于一点	vt. 使集合
 convergence	5	kәn'vә:dʒәns	n. 集中, 收敛	[计] 收敛, 会聚
-convergences	10	kən'vɜ:dʒənsɪz	n. 集中, 收敛( convergence的复数形式 ); 集合; [气]辐合
+convergences	5	kən'vɜ:dʒənsɪz	n. 集中, 收敛( convergence的复数形式 ); 集合; [气]辐合
 convergency	10	kәn'v\\\\:dʒәnsi	n. 会聚, 集中, 收敛, 辐合, 趋同现象	[建] 会聚(性)
 convergent	7	kәn'vә:dʒәnt	a. 趋集于一点的, 会聚性的, 收敛的	[医] 会聚的, 集合的
 converger	10	kәn'v\\\\:dʒә(r)	n收敛者,[心]严密逻辑推理型的人
-converges	10	kənˈvə:dʒz	v. （线条、运动的物体等）会于一点( converge的第三人称单数 ); （趋于）相似或相同; 人或车辆汇集; 聚集
+converges	5	kənˈvə:dʒz	v. （线条、运动的物体等）会于一点( converge的第三人称单数 ); （趋于）相似或相同; 人或车辆汇集; 聚集
 convergescence	10	,kɔnvә'dʒesns	n. 聚合之倾向
-converging	8	kәn'vә:dʒiŋ	[计] 收敛, 合并
+converging	5	kәn'vә:dʒiŋ	[计] 收敛, 合并
 conversable	10	kәn'vә:sәbl	a. 健谈的, 好说话的, 谈得来的
 conversance	10	kɒn'vә:sәns	n. 熟悉, 精通
 conversant	7	kәn'vә:sәnt	a. 熟悉的, 亲近的, 有交情的
@@ -13560,38 +13560,38 @@ conversational	5	.kɒnvә'seiʃәnl	a. 会话的, 对话的, 健谈的	[计] 会
 conversationalist	8		n. 交谈者, 健谈者
 conversationally	8	ˌkɒnvə'seɪʃənlɪ	adv. 会话地
 conversationed	10	kɒnvə'seɪʃ(ə)n	n. 谈话；交谈；会谈；交往, 社交
-conversations	10	ˌkɔnvəˈseiʃənz	n. 交谈( conversation的复数形式 ); 交往; 谈话技巧; [自动数据处理]（特指通过键盘和计算机进行的）人机对
+conversations	2	ˌkɔnvəˈseiʃənz	n. 交谈( conversation的复数形式 ); 交往; 谈话技巧; [自动数据处理]（特指通过键盘和计算机进行的）人机对
 conversazione	10	.kɒnvәsætsi'әuni	n. 学术座谈会
 converse	6	kәn'vә:s	n. 相反的事物, 倒, 逆向	a. 相反的, 逆向的, 颠倒的	vi. 交谈, 谈话
-conversed	10	kənˈvə:st	v. 交谈, 谈话( converse的过去式 )
+conversed	6	kənˈvə:st	v. 交谈, 谈话( converse的过去式 )
 conversely	4	'kɔnv\\\\:sli	adv. 相反, 逆, 颠倒, 反题, 反
-converses	10	kənˈvə:siz	v. 交谈, 谈话( converse的第三人称单数 )
+converses	6	kənˈvə:siz	v. 交谈, 谈话( converse的第三人称单数 )
 conversible	10	kәn'v\\\\:sәbl	a. 谈得来的, 易开口的, 健谈的
-conversing	10	kənˈvə:sɪŋ	v. 交谈, 谈话( converse的现在分词 )
+conversing	6	kənˈvə:sɪŋ	v. 交谈, 谈话( converse的现在分词 )
 conversion	3	kәn'vә:ʃәn	n. 转变, 转换, 改变宗教信仰, 换位法	[计] 转换
 conversion disorder	3	kənˈvɚʒən dɪsˈɔrdɚ	转化障碍；转换障碍
 conversion reaction	3	kənˈvə:ʃən riˈækʃən	转化反应
 conversion van	3		改装旅行车
-conversions	10	kən'vɜ:ʃnz	n. 变换( conversion的复数形式 ); （宗教、信仰等）彻底改变; （尤指为居住而）改建的房屋; 橄榄球（触地得分后
+conversions	3	kən'vɜ:ʃnz	n. 变换( conversion的复数形式 ); （宗教、信仰等）彻底改变; （尤指为居住而）改建的房屋; 橄榄球（触地得分后
 conversus	10	kәn'v\\\\:sәs	n. 教友, 庶务修士
 convert	3	kәn'vә:t	n. 皈依者, 改变宗教信仰者	vt. 使改变信仰, 转换, 兑换, 倒置	vi. 皈依	[计] 转换
 convert file from	3		转换源文件
 convert into	3	kənˈvə:t ˈɪntuː	（使）转而变为…; 折合
 convertaplane	10	kәn'v\\\\:tәplem	n. 可以垂直升降的飞机
-converted	6	kәn'vә:tid	a. 修改的；改变信仰的
+converted	3	kәn'vә:tid	a. 修改的；改变信仰的
 converter	6	kәn'v\\\\:tә(r)	n. 使改变信仰的人, 炼钢炉, 吹风转炉, 换流器, 变压器, 变换器, 变频器, 密码机	[计] 转换器
 convertibility	8	kәn.vә:tә'biliti	n. 可改变性, 可变换, 可兑换	[经] 可兑换性
 convertible	5	kәn'vә:tәbl	a. 可改变的, 可交换的	n. 有活动篷的汽车
-convertibles	10	kən'vɜ:təblz	n. 可改变性, 可变化性( convertible的复数形式 ); 活动顶篷式汽车
+convertibles	5	kən'vɜ:təblz	n. 可改变性, 可变化性( convertible的复数形式 ); 活动顶篷式汽车
 convertibly	10	kәn'vә:tәbli	adv. 可改变地, 可交换地
 convertin	10	kәn'vә:tin	(血清凝血酶原)转变加速因子
 convertiplane	10	kәn'vә:tәplein	n. 推力换向式飞机
 convertite	10	'kɔnvә,tait	n. <古>改变信仰者, 从良的妓女
 convertor	9	kәn'vә:tә	n. 变流器	[化] 转化器; 换流器; 转炉; 合成塔
-converts	10	kənˈvə:ts	v. （使）转变( convert的第三人称单数 ); （使）转化; 皈依; 改变（信仰）
+converts	3	kənˈvə:ts	v. （使）转变( convert的第三人称单数 ); （使）转化; 皈依; 改变（信仰）
 convex	7	'kɒnveks	a. 中凸的, 凸圆的, 凸面的	n. 凸状, 凸面体, 凸面结构
 convexification	10	,kɔnveksifi'keiʃәn	凸化
-convexities	10	kɔnˈveksitiz	n. 凸状, 凸面( convexity的名词复数 )
+convexities	9	kɔnˈveksitiz	n. 凸状, 凸面( convexity的名词复数 )
 convexity	9	kɒn'veksiti	n. 中凸, 凸状, 凸面	[化] 凸度; 焊缝凸度
 convexly	10	kɒn'vekslɪ	adv. 中凸地, 凸圆地
 convexo-concave	10	kɔn'veksәu'kɔnkeiv	a. 一面凸一面凹的	[建] 凸凹的
@@ -13603,28 +13603,28 @@ convey	3	kәn'vei	vt. 传达, 运输, 转让	[经] 转让(财产等), 搬运
 conveyable	10	kәn'veiәbl	a. 可搬运的, 可传达的, 可转让的	[法] 可转让的, 可传达的, 可转运的
 conveyance	6	kәn'veiәns	n. 运输, 运输工具, 财产转让	[经] 运输工具, 转让证书, 财产的转让
 conveyancer	7	kәn'veiәnsә	n. 运输者, 传达者, 承办产权转让事物的律师	[法] 撰写转让契据的律师
-conveyances	10	kənˈveɪənsiz	n. 传送( conveyance的复数形式 ); 运送; 表达; <正>运输工具
+conveyances	6	kənˈveɪənsiz	n. 传送( conveyance的复数形式 ); 运送; 表达; <正>运输工具
 conveyancing	6	kәn'veiәnsiŋ	[法] 财产转让事务, 转让证书制作业
-conveyed	10	kənˈveid	v. 运输( convey的过去式和过去分词 ); 运送; 输送; 表达
+conveyed	3	kənˈveid	v. 运输( convey的过去式和过去分词 ); 运送; 输送; 表达
 conveyer	8		n. 搬运者, 传达者, 转让财产者, 输送机, 输送设备	[医] 运输器
 conveyor	6		n. 搬运者, 传达者, 转让财产者, 输送机, 输送设备	[计] 传送机, 传送带
 conveyorise	10	kən'veiəraiz	vt. [主英国英语]=conveyorize
 conveyorize	10	kәn'veiәraiz	v. 在...装设转运带
-conveys	10	kənˈveiz	v. 运输( convey的第三人称单数 ); 运送; 输送; 表达
+conveys	3	kənˈveiz	v. 运输( convey的第三人称单数 ); 运送; 输送; 表达
 convict	3	kәn'vikt	n. 囚犯, 罪犯	vt. 宣告有罪, 使知罪
-convicted	5	kən'vɪktɪd	v. 宣判有罪( convict的过去式 )
+convicted	3	kən'vɪktɪd	v. 宣判有罪( convict的过去式 )	n. 囚犯, 罪犯	vt. 宣告有罪, 使知罪
 convictfish	10	'kənvikt,fiʃ	n. =painted greenling
-convicting	10	kənˈviktɪŋ	v. 宣判有罪( convict的现在分词 )
+convicting	3	kənˈviktɪŋ	v. 宣判有罪( convict的现在分词 )	n. 囚犯, 罪犯	vt. 宣告有罪, 使知罪
 conviction	3	kәn'vikʃәn	n. 定罪, 信服, 坚信	[法] 定罪, 证明有罪, 判罪
-convictions	10	kənˈvikʃənz	n. 确信( conviction的复数形式 ); 判罪; 定罪; 证明有罪
+convictions	3	kənˈvikʃənz	n. 确信( conviction的复数形式 ); 判罪; 定罪; 证明有罪
 convictive	10	kәn'viktiv	a. 定罪的, 使人信服的	[法] 定罪的
-convicts	10	kənˈvikts	v. 宣判有罪( convict的第三人称单数 )
+convicts	3	kənˈvikts	v. 宣判有罪( convict的第三人称单数 )
 convince	3	kәn'vins	vt. 说服, 使相信	[法] 使确信, 使信服, 使人认识错误
 convince of	3	kənˈvins ɔv	使（某人）认识到， 相信…
 convinced	3	kәn'vinst	a. 确信的, 深信的
-convinces	10	kənˈvinsiz	v. 使相信( convince的第三人称单数 ); 使明白; 使确信; 说服
+convinces	3	kənˈvinsiz	v. 使相信( convince的第三人称单数 ); 使明白; 使确信; 说服
 convincible	10	kәn'vinsәbl	a. 可说服的, 可使信服的
-convincing	4	kәn'vinsiŋ	a. 使人信服的, 有力的, 令人心悦诚服的
+convincing	3	kәn'vinsiŋ	a. 使人信服的, 有力的, 令人心悦诚服的
 convincingly	6		adv. 有说服力, 使人信服, 令人信服
 convive	10	'kɔnvaiv	n. 共桌用餐的人
 convivial	7	kәn'viviәl	a. 酒宴的, 欢宴的, 欢乐的
@@ -13634,18 +13634,18 @@ conviviality	8	kәn.vivi'ælәti	n. 欢宴, 欢乐, 高兴
 convivially	10	kən'vɪvɪəlɪ	adv. 欢乐地, 愉悦地
 convivium	10	kən'vɪvɪəm	地理隔离种
 convocation	7	.kɒnvәu'keiʃәn	n. 召集, 集会, 教士会议	[法] 召集, 集会
-convocations	10	ˌkɔnvəˈkeɪʃənz	n. 召集( convocation的复数形式 ); 正式集会
+convocations	7	ˌkɔnvəˈkeɪʃənz	n. 召集( convocation的复数形式 ); 正式集会
 convocator	10	'kɔnvәkeitә(r)	n. 会议召集人, 与会者
 convoke	9	kәn'vәuk	vt. 召集...开会
-convoked	10	kənˈvəʊkt	v. 召集, 召开（会议）( convoke的过去式和过去分词 )
-convokes	10	kənˈvəʊks	v. 召集, 召开（会议）( convoke的第三人称单数 )
-convoking	10	kənˈvəʊkɪŋ	v. 召集, 召开（会议）( convoke的现在分词 )
+convoked	9	kənˈvəʊkt	v. 召集, 召开（会议）( convoke的过去式和过去分词 )
+convokes	9	kənˈvəʊks	v. 召集, 召开（会议）( convoke的第三人称单数 )
+convoking	9	kənˈvəʊkɪŋ	v. 召集, 召开（会议）( convoke的现在分词 )
 convolute	8	'kɒnvәlu:t	v. 回旋, 卷绕, 盘旋	a. 旋绕的
 convoluted	7	'kɔnvәlju:tid	a. 盘绕的, 回旋的, 旋绕的, 卷绕的, 复杂的	[医] 卷曲的, 回旋的
-convolutes	10	ˈkɔnvəlju:ts	v. 回旋, 卷绕, 盘旋( convolute的第三人称单数 )
-convoluting	10	ˈkɔnvəlju:tɪŋ	v. 回旋, 卷绕, 盘旋( convolute的现在分词 )
+convolutes	8	ˈkɔnvəlju:ts	v. 回旋, 卷绕, 盘旋( convolute的第三人称单数 )
+convoluting	8	ˈkɔnvəlju:tɪŋ	v. 回旋, 卷绕, 盘旋( convolute的现在分词 )
 convolution	8	.kɒnvә'lu:ʃәn	n. 回旋, 卷绕, 盘旋	[计] 卷积
-convolutions	10	kɒnvə'lu:ʃnz	n. 回旋, 盘旋, 卷绕( convolution的复数形式 )
+convolutions	8	kɒnvə'lu:ʃnz	n. 回旋, 盘旋, 卷绕( convolution的复数形式 )
 convolve	10	kәn'vɒlv	v. 卷, 盘旋, 缠绕
 convolved	10	kənˈvɔlvd	v. 卷, 盘旋, 缠绕( convolve的过去式和过去分词 )
 convolves	10	kənˈvɔlvz	v. 卷, 盘旋, 缠绕( convolve的第三人称单数 )
@@ -13657,17 +13657,17 @@ convolvuli	10	kən'vɒlvjʊlaɪ	n. 旋花植物( convolvulus的名词复数 )
 convolvulin	10	kәn'vɔlvjulin	旋花苷； 旋花灵
 convolvulus	9	kәn'vɒlvjulәs	n. 旋花	[建] 旋花属
 convoy	4	'kɒnvɒi. kәn'vɒi	n. 护送, 护卫	vt. 护航, 护送
-convoyed	10	'kɒnvɒɪ	n. 护送；护卫；护航队	vt. 护航；护送
-convoying	10	'kɒnvɒɪ	n. 护送；护卫；护航队	vt. 护航；护送
-convoys	10	ˈkɔnˌvɔɪz	n. （有护航的）船队( convoy的名词复数 ); 车队; 护航（队）; 护送队
+convoyed	4	'kɒnvɒɪ	n. 护送；护卫；护航队	vt. 护航；护送
+convoying	4	'kɒnvɒɪ	n. 护送；护卫；护航队	vt. 护航；护送
+convoys	4	ˈkɔnˌvɔɪz	n. （有护航的）船队( convoy的名词复数 ); 车队; 护航（队）; 护送队
 convulsant	10	kәn'vʌlsәnt	n. 惊厥剂, 发厥药
 convulse	7	kәn'vʌls	vt. 使震动, 使震撼, 使抽搐
-convulsed	9	kənˈvʌlst	v. 使抽搐, 使剧烈震动( convulse的过去式 )
-convulses	10	kənˈvʌlsiz	v. 使抽搐, 使剧烈震动( convulse的第三人称单数 )
-convulsing	10	kənˈvʌlsɪŋ	v. 使抽搐, 使剧烈震动( convulse的现在分词 )
+convulsed	7	kənˈvʌlst	v. 使抽搐, 使剧烈震动( convulse的过去式 )
+convulses	7	kənˈvʌlsiz	v. 使抽搐, 使剧烈震动( convulse的第三人称单数 )
+convulsing	7	kənˈvʌlsɪŋ	v. 使抽搐, 使剧烈震动( convulse的现在分词 )
 convulsion	7	kәn'vʌlʃәn	n. 震动, 震撼, 动乱, 惊厥, 痉挛	[医] 惊厥, 抽搐
 convulsionary	10	kәn'vʌlʃәnәri	a. 震动的, 抽搐的
-convulsions	10	kәn'vʌlʃәns	n. 大笑
+convulsions	7	kәn'vʌlʃәns	n. 大笑
 convulsive	8	kәn'vʌlsiv	a. 摇撼的, 抽搐的, 骚动的	[医] 惊厥的
 convulsively	8	kən'vʌlsɪvlɪ	adv. 痉挛性地
 convulsiveness	10	kәnˊvʌlsivnis	n. 抽筋;痉挛
@@ -13684,7 +13684,7 @@ cooee	10	'ku:i	n. 喂(澳洲土人的招呼声)	v. 作喂和尖锐的呼喊声
 cooer	10	'ku(:)ә	n. 鸠, 鸽
 cooey	10	'ku:i	vi. =cooee
 coogan	10	'ku:^әn	儿童背带裤
-cooing	9		n. 喔啊声；轻柔低语；鸽子咕咕叫
+cooing	7		n. 喔啊声；轻柔低语；鸽子咕咕叫
 cook	2	kuk	n. 厨子, 厨师	vt. 烹调, 煮饭, 加热	vi. 在煮着
 cook by	2		用…烹饪
 cook off	2	kuk ɔf	（火药包、炮弹等因过热而）走火
@@ -13694,13 +13694,13 @@ cook-chill	10	kuk tʃil	a. 速冻的（食品）
 cook-general	10	'kjk'dʒenәrәl	n. 兼作厨子与其他家事的佣人
 cook-off	10	'kʊk'ɔ:f	n. 烹饪竞赛
 cookbook	5	'kukbuk	n. 食谱
-cookbooks	10	ˈkʊkˌbʊks	n. 食谱( cookbook的复数形式 )
+cookbooks	5	ˈkʊkˌbʊks	n. 食谱( cookbook的复数形式 )	n. 食谱
 cooke	6		n. 库克（男子名）
-cooked	5	kukt	a. 精疲力竭的, 被揍得昏厥的, 未达到目的就完蛋的, 喝醉了的
+cooked	2	kukt	a. 精疲力竭的, 被揍得昏厥的, 未达到目的就完蛋的, 喝醉了的
 cookee	10	'kuki	厨师的助手
 cookeite	10	'ku:kait	锂绿泥石； 细鳞云母
 cooker	5	'kukә	n. 炊事用具, 炉灶, 锅, 炊具, 烹饪用水果, 窜改者, 伪造者	[化] 蒸锅
-cookers	10	'kʊkəz	n. 炊具, 锅, 炉灶( cooker的复数形式 )
+cookers	5	'kʊkəz	n. 炊具, 锅, 炉灶( cooker的复数形式 )
 cookery	5	'kukәri	n. 烹调法, 烹调术
 cookhouse	9		n. 厨房, 船内厨房, 野外烧煮场
 cookie	3	'kuki	n. 饼干, 小甜点	[建] 糕点
@@ -13708,10 +13708,10 @@ cookie cutter	5		饼干成型切割刀
 cookie jar	4		饼干罐
 cookie sheet	3	ˈkuki ʃi:t	甜酥饼干, 胚面片
 cookie-cutter	10	'kʊki:k'ʌtər	n. 饼干模, 从一大块饼干上切出特定形状的饼干
-cooking	3	'kukiŋ	n. 烹饪	[化] 熬炼; 热炼; 蒸煮
+cooking	2	'kukiŋ	n. 烹饪	[化] 熬炼; 热炼; 蒸煮
 cooking apple	3	ˈkʊkɪŋ ˈæpl	煮熟吃的苹果
-cooking element	3		炊具
-cooking gas	3		= Calor gas
+cooking element	2		炊具
+cooking gas	2		= Calor gas
 cooking pan	3	ˈkʊkɪŋ pæn	煮锅
 cooking stove	4	ˈkʊkɪŋ stəuv	厨灶
 cookoff	10	'kjkɔf	n. 烹饪比赛
@@ -13733,18 +13733,18 @@ cool off	2		变凉, 平静下来
 cool-down	10	'ku:ld'aʊn	冷却
 cool-off	10	'ku:l'ɔ:f	冷却
 coolant	7	'ku:lәnt	n. 冷却剂	[计] 冷却剂
-coolants	10	ˈku:lənts	n. 冷冻剂, 冷却液, 散热剂( coolant的复数形式 )
+coolants	7	ˈku:lənts	n. 冷冻剂, 冷却液, 散热剂( coolant的复数形式 )
 cooldown	10	'ku:ldaun	n. 冷却；盘车
-cooled	7	ku:ld	a. 冷却的	v. （使）变凉( cool的过去式 ); （使）冷静
-cooler	5	'ku:lә	n. 冷却器	[化] 冷却器
+cooled	2	ku:ld	a. 冷却的	v. （使）变凉( cool的过去式 ); （使）冷静
+cooler	2	'ku:lә	n. 冷却器	[化] 冷却器
 coolerman	10	'ku:lәmәn	冷冻设备机修工
-coolers	10	'ku:ləz	n. 冷却器, 冰箱( cooler的复数形式 )
+coolers	2	'ku:ləz	n. 冷却器, 冰箱( cooler的复数形式 )
 cooley	9		库利
 coolheaded	10	'ku:l'hedid	a. 头脑冷静的, 沉着的
 coolidge	10	'ku:lidʒ	柯立芝（姓氏）
 coolie	8	'ku:li	n. 苦力, 小工
-coolies	10	'ku:lɪz	n. 苦力, 小工（尤指旧时印度、中国等的）当地非熟练工人( coolie的名词复数 )
-cooling	6	'ku:liŋ	n. 冷却	a. 冷却的	[计] 冷却
+coolies	8	'ku:lɪz	n. 苦力, 小工（尤指旧时印度、中国等的）当地非熟练工人( coolie的名词复数 )
+cooling	2	'ku:liŋ	n. 冷却	a. 冷却的	[计] 冷却
 cooling-off	10	'ku:liŋ'ɔf	a. 使头脑冷静的, 缓和激动情绪的
 coolish	10	'ku:liʃ	a. 微凉的
 coolly	5	'ku:li	adv. 沉着, 自若
@@ -13764,49 +13764,49 @@ cooncan	10	'ku:nkæn	n. 孔坎(一种纸牌游戏)
 cooner	10	'ku:nər	n. 猎浣熊的猎犬
 cooney	8		n. (Cooney)人名；(英)库尼
 coonhound	10	'ku:nhaund	n. 猎浣熊的猎犬
-coons	10	ku:nz	n. 浣熊, 无可救药者, <蔑>黑人( coon的复数形式 )
+coons	7	ku:nz	n. 浣熊, 无可救药者, <蔑>黑人( coon的复数形式 )
 coonskin	9	'ku:nskin	n. 浣熊毛皮
 coontie	10	'ku:nti	n. 全绿叶择米(佛罗里达和热带美洲的泽木属)
 coony	10	'ku:ni	a. 狡猾的
 coop	8	ku:p	n. 狭小空间, 鸡笼, 捕鱼篓	vt. 关进鸡舍, 监禁
-cooped	10	kuːp	vt. 把…关进笼子里；限制；拘禁	vi. 值勤警察在警车里打瞌睡	n. 鸡笼；小屋；捕鱼篓
+cooped	8	kuːp	vt. 把…关进笼子里；限制；拘禁	vi. 值勤警察在警车里打瞌睡	n. 鸡笼；小屋；捕鱼篓
 cooper	4	'ku:pә	n. 制桶工人	v. 制桶
 cooper's hawk	5		【美国英语】【鸟类】鸡鹰 (Accipiter cooperi)
 cooperage	10	'ku:pәridʒ	n. 制桶工场, 制桶业, 制桶工钱, 桶	[建] 桶匠工作场, 桶匠工艺
 cooperant	10	kәu'ɔpәrәnt	a. 合作的
 cooperate	4	kәu'ɒpәreit	vi. 合作, 协力, 配合	[化] 合作
 cooperate with	4		与...合作
-cooperated	10	kəuˈɔpəreitid	v. 合作, 配合, 协助( cooperate的过去式和过去分词 )
-cooperates	10	kəuˈɔpəreits	v. 合作, 配合, 协助( cooperate的第三人称单数 )
-cooperating	7	kәu'ɔpәreitiŋ	[计] 协同操作
+cooperated	4	kəuˈɔpəreitid	v. 合作, 配合, 协助( cooperate的过去式和过去分词 )
+cooperates	4	kəuˈɔpəreits	v. 合作, 配合, 协助( cooperate的第三人称单数 )
+cooperating	4	kәu'ɔpәreitiŋ	[计] 协同操作
 cooperation	3	kәu.ɒpә'reiʃәn	n. 合作, 协力, 配合	[化] 合作
 cooperationist	10	kәj,ɔpә'reiʃәnist	n. 合作论者
 cooperative	4	kәu'ɔpәrәtiv	a. 合作的；合作社的
 cooperatively	7	kəu'ɔpəreitivli	adv. 合作地
 cooperativeness	9		[经] 协调, 合作
-cooperatives	10	kə'ʊɒpərətɪvz	n. 合作社, 联合体( cooperative的复数形式 )
+cooperatives	4	kə'ʊɒpərətɪvz	n. 合作社, 联合体( cooperative的复数形式 )
 cooperativize	10	kәj'ɔpәrәtivaiz	vt.使(行业等)合作社化,把…组织成合作社
 cooperator	8	kәu'ɔpәreitә	n. 合作社社员, 合作者	[经] 消费合作社社员, 合作者
-coopered	10	'kuːpə	vi. 箍桶；修桶	n. 制桶工人；修桶匠	vt. 箍桶；制桶	n. (Cooper)人名；(英、西)库珀
-coopering	10	'kuːpə	vi. 箍桶；修桶	n. 制桶工人；修桶匠	vt. 箍桶；制桶	n. (Cooper)人名；(英、西)库珀
-coopers	6	'kuːpə	n. 桶匠, 制桶工人, 修桶工	vt. 制造(桶)；修理(桶)	vi. 干桶匠的活, 箍桶；修桶
+coopered	4	'kuːpə	vi. 箍桶；修桶	n. 制桶工人；修桶匠	vt. 箍桶；制桶	n. (Cooper)人名；(英、西)库珀
+coopering	4	'kuːpə	vi. 箍桶；修桶	n. 制桶工人；修桶匠	vt. 箍桶；制桶	n. (Cooper)人名；(英、西)库珀
+coopers	4	'kuːpə	n. 桶匠, 制桶工人, 修桶工	vt. 制造(桶)；修理(桶)	vi. 干桶匠的活, 箍桶；修桶
 coopery	10	'ku:pәri	n. 制桶业, 制桶工厂	[建] 桶匠业
 cooping	10	kuːp	vt. 把…关进笼子里；限制；拘禁	vi. 值勤警察在警车里打瞌睡	n. 鸡笼；小屋；捕鱼篓
-coops	10	ku:ps	n. （关家禽等的）笼子( coop的复数形式 ); 栏舍; 拘禁的场所; <俚>监牢
+coops	8	ku:ps	n. （关家禽等的）笼子( coop的复数形式 ); 栏舍; 拘禁的场所; <俚>监牢
 coopt	9	kəu'ɔpt	vt. 增补…为新成员
 coordinal	10	kәu'ɔ:dinl	a. 同目的
 coordinate	4	kәu'ɒ:dineit	n. 同等的人(或物), 坐标	a. 同等的, 并列的	v. (使)协调
 coordinate clause	4		并列分句, 并列子句（常由and、or、but等连接）
 coordinate geometry	5	kəuˈɔ:dineit dʒiˈɔmitri	解析几何
-coordinated	5		vt. 调节；调整；整理；使调和（coordinate的过去分词）
-coordinates	10	kәu'ɔ:dineits	n. 坐标；相配之衣物
-coordinating	7		[计] 协调的
+coordinated	4		vt. 调节；调整；整理；使调和（coordinate的过去分词）
+coordinates	4	kәu'ɔ:dineits	n. 坐标；相配之衣物
+coordinating	4		[计] 协调的
 coordination	4	kәu.ɒ:di'neiʃәn	n. 同等, 协调	[计] 协调; 进程协调
 coordinative	10	kәu'ɔ:dinәtiv	a. 使同等的, 使协调的
 coordinatometer	10	,kәuɔ:dinei'tɔmitә	坐标尺
 coordinator	4	kәu'ɒ:dineitә	n. 协调者, 同等的人或物	[化] 协调器
-coordinators	10	kə'ʊɔ:dɪneɪtəz	n. 协调者( coordinator的复数形式 ); 同等的人（或物）
-coos	10	ku:z	v. （鸽）咕咕地叫, 发出鸽叫般的声音( coo的第三人称单数 ); 温柔可爱地说话
+coordinators	4	kə'ʊɔ:dɪneɪtəz	n. 协调者( coordinator的复数形式 ); 同等的人（或物）
+coos	7	ku:z	v. （鸽）咕咕地叫, 发出鸽叫般的声音( coo的第三人称单数 ); 温柔可爱地说话
 coosong	10	'ku:sɔŋ	(=cowsong)黑色棉平布
 coot	8	ku:t	n. 白骨顶(鸟), 笨人, 傻瓜
 cooter	9		[医]拟龟
@@ -13814,7 +13814,7 @@ coothay	10	'ku:theɪ	库赛彩条缎
 cootie	10	'ku:ti	n. 虱子	[医] 体虱
 cooties	10	'ku:tiz	n. 虱子（cooty的复数）
 cootle	10	'ku:tl	木制容器
-coots	10	ku:ts	n. 黑鸭, 笨蛋, 傻瓜( coot的复数形式 )
+coots	8	ku:ts	n. 黑鸭, 笨蛋, 傻瓜( coot的复数形式 )
 cooty	9	'ku:ti	n. =cootie
 coownership	10	kәj'әjnәʃip	n. 共同所有(权),共有(权)
 cooxidation	10	,kәuɔksi'deiʃәn	共氧化
@@ -13843,29 +13843,29 @@ copayment	10	kəʊ'peɪmənt	[财]定额摊附法
 cope	2	kәup	vi. 竞争, 应付	n. 长袍
 cope with	2		与...竞争, 应付, 处理
 copeck	10	'kәupek	n. 俄罗斯小铜板, 货币单位
-coped	10	kəupt	v. 成功地应付, 对付( cope的过去式和过去分词 )
+coped	2	kəupt	v. 成功地应付, 对付( cope的过去式和过去分词 )
 copeland	8		n. 科普兰；谷轮公司
 copemate	10	'kәjpmeit	n. 同志,伙伴,合伙人
 copen	10	'kәupәn	哥本哈根蓝色
 copenhagen	6	.kәupәn'heigәn	n. 哥本哈根
 copenhagener	10	,kəupən'heiɡənə	n. 哥本哈根人
 copepod	9	'kәupәpɒd	n. 桡足动物
-copepods	10	kəʊp'pɒdz	桡足类
+copepods	9	kəʊp'pɒdz	桡足类
 coper	10	'kәupә	n. 马贩子
 copernican	8	kәu'pә:nikәn	a. 哥白尼学说的, 哥白尼系的
 copernicus	8	kәu'pә:nikәs	n. 哥白尼
 copernik	10	'kәupәnik	镍铁合金
-copes	10	kəups	v. 成功地应付, 对付( cope的第三人称单数 )
+copes	2	kəups	v. 成功地应付, 对付( cope的第三人称单数 )
 copesetic	10	,kәupә'setik	a. (=copacetic)极好的, 棒极的
 copesmate	10	'kәjpsmeit	n. <废>=copemate
 copestone	10	'kәupstәun	n. (墙)压顶石, 最高潮
-copied	9		a. 已复制的；复制的
+copied	2		a. 已复制的；复制的
 copier	7	'kɔpiә	n. 誊写者, 模仿者, 抄写员	[计] 复制机
-copiers	10	ˈkɔpiəz	n. 复印机( copier的复数形式 )
+copiers	7	ˈkɔpiəz	n. 复印机( copier的复数形式 )	n. 誊写者, 模仿者, 抄写员	[计] 复制机
 copigment	10	kәu'pi^mәnt	辅色素
 copihue	10	kәj'pi:wei	n. 智利喇叭花(为智利国花)
 copilot	10	'kәupailәt	n. 副驾驶员
-coping	5	'kәupiŋ	n. 墙压顶, 顶部, 顶盖, 墙的顶部	[医] 盖
+coping	2	'kәupiŋ	n. 墙压顶, 顶部, 顶盖, 墙的顶部	[医] 盖
 copiopia	10	kәupi'әupiә	眼疲劳, 眼力劳伤
 copious	6	'kәupiәs	a. 很多的, 丰富的, 内容丰富的
 copiously	7	'kəʊpɪəslɪ	adv. 丰富地, 充裕地
@@ -13887,7 +13887,7 @@ copolymerization	10	kәu,pɔlimәrai'zeiʃәn	n. 共聚作用, 异分子聚合	[
 copolymerize	10	kәu'pɔlimәraiz	vt.vi. 异分子聚合
 copos	10	'kәupәs	病后衰弱； 腓肠肌痉挛
 coppa	10	'kɔpә	杯形香肠
-copped	10	'kɔpid	圆锥形的
+copped	3	'kɔpid	圆锥形的
 copper	3	'kɒpә	n. 铜, 警察	[化] 铜Cu
 copper color	3		古铜色
 copper colored	4		铜色的
@@ -13897,7 +13897,7 @@ copperah	10	'kɔpәrә	n. (=copra)干椰子肉
 copperas	10	'kɒpәrәs	n. 绿矾	[化] 绿矾; 水绿矾; 皂矾(天然结晶硫酸亚铁)
 copperbottom	10	'kɔpә,bɔtәm	vt. 用铜板包
 coppercone	10	'kɔpәkәun	[刷]铜硅橡胶夹芯印膜
-coppered	10	'kɒpə	n. 铜；铜币；警察	a. 铜的	vt. 镀铜于	n. (Copper)人名；(英)科珀
+coppered	3	'kɒpə	n. 铜；铜币；警察	a. 铜的	vt. 镀铜于	n. (Copper)人名；(英)科珀
 copperfield	9	'kɔpәfi:ld	n. 科波菲尔（姓氏）
 copperhead	8	'kɒpәhed	n. 铜头(蝮)蛇, 南北战争时同情南方的北方人	[医] 铜头蛇(蝮属)
 copperish	10	'kɔpәriʃ	a. 有点儿含铜的, 有点儿象铜的
@@ -13907,7 +13907,7 @@ coppernob	10	'kɔpәnɔb	n. 头发呈紫铜色的人
 coppernose	10	'kɔpә'nәus	n. 红鼻子, 酒糟鼻
 copperon	10	'kɔpәrәn	铜铁灵, 铜铁试剂
 copperplate	9	'kɒpәpleit	n. 铜板, 铜版, 铜板印刷	a. 工整的
-coppers	10	ˈkɔpəz	n. 铜( copper的名词复数 ); 铜币
+coppers	3	ˈkɔpəz	n. 铜( copper的名词复数 ); 铜币
 copperskin	10	'kɔpәskin	n. 美洲印第安人
 coppersmith	9	'kɒpәsmiθ	n. 铜匠, 铜器制造人	[建] 铜匠
 coppertone	10	ˈkɔpətəun	n. 水宝宝（防晒霜）
@@ -13916,9 +13916,9 @@ copperworm	10	'kɔpәw\\\\:m	n. 蛀船虫, 衣裳蛀虫, 疥癣虫
 coppery	8	'kɒpәri	a. 含铜的, 铜一样的, 铜制的	[建] 似铜的, 含铜的, 铜的
 coppice	8	'kɒpis	n. 矮林
 coppiced	9	ˈkɔpist	v. 矮林( coppice的过去式 )
-coppices	10	ˈkɔpisiz	v. 矮林( coppice的第三人称单数 )
-coppicing	10	'kɔpisiŋ	矮林作业
-copping	10	'kɔpiŋ	n. 络纬工程
+coppices	8	ˈkɔpisiz	v. 矮林( coppice的第三人称单数 )	n. 矮林
+coppicing	8	'kɔpisiŋ	矮林作业
+copping	3	'kɔpiŋ	n. 络纬工程
 copple	10	'kɔpl	坩埚
 coppock	9		n. (Coppock)人名；(英)科波克
 coppola	9		n. 科波拉（姓）
@@ -13965,23 +13965,23 @@ coprozoic	10	kɔprә'zɔik	a. 生长在粪便中的, 寄生在粪便中的
 coprozoon	10	kɔprә'zu:n	粪生动物
 cops-and-robbers	10	'kɒps'ændr'ɒbəz	adj. （电影、电视节目、书等）有关警匪故事的
 copse	7	kɒps	n. 矮林, 小灌木林, 萌生林
-copses	10	kɔpsiz	n. 小灌木材, 杂树林( copse的复数形式 )
+copses	7	kɔpsiz	n. 小灌木材, 杂树林( copse的复数形式 )
 copsy	10	'kɔpsi	灌木丛生的
 copt	8	kɔpt	n. 科普特人, 科普特基督教徒, 埃及土人
 copter	8	'kɔptә	n. 直升飞机
 coptic	8	'kɔptik	a. 科普特人的, 科普特语的, 科普特基督教徒的	n. 科普特语
 coptisine	10	'kɔptisin	黄连碱
 coptography	10	,kɔp'tɔ^rәfi	剪影艺术
-copts	10	kɔpt	n. 科普特人（古埃及人的后裔）；埃及基督徒
+copts	8	kɔpt	n. 科普特人（古埃及人的后裔）；埃及基督徒
 copula	10	'kɒpjulә	n. 系词, 介体, 接合部	[医] 介体; (舌)联桁; 交配
 copulant	10	'kɔpjulәnt	同形结合体
 copular	10	'kɒpjulә	a. 连接的, 系词的
 copularium	10	'kɔpjulәriәm	合包囊
 copulas	10	kɒp'jʊləz	n. 系动词（如be,seem,appear等）, （命题主词与谓词间的）连系( copula的复数形式 )
 copulate	7	'kɒpjuleit	vi. 交媾, 交配, 交尾	a. 连接的, 结合的
-copulated	10	ˈkɔpjuleitid	v. 性交, 交配, 交尾( copulate的过去式 )
-copulates	10	ˈkɔpjuleits	v. 性交, 交配, 交尾( copulate的第三人称单数 )
-copulating	10	ˈkɔpjuleitɪŋ	v. 性交, 交配, 交尾( copulate的现在分词 )
+copulated	7	ˈkɔpjuleitid	v. 性交, 交配, 交尾( copulate的过去式 )
+copulates	7	ˈkɔpjuleits	v. 性交, 交配, 交尾( copulate的第三人称单数 )
+copulating	7	ˈkɔpjuleitɪŋ	v. 性交, 交配, 交尾( copulate的现在分词 )
 copulation	7	.kɒpju'leʃәn	n. 连结, 交配, 交尾	[医] 交配, 交合, 交媾; 接合(植物)
 copulative	10	'kɒpjuleitiv	a. 连结的, 结合的, 交媾的	n. 并列连词, 系词
 copulatory	9	'kɒpjulәtәri	a. 交配的
@@ -13997,7 +13997,7 @@ copy-editor	10	'kɒpi:'edɪtər	n. 技术编辑
 copybook	9	'kɒpibuk	n. 字帖, 习字簿, 复写簿	a. 陈腐的, 陈词滥调的
 copyboy	10	'kɒpibɒi	n. (送稿件的)勤务工
 copycat	7	'kɒpikæt	n. 模仿者
-copycats	10	ˈkɔpi:ˌkæts	n. 盲目模仿者( copycat的复数形式 )
+copycats	7	ˈkɔpi:ˌkæts	n. 盲目模仿者( copycat的复数形式 )	n. 模仿者
 copydesk	10	'kɒpidesk	n. 编辑者用的办公桌
 copyedit	10	'kɔpi,edit	vt. 作文字编辑工作, 修改(稿件)；=copyread [亦作 copy-edit]
 copyedited	10	'kɔpi,edit	vt. 作文字编辑工作, 修改(稿件)；=copyread [亦作 copy-edit]
@@ -14009,7 +14009,7 @@ copyfit	10	'kɔpifit	vt.根据版面容量组排(稿件)
 copygraph	10	'kɔpi^rɑ:f	n. 油印机
 copyhold	10	'kɔpihәjld	n. 誊本保有权, 登录不动产保有权
 copyholder	10	'kɒpihәuldә	n. 校对助手, 副本土地保有者
-copying	7	'kɔpiiŋ	n. 誊写, 复写	[计] 仿形的
+copying	2	'kɔpiiŋ	n. 誊写, 复写	[计] 仿形的
 copyist	8	'kɒpiist	n. 抄写员, 模仿者
 copyread	10	'kɔpiri:d	vt.<主美>对…作文字编辑工作,修改(稿件)
 copyreader	10	'kɔpi,ri:dә(r)	n. 编辑
@@ -14017,11 +14017,11 @@ copyreading	10	'kɔpi,ri:diŋ	vt. copyread的变形	n. 校稿, 审稿, 审校
 copyreads	10	'kɒpɪ,riːd	vt. (排版及印刷前)编辑加工(原稿), 修改(稿件)
 copyright	4	'kɒpirait	n. 版权, 著作权	[法] 著作权
 copyright library	4		版本图书馆（英国对其国内出版的每一种书都必须收藏一册）
-copyrighted	8		a. 有版权的；受版权保护的
-copyrighting	10	ˈkɔpiraitɪŋ	v. 获得…的版权( copyright的现在分词 )
+copyrighted	4		a. 有版权的；受版权保护的
+copyrighting	4	ˈkɔpiraitɪŋ	v. 获得…的版权( copyright的现在分词 )
 copyrolysis	10	kɔpi'rɔlisis	共裂解
 copywriter	8	'kɒpiraitә	n. 广告文编写人
-copywriters	10	ˈkɔpiraitəz	n. 文案人员; 广告文编写人( copywriter的复数形式 )
+copywriters	8	ˈkɔpiraitəz	n. 文案人员; 广告文编写人( copywriter的复数形式 )
 copywriting	10	'kɔpi,raitiŋ	n. 为了宣传某个人、商业活动、想法、意见而进行的活动，可以使用文字、广播、电视广告或者其他媒体
 coq	9	kɔk	feather (装饰女帽用的)公鸡(或雄鸟)羽毛
 coque	10	kɔk	n. 装饰女帽用的小丝带圈
@@ -14032,7 +14032,7 @@ coquetry	9	'kɒkitri	n. 卖弄风骚(行为), 撒娇
 coquets	10	kəuˈkets	v. （女子）卖弄风情( coquet的第三人称单数 )
 coquette	9	kәu'ket	n. 卖弄风情的女人, 蜂鸟	vi. 卖弄风情, 卖俏, 玩弄, 轻浮地对待
 coquetted	10	kəuˈketid	v. （女子）卖弄风情( coquet的过去式和过去分词 )
-coquettes	10	kəʊˈkets	n. 卖弄风情的女子( coquette的复数形式 )
+coquettes	9	kəʊˈkets	n. 卖弄风情的女子( coquette的复数形式 )
 coquetting	10	kəuˈketɪŋ	v. （女子）卖弄风情( coquet的现在分词 )
 coquettish	9	kɒ'ketiʃ	a. 卖弄风情的
 coquettishly	9	kəu'ketiʃli	adv. 卖弄风情地
@@ -14048,7 +14048,7 @@ coracidium	10	,kɔrә'sidiәm	颤毛幼虫, 钩球幼虫
 coracine	10	'kɔrәsin	乌黑的
 coracite	10	'kɔrәsait	水钙铅铀矿
 coracle	9	'kɔrәkl	n. 柳条制成的小船
-coracles	10	ˈkɔrəklz	n. 小圆舟( coracle的复数形式 )
+coracles	9	ˈkɔrəklz	n. 小圆舟( coracle的复数形式 )	n. 柳条制成的小船
 coracoid	10	'kɒ:rәkɒid	n. 鸟喙骨, 喙突	a. 喙状的
 coracoscapula	10	,kɔrәkәu'skæpjulә	喙肩胛骨
 coral	4	'kɒrәl	n. 珊瑚, 珊瑚色	[化] 珊瑚
@@ -14073,7 +14073,7 @@ corallita	10	kɔrә'litә	珊瑚藤
 corallite	10	'kɒrәlait	n. 珊瑚石, 化石珊瑚	[化] 硫铜钴矿
 coralloid	10	'kɔrәlɔid	a. 珊瑚状的
 corallum	10	'kɔrәlәm	珊瑚体, 珊瑚骼
-corals	10	ˈkɔrəlz	n. 珊瑚( coral的复数形式 ); 珊瑚虫
+corals	4	ˈkɔrəlz	n. 珊瑚( coral的复数形式 ); 珊瑚虫	n. 珊瑚, 珊瑚色	[化] 珊瑚
 coram	9	'kɔ:rәm	prep. 在...面前	[法] 在面前
 coramine	10	'kәurәmin	可拉明, 尼可刹米（一种中枢神经刺激剂）
 coramjudice	10	-'dʒu:disi	在法官面前
@@ -14086,9 +14086,9 @@ corban	10	'kɔ:bæn	n. 对上帝之奉献
 corbeau	10	kɔ'bәu	乌鸦黑色
 corbeil	10	'kɒ:bel	n. 花篮式装饰
 corbel	9	'kɒ:bәl	n. 承材, 枕梁
-corbelled	10	'kɔ:rbeld	a. 以承材支撑的	v. 承材, 枕梁( corbel的过去式和过去分词 )
-corbelling	10	kɔ:r'belɪŋ	n. 支柱工程, 支柱结构	v. 承材, 枕梁( corbel的现在分词 )
-corbels	10	ˈkɔ:bəlz	v. 承材, 枕梁( corbel的第三人称单数 )
+corbelled	9	'kɔ:rbeld	a. 以承材支撑的	v. 承材, 枕梁( corbel的过去式和过去分词 )
+corbelling	9	kɔ:r'belɪŋ	n. 支柱工程, 支柱结构	v. 承材, 枕梁( corbel的现在分词 )
+corbels	9	ˈkɔ:bəlz	v. 承材, 枕梁( corbel的第三人称单数 )
 corbett	4		科比特（人名）	科比特（地名）
 corbiculate	10	kɔ:'bikjuleit	具花粉筐的； 具科孢子堆护膜的
 corbie	10	'kɔ:bi	n. 鸦, 渡乌
@@ -14111,7 +14111,7 @@ cord grass	4	'kɔ:dɡrɑ:s, -ɡræs	n. 带状草地（等于marsh grass）
 cordage	9	'kɔ:didʒ	n. 绳索, 船上索具, 某一指定地区的木材总数
 cordate	10	'kɒ:deit	a. 心脏形的	[医] 心形的(叶)
 cordectomy	10	kɔ'dektәmi	索带切除术
-corded	8	'kɒ:did	a. 用(细)绳子捆扎的
+corded	4	'kɒ:did	a. 用(细)绳子捆扎的
 cordelia	9	kɔ:'di:ljə	n. 科迪莉亚（女子名）；天卫六（环绕天王星运行的一颗卫星）
 cordelier	10	,kɔ:di'liə	n. 法资产阶级革命时的激进派党员在科尔得利教堂成立之政治组织
 cordelle	10	kɔ:'del	n. 纤绳
@@ -14123,12 +14123,12 @@ cordial	6	'kɒ:djәl	n. 兴奋剂, 补品	a. 热忱的, 诚恳的, 有兴奋作�
 cordialities	10	ˌkɔ:dˈɪælɪtɪz	n. 热诚, 诚挚( cordiality的名词复数 ); 热诚的行为（或言辞）
 cordiality	8	.kɒ:di'æliti	n. 热诚, 真挚
 cordially	7	'kɒ:djәli	adv. 诚恳地, 诚挚地, 诚实地
-cordials	10	ˈkɔ:djəlz	n. （不含酒精、加水饮用的）甜果汁饮料( cordial的复数形式 ); 一杯甜果汁饮料
+cordials	6	ˈkɔ:djəlz	n. （不含酒精、加水饮用的）甜果汁饮料( cordial的复数形式 ); 一杯甜果汁饮料
 cordierite	10	'kɔ:diәrait	n. 堇青石
 cordiform	10	'kɔ:difɔ:m	a. 心形的
 cordillas	10	'kɔ:dilәs	[美]粗毛呢
 cordillera	8	kɔ:di'ljeәrә	n. 山脉, 连绵的山脉
-cording	10	'kɔ:diŋ	n. 起凸线的织品, 绳索
+cording	4	'kɔ:diŋ	n. 起凸线的织品, 绳索
 cordis	10	'kɔ:dɪs	adj. 心脏的
 cordite	9	'kɒ:dait	n. 无烟线状火药	[化] 柯达炸药; 柯戴特(硝棉、硝化甘油、石油脂炸药)
 cordless	6	'kɒ:dlis	a. 无绳索的, 交直流两用的
@@ -14137,11 +14137,11 @@ cordoban	10	'kɔ:dәbæn	马臀革
 cordon	7	'kɒ:dәn	n. 哨兵线, 非常警戒线, 饰带	vt. 用警戒线围住
 cordonbleu	10	kɔ:dʒblә:	布设警戒线, 封锁交通
 cordoncillas	10	'kɔ:dәnsilәs	(科唐西拉斯)低级平布
-cordoned	10	ˈkɔ:dnd	v. 封锁, 用警戒线围住( cordon的过去式 )
-cordoning	10	ˈkɔ:dnɪŋ	v. 封锁, 用警戒线围住( cordon的现在分词 )
+cordoned	7	ˈkɔ:dnd	v. 封锁, 用警戒线围住( cordon的过去式 )
+cordoning	7	ˈkɔ:dnɪŋ	v. 封锁, 用警戒线围住( cordon的现在分词 )
 cordonnet	10	'kɔ:dәnit	(绣花或编结用的)粗丝线； 花边外缘饰线
 cordonnier	10	kɔ:dә'njә	位穿孔（一组卡片）； 警戒孔
-cordons	10	ˈkɔ:dnz	n. 警戒线, 警戒圈( cordon的复数形式 )
+cordons	7	ˈkɔ:dnz	n. 警戒线, 警戒圈( cordon的复数形式 )
 cordova	10	'kɔ:dəvə	n. 科尔多瓦（美国一城市名）；科尔多瓦（姓氏, 等于Cordoba）；哥多华（西班牙的一城市名）
 cordovan	9	'kɔ:dәvәn	n. 科尔多瓦皮革, 高级皮革, 用科尔多瓦皮制的皮鞋	a. 科尔多瓦皮制的
 corduroy	7	'kɒ:dәrɒi	n. 灯芯绒, 用灯芯绒布制的衣服, 灯芯绒裤子	a. 灯芯绒做的, (路、桥)用木头铺排成的
@@ -14209,16 +14209,16 @@ corium	10	'kɒ:riәm	n. 真皮	[医] 革化病毒属
 cork	5	kɒ:k	n. 软木塞, 软木树, 软木	[化] 木栓
 corkage	9	'kɒ:kidʒ	n. 拔瓶塞, 开瓶费
 corkboard	9	'kɔ:kbɔ:d	n. (绝热)软木板,软木公告板
-corked	9	kɔ:kt	a. 塞子塞住的, 用软木塞炭涂黑的, 有塞子气味的, (美)(非正式)喝醉酒的
+corked	5	kɔ:kt	a. 塞子塞住的, 用软木塞炭涂黑的, 有塞子气味的, (美)(非正式)喝醉酒的
 corker	9	'kɒ:kә	n. 塞瓶塞的人	[建] 压塞机, 木塞压紧机
 corkily	10	ˊkɒːkili	adv. 像软木地;快活地
-corking	10	'kɒ:kiŋ	a. 很好的	adv. 非常地
+corking	5	'kɒ:kiŋ	a. 很好的	adv. 非常地
 corkite	10	'kɔ:kait	磷菱铅矾
-corks	10	kɔ:ks	n. 脐梅衣
+corks	5	kɔ:ks	n. 脐梅衣
 corkscrew	7	'kɒ:kskru:	n. 拔塞钻	a. 螺旋形的	vt. 硬拉出, 探听	vi. 曲折行进
-corkscrewed	10	ˈkɔ:kskru:d	v. 硬拉出, 探听, 作螺旋状前进( corkscrew的过去式 )
-corkscrewing	10	ˈkɔ:kskru:ɪŋ	v. 硬拉出, 探听, 作螺旋状前进( corkscrew的现在分词 )
-corkscrews	10	ˈkɔ:kskru:z	n. 开塞钻, 螺丝锥( corkscrew的名词复数 )
+corkscrewed	7	ˈkɔ:kskru:d	v. 硬拉出, 探听, 作螺旋状前进( corkscrew的过去式 )
+corkscrewing	7	ˈkɔ:kskru:ɪŋ	v. 硬拉出, 探听, 作螺旋状前进( corkscrew的现在分词 )
+corkscrews	7	ˈkɔ:kskru:z	n. 开塞钻, 螺丝锥( corkscrew的名词复数 )
 corkwood	10	'kɒ:kwud	n. 软木斛
 corky	8	'kɒ:ki	a. 软木的, 活泼的
 corm	9	kɒ:m	n. 球茎	[医] 球茎
@@ -14229,7 +14229,7 @@ cormophyte	10	'kɔ:mәfait	n. 茎叶植物
 cormophytes	10	kɔ:'mɒfaɪts	茎叶植物
 cormophytic	10	,kɔ:mә'fitik	茎叶植物的
 cormorant	7	'kɒ:mәrәnt	n. 鸬鹚, 贪婪的人	a. 贪婪的
-cormorants	10	ˈkɔ:mərənts	n. 鸬鹚, 贪婪的人( cormorant的复数形式 )
+cormorants	7	ˈkɔ:mərənts	n. 鸬鹚, 贪婪的人( cormorant的复数形式 )
 cormus	10	'kɔ:rməs	茎叶体
 corn	3	kɒ:n	n. 玉蜀黍, 谷类, 谷粒, 鸡眼	vt. 使成颗粒, 腌
 corn beef	3		= corned beef
@@ -14261,8 +14261,8 @@ corndodger	10	'kɔ:n,dɔdʒә(r)	n. <美方>玉米烤饼(或煎饼),玉米团子
 corndog	10	'kɔ:ndɔ^	n. <美>(蘸玉米面糊食用的)玉米"热狗"
 cornea	7	'kɒ:niә	n. 角膜	[医] 角膜
 corneal	8	'kɒ:niәl	a. 角膜的	[医] 角膜的
-corneas	10	ˈkɔ:ni:əz	n. 眼角膜( cornea的名词复数 )
-corned	7	kɒ:nd	a. 结籽的, 盐腌的
+corneas	7	ˈkɔ:ni:əz	n. 眼角膜( cornea的名词复数 )
+corned	3	kɒ:nd	a. 结籽的, 盐腌的
 cornel	10	'kɒ:nәl	n. 山茱萸
 cornelia	9	kɔ:'ni:ljә	n. 科妮莉亚（女子名）
 cornelian	10	kɒ:'ni:ljәn	n. 红玉髓	[化] 光玉髓
@@ -14280,18 +14280,18 @@ corner pocket	2	ˈkɔ:nə ˈpɔkit	角落球袋
 corner post	2	ˈkɔ:nə pəust	角柱
 corner shop	2	ˈkɔ:nə ʃɔp	<英>住宅区附近的小商店
 cornerback	5	'kɔ:nәbæk	n. (美式橄榄球)侧卫
-cornered	8	'kɔ:nәd	a. 有...角的
+cornered	2	'kɔ:nәd	a. 有...角的
 cornerer	10	'kɔ:nәrә	n. 囤积居奇者, 垄断者
-cornering	9	'kɔ:nərɪŋ	转弯, 回转
+cornering	2	'kɔ:nərɪŋ	转弯, 回转
 cornerman	10	'kɔ:nəmæn	边锋
 cornerstone	5	'kɔ:nәstәjn	n. 奠基石, 基础
-cornerstones	10	ˈkɔ:nəˌstəʊnz	n. 奠基石( cornerstone的复数形式 ); 基础; 最重要部份; 柱石
+cornerstones	5	ˈkɔ:nəˌstəʊnz	n. 奠基石( cornerstone的复数形式 ); 基础; 最重要部份; 柱石
 cornerwise	10	'kɔ:nәwaiz	adv. 形成角状地, 对角地
 cornet	8	'kɒ:nit	n. 圆锥形纸袋, 短号	[医] 小助听筒
 cornetcy	10	'kɔ:nitsi	n. 古时骑兵掌旗官之官阶[职位]
 corneter	10	'kɔːnɪt	n. 【音乐】；短号
 cornetist	10	kɔ:'netist	n. 吹短号者
-cornets	10	kɔ:ˈnets	n. 短号( cornet的复数形式 ); （盛冰激凌的）圆锥形蛋卷; 吹短号者
+cornets	8	kɔ:ˈnets	n. 短号( cornet的复数形式 ); （盛冰激凌的）圆锥形蛋卷; 吹短号者
 cornett	10	kɔ:'net	n. 小铜喇叭
 cornetti	10	kɔ:'neti:	cornetto 的复数
 cornettist	10	kɔ:'netist	n. 小铜喇叭吹奏者
@@ -14300,18 +14300,18 @@ corneum	9	'kɔniәm	[医] 角质层
 corney	10	'kɔ:ni	[俚]=corny
 cornfed	10	'kɔ:nfed	看来营养健康而带土气的
 cornfield	6	'kɒ:nfi:ld	n. 玉米田
-cornfields	10	ˈkɔ:nfi:ldz	n. <美>玉米田, <英>小麦田( cornfield的复数形式 )
+cornfields	6	ˈkɔ:nfi:ldz	n. <美>玉米田, <英>小麦田( cornfield的复数形式 )
 cornflake	7	'kɔ:nfleɪk	n. 玉米片
 cornflour	8	ˈkɔ:nflaʊə(r)	n. （精制）玉米淀粉, 玉米粉
 cornflower	8	'kɒ:nflauә	n. 矢车菊
-cornflowers	10	ˈkɔ:nflauəz	n. 矢车菊( cornflower的复数形式 )
+cornflowers	8	ˈkɔ:nflauəz	n. 矢车菊( cornflower的复数形式 )
 cornforth	9		n. (Cornforth)人名；(英)康福思
 cornhusk	9	'kɔ:nhʌsk	n. 玉米的壳
 cornhusker	10	'kɔ:n,hʌskә(r)	n. 美国内布拉斯加州居民之绰号(意为剥玉米皮的乡巴佬)
 cornhusking	10	'kɔ:n,hʌskiŋ	n. <美>剥玉米,剥玉米会(亲朋邻里的欢聚活动)
 cornice	7	'kɒ:nis	n. 檐口	vt. 给...装檐口
-corniced	10	'kɒ:nist	a. 有飞檐的
-cornices	10	ˈkɔ:nisiz	n. 檐口( cornice的名词复数 )
+corniced	7	'kɒ:nist	a. 有飞檐的
+cornices	7	ˈkɔ:nisiz	n. 檐口( cornice的名词复数 )
 corniche	9	'kɔ:niʃ	n. 沿峭壁的路
 cornichon	10	kɔ:ni:'ʃәjn	<法> n.醋渍小黄瓜,酸黄瓜
 cornicle	10	'kɔ:nɪkl	腹管
@@ -14321,7 +14321,7 @@ corniform	10	'kɔ:nifɔ:m	角形, 角状
 cornigerous	10	'kɔ:nɪʒərəs	具角的
 cornily	10	ˊkɒːnili	adv. corniness<br />n. 谷类的,带乡下味的,粗野的
 corniness	10	ˊkɒːninis	n. 毂类;乡下味;粗野
-corning	8		[电] 细粒透镜
+corning	3		[电] 细粒透镜
 cornish	5	'kɔ:niʃ	a. 康沃尔人的；康沃尔郡的
 cornishman	9	'kɔ:niʃmәn	n. (英国)康沃尔郡人
 cornland	10	'kɔ:nlænd	n. 种谷物的土地
@@ -14337,7 +14337,7 @@ cornstalk	8	'kɒ:nstɒ:k	n. 谷类的秆, 玉米秆
 cornstarch	7	'kɒ:nstɑ:tʃ	n. 玉米淀粉	[医] 玉蜀黍淀粉
 cornucopia	7	.kɒ:nju'kәupiә	n. 丰盛	[医] 外侧隐窝(第四脑室)
 cornucopian	10	kɒːnjuˊkoupiәn	a. 丰富的,丰饶的
-cornucopias	10	ˌkɔ:nəˈkəʊpi:əz	n. 丰饶角（象征丰饶的羊角, 角内呈现满溢的鲜花、水果等）( cornucopia的名词复数 )
+cornucopias	7	ˌkɔ:nəˈkəʊpi:əz	n. 丰饶角（象征丰饶的羊角, 角内呈现满溢的鲜花、水果等）( cornucopia的名词复数 )
 cornus	10	'kɔ:nәs	n. 山茱萸
 cornute	10	kɔ:'nju:t	a. 角状的, 有角的
 cornuted	10	kɒ:'nju:tid	a. 有角的, 角状的, 带绿帽的
@@ -14351,7 +14351,7 @@ corol	10	'kɔrәl	花冠
 corolitic	10	,kɔ(:)rә'litik	a. 树叶纹装饰的
 corolla	9	kә'rɒlә	n. 花冠	[医] 卵冠; 花冠
 corollaceous	10	.kɒ:rә'leiʃәs	a. 花冠的, 象花冠的
-corollaries	10	kəˈrɔləriz	n. 必然的结果, 系, 推论( corollary的名词复数 )
+corollaries	6	kəˈrɔləriz	n. 必然的结果, 系, 推论( corollary的名词复数 )
 corollary	6	kә'rɒlәri	n. 必然的结果, 系, 推论
 corollate	10	kә'rɔleit	a. 有花冠的
 corollated	10	kə'rɔleit; -lit	a. 【植物学】有花冠的[亦作 corollated ／kə:'rɔleitid／]
@@ -14369,22 +14369,22 @@ coronadite	10	'kɔrәnәdait	铅硬锰矿
 coronae	10	kә'rәjni:	圆烛架, 光圈
 coronagraph	9	kә'rәunә,^ræf	n. 日冕仪
 coronal	7	'kɒrәnәl	n. 冠, 花冠, 冠状物	a. 冠的, 花冠的, 头顶的
-coronaries	10	ˈkɔrəˌneriz	n. 冠状动脉的( coronary的复数形式 )
+coronaries	5	ˈkɔrəˌneriz	n. 冠状动脉的( coronary的复数形式 )
 coronarism	10	kɔrәnә'rizm	冠状动脉病态, 心绞痛
 coronaritis	10	kɔrәnә'raitis	冠状动脉炎
 coronarius	10	kɔrәnә'riәs	冠状动脉的
 coronary	5	'kɒrәnәri	a. 冠的, 花冠的, 冠状的	[医] 冠状的
-coronas	10	kəˈrəʊnəz	n. 日冕, 日华( corona的名词复数 )
+coronas	7	kəˈrəʊnəz	n. 日冕, 日华( corona的名词复数 )
 coronate	10	'kɒrәneit	vt. 给...加冕
 coronation	5	.kɔ:rә'neiʃәn	n. 加冕礼
 coronation chicken	5		加冕鸡（用鸡肉蘸杏子酱做成的冷盘）
-coronations	10	ˌkɔ:rəˈneɪʃənz	n. 加冕礼( coronation的复数形式 )
+coronations	5	ˌkɔ:rəˈneɪʃənz	n. 加冕礼( coronation的复数形式 )
 coronavirus	9	,kɔrәnә'vairәs	n. [微]日冕形病毒,冠状病毒
 coroner	4	'kɒrәnә	n. 验尸官	[医] 检验员
-coroners	10	ˈkɔrənəz	n. 验尸官, 死因裁判官( coroner的复数形式 )
+coroners	4	ˈkɔrənəz	n. 验尸官, 死因裁判官( coroner的复数形式 )
 coronet	7	'kɒrәnit	n. 冠, 小冠冕, 冠状头饰	[医] 马蹄冠
 coroneted	10	'kɒrənetɪd	a. 戴冠的, 贵族的
-coronets	10	ˈkɔrənits	n. 宝冠, 小冠冕( coronet的复数形式 )
+coronets	7	ˈkɔrənits	n. 宝冠, 小冠冕( coronet的复数形式 )
 coronetted	10	ˊkɒrәnitid	a. 戴冠的;贵族的
 coroniform	10	kәrɔni'fɔ:m	冠形的
 coronograph	10	kɔrәnә'^ræf	n. 日冕观测仪
@@ -14402,7 +14402,7 @@ corporal	5	'kɒ:pәrәl	n. 下士	a. 肉体的, 身体的, 个人的
 corporalities	10	kɔːpə'rælɪtɪ	n. 形体性；肉体性
 corporality	10	kɒ:pә'ræliti	n. 具有形体的, 肉体, 身体
 corporally	10	'kɒ:pәrәli	adv. 肉体地, 身体地, 个人地
-corporals	10	ˈkɔ:pərəlz	n. 人体的( corporal的复数形式 )
+corporals	5	ˈkɔ:pərəlz	n. 人体的( corporal的复数形式 )	n. 下士	a. 肉体的, 身体的, 个人的
 corporate	2	'kɒ:pәrit	a. 社团的, 合伙的, 公司的	[经] 团体的, 法人的, 社团的
 corporate bond	2	ˈkɔ:pərit bɔnd	公司债，公司债券
 corporate executive	2		公司执行人员	企业高管
@@ -14427,13 +14427,13 @@ corps de ballet	4	kɔ: dә 'bælei	芭蕾舞团
 corpse	4	kɒ:ps	n. 尸体	[医] 尸体
 corpse candle	4		鬼火, 点在尸体旁的蜡烛
 corpselike	10	'kɒ:pslaik	a. 似尸体的
-corpses	10	kɔ:psiz	n. 死尸, 尸体( corpse的复数形式 )
+corpses	4	kɔ:psiz	n. 死尸, 尸体( corpse的复数形式 )	n. 尸体	[医] 尸体
 corpsman	8	'kɒ:mәn	n. 战地医护兵
 corpulence	9	'kɒ:pjulәns	n. 肥胖	[医] 肥胖
 corpulent	8	'kɒ:pjulәnt	a. 肥大的, 肥胖的	[医] 肥胖的
 corpus	5	'kɒ:pәs	n. (事物的)主体, 文集, 本金, 语料库	[医] 体
 corpuscle	9	'kɒ:pʌsәl	n. 细胞, 血球, 微粒	[计] 微粒, 粒子
-corpuscles	10	'kɔ:pʌslz	n. 细胞, 血球, 小体( corpuscle的复数形式 )
+corpuscles	9	'kɔ:pʌslz	n. 细胞, 血球, 小体( corpuscle的复数形式 )
 corpuscular	10	kɒ:'pʌskjulә	a. 微粒子的	[医] 小体的, 细胞的
 corpuscule	10	kɔ:'pʌskju:l	n. 血球, 细胞, 小体, 粒子, 微粒
 corpusculum	10	kɔ:'pʌskjulәm	小体
@@ -14441,40 +14441,40 @@ corpusculus	10	kɔ:'pʌskjulәs	球, 微粒体
 corpuses	10	ˈkɔ:pəsɪz	n. （书面的, 有时为口语的）资料, 文集, 汇编( corpus的复数形式 )
 corrade	10	kә'reid	v. 侵蚀
 corraded	10	kəˈreidid	v. 侵蚀( corrade的过去式和过去分词 )
-corrades	10	kəˈreidz	v. 侵蚀( corrade的第三人称单数 )
+corrades	10	kəˈreidz	v. 侵蚀( corrade的第三人称单数 )	v. 侵蚀
 corradiation	10	kәreidi'eiʃәn	束流会聚
-corrading	10	kəˈreidɪŋ	v. 侵蚀( corrade的现在分词 )
+corrading	10	kəˈreidɪŋ	v. 侵蚀( corrade的现在分词 )	v. 侵蚀
 corrado	8		n. (Corrado)人名；(英、法、意)科拉多
 corral	6	kɒ:'rɑ:l	n. 畜栏	vt. 把...关进畜栏
 corraled	10	kəˈræld	v. 把…赶入畜栏( corral的过去式 )
 corraling	10	'kərɑ:lɪŋ	v. 把…赶入畜栏( corral的现在分词 )
-corrals	10	kəˈrælz	v. 把…赶入畜栏( corral的第三人称单数 )
+corrals	6	kəˈrælz	v. 把…赶入畜栏( corral的第三人称单数 )
 corrasion	10	kә'reiʒәn	n. 侵蚀
 corrasive	10	-'reisiv	a. 侵蚀的
 correct	2	kә'rekt	a. 正确的, 合适的	vt. 改正, 订正
 correct a defect	4		纠正缺陷
 correctable	8		[计] 可校正的
-corrected	7	kә'rektid	a. 修正的；校正的；折算的
-correcting	9		[计] 校正的
+corrected	2	kә'rektid	a. 修正的；校正的；折算的
+correcting	2		[计] 校正的
 correction	4	kә'rekʃәn	n. 订正, 改正, 改正的地方	[化] 校正
 correction fluid	4	kəˈrekʃən ˈflu:ɪd	n. 修正液, 纠正液
 correctional	6	kә'rekʃәnәl	a. 改正的, 修正的, 矫正的
 correctioner	10	kə'rekʃ(ə)n	n. 纠正, 改正；校正；订正过的东西
-corrections	10	kə'rekʃnz	n. 修改( correction的复数形式 ); 改[纠]正; 惩罚; 有待改正
+corrections	4	kə'rekʃnz	n. 修改( correction的复数形式 ); 改[纠]正; 惩罚; 有待改正
 correctitude	10	kә'rektitju:d	n. 端正, 得体	[法] 端正, 正派
 corrective	6	kә'rektiv	a. 纠正的, 改正的, 矫正的	n. 改善法, 矫正物
 correctly	3	kә'rektli	adv. 对, 正确, 恰当, 符合一般性准则, 符合行为准则, 端正, 符合
 correctness	6		[计] 正确性	[经] 正确性
 corrector	8	kә'rektә	n. 修正者, 校正者, 校对者	[化] 修正器
-corrects	10	kəˈrekts	v. 改正( correct的第三人称单数 ); [数学、物理学]校正; （试卷）改错; 批改
+corrects	2	kəˈrekts	v. 改正( correct的第三人称单数 ); [数学、物理学]校正; （试卷）改错; 批改
 correlate	4	'kɒrәleit	n. 有相互关系的东西, 相关物	vt. 使有相互关系	vi. 相关
 correlate to	4		相互关联
 correlate with	4		与…相关
-correlated	8	'kɒrәleitid	a. 有相互关系的
-correlates	10	ˈkɔrileits	n. 有相关性( correlate的名词复数 )
+correlated	4	'kɒrәleitid	a. 有相互关系的
+correlates	4	ˈkɔrileits	n. 有相关性( correlate的名词复数 )
 correlation	3	.kɒrә'leiʃәn	n. 相互关系, 相关, 关联	[医] 相关, 联系
 correlational	7		相关的
-correlations	10	ˌkɔ:rəˈleɪʃənz	n. 相互的关系( correlation的复数形式 )
+correlations	3	ˌkɔ:rəˈleɪʃənz	n. 相互的关系( correlation的复数形式 )
 correlative	8	kә'relәtiv	a. 有相互关系的, 相关的	n. 相关物, 相关语, 关联词
 correlativity	10	kәrelә'tiviti	n. 相互关系, 相关性
 correlator	10	kɔri'leitә	n. 相关器	[计] 相关子, 相关器
@@ -14484,24 +14484,24 @@ correspond	3	.kɒri'spɒnd	vi. 符合, 通信, 相当	[法] 符合, 一致, 相�
 correspond to	3		相当于..., 与...相对应
 correspond with	3		符合, 一致, 通信
 correspondance	10	kɒrɪs'pɒndɑ:ns	n. 往来函件
-corresponded	10	ˌkɔrisˈpɔndid	v. 相符合( correspond的过去式和过去分词 ); 相一致; 相当; 通信
+corresponded	3	ˌkɔrisˈpɔndid	v. 相符合( correspond的过去式和过去分词 ); 相一致; 相当; 通信
 correspondence	4	.kɒri'spɒndәns	n. 相符, 通信, 信件	[医] 对应, 相对
 correspondence course	4	ˌkɔrisˈpɔndəns kɔː(r)s	n. 函授课程
-correspondences	10	ˌkɔrisˈpɔndənsiz	n. 通信( correspondence的复数形式 ); 信件; 符合; 一致
+correspondences	4	ˌkɔrisˈpɔndənsiz	n. 通信( correspondence的复数形式 ); 信件; 符合; 一致
 correspondencies	10	,kɔːrɪ'spɒndənsɪ	n. 符合；一致；相应；找到
 correspondency	10	,kɔris'pɔndәnsi	n. 符合, 相应, 一致	[计] 符合, 找到
 correspondent	3	.kɒri'spɒndәnt	n. 通讯记者, 通信者	[经] 客户, 代理商行, 代理银行
-correspondents	10	ˌkɔrisˈpɔndənts	n. 通讯员, 记者( correspondent的复数形式 ); 通信者
-corresponding	4	.kɒri'spɒndiŋ	a. 相当的, 一致的, 通信的	[计] 对应
-corresponding to	4		相当于..., 与...相一致
+correspondents	3	ˌkɔrisˈpɔndənts	n. 通讯员, 记者( correspondent的复数形式 ); 通信者
+corresponding	3	.kɒri'spɒndiŋ	a. 相当的, 一致的, 通信的	[计] 对应
+corresponding to	3		相当于..., 与...相一致
 correspondingly	5		adv. 相应地, 相对地
-corresponds	10	ˌkɔrisˈpɔndz	v. 相符合( correspond的第三人称单数 ); 相一致; 相当; 通信
+corresponds	3	ˌkɔrisˈpɔndz	v. 相符合( correspond的第三人称单数 ); 相一致; 相当; 通信
 corresponsive	10	,kɔris'pɔnsiv	a. 反应的, 相当的
 corrida	9	kɒ:'ri:ðɑ:	n. 斗牛
 corridas	10	kɔ:ˈri:ðɑ:z	n. 斗牛( corrida的名词复数 )
 corrider	10	'kɔ:raɪdə	n. 走廊
 corridor	3	'kɒridɒ:	n. 走廊, 回廊, 人口密集地带
-corridors	10	'kɒrɪdɔ:z	n. 走廊, 通道( corridor的复数形式 ); 走廊（一国领土通过他国境内的狭长地带）
+corridors	3	'kɒrɪdɔ:z	n. 走廊, 通道( corridor的复数形式 ); 走廊（一国领土通过他国境内的狭长地带）
 corrie	8	'kɒri	n. 山侧的圆形凹地
 corrigan	8		n. (Corrigan)人名；(意、法)科里甘；(英)科里根
 corrigenda	10	ˌkɒrɪˈdʒendə	n. 勘误表, 正误表; 应改正的错误, 勘误表( corrigendum的名词复数 )
@@ -14512,19 +14512,19 @@ corrigible	10	'kɔridʒәbl	a. 可改正的, 愿意改正的
 corrival	10	kә'raivl	n. 竞争的对手
 corroborant	10	kә'rɒbәrәnt	a. 强身的, 确证的	n. 强壮剂, 确证的事实
 corroborate	6	kә'rɒbәreit	vt. 巩固, 确证	[法] 确证, 确定, 证实
-corroborated	10	kəˈrɔbəˌreɪtid	v. 证实, 支持（某种说法、信仰、理论等）( corroborate的过去式 )
-corroborates	10	kəˈrɔbəˌreɪts	v. 证实, 支持（某种说法、信仰、理论等）( corroborate的第三人称单数 )
-corroborating	8	kəˈrɔbəˌreɪtɪŋ	v. 证实, 支持（某种说法、信仰、理论等）( corroborate的现在分词 )
+corroborated	6	kəˈrɔbəˌreɪtid	v. 证实, 支持（某种说法、信仰、理论等）( corroborate的过去式 )
+corroborates	6	kəˈrɔbəˌreɪts	v. 证实, 支持（某种说法、信仰、理论等）( corroborate的第三人称单数 )
+corroborating	6	kəˈrɔbəˌreɪtɪŋ	v. 证实, 支持（某种说法、信仰、理论等）( corroborate的现在分词 )
 corroboration	7	kә.rɒbә'reiʃәn	n. 确实, 确证, 确证的事实	[法] 加强证据, 独立证据, 确证
 corroborative	9	kә'rɔbәrәtiv	a. 确证的	[法] 确证的, 确定的
 corroborator	10	kә'rɒbәreitә	n. 确证者	[法] 助证者, 确证者, 确证物
 corroboratory	10	kә'rɔbәrәtәri	a. 确定的, 证实的
 corroboree	10	kә'rɔbәri	n. 舞蹈晚会, 狂欢会, 喧闹, 骚动
 corrode	7	kә'rәud	vt. 使腐蚀, 侵蚀, 破坏	vi. 被侵蚀, 起腐蚀作用
-corroded	8	kəˈrəudid	a. 已被腐蚀的	v. 使腐蚀, 侵蚀( corrode的过去式和过去分词 )
+corroded	7	kəˈrəudid	a. 已被腐蚀的	v. 使腐蚀, 侵蚀( corrode的过去式和过去分词 )
 corrodent	10	kә'rәudәnt	a. (=corrosive)腐蚀的, 刻毒的
 corrodentia	10	kɔrәu'denʃiә	[pl. ][动]啮虫目
-corrodes	10	kəˈrəudz	v. 使腐蚀, 侵蚀( corrode的第三人称单数 )
+corrodes	7	kəˈrəudz	v. 使腐蚀, 侵蚀( corrode的第三人称单数 )
 corrodible	10	kә'rәudәbl	a. 可腐蚀的, 可侵蚀的	[建] 可被腐蚀的
 corrody	10	'kɔ:rədi	n. 【旧英国法律】 =corody
 corronel	10	kә'rәunel	耐蚀镍钼铁合金
@@ -14535,27 +14535,27 @@ corrosive	7	kә'rәusiv	a. 腐蚀的, 腐蚀性的, 有害的	n. 腐蚀物, 腐�
 corrosometer	10	kәrә'sɔmitә	腐蚀性测定计
 corrugate	8	'kɒrugeit	vt. 使起皱, 成波状	vi. 起皱	a. 有皱的, 起皱的, 波状的
 corrugated	6	'kɒrugeitid	a. 皱纹的, 波状的	[医] 波纹的, 皱状的
-corrugates	10	ˈkɔ:rəˌgeɪts	v. （使某物）起皱褶, 起皱纹, 起波纹( corrugate的第三人称单数 )
+corrugates	8	ˈkɔ:rəˌgeɪts	v. （使某物）起皱褶, 起皱纹, 起波纹( corrugate的第三人称单数 )
 corrugation	9	.kɒru'geiʃәn	n. 起皱, 波纹, 皱状	[电] 波形, 棱皱
-corrugations	10	,kɔːrʊ'ɡeɪʃən	n. 起皱；皱状；灌水沟；波纹成形
+corrugations	9	,kɔːrʊ'ɡeɪʃən	n. 起皱；皱状；灌水沟；波纹成形
 corrugativus	10	,kɔru'^eitivәs	皱缩的
 corrugator	10	'kɒrugeitә	n. 皱眉肌	[医] 皱眉肌
 corrupt	4	kә'rʌpt	a. 腐败的, 贪污的, 讹误充斥的	vt. 使腐烂, 腐蚀, 使恶化	vi. 腐烂, 堕落
-corrupted	8		a. 毁坏的；腐败的；崩溃的
+corrupted	4		a. 毁坏的；腐败的；崩溃的
 corruptibility	10	kә.rʌptә'biliti	n. 腐败性, 易腐败的倾向, 堕落性
 corruptible	9	kә'rʌptәbl	a. 易腐败的, 易堕落的, 可收买的
 corruptibly	10	kәˊrʌptәbli	adv. 易腐败[堕落] 地
-corrupting	8	kəˈrʌptɪŋ	v. （使）败坏( corrupt的现在分词 ); （使）腐化; 引起（计算机文件等的）错误; 破坏
+corrupting	4	kəˈrʌptɪŋ	v. （使）败坏( corrupt的现在分词 ); （使）腐化; 引起（计算机文件等的）错误; 破坏
 corruption	3	kә'rʌpʃәn	n. 腐败, 堕落, 贪污	[计] 论误
 corruptionist	10	kә'rʌpʃәnist	n. 行贿的人, 舞弊政治家
 corruptive	9	kә'rʌptiv	a. 使腐败的, 腐败性的, 使堕落的
 corruptly	9	kə'rʌptlɪ	adv. 腐败（堕落）地, 可被收买的
 corruptness	10	kə'rʌptnɪs	n. 堕落, 腐败
-corrupts	10	kəˈrʌpts	v. （使）败坏( corrupt的第三人称单数 ); （使）腐化; 引起（计算机文件等的）错误; 破坏
+corrupts	4	kəˈrʌpts	v. （使）败坏( corrupt的第三人称单数 ); （使）腐化; 引起（计算机文件等的）错误; 破坏
 corry	9		n. (Corry)人名；(英)科里	悬冰斗	冰斗
 corsac	10	'kɔ:sæk	n. 鞑靼狐
 corsage	8	kɒ:'sɑ:ʒ	n. 女服胸部, 胸衣, 装饰花
-corsages	10	kɔ:ˈsɑ:ʒz	n. 女服的胸部或腰部, 胸衣, <美>装饰女服上身或肩部的小花束( corsage的复数形式 )
+corsages	8	kɔ:ˈsɑ:ʒz	n. 女服的胸部或腰部, 胸衣, <美>装饰女服上身或肩部的小花束( corsage的复数形式 )
 corsair	8	'kɒ:sєә	n. 海盗, 海盗船, 回教徒的私掠船
 corse	10	kɔ:s	n. [古语、诗歌用语]尸体（等于Corsia）
 corselet	10	'kɒ:slit	n. 盔甲, 胸衣
@@ -14566,7 +14566,7 @@ corseted	9	'kɔ:sɪtɪd	带有胸衣的, 穿着胸衣的
 corsetiere	10	,kɔ:si'tiә	n. 女服胸衣商
 corseting	10	'kɔːsɪt	n. （妇女用的）束腹, 紧身褡；（中世纪流行的）紧身外套	vt. 给…穿上束腹；严格控制	n. (Corset)人名；(法)科尔塞
 corsetry	10	'kɔ:sitri	紧身衣(集合称),紧身衣裁制业,紧身衣销售业
-corsets	10	ˈkɔ:sits	n. （妇女为衬托身体的）紧身胸衣( corset的名词复数 )
+corsets	7	ˈkɔ:sits	n. （妇女为衬托身体的）紧身胸衣( corset的名词复数 )
 corsetting	10	'kɔ:sitiŋ	n. 束腹, 妇女的胸衣
 corsica	8	'kɔ:sikә	n. 科西嘉岛
 corsican	9	'kɔ:sikәn	a. 科西嘉的, 科西嘉方言的, 科西嘉人的	n. 科西嘉人, 科西嘉方言
@@ -14600,13 +14600,13 @@ corundellite	10	kә'rʌndilait	珍珠云母
 corundum	9	kә'rʌndәm	n. 刚玉, 金刚砂	[化] 刚玉
 coruscant	10	kә'rʌskәnt	a. 闪的, 闪烁的
 coruscate	9	'kɒrәskeit	vi. 闪烁, 熠熠生辉, 焕发
-coruscated	10	ˈkɔ:rəˌskeɪtid	v. <正>闪光, 闪烁( coruscate的过去式和过去分词 )
-coruscates	10	ˈkɔ:rəˌskeɪts	v. <正>闪光, 闪烁( coruscate的第三人称单数 )
-coruscating	10	ˈkɔ:rəˌskeɪtɪŋ	v. <正>闪光, 闪烁( coruscate的现在分词 )
+coruscated	9	ˈkɔ:rəˌskeɪtid	v. <正>闪光, 闪烁( coruscate的过去式和过去分词 )
+coruscates	9	ˈkɔ:rəˌskeɪts	v. <正>闪光, 闪烁( coruscate的第三人称单数 )
+coruscating	9	ˈkɔ:rəˌskeɪtɪŋ	v. <正>闪光, 闪烁( coruscate的现在分词 )
 coruscation	10	.kɒrәs'keiʃәn	n. 闪光, 焕发	[医] 闪光感
 corve	10	kɔ:v	矿场的轨道斗车
 corvee	10	'kɒ:vei	n. 强迫劳役
-corves	10	kɔ:vz	n. corf的复数
+corves	10	kɔ:vz	n. corf的复数	矿场的轨道斗车
 corvet	10	kɔ:'vet	n. (古代的)木帆海防舰,轻型护卫舰,驱潜快艇,<英军俚>专门追求军官的海军女兵
 corvette	8	kɔ:'vet	n. 克尔维特式轻巡航舰, 小型护舰
 corvina	10	kɔ:'vi:nә	n. (corbina之变体)<美>[鱼]石首鱼
@@ -14634,15 +14634,15 @@ coseparator	10	kәu'sepәreitә	余隔离元
 cosey	10	'kәuzi	a. 舒适的, 安逸的
 cosgrove	9		n. (Cosgrove)人名；(英、德)科斯格罗夫
 cosh	9	kɔʃ	n. 大头棍, 内装金属的橡皮棒, 铅棒, 短棍	vt. 用短棍打, 用棍棒打
-coshed	10	kɔʃt	v. 以短棒攻击( cosh的过去式 )
+coshed	9	kɔʃt	v. 以短棒攻击( cosh的过去式 )	n. 大头棍, 内装金属的橡皮棒, 铅棒, 短棍	vt. 用短棍打, 用棍棒打
 cosher	10	'kɒʃә	vt. 给好吃的东西, 溺爱, 娇养
 coshering	10	ˈkɔʃərɪŋ	v. 给好吃的东西, 娇养, 溺爱( cosher的现在分词 )
-coshes	10	kɔʃiz	v. 以短棒攻击( cosh的第三人称单数 )
-coshing	10	kɔʃɪŋ	v. 以短棒攻击( cosh的现在分词 )
+coshes	9	kɔʃiz	v. 以短棒攻击( cosh的第三人称单数 )	n. 大头棍, 内装金属的橡皮棒, 铅棒, 短棍	vt. 用短棍打, 用棍棒打
+coshing	9	kɔʃɪŋ	v. 以短棒攻击( cosh的现在分词 )	n. 大头棍, 内装金属的橡皮棒, 铅棒, 短棍	vt. 用短棍打, 用棍棒打
 cosi	9		[电影]科丝姑娘
 cosie	10	'kәjzi	a. (=cozy)舒服的, 暖和的
-cosier	10	ˈkəuziə	a. 温暖舒适的( cosy的比较级 ); 亲切友好的
-cosies	10	ˈkəuziz	n. 温暖舒适的( cosy的复数形式 ); 亲切友好的
+cosier	4	ˈkəuziə	a. 温暖舒适的( cosy的比较级 ); 亲切友好的
+cosies	4	ˈkəuziz	n. 温暖舒适的( cosy的复数形式 ); 亲切友好的
 cosign	10	'kәu'sain	v. 联合署名, 连署保证
 cosignatory	10	.kәu'signәtәri	a. 连署的, 连名的	n. 连署人
 cosigned	10	ˈkəuˈsaind	v. 联合署名, 联署保证( cosign的过去式和过去分词 )
@@ -14662,7 +14662,7 @@ cosmetic	5	kɒz'metik	n. 化妆品	a. 化妆用的
 cosmetically	9	kɔz'metikli	adv. 从美容方面, 通过化妆
 cosmetician	10	,kɔzmә'tiʃәn	n. 化妆品制造专家, 整容专家
 cosmeticize	10	kɔz'metәsaiz	用化妆品打扮； 粉饰； 为...涂脂抹粉
-cosmetics	5		n. 装饰品；化妆品（cosmetic的复数）
+cosmetics	5		n. 装饰品；化妆品（cosmetic的复数）	n. 化妆品	a. 化妆用的
 cosmetologist	9	,kɔzmә'tɔlәdʒist	n. 整容专家
 cosmetology	8	.kɒzmә'tɒlәdʒi	n. 美容术	[医] 美容学
 cosmic	4	'kɒzmik	a. 宇宙的, 宇宙航行的, 无限的, 有秩序的	[医] 宇宙的
@@ -14702,12 +14702,12 @@ cosmoline	10	'kɔzmә,li:n	n. 防腐油, 润滑油	vt. 在...上涂以润滑油/
 cosmologic	10	,kɔzmәj'lɔdʒik	a. 宇宙论的,宇宙哲学的
 cosmological	6	.kɒzmә'lɒdʒikl	a. 宇宙哲学的, 宇宙论的
 cosmologist	7	kɒz'mɒlәdʒist	n. 宇宙学家, 宇宙论者
-cosmologists	10	kɔz'mɔlədʒist	n. 宇宙论者, 宇宙学家
+cosmologists	7	kɔz'mɔlədʒist	n. 宇宙论者, 宇宙学家
 cosmology	6	kɒz'mɒlәdʒi	n. 宇宙哲学, 宇宙论	[电] 宇宙论
 cosmonaut	7	'kɒzmәnɒ:t	n. 宇航员
 cosmonautic	10	,kɔzmәu'nɔ:tik	航天的, 宇宙飞行的, 宇宙航行学［术］, 航天学
 cosmonautics	10	,kɔzmә'nɔ:tiks	n. 宇宙航行术, 宇宙航行学
-cosmonauts	10	ˈkɔzməˌnɔ:ts	n. 俄国宇航员( cosmonaut的复数形式 )
+cosmonauts	7	ˈkɔzməˌnɔ:ts	n. 俄国宇航员( cosmonaut的复数形式 )
 cosmonette	10	,kɔzmә'net	n. 女宇航员
 cosmophysics	10	,kɔzmә'fisiks	宇宙物理学
 cosmoplastic	10	,kɔzmә'plæstik	a. 宇宙构成的
@@ -14716,7 +14716,7 @@ cosmopolitain	10	kɒzmәˊpɒlitәn	n. 四海一家的
 cosmopolitan	6	,kɔzmә'pɔlitәn	a. 世界主义的, 世界性的, 全世界的, 遍生的, 不偏狭的, 卓有见识的	n. 世界主义者, 世界性
 cosmopolitanism	9	,kɔzmә'pɔlitәnizәm	n. 世界主义	[法] 世界主义, 世界大同主义
 cosmopolitanize	10	,kɔzmә'pɔlitәnaiz	vt.vi. 世界主义化
-cosmopolitans	10	kɒzmə'pɒlɪtənz	n. 世界性的( cosmopolitan的复数形式 ); 全球各国的; 有各国人的; 受各国文化影响的
+cosmopolitans	6	kɒzmə'pɒlɪtənz	n. 世界性的( cosmopolitan的复数形式 ); 全球各国的; 有各国人的; 受各国文化影响的
 cosmopolite	10	kɔz'mɔpәlait	n. 世界主义者, 世界性	a. 世界主义的
 cosmopolitism	10	kɔz'mɔpәlaitizәm	n. 世界主义, 大同思想
 cosmorama	10	.kɒzmә'ræmә	n. (世界风俗景物的)照片展览
@@ -14736,16 +14736,16 @@ coss	10	kəus	abbr. cooperative osteosarcoma study 骨肉瘤合作研究
 cossack	7	'kɔsæk	n. 哥萨克, 武装镇压队队员, 哥萨克轻骑兵, 哥萨克人	a. 哥萨克的, 哥萨克人的
 cossas	10	'kɒsəz	细平布
 cosset	7	'kɒsit	n. 供玩赏的小动物, 爱畜	vt. 宠爱, 珍爱, 溺爱
-cosseted	10	ˈkɔsɪtid	v. 宠爱, 娇养, 纵容( cosset的过去式 )
-cosseting	10	ˈkɔsɪtɪŋ	v. 宠爱, 娇养, 纵容( cosset的现在分词 )
-cossets	10	ˈkɔsɪts	v. 宠爱, 娇养, 纵容( cosset的第三人称单数 )
+cosseted	7	ˈkɔsɪtid	v. 宠爱, 娇养, 纵容( cosset的过去式 )
+cosseting	7	ˈkɔsɪtɪŋ	v. 宠爱, 娇养, 纵容( cosset的现在分词 )
+cossets	7	ˈkɔsɪts	v. 宠爱, 娇养, 纵容( cosset的第三人称单数 )
 cossette	10	'kɔsit	n. 甜菜丝
 cossie	10	'kɔzi	n. <主澳口>游泳衣,泳装
 cost	1	kɒst	n. 代价, 价值, 费用	vi. 花费	vt. 使失去, 值, 使花费
-cost cutting	4	kɔst ˈkʌtɪŋ	成本削减
+cost cutting	1	kɔst ˈkʌtɪŋ	成本削减
 cost down	1	kɔst daun	降价; 降低成本
 cost increase	1		成本增加
-cost of living	2	kɔst ɔv ˈliviŋ	n. 生活费; 生活费用
+cost of living	1	kɔst ɔv ˈliviŋ	n. 生活费; 生活费用
 cost-benefit	10	'kɔst'benifit	a. 成本效益(分析)的
 cost-competitive	10	'kɒstkəmp'etətɪv	adj. 有成本竟争力的
 cost-conscious	10	'kɒstk'ɒnʃəs	adj. 注重节约成本的
@@ -14772,8 +14772,8 @@ coster	10	'kɔstә	n. 水果(鱼类)叫卖小贩
 costermonger	9	'kɔstәmʌŋ^ә(r)	n. 水果,鱼叫卖小贩
 costful	10	'kɔstfjl	a. (=costly)珍贵的, 昂贵的
 costiasis	10	'kɒstɪəsɪs	口丝虫病
-costing	6	'kɒstiŋ	n. 成本计算, 成本会计	[经] 成本计算
-costings	10	ˈkɔstɪŋz	n. 成本计算( costing的复数形式 )
+costing	1	'kɒstiŋ	n. 成本计算, 成本会计	[经] 成本计算
+costings	1	ˈkɔstɪŋz	n. 成本计算( costing的复数形式 )	n. 成本计算, 成本会计	[经] 成本计算
 costive	10	'kɒstiv	a. 便秘的, 小气的	[医] 便秘的
 costless	9		a. 没有成本的, 不需花钱的
 costliness	10	'kɒstlinis	n. 高价, 昂贵, 奢侈
@@ -14783,7 +14783,7 @@ costner	8		科斯特纳（人名）
 costoscapular	10	,kɔstәj'skæpjjlә(r)	a. 与肋骨或肩胛骨有关的
 costrel	10	'kɔstrәl	n. 有耳状吊环的皮制盛水器
 costrip	10	'kɔstrip	共反萃
-costs	8		n. 费用；诉讼费；损失（cost的复数）
+costs	1		n. 费用；诉讼费；损失（cost的复数）	n. 代价, 价值, 费用	vi. 花费	vt. 使失去, 值, 使花费
 costumbrista	10	,kɔstәm'bristә	n. 富有地方色彩的西班牙或拉丁美洲作家	a. 富有地方色彩的
 costume	4	'kɒstju:m	n. 装束, 服装
 costume designer	4	ˈkɔstju:m dɪˈzaɪnə	影剧服装设计师
@@ -14791,11 +14791,11 @@ costume drama	4	ˈkɔstju:m ˈdrɑ:mə	古装剧
 costume jewellery	4	ˈkɔstju:m ˈdʒu:əlri	（缀于服装上的）人造珠宝饰物
 costume jewelry	4	ˈkɔstju:m ˈdʒu:əlri:	n. （用作服饰的）人造珠宝
 costume party	4		化装舞会
-costumed	7	ˈkɒstju:md	v. （戏剧或电影的）戏装( costume的过去分词 ); 服装; 女外套; （某地或某历史时期的）服装
+costumed	4	ˈkɒstju:md	v. （戏剧或电影的）戏装( costume的过去分词 ); 服装; 女外套; （某地或某历史时期的）服装
 costumer	8	'kɔstju:mә(r), kɔ'stju:-	n. 做服装的人, 服装商
 costumey	10	'kɔstju:mi	a. 服饰太过豪华奢侈的
 costumier	9	kɔ'stju:miә(r)	n. 服饰供应商
-costuming	9	'kɔstju:miŋ	n. 衣料, 服装
+costuming	4	'kɔstju:miŋ	n. 衣料, 服装
 cosupervision	10	'kәj,su:pә'viʒәn	n. 共同监督(指工人参与企业管理)
 cosurveillance	10	,kәjs\\\\:'veilәns	n. 共同监督(指工人参与企业管理)
 cosworth	8		n. (Cosworth)人名；(英)科斯沃思
@@ -14840,8 +14840,8 @@ cottage loaf	4	ˈkɔtidʒ ləuf	n. 圆锥形面包, 大小两个叠合的面包
 cottage pie	3	ˈkɔtidʒ pai	n. 上面铺一层捣碎的马铃薯的肉饼
 cottage pudding	4	ˈkɔtidʒ ˈpudiŋ	n. 一种覆以热甜酱的素饼
 cottager	8	'kɔtidʒә(r)	n. (英)村民, (美)住在避暑地别墅中的人
-cottagers	10	'kɒtɪdʒə	n. 住在乡下房子的人；佃农（等于cotter, cottier）
-cottages	10	ˈkɔtidʒz	n. 小屋, 村舍( cottage的复数形式 )
+cottagers	8	'kɒtɪdʒə	n. 住在乡下房子的人；佃农（等于cotter, cottier）
+cottages	3	ˈkɔtidʒz	n. 小屋, 村舍( cottage的复数形式 )
 cottaging	10	ˈkɒtɪdʒɪŋ	n. 在公共厕所里的男同性恋性行为；泡公厕
 cottam	9		n. (Cottam)人名；(英)科塔姆
 cottar	10	'kɔtә(r)	n. <苏格兰>(以劳力换得村舍居住权或小块土地使用权的)佃农
@@ -14879,7 +14879,7 @@ cottonize	10	'kɔtnaiz	v. 使成绵状
 cottonmouth	8	'kɔtәn.mauθ	n. 棉口蛇；水腹蛇；噬鱼蝮蛇（等于water moccasin）
 cottonocracy	10	,kɔtәn'ɔkrәsi	n. 棉纱业集团
 cottonpicking	10	'kɔtәn,pikiŋ	n. <美>收棉花,剥棉籽乡亲联谊会
-cottons	10	ˈkɔtənz	n. 棉( cotton的名词复数 ); 棉线; 棉织物; （其他植物所生的绒毛状的）棉状物
+cottons	3	ˈkɔtənz	n. 棉( cotton的名词复数 ); 棉线; 棉织物; （其他植物所生的绒毛状的）棉状物
 cottonseed	9	'kɔtәnsi:d	n. 棉籽
 cottontail	8	'kɔtәnteil	n. 美洲产白尾棕色免
 cottonweed	10	'kɔtәnwi:d	n. 鼠曲草属植物
@@ -14900,7 +14900,7 @@ couch grass	3	kautʃ ɡrɑ:s	n. 茅草
 couch potato	3	kautʃ pəˈteitəu	n. 花大量时间看电视的人, 电视迷; 美国人说整天看电视的人是“沙发土豆”
 couchant	10	'kautʃәnt	a. 俯伏的, 蹲着的, 抬头伏卧状的
 couchee	10	'ku:ʃei	重伤兵
-couches	10	kautʃiz	n. 长沙发椅( couch的名词复数 ); 睡椅; （病人受检查时躺的）长榻; （尤指诊室内的）诊察台
+couches	3	kautʃiz	n. 长沙发椅( couch的名词复数 ); 睡椅; （病人受检查时躺的）长榻; （尤指诊室内的）诊察台
 couchette	10	ku:'ʃet	n. 火车卧铺
 couette	10	'ku:et	库爱特（粘度计）
 cougar	6	'ku:gә	n. 美洲狮
@@ -14913,9 +14913,9 @@ cough mixture	4	kɔf ˈmikstʃə	n. 止咳药水, 止咳合剂
 cough out	4		咳出
 cough syrup	4		止咳糖浆
 cough up	4		咳出, 勉强说出
-coughed	10	kɔft	v. 咳嗽( cough的过去式和过去分词 ); （从喉咙或肺中）咳出; （突然）发出刺耳的噪音
-coughing	7	ˈkɒfɪŋ	v. 咳嗽( cough的现在分词 ); （从喉咙或肺中）咳出; （突然）发出刺耳的噪音
-coughs	10	kɔfs	v. 咳嗽( cough的第三人称单数 ); （从喉咙或肺中）咳出; （突然）发出刺耳的噪音
+coughed	4	kɔft	v. 咳嗽( cough的过去式和过去分词 ); （从喉咙或肺中）咳出; （突然）发出刺耳的噪音
+coughing	4	ˈkɒfɪŋ	v. 咳嗽( cough的现在分词 ); （从喉咙或肺中）咳出; （突然）发出刺耳的噪音
+coughs	4	kɔfs	v. 咳嗽( cough的第三人称单数 ); （从喉咙或肺中）咳出; （突然）发出刺耳的噪音
 coul	10	kajl	n. 蒙头斗篷, 连有头巾的修道士服, (烟囱顶上的)通风帽
 coulability	10	,kәulә'biliti	铸造性
 could	1	kud	aux. 可以, 能
@@ -14948,28 +14948,28 @@ council of trent	4		特利腾大公会议
 council table	1		= council board
 council tax	1	ˈkaunsl tæks	n. （英国的）家庭税; 议会税
 councillor	3	'kaunsilә	n. 地方议会成员, 议会委员, 顾问, 评议员, 参赞	[法] 议员, 评议员, 顾问
-councillors	10	ˈkaʊnsələz	n. 政务会委员, 议员( councillor的复数形式 ); 地方议员
+councillors	3	ˈkaʊnsələz	n. 政务会委员, 议员( councillor的复数形式 ); 地方议员
 councilman	7	'kaunslmәn	n. 委员, 市议会议员	[法] 议会议员, 市议员
 councilmanic	10	'kaunsəlmənik	a. [美国英语]议员的
 councilmember	10	'kaunsəl,membə	n. 委员，议员
-councilmen	10	'kaʊns(ə)lmən; -sɪl-	n. 议员；委员
+councilmen	7	'kaʊns(ə)lmən; -sɪl-	n. 议员；委员
 councilor	8	'kaunsilә	n. 地方议会成员, 议会委员, 顾问, 评议员, 参赞
-councils	10	ˈkaunslz	n. 委员会( council的复数形式 ); （郡、镇等）政务会; （尤指旧时讨论特定步骤的）协商会议; 市政（或地方管理）服
+councils	1	ˈkaunslz	n. 委员会( council的复数形式 ); （郡、镇等）政务会; （尤指旧时讨论特定步骤的）协商会议; 市政（或地方管理）服
 councilwoman	7	'kajnsәl,wjmәn	[法] 女议员
 counsel	3	'kaunsәl	n. 商议, 忠告, 法律顾问	v. 商议, 劝告
 counselable	10	'kaʊnsleɪbl	a. 愿意接受劝告或忠告的
 counselee	10	,kajnsә'li:	n. 听取意见者, 接受劝告者
 counseling	3	'kaunsәliŋ	n. 咨询服务
 counsell	10	ˊkaunsәl	v. 商议;计划;忠告
-counselling	4		[法] 评议, 商议, 指导
+counselling	3		[法] 评议, 商议, 指导
 counsellor	4	'kaunsәlә	n. 顾问, 辅导员, 律师
-counsellors	10	ˈkaʊnsələz	n. （为社会、心理等问题提供咨询的）顾问, 辅导员( counsellor的复数形式 )
+counsellors	4	ˈkaʊnsələz	n. （为社会、心理等问题提供咨询的）顾问, 辅导员( counsellor的复数形式 )
 counsellorship	10	ˊkaunsәlәʃip	n. 顾问;参事之职
 counselor	3	'kaunsәlә	n. 顾问, 参事, 法律顾问
 counselor-at-law	10	'kajnsәlәrәt'lɔ:	n. <美>律师,<爱尔兰>法律顾问
 counselors	10	'kaʊnsləz	n. 顾问( counselor的复数形式 ); <律>律师; （使馆等的）参赞; （协助学生解决问题的）指导老师
 counselorship	10	ˊkaunsәlәʃip	n. 顾问;参事之职
-counsels	10	ˈkaunsəlz	n. 忠告( counsel的名词复数 ); 劝告; 辩护律师; 商议
+counsels	3	ˈkaunsəlz	n. 忠告( counsel的名词复数 ); 劝告; 辩护律师; 商议
 count	2	kaunt	vt. 计算, 视为	vi. 计数	n. 计算, 合计, 计数, 伯爵	[计] 计数
 count against	2		对…不利
 count as	2		当成,算作
@@ -14992,11 +14992,11 @@ countability	10	,kajntә'bilәti	n. 可数性
 countable	9	'kauntәbl	a. 能算的, 可计算的	n. 可数的东西, 可数名词
 countdown	6	'kauntdaun	n. 倒计数	[电] 指示串联中的操作数固定的记录减少
 countdowns	10	ˈkaʊntˌdaʊnz	n. （发射宇宙飞船等的）倒数读秒, 倒计时( countdown的复数形式 ); 大事临近的时期
-counted	10	kauntid	v. （按顺序）数( count的过去式和过去分词 ); 有价值; 数出总数; 算得上
+counted	2	kauntid	v. （按顺序）数( count的过去式和过去分词 ); 有价值; 数出总数; 算得上
 countenance	6	'kauntәnәns	n. 面容, 面部表情, 支持, 镇定
-countenanced	10	ˈkaʊntənənst	v. 支持, 赞同, 批准( countenance的过去式 )
-countenances	10	ˈkaʊntənənsiz	n. 面容( countenance的名词复数 ); 表情; 镇静; 道义支持
-countenancing	10	ˈkaʊntənənsɪŋ	v. 支持, 赞同, 批准( countenance的现在分词 )
+countenanced	6	ˈkaʊntənənst	v. 支持, 赞同, 批准( countenance的过去式 )
+countenances	6	ˈkaʊntənənsiz	n. 面容( countenance的名词复数 ); 表情; 镇静; 道义支持
+countenancing	6	ˈkaʊntənənsɪŋ	v. 支持, 赞同, 批准( countenance的现在分词 )
 counter	3	'kauntә	n. 计算器, 计算者, 柜台, 筹码	a. 反方向的, 相反的	adv. 反方向地, 相反地	[计] 计数器; 计数字
 counter conditioning	4	ˈkauntə kənˈdiʃəniŋ	对抗性条件作用
 counter to	3		相反地
@@ -15016,22 +15016,22 @@ counter-pressure	10	'kaʊntərpr'eʃər	n. 背压; 反压力
 counter-strike	10	ˈkauntə straik	n. 一款电脑游戏的名称; anti-terrorism; antiterrorism 反恐怖主义。anti-terrorist
 counteract	5	.kauntә'rækt	vt. 抵消, 阻碍, 中和	[法] 抵抗, 阻碍, 抵销
 counteractant	10	,kajntә'ræktәnt	a. 反对的, 抵抗的
-counteracted	10	ˌkauntəˈræktid	v. 对抗, 抵消( counteract的过去式 )
-counteracting	10	ˌkauntəˈræktɪŋ	v. 对抗, 抵消( counteract的现在分词 )
+counteracted	5	ˌkauntəˈræktid	v. 对抗, 抵消( counteract的过去式 )
+counteracting	5	ˌkauntəˈræktɪŋ	v. 对抗, 抵消( counteract的现在分词 )
 counteraction	9	.kauntә'rækʃәn	n. 抵消, 反作用, 中和	[医] 对抗作用
 counteractive	10	.kauntә'ræktiv	a. 反对的, 反作用的, 抵抗的	n. 中和剂, 对抗力, 中和力
-counteracts	10	ˌkauntəˈrækts	v. 对抗, 抵消( counteract的第三人称单数 )
+counteracts	5	ˌkauntəˈrækts	v. 对抗, 抵消( counteract的第三人称单数 )
 counteragent	10	'kauntә.eidʒәnt	n. 中和力, 对抗力, 反作用剂
 counterappeal	10	'kauntәrә,pi:l	n. 抗告
 counterapproach	10	'kajntәrә,prәjtʃ	n. 守方对攻方所筑的对抗工事
 counterargue	10	'kauntә,ɑ:^ju:	驳论, 抗辩
 counterargument	8		[法] 抗办
 counterattack	7	'kauntәrә.tæk	n. 反攻, 反击	v. 反攻, 反击
-counterattacked	10	ˈkaʊntərəˌtækt	v. 反攻, 反击( counterattack的过去式和过去分词 )
-counterattacks	10	ˈkaʊntərəˌtæks	n. 反攻, 反击( counterattack的复数形式 )	v. 反攻, 反击( counterattack的第三人称单数 )
+counterattacked	7	ˈkaʊntərəˌtækt	v. 反攻, 反击( counterattack的过去式和过去分词 )
+counterattacks	7	ˈkaʊntərəˌtæks	n. 反攻, 反击( counterattack的复数形式 )	v. 反攻, 反击( counterattack的第三人称单数 )
 counterbalance	7	'kauntә.bælәns	vt. 使平均, 使平衡, 使弥补	n. 平衡量, 平衡力, 势均力敌
-counterbalanced	9	ˈkaʊntəˌbælənst	v. 对…起平衡作用, 抵消( counterbalance的过去式和过去分词 )
-counterbalancing	9		n. 对重平衡；平衡；补偿；均衡化
+counterbalanced	7	ˈkaʊntəˌbælənst	v. 对…起平衡作用, 抵消( counterbalance的过去式和过去分词 )
+counterbalancing	7		n. 对重平衡；平衡；补偿；均衡化
 counterbattery	10	'kauntә'bætәri	n. 反炮兵战(即压制或摧毁敌炮兵之战)
 counterblast	10	'kauntәblɑ:st	n. 对抗气流, 强硬的抗议, 猛烈的反对
 counterblow	10	'kauntә,blәu	n. 反击
@@ -15047,8 +15047,8 @@ counterchecked	10	ˈkauntətʃekt	v. 制止, 防止, 复查( countercheck的过�
 counterchecking	10	ˈkauntətʃekɪŋ	v. 制止, 防止, 复查( countercheck的现在分词 )
 counterchecks	10	ˈkauntətʃeks	n. 阻挡, 对抗方法, 妨碍( countercheck的名词复数 )	v. 制止, 防止, 复查( countercheck的第三人称单数 )
 counterclaim	8	'kauntәkleim	v. 反诉	n. 反诉, 反索赔
-counterclaimed	10	ˈkauntəkleimd	v. 反诉反诉, 索赔( counterclaim的过去式和过去分词 )
-counterclaiming	10	ˈkauntəkleimɪŋ	v. 反诉反诉, 索赔( counterclaim的现在分词 )
+counterclaimed	8	ˈkauntəkleimd	v. 反诉反诉, 索赔( counterclaim的过去式和过去分词 )
+counterclaiming	8	ˈkauntəkleimɪŋ	v. 反诉反诉, 索赔( counterclaim的现在分词 )
 counterclockwise	7	.kauntә'klɒkwaiz	a. 反时针方向的	adv. 反时针方向
 countercoup	10	'kajntәku:	n. 反政变
 countercry	10	'kauntәkrai	n. 反对的叫声,对抗的叫喊声
@@ -15072,15 +15072,15 @@ counterevidence	10	'kauntәr'evidәns	n. 反证	[法] 反证, 对抗证据
 counterexample	10	'kauntәrig'zɑ:mpl	n. 反例证
 counterfactual	8	,kajntә'fæktʃjәl	a. [逻]反事实的( 指在不同条件下有可能发生但违反现存事实的)
 counterfeit	7	'kauntәfit	n. 赝品, 伪造品	a. 假冒的, 假装的	v. 仿造, 伪装, 假装
-counterfeited	10	ˈkaʊntəˌfɪtid	v. 仿制, 造假( counterfeit的过去分词 )
+counterfeited	7	ˈkaʊntəˌfɪtid	v. 仿制, 造假( counterfeit的过去分词 )
 counterfeiter	8	'kauntәfitә	n. 伪造者, 货币伪造者, 假造者	[法] 伪造者, 伪造货币者
-counterfeiting	9	'kaʊntəfɪtɪŋ	n. 伪造	v. 仿制, 造假( counterfeit的现在分词 )
-counterfeits	10	'kaʊntəfɪts	v. 仿制, 造假( counterfeit的第三人称单数 )
+counterfeiting	7	'kaʊntəfɪtɪŋ	n. 伪造	v. 仿制, 造假( counterfeit的现在分词 )
+counterfeits	7	'kaʊntəfɪts	v. 仿制, 造假( counterfeit的第三人称单数 )
 counterfire	10	'kaʊntəfaɪər	反击
 counterflange	10	'kauntәflændʒ	假腿, (孔型设计)假角
 counterflow	10	'kauntә.flәu	n. 逆流
 counterfoil	9	'kauntәfɒil	n. 支票存根, 存根, 票根	[经] (支票的)存根, 票根
-counterfoils	10	ˈkaʊntəˌfɔɪlz	n. （支票、票据等的）存根, 票根( counterfoil的复数形式 )
+counterfoils	9	ˈkaʊntəˌfɔɪlz	n. （支票、票据等的）存根, 票根( counterfoil的复数形式 )
 counterforce	9	'kauntәfɒ:s	n. 反对势力, 打击军事力量, 反作用力
 counterfort	10	'kauntәfɒ:t	n. 护墙, 扶壁, 山嘴
 countergirl	10	'kajntә^\\\\:l	n. (尤指小餐馆里或商店里的)柜台小姐
@@ -15099,9 +15099,9 @@ counterlight	10	'kauntәlait	面对面的窗子, 逆光（线）
 counterlode	10	'kauntәlәud	交叉矿脉
 counterman	9	'kauntәmæn	n. 柜台服务员
 countermand	8	.kauntә'mɑ:nd	vt. 取消, 撤回, 下命令召回	n. 收回命令, 取消命令
-countermanded	10	ˈkaʊntəˌmændid	v. 取消（命令）, 撤回( countermand的过去分词 )
-countermanding	10	ˈkaʊntəˌmændɪŋ	v. 取消（命令）, 撤回( countermand的现在分词 )
-countermands	10	ˈkaʊntəˌmændz	v. 取消（命令）, 撤回( countermand的第三人称单数 )
+countermanded	8	ˈkaʊntəˌmændid	v. 取消（命令）, 撤回( countermand的过去分词 )
+countermanding	8	ˈkaʊntəˌmændɪŋ	v. 取消（命令）, 撤回( countermand的现在分词 )
+countermands	8	ˈkaʊntəˌmændz	v. 取消（命令）, 撤回( countermand的第三人称单数 )
 countermarch	10	'kauntәmɑ:tʃ	n. 反方向行进	v. 向后转前进, 向反方向前进
 countermark	10	'kauntәmɑ:k	n. 戳记, 附加记号, 副号, 副标	vt. 在...上加戳印
 countermeasure	7	'kauntә.meʒә	n. 对策, 反抗手段, 反措施	[法] 对策, 反对手段, 抵制措施
@@ -15120,7 +15120,7 @@ counteroffensive	10	'kauntәrә'fensiv	n. 反攻, 反击, 逆袭
 counteroffer	9	'kauntә,ɔ:fә	[法] 还价, 反要约
 counterorder	10	'kauntә,ɔ:dә	n. 与前令相反的命令, 逆命令
 counterpane	8	'kauntәpein	n. 床罩
-counterpanes	10	ˈkauntəpeinz	n. 床单, 床罩( counterpane的复数形式 )
+counterpanes	8	ˈkauntəpeinz	n. 床单, 床罩( counterpane的复数形式 )
 counterpart	3	'kauntәpɑ:t	n. 副本, 复本, 配对物, 相应物	[经] 副本, 正副二份中之一
 counterparty	8	'kauntə,pɑ:ti	合同的一方; 对手方
 counterperson	10	'kauntə,pə:sən	n. [美国英语]售货员，店员
@@ -15132,13 +15132,13 @@ counterplead	10	,kauntә'pli:d	v. 反驳, 抗辩
 counterplot	10	'kauntәplɒt	n. 反计, 对抗策略	v. 将计就计, 用反计
 counterplott	10	ˊkauntәplɒt	v. 将计就计;用反计
 counterpoint	6	'kauntәpɒint	n. 对位法, 旋律配合, 复调
-counterpointed	10	ˈkauntəpɔintid	v. 对位法, 旋律配合, 对应物( counterpoint的过去式 )
-counterpointing	10	ˈkauntəpɔintɪŋ	v. 对位法, 旋律配合, 对应物( counterpoint的现在分词 )
-counterpoints	10	ˈkauntəpɔints	n. 对位法, 旋律配合, 对应物( counterpoint的名词复数 )
+counterpointed	6	ˈkauntəpɔintid	v. 对位法, 旋律配合, 对应物( counterpoint的过去式 )
+counterpointing	6	ˈkauntəpɔintɪŋ	v. 对位法, 旋律配合, 对应物( counterpoint的现在分词 )
+counterpoints	6	ˈkauntəpɔints	n. 对位法, 旋律配合, 对应物( counterpoint的名词复数 )
 counterpoise	9	'kauntәpɒiz	vt. 均衡, 平衡, 使平衡	n. 衡重体, 秤锤, 平衡
-counterpoised	10	ˈkauntəpɔizd	v. 平均, 平衡, 使平衡( counterpoise的过去式和过去分词 )
-counterpoises	10	ˈkauntəpɔiziz	n. 秤锤, 平衡( counterpoise的名词复数 )	v. 平均, 平衡, 使平衡( counterpoise的第三人称单数 )
-counterpoising	10	ˈkauntəpɔizɪŋ	v. 平均, 平衡, 使平衡( counterpoise的现在分词 )
+counterpoised	9	ˈkauntəpɔizd	v. 平均, 平衡, 使平衡( counterpoise的过去式和过去分词 )
+counterpoises	9	ˈkauntəpɔiziz	n. 秤锤, 平衡( counterpoise的名词复数 )	v. 平均, 平衡, 使平衡( counterpoise的第三人称单数 )
+counterpoising	9	ˈkauntəpɔizɪŋ	v. 平均, 平衡, 使平衡( counterpoise的现在分词 )
 counterpoison	10	'kauntә,pɔizәn	n. 抗毒剂, 以毒之毒物
 counterpole	10	'kauntә,pәul	n. 正相反之事物
 counterpose	9	'kauntәpәus	vt. 使对立
@@ -15154,18 +15154,18 @@ counterreply	10	'kajntәri,plai	n. (对某一回答的)反答
 counterrevolution	8	kauntәrevә'lu:ʃәn	n. 反革命
 counterrotating	10	'kauntәrәu'teitiŋ	a. 反向旋转的, 向对转的
 counterrotation	10	'kauntәrәu'teiʃәn	n. 反时钟方向
-counters	10	ˈkauntəz	n. 柜台( counter的名词复数 ); （对意见、态度等的）反对; 计数器; （某些棋盘游戏的）筹码
+counters	3	ˈkauntəz	n. 柜台( counter的名词复数 ); （对意见、态度等的）反对; 计数器; （某些棋盘游戏的）筹码
 countersank	@countersink
 counterscarp	10	'kauntә,skɑ:p	n. 外崖, 外岸
 countersea	10	'kauntәsi:	n. 逆浪, 逆行海流
 countershaft	10	'kauntәʃæft	n. 对轴	[建] 对轴, 副轴, 对转轴
 countersign	9	'kauntәsain	n. 口令, 暗号, 副署	vt. 副署, 确认
 countersignature	10	.kauntә'signәtʃә	n. 副署, 副署人的签名	[法] 副署, 连署, 会签
-countersigned	10	ˈkaʊntəˌsaɪnd	v. <术>连署, 副署, 会签 （文件）( countersign的过去式 )
-countersigning	10	ˈkaʊntəˌsaɪnɪŋ	v. <术>连署, 副署, 会签 （文件）( countersign的现在分词 )
-countersigns	10	ˈkaʊntəˌsaɪnz	v. <术>连署, 副署, 会签 （文件）( countersign的第三人称单数 )
+countersigned	9	ˈkaʊntəˌsaɪnd	v. <术>连署, 副署, 会签 （文件）( countersign的过去式 )
+countersigning	9	ˈkaʊntəˌsaɪnɪŋ	v. <术>连署, 副署, 会签 （文件）( countersign的现在分词 )
+countersigns	9	ˈkaʊntəˌsaɪnz	v. <术>连署, 副署, 会签 （文件）( countersign的第三人称单数 )
 countersink	9	'kauntәsiŋk	vt. 钻孔装埋, 打埋头孔于	n. 埋头孔, 锥口钻
-countersinks	10	ˈkauntəsiŋks	v. 钻孔装埋, 打埋头孔( countersink的第三人称单数 )
+countersinks	9	ˈkauntəsiŋks	v. 钻孔装埋, 打埋头孔( countersink的第三人称单数 )
 counterslope	10	'kauntәslәup	反向坡度, 反坡
 counterspy	10	'kauntәspai	n. 反间谍间谍	[法] 反间谍
 counterstain	10	'kauntәstein	n. 复染剂,复染色( 指作显微镜观察时使用的一种通过第二次染色使生物标本显示不同颜色的染色剂)
@@ -15177,7 +15177,7 @@ countersunk	9	'kajntәsʌŋk	[化] 埋头孔
 countertelescope	10	'kauntәteli,skәup	(宇宙射线)计数设备
 countertendency	10	,kauntә'tendәnsi	n. 反倾向
 countertenor	9	'kauntә'tenә	n. 男高音
-countertenors	10	ˌkauntəˈtenəz	n. 高男高音( countertenor的复数形式 )
+countertenors	9	ˌkauntəˈtenəz	n. 高男高音( countertenor的复数形式 )
 counterterror	10	'kajntә,terә(r)	n. 反暴行
 counterterrorism	6	'kaʊntəˌterərɪzəm	n. 以恐怖反恐怖主义, 报复性恐怖主义
 counterterrorist	10	,kaʊntə'terərɪst	n. 以恐怖反恐怖主义分子
@@ -15192,26 +15192,26 @@ countertube	10	'kauntәtju:b	计数管, 电子计数管, 定标管
 counterturn	10	'kauntә,tә:n	n. 相反转向, 逆转
 countertype	10	'kauntә,taip	n. 相等型, 相等物
 countervail	9	.kauntә'veil	vt. 补偿, 抵销	vi. 抵销
-countervailed	10	ˌkaʊntəˈveɪld	v. 补偿, 弥补( countervail的过去式和过去分词 ); （通常指有力或成功地）对抗, 抵消
+countervailed	9	ˌkaʊntəˈveɪld	v. 补偿, 弥补( countervail的过去式和过去分词 ); （通常指有力或成功地）对抗, 抵消
 countervailing	7	ˈkaʊntəveɪlɪŋ	a. 补偿的, 弥补的, 抵消的	v. 补偿, 弥补( countervail的现在分词 ); （通常指有力或成功地）对抗, 抵消
-countervails	10	ˌkaʊntəˈveɪlz	v. 补偿, 弥补( countervail的第三人称单数 ); （通常指有力或成功地）对抗, 抵消
+countervails	9	ˌkaʊntəˈveɪlz	v. 补偿, 弥补( countervail的第三人称单数 ); （通常指有力或成功地）对抗, 抵消
 countervanes	10	'kauntәveinz	导向叶片
 counterveins	10	'kauntәveins	(与主脉交叉)交叉小矿脉, 交错小脉
 counterview	10	'kauntәvju:	n. 相反的意见, 对质
 counterviolence	10	'kajntә,vaiәlәns	n. 以暴制暴,反对暴力的暴力(行为),报复性暴力(行为)
 counterweigh	10	.kauntә'wei	vt. 使平衡
 counterweight	7	'kauntәweit	n. 平衡物, 平衡力, 秤锤	[机] 配重
-counterweights	10	'kaʊntəweɪts	n. 平衡物, 称锤, 平衡力( counterweight的名词复数 )
+counterweights	7	'kaʊntəweɪts	n. 平衡物, 称锤, 平衡力( counterweight的名词复数 )
 counterword	10	'kauntәwә:d	n. 泛义词
 counterwork	10	.kauntә'wә:k	v. 对抗, 阻碍, 破坏	n. 对抗行动, 对抗, 对垒
 countess	5	'kauntis	n. 伯爵夫人, 女伯爵
-countesses	10	ˈkaʊntɪsiz	n. 女伯爵, 伯爵夫人( countess的名词复数 )
+countesses	5	ˈkaʊntɪsiz	n. 女伯爵, 伯爵夫人( countess的名词复数 )
 countian	10	'kajntiәn	n. (某县的)居民,县民
-counties	10	ˈkauntiz	n. 郡, 县( county的名词复数 )
-counting	5	'kauntiŋ	n. 计算	[医] 计数
+counties	1	ˈkauntiz	n. 郡, 县( county的名词复数 )
+counting	2	'kauntiŋ	n. 计算	[医] 计数
 countless	4	'kauntlis	a. 数不尽的, 无数的
 countout	10	'kaunt'aut	(英下院)不满法定人数（40人）的休会, [体]（拳击）（对被击倒者宽限的）10秒, 数10下
-countries	8		国家（country的复数）
+countries	1		国家（country的复数）	n. 国家, 乡村, 地区, 故乡	a. 乡下的, 农村的	[计] DOS外部命令:用于设定国家代码, 包括日期时间及货币格式
 countrified	9	'kʌntrifaid	a. 土气的, 粗俗的,思想简单的,质朴的.带有乡村风味的
 countrify	10	'kʌntrifai	vt.使土里土气, 使粗俗, 使有乡村风味
 country	1	'kʌntri	n. 国家, 乡村, 地区, 故乡	a. 乡下的, 农村的	[计] DOS外部命令:用于设定国家代码, 包括日期时间及货币格式
@@ -15219,7 +15219,7 @@ country and western	2		（美国的）乡村与西部音乐
 country club	1	ˈkʌntri klʌb	n. 乡间俱乐部
 country cousin	3	ˈkʌntri ˈkʌzn	n. 不习惯城市生活的乡巴佬
 country dance	2	ˈkʌntri dɑ:ns	n. 土风舞, 乡村舞, 乡村舞曲
-country dancing	4	ˈkʌntri ˈdænsɪŋ	n. 乡村舞, 土风舞（为列队舞或圆圈舞）
+country dancing	2	ˈkʌntri ˈdænsɪŋ	n. 乡村舞, 土风舞（为列队舞或圆圈舞）
 country gentleman	2	ˈkʌntri ˈdʒentlmən	n. 乡绅
 country house	1		别墅,乡舍
 country life	1		乡村生活；乡间生活
@@ -15257,8 +15257,8 @@ countywide	8		遍及全郡（或县）的；全郡（或县）的
 coup	3	'ku:	n. 砰然的一击, 妙计, 出乎意料的行动, 政变	[医] 发作, 中, 击
 coup de theatre	3		（尤指戏剧中）剧情的突变
 coupe	6	'ku:pei	n. 双座四轮轿式马车, 小轿车, 双门轿式小汽车, (英)铁路客车尾部的分隔车厢
-couped	10	kuː	n. 政变；妙计；出乎意料的行动；砰然的一击	vt. 使…颠倒；使…倾斜	vi. 推倒；倾斜；溢出	n. (Coup)人名；(法)库普
-coupes	10	ˈku:peiz	n. 双座四轮轿式马车, 分隔车房( coupe的复数形式 )
+couped	3	kuː	n. 政变；妙计；出乎意料的行动；砰然的一击	vt. 使…颠倒；使…倾斜	vi. 推倒；倾斜；溢出	n. (Coup)人名；(法)库普
+coupes	6	ˈku:peiz	n. 双座四轮轿式马车, 分隔车房( coupe的复数形式 )
 coupist	10	'ku:ist	n. 企图政变者, 支持政变者	[法] 企图军事政变者, 支持政变者
 coupla	9	'kʌplә	<口>两个, 两三个,几个(=couple of)
 couple	1	'kʌpl	n. 对, 夫妇, 数个	vt. 使成双, 连接, 使成婚, 把...联系起来	vi. 结合, 成婚
@@ -15266,15 +15266,15 @@ couple in	1	ˈkʌpl in	耦合，接入
 couple on	1		un. 结合到
 couple up	1	ˈkʌpl ʌp	把…耦联起来
 couple with	1	ˈkʌpl wið	与…连接在一起
-coupled	8	'kʌpld	v. 联接的；成对的；耦合的；共轭的（couple的过去分词形式）
+coupled	1	'kʌpld	v. 联接的；成对的；耦合的；共轭的（couple的过去分词形式）
 coupledom	10	'ku:pli:dəm	n. 伴侣关系
 couplement	10	'kʌplmənt	n. 连接器；[废语] 交配；配对；一对
 coupler	8	'kʌplә	n. 连结者, 连接器, 耦合器, 车钩	[计] 耦合器
 couplet	7	'kʌplit	n. 对句, 对联
-couplets	10	'kʌplɪts	n. 相连并押韵的两行诗, 对句( couplet的复数形式 )
+couplets	7	'kʌplɪts	n. 相连并押韵的两行诗, 对句( couplet的复数形式 )
 coupling	5	'kʌpliŋ	n. 联结, 结合, 耦合	[计] 耦合
 coupon	4	'ku:pɒn	n. 息票, 赠券	[经] 息票, 利息单, 联票
-coups	10	ku:z	n. <法>意外而成功的行动( coup的复数形式 ); 政变; 努力办到难办的事
+coups	3	ku:z	n. <法>意外而成功的行动( coup的复数形式 ); 政变; 努力办到难办的事
 coupure	10	'ku:pər	开士米斜纹织物
 courage	3	'kʌridʒ	n. 勇气, 胆量
 courage without discipline	3		蛮勇
@@ -15288,9 +15288,9 @@ courbature	10	'kuә'bætʃә	肌肉痛
 courbette	10	'kuә'bet	(花式骑术中的)直立跳跃
 courge	10	ku(:)ʒ	n. 放鱼饵长篮
 courgette	7	ku:ә'ʒet	n. 一种密生西葫芦
-courgettes	10	ku:əˈʒets	n. 小胡瓜( courgette的复数形式 )
+courgettes	7	ku:əˈʒets	n. 小胡瓜( courgette的复数形式 )	n. 一种密生西葫芦
 courier	6	'kuriә	n. 送快信的人, 伴游服务员	[法] 信使, 送急件者
-couriers	10	ˈkʊəri:əz	n. 旅游团的服务员( courier的复数形式 ); 导游; （传递信息或重要文件的）信使; 通讯员
+couriers	6	ˈkʊəri:əz	n. 旅游团的服务员( courier的复数形式 ); 导游; （传递信息或重要文件的）信使; 通讯员
 couronne	10	ku:'rɔ:n	花边外缘饰圈
 course	1	kɒ:s	n. 课程, 路线, 过程, 一道菜, 道路	v. 追, (使)跑
 course credit	2	kɔː(r)s ˈkredit	课程学分
@@ -15314,15 +15314,15 @@ court-house	10	'kɔ:th'aʊs	n. 法院大楼，县政府大楼
 court-martial	7	kɔ:t'mɑ:ʃ(ә)l	n. 军事法庭	vt. 交军事法庭审判
 court-room	10	'kɔːtruːm; -rʊm	n. 法庭；审判室
 courtauld	8		n. (Courtauld)人名；(英)考陶尔德
-courted	10	kɔːtid	试图取悦(court的过去式); 追求（关注或声望）
+courted	1	kɔːtid	试图取悦(court的过去式); 追求（关注或声望）
 courtenay	8		库特奈	考特尼
 courteous	6	'kә:tjәs	a. 彬彬有礼, 谦恭的
 courteously	7		adv. 亲切地；有礼貌地
 courtepy	10	kɜ:'tepɪ	粗布短外套; 短外衣
 courtesan	8	kɔ:ti'zæn; (?@) 'kɔ:tizn	n. 高等妓女, 名妓
-courtesans	10	kɔ:tiˈzænz	n. （专与高级官员往来的）妓女, 情妇( courtesan的复数形式 ); 烟花粉黛; 风尘女子
+courtesans	8	kɔ:tiˈzænz	n. （专与高级官员往来的）妓女, 情妇( courtesan的复数形式 ); 烟花粉黛; 风尘女子
 courtesied	10	'kɜːtɪsɪ	n. 礼貌, 谦恭, 殷勤；谦恭有礼的言词, 殷勤周到的举止, 礼貌的行为	a. 殷勤的, 优待的；礼节性的, 出于礼节的；被承认的, 名义上的
-courtesies	10	ˈkə:tisiz	n. 谦恭有礼, 礼貌, 请安( courtesy的名词复数 ); 有礼貌的举止[言词]; 承蒙
+courtesies	4	ˈkə:tisiz	n. 谦恭有礼, 礼貌, 请安( courtesy的名词复数 ); 有礼貌的举止[言词]; 承蒙
 courtesy	4	'kә:tisi	n. 礼貌, 谦恭, 好意	[法] 优待, 礼貌, 恩惠
 courtesy call	4		（正式或官方的）礼节性拜访
 courtesy card	4	ˈkə:tisi kɑ:d	特别优待券
@@ -15332,10 +15332,10 @@ courtesy visit	4		礼节性访问
 courtesying	10	'kɜːtɪsɪ	n. 礼貌, 谦恭, 殷勤；谦恭有礼的言词, 殷勤周到的举止, 礼貌的行为	a. 殷勤的, 优待的；礼节性的, 出于礼节的；被承认的, 名义上的
 courtezan	10	,kɔ:ti'zæn	n. (专与高级官员往来的)高级妓女
 courthouse	4	'kɒ:thaus	n. 法院, 郡政府所在地
-courthouses	10	ˈkɔ:tˌhaʊsiz	n. 法院大楼( courthouse的复数形式 ); （美国）县政府大楼
+courthouses	4	ˈkɔ:tˌhaʊsiz	n. 法院大楼( courthouse的复数形式 ); （美国）县政府大楼
 courtier	6	'kɒ:tjә	n. 侍臣, 奉承者
-courtiers	10	ˈkɔ:ti:əz	n. 侍臣, 廷臣( courtier的复数形式 )
-courting	7		vt. 招致（court的现在分词形式）
+courtiers	6	ˈkɔ:ti:əz	n. 侍臣, 廷臣( courtier的复数形式 )
+courting	1		vt. 招致（court的现在分词形式）	n. 法院, 庭院, 奉承	vt. 献殷勤, 追求, 招致	vi. 求爱
 courtlike	10	'kɔ:tlaik	a. 高雅的, 彬彬有礼的
 courtliness	9	'kɒ:tlinis	n. 谦恭, 礼让, 恳挚
 courtling	10	'kɔ:tliŋ	n. 小官员, 小朝臣
@@ -15344,12 +15344,12 @@ courtmartial	10	'kɔ:tmɑ:ʃl	v. 在军事法庭上受审；受军法审判	n. �
 courtney	6		n. 考特尼（女子名）
 courtplaster	10	'kɔ:t'plɑ:stә	鱼胶硬膏, 薄橡皮膏布
 courtroom	4	'kɒ:trum	n. 法庭, 审判室	[法] 法庭, 审判室
-courtrooms	10	ˈkɔ:tru:mz	n. 法庭, 审判室( courtroom的复数形式 )
+courtrooms	4	ˈkɔ:tru:mz	n. 法庭, 审判室( courtroom的复数形式 )
 courtship	5	'kɒ:tʃip	n. 求爱, 求婚, 求爱时期
 courtside	10	'kɔ:tsaid	n. (网球等的)球场边缘区
 courty	9		n. (Courty)人名；(法)库尔蒂
 courtyard	4	'kɒ:tjɑ:d	n. 庭院, 天井
-courtyards	10	'kɔ:tjɑ:dz	n. 庭院, 院子( courtyard的复数形式 )
+courtyards	4	'kɔ:tjɑ:dz	n. 庭院, 院子( courtyard的复数形式 )
 cous	10	'kəs	abbr. cousin 堂兄弟姐妹，表兄弟姐妹
 couscous	9	'ku:sku:s, ku:s'ku:s	n. 蒸粗麦粉
 cousin	3	'kʌzәn	n. 堂兄弟姊妹, 表兄弟姊妹	[法] 同辈表亲或堂亲
@@ -15358,7 +15358,7 @@ cousin sister	3		堂（或表）姐；堂（或表）妹
 cousin-german	10	'kʌzәn'dʒ\\\\:mәn	n. 堂兄弟, 表姐妹, 堂姐妹, 表兄弟
 cousin-in-law	10	'kʌzәnin,lɔ:	n. 姻堂兄妹,姻表兄妹
 cousinry	10	'kʌzәnri	n. 堂兄弟姐妹们, 亲戚们
-cousins	8		n. 卡曾斯（姓）
+cousins	3		n. 卡曾斯（姓）
 cousteau	9		n. (Cousteau)人名；(英、法、西)库斯托
 cout	10	'kaʊt	n. 标准输出
 coutance	10	'kaʊtəns	大麻被褥布
@@ -15370,7 +15370,7 @@ couthie	10	'ku:θi	a. 友好的, 和善的
 coutts	8		n. (Coutts)人名；(英、肯)库茨；(西)科茨
 couture	6	ku'ty:r	n. 时髦女子服装业
 couturier	8	kutyr'je	n. 时髦女服商店, 时髦女服商/女设计师
-couturiers	10	kutyrˈjez	n. 女裁缝师, 女服设计师( couturier的复数形式 )
+couturiers	8	kutyrˈjez	n. 女裁缝师, 女服设计师( couturier的复数形式 )
 couvade	10	ku:'vɑ:d	n. 拟娩	[医] 库伐德(一种原始风俗,妻子生产后,丈夫装生病)
 couverture	10	,kjvә'tjjә(r)	n. (糖果或点心面上的)巧克力层
 covalence	10	kәu'veilәns	n. 共用电子对数, 共价	[化] 共价
@@ -15380,16 +15380,16 @@ covariance	7	kәu'vєәriәns	n. 协方差	[化] 协方差
 covariate	7	kʌ'veərɪət	n. 协变量, 相关变量
 covariation	9	kәj,veәri'eiʃәn	[计] 协变性, 协方差
 cove	6	kәuv	n. 山凹, 小湾	v. (使)内凹, (使)成拱形
-coved	10	kəʊvd	v. 小海湾( cove的过去分词 ); <俚>家伙
+coved	6	kəʊvd	v. 小海湾( cove的过去分词 ); <俚>家伙
 covellite	10	kәj'velait	n. (=covelline)铜蓝, 靛铜矿
 coven	8	'kʌvәn, 'kәu-	n. 女巫大聚会
 covenant	4	'kʌvәnәnt	n. 契约, 盟约	v. 立契约, 缔结盟约
 covenantal	8	'kʌvənənt	a. covenant（盟约；契约；用盟约或契约承诺, 保证；订立契约）的变形
 covenantee	10	,kʌvәnәn'ti:	n. [律]订约人
 covenanter	10	'kʌvәnәntә	n. 契约者, 盟约者	[法] 誓约者, 订立盟约者, 订立契约人
-covenanting	10	ˈkʌvənəntɪŋ	v. 立约, 立誓( covenant的现在分词 )
+covenanting	4	ˈkʌvənəntɪŋ	v. 立约, 立誓( covenant的现在分词 )
 covenantor	10	'kʌvәnәntә(r)	n. 契约之授方
-covenants	10	ˈkʌvənənts	n. （有法律约束的）协议( covenant的名词复数 ); 盟约; 公约; （向慈善事业、信托基金会等定期捐款的）契约书
+covenants	4	ˈkʌvənənts	n. （有法律约束的）协议( covenant的名词复数 ); 盟约; 公约; （向慈善事业、信托基金会等定期捐款的）契约书
 covent	5	'kɔvәnt	n. 女修道院
 coventrate	10	'kɔvәntreit	v. 考文垂式轰炸,大规模轰炸, 以轰炸摧毁(城市)
 coventry	4	'kɔvәntri	n. 考文垂
@@ -15414,35 +15414,35 @@ cover version	1	ˈkʌvə ˈvə:ʃən	n. 翻唱版本
 cover with	1		覆盖
 cover-all	10	'kʌvər'ɔ:l	a. 包罗甚广的, 无所不包的
 cover-up	7		n. 掩饰, 隐蔽
-cover-ups	10	'kʌvər'ʌps	n. 掩饰, 隐蔽( cover-up的复数形式 )
+cover-ups	7	'kʌvər'ʌps	n. 掩饰, 隐蔽( cover-up的复数形式 )
 coverage	2	'kʌvәridʒ	n. 覆盖的范围, 保险总额, 新闻报导	[化] 可达范围; 覆盖度
-coverages	10	'kʌv(ə)rɪdʒ	n. 覆盖, 覆盖范围
+coverages	2	'kʌv(ə)rɪdʒ	n. 覆盖, 覆盖范围
 coverall	9	'kʌvәrɒ:l	n. 工作服
 coveralled	10	'kʌvərɔːl	n. [常用复数]；(衣裤相连的)工作服
 coveralls	7		n. 衣裤相连的工作服（coverall的复数形式）
 coverchief	10	'kʌvətʃɪf	头巾
 coverdale	9	'kʌvәdeil	科弗代尔（姓氏）
-covered	5	'kʌvәd	a. 隐蔽着的, 掩藏着的, 有屋顶的	[建] 涂抹了的, 覆盖了的, 掩盖了的
+covered	1	'kʌvәd	a. 隐蔽着的, 掩藏着的, 有屋顶的	[建] 涂抹了的, 覆盖了的, 掩盖了的
 coverer	10	'kʌvərər	n. 包装工人
-covering	5	'kʌvәriŋ	n. 覆盖物, 掩蔽物	a. 掩护的, 掩盖的	[计] 覆盖
+covering	1	'kʌvәriŋ	n. 覆盖物, 掩蔽物	a. 掩护的, 掩盖的	[计] 覆盖
 coverlet	7	'kʌvәlit	n. 床罩
-coverlets	10	ˈkʌvəlɪts	n. 床罩( coverlet的复数形式 )
+coverlets	7	ˈkʌvəlɪts	n. 床罩( coverlet的复数形式 )	n. 床罩
 coverlid	10	'kʌvәlid	n. 床罩
 coverplate	10	ˊkʌvәpleit	n. 盖板
 coversed	10	'kәjv\\\\:st	sine [数]余矢
 coverslip	10	'kʌvəslɪp	盖玻片
 covert	5	'kʌvәt. 'kәuvәt	a. 隐蔽的, 偷偷摸摸的, 隐密的	n. 树丛, 隐藏处
 covertly	7		adv. 偷偷摸摸地；秘密地
-coverts	10	'kʌvəts	n. 隐蔽的, 不公开的, 秘密的( covert的复数形式 ); 复羽
+coverts	5	'kʌvəts	n. 隐蔽的, 不公开的, 秘密的( covert的复数形式 ); 复羽
 coverture	10	'kʌvәtʃә	n. 庇护所, 保护, 掩饰	[法] 妻的地位, 受夫监护, 覆盖
-coves	10	kəʊvz	n. 小海湾( cove的复数形式 ); <俚>家伙
+coves	6	kəʊvz	n. 小海湾( cove的复数形式 ); <俚>家伙
 covet	6	'kʌvit	v. 妄想, 垂涎
 coveted	6	ˈkʌvɪtid	a. 令人垂涎的; 垂涎的, 梦寐以求的	v. 贪求, 觊觎(covet的过去分词); 垂涎; 贪图
 coveting	10	ˈkʌvɪtɪŋ	v. 贪求, 觊觎( covet的现在分词 )
 covetous	8	'kʌvitәs	a. 贪婪的, 妄想的
 covetously	10	kʌ'vɪtəslɪ	adv. 妄想地, 贪心地
 covetousness	9	'kʌvitəsnis	n. 贪婪；贪心；妄羡
-covets	10	ˈkʌvɪts	v. 贪求, 觊觎( covet的第三人称单数 )
+covets	6	ˈkʌvɪts	v. 贪求, 觊觎( covet的第三人称单数 )
 covey	8	'kʌvi	n. (一)群, 一队
 covin	10	'kʌvin	n. 共谋, 欺诈, 密约	[法] 共谋, 欺诈, 密约
 coving	10	'kәuviŋ	n. 穹窿, 墙壁顶上的藏灯凹处, 凹圆线, 拱
@@ -15469,7 +15469,7 @@ cowanyoung	10	'kauәn,jәŋ	新西兰竹荚鱼
 coward	6	'kauәd	n. 懦弱的人, 胆小的人
 cowardice	7	'kauәdis	n. 懦弱
 cowardly	6	'kauәdli	a. 怯懦的, 懦弱的；胆小的
-cowards	10	'kaʊədz	n. 胆小鬼, 懦夫( coward的复数形式 )
+cowards	6	'kaʊədz	n. 胆小鬼, 懦夫( coward的复数形式 )
 cowbane	10	'kaubein	n. 毒芹
 cowbell	8	'kaubel	n. 母牛的颈铃
 cowberries	10	'kaʊb(ə)rɪ	n. 越橘
@@ -15480,18 +15480,18 @@ cowboy boot	4		牛仔矮靴
 cowboy hat	4	ˈkaʊˌbɔɪ hæt	n. 牛仔帽, 宽边高呢帽
 cowboying	10	kaʊ'bɔɪɪŋ	牧牛业; 养牛
 cowcatcher	10	'kau.kætʃә	n. 排障器, 广告
-cowed	9	kaʊd	vt. 恐吓（cow的过去式与过去分词形式）
+cowed	3	kaʊd	vt. 恐吓（cow的过去式与过去分词形式）	n. 母牛, 母兽	vt. 威胁
 cowell	9		n. (Cowell)人名；(英)考埃尔
 cowen	9		n. (Cowen)人名；(英)考恩	考恩
 cower	6	'kauә	vi. 畏缩, 退缩, 抖缩
-cowered	10	ˈkaʊəd	v. 畏缩, 抖缩( cower的过去式 )
-cowering	9	ˈkaʊərɪŋ	v. 畏缩, 抖缩( cower的现在分词 )
-cowers	10	ˈkaʊəz	v. 畏缩, 抖缩( cower的第三人称单数 )
+cowered	6	ˈkaʊəd	v. 畏缩, 抖缩( cower的过去式 )	vi. 畏缩, 退缩, 抖缩
+cowering	6	ˈkaʊərɪŋ	v. 畏缩, 抖缩( cower的现在分词 )	vi. 畏缩, 退缩, 抖缩
+cowers	6	ˈkaʊəz	v. 畏缩, 抖缩( cower的第三人称单数 )
 cowes	8	kauz	考斯（英格兰）
 cowfish	10	'kaufiʃ	n. 海牛, 灰海豚
 cowgate	10	'kaj^eit	n. 在公地上放牧一头牛之权利
 cowgirl	7	'kaugә:l	n. 女牛仔
-cowgirls	10	'kaʊɡɜːl	n. 女牛仔
+cowgirls	7	'kaʊɡɜːl	n. 女牛仔
 cowgrass	10	'kaugrɑ:s	n. 红三叶草
 cowhand	8	'kau.hænd	n. （美）牧牛工
 cowhearted	10	'kaj,hɑ:tid	a. 怯懦的, 胆小的
@@ -15499,7 +15499,7 @@ cowheel	10	'kauhi:l	n. 炖蹄筋
 cowherd	10	'kauhә:d	n. 牧牛者
 cowhide	8	'kauhaid	n. 牛皮, 牛皮鞭	vt. 用牛皮鞭打
 cowhided	10	ˈkaʊˌhaɪdid	v. 牛皮( cowhide的过去式和过去分词 )
-cowhides	10	ˈkaʊˌhaɪdz	n. 牛皮( cowhide的名词复数 )	v. 牛皮( cowhide的第三人称单数 )
+cowhides	8	ˈkaʊˌhaɪdz	n. 牛皮( cowhide的名词复数 )	v. 牛皮( cowhide的第三人称单数 )
 cowhiding	10	ˈkaʊˌhaɪdɪŋ	v. 牛皮( cowhide的现在分词 )
 cowhouse	10	'kauhaus	n. 牛舍, 牛房
 cowie	8		n. (Cowie)人名；(英、西)考伊
@@ -15508,12 +15508,12 @@ cowish	10	'kajiʃ	a. 象牛一样的
 cowitch	10	'kajitʃ	n. (cowage之变体)豆科攀缘植物
 cowk	10	kajk	vi.<苏格兰>干呕,作呕,恶心
 cowl	8	kau	n. 蒙头斗篷, 通风帽	[化] 风扇罩
-cowled	9	kauld	a. 带头巾的
+cowled	8	kauld	a. 带头巾的
 cowles	9		n. 考雷司铜铝合金
 cowley	5	'kauli	考利（姓氏）
 cowlick	8		n. 翘着不易压平的一绺头发
 cowling	8	'kauliŋ	n. 飞机整流罩, 外壳
-cowls	10	kaulz	n. 蒙头斗篷, 连有头巾的修道士服, （烟囱顶上的）通风帽( cowl的名词复数 )
+cowls	8	kaulz	n. 蒙头斗篷, 连有头巾的修道士服, （烟囱顶上的）通风帽( cowl的名词复数 )
 cowlstaff	10	'kaul,stɑ:f, -,stæf	n. <古>杠棒
 cowman	10	'kajmәn	n. 放牛的人, 牧场主
 coworker	9		n. 共同工作的人, 同事, 合作者
@@ -15526,10 +15526,10 @@ cowpox	9	'kaupɒks	n. 牛痘	[医] 牛痘
 cowpuncher	10	'kau.pʌntʃә	n. 牛仔
 cowpuncner	10	ˊkaupʌntʃә	n. 牛郎
 cowrie	8	'kajri	n. 宝贝, 海, 贝壳
-cowries	10	ˈkauriz	n. 宝贝科宝贝, （从前南亚和非洲部分地区作货币用的）货贝( cowrie的名词复数 ); 宝贝
+cowries	9	ˈkauriz	n. 宝贝科宝贝, （从前南亚和非洲部分地区作货币用的）货贝( cowrie的名词复数 ); 宝贝
 cowry	9	'kauri	n. 宝贝(一种腹足动物), 宝贝贝壳
 cowshed	8	'kauʃed	n. 牛房, 牛舍
-cowsheds	10	ˈkauʃedz	n. 牛棚, 牛舍( cowshed的复数形式 )
+cowsheds	8	ˈkauʃedz	n. 牛棚, 牛舍( cowshed的复数形式 )
 cowshee	10	'kauʃi:	(=kaus, quas, sharki)(波斯湾)考斯风
 cowshot	10	'kajʃɔt	n. [板](将球击向三柱门左前方的)笨牛式击球( 指击球动作笨拙)
 cowskin	10	'kauskin	n. 牛皮, 牛皮鞭
@@ -15545,9 +15545,9 @@ coxarthropathy	10	,kɔksɑ:'θrɔpәθi	髋关节病
 coxcomb	10	'kɒkskәum	n. 花花公子, 鸡冠花
 coxcombical	10	kɒks'kәumikәl	a. 虚浮的, 浮夸的
 coxcombry	10	'kɒkskәumri	n. 虚浮, 浮夸, 花花公子的行为(或举止)
-coxed	10	kɔkst	a. (赛艇)有舵手的
-coxes	10	kɔksiz	n. 舵手( cox的名词复数 )
-coxing	10	kɔksɪŋ	v. 做舵手( cox的现在分词 )
+coxed	5	kɔkst	a. (赛艇)有舵手的
+coxes	5	kɔksiz	n. 舵手( cox的名词复数 )
+coxing	5	kɔksɪŋ	v. 做舵手( cox的现在分词 )	n. 舵手	v. 做舵手
 coxite	10	'kɔk,sait	基腹片
 coxless	10	'kɔkslis	a. (赛艇)无舵手的
 coxodynia	10	,kɔksә'diniә	髋痛
@@ -15560,14 +15560,14 @@ coyly	7	kɔɪlɪ	adv. 害羞地, 羞怯地
 coyne	9		科因（人名）
 coyness	9	kɔɪnəs	n. 怕羞, 羞怯
 coyote	5	'kɒiәut	n. 丛林狼, 讨厌的家伙
-coyotes	10	kaɪˈəʊti:z	n. 郊狼（北美洲西部原野上的小狼）( coyote的复数形式 ); 丛林狼, 草原狼
+coyotes	5	kaɪˈəʊti:z	n. 郊狼（北美洲西部原野上的小狼）( coyote的复数形式 ); 丛林狼, 草原狼
 coyoting	10	'kɔiәutiŋ	不规则的小窑开采, 滥采
 coypu	10	'kɔipu:	n. 河狸鼠
 coz	10	kʌz	n. 堂兄弟姊妹, 表兄弟姊妹
 coze	10	kәuz	vi. 亲热地闲谈, 聊天, 谈心	n. 亲热的谈话, 谈心, 闲谈
 cozen	8	'kʌzn	v. 欺骗, 瞒
 cozenage	10	'kʌznidʒ	n. 欺骗, 瞒骗, 哄骗
-cozens	9	'kʌz(ə)n	vt.,vi. 欺骗, 哄骗, 诈取
+cozens	8	'kʌz(ə)n	vt.,vi. 欺骗, 哄骗, 诈取
 cozily	8	'kәuzili	adv. 舒适地, 安乐地, 安逸地
 coziness	8	'kәuzinis	n. 舒适, 安逸, 畅快
 cozy	5	'kәuzi	a. 舒适的, 安逸的, 惬意的	n. (茶壶等的)保暖罩, 舒适的座位	vt. 以假话使安心
@@ -15604,7 +15604,7 @@ crab-pot	10	'kræbpɔt	n. 蟹笼
 crabapple	8	k'ræbæpl	野苹果; 沙果
 crabb	8	kræb	Grorge克雷布(1778～1851, 英国作家、语文学家)
 crabbe	8		克拉布（人名）
-crabbed	9	'kræbid	a. 潦草的, 难懂的, 易怒的, 倔强的
+crabbed	4	'kræbid	a. 潦草的, 难懂的, 易怒的, 倔强的
 crabber	10	'kræbә	n. 捕蟹人, 捕蟹小船, 专爱挑剔的人
 crabbily	10	'kræbili	adv. 暴躁地, 乖戾地
 crabby	8	'kræbi	a. 脾气坏的, 易怒的, 坏脾气的
@@ -15614,7 +15614,7 @@ crabgrass	8	'kræbgrɑ:s	n. 马唐(一种杂草)
 crablet	10	'kræblit	n. 小蟹
 crablike	9	'kræblaik	a. 蟹似的	adv. 蟹似地
 crabmeat	8	k'ræbmi:t	n. 蟹肉
-crabs	10	kræbz	n. 蟹( crab的名词复数 ); 阴虱寄生病; 蟹肉	v. 捕蟹( crab的第三人称单数 )
+crabs	4	kræbz	n. 蟹( crab的名词复数 ); 阴虱寄生病; 蟹肉	v. 捕蟹( crab的第三人称单数 )
 crabsidle	10	kræb'saɪdl	（蟹似地）横爬, 横行
 crabstick	10	'kræbstik	n. 酸苹果树制的手杖, 酸苹果树制的棍子, 脾气乖戾的人
 crabtree	9		n. 瑰柏翠（专门制造香皂的家庭企业）
@@ -15642,27 +15642,27 @@ crackback	10	'krækbæk	n. [美橄]盲边阻挡,回切阻挡犯规
 crackbrain	10	'krækbrein	n. 傻子, 疯子, 无理性的人
 crackbrained	10	'krækbreind	a. 精神错乱的, 癫狂的, 愚蠢的
 crackdown	5	'krækdaun	n. 制裁, 镇压, 痛击
-crackdowns	10	ˈkrækˌdaʊnz	n. 压迫, 镇压, 打击( crackdown的复数形式 )
-cracked	5	krækt	a. 破碎的, 破裂的, 声音嘶哑的	[建] 有裂缝的, 裂化的
+crackdowns	5	ˈkrækˌdaʊnz	n. 压迫, 镇压, 打击( crackdown的复数形式 )
+cracked	3	krækt	a. 破碎的, 破裂的, 声音嘶哑的	[建] 有裂缝的, 裂化的
 cracker	5	'krækә	n. 饼干, 爆竹	[计] 破袭者
 cracker-barrel	10	'krækә,bærәl	a. 高谈阔论的, 不成熟的
 crackerberry	10	'krækə,beri	n. [美国英语]=bunchberry
 crackerjack	9	'krækәdʒæk	n. <俚>能力极强之人, 极佳之物
-crackers	8	'krækәz	a. 精神错乱的, 癫狂的, 狂热的
+crackers	5	'krækәz	a. 精神错乱的, 癫狂的, 狂热的
 crackhead	8		强效可卡因瘾君子
-cracking	6	'krækiŋ	n. 裂解, 分解	a. 敏捷的, 很好的	adv. 非常, 极其
+cracking	3	'krækiŋ	n. 裂解, 分解	a. 敏捷的, 很好的	adv. 非常, 极其
 crackjaw	10	'krækdʒɒ:	a. 发音困难的, 拗口的
 crackle	6	'krækl	n. 劈啪响, 裂纹	vi. (使)发劈啪声
-crackled	10	'krækәld	a. 有裂痕的；有脆皮的, 表皮松脆的
-crackles	10	ˈkrækəlz	v. 发出轻微的爆裂声, 发出噼啪声( crackle的第三人称单数 )
+crackled	6	'krækәld	a. 有裂痕的；有脆皮的, 表皮松脆的
+crackles	6	ˈkrækəlz	v. 发出轻微的爆裂声, 发出噼啪声( crackle的第三人称单数 )
 crackleware	10	'kræklwєә	n. 有裂纹花饰的陶瓷器皿
-crackling	7	'krækliŋ	n. 脆皮, 猪油渣
+crackling	6	'krækliŋ	n. 脆皮, 猪油渣
 cracklings	9	k'ræklɪŋz	脆脂
 crackly	9	'krækli	a. 容易破裂的, 清脆的
 cracknel	10	'kræknәl	n. 薄饼干的一种, 脆煎猪肉片	[建] 脆饼, 薄饼干
 cracknell	9		n. (Cracknell)人名；(英、法)克拉克内尔
 crackpot	7	'krækpɒt	a. 想入非非的, 不切实的	n. 疯子, 怪人, 狂想家
-crackpots	10	ˈkrækpɔts	n. 怪人, 狂人( crackpot的复数形式 )
+crackpots	7	ˈkrækpɔts	n. 怪人, 狂人( crackpot的复数形式 )
 cracksman	10	'kræksmәn	n. 盗贼
 cracksmen	10	'kræksmən	n. 盗贼；窃贼
 cracky	10	'kræki	a. 裂缝多的, 易裂的, 疯狂的
@@ -15672,19 +15672,19 @@ cradle	5	'kreidl	n. 摇篮, 发祥地, 孩提时代	vt. 放在摇篮内, 抚育	
 cradle-robber	10	ˈkreɪd(ə)lˌrʌbər	〈非正式〉和比自己年轻得多的人恋爱或结婚的人,吃嫩草的老牛,主要用于美式英语
 cradle-snatch	10	'kreidl,snætʃ	vi. 与比自己年轻得多的人结婚(或恋爱)
 cradle-to-grave	10	k'reɪdlt'əɡr'ɑ:v	adj. 一辈子的，一生的
-cradles	10	ˈkreidlz	n. 摇篮( cradle的名词复数 ); 发源地; 吊架; 婴儿时期
+cradles	5	ˈkreidlz	n. 摇篮( cradle的名词复数 ); 发源地; 吊架; 婴儿时期
 cradlesong	10	'kreidlsɒŋ	n. 摇篮曲, 催眠曲
-cradling	10	'kreidliŋ	n. 弧顶架
+cradling	5	'kreidliŋ	n. 弧顶架
 craft	3	kræft	n. 技艺, 手艺, 诡计	vt. 精心制作
 craft fair	3	krɑ:ft fɛə	n. 手工艺品展览会
 craft knife	3		裁纸刀；削木刀
-crafted	8		vt. 手工制作（craft的过去式与过去分词形式）
+crafted	3		vt. 手工制作（craft的过去式与过去分词形式）
 crafter	8		n. 工匠；气泡孔；焊弧坑；手工者；针眼纸病
 crafters	10	'krɑ:ftәs	气泡孔, 针眼
-craftier	10	ˈkræfti:ə	a. 狡猾的, 狡诈的( crafty的比较级 )
+craftier	6	ˈkræfti:ə	a. 狡猾的, 狡诈的( crafty的比较级 )
 craftily	9	'kræftili	adv. 狡猾地, 诡诈地, 熟练地
 craftiness	9	'kræftinis	n. 狡猾, 巧妙, 熟练
-crafting	9		n. 工艺；手工艺
+crafting	3		n. 工艺；手工艺
 crafts-man	10	'krɑːf(t)smən	n. 工匠；手艺人；技工
 craftsman	4	'kræftsmәn	n. 工匠, 技工, 手艺人
 craftsmanlike	10	k'rɑ:ftsmənlaɪk	a. 展现手艺的
@@ -15699,7 +15699,7 @@ cragg	9		n. (Cragg)人名；(英)克拉格
 craggan	10	'kræ^әn	陶制缸
 cragged	10	'krægid	a. 多岩的, 多峭壁的, 崎岖的	[建] 碎片的, 角蛮状的
 craggy	7	'kræ^i	a. 多岩的, 崎岖的, 峻峭的, 多峭壁的
-crags	10	krægz	n. 悬崖, 峭壁( crag的复数形式 )
+crags	5	krægz	n. 悬崖, 峭壁( crag的复数形式 )	n. 峭壁, 危岩	[建] 岩石碎块
 cragsman	10	'krægzmәn	n. 善于攀登危岩峭壁者, 爬岩崖能手
 cragsmen	10	'krægzmən	n. 爬岩名手；善于攀登危岩和峭壁者
 craic	10	kræk	n. 好时光；（尤指）友好愉快的交谈
@@ -15714,29 +15714,29 @@ cram-full	10	'kræm'fjl	a. 塞满了...的
 crambid	10	'kræm,bid	草螟
 crambo	10	'kræmbәu	n. 对韵游戏, 劣韵诗
 cramer	8		n. 克莱默（人名）
-crammed	7	kræmd	密经, 密纬, 紧挡(织疵)
+crammed	5	kræmd	密经, 密纬, 紧挡(织疵)
 crammer	9	'kræmә	n. 搞填鸭式教学的教师, 谎言
-cramming	9	'kræmiŋ	n. 塞满, 挤满, 填鸭式教学法
+cramming	5	'kræmiŋ	n. 塞满, 挤满, 填鸭式教学法
 cramoisy	10	'kræmɔizi	n. 深红色的布
 cramp	6	kræmp	n. 痉挛, 腹部绞痛, 铁夹钳	a. 狭窄的, 难认的	vt. 使抽筋, 以铁箍扣紧, 束缚
 cramped	5	'kræmpt	a. 狭窄的, 难懂的, 难辨的
 crampet	10	k'ræmpɪt	壁钩
 crampfish	10	'kræmpfiʃ	n. 电鳐
-cramping	8	'kræmpiŋ	图象压缩
+cramping	6	'kræmpiŋ	图象压缩
 crampit	10	'kræmpit	n. [体](运动员站在上面投掷冰壶用的)立脚铁板
 crampon	8	'kræmpәn	n. 起重吊钩, 金属钩, 带钉铁的鞋底
-cramps	10	kræmps	n. 痛性痉挛, 抽筋( cramp的名词复数 ); （腹部）绞痛
-crams	10	kræmz	v. 塞入( cram的第三人称单数 ); 填塞; 塞满; （为考试而）死记硬背功课
+cramps	6	kræmps	n. 痛性痉挛, 抽筋( cramp的名词复数 ); （腹部）绞痛
+crams	5	kræmz	v. 塞入( cram的第三人称单数 ); 填塞; 塞满; （为考试而）死记硬背功课
 cran	10	'kræn	n. 鲱斗（计量鲱鱼用单位, 等于37.5加仑）；凹口
 cranage	10	'kreinidʒ	n. 起重机的使用, 起重机使用费	[法] 起重机使用费, 起重机的使用
-cranberries	10	ˈkrænbəriz	n. <植>越橘( cranberry的名词复数 )
+cranberries	5	ˈkrænbəriz	n. <植>越橘( cranberry的名词复数 )
 cranberry	5	'krænbәri	n. 越橘
 cranborne	9		n. (Cranborne)人名；(英)克兰伯恩
 cranch	10	krɑ:ntʃ	v. 嘎扎嘎扎的咬嚼, 压碎, 扎扎地踏过	n. 咬碎, 咬碎声, 扎扎地踏
 crandall	10	'krændәl	(石工)小锤
 crane	5	krein	n. 鹤, 起重机	vt. 伸颈, 起重机起吊	vi. 伸颈看, 迟疑
 cranefly	10	k'reɪnflɪ	大蚊, 蚊姥, <美>盲蜘蛛
-cranes	10	kreinz	n. 鹤( crane的名词复数 ); 起重机, 吊车
+cranes	5	kreinz	n. 鹤( crane的名词复数 ); 起重机, 吊车
 cranfield	8		n. (Cranfield)人名；(英)克兰菲尔德
 cranford	10	'krænfəd	n. 克兰福德（美国新泽西州东北部市镇）；克兰福德（小说名）
 crania	10	'kreiniә	头盖, 脑壳, 颅, 头盖骨
@@ -15763,14 +15763,14 @@ crankle	10	'kræŋkl	vi. 弯来扭去, 七弯八曲, 使弯曲	n. 弯曲
 cranko	8		[人名] 克兰科
 crankous	10	'kræŋkәs	a. <苏格兰>易怒的, 急躁的
 crankpin	10	'kræŋkpin	n. 曲柄销
-cranks	10	kræŋks	n. 思想奇怪的人( crank的名词复数 ); 脾气坏的人; 容易恼怒的人; (L 字形)曲柄	v. 用曲柄转动（或启动）( crank的第三人称单数 )
+cranks	5	kræŋks	n. 思想奇怪的人( crank的名词复数 ); 脾气坏的人; 容易恼怒的人; (L 字形)曲柄	v. 用曲柄转动（或启动）( crank的第三人称单数 )
 crankshaft	8	'kræŋkʃæft	n. 曲轴	[机] 曲柄轴
-crankshafts	10	k'rænkʃɑ:fts	n. 机轴( crankshaft的复数形式 )
+crankshafts	8	k'rænkʃɑ:fts	n. 机轴( crankshaft的复数形式 )	n. 曲轴	[机] 曲柄轴
 cranky	6	'kræŋki	a. 古怪的, 暴躁的, 脾气坏的
 cranley	9		n. (Cranley)人名；(英)克兰利
 cranmer	8		克兰默（人名）
 crannied	10	'krænid	a. 有裂缝的, 裂缝多的, 有裂痕的
-crannies	10	ˈkræniz	n. 裂缝, 裂隙( cranny的名词复数 )
+crannies	7	ˈkræniz	n. 裂缝, 裂隙( cranny的名词复数 )
 crannog	10	'krænә^	n. 湖上住宅
 cranny	7	'kræni	n. 裂缝, 裂隙
 crannying	10	'krænɪ	n. (墙、岩石等上面的)裂缝；小孔
@@ -15787,13 +15787,13 @@ crapehanger	10	'kreip,hæŋә(r)	n. 悲观之人, 愁眉苦脸之人
 craping	10	kræpɪŋ	v. 拉屎( crap的过去式 )( craped的过去分词 )
 crapoid	10	'kræpɔid	a. <俚>蹩脚的, 没价值的讨厌的
 crapola	10	kræ'pәjlә	n. <美俚>胡扯,骗人的大话
-crapped	10	kræp	n. 废话；废物；屎；拉屎	vi. 掷骰子；拉屎	n. (Crap)人名；(英)克拉普
-crapper	10	'kræpә	n. <鄙>厕所
+crapped	5	kræp	n. 废话；废物；屎；拉屎	vi. 掷骰子；拉屎	n. (Crap)人名；(英)克拉普
+crapper	5	'kræpә	n. <鄙>厕所
 crappie	7	'kræpi	n. [动]刺盖太阳鱼属(Pomoxis)鱼
 crappier	10	ˈkræpiə	a. <俚>蹩脚的没价值的讨厌的( crappy的比较级 )
 crapple	10	'kræpl	n. 徒手搏击；英国士兵
 crappy	7	'kræpi	a. <俚>蹩脚的, 没价值的, 讨厌的
-craps	10	kræps	n. 掷骰子赌博
+craps	5	kræps	n. 掷骰子赌博
 crapshoot	8	'kræpʃu:t	n. <美口>有风险的事业
 crapshooter	10	'kræp,ʃu:tә(r)	n. 赌双骰的人
 crapulence	10	'kræpjulәns	n. 暴饮, 无节制
@@ -15821,10 +15821,10 @@ crash-dive	10	'kræʃdaiv	vi. 急速地潜航
 crash-dived	10	'kræʃ,daiv	v. 急速地潜航
 crash-diving	10	'kræʃ,daiv	v. 急速地潜航
 crash-landing	10	'kræʃ,lænd	vt. 使…紧急降落	vi. 紧急降落
-crashed	7	kræʃt	a. 失事的
+crashed	3	kræʃt	a. 失事的
 crasher	8	'kræʃә	n. 猛击, 不速之客
-crashes	10	kræʃiz	v. （使）猛撞, （使）撞毁( crash的第三人称单数 ); 撞坏; 猛冲直撞; 发出巨响
-crashing	7	'kræʃiŋ	a. 猛撞的, 彻底的, 非凡的
+crashes	3	kræʃiz	v. （使）猛撞, （使）撞毁( crash的第三人称单数 ); 撞坏; 猛冲直撞; 发出巨响
+crashing	3	'kræʃiŋ	a. 猛撞的, 彻底的, 非凡的
 crashland	10	k'ræʃlænd	（使）强行着陆
 crashproof	10	'kræʃpru:f	a. (汽车等)耐撞的
 crashworthiness	9	k'ræʃwɜ:ðɪnəs	n. 防撞性; 适毁性
@@ -15832,7 +15832,7 @@ crashworthy	9	'kræʃ,w\\\\:ði	a. 防撞的
 crasis	10	'kreisis	n. 体质, 元音缩合, 二元音的融合	[医] 体质
 crass	7	kræs	a. 粗俗的, 愚钝的, 粗糙的, 非常的
 crassamentum	10	,kræsә'mentәm	n. 半凝之血
-crasser	10	kræsə	a. 愚笨的, 粗鲁的, 全然不顾他人的( crass的比较级 )
+crasser	7	kræsə	a. 愚笨的, 粗鲁的, 全然不顾他人的( crass的比较级 )
 crassexinous	10	kræ'seksinәus	具有厚外壁的
 crassimarginate	10	kræsi'mɑ:dʒineit	具有厚缘的
 crassitude	10	'kræsitju:d	n. 粗俗, 粗糙, 愚钝
@@ -15843,17 +15843,17 @@ crassus	10	'kræsәs	厚的
 crataegin	10	krә'ti:dʒin	山楂素
 cratch	10	krætʃ	[英方]饲料箱, 饲料架
 crate	5	kreit	n. 板条箱, 装货箱	[建] 篓, 筐
-crated	9	kreitid	v. 把…装入箱中( crate的过去式 )
+crated	5	kreitid	v. 把…装入箱中( crate的过去式 )	n. 板条箱, 装货箱	[建] 篓, 筐
 crateful	10	k'reɪtfəl	篮[箱]的量
 crater	4	'kreitә	n. 火山口, 环行山, 弹坑	[化] 焊口; 火山石; 弧坑; 焰口
 crater lake	4		n. 火山口形成的深湖
-cratered	8	k'reɪtərd	a. 有坑洞的, 多坑的	v. 火山口( crater的过去分词 ); 弹坑等
+cratered	4	k'reɪtərd	a. 有坑洞的, 多坑的	v. 火山口( crater的过去分词 ); 弹坑等
 crateriform	10	'kreitәrifɒ:m	a. 火山口状的, 漏斗状的, 似火山口的	[医] 杯状的, 火山口状的
-cratering	10	'kreitәriŋ	缩孔(露底), 陷穴(漆病), 磨顶槽
+cratering	4	'kreitәriŋ	缩孔(露底), 陷穴(漆病), 磨顶槽
 craterlet	10	'kreitәlit	n. 小坑洞, 小火山口
-craters	10	ˈkreitəz	n. 火山口( crater的复数形式 ); 弹坑等
-crates	10	kreits	n. 板条箱, 柳条箱( crate的名词复数 ); 装货箱; 一箱（之量）; 破旧的汽车[飞机]
-crating	10	kreitɪŋ	v. 把…装入箱中( crate的现在分词 )
+craters	4	ˈkreitəz	n. 火山口( crater的复数形式 ); 弹坑等
+crates	5	kreits	n. 板条箱, 柳条箱( crate的名词复数 ); 装货箱; 一箱（之量）; 破旧的汽车[飞机]
+crating	5	kreitɪŋ	v. 把…装入箱中( crate的现在分词 )	n. 板条箱, 装货箱	[建] 篓, 筐
 craunch	10	'krɔ:ntʃ, krɑ:ntʃ	v. 嘎扎嘎扎的咬嚼, 压碎, 扎扎地踏过	n. 咬碎, 咬碎声, 扎扎地踏
 craunched	10	krɔːntʃ	n. 咬碎；咬碎声；扎扎地踏	v. 嘎扎嘎扎的咬嚼；压碎；扎扎地踏过
 craunches	10	krɔːntʃ	n. 咬碎；咬碎声；扎扎地踏	v. 嘎扎嘎扎的咬嚼；压碎；扎扎地踏过
@@ -15861,20 +15861,20 @@ craunching	10	krɔːntʃ	n. 咬碎；咬碎声；扎扎地踏	v. 嘎扎嘎扎的
 craunology	10	krɔ'nɔlәdʒi	矿泉疗养学
 craunotherapy	10	,krɔnә'θerәpi	矿泉疗法
 cravat	8	krә'væt	n. 领带, 围巾, 三角绷带	[医] 三角布绷带
-cravats	10	krəˈvæts	n. （系在衬衫衣领里面的）男式围巾( cravat的复数形式 )
+cravats	8	krəˈvæts	n. （系在衬衫衣领里面的）男式围巾( cravat的复数形式 )
 cravatted	10	krə'væt	n. (旧时男装的)领带；(特指17世纪时镶有花边的男用)领巾, 领结
 cravatting	10	krə'væt	n. (旧时男装的)领带；(特指17世纪时镶有花边的男用)领巾，领结
 crave	5	kreiv	v. 渴望, 热望, 恳求
 crave for	5		渴望
-craved	10	kreivd	v. 渴望, 热望( crave的过去式 ); 恳求, 请求
+craved	5	kreivd	v. 渴望, 热望( crave的过去式 ); 恳求, 请求
 craven	6	'kreivәn	n. 懦夫, 怯懦者, 胆小鬼	a. 怯懦的, 畏缩的, 胆小的
 cravened	10	'kreɪv(ə)n	a. 畏缩的；怯懦的	n. 懦夫	n. (Craven)人名；(意)克拉文；(英)克雷文
 cravenette	10	kreivәn'et, kræv-	n. 一种防水布雨衣
 cravening	10	'kreɪv(ə)n	a. 畏缩的；怯懦的	n. 懦夫	n. (Craven)人名；(意)克拉文；(英)克雷文
 cravenly	9	'kreɪvnlɪ	adv. 胆小地; 懦弱地; 胆怯地
 craver	10	kreiv	n. crave的变形	vt. 渴望, 迫切希望：	vi. 渴望得到, 热望（常与for,after连用）：
-craves	10	kreivz	v. 渴望, 热望( crave的第三人称单数 ); 恳求, 请求
-craving	6	'kreiviŋ	n. 渴望, 热望	[医] 瘾, 癖, 嗜欲
+craves	5	kreivz	v. 渴望, 热望( crave的第三人称单数 ); 恳求, 请求
+craving	5	'kreiviŋ	n. 渴望, 热望	[医] 瘾, 癖, 嗜欲
 craw	8	krɒ:	n. 嗉囊, 嗉子, (低等动物的)胃
 crawdad	9	'krɔ:dæd	n. (=crawfish)喇蛄(一种淡水小龙虾),<美>退缩者
 crawdaddy	10	'krɔ:dædi	n. =crawdad
@@ -15884,30 +15884,30 @@ crawl	3	krɒ:l	n. 爬行, 匍匐而行, 养鱼池	v. 爬行
 crawl in	3		在……里爬
 crawl to	3		对…低声下气
 crawl with	3		爬满…
-crawled	10	krɔ:ld	v. 爬( crawl的过去式和过去分词 ); （昆虫）爬行; 缓慢行进; 巴结
+crawled	3	krɔ:ld	v. 爬( crawl的过去式和过去分词 ); （昆虫）爬行; 缓慢行进; 巴结
 crawler	7	'krɔ:lә	n. 爬行者, 蠕动的东西, 虱, (澳)马屁精, 奴颜婢膝的人, 婴儿的罩衣
-crawlers	10	k'rɔ:ləz	n. 爬行者, 爬行动物( crawler的复数形式 ); 童裤
+crawlers	7	k'rɔ:ləz	n. 爬行者, 爬行动物( crawler的复数形式 ); 童裤
 crawlerway	10	'krɔ:lәwei	n. (发射场专为运输火箭或航天器而建造的)慢速道
 crawley	7		n. (Crawley)人名；(英)克劳利
-crawling	7	'krɔ:liŋ	[化] 收缩龟裂; 漆膜收缩龟裂; 表面涂布不匀
-crawls	10	krɔ:lz	v. 爬( crawl的第三人称单数 ); （昆虫）爬行; 缓慢行进; 巴结
+crawling	3	'krɔ:liŋ	[化] 收缩龟裂; 漆膜收缩龟裂; 表面涂布不匀
+crawls	3	krɔ:lz	v. 爬( crawl的第三人称单数 ); （昆虫）爬行; 缓慢行进; 巴结
 crawlspace	9	k'rɔ:lspeɪs	慢行通过的空间, <美>（屋顶、地板下面）供电线或水管等通过的槽隙
 crawlway	10	'krɔ:lwei	n. 天花板很低之走廊
 crawly	9	'krɒ:li	a. 悚然的
-craws	10	krɔ:s	土质劣煤
+craws	8	krɔ:s	土质劣煤
 cray	6	krei	n. 小龙虾（等于crayfish）
 crayer	10	krεə	n. (以前在欧洲西海岸航行的)小帆船
 crayfish	7	'kreifiʃ	n. 小龙虾
-crayfishes	10	'kreɪfɪʃ	n. 小龙虾
+crayfishes	7	'kreɪfɪʃ	n. 小龙虾
 crayon	6	'kreiәn	n. 蜡笔, 蜡笔画	vt. 以蜡笔作画
-crayoned	10	ˈkreiənd	v. 用彩色蜡笔[粉笔]画( crayon的过去式 )
-crayoning	10	ˈkreiənɪŋ	v. 用彩色蜡笔[粉笔]画( crayon的现在分词 )
+crayoned	6	ˈkreiənd	v. 用彩色蜡笔[粉笔]画( crayon的过去式 )
+crayoning	6	ˈkreiənɪŋ	v. 用彩色蜡笔[粉笔]画( crayon的现在分词 )
 crayonist	10	kre'ɪənɪst	n. 蜡笔画家
-crayons	10	ˈkreiənz	v. 用彩色蜡笔[粉笔]画( crayon的第三人称单数 )
+crayons	6	ˈkreiənz	v. 用彩色蜡笔[粉笔]画( crayon的第三人称单数 )
 craze	6	kreiz	n. 狂热, 大流行	v. (使)发狂, (使)开裂
 crazed	6	kreizd	a. 癫狂的；疯狂的
-crazes	10	kreɪziz	n. 时尚, 时髦的东西( craze的名词复数 )
-crazies	10	ˈkreiziz	n. [俚语]疯子, 怪人, 政治狂人（尤指政治上持激进或极端主义态度、行为异常、不可思议的人）( crazy的复数形式 )
+crazes	6	kreɪziz	n. 时尚, 时髦的东西( craze的名词复数 )
+crazies	2	ˈkreiziz	n. [俚语]疯子, 怪人, 政治狂人（尤指政治上持激进或极端主义态度、行为异常、不可思议的人）( crazy的复数形式 )
 crazily	7	'kreizili	adv. 发狂地, 疯子似地, 摇摇晃晃地
 craziness	7	'kreizinis	n. 发狂, 狂热, 热中
 crazy	2	'kreizi	a. 发狂的, 狂热的
@@ -15920,10 +15920,10 @@ crazyweed	10	'kreiziwi:d	n. <美>[植] 疯草（牲畜食后引起疯草病）
 crc	8		[计] 回车字符, 循环冗余校验
 cre	8		abbr. 中铁快运（China Railway Express）
 creak	6	kri:k	n. 辗轧声, 嘎吱嘎吱声	vi. 作辗轧声, 发出辗轧声
-creaked	10	kri:kt	v. （门）嘎吱作响( creak的过去式和过去分词 )
+creaked	6	kri:kt	v. （门）嘎吱作响( creak的过去式和过去分词 )
 creakier	10	'kri:ki	a. creaky（嘎吱嘎吱作响的）的变形
-creaking	6	kri:kɪŋ	v. （门）嘎吱作响( creak的现在分词 )
-creaks	10	kri:ks	v. （门）嘎吱作响( creak的第三人称单数 )
+creaking	6	kri:kɪŋ	v. （门）嘎吱作响( creak的现在分词 )	n. 辗轧声, 嘎吱嘎吱声	vi. 作辗轧声, 发出辗轧声
+creaks	6	kri:ks	v. （门）嘎吱作响( creak的第三人称单数 )
 creaky	7	'kri:ki	a. 嘎吱嘎吱的
 cream	3	kri:m	n. 乳酪, 奶油, 面霜	[医] 乳油, 乳皮; 乳膏, 霜
 cream cheese	3	kri:m tʃi:z	n. 奶油干酪
@@ -15937,11 +15937,11 @@ cream-laid	10	'kri:mleid	a. (纸)白色有线条水印的
 creamcake	10	'kriːm,keɪk	n. [主英国英语]饰以奶油糖霜的蛋糕
 creamcolored	10	kri:m'kɒlərd	adj. 乳酪色的，淡黄色的
 creamcups	10	'kri:mkʌps	n. 美国平蕊罂粟
-creamed	7		vt. 把…搅成糊状（或奶油状）混合物（cream的过去式与过去分词形式）
+creamed	3		vt. 把…搅成糊状（或奶油状）混合物（cream的过去式与过去分词形式）
 creamer	8	'kri:mә(r)	n. 分离奶油的器具, 盛奶油的器皿, 撇奶油用的薄盆子, 做奶油的人
-creameries	10	ˈkri:məriz	n. 乳制品厂, 乳制品商店( creamery的名词复数 )
+creameries	8	ˈkri:məriz	n. 乳制品厂, 乳制品商店( creamery的名词复数 )
 creamery	8	'kri:mәri	n. 乳品厂, 乳制品商店	[建] 乳油制造厂
-creamier	10	ˈkri:mi:ə	a. 含乳脂的( creamy的比较级 ); 似奶油的; 似乳脂的; 软厚平滑的
+creamier	5	ˈkri:mi:ə	a. 含乳脂的( creamy的比较级 ); 似奶油的; 似乳脂的; 软厚平滑的
 creamily	10	k'ri:mɪlɪ	adv. 奶油似地, 温柔地
 creaminess	9	'kri:minis	n. 乳脂状, 含乳脂, 乳脂色
 creamometer	10	kri:'mɔmitә(r)	n. 乳脂计
@@ -15950,15 +15950,15 @@ creamy	5	'kri:mi	a. 含乳脂的, 乳脂状的, 奶油色的	[建] 含乳油的,
 creamy-white	10	k'ri:mi:w'aɪt	米白色
 crease	6	kri:s	n. 皱痕, 折痕	v. (使)起皱痕
 crease-resistant	10	'kri:sri,zistәnt	a. (布料等)不起皱褶的
-creased	7		a. 有折痕的；有皱纹的
+creased	6		a. 有折痕的；有皱纹的
 creasy	10	'kri:si	a. 有折痕的, 皱纹多的
 create	1	kri:'eit	vt. 创造, 建造, 引起, 任命
 create a copy	2		创建副本
-created	6	kri: 'eitid	a. 创造的	[电] 创造的, 建立的
+created	1	kri: 'eitid	a. 创造的	[电] 创造的, 建立的
 creatin	10	'kri:әtin	n. 肌酸
 creatinase	10	kri'ætineis	肌酸(脱水)酶, 肌胺酸酵素
 creatine	10	'kri:әtin	n. 肌酸	[化] 肌酸; 甲胍基乙酸
-creating	9		[计] 生成的
+creating	1		[计] 生成的
 creatinine	8	kri:'ætini:n	n. 肌酸酐	[化] 肌酸酐; 肌酸内酰胺
 creatinuria	10	kri,æti'nju:riә	n. 肌氨酸尿
 creation	2	kri:'eiʃәn	n. 创造, 创作物, 发明	[化] 产生
@@ -15982,19 +15982,19 @@ creature	3	'kri:tʃә	n. 人, 动物, 创造物, 生物
 creature comfort	3		物质享受
 creatureliness	10	kri:tʃə'laɪnəs	n. 动物或人, 动物或人有的特质
 creaturely	8	'kri:tʃәli	a. 动物的, 生物的
-creatures	10	'kri:tʃəz	n. 生物, 动物( creature的复数形式 ); 人
+creatures	3	'kri:tʃəz	n. 生物, 动物( creature的复数形式 ); 人
 creb	8		abbr. cAMP responsive element-binding protein 环磷腺苷效应元件结合蛋白
 creber	10	'kribә	密接的, 紧靠的, 多的
 creche	7	kreiʃ	n. (日间)托儿所, 育婴堂, 弃儿养育院, 基督诞生画	[医] 托儿所
 creches	10	kreiʃ	n. 托儿所；育婴堂
-cred	9	kred	abbr. 信誉；可靠性（credibility）
+cred	6	kred	abbr. 信誉；可靠性（credibility）
 credal	10	'kri:dl	a. [宗]信经的, 信条的教义的
 credence	6	'kri:dәns	n. 信任, 祭器台, 供桌, 凭证	[法] 设计人, 创立人, 创设人
 credenda	10	kri'dendә	[pl. ]信条, 教条
 credendum	10	kri'dendәm	n. 信条, 教条
 credent	10	'kri:dnt	[罕]相信的, 有信仰的
 credential	4	kri'denʃәl	n. 国书, 凭据, 证明书	[经] 凭证, 证书
-credentialed	8		a. 授以证书的
+credentialed	4		a. 授以证书的
 credentialing	9		证书
 credentialism	10	kri'denʃәlizәm	n. 文凭主义, 资格主义
 credentials	5		n. 信任状, 国书, 文件, 身份证明, 证书	[法] 信用证, 国书, 证书
@@ -16014,13 +16014,13 @@ credit rating	2		客户信贷分类	[经] 信用程度, 信用评价
 creditability	9	.kreditә'biliti	n. 可信性	[经] 可信性, 可接受性
 creditable	7	'kreditәbl	a. 可称誉的, 声誉好的, 可信的
 creditably	9	'kreditәbli	adv. 美满地, 有名誉地, 不愧
-credited	9		v. 相信；记入贷方（credit的过去式和过去分词）
+credited	2		v. 相信；记入贷方（credit的过去式和过去分词）
 creditor	3	'kreditә	n. 债权人	[法] 债权人, 债主, 贷方
-credits	10	'kredits	n. 演职员名单；工作人员；信用；学分（credit的复数）
+credits	2	'kredits	n. 演职员名单；工作人员；信用；学分（credit的复数）
 creditworthiness	8	'kredɪtwɜ:ðɪnəs	n. 商誉
 creditworthy	8		[法] 资信可靠的
 credo	7	'kri:dәu	n. 信条
-credos	10	ˈkri:dəʊz	n. 信经, 信条( credo的复数形式 )
+credos	7	ˈkri:dəʊz	n. 信经, 信条( credo的复数形式 )	n. 信条
 credulity	7	kri'dju:liti	n. 易信, 轻信
 credulous	8	'kredʒulәs	a. 轻信的, 易受骗的
 credulously	10	k'redjʊləslɪ	adv. 轻信地, 易被瞒地
@@ -16028,10 +16028,10 @@ credulousness	10	'kredjʊləsnɪs	n. 轻信, 老实
 cree	9	kri:	n. 克里语；北美印第安人的克里族
 creed	5	kri:d	n. 宗教信条, 教义, 纲领
 creedal	9	'kri:dәl	a. [宗]信经的, 信条的, 教义的
-creeds	10	kri:dz	n. （尤指宗教）信条, 教条( creed的复数形式 )
+creeds	5	kri:dz	n. （尤指宗教）信条, 教条( creed的复数形式 )
 creek	4	kri:k	n. 小溪, 小河, 小湾
 creek bed	4		河床	溪床
-creeks	10	kri:ks	n. <英>小湾( creek的名词复数 ); 小港; <美>小河; 小溪
+creeks	4	kri:ks	n. <英>小湾( creek的名词复数 ); 小港; <美>小河; 小溪
 creel	8	kri:l	n. 鱼篮, 粗纱架, 经轴架, 筒子架
 creep	4	kri:p	n. 爬, 徐行, 蠕动	vi. 爬, 蔓延, 潜行
 creep feed	4	kri:p fi:d	间歇进给
@@ -16041,14 +16041,14 @@ creep up	4	kri:p ʌp	（数量、价格等）逐渐增长
 creep up on	4		不知不觉地来到,潜上…
 creepage	10	'kri:pidʒ	n. 蠕动, 漏电
 creeper	7	'kri:pә	n. 爬行者
-creepers	10	k'ri:pəz	n. 匍匐[攀缘]植物( creeper的复数形式 ); 蛤蟆装; 爬山虎
+creepers	7	k'ri:pəz	n. 匍匐[攀缘]植物( creeper的复数形式 ); 蛤蟆装; 爬山虎
 creephole	10	'kri:phәjl	n. 躲藏的洞穴, 遁辞, 借口
 creepie	10	'kri:pi	n. <苏> 矮凳
-creepier	10	ˈkri:piə	a. 令人毛骨悚然的( creepy的比较级 ); 令人不寒而栗的; 怪异的; 离奇的（使人感到紧张）
+creepier	6	ˈkri:piə	a. 令人毛骨悚然的( creepy的比较级 ); 令人不寒而栗的; 怪异的; 离奇的（使人感到紧张）
 creepiest	9		a. 令人毛骨悚然的( creepy的最高级 ); 令人不寒而栗的; 怪异的; 离奇的（使人感到紧张）
 creepily	10	k'ri:pɪlɪ	adv. 令人毛骨悚然地
 creepiness	9		毛骨悚然
-creeping	6	'kri:piŋ	n. 爬行	a. 爬行的
+creeping	4	'kri:piŋ	n. 爬行	a. 爬行的
 creepocity	10	,kri:'pɔsiti	易蠕变性
 creepy	6	'kri:pi	a. 爬行的, 令人毛骨悚然的
 creese	10	kri:s	n. 短剑
@@ -16056,17 +16056,17 @@ creesh	10	kri:ʃ	n. <苏格兰>油脂, 动物脂, 润滑脂
 creighton	9		n. (Creighton)人名；(英)克赖顿	克赖顿
 cremains	10	kri'mens	n. 骨灰
 cremate	7	'kri:meit	vt. 烧成灰, 火葬
-cremated	9	ˈkri:ˌmeɪtid	v. 火葬, 火化（尸体）( cremate的过去式和过去分词 )
-cremates	10	ˈkri:ˌmeɪts	v. 火葬, 火化（尸体）( cremate的第三人称单数 )
-cremating	10	ˈkri:ˌmeɪtɪŋ	v. 火葬, 火化（尸体）( cremate的现在分词 )
+cremated	7	ˈkri:ˌmeɪtid	v. 火葬, 火化（尸体）( cremate的过去式和过去分词 )
+cremates	7	ˈkri:ˌmeɪts	v. 火葬, 火化（尸体）( cremate的第三人称单数 )
+cremating	7	ˈkri:ˌmeɪtɪŋ	v. 火葬, 火化（尸体）( cremate的现在分词 )
 cremation	7	kri'meiʃәn	n. 烧, 火葬	[医] 火葬
 cremationist	10	krɪ'meɪʃənɪst	n. 火葬论者, 主张火葬的人
-cremations	10	krə'meʃən	n. 火葬；火化
+cremations	7	krə'meʃən	n. 火葬；火化
 cremator	10	'krimeitә	n. 焚尸人, 焚尸炉
-crematoria	10	ˌkreməˈtɔ:riə	n. 火葬场( crematorium的复数形式 )
+crematoria	7	ˌkreməˈtɔ:riə	n. 火葬场( crematorium的复数形式 )
 crematories	10	ˈkremətəriz	n. 火葬场( crematory的名词复数 )
 crematorium	7	,kremә'tɔ:riәm	n. 焚尸炉, 火葬场	a. 火葬的
-crematoriums	10	ˌkreməˈtɔ:riəmz	n. 火葬场( crematorium的名词复数 )
+crematoriums	7	ˌkreməˈtɔ:riəmz	n. 火葬场( crematorium的名词复数 )
 crematory	9	'kremәtәri	n. 火葬场, (尸体或垃圾的)焚化炉	a. 火葬的
 creme	6		n. 奶油调味液, 乳剂, 香甜的酒
 cremocarp	10	'kremәkɑ:p	双悬果
@@ -16091,7 +16091,7 @@ crenulate	10	'krenju:lit, -leit	a. 细圆齿状的, 小圆齿状的
 crenulated	10	k'rɪnjʊleɪtɪd	a. 细圆齿状的, 小圆齿状的
 creodont	10	'kri:әdɔnt	n. 古肉食哺乳动物类
 creole	5	'kri:әul	n. 克里奥耳人, 克里奥耳语, 克里奥耳人所讲的法语	a. 克里奥耳人的, 克里奥耳式法语的
-creoles	10	ˈkriːəʊlz	n. 克里奥尔语的( creole的复数形式 )
+creoles	5	ˈkriːəʊlz	n. 克里奥尔语的( creole的复数形式 )	n. 克里奥耳人, 克里奥耳语, 克里奥耳人所讲的法语	a. 克里奥耳人的, 克里奥耳式法语的
 creolin	10	'kri:әlin	(=cyllin)克勒奥林, 赛林(煤酚皂溶液)
 creolise	10	ˈkri:əlaiz	vt. 使克里奥尔化, 使成混合语
 creolite	10	'kri:ә,lait	条带碧玉
@@ -16103,17 +16103,17 @@ creophagous	10	kri:'ɔfә^әs	a. 食肉的
 creophagy	10	kri:'ɔfәdʒi	n. 食肉
 creosol	10	'kriәsɒl	n. 甲氧甲酚	[化] 甲氧甲酚; 4-甲基-2-甲氧基苯酚
 creosote	8	'kriәsәut	n. 杂酚	vt. 用杂酚处理
-creosoted	10	'kriːəsəʊt	vt. 用木馏油处理	n. [林] 木馏油；碳酸；杂芬油
+creosoted	8	'kriːəsəʊt	vt. 用木馏油处理	n. [林] 木馏油；碳酸；杂芬油
 creosotes	10	'kriːəsəʊt	vt. 用木馏油处理	n. [林] 木馏油；碳酸；杂芬油
-creosoting	10	krɪə'səʊtɪŋ	杂酚油浸渍
+creosoting	8	krɪə'səʊtɪŋ	杂酚油浸渍
 creowls	10	'kri:әuls	[美]路易斯安那州人(别号)
 crepe	6	kreip	n. 绉丝, 绉呢, 绉绸, 绉布, 绉线, 绉橡胶, 皱胶, 绉纸, 黑绉纱, 小而极薄的烤饼	[化] 皱片
-creped	10	kreɪp	n. 绉纱；绉绸
+creped	6	kreɪp	n. 绉纱；绉绸
 crepehanger	10	'kreip,hæŋә(r)	n. 悲观者
 crepenette	10	'kreip'net	绉纹丝[棉]府绸
-crepes	10	kreips	n. 绉纱, 绉绸( crepe的名词复数 )
+crepes	6	kreips	n. 绉纱, 绉绸( crepe的名词复数 )
 crepine	10	'krepin	小点绉纹绸, 网穗
-creping	10	k'repɪŋ	起绉
+creping	6	k'repɪŋ	起绉
 crepitant	10	'krepitәnt	a. 劈劈啪啪响的	[医] 咿轧咿轧地响的, 碎裂声的
 crepitate	10	'krepileit	vi. 劈劈啪啪响	[建] 作碎裂声
 crepitates	10	'krepɪteɪt	vi. 劈劈拍拍响；作碎裂声
@@ -16122,7 +16122,7 @@ crepitation	10	.krepi'teiʃәn	n. 劈啪声, 爆裂声	[医] 咿轧音, 捻发�
 crepoline	10	'krepәlain	棱纹绉布[绸, 呢]
 crepon	10	k'rɪpn	n. 重绉纹之织物
 creppella	10	'kreipәlә	绉纹呢
-crept	10	krept	creep的过去式
+crept	4	krept	creep的过去式	n. 爬, 徐行, 蠕动	vi. 爬, 蔓延, 潜行
 crepuscle	10	kri'pʌsәl	n. 黄昏, 黎明, 朦胧
 crepuscular	9	kri'pʌskjulә	a. 微光的, 黄昏的, 拂晓的	[医] 黄昏的, 朦胧的
 crepuscule	10	kri'pʌskju:l	n. 黎明, 朦胧,黄昏(亦作crepuscle)
@@ -16133,7 +16133,7 @@ crescendi	10	kri'ʃendi	n. （声音）渐强( crescendo的复数形式 )
 crescendo	7	kri:'ʃendәu	n. 声音渐强
 crescent	5	'kresәnt	n. 新月, 新月形(物)	a. 新月形的, 逐渐增加的
 crescent-shaped	10	k'resntʃ'eɪpt	a. 新月形的
-crescents	10	ˈkresnts	n. 新月, 月牙( crescent的复数形式 )
+crescents	5	ˈkresnts	n. 新月, 月牙( crescent的复数形式 )
 crescive	10	'kresiv	a. 成长的, 增加的
 crescograph	10	'kreskәu^rɑ:f	n. 植物生长显示器
 cresidine	10	'kresidin	甲酚定, 3-氨基对甲苯甲醚
@@ -16155,11 +16155,11 @@ crest	4	krest	n. 冠, 饰毛, 头盔的顶部	vi. 到达绝顶	vt. 加以顶饰
 crestal	10	k'restl	a. 顶部的
 crestaloy	10	'krestәlɔi	克雷斯达铬钒钢
 crestatron	10	'krestәtrɔn	高压行波管
-crested	8	'krestid	a. 有顶饰的, 有冠毛的, 有饰章的
+crested	4	'krestid	a. 有顶饰的, 有冠毛的, 有饰章的
 crestfallen	8	'krest.fɒ:lәn	a. 垂头丧气的, 意气沮丧的, 气馁的
-cresting	9	'krestiŋ	n. [建]顶饰
+cresting	4	'krestiŋ	n. [建]顶饰
 crestless	10	'krestlis	a. 无冠毛的, 卑微的,出身低下的
-crests	10	krests	v. 到达山顶（或浪峰）( crest的第三人称单数 ); 到达洪峰, 达到顶点
+crests	4	krests	v. 到达山顶（或浪峰）( crest的第三人称单数 ); 到达洪峰, 达到顶点
 creswick	10	'kreswik	手抄绘画纸
 cresylic	10	kri'silik	a. 甲酚的, 杂酚油的, 甲苯酚的
 cresylite	10	'kresilait	甲苯炸药, 甲酚盐
@@ -16171,7 +16171,7 @@ cretic	10	'kri:tik	n. 长-短-长的韵脚
 cretin	8	'kretin	n. 呆小病患者	[医] 呆小病者, 愚侏病者, 克汀病者
 cretinism	9	'kretinizm	n. 白痴病, 呆小症	[医] 呆小病, 愚侏病, 克汀病
 cretinous	9	'kretinәs	a. 白痴病的	[医] 呆小病的, 愚侏病的
-cretins	10	ˈkretinz	n. 笨蛋, 白痴( cretin的复数形式 )
+cretins	8	ˈkretinz	n. 笨蛋, 白痴( cretin的复数形式 )	n. 呆小病患者	[医] 呆小病者, 愚侏病者, 克汀病者
 cretonne	10	'kretɒn	n. 印花棉布
 creva	10	'krevә	巴西抽绣
 crevalle	10	kri'væli	n. 一种可供玩赏及食用的鱼(产于热带海域)
@@ -16180,29 +16180,29 @@ crevasses	10	kriˈvæsiz	n. 破口, 崩溃处, 裂缝( crevasse的复数形式 )
 crevenette	10	,krivә'net	色织华达呢, 华达呢类织物
 crevette	10	krә'vet	n. 虾
 crevice	6	'krevis	n. 裂缝	[医] 缝
-creviced	10	k'revɪst	a. 有裂缝的
-crevices	10	k'revɪsɪz	n. （尤指岩石的）裂缝, 缺口( crevice的复数形式 )
+creviced	6	k'revɪst	a. 有裂缝的
+crevices	6	k'revɪsɪz	n. （尤指岩石的）裂缝, 缺口( crevice的复数形式 )
 crew	2	kru:	n. 全体人员, 一群人, 全体队员	crow的过去式
 crew chief	2	kru: tʃi:f	n. 地勤组长（部队军衔）
 crew cut	2		平头
 crew member	2	kru: ˈmembə	乘务员
 crew neck	2	kru: nek	n. 水手领
 crewe	6		n. 克鲁郡（英格兰城镇）
-crewed	9		vt. 当工作人员（crew的过去式与过去分词形式）
+crewed	2		vt. 当工作人员（crew的过去式与过去分词形式）
 crewel	10	'kru:әl	n. 双线, 刺绣用细绒线
 crewless	10	k'ru:les	a. 没有船员的
 crewman	7	'kru:mәn	n. 机组乘员
 crewmate	8	'kru:meit	n. 同船工作之船员, 同机工作的机员
 crewmember	8		n. 组员；船员水手；工作班人员
-crewmen	10	'kruːmən	n. 机组成员
+crewmen	7	'kruːmən	n. 机组成员
 criant	10	kri:'ɔ:ŋ	<法>adj.俗艳夺目的
 crib	5	krib	n. 婴儿小床, 食槽, 蓄栏	vi. 抄袭	vt. 拘禁, 关入栅栏
 crib-bite	10	'kribbait	v. (马)有咬秣槽淌口水之习惯
 cribb	9		n. (Cribb)人名；(英)克里布
 cribbage	9	'kribidʒ	n. 克里比奇牌戏
-cribbed	10	kribd	v. 抄袭, 剽窃( crib的过去式和过去分词 )
+cribbed	5	kribd	v. 抄袭, 剽窃( crib的过去式和过去分词 )
 cribber	10	'kribә	n. 剽窃者, 作弊者
-cribbing	10	'kribiŋ	n. 作栅栏的材料, 船枕撑材, 垛式支架, 井框支架, 马咬秣槽, 剽窃行为	[医] 咬槽摄气癖
+cribbing	5	'kribiŋ	n. 作栅栏的材料, 船枕撑材, 垛式支架, 井框支架, 马咬秣槽, 剽窃行为	[医] 咬槽摄气癖
 cribble	10	kribl	n. 筛子	[建] 粗筛, 粗粉; 粗的
 cribellate	10	'kribileit	具筛孔的, 多孔的
 cribellum	10	kri'belәm	n. (某些蜘蛛的)筛器, 辅助吐丝器官
@@ -16212,30 +16212,30 @@ cribration	10	kri'breiʃәn	过筛, 多孔性
 cribriform	9	'kribrifɒ:m	a. 筛状的, 有小孔的	[医] 筛状的, 多孔的
 cribrose	10	'kribrәus	a. 筛状的, 有小孔的
 cribrum	10	'kribrәm	棘区
-cribs	10	kribz	v. 抄袭, 剽窃( crib的第三人称单数 )
+cribs	5	kribz	v. 抄袭, 剽窃( crib的第三人称单数 )	n. 婴儿小床, 食槽, 蓄栏	vi. 抄袭	vt. 拘禁, 关入栅栏
 cribweir	10	'kribwiә	木笼堰
 cribwork	10	'kribwә:k	n. 叠木框
 cricetid	10	krai'si:tid, -'setid	n. & adj.[动]仓鼠(的)
 crichton	8	'kraitn	克赖顿(①姓氏 ②James, 1560?-1582, 苏格兰学者、诗人、冒险家, 能讲多种语言)
 crichtonite	10	'kriktәnait	尖钛铁矿
 crick	8	krik	n. 肌肉抽筋, 急性硬直	vt. 引起痉挛
-cricked	10	krikt	v. 引起痉挛( crick的过去式和过去分词 )
+cricked	8	krikt	v. 引起痉挛( crick的过去式和过去分词 )
 cricket	3	'krikit	n. 蟋蟀, 板球
 cricket ball	3		板球用球
 cricket match	3		板球比赛
 cricketer	5	'krikitә	n. 板球队员, 玩板球者
-cricketers	10	ˈkrikitəz	n. 板球运动员( cricketer的复数形式 )
+cricketers	5	ˈkrikitəz	n. 板球运动员( cricketer的复数形式 )
 cricketing	7	ˈkrɪkɪtɪŋ	n. 板球呢	a. 板球运动的	v. 打板球(cricket的ing形式)
-crickets	10	ˈkrikits	n. 蟋蟀( cricket的复数形式 ); 板球
+crickets	3	ˈkrikits	n. 蟋蟀( cricket的复数形式 ); 板球
 crickey	10	'kriki	int. 唉呀!
-cricking	10	krikɪŋ	v. 引起痉挛( crick的现在分词 )
-cricks	10	kriks	v. 引起痉挛( crick的第三人称单数 )
+cricking	8	krikɪŋ	v. 引起痉挛( crick的现在分词 )	n. 肌肉抽筋, 急性硬直	vt. 引起痉挛
+cricks	8	kriks	v. 引起痉挛( crick的第三人称单数 )	n. 肌肉抽筋, 急性硬直	vt. 引起痉挛
 cricoid	9	'kraikɒid	a. 环状软骨的, 环状的	n. 环状软骨
 cricondenbar	10	kri,kәn'denbɑ:	临界凝结压力
 cricothyroid	10	,kraikә'θairɔid	a. 环甲(软骨)的
-cried	10	kraid	v. 哭泣；喊叫（cry的过去分词）
+cried	2	kraid	v. 哭泣；喊叫（cry的过去分词）	n. 叫声, 哭声, 大叫	vi. 哭, 叫, 喊	vt. 叫喊, 大声说, 哭出
 crier	8	'kraiә	n. 喊叫者, 哭泣者, 传呼员	[法] 传呼员, 法警
-criers	10	'kraɪə	n. 哭泣者；传唤者；叫卖的小贩	n. (Crier)人名；(英)克赖耶
+criers	8	'kraɪə	n. 哭泣者；传唤者；叫卖的小贩	n. (Crier)人名；(英)克赖耶
 crikey	8	'kraiki	interj. 唉呀
 crilly	6		n. (Crilly)人名；(英)克里利
 crim	8	krim	a. & n.<澳俚>=criminal
@@ -16258,9 +16258,9 @@ criminalistics	10	.kriminә'listiks	n. 刑事侦察学	[法] 犯罪侦查学, �
 criminality	7	.krimi'næliti	n. 犯罪, 有罪, 犯罪行为	[法] 有罪, 犯罪行为, 犯罪性
 criminalization	8		[法] 定罪, 宣布犯有罪行
 criminalize	7		[法] 使有罪, 定罪
-criminalizing	10	k'rɪmɪnəlaɪzɪŋ	v. 宣布…犯法, 使负刑事责任( criminalize的现在分词 )
+criminalizing	7	k'rɪmɪnəlaɪzɪŋ	v. 宣布…犯法, 使负刑事责任( criminalize的现在分词 )
 criminally	7		[法] 刑法上, 犯罪上
-criminals	10	k'rɪmɪnlz	n. 罪犯, 犯人( criminal的复数形式 )
+criminals	2	k'rɪmɪnlz	n. 罪犯, 犯人( criminal的复数形式 )
 criminate	10	'krimineit	vt. 控告, 定罪, 非难(谋事物)	[法] 告发, 控告, 归罪
 criminated	10	'krɪmɪneɪt	vt. 定罪；使负罪；责备
 criminating	10	'krɪmɪneɪt	vt. 定罪；使负罪；责备
@@ -16273,23 +16273,23 @@ criminosis	10	,krimi'nәusis	犯罪精神病
 criminous	10	'kriminәs	a. 犯了罪的	[法] 犯了罪的, 犯罪的
 crimmer	10	'krimә	n. (=kimmer)(灰色或黑色的)克里亚卷毛羔皮
 crimp	7	krimp	n. 诱人当兵的人, 拳曲, 鬈发	vt. 诱...去当兵, 使拳曲, 使有褶
-crimped	9	krɪmpt	a. 起皱褶的, 有波纹的	v. 使（头发）卷曲, 把…压成褶子( crimp的过去式和过去分词 )
+crimped	7	krɪmpt	a. 起皱褶的, 有波纹的	v. 使（头发）卷曲, 把…压成褶子( crimp的过去式和过去分词 )
 crimper	10	'krimpә	n. 卷发器, 卷边机, 摺缝机	[医] 压折器
 crimple	10	'krimpl	n. 皱, 摺缝, 皱痕	v. (使)皱缩, (使)蜷缩
 crimpled	10	'krɪmpl	n. 皱痕；摺缝；皱	vi. 皱缩；缩紧	vt. 使皱缩；使蜷缩
 crimplene	9	'krimpli:n	n. 克林普纶（一种不皱的布料）（商标名称）
 crimpling	10	'krɪmpl	n. 皱痕；摺缝；皱	vi. 皱缩；缩紧	vt. 使皱缩；使蜷缩
-crimps	10	krimps	v. 使（头发）卷曲, 把…压成褶子( crimp的第三人称单数 )
+crimps	7	krimps	v. 使（头发）卷曲, 把…压成褶子( crimp的第三人称单数 )
 crimpy	10	'krimpi	a. 蜷缩的, 皱缩的
 crimson	6	'krimzәn	n. 深红色	a. 深红色的	v. (使)变为深红色, 脸红
 crin	10	krin	n. 马毛(或马毛和其他纤维交织的)织物,(用全棉或棉和马毛交织的) 硬衬布
 crinal	10	'krainl	a. 毛发的
 crined	10	krain	n. 头发；毛发的头
 cringe	5	krindʒ	n. 畏缩, 奉承	vi. 畏缩, 抖缩, 阿谀
-cringed	10	krɪndʒd	v. 畏缩( cringe的过去式和过去分词 ); 退缩; 卑躬屈膝; 憎恶
+cringed	5	krɪndʒd	v. 畏缩( cringe的过去式和过去分词 ); 退缩; 卑躬屈膝; 憎恶
 cringer	10	k'rɪndʒə	n. 畏惧者, 奉承者
-cringes	10	krɪndʒz	v. 畏缩( cringe的第三人称单数 ); 退缩; 卑躬屈膝; 憎恶
-cringing	9		n. 奉承（的）
+cringes	5	krɪndʒz	v. 畏缩( cringe的第三人称单数 ); 退缩; 卑躬屈膝; 憎恶
+cringing	5		n. 奉承（的）
 cringingly	10	'krindʒiŋli	adv. 畏缩地, 奉承地
 cringle	10	'kriŋgl	n. 索眼, 索圈
 criniculture	10	,kraini'kʌltʃә	生毛
@@ -16299,16 +16299,16 @@ crinis	10	'krinis	[拉]毛, 发
 crinite	10	'krainait	a. 有毛发的, 有发状尾的, 有长软毛的
 crinkle	7	'kriŋkl	n. 皱, 波纹	vt. 使皱, 使缩, 起皱	vi. 皱, 拳曲
 crinkle-root	10	'krɪŋkl,ruːt	n. 美洲荠
-crinkled	8	ˈkrɪŋkəld	a. [医]皱的, 皱纹的, 卷曲的	v. （使）起皱( crinkle的过去式和过去分词 )
-crinkles	10	ˈkrɪŋkəlz	n. （布或纸上的）皱纹( crinkle的名词复数 )	v. （使）起皱( crinkle的第三人称单数 )
-crinkling	10	k'rɪŋklɪŋ	v. （使）起皱( crinkle的现在分词 ); 使卷曲; 使折皱
+crinkled	7	ˈkrɪŋkəld	a. [医]皱的, 皱纹的, 卷曲的	v. （使）起皱( crinkle的过去式和过去分词 )
+crinkles	7	ˈkrɪŋkəlz	n. （布或纸上的）皱纹( crinkle的名词复数 )	v. （使）起皱( crinkle的第三人称单数 )
+crinkling	7	k'rɪŋklɪŋ	v. （使）起皱( crinkle的现在分词 ); 使卷曲; 使折皱
 crinkly	8	'kriŋkli	a. 起皱的, 绉褶多的, 蜷缩的
 crinkum-crankum	10	'kriŋkәm'kræŋkәm	n. 多曲折的东西, 盘曲有趣之饰物
 crinoid	10	'krainɒid	a. 百合似的, 海百合纲的	n. 海百合
 crinolette	10	krinәˊlet	n. 裙衬
 crinoline	8	'krinәlin	n. 裙衬
 crinolined	10	'krɪn(ə)lɪn	n. 硬衬布(用马鬃和亚麻交织)；硬衬布衬裙, 衬裙
-crinolines	10	ˈkrinəli:nz	n. 裙衬, 带衬的裙, 四周鼓出的裙( crinoline的复数形式 )
+crinolines	8	ˈkrinəli:nz	n. 裙衬, 带衬的裙, 四周鼓出的裙( crinoline的复数形式 )
 crinosin	10	krai'nɔsin	脑(毛)丝质
 crinosity	10	krai'nɔsiti	(=hairiness)多毛, 多发
 crinotoxin	10	,krinә'tɔksin	n. ( 蟾蜍等的) 激泌毒素
@@ -16319,11 +16319,11 @@ crip	10	krip	n. <美俚>瘸子
 cripes	8	'kraips	int. <粗>[表示惊讶、烦恼、厌恶等]天哪,啊呀["Christ!" 的委婉语]
 crippen	9		n. (Crippen)人名；(英)克里平
 cripple	5	'kripl	n. 跛者, 残废	vt. 使跛, 使成残废, 削弱	a. 跛的, 残废的
-crippled	6	'krɪpld	a. 跛腿的, 残废的
+crippled	5	'krɪpld	a. 跛腿的, 残废的
 crippledom	10	'kripldәm	n. 残废, 无能
 cripplehood	10	'kriplhud	n. 残废, 无能
-cripples	10	ˈkriplz	n. 伤残人( cripple的名词复数 ); 残疾人; 跛子; 瘸子
-crippling	6	'kripliŋ	(往复)曲折, 断裂, 临界的, 极限的
+cripples	5	ˈkriplz	n. 伤残人( cripple的名词复数 ); 残疾人; 跛子; 瘸子
+crippling	5	'kripliŋ	(往复)曲折, 断裂, 临界的, 极限的
 cripps	7	krips	克里普斯(姓氏)
 criquina	10	'krikwinә	(=coquina)贝壳灰
 cris	10	kri:s	n. 短剑（马来亚人用之, 等于creese）
@@ -16337,14 +16337,14 @@ crispatine	10	'krispәti:n	克杷亭
 crispation	10	kris'peiʃәn	n. 挛缩, 拳曲, 蜷缩	[医] 卷缩, 短缩
 crispature	10	'krispәtjuә	皱纹
 crispbread	9	'krispbred	n. (用碾碎的黑麦等制成的)薄脆饼干
-crisped	9	k'rɪspt	v. （使）变脆( crisp的过去式和过去分词 )
+crisped	4	k'rɪspt	v. （使）变脆( crisp的过去式和过去分词 )
 crispen	10	'krispәn	vt.使脆,使鲜脆	vi.变脆, 变得鲜脆
-crisper	10	'krispә(r)	n. 新鲜蔬菜保存盒
+crisper	4	'krispә(r)	n. 新鲜蔬菜保存盒
 crispier	9	ˈkrispiə	a. 易碎的, 精神爽快的( crispy的比较级 )
 crispifloral	10	krispi'flɔrәl	具波缘花瓣的
 crispifolious	10	,krispi'fәuliәs	具波缘叶的
 crispin	8	'krispin	n. 鞋匠
-crisping	10	'krispiŋ	匀边电路
+crisping	4	'krispiŋ	匀边电路
 crisply	7	krɪsplɪ	adv. 酥脆地, 爽快地
 crispness	8	krɪspnəs	n. 易碎, 精神愉快
 crispulate	10	'krispjuleit	细皱波状的, 细卷曲的
@@ -16355,8 +16355,8 @@ criss-crossing	10	k'rɪskr'ɒsɪŋ	v. 方格形( criss-cross的现在分词 ); �
 crissa	10	'krisә	crissum 的复数
 crissal	10	k'rɪsəl	a. 肛周的, 围肛羽的
 crisscross	6	'kriskrɒs	n. 十字形	a. 十字形的	adv. 十字形地	vt. 画十字形于
-crisscrossed	8	'krɪs,krɒs	n. 十字形；矛盾	a. 十字形的；交叉的	vt. 画十字形于…；使…交叉成十字状	vi. 交叉；交叉往来
-crisscrosses	10	'krɪs,krɒs	n. 十字形；矛盾	a. 十字形的；交叉的	vt. 画十字形于…；使…交叉成十字状	vi. 交叉；交叉往来
+crisscrossed	6	'krɪs,krɒs	n. 十字形；矛盾	a. 十字形的；交叉的	vt. 画十字形于…；使…交叉成十字状	vi. 交叉；交叉往来
+crisscrosses	6	'krɪs,krɒs	n. 十字形；矛盾	a. 十字形的；交叉的	vt. 画十字形于…；使…交叉成十字状	vi. 交叉；交叉往来
 crissum	10	'krisәm	n. (鸟类)肛周, 围肛羽(集合称)
 cristaline	10	'kristәlain	疏松丝织品
 cristate	10	'kristeit	a. 鸡冠状的, 具脊的
@@ -16369,7 +16369,7 @@ cristobalite	10	kris'tәubәlait	n. 方石英	[化] 方英石
 cristula	10	'kristjulә	小嵴
 crit	8	krit	n. （核反应堆）保持一种自身支持的链式反应；暴击；评判
 critchley	9		n. (Critchley)人名；(英)克里奇利
-criteria	3	krai'tiәriә	pl. 标准	[计] 条件
+criteria	2	krai'tiәriә	pl. 标准	[计] 条件
 criterial	9		a. criterion的变形
 criterion	2	krai'tiәriәn	n. 标准, 准则, 规范	[化] 判据
 criterional	10	kraɪ'tɪəraɪənəl	a. 标准的
@@ -16390,27 +16390,27 @@ criticalness	10	'krɪtɪkəlnɪs	批判性
 criticaster	10	'kriti.kæstә	n. 拙劣的批评家
 criticastry	10	-tri	n. 没有价值之批评, 不恰当之评价
 criticise	3	'kritisaiz	v. 批评, 吹毛求疵, 非难
-criticised	10	'krɪtɪ,saɪz	v. 批评；吹毛求疵；非难
-criticising	10	'krɪtɪ,saɪz	v. 批评；吹毛求疵；非难
+criticised	3	'krɪtɪ,saɪz	v. 批评；吹毛求疵；非难
+criticising	3	'krɪtɪ,saɪz	v. 批评；吹毛求疵；非难
 criticism	2	'kritisizm	n. 批评, 评论, 非难	[法] 批判, 批评, 评论
-criticisms	10	k'rɪtɪsɪzəmz	n. 批评( criticism的复数形式 ); 批判; 评论; 评论文章
+criticisms	2	k'rɪtɪsɪzəmz	n. 批评( criticism的复数形式 ); 批判; 评论; 评论文章
 criticize	3	'kritisaiz	v. 批评, 吹毛求疵, 非难
-criticized	10	ˈkritisaizd	vt. 批评(criticize的过去式)	v. 评论, 批评( criticize的过去式和过去分词 )
-criticizes	10	ˈkritisaiziz	v. 评论, 批评( criticize的第三人称单数 )
-criticizing	10	ˈkritisaizɪŋ	v. 评论, 批评( criticize的现在分词 )
+criticized	3	ˈkritisaizd	vt. 批评(criticize的过去式)	v. 评论, 批评( criticize的过去式和过去分词 )
+criticizes	3	ˈkritisaiziz	v. 评论, 批评( criticize的第三人称单数 )
+criticizing	3	ˈkritisaizɪŋ	v. 评论, 批评( criticize的现在分词 )
 critique	4	kri'ti:k	n. 评论文章, 评论
-critiques	10	krɪˈti:ks	n. 评论文章, 评论( critique的名词复数 )
+critiques	4	krɪˈti:ks	n. 评论文章, 评论( critique的名词复数 )
 critter	6	'kritә	n. [方][谑]家畜；马；牛；[贬]人
-critters	10	'krɪte	n. 动物( critter的复数形式 ); 人, （尤指）可怜的人
+critters	6	'krɪte	n. 动物( critter的复数形式 ); 人, （尤指）可怜的人
 crivaporbar	10	kri'veipәbɑ:	临界蒸气压力
 crizzle	10	'krizl	vi.(表面)变得不平,起皱	vt.使…的表面不平,使…的表面起皱
 crkc	10	'si:'ɑ:rk'eɪs'i:	abbr. crankcase 曲柄箱，曲轴箱
 cro-magnon	10	'krәj'mænjjŋ	n. 克鲁马努人(旧石器时代晚期在欧洲的高加索人种)	a. 克鲁马努人的
 croak	7	krәuk	n. 呱呱叫声, 哇哇声	vi. 呱呱地叫, 发牢骚	vt. 用嘶哑的声音说
-croaked	10	krəʊkt	v. 呱呱地叫( croak的过去式和过去分词 ); 用粗的声音说
+croaked	7	krəʊkt	v. 呱呱地叫( croak的过去式和过去分词 ); 用粗的声音说
 croaker	9	'krәukә	n. 呱呱叫的动物, 黄花鱼, 预报凶事者, 发牢骚者, 鸣冤者, 悲观者
-croaking	9	krəʊkɪŋ	v. 呱呱地叫( croak的现在分词 ); 用粗的声音说
-croaks	10	krəʊks	v. 呱呱地叫( croak的第三人称单数 ); 用粗的声音说
+croaking	7	krəʊkɪŋ	v. 呱呱地叫( croak的现在分词 ); 用粗的声音说
+croaks	7	krəʊks	v. 呱呱地叫( croak的第三人称单数 ); 用粗的声音说
 croaky	9	'krәuki	a. 哇哇叫的
 croat	6	'krәuәt	n. 克罗地亚人；克罗地亚语
 croatia	4	krәu'eiʃjә	n. 克罗地亚
@@ -16424,13 +16424,13 @@ crocetin	10	'krәusitin	藏花酸
 crochet	8	'krәuʃei	n. 钩针编织品, 钩边	v. 用钩针编织
 crocheted	8	krəʊˈʃeɪd	v. 用钩针编织( crochet的过去式和过去分词 )
 crocheting	9	krəʊ'ʃeɪɪŋ	v. 用钩针编织( crochet的现在分词 ); 钩编
-crochets	10	krəʊˈʃeɪz	v. 用钩针编织( crochet的第三人称单数 ); 趾钩
+crochets	8	krəʊˈʃeɪz	v. 用钩针编织( crochet的第三人称单数 ); 趾钩
 crochette	10	krәu'ʃeit	钩编编织品
 croci	10	'krәjsai, -kai	橘黄色, 氧化铁粉末
 crocidolite	10	krәu'sidәlait	n. 青石棉	[化] 青石棉; 钠闪石
 crocin	10	'krәusin	藏花素
 crock	7	krɒk	n. 壶, 罐, 碎瓦片	vt. 使受伤, 弄衰弱	vi. 摩擦脱色, 衰竭
-crocked	10	krɔkt	a. 喝醉了的, 残废的, 受伤的
+crocked	7	krɔkt	a. 喝醉了的, 残废的, 受伤的
 crocker	8		n. (Crocker)人名；(英、葡)克罗克
 crockery	7	'krɒkәri	n. 陶器, 瓦器	[化] 土器
 crocket	10	'krɒkit	n. 卷叶形花饰
@@ -16439,10 +16439,10 @@ crocketing	10	'krɒkɪt	n. 【建筑工程】卷叶饰, 卷叶式凸雕
 crockett	9	'krɔkit	n. 克罗克特（姓氏）；克罗克特市（位于美国加利福尼亚州）
 crockford	9	'krɔkfәd	n. <英口> 英国圣公会圣职者名册( 为Crockford'sClerical Directory的简称)
 crockpot	9	'krɔkpɔt	n. 克罗克电锅(商标名)
-crocks	10	krɔks	n. 坛子, 瓦罐碴( crock的名词复数 )
+crocks	7	krɔks	n. 坛子, 瓦罐碴( crock的名词复数 )
 crocky	10	'krɔki	a. <口>老朽的, 体弱的, 破旧的
 crocodile	5	'krɒkәdail	n. 鳄鱼
-crocodiles	10	ˈkrɔkədailz	n. 鳄鱼( crocodile的复数形式 ); （做成皮革的）鳄鱼皮; 成对纵列行进的人（尤指儿童）
+crocodiles	5	ˈkrɔkədailz	n. 鳄鱼( crocodile的复数形式 ); （做成皮革的）鳄鱼皮; 成对纵列行进的人（尤指儿童）
 crocodilia	10	,krɔkə'diliə	鳄目
 crocodilian	9	.krɒkә'diliәn	a. 鳄鱼的, 鳄鱼一样的	n. 鳄目动物
 crocose	10	'krәukәuz	藏花糖
@@ -16451,13 +16451,13 @@ crocuses	10	ˈkrəukəsiz	n. 番红花属, 番红花, 磨粉( crocus的复数形
 croesus	10	'kri:sәs	n. 富翁, 大财主
 croft	7	krɒft	n. 小田地, 小农场
 crofter	8	'krɒftә	n. 小农场中的佃农
-crofters	9	'krɔftɚ	n. [英国英语](小农场)佃农, 小农场主
-crofting	8	k'rɒftɪŋ	n. 小农场租期, 日光漂白
+crofters	8	'krɔftɚ	n. [英国英语](小农场)佃农, 小农场主
+crofting	7	k'rɒftɪŋ	n. 小农场租期, 日光漂白
 crofton	9		克罗夫顿
 crohn	4	'krɔn	n. 克罗恩病；克隆病
 croise	10	k'rɔɪz	[体]滑剑还击
 croissant	7	krwә:'sɑ:nt	n. 羊角面包
-croissants	10	krwɑ:ˈsɑ:ŋz	n. 羊角面包( croissant的复数形式 )
+croissants	7	krwɑ:ˈsɑ:ŋz	n. 羊角面包( croissant的复数形式 )
 croisure	10	'krɔ:ʃuә	丝鞘, 鞘
 crolite	10	'krәulait	克罗利特(一种陶瓷绝缘材料)
 croma	10	k'rəʊmə	n. 八分音符
@@ -16474,9 +16474,9 @@ cromwell	5	'krɔmwәl	n. 克伦威尔（姓氏）
 cromwellian	9	krɔm'weljәn	提灯钟
 crone	8	krәun	n. 干瘪老太婆, 老母羊
 cronenberg	9		克罗嫩贝格, 柯南伯格
-crones	10	krəunz	n. 干瘪老丑婆( crone的复数形式 )
+crones	8	krəunz	n. 干瘪老丑婆( crone的复数形式 )	n. 干瘪老太婆, 老母羊
 croneyism	10	'krәjniizəm	n. 任用亲信
-cronies	10	ˈkrəʊni:z	n. （有权势者的）密友, 朋友( crony的名词复数 )
+cronies	6	ˈkrəʊni:z	n. （有权势者的）密友, 朋友( crony的名词复数 )
 cronin	8	'krәunin	克罗宁(姓氏)
 cronite	10	'krɔnait	镍铬(铁)耐热合金
 cronizing	10	'krәunaiziŋ	壳型铸造
@@ -16490,16 +16490,16 @@ crookedly	8	'krʊkɪdlɪ	弯曲地
 crookedness	9	k'rʊkɪdnəs	[医]弯曲
 crookery	10	'krjkәri	n. 不正当行为
 crookesite	10	'krukisait	硒铊铜银矿
-crooking	10	'krukiŋ	弯曲(木材等的缺陷)
+crooking	5	'krukiŋ	弯曲(木材等的缺陷)
 crookneck	10	'kruknek	n. 曲颈南瓜
-crooks	10	krʊks	n. 骗子( crook的名词复数 ); 罪犯; 弯曲部分; （牧羊人或主教用的）弯拐杖	v. 弯成钩形( crook的第三人称单数 )
+crooks	5	krʊks	n. 骗子( crook的名词复数 ); 罪犯; 弯曲部分; （牧羊人或主教用的）弯拐杖	v. 弯成钩形( crook的第三人称单数 )
 crool	10	kru:l	vi.发咕咕声
 croon	6	kru:n	v. 低声歌唱, 低唱, 低吟	n. 低唱, 低吟, 轻哼
-crooned	10	kru:nd	v. 带感情地唱（古老的流行歌曲等）( croon的过去式和过去分词 ); 低声吟唱
+crooned	6	kru:nd	v. 带感情地唱（古老的流行歌曲等）( croon的过去式和过去分词 ); 低声吟唱
 crooner	7	'kru:nә(r)	n. 低声哼唱伤感歌曲的歌手
-crooners	10	ˈkru:nəz	n. 低声唱歌的人或歌手( crooner的复数形式 )
-crooning	9	kru:nɪŋ	v. 带感情地唱（古老的流行歌曲等）( croon的现在分词 ); 低声吟唱
-croons	10	kru:nz	v. 带感情地唱（古老的流行歌曲等）( croon的第三人称单数 ); 低声吟唱
+crooners	7	ˈkru:nəz	n. 低声唱歌的人或歌手( crooner的复数形式 )
+crooning	6	kru:nɪŋ	v. 带感情地唱（古老的流行歌曲等）( croon的现在分词 ); 低声吟唱
+croons	6	kru:nz	v. 带感情地唱（古老的流行歌曲等）( croon的第三人称单数 ); 低声吟唱
 crop	3	krɒp	n. 农作物, 产量, 平头	vt. 收割, 修剪, 种植	vi. 收获	[计] 裁剪
 crop circle	3	krɔp ˈsə:kl	n. 麦田里的怪圈
 crop failure	3		歉收,减产
@@ -16513,19 +16513,19 @@ crop-dusting	10	'krɔp,dʌstiŋ	n. 作物喷粉
 crop-full	10	'krɔp'fjl	a. 填满肚子的, 满腹的
 croping	10	ˊkrɒpiŋ	n. 收成
 cropland	7	'krɔplænd	[经] 农地
-cropped	7		a. 裁切不正的
+cropped	3		a. 裁切不正的
 cropper	7	'krɒpә	n. 种植者, 农作物
-cropping	8	'krɔpiŋ	[计] 裁剪
+cropping	3	'krɔpiŋ	[计] 裁剪
 croppy	10	'krɒpi	n. 剪短发的人
-crops	8		[医] 分批出现(疹)
+crops	3		[医] 分批出现(疹)
 cropt	10	krɔpt	[罕] crop 的过去时和过去分词
 croquembouche	10	krɔkɔŋ'bu:ʃ	n. (宝塔状)焦糖奶油松饼
 croquet	7	'krәukei	n. 槌球游戏	vi. 贴击对方的球
-croqueted	10	'krəʊkeɪ; -kɪ	n. 槌球戏；循环球戏	vi. 打自己的球以击走对方的球	n. (Croquet)人名；(法)克罗凯
-croqueting	10	'krəʊkeɪ; -kɪ	n. 槌球戏；循环球戏	vi. 打自己的球以击走对方的球	n. (Croquet)人名；(法)克罗凯
-croquets	10	'krəʊkeɪ; -kɪ	n. 槌球戏；循环球戏	vi. 打自己的球以击走对方的球	n. (Croquet)人名；(法)克罗凯
+croqueted	7	'krəʊkeɪ; -kɪ	n. 槌球戏；循环球戏	vi. 打自己的球以击走对方的球	n. (Croquet)人名；(法)克罗凯
+croqueting	7	'krəʊkeɪ; -kɪ	n. 槌球戏；循环球戏	vi. 打自己的球以击走对方的球	n. (Croquet)人名；(法)克罗凯
+croquets	7	'krəʊkeɪ; -kɪ	n. 槌球戏；循环球戏	vi. 打自己的球以击走对方的球	n. (Croquet)人名；(法)克罗凯
 croquette	8	krәu'ket	n. 炸丸子, 炸肉饼
-croquettes	10	krəuˈkets	n. <法>炸丸子, 炸肉饼( croquette的复数形式 )
+croquettes	8	krəuˈkets	n. <法>炸丸子, 炸肉饼( croquette的复数形式 )
 croquignole	10	'krәjkinәjl	n. (用卷发器从发梢向发根卷发的) 化学烫发法
 croquis	10	'krәuki:	n. 草图, 素描, 速写
 crore	10	krɔ:	n. <印英>一千万
@@ -16623,7 +16623,7 @@ cross-wall	10	k'rɒsw'ɔ:l	石坎
 crossability	10	,krɔsә'biliti	n. (异种的)可交配性
 crossable	10	'krɔsәbl	a. (异种)可交配的
 crossbar	7	'krɒsbɑ:	n. 闩, 横木, 球门的横木
-crossbars	10	k'rɒsbɑ:z	n. 闩, 横木, 球门的横木( crossbar的复数形式 )
+crossbars	7	k'rɒsbɑ:z	n. 闩, 横木, 球门的横木( crossbar的复数形式 )
 crossbeam	9	'krɒsbi:m	n. 大梁, 横梁
 crossbearer	10	'krɔs,beәrә(r)	n. 十字杖捧持者
 crossbedded	10	'krɔs,bedid	a. 交错层的
@@ -16634,11 +16634,11 @@ crossbones	8	'krɒsbәunz	n. 交叉的股骨图形
 crossbow	7	'krɒsbәu	n. 石弓, 弩
 crossbower	10	'krɒsbəʊ	n. 弩, 石弓(中古武器)
 crossbowman	9	'krɒs.bәumәn	n. 弩手
-crossbows	10	ˈkrɔ:sˌbəʊz	n. （昔日的）石弓, 弩( crossbow的复数形式 )
+crossbows	7	ˈkrɔ:sˌbəʊz	n. （昔日的）石弓, 弩( crossbow的复数形式 )
 crossbred	10	'krɒsbred	a. 杂种的	n. 杂种
 crossbreed	9	'krɒ:sbri:d	n. 杂种	v. 异种交配, 培育杂种, (使)杂交
 crossbreeding	8	'krɒsbri:dɪŋ	n. 杂交育种	v. 杂交(crossbred的过去分词)
-crossbreeds	10	ˈkrɔ:sbredz	v. 杂种的, 杂交的( crossbred的现在分词 ); 杂种
+crossbreeds	9	ˈkrɔ:sbredz	v. 杂种的, 杂交的( crossbred的现在分词 ); 杂种
 crossbusing	10	'krɔs,bʌsiŋ	n. <美>(学校为平衡黑白学童比例)互用校车接送另一区的儿童
 crosscheck	10	'krɔstʃek	n. 反复核对, 核查	vt. 反复核对, 核查
 crosscorrelation	10	'krɔs,kɔri'leiʃәn	互相关联[关系], 交互作用 -tor
@@ -16646,12 +16646,12 @@ crosscountry	10	k'rɒskʌntrɪ	adv. 越野地
 crosscourt	10	'krɔ'skɔ:t	adv. & adj.[网][篮]斜线地(的),斜切地(的), 向着对方半场(的)
 crosscurrent	8	'krɒs'kʌrәnt	n. 逆流, 反对意见, 相反的趋势
 crosscut	8	'krɔskʌt	vt.vi. 横切, 横穿	a. 横切的, 横穿的	n. 剖面, 对角的小路, 捷径, 横穿的小路
-crosscuts	10	ˈkrɔskʌts	v. 捷径, 横切( crosscut的现在分词 ); 横切的
-crosscutting	10	k'rɒskʌtɪŋ	v. 捷径, 横切( crosscut的过去分词 ); 横切的
+crosscuts	8	ˈkrɔskʌts	v. 捷径, 横切( crosscut的现在分词 ); 横切的
+crosscutting	8	k'rɒskʌtɪŋ	v. 捷径, 横切( crosscut的过去分词 ); 横切的
 crossdrift	10	'krɔs,drift	石门, 横巷
 crosse	10	krɒs	n. (兜网球的)网球木棒
-crossed	7	krɒst	a. 十字的, 划掉的, 交叉的	[计] 交叉的
-crosses	10	krɔsiz	v. 交叉( cross的第三人称单数 ); 穿过; 使交叉; 使杂交
+crossed	2	krɒst	a. 十字的, 划掉的, 交叉的	[计] 交叉的
+crosses	2	krɔsiz	v. 交叉( cross的第三人称单数 ); 穿过; 使交叉; 使杂交
 crossette	10	krɔ'set	n. 门耳, 窗耳
 crossfall	10	'krɔsfɔ:l	横(向)坡(度), 横斜度
 crossfield	10	k'rɒsfi:ld	[体]横过球场
@@ -16660,14 +16660,14 @@ crossflow	10	'krɔsflәu	交叉[横向]流动
 crossfoot	10	'krɔsfut	横尺, 横计
 crossgrained	10	krɒsɡ'reɪnd	a. 纹理不规则的, 固执的
 crosshair	7	'krɔ:sheə	十字准线, 瞄准线
-crosshairs	9	'krɔsheәz	(瞄准镜)十字准线, 交叉丝, 瞄准器
+crosshairs	7	'krɔsheәz	(瞄准镜)十字准线, 交叉丝, 瞄准器
 crosshatch	9	'krɒshætʃ	vt. 以交叉线作出阴影
-crosshatched	10	k'rɒshætʃt	a. 用交叉排线画出阴影的
+crosshatched	9	k'rɒshætʃt	a. 用交叉排线画出阴影的
 crosshead	9	'krɒshed	n. 小标题, 子题, 十字头	[化] 十字头
 crossheading	10	k'rɒshi:dɪŋ	联络巷; 石门; 顺槽
-crossing	4	'krɒsiŋ	n. 横越, 横渡, 交叉点, 渡口	[经] 划线
-crossing guard	4		n. 交通指挥，协管员
-crossing over	4	ˈkrɔsiŋ ˈəuvə	互换
+crossing	2	'krɒsiŋ	n. 横越, 横渡, 交叉点, 渡口	[经] 划线
+crossing guard	2		n. 交通指挥，协管员
+crossing over	2	ˈkrɔsiŋ ˈəuvə	互换
 crossing-over	10	,krɔsiŋ'әjvә(r)	n. 互换	[医] 交换(染色体)
 crossing-sweeper	10	'krɔsiŋ,swi:pә(r)	n. (十字路口的)清道夫
 crossite	10	'krɔ:sait	n. 青铝闪石
@@ -16701,12 +16701,12 @@ crosstrees	10	'krɔstri:z	n. 桅顶横桁
 crossvein	10	'krɔsvein	[采矿]交叉矿脉, 横脉
 crosswalk	8	'krɒswɒ:k	n. 行人穿越道
 crossway	9	'krɔswei	n. 横路, 交叉路, 十字路, 十字路口, 交叉路口, 紧要关头
-crossways	10	'krɔsweis; (?@) 'krɔ:s-	adv. 交叉地, 横斜地
+crossways	9	'krɔsweis; (?@) 'krɔ:s-	adv. 交叉地, 横斜地
 crosswind	8	'krɒswind	n. 侧风
-crosswinds	10	krɒs'wɪndz	n. 横风, 侧风( crosswind的复数形式 )
+crosswinds	8	krɒs'wɪndz	n. 横风, 侧风( crosswind的复数形式 )
 crosswise	7	'krɒswaiz	adv. 斜地, 成十字状地, 交叉地	[机] 十字形向, 横向
 crossword	6	'krɔswә:d	n. 纵横填字游戏, 纵横填字字谜	[计] 纵横组字
-crosswords	10	ˈkrɔsˌwɜ:dz	n. 纵横填字谜( crossword的复数形式 )
+crosswords	6	ˈkrɔsˌwɜ:dz	n. 纵横填字谜( crossword的复数形式 )
 crossyard	10	'krɒsjɑ:d	n. 横桁
 crosthwaite	9		n. (Crosthwaite)人名；(英)克罗思韦特
 crotalid	10	'krәutәlid	响尾蛇
@@ -16715,12 +16715,12 @@ crotaline	10	'krɔtәlin	a. 响尾蛇的, 似响尾蛇的
 crotalism	10	'krәutәlizm	野百合中毒
 crotch	6	krɒtʃ	n. 分叉处, 丫叉, 胯部
 crotched	10	'krɒtʃt	a. 成分叉的, 分成两叉的
-crotches	10	krɔtʃiz	n. （人体的）胯部, 两腿分叉处( crotch的名词复数 ); 裤裆
+crotches	6	krɔtʃiz	n. （人体的）胯部, 两腿分叉处( crotch的名词复数 ); 裤裆
 crotchet	8	'krɒtʃit	n. 怪想, 奇想, 小钩	[医] 产钩
 crotcheted	10	'krɒtʃɪt	n. 小钩；钩状物
 crotcheteer	10	.krɒtʃi'tiә	n. 奇想家, 异想天开的人
 crotchetiness	10	'krɒtʃitinis	n. 有怪想, 反复无常
-crotchets	10	ˈkrɔtʃits	n. 小钩( crotchet的复数形式 ); 怪想; 奇想; 反复无常
+crotchets	8	ˈkrɔtʃits	n. 小钩( crotchet的复数形式 ); 怪想; 奇想; 反复无常
 crotchety	8	'krɒtʃiti	a. 有怪想的, 反复无常的, 想入非非的
 crotin	10	'krәutin	巴豆毒蛋白, 巴豆毒素
 crotocin	10	'krәutәsin	扁虫菌素
@@ -16730,38 +16730,38 @@ crotonate	10	'krәutәneit	巴豆酸酯, 丁烯酸酯
 crotonbug	10	'krəutn,bʌɡ	n. 【昆虫】德国蠊 (Blatta germanica) (= German cockroach)
 crotonosine	10	'krәutә,nɔsi:n	巴豆素
 crouch	4	'krautʃ	n. 蹲伏, 蜷缩	vi. 蹲下, 蜷着, 缩着	vt. 低头
-crouched	8	krautʃt	v. 屈膝, 蹲伏( crouch的过去式和过去分词 )
+crouched	4	krautʃt	v. 屈膝, 蹲伏( crouch的过去式和过去分词 )
 croucher	9		[体]习惯于微屈蹲的运动员
-crouches	10	krautʃiz	n. 蹲着的姿势( crouch的名词复数 )	v. 屈膝, 蹲伏( crouch的第三人称单数 )
-crouching	8		vi. 蹲伏, 蜷缩（crouch的现在分词）
+crouches	4	krautʃiz	n. 蹲着的姿势( crouch的名词复数 )	v. 屈膝, 蹲伏( crouch的第三人称单数 )
+crouching	4		vi. 蹲伏, 蜷缩（crouch的现在分词）	n. 蹲伏, 蜷缩	vi. 蹲下, 蜷着, 缩着	vt. 低头
 croup	8	kru:p	n. 哮吼, 四脚动物的臀部	[医] 格鲁布, 哮吼
 croupade	10	'kru:peid	n. 【马术】双蹄后蹬
 crouper	10	kruːp	n. 【病理学】格鲁布, 哮吼, (假膜性)喉头炎
 croupier	9	'kru:piә	n. (赌场上的)管理人, 副主持人
-croupiers	10	ˈkru:piəz	n. 赌场上的总管理人, 副主持人( croupier的复数形式 )
+croupiers	9	ˈkru:piəz	n. 赌场上的总管理人, 副主持人( croupier的复数形式 )
 croupon	10	'kru:pәn	全后背皮
 croupous	10	'kru:pәs	a. 哮吼性的	[医] 格鲁布性的, 哮吼性的
 croupy	10	'kru:pi	a. 义膜性的, 格鲁布性的
 crouton	7	'kru:tɔn	n. 油煎碎面包片, 烤的碎面包片
-croutons	10	ˈkru:tɔnz	n. （常放在汤里吃的）油煎面包块, 烤碎面包块( crouton的复数形式 )
+croutons	7	ˈkru:tɔnz	n. （常放在汤里吃的）油煎面包块, 烤碎面包块( crouton的复数形式 )
 crow	5	krәu	n. 啼叫, 乌鸦, 鸡鸣, 撬棍	vi. 啼叫, 报晓
 crowbait	10	'krəu,beit	n. [主美国北部、中北部和西部英语]衰弱(或疲惫不堪)的马 (或牛)
 crowbar	7	'krәjbɑ:(r)	n. 铁挺, 起货钩, 撬棍, 铁撬	[计] 短路器
-crowbars	10	ˈkrəubɑ:z	n. 铁撬棍( crowbar的复数形式 )
+crowbars	7	ˈkrəubɑ:z	n. 铁撬棍( crowbar的复数形式 )	n. 铁挺, 起货钩, 撬棍, 铁撬	[计] 短路器
 crowbill	10	ˊkroubil	n. 喙状钳子
 crowd	2	kraud	n. 群众, 一伙人	vt. 拥挤, 挤满, 挤进
 crowd out	2		挤出, 排挤
 crowd sail	3		张起比平常多的帆
 crowd together	2	kraud təˈɡeðə	攒聚；簇；藂；丛
-crowded	4	'kraudid	a. 拥挤的, 塞满的
+crowded	2	'kraudid	a. 拥挤的, 塞满的
 crowdie	10	'krajdi	n. <苏格兰>麦片粥
-crowding	8		[计] 拥挤, 聚集
-crowds	10	kraudz	n. 人群( crowd的名词复数 ); 群众; 一群; 听众
+crowding	2		[计] 拥挤, 聚集
+crowds	2	kraudz	n. 人群( crowd的名词复数 ); 群众; 一群; 听众
 crowdy	10	'krajdi	n. <苏格兰>麦片粥
 crowe	7		n. 克罗（姓氏）
 croweacin	10	'krәui:sin	克罗葳素
 crowfoot	10	'krәu,fut	n. 毛茛, 玉柏
-crowing	9	krəuɪŋ	v. 公鸡啼鸣( crow的现在分词 ); （婴儿）欢叫; （尤指在其他人不成功时）扬扬自得地夸口; 自鸣得意
+crowing	5	krəuɪŋ	v. 公鸡啼鸣( crow的现在分词 ); （婴儿）欢叫; （尤指在其他人不成功时）扬扬自得地夸口; 自鸣得意
 crowkeeper	10	'krәj,ki:pә(r)	n. 赶乌鸦之雇工, 田间稻草人
 crowley	8		克罗利	克罗利
 crown	2	kraun	n. 王冠, 王权, 顶点	vt. 使成王, 加冕, 居...之顶
@@ -16775,14 +16775,14 @@ crown lens	3	kraun lenz	n. 用冕牌玻璃做的透镜
 crown prince	2		n. 皇太子；皇储
 crown princess	3		n. 将继承王位的公主；女王储
 crown prosecutor	3		皇家检察官
-crowned	8		a. 戴王冠的, 象戴着王冠的, 有...帽顶的
+crowned	2		a. 戴王冠的, 象戴着王冠的, 有...帽顶的
 crowner	10	'kraunә	n. 登峰造极的一举, 顶点, 倒栽葱, 跌伤头部, 皮鞋检验员, (非正式)验尸官
 crownet	10	'krajnet	n. <古>=coronet
-crowning	7	'krauniŋ	a. 最高的, 无比的	[医] 造冠术(牙); 儿头初露(分娩)
+crowning	2	'krauniŋ	a. 最高的, 无比的	[医] 造冠术(牙); 儿头初露(分娩)
 crownland	10	'kraunlænd	n. 王室领地
 crownpiece	10	'kraunpi:s	n. 克朗(货币名)
-crowns	10	kraunz	n. 王冠( crown的名词复数 ); 花冠（有时象征胜利）; 王权; （某物的）顶部
-crows	10	krəuz	n. 乌鸦( crow的名词复数 ); 雄鸡的啼声	v. 公鸡啼鸣( crow的第三人称单数 ); （婴儿）欢叫; （尤指在其他人不成功时）扬扬自得地夸口; 自鸣得意
+crowns	2	kraunz	n. 王冠( crown的名词复数 ); 花冠（有时象征胜利）; 王权; （某物的）顶部
+crows	5	krəuz	n. 乌鸦( crow的名词复数 ); 雄鸡的啼声	v. 公鸡啼鸣( crow的第三人称单数 ); （婴儿）欢叫; （尤指在其他人不成功时）扬扬自得地夸口; 自鸣得意
 crowst	10	krәust	矿工便餐
 crowstep	10	'krәjstep	n. 屋侧山形墙头墙级
 crowstepped	10	'krəu,step	n. [常用复数]【建筑工程】阶梯式山墙压顶
@@ -16805,18 +16805,18 @@ crucially	5	ˈkru:ʃɪəlɪ	adv. 至关重要地, 关键地
 crucian	10	'kru:ʃәn	n. 鲫鱼
 cruciate	9	'kru:ʃiit	a. 十字形的, 十字状的	[医] 十字形的
 crucible	7	'kru:sibl	n. 坩锅, 严酷的考验	[化] 坩埚
-crucibles	10	ˈkru:siblz	n. 坩埚, 严酷的考验（ crucible的复数形式 ）
+crucibles	7	ˈkru:siblz	n. 坩埚, 严酷的考验（ crucible的复数形式 ）
 crucifer	10	'kru:sifә	n. 仪仗队中捧十字架者, 十字花科植物
 cruciferous	8		a. 戴有十字架的, 饰有十字架的, 十字花科的
-crucified	8	ˈkru:səˌfaɪd	v. 把（某人）钉死在十字架上( crucify的过去式和过去分词 ); （尤指当众）折磨; 虐待; 迫害
-crucifies	10	ˈkru:səˌfaɪz	v. 把（某人）钉死在十字架上( crucify的第三人称单数 ); （尤指当众）折磨; 虐待; 迫害
+crucified	6	ˈkru:səˌfaɪd	v. 把（某人）钉死在十字架上( crucify的过去式和过去分词 ); （尤指当众）折磨; 虐待; 迫害
+crucifies	6	ˈkru:səˌfaɪz	v. 把（某人）钉死在十字架上( crucify的第三人称单数 ); （尤指当众）折磨; 虐待; 迫害
 crucifix	6	'kru:sifiks	n. 十字架
-crucifixes	10	ˈkru:səˌfɪksiz	n. 耶稣钉在十字架上的苦像( crucifix的名词复数 )
+crucifixes	6	ˈkru:səˌfɪksiz	n. 耶稣钉在十字架上的苦像( crucifix的名词复数 )
 crucifixion	7	,krusi'fikʃәn	n. 在十字架上钉死的刑罚, 酷刑, 苦难, 折磨
-crucifixions	10	ˌkru:səˈfɪkʃənz	n. 在十字架上钉死( crucifixion的复数形式 ); 耶稣受难像
+crucifixions	7	ˌkru:səˈfɪkʃənz	n. 在十字架上钉死( crucifixion的复数形式 ); 耶稣受难像
 cruciform	8	'kru:sifɒ:m	a. 十字形的	[医] 十字形的
 crucify	6	'kru:sifai	vt. 十字架上钉死
-crucifying	10	ˈkru:səˌfaɪŋ	v. 把（某人）钉死在十字架上( crucify的现在分词 ); （尤指当众）折磨; 虐待; 迫害
+crucifying	6	ˈkru:səˌfaɪŋ	v. 把（某人）钉死在十字架上( crucify的现在分词 ); （尤指当众）折磨; 虐待; 迫害
 cruck	10	krʌk	n. <英>(构成房屋曲木屋架的)曲木
 crud	7	krʌd	n. 令人厌恶的人	[机] 积垢
 cruddy	9	'krʌdi	a. 透光不均匀的
@@ -16826,25 +16826,25 @@ crude method	4		粗暴的方法
 crude oil	4		原油	[化] 原油
 crudely	6	'kru:dli	adv. 照自然状态, 未成熟地, 粗杂地
 crudeness	8	'kru:dnis	n. 天然的状态, 未成熟, 生硬
-cruder	10	kru:də	a. 粗鲁的( crude的比较级 ); 粗略的; 天然的; 简陋的
+cruder	4	kru:də	a. 粗鲁的( crude的比较级 ); 粗略的; 天然的; 简陋的
 crudification	10	,kru:difi'keiʃәn	n. 粗制滥造(的东西)
 crudites	9	ˈkru:dɪteɪ	n. 蔬菜色拉
-crudities	10	'kruːdɪtɪ	n. 粗糙；简陋；未成熟物
+crudities	8	'kruːdɪtɪ	n. 粗糙；简陋；未成熟物
 crudity	8	'kru:diti	n. 简陋, 粗糙, 不成熟状态
 crudy	10	k'ru:dɪ	加工质量
 cruel	4	'kru:әl	a. 残酷的, 令人极痛苦的	[法] 残忍的, 残酷的
-cruelest	10	krʊəl	a. 残酷的；残忍的；残暴的；故意使别人遭受痛苦的；以他人的痛苦为乐的；令人痛苦的
-crueller	10	ˈkru:ələ	a. 残酷的( cruel的比较级 ); 残忍的; 使人痛苦的; 让人受难的
+cruelest	4	krʊəl	a. 残酷的；残忍的；残暴的；故意使别人遭受痛苦的；以他人的痛苦为乐的；令人痛苦的
+crueller	4	ˈkru:ələ	a. 残酷的( cruel的比较级 ); 残忍的; 使人痛苦的; 让人受难的
 cruellie	10	'kru:әli	n. <口>挖苦人的笑话(或言语、评论等)
 cruelly	6	'kru:әli	adv. 残忍地, 残酷地, 极
 cruels	10	krʊəl	a. 残酷的；残忍的；残暴的；故意使别人遭受痛苦的；以他人的痛苦为乐的；令人痛苦的
-cruelties	10	ˈkru:əlti:z	n. 残忍( cruelty的名词复数 ); 残忍的行为; 残酷行为; 虐待
+cruelties	4	ˈkru:əlti:z	n. 残忍( cruelty的名词复数 ); 残忍的行为; 残酷行为; 虐待
 cruelty	4	'kru:әlti	n. 残酷, 野蛮, 残酷行为	[法] 残酷, 残忍, 虐待
 cruelty-free	10	k'ru:əlti:fr'i:	a. （消费品）无残酷性的
 cruentate	10	'kru:әnteit	血色的, 暗紫色的
 cruet	9	'kru:it	n. 调味瓶
 cruet-stand	10	k'ru:ɪtst'ænd	调味品瓶架
-cruets	10	ˈkruits	n. （餐桌上的）佐料瓶( cruet的复数形式 )
+cruets	9	ˈkruits	n. （餐桌上的）佐料瓶( cruet的复数形式 )
 crufts	8		n. 克鲁夫茨狗展
 crug	10	k'rʌɡ	abbr. corrugated 缩成皱纹的, 使起波状的
 cruise	4	kru:z	n. 巡航, 巡弋, 漫游	v. 巡航, 巡弋, 漫游
@@ -16852,12 +16852,12 @@ cruise control	4	kru:z kənˈtrəul	巡航控制
 cruise liner	5	kru:z ˈlainə	n. 豪华邮轮，旅游班轮
 cruise missile	4	kru:z ˈmisail	n. 巡航导弹
 cruise ship	4	kru:z ʃip	大型游轮
-cruised	10	kru:zd	v. 乘船巡游( cruise的过去式和过去分词 ); 以快而平稳的速度长距离行驶; 巡航; 轻而易举赢得（或获得）
+cruised	4	kru:zd	v. 乘船巡游( cruise的过去式和过去分词 ); 以快而平稳的速度长距离行驶; 巡航; 轻而易举赢得（或获得）
 cruiser	5	'kru:zә	n. 巡洋舰, 巡航飞机, 警察巡逻车
-cruisers	10	ˈkru:zəz	n. 巡洋舰( cruiser的复数形式 )
+cruisers	5	ˈkru:zəz	n. 巡洋舰( cruiser的复数形式 )	n. 巡洋舰, 巡航飞机, 警察巡逻车
 cruiserweight	9	'kru:zәweit	n. 轻重量级, 轻重量级拳击手
 cruiseway	10	'kru:zwei	n. <英>供乘船游览用的河道
-cruising	7	'kru:ziŋ	a. 巡航的
+cruising	4	'kru:ziŋ	a. 巡航的
 cruller	9	'krʌlә	n. 油煎饼	[建] 油煎饼
 crum	10	krʌm	床；box<俚>卧室
 crumb	5	krʌm	n. 碎屑, 面包屑, 少许	vt. 捏碎, 弄碎
@@ -16865,11 +16865,11 @@ crumb structure	5	krʌm ˈstrʌktʃə	团块状结构, 团粒结构
 crumbcloth	10	k'rʌmbklɒθ	铺在桌下接面包屑的布
 crumble	5	'krʌmbl	v. (使)粉碎, (使)成为碎屑, 瓦解, 崩溃, 败落
 crumble to dust	5		垮掉, 化为乌有
-crumbled	7	ˈkrʌmbld	v. （把…）弄碎, （使）碎成细屑( crumble的过去式和过去分词 ); 衰落; 坍塌; 损坏
-crumbles	10	ˈkrʌmblz	n. 酥皮水果甜点( crumble的名词复数 )	v. （把…）弄碎, （使）碎成细屑( crumble的第三人称单数 ); 衰落; 坍塌; 损坏
+crumbled	5	ˈkrʌmbld	v. （把…）弄碎, （使）碎成细屑( crumble的过去式和过去分词 ); 衰落; 坍塌; 损坏
+crumbles	5	ˈkrʌmblz	n. 酥皮水果甜点( crumble的名词复数 )	v. （把…）弄碎, （使）碎成细屑( crumble的第三人称单数 ); 衰落; 坍塌; 损坏
 crumblier	10	ˈkrʌmbliə	a. 易碎的, 脆的( crumbly的比较级 )
 crumbliness	10	krʌmblɪ'nəs	（可）破碎性, 脆性
-crumbling	6		v. 破碎；崩溃（crumble的ing形式）
+crumbling	5		v. 破碎；崩溃（crumble的ing形式）
 crumblings	10	'krʌmbliŋz	n. 碎片, 碎屑
 crumbly	7	'krʌmbli	a. 易碎的, 脆的
 crumby	10	'krʌmi	a. 尽是面包屑的, 柔软的
@@ -16878,24 +16878,24 @@ crummie	10	'krʌmi	n. <苏>(尤指弯角的)母牛
 crummier	10	ˈkrʌmiə	a. 丰满的( crummy的比较级 )
 crummy	7	'krʌmi	a. 丰满的
 crump	8	krʌmp	vi. 轰地一声爆炸	n. 炸弹, 嘎吱声
-crumped	10	krʌmp	n. 炸弹；嘎吱声	vi. 发嘎吱嘎吱声；猛烈爆炸	vt. 嘎吱作响地嚼	a. 脆的；易碎的
+crumped	8	krʌmp	n. 炸弹；嘎吱声	vi. 发嘎吱嘎吱声；猛烈爆炸	vt. 嘎吱作响地嚼	a. 脆的；易碎的
 crumpet	8	'krʌmpit	n. 烤面饼, 头	[建] 松脆饼
-crumpets	10	ˈkrʌmpits	n. 一种松脆的圆饼( crumpet的复数形式 )
-crumping	10	krʌmp	n. 炸弹；嘎吱声	vi. 发嘎吱嘎吱声；猛烈爆炸	vt. 嘎吱作响地嚼	a. 脆的；易碎的
+crumpets	8	ˈkrʌmpits	n. 一种松脆的圆饼( crumpet的复数形式 )
+crumping	8	krʌmp	n. 炸弹；嘎吱声	vi. 发嘎吱嘎吱声；猛烈爆炸	vt. 嘎吱作响地嚼	a. 脆的；易碎的
 crumple	6	'krʌmpl	vt. 弄皱, 压皱	vi. 崩溃, 变皱
 crumpled	6		a. 弄皱了的, 被扭弯的, 弯曲的	[建] 皱的, 起皱纹的, 盘曲的
-crumples	10	ˈkrʌmplz	v. 压皱, 弄皱( crumple的第三人称单数 ); 变皱
-crumpling	10	ˈkrʌmplɪŋ	v. 压皱, 弄皱( crumple的现在分词 ); 变皱
+crumples	6	ˈkrʌmplz	v. 压皱, 弄皱( crumple的第三人称单数 ); 变皱
+crumpling	6	ˈkrʌmplɪŋ	v. 压皱, 弄皱( crumple的现在分词 ); 变皱
 crumply	10	'krʌmpli	a. 易皱的, 满是皱纹的
-crumps	10	krʌmp	n. 炸弹；嘎吱声	vi. 发嘎吱嘎吱声；猛烈爆炸	vt. 嘎吱作响地嚼	a. 脆的；易碎的
+crumps	8	krʌmp	n. 炸弹；嘎吱声	vi. 发嘎吱嘎吱声；猛烈爆炸	vt. 嘎吱作响地嚼	a. 脆的；易碎的
 crunch	5	krʌntʃ	v. 嘎吱嘎吱的咬嚼, 压碎, 嘎吱嘎吱地踏过	n. 咬碎, 咬碎声
 crunch time	5	krʌntʃ taim	n. 最後時刻, 緊要的關頭
-crunched	9	krʌntʃt	v. 嘎吱嘎吱地咬嚼( crunch的过去式和过去分词 ); 嘎吱作响; （快速大量地）处理信息; 数字捣弄
+crunched	5	krʌntʃt	v. 嘎吱嘎吱地咬嚼( crunch的过去式和过去分词 ); 嘎吱作响; （快速大量地）处理信息; 数字捣弄
 cruncher	8	k'rʌntʃər	[计]数字计算器
-crunches	10	krʌntʃiz	n. （突发的）不足( crunch的名词复数 ); 需要做出重要决策的困难时刻; 紧要关头; 嘎吱的响声	v. 嘎吱嘎吱地咬嚼( crunch的第三人称单数 ); 嘎吱作响; （快速大量地）处理信息; 数字捣弄
-crunchier	10	ˈkrʌntʃiə	a. 发嘎吱嘎吱声的, 易碎的( crunchy的比较级 )
+crunches	5	krʌntʃiz	n. （突发的）不足( crunch的名词复数 ); 需要做出重要决策的困难时刻; 紧要关头; 嘎吱的响声	v. 嘎吱嘎吱地咬嚼( crunch的第三人称单数 ); 嘎吱作响; （快速大量地）处理信息; 数字捣弄
+crunchier	6	ˈkrʌntʃiə	a. 发嘎吱嘎吱声的, 易碎的( crunchy的比较级 )
 crunchiness	10	k'rʌntʃɪnəs	n. 嘎吱嘎吱声, 脆弱
-crunching	8	krʌntʃɪŋ	v. 嘎吱嘎吱地咬嚼( crunch的现在分词 ); 嘎吱作响; （快速大量地）处理信息; 数字捣弄
+crunching	5	krʌntʃɪŋ	v. 嘎吱嘎吱地咬嚼( crunch的现在分词 ); 嘎吱作响; （快速大量地）处理信息; 数字捣弄
 crunchy	6	'krʌntʃi	a. 发嘎吱嘎吱声的
 crunk	10	k'rʌŋk	n. “旷课乐”, 美国南部的说唱乐风
 crunkle	10	'krʌŋkl	<英方>vt.使起皱,弄皱	vi.起皱
@@ -16909,9 +16909,9 @@ crus	9	krʌs	n. 腿, 下肢	[医] 脚
 crusade	5	kru:'seid	n. 改革运动, 十字军东侵	vi. 从事改革运动, 加入十字军
 crusade against	5		讨伐
 crusade for	5		征战
-crusaded	10	kru:ˈseɪdid	v. 加入十字军, 从事改革运动( crusade的过去式和过去分词 )
+crusaded	5	kru:ˈseɪdid	v. 加入十字军, 从事改革运动( crusade的过去式和过去分词 )
 crusader	6	kru:'seidә	n. 十字军战士, 改革者
-crusading	7	kru:ˈseɪdɪŋ	v. 加入十字军, 从事改革运动( crusade的现在分词 )
+crusading	5	kru:ˈseɪdɪŋ	v. 加入十字军, 从事改革运动( crusade的现在分词 )
 crusado	10	kru:'seidәj	n. 有十字架花样的银币
 cruse	10	kru:z	n. 壶
 crush	4	krʌʃ	n. 压碎, 粉碎, 群众, 迷恋	vt. 压破, 征服, 塞, 弄皱, 榨出	vi. 被压碎, 起皱, 挤
@@ -16921,10 +16921,10 @@ crush down	4		压倒, 碾碎
 crush out	4		榨出, 熄灭
 crush up	4		粉碎, 揉成一团
 crush-room	10	'krʌʃrjm	n. 休息室
-crushed	5		a. 压碎的, 倒碎的
+crushed	4		a. 压碎的, 倒碎的
 crusher	7	'krʌʃә	n. 碾碎机, 打击	[化] 破碎机; 压碎机; 轧碎机
-crushes	10	krʌʃiz	v. 压碎, 压坏( crush的第三人称单数 ); 破坏; 镇压; 榨
-crushing	6	'krʌʃiŋ	a. 碾碎的, 压倒的	[化] 粗碎; 压碎; 破碎
+crushes	4	krʌʃiz	v. 压碎, 压坏( crush的第三人称单数 ); 破坏; 镇压; 榨
+crushing	4	'krʌʃiŋ	a. 碾碎的, 压倒的	[化] 粗碎; 压碎; 破碎
 crushingly	9	'krʌʃɪŋlɪ	adv. （强调不好的特征）极其
 crushproof	10	krʌʃp'ru:f	a. 不会被压碎或撞坏的
 crusoe	8	'kru:sәu	n. 漂流到无人岛的人, 孤独的人
@@ -16932,25 +16932,25 @@ crust	4	krʌst	n. 外壳, 坚硬外皮, 面包皮	vt. 盖以硬皮	vi. 结硬皮
 crusta	10	'krʌstә	甲壳
 crustacea	9	krʌs'teiʃjә	n. 甲壳纲	[医] 甲壳纲
 crustacean	7	krʌ'steiʃjәn	a. 甲壳纲的	n. 甲壳纲动物
-crustaceans	10	krʌs'teɪʃnz	n. 甲壳纲动物（如蟹、龙虾）( crustacean的复数形式 )
+crustaceans	7	krʌs'teɪʃnz	n. 甲壳纲动物（如蟹、龙虾）( crustacean的复数形式 )
 crustaceous	10	krʌ'steiʃjәs	a. 硬皮的, 外壳的
 crustal	8	'krʌstәl	a. 地壳的	[医] 痂的; 壳的
 crustate	10	'krʌsteit	瘤状口膜的
 crustation	10	krʌs'teiʃәn	成壳作用
-crusted	8	'krʌstid	a. 有硬皮的, 有外壳的, 长了酒垢的, 陈旧的, 古色古香的
-crustier	10	ˈkrʌstiə	a. 皮脆的( crusty的比较级 ); 爱发脾气的, 暴躁的
+crusted	4	'krʌstid	a. 有硬皮的, 有外壳的, 长了酒垢的, 陈旧的, 古色古香的
+crustier	6	ˈkrʌstiə	a. 皮脆的( crusty的比较级 ); 爱发脾气的, 暴躁的
 crustification	10	,krʌstifi'keiʃәn	n. 结壳, 用覆盖物, 镶嵌, 硬壳
 crustily	10	'krʌstili	adv. 有硬皮地, 易怒地
 crustiness	10	'krʌstinis	执拗, 顽固, 倔强
 crustless	9	k'rʌstles	a. 无硬皮的, 没有外壳的
 crustlike	10	k'rʌstlaɪk	a. 硬皮的; 外壳的
 crustose	10	'krʌstәjs	a. 长成外壳状的, 紧贴在土壤(岩石)的
-crusts	10	krʌsts	n. 面包皮( crust的名词复数 ); 糕饼等的酥皮; （泥土、雪等）硬的外层; 外皮
+crusts	4	krʌsts	n. 面包皮( crust的名词复数 ); 糕饼等的酥皮; （泥土、雪等）硬的外层; 外皮
 crusty	6	'krʌsti	a. 有硬皮的, 易怒的	[建] 硬的, 有壳的, 似外皮的
 crut	10	krʌt	[采矿]短煤巷
 crutch	6	krʌtʃ	n. 拐杖, 支撑, 依靠	vt. 支撑
 crutched	10	krʌtʃt	a. 用拐杖支撑的, 有支柱的, 有丁字形柄的
-crutches	10	krʌtʃiz	n. 拐杖( crutch的名词复数 ); 支持物; 精神上的寄托; 胯部
+crutches	6	krʌtʃiz	n. 拐杖( crutch的名词复数 ); 支持物; 精神上的寄托; 胯部
 crutching	10	'krʌtʃiŋ	[兽]防蝇去毛, [纺]结块污毛, [pl. ](剪毛前)羊身除下的粪污碎毛
 crux	6	krʌks	n. 十字架形, 关键, 难题	[医] 十字, 十字形
 cruz	5		n. （西）克鲁兹（男子名）
@@ -16981,7 +16981,7 @@ cry wolf	4		发假警报
 cryaesthesia	10	kraɪi:s'θi:zɪə	冷觉过敏
 crybaby	8	'kraibeibi	n. 爱哭的人, 软弱容易哭的人
 cryer	8		n. (Cryer)人名；(英)克赖尔	喊叫者	叫卖者	哭泣者
-crying	4	'kraiiŋ	a. 叫喊的, 嚎哭的, 迫切的, 臭名昭著的
+crying	2	'kraiiŋ	a. 叫喊的, 嚎哭的, 迫切的, 臭名昭著的
 crymic	10	'kraimik	冻原
 crymium	10	'kraimiәm	极荒地群落
 crymodynia	10	,kraimәu'diniә	冷痛, 寒湿痛
@@ -17127,7 +17127,7 @@ cryptozoic	10	,kriptәj'zәjik	n. [地质]前寒武纪	a. [地质]前寒武纪�
 cryptozoite	10	,kriptә'zәuait	n. (疟原虫的)潜隐体
 cryptozoology	10	krɪptəzu':ɒlədʒɪ	n. （研究传说中动物存在可能性的）传说动物学
 cryptozoon	10	,kriptә'zәuɔn	[古][植]隐生藻
-crypts	10	krɪpts	n. 地窖, （尤指）教堂地下室( crypt的复数形式 )
+crypts	5	krɪpts	n. 地窖, （尤指）教堂地下室( crypt的复数形式 )
 crystal	3	'kristl	n. 水晶, 水晶装饰品, 结晶	a. 水晶的, 水晶一样的, 透明的
 crystal ball	3	ˈkristəl bɔ:l	n. （占卜用的）水晶球, 玻璃球, 预言未来的方法
 crystal clear	3	ˈkristəl kliə	完全透明的, <喻>极其明白, 十分清楚; 湛
@@ -17144,14 +17144,14 @@ crystallin	10	'kristәlin	晶状体球蛋白
 crystalline	6	'kristәlain	a. 透明的；水晶般的；水晶制的
 crystallisation	9	'krɪstəlaɪ'zeɪʃən	n. 结晶; 结晶作用
 crystallise	7	'kristәlaiz	vi.vt. (使)结晶, (使)定形, 明朗化, (使)具体化	vt. 给裹上糖屑
-crystallised	8	'kristəlaiz	vt. 使…结晶；使具体化（等于crystallize）
+crystallised	7	'kristəlaiz	vt. 使…结晶；使具体化（等于crystallize）
 crystallite	8	'kristәlait	n. 皱晶, 微晶	[机] 微晶
 crystallitic	10	,kristә'litik	a. 微晶的
 crystallitis	10	kristә'lɑitis	n. 晶状体炎
 crystallization	8	'kristәlai'zeiʃәn	n. 结晶, 定形, 明朗化, 具体化	[化] 结晶
 crystallize	6	'kristәlaiz	vt. 使结晶, 使具体化	vi. 结晶, 具体化
-crystallized	8	ˈkrɪstəlaɪzd	a. [医]结晶的, 使晶状的	v. 使结晶( crystallize的过去式和过去分词); 计划成型, 具体化
-crystallizes	10	ˈkrɪstəˌlaɪziz	v. 使结晶( crystallize的第三人称单数 ); 计划成型, 具体化
+crystallized	6	ˈkrɪstəlaɪzd	a. [医]结晶的, 使晶状的	v. 使结晶( crystallize的过去式和过去分词); 计划成型, 具体化
+crystallizes	6	ˈkrɪstəˌlaɪziz	v. 使结晶( crystallize的第三人称单数 ); 计划成型, 具体化
 crystallogenesis	10	,kristәlә'dʒenәsis	n. 晶体发生学,结晶发生学
 crystallogeny	10	,kristә'lɔdʒini	n. 晶体发生学
 crystallogphy	10	,kristә'lɔ^rәfi	结晶学, 晶体学
@@ -17206,8 +17206,8 @@ cuban heel	4		古巴式女鞋跟
 cuban revolution	4		古巴革命
 cubanite	10	'kju:bәnait	方黄铜矿
 cubature	10	'kju:bәtʃә	n. 求容积法
-cubbed	10	kʌb	n. 幼兽；不懂规矩的年轻人	vi. 生育幼兽
-cubbing	10	'kʌbiŋ	n. 幼狐之猎取
+cubbed	5	kʌb	n. 幼兽；不懂规矩的年轻人	vi. 生育幼兽
+cubbing	5	'kʌbiŋ	n. 幼狐之猎取
 cubbish	10	'kʌbiʃ	a. 幼兽似的, 没经验的, 笨手笨脚的
 cubby	8	'kʌbi	n. 小房间
 cubby-hole	10	'kʌbi:h'əʊl	n. 小房间
@@ -17216,12 +17216,12 @@ cube	4	kju:b	n. 立方体, 立方	[机] 立方体, 立方
 cube steak	4	kju:b steik	扣出棋盘格孔的薄片牛肉（增加柔嫩度）
 cube-like	10	k'ju:bl'aɪk	立方
 cubeb	10	'kju:beb	n. 荜澄茄, 含有荜澄茄果粉的药用香烟	[化] 荜澄茄
-cubed	9	kju:bd	[医]荜澄茄
+cubed	4	kju:bd	[医]荜澄茄
 cubelets	10	'kju:blits	压制的方糖
 cubelike	10	kju:'bɪlaɪk	立方的
 cuber	10	'kju:bә	切丁机
 cubera	10	kju:'berә	蓝鳍笛鲷
-cubes	10	kju:bz	n. 立方形的东西, 立方体( cube的名词复数 ); <数>立方
+cubes	4	kju:bz	n. 立方形的东西, 立方体( cube的名词复数 ); <数>立方
 cubex	10	'kju:biks	双向性硅钢片
 cubhood	10	'kʌbhud	n. 幼稚期, 初期
 cubic	5	'kju:bik	a. 立方体的, 立方的	[机] 立方的, 立方体的
@@ -17232,18 +17232,18 @@ cubical	9	'kju:bikәl	a. 立方体的, 立方的, 体积的
 cubicite	10	'kju:bisait	方沸石
 cubicity	10	kju:'bisiti	立方(性)
 cubicle	5	'kju:bikl	n. 小卧室	[医] 小隔间(宿舍或病室中的)
-cubicles	10	ˈkju:bɪkəlz	n. 小卧室, 斗室( cubicle的复数形式 )
+cubicles	5	ˈkju:bɪkəlz	n. 小卧室, 斗室( cubicle的复数形式 )
 cubicule	10	'kju:bikju:l	n. 小卧室
 cubiculum	10	kju'bikjulәm	(地下墓窟的)停柩室, 殡葬室
 cubiform	10	'kju:bifɒ:m	a. 立方形的	[医] 骰子形的, 立方形的
 cubilose	10	'kju:bilәus	燕窝
-cubing	10	'kju:biŋ	体积测量, 收方, 体积估价法
+cubing	4	'kju:biŋ	体积测量, 收方, 体积估价法
 cubism	7	'kju:bizm	n. 立体派
 cubist	8	'kju:bist	n. 立体派画家	a. 立体派的
 cubit	9	'kju:bit	n. 肘尺
 cubital	10	'kju:bitәl	a. 前臂的, 尺骨的	[医] 肘的; 尺骨的, 前臂的
 cubited	10	'kjuːbɪt	n. 肘尺(古时的一种长度单位, 自肘至中指端, 长约17～21英寸)
-cubits	10	'kjuːbɪt	n. 腕尺（古时的长度单位）
+cubits	9	'kjuːbɪt	n. 腕尺（古时的长度单位）
 cubitt	9		n. (Cubitt)人名；(英)丘比特
 cubitus	10	'kju:bitәs	n. 肘, 肘脉	[医] 肘; 前臂
 cuboid	10	'kju:bɒid	a. 立方形的, 骰骨的	n. 骰骨, 立方体
@@ -17258,12 +17258,12 @@ cuchifrito	10	,ku:tʃi:'fri:tәu	n. 炸肉丁
 cuck-oo	10	'kʊkuː	n. 布谷鸟；杜鹃鸟；傻子；咕咕声	a. 愚笨的；疯狂的	vi. 学杜鹃叫	vt. 不停地重复
 cuckold	9	'kʌkәuld	n. 有不贞妻子的男人	vt. 使戴绿帽子
 cuckolded	9	ˈkʌkəldid	v. 使戴绿帽子( cuckold的过去式和过去分词 )
-cuckolding	10	ˈkʌkəldɪŋ	v. 使戴绿帽子( cuckold的现在分词 )
+cuckolding	9	ˈkʌkəldɪŋ	v. 使戴绿帽子( cuckold的现在分词 )	n. 有不贞妻子的男人	vt. 使戴绿帽子
 cuckoldry	10	'kʌkәldri	n. 私通, 通奸
-cuckolds	10	ˈkʌkəldz	n. 妻子与人通奸的人, “乌龟”( cuckold的名词复数 )	v. 使戴绿帽子( cuckold的第三人称单数 )
+cuckolds	9	ˈkʌkəldz	n. 妻子与人通奸的人, “乌龟”( cuckold的名词复数 )	v. 使戴绿帽子( cuckold的第三人称单数 )
 cuckoo	5	'kuku:	n. 杜鹃鸟, 布谷鸟
 cuckooflower	10	'kjku:,flajә(r)	n. 布谷鸟剪秋罗
-cuckoos	10	ˈku:ku:z	n. 布谷鸟, 杜鹃( cuckoo的名词复数 )
+cuckoos	5	ˈku:ku:z	n. 布谷鸟, 杜鹃( cuckoo的名词复数 )
 cucoloris	10	,kjukә'lɔris	剪影
 cucubano	10	ku:'ku:bәnәu	枭鸣甲
 cuculla	10	kju'kʌlә	套头罩衣
@@ -17274,7 +17274,7 @@ cucullated	10	'kjuːkə,leɪt	a. 披蒙头斗篷的, 戴头兜的；兜帽状的
 cuculliform	10	kju:'kʌlәfɔ:m	a. 兜帽状的
 cucullus	10	kju'kʌlәs	n. 修士之兜帽
 cucumber	5	'kju:kәmbә	n. 黄瓜	[医] 黄瓜, 胡瓜
-cucumbers	10	k'ju:kʌmbəz	n. 黄瓜, 胡瓜( cucumber的复数形式 )
+cucumbers	5	k'ju:kʌmbəz	n. 黄瓜, 胡瓜( cucumber的复数形式 )
 cucumiform	10	kju'kju:mifɔ:m	a. 黄瓜状的
 cucura	10	'kju:kә:rә	库库拉树皮
 cucurbit	10	kju'kә:bit	n. 葫芦	[医] 南瓜; 葫芦
@@ -17286,18 +17286,18 @@ cud	8	kʌd	n. 反刍的食物
 cudbear	10	'kʌdbєә	n. 一种苔藓, 紫色染料	[化] 地衣赤染料萃(取自Lecanoratartarea)
 cuddie	10	'kʌdi	n. 小船室, 小房间, 船室兼厨房
 cuddle	6	'kʌdl	n. 搂抱, 拥抱	vt. 抚抱, 抱着睡, 拥抱	vi. 依偎, 依偎着躺在一起
-cuddled	10	ˈkʌdld	v. 拥抱, 怀抱( cuddle的过去式和过去分词 ); 依偎着睡
-cuddles	10	ˈkʌdlz	n. 搂抱, 拥抱( cuddle的名词复数 )	v. 拥抱, 怀抱( cuddle的第三人称单数 ); 依偎着睡
+cuddled	6	ˈkʌdld	v. 拥抱, 怀抱( cuddle的过去式和过去分词 ); 依偎着睡
+cuddles	6	ˈkʌdlz	n. 搂抱, 拥抱( cuddle的名词复数 )	v. 拥抱, 怀抱( cuddle的第三人称单数 ); 依偎着睡
 cuddlesome	10	'kʌdlsәm	a. 可拥抱的, 可爱的
-cuddlier	10	ˈkʌdliə	a. 不由得想搂抱的, 可爱的( cuddly的比较级 )
-cuddling	9	ˈkʌdlɪŋ	v. 拥抱, 怀抱( cuddle的现在分词 ); 依偎着睡
+cuddlier	6	ˈkʌdliə	a. 不由得想搂抱的, 可爱的( cuddly的比较级 )
+cuddling	6	ˈkʌdlɪŋ	v. 拥抱, 怀抱( cuddle的现在分词 ); 依偎着睡
 cuddly	6	'kʌdli	a. 可爱的, 适于搂抱的, 喜欢拥抱的, 可拥抱的
 cuddy	9	'kʌdi	n. 小船室, (小船上的)厨房, 小房间
 cudgel	8	'kʌdʒәl	n. 棍棒	vt. 用棍棒打
 cudgell	10	ˊkʌdʒәl	v. 用棍棒打
-cudgelled	10	'kʌdʒ(ə)l	n. 短而粗的棍棒	vt. 用短粗棍棒打, 棒打；痛打
-cudgelling	10	'kʌdʒ(ə)l	n. 短而粗的棍棒	vt. 用短粗棍棒打, 棒打；痛打
-cudgels	10	ˈkʌdʒəlz	n. 棍棒( cudgel的名词复数 )
+cudgelled	8	'kʌdʒ(ə)l	n. 短而粗的棍棒	vt. 用短粗棍棒打, 棒打；痛打
+cudgelling	8	'kʌdʒ(ə)l	n. 短而粗的棍棒	vt. 用短粗棍棒打, 棒打；痛打
+cudgels	8	ˈkʌdʒəlz	n. 棍棒( cudgel的名词复数 )
 cudweed	10	'kʌdwi:d	n. 鼠曲草
 cue	4	kju:	n. 提示, 线索	vt. 给...暗示(或提示)	[计] 尾接指令
 cue ball	4	kju: bɔ:l	n. （撞球）母球（以球杆击打的白色球）
@@ -17305,22 +17305,22 @@ cue card	4	kju: kɑ:d	n. 分镜头提示卡
 cue in	4		插入
 cue stick	4		桌球杆
 cue-ball	10	k'ju:b'ɔ:l	n. <台球>白球，主球
-cued	10	kju:d	v. 向…发出指示信号( cue的过去式和过去分词 )
-cueing	9	kju':ɪŋ	v. 向…发出指示信号( cue的现在分词 )
+cued	4	kju:d	v. 向…发出指示信号( cue的过去式和过去分词 )
+cueing	4	kju':ɪŋ	v. 向…发出指示信号( cue的现在分词 )	n. 提示, 线索	vt. 给...暗示(或提示)	[计] 尾接指令
 cueist	10	'kju:ist	n. (台球等的)用球杆者, 精于用球杆者
-cues	10	kju:z	n. 开端, 线索；球杆；提示, 关键；诱因（cue的复数形式）
+cues	4	kju:z	n. 开端, 线索；球杆；提示, 关键；诱因（cue的复数形式）
 cuesta	10	'kwestә	n. 丘, 单面山
 cueva	10	'kweivә	水平洞穴
 cuff	4	kʌf	n. 袖口, 一巴掌	vt. 用巴掌打	vi. 殴斗
 cuff link	4	kʌf liŋk	n. 男子衬衫袖的链扣
 cuff-link	10	'kʌfl'ɪŋk	袖口链扣; 袖扣
-cuffed	9	kʌft	v. 掌打, 拳打( cuff的过去式和过去分词 )
+cuffed	4	kʌft	v. 掌打, 拳打( cuff的过去式和过去分词 )
 cuffless	10	'kʌflɪs	n. 无反褶裤管；无卷边袖头
 cufflink	8	ˈkʌflɪŋk	n. （衬衣的）袖扣
 cuffy	10	'kʌfɪ	n. 黑人
 cuirass	9	kwi'ræs	n. 胸甲, 铁甲, 装甲板	[医] 护胸甲(皮革制)
 cuirassed	10	kwi'ræst	a. 穿着胸甲的
-cuirasses	10	kwɪ'ræs	n. 胸甲；铁甲
+cuirasses	9	kwɪ'ræs	n. 胸甲；铁甲
 cuirassier	10	.kwirә'siә	n. 穿着胸甲的骑兵
 cuircumvolve	10	,sә:kәm'vɔlv	(绕...)旋转； 缠绕
 cuish	10	kwiʃ	n. (护腿的)腿甲
@@ -17341,36 +17341,36 @@ culicine	10	'kju:lisain, -sin	a. 库蚊的
 culinarian	10	,kju:lə'nεəriən	n. 厨子, 厨师
 culinary	5	'kʌlinәri	a. 厨房的, 烹调用的
 cull	6	kʌl	vt. 采, 摘, 拣	n. 拣出的等外品, 被剔出的动物
-culled	10	kʌld	v. 挑选, 剔除( cull的过去式和过去分词 )
+culled	6	kʌld	v. 挑选, 剔除( cull的过去式和过去分词 )
 cullen	7		n. 卡伦（姓氏）
 cullender	10	'kʌlindә	n. 滤器, 漏勺, 滤锅
 cullet	9	'kʌlit	n. 碎玻璃	[建] 碎玻璃
 culley	6		n. (Culley)人名；(英)卡利
 cullies	10	'kʌlɪ	n. 呆子；傻瓜；伙伴	vt. 欺骗
-culling	8		n. 选择；大批物品中剔出劣质货
+culling	6		n. 选择；大批物品中剔出劣质货
 cullion	10	'kʌljәn	n. <古>卑劣的人,痞子,坏蛋
 cullis	9	'kʌlis	n. 天沟,墙槽
 cullises	10	'kʌlɪs	n. 天沟；滑槽板	n. (Cullis)人名；(英)卡利斯
-culls	10	kʌlz	n. 挑选, 剔除( cull的名词复数 )	v. 挑选, 剔除( cull的第三人称单数 )
+culls	6	kʌlz	n. 挑选, 剔除( cull的名词复数 )	v. 挑选, 剔除( cull的第三人称单数 )
 cully	10	'kʌli	n. 呆子, 傻瓜, 伙伴儿
 culm	10	kʌlm	n. (空心)秆, 茎, 灰煤	[医] 杆, 竹竿
 culmen	10	'kʌlmәn	嘴峰
 culmiferous	10	kʌl'mifәrәs	a. 含有碳质页岩的, 具秆的
 culminant	10	'kʌlminәnt	a. 顶上的, 绝顶的, 达到顶上的, 子午线上的, 中天的
 culminate	4	'kʌlmineit	vi. 到绝顶, 达于极点, 达到高潮	vt. 使到绝顶, 使达到高潮
-culminated	10	ˈkʌlmineitid	v. 达到极点( culminate的过去式和过去分词 )
-culminates	10	ˈkʌlmineits	v. 达到极点( culminate的第三人称单数 )
-culminating	9	'kʌlmineitiŋ	a. 达绝顶的, 终极的, 最后的
+culminated	4	ˈkʌlmineitid	v. 达到极点( culminate的过去式和过去分词 )
+culminates	4	ˈkʌlmineits	v. 达到极点( culminate的第三人称单数 )
+culminating	4	'kʌlmineitiŋ	a. 达绝顶的, 终极的, 最后的
 culmination	6	.kʌlmi'neiʃәn	n. 顶点, 高潮, 最高点
 culotte	9	kju:'lɔt	n. 裤裙
-culottes	10	kju(:)'lɔts	n. (女用)裙裤
+culottes	9	kju(:)'lɔts	n. (女用)裙裤
 culpabilities	10	kʌlpə'biləti	n. 可责；有过失；有罪
 culpability	7	.kʌlpә'biliti	n. 可责, 有罪性, 有过失
 culpable	7	'kʌlpәbl	a. 该责备的, 有罪的	[法] 应受处罚, 有罪
 culpably	9	'kʌlpәbli	adv. 该罚地, 可恶地
 culpeper	9		n. (Culpeper)人名；(英)卡尔佩珀
 culprit	5	'kʌlprit	n. 犯人, 罪犯, 刑事被告	[法] 犯罪者, 犯人, 罪犯
-culprits	10	'kʌlprɪts	n. 犯过错者( culprit的复数形式 ); 罪犯; 肇事者; 引起问题的事物
+culprits	5	'kʌlprɪts	n. 犯过错者( culprit的复数形式 ); 罪犯; 肇事者; 引起问题的事物
 cult	4	kʌlt	n. 膜拜, 礼拜式, 祭仪, 一群信徒	[医] 迷信, 巫术
 cult-figure	10	kʌlt'fiɡə	n. 崇拜的对象, 崇拜的人物, 偶像
 cultch	10	kʌltʃ	n. 牡蛎卵块
@@ -17387,16 +17387,16 @@ cultivable	10	'kʌltivәbl	a. 可耕作的, 可栽培的, 可培养的, 可教�
 cultivar	6	'kʌltivɑ:, -'vә	n. 栽培变种, 培育植物
 cultivatable	10	'kʌltiveitәbl	a. 可耕作的, 可栽培的, 可培养的, 可教化的
 cultivate	4	'kʌltiveit	vt. 培养, 耕作
-cultivated	6	'kʌltiveitid	a. 耕耘的, 栽植的, 有教养的
-cultivates	10	ˈkʌltiveits	v. 耕( cultivate的第三人称单数 ); 建立（友谊）; 种植; 陶冶思想[感情]
-cultivating	10	ˈkʌltiveitɪŋ	v. 耕( cultivate的现在分词 ); 建立（友谊）; 种植; 陶冶思想[感情]
+cultivated	4	'kʌltiveitid	a. 耕耘的, 栽植的, 有教养的
+cultivates	4	ˈkʌltiveits	v. 耕( cultivate的第三人称单数 ); 建立（友谊）; 种植; 陶冶思想[感情]
+cultivating	4	ˈkʌltiveitɪŋ	v. 耕( cultivate的现在分词 ); 建立（友谊）; 种植; 陶冶思想[感情]
 cultivation	4	.kʌlti'veiʃәn	n. 教化, 培养, 耕作	[医] 培养[法]
 cultivator	7	'kʌltiveitә	n. 耕者, 栽培者, 耕田机	[医] 孵卵器
-cultivators	10	ˈkʌltəˌveɪtəz	n. 中耕机( cultivator的复数形式 ); 耕耘机; 耕种者; 农民
+cultivators	7	ˈkʌltəˌveɪtəz	n. 中耕机( cultivator的复数形式 ); 耕耘机; 耕种者; 农民
 cultrate	10	'kʌltreit	a. 小刀状的, 锐利的
 cultrated	10	'kʌltreitid	a. 小刀状的, 锐利的
 cultriform	10	'kʌltrifɔ:m	a. 刀片状的, 剪形的
-cults	10	kʌlts	n. 迷信( cult的复数形式 ); 狂热的崇拜; （有极端宗教信仰的）异教团体
+cults	4	kʌlts	n. 迷信( cult的复数形式 ); 狂热的崇拜; （有极端宗教信仰的）异教团体
 culturable	10	'kʌltʃәrәbl	a. (=cultivable)可耕种的, 可栽培的
 cultural	1	'kʌltʃәrәl	a. 文化的, 教养的, 修养的	[医] 培养的
 cultural anthropologist	4		文化人类学 (cultural anthropology的变形)
@@ -17409,7 +17409,7 @@ culturati	10	,kәltʃә'rɑ:ti	n. 有文化阶层, 文化人
 culture	1	'kʌltʃә	n. 文化, 修养, 耕种	vt. 耕种, 培养
 culture shock	2	ˈkʌltʃə ʃɔk	n. 文化冲击
 culture-bound	10	'kʌltʃərb'aʊnd	adj. （性格或观点等）受文化制约的
-cultured	6	'kʌltʃәd	a. 有教养的, 有修养的, 有知识的
+cultured	1	'kʌltʃәd	a. 有教养的, 有修养的, 有知识的
 cultureless	10	'kʌltʃәlis	a. 无文明的, 无文化的
 culturette	10	,kʌltʃә'ret	n. <俚>女文化人,从事文化活动的妇女
 culturist	10	'kʌltʃәrist	n. 培养者, 养殖者
@@ -17421,17 +17421,17 @@ culver	10	'kʌlvә	n. 鸽
 culverin	10	'kʌlvәrin	n. (中世纪的)火枪, 重炮
 culversroot	10	'kʌvәs,rut	弗吉尼亚草本威灵仙
 culvert	7	'kʌlvәt	n. 涵洞, 电缆管道
-culverts	10	'kʌlvəts	n. 管路( culvert的复数形式 )
+culverts	7	'kʌlvəts	n. 管路( culvert的复数形式 )	n. 涵洞, 电缆管道
 cum	7	kʌm	prep. 和, 附有, 与	a. 附有红利的	adv. 附有红利地
 cumacea	10	kju:'meiʃiə	涟虫目
 cumarone	10	'kju:mərəun	n. 【化学】＝coumarone
 cumatophyte	10	kju:'mætәfait	涛岸植物
 cumber	8	'kʌmbә	vt. 妨害, 阻碍, 使受苦	n. 妨害, 累赘
-cumbered	10	'kʌmbə	vt. 阻碍, 妨害；使受苦	n. 拖累, 累赘；妨害	n. (Cumber)人名；(英)坎伯
-cumbering	10	'kʌmbə	vt. 阻碍, 妨害；使受苦	n. 拖累, 累赘；妨害	n. (Cumber)人名；(英)坎伯
+cumbered	8	'kʌmbə	vt. 阻碍, 妨害；使受苦	n. 拖累, 累赘；妨害	n. (Cumber)人名；(英)坎伯
+cumbering	8	'kʌmbə	vt. 阻碍, 妨害；使受苦	n. 拖累, 累赘；妨害	n. (Cumber)人名；(英)坎伯
 cumberland	6	'kʌmbәlәnd	n. 坎伯兰郡（英格兰一郡名）
 cumberlege	9		n. (Cumberlege)人名；(英)坎伯利奇
-cumbers	10	'kʌmbə	vt. 阻碍, 妨害；使受苦	n. 拖累, 累赘；妨害	n. (Cumber)人名；(英)坎伯
+cumbers	8	'kʌmbə	vt. 阻碍, 妨害；使受苦	n. 拖累, 累赘；妨害	n. (Cumber)人名；(英)坎伯
 cumbersome	6	'kʌmbәsәm	a. 笨重的, 麻烦的, 累赘的
 cumbi	10	kʌm'bɪ	孔比呢
 cumbliers	10	,kʌm'bliәz	彩色条格棉披巾
@@ -17451,8 +17451,8 @@ cuminal	10	'kʌminәl	枯茗醛
 cummer	10	'kʌmә	n. 教母, 女伴, 女人
 cummerbund	8	'kʌmәbʌnd	n. 宽带子, 装饰带, 腰带
 cummin	9	'kʌmin	n. 孜然芹,枯茗
-cumming	9		n. (Cumming)人名；(英)卡明	卡明
-cummings	8		n. 卡明斯（人名）
+cumming	7		n. (Cumming)人名；(英)卡明	卡明
+cummings	7		n. 卡明斯（人名）
 cummingtonite	10	'kʌmiŋtә,nait	镁铁闪石
 cummins	8		n. 康明斯公司
 cumol	10	'kju:mɔl	异丙基苯, 枯烯
@@ -17462,8 +17462,8 @@ cumshaw	10	'kʌmʃɔ:	n. 酒钱,赏钱,小帐
 cumshot	10	'kʌmʃɒt	射精
 cumulant	10	'kju:mjulәnt	累积量
 cumulate	9	'kju:mjulit	a. 堆积的, 累积的	v. 堆积, 累积
-cumulates	10	k'ju:mjʊleɪts	堆积岩
-cumulating	10	'kjuːmjʊleɪt	vt. 累积；堆积	vi. 累积	a. 累积的；堆积的
+cumulates	9	k'ju:mjʊleɪts	堆积岩
+cumulating	9	'kjuːmjʊleɪt	vt. 累积；堆积	vi. 累积	a. 累积的；堆积的
 cumulation	9	.kju:mju'leiʃәn	n. 累积, 堆积, 蓄积	[经] 累计帐户
 cumulative	5	'kju:mjulәtiv	a. 累积的	[医] 蓄积的, 累积的
 cumulatively	8		adv. 累积, 累加, 渐增, 与同一事实相重, 加重
@@ -17516,7 +17516,7 @@ cunnus	10	'kʌnәs	(=vulva)外阴, 阴门
 cunt	6	kʌnt	n. [俚]女性阴部；性交；淫妇
 cunted	10	kʌnt	n. [俚语、粗俗语]；阴户，阴道
 cunting	10	kʌnt	n. [俚语、粗俗语]；阴户，阴道
-cunts	10	kʌnts	n. <忌>阴道( cunt的复数形式 ); 女性的阴部; （用于辱骂）讨厌鬼; 龟孙子
+cunts	6	kʌnts	n. <忌>阴道( cunt的复数形式 ); 女性的阴部; （用于辱骂）讨厌鬼; 龟孙子
 cuorin	10	'kju:әrin	心磷脂
 cup	1	kʌp	n. 杯子, 茶杯, 优胜杯	vt. 使成杯状, 为...拔火罐
 cup final	1		足球杯决赛
@@ -17531,7 +17531,7 @@ cupar	9		n. (Cupar)人名；(塞)楚帕尔
 cupbearer	10	'kʌpbєәrә	n. 上酒人, 斟酒人
 cupboard	3	'kʌpbɒ:d	n. 食橱, 碗柜, 餐具柜
 cupboard love	3	ˈkʌbəd lʌv	n. 有所企图的亲热; 食橱之爱
-cupboards	10	'kʌbədz	n. 柜橱( cupboard的复数形式 ); 食物柜; 衣柜; 壁橱
+cupboards	3	'kʌbədz	n. 柜橱( cupboard的复数形式 ); 食物柜; 衣柜; 壁橱
 cupcake	7	'kʌpkeik	n. 杯形蛋糕
 cupcakes	10	ˈkʌpˌkeɪks	n. 纸杯蛋糕( cupcake的复数形式 ); （经常用于称呼语中）指有魅力的女人; 指软弱和女性化的男人或男孩
 cupel	10	'kju:pәl	n. 灰皿	vt. 用灰皿提炼
@@ -17540,20 +17540,20 @@ cupellation	10	.kju:pә'leiʃәn	n. 灰皿提炼法, 灰吹法	[建] 烤钵冶�
 cupferronate	10	'kʌpfә,rɔneit	铜铁试剂盐
 cupflower	10	dj:'kʌp'flauə	n. [植物]赛亚麻属（Nierembergia植物）
 cupful	8	'kʌpful	n. (一)满杯	[建] 满杯
-cupfuls	10	ˈkʌpˌfʊlz	n. 一杯之量( cupful的名词复数 )
+cupfuls	8	ˈkʌpˌfʊlz	n. 一杯之量( cupful的名词复数 )
 cupid	8	'kju:pid	n. 丘比特, 丘比特画像, 美男孩
 cupidity	9	kju:'piditi	n. 贪心, 贪婪
 cupiliferous	10	kjupi'lifәrәs	壳斗的
 cuplike	10	'kʌplaik	a. 杯状的
 cupola	7	'kju:pәlә	n. 圆屋顶, 圆顶篷, 圆顶的塔	[化] 化铁炉; 圆顶炉; 圆顶鼓风炉
-cupolas	10	ˈkju:pələz	n. 炮塔( cupola的名词复数 )
+cupolas	7	ˈkju:pələz	n. 炮塔( cupola的名词复数 )
 cupolette	10	,kju:pә'let	小型冲天炉
 cuppa	7	'kʌpә	n. 一杯茶
-cuppas	10	ˈkʌpəz	n. 一杯茶( cuppa的复数形式 )
-cupped	7	kʌpt	a. 杯形的；凹的
+cuppas	7	ˈkʌpəz	n. 一杯茶( cuppa的复数形式 )	n. 一杯茶
+cupped	1	kʌpt	a. 杯形的；凹的
 cupper	10	'kʌpә(r)	n. 用杯吸法者, 用吸器放血者
 cuppiness	10	'kʌpinis	杯锥状(蘑菇头)断裂
-cupping	10	'kʌpiŋ	n. 杯吸法, 拔火罐	[化] 采脂
+cupping	1	'kʌpiŋ	n. 杯吸法, 拔火罐	[化] 采脂
 cuppy	10	'kʌpi	a. 杯状的, 凹的, 满是小坑的
 cupraloy	10	'kju:prәlɔi	铜铬银合金
 cuprammonia	10	,kju:prә'mәuniә	铜氨液
@@ -17581,7 +17581,7 @@ cuprous	10	'kju:prәs	a. 亚铜的, 一价铜的	[医] 亚铜的, 一价铜的
 cuproxide	10	,kju'prɔksaid	铜氧矿
 cuprozincite	10	,kju:prә'ziŋ,kait	锌孔雀石
 cuprum	10	'kju:prәm	n. 铜	[医] 铜(29号元素)
-cups	8		n. 拨火罐（器具）；杯子（cup的复数形式）
+cups	1		n. 拨火罐（器具）；杯子（cup的复数形式）	n. 杯子, 茶杯, 优胜杯	vt. 使成杯状, 为...拔火罐
 cupula	10	'kju:pjulә	n. (=cupule)吸盘, 子器
 cupular	10	'kju:pәlә	杯状的
 cupulate	10	'kju:pjuleit	a. 杯形的, 有壳斗的
@@ -17590,7 +17590,7 @@ cur	8	kә:	n. 恶狗, 杂狗
 curability	10	.kjurә'biliti	n. 治愈可能性, 有痊愈希望
 curable	7	'kjurәbl	a. 可医治的, 医得好的	[医] 可愈的, 能治愈的
 curacao	10	,kjjәrә'sәj	n. 柑桂酒, 柑香酒
-curacies	10	'kjʊərəsɪ	n. 副牧师的职务；助理牧师的身份
+curacies	9	'kjʊərəsɪ	n. 副牧师的职务；助理牧师的身份
 curacoa	10	kjərə'kəʊ	n. 柑桂酒, 柑香酒
 curacy	9	'kjurәsi	n. 助理牧师的职位
 curafume	10	'kju:rәfju:m	溴甲烷
@@ -17604,12 +17604,12 @@ curarine	10	'kjuәrәrain	n. 箭毒碱	[化] 箭毒碱
 curarize	10	kju'rɑ:raiz, 'kju:rәraiz	vt. 使中箭毒, 用箭毒于	[医] 用箭毒处理
 curassow	10	'kjurәsәu	n. 库拉索鸟
 curate	6	'kjurit	n. 助理牧师
-curates	10	ˈkjuərits	n. 副牧师, 助理牧师( curate的复数形式 )	v. 副牧师, 助理牧师( curate的第三人称单数 )
+curates	6	ˈkjuərits	n. 副牧师, 助理牧师( curate的复数形式 )	v. 副牧师, 助理牧师( curate的第三人称单数 )
 curation	9	ˌkjuːˈreɪʃən	n. 治愈, 治疗; [IT]（对数字信息的）综合处理, 指对数字信息的选择, 保存, 管理等一系列处理行为
 curative	7	'kjurәtiv	a. 治病的, 有疗效的	n. 药物, 治疗法
 curator	4	kjuә'reitә	n. 管理者, 经理, 主管人, 掌管者, 馆长, 大学学监, 监护人, 保护人	[经] 临时监护人
 curatorial	7	.kjurә'tɒ:riәl	a. 管理者的
-curators	10	kjʊˈreɪtəz	n. 管理者( curator的复数形式 ); 管理人; 图书馆馆长; 管理者的职位（或身份）
+curators	4	kjʊˈreɪtəz	n. 管理者( curator的复数形式 ); 管理人; 图书馆馆长; 管理者的职位（或身份）
 curatorship	10	kju'reitәʃip	n. 管理者的职位, 评议员的地位	[法] 保佐, 临时监护, 馆长的职位
 curatrix	10	kjʊə'reɪtrɪks	n. 女管理人或女监护人的团体
 curb	4	kә:b	n. 抑制, 勒马绳, 边石	vt. 抑制, 束缚, 勒住
@@ -17620,10 +17620,10 @@ curb roof	4	kə:b ru:f	复折屋顶，斜折线形屋顶
 curb service	4	kə:b ˈsɜːvɪs	n. <美>路边餐饮服务
 curb shame	4		因独自遵守行人信号、而别人趁没车时闯过马路所产生的尴尬
 curb weight	4	kə:b weit	汽车本身重量
-curbed	10	kə:bd	v. 限制, 克制, 抑制( curb的过去式和过去分词 )
+curbed	4	kə:bd	v. 限制, 克制, 抑制( curb的过去式和过去分词 )
 curbie	10	'k\\\\:bi	n. <美俚>(端食物服务到泊车的)街沿侍者
-curbing	9	'kә:biŋ	n. 边石, 边石的材料
-curbs	10	kə:bz	v. 限制, 克制, 抑制( curb的第三人称单数 )
+curbing	4	'kә:biŋ	n. 边石, 边石的材料
+curbs	4	kə:bz	v. 限制, 克制, 抑制( curb的第三人称单数 )
 curbside	7	'k\\\\:bsaid	n. 靠近路缘的人行道部分,路边
 curbstone	10	'kә:bstәun	n. 路边石	a. 路边的, 偶感而发的, 外行的
 curch	10	kә:tʃ	n. <苏格兰>(妇女用)方头巾
@@ -17633,17 +17633,17 @@ curculios	10	kɜː'kjuːlɪəʊ	n. 象鼻虫
 curcuma	10	'kә:kjumә	n. 姜黄	[医] 姜黄
 curcumin	10	'kә:kjumin	姜黄色素, 酸性黄
 curd	7	kә:d	n. 凝乳	[化] 凝乳; 凝乳状物; 酪状物; 皂粒
-curded	10	kɜːd	n. [常用复数]凝乳；凝乳状物	vt.,vi. (使)凝乳、(使)成凝乳状物；(使)凝结
+curded	7	kɜːd	n. [常用复数]凝乳；凝乳状物	vt.,vi. (使)凝乳、(使)成凝乳状物；(使)凝结
 curding	10	'kɜ:dɪŋ	乳凝结, 凝块
 curdle	7	'kә:dl	vt. 使凝结, 使凝固, 使变质	vi. 凝结, 凝固, 变质
-curdled	8	ˈkɜ:dld	v. （使）凝结( curdle的过去式和过去分词 )
-curdles	10	ˈkɜ:dlz	v. （使）凝结( curdle的第三人称单数 )
-curds	10	'kɜ:dz	n. 凝乳( curd的复数形式 )
+curdled	7	ˈkɜ:dld	v. （使）凝结( curdle的过去式和过去分词 )
+curdles	7	ˈkɜ:dlz	v. （使）凝结( curdle的第三人称单数 )
+curds	7	'kɜ:dz	n. 凝乳( curd的复数形式 )	n. 凝乳	[化] 凝乳; 凝乳状物; 酪状物; 皂粒
 curdy	10	'kә:di	a. 成凝乳状的, 凝结了的	[建] 凝结的, 似凝乳的, 多凝乳的
 cure	4	kjuә	n. 治疗, 治愈, 治疗法	vt. 治疗, 治愈, 改正, 腌制, 加工处理, 使硫化	vi. 受治疗, 被加工处理, 被硫化
 cure oneself of	5		改正,克服…
 cureau	10	'kju:rәu	一种法国拖网渔船
-cured	8	'kjuәd	a. 治愈的；熟化的；熏制的
+cured	4	'kjuәd	a. 治愈的；熟化的；熏制的
 cureless	10	'kjuәlis	a. 医不好的, 无法医治的, 无法矫正的
 curer	10	'kjuәrә	治疗者, 治疗器
 curet	10	kjuә'ret	n. 刮器, 刮匙	vt. 用刮器刮
@@ -17651,7 +17651,7 @@ curettage	9	,kjuәri'tɑ:dʒ, kju'retidʒ	n. 刮术, 刮除术	[医] 刮除术
 curette	10	kjuә'ret	n. 刮匙, 刮器	vt. 用刮匙刮
 curfew	5	'kә:fju:	n. 晚钟, 打晚钟时刻, 宵禁	[法] 宵禁, 宵禁令
 curfewed	10	'k\\\\:fju:d	a. 实行宵禁的
-curfews	10	'kɜ:fju:z	n. 宵禁, 戒严( curfew的复数形式 )
+curfews	5	'kɜ:fju:z	n. 宵禁, 戒严( curfew的复数形式 )	n. 晚钟, 打晚钟时刻, 宵禁	[法] 宵禁, 宵禁令
 curia	8	'kjuәriә	n. 中世纪法庭, 地区元老院, 元老院, 法庭	[化] 二氧化锔
 curiae	10	ˊkjuәriiː	curia的复数形
 curial	10	'kjuәriәl	a. 元老院的
@@ -17660,14 +17660,14 @@ curiescopy	10	,kjuәri'eskәpi	(体素)镭注射试验
 curietron	10	'kjuәritrɔn	居里治疗机
 curine	10	'kju:rin	箭毒素
 curio	8	'kjuәriәu	n. 古董
-curios	10	'kjʊəri:ˌəʊθ	n. 小件珍奇物品( curio的名词复数 )
+curios	8	'kjʊəri:ˌəʊθ	n. 小件珍奇物品( curio的名词复数 )
 curiosa	10	.kjuәri'әusә	n. 珍品
-curiosities	10	ˌkjuəriˈɔsitiz	n. 好奇心( curiosity的名词复数 ); 爱打听的癖性; 奇人; 奇物
+curiosities	4	ˌkjuəriˈɔsitiz	n. 好奇心( curiosity的名词复数 ); 爱打听的癖性; 奇人; 奇物
 curiosity	4	.kjuәri'ɒsiti	n. 好奇心, 新奇的事物, 珍品
 curioso	10	kjʊəri':əʊzəʊ	n. 美术品爱好者
 curious	3	'kjuәriәs	a. 好奇的, 求知的, 古怪的
 curious to say	3		说来也怪,说来稀奇
-curiouser	10	'kjʊərɪəs	a. 求知欲强的；好问的, 好奇的；好管闲事的；好窥探的
+curiouser	3	'kjʊərɪəs	a. 求知欲强的；好问的, 好奇的；好管闲事的；好窥探的
 curiously	4	'kjuәriәsli	adv. 好奇地
 curiously enough	4	ˈkjʊərɪəslɪ iˈnʌf	稀奇的是…
 curiousness	10	'kjʊərɪənɪs	n. 好学, 好奇
@@ -17680,19 +17680,19 @@ curl up	4		卷起
 curlating	10	'kә:leitiŋ	揉搓
 curlator	10	'kә:leitә	揉搓式磨浆机
 curle	9		n. (Curle)人名；(英)柯尔；(法)屈勒
-curled	7		a. 鬈发的；卷曲的
+curled	4		a. 鬈发的；卷曲的
 curler	7	'kә:lә	n. 卷发的人, 卷发夹子
-curlers	10	ˈkə:ləz	n. 卷发的人, 卷发夹子( curler的复数形式 )
+curlers	7	ˈkə:ləz	n. 卷发的人, 卷发夹子( curler的复数形式 )
 curlew	8	'kә:lu:	n. 杓鹬属候鸟, 麻鹬
 curley	9		科里（人名）
 curlicue	8	'k\\\\:likju:	n. 花体	vi. 形成花体	vt. 以花体装饰
-curlier	10	ˈkɜ:li:ə	a. 有卷发的, 长卷毛的( curly的比较级 )
+curlier	5	ˈkɜ:li:ə	a. 有卷发的, 长卷毛的( curly的比较级 )
 curlily	10	'k\\\\:lili	adv. 拳曲地, 蜷缩地
 curliness	10	'kә:linis	n. 蜷缩, 拳曲
-curling	7	'kә:liŋ	n. (苏格兰)冰上溜石游戏, 头发的拳曲, 蜷缩
+curling	4	'kә:liŋ	n. (苏格兰)冰上溜石游戏, 头发的拳曲, 蜷缩
 curling-tongs	10	ˈkə:liŋ tɔ:ŋz	n. 卷发钳
 curlpaper	10	'kә:l.peipә	n. 卷发垫纸
-curls	10	kə:lz	n. 一绺鬈发( curl的名词复数 ); 卷曲物; 螺旋状物; （指头发）拳曲	v. （使）弯曲( curl的第三人称单数 ); （使）卷曲; 盘旋; 缠绕
+curls	4	kə:lz	n. 一绺鬈发( curl的名词复数 ); 卷曲物; 螺旋状物; （指头发）拳曲	v. （使）弯曲( curl的第三人称单数 ); （使）卷曲; 盘旋; 缠绕
 curly	5	'kә:li	a. 拳曲的, 卷毛的, 弯曲的
 curlycue	10	'k\\\\:likju:	n. 花体
 curlyhead	10	'kəli,hed	n. 有鬈发的人; [植物]淡黄花铁线莲(clematis ochroleuca )
@@ -17707,12 +17707,12 @@ currach	10	'kʌrәk	n. 沼泽, 小型手推货车的一种
 curragh	9	'kʌrә	n. 沼泽地, 用兽皮和柳条制成的小船
 curran	7		n. (Curran)人名；(英)柯伦；(意、瑞典)库兰
 currant	7	'kʌrәnt	n. 葡萄干	[建] 红醋药
-currants	10	'kʌrənts	n. 无核小葡萄干( currant的复数形式 ); 茶藨子属植物（的果实）
-currencies	10	ˈkʌrənsiz	n. 通货( currency的名词复数 ); 货币; 流通; 市价
+currants	7	'kʌrənts	n. 无核小葡萄干( currant的复数形式 ); 茶藨子属植物（的果实）
+currencies	3	ˈkʌrənsiz	n. 通货( currency的名词复数 ); 货币; 流通; 市价
 currency	3	'kʌrәnsi	n. 货币, 通货, 流通, 通用	[计] 货币, 货币型
 current	1	'kʌrәnt	n. 涌流, 趋势, 流	a. 流通的, 现在的, 当前的, 流行的	[计] 当前的
 current account	1		往来帐户	[经] 经常帐, 往来帐户
-current affairs	8		n. 时事; 新闻; 时务
+current affairs	1		n. 时事; 新闻; 时务
 current edition	3		最新版
 current electricity	3		电流
 current situation	1	ˈkʌrənt ˌsitjuˈeiʃən	时势; 现状
@@ -17721,14 +17721,14 @@ currentfile	10	ˊkʌrәntfail	当前文件
 currently	2	'kʌrәntli	adv. 现在, 当前, 一般, 普通	[计] 当前
 currentness	10	'kʌrəntnis	n. 趋势; （水、气、电）流
 curricle	10	'kʌrikl	n. 一种轻便马车
-curricula	10	kә'rikjulә	n. 课程
+curricula	2	kә'rikjulә	n. 课程
 curricular	5	kә'rikjulә	a. 课程的
 curriculum	2	kә'rikjulәm	n. 课程	[医] 课程, 学程
 currie	5	'k ʌri	n. 咖哩粉, 咖哩饭菜
-curried	8	'kʌrid;'k\\\\:rid	a. 用咖喱烧的, 梳刷过的, 鞣制过的
+curried	5	'kʌrid;'k\\\\:rid	a. 用咖喱烧的, 梳刷过的, 鞣制过的
 currier	10	'kʌriә	n. 鞣皮匠, 制革匠
 curriery	10	'kʌriәri	n. 鞣皮业, 制革业, 鞣皮工场, 制革厂
-curries	10	ˈkɜ:ri:z	n. 咖喱食品( curry的名词复数 )
+curries	5	ˈkɜ:ri:z	n. 咖喱食品( curry的名词复数 )
 currish	8	'kә:riʃ	a. 野狗似的, 脾气坏的, 没教养的
 currishly	10	'kə:riʃli	adv. currish（恶狗似的）的变形
 curry	5	'kʌri. 'kә:ri	n. 咖哩粉, 咖哩饭菜	vt. 用咖哩粉调味, 用马梳梳, 制革
@@ -17736,25 +17736,25 @@ currycomb	10	'kʌrikәum	n. 马梳	vt. 用马梳梳
 currysauce	10	ˊkʌrisɒːs	n. 咖哩汁
 curse	4	kә:s	n. 咒骂, 诅咒	vt. 诅咒, 咒骂
 curse word	4		骂人的话
-cursed	8	kә:st	a. 被诅咒的
+cursed	4	kә:st	a. 被诅咒的
 cursely	10	ˊkәːsli	adv. 被诅咒地;该诅咒地;可恶地
-curses	10	kə:siz	n. 诅咒( curse的名词复数 ); 咒语; 骂人的话; 祸害
+curses	4	kə:siz	n. 诅咒( curse的名词复数 ); 咒语; 骂人的话; 祸害
 cursillo	10	kjә'si:ljәj	n. [宗]短期培信班( 指天主教会举办的为期3天的灵性奋兴活动)
-cursing	9	'k\\\\:siŋ	v. 诅咒（curse的ing形式）
+cursing	4	'k\\\\:siŋ	v. 诅咒（curse的ing形式）
 cursive	7	'kә:siv	a. 草书的, 草书体的	n. 草书, 草书原稿
 cursor	5	'kә:sә	n. 游标, 光标	[计] 光标
 cursorial	10	kә:'sɒ:riәl	a. 适于行走的
 cursorily	9	'kә:sәrili	adv. 粗糙地, 马虎地, 疏忽地
 cursoriness	10	'kә:sәrinis	n. 粗率, 疏忽
-cursors	10	ˈkɜ:səz	n. 光标( cursor的复数形式 )
+cursors	5	ˈkɜ:səz	n. 光标( cursor的复数形式 )	n. 游标, 光标	[计] 光标
 cursory	6	'kә:sәri	a. 匆匆忙忙的, 草率的, 粗略的
-curst	10	kә:st	a. 坏脾气的, 爱吵架的
+curst	4	kә:st	a. 坏脾气的, 爱吵架的
 curt	7	kә:t	a. 简略的, 简短的, 生硬的
 curtail	5	kә:'teil	vt. 缩减, 剥夺, 简略	[法] 剥夺特权
-curtailed	9		v. 简略；缩减；剥夺
-curtailing	10	kə:ˈteilɪŋ	v. 截断, 缩短( curtail的现在分词 )
+curtailed	5		v. 简略；缩减；剥夺
+curtailing	5	kə:ˈteilɪŋ	v. 截断, 缩短( curtail的现在分词 )
 curtailment	7	kә: 'teilmәnt	n. 缩减, 缩短	[经] 削减, 紧缩
-curtails	10	kə:ˈteilz	v. 截断, 缩短( curtail的第三人称单数 )
+curtails	5	kə:ˈteilz	v. 截断, 缩短( curtail的第三人称单数 )
 curtain	3	'kә:tәn	n. 帐, 幕, 窗帘	vt. 装帘子于, 遮蔽
 curtain call	3		谢幕
 curtain lecture	3		妻子私下对丈夫的训斥
@@ -17762,10 +17762,10 @@ curtain off	3		隔开
 curtain ring	3	ˈkə:tn riŋ	窗帘用环
 curtain wall	3	ˈkə:tn wɔ:l	屏; 屏式管墙; 屏式受热面; 挡火管墙
 curtain-up	10	'k\\\\:tәn,ʌp	n. 开幕, 启幕
-curtained	8	'kɜːtənd	a. 挂帘子的
+curtained	3	'kɜːtənd	a. 挂帘子的
 curtainfall	10	'k\\\\:tәnfɔ:l	n. 幕落, 幕落时
 curtainless	9		a. curtain的变形
-curtains	8	'kә:tәnz	n. [俚]灾难；窗帘（curtain的复数）
+curtains	3	'kә:tәnz	n. [俚]灾难；窗帘（curtain的复数）	n. 帐, 幕, 窗帘	vt. 装帘子于, 遮蔽
 curtal	10	'kә:tl	n. 切短物, 被剪短之物	a. 切短的
 curtana	10	kә:'tɑ:nә	n. 无尖剑
 curtesies	10	'kɜːtɪsɪ	n. 鳏夫产业（夫继承亡妻财产的权利）
@@ -17777,10 +17777,10 @@ curtle	10	'k\\\\:tl	ax(e)<古>=cutlass
 curtly	7	'kә:tli	adv. 简略地, 草率地
 curtness	10	'kә:tnis	n. 简略, 草率
 curtsey	9	'k\\\\:tsi	n. 屈膝礼	vi. 行屈膝礼
-curtsied	10	ˈkɜ:tsi:d	v. 行屈膝礼( curtsy的过去式和过去分词 )
-curtsies	10	ˈkɜ:tsi:z	n. （女子的）屈膝礼( curtsy的名词复数 )	v. 行屈膝礼( curtsy的第三人称单数 )
+curtsied	8	ˈkɜ:tsi:d	v. 行屈膝礼( curtsy的过去式和过去分词 )
+curtsies	8	ˈkɜ:tsi:z	n. （女子的）屈膝礼( curtsy的名词复数 )	v. 行屈膝礼( curtsy的第三人称单数 )
 curtsy	8	'kә:tsi	n. 屈膝礼	vi. 行屈膝礼
-curtsying	10	ˈkɜ:tsi:ɪŋ	v. 行屈膝礼( curtsy的现在分词 )
+curtsying	8	ˈkɜ:tsi:ɪŋ	v. 行屈膝礼( curtsy的现在分词 )	n. 屈膝礼	vi. 行屈膝礼
 curule	10	'kjuәru:l	a. 官座的, 有坐官座资格的, 高官的
 curvaceous	8	kә:'veiʃәs	a. 曲线美的, 肉体美的
 curvature	5	'kә:vәtʃә	n. 弯曲, 曲率	[医] 弯, 曲
@@ -17788,8 +17788,8 @@ curve	3	kә:v	n. 曲线, 弯曲, 曲线球	vt. 弯, 使弯曲	vi. 成曲形
 curve ball	3	kə:v bɔ:l	（棒球）曲线球
 curve-fitting	10	'kɜ:vf'ɪtɪŋ	选配曲线
 curveball	7		曲线球
-curved	4		a. 弯曲的；弄弯的
-curved mirror	4		反光镜,反射镜
+curved	3		a. 弯曲的；弄弯的
+curved mirror	3		反光镜,反射镜
 curvembryonic	10	,kә:vembri'ɔnik	弯胚的
 curvesome	10	'k\\\\:vsәm	a. 曲线美的, 肉体美的
 curvet	10	kә:'vet	n. 腾跃	vi. 腾跃
@@ -17806,7 +17806,7 @@ curvilinear	8	.kә:vi'liniә	a. 曲线的, 由曲线组成的
 curvimeter	10	'kә:vi'mi:tә	曲线计
 curvimurate	10	'kә:vi'mjuәreit	具曲网脊的(孢粉壁)
 curvinerved	10	'kә:vi'nә:vd	具曲(叶)脉的
-curving	7	'kә:viŋ	a. 弯曲的
+curving	3	'kә:viŋ	a. 弯曲的
 curviserial	10	kә:vi'siәriәl	弯行列的
 curvity	10	'kɜ:vɪtɪ	曲率
 curvous	10	'kә:vәs	a. 弯曲的
@@ -17827,9 +17827,9 @@ cushier	9	ˈkuʃiə	a. 容易的, 轻松的( cushy的比较级 )
 cushing	10	'kuʃiŋ	n. 库欣（姓氏）
 cushion	4	'kuʃәn	n. 垫子, 橡皮软垫	vt. 加垫褥, 缓冲, 掩盖
 cushioncraft	10	'kjʃәnkrɑ:ft	[单复同]n.气垫车, 气垫船
-cushioned	8		v. 加衬垫（cushion的过去分词）
-cushioning	8		[机] 缓冲剂
-cushions	10	ˈkuʃənz	n. （隔离两个表面的）垫( cushion的名词复数 ); 垫子; 起保护（或缓冲）作用的事物; （台球等运动） （台球桌内侧
+cushioned	4		v. 加衬垫（cushion的过去分词）	n. 垫子, 橡皮软垫	vt. 加垫褥, 缓冲, 掩盖
+cushioning	4		[机] 缓冲剂
+cushions	4	ˈkuʃənz	n. （隔离两个表面的）垫( cushion的名词复数 ); 垫子; 起保护（或缓冲）作用的事物; （台球等运动） （台球桌内侧
 cushiony	9	'kjʃәni	a. 垫子似的, 柔软的
 cushite	10	kʌ'ʃait	n. 库什特人[亦作 Kushite]
 cushy	7	'kuʃi	a. 舒适的, 安逸的
@@ -17841,7 +17841,7 @@ cusp	7	kʌsp	n. 尖头, 尖端	[医] 尖
 cuspad	10	'kʌspæd	向牙尖
 cuspate	10	'kʌspit, -peit	a. 尖的, 有尖端的
 cuspated	10	'kʌspɪt	a. = cuspidate
-cusped	10	kʌspt	a. 尖的, 有尖端的
+cusped	7	kʌspt	a. 尖的, 有尖端的
 cuspid	10	'kʌspid	n. 犬齿, 尖牙	[医] 尖牙; 尖[端]的
 cuspidal	10	'kʌspidl	a. 尖的, 尖头的
 cuspidate	10	'kʌspideit	a. 有尖头的, 尖的	[医] 有尖的
@@ -17850,10 +17850,10 @@ cuspidite	10	'kʌspidait	枪晶石
 cuspidor	10	'kʌspidɒ:	n. 痰盂
 cuspy	10	'kʌspi	a. <美口>(计算机操作人员用语) 整洁的, 设计得很有效率的
 cuss	7	kʌs	n. 诅咒, 坏话, 家伙	v. 诅咒, 咒骂
-cussed	10	'kʌsid	a. 该诅咒的, 可恶的, 执拗的, 别扭的
+cussed	7	'kʌsid	a. 该诅咒的, 可恶的, 执拗的, 别扭的
 cussedness	10	ˊkʌsidnis	n. 倔强
-cusses	10	kʌsiz	v. 乱骂, 咒骂( cuss的第三人称单数 )
-cussing	9	kʌsɪŋ	v. 乱骂, 咒骂( cuss的现在分词 )
+cusses	7	kʌsiz	v. 乱骂, 咒骂( cuss的第三人称单数 )	n. 诅咒, 坏话, 家伙	v. 诅咒, 咒骂
+cussing	7	kʌsɪŋ	v. 乱骂, 咒骂( cuss的现在分词 )	n. 诅咒, 坏话, 家伙	v. 诅咒, 咒骂
 cussword	10	'kʌswә:d	n. 诅咒语, 咒骂的话
 custard	6	'kʌstәd	n. 蛋奶糕	[化] 乳蛋糕
 custard-pie	10	'kʌstәdpai	a. 粗俗打闹喜剧的
@@ -17861,7 +17861,7 @@ custer	9	'kʌstә	n. 除尘器, 撒粉器
 custodes	10	kʌ'stәjdi:z	custos 的复数
 custodial	7	kʌ'stәudjәl	a. 保管的, 保管人的	n. 圣物保存器
 custodian	6	kʌ'stәudjәn	n. 管理人, 保管人, 监护人	[经] 保管人, 管理人
-custodians	10	kʌˈstəʊdi:ənz	n. 看守人, 保管人( custodian的复数形式 )
+custodians	6	kʌˈstəʊdi:ənz	n. 看守人, 保管人( custodian的复数形式 )
 custodianship	9		n. 保管人的资格, 看守人的责任, 看守人的资格, 保管人的责任	[法] 监督人的身份
 custodier	10	'kʌstədɪ	n. 监护；看守；保护；保管, 照管；监禁；拘留, 羁押
 custody	4	'kʌstәdi	n. 监护, 拘留, 监禁	[经] 保管, 照顾, 保护
@@ -17880,7 +17880,7 @@ customer service	1	ˈkʌstəmə ˈsɜːvɪs	客户服务
 customer showcase	5		用户陈列柜
 customer's broker	4		顾客代理人
 customer's man	3		顾客代理人
-customers	8		n. 客户；顾客（customer的复数）
+customers	1		n. 客户；顾客（customer的复数）	n. 消费者	[化] 顾客
 customhouse	10	'kʌstәmhaus	n. 海关
 customisation	9	'krstemi'seifen	定制化服务
 customise	8	'kʌstәmaiz	vt.<主英>=customize
@@ -17888,8 +17888,8 @@ customised	8	'kʌstəmaɪz	vt. 依照顾客具体要求而制造（等于customi
 customizable	8		[计] 可定制的
 customize	6	kʌstәmaiz	vt. 定制, 按规格改制, 定做	[计] 定制
 customized	6		n. 自定义；客制化；自定义级别
-customizes	10	ˈkʌstəˌmaɪziz	v. 定制, 定做( customize的第三人称单数 )
-customs	5		n. 海关, 关卡, 关税	[经] 关税, 海关
+customizes	6	ˈkʌstəˌmaɪziz	v. 定制, 定做( customize的第三人称单数 )
+customs	3		n. 海关, 关卡, 关税	[经] 关税, 海关
 customshouse	10	'kʌstәmzhajs	n. 海关
 customsplant	10	'kʌstәmz'plɑ:nt	中心选矿厂
 custos	10	'kʌstɔs	n. 保管人, 看守人	[法] 监护人, 保管人, 管理人
@@ -17913,7 +17913,7 @@ cut about	1		乱砍, 乱跑
 cut across	1		抄近路通过
 cut after	1		急忙跟随
 cut and carve	3		乱砍, 变更, 使精练
-cut and dried	4		枯燥无味的,刻板的,老一套的;现成的,事先准备好的
+cut and dried	2		枯燥无味的,刻板的,老一套的;现成的,事先准备好的
 cut and run	1		急忙逃走
 cut and thrust	4		肉搏战
 cut at	1		猛砍
@@ -17933,7 +17933,7 @@ cut loose	3		摆脱
 cut no figure	1		无足轻重
 cut no ice	2		不起作用, 无效
 cut on	1		很快向前走
-cut out doing	4		停止, 放弃, 戒
+cut out doing	1		停止, 放弃, 戒
 cut out for	1		生来就合适,天生合适…
 cut out wine	2		戒酒
 cut over	1	kʌt ˈəuvə	采伐; 接入
@@ -17974,7 +17974,7 @@ cutability	10	,kʌtә'biliti	n. 精肉率, 屠宰后可出精肉的的比例
 cutaneous	8	kju:'teinjәs	a. 皮肤上的, 影响皮肤的	[医] 皮的
 cutaway	8	'kʌtә.wei	a. 剖面的, 下摆裁成圆角的	n. 常礼服
 cutback	5	'kʌtbæk	n. 情节倒叙, 减少, 短截植物	[经] 减少
-cutbacks	10	ˈkʌtˌbæks	n. 削减, 缩减, 减少( cutback的复数形式 )
+cutbacks	5	ˈkʌtˌbæks	n. 削减, 缩减, 减少( cutback的复数形式 )
 cutbank	10	'kʌtbæŋk	n. [地质]陡岸
 cutcha	10	ˊkʌtʃә	a. 贫弱的,暂时的,晒干的
 cutdown	10	'kʌtdajn	a. 缩小的, 删减的
@@ -17997,15 +17997,15 @@ cutinized	10	ˈkju:tinaizd	a. 角（质）化的
 cutis	10	'kju:tis	n. 皮肤, 真皮	[医] 皮[肤]
 cutlas	10	'kʌtlәs	n. 短剑, 弯刀
 cutlass	8	'kʌtlәs	n. 短剑, 弯刀
-cutlasses	10	ˈkʌtləsiz	n. 短剑, 弯刀( cutlass的名词复数 )
+cutlasses	8	ˈkʌtləsiz	n. 短剑, 弯刀( cutlass的名词复数 )
 cutler	8	'kʌtlә	n. 刀匠, 刀剪商
 cutlery	6	'kʌtlәri	n. 刀剑制造业, 刃具制造业, 刀剑, 刃具, 刀叉餐具
 cutlet	7	'kʌtlit	n. 肉片, 炸肉片, 炸肉排
-cutlets	10	ˈkʌtlits	n. （供烧烤、煎、炸用的）肉片, 肉饼, 炸肉排( cutlet的复数形式 )
+cutlets	7	ˈkʌtlits	n. （供烧烤、煎、炸用的）肉片, 肉饼, 炸肉排( cutlet的复数形式 )
 cutline	10	'kʌtlain	n. (插图下的)简短说明, 图片说明
 cutoff	9	'kʌtɒf	n. 近路, 切断, 捷径, 切掉, 中止	[电] 截止
 cutout	7	'kʌtaut	n. 挖剪图画, 断流器, 保险开关, 剪切块	[计] 剪切块
-cutouts	10	'kʌt,aʊt	n. 布或纸上剪下的图案花样；排气阀；保险开关
+cutouts	7	'kʌt,aʊt	n. 布或纸上剪下的图案花样；排气阀；保险开关
 cutover	10	'kʌtәuvә	a. 砍光树木的	n. 树木砍光了的原野
 cutpurse	10	'kʌtpә:s	n. 小偷, 扒手
 cuttable	10	'kʌtәbl	a. 可缩减的
@@ -18013,17 +18013,17 @@ cuttage	10	'kʌtidʒ	n. 插木繁殖法
 cutter	5	'kʌtә	n. 裁剪者, 切割者, 切割器	[化] 刀具; 剪切机; 切刀; 切胶机
 cutterbar	10	'kʌtәbɑ:	切割器
 cutthroat	7	'kætθru:t	n. 凶手, 谋杀者	a. 杀人的, 残酷的
-cutthroats	10	'kʌt,θrəʊt	a. 残酷的；杀人的；剧烈的	n. 谋杀者；凶手
+cutthroats	7	'kʌt,θrəʊt	a. 残酷的；杀人的；剧烈的	n. 谋杀者；凶手
 cuttie	10	'kʌti	n. 海雀
-cutting	4	'kʌtiŋ	n. 切断, 切下, 路堑	[化] 切屑
-cutting board	4	ˈkʌtɪŋ bɔ:d	n. 切肉板
-cutting down	4	ˈkʌtɪŋ daun	磨掉
-cutting edge	4	ˈkʌtɪŋ edʒ	n. 尖端; 最前沿; 领先阶段; 优势
-cutting grass	4		= grasscutter
-cutting horse	4		栏牛(乘)马, 截牛(用)马(受训用于从牧区牛群中分出个别牛只的马)
-cutting room	4	ˈkʌtɪŋ ru:m	n. 剪接室
+cutting	1	'kʌtiŋ	n. 切断, 切下, 路堑	[化] 切屑
+cutting board	1	ˈkʌtɪŋ bɔ:d	n. 切肉板
+cutting down	1	ˈkʌtɪŋ daun	磨掉
+cutting edge	1	ˈkʌtɪŋ edʒ	n. 尖端; 最前沿; 领先阶段; 优势
+cutting grass	3		= grasscutter
+cutting horse	1		栏牛(乘)马, 截牛(用)马(受训用于从牧区牛群中分出个别牛只的马)
+cutting room	1	ˈkʌtɪŋ ru:m	n. 剪接室
 cutting-edge	10	'kʌtɪŋ'edʒ	a. 前沿的, 最前沿的
-cuttings	10	'kʌtiŋs	n. 钻屑；粉屑；插条（cutting的复数）
+cuttings	1	'kʌtiŋs	n. 钻屑；粉屑；插条（cutting的复数）	n. 切断, 切下, 路堑	[化] 切屑
 cuttle	10	'kʌtl	n. (=cuttfish)[鱼]墨鱼, 乌贼
 cuttlebone	10	'kʌtlbәun	n. 墨鱼骨
 cuttlefish	9	'kʌtlfiʃ	n. 墨鱼, 乌贼
@@ -18162,7 +18162,7 @@ cybersquatting	10	ˈsaɪbəskwɒtɪŋ	n. 域名抢注; 网络蟑螂
 cyberterrorism	9	saɪbə'terərɪzəm	网络恐怖主义
 cyberworld	9	'saibə,wə:ld	指利用计算机网络建立的世界
 cyborg	8	'saibɔ:^	n. 靠机械装置维持生命的人, 宇航员	[计] 生物机器人
-cyborgs	10	ˈsaibɔ:ɡz	n. 电子人, 半机械人( cyborg的复数形式 )
+cyborgs	8	ˈsaibɔ:ɡz	n. 电子人, 半机械人( cyborg的复数形式 )
 cybotactic	10	,sibә'tæktik	a. 群聚的	[计] 群聚的
 cybotaxis	10	,sibә'tæksis	群聚(性)
 cybrid	10	'sibrid	胞质杂种, 胞质杂合体
@@ -18175,7 +18175,7 @@ cyclacidin	10	sai'klæsidin	环杀菌素
 cycladic	9	si'klædik	a. 基克拉迪群岛的,(史前青铜时代)基克拉迪文化的
 cyclaine	10	'saiklein	赛克来因(麻醉药)
 cyclamen	9	'siklәmәn	n. 仙客来	[医] 仙客来属
-cyclamens	10	ˈsikləmənz	n. 樱草属植物( cyclamen的复数形式 )
+cyclamens	9	ˈsikləmənz	n. 樱草属植物( cyclamen的复数形式 )
 cyclamidomycin	10	,siklә'midәmaisin	环氨霉素
 cyclamin	10	'siklәmin	仙客来苷(有泻和催吐作用)
 cyclamine	10	'siklәmain	环胺
@@ -18203,9 +18203,9 @@ cyclically	9		循环的
 cyclicity	10	sai'klisiti	n. 循环性,周期性
 cyclide	10	'saiklaid	四次圆纹曲面
 cyclin	10	'saɪklɪn	细胞周期蛋白
-cycling	5	'saikliŋ	n. 骑脚踏车兜风, 骑脚踏车消遣	[机] 循环操作
+cycling	3	'saikliŋ	n. 骑脚踏车兜风, 骑脚踏车消遣	[机] 循环操作
 cyclist	4	'saiklist	n. 骑脚踏车的人
-cyclists	10	'saɪklɪsts	n. 骑自行车的人( cyclist的复数形式 )
+cyclists	4	'saɪklɪsts	n. 骑自行车的人( cyclist的复数形式 )
 cyclization	10	,saikli'zeiʃәn	n. 环合, 环的形成	[化] 环化
 cyclizing	10	'saikliziŋ	环化(橡胶表面处理)
 cyclo	9	'si:klәu, 'saiklәu	n. 出租机动三轮车
@@ -18246,7 +18246,7 @@ cyclomycin	10	,saiklәu'maisin	(=tetracycline)四环素
 cyclomycoid	10	,saiklәu'maikɔid	环褶状的
 cyclonasty	10	,saiklәu'næsti	倾环性
 cyclone	7	'saiklәun	n. 龙卷风, 暴风	[化] 旋流(分离,除尘)器
-cyclones	10	'saɪkləʊnz	n. 气旋( cyclone的复数形式 ); 旋风; 飓风; 暴风
+cyclones	7	'saɪkləʊnz	n. 气旋( cyclone的复数形式 ); 旋风; 飓风; 暴风
 cyclonet	10	saik'lɔnit	n. (漏油时分离油和水的)旋流净化器
 cyclonic	9	saɪ'klɒnɪk	a. 气旋的, 飓风的
 cyclonical	10	saiˊklɒnikәl	a. 旋风的;飓风的
@@ -18331,7 +18331,7 @@ cyestein	10	sai'estiin	孕尿翳
 cyglas	10	'sai^læs	玻璃增强聚酯塑料
 cygneous	10	'si^niәs	鹅颈形的
 cygnet	9	'signit	n. 小天鹅
-cygnets	10	ˈsɪgnɪts	n. 幼天鹅( cygnet的复数形式 )
+cygnets	9	ˈsɪgnɪts	n. 幼天鹅( cygnet的复数形式 )	n. 小天鹅
 cygnine	10	'si^nin	西格宁
 cyhexatin	10	si'heksәtin	环己锡
 cyke	10	'saɪk	n. 弧形背景幕
@@ -18342,7 +18342,7 @@ cylinder press	4		滚转印刷机
 cylinder seal	4	ˈsilində si:l	圆形印记
 cylinder-shaped	10	ˈsilində ʃeɪpt	圆柱形；圆筒形
 cylindered	10	'sɪlɪndərd	有气缸的
-cylinders	10	'sɪlɪndəz	n. 圆筒( cylinder的复数形式 ); 圆柱; 汽缸; （尤指用作容器的）圆筒状物
+cylinders	4	'sɪlɪndəz	n. 圆筒( cylinder的复数形式 ); 圆柱; 汽缸; （尤指用作容器的）圆筒状物
 cylindraceous	10	,silin'dreiʃәs	a. 圆筒状的
 cylindrate	10	'silindreit	圆筒形的, 圆柱形的
 cylindrical	6	si'lindrik(ә)l	a. 圆柱体的, 圆筒形的	[计] 圆柱形的, 圆柱体的, 圆筒形的, 柱面的
@@ -18367,7 +18367,7 @@ cymatium	10	si'meiʃiәm	n. 拱顶花边, 波状花边
 cymbal	7	'simbl	n. 铙钹
 cymbalo	10	'simbәlәj	n. [音]扬琴, 洋琴( = dulcimer)
 cymbalom	10	'simbәlәm	n. 钦巴龙(在匈牙利演奏吉卜赛乐曲的一种扬琴)
-cymbals	10	'simbәlz	圆盘式张力装置
+cymbals	7	'simbәlz	圆盘式张力装置
 cymbiform	10	'simbi,fɔ:m	a. 船形的, 舟状的	[医] 舟形的, 舟状的
 cymbium	10	'sɪmjəm	跗舟
 cymbocephalic	10	,simbә'sefәlik	舟状头(畸形)的
@@ -18405,7 +18405,7 @@ cynic	6	'sinik	n. 犬儒学派的人, 玩世不恭的人, 愤世嫉俗者, 好�
 cynical	4	'sinikәl	a. 愤世嫉俗的, 讽刺的, 冷嘲的
 cynically	7		adv. 爱嘲笑地；冷笑地
 cynicism	5	'sinisizm	n. 犬儒主义
-cynics	10	ˈsɪnɪks	n. 愤世嫉俗者, 讽世者( cynic的复数形式); 玩世不恭的人; 犬儒主义者
+cynics	6	ˈsɪnɪks	n. 愤世嫉俗者, 讽世者( cynic的复数形式); 玩世不恭的人; 犬儒主义者
 cynipid	10	'sinipid	瘿蜂
 cynocephalous	10	,sainәj'sefәlәs	a. 似狗头的, 似犬面的
 cynocephalus	10	.sainәu'sefәlәs	n. 狗头人身的人, 狒狒	[医] 狗头畸胎
@@ -18438,7 +18438,7 @@ cyphosis	10	'sifәsis	(=kyphosis)脊柱后凸, 驼背
 cyprazine	10	'siprә,zin	环草津
 cyprenin	10	'siprәnin	鲤精蛋白乙
 cypress	6	'saiprәs	n. 柏, 落羽杉, 柏树	[机] 桧木
-cypresses	10	ˈsaɪprɪsiz	n. 柏属植物, 柏树( cypress的名词复数 )
+cypresses	6	ˈsaɪprɪsiz	n. 柏属植物, 柏树( cypress的名词复数 )
 cypridol	10	'sipridɔl	西普利多(1％碘化汞油溶液, 用于治疗梅毒)
 cypridology	10	sipri'dɔlәdʒi	(=venereology)性病学
 cypridopathy	10	sipri'dɔpәθi	性病
@@ -18526,7 +18526,7 @@ cystosorus	10	,sistә'sɔ:rәs	休眠孢子堆
 cystotomy	10	sis'tɒtәmi	n. 膀胱切开术	[医] 膀胱切开术
 cystourethritis	10	,sistәujuәriθ'raitis	膀胱尿道炎
 cystous	10	'sistәs	囊的
-cysts	10	sists	n. （动、植物的）胞( cyst的复数形式 ); 包囊; 膀胱; 囊肿
+cysts	6	sists	n. （动、植物的）胞( cyst的复数形式 ); 包囊; 膀胱; 囊肿
 cytac	10	sai'tæk	[信]洛仑C导航装置(一种远距离导航系统)
 cytagenin	10	sai'tædʒinin	血细胞生成素
 cytameba	10	sai'tæmibә	(=cytamoebae)胞内阿米巴
@@ -18568,7 +18568,7 @@ cytogenetic	9	,saitәjdʒi'netik	a. [生]细胞发生的, 细胞生成的
 cytogenetical	10	sɪtəʊdʒɪ'netɪkəl	a. 细胞遗传学的
 cytogenetically	10	sɪtəʊdʒɪ'netɪklɪ	adv. 细胞遗传学地
 cytogeneticist	10	saɪtəʊdʒɪ'netɪsɪst	细胞遗传学家
-cytogenetics	10	,saitәudʒi'netiks	n. 细胞遗传学	[医] 细胞遗传学
+cytogenetics	9	,saitәudʒi'netiks	n. 细胞遗传学	[医] 细胞遗传学
 cytogenous	10	sai'tɔdʒinәs	a. 细胞发生的, 细胞生成的	[医] 细胞发生的
 cytogeography	10	,saitәdʒi'ɔ^rәfi	细胞地理学
 cytoglobin	10	,saitә'^lәubin	细胞球蛋白
@@ -18653,5 +18653,5 @@ czech republic	5		n. 捷克共和国
 czechoslovak	7	'tʃekәu'slәuvæk	n. 捷克斯洛伐克人	a. 捷克斯洛伐克的, 捷克斯洛伐克人的
 czechoslovakia	4	.tʃekәuslәu'vækiә	n. (前)捷克斯洛伐克
 czechoslovakian	8	'tʃekәuslәu'vækiәn	a. 捷克斯洛伐克的
-czechs	10	tʃeks	n. 捷克人[语]( Czech的名词复数 )
+czechs	5	tʃeks	n. 捷克人[语]( Czech的名词复数 )
 ]=])

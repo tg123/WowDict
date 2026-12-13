@@ -16,16 +16,16 @@ d-vhs	10	diː ˌvi:eɪtʃˈes	abbr. digital video home system 数字家用视频
 B("da", [=[
 da	5	,di:'ei	美国地方检察官	[计] 数据采集, 数据管理员, 数据分析, 设计自动化
 dab	6	dæb	n. 少量, 轻拍, 比目鱼, 熟手	v. 轻拍, 轻擦
-dabbed	10	dæbd	v. （用某物）轻触( dab的过去式和过去分词 ); 轻而快地擦掉（或抹掉）; 快速擦拭; （用某物）轻而快地涂上（或点上）…
+dabbed	6	dæbd	v. （用某物）轻触( dab的过去式和过去分词 ); 轻而快地擦掉（或抹掉）; 快速擦拭; （用某物）轻而快地涂上（或点上）…
 dabber	10	'dæbә	n. 轻拍的人, 上墨皮垫
 dabble	6	'dæbl	vi. 玩水, 拨弄, 涉猎	vt. 溅湿
-dabbled	10	ˈdæbəld	v. 涉猎( dabble的过去式和过去分词 ); 涉足; 浅尝; 少量投资
+dabbled	6	ˈdæbəld	v. 涉猎( dabble的过去式和过去分词 ); 涉足; 浅尝; 少量投资
 dabbler	9	'dæblә	n. 戏水者, 浅尝者
-dabblers	10	'dæblə	n. 戏水者；业余家；浅尝者
-dabbles	10	ˈdæbəlz	v. 涉猎( dabble的第三人称单数 ); 涉足; 浅尝; 少量投资
+dabblers	9	'dæblə	n. 戏水者；业余家；浅尝者
+dabbles	6	ˈdæbəlz	v. 涉猎( dabble的第三人称单数 ); 涉足; 浅尝; 少量投资
 dabchick	10	'dæbtʃik	n. 鸟的一种
 dabins	10	'deibins	达宾高支漂白细平布
-dabs	10	dæbz	n. 少许( dab的名词复数 ); 是…能手; 做某事很在行; 在某方面技术熟练	v. （用某物）轻触( dab的第三人称单数 ); 轻而快地擦掉（或抹掉）; 快速擦拭; （用某物）轻而快地涂上（或点上）…
+dabs	6	dæbz	n. 少许( dab的名词复数 ); 是…能手; 做某事很在行; 在某方面技术熟练	v. （用某物）轻触( dab的第三人称单数 ); 轻而快地擦掉（或抹掉）; 快速擦拭; （用某物）轻而快地涂上（或点上）…
 dabster	10	'dæbstә	n. <美>生手,一知半解的人
 dac	9		[计] 数据采集与控制, 数据采集中心, 数-模转换器
 dacapo	10	dɑ:'kɑ:pәu	[意][音]从头(重复一遍)(略作 D.C.)
@@ -36,7 +36,7 @@ dachau	10	'dɑ:kəu	n. 达豪（德国的城市）；达豪集中营（二战时
 dachiardite	10	'dɑ:kiɑ:dait	环晶石
 dachs	10	'dæks	abbr. dachsbracke (Swedish basset) 瑞典矮脚长耳猎狗; dachshund (German=b
 dachshund	8	'dækshund	n. 达克斯猎狗
-dachshunds	10	ˈdækshundz	n. 达克斯狗（一种短腿长身的德国种猎犬）( dachshund的复数形式 )
+dachshunds	8	ˈdækshundz	n. 达克斯狗（一种短腿长身的德国种猎犬）( dachshund的复数形式 )
 dacian	10	'deiʃən	a. 大夏的
 dacite	10	'dæsait	[地质]英安岩
 dacker	10	'dækә	v. <苏>摇摇摆摆, 犹豫
@@ -84,7 +84,7 @@ dada	7	'dɑ:dɑ:	n. 爸爸, 达达主义派的文艺作品
 dadaism	10	'dɑ:dәizәm	n. 达达派, 达达主义（崇尚虚无的艺术派别）
 dadaistic	10	,dɑ:dɑ:'istik	达达派的 Dadaistically
 dadda	8		n. (Dadda)人名；(意)达达
-daddies	10	ˈdædi:z	n. 爸( daddy的复数形式 ); 爹; 甜心爸爸（在年轻女子身上乱花钱的阔老头）; 老色鬼
+daddies	3	ˈdædi:z	n. 爸( daddy的复数形式 ); 爹; 甜心爸爸（在年轻女子身上乱花钱的阔老头）; 老色鬼
 daddled	10	'dædl	vi. 鬼混；浪费时间
 daddling	10	'dædl	vi. 鬼混；浪费时间
 daddock	10	'dædɔk	烂木头
@@ -92,9 +92,9 @@ daddy	3	'dædi	n. 爸爸
 daddy-longlegs	10	'dædi'lɔŋle^z	n. <美口>盲蜘蛛,<英口>大蚊
 dado	8	'deidәu	n. 护墙板, 台座
 dadoes	10	'deɪdəʊ	n. 护墙板；台座	n. (Dado)人名；(阿拉伯)达杜；(意、塞)达多
-dadoing	10	deɪ'dəʊɪŋ	刨槽, 槽加工
-dados	10	ˈdeidəuz	n. 护墙板, 台座( dado的名词复数 )
-dads	10	dædz	n. 爸, 爹( dad的复数形式 )
+dadoing	8	deɪ'dəʊɪŋ	刨槽, 槽加工
+dados	8	ˈdeidəuz	n. 护墙板, 台座( dado的名词复数 )
+dads	2	dædz	n. 爸, 爹( dad的复数形式 )	n. 爸爸, 爹爹
 dae	8		[计] 数据采集设备
 daedal	10	'di:dәl	a. 巧妙的, 错综复杂的, 千变万化的
 daedala	10	'di:dәlә	传说中的雕塑家第德勒斯(Daedalus)所作希腊最早的雕塑作品
@@ -110,12 +110,12 @@ daffadowndilly	10	,dæfәdaun'dili	n. <诗><方>=daffodil
 daffins	10	'dæfinz	上缘纲装配, (流网)吊索
 daffodil	6	'dæfәdil	n. 水仙花	a. 水仙花色的
 daffodilly	10	'dæfәdili	n. 喇叭水仙花
-daffodils	10	ˈdæfədɪlz	n. 黄水仙, （黄）水仙花( daffodil的复数形式 )
+daffodils	6	ˈdæfədɪlz	n. 黄水仙, （黄）水仙花( daffodil的复数形式 )
 daffy	8	'dæfi	a. 愚笨的, 疯狂的
 daffydowndilly	10	'dæfidajn'dili	n. <诗><方>=daffodil
 dafoe	9		n. (Dafoe)人名；(英)达福
 daft	5	dɑ:ft. dæft	a. 愚笨的, 癫狂的, 狂闹的
-dafter	10	dæftə	a. 傻的, 愚蠢的( daft的比较级 ); 十分愚蠢
+dafter	5	dæftə	a. 傻的, 愚蠢的( daft的比较级 ); 十分愚蠢
 daftly	10	'dɑ:ftlɪ	adv. 愚蠢地, 癫狂地
 daftness	10	dɑ:ftnəs	n. 愚笨, 癫狂
 dafydd	9		n. (Dafydd)人名；(英)戴维兹
@@ -128,7 +128,7 @@ dagga	10	'dæ^ә	n. 印度大麻
 dagger	5	'dægә	n. 匕首	vt. 用剑刺
 daggerboard	8	'dæ^әbɔ:d	n. [船]活动披水板,中插板
 daggerlike	10	'dæɡə,laɪk	a. 像短剑（或匕首）的, 短剑（或匕首）状的
-daggers	10	ˈdæɡəz	n. 匕首, 短剑( dagger的复数形式 )
+daggers	5	ˈdæɡəz	n. 匕首, 短剑( dagger的复数形式 )	n. 匕首	vt. 用剑刺
 daggings	10	'dæ^iŋz	(剪毛前从羊身上除下的)污毛, 结块污毛
 daggle	10	'dægl	vi. 在泥水中拖脏(或拖湿)	vt. 使肮脏
 daggled	10	,dæɡl	vi. 拖曳；拖脏	vt. 使肮脏
@@ -137,7 +137,7 @@ daglock	10	' dæ^,lɔk	n. (绵羊尾部的)粪污块毛
 dagmar	10	'dæɡmɑ:	n. 达格玛（女子名）
 dago	9	'deigәu	n. 意大利人, 西班牙人
 dagoba	10	'dɑ:^әbә	n. 舍利塔, 佛骨堂
-dagos	10	'deɪgəʊ	n. [亦作D-][俚语、贬义][复数]-gos, goes；拉丁人(尤指葡萄牙人、西班牙人或意大利人)	a. 意大利的；意大利人的
+dagos	9	'deɪgəʊ	n. [亦作D-][俚语、贬义][复数]-gos, goes；拉丁人(尤指葡萄牙人、西班牙人或意大利人)	a. 意大利的；意大利人的
 daguerreotype	7	dә'gerәutaip	n. 达盖尔银板照相法	v. 用达盖尔银板法照相
 daguerreotypist	9		n. 银版照相法 (daguerreotype的变形)
 dah	9	dɑ:	n. 短刀, 长划
@@ -147,7 +147,7 @@ dahamite	10	'dɑ:hәmait	纳卡钠闪微冈
 dahi	10	'dɑ:,hi	达希酸奶
 dahl	7		n. 达尔（人名）	达尔（地名, 在德国）	代赫勒（地名, 在沙特阿拉伯、也门）
 dahlia	7	'deiljә	n. 大丽花	[医] 大丽花, 大丽紫
-dahlias	10	ˈdeiljəz	n. 大丽花属( dahlia的名词复数 )
+dahlias	7	ˈdeiljəz	n. 大丽花属( dahlia的名词复数 )
 dahllite	10	'dɑ:lait	碳酸磷灰石, 磷酸钙石
 dahn	10	dɑ:n	渔具无线电浮标
 dahomean	9	dә'hәjmiәn	n. 达荷美人	a. 达荷美的
@@ -161,7 +161,7 @@ daiflon	10	'daiflɔn	聚三氟氯乙烯树脂
 daihatsu	9		n. 大发（汽车品牌）
 daikon	8	'daikәn	[日]萝卜
 dail	9	dail	n. 爱尔兰国会之下议院
-dailies	10	ˈdeiliz	n. 日报( daily的名词复数 ); （不寄宿的）仆人
+dailies	2	ˈdeiliz	n. 日报( daily的名词复数 ); （不寄宿的）仆人
 dailiness	9	'deilinis	n. 日常生活性质；生活的平淡普通方面
 daily	2	'deili	a. 每日的, 日常的	adv. 每日地, 日常地	n. 日报
 daily bread	3		每日的口粮;生计
@@ -184,30 +184,30 @@ daimon	10	'daimɔn	n. (=demon)恶魔, 邪神
 daimonic	10	dai'mɔnik	a. daimon的变形
 daimyo	10	'daimjәj	n. [史]大名(日本封建时代的大领主)
 daincha	10	'daintʃә	尖叶田菁
-daintier	10	ˈdeɪnti:ə	a. 精致的( dainty的比较级 ); 娇俏的; （指人）品位高雅的; 难以取悦的
+daintier	6	ˈdeɪnti:ə	a. 精致的( dainty的比较级 ); 娇俏的; （指人）品位高雅的; 难以取悦的
 daintily	8	'deintili	adv. 优美, 美味, 讲究
 daintiness	10	'deintinis	n. 优美, 美味, 过分讲究
 dainty	6	'deinti	a. 秀丽的；美味的；讲究的；挑剔的
 daiquiri	8	'daikiri	n. 代基里鸡尾酒
 daiquiris	10	daɪi:k'waɪərɪs	n. 台克利（鸡尾）酒( daiquiri的复数形式 )
-dairies	10	ˈdɛəriz	n. 牛奶场( dairy的名词复数 ); 乳品店
+dairies	4	ˈdɛəriz	n. 牛奶场( dairy的名词复数 ); 乳品店
 dairy	4	'dєәri	n. 牛奶公司, 乳品店, 乳牛场
 dairy cattle	4		奶牛
 dairy cow	4	ˈdɛəri kau	n. 乳牛，奶牛
 dairy farm	4		牛奶场
 dairy farmer	4	ˈdɛəri ˈfɑ:mə	奶农
 dairy farming	4	ˈdɛəri ˈfɑ:miŋ	乳品业，乳牛业，酪农业
-dairying	9	'deәriiŋ	n. 乳制品业
+dairying	4	'deәriiŋ	n. 乳制品业
 dairymaid	9	'dєәrimeid	n. 乳牛场的女工
-dairymaids	10	'deərɪmeɪd	n. 酪农场的女工；乳牛场的女工
+dairymaids	9	'deərɪmeɪd	n. 酪农场的女工；乳牛场的女工
 dairyman	9	'deәrimәn	n. 牛奶场男工, 牛奶及乳品商人, 牛奶场主
-dairymen	10	'deərɪmən	n. 乳牛场主, 乳品加工工人
+dairymen	9	'deərɪmən	n. 乳牛场主, 乳品加工工人
 dairywoman	10	'dεəri,wumən	n. 牛奶场女工
 dairywomen	10	'dεəri,wumən	n. 牛奶场女工
 dais	7	'deiis	n. 台, 讲台
 daises	10	ˈdeiisiz	n. 台, 讲台( dais的名词复数 )
 daishiki	10	dai'ʃi:ki	n. (黑人穿的)颜色花哨的短袖套衫
-daisies	10	ˈdeɪzi:z	n. 雏菊（花）( daisy的名词复数 ); 菊科植物; 非常新鲜; 精神饱满
+daisies	5	ˈdeɪzi:z	n. 雏菊（花）( daisy的名词复数 ); 菊科植物; 非常新鲜; 精神饱满
 daisy	5	'deizi	n. 雏菊, 一流人物	a. 第一流的
 daisy-chain	10	'deɪzi:tʃ'eɪn	菊花链
 daisybush	10	'deizibuʃ	雏菊木
@@ -233,7 +233,7 @@ daledh	10	'dɑ:let, -lәd	n. 希伯来文字母第四个
 dalek	6	'dɑ:lek	n. & adj.(英国广播公司科学幻想电视节目中机器人)戴立克(的)
 dalembertian	10	,dælә'beәʃәn	达兰伯算符
 daleminzite	10	'dælimin,zait	短柱硫银矿
-dales	10	deɪlz	n. <主英><诗>山谷( dale的复数形式 ); 翻山越谷; 到处
+dales	5	deɪlz	n. <主英><诗>山谷( dale的复数形式 ); 翻山越谷; 到处
 dalesman	10	'deilzmәn	n. <英>(尤指英格兰北部的)谷地人, 谷地山民
 dalesmen	10	'deɪlzmən	谷地山民
 daleth	10	'dɑ:let, -lәd	n. 希伯来文字母第四个
@@ -247,8 +247,8 @@ dallas	6	'dælәs	n. 达拉斯（美国城市）
 dalle	10	dæl	装饰板
 dalles	10	dælz	n. 峡谷的急流, 峡谷两侧的绝壁
 dalliance	8	'dæliәns	n. 调戏, 调情
-dallied	10	'dælɪd	v. 随随便便地对待( dally的过去式和过去分词 ); 不很认真地考虑; 浪费时间; 调情
-dallies	10	'dælɪz	v. 随随便便地对待( dally的第三人称单数 ); 不很认真地考虑; 浪费时间; 调情
+dallied	8	'dælɪd	v. 随随便便地对待( dally的过去式和过去分词 ); 不很认真地考虑; 浪费时间; 调情
+dallies	8	'dælɪz	v. 随随便便地对待( dally的第三人称单数 ); 不很认真地考虑; 浪费时间; 调情
 dallol	10	'deilɔl	宽干谷(尼日利亚)
 dalls	10	dɔ:lz	峡谷峭壁
 dally	8	'dæli	vi. 戏耍, 玩弄, 闲混	vt. 浪费
@@ -276,18 +276,18 @@ damage control	2	ˈdæmidʒ kənˈtrəul	损害管制
 damage limitation	3	ˈdæmidʒ ˌlimiˈteiʃən	n. 损害控制；损失控制
 damageability	10	,dæmidʒə'biləti	n. 可损坏力, 损坏承受力, 可承受损坏的能力
 damageable	10	'dæmidʒәbl	a. 易损害的
-damaged	5	'dæmidʒid	a. 被损坏的	[建] 损伤了的, 损坏了的
+damaged	2	'dæmidʒid	a. 被损坏的	[建] 损伤了的, 损坏了的
 damager	10	'dæmɪdʒə	演员
-damages	8		n. 赔偿金	[经] 损害赔偿; 伤害
-damaging	4	'dæmidʒiŋ	a. 破坏性的, 损害的
+damages	2		n. 赔偿金	[经] 损害赔偿; 伤害
+damaging	2	'dæmidʒiŋ	a. 破坏性的, 损害的
 damagingly	9	'dæmɪdʒɪŋlɪ	adv. 很, 非常地
 damant	10	'dæmәnt	硬石
 damar	8	'dæmә	[化] 达玛树脂	[医] 达玛脂
 damascene	9	'dæmәsi:n	a. 大马士革的, 大马士革人的	n. 大马士革人
-damascened	10	'dæməsi:n	a. 波纹的；颗粒状花纹的	vt. 加波纹	n. 波纹；颗粒状花纹
-damascenes	10	'dæməsi:n	a. 波纹的；颗粒状花纹的	vt. 加波纹	n. 波纹；颗粒状花纹
+damascened	9	'dæməsi:n	a. 波纹的；颗粒状花纹的	vt. 加波纹	n. 波纹；颗粒状花纹
+damascenes	9	'dæməsi:n	a. 波纹的；颗粒状花纹的	vt. 加波纹	n. 波纹；颗粒状花纹
 damascenine	10	'dæmә,si:nin	大马(士革)宁, 黑种草碱
-damascening	10	dæ'məsi:nɪŋ	大马士革钢生产法
+damascening	9	dæ'məsi:nɪŋ	大马士革钢生产法
 damascenone	10	'dæmәsinәun	大马酮(旧称突厥酮)
 damascus	6	dә'mæskәs	n. 大马士革
 damask	7	'dæmәsk	n. 花缎, 淡红色	a. 花缎的, 淡红色的	vt. 使织出花纹	vi. 织花纹
@@ -304,7 +304,7 @@ dame	4	deim	n. 夫人
 dame fortune	4		命运女人
 dame school	4	deɪm sku:l	n. 由老妇人主办的家庭小学
 damellite	10	'dæmlait	石英二长石
-dames	10	deɪmz	n. （在英国）夫人（一种封号）, 夫人（爵士妻子的称号）( dame的复数形式 ); 女人
+dames	4	deɪmz	n. （在英国）夫人（一种封号）, 夫人（爵士妻子的称号）( dame的复数形式 ); 女人
 damfool	10	'dæm'fu:l	n. 大傻瓜	a. 非常愚蠢的
 damian	5		n. 达米安（男子名）
 damien	7		n. 达米安（“天魔”片中撒旦之子的名字）
@@ -314,9 +314,9 @@ damkjernite	10	'dæmkjәnait	辉云碱煌岩
 dammara	10	'dæmәrә	贝壳杉
 dammarane	10	'dæmәrein	达玛烷
 damme	9		达默（地名）
-dammed	9		vt. 用水坝阻止（dam的过去式与过去分词形式）
+dammed	4		vt. 用水坝阻止（dam的过去式与过去分词形式）
 dammed-up	10	'dæmd'ʌp	拦蓄
-damming	8	'dæmiŋ	n. 修筑隔墙；筑坝
+damming	4	'dæmiŋ	n. 修筑隔墙；筑坝
 dammit	7	'dæmit	int. 该死, 真他妈的
 damn	4	dæm	n. 一点, 诅咒, 丝毫	interj. 该死, 该死的	vt. 诅咒, 罚...下地狱	vi. 指责, 谴责, 骂...该死, 证明...有罪
 damn all	4	dæm ɔ:l	<口>根本没有, 一点也不
@@ -328,14 +328,14 @@ damnably	9	'dæmnәbli	adv. 可恨地, 厉害地
 damnation	7	dæm'neiʃәn	n. 非难, 被罚下地狱, 诅咒	interj. 糟了, 该死, 完了
 damnatory	10	'dæmnәtәri	a. 该咒的, 指责的, 罚下地狱的
 damndest	9	'dæmdist	[口语]	a. damned 的最高级；非凡的, 异常的；最令人惊奇的	n. 全力, 最大的努力；最好；最大限度
-damned	5	dæmd	a. 可恶的, 该死的	adv. 非常
+damned	4	dæmd	a. 可恶的, 该死的	adv. 非常
 damnedest	8	'dæmdist	n. 最大的努力
 damnification	10	.dæmnifi'keiʃәn	n. 加害, 损害	[法] 损伤, 损害, 伤害
 damnify	10	'dæmnifai	vt. 加害, 损害	[法] 损伤, 损害, 伤害
-damning	7	'dæmiŋ	n. 诅咒	a. 受永罚的, 毁灭的, 咒骂的
+damning	4	'dæmiŋ	n. 诅咒	a. 受永罚的, 毁灭的, 咒骂的
 damningly	10	'dæmɪŋlɪ	adv. 定罪地, 导致定罪地
 damningness	10	'dæmɪŋnes	n. 定罪
-damns	10	dæmz	n. 一点点, 丝毫( damn的名词复数 )	v. 诅咒( damn的第三人称单数 ); 严厉批评; 罚…入地狱受罪; 使彻底失败
+damns	4	dæmz	n. 一点点, 丝毫( damn的名词复数 )	v. 诅咒( damn的第三人称单数 ); 严厉批评; 罚…入地狱受罪; 使彻底失败
 damnum	10	'dæmnәm	n. [律]损失,损害
 damoclean	10	.dæmә'kli:әn	a. 达摩克利斯的, 危险临头的
 damocles	9	'dæmәkli:z	n. 达摩克利斯
@@ -348,28 +348,28 @@ damp course	3	dæmp kɔː(r)s	n. 防湿层
 damp down	3		封住;给…泼冷水
 damp off	3		腐败, 枯萎
 damp-dry	10	'dæmp'drai	vt. 使半干	a. 半干的
-damped	8		a. 被窒息的；阻尼的；衰减的
+damped	3		a. 被窒息的；阻尼的；衰减的
 dampen	5	'dæmpәn	vt. 弄湿, 使沮丧	vi. 变湿, 丧气
-dampened	8	ˈdæmpənd	v. 使湿( dampen的过去式和过去分词 ); 抑制; 控制; 减弱（感情、反应等）
+dampened	5	ˈdæmpənd	v. 使湿( dampen的过去式和过去分词 ); 抑制; 控制; 减弱（感情、反应等）
 dampener	9		[机] 缓冲器
-dampening	9		[化] 回潮
-dampens	10	ˈdæmpənz	v. 使湿( dampen的第三人称单数 ); 抑制; 控制; 减弱（感情、反应等）
-damper	7	'dæmpә	n. 令人扫兴的人, 增湿器, 阻尼器	[化] 减震器
-dampers	10	'dæmpəz	n. （钢琴的）制音器( damper的复数形式 ); 减震器; （火炉等的）风门; 使人扫兴的人（事）
-damping	8	'dæmpiŋ	n. 阻尼, 衰减, 减幅	[计] 衰减; 阻尼
+dampening	5		[化] 回潮
+dampens	5	ˈdæmpənz	v. 使湿( dampen的第三人称单数 ); 抑制; 控制; 减弱（感情、反应等）
+damper	3	'dæmpә	n. 令人扫兴的人, 增湿器, 阻尼器	[化] 减震器
+dampers	3	'dæmpəz	n. （钢琴的）制音器( damper的复数形式 ); 减震器; （火炉等的）风门; 使人扫兴的人（事）
+damping	3	'dæmpiŋ	n. 阻尼, 衰减, 减幅	[计] 衰减; 阻尼
 damping-off	10	'dæmpiŋ'ɔf	n. 猝倒病
 dampish	10	'dæmpiʃ	a. 含湿气的, 稍湿的
 damply	9	'dæmpli	adv. 潮湿地, 衰减地
 dampness	7		[建] 湿度, 潮湿
 dampproof	10	'dæmppru:f	a. 防湿的
-damps	10	dæmps	v. 使潮湿( damp的第三人称单数 ); 减弱; 抑制; 使沮丧
+damps	3	dæmps	v. 使潮湿( damp的第三人称单数 ); 减弱; 抑制; 使沮丧
 damsel	7	'dæmzәl	n. 少女, 闺女
 damselfish	9	'dæmzel,fiʃ	n. 小热带鱼
 damselfly	9	'dæmzәflai	n. 蜻蜓
-damsels	10	ˈdæmzəlz	n. 少女( damsel的复数形式 ); 未婚女子; 落难女子; 需要男人帮助的女子
+damsels	7	ˈdæmzəlz	n. 少女( damsel的复数形式 ); 未婚女子; 落难女子; 需要男人帮助的女子
 damsite	10	'dæmsait	n. 水库所在地
 damson	8	'dæmzәn	n. 布拉斯李子, 布拉斯李树
-damsons	10	ˈdæmznz	n. 西洋李子树( damson的复数形式 ); 深紫色
+damsons	8	ˈdæmznz	n. 西洋李子树( damson的复数形式 ); 深紫色
 damyankee	10	,dæm'jæŋki	n. [美国南部俚语]北方佬
 dan	4	dæn	n. 段(柔道、围棋运动员的等级)	[建] 小车, 空中吊运车, 杓
 dana	5		n. 美国德纳（美国汽车公司）
@@ -393,20 +393,20 @@ dance off	2		跳着舞走开;因跳舞而失去
 dance orchestra	4	dɑ:ns ˈɔ:kistrə	伴舞乐队
 dance upon nothing	2		被绞死
 danceable	9	'dɑ:nseɪbl	a. （指音乐）适合跳舞的
-danced	10	dɑ:nst	v. 跳舞( dance的过去式和过去分词 ); 手舞足蹈; 摇晃; 跳跃
+danced	2	dɑ:nst	v. 跳舞( dance的过去式和过去分词 ); 手舞足蹈; 摇晃; 跳跃
 dancer	3	'dɑ:nsә	n. 舞蹈演员, 跳舞者
-dancers	10	'dɑ:nsəz	n. 跳舞者, 舞蹈演员( dancer的复数形式 )
+dancers	3	'dɑ:nsəz	n. 跳舞者, 舞蹈演员( dancer的复数形式 )
 dancery	10	'dænsәri	n. 舞厅
 dancette	10	dɑ:n'set	(=chevron molding)[建]曲折饰
 dancetty	10	dæn'seti	a. (纹章上的线条)锯齿形的
-dancing	4	'dænsiŋ	n. 舞蹈	[建] 跳动的
-dancing partner	4	ˈdænsɪŋ ˈpɑ:tnə	舞伴
-dancing school	4	ˈdænsɪŋ sku:l	舞蹈学校
+dancing	2	'dænsiŋ	n. 舞蹈	[建] 跳动的
+dancing partner	2	ˈdænsɪŋ ˈpɑ:tnə	舞伴
+dancing school	2	ˈdænsɪŋ sku:l	舞蹈学校
 dandelion	7	'dændilaiәn	n. 药蒲公英	[化] 蒲公英
-dandelions	10	'dændɪlaɪənz	n. 蒲公英( dandelion的复数形式 )
+dandelions	7	'dændɪlaɪənz	n. 蒲公英( dandelion的复数形式 )	n. 药蒲公英	[化] 蒲公英
 dander	8	'dændә	n. 头皮屑	[医] 皮屑
 dandiacal	10	dæn'daiәkәl	a. 花花公子似的, 时髦的
-dandies	10	ˈdændiz	n. 注意衣着修饰的人, 油头粉面的人, 花花公子( dandy的名词复数 )
+dandies	7	ˈdændiz	n. 注意衣着修饰的人, 油头粉面的人, 花花公子( dandy的名词复数 )
 dandification	10	,dændifi'keiʃən	n. dandify的变形
 dandified	10	'dændifaid	a. 打扮得华丽的
 dandifies	10	ˈdændɪfaɪdz	v. （常贬）像花花公子的( dandified的现在分词 )
@@ -414,9 +414,9 @@ dandify	10	'dændifai	vt. 使像花花公子, 使浮华
 dandifying	10	ˈdændɪfaɪdɪŋ	v. （常贬）像花花公子的( dandified的过去分词 )
 dandiprat	10	'dændipræt	n. 侏儒, 头脑幼稚者(亦作dandyprat)
 dandle	9	'dændl	vt. 抱着逗弄, 宠, 娇养
-dandled	10	'dænd(ə)l	vt. 抱着逗弄；娇养
-dandles	10	'dænd(ə)l	vt. 抱着逗弄；娇养
-dandling	10	'dænd(ə)l	vt. 抱着逗弄；娇养
+dandled	9	'dænd(ə)l	vt. 抱着逗弄；娇养
+dandles	9	'dænd(ə)l	vt. 抱着逗弄；娇养
+dandling	9	'dænd(ə)l	vt. 抱着逗弄；娇养
 dandriff	10	'dændrɪf	n. 头皮屑, 头垢
 dandruff	8	'dændræf	n. 头皮屑	[医] 皮屑(尤指头皮屑)
 dandy	7	'dændi	n. 花花公子	a. 服装浮华的, 极好的
@@ -435,15 +435,15 @@ dangerless	10	'deɪndʒəlɪs	a. 无危险的；脱离危险的
 dangerous	2	'deindʒәrәs	a. 危险的	[法] 危险的, 危害的
 dangerously	5		adv. 危险, 不安全
 dangerousness	8	'deɪndʒərəsnəs	n. 危险
-dangers	10	ˈdeindʒəz	n. 危险( danger的复数形式 ); 可能造成损伤、疼痛等的人或物; 危险因素; 危害
+dangers	2	ˈdeindʒəz	n. 危险( danger的复数形式 ); 可能造成损伤、疼痛等的人或物; 危险因素; 危害
 dangle	4	'dæŋgl	vi. 摇晃地悬挂着, 追求	vt. 使摇晃地悬挂	n. 悬垂
 dangle after	4		追求, 尾随
 dangle-berry	10	'dæŋɡl,berɪ	n. 蓝越橘；蓝越橘的果实
 dangle-dolly	10	'dæŋ^l,dɔli	n. (装饰用的)小娃娃
-dangled	10	ˈdæŋgəld	v. 悬吊着( dangle的过去式和过去分词 ); 摆动不定; 用某事物诱惑…; 吊胃口
+dangled	4	ˈdæŋgəld	v. 悬吊着( dangle的过去式和过去分词 ); 摆动不定; 用某事物诱惑…; 吊胃口
 dangler	10	'dæŋglә	n. 吊着晃来晃去的东西, 耳环, 追逐女人的男人
-dangles	10	ˈdæŋgəlz	v. 悬吊着( dangle的第三人称单数 ); 摆动不定; 用某事物诱惑…; 吊胃口
-dangling	8		[计] 悬挂的, 悬浮的, 悬摆的
+dangles	4	ˈdæŋgəlz	v. 悬吊着( dangle的第三人称单数 ); 摆动不定; 用某事物诱惑…; 吊胃口
+dangling	4		[计] 悬挂的, 悬浮的, 悬摆的
 dangly	9	'dæŋ^li	a. 悬摆的, 摆晃的
 danie	9		n. 丹尼（男子名）
 daniel	4	'dænjәl	n. 丹尼尔（男子名）
@@ -500,7 +500,7 @@ dapple	8	'dæpl	n. 斑纹, 花斑	a. 有斑纹的	v. (使)起斑纹
 dapple-gray	10	'dæplɡr'eɪ	adj. 灰地儿而有棕色斑纹的
 dapple-grey	10	'dæplɡr'eɪ	adj. 有深灰色斑纹的（马）
 dappled	7	'dæpld	a. 斑纹的, 花斑的
-dappling	10	'dæp(ə)l	n. 斑纹；花马	a. 有斑纹的	vt. 使有斑点	vi. 起斑纹
+dappling	8	'dæp(ə)l	n. 斑纹；花马	a. 有斑纹的	vt. 使有斑点	vi. 起斑纹
 dar	8		abbr. 美国革命女儿会（Daughters of the American Revolution）
 dara	8		n. 达拉（女子名）
 daranide	10	dɑ:'rænaid	二氯磺酰胺, 二氯苯磺胺(商品名, 降眼压药)
@@ -518,17 +518,17 @@ dare to do	3		敢于(做)...
 dare-devil	10	'deədev(ə)l	n. 铤而走险的人, 蛮勇的人	a. 蛮勇的, 不怕死的
 daredevil	7	'dєә.devәl	n. 铤而走险的人, 蛮勇的人	a. 蛮勇的, 不怕死的
 daredevilry	10	'deә,devəlri	n. 胆大妄为, 蛮干
-daredevils	10	ˈdeəˌdevəlz	n. 蛮勇的人( daredevil的复数形式 ); 冒失鬼; 胆大妄为; 蛮干
+daredevils	7	ˈdeəˌdevəlz	n. 蛮勇的人( daredevil的复数形式 ); 冒失鬼; 胆大妄为; 蛮干
 daredeviltry	10	'deә,devəltri	n. 胆大妄为, 蛮干
 dareful	10	'deәf?l	a. 大胆的,勇敢的, 鲁莽的
-dares	10	dɛəz	v. 敢( dare的第三人称单数 ); 敢做; 激（某人做某事）; 问（某人）有没有胆量（做某事）
+dares	3	dɛəz	v. 敢( dare的第三人称单数 ); 敢做; 激（某人做某事）; 问（某人）有没有胆量（做某事）
 daresay	7	'deә'sei	vi.vt. (仅用于主语为I时,后加宾语从句)(我)想, 也许
 darfur	10	dɑ:'fuə	n. 达尔富尔（苏丹地名）
 darg	10	'dɑ:ɡ	n. 一天的工作
 dari	10	'dɑ:ri:	n. 达里语（现代波斯语的一种）
 daric	10	'dærɪk	n. 达里克（古波斯的金币）
 darien	10	'dɑ:ri,en	n. 达连湾（加勒比海最南部的海湾）
-daring	5	'dєәriŋ	a. 大胆的
+daring	3	'dєәriŋ	a. 大胆的
 daringly	8		adv. 毅然地；大胆地
 daringness	10	ˊdєәriŋnis	n. 胆大;勇敢;蛮横
 dario	9		达里奥（人名）
@@ -553,18 +553,18 @@ dark-horse	10	dɑ:k hɔ:s	n. 黑马（意外得胜者）
 darke	4		[人名] [英格兰人姓氏] 达克 Dark的变体
 darken	5	'dɑ:kn	vt. 弄暗, 使模糊	vi. 暗下来, 颜色变深
 darkened	5	'da:kənd	v. 变暗, 转黑
-darkening	7	'dɑ:kәniŋ	暗色化
-darkens	10	ˈdɑ:kənz	v. （使）变暗( darken的第三人称单数 ); 再不要跨进我的门槛, 再不许踏进我的家门
+darkening	5	'dɑ:kәniŋ	暗色化
+darkens	5	ˈdɑ:kənz	v. （使）变暗( darken的第三人称单数 ); 再不要跨进我的门槛, 再不许踏进我的家门
 darkey	10	'dɑ:ki	n. <蔑>黑人
 darkie	9	ˈdɑ:ki	n. 轻蔑黑人的称呼
-darkies	10	'dɑːkɪ	n. 黑人, 黑家伙
+darkies	9	'dɑːkɪ	n. 黑人, 黑家伙
 darkish	9	'dɑ:kiʃ	a. 微暗的, 浅黑的
 darkle	10	'dɑ:kl	vi. 潜藏暗中, 变朦胧, 变暗
 darkling	9	'dɑ:kliŋ	adv. 在暗中	a. 黑暗的, 神秘莫测的
 darkly	6	'dɑ:kli	adv. 暗, 黑, 呈黑
 darkness	3	'dɑ:knis	n. 黑暗, 暗, 深色, 隐密, 模糊, 无知
 darkroom	7	'dɑ:krum	n. 暗房	[医] 暗室
-darkrooms	10	ˈdɑ:kru:mz	n. （冲洗胶片的）暗室( darkroom的复数形式 )
+darkrooms	7	ˈdɑ:kru:mz	n. （冲洗胶片的）暗室( darkroom的复数形式 )
 darksome	10	'dɑ:ksәm	a. 微暗的, 阴暗的, 阴沉的
 darktown	10	'dɑ:ktaʊn	n. 城市中的黑人区
 darky	9	'dɑ:ki	n. 黑人
@@ -574,20 +574,20 @@ darley	9		n. (Darley)人名；(英)达利
 darling	3	'dɑ:liŋ	n. 亲爱的, 可爱的人, 可爱的物	a. 可爱的, 亲爱的
 darling range	3	'dɑ:liŋ	达令山脉(澳大利亚东南沿海山脉)
 darling river	3		达令河(澳大利亚东南部河流)
-darlings	10	ˈdɑ:liŋz	n. （用作称呼）亲爱的( darling的复数形式 ); 心爱的人; 倍受宠爱的人; 亲切友好的的人
+darlings	3	ˈdɑ:liŋz	n. （用作称呼）亲爱的( darling的复数形式 ); 心爱的人; 倍受宠爱的人; 亲切友好的的人
 darlington	2		[计] 达林顿
 darmstadt	9	'dɑ:mstæt	达姆施塔特[德意志联邦共和国中部城市]
 darmstadtium	10	'dɑ:mʃtætɪəm	钅达（第110号元素）▽
 darn	6	dɑ:n	n. 织补	v. 织补
 darndest	9	'dɑ:ndist	a. [俚语]难以置信的, 真厉害的
-darned	7	dɑ:nd	a. 岂有此理的, 可恨的	adv. 岂有此理地, 可恨地
+darned	6	dɑ:nd	a. 岂有此理的, 可恨的	adv. 岂有此理地, 可恨地
 darnedest	9		该死	十足（darnedest的最高级）
 darnel	10	'dɑ:nәl	n. 毒麦
 darnell	8		n. (Darnell)人名；(英、瑞典)达内尔
 darner	10	'dɑ:nә	n. 缝补的人, 缝补针, 缝补台
-darning	10	'dɑ:niŋ	n. 织补物
+darning	6	'dɑ:niŋ	n. 织补物
 darnley	8	'dɑ:nli	达恩利(姓氏)
-darns	10	dɑ:nz	n. 织补之处( darn的名词复数 )	v. 织补（衣物）( darn的第三人称单数 ); 见鬼（婉辞, 与damn同义, 表示生气或恼怒）
+darns	6	dɑ:nz	n. 织补之处( darn的名词复数 )	v. 织补（衣物）( darn的第三人称单数 ); 见鬼（婉辞, 与damn同义, 表示生气或恼怒）
 darobokka	10	,dærә'bɔkә	n. (埃及和北非用两手打的)手鼓
 darrell	9	'dærәl	n. 达雷尔（男子名）
 darren	5	'dærən	n. 达伦（男子名）
@@ -597,11 +597,11 @@ darso	10	'dɑ:sәu	矮红高粱
 dart	5	dɑ:t	n. 飞镖, 投射	vt. 投射	vi. 疾走, 突进
 dart board	5		飞镖靶；飞镖板
 dartboard	9	'dɑ:tbɔ:d	n. 掷镖的圆靶
-dartboards	10	ˈdɑ:tbɔ:dz	n. 掷镖的圆靶( dartboard的复数形式 )
-darted	10	dɑ:tid	v. 投掷, 投射( dart的过去式和过去分词 ); 向前冲, 飞奔
+dartboards	9	ˈdɑ:tbɔ:dz	n. 掷镖的圆靶( dartboard的复数形式 )
+darted	5	dɑ:tid	v. 投掷, 投射( dart的过去式和过去分词 ); 向前冲, 飞奔
 darter	8	'dɑ:tә	n. 突进者, 突进物
 dartford	7		n. 达特福德
-darting	8	dɑ:tɪŋ	v. 投掷, 投射( dart的现在分词 ); 向前冲, 飞奔
+darting	5	dɑ:tɪŋ	v. 投掷, 投射( dart的现在分词 ); 向前冲, 飞奔
 dartist	10	'dɑ:tist	n. 玩掷镖游戏者
 dartle	10	'dɑ:tl	v. 连射, 不断急速移动, 不断伸缩
 dartmoor	7	'dɑ:tmuә	(英国 Devon 郡的)达特姆尔高原
@@ -628,14 +628,14 @@ dash off	4		匆忙完成
 dash out	4		冲出, 删去
 dash with	4		v. 搀加
 dashboard	6	'dæʃbɒ:d	n. 仪表板, 挡泥板
-dashboards	10	ˈdæʃbɔ:dz	n. 仪表板( dashboard的复数形式 )
-dashed	7	dæʃt	n. 虚线
+dashboards	6	ˈdæʃbɔ:dz	n. 仪表板( dashboard的复数形式 )	n. 仪表板, 挡泥板
+dashed	4	dæʃt	n. 虚线
 dasheen	10	,dæ'ʃi:n	n. (=taro)[植]芋, 芋头
 dasher	9	'dæʃә	n. 猛冲者, 精力充沛的人, 搅拌装置
-dashes	10	dæʃiz	n. 破折号( dash的名词复数 ); 匆忙; 少许; 猛冲	v. 冲, 猛冲( dash的第三人称单数 ); 猛掷, （使）猛撞; 匆匆地写或画; 打碎
+dashes	4	dæʃiz	n. 破折号( dash的名词复数 ); 匆忙; 少许; 猛冲	v. 冲, 猛冲( dash的第三人称单数 ); 猛掷, （使）猛撞; 匆匆地写或画; 打碎
 dashi	9	'dɑ:ʃi:	n. (用狐鲣鱼干煮的)鱼汤
 dashiki	9	dɑ:'ʃi:ki	n. (黑人穿的)颜色花哨的短袖套衫
-dashing	7	'dæʃiŋ	a. 闯劲足的, 有力的
+dashing	4	'dæʃiŋ	a. 闯劲足的, 有力的
 dashingly	9		adv. 时髦地；华丽地；精力充沛地
 dashkessanite	10	,dæʃkә'sæ,nait	氯闪石
 dashpot	10	'dæʃ,pɔt	n. 减震器, 阻尼延迟器	[计] 活塞阻尼器, 阻尼延迟器
@@ -654,7 +654,7 @@ data	1	'deitә	pl. 资料, 数据	[计] 数据; DOS内部命令:用于显示或�
 data capture	2	ˈdeitə ˈkæptʃə	n. 数据捕捉
 data conversion	3	ˈdeitə kənˈvə:ʃən	数据变换
 data input device	3	ˈdeitə ˈinput diˈvais	数据输入装置
-data mining	4	ˈdeitə ˈmaɪnɪŋ	数据挖掘
+data mining	2	ˈdeitə ˈmaɪnɪŋ	数据挖掘
 data rate	1	ˈdeitə reit	数据率
 data screen	2		n. 资料荧幕
 data series in	1		数据系列在
@@ -687,18 +687,18 @@ date stone	1		un. 枣核
 date to	1		从…就开始有,始于,追溯到
 dateable	10	'deitәbl	a. 可确定时代(年代)的
 datebook	8	'deitbuk	记事册(记载重要日期、约会等)
-dated	6	'deitid	a. 有日期的, 陈旧的
+dated	1	'deitid	a. 有日期的, 陈旧的
 dateless	9	'deitlis	a. 无日期的, 无限期的, 远古的, 经住时间考验的, 无伴侣的
 dateline	8		n. 日期
-datelined	10	'deɪtlaɪn	n. 国际日期变更线；报纸写明的发稿日期及地址；新闻电头
-datelines	10	'deɪtlaɪn	n. 国际日期变更线；报纸写明的发稿日期及地址；新闻电头
-datelining	10	'deɪtlaɪn	n. 国际日期变更线；报纸写明的发稿日期及地址；新闻电头
+datelined	8	'deɪtlaɪn	n. 国际日期变更线；报纸写明的发稿日期及地址；新闻电头
+datelines	8	'deɪtlaɪn	n. 国际日期变更线；报纸写明的发稿日期及地址；新闻电头
+datelining	8	'deɪtlaɪn	n. 国际日期变更线；报纸写明的发稿日期及地址；新闻电头
 datemark	10	'deitmɑ:k	n. 日戳
 datemycin	10	deit'maisin	时代霉素
 dater	10	'deitә	n. 日期戳子	[经] 日期戳
-dating	4	'deitiŋ	[计] 记日期的	[经] 注明日期
-dating agency	4	ˈdeitiŋ ˈeidʒənsi	<英>婚姻介绍所
-dating service	4		约会服务
+dating	1	'deitiŋ	[计] 记日期的	[经] 注明日期
+dating agency	1	ˈdeitiŋ ˈeidʒənsi	<英>婚姻介绍所
+dating service	1		约会服务
 datival	10	dei'taivәl	a. 与格的
 dative	10	'deitiv	a. 与格的	n. 与格, 与格语
 datsun	9		大产牌汽车
@@ -707,11 +707,11 @@ datum	8	'deitәm	n. 论据, 材料, 资料, 已知数	[医] 材料, 资料, 论�
 datura	10	dә'tjuәrә	n. 曼陀罗属植物	[化] 曼陀罗属
 daub	7	dɒ:b	v. 涂抹, 乱画, 弄脏	n. 污迹, 劣画
 daube	10	dәjb	<法> n.炖肉(尤指牛肉)
-daubed	10	dɔ:bd	v. 涂抹( daub的过去式和过去分词 )
+daubed	7	dɔ:bd	v. 涂抹( daub的过去式和过去分词 )	v. 涂抹, 乱画, 弄脏	n. 污迹, 劣画
 dauber	9	'dɒ:bә	n. 涂抹者, 拙劣的画匠, 涂抹工具
 daubery	10	'dɔ:bərɪ	艺术性不高的画
 daubry	10	'dɔ:bri	n. =daubery
-daubs	10	dɔ:bz	v. 涂抹( daub的第三人称单数 )
+daubs	7	dɔ:bz	v. 涂抹( daub的第三人称单数 )	v. 涂抹, 乱画, 弄脏	n. 污迹, 劣画
 daubster	8	'dɒ:bstә	n. 拙劣的画匠
 dauby	10	'dɒ:bi	a. 粘性的, 乱涂的
 dauerlauf	10	'dauәlɔ:f	持续跑长跑, 长距离速度滑雪
@@ -726,11 +726,11 @@ daughterly	10	'dɒ:tәli	a. 女儿的, 女儿似的
 daughters-in-law	@daughter-in-law
 dauk	10	dɔ:k	n. 砂质粘土
 daunt	7	dɒ:nt	vt. 威吓, 难倒, 使气馁
-daunted	10	dɔ:ntid	v. 使（某人）气馁, 威吓( daunt的过去式和过去分词 )
+daunted	7	dɔ:ntid	v. 使（某人）气馁, 威吓( daunt的过去式和过去分词 )
 daunting	5	'dɒ:ntiŋ	a. 使人畏缩的
 dauntingly	9	'dɔːntɪŋlɪ	adv. 令人生畏地；吓人地
 dauntless	8	'dɒ:ntlis	a. 不屈不挠的, 大胆的
-daunts	10	dɔ:nts	v. 使（某人）气馁, 威吓( daunt的第三人称单数 )
+daunts	7	dɔ:nts	v. 使（某人）气馁, 威吓( daunt的第三人称单数 )
 dauphin	8	'dɒ:fin	n. (法国)皇太子
 dauphine	10	'dɔ:fi:n,-fin	n. [法史]王太子的妻子,王妃
 dauphiness	10	'dɒ:finis	n. (法国)皇太子妃
@@ -772,10 +772,10 @@ davyne	10	deɪ'vaɪn	钾钙霞石
 daw	9	dɒ:	n. 寒鸦
 dawa	9	'dɑ:wɑ:	[地名] [加纳] 达瓦
 dawdle	7	'dɒ:dl	v. 游手好闲, 混日子
-dawdled	10	ˈdɔ:dld	v. 混（时间）( dawdle的过去式和过去分词 )
+dawdled	7	ˈdɔ:dld	v. 混（时间）( dawdle的过去式和过去分词 )
 dawdler	10	'dɒ:dlә	n. 游手好闲的人, 懒人	[法] 游手好闲的人, 懒人
-dawdles	10	ˈdɔ:dlz	v. 混（时间）( dawdle的第三人称单数 )
-dawdling	10	'dɔ:dliŋ	a. 闲逛的, 懒散的
+dawdles	7	ˈdɔ:dlz	v. 混（时间）( dawdle的第三人称单数 )
+dawdling	7	'dɔ:dliŋ	a. 闲逛的, 懒散的
 dawe	9		n. (Dawe)人名；(英)道
 dawes	8	dɔ:z	道斯(①姓氏 ②Charles Gates, 1865-1951, 美国律师及财政家, 于1925-1929 任美国副总统
 dawg	10	dɔ:^	n. <口>狗
@@ -788,9 +788,9 @@ dawn horse	4		=eohippus
 dawn on	4		被理解
 dawn star	4		黎明之星
 dawn-to-dusk	10	dɔ:n tu: dʌsk	n. 从早到晚
-dawned	10	dɔ:nd	v. 破晓( dawn的过去式和过去分词 ); （天）刚亮; 开始出现; 变得明朗
-dawning	8	'dɒ:niŋ	n. 拂晓, 黎明
-dawns	10	dɔ:nz	n. 黎明( dawn的名词复数 ); 开端; 天亮; （破晓时的）晨空	v. 破晓( dawn的第三人称单数 ); （天）刚亮; 开始出现; 变得明朗
+dawned	4	dɔ:nd	v. 破晓( dawn的过去式和过去分词 ); （天）刚亮; 开始出现; 变得明朗
+dawning	4	'dɒ:niŋ	n. 拂晓, 黎明
+dawns	4	dɔ:nz	n. 黎明( dawn的名词复数 ); 开端; 天亮; （破晓时的）晨空	v. 破晓( dawn的第三人称单数 ); （天）刚亮; 开始出现; 变得明朗
 dawson	4	'dɔ:sn	n. 道森（加拿大西北部城市）
 dawt	10	dɔ:t, dɔt	vt.<苏格兰>爱抚,抚摸
 dax	9		n. 达克斯（法国西南部一座城市）
@@ -827,7 +827,7 @@ day return	1	dei riˈtə:n	n. 即日来回票
 day school	1		n. 走读学校
 day student	1		走读生
 day to day	1		adv. 天天
-day trading	3	dei ˈtreɪdɪŋ	当日交易
+day trading	1	dei ˈtreɪdɪŋ	当日交易
 day trip	1	dei trip	n. 当日往返的短途旅行
 day-boarder	10	'dei,bɔ:dә(r)	n. 寄膳走读生
 day-bug	10	'dei,bʌɡ	n. [学生俚语]=day boy
@@ -851,10 +851,10 @@ dayboy	10	'deɪbɔɪ	n. （寄宿学校的）走读生
 daybreak	7	'deibreik	n. 黎明
 daycare	5	'deikεә	n. 日托；日间照管儿童
 daydream	7	'deidri:m	n. 白日梦	vi. 做白日梦
-daydreamed	10	ˈdeɪˌdri:md	v. 想入非非, 空想( daydream的过去式和过去分词 )
+daydreamed	7	ˈdeɪˌdri:md	v. 想入非非, 空想( daydream的过去式和过去分词 )
 daydreamer	10	'deidri:mә	n. 空想家
-daydreaming	9		v. 空想；做白日梦（daydream的ing形式）
-daydreams	10	ˈdeɪˌdri:mz	n. 白日梦( daydream的复数形式 )	v. 想入非非, 空想( daydream的第三人称单数 )
+daydreaming	7		v. 空想；做白日梦（daydream的ing形式）
+daydreams	7	ˈdeɪˌdri:mz	n. 白日梦( daydream的复数形式 )	v. 想入非非, 空想( daydream的第三人称单数 )
 daydreamy	10	'deɪdri:mɪ	adj. 白日梦的，幻想的
 dayfly	10	'deiflai	n. 蜉蝣
 daylength	10	'deɪleŋθ	昼长
@@ -868,7 +868,7 @@ daylong	10	'deilɒŋ	a. 终日的, 一整天的	adv. 终日, 一整天
 daymare	10	'deimeә(r)	n. 昼魇,恶梦般的经历
 daypack	8	'deɪpæk	n. （旅游、装书等用的）小背包
 dayroom	8		n. 休息室, 娱乐室
-days	10	deiz	n. 一生, 时期	adv. 每天, 在白天
+days	1	deiz	n. 一生, 时期	adv. 每天, 在白天
 dayschool	10	ˊdeiskuːl	日校
 dayside	10	'deisaid	n. (行星)的光面
 daysman	10	'deizmәn	n. 仲裁人, 调解人
@@ -889,9 +889,9 @@ dazedly	9		adv. 头昏眼花地, 眼花缭乱地, 茫然地
 dazedness	10	'deizidnis	n. daze的变形
 dazibao	10	'dɑ:dzi'baj	<汉> n.大字报
 dazzle	6	'dæzl	v. (使)眼花, 炫耀	n. 耀眼
-dazzled	9		a. 目眩的；眼花撩乱的
+dazzled	6		a. 目眩的；眼花撩乱的
 dazzler	9		n. 引人注目的人
-dazzles	10	ˈdæzlz	n. 耀眼, 令人赞叹的东西( dazzle的名词复数 )	v. 使目眩( dazzle的第三人称单数 ); 使惊异不已; 炫耀, 迷惑
+dazzles	6	ˈdæzlz	n. 耀眼, 令人赞叹的东西( dazzle的名词复数 )	v. 使目眩( dazzle的第三人称单数 ); 使惊异不已; 炫耀, 迷惑
 dazzling	5	'dæzliŋ	a. 眼花缭乱的, 耀眼的
 dazzlingly	8		adv. 耀眼地；灿烂地
 dazzly	10	ˊdæzli	受强光而目眩,闪耀,使迷惑,闪光
@@ -908,7 +908,7 @@ dce	7		[计] 数据电路终端设备, 数据通信设备
 dcf	8		[医] 直接离心浮选[法]
 dci	9		[计] 直接通道接口
 dcm	8		abbr. 资料通信多工器；扩张型心肌病；直流电源（Direct-Current Main）
-dcs	7		[计] 分布式计算机系统
+dcs	3		[计] 分布式计算机系统
 ]=])
 B("dd", [=[
 dd	8		神学博士	[计] 数据定义, 数据词典, 磁盘驱动器, 双密度
@@ -981,12 +981,12 @@ deacidize	10	di:'æsidaiz	还原, 脱氧
 deacon	6	'di:kәn	n. 副主祭, 执事, 行会会长	vt. 朗读, 摆得好看些
 deaconess	8	'di:kәnis	n. 女执事, 牧师的女助手
 deaconry	10	'di:kәnri	n. [宗]执事,会长之职位
-deacons	10	ˈdi:kənz	n. 执事( deacon的复数形式 )
+deacons	6	ˈdi:kənz	n. 执事( deacon的复数形式 )	n. 副主祭, 执事, 行会会长	vt. 朗读, 摆得好看些
 deaconship	10	'di:kənʃɪp	n. 执事, 会长的职位
 deactivate	7	di:'æktiveit	vt. 撤消遣散, 复员, 使无效, 使不活动
-deactivated	10	di:'æktɪveɪtɪd	v. 解除动员( deactivate的过去式和过去分词 ); 使无效; 复员; 使不活动
-deactivates	10	di:ˈæktiveits	v. 解除动员( deactivate的第三人称单数 ); 使无效; 复员; 使不活动
-deactivating	10	di:ˈæktiveitɪŋ	v. 解除动员( deactivate的现在分词 ); 使无效; 复员; 使不活动
+deactivated	7	di:'æktɪveɪtɪd	v. 解除动员( deactivate的过去式和过去分词 ); 使无效; 复员; 使不活动
+deactivates	7	di:ˈæktiveits	v. 解除动员( deactivate的第三人称单数 ); 使无效; 复员; 使不活动
+deactivating	7	di:ˈæktiveitɪŋ	v. 解除动员( deactivate的现在分词 ); 使无效; 复员; 使不活动
 deactivation	9	di:ækti'veiʃәn	[计] 释放, 不激活	[化] 失活; 失活作用; 减活化; 减活化作用
 deactivator	10	di:'æktiveitә	减活化剂
 deacylase	10	di:'æsileis	脱酰(基)酶
@@ -1009,12 +1009,12 @@ dead march	1		哀乐
 dead meat	2	ded mi:t	（非正式）有麻烦, 死定了
 dead metaphor	3	ded ˈmetəfə	亡隐喻
 dead on arrival	3		送达医院当即死去
-dead parking	3		司机离车的停车场
+dead parking	1		司机离车的停车场
 dead person	1	ded ˈpɜːsn	死人
 dead sea	1		死海
 dead secret	2		绝密,无人知晓的秘密
 dead set	1	ded set	n. 决定性攻击, 猛烈攻击
-dead shot	2		神枪手
+dead shot	1		神枪手
 dead soil	2		贫瘠的土壤
 dead soul	2	ded səul	无用冗赘人员
 dead sure	1		绝对可靠,确信
@@ -1043,10 +1043,10 @@ deadborn	10	'dedbɔ:n	a. 死产的
 deadee	10	'dedi:	n. 遗像
 deaden	7	'dedn	vt. 使减弱, 使麻木	vi. 减弱
 deadend	10	deddn	a. 行不通的; 没出路的	n. 无出路; 到达尽头
-deadened	10	'dedәnd	污染不能起汞齐作用的
+deadened	7	'dedәnd	污染不能起汞齐作用的
 deadener	10	'dedәnә	隔音材料
-deadening	9	'dedniŋ	n. 减弱, 消音材料
-deadens	10	ˈdednz	v. 抑制 （感情）, 缓和 （疼痛）( deaden的第三人称单数 ); 减弱 （声音）
+deadening	7	'dedniŋ	n. 减弱, 消音材料
+deadens	7	ˈdednz	v. 抑制 （感情）, 缓和 （疼痛）( deaden的第三人称单数 ); 减弱 （声音）
 deader	10	'dedə	n. [俚语]死人, 死尸, 尸体
 deadeye	10	'dedai	n. (海)三眼木饼, 神射手
 deadfall	8	'dedfɒ:l	n. 陷阱, 倒下的树木
@@ -1057,10 +1057,10 @@ deadish	10	'dedɪʃ	a. 无生气的, 钝浊的
 deadlatch	10	ded'lætʃ	n. 弹簧锁
 deadlight	10	'dedlait	n. 舷窗内盖
 deadline	4	'dedlain	n. 最后期限, 截止期限	[经] 截止日期
-deadlines	10	ˈdedlainz	n. 最后期限( deadline的复数形式 )
+deadlines	4	ˈdedlainz	n. 最后期限( deadline的复数形式 )	n. 最后期限, 截止期限	[经] 截止日期
 deadliness	9	'dedlinis	n. 致命
 deadlock	6	'dedlɒk	n. 僵局, 停顿	v. (使)停顿, (使)相持不下	[计] 死锁
-deadlocked	8	'dedlɒkt	a. 陷入僵局的；僵持不下的
+deadlocked	6	'dedlɒkt	a. 陷入僵局的；僵持不下的
 deadly	3	'dedli	a. 致命的, 致死的	adv. 非常, 如死一般地
 deadly sin	3	ˈdedli sin	死罪
 deadman	9	'dedmæn	n. 木桩或水泥桩, 临时支撑物
@@ -1082,13 +1082,13 @@ deaf aid	3		助听器
 deaf-aids	10	'defeid	n. 助听器
 deaf-and-dumb	10	'defәn'dʌm	a. 聋哑的
 deaf-mute	10	'def'mju:t	n. 聋哑者	a. 聋哑的
-deaf-mutes	10	'defmj'u:ts	n. 聋哑者( deaf-mute的复数形式 )
+deaf-mutes	10	'defmj'u:ts	n. 聋哑者( deaf-mute的复数形式 )	n. 聋哑者	a. 聋哑的
 deafen	7	'defәn	vt. 使聋	vi. 变聋
-deafened	9	ˈdefənd	v. 使聋( deafen的过去式和过去分词 ); 使隔音
+deafened	7	ˈdefənd	v. 使聋( deafen的过去式和过去分词 ); 使隔音
 deafening	6	'defәniŋ	a. 震耳欲聋的
 deafeningly	9	'defniŋli	adv. 震耳欲聋地；非常吵闹地
-deafens	10	ˈdefənz	v. 使聋( deafen的第三人称单数 ); 使隔音
-deafer	10	defə	a. 聋的( deaf的比较级 ); 不愿听的; 耳聋的人; 聋子
+deafens	7	ˈdefənz	v. 使聋( deafen的第三人称单数 ); 使隔音
+deafer	3	defə	a. 聋的( deaf的比较级 ); 不愿听的; 耳聋的人; 聋子
 deafferentation	10	di,æfәren'teiʃәn	传入神经阻滞
 deafmutism	10	'def'mju:tizәm	聋哑(状态)
 deafness	6	'defnis	n. 聋, 不听	[医] 聋[症]
@@ -1106,14 +1106,14 @@ dealbate	10	'di:ælbeit	白色的, 有白粉的, 漂白
 dealcoholize	10	di:'ælkәhɔlaiz	脱醇
 dealer	3	'di:lә	n. 经销商, 商人	[经] 交易员, 贩卖商
 dealership	5	'di:lәʃip	n. 代理权, 经销权	[法] 商品经销特许权, 代理商
-dealerships	10	ˈdi:ləʃips	n. 代理权, 经销权( dealership的复数形式 )
-dealing	4	'di:liŋ	n. 经营行为, 行为, 交易	[法] 待遇, 处置, 行为
-dealings	5		n. 来往, 交易, 买卖	[经] 交易
+dealerships	5	ˈdi:ləʃips	n. 代理权, 经销权( dealership的复数形式 )
+dealing	1	'di:liŋ	n. 经营行为, 行为, 交易	[法] 待遇, 处置, 行为
+dealings	1		n. 来往, 交易, 买卖	[经] 交易
 dealkylation	10	di:,ælki'leiʃәn	脱烷作用
 deallergization	10	di:,ælә:dʒi'zeiʃәn	脱变(态反)应化作用, 脱过敏
 dealloying	10	,di:ә'lɔiiŋ	脱合金成分腐蚀
 dealmaker	8		n. 交易人
-dealt	10	delt	deal的过去式和过去分词
+dealt	1	delt	deal的过去式和过去分词	n. 交易, 协定, 数量, 买卖, 松木板	vi. 处理, 应付, 做生意	vt. 分配, 发牌, 给予
 dealuminize	10	di:ә'lju:mәnaiz	使脱铝
 deambulation	10	,di:,æmbju'leiʃәn	n. (到处)走动,散步
 deambulatory	10	di:'æmbjulәtәri	a. 走动的,散步的
@@ -1132,13 +1132,13 @@ dean	3	di:n	n. 院长, 主持牧师	[法] 外交团长, 学院院长, 教务长
 dean martin	3		n. 迪恩·马丁
 deana	8		n. (Deana)人名；(西、意)德亚娜 (女名), 德亚纳
 deane	5	di:n	n. 迪恩（姓氏）；迪恩（男子名）
-deaneries	10	'diːn(ə)rɪ	n. （英）乡间牧师管辖的教区；学院院长的职位；学院院长的宅邸
+deaneries	8	'diːn(ə)rɪ	n. （英）乡间牧师管辖的教区；学院院长的职位；学院院长的宅邸
 deanery	8	'di:nәri	n. 教区, 院长宅邸
 deanesthesiant	10	,di:ænes'θi:ziәnt	麻醉苏醒物
 deanglicize	10	di:'æŋ^lisaiz	vt.使非英国化,消除…的英国影响(或特征)
 deanna	9	di'ænә	n. 迪安娜（女人名, 等于Diana）
 deanol	10	'di:nɔl	二甲基乙醇胺
-deans	10	di:nz	n. （大学的）学院院长( dean的复数形式 ); （乡间主管若干教堂牧师的）主任牧师; 座堂主任牧师; （大学
+deans	3	di:nz	n. （大学的）学院院长( dean的复数形式 ); （乡间主管若干教堂牧师的）主任牧师; 座堂主任牧师; （大学
 deanship	10	'di:nʃip	n. 院长职位(或职权)
 deaphaneity	10	diæfә'niiti	透明度, 透明性
 deaquation	10	,di:ә'kwɔʃәn	脱水作用, 去水合(作用)
@@ -1147,15 +1147,15 @@ dear john	3		（美）女友给男方的绝交信
 dear john letter	3	dɪə(r)，dɪr dʒɔn ˈletə	n. 绝交信，断交信
 dear sir	3		亲爱的先生
 dearden	9		n. (Dearden)人名；(英)迪尔登
-dearest	7		n. 最亲爱的人
+dearest	3		n. 最亲爱的人
 deargentation	10	di:,ɑ:dʒәn'teiʃәn	镀银(法)
 dearie	9	'diәri	n. 可爱的小宝贝, 亲亲
-dearies	10	'diəri	n. 亲爱的；宝贝儿
+dearies	9	'diəri	n. 亲爱的；宝贝儿
 dearlove	8		n. (Dearlove)人名；(英)迪尔洛夫
 dearly	5	'diәli	adv. 深深地, 昂贵地
 dearness	10	'diәnis	n. 昂贵, 亲爱
 dearomatization	10	diә,rәumә,ti'zeiʃәn	脱芳构化(作用)
-dears	10	dɪə(r)	n. 亲爱的人( dear的复数形式 ); 仁慈的人; （称呼所爱的人）亲爱的; 对较年轻的人或孩子说话时用)亲爱的
+dears	3	dɪə(r)	n. 亲爱的人( dear的复数形式 ); 仁慈的人; （称呼所爱的人）亲爱的; 对较年轻的人或孩子说话时用)亲爱的
 dearsenicator	10	di:ɑ:'senikeitә	脱砷塔
 dearth	6	dә:θ	n. 缺乏, 粮食不足, 饥馑
 deary	9	'diәri	n. 亲爱的人
@@ -1190,7 +1190,7 @@ death under shield	4		阵亡
 death valley	2		死谷（美国西南部一地区, 是世界最低和最干旱的地区之一）
 death wish	1	deθ wiʃ	n. 求死愿望
 deathbed	7	'deθbed	n. 临死所卧之床, 临终之时
-deathbeds	10	ˈdeθbedz	n. 临死所卧的床, 临终之时( deathbed的复数形式 )
+deathbeds	7	ˈdeθbedz	n. 临死所卧的床, 临终之时( deathbed的复数形式 )
 deathblow	9	'deθblәu	n. 致命打击
 deathday	10	'deθdei	n. 忌辰
 deathful	10	'deθful	a. 致命的, 像死一样的, 谋杀的
@@ -1211,7 +1211,7 @@ deauville	9	'dəuvil	n. 多维尔（地名, 法国北部海滨城市, 或汽车�
 deave	10	'di:v	v. 使听不见, 使听不清
 deb	8	deb	n. 初上舞台的人, 初进社交界的女孩	[计] 数据扩充块
 debacle	5	dei'bɑ:kl	n. 崩溃, 大失败
-debacles	10	dɪˈbɑ:kəlz	n. <法> 突然的大失败, 惨败( debacle的复数形式 ); 败军在慌乱中的溃逃
+debacles	5	dɪˈbɑ:kəlz	n. <法> 突然的大失败, 惨败( debacle的复数形式 ); 败军在慌乱中的溃逃
 debag	10	di:'bæ^	v. 脱去...的裤子(作为惩罚,恶作剧等)
 debagger	10	di'bæ^ә	拉水胎机, 扒囊机
 deballast	10	di'bælәst	排放压舱水
@@ -1220,28 +1220,28 @@ debar	7	di'bɑ:	vt. 排除, 防止, 禁止	[法] 阻止, 阻挡, 排除
 debarb	10	di'bɑ:b	回避
 debark	9	di'bɑ:k	vt. 使登陆, 使下船, 卸(货)	vi. 登陆
 debarkation	10	.di:bɑ:'keiʃәn	n. 登陆, 下船, 下车
-debarking	10	dɪ'bɑ:kɪŋ	剥皮, 登岸, 起货
+debarking	9	dɪ'bɑ:kɪŋ	剥皮, 登岸, 起货
 debarment	10	dɪ'bɑ:mənt	n. 排除, 阻止
 debarrass	10	di:'bærәs	vt. 使摆脱, 使解除困惑/累赘
-debarred	10	dɪ'bɑ:d	v. 排除( debar的过去式和过去分词 ); 禁止; 防止; 阻止某人做某事（或加入机构、去某处等）
-debarring	10	dɪ'bɑ:rɪŋ	v. 排除( debar的现在分词 ); 禁止; 防止; 阻止某人做某事（或加入机构、去某处等）
-debars	10	di:ˈbɑ:z	v. 排除( debar的第三人称单数 ); 禁止; 防止; 阻止某人做某事（或加入机构、去某处等）
+debarred	7	dɪ'bɑ:d	v. 排除( debar的过去式和过去分词 ); 禁止; 防止; 阻止某人做某事（或加入机构、去某处等）
+debarring	7	dɪ'bɑ:rɪŋ	v. 排除( debar的现在分词 ); 禁止; 防止; 阻止某人做某事（或加入机构、去某处等）
+debars	7	di:ˈbɑ:z	v. 排除( debar的第三人称单数 ); 禁止; 防止; 阻止某人做某事（或加入机构、去某处等）
 debase	7	di'beis	vt. 贬低, 降低
-debased	8	dɪ'beɪsd	a. 下贱的, 品质恶劣的	v. 降低质量（地位、价格等）( debase的过去式和过去分词 ); 降低（硬币的）价值, 贬值
+debased	7	dɪ'beɪsd	a. 下贱的, 品质恶劣的	v. 降低质量（地位、价格等）( debase的过去式和过去分词 ); 降低（硬币的）价值, 贬值
 debasement	8		[经] 降低(品质), 贬质
-debases	10	dɪˈbeɪsiz	v. 降低质量（地位、价格等）( debase的第三人称单数 ); 降低（硬币的）价值, 贬值
-debasing	10	dɪˈbeɪsɪŋ	v. 降低质量（地位、价格等）( debase的现在分词 ); 降低（硬币的）价值, 贬值
+debases	7	dɪˈbeɪsiz	v. 降低质量（地位、价格等）( debase的第三人称单数 ); 降低（硬币的）价值, 贬值
+debasing	7	dɪˈbeɪsɪŋ	v. 降低质量（地位、价格等）( debase的现在分词 ); 降低（硬币的）价值, 贬值
 debatable	6	di'beitәbl	a. 可争论的, 成问题的, 未决定的
 debatably	10	dɪˈbeɪtəb(ə)lɪ	成问题的; 有争议的; 有疑问的
 debatching	10	di'bætʃiŋ	退卷
 debate	2	di'beit	n. 辩论, 讨论	v. 争论, 辩论
 debate with oneself	5		心中盘算
 debateable	10	diˊbeitәbl	a. 可争论的;成问题的
-debated	10	diˈbeitid	v. 辩论( debate的过去式和过去分词 ); 仔细考虑; 思考; 盘算
+debated	2	diˈbeitid	v. 辩论( debate的过去式和过去分词 ); 仔细考虑; 思考; 盘算
 debater	8	di'beitә	n. 辩论家, 讨论者
-debaters	10	di:ˈbeitəz	n. 讨论家, 讨论者( debater的复数形式 )
-debates	10	diˈbeits	n. 讨论( debate的名词复数 ); 辩论; （各自发表不同意见的）争论; 辩论	v. 辩论( debate的第三人称单数 ); 仔细考虑; 思考; 盘算
-debating	7	di'beitiŋ	v. 辩论（debate的ing形式）
+debaters	8	di:ˈbeitəz	n. 讨论家, 讨论者( debater的复数形式 )
+debates	2	diˈbeits	n. 讨论( debate的名词复数 ); 辩论; （各自发表不同意见的）争论; 辩论	v. 辩论( debate的第三人称单数 ); 仔细考虑; 思考; 盘算
+debating	2	di'beitiŋ	v. 辩论（debate的ing形式）
 debauch	9	di'bɒ:tʃ	vt. 使堕落	vi. 放荡	n. 放荡
 debauched	9		a. 堕落的, 酗酒的, 淫逸的, 放荡的
 debauchedly	10	di'bɔ:tʃidli	adv. debauched的变形
@@ -1256,14 +1256,14 @@ debeader	10	di'bedә	胎缘割切机(橡胶), 胎缘切除机
 debeak	10	di:'bi:k	vt.切去(鸡等)的嘴尖	vi.去喙
 debenture	5	di'bentʃә	n. 公司债券, 退税凭单	[经] 债券, 信用债券, 退税凭单
 debenture-holder	10	dɪˈbentʃə ˈhəuldə	n. 公司债券持有人, 债券持有人
-debentures	10	dɪˈbentʃəz	n. 公司债券( debenture的复数形式 )
+debentures	5	dɪˈbentʃəz	n. 公司债券( debenture的复数形式 )
 debenzolization	10	di:,benzɔlai'zeiʃәn	(洗油的)脱苯
 debenzylation	10	di:,benzi'leiʃәn	脱苄基作用
 debil	10	'debɪl	abbr. debilitate 虚弱（的）; debilitation 虚弱; debility 衰弱; debilitati
 debile	10	'debil	a. [古语]无力的；衰弱的, 虚弱的
 debilitate	8	di'biliteit	vt. 使衰弱
-debilitated	9	dɪ'bɪlɪˌteɪtɪd	a. 疲惫不堪的, 操劳过度的	v. 使（人或人的身体）非常虚弱( debilitate的过去式和过去分词 )
-debilitates	10	dɪˈbɪlɪˌteɪts	v. 使（人或人的身体）非常虚弱( debilitate的第三人称单数 )
+debilitated	8	dɪ'bɪlɪˌteɪtɪd	a. 疲惫不堪的, 操劳过度的	v. 使（人或人的身体）非常虚弱( debilitate的过去式和过去分词 )
+debilitates	8	dɪˈbɪlɪˌteɪts	v. 使（人或人的身体）非常虚弱( debilitate的第三人称单数 )
 debilitating	6	dɪ'bɪlɪteɪtɪŋ	v. 使（人或人的身体）非常虚弱( debilitate的现在分词 )
 debilitation	9	di,bili'teiʃən	[医]虚弱, 无力, 乏力
 debilitative	9	dɪ'bɪlɪ,teɪtɪv	退缩性	抑制性
@@ -1271,9 +1271,9 @@ debility	8	di'biliti	n. 衰弱, 体弱	[医] 虚弱
 debismuthise	10	di:'bizmәθaiz	使除[脱]铋
 debit	6	'debit	n. 借方, 借	vt. 记入借方
 debiteuse	10	'debitjuz	(平板玻璃引上)槽子砖, 土制浮标
-debiting	10	ˈdebɪtɪŋ	v. 记入（账户）的借方( debit的现在分词 )
+debiting	6	ˈdebɪtɪŋ	v. 记入（账户）的借方( debit的现在分词 )
 debitor	10	'debɪtə	[拉]债务人
-debits	10	ˈdebɪts	n. （簿记中的）收方, 借方( debit的名词复数 ); 从账户中提取的款项	v. 记入（账户）的借方( debit的第三人称单数 )
+debits	6	ˈdebɪts	n. （簿记中的）收方, 借方( debit的名词复数 ); 从账户中提取的款项	v. 记入（账户）的借方( debit的第三人称单数 )
 debitterize	10	di:'bitәraiz	去苦味, 脱苦
 deblade	10	di:'bleid	落叶
 deblooming	10	di'blu:miŋ	脱荧光
@@ -1294,18 +1294,18 @@ deboss	10	'dibɔs	凹陷
 debottleneck	10	di'bɔtl,nek	排除故障, 消除薄弱环节
 debouch	9	di'bautʃ	vi. 走出, 流出	vt. 使流出
 debouche	10	'dɪbaʊʃ	n. <法>出口
-debouched	10	dɪ'baʊtʃ; -'buːʃ	vi. （河川向广阔处）流出；进出于（广阔地方）	vt. 使出来；使流注
-debouches	10	dɪ'baʊtʃ; -'buːʃ	vi. （河川向广阔处）流出；进出于（广阔地方）	vt. 使出来；使流注
-debouching	10	dɪ'baʊtʃ; -'buːʃ	vi. （河川向广阔处）流出；进出于（广阔地方）	vt. 使出来；使流注
+debouched	9	dɪ'baʊtʃ; -'buːʃ	vi. （河川向广阔处）流出；进出于（广阔地方）	vt. 使出来；使流注
+debouches	9	dɪ'baʊtʃ; -'buːʃ	vi. （河川向广阔处）流出；进出于（广阔地方）	vt. 使出来；使流注
+debouching	9	dɪ'baʊtʃ; -'buːʃ	vi. （河川向广阔处）流出；进出于（广阔地方）	vt. 使出来；使流注
 debouchment	10	di'bajtʃmәnt	n. 流出,走出,河口
 debouchure	10	,deibu:'ʃjә(r)	n. 河流的出口, 山谷的出口
 debra	9	'debrә	n. 黛布拉（女子名）
 debride	10	di'bri:d	vt. 清除
 debridement	8		n. 清创术	[医] 清创术
 debrief	7	di:'bri:f	vt. 听取报告, 盘问
-debriefed	10	di:ˈbri:ft	v. 向（外交人员等）询问执行任务的情况( debrief的过去式和过去分词 )
-debriefing	8	ˌdi:'bri:fɪŋ	n. 任务报告, 任务报告中提出的情报	v. 向（外交人员等）询问执行任务的情况( debrief的现在分词 )
-debriefs	10	di:ˈbri:fs	v. 向（外交人员等）询问执行任务的情况( debrief的第三人称单数 )
+debriefed	7	di:ˈbri:ft	v. 向（外交人员等）询问执行任务的情况( debrief的过去式和过去分词 )
+debriefing	7	ˌdi:'bri:fɪŋ	n. 任务报告, 任务报告中提出的情报	v. 向（外交人员等）询问执行任务的情况( debrief的现在分词 )
+debriefs	7	di:ˈbri:fs	v. 向（外交人员等）询问执行任务的情况( debrief的第三人称单数 )
 debris	4	'deibri:	n. 碎片, 残骸	[医] 碎屑
 debrominate	10	di:'brәumineit	脱溴
 debrominating	10	di:'brәumineitiŋ	脱溴
@@ -1316,24 +1316,24 @@ debt of nature	2		死,寿终正寝
 debt-ridden	10	ˌdet'rɪdn	n. 负债累累
 debted	10	det	n. 债务, 欠款, 借款；义务；恩义, 恩情, 情义, 托福
 debtor	4	'detә	n. 债务人, 借主, 借方	[法] 负债者, 债务人, 借方
-debtors	10	ˈdetəz	n. 债务人, 借方( debtor的复数形式 )
+debtors	4	ˈdetəz	n. 债务人, 借方( debtor的复数形式 )
 debug	8	di:'bʌg	vt. 除错, 改正有毛病部分, 除去窃听器, 调试	[计] 调试; DOS外部命令:其功能是对命令文件或执行文件进行调试或测试	也可用于编写小的命令文件
-debugged	10	ˌdi:ˈbʌɡd	v. 拆除窃听器( debug的过去式和过去分词 ); 排除故障
+debugged	8	ˌdi:ˈbʌɡd	v. 拆除窃听器( debug的过去式和过去分词 ); 排除故障
 debugger	9	di:'bʌ^ә	[计] 调试程序, 排错程序
-debugs	10	ˌdi:ˈbʌɡz	v. 拆除窃听器( debug的第三人称单数 ); 排除故障
+debugs	8	ˌdi:ˈbʌɡz	v. 拆除窃听器( debug的第三人称单数 ); 排除故障
 debunk	7	di:'bʌŋk	vt. 揭穿, 暴露, 拆穿假面具
-debunked	10	di:ˈbʌŋkt	v. 揭穿真相, 暴露( debunk的过去式和过去分词 )
+debunked	7	di:ˈbʌŋkt	v. 揭穿真相, 暴露( debunk的过去式和过去分词 )
 debunker	9	di:'bʌŋkər	<美俚>暴露者, 揭穿真面目者
-debunking	9	di:ˈbʌŋkɪŋ	v. 揭穿真相, 暴露( debunk的现在分词 )
-debunks	10	di:ˈbʌŋks	v. 揭穿真相, 暴露( debunk的第三人称单数 )
+debunking	7	di:ˈbʌŋkɪŋ	v. 揭穿真相, 暴露( debunk的现在分词 )
+debunks	7	di:ˈbʌŋks	v. 揭穿真相, 暴露( debunk的第三人称单数 )
 deburring	10	di'bә:riŋ	修边, 除去毛刺
 debus	10	di:'bʌs	vt. 卸下	vi. 下车
 debussy	8		n. 德彪西（法国作曲家）
 debut	4	'deibju:	n. 初次登台, 开张	v. 初次登台
 debutant	9	'debju:tɒŋt	n. 初次登台的人, 初进社交界的人
 debutante	7	'debju:tɑ:nt	n. 初进社交界的少女/女子, 初次登台的女演员
-debutantes	10	ˈdebjʊˌtɑ:nts	n. 初进社交界的上流社会年轻女子( debutante的复数形式 )
-debuts	10	ˈdeibu:z	n. <法>演员首次演出( debut的名词复数 )
+debutantes	7	ˈdebjʊˌtɑ:nts	n. 初进社交界的上流社会年轻女子( debutante的复数形式 )
+debuts	4	ˈdeibu:z	n. <法>演员首次演出( debut的名词复数 )
 debutylize	10	di:'bju:tilaiz	脱丁烷
 dec	3		美国数字电子公司	[计] 数字设备公司
 dec.	7		十二月	[医] 倾泻, 倾析
@@ -1345,7 +1345,7 @@ decadence	7	'dekәdәns	n. 颓废
 decadency	10	'dækədənsɪ	n. 衰微, 堕落
 decadent	7	'dekәdәnt	a. 衰微的, 颓废的	n. 颓废派
 decadently	9		堕落地	颓废地	衰落地（decadent的副词形式）
-decades	10	ˈdekeidz	n. 十年, 十年间( decade的复数形式 )
+decades	1	ˈdekeidz	n. 十年, 十年间( decade的复数形式 )
 decaf	8	'di:kæf	n. 脱咖啡因咖啡, 无咖啡因咖啡
 decaffeinate	10	di'kæfiәneit	vt. 除去...的咖啡因
 decaffeinated	9	ˌdi:ˈkæfɪneɪtɪd	a. 脱去咖啡因的
@@ -1370,17 +1370,17 @@ decalescent	10	dikә'lesnt	钢条吸热的
 decalin	10	'dekәlin	(=decahydronaphthalene) 萘烷, 十氢化萘
 decaliter	10	'dekәli:tә(r)	n. <主英>十升
 decalogue	9	'dekәlɔ^	n. 摩西的十诫
-decals	10	dɪ'kælz	n. （陶器、玻璃器皿的）贴花釉法, 贴花纸( decal的复数形式 )
+decals	7	dɪ'kælz	n. （陶器、玻璃器皿的）贴花釉法, 贴花纸( decal的复数形式 )
 decalso	10	'dekәlsәu	合成硅铝酸盐无机离子交换剂, 人造沸石
 decameron	9	di'kæmәrәn	n. (薄伽丘著的)<<十日谈>>
 decamerous	10	di'kæmәrәs	a. 包含十个部份的, 每部分有十个的
 decameter	10	'dekәmi:tә(r)	n. <美>(=decametre)十米
 decametric	10	,dekә'mi:trik	十公尺的
 decamp	7	di'kæmp	vi. 撤营, 逃走, 逃亡	[法] 撤退, 逃走, 逃亡
-decamped	10	dɪˈkæmpt	v. （突然而常为秘密地）（携某物）逃走( decamp的过去式和过去分词 ); 撤营, 离开宿营地
-decamping	10	dɪˈkæmpɪŋ	v. （突然而常为秘密地）（携某物）逃走( decamp的现在分词 ); 撤营, 离开宿营地
+decamped	7	dɪˈkæmpt	v. （突然而常为秘密地）（携某物）逃走( decamp的过去式和过去分词 ); 撤营, 离开宿营地
+decamping	7	dɪˈkæmpɪŋ	v. （突然而常为秘密地）（携某物）逃走( decamp的现在分词 ); 撤营, 离开宿营地
 decampment	10	dɪ'kæmpmənt	n. 逃走, 撤营
-decamps	10	dɪˈkæmps	v. （突然而常为秘密地）（携某物）逃走( decamp的第三人称单数 ); 撤营, 离开宿营地
+decamps	7	dɪˈkæmps	v. （突然而常为秘密地）（携某物）逃走( decamp的第三人称单数 ); 撤营, 离开宿营地
 decan	10	'dekәn	黄道十度分度
 decanal	10	di'keinәl	a. 教(务)长的, 唱诗班南侧的	[化] 癸醛
 decancellation	10	di:,kænsә'leiʃәn	骨松质脱失
@@ -1395,20 +1395,20 @@ decanoyl	10	'dekәnɔil	癸酰基
 decant	7	di'kænt	vt. 轻轻倒出, 移入其他容器	[医] 倾泻, 倾析
 decantate	10	'dekænteit	倾析液, 洗液, 倾注洗涤
 decantation	10	.di:kæn'teiʃәn	n. 倾注	[化] 滗; 倾析
-decanted	10	diˈkæntid	v. 将（酒等）自瓶中倒入另一容器( decant的过去式和过去分词 )
+decanted	7	diˈkæntid	v. 将（酒等）自瓶中倒入另一容器( decant的过去式和过去分词 )
 decanter	7	di'kæntә	n. 液体容器, 倾注器	[化] 滗析器
-decanters	10	diˈkæntəz	n. 玻璃水瓶( decanter的复数形式 )
-decanting	10	di'kæntiŋ	滗析(手续)
-decants	10	diˈkænts	v. 将（酒等）自瓶中倒入另一容器( decant的第三人称单数 )
+decanters	7	diˈkæntəz	n. 玻璃水瓶( decanter的复数形式 )	n. 液体容器, 倾注器	[化] 滗析器
+decanting	7	di'kæntiŋ	滗析(手续)
+decants	7	diˈkænts	v. 将（酒等）自瓶中倒入另一容器( decant的第三人称单数 )
 decap	10	di'kæp	去瓶盖, 开瓶
 decapacitate	10	,di:kә'pæsiteit	vt.除去(精子)使卵受精的能力
 decapacitation	10	'di:kә,pæsi'teiʃən	n. (精子在女性生殖道内的)除能
 decapetalous	10	dekә'petәlәs	具十花瓣的
 decaphyllous	10	,dekә'filәs	具十叶的
 decapitate	7	di'kæpiteit	vt. 斩首, 杀头, 开除	[法] 斩首, 杀头, 解雇
-decapitated	8	dɪˈkæpɪˌteɪtid	v. 杀头( decapitate的过去式和过去分词 )
-decapitates	10	dɪˈkæpɪˌteɪts	v. 杀头( decapitate的第三人称单数 )
-decapitating	10	dɪˈkæpɪˌteɪtɪŋ	v. 杀头( decapitate的现在分词 )
+decapitated	7	dɪˈkæpɪˌteɪtid	v. 杀头( decapitate的过去式和过去分词 )
+decapitates	7	dɪˈkæpɪˌteɪts	v. 杀头( decapitate的第三人称单数 )
+decapitating	7	dɪˈkæpɪˌteɪtɪŋ	v. 杀头( decapitate的现在分词 )	vt. 斩首, 杀头, 开除	[法] 斩首, 杀头, 解雇
 decapitation	8	.di:kæpi'teiʃәn	n. 斩首, 撤职, 解雇	[医] 断头术
 decapitator	10	di'kæpiteitә(r)	n. 刽子手	[医] 断头器
 decaploid	10	'dekәplɔid	十倍体, 十倍性
@@ -1460,15 +1460,15 @@ decatyl	10	'dekәtail	癸基
 decauville	10	di'kәuvil	n. 窄轨轻便铁路
 decay	4	di'kei	n. 衰退, 腐败	v. (使)衰退, (使)腐败
 decayable	10	dɪ'keɪəbl	a. 易腐的；易腐败的；易衰败的
-decayed	7	di'keid	a. 腐烂的；腐败的；衰退的
-decaying	6		n. 颓坏；衰减；腐蚀作用
-decays	10	diˈkeiz	v. （使）腐烂, 腐朽( decay的第三人称单数 ); 衰败, 衰退, 衰落
+decayed	4	di'keid	a. 腐烂的；腐败的；衰退的
+decaying	4		n. 颓坏；衰减；腐蚀作用
+decays	4	diˈkeiz	v. （使）腐烂, 腐朽( decay的第三人称单数 ); 衰败, 衰退, 衰落
 decca	8	'dekә	n. 台卡导航系统
 deccaplot	10	'dekәplɔt	台卡作图器
 dece	10	di:s	a. [俚]美妙的；好极的；棒极的（等于dees）
 decease	9	di'si:s	n. 死亡	vi. 死亡
 deceased	5	di'si:st	a. 已故的	n. 死者
-deceasing	10	dɪ'siːs	vi. 死, 死亡	n. 死亡
+deceasing	9	dɪ'siːs	vi. 死, 死亡	n. 死亡
 decedent	8	di'si:dәnt	n. 死者
 deceit	6	di'si:t	n. 欺骗, 谎言	[经] 诈骗, 欺骗
 deceitful	7	di'si:tful	a. 欺诈的
@@ -1477,15 +1477,15 @@ deceitfulness	10	di'si:tfəlnis	n. 不诚实；欺诈
 deceivable	10	di'si:vәbl	a. 可骗的
 deceive	4	di'si:v	v. 欺骗, 行骗
 deceive oneself	5		自欺, 想错
-deceived	9	diˈsi:vd	v. 欺骗, 蒙骗( deceive的过去式和过去分词 )
+deceived	4	diˈsi:vd	v. 欺骗, 蒙骗( deceive的过去式和过去分词 )
 deceiver	8	di'si:vә	n. 欺人者, 欺诈者
-deceives	10	diˈsi:vz	v. 欺骗, 蒙骗( deceive的第三人称单数 )
-deceiving	9	diˈsi:vɪŋ	v. 欺骗, 蒙骗( deceive的现在分词 )
+deceives	4	diˈsi:vz	v. 欺骗, 蒙骗( deceive的第三人称单数 )
+deceiving	4	diˈsi:vɪŋ	v. 欺骗, 蒙骗( deceive的现在分词 )
 decelerability	10	di,selәrә'biliti	减速性能, 减速能力
 decelerate	7	.di:'selәreit	v. (使)减速
-decelerated	10	di:ˈseləˌreɪtid	v. （使）减速( decelerate的过去式和过去分词 )
-decelerates	10	di:ˈseləˌreɪts	v. （使）减速( decelerate的第三人称单数 )
-decelerating	10	di:ˈseləˌreɪtɪŋ	v. （使）减速( decelerate的现在分词 )
+decelerated	7	di:ˈseləˌreɪtid	v. （使）减速( decelerate的过去式和过去分词 )
+decelerates	7	di:ˈseləˌreɪts	v. （使）减速( decelerate的第三人称单数 )
+decelerating	7	di:ˈseləˌreɪtɪŋ	v. （使）减速( decelerate的现在分词 )
 deceleration	7	.di:selә'reiʃәn	n. 减速	[医] 减速[度]
 decelerator	10	di:'selәreitә	n. 减速器
 decelerometer	10	di:,selә'rɔ,mi:tә	n. 减速计
@@ -1514,12 +1514,12 @@ decently	7		adv. 合适地；高雅地；正派地；亲切地
 decentralisation	7	di:,sentrәlai'zeiʃən	n. <主英>=decentralization
 decentralise	7	,di:'sentrәlaiz	vi.vt. 分散, 以分权的方法进行的变革, 分权
 decentralised	8	,di:'sentrəlaiz	vt. （英）分散；分权（等于decentralize）
-decentralising	10	,di:'sentrəlaiz	vt. （英）分散；分权（等于decentralize）
+decentralising	7	,di:'sentrəlaiz	vt. （英）分散；分权（等于decentralize）
 decentralization	6	di:,sentrәlai'zeiʃәn	n. 分散, 权力分散, 权力下放	[经] 分散化, 分权化, 疏散
 decentralize	7	di:'sentrәlaiz	vt. 使分散, 下放(权力), 疏散(人口)	[经] 分权
 decentralized	6		a. 分散化, 分散式；分散管理的；分散的；去中心化
-decentralizes	10	di:ˈsentrəˌlaɪziz	v. 权力下放, 将（权力等）自中央政府转到地方政府( decentralize的第三人称单数 ); 将（工业、工人等）自集中点
-decentralizing	10	di:ˈsentrəˌlaɪzɪŋ	v. 权力下放, 将（权力等）自中央政府转到地方政府( decentralize的现在分词 ); 将（工业、工人等）自集中点分散
+decentralizes	7	di:ˈsentrəˌlaɪziz	v. 权力下放, 将（权力等）自中央政府转到地方政府( decentralize的第三人称单数 ); 将（工业、工人等）自集中点
+decentralizing	7	di:ˈsentrəˌlaɪzɪŋ	v. 权力下放, 将（权力等）自中央政府转到地方政府( decentralize的现在分词 ); 将（工业、工人等）自集中点分散
 decentration	10	di:sen'treiʃәn	不共心(性), 轴偏
 decentre	10	di'sentә	vt. 使离开中心
 decentring	10	di'sentәriŋ	离中[心]
@@ -1527,7 +1527,7 @@ decephalization	10	di:,sefәlai'zeiʃәn	去头部优势发育, 与头部有关�
 deception	5	di'sepʃәn	n. 欺骗, 诡计	[法] 瞒骗, 诈欺, 欺骗
 deceptional	10	di'sepʃəs	a. deception的变形
 deceptionist	10	diˊsepʃәnist	n. 诈欺者
-deceptions	10	dɪˈsepʃənz	n. 欺骗( deception的复数形式 ); 骗术, 诡计
+deceptions	5	dɪˈsepʃənz	n. 欺骗( deception的复数形式 ); 骗术, 诡计
 deceptious	10	dɪ'sepʃəs	a. 骗人的, 虚假的
 deceptive	6	di'septiv	a. 迷惑的, 虚伪的, 欺诈的
 deceptively	6		adv. 迷惑地, 骗人地；虚伪地
@@ -1541,10 +1541,10 @@ decerebration	10	di:,serә'breiʃәn	大脑切除术
 decerebrator	10	di:'serәbreitә	切脑器
 decern	10	di'sә:n	[罕]辨别, 分辨
 decertification	9	dɪsɜ:'tɪfɪkeɪʃn	否定代表资格
-decertified	10	diː'sɜːtɪfaɪ	vt. 收回…的证件；收回执照
-decertifies	10	diː'sɜːtɪfaɪ	vt. 收回…的证件；收回执照
+decertified	9	diː'sɜːtɪfaɪ	vt. 收回…的证件；收回执照
+decertifies	9	diː'sɜːtɪfaɪ	vt. 收回…的证件；收回执照
 decertify	9	di:'sә:tifai	vt. 收回...的证件
-decertifying	10	diː'sɜːtɪfaɪ	vt. 收回…的证件；收回执照
+decertifying	9	diː'sɜːtɪfaɪ	vt. 收回…的证件；收回执照
 decharge	10	deiˊʃɑːdʒ	n. 浅滩
 dechenite	10	'dekәnait	红钒(酸)铝矿
 decholin	10	di:'kɔlin	迪科林, 脱氢胆酸
@@ -1553,19 +1553,19 @@ deciare	10	'desi,eә	n. 公制面积单位(=10平方公尺)
 decibar	10	'desibɑ:	[力]分巴
 decibel	7	'desibel	n. 分贝	[计] 分贝
 decibelmeter	10	,desi'bel,mi:tә	分贝计, 电平表
-decibels	10	'desɪbelz	n. <物>分贝( decibel的复数形式 )
+decibels	7	'desɪbelz	n. <物>分贝( decibel的复数形式 )	n. 分贝	[计] 分贝
 decicaine	10	'desikein	德次卡因, 对卡因
 decidable	10	di'saidәbl	a. 可决定的
 decide	1	di'said	v. 决定, 判决
 decide against	1		做出不利于…的决定,决定反对,决定不做…
-decide against doing	4		决定不(做)...
+decide against doing	1		决定不(做)...
 decide for	1		做出有利于…的决定,赞成
 decide on	1		决定,选定,确定…
-decided	7	di'saidid	a. 确定的, 坚决的
+decided	1	di'saidid	a. 确定的, 坚决的
 decidedly	5	di'saididli	adv. 决定了, 坚决, 明显, 显而易见, 显然, 明确, 果断, 毫无疑问
 decider	8		n. 决定者, 决赛, 裁决者	[计] 判定器, 求解部件
-decides	10	diˈsaidz	v. 下决心( decide的第三人称单数 ); （使）决定; 解决; 裁决
-deciding	7	di'saidiŋ	[计] 判定
+decides	1	diˈsaidz	v. 下决心( decide的第三人称单数 ); （使）决定; 解决; 裁决
+deciding	1	di'saidiŋ	[计] 判定
 decidophobia	10	di,saidәj'fәjbiә	n. 决策恐惧
 deciduous	7	di'sidjuәs	a. 每年落叶的, 非永久性的	[医] 脱落的
 decigram	10	'desi^ræm	n. 分克	[医] 分克
@@ -1583,9 +1583,9 @@ decimalized	10	'desɪm(ə)laɪz	vt. 将…改为十进制
 decimalizing	10	'desɪm(ə)laɪz	vt. 将…改为十进制
 decimally	10	'desimәli	adv. 用十进制, 用小数形式
 decimate	6	'desimeit	vt. 每十人杀一人, 大批杀害
-decimated	8	ˈdesəˌmeɪtid	v. 杀死或毁灭（某物）的大部( decimate的过去式和过去分词 ); 相当程度地减少或降低
-decimates	10	ˈdesəˌmeɪts	v. 杀死或毁灭（某物）的大部( decimate的第三人称单数 ); 相当程度地减少或降低
-decimating	10	ˈdesəˌmeɪtɪŋ	v. 杀死或毁灭（某物）的大部( decimate的现在分词 ); 相当程度地减少或降低
+decimated	6	ˈdesəˌmeɪtid	v. 杀死或毁灭（某物）的大部( decimate的过去式和过去分词 ); 相当程度地减少或降低
+decimates	6	ˈdesəˌmeɪts	v. 杀死或毁灭（某物）的大部( decimate的第三人称单数 ); 相当程度地减少或降低
+decimating	6	ˈdesəˌmeɪtɪŋ	v. 杀死或毁灭（某物）的大部( decimate的现在分词 ); 相当程度地减少或降低
 decimation	8	.desi'meiʃәn	n. 每十人杀一人, 大批杀害
 decimator	10	'desimeitә	n. 每十人杀一人者, 杀害多人者
 decimeter	10	'desi.mi:tә	n. 分米	[医] 分米
@@ -1598,10 +1598,10 @@ decine	10	'dekin	癸炔
 decipher	5	di'saifә	vt. 译解, 解释	n. 密电译文
 decipherable	9	di'saifәrәbl	a. 可破译的, 可判读的
 decipherator	10	di'saifәreitә	译码机
-deciphered	10	dɪˈsaɪfəd	v. 破译（密码）, 辨认（潦草字迹）( decipher的过去式和过去分词 )
-deciphering	9		[计] 电码回译, 判读
+deciphered	5	dɪˈsaɪfəd	v. 破译（密码）, 辨认（潦草字迹）( decipher的过去式和过去分词 )
+deciphering	5		[计] 电码回译, 判读
 decipherment	10	di'saifәmәnt	n. 译解, 译文, 辩认, 解释	[计] 解密
-deciphers	10	dɪˈsaɪfəz	v. 破译（密码）, 辨认（潦草字迹）( decipher的第三人称单数 )
+deciphers	5	dɪˈsaɪfəz	v. 破译（密码）, 辨认（潦草字迹）( decipher的第三人称单数 )
 decision	1	di'siʒәn	n. 决定, 决心, 决断	[计] 判定
 decision point	1		做决定的时刻
 decision-making	7		n. 决策	a. 决策的
@@ -1622,7 +1622,7 @@ deck tennis	3	dek ˈtenis	甲板网球
 deck-chair	10	'dektʃ'eər	n. 帆布躺椅
 deck-hand	10	'dekh'ænd	n. 舱面水手, 甲板水手
 deckchair	7		n. 帆布躺椅
-decked	10	dekt	a. 分层的；装了甲板的；铺面的；装饰的
+decked	3	dekt	a. 分层的；装了甲板的；铺面的；装饰的
 deckel	10	'dekəl	n. (制纸用的)定纸框, 手工制纸的毛边
 decker	7	'dekә	n. 装饰者, (用以构成复合词的)有...层甲板的船只, 有...层面的车辆
 deckering	10	'dekәriŋ	浓缩, 纸料增稠, 脱水
@@ -1630,18 +1630,18 @@ deckhand	8	'dekhænd	n. 甲板水手, 普通水手
 deckhead	10	'dekhed	n. 头顶上之甲板, 船舱之天花板
 deckhouse	10	'dekhaus	n. 舱面船室
 deckie	10	'deki	n. <口>=deckhand
-decking	8	'dekiŋ	n. 装饰, 桥面板, 盖板
+decking	3	'dekiŋ	n. 装饰, 桥面板, 盖板
 deckle	9	'dekl	n. 定纸框, 手工制纸的毛边
 deckle-edged	10	'dekl'edʒd	a. 有毛边的
-deckled	10	'dek(ə)l	n. 【造纸】；(使纸浆定型用的)定边装置, 定幅装置, 稳纸筐
+deckled	9	'dek(ə)l	n. 【造纸】；(使纸浆定型用的)定边装置, 定幅装置, 稳纸筐
 decklid	10	'deklɪd	行李箱盖
 deckzelle	10	'dekzil	外皮细胞
 declad	10	di:'klæd	卸下外罩, 取下蒙布
 declaim	7	di'kleim	v. 慷慨陈词, 演讲, 朗读
-declaimed	10	dɪˈkleɪmd	v. （像演讲般）说话( declaim的过去式和过去分词 ); 抨击; （在公共场合）大声抗议
+declaimed	7	dɪˈkleɪmd	v. （像演讲般）说话( declaim的过去式和过去分词 ); 抨击; （在公共场合）大声抗议
 declaimer	10	di'kleimә	n. 演说者, 朗读者
-declaiming	10	dɪˈkleɪmɪŋ	v. （像演讲般）说话( declaim的现在分词 ); 抨击; （在公共场合）大声抗议
-declaims	10	dɪˈkleɪmz	v. （像演讲般）说话( declaim的第三人称单数 ); 抨击; （在公共场合）大声抗议
+declaiming	7	dɪˈkleɪmɪŋ	v. （像演讲般）说话( declaim的现在分词 ); 抨击; （在公共场合）大声抗议
+declaims	7	dɪˈkleɪmz	v. （像演讲般）说话( declaim的第三人称单数 ); 抨击; （在公共场合）大声抗议
 declamation	9	.deklә'meiʃәn	n. 慷慨激昂的演说, 雄辩, 慷慨激昂的演说词
 declamatory	9	di'klæmәtәri	a. 雄辩的, 慷慨激昂的, 朗读的
 declan	8		n. 德克兰（男子名）
@@ -1660,16 +1660,16 @@ declare oneself	5		发表意见, 显露身分
 declare over	2		宣布结束
 declare war on	2		宣战, 发动进攻
 declare war upon	2		向...宣战, 向...发动进攻, 表示反对...
-declared	6	di'klєәd	a. 公告的, 公然的
+declared	2	di'klєәd	a. 公告的, 公然的
 declaredly	10	di'klєәridli	adv. 公然地
 declarer	10	di'klєәrә	n. 宣言者, 申报者
-declares	10	diˈklɛəz	v. 宣布( declare的第三人称单数 ); 断言; 申报（收益）; 板球（在击球员还未全部出局时）宣布结束赛局
+declares	2	diˈklɛəz	v. 宣布( declare的第三人称单数 ); 断言; 申报（收益）; 板球（在击球员还未全部出局时）宣布结束赛局
 declass	10	.di:'klɑ:s	vt. 使丧失原有社会地位
 declassification	9		n. (文件)解密, 从机密表删除
 declassified	8	di:ˈklæsəˌfaɪd	a. 解密的	v. 对（机密文件等）销密( declassify的过去式和过去分词 )
-declassifies	10	di:ˈklæsəˌfaɪz	v. 对（机密文件等）销密( declassify的第三人称单数 )
+declassifies	7	di:ˈklæsəˌfaɪz	v. 对（机密文件等）销密( declassify的第三人称单数 )
 declassify	7	di:'klæsifai	vt. (文件)解密, 从机密表删除
-declassifying	10	di:ˈklæsəˌfaɪŋ	v. 对（机密文件等）销密( declassify的现在分词 )
+declassifying	7	di:ˈklæsəˌfaɪŋ	v. 对（机密文件等）销密( declassify的现在分词 )
 declaw	10	diː'klɔː	去除（动物的）爪子
 declension	9	di'klenʃәn	n. 词形变化, 变格, 倾斜, 衰退
 declensional	10	di'klenʃənәl	a. [语]词形变化的, 变格的
@@ -1685,14 +1685,14 @@ decline	2	di'klain	n. 衰退, 跌落, 下降	vt. 使降低, 婉谢	vi. 下降, �
 decline an invitation	3		婉言谢绝邀请
 decline an offer	2		拒绝提议
 decline towards	2		朝…倾斜
-declined	10	diˈklaind	v. 辞谢, 谢绝（邀请等）( decline的过去式和过去分词 ); （道路、物体等）下倾; （太阳）落下; （在品格、价值上
-declines	10	diˈklainz	v. 辞谢, 谢绝（邀请等）( decline的第三人称单数 ); （道路、物体等）下倾; （太阳）落下; （在品格、价值上）降
-declining	4	di'klainiŋ	a. 倾斜的, 衰退中的
+declined	2	diˈklaind	v. 辞谢, 谢绝（邀请等）( decline的过去式和过去分词 ); （道路、物体等）下倾; （太阳）落下; （在品格、价值上
+declines	2	diˈklainz	v. 辞谢, 谢绝（邀请等）( decline的第三人称单数 ); （道路、物体等）下倾; （太阳）落下; （在品格、价值上）降
+declining	2	di'klainiŋ	a. 倾斜的, 衰退中的
 declinism	10	di'klaiinizən	n. （认为美国实力、声望和生活质量日趋衰落的）衰落论
 declinist	10	di'klainist	n. (美国)衰落论者	a. 持衰落论的
 declinometer	10	.dekli'nɒmitә	n. 方位计, 磁针偏差计	[电] 磁偏计
 declivate	10	di:'klaiveit	倾斜的, 渐斜的
-declivities	10	dɪ'klɪvɪtɪ	n. 下坡；倾斜
+declivities	9	dɪ'klɪvɪtɪ	n. 下坡；倾斜
 declivitous	10	di'klivitәs	a. 相当陡的, 向下倾斜的
 declivity	9	di'kliviti	n. 倾斜, 下坡
 declivous	10	di'klaivәs	a. 下斜的, 倾斜的
@@ -1708,11 +1708,11 @@ decocted	10	dɪ'kɒkt	vt. 煎；熬
 decoction	9	di'kɒkʃәn	n. 煎煮, 煮出的汁, 煎熬的药	[医] 煎[剂], 煎法
 decocts	10	dɪ'kɒkt	vt. 煎；熬
 decode	6	di:'kәud	vt. 解码, 译解	[计] 译码
-decoded	9	di:ˈkəudid	v. 译（码）, 解（码）( decode的过去式和过去分词 ); 分析及译解电子信号
+decoded	6	di:ˈkəudid	v. 译（码）, 解（码）( decode的过去式和过去分词 ); 分析及译解电子信号
 decoder	7	di:'kәudә	n. 译电员, 译码器	[计] 译码器
-decoders	10	di:ˈkəʊdəz	n. 解码器( decoder的复数形式 )
-decodes	10	di:ˈkəudz	v. 译（码）, 解（码）( decode的第三人称单数 ); 分析及译解电子信号
-decoding	8	di'kәudiŋ	[计] 译码的	[化] 解码
+decoders	7	di:ˈkəʊdəz	n. 解码器( decoder的复数形式 )	n. 译电员, 译码器	[计] 译码器
+decodes	6	di:ˈkəudz	v. 译（码）, 解（码）( decode的第三人称单数 ); 分析及译解电子信号
+decoding	6	di'kәudiŋ	[计] 译码的	[化] 解码
 decohere	10	.di:kәu'hiә	v. (使)散屑
 decoil	10	di:'kɔil	开[拆]卷, 展开(卷料)
 decoiler	10	di:'kɔilә	开卷机, 拆卷机, 拨线圈机
@@ -1731,9 +1731,9 @@ decollete	10	di'kɔltei; (?@) dikɔl'tei	a. (女装)低颈或露肩的, 袒胸�
 decollimation	10	dikɔli'meiʃәn	去平行性(光束), 平行性破坏
 decolonization	7	di:,kɔlәnai'zeiʃən; -ni'z-	n. 非殖民(地)化
 decolonize	8	di:'kɒlәnaiz	vt. 使非殖民化
-decolonized	9	diː'kɒlənaɪz	vt. 使非殖民化
-decolonizes	10	diː'kɒlənaɪz	vt. 使非殖民化
-decolonizing	9	diː'kɒlənaɪz	vt. 使非殖民化
+decolonized	8	diː'kɒlənaɪz	vt. 使非殖民化
+decolonizes	8	diː'kɒlənaɪz	vt. 使非殖民化
+decolonizing	8	diː'kɒlənaɪz	vt. 使非殖民化
 decolor	10	di:'kʌlә	v. 脱色, 漂白
 decolorant	10	di:'kʌlәrәnt	n. 漂白剂adj.有脱色作用的, 漂白的
 decoloration	10	di:kʌlә'reiʃәn	n. 去色, 漂白
@@ -1747,7 +1747,7 @@ decolouring	10	di:'kʌlə	vt. 使脱色；将…漂白
 decolourize	10	di:'kʌlәraiz	vt. 使...脱色, 将...漂白
 decolours	10	di:'kʌlə	vt. 使脱色；将…漂白
 decommission	8	.di:kә'miʃәn	vt. 使退役
-decommissioned	9	ˌdi:kəˈmiʃənd	v. 使退役( decommission的过去式和过去分词 )
+decommissioned	8	ˌdi:kəˈmiʃənd	v. 使退役( decommission的过去式和过去分词 )
 decommissioning	8		[化] 退役; 设施退役; 停运
 decommissions	10	ˌdi:kəˈmiʃənz	v. 使退役( decommission的第三人称单数 )
 decommitment	10	,di:kә'mitmәnt	n. 解除承诺, 背弃义务
@@ -1757,19 +1757,19 @@ decompensation	10	di:.kɒmpen'seiʃәn	n. 补偿不全, 呼吸困难, 代谢失�
 decomposability	10	,di:kәmpәusә'biliti	n. 分解性
 decomposable	10	,di:kәm'pәjzәbl	a. 可分解的	[计] 可分解的
 decompose	6	.di:kәm'pәuz	v. 分解, (使)腐烂
-decomposed	8	.di:kәm'pәuzd	a. 已腐烂的, 已分解的
+decomposed	6	.di:kәm'pәuzd	a. 已腐烂的, 已分解的
 decomposer	10	.di:kәm'pәuzә	n. 分解体（分解已败死的原生质之有机体）；分解器
-decomposes	10	di:kəm'pəʊzɪz	v. 腐烂( decompose的第三人称单数 ); （使）分解; <化>分解（某物质、光线等）
-decomposing	8	ˌdi:kəmˈpəʊzɪŋ	v. 腐烂( decompose的现在分词 ); （使）分解; <化>分解（某物质、光线等）
+decomposes	6	di:kəm'pəʊzɪz	v. 腐烂( decompose的第三人称单数 ); （使）分解; <化>分解（某物质、光线等）
+decomposing	6	ˌdi:kəmˈpəʊzɪŋ	v. 腐烂( decompose的现在分词 ); （使）分解; <化>分解（某物质、光线等）
 decomposite	10	di:'kɒmpәzit	a. 与混合物混合的	n. 再混合物, 复合派生词
 decomposition	6	.di:kɒmpә'ziʃәn	n. 分解, 腐败, 变质	[化] 分解; 裂解
 decompound	10	.di:kәm'paund	vt. 分解, 再混合	n. 再混合物	a. 再混合的
 decompounded	10	,diːkəm'paʊnd	vt. 分解；再混合	a. 再混合的	n. 再混合物
 decompounding	10	,diːkəm'paʊnd	vt. 分解；再混合	a. 再混合的	n. 再混合物
 decompress	8	.di:kәm'pres	v. (使)减压
-decompressed	10	,diːkəm'pres	vt. 使减压, 使解除压力	vi. 减压
-decompresses	10	,diːkəm'pres	vt. 使减压, 使解除压力	vi. 减压
-decompressing	10	di:kəmp'resɪŋ	减压
+decompressed	8	,diːkəm'pres	vt. 使减压, 使解除压力	vi. 减压
+decompresses	8	,diːkəm'pres	vt. 使减压, 使解除压力	vi. 减压
+decompressing	8	di:kəmp'resɪŋ	减压
 decompression	7	,di:kәm'preʃәn	[计] 降压, 解除压缩, 脱压缩	[化] 减压
 decompressor	10	,di:kәm'presә(r)	n. 减压器
 deconcentrate	10	di:'kɒnsәntreit	vt. 使分散
@@ -1777,25 +1777,25 @@ deconcentration	10	di:,kɔnsәn'treiʃən	n. 分散, 排除集中	[法] 分治�
 decondition	10	dekɒn'dɪʃn	vt. 消除（人、动物的）条件反应, 消除（条件反应）； 使健康恶化
 decongest	10	,di:kәn'dʒest	v. 解除充血
 decongestant	8	,di:kәn'dʒestәnt	[医] 减轻充血的, 减充血剂
-decongestants	10	ˌdi:kənˈdʒestənts	n. 解充血药( decongestant的复数形式 )
+decongestants	8	ˌdi:kənˈdʒestənts	n. 解充血药( decongestant的复数形式 )
 decongestion	10	,di:kәn'dʒestʃən	n. (城市等)拥挤的消除(或缓解), [医]充血的减轻
 deconsecrate	10	di:'kɔnsikreit	vt.使不圣洁, 把…改作俗用
 deconsecration	10	'di:,kɔnsi'kreiʃən	n. deconsecrate（解构）的变形
 deconstruct	6	ˌdi:kənˈstrʌkt	vt. 解构（文学作品等）; 拆析
-deconstructed	9	ˌdi:kənˈstrʌktid	v. 解构（文学作品等）( deconstruct的过去式和过去分词 )
-deconstructing	10	di:kənst'rʌktɪŋ	v. 解构（文学作品等）( deconstruct的现在分词 )
+deconstructed	6	ˌdi:kənˈstrʌktid	v. 解构（文学作品等）( deconstruct的过去式和过去分词 )
+deconstructing	6	di:kənst'rʌktɪŋ	v. 解构（文学作品等）( deconstruct的现在分词 )
 deconstruction	7	,di:kәn'strʌkʃən	n. 解构,拆析(文学评论用语, 指找出文本中自身逻辑矛盾或自我拆解因素, 从而摧毁文本在人们心目中的传统建构)
 deconstructionism	9	dikən'strʌkʃənizm	n. 解构主义
 deconstructionist	9	,di:kən'strʌkʃənist	n. 解构者	a. 解构主义的
 deconstructive	8		解构主义
 deconstructivism	10	di:kənst'rʌktɪvɪzəm	反构成主义
 deconstructivist	10	,di:kən'strʌktivist	a. 解析的, 拆析的
-deconstructs	10	ˌdi:kənˈstrʌkts	v. 解构（文学作品等）( deconstruct的第三人称单数 )
+deconstructs	6	ˌdi:kənˈstrʌkts	v. 解构（文学作品等）( deconstruct的第三人称单数 )
 decontaminant	10	,di:kәn'tæminәnt	净化剂, 去污剂, 除染剂
 decontaminate	8	.di:kәn'tæmineit	vt. 净化, 排除污染
-decontaminated	10	ˈdi:kənˈtæmineitid	v. 净化, 排除污染( decontaminate的过去式和过去分词 )
-decontaminates	10	ˈdi:kənˈtæmineits	v. 净化, 排除污染( decontaminate的第三人称单数 )
-decontaminating	10	ˈdi:kənˈtæmineitɪŋ	v. 净化, 排除污染( decontaminate的现在分词 )
+decontaminated	8	ˈdi:kənˈtæmineitid	v. 净化, 排除污染( decontaminate的过去式和过去分词 )
+decontaminates	8	ˈdi:kənˈtæmineits	v. 净化, 排除污染( decontaminate的第三人称单数 )
+decontaminating	8	ˈdi:kənˈtæmineitɪŋ	v. 净化, 排除污染( decontaminate的现在分词 )
 decontamination	8		n. 净化, 排除污染	[化] 净化; 纯化; 清除放射性污染
 decontextualized	9		脱离语境的
 decontrol	9	.di:kәn'trәul	vt. 解除管理, 解除管制	n. 解除管理, 废除管制
@@ -1803,17 +1803,17 @@ decopper	10	di:'kɔpә	除铜, 脱铜
 decor	5	'deikɔ:(r); (?@) dei'kɔ:r	n. 装饰, 布置
 decora	10	'dekәrә	n. 德可拉铬锰钼钒钢
 decorate	3	'dekәreit	v. 装饰
-decorated	6	'dekәreitid	a. 装饰的, 修饰的
-decorates	10	ˈdekəreits	v. 装饰( decorate的第三人称单数 ); 点缀; 粉刷; 授予（某人）勋章
-decorating	6		n. 装饰；美化
+decorated	3	'dekәreitid	a. 装饰的, 修饰的
+decorates	3	ˈdekəreits	v. 装饰( decorate的第三人称单数 ); 点缀; 粉刷; 授予（某人）勋章
+decorating	3		n. 装饰；美化
 decoration	4	.dekә'reiʃәn	n. 装饰, 装饰品
 decoration day	4		装饰日；扫墓日
-decorations	8		n. 装修；装饰品（decoration的复数）
+decorations	4		n. 装修；装饰品（decoration的复数）	n. 装饰, 装饰品
 decorative	4	'dekәreitiv	a. 装饰性的
 decorative art	4		装饰艺术; 装饰性艺术饰品
 decoratively	9		adv. 装饰地
 decorator	6	'dekәreitә	n. 装饰家, 裱糊工, 室内外墙壁油漆工, 制景人员
-decorators	10	ˈdekəˌreɪtəz	n. <英>油漆匠, 裱糊匠( decorator的复数形式 )
+decorators	6	ˈdekəˌreɪtəz	n. <英>油漆匠, 裱糊匠( decorator的复数形式 )
 decore	10	di:'kɔ:	除芯
 decorous	8	'dekәrәs	a. 有礼貌的, 高雅的, 端正的
 decorously	8	'dekərəslɪ	adv. 有礼貌地, 高雅地
@@ -1828,27 +1828,27 @@ decorticator	10	di'kɔ:tikeitә	n. 剥皮器	[化] 去皮机
 decorum	7	di'kɒ:rәm	n. 端正, 礼貌, 合宜, 礼仪
 decoupage	9	.deiku:'pɑ:ʒ	n. 剪纸装饰
 decouple	8	di'kʌpl	[计] 去耦, 退耦, 分离
-decoupled	10	diˈkʌpld	v. 减弱（核爆炸）震波( decouple的过去式和过去分词 )
+decoupled	8	diˈkʌpld	v. 减弱（核爆炸）震波( decouple的过去式和过去分词 )
 decouples	10	diˈkʌplz	v. 减弱（核爆炸）震波( decouple的第三人称单数 )
-decoupling	9	di'kʌpliŋ	[计] 去耦, 退耦	[化] 解耦; 去偶; 去偶合
+decoupling	8	di'kʌpliŋ	[计] 去耦, 退耦	[化] 解耦; 去偶; 去偶合
 decoy	5	di'kɒi	n. 圈套, 诱骗	vt. 诱骗
 decoyinine	10	'dekɔiaini:n	德夸菌素
 decoyl	10	'dekɔil	辛酰
 decoylamide	10	di'kɔilәmaid	辛酰胺
-decoys	10	ˈdi:ˌkɔɪz	n. （用于诱捕鸟兽的）动物（或仿制物）( decoy的名词复数 ); 用于引诱某人落入圈套的人或物
+decoys	5	ˈdi:ˌkɔɪz	n. （用于诱捕鸟兽的）动物（或仿制物）( decoy的名词复数 ); 用于引诱某人落入圈套的人或物
 decrater	10	di:'kreitә	卸货机
 decrease	3	'di:kri:s	n. 减少, 减少量	v. 减少
 decrease to	3		减少到…
-decreased	6	di:ˈkri:st	v. （使）缩短, 减小, 减少( decrease的过去式和过去分词 )
-decreases	10	di:ˈkri:siz	n. 减小, 降低( decrease的名词复数 ); 减少（量）	v. （使）缩短, 减小, 减少( decrease的第三人称单数 )
-decreasing	6	di'kri:siŋ	[计] 下降的
+decreased	3	di:ˈkri:st	v. （使）缩短, 减小, 减少( decrease的过去式和过去分词 )
+decreases	3	di:ˈkri:siz	n. 减小, 降低( decrease的名词复数 ); 减少（量）	v. （使）缩短, 减小, 减少( decrease的第三人称单数 )
+decreasing	3	di'kri:siŋ	[计] 下降的
 decreasingly	10	di:'kri:siŋli	adv. 渐渐减少地, 渐减地
 decreation	10	,dɪkriː'eɪʃən	n. 非创造
 decree	4	di'kri:	n. 法令, 判决, 天意	vt. 颁布, 判决	vi. 发布命令
 decree-law	10	di'kri:lɔ:	n. 法令, 命令
 decreeable	10	di'kri:əbl	a. decree的变形
-decreed	10	dɪ'kriːd	vt. 命令（decree的过去式与过去分词形式）
-decrees	10	diˈkri:z	n. 命令( decree的名词复数 ); 法令; （法院的）裁定; 教令
+decreed	4	dɪ'kriːd	vt. 命令（decree的过去式与过去分词形式）
+decrees	4	diˈkri:z	n. 命令( decree的名词复数 ); 法令; （法院的）裁定; 教令
 decreet	10	di'kri:t	n. (苏格兰法律中的)最后判决,最终裁判
 decrement	8	'dekrimәnt	n. 渐减, 减少, 减少量	[计] 减量; 减
 decrepit	7	di'krepit	a. 衰老的
@@ -1864,26 +1864,26 @@ decretal	10	di'kri:tәl	n. 教皇的教令, 教令集	a. 法令的
 decretive	10	di'kri:tiv	a. 法令的, 法令性的	[法] 法令的, 命令的, 有法令效力的
 decretory	10	'dekritәri	a. 命令的, 法定的
 decrial	10	di'kraiәl	n. 反对, 责难, 诽谤
-decried	10	dɪˈkraɪd	v. <正>公开反对, 谴责( decry的过去式和过去分词 )
+decried	6	dɪˈkraɪd	v. <正>公开反对, 谴责( decry的过去式和过去分词 )
 decrier	10	di'kraiә	n. 责难的人
-decries	10	dɪˈkraɪz	v. <正>公开反对, 谴责( decry的第三人称单数 )
+decries	6	dɪˈkraɪz	v. <正>公开反对, 谴责( decry的第三人称单数 )
 decriminalise	10	di:'kriminəlaiz	vt. [主英国英语] =decriminalize
 decriminalization	8	di:,kriminәlai'zeiʃən; -li'z-	[法] 非刑事化, 非罪刑化, 合法化
 decriminalize	8	di:ˈkrɪmɪnəlaɪz	vt. 非刑事化
-decriminalized	10	di:ˈkrɪmənəˌlaɪzd	v. 非刑事化( decriminalize的过去式和过去分词 )
+decriminalized	8	di:ˈkrɪmənəˌlaɪzd	v. 非刑事化( decriminalize的过去式和过去分词 )
 decriminalizes	10	di:ˈkrɪmənəˌlaɪziz	v. 非刑事化( decriminalize的第三人称单数 )
-decriminalizing	10	di:ˈkrɪmənəˌlaɪzɪŋ	v. 非刑事化( decriminalize的现在分词 )
+decriminalizing	8	di:ˈkrɪmənəˌlaɪzɪŋ	v. 非刑事化( decriminalize的现在分词 )
 decrown	10	di'kraun	(块根)去根颈
 decrowner	10	di'kraunә	去瓶盖器, 开瓶器, 端切机
 decruit	10	di: 'kru: t	vt.<美> 把( 冗员等) 调出, 把…调离重要职位
 decrustation	10	,di:krʌs'teiʃәn	n. 脱皮	[医] 痂皮脱落, 脱痂
 decry	6	di'krai	vt. 反对, 责难, 诽谤, 诋毁
-decrying	10	dɪˈkraɪŋ	v. <正>公开反对, 谴责( decry的现在分词 )
+decrying	6	dɪˈkraɪŋ	v. <正>公开反对, 谴责( decry的现在分词 )
 decrypt	8	di:'kript	vt. 解...的密码	[计] 解密, 译码
-decrypted	10	diː'krɪpt	vt. 译电文；解密码；解释
+decrypted	8	diː'krɪpt	vt. 译电文；解密码；解释
 decryption	9	di:'kripʃәn	[计] 解密
 decryptograph	10	di:'kriptә^rɑ:f	v. 译(电文), 解释明白
-decrypts	10	diː'krɪpt	vt. 译电文；解密码；解释
+decrypts	8	diː'krɪpt	vt. 译电文；解密码；解释
 dectaphone	10	'dektәfәun	探漏水器
 decubation	10	,dekju:'beiʃәn	恢复期
 decubitus	10	di'kju:bitәs	n. 褥疮, 卧位	[医] 卧位, 卧, 褥疮
@@ -1922,13 +1922,13 @@ dedham	9		n. 戴德姆 (马萨诸塞州)
 dedicate	3	'dedikeit	vt. 献出, 贡献
 dedicate oneself to	5		把毕生献给,毕生致力于,献身于…
 dedicate to	3		献身
-dedicated	4	'dedikeitid	a. 专注的, 献身的
+dedicated	3	'dedikeitid	a. 专注的, 献身的
 dedicatee	9	.dedikә'ti:	n. 受奉献者
-dedicates	10	ˈdedikeits	v. 奉献( dedicate的第三人称单数 ); （为表示感情或敬意将著作、乐曲、艺术作品等）题献给（某人、某事业等）(to)
-dedicating	10	ˈdedikeitɪŋ	v. 奉献( dedicate的现在分词 ); （为表示感情或敬意将著作、乐曲、艺术作品等）题献给（某人、某事业等）(to);
+dedicates	3	ˈdedikeits	v. 奉献( dedicate的第三人称单数 ); （为表示感情或敬意将著作、乐曲、艺术作品等）题献给（某人、某事业等）(to)
+dedicating	3	ˈdedikeitɪŋ	v. 奉献( dedicate的现在分词 ); （为表示感情或敬意将著作、乐曲、艺术作品等）题献给（某人、某事业等）(to);
 dedication	4	.dedi'keiʃәn	n. 奉献, 献身, 献辞	[计] 专用
 dedication ceremony	4		剪彩仪式,开幕式,奠基式
-dedications	10	ˌdedɪˈkeɪʃənz	n. 奉献( dedication的复数形式 ); 献身精神; 教堂的)献堂礼; （书等作品上的）题词
+dedications	4	ˌdedɪˈkeɪʃənz	n. 奉献( dedication的复数形式 ); 献身精神; 教堂的)献堂礼; （书等作品上的）题词
 dedicative	10	'dedikeitiv	a. 贡献的, 献纳的
 dedicator	10	'dedikeitә	n. 奉献者, 捐赠者, 献呈者
 dedicatory	9	'dedikәtәri	a. 奉献的, 献纳的, 献呈的
@@ -1938,25 +1938,25 @@ dedolation	10	,dedә'leiʃәn	伤肢感
 dedolomitization	10	,dedәlɔmitai'eiʃәn	(=dedolomization)[地质]脱白云石化(作用), 脱白云作用
 dedoublement	10	di'dʌblmәnt	劈开, 两分
 deduce	5	di'dju:s	vt. 推论, 演绎出	[法] 推断, 推出, 演绎
-deduced	10	diˈdju:st	v. 推论, 演绎( deduce的过去式和过去分词 )
-deduces	10	diˈdju:siz	v. 推论, 演绎( deduce的第三人称单数 )
+deduced	5	diˈdju:st	v. 推论, 演绎( deduce的过去式和过去分词 )
+deduces	5	diˈdju:siz	v. 推论, 演绎( deduce的第三人称单数 )
 deducibility	10	dɪdju:sə'bɪlɪtɪ	可推断
 deducible	9	di'dju:sәbl	a. 可推论的
-deducing	10	diˈdju:sɪŋ	v. 推论, 演绎( deduce的现在分词 )
+deducing	5	diˈdju:sɪŋ	v. 推论, 演绎( deduce的现在分词 )	vt. 推论, 演绎出	[法] 推断, 推出, 演绎
 deduck	10	'di:dʌk	n. <口>扣除额,(付税时的)减免额
 deduct	5	di'dʌkt	vt. 扣除, 减去	[经] 扣除, 减去, 折扣
-deducted	10	diˈdʌktid	v. 扣除, 减去( deduct的过去式和过去分词 )
+deducted	5	diˈdʌktid	v. 扣除, 减去( deduct的过去式和过去分词 )
 deductibility	8	di,dʌkti'biliti	可推断性
 deductible	6	di'dʌktәbl	a. 可扣除的	[经] 可减的
-deductibles	10	di'dʌktəblz	n. [保险] 免赔额（deductible的复数）；自付额
-deducting	10	diˈdʌktɪŋ	v. 扣除, 减去( deduct的现在分词 )
+deductibles	6	di'dʌktəblz	n. [保险] 免赔额（deductible的复数）；自付额
+deducting	5	diˈdʌktɪŋ	v. 扣除, 减去( deduct的现在分词 )	vt. 扣除, 减去	[经] 扣除, 减去, 折扣
 deduction	5	di'dʌkʃәn	n. 减除, 扣除, 减除额, 推论	[医] 演绎, 推论
-deductions	10	dɪ'dʌkʃnz	n. 扣除( deduction的复数形式 ); 结论; 扣除的量; 推演
+deductions	5	dɪ'dʌkʃnz	n. 扣除( deduction的复数形式 ); 结论; 扣除的量; 推演
 deductive	7	di'dʌktiv	a. 推论的, 演绎的	[法] 推定的, 推断的, 演绎的
 deductively	10	dɪ'dʌktɪvlɪ	adv. 演绎地; 推论地
 deductivism	10	di'dʌktivizəm	n. [哲]演绎主义
 deductivist	10	di'dʌktivist	n. & adj.[哲]演绎派的(哲学家)
-deducts	10	diˈdʌkts	v. 扣除, 减去( deduct的第三人称单数 )
+deducts	5	diˈdʌkts	v. 扣除, 减去( deduct的第三人称单数 )
 dedust	10	di:'dʌst	除尘[灰], 脱尘
 dee	5	di:	n. D字形马具	[医] D形电极(回旋加速器内)
 deed	4	di:d	n. 行为, 实行, 契约	vt. 立契转让
@@ -1964,16 +1964,16 @@ deed poll	4	di:d pəul	n. 单条契约
 deedbox	10	'di:dbɒks	n. 契据文书保险箱
 deedful	10	'diːdfʊl	a. 很有功绩的；有效的；活跃的
 deedless	10	'di:dlis	a. 没有行动的, 不活动的, 没有功绩的
-deeds	10	di:dz	n. 行为( deed的复数形式 ); 行动; <律>契约; 证书
+deeds	4	di:dz	n. 行为( deed的复数形式 ); 行动; <律>契约; 证书
 deedy	10	'di:di	a. <英方>积极的,活跃的, 勤奋的, 认真的
 deejay	7	'di:dʒei	n. 播放音乐的人(DJ)
 deek	10	'di:k	vt. [英国方言][常用祈使语气以引起注意]看看吧	n. [美国俚语]私人侦探; 侦探，侦察员
 deem	4	di:m	v. 认为, 相信
-deemed	10	di:md	v. 认为, 相信( deem的过去式和过去分词 ); 想
-deeming	10	di:mɪŋ	v. 认为, 相信( deem的现在分词 ); 想
+deemed	4	di:md	v. 认为, 相信( deem的过去式和过去分词 ); 想
+deeming	4	di:mɪŋ	v. 认为, 相信( deem的现在分词 ); 想
 deemphasis	10	di:'emfәsis	n. 降低重要性
 deemphasize	10	di:'emfәsaiz	vt. 不再给予强调, 使不重要
-deems	10	di:mz	v. 认为, 相信( deem的第三人称单数 ); 想
+deems	4	di:mz	v. 认为, 相信( deem的第三人称单数 ); 想
 deemster	10	'di:mstә	n. 法官(英国马恩岛两法官职位之一)
 deenergization	10	di:,enәdʒai'zeiʃәn	去激励, 断开
 deentrainment	10	di:en'treinmәnt	去夹带, 除雾末, 防止带走, 收集, 捕捉
@@ -2017,11 +2017,11 @@ deep-space	10	'di:psp'eɪs	adj. （太阳系以外的）远太空，深空，远
 deep-voiced	10	'di:pv'ɔɪst	adj. 声音低沉的
 deepdeepen	10	ˊdipәn	vi. 深化<br />vt. 使加深,使强烈
 deepen	4	'dipәn	vi. 深化	vt. 使加深, 使强烈
-deepened	9	ˈdi:pənd	v. 变深, 加深( deepen的过去式和过去分词 ); 加浓
-deepening	6	'di:pәniŋ	n. 加深, 延深；向下侵蚀
-deepens	10	ˈdi:pənz	v. 变深, 加深( deepen的第三人称单数 ); 加浓
-deeper	4		a. 更深
-deepest	5	dipɪst	a. 深的（ deep的最高级 ）; 严重的; 深奥的; 有…深的
+deepened	4	ˈdi:pənd	v. 变深, 加深( deepen的过去式和过去分词 ); 加浓
+deepening	4	'di:pәniŋ	n. 加深, 延深；向下侵蚀
+deepens	4	ˈdi:pənz	v. 变深, 加深( deepen的第三人称单数 ); 加浓
+deeper	1		a. 更深
+deepest	1	dipɪst	a. 深的（ deep的最高级 ）; 严重的; 深奥的; 有…深的
 deepfelt	10	'di:pfelt	a. 深深感到的,深切的
 deepfreeze	10	.di:p'fri:z	n. 冷藏箱, 速冻, 暂时中止	vt. 保存于冷冻箱, 冷藏
 deepfry	10	ˊdiːpfrai	v. 用炸锅油炸
@@ -2054,32 +2054,32 @@ deet	10	'di:t	n. 避蚊胺(一种驱蚊剂)
 deethanizer	10	di:'eθeinaizә	脱乙烷塔, 乙烷馏除塔
 def	9		[计] 数据输入设施, 定义	[医] 乳牙龋数(率)(d=需补牙数,e=需拔牙数,f=已拔牙数)
 deface	7	di'feis	vt. 损伤外观	[法] 毁伤外貌, 破坏外观, 涂污
-defaced	10	diˈfeist	v. 损伤外观, 丑化, 使失面子( deface的过去式和过去分词 )
+defaced	7	diˈfeist	v. 损伤外观, 丑化, 使失面子( deface的过去式和过去分词 )
 defacement	9		n. 毁损	[法] 损毁, 涂污, 损毁物
-defaces	10	diˈfeisiz	v. 损伤外观, 丑化, 使失面子( deface的第三人称单数 )
-defacing	10	diˈfeisɪŋ	v. 损伤外观, 丑化, 使失面子( deface的现在分词 )
+defaces	7	diˈfeisiz	v. 损伤外观, 丑化, 使失面子( deface的第三人称单数 )
+defacing	7	diˈfeisɪŋ	v. 损伤外观, 丑化, 使失面子( deface的现在分词 )
 defaecate	10	'defәkeit	v. (=defecate)通便, 澄清
 defalcate	8	di'fælkeit	vi. 盗用公款, 侵吞公款	[经] 侵吞, 盗用, 贪污
-defalcated	10	'diːfælkeɪt	vi. 盗用公款, 挪用公款；贪污
-defalcates	10	'diːfælkeɪt	vi. 盗用公款, 挪用公款；贪污
-defalcating	10	'diːfælkeɪt	vi. 盗用公款, 挪用公款；贪污
+defalcated	8	'diːfælkeɪt	vi. 盗用公款, 挪用公款；贪污
+defalcates	8	'diːfælkeɪt	vi. 盗用公款, 挪用公款；贪污
+defalcating	8	'diːfælkeɪt	vi. 盗用公款, 挪用公款；贪污
 defalcation	10	.di:fæl'keiʃәn	n. 盗用公款, 亏空, 亏空额	[法] 盗用公款, 监守自盗, 亏空额
 defalcator	10	di'fælkeitә	n. 盗用公款的人	[法] 盗用公款者, 监守自盗者, 委托金亏空人
 defamation	7	.defә'meiʃәn	n. 破坏名誉, 中伤, 诽谤	[法] 破坏名誉, 中伤, 毁谤
 defamatory	8	di'fæmәtәri	a. 破坏名誉的, 诽谤的	[法] 破坏名誉的, 诽谤的, 中伤的
 defame	7	di'feim	vt. 诽谤, 中伤, 破坏名誉	[法] 诽谤, 中伤, 诋毁名誉
-defamed	10	dɪˈfeɪmd	v. 诽谤, 中伤( defame的过去式和过去分词 )
-defames	10	dɪˈfeɪmz	v. 诽谤, 中伤( defame的第三人称单数 )
+defamed	7	dɪˈfeɪmd	v. 诽谤, 中伤( defame的过去式和过去分词 )
+defames	7	dɪˈfeɪmz	v. 诽谤, 中伤( defame的第三人称单数 )
 defamiliarization	9		陌生化
-defaming	10	dɪ'feɪmɪŋ	v. 诽谤, 中伤( defame的现在分词 )
+defaming	7	dɪ'feɪmɪŋ	v. 诽谤, 中伤( defame的现在分词 )	vt. 诽谤, 中伤, 破坏名誉	[法] 诽谤, 中伤, 诋毁名誉
 defang	9	di:'fæŋ	v. 拔去...的尖牙
 defat	10	di:'fæt	vt. 使脱脂	[医] 脱脂
 defatted	10	di:'fætid	a. 脱脂的	[医] 脱脂的
 default	4	di'fɒ:lt	n. 违约, 不履行责任, 缺席, 默认值	v. 疏怠职责, 缺席, 拖欠, 默认	[计] 默认; 默认值; 缺省值
 default on	4	diˈfɔ:lt ɔn	拖欠…; 未出席…
-defaulted	9	diˈfɔ:ltid	v. 弃权( default的过去式和过去分词 ); 违约; [法律]（经法院传唤而）不到庭; 不履行义务（或职责）
+defaulted	4	diˈfɔ:ltid	v. 弃权( default的过去式和过去分词 ); 违约; [法律]（经法院传唤而）不到庭; 不履行义务（或职责）
 defaulter	7	di'fɒ:ltә	n. 不履行义务者, 缺席者, 违反军规者	[法] 不出庭者, 违约者, 亏空公款者
-defaulters	10	diˈfɔ:ltə(r)	n. 不履行者, 违反军规者, 缺席者( defaulter的复数形式 )
+defaulters	7	diˈfɔ:ltə(r)	n. 不履行者, 违反军规者, 缺席者( defaulter的复数形式 )
 defaunated	10	di:'fɔ:neitid	去动物区系的
 defaunation	10	,diːfɔː'neɪʃən	驱除原虫
 defeasance	10	di'fi:zәns	n. 使无效, 废止, 契约解除条件	[经] (契约)作废, 废除
@@ -2088,18 +2088,18 @@ defease	10	di'fi:z	vt. 使作废，废除(合同、契约等)：
 defeasible	10	di'fi:zәbl	a. 可废止的	[法] 可作废的, 可取消的
 defeat	3	di'fi:t	n. 败北, 失败	vt. 击败, 使落空
 defeat a bill	3		否决提案
-defeated	5	diˈfi:tid	v. 击败( defeat的过去式和过去分词 ); 战胜; 挫败; 使困惑
-defeating	10	diˈfi:tɪŋ	v. 击败( defeat的现在分词 ); 战胜; 挫败; 使困惑
+defeated	3	diˈfi:tid	v. 击败( defeat的过去式和过去分词 ); 战胜; 挫败; 使困惑
+defeating	3	diˈfi:tɪŋ	v. 击败( defeat的现在分词 ); 战胜; 挫败; 使困惑
 defeatism	8	di'fi:tizm	n. 失败主义
 defeatist	7	di'fi:tist	n. 失败主义者
-defeatists	10	dɪˈfi:tɪsts	n. 失败主义 （者）的( defeatist的复数形式 )
-defeats	10	diˈfi:ts	v. 击败( defeat的第三人称单数 ); 战胜; 挫败; 使困惑
+defeatists	7	dɪˈfi:tɪsts	n. 失败主义 （者）的( defeatist的复数形式 )
+defeats	3	diˈfi:ts	v. 击败( defeat的第三人称单数 ); 战胜; 挫败; 使困惑
 defeature	10	di'fi:tʃә	vt. 损坏...的外貌
 defeatured	10	dɪ'fiːtʃə	vt. 损坏…的外貌	n. 损坏外貌
 defecate	8	'defikeit	vt. 除去污物, 澄清, 净化	vi. 澄清, 排便
-defecated	10	ˈdefikeitid	v. 澄清( defecate的过去式和过去分词 ); 排便
-defecates	10	ˈdefikeits	v. 澄清( defecate的第三人称单数 ); 排便
-defecating	10	ˈdefikeitɪŋ	v. 澄清( defecate的现在分词 ); 排便
+defecated	8	ˈdefikeitid	v. 澄清( defecate的过去式和过去分词 ); 排便
+defecates	8	ˈdefikeits	v. 澄清( defecate的第三人称单数 ); 排便
+defecating	8	ˈdefikeitɪŋ	v. 澄清( defecate的现在分词 ); 排便
 defecation	8	.defi'keiʃәn	n. 澄清, 净化, 排便	[化] 澄清; 澄清作用
 defecator	10	'defikeitә	n. 澄清者, 清净器
 defecatory	10	'defi,keitәri	排粪的
@@ -2107,7 +2107,7 @@ defect	4	di'fekt	n. 缺点	[医] 缺损, 缺陷
 defect to	4		向…投诚,投向,叛逃…
 defect-free	10	diˈfekt fri:	adj. 无缺陷的
 defection	6	di'fekʃәn	n. 背叛, 缺乏, 毛病	[法] 缺点, 过失, 背叛
-defections	10	dɪ'fekʃn	n. 背叛；缺点；变节；脱党
+defections	6	dɪ'fekʃn	n. 背叛；缺点；变节；脱党
 defectivation	10	di,fekti'veiʃәn	n. [语]不完全变化,变形不全
 defective	5	di'fektiv	a. 有缺陷的, 欠缺的	n. 有缺陷的人, 不完全变化词
 defectively	10	dɪ'fektɪvlɪ	adv. 有缺陷地, 缺乏地
@@ -2115,7 +2115,7 @@ defectiveness	10	diˊfektivnis	n. 有缺陷;欠缺
 defectogram	10	di'fektә^ræm	探伤图
 defectology	10	di,fek'tɔlәdʒi	n. 缺损学(一门研究人体缺损原因及其治疗方法的学科)
 defector	6	di'fektә	n. 背叛者, 叛离者	[法] 变节分子, 背叛者, 开小差者
-defectors	10	dɪˈfektəz	n. 叛离者, 逃兵, 背叛者( defector的复数形式 )
+defectors	6	dɪˈfektəz	n. 叛离者, 逃兵, 背叛者( defector的复数形式 )
 defectoscope	10	di'fektәskәup	探伤仪[器]
 defectoscopy	10	di,fek'tɔskәpi	探伤法, 探伤学X-ray defectoscopy X射线探伤法
 defederalization	10	di:,fedərəlai'zeiʃən	n. defederalize的变形
@@ -2128,19 +2128,19 @@ defence program	1		un. 保护程序
 defence reaction	2	diˈfens riˈækʃən	防御反应
 defence system	1	diˈfens ˈsistəm	防卫系统
 defenceless	6	di'fenslis	a. 无防御的, 没有保护的, 无助的, 无防备的
-defences	10	dɪ'fensɪs	n. 辩护( defence的复数形式 ); 防御; 防御工事; 后卫
+defences	1	dɪ'fensɪs	n. 辩护( defence的复数形式 ); 防御; 防御工事; 后卫
 defencing	10	dɪ'fens	n. [主英国英语]；保卫；防御；防守，守卫；捍卫；保护
 defend	2	di'fend	vt. 防护, 辩护, 防卫	[法] 作...的辩护律师, 辩护, 为...答辩
 defend against	2		防御,防卫
 defend from	2		保卫
 defendable	9	di'fendәbl	a. 可防御的
 defendant	2	di'fendәnt	n. 被告	[经] 被告方
-defendants	10	dɪ'fendənts	n. 被告( defendant的复数形式 )
-defended	10	diˈfendid	v. 辩护( defend的过去式和过去分词 ); 保卫; （足球、曲棍球等）防守; 进行辩护
+defendants	2	dɪ'fendənts	n. 被告( defendant的复数形式 )	n. 被告	[经] 被告方
+defended	2	diˈfendid	v. 辩护( defend的过去式和过去分词 ); 保卫; （足球、曲棍球等）防守; 进行辩护
 defender	3	di'fendә	n. 防卫者, 防护者, 辩护者	[法] 辩护人, 保护人
-defending	6	diˈfendɪŋ	v. 辩护( defend的现在分词 ); 保卫; （足球、曲棍球等）防守; 进行辩护
+defending	2	diˈfendɪŋ	v. 辩护( defend的现在分词 ); 保卫; （足球、曲棍球等）防守; 进行辩护
 defendress	10	dɪ'fendrɪs	n. 女守卫者, 女保守者；女防御者；女保护人；女辩护人
-defends	10	diˈfendz	v. 辩护( defend的第三人称单数 ); 保卫; （足球、曲棍球等）防守; 进行辩护
+defends	2	diˈfendz	v. 辩护( defend的第三人称单数 ); 保卫; （足球、曲棍球等）防守; 进行辩护
 defenestrate	10	diː'fenɪstreɪt	vt. 把(某人或某物)抛出窗外
 defenestration	10	di:.feni'streiʃәn	n. 丢出窗外
 defense	1	di'fens	n. 防卫, 防卫物	[医] 防御
@@ -2179,12 +2179,12 @@ deferentiality	10	difә,renʃi'æliti	可微分性
 deferentially	9	ˌdefə'renʃəlɪ	adv. 表示敬意地, 谦恭地
 deferentitis	10	,difәren'taitis	输精管炎
 deferment	8	di'fә:mәnt	n. 迁延, 延期	[经] 递延项目, 延期
-deferments	10	diˈfə:mənts	n. 迁延, 延期, 暂缓( deferment的复数形式 )
+deferments	8	diˈfə:mənts	n. 迁延, 延期, 暂缓( deferment的复数形式 )
 deferrable	10	di'fә:rәbl	a. 可延期的, 可推迟的	n. 缓役者
 deferral	8	di'fә:rәl	n. 延期, 缓役, 迟延	[计] 延迟的
-deferrals	10	dɪ'fɜ:rəlz	n. 延期, 缓役( deferral的复数形式 )
+deferrals	8	dɪ'fɜ:rəlz	n. 延期, 缓役( deferral的复数形式 )
 deferred	5	di'f\\\\:d	a. 推迟的, 迟延的	[计] 递延的
-defers	10	diˈfə:z	v. 拖延, 延缓, 推迟( defer的第三人称单数 ); 服从某人的意愿, 遵从
+defers	5	diˈfə:z	v. 拖延, 延缓, 推迟( defer的第三人称单数 ); 服从某人的意愿, 遵从
 defervescence	10	,difә'vesns	n. 退热	[医] 热退期, 退热期
 deffer	10	def	a. [俚语]；杰出的, 优秀的	adv. [美国口语]当然；肯定地, 一定地
 deffest	10	def	a. [俚语]；杰出的, 优秀的	adv. [美国口语]当然；肯定地, 一定地
@@ -2201,30 +2201,30 @@ defibrillator	7	di'fɑibrileitә(r)	[医] 去纤颤器, 除纤颤器
 defibrinate	10	di:'fibrineit	vt . [医]除去( 血液) 的纤维蛋白
 defibrination	10	di:,faibri'neiʃәn	脱纤维蛋白
 deficience	10	di'fiʃəns	n. 机能不全; 缺乏; 缺点（等于deficiency）
-deficiencies	10	diˈfiʃənsiz	n. 缺乏( deficiency的名词复数 ); 不足; 缺点; 缺陷
+deficiencies	4	diˈfiʃənsiz	n. 缺乏( deficiency的名词复数 ); 不足; 缺点; 缺陷
 deficiency	4	di'fiʃәnsi	n. 缺乏, 不足	[医] 缺乏, 不足
 deficient	6	di'fiʃәnt	a. 不足的, 不充分的, 有缺陷的
 deficiently	10	diˊfiʃәntli	adv. 不充分地
 deficit	3	'defisit	n. 赤字, 不足额	[医] 短缺
-deficits	10	ˈdefisits	n. 不足额( deficit的复数形式 ); 赤字; 亏空; 亏损
-defied	10	diˈfaid	v. 不服从( defy的过去式和过去分词 ); 公然反抗; 蔑视; 向…挑战
+deficits	3	ˈdefisits	n. 不足额( deficit的复数形式 ); 赤字; 亏空; 亏损
+defied	4	diˈfaid	v. 不服从( defy的过去式和过去分词 ); 公然反抗; 蔑视; 向…挑战
 defier	10	di'faiә	n. 挑战者, 蔑视者, 对抗者
-defies	10	diˈfaiz	v. 不服从( defy的第三人称单数 ); 公然反抗; 蔑视; 向…挑战
+defies	4	diˈfaiz	v. 不服从( defy的第三人称单数 ); 公然反抗; 蔑视; 向…挑战
 defilade	10	.defi'leid	vt. 遮蔽	n. 遮蔽
 defiladed	10	,defɪ'leɪd	vt. 遮蔽	n. 遮蔽
 defilading	10	,defɪ'leɪd	vt. 遮蔽	n. 遮蔽
 defile	7	di'fail	vt. 弄脏, 污损, 败坏	vi. 以纵队前进	n. 隘路, 狭道
-defiled	10	dɪˈfaɪld	v. 玷污( defile的过去式和过去分词 ); 污染; 弄脏; 纵列行进
+defiled	7	dɪˈfaɪld	v. 玷污( defile的过去式和过去分词 ); 污染; 弄脏; 纵列行进
 defilement	8	di'failmәnt	n. 弄脏, 污秽, 污辱	[法] 污辱, 沾污, 污损
-defiles	10	dɪˈfaɪlz	v. 玷污( defile的第三人称单数 ); 污染; 弄脏; 纵列行进
-defiling	10	dɪˈfaɪlɪŋ	v. 玷污( defile的现在分词 ); 污染; 弄脏; 纵列行进
+defiles	7	dɪˈfaɪlz	v. 玷污( defile的第三人称单数 ); 污染; 弄脏; 纵列行进
+defiling	7	dɪˈfaɪlɪŋ	v. 玷污( defile的现在分词 ); 污染; 弄脏; 纵列行进
 definable	7	di'fainәbl	a. 可解说的, 可下定义的, 可解释的
 define	2	di'fain	vt. 定义, 规定, 使明确	[计] 定义
-defined	5	di'faind	a. 清晰的, 轮廓分明的；有定义的, 确定的
+defined	2	di'faind	a. 清晰的, 轮廓分明的；有定义的, 确定的
 definer	9		n. 定义者（define的名词形式）
 definiendum	10	di,fini'endәm	n. 被下定义的词
 definiens	10	di'fini,әnz	n. 定义
-defining	5		[计] 定义的
+defining	2		[计] 定义的
 definite	4	'definit	a. 明确的, 一定的	[法] 明确的, 确切的, 一定的
 definite article	4	ˈdefinit ˈɑ:tikl	n. 定冠词
 definite quantity	4	ˈdefinit ˈkwɔntiti	定量
@@ -2244,23 +2244,23 @@ deflagrates	10	'defləgreɪt	vt. 使…爆燃；使…突然燃烧	vi. 迅速燃
 deflagrating	10	'defləgreɪt	vt. 使…爆燃；使…突然燃烧	vi. 迅速燃烧；暴燃
 deflagration	10	,deflә'^reiʃәn	n. 突然燃烧, 爆燃	[化] 暴燃; 暴燃作用
 deflate	6	di'fleit	vt. 放气, 抽出空气, 使缩小	vi. 缩小
-deflated	8		a. 泄气的
+deflated	6		a. 泄气的
 deflater	10	dɪ'fleɪt	vt. 抽去(或放掉)(气球、车胎等充气物)的气, 抽气, 放气：；降低；缩小；减少：	vi. 泄气；抽气；瘪掉；缩小；【经济学】紧缩通货；物价下降(inflate之对)
-deflates	10	dɪˈfleɪts	v. （使）漏气( deflate的第三人称单数 ); （使）…瘪下去; 紧缩（通货）; 降低（价格）
-deflating	9	dɪˈfleɪtɪŋ	v. （使）漏气( deflate的现在分词 ); （使）…瘪下去; 紧缩（通货）; 降低（价格）
+deflates	6	dɪˈfleɪts	v. （使）漏气( deflate的第三人称单数 ); （使）…瘪下去; 紧缩（通货）; 降低（价格）
+deflating	6	dɪˈfleɪtɪŋ	v. （使）漏气( deflate的现在分词 ); （使）…瘪下去; 紧缩（通货）; 降低（价格）
 deflation	7	di'fleiʃәn	n. 放气, 缩小, 通货紧缩	[医] 放气, 解除气胀
 deflationary	8	di'fleiʃәnәri	a. 通货紧缩的	[经] 紧缩(通货)的
 deflationist	10	di'fleiʃәnist	n. 主张通货紧缩者
 deflator	9		[经] 平减指数
 deflect	5	di'flekt	vt. 转移, 使偏斜	vi. 偏斜
 deflectable	10	dɪ'flektəbl	a. 可转向的；可偏离的；可挠曲的
-deflected	9	dɪf'lektɪd	a. 偏离的	v. （使）偏斜, （使）偏离, （使）转向( deflect的过去式和过去分词 )
+deflected	5	dɪf'lektɪd	a. 偏离的	v. （使）偏斜, （使）偏离, （使）转向( deflect的过去式和过去分词 )
 deflection	7	di'flekʃәn	n. 歪斜, 偏, 偏向	[医] 偏向, 偏离, 偏转(光), 偏转, 波(心电图)
-deflections	10	dɪf'lekʃnz	n. （尤指击中某物后）突然转向, 偏斜, 偏离( deflection的复数形式 )
+deflections	7	dɪf'lekʃnz	n. （尤指击中某物后）突然转向, 偏斜, 偏离( deflection的复数形式 )
 deflective	10	di'flektiv	a. 偏倚的, 偏斜的, 歪斜的
 deflector	8	di'flektә	n. 导向装置, 致偏仪	[化] 导流板; 弧形导流器; 偏流板; 偏转板
 deflectoscope	10	di'flektәskәup	缺陷检查仪
-deflects	10	diˈflekts	v. （使）偏斜, （使）偏离, （使）转向( deflect的第三人称单数 )
+deflects	5	diˈflekts	v. （使）偏斜, （使）偏离, （使）转向( deflect的第三人称单数 )
 deflegmate	10	di'fle^meit	分凝, 分馏
 deflex	10	di'fleks	v. 使向下弯曲
 deflexed	10	di'flekst	a. 向下弯曲的
@@ -2270,9 +2270,9 @@ deflorate	10	di'flɔ:rit	a. 过了开花期的, 已开过花的
 defloration	10	.di:flɒ:'reiʃәn	n. 摘花, 蹂躏处女, 玷污	[医] 处女膜破裂
 deflorescence	10	,deflә'resns	皮疹消退
 deflower	9	di:'flauә	vt. 采花
-deflowered	10	di:ˈflauəd	v. 摧毁…的花( deflower的过去式和过去分词 ); 夺去（妇女的）贞节; 奸污; 蹂躏
-deflowering	10	di:ˈflauərɪŋ	v. 摧毁…的花( deflower的现在分词 ); 夺去（妇女的）贞节; 奸污; 蹂躏
-deflowers	10	di:ˈflauəz	v. 摧毁…的花( deflower的第三人称单数 ); 夺去（妇女的）贞节; 奸污; 蹂躏
+deflowered	9	di:ˈflauəd	v. 摧毁…的花( deflower的过去式和过去分词 ); 夺去（妇女的）贞节; 奸污; 蹂躏
+deflowering	9	di:ˈflauərɪŋ	v. 摧毁…的花( deflower的现在分词 ); 夺去（妇女的）贞节; 奸污; 蹂躏
+deflowers	9	di:ˈflauəz	v. 摧毁…的花( deflower的第三人称单数 ); 夺去（妇女的）贞节; 奸污; 蹂躏
 defluent	10	'defluәnt	a. 向下流的	n. (从湖、冰盖等的)流下物
 defluidization	10	,di:flu:idai'zeiʃәn	流态化(作用)停滞, 反流态化
 defluorinate	10	,di'fluәrineit	脱氟
@@ -2284,11 +2284,11 @@ defoe	8	di'fәu, dә'fәu	n. 笛福（英国小说家）
 defog	10	di:'fɒg	vt. 从...除雾
 defogger	10	di:'fɔ^ә(r)	n. 除雾器
 defoliant	9	di:'fәuliәnt	n. 脱叶剂, 落叶剂	[化] 脱叶剂
-defoliants	10	di:ˈfəuliənts	n. <美>脱叶剂, 落叶剂( defoliant的复数形式 )
+defoliants	9	di:ˈfəuliənts	n. <美>脱叶剂, 落叶剂( defoliant的复数形式 )
 defoliate	9	di:'fәulieit	v. (使)落叶
-defoliated	10	di:ˈfəulieitid	v. （使）落叶( defoliate的过去式和过去分词 )
-defoliates	10	di:ˈfəulieits	v. （使）落叶( defoliate的第三人称单数 )
-defoliating	10	di:ˈfəulieitɪŋ	v. （使）落叶( defoliate的现在分词 )
+defoliated	9	di:ˈfəulieitid	v. （使）落叶( defoliate的过去式和过去分词 )
+defoliates	9	di:ˈfəulieits	v. （使）落叶( defoliate的第三人称单数 )
+defoliating	9	di:ˈfəulieitɪŋ	v. （使）落叶( defoliate的现在分词 )
 defoliation	9	di:fәuli'eiʃәn	n. 落叶
 defoliator	8	di'fәulieitә	n. 除叶剂, 食叶之昆虫
 deforce	10	di'fɔ:s	霸占, 强占
@@ -2297,43 +2297,43 @@ deforciant	10	di'fɔ:ʃәnt	n. [律](不动产的)非法占有者
 deforcing	10	dɪ'fɔːs	vt. 强占, 霸占
 deforest	7	.di:'fɒrist	vt. 滥伐森林, 砍掉...上的树林
 deforestation	6	di:.fɒ:ri'steiʃәn	n. 采伐森林, 森林开伐	[法] 砍伐森森
-deforested	8	diˈfɔristid	v. 砍伐…山林( deforest的过去式和过去分词 )
-deforesting	10	diˈfɔristɪŋ	v. 砍伐…山林( deforest的现在分词 )
-deforests	10	diˈfɔrists	v. 砍伐…山林( deforest的第三人称单数 )
+deforested	7	diˈfɔristid	v. 砍伐…山林( deforest的过去式和过去分词 )
+deforesting	7	diˈfɔristɪŋ	v. 砍伐…山林( deforest的现在分词 )
+deforests	7	diˈfɔrists	v. 砍伐…山林( deforest的第三人称单数 )
 deform	7	di'fɒ:m	vt. 使残缺, 使变形	vi. 变形
 deformability	10	difɔ:mә'biliti	可变形能力, 形变度, 可塑性
 deformable	9	,di'fɔ:mәbl	a. 可变形的
 deformalize	10	di'fɔ:mәlɑiz	vt.使非正式, 使不拘礼节, 简化
 deformation	7	.di:fɒ:'meiʃәn	n. 损形, 变丑, 畸形	[化] 变形; 形变
-deformations	10	di:fɔ:'meɪʃənz	n. 损形( deformation的复数形式 ); 变形; 畸形; 破相
+deformations	7	di:fɔ:'meɪʃənz	n. 损形( deformation的复数形式 ); 变形; 畸形; 破相
 deformative	10	di'fɔ:mәtiv	a. 使形状损坏的, 引起畸形的, 使变形的, 致丑陋的
 deformed	6	di'fɒ:md	a. 畸形的, 残废的, 丑陋的
 deformeter	10	di'fɔ:mitә	变形测定器, 应变仪
-deformities	10	dɪˈfɔ:mɪti:z	n. 畸形的人（或物）( deformity的名词复数 ); 畸形状态; （道德等方面的）缺陷; 畸形（或残缺）的部分
+deformities	6	dɪˈfɔ:mɪti:z	n. 畸形的人（或物）( deformity的名词复数 ); 畸形状态; （道德等方面的）缺陷; 畸形（或残缺）的部分
 deformity	6	di'fɒ:mәti	n. 残缺, 畸形, 残缺者	[医] 变形, 畸形
-deforms	10	dɪˈfɔ:mz	v. 使变形, 使残废, 丑化( deform的第三人称单数 )
+deforms	7	dɪˈfɔ:mz	v. 使变形, 使残废, 丑化( deform的第三人称单数 )
 defossate	10	di'fɔseit	隐藏的, 挖埋的
 defraud	6	di'frɒ:d	vt. 欺骗	[经] 骗取, 诈取, 欺骗
-defrauded	9	dɪˈfrɔ:did	v. 诈取, 骗取( defraud的过去式和过去分词 )
-defrauding	10	dɪˈfrɔ:dɪŋ	v. 诈取, 骗取( defraud的现在分词 )
-defrauds	10	dɪˈfrɔ:dz	v. 诈取, 骗取( defraud的第三人称单数 )
+defrauded	6	dɪˈfrɔ:did	v. 诈取, 骗取( defraud的过去式和过去分词 )
+defrauding	6	dɪˈfrɔ:dɪŋ	v. 诈取, 骗取( defraud的现在分词 )
+defrauds	6	dɪˈfrɔ:dz	v. 诈取, 骗取( defraud的第三人称单数 )
 defray	7	di'frei	vt. 支付, 支出	[经] 支付或准备支付
-defrayed	10	dɪˈfreɪd	v. <正>支付, 付给( defray的过去式和过去分词 )
-defraying	10	dɪˈfreɪŋ	v. <正>支付, 付给( defray的现在分词 )
-defrays	10	dɪˈfreɪz	v. <正>支付, 付给( defray的第三人称单数 )
+defrayed	7	dɪˈfreɪd	v. <正>支付, 付给( defray的过去式和过去分词 )
+defraying	7	dɪˈfreɪŋ	v. <正>支付, 付给( defray的现在分词 )
+defrays	7	dɪˈfreɪz	v. <正>支付, 付给( defray的第三人称单数 )
 defreeze	10	di:'fri:z	解冻, 溶化
 defries	6		[人名] 德弗里斯
 defrock	9	di'frɔk	v. 剥去法衣, 解除僧职
 defrocked	9		v. 剥去法衣, 解除僧职( defrock的过去式和过去分词 )
 defrost	7	.di:'frɒst	vt. 除霜	vi. 解冻
-defrosted	9	di:ˈfrɔ:stid	v. （给…）化霜, （使）解冻( defrost的过去式和过去分词 )
+defrosted	7	di:ˈfrɔ:stid	v. （给…）化霜, （使）解冻( defrost的过去式和过去分词 )
 defroster	8	di:'frɒstә	n. (冰箱)除霜器, 防结冰装置	[化] 除雾器
-defrosting	10	di:'frɒstɪŋ	v. （给…）化霜, （使）解冻( defrost的现在分词 ); 融霜
-defrosts	10	di:ˈfrɔ:sts	v. （给…）化霜, （使）解冻( defrost的第三人称单数 )
+defrosting	7	di:'frɒstɪŋ	v. （给…）化霜, （使）解冻( defrost的现在分词 ); 融霜
+defrosts	7	di:ˈfrɔ:sts	v. （给…）化霜, （使）解冻( defrost的第三人称单数 )
 defrother	10	di'frɔθә	除泡剂[器]
 defruiting	10	di'fru:tiŋ	异步回波滤除
 deft	6	deft	a. 敏捷熟练的, 灵巧的
-defter	10	deftə	a. 熟练的, 灵巧的( deft的比较级 )
+defter	6	deftə	a. 熟练的, 灵巧的( deft的比较级 )	a. 敏捷熟练的, 灵巧的
 deftly	6		adv. 灵巧地；熟练地；敏捷地
 deftness	8	'deftnis	n. 熟练；灵巧；敏捷
 defuel	10	dɪf'ju:əl	vt.& vi. 放油, 排油
@@ -2344,17 +2344,17 @@ defund	10	dɪ'fʌnd	vt. 从…抽回资金
 defundation	10	,di:fʌn'deiʃәn	子宫底切除术
 defurfuration	10	di,fә:fә'reiʃәn	糠样脱屑
 defuse	6	.di:'fju:z	vt. 去掉...的引信, 平息
-defused	10	di:ˈfju:zd	v. 拆除（爆炸物）的引信( defuse的过去式和过去分词 ); 减少…的危险性
+defused	6	di:ˈfju:zd	v. 拆除（爆炸物）的引信( defuse的过去式和过去分词 ); 减少…的危险性
 defuselation	10	,di:fju:zә'leiʃәn	(从酒精中)除去杂醇油
 defuser	10	di:f'ju:zə	（危险局面的）调解人
-defuses	10	di:ˈfju:ziz	v. 拆除（爆炸物）的引信( defuse的第三人称单数 ); 减少…的危险性
-defusing	10	di:ˈfju:zɪŋ	v. 拆除（爆炸物）的引信( defuse的现在分词 ); 减少…的危险性
+defuses	6	di:ˈfju:ziz	v. 拆除（爆炸物）的引信( defuse的第三人称单数 ); 减少…的危险性
+defusing	6	di:ˈfju:zɪŋ	v. 拆除（爆炸物）的引信( defuse的现在分词 ); 减少…的危险性
 defusion	10	di'fju:ʒәn	除融合
 defuze	10	,di:'fju:z	vt. 去掉...的信管, 拆除...的引信, 拆除信管, (喻)使失去爆炸性, 使变得无害
 defy	4	di'fai	vt. 藐视, 挑衅, 使落空	n. 挑战
 defy danger	4		不顾危险
 defy imagination	4		难以想象
-defying	10	diˈfaiŋ	v. 不服从( defy的现在分词 ); 公然反抗; 蔑视; 向…挑战
+defying	4	diˈfaiŋ	v. 不服从( defy的现在分词 ); 公然反抗; 蔑视; 向…挑战
 deg	8		abbr. 程度（degree）
 degage	10	ˌdeɪgɑ:'ʒeɪ	a. 潇洒的, 从容的, 无拘束的
 deganglionate	10	di'^æŋliә,neit	除神经节, 去神经节
@@ -2400,12 +2400,12 @@ deglutitious	10	di'ɡlu:titəri	a. deglutition的变形
 degradable	8	di'greidәbl	a. 可降解的
 degradand	10	'de^rә,dænd	n. 被降职者,被贬黜者
 degradation	5	.degrә'deiʃәn	n. 降格, 堕落, 退化	[计] 降级
-degradations	10	ˌdegrəˈdeɪʃənz	n. 堕落( degradation的复数形式 ); 下降; <地>陵削; 毁坏
+degradations	5	ˌdegrəˈdeɪʃənz	n. 堕落( degradation的复数形式 ); 下降; <地>陵削; 毁坏
 degradative	10	'de^rәdeitiv	a. 使下降(或降解、陵削、退化等)的, 趋向下降(或降解等)的
 degrade	5	di'greid	v. (使)降级, (使)退化
-degraded	7	di'greidid	a. 被降级的, 落泊的, 退化的
-degrades	10	diˈɡreidz	v. 降低( degrade的第三人称单数 ); 使降级; 降低…身分; 使丢脸
-degrading	8	di'greidiŋ	a. 丧失体面的, 降低身份的, 有辱人格的	[法] 品质低劣的, 卑劣的, 退化的
+degraded	5	di'greidid	a. 被降级的, 落泊的, 退化的
+degrades	5	diˈɡreidz	v. 降低( degrade的第三人称单数 ); 使降级; 降低…身分; 使丢脸
+degrading	5	di'greidiŋ	a. 丧失体面的, 降低身份的, 有辱人格的	[法] 品质低劣的, 卑劣的, 退化的
 degradinite	10	di'^reidinait	显微硬质煤组分
 degrain	10	di'^rein	粒面经过处理的皮革
 degras	10	di'^ræs	<法>n.氧化鱼油, 油鞣余脂
@@ -2461,9 +2461,9 @@ dehumanise	9	di:'hjʊmənaɪz	vt. 使失去人性, 使非人化
 dehumanising	9		(dehumanise 的现在分词) vt. 使失去人性, 使非人化
 dehumanization	8	di:,hju:mәnai'zeiʃәn; -ni'z-	n. 使失人性, 非人化, 灭绝人性, 使成兽性
 dehumanize	7	di:'hju:mәnaiz	vt. 使失人性, 非人化, 灭绝人性, 使成兽性
-dehumanized	9	di:ˈhju:məˌnaɪzd	v. 使失去人性, 使非人化( dehumanize的过去式和过去分词 )
-dehumanizes	10	di:ˈhju:məˌnaɪziz	v. 使失去人性, 使非人化( dehumanize的第三人称单数 )
-dehumanizing	8	di:ˈhju:məˌnaɪzɪŋ	v. 使失去人性, 使非人化( dehumanize的现在分词 )
+dehumanized	7	di:ˈhju:məˌnaɪzd	v. 使失去人性, 使非人化( dehumanize的过去式和过去分词 )
+dehumanizes	7	di:ˈhju:məˌnaɪziz	v. 使失去人性, 使非人化( dehumanize的第三人称单数 )
+dehumanizing	7	di:ˈhju:məˌnaɪzɪŋ	v. 使失去人性, 使非人化( dehumanize的现在分词 )
 dehumidification	10	'di:hju:,midifi'keiʃәn	n. 除湿	[化] 减湿; 空气减湿
 dehumidified	10	diːhjuː'mɪdɪfaɪ	vt. 除湿；使干燥
 dehumidifier	9	,di:hju(:)'midifaiә	[化] 减湿器; 除湿器
@@ -2499,18 +2499,18 @@ deictic	7	'daiktik	a. 直接证明的
 deific	10	di:'ifik	a. 予以神化的, 神圣的
 deifical	10	di:'ifik;-əl	a. 奉为神圣的, 奉若神明的, 使神圣的, 被神化的；神圣的, 似神的, 上帝般的
 deification	8	.di:ifi'keiʃәn	n. 奉为神, 奉若神明, 神化
-deified	9	ˈdi:əˌfaɪd	v. 神化, 把…奉若神明( deify的过去式和过去分词 )
+deified	8	ˈdi:əˌfaɪd	v. 神化, 把…奉若神明( deify的过去式和过去分词 )
 deifier	10	'diːɪ,faɪə	n. 被奉若神明的人(或物), 偶像；deify的变形
-deifies	10	ˈdi:əˌfaɪz	v. 神化, 把…奉若神明( deify的第三人称单数 )
+deifies	8	ˈdi:əˌfaɪz	v. 神化, 把…奉若神明( deify的第三人称单数 )
 deiform	10	'di:ifɒ:m	a. 似神的, 有神性的
 deiformity	10	,di:i'fɔ:məti	n. deiform的变形
 deify	8	'di:ifai	vt. 奉为神, 奉若神明, 崇拜
-deifying	10	ˈdi:əˌfaɪŋ	v. 神化, 把…奉若神明( deify的现在分词 )
+deifying	8	ˈdi:əˌfaɪŋ	v. 神化, 把…奉若神明( deify的现在分词 )
 deighton	9		n. (Deighton)人名；(英)戴顿
 deign	7	dein	vi. 屈尊	vt. 赐予
-deigned	10	deɪnd	v. 屈尊, 俯就( deign的过去式和过去分词 )
-deigning	10	deɪnɪŋ	v. 屈尊, 俯就( deign的现在分词 )
-deigns	10	deɪnz	v. 屈尊, 俯就( deign的第三人称单数 )
+deigned	7	deɪnd	v. 屈尊, 俯就( deign的过去式和过去分词 )
+deigning	7	deɪnɪŋ	v. 屈尊, 俯就( deign的现在分词 )	vi. 屈尊	vt. 赐予
+deigns	7	deɪnz	v. 屈尊, 俯就( deign的第三人称单数 )
 deiktic	10	'daiktik	a. (=deictic)直接指出的, 指示的
 deil	10	di:l	恶魔
 deindividuation	10	dɪndɪ'vɪdʊeɪʃn	去个体化
@@ -2530,7 +2530,7 @@ deism	9	'di:zәm	n. 自然神论
 deist	9	'di:ist	n. 自然神论信仰者
 deistic	9	di:'istik	a. 自然神论的
 deistical	10	di:'istikəl	a. =deistic；倾向于自然神论的
-deities	10	ˈdi:ɪti:z	n. 神, 女神( deity的名词复数 ); 神祗; 神灵; 神明
+deities	5	ˈdi:ɪti:z	n. 神, 女神( deity的名词复数 ); 神祗; 神灵; 神明
 deity	5	'di:iti	n. 神, 神性
 deixis	7	'daiksis	n. [语](定冠词、指示代词等的)指示功能, 直示(系统)
 dej	10	'dedʒ	abbr. denttino-enamel junction 釉质-牙本质接合
@@ -2577,11 +2577,11 @@ delavaconitine	10	di'lævәkә,naitin	紫草乌碱甲, 紫草乌碱
 delaware	8	'delәweә	n. 特拉华(美国州名)
 delawyer	10	di:'lɔ:jә(r)	vt.<美> 使( 法律程序等) 不需律师就可进行
 delay	3	di'lei	n. 耽搁, 迟滞	v. 耽搁, 延迟	[计] 延迟, 延时
-delayed	6	di'leid	a. 定时的；延时的
+delayed	3	di'leid	a. 定时的；延时的
 delayering	10	ˌdi:'leɪərɪŋ	n. 简化管理结构；压缩管理层次
-delaying	7		[计] 延迟的
+delaying	3		[计] 延迟的
 delayingly	10	dɪ'leɪɪŋlɪ	adv. delay的变形；拖延地, 慢腾腾地
-delays	10	diˈleiz	v. （使）耽搁, 延误( delay的第三人称单数 ); 推迟; 使延期; 使延迟
+delays	3	diˈleiz	v. （使）耽搁, 延误( delay的第三人称单数 ); 推迟; 使延期; 使延迟
 delbert	10	'delbə:t	n. 德尔伯特（人名）
 delcap	10	'dəlkæp	abbr. delay capacity 延时工作性能
 delcid	10	'delsid	氢氧化铝, 氢氧化镁的混合物
@@ -2601,11 +2601,11 @@ delegacy	10	'deligәsi	n. 代表的委派, 代表的地位, 代表团	[法] 代�
 delegalize	10	di:'li:^әlaiz	v. 使失去法律效力
 delegant	10	'delә^әnt	n. [律]将债务转由第三者偿付的债务人
 delegate	3	'deligeit	n. 代表	vt. 委派...为代表
-delegated	7		授与的
+delegated	3		授与的
 delegatee	10	,delә^ә'ti:	n. [律]被delegant指定向第三者还债的债务人
-delegates	10	ˈdeliɡits	n. 代表, 代表团成员( delegate的名词复数 )
+delegates	3	ˈdeliɡits	n. 代表, 代表团成员( delegate的名词复数 )
 delegation	3	.deli'geiʃәn	n. 代表团, 派遣代表团, 代表的地位(或权力)	[经] 派遣, 委任, 委托
-delegations	10	ˌdelɪˈgeɪʃənz	n. 代表团( delegation的复数形式 ); 委托, 委派
+delegations	3	ˌdelɪˈgeɪʃənz	n. 代表团( delegation的复数形式 ); 委托, 委派
 delegator	9		n. 代表团团员(delegate的变形)
 delegatory	10	'deliɡətəri	a. 代表的；代表团
 delegitimate	10	,di:li'dʒitimeit	vt. 使(统治机构等)丧失合法性(或权威), 使失去权力(或威望)；削弱…的权力(或威望)
@@ -2615,11 +2615,11 @@ delenda	10	di:'lendә	n. 被删去(消除)之部份
 delessite	10	'delisait	铁叶绿泥石
 delete	4	di'li:t	vt. 删除	[计] 删除
 delete all	4		全部删除
-deleted	8		a. 已删除的
+deleted	4		a. 已删除的
 deleterious	7	.deli'tiәriәs	a. 有害的, 造成伤害的	[医] 有害的
 deleteriously	10	deliˊtiәriәsli	adv. 有害,有毒地
 deletery	10	'delitәri	有害的或有毒的物品
-deletes	10	diˈli:ts	v. 删除( delete的第三人称单数 )
+deletes	4	diˈli:ts	v. 删除( delete的第三人称单数 )	vt. 删除	[计] 删除
 deletion	5	di'li:ʃәn	n. 删除, 删除部分	[医] 缺失, 中间缺失(染色体)
 delf	10	delf	n. 代夫特(荷兰城市)陶器
 delft	8	delft	n. 代夫特(荷兰城市)陶器
@@ -2632,21 +2632,21 @@ delib	10	'dɪlɪb	abbr. deliberate 蓄意的; 审慎的; deliberation 熟思; �
 deliberate	4	di'libәrәt	a. 深思熟虑的, 故意的, 从容的	v. 仔细考虑
 deliberately	3	di'libәrәtli	adv. 故意地
 deliberateness	9		n. 审慎, 蓄意, 故意
-deliberates	10	diˈlibərits	v. 仔细考虑( deliberate的第三人称单数 ); 研讨, 商讨
-deliberating	10	diˈlibəritɪŋ	v. 仔细考虑( deliberate的现在分词 ); 研讨, 商讨
+deliberates	4	diˈlibərits	v. 仔细考虑( deliberate的第三人称单数 ); 研讨, 商讨
+deliberating	4	diˈlibəritɪŋ	v. 仔细考虑( deliberate的现在分词 ); 研讨, 商讨
 deliberation	5	di.libә'reiʃәn	n. 熟虑, 熟思, 审议	[法] 慎重考虑, 商讨, 审议
-deliberations	10	dɪˌlɪbəˈreɪʃənz	n. 深思熟虑( deliberation的复数形式 ); 研究; （言语、行动等的）从容; 沉着
+deliberations	5	dɪˌlɪbəˈreɪʃənz	n. 深思熟虑( deliberation的复数形式 ); 研究; （言语、行动等的）从容; 沉着
 deliberative	7	di'libәrәtiv	a. 慎重的, 审议的
 deliberatively	10	dɪ'lɪbərətɪvlɪ	adv. 慎重审议地
 delible	10	'delәbәl	a. 可抹掉的, 可除掉的
 delic	10	'delɪk	abbr. delicatamente (Italian=delicately) （意大利语）优美地，微妙地
-delicacies	10	'delɪkəsɪz	n. 棘手( delicacy的名词复数 ); 精致; 精美的食物; 周到
+delicacies	5	'delɪkəsɪz	n. 棘手( delicacy的名词复数 ); 精致; 精美的食物; 周到
 delicacy	5	'delikәsi	n. 细软, 精致, 精美的食品, 娇气, 微妙, 棘手, 娇弱, 灵敏, 灵巧
 delicate	3	'delikәt	a. 细致优雅的, 微妙的, 美味的	[医] 柔弱的
 delicately	5		adv. 优美地；微妙地；精致地
 delicateness	10	'delɪkətnes	精美; 精致; 精巧; 优美
 delicatessen	7	,delikә'tesn	n. 熟食店
-delicatessens	10	delɪkə'tesnz	n. 熟食店( delicatessen的复数形式 )
+delicatessens	7	delɪkə'tesnz	n. 熟食店( delicatessen的复数形式 )
 delicious	4	di'liʃәs	a. 美味的
 deliciously	7		adv. 美味地, 芬香地
 deliciousness	9	di'liʃəsnis	n. 美味；怡人；芬芳
@@ -2659,9 +2659,9 @@ delightedly	8	dɪ'laɪtɪdlɪ	adv. 欣喜地, 高兴地; 欢欢喜喜
 delightful	4	di'laitful	a. 令人愉快的, 可爱的
 delightfully	6	dɪ'laɪtfəlɪ	大喜, 欣然
 delightfulness	10	diˊlaitfulnis	n. 欣然;快乐
-delighting	10	diˈlaitɪŋ	v. 使高兴, 使欣喜( delight的现在分词 ); 感到高兴[快乐]
+delighting	3	diˈlaitɪŋ	v. 使高兴, 使欣喜( delight的现在分词 ); 感到高兴[快乐]
 delightless	10	dɪ'laɪtlɪs	a. 不快乐的, 不愉快的
-delights	10	diˈlaits	n. 快乐, 高兴( delight的名词复数 ); 使人高兴的东西或人	v. 使高兴, 使欣喜( delight的第三人称单数 ); 感到高兴[快乐]
+delights	3	diˈlaits	n. 快乐, 高兴( delight的名词复数 ); 使人高兴的东西或人	v. 使高兴, 使欣喜( delight的第三人称单数 ); 感到高兴[快乐]
 delightsome	10	di'laitsәm	a. 狂喜的, 可爱的
 delignification	10	di,li^nifi'keiʃәn	水致侵蚀作用, 去木质素作用
 delignify	10	di'li^nifai	脱木素
@@ -2671,22 +2671,22 @@ delime	10	di'laim	v. (从皮革上)把石灰除去
 delimit	7	di'limit	vt. 定界限, 划界	[计] 定界
 delimitate	10	di'limiteit	v. (=delimit)定...的界
 delimitation	8	di.limi'teiʃәn	n. 定界限, 划界, 限界	[医] 立界, 定界, 限定
-delimited	9		v. 划定…的界限；限定（delimit的过去分词）
+delimited	7		v. 划定…的界限；限定（delimit的过去分词）
 delimiting	@delimitate
-delimits	10	dɪˈlɪmɪts	v. 限制, 定…的界( delimit的第三人称单数 )
+delimits	7	dɪˈlɪmɪts	v. 限制, 定…的界( delimit的第三人称单数 )
 delineascope	10	di'liniәskәup	幻灯, 映画器, 投射灯
 delineate	5	di'linieit	vt. 描绘...的轮廓, 描绘, 描写
-delineated	9	dɪˈlɪni:ˌeɪtid	v. 勾画, 描述( delineate的过去式和过去分词 )
-delineates	10	dɪˈlɪni:ˌeɪts	v. 勾画, 描述( delineate的第三人称单数 )
+delineated	5	dɪˈlɪni:ˌeɪtid	v. 勾画, 描述( delineate的过去式和过去分词 )
+delineates	5	dɪˈlɪni:ˌeɪts	v. 勾画, 描述( delineate的第三人称单数 )
 delineating	10	dɪˈlɪni:ˌeɪtɪŋ	v. 勾画, 描述( delineate的现在分词 )
 delineation	7	di.lini'eiʃәn	n. 画轮廓, 略图, 描述
 delineative	10	di'linieitiv	a. 描绘的, 叙述的
 delineator	10	di'linieitә	n. 描写的人, 描绘器, 裁剪用图样
 delineavit	10	di,lini'eivit	[拉丁语]他画(此)；她画(此)[略作del.]
-delinquencies	10	dɪˈlɪŋkwənsi:z	n. 不法行为( delinquency的名词复数 ); 少年罪犯; 过失; 罪过
+delinquencies	6	dɪˈlɪŋkwənsi:z	n. 不法行为( delinquency的名词复数 ); 少年罪犯; 过失; 罪过
 delinquency	6	di'liŋkwәnsi	n. 行为不良, 失职	[经] 毁约, 怠工, 旷职
 delinquent	6	di'liŋkwәnt	n. 行为不良的人, 违法者	a. 怠忽的, 有过失的
-delinquents	10	dɪ'lɪŋkwənts	n. （尤指青少年）有过失的人, 违法的人( delinquent的复数形式 )
+delinquents	6	dɪ'lɪŋkwənts	n. （尤指青少年）有过失的人, 违法的人( delinquent的复数形式 )
 delint	10	di'lint	v. 将纤维从棉花籽除去
 deliquate	10	di:'laikweit	冲淡, 稀释, 潮解
 deliquefaction	10	di:,likwi'fækʃәn	脱水, 干燥
@@ -2720,11 +2720,11 @@ deliver to	2	diˈlivə tu:	转交，交付，传达
 deliverability	10	dɪlɪvərə'bɪlɪtɪ	供应能力, 输送能力
 deliverable	9	di'livәrәbl	[计] 可交付的, 可投递的	[经] 可交割的
 deliverance	6	di'livәrәns	n. 解脱, 解救, 释放, 判决	[法] 交保, 判决, 正式意见
-delivered	9	di'livәd	a. 业已交货
+delivered	2	di'livәd	a. 业已交货
 deliverer	8	di'livәrә	n. 救助者, 引渡人, 交付者	[经] 交付者, 递送人
-delivering	10	diˈlivərɪŋ	v. 递送, 交付( deliver的现在分词 ); 发表; 交出; 发动
+delivering	2	diˈlivərɪŋ	v. 递送, 交付( deliver的现在分词 ); 发表; 交出; 发动
 deliverly	10	dɪ'lɪvəlɪ	adv. 迅速地, 灵巧地
-delivers	10	diˈlivəz	v. 递送, 交付( deliver的第三人称单数 ); 发表; 交出; 发动
+delivers	2	diˈlivəz	v. 递送, 交付( deliver的第三人称单数 ); 发表; 交出; 发动
 delivery	3	di'livәri	n. 递送, 交付, 分娩, 交货, 引渡	[化] 交货额
 delivery boy	3	diˈlivəri bɔi	n. 送报员
 delivery terms	3		交货条件；交运条款；交货方式
@@ -2736,7 +2736,7 @@ della	8	'delә	n. 黛拉（女子名, 等于Delia）
 delle	9		[医] 小凹(染色红细胞的中央透明区)
 dellenite	10	'delәnait	英安流纹岩
 deller	9	del	黛尔(女子名)；德尔(男子名)
-dells	10	'delz	n. 小谷, 幽谷( dell的复数形式 )
+dells	6	'delz	n. 小谷, 幽谷( dell的复数形式 )	n. 小谷, 小溪谷	[医] 小凹, 浅窝
 delmar	9		德尔马（美国城市）
 delo	8		n. (Delo)人名；(塞、阿尔巴)德洛
 delocalise	10	di: 'lәjkәlaiz	v. <主英> = delocalize
@@ -2749,8 +2749,8 @@ delorenzite	10	,di:lә'renzait	钛钇铀矿, 铁钛铀钇矿
 delors	5		n. (Delors)人名；(法)德洛尔
 deloul	10	dә'lu:l	n. 单峰骆驼(产于阿拉伯)
 delouse	9	di:'laus	vt. 驱除虱子
-deloused	10	diː'laʊs	vt. 驱除虱子
-delouses	10	diː'laʊs	vt. 驱除虱子
+deloused	9	diː'laʊs	vt. 驱除虱子
+delouses	9	diː'laʊs	vt. 驱除虱子
 delpax	10	'delpæks	复合运动感应式传感器
 delphi	8	'delfai	n. 特尔斐（希腊古都）
 delphian	10	'delfiәn	a. 模棱两可的, 暧昧的
@@ -2759,7 +2759,7 @@ delphin	10	'delfin	a. （1349年至1830年间）为法国王太子所用的；�
 delphine	10	'delfi:n; del'fi:n	n. 戴尔芬（女子名）
 delphinite	10	'delfinait	绿帘石
 delphinium	8	del'finiәm	n. 飞燕草, 靛蓝色
-delphiniums	10	delˈfiniəmz	n. 飞燕草, 飞燕草子, 翠雀花( delphinium的复数形式 )
+delphiniums	8	delˈfiniəmz	n. 飞燕草, 飞燕草子, 翠雀花( delphinium的复数形式 )
 delphinoid	10	'delfinɔid	a. (动物)海豚类的,似海豚的	n. 海豚类动物
 delphinus	10	del'fainәs	n. 海豚属；海豚星座
 delphis	10	'delfis	海豚
@@ -2774,7 +2774,7 @@ deltaic	10	del'teiik	a. 三角形的, 三角洲的
 deltalin	10	'deltәlin	德耳塔林(合成维生素D2), 骨化醇
 deltamax	10	'deltәmæks	克镍铁磁性合金, 铁镍薄板
 deltametal	10	'deltә'metәl	δ高强度黄铜
-deltas	10	ˈdeltəz	n. 希腊字母表中第四个字母( delta的名词复数 ); （河口的）三角洲
+deltas	5	ˈdeltəz	n. 希腊字母表中第四个字母( delta的名词复数 ); （河口的）三角洲
 deltation	10	del'teiʃәn	三角翼, 三角洲化, 三角洲形成作用
 deltawing	10	'deltәwiŋ	a. (飞机)有三角翼的
 delthyrid	10	del'θairid	显孔型
@@ -2789,17 +2789,17 @@ deltoidal	10	del'tɔidәl	a. (=deltoid)三角形的, 三角洲的
 deltoiditis	10	,deltɔi'daitis	三角肌炎
 delubrum	10	dә'lu:brәm	n. 古代罗马的寺庙
 delude	7	di'lu:d	vt. 迷惑, 蛊惑
-deluded	8	dɪˈlu:did	v. 欺骗, 哄骗( delude的过去式和过去分词 )
-deludes	10	dɪˈlu:dz	v. 欺骗, 哄骗( delude的第三人称单数 )
-deluding	10	dɪˈlu:dɪŋ	v. 欺骗, 哄骗( delude的现在分词 )
+deluded	7	dɪˈlu:did	v. 欺骗, 哄骗( delude的过去式和过去分词 )
+deludes	7	dɪˈlu:dz	v. 欺骗, 哄骗( delude的第三人称单数 )
+deluding	7	dɪˈlu:dɪŋ	v. 欺骗, 哄骗( delude的现在分词 )	vt. 迷惑, 蛊惑
 deluge	7	'delju:dʒ	n. 大洪水, 泛滥	vt. 使泛滥
-deluged	10	ˈdelju:dʒd	v. <正>使淹没( deluge的过去式和过去分词 ); 淹没; 被洪水般涌来的事物所淹没; 穷于应付
-deluges	10	ˈdelju:dʒz	v. <正>使淹没( deluge的第三人称单数 ); 淹没; 被洪水般涌来的事物所淹没; 穷于应付
-deluging	10	ˈdelju:dʒɪŋ	v. <正>使淹没( deluge的现在分词 ); 淹没; 被洪水般涌来的事物所淹没; 穷于应付
+deluged	7	ˈdelju:dʒd	v. <正>使淹没( deluge的过去式和过去分词 ); 淹没; 被洪水般涌来的事物所淹没; 穷于应付
+deluges	7	ˈdelju:dʒz	v. <正>使淹没( deluge的第三人称单数 ); 淹没; 被洪水般涌来的事物所淹没; 穷于应付
+deluging	7	ˈdelju:dʒɪŋ	v. <正>使淹没( deluge的现在分词 ); 淹没; 被洪水般涌来的事物所淹没; 穷于应付
 delusion	5	di'lu:ʒәn	n. 迷惑, 欺瞒, 错觉	[医] 妄想
 delusional	7		[医] 妄想的
 delusionary	10	dɪ'luːʒənərɪ	a. 虚妄的；欺骗的
-delusions	10	diˈlu:ʒənz	n. 欺骗( delusion的复数形式 ); 谬见; 错觉; 妄想
+delusions	5	diˈlu:ʒənz	n. 欺骗( delusion的复数形式 ); 谬见; 错觉; 妄想
 delusive	9	di'lu:siv	a. 困惑的, 迷惑的, 欺瞒的
 delusively	10	dɪ'lu:sɪvlɪ	adv. 困惑地, 欺瞒地
 delusiveness	10	diˊluːsivnis	n. 困惑;迷惑;欺瞒
@@ -2809,16 +2809,16 @@ delusterant	10	di:'lʌstәrәnt	n. (=delustrant)去光剂
 delustre	10	di:'lʌstә(r)	vt.<英>消去(织物)的光泽,使退光
 deluxe	6	dә'luks	a. 高级的, 豪华的	adv. 豪华地
 delve	6	delv	v. 探究, 查考	n. 坑, 穴
-delved	10	delvd	v. 深入探究, 钻研( delve的过去式和过去分词 )
+delved	6	delvd	v. 深入探究, 钻研( delve的过去式和过去分词 )
 delver	10	'delvə	有耐性而且勤勉的研究者, 挖掘器
-delves	10	delvz	v. 深入探究, 钻研( delve的第三人称单数 )
-delving	10	delvɪŋ	v. 深入探究, 钻研( delve的现在分词 )
+delves	6	delvz	v. 深入探究, 钻研( delve的第三人称单数 )
+delving	6	delvɪŋ	v. 深入探究, 钻研( delve的现在分词 )
 dem	7	dem	[计] 解调器
 demagnetise	10	,di:'mæ^nitaiz	vt. 去掉...的磁, 使退磁
 demagnetization	10	di:mæ^nitai'zeiʃәn	n. 除去磁性, 退磁	[化] 退磁
 demagnetize	8	di:'mægnitaiz	vt. 消磁, 使退磁	[医] 去磁, 退磁
-demagnetized	10	diː'mægnɪtaɪz	vt. 消磁；使退磁
-demagnetizes	10	diː'mægnɪtaɪz	vt. 消磁；使退磁
+demagnetized	8	diː'mægnɪtaɪz	vt. 消磁；使退磁
+demagnetizes	8	diː'mægnɪtaɪz	vt. 消磁；使退磁
 demagnification	10	di:mæ^nifi'keiʃәn	缩小
 demagnify	10	,di: 'mæ^nifai	vt.缩小( 照片影像、 电子射束等)
 demagog	10	'demә^ɔ^	n. 煽动者, 蛊惑人心的政客	[法] 煽动者, 蛊惑人心者, 煽动政治家
@@ -2827,7 +2827,7 @@ demagogical	10	,demә'^ɔ^ikәl	a. 煽动的
 demagogism	10	'demә^ɔ^izәm	n. 煽动, 煽动主义
 demagogue	7	'demәgɒg	n. 煽动者
 demagoguery	7	'demәgɒgәri	n. 煽动, 煽动行为, 散布谣言
-demagogues	10	ˈdeməɡɔɡz	n. 煽动者, 蛊惑民心的政客( demagogue的复数形式 )
+demagogues	7	ˈdeməɡɔɡz	n. 煽动者, 蛊惑民心的政客( demagogue的复数形式 )
 demagoguism	10	'demә,^ɔ^izәm	n. (=demagogism)煽动,煽动方式
 demagogy	9	'demә^ɔ^i	n. 煽动, 蛊惑民心的宣传	[法] 蛊惑人心, 煽动, 恶意宣传
 demal	10	di'mæ l	分码
@@ -2840,18 +2840,18 @@ demand-pull	10	di'mɑ:ndpjl	n. (=demand-inflation)需求过大引起的通货
 demand-side	10	diˈmɑ:nd said	a. 需求学派的, 需求方面的
 demandable	10	di'mɑ:ndәbl	a. 可要求的, 可请求的	[法] 可要求的
 demandant	10	di'mɑ:ndәnt	n. 原告
-demanded	10	diˈmɑ:ndid	v. 要求( demand的过去式和过去分词 ); 需要; 想要知道; 查问
+demanded	1	diˈmɑ:ndid	v. 要求( demand的过去式和过去分词 ); 需要; 想要知道; 查问
 demander	9	di'mɑ:ndә	n. 要求者
 demandeur	10	dәmɔŋ'd\\\\:r	<法>n.请求者,请愿人
-demanding	5	di'mɑ:ndiŋ	a. 要求高的, 费力的
-demands	10	diˈmɑ:ndz	v. 要求( demand的第三人称单数 ); 需要; 想要知道; 查问
+demanding	1	di'mɑ:ndiŋ	a. 要求高的, 费力的
+demands	1	diˈmɑ:ndz	v. 要求( demand的第三人称单数 ); 需要; 想要知道; 查问
 demanganize	10	di'mɑ:n^әnaiz	去锰, 脱锰
 demantoite	10	'demәntәait	钙铁榴石
 demanure	10	di,mә'njuә	除去生皮上的泥粪
 demarcate	7	'di:mɑ:keit	vt. 定界, 分开, 区别
-demarcated	10	dɪˈmɑ:ˌkeɪtid	v. 定…的界线, 区分( demarcate的过去式和过去分词 )
-demarcates	10	dɪˈmɑ:ˌkeɪts	v. 定…的界线, 区分( demarcate的第三人称单数 )
-demarcating	10	dɪˈmɑ:ˌkeɪtɪŋ	v. 定…的界线, 区分( demarcate的现在分词 )
+demarcated	7	dɪˈmɑ:ˌkeɪtid	v. 定…的界线, 区分( demarcate的过去式和过去分词 )
+demarcates	7	dɪˈmɑ:ˌkeɪts	v. 定…的界线, 区分( demarcate的第三人称单数 )
+demarcating	7	dɪˈmɑ:ˌkeɪtɪŋ	v. 定…的界线, 区分( demarcate的现在分词 )
 demarcation	6	.di:mɑ:'keiʃәn	n. 划界, 定界, 限界	[医] 分界, 划界
 demarcative	10	di:'mɑ:kәtiv	a. [语]分界的
 demarcator	10	diː'mɑːkeɪtə	n. 划边界的人；立界物
@@ -2867,18 +2867,18 @@ demasking	10	di'mɑ:skiŋ	解(掩)蔽(作用)
 dematerialise	10	,di:mә'tiәriәlaiz	v. <主英> = dematerialize
 dematerialization	9	di:mətɪərɪəlaɪzeɪnʃ	非物质化
 dematerialize	9	.di:mә'tiәriәlaiz	v. (使)非物质化, 消失
-dematerialized	10	diːmə'tɪərɪəlaɪz	vt. 使消失；使丧失物质形态	vi. 消失；丧失物质形态
-dematerializes	10	diːmə'tɪərɪəlaɪz	vt. 使消失；使丧失物质形态	vi. 消失；丧失物质形态
-dematerializing	10	diːmə'tɪərɪəlaɪz	vt. 使消失；使丧失物质形态	vi. 消失；丧失物质形态
+dematerialized	9	diːmə'tɪərɪəlaɪz	vt. 使消失；使丧失物质形态	vi. 消失；丧失物质形态
+dematerializes	9	diːmə'tɪərɪəlaɪz	vt. 使消失；使丧失物质形态	vi. 消失；丧失物质形态
+dematerializing	9	diːmə'tɪərɪəlaɪz	vt. 使消失；使丧失物质形态	vi. 消失；丧失物质形态
 dematium	10	di'mætiәm	暗色孢属
 dematron	10	'demɑ:trɔn	(=distributed emission magnetron amplifier) 分布放射磁控管放大器, 代码管
 deme	8	di: m	n. 古希腊阿提卡(Attica)之市区	n. [生物] 同类群
 demean	7	di'mi:n	vt. 贬低身分, 贬损
-demeaned	10	dɪˈmi:nd	v. 使降低身份, 使卑下( demean的过去式和过去分词 )
+demeaned	7	dɪˈmi:nd	v. 使降低身份, 使卑下( demean的过去式和过去分词 )
 demeaning	6	di'mi:niŋ	a. 降低身份的；有损人格的
 demeanor	5	di'mi:nә	行为, 品行, 举止
 demeanour	6	di'mi:nә	n. 行为, 举止
-demeans	10	dɪˈmi:nz	v. 使降低身份, 使卑下( demean的第三人称单数 )
+demeans	7	dɪˈmi:nz	v. 使降低身份, 使卑下( demean的第三人称单数 )
 dement	10	di'ment	vt. 使发狂	[医] 痴呆者
 dementation	10	di,men'teiʃәn	n. 发狂
 demented	6	di'mentid	a. 发狂的, 精神错乱的	[医] 痴呆的
@@ -2890,7 +2890,7 @@ demercuration	10	di,mә:kju'reiʃәn	脱汞(作用)
 demerge	9	ˌdi:ˈmɜ:dʒ	vt. 使分离, 使拆分
 demerger	9	di'mә:dʒә	n. 中止合并关系, 合并企业解散
 demerit	8	di:'merit	n. 缺点, 短处, 过失
-demerits	10	dɪ'merɪts	n. <正>缺点, 过失, 短处( demerit的复数形式 )
+demerits	8	dɪ'merɪts	n. <正>缺点, 过失, 短处( demerit的复数形式 )
 demerol	10	'demәrɔl	n. 度冷丁	[医] 德美罗, 度冷丁(哌替啶的商品名,镇痛药)
 demersal	10	di:'mә:sl	a. 居于水底的
 demesh	10	di'meʃ	解开, 分开, 分离
@@ -2934,8 +2934,8 @@ demilitarised	9		vt. 解除对…的军事管制 (demilitarise的变形)
 demilitarization	8		n. 非军事化, 废除军备, 解除武装
 demilitarize	9	di:'militәraiz	vt. 解除武装, 废除军备	[法] 解除对...军事管制, 使非军事化
 demilitarized	7	di:mɪlɪtəˌraɪzd	a. 非武装的	v. 解除武装, 废除军备( demilitarize的过去式和过去分词 )
-demilitarizes	10	di:ˈmilitəraiziz	v. 解除武装, 废除军备( demilitarize的第三人称单数 )
-demilitarizing	10	di:ˈmilitəraizɪŋ	v. 解除武装, 废除军备( demilitarize的现在分词 )
+demilitarizes	9	di:ˈmilitəraiziz	v. 解除武装, 废除军备( demilitarize的第三人称单数 )
+demilitarizing	9	di:ˈmilitəraizɪŋ	v. 解除武装, 废除军备( demilitarize的现在分词 )
 demilune	10	'demilu:n	n. 半月形堡垒	[医] 半月体, 新月[细胞], 新月形的
 demimini	10	,demi'mini	n. 超短迷你装	a. 比迷你装更短的
 demimondaine	10	,demimɔn'dein	n. <法> 暗娼,妓女,名声不好的女人	a. 花街柳巷的
@@ -2954,7 +2954,7 @@ demirep	10	'demirep	n. <法>娼妓,情妇,贞洁可疑之妇女
 demisability	10	demaɪsə'bɪlɪtɪ	n. 让渡, 遗赠
 demise	4	di'maiz	n. 崩, 薨, 死亡	vt. 让渡, 遗赠, 转让
 demiseason	10	'demi,si:zәn	a. 介于两季之间的
-demised	8		v. 遗赠（demise的过去式与过去分词形式）
+demised	4		v. 遗赠（demise的过去式与过去分词形式）	n. 崩, 薨, 死亡	vt. 让渡, 遗赠, 转让
 demisemi	10	'demi'semi	a. 四分之一的
 demisemiquaver	10	'demisemi.kweivә	n. 三十二分音符
 demiss	10	'demis	n. [俚语]德美罗, 度冷丁(镇痛药)
@@ -2978,19 +2978,19 @@ demiworld	10	'demiw\\\\:ld	n. 下流社会, 下流圈子
 demix	10	di'miks	分层, 分开, 反混合(指混合液分成两层)
 demo	6	'demәu	n. 演示, 样本唱片	[计] 演示
 demob	9	di:'mɔb	n. 遣散, 复员
-demobbed	10	diː'mɒbd	v. （士兵）复员的, 退伍的
-demobbing	10	diː'mɒb	vt. 遣散；使复员	n. 复员；遣散
+demobbed	9	diː'mɒbd	v. （士兵）复员的, 退伍的
+demobbing	9	diː'mɒb	vt. 遣散；使复员	n. 复员；遣散
 demobilisation	9	'di:,məu-bilai'zeiʃən, -li'z-	n. 出场, 遣散
 demobilise	9	di: 'mәjbilaiz	vt. 使复员, 遣散
 demobilization	8		n. 复员, 遣散	[法] 复员, 遣散
 demobilize	8	di:'mәubilaiz	vt. 使复员, 使退伍, 遣散
-demobilized	10	di:ˈməʊbəˌlaɪzd	v. <正>使复原, 遣散( demobilize的过去式和过去分词 )
-demobilizes	10	di:ˈməʊbəˌlaɪziz	v. <正>使复原, 遣散( demobilize的第三人称单数 )
-demobilizing	10	di:ˈməʊbəˌlaɪzɪŋ	v. <正>使复原, 遣散( demobilize的现在分词 )
+demobilized	8	di:ˈməʊbəˌlaɪzd	v. <正>使复原, 遣散( demobilize的过去式和过去分词 )
+demobilizes	8	di:ˈməʊbəˌlaɪziz	v. <正>使复原, 遣散( demobilize的第三人称单数 )
+demobilizing	8	di:ˈməʊbəˌlaɪzɪŋ	v. <正>使复原, 遣散( demobilize的现在分词 )
 demobitis	10	,di:mәj'baitis	n. <军俚>(士兵复员前夕的)复员躁狂症
-demobs	10	diː'mɒb	vt. 遣散；使复员	n. 复员；遣散
+demobs	9	diː'mɒb	vt. 遣散；使复员	n. 复员；遣散
 democ	10	de'mɒk	abbr. democratic 民主党人（的）; democratize 民主化; democratization 民主化;
-democracies	10	diˈmɔkrəsiz	n. 民主( democracy的名词复数 ); 民主国家; 民主精神; 民主权利
+democracies	2	diˈmɔkrəsiz	n. 民主( democracy的名词复数 ); 民主国家; 民主精神; 民主权利
 democracy	2	di'mɒkrәsi	n. 民主政治, 民主主义	[法] 民主, 民主政治, 民主政体
 democrat	1	'demәkræt	n. 民主人士, 民主主义者, 民主党党员	[经] 民主党
 democratic	1	.demә'krætik	a. 民主的	[法] 民主的, 民主政体的, 平民的
@@ -3001,10 +3001,10 @@ democratise	9	di'mɔkrәtaiz	v. <主英> = democratize
 democratism	10	di'mɒkrәtizәm	n. 民主主义
 democratization	5		n. 民主化	[法] 民主化
 democratize	7	di'mɒkrәtaiz	v. (使)民主化
-democratized	9	diˈmɔkrətaizd	v. （使）民主化( democratize的过去式和过去分词 )
+democratized	7	diˈmɔkrətaizd	v. （使）民主化( democratize的过去式和过去分词 )
 democratizer	9		n. democratize的变形
-democratizes	10	diˈmɔkrətaiziz	v. （使）民主化( democratize的第三人称单数 )
-democratizing	8	diˈmɔkrətaizɪŋ	v. （使）民主化( democratize的现在分词 )
+democratizes	7	diˈmɔkrətaiziz	v. （使）民主化( democratize的第三人称单数 )
+democratizing	7	diˈmɔkrətaizɪŋ	v. （使）民主化( democratize的现在分词 )
 demode	10	di:'mәud	a. 不合时的, 陈旧的
 demoded	10	di:'mәudid	a. 过时的
 demodicidosis	10	,demɔdisi'dәusis	脂螨病, 蠕形螨病
@@ -3015,20 +3015,20 @@ demographer	7	di:'mɒgrәfә	n. 人口统计学家
 demographic	4	.demә'græfik	a. 人口统计的	[法] 人口统计的, 人口学的
 demographical	10	,demə'ɡræfik;-kəl	a. 人口的；人口学的
 demographically	7		adv. 人口统计地(demographic, demographical 的变形)
-demographics	5	.demә'ɡræfiks	n. 人口统计资料
+demographics	4	.demә'ɡræfiks	n. 人口统计资料
 demographist	10	di'mɔɡrəfist	n. =demographer
 demography	7	di:'mɒgrәfi	n. 人口统计学	[医] 人口学, 人口统计学
 demoid	10	'di:mɔid	a. 某地质层组特有的
 demoiselle	8	,demwɑ:'zel	n. <法>闺女, 少女
 demoiselles	8	,demwɑː'zel	n. 少女；蓑羽鹤
 demolish	4	di'mɒliʃ	vt. 毁坏, 破坏, 粉碎
-demolished	8	diˈmɔliʃt	v. 摧毁( demolish的过去式和过去分词 ); 推翻; 拆毁（尤指大建筑物）; <非正>吃光
-demolishes	10	diˈmɔliʃiz	v. 摧毁( demolish的第三人称单数 ); 推翻; 拆毁（尤指大建筑物）; <非正>吃光
-demolishing	10	diˈmɔliʃɪŋ	v. 摧毁( demolish的现在分词 ); 推翻; 拆毁（尤指大建筑物）; <非正>吃光
+demolished	4	diˈmɔliʃt	v. 摧毁( demolish的过去式和过去分词 ); 推翻; 拆毁（尤指大建筑物）; <非正>吃光
+demolishes	4	diˈmɔliʃiz	v. 摧毁( demolish的第三人称单数 ); 推翻; 拆毁（尤指大建筑物）; <非正>吃光
+demolishing	4	diˈmɔliʃɪŋ	v. 摧毁( demolish的现在分词 ); 推翻; 拆毁（尤指大建筑物）; <非正>吃光
 demolishment	10	dɪ'mɒlɪʃment	n. 破坏, 毁坏
 demolition	5	.demә'liʃәn	n. 破坏, 毁坏, 撤销	[经] 拆毁(除,破坏)
 demolition derby	5	ˌdeməˈlɪʃən ˈdɜ:bi:	<美>撞车比赛
-demolitions	10	ˌdeməˈlɪʃənz	n. 毁坏, 破坏, 拆毁( demolition的复数形式 )
+demolitions	5	ˌdeməˈlɪʃənz	n. 毁坏, 破坏, 拆毁( demolition的复数形式 )
 demolization	10	,demәlai'zeiʃәn	过热分散(作用)
 demometrics	10	di:mә'metriks	正式的人口统计学
 demon	4	'di:mәn	n. 魔鬼
@@ -3052,8 +3052,8 @@ demonism	10	'di:mәnizm	n. 信仰魔鬼
 demonist	10	'di:mənɪst	鬼怪信仰者
 demonization	8	,di:mənai'zeiʃən, -ni'z-	n. 妖魔化
 demonize	6	'di:mәnaiz	vt. 使成为魔鬼
-demonized	9	ˈdi:mənaizd	a. 被妖魔化的, 被丑化的	v. 使成为魔鬼( demonize的过去式和过去分词 )
-demonizes	10	ˈdi:mənaiziz	v. 使成为魔鬼( demonize的第三人称单数 )
+demonized	6	ˈdi:mənaizd	a. 被妖魔化的, 被丑化的	v. 使成为魔鬼( demonize的过去式和过去分词 )
+demonizes	6	ˈdi:mənaiziz	v. 使成为魔鬼( demonize的第三人称单数 )
 demonizing	9		vt. 使成为魔鬼（demonize的现在分词形式）
 demonocracy	10	di:mә'nɔkrәsi	n. 魔鬼统治(集团)
 demonography	10	,di:mә'nɔ^rәfi	n. 魔鬼学,有关魔鬼的论述
@@ -3072,38 +3072,38 @@ demonstrably	7	'demәnstrәbli	adv. 可论证地, 明确地, 凭论证
 demonstrant	10	de'mɔnstrәnt	n. 参加示威运动者	[法] 示威者
 demonstrate	2	'demәnstreit	vt. 示范, 证明	vi. 示威
 demonstrate for	2		游行示威要求…,为…而抗争
-demonstrated	7	ˈdemənstreitid	v. 举行示威游行（或集会）( demonstrate的过去式和过去分词 ); 示范。展示; 显示; 论证
+demonstrated	2	ˈdemənstreitid	v. 举行示威游行（或集会）( demonstrate的过去式和过去分词 ); 示范。展示; 显示; 论证
 demonstrater	10	'demənstreɪt	vt. 证明, 论证, 证实：；(用实例、标本、实验等)说明, 解释, 表明；教：	vi. 示威；参加(或举行)集会(或游行示威)：；示范
-demonstrates	10	ˈdemənstreits	v. 举行示威游行（或集会）( demonstrate的第三人称单数 ); 示范。展示; 显示; 论证
-demonstrating	10	ˈdemənstreitɪŋ	v. 举行示威游行（或集会）( demonstrate的现在分词 ); 示范。展示; 显示; 论证
+demonstrates	2	ˈdemənstreits	v. 举行示威游行（或集会）( demonstrate的第三人称单数 ); 示范。展示; 显示; 论证
+demonstrating	2	ˈdemənstreitɪŋ	v. 举行示威游行（或集会）( demonstrate的现在分词 ); 示范。展示; 显示; 论证
 demonstration	3	.demәn'streiʃәn	n. 示范, 实证	[医] 示教, 实物教授
 demonstrational	10	demənst'ræʃnəl	a. 证明的; 论证的; 证实的 (demonstration的变形)
 demonstrationist	10	demәnsˊtreiʃәnist	n. 示威者
-demonstrations	10	demənst'reɪʃnz	n. 证明( demonstration的复数形式 ); 表明; 表达; <非正>游行示威
+demonstrations	3	demənst'reɪʃnz	n. 证明( demonstration的复数形式 ); 表明; 表达; <非正>游行示威
 demonstrative	7	di'mɒnstrәtiv	a. 说明的, 指示的
 demonstratively	9		adv. 论证地
-demonstratives	10	'dɪmɒnstrətɪvz	n. 公开表露感情的, 感情外露的( demonstrative的复数形式 ); <正式>表明…
+demonstratives	7	'dɪmɒnstrətɪvz	n. 公开表露感情的, 感情外露的( demonstrative的复数形式 ); <正式>表明…
 demonstrator	4	'demәnstreitә	n. 论证者, 证明者, 指示者, 示威者	[医] 示教者
-demonstrators	10	ˈdemənstreitəz	n. 游行示威者( demonstrator的复数形式 ); 证明者, 示范者
+demonstrators	4	ˈdemənstreitəz	n. 游行示威者( demonstrator的复数形式 ); 证明者, 示范者
 demoralisation	8	di,mɔrə-lai'zeiʃən; -li'z-	n. demoralise的变形
 demoralise	7	di'mɔrәlaiz	vt. 使士气低落, 使陷入混乱, 使丧失功能, 使道德败坏, 使丧失自尊
 demoralised	7	di'mɔrəlalz	vt. 使…道德败坏；使…士气低落；使…丧失信心（等于demoralize）
-demoralising	8		a. 使丧失信心的; 令人泄气的
+demoralising	7		a. 使丧失信心的; 令人泄气的
 demoralization	8	di.mɒrәlai'zeiʃәn	n. 道德败坏, 堕落, 士气低落	[法] 道德伦丧, 风俗败坏, 士气低落
 demoralize	7	di'mɒrәlaiz	vt. 使道德败坏, 使堕落, 挫折锐气
-demoralized	8	dɪˈmɔ:rəˌlaɪzd	v. 使士气低落, 使意志消沉( demoralize的过去式和过去分词 )
-demoralizes	10	dɪˈmɔ:rəˌlaɪziz	v. 使士气低落, 使意志消沉( demoralize的第三人称单数 )
-demoralizing	8	dɪ'mɒrəlaɪzɪŋ	a. 使丧失信心的, 令人泄气的	v. 使士气低落, 使意志消沉( demoralize的现在分词 )
+demoralized	7	dɪˈmɔ:rəˌlaɪzd	v. 使士气低落, 使意志消沉( demoralize的过去式和过去分词 )
+demoralizes	7	dɪˈmɔ:rəˌlaɪziz	v. 使士气低落, 使意志消沉( demoralize的第三人称单数 )
+demoralizing	7	dɪ'mɒrəlaɪzɪŋ	a. 使丧失信心的, 令人泄气的	v. 使士气低落, 使意志消沉( demoralize的现在分词 )
 demorphism	10	di'mɔ:fizәm	n. 岩石之分解(风化)
-demos	10	'di:mɒs	n. 人民, 民众, 大众	[计] 示范教程
+demos	6	'di:mɒs	n. 人民, 民众, 大众	[计] 示范教程
 demoscopy	10	di'mɔs,kәpi	民意测验
 demote	7	.di:'mәut	vt. 使降级, 使降职
-demoted	9	dɪˈməʊtid	v. 使降级, 使降职( demote的过去式和过去分词 )
-demotes	10	dɪˈməʊts	v. 使降级, 使降职( demote的第三人称单数 )
+demoted	7	dɪˈməʊtid	v. 使降级, 使降职( demote的过去式和过去分词 )
+demotes	7	dɪˈməʊts	v. 使降级, 使降职( demote的第三人称单数 )
 demothball	10	di:'mɔθbɔ:l	vt.解除(军舰等)的预备役状态
 demotic	9	di'mɒtik	a. 人民的, 民众的, 通俗的
 demoticist	10	di'mɔtisist	n. (古埃及)通俗文字专家
-demoting	10	dɪˈməʊtɪŋ	v. 使降级, 使降职( demote的现在分词 )
+demoting	7	dɪˈməʊtɪŋ	v. 使降级, 使降职( demote的现在分词 )
 demotion	7	di'mәuʃәn	n. 降级, 降职, 降等	[经] 降级
 demotivate	9	ˌdi:ˈməʊtɪveɪt	v. 使失去动力
 demotivation	10	di:,məuti'veiʃən	n. 消极怠工；降低动机
@@ -3127,26 +3127,26 @@ demurrable	10	di'm\\\\:rәbl	a. 可抗辩的	[法] 可抗辩的
 demurrage	10	di'mʌridʒ	n. 超过停泊日期, 滞留费	[经] 装卸误期买, 延误费, 金银块兑换费
 demurral	10	di'mә:rәl	n. 异议,抗议,反对
 demurrant	10	di'mә:rәnt	n. [律]抗辩者
-demurred	10	dɪˈmɜ:d	v. 表示异议, 反对( demur的过去式和过去分词 )
+demurred	7	dɪˈmɜ:d	v. 表示异议, 反对( demur的过去式和过去分词 )
 demurrer	10	di'mә:rә	n. 反对者, 抗辩, 异议	[经] 承认事实但拒绝其法律效力的辩解
-demurring	10	dɪˈmɜ:ɪŋ	v. 表示异议, 反对( demur的现在分词 )
-demurs	10	dɪˈmɜ:z	v. 表示异议, 反对( demur的第三人称单数 )
+demurring	7	dɪˈmɜ:ɪŋ	v. 表示异议, 反对( demur的现在分词 )
+demurs	7	dɪˈmɜ:z	v. 表示异议, 反对( demur的第三人称单数 )
 demy	10	di'mai	n. 一种印刷用纸, 拿津贴的学生
 demyelination	9	di:,maiәli'neiʃәn	[医] 脱髓鞘[作用]
 demystification	9	di:,mistifi'keiʃәn	n. 非神秘化启蒙,启发
-demystified	10	di:ˈmistifaid	v. 使非神秘化( demystify的过去式和过去分词 )
-demystifies	10	di:ˈmistifaiz	v. 使非神秘化( demystify的第三人称单数 )
+demystified	7	di:ˈmistifaid	v. 使非神秘化( demystify的过去式和过去分词 )
+demystifies	7	di:ˈmistifaiz	v. 使非神秘化( demystify的第三人称单数 )
 demystify	7	di:'mistifai	vt. 使非神秘化
-demystifying	10	di:ˈmistifaiŋ	v. 使非神秘化( demystify的现在分词 )
+demystifying	7	di:ˈmistifaiŋ	v. 使非神秘化( demystify的现在分词 )
 demyth	10	di:'miθ	v. [神学]除去....的神话色彩
 demythicization	10	di:,miθisi'zeiʃәn	n. 非神话化
 demythicize	10	di:'miθisaiz	v. 除去神话性或神怪性
 demythify	10	di: 'miθifai	vt.使非神话化, 去除…的神话色彩
 demythologise	10	,di:mi'θɔlәdʒaiz	vt.<主英>=demythologize
 demythologize	9	,di:mi'θɔlәdʒaiz	v. [神学]除去....的神话色彩
-demythologized	10	diːmɪ'θɒlədʒaɪz	vt. 除去…的神话色彩
-demythologizes	10	diːmɪ'θɒlədʒaɪz	vt. 除去…的神话色彩
-demythologizing	10	diːmɪ'θɒlədʒaɪz	vt. 除去…的神话色彩
+demythologized	9	diːmɪ'θɒlədʒaɪz	vt. 除去…的神话色彩
+demythologizes	9	diːmɪ'θɒlədʒaɪz	vt. 除去…的神话色彩
+demythologizing	9	diːmɪ'θɒlədʒaɪz	vt. 除去…的神话色彩
 den	4	den	n. 兽穴, 洞穴	[法] 匪巢, 贼窝
 den mother	4	den ˈmʌðə	童子军女训导
 den of misery	4		贫民窟
@@ -3170,7 +3170,7 @@ denaturalizing	10	diː'nætʃ(ə)rəlaɪz	vt. 使…变质；使…不自然；�
 denaturant	10	di:'neitʃәrәnt	n. 变性剂	[化] 变性剂
 denaturation	10	di:.neitʃә'reiʃәn	n. 变性(作用)	[化] 变性; 变性作用
 denature	8	di:'neitʃә	vt. 使改变本性	[经] 变性
-denatured	9	di:'neɪtʃəd	a. 变性的	v. 变性(denature的过去分词)
+denatured	8	di:'neɪtʃəd	a. 变性的	v. 变性(denature的过去分词)
 denaturize	10	di:'neitʃәraiz	v. (=denature)使不适于饮用, 使变性
 denaturized	10	diː'neɪtʃəraɪz	使不适于饮用	使变性
 denazification	10	di:,nɑ:tsifi'keiʃәn	n. 消灭纳粹化
@@ -3225,17 +3225,17 @@ denholm	8		n. (Denholm)人名；(英)德诺姆
 deniability	10	di,naiə'biləti	n. 推诿不知情的本领；否认本领
 deniable	9	di'naiәbl	a. 可否认的, 可否定的, 可拒绝的
 denial	4	di'naiәl	n. 否认	[法] 否定, 否认, 拒绝接受
-denials	10	diˈnaiəlz	n. 否认( denial的复数形式 ); 否定; 拒绝; 拒绝接受
+denials	4	diˈnaiəlz	n. 否认( denial的复数形式 ); 否定; 拒绝; 拒绝接受
 denickel	10	di'nikәl	除镍
 denicotinize	10	di:'nikәtinaiz	vt. 除去尼古丁
-denied	7		v. 拒绝；拒签（deny的过去式）
+denied	2		v. 拒绝；拒签（deny的过去式）	v. 否认, 拒绝
 denier	8	di'naiә	n. 否认者, 法国往昔银币, 一小笔钱	[化] 旦尼尔; 旦; (曾用)
 denieroscope	10	'deniәrә,skәup	纤度试验仪, 细度试验仪
-denies	10	diˈnaiz	v. 拒绝( deny的第三人称单数 ); 拒绝承认; 拒绝…占有; 否认知情
+denies	2	diˈnaiz	v. 拒绝( deny的第三人称单数 ); 拒绝承认; 拒绝…占有; 否认知情
 denigrate	6	'denigreit	vt. 使变黑, 玷污, 诋毁
-denigrated	10	ˈdenɪˌgreɪtid	v. <正>诋毁, 诽谤( denigrate的过去式和过去分词 )
-denigrates	10	ˈdenɪˌgreɪts	v. <正>诋毁, 诽谤( denigrate的第三人称单数 )
-denigrating	10	ˈdenɪˌgreɪtɪŋ	v. <正>诋毁, 诽谤( denigrate的现在分词 )
+denigrated	6	ˈdenɪˌgreɪtid	v. <正>诋毁, 诽谤( denigrate的过去式和过去分词 )
+denigrates	6	ˈdenɪˌgreɪts	v. <正>诋毁, 诽谤( denigrate的第三人称单数 )
+denigrating	6	ˈdenɪˌgreɪtɪŋ	v. <正>诋毁, 诽谤( denigrate的现在分词 )
 denigration	8		n. 弄黑, 诋毁, 贬低, 抹黑, 变黑	[医] 涂黑, 变黑
 denigrations	10	,deni'greiʃən	n. 诋毁
 denigratory	10	'deni^rә,tәri	粗斜棉布
@@ -3256,7 +3256,7 @@ denitrify	10	di:'naitrifai	vt. 从...中除去氮气, 从...中除去氮的化�
 denitrifying	10	'denɪtrɪfaɪɪŋ	脱硝的, 脱氮的, 反硝化的
 denitrogenate	10	di:'naitridʒәneit	除氮
 denizen	7	'denizn	n. 居民, 外籍居民, 外来语	vt. 给...居住权, 移植
-denizens	10	ˈdenɪzənz	n. 居民, 住户( denizen的复数形式 )
+denizens	7	ˈdenɪzənz	n. 居民, 住户( denizen的复数形式 )
 denman	9		n. (Denman)人名；(英)登曼
 denmark	4	'denmɑ:k	n. 丹麦
 dennet	10	'denit	n. 敞篷二轮马车
@@ -3269,34 +3269,34 @@ denny	7	'deni	n. 丹尼（男子名）
 denoise	10	di:'nɔiz	降噪, 消除干扰
 denominal	10	di'nɔminәl	a. & n.来自名词(或形容词)的(词)
 denominate	8	di'nɒmineit	vt. 命名
-denominated	10	dɪ'nɒmɪneɪt	vt. 为…命名；把…称作…	a. 有特定名称的
-denominates	10	dɪ'nɒmɪneɪt	vt. 为…命名；把…称作…	a. 有特定名称的
-denominating	10	dɪ'nɒmɪneɪt	vt. 为…命名；把…称作…	a. 有特定名称的
+denominated	8	dɪ'nɒmɪneɪt	vt. 为…命名；把…称作…	a. 有特定名称的
+denominates	8	dɪ'nɒmɪneɪt	vt. 为…命名；把…称作…	a. 有特定名称的
+denominating	8	dɪ'nɒmɪneɪt	vt. 为…命名；把…称作…	a. 有特定名称的
 denomination	5	di.nɒmi'neiʃәn	n. 名称, 教派, 面额	[经] 票面金额, 名称, (度量衡)
 denominational	7	dinɔmi'neiʃәn(ә)l	a. 宗派的, 教派的
-denominations	10	dɪˌnɔməˈneɪʃənz	n. 宗派( denomination的复数形式 ); 教派; 面额; <正>名称
+denominations	5	dɪˌnɔməˈneɪʃənz	n. 宗派( denomination的复数形式 ); 教派; 面额; <正>名称
 denominative	10	di'nɒminәtiv	a. 有...名称的, 自名词(或形容词)派生出来的	n. 自名词(或形容词)派生出来的词
 denominator	6	di'nɒmineitә	n. 分母, 命名者	[经] 分母, 共同特性, 标准
-denominators	10	dɪˈnɔməˌneɪtəz	n. <术>分母( denominator的复数形式 ); 共同特性
+denominators	6	dɪˈnɔməˌneɪtəz	n. <术>分母( denominator的复数形式 ); 共同特性
 denormalization	10	di:,nɔ:mәlai'zeiʃәn	反向规格化, 阻碍正常化
 denotable	10	di'nәutәbl	a. 可指示的, 可表示的
 denotation	9	.di:nәu'teiʃәn	n. 指示, 表示, 符号
 denotative	9	di'nәutәtiv	a. 指示的, 表示的, 外延的
 denotatum	10	,di:nәj'teitәm	n. [哲]所指对象
 denote	4	di'nәut	vt. 指示, 表示
-denoted	10	diˈnəutid	v. 为…的符号( denote的过去式和过去分词 ); 为…的名称; 指示; 指出
-denotes	10	diˈnəuts	v. 为…的符号( denote的第三人称单数 ); 为…的名称; 指示; 指出
-denoting	10	diˈnəutɪŋ	v. 为…的符号( denote的现在分词 ); 为…的名称; 指示; 指出
+denoted	4	diˈnəutid	v. 为…的符号( denote的过去式和过去分词 ); 为…的名称; 指示; 指出
+denotes	4	diˈnəuts	v. 为…的符号( denote的第三人称单数 ); 为…的名称; 指示; 指出
+denoting	4	diˈnəutɪŋ	v. 为…的符号( denote的现在分词 ); 为…的名称; 指示; 指出
 denotive	10	di'nəutiv	a. 表示（性）的; （单词的）指示意义的; 外延的
 denouement	7	dei'nu:mɔŋ; (?@) dei'nu:mɔ:ŋ	n. 结局, 终场
-denouements	10	ˌdeɪnu:ˈmɑ:ŋz	n. （戏剧、小说等的）结局( denouement的复数形式 )
+denouements	7	ˌdeɪnu:ˈmɑ:ŋz	n. （戏剧、小说等的）结局( denouement的复数形式 )
 denounce	4	di'nauns	vt. 告发, 抨击, 谴责	[法] 谴责, 斥责, 告发
-denounced	10	diˈnaunst	v. 公开指责( denounce的过去式和过去分词 ); 揭发; 告发; 通知废止
+denounced	4	diˈnaunst	v. 公开指责( denounce的过去式和过去分词 ); 揭发; 告发; 通知废止
 denouncement	9		[法] 告发, 谴责, 通告废除
-denounces	10	diˈnaunsiz	v. 公开指责( denounce的第三人称单数 ); 揭发; 告发; 通知废止
-denouncing	10	diˈnaunsɪŋ	v. 公开指责( denounce的现在分词 ); 揭发; 告发; 通知废止
+denounces	4	diˈnaunsiz	v. 公开指责( denounce的第三人称单数 ); 揭发; 告发; 通知废止
+denouncing	4	diˈnaunsɪŋ	v. 公开指责( denounce的现在分词 ); 揭发; 告发; 通知废止
 denovo	10	di:'nәuvәu	重新, 再一次
-dens	7	denz	[医] 牙, 齿
+dens	4	denz	[医] 牙, 齿
 denscast	10	'denskɑ:st	登司卡特镍铬合金
 dense	4	dens	a. 密集的, 浓厚的
 densely	6	'densli	adv. 浓密地, 浓厚地
@@ -3307,7 +3307,7 @@ densify	10	'densifai	vt. 使增加密度
 densimeter	10	den'simitә	n. 比重计, 密度计	[化] 密计度; 比重计
 densimetry	10	den'simitri	n. 密度计的使用(尤指对火药样品密度的测定)
 densite	10	'densait	登斯炸药, 登煞特, 硝胺、硝酸钾 、三硝基甲苯炸药
-densities	10	ˈdensitiz	n. 密集( density的复数形式 ); 稠密; <物><化>密度（固体、液体或气体单位体积的质量）; 密度（磁盘存贮数据的
+densities	3	ˈdensitiz	n. 密集( density的复数形式 ); 稠密; <物><化>密度（固体、液体或气体单位体积的质量）; 密度（磁盘存贮数据的
 densitometer	10	,densi'tɔmitә	n. 光密度计	[计] 密度计
 densitometry	10	,densi'tɔmitri	n. 测光密度术, 显微测密术
 density	3	'densiti	n. 密度	[化] 密度
@@ -3337,7 +3337,7 @@ dentarpage	10	den'tɑ:peidʒ	拔牙器
 dentary	10	'dentәri	n. 齿骨, 牙骨
 dentate	10	'denteit	a. 有齿的, 锯齿状的, 齿状的	[化] 配位基
 dentation	10	den'teiʃәn	n. 齿状, 齿状突起
-dented	8		v. 使凹损；削弱；压伤（dent的过去分词）
+dented	5		v. 使凹损；削弱；压伤（dent的过去分词）	n. 凹痕	vt. 使凹下, 削弱	vi. 塌陷
 dentel	10	'dentәl	齿饰
 dentelated	10	'dentәleitid	a. 有细齿状斑纹的, 细齿状的
 dentelle	10	den'tel, dɑ:n-	n. 花边图案; 齿形花边; 丁德尔（一种珠宝矿石）
@@ -3373,7 +3373,7 @@ dentist	4	'dentist	n. 牙科医生	[医] 牙医师
 dentistic	10	'den'tistik;-kəl	a. 牙科的；牙科学的
 dentistical	10	'den'tistik;-kəl	a. 牙科的；牙科学的
 dentistry	7	'dentistri	n. 牙科	[医] 牙科学, 牙科技术
-dentists	10	ˈdentists	n. 牙科医生( dentist的复数形式 ); 牙科诊所
+dentists	4	ˈdentists	n. 牙科医生( dentist的复数形式 ); 牙科诊所
 dentition	9	den'tiʃәn	n. 生齿, 齿系, 齿列	[医] 出牙, 牙列
 dentoalveolitis	10	,dentәuæl,vi:ә'laitis	牙槽炎
 dentograph	10	'dentә,^rɑ:f	牙图解
@@ -3385,10 +3385,10 @@ dentophone	10	'dentәfәun	助听器
 dentophonics	10	,dentә'fәuniks	骨导传声技术
 dentosurgical	10	,dentәu'sә:dʒikl	a. 牙齿外科的, 齿外科学的
 dentrite	10	'dentrait	树枝晶
-dents	10	'dents	n. 花边边饰；压痕, 凹陷
+dents	5	'dents	n. 花边边饰；压痕, 凹陷
 dentulous	10	'dentʃәlәs	a. 有牙齿的, 齿状的
 denture	8	'dentʃә	n. 一副假牙, 一副牙齿, 齿列	[医] 托牙, 牙列
-dentures	10	ˈdentʃəz	补齿
+dentures	8	ˈdentʃəz	补齿
 denturist	10	'dentʃәrist	n. (镶制或修理假牙的) 牙托技师( 一般无执照)
 denuclearise	10	di: 'nju: kliәraiz	v. 撤除核武器
 denuclearization	8	di,njʊklɪərɪ'zeʃən	n. 无核化; 非核化; 非核武器化
@@ -3400,14 +3400,14 @@ denudates	10	'denjʊdeɪt	vt. 使裸露（等于denude）	a. 裸体的；赤裸�
 denudating	10	'denjʊdeɪt	vt. 使裸露（等于denude）	a. 裸体的；赤裸的
 denudation	10	.di:nju:'deiʃәn	n. 滥伐, 剥夺, 剥蚀, 剥光	[医] 剥露, 剥脱, 磨剥
 denude	8	di'nju:d	vt. 使裸露, 剥下, 剥夺	[医] 剥露, 剥脱
-denuded	9	dɪˈnu:did	a. [医]变光的, 裸露的	v. 使赤裸( denude的过去式和过去分词 ); 剥光覆盖物
-denudes	10	dɪˈnu:dz	v. 使赤裸( denude的第三人称单数 ); 剥光覆盖物
-denuding	10	dɪˈnu:dɪŋ	v. 使赤裸( denude的现在分词 ); 剥光覆盖物
+denuded	8	dɪˈnu:did	a. [医]变光的, 裸露的	v. 使赤裸( denude的过去式和过去分词 ); 剥光覆盖物
+denudes	8	dɪˈnu:dz	v. 使赤裸( denude的第三人称单数 ); 剥光覆盖物
+denuding	8	dɪˈnu:dɪŋ	v. 使赤裸( denude的现在分词 ); 剥光覆盖物
 denumerability	10	di:nju:mərə'bɪlɪtɪ	可数性
 denumerable	10	di'nju:mәrәbl	a. 可数的
 denunciate	8	di'nʌnsieit, -ʃieit	vt. 告发, 抨击, 谴责
 denunciation	6	di.nʌnsi'eiʃәn	n. 谴责, 告发	[经] 废止合同(契约), 宣告合同(契约等)无效
-denunciations	10	dɪˌnʌnsi:ˈeɪʃənz	n. 公开的谴责, 指责, 告发( denunciation的复数形式 )
+denunciations	6	dɪˌnʌnsi:ˈeɪʃənz	n. 公开的谴责, 指责, 告发( denunciation的复数形式 )
 denunciative	10	di'nʌnsieitiv	a. 非难的, 攻击的
 denunciator	10	di'nʌnsieitә	n. 非难者, 指责者
 denunciatory	10	di'nʌnsiәtәri	a. 指责的, 恐吓的, 谴责的
@@ -3415,9 +3415,9 @@ denutrition	10	di,nju(:)'triʃәn	缺乏营养, 营养不良
 denver	7	'denvә	n. 丹佛(美国城市)
 deny	2	di'nai	v. 否认, 拒绝
 deny admission to	3		不许进入…
-deny doing	4		拒绝(做)...
+deny doing	2		拒绝(做)...
 deny oneself to	5		不会见
-denying	9	diˈnaiŋ	v. 拒绝( deny的现在分词 ); 拒绝承认; 拒绝…占有; 否认知情
+denying	2	diˈnaiŋ	v. 拒绝( deny的现在分词 ); 拒绝承认; 拒绝…占有; 否认知情
 denzil	9		n. (Denzil)人名；(英)登齐尔
 deobligation	10	di,ɔbli'^eiʃәn	取消支付义务, 取消保留数
 deobstruent	10	di'ɔbstruәnt	n. 通便剂	[医] 通阻的, 通阻药
@@ -3426,7 +3426,7 @@ deodand	10	'diәjdænd	n. [古英国法律]赎罪奉献物
 deodar	10	'diәudɑ:	n. 喜马拉雅雪杉
 deodara	10	'diəudɑ:; ,diə'dɑ:rə	n. 【植物】雪松(cedurs deodara,产于喜马拉雅山)[亦作deodar cedar]；雪松木
 deodorant	7	di:'әudәrәnt	n. 除臭药, 防臭剂	a. 止臭的, 防臭的
-deodorants	10	di':əʊdərənts	n. （尤指去除体臭的）除臭剂( deodorant的复数形式 )
+deodorants	7	di':əʊdərənts	n. （尤指去除体臭的）除臭剂( deodorant的复数形式 )
 deodorise	10	di:'әjdәraiz	vt. 除去...的臭味, 防止...的臭味
 deodorize	10	di:'әudәraiz	vt. 除臭, 防臭	[医] 除臭
 deodorized	10	di:ˈəudəraizd	v. 除…臭, 防臭( deodorize的过去式和过去分词 )
@@ -3472,10 +3472,10 @@ deparaffinage	10	di'pærәfinәdʒ	脱蜡
 depardieu	8		n. (Depardieu)人名；(法)德帕尔迪厄
 depart	4	di'pɑ:t	vi. 离开, 出发, 背离, 违反, 去世
 depart from	4	diˈpɑ:t frɔm	离开…; 背离，违背
-departed	7	di'pɑ:tid	a. 过去的, 以往的, 死了的
+departed	4	di'pɑ:tid	a. 过去的, 以往的, 死了的
 departee	10	,dipɑ:'ti:	n. 离开(某国家、地区等)的人
 departer	10	dɪ'pɑːt	vi. (人)离去, 离开；出发, 启程, 起程；(火车)开出(from):；从…叉开, 违反, 背离, 不合(from):	vt. 离开[现主要用于短语depart this life(离开人间, 去世, 尤用于墓碑上)]：	n. [废语]；离开, 离去；起程
-departing	7	diˈpɑ:tɪŋ	v. 离开( depart的现在分词 ); 出发; 开出; 离职
+departing	4	diˈpɑ:tɪŋ	v. 离开( depart的现在分词 ); 出发; 开出; 离职
 department	1	di'pɑ:tmәnt	n. 部门, 系, 机关	[医] 部, 科
 department of agriculture	3		农业部；农学系
 department of biology	4		生物学系
@@ -3496,8 +3496,8 @@ departmentalise	10	,di:pɑ:t'mentәlaiz	vt.<主英>= departmentalize
 departmentalism	10	,di:pɑ:t'mentәlizәm	n. 分成部门
 departmentalize	10	,di:pɑ:t'mentlaiz	vt. 把...分成部门
 departmentally	9		adv. departmental的变形
-departments	10	dɪ'pɑ:tmənts	n. 部( department的复数形式 ); （任何事物的）部分; （企业单位负责特定活动的、零售商店中专售某类商品的）部门
-departs	10	diˈpɑ:ts	v. 离开( depart的第三人称单数 ); 出发; 开出; 离职
+departments	1	dɪ'pɑ:tmənts	n. 部( department的复数形式 ); （任何事物的）部分; （企业单位负责特定活动的、零售商店中专售某类商品的）部门
+departs	4	diˈpɑ:ts	v. 离开( depart的第三人称单数 ); 出发; 开出; 离职
 departure	3	di'pɑ:tʃә	n. 离开, 出发, 违背, 偏离	[经] 启运
 departure date	3		启程日期；离开日期
 departure gate	3		登机口
@@ -3521,16 +3521,16 @@ dependably	8	di'pendәbli	adv. 可信任地
 dependance	10	di'pendәns	n. <美>=dependence
 dependancy	10	di'pendənsi	n. 从属；从属物；依存关系
 dependant	5	di'pendәnt	n. 家眷, 侍从, 食客	[法] 受赡养人, 家庭负担
-dependants	10	dɪˈpendənts	n. 受赡养者, 受扶养的家属( dependant的复数形式 )
-depended	10	diˈpendid	v. 依靠( depend的过去式和过去分词 ); 依赖; 信赖; 决定于
+dependants	5	dɪˈpendənts	n. 受赡养者, 受扶养的家属( dependant的复数形式 )
+depended	1	diˈpendid	v. 依靠( depend的过去式和过去分词 ); 依赖; 信赖; 决定于
 dependence	4	di'pendәns	n. 依赖, 依存, 信赖	[医] 依赖(如对药物的依赖,即瘾或癖), 从属, 偏利共生
 dependency	4	di'pendәnsi	n. 属国, 保护地, 从属物	[医] 从属, 从属部
 dependent	3	di'pendәnt	n. 依赖他人者	a. 依赖的, 从属的
 dependent clause	3	diˈpendənt klɔ:z	n. 从属子句
 dependent on	3		依赖于；依靠
 dependent upon	3		取决于	依赖于
-depending	3		[计] 依赖
-depending on	3		依据, 根据
+depending	1		[计] 依赖
+depending on	1		依据, 根据
 depentanize	10	di:'pentәnaiz	脱戊烷
 depeople	10	di:'pi:pәl	v. (=depopulate)减少人口
 depepsinized	10	di:'pepsinaizd	除胃蛋白酶(作用)的
@@ -3539,9 +3539,9 @@ deperm	10	di:'pә:m	vt. 减少磁性, 使消磁
 depersonalise	10	di:'p\\\\:sәnәlaiz	vt.<主英>=depersonalize
 depersonalization	8	di:,p\\\\:sәnәlai'zeiʃәn; -li'z-	[医] 人格解体
 depersonalize	8	di:'pә:sәnә,laiz	vt. 使失去个性, 使失去个人自我感, 使与个人无关, 使变得客观
-depersonalized	9	di:ˈpə:sənəˌlaizd	v. 使失去个性( depersonalize的过去式和过去分词 )
-depersonalizes	10	di:ˈpə:sənəˌlaiziz	v. 使失去个性( depersonalize的第三人称单数 )
-depersonalizing	10	di:ˈpə:sənəˌlaizɪŋ	v. 使失去个性( depersonalize的现在分词 )
+depersonalized	8	di:ˈpə:sənəˌlaizd	v. 使失去个性( depersonalize的过去式和过去分词 )
+depersonalizes	8	di:ˈpə:sənəˌlaiziz	v. 使失去个性( depersonalize的第三人称单数 )
+depersonalizing	8	di:ˈpə:sənəˌlaizɪŋ	v. 使失去个性( depersonalize的现在分词 )
 deperulate	10	di'pә:ruleit	脱鳞的
 dephased	10	di:'feizd	a. 有相位差的, 相位移后的
 dephasing	10	di:'feiziŋ	移相, 失相
@@ -3555,11 +3555,11 @@ dephosphorize	10	di:'fɔsfәraiz	vt. 使脱去磷酸
 dephosphorylate	10	di:,'fɔsfәrәleit	脱去磷酸
 depickle	10	di:'pikl	脱酸
 depict	3	di'pikt	vt. 描述, 描写
-depicted	8	diˈpiktid	v. 描绘, 描画( depict的过去式和过去分词 ); 描述
-depicting	10	diˈpiktɪŋ	v. 描绘, 描画( depict的现在分词 ); 描述
+depicted	3	diˈpiktid	v. 描绘, 描画( depict的过去式和过去分词 ); 描述
+depicting	3	diˈpiktɪŋ	v. 描绘, 描画( depict的现在分词 ); 描述
 depiction	5	di'pikʃәn	n. 描写, 叙述
-depictions	10	dɪˈpɪkʃənz	n. 描写, 叙述( depiction的复数形式 )
-depicts	10	diˈpikts	v. 描绘, 描画( depict的第三人称单数 ); 描述
+depictions	5	dɪˈpɪkʃənz	n. 描写, 叙述( depiction的复数形式 )
+depicts	3	diˈpikts	v. 描绘, 描画( depict的第三人称单数 ); 描述
 depicture	10	di'piktʃә(r)	n. 描绘, 想象, 描述
 depictured	10	dɪ'pɪktʃə	v. 描刻画；描绘
 depicturing	10	dɪ'pɪktʃə	v. 描刻画；描绘
@@ -3583,11 +3583,11 @@ deplasmolysis	10	di:,plæzmә'laisis	质壁分离复原
 deplating	10	di'pleitiŋ	除(去)镀(层)
 deplenish	10	di'pleniʃ	vt. 弄空, 倒空
 deplete	5	di'pli:t	vt. 耗尽, 使衰竭	[医] 排除, 减少
-depleted	7		a. 废弃的；贫化的；耗尽的
+depleted	5		a. 废弃的；贫化的；耗尽的
 depleter	10	dɪ'pliːt	vt. ☉使(资金、资源、精力等)大为减少；使贫乏；耗尽, 用尽, 损耗：；把(全部或部分)弄空, 出空, 倒空：
-depletes	10	diˈpli:ts	v. <正>使大大的减少, 使空虚( deplete的第三人称单数 ); 耗尽, 使枯竭
+depletes	5	diˈpli:ts	v. <正>使大大的减少, 使空虚( deplete的第三人称单数 ); 耗尽, 使枯竭
 deplethoric	10	,di:pli'θɔrik	a. 贫血的, 体液缺乏的
-depleting	10	diˈpli:tɪŋ	v. <正>使大大的减少, 使空虚( deplete的现在分词 ); 耗尽, 使枯竭
+depleting	5	diˈpli:tɪŋ	v. <正>使大大的减少, 使空虚( deplete的现在分词 ); 耗尽, 使枯竭
 depletion	5	di'pli:ʃәn	n. 消耗, 耗尽, 放血	[医] 排除, 缺失(液体), 衰竭[状态](由于缺液)
 depletive	10	di'pli:tiv	a. 使干涸的, 减少血液的
 depletory	10	di'pli:tәri	a. (=depletive)放血的, 使空虚的
@@ -3598,15 +3598,15 @@ deplorable	7	di'plɒ:rәbl	a. 可叹的, 悲惨的, 凄惨的
 deplorably	9	di'plɒ:rәbli	adv. 可叹地, 悲惨地
 deploration	10	,deplə'reiʃən	n. deplore的变形
 deplore	5	di'plɒ:	vt. 悲悼, 哀叹, 对...深感遗憾
-deplored	10	diˈplɔ:d	v. 悲叹, 痛惜, 强烈反对( deplore的过去式和过去分词 )
-deplores	10	diˈplɔ:z	v. 悲叹, 痛惜, 强烈反对( deplore的第三人称单数 )
-deploring	10	diˈplɔ:ɪŋ	v. 悲叹, 痛惜, 强烈反对( deplore的现在分词 )
+deplored	5	diˈplɔ:d	v. 悲叹, 痛惜, 强烈反对( deplore的过去式和过去分词 )
+deplores	5	diˈplɔ:z	v. 悲叹, 痛惜, 强烈反对( deplore的第三人称单数 )
+deploring	5	diˈplɔ:ɪŋ	v. 悲叹, 痛惜, 强烈反对( deplore的现在分词 )
 deploy	4	di'plɒi	v. 展开, 配置
 deployable	8		a. 可开展的
-deployed	8	diˈplɔid	v. （尤指军事行动）使展开( deploy的过去式和过去分词 ); 施展; 部署; 有效地利用
-deploying	10	diˈplɔiŋ	v. （尤指军事行动）使展开( deploy的现在分词 ); 施展; 部署; 有效地利用
+deployed	4	diˈplɔid	v. （尤指军事行动）使展开( deploy的过去式和过去分词 ); 施展; 部署; 有效地利用
+deploying	4	diˈplɔiŋ	v. （尤指军事行动）使展开( deploy的现在分词 ); 施展; 部署; 有效地利用
 deployment	4		[计] 展开
-deploys	10	diˈplɔiz	v. （尤指军事行动）使展开( deploy的第三人称单数 ); 施展; 部署; 有效地利用
+deploys	4	diˈplɔiz	v. （尤指军事行动）使展开( deploy的第三人称单数 ); 施展; 部署; 有效地利用
 deplumate	10	di:'plu:meit	a. 除去羽毛的
 deplume	10	di'plu:m	vt. 剥去羽毛, 拔羽毛, 剥夺
 deplumed	10	dɪ'pluːm	vt. 拔去…的羽毛；剥夺…的荣誉
@@ -3620,7 +3620,7 @@ depoling	10	di:'pәuliŋ	脱(铁)芯, 拔芯
 depoliticise	10	,di:pə'litisaiz	vt. [主英国英语]=depoliticize
 depoliticization	9	'di:pə-,litisai'zeiʃən; -si'z-	n. 非政治化, 脱离政治；不涉及政治, 不过问政治, 退出政界
 depoliticize	8	ˌdi:pə'lɪtəˌsaɪz	vt. 使非政治化
-depoliticized	9	diːpə'lɪtɪsaɪz	vt. 使…非政治化
+depoliticized	8	diːpə'lɪtɪsaɪz	vt. 使…非政治化
 depollute	10	,di:pә'lu:t	v. 防止污染
 depollution	10	di:pә'lu:ʃәn	n. 防止污染
 depolyalkylation	10	,di,pɔli,ælki'leiʃәn	脱多烷基化(作用)
@@ -3633,52 +3633,52 @@ deponent	10	di'pәunәnt	n. [律]立誓词者, 宣誓作证者
 deponing	10	dɪ'pəʊn	vt. 发誓作证；宣誓证实	vi. 宣誓作证
 depopularize	10	di:'pɔpjulәraiz	v. 使失去声望
 depopulate	8	di:'pɒpjuleit	v. (使)人口减少
-depopulated	9	di:ˈpɔpjuleitid	v. （使）人口减少( depopulate的过去式和过去分词 )
-depopulates	10	di:ˈpɔpjuleits	v. （使）人口减少( depopulate的第三人称单数 )
-depopulating	10	di:ˈpɔpjuleitɪŋ	v. （使）人口减少( depopulate的现在分词 )
+depopulated	8	di:ˈpɔpjuleitid	v. （使）人口减少( depopulate的过去式和过去分词 )
+depopulates	8	di:ˈpɔpjuleits	v. （使）人口减少( depopulate的第三人称单数 )
+depopulating	8	di:ˈpɔpjuleitɪŋ	v. （使）人口减少( depopulate的现在分词 )
 depopulation	8		[经] 人口下降
 deport	5	di'pɒ:t	vt. 举止, 驱逐出境	[法] 放逐, 驱逐, 递解
 deportable	9	di'pɔ:tәbl	a. 可(或应)驱逐出境的, 可(或应)流放的
 deportation	6	.di:pɒ:'teiʃәn	n. 驱逐出境, 放逐	[法] 递解出境, 放逐, 驱逐
-deportations	10	diːpɔː'teɪʃ(ə)n	n. 驱逐出境；放逐
-deported	8	diˈpɔ:tid	v. 将…驱逐出境( deport的过去式和过去分词 ); 举止
+deportations	6	diːpɔː'teɪʃ(ə)n	n. 驱逐出境；放逐
+deported	5	diˈpɔ:tid	v. 将…驱逐出境( deport的过去式和过去分词 ); 举止
 deportee	8	.di:pɒ:'ti:	n. 被驱逐者	[法] 被驱逐出境者, 被判处流放者
-deporting	10	diˈpɔ:tɪŋ	v. 将…驱逐出境( deport的现在分词 ); 举止
+deporting	5	diˈpɔ:tɪŋ	v. 将…驱逐出境( deport的现在分词 ); 举止
 deportment	8	di'pɒ:tmәnt	n. 行为, 举止
-deports	10	diˈpɔ:ts	v. 将…驱逐出境( deport的第三人称单数 ); 举止
+deports	5	diˈpɔ:ts	v. 将…驱逐出境( deport的第三人称单数 ); 举止
 deposable	10	di'pәuzәbl	a. 可废除的, 可罢黜的, 可供证的
 deposal	10	di'pәuzәl	n. 免职, 废黜	[法] 免职, 罢官
 depose	6	di'pәuz	vt. 免职, 废黜, 作证	vi. 作证, 供证
-deposed	7	dɪˈpəʊzd	v. 罢免( depose的过去式和过去分词 ); <律>（在法庭上）宣誓作证
-deposes	10	dɪˈpəʊziz	v. 罢免( depose的第三人称单数 ); <律>（在法庭上）宣誓作证
-deposing	10	dɪˈpəʊzɪŋ	v. 罢免( depose的现在分词 ); <律>（在法庭上）宣誓作证
+deposed	6	dɪˈpəʊzd	v. 罢免( depose的过去式和过去分词 ); <律>（在法庭上）宣誓作证
+deposes	6	dɪˈpəʊziz	v. 罢免( depose的第三人称单数 ); <律>（在法庭上）宣誓作证
+deposing	6	dɪˈpəʊzɪŋ	v. 罢免( depose的现在分词 ); <律>（在法庭上）宣誓作证
 deposit	3	di'pɒzit	n. 存款, 定金, 堆积物	vt. 存放, 堆积	vi. 沉淀
 deposit a bill	3		递交议案
 deposit box	3	diˈpɔzit bɔks	存款箱
 deposit rain	3		下雨
 depositary	9	di'pɒzitәri	n. 收存入, 受托人, 保管人	[经] 保管人, 存储处
-depositing	10	di'pɔzitiŋ	n. 涂覆；镀层, 电铸；沉淀
+depositing	3	di'pɔzitiŋ	n. 涂覆；镀层, 电铸；沉淀
 deposition	5	.depә'ziʃәn	n. 免职, 作证, 沉淀	[化] 沉积
 depositional	10	,depə'ziʃənəl	a. 沉积作用的
 depositor	7	di'pɒzitә	n. 存放者, 存款人	[经] 存款人, 储户, 委托人
-depositories	10	diˈpɔzitəriz	n. 存放处( depository的名词复数 )
-depositors	10	dɪ'pɒzɪtəz	n. （银行的）储户( depositor的复数形式 )
+depositories	7	diˈpɔzitəriz	n. 存放处( depository的名词复数 )
+depositors	7	dɪ'pɒzɪtəz	n. （银行的）储户( depositor的复数形式 )
 depository	7	di'pɒzitәri	n. 仓库, 贮藏所, 受托者	[经] 受托人, 保管人, 保管所
-deposits	10	diˈpɔzits	n. 存放( deposit的名词复数 ); 订金; 寄存处; 储蓄	v. 存放( deposit的第三人称单数 ); （尤指小心地或准确地）放置; 付（保证金）; （把硬币）放入（自动售货机）
+deposits	3	diˈpɔzits	n. 存放( deposit的名词复数 ); 订金; 寄存处; 储蓄	v. 存放( deposit的第三人称单数 ); （尤指小心地或准确地）放置; 付（保证金）; （把硬币）放入（自动售货机）
 depot	4	'depәu	n. 停车场, 车站, 贮藏所, 仓库	[医] 仓库, 贮存, 积存
-depots	10	'depəʊz	n. 仓库( depot的复数形式 ); <美>火车站; 车库; 军需库
+depots	4	'depəʊz	n. 仓库( depot的复数形式 ); <美>火车站; 车库; 军需库
 depravation	10	.deprә'veiʃәn	n. 腐化, 败坏, 堕落	[医] 恶化, 变坏
 deprave	8	di'preiv	vt. 使堕落, 使腐败	[法] 堕落, 腐化, 败坏
 depraved	8	di'preivd	a. 堕落的, 腐化的, 道德败坏的	[医] 恶化的, 变坏的
 depravedly	10	di'preividli	adv. depraved的变形
 depravedness	10	di'preividnis	n. depraved的变形
-depraves	10	diˈpreivz	v. 堕落( deprave的第三人称单数 )
-depraving	10	diˈpreivɪŋ	v. 堕落( deprave的现在分词 )
+depraves	8	diˈpreivz	v. 堕落( deprave的第三人称单数 )	vt. 使堕落, 使腐败	[法] 堕落, 腐化, 败坏
+depraving	8	diˈpreivɪŋ	v. 堕落( deprave的现在分词 )	vt. 使堕落, 使腐败	[法] 堕落, 腐化, 败坏
 depravity	7	di'præviti	n. 堕落, 腐败, 邪恶	[法] 堕落, 腐化, 败坏
 deprecate	8	'deprәkeit	vt. 声明不赞成, 抗议, 反对	[法] 对...表示不赞成, 反对
-deprecated	10	ˈdeprikeitid	v. 不赞成, 反对( deprecate的过去式和过去分词 )
-deprecates	10	ˈdeprikeits	v. 不赞成, 反对( deprecate的第三人称单数 )
-deprecating	9	ˈdeprikeitɪŋ	v. 不赞成, 反对( deprecate的现在分词 )
+deprecated	8	ˈdeprikeitid	v. 不赞成, 反对( deprecate的过去式和过去分词 )
+deprecates	8	ˈdeprikeits	v. 不赞成, 反对( deprecate的第三人称单数 )
+deprecating	8	ˈdeprikeitɪŋ	v. 不赞成, 反对( deprecate的现在分词 )
 deprecatingly	10	'deprәkeitiŋli	adv. 不赞成地, 不以为然地
 deprecation	10	.depri'keiʃәn	n. 强烈不赞成, 反对, 贬低
 deprecative	10	'deprikeitiv	a. 不赞成的, 恳求的, 反对的
@@ -3686,9 +3686,9 @@ deprecatorily	10	,deipri-'keitərəli; deprikə'tɔ:rəli	adv. deprecatory的变
 deprecatory	10	'deprikәtәri	a. 不赞成的, 反对的, 贬低的, 恳求宽恕的
 depreciable	10	di'pri:ʃiәbl	a. 可贬值的,可蔑视的
 depreciate	7	di'pri:ʃieit	vi. 贬值	vt. 降价, 贬低
-depreciated	9	dɪˈpri:ʃi:ˌeɪtid	v. 贬值, 跌价, 减价( depreciate的过去式和过去分词 ); <正>贬低, 蔑视, 轻视
-depreciates	10	dɪˈpri:ʃi:ˌeɪts	v. 贬值, 跌价, 减价( depreciate的第三人称单数 ); <正>贬低, 蔑视, 轻视
-depreciating	10	dɪˈpri:ʃi:ˌeɪtɪŋ	v. 贬值, 跌价, 减价( depreciate的现在分词 ); <正>贬低, 蔑视, 轻视
+depreciated	7	dɪˈpri:ʃi:ˌeɪtid	v. 贬值, 跌价, 减价( depreciate的过去式和过去分词 ); <正>贬低, 蔑视, 轻视
+depreciates	7	dɪˈpri:ʃi:ˌeɪts	v. 贬值, 跌价, 减价( depreciate的第三人称单数 ); <正>贬低, 蔑视, 轻视
+depreciating	7	dɪˈpri:ʃi:ˌeɪtɪŋ	v. 贬值, 跌价, 减价( depreciate的现在分词 ); <正>贬低, 蔑视, 轻视
 depreciation	5	di.pri:ʃi'eiʃәn	n. 价值减低, 减价, 跌落, 贬低, 折旧	[化] 折旧; 减值
 depreciative	10	di'pri:ʃieitiv	a. 贬值的, 蔑视的
 depreciatory	10	di'pri:ʃiәtәri	a. 贬值的, 贬低的, 蔑视的, 跌价的
@@ -3696,36 +3696,36 @@ depredate	10	'deprideit	v. 掠夺, 毁坏
 depredated	10	'deprɪdeɪt	v. 掠夺；毁坏
 depredating	10	'deprɪdeɪt	v. 掠夺；毁坏
 depredation	7	.depri'deiʃәn	n. 掠夺, 破坏
-depredations	10	ˌdeprɪˈdeɪʃənz	n. 劫掠, 毁坏( depredation的复数形式 )
+depredations	7	ˌdeprɪˈdeɪʃənz	n. 劫掠, 毁坏( depredation的复数形式 )
 depredatory	10	di'predәtәri,'depridei-	a. 掠夺的
 depress	5	di'pres	vt. 使沮丧, 压低, 降低, 使萧条	[化] 推下
 depressant	9	di'presnt	a. 有镇静作用的	n. 镇静剂
 depressed	4	di'prest	a. 沮丧的, 降低的	[医] 抑郁的, 阻抑的, 压低的, 凹[陷]的, 扁平的
-depresses	10	diˈpresiz	v. 压下( depress的第三人称单数 ); 使愁苦; 降低（价格）; 使跌价
+depresses	5	diˈpresiz	v. 压下( depress的第三人称单数 ); 使愁苦; 降低（价格）; 使跌价
 depressible	10	di'presәbl	a. 可抑压的, 可削弱的, 可降低的
 depressimeter	10	di,pre'simitә	凝固点降低计, 冰点降低计
 depressing	4	di'presiŋ	a. 抑压的, 沉闷的, 阴沉的
 depressingly	7	dɪ'presɪŋlɪ	adv. 令人忧愁地; 使人沮丧地; 抑压地; 郁闷地
 depression	3	di'preʃәn	n. 不景气, 消沉, 沮丧, 洼地	[医] 抑郁[症], 阻抑, 压低, 凹, 窝, 衰退, 俯角
-depressions	10	dɪp'reʃnz	n. 低气压( depression的复数形式 ); 凹陷; 忧伤; 经济大萧条
+depressions	3	dɪp'reʃnz	n. 低气压( depression的复数形式 ); 凹陷; 忧伤; 经济大萧条
 depressive	6	di'presiv	a. 压抑的, 压下的, 沉闷的	[医] 抑郁的, 阻抑的, 压低的
-depressives	10	diˈpresivz	n. 郁闷的( depressive的复数形式 )
+depressives	6	diˈpresivz	n. 郁闷的( depressive的复数形式 )
 depressor	8	di'presә	n. 压抑者, 抑压物, 抑制剂	[医] 降肌, 压器, 压制剂, 减压神经
 depressurise	10	ˌdi:'preʃəraɪz	vt. 减低, 降低（容器、舱室等）的气压
 depressurization	10	di:,preʃərai'zeiʃən, -ri'z-	n. 降压；减压
 depressurize	9	,di: 'preʃәraiz	vt.vi. (使)减压, (使)降压
-depressurized	10	diː'preʃəraɪz	vt. 使减压	vi. 减压
-depressurizes	10	diː'preʃəraɪz	vt. 使减压	vi. 减压
+depressurized	9	diː'preʃəraɪz	vt. 使减压	vi. 减压
+depressurizes	9	diː'preʃəraɪz	vt. 使减压	vi. 减压
 depreter	10	'depritә	n. (=depeter)[建]墙壁的碎石面饰
 deprivable	10	di'praivәbl	a. 可剥夺的	[法] 可剥夺的
 deprival	10	di'praivәl	n. 剥夺	[法] 剥夺, 剥夺
 deprivation	4	.depri'veiʃәn	n. 剥夺, 剥夺官职, 免职	[医] 丧失, 剥夺, 缺乏
-deprivations	10	ˌdeprəˈveɪʃənz	n. 剥夺( deprivation的复数形式 ); 被夺去; 缺乏; 匮乏
+deprivations	4	ˌdeprəˈveɪʃənz	n. 剥夺( deprivation的复数形式 ); 被夺去; 缺乏; 匮乏
 deprive	4	di'praiv	vt. 剥夺, 使丧失	[法] 剥夺, 剥夺, 夺去
 deprive of	4		剥夺
-deprived	5		a. 穷困的, 丧失了受良好教育权利的, 贫穷的
-deprives	10	diˈpraivz	v. 剥夺, 夺去, 使丧失( deprive的第三人称单数 )
-depriving	10	diˈpraivɪŋ	v. 剥夺, 夺去, 使丧失( deprive的现在分词 )
+deprived	4		a. 穷困的, 丧失了受良好教育权利的, 贫穷的
+deprives	4	diˈpraivz	v. 剥夺, 夺去, 使丧失( deprive的第三人称单数 )
+depriving	4	diˈpraivɪŋ	v. 剥夺, 夺去, 使丧失( deprive的现在分词 )
 deprogram	10	di:'prәj^ræm	v. <美>(使)消除受毒化的思想(或信仰)
 deprogrammer	9	di:'prəuɡræmə	n. 消除受毒化思想(或信仰)的专家, 解洗脑专家
 deprogramming	10	di'prəuɡræmiŋ	n. 解洗脑，消除洗脑影响(常以强制手段劝阻接受某些宗教信仰)
@@ -3741,7 +3741,7 @@ depthfinder	10	depθ'faɪndər	测深仪
 depthless	9	'depθlɪs	浅的
 depthometer	10	dep'θɔmitә	n. 深度计
 depthon	10	'depθɔn	三氯羚乙基膦酸二甲酯
-depts	10	dept	abbr. 部；科（department）；处
+depts	6	dept	abbr. 部；科（department）；处
 depulization	10	di:pjuli'zeiʃәn	除蚤, 灭蚤
 depupinization	10	di:,pjupinai'zeiʃәn	去加感
 depurant	10	'depjurәnt	n. 净化剂, 净化器	[医] 纯化的, 净化的, 纯化剂
@@ -3752,24 +3752,24 @@ depurative	10	di'pjurәtiv	a. 净化的	n. 净化剂
 deputable	10	'depjʊtəbl	a. 可委托代理的
 deputation	7	.depju'teiʃәn	n. 代理人的任命, 代表团	[法] 委派, 委任代理, 委任代表
 depute	8	di'pju:t	vt. 指定代理人, 委以代理人, 委任	[法] 代表, 代理人
-deputed	10	dɪˈpju:tid	v. 将（工作、职权等）交给某人( depute的过去式和过去分词 ); 给予（某人）代表行事或发言之权
-deputes	10	dɪˈpju:ts	v. 将（工作、职权等）交给某人( depute的第三人称单数 ); 给予（某人）代表行事或发言之权
-deputies	10	ˈdepjutiz	n. 副手( deputy的名词复数 ); 代理人; （某些国家的）议员; （美国协助地方治安官办案的）警官
-deputing	10	dɪˈpju:tɪŋ	v. 将（工作、职权等）交给某人( depute的现在分词 ); 给予（某人）代表行事或发言之权
+deputed	8	dɪˈpju:tid	v. 将（工作、职权等）交给某人( depute的过去式和过去分词 ); 给予（某人）代表行事或发言之权
+deputes	8	dɪˈpju:ts	v. 将（工作、职权等）交给某人( depute的第三人称单数 ); 给予（某人）代表行事或发言之权
+deputies	2	ˈdepjutiz	n. 副手( deputy的名词复数 ); 代理人; （某些国家的）议员; （美国协助地方治安官办案的）警官
+deputing	8	dɪˈpju:tɪŋ	v. 将（工作、职权等）交给某人( depute的现在分词 ); 给予（某人）代表行事或发言之权
 deputise	8		vt. 委...为代表, 授权...为代表	vi. 担任代表
 deputization	10	,depjutai'zeiʃən; -ti'z-	n. deputize的变形
 deputize	8	'depjutaiz	vt. 指定为代理	vi. 代理, 担任代表
-deputized	10	ˈdepjəˌtaɪzd	v. 担任代表( deputize的过去式和过去分词 )
-deputizes	10	ˈdepjəˌtaɪziz	v. 担任代表( deputize的第三人称单数 )
-deputizing	10	ˈdepjəˌtaɪzɪŋ	v. 担任代表( deputize的现在分词 )
+deputized	8	ˈdepjəˌtaɪzd	v. 担任代表( deputize的过去式和过去分词 )
+deputizes	8	ˈdepjəˌtaɪziz	v. 担任代表( deputize的第三人称单数 )
+deputizing	8	ˈdepjəˌtaɪzɪŋ	v. 担任代表( deputize的现在分词 )	vt. 指定为代理	vi. 代理, 担任代表
 deputy	2	'depjuti	n. 副手，代理人
 deque	10	'di:ke	n. 双端队列；双队列
 der	6		abbr. 区分编码规则（Distinguished Encoding Rules）
 deracialize	10	di:'reiʃәlaiz	vt.使消除种族特征,使消除种族观念
 deracinate	8	di'ræsineit	vt. 根除, 杜绝, 使脱离传统
-deracinated	10	dɪ'ræsɪneɪt	vt. 灭绝, 根除；使孤立, 使隔绝
-deracinates	10	dɪ'ræsɪneɪt	vt. 灭绝, 根除；使孤立, 使隔绝
-deracinating	10	dɪ'ræsɪneɪt	vt. 灭绝, 根除；使孤立, 使隔绝
+deracinated	8	dɪ'ræsɪneɪt	vt. 灭绝, 根除；使孤立, 使隔绝
+deracinates	8	dɪ'ræsɪneɪt	vt. 灭绝, 根除；使孤立, 使隔绝
+deracinating	8	dɪ'ræsɪneɪt	vt. 灭绝, 根除；使孤立, 使隔绝
 deracine	10	deiræsi'nei	a. 背井离乡的	n. 背井离乡的人
 deradelphus	10	derә'delfәs	并头联胎
 deradenitis	10	,derædi'naitis	颈部腺炎
@@ -3779,16 +3779,16 @@ deragger	10	di:'ræ^ә	破布拣除器
 deraign	10	di'rein	v. 部署军队,解决争端
 deraignment	10	də'reɪnmənt	n. 抗辩
 derail	5	di'reil	vt. 使出轨	n. 脱轨器	[计] 转移指令
-derailed	9	dɪ'reɪld	v. 出轨( derail的过去式和过去分词 ); 使（火车）出轨, 使脱轨
-derailing	10	di:ˈreɪlɪŋ	v. 出轨( derail的现在分词 ); 使（火车）出轨, 使脱轨
+derailed	5	dɪ'reɪld	v. 出轨( derail的过去式和过去分词 ); 使（火车）出轨, 使脱轨
+derailing	5	di:ˈreɪlɪŋ	v. 出轨( derail的现在分词 ); 使（火车）出轨, 使脱轨
 derailleur	7	di:'reiljuә	n. <法>(自行车)变速器, 装有变速器的自行车
 derailment	8		[法] 出轨
-derails	10	di:ˈreɪlz	v. 出轨( derail的第三人称单数 ); 使（火车）出轨, 使脱轨
+derails	5	di:ˈreɪlz	v. 出轨( derail的第三人称单数 ); 使（火车）出轨, 使脱轨
 deranencephalia	10	di:,rænәn'sefәliә	无脑有颈畸形
 derange	7	di'reindʒ	vt. 扰乱, 使发狂
 deranged	7	di'reindʒd	a. 精神错乱的, 疯狂的
 derangement	8		n. 捣乱, 紊乱, 精神错乱, 混乱, 搅乱, 扰乱	[计] 错位排列, 重排
-deranges	10	diˈreindʒdz	v. 疯狂的, 神经错乱的( deranged的现在分词 ); 混乱的
+deranges	7	diˈreindʒdz	v. 疯狂的, 神经错乱的( deranged的现在分词 ); 混乱的
 deranging	10	diˈreindʒdɪŋ	v. 疯狂的, 神经错乱的( deranged的过去分词 ); 混乱的
 derased	10	di'reizd	落光的, 光滑的
 derate	10	.di:'reit	vt. 减免	[电] 减额
@@ -3798,7 +3798,7 @@ deration	10	di:'ræʃәn	vt. 解除配给, 敞开供应
 deratization	10	di:,ræti'zeiʃәn	n. 消除老鼠,消灭老鼠
 deratize	10	di:'rætaiz	v. 消灭老鼠
 deray	10	di'rei	n. 纷乱, 素紊
-derbies	10	'dɜ:rbɪz	n. 比赛( derby的复数形式 ); 圆顶礼帽
+derbies	4	'dɜ:rbɪz	n. 比赛( derby的复数形式 ); 圆顶礼帽
 derby	4	'dɑ:bi	n. 德比(英国中部都市), 德比赛马, 大赛马
 derby hat	4	ˈdɜ:bi: hæt	常礼帽
 derbyshire	4	'dɑ:biʃiә	n. 德比郡
@@ -3808,16 +3808,16 @@ derecognise	10	di:'rekəgnaiz	vt. [主英国英语]=derecognize
 dereflection	10	,di:ri'flekʃәn	减反射, 反射系数降低
 deregister	10	di'redʒistә	vt. 撤销...的登记	[法] 撒销...的登记
 deregulate	7	di:re^jjleit	[法] 解除管制
-deregulated	8	diˈreɡjuˌleitid	v. 撤销对…的管制和限制( deregulate的过去式和过去分词 )
+deregulated	7	diˈreɡjuˌleitid	v. 撤销对…的管制和限制( deregulate的过去式和过去分词 )
 deregulates	10	diˈreɡjuˌleits	v. 撤销对…的管制和限制( deregulate的第三人称单数 )
-deregulating	10	diˈreɡjuˌleitɪŋ	v. 撤销对…的管制和限制( deregulate的现在分词 )
+deregulating	7	diˈreɡjuˌleitɪŋ	v. 撤销对…的管制和限制( deregulate的现在分词 )
 deregulation	5	di:.regju'leiʃәn	n. 撤消(价格等的)管制规定, 解除控制
 deregulatory	8		解除管制的
 dereism	10	di:'ri:izm	n. 自闭性
 derek	3	'derik	n. 德里克（男名）
 derelict	5	'derilikt	a. 被抛弃了的, 无主的, 玩忽职守的	n. 遗弃物, 被遗弃的人, 玩忽职守者
 dereliction	7	.deri'likʃәn	n. 玩忽职守, 抛弃物	[法] 抛弃, 遗弃, 放弃
-derelicts	10	ˈderəˌlɪkts	n. 无家可归的人( derelict的复数形式 ); 被抛弃物
+derelicts	5	ˈderəˌlɪkts	n. 无家可归的人( derelict的复数形式 ); 被抛弃物
 derepress	10	,di:ri'pres	vt.(遗传学用语)(去阻遏物)解除阻遏物的作用使(基因)得到表达,对(基因)实行去阻遏
 derepressor	10	,di:ri'presә(r)	n. (遗传学用语)诱导物,去阻遏物
 derequisition	10	'di:.rekwi'ziʃәn	vt. 撤消...的征用	[法] 退还被徵收的财产
@@ -3832,9 +3832,9 @@ derestricts	10	,diːrɪ'strɪkt	取消限速
 deriberite	10	deri'berait	钠板石
 deric	10	'derik	外胚叶的
 deride	6	di'raid	vt. 嘲弄, 嘲笑
-derided	9	dɪˈraɪdid	v. 取笑, 嘲笑( deride的过去式和过去分词 )
-derides	10	dɪˈraɪdz	v. 取笑, 嘲笑( deride的第三人称单数 )
-deriding	10	dɪˈraɪdɪŋ	v. 取笑, 嘲笑( deride的现在分词 )
+derided	6	dɪˈraɪdid	v. 取笑, 嘲笑( deride的过去式和过去分词 )
+derides	6	dɪˈraɪdz	v. 取笑, 嘲笑( deride的第三人称单数 )
+deriding	6	dɪˈraɪdɪŋ	v. 取笑, 嘲笑( deride的现在分词 )	vt. 嘲弄, 嘲笑
 deridingly	10	di'raidiŋli	adv. 嘲笑地
 derigueur	10	dәri:'^ә:	礼貌习惯上所必需的, 合乎礼仪的
 derind	10	'di:'raind	去(果蔬)皮, 去(熏肉, 酪)皮
@@ -3852,17 +3852,17 @@ derivant	10	'derivәnt	衍生物, 诱导剂
 derivate	10	'deriveit	a. 引出的, 系出的	n. 派生的事物, 派生词
 derivation	6	.deri'veiʃәn	n. 推论, 推导, 来历	[医] 衍化, 诱导
 derivational	10	ˌderɪ'veɪʃənəl	a. 诱导的, 得来的
-derivations	10	derɪ'veɪʃnz	n. 发展( derivation的复数形式 ); 起源; 派生; 词源
+derivations	6	derɪ'veɪʃnz	n. 发展( derivation的复数形式 ); 起源; 派生; 词源
 derivative	5	di'rivәtiv	a. 引出的, 派生的	n. 引出之物, 派生物, 衍生字
 derivatively	10	diˊrivәtivli	adv. 衍生地
 derivativeness	10	'dɪrɪvətɪvnəs	可微商性, 可微商情况
 derivatograph	10	di'rivәtә^rɑ:f	示差热分析仪
 derive	2	di'raiv	vt. 得自	vi. 起源
 derive from	2		得自, 由来, 衍生
-derived	7		a. 导出的；衍生的, 派生的
-derives	10	diˈraivz	v. 得到( derive的第三人称单数 ); （从…中）得到获得; 源于; （从…中）提取
+derived	2		a. 导出的；衍生的, 派生的
+derives	2	diˈraivz	v. 得到( derive的第三人称单数 ); （从…中）得到获得; 源于; （从…中）提取
 derivet	10	di:'rivit	除铆钉
-deriving	10	diˈraivɪŋ	v. 得到( derive的现在分词 ); （从…中）得到获得; 源于; （从…中）提取
+deriving	2	diˈraivɪŋ	v. 得到( derive的现在分词 ); （从…中）得到获得; 源于; （从…中）提取
 derivometer	10	deri'vɔmitә	测偏仪
 derlin	10	'dә:lin	缩醛树脂
 derm	10	dә:m	n. 真皮, 皮肤
@@ -3943,9 +3943,9 @@ dern	10	dә:n	vt. 织补, 缝补
 derned	10	d\\\\:nd	a. & adv.<美>=darned
 dernier	10	'dә:niә	a. 最后的, 最终的
 derogate	9	'derәugeit	v. 贬损, 毁损
-derogated	10	'derəgeɪt	vi. 减损；贬损	vt. 毁损；贬低；诽谤
-derogates	10	'derəgeɪt	vi. 减损；贬损	vt. 毁损；贬低；诽谤
-derogating	10	'derəgeɪt	vi. 减损；贬损	vt. 毁损；贬低；诽谤
+derogated	9	'derəgeɪt	vi. 减损；贬损	vt. 毁损；贬低；诽谤
+derogates	9	'derəgeɪt	vi. 减损；贬损	vt. 毁损；贬低；诽谤
+derogating	9	'derəgeɪt	vi. 减损；贬损	vt. 毁损；贬低；诽谤
 derogation	8	.derә'geiʃәn	n. 毁损, 减损, 堕落	[法] 废除, 毁损, 减损
 derogative	10	di'rɔ^әtiv	a. 减损的, 毁损的
 derogatorily	10	dɪrɒɡə'tərɪlɪ	adv. 减损地, 毁损地
@@ -3956,7 +3956,7 @@ deroofing	10	di:'ru:fiŋ	蚀顶
 derotation	10	di:rәu'teiʃәn	反旋, 退旋
 derrick	7	'derik	n. 起重机, 小偷	[化] 吊杆起重机; 人字起重机
 derricking	10	'derikiŋ	改变起重臂倾角
-derricks	10	'derɪks	n. 起重机( derrick的复数形式 ); （油井的）井架
+derricks	7	'derɪks	n. 起重机( derrick的复数形式 ); （油井的）井架
 derrid	10	'derid	鱼藤脂
 derrida	7		德里达（人名）
 derriengue	10	,deri'eŋ^ei	牛病毒性瘫痪
@@ -3975,7 +3975,7 @@ derustit	10	di'rʌstit	电化学除锈法
 derv	10	dә:v	n. 车用柴油
 dervillite	10	'dә:vilait	斜锑铅矿
 dervish	7	'dә:viʃ	n. (伊斯兰教的)托钵僧
-dervishes	10	ˈdə:viʃiz	n. （伊斯兰教的）托钵僧, （伊斯兰教的）苦修僧人( dervish的复数形式 )
+dervishes	7	ˈdə:viʃiz	n. （伊斯兰教的）托钵僧, （伊斯兰教的）苦修僧人( dervish的复数形式 )
 derwent	7	'də:wənt	n. 德文特河（位于澳洲, 英国的河流名）
 derwentwater	9		n. 德文特湖
 deryck	9		n. (Deryck)人名；(西、英)德里克
@@ -3995,9 +3995,9 @@ desalinisation	10	di:sælɪnaɪ'zeɪʃən	脱盐
 desalinise	10	di:'sælinaiz	vt. [主英国英语]=desalinize
 desalinization	9	di:.sælinai'zeiʃәn. -ni'z-	n. 脱盐
 desalinize	8	di:'sælinaiz	v. 除去盐分, 淡化海水
-desalinized	10	diː'sælɪnaɪz	vt. 除去盐分；淡化海水
-desalinizes	10	diː'sælɪnaɪz	vt. 除去盐分；淡化海水
-desalinizing	10	diː'sælɪnaɪz	vt. 除去盐分；淡化海水
+desalinized	8	diː'sælɪnaɪz	vt. 除去盐分；淡化海水
+desalinizes	8	diː'sælɪnaɪz	vt. 除去盐分；淡化海水
+desalinizing	8	diː'sælɪnaɪz	vt. 除去盐分；淡化海水
 desalt	10	di:'sɒ:lt	vt. 除去盐分
 desaltification	10	di:sɔ:ltifi'keiʃәn	脱盐(作用)
 desamidase	10	di'sæmideis	(脱)酰胺酶
@@ -4017,9 +4017,9 @@ descaler	10	di:'skeilә	去鳞器, 去鳞机
 descales	10	,di:'skeil	vt. 除去锈皮；除去…的锅垢；缩小比例
 descaling	10	di:'skeiliŋ	除锈
 descant	9	'deskænt	n. 曲调, 歌曲, 评论	vi. 评论, 唱歌
-descanted	10	'deskænt	vi. 唱歌；评论	n. 曲调；评论；歌曲	a. 最高音的
-descanting	10	'deskænt	vi. 唱歌；评论	n. 曲调；评论；歌曲	a. 最高音的
-descants	10	ˈdesˌkænts	n. 多声部音乐中的上方声部( descant的名词复数 )
+descanted	9	'deskænt	vi. 唱歌；评论	n. 曲调；评论；歌曲	a. 最高音的
+descanting	9	'deskænt	vi. 唱歌；评论	n. 曲调；评论；歌曲	a. 最高音的
+descants	9	ˈdesˌkænts	n. 多声部音乐中的上方声部( descant的名词复数 )
 descartes	7	dei'kɑ:t, dekart	n. 笛卡尔(法国哲学家、数学家,1596-1690)
 descemetitis	10	,desәmi'taitis	后弹性层炎
 descemetocele	10	,desә'metәsi:l	后弹性层突出
@@ -4031,18 +4031,18 @@ descend upon	3		毫无疑问,没错,没问题;降落在…,突然出现在…面
 descendable	10	di'sendәbl	a. 能遗传的, 能相传的
 descendance	10	di'sendәns	后裔
 descendant	4	di'sendәnt	n. 后裔, 子孙	a. 传下的, 下降的
-descended	7		a. 下来, 下斜, 下倾, 落下, 下降, 传下, 遗传, 袭击, 屈尊, 由远而近, 由大而小
+descended	3		a. 下来, 下斜, 下倾, 落下, 下降, 传下, 遗传, 袭击, 屈尊, 由远而近, 由大而小
 descendent	7	di'sendәnt	a. 下降的, 降落的, 世袭的	[医] 下行的, 降的
 descender	9	di'sendә(r)	[计] 后继
 descendible	10	di'sendәbl	a. (=descendable)可遗传的
-descending	6	di'sendiŋ	a. 下降的, 下行的	[计] 递减
-descends	10	diˈsendz	v. 下来( descend的第三人称单数 ); 下去; 下降; 下斜
+descending	3	di'sendiŋ	a. 下降的, 下行的	[计] 递减
+descends	3	diˈsendz	v. 下来( descend的第三人称单数 ); 下去; 下降; 下斜
 descension	10	di'senʃәn	n. (=descent)降下, 祖先
 descensional	10	dɪ'senʃənəl	a. 降下的, 袭击的
 descensive	10	dɪ'sensɪv	a. 下降的, 向下的
 descensus	10	di'sensәs	下降, 下垂
 descent	4	di'sent	n. 降落, 家系, 侵袭, 血统	[医] 下降, 世代, 血统
-descents	10	diˈsents	n. 下降( descent的复数形式 ); 沦落; 下坡; 血统
+descents	4	diˈsents	n. 下降( descent的复数形式 ); 沦落; 下坡; 血统
 deschool	10	di:'sku:l	vt.废除…的传统学校,使没有传统形式的学校
 deschooler	10	di:'sku:lә(r)	n. 提倡废除传统学校的人
 deschooling	10	di:'sku:liŋ	[美, 欧]非学校化(运动)
@@ -4052,7 +4052,7 @@ describable	9	di'skraibәbl	a. 可记述的, 可描写的
 describal	10	dis'kraibl	可画的, 可描绘的
 describe	1	di'skraib	vt. 描述, 描绘, 画
 describe as	1		描述为
-described	8		v. 描述, 描写（describe的过去式）
+described	1		v. 描述, 描写（describe的过去式）	vt. 描述, 描绘, 画
 describer	9	dis'kraibә	n. 叙述者, 制图者, 描写者
 descrier	10	di'skraiә(r)	n. 看见的人, 发现者
 description	2	di'skripʃәn	n. 描述, 说明, 种类	[经] 说明书(物品), 品名种类, 货物名称
@@ -4072,17 +4072,17 @@ desdemona	9	,dezdi'məunə	n. 苔丝狄蒙娜（女子名）；苔丝狄蒙娜�
 desealant	10	di:'si:lәnt	封闭层防剥离剂
 deseamer	10	di:'si:mә	焊瘤清除器, 焊缝修整机
 desecrate	7	'desikreit	vt. 供俗用, 亵渎, 轻蔑地对待
-desecrated	9	ˈdesɪˌkreɪtid	v. 毁坏或亵渎( desecrate的过去式和过去分词 )
+desecrated	7	ˈdesɪˌkreɪtid	v. 毁坏或亵渎( desecrate的过去式和过去分词 )
 desecrater	10	'desɪkreɪtɜ:	n. 亵渎者, 污辱者
-desecrates	10	ˈdesɪˌkreɪts	v. 毁坏或亵渎( desecrate的第三人称单数 )
-desecrating	10	ˈdesɪˌkreɪtɪŋ	v. 毁坏或亵渎( desecrate的现在分词 )
+desecrates	7	ˈdesɪˌkreɪts	v. 毁坏或亵渎( desecrate的第三人称单数 )
+desecrating	7	ˈdesɪˌkreɪtɪŋ	v. 毁坏或亵渎( desecrate的现在分词 )
 desecration	7	.desi'kreiʃәn	n. 亵渎神圣, 污辱神物
 deseed	10	di:'si:d	v. 去除（水果或蔬菜）的籽
 deseeder	10	di:'si:dә	亚麻梳籽装置(器)
 desegregate	7	di:'segrigeit	v. 废止种族隔离
-desegregated	9	di:ˈseɡriˌɡeitid	v. 废止种族隔离( desegregate的过去式和过去分词 )
-desegregates	10	di:ˈseɡriˌɡeits	v. 废止种族隔离( desegregate的第三人称单数 )
-desegregating	10	di:ˈseɡriˌɡeitɪŋ	v. 废止种族隔离( desegregate的现在分词 )
+desegregated	7	di:ˈseɡriˌɡeitid	v. 废止种族隔离( desegregate的过去式和过去分词 )
+desegregates	7	di:ˈseɡriˌɡeits	v. 废止种族隔离( desegregate的第三人称单数 )
+desegregating	7	di:ˈseɡriˌɡeitɪŋ	v. 废止种族隔离( desegregate的现在分词 )
 desegregation	6	.di:segri'geiʃәn	n. 废止种族隔离
 deselect	9	.di:si'lekt	n. 取消...的受训资格	[计] 取消选定
 desensitisation	10	di:,sensi-tai'zeiʃən, -ti'z-	n. 退敏感作用
@@ -4091,9 +4091,9 @@ desensitising	10	di:'sensitaiz	vt. 减少感光度；使完全不感光；使感
 desensitivity	10	,di:sensi'tiviti	倒灵敏度(灵敏度的倒数)
 desensitization	8		n. 脱敏(现象), 减感(作用)	[计] 脱敏, 降低感光性
 desensitize	8	di:'sensitaiz	vt. 使麻木不仁, 使不敏感	[医] 脱敏[感], 失敏[感]
-desensitized	9	ˌdi:ˈsensitaizd	a. [医]（已）脱敏的	v. 减少感光性, 使不敏感( desensitize的过去式和过去分词 )
-desensitizes	10	ˌdi:ˈsensitaiziz	v. 减少感光性, 使不敏感( desensitize的第三人称单数 )
-desensitizing	10	di:'sensɪtaɪzɪŋ	v. 减少感光性, 使不敏感( desensitize的现在分词 )
+desensitized	8	ˌdi:ˈsensitaizd	a. [医]（已）脱敏的	v. 减少感光性, 使不敏感( desensitize的过去式和过去分词 )
+desensitizes	8	ˌdi:ˈsensitaiziz	v. 减少感光性, 使不敏感( desensitize的第三人称单数 )
+desensitizing	8	di:'sensɪtaɪzɪŋ	v. 减少感光性, 使不敏感( desensitize的现在分词 )
 desequestrate	10	,di:si'kwestreit	vt.<主英>发回(没收或扣押的财产),把( 没收或扣押的财产)归还原主
 desert	3	'dezәt. di'sә:t	n. 沙漠, 应得的赏罚, 功劳	a. 沙漠的, 不毛的	vt. 放弃, 遗弃, 擅离	vi. 逃掉
 desert boot	3	ˈdezət bu:t	n. 沙漠靴, 沙地靴
@@ -4104,24 +4104,24 @@ desert rat	3		跳鼠
 desert rose	3	ˈdezət rəuz	沙漠座莲
 desert soil	3	ˈdezət sɔil	荒漠土; 漠境土
 deserta	10	di'zә:tә	荒漠植被
-deserted	5	di'zә:tid	a. 被遗弃的, 废弃的	[法] 被遗弃的, 无人的, 放弃的
+deserted	3	di'zә:tid	a. 被遗弃的, 废弃的	[法] 被遗弃的, 无人的, 放弃的
 deserter	7	'dezәtә	n. 背弃者, 脱党者, 逃亡者	[法] 逃犯, 逃亡者, 逃兵
-deserters	10	di'zə:təz	n. 背弃者, 逃亡者, 脱党者( deserter的复数形式 )
+deserters	7	di'zə:təz	n. 背弃者, 逃亡者, 脱党者( deserter的复数形式 )
 deserticolous	10	,dezә'tikәlәs	漠栖的
 desertification	7	,dezә:tifi'keiʃәn	n. （土壤）荒漠化, 沙漠化
-deserting	10	ˈdezətɪŋ	v. 舍弃( desert的现在分词 ); 废弃; （在需要时刻）背离; 擅离（职守、工作岗位、现役等）
+deserting	3	ˈdezətɪŋ	v. 舍弃( desert的现在分词 ); 废弃; （在需要时刻）背离; 擅离（职守、工作岗位、现役等）
 desertion	6	di'zә:ʃәn	n. 丢掉, 遗弃, 逃亡	[法] 长期分居, 开小差, 遗弃
 desertless	10	dɪ'zɜːtlɪs	a. 无报酬的, 徒劳的；无价值的；不值得的
-deserts	10	dɪˈzɜ:ts	n. 应得到的事物; 沙漠( desert的名词复数 ); 赏罚; 荒漠; [常用复数]应得的赏（或罚）	v. 舍弃( desert的第三人称单数 ); 废弃; （在需要时刻）背离; 擅离（职守、工作岗位、现役等）
+deserts	3	dɪˈzɜ:ts	n. 应得到的事物; 沙漠( desert的名词复数 ); 赏罚; 荒漠; [常用复数]应得的赏（或罚）	v. 舍弃( desert的第三人称单数 ); 废弃; （在需要时刻）背离; 擅离（职守、工作岗位、现役等）
 desertscape	10	'dezә:tskeip	荒漠景观
 deserve	3	di'zә:v	vt. 该得到, 值得	vi. 应得报答
 deserve ill of	3		有罪于
 deserve well of	3		有功于
-deserved	7	di'zә:vd	a. 应得的, 理所当然的, 该受的
+deserved	3	di'zә:vd	a. 应得的, 理所当然的, 该受的
 deservedly	7	di'zә:vidli	adv. 应得报酬地, 理所当然地
 deservedness	10	dɪ'zɜːvɪdnɪs	n. 值得；有价值
-deserves	10	diˈzə:vz	v. 应受, 应得, 值得( deserve的第三人称单数 ); 应受报答; 应得报酬; 应得赔偿
-deserving	6	di'zә:viŋ	a. 该受的, 有功的, 值得...的	n. 功过, 赏罚
+deserves	3	diˈzə:vz	v. 应受, 应得, 值得( deserve的第三人称单数 ); 应受报答; 应得报酬; 应得赔偿
+deserving	3	di'zә:viŋ	a. 该受的, 有功的, 值得...的	n. 功过, 赏罚
 deservingly	10	diˊzәːviŋli	adv. 当然地
 desetting	10	di:'setiŋ	去除定形(作用)
 desex	10	di:'seks	vt. 使失去性能力
@@ -4158,22 +4158,22 @@ design-oriented	10	dɪ'zaɪn'ɔ:rɪəntɪd	设计导向; 与设计有关的
 designable	10	di'zainәbl	a. 可被区分的, 可被识别的
 designata	10	,dezi^'neitә	designatum 的复数
 designate	4	'dezigneit	vt. 指定, 指明, 称呼	a. 已选出而未上任的
-designated	5	'deziɡ.neitid	a. 特指的；指定的
-designated driver	5		n. 代驾司机
-designated drunk	5		派对中由指定司机选出、负责替司机接受敬酒的人
-designated hitter	5		n. 指定击球员
-designates	10	ˈdeziɡneits	v. 指出( designate的第三人称单数 ); 指派; 命名; 标明
-designating	10	ˈdeziɡneitɪŋ	v. 指出( designate的现在分词 ); 指派; 命名; 标明
+designated	4	'deziɡ.neitid	a. 特指的；指定的
+designated driver	4		n. 代驾司机
+designated drunk	4		派对中由指定司机选出、负责替司机接受敬酒的人
+designated hitter	4		n. 指定击球员
+designates	4	ˈdeziɡneits	v. 指出( designate的第三人称单数 ); 指派; 命名; 标明
+designating	4	ˈdeziɡneitɪŋ	v. 指出( designate的现在分词 ); 指派; 命名; 标明
 designation	5	.dezig'neiʃәn	n. 指示, 指定, 命名	[电] 指定
-designations	10	ˌdezɪgˈneɪʃənz	n. 名字( designation的复数形式 ); 称号; 选派; 指定
+designations	5	ˌdezɪgˈneɪʃənz	n. 名字( designation的复数形式 ); 称号; 选派; 指定
 designator	10	'dezigneitә	n. 指示者, 指定者	[计] 指示符; 命名符
 designatum	10	,dezi^'neitәm	n. [语]所指(词语或符号所表示的事物)
-designed	8	di'zaind	a. 故意的, 有计划的, 特意的
+designed	1	di'zaind	a. 故意的, 有计划的, 特意的
 designedly	10	di'zainidli	adv. 故意地, 有计划地, 特意地
 designee	8	,dezi^'ni:, desi-	n. 被指定者, 被选派者
 designer	3	di'zainә	n. 设计者, 谋划者, 制图者	[计] 设计员
 designer baby	3	dɪˈzaɪnə ˈbeibi	n. （令其从胚胎发育即具备某些所需特征的）设计婴儿, 定制婴儿
-designing	8	di'zainiŋ	a. 阴谋的, 诡诈的	n. 设计(工作), 计谋
+designing	1	di'zainiŋ	a. 阴谋的, 诡诈的	n. 设计(工作), 计谋
 designless	10	dɪ'zaɪnlɪs	a. design的变形；无计划的, 无意图的, 无目的的；掉以轻心的
 designment	10	di'zainmәnt	n. 设计, 计划
 designograph	10	di:'zainә^rɑ:f	设计图解(法)
@@ -4197,15 +4197,15 @@ desirable	3	di'zairәbl	a. 令人想望的, 可取的
 desirably	10	di'zairәbli	adv. 令人想望地
 desire	2	di'zaiә	n. 欲望, 要求	vt. 想要, 请求	vi. 渴望
 desire to	2		希望
-desired	4	di'zaiәd	a. 渴望的；想得到的
+desired	2	di'zaiәd	a. 渴望的；想得到的
 desiree	9	di'ziərei	n. 拿破仑情史（电影名）
-desiring	9	diˈzaiərɪŋ	v. 希望( desire的现在分词 ); 渴望; 要求; 请求
+desiring	2	diˈzaiərɪŋ	v. 希望( desire的现在分词 ); 渴望; 要求; 请求
 desirous	8	di'zaiәrәs	a. 想要的, 想望的, 渴望的
 desist	7	di'zist	vi. 停止, 控制, 断念
 desistance	10	di:'sistәns	停止, 断念
-desisted	10	dɪˈsɪstid	v. 停止( desist的过去式和过去分词 )
-desisting	10	dɪˈsɪstɪŋ	v. 停止( desist的现在分词 )
-desists	10	dɪˈsɪsts	v. 停止( desist的第三人称单数 )
+desisted	7	dɪˈsɪstid	v. 停止( desist的过去式和过去分词 )	vi. 停止, 控制, 断念
+desisting	7	dɪˈsɪstɪŋ	v. 停止( desist的现在分词 )	vi. 停止, 控制, 断念
+desists	7	dɪˈsɪsts	v. 停止( desist的第三人称单数 )	vi. 停止, 控制, 断念
 desition	10	dɪ'sɪʃən	n. 结尾；结束；结论；收场
 desivac	10	'desivæk	冰冻干燥法, 冻干法
 desizability	10	di:saizә'biliti	退浆能力, 退浆性
@@ -4247,11 +4247,11 @@ desmotomy	10	des'mɔtәmi	韧带切开术
 desmotrope	10	'desmә,trәup	稳变异构体
 desmurgia	10	des'mә:dʒiә	(=desmurgy)绷扎法, 结扎法
 desolate	6	'desәlәt	a. 荒凉的
-desolated	9	ˈdesəlitid	v. 毁坏( desolate的过去式和过去分词 ); 极大地破坏; 使沮丧; 使痛苦
+desolated	6	ˈdesəlitid	v. 毁坏( desolate的过去式和过去分词 ); 极大地破坏; 使沮丧; 使痛苦
 desolately	10	'desəlɪtlɪ	adv. 荒凉地, 寂寞地
 desolateness	10	'desəleitə	n. desolate的变形
-desolates	10	ˈdesəlits	v. 毁坏( desolate的第三人称单数 ); 极大地破坏; 使沮丧; 使痛苦
-desolating	10	'desələtɪŋ	v. 毁坏( desolate的现在分词 ); 极大地破坏; 使沮丧; 使痛苦
+desolates	6	ˈdesəlits	v. 毁坏( desolate的第三人称单数 ); 极大地破坏; 使沮丧; 使痛苦
+desolating	6	'desələtɪŋ	v. 毁坏( desolate的现在分词 ); 极大地破坏; 使沮丧; 使痛苦
 desolation	6	desә'leiʃәn	n. 荒芜, 荒废, 荒凉
 desolator	10	'desəleɪtə	n. 辐射工兵; 使荒废的人或物
 desolvation	10	di:zɔl'veiʃәn	解溶剂化, 反溶剂
@@ -4268,21 +4268,21 @@ desoxydate	10	di'sɔksideit	vt. 使脱氧
 desoxyephedrine	10	desɔksi'efidri:n	脱氧麻黄碱
 despair	4	di'spєә	n. 绝望, 失望	vi. 绝望
 despair of	4		对…感到绝望
-despaired	10	disˈpɛəd	v. 绝望( despair的过去式和过去分词 )
+despaired	4	disˈpɛəd	v. 绝望( despair的过去式和过去分词 )
 despairful	10	dɪ'speəfʊl	a. 充满失望的, 绝望的, 表现失望的；感觉绝望的
-despairing	6	dis'peәriŋ	a. 绝望的
+despairing	4	dis'peәriŋ	a. 绝望的
 despairingly	8	dɪ'speərɪŋlɪ	adv. 绝望地, 自暴自弃地
-despairs	10	disˈpɛəz	n. 绝望( despair的名词复数 ); 使人绝望的人（或事物）	v. 绝望( despair的第三人称单数 )
+despairs	4	disˈpɛəz	n. 绝望( despair的名词复数 ); 使人绝望的人（或事物）	v. 绝望( despair的第三人称单数 )
 despatch	5	di'spætʃ	v. 派遣	n. 派遣
-despatched	10	dɪ'spætʃ	vt. 派遣；发送；匆匆吃下	vi. 匆匆离开	n. 派遣；发送（等于dispatch）
+despatched	5	dɪ'spætʃ	vt. 派遣；发送；匆匆吃下	vi. 匆匆离开	n. 派遣；发送（等于dispatch）
 despatcher	9	dis'pætʃә	[计] 调度程序
-despatches	10	dɪ'spætʃ	vt. 派遣；发送；匆匆吃下	vi. 匆匆离开	n. 派遣；发送（等于dispatch）
+despatches	5	dɪ'spætʃ	vt. 派遣；发送；匆匆吃下	vi. 匆匆离开	n. 派遣；发送（等于dispatch）
 despecialize	10	di:'speʃәlaiz	v. (使)不带专业性, ( 使) 非专门化
 despecification	10	di:,spisifi'keiʃәn	[免疫]去种特异性作用
 despenser	8		n. (Despenser)人名；(英)德斯潘塞
 desperado	8	.despә'rɑ:dәu	n. 亡命之徒	[法] 亡命之徒, 暴徒
-desperadoes	10	ˌdespəˈrɑ:dəuz	n. 亡命徒, 暴徒( desperado的名词复数 )
-desperados	10	ˌdespəˈrɑ:dəuz	n. 亡命徒, 暴徒( desperado的复数形式 )
+desperadoes	8	ˌdespəˈrɑ:dəuz	n. 亡命徒, 暴徒( desperado的名词复数 )
+desperados	8	ˌdespəˈrɑ:dəuz	n. 亡命徒, 暴徒( desperado的复数形式 )
 desperate	3	'despәrәt	a. 不顾一切的, 危急的, 令人绝望的, 极渴望的
 desperate measure	3	ˈdespərit ˈmeʒə	n. 权宜之计
 desperately	3	'despәrәtli	adv. 拼命地；绝望地；极度地
@@ -4296,9 +4296,9 @@ despiralization	10	di:,spairәlai'zeiʃәn	螺旋消失, 螺旋解体
 despiritualize	10	di:'spiritjjәlaiz	vt. 使失去精神上的意义, 使失去精神上的影响
 despisable	10	dɪ'spaɪzəbl	a. 可鄙的, 卑劣的
 despise	5	di'spaiz	vt. 轻视
-despised	7	disˈpaizd	v. 鄙视, 看不起某人（某事）( despise的过去式和过去分词 )
-despises	10	disˈpaiziz	v. 鄙视, 看不起某人（某事）( despise的第三人称单数 )
-despising	10	disˈpaizɪŋ	v. 鄙视, 看不起某人（某事）( despise的现在分词 )
+despised	5	disˈpaizd	v. 鄙视, 看不起某人（某事）( despise的过去式和过去分词 )
+despises	5	disˈpaiziz	v. 鄙视, 看不起某人（某事）( despise的第三人称单数 )
+despising	5	disˈpaizɪŋ	v. 鄙视, 看不起某人（某事）( despise的现在分词 )
 despite	1	di'spait	n. 轻视, 憎恨	prep. 虽然, 尽管
 despite of	1		不管， 尽管， 任凭
 despited	10	dɪ'spaɪt	prep. 尽管, 不管	n. 轻视；憎恨；侮辱
@@ -4308,11 +4308,11 @@ despiteously	10	dɪs'paɪtɪəslɪ	adv. 可鄙地, 可恨地
 despiting	10	dɪ'spaɪt	prep. 尽管, 不管	n. 轻视；憎恨；侮辱
 despoil	8	di'spɒil	vt. 夺取, 掠夺
 despoilation	10	di,spəui'leiʃən	抢劫，掠夺
-despoiled	10	dɪˈspɔɪld	v. 掠夺, 抢劫( despoil的过去式和过去分词 )
+despoiled	8	dɪˈspɔɪld	v. 掠夺, 抢劫( despoil的过去式和过去分词 )
 despoiler	9		掠夺者
-despoiling	10	dɪˈspɔɪlɪŋ	v. 掠夺, 抢劫( despoil的现在分词 )
+despoiling	8	dɪˈspɔɪlɪŋ	v. 掠夺, 抢劫( despoil的现在分词 )
 despoilment	10	dɪs'pɔɪlmənt	n. 抢夺, 剥夺
-despoils	10	dɪˈspɔɪlz	v. 掠夺, 抢劫( despoil的第三人称单数 )
+despoils	8	dɪˈspɔɪlz	v. 掠夺, 抢劫( despoil的第三人称单数 )
 despoliation	9	di.spәuli'eiʃәn	n. 掠夺	[法] 掠夺, 抢劫, 夺取
 despond	10	di'spɒnd	vi. 沮丧, 失去勇气	n. 失去勇气, 失望
 despondency	7	di'spɒndәnsi	n. 失去勇气, 失望
@@ -4326,7 +4326,7 @@ despotical	10	de'spɔtik; des'pɔtikəl	a. (像)独裁者的, (像)暴君的, �
 despotically	10	de'spɒtikәli	adv. 专制地
 despotism	7	'despәtizәm	n. 独裁, 专制, 专制政治	[法] 专制政体, 专制政治
 despotize	10	'despətaiz	vi. despotism的变形
-despots	10	ˈdespəts	n. 专制君主, 专制者( despot的复数形式 ); 暴君
+despots	7	ˈdespəts	n. 专制君主, 专制者( despot的复数形式 ); 暴君
 despumate	10	'despjumeit	v. 除去...的泡沫
 despumation	10	,despjj'meiʃәn	n. 取去浮泡(杂质)
 desquamate	10	'deskwәmeit	vi. 脱落, 剥落, 脱皮
@@ -4337,7 +4337,7 @@ dessert	4	di'zә:t	n. 餐后甜点
 dessert plate	4	diˈzə:t pleit	点心碟
 dessert spoon	4	diˈzə:t spu:n	点心用匙
 dessert wine	4	diˈzə:t wain	n. 甜酒
-desserts	10	dɪ'zɜ:ts	n. （餐后）甜食, 甜点( dessert的复数形式 )
+desserts	4	dɪ'zɜ:ts	n. （餐后）甜食, 甜点( dessert的复数形式 )
 dessertspoon	10	di'z\\\\:tspu:n	n. 点心匙
 dessiatine	10	'desiәti:n	n. 俄国的地积单位(=2.7英亩)
 dessicant	10	'desikәnt	干燥剂
@@ -4345,12 +4345,12 @@ dessicate	10	'desikeit	干燥
 dessie	8		n. (Dessie)人名；(埃塞)德西埃
 destabilisation	9	di:,steibilai'zeiʃən; -li'z-	n. destabilise的变形
 destabilise	7	di:'steɪbɪlaɪz	vt. 破坏政府的稳定
-destabilising	9		vt. destabilise的变形
+destabilising	7		vt. destabilise的变形
 destabilization	7	di:,steibilai'zeiʃәn	[化] 去稳定作用
 destabilize	6	di:'steibilaiz	vt. 使动摇
-destabilized	9		a. 非稳定的
-destabilizes	10	di:ˈsteibilaiziz	v. 破坏政府的稳定( destabilize的第三人称单数 )
-destabilizing	8	di:ˈsteibilaizɪŋ	v. 破坏政府的稳定( destabilize的现在分词 )
+destabilized	6		a. 非稳定的
+destabilizes	6	di:ˈsteibilaiziz	v. 破坏政府的稳定( destabilize的第三人称单数 )
+destabilizing	6	di:ˈsteibilaizɪŋ	v. 破坏政府的稳定( destabilize的现在分词 )
 destacker	10	di:'stækә	卸堆机, 拆包[捆]机
 destacking	10	di:'stækiŋ	(叠板)卸垛, 分送(板垛中的叠板)
 destain	10	di:'stein	vt. 使退色
@@ -4366,13 +4366,13 @@ desterilize	10	di:'sterilaiz	vt. 恢复使用(闲置物资)
 desthiobiotin	10	,desθiә'baiәtin	脱硫生物素
 destination	3	.desti'neiʃәn	n. 目的地, 目标, 目的	[计] 目的文件, 目的单元
 destination wedding	3		目的地婚礼, 旅游结婚（到国外举行的婚礼, 宾客可兼达旅游目的）
-destinations	10	destɪ'neɪʃnz	n. 目的地, 终点( destination的复数形式 ); 目的, 目标; [罕用语]预定, 指定; 注定
+destinations	3	destɪ'neɪʃnz	n. 目的地, 终点( destination的复数形式 ); 目的, 目标; [罕用语]预定, 指定; 注定
 destinative	10	'destinәtiv	目的格
 destine	4	'destin	vt. 注定, 预定
-destined	9		a. 预定的, 注定的, 命定的
-destines	10	ˈdestɪnz	v. 预定( destine的第三人称单数 ); 指定; 命定; 打算
-destinies	10	ˈdestiniz	n. 命运( destiny的名词复数 ); 天命; 天数; 主宰事物的力量
-destining	10	ˈdestɪnɪŋ	v. 预定( destine的现在分词 ); 指定; 命定; 打算
+destined	4		a. 预定的, 注定的, 命定的
+destines	4	ˈdestɪnz	v. 预定( destine的第三人称单数 ); 指定; 命定; 打算
+destinies	4	ˈdestiniz	n. 命运( destiny的名词复数 ); 天命; 天数; 主宰事物的力量
+destining	4	ˈdestɪnɪŋ	v. 预定( destine的现在分词 ); 指定; 命定; 打算
 destinker	10	di:'stiŋkә	去味器
 destiny	4	'destini	n. 命运, 定数
 destitute	7	'destitju:t	a. 穷困的, 缺乏的
@@ -4389,11 +4389,11 @@ destrier	10	'destriә	n. 军马
 destringer	10	di:'striŋә	(香肠)拆线机
 destroy	2	di'strɒi	vt. 破坏, 毁坏, 消灭
 destroyable	10	dɪ'strɒɪəbl	a. 可毁灭的；可粉碎的
-destroyed	7		a. 被毁, 毁坏；遭破坏的
+destroyed	2		a. 被毁, 毁坏；遭破坏的
 destroyer	6	di'strɒiә	n. 破坏者, 消灭者, 起破坏作用的东西, 驱逐舰
-destroyers	10	dɪˈstrɔɪəz	n. 驱逐舰( destroyer的复数形式 ); 破坏者
-destroying	10	disˈtrɔiŋ	v. 破坏( destroy的现在分词 ); 毁灭; 消灭; 杀死
-destroys	10	disˈtrɔiz	v. 破坏( destroy的第三人称单数 ); 毁灭; 消灭; 杀死
+destroyers	6	dɪˈstrɔɪəz	n. 驱逐舰( destroyer的复数形式 ); 破坏者
+destroying	2	disˈtrɔiŋ	v. 破坏( destroy的现在分词 ); 毁灭; 消灭; 杀死
+destroys	2	disˈtrɔiz	v. 破坏( destroy的第三人称单数 ); 毁灭; 消灭; 杀死
 destruct	9	di'strʌkt	n. 自毁	vi. 自毁
 destructibility	10	di.strʌkti'biliti	n. 可破坏性, 可被破坏性
 destructible	8	di'strʌktibl	a. 可破坏的
@@ -4405,7 +4405,7 @@ destructively	9		adv. 破坏地；狼狈地
 destructiveness	8	dɪ'strʌktɪvnəs	破坏性
 destructivity	10	,di:strʌk'tivәti	n. 破坏能力, 摧毁能力
 destructor	9	di'strʌktә	n. (导弹等的)自炸装置, 垃圾焚毁炉	[化] 焚烧炉
-destructs	10	dɪ'strʌkt	vi. 自毁	n. 自毁	为可自毁而设计的
+destructs	9	dɪ'strʌkt	vi. 自毁	n. 自毁	为可自毁而设计的
 destructure	10	di:'strʌktʃә	变性
 desublimation	10	di:,sʌbli'meiʃәn	去升华作用, 凝结作用
 desudation	10	.desju'deiʃәn	n. 出汗过多	[医] 剧汗, 出汗过多
@@ -4445,24 +4445,24 @@ detachable	7	di'tætʃәbl	a. 可分离的
 detached	5	di'tætʃt	a. 超然的, 分离的, 冷淡的	[法] 分遣的, 派遣的, 分离的
 detached house	5	dɪˈtætʃt haus	独立式住宅; 单门独户
 detached service	5		【军事】别动任务, 派遣性任务
-detaches	10	diˈtætʃiz	v. 拆卸( detach的第三人称单数 ); 派遣; 分遣; 分派
+detaches	5	diˈtætʃiz	v. 拆卸( detach的第三人称单数 ); 派遣; 分遣; 分派
 detachment	5	di'tætʃmәnt	n. 分离, 分遣, 分遣队	[医] 脱离, 分离, 支队
-detachments	10	dɪ'tætʃmənts	n. 超脱( detachment的复数形式 ); 拆卸; 分离; 分开
+detachments	5	dɪ'tætʃmənts	n. 超脱( detachment的复数形式 ); 拆卸; 分离; 分开
 detail	1	'di:teil	n. 细节, 详情	vt. 详述, 选派	vi. 画详图	[计] 详细数据
 detail by detail	1		逐一地
 detail off	1		派遣,指派
-detailed	2	'di:teild	a. 详细的, 复杂的	[法] 详细的, 详尽的
+detailed	1	'di:teild	a. 详细的, 复杂的	[法] 详细的, 详尽的
 detailer	10	di:'teɪlə	大样设计员, 细部设计员
-detailing	8		[化] 详细设计
-details	8		n. 详细资料；细节（detail的复数）
+detailing	1		[化] 详细设计
+details	1		n. 详细资料；细节（detail的复数）	n. 细节, 详情	vt. 详述, 选派	vi. 画详图
 detain	4	di'tein	vt. 扣留, 扣押, 耽搁	[法] 拘留, 扣押, 留住
-detained	8	diˈteind	v. 留住( detain的过去式和过去分词 ); 耽搁; 拘留; 扣留
+detained	4	diˈteind	v. 留住( detain的过去式和过去分词 ); 耽搁; 拘留; 扣留
 detainee	5	.di:tei'ni:	n. 被拘留者, 被扣押者	[法] 被扣扣者, 被拘留者
-detainees	10	di:teɪ'ni:z	n. （尤指因政治原因而）被拘留者( detainee的复数形式 )
+detainees	5	di:teɪ'ni:z	n. （尤指因政治原因而）被拘留者( detainee的复数形式 )
 detainer	10	di'teinә	n. 拘留者, 非法留置, 继续监禁令	[法] 阻止者, 拘者者, 扣押者
-detaining	10	diˈteinɪŋ	v. 留住( detain的现在分词 ); 耽搁; 拘留; 扣留
+detaining	4	diˈteinɪŋ	v. 留住( detain的现在分词 ); 耽搁; 拘留; 扣留
 detainment	9	di'teinmәnt	[经] 扣留
-detains	10	diˈteinz	v. 留住( detain的第三人称单数 ); 耽搁; 拘留; 扣留
+detains	4	diˈteinz	v. 留住( detain的第三人称单数 ); 耽搁; 拘留; 扣留
 detar	10	di:'tɑ:	脱焦油
 detarnish	10	di:'tɑ:niʃ	除锈, 除去表面氧化膜
 detassel	10	di:'tæsl	vt.使(玉米)去雄(为防止自交、保证杂交而摘去雄穗)
@@ -4474,23 +4474,23 @@ detectability	9	di,tektә'biliti	[计] 可检取性	[化] 检测能力
 detectable	6	di'tektәbl	a. 可察觉的, 易发现的	[计] 可检测的
 detectagraph	10	di'tektә^rɑ:f	侦听器, 窃听器
 detectaphone	10	di'tektәfәun	n. 窃听器, 监听器
-detected	9		a. 检测到的
+detected	3		a. 检测到的
 detecter	10	di'tektə	检波器
 detectible	10	di'tektәbl	a. 可发觉的, 可看穿的
-detecting	9	di'tektiŋ	[计] 检测, 探测
+detecting	3	di'tektiŋ	[计] 检测, 探测
 detection	4	di'tekʃәn	n. 发现, 察觉, 探测	[计] 检波; 检测
 detective	3	di'tektiv	n. 侦探	a. 侦探的
 detective agency	3		秘密侦探所
 detective novel	3	diˈtektiv ˈnɔvəl	侦探小说
 detective story	3		侦探故事
 detective work	3		侦探工作	侦察任务
-detectives	10	dɪ'tektɪvz	n. 侦探( detective的复数形式 )
+detectives	3	dɪ'tektɪvz	n. 侦探( detective的复数形式 )	n. 侦探	a. 侦探的
 detectivity	10	ditek'tiviti	探测灵敏度
 detector	4	di'tektә	n. 发现者, 检验器, 检波器	[计] 检波器; 检测器
 detectorist	10	di,tek'tərist	n. 探测器使用者(或操作者)
-detectors	10	dɪ'tektəz	n. 探测器( detector的复数形式 )
+detectors	4	dɪ'tektəz	n. 探测器( detector的复数形式 )	n. 发现者, 检验器, 检波器	[计] 检波器; 检测器
 detectoscope	10	di' tektәskәup	水声探 测器, 水中听音器
-detects	10	diˈtekts	v. 发现, 发觉, 查明( detect的第三人称单数 )
+detects	3	diˈtekts	v. 发现, 发觉, 查明( detect的第三人称单数 )
 detelectasis	10	di:te'lektәsis	膨胀不能, 萎陷
 detension	10	,di:'tenʃәn	n. 轻松,松驰
 detent	9	di'tent	n. 棘爪, 掣子, 制动器	[电] 掣子
@@ -4499,19 +4499,19 @@ detention	4	di'tenʃәn	n. 阻止, 监禁, 拘留	[医] 隔离, 拘留, 滞留, 
 detention basin	4	dɪˈtenʃən ˈbeisn	滞洪区
 detention camp	4	dɪˈtenʃən kæmp	隔离营
 detention center	4	dɪˈtenʃən ˈsentə	n. （青少年罪犯）感化中心, 拘留中心
-detentions	10	dɪˈtenʃənz	n. 拘留( detention的复数形式 ); 扣押; 监禁; 放学后留校
+detentions	4	dɪˈtenʃənz	n. 拘留( detention的复数形式 ); 扣押; 监禁; 放学后留校
 deter	4	di'tә:	vt. 制止, 吓住, 威慑
 deterge	10	di'tә:dʒ	vt. 擦净(伤口等)
 deterged	10	dɪ'tɜːdʒ	vt. 使清洁
 detergency	10	di't\\\\:dʒәnsi	n. 去垢性, 去垢力
 detergent	5	di'tә:dʒәnt	n. 清洁剂	[化] 洗涤剂
-detergents	10	dɪ'tɜ:dʒənts	n. 洗涤剂( detergent的复数形式 )
+detergents	5	dɪ'tɜ:dʒənts	n. 洗涤剂( detergent的复数形式 )	n. 清洁剂	[化] 洗涤剂
 detergible	10	di'tә:dʒәbl	可破裂的, 可移动的
 deterging	10	dɪ'tɜːdʒ	vt. 使清洁
 deteriorate	4	di'tiәriәreit	v. (使)恶化
-deteriorated	8	diˈtiəriəreitid	v. 恶化, 变坏( deteriorate的过去式和过去分词 )
-deteriorates	10	diˈtiəriəreits	v. 恶化, 变坏( deteriorate的第三人称单数 )
-deteriorating	6	diˈtiəriəreitɪŋ	v. 恶化, 变坏( deteriorate的现在分词 )
+deteriorated	4	diˈtiəriəreitid	v. 恶化, 变坏( deteriorate的过去式和过去分词 )
+deteriorates	4	diˈtiəriəreits	v. 恶化, 变坏( deteriorate的第三人称单数 )
+deteriorating	4	diˈtiəriəreitɪŋ	v. 恶化, 变坏( deteriorate的现在分词 )
 deterioration	5	di.tiәriә'reiʃәn	n. 恶化, 衰退, 退化	[医] 变坏, 变质, 颓废, 衰退
 determent	10	di'tә:mәnt	n. 威慑, 制止
 determeter	10	di'tә:mitә	(往复式)去污试验仪
@@ -4520,35 +4520,35 @@ determinable	9	di'tә:minәbl	a. 可决定的	[法] 可裁决的, 可终止的, 
 determinacy	9	di'tә:minәsi	n. 确定性, 坚定性, 确切性	[计] 确定性
 determinandum	10	ditә:mi'nændәm	限定语
 determinant	5	di'tә:minәnt	n. 决定物, 决定因素	a. 决定性的	[计] 判定
-determinants	10	dɪ'tɜ:mɪnənts	n. 决定物, 决定因素( determinant的复数形式 )
+determinants	5	dɪ'tɜ:mɪnənts	n. 决定物, 决定因素( determinant的复数形式 )
 determinate	8	di'tә:minit	a. 确定的, 坚决的, 决定的	[法] 决定性的, 限定性的, 有限的
 determinateness	10	dɪ'tɜ:mɪnətnɪs	n. 坚决, 确定
 determination	3	di.tә:mi'neiʃәn	n. 决心, 果断	[化] 判定; 测定
-determinations	10	diˌtə:miˈneiʃənz	n. 决心( determination的复数形式 ); 果断; 坚定; 决定
+determinations	3	diˌtə:miˈneiʃənz	n. 决心( determination的复数形式 ); 果断; 坚定; 决定
 determinative	8	di'tә:minәtiv	a. 决定的, 限定的	n. 决定物, 限定词
 determinator	10	di'tә:mi,neitә	n. 限定词
 determinatum	10	di,t\\\\:mi'neitәm	n. [逻](命题的)受限定部分, [语]受定语, 被定体
 determinatus	10	di'tә:mineitәs	有限的, 定型的
 determine	1	di'tә:min	v. 决定, 决心
 determine on	1		决定,确定
-determined	4	di'tә:mind	a. 坚决的, 已下决心的
+determined	1	di'tә:mind	a. 坚决的, 已下决心的
 determinedly	6	dɪ'tɜ:mɪndlɪ	adv. 坚定地; 坚决地; 决然地; 断然地
 determiner	9	di'tә:minә	n. 限定词	[医] 定子, 决定因素
-determiners	10	dɪˈtɜ:mənəz	n. <语言>限定词( determiner的复数形式 )
-determines	10	diˈtə:minz	v. （使）下决心, （使）做出决定( determine的第三人称单数 ); 决定; 确定; 使决定
-determining	5		v. 决定（determine的ing形式）
+determiners	9	dɪˈtɜ:mənəz	n. <语言>限定词( determiner的复数形式 )
+determines	1	diˈtə:minz	v. （使）下决心, （使）做出决定( determine的第三人称单数 ); 决定; 确定; 使决定
+determining	1		v. 决定（determine的ing形式）
 determinism	7	di'tә:minizm	n. 决定论	[化] 决定论
 determinist	8	di't\\\\:minist	n. 宿命论者, 决定论者, 定数论者
 deterministic	7	di.tә:mi'nistik	a. 决定论的, 命运注定论的
 deterrability	10	di,tə:rə'biləti	n. deterrable的变形
 deterrable	10	di't\\\\ : rәbl	a. 可威慑住的,可制止的 , 可防止的
-deterred	10	dɪˈtɜ:d	v. 阻止, 制止( deter的过去式和过去分词 )
+deterred	4	dɪˈtɜ:d	v. 阻止, 制止( deter的过去式和过去分词 )
 deterrence	6	di'tә:rәns	n. 威慑, 威慑力量	[法] 威慑力量, 制止物
 deterrent	5	di'tә:rәnt	a. 制止的, 威慑的, 遏制的	n. 威慑力量(或因素), 制止物
 deterrently	10	dɪ'terəntlɪ	adv. 制止地
-deterrents	10	dɪˈtɜ:rənts	n. 制止物( deterrent的复数形式 )
-deterring	10	dɪˈtɜ:ɪŋ	v. 阻止, 制止( deter的现在分词 )
-deters	10	dɪˈtɜ:z	v. 阻止, 制止( deter的第三人称单数 )
+deterrents	5	dɪˈtɜ:rənts	n. 制止物( deterrent的复数形式 )	a. 制止的, 威慑的, 遏制的	n. 威慑力量(或因素), 制止物
+deterring	4	dɪˈtɜ:ɪŋ	v. 阻止, 制止( deter的现在分词 )	vt. 制止, 吓住, 威慑
+deters	4	dɪˈtɜ:z	v. 阻止, 制止( deter的第三人称单数 )
 detersile	10	di'tә:sail	脱毛的
 detersive	10	di'tә:siv	a. 使清洁的	n. 清洁剂
 detest	6	di'test	vt. 厌恶, 憎恨
@@ -4556,15 +4556,15 @@ detestability	10	di,testə'biləti	n. detestable的变形
 detestable	8	di'testәbl	a. 可憎的, 可恶的
 detestably	10	dɪ'testəblɪ	adv. 可恶地, 可憎地
 detestation	9	.di:te'steiʃәn	n. 憎恶, 嫌恶, 令人厌恶的人
-detested	8	dɪˈtestid	v. 憎恶, 嫌恶, 痛恨( detest的过去式和过去分词 )
-detesting	10	dɪˈtestɪŋ	v. 憎恶, 嫌恶, 痛恨( detest的现在分词 )
-detests	10	dɪˈtests	v. 憎恶, 嫌恶, 痛恨( detest的第三人称单数 )
+detested	6	dɪˈtestid	v. 憎恶, 嫌恶, 痛恨( detest的过去式和过去分词 )
+detesting	6	dɪˈtestɪŋ	v. 憎恶, 嫌恶, 痛恨( detest的现在分词 )
+detests	6	dɪˈtests	v. 憎恶, 嫌恶, 痛恨( detest的第三人称单数 )
 dethatch	10	di:'θætʃ	vt. [园艺学] 用茅草覆盖屋顶
 dethdiet	10	'deθdit	红海葱
 dethrone	9	di'θrәun	vt. 废黜, 废位赶出
 dethroned	9	diˈθrəund	v. 废黜, 废位赶出( dethrone的过去式和过去分词 )
 dethronement	10	dɪ'θrəʊmənt	n. 废位, 废立
-dethrones	10	diˈθrəunz	v. 废黜, 废位赶出( dethrone的第三人称单数 )
+dethrones	9	diˈθrəunz	v. 废黜, 废位赶出( dethrone的第三人称单数 )
 dethroning	10	diˈθrəunɪŋ	v. 废黜, 废位赶出( dethrone的现在分词 )
 dethyroidism	10	di:'θairɔidizәm	甲状腺机能缺失症
 detick	10	di:'tik	vt.除去…的扁虱
@@ -4574,41 +4574,41 @@ detn	10	'detn	abbr. determine 决定; determination 决定; detector 检测器; 
 detonability	10	detənə'biləti	n. detonable的变形
 detonable	10	'detәnәbl	a. 可爆炸的
 detonate	6	'detәneit	vt. 引爆, 使爆炸, 使爆裂	vi. 爆炸, 发爆炸声
-detonated	10	ˈdetnˌeɪtid	v. （使）爆炸, 引爆( detonate的过去式和过去分词 )
-detonates	10	ˈdetnˌeɪts	v. （使）爆炸, 引爆( detonate的第三人称单数 )
-detonating	9	ˈdetnˌeɪtɪŋ	v. （使）爆炸, 引爆( detonate的现在分词 )
+detonated	6	ˈdetnˌeɪtid	v. （使）爆炸, 引爆( detonate的过去式和过去分词 )
+detonates	6	ˈdetnˌeɪts	v. （使）爆炸, 引爆( detonate的第三人称单数 )
+detonating	6	ˈdetnˌeɪtɪŋ	v. （使）爆炸, 引爆( detonate的现在分词 )
 detonation	7	.detә'neiʃәn	n. 爆炸, 爆裂, 爆炸声	[化] 爆轰(化学反应速度高于其声速); 爆震; 引爆
-detonations	10	ˌdetnˈeɪʃənz	n. 爆炸 （声）( detonation的复数形式 )
+detonations	7	ˌdetnˈeɪʃənz	n. 爆炸 （声）( detonation的复数形式 )
 detonator	7	'detәneitә	n. 雷管, 炸药	[化] 雷管
-detonators	10	ˈdetnˌeɪtəz	n. 引爆装置, 雷管, 起爆管( detonator的复数形式 )
+detonators	7	ˈdetnˌeɪtəz	n. 引爆装置, 雷管, 起爆管( detonator的复数形式 )
 detour	6	'di:tuә	n. 绕路, 迂回	v. (使)绕道
-detoured	10	ˈdi:tuəd	v. 绕道( detour的过去式和过去分词 )
-detouring	10	ˈdi:tuərɪŋ	v. 绕道( detour的现在分词 )
-detours	10	ˈdi:tuəz	n. 绕行的路( detour的名词复数 ); 绕道, 兜圈子	v. 绕道( detour的第三人称单数 )
+detoured	6	ˈdi:tuəd	v. 绕道( detour的过去式和过去分词 )	n. 绕路, 迂回	v. (使)绕道
+detouring	6	ˈdi:tuərɪŋ	v. 绕道( detour的现在分词 )	n. 绕路, 迂回	v. (使)绕道
+detours	6	ˈdi:tuəz	n. 绕行的路( detour的名词复数 ); 绕道, 兜圈子	v. 绕道( detour的第三人称单数 )
 detox	7	di:'tɔks	n. 戒瘾病房；戒瘾诊所
-detoxed	10	di:ˈtɔkst	v. 使戒去毒瘾（或酒瘾）( detox的过去式和过去分词 )
-detoxes	10	di:ˈtɔksiz	n. 戒瘾诊所, 戒瘾病房( detox的名词复数 )	v. 使戒去毒瘾（或酒瘾）( detox的第三人称单数 )
+detoxed	7	di:ˈtɔkst	v. 使戒去毒瘾（或酒瘾）( detox的过去式和过去分词 )
+detoxes	7	di:ˈtɔksiz	n. 戒瘾诊所, 戒瘾病房( detox的名词复数 )	v. 使戒去毒瘾（或酒瘾）( detox的第三人称单数 )
 detoxicant	10	di:'tɔksikәnt	a. 麻药的, 麻醉的
 detoxicate	10	di:'tɒksikeit	vt. 使解毒	[医] 解毒, 去毒
 detoxicated	10	diː'tɒksɪkeɪt	vt. 使解毒, 去毒
 detoxicating	10	di:'tɒksɪkeɪtɪŋ	解毒
 detoxification	7	di:,tɔksifi'keiʃәn	[机] 解毒作用
-detoxified	10	di:ˈtɔksiˌfaid	v. 使解毒( detoxify的过去式和过去分词 )
+detoxified	8	di:ˈtɔksiˌfaid	v. 使解毒( detoxify的过去式和过去分词 )
 detoxifier	9		解毒剂
-detoxifies	10	di:ˈtɔksiˌfaiz	v. 使解毒( detoxify的第三人称单数 )
+detoxifies	8	di:ˈtɔksiˌfaiz	v. 使解毒( detoxify的第三人称单数 )
 detoxify	8	di:'tɒksifai	vt. 使解毒	[医] 解毒, 去毒
-detoxifying	9	di:ˈtɔksiˌfaiŋ	v. 使解毒( detoxify的现在分词 )
-detoxing	10	di:ˈtɔksɪŋ	v. 使戒去毒瘾（或酒瘾）( detox的现在分词 )
+detoxifying	8	di:ˈtɔksiˌfaiŋ	v. 使解毒( detoxify的现在分词 )	vt. 使解毒	[医] 解毒, 去毒
+detoxing	7	di:ˈtɔksɪŋ	v. 使戒去毒瘾（或酒瘾）( detox的现在分词 )
 detract	6	di'trækt	vi. 减去, 贬低	vt. 转移, 分散
-detracted	10	dɪˈtræktid	v. 毁损, 贬低, 减损( detract的过去式和过去分词 )
-detracting	10	dɪˈtræktɪŋ	v. 毁损, 贬低, 减损( detract的现在分词 )
+detracted	6	dɪˈtræktid	v. 毁损, 贬低, 减损( detract的过去式和过去分词 )
+detracting	6	dɪˈtræktɪŋ	v. 毁损, 贬低, 减损( detract的现在分词 )
 detraction	8	di'trækʃәn	n. 转移, 缩小, 减损, 贬低, 毁损
 detractive	10	di'træktiv	a. 转移, 缩小, 减损, 贬低, 毁损
 detractor	6	di'træktә(r)	n. 毁损者, 贬低者
-detractors	10	dɪˈtræktəz	n. 诋毁者, 贬低者( detractor的复数形式 )
+detractors	6	dɪˈtræktəz	n. 诋毁者, 贬低者( detractor的复数形式 )
 detractory	10	di'træktəri	a. =detractive
 detractress	10	dɪt'ræktrɪs	n. 女诽谤者, 女性恶意批评者
-detracts	10	dɪˈtrækts	v. 毁损, 贬低, 减损( detract的第三人称单数 )
+detracts	6	dɪˈtrækts	v. 毁损, 贬低, 减损( detract的第三人称单数 )
 detrain	10	di:'trein	v. (使)下火车
 detrained	10	diː'treɪn	vt. 使…下火车；从火车上卸下	vi. 下火车
 detraining	10	di:'treiniŋ	反锻炼
@@ -4648,7 +4648,7 @@ deuce	8	dju:s	n. 两点, 平手, 平分	[经] 二元钞票
 deuce-ace	10	d'ju:s'eɪs	n. （骰子的）丁丁（一点和二点），倒楣
 deuced	10	dju:st	a. 非常的	adv. 非常地
 deucedly	10	'dju:sidli	adv. 非常, 过度
-deuces	10	dju:siz	n. 两点, 平分, 平手( deuce的复数形式 )
+deuces	8	dju:siz	n. 两点, 平分, 平手( deuce的复数形式 )
 deus	9	'deius, 'diәs	n. （拉）迪乌斯, 上帝
 deused	10	'deius; 'di:əs	n. [拉丁语]神；上帝[略作D]
 deustate	10	'dju:steit	枯萎的, 焦烂的
@@ -4714,20 +4714,20 @@ devaluate	10	di:'væljueit	v. (使)贬值
 devaluation	5	,di:vælju'eiʃәn	n. 降低价值, 贬值	[经] 贬值
 devaluationist	10	,di:væljj'eiʃənist	n. 货币贬值论者
 devalue	5	di:'vælju:	vt.vi. 降低...的价值, 贬值, 降低价值, 使(货币)贬值	[经] 贬值
-devalued	8	di:ˈvælju:d	v. 使（货币）贬值( devalue的过去式和过去分词 ); 降低（某事物）的价值, 贬低
-devalues	10	di:ˈvælju:z	v. 使（货币）贬值( devalue的第三人称单数 ); 降低（某事物）的价值, 贬低
-devaluing	9	di:ˈvælju:ɪŋ	v. 使（货币）贬值( devalue的现在分词 ); 降低（某事物）的价值, 贬低
+devalued	5	di:ˈvælju:d	v. 使（货币）贬值( devalue的过去式和过去分词 ); 降低（某事物）的价值, 贬低
+devalues	5	di:ˈvælju:z	v. 使（货币）贬值( devalue的第三人称单数 ); 降低（某事物）的价值, 贬低
+devaluing	5	di:ˈvælju:ɪŋ	v. 使（货币）贬值( devalue的现在分词 ); 降低（某事物）的价值, 贬低
 devanning	10	di'væniŋ	(集装箱)拆箱
 devanture	10	di:'væntʃә	锌华凝结器, 蒸锌炉冷凝器
 devaporation	10	di:,veipә'reiʃәn	蒸汽凝结, 止汽化(作用)
 devaporizer	10	di:'veipәraizә	蒸发冷却器
 devastate	4	'devәsteit	vt. 毁坏	[法] 使荒废, 毁灭, 掠夺
-devastated	7	ˈdevəsteɪtɪd	v. 彻底破坏( devastate的过去式和过去分词); 摧毁; 毁灭; 在感情上（精神上、财务上等）压垮	a. 毁坏的; 极为震惊的
-devastates	10	ˈdevəˌsteɪts	v. 彻底破坏( devastate的第三人称单数 ); 摧毁; 毁灭; 在感情上（精神上、财务上等）压垮
+devastated	4	ˈdevəsteɪtɪd	v. 彻底破坏( devastate的过去式和过去分词); 摧毁; 毁灭; 在感情上（精神上、财务上等）压垮	a. 毁坏的; 极为震惊的
+devastates	4	ˈdevəˌsteɪts	v. 彻底破坏( devastate的第三人称单数 ); 摧毁; 毁灭; 在感情上（精神上、财务上等）压垮
 devastating	4	'devәsteitiŋ	a. 毁灭性的, (非正式)很好的, 引人注目的
 devastatingly	7	'devəsteɪtɪŋlɪ	adv. 破坏性地, 讥讽地
 devastation	5	.devә'steiʃәn	n. 毁坏
-devastations	10	,devə'steɪʃn	n. 毁坏, 荒废
+devastations	5	,devə'steɪʃn	n. 毁坏, 荒废
 devastator	10	'devәsteitә(r)	n. 破坏者, 劫掠者, 蹂躏者
 devastavit	10	de'væstәvit	怠忽管理遗产的责任
 devein	10	dɪ'veɪn	vt. 抽去（虾）背部的黑静脉
@@ -4738,20 +4738,20 @@ develop control over	1		对…实行控制
 develop into	1		演变成…,发展成为…
 develop with practice	1		在实践中成长
 developable	9	di'velәpәbl	a. 可发展的, 可显(影)的, 可开发的
-developed	4	di'velәpid	a. 发达的（国家或地区）；成熟的
-developed country	4		发达国家
+developed	1	di'velәpid	a. 发达的（国家或地区）；成熟的
+developed country	1		发达国家
 developer	3	di'velәpә	n. 开发者	[计] 显影器
 developer application	3		设计者应用程式
-developers	10	dɪ'veləpəz	n. 开发者( developer的复数形式 ); 研制者; 显影剂; 显色剂
-developing	3	di'velәpiŋ	a. 发展中的	[计] 显影
-developing country	3		发展中国家
+developers	3	dɪ'veləpəz	n. 开发者( developer的复数形式 ); 研制者; 显影剂; 显色剂
+developing	1	di'velәpiŋ	a. 发展中的	[计] 显影
+developing country	1		发展中国家
 development	1	di'velәpmәnt	n. 发展	[化] 展开
 development area	1		开发区
 developmental	4	di.velәp'mentәl	a. 发展的, 进化的, 启发的	[医] 发育的
 developmental age	4	diˌveləpˈmentəl eidʒ	发育年龄，发展年龄
 developmental biology	4		发育生物学
 developmentally	6		[医]adv.发育地
-develops	10	diˈveləps	v. 开发( develop的第三人称单数 ); 发展; （使）成长; （使）发育
+develops	1	diˈveləps	v. 开发( develop的第三人称单数 ); 发展; （使）成长; （使）发育
 deverbal	10	di:'v\\\\:bəl	a. 从动词派生出来的词
 deverbative	10	di'vә:bәtiv	a. 从动词派生出来的
 devereux	8	'devәru:	,Robert德弗罗(即Essex,Robert Devereux)
@@ -4763,16 +4763,16 @@ devi	9		n. 提毗（梵语中“女神”的意思）；井斜（测井曲线代
 deviance	5		[法] 越轨行为
 deviancy	9	ˈdi:viənsi	n. 偏常; 不正常; 偏常性; 变异性
 deviant	5	'di:viәnt	a. 不正常的	n. 不正常的人(或物)
-deviants	10	ˈdi:vi:ənts	n. 不正常的人, 异常的人( deviant的复数形式 )
+deviants	5	ˈdi:vi:ənts	n. 不正常的人, 异常的人( deviant的复数形式 )
 deviascope	10	'di:viæskәup	自差观测核(罗经调整用)
 deviate	6	'di:vieit	vi. 脱离, 偏离	vt. 使偏离	a. 脱离常规的	n. 脱离常规的人
-deviated	9	ˈdi:vieitid	v. 偏离, 越轨( deviate的过去式和过去分词 )
-deviates	10	ˈdi:vieits	v. 偏离, 越轨( deviate的第三人称单数 )
-deviating	10	ˈdi:vieitɪŋ	v. 偏离, 越轨( deviate的现在分词 )
+deviated	6	ˈdi:vieitid	v. 偏离, 越轨( deviate的过去式和过去分词 )
+deviates	6	ˈdi:vieits	v. 偏离, 越轨( deviate的第三人称单数 )
+deviating	6	ˈdi:vieitɪŋ	v. 偏离, 越轨( deviate的现在分词 )
 deviation	4	.di:vi'eiʃәn	n. 背离	[化] 偏差; 误差; 偏斜
 deviationism	10	.di:vi'eiʃәnizm	n. (政治上的)偏向
 deviationist	10	,di:vi'eiʃənist	n. 异端分子	a. 异端的
-deviations	10	di:v'ɪeɪʃnz	n. 背离, 偏离( deviation的复数形式 ); 离经叛道的行为
+deviations	4	di:v'ɪeɪʃnz	n. 背离, 偏离( deviation的复数形式 ); 离经叛道的行为
 deviator	10	'di:vieitә	n. 偏离正路的人
 device	2	di'vais	n. 装置, 设计, 策略, 发明物, 设备	[计] 设备; DOS内部命令:该命令要求DOS安装一个设备驱动程序
 devicename	10	di'vaisneim	器件名称
@@ -4784,17 +4784,17 @@ devil tree	3		【植物】 = jelutong (Alstonia scholaris)
 devil's advocate	3	ˈdevəlz	唱反调的人; 故意唱反调的人
 devil's claw	4		掣链钩; 制链钩
 devildom	10	'devәldәm	n. 魔鬼世界
-deviled	8	'devəld	a. 蘸了很多芥末的
+deviled	3	'devəld	a. 蘸了很多芥末的
 devilfish	10	'devәlfiʃ	n. 大鳐鱼, 章鱼
-deviling	10	'devәliŋ	开毛, 扯碎呢
+deviling	3	'devәliŋ	开毛, 扯碎呢
 devilish	7	'devliʃ	a. 魔鬼似的, 该咒骂的, 可恶的, 邪恶的, 凶暴的, 异常的, 过分的, 非常的	adv. (非正式)非常, 过分地, 极
 devilishly	8	ˈdevəlɪʃli	adv. 过分地, 厉害地
 devilishness	10	ˊdevliʃnis	n. 可怕;非常
 devilism	10	'devәlizәm	n. 魔鬼似的品性, 魔鬼似的行为
 devilkin	10	'devәlkin	n. 小魔鬼, 小鬼
-devilled	10	'devld	a. 蘸了很多芥末的
+devilled	3	'devld	a. 蘸了很多芥末的
 devillicate	10	'devәlikeit	帚化[分裂]纤维
-devilling	10	de'vəlɪŋ	刻槽
+devilling	3	de'vəlɪŋ	刻槽
 devilment	9	'devlmәnt	n. 魔鬼似的行径, 怪现象, 怪事, 开玩笑, 恶作剧, 捣蛋
 devilries	10	'dev(ə)lrɪ	n. 恶行；残暴
 devilry	10	'devlri	n. 邪恶, 魔界, 恶魔研究, 妖术, 魔法, 开玩笑, 恶作剧, 狂放, 残暴
@@ -4810,11 +4810,11 @@ devirginate	10	diː'vɜːdʒəneɪt	vt. 使失去贞节, 使丧失处女性
 devisable	10	di'vaizәbl	a. 能设想的, 能遗赠的, 能计划的	[法] 可遗赠的, 可设计的, 可发明的
 devisal	10	di'vaizl	n. 发明, 设计,策划
 devise	3	di'vaiz	vt. 设计, 发明, 图谋, 遗赠给	n. 遗赠
-devised	10	diˈvaizd	v. 想出( devise的过去式和过去分词 ); 计划; 设计; 发明
+devised	3	diˈvaizd	v. 想出( devise的过去式和过去分词 ); 计划; 设计; 发明
 devisee	10	devi'zi:, divai'zi:	n. 受遗赠者	[经] 受遗赠者
 deviser	10	di'vaizә	n. 设计者, 计划者, 发明者	[法] 设计者, 发明者, 计划者
-devises	10	diˈvaiziz	v. 想出( devise的第三人称单数 ); 计划; 设计; 发明
-devising	9	diˈvaizɪŋ	v. 想出( devise的现在分词 ); 计划; 设计; 发明
+devises	3	diˈvaiziz	v. 想出( devise的第三人称单数 ); 计划; 设计; 发明
+devising	3	diˈvaizɪŋ	v. 想出( devise的现在分词 ); 计划; 设计; 发明
 devisor	10	di'vaizә	n. 遗赠者	[经] 土地遗赠人
 devitalize	10	di:'vaitәlaiz	vt. 夺去生命, 使衰弱	[医] 失活, 去生机
 devitalized	10	diː'vaɪt(ə)laɪz	vt. 使衰弱；夺去生命
@@ -4838,9 +4838,9 @@ devolute	10	'di:vәlju:t	vt.<罕>移交,转移
 devolution	5	.devә'lu:ʃәn	n. 相传, 转让, 委付	[医] 退化, 异化
 devolutionist	10	,di:vә'lju:ʃәnist	n. 支持地方分权者
 devolve	6	di'vɒlv	vt. 转移, 下放(权力等), 委托	vi. 被移交
-devolved	8	dɪˈvɒlvd	v. 移交( devolve的过去式和过去分词 ); 转移; 交给下属（或下层、晚辈等）; （将工作、职责、权力、责任等）交给下
-devolves	10	dɪˈvɔlvz	v. 移交( devolve的第三人称单数 ); 转移; 交给下属（或下层、晚辈等）; （将工作、职责、权力、责任等）交给下属（
-devolving	10	dɪˈvɔlvɪŋ	v. 移交( devolve的现在分词 ); 转移; 交给下属（或下层、晚辈等）; （将工作、职责、权力、责任等）交给下属（或下
+devolved	6	dɪˈvɒlvd	v. 移交( devolve的过去式和过去分词 ); 转移; 交给下属（或下层、晚辈等）; （将工作、职责、权力、责任等）交给下
+devolves	6	dɪˈvɔlvz	v. 移交( devolve的第三人称单数 ); 转移; 交给下属（或下层、晚辈等）; （将工作、职责、权力、责任等）交给下属（
+devolving	6	dɪˈvɔlvɪŋ	v. 移交( devolve的现在分词 ); 转移; 交给下属（或下层、晚辈等）; （将工作、职责、权力、责任等）交给下属（或下
 devon	4	'devn	n. 德文郡（等于Devon shire, 英国郡名）；德文岛（加拿大北部）
 devon island	4		n. 德文岛（加拿大岛屿）
 devon rex	4		德文雷克斯猫
@@ -4852,26 +4852,26 @@ devore	7		n. (Devore)人名；(塞)德沃雷；(法)德沃尔
 devote	3	di'vәut	vt. 投入于, 献身
 devote oneself to	5		献身于, 专心于
 devote to	3	diˈvəut tu:	把…专用于，完全用于（某事或做某事）; 致力于…; 务; 倾注
-devoted	4	di'vәutid	a. 投入的, 深爱的
-devoted to	4	dɪˈvəʊtɪd tu:	专心于…; 忠于
+devoted	3	di'vәutid	a. 投入的, 深爱的
+devoted to	3	dɪˈvəʊtɪd tu:	专心于…; 忠于
 devotedly	9		adv. 忠实地；一心一意地
 devotee	6	.devә'ti:	n. 爱好者, 献身者, 虔诚的宗教信徒
-devotees	10	ˌdevəˈti:z	n. 热爱者( devotee的复数形式 )
+devotees	6	ˌdevəˈti:z	n. 热爱者( devotee的复数形式 )	n. 爱好者, 献身者, 虔诚的宗教信徒
 devotement	10	di'vәjtmәnt	n. 奉献,献身,虔诚,专心
 devoter	10	dɪ'vəʊt	vt. 献身于, 致力于, 专心于, 专心致力于, 专心从事	a. [古语] = devoted
-devotes	10	diˈvəuts	v. 把…奉献（给）, 把…专用（于）( devote的第三人称单数 )
-devoting	10	diˈvəutɪŋ	v. 把…奉献（给）, 把…专用（于）( devote的现在分词 )
+devotes	3	diˈvəuts	v. 把…奉献（给）, 把…专用（于）( devote的第三人称单数 )
+devoting	3	diˈvəutɪŋ	v. 把…奉献（给）, 把…专用（于）( devote的现在分词 )
 devotion	4	di'vәuʃәn	n. 热爱, 投入
 devotional	7	di'vәuʃәnl	a. 忠诚的, 信仰的, 虔诚的, 祷告的
 devotionalism	10	dɪ'vəʊʃənə,laɪzəm	n. 献身; 忠诚; 专注; 虔诚
 devotionalist	10	dɪ'vaʊʃənəlɪst	n. 忠诚的人；热心之士；虔诚的信徒
 devotionally	10	dɪ'vəʊʃnəlɪ	adv. 信仰地, 虔诚地
 devour	5	di'vauә	vt. 吞食, 挥霍, 吞没
-devoured	10	diˈvauəd	v. 吞没( devour的过去式和过去分词 ); 耗尽; 津津有味地看; 狼吞虎咽地吃光
+devoured	5	diˈvauəd	v. 吞没( devour的过去式和过去分词 ); 耗尽; 津津有味地看; 狼吞虎咽地吃光
 devourer	9		吞噬者
-devouring	9	diˈvauərɪŋ	v. 吞没( devour的现在分词 ); 耗尽; 津津有味地看; 狼吞虎咽地吃光
+devouring	5	diˈvauərɪŋ	v. 吞没( devour的现在分词 ); 耗尽; 津津有味地看; 狼吞虎咽地吃光
 devouringly	10	di'vauriŋli	adv. 贪婪地, 贪食地
-devours	10	diˈvauəz	v. 吞没( devour的第三人称单数 ); 耗尽; 津津有味地看; 狼吞虎咽地吃光
+devours	5	diˈvauəz	v. 吞没( devour的第三人称单数 ); 耗尽; 津津有味地看; 狼吞虎咽地吃光
 devout	5	di'vaut	a. 虔诚的, 虔敬的, 诚恳的
 devoutly	8	dɪ'vaʊtlɪ	adv. 虔诚地, 虔敬地, 衷心地
 devoutness	10	dɪ'vaʊtnɪs	朝拜
@@ -4905,7 +4905,7 @@ dewiness	10	'dju:inis	n. 露状, 潮湿
 dewing	10	d'ju:ɪŋ	结露
 dewitt	10	dә'wit	n. 德威特（男子名）
 dewlap	9	'dju:læp	n. 垂肉	[医] 垂肉
-dewlaps	10	'djuːlæp	n. 垂肉；胖人喉部鼓出的肥肉；垂皮
+dewlaps	9	'djuːlæp	n. 垂肉；胖人喉部鼓出的肥肉；垂皮
 deworm	10	di:'w\\\\:m	vt.除去(狗等)身上的虫
 dewpoint	10	dju:'pɔɪnt	露点
 dewret	10	'dju:ret	vt.用露水浸渍(麻),用露水沤(麻)
@@ -5013,7 +5013,7 @@ diabasis	10	,daiә'beisis	移行
 diabatic	10	,daiә'bætik	[热]透热的
 diabetes	4	daiә'bi:ti:z	n. 糖尿病, 多尿症	[医] 糖尿病; 多尿症
 diabetic	5	daiә'betik	a. 糖尿病的	n. 糖尿病患者
-diabetics	10	ˌdaɪəˈbetɪks	n. 糖尿病患者( diabetic的复数形式 )
+diabetics	5	ˌdaɪəˈbetɪks	n. 糖尿病患者( diabetic的复数形式 )
 diabetid	10	,daiә'bi:tid	糖尿病疹
 diabetin	10	daiә'betin	果糖
 diabetologist	10	,daiәbi:'tɔlәdʒist	n. 糖尿病专家
@@ -5081,7 +5081,7 @@ diadaxis	10	,daiә'dæksis	二次对称轴
 diadduct	10	'daiә,dʌkt	二[基团]加成物, 二元加成物
 diadelphit	10	'daiәdel,fit	红砷锰镁矿
 diadem	9	'daiәdem	n. 王冠, 王冠状物, 王权
-diadems	10	ˈdaiədemz	n. 王冠, 王权, 带状头饰( diadem的复数形式 )
+diadems	9	ˈdaiədemz	n. 王冠, 王权, 带状头饰( diadem的复数形式 )
 diaderm	10	'daiәdә:m	二胚层胚
 diadinoxanthin	10	daiәdi'nɔksænθin	硅甲藻黄素
 diadipate	10	,dai'ædipeit	己二酸氢盐
@@ -5103,7 +5103,7 @@ diagenism	10	'daiәdʒenizm	沉积变质作用
 diaglyph	10	'daiә^lif	n. 凹雕, 阴雕, 凹雕玉石
 diagnosable	9		[计] 可诊断的
 diagnose	3	'daiәgnәuz	v. 诊断
-diagnosed	8	ˈdaiəɡnəuzd	v. 诊断( diagnose的过去式和过去分词 )
+diagnosed	3	ˈdaiəɡnəuzd	v. 诊断( diagnose的过去式和过去分词 )
 diagnoses	@diagnosis
 diagnosis	3	.daiәg'nәusis	n. 诊断	[计] 诊断
 diagnostic	4	daiәg'nɒstik	a. 诊断的, 有助于诊断的, 特征的	n. 诊断, 病的征候, 诊断法	[计] 诊断的
@@ -5118,12 +5118,12 @@ diagonalise	10	dai'æɡənəlaiz	vt.,vi. [主英国英语] = diagonalize
 diagonalize	10	dai'æ^әnә,laiz	vi.循对角线方向移动,斜向移动	vt.使对角线化,与…斜向地成一行
 diagonalizing	10	dai'æ^әnә,laiziŋ	重播(同一节目在不同时间或用不同频率播出)
 diagonally	6	dai'ægәnәli	adv. 对角地
-diagonals	10	daɪˈægənəlz	n. <数>对角线( diagonal的复数形式 ); 斜线
+diagonals	5	daɪˈægənəlz	n. <数>对角线( diagonal的复数形式 ); 斜线
 diagram	3	'daiәɡræm	n. 图表；图解
 diagrammatic	7	,daiә^rә'mætik	a. 图解的, 图式的, 图表的	[计] 图表的
 diagrammatically	8	,daiəgrə'mætikəli	adv. 图表似地；概略地
 diagrammatize	10	daiә'græmәtaiz	vt. 作成图表, 图解
-diagrams	10	ˈdaiəɡræmz	n. 图解, 简图, 图表( diagram的名词复数 )
+diagrams	3	ˈdaiəɡræmz	n. 图解, 简图, 图表( diagram的名词复数 )
 diagraph	10	'daiәgræf	n. 分度尺, 作图器, 原图放大绘图器	[医] 描界器
 diaheliotropism	10	daɪə'hi:lɪətrɒpɪzəm	横向趋光性
 diakenium	10	daiә'ki:niәm	双悬果
@@ -5145,15 +5145,15 @@ dialectical	7	,daiә'lektikәl	a. 辩证的, 辩证法的
 dialectically	9		adv. 辩证法地
 dialectician	10	.daiәlek'tiʃәn	n. 辩证学家, 辩证论者
 dialecticism	10	,daiә'lektisizm	n. 方言, 方言倾向,方言用语
-dialectics	10	,daiә'lektiks	n. 辩证法, 逻辑, 雄辩术
+dialectics	6	,daiә'lektiks	n. 辩证法, 逻辑, 雄辩术
 dialectological	10	'daiə,lektə'lɔdʒikəl	a. dialectology的变形
 dialectologist	10	,daiәlek'tɔlәdʒist	n. 方言学家
 dialectology	10	.daiәlek'tɒlәdʒi	n. 方言学, 方言研究
-dialects	10	'daɪəlekts	n. 方言, 土语( dialect的复数形式 )
-dialed	10	ˈdaiəld	v. 打电话, 拨电话号码( dial的过去式和过去分词 )
+dialects	5	'daɪəlekts	n. 方言, 土语( dialect的复数形式 )
+dialed	4	ˈdaiəld	v. 打电话, 拨电话号码( dial的过去式和过去分词 )
 dialifor	10	dai'ælifә	氯亚磷
 dialin	10	'daiәlin	二氢化萘
-dialing	8		n. 拨号	[计] 拨号, 主叫
+dialing	4		n. 拨号	[计] 拨号, 主叫
 dialkylene	10	'dai'ælkili:n	二烯基
 diallate	10	'daiәleit	燕麦敌
 diallelic	10	,daiә'li:lik	二对等位基因的
@@ -5172,9 +5172,9 @@ dialogize	10	'daɪælədʒaɪz	v. 对话, 谈话
 dialogs	10	ˈdaiəlɔɡz	n. 会话, 对话( dialog的复数形式 )
 dialogue	3	'daiәlɒg	n. 对话	vi. 对话	vt. 用对话表达
 dialogue box	3		对话框
-dialogues	10	ˈdaiəlɔɡz	n. 对话( dialogue的复数形式 ); （文学、戏剧、电影等中的）对话; 对白; 意见分歧者之间的意见交换
+dialogues	3	ˈdaiəlɔɡz	n. 对话( dialogue的复数形式 ); （文学、戏剧、电影等中的）对话; 对白; 意见分歧者之间的意见交换
 dialozite	10	dai'ælәuzait	菱锰矿
-dials	10	ˈdaiəlz	n. 钟（表）面( dial的名词复数 ); 标度盘; 拨号盘; 表盘	v. 打电话, 拨电话号码( dial的第三人称单数 )
+dials	4	ˈdaiəlz	n. 钟（表）面( dial的名词复数 ); 标度盘; 拨号盘; 表盘	v. 打电话, 拨电话号码( dial的第三人称单数 )
 dialuramide	10	daiә'lju:rәmaid	尿咪, 5-氨基巴比土酸
 dialurate	10	dai'æljureit	5 -羟巴比土酸盐
 dialydesmy	10	'daiәli,desmi	中柱分生
@@ -5204,7 +5204,7 @@ diamantin	10	'daiәmæntin	金钢铝, 人造钢玉
 diamantini	10	'daiә'mæntini	薄片碎玻璃(装饰用)
 diamars	10	'daiәmɑ:z	合成纤维
 diameter	4	dai'æmitә	n. 直径	[医] 直经, 径
-diameters	10	da'ɪæmɪtəz	n. 直径( diameter的复数形式 ); 放大率
+diameters	4	da'ɪæmɪtəz	n. 直径( diameter的复数形式 ); 放大率
 diametral	10	dai'æmitrәl	a. 直径的	[机] 直径的
 diametric	10	,daiә'metrik	a. 直径的, 正好相反的
 diametrical	10	,daiә'metrikәl	a. 直径的, 正好相反的
@@ -5251,7 +5251,7 @@ diapedetic	10	,daiәpә'detik	a. 血球渗出的
 diapente	10	,daiә'penti	n. [音](古希腊的)五度音程
 diaper	5	'daiәpә	n. 尿布	[医] 尿布, 兜布
 diapering	10	'daiәpәriŋ	用彩缎装饰, 装饰
-diapers	10	ˈdaɪəpəz	n. 有菱形花格的麻或棉织物( diaper的复数形式 ); 尿布
+diapers	5	ˈdaɪəpəz	n. 有菱形花格的麻或棉织物( diaper的复数形式 ); 尿布
 diaphalene	10	daiә'feili:n	[英]浅色精梳丝光细布
 diaphaneity	10	.daiәfә'ni:әti	n. 透明度	[医] 透明性, 透明度
 diaphanie	10	dai'æfәni	用半透明纸模仿颜色玻璃的艺术
@@ -5275,7 +5275,7 @@ diaphragm	6	'daiәfræm	n. 横隔膜, (摄影机的)光圈	[化] 隔膜; 膜片;
 diaphragmatic	9	.daiәfræg'mætik	a. 横隔膜的, 隔膜的	[医] 膈的
 diaphragmatocele	10	daiәfrә^'mætәsi:l	(=diaphragmatic hernia )膈疝
 diaphragming	10	'daiәfræmiŋ	阻隔, 调光圈(照相)
-diaphragms	10	'daɪəfræmz	n. （机器等的）隔膜( diaphragm的复数形式 ); <解>膈; <物>光圈; （电话机、扬声器等的）膜片
+diaphragms	6	'daɪəfræmz	n. （机器等的）隔膜( diaphragm的复数形式 ); <解>膈; <物>光圈; （电话机、扬声器等的）膜片
 diaphtherine	10	dai'æfθәri:n	酚碘酸双羟基喹啉
 diaphthol	10	'daiәfθɔl	迪阿索耳, 间磺酸邻氧喹啉
 diaphthoresis	10	daiәfθә'ri:sis	[地质]逆变质作用
@@ -5295,10 +5295,10 @@ diarachin	10	dai'ærәkin	甘油二花生酸酯
 diarchial	10	dai'ɑ:kiәl	a. 两头政治的
 diarchy	10	'daiɑ:ki	n. 两头政治
 diarial	10	dai'єәriәl	a. 日记的
-diaries	10	ˈdaiəriz	n. 日记, 日记簿( diary的名词复数 ); （工作日程）记事簿
+diaries	3	ˈdaiəriz	n. 日记, 日记簿( diary的名词复数 ); （工作日程）记事簿
 diarist	7	'daiәrist	n. 记日记的人, 日记作者
 diaristic	10	-'ristik	日记体的
-diarists	10	ˈdaiərists	n. 记日记者, 负日记专责的人, 日记作者( diarist的复数形式 )
+diarists	7	ˈdaiərists	n. 记日记者, 负日记专责的人, 日记作者( diarist的复数形式 )
 diarize	10	'daiәraiz	v. 记(写)日记
 diarrhea	5	,daiә'riә	n. 腹泻	[医] 腹泻
 diarrheal	8		a. 腹泻	[医] 腹泻的
@@ -5369,7 +5369,7 @@ diatonicism	10	daiә'tɒnisizm	n. 自然音阶法
 diatoxanthin	10	,daiәtә'zænθin	硅藻黄质
 diatretyne	10	,daiә'tritain	穿孔蕈炔素
 diatribe	7	'daiәtraib	n. 抨击, 谴责
-diatribes	10	ˈdaɪəˌtraɪbz	n. 谩骂, 讽刺( diatribe的复数形式 )
+diatribes	7	ˈdaɪəˌtraɪbz	n. 谩骂, 讽刺( diatribe的复数形式 )
 diatussin	10	,daiә'tʌsin	迪阿图辛(成药, 治咳)
 diaxiality	10	daiæksi'æliti	双轴性, 二轴性
 diaz	9		n. 迪亚兹（男子名）
@@ -5421,10 +5421,10 @@ dibazolum	10	dibә'zәulәm	地巴佐(扩张血管及抗痉挛药)
 dibb	10	'dɪb	abbr. double-income baby boomers 双收入多子女的家庭
 dibber	10	'dibә	n. 点播器
 dibble	9	'dibl	n. 挖洞器	v. 挖洞, 使用挖洞器播种
-dibbled	10	'dɪb(ə)l	vt. （挖洞）种植	n. 挖洞器	n. (Dibble)人名；(英)迪布尔
+dibbled	9	'dɪb(ə)l	vt. （挖洞）种植	n. 挖洞器	n. (Dibble)人名；(英)迪布尔
 dibbler	10	'dɪbələ	点播器
-dibbles	10	'dɪb(ə)l	vt. （挖洞）种植	n. 挖洞器	n. (Dibble)人名；(英)迪布尔
-dibbling	10	'dɪblɪŋ	戳孔器造林; 点种; 穴植
+dibbles	9	'dɪb(ə)l	vt. （挖洞）种植	n. 挖洞器	n. (Dibble)人名；(英)迪布尔
+dibbling	9	'dɪblɪŋ	戳孔器造林; 点种; 穴植
 dibbuk	10	'dibәk	n. ( 犹太民间传说中的)恶灵,附在活人身上的罪人死后的灵魂
 dibehenolin	10	daibe'henәlin	二山精, 甘油二山酸酯
 dibenamine	10	dai'benæmi:n	地苯那明, 双苄胺
@@ -5481,13 +5481,13 @@ dice away	4		赌输掉…
 dice box	4	'dais,bɔks	n. 骰子盒
 dice with death	4		冒巨大危险
 dicebox	10	'daisbɒks	n. 骰子盒
-diced	7	'daɪst	v. 将…切成小方块, 切成丁( dice的过去式和过去分词 )
+diced	4	'daɪst	v. 将…切成小方块, 切成丁( dice的过去式和过去分词 )
 dicentric	10	dai'sentrik	a. 具双着丝(粒)的
 dicentrinone	10	dai'sentrinәun	荷苞牡丹酮
 dicephalous	10	dai'sefәlәs	a. 有两个头的, 双头的	[医] 双头畸形的
 dicer	10	'daisә	n. 玩掷骰子游戏的人, 帽子, 头盔
 dicerotin	10	dai'serәtin	二蜡精, 甘油二蜡酸酯
-dices	10	daisiz	n. 骰子( dice的名词复数 ); 掷骰子游戏	v. 将…切成小方块, 切成丁( dice的第三人称单数 )
+dices	4	daisiz	n. 骰子( dice的名词复数 ); 掷骰子游戏	v. 将…切成小方块, 切成丁( dice的第三人称单数 )
 dicetyl	10	'daisitil	联十六烷基, 三十二烷
 dicey	7	'daisi	a. 不确定的, 危险的, 冒险性的
 dichan	10	dai'kæn	气化性防锈剂
@@ -5522,14 +5522,14 @@ dichotamine	10	,daikә'tæmi:n	二歧(河谷木)碱
 dichotic	8	dai'kәjtik	a. 二重听觉的
 dichotocarpism	10	dai,kɔtә'kɑ:pizәm	二型性, 二型现象
 dichotomal	10	dai'kɔtәmәl	二歧的
-dichotomies	10	daɪˈkɔtəmi:z	n. 一分成二, 对分( dichotomy的复数形式 )
+dichotomies	6	daɪˈkɔtəmi:z	n. 一分成二, 对分( dichotomy的复数形式 )
 dichotomisation	10	dai,kɔtəmai'zeiʃən; -mi'z-	n. dichotomise的变形
 dichotomise	10	dai'kɔtәmaiz	v. <主英>=dichotomize
 dichotomist	10	dai'kɔtәmist	n. 分成二者,对分者
 dichotomization	9		[医] 二分(二分之一); 二叉, 二歧
 dichotomize	8	di'kɔtәmaiz	v. 对分, 二分
-dichotomized	9	daɪ'kɒtəmaɪz; dɪ-	vt. 对分, 二分
-dichotomizes	10	daɪ'kɒtəmaɪz; dɪ-	vt. 对分, 二分
+dichotomized	8	daɪ'kɒtəmaɪz; dɪ-	vt. 对分, 二分
+dichotomizes	8	daɪ'kɒtəmaɪz; dɪ-	vt. 对分, 二分
 dichotomous	7	dai'kɒtәmәs	a. 二分的, 叉状分枝的	[医] 二分的; 二叉的, 二歧的
 dichotomously	9		二叉的	二歧的	二分的
 dichotomy	6	dai'kɒtәmi	n. 两分, 分裂, 二分法	[医] 二分(二分之一); 二叉, 二歧
@@ -5562,13 +5562,13 @@ dickens	5	'dikinz	n. 魔鬼
 dickensian	7	di'kenziәn	n. 专门研究狄更斯(英国小说家)者, 崇拜狄更斯者	a. 狄更斯的
 dickenson	9	'dikinsn	迪肯森(姓氏)
 dicker	9	'dikә	n. 十个, 十张皮革, 小生意	vi. 做小生意, 易货, 还价
-dickered	10	'dɪkə	vi. 易货；做小生意；讨价还价	n. 小生意；十张；十个	n. (Dicker)人名；(英、德、匈)迪克尔
-dickering	10	'dɪkə	vi. 易货；做小生意；讨价还价	n. 小生意；十张；十个	n. (Dicker)人名；(英、德、匈)迪克尔
+dickered	9	'dɪkə	vi. 易货；做小生意；讨价还价	n. 小生意；十张；十个	n. (Dicker)人名；(英、德、匈)迪克尔
+dickering	9	'dɪkə	vi. 易货；做小生意；讨价还价	n. 小生意；十张；十个	n. (Dicker)人名；(英、德、匈)迪克尔
 dickey	10	'diki	n. 小孩围涎
 dickey-bird	10	'dikibə:d	n. 小鸟
 dickeybird	10	'dikib\\\\:d	n. 小鸟
 dickhead	8	ˈdɪkhed	n. 白痴
-dickheads	10	ˈdɪkˌhedz	n. 白痴( dickhead的复数形式 )
+dickheads	8	ˈdɪkˌhedz	n. 白痴( dickhead的复数形式 )	n. 白痴
 dickie	7	'diki	n. (女性衬衫)的胸襟, (小孩的)围嘴	a. 低劣的,不可靠的
 dickier	10	'diki	n. = dickey
 dickiest	10	'diki	n. = dickey
@@ -5601,7 +5601,7 @@ dicrocoelid	10	,daikrә'si:lid	双腔吸虫
 dicrotaline	10	dai'krәutәlain	二猪屎豆碱
 dicroton	10	dai'krәutәn	二聚丁烯醛
 dicryl	10	'daikril	地快乐
-dicta	10	'diktә	n. 格言；权威的断言（dictum的复数）
+dicta	6	'diktә	n. 格言；权威的断言（dictum的复数）	n. 声明, 格言, 法官意见	[法] 宣言, 声明, 法官的意见
 dictabelt	10	'diktәbelt	口授录音机上使用的录音带
 dictagraph	10	'diktә^rɑ:f	n. (=dictograph)窃听器
 dictagymnin	10	,diktә'^aimnin	白藓醚
@@ -5610,27 +5610,27 @@ dictaphone	9	'diktәfәun	n. 口授录音机	[电] 口授留声机
 dictate	4	'dikteit	vi. 听写, 口述, 口授	vt. 口述, 使听写, 命令	n. 命令, 指挥, 指令
 dictate a memo	4		口述备忘录
 dictate to	4		支配,摆布,对…发号施令
-dictated	9	dikˈteitid	v. 大声讲或读( dictate的过去式和过去分词 ); 口授; 支配; 摆布
-dictates	10	dikˈteits	n. 命令, 规定, 要求( dictate的名词复数 )	v. 大声讲或读( dictate的第三人称单数 ); 口授; 支配; 摆布
+dictated	4	dikˈteitid	v. 大声讲或读( dictate的过去式和过去分词 ); 口授; 支配; 摆布
+dictates	4	dikˈteits	n. 命令, 规定, 要求( dictate的名词复数 )	v. 大声讲或读( dictate的第三人称单数 ); 口授; 支配; 摆布
 dictation	7	dik'teiʃәn	n. 听写, 口述, 命令
-dictations	10	dikˈteiʃənz	n. 口授, 听写( dictation的复数形式 ); 听写测验
+dictations	7	dikˈteiʃənz	n. 口授, 听写( dictation的复数形式 ); 听写测验
 dictator	4	'dikteitә	n. 命令者, 独裁者
 dictatorial	7	diktә'tɒ:riәl	a. 独裁者的, 独裁的, 独断的
 dictatorially	10	ˌdɪktə'tɔ:rɪəlɪ	adv. 独裁地, 自大地
-dictators	10	ˈdɪkˌteɪtəz	n. 独裁者( dictator的复数形式 ); 专制者; 发号施令者; 专横的人
+dictators	4	ˈdɪkˌteɪtəz	n. 独裁者( dictator的复数形式 ); 专制者; 发号施令者; 专横的人
 dictatorship	5	dik'teitәʃip	n. 独裁者之职位, 独裁, 独裁政权	[法] 专攻, 独裁权
-dictatorships	10	dɪkˈteɪtəˌʃɪps	n. 独裁, 专政( dictatorship的复数形式 ); 独裁统治的国家
+dictatorships	5	dɪkˈteɪtəˌʃɪps	n. 独裁, 专政( dictatorship的复数形式 ); 独裁统治的国家
 dictatory	10	'dikteitәri	a. (=dictorial)傲慢的, 独裁的
 dictatress	10	dik'teitris	n. 女独裁者, 女非正式授者, 女非正式述者, 女专政者
 dictature	10	dik'teitʃә(r)	n. (=dictatorship)独裁政府, 独裁
 diction	7	'dikʃәn	n. 措辞, 发音, 用语
-dictionaries	10	'dɪkʃənərɪ	n. 词典, 字典( dictionary的名词复数 )
+dictionaries	3	'dɪkʃənərɪ	n. 词典, 字典( dictionary的名词复数 )
 dictionary	3	'dikʃәnәri	n. 字典, 词典	[计] 词典
 dictionary definition	3		词典中的定义
 dictionary entry	3		字典条目；辞典条目
 dictograph	10	'diktәgrɑ:f	n. 侦听器
 dictum	6	'diktәm	n. 声明, 格言, 法官意见	[法] 宣言, 声明, 法官的意见
-dictums	10	ˈdɪktəmz	n. 宣言( dictum的名词复数 ); 声明; 名言; 格言
+dictums	6	ˈdɪktəmz	n. 宣言( dictum的名词复数 ); 声明; 名言; 格言
 dicty	10	'dikti	a. 高级的, 傲慢的, 有钱的, 时髦的, 漂亮的	n. 贵族, 时髦人, 富人
 dictyodromous	10	diktiәu'drәumәs	网状脉的
 dictyogen	10	'diktiә,dʒen	具网脉植物
@@ -5650,7 +5650,7 @@ dicymose	10	'daisimәus	双聚伞花序的
 dicynodont	10	dai'sinәdɔnt	n. [古生]二齿兽
 dicystic	10	dai'sistik	具双休止期的
 dicytosis	10	daisi'tәusis	两种细胞情况
-did	10	did	do的过去式
+did	1	did	do的过去式	v. 做, 进行, 完成
 didact	10	di'dækt	n. 说教者
 didactic	7	di'dæktik(әl), dai-	a. 教训的, 说教的, 教导的, 教诲的	[医] 教导的
 didactical	10	di'dæktik(әl), dai-	a. 教训的, 说教的, 教导的, 教诲的
@@ -5662,10 +5662,10 @@ didapper	10	'daidæpә(r)	n. 一种小鸟
 didcot	7		迪德科特
 didder	10	'didə	vi. [英国方言]抖动；颤抖；颤动
 diddle	8	'didl	vt. 欺骗, 骗取, 浪费	vi. 快速摇动
-diddled	10	ˈdidld	v. 骗取, 诈取( diddle的过去式和过去分词 ); 浪费; 快速摇动
-diddles	10	ˈdidlz	v. 骗取, 诈取( diddle的第三人称单数 ); 浪费; 快速摇动
+diddled	8	ˈdidld	v. 骗取, 诈取( diddle的过去式和过去分词 ); 浪费; 快速摇动
+diddles	8	ˈdidlz	v. 骗取, 诈取( diddle的第三人称单数 ); 浪费; 快速摇动
 diddley	10	'didli	adj. = diddly
-diddling	10	ˈdidlɪŋ	v. 骗取, 诈取( diddle的现在分词 ); 浪费; 快速摇动
+diddling	8	ˈdidlɪŋ	v. 骗取, 诈取( diddle的现在分词 ); 浪费; 快速摇动
 diddly	10	'didli	n. 无价值的东西	a. 无价值的
 diddly-shit	10	'didli,ʃit	n. [俚语、粗俗语]垃圾，废物，屁都不值的东西，不值得采用的东西(或人)	adj. 无聊的，无趣的，不足取的，胡说八道的
 diddly-squat	10	'dɪdlɪ skwɒt	n. <美><俚>（多用于否定句）任何事物, 任何东西
@@ -5724,7 +5724,7 @@ diechoscope	10	dai'ekәuskәup	两音听诊器
 diecious	10	dai'i:ʃәs	a. [生物] 雌雄异体的
 diego	5		n. 迭戈（男子名）
 diehard	9	'daihɑ:d	n. 顽固分子	[法] 顽固分子, 顽固派, 死不屈从者
-diehards	10	'daɪi:hɑ:dz	n. 顽固分子( diehard的复数形式 )
+diehards	9	'daɪi:hɑ:dz	n. 顽固分子( diehard的复数形式 )	n. 顽固分子	[法] 顽固分子, 顽固派, 死不屈从者
 diel	10	'daiәl	a. & n.[生]一昼夜(的)
 dieldrin	9	'di:ldrin	[化] 狄氏剂	[医] 迪厄耳丁(杀虫剂)
 dielectric	8	.daii'lektrik	n. 电介质, 绝缘体	a. 非传导性的
@@ -5744,7 +5744,7 @@ dienomycin	10	,daiәnә'maisin	二烯霉素
 dienophile	10	dai'enәfail	二烯亲和物
 dieppe	7	di:'ep	n. 迪耶普（法国港市）
 dieresis	10	dai'erisis	n. 分音符号	[医] 分开; 切开
-dies	10	'daii:z	v. 死亡；凋谢；消失（动词die的第三人称单数形式）
+dies	1	'daii:z	v. 死亡；凋谢；消失（动词die的第三人称单数形式）
 diesel	4	'di:zәl	n. 内燃机, 柴油机, 柴油
 diesel fuel	4	ˈdi:zəl fjuəl	柴油, 柴油机燃料
 diesel motor	4	ˈdi:zəl ˈməutə	n. 柴油引擎，柴油发动机
@@ -5752,7 +5752,7 @@ diesel-driven	10	'di:zldr'ɪvn	柴油机驱动的
 diesel-hydraulic	10	di:zəlhai'drɔ:lik	adj. 液力传动柴油机车的	n. 液力传动柴油机车
 dieseling	10	'di:zlɪŋ	自燃现象
 dieselize	10	'di:zәlaiz	vt. 使柴油机化, 使改用柴油机
-diesels	10	ˈdi:zəlz	n. 柴油( diesel的复数形式 ); 柴油机机车（或船等）
+diesels	4	ˈdi:zəlz	n. 柴油( diesel的复数形式 ); 柴油机机车（或船等）
 dieses	10	'daii:z	v. 死亡；消失（动词die的第三人称单数形式）；凋谢	n. [机] 模具（名词die的复数）；（拉）日	n. (Dies)人名；(英)戴斯；(西)迭斯
 diesinker	10	'daisiŋkә	n. 开模机, 制模工
 diesinking	10	da'ɪi:sɪŋkɪŋ	模具型腔的加工
@@ -5766,21 +5766,21 @@ diestrum	10	dai'estrәm	n. <美>=dioestrum
 diet	2	'daiәt	n. 日常饮食, 议会	vt. 照规定饮食	vi. 忌食
 diet oneself on	5		规定自己吃…
 dietarian	10	,daiә'teәriәn	n. 遵守饮食规定者, 吃规定饮食者
-dietaries	10	'daɪət(ə)rɪ	n. 规定的食物；饮食的规定	a. 饮食的, 饭食的
+dietaries	4	'daɪət(ə)rɪ	n. 规定的食物；饮食的规定	a. 饮食的, 饭食的
 dietarily	10	,daiə'tεrəli	adv. dietary的变形
 dietary	4	'daiәtәri	a. 饮食的	n. 规定食物
 dieter	7	'daiәtә	n. 节食者
 dietetic	7	daiә'tetik	a. 饮食的, 适于特殊饮食的	[医] 饮食的
 dietetical	10	daɪɪ'tetɪkəl	a. 饮食的, 食物疗法的
-dietetics	9	daiә'tetiks	n. 饮食学	[医] 饮食学
+dietetics	7	daiә'tetiks	n. 饮食学	[医] 饮食学
 dietetist	10	daɪə'tetɪst	n. 营养学家；饮食学家 (dietetics的变形)
 dietician	8		n. 饮食学家, 营养学家	[医] 饮食学家
-dieticians	10	ˌdaɪɪˈtɪʃənz	n. 饮食学家( dietician的复数形式 )
-dieting	8		n. 节食；节食减肥
+dieticians	8	ˌdaɪɪˈtɪʃənz	n. 饮食学家( dietician的复数形式 )
+dieting	2		n. 节食；节食减肥
 dietitian	7	,daiә'tiʃәn	n. 饮食学家, 营养学家	[医] 饮食学家
 dietotherapy	10	,daiәtәu'θerәpi	n. 饮食疗法, 营养疗法	[医] 饮食疗法
 dietrich	7		n. 迪特里希（人名）
-diets	10	ˈdaiəts	n. 日常饮食( diet的名词复数 ); 规定饮食
+diets	2	ˈdaiəts	n. 日常饮食( diet的名词复数 ); 规定饮食
 dieu	9		n. （法）上帝
 difenoxuron	10	,difә'nɔksәrɔn	枯莠隆
 difenpiramide	10	difn'pirәmaid	吡啶基联苯基乙酰胺
@@ -5790,7 +5790,7 @@ differ according to	3		随着…不同而有区别
 differ from	3		不同
 differ in	3		在…方面不同
 differ with	3		不同意,与…不一致
-differed	10	ˈdifəd	v. 不同, 有异( differ的过去式和过去分词 ); 持异议
+differed	3	ˈdifəd	v. 不同, 有异( differ的过去式和过去分词 ); 持异议
 difference	1	'difәrәns	n. 不同, 差异	[计] 差分
 difference of opinion	2	ˈdɪfərəns ʌv əˈpɪnjən	争吵；争议；分歧
 difference threshold	4	ˈdifərəns ˈθreʃhəuld	差别阈限
@@ -5802,19 +5802,19 @@ differentia	10	difә'renʃiә	n. 不同点, 差异, 种差
 differentiable	9	,difә'renʃiәbl, -ʃә-	[计] 可微的
 differential	5	difә'renʃәl	a. 差别的, 特异的, 微分的	n. 差别, 两路线运费差额, 工资差额
 differentially	7	,difə'renʃəli	adv. 区别地
-differentials	10	dɪfə'renʃlz	n. 差异( differential的复数形式 ); 工资级差; （汽车）差动齿轮; 分速器
+differentials	5	dɪfə'renʃlz	n. 差异( differential的复数形式 ); 工资级差; （汽车）差动齿轮; 分速器
 differentiate	4	.difә'renʃieit	v. 区别, 区分
-differentiated	7		a. 分化型；已分化的；可区分的
-differentiates	10	ˌdifəˈrenʃieits	v. 区分, 区别, 辨别( differentiate的第三人称单数 ); 区别对待; 表明…间的差别, 构成…间差别的特征
-differentiating	8		[计] 微分的
+differentiated	4		a. 分化型；已分化的；可区分的
+differentiates	4	ˌdifəˈrenʃieits	v. 区分, 区别, 辨别( differentiate的第三人称单数 ); 区别对待; 表明…间的差别, 构成…间差别的特征
+differentiating	4		[计] 微分的
 differentiation	4	.difәrenʃi'eiʃәn	n. 区别, 分化, 变异	[医] 鉴别, 区别, 分化[作用], 微分法
 differently	3	'difrentli	adv. 差异, 不同, 各别, 各种
 differently from	3		与…不同地
-differing	4	ˈdifərɪŋ	v. 不同, 有异( differ的现在分词 ); 持异议
-differs	10	ˈdifəz	v. 不同, 有异( differ的第三人称单数 ); 持异议
+differing	3	ˈdifərɪŋ	v. 不同, 有异( differ的现在分词 ); 持异议
+differs	3	ˈdifəz	v. 不同, 有异( differ的第三人称单数 ); 持异议
 difficile	10	'difisi:l	a. <法>困难的, 固执的,难以相处的
 difficult	1	'difikәlt	a. 困难的
-difficulties	8	ˈdifikəltiz	n. 困难( difficulty的名词复数 ); 难度; 难事; 麻烦
+difficulties	1	ˈdifikəltiz	n. 困难( difficulty的名词复数 ); 难度; 难事; 麻烦
 difficulty	1	'difikәlti	n. 困难, 难点
 diffidation	10	,difi'deiʃәn	n. 绝交,正式挑战
 diffidence	7	'difidәns	n. 无自信, 畏缩, 羞怯
@@ -5826,26 +5826,26 @@ difform	10	di'fɔ:m	a. 不同形状的, 不相似的
 difformity	10	dɪ'fɔ:mɪtɪ	n. 不同形状, 不相似
 diffract	9	di'frækt	vt. 使分散, 衍射
 diffracted	9		v. 折射, 衍射（diffract的过去式, 过去分词）
-diffracting	10	dɪ'frækt	vt. 衍射；使…分散；碾碎	vi. 衍射
+diffracting	9	dɪ'frækt	vt. 衍射；使…分散；碾碎	vi. 衍射
 diffraction	7	di'frækʃәn	n. 衍射	[化] 衍射
 diffractive	10	di'fræktiv	a. 衍射的
 diffractometer	10	,difræk'tɔmitə	n. [光] 衍射计
 diffractometry	10	,difræk'tɔmitri	n. 衍射学；衍射测量
-diffracts	10	dɪ'frækt	vt. 衍射；使…分散；碾碎	vi. 衍射
+diffracts	9	dɪ'frækt	vt. 衍射；使…分散；碾碎	vi. 衍射
 diffrangible	10	di'frændʒәbәl	a. 可分解的, 可绕射的
 diffuse	6	di'fju:z	v. 散播, 传播	a. 散开的, 弥漫的
 diffuse-porous	10	di'fju:s'pɔ:rəs	a. (木材)散孔的[参较 ring-porous]
-diffused	8	di'fju:zd	a. 散布的, 扩散的；普及的
+diffused	6	di'fju:zd	a. 散布的, 扩散的；普及的
 diffusedly	10	- zidli	adv. 散布地, 普及地
 diffusedness	10	-zidnis	n. 散布, 普及
 diffusely	9		adv. 弥漫, 扩散, 散开, 冗长, 噜苏, 漫射, 向各个方向移动, 定义含糊
 diffuseness	10	dɪf'ju:snəs	漫射, 扩散
 diffuser	8	di'fju:zә(r)	n. 漫射体, 喷雾器, 扬声器纸盆, 传播者, 散布者	[计] 散射体
-diffuses	10	diˈfju:siz	v. （使光）模糊, 漫射, 漫散( diffuse的第三人称单数 ); （使）扩散; （使）弥漫; （使）传播
+diffuses	6	diˈfju:siz	v. （使光）模糊, 漫射, 漫散( diffuse的第三人称单数 ); （使）扩散; （使）弥漫; （使）传播
 diffusibility	10	di.fju:zә'biliti	n. 可被散播性, 传播可能性, 扩散性	[医] 扩散性, 扩散率
 diffusible	10	di'fju:zәbl	a. 可被散播的, 可被传播的, 扩散性的	[医] 可扩散的
 diffusibleness	10	dɪfju:zəbl'nəs	扩散能力
-diffusing	10	diˈfju:sɪŋ	v. （使光）模糊, 漫射, 漫散( diffuse的现在分词 ); （使）扩散; （使）弥漫; （使）传播
+diffusing	6	diˈfju:sɪŋ	v. （使光）模糊, 漫射, 漫散( diffuse的现在分词 ); （使）扩散; （使）弥漫; （使）传播
 diffusion	6	di'fju:ʒәn	n. 散播, 传播, 蔓延	[医] 扩散, 弥散, 漫射(光)
 diffusionism	10	dɪf'ju:ʒnɪzəm	弥漫说
 diffusionist	10	di'fju:ʒənist	n. 传流论者,(文化)传播论者
@@ -5876,24 +5876,24 @@ digermane	10	dai'dʒә:mein	乙锗烷
 digest	5	di'dʒest	n. 文摘	vi. 消化	vt. 消化, 理解	[计] 摘要
 digesta	10	dai'dʒestә	某些在消化的东西
 digestant	10	dai'dʒestәnt	n. 消化剂, 胃药	a. 消化的
-digested	9	daiˈdʒestid	v. 消化( digest的过去式和过去分词 ); 透彻了解
+digested	5	daiˈdʒestid	v. 消化( digest的过去式和过去分词 ); 透彻了解
 digestedly	10	di'dʒestidli	adv. digest的变形
 digester	8	di'dʒestә, dai-	n. 做摘要者, 蒸煮锅, 蒸煮器	[化] 浸煮器; 蒸煮器; 蒸煮罐; 蒸煮锅; 消化器; 熟化槽; 老化器
-digesters	10	dɪ'dʒestə	n. 做摘要者；助消化食品；汇编者；蒸炼器
+digesters	8	dɪ'dʒestə	n. 做摘要者；助消化食品；汇编者；蒸炼器
 digestibility	9	di.dʒestә'biliti	n. 消化率, 可消化性	[医] 可消化性
 digestible	7	di'dʒestәbl	a. 可消化的, 易消化的, 可摘要的	[医] 可消化的
 digestif	10	di:ʒes'ti:f	<法>n.(饭前或饭后喝的)助消化饮料, 消化剂
 digestion	5	di'dʒestʃәn	n. 消化力, 领悟	[化] 消化; 消化作用; 蒸煮; 蒸煮作用; 煮解; 浸提; 陈化
-digestions	10	daɪˈdʒestʃənz	n. 消化能力( digestion的复数形式 ); 消化, 领悟
+digestions	5	daɪˈdʒestʃənz	n. 消化能力( digestion的复数形式 ); 消化, 领悟
 digestive	6	di'dʒestiv	a. 消化的, 助消化的	n. 助消化药
 digestively	10	dɪd'ʒestɪvlɪ	在消化上
-digestives	10	daɪˈdʒestɪvz	n. 消化（食物）的( digestive的复数形式 )
-digests	10	daiˈdʒests	n. 摘要, 文摘, 汇编( digest的名词复数 )	v. 消化( digest的第三人称单数 ); 透彻了解
+digestives	6	daɪˈdʒestɪvz	n. 消化（食物）的( digestive的复数形式 )
+digests	5	daiˈdʒests	n. 摘要, 文摘, 汇编( digest的名词复数 )	v. 消化( digest的第三人称单数 ); 透彻了解
 diggable	10	'di^әbl	a. 可挖掘的
-digged	10	di^d	<古>dig的过去式
+digged	3	di^d	<古>dig的过去式	vt. 挖, 翻土, 发掘	vi. 挖掘	n. 挖掘
 digger	7	'digә	n. 挖掘者
-diggers	10	ˈdiɡəz	n. 挖掘者, 掘地兽( digger的名词复数 )
-digging	6	'digiŋ	n. 挖掘
+diggers	7	ˈdiɡəz	n. 挖掘者, 掘地兽( digger的名词复数 )
+digging	3	'digiŋ	n. 挖掘
 diggish	10	'di^iʃ	a. <儿><俚>呱呱叫的
 diggory	8		n. (Diggory)人名；(英、西)迪戈里	迪戈里
 diggy	10	'di^i	a. <俚>爱阴毒挖苦人的
@@ -5939,7 +5939,7 @@ digitization	8	.didʒitai'zeiʃәn. -ti'z-	n. 数字化, 数位化, 数码化
 digitize	7	'didʒitaiz	vt. 使成为数字, 使计数化, 使数字化	[计] 数字化
 digitized	7		a. 数字化的
 digitizer	9	'didʒitaizә	n. 数字转换器	[计] 数字化设备; 数字转换器
-digitizes	10	ˈdidʒitaiziz	v. 将资料数字化( digitize的第三人称单数 )
+digitizes	7	ˈdidʒitaiziz	v. 将资料数字化( digitize的第三人称单数 )
 digitol	10	'didʒitɔl	毛地黄酊
 digitonide	10	,didʒi'tәunaid	毛地黄皂苷化物
 digitorium	10	,didʒi'tɔ:riәm	n. 手提键盘, 无声钢琴
@@ -5955,11 +5955,11 @@ diglycol	10	dai'^laikɔl	二甘醇, 一缩二乙二醇
 diglycolamine	10	dai^li'kɔlæmi:n	二甘醇胺
 diglyme	10	dai'^laim	二甘醇二甲醚
 dignified	5	'dignifaid	a. 有尊严的, 高尚的
-dignifies	10	ˈdɪgnəˌfaɪz	v. 使显得威严( dignify的第三人称单数 ); 使高贵; 使显赫; 夸大
+dignifies	8	ˈdɪgnəˌfaɪz	v. 使显得威严( dignify的第三人称单数 ); 使高贵; 使显赫; 夸大
 dignify	8	'dignifai	vt. 增威严, 使高贵, 故作显贵
-dignifying	10	ˈdɪgnəˌfaɪŋ	v. 使显得威严( dignify的现在分词 ); 使高贵; 使显赫; 夸大
+dignifying	8	ˈdɪgnəˌfaɪŋ	v. 使显得威严( dignify的现在分词 ); 使高贵; 使显赫; 夸大
 dignitarial	10	,digni'teәriәl	a. 显贵的,要人的
-dignitaries	10	ˈdɪgnɪˌteri:z	n. 显要人物, 权贵( dignitary的名词复数 )
+dignitaries	6	ˈdɪgnɪˌteri:z	n. 显要人物, 权贵( dignitary的名词复数 )
 dignitary	6	'dignitәri	n. 高贵的人, 高官, 高僧, 要人
 dignity	4	'digniti	n. 尊严, 高贵	[法] 尊严, 高位, 高贵
 digonal	10	dai'^әunәl	二角(的), 对角的
@@ -5971,9 +5971,9 @@ digraph	10	'daigrɑ:f	n. 二合字母, 连字	[计] 有向图
 digraphic	10	dai'ɡræfik	a. digraph的变形
 digraphically	10	dai'ɡræfikəli	adv. digraph的变形
 digress	7	dai'gres	vi. 走向岔道, 离题, 扯到枝节上
-digressed	10	daɪˈgrest	v. 离题, 岔开话题( digress的过去式和过去分词 )
-digresses	10	daɪˈgresiz	v. 离题, 岔开话题( digress的第三人称单数 )
-digressing	10	daɪˈgresɪŋ	v. 离题, 岔开话题( digress的现在分词 )
+digressed	7	daɪˈgrest	v. 离题, 岔开话题( digress的过去式和过去分词 )
+digresses	7	daɪˈgresiz	v. 离题, 岔开话题( digress的第三人称单数 )
+digressing	7	daɪˈgresɪŋ	v. 离题, 岔开话题( digress的现在分词 )
 digression	7	dai'greʃәn	n. 离题, 扯到枝节上, 偏离
 digressional	10	dai'greʃənәl	a. 离题的, 枝节的
 digressionary	10	daɪɡ'reʃənərɪ	离开本题的
@@ -6021,7 +6021,7 @@ dik-dik	10	ˈdikdik	n. 犬羚（产于非洲东部）
 dikaryolization	10	dai,kæriәulai'zeiʃәn	双核形成
 dikaryon	10	dai'kæri,ɔn	双核
 dike	7	daik	n. 堤防	vt. 筑堤防护
-diked	10	daɪk	n. 堤防, 堤坝；障碍物；（英）壕沟	vt. 筑堤防护；开沟排水（等于dyke）	n. (Dike)人名；(英、西)戴克；(塞)迪凯
+diked	7	daɪk	n. 堤防, 堤坝；障碍物；（英）壕沟	vt. 筑堤防护；开沟排水（等于dyke）	n. (Dike)人名；(英、西)戴克；(塞)迪凯
 dikelet	10	'daiklit	小堤
 diker	10	'daikә	筑堤机[者]
 dikereeve	10	'daikri:v	n. (英国沼泽地区负责管理海堤、水闸、沟渠等的)水利管理官
@@ -6030,7 +6030,7 @@ diketoalcohol	10	dai,ki:tә'ælkәhɔl	二酮醇
 diketocoriolin	10	dai'ki:tәu'kɔ:riәlin	二酮革盖菌素
 diketopiperazine	10	dai,ki:tә,pai'perәzi:n	二酮哌嗪, 环缩二氨酸
 dikey	10	'daiki	a. <俚>搞女性同性恋的, 有搞女性同性恋特征的
-diking	10	'daikiŋ	筑堤, 围堤
+diking	7	'daikiŋ	筑堤, 围堤
 dikkop	10	'dikәp	n. <南非>[鸟]欧石■
 diktat	9	dik'tɑ:t	n. 勒令, 绝对命令
 dilabent	10	di'læbәnt	破裂开来
@@ -6039,8 +6039,8 @@ dilacerated	10	dɪ'læsəreɪt	vt. 把…撕开；撕毁
 dilacerating	10	dɪ'læsəreɪt	vt. 把…撕开；撕毁
 dilapidate	8	di'læpideit	v. (使)荒废, (使)毁坏
 dilapidated	6	di'læpideitid	a. 破坏的；荒废的, 要塌似的
-dilapidates	10	dɪˈlæpɪˌdeɪtɪdz	v. 残破的, 破烂的, 失修的( dilapidated的现在分词 )
-dilapidating	10	dɪˈlæpɪˌdeɪtɪdɪŋ	v. 残破的, 破烂的, 失修的( dilapidated的过去分词 )
+dilapidates	8	dɪˈlæpɪˌdeɪtɪdz	v. 残破的, 破烂的, 失修的( dilapidated的现在分词 )
+dilapidating	8	dɪˈlæpɪˌdeɪtɪdɪŋ	v. 残破的, 破烂的, 失修的( dilapidated的过去分词 )
 dilapidation	8	di.læpi'deiʃәn	n. 荒废, 破损, 崩塌	[法] 倒塌, 毁坏
 dilapidator	10	di'læpideitә(r)	n. 损坏者, 浪费者
 dilatability	10	dai.leitә'biliti	n. 膨胀性	[化] 伸缩度
@@ -6050,10 +6050,10 @@ dilatant	10	dai'leitәnt, di-	a. 膨胀的, 扩张的	[机] 膨胀物
 dilatate	10	dai'leiteit	膨胀的
 dilatation	8	,dailei'teiʃәn	n. 膨胀, 扩张术, 扩张(症), 扩大, 铺张, 详述	[计] 膨胀, 扩张
 dilate	7	dai'leit	vi. 扩大, 详述, 膨胀	vt. 使膨胀
-dilated	8	dai'leitid. di-	a. 扩大的；加宽的；膨胀的
+dilated	7	dai'leitid. di-	a. 扩大的；加宽的；膨胀的
 dilater	10	dai'leitә(r),di-	n. (=dilator)[医]扩张器, [解]扩张肌
-dilates	10	daɪˈleɪts	v. （使某物）扩大, 膨胀, 张大( dilate的第三人称单数 )
-dilating	10	daɪˈleɪtɪŋ	v. （使某物）扩大, 膨胀, 张大( dilate的现在分词 )
+dilates	7	daɪˈleɪts	v. （使某物）扩大, 膨胀, 张大( dilate的第三人称单数 )
+dilating	7	daɪˈleɪtɪŋ	v. （使某物）扩大, 膨胀, 张大( dilate的现在分词 )
 dilation	8	dai'leiʃәn	n. 膨胀, 扩张术, 扩张(症), 扩大, 铺张, 详述	[医] 扩张, 扩张术
 dilative	10	dai'leitiv,di-	a. 膨胀的, 膨胀性的,有扩张作用的
 dilatometer	10	dilә'tɒmitә	n. 膨胀计	[化] 膨胀计
@@ -6066,12 +6066,12 @@ dilaurin	10	dilә'juәrin	二月桂精, 甘油桂酸酯
 dild	10	dild	(=diluted)稀释的
 dildo	8	dildәu	n. 人造阴茎
 dilemma	4	di'lemә	n. 困境, (进退两难的)窘境
-dilemmas	10	dɪ'leməz	n. 左右为难( dilemma的复数形式 ); 窘境, 困境
+dilemmas	4	dɪ'leməz	n. 左右为难( dilemma的复数形式 ); 窘境, 困境
 dilemmatic	10	dɪle'mætɪk	a. 左右为难的, 两端论法的
 dilettante	8	dili'tænti	n. 业余爱好者	a. 外行的, 浅薄的
 dilettanteish	10	,dili'tæntiiʃ	a. = dilettantish
 dilettanteism	10	,dili'tæntiizəm	n. 浅薄涉猎
-dilettantes	10	,dɪlɪ'tænteɪ; -tɪ	n. 业余爱好者；一知半解者	a. 浅薄的；业余艺术爱好的	vi. （在艺术、科学等方面）浅尝辄止
+dilettantes	8	,dɪlɪ'tænteɪ; -tɪ	n. 业余爱好者；一知半解者	a. 浅薄的；业余艺术爱好的	vi. （在艺术、科学等方面）浅尝辄止
 dilettanti	@dilettante
 dilettantish	10	,dili'tæntiʃ	a. (在艺术、科学等方面)半吊子的,半瓶醋似的,一知半解的,浅薄的, 业余爱好的
 dilettantism	10	.dili'tæntisәm	n. 业余的艺术爱好；浅薄涉猎；浅涉文艺
@@ -6096,10 +6096,10 @@ dillydally	10	'dilidæli	vi. 磨蹭
 dillydallying	10	'dɪlɪdælɪ	vi. 磨蹭
 diluent	10	'diljuәnt	a. 冲淡的, 稀释的	n. 稀释液, 冲淡剂
 dilute	5	dai'lju:t	vt. 冲淡, 稀释	a. 淡的, 稀释的
-diluted	7	dai'lju:tid. di-	a. 稀释的；无力的
+diluted	5	dai'lju:tid. di-	a. 稀释的；无力的
 dilutee	10	.dilju:'ti:	n. 非熟练工人
-dilutes	10	daiˈlju:ts	v. 稀释, 冲淡( dilute的第三人称单数 ); 削弱, 使降低效果
-diluting	10	daiˈlju:tɪŋ	v. 稀释, 冲淡( dilute的现在分词 ); 削弱, 使降低效果
+dilutes	5	daiˈlju:ts	v. 稀释, 冲淡( dilute的第三人称单数 ); 削弱, 使降低效果
+diluting	5	daiˈlju:tɪŋ	v. 稀释, 冲淡( dilute的现在分词 ); 削弱, 使降低效果
 dilution	6	dai'lju:ʃәn, di'l-	n. 冲淡, 淡度, 稀度, 稀释物, 冲淡物, 稀释	[计] 稀释度的
 dilutor	10	dai'lju:tә(r),di-	v. 冲淡, 变淡, 变弱, 稀释	a. 淡的, 弱的, 稀释的
 diluvia	10	dai'lu:vjә	diluvium 的复数
@@ -6138,7 +6138,7 @@ dimercurammonium	10	,daimә,kjurә'mәuniәm	汞氮基
 dimerise	10	'daimə,raiz	vt.,vi. [主英国英语]=dimerize
 dimerism	10	'dimә,rizәm	二聚性
 dimerous	10	'dimәrәs	a. 由两部分组成的	[医] 二部组成的
-dimes	10	daimz	n. （美国、加拿大的）10分铸币( dime的复数形式 )
+dimes	5	daimz	n. （美国、加拿大的）10分铸币( dime的复数形式 )
 dimetalation	10	dai,metә'leiʃәn	二金属取代作用
 dimeter	10	'dimәtә	n. 二韵脚, 二步格诗行
 dimethachlon	10	dimi'θæklɔn	[有化]纹枯利
@@ -6166,10 +6166,10 @@ dimidius	10	di'midiәs	半(长)的
 dimin	10	'dɪmɪn	abbr. diminish 减少; diminishing 减少; diminution 减少; diminished 减少的
 diminish	3	di'miniʃ	v. (使)减少, (使)变小
 diminishable	10	di'miniʃәbl	a. 可缩减的, 可削弱的
-diminished	6	di'miniʃt	a. 减退了的；减弱的
+diminished	3	di'miniʃt	a. 减退了的；减弱的
 diminisher	10	di'miniʃә	减光器, 减声器
-diminishes	10	diˈminiʃiz	v. （使）减少, 缩小( diminish的第三人称单数 ); 减弱…的权势
-diminishing	6	di'miniʃiŋ	v. 减少；衰减；递减；削弱…的权势（diminish的现在分词）
+diminishes	3	diˈminiʃiz	v. （使）减少, 缩小( diminish的第三人称单数 ); 减弱…的权势
+diminishing	3	di'miniʃiŋ	v. 减少；衰减；递减；削弱…的权势（diminish的现在分词）
 diminishingly	10	di'miniʃiŋli	adv. 逐渐减小地
 diminishment	8		缩减（diminish的变体）	贬低（diminish的变体）
 diminuendo	9	di,minju'endәu	n. [乐]渐弱演奏(部分)	a. [乐]渐弱的	adv. [乐]渐弱地
@@ -6188,12 +6188,12 @@ dimity	8	'dimiti	n. 麻纱
 dimixis	10	dai'miksis	两型核融合
 dimly	6	'dimli	adv. 微暗, 朦胧
 dimmable	10	'dɪmmeɪbl	a. 阴暗的, 昏暗的, 不明亮的
-dimmed	9		a. 无效的；暗灰色的
+dimmed	4		a. 无效的；暗灰色的
 dimmedness	10	'dimәdnis	暗淡、模糊的性质或状态
-dimmer	8	'dimә	n. 调光器	[化] 衰减器
-dimmers	10	ˈdiməz	n. 调光器( dimmer的复数形式 )
-dimmest	10	'dɪmɪst	a. 最迟钝的; 暗淡的( dim的最高级 ); 不光明的; 看不清的; （性质和特征上）不显著的
-dimming	8	'dimiŋ	n. 调光；变暗
+dimmer	4	'dimә	n. 调光器	[化] 衰减器
+dimmers	4	ˈdiməz	n. 调光器( dimmer的复数形式 )	n. 调光器	[化] 衰减器
+dimmest	4	'dɪmɪst	a. 最迟钝的; 暗淡的( dim的最高级 ); 不光明的; 看不清的; （性质和特征上）不显著的
+dimming	4	'dimiŋ	n. 调光；变暗
 dimmish	10	'dimiʃ	a. 暗淡的, 朦胧的
 dimness	8	'dimnis	n. 微暗, 不清楚
 dimolecular	10	,daimәu'lekjulә	双分子的
@@ -6209,14 +6209,14 @@ dimorphous	10	dai'mɔ:fәs	a. (=dimorphic)二态的
 dimout	10	'dimaut	n. 半灯火管制
 dimple	7	'dimpl	n. 酒窝, 涟漪	vt. 使起涟漪
 dimpled	7	ˈdɪmpld	a. （脸上）带酒窝的, 有笑靥的
-dimples	10	'dɪmplz	n. 酒窝, 笑窝( dimple的名词复数 )
-dimpling	10	'dimpliŋ	造窝
+dimples	7	'dɪmplz	n. 酒窝, 笑窝( dimple的名词复数 )
+dimpling	7	'dimpliŋ	造窝
 dimply	10	'dimpli	a. 有酒窝的, 有凹处的
-dims	10	'dɪmz	v. （使）变暗淡( dim的第三人称单数 ); （使）变模糊; （使）减弱; 变淡漠
+dims	4	'dɪmz	v. （使）变暗淡( dim的第三人称单数 ); （使）变模糊; （使）减弱; 变淡漠
 dimsighted	10	'dim'saitid	a. 视力差的, 缺乏洞察力的
 dimwit	9	'dimwit	n. 傻瓜
-dimwits	10	ˈdɪmˌwɪts	n. 傻瓜( dimwit的复数形式 )
-dimwitted	10	'dimwitid	a. <口>笨的,傻的
+dimwits	9	ˈdɪmˌwɪts	n. 傻瓜( dimwit的复数形式 )	n. 傻瓜
+dimwitted	9	'dimwitid	a. <口>笨的,傻的
 dimyarian	10	daɪm'jeərɪən	双柱[的]
 dimyrcene	10	dai'mә:si:n	二聚月桂烯
 din	6	din	n. 喧嚣	v. 絮絮不休地说, 喧闹
@@ -6231,8 +6231,8 @@ dinaphthyl	10	dai'næfθil	二萘(基)
 dinaphthylamine	10	,dainæfθi'læmi:n	二萘胺
 dinar	7	di'nɑ:	n. 第纳尔(南斯拉夫、伊拉克的货币单位)
 dinarchy	10	'dinɑ:ki	n. =duarchy
-dinars	10	diˈnɑ:z	n. 第纳尔（南斯拉夫、伊拉克及阿尔及利亚等国的货币单位）( dinar的复数形式 )
-dinas	10	'di:nәs	砂石, 硅石
+dinars	7	diˈnɑ:z	n. 第纳尔（南斯拉夫、伊拉克及阿尔及利亚等国的货币单位）( dinar的复数形式 )
+dinas	9	'di:nәs	砂石, 硅石
 dinch	10	dintʃ	v. 掐灭
 dindle	10	'dindl, 'dinl	n. 震颤, 震动	v. (使)震颤
 dine	5	dain	vi. 用正餐, 进餐	vt. 宴请
@@ -6241,13 +6241,13 @@ dine forth	5		上外面吃饭,在外面用膳
 dine in	5	dain in	在家吃饭
 dine out	5		外出吃饭
 dine with	5		和某人一起用餐
-dined	10	daind	v. 吃饭, 进餐( dine的过去式和过去分词 ); 设宴款待, 请客
+dined	5	daind	v. 吃饭, 进餐( dine的过去式和过去分词 ); 设宴款待, 请客
 diner	4	'dainә	n. 用餐者
 diner-out	10	'daɪnər'aʊt	n. 应酬多的人
 dinero	8	di'neәrәu	n. <美口>钱
 dinerout	10	'dainәraut	n. 在外就餐者, 饭局应酬多的人
-diners	10	ˈdainəz	n. 用餐者( diner的复数形式 )
-dines	10	dainz	v. 吃饭, 进餐( dine的第三人称单数 ); 设宴款待, 请客
+diners	4	ˈdainəz	n. 用餐者( diner的复数形式 )	n. 用餐者
+dines	5	dainz	v. 吃饭, 进餐( dine的第三人称单数 ); 设宴款待, 请客
 dinette	8	dai'net	n. 小吃饭间
 dineutron	10	dai'nju:trɒn	n. 双中子
 dinex	10	'daineks	消螨酚, 二硝环已酚
@@ -6261,17 +6261,17 @@ dinge	10	dindʒ	n. 黑人
 dinged	10	dɪŋ	vi. 响；执拗地讲	vt. 反复地说给人家听	n. 钟声	n. (Ding)人名；(英、德、缅)丁
 dinger	10	diŋə	n. 全垒打	n. (Dinger)人名；(英、德)丁格
 dingey	10	'dɪŋɡɪ	小艇；舢板；飞行救筏
-dinghies	10	ˈdɪŋi:z	n. 无篷小船, 小艇( dinghy的复数形式 ); 橡皮艇救生船
+dinghies	5	ˈdɪŋi:z	n. 无篷小船, 小艇( dinghy的复数形式 ); 橡皮艇救生船
 dinghy	5	'diŋ^i,'diŋi	n. 小船, 橡皮筏, 小艇
-dingier	10	ˈdɪŋi:ə	a. 暗淡的, 乏味的( dingy的比较级 ); 肮脏的
+dingier	6	ˈdɪŋi:ə	a. 暗淡的, 乏味的( dingy的比较级 ); 肮脏的
 dingily	10	'dindʒili	adv. 暗淡地, 邋塌地
 dinginess	10	'dindʒinis	n. 暗淡, 肮脏
-dinging	10	'dɪnɡɪŋ	单层粗抹灰, 一次抹面, 钩缝
+dinging	8	'dɪnɡɪŋ	单层粗抹灰, 一次抹面, 钩缝
 dingle	9	'diŋgl	n. 小峡谷, 幽谷	vi. 发叮当声, 发抖
 dingo	8	'diŋgәu	n. 澳洲野犬
 dingoes	10	ˈdɪŋgəʊz	n. 澳洲的一种野狗( dingo的复数形式 )
 dingot	10	'diŋ^әt	直熔锭
-dings	10	'dɪŋz	板材的弯折
+dings	8	'dɪŋz	板材的弯折
 dingus	10	'diŋ^әs	n. 小装置, 小机件
 dingwall	8		丁沃尔
 dingy	6	'diŋdʒi	a. 暗淡的, 昏暗的, 邋遢的
@@ -6314,7 +6314,7 @@ dinner theater	2		餐馆剧院（餐后有戏剧表演）
 dinner theatre	2		(在就餐时或餐后可看戏的)看戏饭店，餐馆剧院，餐厅剧场，筵席演出餐馆(设宴期间或结束后安排演出的餐馆)
 dinner time	2	ˈdinə taim	吃饭时间
 dinner-party	10	'dɪnərp'ɑ:tɪ	n. 宴会
-dinners	10	ˈdinəz	n. 正餐, 主餐( dinner的复数形式 ); 宴会
+dinners	2	ˈdinəz	n. 正餐, 主餐( dinner的复数形式 ); 宴会
 dinnertime	7	'dɪnərtaɪm	n. 正餐时间
 dinnerware	8	'dinәwєә	n. 整套餐具
 dino	8	'di:nәu	n. 意大利人, 流浪汉
@@ -6329,7 +6329,7 @@ dinornis	10	dai'nɔ:nis	恐鸟
 dinosaur	4	'dainәsɒ:	n. 恐龙
 dinosaurian	10	dainә'sɒ:riәn	a. 恐龙的	n. 恐龙
 dinosauric	10	,dɑinә'sɔ:rik	a. 恐龙般大的, 庞大的
-dinosaurs	10	'daɪnəsɔ:z	n. <生>恐龙( dinosaur的复数形式 ); 守旧落伍的人, 过时落后的东西
+dinosaurs	4	'daɪnəsɔ:z	n. <生>恐龙( dinosaur的复数形式 ); 守旧落伍的人, 过时落后的东西
 dinoseb	10	dai'nɔseb	n. [农药] 地乐酚（等于2, 4-dinitro-b-sec-bytylphenol）
 dinosein	10	'dainәsiin	气爆震源
 dinoterbon	10	,dainә'tә:bәn	硝丁酯
@@ -6337,14 +6337,14 @@ dinothere	10	'dainәθiә	n. 凶猛兽
 dinotherium	10	,dainәu'θiәriәm	n. (=dinothere) [古生物]恐兽
 dinoxanthin	10	,dainәk'sænθin	甲藻黄素
 dint	7	diŋt	n. 凹痕, 作用	vt. 打击出凹痕
-dinted	10	dɪnt	n. 凹痕	vt. 击出凹痕
+dinted	7	dɪnt	n. 凹痕	vt. 击出凹痕
 dintheader	10	'dint,hedә	巷道掘进机
-dinting	10	'dintiŋ	卧底, 到底
+dinting	7	'dintiŋ	卧底, 到底
 dinuclear	10	dai'njukliә	两核的, 两环的
 dinucleon	10	dai'njukliɔn	双核子
 diocesan	6	dai'ɒsisәn	a. 主教管区的	n. 教区主教
 diocese	5	'daiәsis	n. 主教教区
-dioceses	10	ˈdaɪəsi:z	n. 主教管区, 教区( diocese的名词复数 )
+dioceses	5	ˈdaɪəsi:z	n. 主教管区, 教区( diocese的名词复数 )
 diocletian	9		n. (Diocletian)人名；(245-约316)戴克里先〈意〉罗马皇帝。
 diocoel	10	'daiәsi:l	第三脑室
 diocroma	10	,daiә'krәumә	锆石
@@ -6407,7 +6407,7 @@ dioxathion	10	,dai'ɔksæθiɔn	敌杀磷, 二恶磷
 dioxide	4	dai'ɒksaid	n. 二氧化物	[医] 二氧化物
 dioxin	7	dai'ɔksin	n. [化]二氧(杂)芑
 dioxindole	10	dai'ɔksindɔl	二氧吲哚
-dioxins	10	da'ɪɒksɪnz	n. 二氧（杂）芑( dioxin的复数形式 )
+dioxins	7	da'ɪɒksɪnz	n. 二氧（杂）芑( dioxin的复数形式 )	n. [化]二氧(杂)芑
 dioxolane	10	dai'ɔksәlein	二恶茂烷, 二氧戊环
 dioxopiperidine	10	,dai,ɔksәu,pi'peridi:n	二氧代哌啶, 哌啶二酮
 dioxydichloride	10	,dai,ɔksidi'klɔ:raid	二氯二氧化物
@@ -6462,7 +6462,7 @@ diphthongizes	10	'difθɔŋɡaiz	vt. 使双重元音化；读作双元音	vi. �
 diphthongizing	10	'difθɔŋɡaiz	vt. 使双重元音化；读作双元音	vi. 变为双元音
 diphthongoid	10	'difθɔŋ^ɔid	准二合元音
 diphthongoidal	10	difθɔŋ'^ɔidәl	准二合元音的
-diphthongs	10	ˈdɪfˌθɔ:ŋz	n. 双元音( diphthong的复数形式 )
+diphthongs	8	ˈdɪfˌθɔ:ŋz	n. 双元音( diphthong的复数形式 )	n. 二合元音, 复合元音, 元音连字	[电] 二重母音
 diphycercy	10	'difisә:si	原形尾型
 diphyletic	10	,daifai'letik	a. 来自二个祖先的,二源的
 diphyodont	10	dai'faiә,dɔnt, di'fiә-	n. 双套牙哺乳动物	a. 双套牙(列)的
@@ -6519,7 +6519,7 @@ diploma mill	4	diˈpləumə mil	<美口>文凭工厂, 野鸡大学
 diplomacy	4	di'plәumәsi	n. 外交, 外交手腕, 交际手段	[法] 外交, 外交手腕, 权谋
 diplomaed	10	di'plәjmәd	a. 持有文凭的, 持有执照的
 diplomaism	10	di'plәjmәizәm	n. 文凭主义, 文凭至上
-diplomas	8		pl. 公文, 文书, 执照, 特许证, 毕业文凭, 学位证书, 奖状
+diplomas	4		pl. 公文, 文书, 执照, 特许证, 毕业文凭, 学位证书, 奖状
 diplomat	4	'diplәmæt	n. 外交官, 有外交手腕的人	[法] 外交家, 外交官, 有权谋的人
 diplomata	10	di'plәjmәtә	pl. 公文, 文书, 执照, 特许证, 毕业文凭, 学位证书, 奖状
 diplomate	9	'diplәmeit	n. (持有资格证书的)医师	[医] 有文凭者
@@ -6532,7 +6532,7 @@ diplomatise	10	di'plәjmәtaiz	vt.vi. 施展外交手腕, 做外交工作
 diplomatism	10	di'plәjmәtizәm	n. (=diplomacy)外交, 外交手段
 diplomatist	10	di'plәumәtist	n. 外交家, 有外交手腕的人, 外交官	[法] 外交官, 外交家, 有外交手腕的人
 diplomatize	10	di'plәjmәtaiz	vt.vi. 施展外交手腕, 做外交工作
-diplomats	10	'dɪpləmæts	n. 外交官( diplomat的复数形式 ); 有手腕的人, 善于交际的人
+diplomats	4	'dɪpləmæts	n. 外交官( diplomat的复数形式 ); 有手腕的人, 善于交际的人
 diplomellituria	10	,diplә,meli'tjuәriә	复性糖尿, 双糖尿
 diplomonoecious	10	diplә,mɔnә'i:siәs	二倍体两性同体的
 diplomycelium	10	diplә,mai'si:liәm	二倍体菌丝体
@@ -6580,11 +6580,11 @@ dipodic	10	dai'pɔdik	a. dipody的变形
 dipody	10	'dipәdi	n. (韵律学中的)二音步, 二音步诗行
 dipolar	9	dai'pәulә	a. 偶极的, 两极的	[医] 偶极的, 两极的
 dipole	8	'daipәul	n. 双极子, 偶极	[化] 偶极
-dipped	9	'dɪpt	v. 浸( dip的过去式和过去分词 ); （把烛芯浸在融蜡里）制造（蜡烛）; 把（汽车前灯）的远光调为近光; 洗药水浴
+dipped	4	'dɪpt	v. 浸( dip的过去式和过去分词 ); （把烛芯浸在融蜡里）制造（蜡烛）; 把（汽车前灯）的远光调为近光; 洗药水浴
 dipper	8	'dipә	n. 显影液槽, 浸礼会教友, 浸染工, 北斗七星	[机] 杓
 dipperful	10	'dipәfjl	n. 一勺的容量
-dippers	10	'dipəz	n. 长柄勺（dipper的复数）
-dipping	7	'dipiŋ	[计] 浸渍	[化] 浸渍; 浸泡
+dippers	8	'dipəz	n. 长柄勺（dipper的复数）	n. 显影液槽, 浸礼会教友, 浸染工, 北斗七星	[机] 杓
+dipping	4	'dipiŋ	[计] 浸渍	[化] 浸渍; 浸泡
 dippoldism	10	di'pɔldizәm	鞭挞, 鞭打
 dippy	9	'dipi	a. 脑筋不正常的, 昏头昏脑的
 dipropalin	10	daiprәu'pælin	胺乐果
@@ -6608,7 +6608,7 @@ dipsophobia	10	,dipsәu'fәubiә	n. 惧酒症, 恐饮症
 dipsorrhexia	10	,dipsә'eksiә	慢性醇中毒
 dipsotherapy	10	,dipsәu'θerәpi	节饮疗法, 限饮疗法
 dipstick	8	'dipstik	n. 量油尺
-dipsticks	10	ˈdipstiks	n. 量油计( dipstick的复数形式 )
+dipsticks	8	ˈdipstiks	n. 量油计( dipstick的复数形式 )	n. 量油尺
 dipsy	10	'dipsi	(=dipsey) adj.深海的
 dipsydoodle	10	,dipsi'du:dl	[俚]大幅度波动
 dipt	10	dipt	<古>dip的过去式和过去分词
@@ -6652,7 +6652,7 @@ direct discourse	3	diˈrekt ˈdiskɔ:s	直接引语
 direct distributor	4		直销商
 direct effort against	1		竭力反对…
 direct flight	2	diˈrekt flait	n. 直航：飞行于两地之间，经停一个或以上机场，但不更换航班号或飞行器的航班
-direct lighting	3	diˈrekt ˈlaɪtɪŋ	直接照明
+direct lighting	1	diˈrekt ˈlaɪtɪŋ	直接照明
 direct loan	2	diˈrekt ləun	直接贷款
 direct mail	3	diˈrekt meil	n. 直接邮件, 直接邮寄广告
 direct marketing	2	diˈrekt ˈmɑ:kɪtɪŋ	直接行销, 直接营销
@@ -6666,10 +6666,10 @@ direct tide	3	diˈrekt taid	直接潮汐
 direct variation	2	diˈrekt ˌveərɪˈeɪʃ(ə)n	正变分
 direct-drive	10	dɪ'rektdr'aɪv	直接激励
 direct-reading	10	dɪ'rektr'edɪŋ	直读式
-directed	7	di'rektid. dai-	a. 定向的；经指导的；被控制的
+directed	1	di'rektid. dai-	a. 定向的；经指导的；被控制的
 directee	10	dɪrek'ti:	受指导者，受指挥者
 directer	10	di'rektə; dai-	n. =director
-directing	8		[经] 指示
+directing	1		[经] 指示
 direction	1	di'rekʃәn	n. 方向, 指导, 趋势	[计] 方向; 流向
 direction key	2		方向键
 directional	6	di'rekʃәnәl	a. 方向的
@@ -6678,7 +6678,7 @@ directionally	9	dɪ'rekʃənəlɪ	adv. directional的变形
 directionless	8	dəˈrekʃnləs	a. 漫无目的的；无目标的；无计划的
 directive	3	di'rektiv	a. 指导的, 指挥的, 方向的	n. 指令	[计] 指令; 命令
 directiveness	10	dɪ'rektɪvnəs	趋向或趋势的确定（性）
-directives	10	dɪˈrektɪvz	n. 正式的指示, 官方的指示, 指令( directive的复数形式 )
+directives	3	dɪˈrektɪvz	n. 正式的指示, 官方的指示, 指令( directive的复数形式 )
 directly	2	di'rektli, dai'rektli	adv. 径直地, 直接地, 直率地, 正好地, 直截了当地, (非正式)立即, 马上	conj. 一...(就...), 一当...就...	[计] 直接的
 directly proportional	4	diˈrektli prəˈpɔ:ʃənəl	直接比例的
 directness	7	di'rektnis	n. 笔直, 率直
@@ -6686,14 +6686,14 @@ director	1	di'rektә	n. 主管, 导演, 董事	[计] 寻向偶极子; 指挥仪
 director general	1	diˈrektə ˈdʒenərəl	局长, 处长
 director-general	10	diˈrektə ˈdʒenərəl	n. 署长, 局长, 主任
 directorate	6	di'rektәrit	n. 理事之职务, 董事会, 理事会	[经] 董事会
-directorates	10	diˈrektərits	n. 主管的职位或职务( directorate的复数形式 ); 导演的职位或职务; 董事会; 理事会
+directorates	6	diˈrektərits	n. 主管的职位或职务( directorate的复数形式 ); 导演的职位或职务; 董事会; 理事会
 directorial	7	di.rek'tɒ:riәl	a. 指挥的, 管理的, 主管的
 directorship	7	di'rektәʃip	n. 管理者的职位
 directory	3	di'rektәri	n. 目录, 工商名录, 指南	[计] 目录
 directress	10	di'rektris	n. 女主管, 女导演, 女董事
 directrice	10	dɪ'rektraɪs	n. 女指挥, 女董事
 directrix	10	di'rektriks, dai-	n. 准线	[计] 准线
-directs	10	diˈrekts	v. （用建议、指示、有益的情报等）指导( direct的第三人称单数 ); 导演（戏剧或电影）; 指示方向; 把…对准（某方向
+directs	1	diˈrekts	v. （用建议、指示、有益的情报等）指导( direct的第三人称单数 ); 导演（戏剧或电影）; 指示方向; 把…对准（某方向
 direful	10	'daiәful	a. 可怕的, 悲惨的
 direfully	10	'daɪəfəlɪ	adv. 可怕地, 悲惨地
 direfulness	10	ˊdaiәfulnis	n. 可怕;悲惨
@@ -6703,7 +6703,7 @@ diresorcinol	10	dai,resɔ:'sainɔl	联间苯二酚
 direttissima	10	,dirә'tisimә	n. [体](登山运动中的)陡峭攀登
 dirge	8	dә:dʒ	n. 挽歌, 哀乐
 dirgeful	10	'də:dʒəfəl	a. =mournful
-dirges	10	dɜ:dʒz	n. 挽歌( dirge的复数形式 ); 忧伤的歌, 哀歌
+dirges	8	dɜ:dʒz	n. 挽歌( dirge的复数形式 ); 忧伤的歌, 哀歌
 dirham	10	diә'hæm	n. 迪拉姆(摩洛哥、阿联酋、埃及等国之货币单位)
 dirhinic	10	dai'rainik	二鼻腔的
 dirhinus	10	dai'rainәs	(=dirhynus)双鼻(畸形)
@@ -6729,8 +6729,8 @@ dirt track	3	də:t træk	煤渣跑道
 dirt-cheap	10	'dɜ:ttʃ'i:p	adj. 毫无价值的，贱如粪土的	adv. 非常便宜地
 dirt-poor	10	'd\\\\:t'pjә(r)	a. 非常穷困的
 dirtbag	9	dɜ:t'bæɡ	n. 人渣
-dirtied	10	ˈdə:tid	v. 弄脏( dirty的过去式和过去分词 )
-dirties	10	ˈdə:tiz	v. 弄脏( dirty的第三人称单数 )
+dirtied	3	ˈdə:tid	v. 弄脏( dirty的过去式和过去分词 )	a. 肮脏的, 卑鄙的	vt. 弄脏	vi. 变脏
+dirties	3	ˈdə:tiz	v. 弄脏( dirty的第三人称单数 )	a. 肮脏的, 卑鄙的	vt. 弄脏	vi. 变脏
 dirtily	10	'dә:tili	adv. 龌龊地, 下贱地, 卑陋地
 dirtiness	9	'dә:tinis	n. 污秽, 肮脏
 dirtman	10	'də:tmən	n. =groundman
@@ -6751,24 +6751,24 @@ dirty war	3		污秽战争，肮脏战争（电影名）
 dirty weekend	3	ˈdə:ti ˌwi:kˈend	n. 和情人一起度过的周末
 dirty word	3	ˈdə:ti wə:d	下流字, 禁忌字眼, 难听字眼; 脏字
 dirty-minded	10	dj:'də:ti,maindid	a. 满脑子淫邪念头的, 满肚子男盗女娼的, 灵魂肮脏的
-dirtying	10	ˈdə:tiŋ	v. 弄脏( dirty的现在分词 )
-dis	8	dis	n. 狄斯(阴间的神), 阴间, 冥府
+dirtying	3	ˈdə:tiŋ	v. 弄脏( dirty的现在分词 )	a. 肮脏的, 卑鄙的	vt. 弄脏	vi. 变脏
+dis	4	dis	n. 狄斯(阴间的神), 阴间, 冥府
 dis-associate	10	dɪsə'səʊʃɪeɪt; -sɪ-	vt. 使分离（过去式disassociated, 过去分词disassociated, 现在分词disassociating
 dis-benefit	10	dɪs'benɪfɪt	n. 无益, 不利
 dis-economy	10	dɪsɪ'kɒnəmɪ	n. 不经济；经营管理失当；成本的增加
 disa	9		abbr. Defense Information System Agency 国防信息系统局; Defense Informa
-disabilities	10	ˌdisəˈbilitiz	n. 无能力( disability的名词复数 ); 无力; 残疾; 伤残
+disabilities	3	ˌdisəˈbilitiz	n. 无能力( disability的名词复数 ); 无力; 残疾; 伤残
 disability	3	disә'biliti	n. 无力, 无能, 残疾	[医] 劳动能力丧失, 病废
 disability benefit	3	ˌdisəˈbiliti ˈbenifit	伤残补助
 disable	6	dis'eibl	vt. 使失去能力, 使残废, (律)使无资格	[计] 使无效, 禁止, 关闭
 disabled	3	dis'eibld	a. 残废的, 有缺陷的, 失效的	[计] 失效的
 disablement	7	di'seiblmәnt	[医] 残废, 无能
-disables	10	disˈeiblz	v. 使无能力( disable的第三人称单数 ); 使残废; 使伤残; 使无效
-disabling	7		[计] 禁止的
+disables	6	disˈeiblz	v. 使无能力( disable的第三人称单数 ); 使残废; 使伤残; 使无效
+disabling	6		[计] 禁止的
 disabuse	8	.disә'bju:z	vt. 解迷惑, 使省悟
-disabused	10	ˌdɪsəˈbju:zd	v. 去除…的错误想法( disabuse的过去式和过去分词 ); 使醒悟
-disabuses	10	ˌdɪsəˈbju:ziz	v. 去除…的错误想法( disabuse的第三人称单数 ); 使醒悟
-disabusing	10	ˌdɪsəˈbju:zɪŋ	v. 去除…的错误想法( disabuse的现在分词 ); 使醒悟
+disabused	8	ˌdɪsəˈbju:zd	v. 去除…的错误想法( disabuse的过去式和过去分词 ); 使醒悟
+disabuses	8	ˌdɪsəˈbju:ziz	v. 去除…的错误想法( disabuse的第三人称单数 ); 使醒悟
+disabusing	8	ˌdɪsəˈbju:zɪŋ	v. 去除…的错误想法( disabuse的现在分词 ); 使醒悟
 disaccharose	10	dai'sækәrәus	n. (=disaccharide)[化]二醣类
 disaccord	10	.disә'kɒ:d	vi. 不一致, 不和谐	n. 不一致, 不同意, 不和
 disaccredit	10	'disә'kredit	vt. 对...不再信任, 撤销对...的授权, 撤销对...的委托
@@ -6779,9 +6779,9 @@ disacquaintance	10	disә'kweintәns	生疏或分离
 disadapt	10	,disә'dæpt	v. 使不适应
 disadjust	10	disә'dʒʌst	失调的
 disadvantage	3	.disәd'vɑ:ntidʒ	n. 缺点, 不利, 坏处
-disadvantaged	5	disәd'vɑ:ntidʒ	a. 社会地位低下的, 生活条件差的, 被剥夺了基本权利的	[法] 被剥夺了基本权力的, 生活条件差的
+disadvantaged	3	disәd'vɑ:ntidʒ	a. 社会地位低下的, 生活条件差的, 被剥夺了基本权利的	[法] 被剥夺了基本权力的, 生活条件差的
 disadvantageous	7	,disædvɑ:n'teidʒәs	a. 不利的, 蔑视的, 贬抑的
-disadvantages	10	ˌdisədˈvɑ:ntidʒz	n. 不利, 劣势, 短处( disadvantage的名词复数 )
+disadvantages	3	ˌdisədˈvɑ:ntidʒz	n. 不利, 劣势, 短处( disadvantage的名词复数 )
 disadvise	10	'dɪsədvaɪz	v. 劝止, 劝阻（某人做某事）
 disaffect	8	.disә'fekt	vt. 使疏远, 使不忠, 使不满意
 disaffected	7	.disә'fektid	a. 不满的, 不忠的, 疏远的
@@ -6800,7 +6800,7 @@ disafforestment	8	dɪsəfɒ'restmənt	n. 滥伐森林的行为
 disafforests	10	,dɪsə'fɒrɪst	vt. 砍伐森林
 disagglomeration	10	disә,^lɔmә'reiʃәn	瓦解(作用)
 disaggregate	8	dis'æɡriɡeit. -ɡәt. -ɡeit	vt. 分解；使…崩溃；解开聚集
-disaggregated	9	dɪs'ægrɪgeɪt	vt. 分解；使…崩溃；解开聚集	vi. 分解；解聚	a. 无组织的；分解的
+disaggregated	8	dɪs'ægrɪgeɪt	vt. 分解；使…崩溃；解开聚集	vi. 分解；解聚	a. 无组织的；分解的
 disaggregation	8	dis,æ^ri'^eiʃәn	[化] 解聚作用	[医] 感觉综合不能
 disaggregative	10	dis'æɡriɡeitiv	a. 分解成最小单位的, 分离成各组成部分的, 解体的, 解聚的；构成单位的, 个别的；各别单元的, 离散单元的
 disagio	10	dis'ædʒiәu	(证券面额, 本位币的)贴水(尤指兑换贬值的货币时所收取的费用)
@@ -6809,21 +6809,21 @@ disagree about	3		不同意,对…持有异议
 disagree with	3		不同意, 不一致, 不适合
 disagreeable	6	.disә'griәbl	a. 令人不快的, 厌恶的, 不合意的
 disagreeably	9	ˌdɪsə'ɡri:əblɪ	adv. 不愉快地, 不合口味地
-disagreed	10	ˌdisəˈɡri:d	v. 不同意( disagree的过去式和过去分词 ); （食物）有害健康; 不适合; 不符
-disagreeing	10	ˌdisəˈɡri:ɪŋ	v. 不同意( disagree的现在分词 ); （食物）有害健康; 不适合; 不符
+disagreed	3	ˌdisəˈɡri:d	v. 不同意( disagree的过去式和过去分词 ); （食物）有害健康; 不适合; 不符
+disagreeing	3	ˌdisəˈɡri:ɪŋ	v. 不同意( disagree的现在分词 ); （食物）有害健康; 不适合; 不符
 disagreement	4	.disә'gri:mәnt	n. 不合, 争论, 不一致	[法] 不一致, 不同意, 陪审团的意见不一
-disagreements	10	dɪsəɡ'ri:mənts	n. 分歧, 意见不合( disagreement的复数形式 )
-disagrees	10	dɪsəɡ'ri:z	v. 不同意( disagree的第三人称单数 ); （食物）有害健康; 不适合; 不符
+disagreements	4	dɪsəɡ'ri:mənts	n. 分歧, 意见不合( disagreement的复数形式 )
+disagrees	3	dɪsəɡ'ri:z	v. 不同意( disagree的第三人称单数 ); （食物）有害健康; 不适合; 不符
 disalicylide	10	,daisæli'sailaid	双水杨酸内酯
 disalignment	10	disә'lainmәnt	不对准中心, 偏离轴心
 disallow	7	.disә'lau	vt. 不许, 不准, 驳回	[法] 拒绝接受, 拒绝承认, 不允许
 disallowance	10	.disә'lauәns	n. 不许可, 拒绝, 驳回	[经] 剔除
-disallowed	10	ˈdisəˈlaud	v. 不承认（某事物）有效( disallow的过去式和过去分词 ); 不接受; 不准; 驳回
-disallowing	10	ˈdisəˈlauɪŋ	v. 不承认（某事物）有效( disallow的现在分词 ); 不接受; 不准; 驳回
-disallows	10	ˈdisəˈlauz	v. 不承认（某事物）有效( disallow的第三人称单数 ); 不接受; 不准; 驳回
+disallowed	7	ˈdisəˈlaud	v. 不承认（某事物）有效( disallow的过去式和过去分词 ); 不接受; 不准; 驳回
+disallowing	7	ˈdisəˈlauɪŋ	v. 不承认（某事物）有效( disallow的现在分词 ); 不接受; 不准; 驳回
+disallows	7	ˈdisəˈlauz	v. 不承认（某事物）有效( disallow的第三人称单数 ); 不接受; 不准; 驳回
 disambiguate	9	dis,æmbi'^jueit	vt.[语]消除…的歧义
-disambiguated	10	dɪsæm'bɪgjʊeɪt	vt. 消除（字句等的）含糊意义, 消除…的虚无主义
-disambiguating	10	daɪ'sæmbɪɡwɑ:tɪŋ	二义性消除
+disambiguated	9	dɪsæm'bɪgjʊeɪt	vt. 消除（字句等的）含糊意义, 消除…的虚无主义
+disambiguating	9	daɪ'sæmbɪɡwɑ:tɪŋ	二义性消除
 disamenity	10	disә'mi:niti	n. <英>不舒适,不愉快,麻烦
 disanamorphosis	10	dis,ænә'mɔ:fәsis	脏片窗, 堵光门
 disanchor	10	dɪ'sænkər	解锚, 起锚
@@ -6841,56 +6841,56 @@ disappear from view	2		从视线中消失,看不见
 disappear into	2		消失在…之中
 disappear with trace	3		消失得无影无踪
 disappearance	4	.disә'piәrәns	n. 看不见, 失踪, 消失
-disappearances	10	dɪsə'pɪərənsɪz	n. 消失( disappearance的复数形式 ); 丢失; 失踪; 失踪案
-disappeared	7		a. 消失的；消失了的
-disappearing	6	ˌdisəˈpiərɪŋ	v. 不见, 消失( disappear的现在分词 ); 不复存在; 掩始; 隐显
-disappears	10	ˌdisəˈpiəz	v. 不见, 消失( disappear的第三人称单数 ); 不复存在
+disappearances	4	dɪsə'pɪərənsɪz	n. 消失( disappearance的复数形式 ); 丢失; 失踪; 失踪案
+disappeared	2		a. 消失的；消失了的
+disappearing	2	ˌdisəˈpiərɪŋ	v. 不见, 消失( disappear的现在分词 ); 不复存在; 掩始; 隐显
+disappears	2	ˌdisəˈpiəz	v. 不见, 消失( disappear的第三人称单数 ); 不复存在
 disappoint	5	.disә'pɒint	vt. 使失望
 disappointed	3	.disә'pɒintid	a. 失望的
 disappointing	4	.disә'pɒintiŋ	a. 使失望的, 期待落空的, 令人沮丧的
 disappointingly	7	,disə'pɔintiŋli	adv. 令人失望地
 disappointment	3	.disә'pɒintmәnt	n. 失望
-disappointments	10	ˌdɪsəˈpɔɪntmənts	n. 失望( disappointment的复数形式 ); 使人失望的人（或事物）; 令人扫兴的人（或事物）; 令某人失望的是
-disappoints	10	ˌdisəˈpɔints	v. 使（人）失望( disappoint的第三人称单数 ); 使破灭, 使落空
+disappointments	3	ˌdɪsəˈpɔɪntmənts	n. 失望( disappointment的复数形式 ); 使人失望的人（或事物）; 令人扫兴的人（或事物）; 令某人失望的是
+disappoints	5	ˌdisəˈpɔints	v. 使（人）失望( disappoint的第三人称单数 ); 使破灭, 使落空
 disappreciate	10	,disә'pri:ʃieit	v. 轻视, 低估
 disapprobation	9	.disæprә'beiʃәn	n. 不以为然, 非难
 disapprobatory	10	dɪsæprəʊbeɪ'tərɪ	a. 不答应的, 不赞成的, 不以为然的
 disapproval	5	.disә'pru:vәl	n. 不赞成
 disapprove	5	.disә'pru:v	v. 不赞成
-disapproved	10	ˌdɪsəˈpru:vd	v. 不赞成( disapprove的过去式和过去分词 )
-disapproves	10	ˌdɪsəˈpru:vz	v. 不赞成( disapprove的第三人称单数 )
-disapproving	6	ˌdɪsəˈpru:vɪŋ	a. 不满的, 反对的	v. 不赞成( disapprove的现在分词 )
+disapproved	5	ˌdɪsəˈpru:vd	v. 不赞成( disapprove的过去式和过去分词 )
+disapproves	5	ˌdɪsəˈpru:vz	v. 不赞成( disapprove的第三人称单数 )
+disapproving	5	ˌdɪsəˈpru:vɪŋ	a. 不满的, 反对的	v. 不赞成( disapprove的现在分词 )
 disapprovingly	8	.disә'pru:viŋli	adv. 不以为然地, 不赞成地, 非难地
 disarm	5	dis'ɑ:m	vt. 解除武装, 裁军, 缓和	vi. 放下武器
 disarmament	5	dis'ɑ:mәmәnt	n. 裁军	[法] 裁军, 解除军备
 disarmer	10	dɪs'ɑːmə	n. 解除武装者, 缴械者；裁军提倡者(或拥护者), 主张裁减军备的人, 赞同裁军者
-disarming	8	dis'ɑ:miŋ	a. 使人消气的, 使解除警戒心的
+disarming	5	dis'ɑ:miŋ	a. 使人消气的, 使解除警戒心的
 disarmingly	7	dis'a:miŋli	adv. 使人消除敌意地；使人消气地；解人疑虑地
-disarms	10	dɪsˈɑ:mz	v. 裁军( disarm的第三人称单数 ); 使息怒
+disarms	5	dɪsˈɑ:mz	v. 裁军( disarm的第三人称单数 ); 使息怒
 disarrange	9	disә'reindʒ	vt. 扰乱, 搅乱, 弄乱
-disarranged	10	dɪsə'reɪndʒd	条理不清
-disarranges	10	dɪsə'reɪn(d)ʒ	vt. 扰乱；弄乱
-disarranging	10	dɪsə'reɪn(d)ʒ	vt. 扰乱；弄乱
+disarranged	9	dɪsə'reɪndʒd	条理不清
+disarranges	9	dɪsə'reɪn(d)ʒ	vt. 扰乱；弄乱
+disarranging	9	dɪsə'reɪn(d)ʒ	vt. 扰乱；弄乱
 disarray	6	.disә'rei	vt. 弄乱, 使混乱, 使脱去衣服	n. 无秩序, 杂乱, 不整齐的衣着
 disarticulate	10	.disɑ:'tikjuleit	vt. 使关节脱落
 disarticulated	10	dɪsɑ:'tɪkjʊleɪtɪd	a. 脱节的
 disarticulation	9	'disɑ:,tikjj'leiʃәn	n. 关节断离(术)	[医] 关节切断术, 关节断离术
 disas	10	'di:zəz	abbr. disaster 灾祸，灾难
 disassemble	7	.disә'sembl	vt. 解开, 拆开
-disassembled	8	ˌdisəˈsembld	v. 解开, 分解( disassemble的过去式和过去分词 )
-disassembles	10	ˌdisəˈsemblz	v. 解开, 分解( disassemble的第三人称单数 )
+disassembled	7	ˌdisəˈsembld	v. 解开, 分解( disassemble的过去式和过去分词 )
+disassembles	7	ˌdisəˈsemblz	v. 解开, 分解( disassemble的第三人称单数 )
 disassembly	8	,disә'sembli	n. 拆卸, 分解	[计] 拆卸, 分解
 disassimilate	10	,disә'simileit	vt. 使进行分解代谢	[医] 异化
 disassimilation	10	'disә,simi'leiʃәn	n. 分解代谢	[化] 异化; 异化作用
 disassimilative	10	,disə'similətiv	adv. disassimilation的变形
 disassociate	7	.disә'sәuʃieit	v. (使)分离
-disassociated	10	ˌdisəˈsəuʃieitid	v. （使）分离( disassociate的过去式和过去分词 )
-disassociates	10	ˌdisəˈsəuʃieits	v. （使）分离( disassociate的第三人称单数 )
-disassociating	10	ˌdisəˈsəuʃieitɪŋ	v. （使）分离( disassociate的现在分词 )
+disassociated	7	ˌdisəˈsəuʃieitid	v. （使）分离( disassociate的过去式和过去分词 )
+disassociates	7	ˌdisəˈsəuʃieits	v. （使）分离( disassociate的第三人称单数 )
+disassociating	7	ˌdisəˈsəuʃieitɪŋ	v. （使）分离( disassociate的现在分词 )
 disassociation	9	'disә.sәuʃi'eiʃәn	n. 分离, 分裂	[化] 离解; 离解作用
 disaster	3	di'zɑ:stә	n. 灾祸, 不幸, 彻底失败
 disaster-relief	10	diˈzɑ:stə riˈli:f	adj. 救灾的
-disasters	10	dɪ'zɑ:stəz	n. 灾难( disaster的复数形式 ); 彻底的失败; 不幸; 祸患
+disasters	3	dɪ'zɑ:stəz	n. 灾难( disaster的复数形式 ); 彻底的失败; 不幸; 祸患
 disastrous	4	di'zɑ:strәs	a. 损失惨重的, 悲伤的
 disastrously	7	dɪ'zɑ:strəslɪ	adv. 悲惨地
 disatisfy	10	dai'sætisfai	使不满意, 使不满足, 使不平
@@ -6898,25 +6898,25 @@ disaturated	10	dai'sætʃәreitid	二饱和的
 disauxiny	10	di'sɔ:ksini	缺生长激素
 disavow	7	.disә'vau	vt. 否认, 否定, 拒绝对...承担责任	[法] 不承认, 抵赖, 拒绝对...承担责任
 disavowal	8	.disә'vauәl	n. 否认, 否定, 拒绝	[法] 拒绝承担责任, 抵赖, 否认
-disavowed	10	ˌdɪsəˈvaʊd	v. 不承认, 抵赖, 拒绝对…承担责任( disavow的过去式和过去分词 )
-disavowing	10	ˌdɪsəˈvaʊɪŋ	v. 不承认, 抵赖, 拒绝对…承担责任( disavow的现在分词 )
-disavows	10	ˌdɪsəˈvaʊz	v. 不承认, 抵赖, 拒绝对…承担责任( disavow的第三人称单数 )
+disavowed	7	ˌdɪsəˈvaʊd	v. 不承认, 抵赖, 拒绝对…承担责任( disavow的过去式和过去分词 )
+disavowing	7	ˌdɪsəˈvaʊɪŋ	v. 不承认, 抵赖, 拒绝对…承担责任( disavow的现在分词 )
+disavows	7	ˌdɪsəˈvaʊz	v. 不承认, 抵赖, 拒绝对…承担责任( disavow的第三人称单数 )
 disbalance	10	dis'bælәns	不平衡
 disband	6	dis'bænd	vt. 解散, 遣散	vi. 被解散
-disbanded	9	dɪsˈbændid	v. （使）解散, 散伙, 解体( disband的过去式和过去分词 )
-disbanding	9	dɪsˈbændɪŋ	v. （使）解散, 散伙, 解体( disband的现在分词 )
+disbanded	6	dɪsˈbændid	v. （使）解散, 散伙, 解体( disband的过去式和过去分词 )
+disbanding	6	dɪsˈbændɪŋ	v. （使）解散, 散伙, 解体( disband的现在分词 )
 disbandment	9	dɪs'bændmənt	n. 解散
-disbands	10	dɪsˈbændz	v. （使）解散, 散伙, 解体( disband的第三人称单数 )
+disbands	6	dɪsˈbændz	v. （使）解散, 散伙, 解体( disband的第三人称单数 )
 disbar	8	dis'bɑ:	vt. 剥夺律师资格
 disbarment	8		[法] 取消律师资格, 将某律师除名, 驱逐出律师界
-disbarred	9		v. 取消律师资格；禁止（disbar的过去分词）
-disbarring	10	dɪs'bɑː	vt. 剥夺律师资格
-disbars	10	dɪs'bɑː	vt. 剥夺律师资格
+disbarred	8		v. 取消律师资格；禁止（disbar的过去分词）
+disbarring	8	dɪs'bɑː	vt. 剥夺律师资格
+disbars	8	dɪs'bɑː	vt. 剥夺律师资格
 disbelief	5	.disbi'li:f	n. 不信, 怀疑
 disbelieve	6	.disbi'li:v	v. 不信, 怀疑
-disbelieved	10	ˌdɪsbɪˈli:vd	v. 拒绝相信( disbelieve的过去式和过去分词 ); 不信; 怀疑
-disbelieves	10	ˌdɪsbɪˈli:vz	v. 拒绝相信( disbelieve的第三人称单数 ); 不信; 怀疑
-disbelieving	8	ˌdɪsbɪ'li:vɪŋ	a. 怀疑的, 不相信的	v. 拒绝相信( disbelieve的现在分词 ); 不信; 怀疑
+disbelieved	6	ˌdɪsbɪˈli:vd	v. 拒绝相信( disbelieve的过去式和过去分词 ); 不信; 怀疑
+disbelieves	6	ˌdɪsbɪˈli:vz	v. 拒绝相信( disbelieve的第三人称单数 ); 不信; 怀疑
+disbelieving	6	ˌdɪsbɪ'li:vɪŋ	a. 怀疑的, 不相信的	v. 拒绝相信( disbelieve的现在分词 ); 不信; 怀疑
 disbelievingly	8	ˌdɪsbɪ'li:vɪŋlɪ	adv. 怀疑地, 不信相地
 disbench	10	dis'bentʃ	v. 剥夺法学会会员之职, 使离座
 disbenefit	10	dis'benifit	n. 不利, 无益
@@ -6933,12 +6933,12 @@ disbuds	10	dɪs'bʌd	vt. 摘去嫩芽；去蕾
 disburden	10	dis'bә:dn	vt. 卸下重担, 解除负担, 消除...的思想负担	vi. 卸货, 卸下重担, 放心, 安心
 disbursal	10	dis'bә:sәl	n. 支出
 disburse	7	dis'bә:s	vt. 支付, 支出, 分配	[经] 支付, 支出, 偿付
-disbursed	10	dɪsˈbɜ:st	v. 支出, 付出( disburse的过去式和过去分词 )
+disbursed	7	dɪsˈbɜ:st	v. 支出, 付出( disburse的过去式和过去分词 )
 disbursement	8	dis'bә:smәnt	n. 支付, 支出	[经] 支付
-disbursements	10	dɪsˈbɜ:smənts	n. 支付, 支出( disbursement的复数形式 ); 支付款
+disbursements	8	dɪsˈbɜ:smənts	n. 支付, 支出( disbursement的复数形式 ); 支付款
 disburser	10	dɪs'bəsə	n. 支付者, 付出者
-disburses	10	dɪsˈbɜ:siz	v. 支出, 付出( disburse的第三人称单数 )
-disbursing	10	dɪsˈbɜ:sɪŋ	v. 支出, 付出( disburse的现在分词 )
+disburses	7	dɪsˈbɜ:siz	v. 支出, 付出( disburse的第三人称单数 )
+disbursing	7	dɪsˈbɜ:sɪŋ	v. 支出, 付出( disburse的现在分词 )
 disburthen	10	dis'bə:θən	vt.,vi. [古语]=disburden
 disburthened	10	dis'bə:θən	vt.,vi. [古语]=disburden
 disburthening	10	dis'bə:θən	vt.,vi. [古语]=disburden
@@ -6954,20 +6954,20 @@ discalceated	10	dis'kælsi:it; -'eit	a. =discalced
 discalced	10	dis'kælst	a. 赤脚的
 discant	10	dis'kænt	v. 详论
 discard	4	dis'kɑ:d	vt. 丢弃, 抛弃	vi. 垫牌	n. 垫牌, 抛弃
-discarded	6	dɪs'kɑ:rdɪd	v. 丢弃, 抛弃( discard的过去式和过去分词 ); 不再使用
-discarding	9	disˈkɑ:dɪŋ	v. 丢弃, 抛弃( discard的现在分词 ); 不再使用
+discarded	4	dɪs'kɑ:rdɪd	v. 丢弃, 抛弃( discard的过去式和过去分词 ); 不再使用
+discarding	4	disˈkɑ:dɪŋ	v. 丢弃, 抛弃( discard的现在分词 ); 不再使用
 discarnate	10	dis'kɑ:nәt,-neit	a. 无形的,脱离肉体的
 discase	10	dis'keis	v. 除去外罩, 脱衣
 discept	10	di'sept	vi.争论,有分歧
 disceptation	10	,disep'teiʃən	n. discept的变形
 discern	5	di'zә:n	v. 辨别, 看清楚, 了解
 discernable	8	di's\\\\:nәbl,-'z\\\\:-	a. (=discernible)可辨别的, 可认识的
-discerned	10	diˈsə:nd	v. 看见( discern的过去式和过去分词 ); 辨明; 觉察出; 识别
+discerned	5	diˈsə:nd	v. 看见( discern的过去式和过去分词 ); 辨明; 觉察出; 识别
 discernible	6	di's\\\\:nәbl,-'z\\\\:-	a. 看得清的, 可看出的, 可辨别的, 辨别得出的	[计] 可识别的
 discernibly	9		可辨别的
-discerning	6	di's\\\\:niŋ	a. 有眼力的, 敏锐的, 有辨别能力的, 有洞察力的
+discerning	5	di's\\\\:niŋ	a. 有眼力的, 敏锐的, 有辨别能力的, 有洞察力的
 discernment	7		[法] 认识, 识别, 洞察力
-discerns	10	diˈsə:nz	v. 看见( discern的第三人称单数 ); 辨明; 觉察出; 识别
+discerns	5	diˈsə:nz	v. 看见( discern的第三人称单数 ); 辨明; 觉察出; 识别
 discerp	10	'dɪsəp	扯碎
 discerptibility	10	di,sə:ptə'biləti; -'zə:p-	n. discerptible的变形
 discerptible	10	di'sә:ptibl	a. 可分解的, 可剖析的
@@ -6980,48 +6980,48 @@ discharge from	4		释放, 解雇, 使免除
 discharge into	4		排入…,流入…
 discharge of	4		卸下
 dischargeable	10	dis'tʃɑ:dʒәbl	可卸的, 可放出的, 可排出的, 可流出的, 拔染的
-discharged	9	dis'tʃɑ:dʒd	a. 放电的；泻出的
+discharged	4	dis'tʃɑ:dʒd	a. 放电的；泻出的
 dischargee	10	,distʃɑ:'dʒi:	n. 戒毒会康复者；出院者
 discharger	8	dis'tʃɑ:dʒә	n. 卸货人, 排出装置, 履行者	[医] 放电器
-discharges	10	disˈtʃɑ:dʒz	v. 下（客）( discharge的第三人称单数 ); 卸船; 免除（自己的义务、负担等）; 执行
+discharges	4	disˈtʃɑ:dʒz	v. 下（客）( discharge的第三人称单数 ); 卸船; 免除（自己的义务、负担等）; 执行
 disciform	10	'dis(k)ifɔ:m	a. 椭圆形的	[医] 盘状的
 discing	10	'diskiŋ	(深孔岩心的)圆盘化现象
 disciple	5	di'saipl	n. 弟子, 门徒
-discipled	10	dɪ'saɪp(ə)l	n. 门徒, 信徒；弟子
-disciples	10	dɪ'saɪplz	n. 信徒( disciple的复数形式 ); 门徒; 耶稣的信徒; （尤指）耶稣十二门徒之一
+discipled	5	dɪ'saɪp(ə)l	n. 门徒, 信徒；弟子
+disciples	5	dɪ'saɪplz	n. 信徒( disciple的复数形式 ); 门徒; 耶稣的信徒; （尤指）耶稣十二门徒之一
 discipleship	7	dɪ'saɪplʃɪp	n. 做弟子的身份（期间）
 disciplinable	10	'disiplinәbl	a. 可以训练的, 应受惩戒的
 disciplinal	10	'disiplinәl	a. 训练的, 风纪的, 惩罚的
 disciplinant	10	'disiplinәnt	n. 苦行者, 严于律已者,自笞教教徒
 disciplinarian	7	.disipli'nєәriәn	a. 惩戒性的, 纪律的	n. 执行纪律者, 厉行纪律的人
-disciplinarians	10	ˌdɪsəpləˈneəri:ənz	n. 实施纪律者, 严格纪律信奉者( disciplinarian的复数形式 )
+disciplinarians	7	ˌdɪsəpləˈneəri:ənz	n. 实施纪律者, 严格纪律信奉者( disciplinarian的复数形式 )
 disciplinarily	10	'disiplinərili; disipli'nerili	adv. disciplinary的变形
 disciplinarity	10	'dɪsɪplɪnərɪtɪ	学科性, 对同一学科教材的研究
 disciplinary	4	'disiplinәri	a. 训练的, 纪律的, 训诫的	[法] 纪律的, 惩戒性的
 discipline	2	'disiplin	n. 训练, 纪律	vt. 训练, 惩罚
-disciplined	5	'disiplind	a. 遵守纪律的；受过训练的
-discipling	10	dɪ'saɪp(ə)l	n. 门徒, 信徒；弟子
-disciplining	9	ˈdisiplinɪŋ	v. 训练( discipline的现在分词 ); （通过训练和监督）使有纪律; 处罚; 使有条理
+disciplined	2	'disiplind	a. 遵守纪律的；受过训练的
+discipling	5	dɪ'saɪp(ə)l	n. 门徒, 信徒；弟子
+disciplining	2	ˈdisiplinɪŋ	v. 训练( discipline的现在分词 ); （通过训练和监督）使有纪律; 处罚; 使有条理
 discipular	10	di'sipjulә	a. 信徒的,门徒的, 追随者的,崇奉者的
 disclaim	7	dis'kleim	v. 放弃, 弃权, 拒绝承认
 disclaimation	10	disklә'meiʃәn	n. 弃权,否认
 disclaimatory	10	dis'klæmәtәri	a. 否认的, 表示否认的
-disclaimed	10	dɪsˈkleɪmd	v. 否认( disclaim的过去式和过去分词 )
+disclaimed	7	dɪsˈkleɪmd	v. 否认( disclaim的过去式和过去分词 )
 disclaimer	7	dis'kleimә	n. 放弃, 拒负责任, 不承诺	[经] 弃权或不申诉条款
-disclaimers	10	dɪsˈkleɪməz	n. 放弃( disclaimer的复数形式 ); 拒绝; 放弃者; 免责声明
-disclaiming	10	dɪsˈkleɪmɪŋ	v. 否认( disclaim的现在分词 )
-disclaims	10	dɪsˈkleɪmz	v. 否认( disclaim的第三人称单数 )
+disclaimers	7	dɪsˈkleɪməz	n. 放弃( disclaimer的复数形式 ); 拒绝; 放弃者; 免责声明
+disclaiming	7	dɪsˈkleɪmɪŋ	v. 否认( disclaim的现在分词 )	v. 放弃, 弃权, 拒绝承认
+disclaims	7	dɪsˈkleɪmz	v. 否认( disclaim的第三人称单数 )	v. 放弃, 弃权, 拒绝承认
 disclamation	10	,disklә'meiʃәn	n. (权利等的)放弃, 否认
 disclasite	10	'disklә,sait	水硅钙石
 disclimax	10	dis'klaimæks	n. [生态]人为顶级群落
 disclination	10	diskli'neiʃәn	n. 旋转位移
 disclose	3	dis'klәuz	vt. 揭露, 透露	[法] 揭发, 揭露, 公开
 disclose a secret	3		透露秘密
-disclosed	9	disˈkləuzd	v. 说出( disclose的过去式和过去分词 ); 揭露; 使显露; 使暴露
-discloses	10	disˈkləuziz	v. 说出( disclose的第三人称单数 ); 揭露; 使显露; 使暴露
-disclosing	10	disˈkləuzɪŋ	v. 说出( disclose的现在分词 ); 揭露; 使显露; 使暴露
+disclosed	3	disˈkləuzd	v. 说出( disclose的过去式和过去分词 ); 揭露; 使显露; 使暴露
+discloses	3	disˈkləuziz	v. 说出( disclose的第三人称单数 ); 揭露; 使显露; 使暴露
+disclosing	3	disˈkləuzɪŋ	v. 说出( disclose的现在分词 ); 揭露; 使显露; 使暴露
 disclosure	4	dis'klәuʒә	n. 揭发, 泄露, 揭发(或暴露)的事实	[经] 揭示, 披露
-disclosures	10	dɪˈskləʊʒəz	n. 公开( disclosure的复数形式 ); 透露; 被公开的事情; 被披露的秘闻
+disclosures	4	dɪˈskləʊʒəz	n. 公开( disclosure的复数形式 ); 透露; 被公开的事情; 被披露的秘闻
 discman	10	'diskmən	随身听; 光碟随身听
 disco	4	'diskәu	n. 夜总会, 迪斯科, 的士高
 disco biscuit	4		镇痛剂（催眠药的俗称）
@@ -7044,23 +7044,23 @@ discolorment	10	disˊkʌlәmәnt	n. 变色;污点
 discolour	8	dis'kʌlә	vi.vt. (使)变色, 污染, (使)褪色
 discolouration	9	diskʌlә'reiʃәn	变[褪, 脱]色, 漂白
 discoloured	7	dɪsˈkʌləd	v. 使变色, 使褪色( discolour的过去式和过去分词 ); 变化, 变色, 褪色
-discolouring	10	dɪsˈkʌlərɪŋ	v. 使变色, 使褪色( discolour的现在分词 ); 变化, 变色, 褪色
+discolouring	8	dɪsˈkʌlərɪŋ	v. 使变色, 使褪色( discolour的现在分词 ); 变化, 变色, 褪色
 discolourment	10	disˊkʌlәmәnt	n. 变色;污点
-discolours	10	dɪsˈkʌləz	v. 使变色, 使褪色( discolour的第三人称单数 ); 变化, 变色, 褪色
+discolours	8	dɪsˈkʌləz	v. 使变色, 使褪色( discolour的第三人称单数 ); 变化, 变色, 褪色
 discombobulate	8	.diskәm'bɒbjuleit	vt. 使混乱, 使困惑, 使泄气
 discombobulated	8	,dɪskəm'bɒbjʊleɪt	vt. 使混乱；使泄气；使困惑
-discombobulates	10	,dɪskəm'bɒbjʊleɪt	vt. 使混乱；使泄气；使困惑
-discombobulating	10	,dɪskəm'bɒbjʊleɪt	vt. 使混乱；使泄气；使困惑
+discombobulates	8	,dɪskəm'bɒbjʊleɪt	vt. 使混乱；使泄气；使困惑
+discombobulating	8	,dɪskəm'bɒbjʊleɪt	vt. 使混乱；使泄气；使困惑
 discombobulation	10	'diskəm,bɔbju'leiʃən	n. discombobulate的变形
 discomfit	8	dis'kʌmfit	vt. 打乱, 挫败, 使破灭
 discomfited	8	dis'kʌmfitid	v. 使为难( discomfit的过去式和过去分词); 使狼狈; 使挫折; 挫败
-discomfiting	9	dɪsˈkʌmfɪtɪŋ	v. 使为难( discomfit的现在分词 ); 使狼狈; 使挫折; 挫败
-discomfits	10	dɪsˈkʌmfɪts	v. 使为难( discomfit的第三人称单数 ); 使狼狈; 使挫折; 挫败
+discomfiting	8	dɪsˈkʌmfɪtɪŋ	v. 使为难( discomfit的现在分词 ); 使狼狈; 使挫折; 挫败
+discomfits	8	dɪsˈkʌmfɪts	v. 使为难( discomfit的第三人称单数 ); 使狼狈; 使挫折; 挫败
 discomfiture	7	-fitʃә	n. 失败, 狼狈, 困窘, 挫败, 败北
 discomfort	4	dis'kʌmfәt	n. 困苦, 不适	[医] 不舒适, 不舒, 烦闷, 不快活
 discomfortable	10	dis'kʌmfәtәbl	a. 不安的, 不适的
-discomforting	9	dɪs'kʌmfətɪŋ	a. 令人不安的, 令人难过的
-discomforts	10	dɪsˈkʌmfəts	n. 不舒适( discomfort的复数形式 ); 不愉快, 苦恼
+discomforting	4	dɪs'kʌmfətɪŋ	a. 令人不安的, 令人难过的
+discomforts	4	dɪsˈkʌmfəts	n. 不舒适( discomfort的复数形式 ); 不愉快, 苦恼
 discommend	10	,diskә'mend	v. 反对, 使失宠
 discommendable	10	'dɪskəmendəbl	a. 反对的, 不赞成的
 discommender	10	dɪskə'mendər	n. 反对者, 不赞成者
@@ -7073,7 +7073,7 @@ discommodity	10	diskә'mɔditi	n. 不便, 麻烦
 discommon	10	dis'kɒmәn	vt. 变为私有, 禁止向学生售物	[法] 剥夺公地使用权, 占为私有
 discommoning	10	dis'kɔmən	vt. 禁止与学生交易；据为私有地
 discompose	8	.diskәm'pәuz	vt. 使不安, 使烦乱, 使烦恼
-discomposed	10	dɪskəm'pəʊzd	a. 心乱的, 不安的
+discomposed	8	dɪskəm'pəʊzd	a. 心乱的, 不安的
 discomposedly	10	.diskәm'pәuzidli	adv. 烦乱地, 不宁地
 discomposition	10	dis,kәmpә'ziʃәn	原子位移
 discomposure	10	.diskәm'pәuʒә	n. 心乱, 不安, 狼狈
@@ -7084,20 +7084,20 @@ disconcerting	6	ˌdɪskən'sɜ:rtɪŋ	a. 困惑的, 不安的, 尴尬的	v. 使�
 disconcertingly	7	,diskən'sə:tiŋli	adv. 使人窘迫地；令人仓皇失措地
 disconcertion	10	,diskən'sə:ʃən	n. disconcert的变形
 disconcertment	10	dɪskən'sɜ:tmənt	失措, 挫折
-disconcerts	10	ˌdɪskənˈsɜ:ts	v. 使不安( disconcert的第三人称单数 ); 使为难; 使慌张; 使窘迫
+disconcerts	7	ˌdɪskənˈsɜ:ts	v. 使不安( disconcert的第三人称单数 ); 使为难; 使慌张; 使窘迫
 disconcordance	10	diskәn'kɔ:dәns	相异
 disconfirm	9	,diskәn'fә:m	v. 证明不成立, 驳斥
 disconfirmation	10	dis,kɔnfə'meiʃən	n. 不确认；失验
-disconfirming	10	,diskən'fə:m	vt. 证明不成立；驳斥
+disconfirming	9	,diskən'fə:m	vt. 证明不成立；驳斥
 disconformable	10	diskәn'fɔ:mәbl	假整合的
 disconformity	10	,diskәn'fɔ:miti	n<古>.不一致, 矛盾,[地质]假整合
 discongruity	10	,diskən'ɡru:iti	n. [废语]=incongruity
 disconnect	5	.diskә'nekt	vt. 使分离, 使不相连, 拆开	vi. 断开	[计] 断开
-disconnected	7	.diskә'nektid	a. 分离的, 不连贯的
+disconnected	5	.diskә'nektid	a. 分离的, 不连贯的
 disconnectedly	10	ˊdiskәˊeˊnektidli	adv. 无连络地
 disconnectedness	9		分离状态
 disconnection	7	,diskә'nekʃәn	n. 分离, 断开, 分开	[计] 断开, 拆接, 不连接
-disconnects	10	ˌdɪskəˈnekts	v. 切断( disconnect的第三人称单数 ); 断开; 拆开; 使（电话线路）中断
+disconnects	5	ˌdɪskəˈnekts	v. 切断( disconnect的第三人称单数 ); 断开; 拆开; 使（电话线路）中断
 disconsider	10	,diskәn'sidә	v. 使不被重视或尊敬, 使失去信誉
 disconsolate	9	dis'kɒnsәlit	a. 郁郁不乐的
 disconsolated	10	dɪs'kɒns(ə)lət	a. 忧郁的, 郁郁寡欢的, 闷闷不乐的, 十分沮丧的, 情绪低落的, 愁眉苦脸的, 令人不快的
@@ -7105,20 +7105,20 @@ disconsolately	9	dɪs'kɒnsələtlɪ	adv. 悲伤地, 愁闷地; 哭丧着脸
 disconsolateness	10	dɪskɒnsə'lətnes	n. 悲伤, 阴暗
 disconsolation	10	dɪskɒnsə'leɪʃn	n. 悲伤, 阴暗
 discontent	5	.diskәn'tent	n. 不满
-discontented	7	.diskәn'tentid	a. 不满意的
+discontented	5	.diskәn'tentid	a. 不满意的
 discontentedly	10	ˌdɪskən'tentɪdlɪ	adv. 不满地, 不平地
 discontentedness	10	dɪskənten'tɪdnəs	n. 不满, 不平
 discontentment	10	.diskәn'tentmәnt	n. 不满, 不平	[法] 不服, 不安, 不平
-discontents	10	ˌdɪskənˈtents	n. 不满( discontent的名词复数 )
+discontents	5	ˌdɪskənˈtents	n. 不满( discontent的名词复数 )
 discontiguous	10	,diskәn'ti^jjәs	a. 不接触的, 不连接的
 discontinuance	9	.diskәn'tinjuәns	n. 停止, 中止, 废止	[法] 诉讼的撤销, 诉讼的终止, 中断
 discontinuation	8	'diskәn,tinju'eiʃә n	n. 停止, 中止, 废止
 discontinue	6	.diskәn'tinju:	vi. 中断, 终止, 停止	vt. 使中止
-discontinued	8	ˌdɪskən'tɪnju:d	v. （使）终止, 中断, 中止( discontinue的过去式和过去分词 )
+discontinued	6	ˌdɪskən'tɪnju:d	v. （使）终止, 中断, 中止( discontinue的过去式和过去分词 )
 discontinuer	10	dɪskən'tɪnju:ə	n. 停止, 中止
-discontinues	10	ˌdɪskənˈtɪnju:z	v. （使）终止, 中断, 中止( discontinue的第三人称单数 )
-discontinuing	10	ˌdɪskənˈtɪnju:ɪŋ	v. （使）终止, 中断, 中止( discontinue的现在分词 )
-discontinuities	10	ˈdisˌkɔntiˈnju(:)itiz	n. 断绝, 不连续, 中断( discontinuity的复数形式 )
+discontinues	6	ˌdɪskənˈtɪnju:z	v. （使）终止, 中断, 中止( discontinue的第三人称单数 )
+discontinuing	6	ˌdɪskənˈtɪnju:ɪŋ	v. （使）终止, 中断, 中止( discontinue的现在分词 )
+discontinuities	7	ˈdisˌkɔntiˈnju(:)itiz	n. 断绝, 不连续, 中断( discontinuity的复数形式 )
 discontinuity	7	.diskәnti'nju:iti	n. 间断, 中断, 不连续	[电] 间断性
 discontinuous	7	.diskәn'tinjuәs	a. 不连续的, 断续的, 间断的	[法] 中断的, 不连续的, 间断的
 discontinuously	10	diskәnˊtigjuәsli	adv. 中断地
@@ -7132,43 +7132,43 @@ discordant	7	dis'kɒ:dәnt	a. 不调和的, 不和的
 discordantly	10	dɪs'kɔ:dəntlɪ	adv. 不一致地, 不和谐地
 discordia	10	dis'kɔ:diə	n. [罗马神话]狄斯科耳狄亚(女战神柏隆娜的伙伴，与希腊神话中司纷争的女神厄里斯相对)
 discotheque	8	'diskәjtek	n. 夜总会, 迪斯科, 的士高
-discotheques	10	ˌdɪskəˈteks	n. 小舞厅, 迪斯科舞厅( discotheque的复数形式 )
+discotheques	8	ˌdɪskəˈteks	n. 小舞厅, 迪斯科舞厅( discotheque的复数形式 )
 discount	3	'diskaunt	n. 折扣, 贴现率	vt. 打折扣	vi. 贴现
 discountable	10	'diskauntәbl	a. 可贴现的, 可折扣的
-discounted	7	ˈdiskauntid	a. 已贴现的；已折扣的	v. 打折扣(discount的过去分词)；不重视
+discounted	3	ˈdiskauntid	a. 已贴现的；已折扣的	v. 打折扣(discount的过去分词)；不重视
 discountenance	10	dis'kauntinәns	vt. 不赞成, 使丢脸, 使蒙羞	n. 不赞成, 反对
 discountenanced	10	dɪs'kaʊntɪnəns	vt. 使丢脸；不赞成；使慌张	n. 不赞成
 discountenances	10	dɪs'kaʊntɪnəns	vt. 使丢脸；不赞成；使慌张	n. 不赞成
 discountenancing	10	dɪs'kaʊntɪnəns	vt. 使丢脸；不赞成；使慌张	n. 不赞成
 discounter	7		[经] 折扣商店
-discounting	8		vt. 折现；贴现；折扣；计算现值（discount的现在分词）
+discounting	3		vt. 折现；贴现；折扣；计算现值（discount的现在分词）
 discoupling	10	dis'kʌpliŋ	切断, (电路的)断开
 discourage	4	dis'kʌridʒ	vt. 使气馁, 阻碍
-discouraged	8	dis'kʌridʒd	a. 气馁的
+discouraged	4	dis'kʌridʒd	a. 气馁的
 discouragement	7	dis'kʌridʒmәnt	n. 使泄气, 使气馁, 使沮丧, 使丧失信心, 使失去信心, 阻拦, 劝阻, 留难
-discouragements	10	dɪˈskɜ:rɪdʒmənts	n. 沮丧( discouragement的复数形式 ); 使人泄气的事物; 阻止; 劝阻
+discouragements	7	dɪˈskɜ:rɪdʒmənts	n. 沮丧( discouragement的复数形式 ); 使人泄气的事物; 阻止; 劝阻
 discourager	10	dɪs'kʌrɪdʒər	n. 沮丧, 妨碍, 劝阻者
-discourages	10	disˈkʌridʒz	v. 使气馁( discourage的第三人称单数 ); 使沮丧; 阻碍; 劝阻
-discouraging	6	dis'kʌridʒiŋ	a. 令人气馁的
+discourages	4	disˈkʌridʒz	v. 使气馁( discourage的第三人称单数 ); 使沮丧; 阻碍; 劝阻
+discouraging	4	dis'kʌridʒiŋ	a. 令人气馁的
 discouragingly	9	dɪs'kʌrɪdʒɪŋlɪ	adv. 使人气馁地, 阻止地
 discourse	3	'diskɒ:s	n. 谈话, 演讲	vi. 谈话, 讲述
 discourse analysis	3	ˈdiskɔ:s əˈnæləsis	话语分析
 discourse marker	4	ˈdiskɔ:s ˈmɑ:kə	n. 话语标记语
 discourse upon	3		演讲, 论述
-discourses	10	ˈdiskɔ:siz	n. 论文( discourse的名词复数 ); 演说; 讲道; 话语
+discourses	3	ˈdiskɔ:siz	n. 论文( discourse的名词复数 ); 演说; 讲道; 话语
 discourteous	9	dis'kә:tjәs	a. 失礼的, 无礼貌的
 discourteously	10	dɪs'kɜ:ti:əslɪ	adv. 不礼貌地, 粗鲁地
 discourteousness	10	disˊkәːtjәsnis	n. 失礼;无礼
 discourtesy	9	dis'kә:tisi	n. 无礼, 无礼貌, 粗鲁的言行
 discover	1	dis'kʌvә	vt. 发现, 找到, 暴露	vi. 发现
 discoverable	8	dɪs'kʌvərəbl	a. 发现的, 显露的
-discovered	8		v. 发现, 找到（discover的过去形式）
+discovered	1		v. 发现, 找到（discover的过去形式）
 discoverer	7	dis'kʌvәrә	n. 发现者
-discoverers	10	dis'kʌvərə	n. 发现者
-discoveries	10	disˈkʌvəriz	n. 发现( discovery的名词复数 ); 被发现的事物
-discovering	10	dɪs'kʌvərɪŋ	v. 发现( discover的现在分词 ); 碰见; 撞见; 了解到
+discoverers	7	dis'kʌvərə	n. 发现者
+discoveries	3	disˈkʌvəriz	n. 发现( discovery的名词复数 ); 被发现的事物
+discovering	1	dɪs'kʌvərɪŋ	v. 发现( discover的现在分词 ); 碰见; 撞见; 了解到
 discoverist	10	dis'kʌvәrist	a. (提倡)发现教学法的
-discovers	10	disˈkʌvəz	v. 发现( discover的第三人称单数 ); 碰见; 撞见; 了解到
+discovers	1	disˈkʌvəz	v. 发现( discover的第三人称单数 ); 碰见; 撞见; 了解到
 discovert	10	dis'kʌvәt	a. 无丈夫的	[法] 独身女子
 discoverture	10	-ә,tjjә(r)	n. 无丈夫的人(指离婚的女人或寡妇),[律]未婚
 discovery	3	dis'kʌvәri	n. 发现, 被发现的事物	[法] 要求告知, 发现, 发觉
@@ -7179,14 +7179,14 @@ discreate	10	,diskri:'eit	v. 消灭, 摧毁
 discredit	5	dis'kredit	n. 无信用, 丢脸, 不名誉	vt. 不信, 怀疑, 使丢脸
 discreditable	9	dis'kreditәbl	a. 有损信用的, 不名誉的, 丢脸的
 discreditably	10	dis'kreditәbli	adv. 不名誉地, 丢脸地, 有损信用地
-discredited	7		a. 不足信的；不名誉的
-discrediting	9	dɪsˈkredɪtɪŋ	v. 使不相信( discredit的现在分词 ); 使怀疑; 败坏…的名声; 拒绝相信
-discredits	10	dɪsˈkredɪts	v. 使不相信( discredit的第三人称单数 ); 使怀疑; 败坏…的名声; 拒绝相信
+discredited	5		a. 不足信的；不名誉的
+discrediting	5	dɪsˈkredɪtɪŋ	v. 使不相信( discredit的现在分词 ); 使怀疑; 败坏…的名声; 拒绝相信
+discredits	5	dɪsˈkredɪts	v. 使不相信( discredit的第三人称单数 ); 使怀疑; 败坏…的名声; 拒绝相信
 discreet	5	dis'kri:t	a. 小心的, 慎重的
 discreetly	6	dɪ'skri:tlɪ	adv. 谨慎地, 小心地
 discreetness	10	dɪ'skri:tnɪs	n. 谨慎, 用心深远
 discrepance	10	dis'krepәns	差异, 分歧, 残余项
-discrepancies	10	disˈkrepənsiz	n. 差异, 不符合（之处）, 不一致（之处）( discrepancy的复数形式 )
+discrepancies	4	disˈkrepənsiz	n. 差异, 不符合（之处）, 不一致（之处）( discrepancy的复数形式 )
 discrepancy	4	dis'krepәnsi	n. 不符合, 差异, 不相符之处	[化] 不符值; 偏差值
 discrepant	8	dis'krepәnt	a. 不符合的, 有差异的, 矛盾的
 discrepantly	10	dɪsk'repəntlɪ	adv. 不一致地, 矛盾地
@@ -7206,9 +7206,9 @@ discriminance	10	dis'kriminәns	n. 辨别法,判别法
 discriminant	7	dis'kriminәnt	[计] 判别式
 discriminate	4	dis'krimineit	v. 区别, 差别待遇
 discriminate against	4		歧视
-discriminated	10	disˈkrimineitid	v. 分别, 辨别, 区分( discriminate的过去式和过去分词 ); 歧视, 有差别地对待
-discriminates	10	disˈkrimineits	v. 分别, 辨别, 区分( discriminate的第三人称单数 ); 歧视, 有差别地对待
-discriminating	7	dis'krimineitiŋ	a. 区别性的, 有识别力的, 有差别的
+discriminated	4	disˈkrimineitid	v. 分别, 辨别, 区分( discriminate的过去式和过去分词 ); 歧视, 有差别地对待
+discriminates	4	disˈkrimineits	v. 分别, 辨别, 区分( discriminate的第三人称单数 ); 歧视, 有差别地对待
+discriminating	4	dis'krimineitiŋ	a. 区别性的, 有识别力的, 有差别的
 discriminatingly	10	dɪsk'rɪmɪneɪtɪŋlɪ	adv. 有辨别力地, 有差别地, 区别对待地; 批判地
 discrimination	3	dis.krimi'neiʃәn	n. 差别, 岐视, 辨别力	[化] 鉴别
 discriminational	10	dɪskrɪmɪ'neɪʃnəl	歧视的
@@ -7234,23 +7234,23 @@ discuses	10	ˈdɪskəsiz	n. 铁饼( discus的名词复数 )
 discuss	1	dis'kʌs	vt. 讨论, 论述	[医] 讨论, 辩论
 discuss with	1	disˈkʌs wið	与…讨论（某题目）; 咨
 discussant	9	dis'kʌsәnt	n. 讨论者, 商讨者
-discussed	9		v. 商讨；讨论（discuss的过去分词）
+discussed	1		v. 商讨；讨论（discuss的过去分词）	vt. 讨论, 论述	[医] 讨论, 辩论
 discusser	10	dɪs'kʌsər	n. 论述者, 讨论者
-discusses	10	dɪ'skʌs	vt. 讨论；论述, 辩论
+discusses	1	dɪ'skʌs	vt. 讨论；论述, 辩论
 discussible	10	dis'kʌsәbl	a. 可议论的, 可讨论的
-discussing	10	disˈkʌsɪŋ	v. 谈论( discuss的现在分词 ); 讨论; 商量; 论述
+discussing	1	disˈkʌsɪŋ	v. 谈论( discuss的现在分词 ); 讨论; 商量; 论述
 discussion	1	dis'kʌʃәn	n. 讨论
 discussion section	1		讨论部分
 discussional	10	dɪs'kʌʃnəl	a. 讨论的, 提交讨论的
-discussions	10	dɪs'kʌʃnz	n. 讨论( discussion的复数形式 ); 商讨; 详述; 论述
+discussions	1	dɪs'kʌʃnz	n. 讨论( discussion的复数形式 ); 商讨; 详述; 论述
 discutient	10	dis'ku:ʃәnt	n. 消散药	a. 消肿的, 消散的
 disdain	5	dis'dein	n. 蔑视	vt. 蔑视, 鄙弃
-disdained	10	disˈdeind	v. 鄙视( disdain的过去式和过去分词 ); 不屑于做, 不愿意做
+disdained	5	disˈdeind	v. 鄙视( disdain的过去式和过去分词 ); 不屑于做, 不愿意做
 disdainful	7	dis'deinful	a. 轻蔑的, 倨傲的
 disdainfully	8	dis'deinfuli	adv. 轻蔑地
 disdainfulness	10	dɪs'deɪnfəlnəs	n. 轻蔑, 藐视
-disdaining	10	disˈdeinɪŋ	v. 鄙视( disdain的现在分词 ); 不屑于做, 不愿意做
-disdains	10	disˈdeinz	n. 鄙视, 轻蔑( disdain的名词复数 )	v. 鄙视( disdain的第三人称单数 ); 不屑于做, 不愿意做
+disdaining	5	disˈdeinɪŋ	v. 鄙视( disdain的现在分词 ); 不屑于做, 不愿意做
+disdains	5	disˈdeinz	n. 鄙视, 轻蔑( disdain的名词复数 )	v. 鄙视( disdain的第三人称单数 ); 不屑于做, 不愿意做
 disdrometer	10	dis'drәumitә	雨滴测量器
 disease	1	di'zi:z	n. 疾病, 弊病	[医] [疾]病
 disease carrier	3		疾病的传媒
@@ -7258,7 +7258,7 @@ disease-free	10	dɪ'zi:zfr'i:	无病的
 diseased	6	di'zi:zd	a. 害病的, 病态的, 不健全的
 diseasedness	10	dɪ'zi:zdnes	n. 有病, 病态
 diseaseful	10	dɪ'zi:zfəl	a. 产生细菌的, 不健康的
-diseases	8		n. 病害；疾病；疾病种类；病（disease的复数）
+diseases	1		n. 病害；疾病；疾病种类；病（disease的复数）
 diseasing	10	dɪ'ziːz	n. 病, [医] 疾病；弊病	vt. 传染；使…有病
 disebacate	10	dai'sebәkeit	癸二酸氢盐(或酯)
 diseconomics	10	dis,i:kә'nɔmiks	n. 逆经济因素
@@ -7268,10 +7268,10 @@ disedify	10	dɪs'edɪfaɪ	vt. 造谣中伤, 诽谤；使愤慨
 diselenide	10	dai'selinaid	联[二]硒化物
 disembark	7	.disim'bɑ:k	v. (使)上岸, (使)登陆
 disembarkation	9	dis.embɑ:'keiʃәn	n. 上岸, 登陆
-disembarked	10	ˌdɪsemˈbɑ:kt	v. （使）登陆[上岸]( disembark的过去式和过去分词 )
-disembarking	10	ˌdɪsemˈbɑ:kɪŋ	v. （使）登陆[上岸]( disembark的现在分词 )
+disembarked	7	ˌdɪsemˈbɑ:kt	v. （使）登陆[上岸]( disembark的过去式和过去分词 )
+disembarking	7	ˌdɪsemˈbɑ:kɪŋ	v. （使）登陆[上岸]( disembark的现在分词 )
 disembarkment	10	ˌdɪsɪm'ba:kmənt	n. 上岸; 登陆; 离船
-disembarks	10	ˌdɪsemˈbɑ:ks	n. （使）登陆[上岸]( disembark的名词复数 )	v. （使）登陆[上岸]( disembark的第三人称单数 )
+disembarks	7	ˌdɪsemˈbɑ:ks	n. （使）登陆[上岸]( disembark的名词复数 )	v. （使）登陆[上岸]( disembark的第三人称单数 )
 disembarrass	10	.disim'bærәs	vt. 使摆脱困境, 使免除
 disembarrassed	10	dɪsɪm'bærəs; dɪsem-	vt. 使摆脱困境；解放；使放心	n. 解放
 disembarrasses	10	dɪsɪm'bærəs; dɪsem-	vt. 使摆脱困境；解放；使放心	n. 解放
@@ -7280,20 +7280,20 @@ disembarrassment	10	dɪsɪm'bærəsmənt	n. 使免于困窘, 使安心
 disembarress	10	'disim'bærәs	解脱, 使摆 脱 (忧虑等), 使脱离(困窘等)
 disembed	10	,dɪsɪm'bed	vt. 把(栽种物)掘起；把(埋藏物)挖出
 disembodied	7	disim'bɔdid	a. 脱离肉体的	[医] 脱离躯壳的
-disembodies	10	dɪsɪm'bɒdɪz	v. （灵魂）脱离肉体的( disembodied的现在分词 ); 脱离实体的; 无身体的; 不具形体的
+disembodies	8	dɪsɪm'bɒdɪz	v. （灵魂）脱离肉体的( disembodied的现在分词 ); 脱离实体的; 无身体的; 不具形体的
 disembodiment	9	.disim'bɒdimәnt	n. 脱离, 分离
 disembody	8	.disim'bɒdi	vt. 使脱离肉体
-disembodying	10	ˌdɪsɪmˈbɔdɪdɪŋ	v. （灵魂）脱离肉体的( disembodied的过去分词 ); 脱离实体的; 无身体的; 不具形体的
+disembodying	8	ˌdɪsɪmˈbɔdɪdɪŋ	v. （灵魂）脱离肉体的( disembodied的过去分词 ); 脱离实体的; 无身体的; 不具形体的
 disembogue	10	.disim'bәug	v. 注入
 disembogued	10	,dɪsɪm'bəʊg; ,dɪsem-	vt. 使倾注；流入；开航	vi. 倾注；流出
 disemboguement	10	dɪsɪm'bəʊɡmənt	n. 流注
 disemboguing	10	,dɪsɪm'bəʊg; ,dɪsem-	vt. 使倾注；流入；开航	vi. 倾注；流出
 disembosom	10	.disim'buzәm	vt. 吐露, 泄露
 disembowel	9	.disim'bauәl	vt. 取出...的内脏
-disembowelled	10	disimˈbauəld	v. 除去（或取出）…的肠子（或内脏等）( disembowel的过去式和过去分词 )
-disembowelling	10	disimˈbauəlɪŋ	v. 除去（或取出）…的肠子（或内脏等）( disembowel的现在分词 )
+disembowelled	9	disimˈbauəld	v. 除去（或取出）…的肠子（或内脏等）( disembowel的过去式和过去分词 )
+disembowelling	9	disimˈbauəlɪŋ	v. 除去（或取出）…的肠子（或内脏等）( disembowel的现在分词 )
 disembowelment	10	dɪsɪm'baʊelmənt	n. 除去肠子
-disembowels	10	disimˈbauəlz	v. 除去（或取出）…的肠子（或内脏等）( disembowel的第三人称单数 )
+disembowels	9	disimˈbauəlz	v. 除去（或取出）…的肠子（或内脏等）( disembowel的第三人称单数 )
 disembroil	10	.disim'brɒil	vt. 使摆脱混乱(或纷扰)
 disembroiled	10	,dɪsɪm'brɒɪl	vt. 使摆脱纷扰(或混乱、纠缠等), 使解惑
 disembroiling	10	,dɪsɪm'brɒɪl	vt. 使摆脱纷扰(或混乱、纠缠等), 使解惑
@@ -7311,9 +7311,9 @@ disenamor	10	,disi'næmə	vt. [常用被动语态]使醒悟；使不再着迷；
 disenchant	8	.disin'tʃɑ:nt	vt. 使清醒
 disenchanted	7		a. 感到幻灭的, 不再抱幻想的, 不再着迷的
 disenchanter	10	dɪsɪn'tʃɑːnt; dɪsen-	vt. 使摆脱着魔状态, 使解除魔力, 使不抱幻想, 使不再着迷, 使从迷梦中清醒, 使醒悟；使失去好感(of, with):
-disenchanting	10	'dɪsɪntʃɑ:ntɪŋ	v. 不再抱幻想的, 不再着迷的, 感到幻灭的( disenchanted的过去分词 )
+disenchanting	8	'dɪsɪntʃɑ:ntɪŋ	v. 不再抱幻想的, 不再着迷的, 感到幻灭的( disenchanted的过去分词 )
 disenchantment	7	ˌdɪsɪn'tʃɑ:ntmənt	n. 觉醒, 清醒
-disenchants	10	ˌdɪsɪnˈtʃɑ:ntɪdz	v. 不再抱幻想的, 不再着迷的, 感到幻灭的( disenchanted的现在分词 )
+disenchants	8	ˌdɪsɪnˈtʃɑ:ntɪdz	v. 不再抱幻想的, 不再着迷的, 感到幻灭的( disenchanted的现在分词 )
 disencumber	10	.disin'kʌmbә	vt. 使解脱, 摆脱烦恼	[法] 解除负担, 消除忧虑, 排除障碍
 disencumbered	10	dɪsɪn'kʌmbə; dɪsen-	vt. 使解脱；排除障碍
 disencumbering	10	dɪsɪn'kʌmbə; dɪsen-	vt. 使解脱；排除障碍
@@ -7323,25 +7323,25 @@ disendowment	10	dɪ'sɪndaʊmənt	n. 剥夺基金
 disenfranchise	7	.disin'fræntʃaiz	vt. 剥夺…的公民权（等于disfranchise）
 disenfranchised	7	ˌdɪsenˈfrænˌtʃaɪzd	v. 剥夺…的选举权, 剥夺…的公民权, 终止…的特许权( disenfranchise的过去式和过去分词 )
 disenfranchisement	8		[法] 剥夺公民权, 剥夺选举权, 剥夺特权
-disenfranchises	10	ˌdɪsenˈfrænˌtʃaɪziz	v. 剥夺…的选举权, 剥夺…的公民权, 终止…的特许权( disenfranchise的第三人称单数 )
-disenfranchising	10	ˌdɪsenˈfrænˌtʃaɪzɪŋ	v. 剥夺…的选举权, 剥夺…的公民权, 终止…的特许权( disenfranchise的现在分词 )
+disenfranchises	7	ˌdɪsenˈfrænˌtʃaɪziz	v. 剥夺…的选举权, 剥夺…的公民权, 终止…的特许权( disenfranchise的第三人称单数 )
+disenfranchising	7	ˌdɪsenˈfrænˌtʃaɪzɪŋ	v. 剥夺…的选举权, 剥夺…的公民权, 终止…的特许权( disenfranchise的现在分词 )
 disengage	6	.disin'geidʒ	vt. 使脱离, 使松开, 使摆脱约束(或义务等)	vi. 脱离, 解脱
-disengaged	9	.disin'geidʒd	a. 自由的, 空闲的, 闲散的
+disengaged	6	.disin'geidʒd	a. 自由的, 空闲的, 闲散的
 disengagement	7	.disin'geidʒmәnt	n. 分开, 空闲, 解脱	[医] 解脱(分娩)
 disengager	10	'disin'^eidʒә	选别器, 断开器lift disengager 催化剂 提升器上部料斗(移动床催化裂化的)
-disengages	10	ˌdisinˈɡeidʒz	v. 分开( disengage的第三人称单数 ); 解开; 释放; 使（部队）脱离战斗
-disengaging	10	'disin'^eidʒiŋ	分离, 解开, 脱扣, 绝缘的
+disengages	6	ˌdisinˈɡeidʒz	v. 分开( disengage的第三人称单数 ); 解开; 释放; 使（部队）脱离战斗
+disengaging	6	'disin'^eidʒiŋ	分离, 解开, 脱扣, 绝缘的
 disennoble	10	dɪs'nəʊbl	v. 使低贱, 降低品格
 disenroll	10	,disin'rәul	v. 除名, 开除
 disenrolled	10	,disin'rəul	v. 开除, 除名
 disenrolling	10	,disin'rəul	v. 开除, 除名
 disentail	10	'disin'teil	vt. 撤销(地产)的限定继承权	[法] 解除限定继承权, 使免于限定继承
 disentangle	6	.disin'tængl	vi. 解开纠结, 松开, 解决	vt. 解开, 松开
-disentangled	10	ˌdɪsenˈtæŋgəld	v. 解开…的结( disentangle的过去式和过去分词 ); 理顺; 使解脱; 使脱出
+disentangled	6	ˌdɪsenˈtæŋgəld	v. 解开…的结( disentangle的过去式和过去分词 ); 理顺; 使解脱; 使脱出
 disentanglement	10	ˌdɪsɪn'tæŋgəlmənt	n. 解开纠结
 disentangler	10	dɪsɪn'tæŋg(ə)l; dɪsen-	vt. 使摆脱(纠缠、牵连等)。使解脱，使脱出，使解除，被解开(from):	vi. 被理清；被解开，被解脱；(纠纷、争执)解决：
-disentangles	10	ˌdɪsenˈtæŋgəlz	v. 解开…的结( disentangle的第三人称单数 ); 理顺; 使解脱; 使脱出
-disentangling	10	ˌdɪsenˈtæŋgəlɪŋ	v. 解开…的结( disentangle的现在分词 ); 理顺; 使解脱; 使脱出
+disentangles	6	ˌdɪsenˈtæŋgəlz	v. 解开…的结( disentangle的第三人称单数 ); 理顺; 使解脱; 使脱出
+disentangling	6	ˌdɪsenˈtæŋgəlɪŋ	v. 解开…的结( disentangle的现在分词 ); 理顺; 使解脱; 使脱出
 disenthral	10	.disin'θrɒ:l	vt. 解放
 disenthrall	10	'disin'θrɔ:l	vt. 解放(奴隶)
 disenthralment	10	.disin'θrɒ:lmәnt	n. 解放
@@ -7365,15 +7365,15 @@ diseuse	10	di:'z\\\\:z	<法>n.(女性) 朗诵艺术家, 独白艺人, 单口相�
 disfavor	8	dis'feivә	n. 厌恶, 不悦, 失宠	vt. 不赞成, 冷待
 disfavored	9	dis'feivə	n. 失宠；厌恶；不悦	vt. 不赞成；冷待	vi. 不赞成；不再宠幸
 disfavour	8	'dis'feivә	vt. 不喜欢, 冷待, 不赞成, 受冷遇, 被疏远, 失宠	n. 不利
-disfavours	10	dɪs'fevɚ	vt. 不赞成；冷待	n. 不赞成；不喜欢
+disfavours	8	dɪs'fevɚ	vt. 不赞成；冷待	n. 不赞成；不喜欢
 disfeature	10	dis'fi:tʃә	vt. 毁掉...的容貌
 disfiguration	10	dis,fi:^jj'reiʃәn	n. 毁容,缺陷,畸形
 disfigure	7	dis'fi^ә	vt. 毁损...的外形, 玷污, 损害, 毁损...的容貌	[法] 损毁容颜, 破相
-disfigured	8	dɪs'fɪgəd	v. 损毁…的外形, 使变丑( disfigure的过去式和过去分词 )
+disfigured	7	dɪs'fɪgəd	v. 损毁…的外形, 使变丑( disfigure的过去式和过去分词 )
 disfigurement	8	dis'fi^әmәnt	[医] 损形
-disfigurements	10	dɪs'fɪɡəmənts	n. 毁容, 缺陷, 畸形( disfigurement的复数形式 )
-disfigures	10	dɪsˈfɪgjəz	v. 损毁…的外形, 使变丑( disfigure的第三人称单数 )
-disfiguring	9	dɪsˈfɪgjərɪŋ	v. 损毁…的外形, 使变丑( disfigure的现在分词 )
+disfigurements	8	dɪs'fɪɡəmənts	n. 毁容, 缺陷, 畸形( disfigurement的复数形式 )
+disfigures	7	dɪsˈfɪgjəz	v. 损毁…的外形, 使变丑( disfigure的第三人称单数 )
+disfiguring	7	dɪsˈfɪgjərɪŋ	v. 损毁…的外形, 使变丑( disfigure的现在分词 )
 disfluency	10	dis'flu:әnsi	不流利
 disforest	10	dis'fɒrist	vt. 伐尽山林
 disforestation	10	dɪsfɒ'rɪsteɪʃn	毁林
@@ -7381,27 +7381,27 @@ disforested	10	dɪs'fɒrɪst	vt. 开伐山林（等于disafforest）
 disforesting	10	dɪs'fɒrɪstɪŋ	伐去森林
 disforests	10	dɪs'fɒrɪst	vt. 开伐山林（等于disafforest）
 disfranchise	8	dis'fræntʃaiz	vt. 剥夺公民权, 剥夺推举议员权, 夺权利	[法] 剥夺公民权, 剥夺选举权, 终止特许权
-disfranchised	10	dɪs'fræn(t)ʃaɪz	vt. 剥夺公民权；剥夺推举议员权
+disfranchised	8	dɪs'fræn(t)ʃaɪz	vt. 剥夺公民权；剥夺推举议员权
 disfranchisement	10	dis'fræntʃaizmәnt	n. 剥夺公民权	[法] 剥夺公民权, 剥夺选举权, 终止特许权
-disfranchises	10	dɪs'fræn(t)ʃaɪz	vt. 剥夺公民权；剥夺推举议员权
-disfranchising	10	dɪs'fræn(t)ʃaɪz	vt. 剥夺公民权；剥夺推举议员权
+disfranchises	8	dɪs'fræn(t)ʃaɪz	vt. 剥夺公民权；剥夺推举议员权
+disfranchising	8	dɪs'fræn(t)ʃaɪz	vt. 剥夺公民权；剥夺推举议员权
 disfrock	10	dis'frɒk	vt. 撤销圣职
 disfurnish	10	dis'fә:niʃ	v. 使无家具或用具,搬空
 disfurnished	10	dɪs'fɜːnɪʃ	vt. 搬空；拆除家具
 disfurnishing	10	dɪs'fɜːnɪʃ	vt. 搬空；拆除家具
 disfurnishment	10	dɪs'fɜ:nɪʃmənt	n. 搬走家具或用品, 四壁皆空的状态
 disgorge	7	dis'gɒ:dʒ	vt. 吐出, 流注, 被迫交出	vi. 呕吐
-disgorged	10	dɪsˈgɔ:dʒd	v. 吐出( disgorge的过去式和过去分词 ); 呕吐; 退出; 倒出（食物、液体等）
+disgorged	7	dɪsˈgɔ:dʒd	v. 吐出( disgorge的过去式和过去分词 ); 呕吐; 退出; 倒出（食物、液体等）
 disgorgement	10	dɪs'gɔ:dʒˌmənt	（香槟酒）除酵母泥渣
 disgorger	10	dɪs'ɡɔ:dʒər	（香槟酒）去酒泥机, 吐渣机
-disgorges	10	dɪsˈgɔ:dʒz	v. 吐出( disgorge的第三人称单数 ); 呕吐; 退出; 倒出（食物、液体等）
-disgorging	10	dis'^ɔ:dʒiŋ	被迫交出, 吐出(赃物)
+disgorges	7	dɪsˈgɔ:dʒz	v. 吐出( disgorge的第三人称单数 ); 呕吐; 退出; 倒出（食物、液体等）
+disgorging	7	dis'^ɔ:dʒiŋ	被迫交出, 吐出(赃物)
 disgrace	5	dis'greis	n. 耻辱, 不名誉	vt. 使受耻辱, 使失体面
-disgraced	7	dɪs'greɪst	a. （人）丢脸的, 耻辱的, 不光彩的
+disgraced	5	dɪs'greɪst	a. （人）丢脸的, 耻辱的, 不光彩的
 disgraceful	6	dis'greisful	a. 可耻的, 不名誉的
 disgracefully	9	dɪs'ɡreɪsfəlɪ	adv. 丢脸地, 不光彩地
 disgracer	10	dɪs'ɡreɪsə	n. 丢脸的人, 给他人脸上抹黑的人, 害群之马；丢脸的事, 丑事
-disgraces	10	disˈɡreisiz	n. 丢脸( disgrace的名词复数 ); 耻辱; 不光彩; 丢脸的人（或事）
+disgraces	5	disˈɡreisiz	n. 丢脸( disgrace的名词复数 ); 耻辱; 不光彩; 丢脸的人（或事）
 disgregate	10	'dis^rә^eit	v. (使)分离, (使)分散
 disgregation	10	dis^ri'^eiʃәn	分散(作用)
 disgrunt	10	dis'^rʌnt	vt.怨恨地说
@@ -7409,16 +7409,16 @@ disgruntle	8	dis'grʌntl	vt. 使不高兴
 disgruntled	6	dis'^rʌnt(ә)ld	a. 不满意的, 满腹牢骚的, 不高兴的
 disgruntlement	9		不满
 disguise	4	dis'gaiz	n. 假面目, 假装	vt. 假装, 隐瞒
-disguised	7	disˈɡaizd	v. 假扮( disguise的过去式和过去分词 ); 化装; 伪装; 掩盖
-disguises	10	disˈɡaiziz	n. 伪装( disguise的名词复数 ); 伪装品	v. 假扮( disguise的第三人称单数 ); 化装; 伪装; 掩盖
-disguising	10	disˈɡaizɪŋ	v. 假扮( disguise的现在分词 ); 化装; 伪装; 掩盖
+disguised	4	disˈɡaizd	v. 假扮( disguise的过去式和过去分词 ); 化装; 伪装; 掩盖
+disguises	4	disˈɡaiziz	n. 伪装( disguise的名词复数 ); 伪装品	v. 假扮( disguise的第三人称单数 ); 化装; 伪装; 掩盖
+disguising	4	disˈɡaizɪŋ	v. 假扮( disguise的现在分词 ); 化装; 伪装; 掩盖
 disgust	5	dis'gʌst	n. 厌恶, 嫌恶	vi. 令人厌恶	vt. 使作呕
 disgusted	5	dis'ɡʌstid	a. 厌恶的；厌烦的
 disgustedly	8	dis'gʌstidli	adv. 厌烦地
 disgustful	10	dis'gʌstful	a. 令人作呕的, 充满厌恶的, 唾弃的
 disgusting	4	dis'gʌstiŋ	a. 令人厌恶的
 disgustingly	8	dɪsˈgʌstɪŋli	adv. 讨厌地
-disgusts	10	disˈɡʌsts	n. 反感, 厌恶, 嫌恶( disgust的名词复数 )
+disgusts	5	disˈɡʌsts	n. 反感, 厌恶, 嫌恶( disgust的名词复数 )
 dish	2	diʃ	n. 盘子, 碟, 菜肴	[医] 皿, 碟
 dish aerial	5		航空天线；碟形天线
 dish it out	2		出钱, 施加惩罚
@@ -7438,32 +7438,32 @@ disharmonism	10	dis'hɑ:mә,nizәm	不协调的状态
 disharmonize	10	dis'hɑ:mәnaiz	vt. 使不协调, 使不和谐
 disharmony	7	dis'ɑ:mәni	n. 不调和, 不一致, 不和谐	[医] 不和谐, 失谐, 失调
 dishcloth	8	'diʃklɒθ	n. 洗碟布
-dishcloths	10	ˈdiʃklɔθs	n. 抹布（尤指碗布）( dishcloth的复数形式 )
+dishcloths	8	ˈdiʃklɔθs	n. 抹布（尤指碗布）( dishcloth的复数形式 )
 dishclout	10	'diʃklaut	n. 抹布, 软弱的人
 dishdasha	10	dɪʃ'dæʃə	至踝衬衫
 dishearten	7	dis'hɑ:tn	vt. 使...气馁, 使...沮丧
-disheartened	8		a. 使失去勇气, 使气馁, 使沮丧, 使失去信心
-disheartening	8	dɪs'hɑ:tnɪŋ	a. 使人沮丧的	v. dishearten（使泄气）的现在分词形式
+disheartened	7		a. 使失去勇气, 使气馁, 使沮丧, 使失去信心
+disheartening	7	dɪs'hɑ:tnɪŋ	a. 使人沮丧的	v. dishearten（使泄气）的现在分词形式
 dishearteningly	10	dis'hɑ:tniŋli	adv. 使人沮丧地
 disheartenment	10	dɪs'hɑ:tənmənt	n. 气馁, 沮丧
-disheartens	10	dɪsˈhɑ:tndz	v. 沮丧的, 灰心的( disheartened的现在分词 )
-dished	10	diʃd	a. 中凹的
+disheartens	7	dɪsˈhɑ:tndz	v. 沮丧的, 灰心的( disheartened的现在分词 )
+dished	2	diʃd	a. 中凹的
 dishelm	10	dis'helm	夺去头盔
 disherison	10	dis'herizn	n. 剥夺继承权
 disherit	10	dis'herit	vt. [罕用语]=disinherit
 disherited	10	dis'herit	vt. [罕用语]=disinherit
 disheriting	10	dis'herit	vt. [罕用语]=disinherit
-dishes	8		n. 餐具
+dishes	2		n. 餐具
 dishevel	8	di'ʃevl	vt. 使蓬乱, 使头发凌乱
 disheveled	7	di'ʃevәld	a. 凌乱的,不整洁的
 disheveling	10	diˈʃevəldɪŋ	v. 凌乱的, 不整洁的( disheveled的过去分词 )
 dishevelled	6	di'ʃev(ә)ld	a. 散乱的, 衣冠不整的, 不修边幅的, 乱蓬蓬的
-dishevelling	10	dɪ'ʃevl	vt. 使(头发、衣服等)凌乱(或散乱、松散杂乱)；弄乱(头发、衣服等)
+dishevelling	8	dɪ'ʃevl	vt. 使(头发、衣服等)凌乱(或散乱、松散杂乱)；弄乱(头发、衣服等)
 dishevelment	9	dɪ'ʃevelmənt	n. 蓬乱, 凌乱
-dishevels	10	diˈʃevəldz	v. 凌乱的, 不整洁的( disheveled的现在分词 )
+dishevels	8	diˈʃevəldz	v. 凌乱的, 不整洁的( disheveled的现在分词 )
 dishful	10	'diʃful	n. 一碟, 一碟量
 dishfuls	10	'dɪʃfʊl	n. 一碟；一碟量
-dishing	10	'diʃiŋ	a. 凹陷的（表面凹陷）；碟形的
+dishing	2	'diʃiŋ	a. 凹陷的（表面凹陷）；碟形的
 dishoard	10	dis'hɔ:d	vt.抛售(囤积的货物),减少…的储存	vi.抛售囤积货物,减少储存
 dishonest	5	dis'ɒnist	a. 不诚实的	[法] 不忠实的, 不诚实的, 欺诈的
 dishonestly	8	dɪs'ɒnɪstlɪ	adv. 不诚实地, 不正直地
@@ -7476,8 +7476,8 @@ dishonorer	10	dis'ɔnə	n. ☉不名誉, 失去名誉(或信用)；不诚实的�
 dishonoring	10	dis'ɔnə	n. 拒付；不名誉；丢脸	vt. 使蒙羞；玷辱
 dishonour	7	dis'ɔnә	n. 不名誉, 使人丢脸的人/事, 耻辱, 不光彩	vt. 使丧失名誉, 使受耻辱, 使丢脸, 奸污, 拒收, 无法偿付, 拒付
 dishonourable	8		a. 不名誉的, 无耻的, 耻辱的, 不光彩的
-dishonoured	9	dɪs'ɒnəd	拒收的；拒付的；无法偿付的
-dishonours	10	dɪsˈɔnəz	n. 不名誉( dishonour的名词复数 ); 耻辱; 丢脸; 丢脸的人或事
+dishonoured	7	dɪs'ɒnəd	拒收的；拒付的；无法偿付的
+dishonours	7	dɪsˈɔnəz	n. 不名誉( dishonour的名词复数 ); 耻辱; 丢脸; 丢脸的人或事
 dishorn	10	dis'hɒ:n	vt. 除去(动物的)角
 dishorse	10	dis'hɔ:s	vt. =unhorse
 dishouse	10	dis'haus	vt. 自家里赶出, 使...无住所
@@ -7487,7 +7487,7 @@ dishtowel	8	'diʃ,tajәl	n. <美>干毛巾布, 擦碟干布
 dishware	9	'diʃwєә	n. 碟, 盆, 餐具
 dishwash	10	'dɪʃwɒʃ	v. 洗碗盘
 dishwasher	6	'diʃwɒʃә	n. 洗碗机, 洗碗工
-dishwashers	10	'dɪʃwɒʃəz	n. 洗碗碟的人, 洗碗碟机( dishwasher的复数形式 )
+dishwashers	6	'dɪʃwɒʃəz	n. 洗碗碟的人, 洗碗碟机( dishwasher的复数形式 )
 dishwashing	8	'dɪʃwɒʃɪŋ	n. 洗碗	v. 洗碗（diahwash的现在分词）
 dishwater	8	'diʃwɔ:tә	n. 洗碟子的水, (美)(非正式)味道蹩脚的汤
 dishwatery	10	'dis,wɔtәri	a. 乏味的, 枯燥的
@@ -7497,10 +7497,10 @@ disillude	10	,disi'lju:d	v. 醒悟
 disillusion	6	.disi'lu:ʒәn	n. 觉醒, 幻灭	vt. 使醒悟, 使幻想破灭
 disillusionary	10	'disi'lu:ʒәnәri	a. 令人失望的
 disillusioned	6		a. 幻想破灭了的, 大失所望的, 醒悟了的
-disillusioning	10	ˌdisiˈlu:ʒənɪŋ	v. 使不再抱幻想, 使理想破灭( disillusion的现在分词 )
+disillusioning	6	ˌdisiˈlu:ʒənɪŋ	v. 使不再抱幻想, 使理想破灭( disillusion的现在分词 )
 disillusionize	10	,disi'lu:ʒәnaiz	v. 使幻灭,使觉醒
 disillusionment	6	,disi'lju:ʒәnmәnt	n. 幻灭,觉醒
-disillusions	10	ˌdisiˈlu:ʒənz	v. 使不再抱幻想, 使理想破灭( disillusion的第三人称单数 )
+disillusions	6	ˌdisiˈlu:ʒənz	v. 使不再抱幻想, 使理想破灭( disillusion的第三人称单数 )
 disiloxane	10	dai'silәksein	二硅氧烷, 二甲硅醚
 disiloxanes	10	dai'silәkseinz	乙硅醚
 disilthianyl	10	dai'silθaiәnil	二硅噻烷基, 甲硅硫醚基
@@ -7513,7 +7513,7 @@ disimperialism	10	,disim'piәriәlizәm	n. 推翻帝国主义统治, (前帝国�
 disimprison	10	disim'prizәn	v. 释放,使出狱
 disimprove	10	,disim'pru: v	vt.使变得更坏, 使恶化	vi.变得更坏, 恶化
 disincentive	7	.disin'sentiv	a. 抑制的	n. 抑制因素
-disincentives	10	dɪsɪn'sentɪvz	n. 使受挫折的事物( disincentive的复数形式 )
+disincentives	7	dɪsɪn'sentɪvz	n. 使受挫折的事物( disincentive的复数形式 )
 disinclination	8	.disinkli'neʃәn	n. 不愿, 不感兴趣, 厌恶
 disincline	10	.disin'klain	vt. 使不愿, 使不欲
 disinclined	7	disin'klaind	a. 不愿意的, 无意于...的
@@ -7525,12 +7525,12 @@ disincorporating	10	dɪsɪn'kɔːpəreɪt	vt. 解散法人组织	vi. 解散
 disincorporation	10	'disin,kɔ:pə'reiʃən	n. disincorporate（解散）的变形
 disinfect	7	.disin'fekt	vt. 消毒	[医] 消毒
 disinfectant	6	.disin'fektәnt	a. 消毒的, 杀菌的	n. 消毒剂, 杀菌剂
-disinfectants	10	dɪsɪn'fektənts	n. 消毒剂, 杀菌剂( disinfectant的复数形式 )
-disinfected	10	dɪsɪn'fektɪd	v. 除去（感染）, 给…消毒( disinfect的过去式和过去分词 )
-disinfecting	10	ˌdɪsɪnˈfektɪŋ	v. 除去（感染）, 给…消毒( disinfect的现在分词 )
+disinfectants	6	dɪsɪn'fektənts	n. 消毒剂, 杀菌剂( disinfectant的复数形式 )
+disinfected	7	dɪsɪn'fektɪd	v. 除去（感染）, 给…消毒( disinfect的过去式和过去分词 )
+disinfecting	7	ˌdɪsɪnˈfektɪŋ	v. 除去（感染）, 给…消毒( disinfect的现在分词 )
 disinfection	7	.disin'fekʃәn	n. 消毒	[医] 消毒
 disinfector	10	.disin'fektә	n. 消毒器具, 消毒剂, 消毒者	[医] 消毒器
-disinfects	10	ˌdɪsɪnˈfekts	v. 除去（感染）, 给…消毒( disinfect的第三人称单数 )
+disinfects	7	ˌdɪsɪnˈfekts	v. 除去（感染）, 给…消毒( disinfect的第三人称单数 )
 disinfest	10	.disin'fest	vt. 驱除害虫
 disinfestation	10	,disin,fes'teiʃәn	灭(昆)虫法
 disinfested	10	dɪsɪn'fest	vt. 消灭害虫, 驱除害虫
@@ -7546,9 +7546,9 @@ disingenuously	8	ˌdɪsɪn'dʒenjʊəslɪ	adv. 不诚实地, 不坦白地
 disingenuousness	9		n. disingenuous的变形
 disinherit	8	'disin'herit	vt. 剥夺...的继承权	[法] 剥夺继承权
 disinheritance	10	.disin'heritәns	n. 剥夺继承权	[法] 剥夺继承权, 废嫡
-disinherited	9	ˈdisinˈheritid	v. 剥夺继承权, 剥夺特权( disinherit的过去式和过去分词 )
-disinheriting	10	ˈdisinˈheritɪŋ	v. 剥夺继承权, 剥夺特权( disinherit的现在分词 )
-disinherits	10	ˈdisinˈherits	v. 剥夺继承权, 剥夺特权( disinherit的第三人称单数 )
+disinherited	8	ˈdisinˈheritid	v. 剥夺继承权, 剥夺特权( disinherit的过去式和过去分词 )
+disinheriting	8	ˈdisinˈheritɪŋ	v. 剥夺继承权, 剥夺特权( disinherit的现在分词 )
+disinherits	8	ˈdisinˈherits	v. 剥夺继承权, 剥夺特权( disinherit的第三人称单数 )
 disinhibition	9	,disinhi'biʃәn	[医] 抑制解除
 disinhume	10	,disin'hju:m	v. 挖掘,掘出
 disinsection	10	,disin'sekʃәn	n. 昆虫扑灭
@@ -7556,9 +7556,9 @@ disinsectize	10	,disin'sektaiz	vt.灭除(飞机等)内部的昆虫
 disintegrable	10	dis'inti^rәbl	能(在水中)崩解的, 易碎裂[蜕变]的, 可分解[裂]的
 disintegrant	10	dis'inti^rәnt	n. 分解质
 disintegrate	5	dis'intigreit	vt. (使)分解, (使)碎裂	[医] 分解, 分裂, 蜕变
-disintegrated	9	dɪsˈɪntɪˌgreɪtid	v. （使）破裂[分裂, 粉碎], （使）崩溃( disintegrate的过去式和过去分词 )
-disintegrates	10	dɪsˈɪntɪˌgreɪts	n. （使）破裂[分裂, 粉碎], （使）崩溃( disintegrate的名词复数 )	v. （使）破裂[分裂, 粉碎], （使）崩溃( disintegrate的第三人称单数 )
-disintegrating	7		a. 分裂的；瓦解的
+disintegrated	5	dɪsˈɪntɪˌgreɪtid	v. （使）破裂[分裂, 粉碎], （使）崩溃( disintegrate的过去式和过去分词 )
+disintegrates	5	dɪsˈɪntɪˌgreɪts	n. （使）破裂[分裂, 粉碎], （使）崩溃( disintegrate的名词复数 )	v. （使）破裂[分裂, 粉碎], （使）崩溃( disintegrate的第三人称单数 )
+disintegrating	5		a. 分裂的；瓦解的
 disintegration	6	dis.inti'greiʃәn	n. 瓦解	[化] 破碎; 崩解; 蜕变
 disintegrative	10	dɪ'sɪntɪɡrətɪv	a. 使分裂的, 使崩溃的
 disintegrator	10	dis'intigreitә	n. 分解者, 粉碎机	[医] 解磨机, 碎磨机
@@ -7569,9 +7569,9 @@ disinterestedly	9	dis'intristidli	adv. 公正地；无私地；无偏见地
 disinterestedness	9	dis'intrəstidnis	n. 公正无私；漠不关心；不感兴趣
 disinteresting	10	dɪ'sɪntɜ:rɪstɪŋ	a. 索然无味的, 无聊的	v. 公正的( disinterested的过去分词 ); 无私的; 不感兴趣的; 不关心的
 disintermediate	10	,disintә'mi:dieit	vi.<美>作非居间化投资,从银行提取存款直接进行证券投资
-disinterred	10	dɪsɪn'tɜ:d	v. 掘出（尸体）( disinter的过去式和过去分词 )
-disinterring	10	dɪ'sɪntɜ:rɪŋ	v. 掘出（尸体）( disinter的现在分词 )
-disinters	10	ˌdɪsɪnˈtɜ:z	v. 掘出（尸体）( disinter的第三人称单数 )
+disinterred	9	dɪsɪn'tɜ:d	v. 掘出（尸体）( disinter的过去式和过去分词 )
+disinterring	9	dɪ'sɪntɜ:rɪŋ	v. 掘出（尸体）( disinter的现在分词 )
+disinters	9	ˌdɪsɪnˈtɜ:z	v. 掘出（尸体）( disinter的第三人称单数 )
 disintoxicate	10	disin'tɔksikeit	v. 为...解酒(毒),使戒酒(毒)
 disinvest	10	ˌdɪsɪnˈvest	vi. （常与from连用）减资, 投资缩减
 disinvestment	8	disin'vestmәnt	n. 蚀本, 投资减缩	[经] 负投资, 停止投资, 减少投资
@@ -7581,14 +7581,14 @@ disinvolvement	10	,disin'vɔlvmənt	n. 撤销在政治、军事卷入中所承�
 disject	10	dis'dʒekt	v. 使裂开, 使散开
 disjection	10	dɪsd'ʒekʃn	n. 使裂开, 使散开
 disjoin	9	dis'dʒɒin	v. (使)分开, (使)分离
-disjoined	10	dɪs'dʒɒɪn	vt. 使…分开	vi. 分离
-disjoining	10	dɪs'dʒɒɪn	vt. 使…分开	vi. 分离
-disjoins	10	dɪs'dʒɒɪn	vt. 使…分开	vi. 分离
+disjoined	9	dɪs'dʒɒɪn	vt. 使…分开	vi. 分离
+disjoining	9	dɪs'dʒɒɪn	vt. 使…分开	vi. 分离
+disjoins	9	dɪs'dʒɒɪn	vt. 使…分开	vi. 分离
 disjoint	9	dis'dʒɒint	v. (使)脱节, (使)解体, (使)脱臼
 disjointed	7	dis'dʒɔintid	a. 关节脱位的, 脱臼的, 脱节的, 没有条理的, 次序混乱的, 杂乱的, 支离的	[计] 不交的
 disjointedly	10	dɪsˈdʒɒɪntədlɪ	adv. 不连贯地；正常秩序被打乱了的
-disjointing	10	dɪsˈdʒɔɪntɪdɪŋ	v. 脱离开的, 不连贯的( disjointed的过去分词 )
-disjoints	10	dɪsˈdʒɔɪntɪdz	v. 脱离开的, 不连贯的( disjointed的现在分词 )
+disjointing	9	dɪsˈdʒɔɪntɪdɪŋ	v. 脱离开的, 不连贯的( disjointed的过去分词 )
+disjoints	9	dɪsˈdʒɔɪntɪdz	v. 脱离开的, 不连贯的( disjointed的现在分词 )
 disjunct	9	dis'dʒʌŋkt	a. 分离的, 间断的
 disjunction	7	dis'dʒʌŋkʃәn	n. 分离, 分裂, 分断
 disjunctive	8	dis'dʒʌŋktiv	a. 分离的, 分隔的	n. 反意连接词, 选言命题
@@ -7600,30 +7600,30 @@ disk error	3		磁碟错误	磁盘错误
 disk jockey	4	disk ˈdʒɔki	圆薄膜, 圆膜片
 diskery	10	'diskәri	唱片制造商
 diskette	8	'diskit	n. 磁盘	[计] 软磁盘
-diskettes	10	dɪs'kets	n. 磁盘, 磁碟( diskette的复数形式 )
+diskettes	8	dɪs'kets	n. 磁盘, 磁碟( diskette的复数形式 )
 disking	10	'diskiŋ	[航空]地面小距
 diskogram	10	'diskә,^ræm	椎间盘X线(照)片
 disleave	10	dis'li:v	v. 使失去叶子
 dislikable	10	dis'laikәbl	a. 可厌的,可憎的,使人厌恶的
 dislike	4	dis'laik	n. 嫌恶	vt. 讨厌, 不喜欢
 dislikeable	10	dis'laikәbl	a. 可厌的,可憎的,使人厌恶的
-disliked	9	disˈlaikt	v. 不喜欢, 厌恶( dislike的过去式和过去分词 )
+disliked	4	disˈlaikt	v. 不喜欢, 厌恶( dislike的过去式和过去分词 )
 dislikeful	10	dɪs'laɪkfəl	a. 令人嫌恶的, 讨厌的
 disliken	10	dis'laikən	vt. [废语]假扮；伪装；使不像
-disliking	10	disˈlaikɪŋ	v. 不喜欢, 厌恶( dislike的现在分词 )
+disliking	4	disˈlaikɪŋ	v. 不喜欢, 厌恶( dislike的现在分词 )
 dislimn	10	dis'lim	vi.vt. 变模糊
 dislocable	10	dis'lәukәbl	可错位的
 dislocate	7	'dislәukeit	vt. 脱臼, 弄乱
 dislocated	7	'dɪsləkeɪtɪd	a. [医]移位的, 离位的, 脱位的	v. 使（骨头）关节脱位( dislocate的过去式和过去分词 ); 使（交通, 事务等）混乱
-dislocates	10	ˈdɪsləʊˌkeɪts	v. 使（骨头）关节脱位( dislocate的第三人称单数 ); 使（交通, 事务等）混乱
-dislocating	10	ˈdɪsləʊˌkeɪtɪŋ	v. 使（骨头）关节脱位( dislocate的现在分词 ); 使（交通, 事务等）混乱
+dislocates	7	ˈdɪsləʊˌkeɪts	v. 使（骨头）关节脱位( dislocate的第三人称单数 ); 使（交通, 事务等）混乱
+dislocating	7	ˈdɪsləʊˌkeɪtɪŋ	v. 使（骨头）关节脱位( dislocate的现在分词 ); 使（交通, 事务等）混乱
 dislocation	6	dislou'keiʃәn	n. 脱臼, 转位, 混乱	[化] 位错; 转位
 dislodge	6	dis'lɒdʒ	vt. 逐出, 使移动, 驱逐	vi. 离开原位
-dislodged	9	dɪsˈlɔdʒd	v. 把…赶出, 从…逐出, 把…移去( dislodge的过去式和过去分词 )
+dislodged	6	dɪsˈlɔdʒd	v. 把…赶出, 从…逐出, 把…移去( dislodge的过去式和过去分词 )
 dislodgement	10	disˊlɒdʒmәnt	n. 逐出;移动;驱逐
 dislodger	10	dis'lɔdʒә	沉积槽
-dislodges	10	dɪsˈlɔdʒz	v. 把…赶出, 从…逐出, 把…移去( dislodge的第三人称单数 )
-dislodging	10	dɪs'lɒdʒɪŋ	v. 把…赶出, 从…逐出, 把…移去( dislodge的现在分词 )
+dislodges	6	dɪsˈlɔdʒz	v. 把…赶出, 从…逐出, 把…移去( dislodge的第三人称单数 )
+dislodging	6	dɪs'lɒdʒɪŋ	v. 把…赶出, 从…逐出, 把…移去( dislodge的现在分词 )
 dislodgment	10	dɪs'lɒdʒmənt	n. 赶出, 移动
 disloyal	7	dis'lɒiәl	a. 不实的, 不义的, 不忠的
 disloyally	10	dɪs'lɔɪəlɪ	adv. 不诚实地, 不义地
@@ -7632,36 +7632,36 @@ disluster	10	dis'lʌstә	失去光泽
 dismal	5	'dizmәl	a. 阴沉的, 凄凉的, 令人忧郁的	n. 低落的情绪, 沼泽
 dismally	7		adv. 沉闷地；阴暗地
 dismantle	4	dis'mæntl	vt. 拆除...的设备, 分解, 去除覆盖物
-dismantled	8	disˈmæntld	v. 拆开( dismantle的过去式和过去分词 ); 拆卸; 废除; 取消
+dismantled	4	disˈmæntld	v. 拆开( dismantle的过去式和过去分词 ); 拆卸; 废除; 取消
 dismantlement	9		[经] (机器等)拆卸
-dismantles	10	disˈmæntlz	v. 拆开( dismantle的第三人称单数 ); 拆卸; 废除; 取消
-dismantling	6	dis'mæntliŋ	(枪枝)分解
+dismantles	4	disˈmæntlz	v. 拆开( dismantle的第三人称单数 ); 拆卸; 废除; 取消
+dismantling	4	dis'mæntliŋ	(枪枝)分解
 dismask	10	dɪz'mɑ:sk	vt. 除去面罩
 dismast	10	dis'mɑ:st	vt. 取下桅杆, 折断桅杆
 dismasted	10	dɪs'mɑːst	vt. 折断桅杆；夺掉桅杆
 dismasting	10	dɪs'mɑːst	vt. 折断桅杆；夺掉桅杆
 dismay	5	dis'mei	n. 沮丧	vt. 使惊愕, 使气馁
-dismayed	6	dɪsˈmeɪd	a. 惊愕的; 惊慌的; 沮丧的; 失望的	v. 使惊愕, 使焦虑, 使气馁( dismay的过去式和过去分词 )
+dismayed	5	dɪsˈmeɪd	a. 惊愕的; 惊慌的; 沮丧的; 失望的	v. 使惊愕, 使焦虑, 使气馁( dismay的过去式和过去分词 )
 dismayful	10	dɪs'meɪfəl	a. 令人丧胆的, 令人惊愕的
-dismaying	9	disˈmeiŋ	v. 使惊愕, 使焦虑, 使气馁( dismay的现在分词 )
+dismaying	5	disˈmeiŋ	v. 使惊愕, 使焦虑, 使气馁( dismay的现在分词 )
 dismayingly	9	dɪs'meɪɪŋlɪ	adv. 令人沮丧地, 令人惊愕地
-dismays	10	disˈmeiz	n. 惊愕, 气馁( dismay的名词复数 )	v. 使惊愕, 使焦虑, 使气馁( dismay的第三人称单数 )
+dismays	5	disˈmeiz	n. 惊愕, 气馁( dismay的名词复数 )	v. 使惊愕, 使焦虑, 使气馁( dismay的第三人称单数 )
 disme	10	daim	n. (美国1792年铸的)1角硬币
 dismember	7	dis'membә	vt. 割断手足, 支解, 分割
-dismembered	8	dis'membəd	v. 分割…的肢体, 肢解( dismember的过去式和过去分词); 身首异处
-dismembering	10	dɪsˈmembərɪŋ	v. 分割…的肢体, 肢解( dismember的现在分词 )
+dismembered	7	dis'membəd	v. 分割…的肢体, 肢解( dismember的过去式和过去分词); 身首异处
+dismembering	7	dɪsˈmembərɪŋ	v. 分割…的肢体, 肢解( dismember的现在分词 )
 dismemberment	7		[医] 肢体[部分]切断
-dismembers	10	dɪsˈmembəz	v. 分割…的肢体, 肢解( dismember的第三人称单数 )
+dismembers	7	dɪsˈmembəz	v. 分割…的肢体, 肢解( dismember的第三人称单数 )
 dismicrite	10	dis'mikrait	磐斑灰泥岩
 dismiss	3	dis'mis	vt. 解散, 开除, 解职	vi. 解散	[计] 解散
 dismiss from	3		解雇, 开除, 消除
 dismiss the class	3		下课
 dismissal	3	dis'misәl	n. 免职, 解雇	[经] 解雇
-dismissals	10	dɪsˈmɪsəlz	n. 解雇, 免职, 开除( dismissal的复数形式 )
-dismissed	9	dɪs'mɪst	v. 解雇( dismiss的过去式和过去分词 ); （使击球员或球队）退场; 使退去; 驳回
-dismisses	10	dɪs'mɪs	vt. 解散；解雇；开除；让...离开	vi. 解散
+dismissals	3	dɪsˈmɪsəlz	n. 解雇, 免职, 开除( dismissal的复数形式 )
+dismissed	3	dɪs'mɪst	v. 解雇( dismiss的过去式和过去分词 ); （使击球员或球队）退场; 使退去; 驳回
+dismisses	3	dɪs'mɪs	vt. 解散；解雇；开除；让...离开	vi. 解散
 dismissible	10	dis'misәbl	a. 可解雇的
-dismissing	10	disˈmisɪŋ	v. 解雇( dismiss的现在分词 ); （使击球员或球队）退场; 使退去; 驳回
+dismissing	3	disˈmisɪŋ	v. 解雇( dismiss的现在分词 ); （使击球员或球队）退场; 使退去; 驳回
 dismission	10	dis'miʃәn	n. 免职, 解雇,不予考虑
 dismissive	6	dis'misiv	a. 轻视的
 dismissively	7		adv. 轻蔑地；不屑一顾地
@@ -7669,9 +7669,9 @@ dismoded	10	dis'mәjdid	过时的
 dismount	6	dis'maunt	v. (使)下马	[计] 卸除卷
 dismountability	10	dis,mauntә'biliti	可拆性
 dismountable	10	,dis'majntәbl	a. 可拆卸的
-dismounted	10	dɪsˈmaʊntid	v. 下车, 下马( dismount的过去式和过去分词 )
-dismounting	10	dis'mauntiŋ	拆卸, 拆散, 拆除
-dismounts	10	dɪsˈmaʊnts	v. 下车, 下马( dismount的第三人称单数 )
+dismounted	6	dɪsˈmaʊntid	v. 下车, 下马( dismount的过去式和过去分词 )
+dismounting	6	dis'mauntiŋ	拆卸, 拆散, 拆除
+dismounts	6	dɪsˈmaʊnts	v. 下车, 下马( dismount的第三人称单数 )
 dismutase	10	dis'mju:teis	岐化酶
 disnature	10	dis'neitʃә	vt. 使不自然
 disnatured	10	dɪs'neɪtʃə	vt. 使……不自然；使……失去自然形态
@@ -7681,9 +7681,9 @@ disneyland	7	'diznilænd	n. 迪斯尼乐园
 disobedience	6	.disә'bi:djәns	n. 不服从, 不孝, 违反
 disobedient	7	.disә'bi:djәnt	a. 不服从的, 不孝的, 违背的
 disobey	6	.disә'bei	v. 违反, 不服从
-disobeyed	10	ˌdɪsəˈbeɪd	v. 不服从, 不顺从( disobey的过去式和过去分词 )
-disobeying	10	ˌdɪsəˈbeɪŋ	v. 不服从, 不顺从( disobey的现在分词 )
-disobeys	10	ˌdɪsəˈbeɪz	v. 不服从, 不顺从( disobey的第三人称单数 )
+disobeyed	6	ˌdɪsəˈbeɪd	v. 不服从, 不顺从( disobey的过去式和过去分词 )
+disobeying	6	ˌdɪsəˈbeɪŋ	v. 不服从, 不顺从( disobey的现在分词 )
+disobeys	6	ˌdɪsəˈbeɪz	v. 不服从, 不顺从( disobey的第三人称单数 )
 disobligation	10	,disəblə'ɡeiʃən	n. 摆脱职责(或责任、义务)；[古语]得罪；不施惠
 disoblige	10	.disә'blaidʒ	vt. 不满足...的愿望, 得罪, 使感不便
 disobliged	10	dɪsə'blaɪdʒ	vt. 悖人意；对人不亲切；使生气
@@ -7700,11 +7700,11 @@ disorb	10	dis'ɔ:b	vt. [古语]；剥夺…王位标志上的宝球；剥夺…�
 disorbit	10	dis'ɔ:bit	脱轨, 离开轨道, 轨道下降
 disord	10	dɪ'sɔ:d	abbr. disorder 杂乱, 混乱, 无秩序状态
 disorder	3	dis'ɒ:dә	n. 杂乱, 混乱	vt. 扰乱, 使失调
-disordered	6	dis'ɒ:dәd	a. 混乱的, 发狂的, 害了病的
+disordered	3	dis'ɒ:dәd	a. 混乱的, 发狂的, 害了病的
 disordering	10	dɪ'sɔ:dərɪŋ	无序化
 disorderliness	10	dis'ɒ:dәlinis	n. 无秩序, 混乱, 骚动
 disorderly	6	dis'ɒ:dәli	a. 无秩序的, 乱的, 骚乱的	[法] 妨害治安的, 骚乱的, 无法无天的
-disorders	10	disˈɔ:dəz	n. 混乱( disorder的名词复数 ); 凌乱; 骚乱; （身心、机能）失调
+disorders	3	disˈɔ:dəz	n. 混乱( disorder的名词复数 ); 凌乱; 骚乱; （身心、机能）失调
 disordus	10	dis'ɔ:dәs	无序线
 disorganisation	9	dɪsɔ:ɡənaɪ'zeɪʃən	n. 计划混乱	[医]n.瓦解, 结构破坏
 disorganise	8		vt. 瓦解, 打乱
@@ -7716,27 +7716,27 @@ disorganizer	10	dɪs'ɔːɡə,naɪzə	n. 捣乱分子, 破坏分子, 扰乱分�
 disorient	7	dis'ɒ:rient	vt. 使失去方向, 使迷惑
 disorientate	9	dis'ɒ:rienteit	vt. 使失去方向, 使迷惑
 disorientated	7	dɪsˈɔ:rɪənteɪtid	v. 使迷失方向( disorientate的过去式和过去分词 )
-disorientates	10	dɪsˈɔ:rɪənteɪts	n. 使迷失方向( disorientate的复数形式 )	v. 使迷失方向( disorientate的第三人称单数 )
+disorientates	9	dɪsˈɔ:rɪənteɪts	n. 使迷失方向( disorientate的复数形式 )	v. 使迷失方向( disorientate的第三人称单数 )
 disorientating	9	dɪsˈɔ:rɪənteɪtɪŋ	v. 使迷失方向( disorientate的现在分词 )
 disorientation	7	dis.ɒ:rien'teiʃәn	n. 迷向, 迷惑	[化] 解取向; 乱取向
 disoriented	6	dis'ɔ:rientid	a. 无判断力的；分不清方向或目标的
-disorienting	8	dɪsˈɔ:ri:ˌentɪŋ	v. 使（某人）迷失方向( disorient的现在分词 )
-disorients	10	dɪsˈɔ:ri:ˌents	n. 使（某人）迷失方向( disorient的名词复数 )	v. 使（某人）迷失方向( disorient的第三人称单数 )
+disorienting	7	dɪsˈɔ:ri:ˌentɪŋ	v. 使（某人）迷失方向( disorient的现在分词 )
+disorients	7	dɪsˈɔ:ri:ˌents	n. 使（某人）迷失方向( disorient的名词复数 )	v. 使（某人）迷失方向( disorient的第三人称单数 )
 disown	7	dis'әun	vt. 否认	[计] 不认, 驱逐
-disowned	10	dɪsˈəʊnd	v. 否认, 否认与…有关系, 断绝与…的关系( disown的过去式和过去分词 )
-disowning	10	dɪsˈəʊnɪŋ	v. 否认, 否认与…有关系, 断绝与…的关系( disown的现在分词 )
-disowns	10	dɪsˈəʊnz	v. 否认, 否认与…有关系, 断绝与…的关系( disown的第三人称单数 )
+disowned	7	dɪsˈəʊnd	v. 否认, 否认与…有关系, 断绝与…的关系( disown的过去式和过去分词 )
+disowning	7	dɪsˈəʊnɪŋ	v. 否认, 否认与…有关系, 断绝与…的关系( disown的现在分词 )
+disowns	7	dɪsˈəʊnz	v. 否认, 否认与…有关系, 断绝与…的关系( disown的第三人称单数 )
 disoxidation	10	dis,ɔksi'deiʃәn	减氧(作用)
 disparage	7	dis'pæridʒ	vt. 蔑视, 贬损	[法] 轻视, 贬低, 诽谤
-disparaged	9	dɪˈspærɪdʒd	v. 轻视( disparage的过去式和过去分词 ); 贬低; 批评; 非难
+disparaged	7	dɪˈspærɪdʒd	v. 轻视( disparage的过去式和过去分词 ); 贬低; 批评; 非难
 disparagement	8	dis'pæridʒmәnt	n. 轻视, 说...坏话, 毁谤, 贬低, 轻蔑	[法] 诽谤, 不相称
 disparager	10	dɪs'pærɪdʒə	n. 毁谤者, 贬损者
-disparages	10	dɪˈspærɪdʒz	v. 轻视( disparage的第三人称单数 ); 贬低; 批评; 非难
+disparages	7	dɪˈspærɪdʒz	v. 轻视( disparage的第三人称单数 ); 贬低; 批评; 非难
 disparaging	7	dis'pæridʒiŋ	a. 蔑视的, 轻视的, 毁谤的
 disparagingly	7	dɪ'spærɪdʒɪŋlɪ	adv. 以贬抑的口吻, 以轻视的态度
 disparate	5	'dispәrәt	a. 根本不同的, 全异的, 不相干的	n. 无法相比的东西(或人)
 dispareunia	10	dis'pæriәniә	情感不快
-disparities	10	dɪˈspærɪti:z	n. 不同( disparity的名词复数 ); 不等; 不一致; 悬殊
+disparities	5	dɪˈspærɪti:z	n. 不同( disparity的名词复数 ); 不等; 不一致; 悬殊
 disparity	5	dis'pæriti	n. 不一致	[医] 差异, 不等
 dispark	10	dis'pɑ:k	vt. 开放(私人花园)
 disparlure	10	'dispɑ:ljjә(r)	n. 雌舞毒蛾引诱剂,环氧十九烷
@@ -7751,25 +7751,25 @@ dispatch a meal	5		三口两口把饭吃完
 dispatch box	5	disˈpætʃ bɔks	n. 公文箱
 dispatch case	5	disˈpætʃ keis	公文包
 dispatch rider	5	disˈpætʃ ˈraɪdə	n. 骑摩托车或骑马的通信员
-dispatched	10	dɪs'pætʃt	v. （常指为了特殊原因或执行特殊任务而迅速地）派遣( dispatch的过去式和过去分词 ); 杀死; （迅速地）发出; 迅速
+dispatched	5	dɪs'pætʃt	v. （常指为了特殊原因或执行特殊任务而迅速地）派遣( dispatch的过去式和过去分词 ); 杀死; （迅速地）发出; 迅速
 dispatcher	6	dis'pætʃә	n. 发送者, 配车员, 调度员	[计] 调度程序; 调度器
-dispatchers	10	dɪs'pætʃəz	调度员
-dispatches	10	disˈpætʃiz	n. （使者等的）派遣( dispatch的名词复数 ); 急件; 迅速办理（或办妥、摆脱）; （记者发回的）新闻报道	v. （常指为了特殊原因或执行特殊任务而迅速地）派遣( dispatch的第三人称单数 ); 杀死; （迅速地）发出; 迅速处理
+dispatchers	6	dɪs'pætʃəz	调度员
+dispatches	5	disˈpætʃiz	n. （使者等的）派遣( dispatch的名词复数 ); 急件; 迅速办理（或办妥、摆脱）; （记者发回的）新闻报道	v. （常指为了特殊原因或执行特殊任务而迅速地）派遣( dispatch的第三人称单数 ); 杀死; （迅速地）发出; 迅速处理
 dispatchment	10	dɪs'pætʃmənt	派遣
 dispauper	10	dis'pɔ:pә	[律]宣告某人不再具有贫户身分
 dispauperize	10	dis'pɔ:pәraiz	v. 使不再为贫民, 使远离贫民
 dispeace	10	dis'pi:s	n. 不安, 纷争
 dispel	5	dis'pel	vt. 驱散, 驱逐
-dispelling	10	dɪˈspelɪŋ	v. 驱散, 赶跑( dispel的现在分词 )
-dispels	10	dɪˈspelz	v. 驱散, 赶跑( dispel的第三人称单数 )
+dispelling	5	dɪˈspelɪŋ	v. 驱散, 赶跑( dispel的现在分词 )	vt. 驱散, 驱逐
+dispels	5	dɪˈspelz	v. 驱散, 赶跑( dispel的第三人称单数 )
 dispend	10	dɪs'pend	v. 用, 浪费
 dispender	10	dis'pend	vt. [废语]付钱, 付出, 花费, 消费
 dispensability	10	dis.pensә'biliti	n. 可分配, 可宽恕, 可特别恕免
 dispensable	8	dis'pensәbl	a. 不是必要的, 可有可无的
-dispensaries	10	dɪˈspensəri:z	n. 医务室, 药房( dispensary的名词复数 )
+dispensaries	7	dɪˈspensəri:z	n. 医务室, 药房( dispensary的名词复数 )
 dispensary	7	dis'pensәri	n. (尤指医院的)药房, 诊疗所	[医] 医务所, 防治所, 药房
 dispensation	6	.dispen'seiʃәn	n. 分配, 施与, (义务的)免除	[法] 特免权, 豁免, 执行
-dispensations	10	ˌdispenˈseiʃənz	n. 分配( dispensation的复数形式 )
+dispensations	6	ˌdispenˈseiʃənz	n. 分配( dispensation的复数形式 )
 dispensative	10	dis'pensətiv	a. 特许权的, 给予特许(或豁免)的[亦作dispensatory]
 dispensator	10	'dɪspenseɪtə	n. [古语]；分发者；分配者；施与者；供给者
 dispensatories	10	dɪs'pensətərɪ	n. 处方集；药房	a. 分配的
@@ -7778,10 +7778,10 @@ dispensatory	10	dis'pensәtәri	n. 药房	[医] 处方集
 dispense	4	dis'pens	vt. 分发, 分配	vi. 特许, 豁免
 dispense medicine	4		配药
 dispense with	4		免除, 省却, 无需
-dispensed	10	disˈpenst	v. 分配( dispense的过去式和过去分词 ); 施与; 配（药）
+dispensed	4	disˈpenst	v. 分配( dispense的过去式和过去分词 ); 施与; 配（药）
 dispenser	6	dis'pensә	n. 分配者, 药剂师, 配药员, 分配器	[医] 调剂员
-dispensers	10	dɪˈspensəz	n. 配药师( dispenser的复数形式 ); 分配器; 自动售卖机; 自动取款机（或取水机等）
-dispensing	8		[医] 调剂, 配药
+dispensers	6	dɪˈspensəz	n. 配药师( dispenser的复数形式 ); 分配器; 自动售卖机; 自动取款机（或取水机等）
+dispensing	4		[医] 调剂, 配药
 dispeople	10	dis'pi:pl	v. 消灭...的居民, 减少人口
 dispeopled	10	,dɪs'piːpl	vt. 减少人口；消灭……的居民
 dispeopling	10	,dɪs'piːpl	vt. 减少人口；消灭……的居民
@@ -7793,12 +7793,12 @@ dispersancy	10	dis'pә:sәnsi	分散力[性]
 dispersant	9	dis'pә:sәnt	[计] 分散剂
 dispersate	10	'dispә:seit	分散质
 disperse	4	dis'pә:s	vt. 分散, 传播, 散开	vi. 分散	a. 分散的	[计] 分散
-dispersed	6	dis'pә:st	a. 被驱散的, 被分散的, 散布的
+dispersed	4	dis'pә:st	a. 被驱散的, 被分散的, 散布的
 dispersedly	10	dis'pә:sidli	adv. 分散地, 散开地, 散乱地
 dispersemeter	10	dis'pә:simitә	色散计, 弥散计
 disperser	10	dɪs'pɜ:sə	分散剂
-disperses	10	disˈpə:siz	v. （使）分散( disperse的第三人称单数 ); 疏散; 驱散; 散布
-dispersing	10	dɪ'spɜ:sɪŋ	v. （使）分散( disperse的现在分词 ); 疏散; 驱散; 散布
+disperses	4	disˈpə:siz	v. （使）分散( disperse的第三人称单数 ); 疏散; 驱散; 散布
+dispersing	4	dɪ'spɜ:sɪŋ	v. （使）分散( disperse的现在分词 ); 疏散; 驱散; 散布
 dispersion	7	dis'pә:ʃәn	n. 散布	[化] 分散; 分散作用; 分散体; 色散; 离差
 dispersive	9	dis'pә:siv	a. 分散的
 dispersiveness	10	dɪs'pɜ:sɪvnəs	分散性
@@ -7809,15 +7809,15 @@ dispirit	8	dis'pirit	vt. 使沮丧, 使气馁
 dispirited	8	dis'piritid	a. 沮丧的, 意气消沉的, 没精打采的, 没有精神的, 垂头丧气的
 dispiritedly	9	dis'piritidli	adv. 没精神地, 气馁地
 dispiriting	7	dɪˈspɪrɪtɪŋ	v. 沮丧的( dispirited的过去分词 )
-dispirits	10	dɪˈspɪrɪtɪdz	v. 沮丧的( dispirited的现在分词 )
+dispirits	8	dɪˈspɪrɪtɪdz	v. 沮丧的( dispirited的现在分词 )
 dispirodecane	10	dai,spaiәrә'dekein	二螺癸烷
 dispiteous	10	dis'pitiәs	a. 残忍的
 displace	4	dis'pleis	vt. 移置, 替换, 转移
-displaced	5	dis'pleist	a. 位移的；无家可归的；被取代的
+displaced	4	dis'pleist	a. 位移的；无家可归的；被取代的
 displacement	5	dis'pleismәnt	n. 换置, 移位, 移动, 取代	[化] 顶替展开法
-displacements	10	dɪsp'leɪsmənts	n. 取代( displacement的复数形式 ); 替代; 移位; 免职
-displaces	10	disˈpleisiz	v. 移动( displace的第三人称单数 ); 替换; 移走; 撤职
-displacing	10	disˈpleisɪŋ	v. 移动( displace的现在分词 ); 替换; 移走; 撤职
+displacements	5	dɪsp'leɪsmənts	n. 取代( displacement的复数形式 ); 替代; 移位; 免职
+displaces	4	disˈpleisiz	v. 移动( displace的第三人称单数 ); 替换; 移走; 撤职
+displacing	4	disˈpleisɪŋ	v. 移动( displace的现在分词 ); 替换; 移走; 撤职
 displacive	10	dis'pleisiv	位移性的
 displant	10	dis'plɑ:nt	[废]移植, 移置, 移去
 displantation	10	dis,plɑ:n-'teiʃən; -'plæn-	n. displant的变形
@@ -7826,13 +7826,13 @@ display	2	dis'plei	n. 显示, 陈列, 炫耀, 显示器	vt. 陈列, 显示, 表�
 display bin	4		= dump bin
 display case	2		展示柜
 display goods to	2		向…展示商品
-displayed	8	dis'pleid	a. 显示的
+displayed	2	dis'pleid	a. 显示的
 displayscreen	10	disˊpleiskriːn	显示屏幕
 displease	7	dis'pli:z	v. 使不愉快, 使(人)生气
 displeased	7		a. 不快的；生气的
 displeasedly	10	dis'pli:zidli	adv. displease的变形
-displeases	10	dɪsˈpli:ziz	v. 冒犯, 使生气, 使不愉快( displease的第三人称单数 )
-displeasing	10	dis'pli:ziŋ	a. 令人不愉快的, 令人发火的
+displeases	7	dɪsˈpli:ziz	v. 冒犯, 使生气, 使不愉快( displease的第三人称单数 )
+displeasing	7	dis'pli:ziŋ	a. 令人不愉快的, 令人发火的
 displeasure	6	dis'pleʒә	n. 不愉快, 生气, 不满
 displenish	10	dis'pleniʃ	vt. [苏格兰英语]=deplenish
 displode	10	dis'plәud	v. <古>=explode
@@ -7844,32 +7844,32 @@ dispondee	10	dai'spɔndi	n. 【韵律学】双(重)扬扬格
 disponge	10	dɪs'pʌndʒ	vt. 听任…(像从海绵中一样)滴水[为dispunge的异体词]
 dispope	10	dɪs'pɒp	v. 剥夺教皇的尊严, 罢黜教皇的职位
 disport	9	dis'pɒ:t	v. 玩耍, 娱乐	n. 娱乐
-disported	10	dɪˈspɔ:tid	v. 嬉戏, 玩乐, 自娱( disport的过去式和过去分词 )
-disporting	10	dɪˈspɔ:tɪŋ	v. 嬉戏, 玩乐, 自娱( disport的现在分词 )
-disports	10	dɪˈspɔ:ts	v. 嬉戏, 玩乐, 自娱( disport的第三人称单数 )
+disported	9	dɪˈspɔ:tid	v. 嬉戏, 玩乐, 自娱( disport的过去式和过去分词 )
+disporting	9	dɪˈspɔ:tɪŋ	v. 嬉戏, 玩乐, 自娱( disport的现在分词 )
+disports	9	dɪˈspɔ:ts	v. 嬉戏, 玩乐, 自娱( disport的第三人称单数 )
 disposability	10	dis,pəuzəɡ'biləti	n. disposable（用后便扔的物品, 一次性物品, 不回收的物品；一次性使用的, 用完便扔的）的变形
 disposable	5	dis'pәuzәbl	a. 可任意处理的	[法] 可任意处理或处置的, 可自由使用的
 disposal	3	dis'pәuzәl	n. 丢掉, 处理, 排列, 销毁, 布置	[医] 处理, 处置
 disposal of refuse	3		垃圾处理
-disposals	10	disˈpəuzəlz	n. （事情的）处置( disposal的复数形式 ); （自由）处置权; 清除; 排列
+disposals	3	disˈpəuzəlz	n. （事情的）处置( disposal的复数形式 ); （自由）处置权; 清除; 排列
 dispose	4	dis'pәuz	vt. 处理, 排列, 布置	vi. 处置
 dispose for	4		使倾向于
 dispose of	4		处理, 安排, 转让, 卖掉, 除掉, 吃光, 解决
-disposed	6	di'spәjzd	a. 愿意, 倾向于
+disposed	4	di'spәjzd	a. 愿意, 倾向于
 disposedness	10	dis'pəuzidnis	n. disposed的变形
 disposer	9	dis'pәuzә	n. 处理者；清除器；碎渣机
-disposes	10	disˈpəuziz	v. 处理, 处置( dispose的第三人称单数 ); 布置; 使愿意或准备做
-disposing	10	disˈpəuzɪŋ	v. 处理, 处置( dispose的现在分词 ); 布置; 使愿意或准备做
+disposes	4	disˈpəuziz	v. 处理, 处置( dispose的第三人称单数 ); 布置; 使愿意或准备做
+disposing	4	disˈpəuzɪŋ	v. 处理, 处置( dispose的现在分词 ); 布置; 使愿意或准备做
 disposition	4	.dispә'ziʃәn	n. 性情, 处置, 处理, 布置	[医] 素因, 性情
 dispositional	8		[计] 意向的
 dispositioned	10	dɪspə'zɪʃnd	a. 有某种性情的
-dispositions	10	dɪspə'zɪʃnz	n. 安排( disposition的复数形式 ); 倾向; （财产、金钱的）处置; 气质
+dispositions	4	dɪspə'zɪʃnz	n. 安排( disposition的复数形式 ); 倾向; （财产、金钱的）处置; 气质
 dispositive	8	dis'pɔzәtiv	a. (事件、行为等)决定性的
 dispositor	10	dɪspə'zɪtər	运星
 dispossess	7	.dispә'zes	vt. 剥夺, 使失去, 逐出	[法] 抢夺, 霸占, 剥夺
 dispossessed	7	,dispә'zest	a. 无依无靠的, 被逐出的
-dispossesses	10	ˌdɪspəˈzesiz	n. 剥夺( dispossess的名词复数 ); 使丧失; 撵走; 逐出	v. 剥夺( dispossess的第三人称单数 ); 使丧失; 撵走; 逐出
-dispossessing	10	ˌdɪspəˈzesɪŋ	v. 剥夺( dispossess的现在分词 ); 使丧失; 撵走; 逐出
+dispossesses	7	ˌdɪspəˈzesiz	n. 剥夺( dispossess的名词复数 ); 使丧失; 撵走; 逐出	v. 剥夺( dispossess的第三人称单数 ); 使丧失; 撵走; 逐出
+dispossessing	7	ˌdɪspəˈzesɪŋ	v. 剥夺( dispossess的现在分词 ); 使丧失; 撵走; 逐出
 dispossession	8	.dispә'zeʃәn	n. 强占不动产, 驱逐, 夺取	[法] 剥夺, 抢夺, 强占
 disposure	10	dis'pәuʒә	(=disposal) n.处理, 布置
 dispraise	10	dis'preiz	vt. 贬低, 毁谤, 贬损, 指责	n. 毁谤, 指责
@@ -7893,48 +7893,48 @@ disproportioned	10	dɪsprə'pɔːʃ(ə)n	n. 不均衡；不相称	vt. 使不均�
 disproportioning	10	dɪsprə'pɔːʃ(ə)n	n. 不均衡；不相称	vt. 使不均衡
 disprovable	10	dɪsp'ru:vəbl	a. 可证明为误的
 disprove	6	.dis'pru:v	vt. 证明...是不对的, 提出...的反证, 反驳	[法] 证明...不成立, 反驳, 驳斥
-disproved	10	dɪsˈpru:vd	v. 证明（理论等）错误, 反驳( disprove的过去式和过去分词 )
-disproves	10	dɪsˈpru:vz	v. 证明（理论等）错误, 反驳( disprove的第三人称单数 )
-disproving	10	dɪsˈpru:vɪŋ	v. 证明（理论等）错误, 反驳( disprove的现在分词 )
+disproved	6	dɪsˈpru:vd	v. 证明（理论等）错误, 反驳( disprove的过去式和过去分词 )
+disproves	6	dɪsˈpru:vz	v. 证明（理论等）错误, 反驳( disprove的第三人称单数 )
+disproving	6	dɪsˈpru:vɪŋ	v. 证明（理论等）错误, 反驳( disprove的现在分词 )
 disputability	10	dis.pju:tә'biliti	n. 有讨论余地, 未确定
 disputable	9	dis'pju:tәbl	a. 有讨论余地的, 未确定的	[法] 可争论的, 可置疑的, 可反驳的
 disputably	10	disˊpjuːtәbli	adv. 易引起辩论地
 disputant	8	dis'pju:tәnt	n. 争论者	a. 争论的
 disputation	8	.dispju:'teiʃәn	n. 争论, 议论, 讨论
-disputations	10	ˌdispju:ˈteiʃənz	n. 辩论( disputation的复数形式 ); 争论
+disputations	8	ˌdispju:ˈteiʃənz	n. 辩论( disputation的复数形式 ); 争论
 disputatious	9	,dispju(:)'teiʃәs	a. 爱争论的, 好议论的, 爱争辩的
 disputative	10	dis'pju:tәtiv	a. 爱争论的, 有关争论的, 爱争辩的
 dispute	3	dis'pju:t	n. 争论	v. 争论
 dispute against	3		与某人争论
-disputed	6		a. 有争议的
+disputed	3		a. 有争议的
 disputer	10	dis'pju:tә(r)	n. 争论者, 争辩者
-disputes	8	disˈpju:ts	n. 辩论( dispute的名词复数 ); 争端; （劳资）纠纷; 罢工	v. 辩论, 争论( dispute的第三人称单数 ); 争夺; 阻止; 就…进行辩论
-disputing	9	disˈpju:tɪŋ	v. 辩论, 争论( dispute的现在分词 ); 争夺; 阻止; 就…进行辩论
+disputes	3	disˈpju:ts	n. 辩论( dispute的名词复数 ); 争端; （劳资）纠纷; 罢工	v. 辩论, 争论( dispute的第三人称单数 ); 争夺; 阻止; 就…进行辩论
+disputing	3	disˈpju:tɪŋ	v. 辩论, 争论( dispute的现在分词 ); 争夺; 阻止; 就…进行辩论
 disq	10	'di:sk	abbr. disqualified 不合适的，被剥夺资格的
 disqualification	6	dis,kwɔlifi'keiʃәn	n. 不适合, 剥夺资格, 不合格, 无资格	[法] 无资格, 不合格, 取消资格
-disqualified	9	dɪsˈkwɔləˌfaɪd	v. 使无资格, 使不合格, 使不能( disqualify的过去式和过去分词 ); 不及格
-disqualifies	10	dɪsˈkwɔləˌfaɪz	v. 使无资格, 使不合格, 使不能( disqualify的第三人称单数 )
+disqualified	5	dɪsˈkwɔləˌfaɪd	v. 使无资格, 使不合格, 使不能( disqualify的过去式和过去分词 ); 不及格
+disqualifies	5	dɪsˈkwɔləˌfaɪz	v. 使无资格, 使不合格, 使不能( disqualify的第三人称单数 )
 disqualify	5	dis'kwɒlifai	vt. 使不适合, 取消...资格
-disqualifying	9	dɪsˈkwɔləˌfaɪŋ	v. 使无资格, 使不合格, 使不能( disqualify的现在分词 )
+disqualifying	5	dɪsˈkwɔləˌfaɪŋ	v. 使无资格, 使不合格, 使不能( disqualify的现在分词 )
 disquantity	10	dɪs'kwɒntətɪ	vt. [废语]减少, 减量; [韵律学]取消(音节)的韵律音量
 disquiet	6	dis'kwaiәt	vt. 打搅, 使烦恼, 使忧虑, 使不安	n. 不安, 焦虑, 不平静
-disquieted	10	dɪsˈkwaɪɪtid	v. 使不安, 使忧虑, 使烦恼( disquiet的过去式和过去分词 )
-disquieting	7	dis'kwaiәtiŋ	a. 使不安的, 使焦虑的, 使不平静的
+disquieted	6	dɪsˈkwaɪɪtid	v. 使不安, 使忧虑, 使烦恼( disquiet的过去式和过去分词 )
+disquieting	6	dis'kwaiәtiŋ	a. 使不安的, 使焦虑的, 使不平静的
 disquietingly	10	dɪsk'waɪətɪŋlɪ	adv. 令人心烦地
-disquiets	10	dɪsˈkwaɪɪts	n. 忧虑( disquiet的名词复数 ); 不安; 内心不平静; 烦恼	v. 使不安, 使忧虑, 使烦恼( disquiet的第三人称单数 )
+disquiets	6	dɪsˈkwaɪɪts	n. 忧虑( disquiet的名词复数 ); 不安; 内心不平静; 烦恼	v. 使不安, 使忧虑, 使烦恼( disquiet的第三人称单数 )
 disquietude	10	dis'kwaiitju:d	n. 不安, 忧虑, 焦虑
 disquisition	8	.diskwi'ziʃәn	n. 专题论文, 研究, 探讨
 disquisitional	10	dis'kwizitiv	a. disquisition的变形
-disquisitions	10	ˌdɪskwɪˈzɪʃənz	n. 专题论文, 专题演讲( disquisition的复数形式 )
+disquisitions	8	ˌdɪskwɪˈzɪʃənz	n. 专题论文, 专题演讲( disquisition的复数形式 )
 disquisitive	10	dɪsk'wɪzɪtɪv	a. 研究的, 探讨的
 disraeli	7	diz'reili	（英国著名政治家；小说家）迪斯雷利（姓氏）
 disrate	10	dis'reit	vt. 使降级
 disregard	5	.disri'gɑ:d	n. 忽视, 漠视	vt. 忽视, 不顾
-disregarded	10	ˌdisriˈɡɑ:did	v. 不顾, 不理会, 无视( disregard的过去式和过去分词 )
+disregarded	5	ˌdisriˈɡɑ:did	v. 不顾, 不理会, 无视( disregard的过去式和过去分词 )
 disregardful	10	,disri'^ɑ:dfjl	a. 漠视的, 无视的
 disregardfully	10	dɪsrɪ'ɡɑ:dfʊlɪ	adv. 不顾地, 轻视地
-disregarding	10	ˌdisriˈɡɑ:dɪŋ	v. 不顾, 不理会, 无视( disregard的现在分词 )
-disregards	10	ˌdisriˈɡɑ:dz	n. 漠视, 忽视, 蔑视( disregard的名词复数 )	v. 不顾, 不理会, 无视( disregard的第三人称单数 )
+disregarding	5	ˌdisriˈɡɑ:dɪŋ	v. 不顾, 不理会, 无视( disregard的现在分词 )
+disregards	5	ˌdisriˈɡɑ:dz	n. 漠视, 忽视, 蔑视( disregard的名词复数 )	v. 不顾, 不理会, 无视( disregard的第三人称单数 )
 disregistry	10	dis'redʒistri	错合度
 disrelated	10	,disri'leitid	a. 不相关的
 disrelation	10	,disri'leiʃәn	不相干
@@ -7951,44 +7951,44 @@ disrepute	6	.disri'pju:t	n. 丧失名誉, 坏名声, 不名誉
 disresonance	10	dis'rezәnәns	非谐振
 disrespect	6	.disri'spekt	n. 不敬, 失礼, 无礼
 disrespectable	10	,disris'pektәbl	a. 不值得尊敬的, 不值得尊重的
-disrespected	9	dɪsrɪ'spekt	n. 无礼, 失礼, 不敬
+disrespected	6	dɪsrɪ'spekt	n. 无礼, 失礼, 不敬
 disrespectful	7	.disri'spektful	a. 失礼的, 无礼的, 不尊敬的
 disrespectfully	9	,disri'spektfəli	adv. 无礼地；不恭地
-disrespecting	10	dɪsrɪ'spekt	n. 无礼, 失礼, 不敬
-disrespects	10	dɪsrɪ'spekt	n. 无礼, 失礼, 不敬
+disrespecting	6	dɪsrɪ'spekt	n. 无礼, 失礼, 不敬
+disrespects	6	dɪsrɪ'spekt	n. 无礼, 失礼, 不敬
 disrobe	8	dis'rәub	vt. 脱去...的衣服, 剥去	vi. 脱衣服
-disrobed	10	ˈdisˈrəubd	v. 使脱光( disrobe的过去式和过去分词 ); 脱去衣服; 脱衣服; 光着身
-disrobes	10	ˈdisˈrəubz	v. 使脱光( disrobe的第三人称单数 ); 脱去衣服; 脱衣服; 光着身
-disrobing	10	ˈdisˈrəubɪŋ	v. 使脱光( disrobe的现在分词 ); 脱去衣服; 脱衣服; 光着身
+disrobed	8	ˈdisˈrəubd	v. 使脱光( disrobe的过去式和过去分词 ); 脱去衣服; 脱衣服; 光着身
+disrobes	8	ˈdisˈrəubz	v. 使脱光( disrobe的第三人称单数 ); 脱去衣服; 脱衣服; 光着身
+disrobing	8	ˈdisˈrəubɪŋ	v. 使脱光( disrobe的现在分词 ); 脱去衣服; 脱衣服; 光着身
 disroot	10	dis'ru:t	vt. 连根拔除, 根除
 disrotatory	10	dis'rɔtәtәri	对旋
 disrupt	4	dis'rʌpt	a. 分裂的, 中断的	vt. 使分裂, 使瓦解
-disrupted	7	disˈrʌptid	v. 使混乱, 扰乱( disrupt的过去式和过去分词 )
+disrupted	4	disˈrʌptid	v. 使混乱, 扰乱( disrupt的过去式和过去分词 )
 disrupter	8		n. 分裂者, 破坏者
-disrupting	10	disˈrʌptɪŋ	v. 使混乱, 扰乱( disrupt的现在分词 )
+disrupting	4	disˈrʌptɪŋ	v. 使混乱, 扰乱( disrupt的现在分词 )
 disruption	4	dis'rʌpʃәn	n. 分裂, 崩溃, 瓦解
-disruptions	10	disˈrʌpʃənz	n. 中断( disruption的复数形式 ); 分裂; 瓦解; 破坏
+disruptions	4	disˈrʌpʃənz	n. 中断( disruption的复数形式 ); 分裂; 瓦解; 破坏
 disruptive	5	dis'rʌptiv	a. 分裂的, 破坏(性)的	[计] 击穿的, 中断的
 disruptiveness	9	dɪs'rʌptɪvnɪs	破裂性
 disruptor	8		n. 分裂者, 破坏者
-disrupts	10	disˈrʌpts	v. 使混乱, 扰乱( disrupt的第三人称单数 )
+disrupts	4	disˈrʌpts	v. 使混乱, 扰乱( disrupt的第三人称单数 )
 diss	8	dis	迪丝草纤维
 dissatisfaction	5	'dis.sætis'fækʃәn	n. 不满, 不平
 dissatisfactory	10	'dis,sætis'fæktәri	a. 令人不满意的, 不够理想的
 dissatisfied	5		a. 不满的, 显出不满的
-dissatisfies	10	dɪ'sætɪsfaɪz	v. 使不满意, 使失望, 使不满足( dissatisfy的第三人称单数 )
+dissatisfies	8	dɪ'sætɪsfaɪz	v. 使不满意, 使失望, 使不满足( dissatisfy的第三人称单数 )
 dissatisfy	8	dis'sætisfai	vt. 使感觉不满, 不满足
-dissatisfying	10	dɪsˈsætɪsˌfaɪŋ	v. 使不满意, 使失望, 使不满足( dissatisfy的现在分词 )
+dissatisfying	8	dɪsˈsætɪsˌfaɪŋ	v. 使不满意, 使失望, 使不满足( dissatisfy的现在分词 )
 dissave	10	di'seiv	vi. 动用储蓄金
 dissaving	10	di'seiviŋ	n. 动用储蓄, 支出多于收入
 disseat	10	di'si:t	v. 使离座, 夺席位,使退位
 dissect	6	di'sekt	v. 解剖, 切开
-dissected	9	di'sektid	a. 分成部分的, 多裂的, 切割的
+dissected	6	di'sektid	a. 分成部分的, 多裂的, 切割的
 dissectible	10	dɪ'sektəbl	a. 可仔细分析的, 可解剖的
-dissecting	9	dɪ'sektɪŋ	v. 解剖（动物等）( dissect的现在分词 ); 仔细分析或研究
+dissecting	6	dɪ'sektɪŋ	v. 解剖（动物等）( dissect的现在分词 ); 仔细分析或研究
 dissection	6	di'sekʃәn	n. 解剖, 切开	[化] 解剖
 dissector	10	di'sektә	n. 解剖者, 切开者, 解剖器具	[计] 析象器
-dissects	10	dɪˈsekts	v. 解剖（动物等）( dissect的第三人称单数 ); 仔细分析或研究
+dissects	6	dɪˈsekts	v. 解剖（动物等）( dissect的第三人称单数 ); 仔细分析或研究
 disseise	10	dis'si:z	vt. 侵占, 强夺	[法] 强夺, 强占, 霸占
 disseisee	10	,dissi:'zi:	n. [律]不动产被强占者
 disseisin	10	dis'si:zin	n. 侵占, 霸占, 强夺	[经] 强占地产
@@ -8001,28 +8001,28 @@ disseizing	10	dɪs'siːz	侵占
 disseizor	10	dis'si:zә(r),-zɔ:(r)	强夺者
 dissemblance	10	di'semblәns	n. 伪装；虚饰
 dissemble	8	di'sembl	v. 掩饰, 假装不知道
-dissembled	10	dɪˈsembəld	v. 假装, 掩饰（感情、意图等）( dissemble的过去式和过去分词 )
+dissembled	8	dɪˈsembəld	v. 假装, 掩饰（感情、意图等）( dissemble的过去式和过去分词 )
 dissembler	9	di'semblә	n. 伪君子, 伪善者
-dissembles	10	dɪˈsembəlz	v. 假装, 掩饰（感情、意图等）( dissemble的第三人称单数 )
-dissembling	9	dɪˈsembəlɪŋ	v. 假装, 掩饰（感情、意图等）( dissemble的现在分词 )
+dissembles	8	dɪˈsembəlz	v. 假装, 掩饰（感情、意图等）( dissemble的第三人称单数 )
+dissembling	8	dɪˈsembəlɪŋ	v. 假装, 掩饰（感情、意图等）( dissemble的现在分词 )
 disseminate	5	di'semineit	vt. 散播, 传播, 宣传	vi. 广为传播
-disseminated	9	dɪ'semɪneɪtɪd	v. 散布, 传播( disseminate的过去式和过去分词 )
-disseminates	10	diˈsemineits	v. 散布, 传播( disseminate的第三人称单数 )
-disseminating	10	diˈsemineitɪŋ	v. 散布, 传播( disseminate的现在分词 )
+disseminated	5	dɪ'semɪneɪtɪd	v. 散布, 传播( disseminate的过去式和过去分词 )
+disseminates	5	diˈsemineits	v. 散布, 传播( disseminate的第三人称单数 )
+disseminating	5	diˈsemineitɪŋ	v. 散布, 传播( disseminate的现在分词 )
 dissemination	6	di.semi'neiʃә	n. 散播, 传播, 普及	[医] 散布, 播散
 disseminative	10	dɪ'semɪneɪtɪv	a. 散布的, 传播的
 disseminator	9		n. 播种者, 传播者
 disseminule	10	di'semi,nju:l	n. [生物]传播体
 dissension	7	di'senʃәn	n. 意见不合, 纠纷, 争吵	[法] 异议, 纷争
 dissent	5	di'sent	n. 异议	vi. 持异议, 不同意
-dissented	10	diˈsentid	v. 不同意, 持异议( dissent的过去式和过去分词 )
+dissented	5	diˈsentid	v. 不同意, 持异议( dissent的过去式和过去分词 )
 dissenter	6	di'sentә	n. 持异议者, 不同意者, 不顺从国教者
-dissenters	10	dɪ'sentəz	n. 持异议者, 持不同意见者( dissenter的复数形式 )
+dissenters	6	dɪ'sentəz	n. 持异议者, 持不同意见者( dissenter的复数形式 )
 dissentient	10	di'senʃiәnt	a. 反对的, 不赞成的	n. 不同意者, 持异议者
-dissenting	7	di'sentiŋ	[法] 不同意的, 不赞成的
+dissenting	5	di'sentiŋ	[法] 不同意的, 不赞成的
 dissention	9	dɪ'sentaɪən	n. 异议; 纠纷
 dissentious	10	di'senʃәs	a. 好争论的,争吵的
-dissents	10	diˈsents	n. 意见的分歧( dissent的名词复数 )	v. 不同意, 持异议( dissent的第三人称单数 )
+dissents	5	diˈsents	n. 意见的分歧( dissent的名词复数 )	v. 不同意, 持异议( dissent的第三人称单数 )
 dissepiment	10	di'sepimәnt	n. 隔膜, 隔壁	[医] 分开, 隔膜(果)
 dissepimentarium	10	di,sepimәn'teәriәm	鳞板带
 dissert	10	di's\\\\:t	vi. 论述, 讲演, 写论文, 论说
@@ -8030,11 +8030,11 @@ dissertated	10	'dɪsəteɪt	vi. 讲演；论说；写论文
 dissertates	10	'dɪsəteɪt	vi. 讲演；论说；写论文
 dissertating	10	'dɪsəteɪt	vi. 讲演；论说；写论文
 dissertation	5	.disә'teiʃәn	n. 论文
-dissertations	10	dɪsə'teɪʃnz	n. 专题论文, 学位论文( dissertation的复数形式 )
+dissertations	5	dɪsə'teɪʃnz	n. 专题论文, 学位论文( dissertation的复数形式 )
 dissertator	10	'disәteitә(r)	n. 论述者, 讲演者
 disserve	10	dis'sә:v	vt. 给...帮倒忙, 危害
 disservice	6	dis'sә:vis	n. 伤害, 帮倒忙的行为
-disservices	10	dɪ(s)'sɜːvɪs	n. 伤害；帮倒忙的行为；不亲切的行为；虐待
+disservices	6	dɪ(s)'sɜːvɪs	n. 伤害；帮倒忙的行为；不亲切的行为；虐待
 disserving	10	dɪs'sɜːv	vt. 危害, 损害；虐待
 disses	10	disiz	v. 迪丝草纤维( diss的第三人称单数 )
 dissever	10	dis'sevә	v. 使分离, 割裂, 分开
@@ -8043,14 +8043,14 @@ dissevering	10	dɪ(s)'sevə	vt. 使分离；使分裂	vi. 分开；割裂
 dissevers	10	dɪ(s)'sevə	vt. 使分离；使分裂	vi. 分开；割裂
 dissidence	9	'disidәns	n. 意见不同, 不同意, 异议
 dissident	5	'disidәnt	a. 意见不同的, 持不同政见的	n. 意见不同的人, 持不同政见者
-dissidents	10	'dɪsɪdənts	n. 持异议者, 公开大唱反调者, 持不同政见者( dissident的复数形式 )
+dissidents	5	'dɪsɪdənts	n. 持异议者, 公开大唱反调者, 持不同政见者( dissident的复数形式 )
 dissight	10	dis'sait	[罕]难看的东西
 dissilience	10	di'siliəns	n. dissilient的变形
 dissiliency	10	di'siliənsi	n. dissilient的变形
 dissilient	10	di'siliәnt	a. 爆裂的, 裂开性的
 dissillient	10	di'siljәnt	爆开的, 弹裂的, 裂为数份的
 dissimilar	6	di'similә	a. 不同的, 相异的
-dissimilarities	10	,dɪsɪmɪ'lærɪtɪ	n. 不同, 相异；相异点
+dissimilarities	8	,dɪsɪmɪ'lærɪtɪ	n. 不同, 相异；相异点
 dissimilarity	8	.disimi'læriti	n. 不同, 相异, 相异点
 dissimilarly	10	'dɪsɪmələlɪ	adv. 不同地
 dissimilate	10	di'simileit	v. (使)变得不同
@@ -8061,16 +8061,16 @@ dissimilatory	10	di'simi,leitәri	异化的
 dissimile	10	di'simili	n. 【修辞学】对喻(与明喻相对)
 dissimilitude	10	.disi'militju:d	n. 相异, 不同, 相异点
 dissimulate	9	di'simjuleit	v. 掩饰, 假装, 装糊涂
-dissimulated	10	dɪˈsɪmjəˌleɪtid	v. 掩饰（感情）, 假装（镇静）( dissimulate的过去式和过去分词 )
-dissimulates	10	dɪˈsɪmjəˌleɪts	v. 掩饰（感情）, 假装（镇静）( dissimulate的第三人称单数 )
-dissimulating	10	dɪˈsɪmjəˌleɪtɪŋ	v. 掩饰（感情）, 假装（镇静）( dissimulate的现在分词 )
+dissimulated	9	dɪˈsɪmjəˌleɪtid	v. 掩饰（感情）, 假装（镇静）( dissimulate的过去式和过去分词 )
+dissimulates	9	dɪˈsɪmjəˌleɪts	v. 掩饰（感情）, 假装（镇静）( dissimulate的第三人称单数 )
+dissimulating	9	dɪˈsɪmjəˌleɪtɪŋ	v. 掩饰（感情）, 假装（镇静）( dissimulate的现在分词 )
 dissimulation	8	di.simju'leiʃәn	n. 掩饰, 装糊涂, 虚伪	[医] 瞒病, 虚伪
 dissimulator	10	di'simjuleitә	n. 假装不知者, 伪善者
-dissing	10	disɪŋ	v. 迪丝草纤维( diss的现在分词 )
+dissing	8	disɪŋ	v. 迪丝草纤维( diss的现在分词 )	迪丝草纤维
 dissipate	5	'disipeit	vt. 散失, 驱散, 浪费	vi. 消散, 放荡
-dissipated	9	'disipeitid	a. 沉迷于酒色的, 闲游浪荡的, 消失的
-dissipates	10	ˈdisipeits	v. 驱散, 消失( dissipate的第三人称单数 ); 浪费
-dissipating	10	ˈdisipeitɪŋ	v. 驱散, 消失( dissipate的现在分词 ); 浪费
+dissipated	5	'disipeitid	a. 沉迷于酒色的, 闲游浪荡的, 消失的
+dissipates	5	ˈdisipeits	v. 驱散, 消失( dissipate的第三人称单数 ); 浪费
+dissipating	5	ˈdisipeitɪŋ	v. 驱散, 消失( dissipate的现在分词 ); 浪费
 dissipation	7	.disi'peiʃәn	n. 消散, 分散, 浪费	[化] 耗散; 能量耗散; 能量浪费
 dissipative	9	'disipeitiv	a. 消散的, 放荡的, 消耗(性)的, 浪费的	[计] 损耗, 耗散的
 dissipativity	10	dɪsɪpeɪ'tɪvɪtɪ	耗散度
@@ -8080,9 +8080,9 @@ dissociable	10	di'sәuʃiәbl	a. 可分离的, 不爱交际的	[医] 易离解�
 dissocial	10	di'sәuʃәl	a. 不爱交际的, 反社会的, 自私的
 dissocialize	10	di'sәuʃiәlaiz	使不爱交际, 使孤僻
 dissociate	6	di'sәuʃieit	v. 把...分开, 分离, 游离, 分裂
-dissociated	9	dɪ'səʊʃɪeɪtɪd	a. 解离的	v. 使分离( dissociate的过去式和过去分词 ); 分离
-dissociates	10	dɪˈsəʊʃi:ˌeɪts	v. 使分离( dissociate的第三人称单数 ); 分离
-dissociating	10	dɪˈsəʊʃi:ˌeɪtɪŋ	v. 使分离( dissociate的现在分词 ); 分离
+dissociated	6	dɪ'səʊʃɪeɪtɪd	a. 解离的	v. 使分离( dissociate的过去式和过去分词 ); 分离
+dissociates	6	dɪˈsəʊʃi:ˌeɪts	v. 使分离( dissociate的第三人称单数 ); 分离
+dissociating	6	dɪˈsəʊʃi:ˌeɪtɪŋ	v. 使分离( dissociate的现在分词 ); 分离
 dissociation	7	di.sәusi'eiʃәn	n. 分解, 分离, 脱离关系	[化] 离解; 离解作用
 dissociative	8	di'sәuʃieitiv	a. 分离的, 游离的
 dissoconch	10	'disәkɔŋk	双壳贝, 盘形幼贝
@@ -8095,11 +8095,11 @@ dissolvability	10	dɪzɒlvə'bɪlɪtɪ	溶（解）度, （可）溶性, 溶（�
 dissolvable	10	di'zɒlvәbl	a. 可溶解的, 可解散的, 可分解的
 dissolvant	10	di'zɔlvәnt	溶剂, 溶媒
 dissolve	4	di'zɒlv	v. 溶解, 解散
-dissolved	7		a. 溶解的；溶化的
+dissolved	4		a. 溶解的；溶化的
 dissolvent	10	di'zɒlvәnt	a. 有溶解力的	n. 溶剂
 dissolver	10	di'zɔlvә	溶解器
-dissolves	10	diˈzɔlvz	v. 溶解( dissolve的第三人称单数 ); 结束; 消除; 以化学手段)除去
-dissolving	7	di'zɔlviŋ	a. 消溶的；毁灭性的
+dissolves	4	diˈzɔlvz	v. 溶解( dissolve的第三人称单数 ); 结束; 消除; 以化学手段)除去
+dissolving	4	di'zɔlviŋ	a. 消溶的；毁灭性的
 disson	10	'dɪssʌn	abbr. dissonance 不一致; 不调和; dissonant(ly) 不谐和的（地）; 不调和的（地）
 dissonance	7	'disәnәns	n. 不和谐音, 不一致, 不调和, 刺耳的声音	[医] 不谐和
 dissonancy	10	'disənənsi	n. =dissonance
@@ -8108,9 +8108,9 @@ dissonantal	10	,disә'næntәl	a. 不谐和的, 不调和的, 刺耳的
 dissonate	10	'disәneit	v. <罕>[音](使)不协和,(使)刺耳
 disspirit	10	dis'spirit	vt.使沮丧, 使气馁
 dissuade	6	di'sweid	vt. 劝阻	[法] 劝阻, 劝止
-dissuaded	10	dɪˈsweɪdid	v. 劝（某人）勿做某事, 劝阻( dissuade的过去式和过去分词 )
-dissuades	10	dɪˈsweɪdz	v. 劝（某人）勿做某事, 劝阻( dissuade的第三人称单数 )
-dissuading	10	dɪˈsweɪdɪŋ	v. 劝（某人）勿做某事, 劝阻( dissuade的现在分词 )
+dissuaded	6	dɪˈsweɪdid	v. 劝（某人）勿做某事, 劝阻( dissuade的过去式和过去分词 )
+dissuades	6	dɪˈsweɪdz	v. 劝（某人）勿做某事, 劝阻( dissuade的第三人称单数 )
+dissuading	6	dɪˈsweɪdɪŋ	v. 劝（某人）勿做某事, 劝阻( dissuade的现在分词 )
 dissuasion	10	di'sweiʒәn	n. 劝阻, 劝戒, 谏诤
 dissuasive	10	di'sweisiv	a. 劝戒的
 dissyllabic	10	.disi'læbik	a. 双音节的
@@ -8120,7 +8120,7 @@ dissymmetrical	10	'dissi'metrikәl	a. 不匀称的, 左右对称的, 不对称�
 dissymmetry	10	di'simitri	n. 不对称, 反对称, 不相称
 distad	10	'distæd	adv. 向远侧, 在末梢
 distaff	9	'distɑ:f	n. 卷线杆, 拉线棒
-distaffs	10	'dɪstɑːf	n. 卷线杆；女人；女红；女子关心的事	a. 女人特点的；母系的
+distaffs	9	'dɪstɑːf	n. 卷线杆；女人；女红；女子关心的事	a. 女人特点的；母系的
 distain	8	dis'tein	v. 使变色,弄脏,伤害名誉
 distained	10	dɪs'teɪn	vt. 使…变色；将…弄脏；伤害…的名誉
 distaining	10	dɪs'teɪn	vt. 使…变色；将…弄脏；伤害…的名誉
@@ -8130,9 +8130,9 @@ distance	2	'distәns	n. 距离, 远方, 遥远	[计] 位距
 distance from text	2		距正文
 distance learning	2	ˈdistəns ˈlə:niŋ	远程教育
 distance vision	2	ˈdistəns ˈviʒən	远距视觉
-distanced	9		vt. 把…远远甩在后面（distance的过去式与过去分词形式）
-distances	10	ˈdistənsiz	n. 距离( distance的名词复数 ); 远处; （时间或空间的）相距; 疏远
-distancing	8		vt. 把…远远甩在后面（distance的现在分词形式）
+distanced	2		vt. 把…远远甩在后面（distance的过去式与过去分词形式）
+distances	2	ˈdistənsiz	n. 距离( distance的名词复数 ); 远处; （时间或空间的）相距; 疏远
+distancing	2		vt. 把…远远甩在后面（distance的现在分词形式）
 distant	3	'distәnt	a. 远的, 疏远的	[经] 远期的
 distantly	7		adv. 远, 远隔, 久远, 疏远, 稀疏, 不紧密, 冷淡, 冷漠, 隐约
 distar	10	'dɪstɑ:	abbr. direct instruction 直接指令
@@ -8144,13 +8144,13 @@ distearin	10	dai'stiәrin	二硬脂精, 甘油二硬脂酸酯
 distemper	8	dis'tempә	n. (身心方面的)病, 温热(兽病), 坏脾气	vt. 用胶画颜料画, 使精神紊乱
 distemperate	10	dis'tempərət	a. distemper的变形
 distemperature	10	dɪs'temprətʃə	水浆涂料；缺乏节制
-distempered	10	dɪs'tempəd	a. 不健全的, 紊乱的
-distempering	10	dɪs'tempərɪŋ	色浆涂刷
-distempers	10	dɪ'stempə	vt. 用胶画颜料画；使精神紊乱	n. 犬瘟热；病；不高兴；胶画颜料
+distempered	8	dɪs'tempəd	a. 不健全的, 紊乱的
+distempering	8	dɪs'tempərɪŋ	色浆涂刷
+distempers	8	dɪ'stempə	vt. 用胶画颜料画；使精神紊乱	n. 犬瘟热；病；不高兴；胶画颜料
 distend	8	di'stend	v. (使)膨胀, (使)扩张
 distended	8	dɪˈstendid	v. （使）膨胀, 肿胀( distend的过去式和过去分词 )
-distending	10	dɪˈstendɪŋ	v. （使）膨胀, 肿胀( distend的现在分词 )
-distends	10	dɪˈstendz	v. （使）膨胀, 肿胀( distend的第三人称单数 )
+distending	8	dɪˈstendɪŋ	v. （使）膨胀, 肿胀( distend的现在分词 )
+distends	8	dɪˈstendz	v. （使）膨胀, 肿胀( distend的第三人称单数 )
 distensibility	10	dis,tensә'bilәti	n. 扩张性, 膨胀性	[医] 膨胀性
 distensible	10	dis'tensәbl	a. 可膨胀的, 可扩张的, 会肿胀的
 distension	8	dis'tenʃәn	n. 扩张, 膨胀
@@ -8167,18 +8167,18 @@ distillable	10	'dɪstɪləbl	a. 可由蒸馏而得的
 distillate	9	'distilit, -leit	n. 馏出物, 精华	[化] 馏出液; 馏出物
 distillation	7	.disti'leiʃәn	n. 蒸馏	[化] 蒸馏; 蒸馏法
 distillatory	10	dis'tilәtәri	a. 蒸馏的
-distilled	7	dis'tild	a. 由蒸馏得来的；净化的
+distilled	6	dis'tild	a. 由蒸馏得来的；净化的
 distiller	7	dis'tilә	n. 蒸馏者, 蒸馏器, 制酒者	[化] 蒸馏器
-distilleries	10	disˈtiləriz	n. 蒸馏间, 酿酒厂( distillery的名词复数 )
-distillers	10	disˈtiləz	n. 蒸馏酒者, 蒸馏器( distiller的复数形式 )
+distilleries	7	disˈtiləriz	n. 蒸馏间, 酿酒厂( distillery的名词复数 )
+distillers	7	disˈtiləz	n. 蒸馏酒者, 蒸馏器( distiller的复数形式 )
 distillery	7	dis'tilәri	n. 蒸馏室, 酿酒厂, 酒厂	[化] 酒厂; 造酒厂
-distilling	10	dis'tiliŋ	n. 蒸馏的, 蒸馏作用
+distilling	6	dis'tiliŋ	n. 蒸馏的, 蒸馏作用
 distillment	10	dis'tilmәnt	n. 蒸馏, 蒸馏法, 蒸馏物, 精华, 精髓
-distils	10	disˈtilz	v. 蒸馏( distil的第三人称单数 ); 从…提取精华
+distils	6	disˈtilz	v. 蒸馏( distil的第三人称单数 ); 从…提取精华
 distinct	3	dis'tiŋkt	a. 清楚的, 显著的, 不同的
 distinct from	3		adj. 不同于N
 distinction	2	dis'tiŋkʃәn	n. 区别
-distinctions	10	dɪs'tɪŋkʃnz	n. 区别( distinction的复数形式 ); 荣誉; 特质; 卓越
+distinctions	2	dɪs'tɪŋkʃnz	n. 区别( distinction的复数形式 ); 荣誉; 特质; 卓越
 distinctive	3	di'stiŋktiv	a. 有特色的, 出众的
 distinctive feature	3	dɪˈstɪŋktɪv ˈfi:tʃə	区别性特征
 distinctively	7	dɪ'stɪŋktɪvlɪ	adv. 区别地, 特殊地
@@ -8192,13 +8192,13 @@ distinguish from	3		v. 区别,识别
 distinguish oneself	5		使杰出
 distinguish oneself as	5		作为…而出名
 distinguishable	6	dis'tiŋ^wiʃәbl	a. 区别得出的, 辩认得出的, 可辨别的
-distinguished	4	dis'tiŋgwiʃt	a. 卓著的, 著名的
-distinguished flying cross	4		（美国）杰出飞行十字勋章；（英国）空战有功十字勋章
-distinguished service cross	4		（美）铜十字英勇勋章
-distinguished service medal	4		杰出服务勋章（美国军事）
-distinguished service order	4		金十字英勇勋章；战时优异服务勋章
-distinguishes	10	disˈtiŋɡwiʃiz	v. 辨别, 区别( distinguish的第三人称单数 ); 使出众; （凭任何感觉器官）识别出; 看清
-distinguishing	6	dis'tiŋgwiʃiŋ	a. 有区别的
+distinguished	3	dis'tiŋgwiʃt	a. 卓著的, 著名的
+distinguished flying cross	3		（美国）杰出飞行十字勋章；（英国）空战有功十字勋章
+distinguished service cross	3		（美）铜十字英勇勋章
+distinguished service medal	3		杰出服务勋章（美国军事）
+distinguished service order	3		金十字英勇勋章；战时优异服务勋章
+distinguishes	3	disˈtiŋɡwiʃiz	v. 辨别, 区别( distinguish的第三人称单数 ); 使出众; （凭任何感觉器官）识别出; 看清
+distinguishing	3	dis'tiŋgwiʃiŋ	a. 有区别的
 distinguishingly	10	dɪs'tɪŋɡwɪʃɪŋlɪ	adv. 特殊地, 区别地
 distinto	10	dɪstɪn'tu:	（音乐术语）清晰的
 distoceptor	10	dis'tɔseptә	距离感受器
@@ -8206,35 +8206,35 @@ distocia	10	dis'tɔ:ʃiә	双胎分娩, 双产
 distomat	10	'distә,mæt	红外测距仪
 distomiasis	10	,distә'maiәsis	n. [兽医](动物的) 肝吸虫病
 distort	4	dis'tɒ:t	vt. 扭曲, 歪曲	[法] 歪区, 曲解, 纂改
-distorted	5	dis'tɔ:tid	a. 歪曲的；受到曲解的
+distorted	4	dis'tɔ:tid	a. 歪曲的；受到曲解的
 distorter	10	dɪs'tɔ:tər	畸变放大器
-distorting	8	disˈtɔ:tɪŋ	v. 歪曲( distort的现在分词 ); 曲解; 扭曲; 使变形
+distorting	4	disˈtɔ:tɪŋ	v. 歪曲( distort的现在分词 ); 曲解; 扭曲; 使变形
 distortion	4	dis'tɒ:ʃәn	n. 扭曲, 变形, 曲解	[计] 畸变; 失真
 distortionist	10	dis'tɔ:ʃәnist	n. 漫画家
-distortions	10	dɪˈstɔ:ʃənz	n. 曲解, 失真( distortion的复数形式 )
+distortions	4	dɪˈstɔ:ʃənz	n. 曲解, 失真( distortion的复数形式 )
 distortive	10	dɪs'tɔ:tɪv	a. 曲解的, 事实的
-distorts	10	disˈtɔ:ts	v. 歪曲( distort的第三人称单数 ); 曲解; 扭曲; 使变形
+distorts	4	disˈtɔ:ts	v. 歪曲( distort的第三人称单数 ); 曲解; 扭曲; 使变形
 distr	10	'dɪstə	abbr. distribution 分配; distribute 分发; district 地区; distributor 分
 distract	4	dis'trækt	vt. 转移, 分心, 使发狂
 distract from	4		v. 分散,使分心
-distracted	8	dis'træktid	a. 心烦意乱的
+distracted	4	dis'træktid	a. 心烦意乱的
 distractedly	8	dis'træktidli	adv. 心烦意乱地
 distracter	9	dɪst'ræktər	误选项
 distractible	10	dɪst'ræktəbl	a. 易于分心的, 不专心的
-distracting	7	dɪ'stræktɪŋ	v. 使（人）分心, 分散（注意力）( distract的现在分词 ); 打扰
+distracting	4	dɪ'stræktɪŋ	v. 使（人）分心, 分散（注意力）( distract的现在分词 ); 打扰
 distractingly	9	dis'træktiŋli	adv. 精神涣散地, 发狂似地
 distraction	4	dis'trækʃәn	n. 娱乐, 分心的事物, 分心	[医] 注意力分散, 内脱位, 牙弓过宽
-distractions	10	dɪˈstrækʃənz	n. 使人分心的事[人]( distraction的复数形式 ); 娱乐, 消遣; 心烦意乱; 精神错乱
+distractions	4	dɪˈstrækʃənz	n. 使人分心的事[人]( distraction的复数形式 ); 娱乐, 消遣; 心烦意乱; 精神错乱
 distractive	9	dis'træktiv	a. 分散注意力的；扰乱的
 distractor	9	dis'træktә	n. 错误选择；诱导答案
-distracts	10	disˈtrækts	v. 使（人）分心, 分散（注意力）( distract的第三人称单数 ); 打扰
+distracts	4	disˈtrækts	v. 使（人）分心, 分散（注意力）( distract的第三人称单数 ); 打扰
 distrain	9	dis'trein	vt.vi. 扣押	[法] 扣押
-distrained	10	dɪ'streɪn	n. 为抵债而扣押
+distrained	9	dɪ'streɪn	n. 为抵债而扣押
 distrainee	10	.distrei'ni:	n. 财物被扣押者	[法] 财产被扣押者, 被扣押人
 distrainer	10	dis'treinә(r)	n. 扣押他人财物者	[法] 扣押人, 扣押他人财产者
-distraining	10	dɪ'streɪn	n. 为抵债而扣押
+distraining	9	dɪ'streɪn	n. 为抵债而扣押
 distrainment	10	di'streinmәnt	n. 扣押	[法] 扣押财产
-distrains	10	dɪ'streɪn	n. 为抵债而扣押
+distrains	9	dɪ'streɪn	n. 为抵债而扣押
 distraint	9	di'streint	n. 扣押	[经] 扣押财物, 动产扣押
 distrait	8	dis'trei	a. 心不在焉的
 distraite	10	di'streit	a. 心不在焉的
@@ -8244,55 +8244,55 @@ distress	4	di'stres	n. 苦恼, 贫困, 痛苦	vt. 使苦恼	a. 亏本出售的
 distress-gun	10	di'stres^ʌn	n. 遇险信号炮
 distress-rocket	10	di'stres,rɔkit	n. 遇险(信号)火箭
 distress-warrant	10	di'stres,wɔrənt	n. 扣押财物令
-distressed	5	di'strest	a. 痛苦的, 哀伤的
+distressed	4	di'strest	a. 痛苦的, 哀伤的
 distressedness	10	di'stresidnis; di'strestnis	n. distressed的变形
-distresses	10	disˈtresiz	n. 悲痛( distress的名词复数 ); 痛苦; 贫困; 危险
+distresses	4	disˈtresiz	n. 悲痛( distress的名词复数 ); 痛苦; 贫困; 危险
 distressful	9	di'stresful	a. 使苦恼的, 苦难重重的, 痛苦的
-distressing	5	di'stresiŋ	a. 使痛苦的, 使烦恼的
+distressing	4	di'stresiŋ	a. 使痛苦的, 使烦恼的
 distressingly	8		adv. 使人痛苦, 令人苦恼
 distributable	8	dis'tribjutәbl	a. 可分配的, 可分成类的
 distributary	10	di'stribjutәri	n. 支流
 distribute	3	di'stribju:t	vt. 分配, 散布, 分发	[经] 分配, 分发
-distributed	5	di'stribju:tid	a. 分布式的	[计] 分散对齐, 分布式处理
-distributed computing environment	5		分布式计算环境,(简称为DCE。一种标准程序接口及服务功能化结构。它使应用程序分配于网络中各不相同计算机系统的信息透明化)
-distributed database	5		分布式数据库,(它是指一组可能有不同格式, 可能储存于不同地方的数据, 但在操作上将这些数据透明, 用户就象操作单一数据库一样)
-distributed fire	5		分火射击，分配火力
+distributed	3	di'stribju:tid	a. 分布式的	[计] 分散对齐, 分布式处理
+distributed computing environment	3		分布式计算环境,(简称为DCE。一种标准程序接口及服务功能化结构。它使应用程序分配于网络中各不相同计算机系统的信息透明化)
+distributed database	3		分布式数据库,(它是指一组可能有不同格式, 可能储存于不同地方的数据, 但在操作上将这些数据透明, 用户就象操作单一数据库一样)
+distributed fire	3		分火射击，分配火力
 distributee	10	dis,tribju'ti:	n. 分配遗产受益人
-distributes	10	disˈtribju:ts	v. 分配( distribute的第三人称单数 ); 散发; 分销; [常用被动语态]将…分类(into)
-distributing	9	dis'tribju:tiŋ	[计] 配线的
+distributes	3	disˈtribju:ts	v. 分配( distribute的第三人称单数 ); 散发; 分销; [常用被动语态]将…分类(into)
+distributing	3	dis'tribju:tiŋ	[计] 配线的
 distribution	2	.distrә'bju:ʃәn	n. 分配	[计] 分布
 distribution agreement	2		经销协议；销售契约
 distributional	8		[计] 分布的
-distributions	10	dɪstrɪb'ju:ʃnz	n. 分配( distribution的复数形式 ); 分类; 分发; 分配物
+distributions	2	dɪstrɪb'ju:ʃnz	n. 分配( distribution的复数形式 ); 分类; 分发; 分配物
 distributism	10	di'stribjjtizәm	分产主义
 distributive	8	di'stribjutiv	a. 分发的, 分配的, 分布的	n. 分配词
 distributively	10	dɪst'rɪbjʊtɪvlɪ	adv. 分配地, 分发地
 distributor	4	dis'tribjutә	n. 分发者, 分布者, 散布者, 分配者, 销售者, 分配器, 配电盘, 自动拆版机	[计] 分配器
 distributor cap	4	dɪˈstrɪbjətə kæp	分电器盖
 distributor housing	4	dɪˈstrɪbjətə ˈhauziŋ	分电器外壳
-distributors	10	dɪst'rɪbju:təz	n. 批发公司, 批发商( distributor的复数形式 ); （汽车上的）配电器
+distributors	4	dɪst'rɪbju:təz	n. 批发公司, 批发商( distributor的复数形式 ); （汽车上的）配电器
 distributorship	9	dɪst'rɪbju:təʃɪp	n. 分销权
 district	2	'distrikt	n. 区域, 地方	[医] 地区, 地段
 district attorney	2		美国地方检察官	[法] 地方检察官
 district manager	2	ˈdistrikt ˈmænidʒə	地区经理
 district nurse	2	ˈdistrikt nə:s	n. （英国的）乡村巡回护士
-districted	10	'dɪstrɪkt	n. 区域；地方；行政区
-districts	10	ˈdistrikts	n. 地区( district的名词复数 ); （为行政、司法、选举、教育等目的而划分的国家、州或县的）区; 选区; 英国教区的
+districted	2	'dɪstrɪkt	n. 区域；地方；行政区
+districts	2	ˈdistrikts	n. 地区( district的名词复数 ); （为行政、司法、选举、教育等目的而划分的国家、州或县的）区; 选区; 英国教区的
 distrust	5	dis'trʌst	n. 不信任	vt. 不信任
-distrusted	10	dɪsˈtrʌstid	v. 不信任（某人或某物）( distrust的过去式和过去分词 )
+distrusted	5	dɪsˈtrʌstid	v. 不信任（某人或某物）( distrust的过去式和过去分词 )
 distrustful	7	dis'trʌstful	a. 不信任的, 怀疑的, 可疑的
-distrusting	10	dɪsˈtrʌstɪŋ	v. 不信任（某人或某物）( distrust的现在分词 )
-distrusts	10	dɪsˈtrʌsts	n. 不信任, 怀疑( distrust的名词复数 )	v. 不信任（某人或某物）( distrust的第三人称单数 )
+distrusting	5	dɪsˈtrʌstɪŋ	v. 不信任（某人或某物）( distrust的现在分词 )
+distrusts	5	dɪsˈtrʌsts	n. 不信任, 怀疑( distrust的名词复数 )	v. 不信任（某人或某物）( distrust的第三人称单数 )
 distune	10	dɪs'tjuːn	vt. [古语]使…走调, 使变调, 使无调
 disturb	3	dis'tә:b	vt. 扰乱, 妨碍, 使不安	[法] 滋扰, 扰乱
 disturb ecological stability	4		打破生态平衡
 disturbance	4	dis'tә:bәns	n. 扰乱, 不安, 忧虑	[化] 扰动; 干扰; 失调
-disturbances	10	dɪs'tɜ:bənsɪz	n. 骚乱( disturbance的复数形式 ); 打扰; 困扰; 障碍
-disturbed	5	di'stә:bd	a. 混乱的
+disturbances	4	dɪs'tɜ:bənsɪz	n. 骚乱( disturbance的复数形式 ); 打扰; 困扰; 障碍
+disturbed	3	di'stә:bd	a. 混乱的
 disturber	9		n. 打扰者
-disturbing	4	dis'tә:biŋ	a. 引起烦恼的, 令人不安的
+disturbing	3	dis'tә:biŋ	a. 引起烦恼的, 令人不安的
 disturbingly	7	dis'tә:biŋli	adv. 动摇地；令人不安地
-disturbs	10	diˈstə:bz	v. 打扰( disturb的第三人称单数 ); 扰乱; 使焦虑; 激荡（水面）
+disturbs	3	diˈstə:bz	v. 打扰( disturb的第三人称单数 ); 扰乱; 使焦虑; 激荡（水面）
 distyle	10	'distail	a. & n.[建]双柱式的(门廊)
 distyrene	10	dai'staiәri:n	联苯乙烯
 disubstitution	10	dai,sʌbsti'tju:ʃәn	双[二基]取代作用
@@ -8331,8 +8331,8 @@ ditch	4	ditʃ	n. 沟渠	vt. 在...开沟	vi. 开沟
 ditch up	4		挖沟,挖渠,挖壕
 ditchdigger	10	'ditʃ,di^ә(r)	n. 挖沟者, 开沟机
 ditcher	10	'ditʃә	n. 挖沟人, 挖沟机
-ditches	10	ditʃiz	n. 沟, 渠( ditch的名词复数 )
-ditching	9	'ditʃiŋ	开沟, [航空]水上迫降
+ditches	4	ditʃiz	n. 沟, 渠( ditch的名词复数 )
+ditching	4	'ditʃiŋ	开沟, [航空]水上迫降
 ditchman	10	'ditʃmәn	矿井中的挖沟者
 ditchwater	10	'ditʃәwɒ:tә	n. 沟中死水
 dite	10	dait	n. <方>一点儿
@@ -8343,9 +8343,9 @@ ditheism	10	'daiθi:izm	n. 善恶二元论
 ditheistic	10	,daiθi:'istik	a. ditheism的变形
 ditheistical	10	,daiθi'istikəl	a. ditheism的变形
 dither	7	'diðә	n. 发抖, 兴奋	vi. 发抖
-dithered	10	'dɪðərd	a. 颤动的	v. （因不知所措）慌张, 犹豫不定( dither的过去式和过去分词 )
-dithering	9	'diðәriŋ	n. 抖动	[计] 抖动
-dithers	10	ˈdɪðəz	v. （因不知所措）慌张, 犹豫不定( dither的第三人称单数 )
+dithered	7	'dɪðərd	a. 颤动的	v. （因不知所措）慌张, 犹豫不定( dither的过去式和过去分词 )
+dithering	7	'diðәriŋ	n. 抖动	[计] 抖动
+dithers	7	ˈdɪðəz	v. （因不知所措）慌张, 犹豫不定( dither的第三人称单数 )
 dithery	10	'dɪðərɪ	犹豫不决的
 dithiane	10	dai'θaiәn	二噻烷
 dithioacid	10	dai'θaiәu,æsid	二硫代羧酸, 荒酸
@@ -8370,12 +8370,12 @@ ditsy	9	ˈditsi	a. <美><俚>没有头脑的, 愚蠢的
 dittander	10	di'tændə; 'ditæn-	n. 【植物】阔叶独行菜(Lepidium latifolium)
 dittany	10	'ditәni	n. 白藓, 岩薄荷
 dittied	10	'dɪtɪ	n. 小曲；小调	n. (Ditty)人名；(英)迪蒂
-ditties	10	ˈditiz	n. 小曲, 歌谣( ditty的名词复数 )
+ditties	7	ˈditiz	n. 小曲, 歌谣( ditty的名词复数 )
 ditto	7	'ditәu	n. 同上, 同上符号, 很相似的人(或物)	vt. 重复	adv. 如前地
 dittoed	10	'dɪtəʊ	n. 同上；同上符号；很相似的人或物	vt. 重复；照抄	adv. 同上地	a. 相似的
 dittograph	10	'ditә^rɑ:f	n. 重复的词	vt.重书写	n. 重书写
 dittography	10	di'tɔ^rәfi	(词或字母的)印重, 写重
-dittoing	10	'dɪtəʊ	n. 同上；同上符号；很相似的人或物	vt. 重复；照抄	adv. 同上地	a. 相似的
+dittoing	7	'dɪtəʊ	n. 同上；同上符号；很相似的人或物	vt. 重复；照抄	adv. 同上地	a. 相似的
 dittology	10	di'tɔlәdʒi	词(或音乐)的重复(由于偶然疏忽)
 ditton	9		n. (Ditton)人名；(赞)迪顿
 ditty	7	'diti	n. 小调, 小曲
@@ -8396,15 +8396,15 @@ diva	6	'di:vә	n. 歌剧女主角/首席女主角, 主要女歌手
 divability	10	,daivә'biliti	下潜操纵性
 divacancy	10	dai'veikәnsi	双空位, 空位对
 divagate	8	'daivә^eit	v. 流浪, 漫游,离题
-divagated	10	'daɪvəgeɪt	vi. 离题；流浪；漫游
-divagating	10	'daɪvəgeɪt	vi. 离题；流浪；漫游
+divagated	8	'daɪvəgeɪt	vi. 离题；流浪；漫游
+divagating	8	'daɪvəgeɪt	vi. 离题；流浪；漫游
 divagation	10	,daivә'^eiʃən	n. 流浪, 误入歧途
 divalence	10	dai'veilәns	二价
 divalent	10	dai'veilәnt	a. 二价的	[医] 二价的
 divalerin	10	dai'veilәrin	甘油二戊酸酯
 divan	7	di'væn	n. 长沙发, 咖啡馆
 divanadyl	10	,daivә'nædil	二氧化钒根(四价根)
-divans	10	dɪˈvænz	n. （可作床用的）矮沙发( divan的复数形式 ); （波斯或其他东方诗人的）诗集
+divans	7	dɪˈvænz	n. （可作床用的）矮沙发( divan的复数形式 ); （波斯或其他东方诗人的）诗集
 divaricable	10	dai'værә,kәbl	能分叉的
 divaricate	10	dai'værikeit	vi. 分为两叉, 叉开	a. 分叉的, 叉开的
 divaricated	10	daɪ'værɪkeɪt; dɪ-	vi. 叉开；分歧	a. 分叉的	vt. 使分成两叉
@@ -8426,54 +8426,54 @@ dive-bomber	10	'daɪvb'ɒmər	俯冲轰炸机
 divekeeper	10	'daiv,ki:pә	跳水保护员
 diver	5	'daivә	n. 潜水者
 diverge	6	dai'vә:dʒ	vi. 分歧, 岔开	vt. 使岔开
-diverged	10	dɪˈvɜ:dʒd	v. 分开( diverge的过去式和过去分词 ); 偏离; 分歧; 分道扬镳
+diverged	6	dɪˈvɜ:dʒd	v. 分开( diverge的过去式和过去分词 ); 偏离; 分歧; 分道扬镳
 divergence	6	dai'vә:dʒәns	n. 分歧	[计] 分散度
-divergences	10	daɪˈvɜ:dʒɵnsiz	n. 分叉( divergence的复数形式 ); 分歧; 背离; 离题
+divergences	6	daɪˈvɜ:dʒɵnsiz	n. 分叉( divergence的复数形式 ); 分歧; 背离; 离题
 divergency	10	daɪ'vɜ:dʒənsɪ	n. 分歧, 分离
 divergent	6	dai'vә:dʒәnt	a. 有分歧的	[医] 散开的, 偏斜的
 diverger	10	dai'v\\\\:dʒә(r),di-	n. 富有幻想力的人
-diverges	10	dɪˈvɜ:dʒz	v. 分开( diverge的第三人称单数 ); 偏离; 分歧; 分道扬镳
-diverging	8		a. 分叉的, 发散的, 背道而驰的, 歧异的, 岔开的	[计] 发散的
-divers	8	'daivәz	a. 各种不同的	pron. 若干个, 好几个
+diverges	6	dɪˈvɜ:dʒz	v. 分开( diverge的第三人称单数 ); 偏离; 分歧; 分道扬镳
+diverging	6		a. 分叉的, 发散的, 背道而驰的, 歧异的, 岔开的	[计] 发散的
+divers	5	'daivәz	a. 各种不同的	pron. 若干个, 好几个
 diverse	3	dai'vә:s	a. 不同的, 变化多的
 diversely	9	daɪ'vɜ:slɪ	adv. 不同地, 各色各样地
 diverseness	10	dai'və:snis	n. 多样性；不同
 diversidens	10	dai'vә:sidәnz	异齿的
 diversifiability	10	dai'və:si,faiə'biləti; di-	n. diversify的变形
 diversification	5	daivә:sifi'keiʃәn	n. 变化, 多样化	[经] 分散
-diversified	6	dai'vә:sifaid	a. 多样化的, 各种的
+diversified	5	dai'vә:sifaid	a. 多样化的, 各种的
 diversifier	10	daɪ'vɜ:sɪfaɪə	分散经营者
-diversifies	10	daiˈvə:sifaiz	v. 使多样化, 多样化( diversify的第三人称单数 ); 进入新的商业领域
+diversifies	5	daiˈvə:sifaiz	v. 使多样化, 多样化( diversify的第三人称单数 ); 进入新的商业领域
 diversiform	10	dai'vә:sifɒ:m	a. 多种的, 多样的, 各色各样的
 diversify	5	dai'vә:sifai	vt. 使多样化, 使变化
-diversifying	10	daiˈvə:sifaiŋ	v. 使多样化, 多样化( diversify的现在分词 ); 进入新的商业领域
+diversifying	5	daiˈvə:sifaiŋ	v. 使多样化, 多样化( diversify的现在分词 ); 进入新的商业领域
 diversine	10	dai'vә:sin	青藤碱
 diversion	4	dai'vә:ʒәn	n. 转移	[医] 转向
 diversionary	8	dai'vә:ʒәnәri	a. 转换注意力的, 牵制的
 diversionist	10	dai'vә:ʃәnist	在敌后活动者, 进行牵制活动者,阴谋破坏者
-diversions	10	daɪ'vɜ:ʃnz	n. 娱乐( diversion的复数形式 ); 转移; 临时绕行路; 分散注意力
-diversities	10	dɪˈvɜ:sɪti:z	n. 多样化, （人在种族、民族、宗教等方面的）多样性( diversity的名词复数 ); 分歧
+diversions	4	daɪ'vɜ:ʃnz	n. 娱乐( diversion的复数形式 ); 转移; 临时绕行路; 分散注意力
+diversities	3	dɪˈvɜ:sɪti:z	n. 多样化, （人在种族、民族、宗教等方面的）多样性( diversity的名词复数 ); 分歧
 diversity	3	dai'vә:siti	n. 差异, 多样性	[化] 多样性
 diversory	10	di'vә:sәri	路边隐蔽处
 divert	4	dai'vә:t	vt. 转移, 使欢娱	vi. 转移
 divert from	4		转移
-diverted	8		v. 呼叫转移, 释放（divert的过去分词形式）
+diverted	4		v. 呼叫转移, 释放（divert的过去分词形式）
 diverticulitis	9	,daivә,tikju'laitis	[医] 憩室炎
 diverticulogram	10	,daivә'tikjulә,^ræm	憩室(ｘ．线)造影照片
 diverticulum	9	,daivә:'tikjulәm	[医] 憩室, 膨部, 支囊
 divertimento	9	di,veәti'mentәu	嬉游地,娱乐
-diverting	8	dai'vә:tiŋ	a. 有趣的, 娱乐的
+diverting	4	dai'vә:tiŋ	a. 有趣的, 娱乐的
 divertingly	10	daɪvɜ:'tɪŋlɪ	adv. 有趣地, 消愁解闷地
 divertissement	9	dai'vә:tismәnt	n. 娱乐
 divertive	10	'daɪvɜ:tɪv	a. 有趣的, 消愁解闷的, 引人入胜的
-diverts	10	daiˈvə:ts	v. 使转移[向]( divert的第三人称单数 ); 娱乐; 转移（某人）的注意力; 改变（资金、材料等）的用途
+diverts	4	daiˈvə:ts	v. 使转移[向]( divert的第三人称单数 ); 娱乐; 转移（某人）的注意力; 改变（资金、材料等）的用途
 divest	7	dai'vest	vt. 使摆脱, 使脱去, 夺去	[经] 取消权力
-divested	9	dɪˈvestid	v. 剥夺( divest的过去式和过去分词 ); 脱去（衣服）; 2。从…取去…; 1。（给某人）脱衣服
+divested	7	dɪˈvestid	v. 剥夺( divest的过去式和过去分词 ); 脱去（衣服）; 2。从…取去…; 1。（给某人）脱衣服
 divestible	10	di'vestəbl; dai-	a. (如地产)可被剥夺的
-divesting	10	dɪˈvestɪŋ	v. 剥夺( divest的现在分词 ); 脱去（衣服）; 2。从…取去…; 1。（给某人）脱衣服
+divesting	7	dɪˈvestɪŋ	v. 剥夺( divest的现在分词 ); 脱去（衣服）; 2。从…取去…; 1。（给某人）脱衣服
 divestiture	8	dai'vestitʃә	n. 剥夺, 脱衣	[法] 剥夺
 divestment	8	dai'vestmәnt,di-	n. (=divesfiture) 剥夺, 夺取
-divests	10	dɪˈvests	v. 剥夺( divest的第三人称单数 ); 脱去（衣服）; 2。从…取去…; 1。（给某人）脱衣服
+divests	7	dɪˈvests	v. 剥夺( divest的第三人称单数 ); 脱去（衣服）; 2。从…取去…; 1。（给某人）脱衣服
 divesture	10	dai'vestʃә(r),-di-	n. (头衔,财产权利等的)剥夺, 脱衣
 divi	9	'divi	n. 红刺
 dividable	10	di'vaidәbl	a. 可分的
@@ -8483,13 +8483,13 @@ divide and rule	2		分而治之
 divide by	2		用…整除;因…而发生分裂
 divide into	2		把…划分成,分成
 divide up	2		划分,分配,瓜分
-divided	5	dә'vaidid	a. 分开的
+divided	2	dә'vaidid	a. 分开的
 dividedly	10	di'vaididli	adv. 分别地
 dividend	3	'dividend	n. 被除数, 股利	[计] 被除数
-dividends	10	'dɪvɪdendz	n. 红利( dividend的复数形式 ); 股息; 被除数; （足球彩票的）彩金
+dividends	3	'dɪvɪdendz	n. 红利( dividend的复数形式 ); 股息; 被除数; （足球彩票的）彩金
 divider	7	di'vaidә	n. 划分者, 分隔物, 间壁	[计] 除法器
-divides	10	diˈvaidz	v. 分( divide的第三人称单数 ); 划分; 分离; （使）产生分歧
-dividing	6	di'vaidiŋ	[机] 分度
+divides	2	diˈvaidz	v. 分( divide的第三人称单数 ); 划分; 分离; （使）产生分歧
+dividing	2	di'vaidiŋ	[机] 分度
 dividual	10	di'vidjuәl	a. 分开的；可分开的；分配的；独特的
 divination	7	.divi'neiʃәn	n. 占卜, 卜卦, 预测
 divinator	10	,divi'neitə	n. 占卜者; 预言家, 预测者
@@ -8500,14 +8500,14 @@ divine law	4		神法
 divine revelation	4		神圣的启示
 divine right	4		王权神授
 divine service	4	diˈvain ˈsɜːvɪs	礼拜
-divined	10	diˈvaind	v. 猜测, 预测( divine的过去式和过去分词 ); （用丫形杖）探测（地下水）
+divined	4	diˈvaind	v. 猜测, 预测( divine的过去式和过去分词 ); （用丫形杖）探测（地下水）
 divinely	7	di'vainli	adv. 象神一样地, 凭神的力量, 极度地
-diviner	7	di'vainә(r)	n. 占卜者, 推测者, 预言者
+diviner	4	di'vainә(r)	n. 占卜者, 推测者, 预言者
 divineress	10	di'vainəris	n. 女先知；女预言家
-divines	10	diˈvainz	n. 神的, 天赐的( divine的名词复数 ); 极好的; 猜测, 预测; （用丫形杖）探测（地下水）	v. 猜测, 预测( divine的第三人称单数 ); （用丫形杖）探测（地下水）
-diving	6	'daiviŋ	n. 潜水, 跳水
-divining	9		a. 占卜的；推测的
-divinities	10	diˈvinitiz	n. 神, 上帝( divinity的名词复数 ); 神灵; 神明
+divines	4	diˈvainz	n. 神的, 天赐的( divine的名词复数 ); 极好的; 猜测, 预测; （用丫形杖）探测（地下水）	v. 猜测, 预测( divine的第三人称单数 ); （用丫形杖）探测（地下水）
+diving	4	'daiviŋ	n. 潜水, 跳水
+divining	4		a. 占卜的；推测的
+divinities	5	diˈvinitiz	n. 神, 上帝( divinity的名词复数 ); 神灵; 神明
 divinity	5	di'viniti	n. 神, 神性
 divinization	9	divinai'zeiʃәn	n. 奉为神圣, 偶像化
 divinize	10	'divinaiz	v. 奉为神圣, 偶像化
@@ -8523,30 +8523,30 @@ divisional	4	di'viʒәnәl	a. 部门的, 部分的, 分开的	[法] 分开的, �
 divisionalize	10	di'viʒәnәlaiz	分为多部[区], 分权
 divisionary	10	di'viʒənəri	a. =divisional
 divisionist	10	-nist	n. 反对统一者	a. 新印象画派的
-divisions	10	dɪ'vɪʒnz	n. 分开( division的复数形式 ); 分界线; 分歧; 分离
+divisions	1	dɪ'vɪʒnz	n. 分开( division的复数形式 ); 分界线; 分歧; 分离
 divisive	5	di'vaisiv	a. 区分的, 制造分裂的, 造成不和的
 divisiveness	7	di'vaisivnis	n. 引起分歧, 导致分裂
 divisor	9	di'vaizә	n. 除数, 公约数	[计] 除数
 divisory	10	di'vaizәri	划分的
 divorce	3	di'vɒ:s	n. 离婚	vt. 与...离婚
 divorce from	3		分离, 离婚
-divorced	5		a. 离婚的
+divorced	3		a. 离婚的
 divorcee	7	di'vɒ:si:	n. 离婚者	[法] 离婚者
-divorcees	10	diˈvɔ:si:z	n. 离婚者( divorcee的复数形式 )
+divorcees	7	diˈvɔ:si:z	n. 离婚者( divorcee的复数形式 )	n. 离婚者	[法] 离婚者
 divorcement	10	di'vɒ:smәnt	n. 离婚, 分离
-divorces	10	diˈvɔ:siz	n. 离婚( divorce的名词复数 ); 分离	v. 与…离婚( divorce的第三人称单数 ); 分离; 与（某人）离婚, 判（某人）离婚
-divorcing	9	diˈvɔ:sɪŋ	v. 与…离婚( divorce的现在分词 ); 分离; 与（某人）离婚, 判（某人）离婚
+divorces	3	diˈvɔ:siz	n. 离婚( divorce的名词复数 ); 分离	v. 与…离婚( divorce的第三人称单数 ); 分离; 与（某人）离婚, 判（某人）离婚
+divorcing	3	diˈvɔ:sɪŋ	v. 与…离婚( divorce的现在分词 ); 分离; 与（某人）离婚, 判（某人）离婚
 divot	8	'divәt	n. 草皮, 草皮断片
-divots	10	ˈdivəts	n. （击球时削起的）一块草皮, 草皮断片( divot的复数形式 )
+divots	8	ˈdivəts	n. （击球时削起的）一块草皮, 草皮断片( divot的复数形式 )
 divulgate	10	,divәl'^eit	vt.<罕> = divulge
 divulgater	10	,divʌl'ɡeiʃən	n. divulgate的变形
 divulgation	10	,divʌl'geiʃən	n. 泄漏；暴露
 divulge	6	di'vʌldʒ	vt. 泄露, 透露
-divulged	10	dɪ'vʌldʒd	v. 吐露, 泄露( divulge的过去式和过去分词 )
+divulged	6	dɪ'vʌldʒd	v. 吐露, 泄露( divulge的过去式和过去分词 )
 divulgement	10	daiˊvʌldʒmәnt	n. 洩露;暴露
 divulgence	10	daiˊvʌldʒәns	n. 暴露
-divulges	10	dɪˈvʌldʒz	v. 吐露, 泄露( divulge的第三人称单数 )
-divulging	10	dɪˈvʌldʒɪŋ	v. 吐露, 泄露( divulge的现在分词 )
+divulges	6	dɪˈvʌldʒz	v. 吐露, 泄露( divulge的第三人称单数 )
+divulging	6	dɪˈvʌldʒɪŋ	v. 吐露, 泄露( divulge的现在分词 )
 divulsion	10	dai'vʌlʃәn	n. 撕开, 扯开	[医] 扯裂[术]
 divulsive	10	-siv	a. 扯裂的, 撕开的
 divulsor	10	dai'vʌlsә	尿道扩张器
@@ -8572,13 +8572,13 @@ dizens	10	'daɪzən	vt. 修饰（等于bedizen）
 dizygotic	9	,daizai'^ɔtik	[医] 两合子的
 dizz	10	'dɪz	abbr. dizziness 头昏眼花
 dizzard	10	'dizəd	n. [方言]笨蛋, 傻瓜; [废语]弄臣, 小丑
-dizzied	10	ˈdizid	v. 使人眩晕的( dizzy的过去式和过去分词 ); 头昏眼花的; 引起头晕的; 愚蠢的
-dizzier	10	ˈdiziə	a. 使人眩晕的( dizzy的比较级 ); 头昏眼花的; 引起头晕的; 愚蠢的
-dizzies	10	ˈdiziz	v. 使人眩晕的( dizzy的第三人称单数 ); 头昏眼花的; 引起头晕的; 愚蠢的
+dizzied	5	ˈdizid	v. 使人眩晕的( dizzy的过去式和过去分词 ); 头昏眼花的; 引起头晕的; 愚蠢的
+dizzier	5	ˈdiziə	a. 使人眩晕的( dizzy的比较级 ); 头昏眼花的; 引起头晕的; 愚蠢的
+dizzies	5	ˈdiziz	v. 使人眩晕的( dizzy的第三人称单数 ); 头昏眼花的; 引起头晕的; 愚蠢的
 dizzily	8	'dizili	adv. 头昏眼花地, 使人眼花地
 dizziness	6	'dizinis	n. 头昏眼花	[医] 头晕, 头昏
 dizzy	5	'dizi	a. 晕眩的, 眼花缭乱的	vt. 使晕眩
-dizzying	6	'dizi:iŋ	a. 令人昏乱的；极快的；灿烂的
+dizzying	5	'dizi:iŋ	a. 令人昏乱的；极快的；灿烂的
 dizzyingly	10	'dɪzɪŋlɪ	adv. 令人昏乱地, 灿烂地
 ]=])
 B("dj", [=[
@@ -8667,7 +8667,7 @@ do penal	5		服徒刑,坐牢
 do physical labor	2		干体力活,从事体力劳动
 do proud	2		vt. 盛情款待；足以使…骄傲
 do right	1		做得对
-do some washing	4		洗衣服
+do some washing	2		洗衣服
 do something	1		做就对了（歌曲名）
 do the block	2		v. 在街上闲逛
 do the business	1		起作用,奏效,可以满足要求
@@ -8684,7 +8684,7 @@ do up	1		修缮, 包扎, 整理
 do up brown	2		把...彻底搞好
 do violence to	2		强暴对待
 do well	1		做得好, 进展好
-do window shopping	3		逛商店,看橱窗
+do window shopping	1		逛商店,看橱窗
 do with	1		与...相处, 忍受, 对付
 do without	1		没有...也可以
 do work	1		做功；做工作
@@ -8745,24 +8745,24 @@ dock-walloper	10	'dɒk,wɒləpə	n. 码头上的短工
 dock-worker	10	'dɒk,wɜːkə	n. 码头工人
 dockage	10	'dɔkidʒ	n. 入坞费, 码头费, 削减, 扣除	[经] 船坞费, 码头捐, 码头费
 dockboard	10	'dɔkbɔ:d	装卸板
-docked	9	dɔkt	v. （使）船停靠码头( dock的过去式和过去分词 ); （使宇宙飞船在外层空间）对接; 减少; 扣除
+docked	3	dɔkt	v. （使）船停靠码头( dock的过去式和过去分词 ); （使宇宙飞船在外层空间）对接; 减少; 扣除
 docker	7	'dɒkә	n. 码头工人
-dockers	10	ˈdɔkəz	n. 码头工人( docker的复数形式 )
+dockers	7	ˈdɔkəz	n. 码头工人( docker的复数形式 )	n. 码头工人
 docket	7	'dɒkit	n. 摘要, 记事表	vt. 在...上附加摘要
 docketed	10	'dɒkɪt	n. 摘要；记事表；（待判决的）诉讼事件表	vt. 在...上附加摘要
-docketing	10	'dɒkɪt	n. 摘要；记事表；（待判决的）诉讼事件表	vt. 在...上附加摘要
-dockets	10	ˈdɔkits	n. 摘要, 记事表, （待判决的）诉讼事件表( docket的名词复数 )
+docketing	7	'dɒkɪt	n. 摘要；记事表；（待判决的）诉讼事件表	vt. 在...上附加摘要
+dockets	7	ˈdɔkits	n. 摘要, 记事表, （待判决的）诉讼事件表( docket的名词复数 )
 dockhand	10	'dɔkhænd	n. 船坞工人, 船舶装卸工, 码头工人
-docking	7	'dɒkiŋ	n. 入坞	[化] (煤的)灰分评价
+docking	3	'dɒkiŋ	n. 入坞	[化] (煤的)灰分评价
 dockize	10	'dɔkaiz	vt.为…设码头 , 为…设船坞
 dockland	7	ˈdɒklænd	n. 港区, 港口住宅区
 docklands	6		n. 达克兰（墨尔本的一个区）
 dockmaster	10	'dɒkmɑ:stә	n. 港区负责人
 dockside	7	'dɔksaid	a. 码头前沿的
 dockworker	8	'dɔk,w\\\\:kә(r)	码头工人
-dockworkers	10	'dɒk,wɜːkə	n. 码头工人
+dockworkers	8	'dɒk,wɜːkə	n. 码头工人
 dockyard	6	'dɒkjɑ:d	n. 造船厂, 海军工厂
-dockyards	10	ˈdɔkjɑ:dz	n. 造船所, 修船所( dockyard的复数形式 )
+dockyards	6	ˈdɔkjɑ:dz	n. 造船所, 修船所( dockyard的复数形式 )
 docrystalline	10	dɔ'kristәlain	多晶质
 doctor	1	'dɒktә	n. 医生, 博士	vt. 授以博士学位, 诊断, 修改	vi. 行医
 doctor of literature	2		文学博士
@@ -8776,13 +8776,13 @@ doctor's degree	3		博士学位
 doctoral	5	'dɒktәrәl	a. 博士的
 doctorand	10	'dɔktә,rænd	n. 博士学位候选人
 doctorate	5	'dɒktәrit	n. 博士头衔
-doctorates	10	ˈdɔktərits	n. 博士学位( doctorate的复数形式 )
+doctorates	5	ˈdɔktərits	n. 博士学位( doctorate的复数形式 )
 doctorbird	10	'dɔktәbә:d	医生鸟
 doctored	8	'dɒktəd	vt.& vi. 医疗, 行医（doctor的过去式与过去分词形式）
 doctoress	10	'dɒktərɪs	女医生
 doctorial	10	dɔk'tɔ:riәl	(=doctorel) adj.博士的, 学者的
 doctoring	9	'dɔktәriŋ	n. 刮除；医治
-doctors	8		n. 医生（doctor的复数）
+doctors	1		n. 医生（doctor的复数）	n. 医生, 博士	vt. 授以博士学位, 诊断, 修改	vi. 行医
 doctress	10	'dɔktris	[罕]女医生[博士], 博士夫人
 doctrina	10	dɒkt'ri:nə	[拉]和议，学问
 doctrinaire	8	.dɒktri'nєә	n. 空论家, 纯理论家, 教条主义者	a. 空谈理论的, 脱离实际的
@@ -8792,7 +8792,7 @@ doctrinally	9		教条地
 doctrinarian	10	dɔktri'neәriәn	n. 教条主义者
 doctrinarianism	10	,dɒktrɪ'neərɪənɪzəm	n. doctrinarian的变形
 doctrine	3	'dɒktrin	n. 教条, 学说	[医] 学说
-doctrines	10	'dɒktrɪnz	n. 教条( doctrine的复数形式 ); 教义; 学说; （政府政策的）正式声明
+doctrines	3	'dɒktrɪnz	n. 教条( doctrine的复数形式 ); 教义; 学说; （政府政策的）正式声明
 doctrinism	10	'dɔktrinizәm	n. 对教义(或主义)的信奉, 对教义( 或主义) 的阐明
 doctrinist	10	-nist	n. 教义至上主义者, 主义的信奉者
 docudrama	8	'dɔkjjdrɑ:mә	n. 文献电视片
@@ -8808,8 +8808,8 @@ documentarist	10	,dɔkjj'mentәrist	n. 记实小说作者, 记录影片导演(�
 documentary	4	.dɒkju'mentәri	n. 记录片	a. 文件的
 documentary film	4		纪录片
 documentation	4	.dɒkjumen'teiʃәn	n. (总称)文件	[计] 文件编制, 文档
-documented	6		a. 备有证明文件的
-documents	8		n. 文档（document的复数形式）
+documented	2		a. 备有证明文件的
+documents	2		n. 文档（document的复数形式）	n. 文件, 公文, 文档	vt. 证明, 为...引证	[计] 文档
 docusoap	10	ˈdɒkjusəʊp	n. 纪实性肥皂剧
 docuterm	10	'dɔkjutә:m	文件标题
 dod	10	dɔd	abbr. 美国国防部（Department of Defense of the United States）
@@ -8818,9 +8818,9 @@ dodar	10	' dɔdɑ:	超声波定位器, 导达
 dodd	7	dɔd	n. 多德（姓氏）
 dodded	10	dɔd	abbr. 美国国防部（Department of Defense of the United States）	n. (Dod)人名；(英)多德(男子教名George的昵称)；(南非)多德
 dodder	9	'dɒdә	vi. 摇摆, 蹒跚	n. 菟丝子
-doddered	10	'dɒdәd	a. 枯掉了树梢的, 衰弱的
+doddered	9	'dɒdәd	a. 枯掉了树梢的, 衰弱的
 doddering	9	'dɔdәriŋ	a. 衰老的, 蹒跚的, 老迈的, 老态龙钟的, 衰迈的
-dodders	10	'dɒdəz	v. 枯掉了树梢的, 衰弱的, 脆弱的( doddered的现在分词 )
+dodders	9	'dɒdəz	v. 枯掉了树梢的, 衰弱的, 脆弱的( doddered的现在分词 )
 doddery	10	'dɔdәri	a. 衰老的, 蹒跚的, 老迈的, 老态龙钟的, 衰迈的
 doddie	10	'dɔdi	(=doddy)[苏]无角的牛
 doddle	7		n. 儿戏, 易如反掌的事
@@ -8852,21 +8852,21 @@ dodge about	4		东躲西闪
 dodge city	4		道奇城（城市名, 位于美国堪萨斯州西南部）
 dodge the column	4		逃避责任,偷懒
 dodgeball	10	'dɒdʒbɒ:l	n. 躲球游戏
-dodged	10	dɔdʒd	v. 闪躲( dodge的过去式和过去分词 ); 回避
+dodged	4	dɔdʒd	v. 闪躲( dodge的过去式和过去分词 ); 回避
 dodgem	9	'dɔdʒim	n. 躲闪车, 碰碰车
-dodgems	10	dɒd'ʒəmz	n. 碰碰车( dodgem的复数形式 )
+dodgems	9	dɒd'ʒəmz	n. 碰碰车( dodgem的复数形式 )	n. 躲闪车, 碰碰车
 dodger	7	'dɔdʒә	n. 躲闪者, 用诡计逃脱者, 蒙骗者, 推托者	[法] 推托者, 规避者, 用诡计蒙骗者
-dodgers	10	'dɒdʒəz	n. 躲闪者, 欺瞒者( dodger的复数形式 )
+dodgers	7	'dɒdʒəz	n. 躲闪者, 欺瞒者( dodger的复数形式 )
 dodgery	10	'dɔdʒәri	n. 躲避, 推托, 施行诡计, 欺诈	[法] 推托, 躲避, 蒙骗
-dodges	10	dɔdʒz	n. 闪躲( dodge的名词复数 ); 躲避; 伎俩; 妙计	v. 闪躲( dodge的第三人称单数 ); 回避
-dodging	9	'dɔdʒiŋ	n. 避开；音调改变
+dodges	4	dɔdʒz	n. 闪躲( dodge的名词复数 ); 躲避; 伎俩; 妙计	v. 闪躲( dodge的第三人称单数 ); 回避
+dodging	4	'dɔdʒiŋ	n. 避开；音调改变
 dodgson	9	'dɔdʒsәn	道奇森(姓氏)
 dodgy	6	'dɒdʒi	a. 狡猾的, 逃避的, 难弄的
 dodigen	10	'dɔdidʒәn	石油工业用的一种缓蚀剂
 dodine	10	'dәudi:n	十二烷胍(杀菌剂), 多果定
 dodo	8	'dәudәu	n. 渡渡鸟, 留汪尼孤鸽
 dodoes	10	ˈdəudəuz	n. 古代巨鸟( dodo的名词复数 ); 渡渡鸟; <美>旧派的人; <美俚>还不能单独飞行的航校学员
-dodos	10	ˈdəudəuz	n. 古代巨鸟( dodo的复数形式 ); 渡渡鸟; <美>旧派的人; <美俚>还不能单独飞行的航校学员
+dodos	8	ˈdəudəuz	n. 古代巨鸟( dodo的复数形式 ); 渡渡鸟; <美>旧派的人; <美俚>还不能单独飞行的航校学员
 dods	9		abbr. Department of Defense (of the United States) (美国)国防部
 dodson	8		多德森（男子名）
 dodunk	10	'dɔdәnk	n. 笨人
@@ -8874,17 +8874,17 @@ doe	5	dәu	n. 母鹿, 雌兔
 doe-eyed	10	'dəʊ'aɪd	n. Having wide-open; innocent-appearing eyes; Credulous and unso	a. 眼神迷离, 迷离的双眼
 doek	10	djk	n. (南非土著妇女用的)白布头巾
 doer	7	'du:ә	n. 行为者, 实干家	[法] 行为人, 实行家
-doers	10	ˈdu(:)əz	n. 行为者, 实干家( doer的复数形式 )
-does	8	dʌz; dәz	v. 做；工作；有用（do的第三人称单数形式）
+doers	7	ˈdu(:)əz	n. 行为者, 实干家( doer的复数形式 )	n. 行为者, 实干家	[法] 行为人, 实行家
+does	5	dʌz; dәz	v. 做；工作；有用（do的第三人称单数形式）	n. 母鹿, 雌兔
 doeskin	9	'dәuskin	n. 母鹿皮
 doesn't	5	ˈdʌznt	aux. 表示否定
 doest	10	'du(:)ist	v. [古语]do的第二人称单数现在式
 doeth	10	'du(:)iθ	v. [古语]do的第三人称单数现在式
 doff	8	dɒf	vt. 脱, 丢弃, 摆脱
-doffed	10	dɔ:ft	v. <主文>脱去, （尤指）脱帽( doff的过去式和过去分词 )
+doffed	8	dɔ:ft	v. <主文>脱去, （尤指）脱帽( doff的过去式和过去分词 )
 doffer	10	'dɔfә	n. 落纱工, 落纱机
-doffing	10	'dɔfiŋ	下筒, 落纱
-doffs	10	dɔ:fs	v. <主文>脱去, （尤指）脱帽( doff的第三人称单数 )
+doffing	8	'dɔfiŋ	下筒, 落纱
+doffs	8	dɔ:fs	v. <主文>脱去, （尤指）脱帽( doff的第三人称单数 )
 dofunny	10	'du:fʌni	n. 装饰品, 新玩意儿
 dog	1	dɒg	n. 狗, 坏蛋	vt. 跟踪, 尾随
 dog biscuit	4	dɔɡ ˈbiskit	n. 喂狗的硬饼干, 军中配给的硬饼干
@@ -8903,7 +8903,7 @@ dog it	1		打扮起来摆阔, 偷懒, 躲开
 dog latin	3		不正规的拉丁语
 dog mercury	4		un. 多年生山靛
 dog pound	1		(无家可归的)野狗栏
-dog racing	5		猎狗逐(机器)兔赛
+dog racing	1		猎狗逐(机器)兔赛
 dog shit	3	'dɔɡʃit	n. 狗屎；胡说八道；花里胡哨的废物
 dog show	1		狗展赛，狗健美评比; (第二次世界大战期间)步兵检阅; (在纽约上演前先在外地试演的)预演剧团
 dog star	1		天狼星
@@ -8941,19 +8941,19 @@ dogface	10	'dɒgfeis	n. 士兵, 步兵
 dogfall	10	'dɔ^fɔ:l	n. 平局
 dogfight	8	'dɒgfait	n. 混战, 斗狗, 空战, 狗咬狗	vi. 在空中格斗
 dogfighter	10	'dɒgfaɪt	n. 狗打架，狗咬狗；斗狗；【军事】(战斗机的)缠战，近距离激战，空中格斗 [1915]	vt. 与…进行空中格斗；与…激战(或混战)	vi. 进行空中格斗，进行近距离激战；进行激战(或混战)
-dogfighting	9	'dɒgfaɪt	n. 混战；空战；狗咬狗	vi. 在空中缠斗；进行混战	vt. 用…进行空中格斗；同…混战
-dogfights	10	ˈdɔɡfaits	n. 混战( dogfight的复数形式 ); 空战; 狗咬狗; 缠斗
+dogfighting	8	'dɒgfaɪt	n. 混战；空战；狗咬狗	vi. 在空中缠斗；进行混战	vt. 用…进行空中格斗；同…混战
+dogfights	8	ˈdɔɡfaits	n. 混战( dogfight的复数形式 ); 空战; 狗咬狗; 缠斗
 dogfish	9	'dɒgfiʃ	n. 狗鲨, 巨头鲸
-dogged	7	'dɒgid	a. 顽固的, 顽强的
+dogged	1	'dɒgid	a. 顽固的, 顽强的
 doggedly	7		adv. 顽强地；固执地
 doggedness	9	'dɒɡɪdnəs	犟劲
 dogger	10	'dɒgә	n. 小型双桅渔船	[化] 操作工助手
 doggerel	8	'dɒgәrәl	n. 打油诗
 doggery	10	'dɒgәri	n. 卑鄙行为, 狗群, 贱民
 doggie	7	'dɒgi	n. 小狗, 狗儿(对狗的爱称)
-doggies	10	ˈdɔɡiz	n. 小狗, 狗, 汪汪( doggie的复数形式 ); 小犬, 小狗( doggy的复数形式 )
+doggies	7	ˈdɔɡiz	n. 小狗, 狗, 汪汪( doggie的复数形式 ); 小犬, 小狗( doggy的复数形式 )
 dogginess	10	'dɒginis	n. 象狗, 爱狗, 狗臭
-dogging	10	'dɔɡiŋ	n. 慢跑；绳头插接；钩卡, 夹钳住
+dogging	1	'dɔɡiŋ	n. 慢跑；绳头插接；钩卡, 夹钳住
 doggish	10	'dɒgiʃ	a. 狗一样的, 卑鄙的, 浮华的
 doggo	8	'dɔɡәu	adv. 隐秘地；躲藏地；一动也不动地
 doggone	8	'dɒgɒn	a. 可憎的, 可恶的	adv. 极端地, 非常地	interj. 畜生, 他妈的
@@ -8973,11 +8973,11 @@ dogmatic	6	dɒg'mætik	a. 教条的, 武断的
 dogmatical	10	dɔ^'mætikәl	教义的, 教条的, 教理的, 教条主义的, 武断的, 固执已见的
 dogmatically	9	dɔg'mætikəli	adv. 武断地；教条主义地
 dogmatician	10	dɒɡmæ'tɪʃn	n. 教理神学者, 武断者
-dogmatics	9	dɒg'mætiks	n. 教义学, 教理神学
+dogmatics	6	dɒg'mætiks	n. 教义学, 教理神学
 dogmatise	10	'dɔ^mәtaiz	v. <主英> = dogmatize
 dogmatism	7	'dɒgmәtizm	n. 武断, 教条主义
 dogmatist	9	'dɒgmәtist	n. 教条主义者, 武断者
-dogmatists	10	ˈdɔ:gməˌtɪzəmz	n. <贬>教条主义, 独断论, 武断( dogmatism的名词复数 ); 郑人买履
+dogmatists	9	ˈdɔ:gməˌtɪzəmz	n. <贬>教条主义, 独断论, 武断( dogmatism的名词复数 ); 郑人买履
 dogmatization	10	,dɔɡmətai'zeiʃən; -ti'z-	n. dogmatize的变形
 dogmatize	10	'dɒgmәtaiz	vi. 武断, 教条主义地说	vt. 把...作为教条阐述
 dogmatized	10	'dɔgmətaɪz	vi. 武断；武断地提出	vt. 把…作为教条阐述；武断地提出
@@ -8988,7 +8988,7 @@ dognaper	10	'dɔɡ,næpə	n. [美国俚语](尤指为赚钱的)偷(或拐)狗贼
 dogon	10	'dəuɡɔn	n. 多贡（马里中部山区）；多贡人
 dogood	10	'du:^ud	[贬](空想)改良社会的, 不切实际的
 dogrobber	10	'dɔ^,rɔbә(r)	<美>[军俚]军官的传令兵,通讯兵
-dogs	8		n. 瘦狗类；狗（dog的复数）
+dogs	1		n. 瘦狗类；狗（dog的复数）	n. 狗, 坏蛋	vt. 跟踪, 尾随
 dogsbody	8		n. 打杂工, 职位低微的人员
 dogshit	10	'dɔ^ʃit	n. <粗>狗屎, <美俚>花里胡哨的废物, 胡说八道
 dogshore	10	'dɒgʃɒ:	n. 支船柱
@@ -9006,10 +9006,10 @@ dogy	10	'dәu^i	(=dogie) n.失去母牛的小牛
 doh	7	dəu	abbr. 卫生部（Department of Health）
 doherty	8		多尔蒂
 doi	8		abbr. 工业部（Department of Industry）
-doilies	10	ˈdɔiliz	n. 小型装饰桌巾( doily的复数形式 )
+doilies	10	ˈdɔiliz	n. 小型装饰桌巾( doily的复数形式 )	n. 小型装饰桌巾
 doily	10	'dɒili	n. 小型装饰桌巾
-doing	4	'du:iŋ	n. 行为, 活动
-doings	7		n. 举动, 行为；所做之事（doing的复数）
+doing	1	'du:iŋ	n. 行为, 活动
+doings	1		n. 举动, 行为；所做之事（doing的复数）	n. 行为, 活动
 doit	9	dɒit	n. 荷兰古代小铜币, 无价值的东西
 doited	10	'dɒitid	a. 老糊涂的, 衰弱的
 dojo	9	'dәudʒәu	n. （日）道场；柔道训练学校
@@ -9023,14 +9023,14 @@ dolcefarniente	10	ˊdɒltʃifaːniˊenti	n. 逸居
 doldrum	7	'dɒldrəm	[医]赤道无风带
 doldrums	7	'dɒldrәmz	n. 忧郁, 赤道无风带
 dole	5	dәul	n. 救济品, 失业救济金	vt. 发放救济
-doled	10	dəuld	v. 救济物( dole的过去式和过去分词 ); 失业救济金
+doled	5	dəuld	v. 救济物( dole的过去式和过去分词 ); 失业救济金
 doleful	7	'dәulful	a. 悲哀的, 忧郁的, 阴沉的
 dolefully	9	'dəʊlfəlɪ	adv. 悲哀地, 阴郁地
 dolefulness	10	ˊdoufulnis	n. 悲哀;寂寞;阴沉
 dolente	10	dəʊ'lenti:	（音乐术语）怨诉地
 dolerite	10	'dɒlәrait	n. 粗粒玄武岩, 辉绿岩	[化] 粗玄岩; 煌绿岩
 doleritic	10	,dɔlә'ritik	a. 辉绿岩的, 深色火成岩的
-doles	10	dəulz	n. 救济物( dole的复数形式 ); 失业救济金	v. 救济物( dole的第三人称单数 ); 失业救济金
+doles	5	dəulz	n. 救济物( dole的复数形式 ); 失业救济金	v. 救济物( dole的第三人称单数 ); 失业救济金
 dolesome	10	'dәjlsәm	a. 悲哀的, 寂寞的
 dolichocentrus	10	,dɔlikәu'sentrәs	长距的
 dolichocephal	10	,dɔlikәj'sefәl	n. 长头现象
@@ -9046,7 +9046,7 @@ dolichotrichus	10	,dɔlikәu'trikәs	长毛的
 doliform	10	'dɔlifɔ:m	(=dolei-, dolii-, dolio-)瓶状, 桶形
 dolime	10	'dәulaim	煅烧白云石
 dolina	10	dɔ'li:nә	(=doline)落水洞, 石灰坑, 斗淋
-doling	10	dəulɪŋ	v. 救济物( dole的现在分词 ); 失业救济金
+doling	5	dəulɪŋ	v. 救济物( dole的现在分词 ); 失业救济金
 doliolaria	10	,dәuliә'lɑ:riә	桶形幼虫, 海参形幼虫
 dolittle	10	'du:litl	n. 闲散的人, 懒汉, 游手好闲者
 dolium	10	'dəuliəm	n. (古罗马人用的)陶罐
@@ -9063,18 +9063,18 @@ dollarization	9	ˌdɒləraɪ'zeɪʃn	n. 美元化, （某些国家）将美元�
 dollarize	10	ˈdɒləraɪz	美元化
 dollarwise	10	'dɒləwaɪz	adv. 以美元计算的，在财政方面
 dollbaby	10	dɒl'bæbɪ	洋娃娃; 情人; 爱人; 漂亮少妇
-dolled	10	dɔld	v. 把…打扮漂亮( doll的过去式和过去分词 )
+dolled	3	dɔld	v. 把…打扮漂亮( doll的过去式和过去分词 )
 dollface	10	'dɔlfeis	n. 长着一张娃娃脸的人
 dollhouse	8	'dɔlhajs	n. 玩具小屋
 dollie	10	'dɔli	小带缆柱, 双系柱
 dollier	10	'dɔliә	用搅拌棒擦涮洗涤的工人
-dollies	10	ˈdɔliz	abbr. dolophine pills 盐酸美沙酮药片	n. 玩具娃娃( dolly的名词复数 ); 台车, 摄影机手推车
-dolling	10	dɔlɪŋ	v. 把…打扮漂亮( doll的现在分词 )
+dollies	5	ˈdɔliz	abbr. dolophine pills 盐酸美沙酮药片	n. 玩具娃娃( dolly的名词复数 ); 台车, 摄影机手推车
+dolling	3	dɔlɪŋ	v. 把…打扮漂亮( doll的现在分词 )	n. 洋娃娃, 无头脑的美丽女人
 dollish	10	'dɒliʃ	a. 玩偶似的
 dollishly	10	'dɒlɪʃlɪ	adv. 玩偶似地, 好看而没有头脑地
 dollishness	10	'dɒlɪʃnəs	n. 玩偶似, 好看而没有头脑
 dollop	7	'dɒlәp	n. 块, 团
-dollops	10	ˈdɔləps	n. 块, 团( dollop的复数形式 )
+dollops	7	ˈdɔləps	n. 块, 团( dollop的复数形式 )	n. 块, 团
 dolly	5	'dɒli	n. 洋娃娃, (洗衣用)捣棒	vi. 移动车	vt. 用移动车移动
 dolma	10	'dɒlmə	包心卷
 dolman	10	'dɔlmәn	n. 女斗篷, 土耳其式长袍
@@ -9082,7 +9082,7 @@ dolmas	10	'dəʊlmə	卓玛（人名）	朵玛（人名）	包心卷
 dolmen	9	'dɔlmen	n. (用石架成的)史前墓石牌坊
 dolmus	10	'dәjlmju:ʃ	合租车(船)
 dolomite	8	'dɒlәmait	n. 白云石	[化] 白云石
-dolomites	9	'dәulә,maitis	白云石
+dolomites	8	'dәulә,maitis	白云石
 dolomitization	10	,dәulәmaitai'zeiʃәn	n. 化成白云石
 dolomitize	10	'dɔlәmitaiz	v. 化成白云石
 dolor	9	'dәulә	[医] [疼]痛
@@ -9099,10 +9099,10 @@ dolphin	4	'dɒlfin	n. 海豚
 dolphin kick	4	ˈdɔlfin kik	海豚式打腿
 dolphinarium	10	,dɔlfi'neәriәm	n. 海豚馆,海豚池
 dolphinfish	10	'dɒlfi:nfɪʃ	鲯鳅
-dolphins	10	'dɔlfinz	n. 海豚；系缆柱（dolphin的复数）
+dolphins	4	'dɔlfinz	n. 海豚；系缆柱（dolphin的复数）	n. 海豚
 dolt	8	dәult	n. 呆子, 笨蛋, 傻瓜
 doltish	9	'dәultiʃ	a. 愚蠢的, 呆笨的, 愚钝的
-dolts	10	dəʊlts	n. 笨蛋, 傻瓜( dolt的复数形式 )
+dolts	8	dəʊlts	n. 笨蛋, 傻瓜( dolt的复数形式 )	n. 呆子, 笨蛋, 傻瓜
 dolus	10	'dәulәs	[律]恶意欺诈
 dom	7	dɔm	n. 师（对罗马天主教等修士的尊称）
 domafic	10	dәu'meifik	多镁铁质
@@ -9116,7 +9116,7 @@ domatophobia	10	,dәumәtә'fәubiә	[心理]居室恐怖
 dome	4	dәum	n. 圆顶	vt. 加圆顶	vi. 成圆顶状
 dome tent	4	dəum tent	圆顶帐篷
 dome-shaped	10	'dəʊmʃ'eɪpt	a. 圆顶状的
-domed	7		a. 圆屋顶的, 圆盖状的, 圆顶的, 半球形的
+domed	4		a. 圆屋顶的, 圆盖状的, 圆顶的, 半球形的
 domelight	10	'dәjmlait	n. 穹顶(形)灯
 domelike	10	'dәjmlaik	a. 穹顶的
 domenico	8		多梅尼科（人名）
@@ -9138,18 +9138,18 @@ domestic violence	2	dəˈmestik ˈvaiələns	家庭暴力
 domestically	6	dәu'mestikli	adv. 家庭式地, 国内地
 domesticate	8	dәu'mestikeit	vt. 养驯, 引进(外来词等), 教化
 domesticated	6	dəʊ'mestɪkeɪtɪd	a. 喜欢家庭生活的; （指动物）被驯养了的	v. 驯化( domesticate的过去式和过去分词 )
-domesticates	10	dəˈmestɪˌkeɪts	v. 驯化( domesticate的第三人称单数 )
-domesticating	10	dəˈmestɪˌkeɪtɪŋ	v. 驯化( domesticate的现在分词 )
+domesticates	8	dəˈmestɪˌkeɪts	v. 驯化( domesticate的第三人称单数 )
+domesticating	8	dəˈmestɪˌkeɪtɪŋ	v. 驯化( domesticate的现在分词 )
 domestication	8	dәumesti'keiʃәn	n. 驯养, 教化
 domesticator	10	də'mestɪkeɪtə	驯化者, 驯养者, 使归化者
 domesticity	7	.dәumes'tisiti	n. 专心于家务, 恋家, 家庭生活
 domesticize	10	dəʊ'mestɪ,saɪz	vt. [美国英语]=domesticate
 domesticizes	10	dəʊ'mestɪ,saɪz	vt. [美国英语]=domesticate
-domestics	10	də'mestɪks	n. 家庭纠纷( domestic的复数形式 ); 家佣; 棉布; [有时用复数]国（产）货
+domestics	2	də'mestɪks	n. 家庭纠纷( domestic的复数形式 ); 家佣; 棉布; [有时用复数]国（产）货
 domical	10	'dәumikәl	a. 圆屋顶的, 穹窿式的
 domicile	7	'dɒmisail	n. 住所, 住宅	v. (使)定居
-domiciled	10	'dɔmisaild	a. 指定支付地点的, 定居的
-domiciles	10	ˈdɔmisailz	n. 住处( domicile的复数形式 ); 永久住处
+domiciled	7	'dɔmisaild	a. 指定支付地点的, 定居的
+domiciles	7	ˈdɔmisailz	n. 住处( domicile的复数形式 ); 永久住处
 domiciliar	10	,dɔmi'silʒə	n. [废语]【宗教】低级教士
 domiciliary	8	.dɒmi'siliәri	a. 住处的, 住家的	[医] 家庭的, 家用的
 domiciliate	10	,dɔmi'silieit	v. 决定住处, 定居
@@ -9163,9 +9163,9 @@ dominancy	10	'dɒmɪnənsɪ	n. 优势, 统治
 dominant	3	'dɒminәnt	a. 占优势的, 支配的	[医] 优性的, 显性的
 dominantly	9		有统治权地, 占优势地
 dominate	3	'dɒmineit	v. 支配, 占优势
-dominated	7		a. 占统治地位的；占主导地位的；强势的；受控的
-dominates	10	ˈdɔmineits	v. 控制( dominate的第三人称单数 ); 在…中占首要地位; 在…中具有最重要（或明显）的特色; 在…中拥有最重要的位
-dominating	7	'dɒmineitiŋ	a. 专横的, 独裁的, 主要的
+dominated	3		a. 占统治地位的；占主导地位的；强势的；受控的
+dominates	3	ˈdɔmineits	v. 控制( dominate的第三人称单数 ); 在…中占首要地位; 在…中具有最重要（或明显）的特色; 在…中拥有最重要的位
+dominating	3	'dɒmineitiŋ	a. 专横的, 独裁的, 主要的
 domination	4	.dɒmi'neiʃәn	n. 支配, 控制, 管辖
 dominative	10	'dɔmineitiv	a. 支配的, 占优势的
 dominator	9	'dɒmineitә	n. 支配者, 统治者, 支配力	[医] 优[性]质, 显[性]质
@@ -9185,11 +9185,11 @@ dominick	10	'dɔminik	n. 多明尼克
 dominicker	10	'dɔminik	n. 【家禽饲养业】=Dominique [亦作Dominicker ／-nikə／]；多米尼克(男子名)[亦作Dominic]
 dominie	10	'dɒmini	n. 牧师
 dominion	5	dә'minjәn	n. 领土, 主权, 统治	[法] 统治权, 主权, 统治
-dominions	10	dəˈminjənz	n. 统治权( dominion的复数形式 ); 领土; 疆土; 版图
+dominions	5	dəˈminjənz	n. 统治权( dominion的复数形式 ); 领土; 疆土; 版图
 dominique	8	,dɔmi'ni:k	n. 多米尼加鸡；多米尼克（女子名）
 dominium	10	dәj'miniәm	n. 完全所有权, 土地所有权
 domino	6	'dɒminәu	n. 化装外衣, 面具, 骨牌, 多米诺骨牌
-dominoes	10	'dɒmɪnəʊz	n. 多米诺骨牌( domino的名词复数 )
+dominoes	6	'dɒmɪnəʊz	n. 多米诺骨牌( domino的名词复数 )
 dominus	9	'dɔminәs	<拉>n.上帝
 domitic	10	'dәumәtik	多铁矿质
 domo	10	'dәjmәj	n. (40岁左右的)"笃么"士,功成名就转而追求悠闲生活的职业人士
@@ -9211,28 +9211,28 @@ donalgin	10	dәu'nældʒin	三氟甲基苯基胺基吡啶甲酸
 donarite	10	'dɔnәrait	多纳炸药(硝铵、TNT、硝化甘油等混合炸药)
 donate	4	'dәuneit	v. 捐赠
 donate towards	4		赠送
-donated	7	dəuˈneitid	v. （尤指向慈善机构）捐赠( donate的过去式和过去分词 ); 献（血）; 捐（血）; 捐献（器官）
-donates	10	dəuˈneits	v. （尤指向慈善机构）捐赠( donate的第三人称单数 ); 献（血）; 捐（血）; 捐献（器官）
-donating	10	dəuˈneitɪŋ	v. （尤指向慈善机构）捐赠( donate的现在分词 ); 献（血）; 捐（血）; 捐献（器官）
+donated	4	dəuˈneitid	v. （尤指向慈善机构）捐赠( donate的过去式和过去分词 ); 献（血）; 捐（血）; 捐献（器官）
+donates	4	dəuˈneits	v. （尤指向慈善机构）捐赠( donate的第三人称单数 ); 献（血）; 捐（血）; 捐献（器官）
+donating	4	dəuˈneitɪŋ	v. （尤指向慈善机构）捐赠( donate的现在分词 ); 献（血）; 捐（血）; 捐献（器官）
 donation	4	dәu'neiʃәn	n. 捐赠物, 捐款, 捐赠	[经] 赠品, 捐款, 捐赠
-donations	8		n. 捐款；捐赠（donation的复数）
+donations	4		n. 捐款；捐赠（donation的复数）	n. 捐赠物, 捐款, 捐赠	[经] 赠品, 捐款, 捐赠
 donative	10	'dәunәtiv	a. 赠与的, 捐赠的	n. 捐赠物, 捐款
 donator	10	'dәuneitә	n. 捐赠人	[化] 给体; 供体
 donatory	10	'dәjnәtәri	n. 捐赠领收人
 donbassite	10	dәun'bæsait	片硅铝石
 doncaster	5	'dɔŋkəstə	n. 唐卡斯特（城市名）
-done	9	dʌn	a. 完成了的, 好了的	do的过去分词
+done	1	dʌn	a. 完成了的, 好了的	do的过去分词
 donee	10	dәu'ni:	n. 受赠者	[医] 受体, 受[血]者
 donegal	6	,dɔni'ɡɔ:l	多尼哥
 doneness	7	'dʌnnis	n. (肉)煮熟的程度
 doney	10	'dәunei	(孟加拉湾)沿海纵帆船
 dong	8	dɔŋ	n. 盾（越南货币单位）
 donga	10	'dɒŋgә	n. (非洲南部的)陡岸干沟
-donged	10	dɒŋ	n. 盾（越南货币单位）	vt. 打击；敲击	vi. 发出铛铛的钟声	n. (Dong)人名；(中)董 (普通话·威妥玛)
-donging	10	dɒŋ	n. 盾（越南货币单位）	vt. 打击；敲击	vi. 发出铛铛的钟声	n. (Dong)人名；(中)董 (普通话·威妥玛)
+donged	8	dɒŋ	n. 盾（越南货币单位）	vt. 打击；敲击	vi. 发出铛铛的钟声	n. (Dong)人名；(中)董 (普通话·威妥玛)
+donging	8	dɒŋ	n. 盾（越南货币单位）	vt. 打击；敲击	vi. 发出铛铛的钟声	n. (Dong)人名；(中)董 (普通话·威妥玛)
 dongle	10	ˈdɒŋgl	n. 电子狗；软件狗
 dongola	10	'dɔŋɡələ	栋古拉(苏丹北部旧省，现为北部省的一部分)
-dongs	10	dɒŋ	n. 盾（越南货币单位）	vt. 打击；敲击	vi. 发出铛铛的钟声	n. (Dong)人名；(中)董 (普通话·威妥玛)
+dongs	8	dɒŋ	n. 盾（越南货币单位）	vt. 打击；敲击	vi. 发出铛铛的钟声	n. (Dong)人名；(中)董 (普通话·威妥玛)
 donington	8		n. (Donington)人名；(英)多宁顿
 donizetti	9		多尼采蒂（人名）
 donjon	10	'dʌndʒәn	n. 城堡主楼
@@ -9245,16 +9245,16 @@ donkey jacket	5	ˈdɔŋki ˈdʒækit	n. 防雨工作服
 donkey punch	5		驴子潘趣（电影名）
 donkey work	5	ˈdɔŋki wə:k	单调乏味的工作, 重活
 donkeyman	10	'dɔŋkimәn	n. 辅助操作工
-donkeys	10	ˈdɔŋkiz	n. 驴( donkey的名词复数 )
+donkeys	5	ˈdɔŋkiz	n. 驴( donkey的名词复数 )
 donkeywork	10	'dɒŋkiwә:k	n. 呆板工作
 donn	9		唐 Dunn的变体
 donna	4	'dɔnә	n. （意）女士（置于女士名字前的尊称, 相当于Madam）；堂娜（女子名）
 donne	7		n. 多恩
-donned	10	dɔnd	v. 穿上, 披上( don的过去式和过去分词 )
+donned	4	dɔnd	v. 穿上, 披上( don的过去式和过去分词 )
 donnee	10	dɒ'ni:	n. <法>主题, 基本思想； 数据
 donnelly	8		n. 唐纳利（姓）
 donnie	9	'dɔni	n. 唐尼（男子名, 等于Don）
-donning	10	'dɔniŋ	插筒管
+donning	4	'dɔniŋ	插筒管
 donnish	9	'dɒniʃ	a. 象大学学监一样的, 学究式的
 donnishness	10	'dɔnizəm	n. donnish的变形
 donny	8		n. 唐尼（男子名）
@@ -9262,18 +9262,18 @@ donnybrook	9	'dɔnibruk	n. <口>闹哄哄的殴斗,大混战
 donoghue	9		多诺霍 Donohue的变体
 donor	3	'dәunә	n. 捐赠人	[化] 给体; 供体
 donor card	3	ˈdəʊnə kɑ:d	n. 贡献者荣誉卡，献血者荣誉卡，献皮者荣誉卡
-donors	10	ˈdəʊnəz	n. 捐赠者( donor的复数形式 ); 献血者; 捐血者; 器官捐献者
+donors	3	ˈdəʊnəz	n. 捐赠者( donor的复数形式 ); 献血者; 捐血者; 器官捐献者
 donothing	10	'du:,nʌθiŋ	游手好闲的, 懒惰的
 donought	10	du:'nɔ:t	环形箱(电子回旋加速器用)
 donovan	6	'dɔnәvәn	n. 多诺万（姓氏）
-dons	10	dɔnz	n. 大学教师, （牛津、剑桥大学的）导师, 特别研究员( don的名词复数 )	v. 穿上, 披上( don的第三人称单数 )
+dons	4	dɔnz	n. 大学教师, （牛津、剑桥大学的）导师, 特别研究员( don的名词复数 )	v. 穿上, 披上( don的第三人称单数 )
 donsie	10	'dɒzi:	a. <英><方>不幸的, 倒霉的； <苏格兰>脾气急躁的, 莽撞的； <美><方>有点病的
 donsy	10	ˈdɔnsi	a. <英><方>不幸的, 倒霉的； <苏格兰>脾气急躁的, 莽撞的； <美><方>有点病的
 dontopedalogy	10	,dɔntәjpe'dælәdʒi	n. 说话老出错,说话不得体
 donum	10	dә'nʌm,'deinәm	n. 德南(土耳其、南斯拉夫和某些近东国家使用的土地丈量单位)
 donut	6	'dәu,nʌt	[医] 电子回旋加速器环状真空室, 同步加速器环状真空室
 donutron	10	dәu'nʌtrɔn	笼圈式谐振腔磁控管
-donuts	10	ˈdəuˌnʌts	n. 油炸圈饼, 圆环图( donut的复数形式 )
+donuts	6	ˈdəuˌnʌts	n. 油炸圈饼, 圆环图( donut的复数形式 )
 doo	5		n. 豆儿（卡通形象）
 doo-dah	10	'duːdɑː	n. 激动；兴奋
 doo-doo	10	'du:d'u:	n. [儿语]粪便; 大便, 拉屎
@@ -9284,11 +9284,11 @@ doodad	8	'du:dæd	n. 便宜货；新出品；小玩意儿
 doodah	10	'du:dә	[俚]激动, 惊慌
 doodle	7	'du:dl	vi. 涂鸦, 混时间	n. 傻子
 doodle-bug	10	'duːd(ə)lbʌg	n. 探矿杖；飞弹；短程往返火车
-doodled	10	ˈdu:dld	v. 心不在焉地乱写乱画( doodle的过去式和过去分词 )
-doodles	10	ˈdu:dlz	n. 乱写乱画（出的东西）( doodle的名词复数 )	v. 心不在焉地乱写乱画( doodle的第三人称单数 )
+doodled	7	ˈdu:dld	v. 心不在焉地乱写乱画( doodle的过去式和过去分词 )
+doodles	7	ˈdu:dlz	n. 乱写乱画（出的东西）( doodle的名词复数 )	v. 心不在焉地乱写乱画( doodle的第三人称单数 )
 doodlesack	10	'du:dl,sæk	n. [俚语]风笛[亦作dudelsack]
 doodley-squat	10	'du:dli,skwɔt	n. [美国俚语]微量, 少量, 少许, 一点儿, 什么也没有 [常用于否定式][亦作 diddly-squat]
-doodling	10	'du:dlɪŋ	n. 乱写之物, 乱画之物	v. 心不在焉地乱写乱画( doodle的现在分词 )
+doodling	7	'du:dlɪŋ	n. 乱写之物, 乱画之物	v. 心不在焉地乱写乱画( doodle的现在分词 )
 doofunny	10	'du:fʌni	n. 那东西,小附件
 doofus	9	ˈdu:fəs	n. <美><俚>蠢人
 doohickey	9	'du:hiki	n. 小玩意, 小装置, 窍门
@@ -9301,10 +9301,10 @@ doolittle	9		杜利特尔（姓氏）
 dooly	10	du:lɪ	n. <印>轿子; 轿式担架
 doom	5	du:m	n. 厄运, 不幸, 法律, 宣告, 判决, 死亡	vt. 命中注定, 判决
 doom-monger	10	du:m ˈmʌŋɡə	n. 末世论者; 散布恐怖威胁论的人
-doomed	7		a. 注定的；命定的
+doomed	5		a. 注定的；命定的
 doomful	10	'du:mfjl	充满厄运的
-dooming	10	du:mɪŋ	v. 注定( doom的现在分词 ); 判定; 使…的失败（或灭亡、毁灭、坏结局）成为必然; 宣判
-dooms	10	du:mz	v. 注定( doom的第三人称单数 ); 判定; 使…的失败（或灭亡、毁灭、坏结局）成为必然; 宣判
+dooming	5	du:mɪŋ	v. 注定( doom的现在分词 ); 判定; 使…的失败（或灭亡、毁灭、坏结局）成为必然; 宣判
+dooms	5	du:mz	v. 注定( doom的第三人称单数 ); 判定; 使…的失败（或灭亡、毁灭、坏结局）成为必然; 宣判
 doomsayer	8	'du:m,seiә(r)	凶事预示者
 doomsday	7	'du:mzdei	n. 世界末日
 doomsdayer	10	'du:mz,deiə	火线密令
@@ -9322,7 +9322,7 @@ door to door	1	dɔ: tu: dɔ:	门到门
 door-frame	10	'dɔ:freim	门框；鸡翅木
 door-knocker	10	dɔ: ˈnɔkə	兽环
 doorbell	6	'dɒ:bel	n. 门铃
-doorbells	10	ˈdɔ:ˌbelz	n. 门铃( doorbell的复数形式 )
+doorbells	6	ˈdɔ:ˌbelz	n. 门铃( doorbell的复数形式 )	n. 门铃
 doorcase	10	'dɒ:keis	n. 门框
 doored	10	'dɔ:rd	adj. 有门的
 doorframe	8	'dɔ:freim	n. 门框
@@ -9331,27 +9331,27 @@ dooring	10	dɔː	n. ☉(建筑物、房间、壁橱、衣橱、碗橱等的)门�
 doorjamb	8	'dɒ:dʒæm	n. 门侧柱
 doorkeeper	9	'dɒ:ki:pә	n. 看门人, 门卫
 doorknob	6	'dɒ:nɒb	n. 球形门拉手
-doorknobs	10	ˈdɔ:ˌnɔbz	n. 球形门拉手( doorknob的复数形式 )
+doorknobs	6	ˈdɔ:ˌnɔbz	n. 球形门拉手( doorknob的复数形式 )
 doorknocker	10	'dɔ:,nɔk	n. 挨家挨户募捐(或征求选票)	a. 挨家挨户募捐(或征求选票)的
 doorless	9	'dɔ:rles	a. 没有门的
 doorman	6	'dɒ:mæn	n. 看门人
 doormat	7	'dɒ:mæt	n. 擦鞋垫
-doormats	10	ˈdɔ:mæts	n. 门前地垫( doormat的复数形式 )
-doormen	10	'dɔːmən	n. 看门人	n. (Doorman)人名；(法)多尔曼
+doormats	7	ˈdɔ:mæts	n. 门前地垫( doormat的复数形式 )	n. 擦鞋垫
+doormen	6	'dɔːmən	n. 看门人	n. (Doorman)人名；(法)多尔曼
 doornail	9	'dɒ:neil	n. 门钉
 doornboom	10	'dɔ:nbu:m	刺金合欢
 doorplate	10	'dɒ:pleit	n. 门牌, 户牌
 doorpost	9	'dɒ:pәust	n. 门柱
-doors	8		n. 大门；入口；通道（door的复数）
+doors	1		n. 大门；入口；通道（door的复数）	n. 门
 doorsill	9	'dɒ:sil	n. 门槛
 doorstead	10	'dɔ:,sted	n. [主英国英语]门道, 门口
 doorstep	4	'dɒ:step	n. 门阶
-doorsteps	10	ˈdɔ:ˌsteps	n. 门阶( doorstep的复数形式 )	v. 门阶( doorstep的第三人称单数 )
+doorsteps	4	ˈdɔ:ˌsteps	n. 门阶( doorstep的复数形式 )	v. 门阶( doorstep的第三人称单数 )	n. 门阶
 doorstone	10	'dɒ:stәun	n. 门槛石
 doorstop	8	'dɒ:stɒp	n. 制门器
 doorstopper	10	'dɔːstɒp	n. 制门器, 门制止器；[亦作slamming stile, stop](钉在门框的)制门木条
 doorway	3	'dɒ:wei	n. 门口, 途径
-doorways	10	ˈdɔ:ˌweɪz	n. 门口, 门道( doorway的复数形式 )
+doorways	3	ˈdɔ:ˌweɪz	n. 门口, 门道( doorway的复数形式 )
 dooryard	9	'dɒ:jɑ:d	n. 庭院, 前院
 doover	10	'du:və	n. [澳大利亚俚语]；[用以指不知其名、暂时忘记其名或不屑称呼其名的人或物]某人, 那个人；那东西, 那玩意儿
 doozer	10	'du:zә(r)	n. 非常出色的人(物),非常显眼的东西
@@ -9363,14 +9363,14 @@ dopase	10	'dәupeiz	多巴氧化酶
 dopatic	10	dәu'pætik	多石基质
 dopatta	10	dәu'pætә	绸或薄纱的围巾
 dope	5	dәup	n. 吸毒者, 笨蛋, 麻醉药物, 粘稠物	vt. 麻痹, 上涂料, 预测出	vi. 吸毒
-doped	10	dәupt	a. 掺杂过的；掺杂的
+doped	5	dәupt	a. 掺杂过的；掺杂的
 dopehead	10	'dəʊphɪd	n. 常用鸦片者
 doper	10	'dәupә	加油者, 滑脂枪, 滑润油注射剂
-dopes	10	dəʊps	n. 涂料( dope的名词复数 ); 笨蛋; 有害药物; 兴奋剂	v. 用麻醉药使无知觉( dope的第三人称单数 ); 使昏昏沉沉; 给…用兴奋剂; 在（食物、饮料）中加入麻醉剂
+dopes	5	dəʊps	n. 涂料( dope的名词复数 ); 笨蛋; 有害药物; 兴奋剂	v. 用麻醉药使无知觉( dope的第三人称单数 ); 使昏昏沉沉; 给…用兴奋剂; 在（食物、饮料）中加入麻醉剂
 dopester	10	'dәupstә	n. 预测结果的人
 dopey	9	'dәupi	a. 被麻醉的, 呆笨的, 迟钝的
 dopiness	10	'dәupinis	麻醉状态
-doping	7	'dәupiŋ	[计] 掺杂	[化] 掺杂
+doping	5	'dәupiŋ	[计] 掺杂	[化] 掺杂
 doppelganger	8	'dɒpelɡɑ:nɡər	n. <德>（德国民间传说中活人的）幽灵; ; 面貌相似的人, 另一个我
 doppie	10	'dɔpi	n. <南非>葡萄皮酒,劣质白兰地酒
 doppio	10	'dɒpi:əʊ	（音乐术语）成倍，双重
@@ -9402,7 +9402,7 @@ dorigo	8		n. (Dorigo)人名；(德、意)多里戈
 doris	6	'dɔris	n. 桃瑞丝（女子名）
 dork	8	dɔ:k	n. <俚>笨蛋; 无能、不称职的人; 愚蠢的人; <俚>（受人嘲笑的）呆子
 dorking	8	'dɒ:kiŋ	n. 杜金鸡
-dorks	10	dɔ:ks	n. <俚>笨蛋( dork的复数形式 ); 无能、不称职的人; 愚蠢的人; <俚>（受人嘲笑的）呆子
+dorks	8	dɔ:ks	n. <俚>笨蛋( dork的复数形式 ); 无能、不称职的人; 愚蠢的人; <俚>（受人嘲笑的）呆子
 dorky	8	'dɔ:ki	a. 愚蠢的; 无能的; 不称职的; 笨的
 dorlach	10	'dɔ:lәk	箭袋
 dorling	8		（英国一地名）道灵
@@ -9410,7 +9410,7 @@ dorm	5	dɒ:m	n. 宿舍
 dormancy	8	'dɒ:mәnsi	n. 不活动性, 休眠, 蛰伏	[医] 休眠, 不活动, 休止
 dormant	6	'dɒ:mәnt	a. 睡眠状态的, 静止的	[医] 休眠的, 不活动的, 休止的
 dormer	7	'dɔ:mә	n. 老虎窗；屋顶采光窗
-dormers	10	ˈdɔ:məz	n. 屋顶窗( dormer的复数形式 )
+dormers	7	ˈdɔ:məz	n. 屋顶窗( dormer的复数形式 )	n. 老虎窗；屋顶采光窗
 dormette	10	dɔ:'met	躺椅
 dormeuse	10	dɔ:'mә:z	n. <英>( 可以躺卧的) 轿式马车
 dormice	9	'dɔ:mais	n. [动] 睡鼠
@@ -9418,11 +9418,11 @@ dormie	10	'dɔ:mi	a. [高尔夫] 领先分数与所剩洞数相等的
 dormiens	10	'dɔ:miәns	休眠的, 潜伏的
 dormition	10	dɔ:'miʃәn	n. 睡着, 死亡
 dormitive	10	'dɒ:mitiv	a. 催眠的	n. 安眠药
-dormitories	10	ˈdɔ:mitriz	n. 集体宿舍( dormitory的名词复数 )
+dormitories	5	ˈdɔ:mitriz	n. 集体宿舍( dormitory的名词复数 )
 dormitory	5	'dɒ:mitәri	n. 宿舍
 dormobile	10	dɔ:'mәubail	宿舍交通车
 dormouse	9	'dɒ:maus	n. 榛睡鼠
-dorms	10	dɔ:mz	n. 宿舍( dorm的复数形式 )
+dorms	5	dɔ:mz	n. 宿舍( dorm的复数形式 )	n. 宿舍
 dormy	10	'dɒ:mi	a. (高尔夫)领先分数与所剩洞数相等的
 dorn	8		n. 多恩（男子名）
 dornick	10	'dɔ:nik	n. 花缎,锦缎及其他装饰织物的统称
@@ -9464,7 +9464,7 @@ dosa	8	ˈdəʊsə	n. （梵语）[瞋](dosa), 或说为瞋恚、瞋恨, 是指�
 dosage	6	'dәusidʒ	n. 剂量, 用量, 配药	[医] 剂量
 dose	3	dәus	n. 剂量, 服用量	vt. 给药, (用药)医治	vi. 服药
 dose-response	10	dəus riˈspɔns	剂量-反应
-dosed	9	dɑs; dɔs	abbr. 磁盘操作系统（Disk Operating System）
+dosed	3	dɑs; dɔs	abbr. 磁盘操作系统（Disk Operating System）
 dosemeter	10	'dəus,mi:tə	n. 放射量测定器（等于dosimeter）
 dosemeters	10	'dəus,mi:tə	n. 放射量测定器（等于dosimeter）
 doser	10	'dәusә	定量加料器, 计量给料器, 量器系统
@@ -9472,19 +9472,19 @@ dosh	8	dɒʃ	n. <英><俚>钱
 dosifilm	10	'dәusifilm	胶片(感光)剂量计
 dosimeter	9	dәu'simitә	n. 放射量测定计	[化] 放射剂量计; 放射剂量仪
 dosimetry	10	dәu'simitri	n. 放射量测定	[化] 剂量测定法; 放射剂量测定法
-dosing	9	'dәusiŋ	定量给料
+dosing	3	'dәusiŋ	定量给料
 doss	9	dɒs	n. 睡床, (廉价简陋的)床铺, 睡眠	vi. 睡
 doss-house	10	'dɒsh'aʊs	n. <俚>廉价客栈
 dossal	10	'dɒsәl	n. 幔布, 缎帐
-dossed	10	dɔst	v. 睡卧( doss的过去式和过去分词 )
+dossed	9	dɔst	v. 睡卧( doss的过去式和过去分词 )	n. 睡床, (廉价简陋的)床铺, 睡眠	vi. 睡
 dossel	10	'dɒsəl	n. （祭坛等后面的）幔布; 锦披
 dosser	9	'dɔsә	背筐, 驮筐
-dossers	10	ˈdɔsəz	n. 背筐, 驮筐( dosser的复数形式 )
-dosses	10	dɔsiz	v. 睡卧( doss的第三人称单数 )
+dossers	9	ˈdɔsəz	n. 背筐, 驮筐( dosser的复数形式 )	背筐, 驮筐
+dosses	9	dɔsiz	v. 睡卧( doss的第三人称单数 )	n. 睡床, (廉价简陋的)床铺, 睡眠	vi. 睡
 dossier	7	'dɒsiei	n. 档案, 卷宗	[医] 病历表册, 病历夹
-dossiers	10	ˈdɔsi:ˌeɪz	n. （有关某人或某事等的）档案材料( dossier的复数形式 ); 材料汇编, 卷宗
+dossiers	7	ˈdɔsi:ˌeɪz	n. （有关某人或某事等的）档案材料( dossier的复数形式 ); 材料汇编, 卷宗
 dossil	10	'dɔsl	(桶等的)栓, 塞子
-dossing	10	dɔsɪŋ	v. 睡卧( doss的现在分词 )
+dossing	9	dɔsɪŋ	v. 睡卧( doss的现在分词 )	n. 睡床, (廉价简陋的)床铺, 睡眠	vi. 睡
 dossy	9	'dɔsi	a. 好看的, 漂亮的
 dost	9	dʌst	v. [古]do的第二人称单数.现在式
 dostoevsky	7	,dәstә'jefski	陀斯妥也夫斯基(Fedor Mikhaylovitch, 1821-1881, 俄国小说家)
@@ -9498,9 +9498,9 @@ dotard	10	'dәutәd	n. 年老昏愦的人, 老糊涂	[医] 衰老者
 dotation	10	dәu'teiʃәn	n. 赠与
 dotcom	10	'dɒtkɒm	n. 网站
 dote	7	dәut	vi. 昏聩, 溺爱
-doted	10	dəʊtid	v. 溺爱, 宠爱, 过分地喜爱( dote的过去式和过去分词 )
+doted	7	dəʊtid	v. 溺爱, 宠爱, 过分地喜爱( dote的过去式和过去分词 )
 doter	10	'dəutə	n. 老耄者；过分喜爱者
-dotes	10	dəʊts	v. 溺爱, 宠爱, 过分地喜爱( dote的第三人称单数 )
+dotes	7	dəʊts	v. 溺爱, 宠爱, 过分地喜爱( dote的第三人称单数 )
 dotey	10	'dәjti	n. 宝贝	a. 亲爱的
 doth	10	强dʌθ. 弱dәθ	v. [古]从事；做；整理（do的三单形式）
 dothienesia	10	,dɔθie'ni:siә	(=furunculosis)疖病
@@ -9508,14 +9508,14 @@ doting	7	'dәutiŋ	a. 偏爱的, 溺爱的
 dotingly	10	ˊdoutiŋli	adv. 沉溺于爱地;溺爱地
 dotitron	10	'dɔ:titrɔn	光学数据输出器
 dotment	10	'dәutmәnt	氧化铝
-dotted	6	'dɒtid	a. 有点的, 星罗棋布的
+dotted	4	'dɒtid	a. 有点的, 星罗棋布的
 dottel	10	'dɔtl	(=dotlle)残烟丝
 dotter	10	'dɔtә	n. 加点的人, 标点器
 dotterel	10	'dɔtәrәl	n. 一种小鸟, <英方>易上当受骗的人
 dottie	10	'dɔti	n. 多蒂（女子名, 等于Dorothea, Dorothy）
-dottier	10	ˈdɔtiə	a. 疯疯癫癫的( dotty的比较级 ); 半痴的; 低能的（过时的、英式、非正式用语）; 迷恋
+dottier	7	ˈdɔtiə	a. 疯疯癫癫的( dotty的比较级 ); 半痴的; 低能的（过时的、英式、非正式用语）; 迷恋
 dottiness	10	'dɒtɪnəs	n. 神志不清, 疯狂
-dotting	10	dɔtɪŋ	v. 打( dot的现在分词 ); 布满; 分布各处; 以小圆点标出
+dotting	4	dɔtɪŋ	v. 打( dot的现在分词 ); 布满; 分布各处; 以小圆点标出
 dottle	10	'dɔtl	残烟丝
 dottrel	10	'dɒtrəl	n. 一种小鸟, 笨蛋
 dotty	7	'dɒti	a. 多点的, 愚蠢的, 薄弱的
@@ -9634,7 +9634,7 @@ double-track	10	'dʌbl'træk	v. 使成双轨
 double-type	10	'dʌblt'aɪp	复式的
 double-u	10	'dʌblju:	n. 字母 W [亦作 double-U, double-you]
 doubleclick	10	'dʌblɪklɪk	n. 双击; “双击”公司，美国著名网络广告服务商
-doubled	8		v. 两倍；加倍努力；快步走（double的过去式和过去分词）
+doubled	2		v. 两倍；加倍努力；快步走（double的过去式和过去分词）
 doubleday	9		道布尔迪
 doubledome	10	'dʌbldәjm	n. <美俚>(自以为)有高度文化修养的人
 doubleedged	10	'dʌbli:ddʒd	双刃的
@@ -9648,27 +9648,27 @@ doublet	8	'dʌblit	n. 成对物, 偶极天线, 对称振子, 偶极子, 对偶�
 doublethink	10	'dʌblθiŋk	n. 双重思想
 doubleton	10	'dʌbltәn	n. 双张中的一张牌
 doubletree	10	'dʌbltri:	n. (用双马拉车等时使用的)双驾横木
-doublets	10	'dʌblɪts	n. 紧身上衣, 成对的东西( doublet的名词复数 )
-doubling	6	'dʌbliŋ	n. 加倍, 双重, 折迭, 重合, 折回, 防护板, 加强板	[计] 双倍, 双重
+doublets	8	'dʌblɪts	n. 紧身上衣, 成对的东西( doublet的名词复数 )
+doubling	2	'dʌbliŋ	n. 加倍, 双重, 折迭, 重合, 折回, 防护板, 加强板	[计] 双倍, 双重
 doubloon	9	dʌ'blu:n	n. 达布隆(从前西班牙金币名称)
 doublure	10	du:'bljuә	<法>n.书封内的皮裱衬
 doublures	10	du:'bljuәz	[刷]封里衬料装饰
 doubly	5	'dʌbli	adv. 加倍地, 双重地	[计] 双地
 doubt	2	daut	n. 怀疑, 疑惑	v. 怀疑, 不信
 doubt about	2		怀疑
-doubted	10	dautid	v. 怀疑, 疑惑( doubt的过去式和过去分词 )
+doubted	2	dautid	v. 怀疑, 疑惑( doubt的过去式和过去分词 )
 doubter	7	'dautә	n. 抱怀疑态度的人；不信宗教的人；怀疑论者
 doubtful	4	'dautful	a. 可疑的, 疑心的, 不明确的	[法] 怀疑的, 有疑问的, 未确的
 doubtfully	7		adv. 含糊地；怀疑地
 doubtfulness	10	'daʊtfʊlnɪs	n. doubtful（不大可能的）的变形
-doubting	9		a. 抱怀疑态度的
+doubting	2		a. 抱怀疑态度的
 doubtless	4	'dautlis	a. 无疑的, 确定的	adv. 无疑地, 确定地
 doubtlessly	8	'daʊtlɪslɪ	a. 毫无疑问
-doubts	10	dauts	n. 怀疑, 疑虑( doubt的名词复数 ); 未确定	v. 怀疑, 疑惑( doubt的第三人称单数 )
+doubts	2	dauts	n. 怀疑, 疑虑( doubt的名词复数 ); 未确定	v. 怀疑, 疑惑( doubt的第三人称单数 )
 douce	9	du:s	a. 庄重的, 严肃的
 douceur	10	du:'sә:	n. 赏钱, 小费
 douche	8	du:ʃ	n. 灌洗液, 灌洗(疗法), 灌洗器	v. 冲洗, 施行灌洗法
-douched	10	du:ʃt	v. 冲洗, 施行灌注法( douche的过去式和过去分词 )
+douched	8	du:ʃt	v. 冲洗, 施行灌注法( douche的过去式和过去分词 )
 douches	10	du:ʃiz	n. 灌注法, 灌水法, 灌水器( douche的名词复数 )	v. 冲洗, 施行灌注法( douche的第三人称单数 )
 douching	10	du:ʃɪŋ	v. 冲洗, 施行灌注法( douche的现在分词 )
 doucine	10	du'si:n	反曲线形装饰, 葱形曲线饰
@@ -9683,8 +9683,8 @@ doughhead	10	'dәjhed	n. 笨蛋, 傻瓜,面包师
 doughiness	10	'dәuinis	面团状, 粘糊状
 doughlike	10	'dəʊlaɪk	面团状的
 doughnut	5	'dәunʌt	n. 油炸圈饼, 环状物	[计] 圆环图
-doughnuts	10	'dəʊnʌts	n. 炸面圈( doughnut的复数形式 )
-doughs	10	dəuz	n. 生面团, （用于制面包和糕点的）生面团( dough的复数形式 ); 钱
+doughnuts	5	'dəʊnʌts	n. 炸面圈( doughnut的复数形式 )	n. 油炸圈饼, 环状物	[计] 圆环图
+doughs	4	dəuz	n. 生面团, （用于制面包和糕点的）生面团( dough的复数形式 ); 钱
 dought	10	dajt	dow的过去式
 doughtily	10	'dautili	adv. 强悍地, 勇敢地
 doughtiness	10	'dauti,nis	n. 勇敢
@@ -9703,13 +9703,13 @@ dourine	10	du'ri:n	n. <法>(马等由马锥虫引起的)媾疫
 dourly	9	'duəli	adv. 严厉地；阴郁地；闷闷不乐地
 douroucouli	10	,djәrj'ku:h	n. 夜猴
 douse	6	daus	vt. 插入水中, 浇(或洒、泼)水在...上, 熄(灯、火等), 平息	vi. 浸泡	n. 泼洒
-doused	10	daʊst	v. 浇水在…上( douse的过去式和过去分词 ); 熄灯[火]
+doused	6	daʊst	v. 浇水在…上( douse的过去式和过去分词 ); 熄灯[火]
 douser	10	'dausә	[地质]探矿器, [军]有翼飞弹, 小汽车, 小飞机, 小火车, 防火门(放映室用)
-douses	10	daʊsiz	v. 浇水在…上( douse的第三人称单数 ); 熄灯[火]
-dousing	9		[电] 熄灭
+douses	6	daʊsiz	v. 浇水在…上( douse的第三人称单数 ); 熄灯[火]
+dousing	6		[电] 熄灭
 doux	10	du:	n. （法）甜香槟
 dovap	10	'dәjvæp	n. 多瓦浦,多普勒测速和定位系统
-dove	5	dʌv	n. 鸽子	dive的过去式
+dove	4	dʌv	n. 鸽子	dive的过去式
 dove-eyed	10	'dʌvaid	a. 眼神柔和的
 dovecot	9	'dʌvkɒt	鸽房
 dovecote	9	'dʌvkɔt	n. 鸽棚, 鸽房
@@ -9718,31 +9718,31 @@ dovelet	10	'dʌvlit	n. 幼鸽
 dovelike	10	'dʌvlaik	a. 纯洁可爱的, 温柔的
 doven	10	'dɔvәn	vi.(犹太教)作祈祷
 dover	5	'dәuvә	n. 多佛(英国港口)
-doves	10	dәuvs	n. 菜包肉末饭；白鸽（dove的复数）
+doves	4	dәuvs	n. 菜包肉末饭；白鸽（dove的复数）	n. 鸽子	dive的过去式
 dovetail	7	'dʌvteil	n. 楔形榫头	vt. 与...吻合, 用鸠尾榫接合	vi. 吻合
-dovetailed	10	'dʌvteɪld	带鸠尾榫[槽]的
-dovetailing	9	'dʌvteɪlɪŋ	燕尾连接楔形接合
-dovetails	10	ˈdʌvteilz	n. 楔形榫头( dovetail的名词复数 )
+dovetailed	7	'dʌvteɪld	带鸠尾榫[槽]的
+dovetailing	7	'dʌvteɪlɪŋ	燕尾连接楔形接合
+dovetails	7	ˈdʌvteilz	n. 楔形榫头( dovetail的名词复数 )
 dovish	8	'dʌviʃ	a. 鸽派的, 温和派的
 dovishness	10	'dəʊvɪʃnəs	n. 诉诸和平
 dow	7	daj	n. 美国陶氏；美国陶氏化学；道琼斯平均指数
 dowable	10	'dajәbl	a. [律]有权得亡夫遗产的
 dowager	7	'dauәdʒә	n. 继承遗产或爵位的寡妇	[法] 受有亡失遗产的寡, 妇寡君贵妇人
-dowagers	10	ˈdauədʒəz	n. 继承亡夫爵位（或遗产的）遗孀, 贵妇( dowager的复数形式 )
+dowagers	7	ˈdauədʒəz	n. 继承亡夫爵位（或遗产的）遗孀, 贵妇( dowager的复数形式 )
 dowd	8	dajd	n. 邋遢的人(尤指女人)
-dowdier	10	ˈdaʊdi:ə	a. （指衣服）不漂亮的, 俗气的, （穿着）邋遢的( dowdy的比较级 )
+dowdier	7	ˈdaʊdi:ə	a. （指衣服）不漂亮的, 俗气的, （穿着）邋遢的( dowdy的比较级 )
 dowdies	10	'daʊdɪ	a. 懒散的；过时的；寒酸的	n. 懒散的女人；邋遢女人	n. (Dowdy)人名；(英)道迪
 dowdily	10	'daudili	adv. (尤指女人)邋遢地, 不整洁地
-dowding	9		n. (Dowding)人名；(英)道丁
+dowding	8		n. (Dowding)人名；(英)道丁
 dowdy	7	'daudi	a. 过时的, 懒散的	n. 懒散女人, 邋遢女人
 dowel	8	'dauәl	n. 销子, 木钉	vt. 用暗销接合
 doweling	10	'daʊəlɪŋ	埋插筋
 dowell	9		n. (Dowell)人名；(英、西)道尔
-dowelled	10	ˈdaʊəld	a. 设传力杆的	v. 用榫钉连接(dowel的过去式)
-dowels	10	'daʊəlz	n. 木钉, 销子( dowel的复数形式 )
+dowelled	8	ˈdaʊəld	a. 设传力杆的	v. 用榫钉连接(dowel的过去式)
+dowels	8	'daʊəlz	n. 木钉, 销子( dowel的复数形式 )	n. 销子, 木钉	vt. 用暗销接合
 dower	9	'dauә	n. 嫁妆, 天赋, 亡夫遗产	vt. 给以产业, 给以嫁妆
-dowering	10	'daʊə	n. 天赋；嫁妆；亡夫遗产	vt. 给以嫁妆；给以产业	n. (Dower)人名；(英)道尔
-dowers	10	'daʊə	n. 天赋；嫁妆；亡夫遗产	vt. 给以嫁妆；给以产业	n. (Dower)人名；(英)道尔
+dowering	9	'daʊə	n. 天赋；嫁妆；亡夫遗产	vt. 给以嫁妆；给以产业	n. (Dower)人名；(英)道尔
+dowers	9	'daʊə	n. 天赋；嫁妆；亡夫遗产	vt. 给以嫁妆；给以产业	n. (Dower)人名；(英)道尔
 dowery	10	'dauәri	n. 嫁妆, 天资
 dowie	8	'daui; 'dəui	n. 道伊（姓氏）
 dowitcher	10	'dajitʃә(r)	n. 长嘴半蹼鹬
@@ -9807,7 +9807,7 @@ downdraught	10	ˈdaʊndrɑ:ft	n. 倒灌风, 下向通风, 向下气流
 downdrift	10	'daundrift	n. 往下漂流, 逐渐下降
 downed	7	daund	vbl. 击落
 downer	8	'daunә	n. 镇定剂, 令人沮丧的人
-downers	10	ˈdaunəz	n. 镇定剂, 令人沮丧的人( downer的复数形式 )
+downers	8	ˈdaunəz	n. 镇定剂, 令人沮丧的人( downer的复数形式 )
 downes	7		n. (Downes)人名；(英)唐斯
 downey	8	'dauni	n. 唐尼（美国城市）；唐尼（姓氏）
 downfall	6	'daunfɒ:l	n. 衰败, 大雨
@@ -9815,9 +9815,9 @@ downfallen	10	'daun.fɒ:lәn	a. 垮台的, 坠落的, 没落的
 downfaulted	10	'daunfɔ:ltid	下陷的(断层), 下落的
 downfield	10	'dajn'fi:ld	a. & adv.[美橄]在前场(的), 向前场(的)
 downgrade	6	'dajn^reid	vt. 降低, 贬低	n. 下坡	a. 下坡	adv. 下坡
-downgraded	9	ˈdaunɡreidid	v. 使降低, 使降级( downgrade的过去式和过去分词 )
-downgrades	10	ˈdaunɡreidz	v. 使降低, 使降级( downgrade的第三人称单数 )
-downgrading	8		[经] 降级
+downgraded	6	ˈdaunɡreidid	v. 使降低, 使降级( downgrade的过去式和过去分词 )
+downgrades	6	ˈdaunɡreidz	v. 使降低, 使降级( downgrade的第三人称单数 )
+downgrading	6		[经] 降级
 downgrowth	10	'daun,^rәuθ	向下生长
 downhaul	10	'dajnhɔ:l	n. 收帆索,落帆索
 downhearted	9	'daun'hɑ:tid	a. 垂头丧气的, 无精打采的, 沮丧的
@@ -9828,8 +9828,8 @@ downhole	10	'daun,hәul	向下打眼, 向下钻进
 downie	9		n. (Downie)人名；(英)唐尼
 downier	10	ˈdauniə	a. 绒毛的( downy的比较级 ); 柔和的; 多丘岗的; 丘原的
 downiness	10	'daʊnɪnəs	软毛质, 软毛状, 柔软性
-downing	5		唐宁
-downing street	5		唐宁街（伦敦街名）；英国政府；英国首相
+downing	1		唐宁
+downing street	1		唐宁街（伦敦街名）；英国政府；英国首相
 downland	8		n. 丘陵地
 downless	10	'dajnlis	a. 无绒毛的
 downlight	10	'daun,lait	顶棚里向下照射的小聚光灯
@@ -9838,19 +9838,19 @@ downlink	9	'dajnliŋk	[计] 下行链路
 download	4		[计] 卸载, 下栽
 download limit	4		下载上限,(这是BBS站允许用户接收文件的最大量。一般的站点都设定不同等级用户最大能接收文件量)
 downloadable	8		a. 可下载的
-downloaded	8	ˈdaunləudid	v. 将（程序, 资料等）从大计算机系统输入小计算机系统, 下载( download的过去式和过去分词 )
-downloading	9	'daunlaudiŋ	n. 下装, 下载；下传
+downloaded	4	ˈdaunləudid	v. 将（程序, 资料等）从大计算机系统输入小计算机系统, 下载( download的过去式和过去分词 )
+downloading	4	'daunlaudiŋ	n. 下装, 下载；下传
 downmarket	9	ˌdaʊnˈmɑ:kɪt	a. （商品或服务）价廉质次的, 下品的, 低档的
 downmost	10	'dajnmәjst	a. 最下面的	adv. 最下面地
 downpatrick	8	,daun'pætrik	n. 唐帕特里克（地名, 英国北爱尔兰东南部城市）
 downpayment	8		n. 分期付款的定金
 downpipe	8		n. 水落管
 downplay	5	'daunplei	vt. 不予重视
-downplayed	10	ˈdaʊnˌpleɪd	v. 减轻…的重要性, 贬低, 轻视( downplay的过去式和过去分词 )
-downplaying	10	ˈdaʊnˌpleɪŋ	v. 减轻…的重要性, 贬低, 轻视( downplay的现在分词 )
-downplays	10	ˈdaʊnˌpleɪz	v. 减轻…的重要性, 贬低, 轻视( downplay的第三人称单数 )
+downplayed	5	ˈdaʊnˌpleɪd	v. 减轻…的重要性, 贬低, 轻视( downplay的过去式和过去分词 )
+downplaying	5	ˈdaʊnˌpleɪŋ	v. 减轻…的重要性, 贬低, 轻视( downplay的现在分词 )
+downplays	5	ˈdaʊnˌpleɪz	v. 减轻…的重要性, 贬低, 轻视( downplay的第三人称单数 )
 downpour	6	'daunpɔ:	n. 倾盆大雨；注下
-downpours	10	ˈdaʊnˌpɔ:z	n. 倾盆大雨( downpour的复数形式 )
+downpours	6	ˈdaʊnˌpɔ:z	n. 倾盆大雨( downpour的复数形式 )	n. 倾盆大雨；注下
 downpress	10	dajn'pres	vt.压迫( 在牙买加黑人雷盖乐曲歌词中常用)
 downproofs	10	'daunpru:fs	防羽绒刺出性织物
 downrange	10	'dajn'reindʒ	a. 发射中心和沿着试验航向的	adv. 发射中心和沿着试验航向地
@@ -9863,8 +9863,8 @@ downsea	10	'daʊnzi:	顺坡; 顺波
 downshift	9	'daun,ʃift	v. (汽车等)调低速档
 downside	5	'daunsaid	n. 底侧；下降趋势
 downsize	5	daun'saiz	vt. 以较小尺寸设计；缩小尺寸；裁减人数
-downsized	8	ˈdaunˌsaizd	v. 以较小尺寸设计（或制造）, 缩小（汽车等的）外部尺寸( downsize的过去式和过去分词 )
-downsizing	7		[计] 小型化
+downsized	5	ˈdaunˌsaizd	v. 以较小尺寸设计（或制造）, 缩小（汽车等的）外部尺寸( downsize的过去式和过去分词 )
+downsizing	5		[计] 小型化
 downslide	9		n. 行市下跌, 工商业下降
 downslope	8	'daʊnsləʊp	a. 下坡的	adv. 向着坡下
 downsman	10	'dajnzmәn	n. 草原居民, 英国南部草原居民
@@ -9889,7 +9889,7 @@ downtrend	10	'dauntrend	n. 下降趋势
 downtrod	10	'dajntrɔd	a. 被践踏的, 被蹂躏的,被压制的
 downtrodden	8	'dajntrɔd(ә)n	a. 被蹂躏的, 受压制的
 downturn	5	'dauntә:n	n. (尤指经济方面的)衰退, 下降趋势	[电] 低迷时期
-downturns	10	ˈdaʊnˌtɜ:nz	n. （价格或活动）开始下降( downturn的复数形式 )
+downturns	5	ˈdaʊnˌtɜ:nz	n. （价格或活动）开始下降( downturn的复数形式 )
 downward	5	'daunwәd	a. 向下的
 downwardly	9		向下
 downwards	4	'daunwәdz	adv. 向下
@@ -9900,14 +9900,14 @@ downwind	7	'daun'wind	a. 顺风的	adv. 顺风
 downwinder	9	daʊn'wɪnd	adv. 顺风地；在下风(或背风)处；向下风(或背风)处；背风	a. 顺风的；在下风(或背风处)的；向下风(或背风处)的	n. 顺风 [参较 upwind]
 downy	7	'dauni	a. 绒毛的, 柔和的, 有草丘陵地的
 downzone	10	'daun,zəun	vt. 降低区划规模；使房地产改变分区制度以限制高度密集发展	vi. 改变分区制以限制高度密集发展（等于down-zone）
-dowries	10	ˈdaʊəri:z	n. 嫁妆( dowry的名词复数 )
+dowries	6	ˈdaʊəri:z	n. 嫁妆( dowry的名词复数 )
 dowry	6	'dauәri	n. 嫁妆	[法] 陪嫁物, 嫁妆
 dowsabel	10	'du:sәbel,'daj-	n. <废>情人
 dowse	9	dauz	v. 探寻水源
-dowsed	10	daust	v. 浇水在…上( dowse的过去式和过去分词 ); 熄灯[火]
+dowsed	9	daust	v. 浇水在…上( dowse的过去式和过去分词 ); 熄灯[火]
 dowser	9	'dauzә	n. 探矿者
-dowses	10	dausiz	v. 浇水在…上( dowse的第三人称单数 ); 熄灯[火]
-dowsing	10	daʊzɪŋ	v. 浇水在…上( dowse的现在分词 ); 熄灯[火]
+dowses	9	dausiz	v. 浇水在…上( dowse的第三人称单数 ); 熄灯[火]
+dowsing	9	daʊzɪŋ	v. 浇水在…上( dowse的现在分词 ); 熄灯[火]
 dowson	9		[人名]道森
 dowty	8		[人名] [英格兰人姓氏] 道蒂 Doughty的变体
 doxastic	10	dɔks'æstik	a. [逻]信念的
@@ -9927,18 +9927,18 @@ doxycycline	9	dɔksi'saiklin	[化] 多西环素; 脱氧土霉素; 强力霉素
 doxylamine	10	dɔksi'læmin	抗敏安
 doyen	7	'dɒiәn	n. 老资格, 首席, 老前辈	[法] 领袖, 首席
 doyenne	8	dwɑ:'jæŋ	n. 女性老前辈
-doyens	10	ˈdɔiənz	n. 老资格, 老前辈, 首席( doyen的复数形式 )
+doyens	7	ˈdɔiənz	n. 老资格, 老前辈, 首席( doyen的复数形式 )
 doyle	4	dɔil	n. 柯南道尔（英国医师、小说家、推理小说家）；道尔（人名）
 doyley	10	'dɔili	n. 小型装饰桌巾
 doyly	10	ˈdɔili	n. <主英>小型装饰桌巾; 小垫布
 doze	6	dәuz	vi. 打瞌睡, 假寐	vt. 打瞌睡度过	n. 瞌睡
-dozed	10	dəuzd	v. 打盹儿, 打瞌睡( doze的过去式和过去分词 )
+dozed	6	dəuzd	v. 打盹儿, 打瞌睡( doze的过去式和过去分词 )
 dozen	2	'dʌzn	n. 打, 十二个	a. 一打的
 dozenth	10	'dʌznθ	a. 第十二的, 第十二个的
 dozer	8	'dәuzә	n. 打瞌睡的人, 推土机
-dozes	10	dəuziz	n. 打盹儿, 打瞌睡( doze的名词复数 )	v. 打盹儿, 打瞌睡( doze的第三人称单数 )
+dozes	6	dəuziz	n. 打盹儿, 打瞌睡( doze的名词复数 )	v. 打盹儿, 打瞌睡( doze的第三人称单数 )
 dozier	10	ˈdəuziə	a. 想睡的( dozy的比较级 ); 令人困倦的; 愚笨的; 迟钝的
-dozing	9	dəuzɪŋ	v. 打盹儿, 打瞌睡( doze的现在分词 )
+dozing	6	dəuzɪŋ	v. 打盹儿, 打瞌睡( doze的现在分词 )	vi. 打瞌睡, 假寐	vt. 打瞌睡度过	n. 瞌睡
 dozy	8	'dәuzi	a. 想睡的
 dozzle	10	'dɔzl	铸模补助注口hot dozzle 保温帽
 ]=])
@@ -9956,11 +9956,11 @@ dr watson	4		华生医生（柯南道尔小说中人物）
 dra	8		n. 鼓, 鼓状物( drum的名词复数 ); [医][=dextran-reactive antibody]葡萄糖反应性抗体
 drab	6	dræb	a. 土褐色的, 单调的
 drabbed	10	dræb	a. 单调的；土褐色的	n. 浅褐色；无生气；邋遢；小额	vt. 使无生气	vi. 嫖妓
-drabber	10	dræbə	a. 土褐色的( drab的比较级 ); 无生气的; 乏味的; 单调的
+drabber	6	dræbə	a. 土褐色的( drab的比较级 ); 无生气的; 乏味的; 单调的
 drabbet	10	'dræbit	n. <英>本色斜纹亚麻布
 drabbing	10	dræb	a. 单调的；土褐色的	n. 浅褐色；无生气；邋遢；小额	vt. 使无生气	vi. 嫖妓
 drabble	9	'dræbl	vt. 拖脏, 弄得满身泥	vi. 在泥淖中走
-drabbled	10	'dræb(ə)l	vt. 弄得满身泥；拖脏	vi. 拖泥溅水行走	n. (Drabble)人名；(英)德拉布尔
+drabbled	9	'dræb(ə)l	vt. 弄得满身泥；拖脏	vi. 拖泥溅水行走	n. (Drabble)人名；(英)德拉布尔
 drabbler	10	'dræb(ə)l	vt. (在泥水中)将(衣服等)拖湿(或拖脏), 使(衣服)又湿又脏：	vi. 变得又湿又脏, 变湿, 变脏：；在泥淖中行走：
 drabbling	10	'dræb(ə)l	vt. 弄得满身泥；拖脏	vi. 拖泥溅水行走	n. (Drabble)人名；(英)德拉布尔
 drably	10	'dræbli	adv. 单调乏味地, 无生气地, 无光彩地
@@ -9968,7 +9968,7 @@ drabness	9	dræbnəs	n. 乏味, 单调
 drachenfels	10	'drækenfels	(=drakonite)透长正基粗面岩
 drachm	10	dræm	n. 古希腊的银币名, 古希腊的重量单位
 drachma	9	'drækmә	[经] 德拉马克
-drachmas	10	ˈdrækməz	n. 古希腊的银币名, 古希腊的重量单位( drachma的名词复数 )
+drachmas	9	ˈdrækməz	n. 古希腊的银币名, 古希腊的重量单位( drachma的名词复数 )
 dracoalban	10	,dreikәu'ælbәn	血竭白质
 dracone	10	'dreikәun	n. [船]弹性拖曳容器,(装石油的)橡胶(或尼龙)袋
 draconian	7	drә'kәjniәn	a. 严厉的, 残酷的
@@ -9992,14 +9992,14 @@ draft center	3		征兵中心
 draft horse	3	drɑ:ft hɔ:s	n. 曳马，驮马
 draftable	10	d'rɑ:fteɪbl	a. 可征召入伍的
 draftage	10	ˊdraːftidʒ	a. 应征年龄的
-drafted	9	drɑ:ftid	v. 起草( draft的过去式和过去分词 ); 制定; 征募; 拟稿
+drafted	3	drɑ:ftid	v. 起草( draft的过去式和过去分词 ); 制定; 征募; 拟稿
 draftee	7	dræf'ti:	n. 被征召入伍者
 drafter	7	'dræftә	n. 起草者
-drafters	10	'drɑ:ftə, 'dræftə	n. 起草者；役马（等于draughter）
+drafters	7	'drɑ:ftə, 'dræftə	n. 起草者；役马（等于draughter）
 draftiness	10	d'rɑ:ftɪnəs	n. 有罅缝风, 通风良好
-drafting	6	'drɑ:ftiŋ	n. 起草, 制图, 草稿的措词	[计] 制图, 拖拽
+drafting	3	'drɑ:ftiŋ	n. 起草, 制图, 草稿的措词	[计] 制图, 拖拽
 draftnik	9	'drɑːftnɪk	n. 反征兵(法)者
-drafts	10	drɑ:fts	n. 草稿（箱）；精绵；汇票（draft的复数形式）
+drafts	3	drɑ:fts	n. 草稿（箱）；精绵；汇票（draft的复数形式）
 draftsman	7	'dræftsmәn	n. 起草者, 制图员, 图案工	[机] 绘图员
 draftsmanship	8	'drɑ:ftsmәnʃip; 'dræft-	n. 制图术
 drafty	7	'dræfti	a. 通风良好的, 有穿堂风的
@@ -10013,7 +10013,7 @@ drag on	3		拖延
 drag out	3		拖延
 drag queen	3	dræɡ kwi:n	n. 一个男人, 特别指一个男演员, 穿着女人的衣服
 drag race	3	dræɡ reis	<美俚>短程加速赛车
-drag racing	5	dræɡ ˈreisiŋ	街头飚车（汽车）
+drag racing	3	dræɡ ˈreisiŋ	街头飚车（汽车）
 drag strip	3		双车短程赛车道（适于汽车竞赛的路, 等于dragstrip）
 drag-and-drop	10	dræɡ ænd drɔp	n. （鼠标的）拖放动作
 drag-out	10	d'ræɡ'aʊt	带出液; 废酸洗液
@@ -10021,7 +10021,7 @@ dragade	10	drә'^eid	水淬(碎玻璃)
 dragbar	10	'dræ^bɑ:	n. (挂在矿车后的)斜井矿车防坠杆
 dragees	10	dra:' dʒi	n. （在外包有糖衣的）糖衣丸；糖果
 dragger	10	'dræ^ә	小型拖网渔船
-dragging	9	'dræ^iŋ	[计] 牵引, 慢移动
+dragging	3	'dræ^iŋ	[计] 牵引, 慢移动
 draggle	10	'drægl	vt. 拖脏, 拖湿	vi. 拖, 落后
 draggled	10	ˈdræɡld	a. 全身泥污的, 湿透的, 荒废的
 draggletail	10	'dræ^lteil	n. 拖着不整洁之长裙的女子, 遢女人
@@ -10042,18 +10042,18 @@ dragon's mouth	4		= arethusa
 dragonesque	10	,dræ^ә'nesk	a. 似龙的, 龙状的
 dragonet	10	'dræ^әnit	n. 小龙
 dragonfish	10	'dræ^әn'fiʃ	海蛾鱼
-dragonflies	10	ˈdrægənˌflaɪz	n. 蜻蜓( dragonfly的复数形式 )
+dragonflies	7	ˈdrægənˌflaɪz	n. 蜻蜓( dragonfly的复数形式 )	n. 蜻蜓
 dragonfly	7	'drægәnflai	n. 蜻蜓
 dragonhead	10	'dræɡәned	n. 青兰属植物
 dragonish	10	'dræ^әniʃ	a. 似龙的, 凶暴的
 dragonnade	10	,dræ^ә'neid	n. 对新教徒之迫害, 武力迫害
 dragoon	7	drә'gu:n	n. 龙骑兵, 骑兵, 暴徒	vt. 以武力迫害, 弹压, 强制
-dragooned	10	drəˈgu:nd	v. 迫使( dragoon的过去式和过去分词 ); 强迫某人…, 勉强人做（不愿做的事）
+dragooned	7	drəˈgu:nd	v. 迫使( dragoon的过去式和过去分词 ); 强迫某人…, 勉强人做（不愿做的事）
 dragooner	10	drə'guːn	n. (17～18 世纪欧洲的)重骑兵；(旧时英国陆军的)骑兵队士兵, 陆军骑兵	vt. (使用龙骑兵)迫害, 残害；用武力镇压, 暴力镇压, 弹压
-dragooning	10	drəˈgu:nɪŋ	v. 迫使( dragoon的现在分词 ); 强迫某人…, 勉强人做（不愿做的事）
-dragoons	10	drəˈgu:nz	n. 骑兵( dragoon的名词复数 )	v. 迫使( dragoon的第三人称单数 ); 强迫某人…, 勉强人做（不愿做的事）
+dragooning	7	drəˈgu:nɪŋ	v. 迫使( dragoon的现在分词 ); 强迫某人…, 勉强人做（不愿做的事）
+dragoons	7	drəˈgu:nz	n. 骑兵( dragoon的名词复数 )	v. 迫使( dragoon的第三人称单数 ); 强迫某人…, 勉强人做（不愿做的事）
 dragrope	10	'drægrәup	n. 拖绳
-drags	10	dræ^z	n. 铸锭列车；拖曳的东西；拖累物；阻力锚（drag的复数）
+drags	3	dræ^z	n. 铸锭列车；拖曳的东西；拖累物；阻力锚（drag的复数）
 dragsaw	10	'dræ^sɔ:	n. 下料电锯
 dragsman	10	'dræ^zmәn	n. 马车夫
 dragster	8	ˈdrægstə(r)	改装而成的高速赛车
@@ -10073,15 +10073,15 @@ drainage basin	4	ˈdreinidʒ ˈbeisn	n. <美>流域，流域盆地
 drainage ditch	4	ˈdreinidʒ ditʃ	排水沟
 drainage system	4	ˈdreinidʒ ˈsistəm	排水系统
 drainboard	9		n. 滴水板
-drained	6	dreɪnd	v. （使）流干, （使）逐渐流走( drain的过去式和过去分词 ); 喝光, 喝干; 使（精力、金钱等）耗尽
+drained	3	dreɪnd	v. （使）流干, （使）逐渐流走( drain的过去式和过去分词 ); 喝光, 喝干; 使（精力、金钱等）耗尽
 drainer	9	'dreinә	n. 排水器, 下水道修建工, 排水工, 放泄器, 滴干板, 滤干器
-draining	7	'dreiniŋ	a. 排水的；滤水的
+draining	3	'dreiniŋ	a. 排水的；滤水的
 drainless	10	'dreinlis	a. 无排水设备的, 取用不竭的
 drainpipe	7	'dreinpaip	n. 排水管
-drainpipes	10	d'reɪnpaɪps	n. 排水管( drainpipe的复数形式 )
-drains	10	dreinz	n. 消耗( drain的名词复数 ); 排水沟; 下水道孔盖; 流尽	v. （使）流干, （使）逐渐流走( drain的第三人称单数 ); 喝光, 喝干; 使（精力、金钱等）耗尽
+drainpipes	7	d'reɪnpaɪps	n. 排水管( drainpipe的复数形式 )	n. 排水管
+drains	3	dreinz	n. 消耗( drain的名词复数 ); 排水沟; 下水道孔盖; 流尽	v. （使）流干, （使）逐渐流走( drain的第三人称单数 ); 喝光, 喝干; 使（精力、金钱等）耗尽
 drake	6	dreik	n. 公鸭, 蜉蝣类
-drakes	10	dreiks	n. 公鸭, 蜉蝣类( drake的复数形式 )
+drakes	6	dreiks	n. 公鸭, 蜉蝣类( drake的复数形式 )	n. 公鸭, 蜉蝣类
 drakestone	10	'dreikstәjn	n. (玩打水漂游戏用的)石片
 dralon	9		[机] 特拉龙
 dram	7	dræm	n. 打兰, 少量的酒(或饮料), 微量, 动态随机存取存储器	[计] 动态RAM, 动态随机存储器
@@ -10097,17 +10097,17 @@ dramatic play	3	drəˈmætik plei	表演游戏
 dramatic work	3		戏剧作品
 dramatical	10	drə'mætɪkəl	戏剧的
 dramatically	3	drә'mætikli	adv. 戏剧地, 引人注目地, 突然地
-dramatics	8	drә'mætiks	n. 演剧活动, 舞台技术, 演剧技术, 戏剧艺术研究, 戏剧性行径
+dramatics	3	drә'mætiks	n. 演剧活动, 舞台技术, 演剧技术, 戏剧艺术研究, 戏剧性行径
 dramatisation	9		戏剧性描写	（小说等）改编为剧本
 dramatise	7	'dræmәtaiz	vt.vi. 改编为剧本, 戏剧化, 戏剧般地假装, 装假, 具有戏剧性, 使惹人注目
-dramatised	9	'dræmətaiz	vi. 戏剧化；可改编成剧本（等于dramatize）	vt. 把…戏剧化；生动地表达（等于dramatize）
+dramatised	7	'dræmətaiz	vi. 戏剧化；可改编成剧本（等于dramatize）	vt. 把…戏剧化；生动地表达（等于dramatize）
 dramatist	7	'dræmәtist	n. 剧作家
-dramatists	10	d'ræmətɪsts	n. 剧作家, 编剧( dramatist的复数形式 )
+dramatists	7	d'ræmətɪsts	n. 剧作家, 编剧( dramatist的复数形式 )
 dramatization	8	.dræmәtai'zeiʃәn	n. 编剧, 改编成戏剧	[医] 梦中剧情
 dramatize	6	'dræmәtaiz	vt. 改编成戏剧, 编写剧本	vi. 戏剧化
-dramatized	9	ˈdræməˌtaɪzd	v. 将（小说或事件）改编成剧本( dramatize的过去式和过去分词 ); 使（事情）戏剧化, 夸张
-dramatizes	10	ˈdræməˌtaɪziz	n. 将（小说或事件）改编成剧本( dramatize的名词复数 ); 使（事情）戏剧化, 夸张	v. 将（小说或事件）改编成剧本( dramatize的第三人称单数 ); 使（事情）戏剧化, 夸张
-dramatizing	10	ˈdræməˌtaɪzɪŋ	v. 将（小说或事件）改编成剧本( dramatize的现在分词 ); 使（事情）戏剧化, 夸张
+dramatized	6	ˈdræməˌtaɪzd	v. 将（小说或事件）改编成剧本( dramatize的过去式和过去分词 ); 使（事情）戏剧化, 夸张
+dramatizes	6	ˈdræməˌtaɪziz	n. 将（小说或事件）改编成剧本( dramatize的名词复数 ); 使（事情）戏剧化, 夸张	v. 将（小说或事件）改编成剧本( dramatize的第三人称单数 ); 使（事情）戏剧化, 夸张
+dramatizing	6	ˈdræməˌtaɪzɪŋ	v. 将（小说或事件）改编成剧本( dramatize的现在分词 ); 使（事情）戏剧化, 夸张
 dramaturg	10	d'ræmətɜ:ɡ	n. 戏剧编剧
 dramaturge	9		n. 剧作家
 dramaturgic	10	.dræmә'tә:dʒik	a. 戏剧作法的, 演出的
@@ -10116,38 +10116,38 @@ dramaturgy	9	'dræmәtә:dʒi	n. 戏剧作法, 演出法
 dramming	10	dræm	n. 打兰（重量名）；微量	n. (Dram)人名；(罗)德拉姆
 drammock	10	'dræmәk	n. <苏格兰>用冷水调和的燕麦粉
 drampers	10	'dræmpәz	=dramatis personи
-drams	10	dræmz	n. 打兰, 一杯, 微量( dram的复数形式 )
+drams	7	dræmz	n. 打兰, 一杯, 微量( dram的复数形式 )
 dramshop	10	'dræmʃɒp	n. 大型酒吧
 dramundan	10	'dræmjundәn	帷幕(状)极光, 北极光幕
-drank	10	dræŋk	drink的过去式
+drank	2	dræŋk	drink的过去式	n. 饮料, 酒	v. 喝, 喝酒
 drapability	10	,dræpә'biliti	(无纺布)布质性能, 悬垂性
 drape	4	dreip	n. 布帘, 褶皱	vt. 用布帘覆盖, 披上	vi. 成褶皱状
-draped	8	dreɪpt	v. 将（衣物、帘等）悬挂( drape的过去式和过去分词 ); 披; 遮盖或装饰某人或某物; 将某物随便围在或放在另一物上
+draped	4	dreɪpt	v. 将（衣物、帘等）悬挂( drape的过去式和过去分词 ); 披; 遮盖或装饰某人或某物; 将某物随便围在或放在另一物上
 drapeometer	10	dreipә'ɔmitә	(织物)悬垂性试验仪
 draper	7	'dreipә	n. 布商
 draperied	10	d'reɪpəraɪd	a. 悬有（褶形）布帘的
-draperies	10	ˈdreɪpəri:z	n. 布料及服装业或所经售的货物( drapery的名词复数 ); 打褶悬挂的布等; 帷幔
-drapers	10	ˈdreipəz	n. 布商, 服装商( draper的复数形式 )
+draperies	6	ˈdreɪpəri:z	n. 布料及服装业或所经售的货物( drapery的名词复数 ); 打褶悬挂的布等; 帷幔
+drapers	7	ˈdreipəz	n. 布商, 服装商( draper的复数形式 )
 drapery	6	'dreipәri	n. 帏帐, 布料
-drapes	10	dreɪps	n. 帷帘, 帷幕（drape的名词复数）	v. 将（衣物、帘等）悬挂（ drape的第三人称单数 ）
+drapes	4	dreɪps	n. 帷帘, 帷幕（drape的名词复数）	v. 将（衣物、帘等）悬挂（ drape的第三人称单数 ）
 drapetomania	10	,dræpitә'meiniә	漂泊狂
-draping	9	'dreipiŋ	覆盖
+draping	4	'dreipiŋ	覆盖
 drastic	4	'dræstik	a. 激烈的	[医] 峻泻药, 剧烈的
 drastically	5	'dræstikәli	adv. 激烈地, 彻底地
 drasy	10	'dræsi	[采矿]晶洞
 drat	9	dræt	vt. 诅咒, 咒骂
-dratted	10	'drætid	a. <口>讨厌的, 可恶的
+dratted	9	'drætid	a. <口>讨厌的, 可恶的
 draught	5	drɑ:ft. dræft	n. 气流, 草稿, 汇票, 通风, 拉, 牵引	vt. 起草, 征兵, 选派
 draughtboard	10	'drɑ:ftbɒ:d	n. 西洋棋盘
 draughtboards	10	'drɑ:ftbɔ:d, 'dræft-	n. 西洋棋盘
-draughted	10	drɑːft	n. 气流；汇票；草稿（等于draft）	vt. 起草；征兵；选派（等于draft）	a. 汲出的；拖拉的（等于draft）
+draughted	5	drɑːft	n. 气流；汇票；草稿（等于draft）	vt. 起草；征兵；选派（等于draft）	a. 汲出的；拖拉的（等于draft）
 draughtier	10	ˈdrɑ:ftiə	a. 通风良好的, 有隙缝风吹入的( draughty的比较级 )
-draughting	10	'drɑ:ftiŋ	起草(方法), 制[绘]图
+draughting	5	'drɑ:ftiŋ	起草(方法), 制[绘]图
 draughtproof	10	'dræftprʊf	a. 防风的；防隙风的
-draughts	10	drɑ:fts	n. 国际跳棋
+draughts	5	drɑ:fts	n. 国际跳棋
 draughtsman	7	'drɑ:ftsmәn	n. 起草人, 打样人, 制图员, (正式)制图能手
 draughtsmanship	9		n. 制图术
-draughtsmen	10	'drɑːf(t)smən	n. 起草人；制图员；跳棋棋子
+draughtsmen	7	'drɑːf(t)smən	n. 起草人；制图员；跳棋棋子
 draughty	7	'drɑ:fti	a. 通风的
 drave	10	dreiv	[苏]捕鲱季节
 draw	1	drɒ:	vi. 拉, 拖, 拔剑	vt. 拖拉, 挨近, 领取, 打成平局, 引导, 抽签决定, 画, 描写, 制订, 草拟, 吸引	n. 拉, 拖, 拔出, 抽签, 平局	[计] 翻牌, 绘图
@@ -10174,7 +10174,7 @@ draw it fine	1		十分精确
 draw it mild	3		不夸大
 draw labor from	2		从…吸收劳动力
 draw level with	1		与...拉平
-draw lots	2		抽签
+draw lots	1		抽签
 draw moral from	2		从…中吸取教训
 draw near	1	drɔ: niə	靠近, 临近; 即将来临; 傍
 draw off	1		脱去, 撤退
@@ -10196,7 +10196,7 @@ draw-string	10	'drɔːstrɪŋ	n. 细绳；拉带
 drawability	10	,drɔ:ә'biliti	可纺性(玻璃纤维)
 drawable	10	'drɔ:әbl	a. 可拉的, 可曳的
 drawback	5	'drɒ:bæk	n. 缺点, 退税	[法] 退款, 退税
-drawbacks	10	d'rɔ:bæks	n. 缺点, 不利条件, 障碍( drawback的复数形式 )
+drawbacks	5	d'rɔ:bæks	n. 缺点, 不利条件, 障碍( drawback的复数形式 )
 drawbar	10	'drɒ:bɑ:	n. (列车间的)挂钩
 drawbench	10	'drɔ:bentʃ	n. 拔管机,拉丝机
 drawblank	10	ˊdrɒːblænk	失败,落空
@@ -10204,7 +10204,7 @@ drawbolt	10	drɔ:'bəʊlt	紧固螺拴
 drawbore	10	d'rɔ:bɔ:	钻[笋]销孔
 drawboy	10	'drɔ:bɔi	n. (动力织机)吊线机件；(手织机)吊线工(或男孩)
 drawbridge	7	'drɒ:bridʒ	n. (可开闭的)吊桥
-drawbridges	10	ˈdrɔ:ˌbrɪdʒz	n. （昔日的）开合桥, 吊桥, 活动桥( drawbridge的复数形式 )
+drawbridges	7	ˈdrɔ:ˌbrɪdʒz	n. （昔日的）开合桥, 吊桥, 活动桥( drawbridge的复数形式 )
 drawcansir	10	'drɔ:kænsə	n. 让敌友同惧(或生畏)的人；暴徒, 歹徒；恶人, 狂人
 drawcard	10	ˊdrɒːkaːd	n. 卖座的节目
 drawcord	9	'drɔːkɔːd	n. 拉绳
@@ -10212,61 +10212,61 @@ drawdown	7	'draudaun	n. 水位降低, 减少, 消耗	[经] 提款
 drawee	10	drɒ:'i:	n. 付款人	[经] (汇票)付款人, 受票人
 drawer	4	'drɒ:ә	n. 抽屉, 开票人	[计] 抽屉
 drawerful	10	'drɔ:fjl	n. (一)抽屉
-drawers	10	drɔ:z	n. 厨柜；内裤
+drawers	4	drɔ:z	n. 厨柜；内裤
 drawgate	10	'drɔ:^eit	n. 运河中之水闸门
 drawgear	10	'drɔ:^iә(r)	n. 驮马之挽具
 drawhead	10	'drɔ:hed	牵引杆头, 拉杆头
 drawin	10	d'rɔ:ɪn	n. 港湾式停车站
-drawing	2	'drɒ:iŋ	n. 图画, 制图, 拉	[计] 绘图
-drawing board	2		制图板	[机] 图板, 绘图板
+drawing	1	'drɒ:iŋ	n. 图画, 制图, 拉	[计] 绘图
+drawing board	1		制图板	[机] 图板, 绘图板
 drawing ink	4	ˈdrɔ:ɪŋ iŋk	绘图墨水
-drawing lots	2		抽签
-drawing off	2	ˈdrɔ:ɪŋ ɔf	引出；拔取
+drawing lots	1		抽签
+drawing off	1	ˈdrɔ:ɪŋ ɔf	引出；拔取
 drawing pin	4		图钉
-drawing power	2		= pulling power
-drawing room	2		客厅, 休息室	[化] 绘图室
+drawing power	1		= pulling power
+drawing room	1		客厅, 休息室	[化] 绘图室
 drawing-in	10	d'rɔ:ɪŋ'ɪn	拉进，穿经; 回车; 抽吸
 drawknife	10	'drɒ:naif	n. 刮刀
 drawl	6	drɒ:l	v. 慢吞吞地说, 故意拉长调子讲话	n. 慢吞吞拉长调子的说话方式
-drawled	10	drɔ:ld	v. 拖长腔调慢吞吞地说( drawl的过去式和过去分词 )
-drawling	10	'drɔ:liŋ	a. 有气无力的；慢吞吞的
+drawled	6	drɔ:ld	v. 拖长腔调慢吞吞地说( drawl的过去式和过去分词 )
+drawling	6	'drɔ:liŋ	a. 有气无力的；慢吞吞的
 drawlingly	10	drɒːliŋli	adv. 慢吞吞地;有气无力地
 drawloom	10	drɔ:'lu:m	拉花机
-drawls	10	drɔ:lz	n. 拖长腔调慢吞吞的说话方式( drawl的名词复数 )	v. 拖长腔调慢吞吞地说( drawl的第三人称单数 )
+drawls	6	drɔ:lz	n. 拖长腔调慢吞吞的说话方式( drawl的名词复数 )	v. 拖长腔调慢吞吞地说( drawl的第三人称单数 )
 drawly	10	d'rɔ:lɪ	a. 拉长语调的
-drawn	7	drɒ:n	a. 拔出的	draw的过去分词
+drawn	1	drɒ:n	a. 拔出的	draw的过去分词
 drawn-out	7	'drɔ:n'ajt	a. 拖长的, 冗长乏味的
 drawn-up	10	d'rɔ:n'ʌp	细高的
 drawnet	10	'drɔ:net	n. 拖网, 搜索网
 drawnwork	10	'drɒ:nwә:k	n. 抽花绣
 drawplate	10	'drɔ:pleit	n. 拉模板
 drawrod	10	d'rɔ:rɒd	车钩联杆
-draws	8		n. 铸件孔穴；图画（draw的复数）
+draws	1		n. 铸件孔穴；图画（draw的复数）	vi. 拉, 拖, 拔剑	vt. 拖拉, 挨近, 领取, 打成平局, 引导, 抽签决定, 画, 描写, 制订, 草拟, 吸引	n. 拉, 拖, 拔出, 抽签, 平局
 drawshave	10	'drɔ:ʃeiv	n. 刮刀
 drawsheet	10	'drɔ:ʃi:t	n. (医院为便于更换而置于病人身下的)抽单,垫单
 drawspring	10	'drɔ:spriŋ	n. 牵簧
 drawstring	8	'drɒ:striŋ	n. 束带, 拉绳
-drawstrings	10	ˈdrɔ:striŋz	n. （穿在口袋或裤腰的）拉带, 细绳( drawstring的复数形式 )
+drawstrings	8	ˈdrɔ:striŋz	n. （穿在口袋或裤腰的）拉带, 细绳( drawstring的复数形式 )
 drawtube	10	'drɔ:tju:b	n. (显微镜的)镜筒,伸缩管
 dray	8	dreil	n. 运货马车, (载货的)雪橇	vi. 以运货马车运	vt. 用马车运载
 drayage	10	'dreiidʒ	n. 运货马车运送	[经] (货物的)马车运送, 运货马车运费
 drayman	10	'dreimәn	n. 运货马车车夫
 draymen	10	'dreɪmən	n. 运货马车车夫
-drays	10	dreiz	n. 运货马车, 一种撬( dray的复数形式 )
+drays	8	dreiz	n. 运货马车, 一种撬( dray的复数形式 )
 drayton	7	'dreitn	德雷顿(①姓氏 ②Michael, 1563-1631, 英国诗人)
 drazel	10	'drɑ:zəl	n. [方言]妓女；荡妇, 淫妇；邋遢女人
 drazoxolon	10	drә'zɔksәlɔn	[有化]敌菌酮
 dread	5	dred	n. 恐惧, 可怕的人(或事)	a. 可怕的, 可怖的	v. 恐惧, 害怕
-dreaded	6		a. 令人畏惧的, 可怕的
+dreaded	5		a. 令人畏惧的, 可怕的
 dreadful	4	'dredful	a. 可怕的
 dreadfully	6	'dredfjli	adv. (非正式)非常, 可怕地, 令人惊骇地
-dreading	10	dredɪŋ	v. 害怕, 恐惧, 担心( dread的现在分词 )
+dreading	5	dredɪŋ	v. 害怕, 恐惧, 担心( dread的现在分词 )
 dreadless	10	'dredlis	a. 不怕的,无畏的,大胆的
 dreadlock	7	'dredlɔk	n. "骇人"长发绺
-dreadlocked	9	d'redlɒkt	a. 蓄“骇人”长发绺的
+dreadlocked	7	d'redlɒkt	a. 蓄“骇人”长发绺的
 dreadnaught	10	'drednɔ:t	n. 厚呢大衣
 dreadnought	8		n. 厚呢大衣
-dreads	10	dredz	n. 恐惧, 畏惧( dread的名词复数 ); 令人恐惧的事物	v. 害怕, 恐惧, 担心( dread的第三人称单数 )
+dreads	5	dredz	n. 恐惧, 畏惧( dread的名词复数 ); 令人恐惧的事物	v. 害怕, 恐惧, 担心( dread的第三人称单数 )
 dream	1	dri:m	n. 梦, 空想, 愿望	v. 做梦, 想象, 梦想
 dream about	1		想见,梦见,考虑
 dream away	1		醉生梦死地度过,虚度…
@@ -10281,24 +10281,24 @@ dreamboat	9	'dri:mbәut	n. 梦中人
 dreambox	10	'dri:mbɔks	n. <美俚><谑>脑袋瓜
 dreamcatcher	9		捕梦网（最初由美洲土著制作的一种带装饰网兜的圆环, 据信能给主人带来好梦）
 dreamer	6	'dri:mә	n. 做梦的人, 梦想者
-dreamers	10	ˈdri:məz	n. 做梦的人, 梦想家( dreamer的复数形式 )
+dreamers	6	ˈdri:məz	n. 做梦的人, 梦想家( dreamer的复数形式 )
 dreamful	10	'dri:mfjl	a. 多梦的, 常做梦的
 dreamfully	10	d'ri:mfəlɪ	adv. 梦多地, 常易梦见地
-dreamier	10	ˈdri:mi:ə	a. 模糊的( dreamy的比较级 ); 心不在焉的; 轻柔的; 绝妙的
+dreamier	6	ˈdri:mi:ə	a. 模糊的( dreamy的比较级 ); 心不在焉的; 轻柔的; 绝妙的
 dreamily	7	'dri:mili	adv. 爱梦想地, 梦似地, 朦胧地
 dreaminess	9	'dri:minis	n. 心不在焉; 模糊; 轻柔; 绝妙
-dreaming	7		a. 有梦想的
+dreaming	1		a. 有梦想的
 dreamland	8	'dri:mlænd	n. 梦境, 梦乡, 睡眠
 dreamless	8	'dri:mlis	a. 无梦的, 不做梦的
 dreamlike	7	'dri:mlaik	a. 梦一般的, 梦幻的
 dreamscape	8	'dri:mskeip	幻景
-dreamt	10	dremt	dream的过去式和过去分词
+dreamt	1	dremt	dream的过去式和过去分词	n. 梦, 空想, 愿望	v. 做梦, 想象, 梦想
 dreamtime	9	'dri:mtaim	n. <澳>=alcheringa
 dreamwork	10	'dri:mwə:k	n. 做梦过程
 dreamworld	9	ˈdri:mwɜ:ld	n. 梦样世界, 幻想世界; 梦境
 dreamy	6	'dri:mi	a. 空幻的, 梦想的
 drear	9	driә	(=dreary) adj.阴沉的
-drearier	10	ˈdriəriə	a. 使人闷闷不乐或沮丧的( dreary的比较级 ); 阴沉的; 令人厌烦的; 单调的
+drearier	6	ˈdriəriə	a. 使人闷闷不乐或沮丧的( dreary的比较级 ); 阴沉的; 令人厌烦的; 单调的
 drearihead	10	'driərihed	n. [古语]=drearihood
 drearihood	10	'driərihud	n. [古语]阴郁；沉闷；凄凉
 drearily	9	'driәrili	adv. 沉寂地, 令人沮丧地, 令人厌倦地
@@ -10310,11 +10310,11 @@ dreary	6	'driәri	a. 沉闷的
 dreck	9	drek	n. <俚>废物,垃圾
 drecky	10	'dreki	a. <美俚>低劣的,极糟糕的
 dredge	6	dredʒ	n. 挖泥机, 拖网	vt. 用挖泥机疏浚, (用船)采捞
-dredged	9	dredʒd	v. 疏浚( dredge的过去式和过去分词 ); 清淤; 挖掘; （用面粉、糖等）撒
+dredged	6	dredʒd	v. 疏浚( dredge的过去式和过去分词 ); 清淤; 挖掘; （用面粉、糖等）撒
 dredger	8	'dredʒә	n. 疏浚机, 挖泥船, 采捞船	[医] 糁散器, 撒粉器
-dredgers	10	ˈdredʒəz	n. 挖泥船( dredger的复数形式 ); 撒粉器
-dredges	10	dredʒz	v. 疏浚( dredge的第三人称单数 ); 清淤; 挖掘; （用面粉、糖等）撒
-dredging	7	'dredʒiŋ	n. 挖泥, 捕捞
+dredgers	8	ˈdredʒəz	n. 挖泥船( dredger的复数形式 ); 撒粉器
+dredges	6	dredʒz	v. 疏浚( dredge的第三人称单数 ); 清淤; 挖掘; （用面粉、糖等）撒
+dredging	6	'dredʒiŋ	n. 挖泥, 捕捞
 dredlock	10	'dredlɔk	n. "骇人"长发绺
 dree	10	dri:	vt. 忍耐
 dreelite	10	'dri:lait	杂石膏重晶石
@@ -10331,10 +10331,10 @@ dreigas	10	'drai^æs	三混煤气
 dreiling	10	'drailiŋ	1358升酒桶
 drek	10	d'ri:k	abbr. dead reckoning 航位推测法
 drench	6	drentʃ	vt. 使湿透, 使充满	n. 滂沱大雨, 弄湿
-drenched	8	drentʃd	a. 湿透的; 充满的	v. 使湿透( drench的过去式和过去分词 ); 在某人（某物）上大量使用（某液体）
+drenched	6	drentʃd	a. 湿透的; 充满的	v. 使湿透( drench的过去式和过去分词 ); 在某人（某物）上大量使用（某液体）
 drencher	10	'drentʃә	n. 大雨, 倾盆大雨, 灌药器
-drenches	10	drentʃiz	v. 使湿透( drench的第三人称单数 ); 在某人（某物）上大量使用（某液体）
-drenching	9	'drentʃiŋ	n. 湿透	[建] 麸液脱
+drenches	6	drentʃiz	v. 使湿透( drench的第三人称单数 ); 在某人（某物）上大量使用（某液体）
+drenching	6	'drentʃiŋ	n. 湿透	[建] 麸液脱
 drepanid	10	'drepәnid	管舌鸟
 drepaniform	10	drә'pænәfɔ:m	镰形的
 drepanium	10	'drepәniәm	镰状聚伞花序
@@ -10367,32 +10367,32 @@ dress suit	2		燕尾服
 dress uniform	3		军装,军服
 dress up	2		打扮, 装饰
 dressage	8	'dresɑ:ʒ	n. 花式骑术训练
-dressed	7	'dresid	a. 穿好衣服的；打扮好的；去内脏及分割加工好的（特指动物, 如鱼, 禽类等）
+dressed	2	'dresid	a. 穿好衣服的；打扮好的；去内脏及分割加工好的（特指动物, 如鱼, 禽类等）
 dresser	5	'dresә	n. 化妆台, (剧团)服装师, 碗柜	[医] 敷裹员
-dressers	10	ˈdresəz	n. 化妆台( dresser的复数形式 ); （剧组的）服装员; 食具柜; 穿着…的人
-dresses	10	dresiz	n. 衣服( dress的名词复数 ); 装饰; 连衣裙; 礼服
+dressers	5	ˈdresəz	n. 化妆台( dresser的复数形式 ); （剧组的）服装员; 食具柜; 穿着…的人
+dresses	2	dresiz	n. 衣服( dress的名词复数 ); 装饰; 连衣裙; 礼服
 dressguard	10	'dres^ɑ:d	n. <古>(自行车的)护衣装置
-dressier	10	ˈdresiə	a. <俗>衣着考究的( dressy的比较级 )
+dressier	8	ˈdresiə	a. <俗>衣着考究的( dressy的比较级 )
 dressily	10	'dresili	a. 衣着讲究的,打扮入时的
-dressing	4	'dresiŋ	n. 调味品, 穿衣, 化妆	[化] 追肥
-dressing case	4	ˈdresiŋ keis	n. 化妆盒
-dressing down	4		n. 狠狠训斥,揍
-dressing glass	4	ˈdresiŋ ɡlɑ:s	梳妆镜
+dressing	2	'dresiŋ	n. 调味品, 穿衣, 化妆	[化] 追肥
+dressing case	2	ˈdresiŋ keis	n. 化妆盒
+dressing down	2		n. 狠狠训斥,揍
+dressing glass	2	ˈdresiŋ ɡlɑ:s	梳妆镜
 dressing gown	4	ˈdresiŋ ɡaun	晨衣
-dressing room	4	ˈdresiŋ ru:m	n. 更衣室; 化妆室; （舞台的）后台
+dressing room	2	ˈdresiŋ ru:m	n. 更衣室; 化妆室; （舞台的）后台
 dressing sack	4		（女士休息、梳妆、打扮等时穿的）宽大短上衣，理发罩衫
-dressing table	4	ˈdresiŋ ˈteibl	n. 梳妆台; 镜架台
+dressing table	2	ˈdresiŋ ˈteibl	n. 梳妆台; 镜架台
 dressing-case	10	ˈdresiŋ keis	镜匣
 dressing-gown	10	d'resɪŋɡ'aʊn	晨衣
 dressing-table	10	d'resɪŋt'ɑ:bl	n. 梳妆台
-dressings	10	'dresiŋz	敷料剂
+dressings	2	'dresiŋz	敷料剂
 dressmake	10	'dresmeik	vt. 做女服, 做童装
 dressmaker	7	'dresmeikә	n. 裁缝
-dressmakers	10	ˈdresˌmeɪkəz	n. （女装）裁缝( dressmaker的复数形式 )
+dressmakers	7	ˈdresˌmeɪkəz	n. （女装）裁缝( dressmaker的复数形式 )
 dressmaking	8	'dresmeikiŋ	n. 服装缝制
 dressy	8	'dresi	a. 衣着考究的
 drest	10	drest	vbl.dress的过去式及过去分词
-drew	5	dru:	draw的过去式
+drew	1	dru:	draw的过去式	vi. 拉, 拖, 拔剑	vt. 拖拉, 挨近, 领取, 打成平局, 引导, 抽签决定, 画, 描写, 制订, 草拟, 吸引	n. 拉, 拖, 拔出, 抽签, 平局
 drewamine	10	'dru:әmi:n	吗啉
 drewite	10	'dru:,ait	[地质]细粒钙质软泥
 drexel	8		n. 德雷克塞尔（美国一所大学名字）
@@ -10404,19 +10404,19 @@ dri	9		abbr. data reduction interpreter 数据简化解释程序; drive 驾驶; 
 drib	9	drib	vi. 点滴地落下
 dribbing	10	d'rɪbɪŋ	零星修补
 dribble	6	'dribl	vi. 流口水, 滴下	vt. 使滴下, 运球	n. 点滴, 口水, 少量
-dribbled	10	ˈdrɪbəld	v. 流口水( dribble的过去式和过去分词 ); （使液体）滴下或作细流; 运球, 带球
+dribbled	6	ˈdrɪbəld	v. 流口水( dribble的过去式和过去分词 ); （使液体）滴下或作细流; 运球, 带球
 dribbler	9		n. 流涎的人, 运球前进的人
-dribbles	10	ˈdrɪbəlz	n. 涓滴( dribble的名词复数 ); 细滴; 少量（液体）	v. 流口水( dribble的第三人称单数 ); （使液体）滴下或作细流; 运球, 带球
-dribbling	9	'dribliŋ	(燃料或油从系统内)漏泄
+dribbles	6	ˈdrɪbəlz	n. 涓滴( dribble的名词复数 ); 细滴; 少量（液体）	v. 流口水( dribble的第三人称单数 ); （使液体）滴下或作细流; 运球, 带球
+dribbling	6	'dribliŋ	(燃料或油从系统内)漏泄
 driblet	10	'driblit	n. 少许, 微量
-dried	4	draid	a. 弄干了的
-dried fruit	4	draid fru:t	n. 果脯
+dried	2	draid	a. 弄干了的
+dried fruit	2	draid fru:t	n. 果脯
 dried mushroom	4		香菇,干菇
 dried-out	10	'draidaut	a. 完全断绝麻醉药的
 driegh	10	dri:k	a. <苏格兰>=dree
-drier	7	'draiә	n. 干燥机, 干燥剂	[化] 干燥剂; 催干剂; 干燥设备; 干燥器; 烘缸
-dries	10	drais	n. 间歇出露区；干出（dry的复数形式）
-driest	10	'draɪɪst	生硬的	干燥的	枯燥的（dry的最高级）
+drier	2	'draiә	n. 干燥机, 干燥剂	[化] 干燥剂; 催干剂; 干燥设备; 干燥器; 烘缸
+dries	2	drais	n. 间歇出露区；干出（dry的复数形式）	a. 干的, 无酒的, 枯燥无味的, 干燥的	vt. 把...弄干	vi. 变干
+driest	2	'draɪɪst	生硬的	干燥的	枯燥的（dry的最高级）
 drift	3	drift	n. 漂流物, 漂流, 动向	v. (使)漂流
 drift about	3		到处漂流,漂泊
 drift along	3		随波逐流,混日子
@@ -10433,10 +10433,10 @@ drift-net	10	'driftnet	vi. 用漂网(或流网)捕鱼
 drift-netter	10	'driftnet	n. 【渔业】(尤指用来捕大西洋鲱鱼的)漂网, 流网[亦作drift net]	vi. 用漂网(或流网)捕鱼：
 driftage	10	'driftidʒ	n. 漂流, 漂流物
 driftance	10	'driftәns	漂移度
-drifted	9	driftid	v. 漂( drift的过去式和过去分词 ); 吹积; 漂泊; 浮现
+drifted	3	driftid	v. 漂( drift的过去式和过去分词 ); 吹积; 漂泊; 浮现
 drifter	7	'driftә	n. 漂流者, 漂流物, 漂网渔船
-drifters	10	d'rɪftəz	n. 漂流物, 流浪者, 漂网渔船( drifter的复数形式 )
-drifting	8	'driftiŋ	[计] 漂移的	[医] 倾斜, 漂移
+drifters	7	d'rɪftəz	n. 漂流物, 流浪者, 漂网渔船( drifter的复数形式 )
+drifting	3	'driftiŋ	[计] 漂移的	[医] 倾斜, 漂移
 driftingly	10	d'rɪftɪŋlɪ	adv. 漂流地, 飘动地
 driftless	10	'driftlis	a. 无目标的, 无定向的
 driftpiece	10	d'rɪftpi:s	船舷扶木连接材
@@ -10458,9 +10458,9 @@ drill-down	10	d'rɪld'aʊn	向下钻取；挖掘
 drill-like	10	'drillaik	a. 钻头状的, 似钻头的；钻状进入的
 drillability	10	drɪlə'bɪlɪtɪ	可钻性, （种子、肥料的）流动排出性能; 排种能力
 drillable	10	d'rɪleɪbl	a. 可钻孔的, 可操练的
-drilled	9	drild	v. 钻（孔）( drill的过去式和过去分词 ); 打（眼）; 操练; 训练
+drilled	4	drild	v. 钻（孔）( drill的过去式和过去分词 ); 打（眼）; 操练; 训练
 driller	8	'drilә	n. 操练员, 钻床, 钻机, 钻探工
-drilling	6	'driliŋ	n. 演练	[医] 钻
+drilling	4	'driliŋ	n. 演练	[医] 钻
 drillion	10	'driliәn	a. 无限大数目的,天文数字的
 drillmaster	10	'drilmɑ:stә	n. 教练, 教官, 训练员
 drillship	10	'drilʃip	n. 海底钻油船, 钻探船
@@ -10483,23 +10483,23 @@ drink-driving	10	driŋk ˈdraiviŋ	n. <英>酒后驾驶
 drinkability	10	,driŋkə'biləti	n. 酒劲
 drinkable	8	'driŋkәbl	a. 可以喝的, 饮用的	n. 饮料
 drinker	5	'driŋkә	n. 饮者, 酒徒
-drinkers	10	ˈdrɪŋkəz	n. 饮酒者( drinker的复数形式 ); （尤指）酗酒者; 常饮…酒者; 常喝…饮料者
+drinkers	5	ˈdrɪŋkəz	n. 饮酒者( drinker的复数形式 ); （尤指）酗酒者; 常饮…酒者; 常喝…饮料者
 drinkery	10	'driŋkәri	n. 酒吧间
 drinkie	10	'driŋki	n. <口>酒(亦作drinky)
-drinking	3	'driŋkiŋ	n. 喝, 喝酒
+drinking	2	'driŋkiŋ	n. 喝, 喝酒
 drinking bout	4	ˈdrɪŋkɪŋ baut	n. 纵饮，狂欢
-drinking box	3		（带吸管的）盒装饮料
+drinking box	2		（带吸管的）盒装饮料
 drinking chocolate	3	ˈdrɪŋkɪŋ ˈtʃɔkəlit	巧克力饮料, 可可（粉）茶
 drinking fountain	4	'drinkiŋ	n. (设于公共场所的)自动饮水器
-drinking glass	3	ˈdrɪŋkɪŋ ɡlɑ:s	饮用玻璃杯
-drinking song	3	ˈdrɪŋkɪŋ sɔŋ	（宴席上唱的）饮酒歌
+drinking glass	2	ˈdrɪŋkɪŋ ɡlɑ:s	饮用玻璃杯
+drinking song	2	ˈdrɪŋkɪŋ sɔŋ	（宴席上唱的）饮酒歌
 drinking straw	4		= straw (3)
 drinking vessel	3	ˈdrɪŋkɪŋ ˈvesəl	觞；酒具；酒器
-drinking water	3	ˈdrɪŋkɪŋ ˈwɔ:tə	n. 饮用水; 饮水
+drinking water	2	ˈdrɪŋkɪŋ ˈwɔ:tə	n. 饮用水; 饮水
 drinking-cup	10	'driŋkiŋkʌp	n. 酒杯, 酒盅
 drinkless	10	'drɪŋklɪs	a. 无饮料的
 drinkometer	10	driŋ'kɔmitә	液耗仪
-drinks	8		n. 饮料, 饮品；喝酒（drink复数）
+drinks	2		n. 饮料, 饮品；喝酒（drink复数）
 drinky	10	ˈdriŋki	n. <口>酒
 drinn	10	drin	锐利三芸草
 drip	4	drip	n. 水滴	v. (使)滴下
@@ -10510,13 +10510,13 @@ drip mould	4	drip məuld	滴水线脚
 drip-dry	10	'dripdrai	vi. 吊着晾干	a. 滴干后保持挺括的
 dripless	10	'driplis	a. 不滴水(或其他液体)的
 drippage	10	'dripidʒ	n. 滴落, 滴聚之水
-dripped	10	d'rɪpt	v. （使）滴下( drip的过去式和过去分词 ); 滴出; 含有; 充满
+dripped	4	d'rɪpt	v. （使）滴下( drip的过去式和过去分词 ); 滴出; 含有; 充满
 dripper	10	d'rɪpə	沥干架
-dripping	6	'dripiŋ	n. 滴, 滴下物, 水滴
+dripping	4	'dripiŋ	n. 滴, 滴下物, 水滴
 drippings	10	'drɪpɪŋ	n. 滴；水滴；滴下物	a. 湿淋淋的；欲滴的	adv. 欲滴地；湿淋淋地	v. 滴下（drip的ing形式）
 dripple	10	'dripl	n. 快速滴落, 渗透得滴水
 drippy	8	'dripi	a. 滴水的, 湿淋淋的, 多雨的
-drips	10	drips	n. （使）滴下( drip的名词复数 ); 滴出; 含有; 充满	v. （使）滴下( drip的第三人称单数 ); 滴出; 含有; 充满
+drips	4	drips	n. （使）滴下( drip的名词复数 ); 滴出; 含有; 充满	v. （使）滴下( drip的第三人称单数 ); 滴出; 含有; 充满
 dripstone	8	'dripstәun	n. 滴水石
 dript	10	dript	vbl.drip 滴,滴落
 driscoll	9		德里斯科尔
@@ -10557,9 +10557,9 @@ drivel	8	'drivәl	vi. 淌口水, 说傻话	vt. 胡说	n. 胡言乱语, 糊涂话
 driveler	10	'drɪv(ə)l	n. (嘴里流淌的)口水, 涎沫, 流涎, 流涕, 鼻涕；胡思乱想, 胡言乱语, 胡说, 废话, 蠢话, 幼稚无聊的话	vi. 淌口水, 流鼻涕, 垂涎：；说傻话(或蠢话、糊涂话), 讲幼稚无聊话：	vt. 愚蠢地说, 笨拙地说, 幼稚无聊地说：；愚蠢地浪费(资源、精力、时间等)：
 driveline	9	'draivlain	n. 动力传动系统
 driveling	10	'drɪv(ə)l	n. 鼻涕；口水；糊涂话	vi. 淌口水；流鼻涕；说傻话	vt. 浪费
-drivelled	10	'drɪv(ə)l	n. (嘴里流淌的)口水, 涎沫, 流涎, 流涕, 鼻涕；胡思乱想, 胡言乱语, 胡说, 废话, 蠢话, 幼稚无聊的话	vi. 淌口水, 流鼻涕, 垂涎：；说傻话(或蠢话、糊涂话), 讲幼稚无聊话：	vt. 愚蠢地说, 笨拙地说, 幼稚无聊地说：；愚蠢地浪费(资源、精力、时间等)：
-drivels	10	'drɪv(ə)l	n. 鼻涕；口水；糊涂话	vi. 淌口水；流鼻涕；说傻话	vt. 浪费
-driven	5	'drivn	a. 有紧迫感的	drive的过去分词
+drivelled	8	'drɪv(ə)l	n. (嘴里流淌的)口水, 涎沫, 流涎, 流涕, 鼻涕；胡思乱想, 胡言乱语, 胡说, 废话, 蠢话, 幼稚无聊的话	vi. 淌口水, 流鼻涕, 垂涎：；说傻话(或蠢话、糊涂话), 讲幼稚无聊话：	vt. 愚蠢地说, 笨拙地说, 幼稚无聊地说：；愚蠢地浪费(资源、精力、时间等)：
+drivels	8	'drɪv(ə)l	n. 鼻涕；口水；糊涂话	vi. 淌口水；流鼻涕；说傻话	vt. 浪费
+driven	1	'drivn	a. 有紧迫感的	drive的过去分词
 drivepipe	10	'draivpaip	n. 套管
 driver	2	'draivә	n. 驾驶员, 驱动器, 驱动程序	[化] 驱动器
 driver's licence	3		驾照	驾驶证	驾驶执照
@@ -10572,16 +10572,16 @@ driveshaft	9		（机器的）传动轴, 驱动轴
 drivespace	10	ˊdraivspeis	n. DOS 6.22新增命令,压缩硬盘或软盘
 drivetrain	7	'draivtrein	n. 动力传动系统
 driveway	4	'draivwei	n. 车道
-driveways	10	ˈdraivweiz	n. 车道( driveway的复数形式 )
-driving	3	'draiviŋ	n. 赶, 操纵, 驾驶	a. 推进的, 强劲的, 精力旺盛的
+driveways	4	ˈdraivweiz	n. 车道( driveway的复数形式 )	n. 车道
+driving	1	'draiviŋ	n. 赶, 操纵, 驾驶	a. 推进的, 强劲的, 精力旺盛的
 driving licence	3	ˈdraiviŋ ˈlaisəns	n. 驾驶执照
-driving range	3	ˈdraiviŋ reindʒ	n. 高尔夫练球场
-driving school	3	ˈdraiviŋ sku:l	n. （汽车）驾驶学校
-driving test	3	ˈdraiviŋ test	驾驶执照考试
+driving range	1	ˈdraiviŋ reindʒ	n. 高尔夫练球场
+driving school	1	ˈdraiviŋ sku:l	n. （汽车）驾驶学校
+driving test	1	ˈdraiviŋ test	驾驶执照考试
 drizzle	5	'drizl	n. 细雨	v. 下毛毛雨
-drizzled	10	ˈdrizld	v. 下蒙蒙细雨, 下毛毛雨( drizzle的过去式和过去分词 )
-drizzles	10	ˈdrizlz	n. 蒙蒙细雨, 毛毛雨( drizzle的名词复数 )	v. 下蒙蒙细雨, 下毛毛雨( drizzle的第三人称单数 )
-drizzling	8	ˈdrizlɪŋ	v. 下蒙蒙细雨, 下毛毛雨( drizzle的现在分词 )
+drizzled	5	ˈdrizld	v. 下蒙蒙细雨, 下毛毛雨( drizzle的过去式和过去分词 )
+drizzles	5	ˈdrizlz	n. 蒙蒙细雨, 毛毛雨( drizzle的名词复数 )	v. 下蒙蒙细雨, 下毛毛雨( drizzle的第三人称单数 )
+drizzling	5	ˈdrizlɪŋ	v. 下蒙蒙细雨, 下毛毛雨( drizzle的现在分词 )
 drizzlingly	10	d'rɪzlɪŋlɪ	adv. 下毛毛雨地
 drizzly	8	'drizli	a. 下毛毛雨的
 drochell	10	'drɔtʃel	细绢网
@@ -10595,13 +10595,13 @@ droit	9	drɒit	n. 权利, 所有权
 droitural	10	'drɔitʃərəl	a. 【法律】财产收回权的
 droll	7	drɒl	a. 好笑的, 滑稽的, 逗趣的
 drolled	10	drəʊl	a. 滑稽的；好笑的；逗趣的	n. 小丑, 滑稽可笑的人	vi. 开玩笑	n. (Droll)人名；(英、德、罗)德罗尔
-drolleries	10	'drəʊlərɪ	n. 笑话；诙谐；喜剧作品
+drolleries	9	'drəʊlərɪ	n. 笑话；诙谐；喜剧作品
 drollery	9	'drɒlәri	n. 玩笑
 drollness	10	d'rəʊlnes	n. 离奇古怪; 滑稽; 幽默; 诙谐
 drolly	9	'drәuli	adv. 好笑, 开玩笑
 dromaeonathism	10	drәumei'ɔnәθizәm	固腭型
 drome	10	drәum	n. 飞机场
-dromedaries	10	'drɒmɪd(ə)rɪ; 'drʌm-	n. 单峰骆驼
+dromedaries	9	'drɒmɪd(ə)rɪ; 'drʌm-	n. 单峰骆驼
 dromedary	9	'drɒmәdәri	n. 单峰骆驼	[医] 单峰骆驼
 drometrizole	10	drɔmi'traizәul	苯并三唑基甲基苯酚
 dromogram	10	'drɔmә,^ræm	血流速度描记图
@@ -10614,9 +10614,9 @@ dromos	10	'drɔmәs	n. 通往地底古墓或古庙的地道
 dromotropic	10	,drɔmә'trɔpik	影响传导的, 变传导的
 dron	8		abbr. data reduction 数据缩减量
 drone	6	drәun	n. 雄蜂, 懒惰者, 嗡嗡的声音, 无人驾驶飞机(或船)	vi. 嗡嗡作声, 混日子	vt. 低沉地说
-droned	10	drəʊnd	v. 发出嗡嗡声( drone的过去式和过去分词 ); （以低沉、单调的声调）谈; 说; 唱
+droned	6	drəʊnd	v. 发出嗡嗡声( drone的过去式和过去分词 ); （以低沉、单调的声调）谈; 说; 唱
 droner	10	'drәunә	雄蜂
-drones	10	drəʊnz	n. 雄蜂( drone的名词复数 ); 嗡嗡声; 持续的低音或和音; 不务正业而依赖他人为生者	v. 发出嗡嗡声( drone的第三人称单数 ); （以低沉、单调的声调）谈; 说; 唱
+drones	6	drəʊnz	n. 雄蜂( drone的名词复数 ); 嗡嗡声; 持续的低音或和音; 不务正业而依赖他人为生者	v. 发出嗡嗡声( drone的第三人称单数 ); （以低沉、单调的声调）谈; 说; 唱
 drong	10	drɔŋ	[英方]弄堂, 通道
 drongo	8	'drɔŋ^әj	n. 燕卷尾
 drongs	10	drɔŋz	岩席
@@ -10628,15 +10628,15 @@ droog	10	dru:^	n. 流氓团伙成员
 droogie	10	'dru:^i	n. 小流氓,少年犯
 droogmansite	10	'dru:^mәn,sait	纤硅镁铀矿
 drool	6	dru:l	vi. 流口水, 淌, 胡说八道	vt. 从嘴淌下, 过分动感情地表示	n. 口水, 胡说
-drooled	10	dru:ld	v. 流口水( drool的过去式和过去分词 ); 对某人或某物流露出痴迷的神情; 痴情地看; 迷恋地看
-drooling	9		[医] 流涎
-drools	10	dru:lz	v. 流口水( drool的第三人称单数 ); 对某人或某物流露出痴迷的神情; 痴情地看; 迷恋地看
+drooled	6	dru:ld	v. 流口水( drool的过去式和过去分词 ); 对某人或某物流露出痴迷的神情; 痴情地看; 迷恋地看
+drooling	6		[医] 流涎
+drools	6	dru:lz	v. 流口水( drool的第三人称单数 ); 对某人或某物流露出痴迷的神情; 痴情地看; 迷恋地看
 drooly	10	'dru:li	a. 流口水的, 非常可爱的
 droop	6	dru:p	vi. 下垂, 消沉	vt. 使下垂	n. 低垂, 消沉
-drooped	10	dru:pt	v. 弯曲或下垂, 发蔫( droop的过去式和过去分词 )
+drooped	6	dru:pt	v. 弯曲或下垂, 发蔫( droop的过去式和过去分词 )
 droopier	10	ˈdru:piə	a. 下垂的, 无精打采的( droopy的比较级 )
-drooping	7	'dru:piŋ	a. 下垂的,无力的
-droops	10	dru:ps	n. 弯曲或下垂, 发蔫( droop的名词复数 )	v. 弯曲或下垂, 发蔫( droop的第三人称单数 )
+drooping	6	'dru:piŋ	a. 下垂的,无力的
+droops	6	dru:ps	n. 弯曲或下垂, 发蔫( droop的名词复数 )	v. 弯曲或下垂, 发蔫( droop的第三人称单数 )
 droopy	8	'dru:pi	a. 下垂的；没有精神的
 drop	1	drɒp	n. 滴, 微量, 落下, 空投	vi. 放下, 掉下, 下降	vt. 使滴下, 放下, 丢失, 遗漏	[计] 投入, 投入点, 接入点, 分接点
 drop a bomb	2		投掷炸弹,投弹
@@ -10680,7 +10680,7 @@ drop press	1	drɔp pres	模锻压力机，落锤
 drop round	1	drɔp raund	串门
 drop scene	1		可升降幕布, 结局
 drop seat	1		(出租汽车、公共汽车等内的)折叠(座)椅；(内连衣裤或儿童睡衣裤的可打开下落的)后镶片, 下落的臀位, 活裆
-drop shot	2		扣球
+drop shot	1		扣球
 drop tank	2	drɔp tæŋk	副油箱
 drop the flag	3		落旗,发出比赛开始的信号
 drop the mask	3		摘下假面具,原形毕露
@@ -10707,18 +10707,18 @@ dropkicker	10	'drɔpkik	n. 【英式橄榄球】抛踢球, 抛起踢落地反弹
 dropkicking	10	'drɔpkik	n. 【英式橄榄球】抛踢球, 抛起踢落地反弹球[亦作 drop, 参较 place kick, punt]
 dropkicks	10	'drɔpkik	n. 踢反弹球
 droplet	6	'drɒplit	n. 小滴	[医] 小滴
-droplets	10	d'rɒplets	n. 小滴( droplet的复数形式 )
+droplets	6	d'rɒplets	n. 小滴( droplet的复数形式 )	n. 小滴	[医] 小滴
 droplight	10	'drɒplait	n. 吊灯
 dropline	10	d'rɒplaɪn	（新闻）分成数行的横标题（其第一行左方的边线齐，每下一行空若干格，其最后一行与右方的边线齐）
 dropout	5	'drɒpaut	n. 退学学生, 中途退学	[电] 离去
-dropouts	10	'drɒpˌaʊts	退学
+dropouts	5	'drɒpˌaʊts	退学
 droppage	10	'drɔpidʒ	(使用或操作时的)额外损耗量
-dropped	7	drɔpt	a. 抛踢球得分的
+dropped	1	drɔpt	a. 抛踢球得分的
 dropper	8	'drɒpә	n. 滴管, 落下的人(或物)	[化] 滴管
 dropper-in	10	'drɔpәr,in	偶然的访客,不速之客
-droppers	10	ˈdrɔpəz	n. 使滴下的东西, 点滴器( dropper的复数形式 )
-dropping	6	'drɒpiŋ	n. 点滴, 滴下, 落下	[医] 跛行步态
-droppings	7		n. 禽兽的粪便
+droppers	8	ˈdrɔpəz	n. 使滴下的东西, 点滴器( dropper的复数形式 )
+dropping	1	'drɒpiŋ	n. 点滴, 滴下, 落下	[医] 跛行步态
+droppings	1		n. 禽兽的粪便
 dropshutter	10	'drɔp,ʃʌtә(r)	n. (旧式照相机的)自动下落防光门
 dropsical	10	'drɔpsikәl	a. 水肿的, 浮肿的	[医] 水肿的
 dropsied	10	'drɔpsid	a. 患水肿病的
@@ -10739,46 +10739,46 @@ drosopterin	10	drәu'sɔptәrin	果蝇蝶蛉
 dross	8	drɒs	n. 浮渣, 碎屑, 渣滓	[化] 浮渣
 drossy	10	'drɒsi	a. 含有浮渣的, 含有杂质的, 不纯的
 drought	4	draut	n. 干旱, 缺乏
-droughts	10	d'raʊts	n. 干旱（时期）( drought的复数形式 )
+droughts	4	d'raʊts	n. 干旱（时期）( drought的复数形式 )
 droughty	10	'drajti	a. 干旱的, 干燥的
 drouth	10	drajθ	n. 旱灾, 缺乏, 干旱季节
 drouthy	10	'drauθi	a. 干旱的, 干燥的
-drove	6	drәuv	n. 畜群	drive的过去式
+drove	1	drәuv	n. 畜群	drive的过去式
 drove-road	10	'drəuvrəud	n. (昔日)牲畜道
 drover	8	'drәuvә	n. 把家畜赶到市集的人, 家畜贩子
-droves	7	d'rəʊvz	n. 人群
+droves	1	d'rəʊvz	n. 人群
 drow	10	dru:	n. 轻雾；毛毛雨；黑暗精灵
 drown	4	draun	vi. 淹死	vt. 把...淹死, 淹没
 drown out	4		淹没, 压过
-drowned	7	draund	v. （使）淹没, （使）溺死( drown的过去式和过去分词 ); 浸透; 浸泡; 压过
+drowned	4	draund	v. （使）淹没, （使）溺死( drown的过去式和过去分词 ); 浸透; 浸泡; 压过
 drowner	10	d'raʊnər	溺死者
-drowning	6	'drauniŋ	[医] 淹溺, 淹死
+drowning	4	'drauniŋ	[医] 淹溺, 淹死
 drownproofing	10	'drajn'pru:fiŋ	n. 浮水法,(利用人自身浮力的)防溺法
-drowns	10	draunz	v. （使）淹没, （使）溺死( drown的第三人称单数 ); 浸透; 浸泡; 压过
+drowns	4	draunz	v. （使）淹没, （使）溺死( drown的第三人称单数 ); 浸透; 浸泡; 压过
 drowse	8	drauz	n. 瞌睡	vi. 打瞌睡	vt. 使瞌睡
-drowsed	10	draʊzd	a. 昏昏沉沉的, 困倦的	v. 打瞌睡( drowse的过去式和过去分词 )
-drowses	10	draʊziz	v. 打瞌睡( drowse的第三人称单数 )
-drowsier	10	ˈdraʊzi:ə	a. 欲睡的, 半睡的, 使人昏昏欲睡的( drowsy的比较级 )
+drowsed	8	draʊzd	a. 昏昏沉沉的, 困倦的	v. 打瞌睡( drowse的过去式和过去分词 )
+drowses	8	draʊziz	v. 打瞌睡( drowse的第三人称单数 )	n. 瞌睡	vi. 打瞌睡	vt. 使瞌睡
+drowsier	6	ˈdraʊzi:ə	a. 欲睡的, 半睡的, 使人昏昏欲睡的( drowsy的比较级 )
 drowsihead	10	draʊzɪ'hed	n. 昏昏欲睡的人, 昏昏欲睡
 drowsily	8	'drauzili	adv. 爱睡地, 昏昏欲睡地, 懒洋洋地
 drowsiness	8	'drauzinis	n. 睡意	[医] 倦睡, 瞌睡
-drowsing	10	draʊzɪŋ	v. 打瞌睡( drowse的现在分词 )
+drowsing	8	draʊzɪŋ	v. 打瞌睡( drowse的现在分词 )	n. 瞌睡	vi. 打瞌睡	vt. 使瞌睡
 drowsy	6	'drauzi	a. 昏昏欲睡的	[医] 倦睡的, 瞌睡的
 droxtal	10	'drәukstәl	过冷水冰滴
 drps	10	'di:'ɑ:rp'i:'es	abbr. drapes 窗帘
 drs	8		[计] 数据接收站, 数据记录装置, 磁盘驻留系统, 文档检索系统
 drub	8	drʌb	vt. 用棒打, 殴打, 硬灌(观念等)	vi. 敲击
-drubbed	10	drʌb	vt. 用棒打；硬灌；打击	vi. 打击；敲击
+drubbed	8	drʌb	vt. 用棒打；硬灌；打击	vi. 打击；敲击
 drubber	10	d'rʌbə	敲打者, 跺脚者
 drubbing	8	'drʌbiŋ	n. 殴打, 痛击
-drubs	10	drʌb	vt. 用棒打；硬灌；打击	vi. 打击；敲击
+drubs	8	drʌb	vt. 用棒打；硬灌；打击	vi. 打击；敲击
 druckelement	10	'drʌkәlmәnt	测压液, 电流测膛压仪
 drucker	9		n. 德鲁克；杜拉克
 drudge	8	drʌdʒ	n. 做苦工的人	vi. 辛苦地从事	vt. 强迫做苦工
-drudged	10	drʌdʒ	vi. 做苦工, 干苦力	vt. 强迫做苦工	n. 做苦工的人	n. (Drudge)人名；(英)德鲁奇
+drudged	8	drʌdʒ	vi. 做苦工, 干苦力	vt. 强迫做苦工	n. 做苦工的人	n. (Drudge)人名；(英)德鲁奇
 drudgery	7	'drʌdʒәri	n. 苦差事, 苦工
-drudges	10	drʌdʒz	n. 做苦工的人, 劳碌的人( drudge的名词复数 )
-drudging	10	drʌdʒ	vi. 做苦工, 干苦力	vt. 强迫做苦工	n. 做苦工的人	n. (Drudge)人名；(英)德鲁奇
+drudges	8	drʌdʒz	n. 做苦工的人, 劳碌的人( drudge的名词复数 )
+drudging	8	drʌdʒ	vi. 做苦工, 干苦力	vt. 强迫做苦工	n. 做苦工的人	n. (Drudge)人名；(英)德鲁奇
 drudgingly	10	d'rʌdʒɪŋlɪ	adv. 辛劳地, 苦役般地
 druffen	10	'drʌfәn	a. <英方>醉的,酒醉的
 drug	1	drʌg	n. 药, 麻药, 麻醉药	vi. 吸毒	vt. 使服麻醉药, 使麻木
@@ -10796,28 +10796,28 @@ drug-fast	10	'drʌ^fɑ:st	a. 抗药性的	[医] 抗药的, 耐药的
 drug-free	10	d'rʌɡfr'i:	a. 拒绝药物的; 不用药物的; 没有吸毒现象的, 不吸毒的
 drug-resistant	10	d'rʌɡrɪz'ɪstənt	adj. 耐药的，抗药的
 drug-taking	10	d'rʌɡt'eɪkɪŋ	吸毒
-drugged	7	drʌgd	vt. （在食物或饮料中）投放麻醉药, 下麻醉药（drug的过去式与过去分词形式）
+drugged	1	drʌgd	vt. （在食物或饮料中）投放麻醉药, 下麻醉药（drug的过去式与过去分词形式）
 drugger	10	'drʌ^ә(r)	吸毒者
 druggery	10	'drʌ^әri	n. (总称)药物, 药橱
 drugget	10	'drʌgit	n. 粗毛织物, 粗毛地毯
 druggie	8	'drʌ^i	n. 吸毒者,瘾君子
 druggist	8	'drʌgist	n. 药商, 药材商, 药剂师	[医] 药商, 调剂员
-druggists	10	ˈdrʌɡists	n. 药商, 药剂师, 药材商( druggist的复数形式 )
+druggists	8	ˈdrʌɡists	n. 药商, 药剂师, 药材商( druggist的复数形式 )
 druggy	9	'drʌ^i	n. <美口>吸毒者,瘾君子	a. 吸毒的,吸毒引起的
 drugless	10	'drʌɡlis	a. (某些疗法)不用药的, 非药物的
 drugmaker	7	'drʌ^,meikә(r)	制药者
 drugola	10	drʌ^'әjlә	n. <美俚>(毒贩付给警察等的)毒品贿, 以毒品形式付给的贿赂
 drugpusher	10	'drʌ^,pjʃә(r)	n. 贩麻醉药者, 贩毒者
-drugs	8		n. 毒品, 药物
+drugs	1		n. 毒品, 药物
 drugster	10	'drʌ^stә	n. 惯用麻醉药者, 吸毒者
 drugstore	5	'drʌgstɒ:	n. 药房, 杂货店
-drugstores	10	d'rʌɡstɔ:z	n. （兼售化妆品等的）药房( drugstore的复数形式 )
+drugstores	5	d'rʌɡstɔ:z	n. （兼售化妆品等的）药房( drugstore的复数形式 )
 druid	7	'dru:id	n. 巫师, 占卜者, 祭师
 druidess	10	'dru:idis	n. 女祭司, 女巫师,女督伊德
 druidic	10	d'ru:ɪdɪk	a. 督伊德教的, 督伊德教徒的
 druidical	9	d'ru:ɪdɪkəl	a. 督伊德教的, 督伊德教徒的
 druidism	10	'dru:idizm	n. 德鲁伊教
-druids	10	ˈdru:idz	n. 德鲁伊教团员( Druid的复数形式 )
+druids	7	ˈdru:idz	n. 德鲁伊教团员( Druid的复数形式 )	n. 巫师, 占卜者, 祭师
 drum	4	drʌm	n. 鼓, 鼓声	vi. 击鼓, 作鼓声	vt. 打鼓奏出	[计] 磁鼓
 drum brake	4	drʌm breik	鼓式制动器, 鼓形闸
 drum driving	4		开车时把方向盘当鼓敲打
@@ -10834,30 +10834,30 @@ drum-type	10	d'rʌmt'aɪp	滚筒式; 鼓式
 drumbeat	7	'drʌmbi:t	n. 鼓声
 drumbeater	10	'drʌmbi:tә	n. 作宣传的人, 广告经理人
 drumbeating	10	'drʌmbi:tiŋ	n. 宣传, 大事鼓吹
-drumbeats	10	ˈdrʌmbi:ts	n. 鼓声, 打鼓( drumbeat的复数形式 ); 鼓点子
+drumbeats	7	ˈdrʌmbi:ts	n. 鼓声, 打鼓( drumbeat的复数形式 ); 鼓点子
 drumble	10	'drʌmbl	n. 行动缓慢之人或动物	v. 行动缓慢, 动作缓慢
 drumfish	10	'drʌmfiʃ	n. (能发出鼓声的鱼类)石首鱼
 drumhead	9	'drʌmhed	n. 鼓面皮, 鼓膜, 绞盘头	[医] 鼓膜
 drumlin	10	'drʌmlin	n. 鼓丘
 drumly	10	'drʌmli	a. [苏格兰英语]；愁苦的, 郁闷的；烦恼的
-drummed	10	'drʌmd	a. 桶装的
+drummed	4	'drʌmd	a. 桶装的
 drummer	5	'drʌmә	n. 鼓手, 旅行推销员	[经] 跑街, 旅行商人, 旅行销货人
-drummers	10	ˈdrʌməz	n. 鼓手, <美>旅行推销员( drummer的复数形式 )
-drumming	6	'drʌmiŋ	[机] 转鼓加工
+drummers	5	ˈdrʌməz	n. 鼓手, <美>旅行推销员( drummer的复数形式 )
+drumming	4	'drʌmiŋ	[机] 转鼓加工
 drummond	7		n. (Drummond)人名；(英)德拉蒙德；(葡、捷)德鲁蒙德；(法)德吕蒙
 drummy	10	'drʌmi	[地质]敲帮问顶发声
 drumroll	9	'drʌmrәjl	n. 击鼓, 击鼓声
 drumskin	10	'drʌmskin	n. 鼓面
 drumstick	7	'drʌmstik	n. 鼓槌, 鸡腿下段
-drumsticks	10	'drʌmstɪk	n. 鼓槌, 鼓槌（形物）体（如鸡腿等）( drumstick的复数形式 )
-drunk	3	drʌŋk	a. 喝醉了的	drink的过去式
-drunk driver	3	drʌŋk ˈdraivə	n. 酒后驾车者；醉酒驾驶者
-drunk driving	3	drʌŋk ˈdraiviŋ	n. 酒后驾车
-drunk tank	3	drʌŋk tæŋk	<谑>醉汉拘留所
+drumsticks	7	'drʌmstɪk	n. 鼓槌, 鼓槌（形物）体（如鸡腿等）( drumstick的复数形式 )
+drunk	2	drʌŋk	a. 喝醉了的	drink的过去式
+drunk driver	2	drʌŋk ˈdraivə	n. 酒后驾车者；醉酒驾驶者
+drunk driving	2	drʌŋk ˈdraiviŋ	n. 酒后驾车
+drunk tank	2	drʌŋk tæŋk	<谑>醉汉拘留所
 drunk with excitement	3		陶醉在兴奋中
 drunk-driving	10	d'rʌŋkdr'aɪvɪŋ	n. <美>酒后驾驶
 drunkard	7	'drʌŋkәd	n. 酒鬼	[医] 嗜酒者
-drunkards	10	ˈdrʌŋkədz	n. 醉汉, 酒鬼( drunkard的复数形式 )
+drunkards	7	ˈdrʌŋkədz	n. 醉汉, 酒鬼( drunkard的复数形式 )
 drunken	5	'drʌŋkәn	a. 酒醉的
 drunken driving	5	ˈdrʌŋkən ˈdraiviŋ	酒后开车
 drunken immunity	5		朋友对某人醉酒时说过或做过的小蠢事不予追究
@@ -10865,7 +10865,7 @@ drunkenly	8		adv. 酒醉地, 常喝醉地
 drunkenness	6		[医] 醉酒, 酒醉
 drunkery	10	'drʌŋkәri	酒馆
 drunkometer	10	drʌŋ'kɒmitә	n. 醉度测量器	[医] 酩酊测定器
-drunks	10	drʌŋks	n. 醉汉, 酒鬼, 酗酒者( drunk的复数形式 )
+drunks	2	drʌŋks	n. 醉汉, 酒鬼, 酗酒者( drunk的复数形式 )
 drupaceous	10	dru:'peiʃәs	a. 核果的, 可生核果的
 drupe	10	dru:p	n. 核果	[医] 核果
 drupel	10	'dru:pәl	(=drupelet) n.小核果
@@ -10882,12 +10882,12 @@ druzhinnik	10	dru:'ʒi:nik	<俄>n.(苏联的)民兵,义勇队员
 dry	2	drai	a. 干的, 无酒的, 枯燥无味的, 干燥的	vt. 把...弄干	vi. 变干	n. 干, 干涸
 dry cereal	4		(不用煮的) 干麦片，即食麦片
 dry clean	2	drai kli:n	vt.& vi. 干洗
-dry cleaning	4	drai ˈkli:nɪŋ	n. 干洗
+dry cleaning	2	drai ˈkli:nɪŋ	n. 干洗
 dry dock	3	drai dɔk	n. 干船坞
 dry eye	2	drai ai	目涩
 dry farm	2	drai fɑ:m	旱田; 旱地
 dry farmer	2		旱作(或非灌溉)农场
-dry farming	3	drai ˈfɑ:miŋ	旱作农业; 非灌溉农业
+dry farming	2	drai ˈfɑ:miŋ	旱作农业; 非灌溉农业
 dry fly	2	drai flai	（钓鱼用的）假虫饵
 dry hole	2	drai həul	干钻孔; 干孔
 dry land	2	drai lænd	干旱地区; 旱田; 陆地
@@ -10924,9 +10924,9 @@ dryden	7		n. 屈莱顿（英国诗人）
 drydock	10	'draidɔk	(使)入干船坞
 drydocks	10	ˈdraidɔks	n. 干船坞( drydock的名词复数 )
 dryer	5	'draiә	n. 干衣机, 干燥剂	[化] 干燥剂; 催干剂; 干燥器; 干燥设备; 烘箱
-dryers	10	d'raɪəz	n. 干燥机( dryer的复数形式 ); 干燥器; 干燥剂; 干燥工
+dryers	5	d'raɪəz	n. 干燥机( dryer的复数形式 ); 干燥器; 干燥剂; 干燥工
 dryfoot	10	'draifjt	adv. 不湿脚地
-drying	6	'draiiŋ	[计] 干燥的	[化] 干燥
+drying	2	'draiiŋ	[计] 干燥的	[化] 干燥
 dryinid	10	'draiәnid	螯 蜂
 dryish	9	'draiiʃ	a. 稍干的
 dryki	10	'drai,kai	干腐树木
@@ -10987,7 +10987,7 @@ duazomycin	10	'du:әzәu'maisin	(=diazomycin)偶氮霉素
 dub	4	dʌb	vt. 配音, 轻点, 授予称号, 击	n. 一下击鼓声, 笨蛋
 dubai	7	'dju:bai	n. 迪拜（阿拉伯联合酋长国的酋长国之一）；迪拜港（阿拉伯联合酋长国港市）
 dubbin	10	'dʌbin	n. 皮革用防水油
-dubbing	9	'dʌbiŋ	n. 配音复制, 复制的唱片	[电] 磨光
+dubbing	4	'dʌbiŋ	n. 配音复制, 复制的唱片	[电] 磨光
 dubhe	10	'dubhe	n. 天枢星（北斗七星之首星，也称北斗一或大熊座α）
 dubieties	10	djuː'baɪɪtɪ	n. 可疑的东西；可疑性
 dubiety	10	dju:'baiiti	n. 可疑性, 怀疑, 可疑物
@@ -11004,19 +11004,19 @@ dubliner	8	'dʌblinə	n. 都柏林人
 dubnium	10	ˈdʌbniəm	n. 钅杜（第105号元素）▽
 dubois	8	dju'bwɑ:	迪布瓦(①姓氏 ②Paul, 1829-1905, 法国雕刻家)
 dubrovnik	8	'du:brɔ:vnik	n. 杜布罗夫尼克旧城
-dubs	10	dʌbz	v. 给…起绰号( dub的第三人称单数 ); 把…称为; 配音; 复制
+dubs	4	dʌbz	v. 给…起绰号( dub的第三人称单数 ); 把…称为; 配音; 复制
 dubuque	10	dә'bju:k	n. 迪比克（美国城市）
 duc	8		abbr. [电子]数字上变频器（Digital Up Converter）
 ducal	7	'dju:kәl	a. 公爵的, 象公爵的, 公爵领地的
 ducally	10	'dju:kəli	adv. 以公爵的风度；【纹章学】以公爵冠冕装饰
 ducat	8	'dʌkәt	入场券, 门票
 ducatoon	10	dʌkə'tu:n	n. 达克通(17和18世纪荷兰通用的钱币)[亦作ducaton]
-ducats	10	'dʌkət	n. 硬币；达克特（从前流通于欧洲各国的钱币）
+ducats	8	'dʌkət	n. 硬币；达克特（从前流通于欧洲各国的钱币）
 duce	10	'du:tʃi	n. <意>首领, 领袖
 duchess	4	'dʌtʃis	n. 公爵夫人
 duchesse	9	dʊ'ʃɛs	安乐躺椅
-duchesses	10	ˈdʌtʃɪsiz	n. 公爵夫人, 公爵遗孀, 女公爵( duchess的复数形式 )
-duchies	10	ˈdʌtʃiz	n. 公爵的领地( duchy的名词复数 )
+duchesses	4	ˈdʌtʃɪsiz	n. 公爵夫人, 公爵遗孀, 女公爵( duchess的复数形式 )
+duchies	5	ˈdʌtʃiz	n. 公爵的领地( duchy的名词复数 )
 duchy	5	'dʌtʃi	n. 公爵领地, 公国, 直辖领地
 duck	3	dʌk	n. 鸭子	vi. 没入水中, 闪避	vt. 猛按...入水, 躲避
 duck an issue	3		回避问题
@@ -11038,10 +11038,10 @@ ducker	10	'dʌkә	n. 潜水人, 潜水鸟, 养鸭者
 duckery	10	'dʌkərɪ	n. 养鸭场
 duckfooted	10	'dʌk,fjtid	a. (家禽)后趾向前的
 duckie	9	'dʌki	a. <俚> 极好的, 可喜的, 极为愉快的
-ducking	9	'dʌkiŋ	n. 钻入水中, 浸入水中, 湿透
-duckings	10	'dʌkiŋ	v. 闪避（duck的ing形式）；没入水中	n. 闪避；钻入水中；急速的低头
+ducking	3	'dʌkiŋ	n. 钻入水中, 浸入水中, 湿透
+duckings	3	'dʌkiŋ	v. 闪避（duck的ing形式）；没入水中	n. 闪避；钻入水中；急速的低头
 duckling	7	'dʌkliŋ	n. 小鸭子
-ducklings	10	'dʌklɪŋz	n. 小鸭, 幼鸭( duckling的复数形式 ); 丑小鸭（初似平庸后来出众的人或事物）
+ducklings	7	'dʌklɪŋz	n. 小鸭, 幼鸭( duckling的复数形式 ); 丑小鸭（初似平庸后来出众的人或事物）
 duckpin	10	'dʌkpɪn	n. 达克球瓶; [体]滚球戏
 ducktail	10	'dʌkteil	n. 鸭尾巴式发型
 duckweed	9	'dʌkwi:d	n. 浮萍
@@ -11054,7 +11054,7 @@ ductibility	10	,dʌkti'bilәti	(=ducfility) n.延展性, 顺从
 ductile	9	'dʌktail	a. 易延展的, 韧性的, 易教导的	[医] 延伸性的
 ductilimeter	10	dʌkti'limitә	塑性计, 展度计, 延度计
 ductility	9	dʌk'tiliti	n. 延展性, 粘性, 可塑性, 可锻性, 韧性, 柔顺, 驯良	[计] 延性, 延度
-ducting	10	'dʌktiŋ	管道, 导管
+ducting	5	'dʌktiŋ	管道, 导管
 ductless	10	'dʌktlis	a. 无管的	[医] 无管的
 ductor	10	'dʌktə	n. 油墨辊
 ductule	10	'dʌktjul	n. 小导管, 小管道
@@ -11067,7 +11067,7 @@ duddon	9		n. (Duddon)人名；(英)达登
 duddy	10	'dʌdi	a. <苏格兰>(衣服等)破烂的
 dude	5	dju:d	n.<美国、加拿大>纨绔子弟，花花公子； <俚>男人，家伙；	vt.<俚>打扮得讲究或花哨
 dudeen	10	du'di:n	n. <爱尔兰>陶制短柄烟斗
-dudes	10	dju:dz	n. [非正式]（美国及加拿大）人( dude的复数形式 ); [主要在美国和加拿大范围使用]纨绔子弟; <俚>男人; [非正式
+dudes	5	dju:dz	n. [非正式]（美国及加拿大）人( dude的复数形式 ); [主要在美国和加拿大范围使用]纨绔子弟; <俚>男人; [非正式
 dudgeon	9	'dʌdʒәn	n. 生气, 不高兴
 dudgeoned	10	'dʌdʒ(ə)n	n. 愤恨，愤怒，生气，不满
 dudheen	10	du'di:n	n. <爱尔兰>陶制短柄烟斗
@@ -11076,7 +11076,7 @@ dudishly	10	'dʌdɪʃlɪ	adv. 花花公子般地, 纨绔子弟地
 dudley	5	'dʌdli, 'dju-	n. 达德利（姓氏）
 dudleya	10	'dʌdliə	n. [植物]景天科(stonecrop)植物(Dudleya 属)
 dudleyite	10	'dʌdliait	黄珍珠云母
-duds	10	dʌdz	n. <口>衣服; 旧衣; 服饰; 行李; 无用的物或人, 废物( dud的名词复数 )
+duds	7	dʌdz	n. <口>衣服; 旧衣; 服饰; 行李; 无用的物或人, 废物( dud的名词复数 )
 due	2	dju:	n. 应得的东西, 应付款	a. 到期的, 应得的, 应付的, 约定的
 due care	2	dju: kɛə	行为准则; 应有的注意
 due east	2	dju: i:st	n. 正东，	adj. 向正东
@@ -11092,39 +11092,39 @@ dueler	10	'dju:ələ	n. 决斗者
 dueling	8		n. 决斗；竞争
 duelist	9	'dju:əlist	n. 决斗者
 duell	9		[人名] 迪尤尔
-duelled	10	'djuːəl	n. 决斗；(两人或两党之间的)竞争, 抗争, 争斗, 斗争, 冲突	vi. 决斗：；斗争, 争斗, 冲突：	vt. 与…决斗：；[废语]在决斗中杀死(或战胜)
+duelled	9	'djuːəl	n. 决斗；(两人或两党之间的)竞争, 抗争, 争斗, 斗争, 冲突	vi. 决斗：；斗争, 争斗, 冲突：	vt. 与…决斗：；[废语]在决斗中杀死(或战胜)
 duelling	9		决斗
 duellist	9		n. 决斗者
 duello	10	dju:'elәu	决斗(术)
-duels	10	ˈdu:əlz	n. 两男子的决斗( duel的名词复数 ); 竞争, 斗争
+duels	6	ˈdu:əlz	n. 两男子的决斗( duel的名词复数 ); 竞争, 斗争
 duende	10	du'endi	恶鬼
 duenna	10	dju(:)'enә	n. 少女的保姆
 duennas	10	duː'enə	n. 少女的保姆
 dues	5		n. 税, 应付款, 该缴之款	[经] 会费, 捐费, 手续费
 duet	6	dju:'et	n. 二重奏
-duets	10	dju':ets	n. 二重奏曲, 二重唱曲( duet的复数形式 ); 二重唱者
+duets	6	dju':ets	n. 二重奏曲, 二重唱曲( duet的复数形式 ); 二重唱者
 duettist	10	dju:'etist	n. 二重奏者
 duetto	10	dju:'etәj	(=duet) n.二重唱, 二重奏曲
 duff	7	dʌf	n. 水果干布丁, 细煤, 煤屑, 无用的东西	vt. 把...弄得像新的一样, 把...改头换面
-duffed	10	dʌft	v. 未击中（某物）, 弄糟（某事）( duff的过去式和过去分词 ); 狠打或狠踢某人
+duffed	7	dʌft	v. 未击中（某物）, 弄糟（某事）( duff的过去式和过去分词 ); 狠打或狠踢某人
 duffel	6	'dʌfәl	n. 粗呢, 露营用具
 duffels	10	ˈdʌfəlz	n. 粗呢, 露营用具( duffel的复数形式 )
 duffer	8	'dʌfә	n. 卖骗人货的小贩, 笨蛋, 糊涂人, 不中用的人, 假货, 不中用的东西	[经] 兜售骗人货的小贩, 骗人货, 伪币
-duffers	10	ˈdʌfəz	n. 笨蛋, 不明道理的人( duffer的复数形式 )
+duffers	8	ˈdʌfəz	n. 笨蛋, 不明道理的人( duffer的复数形式 )
 duffield	8		n. (Duffield)人名；(英)达菲尔德
 duffing	10	'dʌfɪŋ	v. 未击中（某物）, 弄糟（某事）( duff的现在分词 ); 狠打或狠踢某人
 duffle	8		[人名] 达夫尔
-duffs	10	dʌfs	v. 未击中（某物）, 弄糟（某事）( duff的第三人称单数 ); 狠打或狠踢某人
+duffs	7	dʌfs	v. 未击中（某物）, 弄糟（某事）( duff的第三人称单数 ); 狠打或狠踢某人
 duffy	7	'dʌfi	n. 达菲（姓氏, 英国女歌手名）
 dufrenoysite	10	,du:frә'nɔi,zait	硫砷铅矿
 dufus	10	'du:fəs	n. =doofus
-dug	8	dʌg	dig的过去式和过去分词
+dug	3	dʌg	dig的过去式和过去分词	vt. 挖, 翻土, 发掘	vi. 挖掘	n. 挖掘
 dug-out	10	'dʌgaʊt	n. 独木舟；防空壕；棒球场边供球员休息的地方
 dugdale	9		n. (Dugdale)人名；(英)达格代尔
 duggan	9		n. (Duggan)人名；(英)达根
 dugong	10	'dju:gɒn	n. 儒艮(海生哺乳动物)
 dugout	6	'dʌgaut	n. 防空壕, 独木舟
-dugouts	10	ˈdʌɡauts	n. 独木舟( dugout的复数形式 ); 掩护部, 防空洞
+dugouts	6	ˈdʌɡauts	n. 独木舟( dugout的复数形式 ); 掩护部, 防空洞
 dugway	10	'dʌ^,wei	沿山侧修筑的道路
 duh	10	du:	int. [表示犹豫、不快或轻蔑等]咄
 duhat	10	'du,hɑ:t	(Syzygium cumini)海南蒲桃
@@ -11140,9 +11140,9 @@ duke of edinburgh	3		菲利普亲王
 duke of wellington	5		威灵顿公爵
 duke university	3		杜克大学
 dukedom	9	'dju:kdәm	n. 公爵领土, 公国, 公爵的地位
-dukedoms	10	dju:kdəmz	n. 公爵领地, 公爵爵位( dukedom的复数形式 )
+dukedoms	9	dju:kdəmz	n. 公爵领地, 公爵爵位( dukedom的复数形式 )
 dukeling	10	d'ju:klɪŋ	小公爵
-dukes	10	du:ks	n. 双拳；双手；英国公爵（duke的复数形式）
+dukes	3	du:ks	n. 双拳；双手；英国公爵（duke的复数形式）	n. 公爵
 dukeship	10	d'ju:kʃɪp	公爵的尊严和身份
 dukeway	10	'du:k,wei	竖井斜井联合提升法
 dukey	10	'du:ki:	提升平车
@@ -11168,15 +11168,15 @@ dull	3	dʌl	a. 钝的, 无趣的, 呆滞的, 阴暗的	vt. 使迟钝, 使阴暗,
 dull-looking	10	'dʌll'ʊkɪŋ	目光呆滞
 dull-red	10	'dʌlr'ed	暗红
 dullard	9	'dʌlәd	n. 蠢人, 笨蛋
-dullards	10	ˈdʌlədz	n. 愚人, 笨蛋( dullard的复数形式 )
+dullards	9	ˈdʌlədz	n. 愚人, 笨蛋( dullard的复数形式 )
 dullbox	10	'dʌlbɔks	无光鞋面革, 多脂无光泽修正面大牛鞋面革
-dulled	9	dʌld	v. 使变钝( dull的过去式和过去分词 ); 使（兴趣、痛苦等）减少; 使麻木; 使晦暗
+dulled	3	dʌld	v. 使变钝( dull的过去式和过去分词 ); 使（兴趣、痛苦等）减少; 使麻木; 使晦暗
 dulles	10	'dʌlis, '-lәs	n. 杜勒斯（姓氏）
 dullhead	10	'dʌlhed	n. 傻瓜, 笨蛋
-dulling	10	'dʌliŋ	n. 发暗；失光；迟钝
+dulling	3	'dʌliŋ	n. 发暗；失光；迟钝
 dullish	10	'dʌliʃ	a. 稍愚钝的, 有些沉闷(或单调)的
 dullness	7	'dʌlnis	[医] 迟钝, 浊音
-dulls	10	dʌlz	v. 使变钝( dull的第三人称单数 ); 使（兴趣、痛苦等）减少; 使麻木; 使晦暗
+dulls	3	dʌlz	v. 使变钝( dull的第三人称单数 ); 使（兴趣、痛苦等）减少; 使麻木; 使晦暗
 dullsville	10	'dʌlzvil	n. 极度沉闷或单调, 非常无聊之事物
 dully	7	'dʌli	adv. 钝地, 迟钝地, 不清楚地
 dulness	10	dʌlnis	n. 愚蠢;不锐利;模煳;无光泽
@@ -11204,16 +11204,16 @@ dumb-bell	10	dʌm bel	n. 哑铃形骨针
 dumbarton	8	dʌm'bɑ:tən	n. 登巴顿（苏格兰地名）
 dumbass	9	dʌm'bæs	n. （俚）笨蛋, 傻子
 dumbbell	6	'dʌmbel	n. 哑铃	[医] 哑铃
-dumbbells	10	'dʌmbel	n. 哑铃；蠢人
+dumbbells	6	'dʌmbel	n. 哑铃；蠢人
 dumbfound	7	dʌm'fajnd	vt. 使...惊讶得发呆
-dumbfounded	8	dʌmˈfaʊndɪd	a. 惊呆的, 目瞪口呆的	v. 使人哑然失声, 使发楞( dumbfound的过去式和过去分词 )
+dumbfounded	7	dʌmˈfaʊndɪd	a. 惊呆的, 目瞪口呆的	v. 使人哑然失声, 使发楞( dumbfound的过去式和过去分词 )
 dumbfounding	10	dʌm'faʊndɪŋ	v. 使人哑然失声, 使发楞( dumbfound的现在分词 )
 dumbfounds	10	dʌmˈfaundz	v. 使人哑然失声, 使发楞( dumbfound的第三人称单数 )
 dumbhead	10	'dʌmhed	n. <美俚>笨蛋,傻瓜
 dumbly	8	'dʌmli	adv. 默默地, 无言地
 dumbness	9	'dʌmnis	n. 哑, 无言, 沉默	[医] 哑[症]
 dumbo	8	'dʌmbәu	[美口]救护(搜索)飞机
-dumbos	10	'dʌmbəu	n. [俚语] [复数] -bos；蠢人, 傻瓜, 笨蛋	a. 愚蠢的, 傻的, 笨的
+dumbos	8	'dʌmbəu	n. [俚语] [复数] -bos；蠢人, 傻瓜, 笨蛋	a. 愚蠢的, 傻的, 笨的
 dumbstricken	10	dʌmst'rɪkən	吓得目瞪口呆的
 dumbstruck	9	'dʌmstrʌk	a. 被吓得发愣的, 惊呆的
 dumbwaiter	9	dʌm'weɪtər	<美>（楼上下之间）送饭菜的小升降机; 送菜升降机
@@ -11225,10 +11225,10 @@ dumfounding	10	dʌm'faʊnd	vt. 使说不出话来
 dumfries	7	,dʌm'fri:s	n. 敦夫里斯郡（英国苏格兰南部旧郡, 等于Dumfriesshire）；敦夫里斯（邓弗里斯郡之首府）
 dumfriesshire	9	,dʌm'fri:sʃә(r)	邓弗里斯郡[英国苏格兰原郡名]
 dumi	10	'dumi	矮灌丛
-dummies	10	ˈdʌmi:z	n. 仿制品( dummy的名词复数 ); 橡皮奶头; 笨蛋; 假传球
+dummies	5	ˈdʌmi:z	n. 仿制品( dummy的名词复数 ); 橡皮奶头; 笨蛋; 假传球
 dummkopf	10	'djmkɔpf	n. 笨蛋,傻瓜(亦作dum(b)kopf)
 dummy	5	'dʌmi	n. 傀儡, 假人, 仿制品	a. 虚设的, 假的, 名义上的
-dummying	10	'dʌmiiŋ	粗锻, 荒锻, 预锻
+dummying	5	'dʌmiiŋ	粗锻, 荒锻, 预锻
 dumont	9		n. (Dumont)人名；(英、德)杜蒙；(法)迪蒙；(西、葡)杜蒙特	杜蒙特
 dumore	10	'du:mɔ:	杜莫尔铬钼钢
 dump	3	dʌmp	n. 垃圾场	vt. 倾倒, 倾销	vi. 倒垃圾, 倾销商品	[计] 转出; 转储; 倾卸; 切断电源
@@ -11238,16 +11238,16 @@ dump on	3	dʌmp ɔn	投放, 欺骗某人
 dump out	3		倾卸,倾倒,倾销
 dumpage	10	'dʌmpidʒ	n. 倾倒, 垃圾
 dumpcart	10	'dʌmpkɑ:t	n. 倾卸车
-dumped	9		a. 废弃的；被甩了的
+dumped	3		a. 废弃的；被甩了的
 dumper	9	'dʌmpә	n. 垃圾车, 卸货车, 自动倾卸车, 清洁工人, 倾卸者, 倾销者	[化] 卸料器
-dumping	6	'dʌmpiŋ	n. 倾销	[医] 倾倒, 倾泻, 填埋(处理垃圾的一种方法)
+dumping	3	'dʌmpiŋ	n. 倾销	[医] 倾倒, 倾泻, 填埋(处理垃圾的一种方法)
 dumpish	10	'dʌmpiʃ	a. 忧愁的, 忧郁的
 dumpling	6	'dʌmpliŋ	n. 面团布丁, 团子
 dumplings	6	'dʌmplɪŋz	n. 汤团( dumpling的名词复数 ); 饺子; 水果布丁; 矮胖的人
-dumps	10	dʌmps	n. 忧郁；废物, 垃圾场（dump的复数）
+dumps	3	dʌmps	n. 忧郁；废物, 垃圾场（dump的复数）	n. 垃圾场	vt. 倾倒, 倾销	vi. 倒垃圾, 倾销商品
 dumpsite	10	'dʌmp,sait	n. 垃圾场；废物堆场
 dumpster	6	'dʌmpstə(r)	n. 废料箱
-dumpsters	10	'dʌmpstə	n. 大型垃圾装卸卡车；垃圾大铁桶
+dumpsters	6	'dʌmpstə	n. 大型垃圾装卸卡车；垃圾大铁桶
 dumpty	8		n. Humpty Dumpty在英语俚语也变成了“又矮又胖的人
 dumpy	7	'dʌmpi	a. 矮胖的, 粗短的
 dun	6	dʌn	n. 催促者, 讨债者, 催债	v. 催讨	a. 暗褐色的, 微暗的
@@ -11258,7 +11258,7 @@ dunbird	10	'dʌnbə:d	n. 【鸟类】；[英国英语](尤指雌)潜鸭
 duncan	4	'dʌŋkәn	n. 邓肯（姓氏）
 dunce	8	dʌns	n. 智力迟钝的学生, 傻瓜
 duncery	10	'dʌnsәri	愚笨
-dunces	10	dʌnsiz	n. 蠢材, 笨学生( dunce的复数形式 )
+dunces	8	dʌnsiz	n. 蠢材, 笨学生( dunce的复数形式 )	n. 智力迟钝的学生, 傻瓜
 dundalk	8	'dʌndɔ:k	n. 邓多克（美国马里兰州中部城镇）；邓多克（爱尔兰共和国东北部港市）
 dundas	8	dʌn'dæs, 'dʌndæs	邓达斯(姓氏)
 dundasite	10	'du:ndә,sait	白铅铝矿
@@ -11271,7 +11271,7 @@ dune	5	dju:n	n. 沙丘
 dunedin	8	dʌ'ni:din	达尼丁[新西兰南岛东南岸港市]
 duneland	10	'dju:nlænd	n. 沙丘地带
 dunemobile	10	'dju:nmәjbi:l	n. 沙丘汽车
-dunes	10	dju:nz	n. 沙丘( dune的复数形式 )
+dunes	5	dju:nz	n. 沙丘( dune的复数形式 )	n. 沙丘
 dunfermline	8	dʌn'fə:mlin	n. 丹弗姆林（苏格兰行政区）
 dunfish	10	'dʌnfiʃ	一种腌熏的鳕鱼
 dunford	9		n. (Dunford)人名；(英)邓福德
@@ -11284,9 +11284,9 @@ dungarvan	8		n. (Dungarvan)人名；(英)邓加文
 dunged	10	dʌŋ	vt. 施粪肥于	n. 粪	n. (Dung)人名；(柬)栋
 dungeness	9	'dʌndʒәnes	crab [动]邓杰内斯蟹( 北美洲太平洋沿岸的大型可食蟹)
 dungeon	7	'dʌndʒәn	n. 地牢
-dungeons	10	ˈdʌndʒənz	n. 地牢( dungeon的复数形式 )
+dungeons	7	ˈdʌndʒənz	n. 地牢( dungeon的复数形式 )	n. 地牢
 dunghill	9	'dʌŋhil	n. 粪堆, 堆肥, 污秽场所
-dunging	10	dʌŋ	vt. 施粪肥于	n. 粪	n. (Dung)人名；(柬)栋
+dunging	6	dʌŋ	vt. 施粪肥于	n. 粪	n. (Dung)人名；(柬)栋
 dungy	10	'dʌŋi	a. 粪污的, 肮脏的
 dunham	9		n. (Dunham)人名；(英)邓纳姆
 dunhill	8		n. 登喜路（英国一个奢侈品品牌, 产品有男装香水等）
@@ -11294,10 +11294,10 @@ duniewassal	10	'du:ni'wɔsәl	n. 苏格兰高地的二流绅士
 dunitic	10	,dʌ'nitik	a. dunite的变形
 duniwassal	10	'du:ni.wɒsl	n. 二等贵族
 dunk	6	dʌŋk	vt. 浸一浸, 泡一泡
-dunked	10	dʌŋkt	v. 将（食物）浸入液体( dunk的过去式和过去分词 ); 将（某人或某物）在水中浸一下; （篮球） 把（球）扣入篮内
+dunked	6	dʌŋkt	v. 将（食物）浸入液体( dunk的过去式和过去分词 ); 将（某人或某物）在水中浸一下; （篮球） 把（球）扣入篮内
 dunkel	9		n. (Dunkel)人名；(法)丹凯尔；(德、芬)东克尔
 dunker	9		潜艇
-dunking	9	dʌŋkɪŋ	v. 将（食物）浸入液体( dunk的现在分词 ); 将（某人或某物）在水中浸一下; （篮球） 把（球）扣入篮内, 扣篮, 灌篮
+dunking	6	dʌŋkɪŋ	v. 将（食物）浸入液体( dunk的现在分词 ); 将（某人或某物）在水中浸一下; （篮球） 把（球）扣入篮内, 扣篮, 灌篮
 dunkirk	6	dʌn'kә:k	n. 敦刻尔克	vi. 狼狈撤退
 dunkley	9		n. (Dunkley)人名；(英)邓克利
 dunleavy	9		n. (Dunleavy)人名；(英)邓利维
@@ -11307,14 +11307,14 @@ dunn	5		[计] 邓恩
 dunnage	10	'dʌnidʒ	n. 衬板, 行李, 衬垫, 衬料
 dunnakin	10	'dʌnәkin	n. <英方>厕所[疑与dung 有关]
 dunne	8	dʌn	n. 邓恩（姓氏）
-dunned	10	dʌn	n. 讨债者；催促者	a. 微暗的；暗褐色的	vt. 催讨	n. (Dun)人名；(英)邓恩
+dunned	6	dʌn	n. 讨债者；催促者	a. 微暗的；暗褐色的	vt. 催讨	n. (Dun)人名；(英)邓恩
 dunner	10	'dʌnә(r)	n. 催债者, 纠缠不清者	[经] 催债者
-dunning	8		n. (Dunning)人名；(英)邓宁	v. 催债；不断烦扰；（使）成灰兔褐色（dun的现在分词）
+dunning	6		n. (Dunning)人名；(英)邓宁	v. 催债；不断烦扰；（使）成灰兔褐色（dun的现在分词）
 dunnite	10	'dʌnait	n. D型炸药	[化] 董乃特; 董炸药; 苦味酸铵炸药
 dunno	7	dʌ'nәj	v. <口>(我)不知道
 dunnock	10	'dʌnәk	n. 林岩鹨
 dunny	10	'dʌni	n. <澳>厕所	a. 聋的, 鲁钝的
-duns	9		n. (Duns)人名；(英)邓斯	abbr. 邓氏编码（Data Universal Numbering System）
+duns	6		n. (Duns)人名；(英)邓斯	abbr. 邓氏编码（Data Universal Numbering System）
 dunst	10	'dʌnst	粗面粉
 dunstable	8		n. (Dunstable)人名；(英)邓斯特布尔
 dunstan	9	'dʌnstәn	n. 邓斯坦(m.)
@@ -11356,29 +11356,29 @@ dup	6	dʌp	vt. 打开；重复
 dupability	10	,dju:pә'bilәti	n. 受骗的性格, 易受骗
 dupable	10	'dju:pәbl	a. 易于受骗的
 dupe	7	dju:p	n. 傻瓜, 易受骗的人	vt. 欺骗, 愚弄
-duped	9	du:pt	v. 欺骗或哄骗某人（做某事）( dupe的过去式和过去分词 )
+duped	7	du:pt	v. 欺骗或哄骗某人（做某事）( dupe的过去式和过去分词 )
 duper	10	'dju:pә	n. 欺骗者, 诈骗者
 dupery	10	'dju:pәri	n. 欺骗, 诈欺
-duping	10	du:pɪŋ	v. 欺骗或哄骗某人（做某事）( dupe的现在分词 )
+duping	7	du:pɪŋ	v. 欺骗或哄骗某人（做某事）( dupe的现在分词 )
 dupion	10	'dju:piәjn	n. 由两条蚕合做的茧
 duple	10	'dju:pl	a. 二倍的, 双重的
 duplet	10	'dju:plit	n. 电子偶
 duplex	7	'dju:pleks	a. 双的, 复式的, 双联的, 二重的, 二倍的	[计] 双重的; 双工操作; 双工的; 双的; 双向的
 duplexer	9	'dju:pleksә	[电] 双工器
-duplexes	10	ˈdju:pleksiz	n. 连栋式的两栋住宅( duplex的复数形式 ); 联式房屋; 占两层楼的公寓套房; 复式住宅
+duplexes	7	ˈdju:pleksiz	n. 连栋式的两栋住宅( duplex的复数形式 ); 联式房屋; 占两层楼的公寓套房; 复式住宅
 duplexite	10	'dju:pleksait	硬沸石
 duplexure	10	'dju:plekʃә	分支回路(天线收发转换开关)
 duplicability	10	dju:plɪkə'bɪlɪtɪ	可加倍，可再发生
 duplicable	10	'dju:plikәbl	a. 可加倍的；可再发生的, 可复制的
 duplicase	10	'dju:plikeis	复制酶
 duplicate	5	'dju:plikeit	n. 副本, 复本, 复制品	a. 复制的, 二重的	vt. 复制, 使加倍	[计] 复制
-duplicated	8		v. 复制, 复写
-duplicates	10	ˈdju:plikits	n. 完全一样的东西, 复制品( duplicate的名词复数 ); 抄件, 副本; 摹本; 翻版	v. [遗传学]重复, 被复制, 复制( duplicate的第三人称单数 ); 复印; 使成双
+duplicated	5		v. 复制, 复写
+duplicates	5	ˈdju:plikits	n. 完全一样的东西, 复制品( duplicate的名词复数 ); 抄件, 副本; 摹本; 翻版	v. [遗传学]重复, 被复制, 复制( duplicate的第三人称单数 ); 复印; 使成双
 duplication	6	.dju:pli'keiʃәn	n. 副本, 复制	[医] 重迭, 双折, 复制
 duplicato	10	,dju:pli'keitәu	双重
 duplicator	9	'dju:plikeitә	n. 复印机, 复制者	[医] 复制器
-duplicators	10	'djuːplɪkeɪtə	n. 复印机；复制者
-duplicities	10	djuː'plɪsɪtɪ; djʊ-	n. 口是心非；表里不一；不诚实
+duplicators	9	'djuːplɪkeɪtə	n. 复印机；复制者
+duplicities	7	djuː'plɪsɪtɪ; djʊ-	n. 口是心非；表里不一；不诚实
 duplicitous	8	dju:'plisitәs	a. 奸诈的；双重的；搞两面派的
 duplicity	7	dju:'plisiti	n. 口是心非, 不诚实, 表里不一	[医] 并胚, 双畸胎, 联胎
 dupondious	10	dju:'pɔndiәs	罗马硬币
@@ -11393,7 +11393,7 @@ dura	8	'djuәrә	[医] 硬脑[脊]膜
 durability	6	,djuәrә'biliti	[计] 耐久性, 耐用性, 持久性
 durable	5	'djurәbl	a. 持久的, 耐用的
 durable press	5	ˈdjuərəbl pres	耐久熨压
-durables	9	'djʊrəbls	n. 持久的, 耐用的( durable的名词复数 )
+durables	5	'djʊrəbls	n. 持久的, 耐用的( durable的名词复数 )
 durably	9		adv. 经久地
 durain	10	'djuәrein	暗煤 (硬块)
 dural	9	djuә'ræl	a. 硬脑膜的	[医] 硬脑[脊]膜的
@@ -11406,7 +11406,7 @@ durand	9		n. (Durand)人名；(德、英、意、西、匈)杜兰德；(法)迪�
 durango	10	djuə'ræŋɡəu	n. 杜兰戈（美国科罗拉多州西南部城市名）；杜兰戈州（地名, 位于墨西哥西北部）
 durant	9		n. 杜兰特（美国城市）
 duration	3	dju'reiʃәn	n. 持续时间, 持续	[计] 持续时间
-durations	10	djʊ'reɪʃnz	n. 持续, 持续的时间, 期间( duration的复数形式 ); （时间的）持续, 持久, 连续; [语音学]音长, 音延
+durations	3	djʊ'reɪʃnz	n. 持续, 持续的时间, 期间( duration的复数形式 ); （时间的）持续, 持久, 连续; [语音学]音长, 音延
 durative	10	'djurәtiv	a. 持续的	n. 持续体
 durban	7	'dә:bәn	德班[南非(阿扎尼亚)东部港市]
 durbar	9	'dә:bɑ:	n. 接见室, 正式接见
@@ -11447,11 +11447,11 @@ dury	9		n. (Dury)人名；(英、葡)杜里；(法)迪里
 durylene	10	'dju:rili:n	(=tetramethyl-p-phenylene)亚杜基, 四甲(基代)苯对撑
 durzi	10	'd\\\\:zi	n. 印度裁缝
 dusk	5	dʌsk	n. 薄暮, 傍晚, 黄昏	a. 微暗的	v. (使)微暗
-dusked	10	dʌskt	v. 黄昏, 傍晚( dusk的过去式和过去分词 ); 暮色
+dusked	5	dʌskt	v. 黄昏, 傍晚( dusk的过去式和过去分词 ); 暮色
 dusken	10	'dʌskən	vt., vi. (使)变微黑；(使)变微暗(或幽暗)
 duskily	10	'dʌskili	adv. 微暗地, 微黑地
 duskiness	10	'dʌskinis	n. 微暗, 微黑
-dusking	10	dʌskɪŋ	v. 黄昏, 傍晚( dusk的现在分词 ); 暮色
+dusking	5	dʌskɪŋ	v. 黄昏, 傍晚( dusk的现在分词 ); 暮色
 dusky	7	'dʌski	a. 微暗的, 暗淡的, 暗黑色的, 多黑影的, 黑黝黝的, 微黑色的, 忧郁的
 dusseldorf	8	'dusldɔ:f	杜塞尔多夫(联邦德国一城市)
 dust	3	dʌst	n. 灰尘, 尘埃, 粉末, 花粉, 土, 骚乱	vt. 拂去灰尘, 撒, 弄成粉末	vi. 拂去灰尘, 化为粉末
@@ -11476,25 +11476,25 @@ dustball	10	ˈdʌstbɔ:l	尘球, 尘埃流星
 dustband	10	'dʌstbænd	n. 防尘圈
 dustbin	5	'dʌstbin	n. 垃圾箱
 dustbinman	10	'dʌstbin,mæn	n. <英>垃圾工,环卫工
-dustbins	10	ˈdʌstˌbɪnz	n. （家庭用的）垃圾箱[桶]( dustbin的复数形式 )
+dustbins	5	ˈdʌstˌbɪnz	n. （家庭用的）垃圾箱[桶]( dustbin的复数形式 )
 dustcloak	10	'dʌstklәjk	n. <英>防尘罩衣
 dustcloth	10	'dʌstklɒθ	防尘布
 dustcoat	10	'dʌstkәjt	n. <英>防尘外衣, 风衣
 dustcover	10	'dʌst,kʌvə	n. 防尘外壳；防尘罩
 duster	7	'dʌstә	n. 掸子, 打扫灰尘的人
-dusters	10	'dʌstəz	n. 抹布( duster的复数形式 ); 尘拂; 撢子; <美>防尘罩衫
+dusters	7	'dʌstəz	n. 抹布( duster的复数形式 ); 尘拂; 撢子; <美>防尘罩衫
 dustheap	10	'dʌsthi:p	n. 垃圾堆
-dustier	10	ˈdʌsti:ə	a. 布满灰尘的( dusty的比较级 ); 灰尘弥漫的; （对要求或问题）轻率的回绝; 毫无用处的回答
+dustier	4	ˈdʌsti:ə	a. 布满灰尘的( dusty的比较级 ); 灰尘弥漫的; （对要求或问题）轻率的回绝; 毫无用处的回答
 dustily	10	'dʌstili	adv. 满是灰尘地
 dustin	5	'dʌstin	n. 达斯汀（男子名）
 dustiness	10	'dʌstinis	尘污, 污染度
-dusting	7	'dʌstiŋ	n. 擦灰, 殴打	[医] 撒布
+dusting	3	'dʌstiŋ	n. 擦灰, 殴打	[医] 撒布
 dustless	10	'dʌstlis	a. 没有灰尘的
 dustlike	10	'dʌstlaɪk	尘[粉]状的
 dustman	7	'dʌstmәn	n. 清洁工人, 睡神
 dustoff	10	'dʌstɒf	n. 撤运伤员的直升机
 dustpan	8	'dʌstpæn	n. 畚箕
-dustpans	10	ˈdʌstpænz	n. 畚箕, 粪斗( dustpan的复数形式 )
+dustpans	8	ˈdʌstpænz	n. 畚箕, 粪斗( dustpan的复数形式 )
 dustproof	10	'dʌstpru:f	a. 防尘的
 duststorm	10	dʌs'tɔ:m	尘暴
 dustup	10	'dʌstʌp	n. 吵闹, 骚动, 争吵
@@ -11513,7 +11513,7 @@ dutch oven	3		荷兰灶；荷兰烤肉锅
 dutch treat	3		各付己帐的聚餐(或娱乐活动)
 dutch uncle	3		严厉的批评者
 dutchman	7	'dʌtʃmәn	n. 荷兰人
-dutchmen	10	'dʌtʃmən	n. 荷兰人( Dutchman的名词复数 )
+dutchmen	7	'dʌtʃmən	n. 荷兰人( Dutchman的名词复数 )
 dutchy	10	'dʌtʃi	n. [口语、昵称、蔑称]；荷兰佬
 duteous	10	'dju:tjәs	a. 顺从的, 尽职的
 duteously	10	ˊdjuːtjәsli	adv. 忠贞地;守本分地
@@ -11521,7 +11521,7 @@ duteousness	10	ˊdjuːtjәsnis	n. 忠贞;顺从
 duthie	9		达西（爱尔兰人、苏格兰人姓氏）
 dutiable	10	'dju:tjәbl	a. 应纳关税的	[经] 应征税的
 dutied	10	'dju:tjəd	a. 尽职的, 尽义务的；服从习俗的
-duties	8		n. 关税（duty的复数）
+duties	1		n. 关税（duty的复数）	n. 责任, 关税, 职务, 尊敬	[化] 职责
 dutiful	7	'dju:tiful	a. 尽职的, 忠实的, 顺从的, 守本分的
 dutifully	6		adv. 忠实地；忠贞地
 dutoitsponite	10	'dju:tɔitspә,nait	氟硅钙石
@@ -11540,7 +11540,7 @@ duvall	7		n. (Duvall)人名；(英、法)杜瓦尔
 duvay	10	dju:'vei	n. <英>羽绒被
 duvet	6	du:'vei	n. 羽绒被
 duvetine	10	ˊduːvәtiːn	n. 混纺毛织品的一种
-duvets	10	ˈdu:veiz	n. 羽绒被( duvet的复数形式 )
+duvets	6	ˈdu:veiz	n. 羽绒被( duvet的复数形式 )	n. 羽绒被
 duvetyn	10	ˊduːvәtiːn	n. 混纺毛织品的一种
 duvetyne	10	ˊduːvәtiːn	n. 混纺毛织品的一种
 duwamish	10	də'wɑ:miʃ,'dwɑ:-	n. 实例演练；杜瓦米许（北美印第安人部落成员）
@@ -11567,8 +11567,8 @@ dwarf	4	dwɒ:f	n. 矮子, 侏儒	v. (使)变矮小
 dwarf banana	4	dwɔ:f bəˈnɑ:nə	粉蕉
 dwarf planet	4		n. 矮行星
 dwarf sperm whale	4		侏儒抹香鲸
-dwarfed	9		vt. （使）显得矮小（dwarf的过去式与过去分词形式）
-dwarfing	10	'dwɔ:fiŋ	矮化病
+dwarfed	4		vt. （使）显得矮小（dwarf的过去式与过去分词形式）
+dwarfing	4	'dwɔ:fiŋ	矮化病
 dwarfish	9	'dwɒ:fiʃ	a. 象侏儒的, 矮小的
 dwarfism	9	'dwɔ:fizәm	n. 矮小
 dwarflike	10	'dwɔːf,laɪk	a. 像侏儒的；矮小的
@@ -11579,18 +11579,18 @@ dwell	5	dwel	vi. 居住, 居住(于), 存在(于)
 dwell at	5		居住在…,停留于…
 dwell on	5		细想, 详述
 dweller	5	'dwelә	n. 居民
-dwellers	10	ˈdweləz	n. 居民, 居住者( dweller的复数形式 )
+dwellers	5	ˈdweləz	n. 居民, 居住者( dweller的复数形式 )
 dwelling	4	'dweliŋ	n. 住处	[医] 住房
 dwelling place	4	ˈdwelɪŋ pleis	n. 寓所, 住址; 处所; 住所
-dwellings	10	d'welɪŋz	n. 住处, 处所( dwelling的复数形式 )
-dwells	10	dwelz	v. 居住, 住( dwell的第三人称单数 )
-dwelt	10	dwelt	dwell的过去式和过去分词
+dwellings	4	d'welɪŋz	n. 住处, 处所( dwelling的复数形式 )
+dwells	5	dwelz	v. 居住, 住( dwell的第三人称单数 )	vi. 居住, 居住(于), 存在(于)
+dwelt	5	dwelt	dwell的过去式和过去分词	vi. 居住, 居住(于), 存在(于)
 dwi	10	,di:,dʌblju'ai	abbr. 酒醉后开车（driving while intoxicated）
 dwigh	10	dwei	(=dwey, dwoy)德怀风暴(加拿大, 纽芬兰一种阵雨暴或雪暴)
 dwight	8	dwait	n. 德怀特（男子名）
 dwindle	5	'dwindl	vi. 减少, 缩小, 衰落	vt. 使缩小
-dwindled	10	ˈdwindld	v. 逐渐变少或变小( dwindle的过去式和过去分词 )
-dwindles	10	ˈdwindlz	v. 逐渐变少或变小( dwindle的第三人称单数 )
+dwindled	5	ˈdwindld	v. 逐渐变少或变小( dwindle的过去式和过去分词 )
+dwindles	5	ˈdwindlz	v. 逐渐变少或变小( dwindle的第三人称单数 )
 dwindling	5	ˈdwindlɪŋ	a. 逐渐减少的	v. 逐渐变少或变小( dwindle的现在分词 )
 dwine	10	dwaɪn	vi. 变瘦, 消瘦, 憔悴；衰弱；褪色；凋谢, 枯萎
 dwm	10	'di:d'əbəlju:'em	abbr. dangerous waste material 危险废料; deadweight machine (ry) 机器静
@@ -11615,9 +11615,9 @@ dye	5	dai	n. 颜料, 染料	vt. 染, 染色	vi. 被着色
 dye the nail	5		染指甲
 dyeability	10	,daiә'bilәti	n. 可染性, 可着色性
 dyeable	10	'daiәbl	a. 可染色的
-dyed	7		a. 被染色的
+dyed	5		a. 被染色的
 dyehouse	10	'daihajs	n. 染厂, 染色间, 染坊
-dyeing	8	'daiiŋ	n. 染色, 染色工艺	a. 染色的
+dyeing	5	'daiiŋ	n. 染色, 染色工艺	a. 染色的
 dyer	7	'daiә	n. 染色工
 dyestuff	8	'daistʌf	n. 染料	[化] 染料
 dyeweed	10	'dai,wi:d	n. 【植物】；＝dyer's greenweed
@@ -11625,12 +11625,12 @@ dyewood	10	'daiwjd	n. 染料木
 dyeworks	10	'daiw\\\\:ks	[复]n.[用作单或复]染厂
 dyfed	7	'dʌved	德韦达郡[英国威尔士郡名]
 dygoram	10	'dai^ɔ:ræm	(磁罗经)自差曲线图
-dying	4	'daiiŋ	a. 垂死的	[法] 快要死的, 垂死的, 临终的
-dying out	4	ˈdaɪɪŋ aut	衰灭消失; 衰止
-dying year	4		岁暮
+dying	1	'daiiŋ	a. 垂死的	[法] 快要死的, 垂死的, 临终的
+dying out	1	ˈdaɪɪŋ aut	衰灭消失; 衰止
+dying year	1		岁暮
 dyke	6	daik	n. 堤
 dyker	10	daɪk	n. (河、海的)堤, 水堤；堰, (水)坝；[英国英语]沟渠, (明)沟；壕沟；渠道, 水道	vt. 筑堤防护(或防水), (用堤)防堵, 用堤围绕：；给(土地)开沟排水：	vi. 筑堤[亦作 dike]
-dykes	10	daɪks	abbr. diagonal wire cutters 斜线切割机	n. 堤( dyke的名词复数 ); 坝; 堰; 沟
+dykes	6	daɪks	abbr. diagonal wire cutters 斜线切割机	n. 堤( dyke的名词复数 ); 坝; 堰; 沟
 dykey	10	'daiki	a. <俚>搞女性同性恋的, 有搞女性同性恋特征的
 dyktyonite	10	'daiktiɔ,nait	网纹岩(网状混合岩)
 dylan	6		n. 狄伦（男子名）
@@ -11654,7 +11654,7 @@ dynamitard	10	'dainәmitɑ:d	n. 炸药使用者(尤指革命者)
 dynamite	6	'dainәmait	n. 炸药	vt. 炸毁, 破坏
 dynamited	10	ˈdainəmaitid	v. （尤指用于采矿的）甘油炸药( dynamite的过去式和过去分词 ); 会引起轰动的人[事物]
 dynamiter	10	'dainәmaitә	n. 炸药使用者
-dynamites	10	ˈdainəmaits	n. （尤指用于采矿的）甘油炸药( dynamite的名词复数 ); 会引起轰动的人[事物]	v. （尤指用于采矿的）甘油炸药( dynamite的第三人称单数 ); 会引起轰动的人[事物]
+dynamites	6	ˈdainəmaits	n. （尤指用于采矿的）甘油炸药( dynamite的名词复数 ); 会引起轰动的人[事物]	v. （尤指用于采矿的）甘油炸药( dynamite的第三人称单数 ); 会引起轰动的人[事物]
 dynamitic	10	,dainə'mitik	a. dynamite的变形
 dynamiting	10	ˈdainəmaitɪŋ	v. （尤指用于采矿的）甘油炸药( dynamite的现在分词 ); 会引起轰动的人[事物]; 增重
 dynamitism	10	'dainəmi,tizəm	n. (以恐怖、破坏为目的的)使用炸药, 非法爆炸活动(或行为)
@@ -11672,7 +11672,7 @@ dynast	9	'dainæst	n. (尤指世袭的)君主, 开国君主
 dynastarter	10	'dainә,stɑ:tә	发电起动机
 dynastic	7	dai'næstik	a. 王朝的
 dynasticism	10	'dɪnæstɪsɪzəm	n. 王朝的统治
-dynasties	10	ˈdainəstiz	n. 王朝( dynasty的名词复数 ); 朝代
+dynasties	5	ˈdainəstiz	n. 王朝( dynasty的名词复数 ); 朝代
 dynasty	5	'dainæsti	n. 朝代, 王朝
 dynatron	10	'dainәtrɒn	n. 回射电子管, 介子	[电] 负特性管
 dyne	10	dain	n. 达因	[计] 达因

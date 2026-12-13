@@ -269,6 +269,18 @@ def build(csv_path, out_dir):
             put(row)
     print("phrases added: %d" % (len(entries) - before), file=sys.stderr)
 
+    # Inflected forms ("grew", "went") often have no frequency of their own and
+    # only a "grow的过去式" note: give them their base word's level and meanings.
+    form_note = re.compile(r"的(过去式|过去分词|现在分词|复数|比较级|最高级)|第三人称单数")
+    for key, (rank, word, phon, defs, exchange, level) in list(entries.items()):
+        base = next((p[2:].strip().lower() for p in exchange.split("/") if p.startswith("0:")), None)
+        if not base or base == key or base not in entries:
+            continue
+        b = entries[base]
+        if all(form_note.search(d) and len(d) <= 24 for d in defs):
+            defs = defs + b[3][:MAX_DEF_LINES - 1]
+        entries[key] = (rank, word, phon, defs, exchange, min(level, b[5]))
+
     redirects = {}
     for key, (_, _, _, _, exchange, _) in entries.items():
         if " " in key:

@@ -11,7 +11,7 @@ va	7	vɑ:	[医] 视敏度
 vaalhaai	10	'fɑ:lhai	n. <南非>灰鲨(翅鲨)
 vaaljapie	10	'fɑ:ljɑ:pi	n. <南非>劣质新酒(一种黄褐色的尚未酿熟的劣酒)
 vac	8	væk	n. 休假, 真空吸尘器	[电] 真空
-vacancies	8		n. 空缺额；缺位（vacancy复数）
+vacancies	4		n. 空缺额；缺位（vacancy复数）
 vacancy	4	'veikәnsi	n. 空, 空白, 空缺, 空虚, 空闲	[化] 空位
 vacancy rate	4	ˈveɪkənsi: reit	空房率
 vacant	4	'veikәnt	a. 空的, 空白的, 空虚的, 空闲的, 茫然的, 空缺的	[法] 空的, 空虚的, 闲暇的
@@ -19,41 +19,41 @@ vacant lot	4	ˈveikənt lɔt	空地（在城市内的）
 vacant stare	4		茫然地凝视
 vacantly	8		adv. 空虚地, 心不在焉地, 无表情地
 vacate	6	vә'keit	vt.vi. 使空出, 搬出, 腾出, 不再使用/居住, 解除(职位), 撤离(阵地), 辞职, 退位	vt. 取消, 使作废
-vacated	8	ˈveɪˌkeɪtid	v. 搬出( vacate的过去式和过去分词 ); 空出; 辞（职）; 让（位）
-vacates	10	ˈveɪˌkeɪts	v. 搬出( vacate的第三人称单数 ); 空出; 辞（职）; 让（位）
-vacating	10	ˈveɪˌkeɪtɪŋ	v. 搬出( vacate的现在分词 ); 空出; 辞（职）; 让（位）
+vacated	6	ˈveɪˌkeɪtid	v. 搬出( vacate的过去式和过去分词 ); 空出; 辞（职）; 让（位）
+vacates	6	ˈveɪˌkeɪts	v. 搬出( vacate的第三人称单数 ); 空出; 辞（职）; 让（位）
+vacating	6	ˈveɪˌkeɪtɪŋ	v. 搬出( vacate的现在分词 ); 空出; 辞（职）; 让（位）
 vacation	3	vei'keiʃәn	n. 假期, 休假	[法] 假期, 停审期, 休庭期
 vacation at	3		在…度假
 vacation-home	10	vəˈkeiʃən həum	n. 渡假屋：远离惯常住地，拥有或租赁的临时住所，特别是在渡假时使用。
 vacationer	7	vә'keiʃənә(r),vei-	n. 休假者；度假者
 vacationers	10	vəˈkeiʃənəz	n. 度假者, 休假者( vacationer的复数形式 )
-vacationing	8		vi. 度假（vacation的现在分词形式）
+vacationing	3		vi. 度假（vacation的现在分词形式）	n. 假期, 休假	[法] 假期, 停审期, 休庭期
 vacationist	10	vә'keiʃənist,vei-	n. 休假者, 度假日者
 vacationland	10	vә'keiʃənlænd,vei-	n. 度假胜地
-vacations	10	vəˈkeiʃənz	n. 假期( vacation的名词复数 ); （法庭的）休庭期
+vacations	3	vəˈkeiʃənz	n. 假期( vacation的名词复数 ); （法庭的）休庭期
 vaccinal	10	'væksinl	a. 疫苗的, 种痘的, 接种的	[医] 菌苗的, 疫苗的; 牛痘的; 接种的, 有预防力的
 vaccinate	6	'væksineit	v. 预防接种
-vaccinated	8	ˈvæksəˌneɪtid	a. [医]已接种的, 种痘的, 接种过疫菌的	v. 给…接种疫苗( vaccinate的过去式和过去分词 ); 注射疫苗, 接种疫苗
-vaccinates	10	ˈvæksəˌneɪts	v. 给…接种疫苗( vaccinate的第三人称单数 ); 注射疫苗, 接种疫苗
-vaccinating	10	ˈvæksəˌneɪtɪŋ	v. 给…接种疫苗( vaccinate的现在分词 ); 注射疫苗, 接种疫苗
+vaccinated	6	ˈvæksəˌneɪtid	a. [医]已接种的, 种痘的, 接种过疫菌的	v. 给…接种疫苗( vaccinate的过去式和过去分词 ); 注射疫苗, 接种疫苗
+vaccinates	6	ˈvæksəˌneɪts	v. 给…接种疫苗( vaccinate的第三人称单数 ); 注射疫苗, 接种疫苗
+vaccinating	6	ˈvæksəˌneɪtɪŋ	v. 给…接种疫苗( vaccinate的现在分词 ); 注射疫苗, 接种疫苗
 vaccination	6	.væksi'neiʃәn	n. 接种疫苗, 种痘	[医] 接种; 种痘
 vaccinationist	10	,væksi'neiʃənist	n. 赞成接种疫苗者
-vaccinations	10	ˌvæksəˈneɪʃənz	n. <医>种痘, 接种( vaccination的复数形式 ); 牛痘疤
+vaccinations	6	ˌvæksəˈneɪʃənz	n. <医>种痘, 接种( vaccination的复数形式 ); 牛痘疤
 vaccinator	10	'væksineitә(r)	n. 接种员	[医] 接种员; 种痘器
 vaccine	4	'væksi:n	n. 牛痘苗, 疫苗	a. 疫苗的, 牛痘的
-vaccines	10	vækˈsi:nz	n. 疫苗, 痘苗( vaccine的复数形式 )
+vaccines	4	vækˈsi:nz	n. 疫苗, 痘苗( vaccine的复数形式 )
 vaccinia	9	væk'siniә	n. 牛痘	[医] 牛痘
 vaccinology	10	væksɪ'nɒlədʒɪ	n. 疫苗（接种）学
 vaccinotherapy	10	,væksinәu'θerәpi	n. 接种疫苗疗法, 菌苗疗法
 vacherin	10	vɑ:ʃ'ræŋ	<法>n.夹心蛋糕(用掼奶油、冰淇淋、水果等作馅的一种甜食)
 vacillant	10	'væsilәnt	游移的, 摇摆不定的, 犹豫不决的
 vacillate	7	'væsileit	vi. 游移不定, 踌躇, 犹豫, 摇摆
-vacillated	10	ˈvæsəˌleɪtid	v. 摇摆( vacillate的过去式和过去分词 ); 振荡; 波动; 犹豫
-vacillates	10	ˈvæsəˌleɪts	n. 摇摆( vacillate的名词复数 ); 振荡; 波动; 犹豫	v. 摇摆( vacillate的第三人称单数 ); 振荡; 波动; 犹豫
-vacillating	9	'væsileitiŋ	a. 犹豫的, 踌躇的
+vacillated	7	ˈvæsəˌleɪtid	v. 摇摆( vacillate的过去式和过去分词 ); 振荡; 波动; 犹豫
+vacillates	7	ˈvæsəˌleɪts	n. 摇摆( vacillate的名词复数 ); 振荡; 波动; 犹豫	v. 摇摆( vacillate的第三人称单数 ); 振荡; 波动; 犹豫
+vacillating	7	'væsileitiŋ	a. 犹豫的, 踌躇的
 vacillatingly	10	ˊvæsileitiŋli	adv. 犹豫地
 vacillation	8	.væsi'leiʃәn	n. 游移不定, 踌躇, 不果断
-vacs	10	'væks	abbr. vacuum cleaners 真空清洗器	n. 休假( vac的复数形式 )
+vacs	8	'væks	abbr. vacuum cleaners 真空清洗器	n. 休假( vac的复数形式 )
 vacua	10	'vækjuә	n. 真空, 真空状态, 真空度, 空洞, 真空装置, 真空吸尘器, 空虚
 vacual	10	'vækjuәl	真空的, 近于真空的
 vacuate	10	'vækjueit	在...中造成真空
@@ -72,7 +72,7 @@ vacuum bag	4	ˈvækjuəm bæɡ	真空袋
 vacuum bottle	4		热水瓶
 vacuum brake	4		真空闸
 vacuum cleaner	4		真空吸尘器	[化] 真空除尘器; 真空吸尘器
-vacuum packed	5		真空包装
+vacuum packed	4		真空包装
 vacuum pan	4	ˈvækjuəm pæn	真空盘
 vacuum-assisted	10	'vækjʊəməs'ɪstɪd	真空加力的
 vacuum-clean	10	'vækjʊəm'klɪn	用真空吸尘器打扫
@@ -93,9 +93,9 @@ vagabondage	10	'væ^әbɔndidʒ	n. 流浪, 流浪习惯, 流浪生活	[医] 漂�
 vagabondish	10	'væɡəbɒndɪʃ	流浪者
 vagabondism	10	'væɡəbɒndɪzəm	n. 流浪, 流浪生活
 vagabondize	10	'væ^әbɔndaiz	v. 流浪,漂泊,漫游
-vagabonds	10	ˈvægəˌbɔndz	n. 流浪者, 游手好闲者( vagabond的复数形式 )
+vagabonds	7	ˈvægəˌbɔndz	n. 流浪者, 游手好闲者( vagabond的复数形式 )
 vagal	9	'vei^l	a. 迷走神经	[医] 迷走神经的
-vagaries	7	ˈveɪgəriz	n. 奇想( vagary的名词复数 ); 异想天开; 异常行为; 难以预测的情况
+vagaries	6	ˈveɪgəriz	n. 奇想( vagary的名词复数 ); 异想天开; 异常行为; 难以预测的情况
 vagarious	10	vә'gєәriәs	a. 异想天开的, 越出常规的, 奇特的, 心气不定的
 vagary	6	'veigәri	n. 狂想, 奇特行为, 奇想
 vagger	10	væɡ	n. [口语]；流浪者；游民	vt. 以流浪罪逮捕：
@@ -114,7 +114,7 @@ vagotomy	8	vei'^ɔtәmi	[医] 迷走神经切断术
 vagotropic	10	,vei^әu'trɔpik	a. [生理](药物等)向迷走神经的,作用于迷走神经的
 vagrancy	8	'veigrәnsi	n. 漂泊, 流浪, 神思恍惚	[法] 流氓, 无赖
 vagrant	7	'veigrәnt	n. 流浪汉, 漂泊者, 无赖	a. 漂泊的, 流浪的, 游荡的
-vagrants	10	'veɪɡrənts	n. 流浪者( vagrant的复数形式 ); <律>无业游民; 乞丐; 无赖
+vagrants	7	'veɪɡrənts	n. 流浪者( vagrant的复数形式 ); <律>无业游民; 乞丐; 无赖
 vagrom	10	'vei^rәm	a. 流浪的, 漂泊的
 vague	4	veig	a. 含糊的, 不清楚的, 茫然的
 vaguely	4	'veigli	adv. 含糊地, 暧昧地
@@ -128,7 +128,7 @@ vahine	10	vɑ:'hi:nei	n. 中太平洋波利尼西亚
 vail	9	veil	vi. 降下；脱帽；有利
 vailer	10	veɪl	vt. 使下降, 使低落, 使低垂：；[古语]脱下(帽子等, 表示敬意)	vi. 降低, 低垂；脱帽(致敬)
 vain	5	vein	a. 无价值的, 徒然的, 空虚的, 自负的, 愚蠢的
-vainer	10	veinə	a. 自负的( vain的比较级 ); 爱慕虚荣的; 徒劳的; 无用的
+vainer	5	veinə	a. 自负的( vain的比较级 ); 爱慕虚荣的; 徒劳的; 无用的
 vainglorious	9	.vein'glɒ:riәs	a. 自以为了不起的, 自负的, 虚荣心强的
 vainglory	10	vein'^lɔ:ri	n. 自负, 极度的虚荣心
 vainly	7	'veinli	adv. 枉然地, 无益地, 徒然
@@ -140,26 +140,26 @@ vakit	10	'vɑ:kɪt	安哥拉山羊春毛
 val	5	væl	[化] 缬氨酸
 valacidin	10	vælә'sidin	瓦拉杀菌素
 valance	8	'vælәns	n. 短帷幔, 窗帘上端的短幔
-valances	10	ˈvælənsiz	n. （床架、窗户上部的）短帷幔( valance的复数形式 )
+valances	8	ˈvælənsiz	n. （床架、窗户上部的）短帷幔( valance的复数形式 )
 valancing	10	'væl(ə)ns	n. (床沿、桌沿等的)短帷幔；挂布；(窗帘上部的)装饰性短幔
 valbellite	10	væl'belait	闪苏橄榄岩
 valdez	8	væl'di:z	瓦尔迪兹[美国阿拉斯加州南部港市]
 vale	5	veil	n. 谷, 溪谷, 告别	interj. 再见
 valediction	9	.væli'dikʃәn	n. 告别, 告别辞
-valedictions	10	,vælɪ'dɪkʃən	n. 告别演说；告别词
+valedictions	9	,vælɪ'dɪkʃən	n. 告别演说；告别词
 valedictorian	7	,vælidik'tɔ:riәn	n. 致告别辞者,告别演说者
 valedictories	10	ˌvæliˈdiktəriz	n. （尤在正式场合）告别的, 告辞的( valedictory的名词复数 )
 valedictory	8	.væli'diktәri	a. 告别的	n. 告别辞
 valence	7	'veilәns	n. 原子价	[化] 化合价; 原子价
-valences	10	'veɪl(ə)ns	n. [化学] 价；[化学] 原子价；[化学] 化合价；效价	n. (Valence)人名；(法)瓦朗斯
+valences	7	'veɪl(ə)ns	n. [化学] 价；[化学] 原子价；[化学] 化合价；效价	n. (Valence)人名；(法)瓦朗斯
 valencia	7	vә'lenʃiә	巴伦西亚(①西班牙港市 ②委内瑞拉城市)
-valencies	10	ˈveilənsiz	n. 价, 化合价( valency的名词复数 )
+valencies	9	ˈveilənsiz	n. 价, 化合价( valency的名词复数 )
 valency	9	'veilәnsi	[化] 化合价	[医] 效价; 价(化合价,原子价)
 valentia	10	'vælәntiә	棉毛丝交织格子织物
 valentin	8		n. 瓦伦汀（男子名）
 valentina	9	,vælәn'ti:nә	n. 瓦伦蒂娜(f.)
 valentine	6	'vælәntain	n. 情人, 情人节礼物
-valentines	10	ˈvælənˌtaɪnz	n. 情人, 心爱的人( valentine的复数形式 ); 在情人节（二月十四日）赠送给情人的礼物（或情人卡）
+valentines	6	ˈvælənˌtaɪnz	n. 情人, 心爱的人( valentine的复数形式 ); 在情人节（二月十四日）赠送给情人的礼物（或情人卡）
 valentino	9	,vælən'ti:nəu	n. （意）瓦伦蒂诺（姓氏）；华伦天奴（品牌名）
 valera	9		n. (Valera)人名；(英、爱、意)瓦莱拉；(西)巴莱拉
 valeral	10	'vælәrәl	戊醛
@@ -180,13 +180,13 @@ valerolactam	10	vælәrәu'læktәm	戊内酰胺
 valerolactone	10	vә,li:әu'læktәun	戊内酯
 valery	8		瓦莱丽（人名）
 valeryl	10	'vælә,ril	戊酰
-vales	10	veɪlz	n. 谷, 山谷( vale的复数形式 )
+vales	5	veɪlz	n. 谷, 山谷( vale的复数形式 )	n. 谷, 溪谷, 告别	interj. 再见
 valet	6	'vælit	n. 贴身男仆	vt. 伺候
 valeta	10	vә'li:tә	n. 维莱特舞厅舞
 valete	9		n. (Valete)人名；(意)瓦莱特
-valeted	10	ˈvælɪtid	v. 做贴身男仆( valet的过去式和过去分词 ); 为…管理衣物, 替…洗熨衣服; 伺候, 服侍; 清洗（汽车）
-valeting	10	ˈvælɪtɪŋ	v. 做贴身男仆( valet的现在分词 ); 为…管理衣物, 替…洗熨衣服; 伺候, 服侍; 清洗（汽车）
-valets	10	ˈvælɪts	n. 男子的贴身男仆( valet的名词复数 ); （旅馆中洗熨衣服的）侍者; 伺候客人停车、用车的人; 衣帽架	v. 做贴身男仆( valet的第三人称单数 ); 为…管理衣物, 替…洗熨衣服; 伺候, 服侍; 清洗（汽车）
+valeted	9	ˈvælɪtid	v. 做贴身男仆( valet的过去式和过去分词 ); 为…管理衣物, 替…洗熨衣服; 伺候, 服侍; 清洗（汽车）
+valeting	9	ˈvælɪtɪŋ	v. 做贴身男仆( valet的现在分词 ); 为…管理衣物, 替…洗熨衣服; 伺候, 服侍; 清洗（汽车）
+valets	6	ˈvælɪts	n. 男子的贴身男仆( valet的名词复数 ); （旅馆中洗熨衣服的）侍者; 伺候客人停车、用车的人; 衣帽架	v. 做贴身男仆( valet的第三人称单数 ); 为…管理衣物, 替…洗熨衣服; 伺候, 服侍; 清洗（汽车）
 valetudinarian	8	'væli,tju:di'neәriәn	a. 有病的, 虚弱的, 过分担心健康的	n. 病弱的人, 过分担心健康的人
 valetudinary	10	,væli'tju:dinәri	a. 有病的, 虚弱的	n. 体弱多病的人
 valevene	10	'vælәvi:n	戊烯
@@ -201,9 +201,9 @@ valida	10	'vælidә	n. 有效霉素
 validacin	10	'vælidәsin	有效霉素
 validamycin	10	vælidә'maisin	有效霉素
 validate	5	'vælideit	vt. 使有效, 使生效, 确认, 证实, 验证	[计] 验证
-validated	8		a. 经过验证的
-validates	10	ˈvælɪˌdeɪts	v. 证实( validate的第三人称单数 ); 确证; 使生效; 使有法律效力
-validating	9		n. 确认
+validated	5		a. 经过验证的
+validates	5	ˈvælɪˌdeɪts	v. 证实( validate的第三人称单数 ); 确证; 使生效; 使有法律效力
+validating	5		n. 确认
 validation	5	.væli'deiʃәn	n. 批准, 确认	[计] 证实, 检验
 validator	10	'vɑlɪˌdeɪtə	n. 验证器
 validity	4	vә'liditi	n. 有效性, 正确性	[计] 有效性
@@ -211,7 +211,7 @@ validly	8	'vælidli	adv. 有根据地, 正当地, 有效验地
 validol	10	'vælidɔl	(=menthyl valerate)戊酸酯
 valinemia	10	,væli'ni:miә	缬氨酸血症
 valise	7	vә'li:z, -li:s	n. 旅行袋, 小旅行皮包, 兵士的背囊
-valises	10	vəˈli:siz	n. <美>旅行小皮包, 旅行袋( valise的复数形式 )
+valises	7	vəˈli:siz	n. <美>旅行小皮包, 旅行袋( valise的复数形式 )
 valium	7	'væliәm	[化] 地西泮; 安定
 valkyrie	9	væl'kiәri	n. （北欧神话中奥丁神的婢女之一）瓦尔基里
 valla	10	'vælә	n. 眉毛
@@ -225,7 +225,7 @@ vallevarite	10	vә'levәrait	反纹二长岩
 valley	2	'væli	n. 山谷, 溪谷, 流域, 凹地	[医] 谷
 valley forge	4		福吉谷
 valley girl	2		山谷女郎（电影名）
-valleys	10	ˈvæliz	n. 山谷( valley的名词复数 ); 流域; 溪谷
+valleys	2	ˈvæliz	n. 山谷( valley的名词复数 ); 流域; 溪谷
 vallicule	10	'vælikju:l	褶间凹
 vallis	10	'vælis	小脑谷
 valloni	10	'vælәni	[意]狭长海湾
@@ -254,7 +254,7 @@ valuate	10	'væljueit	vt. 对…作估价
 valuated	10	ˈvæljueitid	v. 对…作估价, 对…作评价( valuate的过去式 )
 valuating	10	ˈvæljueitɪŋ	v. 对…作估价, 对…作评价( valuate的现在分词 )
 valuation	4	.vælju'eiʃәn	n. 评价, 估价, 价值判断	[经] 估价, 计价, 评价
-valuations	10	ˌvælju:ˈeɪʃənz	n. 估价( valuation的复数形式 ); 估定的价格; 定价; 评价
+valuations	4	ˌvælju:ˈeɪʃənz	n. 估价( valuation的复数形式 ); 估定的价格; 定价; 评价
 valuative	10	'væljjәtiv	a. (可)估价的, (可)评价的
 valuator	10	'væljueit	n. 评价者, 估价者	[计] 赋值设备
 value	1	'vælju:	n. 价值, 价格, 购买力, 评价, 估价, 计算结果	vt. 评价, 估价, 重视	[计] 计算结果
@@ -266,11 +266,11 @@ value oneself upon	5		自夸
 value orientation	3	ˈvælju ˌɔ:rienˈteiʃən	n. 价值取向
 value-added	10	'vælju: 'ædɪd	n. 增值
 value-laden	10	ˈvælju ˈleɪdn	价值负载
-valued	6	'vælju:d	a. 经估价的, 贵重的, 受尊重的	[法] 受尊重的, 受重视的, 贵重的
+valued	1	'vælju:d	a. 经估价的, 贵重的, 受尊重的	[法] 受尊重的, 受重视的, 贵重的
 valueless	7	'væljulis	a. 无价值的, 不值钱的	[法] 无价值的
 valuer	7	'vælju:ә	n. 评价者, 定价员	[经] 估价者
-valuers	10	ˈvæljuəz	n. 评价者, 价格核定人, 森林地估测者( valuer的复数形式 )
-valuing	9	ˈvæljuɪŋ	v. 估价( value的现在分词 ); 重视; 给…定价; 评价
+valuers	7	ˈvæljuəz	n. 评价者, 价格核定人, 森林地估测者( valuer的复数形式 )
+valuing	1	ˈvæljuɪŋ	v. 估价( value的现在分词 ); 重视; 给…定价; 评价
 valuta	10	vә'lu:tә	n. 币值, 汇率值
 valval	10	'vælvәl	a. 有阀门的
 valvar	10	'vælvә(r)	a. 有阀门的
@@ -289,15 +289,15 @@ vamoose	10	vә'mu:s	v. 匆匆离开
 vamose	10	væ'məʊz	v. 突然离去, 跑走
 vamp	8	væmp	n. 鞋面, 荡妇	vt. 修补, 拼凑, 捏造, 勾引(男子)	vi. 即席伴奏, 勾引男子
 vamper	10	'væmpә	n. 补靴者, 即席伴奏者
-vamping	10	væmp	vt. 修补；拼凑	vi. 即席伴奏	n. 鞋面；荡妇
+vamping	8	væmp	vt. 修补；拼凑	vi. 即席伴奏	n. 鞋面；荡妇
 vampire	5	'væmpaiә	n. 吸血鬼	[医] 吸血蝙蝠
 vampire ass	5		形容臀部非常性感、令人想咬一口（俚）
 vampire bat	5		吸血蝠
-vampires	10	ˈvæmˌpaɪəz	n. 吸血鬼( vampire的复数形式 ); 吸血蝠; 高利贷者; （舞台上的）活板门
+vampires	5	ˈvæmˌpaɪəz	n. 吸血鬼( vampire的复数形式 ); 吸血蝠; 高利贷者; （舞台上的）活板门
 vampiric	9	'væmprɪk	a. （似）吸血鬼的
 vampirism	9	'væmpaiәrizәm	n. 勾引, 诱惑, 吮人膏血, 勒索钱财
 vamplate	10	'væmpleit	n. ( 古代骑士使用的长矛柄上的) 铁片护手
-vamps	10	væmps	abbr. vampires 吸血鬼	n. 鞋面( vamp的名词复数 ); 即席伴奏; 补片; 利用色相勒索男子的女子
+vamps	8	væmps	abbr. vampires 吸血鬼	n. 鞋面( vamp的名词复数 ); 即席伴奏; 补片; 利用色相勒索男子的女子
 vampy	9		吸血鬼风格的
 vamure	10	'væmuә	墙顶路
 van	3	væn	n. 货车, 篷车, 先锋, 前驱, 前卫	vt. 用货车搬运	[计] 增值网
@@ -322,14 +322,14 @@ vancomycin	8	,vænkә'maisin	[化] 万古霉素	[医] 万古霉素
 vancouver	6	væn'ku:vә	n. 温哥华（加拿大主要港市）
 vandal	6	'vændәl	n. 蓄意破坏者
 vandalise	7	'vændәlaiz	vt. 摧残(文化), 破坏(公共财产), 故意破坏
-vandalised	9	'vændəlaiz	vt. （英）破坏（等于vandalize）
+vandalised	7	'vændəlaiz	vt. （英）破坏（等于vandalize）
 vandalism	6	'vændәlizm	n. 故意毁坏文物的行为, 破坏他人财产的行为
 vandalization	10	,vændәlai'zeiʃәn	对文化、艺术的摧残
 vandalize	7	'vændәlaiz	vt. 肆意破坏	[法] 摧残文化, 破坏财产
-vandalized	9	ˈvændlˌaɪzd	v. 肆意破坏（尤指公共财产）( vandalize的过去式和过去分词 )
-vandalizes	10	ˈvændlˌaɪziz	v. 肆意破坏（尤指公共财产）( vandalize的第三人称单数 )
-vandalizing	10	ˈvændlˌaɪzɪŋ	v. 肆意破坏（尤指公共财产）( vandalize的现在分词 )
-vandals	10	ˈvændəlz	n. 故意毁坏文物者, 破坏他人财产者( vandal的复数形式 )
+vandalized	7	ˈvændlˌaɪzd	v. 肆意破坏（尤指公共财产）( vandalize的过去式和过去分词 )
+vandalizes	7	ˈvændlˌaɪziz	v. 肆意破坏（尤指公共财产）( vandalize的第三人称单数 )
+vandalizing	7	ˈvændlˌaɪzɪŋ	v. 肆意破坏（尤指公共财产）( vandalize的现在分词 )
+vandals	6	ˈvændəlz	n. 故意毁坏文物者, 破坏他人财产者( vandal的复数形式 )
 vandenbrandeite	10	,vændәn'brændi,ait	绿铀矿, 水铀铜矿
 vander	9		n. 超机动员（桂正和创作的短篇动漫作品）；范德（男子名）
 vanderbilt	10	'vændəbilt	n. 范德比尔特（姓氏）
@@ -367,12 +367,12 @@ vanish	3	'væniʃ	vi. 消失, 不见, 成为零
 vanish away	3		消失,化为乌有,不见踪影
 vanish from	3		从…消失
 vanish into smoke	3		烟消云散
-vanished	7		n. 销声匿迹, 无影无踪（美国电视连续剧剧名）
-vanishes	10	ˈvæniʃiz	v. 消失( vanish的第三人称单数 ); 突然不见; 不复存在; 绝迹
-vanishing	6	'væniʃiŋ	a. 消没的
+vanished	3		n. 销声匿迹, 无影无踪（美国电视连续剧剧名）
+vanishes	3	ˈvæniʃiz	v. 消失( vanish的第三人称单数 ); 突然不见; 不复存在; 绝迹
+vanishing	3	'væniʃiŋ	a. 消没的
 vanishingly	8	'væniʃiŋli	adv. 消遁似地,难以察觉地
 vanishment	10	'vænɪʃmənt	n. 消失
-vanities	10	ˈvænitiz	n. 空虚( vanity的名词复数 ); 自负; 自负的行为; （尤指与其他重大事物相比）渺小
+vanities	5	ˈvænitiz	n. 空虚( vanity的名词复数 ); 自负; 自负的行为; （尤指与其他重大事物相比）渺小
 vanitory	10	'vænitәri	n. (浴室内的)组合式梳妆台
 vanity	5	'væniti	n. 虚荣心, 虚无, 自负, 空虚, 时髦的小摆饰
 vanload	9	væn'ləʊd	货车, 货车运载量
@@ -386,8 +386,8 @@ vanpool	10	'vænpu:l	n. 上下班交通车合用小组
 vanpooling	10	'vænpu:l	n. 上下班交通车合用小组；中型客运共乘
 vanquish	7	'væŋkwiʃ	vt. 打败, 征服, 克服	[法] 征服, 战胜, 击败
 vanquished	7		a. 被征服的
-vanquishes	10	ˈvæŋkwɪʃiz	v. <文>征服( vanquish的第三人称单数 ); 战胜; 克服; 抑制
-vanquishing	10	ˈvæŋkwɪʃɪŋ	v. <文>征服( vanquish的现在分词 ); 战胜; 克服; 抑制
+vanquishes	7	ˈvæŋkwɪʃiz	v. <文>征服( vanquish的第三人称单数 ); 战胜; 克服; 抑制
+vanquishing	7	ˈvæŋkwɪʃɪŋ	v. <文>征服( vanquish的现在分词 ); 战胜; 克服; 抑制
 vanquishment	10	'væŋkwɪʃmənt	征服, 击败
 vantage	5	'væntidʒ	n. 优势, 有利情况
 vantage point	5	ˈvɑ:ntɪdʒ pɔɪnt	n. 有利位置, 优越地位, 优势
@@ -419,13 +419,13 @@ vaporiser	10	'veipәraizә(r)	n. <主英>=vaporizer
 vaporish	10	'veipәriʃ	a. 似蒸气的, 多蒸气的, 忧郁症的, 易忧郁的, 精神不快的	[医] 忧郁病的
 vaporization	9	.veipәrai'zeiʃәn	n. 蒸发, 汽化	[化] 汽化
 vaporize	7	'veipәraiz	v. (使)蒸发
-vaporized	9	ˈveɪpəˌraɪzd	v. （使）蒸发, （使）汽化( vaporize的过去式和过去分词 ); 说大话, 自吹自擂
+vaporized	7	ˈveɪpəˌraɪzd	v. （使）蒸发, （使）汽化( vaporize的过去式和过去分词 ); 说大话, 自吹自擂
 vaporizer	9	'veipәraizә	n. 汽化器, 蒸馏器, 喷雾器	[化] 气化室; 蒸发器
-vaporizes	10	ˈveɪpəˌraɪziz	v. （使）蒸发, （使）汽化( vaporize的第三人称单数 ); 说大话, 自吹自擂
-vaporizing	10	ˈveɪpəˌraɪzɪŋ	v. （使）蒸发, （使）汽化( vaporize的现在分词 ); 说大话, 自吹自擂
+vaporizes	7	ˈveɪpəˌraɪziz	v. （使）蒸发, （使）汽化( vaporize的第三人称单数 ); 说大话, 自吹自擂
+vaporizing	7	ˈveɪpəˌraɪzɪŋ	v. （使）蒸发, （使）汽化( vaporize的现在分词 ); 说大话, 自吹自擂
 vaporose	10	'veipəraiz	vt. 汽化
 vaporous	8	'veipәrәs	a. 雾的, 蒸气的, 雾状的, 多蒸气的, 有雾的, 无实际内容的, 空想的, 浮夸的
-vapors	10	ˈveipəz	n. 水汽, 水蒸气, 无实质之物( vapor的复数形式 ); 自夸者; 幻想 [药]吸入剂 [古]忧郁（症）	v. 自夸, （使）蒸发( vapor的第三人称单数 )
+vapors	5	ˈveipəz	n. 水汽, 水蒸气, 无实质之物( vapor的复数形式 ); 自夸者; 幻想 [药]吸入剂 [古]忧郁（症）	v. 自夸, （使）蒸发( vapor的第三人称单数 )
 vaporus	10	'veipәrәs	凝结曲线
 vapory	10	'veipәri	a. 含蒸汽的, 烟雾弥漫的, 模糊的, 朦胧的
 vapour	5	'veipә	n. 汽, 蒸气	vi. 蒸发, 吹牛	vt. 使蒸发, 使汽化
@@ -434,11 +434,11 @@ vapour density	5	ˈveipə ˈdensiti	蒸汽密度
 vapour hood	5		n. 蒸汽罩
 vapour lock	5	ˈveipə lɔk	蒸汽汽塞; 汽封
 vapour trail	5	ˈveipə treil	n. （飞机、火箭或导弹的）雾化尾迹, 拉烟
-vapouring	10	'veipәriŋ	夸口的言谈, 傲慢的态度, 无节制的举动, 蒸发的,似蒸气的
+vapouring	5	'veipәriŋ	夸口的言谈, 傲慢的态度, 无节制的举动, 蒸发的,似蒸气的
 vapourise	10	veɪ'pəraɪz	蒸发
 vapouriser	10	veɪpə'raɪzə	蒸发器
 vapourous	10	ˌveɪpə'rəs	蒸汽饱和
-vapours	10	'veɪpəz	n. 潮气, 水汽( vapour的复数形式 ); 蒸汽
+vapours	5	'veɪpəz	n. 潮气, 水汽( vapour的复数形式 ); 蒸汽
 vapoury	10	'veipәri	a. 蒸汽的, 含蒸汽的, 模糊的
 vaquero	8	væ'keәrәu	n. 牧者, 放牛者,牧童
 var	7	vɑ:(r)	[计] 增值二手商
@@ -460,9 +460,9 @@ variableness	10	'vεəriəbl	n. variable（易变的, 多变的, 变化无常的
 variably	9	'vєәriәbli	adv. 易变地, 不定地, 能变地
 variacyclomycin	10	,veәriә,saiklәu'maisin	变环霉素
 variance	4	'vєәriәns	n. 不一致, 变化, 变异, 分歧, 不和	[化] 方差; 变种
-variances	10	'veərɪənsɪz	n. 变化( variance的复数形式 ); 不和; 差异; <数>方差
+variances	4	'veərɪənsɪz	n. 变化( variance的复数形式 ); 不和; 差异; <数>方差
 variant	4	'vєәriәnt	n. 变体, 异体	a. 不同的, 有差别的	[计] 变体型
-variants	10	ˈveəri:ənts	n. 变体( variant的复数形式 ); 变种; 变型; （词等的）变体
+variants	4	ˈveəri:ənts	n. 变体( variant的复数形式 ); 变种; 变型; （词等的）变体
 variate	9	'veәriit	n. 变量
 variation	2	.vєәri'eiʃәn	n. 变更, 变化, 变种, 变奏	[医] 变异, 变易; 变度
 variational	10	.vєәri'eiʃәnl	a. 变异的
@@ -482,17 +482,17 @@ varicosity	10	.væri'kɒsiti	n. 静脉曲张	[医] 静脉曲张; 静脉曲张状
 varicula	10	vә'rikjulә	结膜静脉曲张
 varidase	10	'veәri,deis	伐里德酶, 双链酶, 链激酶-链道酶
 variecolin	10	veәri'ekәlin	变色曲菌素
-varied	4	'vєәrid	a. 不同的, 杂色的, 各式各样的	[法] 不同的, 种种的, 变化的
+varied	2	'vєәrid	a. 不同的, 杂色的, 各式各样的	[法] 不同的, 种种的, 变化的
 variedly	10	ˊvєәridli	adv. 种种地;改变地
 variedness	10	ˊvєәridnis	n. 种种;变化;杂色
 variegate	8	'vєәrigeit	vt. 使成斑驳, 使多样化
 variegated	7	'vєәrigeitid	a. 杂色的, 斑驳的, 富于变化的	[医] 杂色的, 斑驳的
-variegates	10	ˈvɛəriɡeits	v. 使成斑驳, 使多样化( variegate的第三人称单数 )
-variegating	10	ˈvɛəriɡeitɪŋ	v. 使成斑驳, 使多样化( variegate的现在分词 )
+variegates	8	ˈvɛəriɡeits	v. 使成斑驳, 使多样化( variegate的第三人称单数 )
+variegating	8	ˈvɛəriɡeitɪŋ	v. 使成斑驳, 使多样化( variegate的现在分词 )
 variegation	9	.vєәri'geiʃәn	n. 斑驳, 彩色, 杂色, 多种多样
 varier	10	'veәriә; 'vær-	n. 变化的人(或事物)
 varietal	8	vә'raiәtl	a. (生物)品种的, 变化的, 多种的, 变种的
-varieties	10	vəˈraiətiz	n. 种种( variety的名词复数 ); 品种; 变化; （基于遗传差异的）变种
+varieties	1	vəˈraiətiz	n. 种种( variety的名词复数 ); 品种; 变化; （基于遗传差异的）变种
 varietist	10	vә'raiәtist	n. (习性等方面)与常人不同的人, 有怪癖的人
 variety	1	vә'raiәti	n. 多样, 种类, 变种, 杂耍	[化] 变种
 variety house	1		杂耍剧场
@@ -548,13 +548,13 @@ varlet	10	'vɑ:lit	n. 下贱人, 恶棍
 varletry	10	'vɑ:litri	[古]仆从
 varley	8	'vɑ:li	loop[电]华莱回路(一种用电桥比较电阻和测定故障位置的装置)
 varmint	8	'vɑ:mint	n. 害虫, 流氓, 恶棍
-varmints	10	'vɑːmɪnt	n. 流氓；恶棍；淘气鬼；可耻的人
+varmints	8	'vɑːmɪnt	n. 流氓；恶棍；淘气鬼；可耻的人
 varna	9	'vɑ:nә	瓦尔纳[保加利亚东北部港市]
 varney	9		n. (Varney)人名；(法)瓦尔内；(英)瓦尼
 varnish	6	'vɑ:niʃ	n. 清漆, 虚饰, 光泽的表面	vt. 粉饰, 涂清漆于, 装饰, 使有光泽
-varnished	8	'vɑ:rnɪʃt	a. 浸渍过的, 涂漆的	v. 在（某物）上涂清漆( varnish的过去式和过去分词 )
-varnishes	10	ˈvɑ:niʃiz	n. 清漆的面（尤指木器或金属制品上的）( varnish的名词复数 ); 光泽面; 罩光漆	v. 在（某物）上涂清漆( varnish的第三人称单数 )
-varnishing	10	'vɑ:nɪʃɪŋ	v. 在（某物）上涂清漆( varnish的现在分词 )
+varnished	6	'vɑ:rnɪʃt	a. 浸渍过的, 涂漆的	v. 在（某物）上涂清漆( varnish的过去式和过去分词 )
+varnishes	6	ˈvɑ:niʃiz	n. 清漆的面（尤指木器或金属制品上的）( varnish的名词复数 ); 光泽面; 罩光漆	v. 在（某物）上涂清漆( varnish的第三人称单数 )
+varnishing	6	'vɑ:nɪʃɪŋ	v. 在（某物）上涂清漆( varnish的现在分词 )
 varnishy	10	vɑ:nɪ'ʃɪ	清漆的, 与清漆有关的或类似清漆的
 varnolene	10	'vɑ:nәli:n	一种温和的溶剂, 在油画中用作稀释剂
 varnsingite	10	'vɑ:nsin,^ait	钠长榍伟晶岩
@@ -570,9 +570,9 @@ vary	2	'vєәri	vt. 改变, 使多样化	vi. 变化, 有不同, 违反
 vary according to	2		随…而变化
 vary from	2	ˈvɛəri frɔm	不同
 vary with	2		随...而变化
-varying	4		[计] 改变
+varying	2		[计] 改变
 varying hare	5		变色兔
-vas	8	væs	[医] 管, 脉管
+vas	7	væs	[医] 管, 脉管
 vasal	10	'veisәl	a. 血管的, 管的	[医] 管的, 脉管的
 vascellum	10	vә'selәm	(=vessel)血管
 vasco	8		n. 瓦斯科（男子名）	abbr. 美国钨钒高速工具钢公司（Vanadium Alloy Steel Company）
@@ -586,7 +586,7 @@ vasculitis	9	,væskjj'laitis	[医] 结节性脉管炎
 vasculotoxic	10	,væskjjlәj'tɔksik	a. [生理]血管毒性的
 vasculum	10	'væskjulәm	n. 植物标本采集箱, 瓶状体	[医] 小管
 vase	4	veis	n. 花瓶, 瓶
-vasectomies	10	væˈsektəmiz	n. 输精管切除术( vasectomy的复数形式 )
+vasectomies	8	væˈsektəmiz	n. 输精管切除术( vasectomy的复数形式 )
 vasectomy	8	væ'sektәmi	n. 输精管切除术	[医] 输精管切除术
 vaseline	9	'væsili:n	n. 凡士林	[化] 凡士林
 vaselinum	10	'væsilinәm	凡士林, 软石脂
@@ -631,9 +631,9 @@ vassal	7	'væsәl	n. (封建时代的)封臣, 奴仆	a. 臣属的, 奴仆的
 vassalage	10	'væsәlidʒ	n. 家臣身份, 隶属
 vassalic	10	væ'sælik	a. 封臣(或家臣、臣属)的, 似封臣(或家臣、臣属)的
 vassalize	10	'væsәlaiz	vt.使成为附庸, 使成为仆人
-vassals	10	'væsəlz	n. 奴仆( vassal的复数形式 ); <史>（封建时代）诸侯; 从属者; 下属
+vassals	7	'væsəlz	n. 奴仆( vassal的复数形式 ); <史>（封建时代）诸侯; 从属者; 下属
 vast	2	vɑ:st	a. 巨大的, 广大的, 非常的, 大量的
-vaster	10	vɑ:stə	a. 巨大的( vast的比较级 ); 广大的; 广阔的; 大量的
+vaster	2	vɑ:stə	a. 巨大的( vast的比较级 ); 广大的; 广阔的; 大量的
 vastitude	10	'væstitju:d	n. 广大, 广漠无际, 广阔
 vastity	10	'vɑ:stiti, 'væstәti	广阔
 vastly	5	'vɑ:stli	adv. 广大地, 许多, 巨大
@@ -655,7 +655,7 @@ vaticinates	10	væˈtisineits	v. 预言, 预告( vaticinate的第三人称单数
 vaticinating	10	væˈtisineitɪŋ	v. 预言, 预告( vaticinate的现在分词 )
 vaticination	10	.vætisi'neiʃәn	n. 预言, 预告, 预报
 vatman	10	'vætmәn	捞纸工, 纸浆工人
-vats	10	'væts	abbr. varieties 变化, 多样性, 种类	n. （染色、酿造等用的）大桶( vat的复数形式 ); 大盆; 瓮; 缸
+vats	3	'væts	abbr. varieties 变化, 多样性, 种类	n. （染色、酿造等用的）大桶( vat的复数形式 ); 大盆; 瓮; 缸
 vatted	10	'vætted	vt. 把…盛入大桶（vat的过去式与过去分词形式）
 vatting	10	'vætiŋ	还原, 干缸, 养缸
 vatu	10	'veɪtu:	n. 瓦图（西南太平洋岛国瓦努阿图的货币单位）
@@ -668,18 +668,18 @@ vaughn	9	vɔ:n	n. 沃恩（姓氏）
 vault	5	vɒ:lt	n. 拱顶, 窖, 地下室, 撑竿跳, 穹窿	vt. 做成圆拱形, 撑竿跳过	vi. 成穹状弯曲, 跳跃
 vault of heaven	5	vɔ:lt ɔv ˈhevn	天穹
 vaultage	10	'vɔ:ltidʒ	具穹窿顶的地方
-vaulted	7	'vɒ:ltid	a. 有拱顶的, 圆顶的, 拱形的
+vaulted	5	'vɒ:ltid	a. 有拱顶的, 圆顶的, 拱形的
 vaulter	8		n. 撑竿跳者
-vaulting	8	'vɒ:ltiŋ	n. 拱形圆顶, 拱顶建筑, 跳跃	a. 跳跃的, 跳过的, 夸大的
+vaulting	5	'vɒ:ltiŋ	n. 拱形圆顶, 拱顶建筑, 跳跃	a. 跳跃的, 跳过的, 夸大的
 vaultkeeper	10	'vɔ:lt,ki:pә	胶片保管员
-vaults	10	vɔ:lts	n. 拱顶( vault的名词复数 ); 地下室; 撑物跳高; 墓穴
+vaults	5	vɔ:lts	n. 拱顶( vault的名词复数 ); 地下室; 撑物跳高; 墓穴
 vaunt	8	vɒ:nt	v. 自夸	n. 自吹自擂
 vaunt-courier	10	'vɔ:nt,kjriә(r),'vɑ:nt-	n. 先遣者, 先驱
 vaunted	7		a. 自夸的, 大肆吹嘘的, 自负的
 vauntful	10	'vɔ:ntfjl,'vɑ:nt-	a. 自夸的, 自负的
 vaunting	8	'vɒ:ntiŋ	a. 自吹自擂的, 吹嘘的, 傲慢的
 vauntingly	10	'vɒntɪŋlɪ	adv. 吹嘘地, 傲慢地
-vaunts	10	vɔ:nts	v. <文>吹嘘, 自夸( vaunt的第三人称单数 ); 吹牛, 自吹, 夸耀
+vaunts	8	vɔ:nts	v. <文>吹嘘, 自夸( vaunt的第三人称单数 ); 吹牛, 自吹, 夸耀
 vaunty	10	'vɔ:nti,'vɑ:nti	a. <苏格兰>自负的, 吹嘘的, 骄傲自大的
 vauqueline	10	'vɔ:kwili:n	马钱子碱
 vauquelinite	10	'vәukwili,nait	磷铬铜铅矿
@@ -733,15 +733,15 @@ veena	10	'vi:nә	n. 印度的七弦琴
 veeno	10	'vi:nәu	[美俚]酒, 葡萄酒
 veep	8	vi:p	(=Veepee, vice-president)(美国的)副总统
 veer	5	viә	vi. 转向	vt. 使转向	n. 转向
-veered	10	vɪəd	v. （尤指交通工具）改变方向或路线( veer的过去式和过去分词 ); （指谈话内容、人的行为或观点）突然改变; （指风） （
-veering	10	'viәriŋ	a. 犹豫的；改变的
-veers	10	vɪəz	v. （尤指交通工具）改变方向或路线( veer的第三人称单数 ); （指谈话内容、人的行为或观点）突然改变; （指风） （在北
+veered	5	vɪəd	v. （尤指交通工具）改变方向或路线( veer的过去式和过去分词 ); （指谈话内容、人的行为或观点）突然改变; （指风） （
+veering	5	'viәriŋ	a. 犹豫的；改变的
+veers	5	vɪəz	v. （尤指交通工具）改变方向或路线( veer的第三人称单数 ); （指谈话内容、人的行为或观点）突然改变; （指风） （在北
 veery	10	'viәri	n. 威尔逊鸫
 veetol	10	'vi:tɔl	(=VTOL)(飞机的)垂直起落
 veg	7	vedʒ	n. 蔬菜
 vega	8	'vi:^ә	n. [天]织女星
 vegan	7	'vegәn	n. 严格的素食主义者	[医] 绝对素食者
-vegans	10	ˈvedʒənz	n. 纯素主义者（既不吃也不用任何动物产品, 如蛋、丝绸、皮革）( vegan的复数形式 )
+vegans	7	ˈvedʒənz	n. 纯素主义者（既不吃也不用任何动物产品, 如蛋、丝绸、皮革）( vegan的复数形式 )
 vegas	6		n. 维加斯
 vegasite	10	'vei^ә,sait	黄铅铁矾
 vegetable	2	'vedʒәtәbl	n. 蔬菜, 植物, 无精打采之人	a. 蔬菜的, 植物的
@@ -766,11 +766,11 @@ vegetal	8	'vedʒitl	a. 植物的, 植物性的, 有关植物生长的	[医] 植�
 vegetant	10	'vedʒitәnt	促使生长旺盛的, 促使强壮的
 vegetarian	5	.vedʒi'tєәriәn	n. 素食者, 食草动物	a. 素食的
 vegetarianism	8	vedʒi'teәriәniz(ә)m	n. 素食主义	[医] 素食主义
-vegetarians	10	ˌvedʒɪˈteəri:ənz	n. 吃素的人( vegetarian的复数形式 ); 素食者; 素食主义者; 食草动物
+vegetarians	5	ˌvedʒɪˈteəri:ənz	n. 吃素的人( vegetarian的复数形式 ); 素食者; 素食主义者; 食草动物
 vegetate	8	'vedʒiteit	vi. 植物似地生长, 过呆板单调的生活, 无所事事地生活, (赘疣)生长, 长大
-vegetated	9	ˈvedʒəteɪtɪd	v. 过单调呆板的生活( vegetate的过去式和过去分词 ); 植物似地生长; <医>（瘤、疣等）长大
-vegetates	10	ˈvedʒɪˌteɪts	v. 过单调呆板的生活( vegetate的第三人称单数 ); 植物似地生长; <医>（瘤、疣等）长大
-vegetating	10	ˈvedʒɪˌteɪtɪŋ	v. 过单调呆板的生活( vegetate的现在分词 ); 植物似地生长; <医>（瘤、疣等）长大
+vegetated	8	ˈvedʒəteɪtɪd	v. 过单调呆板的生活( vegetate的过去式和过去分词 ); 植物似地生长; <医>（瘤、疣等）长大
+vegetates	8	ˈvedʒɪˌteɪts	v. 过单调呆板的生活( vegetate的第三人称单数 ); 植物似地生长; <医>（瘤、疣等）长大
+vegetating	8	ˈvedʒɪˌteɪtɪŋ	v. 过单调呆板的生活( vegetate的现在分词 ); 植物似地生长; <医>（瘤、疣等）长大
 vegetation	4	.vedʒi'teiʃәn	n. 植物	[医] 贽生物, 贽疣, 增殖体; 生长, 增殖
 vegetative	7	'vedʒitәtiv	a. 植物的, 蔬菜的, 生长的, 无性繁殖的, 植物似的, 生活呆板单调的, 生长性的	[医] 植物性的; 生长的, 营养的
 vegetatively	10	ˊvedʒitәtivli	adv. 生长地
@@ -794,16 +794,16 @@ vehicular	7	vi'hikjulә	a. 车的, 作为媒介的, 用车辆运载的
 vehiculary	10	vɪɪkjʊ'lərɪ	车辆的
 vehiculum	10	vi'hikjulәm, -kjәl-	n. (处方用语) 赋形药, 赋形剂
 veil	5	veil	n. 面纱, 面罩, 借口, 幕, 帐, 遮蔽物	vt. 戴面纱, 隐藏, 遮蔽, 掩饰	vi. 蒙上面纱
-veiled	6	veild	a. 蒙上面纱的, 用幕遮盖的, (声音)不清楚的, 掩饰的, 遮遮盖盖的, 隐蔽的
-veiling	9	'veiliŋ	n. 蒙面纱, 面纱, 面纱布料
-veils	10	veilz	n. 层式法；面纱（veil的复数）
+veiled	5	veild	a. 蒙上面纱的, 用幕遮盖的, (声音)不清楚的, 掩饰的, 遮遮盖盖的, 隐蔽的
+veiling	5	'veiliŋ	n. 蒙面纱, 面纱, 面纱布料
+veils	5	veilz	n. 层式法；面纱（veil的复数）	n. 面纱, 面罩, 借口, 幕, 帐, 遮蔽物	vt. 戴面纱, 隐藏, 遮蔽, 掩饰	vi. 蒙上面纱
 veiltail	10	'veil,teil	纱罗尾金鱼(家养金鱼的一个变种, 具有很长而且几乎透明似面纱的尾)
 vein	4	vein	n. 血管, 静脉, 纹理, 气质, 情绪	vt. 使有脉络, 像脉络般分布于
 vein of penis	5		un. 阴茎静脉
 veinal	10	'veinәl	a. 静脉的
-veined	8	'veind	a. 有脉纹的, 有叶脉的, 有纹理的	[医] 有脉纹的
+veined	4	'veind	a. 有脉纹的, 有叶脉的, 有纹理的	[医] 有脉纹的
 veiner	10	'veinә	V形小凿(木刻用)
-veining	8	'veiniŋ	n. 脉纹的形成, 脉纹的排列	[机] 铸模龟裂
+veining	4	'veiniŋ	n. 脉纹的形成, 脉纹的排列	[机] 铸模龟裂
 veinite	10	'veinait	[地质]脉状混合岩
 veinless	10	'veɪnles	无脉的
 veinlet	10	'veinlit	n. 小静脉	[医] 小静脉
@@ -853,7 +853,7 @@ veloce	10	vi'lәutʃi	a. & adv.[音]快速的(地)
 velocimeter	10	,velә'simitә	n. 速度计	[电] 速度计
 velocipede	10	vi'lɒsipi:d	n. 脚踏两轮车, 孩童用三轮车
 velociraptor	9	vəˌlɒsɪˈræptə(r)	n. 迅猛龙（二足、肉食性的有羽毛恐龙, 能高速奔跑。电影《侏罗纪公园》系列中的重要角色）; 速龙; 伶盗龙
-velocities	10	viˈlɔsitiz	n. 速度( velocity的名词复数 ); 高速, 快速
+velocities	4	viˈlɔsitiz	n. 速度( velocity的名词复数 ); 高速, 快速
 velocitron	10	vi'lɔsitrɔn	质谱仪
 velocity	4	vi'lɒsәti	n. 速度, 迅速	[化] 速度
 velodrome	9	'vi:lәdrәum	n. 自行车赛车场
@@ -861,7 +861,7 @@ velograph	10	'vi:lә,^rɑ:f	速度记录仪, 速度计
 velometer	10	vi'lɔmitә	n. 速度计
 velon	10	'vi:lɔn	[美]维隆(聚偏氯乙烯纤维)
 velour	8	vә'luә	n. 天鹅绒, 拉绒织物, 丝绒
-velours	10	vә'luәz	n. 丝绒, 天鹅绒
+velours	8	vә'luәz	n. 丝绒, 天鹅绒
 veloute	10	'velaʊt	n. 白汁，白汁沙司（一种用黄油和面粉调成的肉汤）
 velskoen	10	'vel,skju:n, 'fel-	n. =veld(t)schoen(亦作veldskoen)
 velum	10	'vi:lәm	n. 软腭, 菌幕, 缘膜	[医] 帆
@@ -894,24 +894,24 @@ vend	7	vend	v. 出售, 从事贩卖
 vendable	10	'vendәbl	a. 可销售的, 可被普遍接受的	n. 可销售物
 vendace	10	'vendeis	n. 欧白鲑
 vendage	10	'vendidʒ	收获葡萄, 葡萄的收获期
-vended	10	vendid	v. 出售（尤指土地等财产）( vend的过去式和过去分词 ); （尤指在公共场所）贩卖; 发表（意见, 言论）; 声明
+vended	7	vendid	v. 出售（尤指土地等财产）( vend的过去式和过去分词 ); （尤指在公共场所）贩卖; 发表（意见, 言论）; 声明
 vendee	10	.ven'di:	n. 买方, 买主	[经] 买主
 vender	9	'vendә	n. 小贩, 卖主, 自动售货机	[计] 售主, 自动售货机, 厂家
 vendetta	7	ven'detә	n. 族间仇杀, 世仇, 宿怨	[法] 血仇, 近亲复仇, 世仇
-vendettas	10	venˈdetəz	n. 家族世仇( vendetta的复数形式 ); 族间仇杀; 长期争斗; 积怨
+vendettas	7	venˈdetəz	n. 家族世仇( vendetta的复数形式 ); 族间仇杀; 长期争斗; 积怨
 vendeuse	10	'vɔŋ'd\\\\:z	<法>n.(尤指时装店的) 女售货员, 女店员
 vendibility	10	.vendi'biliti	n. 可销售性	[经] 能销, 能卖
 vendible	10	'vendibl	a. 可销售的	n. 有销路的物品, 可销售物
 vending	7		a. 贩卖的
 vendition	10	ven'diʃәn	n. 贩卖, 销售
 vendor	3	'vendә	n. 小贩, 卖主, 自动售货机	[计] 计算机销售商
-vendors	10	'vendəz	n. 摊贩( vendor的复数形式 ); 小贩; （房屋等的）卖主; 卖方
-vends	10	vendz	v. 出售（尤指土地等财产）( vend的第三人称单数 ); （尤指在公共场所）贩卖; 发表（意见, 言论）; 声明
+vendors	3	'vendəz	n. 摊贩( vendor的复数形式 ); 小贩; （房屋等的）卖主; 卖方
+vends	7	vendz	v. 出售（尤指土地等财产）( vend的第三人称单数 ); （尤指在公共场所）贩卖; 发表（意见, 言论）; 声明
 vendue	10	ven'dju:	n. 公开拍卖, 拍卖	[法] 公开拍卖, 竞卖
 veneer	6	vә'niә	n. 饰面薄板, 饰面, 外表	vt. 镶饰, 胶合, 虚饰
-veneered	9	vɪ'nɪə	n. 外表；虚饰；饰面；胶合板的一层；薄木片	vt. 胶合；虚饰；给…镶以饰片
-veneering	10	vә'niәriŋ	镶木术, 镶盖术, 镶面
-veneers	10	vəˈnɪəz	n. 饰面薄板( veneer的名词复数 ); <正>虚假的外表; 虚饰; <医>牙罩冠
+veneered	6	vɪ'nɪə	n. 外表；虚饰；饰面；胶合板的一层；薄木片	vt. 胶合；虚饰；给…镶以饰片
+veneering	6	vә'niәriŋ	镶木术, 镶盖术, 镶面
+veneers	6	vəˈnɪəz	n. 饰面薄板( veneer的名词复数 ); <正>虚假的外表; 虚饰; <医>牙罩冠
 venenate	10	'venәneit	vt. 毒杀, 使中毒	vi. 放出毒液
 veneniferous	10	,venә'nifәrәs	含毒的, 传毒的
 venenose	10	vi:ne'nəʊz	a. 有毒的
@@ -921,9 +921,9 @@ venerable	5	'venәrәbl	a. 庄严的, 值得尊敬的
 venerably	10	'venərəblɪ	adv. 受敬佩地; 尊敬地, 崇敬地
 venerate	7	'venәreit	vt. 尊敬, 崇敬, 崇拜
 veneratebly	10	ˊvenәrәbli	adv. 尊敬地;崇敬地
-venerated	8	ˈvenəˌreɪtid	v. 敬重（某人或某事物）, 崇敬( venerate的过去式和过去分词 )
-venerates	10	ˈvenəˌreɪts	v. 敬重（某人或某事物）, 崇敬( venerate的第三人称单数 )
-venerating	10	ˈvenəˌreɪtɪŋ	v. 敬重（某人或某事物）, 崇敬( venerate的现在分词 )
+venerated	7	ˈvenəˌreɪtid	v. 敬重（某人或某事物）, 崇敬( venerate的过去式和过去分词 )
+venerates	7	ˈvenəˌreɪts	v. 敬重（某人或某事物）, 崇敬( venerate的第三人称单数 )
+venerating	7	ˈvenəˌreɪtɪŋ	v. 敬重（某人或某事物）, 崇敬( venerate的现在分词 )
 veneration	7	.venә'reiʃәn	n. 尊敬, 崇敬, 崇拜
 venerator	10	'venәreitә	n. 尊敬者, 崇拜者
 venereal	7	vә'niәriәl	a. 性爱的, 性交的, 性病的, 生殖器的	[医] 性病的, 性交的
@@ -976,25 +976,25 @@ vent-pipe	10	'ventpaip	n. 通风管, 排气管
 vent-plug	10	'ventplʌ^	n. 通气孔塞
 ventage	10	'ventidʒ	n. 小口, 漏口, 排气孔	[化] 放气; 通气口
 ventail	10	'venteil	n. ( 中世纪头盔上脸甲下部可上下开合的) 护面具
-vented	8	ventid	v. 表达, 发泄（感情, 尤指愤怒）( vent的过去式和过去分词 )
+vented	5	ventid	v. 表达, 发泄（感情, 尤指愤怒）( vent的过去式和过去分词 )
 venter	10	'ventә	n. 腹部, 腹, 子宫, 生母	[医] 腹; 子宫; 窝, 凹
 venthole	10	'venthәul	n. 通气孔
 ventiduct	10	'ventidʌkt	n. 通风管
 ventil	10	'ventil	n. 活瓣
 ventilagin	10	ven'tilәdʒin	翼核果素
 ventilate	7	'ventileit	vt. 使空气流通, 使通风, 公开讨论, 公开	[医] 通风, 换气
-ventilated	8	'ventileitid	a. 通风的
-ventilates	10	ˈventileits	v. 使通风( ventilate的第三人称单数 ); 通风; 公开; 公开讨论
-ventilating	9		[计] 通风
+ventilated	7	'ventileitid	a. 通风的
+ventilates	7	ˈventileits	v. 使通风( ventilate的第三人称单数 ); 通风; 公开; 公开讨论
+ventilating	7		[计] 通风
 ventilation	5	.venti'leiʃәn	n. 通风, 空气流通, 公开讨论	[医] 通风, 换气
 ventilation shaft	5	ˌventlˈeɪʃən ʃɑ:ft	通风井
 ventilative	10	'ventɪlətɪv	a. 通风的, 换气的
 ventilator	6	'ventileitә	n. 通风设备, 送风机, 换气扇	[医] 通风机
 ventilatorious	10	ventilә'tɔ:riәs	扇形的
-ventilators	10	'ventɪleɪtəz	n. 通风设备( ventilator的复数形式 ); 通风机; 气窗; 负责通风的人
+ventilators	6	'ventɪleɪtəz	n. 通风设备( ventilator的复数形式 ); 通风机; 气窗; 负责通风的人
 ventilatory	9	'ventilәtәri	通风的, 通气的
 ventile	10	'ventail	(指纺织品)预定可以防水而同时允许空气流通的
-venting	8	'ventiŋ	[机] 通气
+venting	5	'ventiŋ	[机] 通气
 ventless	10	'ventlis	a. 无孔的, 无出口的
 ventometer	10	ven'tɔmitә	风速表
 ventose	10	'ventәus	a. <古>喜欢讲空话的, 浮夸的
@@ -1002,7 +1002,7 @@ ventosity	10	'ventɒsɪtɪ	腹胀
 ventral	6	'ventrәl	a. 腹的, 腹部的, 腹面的	n. 腹鳍
 ventrallite	10	'ventrә,lait	霞石粗玄岩
 ventricle	7	'ventrikl	n. 室, 脑室, 心室	[医] 室(如脑室,心室等)
-ventricles	10	'ventrɪklz	n. 室, 脑室, 心室( ventricle的复数形式 )
+ventricles	7	'ventrɪklz	n. 室, 脑室, 心室( ventricle的复数形式 )
 ventricolumna	10	,ventrikә'lʌmnә	(=ventricornu)脊髓前角
 ventricous	10	'ventrɪkəs	溶胀的
 ventricular	7	ven'trikjulә	a. 心室的, 膨胀的
@@ -1014,7 +1014,7 @@ ventriduct	10	'ventrә,dʌkt	引向腹侧
 ventriloquial	10	.ventri'lәukwiәl	a. 口技的
 ventriloquism	8	ven'trilәkwiz(ә)m	n. 口技, 腹语口技
 ventriloquist	8	ven'trilәkwist	n. 口技艺人
-ventriloquists	10	venˈtriləkwists	n. 口技表演者( ventriloquist的复数形式 )
+ventriloquists	8	venˈtriləkwists	n. 口技表演者( ventriloquist的复数形式 )
 ventriloquize	10	ven'trilәkwaiz	v. 用口技发声
 ventriloquous	10	ven'trilәkwәs	a. 腹语术的,口技的, 似腹语的, 用腹语的
 ventriloquy	10	ven'trilәkwi	n. 口技, 腹语口技
@@ -1027,16 +1027,16 @@ venture capitalist	3	ˈventʃə ˈkæpɪtlɪst	n. 投机资本家
 venture into	3		冒然进入…
 venture on	3		冒险, 鼓起勇气前进
 venture-capital	10	ˈventʃə ˈkæpitl	风险资本
-ventured	10	ˈventʃəd	v. 敢于, 冒险( venture的过去式和过去分词 ); 冒…的危险; 拿…冒险; 用…进行投机
+ventured	3	ˈventʃəd	v. 敢于, 冒险( venture的过去式和过去分词 ); 冒…的危险; 拿…冒险; 用…进行投机
 venturer	9		n. 冒险者, 投机者	[法] 冒险者, 投机商人, 企业经营者
-ventures	10	ˈventʃəz	v. 敢于, 冒险( venture的第三人称单数 ); 冒…的危险; 拿…冒险; 用…进行投机
+ventures	3	ˈventʃəz	v. 敢于, 冒险( venture的第三人称单数 ); 冒…的危险; 拿…冒险; 用…进行投机
 venturesome	8	'ventʃәsәm	a. 冒险的, 好冒险的, 不顾一切的
 venturesomely	10	ˊventʃәsәmli	adv. 冒险地
 venturesomeness	10	ˊventʃәsәmnis	n. 冒险
 venturi	9	ven'tuәri	n. 文氏管, 文丘里管( 一种流体流量测定装置, 亦作venturitube)
 venturicidin	10	ventju'risidin	杀黑星菌素
 venturine	10	'ventʃәrain	饰用[装饰]金粉(用于制作仿金的表面)
-venturing	9	ˈventʃərɪŋ	v. 敢于, 冒险( venture的现在分词 ); 冒…的危险; 拿…冒险; 用…进行投机
+venturing	3	ˈventʃərɪŋ	v. 敢于, 冒险( venture的现在分词 ); 冒…的危险; 拿…冒险; 用…进行投机
 venturous	8	'ventʃәrәs	a. 好冒险的, 大胆的, 不顾一切的
 venue	4	'venju:	n. 犯罪地点, 审判地, 发生地点
 venus	5	'vi:nәs	n. 维纳斯(爱与美的女神), 金星
@@ -1064,7 +1064,7 @@ veramoss	10	vә'ræmәs	二羟基二甲基苯甲酸甲酯
 veranda	6	vә'rændә	n. 阳台, 走廊
 verandaed	10	və'rændəd	a. 有游廊的, 有走廊的；有阳台的
 verandah	7	vә'rændә	n. 阳台, 走廊
-verandas	10	vəˈrændəz	n. 阳台, 走廊( veranda的复数形式 )
+verandas	6	vəˈrændəz	n. 阳台, 走廊( veranda的复数形式 )
 veratral	10	'verәtrәl	(=veratrylidene)亚藜芦基, 3,4-二甲氧苯亚甲基
 veratralbine	10	,verә'trælbi:n	藜芦尔宾
 veratraldehyde	10	,verә'trældihaid	藜芦醛
@@ -1089,9 +1089,9 @@ verbality	10	və'bæləti	n. 赘语, 冗词; 措辞; 动词性
 verbalizable	10	'v\\\\ : bәlaizәbl	a. 可用言辞表达的
 verbalization	8	.vә:bәlai'zeiʃәn	n. 言语表现, 冗长, 累赘
 verbalize	7	'vә:bәlaiz	vt. 以言语表现, 使变成动词	vi. 用言辞表达, 累赘, 唠叨
-verbalized	9	ˈvə:bəlaizd	v. 描述( verbalize的过去式和过去分词 )
-verbalizes	10	ˈvə:bəlaiziz	n. 描述( verbalize的名词复数 )	v. 描述( verbalize的第三人称单数 )
-verbalizing	10	ˈvə:bəlaizɪŋ	v. 描述( verbalize的现在分词 )
+verbalized	7	ˈvə:bəlaizd	v. 描述( verbalize的过去式和过去分词 )
+verbalizes	7	ˈvə:bəlaiziz	n. 描述( verbalize的名词复数 )	v. 描述( verbalize的第三人称单数 )
+verbalizing	7	ˈvə:bəlaizɪŋ	v. 描述( verbalize的现在分词 )	vt. 以言语表现, 使变成动词	vi. 用言辞表达, 累赘, 唠叨
 verbally	6	'v\\\\:bәli	adv. 口头地, 非书面地
 verbanol	10	vә:'beinәl	马鞭烷醇, 三甲基双环庚烷醇
 verbanone	10	'vә:bәnәun	马鞭草烷酮
@@ -1124,7 +1124,7 @@ verderor	10	'vɜ:dərə	n. <英>王室护林官
 verdi	8	'vɛədi:	n. 威尔第（意大利歌剧作曲家）
 verdict	4	'vә:dikt	n. 裁决, 判决, 判断性意见, 定论, 结论	[法] 定论, 判断, 意见
 verdictive	10	'v\\\\:diktiv	n. <罕>裁定用词, 审判用语
-verdicts	10	'vɜ:dɪkts	n. （陪审团的）裁决( verdict的复数形式 ); 裁定; （经过试验、检验或体验发表的）决定; 意见
+verdicts	4	'vɜ:dɪkts	n. （陪审团的）裁决( verdict的复数形式 ); 裁定; （经过试验、检验或体验发表的）决定; 意见
 verdigris	9	'vә:digri:s	n. 铜绿	[化] 铜绿; 碱式碳酸铜
 verdite	10	'vә:dait	铬云母
 verditer	10	'vә:ditә	铜盐颜料, 碳酸铜
@@ -1149,7 +1149,7 @@ verge on	4		接近,濒于,差点,行将…
 verge to	4		接近,濒于,差点,行将,趋于…
 vergence	10	'vә:dʒәns	[地质]趋异
 verger	9	'vә:dʒә	n. 执权标的人, 教堂司事
-verges	10	və:dʒz	n. 边, 边缘, 界线( verge的名词复数 )
+verges	4	və:dʒz	n. 边, 边缘, 界线( verge的名词复数 )
 vergeture	10	'vә:dʒitʃә	萎缩纹
 vergil	10	'v\\\\:dʒil	n. 弗吉尔（古罗马诗人）
 vericon	10	'verikɔn	直象管, 正析摄象管
@@ -1162,9 +1162,9 @@ verifiability	9		[经] 可验证性
 verifiable	7	'verifaiәbl	a. 可核实的, 可证实的	[法] 可检验的, 可作证的, 可证实的
 verifiably	9		adv. 能证实地
 verification	5	.verifi'keiʃәn	n. 证实, 查证, 证明属实	[计] 验证
-verified	8	'verifaid	a. 已查清的, 已证实的
+verified	4	'verifaid	a. 已查清的, 已证实的
 verifier	8	'verifaiә	n. 检验者, 核实者, 考证者, 作证者, 检验器, 核对器	[计] 校对员; 校对机
-verifies	10	ˈverifaiz	v. [计算机]检验( verify的第三人称单数 ); 证实; [军械]核查; 查对
+verifies	4	ˈverifaiz	v. [计算机]检验( verify的第三人称单数 ); 证实; [军械]核查; 查对
 verify	4	'verifai	vt. 证明, 查证, 证实, 检验, 校验	[计] 校验, 检验; DOS内部命令:设定写入磁盘时是否验证写入的正确性
 veriloid	10	'verilɔid	维里洛伊德(成药, 绿藜芦总生物碱)
 verily	9	'verili	adv. 真正地, 真实地
@@ -1176,7 +1176,7 @@ veritable	6	'veritәbl	a. 名副其实的, 真实的, 确实的, 真的
 veritably	9	'veritәbli	adv. 真实地, 真正地, 真地
 veritas	10	'veritæs	<拉>n.真理, 真实, 真相
 verite	10	'verait	金橄松脂岩(金云粗面岩)
-verities	10	ˈveritiz	n. 真实( verity的名词复数 ); 事实; 真理; 真实的陈述
+verities	6	ˈveritiz	n. 真实( verity的名词复数 ); 事实; 真理; 真实的陈述
 verity	6	'veriti	n. 真实, 真理, 忠诚	[法] 真实性, 真理, 事实
 verium	10	'veriәm	元素钫的别名
 verjuice	10	'vә:dʒu:s	n. 酸果汁, 乖戾
@@ -1223,14 +1223,14 @@ vermont	7	vә:'mɔnt	n. 佛蒙特
 vermonter	10	vәːˊmɒntә	n. 佛蒙特州人
 vermorel	10	,vә:mә'rel	喷嘴的, 与喷嘴有关的
 vermouth	8	'vә:mәθ, 'vә:mu:θ	n. 苦艾酒, 味美思
-vermouths	10	ˈvə:məθs	n. 味美斯酒, 苦艾酒( vermouth的复数形式 )
+vermouths	8	ˈvə:məθs	n. 味美斯酒, 苦艾酒( vermouth的复数形式 )
 vermox	10	'vә:mɔks	苯酰苯并咪唑基氨基甲酸甲酯
 vern	8	vә:n	n. 弗恩（男子名, 等于Vernon）
 verna	10	'v\\\\:nә	n. 弗娜（女子名）
 vernacle	10	'v\\\\:nikl	维罗妮卡(女子名)	n. 耶稣面像,印有耶稣面像的织物	n. 〈植〉婆婆纳	n. [计] 通过Gopher使用的一种自动搜索服务
 vernacular	7	vә'nækjulә	n. 本地话, 方言	a. 地方的, 用本地语写成的
 vernacularism	10	və'nækjʊlərɪzəm	当地语（表达法）, 土腔, 土调
-vernaculars	10	vəˈnækjələz	n. 白话( vernacular的复数形式 ); 行话; 本国语; 动植物的俗名
+vernaculars	7	vəˈnækjələz	n. 白话( vernacular的复数形式 ); 行话; 本国语; 动植物的俗名
 vernadite	10	'vә:nә,dait	水合软锰矿
 vernadskite	10	vә'nædz,kait	水铜矾
 vernal	8	'vә:nl	a. 春天的, 和煦的, 青春的
@@ -1260,14 +1260,14 @@ veronese	9	verә'ni:z	a. 意大利之维罗纳Verona的,维罗纳人的
 veronica	5	vә'rɔnikә	[计] Veronica查找程序
 verruca	10	ve'ru:kә	n. 疣, 肉赘	[医] 疣, 瘊
 verrucarine	10	ve'ru:kә,ri:n	疣孢菌素
-verrucas	10	veˈru:kəz	n. 疣, 赘肉( verruca的复数形式 )
+verrucas	10	veˈru:kəz	n. 疣, 赘肉( verruca的复数形式 )	n. 疣, 肉赘	[医] 疣, 瘊
 verrucate	10	'verukeit	具疣的
 verruciform	10	ve'ru:sifɔ:m	a. 疣状的	[医] 疣状的
 verrucite	10	'veru,sait	中沸石
 verrucose	10	ve'ru:kәus	a. 多疣的	[医] 有疣的, 疣的
 verrucous	10	'verukәs	a. 疣的	[医] 有疣的, 疣的
 verruculose	10	ve'ru:kjulәus	a. 多小疣的
-vers	10	vә:s	abbr. 正矢（versed sine）
+vers	9	vә:s	abbr. 正矢（versed sine）
 versace	9		n. 范思哲（世界著名品牌, 及其创始人）
 versailles	6	veә'sai, vә:'seilz	凡尔赛[法国北部城市]
 versal	10	'vә:sәl	a. 整个的
@@ -1276,11 +1276,11 @@ versant	10	'vә:sәnt	n. 山坡, 倾斜地带	a. 精通的, 熟练的
 versatile	5	'vә:sәtail	a. 多才多艺的, 万用的, 万向的
 versatility	6	.vә:sә'tiliti	n. 多用途, 多才多艺, 易变
 verse	3	vә:s	n. 诗, 韵文, 诗句	vt. 用诗表达	vi. 作诗
-versed	8	vә:st	a. 熟练的, 精通的
+versed	3	vә:st	a. 熟练的, 精通的
 verselet	10	'v\\\\:slit	n. 小诗
 verseman	10	'v\\\\:smәn	n. 诗人, 诗作者
 versemonger	8	'vә:smʌŋgә	n. 拙劣诗人
-verses	10	və:siz	n. 诗( verse的名词复数 ); 韵文; 诗节; (<圣经>的)节
+verses	3	və:siz	n. 诗( verse的名词复数 ); 韵文; 诗节; (<圣经>的)节
 verset	10	'vә:set, 'vә:sit	小诗, 短诗(尤指宗教经典上的短句)
 versicle	10	'vә:sikl	n. 短诗, 小诗
 versicolin	10	vә:si'kɔlin	杂曲菌素
@@ -1290,11 +1290,11 @@ versicolorin	10	,vә:si'kʌlәrin	杂色曲菌素
 versicolour	10	ˊvәːsikʌlә	a. 杂色的;斑色的
 versicular	10	vә:'sikjulә	诗的, 短诗的, 以诗词构成的
 versification	9	.vә:sifi'keiʃәn	n. 诗律, 作诗
-versified	10	ˈvə:sifaid	v. 作诗, 用诗表达, 把（散文等）改写为诗( versify的过去式和过去分词 )
+versified	9	ˈvə:sifaid	v. 作诗, 用诗表达, 把（散文等）改写为诗( versify的过去式和过去分词 )
 versifier	10	'vә:sifaiә	n. 诗人, 将散文改成韵文的人, 拙劣诗人
 versiform	10	'vә:sifɔ:m	变形的
 versify	9	'vә:sifai	vi. 作诗	vt. 用诗表达
-versifying	10	ˈvə:sifaiŋ	v. 作诗, 用诗表达, 把（散文等）改写为诗( versify的现在分词 )
+versifying	9	ˈvə:sifaiŋ	v. 作诗, 用诗表达, 把（散文等）改写为诗( versify的现在分词 )
 versine	10	'vә:sain	(=versed sine)[数]正矢
 version	1	'vә:ʒәn	n. 一种描述, 版本, 译文	[计] 版本
 versioning	10	'vɜ:ʃnɪŋ	版本控制; 版本管理; 版本协调
@@ -1312,7 +1312,7 @@ vertebrate	7	'vә:tibreit	n. 脊椎动物	a. 有椎骨的, 有脊椎的
 vertebrated	10	'vә:tibreitid	a. 有脊骨的, 由脊椎骨构成的	[医] 脊椎状的, 有脊椎的
 vertebration	10	.vә:ti'breiʃәn	n. 椎骨形成, 脊椎状构造
 vertex	8	'vә:teks	n. 顶点, 最高点, 头顶, 天顶	[计] 顶点
-vertexes	10	'vɜ:teksɪz	n. 最高点( vertex的名词复数 ); 顶点; <数>（三角形、圆锥体等与底相对的）顶; （三角形、多边形等的）角的顶点
+vertexes	8	'vɜ:teksɪz	n. 最高点( vertex的名词复数 ); 顶点; <数>（三角形、圆锥体等与底相对的）顶; （三角形、多边形等的）角的顶点
 vertical	3	'vә:tikl	a. 垂直的, 直立的	[医] 垂直的, 顶的, 头顶的
 vertical circle	3	ˈvə:tikəl ˈsə:kl	地平经圈, （地测）垂直度盘; 竖圈
 vertical file	3		直立式档案柜;供迅速查阅的资料;速查手册
@@ -1321,7 +1321,7 @@ vertical tail	3	ˈvə:tikəl teil	垂直尾翼
 vertical union	3	ˈvə:tikəl ˈju:njən	n. 全体工人的工会
 verticality	9	.vә:ti'kæliti	n. 垂直性, 垂直状态
 vertically	5	'vetikli	adv. 垂直地
-vertices	10	'vә:tisi:z	n. 至高点；天顶；头顶（vertex的复数）
+vertices	8	'vә:tisi:z	n. 至高点；天顶；头顶（vertex的复数）	n. 顶点, 最高点, 头顶, 天顶	[计] 顶点
 verticil	10	'vә:tisil	n. 轮, 轮生体, 环生体	[化] 降压灵
 verticillastrate	10	,vә:tisi'læstreit	具轮状聚伞花序的
 verticillate	10	vә:'tisilit	a. 轮生的	[医] 轮生的, 环生的
@@ -1394,19 +1394,19 @@ vest	4	vest	n. 背心, 汗背心	vt. 使穿衣服, 授予	vi. 穿衣服, 归属
 vest in	4		授予, 归属于
 vesta	9	'vestә	n. 短火柴
 vestal	9	'vestl	a. 女灶神的	n. 处女, 修女
-vested	6	'vestid	a. 穿衣服的, 既得的, 既定的	[经] 既得的, 法定的
-vested interest	6	'vestid	n. 特权阶级, 既得权利
+vested	4	'vestid	a. 穿衣服的, 既得的, 既定的	[经] 既得的, 法定的
+vested interest	4	'vestid	n. 特权阶级, 既得权利
 vestee	10	ves'ti:	n. V形装饰片, 背心式胸衣
 vestiary	10	'vestieәri	a. 衣服的,服装的	n. 衣帽间,藏衣室
 vestibular	7	ves'ti:bjulә	a. 门厅的, 前庭的	[医] 前庭的
 vestibule	6	'vestibju:l	n. 前庭, 门廊, 前厅	vt. 为...设门廊
-vestibules	10	ˈvestəˌbju:lz	n. 门厅( vestibule的复数形式 ); 前厅; <美>火车车厢末端的连廊; <解>前庭
+vestibules	6	ˈvestəˌbju:lz	n. 门厅( vestibule的复数形式 ); 前厅; <美>火车车厢末端的连廊; <解>前庭
 vestibuli	10	'vestɪbjʊlaɪ	前庭窗
 vestige	6	'vestidʒ	n. 遗迹, 痕迹, 残余, 丝毫, 退化的器官	[医] 遗迹, 剩件, 剩余
-vestiges	10	'vestɪdʒɪz	n. 残余部分( vestige的复数形式 ); 遗迹; 痕迹; 毫不
+vestiges	6	'vestɪdʒɪz	n. 残余部分( vestige的复数形式 ); 遗迹; 痕迹; 毫不
 vestigial	8	ves'tidʒiәl	a. 残留的, 遗留的, 退化的	[医] 遗迹的, 剩余的
 vestigiofossil	10	ve,stidʒiә'fɔsl	遗迹化石, 足迹化石
-vesting	8	'vestiŋ	[经] 归属, 授予
+vesting	4	'vestiŋ	[经] 归属, 授予
 vestiture	10	'vestitʃә	表皮, 衣样覆盖物, 表被(指体表的被物, 如鳞片、毛等)
 vestlet	10	'vestlit	罩管
 vestlike	10	'vestlaik	a. 背心似的
@@ -1416,9 +1416,9 @@ vestock	10	'vestɔk	n. (牧师戴的)长绸领带
 vestry	7	'vestri	n. 法衣圣器储藏室, 祈祷室, 教区委员会	[法] 教堂法衣室
 vestryman	9	'vestrimәn	n. 教区代表, 教区委员
 vesture	8	'vestʃә	n. 衣服, 衣裳, 覆盖物	vt. 给穿衣服
-vestured	10	ˈvestʃəd	v. <古>给…穿衣服, 笼罩( vesture的过去分词 )
-vestures	10	ˈvestʃəz	v. <古>给…穿衣服, 笼罩( vesture的第三人称单数 )
-vesturing	10	ˈvestʃərɪŋ	v. <古>给…穿衣服, 笼罩( vesture的现在分词 )
+vestured	8	ˈvestʃəd	v. <古>给…穿衣服, 笼罩( vesture的过去分词 )
+vestures	8	ˈvestʃəz	v. <古>给…穿衣服, 笼罩( vesture的第三人称单数 )
+vesturing	8	ˈvestʃərɪŋ	v. <古>给…穿衣服, 笼罩( vesture的现在分词 )
 vesuvian	10	vi'su:viәn, -vjәn	a. 火山的, (喻)突然爆发的
 vesuvianite	10	vi'su:viәnait	n. 符山石
 vesuvite	10	vi'su:vait	白榴碱玄岩
@@ -1429,13 +1429,13 @@ vet	4	vet	n. 兽医	vi. 当兽医	vt. 诊断, 检审
 vetacetyl	10	vetә'setil	乙酸岩兰草酯, 乙酸香根酯
 vetanda	10	vi'tændә	[复]n.禁止的事情,禁忌
 vetch	8	vetʃ	n. 巢菜, 野豌豆
-vetches	10	vetʃiz	n. 野豌豆( vetch的复数形式 )
+vetches	8	vetʃiz	n. 野豌豆( vetch的复数形式 )	n. 巢菜, 野豌豆
 vetchling	10	'vetʃliŋ	n. 山黧豆
 veteran	3	'vetәrәn	n. 老手, 退伍军人, 老兵, 老树	a. 老兵的, 老练的, 经验丰富的
 veteran car	3	ˈvetərən kɑ:	古老车
-veterans	10	'vetərənz	n. 经验丰富的人, 老兵( veteran的复数形式 ); 退伍军人
+veterans	3	'vetərənz	n. 经验丰富的人, 老兵( veteran的复数形式 ); 退伍军人
 veterinarian	6	.vetәri'nєәriәn	n. 兽医	[医] 兽医
-veterinarians	10	vetə'rɪneərɪənz	n. <正>兽医( veterinarian的复数形式 )
+veterinarians	6	vetə'rɪneərɪənz	n. <正>兽医( veterinarian的复数形式 )
 veterinary	5	'vetәrinәri	a. 兽医的	n. 兽医
 vetivene	10	'vetivi:n	韦惕烯, 岩兰烯
 vetivenol	10	veti'vi:nɔl	岩兰草醇, 香根草醇
@@ -1447,25 +1447,25 @@ vetkousie	10	'fetkәusi:	南非松叶葡
 veto	5	'vi:tәu	n. 否决权	vt. 否决, 禁止
 veto in detail	5		部分条款否决权
 veto-proof	10	'vi:təupru:f	a. 防否决的；(拥有足够的可能票数)确保能不被否决的
-vetoed	10	'viːtəʊ	n. 否决权	v. 否决；禁止
+vetoed	5	'viːtəʊ	n. 否决权	v. 否决；禁止
 vetoes	10	'vi:təʊz	n. 否决权, 否认权( veto的名词复数 ); 行使否决权
-vetoing	10	'viːtəʊ	n. 否决权	v. 否决；禁止
+vetoing	5	'viːtəʊ	n. 否决权	v. 否决；禁止
 vetrallite	10	'vetrә,lait	灰玄响岩
 vetrification	10	vetrifi'keiʃәn	玻璃化
-vets	10	vets	abbr. veterans （复数）老手, <美国>退伍军人; veterinaries （复数）兽医	n. 兽医( vet的名词复数 ); 老兵; 退伍军人; 兽医诊所	v. 审查（某人过去的记录、资格等）( vet的第三人称单数 ); 调查; 检查; 诊疗
-vetted	10	vetid	v. 审查（某人过去的记录、资格等）( vet的过去式和过去分词 ); 调查; 检查; 诊疗
+vets	4	vets	abbr. veterans （复数）老手, <美国>退伍军人; veterinaries （复数）兽医	n. 兽医( vet的名词复数 ); 老兵; 退伍军人; 兽医诊所	v. 审查（某人过去的记录、资格等）( vet的第三人称单数 ); 调查; 检查; 诊疗
+vetted	4	vetid	v. 审查（某人过去的记录、资格等）( vet的过去式和过去分词 ); 调查; 检查; 诊疗
 vetter	10	'vetә(r)	n. <主英>检查者,审查者
-vetting	7		[法] 审查, 修正
+vetting	4		[法] 审查, 修正
 vettura	10	ve'tu:rә	n. (意大利的)四轮马车
 veuve	9		n. (Veuve)人名；(法)弗夫
 vex	7	veks	vt. 使烦恼, 使苦恼	vi. 烦恼
 vexation	8	vek'seiʃәn	n. 恼怒, 烦恼, 令人恼火的事情	[法] 招人烦恼的事物, 烦恼, 苦闷
-vexations	10	vekˈseɪʃənz	n. 烦恼( vexation的复数形式 ); 恼火; 苦恼的原因; 使人恼怒或忧虑的事
+vexations	8	vekˈseɪʃənz	n. 烦恼( vexation的复数形式 ); 恼火; 苦恼的原因; 使人恼怒或忧虑的事
 vexatious	8	vek'seiʃәs	a. 叫人发急的, 使人为难的, 无理缠讼的	[经] 苛捐杂税
 vexatiously	10	vek'seɪʃəslɪ	adv. 厌烦地, 麻烦地
 vexed	7	vekst	a. 烦恼的, 焦急的, 生气的, 为难的, 恼怒的, 争论不休的
 vexedly	10	'veksidli	adv. 着急地
-vexes	10	veksiz	v. 使烦恼( vex的第三人称单数 ); 使苦恼; 使生气; 详细讨论
+vexes	7	veksiz	v. 使烦恼( vex的第三人称单数 ); 使苦恼; 使生气; 详细讨论
 vexil	10	'veksil	n. 军旗, 一军旗下的部队
 vexillar	10	'veksilә	a. 军旗的, [植]旗瓣的
 vexillary	10	'veksilәri	a. 军旗的	n. 旗手
@@ -1491,7 +1491,7 @@ viability	5	.vaiә'biliti	n. 生存能力, 发育能力	[医] [生]活[能]力, 
 viable	4	'vaiәbl	a. 能养活的, 能生长发育的	[医] 有活力的, 有生机的
 viad	10	'vaɪəd	abbr. viaduct 高架桥
 viaduct	6	'vaiәdʌkt	n. 高架桥
-viaducts	10	ˈvaɪəˌdʌkts	n. 高架桥（通常有多孔）( viaduct的复数形式 )
+viaducts	6	ˈvaɪəˌdʌkts	n. 高架桥（通常有多孔）( viaduct的复数形式 )
 viagraph	10	'vaiә^rɑ:f	n. (检测路面平坦程度等的)路面情况指示器
 viajaca	10	vjә'hɑ:kә	四眼鱼, 丽鱼
 vial	5	'vaiәl	n. 小瓶	vt. 装入小瓶
@@ -1501,7 +1501,7 @@ vialing	10	'vaɪəl	n. 小瓶；药水瓶	vt. 装入小瓶	n. (Vial)人名；(�
 vialled	10	'vaɪəl	n. (装液体的)小瓶, 小玻璃容器；积压的情绪(如愤怒、怨气等)	vt. 将…置于小瓶中
 vialling	10	'vaɪəl	n. (装液体的)小瓶, 小玻璃容器；积压的情绪(如愤怒、怨气等)	vt. 将…置于小瓶中
 vialog	10	'vaiә,lɔ^	路程仪[计]
-vials	10	ˈvaɪəlz	n. 小瓶( vial的复数形式 ); 小玻璃瓶; 药水瓶; 郁积的情绪（如愤怒等）
+vials	5	ˈvaɪəlz	n. 小瓶( vial的复数形式 ); 小玻璃瓶; 药水瓶; 郁积的情绪（如愤怒等）
 viameter	10	vai'æmitә	n. 路程计	[化] 计距器; 路程计
 viand	10	'vaiәnd	n. 各种食品
 viander	10	'vaɪənd	n. 食品；[复数]各种食品(尤指珍馐美味)
@@ -1513,7 +1513,7 @@ viaticum	10	vai'ætikәm	n. 旅费, [宗]临终的圣餐
 viator	10	vai'eitә	旅客, 旅行者
 vibe	6	vaɪb	n. 感应
 vibertite	10	'vaibә,tait	烧石膏
-vibes	10	vaibz	n. 电颤琴；共鸣；气氛（vibe的复数）
+vibes	6	vaibz	n. 电颤琴；共鸣；气氛（vibe的复数）	n. 感应
 vibex	10	'vaibeks	瘀线, 伤痕, 疤
 vibist	10	'vaibist	n. <口> = vibraphonist
 vibra	10	'vaibrә	振动
@@ -1534,26 +1534,26 @@ vibraphone	9	'vaibrәfәun	n. 电颤琴
 vibraphones	10	ˈvaibrəfəunz	n. 电颤琴( vibraphone的复数形式 )
 vibraphonist	10	'vaibrәfәunist	n. 电颤演奏者
 vibrate	5	'vaibreit	vi. 振动, 颤动, 激动, 摇摆, 踌躇	vt. 使颤动, 使振动, 使摆动
-vibrates	10	vaiˈbreits	v. （使）振动[颤动]( vibrate的第三人称单数 )
+vibrates	5	vaiˈbreits	v. （使）振动[颤动]( vibrate的第三人称单数 )
 vibratile	10	'vaibrәtail	a. 颤动的, 振动的	[医] 振动的, 震动的
 vibratility	10	.vaibrә'tiliti	n. 振动性
-vibrating	8	vai'breitiŋ	[电] 振动; 振动的
+vibrating	5	vai'breitiŋ	[电] 振动; 振动的
 vibration	4	vai'breiʃәn	n. 振动, 颤动	[化] 振动
 vibrational	8	vai'breiʃәnl	a. 振动的
-vibrations	10	'vaɪbreɪʃənz	n. 摆动( vibration的复数形式 ); 震动; 感受; （偏离平衡位置的）一次性往复振动
+vibrations	4	'vaɪbreɪʃənz	n. 摆动( vibration的复数形式 ); 震动; 感受; （偏离平衡位置的）一次性往复振动
 vibratiuncle	10	vai'breiʃiʌŋkәl	n. 轻微震动,轻微颤动, 小振动, 小抖动
 vibrative	10	vai'breitiv	a. 震动的, 颤动的
 vibrato	8	vi'brɑ:tәu	[电] 振音
 vibratode	10	'vaibrә,tәud	振动器极
 vibrator	7	'vaibreitә	n. 振动装置, 振动器, 振动按摩器	[化] 振动器; 振子
-vibrators	10	vaiˈbreitəz	n. 振动器, 振荡器, （按摩）颤震器( vibrator的复数形式 )
+vibrators	7	vaiˈbreitəz	n. 振动器, 振荡器, （按摩）颤震器( vibrator的复数形式 )
 vibratory	8	'vaibrәtәri	a. 振动的, 振动性的	[医] 振动的, 震动的
-vibratos	10	viˈbrɑ:təuz	n. 颤音, 振动( vibrato的复数形式 )
+vibratos	8	viˈbrɑ:təuz	n. 颤音, 振动( vibrato的复数形式 )
 vibrin	10	'vaibrin	聚酯树脂
 vibrio	9	'vibriәu	[医] 弧菌属
 vibrioid	10	'vibriɔid	a. 似弧菌的,弧菌状的
 vibrionic	10	,vibri'ɔnik	a. 弧菌引起的；弧菌病的; [微生物学]弧菌的
-vibrios	10	ˈvibriəuz	n. 弧菌（一种S形霍乱菌）( vibrio的名词复数 )
+vibrios	9	ˈvibriəuz	n. 弧菌（一种S形霍乱菌）( vibrio的名词复数 )
 vibrissa	10	vai'brisә	n. 鼻毛, (猫等的)触须	[医] 鼻毛(人的), 触须(犬、猫等动物的)
 vibrissae	10	vaɪbrɪ'si:	n. 鼻毛, （猫等嘴边的）触须, （食虫鸟类等的）羽须( vibrissa的名词复数 ); 触须（哺乳动物）
 vibrocast	10	'vaibrәukɑ:st	(用超声波或高频声波的)振动压(力)铸(造)
@@ -1589,7 +1589,7 @@ viburnum	9	vai'bә:nәm	n. 荚莲
 vic	5	vik	n. 飞机V字队形编队
 vicar	4	'vikә	n. 教区牧师, 教堂主持, 代理人	[法] 代表, 代理牧师, 代理主教
 vicarage	6	'vikәridʒ	n. 教区牧师的住宅
-vicarages	10	ˈvikəridʒz	n. 教区牧师住处[俸禄]( vicarage的复数形式 )
+vicarages	6	ˈvikəridʒz	n. 教区牧师住处[俸禄]( vicarage的复数形式 )
 vicarate	10	'vikərit	n. = vicariate
 vicarial	10	vai'kєәriәl	a. 教区牧师的, 代牧的, 代理的	[法] 代理的, 受委托的, 代理
 vicariance	10	vai'keәriәns	n. (同类动、 植物因地壳变动产生的山脉和海洋等阻隔所造成的)地理分隔
@@ -1597,7 +1597,7 @@ vicariant	10	'vaɪkeərɪənt	a. 与地理分隔（过程）有关的, 地理分
 vicariate	10	vai'keәriit, -eit	教区牧师的职权
 vicarious	7	vai'kєәriәs	a. 代理的, 代用的, 替代的	[医] 替代的, 错位的
 vicariously	7		adv. 代理地, 担任代理者地；间接感受到地
-vicars	9	'vɪkə	n. [英国国教]教区牧师；[天主教]代牧
+vicars	4	'vɪkə	n. [英国国教]教区牧师；[天主教]代牧
 vicarship	10	'vikәʃip	n. 牧师的职位
 vice	5	vais	n. 恶习, 恶行, 罪恶, 堕落, 缺陷, 恶癖, 老虎钳	vt. 钳住	prep. 代替
 vice admiral	5		海军中将
@@ -1658,10 +1658,10 @@ victimisation	8	,viktimai'zeiʃən	n. 牺牲；受害；欺骗（等于victimiza
 victimise	8		vt. 使牺牲, 迫害, 使受害, 欺骗, 欺压
 victimization	5	.viktimai'zeiʃәn	n. 牺牲, 欺骗
 victimize	5	'viktimaiz	vt. 使牺牲, 使受害	[法] 使受害, 使作牺牲, 欺骗
-victimized	8	ˈvɪktəˌmaɪzd	v. 责怪或处罚某人不当（使之受冤或代人受过）( victimize的过去式和过去分词 ); 不正当地使某人受损害或受苦难
+victimized	5	ˈvɪktəˌmaɪzd	v. 责怪或处罚某人不当（使之受冤或代人受过）( victimize的过去式和过去分词 ); 不正当地使某人受损害或受苦难
 victimizer	8		施害者
-victimizes	10	ˈvɪktəˌmaɪziz	n. 责怪或处罚某人不当（使之受冤或代人受过）( victimize的名词复数 ); 不正当地使某人受损害或受苦难, 欺负某人	v. 责怪或处罚某人不当（使之受冤或代人受过）( victimize的第三人称单数 ); 不正当地使某人受损害或受苦难
-victimizing	10	ˈvɪktəˌmaɪzɪŋ	v. 责怪或处罚某人不当（使之受冤或代人受过）( victimize的现在分词 ); 不正当地使某人受损害或受苦难, 欺负某人
+victimizes	5	ˈvɪktəˌmaɪziz	n. 责怪或处罚某人不当（使之受冤或代人受过）( victimize的名词复数 ); 不正当地使某人受损害或受苦难, 欺负某人	v. 责怪或处罚某人不当（使之受冤或代人受过）( victimize的第三人称单数 ); 不正当地使某人受损害或受苦难
+victimizing	5	ˈvɪktəˌmaɪzɪŋ	v. 责怪或处罚某人不当（使之受冤或代人受过）( victimize的现在分词 ); 不正当地使某人受损害或受苦难, 欺负某人
 victimless	8	'viktimlis	[法] 没有受害者的
 victimologist	10	,vikti'mɔlәdʒist	n. 受害者研究专家
 victimology	10	,vikti'mɔlәdʒi	n. 被害者研究
@@ -1676,13 +1676,13 @@ victoria sponge	5		果酱夹层蛋糕
 victorian	3	vik'tɔ:riәn	a. 英国维多利亚女王时代的, 笃信宗教的, 讲究体面的	n. 维多利亚女王时代的英国人
 victoriana	9	vik,tɔ:ri'einə	n. 维多利亚时代的事物, 维多利亚时代的文物
 victoriate	10	vik'tɔ:riit, -eit	n. 维多利亚银币
-victories	10	ˈviktəriz	n. 胜利, 成功, 赢( victory的名词复数 )
+victories	2	ˈviktəriz	n. 胜利, 成功, 赢( victory的名词复数 )
 victorine	8	'viktәri:n	n. 女式皮披肩
 victorious	6	vik'tɔ:riәs	a. 胜利的, 得胜的, 战胜的
 victoriously	9	vɪk'tɔ:rɪəslɪ	adv. 获胜地, 胜利地
 victoriousness	10	vikˊtɒːriәsnis	n. 胜利;凯旋
 victorite	10	'viktɔ:rait	针顽火辉石
-victors	10	ˈviktəz	n. 胜利者, 获奖者( victor的复数形式 )
+victors	4	ˈviktəz	n. 胜利者, 获奖者( victor的复数形式 )
 victory	2	'viktәri	n. 胜利, 战胜, 克服
 victory garden	2	ˈviktəri ˈɡɑ:dn	n. 胜利菜园：1943年; 为解决美国国内食物紧缺的问题; 罗斯福总统的夫人; 以身作责
 victory lap	3	ˈviktəri læp	n. 绕场一圈庆祝胜利
@@ -1695,9 +1695,9 @@ victualage	10	'vitәlidʒ	n. <罕>食品,饮食
 victualed	10	ˈvitld	v. 食物及饮料, 粮食( victual的过去分词 )
 victualer	10	'vitlә	n. 供应食物者, 运粮船
 victualing	10	'vitliŋ	n. 装贮粮食, 粮食获取
-victualled	10	ˈvitld	v. 食物及饮料, 粮食( victual的过去分词 )
+victualled	9	ˈvitld	v. 食物及饮料, 粮食( victual的过去分词 )
 victualler	8		[法] 客栈老板, 供应粮食者, 补给船
-victualling	10	'vɪtəlɪŋ	n. & adj. 储备食物（的）, 供应食物（的）
+victualling	9	'vɪtəlɪŋ	n. & adj. 储备食物（的）, 供应食物（的）
 victuals	8		n. 食物, 饮料, 食品
 vicugna	10	vɪk'ju:nə	n. 骆马, 骆马绒
 vicuna	9	vi'ku:njә	n. 骆马, 骆马绒
@@ -1722,7 +1722,7 @@ video-conference	10	'vɪdi:əʊk'ɒnfərəns	n. 视频会议；电视会议
 video-recorder	10	'vɪdi:əʊrɪk'ɔ:dər	录像机
 videocam	9	'vidiəu,kæm	n. 摄录机
 videocassette	7	ˌvɪdɪəʊkə'set	n. 盒式录像带
-videocassettes	10	vɪdɪəʊkə'set	n. 录影带
+videocassettes	7	vɪdɪəʊkə'set	n. 录影带
 videoconference	8	,vidiәj'kɔnfәrәns	n. 视频会议
 videoconferencing	8	ˈvɪdiəʊkɒnfərənsɪŋ	n. （通过）电视（举行）会议
 videodisc	8	'vidiәjdisk	n. 电视唱片,录像盘,影碟
@@ -1738,12 +1738,12 @@ videoplayer	10	'vidiәj,pleiә(r)	n. (放映录像的)放像机
 videoporn	10	'vidiәjpɔ:n	n. <口>色情电视,黄色录像
 videorecord	10	'vidiәjri,kɔ:d	vt.<主英>把…录在录像带上,录制…的录像
 videorecorder	10	vɪdɪɒrɪ'kɔ:dər	视频信号记录器, 录像器
-videos	8		n. 视频文件；影像资料（video的复数）
+videos	2		n. 视频文件；影像资料（video的复数）	n. 影像, 电视	a. 图像的, 电视的
 videotape	5		n. 录相磁带	vt. 把电视节目录在录像磁带上
-videotaped	6	ˈvɪdi:əʊˌteɪpt	v. 将（节目）录到带子上( videotape的过去式和过去分词 )
-videotapeed	10	'vɪdɪə(ʊ)teɪp	n. 视频磁带, 录像带	vt. 将…录在录像带上, 录制
-videotapeing	10	'vɪdɪə(ʊ)teɪp	n. 视频磁带, 录像带	vt. 将…录在录像带上, 录制
-videotaping	8	ˈvɪdi:əʊˌteɪpɪŋ	v. 将（节目）录到带子上( videotape的现在分词 )
+videotaped	5	ˈvɪdi:əʊˌteɪpt	v. 将（节目）录到带子上( videotape的过去式和过去分词 )
+videotapeed	5	'vɪdɪə(ʊ)teɪp	n. 视频磁带, 录像带	vt. 将…录在录像带上, 录制
+videotapeing	5	'vɪdɪə(ʊ)teɪp	n. 视频磁带, 录像带	vt. 将…录在录像带上, 录制
+videotaping	5	ˈvɪdi:əʊˌteɪpɪŋ	v. 将（节目）录到带子上( videotape的现在分词 )
 videotelephone	10	,vidiәj'telifәjn	n. 电视电话
 videotelephony	10	ˌvɪdiəʊtəˈlefəni	n. 通过电话线传输视频信号
 videotheque	10	'vidiәu,teik	录象带资料室
@@ -1778,18 +1778,18 @@ view-finder	10	v'ju:f'aɪndər	寻像器
 viewable	8	'vju:әbl	看得见的
 viewbook	10	'	n. 大学宣传册
 viewdata	8	'vju:'deitә	[计] 可视数据, 显示数据
-viewed	10	vju:d	vt. 看（view的过去式与过去分词形式）
+viewed	1	vju:d	vt. 看（view的过去式与过去分词形式）	n. 视野, 风景, 见解, 视力, 观看, 视图, 指望, 意图, 印象	vt. 看, 考虑, 视察, 查看, 估量	[计] 视图
 viewer	3	'vju:ә	n. 观察者, 看电视者, 视察员, 观察器	[化] 指示器
-viewers	10	'vju:əz	n. 电视观众( viewer的复数形式 ); 观看者; 勘查孔; 看片机（把幻灯片等放大观看的装置）
+viewers	3	'vju:əz	n. 电视观众( viewer的复数形式 ); 观看者; 勘查孔; 看片机（把幻灯片等放大观看的装置）
 viewership	10	'vju:әʃip	n. [总称]电视观众
 viewfinder	7	'vju:.faindә	n. (照相机的)取景器	[电] 检像器
-viewfinders	10	ˈvju:ˌfaɪndəz	n. （照相机）取景器( viewfinder的复数形式 )
+viewfinders	7	ˈvju:ˌfaɪndəz	n. （照相机）取景器( viewfinder的复数形式 )
 viewgraph	10	vju:gra:f	视图
-viewing	4	'vju:iŋ	[计] 可见的
+viewing	1	'vju:iŋ	[计] 可见的
 viewless	10	'vju:lis	a. 看不见的, (美)不表示意见的, 无景色的
 viewphone	10	'vju:fәjn	n. 电视电话
 viewpoint	4	'vju:pɒint	n. 观点
-viewpoints	10	v'ju:pɔɪnts	n. 观点, 意见, 角度( viewpoint的复数形式 )
+viewpoints	4	v'ju:pɔɪnts	n. 观点, 意见, 角度( viewpoint的复数形式 )
 viewport	8	'vju:pɒ:t	n. 观察孔, 观察窗	[计] 视口
 viewsite	10	'vju:sait	n. (房屋建筑等)风景好的选址
 viewy	10	'vju:i	a. 空想的, 异想天开的, 显眼的
@@ -1803,16 +1803,16 @@ vigil	5	'vidʒil	n. 警戒, 监视, 守夜	[医] 不眠, 警醒
 vigilance	6	'vidʒilәns	n. 警戒, 警觉, 失眠症	[医] 不眠症, 警醒症
 vigilant	6	'vidʒilәnt	a. 警觉的, 警戒的, 警惕的	[法] 警醒的, 警戒的, 注意的
 vigilante	6	.vidʒi'lænti	n. 警戒会会员
-vigilantes	10	ˌvidʒiˈlæntiz	n. （自发组织的）治安团体的成员( vigilante的复数形式 )
+vigilantes	6	ˌvidʒiˈlæntiz	n. （自发组织的）治安团体的成员( vigilante的复数形式 )
 vigilantism	8	,vidʒi'læntizәm	[美]治安维持会的政策[制度, 做法]
 vigilantly	9	'vɪdʒɪləntlɪ	adv. 警觉地, 警惕地
-vigils	10	ˈvɪdʒəlz	n. 保持清醒（尤指夜间）( vigil的复数形式 ); 不眠（时刻）; 守夜; 警戒
+vigils	5	ˈvɪdʒəlz	n. 保持清醒（尤指夜间）( vigil的复数形式 ); 不眠（时刻）; 守夜; 警戒
 vigintennial	10	,vaidʒin'teniәl	a. 每20年一次的
 vigintillion	10	,vaidʒin'tiljәn	①[美]1后加63个零的数 ②[英、德]1后加120个零的数
 vigneron	10	vi:njә'rɔ:n	n. 葡萄种植人, 葡萄栽培学家
 vignette	6	vi'njet	n. 装饰图案；小插图
 vignetter	10	vɪn'jetər	使照相影像边缘渐趋模糊的一种装置
-vignettes	10	viˈnjets	n. 装饰图案, 小插图( vignette的复数形式 )
+vignettes	6	viˈnjets	n. 装饰图案, 小插图( vignette的复数形式 )
 vignin	10	'vi^nin	豇豆球蛋白
 vignite	10	'vi^nait	磁性铁矿
 vigo	10	'vi:^әj, 'bi:^ɔ:	n. 比戈（西班牙西北部港市）
@@ -1828,7 +1828,7 @@ vihuela	10	bi:'weilɑ:	n. 比尤埃拉琴(西班牙文艺复兴时期的第一�
 vii	4		num. 罗马数字 7
 viii	5		num. 罗马数字8
 viking	4	'vaikiŋ	n. 海盗
-vikings	10	ˈvaikiŋz	n. 海盗, 北欧海盗, <口>斯堪的纳维亚人( Viking的复数形式 )
+vikings	4	ˈvaikiŋz	n. 海盗, 北欧海盗, <口>斯堪的纳维亚人( Viking的复数形式 )
 viktor	8		维克托（人名）
 vila	9	'vi:lә	维拉港[西南太平洋岛国瓦努阿图首都]
 vilayet	10	vi'lɑ:jet	n. (古土耳其帝国的)省或主要行政区
@@ -1836,13 +1836,13 @@ vile	6	vail	a. 恶劣的, 肮脏的, 低廉的, 卑鄙的	[法] 极坏的, 恶�
 viled	10	vaɪl	a. 恶劣的, 极坏的；卑鄙的；堕落的；卑贱的
 vilely	9	'vaɪllɪ	adv. 讨厌地, 卑劣地
 vileness	9	vaɪlnəs	n. 讨厌, 卑劣
-viler	10	vailə	a. 卑鄙的( vile的比较级 ); 可耻的; 极坏的; 非常讨厌的
+viler	6	vailə	a. 卑鄙的( vile的比较级 ); 可耻的; 极坏的; 非常讨厌的
 vilification	8	.vilifi'keiʃәn	n. 诽谤	[法] 诋毁, 诽谤, 损害名誉
-vilified	9	ˈvɪləˌfaɪd	v. 中伤, 诽谤( vilify的过去式和过去分词 )
+vilified	7	ˈvɪləˌfaɪd	v. 中伤, 诽谤( vilify的过去式和过去分词 )
 vilifier	10	'vilifaiә(r)	n. 诬蔑者, 诽谤者, 中伤者	[法] 诽谤者, 中伤者, 诬蔑者
-vilifies	10	ˈvɪləˌfaɪz	n. 中伤, 诽谤( vilify的名词复数 )	v. 中伤, 诽谤( vilify的第三人称单数 )
+vilifies	7	ˈvɪləˌfaɪz	n. 中伤, 诽谤( vilify的名词复数 )	v. 中伤, 诽谤( vilify的第三人称单数 )
 vilify	7	'vilifai	vt. 诽谤, 贬低	[法] 诋毁, 中伤, 诽谤
-vilifying	10	ˈvɪləˌfaɪŋ	v. 中伤, 诽谤( vilify的现在分词 )
+vilifying	7	ˈvɪləˌfaɪŋ	v. 中伤, 诽谤( vilify的现在分词 )	vt. 诽谤, 贬低	[法] 诋毁, 中伤, 诽谤
 vilipend	10	'vilipend	vt. 轻视, 诋毁	[法] 诽谤, 蔑视
 vill	10	vil	欧洲封建时代的行政区域(相当于现代的镇)
 villa	3	'vilә	n. 别墅
@@ -1854,22 +1854,22 @@ village green	1		村庄广场
 village idiot	4		村里的白痴；蠢人
 villager	4	'vilidʒә	n. 村民
 villagery	10	'vilidʒri	n. [总称]乡村,村庄
-villages	10	'vɪlɪdʒəz	n. 村( village的复数形式 ); 乡村; 村庄; 村镇
+villages	1	'vɪlɪdʒəz	n. 村( village的复数形式 ); 乡村; 村庄; 村镇
 villagization	10	,vilidʒi'zeiʃәn	n. (南部非洲、亚洲一些地区土地的)村有化
 villain	5	'vilәn	n. 坏人, 恶棍	[法] 歹徒, 恶棍, 恶徒
 villainage	10	'vilәnidʒ, -lein-, vi'lein-	n. 隶农身份及地位, 农奴租地之条件
 villainess	9		n. 坏女人, 女恶棍, 女的反派角色
-villainies	10	ˈvɪləni:z	n. <正>邪恶行为, 恶行, 罪恶( villainy的名词复数 )
+villainies	8	ˈvɪləni:z	n. <正>邪恶行为, 恶行, 罪恶( villainy的名词复数 )
 villainous	8	'vilәnәs	a. 坏人似的, 恶棍的, 罪恶的, 极坏的	[法] 歹徒的:邪恶的, 恶的
 villainously	10	ˊvilәnәsli	adv. 恶徒地;卑鄙地
-villains	10	ˈvilənz	n. 恶棍( villain的复数形式 ); 罪犯; （小说、戏剧等中的）反面人物; 淘气鬼
+villains	5	ˈvilənz	n. 恶棍( villain的复数形式 ); 罪犯; （小说、戏剧等中的）反面人物; 淘气鬼
 villainy	8	'vilәni	n. 坏事, 恶行, 罪恶	[法] 卑鄙, 丑恶, 邪恶
 villanage	10	'vilinidʒ	n. 隶农身份及地位, 农奴租地之条件
 villanella	10	'vilә'nelә	[音]①农村舞曲, 维拉涅拉歌舞(意大利古代农村的一种歌舞) ②那不勒斯民歌(意大利16世纪时的一种无伴奏的歌曲, 如牧歌)
 villanelle	10	,vilә'nel	n. 维拉内拉诗( 16 世纪法国的一种19 行诗)
 villanette	10	vilә'net	小别墅
 villarsite	10	'vilɑ:,sait	变橄榄石
-villas	10	ˈvɪləz	n. 别墅, 公馆( villa的名词复数 ); <英>（城郊）住宅
+villas	3	ˈvɪləz	n. 别墅, 公馆( villa的名词复数 ); <英>（城郊）住宅
 villatic	10	vi'lætik	a. 别墅的, 村庄的, 田园的
 villaumite	10	vi'iәumait	氟盐
 ville	8		n. （法）城镇
@@ -1916,9 +1916,9 @@ vindaloo	9	'vindәlu:	n. (用大蒜、酒或醋作配料的)咖喱肉
 vindicability	10	.vindikә'biliti	n. 可辩护性, 可证明性	[法] 可辩护性, 可证明性
 vindicable	10	'vindikәbl	a. 可辩护的, 可辩明的, 可证明为正确的	[法] 可辩护的, 可证明为正确的, 可辩解的
 vindicate	6	'vindikeit	vt. 辩护, 证明...无辜, 维护	[法] 辩护, 辩解, 辩明
-vindicated	8	ˈvɪndɪˌkeɪtid	v. 澄清（某人/某事物）受到的责难或嫌疑( vindicate的过去式和过去分词 ); 表明或证明（所争辩的事物）属实、正当、
-vindicates	10	ˈvɪndɪˌkeɪts	n. 澄清（某人/某事物）受到的责难或嫌疑( vindicate的名词复数 ); 表明或证明（所争辩的事物）属实、正当、有效等;	v. 澄清（某人/某事物）受到的责难或嫌疑( vindicate的第三人称单数 ); 表明或证明（所争辩的事物）属实、正当、有效
-vindicating	10	ˈvɪndɪˌkeɪtɪŋ	v. 澄清（某人/某事物）受到的责难或嫌疑( vindicate的现在分词 ); 表明或证明（所争辩的事物）属实、正当、有效等;
+vindicated	6	ˈvɪndɪˌkeɪtid	v. 澄清（某人/某事物）受到的责难或嫌疑( vindicate的过去式和过去分词 ); 表明或证明（所争辩的事物）属实、正当、
+vindicates	6	ˈvɪndɪˌkeɪts	n. 澄清（某人/某事物）受到的责难或嫌疑( vindicate的名词复数 ); 表明或证明（所争辩的事物）属实、正当、有效等;	v. 澄清（某人/某事物）受到的责难或嫌疑( vindicate的第三人称单数 ); 表明或证明（所争辩的事物）属实、正当、有效
+vindicating	6	ˈvɪndɪˌkeɪtɪŋ	v. 澄清（某人/某事物）受到的责难或嫌疑( vindicate的现在分词 ); 表明或证明（所争辩的事物）属实、正当、有效等;
 vindication	7	.vindi'keiʃәn	n. 辩护, 证明无辜, 辩明	[法] 辩明, 辩白, 辩护
 vindicative	10	'vindikәtiv	a. 起证明作用的, 证明正当的	[法] 辩明的, 辩护的, 起辩护作用的
 vindicator	9	'vindikeitә	n. 辩护者, 维护者, 辩明者	[法] 辩护者, 证明者, 维护者
@@ -1944,12 +1944,12 @@ vineland	10	'vainlænd	n. (适宜于种植葡萄的)葡萄地
 vinelet	10	'vainlit	n. 藤本植物幼苗(尤指葡萄苗)
 viner	10	'vainә	豌豆收割机
 vinery	10	'vainәri	n. 葡萄园, 葡萄温室
-vines	8		[计] 虚拟网络软件
+vines	4		[计] 虚拟网络软件
 vinestock	10	vaɪ'nestɒk	藤本植物的砧木
 vinette	10	vaɪ'net	蔓叶花饰
 vineyard	5	'vinjәd	n. 葡萄园
 vineyardist	10	'vinjәdist	n. 葡萄园主,葡萄栽培人
-vineyards	10	ˈvɪnjədz	n. 葡萄园( vineyard的复数形式 )
+vineyards	5	ˈvɪnjədz	n. 葡萄园( vineyard的复数形式 )	n. 葡萄园
 vingt-et-un	10	'væntei'ә:ŋ	n. 二十一点牌戏
 vingtetun	10	,væŋtei'\\\\:ŋ	<法>n.= twenty-one
 vini	10	'vɪni:	abbr. viniculture 葡萄栽培
@@ -1978,11 +1978,11 @@ vintage car	4	ˈvɪntɪdʒ kɑ:	老式车
 vintage wine	4		佳酿
 vintage year	4		酿出好酒的年分, 有卓越成就的一年
 vintager	10	'vintidʒә	n. 采葡萄酿酒者
-vintages	10	ˈvɪntɪdʒz	n. （优良品牌的）葡萄酒( vintage的复数形式 ); 酿酒; 收获葡萄酿酒（的期间或季节）; 一个收获季节采得的葡萄（所
+vintages	4	ˈvɪntɪdʒz	n. （优良品牌的）葡萄酒( vintage的复数形式 ); 酿酒; 收获葡萄酿酒（的期间或季节）; 一个收获季节采得的葡萄（所
 vintaging	10	'vɪntɪdʒ	n. 葡萄收获期；葡萄酒酿造期	a. 古老的；最佳的；过时的	vt. 采葡萄；用葡萄酿酒	vi. 采葡萄
 vintlite	10	'vintlait	闪英粒玄岩
 vintner	8	'vintnә	n. 酒商
-vintners	10	ˈvɪntnəz	n. 酒商, 酿酒人( vintner的复数形式 )
+vintners	8	ˈvɪntnəz	n. 酒商, 酿酒人( vintner的复数形式 )
 vinton	10	'vintən	n. 文顿（男性名）
 vintry	10	'vaintri	酒窖
 viny	10	'vaini	a. 葡萄藤的, 像葡萄藤的, 多葡萄藤的
@@ -2016,17 +2016,17 @@ violanthrole	10	,vaiә'lænθrәul	二苯并羟蒽
 violanthrone	10	,vaiә'lænθrәun	蒽酮紫(紫色还原染料)
 violarine	10	'vaiәlәri:n	病毒紫菌素
 violarite	10	vai'әulә,rait	紫硫镍矿
-violas	10	vɪˈəʊləz	n. 中提琴( viola的复数形式 ); 中提琴演奏者; <植>堇菜属植物
+violas	6	vɪˈəʊləz	n. 中提琴( viola的复数形式 ); 中提琴演奏者; <植>堇菜属植物
 violate	3	'vaiәleit	vt. 违犯, 亵渎, 违反, 侵犯, 妨碍	[经] 违犯, 违反
 violate an agreement	3		违反协议
-violated	8	ˈvaiəleitid	v. 亵渎( violate的过去式和过去分词 ); 违反; 侵犯; 强奸
-violates	10	ˈvaiəleits	v. 亵渎( violate的第三人称单数 ); 违反; 侵犯; 强奸
-violating	10	ˈvaiəleitɪŋ	v. 亵渎( violate的现在分词 ); 违反; 侵犯; 强奸
+violated	3	ˈvaiəleitid	v. 亵渎( violate的过去式和过去分词 ); 违反; 侵犯; 强奸
+violates	3	ˈvaiəleits	v. 亵渎( violate的第三人称单数 ); 违反; 侵犯; 强奸
+violating	3	ˈvaiəleitɪŋ	v. 亵渎( violate的现在分词 ); 违反; 侵犯; 强奸
 violation	3	.vaiә'leiʃәn	n. 违反, 违背, 妨碍	[法] 违犯, 违背, 违反
-violations	10	vaɪə'leɪʃnz	n. 违反( violation的复数形式 ); 冒犯; 违反（行为、事例）; 强奸
+violations	3	vaɪə'leɪʃnz	n. 违反( violation的复数形式 ); 冒犯; 违反（行为、事例）; 强奸
 violative	9	'vaiәleitiv, -lә-	[法] 违犯的, 违反的, 妨害的
 violator	6	'vaiәleitә	n. 违反者, 违背者, 妨碍者	[法] 侵犯者, 违犯者, 妨碍者
-violators	10	'vaiəleitə	n. 违背者；违反者；妨碍者
+violators	6	'vaiəleitə	n. 违背者；违反者；妨碍者
 violaxanthin	10	vaiә'læksænθin	紫黄质, 堇菜黄质
 viole	10	vi'әjlei, vai-	n. 紫罗兰
 violence	2	'vaiәlәns	n. 猛烈, 暴力, 暴虐, 暴行	[法] 暴行, 暴力, 暴乱
@@ -2036,16 +2036,16 @@ violent storm	3	ˈvaiələnt stɔ:m	十一级风, 暴风; 暴风骤雨; 疾风�
 violently	4	'vaiәlәntli	adv. 猛烈地, 激烈地, 极端地
 violescent	10	.vaiә'lesnt	a. 偏紫罗兰色的	[医] 淡紫色的
 violet	6	'vaiәlit	n. 堇菜, 紫罗兰	a. 堇菜科的, 紫罗兰色的
-violets	10	ˈvaiəlits	n. 紫罗兰( violet的复数形式 ); 蓝紫色, 紫罗兰色
+violets	6	ˈvaiəlits	n. 紫罗兰( violet的复数形式 ); 蓝紫色, 紫罗兰色
 violetta	9	,vaiә'letә	n. 维奥莱塔(Violet 的异体)(f.)
 violette	8		n. 维奥莉特（女子名）
 violin	4	.vaiә'lin	n. 小提琴
 violin bow	4		小提琴弓
 violina	10	vaiә'li:nә	小提琴类音栓
 violinist	6	.vaiә'linist	n. 小提琴演奏者, 小提琴家
-violinists	10	vaɪəˈlɪnɪsts	n. 小提琴手( violinist的复数形式 )
+violinists	6	vaɪəˈlɪnɪsts	n. 小提琴手( violinist的复数形式 )
 violinmaker	10	,vaiә'lin,meikә(r)	n. 小提琴制作人,小提琴制作家
-violins	10	vaɪə'lɪnz	n. 小提琴( violin的复数形式 )
+violins	4	vaɪə'lɪnz	n. 小提琴( violin的复数形式 )	n. 小提琴
 violist	9	'vaiәlist	n. 中提琴演奏者
 violle	10	'vaiәlә	[光]外俄耳
 violoncellist	10	,vaiәlәn'tʃelist, ,viә-	n. 大提琴手
@@ -2062,11 +2062,11 @@ viperine	10	'vaipәrin	a. 毒蛇的	[医] 蝰的, 蝰
 viperish	10	'vaipәriʃ	a. 毒蛇似的, 恶毒的, 阴险的
 viperling	10	'vaipәliŋ	幼蝰
 viperous	10	'vaipәrәs	a. 毒蛇般的, 恶毒的, 阴险的
-vipers	10	ˈvaɪpəz	n. 蝰蛇( viper的复数形式 ); 毒蛇; 阴险恶毒的人; 奸诈者
+vipers	7	ˈvaɪpəz	n. 蝰蛇( viper的复数形式 ); 毒蛇; 阴险恶毒的人; 奸诈者
 vir	9	vә:	虚象
 virago	9	vi'rɑ:gәu	n. 泼妇, 悍妇
 viragoes	10	viˈrɑ:ɡəuz	n. 泼妇( virago的名词复数 )
-viragos	10	viˈrɑ:ɡəuz	n. 泼妇( virago的复数形式 )
+viragos	9	viˈrɑ:ɡəuz	n. 泼妇( virago的复数形式 )	n. 泼妇, 悍妇
 viral	5	'vairәl	a. 病毒的, 病毒引起的	[医] 病毒的
 virazon	10	'vairәzɔn	[西]海风, 维拉丛风
 vire	9		[地名] [法国] 维尔
@@ -2076,7 +2076,7 @@ virellous	10	vi'relәs	略带绿色的
 viremia	10	vai'ri:miә	n. <美> = viraemia
 virent	10	'virәnt	绿色的, 变草绿色的
 vireo	9	'viriәu	n. 绿鹃
-vires	10	'vaiәri:z	n. 活力
+vires	9	'vaiәri:z	n. 活力
 virescence	10	vi'resns	n. 变绿, 绿色
 virescent	10	vi'resnt	a. 淡绿色的, 带绿的, 变绿的
 virescite	10	'virisait	绿辉石
@@ -2095,7 +2095,7 @@ virgin mary	4		圣母玛利亚
 virgin soil	4		处女地,未开垦的荒地
 virgin wool	4	ˈvə:dʒin wul	n. 未经过加工的羊毛; 初剪羊毛; 新羊毛
 virginal	7	'vә:dʒinl	a. 处女的, 纯洁的, 没有玷污的, 未受精的	[医] 处女的
-virginals	10	vɜ:dʒɪnzl	n. 维金纳琴（方形, 有键盘, 无腿）
+virginals	7	vɜ:dʒɪnzl	n. 维金纳琴（方形, 有键盘, 无腿）
 virgineous	10	vә:'dʒiniәs	洁白色的
 virginhood	10	'v\\\\:dʒinhjd	n. 处女, 处女性, 童贞, 未婚女子的独身生活
 virginia	4	vә'dʒinjә	n. 弗吉尼亚
@@ -2106,7 +2106,7 @@ virginia reel	5		弗吉尼亚里尔舞（美国乡村舞蹈）
 virginian	7	vә'dʒinjәn, -niәn, v\\\\:-	n. 弗吉尼亚州的人
 virginity	6	vә'dʒiniti	n. 处女身份, 处女贞洁, 童贞	[医] 童贞, 纯洁
 virginogenia	10	vә:dʒinә'dʒi:niә	孤雌胎生蚜
-virgins	10	ˈvə:dʒinz	n. 处女, 童男( virgin的复数形式 ); 童贞玛利亚（耶稣之母）
+virgins	4	ˈvə:dʒinz	n. 处女, 童男( virgin的复数形式 ); 童贞玛利亚（耶稣之母）
 virginsbower	10	vә:dʒins'bauә	弗吉尼亚铁线莲
 virgo	8	'vә:ɡәu	n. [天]处女座；维尔格铬镍钨
 virgulate	10	'vә:gjulit	a. 棒状的
@@ -2164,12 +2164,12 @@ virtually	3	'vә:tʃuәli	adv. 事实上
 virtue	3	'vә:tju:	n. 德行, 美德, 优点, 功效, 效力	[法] 美德, 贞操, 优点
 virtuecrat	10	'və:tjukræt	n. 道德倡导者，卫道士[亦作 virtucrat]
 virtueless	10	'v\\\\:tju:lis, -tʃu:-	a. 没有道德的, 没有长处的, 没有效力的
-virtues	10	'vɜ:tʃu:z	n. 美德( virtue的复数形式 ); 德行; 优点; 长处
-virtuosi	10	,v\\\\:tjj'әjsi:,-tʃj-	n. 古玩癖, 名家
+virtues	3	'vɜ:tʃu:z	n. 美德( virtue的复数形式 ); 德行; 优点; 长处
+virtuosi	7	,v\\\\:tjj'әjsi:,-tʃj-	n. 古玩癖, 名家
 virtuosic	8	,vɜːtʃʊ'ɒsɪk	a. 艺术名家的, 艺术品收藏家的; 乐器演奏能手的
 virtuosity	7	.vә:tju'ɒsiti	n. 精湛技巧, 对古董等的爱好
 virtuoso	7	.vә:tju'әuzәu	n. 艺术品鉴赏家
-virtuosos	10	ˌvɜ:tʃu:ˈəʊsəʊz	n. 艺术大师( virtuoso的名词复数 ); 名家; 艺术爱好者; 古董收藏家
+virtuosos	7	ˌvɜ:tʃu:ˈəʊsəʊz	n. 艺术大师( virtuoso的名词复数 ); 名家; 艺术爱好者; 古董收藏家
 virtuous	6	'vә:tʃuәs	a. 品德高尚的, 公正的, 贞洁的, 有效力的
 virtuously	9		adv. 合乎道德地；品性正直地；善良地
 virtuousness	10	ˊvәːtjuәsnis	n. 有德;高洁;贞淑
@@ -2191,10 +2191,10 @@ vis-a-vis	10	vi:zɑ:'vi:	n. 面对面的人, 相向的座位	a. 面对面的	adv
 visa	4	'vi:zә	n. 签证	vt. 签发
 visage	7	'vizidʒ	n. 脸, 面貌, 容貌
 visaged	10	'vɪzɪdʒd	a. visage（面容, 外表）的变形
-visages	10	ˈvɪzɪdʒz	n. <文>脸( visage的复数形式 ); 面容; 外表; 外观
+visages	7	ˈvɪzɪdʒz	n. <文>脸( visage的复数形式 ); 面容; 外表; 外观
 visalgen	10	'vizәldʒәn	(=visual alignment generator)(电视机接收校正用)测试图发生器, 目视调整(接收机)用的振荡器
 visard	10	'vizәd, 'vaizәd	n. (=visor)面颊, 覆面
-visas	8	ˈvi:zəz	n. 签证( visa的名词复数 )
+visas	4	ˈvi:zəz	n. 签证( visa的名词复数 )
 visavis	10	ˊviːzaːviː	面对面,和...相对,和...相比,关于
 visbreaker	10	'vis,breikә	减粘裂化炉
 visbreaking	10	'vis,breikiŋ	减粘裂化, 减粘轻度裂化, 减低粘度
@@ -2243,7 +2243,7 @@ viscotron	10	'viskәtrɔn	通用粘度计
 viscount	5	'vaikaunt	n. 子爵
 viscountcy	10	'vaikajntsi	n. 子爵的身份, 地位, 头衔等
 viscountess	9	'vaikajntis	n. 子爵夫人, 女子爵
-viscounts	10	ˈvaɪˌkaʊnts	n. 子爵( viscount的复数形式 )
+viscounts	5	ˈvaɪˌkaʊnts	n. 子爵( viscount的复数形式 )	n. 子爵
 viscountship	10	'vaikajntʃip	n. 子爵的身份, 地位, 头衔等
 viscounty	10	'vaikajnti	n. 子爵的管辖区, 身份, 地位, 头衔等
 viscous	7	'viskәs	a. 粘的, 粘性的	[医] 粘的
@@ -2269,7 +2269,7 @@ visiogenic	10	,viziә'dʒenik	适于拍摄电视的
 vision	2	'viʒәn	n. 视觉, 眼光, 视力, 幻想	vt. 梦见, 想象, 显示
 visional	10	'viʒәnәl	a. 视力的, 虚幻的, 幻觉的, 幻影的
 visionally	10	ˊviʒәnli	adv. 虚幻地;像幻影地
-visionaries	10	ˈvɪʒəˌneri:z	n. 有幻觉的人( visionary的名词复数 ); 好幻想的人; 空想家; 有远见卓识者
+visionaries	5	ˈvɪʒəˌneri:z	n. 有幻觉的人( visionary的名词复数 ); 好幻想的人; 空想家; 有远见卓识者
 visionary	5	'viʒәnәri	a. 幻像的, 幻想的, 梦想的	n. 有眼力的人, 空想家, 梦想者
 visioned	10	'vɪʒ(ə)n	n. 视力；美景；眼力；幻象；想象力	vt. 想象；显现；梦见
 visionics	10	'vɪʒnɪks	视觉学
@@ -2281,28 +2281,28 @@ visit with	1		访问,看望;与…交谈
 visitable	9	'vɪzɪtəbl	a. 可以参观的；值得参观的; 可访问的；接受拜访的
 visitant	10	'vizitәnt	n. 贵宾, 幽魂
 visitation	5	.vizi'teiʃәn	n. 访问, 探望, 视察
-visitations	10	ˌviziˈteiʃənz	n. 访问( visitation的复数形式 ); 探望; 天罚; 天降的祸福
+visitations	5	ˌviziˈteiʃənz	n. 访问( visitation的复数形式 ); 探望; 天罚; 天降的祸福
 visitator	10	'viziteitә	n. 视察员,[宗](天主教的)巡查员
 visitatorial	10	.vizitә'tɒ:riәl	a. 视察的, 巡视的, 巡察的
-visiting	4	'vizitiŋ	n. 参观, 拜访, 访问
-visiting card	4		访问的名片
+visiting	1	'vizitiŋ	n. 参观, 拜访, 访问
+visiting card	1		访问的名片
 visiting fireman	4	ˈvizitiŋ ˈfaiəmən	n. 观光阔老, 挥土如金的贵宾
-visiting scholar	4	ˈvizitiŋ ˈskɔlə	访问学者，进修生
+visiting scholar	3	ˈvizitiŋ ˈskɔlə	访问学者，进修生
 visitor	2	'vizitә	n. 参观者, 游客, 访客	[法] 视察人, 检视人, 检查员
 visitorial	10	,vizi'tɔ:riәl	a. 访问的, 巡察的
-visitors	8		n. 访问者, 游客（visitor 复数）
+visitors	2		n. 访问者, 游客（visitor 复数）
 visive	10	'viziv, 'vaisiv	a. <古>视的,视力的,可看见的
 visna	10	'viznә	n. [兽医]绵羊脱髓鞘性脑白质炎
 visor	6	'vaizә	n. 面甲, 帽舌, 面罩
 visored	9	'vaɪzə	n. 遮阳板；面甲；帽舌	vt. （用面具等）遮护
-visors	10	ˈvaizəz	n. 面颊, 帽舌, 盔甲( visor的复数形式 ); 面窗
+visors	6	ˈvaizəz	n. 面颊, 帽舌, 盔甲( visor的复数形式 ); 面窗
 visotest	10	'visәtest	数字式校表仪
 vista	5	'vistә	n. 远景, 展望, 回想
 vistacon	10	'vistәkɔn	[美]铅靶管, 氧化铅视象管
 vistadome	10	'vistәdәjm	n. (客车车厢上的)观景车顶, 有观景车顶的客车车厢
 vistaed	10	'vistәd	a. 可了望的, 了望用的
 vistanex	10	'vistәneks	聚异丁烯, 聚丁烯合成橡胶[纤维]
-vistas	10	ˈvɪstəz	n. 长条形景色( vista的名词复数 ); 回顾; 展望; （未来可能发生的）一系列情景
+vistas	5	ˈvɪstəz	n. 长条形景色( vista的名词复数 ); 回顾; 展望; （未来可能发生的）一系列情景
 vistascope	10	'vistәskәup	合成图象[电视]摄象装置
 vistavision	10	'vistәviʒәn	n. 超视综艺体
 vistula	9	'vistjjlә, -tʃj-	维斯瓦河[波兰中部]
@@ -2326,12 +2326,12 @@ visualist	10	'vizjjәlist, -ʒjә-	n. 视觉型的人, 观察仪
 visuality	8		可视性
 visualization	6	.viʒuәlai'zeiʃәn	n. 可见性, 形象化	[医] 使显形, 造影[术], 想象
 visualize	5	'viʒuәlaiz	vt. 使看得见, 使具体化, 想象, 设想	vi. 想象, 显形
-visualized	9		a. 直观的；直视的
+visualized	5		a. 直观的；直视的
 visualizer	10	'viʒuәlaizә	n. 视觉型的人, 观察者
-visualizes	10	ˈviʒuəlaiziz	n. 在脑中使（某人或某物）形象化, 设想, 想像( visualize的名词复数 )	v. 在脑中使（某人或某物）形象化, 设想, 想像( visualize的第三人称单数 )
-visualizing	10	'vizjuәlaiziŋ	n. 肉眼观察
+visualizes	5	ˈviʒuəlaiziz	n. 在脑中使（某人或某物）形象化, 设想, 想像( visualize的名词复数 )	v. 在脑中使（某人或某物）形象化, 设想, 想像( visualize的第三人称单数 )
+visualizing	5	'vizjuәlaiziŋ	n. 肉眼观察
 visually	4	'vizjjәli	adv. 看, 视力, 视觉, 可见, 凭视力, 看到, 看得见, 光学, 形象化, 栩栩如生
-visuals	7	'vɪʒʊəlz	n. 视觉资料（指说明性的图片, 影片等）( visual的名词复数 )
+visuals	3	'vɪʒʊəlz	n. 视觉资料（指说明性的图片, 影片等）( visual的名词复数 )
 visuometer	10	viʒju'ɔmitә	视力计
 visuopsychic	10	,vizjjәj'saikik, -ʒjәj-	a. 精神视觉的
 visuosensory	10	,vizjjәj'sensәri, -ʒjәj-	a. 视觉的
@@ -2353,11 +2353,11 @@ vitalistic	10	.vaitә'listik	a. 生机论的, 活力论的	[医] 生机论的, �
 vitality	5	vai'tæliti	n. 活力, 生命力	[医] 生机, 活力, 生活
 vitalization	10	.vaitәlai'zeiʃәn	n. 赋予生命
 vitalize	9	'vaitlaiz	vt. 赋予生命, 给予活力, 使有生气	[医] 使有生机, 活力化
-vitalized	10	ˈvaitəlaizd	v. 赋予生命( vitalize的过去分词 ); 给予…生命; 使有生气; 激发
-vitalizes	10	ˈvaitəlaiziz	v. 赋予生命( vitalize的第三人称单数 ); 给予…生命; 使有生气; 激发
-vitalizing	10	ˈvaitəlaizɪŋ	v. 赋予生命( vitalize的现在分词 ); 给予…生命; 使有生气; 激发
+vitalized	9	ˈvaitəlaizd	v. 赋予生命( vitalize的过去分词 ); 给予…生命; 使有生气; 激发
+vitalizes	9	ˈvaitəlaiziz	v. 赋予生命( vitalize的第三人称单数 ); 给予…生命; 使有生气; 激发
+vitalizing	9	ˈvaitəlaizɪŋ	v. 赋予生命( vitalize的现在分词 ); 给予…生命; 使有生气; 激发
 vitally	6	'vaitli	adv. 与生命有关地, 致命地, 紧要地
-vitals	10	'vaitlz	n. 重要器官, 要害, 命脉	[医] 活命器官, 紧要器官
+vitals	2	'vaitlz	n. 重要器官, 要害, 命脉	[医] 活命器官, 紧要器官
 vitamer	10	'vaitәmә	n. 类维生素
 vitameter	10	vai'tæmitә	维生素分析器
 vitamin	3	'vaitәmin	n. 维生素	[化] 维生素
@@ -2368,7 +2368,7 @@ vitaminic	10	'vaitәminik	a. 维生素的
 vitaminize	10	'vitәminaiz, 'vaitә-	vt. 在…加入维生素
 vitaminology	10	.vaitәmi'nɒlәdʒi	n. 维生素学	[医] 维生素学
 vitaminosis	10	vaitәmi'nәusis	维生素过多症
-vitamins	10	vaɪtəmɪnz	n. 维生素（ vitamin的复数形式 ）
+vitamins	3	vaɪtəmɪnz	n. 维生素（ vitamin的复数形式 ）	n. 维生素	[化] 维生素
 vitaminstoss	10	,vitә'minstɔs	维生素大剂量治疗
 vitamycin	10	,vitә'maisin	维他霉素
 vitapath	10	'vitәpɑ:θ	生命医术派
@@ -2384,9 +2384,9 @@ vitellus	10	vi'telәs	n. 卵黄	[医] 卵黄
 vitesse	9		n. 维特斯（姓氏）
 vitiable	10	'viʃiәbl	a. 能被损坏的, 可使腐败的, 可使无效的
 vitiate	7	'viʃieit	vt. 使变质, 污染, 使堕落, 败坏, 使失效	[法] 败坏, 污损, 污染
-vitiated	10	ˈvɪʃi:ˌeɪtid	v. （使）削弱( vitiate的过去式和过去分词 ); （使）破坏; （使）损害; （使）无效
-vitiates	10	ˈvɪʃi:ˌeɪts	v. （使）削弱( vitiate的第三人称单数 ); （使）破坏; （使）损害; （使）无效
-vitiating	10	ˈvɪʃi:ˌeɪtɪŋ	v. （使）削弱( vitiate的现在分词 ); （使）破坏; （使）损害; （使）无效
+vitiated	7	ˈvɪʃi:ˌeɪtid	v. （使）削弱( vitiate的过去式和过去分词 ); （使）破坏; （使）损害; （使）无效
+vitiates	7	ˈvɪʃi:ˌeɪts	v. （使）削弱( vitiate的第三人称单数 ); （使）破坏; （使）损害; （使）无效
+vitiating	7	ˈvɪʃi:ˌeɪtɪŋ	v. （使）削弱( vitiate的现在分词 ); （使）破坏; （使）损害; （使）无效
 vitiation	10	.viʃi'eiʃәn	n. 污染, 损害, 败坏, 造成无效	[法] 败坏, 污损, 污染
 vitiator	10	'viʃieitә	n. 损害者, 使失效者	[法] 败坏者, 污损者, 使无效者
 viticetum	10	,viti'si:tәm	n. 藤本植物园,葡萄园
@@ -2409,21 +2409,21 @@ vitrifacture	10	'vitrifæktʃә(r)	n. 玻璃制造(业)
 vitrifiable	10	'vitrifaiәbl	a. 可玻璃化的
 vitrification	10	.vitrifi'keiʃәn	n. 玻璃化, 玻璃化物	[化] 玻璃固化
 vitrified	10	'vɪtrɪfaɪd	v. （使）成玻璃[玻璃状物体]( vitrify的过去式和过去分词 )
-vitrifies	10	ˈvitrifaiz	v. （使）成玻璃[玻璃状物体]( vitrify的第三人称单数 )
+vitrifies	8	ˈvitrifaiz	v. （使）成玻璃[玻璃状物体]( vitrify的第三人称单数 )
 vitriform	10	'vitrifɒ:m	a. 呈玻璃状的
 vitrify	8	'vitrifai	vt.vi. (使)玻璃化
-vitrifying	10	ˈvitrifaiŋ	v. （使）成玻璃[玻璃状物体]( vitrify的现在分词 )
+vitrifying	8	ˈvitrifaiŋ	v. （使）成玻璃[玻璃状物体]( vitrify的现在分词 )
 vitrine	8	vi'tri:n	n. 陈列用玻璃橱窗
 vitrinite	8	vɪt'rɪnaɪt	镜质体, 镜质组
 vitriol	8	'vitriәl	n. 硫酸盐, 矾油, 矾, 语言尖刻	vt. 用硫酸处理
 vitriol-throwing	10	'vitriәl,θrәjiŋ, -ɔl-	n. 泼硫酸毁容貌报复	[法] 泼硫酸
 vitriolate	10	'vitriәleit	vt.把…变成硫酸(盐)
-vitrioled	10	'vɪtrɪəl	n. 硫酸, [无化] 硫酸盐；尖刻的话	vt. 用硫酸处理；用尖刻的话伤害
+vitrioled	8	'vɪtrɪəl	n. 硫酸, [无化] 硫酸盐；尖刻的话	vt. 用硫酸处理；用尖刻的话伤害
 vitriolic	7	.vitri'ɒlik	a. 硫酸的, 像硫酸的, 语言刻薄的
-vitrioling	10	'vɪtrɪəl	n. 硫酸, [无化] 硫酸盐；尖刻的话	vt. 用硫酸处理；用尖刻的话伤害
+vitrioling	8	'vɪtrɪəl	n. 硫酸, [无化] 硫酸盐；尖刻的话	vt. 用硫酸处理；用尖刻的话伤害
 vitriolization	10	vɪtraɪəlaɪ'zeɪʃn	硫酸处理, 硫酸盐化
 vitriolize	10	'vitriәlaiz	vt. 使硫酸化, 用硫酸处理, 泼硫酸毁...的容貌	[法] 以硫酸伤人
-vitriols	10	'vɪtrɪəl	n. 硫酸, [无化] 硫酸盐；尖刻的话	vt. 用硫酸处理；用尖刻的话伤害
+vitriols	8	'vɪtrɪəl	n. 硫酸, [无化] 硫酸盐；尖刻的话	vt. 用硫酸处理；用尖刻的话伤害
 vitriolum	10	vitri'әulәm	矾
 vitrite	10	vɪt'raɪt	微镜煤
 vitrolite	10	'vitrәlait	一种不透明的玻璃
@@ -2441,9 +2441,9 @@ vitular	10	'vitjjlә(r)	a. 小牛的,牛犊的
 vitulary	10	'vitjulәri	小牛的
 vituline	10	'vitjulain	a. 小牛的, 小牛肉的
 vituperate	8	vi'tju:pәreit	vt. 辱骂, 责骂	[法] 责骂, 辱骂, 谩骂
-vituperated	10	vaɪˈtu:pəˌreɪtid	v. 谩骂, 辱骂( vituperate的过去分词 )
-vituperates	10	vaɪˈtu:pəˌreɪts	v. 谩骂, 辱骂( vituperate的第三人称单数 )
-vituperating	10	vaɪˈtu:pəˌreɪtɪŋ	v. 谩骂, 辱骂( vituperate的现在分词 )
+vituperated	8	vaɪˈtu:pəˌreɪtid	v. 谩骂, 辱骂( vituperate的过去分词 )
+vituperates	8	vaɪˈtu:pəˌreɪts	v. 谩骂, 辱骂( vituperate的第三人称单数 )
+vituperating	8	vaɪˈtu:pəˌreɪtɪŋ	v. 谩骂, 辱骂( vituperate的现在分词 )
 vituperation	9	vitju:pә'reiʃәn	n. 谩骂, 辱骂	[法] 辱骂, 责骂, 诽谤
 vituperative	8	vi'tju:pәreitiv	a. 责骂的, 叱责的
 vituperator	10	vi'tju:pәreitә(r), vai-	n. 谩骂者, 辱骂者, 咒骂者	[法] 责骂者, 辱骂者, 谩骂者
@@ -2463,7 +2463,7 @@ vivandiere	10	,vi:vɔŋ'djer	n. 随军女小贩
 vivaria	10	vaɪˈveəriə	n. （由人工造成、环境与动物所处的自然条件相似的）玻璃池[钵]( vivarium的名词复数 ); （与自然条件相似的）动物园
 vivarium	10	vai'vєәriәm	n. 动物园, 植物园
 vivariums	10	vaiˈvɛəriəmz	n. （由人工造成、环境与动物所处的自然条件相似的）玻璃池[钵]( vivarium的名词复数 ); （与自然条件相似的）动物园
-vivas	10	ˈvi:vəz	n. <意><西>万岁的欢呼, 欢呼声( viva的复数形式 )
+vivas	7	ˈvi:vəz	n. <意><西>万岁的欢呼, 欢呼声( viva的复数形式 )
 vivat	10	'vaivæt	<拉> int.& n.= viva
 vivavoce	10	ˊvaivә ˊvousi	adv. 口头地;口试
 vivax	10	'vaivæks	n. 疟原虫(指引起疟疾的单细胞动物)
@@ -2471,7 +2471,7 @@ vive	9	vi:v	a. 有生气的；活泼的
 vivekananda	10	,vi:vəkə'nʌndə	维韦卡南达 (1863～1902，印度哲学家、印度教改革家)
 viverrine	10	vai'verin	a. 灵猫科的
 vivers	10	'vaivәz	n. 食品, 粮食
-vives	10	vaivz	[兽](马的)颌下腺炎[肥大]
+vives	9	vaivz	[兽](马的)颌下腺炎[肥大]
 vivian	7	'viviәn	n. 维维安（女子名）
 vivid	4	'vivid	a. 生动的, 鲜明的, 鲜艳的, 活泼的, 逼真的, 清晰的
 vividiffusion	10	'vividi'fju:ʒәn	活体扩散法
@@ -2481,7 +2481,7 @@ vivien	7		n. 薇薇安（女子名）
 vivienne	8	'viviən	n. 维维恩（女子名）
 vivific	10	vai'vifik	a. 赋予生气的, 使活跃的, 使生动的
 vivification	10	.vivifi'keiʃәn	n. 恢愎生气, 活跃	[医] 活质化(同化为活质)
-vivified	10	ˈvivifaid	v. 使具有生气, 使生动( vivify的过去式 )
+vivified	9	ˈvivifaid	v. 使具有生气, 使生动( vivify的过去式 )
 vivifier	10	'vivifaiә(r)	n. 赋予生气者(或物)
 vivify	9	'vivifai	vt. 给与生气, 使生动, 使活跃
 vivipara	10	vi'vipәrә, vai-	胎生动物
@@ -2500,7 +2500,7 @@ vivo	8	'vi:vәu	adv. 活泼地；生动地（等于vivace）
 vivosphere	10	'vivәsfiә	生物圈
 vixen	7	'viksn	n. 雌狐, 悍妇, 泼妇	[法] 恶妇, 刁妇, 泼妇
 vixenish	10	'viksniʃ	a. 凶焊的, 好吵架的, 脾气大的
-vixens	10	ˈvɪksənz	n. 雌狐( vixen的复数形式 ); 泼妇; 刁妇; 坏心眼的女人
+vixens	7	ˈvɪksənz	n. 雌狐( vixen的复数形式 ); 泼妇; 刁妇; 坏心眼的女人
 viyella	9	vai'jelә, vi-	n. 维耶勒法兰绒[商标名]
 viz	6	vɪz	adv. <正, 书, 尤英>即, 就是
 vizard	10	'vizɑ:d, -zәd	n. 面颊, 腹面
@@ -2535,7 +2535,7 @@ vo	8		abbr. 口头命令（Verbal Order）
 vocab	9	'vəʊkæb	abbr. vocabulary 词汇, 词汇量
 vocable	10	'vәukәbl	n. 词, 词外壳	a. 可发音的
 vocabular	10	vәj'kæbjjlә(r)	a. 词汇的
-vocabularies	10	vəˈkæbjuləriz	n. （某一语言的）词汇( vocabulary的名词复数 ); （尤指外语教科书中附有释义的）词汇表; （某人掌握或使用的）词
+vocabularies	4	vəˈkæbjuləriz	n. （某一语言的）词汇( vocabulary的名词复数 ); （尤指外语教科书中附有释义的）词汇表; （某人掌握或使用的）词
 vocabulary	4	vә'kæbjulәri	n. 词汇(量), 词汇表	[计] 词表
 vocabulary entry	4		词条
 vocal	4	'vәukl	a. 嗓音的, 声音的, 有声的, 歌唱的	n. 元音, 声乐作品
@@ -2549,16 +2549,16 @@ vocalisation	9	,vәjkәlai'zeiʃәn; - li'z-	n. <主英>= vocalization
 vocalise	9	'vәjkәlaiz	vi.vt. 发声, 唱, 说	vi. 练声
 vocalism	10	'vәukәlizm	n. 发声法, 歌唱, 元音系统
 vocalist	6	'vәukәlist	n. 声乐家, 歌手
-vocalists	10	ˈvəʊkəlɪsts	n. 歌唱家, 声乐家( vocalist的复数形式 )
+vocalists	6	ˈvəʊkəlɪsts	n. 歌唱家, 声乐家( vocalist的复数形式 )
 vocality	10	vəʊ'kælɪtɪ	n. 声乐, 声音
 vocalization	7	.vәukәlai'zeiʃәn	n. 发声, 元音化	[医] 发音, 发声
 vocalize	8	'vәukәlaiz	vt. 使发声, 使发成元音	vi. 发声, 练声, 元音化
-vocalized	10	ˈvəʊkəˌlaɪzd	v. 成为有声( vocalize的过去式和过去分词 )
-vocalizes	10	ˈvəʊkəˌlaɪziz	v. 成为有声( vocalize的第三人称单数 )
-vocalizing	10	ˈvəʊkəˌlaɪzɪŋ	v. 成为有声( vocalize的现在分词 )
+vocalized	8	ˈvəʊkəˌlaɪzd	v. 成为有声( vocalize的过去式和过去分词 )
+vocalizes	8	ˈvəʊkəˌlaɪziz	v. 成为有声( vocalize的第三人称单数 )
+vocalizing	8	ˈvəʊkəˌlaɪzɪŋ	v. 成为有声( vocalize的现在分词 )	vt. 使发声, 使发成元音	vi. 发声, 练声, 元音化
 vocally	8	'vәukli	adv. 用声音, 用口头
 vocaloid	10	'vәukәlɔid	领音半辅音(如英语r)
-vocals	7	'vəʊkəlz	n. （乐曲中的）歌唱部份, 声乐部份( vocal的名词复数 )
+vocals	4	'vəʊkəlz	n. （乐曲中的）歌唱部份, 声乐部份( vocal的名词复数 )
 vocation	5	vәu'keiʃәn	n. 职业, 天命, 天职, 才能, 行业	[法] 行业, 职业, 职业上的才能
 vocational	4	vәu'keiʃәnl	a. 职业的	[法] 职业上的, 天职的
 vocational rehabilitation	4	vəuˈkeiʃənl ˌri:həˌbɪlɪˈteɪʃən	职业康复
@@ -2566,10 +2566,10 @@ vocational school	4	vəuˈkeiʃənl sku:l	n. 职业学校
 vocationalism	10	vəʊ'keɪʃnəlɪzəm	强调职业教育的主张, 职业教育论
 vocationalize	10	vәj'keiʃәnәlaiz	vt.以就业为目的设计(或调整),使职业化
 vocationally	9		adv. 职业上地；职业性地
-vocations	10	vəʊˈkeɪʃənz	n. （认为特别适合自己的）职业( vocation的复数形式 ); 使命; 神召; （认为某种工作或生活方式特别适合自己的）信
+vocations	5	vəʊˈkeɪʃənz	n. （认为特别适合自己的）职业( vocation的复数形式 ); 使命; 神召; （认为某种工作或生活方式特别适合自己的）信
 vocative	10	'vɒkәtiv	a. 呼格的, 呼唤的	n. 呼格
 vocatively	10	ˊvɒkәtivli	adv. 当唿格地
-vocatives	10	'vɒkətɪvz	n. 呼格( vocative的复数形式 )
+vocatives	10	'vɒkətɪvz	n. 呼格( vocative的复数形式 )	a. 呼格的, 呼唤的	n. 呼格
 voces	10	'vәusi:z	vox 的复数
 vociferance	10	vәu'sifәrәns	n. 叫喊, 喧嚷, 吵闹
 vociferant	10	vәu'sifәrәnt	a. 大声喊的, 喊叫的
@@ -2585,7 +2585,7 @@ vocoder	10	'vәu.kәudә	n. 音码器, 声音合成机	[计] 声码器
 vocoid	10	'vәukɔid	n. [语]元音
 vodafone	8		n. 沃达丰（英国电信企业）
 vodka	5	'vɒdkә	n. 伏特加酒	[化] 伏特加酒
-vodkas	10	ˈvɔdkəz	n. （原产于俄罗斯的）伏特加酒( vodka的复数形式 )
+vodkas	5	ˈvɔdkəz	n. （原产于俄罗斯的）伏特加酒( vodka的复数形式 )
 vodkatini	10	,vɔdkә'ti:ni	n. = vodka martini [缩合]
 vodun	10	vәj'du:n	n. 伏都教(非洲、西印度群岛等地的一种土著教)
 voe	8	vәu	n. 小湾
@@ -2607,14 +2607,14 @@ voice part	1		声部
 voice-activated	10	'vɔɪs'æktɪveɪtɪd	adj. 声控的; 通过声音启动的
 voice-mail	10	'vɔɪsm'eɪl	电子语音邮件
 voice-overed	10	'vɔis,əuvə	n. 画外音；（电影或电视）旁白
-voiced	8	vɒist	a. 嗓音...的, 浊音的
+voiced	1	vɒist	a. 嗓音...的, 浊音的
 voiceless	7	'vɒislis	a. 无声的	[法] 沉默的, 无声的, 未说出来的
 voicelessly	10	vɔɪs'lezslaɪ	adv. 无声地, 无发言权地
 voicemail	8	ˈvɔɪsmeɪl	n. 语音信箱
 voiceover	10	'vɔis,əuvə	n. 画外音, 解说者的声音
 voiceprint	9	'vɒisprint	n. 声纹	[法] 声纹
 voicespond	10	'vɔispɔnd	vi.口声通信(with)
-voicing	8		n. 发言；牵动声带；调声
+voicing	1		n. 发言；牵动声带；调声
 void	4	vɒid	n. 空虚, 空间, 空白, 空隙, 空虚感	a. 空的, 无效的, 无人的, 没有的, 无用的	[计] 脱墨; 空白点
 void a decision	4		取消一项决定
 void deck	4		公寓楼大堂（在底层, 常为公用）
@@ -2624,7 +2624,7 @@ void-free	10	'vɔɪdfr'i:	无空隙的
 voidable	8	'vɒidәbl	a. 可使无效的, 可以撤销的	[经] 可撤销的
 voidage	10	'vɔididʒ	空隙度
 voidance	10	'vɒidәns	n. 宣告无效, 排泄, 取消, 废除, 空缺	[法] 取消, 无效, 放弃
-voided	9	ˈvɔidid	a. 空的； （纹章图案）中空的	v. 使无效( void的过去式和过去分词 ); 宣布…作废; 取消; 排泄
+voided	4	ˈvɔidid	a. 空的； （纹章图案）中空的	v. 使无效( void的过去式和过去分词 ); 宣布…作废; 取消; 排泄
 voigtite	10	'vɔi^tait	铁黑蛭石
 voila	9		int. （法）瞧；可不是
 voile	8	vɒil	n. 巴里纱, 薄纱
@@ -2647,9 +2647,9 @@ volatility	5	.vɒlә'tiliti	n. 挥发性, 挥发度, 轻快, 易变, 短暂	[计
 volatilizable	10	vɔ'lætilaizәbl; 'vɔlәti-	a. 可挥发的, 可发散的
 volatilization	10	vɒ.lætilai'zeiʃәn	n. 挥发, 发散	[化] 挥发
 volatilize	10	'vɒlәtilaiz	vt. 使挥发, 使发散	vi. 挥发
-volatilized	10	vəˈlætilaizd	v. 挥发( volatilize的过去分词 )
+volatilized	10	vəˈlætilaizd	v. 挥发( volatilize的过去分词 )	vt. 使挥发, 使发散	vi. 挥发
 volatilizes	10	vəˈlætilaiziz	v. 挥发( volatilize的第三人称单数 )
-volatilizing	10	vəˈlætilaizɪŋ	v. 挥发( volatilize的现在分词 )
+volatilizing	10	vəˈlætilaizɪŋ	v. 挥发( volatilize的现在分词 )	vt. 使挥发, 使发散	vi. 挥发
 volation	10	vәj'leiʃәn	n. 飞行,(尤指鸟类的)飞行能力
 volauvent	10	,vɔlәj'vɔŋ	<法> n.鱼肉香菇馅饼
 volborthite	10	'vɔlbɔθait	钙钒铜矿
@@ -2661,7 +2661,7 @@ volcanic glass	5	vɔlˈkænɪk ɡlɑ:s	n. 火山玻璃, 松脂石
 volcanic rock	5	vɔlˈkænɪk rɔk	火山岩
 volcanically	9	vɒl'kænikli	adv. 火山似地, 激烈地, 猛烈地
 volcaniclastic	10	vɔl,kæni'klæstik	a. 火山碎屑的
-volcanics	10	vɔl'kæniks	火山岩
+volcanics	5	vɔl'kæniks	火山岩
 volcanism	8	'vɒlkәnizm	n. 火山作用
 volcanist	10	'vɒlkәnist	n. 火山学家
 volcanite	10	'vɔlkәnait	歪辉熔岩
@@ -2676,7 +2676,7 @@ volcanotectonic	10	vɔl,kænәtek'tɔnik	a. 火山构造(作用)的
 volchonskoite	10	'vɔltʃɔnskәait	铬高岭石
 voldemort	10	'vɔldəmɔ:t	n. 伏地魔（《哈利波特》里的人物）
 vole	7	vәul	n. 田鼠, 大满贯	vi. 赢得大满贯, 全胜
-voles	10	vəulz	n. 野鼠类( vole的复数形式 ); 全胜; 大满贯; 孤注一掷
+voles	7	vəulz	n. 野鼠类( vole的复数形式 ); 全胜; 大满贯; 孤注一掷
 volga	8	'vɔl^ә	伏尔加河[苏联西部](欧洲第一大河)
 volitant	10	'vɒlitәnt	a. 能飞的, 飞翔的
 volitation	10	.vɒli'teiʃәn	n. 飞行
@@ -2699,17 +2699,17 @@ volleyball court	5	ˈvɔlibɔ:l kɔ:t	排球场
 volleyball game	5	ˈvɔlibɔ:l ɡeim	排球赛
 volleyball net	5	ˈvɔlibɔ:l net	排球网
 volleyball player	5	ˈvɔlibɔ:l ˈpleɪə	排球运动员
-volleyed	10	ˈvɔlid	v. 群射, 齐射( volley的过去式和过去分词 ); 截击（球）; （网球运动中）截击
-volleying	10	ˈvɔliŋ	v. 群射, 齐射( volley的现在分词 ); 截击（球）; （网球运动中）截击
-volleys	10	ˈvɔliz	n. 群射( volley的名词复数 ); 齐射; 截击; 拦击	v. 群射, 齐射( volley的第三人称单数 ); 截击（球）; （网球运动中）截击
+volleyed	6	ˈvɔlid	v. 群射, 齐射( volley的过去式和过去分词 ); 截击（球）; （网球运动中）截击
+volleying	6	ˈvɔliŋ	v. 群射, 齐射( volley的现在分词 ); 截击（球）; （网球运动中）截击
+volleys	6	ˈvɔliz	n. 群射( volley的名词复数 ); 齐射; 截击; 拦击	v. 群射, 齐射( volley的第三人称单数 ); 截击（球）; （网球运动中）截击
 volost	10	'vәulɔst	(沙俄时代的)小行政区
 volplane	10	'vɔlplein	n. [空]滑翔	v. 滑翔下降
-vols	8		abbr. 容量（volumes）
+vols	4		abbr. 容量（volumes）
 volt	6	vәult	n. 伏特	[化] 伏特
 volt-ampere	10	'vәjlt'æmpeә(r)	n. 伏安	[电] 伏安
 volta	9	'vɔ:ltɑ:	[电] 伏打
 voltage	4	'vәultidʒ	n. 电压, 伏特数	[化] 电压
-voltages	10	ˈvəultidʒz	n. 电压, 伏特数( voltage的复数形式 )
+voltages	4	ˈvəultidʒz	n. 电压, 伏特数( voltage的复数形式 )
 voltaic	9	vɒl'teiik	a. 电流的	[医] 伏打电的, [直]流电的
 voltaire	7		n. 伏尔泰（法国启蒙思想家、哲学家、作家、历史学家）
 voltaism	10	'vɔltәizәm	n. 流电, 流电学
@@ -2721,7 +2721,7 @@ volti	10	'vɔ:lti:	vi.[音]翻页
 voltmeter	9	'vәultmi:tә	n. 伏特计	[化] 伏特计
 voltolization	10	,vɔltәlai'zeiʃәn; -li'z-	n. 无声放电处理, 高电压处理,电聚
 voltolize	10	'vɔltәlaiz	vt.对…作无声放电处理, 对…作高电压处理
-volts	10	vəults	n. <物>（电压单位）伏特( volt的复数形式 )
+volts	6	vəults	n. <物>（电压单位）伏特( volt的复数形式 )
 voltzite	10	vəʊlt'saɪt	肝锌矿
 volubilate	10	vɔ'lju:bilit	a. <废>[植]缠绕的
 volubile	10	'vɔljjbil	a. <废>[植]缠绕的
@@ -2737,7 +2737,7 @@ volumeless	10	'vɔlju:mlis, -ljәm-	a. 不占容积的
 volumen	10	vә'lju:mәn	n. 羊皮纸(或似羊皮纸)书卷
 volumenometer	10	.vɒljumi'nɒmitә	n. 排水容积计, 体积计	[医] 容积计
 volumenometry	10	vəl'ju:menəʊmɪtrɪ	折积法
-volumes	10	'vɒlju:mz	n. 量( volume的复数形式 ); 书; 音量; 卷
+volumes	2	'vɒlju:mz	n. 量( volume的复数形式 ); 书; 音量; 卷
 volumescope	10	'vɒlju:meskəʊp	气体体积计
 volumeter	10	vɒ'lju:mitә	n. 体积计, 容积计	[化] 体积计
 volumetric	8	vɔljj'metrik	a. 测定体积的
@@ -2747,7 +2747,7 @@ voluminous	6	vә'lju:minәs	a. 卷数多的, 大部头的, 著书多的, 长篇�
 voluminously	10	və'lu:mɪnəslɪ	adv. 宽松地; 容量大地; 篇幅长地; 庞大地
 voluminousness	10	vәˊljuːminәsnis	n. 浩瀚;宽敞
 volumizer	10	ˈvɔljumaizə	n. 浓发剂
-voluntaries	10	ˈvɔləntəriz	n. 自愿的( voluntary的名词复数 ); 志愿的; 义务的; 可控的
+voluntaries	3	ˈvɔləntəriz	n. 自愿的( voluntary的名词复数 ); 志愿的; 义务的; 可控的
 voluntarily	5	.vɒlәn'terili	adv. 自愿地, 以自由意志
 voluntariness	9	'vɒlәntәrinis	n. 自愿, 志愿, 自动
 voluntarism	9	'vɒlәntәrizm	n. 唯意志论, 志愿主义
@@ -2757,10 +2757,10 @@ voluntary	3	'vɒlәntәri	a. 自动的, 自愿的, 故意的, 志愿的, 自发�
 voluntary school	3		民办小学
 voluntaryism	10	'vɒlәntәriizm	n. 自愿捐助维持制度, 志愿兵制度
 volunteer	3	.vɒlәn'tiә	n. 志愿者	a. 志愿的	v. 自愿
-volunteered	10	ˌvɔlənˈtiəd	v. 自动提供, 自愿效劳( volunteer的过去式和过去分词 ); 主动建议（或告诉）; （未经当事人同意）举荐; 自愿参
-volunteering	10	ˌvɔlənˈtiərɪŋ	v. 自动提供, 自愿效劳( volunteer的现在分词 ); 主动建议（或告诉）; （未经当事人同意）举荐; 自愿参军
+volunteered	3	ˌvɔlənˈtiəd	v. 自动提供, 自愿效劳( volunteer的过去式和过去分词 ); 主动建议（或告诉）; （未经当事人同意）举荐; 自愿参
+volunteering	3	ˌvɔlənˈtiərɪŋ	v. 自动提供, 自愿效劳( volunteer的现在分词 ); 主动建议（或告诉）; （未经当事人同意）举荐; 自愿参军
 volunteerism	7	ˌvɒlən'tɪərɪzəm	n. 自愿捐助维持主义； 志愿兵制度
-volunteers	8	ˌvɔlənˈtiəz	n. 义务工作者( volunteer的名词复数 ); 志愿者; 自告奋勇者; 主动做某事的人	v. 自动提供, 自愿效劳( volunteer的第三人称单数 ); 主动建议（或告诉）; （未经当事人同意）举荐; 自愿参军
+volunteers	3	ˌvɔlənˈtiəz	n. 义务工作者( volunteer的名词复数 ); 志愿者; 自告奋勇者; 主动做某事的人	v. 自动提供, 自愿效劳( volunteer的第三人称单数 ); 主动建议（或告诉）; （未经当事人同意）举荐; 自愿参军
 voluptuaries	10	vəˈlʌptʃu:ˌeri:z	n. 骄奢淫逸的人, 酒色之徒( voluptuary的名词复数 )
 voluptuary	10	vә'lʌptʃuәri	a. 耽于酒色的	n. 酒色之徒
 voluptuous	7	vә'lʌptjәs	a. 骄奢淫逸的, 贪图酒色的, 妖娆的, 肉欲的, 激起情欲的, 色情的
@@ -2770,24 +2770,24 @@ volute	9	vә'lju:t	n. 螺旋形, 盘涡形, 涡形花样, 涡螺	a. 涡形的, �
 volution	10	vә'lju:ʃәn	n. 涡卷, 涡旋, 螺旋
 volvo	5	'vɔlvәj	n. 沃尔沃（汽车品牌, 总部设在瑞典）
 vomit	5	'vɒmit	vt. 吐出, 呕吐	vi. 呕吐	n. 呕吐, 呕吐物, 催吐剂
-vomiting	8		n. 呕吐	[医] 呕吐
+vomiting	5		n. 呕吐	[医] 呕吐
 vomitive	10	'vɒmitiv	a. 呕吐的, 使呕吐的	n. 催吐剂
 vomito	10	'vɔmitәj	n. (尤指黄热病人的)黑色呕吐物
 vomitories	10	'vɒmɪt(ə)rɪ	n. 催吐剂；出入口	a. 呕吐的；使呕吐的
 vomitorium	10	,vɔmi'tɔ:riәm	n. (尤指古罗马竞技场的)大通道,出入通道
 vomitory	10	'vɒmitәri	a. 呕吐的, 使呕吐的	n. 催吐剂, 出入通道
 vomitous	10	'vɔmitәs	a. 想要呕吐的
-vomits	10	ˈvɔmits	n. 呕吐物( vomit的名词复数 )	v. 呕吐( vomit的第三人称单数 ); 大量喷出
+vomits	5	ˈvɔmits	n. 呕吐物( vomit的名词复数 )	v. 呕吐( vomit的第三人称单数 ); 大量喷出
 vomiturition	10	.vɒmitʃu'riʃәn	n. 干呕	[医] 干呕
 vomity	10	'vɔmiti	a. <美>有(或散发出)呕吐物气味的
 von	4	vɔn;fɔn;fәn	[计] 冯·诺伊曼
 vonnegut	9		n. (Vonnegut)人名；(英)冯内古特	冯内古特
 voodoo	7	'vu:du:	n. 伏都教, 巫术, 巫术信仰
-voodooed	10	ˈvu:du:d	v. 施巫术以迷惑( voodoo的过去分词 )
-voodooing	10	ˈvu:du:ɪŋ	v. 施巫术以迷惑( voodoo的现在分词 )
+voodooed	7	ˈvu:du:d	v. 施巫术以迷惑( voodoo的过去分词 )	n. 伏都教, 巫术, 巫术信仰
+voodooing	7	ˈvu:du:ɪŋ	v. 施巫术以迷惑( voodoo的现在分词 )	n. 伏都教, 巫术, 巫术信仰
 voodooism	10	'vu:du:izәm	n. 伏都教仪式
 voodooist	10	-ist	n. 伏都教信徒, 魔术师
-voodoos	10	ˈvu:du:z	n. （尤指西印度群岛等地的）伏都教, 巫术( voodoo的名词复数 )	v. 施巫术以迷惑( voodoo的第三人称单数 )
+voodoos	7	ˈvu:du:z	n. （尤指西印度群岛等地的）伏都教, 巫术( voodoo的名词复数 )	v. 施巫术以迷惑( voodoo的第三人称单数 )
 voom	10	vu:m	int. <美>[表示爆炸]轰
 voorskot	10	'fjәskɔt	n. <南非> ( 农业合作社等付给社员的) 农产品预付款
 vor	8		abbr. 甚高频全向信标（Very-high-frequency Omnidirectional Range）
@@ -2798,25 +2798,25 @@ voracity	9	vә'ræsiti	n. 贪食, 贪婪
 vorlage	10	'fәjlɑ:^ә	n. 滑雪的前倾姿势
 vorlaufer	10	'fәjlajfә(r)	<德> n.(赛前先在跑道上滑行一圈的) 先驱滑雪运动员
 vortex	6	'vɒ:teks	n. 旋涡, 旋风, 涡流	[化] 涡旋
-vortexes	10	'vɔ:teksɪz	n. （指水或风形成的）涡流( vortex的名词复数 ); 漩涡; 低涡; 感情（或力量、局势）的旋涡
+vortexes	6	'vɔ:teksɪz	n. （指水或风形成的）涡流( vortex的名词复数 ); 漩涡; 低涡; 感情（或力量、局势）的旋涡
 vortical	10	'vɒ:tikl	a. 旋涡的, 旋转的
 vortically	10	ˊvɒːtikәli	adv. 似旋涡地;旋转地
 vorticella	10	.vɒ:ti'selә	n. 钟虫	[医] 钟虫属
 vorticellae	10	,vɔ:ti'seli:	n. 钟形虫( vorticella的名词复数 )
 vorticellas	10	,vɔ:ti'selə	n. 钟形虫；钟虫属
-vortices	10	'vɔ:tisi:z	n. 旋涡
+vortices	6	'vɔ:tisi:z	n. 旋涡
 vorticism	10	'vɒ:tisizm	n. 旋涡主义画派
 vorticist	10	'vɒ:tisist	n. 旋涡派画家
 vorticity	10	vɒ:'tisiti	n. 旋涡	[化] 涡量
 vorticose	10	'vɔ:tikәjs	a. 旋涡的, 旋转的
 vorticular	10	vɔ:'tikjjlә(r)	a. 旋涡的, 旋转的
 vortiginous	10	vɔ:'tidʒinәs	a. 似旋涡的,旋涡的,在旋涡中转动的
-vos	9		abbr. 虚拟操作系统（Virtual Operating System）
+vos	8		abbr. 虚拟操作系统（Virtual Operating System）
 vosges	10	vəuʒ	n. 孚日山脉（位于法国境内）
 voss	8		n. 沃斯（男子名）；沃斯（挪威城市）
 votable	10	'vәutәbl	a. 能投票的, 有投票权的	[法] 有选举权的, 有投票权的, 可付表决的
 votaress	10	'vәutәris	n. 女信徒, 女爱好者
-votaries	10	ˈvəʊtəri:z	n. 信徒( votary的名词复数 ); 追随者; （天主教）修士; 修女
+votaries	9	ˈvəʊtəri:z	n. 信徒( votary的名词复数 ); 追随者; （天主教）修士; 修女
 votarist	10	'vәjtәrist	n. 信徒, 爱好者, 献身者, 提倡者
 votary	9	'vәutәri	n. (天主教)立誓献身者, 崇拜者, 支持者, 信徒
 vote	2	vәut	n. 投票, 选举, 选票, 表决, 选举权, 得票数	vi. 投票, 选举	vt. 投票选举, 投票决定, 公认, 使投票
@@ -2829,20 +2829,20 @@ vote-rigging	10	vəut ˈriɡiŋ	n. 投票舞弊，操纵选票
 vote-winner	10	'vəut'winə	n. 拉选票手段
 voteable	10	'vәjtәbl	a. 能投票的, 有投票权的
 voter	2	'vәutә	n. 选民, 投票人	[法] 选民, 选举人, 投票人
-voting	4	'vәutiŋ	n. 投票, 选举	a. 投票的, 选举的
+voting	2	'vәutiŋ	n. 投票, 选举	a. 投票的, 选举的
 votive	7	'vәutiv	a. 奉献的, 还愿的, 表示愿心的
 votress	10	'vәjtris	n. <古> = votaress
 vouch	7	vautʃ	vi. 担保, 保证, 证明, 确定地说	vt. 担保, 证明, 断定, 传唤...出庭作证
-vouched	10	vaʊtʃt	v. 保证( vouch的过去式和过去分词 ); 担保; 确定; 确定地说
+vouched	7	vaʊtʃt	v. 保证( vouch的过去式和过去分词 ); 担保; 确定; 确定地说
 vouchee	10	vau'tʃi:	n. 被担保人	[法] 被担保者
 voucher	4	'vautʃә	n. 证人, 保证人, 证明者, 凭证, 凭单	vt. 证实...的可靠性
-vouchers	10	ˈvaʊtʃəz	n. 凭证( voucher的复数形式 ); 证人; 证件; 收据
-vouches	10	vaʊtʃiz	v. 保证( vouch的第三人称单数 ); 担保; 确定; 确定地说
+vouchers	4	ˈvaʊtʃəz	n. 凭证( voucher的复数形式 ); 证人; 证件; 收据
+vouches	7	vaʊtʃiz	v. 保证( vouch的第三人称单数 ); 担保; 确定; 确定地说
 vouchsafe	8	vautʃ'seif	vt. 惠赐, 允许, 给予	[法] 准予, 惠予, 俯允
-vouchsafed	10	vaʊtʃˈseɪft	v. 给予, 赐予( vouchsafe的过去式和过去分词 ); 允诺
+vouchsafed	8	vaʊtʃˈseɪft	v. 给予, 赐予( vouchsafe的过去式和过去分词 ); 允诺
 vouchsafement	10	vaʊtʃ'seɪfmənt	n. 允许, 承诺
-vouchsafes	10	vaʊtʃˈseɪfs	v. 给予, 赐予( vouchsafe的第三人称单数 ); 允诺
-vouchsafing	10	vaʊtʃˈseɪfɪŋ	v. 给予, 赐予( vouchsafe的现在分词 ); 允诺
+vouchsafes	8	vaʊtʃˈseɪfs	v. 给予, 赐予( vouchsafe的第三人称单数 ); 允诺
+vouchsafing	8	vaʊtʃˈseɪfɪŋ	v. 给予, 赐予( vouchsafe的现在分词 ); 允诺
 voudou	10	'vu:du:	n. 伏都教(一种西非原始宗教),伏都教徒	a. 伏都教的
 vouge	10	vu:ʒ	n. 戟(指中世纪合戈矛于一体并装有长柄的一种兵器)
 voussoir	10	'vu:swɑ:	n. 拱石
@@ -2858,21 +2858,21 @@ vowelize	10	'vaʊɪlaɪz	vt. 加元音符于
 vowelizes	10	'vaʊəlaɪz	vt. 【语音学】；加元音符号于(希伯来语、阿拉伯语等文本)
 vowelless	10	'vajәllis	a. [语]无元音的
 vowellike	10	'vajәllaik	a. 类元音的(如l,m,n,r,w,y等)
-vowels	10	ˈvaʊəlz	n. 元音, 元音字母( vowel的复数形式 )
+vowels	5	ˈvaʊəlz	n. 元音, 元音字母( vowel的复数形式 )
 vox	8	vɔks	[医] 语音, 语声
 voxpopuli	10	ˊvɒksˊpɒpjulai	民众之声
 voyage	4	'vɒiidʒ	n. 航行, 航海, 航程, 旅行, 航空	vi. 航海, 航行	vt. 航行越过, 飞过
 voyageable	10	'vɒiidʒәbl	a. 能航行的, 能航海的
-voyaged	10	ˈvɔiidʒd	v. 航行, 远行, （尤指）远航( voyage的过去式和过去分词 )
+voyaged	4	ˈvɔiidʒd	v. 航行, 远行, （尤指）远航( voyage的过去式和过去分词 )
 voyager	7	'vɒiidʒә	n. 航行者, 航海者
-voyages	10	ˈvɔiidʒz	n. 航行, 航海, 航天( voyage的名词复数 )	v. 航行, 远行, （尤指）远航( voyage的第三人称单数 )
+voyages	4	ˈvɔiidʒz	n. 航行, 航海, 航天( voyage的名词复数 )	v. 航行, 远行, （尤指）远航( voyage的第三人称单数 )
 voyageur	8	,vwɑ:jɑ:'ʒ\\\\:(r)	n. 加拿大的船夫或樵夫, 旅客
-voyaging	10	ˈvɔiidʒɪŋ	v. 航行, 远行, （尤指）远航( voyage的现在分词 )
+voyaging	4	ˈvɔiidʒɪŋ	v. 航行, 远行, （尤指）远航( voyage的现在分词 )
 voyeur	7	vwɑ:'j\\\\:(r)	n. 偷看下流场面的人
 voyeurism	8	vwɑ:'j\\\\:rizәm	n. 观淫癖
 voyeurist	10	vwɑ:'j\\\\:rist	n. 窥淫癖者, 窥阴部色情者
 voyeuristic	8	,vwɑ:jә'ristik	a. 喜好窥阴的
-voyeurs	10	vɔɪˈjɜ:z	n. <贬>窥淫癖者（喜欢窥视他人性行为）( voyeur的复数形式 ); 刺探隐秘者（喜欢刺探他人的问题或私生活）
+voyeurs	7	vɔɪˈjɜ:z	n. <贬>窥淫癖者（喜欢窥视他人性行为）( voyeur的复数形式 ); 刺探隐秘者（喜欢刺探他人的问题或私生活）
 ]=])
 B("vp", [=[
 vp	8		[计] 虚存处理器
@@ -2886,7 +2886,7 @@ vries	9		弗里斯（人名）
 vrille	10	vril	n. 螺旋,旋转(指飞机机头向下边旋转边下降的动作)
 vroom	9	vru:m, vrjm, vә'ru:m, -'rjm	n. , v.= varoom [拟声]
 vroomed	10	vru:md	v. （赛车等加大油门高速行驶时发出的）呜呜声( vroom的过去分词 )
-vrooming	10	vru:mɪŋ	v. （赛车等加大油门高速行驶时发出的）呜呜声( vroom的现在分词 )
+vrooming	9	vru:mɪŋ	v. （赛车等加大油门高速行驶时发出的）呜呜声( vroom的现在分词 )
 vrooms	10	vru:mz	n. （赛车等加大油门高速行驶时发出的）呜呜声( vroom的名词复数 )	v. （赛车等加大油门高速行驶时发出的）呜呜声( vroom的第三人称单数 )
 vrouw	10	vraj, fraj	n. 妇人, 妻子
 ]=])
@@ -2937,7 +2937,7 @@ vulgarly	9	'vʌlgɚli	adv. 通俗地, 普通地, 庸俗地
 vulgarness	10	'vʌlgɚnɪs	n. 庸俗, 粗野
 vulgate	10	'vʌl^eit	n. 拉丁文<<圣经>>	a. 拉丁文<<圣经>>的, 公认文本的, 通行的
 vulgus	10	'vʌlgәs	n. 平民百姓, 拉丁文诗歌练习	[法] 平民, 庶民, 公众
-vulnerabilities	10	vʌlnərə'bɪlɪtɪz	脆弱点
+vulnerabilities	4	vʌlnərə'bɪlɪtɪz	脆弱点
 vulnerability	4	.vʌlnәrә'biliti	n. 易受伤, 易受责难, 易受伤部位	[医] 易损性
 vulnerable	3	'vʌlnәrәbl	a. 易受伤害的, 有弱点的, 易受影响的, 脆弱的, 成局的	[医] 易损的
 vulnerably	10	'vʌlnərəbli	adv. 脆弱地；易受伤害地
@@ -2947,13 +2947,13 @@ vulpecular	10	vʌl'pekjjlә(r)	a. 狐狸(尤指小狐狸)的,狐狸似的
 vulpicide	10	'vʌlpisaid	n. 杀狐
 vulpine	9	'vʌlpain	a. 狐狸的, 狐狸似的, 诡计多端的
 vulture	6	'vʌltʃә	n. 秃鹫, 贪婪的人	[法] 贪婪而残酷者, 劫掠成性者
-vultures	10	ˈvʌltʃəz	n. 秃鹫( vulture的复数形式 ); 压榨别人的人, 贪心汉
+vultures	6	ˈvʌltʃəz	n. 秃鹫( vulture的复数形式 ); 压榨别人的人, 贪心汉
 vulturine	10	'vʌltʃurin	a. 秃鹫似的, 贪婪的, 掠食的
 vulturish	10	'vʌltʃjriʃ, -tʃә-	a. 像秃鹫的, 掠食的, 贪婪的
 vulturous	10	'vʌltʃjrәs, -tʃә-	a. 像秃鹫的, 掠食的, 贪婪的
 vulva	8	'vʌlvә	n. 外阴, 阴户	[医] 外阴, 女阴
 vulvae	10	ˊvʌlviː	vulva的复数形
-vulvas	10	ˈvʌlvəz	n. 阴户( vulva的复数形式 ); 女阴; 孔
+vulvas	8	ˈvʌlvəz	n. 阴户( vulva的复数形式 ); 女阴; 孔
 vulvitis	10	vʌl'vaitis	n. 外阴炎	[医] 外阴炎
 vum	10	vʌm	vi. 发誓
 vuvuzela	10	vuːvəˈzɛlə	n. 呜呜祖啦 (2010南非世界杯助威工具)
@@ -2963,7 +2963,7 @@ vw	7		abbr. 大众汽车（Volkswagen）
 vwp	10	'vi:d'əbəlju:p'i:	abbr. variable width pulse 可变宽度脉冲
 ]=])
 B("vy", [=[
-vying	8	'vaiiŋ	a. 竞争的	vie的现在分词
+vying	5	'vaiiŋ	a. 竞争的	vie的现在分词
 ]=])
 B("vz", [=[
 vzv	8		abbr. 水痘带状疱疹病毒（varicella zoster virus）

@@ -66,7 +66,7 @@ zande	8		[地名] [比利时] 赞德
 zander	8	'zændә	n. [鱼]梭鲈
 zane	10	zein	n. 赞恩（John的异体）
 zang	10	zæŋ	n. 气力；特种颜色
-zanier	10	ˈzeɪni:ə	a. 滑稽的( zany的比较级 ); 笨的; 可笑的; 荒唐的
+zanier	7	ˈzeɪni:ə	a. 滑稽的( zany的比较级 ); 笨的; 可笑的; 荒唐的
 zanies	10	'zeɪnɪ	a. 滑稽的；古怪的；愚蠢的	n. 小丑；笨人；马屁精
 zaniness	9		n. 小丑, 滑稽表演者, 马屁精, 追随者, 糊涂虫, 笨人
 zanja	10	'zæŋhә	灌溉渠
@@ -89,12 +89,12 @@ zapateo	10	,zɑ:pә'teiәj,,sɑ:pɑ:'teiɔ:	n. 西班牙舞蹈的一种
 zapatero	10	zɑ:pә'terәu	革被木
 zapflap	10	'zæpflæp	查普式后退襟翼
 zapon	10	'zæpәn	硝化纤维清漆, 硝基清漆
-zapped	10	zæpt	v. 杀死某人( zap的过去式和过去分词 ); 将某人打昏, 攻击某人; （沿某方向）突然或迅速移动
+zapped	6	zæpt	v. 杀死某人( zap的过去式和过去分词 ); 将某人打昏, 攻击某人; （沿某方向）突然或迅速移动
 zapper	8	'zæpә	微波(或辐射)灭虫器, 微波除草器
 zappers	10	ˈzæpəz	n. 电子灭虫器( zapper的名词复数 ); （电视机的）遥控器
-zapping	10	'zæpiŋ	n. (观看电视节目时以转换频道方式)跳过广告节目
+zapping	6	'zæpiŋ	n. (观看电视节目时以转换频道方式)跳过广告节目
 zappy	10	'zæpi	-ier, iest 有趣的
-zaps	10	zæps	v. 杀死某人( zap的第三人称单数 ); 将某人打昏, 攻击某人; （沿某方向）突然或迅速移动
+zaps	6	zæps	v. 杀死某人( zap的第三人称单数 ); 将某人打昏, 攻击某人; （沿某方向）突然或迅速移动
 zaptiah	10	'zʌp'ti:ɑ:	n. 土耳其警察
 zara	9	'zɑ:rɑ:,'dzɑ:-	n. 扎拉（南斯拉夫西部港市扎达尔）；西班牙一品牌
 zaragoza	9	,θɑ:rɑ:'^ɔ:θɑ:,,sɑ:rɑ:'^ɔ:sɑ:	<西>=Saragossa
@@ -136,7 +136,7 @@ zealless	10	'zeles	a. 无热情的, 冷淡的
 zealot	6	'zelәt	n. 热心者, 狂热者, 犹太教狂热信徒	[法] 狂热分子, 激烈分子
 zealotic	10	zә'lɔtik,zi:-	a. 热心的, 狂热的,热心者的
 zealotry	8	'zelәtri	n. 过度热心, 狂热, 狂热行为
-zealots	10	'zeləts	n. 热心者, 狂热者( zealot的复数形式 )
+zealots	6	'zeləts	n. 热心者, 狂热者( zealot的复数形式 )
 zealous	6	'zelәs	a. 热衷的, 热诚的, 热心的, 热情的
 zealously	8		adv. (正式)热心, 渴望, 积极, 热诚, 热情
 zealousness	9		n. 热忱；积极；狂热
@@ -161,7 +161,7 @@ zecchino	10	tsek'ki:nәj,ze'k-	n. (=zecchin)(意大利和土尔其的)古金币
 zechin	10	'zekin	n. 古代金币, 小金属片
 zechstein	8	'zekʃtain	镁灰岩
 zeck	10	zek	条子斜纹衬里
-zed	10	zed	n. Z字母
+zed	9	zed	n. Z字母
 zedan	10	'zedæn	一种解热镇痛药
 zedeflon	10	'zedәflɔn	四氟乙烯均聚物
 zedekiah	10	,zedi'kaiə	[男子名] 泽德凯亚来源于希伯来语，含义是“耶和华是力量”(Jehovah is might)
@@ -225,7 +225,7 @@ zephyr	8	'zefә	n. 西风, 和风, 徐风
 zephyranthine	10	,zefә'ræθi:n	菖蒲莲碱
 zephyrus	10	'zefәrәs	西风的拟人格(希腊人认为西风是森林诸神中最温柔者)
 zeppelin	7	,tsepә'li:n	n. 齐柏林飞船
-zeppelins	10	'zɛpəlɪn	n. 齐柏林硬式飞艇
+zeppelins	7	'zɛpəlɪn	n. 齐柏林硬式飞艇
 zeppole	10	'zepәle	n. <美>炸面饼圈
 zequin	10	'zi:kwin	零
 zeresmin	10	'zerismin	水杨酸苯海拉明
@@ -259,15 +259,15 @@ zerolite	10	'zerәulait	(低温膨胀的)聚苯乙烯管状绝缘体
 zerolling	10	'zerәuliŋ	零度以下的辗压
 zerology	10	zi'rɔlәdʒi	零位分析
 zeroradiography	10	,ziәrәreidi'ɔ^rәfi	干放射线照相术
-zeros	10	'zɪərəʊ	n. 零点, 零度	num. 零	n. (Zero)人名；(意)泽罗
+zeros	4	'zɪərəʊ	n. 零点, 零度	num. 零	n. (Zero)人名；(意)泽罗
 zerteilung	10	'zә:tei,lʌŋ	[德]破碎作用
 zervamicin	10	,zә:vә'maisin	泽范霉素
 zest	5	zest	n. 兴趣, 热情, 风味, 热心	vt. 给...调味
-zested	10	zestid	v. 滋味( zest的过去分词 ); 风味; 香味; 热情nighty-night
+zested	5	zestid	v. 滋味( zest的过去分词 ); 风味; 香味; 热情nighty-night
 zester	9	ˈzestə(r)	n. 削皮器
 zestful	9	'zestful	a. 有滋味的, 有热情的
-zesting	10	zestɪŋ	v. 滋味( zest的现在分词 ); 风味; 香味; 热情nighty-night
-zests	10	zests	n. 滋味( zest的名词复数 ); 风味; 香味; 热情nighty-night
+zesting	5	zestɪŋ	v. 滋味( zest的现在分词 ); 风味; 香味; 热情nighty-night
+zests	5	zests	n. 滋味( zest的名词复数 ); 风味; 香味; 热情nighty-night
 zesty	8	'zesti	a. 强烈的兴趣, 热心, 热忱, 热情, 滋味, 风趣, 香味, 风味	vt. 给...加香味, 给...调味, 给...添风趣, 给...增兴趣
 zeta	7	'zi:tә. 'zei-	n. 希腊语第六个字母
 zetar	10	'zetә	煤焦油
@@ -315,10 +315,10 @@ zig-zag	10	zɪg'zæg	曲折的
 zigger	10	zɪg	n. 急转；锯齿形(Z字形)转折	vi. 作Z字形(之字形)转折；急转, 急变
 ziggurat	9	'zi^әræt	n. 古代亚述及巴比伦之金字形神塔(顶上有神殿)
 zigzag	7	'zigzæg	n. 曲折线条, Z字形道路	a. 之字形的, 曲折的, 锯齿形的	adv. 之字形地, 曲折地, 成锯齿形地	vt. 使成之字形, 使曲折进行
-zigzagged	10	'zɪɡzæɡd	a. 呈之字形移动的	v. 弯弯曲曲地走路, 曲折地前进( zigzag的过去式和过去分词 )
+zigzagged	7	'zɪɡzæɡd	a. 呈之字形移动的	v. 弯弯曲曲地走路, 曲折地前进( zigzag的过去式和过去分词 )
 zigzaggery	10	'zi^zæ^әri	n. 曲折的方法,之字形的方式
-zigzagging	10	'zɪɡzæɡɪŋ	v. 弯弯曲曲地走路, 曲折地前进( zigzag的现在分词 ); 盘陀
-zigzags	10	ˈziɡzæɡz	n. 锯齿形的线条、小径等( zigzag的名词复数 )	v. 弯弯曲曲地走路, 曲折地前进( zigzag的第三人称单数 )
+zigzagging	7	'zɪɡzæɡɪŋ	v. 弯弯曲曲地走路, 曲折地前进( zigzag的现在分词 ); 盘陀
+zigzags	7	ˈziɡzæɡz	n. 锯齿形的线条、小径等( zigzag的名词复数 )	v. 弯弯曲曲地走路, 曲折地前进( zigzag的第三人称单数 )
 zikkurat	10	'zikjræt,-kә-	n. (=ziggurat)古代亚述及巴比伦之金字形神塔(顶上有神殿)
 zilch	8	ziltʃ	n. 一无所有, 小人物, 无, 零
 zilla	10	ˈzɪlə	n. 专区（印度行政区划名）
@@ -365,7 +365,7 @@ zincolith	10	'ziŋkәliθ	白色颜料, 锌白
 zincorange	10	ziŋ'kɔ:rindʒ	锌橙色
 zincotype	10	'ziŋkәutaip	n. 锌版, 锌版印刷品	vt. 把...刻在锌版上, 用锌版复制	vi. 刻锌版, 制锌版
 zincous	10	'ziŋkәs	a. 锌的, 含锌的, 似锌的
-zincs	10	ziŋks	n. <化>锌( zinc的名词复数 )	v. <化>锌( zinc的第三人称单数 )
+zincs	5	ziŋks	n. <化>锌( zinc的名词复数 )	v. <化>锌( zinc的第三人称单数 )
 zincum	10	'ziŋkәm	n. (=zinc)[化]锌
 zincweiss	10	'ziŋkweis	一种明亮的白色颜料(稳定, 覆盖力强, 主要用于水彩画, 也适用于壁画)
 zincy	10	'ziŋki	a. (=zincky)似锌的, 含锌的
@@ -402,7 +402,7 @@ zinoviev	9		n. (Zinoviev)人名；(俄)季诺维也夫
 zion	8	'zaiәn	n. 锡安山；耶路撒冷；基督教会；天国, 天堂
 zionism	8	'zaiәniz(ә)m	n. 犹太复国主义
 zionist	6		n. 犹太复国主义者	a. 犹太复国主义者的
-zionists	10	ˈzaiənists	n. 犹太复国运动的支持者或拥护者( Zionist的复数形式 )
+zionists	6	ˈzaiənists	n. 犹太复国运动的支持者或拥护者( Zionist的复数形式 )
 zip	5	zip	n. 尖啸声, 拉链, 活力	vt. 给...以速度, 使增加活力, 拉(拉链)	vi. 有力而迅速地行动, 嘘嘘地响, 拉拉链
 zip-code	10	'zɪpk'əʊd	vt. <美>在…上标明邮政编码, 标邮政编码于
 zip-in	10	'zip,in	adj. 用拉链拉上的
@@ -413,15 +413,15 @@ ziphioid	10	'zifiɔid	剑吻鲸
 zipless	10	'ziplis	a. <粗><俚><性行为>短暂而猛烈的
 ziploc	10	'ziplɔk	n. 密封塑胶袋（商标名）
 zipp	10	zip	锡普糊, 氧化锌碘仿糊
-zipped	8		a. 用拉链扣上的
+zipped	5		a. 用拉链扣上的
 zippeite	10	'zipә,ait	水铀矾
 zipper	5	'zipә	n. 拉链
-zippered	8		a. 装有拉链的, 拉链式的
-zippers	10	'zɪpəz	n. <美>拉链( zipper的复数形式 ); 用拉链的人, 装拉链的包
-zipping	10	'zɪpɪŋ	v. 用拉链拉上或扣上( zip的现在分词 ); （使沿某方向）快速移动
+zippered	5		a. 装有拉链的, 拉链式的
+zippers	5	'zɪpəz	n. <美>拉链( zipper的复数形式 ); 用拉链的人, 装拉链的包
+zipping	5	'zɪpɪŋ	v. 用拉链拉上或扣上( zip的现在分词 ); （使沿某方向）快速移动
 zippo	9		n. 汽油金属打火机
 zippy	8	'zipi	a. 元气旺盛的, 敏捷的, 活泼的
-zips	10	zips	n. 拉链( zip的名词复数 ); 能量; 速度; 零	v. 用拉链拉上或扣上( zip的第三人称单数 ); （使沿某方向）快速移动
+zips	5	zips	n. 拉链( zip的名词复数 ); 能量; 速度; 零	v. 用拉链拉上或扣上( zip的第三人称单数 ); （使沿某方向）快速移动
 zircon	9	'zә:kɒn	n. 锆石	[化] 锆石
 zirconate	10	'zә:kәneit	n. 锆酸盐	[机] 锆酸根
 zirconia	9	zә'kәuniә	n. 氧化锆	[化] 氧化锆
@@ -445,7 +445,7 @@ zithern	10	'ziθәn	(=zither)n.齐特拉琴
 zithers	10	ˈziθəz	n. 筝, 齐特琴, 扁琴( zither的复数形式 )
 ziti	8	'zi:ti	[单复同]n.意大利通心面(包括通心粉等)
 zitox	10	'zitɔks	福美锌
-zits	10	'zɪts	n. <美>丘疹( zit的复数形式 )
+zits	8	'zɪts	n. <美>丘疹( zit的复数形式 )	(AmE)丘疹
 zittavite	10	'zitә,vait	脆褐煤
 ziyang	9		资阳（地名）
 zizanin	10	zә'zeinәn	茭蠕孢菌素
@@ -526,7 +526,7 @@ zoniferous	10	zәu'nifәrәs	a. 分成地带的, 分成区域的
 zoning	5	'zәuniŋ	n. 分区制	[医] 带现象(补体结合)
 zonite	10	'zәunait	花碧玉
 zonk	9	'zəʊŋk	vt.& vi. （使）筋疲力尽, （使）疲惫不堪
-zonked	10	zɒŋkt	a. 醉酒的, 因吸毒而恍惚的
+zonked	9	zɒŋkt	a. 醉酒的, 因吸毒而恍惚的
 zonker	10	zɔŋk	vt. 使惊呆, 把…打晕, 打昏过去, 使失去知觉, 使发呆；枪击, 撞击, 一下子击中(与out连用)：	vi. (因酒精或药物中的毒性)失去知觉(或死亡), 醉晕过去, 吸毒麻醉(常与out连用)；熟睡, 沉睡
 zonkey	10	'zɔŋki	n. 斑驴(斑马和驴的杂交种)
 zonky	10	'zɔŋki	a. 奇特的,古怪的
@@ -595,21 +595,21 @@ zoomancy	10	'zәuәmænsi	n. 动物占卜
 zoomania	10	,zәu'meiniә	嗜兽癖
 zoomar	10	'zu:mә	可变焦距透镜系统
 zoomechanics	10	,zәuәmi'kæniks	[复]n.[用作单]=zoodynamics
-zoomed	10	zu:md	v. （飞机、汽车等）急速移动( zoom的过去式 ); （价格、费用等）急升, 猛涨
+zoomed	5	zu:md	v. （飞机、汽车等）急速移动( zoom的过去式 ); （价格、费用等）急升, 猛涨
 zoomer	10	'zu:mər	可变焦距镜头
 zoometer	10	zәu'ɔmitә	n. 动物数计
 zoometric	10	,zәjәj'metrik	a. 动物测定
 zoometry	10	zәu'ɔmitri	n. 动物测定
 zoomies	10	'zuːmɪ	adj. 【摄影术】使用变焦镜头拍摄的
 zoomimic	10	,zәjәj'mimik	a. (工具等)模仿动物行动的
-zooming	10	'zu:miŋ	n. 动能攒升	[计] 图形变比, 移高目标
+zooming	5	'zu:miŋ	n. 动能攒升	[计] 图形变比, 移高目标
 zoomorph	10	'zәuәmɔ:f	n. (绘画,雕刻之)动物形状物体[作品]
 zoomorphic	9	zәuәu'mɔ:fik	a. 动物形的, 兽形的
 zoomorphism	10	.zәuә'mɒ:fizm	n. 神像兽形化, 动物造形
 zoomorphize	10	,zәjәj'mɔ:faiz	v. 给予动物形象,兽形化
 zoomorphosed	10	,zәjәjmɔ: 'fәjzd, - 'fәjst	a. ( 装饰图案) 似动物造型的
 zoomorphosis	10	zәuәu'mɔ:fәusis	动物诱起变态
-zooms	10	zu:mz	n. 嗡嗡声( zoom的名词复数 ); 隆隆声; （车辆等）疾驰的声音; 变焦
+zooms	5	zu:mz	n. 嗡嗡声( zoom的名词复数 ); 隆隆声; （车辆等）疾驰的声音; 变焦
 zoomy	10	'zu:mɪ	adj. 利用促镜拍摄的
 zoomylus	10	zәu'ɔmilәs	皮样囊肿
 zoon	10	'zәuɒn	n. (群体动物的)个体动物
@@ -655,7 +655,7 @@ zooplasty	10	'zәuәplæsti	n. 动物组织形成术, 动物组织移植术	[医
 zooprophylaxis	10	,zәuә,prәfi'læksis	[免疫]动物预防, 动物病预防
 zoopsychology	10	.zәuәsai'kɒlәdʒi	n. 动物心理学	[医] 动物心理学
 zoorium	10	zәu'ɔriәm	群体形成
-zoos	10	zu:z	n. 动物园( zoo的复数形式 )
+zoos	4	zu:z	n. 动物园( zoo的复数形式 )	n. 动物园
 zooscopy	10	zәu'ɔskәpi	动物幻视
 zoosemiotics	10	'zәjәj,si:mi'ɔtiks,-mai-,-,semi-	n. 动物符号学
 zoosmosis	10	,zәuɔz'mәusis	原浆渗透(作用)

@@ -161,7 +161,7 @@ ice-pick	10	'aɪsp'ɪk	n. （餐桌上用的）碎冰锥
 iceage	10	aiseidʒ	n. 冰期;冰河时代
 iceball	10	ˈaisbɔ:l	n. 冰上传球游戏
 iceberg	5	'aisbә:g	n. 冰山, 冷冰冰的人
-icebergs	10	ˈaɪsˌbɜ:gz	n. 冰山, 流冰( iceberg的复数形式 )
+icebergs	5	ˈaɪsˌbɜ:gz	n. 冰山, 流冰( iceberg的复数形式 )
 iceblink	10	'aisbliŋk	n. 冰原反光
 iceboat	10	'aisbәut	n. 冰上滑艇, 碎冰船
 iceboating	10	'aɪsbəʊtɪŋ	冰帆
@@ -171,7 +171,7 @@ icebreaker	8	'aisbreikә	n. 碎冰船, 破冰设备
 icebreaking	10	'aɪs,breɪkɪŋ	破冰
 icecap	8	'aɪskæp	n. （高山等上的）常积不消的冰, 冰盖
 icecream	9		n. 冰淇淋	a. 乳白色的
-iced	6	aist	a. 冰冷的；装冰的；冰冻的
+iced	2	aist	a. 冰冷的；装冰的；冰冻的
 icefall	9	'aisfɒ:l	n. 冰川陡峭部分, 冰崩
 icefield	10	'aɪsfi:ld	冰原
 icehouse	9	'aishaus	n. 冰库, 制冰厂
@@ -182,7 +182,7 @@ iceman	7	'aismæn	n. 零售冰的人, 制冰的人
 icepick	9	'aɪspɪk	n. 破冰镐, 冰锥
 icequake	10	'ais,kweik	n. 冰震(大冰块的崩裂)
 icerink	10	'aisriŋk	n. 室内滑冰场
-ices	10	aisiz	n. 冰( ice的名词复数 ); 冰块; 冰场; 冰冻甜食	v. （使）结冰( ice的第三人称单数 )
+ices	2	aisiz	n. 冰( ice的名词复数 ); 冰块; 冰场; 冰冻甜食	v. （使）结冰( ice的第三人称单数 )
 icescape	10	'aisskeip	n. (尤指极地的)冰景
 iceshow	10	aisʃou	n. 冰上表演
 icestone	10	i:'sestwʌn	天然的冰晶石
@@ -239,12 +239,12 @@ ichthyotoxin	10	,ikθiә'tɔksin	鱼毒素
 ici	4		abbr. 英国化学工业公司（Imperial Chemical Industries Ltd.）
 icicle	7	'aisikl	n. 垂冰, 冰柱, 冷冰冰的人
 icicled	10	'aisikld	a. 挂着冰柱的
-icicles	10	'aɪsɪklz	n. 冰柱( icicle的复数形式 ); 树挂; 银笋
-icier	10	ˈaɪsi:ə	a. 冰冷的( icy的比较级 ); 结冰的; （嗓音、态度等）冷冰冰的; 冷峻的
+icicles	7	'aɪsɪklz	n. 冰柱( icicle的复数形式 ); 树挂; 银笋
+icier	4	ˈaɪsi:ə	a. 冰冷的( icy的比较级 ); 结冰的; （嗓音、态度等）冷冰冰的; 冷峻的
 icily	8	'aisili	adv. 冷冰冰地
 iciness	9	'aisinis	n. 冰冷, 冷淡
-icing	4	'aisiŋ	n. 糖衣, 结冰
-icing sugar	4	ˈaɪsɪŋ ˈʃuɡə	n. 糖粉; 糖霜
+icing	2	'aisiŋ	n. 糖衣, 结冰
+icing sugar	2	ˈaɪsɪŋ ˈʃuɡə	n. 糖粉; 糖霜
 icker	10	ikә	n. <苏格兰>谷穗
 ickiness	10	'ɪkɪnɪs	胶粘的性质或状态
 ickle	10	'ikl	[儿]=little, [英方]=icicle
@@ -263,7 +263,7 @@ iconoclasm	8	ai'kɒnәklæzm	n. 破坏偶像, 破坏偶像主义, 打破旧习
 iconoclast	8	ai'kɒnәklæst	n. 反对偶象崇拜者, 提倡打破旧习的人
 iconoclastic	7	ai.kɒnәu'klæstik	a. 反对偶象崇拜的, 打破旧习的
 iconoclastically	10	ai,kɔnəu'klæstikəli	adv. iconoclast的变形
-iconoclasts	10	aɪˈkɔnəˌklæsts	n. 攻击传统观念的人( iconoclast的复数形式 ); <史>反对崇拜圣像者
+iconoclasts	8	aɪˈkɔnəˌklæsts	n. 攻击传统观念的人( iconoclast的复数形式 ); <史>反对崇拜圣像者
 iconodule	10	ai'kɔnәdju:l	n. (=iconodulist)崇拜偶像者,卫护圣像者
 iconograph	10	ai'kɔnә^rɑ:f	n. 插图, 图示
 iconographer	10	aɪkɒ'nɒɡrəfə	肖像学者, 肖像研究家, 肖像画家
@@ -328,14 +328,14 @@ idealism	6	ai'diәlizm	n. 唯心主义, 观念论, 唯心论, 理想主义
 idealist	7	ai'diәlist	n. 理想主义者, 唯心主义者	a. 唯心论的, 理想主义的
 idealistic	6	ai'diәlistik	a. 理想主义的, 唯心论的, 唯心主义的, 唯心主义者的
 idealistically	9	ˌaɪdɪə'lɪstɪklɪ	adv. 理想上地, 不切实际地
-idealists	10	aɪ'dɪəlɪsts	n. 理想主义( idealism的复数形式 ); 唯心主义
+idealists	7	aɪ'dɪəlɪsts	n. 理想主义( idealism的复数形式 ); 唯心主义
 idealities	10	,aɪdɪ'ælɪtɪ	n. 理想；想象力；虚构事物
 ideality	10	.aidi'æliti	n. 理想, 虚构事物, 想象力
 idealization	8	ai.diәlai'zeiʃәn	n. 理想化, 理想化事物	[医] 观念化, 理想化
 idealize	7	ai'diәlaiz	vt. 使理想化	vi. 理想化, 形成思想, 描述理想
 idealized	6	aɪ'diəl,aɪz	理想化的
-idealizes	10	aɪˈdi:əˌlaɪziz	n. 理想化, 观念化( idealize的名词复数 )
-idealizing	10	aɪˈdi:əˌlaɪzɪŋ	v. 使理想化(idealize的现在分词)
+idealizes	7	aɪˈdi:əˌlaɪziz	n. 理想化, 观念化( idealize的名词复数 )
+idealizing	7	aɪˈdi:əˌlaɪzɪŋ	v. 使理想化(idealize的现在分词)	vt. 使理想化	vi. 理想化, 形成思想, 描述理想
 idealless	10	aɪ'di:les	没理想的
 ideally	4	ai'diәli	adv. 完美地, 理想地
 idealoy	10	ai'diәlɔi	“理想化”坡莫合金
@@ -343,7 +343,7 @@ idealway	10	aiˊdiәwei	n. 郎道公司,郎道词典
 ideaman	10	aiˊdiәmæn	n. 谋士
 ideamonger	10	ai'diә,mʌŋ^ә(r)	n. 提出新构想的人
 ideaphobia	10	ai,diә'fәubiә	思考恐怖
-ideas	8		abbr. 工业设计优秀奖
+ideas	1		abbr. 工业设计优秀奖
 ideate	10	ai'dieit	vi. 形成概念, 想象	vt. 对...形成概念
 ideated	10	aiˈdi(:)eitid	v. 形成概念( ideate的过去式和过去分词 ); 想象; 设想; 对…有印象
 ideating	10	aiˈdi(:)eitɪŋ	v. 形成概念( ideate的现在分词 ); 想象; 设想; 对…有印象
@@ -359,18 +359,18 @@ identically	7		adv. 同一, 同样	[计] 永恒地
 identifiable	5	ai'dentifaiәbl	a. 可辨认的	[法] 可证明为同一的, 可以办清的
 identifiably	9	aɪ'dentɪfaɪəblɪ	adv. 可辨认地
 identification	3	ai.dentifi'keiʃәn	n. 识别, 身份证明, 认同	[化] 鉴定; 鉴别; 鉴别法; 认证
-identifications	10	aiˌdentifiˈkeiʃənz	n. 鉴定( identification的复数形式 ); 验明; 身份证明; 认同
+identifications	3	aiˌdentifiˈkeiʃənz	n. 鉴定( identification的复数形式 ); 验明; 身份证明; 认同
 identificatoin	10	aidentifiˊkeiʃәn	n. 证明
-identified	7		a. 被认同者；经鉴定的；被识别的
+identified	1		a. 被认同者；经鉴定的；被识别的
 identifier	5	ai'dentifaiә	n. 检验人, 标识符	[计] 用户标识符, 用户ID
-identifies	8	aiˈdentifaiz	v. 认出( identify的第三人称单数 ); 支持; 确认; 辨认
+identifies	1	aiˈdentifaiz	v. 认出( identify的第三人称单数 ); 支持; 确认; 辨认
 identify	1	ai'dentifai	vt. 识别, 认为...等同于, 确定, 使参与	vi. 一致, 认同
 identify oneself with	5		与...打成一片
 identify with	1	aiˈdentifai wið	认为…等同于; 觉得与…有联系; 支持; 同情（某人）
-identifying	7		n. 识别, 标识；标识关系
+identifying	1		n. 识别, 标识；标识关系
 identikit	9	ai'dentikit	[法] 拼图认人
 identikits	10	aiˈdentikits	n. （供证人辨认罪犯的）人像拼片( identikit的复数形式 )
-identities	8	aiˈdentitiz	n. 身份( identity的名词复数 ); 同一性; 个性; 同一人
+identities	2	aiˈdentitiz	n. 身份( identity的名词复数 ); 同一性; 个性; 同一人
 identity	2	ai'dentiti	n. 身份, 相同, 一致, 特性, 恒等式	[计] (打)标记, 标识
 identity card	2	aiˈdentiti kɑ:d	n. 身份证
 identity crisis	2	aiˈdentiti ˈkraisis	认同的转折点
@@ -389,17 +389,17 @@ ideologic	10	,aidiəu'lɔdʒikəl; ,id:-;-ik	a. 思想上的, 思想体系的；
 ideological	4	.aidiә'lɒdʒikәl	a. 意识形态的, 空想的	[法] 思想的, 思想上的, 意识形态的
 ideological trend	4		思潮
 ideologically	6		adv. 思想上, 思想体系, 意识形态, 观念形态
-ideologies	10	ˌaidiˈɔlədʒiz	n. 思想（体系）( ideology的复数形式 ); 思想意识; 意识形态; 观念形态
+ideologies	3	ˌaidiˈɔlədʒiz	n. 思想（体系）( ideology的复数形式 ); 思想意识; 意识形态; 观念形态
 ideologism	10	,aidi'ɔlәdʒizәm,,idi-	n. 过分执着于某种意识形态,墨守陈规
 ideologist	9	.aidi'ɒlәdʒist	n. 思想理论家
 ideologize	10	,aidi'ɔlәdʒaiz	v. 以意识形态解释, 作思想分析
 ideologue	6	'aidi:әulɔ^	n. 理论家, 思想家,空想家
-ideologues	10	ˈaidiəˌlɔɡz	n. 意识形态的拥护者, 思想意识的盲目追从者( ideologue的复数形式 )
+ideologues	6	ˈaidiəˌlɔɡz	n. 意识形态的拥护者, 思想意识的盲目追从者( ideologue的复数形式 )
 ideology	3	.aidi'ɒlәdʒi	n. 思想体系, 意识形态, 观念学, 空论	[医] 观念学, 观念形态
 ideophone	10	'aidiәfәun, 'idiә-	[语]摹拟音, 象音成份(许多非洲语言的一种表意法, 借助一种重复的声音去创造行为、事物的形象)
 ideoplasty	10	'idiә,plæsti	意念摧眠法(使人的想法跟随摧眠者改变), 观念凝注
 ideotype	10	'aidiәtaip	(分类)表意标本
-ides	10	aidz	n. 古罗马历中3、5、7、10月的第15日或者其余各月份的第13日
+ides	8	aidz	n. 古罗马历中3、5、7、10月的第15日或者其余各月份的第13日
 idgenusomne	10	id'dʒi:nәs'ɔmni	[拉]=all of that kind
 idi	9		abbr. 以色列钻石协会（Israeli Diamond Industry）
 idioadaptation	10	,idiәu,ædæp'teiʃәn	特殊适应, 个别适应
@@ -412,7 +412,7 @@ idiochromatin	10	,idiә'krәumәtin	性染色质
 idiochromatism	10	,idiә'krәumәtizm	本质色性
 idiochromidia	10	,idiәkrәu'midiә	核外性染色质
 idiochromosome	10	,idiә'krәumәsәum	性染色体
-idiocies	10	ˈɪdi:əsi:z	n. 极度的愚蠢( idiocy的复数形式 ); 愚蠢的行为; 白痴状态
+idiocies	7	ˈɪdi:əsi:z	n. 极度的愚蠢( idiocy的复数形式 ); 愚蠢的行为; 白痴状态
 idiocladenthy	10	,idiәklә'denθi	孤枝花
 idiocrasies	10	,idi'ɔkrəsi	n. 癖好；特性（等于idiosyncrasy）
 idiocrasy	10	,idi'ɔkrәsi	n. (=idiosyncrasy)特性, 癖好
@@ -444,7 +444,7 @@ idiomaticity	10	,idiәjmә'tisәti	n. 习语(或成语)性, (某一语言的)表
 idiomatics	10	,idiә'mætiks	成语学
 idiometer	10	,idi'ɔmitә	人差计
 idiomorphous	10	,idiә'mɔfәs	自形的, 整形的
-idioms	10	'ɪdɪəmz	n. 习语( idiom的复数形式 ); 成语; （在语言等方面所表现的）风格; （某时期或某地区的人的）语言和语法
+idioms	5	'ɪdɪəmz	n. 习语( idiom的复数形式 ); 成语; （在语言等方面所表现的）风格; （某时期或某地区的人的）语言和语法
 idiomuscular	10	,idiә'mʌskjulә	[生理]肌肉自发的
 idioparasite	10	,idiә'pærәsait	自体寄生物
 idiopathia	10	,idiә'pæθiә	自发病
@@ -466,7 +466,7 @@ idiosomnambulism	10	'idiә,sɔm'næmbjulizәm	自发性梦行症
 idiospasm	10	'idiә,spæzm	局部痉挛
 idiostatic	10	'idiәstætik	同(电)位差的, 同势差的
 idiosthenia	10	,idiәs'θi:niә	自生力
-idiosyncrasies	10	ˌɪdi:əʊˈsɪŋkrəsi:z	n. （某人特有的）气质, 习性, 癖好( idiosyncrasy的名词复数 )
+idiosyncrasies	7	ˌɪdi:əʊˈsɪŋkrəsi:z	n. （某人特有的）气质, 习性, 癖好( idiosyncrasy的名词复数 )
 idiosyncrasy	7	.idiә'siŋkrәsi	n. 气质, 特性, 风格	[化] 特异反应; 特异性体质
 idiosyncratic	6	.idiәsiŋ'krætik	a. 特质的, 异质的, 特殊的	[医] 特[异反]应性的, 特异体质的
 idiosyncratically	9		独特地
@@ -487,7 +487,7 @@ idiotoxin	10	,idiә'tɔksin	变(态反)应原
 idiotroph	10	'idiәtrɔf	独需型, 独特营养要求株
 idiotrophic	10	,idiә'trɔfik	特殊营养的
 idiotropic	10	,idiә'trɔpik	a. 内省的, 内向的
-idiots	10	ˈidiəts	n. 傻子, 笨蛋( idiot的复数形式 ); 白痴
+idiots	4	ˈidiəts	n. 傻子, 笨蛋( idiot的复数形式 ); 白痴
 idiotype	10	'idiәtaip	n. 个体基因型, 个体遗传型	[医] 遗传型, 基因型
 idiovariation	10	'idiә,væri'eiʃәn	突变
 idioventricular	10	,idiәuven'trikjulә	心室自身的
@@ -496,14 +496,14 @@ idle	5	'aidl	a. 懒惰的, 闲散的, 停顿的, 空闲的, 无用的	vi. 无所
 idle about	5		闲逛, 无所事事
 idle away	5		浪费掉
 idle talk	5		闲谈
-idled	9	ˈaidld	v. 虚度( idle的过去式和过去分词 ); 空转; 挂空挡; 未熄火
+idled	5	ˈaidld	v. 虚度( idle的过去式和过去分词 ); 空转; 挂空挡; 未熄火
 idleness	6	'aidlnis	n. 懒惰, 闲散, 失业	[化] 空载
 idler	9	'aidlә	n. 懒惰者, 游手好闲的人, 惰轮	[化] 惰轮
-idlers	10	'aɪdləz	n. 懒汉, 无所事事的人( idler的复数形式 )
-idles	10	ˈaidlz	v. 虚度( idle的第三人称单数 ); 空转; 挂空挡; 未熄火
+idlers	9	'aɪdləz	n. 懒汉, 无所事事的人( idler的复数形式 )
+idles	5	ˈaidlz	v. 虚度( idle的第三人称单数 ); 空转; 挂空挡; 未熄火
 idlesse	10	'aidlis	n. 空闲, 懒散
 idli	10	'idli	<泰米尔语>n.黑绿豆米饼(印度南部的家常食物,由黑绿豆和稻米蒸制而成)
-idling	8		[计] 空载, 无载	[化] 空运转
+idling	5		[计] 空载, 无载	[化] 空运转
 idly	6	'aidli	adv. 懒惰地, 空闲地
 ido	10	'i:dәu	abbr. （联合国）工业开发组织（Industrial Development Organization）
 idoki	10	'i:dәuki	一种新几内亚小船
@@ -521,9 +521,9 @@ idolise	8		vt.vi. 把...当偶像崇拜, 崇拜偶像, 过度崇拜, 偶像化
 idolism	10	'aidәlizәm	n. 过份尊崇, 谬见
 idolization	9	.aidәlai'zeiʃәn	n. 偶像化, 盲目崇拜
 idolize	7	'aidәlaiz	vt. 把...当偶像崇拜, 极端崇拜, 醉心于	vi. 崇拜偶像
-idolized	10	ˈaidəˌlaizd	v. 将（某人）当作偶像崇拜( idolize的过去式和过去分词 )
-idolizes	10	ˈaidəˌlaiziz	v. 将（某人）当作偶像崇拜( idolize的第三人称单数 )
-idolizing	10	ˈaidəˌlaizɪŋ	v. 将（某人）当作偶像崇拜( idolize的现在分词 )
+idolized	7	ˈaidəˌlaizd	v. 将（某人）当作偶像崇拜( idolize的过去式和过去分词 )
+idolizes	7	ˈaidəˌlaiziz	v. 将（某人）当作偶像崇拜( idolize的第三人称单数 )
+idolizing	7	ˈaidəˌlaizɪŋ	v. 将（某人）当作偶像崇拜( idolize的现在分词 )
 idolomania	10	,aidәlәu'meiniә	偶像狂
 idolum	10	ai'dәulәm	n. 幻象, 谬论	[医] 幻像性错觉, 魔像
 idoneous	10	ai'dәjniәs	a. 适合的, 适用的
@@ -542,7 +542,7 @@ idyll	7	'idil, 'aidil	n. 叙事诗, 田园景色, 田园诗, 田园乐曲, 牧�
 idyllic	6	ai'dilik	a. 田园诗的, 牧歌的, 悠闲的
 idyllically	9		adv. idyllic的变形
 idyllize	10	'idilaiz,'aidi-	v. 使田园化, 使成为牧歌
-idylls	10	ɪ'dɪlz	n. 描写田园生活的短诗( idyll的复数形式 ); 一段愉快的乡村生活
+idylls	7	ɪ'dɪlz	n. 描写田园生活的短诗( idyll的复数形式 ); 一段愉快的乡村生活
 ]=])
 B("ie", [=[
 ie	2	'i:ei	[计] 中断启动
@@ -584,7 +584,7 @@ igg	8	i^	abbr. 免疫球蛋白G（immunoglobulin G）
 iglesia	9		n. (Iglesia)人名；(西)伊格莱西亚
 iglesiasite	10	'i^lsiә,sait	锌白铅矿
 igloo	8	'iglu:	n. 圆顶建筑
-igloos	10	ˈɪglu:z	n. 雪块砌成的圆顶小屋( igloo的复数形式 )
+igloos	8	ˈɪglu:z	n. 雪块砌成的圆顶小屋( igloo的复数形式 )
 igloss	10	'i^lɔs	灼碱
 iglu	10	ˊigluː	n. 圆屋顶的小屋
 igm	8		abbr. instantaneous gain modulation 瞬时增益调制; intelligent guided m
@@ -598,13 +598,13 @@ ignisation	10	,i^ni'seiʃәn	人工热源照射法
 ignitability	10	iɡ,naitə'biləti	n. [热] 可燃性
 ignitable	10	i^'naitәbl	a. 可燃的, 可着火的
 ignite	5	ig'nait	vt. 点燃, 使灼热, 使兴奋
-ignited	10	iɡˈnaitid	v. 点燃, 引发( ignite的过去式和过去分词 )
+ignited	5	iɡˈnaitid	v. 点燃, 引发( ignite的过去式和过去分词 )
 igniter	9		n. 点火器, 引爆装置	[机] 点火器
-ignites	10	iɡˈnaits	v. 点燃, 引发( ignite的第三人称单数 )
+ignites	5	iɡˈnaits	v. 点燃, 引发( ignite的第三人称单数 )
 ignitible	10	i^'naitәbl	a. 可燃的, 可着火的
-igniting	10	iɡˈnaitɪŋ	v. 点燃, 引发( ignite的现在分词 )
+igniting	5	iɡˈnaitɪŋ	v. 点燃, 引发( ignite的现在分词 )	vt. 点燃, 使灼热, 使兴奋
 ignition	6	ig'niʃәn	n. 点火, 点燃	[化] 点火; 着火
-ignitions	10	ɪgˈnɪʃənz	n. （汽油引擎的）发火装置( ignition的复数形式 ); 着火; 点火; 点燃
+ignitions	6	ɪgˈnɪʃənz	n. （汽油引擎的）发火装置( ignition的复数形式 ); 着火; 点火; 点燃
 ignitor	10	i^'naitә(r)	n. 点火器, 引爆装置	[化] 点火器; 点火装置
 ignitus	10	i^'nitәs	火红色
 ignobility	10	,ɪɡnəʊ'bɪlətɪ	n. 卑贱；下流；不体面
@@ -623,14 +623,14 @@ ignorantly	9	'ignərəntli	adv. 无知地；不学无术地
 ignorantness	10	ɪɡnə'rəntnes	无知
 ignore	2	ig'nɒ:	vt. 不理睬, 忽视, 驳回, 忽略	[计] 忽略
 ignore all	2		全部忽略
-ignored	9		v. 忽略；不理会；不顾（ignore的过去分词）
-ignores	10	iɡˈnɔ:z	v. 不顾( ignore的第三人称单数 ); [法律]驳回（诉讼）; 对…不予理会; 佯装未见
-ignoring	9	iɡˈnɔ:ɪŋ	v. 不顾( ignore的现在分词 ); [法律]驳回（诉讼）; 对…不予理会; 佯装未见
+ignored	2		v. 忽略；不理会；不顾（ignore的过去分词）
+ignores	2	iɡˈnɔ:z	v. 不顾( ignore的第三人称单数 ); [法律]驳回（诉讼）; 对…不予理会; 佯装未见
+ignoring	2	iɡˈnɔ:ɪŋ	v. 不顾( ignore的现在分词 ); [法律]驳回（诉讼）; 对…不予理会; 佯装未见
 ignosterol	10	i^nә'stiәrɔl	麦角甾二烯醇
 ignuts	10	'i^nʌts	n. 笨人
 igor	7		n. (Igor)人名；(乌克、罗、塞、斯洛伐、法、葡、俄、西、英)伊戈尔	abbr. 注入气和采出石油比（Injection Gas-Oil Ratio）
 iguana	7	i'gwɑ:nә	n. 鬣蜥
-iguanas	10	ɪ'gwa:ne	n. 鬣鳞蜥（产于中美洲和南美洲）( iguana的复数形式 )
+iguanas	7	ɪ'gwa:ne	n. 鬣鳞蜥（产于中美洲和南美洲）( iguana的复数形式 )
 iguanodon	10	i'gwɑ:nәdɒn	n. 禽龙
 iguanodont	10	ɪ'ɡʊɑːnədɒnt	a. 【动物学】具鬣蜥齿的；【古生物】属禽龙科的	n. =iguanodon
 iguanoid	10	i'^wɑ:nɔid	类似鬣蜥的蜥蜴
@@ -745,7 +745,7 @@ illatively	10	'ɪleɪtɪvlɪ	adv. 根据推论地
 illaudable	10	i'lɒ:dәbl	a. 不值得赞美的
 illegal	3	i'li:gәl	a. 违法的, 不合规定的	[经] 非法的, 犯规的
 illegalise	10	i'li:ɡəlaiz	vt. [主英国英语] = illegalize
-illegalities	10	ˌɪli:ˈgælɪti:z	n. 违法, 不法行为( illegality的名词复数 )
+illegalities	7	ˌɪli:ˈgælɪti:z	n. 违法, 不法行为( illegality的名词复数 )
 illegality	7	.ili:'gæliti	n. 非法行为, 犯规	[法] 违法, 不合法, 非法
 illegalization	10	i,li:^әlai'zeiʃən;-li'z-	n. 使成为非法化
 illegalize	10	i'li:^әlaiz	vt. 使非法, 宣布...为非法	[法] 使成为非法, 认为违法
@@ -782,12 +782,12 @@ illiquidity	9	-diti	[经] 非流动性
 illiteracies	10	ɪˈlɪtərəsi:z	n. 文盲, 无知, 缺乏教育( illiteracy的名词复数 )
 illiteracy	7	i'litәrәsi	n. 文盲, 无知
 illiterate	6	i'litәrәt	n. 文盲	a. 目不识丁的, 没受教育的
-illiterates	10	ɪˈlɪtərɪts	n. 目不识丁者( illiterate的复数形式 ); 无知
+illiterates	6	ɪˈlɪtərɪts	n. 目不识丁者( illiterate的复数形式 ); 无知
 illiterati	10	,ilitә'rɑ:ti,-'reitai	[复]<拉>n.[总称]无知识的人,未受教育的人
 illiterature	10	ɪ'lɪtrətʃə	n. 称不上文学的作品
 illium	10	'iliәm	镍铬合金
 illness	3	'ilnis	n. 疾病, 恶意	[医] 病
-illnesses	10	'ɪlnəsɪz	n. （身体或精神上的）疾病( illness的复数形式 ); （某种）病; 患病期
+illnesses	3	'ɪlnəsɪz	n. （身体或精神上的）疾病( illness的复数形式 ); （某种）病; 患病期
 illocal	10	i'lәukәl	a. 不只一处的, 无所不在的
 illocality	10	,ilə'kæləti	n. 【语言学、哲学】语内表现行为
 illocution	10	,ilә'kju:ʃən	n. [语][哲]语内表现行为(指在特定语境中一讲出话即完成的言语表达行为,如答应、允许等)
@@ -801,24 +801,24 @@ illth	10	ilθ	n. 贫乏,不幸
 illu	10	ɪ'lu:	abbr. illustrate 举例说明，图解
 illude	10	i'lu:d	vt. 欺骗
 illume	10	i'lju:m	vt. 照明, 点亮, 启发
-illumed	10	iˈlju:md	v. 发( illume的过去式和过去分词 )
+illumed	10	iˈlju:md	v. 发( illume的过去式和过去分词 )	vt. 照明, 点亮, 启发
 illuminable	10	i'lju:minәbl	a. 可被照明的
 illuminance	10	i'lju:minәns	n. 照度	[计] 照明度
 illuminant	10	i'lju:minәnt	a. 发光的	n. 光源, 发光体
 illuminate	4	i'lju:mineit	vt. 照明, 用灯装饰, 阐明, 说明, 使灿烂	vi. 照亮, 用灯装饰
-illuminated	6		a. 被照明的, 受启发的, 加了灯饰的, 加了彩饰的
-illuminates	10	iˈlju:mineits	v. 使明亮( illuminate的第三人称单数 ); 照亮; 装饰; 说明
+illuminated	4		a. 被照明的, 受启发的, 加了灯饰的, 加了彩饰的
+illuminates	4	iˈlju:mineits	v. 使明亮( illuminate的第三人称单数 ); 照亮; 装饰; 说明
 illuminati	9	i.lu:mi'nɑ:ti:	n. 先觉者
-illuminating	6	i'lju:mi,neitiŋ	a. 有启发性的
+illuminating	4	i'lju:mi,neitiŋ	a. 有启发性的
 illuminatingly	10	ɪ'lu:mɪneɪtɪŋlɪ	adv. 照亮地, 启蒙地
 illumination	5	i.lju:mi'neiʃәn	n. 照明, 阐明, 启发	[医] 照明, 映光
 illuminative	10	i'lju:minәtiv	a. 照明的, 启蒙的, 装饰的
 illuminator	8	i'lju:mineitә	n. 启发者, 反射镜, 集光镜
 illumine	8	i'lju:min	vt. 照明, 点亮, 启发
-illumined	10	iˈlju:mind	v. 照亮, 照明( illumine的过去式和过去分词 ); 启发; 粲
-illumines	10	iˈlju:minz	v. 照亮, 照明( illumine的第三人称单数 ); 启发
-illuming	10	ɪ'lu:mɪŋ	v. 发( illume的现在分词 )
-illumining	10	iˈlju:minɪŋ	v. 照亮, 照明( illumine的现在分词 ); 启发
+illumined	8	iˈlju:mind	v. 照亮, 照明( illumine的过去式和过去分词 ); 启发; 粲
+illumines	8	iˈlju:minz	v. 照亮, 照明( illumine的第三人称单数 ); 启发
+illuming	10	ɪ'lu:mɪŋ	v. 发( illume的现在分词 )	vt. 照明, 点亮, 启发
+illumining	8	iˈlju:minɪŋ	v. 照亮, 照明( illumine的现在分词 ); 启发
 illuminism	10	i'lu:minizm	n. [宗]光照派教义
 illuminist	10	ɪlu:'mɪnɪst	n. 光照派教徒
 illuministic	10	i,lju:mi'nistik	a. illuminism的变形
@@ -833,19 +833,19 @@ illusionism	9	i'lju:ʒәnizәm	n. 迷妄论, 幻想说
 illusionist	8	i'lu:ʒ(ә)nist	n. 幻想家, 魔术师
 illusionistic	8	i,lju:ʒə'nistik	a. illusionist的变形
 illusionless	10	i'lju:ʒənlis	a. 无幻觉的, 无错觉的
-illusions	10	ɪ'lu:ʒnz	n. 错觉( illusion的复数形式 ); 幻想; 错误观念; 假象
+illusions	4	ɪ'lu:ʒnz	n. 错觉( illusion的复数形式 ); 幻想; 错误观念; 假象
 illusive	8	i'lju:siv	a. 幻影的, 错觉的, 迷惑人的
 illusiveness	10	ɪ'lu:sɪvnəs	n. 幻影, 错觉
 illusory	6	i'lju:sәri	a. 产生幻觉的, 幻影的, 错觉的	[法] 因错觉产生的, 虚幻的
 illustrate	2	'ilәstreit	vt. 举例说明, 作图解, 阐明	vi. 举例说明
-illustrated	6	'ilәstreitid	n. 有插画的报章杂志
-illustrates	10	ˈiləstreits	v. 给…加插图( illustrate的第三人称单数 ); 说明; 表明; （用示例、图画等）说明
-illustrating	10	ˈiləstreitɪŋ	v. 给…加插图( illustrate的现在分词 ); 说明; 表明; （用示例、图画等）说明
+illustrated	2	'ilәstreitid	n. 有插画的报章杂志
+illustrates	2	ˈiləstreits	v. 给…加插图( illustrate的第三人称单数 ); 说明; 表明; （用示例、图画等）说明
+illustrating	2	ˈiləstreitɪŋ	v. 给…加插图( illustrate的现在分词 ); 说明; 表明; （用示例、图画等）说明
 illustration	3	.ilә'streiʃәn	n. 例证, 插图	[化] 插图
 illustrational	10	ɪləst'ræʃnəl	a. 举例说明的, 例证的
 illustrative	6	'ilәstrәtiv	a. 说明的, 解说的, 作例证的
 illustrator	6	'ilәstreitә	n. 插画家, 图解者, 说明者
-illustrators	10	ˈiləstreitəz	n. 插图画家( illustrator的复数形式 )
+illustrators	6	ˈiləstreitəz	n. 插图画家( illustrator的复数形式 )
 illustrious	6	i'lʌstriәs	a. 著名的, 辉煌的, 明亮的
 illustriously	10	ɪ'lʌstrɪəslɪ	adv. 有名地, 优秀地
 illuviation	10	i,lu:vi'eiʃәn	n. [地质]淀积作用
@@ -866,7 +866,7 @@ image-based	10	'ɪmɪdʒb'eɪst	影像式; 基于图像的
 image-builder	10	'imidʒ,bildә(r)	n. 塑造形象者
 image-building	10	'imidʒ,bildiŋ	n. 形象塑造
 image-maker	10	'imidʒ,meikə	影像制造者；成像仪
-imaged	9		vt. 反映（image的过去式与过去分词形式）
+imaged	1		vt. 反映（image的过去式与过去分词形式）	n. 影像, 肖像, 想象, 图像, 形象, 翻版	vt. 作...的像, 反映, 想象, 象征	n. 图像
 imagemaker	10	'imidʒ,meikə	n. 广告业者, 广告工作者；形象塑造工作者[亦作 imagemaker]
 imager	10	'imidʒә	n. 成像器, 图象机
 imagery	4	'imidʒәri	n. 肖像, 比喻, 雕刻	[化] 成像
@@ -879,14 +879,14 @@ imaginary	4	i'mædʒinәri	a. 想像的, 虚构的, 假想的
 imaginary unit	4	iˈmædʒinəri ˈju:nit	虚数单位
 imagination	3	i.mædʒi'neiʃәn	n. 想像, 听觉, 想像力	[医] 想像
 imaginational	10	ɪmædʒɪ'neɪʃnəl	a. 想象的, 幻想的
-imaginations	10	iˌmædʒiˈneiʃənz	n. 想像力( imagination的复数形式 ); 空想; 想像出来的东西
+imaginations	3	iˌmædʒiˈneiʃənz	n. 想像力( imagination的复数形式 ); 空想; 想像出来的东西
 imaginative	4	i'mædʒinәtiv	a. 想像的, 虚构的
 imaginatively	7		adv. 想象上地
 imagine	1	i'mædʒin	vt. 想像, 设想, 猜测	vi. 想像起来
-imagined	5	iˈmædʒind	v. 想( imagine的过去式和过去分词 ); 想像; 料想; 误认为
+imagined	1	iˈmædʒind	v. 想( imagine的过去式和过去分词 ); 想像; 料想; 误认为
 imagineering	10	i,mædʒi'niәriŋ	假想工程
-imaging	4	i'mædʒiŋ	[计] 成象	[化] 成像
-imagining	7	iˈmædʒinɪŋ	v. 想( imagine的现在分词 ); 想像; 料想; 误认为
+imaging	1	i'mædʒiŋ	[计] 成象	[化] 成像
+imagining	1	iˈmædʒinɪŋ	v. 想( imagine的现在分词 ); 想像; 料想; 误认为
 imagism	10	'imidʒizm	n. 意象派
 imagist	10	'imidʒist	n. 意象派诗人	a. 意象派的
 imagistic	9		意象主义的; 意象派的
@@ -898,23 +898,23 @@ imaret	10	i'mɑ:ret	n. (土耳其的)小客店, 朝圣者之旅舍
 imari	10	i'mɑ:ri	n. 伊万里瓷器（等于Imari ware）
 imaum	10	i'mɑ:m,i'mɔ:m	n. [伊斯兰]阿訇, 教长
 imbalance	5	im'bælәns	n. 不平衡, 不均衡	[医] 不平衡, 失调
-imbalanced	9	ɪm'bælənst	a. 失衡的；失调的
-imbalances	10	ɪmˈbælənsiz	n. 不平衡, 不均衡, 失调( imbalance的复数形式 )
+imbalanced	5	ɪm'bælənst	a. 失衡的；失调的
+imbalances	5	ɪmˈbælənsiz	n. 不平衡, 不均衡, 失调( imbalance的复数形式 )
 imbalm	10	im'bɑ:m	v. (=embalm)擦香料使防腐, 铭记
 imbark	10	im'bɑ:k	v. (=embark)装载, 创业
 imbat	10	im'bɑ:t	地中海东部(如在塞浦路斯)的一种寒冷的季节风
 imbecile	8	'imbisi:l	a. 低能的, 愚钝的, 虚弱的	n. 低能者, 痴呆, 蠢人
-imbeciles	10	ˈɪmbəsɪlz	n. 低能者, 傻瓜( imbecile的复数形式 )
+imbeciles	8	ˈɪmbəsɪlz	n. 低能者, 傻瓜( imbecile的复数形式 )
 imbecilic	9	,imbi'silik	a. 低能的, 愚笨的
-imbecilities	10	ˌɪmbɪˈsɪlətɪz	n. 愚笨( imbecility的名词复数 ); 低能; 弱智; 愚蠢行为
+imbecilities	9	ˌɪmbɪˈsɪlətɪz	n. 愚笨( imbecility的名词复数 ); 低能; 弱智; 愚蠢行为
 imbecility	9	.imbi'siliti	n. 低能, 愚钝, 愚蠢言行	[医] 痴愚, 愚钝
 imbed	7	im'bed	[计] 嵌入	[医] 包埋, 植入
-imbedded	9		[计] 嵌入的
+imbedded	7		[计] 嵌入的
 imbibant	10	im'baibәnt	吸涨体
 imbibe	7	im'baib	vt. 饮, 吸取, 吸入	vi. 喝, 吸收水分
-imbibed	10	ɪmˈbaɪbd	v. 吸收( imbibe的过去式和过去分词 ); 喝; 吸取; 吸气
-imbibes	10	ɪmˈbaɪbz	v. 吸收( imbibe的第三人称单数 ); 喝; 吸取; 吸气
-imbibing	10	ɪm'baɪbɪŋ	v. 吸收( imbibe的现在分词 ); 喝; 吸取; 吸气
+imbibed	7	ɪmˈbaɪbd	v. 吸收( imbibe的过去式和过去分词 ); 喝; 吸取; 吸气
+imbibes	7	ɪmˈbaɪbz	v. 吸收( imbibe的第三人称单数 ); 喝; 吸取; 吸气
+imbibing	7	ɪm'baɪbɪŋ	v. 吸收( imbibe的现在分词 ); 喝; 吸取; 吸气
 imbibition	10	.imbi'biʃәn	n. 吸入, 吸取	[化] 浸润
 imbitter	10	im'bitә	vt.加苦味于, 使受苦, 使难受, 使怨恨, 加重
 imbittered	10	ɪm'bɪtə（r）	vt. 加苦味于；使难受；使受苦；加重（等于embitter）
@@ -929,8 +929,8 @@ imbracery	10	im'breisəri	n. 【法律】 = embracery
 imbrangle	10	im'brænɡl	vt. = embrangle
 imbrex	10	'imbreks	槽瓦, 筒瓦
 imbricate	9	'imbrikeit	v. (使)边缘重叠成瓦状	a. 重叠成瓦状的, 鳞状的
-imbricates	10	'ɪmbrɪkeɪt	v. 边缘重叠成瓦状	a. 重叠成瓦状的
-imbricating	10	'ɪmbrɪkeɪt	v. 边缘重叠成瓦状	a. 重叠成瓦状的
+imbricates	9	'ɪmbrɪkeɪt	v. 边缘重叠成瓦状	a. 重叠成瓦状的
+imbricating	9	'ɪmbrɪkeɪt	v. 边缘重叠成瓦状	a. 重叠成瓦状的
 imbrication	9		[医] 迭盖
 imbroglio	8	im'brәuljәu	n. 纷乱, 纠葛, 一团糟
 imbroglios	10	ɪmˈbrəʊljəʊz	n. 一团糟, 错综复杂的局面( imbroglio的名词复数 )
@@ -943,10 +943,10 @@ imbruted	10	imˈbru:tid	v. 使沦为禽兽, 堕落, （使）残忍( imbrute的�
 imbrutement	10	ɪmb'ru:tmənt	n. 野蛮, 残忍
 imbruting	10	imˈbru:tɪŋ	v. 使沦为禽兽, 堕落, （使）残忍( imbrute的现在分词 )
 imbue	6	im'bju:	vt. 使感染, 灌输, 使浸透
-imbued	10	ɪmˈbju:d	v. 使（某人/某事）充满或激起（感情等）( imbue的过去式和过去分词 ); 使充满; 灌输; 激发（强烈感情或品质等）
-imbues	10	ɪmˈbju:z	v. 使（某人/某事）充满或激起（感情等）( imbue的第三人称单数 ); 使充满; 灌输; 激发（强烈感情或品质等）
+imbued	6	ɪmˈbju:d	v. 使（某人/某事）充满或激起（感情等）( imbue的过去式和过去分词 ); 使充满; 灌输; 激发（强烈感情或品质等）
+imbues	6	ɪmˈbju:z	v. 使（某人/某事）充满或激起（感情等）( imbue的第三人称单数 ); 使充满; 灌输; 激发（强烈感情或品质等）
 imbuia	10	im'bu:jә	(=embuia, imbuya)巴西胡桃木
-imbuing	10	ɪmˈbju:ɪŋ	v. 使（某人/某事）充满或激起（感情等）( imbue的现在分词 ); 使充满; 灌输; 激发（强烈感情或品质等）
+imbuing	6	ɪmˈbju:ɪŋ	v. 使（某人/某事）充满或激起（感情等）( imbue的现在分词 ); 使充满; 灌输; 激发（强烈感情或品质等）
 imburse	10	im'bә:s	vt. 放入钱袋, 付还
 imbursement	10	ɪm'bɜ:smənt	n. 贮存, 偿还
 imelda	8		n. (Imelda)人名；(印尼)伊梅尔达
@@ -963,17 +963,17 @@ imitable	10	'imitәbl	a. 可模仿的
 imitancy	10	'imitәnsi	模仿倾向
 imitant	10	'imitәnt	伪造[代用]的物品[产品]
 imitate	4	'imiteit	vt. 模仿, 效法, 冒充, 仿造
-imitated	10	'imiteitid	a. 仿效的, 仿造的, 假冒的
+imitated	4	'imiteitid	a. 仿效的, 仿造的, 假冒的
 imitater	10	'ɪmɪteɪt	vt. 仿效；模仿；模拟：；仿造；仿制：
-imitates	10	ˈimiteits	v. 模仿( imitate的第三人称单数 ); 把…作为例子; 模仿（某人的讲话、举止）; 作滑稽模仿
+imitates	4	ˈimiteits	v. 模仿( imitate的第三人称单数 ); 把…作为例子; 模仿（某人的讲话、举止）; 作滑稽模仿
 imitation	4	.imi'teiʃәn	n. 模仿, 效法, 冒充, 赝品	[医] 模仿, 仿制, 仿制品
 imitation ivory	4		人造象牙
 imitational	10	ɪmɪ'teɪʃənl	a. 模仿的, 拟态的
-imitations	10	ˌɪmiˈteiʃənz	n. 模仿( imitation的复数形式 ); 仿效; 仿制品; 伪造物
+imitations	4	ˌɪmiˈteiʃənz	n. 模仿( imitation的复数形式 ); 仿效; 仿制品; 伪造物
 imitative	8	'imitәtiv	a. 喜模仿的, 伪造的, 仿制的, 摹拟的
 imitatively	10	ˊimitәtivli	adv. 模仿地;伪造地
 imitator	7	'imi,teitә	n. 模仿者, 临摹者, 仿造者, 伪造者	[计] 模拟, 模拟程序, 模拟器
-imitators	10	'ɪmɪtəɪtəz	n. 模仿者, 仿效者( imitator的复数形式 )
+imitators	7	'ɪmɪtəɪtəz	n. 模仿者, 仿效者( imitator的复数形式 )
 immaculacy	10	i'mækjulәsi	n. 无污点, 纯洁
 immaculate	5	i'mækjulit	a. 无污点的, 纯洁的, 无缺点的, 无辜的	[医] 无斑点, 无瑕疵的, 洁净的
 immaculately	7		adv. 纯洁, 无斑点, 无瑕疵, 无缺点, 无过失, 清白无辜, 非常干净
@@ -1010,7 +1010,7 @@ immelodious	10	,imә'lәjdiәs	a. 不动听的, 不优美的
 immemorial	7	.imi'mɒ:riәl	a. 太古的, 远古的, 无法追忆的	[法] 无法追溯的, 无法记忆的, 太古的
 immense	4	i'mens	a. 极广大的, 无边的, 非常好的
 immensely	4	i'mensli	adv. 无限地, 广大地, 庞大地
-immensities	10	ɪ'mensətɪ	n. 巨大；无限；广大
+immensities	7	ɪ'mensətɪ	n. 巨大；无限；广大
 immensity	7	i'mensiti	n. 广大, 无边, 巨物
 immensurable	10	i'menʃurәbl	a. (=immeasurable)不可衡量的, 无垠的
 immerge	10	i'mә:dʒ	vi. 浸入, 隐没, 埋头
@@ -1019,10 +1019,10 @@ immergence	10	i'mә:dʒәns	(局部)浸水, 吃水
 immerging	10	iˈmə:dʒɪŋ	v. 浸入( immerge的现在分词 ); 浸没; 隐没; 埋头
 immerscope	10	i'mә:skәup	浸没式超声探伤仪
 immerse	5	i'mә:s	vt. 沉浸, 使陷入	[医] 浸[入]
-immersed	10	i'mә:st	a. 专注的；浸入的
+immersed	5	i'mә:st	a. 专注的；浸入的
 immerser	10	i'mә:sә	浸渍器
 immersible	10	i'mә:sibl	a. 可浸入的, 可没入的
-immersing	10	iˈmə:sɪŋ	v. 使浸入( immerse的现在分词 ); 使沉浸于, 使深陷于; 沉浸在
+immersing	5	iˈmə:sɪŋ	v. 使浸入( immerse的现在分词 ); 使沉浸于, 使深陷于; 沉浸在
 immersion	6	i'mә:ʃәn	n. 沉浸, 专心, 陷入	[医] 浸, 浸渍
 immersionist	10	i'mə:ʃənist	n. immersionism的变形
 immersive	8	ɪˈmɜ:sɪv	a. 拟真的
@@ -1034,9 +1034,9 @@ immetrical	10	i'metrikәl	a. 无韵律的
 immie	10	'imi:	n. <美口>(游戏用的)彩色玻璃弹子
 immigrant	3	'imigrәnt	n. 移民	a. 移入的, 移民的
 immigrate	6	'imigreit	vt. 使移居入境	vi. 移入
-immigrated	10	ˈɪmɪˌgreɪtid	v. 移入( immigrate的过去式和过去分词 ); 移民
-immigrates	10	ˈɪmɪˌgreɪts	v. 移入( immigrate的第三人称单数 ); 移民
-immigrating	10	ˈɪmɪˌgreɪtɪŋ	v. 移入( immigrate的现在分词 ); 移民
+immigrated	6	ˈɪmɪˌgreɪtid	v. 移入( immigrate的过去式和过去分词 ); 移民
+immigrates	6	ˈɪmɪˌgreɪts	v. 移入( immigrate的第三人称单数 ); 移民
+immigrating	6	ˈɪmɪˌgreɪtɪŋ	v. 移入( immigrate的现在分词 ); 移民
 immigration	3	.imi'greiʃәn	n. 移民, 移居	[医] 移民
 immigration control	3	ˌɪmɪˈɡreɪʃn kənˈtrol	出入境管制
 immigrations	10	ɪmɪ'ɡreɪʃn	n. 外来移民；移居
@@ -1059,15 +1059,15 @@ immix	10	i'miks	v. 混合, 搀合
 immixture	10	i'mikstʃә	n. 混合, 卷入
 immobile	6	i'mәubail	a. 不动的, 不变的, 固定的, 静止的
 immobilise	7		vt. 使不动, 使固定, 收回(硬币)使不流动, 使不能调动, 使无机动性
-immobilised	9	i'məubilaiz	vt. 使…不动, 使…固定；使…不能调动；使…无机动性
+immobilised	7	i'məubilaiz	vt. 使…不动, 使…固定；使…不能调动；使…无机动性
 immobilism	10	i'mәjbilizəm	n. 墨守成规,保守主义
 immobility	7	.imәu'biliti	n. 不动性, 不动, 固定	[医] 不动[性]
 immobilization	8	i.mәubilai'zeiʃәn	n. 固定, 使停止流通	[医] 制动术, 固定术
 immobilize	7	i'mәubilaiz	vt. 使不动, 使固定, 使不能移动	[医] 制动, 固定
-immobilized	9	ɪˈməʊbəˌlaɪzd	v. 使不动, 使固定( immobilize的过去式和过去分词 )
+immobilized	7	ɪˈməʊbəˌlaɪzd	v. 使不动, 使固定( immobilize的过去式和过去分词 )
 immobilizer	10	i'mәubilaizә	牲畜宰前麻昏器, (猪)麻醉器
-immobilizes	10	ɪˈməʊbəˌlaɪziz	v. 使不动, 使固定( immobilize的第三人称单数 )
-immobilizing	10	ɪˈməʊbəˌlaɪzɪŋ	v. 使不动, 使固定( immobilize的现在分词 )
+immobilizes	7	ɪˈməʊbəˌlaɪziz	v. 使不动, 使固定( immobilize的第三人称单数 )
+immobilizing	7	ɪˈməʊbəˌlaɪzɪŋ	v. 使不动, 使固定( immobilize的现在分词 )
 immoderacy	10	i'mɔdərəsi	n. 过度, 无节制
 immoderate	9	i'mɒdәreit	a. 无节制的, 过度的, 不合理的, 过分的
 immoderately	9	ɪ'mɒdərətlɪ	adv. 无节制地, 过度地	a. 无节制的, 过度的
@@ -1077,8 +1077,8 @@ immodest	8	i'mɒdist	a. 不谦虚的, 冒失的
 immodestly	9	ɪ'mɒdɪstlɪ	adv. 不慎地; 不客气地; 不谦虚地; 不端庄地
 immodesty	9	i'mɔdisti	无礼
 immolate	9	'imәuleit	vt. 为供神而宰杀, 牺牲, 杀死
-immolated	10	ˈɪməˌleɪtid	v. 宰杀…作祭品( immolate的过去式和过去分词 )
-immolating	10	ˈɪməˌleɪtɪŋ	v. 宰杀…作祭品( immolate的现在分词 )
+immolated	9	ˈɪməˌleɪtid	v. 宰杀…作祭品( immolate的过去式和过去分词 )
+immolating	9	ˈɪməˌleɪtɪŋ	v. 宰杀…作祭品( immolate的现在分词 )
 immolation	9	.imәu'leiʃәn	n. 宰杀, 献身, 祭物
 immolator	10	'imәuleitә	n. 宰杀者
 immoral	5	i'mɒrәl	a. 不道德的, 邪恶的, 放荡的	[法] 不道德的, 道德败坏的, 邪恶的
@@ -1091,11 +1091,11 @@ immortalise	7		vt. 使不朽, 使不灭, 使不死, 使永生
 immortality	6	.imɒ:'tæliti	n. 不朽, 不灭的声望
 immortalization	10	i.mɒ:tәlai'zeiʃәn	n. 不灭, 不朽
 immortalize	7	i'mɒ:tәlaiz	vt. 使不灭, 使名垂千古
-immortalized	10	ɪˈmɔ:tlˌaɪzd	v. 使永恒( immortalize的过去式和过去分词 ); 使不灭; 使不朽; 使名垂千古
-immortalizes	10	ɪˈmɔ:tlˌaɪziz	v. 使永恒( immortalize的第三人称单数 ); 使不灭; 使不朽; 使名垂千古
-immortalizing	10	ɪˈmɔ:tlˌaɪzɪŋ	v. 使永恒( immortalize的现在分词 ); 使不灭; 使不朽; 使名垂千古
+immortalized	7	ɪˈmɔ:tlˌaɪzd	v. 使永恒( immortalize的过去式和过去分词 ); 使不灭; 使不朽; 使名垂千古
+immortalizes	7	ɪˈmɔ:tlˌaɪziz	v. 使永恒( immortalize的第三人称单数 ); 使不灭; 使不朽; 使名垂千古
+immortalizing	7	ɪˈmɔ:tlˌaɪzɪŋ	v. 使永恒( immortalize的现在分词 ); 使不灭; 使不朽; 使名垂千古
 immortally	10	i'mɒ:tәli	adv. 不朽地, 无穷地, 无限地
-immortals	10	ɪ'mɔ:tlz	n. 不朽的人物( immortal的复数形式 ); 永生不朽者
+immortals	6	ɪ'mɔ:tlz	n. 不朽的人物( immortal的复数形式 ); 永生不朽者
 immortelle	10	.imɒ:'tel	n. 不凋花
 immortelles	10	,ɪmɔː'tel	n. 不凋花（指花干后颜色、形状均不变）
 immovability	10	i.mu:vә'biliti	n. 不动, 不变
@@ -1106,14 +1106,14 @@ immune deficiency	4	iˈmju:n diˈfiʃənsi	免疫缺陷
 immune system	4	iˈmju:n ˈsistəm	免疫系统
 immunisation	7	ˌɪmjʊnaɪ'zeɪʃən	n. 免疫(immunization)
 immunise	8	'imju:naiz	vt. 使免除, 使免疫
-immunised	10	'imju:naiz	vt. 使免疫（等于immunize）
+immunised	8	'imju:naiz	vt. 使免疫（等于immunize）
 immunity	4	i'mju:niti	n. 免疫, 免疫性, 免除	[化] 免疫性
 immunization	6	.imju:nai'zeiʃәn	n. 免疫	[医] 免疫法
 immunizaton	10	imju(ː)naiˊzeiʃәn	免疫
 immunize	7	'imju:naiz	vt. 使免疫, 赋予免疫性
-immunized	9		vt. 使免疫（immunize的过去式与过去分词形式）
-immunizes	10	ˈɪmjəˌnaɪziz	n. 使某人免疫( immunize的名词复数 )
-immunizing	10	'imju:naiziŋ	不敏感处理
+immunized	7		vt. 使免疫（immunize的过去式与过去分词形式）
+immunizes	7	ˈɪmjəˌnaɪziz	n. 使某人免疫( immunize的名词复数 )
+immunizing	7	'imju:naiziŋ	不敏感处理
 immunoadsorption	10	,imjunәuæd'sɔ:pʃәn	免疫吸附
 immunoassay	9	,imjunәu'æsei	[化] 免疫测定
 immunoassayable	10	,imjunəu'æ'seiəbl	a. immunoassay的变形
@@ -1163,9 +1163,9 @@ immunotolerance	10	,imjunә'tɔlәrәns	免疫耐受性, 免疫反应迟钝
 immunotoxin	10	,imjunә'tɔksin	抗毒素, 免疫毒素
 immuration	10	.imju'reiʃәn	n. 监禁, 束缚
 immure	9	i'mjuә	vt. 监禁, 禁闭
-immured	10	ɪˈmjʊəd	v. 禁闭, 监禁( immure的过去式和过去分词 )
+immured	9	ɪˈmjʊəd	v. 禁闭, 监禁( immure的过去式和过去分词 )
 immurement	10	ɪm'jʊəmənt	n. 监禁, 禁闭
-immuring	10	ɪˈmjʊərɪŋ	v. 禁闭, 监禁( immure的现在分词 )
+immuring	9	ɪˈmjʊərɪŋ	v. 禁闭, 监禁( immure的现在分词 )	vt. 监禁, 禁闭
 immusical	10	i'mju:zikəl	n. (=unmusical)不和调的, 对音乐不感兴趣的
 immutability	9	i.mju:tә'biliti	n. 不变, 不变性	[经] 不变性
 immutable	7	i'mju:tәbl	a. 不可变的, 不变的, 不能变的
@@ -1177,28 +1177,28 @@ imp	7	imp	n. 顽童	vt. 加强, 给...装上翅膀	[计] 图象处理程序, 接
 impact	1	'impækt	n. 冲击, 冲突, 影响, 效果	vt. 挤入, 撞击, 压紧, 对...发生影响
 impact crater	4		陨石坑
 impact into	1		压紧
-impacted	8	im'pæktid	[医] 嵌入的, 嵌塞的, 阻生的
+impacted	1	im'pæktid	[医] 嵌入的, 嵌塞的, 阻生的
 impactful	9	'ɪmpæktfʊl	a. 有效的, 有力的
-impacting	9	ˈimpæktɪŋ	[医]撞击（的）, 碰撞（的）
+impacting	1	ˈimpæktɪŋ	[医]撞击（的）, 碰撞（的）
 impaction	9	im'pækʃәn	n. 装紧, 压紧	[医] 嵌入, 嵌塞, 阻生(牙)
 impactite	10	'impæk,tait	[地质]碰撞岩, 冲击石[岩]
 impactive	10	im'pæktiv	a. 冲击的；有不良影响的
 impactometer	10	impæk'tɔmitә	碰撞(空气)取样器
 impactor	8	im'pæktә	n. 撞击器；悬浮微粒的取样器
-impacts	10	ˈimpækts	n. 影响, 作用( impact的名词复数 ); 碰撞; 冲击; 撞击
+impacts	1	ˈimpækts	n. 影响, 作用( impact的名词复数 ); 碰撞; 冲击; 撞击
 impaint	10	im'peint	vt.<废>(用颜料等)画,描绘
 impair	5	im'pєә	vt. 损害, 减少, 削弱	[法] 损害, 伤害, 减少
 impaired	5	im'pεәd	a. 受损的
 impairer	10	ɪm'peərər	n. 损害者, 伤害者
-impairing	10	imˈpɛərɪŋ	v. 损害, 削弱( impair的现在分词 )
+impairing	5	imˈpɛərɪŋ	v. 损害, 削弱( impair的现在分词 )	vt. 损害, 减少, 削弱	[法] 损害, 伤害, 减少
 impairment	4	im'peәmәnt	n. 削弱, 减少, 损害, 损伤, 危害	[计] 减损
-impairs	10	imˈpɛəz	v. 损害, 削弱( impair的第三人称单数 )
+impairs	5	imˈpɛəz	v. 损害, 削弱( impair的第三人称单数 )
 impala	8	im'pɒlә	n. 黑斑羚
 impale	7	im'peil	vt. 刺穿, 使绝望, 钉住
-impaled	9	ɪmˈpeɪld	v. 钉在尖桩上( impale的过去式和过去分词 )
+impaled	7	ɪmˈpeɪld	v. 钉在尖桩上( impale的过去式和过去分词 )
 impalement	10	im'peilmәnt	n. 刺穿, 刺刑,围住
-impales	10	ɪmˈpeɪlz	v. 钉在尖桩上( impale的第三人称单数 )
-impaling	10	ɪmˈpeɪlɪŋ	v. 钉在尖桩上( impale的现在分词 )
+impales	7	ɪmˈpeɪlz	v. 钉在尖桩上( impale的第三人称单数 )
+impaling	7	ɪmˈpeɪlɪŋ	v. 钉在尖桩上( impale的现在分词 )	vt. 刺穿, 使绝望, 钉住
 impalpability	10	im.pælpә'biliti	n. 触觉不到的状态(或性质), 无法感知的情况
 impalpable	9	im'pælpәbl	a. 不可触知的, 不能感知的, 难以理解的	[医] 不可接触的, 极细微的
 impalpably	10	ɪm'pælpəblɪ	adv. 不能感知地, 难以理解地
@@ -1222,16 +1222,16 @@ imparlance	10	im'pɑ:lәns	n. 商议, 谈判, [律]...和一
 impart	5	im'pɑ:t	vt. 给予, 传授, 告知
 impartance	10	,impɑ:'teiʃən	n. impart的变形
 impartation	10	ˌɪmpa:'teɪʃən	n. 给予, 告知
-imparted	10	im'pɑ:tid	a. 给予的；授予的
+imparted	5	im'pɑ:tid	a. 给予的；授予的
 impartial	6	im'pɑ:ʃәl	a. 公平的, 不偏不倚的	[法] 公正无私的, 不偏袒的, 公平的
 impartiality	6	'im.pɑ:ʃi'æliti	n. 公平, 无私, 不偏	[法] 公正无私, 公平, 公正
 impartially	7	ˌɪmˌpɑ:ʃəlɪ	adv. 公平地, 无私地; 秉公
 impartibility	10	im,pɑ:tә'bilәti	n. 不可分(性)
 impartible	10	im'pɑ:tibl	a. 不可分的, 不能分割的	[法] 不可分割的, 不可分的
 imparticipable	10	,impә'tisipәbl	a. 不可分享的, 不能共有的
-imparting	10	imˈpɑ:tɪŋ	v. 通知( impart的现在分词 ); 透露; 传授; 告知
+imparting	5	imˈpɑ:tɪŋ	v. 通知( impart的现在分词 ); 透露; 传授; 告知
 impartment	10	ɪm'pa:tmənt	n. 给予, 告知; 传授
-imparts	10	imˈpɑ:ts	v. 通知( impart的第三人称单数 ); 透露; 传授; 告知
+imparts	5	imˈpɑ:ts	v. 通知( impart的第三人称单数 ); 透露; 传授; 告知
 impassability	10	'im.pɑ:sә'biliti	n. 不能通行	[医] 不通
 impassable	7	im'pɑ:sәbl	a. 不能通行的, 不可逾越的	[医] 不通的, 不[渗]透的
 impassableness	10	imˊpaːsәblnis	n. 不能通行
@@ -1262,9 +1262,9 @@ impawning	10	imˈpɔ:nɪŋ	v. 抵押, 典当, 立誓（忠诚等）( impawn的�
 impayable	10	im'peiәbl	a. 无价的, 无法偿还的
 impeach	6	im'pi:tʃ	vt. 控告, 怀疑, 检举, 弹劾	[法] 控告, 检举, 弹劾
 impeachable	7	im'pi:tʃәbl	a. 可控告的, 可弹劾的, 可怀疑的	[法] 可控告的, 可弹劾的, 可怀疑的
-impeached	9	ɪmˈpi:tʃt	v. 控告（某人）犯罪( impeach的过去式和过去分词 ); 弹劾; 对（某事物）怀疑; 提出异议
-impeaches	10	ɪmˈpi:tʃiz	v. 控告（某人）犯罪( impeach的第三人称单数 ); 弹劾; 对（某事物）怀疑; 提出异议
-impeaching	10	ɪmˈpi:tʃɪŋ	v. 控告（某人）犯罪( impeach的现在分词 ); 弹劾; 对（某事物）怀疑; 提出异议
+impeached	6	ɪmˈpi:tʃt	v. 控告（某人）犯罪( impeach的过去式和过去分词 ); 弹劾; 对（某事物）怀疑; 提出异议
+impeaches	6	ɪmˈpi:tʃiz	v. 控告（某人）犯罪( impeach的第三人称单数 ); 弹劾; 对（某事物）怀疑; 提出异议
+impeaching	6	ɪmˈpi:tʃɪŋ	v. 控告（某人）犯罪( impeach的现在分词 ); 弹劾; 对（某事物）怀疑; 提出异议
 impeachment	5	im'pi:tʃmәnt	[法] 控告, 检举, 弹劾
 impearl	10	im'pә:l	vt. 使成珍珠, 用珍珠装饰
 impeccability	10	im.pekә'biliti	n. 无罪, 无缺点
@@ -1278,33 +1278,33 @@ impecuniously	10	,impiˈkju:njəs	adv. impecunious（身无分文的）的变形
 imped	10	ɪmp	n. 顽童, 小淘气；小孩	vt. 给...装上翅膀；加强
 impedance	6	im'pi:dәns	n. 阻抗	[计] 阻抗, 电抗
 impede	5	im'pi:d	vt. 妨碍, 阻碍, 阻止
-impeded	10	imˈpi:did	v. 阻碍, 妨碍, 阻止( impede的过去式和过去分词 )
-impedes	10	imˈpi:dz	v. 阻碍, 妨碍, 阻止( impede的第三人称单数 )
+impeded	5	imˈpi:did	v. 阻碍, 妨碍, 阻止( impede的过去式和过去分词 )
+impedes	5	imˈpi:dz	v. 阻碍, 妨碍, 阻止( impede的第三人称单数 )
 impedicellate	10	,im,pedi'selit	无花梗的
 impedient	10	im'pi:diәnt	n. 阻碍物	a. 阻碍的, 障碍的
 impediment	5	im'pedimәnt	n. 妨碍, 障碍, 阻止, 口吃	[经] 对履行义务的阻碍
 impedimenta	9	im.pedi'mentә	pl. 行李, 辎重, 包袱
-impediments	10	ɪm'pedɪmənts	n. 妨碍、阻碍某事物进展或活动的人或物( impediment的复数形式 ); 身体上的某类残疾, 缺陷
+impediments	5	ɪm'pedɪmənts	n. 妨碍、阻碍某事物进展或活动的人或物( impediment的复数形式 ); 身体上的某类残疾, 缺陷
 impedimeter	10	im'pedimitә	阻抗计
-impeding	10	ɪm'pendɪŋ	v. 阻碍, 妨碍, 阻止( impede的现在分词 )
+impeding	5	ɪm'pendɪŋ	v. 阻碍, 妨碍, 阻止( impede的现在分词 )
 impediography	10	im,pedi'ɔ^rәfi	超声阻抗描记术
 impeditive	10	im'peditiv	a. 阻碍的, 妨碍的
 impedor	10	im'pi:dә	产生阻抗的电路元件, 阻抗器, 二端阻抗元件
 impel	7	im'pel	vt. 推动, 激励, 驱使, 迫使
-impelled	9		v. 冲动；抛；推进（强迫）
+impelled	7		v. 冲动；抛；推进（强迫）
 impellent	10	im'pelәnt	a. 强迫的, 推进的	n. 推进力
 impeller	8	im'pelә	n. 推进者, 叶轮	[化] 叶轮
 impellers	10	imˈpeləz	n. 推进者, 叶轮( impeller的复数形式 )
-impelling	10	im'peliŋ	a. 强有力的, 迫使性的
+impelling	7	im'peliŋ	a. 强有力的, 迫使性的
 impellor	10	ɪm'pellɔ:	叶轮
-impels	10	ɪmˈpelz	v. 推动、推进或敦促某人做某事( impel的第三人称单数 )
+impels	7	ɪmˈpelz	v. 推动、推进或敦促某人做某事( impel的第三人称单数 )
 impend	8	im'pend	vi. 迫近, 威胁, 悬挂
-impended	10	imˈpendid	v. 进行威胁, 即将发生( impend的过去式和过去分词 )
+impended	8	imˈpendid	v. 进行威胁, 即将发生( impend的过去式和过去分词 )
 impendence	10	- dәns	n. 迫切, 危急
 impendency	10	- dәnsi	n. 迫切, 危急
 impendent	10	im'pendәnt	a. 迫近的, 逼迫的, 悬挂的
 impending	5	im'pendiŋ	a. 即将发生的, 迫切的, 悬空的	[法] 就要来的, 逼在眼前的, 紧急的
-impends	10	imˈpendz	v. 进行威胁, 即将发生( impend的第三人称单数 )
+impends	8	imˈpendz	v. 进行威胁, 即将发生( impend的第三人称单数 )
 impenetrability	9	im.penitrә'biliti	n. 不能贯穿, 不可入性, 不可测知
 impenetrable	6	im'penitrәbl	a. 不能通过的, 不可理喻的, 费解的, 顽固的
 impenetrably	9	ɪmˌpenɪtrə'blɪ	adv. 不能通过地; 不能穿过地; 无法通过地; 冥顽不化地
@@ -1318,7 +1318,7 @@ impennes	10	im'pi:niz	n. 楔翼总目；楔翼超目；企鹅总目
 imperatival	10	im.perә'taivәl	a. 命令的, 祈使的
 imperative	5	im'perәtiv	n. 命令, 必要的事, 规则, 祈使语气	a. 命令式的, 急需的, 势在必行的, 强制的
 imperativeness	10	imˊperәtivnis	n. 命令式之事
-imperatives	10	ɪm'perətɪvz	n. 必要的事( imperative的复数形式 ); 祈使语气; 必须履行的责任
+imperatives	5	ɪm'perətɪvz	n. 必要的事( imperative的复数形式 ); 祈使语气; 必须履行的责任
 imperator	10	impә'rɑ:tɔ:	n. 绝对统治者,古罗马皇帝,最高统治者
 imperatorial	10	im.perә'tɒ:riәl	a. 大将军的, 皇帝的, 至尊的
 imperceivable	10	,impә'si:vәbl	a. <古>=imperceptible
@@ -1351,7 +1351,7 @@ imperial valley	3		因皮里尔河谷
 imperialism	5	im'piәriәlizm	n. 帝国主义, 帝制	[法] 帝国主义
 imperialist	6	im'piәriәlist	n. 帝国主义者, 皇帝统治的拥护者, 皇帝派的人	a. 帝国主义的
 imperialistic	8	im.piәriә'listik	a. 帝国主义的, 拥护帝国主义的
-imperialists	10	ɪmˈpɪərɪəlɪsts	n. 帝国主义者( imperialist的复数形式 )
+imperialists	6	ɪmˈpɪərɪəlɪsts	n. 帝国主义者( imperialist的复数形式 )
 imperialities	10	im,piəri'æliti	n. 帝王；帝王之尊
 imperiality	10	ɪm'pɪərɪəlɪtɪ	n. 帝王之尊, 帝王
 imperialize	10	im'piәriәlaiz	v. 帝制化, 帝国主义化
@@ -1359,10 +1359,10 @@ imperialized	10	ɪm'pɪərɪəlaɪz	v. 帝国主义化, 帝制化
 imperially	9	im'piәriәli	adv. 帝王般地, 威严地, 庄严地
 imperials	10	im'piәriәlz	厚绒布
 imperil	7	im'peril	vt. 使处于危险, 危害
-imperiled	8	ɪm'perɪl; -r(ə)l	vt. 危及；使陷于危险
-imperilled	10	ɪmpe'rəld	a. 遭受危险的	v. 使陷于危险, 危及( imperil的过去式和过去分词 )
-imperilling	10	ɪmpe'rəlɪŋ	v. 使陷于危险, 危及( imperil的现在分词 )
-imperils	10	ɪmˈperəlz	v. 使陷于危险, 危及( imperil的第三人称单数 )
+imperiled	7	ɪm'perɪl; -r(ə)l	vt. 危及；使陷于危险
+imperilled	7	ɪmpe'rəld	a. 遭受危险的	v. 使陷于危险, 危及( imperil的过去式和过去分词 )
+imperilling	7	ɪmpe'rəlɪŋ	v. 使陷于危险, 危及( imperil的现在分词 )
+imperils	7	ɪmˈperəlz	v. 使陷于危险, 危及( imperil的第三人称单数 )
 imperious	7	im'piәriәs	a. 专横的, 傲慢的, 迫切的	[医] 强制的, 不随意的
 imperiously	8		adv. 专制地；妄自尊大地
 imperiousness	9		专横	傲慢
@@ -1389,13 +1389,13 @@ impersonality	8	im.pә:sә'næliti	n. 非人格性, 客观	[法] 与个人无关
 impersonalize	10	im'pә:snәlaiz	v. 使失去人格性, 使不具人格
 impersonally	9		adv. 与个人无关地
 impersonate	7	im'pә:sәneit	vt. 模仿, 扮演, 体现, 使人格化	[法] 体现, 模仿, 拟人
-impersonates	10	ɪmˈpɜ:səˌneɪts	n. 扮演( impersonate的名词复数 ); 模仿, 假冒
+impersonates	7	ɪmˈpɜ:səˌneɪts	n. 扮演( impersonate的名词复数 ); 模仿, 假冒
 impersonation	7	im.pә:sә'neiʃәn	n. 扮演, 装扮, 模仿	[计] 模仿
 impersonative	10	im'pә:sәneitiv	a. 扮演的, 装扮的, 模仿的
 impersonator	7		n. 演员；模拟艺人
 impersonify	10	,impә'sɔnifai	vt.<古>=personify
 impertinence	8	im'pә:tinәns	n. 不切题, 鲁莽, 无礼, 不恰当	[法] 不切题, 不对题, 不适合
-impertinences	10	imˈpə:tinənsiz	n. 不适宜, 鲁莽, 无礼( impertinence的复数形式 )
+impertinences	8	imˈpə:tinənsiz	n. 不适宜, 鲁莽, 无礼( impertinence的复数形式 )
 impertinency	10	ɪm'pɜ:tɪnənsɪ	n. 鲁莽, 无礼, 不合理
 impertinent	7	im'pә:tinәnt	a. 不切题的, 鲁莽的, 无礼的, 粗鲁的, 不恰当的
 impertinently	10	ɪm'pɜ:tɪnəntlɪ	adv. 不切题地, 不恰当地, 不礼貌地
@@ -1426,10 +1426,10 @@ impieties	10	imˈpaiətiz	n. 不敬( impiety的名词复数 ); 不孝; 不敬的
 impiety	9	im'paiәti	n. 无信仰, 不虔诚, 不孝
 imping	8	'impiŋ	接枝, 接穗
 impinge	6	im'pindʒ	vi. 撞击, 起作用, 侵犯	vt. 撞击
-impinged	10	ɪmˈpɪndʒd	v. 冲击( impinge的过去式和过去分词 ); 撞击; 对…起作用; 侵犯
+impinged	6	ɪmˈpɪndʒd	v. 冲击( impinge的过去式和过去分词 ); 撞击; 对…起作用; 侵犯
 impingement	9	im'pindʒmәnt	[化] 碰撞
-impinges	10	ɪmˈpɪndʒz	v. 冲击( impinge的第三人称单数 ); 撞击; 对…起作用; 侵犯
-impinging	10	im'pindʒiŋ	碰撞
+impinges	6	ɪmˈpɪndʒz	v. 冲击( impinge的第三人称单数 ); 撞击; 对…起作用; 侵犯
+impinging	8	im'pindʒiŋ	碰撞
 impious	8	'impiәs	a. 无信仰的, 不敬神的, 不虔诚的, 不孝的
 impiously	10	ɪm'pɪəslɪ	adv. 不信神地, 不虔诚地
 impish	8	'impiʃ	a. 心地不良的, 顽皮的
@@ -1445,9 +1445,9 @@ implant	4	im'plɑ:nt	vt. 深植, 灌输, 嵌入	n. 植入物, 植入管
 implant a spirit	4		灌输一种精神
 implantable	8	im'plɑ:ntәbl;-'plæn-	a. [医]可植入的, 可移植的
 implantation	7	.implɑ:n'teiʃәn	n. 移植, 鼓吹, 灌输	[医] 植入法, 移植法, 植入, 埋入法(如药物等)
-implanted	8		[医]植入的
+implanted	4		[医]植入的
 implanter	10	'ɪmplɑ:ntɜ:	离子注入机
-implants	10	ɪmˈplænts	n. （植入身体中的）移植物( implant的名词复数 )
+implants	4	ɪmˈplænts	n. （植入身体中的）移植物( implant的名词复数 )
 implausibility	9	im.plɒ:zә'biliti	n. 难信的, 不象真实的
 implausible	6	im'plɒ:zәbl	a. 难以置信的, 不象真实的
 implausibly	9	im'plɔ:zəbli	adv. 难以置信地
@@ -1461,37 +1461,37 @@ implement	3	'implimәnt	n. 工具, 器具, 手段	vt. 实现, 使生效, 执行
 implemental	10	.impli'mentәl	a. 器具的, 可作为工具的, 有帮助的
 implementary	10	,impli'mentәri	a. 实施的, 执行的
 implementation	3	.implimen'teiʃәn	n. 安装启用, 实行, 履行	[计] 实施; 实现
-implemented	8		v. 执行；实施（implement的过去分词形式）
+implemented	3		v. 执行；实施（implement的过去分词形式）
 implementer	9	'implimentә	n. 制订人；实施者；实现器；实作器
 impletion	10	im'pli:ʃәn	n. 充满
 implicate	5	'implikeit	vt. 涉及, 含意, 暗示, 牵连	n. 包含的东西
-implicated	9	'ɪmplɪkeɪtɪd	a. 密切关联的；牵涉其中的
-implicates	10	ˈɪmplɪˌkeɪts	n. 牵涉, 涉及（某人）( implicate的名词复数 ); 表明（或意指）…是起因
+implicated	5	'ɪmplɪkeɪtɪd	a. 密切关联的；牵涉其中的
+implicates	5	ˈɪmplɪˌkeɪts	n. 牵涉, 涉及（某人）( implicate的名词复数 ); 表明（或意指）…是起因
 implication	2	.impli'keiʃәn	n. 牵连, 含义, 暗示	[法] 推断, 含蓄之意, 暗示
 implicative	10	im'plikәtiv	a. 含蓄的, 牵连的	[法] 言外之意, 暗示的, 牵连的
 implicature	8	ˈɪmplɪkətʃə(r)	n. 会话含义
 implicit	4	im'plisit	a. 暗示的, 含蓄的, 固有的, 绝对的	[经] 不讲明的, 含蓄的
 implicit differentiation	4	imˈplisit ˌdifəˌrenʃiˈeiʃən	隐函数微分, 隐微分法
 implicitly	5		adv. 含蓄, 不言明, 暗示, 暗指, 内含, 固有, 无疑, 绝对, 无保留	[计] 隐含地
-implied	5	'implaid	a. 暗指的, 含蓄的	[经] 暗指的, 含蓄的
+implied	2	'implaid	a. 暗指的, 含蓄的	[经] 暗指的, 含蓄的
 impliedly	8	-'plaiidli	adv. 隐含地, 言外地
-implies	10	imˈplaiz	v. 暗示, 暗指( imply的第三人称单数 ); 必然包含; 说明, 表明
+implies	2	imˈplaiz	v. 暗示, 暗指( imply的第三人称单数 ); 必然包含; 说明, 表明
 implode	7	im'plәud	vi. 内爆, 向内破裂, 爆裂	[电] 内裂
-imploded	10	ɪmˈpləʊdid	v. （使）向心聚爆( implode的过去式和过去分词 )
-implodes	10	ɪmˈpləʊdz	v. （使）向心聚爆( implode的第三人称单数 )
-imploding	9	ɪmp'ləʊdɪŋ	v. （使）向心聚爆( implode的现在分词 )
+imploded	7	ɪmˈpləʊdid	v. （使）向心聚爆( implode的过去式和过去分词 )
+implodes	7	ɪmˈpləʊdz	v. （使）向心聚爆( implode的第三人称单数 )
+imploding	7	ɪmp'ləʊdɪŋ	v. （使）向心聚爆( implode的现在分词 )
 imploit	10	im'plɔit	管制资源开发
 imploration	10	ɪmplə'reɪʃən	n. 乞求, 恳求
 implore	6	im'plɒ:	vt. 恳求, 哀求
-implored	10	ɪmˈplɔ:d	v. 恳求或乞求（某人）( implore的过去式和过去分词 )
-implores	10	ɪmˈplɔ:z	v. 恳求或乞求（某人）( implore的第三人称单数 )
-imploring	8	im'plɒ:riŋ	a. 恳求的, 哀求的
+implored	6	ɪmˈplɔ:d	v. 恳求或乞求（某人）( implore的过去式和过去分词 )
+implores	6	ɪmˈplɔ:z	v. 恳求或乞求（某人）( implore的第三人称单数 )
+imploring	6	im'plɒ:riŋ	a. 恳求的, 哀求的
 imploringly	9	ɪmp'lɔ:rɪŋlɪ	adv. 恳求地, 哀求地
 implosion	7	im'plәuʒәn	[化] 爆聚; 内向爆炸
 implosive	10	im'plәusiv	[语]n.内破发音	a. 内破裂形成的, 闭塞的
 impluvium	10	im'plu:viәm	n. [古罗马](住宅前或庭院中用来积存雨水的)方形蓄水池
 imply	2	im'plai	vt. 暗示, 意味	[计] 隐含
-implying	10	imˈplaiŋ	v. 暗示, 暗指( imply的现在分词 ); 必然包含; 说明, 表明
+implying	2	imˈplaiŋ	v. 暗示, 暗指( imply的现在分词 ); 必然包含; 说明, 表明
 impo	10	'impәu	n. 惩罚学生的工作
 impolder	10	im'pәuldә	vt. 围垦
 impolicy	10	im'pɒlisi	n. 失策, 不当	[法] 失策, 不明智
@@ -1505,7 +1505,7 @@ imponderabilia	10	im,pɔndәrә'biliә	n. 无法估量之事物
 imponderability	10	im.pɒndәrә'biliti	n. 无重量性, 无法估计, 无法测知的性质(或状态)
 imponderable	8	im'pɒndәrәbl	a. 无重量的, 无法计算的, 不可估价的	n. 无法衡量的事物
 imponderableness	10	ɪm'pɒndərəblnɪs	无重量
-imponderables	10	ɪmˈpɔndərəbəlz	n. 无法估量的事物( imponderable的复数形式 )
+imponderables	8	ɪmˈpɔndərəbəlz	n. 无法估量的事物( imponderable的复数形式 )
 impone	10	im'pәjn	v. 赌, 下赌注
 imponent	10	im'pәjnәnt	n. 强加者,强加义务(或意志)的
 imporosity	10	impɔ:'rɔsiti	不透气性, 无孔性
@@ -1520,31 +1520,31 @@ important	1	im'pɒ:tәnt	a. 重要的, 有地位的, 大量的, 显要的, 自�
 important person	1	imˈpɔ:tənt ˈpɜːsn	大人物
 importantly	4		adv. 重要地；大量地；有名望地；自命不凡地
 importation	6	.impɒ:'teiʃәn	n. 进口, 输入品	[医] 输入, 传入
-imported	5		vt. 输入, 进口（import的过去式与过去分词形式）
+imported	3		vt. 输入, 进口（import的过去式与过去分词形式）
 importee	10	,impɔ:'ti:	n. 从外国(或外地)移来的人
 importer	5	im'pɒ:tә	n. 输入者, 进口商	[法] 进口商, 输入者
-importers	10	ɪmˈpɔ:təz	n. 输入业者, 进口商( importer的复数形式 )
-importing	8		v. 导入；进口（import的现在分词）
-imports	8		n. 进口商品；进口总额（import的复数）
+importers	5	ɪmˈpɔ:təz	n. 输入业者, 进口商( importer的复数形式 )
+importing	3		v. 导入；进口（import的现在分词）	n. 进口货, 进口, 输入, 含义, 重要性	vt. 输入, 引入, 进口, 含...的意思, 重要	vi. 有关系
+imports	3		n. 进口商品；进口总额（import的复数）	n. 进口货, 进口, 输入, 含义, 重要性	vt. 输入, 引入, 进口, 含...的意思, 重要	vi. 有关系
 importunate	9	im'pɒ:tjunәt	a. 强求的, 急切的, 坚持的, 讨厌的
 importunateness	10	im'pɔ:tjuneitə	n. importunate的变形
 importune	9	.impɒ:'tju:n	vt. 强求, 硬要	vi. 强求, 纠缠
-importuned	10	ˌɪmpɔ:ˈtu:nd	v. 纠缠, 向（某人）不断要求( importune的过去式和过去分词 ); （妓女）拉（客）
-importunes	10	ˌɪmpɔ:ˈtu:nz	v. 纠缠, 向（某人）不断要求( importune的第三人称单数 ); （妓女）拉（客）
-importuning	10	ˌɪmpɔ:ˈtu:nɪŋ	v. 纠缠, 向（某人）不断要求( importune的现在分词 ); （妓女）拉（客）
-importunities	10	ˌimpɔ:ˈtju:nətiz	n. 硬要, 强求( importunity的名词复数 )
+importuned	9	ˌɪmpɔ:ˈtu:nd	v. 纠缠, 向（某人）不断要求( importune的过去式和过去分词 ); （妓女）拉（客）
+importunes	9	ˌɪmpɔ:ˈtu:nz	v. 纠缠, 向（某人）不断要求( importune的第三人称单数 ); （妓女）拉（客）
+importuning	9	ˌɪmpɔ:ˈtu:nɪŋ	v. 纠缠, 向（某人）不断要求( importune的现在分词 ); （妓女）拉（客）
+importunities	9	ˌimpɔ:ˈtju:nətiz	n. 硬要, 强求( importunity的名词复数 )
 importunity	9	.impɒ:'tju:nәti	n. 硬要, 强求
 impose	2	im'pәuz	vt. 征(税), 把...强加于, 以...欺骗	vi. 利用, 欺骗, 施加影响
 impose on	2		利用, 欺骗, 施加影响于
 impose oneself as	5		硬充作, 自称为
 impose oneself on	5		硬缠着,打扰…
-imposed	7		a. 强加的；施加的；应用的
+imposed	2		a. 强加的；施加的；应用的
 imposer	10	ɪm'pəʊzə	拼版工人
-imposes	10	imˈpəuziz	v. 强迫( impose的第三人称单数 ); 勉强（某人做某事）; 推行; [印刷]把…装版
-imposing	5	im'pәuziŋ	a. 令人难忘的, 壮丽的, 威风的
+imposes	2	imˈpəuziz	v. 强迫( impose的第三人称单数 ); 勉强（某人做某事）; 推行; [印刷]把…装版
+imposing	2	im'pәuziŋ	a. 令人难忘的, 壮丽的, 威风的
 imposition	5	.impә'ziʃәn	n. 征收, 课税, 强加, 欺骗	[经] 征税, 税, 税款
 impositor	10	im'pәuzitә	幻灯放映机
-impossibilities	10	imˈpɔsəblz	n. 不可能（性）( impossibility的名词复数 ); 不可能的事（情况）; 不可能的( impossible的名词复
+impossibilities	5	imˈpɔsəblz	n. 不可能（性）( impossibility的名词复数 ); 不可能的事（情况）; 不可能的( impossible的名词复
 impossibility	5	im.pɒsә'biliti	n. 不可能之事, 不可能	[法] 不可能性, 不可能的事
 impossible	2	im'pɒsәbl	a. 不可能的, 难以置信的, 令人无法忍受的
 impossibleness	10	ɪmpɒsəbl'nəs	n. impossible（不可能的）的变形
@@ -1556,7 +1556,7 @@ imposthumated	10	im'pɔsθju:meit	vt.,vi. imposthume的变形
 imposthumating	10	im'pɔsθju:meit	vt.,vi. imposthume的变形
 imposthumation	10	im,pɔsθju:'meiʃən	n. imposthume的变形
 impostor	7	im'pɒstә	n. 冒名顶替者, 骗子, 冒牌
-impostors	10	ɪmˈpɔstəz	n. 冒名顶替者, 骗子( impostor的复数形式 )
+impostors	7	ɪmˈpɔstəz	n. 冒名顶替者, 骗子( impostor的复数形式 )
 impostrous	10	im'pɔstrəs	a. imposture的变形
 imposture	9	im'pɒstʃә	n. 欺诈, 冒牌
 impostured	10	ɪm'pɒstʃə	n. 欺骗；冒名顶替
@@ -1571,15 +1571,15 @@ impotent	6	'impәtәnt	a. 无力的, 虚弱的, 无效的, 阳萎的
 impotently	9	'impətəntli	adv. 虚弱地；无能为力地；阳痿地
 impound	7	im'paund	vt. 关在栏中, 拘留, 充公	[经] 扣押
 impoundage	10	ɪm'paʊndɪdʒ	蓄水量
-impounded	9	ɪmˈpaʊndid	v. 依法没收, 扣押（某物）( impound的过去式和过去分词 ); 将（违章停放的汽车或走失的动物）暂存待领
-impounding	10	im'paundiŋ	滤网
+impounded	7	ɪmˈpaʊndid	v. 依法没收, 扣押（某物）( impound的过去式和过去分词 ); 将（违章停放的汽车或走失的动物）暂存待领
+impounding	7	im'paundiŋ	滤网
 impoundment	8	im'paundmәnt	[法] 扣押, 保管
-impoundments	10	im'paundmənt	n. 蓄水；扣留
-impounds	10	ɪmˈpaʊndz	v. 依法没收, 扣押（某物）( impound的第三人称单数 ); 将（违章停放的汽车或走失的动物）暂存待领
+impoundments	8	im'paundmənt	n. 蓄水；扣留
+impounds	7	ɪmˈpaʊndz	v. 依法没收, 扣押（某物）( impound的第三人称单数 ); 将（违章停放的汽车或走失的动物）暂存待领
 impoverish	8	im'pɒvәriʃ	vt. 使贫穷, 耗尽...的力气
 impoverished	5	im'pɔvәriʃt	a. 穷困的, 无力的,用尽了的
-impoverishes	10	ɪmˈpɔvərɪʃiz	v. 使（某人）贫穷( impoverish的第三人称单数 ); 使（某物）贫瘠或恶化
-impoverishing	10	ɪmˈpɔvərɪʃɪŋ	v. 使（某人）贫穷( impoverish的现在分词 ); 使（某物）贫瘠或恶化
+impoverishes	8	ɪmˈpɔvərɪʃiz	v. 使（某人）贫穷( impoverish的第三人称单数 ); 使（某物）贫瘠或恶化
+impoverishing	8	ɪmˈpɔvərɪʃɪŋ	v. 使（某人）贫穷( impoverish的现在分词 ); 使（某物）贫瘠或恶化
 impoverishment	7	im'pɒvәriʃmәnt	n. 贫穷, 穷困
 impower	10	im'pauә	v. 授权
 impracticability	9		n. 无法实施, 不能实施的事项
@@ -1589,10 +1589,10 @@ impractical	6	im'præktikәl	a. 不切实际的, 不能实行的, 不现实的, 
 impracticality	8	im,prækti'kæliti	n. 不切实际, 办不到
 impractically	10	ɪm'præktɪkəlɪ	不切实际的; 不实用（impractical的副词形式）; 无用的
 imprecate	8	'imprikeit	vt. 祈求, 诅咒
-imprecated	10	ˈɪmprɪkeɪtid	v. 祈求降（祸等）于( imprecate的过去式和过去分词 ); 诅咒; 诅咒
-imprecating	10	ˈɪmprɪkeɪtɪŋ	v. 祈求降（祸等）于( imprecate的现在分词 ); 诅咒; 诅咒
+imprecated	8	ˈɪmprɪkeɪtid	v. 祈求降（祸等）于( imprecate的过去式和过去分词 ); 诅咒; 诅咒
+imprecating	8	ˈɪmprɪkeɪtɪŋ	v. 祈求降（祸等）于( imprecate的现在分词 ); 诅咒; 诅咒
 imprecation	8	.impri'keiʃәn	n. 祈求, 诅咒
-imprecations	10	ˌɪmprɪˈkeɪʃənz	n. <正>诅咒( imprecation的复数形式 )
+imprecations	8	ˌɪmprɪˈkeɪʃənz	n. <正>诅咒( imprecation的复数形式 )
 imprecatory	10	'imprikәtәri	a. 诅咒的
 imprecise	7	.impri'saiz	a. 不严密的, 不精确的, 不明确的
 imprecisely	9	ˌɪmprɪ'saɪslɪ	adv. 不严密地
@@ -1604,13 +1604,13 @@ impregnability	10	ɪmpreɡnə'bɪlɪtɪ	n. 攻不破, 不受影响
 impregnable	7	im'pregnәbl	a. 无法攻取的, 坚强不屈的, 驳不倒的
 impregnant	10	im'pre^nәnt	n. 溶剂,浸渍剂
 impregnate	7	'impregneit	vt. 使怀孕, 使肥沃, 使充满, 灌输	a. 怀孕的, 充满的
-impregnated	8	ɪmˈpregneɪtid	v. 灌注, 使饱和( impregnate的过去式和过去分词 ); 使怀孕
-impregnates	10	ɪmˈpregneɪts	v. 灌注, 使饱和( impregnate的第三人称单数 ); 使怀孕
-impregnating	10	im'pre^neitiŋ	浸渍, 浸渗, 浸透, 注入
+impregnated	7	ɪmˈpregneɪtid	v. 灌注, 使饱和( impregnate的过去式和过去分词 ); 使怀孕
+impregnates	7	ɪmˈpregneɪts	v. 灌注, 使饱和( impregnate的第三人称单数 ); 使怀孕
+impregnating	7	im'pre^neitiŋ	浸渍, 浸渗, 浸透, 注入
 impregnation	9	.impreg'neiʃәn	n. 充满, 受精, 注入	[化] 浸渍
 impresa	10	ɪmp'ri:sə	n. 箴言, 箴言牌, 题铭
 impresario	7	.impri'sɑ:riәu	n. 演出者, 主持人
-impresarios	10	ˌɪmprɪˈsɑ:ri:ˌəʊz	n. （演出的）主办人, 经理( impresario的名词复数 )
+impresarios	7	ˌɪmprɪˈsɑ:ri:ˌəʊz	n. （演出的）主办人, 经理( impresario的名词复数 )
 imprescriptible	10	,impris'kriptibl	a. 不可剥夺的, 不可侵犯的
 imprese	10	im'pri:z	n. <废>=impresa
 impress	3	im'pres	n. 印象, 特征, 印记	vt. 使有印象, 印, 铭刻, 传送, 影响, 强征	vi. 给人印象
@@ -1619,14 +1619,14 @@ impress upon	3		使牢记, 给...留下印象
 impressed	4		a. 外加的；印象深刻的；了不起的；受感动的
 impressibility	10	im.presi'biliti	n. 易感性, 感受性
 impressible	10	im'presәbl	a. 可印的, 感受性强烈的, 敏感的
-impressing	10	imˈpresɪŋ	v. 印( impress的现在分词 ); 给…以深刻印象; 使钦佩; 使意识到（重要性或严重性等）
+impressing	3	imˈpresɪŋ	v. 印( impress的现在分词 ); 给…以深刻印象; 使钦佩; 使意识到（重要性或严重性等）
 impression	2	im'preʃәn	n. 印象, 意念, 盖印, 印记, 印数, 底色, 效果	[医] 压迹, 印模, 印象, 影响
 impressionable	7	im'preʃәnәbl	a. 易感的, 敏感的, 可塑的
 impressional	10	im'preʃәnәl	a. 印象的
 impressionism	7	im'preʃәnizm	n. 印象主义, 印象派
 impressionist	7	im'preʃәnist	n. 印象主义者, 印象派作家
 impressionistic	7	im.preʃә'nistik	a. 印象主义的, 印象派的, 仅凭印象的
-impressionists	10	ɪmp'reʃənɪsts	n. 印象派画家( impressionist的复数形式 ); 用滑稽方式模仿名流的人
+impressionists	7	ɪmp'reʃənɪsts	n. 印象派画家( impressionist的复数形式 ); 用滑稽方式模仿名流的人
 impressive	3	im'presiv	a. 给人深刻印象的, 威严的
 impressively	6		adv. 令人难忘地；感人地
 impressiveness	10	imˊpresivnis	n. 感人,难忘
@@ -1640,14 +1640,14 @@ imprimatura	9	,impri'meitrә	<意>n.[画](上釉或着色的) 底色, 底子, �
 imprimis	10	im'praimis	adv. 首先, 第一
 imprimitive	10	im'primitiv	非本原的
 imprint	5	im'print	vt. 印, 铭刻	n. 印, 印记, 特征, 痕迹, 版本说明
-imprinted	9		v. 盖印（imprint的过去式与过去分词形式）
-imprinting	9	im'printiŋ	[计] 印刷, 盖印
-imprints	10	ɪmˈprɪnts	n. 压印( imprint的名词复数 ); 痕迹; 持久影响
+imprinted	5		v. 盖印（imprint的过去式与过去分词形式）
+imprinting	5	im'printiŋ	[计] 印刷, 盖印
+imprints	5	ɪmˈprɪnts	n. 压印( imprint的名词复数 ); 痕迹; 持久影响
 imprison	4	im'prizn	vt. 使下狱, 关闭, 拘禁, 限制	[法] 关押, 监禁, 限制
-imprisoned	7	ɪmˈprɪzənd	v. 下狱, 监禁( imprison的过去式和过去分词 )
-imprisoning	10	ɪmˈprɪzənɪŋ	v. 下狱, 监禁( imprison的现在分词 )
+imprisoned	4	ɪmˈprɪzənd	v. 下狱, 监禁( imprison的过去式和过去分词 )
+imprisoning	4	ɪmˈprɪzənɪŋ	v. 下狱, 监禁( imprison的现在分词 )
 imprisonment	4	im'priznmәnt	n. 监禁, 下狱, 坐牢	[法] 监禁, 徒刑, 拘禁
-imprisons	10	ɪmˈprɪzənz	v. 下狱, 监禁( imprison的第三人称单数 )
+imprisons	4	ɪmˈprɪzənz	v. 下狱, 监禁( imprison的第三人称单数 )
 impro	10	'imprәu	n. 即兴表演（等于improvisation）
 improbability	8	im.prɒbә'biliti	n. 不大可能性, 不大可能的事
 improbable	5	im'prɒbәbl	a. 不大可能的, 不象发生的, 荒谬可笑的	[法] 未必会的, 不大可能发生的, 未必确实的
@@ -1663,7 +1663,7 @@ impropriated	10	ɪm'prəʊprɪeɪt	vt. 占用；移交私人保管；把教会�
 impropriating	10	ɪm'prəʊprɪeɪt	vt. 占用；移交私人保管；把教会财产占为己有
 impropriation	10	ɪmprəʊpr'ɪeɪʃən	n. 移交私人保管
 impropriator	10	im'prәjprieitә(r)	n. 接受教会财产移交者
-improprieties	10	ˌɪmprəˈpraɪɪti:z	n. 不得体( impropriety的名词复数 ); 不适当; 不得体的举止; 不正确
+improprieties	6	ˌɪmprəˈpraɪɪti:z	n. 不得体( impropriety的名词复数 ); 不适当; 不得体的举止; 不正确
 impropriety	6	.imprә'praiәti	n. 不适当, 不得体, 不正当行为, 用词不当
 improv	8	ɪmp'ru:v	n. & adj. <口>即兴表演（的）
 improvability	10	im.pru:vә'biliti	n. 可改良的性质(或状态), 可改善
@@ -1675,14 +1675,14 @@ improve on	1		改进
 improve oneself	5		提高自己,自我完善
 improve the occasion	2		因势利导
 improve upon	1		作出比…更好的东西;对…作出改进
-improved	3	im'pru:vd	a. 改良的
+improved	1	im'pru:vd	a. 改良的
 improvement	2	im'pru:vmәnt	n. 进步, 改善, 利用	[医] 改善, 好转, 进步
-improvements	10	ɪmp'ru:vmənts	n. 增加或修改( improvement的复数形式 ); 改进; 改善; 改良
+improvements	2	ɪmp'ru:vmənts	n. 增加或修改( improvement的复数形式 ); 改进; 改善; 改良
 improver	8	im'pru:vә	n. 改良者, 改善者	[化] 改进剂; 助发剂; 助白剂
-improves	10	imˈpru:vz	v. 改善, 改进, 提高( improve的第三人称单数 ); 提高（土地、地产）的价值; 利用（机会）; 抓紧（时间）
+improves	1	imˈpru:vz	v. 改善, 改进, 提高( improve的第三人称单数 ); 提高（土地、地产）的价值; 利用（机会）; 抓紧（时间）
 improvidence	9	im'prɒvidәns	n. 无先见之明, 浅见, 浪费
 improvident	9	im'prɒvidәnt	a. 无远见的, 浪费的
-improving	4	im'pru:viŋ	a. 有启发的；有教育意义的
+improving	1	im'pru:viŋ	a. 有启发的；有教育意义的
 improvisation	5	.imprәvai'zeiʃәn	n. 即兴而作, 即席演奏, 即席作品
 improvisational	7	,imprәvai'zeiʃәnәl	a. 即兴的
 improvisator	10	im'prɒvizeitә	n. 即兴创作者, 即席演奏者
@@ -1691,10 +1691,10 @@ improvisatorial	10	im,prɔvizә'tɔ:riәl	a. 即席的, 即兴的, 临时凑合�
 improvisatory	8	ɪmprəvaɪ'zeɪtərɪ	a. 即席的
 improvisatrice	10	im,prɔvizɑ'tri:tʃe	n. 女即兴诗人, 女即兴作曲家[演奏者]
 improvise	5	'imprәvaiz	vt. 即席创作, 临时做
-improvised	7	'imprәvaizd	a. 临时准备的；即兴的
+improvised	5	'imprәvaizd	a. 临时准备的；即兴的
 improviser	8	'imprәvaizә	n. 即兴创作者
-improvises	10	ˈɪmprəˌvaɪziz	n. 临时制作, 临时凑成( improvise的名词复数 ); 即兴创作（音乐、台词、演讲词等）
-improvising	9		vt.& vi. 即兴创作（improvise的现在分词形式）
+improvises	5	ˈɪmprəˌvaɪziz	n. 临时制作, 临时凑成( improvise的名词复数 ); 即兴创作（音乐、台词、演讲词等）
+improvising	5		vt.& vi. 即兴创作（improvise的现在分词形式）
 improvvisatore	10	im,prɔvi:zɑ:'tɔ:rei	<意> n.=improvisator
 improvvisatori	10	im,prɔvi:zɑ:'tɔ:ri	n. improvvisatore的变形
 improvvisatrice	10	im,prɔvi:zɑ:'tri:tʃei	<意>n.女即席演讲者,女即兴创作者,女即兴赋诗朗诵者,女即兴演奏者
@@ -1702,7 +1702,7 @@ improvvisatrici	10	im,prɔvi:zɑ:'tri:tʃi:	n. improvvisatrice的变形
 imprudence	9	im'pru:dәns	n. 轻率, 不小心, 鲁莽的行为
 imprudent	7	im'pru:dәnt	a. 轻率的, 鲁莽的
 imprudently	9	ɪm'pru:dntlɪ	adv. 鲁莽地, 不小心地
-imps	10	ɪmps	n. （故事中的）小恶魔( imp的复数形式 ); 小魔鬼; 小淘气; 顽童
+imps	7	ɪmps	n. （故事中的）小恶魔( imp的复数形式 ); 小魔鬼; 小淘气; 顽童
 impuberism	10	im'pju:bәrizәm	未成年
 impuberty	10	im'pju:bәti	前青春期
 impubic	10	im'pju:bik	a. 未到青春期的,未成熟的
@@ -1715,10 +1715,10 @@ impudicity	10	.impju'disiti	n. 无耻, 放肆
 impugn	7	im'pju:n	vt. 责难, 抨击, 攻击	[法] 驳斥, 指责, 非难
 impugnable	10	im'pju:nәbl	a. 可责难的, 可抨击的	[法] 可指责的, 可非难的, 易遭怀疑的
 impugnation	10	ɪmpju:'neɪʃn	n. 指摘, 攻击
-impugned	10	ɪmˈpju:nd	v. 非难, 指谪( impugn的过去式和过去分词 ); 对…有怀疑
-impugning	10	ɪmˈpju:nɪŋ	v. 非难, 指谪( impugn的现在分词 ); 对…有怀疑
+impugned	7	ɪmˈpju:nd	v. 非难, 指谪( impugn的过去式和过去分词 ); 对…有怀疑
+impugning	7	ɪmˈpju:nɪŋ	v. 非难, 指谪( impugn的现在分词 ); 对…有怀疑
 impugnment	10	im'pju:nmәnt	n. 责难, 攻击
-impugns	10	ɪmˈpju:nz	v. 非难, 指谪( impugn的第三人称单数 ); 对…有怀疑
+impugns	7	ɪmˈpju:nz	v. 非难, 指谪( impugn的第三人称单数 ); 对…有怀疑
 impuissance	8	im'pju(:)isns	n. 无力, 虚弱, 无能
 impuissant	10	im'pju:isnt	a. 无力的, 无能的
 impulsator	10	im'pʌlseitә	脉冲发生器
@@ -1726,7 +1726,7 @@ impulse	4	'impʌls	n. 冲动, 驱使, 刺激, 推动, 冲力, 建议, 脉冲	vt.
 impulse buying	4	ˈimpʌls ˈbaiiŋ	n. 即兴购买, 未经考虑仅凭一时冲动的购物行为
 impulse-bought	@impulse-buy
 impulse-buy	10	'ɪmpʌlsb'aɪ	即兴购买
-impulses	10	'ɪmpʌlsɪz	n. 凭冲动行事( impulse的复数形式 ); 突如其来的念头; 推动; 冲量
+impulses	4	'ɪmpʌlsɪz	n. 凭冲动行事( impulse的复数形式 ); 突如其来的念头; 推动; 冲量
 impulsion	10	im'pʌlʃәn	n. 冲动, 冲击, 原动力, 推动	[医] 冲动, 癖
 impulsive	6	im'pʌlsiv	a. 冲动的, 受感情驱使的, 任性的	[医] 冲动的
 impulsively	7		adv. 有推动力地
@@ -1745,9 +1745,9 @@ imputation	8	.impju:'teiʃәn	n. 归罪, 非难	[法] 归属, 归罪, 转嫁
 imputative	10	im'pju:tәtiv	a. 好归罪于别人的, 归咎性的
 imputatively	10	imˊpjuːtәtivli	adv. 归罪地
 impute	7	im'pju:t	vt. 归罪, 使负责, 嫁祸于
-imputed	8	im'pju:tid	估算
-imputes	10	ɪmˈpju:ts	v. 把（错误等）归咎于( impute的第三人称单数 )
-imputing	10	ɪmˈpju:tɪŋ	v. 把（错误等）归咎于( impute的现在分词 )
+imputed	7	im'pju:tid	估算
+imputes	7	ɪmˈpju:ts	v. 把（错误等）归咎于( impute的第三人称单数 )
+imputing	7	ɪmˈpju:tɪŋ	v. 把（错误等）归咎于( impute的现在分词 )
 imputrescibility	10	'impju:tresә'bilәti	n. 不会腐烂, 不会朽坏
 imputrescible	10	,impju:'tresibl	a. 不会腐烂的, 不会朽坏的
 imran	8		n. 伊姆兰（男子名）
@@ -1878,7 +1878,7 @@ in battery	3		准备发射
 in battle array	3		列阵,严阵以待
 in bed	1		在床上, 卧床
 in behalf of	4		代表,为了…
-in being	2		现有的
+in being	1		现有的
 in between	1		在中间
 in block	2		全部,一起,整个
 in bloom	4		开放
@@ -1958,7 +1958,7 @@ in course of	1		正在...中
 in court	1		在法庭上,在受审
 in danger	2		在危险中
 in danger of	2		有…的危险
-in dealing with	4		在与…打交道方面
+in dealing with	1		在与…打交道方面
 in debt	2	in det	欠债
 in debt to	2		欠…的债,受…的恩惠,感激…
 in decay	4		处于衰败
@@ -1992,12 +1992,12 @@ in dock	3		在船坞,在码头;在停泊待修;在住院
 in double	2		一式两份
 in doubt	2		感到怀疑的, 有怀疑的, 不敢肯定的, 拿不准的, 被怀疑的
 in doubt of	2		对…表示怀疑
-in drawing	2		画得精确
+in drawing	1		画得精确
 in dry dock	3		失业
 in dumb show	4		用哑剧表演, 打手势表示
 in dutch	3		处境困难, 失宠
 in dutch with	3		得罪…,冒犯…;失去…的宠爱
-in duty bound	3		义不容辞,有责任,有义务
+in duty bound	2		义不容辞,有责任,有义务
 in earnest	4		正经地, 诚心地
 in eclipse	5		出现日食;失去光彩,黯然失色
 in either event	1		无论这样或那样
@@ -2040,7 +2040,7 @@ in flower	2		开花
 in focus	1		焦点对准, 清晰
 in for	1	in fɔ:	保证得到或拥有
 in form	1		身体好,竞技状态好
-in former times	5		从前,以前
+in former times	1		从前,以前
 in freedom	2		自由地,无拘束地
 in front	2		在前面
 in front of	2		在...前面
@@ -2074,7 +2074,7 @@ in good odor	4		名声好,受某人欢迎
 in good order	1		很整齐, 状况正常, 适宜
 in good season	1		及时地, 及早
 in good shape	2	in ɡud ʃeip	完整无损，处于良好状态，健康情况良好
-in good standing	3		遵守规章,声誉良好,成绩优秀
+in good standing	1		遵守规章,声誉良好,成绩优秀
 in good taste	3		得体, 大方
 in good time	1		及时地, 迅速地
 in good train	2		准备就绪
@@ -2151,7 +2151,7 @@ in milk	2		在授奶期,在出奶期
 in miniature	4		小型, 小规模
 in mistake for	2		错当成,误以为
 in mode	3		流行,合乎时尚
-in modern thinking	2		按照现代看法
+in modern thinking	1		按照现代看法
 in more detail	1		更详细地
 in my judgment	2		我的意见是...
 in my mind	1	in mai maind	在我脑海中
@@ -2195,7 +2195,7 @@ in order of	1		按...的次序
 in order that	1		为了,以便
 in order to	1	in ˈɔ:də tu:	为了…
 in ordinary	2		常任的, 闲搁着的
-in other times	5		从前
+in other times	1		从前
 in other word	1		换句话说
 in our midst	4		在我们当中
 in our opinion	2		据我们看来
@@ -2204,7 +2204,7 @@ in panic	3		惊恐地,惊慌失措地
 in parallel with	3		与…平行,和…同时
 in part	1		部分地
 in particular	1		特别
-in passing	4		顺便
+in passing	1		顺便
 in patience	4		耐心的,有忍耐力的,默默忍受的
 in payment of	2		偿付
 in peace	1		平静地,安静地,和睦地
@@ -2303,7 +2303,7 @@ in rough	3		大体上,大致上;大概,约莫
 in rough water	3		很困难
 in round figure	1		以整数表示;大概,总而言之
 in royal spirit	2		情绪极佳
-in running order	3		运转正常
+in running order	1		运转正常
 in sad earnest	4		一本正经地, 十分严肃地
 in safety	2		平安地
 in sail	3		张着帆
@@ -2325,7 +2325,7 @@ in sequence of	2		按照…顺序
 in series	1		连续地, 串联
 in series with	1		与...相连
 in service	1		在使用
-in set terms	2		明确地,措词严密地
+in set terms	1		明确地,措词严密地
 in settlement of	2		以澄清,为解决…
 in shape	2		在外形上, 处于良好状态
 in shore	3		靠岸
@@ -2365,7 +2365,7 @@ in store for	1		等候,等待…
 in strength	2		大量地,许多
 in strict privacy	3		完全私下地
 in stride	4		不影响正常活动地；泰然自若地
-in stuck	4		陷入困境
+in stuck	2		陷入困境
 in style	1	in stail	别具风格地, 时髦地, 很成功地
 in substance	3		本质上, 基本上
 in succession	3		连续地
@@ -2379,7 +2379,7 @@ in suspension	4		悬浮中
 in sympathy with	3		赞同..., 与...一致
 in taste	3		风雅的, 大方的, 得体的, 有礼的
 in term of	1		用…的话,以…的措词;根据,按照;用…的思想方法;在…方面,以…方面
-in terms	2		在谈判,在协商;明确地,措词严密地
+in terms	1		在谈判,在协商;明确地,措词严密地
 in terror	3		恐惧地,害怕地,胆战心惊地
 in terror of	3		对…胆战心惊,十分害怕…
 in that	1		既然, 因为
@@ -2394,7 +2394,7 @@ in the background	2		在幕后;隐蔽地
 in the bag	2		稳操胜券的, 十拿九稳的, 喝醉了的
 in the balance	2	in ðə ˈbæləns	悬而未决，犹豫; 在危急状态中
 in the bargain	4	in ðə ˈbɑ:ɡin	外加, 另外, 而且（在议定的条件外再加上）
-in the beginning	2	in ðə biˈɡiniŋ	起初, 首先
+in the beginning	1	in ðə biˈɡiniŋ	起初, 首先
 in the blade	3		尚未吐穗,还处在萌芽状态
 in the blood	1		生来就,由于遗传
 in the blue	1		在蓝空,在蔚蓝色的海洋
@@ -2440,7 +2440,7 @@ in the least	1		丝毫
 in the log	3		未经加工
 in the lump	4		总共
 in the main	1		大体上
-in the making	4		在形成中,在酝酿中
+in the making	1		在形成中,在酝酿中
 in the manner	2		以这种态度;当场,在现场
 in the market	1		上市,待售
 in the mass	2		总体上
@@ -2471,7 +2471,7 @@ in the result	1		后来,结果
 in the right	1		站在正义的一边
 in the road	1		挡路
 in the round	1		全面地, 圆雕的
-in the running	3		参加比赛, 有赢的希望
+in the running	1		参加比赛, 有赢的希望
 in the saddle	4		在职,掌权,当政
 in the secret	2		了解内情,知道秘密
 in the shade	3		在荫凉处, 逊色
@@ -2486,7 +2486,7 @@ in the tub	4		破产
 in the wash	2		正在洗
 in the way	1		挡道
 in the white	1		处于尚未完工状态
-in the works	2		正在进行,正在准备
+in the works	1		正在进行,正在准备
 in the world	1		在世界上
 in the wrong	1		错了,有过错,亏理
 in their midst	4		在他们当中
@@ -2517,7 +2517,7 @@ in translation	3		翻译
 in tray	3		（办公室中的）收件盘
 in triumph	3		胜利地,凯旋地
 in trouble	1		处于不幸中, 在监禁中
-in troubled water	4		很困难
+in troubled water	1		很困难
 in true	1		正, 准, 精确
 in trust	2		被托管
 in truth	1		事实上, 的确
@@ -2550,8 +2550,8 @@ in wine	2		有醉意,喝醉酒
 in wonder	1		惊奇地,惊愕地,惊叹不已地
 in word	1		用语言
 in work	1		有工作, 在完成之中
-in working order	2		处于正常运转状态, 进行顺利
-in writing	2	in ˈraitiŋ	以书面形式（尤指作为同意或申诉证明）
+in working order	1		处于正常运转状态, 进行顺利
+in writing	1	in ˈraitiŋ	以书面形式（尤指作为同意或申诉证明）
 in your instance	3		在你这种情况下
 in your midst	4		在你们当中
 in-and-in	10	'inәnd'in	a. 同种交配的	adv. 同种交配地
@@ -2610,14 +2610,14 @@ inaccessibility	8	'inæk.sesә'biliti	n. 难达到, 难接近, 难达成
 inaccessible	6	.inæk'sesәbl	a. 难得到的, 难接近的, 难达成的
 inaccessibleness	10	inækˊsesәblnis	n. 不能亲近
 inaccessibly	10	.inæk'sesәbli	adv. 难达成地, 难接近地, 难得到地
-inaccuracies	10	ɪnˈækjərəsi:z	n. 不准确, 误差( inaccuracy的名词复数 ); 不准确的说法
+inaccuracies	6	ɪnˈækjərəsi:z	n. 不准确, 误差( inaccuracy的名词复数 ); 不准确的说法
 inaccuracy	6	in'ækjurәsi	n. 错误	[电] 不精确
 inaccurate	5	in'ækjurit	a. 错误的, 不准确的	[化] 不精确
 inaccurately	7	ɪn'ækjərətlɪ	adv. 不精密地, 不准确地
 inaction	6	in'ækʃәn	n. 不活动, 无为, 怠惰, 迟钝	[医] 无作用
 inactivate	8	in'æktiveit	vt. 使不活动, 撤销, 使失去活性, 灭活	[医] 灭活, 使不活动
-inactivated	9	inˈæktiveitid	v. 使不活泼, 阻止活动( inactivate的过去式和过去分词 )
-inactivating	10	ɪ'næktɪveɪtɪŋ	v. 使不活泼, 阻止活动( inactivate的现在分词 )
+inactivated	8	inˈæktiveitid	v. 使不活泼, 阻止活动( inactivate的过去式和过去分词 )
+inactivating	8	ɪ'næktɪveɪtɪŋ	v. 使不活泼, 阻止活动( inactivate的现在分词 )
 inactivation	8	in,ækti'veiʃәn	n. 灭活, 失效	[化] 失活
 inactivator	10	in'æktiveitә	灭活剂, 钝化剂
 inactive	6	in'æktiv	a. 不活动的, 停止的, 怠惰的, 闲置的	[计] 非活动的
@@ -2626,7 +2626,7 @@ inactivity	6	.inæk'tiviti	n. 不活动, 不活泼, 休止状态	[经] 商业呆
 inadaptability	10	'inә.dæptә'biliti	n. 无适应性, 非适合性
 inadaptable	10	.inә'dæptәbl	a. 不能适应的, 不适合的, 不能改写的
 inadaptation	10	ɪnədæp'teɪʃn	不适应
-inadequacies	10	ɪnˈædɪkwəsi:z	n. 不充分( inadequacy的复数形式 ); 不足; 毛病; 缺陷
+inadequacies	5	ɪnˈædɪkwəsi:z	n. 不充分( inadequacy的复数形式 ); 不足; 毛病; 缺陷
 inadequacy	5	in'ædikwәsi	n. 不适当, 不足之处, 不充分	[医] 机能不全, 闭锁不全, 关闭不全
 inadequate	3	in'ædikwәt	a. 不充分的, 不适当的	[法] 不充分的, 不适当的
 inadequately	6		adv. 不适当地；不够好地
@@ -2657,7 +2657,7 @@ inanimate	6	in'ænimәt	a. 失去知觉的, 没生命的, 无精打采的	[医] 
 inanimately	10	in'ænimətli	adv. 无生命地(inanimate的变形)
 inanimateness	10	in,æni'meiʃən	n. 无生性；非动物（inanimate名词）
 inanimation	10	in.æni'meiʃәn	n. 无生命, 无活动, 不活泼
-inanities	10	ɪˈnænɪti:z	n. 空洞( inanity的名词复数 ); 浅薄; 愚蠢; 空洞的言行
+inanities	8	ɪˈnænɪti:z	n. 空洞( inanity的名词复数 ); 浅薄; 愚蠢; 空洞的言行
 inanition	10	.inә'niʃәn	n. 虚乏, 空虚, 营养不足	[医] 食物不足, 营养不足
 inanity	8	i'næniti	n. 空虚, 愚蠢
 inantherate	10	i'nænθәrit	无花药的
@@ -2692,7 +2692,7 @@ inarguable	9	in'ɑ:^juәbl	a. 不容争辩的, 没有疑问的
 inarm	10	in'ɑ:m	vt. 拥抱, 环抱
 inarticulacy	10	,inɑ:'tikjjlәsi	n. 口齿不清, 拙于辞令
 inarticulate	7	.inɑ:'tikjulәt	a. 口齿不清的, 说不出的, 难于言喻的	[医] 无关节的, 无音节的(语言)
-inarticulated	10	,ɪnɑː'tɪkjʊlət	a. 口齿不清的, 发音不清的；(因激动等)说不出话来的
+inarticulated	7	,ɪnɑː'tɪkjʊlət	a. 口齿不清的, 发音不清的；(因激动等)说不出话来的
 inarticulately	10	ˌɪnɑ:'tɪkjələtlɪ	adv. 口齿不清地, 难以表达地, 笨嘴笨舌地
 inarticulateness	9		无关节	（腕足动物的介壳）无铰	不善言辞	含糊其辞
 inartificial	10	in.ɑ:ti'fiʃәl	a. 天然的, 朴实的, 缺乏艺术性的
@@ -2707,9 +2707,9 @@ inaudible	4	in'ɒ:dәbl	a. 听不见的
 inaudibly	8	in'ɒ:dәbli	adv. 听不见似地
 inaugural	5	i'nɒ:gjurәl	a. 就任的, 开幕的	n. 就职演讲
 inaugurate	6	i'nɒ:gjureit	vt. 开始, 举行...就职典礼
-inaugurated	10	iˈnɔ:ɡjureitid	v. 为…举行就职典礼( inaugurate的过去式和过去分词 ); 为…举行仪式, 为…举行落成[开幕]仪式; 开创, 创始
-inaugurates	10	iˈnɔ:ɡjureits	v. 为…举行就职典礼( inaugurate的第三人称单数 ); 为…举行仪式, 为…举行落成[开幕]仪式; 开创, 创始
-inaugurating	10	iˈnɔ:ɡjureitɪŋ	v. 为…举行就职典礼( inaugurate的现在分词 ); 为…举行仪式, 为…举行落成[开幕]仪式; 开创, 创始
+inaugurated	6	iˈnɔ:ɡjureitid	v. 为…举行就职典礼( inaugurate的过去式和过去分词 ); 为…举行仪式, 为…举行落成[开幕]仪式; 开创, 创始
+inaugurates	6	iˈnɔ:ɡjureits	v. 为…举行就职典礼( inaugurate的第三人称单数 ); 为…举行仪式, 为…举行落成[开幕]仪式; 开创, 创始
+inaugurating	6	iˈnɔ:ɡjureitɪŋ	v. 为…举行就职典礼( inaugurate的现在分词 ); 为…举行仪式, 为…举行落成[开幕]仪式; 开创, 创始
 inauguration	5	i,nɔ:^ju'reiʃәn	n. (美)总统就职, 开幕仪式, 就职典礼, 开始, 开辟, 开创, 为...举行开幕式	[法] 就职, 就职典礼, 创造
 inaugurator	10	i'nɒ:gjureitә	n. 举行就职典礼者, 开创者
 inauguratory	10	i'nɔ:^jurәtәri	a. (=inaugural)就职的, 开始的
@@ -2753,7 +2753,7 @@ incandescent	7	.inkæn'desnt	a. 白热的, 闪闪发光的, 辉耀的, 灿烂的
 incandescing	10	ˌinkænˈdesɪŋ	v. （使）白热化( incandesce的现在分词 )
 incant	10	in'kænt	v. 念咒语
 incantation	7	.inkæn'teiʃәn	n. 咒语
-incantations	10	ˌɪnkænˈteɪʃənz	n. 咒语, 符咒( incantation的复数形式 )
+incantations	7	ˌɪnkænˈteɪʃənz	n. 咒语, 符咒( incantation的复数形式 )
 incantatory	9	ɪn'kæntətɔ:rɪ	a. 咒语的, 魔咒的
 incanus	10	in'keinәs	灰白色
 incap	10	'inkæp	n. <军俚>=incapacitant
@@ -2762,16 +2762,16 @@ incapable	4	in'keipәbl	a. 无能力的, 不能的	[机] 不能行的, 耐不住
 incapacious	10	,inkә'peiʃәs	a. 狭小的, 无能的
 incapacitant	10	.inkә'pæsitәnt	n. 失能毒剂
 incapacitate	7	.inkә'pæsiteit	vt. 使无能力, 使无行为能力	[法] 使无资格, 使无能力, 剥夺资格
-incapacitated	8	ˌɪnkəˈpæsɪˌteɪtid	a. [法]丧失能力	v. 使无能力, 使不适合( incapacitate的过去式和过去分词 )
-incapacitates	10	ˌɪnkəˈpæsɪˌteɪts	v. 使无能力, 使不适合( incapacitate的第三人称单数 )
-incapacitating	8	ˌɪnkəˈpæsɪˌteɪtɪŋ	v. 使无能力, 使不适合( incapacitate的现在分词 )
+incapacitated	7	ˌɪnkəˈpæsɪˌteɪtid	a. [法]丧失能力	v. 使无能力, 使不适合( incapacitate的过去式和过去分词 )
+incapacitates	7	ˌɪnkəˈpæsɪˌteɪts	v. 使无能力, 使不适合( incapacitate的第三人称单数 )
+incapacitating	7	ˌɪnkəˈpæsɪˌteɪtɪŋ	v. 使无能力, 使不适合( incapacitate的现在分词 )
 incapacitation	8	'inkә.pæsi'teiʃәn	n. 无能力, 无资格
 incapacitator	10	,inkә'pæsiteitә(r)	n. (尤指战争中使用的)失能毒剂
 incapacity	6	.inkә'pæsәti	n. 无能力, 不适当	[医] 无能力, 机能不全
 incapsulate	10	in'kæpsәleit	v. (=encapsulate)装入胶囊, 压缩
 incarcerate	6	in'kɑ:sәreit	vt. 下狱, 监禁, 禁闭	[法] 监禁, 使下狱, 禁闭
-incarcerated	7		[医] 箝闭的
-incarcerates	10	ɪnˈkɑ:səˌreɪts	n. 监禁, 禁闭( incarcerate的名词复数 )
+incarcerated	6		[医] 箝闭的
+incarcerates	6	ɪnˈkɑ:səˌreɪts	n. 监禁, 禁闭( incarcerate的名词复数 )
 incarceration	6	in.kɑ:sә'reiʃәn	n. 下狱, 监禁, 禁闭	[医] 箝闭
 incardinate	10	in'kɑ:dineit	[宗](使圣职人员)隶属于同一主教管区
 incardination	10	in,kɑ:di'neiʃən	n. (教士在新主教管区的)入籍; 升任红衣主教
@@ -2779,12 +2779,12 @@ incarnadine	10	in'kɑ:nәdain	a. 肉色的, 深红色的, 血污的	vt. 染红	n
 incarnadined	10	inˈkɑ:nədaind	v. 染红( incarnadine的过去式和过去分词 )
 incarnadining	10	inˈkɑ:nədainɪŋ	v. 染红( incarnadine的现在分词 )
 incarnate	7	in'kɑ:neit	vt. 体现, 使具体化, 使实体化	a. 化身的, 实体化的, 肉色的, 深红色的
-incarnated	10	ɪnˈkɑ:nɪtid	v. 赋予（思想、精神等）以人的形体( incarnate的过去式和过去分词 ); 使人格化; 体现; 使具体化
-incarnates	10	ɪnˈkɑ:nɪts	v. 赋予（思想、精神等）以人的形体( incarnate的第三人称单数 ); 使人格化; 体现; 使具体化
-incarnating	10	ɪnˈkɑ:nɪtɪŋ	v. 赋予（思想、精神等）以人的形体( incarnate的现在分词 ); 使人格化; 体现; 使具体化
+incarnated	7	ɪnˈkɑ:nɪtid	v. 赋予（思想、精神等）以人的形体( incarnate的过去式和过去分词 ); 使人格化; 体现; 使具体化
+incarnates	7	ɪnˈkɑ:nɪts	v. 赋予（思想、精神等）以人的形体( incarnate的第三人称单数 ); 使人格化; 体现; 使具体化
+incarnating	7	ɪnˈkɑ:nɪtɪŋ	v. 赋予（思想、精神等）以人的形体( incarnate的现在分词 ); 使人格化; 体现; 使具体化
 incarnation	5	.inkɑ:'neiʃәn	n. 典型, 特殊阶段, 化身, 体现
 incarnational	9		a. incarnation的变形
-incarnations	10	ˌɪnkɑ:ˈneɪʃənz	n. 赋予形体( incarnation的复数形式 ); 体现; 前身; 典型
+incarnations	5	ˌɪnkɑ:ˈneɪʃənz	n. 赋予形体( incarnation的复数形式 ); 体现; 前身; 典型
 incase	10	in'keis	v. 装进箱,筒,鞘等容器内, 包
 incased	10	ɪn'keɪst	v. 装进箱( incase的过去式和过去分词 ); 筒; 鞘等容器内; 包
 incasing	10	inˈkeisɪŋ	v. 装进箱( incase的现在分词 ); 筒; 鞘等容器内; 包
@@ -2796,7 +2796,7 @@ incautiousness	10	inˊkɒːʃәsnis	n. 不小心
 incavation	10	inkә'veiʃәn	空心的东西
 incavo	10	in'keivәu	凹刻的雕刻物
 ince	8		n. 恩斯（人名）
-incendiaries	10	ɪnˈsendi:ˌeri:z	n. 放火的( incendiary的名词复数 ); 纵火的; 能燃烧的; （人或行为）煽动性的
+incendiaries	7	ɪnˈsendi:ˌeri:z	n. 放火的( incendiary的名词复数 ); 纵火的; 能燃烧的; （人或行为）煽动性的
 incendiarism	10	in'sendjәrizm	n. 放火, 煽动	[医] 防火狂
 incendiary	7	in'sendjәri	a. 放火的, 煽动的, 燃烧的	n. 纵火犯人, 煽动者, 燃烧弹
 incendijel	10	in'sendidʒel	n. (由聚苯乙烯、汽油和苯制成,用于燃烧性武器的) 易燃胶体
@@ -2804,12 +2804,12 @@ incendive	10	in'sendiv	a. 易燃烧的, 引火的
 incendivity	10	,insen'divәti	n. 可燃性,引火性(能)
 incensation	10	,insen'seiʃәn	n. 熏香
 incense	6	'inseins	n. 香, 香气, 奉承	vi. 焚香	vt. 用香焚, 使发怒
-incensed	7		a. 愤怒的, 激怒了的
-incenses	10	ˈinsensiz	n. 香( incense的名词复数 )
+incensed	6		a. 愤怒的, 激怒了的
+incenses	6	ˈinsensiz	n. 香( incense的名词复数 )
 incensory	10	'insensәri	n. 香炉
 incent	10	in'sent	vt. 激励
 incentive	3	in'sentiv	n. 动机	a. 激励的
-incentives	10	ɪn'sentɪvz	n. 激励某人做某事的事物( incentive的复数形式 ); 刺激; 诱因; 动机
+incentives	3	ɪn'sentɪvz	n. 激励某人做某事的事物( incentive的复数形式 ); 刺激; 诱因; 动机
 incentivize	10	ɪn'sentɪvaɪz	vt. 以物质刺激鼓励
 incept	10	in'sept	vt. 起始, 摄取	vi. 获得学位
 inception	5	in'sepʃәn	n. 起初, 获得学位
@@ -2831,10 +2831,10 @@ inch forward	3		慢慢地前进,一寸一寸地向前移动
 inchacao	10	intʃә'kɑ:әu	脚气(病)
 inchage	10	'intʃidʒ	n. 以英寸为单位的长度[距离]
 inchcape	9		英奇凯普（人名）
-inched	10	intʃt	a. 有英寸刻度的；英寸的
+inched	3	intʃt	a. 有英寸刻度的；英寸的
 incher	10	'intʃә	n. 口径是...英寸的东西
 inchest	10	'intʃə	n. [马来语]先生
-inching	10	'intʃiŋ	n. 微调尺寸；寸动；点动；缓动
+inching	3	'intʃiŋ	n. 微调尺寸；寸动；点动；缓动
 inchling	10	'intʃliŋ	n. 小生物
 inchmeal	10	'intʃmi:l	adv. 逐渐地, 徐徐地
 inchoate	8	in'kәueit	a. 刚开始的, 不成熟的, 未发达的	[经] 不完整
@@ -2843,22 +2843,22 @@ inchoative	10	in'kәuәtiv	a. 起初的, 发端的, 表始的	n. 表始状态, �
 inchon	10	'in'tʃɔn	n. 仁川（韩国西北部一港口）
 inchworm	10	'intʃwә:m	n. 尺蠖
 incidence	3	'insidәns	n. 发生, 发生率, 影响, 负担者, 入射, 倾角	[医] 入射, 发生率, 发生数
-incidences	10	ˈinsidənsiz	n. 发生率( incidence的复数形式 ); 影响范围; 发生范围; 影响程度
+incidences	3	ˈinsidənsiz	n. 发生率( incidence的复数形式 ); 影响范围; 发生范围; 影响程度
 incident	2	'insidәnt	n. 事件, 事变, 小事	a. 附带的, 易于发生的, 外来的, 入射的
 incident room	2	ˈinsidənt ru:m	n. （警方为侦破重大案件或处理突发事件成立的）专案室
 incidental	5	.insi'dentәl	a. 附带的, 偶然的, 容易发生的	n. 附带事件
 incidentally	4	.insi'dentәli	adv. 伴随地, 偶然, 顺便
-incidentals	9	ˌɪnsɪ'dentlz	n. 附带事件( incidental的名词复数 ); 杂费
-incidents	10	'ɪnsɪdənts	n. 发生的事( incident的复数形式 ); 小插曲; 敌对行动; 骚乱
+incidentals	5	ˌɪnsɪ'dentlz	n. 附带事件( incidental的名词复数 ); 杂费
+incidents	2	'ɪnsɪdənts	n. 发生的事( incident的复数形式 ); 小插曲; 敌对行动; 骚乱
 incienso	10	,insi'ensәu	香木
 incinderjell	10	in'sindәdʒel	n. 凝固汽油(混有凝固剂的汽油,用于火焰喷射器或燃烧弹)
 incinerate	7	in'sinәreit	vi. 烧成灰, 灰化	vt. 焚化
-incinerated	9	ɪnˈsɪnəˌreɪtid	v. 把（废物）烧成灰烬( incinerate的过去式和过去分词 )
-incinerates	10	ɪnˈsɪnəˌreɪts	n. 焚化, 火葬( incinerate的名词复数 )	v. 把（废物）烧成灰烬( incinerate的第三人称单数 )
-incinerating	10	ɪnˈsɪnəˌreɪtɪŋ	v. 把（废物）烧成灰烬( incinerate的现在分词 )
+incinerated	7	ɪnˈsɪnəˌreɪtid	v. 把（废物）烧成灰烬( incinerate的过去式和过去分词 )
+incinerates	7	ɪnˈsɪnəˌreɪts	n. 焚化, 火葬( incinerate的名词复数 )	v. 把（废物）烧成灰烬( incinerate的第三人称单数 )
+incinerating	7	ɪnˈsɪnəˌreɪtɪŋ	v. 把（废物）烧成灰烬( incinerate的现在分词 )
 incineration	7	in.sinә'reiʃәn	n. 烧成灰, 焚化, 灰化	[医] 焚化, 灰化, 火葬
 incinerator	6	in'sinәreitә	n. 焚烧装置, 焚烧炉, 焚尸炉	[化] 焚烧炉; 焚化炉; 煅烧炉
-incinerators	10	ɪnˈsɪnəˌreɪtəz	n. （废物的）焚化炉( incinerator的复数形式 )
+incinerators	6	ɪnˈsɪnəˌreɪtəz	n. （废物的）焚化炉( incinerator的复数形式 )
 incipience	10	in'sipiәns	n. 起初, 发端
 incipiency	10	ɪn'sɪpɪənsɪ	n. 起初, 发端
 incipient	6	in'sipiәnt	a. 起初的, 发端的, 初期的	[医] 初发的, 初期的
@@ -2868,17 +2868,17 @@ incircle	10	in'sә:kl	内切圆
 incisal	10	in'saizәl	a. 切的, 割的
 incise	8	in'saiz	vt. 切割, 雕刻	[医] 切
 incised	8	in'saizd	a. 切入的, 切开的	[医] 切[开]的
-incises	10	ɪnˈsaɪziz	v. （在表面）雕, 刻( incise的第三人称单数 )
+incises	8	ɪnˈsaɪziz	v. （在表面）雕, 刻( incise的第三人称单数 )
 incisiform	10	in'saisә,fɔ:m	典型的切牙形的, 象典型的切牙形的
-incising	10	ɪnˈsaɪzɪŋ	v. （在表面）雕, 刻( incise的现在分词 )
+incising	8	ɪnˈsaɪzɪŋ	v. （在表面）雕, 刻( incise的现在分词 )
 incision	6	in'siʒәn	n. 切口, 切割, 雕刻, 切入	[医] 切口, 切开, 缺口(叶)
 incisional	9	ɪn'sɪʒənəl	[医]切入的, 切开的
-incisions	10	ɪnˈsɪʒənz	n. 切开, 切口( incision的复数形式 )
+incisions	6	ɪnˈsɪʒənz	n. 切开, 切口( incision的复数形式 )
 incisive	7	in'saisiv	a. 敏锐的, 机敏的, 激烈的, 切入的, 锋利的	[医] 切牙的, 切的
 incisively	9	ɪn'saɪsɪvlɪ	adv. 敏锐地, 激烈地
 incisiveness	9	ɪn'saɪsɪvnəs	n. 敏锐, 深刻
 incisor	7	in'saizә	n. 门牙	[医] 切牙, 门齿
-incisors	10	ɪn'saɪzəz	n. 切牙, 门齿( incisor的复数形式 )
+incisors	7	ɪn'saɪzəz	n. 切牙, 门齿( incisor的复数形式 )
 incisory	10	in'saisәri	a. 切割用的, 门牙的
 incisura	10	in'siʒәrә	n. [拉][解]切迹	n. [意]为加深色调而在画面上平涂的线条或排线(多用于壁画)
 incitant	10	in'saitәnt	a. 刺激的, 兴奋的	n. 刺激, 兴奋剂
@@ -2888,10 +2888,10 @@ incitative	10	in'saitətiv	incitative	[in'saitətiv]	adj., n.	incite的变形
 incite	6	in'sait	vt. 刺激, 激励, 引诱	[法] 鼓动, 煽动
 incited	10	inˈsaitid	v. 刺激, 激励, 煽动( incite的过去式和过去分词 )
 incitement	7	in'saitmәnt	[法] 煽动, 刺激, 怂恿犯罪
-incites	10	inˈsaits	v. 刺激, 激励, 煽动( incite的第三人称单数 )
-inciting	10	ɪn'saɪtɪŋ	a. 刺激的, 煽动的	v. 刺激, 激励, 煽动( incite的现在分词 )
+incites	6	inˈsaits	v. 刺激, 激励, 煽动( incite的第三人称单数 )
+inciting	6	ɪn'saɪtɪŋ	a. 刺激的, 煽动的	v. 刺激, 激励, 煽动( incite的现在分词 )
 incity	10	in'siti	a. 市内的
-incivilities	10	ˌɪnsɪˈvɪlɪti:z	n. 粗鲁, 粗野( incivility的名词复数 ); 不礼貌的行为
+incivilities	8	ˌɪnsɪˈvɪlɪti:z	n. 粗鲁, 粗野( incivility的名词复数 ); 不礼貌的行为
 incivility	8	.insi'viliti	n. 无礼貌, 不客气, 非礼
 incivilization	10	,insivilai'zeiʃәn;-li'z-	n. 不文明, 野蛮
 incivism	10	'insivizәm	n. 无公德心, 缺少公民心, 无爱国精神
@@ -2901,15 +2901,15 @@ inclemency	10	in'klemәnsi	n. 险恶, 严酷
 inclement	8	in'klemәnt	a. 险恶的, 严酷的
 inclinable	10	in'klainәbl	a. 倾向于...的
 inclination	4	.inkli'neiʃәn	n. 倾向, 趋向, 倾斜度, 点头	[化] 倾角
-inclinations	10	ˌɪnkləˈneɪʃənz	n. 倾向( inclination的复数形式 ); 倾斜; 爱好; 斜坡
+inclinations	4	ˌɪnkləˈneɪʃənz	n. 倾向( inclination的复数形式 ); 倾斜; 爱好; 斜坡
 inclinator	10	'inklineitә	倾倒器[架]
 inclinatorium	10	in,klinә'tɔ:riәm	倾斜仪
 inclinatory	10	in'klainətəri	a. 倾向的；趋向的；偏爱的
 incline	6	in'klain	n. 倾斜, 斜坡, 斜面	vt. 使倾向于, 使倾斜	vi. 倾向, 倾斜, 爱好, 易于
 inclined	4	in'klaind	a. 倾向于...的, 想要...的, 可能的, 趋向于...的
 inclined fault	4	ɪnˈklaɪnd fɔ:lt	倾斜断层
-inclines	10	inˈklainz	n. 斜坡( incline的名词复数 ); 斜度	v. （使）倾斜( incline的第三人称单数 ); （使）偏向; （使）认为; 点（头）（以示同意、打招呼等）
-inclining	10	in'klainiŋ	n. 倾向；爱好
+inclines	6	inˈklainz	n. 斜坡( incline的名词复数 ); 斜度	v. （使）倾斜( incline的第三人称单数 ); （使）偏向; （使）认为; 点（头）（以示同意、打招呼等）
+inclining	6	in'klainiŋ	n. 倾向；爱好
 inclinometer	9	.inkli'nɒmitә	n. 倾角罗盘, 倾角计, 倾斜计	[化] 磁倾计
 inclip	10	in'klip	vt.紧抱, 紧握, 围住,围绕
 inclose	10	in'klәuz	vt. 围起来, 附上
@@ -2918,7 +2918,7 @@ inclosure	10	in'klәuʒә	n. 围笼, 附件	[经] 附件
 includable	10	in'klu:dәbl	a. 可包括在内的
 include	1	in'klu:d	vt. 包括, 把...算入, 包住	[计] DOS内部命令:在CONFIG.SYS文件的一个配置块中包含另一配置块的内容
 include original text	2		包含最初文本
-included	7	in'klu:did	a. 包括在内	[计] 包含的
+included	1	in'klu:did	a. 包括在内	[计] 包含的
 includer	10	in'klu:dә	包容词(如： 在分句中的after, because等)
 includible	10	in'klu:dәbl	a. 可包括在内的
 including	1		prep. 包含, 包括	[经] 包括, 算入
@@ -2937,7 +2937,7 @@ incogitancy	10	in'kɔdʒitənsi	n. incogitant的变形
 incogitant	8	in'kɔdʒitәnt	a. 无思想的；粗心的；不体谅的
 incognita	10	in'kɔ^nitә	隐姓埋名的(女人), 改用假名的(女人), 化装出行的(女人)
 incognito	8	in'kɒgnitәu	adv. 微行地, 隐姓埋名地	n. 微行者, 匿名者	a. 微行的, 改名的, 匿名的
-incognitos	10	ˌɪnkɔgˈni:təʊz	n. 隐姓埋名的（地）, 使用化名的（地）, 隐瞒真实身份的（地）( incognito的名词复数 )
+incognitos	8	ˌɪnkɔgˈni:təʊz	n. 隐姓埋名的（地）, 使用化名的（地）, 隐瞒真实身份的（地）( incognito的名词复数 )
 incognizable	10	in'kɔ^nizәbl	a. 不可认识的, 不可知的, 不可辨别的
 incognizance	10	in'kɒgnizәns	n. 不认识, 不可知
 incognizant	10	in'kɒgnizәnt	a. 不认识的, 不可知的
@@ -2960,7 +2960,7 @@ incommensurable	8	.inkә'menʃәrәbl	a. 不能比较的
 incommensurate	9	.inkә'menʃәreit	a. 不相称的, 不适应的
 incommode	10	.inkә'mәud	vt. 使感不便, 添麻烦, 妨碍
 incommoded	10	inkəˈməudid	v. 妨碍( incommode的过去式和过去分词 )
-incommoding	10	inkəˈməudɪŋ	v. 妨碍( incommode的现在分词 )
+incommoding	10	inkəˈməudɪŋ	v. 妨碍( incommode的现在分词 )	vt. 使感不便, 添麻烦, 妨碍
 incommodious	10	.inkә'mәudjәs	a. 狭窄的, 不便的, 设备不佳的
 incommodiousness	10	inkәˊmoudjәsnis	n. 狭窄
 incommodity	10	,inkә'mɔditi	n. 不便利, 不舒适
@@ -2981,7 +2981,7 @@ incompetence	5	in'kɔmpitәns	n. 不胜任, 不够格, 不合格, 不适合, 无
 incompetency	9		n. 不胜任, 不够格, 不合格, 不适合, 无能力, 不熟练, 无资格	[医] 机能不全, 闭锁不全, 关闭不全
 incompetent	5	in'kɒmpitәnt	a. 无能力的, 无资格的, 机能不全的, 不胜任的	n. 无能力者
 incompetently	9	ɪn'kɒmpɪtəntlɪ	adv. 无能力地
-incompetents	10	ɪnˈkɔmpɪtənts	n. 无能力的, 不称职的, 不胜任的( incompetent的复数形式 )
+incompetents	5	ɪnˈkɔmpɪtənts	n. 无能力的, 不称职的, 不胜任的( incompetent的复数形式 )
 incomplete	4	.inkәm'pli:t	a. 不完全的, 未完成的, 不完善的	[机] 不完全的
 incompleted	10	inkәmˊpliːtid	a. 未遂
 incompletely	8	.inkәm'pli:tli	adv. 不完全地
@@ -3018,7 +3018,7 @@ inconformity	10	.inkәn'fɒ:mәti	n. 不一致, 不顺从
 incongealable	10	ɪnkɒnd'ʒi:ləbl	不冻（结）的
 incongruence	8	in'kɒŋgruәns	n. 不一致, 不协调, 不合适	[化] 异元性; 不相容性
 incongruent	8	in'kɔŋɡruәnt	a. 不一致的；不协调的；不和谐的；不合适的（名词incongruence, 副词incongruently）
-incongruities	10	ˌɪnkɔŋˈgru:ɪtɪz	n. 不协调( incongruity的名词复数 ); 不一致; 不适合; 不协调的东西
+incongruities	7	ˌɪnkɔŋˈgru:ɪtɪz	n. 不协调( incongruity的名词复数 ); 不一致; 不适合; 不协调的东西
 incongruity	7	.inkɒŋ'gru:iti	n. 不协调, 不一致, 不合适	[化] 异元性; 不相容性
 incongruous	6	in'kɒŋgruәs	a. 不协调的, 不一致的, 不合适的
 incongruously	7	ɪn'kɒŋɡrʊəslɪ	adv. 不调和地
@@ -3039,7 +3039,7 @@ inconsiderable	7	.inkәn'sidәrәbl	a. 不足取的, 不值得考虑的
 inconsiderably	10	inkәnˊsidәrәbli	adv. 不足取地
 inconsiderate	8	.inkәn'sidәrәt	a. 不顾别人的, 轻率的
 inconsiderately	10	ˌɪnkən'sɪdərətlɪ	adv. 不替别人考虑地, 考虑不周地, 轻率地
-inconsistencies	10	ˌinkənˈsistənsiz	n. 矛盾( inconsistency的名词复数 )
+inconsistencies	5	ˌinkənˈsistənsiz	n. 矛盾( inconsistency的名词复数 )
 inconsistency	5	.inkәn'sistәnsi	n. 不一致, 易变, 前后矛盾的事物	[法] 前后矛盾, 不一致
 inconsistent	5	.inkәn'sistәnt	a. 不一致的, 易变的, 前后矛盾的	[法] 矛盾的, 不一致的, 不协调的
 inconsistently	8	ˌɪnkən'sɪstəntlɪ	adv. 不一致地
@@ -3065,9 +3065,9 @@ incontrollable	10	.inkәn'trәulәbl	a. 不能控制的
 incontrovertible	7	.inkɒntrә'vә:tәbl	a. 无争论余地的, 无疑的, 明白的	[法] 不可辩驳的, 不容置疑的
 incontrovertibly	9	ˌɪnkɒntrə'vɜ:təblɪ	adv. 无疑地
 inconvenience	5	.inkәn'vi:njәns	n. 不便, 困难	vt. 使感不便, 使感困难
-inconvenienced	10	ˌɪnkənˈvi:njənst	v. 给…带来不便, 给…添麻烦, 打扰( inconvenience的过去式和过去分词 )
-inconveniences	10	ˌɪnkənˈvi:njənsiz	n. 不方便( inconvenience的名词复数 ); 麻烦; 不便之处; 麻烦事	v. 给…带来不便, 给…添麻烦, 打扰( inconvenience的第三人称单数 )
-inconveniencing	10	ˌɪnkənˈvi:njənsɪŋ	v. 给…带来不便, 给…添麻烦, 打扰( inconvenience的现在分词 )
+inconvenienced	5	ˌɪnkənˈvi:njənst	v. 给…带来不便, 给…添麻烦, 打扰( inconvenience的过去式和过去分词 )
+inconveniences	5	ˌɪnkənˈvi:njənsiz	n. 不方便( inconvenience的名词复数 ); 麻烦; 不便之处; 麻烦事	v. 给…带来不便, 给…添麻烦, 打扰( inconvenience的第三人称单数 )
+inconveniencing	5	ˌɪnkənˈvi:njənsɪŋ	v. 给…带来不便, 给…添麻烦, 打扰( inconvenience的现在分词 )
 inconveniency	10	,inkәn'vi:njәnsi	n. 麻烦, 不方便之处
 inconvenient	6	.nkәn'vi:njәnt	a. 不便的, 有困难的
 inconveniently	8	ˌɪnkən'vi:nɪəntlɪ	adv. 不方便地
@@ -3079,9 +3079,9 @@ incoordinate	10	.inkәu'ɒ:dineit	a. 不配合的, 不等同的
 incorporable	10	in'kɔ:pәrәbl	a. 可结合的, 可包含的
 incorporate	3	in'kɒ:pәreit	a. 合并的, 组成公司的, 一体化的	vt. 吸收, 合并, 使组成公司, 体现	vi. 合并, 混合, 组成公司
 incorporate with	3		混合, 合并
-incorporated	7	in'kɔ:pәreitid	a. 根据法律组成的公司, 公司	[法] 组成法人组织的, 法人的, 合并的
-incorporates	10	inˈkɔ:pəreits	v. 组成公司( incorporate的第三人称单数 ); 包含; 使混合; 使具体化
-incorporating	10	inˈkɔ:pəreitɪŋ	v. 组成公司( incorporate的现在分词 ); 包含; 使混合; 使具体化
+incorporated	3	in'kɔ:pәreitid	a. 根据法律组成的公司, 公司	[法] 组成法人组织的, 法人的, 合并的
+incorporates	3	inˈkɔ:pəreits	v. 组成公司( incorporate的第三人称单数 ); 包含; 使混合; 使具体化
+incorporating	3	inˈkɔ:pəreitɪŋ	v. 组成公司( incorporate的现在分词 ); 包含; 使混合; 使具体化
 incorporation	5	in.kɒ:pә'reiʃәn	n. 包含, 结合, 编入, 团体组织	[医] 惨合, 混合, 合并
 incorporative	10	ɪn'kɔ:pərətɪv	a. 合并的, 有结合倾向的
 incorporator	10	in'kɒ:pәreitә	n. 合并者, 公司创办人	[经] 公司创办人
@@ -3112,11 +3112,11 @@ increasable	10	in'kri:sәbl	a. 可增加的, 可加大的
 increase	1	in'kri:s	n. 增加, 增进, 利益	vt. 增加, 加大	vi. 增加, 繁殖
 increase by	1		增加了
 increase in	1		在...方面增加
-increased	2	in'kri:st	a. 增强的（increase的过去分词）
+increased	1	in'kri:st	a. 增强的（increase的过去分词）	n. 增加, 增进, 利益	vt. 增加, 加大	vi. 增加, 繁殖
 increasedly	10	-sidli	adv. 增多地, 增加地
 increaser	10	in'kri:sә	n. 增加的
-increases	10	inˈkri:siz	n. 增加量( increase的名词复数 )	v. 增加, 增大, 增多( increase的第三人称单数 ); 增强, 增进; [缝纫]放（针）; 增强
-increasing	2	in'kri:siŋ	[经] 递增
+increases	1	inˈkri:siz	n. 增加量( increase的名词复数 )	v. 增加, 增大, 增多( increase的第三人称单数 ); 增强, 增进; [缝纫]放（针）; 增强
+increasing	1	in'kri:siŋ	[经] 递增
 increasingly	2	in'kri:siŋli	adv. 逐渐地, 渐增地
 increate	10	.inkri:'eit. 'inkri:eit	a. 本来就存在的；非创造出来的
 increated	10	,ɪnkriː'eɪt	a. (神、神灵等)非创造出来的；本来就存在的
@@ -3134,7 +3134,7 @@ incremental	5	.inkri'mentl	a. 增加的, 增值的	[经] 增长的, 增量的
 incrementalism	9	ˌɪnkrə'mentlˌɪzəm	（指政治和社会改革方面）渐进主义
 incrementalist	10	,inkri'mentəlist	n. 渐进主义者
 incrementally	7	,inkri'məntəli	adv. 逐渐地
-increments	10	'ɪnkrəmənts	n. 增长( increment的复数形式 ); 增量; 增额; 定期的加薪
+increments	6	'ɪnkrəmənts	n. 增长( increment的复数形式 ); 增量; 增额; 定期的加薪
 increscence	10	-sәns	n. (月)盈, 渐增加
 increscent	10	in'kresәnt	a. 增大的
 incretion	10	in'kri:ʃәn	n. 内分泌	[医] 内分泌, 激素
@@ -3143,8 +3143,8 @@ incretology	10	,inkri'tɔlәdʒi	内分泌学
 incretopathy	10	inkri'tɔpәθi	内分泌病
 incretory	10	'inkrәtәri	a. [生理]内分泌的
 incriminate	7	in'krimineit	vt. 连累, 暗示...有罪, 控告	[法] 控告, 使入罪, 连累
-incriminated	10	ɪnˈkrɪməˌneɪtid	v. 使（某人）显得有罪, 牵连, 归罪于( incriminate的过去式和过去分词 )
-incriminates	10	ɪnˈkrɪməˌneɪts	v. 使（某人）显得有罪, 牵连, 归罪于( incriminate的第三人称单数 )
+incriminated	7	ɪnˈkrɪməˌneɪtid	v. 使（某人）显得有罪, 牵连, 归罪于( incriminate的过去式和过去分词 )
+incriminates	7	ɪnˈkrɪməˌneɪts	v. 使（某人）显得有罪, 牵连, 归罪于( incriminate的第三人称单数 )
 incriminating	7		[法] 归罪的, 牵连的, 显示有罪的
 incrimination	9	ɪnˌkrɪmɪ'neɪʃn	n. 连累, 控告
 incriminatory	10	in'kriminәtәri	a. 成为有罪的, 控告的	[法] 连累的, 归罪的, 显示有罪的
@@ -3156,39 +3156,39 @@ incrusted	10	ɪnk'rʌstɪd	包以硬壳的, 具有硬壳的
 incrusting	10	in'krʌstiŋ	结壳, 硬皮的形成, 剥落体的形成, 积垢
 incrystallizable	10	in'kristәlaizәbl	不能结晶的
 incubate	5	'inkjubeit	vt. 孵, 培养, 使发展	vi. 孵蛋, 潜伏, 筑巢, 孵化, 酝酿	n. 孵育物
-incubated	10	ˈɪnkjəˌbeɪtid	v. （卵）被孵化( incubate的过去式和过去分词 ); 孵（卵）; <医>潜伏; 逐渐形成
-incubates	10	ˈɪnkjəˌbeɪts	v. （卵）被孵化( incubate的第三人称单数 ); 孵（卵）; <医>潜伏; 逐渐形成
-incubating	10	ˈɪnkjəˌbeɪtɪŋ	v. （卵）被孵化( incubate的现在分词 ); 孵（卵）; <医>潜伏; 逐渐形成
+incubated	5	ˈɪnkjəˌbeɪtid	v. （卵）被孵化( incubate的过去式和过去分词 ); 孵（卵）; <医>潜伏; 逐渐形成
+incubates	5	ˈɪnkjəˌbeɪts	v. （卵）被孵化( incubate的第三人称单数 ); 孵（卵）; <医>潜伏; 逐渐形成
+incubating	5	ˈɪnkjəˌbeɪtɪŋ	v. （卵）被孵化( incubate的现在分词 ); 孵（卵）; <医>潜伏; 逐渐形成
 incubation	6	.inkju'beiʃәn	n. 抱蛋, 孵化, 酝酿	[医] 孵育, 孵化, 潜伏, 宿庙求梦(古希腊)
 incubative	10	'inkjubeitiv	a. 孵蛋的, 潜伏的
 incubator	6	'inkjubeitә	n. 孵卵器, 细菌培养器, 早产儿保育器	[化] 恒温箱; 孵化箱
 incubatorium	10	,inkjubә'tɔriәm	育囊, 单孔类动物胸部的孵袋
-incubators	10	'ɪnkjʊbeɪtəz	n. 孵化器( incubator的复数形式 ); （用于放置早产婴儿的）恒温箱
+incubators	6	'ɪnkjʊbeɪtəz	n. 孵化器( incubator的复数形式 ); （用于放置早产婴儿的）恒温箱
 incubatory	10	'inkjubeitәri	a. 孵蛋的
 incubi	10	ˈɪŋkjʊbaɪ	n. 梦淫妖( incubus的名词复数 ); 噩梦; 像噩梦压迫着人的事物; 精神压力
 incubus	9	'iŋkjubәs	n. 梦淫妖, 梦魇, 沉重的负担	[医] 梦魔, 梦魇
 incubuses	10	ˈɪnkjəbəsiz	n. 梦淫妖( incubus的名词复数 ); 噩梦; 像噩梦压迫着人的事物; 精神压力
 incudes	10	iŋ'kju:di:z	incus 的复数
 inculcate	7	'inkʌlkeit	vt. 反复灌输, 谆谆教诲
-inculcated	10	ɪnˈkʌlˌkeɪtid	v. 极力主张, 反复灌输( inculcate的过去式和过去分词 )
-inculcates	10	ɪnˈkʌlˌkeɪts	v. 极力主张, 反复灌输( inculcate的第三人称单数 )
-inculcating	10	ɪnˈkʌlˌkeɪtɪŋ	v. 极力主张, 反复灌输( inculcate的现在分词 )
+inculcated	7	ɪnˈkʌlˌkeɪtid	v. 极力主张, 反复灌输( inculcate的过去式和过去分词 )
+inculcates	7	ɪnˈkʌlˌkeɪts	v. 极力主张, 反复灌输( inculcate的第三人称单数 )
+inculcating	7	ɪnˈkʌlˌkeɪtɪŋ	v. 极力主张, 反复灌输( inculcate的现在分词 )
 inculcation	8	.inkʌl'keiʃәn	n. 反复灌输, 谆谆教诲
 inculcator	10	'inkʌlkeitә	n. 教诲者
 inculpable	10	in'kʌlpәbl	a. 不能陷害的, 无辜的, 无可非议的
 inculpableness	10	ɪn'kʌlpəblnəs	n. 无罪
 inculpate	8	'inkʌlpeit	vt. 使负罪, 控告, 使连累	[法] 控告, 连累, 归罪于
-inculpated	10	ˈiŋkʌlpeitid	v. 显示（某人）有罪, 使负罪( inculpate的过去式和过去分词 )
-inculpating	10	ˈiŋkʌlpeitɪŋ	v. 显示（某人）有罪, 使负罪( inculpate的现在分词 )
+inculpated	8	ˈiŋkʌlpeitid	v. 显示（某人）有罪, 使负罪( inculpate的过去式和过去分词 )
+inculpating	8	ˈiŋkʌlpeitɪŋ	v. 显示（某人）有罪, 使负罪( inculpate的现在分词 )
 inculpation	10	.inkʌl'peiʃәn	n. 归罪, 连累, 责难	[法] 控告, 归罪, 连累
 inculpative	10	in'kʌlpətiv	a. inculpate的变形
 inculpatory	10	in'kʌlpәtәri	a. 使人负罪的, 责难的	[法] 可指控的, 可归罪的, 连累的
 incult	10	in'kʌlt	a. 未开垦的, 未耕种的, 无教养的
 inculturation	8		因地制宜的文化适应
-incumbencies	10	ɪnˈkʌmbənsi:z	n. 现任职位, 现任职权, 任期( incumbency的名词复数 )
+incumbencies	8	ɪnˈkʌmbənsi:z	n. 现任职位, 现任职权, 任期( incumbency的名词复数 )
 incumbency	8	in'kʌmbәnsi	n. 任职, 义务, 任职期	[法] 职责, 义务, 在职
 incumbent	5	in'kʌmbәnt	a. 现任的, 依靠的, 负有义务的	n. 领圣俸者, 在职者
-incumbents	10	ɪn'kʌmbənts	n. 教区牧师( incumbent的复数形式 ); 教会中的任职者
+incumbents	5	ɪn'kʌmbənts	n. 教区牧师( incumbent的复数形式 ); 教会中的任职者
 incumber	10	in'kʌmbә	v. 妨害, 阻碍
 incumbrance	10	in'kʌmbrәns	n. 阻碍物, 累赘
 incunable	10	in'kju:nәbl	n. 古书之一册
@@ -3205,7 +3205,7 @@ incuriosity	10	.inkjuәri'ɒsiti	n. 无好奇心, 没趣味
 incurious	9	in'kjuәriәs	a. 无好奇心的, 不关心的, 平凡无趣的
 incurrence	10	in'kʌrәns	n. 招致
 incurrent	10	in'kә:rәnt	a. 向内流的, 流入的
-incurs	10	inˈkə:z	v. 遭受, 招致, 引起( incur的第三人称单数 )
+incurs	4	inˈkə:z	v. 遭受, 招致, 引起( incur的第三人称单数 )
 incursion	6	in'kә:ʃәn	n. 侵入, 侵略, 奇袭
 incursive	10	in'kә:siv	a. 流入的, 侵入的
 incurvariid	10	,inkә:'væriәd	穿孔蛾
@@ -3234,7 +3234,7 @@ indebt	10	in'det	v. 使负债, 使受恩惠
 indebted	6	in'detid	a. 负债的, 受惠的	[法] 负债的, 法律上有义务偿还的
 indebtedness	7	in'detidnis	[经] 负债, 债务
 indebting	10	in'det	vt. 使负债；使受恩惠
-indecencies	10	inˈdi:snsiz	n. 下流, 不适当, 猥亵( indecency的名词复数 ); 丑行
+indecencies	7	inˈdi:snsiz	n. 下流, 不适当, 猥亵( indecency的名词复数 ); 丑行
 indecency	7	in'di:sәnsi	n. 无礼, 猥亵	[法] 粗野, 粗鄙, 猥亵
 indecent	5	in'di:sәnt	a. 下流的, 不礼貌的	[医] 猥亵的
 indecently	7		adv. 下流, 举止粗鄙, 不体面, 猥亵, (非正式)不适当, 不合适
@@ -3284,12 +3284,12 @@ indelta	10	in'deltә	河流分流内陆区
 indem	10	'ɪndəm	abbr. indemnity 赔偿物，赔款
 indemnification	8	in.demnifi'keiʃәn	n. 赔偿, 补偿(金), 保障	[经] 赔偿, 补偿
 indemnificatory	10	,indem'nifikәtәri	a. 保障性,赔偿的
-indemnified	10	ɪnˈdemnəˌfaɪd	v. 保障( indemnify的过去式和过去分词 ); 保护; 使免于受罚; 补偿
-indemnifies	10	ɪnˈdemnəˌfaɪz	v. 保障( indemnify的第三人称单数 ); 保护; 使免于受罚; 补偿
+indemnified	8	ɪnˈdemnəˌfaɪd	v. 保障( indemnify的过去式和过去分词 ); 保护; 使免于受罚; 补偿
+indemnifies	8	ɪnˈdemnəˌfaɪz	v. 保障( indemnify的第三人称单数 ); 保护; 使免于受罚; 补偿
 indemnify	8	in'demnifai	vt. 赔偿, 补偿, 保护, 保障	[经] 赔偿
-indemnifying	10	ɪnˈdemnəˌfaɪŋ	v. 保障( indemnify的现在分词 ); 保护; 使免于受罚; 补偿
+indemnifying	8	ɪnˈdemnəˌfaɪŋ	v. 保障( indemnify的现在分词 ); 保护; 使免于受罚; 补偿
 indemnitee	10	in,demni'ti:	n. 接受赔偿者,接受保障者
-indemnities	10	ɪnˈdemnɪti:z	n. 保障( indemnity的名词复数 ); 赔偿; 赔款; 补偿金
+indemnities	4	ɪnˈdemnɪti:z	n. 保障( indemnity的名词复数 ); 赔偿; 赔款; 补偿金
 indemnitor	10	in'demnitә	n. 赔偿者,保障者
 indemnity	4	in'demniti	n. 赔偿, 保障, 补偿, 赦免, 保护	[经] 赔偿, 补偿, 赔偿金
 indemonstrable	10	in'demәnstrәbl	a. 不能证明的
@@ -3299,17 +3299,17 @@ indenol	10	'indinɔl	茚酚
 indenone	10	'indinәun	(=indone)二氢茚酮
 indent	7	in'dent	n. 契约, 订货单, 凹痕	vi. 切割成锯齿状	vt. 缩排, 定货, 印凹痕	[计] 缩进
 indentation	7	.inden'teiʃәn	n. 呈锯齿状, 缩排, 缺口, 印凹痕	[计] 缩进
-indentations	10	ˌɪndenˈteɪʃənz	n. 凹进( indentation的复数形式 ); 缩格; 凹口; 缺口
-indented	9	in'dentid	a. 犬牙交错的；受契约约束的；[印刷]缩进排印的
+indentations	7	ˌɪndenˈteɪʃənz	n. 凹进( indentation的复数形式 ); 缩格; 凹口; 缺口
+indented	7	in'dentid	a. 犬牙交错的；受契约约束的；[印刷]缩进排印的
 indenter	10	in'dentә	n 受托代购商
 indention	10	in'denʃәn	n. 锯齿状, 缩排, 凹痕
 indentometer	10	in,den'tɔmitә	直读压痕硬度计
 indentor	9		[机] 压痕器, 压痕物
 indentors	10	in'dentәz	国外订货商
-indents	10	ɪnˈdents	v. 切割…使呈锯齿状( indent的第三人称单数 ); 缩进排版
+indents	7	ɪnˈdents	v. 切割…使呈锯齿状( indent的第三人称单数 ); 缩进排版
 indenture	8	in'dentʃә	n. 契约, 契据, 凹痕	vt. 以契约束缚
 indentured	8	ɪnˈdentʃəd	v. <史>以契约束缚（学徒）( indenture的过去式和过去分词 )
-indenturing	10	ɪnˈdentʃərɪŋ	v. <史>以契约束缚（学徒）( indenture的现在分词 )
+indenturing	8	ɪnˈdentʃərɪŋ	v. <史>以契约束缚（学徒）( indenture的现在分词 )
 independence	3	.indi'pendәns	n. 独立, 自立, 自主	[医] 自主性, 独立性
 independence day	3		独立纪念日
 independence hall	3		独立大厅（位于美国费城, 独立宣言签字处）
@@ -3321,7 +3321,7 @@ independent television	2		独立电视
 independentista	10	'inde,penden'ti:stɑ:	n. 波多黎各政治独立的支持者( 或鼓吹者)
 independently	4	.indi'pendәntli	adv. 独立地, 自立地
 independently of	4		独立于...之外
-independents	10	ˌɪndiˈpendənts	n. 自主的( independent的复数形式 ); 不相关连的; 无党派的; 不相干的人所做的（或提供的）
+independents	2	ˌɪndiˈpendənts	n. 自主的( independent的复数形式 ); 不相关连的; 无党派的; 不相干的人所做的（或提供的）
 inder	8		n. (Inder)人名；(印)因德尔
 inderborite	10	,indә:'bәu,rait	变水方硼石
 inderite	10	'indә:,rait	多水硼镁石
@@ -3349,11 +3349,11 @@ index fossil	4	ˈindeks ˈfɔsl	标准化石
 index fund	2	ˈindeks fʌnd	指数化证券投资基金
 index-linked	10	ˈindeks liŋkt	a. 与物价指数挂钩的
 indexation	8	,indek'seiʃәn	[经] 指数化
-indexed	8	'indekst	a. 编入索引的；有索引的
+indexed	2	'indekst	a. 编入索引的；有索引的
 indexer	9	in'deksә	n. 编索引的人	[计] 位标, 变址器, 编索引者
 indexical	8	in'deksikәl	a. 索引的, 像索引排列的
 indexically	10	ɪn'deksɪklɪ	adv. 索引地, 像索引排列地
-indexing	6	'indeksiŋ	[计] 标引; 变址	[化] 指标化
+indexing	2	'indeksiŋ	[计] 标引; 变址	[化] 指标化
 indexterity	10	,indeks'teriti	缺乏技巧或灵活
 india	2	'indjә	n. 印度
 india ink	4	ˈɪndɪə iŋk	n. 中国及日本所用的墨, 墨汁
@@ -3381,17 +3381,17 @@ indicanometer	10	,indikә'nɔmitә	靛蓝母计
 indicanuria	10	,indikә'njuәriә	尿蓝母尿
 indicarmine	10	,indi'kɑ:mi:n	靛胭脂, 酸性靛蓝
 indicate	1	'indikeit	vt. 显示, 象征, 指示, 指出	[医] 指示
-indicated	8	ˈindikeitid	a. 表明的; 指示的	v. 标示( indicate的过去式和过去分词 ); 指示; 象征; 表明或暗示…的可能性
-indicating	10	'indikeitiŋ	n. 指示；表明
+indicated	1	ˈindikeitid	a. 表明的; 指示的	v. 标示( indicate的过去式和过去分词 ); 指示; 象征; 表明或暗示…的可能性
+indicating	1	'indikeitiŋ	n. 指示；表明
 indicatio	10	,indi'keiʃiәu	指征, 适应证
 indication	3	.indi'keiʃәn	n. 指示, 象征, 暗示	[医] 指示, 指征, 适应征
 indicative	5	in'dikәtiv	a. 指示的, 象征的, 表示...的	[经] 指标的
 indicator	3	'indikeitә	n. 指示器, 指示剂, 指标	[计] 指示器
 indicator lamp	3	ˈɪndɪˌkeɪtə læmp	表示灯，指示灯
-indicators	10	'ɪndɪkeɪtəz	n. （仪器上显示温度、压力、耗油量等的）指针( indicator的复数形式 ); 指示物; （车辆上的）转弯指示灯; 指示信
+indicators	3	'ɪndɪkeɪtəz	n. （仪器上显示温度、压力、耗油量等的）指针( indicator的复数形式 ); 指示物; （车辆上的）转弯指示灯; 指示信
 indicatory	10	'indikәtәri	a. 指示的, 表示的
 indicatrix	10	,indi'keitriks	n. 指标, 指示量, 指示线, 特征曲线	[计] 指标图, 指示量, 指标线
-indices	8	'indisi:z	pl. 索引, 指针, 指数, 指标
+indices	2	'indisi:z	pl. 索引, 指针, 指数, 指标
 indicia	10	in'diʃiә	n. 标记, 邮戳	[法] 标记, 记号, 形迹
 indicial	10	in'diʃәl	a. 表示的, 指标的
 indicium	10	in'diʃiәm	indicia的单数
@@ -3399,15 +3399,15 @@ indicolite	10	in'dikә,lait	蓝电气石, 蓝碧硒, 蓝碧玺, 巴西蓝宝石
 indicophose	10	'indi,kәfәuz	青幻视, 蓝幻视
 indict	4	in'dait	vt. 起诉, 控告, 指控	[法] 控告, 揭发, 对...起诉
 indictable	8	in'daitәbl	a. 可起诉的	[法] 可被控告的, 可提起公诉的
-indicted	7	inˈdaitid	v. 控告, 起诉( indict的过去式和过去分词 )
+indicted	4	inˈdaitid	v. 控告, 起诉( indict的过去式和过去分词 )
 indictee	10	.indai'ti:	n. 被告	[法] 被告, 被起告者
 indicter	10	in'daitә	n. 原告	[法] 原告, 控告者, 起诉者
-indicting	10	inˈdaitɪŋ	v. 控告, 起诉( indict的现在分词 )
+indicting	4	inˈdaitɪŋ	v. 控告, 起诉( indict的现在分词 )	vt. 起诉, 控告, 指控	[法] 控告, 揭发, 对...起诉
 indiction	10	in'dikʃәn	n. 古罗马每隔15年一次的财产评价公告, 诏示
 indictment	4	in'daitmәnt	n. 起诉, 控告, 起诉状	[经] 起诉书
-indictments	10	ɪnˈdaɪtmənts	n. （制度、社会等的）衰败迹象( indictment的复数形式 ); <尤美>刑事起诉书; 公诉书; <尤美>控告
+indictments	4	ɪnˈdaɪtmənts	n. （制度、社会等的）衰败迹象( indictment的复数形式 ); <尤美>刑事起诉书; 公诉书; <尤美>控告
 indictor	10	in'daitә(r)	n. 原告	[经] 原告
-indicts	10	inˈdaits	v. 控告, 起诉( indict的第三人称单数 )
+indicts	4	inˈdaits	v. 控告, 起诉( indict的第三人称单数 )
 indie	7	'indi	n. 独立制片人, 独立制作的影(唱)片
 indies	4	'indiz	n. 印度地方, 西印度群岛
 indifference	5	in'difәrәns	n. 不重视, 无兴趣, 漠不关心	[法] 中立, 不偏袒, 不重视
@@ -3436,7 +3436,7 @@ indign	10	in'dain	a. <古> 不值得的,不应得的,不光彩的
 indignant	6	in'dignәnt	a. 愤怒的, 愤慨的
 indignantly	7	in'dignәntli	adv. 愤怒地
 indignation	5	.indig'neiʃәn	n. 愤怒, 愤慨, 义愤
-indignities	10	ɪnˈdɪgnɪti:z	n. 侮辱, 轻蔑( indignity的名词复数 )
+indignities	6	ɪnˈdɪgnɪti:z	n. 侮辱, 轻蔑( indignity的名词复数 )
 indignity	6	in'digniti	n. 侮辱	[法] 侮辱的言行, 无礼, 有伤尊严
 indigo	7	'indigәu	n. 靛青, 靛蓝色	a. 靛蓝色的
 indigoid	10	'indi^ɔid	n. 靛蓝类染料	a. 靛蓝类的
@@ -3468,10 +3468,10 @@ indiscreet	7	.indis'kri:t	a. 轻率的, 欠慎重的, 不加克制的
 indiscreetly	9	ˌɪndɪ'skri:tlɪ	adv. 轻率地
 indiscrete	10	.indis'kri:t	a. 不分开的
 indiscretion	7	.indis'kreʃәn	n. 鲁莽, 不慎重, 轻率	[法] 言行失检, 轻率, 不慎重
-indiscretions	10	ˌɪndɪˈskreʃənz	n. 不慎重的举止, 轻率的言行( indiscretion的复数形式 )
+indiscretions	7	ˌɪndɪˈskreʃənz	n. 不慎重的举止, 轻率的言行( indiscretion的复数形式 )
 indiscriminate	6	.indis'kriminit	a. 无差别的, 任意的, 杂乱的	[医] 无差别的, 普遍的
 indiscriminately	7	ˌɪndɪ'skrɪmɪnətlɪ	adv. 无差别, 任意地; 不分青红皂白地; 滥; 不分皂白
-indiscriminating	10	,indis'krimineitiŋ	a. 不区别的, 无差别的
+indiscriminating	6	,indis'krimineitiŋ	a. 不区别的, 无差别的
 indiscrimination	8	'indis,krimi'neiʃәn	n. 无差别, 不加区别的事物(行为)
 indiscriminative	10	,indis'kriminәtiv	a. 不加区别的
 indiscussible	10	,indis'kʌsәbl	a. 无法讨论的,不可讨论的
@@ -3483,9 +3483,9 @@ indispensible	9		不可或缺
 indispose	10	.indis'pәuz	vt. 使厌恶, 使不适当, 使不能
 indisposed	8	.indis'pәuzd	a. 厌恶的, 不舒服的, 不能的
 indisposedness	10	,indis'pəuzdnis	n. indisposed的变形
-indisposing	10	indisˈpəuzɪŋ	v. 厌恶( indispose的现在分词 )
+indisposing	10	indisˈpəuzɪŋ	v. 厌恶( indispose的现在分词 )	vt. 使厌恶, 使不适当, 使不能
 indisposition	9	.indispә'ziʃәn	n. 小毛病, 厌恶	[医] 不适, 违和
-indispositions	10	,ɪndɪspə'zɪʃ(ə)n	n. 微恙；不愿意；嫌恶
+indispositions	9	,ɪndɪspə'zɪʃ(ə)n	n. 微恙；不愿意；嫌恶
 indisputable	7	.indis'pju:tәbl	a. 无争论之余地的
 indisputably	7		adv. 无可争辩, 无可置疑
 indissociable	10	,indi'sәuʃәbl	a. 不能分离的
@@ -3504,7 +3504,7 @@ indistinguishably	9	ɪndɪs'tɪŋɡwɪʃəblɪ	adv. 无差别地, 不能识别�
 indistributable	10	.indis'tribjutәbl	a. 不可分配的, 不可散布的
 indit	10	'ɪndɪt	编入
 indite	8	in'dait	vt. 写成文章, 创作
-indited	10	inˈdaitid	v. 写（文章, 信等）创作, 赋诗, 创作( indite的过去式和过去分词 )
+indited	8	inˈdaitid	v. 写（文章, 信等）创作, 赋诗, 创作( indite的过去式和过去分词 )
 inditer	10	ɪn'daɪtə	撰述人, 作者
 inditing	10	inˈdaitɪŋ	v. 写（文章, 信等）创作, 赋诗, 创作( indite的现在分词 )
 indium	9	'indiәm	n. 铟	[化] 铟In
@@ -3516,18 +3516,18 @@ individualised	8	,indi'viduəlaiz, -dʒu-	v. 赋予个性
 individualism	5	.indi'vidʒuәlizm	n. 个人主义, 个人特征	[经] 个人主义
 individualist	7	.indi'vidʒuәlist	n. 个人主义者, 利己主义者
 individualistic	6	,indi,vidjuә'listik	a. 个人主义的, 独特的
-individualists	10	ˌindiˈvidjuəlists	n. 个人主义者, 利己主义者( individualist的复数形式 )
-individualities	10	ˌɪndəˌvɪdʒu:ˈælɪti:z	n. 个性, 个人特征, 特质( individuality的名词复数 )
+individualists	7	ˌindiˈvidjuəlists	n. 个人主义者, 利己主义者( individualist的复数形式 )
+individualities	5	ˌɪndəˌvɪdʒu:ˈælɪti:z	n. 个性, 个人特征, 特质( individuality的名词复数 )
 individuality	5	'indi.vidʒu'æliti	n. 个性, 个人, 特征
 individualization	8	ˌɪndɪvɪdʒʊəlaɪ'zeɪʃn	个体化, 个性化
 individualize	7	,indi'vidjuәlaiz	vt. 使个体化, 使有个人特色, 使具有个性, 使适应个别需要
 individualized	6	ˌɪndɪˈvɪdʒuəlaɪzd	v. 赋予个性, 个别地加以考虑( individualize的过去式和过去分词 )
-individualizes	10	ˌindiˈvidjuəlaiziz	v. 赋予个性, 个别地加以考虑( individualize的第三人称单数 )
-individualizing	10	ˌindiˈvidjuəlaizɪŋ	v. 赋予个性, 个别地加以考虑( individualize的现在分词 )
+individualizes	7	ˌindiˈvidjuəlaiziz	v. 赋予个性, 个别地加以考虑( individualize的第三人称单数 )
+individualizing	7	ˌindiˈvidjuəlaizɪŋ	v. 赋予个性, 个别地加以考虑( individualize的现在分词 )
 individually	4	.indi'vidʒuәli	adv. 以个人身分, 各个地, 独特地
 individuate	8	,indi'vidjueit	v. 赋予个性, 使个体化
-individuated	9	ˌindiˈvidjueitid	v. 赋予个性, 使个体化( individuate的过去式和过去分词 )
-individuating	10	ˌindiˈvidjueitɪŋ	v. 赋予个性, 使个体化( individuate的现在分词 )
+individuated	8	ˌindiˈvidjueitid	v. 赋予个性, 使个体化( individuate的过去式和过去分词 )
+individuating	8	ˌindiˈvidjueitɪŋ	v. 赋予个性, 使个体化( individuate的现在分词 )
 individuation	8	'indi.vidʒu'eiʃәn	n. 个体化, 赋予个性, 个性化	[医] 个性发生, 个体化
 indivisibility	9	'indi.vizә'biliti	n. 不可分割, 不能除尽
 indivisible	7	.indi'vizәbl	a. 不能分割的, 除不尽的	[经] 不可分的, 除不尽的
@@ -3544,9 +3544,9 @@ indocile	10	in'dәusail	a. 不听话的, 倔强的, 不顺从的, 难教的
 indocility	10	.indәu'siliti	n. 不顺从, 难教
 indocin	10	'indәsin	氯苯酰甲氧基甲基吲哚乙酸
 indoctrinate	7	in'dɒktrineit	vt. 教训, 教导, 灌输
-indoctrinated	10	ɪnˈdɔktrəˌneɪtid	v. 向…灌输（信仰）, 教导( indoctrinate的过去式和过去分词 )
-indoctrinates	10	ɪnˈdɔktrəˌneɪts	n. 向…灌输（信仰）, 教导( indoctrinate的名词复数 )	v. 向…灌输（信仰）, 教导( indoctrinate的第三人称单数 )
-indoctrinating	10	ɪnˈdɔktrəˌneɪtɪŋ	v. 向…灌输（信仰）, 教导( indoctrinate的现在分词 )
+indoctrinated	7	ɪnˈdɔktrəˌneɪtid	v. 向…灌输（信仰）, 教导( indoctrinate的过去式和过去分词 )
+indoctrinates	7	ɪnˈdɔktrəˌneɪts	n. 向…灌输（信仰）, 教导( indoctrinate的名词复数 )	v. 向…灌输（信仰）, 教导( indoctrinate的第三人称单数 )
+indoctrinating	7	ɪnˈdɔktrəˌneɪtɪŋ	v. 向…灌输（信仰）, 教导( indoctrinate的现在分词 )
 indoctrination	7	in.dɒktri'neiʃәn	n. 教导, 教化	[法] 教育, 教训, 灌输
 indoctrinatory	10	in'dɔktrineitәri	a. 灌输的,教导的,教诲的
 indoctrinization	10	in,dɔktrinai'zeiʃәn;-ni'z-	n. 灌输思想, 教训
@@ -3589,16 +3589,16 @@ indubitability	10	ˌɪn'dju:bətəbɪlɪtɪ	n. 毋庸置疑, 明确无疑
 indubitable	9	in'dju:bitәbl	a. 无疑的, 确实的, 明显的	[法] 不容置疑的, 明确的
 indubitably	8		adv. 不容置疑地, 明确地, 无疑地
 induce	3	in'dju:s	vt. 引诱, 招致, 归纳出, 感应	[医] 诱导, 感应
-induced	7	in'dju:st	a. 感应的；诱发型
+induced	3	in'dju:st	a. 感应的；诱发型
 inducement	6	in'dju:smәnt	n. 诱因, 动机, 吸引力, 刺激物	[法] 诱惑, 引诱, 诱因
-inducements	10	ɪnd'ju:smənts	n. 引诱( inducement的复数形式 ); 劝诱; 刺激; 鼓励
+inducements	6	ɪnd'ju:smənts	n. 引诱( inducement的复数形式 ); 劝诱; 刺激; 鼓励
 inducer	8	in'dju:sә	n. 引诱者, 诱导物	[化] 导流片; 导流轮
-induces	10	inˈdju:siz	v. 引诱( induce的第三人称单数 ); <正>引起; 催产; 催生
+induces	3	inˈdju:siz	v. 引诱( induce的第三人称单数 ); <正>引起; 催产; 催生
 inducible	8	in'dju:sәbl	a. 可导致的；可诱导的
-inducing	10	in'dju:siŋ	a. 产生诱导作用的
+inducing	3	in'dju:siŋ	a. 产生诱导作用的
 induct	6	in'dʌkt	vt. 引导, 使入门, 引入, 使就职
 inductance	7	in'dʌktәns	n. 电感, 感应系数	[化] 电感
-inducted	10	ɪnˈdʌktid	v. 使正式就任( induct的过去式和过去分词 )
+inducted	6	ɪnˈdʌktid	v. 使正式就任( induct的过去式和过去分词 )
 inductee	8	.indʌk'ti:	n. 应召入伍的士兵
 inductile	10	in'dʌktail	a. 无延性的, 不能弯曲的, 不顺从的
 inductility	10	,indʌk'tiləti	n. inductile的变形
@@ -3606,7 +3606,7 @@ induction	5	in'dʌkʃәn	n. 归纳法, 感应, 就职, 入门	[计] 归纳法
 induction course	5		培训课程；入门课程
 induction loop	5		（剧院等的）感应环路助听系统
 induction of labor	5	ɪnˈdʌkʃən ɔv ˈleibə	引产术
-inductions	10	ɪnˈdʌkʃənz	n. 归纳（法）( induction的复数形式 ); （电或磁的）感应; 就职; 吸入
+inductions	5	ɪnˈdʌkʃənz	n. 归纳（法）( induction的复数形式 ); （电或磁的）感应; 就职; 吸入
 inductive	7	in'dʌktiv	a. 归纳的, 感应的	[电] 感应瓦特计
 inductively	9		adv. 归纳地, 诱导地
 inductiveness	10	inˊdʌktivnis	n. 诱导;归纳
@@ -3620,25 +3620,25 @@ inductor	8	in'dʌktә	n. 授职者, 圣职授与者, 感应器	[化] 电感器; 
 inductorium	10	,indʌk'tɔ:riәm	n. (=induction coil)感应圈
 inductoriums	10	,indʌk'tɔ:riəm	n. （鲁门阔夫）感应圈
 inductothermy	10	in'dʌktә,θә:mi	感应电热法
-inducts	10	ɪnˈdʌkts	v. 使正式就任( induct的第三人称单数 )
+inducts	6	ɪnˈdʌkts	v. 使正式就任( induct的第三人称单数 )
 inductuner	10	in'dʌk,tjunә	电感调谐设备
 indue	10	in'dju:	v. 授予, 赋予
 indulge	4	in'dʌldʒ	vt. 纵情于, 使高兴, 放任, 迁就	vi. 沉溺
 indulge in	4		沉湎于
-indulged	10	inˈdʌldʒd	v. 放纵( indulge的过去式和过去分词 ); 容许; 使（自己）沉溺于; 参加
+indulged	4	inˈdʌldʒd	v. 放纵( indulge的过去式和过去分词 ); 容许; 使（自己）沉溺于; 参加
 indulgence	6	in'dʌldʒәns	n. 沉溺, 放纵, 嗜好	[法] 宽容, 纵容, 赎罪券
-indulgences	10	ɪnˈdʌldʒənsiz	n. 嗜好( indulgence的复数形式 ); 纵容; 放纵; （天主教的）特赦
+indulgences	6	ɪnˈdʌldʒənsiz	n. 嗜好( indulgence的复数形式 ); 纵容; 放纵; （天主教的）特赦
 indulgency	10	in'dʌldʒәnsi	n. 任性, 着迷, 沉溺, 放肆, 纵容, 娇养, 嗜好, 付款延期, 恩惠, 免罪, 特惠
 indulgent	7	in'dʌldʒәnt	a. 纵容的, 任性的, 宽容的
 indulgently	8	ɪn'dʌldʒəntlɪ	adv. 放纵地, 纵容地
-indulges	10	inˈdʌldʒz	v. 放纵( indulge的第三人称单数 ); 容许; 使（自己）沉溺于; 参加
-indulging	10	inˈdʌldʒɪŋ	v. 放纵( indulge的现在分词 ); 容许; 使（自己）沉溺于; 参加
+indulges	4	inˈdʌldʒz	v. 放纵( indulge的第三人称单数 ); 容许; 使（自己）沉溺于; 参加
+indulging	4	inˈdʌldʒɪŋ	v. 放纵( indulge的现在分词 ); 容许; 使（自己）沉溺于; 参加
 indult	10	in'dʌlt	n. 特许, 特惠
 indumentum	10	,indju'mentәm	n. 羽毛, 毛状外被
 induna	10	in'du:nә	非洲东南部祖鲁(Zulu)人的族长
 indurascent	10	in'djurәsәnt	a. 变硬的, 硬化的	v. 硬化
 indurate	8	'indjureit	vt. 使硬化, 使无感觉, 使确立	a. 顽固的, 冷酷的
-indurating	10	ˈindjureitɪŋ	v. （使）坚硬, 变得坚硬( indurate的现在分词 ); 使起老茧, 使无感觉; 变得根深蒂固
+indurating	8	ˈindjureitɪŋ	v. （使）坚硬, 变得坚硬( indurate的现在分词 ); 使起老茧, 使无感觉; 变得根深蒂固
 induration	9	.indjuә'reiʃәn	n. 硬化, 无情, 顽固	[医] 硬结
 indurative	10	'indjuәreitiv	a. 坚固的, 硬化的, 顽固的	[医] 硬结的
 indurite	10	'indju,rait	殷多来脱(用硝基苯处理的强硝做成的无烟火药)
@@ -3652,19 +3652,19 @@ industrial archaeology	5	inˈdʌstriəl ˌɑ:kiˈɔlədʒi	n. 工业考古学
 industrial baron	4		工业巨头
 industrial estate	2	inˈdʌstriəl isˈteit	n. <英>工业区
 industrial plant	1	inˈdʌstriəl plɑ:nt	工业植物
-industrial relations	8	inˈdʌstriəl riˈleiʃənz	n. 劳资关系
+industrial relations	1	inˈdʌstriəl riˈleiʃənz	n. 劳资关系
 industrial sociology	3	inˈdʌstriəl ˌsəusiˈɔlədʒi	工业社会学
 industrialisation	6	ɪndʌstrɪəlaɪzeɪ'ʃən	n. 工业化
 industrialise	9	in'dʌstriәlaiz	vi.vt. (使)工业化
 industrialised	6	in'dʌstriəlaiz	vt. 使工业化（等于industrialize）
 industrialism	8	in'dʌstriәliz(ә)m	n. 工业主义, 产业主义	[经] 工业主义, 产业主义, 工业制度
 industrialist	5	in'dʌstriәlist	n. 企业家, 实业家	[经] 实业家, 工业主义者
-industrialists	10	ɪn'dʌstrɪəlɪsts	n. 工业家, 实业家( industrialist的复数形式 )
+industrialists	5	ɪn'dʌstrɪəlɪsts	n. 工业家, 实业家( industrialist的复数形式 )
 industrialization	6	in,dʌstriәlai'zeiʃn	n. 工业化, 产业化	[经] 工业化
 industrialize	7	in'dʌstriәlaiz	vt. 使工业化	vi. 实现工业化
 industrialized	5	in'dʌstriәlaizd	a. 工业化的
-industrializes	10	inˈdʌstriəlaiziz	v. （使）工业化( industrialize的第三人称单数 )
-industrializing	9	inˈdʌstriəlaizɪŋ	v. （使）工业化( industrialize的现在分词 )
+industrializes	7	inˈdʌstriəlaiziz	v. （使）工业化( industrialize的第三人称单数 )
+industrializing	7	inˈdʌstriəlaizɪŋ	v. （使）工业化( industrialize的现在分词 )
 industrially	7		adv. 企业（工业）地
 industrie	9		n. 工业；产业界
 industrious	7	in'dʌstriәs	a. 勤勉的, 刻苦的
@@ -3674,7 +3674,7 @@ industry	1	'indәstri	n. 勤劳, 工业, 企业, 产业, 有组织的劳动	[经
 indwell	9	.in'dwel	vt. 存在于	vi. 存在
 indweller	10	'ɪndwelə	内在的活动精神、动力或动机
 indwelling	9	.in'dweliŋ	a. 内在的
-indwelt	10	,in'dwelt	v. （精神、原则等）永存( indwell的过去式和过去分词 ); （精神上）存在; （导管、针等长期在体内）置留
+indwelt	9	,in'dwelt	v. （精神、原则等）永存( indwell的过去式和过去分词 ); （精神上）存在; （导管、针等长期在体内）置留
 indy	7		n. 印第安纳·琼斯（人名, Indiana Jones, 昵称Indy）；印第安纳波利斯式赛车运动；印地赛车
 indycar	8		印地赛车
 indyl	10	'in,dil	(=indolyl)吲哚基, 氮(杂)茚基
@@ -3707,7 +3707,7 @@ ineffectual	6	.ini'fektʃuәl	a. 无效的, 无益的
 ineffectually	9	ˌɪnɪ'fektʃʊəlɪ	adv. 无效地, 无益地
 inefficacious	10	.inefi'keiʃәs	a. 无效果的	[医] 无效的, 无效力的
 inefficacy	9	in'efikәsi	n. 无效果, 无疗效	[医] 无效, 无效力
-inefficiencies	10	ˌɪnɪˈfɪʃənsɪz	n. 无效率, 无能( inefficiency的复数形式 ); 无效率事例
+inefficiencies	6	ˌɪnɪˈfɪʃənsɪz	n. 无效率, 无能( inefficiency的复数形式 ); 无效率事例
 inefficiency	6	.ini'fiʃәnsi	n. 无效率, 无能	[化] 效率低; 效率差
 inefficient	5	.ini'fiʃәnt	a. 无效率的, 无能的	[医] 无效的, 无效力的
 inefficiently	8	ˌɪnɪ'fɪʃntlɪ	adv. 无效率地
@@ -3739,7 +3739,7 @@ inequiaxial	10	,ini:kwә'æksiәl	a. 不等轴的
 inequilateral	10	,ini:kwә'lætәrәl	a. 不等边的
 inequitable	7	in'ekwitәbl	a. 不公平的, 不公正的	[法] 不公正的, 不公平的, 偏私的
 inequitably	9		adv. inequitable的变形
-inequities	10	ɪ'nekwɪtɪz	n. 不公平, 不公正( inequity的复数形式 )
+inequities	6	ɪ'nekwɪtɪz	n. 不公平, 不公正( inequity的复数形式 )
 inequity	6	in'ekwiti	n. 不公平, 不公正
 ineradicability	10	'ini,rædikə'biləti	n. ineradicable的变形
 ineradicable	8	.ini'rædikәbl	a. 不能根除的, 根深蒂固的
@@ -3764,12 +3764,12 @@ inescapable	6	.ini'skeipәbl	a. 逃不掉的, 不可避免的
 inescapably	7	ˌɪnɪ'skeɪpəblɪ	adv. 逃不掉地
 inesculent	10	in'eskjulәnt	a. 不可吃的, 不可食用的
 inessential	9	.ini'senʃәl	a. 无关紧要的	n. 无关紧要的东西
-inessentials	10	ɪ'nɪsenʃlz	非必需品
+inessentials	9	ɪ'nɪsenʃlz	非必需品
 inessive	10	in'esiv	a. 指示地点的, 指示位置的,在内格的,在内格
 inestimable	8	in'estimәbl	a. 无价的, 无法估计的
 inestimably	10	ɪ'nestɪməblɪ	adv. 难以计算地, 无法估计地, 极宝贵地
 inevasible	10	,ini'veisәbl	a. 无可避免的, 必然的
-inevitabilities	10	inˌevitəˈbilətiz	n. 必然性( inevitability的复数形式 )
+inevitabilities	6	inˌevitəˈbilətiz	n. 必然性( inevitability的复数形式 )
 inevitability	6	in.evitә'biliti	n. 无法逃避之事, 不可逃避, 必然性	[法] 不能避免
 inevitable	3	in'evitәbl	a. 不可避免的, 必然的	[法] 不可避免的, 无法规避的, 必然的
 inevitable hour	3		死期
@@ -3847,7 +3847,7 @@ infallible	6	in'fælәbl	a. 绝无错误的, 绝对可靠的	n. 一贯正确的�
 infallibly	9	in'fælibli	adv. 绝对无误地
 infalling	10	'ɪnfælɪŋ	a. （朝某特定物体）落下[入]的, 陨落的
 infamatory	10	in'fæmәtәri	a. 诽谤的, 中伤的
-infamies	10	ˈɪnfəmi:z	n. 声名狼藉( infamy的名词复数 ); 臭名; 丑恶; 恶行
+infamies	7	ˈɪnfəmi:z	n. 声名狼藉( infamy的名词复数 ); 臭名; 丑恶; 恶行
 infamize	10	'infәmaiz	vt. 使声名狼藉
 infamized	10	'ɪnfəmaɪz	vt. 使声名狼藉
 infamizing	10	'ɪnfəmaɪz	vt. 使声名狼藉
@@ -3877,7 +3877,7 @@ infantine	10	'infәntain	a. 小孩似的
 infantorium	10	,infәn'tɔ:riәm	婴儿医院
 infantry	5	'infәntri	n. 步兵, 步兵团
 infantryman	7	'infәntrimәn	n. 步兵
-infants	10	ˈinfənts	n. 婴儿, 幼儿( infant的复数形式 )
+infants	3	ˈinfənts	n. 婴儿, 幼儿( infant的复数形式 )	n. 婴儿, 儿童, 初学者	a. 婴儿的, 幼稚的
 infarct	8	in'fɑ:kt	n. 梗塞	[医] 梗塞, 梗死
 infarctate	10	in'fɑ:kteit	a. 坚实的, 实心的	v. 膨胀
 infarcted	10	ɪn'fɑ:ktɪd	a. （血管）梗塞的
@@ -3886,9 +3886,9 @@ infare	10	'in,feә	n. <主方>婚宴(指在婚礼后一两天在新郎家所举�
 infatuate	8	in'fætjueit	vt. 使迷恋, 使糊涂	a. 着迷的	n. 迷恋者
 infatuated	7	in'fætjjeitid	a. 迷恋着的, 昏头昏脑的
 infatuatedly	10	in'fætjueitidli	adv. 迷恋地, 着迷地
-infatuating	10	inˈfætjueitɪŋ	v. 冲昏头脑( infatuate的现在分词 )
+infatuating	8	inˈfætjueitɪŋ	v. 冲昏头脑( infatuate的现在分词 )
 infatuation	7	in.fætju'eiʃәn	n. 迷惑, 迷恋, 醉心
-infatuations	10	ɪˌfætʃu:ˈeɪʃənz	n. 热恋, 迷恋( infatuation的复数形式 )
+infatuations	7	ɪˌfætʃu:ˈeɪʃənz	n. 热恋, 迷恋( infatuation的复数形式 )
 infauna	10	'infɔ:nә	n. (海洋)底内动物
 infaunal	10	'in,fɔ:nə	a. infauna（底层水生动物, 底内动物, 海底动物, 潜底性动物 ）的变形
 infaust	10	in'fɔ:st	a. 不利的, 不吉的
@@ -3897,8 +3897,8 @@ infeasibility	10	ɪnfi:zə'bɪlɪtɪ	不可行性
 infeasible	9	in'fi:zәbl	a. 不可实行的
 infect	4	in'fekt	vt. 传染, 感染	[医] 传染, 感染
 infectant	10	in'fektәnt	n. 污染物, 传染物	a. 传染的,污染的
-infected	5	in'fektid	a. 被感染的	[计] 被感染的
-infecting	10	inˈfektɪŋ	v. （受）传染( infect的现在分词 ); 污染; 影响
+infected	4	in'fektid	a. 被感染的	[计] 被感染的
+infecting	4	inˈfektɪŋ	v. （受）传染( infect的现在分词 ); 污染; 影响
 infection	3	in'fekʃәn	n. 传染, 影响, 传染病	[医] 传染, 感染
 infectiosity	10	,infekʃi'ɔsiti	传染度, 感染度
 infectious	5	in'fekʃәs	a. 有传染性的, 易传染的	[医] 传染性的
@@ -3907,13 +3907,13 @@ infectiously	9		adv. 传染地；有感染力地
 infective	8	in'fektiv	a. 有传染性的, 易传染的	[医] 传染性的, 感染性的
 infectivity	10	.infek'tiviti	n. 传染性, 易传染	[医] 传染性, 传染力
 infector	10	ɪn'fektə	n. 传播者, 传染者
-infects	10	inˈfekts	v. （受）传染( infect的第三人称单数 ); 污染; 影响
+infects	4	inˈfekts	v. （受）传染( infect的第三人称单数 ); 污染; 影响
 infectum	10	in'fektәm	n. [语]未完成体(罗马语法家Varro于公元前1世纪所创, 包括过去时、现在时和一般将来时)
 infecund	10	in'fi:kәnd	a. 不结果的, 不孕的
 infecundity	10	infi'kʌnditi	n. 不结子, 不妊
 infeed	10	'infi:d	横切, 横进给
 infelicific	10	in,fi:li'sifik	a. 引起不幸的
-infelicities	10	ˌɪnfiˈlisitiz	n. 不恰当的言语( infelicity的名词复数 ); 不幸
+infelicities	8	ˌɪnfiˈlisitiz	n. 不恰当的言语( infelicity的名词复数 ); 不幸
 infelicitous	8	.infi'lisitәs	a. 不幸的, 不完善的, 不适当的
 infelicitously	10	infiˊlisitәsli	adv. 不幸地
 infelicity	8	.infi'lisiti	n. 不幸, 不适当
@@ -3921,7 +3921,7 @@ infelt	10	'infelt	a. 内心感受的
 infer	5	in'fә:	vt. 推论出, 推断	vi. 作推论
 inferable	10	in'fә:rәbl	a. 能推理的, 能推论的
 inference	4	'infәrәns	n. 推论	[法] 推论, 推理, 推断
-inferences	10	ˈinfərənsiz	n. 推论( inference的复数形式 ); 推理; 推断结果; 结论
+inferences	4	ˈinfərənsiz	n. 推论( inference的复数形式 ); 推理; 推断结果; 结论
 inferential	8	.infә'renʃәl	a. 推理的, 可以推论的, 推理上的	[电] 推论上的
 inferentially	9	ɪnfə'renʃəlɪ	adv. 推理地; 推论地
 inferior	4	in'fiәriә	a. 次等的, 较差的, 下方的, 下级的	n. 部下, 次品, 下标(符号)
@@ -3933,28 +3933,28 @@ inferiority	6	in.fiәri'ɒriti	n. 自卑, 次等	[医] 下位, 下级, 次级, �
 infernal	7	in'fә:nl	a. 阴间的, 恶魔的
 infernally	10	ɪn'fɜ:nəlɪ	adv. 恶魔似地, 可憎地
 inferno	7	in'fә:nәu	n. 地狱, 地狱似的地方
-infernos	10	ɪnˈfɜ:nəʊz	n. 地狱( inferno的复数形式 ); 很热的地方
+infernos	7	ɪnˈfɜ:nəʊz	n. 地狱( inferno的复数形式 ); 很热的地方
 inferoanterior	10	,infә,rәuæn'tiәriә	a. 位于下面及前面的,下前方的
 inferrable	10	in'f\\\\:rәbl	a. 能推理的, 能推论的
-inferred	10	inˈfə:d	v. 推断( infer的过去式和过去分词 ); 间接地提出; 暗示; 意指
+inferred	5	inˈfə:d	v. 推断( infer的过去式和过去分词 ); 间接地提出; 暗示; 意指
 inferrible	10	ɪn'feri:bl	a. 可推论的, 可推断的
-inferring	10	inˈfə:ɪŋ	v. 推断( infer的现在分词 ); 间接地提出; 暗示; 意指
-infers	10	inˈfə:z	v. 推断( infer的第三人称单数 ); 间接地提出; 暗示; 意指
+inferring	5	inˈfə:ɪŋ	v. 推断( infer的现在分词 ); 间接地提出; 暗示; 意指
+infers	5	inˈfə:z	v. 推断( infer的第三人称单数 ); 间接地提出; 暗示; 意指
 infertile	7	in'fә:tail	a. 不肥沃的, 不毛的, 不结果实的
 infertility	6	.infә'tiliti	n. 不肥沃, 不毛	[医] 不育症, 不孕症
 infest	7	in'fest	vt. 骚扰, 寄生于, 大批出没	[医] 传染, 感染
 infestation	7	.infe'steiʃәn	n. 骚扰, 大批出没, 横行	[医] 侵染, 感染
-infestations	10	infesˈteiʃənz	n. （害虫、盗贼等）群袭, 出没, 横行( infestation的复数形式 )
-infested	8	ɪnˈfestid	a. 为患的, 大批滋生的（常与with搭配）	v. 害虫、野兽大批出没于( infest的过去式和过去分词 ); 遍布于
-infesting	10	ɪnˈfestɪŋ	v. 害虫、野兽大批出没于( infest的现在分词 ); 遍布于
-infests	10	ɪnˈfests	n. 害虫、野兽大批出没于( infest的名词复数 ); 遍布于	v. 害虫、野兽大批出没于( infest的第三人称单数 ); 遍布于
+infestations	7	infesˈteiʃənz	n. （害虫、盗贼等）群袭, 出没, 横行( infestation的复数形式 )
+infested	7	ɪnˈfestid	a. 为患的, 大批滋生的（常与with搭配）	v. 害虫、野兽大批出没于( infest的过去式和过去分词 ); 遍布于
+infesting	7	ɪnˈfestɪŋ	v. 害虫、野兽大批出没于( infest的现在分词 ); 遍布于
+infests	7	ɪnˈfests	n. 害虫、野兽大批出没于( infest的名词复数 ); 遍布于	v. 害虫、野兽大批出没于( infest的第三人称单数 ); 遍布于
 infeudation	10	,infju'deiʃәn	赐与封地, 授与采邑
 infibulate	10	in'fibjjleit	vt.扣住,夹住,套住,销住, (为防止性交)封锁(阴部)
 infidel	7	'infidl	a. 不信神的, 无信仰的, 异端的	n. 无信仰者, 异教徒, 异端
 infidelic	10	,infi'delik	a. 不信教的
-infidelities	10	ˌɪnfɪˈdelɪti:z	n. （夫妻间的）不忠实, （尤指）通奸( infidelity的名词复数 )
+infidelities	6	ˌɪnfɪˈdelɪti:z	n. （夫妻间的）不忠实, （尤指）通奸( infidelity的名词复数 )
 infidelity	6	.infi'deliti	n. 不信神, 无信仰, 背信
-infidels	10	'ɪnfɪdəlz	n. 不信宗教的（人）, 异教徒( infidel的复数形式 )
+infidels	7	'ɪnfɪdəlz	n. 不信宗教的（人）, 异教徒( infidel的复数形式 )
 infield	6	'infi:ld	n. 农宅周围的田园, 耕地, 内野
 infielder	7	'infi:ldә	n. (棒球)内野手
 infieldsman	10	'in,fi:ldzmәn	n. [板]内场员
@@ -3968,10 +3968,10 @@ infilter	10	'ɪnfɪltər	v. 渗进
 infiltered	10	ɪn'fɪltə	vi. 渗进
 infiltering	10	ɪn'fɪltə	vi. 渗进
 infiltrate	5	in'filtreit	vt. 使浸润, 使潜入, 使渗入	vi. 渗入	n. 渗透物
-infiltrates	10	ɪnˈfɪlˌtreɪts	n. （使）渗透, （指思想）渗入人的心中( infiltrate的名词复数 )	v. （使）渗透, （指思想）渗入人的心中( infiltrate的第三人称单数 )
-infiltrating	10	ɪn'fɪltreɪtɪŋ	v. （使）渗透, （指思想）渗入人的心中( infiltrate的现在分词 )
+infiltrates	5	ɪnˈfɪlˌtreɪts	n. （使）渗透, （指思想）渗入人的心中( infiltrate的名词复数 )	v. （使）渗透, （指思想）渗入人的心中( infiltrate的第三人称单数 )
+infiltrating	5	ɪn'fɪltreɪtɪŋ	v. （使）渗透, （指思想）渗入人的心中( infiltrate的现在分词 )
 infiltration	6	.infil'treiʃәn	n. 渗入, 渗透, 渗透物	[化] 渗滤; 渗入过滤; 渗透; 渗入
-infiltrations	10	,ɪnfɪl'treɪʃən	n. 渗透；渗透物
+infiltrations	6	,ɪnfɪl'treɪʃən	n. 渗透；渗透物
 infiltrative	9	'ɪnfɪltrətɪv	a. 渗透性的, 造成渗透的
 infiltrator	8	'infiltreitә(r),in'fil-	n. 渗入者
 infiltree	10	,infil'tri:	n. 以渗透方法入境的人,渗透者(=infiltrator)
@@ -3980,20 +3980,20 @@ infinite	4	'infinit	n. 无限, 神	a. 无穷的, 无限的, 极大的
 infinitely	5	'infinitli	adv. 无限地, 无数地, 庞大地
 infinitesimal	7	.infini'tesiml	a. 极小的, 极微的, 无限小的	n. 极小量, 极微量, 无限小
 infinitesimally	8	ˌɪnfɪnɪ'tesɪməlɪ	adv. 无限小地
-infinities	10	ɪnˈfɪnɪti:z	n. <数>无穷大( infinity的名词复数 ); 无限远的点; 无法计算的量; 无限大的量
+infinities	6	ɪnˈfɪnɪti:z	n. <数>无穷大( infinity的名词复数 ); 无限远的点; 无法计算的量; 无限大的量
 infinitival	10	in.fini'taivәl	a. 不定式的
 infinitive	4	in'finitiv	n. 不定式	a. 不定式的
-infinitives	10	ɪnˈfɪnɪtɪvz	n. （动词）不定式( infinitive的复数形式 )
+infinitives	4	ɪnˈfɪnɪtɪvz	n. （动词）不定式( infinitive的复数形式 )
 infinitize	10	in'finitaiz	v. 使不受任何限制,使成无限
 infinitude	9	in'finitju:d	n. 无限, 无穷, 无量
 infinity	6	in'finiti	n. 无限大, 无限	[计] 无穷
 infirm	7	in'fә:m	a. 弱的, 虚弱的, 柔弱的	[医] 衰弱的
 infirmarian	10	,infә'meәriәn	n. (修道院中)看护病人者, 疗养所主管人
-infirmaries	10	ɪnˈfɜ:məri:z	n. 医务室( infirmary的名词复数 ); 医院
+infirmaries	5	ɪnˈfɜ:məri:z	n. 医务室( infirmary的名词复数 ); 医院
 infirmary	5	in'fә:mәri	n. 医院, 养老院	[医] 医务所, 医务室, 小医院
 infirmation	10	,infә'meiʃәn	n. 否定, 推翻(论点)
 infirmatory	10	in'f\\\\:mәtәri	a. 倾向于否定的,倾向于推翻的
-infirmities	10	ɪnˈfɜ:mətɪz	n. 体弱( infirmity的名词复数 ); 虚弱; 疾病; 病症
+infirmities	7	ɪnˈfɜ:mətɪz	n. 体弱( infirmity的名词复数 ); 虚弱; 疾病; 病症
 infirmity	7	in'fә:miti	n. 虚弱, 病身, 疾病	[医] 衰弱
 infirmly	10	in'fә:mli	adv. 弱地, 虚弱地, 优柔寡断地
 infirmness	10	ɪn'fɜ:mnes	n. 弱, 虚弱
@@ -4006,22 +4006,22 @@ infixing	10	ɪn'fɪks	vt. 把…印入；把…插进	n. [计] 中缀；插入�
 inflame	6	in'fleim	vt. 激怒, 点火, 激起	vi. 着火, 激动, 发炎
 inflamed	7		a. 红肿的, 发炎的
 inflamer	10	ɪnf'leɪmər	燃烧器, 燃烧物
-inflames	10	ɪnf'leɪmz	v. （使）变红, 发怒, 过热( inflame的第三人称单数 )
-inflaming	10	ɪnˈfleɪmɪŋ	v. （使）变红, 发怒, 过热( inflame的现在分词 )
+inflames	6	ɪnf'leɪmz	v. （使）变红, 发怒, 过热( inflame的第三人称单数 )
+inflaming	6	ɪnˈfleɪmɪŋ	v. （使）变红, 发怒, 过热( inflame的现在分词 )
 inflammability	10	in.flæmә'biliti	n. 可燃性, 易兴奋性, 易激动性	[机] 易燃性, 可燃性
 inflammable	7	in'flæmәbl	a. 易燃的, 易怒的	[化] 易燃的
 inflammableness	10	ɪnf'læməblnəs	燃烧性
 inflammation	5	.inflә'meiʃәn	n. 怒火, 发火, 燃烧, 发炎	[医] 炎[症]
-inflammations	10	ˌɪnfləˈmeɪʃənz	n. <医>炎症( inflammation的复数形式 )
+inflammations	5	ˌɪnfləˈmeɪʃənz	n. <医>炎症( inflammation的复数形式 )
 inflammatory	5	in'flæmәtәri	a. 激动的, 煽动的, 炎症性的	[医] 炎的, 炎性的
 inflammatory bowel disease	5	ɪnˈflæməˌtɔ:ri: ˈbauəl diˈzi:z	炎性肠病
 inflammatory disease	5	ɪnˈflæməˌtɔ:ri: diˈzi:z	炎性疾病
 inflatable	6	in'fleitәbl	a. 膨胀的, 得意的, 通货膨胀的
 inflate	5	in'fleit	vt. 使膨胀, 使得意, 使通货膨胀, 使充气	vi. 充气, 膨胀
-inflated	6	in'fleitid	a. 膨胀的, 充了气的, 夸张的, 通货膨胀的
+inflated	5	in'fleitid	a. 膨胀的, 充了气的, 夸张的, 通货膨胀的
 inflater	10	ɪnf'leɪtər	[体]充气机
-inflates	10	inˈfleits	v. 使充气（于轮胎、气球等）( inflate的第三人称单数 ); （使）膨胀; （使）通货膨胀; 物价上涨
-inflating	9		n. 加压；充气
+inflates	5	inˈfleits	v. 使充气（于轮胎、气球等）( inflate的第三人称单数 ); （使）膨胀; （使）通货膨胀; 物价上涨
+inflating	5		n. 加压；充气
 inflation	3	in'fleiʃәn	n. 胀大, 夸张, 通货膨胀	[化] 充气吹胀; 膨胀
 inflation boom	3		通货膨胀的浪潮
 inflationary	5	in'fleiʃәnәri	a. 通货膨胀的, 通货膨胀倾向的
@@ -4031,14 +4031,14 @@ inflationitis	10	in,fleiʃә'naitis	通贷膨胀病
 inflator	9	in'fleitә	n. 充气者, 充气机	[医] 吹张器
 inflect	8	in'flekt	vt. 弯曲, 使屈曲, 改变	vi. 发生弯曲变化
 inflectable	10	in'flektәbl	a. [语]可屈折变化的
-inflected	9	ɪnˈflektid	v. 变（音）, 转（调）( inflect的过去式和过去分词 ); 使（词）屈折变化; 屈折变化
-inflecting	10	ɪnˈflektɪŋ	v. 变（音）, 转（调）( inflect的现在分词 ); 使（词）屈折变化; 屈折变化
+inflected	8	ɪnˈflektid	v. 变（音）, 转（调）( inflect的过去式和过去分词 ); 使（词）屈折变化; 屈折变化
+inflecting	8	ɪnˈflektɪŋ	v. 变（音）, 转（调）( inflect的现在分词 ); 使（词）屈折变化; 屈折变化
 inflection	7	in'flekʃәn	n. 屈曲, 变调, 音调变化
 inflectional	9	in'flekʃәnәl	a. 抑扬的, 屈折的
-inflections	10	ɪnf'lekʃnz	n. 变音, 转调( inflection的复数形式 )
+inflections	7	ɪnf'lekʃnz	n. 变音, 转调( inflection的复数形式 )
 inflective	10	in'flektiv	a. 抑扬的, 屈折的
 inflector	10	in'flektә(r)	n. 弯曲物(如肌肉等)
-inflects	10	ɪnˈflekts	v. 变（音）, 转（调）( inflect的第三人称单数 ); 使（词）屈折变化; 屈折变化
+inflects	8	ɪnˈflekts	v. 变（音）, 转（调）( inflect的第三人称单数 ); 使（词）屈折变化; 屈折变化
 inflex	10	in' fleks	弯曲, 挠曲
 inflexed	10	in'flekst	a. 向内[向下]弯的,内折的
 inflexibility	7	in.fleksә'biliti	n. 刚性, 顽固, 不变性
@@ -4046,27 +4046,27 @@ inflexible	6	in'fleksәbl	a. 不屈曲的, 不屈挠的, 顽固的
 inflexibly	9	ɪn'fleksəblɪ	adv. 不屈曲地, 不屈地
 inflexion	8	in'flekʃәn	n. 弯曲, 曲折, 变音, 音调变化, 转调, 屈折变化, 屈折变化形式, 回折点	[计] 词尾变化, 拐折, 回折, 转折, 弯曲
 inflexional	10	in'flekʃәnәl	a. <英>=inflectional
-inflexions	10	ɪn'flekʃən	n. 弯曲；转调；屈折；回折点
+inflexions	8	ɪn'flekʃən	n. 弯曲；转调；屈折；回折点
 inflict	4	in'flikt	vt. 施以, 加害, 使承受	[法] 处, 加, 予以
 inflictabl	10	inˊfliktәbl	a. 可科的,可处的
 inflictable	10	in'fliktәbl	a. 可科以(罚金)的, 可处的
-inflicted	10	inˈfliktid	v. 把…强加给, 使承受, 遭受( inflict的过去式和过去分词 )
+inflicted	4	inˈfliktid	v. 把…强加给, 使承受, 遭受( inflict的过去式和过去分词 )
 inflicter	10	ɪnf'lɪktər	n. 加害者, 惩罚者
-inflicting	10	inˈfliktɪŋ	v. 把…强加给, 使承受, 遭受( inflict的现在分词 )
+inflicting	4	inˈfliktɪŋ	v. 把…强加给, 使承受, 遭受( inflict的现在分词 )
 infliction	8	in'flikʃәn	[法] 处罚, 加刑, 刑罚
 inflictive	10	in'fliktiv	a. 加以打击的, 使人难过的
-inflicts	10	inˈflikts	v. 把…强加给, 使承受, 遭受( inflict的第三人称单数 )
+inflicts	4	inˈflikts	v. 把…强加给, 使承受, 遭受( inflict的第三人称单数 )
 inflight	10	'ɪnflaɪt	a. 飞行中发生的, 飞行中进行的
 inflorescence	9	.inflɒ:'resәns	n. 开花, 花序	[医] 花序
 inflorescent	10	.inflɒ:'resәnt	a. 开花的
 inflow	6	'inflәu	n. 流入, 流入物
-inflowing	10	'inflәuiŋ	流入的, 注入的
-inflows	10	ˈɪnˌfləʊz	n. 流入( inflow的复数形式 ); 流入物, 流入量
+inflowing	6	'inflәuiŋ	流入的, 注入的
+inflows	6	ˈɪnˌfləʊz	n. 流入( inflow的复数形式 ); 流入物, 流入量
 influ	10	ɪnf'lu:	abbr. influence 影响，作用; influential 有影响的
 influence	2	'influәns	n. 影响力, 权力, 势力	vt. 影响, 改变
-influenced	10	ˈinfluənst	a. 影响性的	v. 影响( influence的过去式和过去分词 ); 感染; 支配; 对…起作用
-influences	10	ˈinfluənsiz	n. 影响( influence的名词复数 ); 势力; 有影响的人（或事物）; [占星学]星力	v. 影响( influence的第三人称单数 ); 感染; 支配; 对…起作用
-influencing	9	'influәnsiŋ	a. 影响的
+influenced	2	ˈinfluənst	a. 影响性的	v. 影响( influence的过去式和过去分词 ); 感染; 支配; 对…起作用
+influences	2	ˈinfluənsiz	n. 影响( influence的名词复数 ); 势力; 有影响的人（或事物）; [占星学]星力	v. 影响( influence的第三人称单数 ); 感染; 支配; 对…起作用
+influencing	2	'influәnsiŋ	a. 影响的
 influent	8	'influәnt	a. 流入的	n. 支流
 influential	3	.infu'enʃәl	a. 有影响的, 有势力的
 influential person	3	ˌɪnfluˈɛnʃəl ˈpɜːrsn	显要人物
@@ -4094,12 +4094,12 @@ informality	7	.infɒ:'mæliti	n. 非正式
 informalize	10	in'fɔ:mәlaiz	v. 使不拘礼节, 使不拘形式
 informally	6		adv. 非正式地；不拘礼节地
 informant	5	in'fɒ:mәnt	n. 提供消息者, 密告者, 被调查者	[经] 填报人, 被征询人
-informants	10	ɪnˈfɔ:mənts	n. （向警方或报纸）提供消息的人( informant的复数形式 ); 告密者; （为研究等）提供资料的人; 合作者
+informants	5	ɪnˈfɔ:mənts	n. （向警方或报纸）提供消息的人( informant的复数形式 ); 告密者; （为研究等）提供资料的人; 合作者
 informatics	9	,infә'mætiks	[计] 信息学	[经] 信息科学
 information	1	.infә'meiʃәn	n. 消息, 知识, 通知, 情报, 信息, 问讯处, 起诉	[计] 信息
 information age	1	ˌɪnfəˈmeiʃən eidʒ	信息化时代
 information area	1		信息区
-information gathering	3	ˌɪnfəˈmeiʃən ˈgæðərɪŋ	信息搜集，情报收集
+information gathering	2	ˌɪnfəˈmeiʃən ˈgæðərɪŋ	信息搜集，情报收集
 information highway	3	ˌɪnfəˈmeiʃən ˈhaiwei	信息高速公路
 information measure	1	ˌɪnfəˈmeiʃən ˈmeʒə	信息度量
 information technology	1		[电] 信息技术
@@ -4110,14 +4110,14 @@ informative	5	in'fɒ:mәtiv	a. 提供消息的, 见闻广博的
 informatively	9		adv. 提供信息地
 informativeness	9		忠实度
 informatory	10	in'fɔ:mәtәri	a. (=informative)提供情报的, 增进知识的
-informed	5	in'fɒ:md	a. 见多识广的
-informed consent	5	ɪnˈfɔ:md kənˈsent	知情同意
+informed	2	in'fɒ:md	a. 见多识广的
+informed consent	3	ɪnˈfɔ:md kənˈsent	知情同意
 informer	6	in'fɒ:mә	n. 密告者, 控告者, 通知者	[法] 控告人, 通知者, 告密者
 informercial	10	,infә'm\\\\:ʃәl	商业信息片
-informers	10	ɪn'fɔ:məz	n. 间谍, 情报人员( informer的复数形式 )
+informers	6	ɪn'fɔ:məz	n. 间谍, 情报人员( informer的复数形式 )
 informetrics	10	in'fɔ:mәtriks	计量情报学
 informidable	10	in'fɔ:midәbl	a. 不可怕的, 不足畏惧的
-informing	8	in'fɔ:miŋ	a. 增长见闻的；提供情报的；鼓舞的
+informing	2	in'fɔ:miŋ	a. 增长见闻的；提供情报的；鼓舞的
 informix	6		n. 英孚美（数据库软件商之一）
 informofer	10	in'fɔ:mәfә	信息子, 信息粒, 核信息颗粒
 infortune	10	in'fɔ:tʃәn	n. (占星术中所说的)凶星(尤指土星与火星)
@@ -4132,7 +4132,7 @@ infract	10	in'frækt	vt. 犯, 违反, 侵害
 infracted	10	in'fræktid	内折的, 内弯的
 infracting	10	inˈfræktɪŋ	v. 违反, 侵害( infract的现在分词 )
 infraction	6	in'frækʃәn	n. 违反, 侵害	[医] 不全骨折
-infractions	10	ɪn'frækʃ(ə)n	n. 违反
+infractions	6	ɪn'frækʃ(ə)n	n. 违反
 infractor	10	ɪnf'ræktə	n. 破坏, 违反
 infracts	10	inˈfrækts	v. 违反, 侵害( infract的第三人称单数 )
 infracutaneous	10	,infrәkju:'teiniәs	表皮层下的
@@ -4164,7 +4164,7 @@ infrasonic	10	,infrә'sɔnik	a. 亚声的, 次声的, 低于声频的	[医] 听�
 infrastructrue	10	'ɪnfrəstrʌktʃə	n. 深部构造；基底；下地壳层；下部结构设施
 infrastructural	8	ˌɪnfrə'strʌktʃərəl	a. 基础结构的基础设施的
 infrastructure	3	'infrәstrʌktʃә	n. 基础结构, 基础设施	[经] 基础设施
-infrastructures	10	ɪnfrəst'rʌktʃəz	n. 基础设施( infrastructure的复数形式 ); 基础结构; 行政机构; 秘密机构
+infrastructures	3	ɪnfrəst'rʌktʃəz	n. 基础设施( infrastructure的复数形式 ); 基础结构; 行政机构; 秘密机构
 infrategillar	10	,infrә'tedʒilә	顶膜下的, 被层下的
 infratemporal	9		[医] 颞下的
 infrequence	10	in'fri:kwәns	n. 很少发生,罕见
@@ -4173,11 +4173,11 @@ infrequent	6	in'fri:kwәnt	a. 稀少的, 珍贵的, 罕见的
 infrequently	6		adv. 很少发生, 不常发生, 罕见, 稀罕, 偶有, 不寻常
 infression	10	in'freʃәn	n. 膨胀性衰退
 infringe	5	in'frindʒ	v. 破坏, 侵犯, 违反
-infringed	10	ɪnˈfrɪndʒd	v. 违反（规章等）( infringe的过去式和过去分词 ); 侵犯（某人的权利）; 侵害（某人的自由、权益等）
+infringed	5	ɪnˈfrɪndʒd	v. 违反（规章等）( infringe的过去式和过去分词 ); 侵犯（某人的权利）; 侵害（某人的自由、权益等）
 infringement	5	in'frindʒmәnt	n. 违犯, 侵害, 违反, 侵犯	[计] 违反, 侵犯, 侵权, 侵犯
-infringements	10	ɪnˈfrɪndʒmənts	n. 违反( infringement的复数形式 ); 侵犯, 伤害
-infringes	10	ɪnˈfrɪndʒz	v. 违反（规章等）( infringe的第三人称单数 ); 侵犯（某人的权利）; 侵害（某人的自由、权益等）
-infringing	10	ɪnˈfrɪndʒɪŋ	v. 违反（规章等）( infringe的现在分词 ); 侵犯（某人的权利）; 侵害（某人的自由、权益等）
+infringements	5	ɪnˈfrɪndʒmənts	n. 违反( infringement的复数形式 ); 侵犯, 伤害
+infringes	5	ɪnˈfrɪndʒz	v. 违反（规章等）( infringe的第三人称单数 ); 侵犯（某人的权利）; 侵害（某人的自由、权益等）
+infringing	5	ɪnˈfrɪndʒɪŋ	v. 违反（规章等）( infringe的现在分词 ); 侵犯（某人的权利）; 侵害（某人的自由、权益等）
 infructuous	10	in'frʌktjuәs	a. 不结果的, 徒劳的
 infula	10	in'fjulә	n. [宗]主教冠带
 infumation	10	,infju'meiʃәn	熏干法
@@ -4187,8 +4187,8 @@ infundibula	10	,infʌn'dibjulә	infundibulum的复数
 infundibular	10	,infʌn'dibjjlә(r)	a. 漏斗状的	[医] 漏斗的
 infundibulate	10	ɪnfʌndɪbjʊ'leɪt	a. 似漏斗状器官的, 漏斗管的; 漏斗形
 infuriate	6	in'fjuәrieit	a. 狂怒的	vt. 激怒
-infuriated	8	ɪnf'jʊərɪeɪtɪd	v. 使大怒, 激怒( infuriate的过去式和过去分词 )
-infuriates	10	ɪnˈfjʊəri:ˌeɪts	v. 使大怒, 激怒( infuriate的第三人称单数 )
+infuriated	6	ɪnf'jʊərɪeɪtɪd	v. 使大怒, 激怒( infuriate的过去式和过去分词 )
+infuriates	6	ɪnˈfjʊəri:ˌeɪts	v. 使大怒, 激怒( infuriate的第三人称单数 )
 infuriating	6	ɪnˈfjʊərieɪtɪŋ	a. 令人大怒的	v. 使大怒, 激怒( infuriate的现在分词)
 infuriatingly	8		adv. 万分激怒地, 令人发怒地
 infuriation	10	in.fjuәri'eiʃәn	n. 激怒
@@ -4196,15 +4196,15 @@ infusa	10	in'fju:zә	infusum的复数
 infuscate	10	in'fʌskit,-keit	a. 略带褐色的, 被弄糊涂的
 infuscated	10	in'fʌskeitid	a. (=infuscate)略带褐色的,被弄糊涂的
 infuse	5	in'fju:z	vt. 注入, 使充满, 泡制, 鼓舞	vi. 泡
-infused	10	ɪnˈfjoəʊzd	v. 灌输, 加入（一种特性）( infuse的过去式和过去分词 ); 沏（茶）, 泡（草药）
+infused	5	ɪnˈfjoəʊzd	v. 灌输, 加入（一种特性）( infuse的过去式和过去分词 ); 沏（茶）, 泡（草药）
 infuser	10	in'fju:zә	n. 注入者, 鼓吹者, 浸煮器
-infuses	10	ɪnˈfjoəʊziz	v. 灌输, 加入（一种特性）( infuse的第三人称单数 ); 沏（茶）, 泡（草药）
+infuses	5	ɪnˈfjoəʊziz	v. 灌输, 加入（一种特性）( infuse的第三人称单数 ); 沏（茶）, 泡（草药）
 infusible	10	in'fju:zәbl	a. 不熔化的, 不熔化性的	[医] 不熔的
-infusing	10	ɪnˈfjoəʊzɪŋ	v. 灌输, 加入（一种特性）( infuse的现在分词 ); 沏（茶）, 泡（草药）
+infusing	5	ɪnˈfjoəʊzɪŋ	v. 灌输, 加入（一种特性）( infuse的现在分词 ); 沏（茶）, 泡（草药）
 infusion	5	in'fju:ʒәn	n. 注入, 泡制, 注入物	[化] 浸渍; 浸泡
 infusionism	10	in'fju:ʒәnizәm	n. [宗]灵魂投胎论,灵魂注入说
 infusionist	10	-nist	n. [宗]灵魂投胎论者
-infusions	10	ɪnf'ju:ʒnz	n. 沏或泡成的浸液（如茶等）( infusion的复数形式 ); 注入, 注入物
+infusions	5	ɪnf'ju:ʒnz	n. 沏或泡成的浸液（如茶等）( infusion的复数形式 ); 注入, 注入物
 infusive	10	in'fju:siv	a. 令人兴奋的, 有影响力的
 infusodecoction	10	in,fju:zәdi'kɔkʃәn	浸煎剂
 infusorian	10	.infju'zɒ:riәn	n. 纤毛虫	a. 纤毛虫的
@@ -4230,7 +4230,7 @@ ingeniousness	10	in'dʒinjəsnis	n. 机敏（精巧；精致；有创造才能�
 ingenite	10	in'dʒenait	内成岩
 ingens	10	'indʒens	庞大的
 ingenue	8	ænʒei'nju:	n. 天真无邪的姑娘, 扮演天真姑娘的女演员
-ingenues	10	ænʒeiˈnju:z	n. 天真无邪的少女, 阅历不深的人( ingenue的复数形式 )
+ingenues	8	ænʒeiˈnju:z	n. 天真无邪的少女, 阅历不深的人( ingenue的复数形式 )
 ingenuity	5	.indʒi'nju:iti	n. 心灵手巧, 精巧, 精巧设计
 ingenuous	8	in'dʒenjuәs	a. 坦白的, 正直的, 天真的
 ingenuously	9	ɪn'dʒenjʊəslɪ	adv. 率直地, 正直地
@@ -4238,10 +4238,10 @@ ingenuousness	9	ɪn'dʒenjʊəsnɪs	n. 率直; 正直; 老实
 ingerence	10	'indʒәrәns	n. 干涉, 干扰,侵犯
 ingest	6	in'dʒest	vt. 摄取, 咽下, 吸取
 ingesta	10	in'dʒestә	n. 摄取的营养物	[医] 饮食物
-ingested	9	ɪnˈdʒestid	v. <正>吃, 吞下( ingest的过去式和过去分词 ); 获取（某事物）
-ingesting	10	ɪnˈdʒestɪŋ	v. <正>吃, 吞下( ingest的现在分词 ); 获取（某事物）
+ingested	6	ɪnˈdʒestid	v. <正>吃, 吞下( ingest的过去式和过去分词 ); 获取（某事物）
+ingesting	6	ɪnˈdʒestɪŋ	v. <正>吃, 吞下( ingest的现在分词 ); 获取（某事物）
 ingestion	7	in'dʒestʃәn	n. 摄取	[医] 食入, 摄食
-ingests	10	ɪnˈdʒests	v. <正>吃, 吞下( ingest的第三人称单数 ); 获取（某事物）
+ingests	6	ɪnˈdʒests	v. <正>吃, 吞下( ingest的第三人称单数 ); 获取（某事物）
 ingham	7		n. (Ingham)人名；(英)英厄姆
 ingle	10	'iŋgl	n. 炉火, 壁炉
 ingle-nook	10	'ɪŋg(ə)lnʊk	n. 炉边
@@ -4256,7 +4256,7 @@ ingly	10	'ɪŋlɪ	浪费地，奢侈地
 ingmar	8		n. (Ingmar)人名；(丹、瑞典)英马尔
 ingoing	10	'ingәuiŋ	a. 进入的, 新进的, 洞察的	n. 进入, 迁入, 就任
 ingot	8	'iŋgәt	n. 锭, 铸块	[化] 坯料
-ingots	10	'ɪŋɡəts	n. （常为砖形的）铸块, 锭( ingot的复数形式 )
+ingots	8	'ɪŋɡəts	n. （常为砖形的）铸块, 锭( ingot的复数形式 )
 ingrade	10	'in'^reid	加付薪金而不晋级的
 ingraft	10	in'^rɑ:ft	v. 接枝, 灌输
 ingrafted	10	ɪn'ɡrɑːft	vt. 接枝, 嫁接；灌输
@@ -4265,15 +4265,15 @@ ingrafting	10	ɪn'ɡrɑːft	vt. 接枝, 嫁接；灌输
 ingrafts	10	ɪn'ɡrɑːft	vt. 接枝, 嫁接；灌输
 ingrain	7	in'grein	vt. 给原纱染色, 使根深蒂固	a. 原纱染色的, 根深蒂固的	n. 原纱染色, 固有品质
 ingrained	7	in'greind	a. 根深蒂固的, 彻底的, 深染的
-ingraining	10	ɪn'greɪn	vt. 使…根深蒂固；就…原料染色；生染	n. 固有品质；原纱染色；生染的纤维	a. 生染的；原纱染色的；根深蒂固的	n. (Ingrain)人名；(法)安格兰；(西)因格拉因
-ingrains	10	ɪn'greɪn	vt. 使…根深蒂固；就…原料染色；生染	n. 固有品质；原纱染色；生染的纤维	a. 生染的；原纱染色的；根深蒂固的	n. (Ingrain)人名；(法)安格兰；(西)因格拉因
+ingraining	7	ɪn'greɪn	vt. 使…根深蒂固；就…原料染色；生染	n. 固有品质；原纱染色；生染的纤维	a. 生染的；原纱染色的；根深蒂固的	n. (Ingrain)人名；(法)安格兰；(西)因格拉因
+ingrains	7	ɪn'greɪn	vt. 使…根深蒂固；就…原料染色；生染	n. 固有品质；原纱染色；生染的纤维	a. 生染的；原纱染色的；根深蒂固的	n. (Ingrain)人名；(法)安格兰；(西)因格拉因
 ingram	7	'iŋ^rәm	n. 英格拉姆（男子名）
 ingrams	9	'iŋɡrəm	英格拉姆(男子名)
 ingrate	9	in'greit	n. 忘恩者	a. 不知恩的, 忘恩的
-ingrates	10	'ɪngreɪt; ɪn'greɪt	a. 忘恩的；不知恩的	n. 忘恩负义的人
+ingrates	9	'ɪngreɪt; ɪn'greɪt	a. 忘恩的；不知恩的	n. 忘恩负义的人
 ingratiate	8	in'greiʃieit	vt. 使迎合, 使讨好
-ingratiated	10	ɪnˈgreɪʃi:ˌeɪtid	v. 讨好, 谄媚( ingratiate的过去式和过去分词 )
-ingratiates	10	ɪnˈgreɪʃi:ˌeɪts	v. 讨好, 谄媚( ingratiate的第三人称单数 )
+ingratiated	8	ɪnˈgreɪʃi:ˌeɪtid	v. 讨好, 谄媚( ingratiate的过去式和过去分词 )
+ingratiates	8	ɪnˈgreɪʃi:ˌeɪts	v. 讨好, 谄媚( ingratiate的第三人称单数 )
 ingratiating	8	in'greiʃieitiŋ	a. 逢迎的, 迎合的
 ingratiatingly	9	in'greiʃieitiŋli	adv. 讨好地；奉承地
 ingratiation	10	in.ɡreiʃi'eiʃәn	n. 逢迎；讨好
@@ -4290,7 +4290,7 @@ ingressive	10	in'^resiv	a. 进入的
 ingrid	7	'iŋ^rid	n 英格里德（女子名）
 ingroup	10	'ingru:p	n. 内集团
 ingrow	9	ɪŋ'rəʊ	vi. 缩小, 萎缩; [医]向内生长的
-ingrowing	10	'ingrәuiŋ	a. 向内生长, 生进肉内的
+ingrowing	9	'ingrәuiŋ	a. 向内生长, 生进肉内的
 ingrown	8	'ingrәun	a. 向内生长的, 生进肉内的, 天赋的
 ingrowth	10	'ingrәuθ	n. 向内成长, 长在肉内, 向内成长物
 inguen	10	'in^wәn	(=groin)腹股沟
@@ -4307,23 +4307,23 @@ inhabitable	9	in'hæbitәb(ә)l	a. 可居住的, 可栖居的
 inhabitance	10	in'hæbitәns	n. 住所（等于inhabitancy）
 inhabitancy	10	in'hæbitәnsi	n. 居住	[法] 居住, 有人居住状态, 住所
 inhabitant	4	in'hæbitәnt	n. 居民, 居住者	[医] 居民
-inhabitants	10	ɪn'hæbɪtənts	n. 居民, 住户, （栖息在某地区的）动物( inhabitant的复数形式 )
+inhabitants	4	ɪn'hæbɪtənts	n. 居民, 住户, （栖息在某地区的）动物( inhabitant的复数形式 )
 inhabitation	10	in,hæbi'teiʃәn	n. 居住, 栖居
 inhabitativeness	10	ɪn'hæbɪtətɪvnəs	n. 喜欢永远待在同一住所, 爱家
-inhabited	7	in'hæbitid	a. 有人居住的
+inhabited	4	in'hæbitid	a. 有人居住的
 inhabiter	10	in'hæbitə	n. [古语] = inhabitant
-inhabiting	10	inˈhæbitɪŋ	v. 居住于, 栖居于( inhabit的现在分词 )
+inhabiting	4	inˈhæbitɪŋ	v. 居住于, 栖居于( inhabit的现在分词 )
 inhabitiveness	10	in'hæbitivnis	n. 喜欢待在同一住所, 爱家
-inhabits	10	inˈhæbits	v. 居住于, 栖居于( inhabit的第三人称单数 )
+inhabits	4	inˈhæbits	v. 居住于, 栖居于( inhabit的第三人称单数 )
 inhalant	8	in'heilәnt	n. 吸入剂, 吸入器	a. 吸入用的
 inhalation	7	.inhә'leiʃәn	n. 吸入	[医] 吸入剂, 吸入[法]
 inhalational	10	ɪnhə'leɪʃnəl	a. 吸入的
 inhalator	10	'inhәleitә	n. 吸入器, 人工呼吸补助器	[医] 吸入器
 inhalatorium	10	,inheilә'tɔ:riәm	n. ( 让病人吸入气雾化药剂以治疗其呼吸道疾病的)吸入治疗所,吸入治疗室
 inhale	4	in'heil	vt. 吸入	vi. 吸气
-inhaled	8	inˈheild	v. 吸入( inhale的过去式和过去分词 )
+inhaled	4	inˈheild	v. 吸入( inhale的过去式和过去分词 )	vt. 吸入	vi. 吸气
 inhaler	7	in'heilә	n. 吸入者, 吸入器, 空气过滤器	[医] 吸入器
-inhales	10	inˈheilz	v. 吸入( inhale的第三人称单数 )
+inhales	4	inˈheilz	v. 吸入( inhale的第三人称单数 )	vt. 吸入	vi. 吸气
 inharmonic	10	.inhɑ:'mɒnik	a. 不调和的, 不和谐的
 inharmonious	10	.inhɑ:'mәuniәs	a. 不和谐的, 不和睦的
 inharmony	10	in'hɑ:mәni	n. 不和谐, 不调和, 冲突
@@ -4340,26 +4340,26 @@ inhering	10	inˈhiərɪŋ	v. 存在( inhere的现在分词 )
 inherit	3	in'herit	vt. 继承, 遗传	vi. 接受遗产
 inheritable	9	in'heritәbl	a. 可继承的, 有继承权的, 可遗传的	[法] 可继承的, 有继承权的, 可遗传的
 inheritance	4	in'heritәns	n. 遗传, 遗产	[医] 遗传
-inheritances	10	ɪnˈherɪtənsiz	n. 继承物( inheritance的复数形式 ); 遗产; 遗传特征
-inherited	6	in'heritid	a. 遗传的；继承权的；通过继承得到的
-inheriting	10	inˈheritɪŋ	v. 继承( inherit的现在分词 ); 经遗传获得（品质、身体特征等）接替（责任等）, 继任
+inheritances	4	ɪnˈherɪtənsiz	n. 继承物( inheritance的复数形式 ); 遗产; 遗传特征
+inherited	3	in'heritid	a. 遗传的；继承权的；通过继承得到的
+inheriting	3	inˈheritɪŋ	v. 继承( inherit的现在分词 ); 经遗传获得（品质、身体特征等）接替（责任等）, 继任
 inheritor	7	in'heritә(r)	n. 继承人, 后继者	[法] 遗产继承人, 继承人
-inheritors	10	inˈheritəz	n. 继承人, 后继者( inheritor的复数形式 )
+inheritors	7	inˈheritəz	n. 继承人, 后继者( inheritor的复数形式 )
 inheritress	10	in'heritris	n. 女继承人	[法] 女继承人
 inheritrix	10	in'heritriks	n. 女继承人
-inherits	10	inˈherits	v. 继承( inherit的第三人称单数 ); 经遗传获得（品质、身体特征等）接替（责任等）, 继任
+inherits	3	inˈherits	v. 继承( inherit的第三人称单数 ); 经遗传获得（品质、身体特征等）接替（责任等）, 继任
 inhesion	10	in'hi:ʒәn	n. 内在, 天赋
 inhibin	10	in'hibin	抑制素
 inhibit	4	in'hibit	vt. 禁止, 抑制	vi. 起抑制作用
-inhibited	7	in'hibitid	a. 抑制情感的, 约束行动的	[计] 禁止的, 抑制的
+inhibited	4	in'hibitid	a. 抑制情感的, 约束行动的	[计] 禁止的, 抑制的
 inhibiter	10	ɪn'hɪbɪtər	缓蚀剂
-inhibiting	8	in'hibitiŋ	[计] 禁止的, 抑制的
+inhibiting	4	in'hibitiŋ	[计] 禁止的, 抑制的
 inhibition	4	.inhi'biʃәn	n. 禁止, 抑制, 压抑	[计] 禁止
-inhibitions	10	ˌɪnhəˈbɪʃənz	n. 抑制( inhibition的复数形式 ); 顾虑; 抑制力; [生]（酶的）抑制作用
+inhibitions	4	ˌɪnhəˈbɪʃənz	n. 抑制( inhibition的复数形式 ); 顾虑; 抑制力; [生]（酶的）抑制作用
 inhibitive	10	in'hibitiv	a. 禁止的, 抑制的
 inhibitor	5	in'hibitә(r)	n. 禁止者, 抑制人, 抑制物, 抑制因素, 抑制剂, 阻化剂	[计] 禁止器, 抑制剂
 inhibitory	7	in'hibitәri	a. 禁止的, 抑制的	[医] 抑制的
-inhibits	10	inˈhibits	v. 阻止, 抑制( inhibit的第三人称单数 ); 使拘束, 使尴尬
+inhibits	4	inˈhibits	v. 阻止, 抑制( inhibit的第三人称单数 ); 使拘束, 使尴尬
 inholding	10	in'hәuldiŋ	国家公园界内的私有土地
 inhomogeneity	9	'in,hɔmәudʒe'ni:iti	n. 不同类, 不同质, 不同族, 非均匀, 不纯一	[医] 不纯一性, 不同质性
 inhomogeneous	9	,inhәumә'dʒi:niәs, -hɔmә-	a. 不同类的, 不同质的, 不同族的, 非均匀的, 不纯一的, 非齐次的	[计] 非齐次的
@@ -4384,13 +4384,13 @@ inimically	10	ɪ'nɪmɪklɪ	adv. 有敌意地, 抵触地
 inimitability	10	i'nimitə'biləti	n. 不可模仿性
 inimitable	7	i'nimitәbl	a. 无法仿效的, 独特的, 无比的
 inimitably	10	ɪ'nɪmɪtəblɪ	adv. 无法仿效地, 独特地
-iniquities	10	ɪˈnɪkwɪti:z	n. 邪恶( iniquity的名词复数 ); 极不公正
+iniquities	7	ɪˈnɪkwɪti:z	n. 邪恶( iniquity的名词复数 ); 极不公正
 iniquitious	10	iˊnikwitәs	a. 邪恶的
 iniquitous	8	i'nikwәtәs	a. 不公正的, 邪恶的
 iniquitously	10	ɪ'nɪkwɪtəslɪ	adv. 不正地, 非法地
 iniquity	7	i'nikwiti	n. 不公正, 不公正行为
 initial	2	i'niʃәl	n. 字首, 首字母	a. 开始的, 最初的, 字首的	vt. 用姓名的首字母签名
-initial public offering	3	iˈniʃəl ˈpʌblik ˈɔ:fərɪŋ	首次公开发售
+initial public offering	2	iˈniʃəl ˈpʌblik ˈɔ:fərɪŋ	首次公开发售
 initial side	2	iˈniʃəl said	极轴
 initialed	10	ɪ'nɪʃəl	a. 最初的；字首的	vt. 用姓名的首字母签名	n. 词首大写字母
 initialese	10	i,niʃә'li:z	n. [语]词首字母缩略词
@@ -4398,18 +4398,18 @@ initialisation	10	ɪnɪʃəlaɪ'zeɪʃən	n. 初始化
 initialism	10	i'niʃәliz(ә)m	n. [语]词首字母缩略词
 initialization	9	i,niʃәlai'zeiʃәn	[计] 初始化, 赋初值, 预置
 initialize	9	i'niʃәlaiz	vt. 预置	[计] 初始化
-initialled	10	iˈniʃəld	v. 用姓名的首字母作标记（或签名）于( initial的过去式和过去分词 ); 草签
+initialled	2	iˈniʃəld	v. 用姓名的首字母作标记（或签名）于( initial的过去式和过去分词 ); 草签
 initialling	10	iˈniʃəlɪŋ	v. 用姓名的首字母作标记（或签名）于( initial的现在分词 ); 草签; 用姓名的首字母作标记（或签名）于( initi
 initially	3	i'niʃәli	adv. 最初, 开头
 initiand	10	i'niʃi,ænd	n. 传授奥秘的人
 initiate	3	i'niʃieit	n. 入会, 开始	a. 新加入的	vt. 开始, 传授基本知识给
 initiate a movement	3		发起一场运动
-initiated	8	iˈniʃieitid	v. 开始( initiate的过去式和过去分词 ); 传授; 发起; 接纳新成员
-initiates	10	iˈniʃieits	v. 开始( initiate的第三人称单数 ); 传授; 发起; 接纳新成员
-initiating	8		v. 开始（initiate的ing形式）
+initiated	3	iˈniʃieitid	v. 开始( initiate的过去式和过去分词 ); 传授; 发起; 接纳新成员
+initiates	3	iˈniʃieits	v. 开始( initiate的第三人称单数 ); 传授; 发起; 接纳新成员
+initiating	3		v. 开始（initiate的ing形式）
 initiation	5	i.niʃi'eiʃәn	n. 开始, 指引, 入会	[化] 引发
 initiative	2	i'niʃiәtiv	n. 主动行动, 首创精神, 主动权	a. 自发的, 起始的
-initiatives	10	ɪ'nɪʃətɪvz	n. 主动性( initiative的复数形式 ); 主动的行动; 初步; 主动权
+initiatives	2	ɪ'nɪʃətɪvz	n. 主动性( initiative的复数形式 ); 主动的行动; 初步; 主动权
 initiator	7	i'niʃieitә	n. 创始者, 首倡者, 引爆药	[化] 引发剂; 引药; 引爆药; 起爆药; 起始剂
 initiatory	8	i'niʃiәtәri	a. 入会的, 最初的, 初步的
 initiatress	10	i'niʃieitris	n. 女创始者, 女传授者
@@ -4419,33 +4419,33 @@ initis	10	i'naitis	肌炎
 inject	4	in'dʒekt	vt. 注射, 注入, 使入轨	[医] 注射
 injectable	8	in'dʒedtәbl	[医] 可注射的
 injectant	10	in'dʒektәnt	n. 注入物
-injected	8	inˈdʒektid	a. [医]注入的, 充血的	v. （给…）注射（药物等）（ inject的过去式和过去分词 ）; （给…）注射（液体）; （给…）添加; （给…）投入（资金
-injecting	10	inˈdʒektɪŋ	v. （给…）注射（药物等）( inject的现在分词 ); （给…）注射（液体）; （给…）添加; （给…）投入（资金）
+injected	4	inˈdʒektid	a. [医]注入的, 充血的	v. （给…）注射（药物等）（ inject的过去式和过去分词 ）; （给…）注射（液体）; （给…）添加; （给…）投入（资金
+injecting	4	inˈdʒektɪŋ	v. （给…）注射（药物等）( inject的现在分词 ); （给…）注射（液体）; （给…）添加; （给…）投入（资金）
 injection	4	in'dʒekʃәn	n. 注射, 注射剂	[化] 注入; 注射
-injections	10	inˈdʒekʃənz	n. 注射( injection的复数形式 ); （液体）注入; 喷入; 大量资金的投入
+injections	4	inˈdʒekʃənz	n. 注射( injection的复数形式 ); （液体）注入; 喷入; 大量资金的投入
 injector	7	in'dʒektә	n. 注射者, 注射器, 注水器	[化] 注射器; 喷射器
 injectron	10	in'dʒektrɔn	高压转换管
-injects	10	inˈdʒekts	v. （给…）注射（药物等）( inject的第三人称单数 ); （给…）注射（液体）; （给…）添加; （给…）投入（资金）
+injects	4	inˈdʒekts	v. （给…）注射（药物等）( inject的第三人称单数 ); （给…）注射（液体）; （给…）添加; （给…）投入（资金）
 injudicial	10	.indʒu:'diʃәl	a. 不照法律形式的, 欠思考的
 injudicious	8	.indʒu:'diʃәs	a. 欠思考的, 不聪明的	[法] 判决不当的
 injunct	10	in'dʒʌŋkt	v. (=enjoin)命令, 吩咐,下令制止
 injunction	4	in'dʒʌŋkʃәn	n. 命令, 禁令, 劝告	[经] 指令, 禁令
-injunctions	10	ɪnd'ʒʌŋkʃnz	n. 命令( injunction的复数形式 ); 强制令; 禁止令; 警告
+injunctions	4	ɪnd'ʒʌŋkʃnz	n. 命令( injunction的复数形式 ); 强制令; 禁止令; 警告
 injunctive	10	in'dʒʌŋktiv	a. 命令的, 禁令的, 指令的	[法] 禁令的, 指令的, 命令的
 injurant	10	'indʒurәnt	n. 有害物
 injure	3	'indʒә	vt. 伤害, 损害, 使受冤屈	[医] 损伤
-injured	4	'indʒәd	a. 受伤的, 受损害的, 被触怒的	[法] 受害的, 被害的
-injures	10	ˈindʒəz	v. 损害( injure的第三人称单数 ); 伤害（名誉、自尊等）; （尤指在事故中）伤害; 使受伤
+injured	3	'indʒәd	a. 受伤的, 受损害的, 被触怒的	[法] 受害的, 被害的
+injures	3	ˈindʒəz	v. 损害( injure的第三人称单数 ); 伤害（名誉、自尊等）; （尤指在事故中）伤害; 使受伤
 injuria	10	in'dʒjәriә	n. [律]侵犯(他人)权利,违法行为
-injuries	10	ˈindʒəriz	n. 伤害, 损害( injury的名词复数 ); 受伤处
-injuring	10	ˈindʒərɪŋ	v. 损害( injure的现在分词 ); 伤害（名誉、自尊等）; （尤指在事故中）伤害; 使受伤
+injuries	2	ˈindʒəriz	n. 伤害, 损害( injury的名词复数 ); 受伤处
+injuring	3	ˈindʒərɪŋ	v. 损害( injure的现在分词 ); 伤害（名誉、自尊等）; （尤指在事故中）伤害; 使受伤
 injurious	7	in'dʒuәriәs	a. 有害的, 不公正的	[法] 伤害的, 有害的, 不公平的
 injuriously	10	ɪnd'ʒʊərɪəslɪ	adv. 伤害地, 有害地
 injuriousness	10	in'dʒuəriəs	n. injurious（有害的, 致伤的）的变形
 injury	2	'indʒәri	n. 伤害, 侮辱	[医] 伤, 损伤
 injury time	2	ˈindʒəri taim	n. （足球）受伤延长赛时
 injustice	4	in'dʒʌstis	n. 不公平, 非正义的行为	[法] 不公正, 不公平, 权利侵害
-injustices	10	ɪnˈdʒʌstɪsiz	n. 不公平( injustice的复数形式 ); 非正义; 待…不公正; 冤枉
+injustices	4	ɪnˈdʒʌstɪsiz	n. 不公平( injustice的复数形式 ); 非正义; 待…不公正; 冤枉
 ink	4	iŋk	n. 墨水, 墨汁	vt. 涂墨水于, 签署, 加墨水
 ink bottle	4	iŋk ˈbɔtl	n. 墨水瓶，墨水壶
 ink out	4		用墨水涂去
@@ -4454,7 +4454,7 @@ ink-wash	10	'ɪŋkw'ɒʃ	adj. 用稀释墨水画的
 ink-well	10	'ɪŋkw'el	油墨缸
 inkblot	9	'iŋkblɒt	n. 墨水斑点
 inkbottle	10	'iŋk,bɔtl	n. 墨水瓶
-inked	8		vt. 墨水涂染（ink的过去式）
+inked	4		vt. 墨水涂染（ink的过去式）	n. 墨水, 墨汁	vt. 涂墨水于, 签署, 加墨水
 inker	10	'iŋkә	n. 油墨轮, 墨棒, 印字机
 inkfish	10	'iŋkfiʃ	n. 乌贼, 墨鱼
 inkhorn	10	'iŋkhɒ:n	n. 墨水瓶
@@ -4463,17 +4463,17 @@ inkiyo	10	'iŋkiәj	<日>n.&. adj.=inkyo
 inkle	10	'iŋkl	n. 亚麻有色织带
 inkless	10	'iŋklis	a. 无墨水的, 无墨汁的	[计] 无墨的
 inkling	6	'iŋkliŋ	n. 暗示, 微微觉得
-inklings	10	ˈɪŋklɪŋz	n. 想法, 暗示, 迹象( inkling的复数形式 )
+inklings	6	ˈɪŋklɪŋz	n. 想法, 暗示, 迹象( inkling的复数形式 )
 inkosi	10	iŋ'kәjsi	n. (非洲东南部祖鲁人的)酋长,首领,老爷
 inkpad	10	'iŋkpæd	n. 打印台, 印泥
 inkpot	9	'iŋkpɒt	n. 墨水壶
-inks	10	iŋks	n. 墨水, 油墨( ink的名词复数 )
+inks	4	iŋks	n. 墨水, 油墨( ink的名词复数 )
 inkslinger	10	'iŋksliŋә	n. 耍笔杆子的人
 inkstand	10	'iŋkstænd	n. 墨水台
 inkstands	10	'ɪŋkstænd	n. 墨水瓶；墨水台（等于inkwell）
 inkstone	10	'iŋkstәun	n. 砚
 inkwell	8	'iŋkwel	n. 墨水池
-inkwells	10	ˈinkwelz	n. 墨水池( inkwell的复数形式 )
+inkwells	8	ˈinkwelz	n. 墨水池( inkwell的复数形式 )	n. 墨水池
 inkwriter	10	'iŋk,raitә(r)	n. 印字机	[计] 印字机
 inky	7	'iŋki	a. 墨水的, 给墨水弄污的, 漆黑的
 inkyo	10	'iŋkiәj	<日>n.引退,隐居,引退者,隐居者
@@ -4491,7 +4491,7 @@ inlay	8	'inlei	vt. 嵌入, 镶嵌, 装帧	n. 镶嵌物, 镶嵌工艺, 镶补
 inleak	10	'inli:k	n. 漏入,渗入
 inleakage	10	'inli:kidʒ	n. 渗入, 透入
 inlet	6	'inlet	n. 进口, 插入物	[化] 入口; 进口; 投料口; 供料口
-inlets	10	'ɪnlets	n. 水湾( inlet的复数形式 ); 小湾; 进口; 入口	v. 水湾( inlet的第三人称单数 ); 小湾; 进口; 入口
+inlets	6	'ɪnlets	n. 水湾( inlet的复数形式 ); 小湾; 进口; 入口	v. 水湾( inlet的第三人称单数 ); 小湾; 进口; 入口
 inletting	10	ˈinletɪŋ	v. 水湾( inlet的现在分词 ); 小湾; 进口; 入口
 inlier	10	'inlaiә	n. 内座层
 inlimine	10	in'limәni	[拉](=at the outset)开始时
@@ -4500,7 +4500,7 @@ inlook	10	'inluk	n. 内心省察, 向内看
 inly	10	'inli	adv. 在内, 在心中, 衷心地
 inman	9		n. (Inman)人名；(英)英曼
 inmate	4	'inmeit	n. 同住者, 被收容者	[法] 内部的, 接近中心的, 内在的
-inmates	10	ˈinmeits	n. 囚犯( inmate的复数形式 )
+inmates	4	ˈinmeits	n. 囚犯( inmate的复数形式 )	n. 同住者, 被收容者	[法] 内部的, 接近中心的, 内在的
 inmeats	10	'inmi:ts	[英方]动物内部可食用部分
 inmesh	10	in'meʃ	v. (=enmesh)使...陷入,使...绊住
 inmeshed	10	ɪn'meʃ	vt. 使…陷入；使…绊住（等于enmesh）
@@ -4530,7 +4530,7 @@ innermost	7	'inәmәust	a. 内心的, 秘密的, 最深处的
 innersole	10	'inәsәjl	n. 鞋内底, 鞋垫
 innerspring	10	'inәspriŋ	a. 内装弹簧的
 innervate	9	i'nә:veit	vt. 使受神经支配, 使神经分布于
-innervating	10	ˈinə:veitɪŋ	v. 使受神经支配, 促使（器官、肌肉等的）活动( innervate的现在分词 )
+innervating	9	ˈinə:veitɪŋ	v. 使受神经支配, 促使（器官、肌肉等的）活动( innervate的现在分词 )
 innervation	8	.inә'veiʃәn	n. 神经分布, 神经支配, 运动感觉	[医] 神经支配, 神经分布
 innerve	10	i'nә:v	v. 刺激神经, 鼓舞,使活跃
 innes	7		英尼斯（人名）
@@ -4540,14 +4540,14 @@ innings	5		n. 局, 回合, 盘, 一局, 当权期间
 innis	10	'inis	河口岛
 innit	10	'ɪnɪt	int. 是不是；对不对
 innkeeper	7	'inki:pә(r)	n. 小旅馆老板, 客栈老板
-innkeepers	10	ˈinˌki:pəz	n. 旅店老板, 客栈掌柜( innkeeper的复数形式 )
+innkeepers	7	ˈinˌki:pəz	n. 旅店老板, 客栈掌柜( innkeeper的复数形式 )
 innocalation	10	inɔkә'leiʃәn	人工晶体的成核
 innocence	4	'inәsәns	n. 无罪, 无知, 天真无邪	[法] 无罪, 无罪的人, 清白无辜者
 innocency	10	'inәsnsi	n. 无罪, 洁白
 innocent	3	'inәsәnt	a. 无罪的, 不懂事的, 无知的	n. 天真的人, 笨蛋
 innocent-looking	10	'ɪnəsntl'ʊkɪŋ	adj. 看上去无恶意的; 看上去无害的
 innocently	6		adv. 纯洁地；无罪地
-innocents	10	'ɪnəsnts	n. 无辜者（尤指天真无邪的孩子）( innocent的复数形式 )
+innocents	3	'ɪnəsnts	n. 无辜者（尤指天真无邪的孩子）( innocent的复数形式 )
 innocuity	10	.inә'kju:iti	n. 无害, 无伤大雅的言行
 innocuous	6	i'nɒkjuәs	a. 无害的, 无伤大雅的	[医] 无害的, 良性的
 innocuously	9		adv. 无害地；无毒地
@@ -4556,17 +4556,17 @@ innominate	10	i'nɒminit	a. 无名的, 匿名的	[医] 无名的
 innominatum	10	i,nɔmi'neitәm	髋骨, 无名骨
 innotate	10	i'nәuteit	(=innotatus)无斑的
 innovate	7	'inәuveit	vi. 改革, 创新
-innovated	10	ˈɪnəˌveɪtid	v. 改革, 创新( innovate的过去式和过去分词 ); 引入（新事物、思想或方法）,
-innovates	10	ˈɪnəˌveɪts	v. 改革, 创新( innovate的第三人称单数 ); 引入（新事物、思想或方法）,
-innovating	9	ˈɪnəˌveɪtɪŋ	v. 改革, 创新( innovate的现在分词 ); 引入（新事物、思想或方法）,
+innovated	7	ˈɪnəˌveɪtid	v. 改革, 创新( innovate的过去式和过去分词 ); 引入（新事物、思想或方法）,
+innovates	7	ˈɪnəˌveɪts	v. 改革, 创新( innovate的第三人称单数 ); 引入（新事物、思想或方法）,
+innovating	7	ˈɪnəˌveɪtɪŋ	v. 改革, 创新( innovate的现在分词 ); 引入（新事物、思想或方法）,
 innovation	3	.inәu'veiʃәn	n. 改革, 创新	[法] 创新, 改革, 刷新
 innovationist	10	ɪnə'veɪʃənɪst	n. 主张革新者, 改革派
-innovations	10	ɪnə'veɪʃnz	n. 改革( innovation的复数形式 ); 新观念; 新事物; 新设施
+innovations	3	ɪnə'veɪʃnz	n. 改革( innovation的复数形式 ); 新观念; 新事物; 新设施
 innovative	4	'inәjveitiv	a. 革新的, 创新的, 富有革新精神的
 innovatively	9	'inəuveitivli	adv. 创新地
 innovativeness	9		创新性
 innovator	6	'inәuveitә	n. 改革者, 创新者
-innovators	10	ˈɪnəveɪtə(r)	n. 改革者( innovator的复数形式 ); 刷新者
+innovators	6	ˈɪnəveɪtə(r)	n. 改革者( innovator的复数形式 ); 刷新者
 innovatory	7	'inәuveitәri	a. 革新的
 innoxious	10	i'nɒkʃәs	a. 无害的, 无毒的	[医] 无害的
 innsbruck	9	'inzbruk	因斯布鲁克[奥地利西部城市]
@@ -4594,8 +4594,8 @@ inoceramus	10	,inəu'serəməs	n. 蛣蛤, 迭瓦蛤属（inoceramu复数）
 inocula	10	i'nɔkjulә	n. 接种物	[医] 接种物
 inoculant	9	i'nɔkjulәnt	[机] 接种剂
 inoculate	7	i'nɒkjuleit	vt. 接种, 嫁接	[医] 接种
-inoculated	9	ɪˈnɔkjəˌleɪtid	v. 给…做预防注射( inoculate的过去式和过去分词 )
-inoculates	10	ɪˈnɔkjəˌleɪts	n. 给…做预防注射( inoculate的名词复数 )	v. 给…做预防注射( inoculate的第三人称单数 )
+inoculated	7	ɪˈnɔkjəˌleɪtid	v. 给…做预防注射( inoculate的过去式和过去分词 )
+inoculates	7	ɪˈnɔkjəˌleɪts	n. 给…做预防注射( inoculate的名词复数 )	v. 给…做预防注射( inoculate的第三人称单数 )
 inoculation	7	i.nɒkju'leiʃәn	n. 灌输, 接种	[化] 接种
 inoculator	10	i'nɔkjjleitә(r)	n. 接种者, 注射者	[医] 接种员, 接种器
 inoculum	9	i'nɒkjulәm	n. 接种体	[化] 接种物; 培养液
@@ -4628,7 +4628,7 @@ inordinate	7	i'nɒ:dinәt	a. 过度的, 紊乱的, 过分的
 inordinately	7		adv. 紊乱地, 不规则地, 无限制地, 过分地, 无节制地, 放纵地, 过度地
 inorfil	10	'inɔ:fil	无机纤维
 inorganic	7	.inɒ:'gænik	a. 无机的, 无生物的, 非自然形成的	[医] 无机的
-inorganics	10	,inɔ:'^æniks	无机物
+inorganics	7	,inɔ:'^æniks	无机物
 inorganizable	10	in'ɔ:^әnaizәbl	a. 无法组织的, 不能组织的,缺乏组织
 inorganization	10	in,ɔ:^әnai'zeiʃәn	n. 缺乏组织, 无组织状态, 无组织	[计] 无机的
 inorganized	10	in'ɔ:^әnaizd	a. 无组织的,缺乏组织的
@@ -4661,11 +4661,11 @@ inpouring	10	'inpɔ:riŋ	n. 注入, 倾入	a. 注入的, 倾入的
 input	3	'input	n. 输入, 输入电路	vt. 输入	[计] 输入
 input field	3		输入栏
 input program	3	ˈinput ˈprəuɡræm	输入程序
-inputted	10	ˈinputid	v. 把…输入电脑( input的过去式和过去分词 )
+inputted	3	ˈinputid	v. 把…输入电脑( input的过去式和过去分词 )
 inqilab	10	'inki,lɑ:b	n. (印度、巴基斯坦等国的)革命
 inquartation	10	,inkwɔ:'teiʃәn	四分法(炼金)
 inquest	4	'inkwest	n. 审讯, 讯问, 验尸	[医] 验尸
-inquests	10	ˈɪnˌkwests	n. <律>审讯, 审理( inquest的复数形式 )
+inquests	4	ˈɪnˌkwests	n. <律>审讯, 审理( inquest的复数形式 )
 inquiet	10	in'kwaiәt	a. 不安的, 焦急的
 inquietness	10	ɪnk'waɪətnəs	n. 不安, 焦急
 inquietude	10	in'kwaiәtju:d	n. 不安, 焦虑, 不安定
@@ -4675,11 +4675,11 @@ inquire about	4		询问,了解,打听
 inquire after	4		问候
 inquire for	4		要买, 要见
 inquire into	4		调查...
-inquired	10	inˈkwaiəd	v. 打听, 询问( inquire的过去式和过去分词 )
+inquired	4	inˈkwaiəd	v. 打听, 询问( inquire的过去式和过去分词 )
 inquirer	7	in'kwaiәrә	n. 询问者, 探究者, 调查者	[经] 询价者
-inquires	10	inˈkwaiəz	v. 打听, 询问( inquire的第三人称单数 )
-inquiries	8	inˈkwaiəriz	n. 调查( inquiry的名词复数 ); 疑问; 探究; 打听
-inquiring	7	in'kwaiәriŋ	a. 询问的, 打听的, 爱追根究底的
+inquires	4	inˈkwaiəz	v. 打听, 询问( inquire的第三人称单数 )
+inquiries	3	inˈkwaiəriz	n. 调查( inquiry的名词复数 ); 疑问; 探究; 打听
+inquiring	4	in'kwaiәriŋ	a. 询问的, 打听的, 爱追根究底的
 inquiringly	9		adv. 探询地；好奇地
 inquiry	3	in'kwaiәri	n. 质询, 探索, 调查, 询盘	[计] 询问; 查询
 inquiry agent	3	inˈkwaiəri ˈeidʒənt	调查代理人
@@ -4687,13 +4687,13 @@ inquisite	10	in'kwizit	v. 审讯, 调查
 inquisition	7	.inkwi'ziʃәn	n. 调查, 探究, 审理, 宗教裁判所	[医] 调查, 审查
 inquisitional	10	.inkwi'ziʃәnl	a. 调查的, 宗教裁判所的
 inquisitionist	10	,inkwi'ziʃәnist	n. (=inquisitor)审讯者, 检查官
-inquisitions	10	ˌɪnkwɪˈzɪʃənz	n. <正>调查, 审讯( inquisition的复数形式 )
+inquisitions	7	ˌɪnkwɪˈzɪʃənz	n. <正>调查, 审讯( inquisition的复数形式 )
 inquisitive	6	in'kwizәtiv	a. 好问的, 想知道的, 好追根究底的
 inquisitively	9	ɪn'kwɪzətɪvlɪ	adv. 过分好奇地; 好问地
 inquisitiveness	8	ɪn'kwɪzətɪvnəs	好奇, 求知欲
 inquisitor	7	in'kwizitә	n. 询问者, 审问者, 检察官	[法] 审问官, 调查官, 宗教裁判官
 inquisitorial	9	in.kwizi'tɒ:riәl	a. 询问者的, 严格审问的, 好询问的	[法] 审问官的, 调查官的, 有关审问的
-inquisitors	10	inˈkwizitəz	n. 询问者( inquisitor的复数形式 ); 检察官; 审理者; （尤指天主教对异教徒的）审判者
+inquisitors	7	inˈkwizitəz	n. 询问者( inquisitor的复数形式 ); 检察官; 审理者; （尤指天主教对异教徒的）审判者
 inquisitress	10	in'kwizitris	n. 女审讯者, 女检查官
 inquorate	10	ɪnˈkwɔ:rət	a. 不构成法定人数的
 inr	10	'ɪnər	abbr. impact noise rating 碰撞噪声级别; impact noise ratio 碰撞噪声比率; int
@@ -4729,12 +4729,12 @@ inscience	10	in'saiәns	n. 无知
 inscient	10	'inʃiәnt	a. 不知道的,无知的
 inscribable	10	in'skraibәbl	a. 可刻的, 可雕的, 可题写的
 inscribe	5	in'skraib	vt. 登记, 铭记于, 题写, 雕刻	[电] 书写
-inscribed	7	in'skraibd	a. 内切的；记名的；有铭刻的
-inscribes	10	ɪnˈskraɪbz	v. 写, 刻( inscribe的第三人称单数 )
+inscribed	5	in'skraibd	a. 内切的；记名的；有铭刻的
+inscribes	5	ɪnˈskraɪbz	v. 写, 刻( inscribe的第三人称单数 )
 inscript	10	'inskript. in'skript	n. 碑铭；题字
 inscription	5	in'skripʃәn	n. 题字, 碑铭	[医] 划, 药量记载
 inscriptionless	10	in'skripʃәnlis	a. 无碑铭的,无题字的
-inscriptions	10	ɪnsk'rɪpʃnz	n. （作者）题词( inscription的复数形式 ); 献词; 碑文; 证劵持有人的登记
+inscriptions	5	ɪnsk'rɪpʃnz	n. （作者）题词( inscription的复数形式 ); 献词; 碑文; 证劵持有人的登记
 inscriptive	10	in'skriptiv	a. 铭文的, 题铭的
 inscroll	10	in'skrәul	vt. 载入卷册
 inscrolled	10	ɪn'skrəʊl	vt. 把……载入卷册
@@ -4756,7 +4756,7 @@ insectary	10	'insektәri	n. 昆虫饲养所, 饲养之昆虫
 insected	10	'ɪnsekt	n. 昆虫；虫；任何节肢动物[参较 arachnid]	a. 虫的；对付虫子的；卑劣的
 insecticidal	9	in,sekti'saidәl	a. 杀虫的, 杀虫剂的
 insecticide	6	in'sektisaid	n. 杀虫剂	[化] 杀虫剂
-insecticides	10	ɪn'sektɪsaɪdz	n. 杀虫剂( insecticide的复数形式 )
+insecticides	6	ɪn'sektɪsaɪdz	n. 杀虫剂( insecticide的复数形式 )
 insecticin	10	'insektisin	昆虫杀菌素
 insectifuge	10	in'sektifju:dʒ	n. 驱虫剂	[医] 驱昆虫剂
 insectile	9	in'sektail	a. 昆虫的, 似昆虫的,由昆虫组成的
@@ -4764,22 +4764,22 @@ insection	10	in'sekʃәn	n. 齿纹；切开, 切口
 insectival	10	,in'sek'taivәl,-'sekti-	a. 昆虫的, 似昆虫的
 insectivize	10	in'sektivaiz	v. 施行强暴统治使(人民)沦为奴役
 insectivore	9	in'sektivɒ:	n. 食虫动物
-insectivores	10	ɪnsek'tɪvrz	食虫类
+insectivores	9	ɪnsek'tɪvrz	食虫类
 insectivorous	9	.insek'tivәrәs	a. 食虫的, 食虫动植物的	[医] 食虫的
 insectochorous	10	,insektә'kɔ:rәs	昆虫传布的
 insectocution	10	in,sektә'kju:ʃәn	通电杀虫
 insectofungicide	10	,insektә'fʌndʒisaid	杀虫灭菌剂
 insectology	10	.insek'tɒlәdʒi	n. 昆虫学	[医] 昆虫学
 insectoverdin	10	in'sektәvә:din	虫绿素
-insects	8		n. 昆虫；昆虫类, 昆虫纲（insect的复数形式）
+insects	3		n. 昆虫；昆虫类, 昆虫纲（insect的复数形式）
 insectual	10	in'sektjjәl	a. 昆虫似的, 小虫子似的
 insecure	5	.insi'kjuә	a. 不安全的, 不牢靠的, 不坚固的, 不稳定的
 insecurely	9		adv. 不安全地；不可靠地
-insecurities	10	ˌɪnsɪˈkjʊərɪtɪz	n. 不安全( insecurity的名词复数 ); 不牢靠; 局促不安; 无把握
+insecurities	5	ˌɪnsɪˈkjʊərɪtɪz	n. 不安全( insecurity的名词复数 ); 不牢靠; 局促不安; 无把握
 insecurity	5	.insi'kjuәrәti	n. 不安全, 不安全感	[医] 不安全感, 无保障
 inseminate	8	in'semineit	vt. 播种, 栽植, 使受胎
-inseminates	10	inˈsemineits	n. 使受精, 使怀孕( inseminate的名词复数 )	v. 使受精, 使怀孕( inseminate的第三人称单数 )
-inseminating	10	inˈsemineitɪŋ	v. 使受精, 使怀孕( inseminate的现在分词 )
+inseminates	8	inˈsemineits	n. 使受精, 使怀孕( inseminate的名词复数 )	v. 使受精, 使怀孕( inseminate的第三人称单数 )
+inseminating	8	inˈsemineitɪŋ	v. 使受精, 使怀孕( inseminate的现在分词 )
 insemination	7	in.semi'neiʃәn	n. 播种, 受胎, 授精	[医] 授精
 insensate	9	in'senseit	a. 无感觉的, 迟钝的, 无生命的, 无情的
 insensibility	9	in.sensә'biliti	n. 无感觉, 不在乎, 不关心	[化] 不灵敏性
@@ -4795,7 +4795,7 @@ inseparable	6	in'sepәrәbl	a. 不能分的	[化] 不可分的
 inseparably	8	in'sepәrәbli	adv. 不能分离地, 不可分地
 inseparate	10	in'sepәrit	a. 不分开的, 不分离的, 相连的
 insert	3	in'sә:t	n. 插入物	vt. 插入, 把(人造卫星)射入(轨道), 添写	vi. 附着	[计] 插入
-inserted	8	in'sә:tid	a. 插入的；嵌入的；著生的；附着的
+inserted	3	in'sә:tid	a. 插入的；嵌入的；著生的；附着的
 inserter	10	in'sә:tә	插入物, 插件, 隔板
 insertio	10	in'sә:ʃә	着(生)点, 附着
 insertion	5	in'sә:ʃәn	n. 插入, 刊载, 插入物	[计] 插入
@@ -4803,8 +4803,8 @@ insertional	10	ɪn'sɜ:ʃənəl	a. insertion（插入；嵌入）的变形
 inservice	8		a. 在使用中的；在职的
 insessorial	10	.inse'sɒ:riәl	a. 习惯于栖木的, 适合于栖息的
 inset	5	'inset	vt. 嵌入	n. 插入物, 插页, 插图
-insets	10	ˈinˈsets	n. 插入物, 插进( inset的名词复数 )
-insetting	10	'ɪnset	n. 插图, 插页；插入物	vt. 嵌入；插入
+insets	5	ˈinˈsets	n. 插入物, 插进( inset的名词复数 )
+insetting	5	'ɪnset	n. 插图, 插页；插入物	vt. 嵌入；插入
 inseverable	10	in'sevәrәbl	a. 不可切断的, 不可分离的
 inshallah	10	in'ʃɑ:iɑ:	int. <阿拉伯>但凭天意, 听天由命,印沙安拉
 insheathe	10	in'ʃi:ð	vt.把…插入鞘内,把…放入套中(亦作insheath)
@@ -4820,7 +4820,7 @@ inside of	1		在...之内
 inside track	2		内圈跑道, 有利地位
 insider	4	'in'saidә	n. 内部的人, 权威人士, 知道内情的人	[经] 熟悉内情者
 insider information	4	ɪnˈsaɪdə ˌɪnfəˈmeiʃən	内幕消息
-insiders	10	ɪnˈsaɪdəz	n. （组织等）内部的人, 知情人( insider的复数形式 )
+insiders	4	ɪnˈsaɪdəz	n. （组织等）内部的人, 知情人( insider的复数形式 )
 insidious	6	in'sidiәs	a. 隐伏的, 阴险的, 狡猾的	[医] 隐袭的
 insidiously	8		adv. 阴险, 狡诈, (疾病)不知不觉之间加剧, 伺机陷害, 毒而诱人, 隐袭, 隐匿
 insidiousness	10	ɪn'sɪdɪəsnəs	n. 潜伏, 阴险; 隐袭性
@@ -4838,11 +4838,11 @@ insincerely	9	,insin'siəli	adv. 不诚实地, 无诚意地
 insincerity	8	.insin'seriti	n. 不诚实, 无诚意, 伪善	[经] 不诚实
 insinkability	10	,insinkә'biliti	不沉性
 insinuate	6	in'sinjueit	vt. 巴结, 暗示, 使滋长	vi. 旁敲侧击
-insinuated	10	ɪnˈsɪnju:ˌeɪtid	v. 暗示( insinuate的过去式和过去分词 ); 巧妙或迂回地潜入; （使）缓慢进入; 慢慢伸入
-insinuates	10	ɪnˈsɪnju:ˌeɪts	n. 暗示( insinuate的名词复数 ); 巧妙或迂回地潜入; （使）缓慢进入; 慢慢伸入	v. 暗示( insinuate的第三人称单数 ); 巧妙或迂回地潜入; （使）缓慢进入; 慢慢伸入
-insinuating	9	in'sinjueitiŋ	a. 曲意巴结的, 暗示的
+insinuated	6	ɪnˈsɪnju:ˌeɪtid	v. 暗示( insinuate的过去式和过去分词 ); 巧妙或迂回地潜入; （使）缓慢进入; 慢慢伸入
+insinuates	6	ɪnˈsɪnju:ˌeɪts	n. 暗示( insinuate的名词复数 ); 巧妙或迂回地潜入; （使）缓慢进入; 慢慢伸入	v. 暗示( insinuate的第三人称单数 ); 巧妙或迂回地潜入; （使）缓慢进入; 慢慢伸入
+insinuating	6	in'sinjueitiŋ	a. 曲意巴结的, 暗示的
 insinuation	7	in.sinju'eiʃәn	n. 暗示, 暗讽	[法] 暗指, 暗示, 暗讽
-insinuations	10	ɪnsɪnjʊ'eɪʃ(ə)n	n. 暗示；暗讽；间接的讽刺
+insinuations	7	ɪnsɪnjʊ'eɪʃ(ə)n	n. 暗示；暗讽；间接的讽刺
 insinuative	10	in'sinjueitiv	a. 巧妙巴结的, 讽刺的, 暗示的
 insipid	7	in'sipid	a. 乏味的, 清淡的, 难吃的	[医] 无味的
 insipidity	10	.insi'piditi	n. 无味, 清淡, 无生气
@@ -4854,13 +4854,13 @@ insist	2	in'sist	v. 坚持, 坚决主张, 强调
 insist on	2		坚持, 坚决要求
 insist upon	2		坚持(做)..., 坚决要求(做)...
 insistance	10	ɪn'sɪstəns	n. 坚持；坚决主张；坚决要求；强调	[网络] 反复强调；持守信仰
-insisted	10	inˈsistid	v. 坚决宣称, 坚持认为( insist的过去式和过去分词 ); 坚决要求
+insisted	2	inˈsistid	v. 坚决宣称, 坚持认为( insist的过去式和过去分词 ); 坚决要求
 insistence	4	in'sistәns	n. 坚持, 坚决主张
 insistency	10	in'sistәnsi	n. 强迫, 坚决要求
 insistent	5	in'sistәnt	a. 坚持的, 迫切的
 insistently	7	ɪn'sɪstəntlɪ	adv. 坚持地, 强求地
-insisting	10	inˈsistɪŋ	v. 坚决宣称, 坚持认为( insist的现在分词 ); 坚决要求
-insists	10	inˈsists	v. 坚决宣称, 坚持认为( insist的第三人称单数 ); 坚决要求
+insisting	2	inˈsistɪŋ	v. 坚决宣称, 坚持认为( insist的现在分词 ); 坚决要求
+insists	2	inˈsists	v. 坚决宣称, 坚持认为( insist的第三人称单数 ); 坚决要求
 insition	10	in'siʃәn	移入物, 接种物, 添加物
 insititious	10	,insi'tiʃәs	a. (字句等)插入的
 insnare	10	in'sneә	v. 落于陷阱, 诱入圈套
@@ -4870,14 +4870,14 @@ insociable	10	in'sәuʃәbl	a. 不爱社交的, 不友善的
 insofar	5	.insәu'fɑ:	adv. 在...的范围
 insofar as	5		在...的限度内, 在...的范围内, 到如此程度
 insolate	8	'insәleit	vt. 使曝晒
-insolated	10	ˈɪnsəʊˌleɪtid	v. 暴晒（以漂白等）( insolate的过去式和过去分词 )
-insolating	10	ˈɪnsəʊˌleɪtɪŋ	v. 暴晒（以漂白等）( insolate的现在分词 )
+insolated	8	ˈɪnsəʊˌleɪtid	v. 暴晒（以漂白等）( insolate的过去式和过去分词 )
+insolating	8	ˈɪnsəʊˌleɪtɪŋ	v. 暴晒（以漂白等）( insolate的现在分词 )
 insolation	9	.insә'leiʃәn	n. 日晒, 日光浴, 中暑	[医] 日射病, 中暑, 日光浴
 insole	8	'insәul	n. 鞋内底, 鞋垫
 insolence	8	'insәlәns	n. 傲慢, 无耻, 傲慢态度	[法] 无礼, 蛮横, 侮辱性言行
 insolent	7	'insәlәnt	n. 侮慢无礼的人	a. 粗野的, 无礼的, 侮慢的
 insolently	9		adv. 粗鲁地；无礼地；自傲地
-insoles	10	ɪn'səʊlz	n. 鞋内底, 鞋垫( insole的复数形式 )
+insoles	8	ɪn'səʊlz	n. 鞋内底, 鞋垫( insole的复数形式 )
 insolilith	10	in'sɔlәliθ	日晒风化砾石
 insolubility	10	in.sɒlju'biliti	n. 不溶解性, 不能解决	[化] 不溶性; 不溶解性
 insolubilization	10	ɪnsɒljʊbɪlaɪ'zeɪʃn	不溶解
@@ -4887,7 +4887,7 @@ insolvency	5	in'sɒlvәnsi	n. 无力偿还, 破产	[经] 破产, 无力偿付, �
 insolvent	7	in'sɒlvәnt	a. 无力偿还的, 破产的	n. 无力偿还者, 破产者
 insomnia	6	in'sɒmniә	n. 失眠症	[医] 失眠[症]
 insomniac	8	in'sɒmniæk	n. 失眠症患者	[医] 失眠患者
-insomniacs	10	inˈsɔmniæks	n. 失眠症患者( insomniac的复数形式 )
+insomniacs	8	inˈsɔmniæks	n. 失眠症患者( insomniac的复数形式 )
 insomnious	10	in'sɔmniәs	a. 失眠的, 患失眠症的
 insomnolence	10	in'sɔmnәlәns	失眠
 insomuch	10	,insәu'mʌtʃ	adv. 到这样的程度, 如此地, 因为, 由于
@@ -4900,20 +4900,20 @@ insoul	10	in'sәul	vt.赋予灵魂
 insp	5		abbr. 情报、消息、来源、分布的期刊（Information News Sources Profiles）
 inspan	10	in'spæn	vt. 套轭于, 套牛马于车	vi. 把牛套系于车
 inspect	4	in'spekt	vt. 检查, 检阅, 检验	vi. 检查
-inspected	10	inˈspektid	v. 检查, 检验( inspect的过去式和过去分词 ); 视察
-inspecting	10	inˈspektɪŋ	v. 检查, 检验( inspect的现在分词 ); 视察
+inspected	4	inˈspektid	v. 检查, 检验( inspect的过去式和过去分词 ); 视察
+inspecting	4	inˈspektɪŋ	v. 检查, 检验( inspect的现在分词 ); 视察
 inspection	3	in'spekʃәn	n. 检验, 检查, 视察	[医] 检查, 视察, 监督, 望诊
 inspection and repair	3		un. 检修
-inspections	10	ɪnˈspekʃənz	n. 检查( inspection的复数形式 ); 检验; 视察; 检阅
+inspections	3	ɪnˈspekʃənz	n. 检查( inspection的复数形式 ); 检验; 视察; 检阅
 inspective	10	in'spektiv	a. 检查的,视察的,留神的,注意的
 inspector	3	in'spektә	n. 检查员, 巡视员	[化] 检查员
 inspectoral	10	in'spektәrәl	a. 检查员的
 inspectorate	5	in'spektәrit	[法] 检查员, 检查员的管辖区域, 视察团
-inspectorates	10	inˈspektərits	n. 视察人员（总称）, 视察团( inspectorate的复数形式 )
-inspectors	10	ɪnˈspektəz	n. 检查员( inspector的复数形式 ); （英国公共汽车或火车上的）查票员; （警察）巡官; 检阅官
+inspectorates	5	inˈspektərits	n. 视察人员（总称）, 视察团( inspectorate的复数形式 )
+inspectors	3	ɪnˈspektəz	n. 检查员( inspector的复数形式 ); （英国公共汽车或火车上的）查票员; （警察）巡官; 检阅官
 inspectorship	10	in'spektәʃip	n. 检查员的职务和地位	[法] 检查员的职位
 inspectress	10	in'spektris	n. 女检查员,(负责检查旅馆女服务员工作的)女监督
-inspects	10	inˈspekts	v. 检查, 检验( inspect的第三人称单数 ); 视察
+inspects	4	inˈspekts	v. 检查, 检验( inspect的第三人称单数 ); 视察
 inspergation	10	,inspә:'^eiʃәn	撒粉法, 扑粉法
 insphere	10	in'sfiә	vt.使成球形, 包围
 insphered	10	ɪn'sfɪə	使成球形	包围
@@ -4923,24 +4923,24 @@ inspiration	4	.inspә'reiʃәn	n. 灵感, 鼓舞人心的人或物, 妙计, 吸�
 inspirational	6	.inspә'reiʃәnәl	a. 凭灵感的, 鼓舞人心的, 神感的
 inspirationally	10	,inspə'reiʃənəli	adv. insplrational（给予灵感的）的变形
 inspirationist	10	,inspә'reiʃәnist	n. 灵感论者,神感论者
-inspirations	10	ˌɪnspəˈreiʃənz	n. 灵感( inspiration的复数形式 ); 鼓舞人心的人[事物]; 启发灵感的人（或事物）; <口>突然想出的好主意
+inspirations	4	ˌɪnspəˈreiʃənz	n. 灵感( inspiration的复数形式 ); 鼓舞人心的人[事物]; 启发灵感的人（或事物）; <口>突然想出的好主意
 inspirator	10	'inspәreitә	n. 吸入器, 喷注器	[医] 吸入器
 inspiratory	9	in'spairәtәri	a. 吸气的, 吸入的	[医] 吸入的, 吸气的
 inspire	3	in'spaiә	vt. 使感动, 激发, 启示, 吸入, 鼓舞, 产生, 使生灵感	vi. 吸入, 赋予灵感
 inspire with	3		激励
-inspired	5	in'spaiәd	a. 得到灵感的, 有灵感的, 官方授意的
+inspired	3	in'spaiәd	a. 得到灵感的, 有灵感的, 官方授意的
 inspirer	9	ɪns'paɪrɚ	n. 启发灵感、鼓舞（或激励）人心的人
-inspires	10	inˈspaiəz	v. 鼓舞( inspire的第三人称单数 ); 激励; 赋予某人灵感; 启迪
-inspiring	5	in'spaiәriŋ	a. 鼓舞人心的
+inspires	3	inˈspaiəz	v. 鼓舞( inspire的第三人称单数 ); 激励; 赋予某人灵感; 启迪
+inspiring	3	in'spaiәriŋ	a. 鼓舞人心的
 inspiringly	10	inˊspaiәriŋli	adv. 鼓舞地;启发地
 inspirit	10	in'spirit	vt. 激励, 使振奋
 inspirited	10	inˈspiritid	v. 激励( inspirit的过去式和过去分词 )
-inspirits	10	inˈspirits	v. 激励( inspirit的第三人称单数 )
+inspirits	10	inˈspirits	v. 激励( inspirit的第三人称单数 )	vt. 激励, 使振奋
 inspissate	10	in'spiseit	vt. 使浓缩, 使变浓	a. 浓厚的, 强烈的
 inspissated	10	'ɪnspɪseɪtɪd	v. 浓缩( inspissate的过去式和过去分词 )
 inspissation	10	.inspi'seiʃәn	n. 浓缩	[医] 蒸浓法, 浓缩法
 inst	9		abbr. 立刻的（instant）；学院（institute）；机构（Institution）
-instabilities	10	ˌɪnstəˈbɪlɪti:z	n. 不稳定, 不稳固( instability的名词复数 )
+instabilities	4	ˌɪnstəˈbɪlɪti:z	n. 不稳定, 不稳固( instability的名词复数 )
 instability	4	.instә'biliti	n. 不安定, 不稳定	[医] 不稳定性
 instable	10	in'steibl	a. 不稳定的；不牢固的
 instal	9		vt. 任命, 使就任, 使就职, 安装, 装置, 设置, 安顿, 安置
@@ -4949,17 +4949,17 @@ install	3	in'stɒ:l	vt. 安装, 安置, 使就职	[计] 安装, 安装程序; DO
 install drive	3		安装驱动程序
 installant	10	in'stɔ:lәnt	n. 任命者
 installation	3	.instә'leiʃәn	n. 安装, 装置, 就职	[医] 结构, 装置, 设立
-installations	10	ɪnstə'leɪʃnz	n. 装置( installation的复数形式 ); 安装; 就职; 军事设施
-installed	8		a. 安装的；已装入的
+installations	3	ɪnstə'leɪʃnz	n. 装置( installation的复数形式 ); 安装; 就职; 军事设施
+installed	3		a. 安装的；已装入的
 installer	7		n. 安装者
 installment	5	in'stɒ:lmәnt	n. 就职, 装设, 分期付款	[经] 分期付款
-installments	10	inˈstɔ:lmənts	n. 部分( installment的复数形式 )
-installs	10	ɪns'tɔ:lz	v. 安装( install的第三人称单数 ); 安顿; 安置; 使…正式就职
+installments	5	inˈstɔ:lmənts	n. 部分( installment的复数形式 )
+installs	3	ɪns'tɔ:lz	v. 安装( install的第三人称单数 ); 安顿; 安置; 使…正式就职
 instalment	5	in'stɒ:lmәnt	n. 就职, 装设, 分期付款
-instalments	10	inˈstɔ:lmənts	n. 一部分( instalment的复数形式 ); 一集; 每一期摊付的款项; 分期付款
+instalments	5	inˈstɔ:lmənts	n. 一部分( instalment的复数形式 ); 一集; 每一期摊付的款项; 分期付款
 instamatic	9	,instә'mætik	[计] 飞机订票
 instance	3	'instәns	n. 建议, 情况, 例子, 场合	vt. 引以为例, 举例说明
-instances	10	ˈinstənsiz	n. 例子, 实例( instance的名词复数 )
+instances	3	ˈinstənsiz	n. 例子, 实例( instance的名词复数 )
 instancy	10	'instәnsi	n. 紧急, 迫切, 瞬间	[法] 紧急, 紧迫, 瞬间
 instant	4	'instәnt	n. 立即, 瞬间	a. 紧急的, 立即的, 即时的
 instant coffee	4	ˈinstənt ˈkɔfi	n. 即溶咖啡
@@ -4969,35 +4969,35 @@ instantaneously	7		adv. 即刻, 立即
 instanter	10	in'stæntә	adv. 即刻, 马上
 instantial	10	in'stænʃәl	a. 实例的 , 提供实例的
 instantiate	8	in'stænʃieit	vt. 例示
-instantiating	10	ɪn'stænʃɪeɪt	vt. 例示, 举例说明
+instantiating	8	ɪn'stænʃɪeɪt	vt. 例示, 举例说明
 instantiation	8	in.stænʃieiʃәn	n. 实例化；例示
 instantize	10	'instәntaiz	vt.把(食品、饮料)预先配制好,使调制快速方便化
 instantly	4	'instәntli	adv. 立即地, 即刻地
 instar	9	'instɑ:	n. 龄(幼虫两次蜕皮间的虫期)	[医] 龄[虫](幼虫两次蜕皮之间)
 instate	9	in'steit	vt. 任命	[法] 授予人职位, 任命, 安置
-instated	10	inˈsteitid	v. 任命, 安置( instate的过去式和过去分词 )
-instating	10	inˈsteitɪŋ	v. 任命, 安置( instate的现在分词 )
+instated	9	inˈsteitid	v. 任命, 安置( instate的过去式和过去分词 )
+instating	9	inˈsteitɪŋ	v. 任命, 安置( instate的现在分词 )
 instauration	10	.instɒ:'reiʃәn	n. 恢复, 复兴, 建立	[医] 机能初现
 instead	1	in'sted	adv. 作为替代, 反而
 instead of	1		代替
 instep	7	'instep	n. 脚背, 背部, 脚背形的东西	[医] 足背, 足弓
-insteps	10	ˈinsteps	n. 脚背, 脚背形的东西( instep的复数形式 )
+insteps	7	ˈinsteps	n. 脚背, 脚背形的东西( instep的复数形式 )
 instigate	6	'instigeit	vt. 教唆, 怂恿, 煽动	[法] 教唆, 煽动, 怂恿
-instigated	10	ˈɪnstɪˌgeɪtid	v. 使（某事物）开始或发生, 鼓动( instigate的过去式和过去分词 )
-instigates	10	ˈɪnstɪˌgeɪts	n. 使（某事物）开始或发生, 鼓动( instigate的名词复数 )	v. 使（某事物）开始或发生, 鼓动( instigate的第三人称单数 )
-instigating	10	ˈɪnstɪˌgeɪtɪŋ	v. 使（某事物）开始或发生, 鼓动( instigate的现在分词 )
+instigated	6	ˈɪnstɪˌgeɪtid	v. 使（某事物）开始或发生, 鼓动( instigate的过去式和过去分词 )
+instigates	6	ˈɪnstɪˌgeɪts	n. 使（某事物）开始或发生, 鼓动( instigate的名词复数 )	v. 使（某事物）开始或发生, 鼓动( instigate的第三人称单数 )
+instigating	6	ˈɪnstɪˌgeɪtɪŋ	v. 使（某事物）开始或发生, 鼓动( instigate的现在分词 )
 instigation	7	.insti'geiʃәn	n. 鼓动, 煽动, 教唆	[法] 主使, 教唆, 煽动
 instigative	10	'instiɡeitiv	a. instigation的变形
 instigator	7	'instigeitә	n. 煽动者	[法] 教唆犯, 教唆者, 煽动
-instigators	10	'ɪnstɪɡeɪtəz	n. 煽动者( instigator的复数形式 )
+instigators	7	'ɪnstɪɡeɪtəz	n. 煽动者( instigator的复数形式 )
 instil	6	in'stil	vt. 滴注, 逐渐灌输, 不断灌输	[医] 滴注
 instill	6	in'stil	vt. 滴注, 慢慢地灌输
 instillation	8	.insti'leiʃәn	n. 慢慢灌输, 滴注法, 滴剂	[医] 滴注法
-instilled	10	ɪns'tɪld	v. <美>逐渐使某人获得（某种可取的品质）, 逐步灌输( instill的过去式和过去分词 )
-instilling	10	ɪns'tɪlɪŋ	v. 逐渐使某人获得（某种可取的品质）, 逐步灌输( instil的现在分词 ); <美>逐渐使某人获得（某种可取的品质）
+instilled	6	ɪns'tɪld	v. <美>逐渐使某人获得（某种可取的品质）, 逐步灌输( instill的过去式和过去分词 )
+instilling	6	ɪns'tɪlɪŋ	v. 逐渐使某人获得（某种可取的品质）, 逐步灌输( instil的现在分词 ); <美>逐渐使某人获得（某种可取的品质）
 instillment	10	ɪns'tɪlmənt	n. 慢慢灌输, 滴入
 instilment	10	inˊstilmәnt	n. 慢慢灌输;滴下
-instils	10	ɪnˈstɪlz	v. 逐渐使某人获得（某种可取的品质）, 逐步灌输( instil的第三人称单数 )
+instils	6	ɪnˈstɪlz	v. 逐渐使某人获得（某种可取的品质）, 逐步灌输( instil的第三人称单数 )
 instinct	3	'instiŋkt	n. 本能, 直觉	a. 充满着的
 instinct with life	3		生气勃勃
 instinctive	5	in'stiŋktiv	a. 本能的, 天生的, 直觉的	[医] 本能的
@@ -5007,7 +5007,7 @@ institia	10	'institiә	条(指全长等宽的条或槽)
 institute	2	'institju:t	n. 学会, 学院, 协会	vt. 创立, 开始, 制定, 任命
 institute to	2		任命
 instituter	10	'ɪnstɪtjuːtə	创立者
-institutes	8		n. 学院（institute的复数）
+institutes	2		n. 学院（institute的复数）	n. 学会, 学院, 协会	vt. 创立, 开始, 制定, 任命
 institution	1	.insti'tju:ʃәn	n. 机构, 惯例, 制度	[医] 机关, 机构, 设施
 institutional	3	.insti'tju:ʃәnәl	a. 制度的, 公共机构的, 学会的	[法] 组织机构的, 制度的, 公共机构的
 institutionalisation	9	'ɪnstɪ,tjʊʃənəlɪ'zeʃən	n. 制度化; 体制化
@@ -5019,7 +5019,7 @@ institutionalize	6	,insti'tju:ʃәnәlaiz	vt. 使制度化, 使成为惯常的�
 institutionalized	6	.insti'tju:ʃәnәlaizd	a. 使成惯例的；有组织的；遭受收容机构所产生的不良影响的
 institutionally	8		adv. institutional的变形
 institutionary	10	,insti'tju:ʃәnәri	学会的, 协会的, 学院的
-institutions	8		n. 体系
+institutions	1		n. 体系
 institutive	10	'ɪnstɪtjuːtɪv	a. 创始的；起创立作用的；与创立有关的; 为习惯(或法律)所认可的; 指导性的
 instore	10	'instɔ:	a. 库存的, 仓库内的；在仓库内进行的
 instreaming	10	in'stri:miŋ	a. 内流的, 涌进的
@@ -5027,31 +5027,31 @@ instroke	10	'instrәuk	排气行程, 压缩行程, 内向冲程
 instru	10	ɪnst'ru:	abbr. instrumentation 使用仪器
 instruct	3	in'strʌkt	vt. 教, 教育, 命令, 通知	[法] 托办, 指导, 指示
 instructer	10	ɪn'strʌkt	vt. 教, 讲授；教导, 指导；训练：；命令；指示；吩咐：	vi. 教课；担任教学工作：
-instructing	10	inˈstrʌktɪŋ	v. 教( instruct的现在分词 ); 通知; 教授; 命令
+instructing	3	inˈstrʌktɪŋ	v. 教( instruct的现在分词 ); 通知; 教授; 命令
 instruction	2	in'strʌkʃәn	n. 指令, 教导, 命令	[计] 指令
 instructional	4	in'strʌkʃәnәl	a. 教学的, 教育的
 instructive	6	in'strʌktiv	a. 有益的, 增进知识的
 instructiveness	10	ɪnst'rʌktɪvnəs	n. 教育, 指导性
 instructor	3	in'strʌktә	n. 教员, 讲师	[法] 指导者, 教员, 讲师
-instructors	8	ɪnst'rʌktəz	n. 指导者, 教师( instructor的名词复数 )
+instructors	3	ɪnst'rʌktəz	n. 指导者, 教师( instructor的名词复数 )
 instructorship	10	in'strʌktәʃip	n. 讲师的职位
 instructress	10	in'strʌktris	n. 女指导者, 女教练, 女教导, 女教员, (美)女讲师
-instructs	10	inˈstrʌkts	v. 教( instruct的第三人称单数 ); 通知; 教授; 命令
+instructs	3	inˈstrʌkts	v. 教( instruct的第三人称单数 ); 通知; 教授; 命令
 instrument	2	'instrumәnt	n. 工具, 手段, 仪器	[化] 仪器
-instrument flying	3	ˈinstrumənt ˈflaɪɪŋ	n. 仪器导航飞行法
-instrument landing	3	ˈinstrumənt ˈlændɪŋ	n. 仪器导航着陆
+instrument flying	2	ˈinstrumənt ˈflaɪɪŋ	n. 仪器导航飞行法
+instrument landing	2	ˈinstrumənt ˈlændɪŋ	n. 仪器导航着陆
 instrumental	4	.instru'mentәl	a. 仪器的, 器具的, 可作为手段的	[医] 器械的
 instrumental conditioning	4	ˌɪnstruˈmentl kənˈdiʃəniŋ	工具性学习，工具性条件反射
 instrumental music	4	ˌɪnstruˈmentl ˈmju:zik	器乐
 instrumentalism	9	,instrj'mentәlizәm,,instrә-	n. [哲]工具主义
 instrumentalist	7	.instru'mentәlist. instrә-	n. 工具主义者；乐器演奏家
-instrumentalists	10	ˈɪnstrʊməntəlɪsts	n. 器乐家, 乐器演奏者( instrumentalist的复数形式 ); <哲>工具主义者
+instrumentalists	7	ˈɪnstrʊməntəlɪsts	n. 器乐家, 乐器演奏者( instrumentalist的复数形式 ); <哲>工具主义者
 instrumentality	8	.instrumen'tæliti	n. 媒介, 手段, 机构	[法] 媒介, 工具, 手段
 instrumentalization	9	'ɪnstrʊ,mɛntəlɪ'zeʃən	工具化
 instrumentally	8		adv. 仪器地；有助益地；用乐器演奏地
 instrumentation	6	.instrumen'teiʃәn	n. 乐器法, 仪器制造学, 仪表化	[医] 器械用法, 器械操作法
 instrumented	9	'instrumentid	a. 装有导航仪器的
-instruments	8		n. 乐器；工具；仪器（instrument的复数）
+instruments	2		n. 乐器；工具；仪器（instrument的复数）
 insuavity	10	'inswæviti	粗暴, 鲁莽
 insubjection	10	,insʌb'dʒekʃәn	不受支配
 insubmersibility	10	,insʌbmәsi'biliti	不沉性
@@ -5078,13 +5078,13 @@ insular	7	'insjulә	a. 岛的, 岛民的, 与世隔绝的, 孤立的, 保守的	
 insularism	10	ˊinsjulәrizәm	n. 岛国根性;褊狭性
 insularity	8	.insju'læriti	n. 岛屿生活状况, 孤立, 岛国性质
 insulate	5	'insjuleit	vt. 使绝缘, 隔离	[医] 绝缘
-insulated	6	'insә.leitәd	a. 隔热的；绝缘的
-insulates	10	ˈinsjuleits	v. 使绝缘( insulate的第三人称单数 ); 使隔离; 使免除（不愉快的经历）; 使免受（不良影响）
-insulating	7		a. 绝缘的；隔热的
+insulated	5	'insә.leitәd	a. 隔热的；绝缘的
+insulates	5	ˈinsjuleits	v. 使绝缘( insulate的第三人称单数 ); 使隔离; 使免除（不愉快的经历）; 使免受（不良影响）
+insulating	5		a. 绝缘的；隔热的
 insulation	5	.insju'leiʃәn. 'insә-	n. 绝缘；隔离, 孤立
 insulative	10	'ɪnsjʊleɪtɪv	a. 绝缘的；隔音的
 insulator	7	'insjuleitә	n. 绝缘体, 从事绝缘工作的工人	[化] 绝缘体; 绝缘器; 绝缘子; 隔离剂
-insulators	10	'ɪnsjʊleɪtəz	n. 绝缘、隔热或隔音等的物质或装置( insulator的复数形式 )
+insulators	7	'ɪnsjʊleɪtəz	n. 绝缘、隔热或隔音等的物质或装置( insulator的复数形式 )
 insulcrete	10	'insjulkri:t	绝缘板
 insulin	5	'insjulin	n. 胰岛素	[化] 胰岛素
 insulinase	10	'insjulineis	胰岛素酶
@@ -5095,9 +5095,9 @@ insullac	10	'insjulæk	绝缘漆
 insulose	10	'insjulәus	具小窝
 insulosity	10	insju'lɔsiti	岛屿度(所占面积百分数)
 insult	4	'insʌlt	n. 侮辱, 无礼, 损害	vt. 损害, 侮辱, 攻击
-insulted	9	inˈsʌltid	v. 侮辱, 冒犯( insult的过去式和过去分词 )
+insulted	4	inˈsʌltid	v. 侮辱, 冒犯( insult的过去式和过去分词 )
 insulter	10	ɪn'sʌltə	n. 无礼的人
-insulting	5	in'sʌltiŋ	a. 侮辱的, 损害人体的
+insulting	4	in'sʌltiŋ	a. 侮辱的, 损害人体的
 insultingly	9	ɪn'sʌltɪŋlɪ	adv. 侮辱地, 无礼地
 insuperability	10	insju:pәrә'bilәti	n. 不能制胜, 不能克服
 insuperable	7	in'sju:pәrәbl	a. 不能制胜的, 不能克服的
@@ -5113,22 +5113,22 @@ insurancer	10	ɪn'ʃʊər(ə)ns	n. 保险；保险业	a. 【体育】(巩固领�
 insurant	10	in'ʃuәrәnt	n. 投保人, 被保险人	[经] 被保险人, 受保人, 投保人
 insure	4	in'ʃuә	vt. 保险, 确保	vi. 投保
 insure against	4		给...保险
-insured	7	in'ʃuәd	n. 被保险人
+insured	4	in'ʃuәd	n. 被保险人
 insurer	4	in'ʃuәrә	n. 保险公司	[法] 保险人, 承保人, 保险公司
-insurers	10	ɪn'ʃʊərəz	n. 承保人, 保险公司( insurer的复数形式 )
-insures	10	inˈʃuəz	v. 保证( insure的第三人称单数 ); 确保; 为…保险; 投保
+insurers	4	ɪn'ʃʊərəz	n. 承保人, 保险公司( insurer的复数形式 )
+insures	4	inˈʃuəz	v. 保证( insure的第三人称单数 ); 确保; 为…保险; 投保
 insurge	10	in'sә:dʒ	汹涌, 澎湃
 insurgence	9	in'sә:dʒәns	n. 谋叛, 暴动
 insurgency	5	in'sә:dʒәnsi	n. 叛乱状态, 发生暴动	[法] 暴动, 起义, 叛乱
 insurgent	5	in'sә:dʒәnt	a. 谋叛的, 起义的, 澎湃的	n. 起义者, 叛乱者
 insurgently	10	ɪn'sɜ:dʒəntlɪ	adv. 造反地, 汹涌地
-insurgents	10	ɪnˈsɜ:dʒənts	n. 起义, 暴动, 造反( insurgent的复数形式 )
-insuring	10	inˈʃuərɪŋ	v. 保证( insure的现在分词 ); 确保; 为…保险; 投保
+insurgents	5	ɪnˈsɜ:dʒənts	n. 起义, 暴动, 造反( insurgent的复数形式 )
+insuring	4	inˈʃuərɪŋ	v. 保证( insure的现在分词 ); 确保; 为…保险; 投保
 insurmountable	6	.insә'mauntәbl	a. 难以克服的, 不能超越的
 insurrection	6	.insә'rekʃәn	n. 起义, 暴动, 反抗	[法] 起义, 叛乱, 暴动
 insurrectionary	9	,insә'rekʃәnәri	a. 起义的, 造反的, 暴动的	n. 起义者, 造反者, 暴动者
 insurrectionist	9		n. 起义者, 造反者, 支持暴动者, 暴动者	[法] 起义者, 叛乱者, 暴乱者
-insurrections	10	ˌɪnsəˈrekʃənz	n. 起义( insurrection的复数形式 ); 暴动; 叛乱; 造反
+insurrections	6	ˌɪnsəˈrekʃənz	n. 起义( insurrection的复数形式 ); 暴动; 叛乱; 造反
 insusceptible	10	.insә'septәbl	a. 不为所动的, 不受影响的
 insusceptibly	10	ɪnsə'septəblɪ	adv. 无感觉地, 不受影响地
 inswept	10	'in,swept	a. 前端狭窄的, 尖端狭窄的
@@ -5144,12 +5144,12 @@ intaglio	9	in'tæliәu	n. 凹雕, 凹雕玉石	vt. 凹雕
 intagliotype	10	in'tɑ:ljәutaip	[刷]凹板法
 intake	4	'inteik	n. 入口, 吸入, 吸入量	[医] 摄取量
 intake valve	4	ˈinteik vælv	进气阀
-intakes	10	'ɪnteɪks	n. 吸入( intake的复数形式 ); （液体等）进入口; （一定时期内）进入或纳入的人数; （采煤）进风巷道
+intakes	4	'ɪnteɪks	n. 吸入( intake的复数形式 ); （液体等）进入口; （一定时期内）进入或纳入的人数; （采煤）进风巷道
 intangibilities	10	in,tænkʒə'biləti	n. 无形；不能把握；不确定
 intangibility	8	in.tændʒә'biliti	n. 不可触知性, 不能把握, 难以理解
 intangible	6	in'tændʒәbl	a. 难以明了的, 无形的	[经] 无形的
 intangibleness	10	in'tændʒəbl	n. intangible（无形的）的变形
-intangibles	7		[法] 无形物
+intangibles	6		[法] 无形物
 intangibly	10	in'tændʒәbli	adv. 不能接触地, 模糊地, 不明白地
 intarometer	10	,intә'rɔmitә	盲孔千分尺
 intarsia	8	in'tɑ:siә	n. 木造镶嵌细工
@@ -5159,7 +5159,7 @@ intectate	10	'intekteit	无覆盖层
 integer	5	'intidʒә	n. 完整的事物, 整体, 整数	[计] 整数, 整型
 integerressine	10	in'tedʒәresi:n	全缘素
 integerrine	10	in'tedʒәri:n	全缘任
-integers	10	'ɪntɪdʒəz	n. 整数( integer的复数形式 )
+integers	5	'ɪntɪdʒəz	n. 整数( integer的复数形式 )	n. 完整的事物, 整体, 整数	[计] 整数, 整型
 integral	4	'intigrәl	n. 整体, 积分, 整数	a. 固有的, 整体的, 整数的, 积分的	[计] 积分
 integral part	4	ˈintiɡrəl pɑ:t	主要的部分，整数部分，积分部分
 integrality	10	.inti'græliti	n. 完整性
@@ -5167,9 +5167,9 @@ integrally	8	ɪn'teɡrəlɪ	adv. 完整地, 固有地
 integrant	10	'intigrәnt	a. 构成整体的, 组成的, 不可分割的	n. 构成要素
 integrate	3	'intigreit	vt. 综合, 使完整, 使成整体	vi. 成一体	a. 完整的, 完全的
 integrate with	3		使与...结合
-integrated	4	'intәgreitid	a. 综合的, 完整的, 互相协调的	[法] 成为整体的, 综合的, 统筹的
-integrates	10	ˈintiɡreits	v. 使一体化( integrate的第三人称单数 ); 使整合; 使完整; 使结合成为整体
-integrating	8		v. 整合；积分；集成化（integrate的ing形式）
+integrated	3	'intәgreitid	a. 综合的, 完整的, 互相协调的	[法] 成为整体的, 综合的, 统筹的
+integrates	3	ˈintiɡreits	v. 使一体化( integrate的第三人称单数 ); 使整合; 使完整; 使结合成为整体
+integrating	3		v. 整合；积分；集成化（integrate的ing形式）
 integration	3	.inti'greiʃәn	n. 综合, 与环境协调的行为, 集成	[化] 集成; 整合
 integrationist	8	,inti'^reiʃәnist	n. <主美>主张取消种族隔离的人
 integrative	6	'intigreitiv	a. 综合的, 一体化的
@@ -5187,7 +5187,7 @@ intellect	5	'intәlekt	n. 智力, 出众的才华, 知识分子	[医] 智力, �
 intellected	10	'ɪntəlekt	n. 智力；理解力；领悟力；智能；思维能力；获取知识能力
 intellection	10	.intә'lekʃәn	n. 思维作用, 思考, 观念
 intellective	10	.intә'lektiv	a. 智能的, 智力的, 有理解的
-intellects	10	'ɪntəlekts	n. 智力( intellect的复数形式 ); 理解力; 才智非凡的人; 知识分子
+intellects	5	'ɪntəlekts	n. 智力( intellect的复数形式 ); 理解力; 才智非凡的人; 知识分子
 intellectual	3	.intә'lektʃuәl	n. 有知识者, 知识分子, 凭理智做事者	a. 智力的, 用脑力的, 聪明的
 intellectualise	10	,intә'lektjjәlaiz,-tʃjә-	v. <主英>=intellectualize
 intellectualism	8	,intә'lektjjәlizәm,-tʃjә-	n. 智力活动, 唯理智论
@@ -5195,9 +5195,9 @@ intellectualist	10	,intә'lektjjәlist,-tʃjә-	n. 过度强调智力活动的�
 intellectuality	10	,inti,lektju'æliti	n. 智力, 理智性
 intellectualization	9	ɪntɪlektjʊəlaɪzeɪnʃ	理智化
 intellectualize	8	.intә'lektʃuәlaiz	vt. 赋于理智
-intellectualized	9		[计] 智能化的
+intellectualized	8		[计] 智能化的
 intellectually	5		adv. 智力上；知性上；理智地
-intellectuals	10	ɪntə'lektʃʊəlz	n. 知识分子( intellectual的复数形式 ); 脑力劳动者; 有极高智力的人; 凭理智（而非感情）办事的人
+intellectuals	3	ɪntə'lektʃʊəlz	n. 知识分子( intellectual的复数形式 ); 脑力劳动者; 有极高智力的人; 凭理智（而非感情）办事的人
 intelligence	2	in'telidʒәns	n. 智力, 情报, 信息	[医] 智力
 intelligence activity	2	inˈtelidʒəns ækˈtiviti	情报活动
 intelligence agency	2		情报机构
@@ -5221,16 +5221,16 @@ intemerated	10	in'temərit; -reit	a. 未经侵犯的；未被玷污的；纯洁�
 intemperance	9	in'tempәrәns	n. 不节制, 过度, 酗酒	[医] 无节制(一般指酗酒)
 intemperate	8	in'tempәrit	a. 不节制的, 不温和的, 饮酒过度的
 intend	1	in'tend	vt. 计划, 打算, 意思是	[法] 想要, 打算, 意旨
-intend doing	4		打算(做)..., 想要(做)...
+intend doing	1		打算(做)..., 想要(做)...
 intend for	1		旨在成为…,打算使…成为,是为…而设计的
 intend to	1		打算(做)..., 想要(做)...
 intendance	10	in'tendәns	n. 监督, 行政管理部门, 管理	[经] 管理, 监督, 经理部
 intendancy	10	in'tendәnsi	n. 监督官之职, 监督团
 intendant	9	in'tendәnt	n. 监督官, 地方行政长官	[经] 管理员, 监督机
-intended	5	in'tendid	a. 有意的, 故意的	n. 未婚夫(妻)
-intending	10	in'tendiŋ	a. 未来的；预计中的
+intended	1	in'tendid	a. 有意的, 故意的	n. 未婚夫(妻)
+intending	1	in'tendiŋ	a. 未来的；预计中的
 intendment	10	in'tendmәnt	n. 本意, 原意	[法] 含义, 意旨
-intends	10	inˈtendz	v. 意欲( intend的第三人称单数 ); 打算; 打算使; 意指
+intends	1	inˈtendz	v. 意欲( intend的第三人称单数 ); 打算; 打算使; 意指
 intenerate	10	in'tenәreit	vt.使变软,软化
 intenerated	10	inˈtenəreitid	v. 使变软, 软化( intenerate的过去式和过去分词 )
 intenerating	10	inˈtenəreitɪŋ	v. 使变软, 软化( intenerate的现在分词 )
@@ -5240,15 +5240,15 @@ intensely	5	ɪn'tenslɪ	adv. 强烈地; 极度; 剧烈地
 intenseness	10	in'tensnis	n. 剧烈; 紧张; 热情
 intensicon	10	in'tensikәn	增强光电导摄象管, 增强硅靶视象管
 intensification	6	in,tensifi'keiʃәn	n. 增强, 强化	[医] 强化[作用], 增强
-intensified	7	inˈtensifaid	v. （使）增强, （使）加剧( intensify的过去式和过去分词 )
+intensified	4	inˈtensifaid	v. （使）增强, （使）加剧( intensify的过去式和过去分词 )
 intensifier	9	in'tensifaiә	n. 加强者(物), 增强剂	[医] 增强器
-intensifiers	10	ɪn'tensɪfaɪəz	n. 使更激烈之物, 增强剂( intensifier的复数形式 )
-intensifies	10	inˈtensifaiz	n. （使）增强, （使）加剧( intensify的名词复数 )	v. （使）增强, （使）加剧( intensify的第三人称单数 )
+intensifiers	9	ɪn'tensɪfaɪəz	n. 使更激烈之物, 增强剂( intensifier的复数形式 )
+intensifies	4	inˈtensifaiz	n. （使）增强, （使）加剧( intensify的名词复数 )	v. （使）增强, （使）加剧( intensify的第三人称单数 )
 intensify	4	in'tensifai	vt. 加强	vi. 强化
-intensifying	8		v. 加强；加紧, 加剧；增强（intensify的现在分词）
+intensifying	4		v. 加强；加紧, 加剧；增强（intensify的现在分词）
 intension	10	in'teʃәn	n. 强度, 内涵
 intensional	8	in'tenʃənəl	a. 内涵的；紧张的
-intensities	10	inˈtensitiz	n. 强烈( intensity的复数形式 ); （感情的）强烈程度; 强度; 烈度
+intensities	3	inˈtensitiz	n. 强烈( intensity的复数形式 ); （感情的）强烈程度; 强度; 烈度
 intensity	3	in'tensәti	n. 强烈, 紧张, 强度	[计] 强度; 亮度
 intensive	3	in'tensiv	a. 加强的, 内涵的, 集中的	n. 加强器
 intensive care	3	inˈtensiv kɛə	n. 重病特别护理
@@ -5262,10 +5262,10 @@ intentional	5	in'tenʃәnәl	a. 故意的, 与目的有关的	[法] 故意的, �
 intentionality	7	ɪnˌtenʃə'nælɪtɪ	意向性
 intentionally	5		adv. 故意地, 有意地
 intentioned	8	in'tenʃәnd	a. 有...企图的, 出于...意向的
-intentions	10	inˈtenʃənz	n. 意图( intention的复数形式 ); 意向; 目的; 打算
+intentions	2	inˈtenʃənz	n. 意图( intention的复数形式 ); 意向; 目的; 打算
 intently	5	in'tentli	adv. 一心一意地, 心无旁物地, 专心地
 intentness	10	in'tentnis	n. 热心, 一心一意, 心无旁物
-intents	10	inˈtents	n. 意图( intent的复数形式 ); 意向; 几乎完全; 差不多等于
+intents	3	inˈtents	n. 意图( intent的复数形式 ); 意向; 几乎完全; 差不多等于
 inter	6	in'tә:	vt. 埋葬	prep. 在中间
 inter-city	10	ɪn'tərs'ɪtɪ	adj. （指高速运输）市际间的，（尤指）直达的	n. 市际交通服务
 inter-cultural	10	ɪnˈtɜ: ˈkʌltʃərəl	跨文化
@@ -5281,16 +5281,16 @@ interaccelerator	10	,intәæk'selәreitә	中间加速器
 interact	4	.intәr'ækt	vi. 互相影响, 交互作用	n. 幕间剧, 幕间休息
 interact with	4	ˌɪntərˈækt wið	与…相互作用，与…相互影响; 与…相互配合
 interactant	10	,intәr'æktәnt	n. 反应物
-interacted	10	ˌɪntərˈæktid	v. 相互作用[影响], 互相配合( interact的过去式和过去分词 ); 交流; 沟通; 合作
-interacting	7		[计] 相互制约
+interacted	4	ˌɪntərˈæktid	v. 相互作用[影响], 互相配合( interact的过去式和过去分词 ); 交流; 沟通; 合作
+interacting	4		[计] 相互制约
 interaction	3	.intәr'ækʃәn	n. 交互作用, 交感	[计] 交互作用
 interactional	8		[计] 交互的, 会话的
 interactionism	8	ɪntə'rækʃnɪzəm	互动论
 interactionist	8		相互作用者
-interactions	10	ɪntə'rækʃnz	n. 一起活动( interaction的复数形式 ); 合作; 互相影响; 互动
+interactions	3	ɪntə'rækʃnz	n. 一起活动( interaction的复数形式 ); 合作; 互相影响; 互动
 interactive	4	,intәr'æktiv	a. 相互作用的, 相互影响的	[计] 交互, 人机对话的
 interactively	8		adv. 交互式地；互勤地
-interacts	10	ˌɪntərˈækts	v. 相互作用[影响], 互相配合( interact的第三人称单数 ); 交流; 沟通; 合作
+interacts	4	ˌɪntərˈækts	v. 相互作用[影响], 互相配合( interact的第三人称单数 ); 交流; 沟通; 合作
 interadaptation	10	,intәrædæp'teiʃәn	相互适应(顺应)
 interagency	6	ˌɪntər'eɪdʒənsɪ	跨部门的
 interallied	10	,intәr'ælaid	a. 盟军之间的
@@ -5323,41 +5323,41 @@ interbreed	8	.intә'bri:d	v. (使)异种交配, (使)混种, (使)杂种繁殖
 interbus	10	'intәbʌs	联络[旁路]母线
 intercalary	10	in'tә:kәlәri	a. 闰的, 插入中间的, 被夹于中间的	[医] 插入的, 间介的
 intercalate	9	in'tә:kәleit	vt. 放置闰日(月等), 插入
-intercalated	10	ɪntɜ:kə'leɪtɪd	a. 夹层的	v. 设置（闰日、闰月等）, 插入( intercalate的过去式和过去分词 )
-intercalating	10	inˈtə:kəleitɪŋ	v. 设置（闰日、闰月等）, 插入( intercalate的现在分词 )
+intercalated	9	ɪntɜ:kə'leɪtɪd	a. 夹层的	v. 设置（闰日、闰月等）, 插入( intercalate的过去式和过去分词 )
+intercalating	9	inˈtə:kəleitɪŋ	v. 设置（闰日、闰月等）, 插入( intercalate的现在分词 )
 intercalation	10	in.tә:kә'leiʃәn	n. 设置闰日(月等), 插入	[化] 插层反应; 嵌入
 intercalibration	10	,intә,kæli'breiʃәn	相互校准
 intercapillary	10	,intәkә'pilәri	毛细管之间的
 intercardinal	10	'intә'kɑ:dinәl	n. 罗盘上的(方位)点间的点	a. 位于两主要点之间的
 intercarpellary	10	,intә'kɑ:pәlәri	在心皮间的
 intercede	7	.intә'si:d	vi. 说情, 调解	[法] 代为求情, 从中调停
-interceded	10	ˌɪntəˈsi:did	v. 斡旋, 调解( intercede的过去式和过去分词 ); 说情
+interceded	7	ˌɪntəˈsi:did	v. 斡旋, 调解( intercede的过去式和过去分词 ); 说情
 interceder	10	ɪntɜ:'si:də	n. 调解者, 仲裁者
-intercedes	10	ˌɪntəˈsi:dz	v. 斡旋, 调解( intercede的第三人称单数 ); 说情
-interceding	10	ˌɪntəˈsi:dɪŋ	v. 斡旋, 调解( intercede的现在分词 ); 说情
+intercedes	7	ˌɪntəˈsi:dz	v. 斡旋, 调解( intercede的第三人称单数 ); 说情
+interceding	7	ˌɪntəˈsi:dɪŋ	v. 斡旋, 调解( intercede的现在分词 ); 说情
 intercellular	8	.intә'seljulә	a. 在细胞间的	[医] 细胞间的
 intercensal	10	,intә'sensәl	a. 两次人口普查之间的
 intercentral	10	,intә'sentrәl	中心间的
 intercentrum	10	ɪntə'sentrəm	间椎体
 intercept	5	.intә'sept	n. 截取, 妨碍, 截距	vt. 拦截, 阻止, 截取
-intercepted	8	ˌɪntəˈseptid	v. 拦截( intercept的过去式和过去分词 ); 截住; 截击; 拦阻
+intercepted	5	ˌɪntəˈseptid	v. 拦截( intercept的过去式和过去分词 ); 截住; 截击; 拦阻
 intercepter	10	ɪntɜ:'septə	扼流板
 interception	5	,intә(:)'sepʃәn	n. 拦截, 截断, 截住, 截取, 截击, 窃听, 侦听, 雷达侦察	[计] 截取, 窃听
 interceptive	10	.intә'septiv	a. 截断的, 妨碍的
 interceptor	7	.intә'septә	n. 阻止的人, 妨碍者, 拦截战斗机	[法] 窃听器, 截取者, 障碍物
-interceptors	10	intəˈseptəz	n. 拦截机( interceptor的复数形式 )
-intercepts	10	ˌɪntəˈsepts	n. （数学）截距( intercept的名词复数 )	v. 拦截( intercept的第三人称单数 ); 截住; 截击; 拦阻
+interceptors	7	intəˈseptəz	n. 拦截机( interceptor的复数形式 )
+intercepts	5	ˌɪntəˈsepts	n. （数学）截距( intercept的名词复数 )	v. 拦截( intercept的第三人称单数 ); 截住; 截击; 拦阻
 intercession	7	.intә'seʃәn	n. 仲裁, 调解, 说情	[法] 仲裁, 调解, 说情
-intercessions	10	ˌɪntəˈseʃənz	n. 求情( intercession的复数形式 ); 说情; 调停; 斡旋
+intercessions	7	ˌɪntəˈseʃənz	n. 求情( intercession的复数形式 ); 说情; 调停; 斡旋
 intercessor	9	.intә'sesә	n. 仲裁者, 调解人	[法] 调解人, 说情者, 从中调解者
 intercessory	8	.intә'sesәri	a. 仲裁的, 调解的
 interchange	5	.intә'tʃeindʒ	n. 立体交叉道, 互换	vt. 交换, 互换	vi. 交替发生
 interchangeability	9	,intә(:),tʃeindʒә'biliti	n. 可交换性, 互换性, 可交替性	[计] 互换性; 可交换性
 interchangeable	6	.intә'tʃeindʒәbl	a. 可互换的	[化] 可互换的
 interchangeably	7		adv. 可交换地, 可交替地, 可互换地
-interchanged	10	ˌɪntəˈtʃeɪndʒd	v. （指两人等）交换事物, 互换( interchange的过去式和过去分词 ); 使两人或两物相互易位; （使某事物）交替变
+interchanged	5	ˌɪntəˈtʃeɪndʒd	v. （指两人等）交换事物, 互换( interchange的过去式和过去分词 ); 使两人或两物相互易位; （使某事物）交替变
 interchanger	10	'intә,tʃeindʒә	换热器
-interchanges	10	ˌɪntəˈtʃeɪndʒz	n. （思想、信息等的）交换( interchange的名词复数 ); （进出高速公路的）互通式立交; 立体交叉道	v. （指两人等）交换事物, 互换( interchange的第三人称单数 ); 使两人或两物相互易位; （使某事物）交替变化
+interchanges	5	ˌɪntəˈtʃeɪndʒz	n. （思想、信息等的）交换( interchange的名词复数 ); （进出高速公路的）互通式立交; 立体交叉道	v. （指两人等）交换事物, 互换( interchange的第三人称单数 ); 使两人或两物相互易位; （使某事物）交替变化
 interchapter	10	intә(:)'tʃæptә	插入的章节
 interchromomere	10	,intә(:)'krәumәmiә	染色粒间部分(染色线的一个非基因区[段])
 interchromosomal	10	,intәkrәu'mɔsɔmæl	染色体间的
@@ -5387,7 +5387,7 @@ intercommunion	10	.intәkә'mju:njәn	n. 相互交往, 互相来往, 交流, 各
 intercommunity	10	.intәkә'mju:nәti	n. 共同性, 共有	[法] 共有, 共通性
 intercompare	10	,intәkәm'peә	vt.对...作相互比较
 intercomparison	10	ɪntɜ:rkʌm'pærɪsən	相互比较
-intercoms	10	'ɪntəkɒmz	n. 内部通话系统( intercom的复数形式 )
+intercoms	6	'ɪntəkɒmz	n. 内部通话系统( intercom的复数形式 )
 intercondenser	10	,intә(:)kәn'densә	中间电容器
 interconnect	7	.intәkә'nekt	vt. 使互相连接
 interconnected	7	,intəkə'nektid	v. 互相连接, 互相联系( interconnect的过去式和过去分词)
@@ -5396,7 +5396,7 @@ interconnecting	8		[计] 转接的, 转换的
 interconnection	7	.intәkә'nekʃәn	n. 互相连络	[计] 互连
 interconnectivity	9		n. 相互连结性；网络连接；互联性
 interconnector	10	ɪntəkə'nektə	中继馈（电）线, 内部连线; 内连线
-interconnects	10	ˌɪntəkəˈnekts	v. 互相连接, 互相联系( interconnect的第三人称单数 )
+interconnects	7	ˌɪntəkəˈnekts	v. 互相连接, 互相联系( interconnect的第三人称单数 )
 interconsistency	10	,intәkәn'sistәnsi	相容, 一致, 无矛盾
 interconsonantal	10	,intә,kɔnsә'næntәl	辅音间的
 intercontinental	7	,intә,kɔnti'nentl	a. 大陆间的, 洲际的
@@ -5437,12 +5437,12 @@ interdependency	8		[计] 相关性, 相依性
 interdependent	6	.intәdi'pendәnt	a. 相互依赖的, 相互依存的
 interdependently	10	ɪntədɪ'pendəntlɪ	adv. 相互依赖地，相互依存地
 interdict	8	.intә'dikt	vt. 禁止, 封锁, 停止, 制止	n. 禁令, 禁止
-interdicted	10	ˌɪntəˈdɪktid	v. 禁止（行动）( interdict的过去式和过去分词 ); 禁用; 限制
-interdicting	10	ˌɪntəˈdɪktɪŋ	v. 禁止（行动）( interdict的现在分词 ); 禁用; 限制
+interdicted	8	ˌɪntəˈdɪktid	v. 禁止（行动）( interdict的过去式和过去分词 ); 禁用; 限制
+interdicting	8	ˌɪntəˈdɪktɪŋ	v. 禁止（行动）( interdict的现在分词 ); 禁用; 限制
 interdiction	7	.intә'dikʃәn	n. 禁止, 停止, 阻断	[医] 禁止
 interdictive	10	,intiv	a. interdiction的变形
 interdictory	10	.intә'diktәri	a. 禁止的, 停止的, 禁令的	[法] 禁止的, 停止的, 禁令的
-interdicts	10	ˌɪntəˈdɪkts	n. 正式禁止( interdict的名词复数 ); 禁令; （罗马天主教）停止（某人）教权的禁令; 停止某地参加圣事活动	v. 禁止（行动）( interdict的第三人称单数 ); 禁用; 限制
+interdicts	8	ˌɪntəˈdɪkts	n. 正式禁止( interdict的名词复数 ); 禁令; （罗马天主教）停止（某人）教权的禁令; 停止某地参加圣事活动	v. 禁止（行动）( interdict的第三人称单数 ); 禁用; 限制
 interdiffuse	10	,intәdi'fju:z	v. (使)互相扩散
 interdigitate	10	,intә(:)'didʒiteit	vi. (两手的手指)交错对插	[医] 并指(趾), 犬牙交错
 interdigitated	10	ɪntɜ:r'dɪdʒɪteɪtɪd	v. （如双手十指叉握似地）相间错杂，互相交叉( interdigitate的过去式和过去分词 )
@@ -5459,16 +5459,16 @@ interest	1	'intrist	n. 兴趣, 嗜好, 利息, 利益, 爱好, 趣味, 势力	vt
 interest expense	2	ˈintrist iksˈpens	利息费用
 interest in	1	ˈintrist in	对…有兴趣
 interest-free	10	'intristfri:	a. 无息的	[法] 无息的, 免息的
-interested	2	'intristid	a. 感兴趣的	[法] 有利害关系的, 有股份的, 偏私的
-interested in	2	ˈɪntrɪstɪd in	对…感兴趣
+interested	1	'intristid	a. 感兴趣的	[法] 有利害关系的, 有股份的, 偏私的
+interested in	1	ˈɪntrɪstɪd in	对…感兴趣
 interestedly	9	'ɪntrəstɪdlɪ	adv. 抱持兴趣地
 interesting	2	'intristiŋ	a. 有趣的
 interestingly	4	'intristiŋli	adv. 有趣地
-interests	10	ˈintrists	n. 兴趣( interest的名词复数 ); 利益; 利息; 关注
+interests	1	ˈintrists	n. 兴趣( interest的名词复数 ); 利益; 利息; 关注
 interethnic	10	,intə'reθnik	a. 不同种族间的
 interface	3	'intәfeis	n. 分界面, 接触面, 界面	[计] 接口, 界面
-interfaced	10	'intә:feist	a. 界面的；界面上的
-interfaces	10	ˈintəfeisiz	n. 界面( interface的复数形式 ); <计>接口（连接两装置的电路
+interfaced	3	'intә:feist	a. 界面的；界面上的
+interfaces	3	ˈintəfeisiz	n. 界面( interface的复数形式 ); <计>接口（连接两装置的电路
 interfacial	9	.intә'feiʃәl	a. 界面的	[医] 界面的
 interfacing	8	'intәfeisiŋ	[计] 接口技术, 连接, 接合, 相邻的, 相关的
 interfaith	7	'intә(:),feiθ	a. 不同宗教信仰者(间)的,不同宗教团体(间)的
@@ -5477,13 +5477,13 @@ interfere	3	.intә'fiә	vi. 妨碍, 冲突, 干涉, 抵触	[医] 干扰, 干涉,
 interfere between	3		介入,在…之间调停
 interfere in	3		干预,干涉,介入
 interfere with	3		干涉,干扰,妨碍
-interfered	10	ˌɪntəˈfiəd	v. 干预( interfere的过去式和过去分词 ); 调停; 妨碍; 干涉
+interfered	3	ˌɪntəˈfiəd	v. 干预( interfere的过去式和过去分词 ); 调停; 妨碍; 干涉
 interference	4	.intә'fiәrәns	n. 冲突, 干涉	[计] 干扰
-interferences	10	ɪntə'fɪərənsɪz	n. 干涉( interference的复数形式 ); 介入; 阻碍; 干扰
+interferences	4	ɪntə'fɪərənsɪz	n. 干涉( interference的复数形式 ); 介入; 阻碍; 干扰
 interferent	10	,intә'fiәrәnt	干扰物
 interferential	10	intәfiә'renʃәl	a. 干涉的, 干扰的
-interferes	10	ˌɪntəˈfiəz	v. 干预( interfere的第三人称单数 ); 调停; 妨碍; 干涉
-interfering	8	,intә'fiәriŋ	a. 干涉的, 多管闲事的
+interferes	3	ˌɪntəˈfiəz	v. 干预( interfere的第三人称单数 ); 调停; 妨碍; 干涉
+interfering	3	,intә'fiәriŋ	a. 干涉的, 多管闲事的
 interferograph	10	,intә'fiәrә^rɑ:f	干涉图记录仪
 interferoid	10	,intә'fiәrɔid	类干扰素
 interferometer	7	.intәfә'rɒmitә	n. 干涉仪	[化] 干涉仪
@@ -5540,19 +5540,19 @@ interiority	10	in,tiәri'ɔ:riti	在内部、内在化或私人化的性质或�
 interiorization	10	ɪntɪərɪəraɪzeɪ'ʃən	内部化
 interiorize	9	in'tiәriә,raiz	vt. 使看法深入内心
 interiorly	9	in'tiәriәli	adv. 在内部, 在国内, 在内地
-interiors	10	inˈtiəriəz	n. 内部( interior的复数形式 ); 里面; 内地; （国家的）内政
+interiors	3	inˈtiəriəz	n. 内部( interior的复数形式 ); 里面; 内地; （国家的）内政
 interisland	10	,intәr'ailәnd	a. 岛与岛之间的,岛际的
 interjacency	10	,intә'dʒeisәnsi	n. 在中间,位于中间
 interjacent	10	,intә(:)'dʒeisәnt	a. 处在中间的
 interjaculate	10	,intә(:)'dʒækjuleit	vt.呈弧形射出
 interject	6	.intә'dʒekt	vt. 插嘴, 突然插入
-interjected	10	ˌɪntəˈdʒektid	a. 插入的, 居间的, 补入的	v. （突然）插入, 插话( interject的过去式和过去分词 ); 打断
-interjecting	10	ˌɪntəˈdʒektɪŋ	v. （突然）插入, 插话( interject的现在分词 ); 打断
+interjected	6	ˌɪntəˈdʒektid	a. 插入的, 居间的, 补入的	v. （突然）插入, 插话( interject的过去式和过去分词 ); 打断
+interjecting	6	ˌɪntəˈdʒektɪŋ	v. （突然）插入, 插话( interject的现在分词 ); 打断
 interjection	7	.intә'dʒekʃәn	n. 感叹词, 插入语
 interjectional	10	.intә'dʒekʃәnәl	a. 感叹的, 感叹词的	[医] 插入的, 居间的
-interjections	10	ɪntəd'ʒekʃnz	n. 叹词, 感叹词( interjection的复数形式 )
+interjections	7	ɪntəd'ʒekʃnz	n. 叹词, 感叹词( interjection的复数形式 )
 interjectory	10	.intә'dʒektәri	a. 感叹的, 感叹词的
-interjects	10	ˌɪntəˈdʒekts	v. （突然）插入, 插话( interject的第三人称单数 ); 打断
+interjects	6	ˌɪntəˈdʒekts	v. （突然）插入, 插话( interject的第三人称单数 ); 打断
 interjoist	10	ɪntəd'ʒɔɪst	搁栅空当
 interknit	10	,intә'nit	v. 使交缠,(使)互相联系
 interknot	10	,intә'nɔt	vt.把…结在一起,打结把…连在一起
@@ -5577,8 +5577,8 @@ interlay	10	.intә'lei	vt. 插入中间, 在...上镶嵌
 interlayer	10	'intә(:),leiә	n. 夹层, 隔层, 间层, 界层	[化] 夹层; 中间层
 interleaf	10	'intәli:f	n. 空白纸, 衬纸
 interleave	9	.intә'li:v	vt. 插入(纸)	[计] 交错
-interleaved	10	ɪntə'lɪvd	a. 交叉存取的, 隔行扫描的	v. 插入纸( interleave的过去式和过去分词 )
-interleaves	10	'ɪntəli:vz	n. 插入的空白纸, 插页( interleaf的名词复数 )
+interleaved	9	ɪntə'lɪvd	a. 交叉存取的, 隔行扫描的	v. 插入纸( interleave的过去式和过去分词 )
+interleaves	9	'ɪntəli:vz	n. 插入的空白纸, 插页( interleaf的名词复数 )
 interleukin	9		[化] 白介素
 interlibrary	9	,intә'laibrәri	a. (图书馆)馆际的
 interlight	10	,intә(:)'lait	使间歇地点燃
@@ -5591,49 +5591,49 @@ interlined	10	ˌintə(:)ˈlaind	v. 插写进去, 印刷于行间, 写在行间( 
 interlinguistics	10	,intәliŋ'^wistiks	n. 语际语言学
 interlining	10	.intә'lainiŋ	n. 内衬, 夹层	[化] 夹层; 中间层
 interlink	7	.intә'liŋk	vt. 把...互相连结	n. 连环
-interlinked	8		a. 互连的
-interlinks	10	ˌintə(:)ˈliŋks	v. 连结( interlink的第三人称单数 )
+interlinked	7		a. 互连的
+interlinks	7	ˌintə(:)ˈliŋks	v. 连结( interlink的第三人称单数 )
 interlocal	10	.intә'lәukәl	a. 地区间的
 interlock	7	.intә'lɒk	v. (使)连结, (使)连锁	n. 连锁, 连结	[计] 相关; 互锁
-interlocked	9	ˌɪntəˈlɔkt	v. <计>互锁设备( interlock的过去式和过去分词 ); 双螺纹针织品
+interlocked	7	ˌɪntəˈlɔkt	v. <计>互锁设备( interlock的过去式和过去分词 ); 双螺纹针织品
 interlocker	10	,intә(:)'lɔkә	连锁装置, 连续者, 联锁器, 联锁握柄
 interlocking	6	.intә'lɒkiŋ	a. 连锁的	[化] 咬合; 咬合作用
-interlocks	10	,intә(:)'lɔks	联动装置
+interlocks	7	,intә(:)'lɔks	联动装置
 interlocution	10	.intәlәu'kju:ʃәn	n. 对话, 会谈
 interlocutor	7	.intә'lɒkjutә	n. 对话者, 谈话者
-interlocutors	10	ˌɪntəˈlɔkjətəz	n. <正>参加谈话的人( interlocutor的复数形式 )
+interlocutors	7	ˌɪntəˈlɔkjətəz	n. <正>参加谈话的人( interlocutor的复数形式 )
 interlocutory	8	.intә'lɒkjutәri	a. 对话的, 插话的, 中间的	[法] 对话的, 临时的, 非最后的
 interlocutress	10	,intә'lɔkjjtris	n. 女对话者, 女谈话者, 女问话者
 interlope	8	,intә(:)'lәup	vi. 闯入, 干涉, 无执照营业	[法] 侵占他人权益, 无执照营业
-interloped	10	,ɪntə'ləʊp	vi. 闯入；干涉；[法] 侵占他人权益
+interloped	8	,ɪntə'ləʊp	vi. 闯入；干涉；[法] 侵占他人权益
 interloper	7	'intәlәjpә(r)	n. 闯入者, 好事者, 无执照营业者	[经] 无执照营业者, 私商
-interlopers	10	ˈintələupəz	n. 闯入者( interloper的复数形式 ); 干涉他人事务者
-interlopes	10	,ɪntə'ləʊp	vi. 闯入；干涉；[法] 侵占他人权益
-interloping	10	,ɪntə'ləʊp	vi. 闯入；干涉；[法] 侵占他人权益
+interlopers	7	ˈintələupəz	n. 闯入者( interloper的复数形式 ); 干涉他人事务者
+interlopes	8	,ɪntə'ləʊp	vi. 闯入；干涉；[法] 侵占他人权益
+interloping	8	,ɪntə'ləʊp	vi. 闯入；干涉；[法] 侵占他人权益
 interlucation	10	,intә(:)lju:'keiʃәn	透光阀, 受光阀
 interlude	6	'intәlu:d	n. 幕间, 幕间时间, 插曲, 穿插, 过场	[计] 插算; 中间程序
 interluded	10	'ɪntəl(j)uːd	n. 插曲；穿插；幕间节目；[数] 插算	vt. 使中断	vi. 插入
 interluder	10	'ɪntəl(j)uːd	n. 穿插；间歇；穿插事件；插曲；幕间(或穿插的)表演；幕间(或穿插的)节目；幕间幽默短剧	vi. 插入；介入	vt. (用插曲、幕间节目等)使中断
-interludes	10	ˈɪntəˌlu:dz	n. （戏剧、电影等的）中间休息( interlude的复数形式 ); 幕间休息; 两事件的时间; 某事过程中发生的事件或片段
+interludes	6	ˈɪntəˌlu:dz	n. （戏剧、电影等的）中间休息( interlude的复数形式 ); 幕间休息; 两事件的时间; 某事过程中发生的事件或片段
 interlunar	10	.intә'lu:nә	a. 无月期间的
 interlunation	10	,intә(:)lju:'neiʃәn	无月期间, 黑暗时间
 intermarriage	7	.intә'mæridʒ	n. 异族结婚, 近亲结婚	[医] 血族婚姻, 异种结婚
-intermarried	10	ˌɪntəˈmæri:d	v. 不同种族[国家、教派]间的通婚( intermarry的过去式和过去分词 ); 近族通婚, 近亲结婚
-intermarries	10	ˌɪntəˈmæri:z	v. 不同种族[国家、教派]间的通婚( intermarry的第三人称单数 ); 近族通婚, 近亲结婚
+intermarried	8	ˌɪntəˈmæri:d	v. 不同种族[国家、教派]间的通婚( intermarry的过去式和过去分词 ); 近族通婚, 近亲结婚
+intermarries	8	ˌɪntəˈmæri:z	v. 不同种族[国家、教派]间的通婚( intermarry的第三人称单数 ); 近族通婚, 近亲结婚
 intermarry	8	.intә'mæri	vi. 通婚, 近亲结婚
-intermarrying	10	ˌɪntəˈmæri:ɪŋ	v. 不同种族[国家、教派]间的通婚( intermarry的现在分词 ); 近族通婚, 近亲结婚
+intermarrying	8	ˌɪntəˈmæri:ɪŋ	v. 不同种族[国家、教派]间的通婚( intermarry的现在分词 ); 近族通婚, 近亲结婚
 intermass	10	'intә(:)mæs	衬料
 intermaxillary	10	,intә(:)mæk'silәri	下颚间片的
 intermeddle	10	.intә'medl	vi. 干涉, 管闲事
 intermedia	10	,intә(:)'mi:diә	媒介物
 intermediacy	10	,intә(:)'midiәsi	中间性
 intermedial	10	,intә'mi:diәl	a. 中间的	n. 媒介
-intermediaries	10	,ɪntɚ'midɪ,ɛri	n. 中间人, 调解人( intermediary的名词复数 )
+intermediaries	5	,ɪntɚ'midɪ,ɛri	n. 中间人, 调解人( intermediary的名词复数 )
 intermediary	5	.intә'mi:diәri	n. 仲裁者, 调解者, 媒介物, 中间人	a. 中间的, 媒介的
 intermediate	4	.intә'mi:diәt	n. 中间物, 调停者, 中级	a. 中间的, 中级的	vi. 起媒介作用	[计] 中级
 intermediate school	4		中学预科;高小
 intermediately	10	ɪntə'mi:dɪətlɪ	adv. 在中间
-intermediates	10	ˌɪntər'mi:dɪəts	n. 中级学生( intermediate的复数形式 ); 调解人, 中间人
+intermediates	4	ˌɪntər'mi:dɪəts	n. 中级学生( intermediate的复数形式 ); 调解人, 中间人
 intermediation	9	'intә.mi:di'eiʃәn	n. 调解, 调停, 仲裁	[法] 调解, 调停, 作中间人
 intermediator	10	.intә'mi:dieitә	n. 中间人, 调解者, 仲裁者	[法] 中间人, 调解人, 仕裁人
 intermedium	10	.intә'mi:diәm	n. 媒介
@@ -5643,7 +5643,7 @@ intermeningeal	10	,intәmi'nindʒiәl	脑膜间的
 intermenstrual	10	,intә(:)'menstruәl	月经间期的
 interment	8	in'tә:mәnt	n. 埋葬, 土葬	[医] 埋葬
 intermesh	9	,intә(:)'meʃ	v. 使互相结合,使互相啮合
-intermeshed	10	'ɪntɜ:rmeʃt	多网格的, 多分支的
+intermeshed	9	'ɪntɜ:rmeʃt	多网格的, 多分支的
 intermetacarpal	10	ɪntɜ:rmetə'kɑ:pl	掌骨间的
 intermetallic	10	,intә(:)mi'tælik	a. 金属间(化合)的
 intermezzi	10	intә(ː)ˊmetsiː	intermezzo的复数形
@@ -5657,13 +5657,13 @@ interminably	8	ɪn'tɜ:mɪnəblɪ	adv. 漫无止境地; 没完没了地; 无限�
 interminate	10	in'tә:minit	a. <古>无终止的, 无限制的
 interminated	10	in'tə:minit; -neit	a. [古语]无终止的；无限制的
 intermingle	7	.intә'miŋgl	vi. 混入, 渗入, 掺杂	vt. 使混合
-intermingled	9	ˌɪntəˈmɪŋgəld	v. （使）混合, 混在一起( intermingle的过去式和过去分词 )
-intermingles	10	ˌɪntəˈmɪŋgəlz	v. （使）混合, 混在一起( intermingle的第三人称单数 )
-intermingling	8	ˌɪntə'mɪŋgəlɪŋ	[医]混和, 搀和
+intermingled	7	ˌɪntəˈmɪŋgəld	v. （使）混合, 混在一起( intermingle的过去式和过去分词 )
+intermingles	7	ˌɪntəˈmɪŋgəlz	v. （使）混合, 混在一起( intermingle的第三人称单数 )
+intermingling	7	ˌɪntə'mɪŋgəlɪŋ	[医]混和, 搀和
 intermiscibility	10	,intә(:),misә'biliti	相(互)溶(混)性
 intermiscible	10	,intә(:)'misәbl	可以互溶的
 intermission	7	.intә'miʃәn	n. 中止, 中断, 停顿, 间歇	[医] 间歇, 间歇期
-intermissions	10	ˌɪntəˈmɪʃənz	n. 间歇, 停顿, （放映电影中）中间休息( intermission的复数形式 )
+intermissions	7	ˌɪntəˈmɪʃənz	n. 间歇, 停顿, （放映电影中）中间休息( intermission的复数形式 )
 intermissive	10	,intә'misiv	a. 间歇的, 断断续续的
 intermit	10	.intә'mit	vi. 暂时停止, 中断	vt. 使间断
 intermitosis	10	,intә(:)mai'tәusis	分裂间期
@@ -5673,10 +5673,10 @@ intermittence	10	.intә'mitәns	n. 时断时续, 断续性, 间歇性	[医] 间�
 intermittency	9	ɪntə'mɪtənsɪ	间歇现象, 间歇性
 intermittent	6	.intә'mitәnt	a. 间歇的, 断断续续的	[化] 间歇的; 间断的
 intermittently	6		adv. 间歇地
-intermitting	10	ɪntə'mɪtɪŋ	v. 中断( intermit的现在分词 )
+intermitting	10	ɪntə'mɪtɪŋ	v. 中断( intermit的现在分词 )	vi. 暂时停止, 中断	vt. 使间断
 intermix	8	.intә'miks	v. (使)混和, (使)混杂
-intermixed	10	ˌintə(:)ˈmikst	v. （使）混和, （使）混杂( intermix的过去式和过去分词 )
-intermixing	10	'ɪntəm'ɪksɪŋ	v. （使）混和, （使）混杂( intermix的现在分词 )
+intermixed	8	ˌintə(:)ˈmikst	v. （使）混和, （使）混杂( intermix的过去式和过去分词 )
+intermixing	8	'ɪntəm'ɪksɪŋ	v. （使）混和, （使）混杂( intermix的现在分词 )
 intermixture	10	.intә'mikstʃә	n. 混合, 混合物
 intermodal	8	,intә(:)'mәudl	联合运输的
 intermodulation	10	,intә(:),mɔdju'leiʃәn	a. 互调
@@ -5694,13 +5694,13 @@ internal organ	3	inˈtə:nəl ˈɔ:ɡən	内脏器官
 internal representation	2	inˈtə:nəl ˌreprɪzenˈteɪʃən	内部表示法
 internal student	2		在校生
 internalise	8	ɪn'tɜ:ˌnəlˌɑɪz	v. 使成为主观
-internalised	9	in'tə:nəlaiz	vt. 使成为主观
+internalised	8	in'tə:nəlaiz	vt. 使成为主观
 internality	10	.intә'næliti	n. 内在, 内在性
 internalization	8	in,t\\\\:nәlai'zeiʃən;-li'z-	n. 成为主观, 内在化
 internalize	5	in'tә:nәlaiz	vt. 使内在化
-internalized	7	inˈtə:nəˌlaizd	v. 使内在化( internalize的过去式和过去分词 )
-internalizes	10	inˈtə:nəˌlaiziz	n. 使内在化( internalize的名词复数 )	v. 使内在化( internalize的第三人称单数 )
-internalizing	8	inˈtə:nəˌlaizɪŋ	v. 使内在化( internalize的现在分词 )
+internalized	5	inˈtə:nəˌlaizd	v. 使内在化( internalize的过去式和过去分词 )
+internalizes	5	inˈtə:nəˌlaiziz	n. 使内在化( internalize的名词复数 )	v. 使内在化( internalize的第三人称单数 )
+internalizing	5	inˈtə:nəˌlaizɪŋ	v. 使内在化( internalize的现在分词 )
 internally	5	in'tәnәli	[计] 内部的
 internalname	10	inˊtәːnlneim	内部名
 internasal	10	,intә(:)'neizәl	鼻骨间, 鼻孔间
@@ -5712,7 +5712,7 @@ international olympic committee	3		国际奥林匹克委员会
 international pitch	3	ˌɪntəˈnæʃənəl pitʃ	国际音高
 international press institute	2		国际新闻学会
 international red cross	2		国际红十字会
-international relations	8	ˌɪntəˈnæʃənəl riˈleiʃənz	国际关系
+international relations	1	ˌɪntəˈnæʃənəl riˈleiʃənz	国际关系
 international scientific vocabulary	4		国际通用科技词汇
 international style	1		国际风格；国际式样
 international volleyball association	5		国际排球联合会
@@ -5725,28 +5725,28 @@ internationality	10	'intә.næʃә'nælәti	n. 国际性
 internationalization	7	intә,næʃәnәlai'zeiʃәn	n. 国际化, 国际共管	[经] 国际化
 internationalize	8	.intә'næʃәnәlaiz	vt. 使国际化, 置于国际共管下
 internationally	4	.intә'næʃәnәli	adv. 国际性地, 在国际间
-internationals	9		n. 世界赛选手；国际组织；侨居外国者；国家代表队（international的复数）
+internationals	1		n. 世界赛选手；国际组织；侨居外国者；国家代表队（international的复数）
 internaut	10	,intə'nɔ:t	n. 因特网用户；网际漫游人
 interne	10	in'tә:n	n. 实习医师	[医] 实习医师
 internecine	7	.intә'ni:sain	a. 互相残杀的, 两败俱伤的, 致命的	[法] 互相残杀的, 两败俱伤的, 杀人的
 internee	8	.intә'ni:	n. 被拘留者	[法] 拘留犯, 被拘留者
-internees	10	ˌintə:ˈni:z	n. （被看作战俘的人）被拘留者( internee的复数形式 )
+internees	8	ˌintə:ˈni:z	n. （被看作战俘的人）被拘留者( internee的复数形式 )
 internema	10	intә(:)'nemә	间线
 internervous	10	,intә'nә:vәs	脉间的
 internest	10	'ɪntɜːn	n. , vi. -terned,-terning = intern
 internet	2	'intәnet	[计] 因特网, 国际互连网, 网际网络, 互连网络, 广域网
-internet dating	4		网络约会
+internet dating	2		网络约会
 internet experiment note	2		(简称为IEN
 internet explorer	5		因特网浏览器；微软网页浏览器
 interneuron	10	,intә'njuәrɔn, -'nuә-	(=internuncial neuron)中间神经元
 interneuronal	10	,intә'njuәrɔnәl	神经元间的
-interning	10	ˈɪnˌtɜ:nɪŋ	v. 拘留, 关押( intern的现在分词 )
+interning	5	ˈɪnˌtɜ:nɪŋ	v. 拘留, 关押( intern的现在分词 )	n. 实习生, 被拘留者	vi. 作实习医师(教师、实习生)	vt. 拘留, 扣留
 internist	7	in'tә:nist	n. 内科医师	[医] 内科医师
 internment	7	in'tә:nmәnt	n. 拘留	[法] 拘留, 收容, 禁闭
-internments	10	ɪn'tɜːnmənt	n. 拘留；收容
+internments	7	ɪn'tɜːnmənt	n. 拘留；收容
 internode	9	'intә,nәud	[医] 结间部
 internship	5	'intә:nʃip	n. 实习医师的职务	[医] 实习医师职位, 实习医师期
-internships	10	ˈintə:nʃips	n. <美>实习医师, 实习医师期( internship的复数形式 )
+internships	5	ˈintə:nʃips	n. <美>实习医师, 实习医师期( internship的复数形式 )
 internucleous	10	,intә'nju:kliәs	核子间的
 internuncial	10	,intә(:)'nʌnʃәl	a. 联络的,中间人的
 internunciature	10	,intә'nʌnʃiәtʃә	教廷公使的职务
@@ -5769,12 +5769,12 @@ interpage	10	,intә(:)'peidʒ	vt. 把...印入书页间, 把...插入书页间
 interpandemic	10	,intәpæn'demik	a. 流行病两次暴发之间的
 interpellant	10	,intә'pelәnt	n. (在议会中对政府政策、措施等的)质询者
 interpellate	9	in'tә:peleit	vt. 质询, 要求说明	[法] 质询
-interpellated	10	ˌintə(:)ˈpeleitid	v. （议员在议会中就政府的行为或政策提出）质问, 质询( interpellate的过去式和过去分词 )
-interpellating	10	ˌintə(:)ˈpeleitɪŋ	v. （议员在议会中就政府的行为或政策提出）质问, 质询( interpellate的现在分词 )
+interpellated	9	ˌintə(:)ˈpeleitid	v. （议员在议会中就政府的行为或政策提出）质问, 质询( interpellate的过去式和过去分词 )
+interpellating	9	ˌintə(:)ˈpeleitɪŋ	v. （议员在议会中就政府的行为或政策提出）质问, 质询( interpellate的现在分词 )
 interpellation	9	in.tә:pe'leiʃәn	n. 质询, 要求说明	[经] 对债务人催告
 interpellator	10	in'tә:peleitә	n. 提出质询者	[法] 质问者, 提出质询的议员
 interpenetrate	9	.intә'penitreit	vt. 渗透	vi. 互相贯通
-interpenetrated	10	ˌintə(:)ˈpenitreitid	v. 渗透, 互相贯通( interpenetrate的过去式和过去分词 )
+interpenetrated	9	ˌintə(:)ˈpenitreitid	v. 渗透, 互相贯通( interpenetrate的过去式和过去分词 )
 interpenetration	8		n. 互相贯通, 渗透
 interpenetrative	10	ɪntɜ:'penɪtrətɪv	相互渗透的
 interpersonal	5	.intә'pә:sәnәl	a. 人与人之间的, 人际(关系)的	[法] 人与人之间的, 需要与他人接触的
@@ -5796,32 +5796,32 @@ interpluvial	10	intә(:)'plu:vjәl	[地质]间雨期(的)
 interpol	8	'intә(:)pәul	n. 国际刑警组织	[法] 国际刑警
 interpolar	10	intә(:)'pәulә	极间的, 两极之间的
 interpolate	8	in'tә:pәuleit	v. 篡改, 插入新语句, 添写进去
-interpolated	9		a. 以内插值替换的	[计] 以内插值替换的
-interpolates	10	ɪnˈtɜ:pəˌleɪts	v. 插入, 插（话）( interpolate的第三人称单数 ); 篡改
+interpolated	8		a. 以内插值替换的	[计] 以内插值替换的
+interpolates	8	ɪnˈtɜ:pəˌleɪts	v. 插入, 插（话）( interpolate的第三人称单数 ); 篡改
 interpolation	8	in.tә:pәu'leiʃәn	n. 篡改, 添写, 插补	[计] 内推法; 内插法
-interpolations	10	ɪntɜ:pə'leɪʃnz	n. 窜改( interpolation的复数形式 ); 添写, 插补
+interpolations	8	ɪntɜ:pə'leɪʃnz	n. 窜改( interpolation的复数形式 ); 添写, 插补
 interpolatory	10	in't\\\\:pәjlәtəri	a. 撺改的,插入的
 interpolymer	10	'intә(:)'pɔlimә	n. 互聚物	[化] 共聚体
 interposal	10	,intә(:)'pәuzl	n. 插入,干预
 interpose	7	.intә'pәuz	vt. 使插入, 使介于二者间, 使干涉	vi. 插嘴, 干预
-interposed	10	ˌɪntəˈpəʊzd	v. 插（话）( interpose的过去式和过去分词 ); 插入; 打断; 提出（反对）以便干预
-interposes	10	ˌɪntəˈpəʊziz	v. 插（话）( interpose的第三人称单数 ); 插入; 打断; 提出（反对）以便干预
-interposing	10	ˌɪntəˈpəʊzɪŋ	v. 插（话）( interpose的现在分词 ); 插入; 打断; 提出（反对）以便干预
+interposed	7	ˌɪntəˈpəʊzd	v. 插（话）( interpose的过去式和过去分词 ); 插入; 打断; 提出（反对）以便干预
+interposes	7	ˌɪntəˈpəʊziz	v. 插（话）( interpose的第三人称单数 ); 插入; 打断; 提出（反对）以便干预
+interposing	7	ˌɪntəˈpəʊzɪŋ	v. 插（话）( interpose的现在分词 ); 插入; 打断; 提出（反对）以便干预
 interposition	9	in.tә:pә'ziʃәn	n. 插入中间, 介入, 干涉	[医] 中间位, 间位, 介补, 补植, 插补术
 interpret	3	in'tә:prit	vt. 解释, 演出, 翻译, 理解	vi. 翻译, 解释
 interpretability	9	ɪntɜ:prɪ'təbɪlɪtɪ	可解释性
 interpretable	8	in'tә:pritәbl	a. 可说明的, 可翻译的
 interpretant	9		解释项
 interpretation	2	in.tә:pri'teiʃәn	n. 解释, 演出, 翻译	[计] 插值; 插值法; 解释
-interpretations	10	ɪntɜ:prɪ'teɪʃnz	n. 解释( interpretation的复数形式 ); 表演; 演绎; 理解
+interpretations	2	ɪntɜ:prɪ'teɪʃnz	n. 解释( interpretation的复数形式 ); 表演; 演绎; 理解
 interpretative	7	in'tә:priteitiv	a. 作为说明的, 解释的
-interpreted	9	inˈtə:pritid	v. 解释( interpret的过去式和过去分词 ); 理解; 把…理解为; 演绎（按自己的感觉演奏音乐或表现角色）
+interpreted	3	inˈtə:pritid	v. 解释( interpret的过去式和过去分词 ); 理解; 把…理解为; 演绎（按自己的感觉演奏音乐或表现角色）
 interpreter	4	in'tә:pritә	n. 直译程序, 解释者, 口译者, 注释器	[计] 注释器
-interpreting	9		[计] 解释的
+interpreting	3		[计] 解释的
 interpretive	5	in'tә:pritiv	[计] 解释的, 翻译的
 interpretor	10	ɪn'tɜ:prɪtə	n. 解释程序	[网络] 解说者
 interpretress	10	in'tә:pritris	n. 女译员
-interprets	10	inˈtə:prits	v. 解释( interpret的第三人称单数 ); 理解; 把…理解为; 演绎（按自己的感觉演奏音乐或表现角色）
+interprets	3	inˈtə:prits	v. 解释( interpret的第三人称单数 ); 理解; 把…理解为; 演绎（按自己的感觉演奏音乐或表现角色）
 interprovincial	10	,intәprә'vinʃəl	a. 省与省之间的,各省之间的,省际的
 interpunction	10	,intә'pʌŋkʃən	n. 标点,标点符号
 interpunctuate	10	,intә'pʌŋktjjeit	v. 加标点于,不时打断
@@ -5834,51 +5834,51 @@ interradials	10	,intә(:)'reidiәlz	间辐板
 interradium	10	,intә(:)'reidjәm	间辐区
 interradius	10	,intә(:)'reidiәs	间步带, (无脊椎)间辐
 interreact	10	intә(:)ri'ækt	相互反应, 相互作用interreaction
-interred	10	ɪnˈtɜ:d	v. 埋, 葬( inter的过去式和过去分词 )
+interred	6	ɪnˈtɜ:d	v. 埋, 葬( inter的过去式和过去分词 )
 interreflectance	10	intә(:)ri'flektәns	相互反射能力, 相互反射系数
 interreflection	10	,intә(:)ri'flekʃәn	相互反射, 来回反射, 反复反射
 interreges	10	,intә'ri:dʒi:z	interrex的复数
 interregional	8	,intә(:)'ri:dʒәnәl	地区与地区间的
 interregna	10	ɪntə'reɡnə	n. （新旧王朝或新旧政府）更迭的政权空白期( interregnum的复数形式 ); 过渡期; 中断; 停顿
 interregnum	8	.intә'regnәm	n. 空位期间, 过渡期, 中断
-interregnums	10	ˌɪntəˈregnəmz	n. （新旧王朝或新旧政府）更迭的政权空白期( interregnum的名词复数 ); 过渡期; 中断; 停顿
+interregnums	8	ˌɪntəˈregnəmz	n. （新旧王朝或新旧政府）更迭的政权空白期( interregnum的名词复数 ); 过渡期; 中断; 停顿
 interrelate	7	.intәri'leit	v. (使)相互关联
 interrelated	6	.intәri'leitid	a. 相关的
 interrelatedness	8		n. interrelated的变形
-interrelates	10	ˌɪntərɪˈleɪts	v. <书>相互关联[影响]( interrelate的第三人称单数 )
-interrelating	10	ˌɪntərɪˈleɪtɪŋ	v. <书>相互关联[影响]( interrelate的现在分词 )
+interrelates	7	ˌɪntərɪˈleɪts	v. <书>相互关联[影响]( interrelate的第三人称单数 )
+interrelating	7	ˌɪntərɪˈleɪtɪŋ	v. <书>相互关联[影响]( interrelate的现在分词 )
 interrelation	8	.intәri'leiʃәn	n. 相互关系
 interrelationship	7		n. 相互关系
 interreligious	7	,intәri'lidʒәs	a. 各宗教间的
 interrenal	10	intә(:)'ri:nәl	肾间的
 interrenals	10	intә(:)'ri:nәlz	肾间腺
 interrex	10	'intә,reks	n. ( 王位空位期间或政府更替时期的)临时执政者
-interring	10	ɪnˈtɜ:ɪŋ	v. 埋, 葬( inter的现在分词 )
+interring	6	ɪnˈtɜ:ɪŋ	v. 埋, 葬( inter的现在分词 )	vt. 埋葬	prep. 在中间
 interrobang	10	in'terә,bæŋ	n. 问叹号,"?"(将问号与惊叹号合并而成的标点符号,用在修辞性疑问句的后面)
 interrogate	5	in'terәgeit	vt. 质问, 讯问, 审问	vi. 质问, 讯问
-interrogated	10	ɪnˈterəˌgeɪtid	v. 询问( interrogate的过去式和过去分词 ); 审问; （在计算机或其他机器上）查询
-interrogates	10	ɪnˈterəˌgeɪts	n. 询问( interrogate的名词复数 ); 审问; （在计算机或其他机器上）查询	v. 询问( interrogate的第三人称单数 ); 审问; （在计算机或其他机器上）查询
+interrogated	5	ɪnˈterəˌgeɪtid	v. 询问( interrogate的过去式和过去分词 ); 审问; （在计算机或其他机器上）查询
+interrogates	5	ɪnˈterəˌgeɪts	n. 询问( interrogate的名词复数 ); 审问; （在计算机或其他机器上）查询	v. 询问( interrogate的第三人称单数 ); 审问; （在计算机或其他机器上）查询
 interrogation	4	in.terәu'geiʃәn	n. 审问, 疑问句, 问号	[电] 询问
 interrogation point	4	ɪnˌterəˈgeɪʃɵn pɔint	n. 问号
 interrogational	10	ɪnterə'ɡeɪʃənəl	审讯的
-interrogations	10	ɪnˌterəˈgeɪʃɵnz	n. 讯问（审问）的行为实例( interrogation的复数形式 ); 讯问（审问）过程; 疑问句; 问题
+interrogations	4	ɪnˌterəˈgeɪʃɵnz	n. 讯问（审问）的行为实例( interrogation的复数形式 ); 讯问（审问）过程; 疑问句; 问题
 interrogative	8	.intә'rɒgәtiv	n. 疑问词, 问号	a. 疑惑的, 疑问的
-interrogatives	10	ˌɪntəˈrɔgətɪvz	n. 疑问词( interrogative的复数形式 )
+interrogatives	8	ˌɪntəˈrɔgətɪvz	n. 疑问词( interrogative的复数形式 )
 interrogator	6	in'terәugeitә	n. 讯问者, 质问者	[电] 询问机
-interrogatories	10	ˌintəˈrɔɡətəriz	n. 疑问, 质问, 质询( interrogatory的名词复数 )
-interrogators	10	ɪn'terəʊɡeɪtə	n. 质问者；询问机
+interrogatories	9	ˌintəˈrɔɡətəriz	n. 疑问, 质问, 质询( interrogatory的名词复数 )
+interrogators	6	ɪn'terəʊɡeɪtə	n. 质问者；询问机
 interrogatory	9	.intә'rɒgәtәri	a. 疑问的, 质问的, 讯问的	n. 疑问, 质问, 质询
 interrogee	10	in,terә'^i:	n. 被问者,受审者
 interrupt	3	.intә'rʌpt	vt. 中断, 妨碍, 插嘴	vi. 打断	n. 中断	[计] 中断
-interrupted	8	,intә'rʌptid	a. 中断的, 被阻断的, 被遮断的, 被打断的	[计] 断续的
+interrupted	3	,intә'rʌptid	a. 中断的, 被阻断的, 被遮断的, 被打断的	[计] 断续的
 interruptedly	10	.intә'rʌptidli	adv. 中断地, 间断地
 interrupter	9	.intә'rʌptә	n. 打断者, 阻碍者, 断续器	[医] 断续器
 interruptible	9		[计] 可中断的, 能被中断的
 interruption	4	.intә'rʌpʃәn	n. 打扰, 中断, 障碍物	[医] 间断, 阻断, 中止
-interruptions	10	ˌɪntəˈrʌpʃənz	n. 中断( interruption的复数形式 ); 打断; 障碍物; 打岔的事
+interruptions	4	ˌɪntəˈrʌpʃənz	n. 中断( interruption的复数形式 ); 打断; 障碍物; 打岔的事
 interruptive	10	,intә'rʌptiv	a. 中断的, 阻碍的, 遮断的, 打断的, 打扰的	[计] 中断的
 interruptor	10	,intә'rʌptә(r)	n. 插嘴的人, 阻碍者, 断续器
-interrupts	10	ˌɪntəˈrʌpts	v. 打断( interrupt的第三人称单数 ); 暂停; 中断; 阻断
+interrupts	3	ˌɪntəˈrʌpts	v. 打断( interrupt的第三人称单数 ); 暂停; 中断; 阻断
 intersaccadic	10	intә(:)sæ'kɑ:dik	跳跃(运动)间的
 interscapulars	10	,intə'skæpjulə	a. 【解剖学】肩胛间的
 interscene	10	intә(:)'si:n	插入镜头
@@ -5886,13 +5886,13 @@ interscholastic	8	.intәskә'læstik	a. 校际的
 interschool	10	ɪntɜ:rs'ku:l	校际
 intersect	5	.intә'sekt	vt. 贯穿, 横穿	vi. 交错, 相交
 intersectant	10	,intә'sektәnt	a. 相交的,交叉的
-intersected	8	.intә'sektid	a. 交错的
-intersecting	8		[计] 相交的
+intersected	5	.intә'sektid	a. 交错的
+intersecting	5		[计] 相交的
 intersection	4	.intә'sekʃәn	n. 交集, 十字路口, 交叉点	[计] 逻辑乘; 与
 intersection point	4	intəˈsekʃən pɔint	交叉点
 intersectional	10	,intә'sekʃənәl	交叉(点)的,区际的
-intersections	10	ɪntə'sekʃnz	n. 横断( intersection的复数形式 ); 交叉; 交叉点; 交集
-intersects	10	ˌɪntəˈsekts	v. 横断, 横切, 横穿( intersect的第三人称单数 ); （指线条、道路等）相交, 交叉
+intersections	4	ɪntə'sekʃnz	n. 横断( intersection的复数形式 ); 交叉; 交叉点; 交集
+intersects	5	ˌɪntəˈsekts	v. 横断, 横切, 横穿( intersect的第三人称单数 ); （指线条、道路等）相交, 交叉
 interseeding	10	intә(:)'si:diŋ	林间播种(包括天然下种在内)
 intersegmental	10	,intәse^'mentl	节间的
 interseminal	10	,intә'seminl	种子间的
@@ -5916,9 +5916,9 @@ interspecies	10	,intә'spi:ʃi:z	种间
 interspecific	8	,intә(:)spi'sifik	a. 种间的
 interspersal	10	,intә(:)'spә:sәl	散布或点缀其间
 intersperse	6	.intә'spә:s	vt. 散布, 点缀
-interspersed	7	intə'spə:st	a. [医]散开的; 点缀的	v. intersperse的过去式和过去分词
-intersperses	10	ˌɪntəˈspɜ:siz	v. 散布, 散置( intersperse的第三人称单数 ); 点缀
-interspersing	10	ˌɪntəˈspɜ:sɪŋ	v. 散布, 散置( intersperse的现在分词 ); 点缀
+interspersed	6	intə'spə:st	a. [医]散开的; 点缀的	v. intersperse的过去式和过去分词
+intersperses	6	ˌɪntəˈspɜ:siz	v. 散布, 散置( intersperse的第三人称单数 ); 点缀
+interspersing	6	ˌɪntəˈspɜ:sɪŋ	v. 散布, 散置( intersperse的现在分词 ); 点缀
 interspersion	10	.intә'spә:ʃәn	n. 散布, 散置, 点缀
 intersporal	10	,intә'spɔrәl	孢间的
 intersputnik	10	,intә'sputnik	苏联全球卫星通讯系统
@@ -5933,7 +5933,7 @@ intersternal	10	'ɪntərstɜ:nl	胸骨间的
 intersternite	10	,intә(:)'stә:nait	间腹片
 intersternum	10	,intә'stә:nәm	(蜻蜓目)间腹板
 interstice	8	in'tә:stis	n. 空隙, 裂缝	[医] 小间隙
-interstices	10	ɪn'tɜ:stɪsɪz	n. 空隙, 裂缝, 缺口( interstice的名词复数 )
+interstices	8	ɪn'tɜ:stɪsɪz	n. 空隙, 裂缝, 缺口( interstice的名词复数 )
 interstitial	8	.intә'stiʃәl	a. 空隙的, 裂缝的, 有空隙的	[医] 间隙的, 间质的
 interstratified	10	ɪntɜ:rst'rætɪfaɪd	层间的
 interstratifies	10	,intə'strætifai	vt. 安排于隔层之间；放在层间
@@ -5967,8 +5967,8 @@ intertropics	10	intә'trɔpiks	北回归线与南回归线之间的地带里的�
 intertube	10	,intә'tju:b	管间的, 偏平流的
 interturn	10	,intә'tә:n	匝间的
 intertwine	6	.intә'twain	v. (使)纠缠, (使)缠绕
-intertwined	7	ˌɪntɜ:'waɪnd	v. 缠结在一起( intertwine的过去式和过去分词 )
-intertwining	9	'ɪntətwaɪnɪŋ	v. 缠结在一起( intertwine的现在分词 ); 纵横交错
+intertwined	6	ˌɪntɜ:'waɪnd	v. 缠结在一起( intertwine的过去式和过去分词 )
+intertwining	6	'ɪntətwaɪnɪŋ	v. 缠结在一起( intertwine的现在分词 ); 纵横交错
 intertwist	10	.intә'twist	v. (使)绞合, (使)搓合	n. 缠绕
 interuniversity	10	'intә(:),ju:ni'vә:siti	a. 大学间的
 interurban	9	.intә'ә:bәn	a. 都市间的	n. 市间铁路
@@ -5976,7 +5976,7 @@ interval	3	'intәvәl	n. 间隔, 距离, 间歇, 间隙	[计] 时间间隔
 intervale	10	'intәveil	n. 丘陵间低地
 intervallic	10	intә'vælik	a. 间隔的, 间歇的, 幕间的, 工间的, 悬殊的
 intervallum	10	,intә(:)'vælәm	内外墙间隔带
-intervals	10	'ɪntevl	n. [军事]间隔( interval的复数形式 ); 间隔时间; [数学]区间; （戏剧、电影或音乐会的）幕间休息
+intervals	3	'ɪntevl	n. [军事]间隔( interval的复数形式 ); 间隔时间; [数学]区间; （戏剧、电影或音乐会的）幕间休息
 intervalve	10	intә'vælv	级间的, 闸阀间的, (电子)管间的, 中间管的
 intervane	10	intә'vein	翼间的
 intervarsity	10	intә'vɑ:sәti	[英]=interuniversity
@@ -5986,26 +5986,26 @@ interveined	10	,intə'vein	v. 交错；使布满脉络
 intervene	3	.intә'vi:n	vi. 插入, 调停, 干涉	[经] 进场干预
 intervene between	3		介入,调停,排解
 intervene in	3		插手,干预,调停
-intervened	10	ˌɪntəˈvi:nd	v. 阻碍( intervene的过去式和过去分词 ); 出面; 插嘴; 介于…之间
+intervened	3	ˌɪntəˈvi:nd	v. 阻碍( intervene的过去式和过去分词 ); 出面; 插嘴; 介于…之间
 intervener	9		[法] 介入诉讼人, 调停者, 干涉者
-intervenes	10	ˌɪntəˈvi:nz	v. 阻碍( intervene的第三人称单数 ); 出面; 插嘴; 介于…之间
+intervenes	3	ˌɪntəˈvi:nz	v. 阻碍( intervene的第三人称单数 ); 出面; 插嘴; 介于…之间
 intervenient	10	.intә'vi:njәnt	a. 介于其间的	[法] 介入的, 参加诉讼的, 调停的
-intervening	5		[计] 中间的, 插入的
+intervening	3		[计] 中间的, 插入的
 intervenor	8	,intә'vi:nә(r)	n. 干涉者, 介入者, 调停者
 intervention	2	.intә'venʃәn	n. 插入, 介入, 调停	[经] 干预
 interventional	9		[医]介入的； 干涉的
 interventionism	8	,intә'venʃənizəm	[经] 干预主义
 interventionist	6	.intә'venʃәnist	n. 干涉主义者	a. 干涉主义的
-interventions	10	ɪntə'venʃnz	n. 介入, 干涉, 干预( intervention的复数形式 )
+interventions	2	ɪntə'venʃnz	n. 介入, 干涉, 干预( intervention的复数形式 )
 intervertebral	9	,intә(:)'vә:tibrәl	a. 椎骨间的, 脊椎骨间的	[医] 椎[骨]间的
 interview	1	'intәvju:	n. 面谈, 访问, 接见, 面试	vt. 接见, 对...进行面谈(试)
-interviewed	9	ˈintəvju:d	v. 面试( interview的过去式和过去分词 ); 访问; 会见; （私下）提问
+interviewed	1	ˈintəvju:d	v. 面试( interview的过去式和过去分词 ); 访问; 会见; （私下）提问
 interviewee	6	.intәvju:'i:	n. 被接见者, 被采访者, 被面试者
-interviewees	10	ˌɪntəvju:ˈi:z	n. 接受面谈者, 被接见者( interviewee的复数形式 )
+interviewees	6	ˌɪntəvju:ˈi:z	n. 接受面谈者, 被接见者( interviewee的复数形式 )
 interviewer	4	'intәvju:ә	n. 会见者, 面谈者, 进行面试者
-interviewers	10	ˈintəvju:əz	n. 主持面谈者, 接见者, 采访者( interviewer的复数形式 )
-interviewing	8		vi. 面试；参加面试（interview的ing形式）
-interviews	8	ˈintəvju:z	n. 接见( interview的名词复数 ); 采访; 面谈; 会谈	v. 面试( interview的第三人称单数 ); 访问; 会见; （私下）提问
+interviewers	4	ˈintəvju:əz	n. 主持面谈者, 接见者, 采访者( interviewer的复数形式 )
+interviewing	1		vi. 面试；参加面试（interview的ing形式）
+interviews	1	ˈintəvju:z	n. 接见( interview的名词复数 ); 采访; 面谈; 会谈	v. 面试( interview的第三人称单数 ); 访问; 会见; （私下）提问
 intervisible	10	,intә'vizәbl	可通视的
 intervital	10	,intә'vaitəl	a. 在生命与生命之间的
 intervocalic	10	.intәvәu'kælik	a. 母音间的
@@ -6014,12 +6014,12 @@ intervolve	10	.intә'vɒlv	v. 互卷, 卷合, 互相牵连
 interwar	8	'intә(:)'wɔ:	a. 两次战争之间的
 interwave	10	ɪntə'weɪv	内波
 interweave	7	intә'wi:v	v. (使)交织, 织进, (使)混杂
-interweaves	10	ˌɪntəˈwi:vz	v. 使（与…交织）( interweave的第三人称单数 )
+interweaves	7	ˌɪntəˈwi:vz	v. 使（与…交织）( interweave的第三人称单数 )
 interweaving	8	ˌɪntəˈwi:vɪŋ	v. 使（与…交织）( interweave的现在分词 )
 interwind	10	,intә(:)'waind	vt.vi. (使)互相盘绕, (使)互卷
 interwork	10	,intә'w\\\\:k	v. 互相作用,使 交织在一起
 interwound	10	,intә'wajnd	interwind的过去式和过去分词
-interwove	10	,intә'wәjv	interweave的过去式
+interwove	7	,intә'wәjv	interweave的过去式	v. (使)交织, 织进, (使)混杂
 interwoven	7	.intә'wәuvәn	v. 互相编织
 interwreathe	10	,intә'ri:ð	vt.将…交错编扎成圈(或环、冠), 使互相缠绕
 interzonal	10	,intә(:)'zәunәl	a. 地带之间的	[医] 带间的
@@ -6029,7 +6029,7 @@ intestate	8	in'testeit	a. 没有遗嘱的, 无遗嘱嘱明处置的	n. 无遗嘱
 intestinal	4	in'testinәl	a. 肠的, 肠内的	[医] 肠的
 intestinal bypass	5	ɪnˈtestənəl ˈbaipɑ:s	肠旁路术
 intestine	5	in'testin	a. 内部的, 国内的	n. 肠
-intestines	10	ɪn'testɪnz	n. 肠( intestine的名词复数 )
+intestines	5	ɪn'testɪnz	n. 肠( intestine的名词复数 )
 intestinotoxin	10	in,testinә'tɔksin	肠毒素
 intestinum	10	,intes'tainәm	[拉]=intestine
 inthral	10	in'θrɔ:l	v. <废>迷惑, 迷醉
@@ -6041,20 +6041,20 @@ inthronization	10	in,θrәjnai'zeiʃən;-ni'z-	n. 登基(典礼), 授予主教�
 inthrow	10	'inθrәu	闭垄耕作
 intifada	7	'ɪntɪfeɪdə	n. (1987年底爆发的)以色列占领区的巴勒斯坦人暴动
 intilted	10	'intiltid	a. 向内偏斜的,向内倾斜的
-intimacies	10	ˈɪntəməsi:z	n. 亲密( intimacy的名词复数 ); 密切; 亲昵的言行; 性行为
+intimacies	4	ˈɪntəməsi:z	n. 亲密( intimacy的名词复数 ); 密切; 亲昵的言行; 性行为
 intimacy	4	'intimәsi	n. 亲密, 熟悉, 亲昵行为(言语)	[法] 亲近的行为, 亲密, 隐私
 intimate	4	'intimәt	a. 亲密的, 私人的, 秘密的	vt. 暗示, 通知, 告诉	n. 至交
-intimated	10	ˈɪntɪmətid	v. 示意, 暗示( intimate的过去式和过去分词 )
+intimated	4	ˈɪntɪmətid	v. 示意, 暗示( intimate的过去式和过去分词 )
 intimately	5	'intimitli	adv. 亲切地, 亲密地, 个人性地
-intimates	10	ˈɪntɪməts	n. 至交, 密友( intimate的名词复数 )	v. 示意, 暗示( intimate的第三人称单数 )
-intimating	10	ˈɪntɪmətɪŋ	v. 示意, 暗示( intimate的现在分词 )
+intimates	4	ˈɪntɪməts	n. 至交, 密友( intimate的名词复数 )	v. 示意, 暗示( intimate的第三人称单数 )
+intimating	4	ˈɪntɪmətɪŋ	v. 示意, 暗示( intimate的现在分词 )
 intimation	7	.inti'meiʃәn	n. 暗示, 提示, 通知	[法] 告知, 通知, 暗示
-intimations	10	ˌintiˈmeiʃənz	n. 暗示, 正式宣告( intimation的复数形式 )
+intimations	7	ˌintiˈmeiʃənz	n. 暗示, 正式宣告( intimation的复数形式 )
 intime	10	æŋ'ti:m	a. （法）亲密的（等于intimate）
 intimidate	4	in'timideit	vt. 威胁, 恐吓	[法] 恐吓, 威胁, 使恐惧
-intimidated	8	ɪnˈtɪmɪdeɪtɪd	v. 恐吓; 威胁	a. 害怕的; 受到威胁的
-intimidates	10	inˈtimideits	n. 恐吓, 威胁( intimidate的名词复数 )	v. 恐吓, 威胁( intimidate的第三人称单数 )
-intimidating	5	ɪnˈtɪmɪdeɪtɪŋ	vt. 恐吓, 威胁( intimidate的现在分词)
+intimidated	4	ɪnˈtɪmɪdeɪtɪd	v. 恐吓; 威胁	a. 害怕的; 受到威胁的
+intimidates	4	inˈtimideits	n. 恐吓, 威胁( intimidate的名词复数 )	v. 恐吓, 威胁( intimidate的第三人称单数 )
+intimidating	4	ɪnˈtɪmɪdeɪtɪŋ	vt. 恐吓, 威胁( intimidate的现在分词)
 intimidatingly	9		胁迫地	恐吓地	威胁地
 intimidation	5	in,timi'deiʃәn	n. 恐吓, 威胁	[法] 恐吓, 威胁
 intimidator	9		n. 威吓者	[法] 恐吓者, 威胁者
@@ -6091,12 +6091,12 @@ intombing	10	ɪn'tuːm	vt. 安葬, 埋葬
 intonaco	10	in'tɔnәkәu	湿壁画的最后一层灰泥
 intonate	10	'intәuneit	吟唱, 发音调
 intonation	5	.intәu'neiʃәn	n. 朗诵, 语调, 唱	[化] 声调
-intonations	10	ˌɪntəˈneɪʃənz	n. 语调, 说话的抑扬顿挫( intonation的复数形式 ); （演奏或唱歌中的）音准
+intonations	5	ˌɪntəˈneɪʃənz	n. 语调, 说话的抑扬顿挫( intonation的复数形式 ); （演奏或唱歌中的）音准
 intone	6	in'tәun	v. 吟咏
-intoned	10	inˈtəund	v. 吟诵, 吟咏( intone的过去式和过去分词 )
+intoned	6	inˈtəund	v. 吟诵, 吟咏( intone的过去式和过去分词 )
 intoneme	10	in'tәjni:m	n. [语]语调调位,语调调素
 intoner	10	ɪn'təʊnə	n. 吟诵者
-intones	10	inˈtəunz	v. 吟诵, 吟咏( intone的第三人称单数 )
+intones	6	inˈtəunz	v. 吟诵, 吟咏( intone的第三人称单数 )
 intoning	10	inˈtəunɪŋ	v. 吟诵, 吟咏( intone的现在分词 )
 intorsion	10	in'tɔ:ʃәn	(=intortion)[植](茎的) 螺旋形盘绕, 绕缠, (象植物茎那样的)卷绕、弯曲或扭绞, 内转
 intort	10	in'tɔ:t	v. 使向内卷,使向内弯
@@ -6104,9 +6104,9 @@ intorting	10	in'tɔ:t	vt. 使向内弯；使向内卷
 intoto	10	in'tәutәu	[拉](=as a whole)完满地, 整个地, 完全地, 总共地
 intown	10	'intajn	a. 市中心的
 intoxicant	8	in'tɒksikәnt	n. 酒类饮料, 致醉药物	a. 使醉的, 令人陶醉的
-intoxicants	10	ɪn'tɒksɪk(ə)nt	a. 使醉的, 醉人的	n. 使醉的东西
+intoxicants	8	ɪn'tɒksɪk(ə)nt	a. 使醉的, 醉人的	n. 使醉的东西
 intoxicate	7	in'tɒksikeit	vt. 使陶醉, 使喝醉
-intoxicated	8	in'tɔksikeitid	喝醉的,极其兴奋的
+intoxicated	7	in'tɔksikeitid	喝醉的,极其兴奋的
 intoxicating	7	in'tɔksikeitiŋ	a. 醉人的,使人兴奋的
 intoxication	7	in.tɒksi'keiʃәn	n. 使醉, 沉醉状态	[医] 中毒, 醉[酒]
 intoximeter	10	,intɔk'simitә	测醉器
@@ -6227,7 +6227,7 @@ intrenchment	10	ɪnt'rentʃmənt	堑壕
 intrepid	6	in'trepid	a. 无畏的, 勇猛的
 intrepidity	10	.intri'piditi	n. 无畏, 勇猛, 大胆
 intrepidly	10	ɪntre'pɪdlɪ	adv. 无畏地, 勇猛地
-intricacies	10	'ɪntrɪkəsɪz	n. 错综复杂( intricacy的名词复数 ); （因复杂而产生的）难以理解; （常复数）错综复杂的事物
+intricacies	6	'ɪntrɪkəsɪz	n. 错综复杂( intricacy的名词复数 ); （因复杂而产生的）难以理解; （常复数）错综复杂的事物
 intricacy	6	'intrikәsi	n. 纷乱, 复杂, 错综
 intricate	5	'intrikit	a. 复杂的, 错综的, 缠结的, 难懂的
 intricately	7	'ɪntrɪkətlɪ	adv. 杂乱地, 复杂地; 难懂地
@@ -6239,9 +6239,9 @@ intriguante	10	,intri'^ænt	n. 女阴谋者, 淫妇	[法] 女阴谋者, 淫妇
 intrigue	5	in'tri:g	n. 阴谋, 复杂的事	vi. 密谋, 私通	vt. 激起...的兴趣, 用诡计取得
 intrigue against	5		暗中图谋
 intrigue with	5		与...私通
-intrigued	6	ɪnˈtri:gd	a. 好奇的, 被迷住了的	v. 搞阴谋诡计(intrigue的过去式); 激起…的兴趣或好奇心; “intrigue”的过去式和过去分词
+intrigued	5	ɪnˈtri:gd	a. 好奇的, 被迷住了的	v. 搞阴谋诡计(intrigue的过去式); 激起…的兴趣或好奇心; “intrigue”的过去式和过去分词
 intriguer	9		n. 阴谋者, 私通者	[法] 密谋者, 阴谋者, 私通者
-intrigues	10	inˈtri:ɡz	n. 密谋策划( intrigue的名词复数 ); 神秘气氛; 引人入胜的复杂情节	v. 搞阴谋诡计( intrigue的第三人称单数 ); 激起…的好奇心
+intrigues	5	inˈtri:ɡz	n. 密谋策划( intrigue的名词复数 ); 神秘气氛; 引人入胜的复杂情节	v. 搞阴谋诡计( intrigue的第三人称单数 ); 激起…的好奇心
 intriguing	4	in'tri:giŋ	a. 吸引人的, 有趣的
 intriguingly	8	in'tri:giŋli	adv. 有趣地；有魅力地
 intrinsic	5	in'trinsik	a. 本质的, 原有的, 真正的	[医] 内部的, 内在的
@@ -6253,10 +6253,10 @@ introduce	1	.intrә'dju:s	vt. 介绍, 引入, 采用, 输入	[法] 引进, 输�
 introduce before	1		提出,提交,呈送
 introduce into	1		引进
 introduce oneself	5		自我介绍,介绍自己
-introduced	7	ɪntrəd'ju:st	a. [医]引种的, 引进的	v. 提出( introduce的过去式和过去分词 ); 介绍; 引进; 作为…的开头
+introduced	1	ɪntrəd'ju:st	a. [医]引种的, 引进的	v. 提出( introduce的过去式和过去分词 ); 介绍; 引进; 作为…的开头
 introducer	10	.intrә'dju:sә	n. 介绍人, 引进者, 创始者	[医] 插管器, 喉管插入器
 introduction	2	.intrә'dʌkʃәn	n. 介绍, 传入, 采用, 初步
-introductions	10	ˌɪntrəˈdʌkʃənz	n. 介绍( introduction的复数形式 ); 引言; 引进; 新采用的东西
+introductions	2	ˌɪntrəˈdʌkʃənz	n. 介绍( introduction的复数形式 ); 引言; 引进; 新采用的东西
 introductive	10	.intrә'dʌktiv	a. 介绍的, 前言的, 序文的
 introductory	5	.intrә'dʌktәri	a. 介绍的, 引导的, 开端的
 introfaction	10	,intrә'fækʃәn	加速浸饱(作用)
@@ -6267,10 +6267,10 @@ introgression	10	,intrә'^reʃәn	n. 基因渗入
 introit	10	in'trɒit	n. 应答轮唱圣诗, 圣餐式前所唱的赞美歌
 introitus	10	in'trәuitәs	入口, 口, 体腔的洞口, 阴道口
 introject	9	,intrә'dʒekt	v. (思想,感情,信念等)融合,[心]使他人态度或外界事物形成内心形象
-introjected	10	,ɪntrəʊ'dʒekt	vt. 融合；吸取, 摄取；使他人态度或外界事物形成内心形象
-introjecting	10	,ɪntrəʊ'dʒekt	vt. 融合；吸取, 摄取；使他人态度或外界事物形成内心形象
+introjected	9	,ɪntrəʊ'dʒekt	vt. 融合；吸取, 摄取；使他人态度或外界事物形成内心形象
+introjecting	9	,ɪntrəʊ'dʒekt	vt. 融合；吸取, 摄取；使他人态度或外界事物形成内心形象
 introjection	9	.intrәu'dʒekʃәn	n. 投入	[医] 吸取, 摄取
-introjects	10	,ɪntrəʊ'dʒekt	vt. 融合；吸取, 摄取；使他人态度或外界事物形成内心形象
+introjects	9	,ɪntrəʊ'dʒekt	vt. 融合；吸取, 摄取；使他人态度或外界事物形成内心形象
 intromission	10	,intrәu'miʃәn	n. 插入, 入场许可, 干涉, 干预
 intromit	10	.intrәu'mit	vt. 使进入, 插入, 干预
 intromittent	10	,intrәj'mitənt	a. 插入的
@@ -6291,40 +6291,40 @@ introversion	8	.intrәu'vә:ʃәn	n. 内向性, 内省	[医] 内翻, 向内, [�
 introversive	10	.intrәu'vә:siv	a. 内向的, 内省的, 内翻的
 introvert	8	'intrәuvә:t	n. 个性内向者	vt. 使内向, 使内弯, 内陷	vi. 内省, 内弯	a. 性格内向的
 introverted	8	'intrәv\\\\:tid	a. 内向型性格的, 内倾的
-introverting	10	'ɪntrəvɜːt	vt. 使内向；使内倾；使内弯	vi. 成为内弯；成为性格内向的人	n. 内向的人；内翻的东西
+introverting	8	'ɪntrəvɜːt	vt. 使内向；使内倾；使内弯	vi. 成为内弯；成为性格内向的人	n. 内向的人；内翻的东西
 introvertive	10	,intrәu'vә:tiv	a. 内向的
-introverts	10	ˈɪntrəˌvɜ:ts	n. 性格内向的人( introvert的名词复数 )
+introverts	8	ˈɪntrəˌvɜ:ts	n. 性格内向的人( introvert的名词复数 )
 intrude	5	in'tru:d	vi. 闯入, 侵入	vt. 强加于
-intruded	10	in'tru:did	a. 推进的；侵入的
+intruded	5	in'tru:did	a. 推进的；侵入的
 intruder	5	in'tru:dә	n. 侵入者, 干扰者, 妨碍者	[计] 入侵者
-intruders	10	ɪnˈtru:dəz	n. 未请自入者, 闯入者（尤指企图行窃者）( intruder的复数形式 )
-intrudes	10	inˈtru:dz	v. 侵入, 侵扰, 打扰( intrude的第三人称单数 ); 把…强加于
-intruding	9	in'tru:diŋ	v. 侵入, 侵扰, 打扰( intrude的现在分词); 把…强加于
+intruders	5	ɪnˈtru:dəz	n. 未请自入者, 闯入者（尤指企图行窃者）( intruder的复数形式 )
+intrudes	5	inˈtru:dz	v. 侵入, 侵扰, 打扰( intrude的第三人称单数 ); 把…强加于
+intruding	5	in'tru:diŋ	v. 侵入, 侵扰, 打扰( intrude的现在分词); 把…强加于
 intrusion	5	in'tru:ʒәn	n. 闯入, 侵扰	[医] [向内]突入
-intrusions	10	ɪnˈtru:ʒənz	n. 闯入( intrusion的复数形式 ); 打扰; （对某事的）干扰; 干涉
+intrusions	5	ɪnˈtru:ʒənz	n. 闯入( intrusion的复数形式 ); 打扰; （对某事的）干扰; 干涉
 intrusive	5	in'tru:siv	a. 打扰的, 插入的	[法] 闯入的, 侵入的, 干涉的
 intrusively	10	ɪnt'ru:sɪvlɪ	adv. 干扰地, 侵入地
 intrusiveness	8		n. 干涉性；侵扰性；侵入性
 intrust	10	in'trʌst	vt. 信赖, 信托, 交托
 intubate	8	'intju:beit	vt. 把管子插进	[医] 插管
-intubated	10	ˈintjubeitid	v. 把管子插进( intubate的过去式和过去分词 )
-intubating	10	ˈintjubeitɪŋ	v. 把管子插进( intubate的现在分词 )
+intubated	8	ˈintjubeitid	v. 把管子插进( intubate的过去式和过去分词 )
+intubating	8	ˈintjubeitɪŋ	v. 把管子插进( intubate的现在分词 )
 intubation	8		n. 插管, 插管法	[医] 插管[法]
 intuit	8	in'tjuit	v. 由直觉知道
-intuited	10	inˈtju(:)itid	v. 由直觉知道( intuit的过去式和过去分词 )
-intuiting	10	inˈtju(:)itɪŋ	v. 由直觉知道( intuit的现在分词 )
+intuited	8	inˈtju(:)itid	v. 由直觉知道( intuit的过去式和过去分词 )
+intuiting	8	inˈtju(:)itɪŋ	v. 由直觉知道( intuit的现在分词 )	v. 由直觉知道
 intuition	5	.intju:'iʃәn	n. 直觉, 直觉的知识
 intuitional	10	,intju:'iʃənәl	a. 直觉的, 直观的
 intuitionalism	10	,intju:'iʃənәlizəm	n. (=intuitionism) 直觉说, 直观论
 intuitionalist	10	,intju:'iʃənәlist	n. 直觉主义者	a. 直觉主义的
 intuitionism	10	,intju:'iʃənizəm	n. 直觉说, 直观论
 intuitionist	10	,intju:'iʃənist	n. 直觉主义者	a. 直觉主义的
-intuitions	10	ˌɪntjuˈiʃənz	n. 直觉( intuition的复数形式 ); 凭直觉感知的知识; 直觉力
+intuitions	5	ˌɪntjuˈiʃənz	n. 直觉( intuition的复数形式 ); 凭直觉感知的知识; 直觉力
 intuitive	5	in'tju:itiv	a. 直觉的
 intuitively	6		[计] 直觉地
 intuitivism	10	in'tju:itivizəm	n. 直觉说, 直观论,洞察力,直觉知识
 intuitivist	10	in'tju:itivist	n. 直觉主义者	a. 直觉主义的
-intuits	10	inˈtju(:)its	v. 由直觉知道( intuit的第三人称单数 )
+intuits	8	inˈtju(:)its	v. 由直觉知道( intuit的第三人称单数 )
 intumesce	10	.intju:'mes	vi. 膨胀, 肿大	[医] 肿大, 膨大, 隆起
 intumesced	10	ˌintju(:)ˈmest	v. （因受热等）膨胀( intumesce的过去式和过去分词 ); 肿大; 隆起; 沸腾
 intumescence	8	.intju:'mesns	n. 膨胀, 肿大	[医] 肿大, 膨大, 隆起
@@ -6350,9 +6350,9 @@ inunctum	10	i'nʌŋktәm	油膏
 inundant	10	in'ʌndәnt,'inʌn-	a. 泛滥的,势不可挡的
 inundatal	10	i'nʌndәtl	夏涝区植物
 inundate	6	'inʌndeit	vt. 浸水, 泛滥, 淹没, 使充满
-inundated	9	'ɪnəndeɪtɪd	v. 淹没( inundate的过去式和过去分词 ); （洪水般地）涌来; 充满; 给予或交予（太多事物）使难以应付
-inundates	10	ˈɪnʌnˌdeɪts	v. 淹没( inundate的第三人称单数 ); （洪水般地）涌来; 充满; 给予或交予（太多事物）使难以应付
-inundating	10	ˈɪnʌnˌdeɪtɪŋ	v. 淹没( inundate的现在分词 ); （洪水般地）涌来; 充满; 给予或交予（太多事物）使难以应付
+inundated	6	'ɪnəndeɪtɪd	v. 淹没( inundate的过去式和过去分词 ); （洪水般地）涌来; 充满; 给予或交予（太多事物）使难以应付
+inundates	6	ˈɪnʌnˌdeɪts	v. 淹没( inundate的第三人称单数 ); （洪水般地）涌来; 充满; 给予或交予（太多事物）使难以应付
+inundating	6	ˈɪnʌnˌdeɪtɪŋ	v. 淹没( inundate的现在分词 ); （洪水般地）涌来; 充满; 给予或交予（太多事物）使难以应付
 inundation	8	.inʌn'deiʃәn	n. 淹水, 洪水, 大水
 inundatory	10	'ɪnʌndeɪtərɪ	压倒性的
 inundatus	10	'inʌn,deitәs	旱涝交替地区
@@ -6361,7 +6361,7 @@ inurbane	10	.inә:'bein	a. 粗野的, 无礼的, 粗鄙的
 inurbanity	10	.inә:'bæniti	n. 粗野, 粗鄙, 无礼
 inure	8	i'njuә	vt. 使习惯于	vi. 生效
 inured	8		a. 习惯的, 坚强的
-inuring	10	ɪnˈjʊərɪŋ	v. 使习惯（于）( inure的现在分词 )
+inuring	8	ɪnˈjʊərɪŋ	v. 使习惯（于）( inure的现在分词 )	vt. 使习惯于	vi. 生效
 inurn	10	in'ә:n	vt. 把骨灰装罐, 埋葬
 inuroyleanol	10	i'njurɔili:nɔl	罗复酚
 inusterol	10	i'njustәrɔl	旋覆花甾醇
@@ -6371,10 +6371,10 @@ inutility	10	.inju:'tiliti	n. 无益, 无用, 无益的物
 inutterable	10	in'ʌtәrәbl	a. <古>=unutterable
 invacuo	10	in 'vækju:әu	[拉]在真空中, 与现实脱节
 invade	4	in'veid	vt. 侵入, 拥入, 侵略, 侵袭	[法] 强入, 侵犯, 侵略
-invaded	9	inˈveidid	v. 侵入, 侵略( invade的过去式和过去分词 ); 涌入; 侵袭; 侵犯
+invaded	4	inˈveidid	v. 侵入, 侵略( invade的过去式和过去分词 ); 涌入; 侵袭; 侵犯
 invader	5	in'veidә	n. 侵略者	[化] 侵入物
-invades	10	inˈveidz	v. 侵入, 侵略( invade的第三人称单数 ); 涌入; 侵袭; 侵犯
-invading	7	inˈveidɪŋ	v. 侵入, 侵略( invade的现在分词 ); 涌入; 侵袭; 侵犯
+invades	4	inˈveidz	v. 侵入, 侵略( invade的第三人称单数 ); 涌入; 侵袭; 侵犯
+invading	4	inˈveidɪŋ	v. 侵入, 侵略( invade的现在分词 ); 涌入; 侵袭; 侵犯
 invaginate	10	in'vædʒineit	v. 收进鞘中
 invaginated	10	inˈvædʒineitid	v. 收进鞘中, 套进内部( invaginate的过去式和过去分词 )
 invaginating	10	inˈvædʒineitɪŋ	v. 收进鞘中, 套进内部( invaginate的现在分词 )
@@ -6382,14 +6382,14 @@ invagination	10	in,vædʒi'neiʃәn	n. 入鞘, 凹入, 反折, 反折处, 凹入
 invalid	5	in'vælid	n. 病人, 残废者	a. 有病的, 无效的
 invalid fare	5		病号饭
 invalidate	6	in'vælideit	vt. 使无效	[法] 使无效, 使无效力, 使作废
-invalidated	10	ɪnˈvælɪˌdeɪtid	v. 使无效( invalidate的过去式和过去分词 ); 使作废; 证明…错误; 使站不住脚
-invalidates	10	ɪnˈvælɪˌdeɪts	v. 使无效( invalidate的第三人称单数 ); 使作废; 证明…错误; 使站不住脚
-invalidating	10	ɪnˈvælɪˌdeɪtɪŋ	v. 使无效( invalidate的现在分词 ); 使作废; 证明…错误; 使站不住脚
+invalidated	6	ɪnˈvælɪˌdeɪtid	v. 使无效( invalidate的过去式和过去分词 ); 使作废; 证明…错误; 使站不住脚
+invalidates	6	ɪnˈvælɪˌdeɪts	v. 使无效( invalidate的第三人称单数 ); 使作废; 证明…错误; 使站不住脚
+invalidating	6	ɪnˈvælɪˌdeɪtɪŋ	v. 使无效( invalidate的现在分词 ); 使作废; 证明…错误; 使站不住脚
 invalidation	9	in.væli'deiʃәn	n. 无效, 失效	[法] 无效, 作废
 invalidism	10	'invәli:dizm	n. 病弱, 伤残
 invalidity	7	.invә'liditi	n. 无效, 无价值, 病弱	[医] 病废, 劳动能力丧失
 invalidly	10	ˊinvәlidli	adv. 无用地;无价值地
-invalids	10	inˈvælidz	n. 病人, 残疾者( invalid的名词复数 )
+invalids	5	inˈvælidz	n. 病人, 残疾者( invalid的名词复数 )
 invaluable	4	in'væljuәbl	a. 无价的, 价值无法衡量的
 invaluably	10	in'væljuәbli	adv. 无法评价, 非常贵重
 invandrare	10	'invɑ:ndrɑ:rә	[单复同]<瑞典语> n.( 在瑞典的) 客籍劳工
@@ -6401,7 +6401,7 @@ invariance	8	in'veәriәns	n. 不变性	[计] 不变性, 不变式
 invariant	8	in'vєәriәnt	a. 无变化的, 不变的	n. 不变量
 invasin	10	in'veisin	侵袭素
 invasion	3	in'veiʒәn	n. 侵犯, 侵入, 侵害	[医] 侵袭, 侵入, 发病
-invasions	10	inˈveiʒənz	n. 武装入侵( invasion的复数形式 ); （尤指烦扰的）涌入; 侵犯; 干预
+invasions	3	inˈveiʒənz	n. 武装入侵( invasion的复数形式 ); （尤指烦扰的）涌入; 侵犯; 干预
 invasive	5	in'veisiv	a. 侵入的, 侵略性的, 攻击性的
 invasiveness	9		n. 侵略性, 侵袭性	[医] 侵入力, 侵袭力
 invected	10	in'vektid	a. (纹章)以细小的凸出半圆(或弧线)作边周的
@@ -6409,33 +6409,33 @@ invection	10	in'vekʃәn	从外部来源引进某物, 某物从外部传入
 invective	7	in'vektiv	n. 恶言漫骂, 臭骂	a. 漫骂的, 非难的, 恶言的
 invectively	10	ɪn'vektɪvlɪ	adv. 非难地, 恶言恶语地
 inveigh	8	in'vei	vi. 痛骂, 漫骂, 臭骂
-inveighed	10	inˈveid	v. 猛烈抨击, 痛骂, 谩骂( inveigh的过去式和过去分词 )
+inveighed	8	inˈveid	v. 猛烈抨击, 痛骂, 谩骂( inveigh的过去式和过去分词 )
 inveigher	10	ɪn'veɪɡər	n. 谩骂者, 抨击者
-inveighing	10	inˈveiŋ	v. 猛烈抨击, 痛骂, 谩骂( inveigh的现在分词 )
-inveighs	10	inˈveiz	v. 猛烈抨击, 痛骂, 谩骂( inveigh的第三人称单数 )
+inveighing	8	inˈveiŋ	v. 猛烈抨击, 痛骂, 谩骂( inveigh的现在分词 )
+inveighs	8	inˈveiz	v. 猛烈抨击, 痛骂, 谩骂( inveigh的第三人称单数 )
 inveigle	8	in'veiɡl. -'vi:-	vt. 诱骗；诱使
-inveigled	10	ɪnˈveɪgəld	v. 诱骗, 引诱( inveigle的过去式和过去分词 )
-inveigles	10	ɪnˈveɪgəlz	v. 诱骗, 引诱( inveigle的第三人称单数 )
-inveigling	10	ɪnˈveɪgəlɪŋ	v. 诱骗, 引诱( inveigle的现在分词 )
+inveigled	8	ɪnˈveɪgəld	v. 诱骗, 引诱( inveigle的过去式和过去分词 )
+inveigles	8	ɪnˈveɪgəlz	v. 诱骗, 引诱( inveigle的第三人称单数 )
+inveigling	8	ɪnˈveɪgəlɪŋ	v. 诱骗, 引诱( inveigle的现在分词 )
 invenit	10	in'vi:nit	<拉>(某人)发明,( 某人) 设计( = he invented it 或sheinvented it)
 invenol	10	'invәnɔl	依凡诺, 磺胺丁脲
 invent	3	in'vent	vt. 发明, 创作, 虚构	[机] 发明
-invented	8	ɪn'ventɪd	n. 虚拟	v. 发明, 创造( invent的过去式和过去分词 ); 编造
+invented	3	ɪn'ventɪd	n. 虚拟	v. 发明, 创造( invent的过去式和过去分词 ); 编造
 inventer	10	in'ventә(r)	n. 发明者, 发明家
 inventible	10	in'ventəbl	a. 可发明的
-inventing	9	inˈventɪŋ	v. 发明, 创造( invent的现在分词 ); 编造
+inventing	3	inˈventɪŋ	v. 发明, 创造( invent的现在分词 ); 编造
 invention	4	in'venʃәn	n. 发明, 创作能力, 虚构的故事	[经] 发明
-inventions	10	inˈvenʃənz	n. 发明( invention的复数形式 ); 捏造; 创造力; 发明物
+inventions	4	inˈvenʃənz	n. 发明( invention的复数形式 ); 捏造; 创造力; 发明物
 inventive	6	in'ventiv	a. 善于创造的, 发明的
 inventively	9	in'ventivli	adv. 有创造力地；率先的
 inventiveness	7		n. 发明创造能力, 创造性
 inventor	5	in'ventә	n. 发明家	[法] 发明人, 发明家, 创造者
 inventorial	10	,invən'tɔ:riəl	a. inventory的变形
-inventories	10	/ˈɪnvəntri/	n. 总结( inventory的名词复数 ); 细账; 存货清单（或财产目录）的编制
-inventors	10	ɪn'ventəz	n. 发明家, 发明者( inventor的复数形式 )
+inventories	3	/ˈɪnvəntri/	n. 总结( inventory的名词复数 ); 细账; 存货清单（或财产目录）的编制
+inventors	5	ɪn'ventəz	n. 发明家, 发明者( inventor的复数形式 )
 inventory	3	'invәntәri	n. 详细目录, 存货清单	vt. 列入详细目录, 清点存货	[计] 存货清单
 inventress	10	in'ventris	n. 发明家	n. 女发明家
-invents	10	inˈvents	v. 发明, 创造( invent的第三人称单数 ); 编造
+invents	3	inˈvents	v. 发明, 创造( invent的第三人称单数 ); 编造
 inveracious	10	invә'reiʃәs	a. 不真实的,虚假的
 inveracity	10	.invә'ræsәti	n. 不诚实, 无诚意, 假话	[法] 不诚实, 谎言, 虚伪
 inverarite	10	'invәrә,rait	镍硫铁矿
@@ -6449,47 +6449,47 @@ invernite	10	invә:'nait	闪云斑状花岗岩
 inverse	6	in'vә:s	a. 倒转的, 相反的	n. 反向, 反面	[计] 反白, 反色
 inversely	7		adv. 相反地	[机] 反的, 反对
 inversion	5	in'vә:ʃәn	n. 倒转, 倒置, 倒装	[化] 反转; 倒反; 反演; 转化
-inversions	10	ɪnˈvɜ:ʒənz	n. 倒置( inversion的复数形式 ); （尤指词序）倒装; 转化; （染色体的）倒位
+inversions	5	ɪnˈvɜ:ʒənz	n. 倒置( inversion的复数形式 ); （尤指词序）倒装; 转化; （染色体的）倒位
 inversive	10	in'vә:siv	a. 反向的	[医] [蔗糖]转化的
 invert	6	in'vә:t	a. 转化的	vt. 使反转, 使颠倒, 使转化	n. 颠倒的事物	[计] 倒置; 反转
 invertase	10	in'vә:teis	n. 转化酶	[化] 转化酶; β呋喃果糖苷酶
 invertebrate	7	in'vә:tәbrit	a. 无脊椎的, 无骨气的	n. 无脊椎动物, 无骨气的人
 invertebrated	10	ɪn'vɜːtɪbrət	a. 【动物学】；无脊椎的	n. 无脊椎动物；无骨气者；软弱无能者；意志薄弱者
-invertebrates	10	ɪn'vɜ:təbreɪts	n. 无脊椎动物( invertebrate的复数形式 )
+invertebrates	7	ɪn'vɜ:təbreɪts	n. 无脊椎动物( invertebrate的复数形式 )
 inverted	5	in'vә:tid	a. 倒转的, 反向的
 invertendo	10	in'vә:tendәu	反比定理
 inverter	8	in'vә:tә	n. 倒转者, 换流器, 反相器	[计] 反相器
 invertin	10	in'vә:tin	n. 转化酵素
-inverting	9		[计] 反相的
+inverting	6		[计] 反相的
 invertomer	10	in'vә:tәmә	反演体
-inverts	10	inˈvə:ts	v. 使倒置, 使反转( invert的第三人称单数 )
+inverts	6	inˈvə:ts	v. 使倒置, 使反转( invert的第三人称单数 )
 invest	3	in'vest	vt. 投资, 花费, 笼罩, 授予	vi. 投资, 利用
 invest capital	3		投入资金
 invest in	3		投资于, 买进
 invest with	3		授予
 investable	10	in'vestәbl	a. 可供投资的
-invested	8		vt. 投资, 花费
+invested	3		vt. 投资, 花费
 investigable	10	in'vesti^әbl	a. 可调查研究的
 investigate	2	in'vestigeit	v. 调查, 审查
-investigated	9	inˈvestiɡeitid	v. 调查( investigate的过去式和过去分词 ); 审查; 侦查; 研究
-investigates	10	inˈvestiɡeits	n. 调查( investigate的名词复数 ); 审查; 侦查; 研究	v. 调查( investigate的第三人称单数 ); 审查; 侦查; 研究
-investigating	7		[法] 调查, 调查研究, 审查
+investigated	2	inˈvestiɡeitid	v. 调查( investigate的过去式和过去分词 ); 审查; 侦查; 研究
+investigates	2	inˈvestiɡeits	n. 调查( investigate的名词复数 ); 审查; 侦查; 研究	v. 调查( investigate的第三人称单数 ); 审查; 侦查; 研究
+investigating	2		[法] 调查, 调查研究, 审查
 investigation	2	in.vesti'geiʃәn	n. 调查, 审查	[医] 调查, 调查研究
 investigational	8		[医]调查研究的
-investigations	10	ɪnvestɪ'ɡeɪʃnz	n. （正式的）调查( investigation的复数形式 ); 侦查; 科学研究; 学术研究
+investigations	2	ɪnvestɪ'ɡeɪʃnz	n. （正式的）调查( investigation的复数形式 ); 侦查; 科学研究; 学术研究
 investigative	4	in'vestigeitiv	a. 审查的, 调查的, 好研究的	[法] 调查的, 审查的, 受调查研究的
 investigator	3	in'vestigeitә	n. 调查者, 审查者	[法] 审查员, 侦查员, 调查员
-investigators	8	ɪn'vestɪɡeɪtəz	n. 调查者, 审查者( investigator的名词复数 )
+investigators	3	ɪn'vestɪɡeɪtəz	n. 调查者, 审查者( investigator的名词复数 )
 investigatory	8	in'vesti^eitәri	a. 调查的, 审查的
-investing	5		[医] 包埋, 围模
+investing	3		[医] 包埋, 围模
 investitive	10	in'vestitiv	a. 授权的, 封爵的
 investiture	8	in'vestitʃә	n. 授职, 封爵	[法] 授受, 授职, 授权
-investitures	10	ɪnˈvestəˌtʃʊəz	n. 授权, 授职（仪式）( investiture的复数形式 )
+investitures	8	ɪnˈvestəˌtʃʊəz	n. 授权, 授职（仪式）( investiture的复数形式 )
 investment	1	in'vestmәnt	n. 投资	[医] 包埋料, 围模料, 包埋法, 围模法
 investment advisor	4	inˈvestmənt ædˈvaɪzə	投资顾问
 investor	2	in'vestә	n. 投资者	[经] 投资者
-investors	10	ɪn'vestəz	n. 投资者, 出资者( investor的复数形式 )
-invests	10	inˈvests	v. 投资, 花费( invest的第三人称单数 ); 授予; （把资金）投入; 投入（时间、精力等）
+investors	2	ɪn'vestəz	n. 投资者, 出资者( investor的复数形式 )
+invests	3	inˈvests	v. 投资, 花费( invest的第三人称单数 ); 授予; （把资金）投入; 投入（时间、精力等）
 inveteracy	10	in'vetәrәsi	n. 根深蒂固, 积习
 inveterate	7	in'vetәrit	a. 根深的, 成癖的, 积习的	[医] 慢性顽固性的, 绵延难治的
 inveterately	10	ɪn'vetərətlɪ	adv. 根深蒂固地, 积习地
@@ -6500,15 +6500,15 @@ invidiously	9	ɪn'vɪdɪəslɪ	adv. 惹人怨恨地, 不公平地
 invidiousness	10	ɪn'vɪdɪəsnəs	n. 不公
 invierno	10	in'viәnәu	热带美洲雨季
 invigilate	8	in'vidʒileit	vi. 看守, 监考
-invigilated	10	inˈvidʒileitid	v. 监考( invigilate的过去式和过去分词 )
-invigilates	10	inˈvidʒileits	n. 监考( invigilate的名词复数 )	v. 监考( invigilate的第三人称单数 )
-invigilating	10	ɪn'vɪdʒɪleɪtɪŋ	v. 监考( invigilate的现在分词 )
+invigilated	8	inˈvidʒileitid	v. 监考( invigilate的过去式和过去分词 )
+invigilates	8	inˈvidʒileits	n. 监考( invigilate的名词复数 )	v. 监考( invigilate的第三人称单数 )
+invigilating	8	ɪn'vɪdʒɪleɪtɪŋ	v. 监考( invigilate的现在分词 )	vi. 看守, 监考
 invigilation	10	ɪnˌvɪdʒɪ'leɪʃn	监考
 invigilator	10	in'vidʒileitә(r)	n. 监考人	[计] 监视器
 invigorant	10	in'vi^әrәnt	n. 补药,滋补品
 invigorate	7	in'vigәreit	vt. 使精力充沛, 鼓舞, 搞活, 使健壮
-invigorated	9	ɪnˈvɪgəˌreɪtid	v. 使生气勃勃, 使精力充沛, 使健壮( invigorate的过去式和过去分词 )
-invigorates	10	ɪnˈvɪgəˌreɪts	v. 使生气勃勃, 使精力充沛, 使健壮( invigorate的第三人称单数 )
+invigorated	7	ɪnˈvɪgəˌreɪtid	v. 使生气勃勃, 使精力充沛, 使健壮( invigorate的过去式和过去分词 )
+invigorates	7	ɪnˈvɪgəˌreɪts	v. 使生气勃勃, 使精力充沛, 使健壮( invigorate的第三人称单数 )
 invigorating	7	in'vigәreitiŋ	a. 精力充沛的, 生气勃勃的
 invigoration	10	in.vigә'reiʃәn	n. 精力充沛, 身心愉快, 鼓舞
 invigorative	10	in'vigәreitiv	a. 有精力的, 强壮的, 激励的
@@ -6534,15 +6534,15 @@ invisibly	7	in'vizәbli	adv. 看不见地, 看不出地
 invitation	3	.invi'teiʃәn	n. 邀请, 请柬, 引诱	[经] 邀请, 招待, 吸引
 invitation letter	3	ˌɪnviˈteiʃən ˈletə	n. 邀请函，邀请信
 invitational	7	,invi'teiʃənәl	a. (限于被)邀请的,怂恿
-invitations	10	ˌɪnviˈteiʃənz	n. （口头或书面的）邀请( invitation的复数形式 ); 请柬; 鼓励; （尤指）怂恿
+invitations	3	ˌɪnviˈteiʃənz	n. （口头或书面的）邀请( invitation的复数形式 ); 请柬; 鼓励; （尤指）怂恿
 invitatories	10	ɪn'vaɪtət(ə)rɪ	a. 邀请的	n. 请祈祷的赞美诗；宣召
 invitatory	10	in'vaitәtәri	a. 邀请的
 invite	2	in'vait	vt. 邀请, 请求, 引起, 招致	n. 邀请
 invite out	2	inˈvait aut	请（某人）出去
-invited	7		v. 邀请；引起, 招致（invite的过去分词）
+invited	2		v. 邀请；引起, 招致（invite的过去分词）
 invitee	8	.invai'ti:	n. 被邀请者	[法] 被邀请者
-invites	10	inˈvaits	v. 邀请( invite的第三人称单数 ); 请求; 引诱; 招致
-inviting	5	in'vaitiŋ	a. 引人动心的, 有魅力的	[法] 诱惑人的, 动人心的
+invites	2	inˈvaits	v. 邀请( invite的第三人称单数 ); 请求; 引诱; 招致
+inviting	2	in'vaitiŋ	a. 引人动心的, 有魅力的	[法] 诱惑人的, 动人心的
 invitingly	8	ɪn'vaɪtɪŋlɪ	adv. 吸引人地, 诱人地; 动人地
 invito	10	in'vitәu	引诱, 挑引
 invitro	10	in'vi:trәu	在活体外部(的), 在人造环境内(的)
@@ -6550,14 +6550,14 @@ invocate	10	'invәukeit	vt.<古> =invoke
 invocated	10	ˈinvəukeitid	v. <古>调用( invocate的过去式和过去分词 )
 invocating	10	ˈinvəukeitɪŋ	v. <古>调用( invocate的现在分词 )
 invocation	6	.invәu'keiʃәn	n. 祈祷, 符咒
-invocations	10	ˌɪnvəˈkeɪʃənz	n. 祈祷( invocation的复数形式 ); 乞求; 乞灵; 乞求神助
+invocations	6	ˌɪnvəˈkeɪʃənz	n. 祈祷( invocation的复数形式 ); 乞求; 乞灵; 乞求神助
 invocative	10	in'vɔkәtiv,'invәjkeitiv	a. 祈求的, 祈愿的
 invocatory	10	in'vɒkәtәri	a. 祈求的, 祈愿的
 invoice	5	'invɒis	n. 发票, 发货单	v. 开发票, 记清单
-invoiced	9		v. 开发票（invoice的过去式与过去分词形式）
-invoicing	8	'invɔisiŋ	n. 发票；货品计价
+invoiced	5		v. 开发票（invoice的过去式与过去分词形式）
+invoicing	5	'invɔisiŋ	n. 发票；货品计价
 invoke	4	in'vәuk	vt. 祈求, 恳求, 实行, 援引, 引起	[计] 调用; 请求
-invokes	10	ɪnˈvəʊks	v. 援引( invoke的第三人称单数 ); 行使（权利等）; 祈求救助; 恳求
+invokes	4	ɪnˈvəʊks	v. 援引( invoke的第三人称单数 ); 行使（权利等）; 祈求救助; 恳求
 involatile	10	in'vɔlәtail	不挥发的
 involucel	10	in'vɒljusel	n. 小总苞	[医] 小总苞(植物)
 involucellate	10	in'vɔljusәleit	具小总苞的
@@ -6575,12 +6575,12 @@ involute	10	'invәlu:t	a. 纷乱的, 复杂的, 内卷的	n. 渐开线	vi. 内�
 involuted	10	'invәlju:tid	a. 复杂的；纷乱的；恢复原状的
 involution	9	.invә'lu:ʃәn	n. 卷绕, 内卷, 回旋	[医] 退化, 复旧, 内转
 involve	1	in'vɒlv	vt. 包括, 使陷于, 潜心于, 包围	[医] 累及, 牵涉, 包含
-involved	2	in'vɔlvd	a. 难懂的, 复杂的, 不易懂的, 卷入...之中的, 累及..., 与...有关, 被纠缠的	[计] 包含, 涉及
-involved in	2		涉及；包含；牵涉进…
+involved	1	in'vɔlvd	a. 难懂的, 复杂的, 不易懂的, 卷入...之中的, 累及..., 与...有关, 被纠缠的	[计] 包含, 涉及
+involved in	1		涉及；包含；牵涉进…
 involvedly	10	in'vɔlvdli	adv. involved的变形
 involvedness	10	in'vɔlvdnis	n. involved的变形
 involvement	3	in'vɔlvmәnt	n. 卷入, 牵连, 包含, 困窘	[经] 财政困难, 经济上的困窘
-involvements	10	ɪnˈvɔlvmənts	n. 参与( involvement的复数形式 ); 加入; 插手; 耗费时间
+involvements	3	ɪnˈvɔlvmənts	n. 参与( involvement的复数形式 ); 加入; 插手; 耗费时间
 invulnerability	8	in.vʌlnәrә'biliti	n. 不会受伤害, 刀枪不入, 无懈可击的
 invulnerable	7	in'vʌlnәrәbl	a. 不会受伤害的, 刀枪不入的, 无懈可击的, 无可反驳的
 invulnerably	10	in'vʌlnərəbl	adv. invulnerable（不会受伤害的, 刀枪不入的）的变形
@@ -6604,8 +6604,8 @@ inwinter	10	'inwintә(r)	vt.护饲(羊群等)在室内过冬
 inwit	10	'inwit	n. 良知,理解
 inworks	10	'in'w\\\\:ks	a. <英>发生在工厂内的
 inwound	10	in'wajnd	inwind的过去式和过去分词
-inwove	10	,in'wәjv	v. inweave的过去式
-inwoven	10	,in'wәjvən	v. inweave的过去分词
+inwove	10	,in'wәjv	v. inweave的过去式	vt. 使织入, 使交织
+inwoven	10	,in'wәjvən	v. inweave的过去分词	vt. 使织入, 使交织
 inwrap	10	in'ræp	v. 包囊,围绕...
 inwreathe	10	in'ri:ð	v. 饰,一以花环,包围,围绕
 inwrought	10	.in'rɒ:t	a. 织入的, 刺绣的, 嵌入的
@@ -6666,14 +6666,14 @@ ionicity	10	,aiә'nisәti	n. 电离度, 离子性	[机] 离子性
 ionisation	10	,aiənai'zeiʃən, -ni'z-	n. 电离作用（等于ionization）
 ionise	9	'aiәnaiz	v. <主英>=ionize
 ionised	9	'aiənaiz	vt. 电离（等于ionize）
-ionising	10	'aiənaiz	vt. 电离（等于ionize）
+ionising	9	'aiənaiz	vt. 电离（等于ionize）
 ionium	10	ai'әuniәm	n. 锾(钍同位素)	[医] 锾(第90号元素钍的放射性同位素)
 ionizability	10	,aiәnaizә'biliti	n. 电离度
 ionizable	10	'aɪənaɪzəbl	a. 可电离的
 ionization	8	.aiәnai'zeiʃәn	n. 离子化, 电离	[化] 电离; 电离作用
 ionize	7	'aiәnaiz	vt. 使离子化	vi. 电离
-ionized	8	'ɑɪəˌnɑɪz	v. （使）电离, （使）成离子( ionize的过去式和过去分词 )
-ionizing	9	'aɪənaɪzɪŋ	v. （使）电离, （使）成离子( ionize的现在分词 )
+ionized	7	'ɑɪəˌnɑɪz	v. （使）电离, （使）成离子( ionize的过去式和过去分词 )
+ionizing	7	'aɪənaɪzɪŋ	v. （使）电离, （使）成离子( ionize的现在分词 )
 ionocolorimeter	10	ai,ɔnә,kʌlә'rimitә	氢离子比色计
 ionogemi	10	aiә'nɔdʒimi	[化, 物]离子化的
 ionography	10	,aiә'nɔ^rәfi	离子谱法
@@ -6770,7 +6770,7 @@ irina	6		n. 伊丽娜（人名）
 iris	5	'airis	n. 虹膜, 鸢尾属植物, 虹, 虹彩	[化] 可变光阑
 irisated	10	'aiəriseitid	a. 彩虹色的,虹彩的
 irised	10	'aiәrist	a. 彩虹色的
-irises	10	ˈaɪərɪsiz	n. 虹( iris的名词复数 ); 虹膜; 虹彩; 鸢尾（花）
+irises	5	ˈaɪərɪsiz	n. 虹( iris的名词复数 ); 虹膜; 虹彩; 鸢尾（花）
 irish	2	'airiʃ	n. 爱尔兰人, 爱尔兰语	a. 爱尔兰的
 irish bull	4		自相矛盾的说法
 irish coffee	2		n. 爱尔兰咖啡（一种鸡尾酒）
@@ -6781,14 +6781,14 @@ irish sea	2		爱尔兰海
 irish stew	5		爱尔兰炖肉；土豆洋葱煮肉
 irish whiskey	5		爱尔兰威士忌
 irishman	5	'airiʃmәn	n. 爱尔兰人
-irishmen	10	'aiəriʃmən	n. 爱尔兰人
+irishmen	5	'aiəriʃmən	n. 爱尔兰人
 irishry	10	ˈaɪərɪʃri:	（集合词）爱尔兰人, 爱尔兰人性格
 irishwoman	9	'airiʃwumәn	n. 爱尔兰妇女
 iritis	10	aiә'raitis	n. 虹膜炎	[医] 虹膜炎
 irk	7	ә:k	vt. 使厌倦, 使苦恼
-irked	9	ɜ:kt	v. <正, 文>使烦恼, 激怒( irk的过去式和过去分词 )
-irking	10	ɜ:kɪŋ	v. <正, 文>使烦恼, 激怒( irk的现在分词 )
-irks	10	ɜ:ks	v. <正, 文>使烦恼, 激怒( irk的第三人称单数 )
+irked	7	ɜ:kt	v. <正, 文>使烦恼, 激怒( irk的过去式和过去分词 )
+irking	7	ɜ:kɪŋ	v. <正, 文>使烦恼, 激怒( irk的现在分词 )
+irks	7	ɜ:ks	v. <正, 文>使烦恼, 激怒( irk的第三人称单数 )
 irksome	7	'ә:ksәm	a. 厌恶的, 讨厌的, 令人厌烦的
 irksomely	10	ˊәːksәmli	adv. 讨厌地;厌恶地
 irksomeness	10	ˊәːksәmnis	n. 讨厌;厌恶
@@ -6825,7 +6825,7 @@ ironbark	10	ˊaiәnbaːk	n. 各种由加利树[桉树]
 ironbound	10	'aiәnbaund	a. 包铁的, 坚硬的
 ironbridge	9		n. 英国大铁桥（世界上第一座铁桥）
 ironclad	7	'aiәnclæd	a. 装甲的, 铁定的	[法] 打不破, 装甲的, 镶铁的
-ironed	9	ˈaiənd	v. 熨平( iron的过去式和过去分词 ); 用鱼叉叉（鱼）; 用铁铸成; 给…加铁具（以使牢固）
+ironed	2	ˈaiənd	v. 熨平( iron的过去式和过去分词 ); 用鱼叉叉（鱼）; 用铁铸成; 给…加铁具（以使牢固）
 ironer	10	'aiәnә	n. 烫衣者(工具)
 ironfisted	10	'aiәn.fistid	a. 吝啬的, 残忍的
 irongrey	10	ˊaiәngrei	n. 铁灰色
@@ -6834,8 +6834,8 @@ ironhearted	10	'aiәn'hɑ:tid	a. 铁石心肠的
 ironic	4	aiә'rɔnik	a. 冷嘲的, 挖苦的, 反话的, 讽刺的, 令人啼笑皆非的, 出乎意料的
 ironical	7	ai'rɒnikl	a. 讽刺的, 用反语的
 ironically	4		adv. 冷嘲地, 挖苦地, 讽刺地, 令人啼笑皆非地
-ironies	10	ˈaiərəniz	n. 反语( irony的复数形式 ); 冷嘲; 具有讽刺意味的事; 嘲弄
-ironing	6	'aiәniŋ	n. 熨烫
+ironies	4	ˈaiərəniz	n. 反语( irony的复数形式 ); 冷嘲; 具有讽刺意味的事; 嘲弄
+ironing	2	'aiәniŋ	n. 熨烫
 ironise	10	'aiәrәnaiz	v. <主英>=ironize
 ironist	9	'airәnist	n. 讽刺家, 讽刺作家
 ironize	10	'aiәrәnaiz	vt.冷嘲,挖苦,使具讽刺意味	vi.冷嘲,挖苦
@@ -6854,7 +6854,7 @@ ironware	10	'aiәnwєә	n. 五金
 ironwood	8	'aiәnwud	n. 铁木
 ironwork	7	'aiәnwә:k	n. 铁制品
 ironworker	8	'aiәn,w\\\\:kә(r)	n. 钢铁工人, 铁器工人
-ironworks	10	'aiәnw\\\\:ks	n. 钢铁厂
+ironworks	7	'aiәnw\\\\:ks	n. 钢铁厂
 irony	4	'aiәrәni	n. 反语, 讽刺, 具有讽刺意味的事
 iroquoian	9	,irә'kwɔiәn	a. 易洛魁族人的
 iroquois	9	'irәkwɔi, 'irәkwɔiz	n. 易洛魁人
@@ -6863,10 +6863,10 @@ irradiance	10	i'reidiәns	n. 光辉, 灿烂, 启示, 辐照度	[计] 辐照度
 irradiant	10	i'reidiәnt	a. 光辉的, 灿烂的
 irradiate	8	i'reidieit	vt. 照耀, 启发, 使灿烂, 放射	vi. 发光, 变灿烂
 irradiated	8	ɪˈreɪdi:ˌeɪtid	v. 照亮( irradiate的过去式和过去分词 ); 使发光; 使生辉; 用X射线等治疗
-irradiates	10	ɪˈreɪdi:ˌeɪts	n. 照亮( irradiate的名词复数 ); 使发光; 使生辉; 用X射线等治疗	v. 照亮( irradiate的第三人称单数 ); 使发光; 使生辉; 用X射线等治疗
-irradiating	10	ɪˈreɪdi:ˌeɪtɪŋ	v. 照亮( irradiate的现在分词 ); 使发光; 使生辉; 用X射线等治疗
+irradiates	8	ɪˈreɪdi:ˌeɪts	n. 照亮( irradiate的名词复数 ); 使发光; 使生辉; 用X射线等治疗	v. 照亮( irradiate的第三人称单数 ); 使发光; 使生辉; 用X射线等治疗
+irradiating	8	ɪˈreɪdi:ˌeɪtɪŋ	v. 照亮( irradiate的现在分词 ); 使发光; 使生辉; 用X射线等治疗
 irradiation	7	i.reidi'eiʃәn	n. 发光, 光线, 照射	[化] 辐射; 辐照
-irradiations	10	ɪ,reɪdɪ'eɪʃ(ə)n	n. 照射；发光, 放射
+irradiations	7	ɪ,reɪdɪ'eɪʃ(ə)n	n. 照射；发光, 放射
 irradiative	10	i'reidieitiv	a. 有放射力的, 有启发的
 irradiator	10	i'reidieitә(r)	n. 辐照器	[化] 辐照器; 辐照机
 irradicable	8	i'rædikәbl	a. 不能根除的
@@ -6906,15 +6906,15 @@ irrefutably	9		不能反驳的	不能回答的	不可否认的
 irreg	10	ɪ'reɡ	abbr. irregular 不规则的; 不定期的; （复数）等外品; irregularly 不规则地
 irregardless	9	,iri'^ɑ:dlis	a. & adv.<口><非规范>=regardless
 irregular	5	i'regjulә	n. 不规则物, 不合规格之物	a. 不规则的, 不整齐的, 不合法的
-irregularities	10	ɪreɡjʊ'lærɪtɪz	n. 不规则( irregularity的名词复数 ); 不平整; 不整齐; 不规则的事物
+irregularities	5	ɪreɡjʊ'lærɪtɪz	n. 不规则( irregularity的名词复数 ); 不平整; 不整齐; 不规则的事物
 irregularity	5	i.regju'læriti	n. 不规则, 例外, 违反规则的行为	[化] 不匀度
 irregularly	7		adv. 不规则, 不整齐, 不合法
-irregulars	10	ɪ'regju:ləz	n. 非正规军军人( irregular的复数形式 )
+irregulars	5	ɪ'regju:ləz	n. 非正规军军人( irregular的复数形式 )
 irrelated	10	,iri'leitid	a. 不相关的,风牛马不相及的
 irrelative	10	i'relәtiv	a. 无关系的
 irrelevance	7	i'relivәns	n. 不相关, 离题, 不相关的事物(言论)	[计] 不相关性, 不恰当组合
-irrelevances	10	iˈreləvənsiz	n. 枝节问题( irrelevance的复数形式 )
-irrelevancies	10	ɪˈreləvənsi:z	n. 不恰当, 离题, 不相干的事物( irrelevancy的复数形式 )
+irrelevances	7	iˈreləvənsiz	n. 枝节问题( irrelevance的复数形式 )
+irrelevancies	8	ɪˈreləvənsi:z	n. 不恰当, 离题, 不相干的事物( irrelevancy的复数形式 )
 irrelevancy	8		n. 无关, 离题, 不中肯, 不相干, 不相干的话, 无关的事实, 枝节问题	[法] 无关联的事, 离题, 不相平
 irrelevant	4	i'relәvәnt	a. 不恰当的, 无关系的, 不相干的	[法] 无关的, 不相干的, 离题的
 irrelevantly	9	ɪ'reləvəntlɪ	adv. 不恰当地, 不合适地; 不相关地
@@ -6984,8 +6984,8 @@ irridenta	10	ˌɪrɪ'dentə	n. （根据历史或居民的种族）应属一国�
 irrigable	10	'irigәbl	a. 可灌溉的
 irrigate	7	'irigeit	vt. 灌溉, 冲洗伤口, 使清新	vi. 灌溉
 irrigated	7	ˈɪrɪˌgeɪtid	a. [医]冲洗的	v. 灌溉( irrigate的过去式和过去分词 ); 冲洗（伤口）
-irrigates	10	ˈɪrɪˌgeɪts	v. 灌溉( irrigate的第三人称单数 ); 冲洗（伤口）
-irrigating	10	ˈɪrɪˌgeɪtɪŋ	v. 灌溉( irrigate的现在分词 ); 冲洗（伤口）
+irrigates	7	ˈɪrɪˌgeɪts	v. 灌溉( irrigate的第三人称单数 ); 冲洗（伤口）
+irrigating	7	ˈɪrɪˌgeɪtɪŋ	v. 灌溉( irrigate的现在分词 ); 冲洗（伤口）
 irrigation	4	.iri'geiʃәn	n. 灌溉, 冲洗	[医] 冲洗法, 灌溉
 irrigation ditch	4	ˌiriˈɡeiʃən ditʃ	灌渠; 渠道
 irrigative	10	'iri^eitiv	a. 灌溉的, 冲洗的
@@ -6996,14 +6996,14 @@ irritable	6	'iritәbl	a. 易怒的, 急躁的	[医] 应激性的, 过敏的
 irritably	6		adv. 性急地；暴躁地；[医]过敏地
 irritancy	10	'iritәnsi	n. 刺激	[法] 无效, 契约撤销, 废弃
 irritant	7	'iritәnt	a. 刺激的, 刺激性的	n. 刺激物, 刺激剂
-irritants	10	ˈɪrɪtənts	n. 刺激物, 刺激因素( irritant的复数形式 )
+irritants	7	ˈɪrɪtənts	n. 刺激物, 刺激因素( irritant的复数形式 )
 irritate	5	'iriteit	vt. 激怒, 使发怒, 使兴奋, 使发炎	vi. 引起不快
-irritated	6	'iriteitid	a. 被激怒的, 生了气的, 变粗的, 因刺激而发炎的, 发红的
-irritates	10	ˈiriteits	v. 使发怒( irritate的第三人称单数 ); 使急躁; 使感到不适; 使疼痛
+irritated	5	'iriteitid	a. 被激怒的, 生了气的, 变粗的, 因刺激而发炎的, 发红的
+irritates	5	ˈiriteits	v. 使发怒( irritate的第三人称单数 ); 使急躁; 使感到不适; 使疼痛
 irritating	5	'iriteitiŋ	a. 刺激的, 使愤怒的, 气人的
 irritatingly	8	'ɪrɪteɪtɪŋlɪ	adv. 刺激地, 使愤怒地
 irritation	5	.iri'teiʃәn	n. 刺激, 烦恼, 刺激物	[医] 刺激[作用], 兴奋
-irritations	10	ˌɪrɪˈteɪʃənz	n. 激怒( irritation的复数形式 ); 恼怒; 生气; 令人恼火的事
+irritations	5	ˌɪrɪˈteɪʃənz	n. 激怒( irritation的复数形式 ); 恼怒; 生气; 令人恼火的事
 irritative	10	'iriteitiv	a. 刺激性的, 刺激的	[医] 刺激的
 irrorate	10	'irәreit	a. 具微点的
 irrorated	10	'irəreit;-reitid	a. 【动物学】具微点的
@@ -7012,7 +7012,7 @@ irroration	10	,irə'reiʃən	n. irrorate, irrorated的变形
 irrotational	10	.irәu'teiʃәnәl	a. 无旋的
 irrupt	10	i'rʌpt	vi. 闯进
 irrupted	10	iˈrʌptid	v. 突然冲入( irrupt的过去式和过去分词 )
-irrupting	10	iˈrʌptɪŋ	v. 突然冲入( irrupt的现在分词 )
+irrupting	10	iˈrʌptɪŋ	v. 突然冲入( irrupt的现在分词 )	vi. 闯进
 irruption	9	i'rʌpʃ(ә)n	n. 侵入, 闯进, 激剧繁殖
 irruptive	10	i'rʌptiv	a. 突入的, 冲入的, 穿入的
 irs	8		abbr. 美国国税局（Internal Revenue Service）
@@ -7022,7 +7022,7 @@ irving	6	'ә:viŋ	n. 欧文（男子名, 涵义为海的朋友）；欧文（美
 irwin	6	'ә:win	n. 欧文（男子名, 姓氏）
 ]=])
 B("is", [=[
-is	8	iz	be的现在式第三人称	[计] 加下标次序, 信息系统, 国际标准, 中间系统
+is	1	iz	be的现在式第三人称	[计] 加下标次序, 信息系统, 国际标准, 中间系统
 isa	7		[计] 指令系统体系结构, 工业标准结构
 isaac	5	'aizәk	n. 艾萨克（男人名）；以撒（希伯来族长, 犹太人的始祖亚伯拉罕和萨拉的儿子）
 isaacs	8		n. (Isaacs)人名；(英)艾萨克斯；(西、瑞典)伊萨克斯
@@ -7081,14 +7081,14 @@ islamization	8	,izləmai'zeiʃən	n. 伊斯兰化
 island	1	'ailәnd	n. 岛, 岛屿, 孤立地区, 安全岛	vt. 使成岛状, 孤立
 island universe	3	ˈailənd ˈju:nivə:s	岛宇宙
 islander	6	'ailәndә	n. 岛民
-islanders	10	ˈaɪləndəz	n. 岛民( islander的复数形式 )
+islanders	6	ˈaɪləndəz	n. 岛民( islander的复数形式 )	n. 岛民
 islandless	10	'ailәndlis	a. 无岛屿的
 islandology	10	,ailәn'dɔlәdʒi	岛屿学
 islay	7		艾雷岛（地名）
 isle	3	ail	n. 小岛, 群岛	vt. 使成为岛状	vi. 住在岛屿上
-isles	10	ailz	n. 岛( isle的复数形式 )
+isles	3	ailz	n. 岛( isle的复数形式 )	n. 小岛, 群岛	vt. 使成为岛状	vi. 住在岛屿上
 islet	7	'ailit	n. 小岛	[医] 岛, 小岛
-islets	10	ˈailits	n. 小岛( islet的复数形式 )
+islets	7	ˈailits	n. 小岛( islet的复数形式 )	n. 小岛	[医] 岛, 小岛
 islington	5		伊斯灵顿（地名, 圭亚那、美国、新西兰、牙买加、英国）
 islip	9		艾斯利普（英国城市）
 islomania	10	,ailәj'meiniә	n. 爱岛癖,岛狂热
@@ -7302,10 +7302,10 @@ isolactose	10	,aisә'læktәus	异乳糖
 isolantite	10	,aisәu'læntait	n. 陶瓷高频绝缘材料
 isolatable	10	'aisәleitәbl	a. 可孤立的,可隔离的
 isolate	3	'aisәleit	vt. 使隔离, 使孤立, 使绝缘	n. 隔离种群
-isolated	4	'aisәleitid	a. 孤立的, 孤零零的	[计] 隔离的, 绝缘的
+isolated	3	'aisәleitid	a. 孤立的, 孤零零的	[计] 隔离的, 绝缘的
 isolateral	10	,aisә'lætәrәl	等边的
 isolaterality	10	,aisәlætә'ræliti	等面式
-isolating	7	'aisәleitiŋ	a. 孤立的；绝缘的
+isolating	3	'aisәleitiŋ	a. 孤立的；绝缘的
 isolation	3	.aisә'leiʃәn	n. 隔绝, 孤立, 隔离	[化] 分离; 生物分离
 isolationism	7	aisә'leiʃәniz(ә)m	n. 孤立主义
 isolationist	7	.aisә'leiʃәnist	n. 孤立主义者
@@ -7342,10 +7342,10 @@ isomerization	10	ai,sɔmәrai'zeiʃәn	n. 异构化, 异构化作用	[化] 异�
 isomerizes	10	ai'sɔməraiz	vt. 使异构化	vi. 异构化
 isomerizing	10	ai'sɔməraiz	vt. 使异构化	vi. 异构化
 isomeromorphism	10	ai,sɔmәrә'mɔ:fizm	同分异构同形性
-isomers	10	'aɪsəʊməz	同分异构体
+isomers	8	'aɪsəʊməz	同分异构体
 isomery	10	ai'sɔmiri	n. 同分异物现象
 isometric	8	,aisәu'metrik	a. 立方的, 等体积的, 等容积的, 等比例的, 等径的, 等距离的, 等角的	[计] 等角的, 等距的, 等轴的, 等体积的
-isometrics	9	,aisәu'metriks	[化] 管道安装图
+isometrics	8	,aisәu'metriks	[化] 管道安装图
 isometrography	10	,aisәmә'trɔ^rәfi	等角线规
 isometropal	10	,aisәu'metrәpәl	等秋温线
 isometropia	10	,aisәumi'trәupiә	n. (双眼)折光相等,屈光相等
@@ -7573,7 +7573,7 @@ isothermic	10	,aisәj'θ\\\\:mik	a. 等温的, 等温线的	n. 等温线
 isothermobath	10	,aisәu'θә:mәubɑ:θ	等温槽, 深水等温线, 断面等水温线
 isothermobrose	10	,aisәu'θә:mәbrәus	平均夏雨等值线
 isothermohypse	10	,aisәu'θә:mә,haips	等温高度
-isotherms	10	aɪsə'θɜ:mz	n. 等温线（isotherm的复数）
+isotherms	10	aɪsə'θɜ:mz	n. 等温线（isotherm的复数）	n. 等温线	[化] 等温线
 isothermy	10	,aisәu'θә:mi	等温条件
 isotone	10	'aisәutәun	n. 等渗性, 等张性, 等压性	[计] 保序的
 isotones	10	ˊaisoutouns	n. 同中子素
@@ -7623,9 +7623,9 @@ ispol	10	'ispɔl	氨基酸混合物
 israds	10	'izrædz	等辐射线
 israel	3	'izreil	n. 以色列, 以色列后裔, 犹太人
 israeli	3	iz'reili	a. 以色列的, 以色列人(语)的	n. 以色列人
-israelis	10	ɪzˈreɪli:z	n. 以色利人; 以色列人, 以色列国民( Israeli的复数形式 )
+israelis	3	ɪzˈreɪli:z	n. 以色利人; 以色列人, 以色列国民( Israeli的复数形式 )
 israelite	7	'izriәlait	a. 以色列人的；犹太人的
-israelites	10	'izriəlaits	n. 以色列人（Israelite的复数形式）
+israelites	7	'izriəlaits	n. 以色列人（Israelite的复数形式）	a. 以色列人的；犹太人的
 iss	8		[化] 离子散射能谱; 离子散射能谱学
 issite	10	'i:,sait	斜长角闪石岩
 issuable	10	'iʃjuәbl	a. 可发行的, 可成为争论点的
@@ -7640,12 +7640,12 @@ issue from	1		从...流出, 由...产生, 传下
 issue in	1		导致
 issue out	1		流出,冒出,涌出,传出
 issue to	1		把…发给; 向…分表
-issued	8		v. 发布, 发行（issue的过去分词形式）
+issued	1		v. 发布, 发行（issue的过去分词形式）	n. 发行, 问题, 后果, 流出, 出口, 争端	vi. 发行, 流出, 造成...结果, 传下	vt. 使流出, 放出, 发行, 发布, 发给
 issueless	10	'isju:lis	a. 无子女的, 无结果的	[法] 徒劳的, 无结果的, 无争端的
 issuer	6	'iʃjuә	n. 发行者	[法] 发行人, 发布人
-issuers	10	'ɪsju:əz	n. 发行人(issuer的复数)
-issues	8		n. 议题, 问题；争点；债券（issue的复数）
-issuing	6	ˈisju:ɪŋ	v. 出版( issue的现在分词 ); 发表; 宣布; 分配; 发行者( issuer的现在分词 )
+issuers	6	'ɪsju:əz	n. 发行人(issuer的复数)	n. 发行者	[法] 发行人, 发布人
+issues	1		n. 议题, 问题；争点；债券（issue的复数）
+issuing	1	ˈisju:ɪŋ	v. 出版( issue的现在分词 ); 发表; 宣布; 分配; 发行者( issuer的现在分词 )
 ist	9		abbr. 胰岛素休克疗法（insulin shock therapy）
 istana	10	i:'stɑ:nɑ:	n. (马来西亚的)王宫
 istanbul	6	.istæn'bu:l	n. 伊斯坦布尔
@@ -7666,26 +7666,26 @@ it-girl	10	it ɡə:l	n. it-girl a charming girl; 具有性的诱惑的女子
 ita	9		abbr. （英国）独立电视
 italia	8	i'tɑ:ljɑ:	n. 意大利
 italian	3	i'tæljәn	n. 意大利人, 意大利语	a. 意大利的, 意大利语的
-italian dressing	4		意大利汁；意大利油醋酱；意式沙拉调味酱
+italian dressing	3		意大利汁；意大利油醋酱；意式沙拉调味酱
 italianate	8	i'tæljәneit	a. 意大利风格的, 意大利化的	v. 有意大利风格
 italianer	10	ɪˈtælɪən	a. 意大利的；意大利人的	n. 意大利人；意大利后裔；意大利语
-italians	10	ɪˈtæljənz	n. 意大利人, 意大利国民, 意大利语( Italian的复数形式 )
+italians	3	ɪˈtæljənz	n. 意大利人, 意大利国民, 意大利语( Italian的复数形式 )
 italic	6	i'tælik	a. 斜体的	n. 斜体字, 斜体	[计] 斜体
 italicise	9	i'tælisaiz	vt.<主英> = italicize
 italicised	9	i'tælisaiz	vt. 用斜体字印刷（等于italicize）
 italicism	10	i'tælisizəm	n. 意大利风俗(或习惯); 意大利词语
 italicization	10	i,tælisai'zeiʃən; -si'z-	italicize的变形
 italicize	8	i'tælisaiz	vt. 用斜体字排字, 在字下划横线
-italicized	9	iˈtælisaizd	v. 用斜体字排字, 在字下划横线( italicize的过去式和过去分词 )
-italicizing	10	iˈtælisaizɪŋ	v. 用斜体字排字, 在字下划横线( italicize的现在分词 )
-italics	7	i'tæliks	n. 斜体字
+italicized	8	iˈtælisaizd	v. 用斜体字排字, 在字下划横线( italicize的过去式和过去分词 )
+italicizing	8	iˈtælisaizɪŋ	v. 用斜体字排字, 在字下划横线( italicize的现在分词 )
+italics	6	i'tæliks	n. 斜体字
 italy	2	'itәli	n. 意大利
 itc	9		[计] 信息终端公司
 itch	6	itʃ	n. 痒, 渴望, 疥疮	vi. 发痒, 渴望
-itched	10	itʃt	v. 发痒( itch的过去式和过去分词 )
-itches	10	itʃiz	n. 痒( itch的名词复数 ); 渴望, 热望	v. 发痒( itch的第三人称单数 )
+itched	6	itʃt	v. 发痒( itch的过去式和过去分词 )	n. 痒, 渴望, 疥疮	vi. 发痒, 渴望
+itches	6	itʃiz	n. 痒( itch的名词复数 ); 渴望, 热望	v. 发痒( itch的第三人称单数 )
 itchiness	9		瘙痒	发痒
-itching	8	'itʃiŋ	a. 渴望的, 痒的	[医] 痒, 瘙痒
+itching	6	'itʃiŋ	a. 渴望的, 痒的	[医] 痒, 瘙痒
 itchy	7	'itʃi	a. 渴望的, 痒的, 生疥疮的
 item	1	'aitәm	n. 项目, 条款, 一则, 项	[计] 项
 item by item	1		一条一条地,逐条地
@@ -7693,18 +7693,18 @@ item veto	5		部分条款否决权
 itemed	10	'aɪtəm	n. 条款, 项目；一则
 iteming	10	'aɪtəm	n. 条款, 项目；一则
 itemise	7		vt. 逐条列记, 分条例举, 详细开列, 详细列明, 分条记述
-itemised	9		vt. 详细列明（等于itemize） (itemise的变形)
+itemised	7		vt. 详细列明（等于itemize） (itemise的变形)
 itemization	10	,aitәmai'zeiʃən;-mi'z-	n. 逐条列记, 详细说明
 itemize	7	'aitәmaiz	vt. 分条详述, 详细列举	[经] 分项, 详细列明
-itemized	8	ˈaɪtəˌmaɪzd	v. 列出清单( itemize的过去式和过去分词 )
-itemizes	10	ˈaɪtəˌmaɪziz	v. 列出清单( itemize的第三人称单数 )
-itemizing	10	ˈaɪtəˌmaɪzɪŋ	v. 列出清单( itemize的现在分词 )
-items	8		n. 项目；名目；所有物品（item的复数形式）
+itemized	7	ˈaɪtəˌmaɪzd	v. 列出清单( itemize的过去式和过去分词 )
+itemizes	7	ˈaɪtəˌmaɪziz	v. 列出清单( itemize的第三人称单数 )
+itemizing	7	ˈaɪtəˌmaɪzɪŋ	v. 列出清单( itemize的现在分词 )	vt. 分条详述, 详细列举	[经] 分项, 详细列明
+items	1		n. 项目；名目；所有物品（item的复数形式）	n. 项目, 条款, 一则, 项	[计] 项
 iterance	10	'itәrәns	n. 重述, 重复, 反复申说	[法] 重述, 反覆申述, 重复
 iterant	10	'itәrәnt	a. 重复的,复述的
 iterate	9	'itәreit	vt. 反复说, 重复	[计] 迭代
 iterated	9	ˈɪtəˌreɪtid	v. 重复( iterate的过去式和过去分词 ); 反复申明
-iterating	10	ɪtə'reɪtɪŋ	v. 重复( iterate的现在分词 ); 反复申明
+iterating	9	ɪtə'reɪtɪŋ	v. 重复( iterate的现在分词 ); 反复申明
 iteration	7	.itә'reiʃәn	n. 重复, 反复说的话	[计] 迭代
 iterative	8	'itәrәtiv	a. 反复的, 絮叨的	n. 反复体
 iteratively	9		[计] 迭代的
@@ -7715,12 +7715,12 @@ ithyphallic	10	,θi'fælik	n. 猥亵的诗	a. 猥亵的
 itineracy	10	i'tinәrәsi	n. 巡回
 itinerancy	10	i'tinәrәnsi, ai't-	n. 外勤公务
 itinerant	7	i'tinәrәnt	a. 巡回的	n. 巡回者
-itinerants	10	aɪˈtɪnərənts	n. 巡回者（如传教士、行商等）( itinerant的复数形式 )
-itineraries	10	aɪˈtɪnəˌreri:z	n. 旅程, 行程( itinerary的名词复数 )
+itinerants	7	aɪˈtɪnərənts	n. 巡回者（如传教士、行商等）( itinerant的复数形式 )
+itineraries	6	aɪˈtɪnəˌreri:z	n. 旅程, 行程( itinerary的名词复数 )
 itinerary	6	ai'tinәrәri	n. 旅程, 旅行指南, 游记	a. 巡回的, 旅程的
 itinerate	10	i'tinәreit	vi. 巡回, 巡回传教	[法] 巡回审判, 巡回
 itinerated	10	iˈtinəreitid	v. 巡回( itinerate的过去式和过去分词 )
-itinerating	10	iˈtinəreitɪŋ	v. 巡回( itinerate的现在分词 )
+itinerating	10	iˈtinəreitɪŋ	v. 巡回( itinerate的现在分词 )	vi. 巡回, 巡回传教	[法] 巡回审判, 巡回
 itineration	10	i.tinә'reiʃәn	n. 巡回, 巡回传教	[法] 巡回审判, 巡回
 itn	6		abbr. 独立电视新闻公司（Independent Television News）
 ito	9		国际贸易组织
@@ -7748,11 +7748,11 @@ ivernite	10	'ivә,nait	二长斑岩
 ives	7	aivz	艾夫斯(①姓氏,男子名②Charles Edward,1874-1954,美国作曲家 ③James Merritt
 ivf	8		abbr. 试管受精（in-vitro fertilization）
 ivied	10	'aivid	a. 常春藤遮盖着的
-ivies	10	ˈaiviz	n. <植>常春藤( ivy的名词复数 )
+ivies	5	ˈaiviz	n. <植>常春藤( ivy的名词复数 )
 ivo	9		n. (Ivo)人名；(荷)伊福；(英、葡、捷、西、保、塞、意)伊沃	abbr. 鉴于…（in view of）
 ivor	6	'aivə; 'i:və	n. 艾弗（男子名）
 ivorian	9	'aivәriәn	[经] 象牙海岸的
-ivories	10	ˈaivəriz	n. 象牙( ivory的名词复数 ); 象牙制品; 象牙色; 象牙质
+ivories	4	ˈaivəriz	n. 象牙( ivory的名词复数 ); 象牙制品; 象牙色; 象牙质
 ivorine	10	'aivәrain	颜色和质地类似象牙的物质
 ivorist	10	'aivәrist	n. 象牙雕刻者
 ivory	4	'aivәri	n. 象牙, 乳白色	a. 象牙制的, 乳白色的

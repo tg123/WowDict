@@ -30,7 +30,7 @@ tabardillo	10	tәbɑ:'di:ljәu	鼠型斑疹伤寒
 tabasco	8	tә'bæskәu	n. 塔巴斯科辣沙司
 tabasheer	10	,tæbә'ʃiә(r)	n. 竹黄(一种取自竹节的含硅凝结物,可用作药物)
 tabbied	10	'tæbɪ	n. 平纹；斑猫；长舌妇	a. 起波纹的；有斑纹的	vt. 使起波纹
-tabbies	10	ˈtæbiz	n. 平纹, 斑猫( tabby的名词复数 )
+tabbies	8	ˈtæbiz	n. 平纹, 斑猫( tabby的名词复数 )
 tabbis	10	'tæbis	泰比斯绸
 tabbouleh	9	tә'bu:lә,-li:	n. 塔博勒色拉(一种黎巴嫩生菜)
 tabby	8	'tæbi	n. 平纹, 斑猫	vt. 使起波纹	a. 平纹组织的, 起波纹的
@@ -43,7 +43,7 @@ taberdar	10	'tæbәdɑ:(r)	n. <英>牛津大学女王学院奖学金学生
 tabergite	10	'tɑ:bә:^ait	叶绿泥石, 钠里蛭石
 tabernacle	7	'tæbәnækl	n. 临时房屋, 帐篷, (灵魂)暂附肉体, 礼拜堂, 神龛, 壁龛	vt. 把...置于神龛	vi. 暂居
 tabernacled	10	'tæbə,næk(ə)l	n. 临时房屋；帐篷；神龛	vt. 把…置于神龛中	vi. 暂居；暂附肉体
-tabernacles	10	ˈtæbə(:)næklz	n. 临时房屋( tabernacle的复数形式 ); 帐篷; 身体; 壁龛
+tabernacles	7	ˈtæbə(:)næklz	n. 临时房屋( tabernacle的复数形式 ); 帐篷; 身体; 壁龛
 tabernacling	10	'tæbə,næk(ə)l	n. 临时房屋；帐篷；神龛	vt. 把…置于神龛中	vi. 暂居；暂附肉体
 tabernacular	10	.tæbә'nækjulә	a. 临时房屋的
 tabersonine	10	'tæbәsә,ni:n	它波(水甘草)宁, 水甘草碱
@@ -61,7 +61,7 @@ tabla	8	'tɑ:blɑ:	n. 手鼓
 tablature	9	'tæblәtʃә	[医] 颅骨分层
 table	1	'teibl	n. 桌子, 餐桌, 工作台, 铭文, 表格, 表, 高原, 平地层	vt. 搁置, 嵌合, 制表, 把...列入议事日程	[计] 表格, 模拟运算表
 table bay	3		桌湾(南非西南部, 又译作塔布尔湾)
-table dancing	4	ˈteibl ˈdænsɪŋ	n. （酒吧或俱乐部里穿着暴露的女子在客人近旁表演的）桌前艳舞, 桌上艳舞
+table dancing	2	ˈteibl ˈdænsɪŋ	n. （酒吧或俱乐部里穿着暴露的女子在客人近旁表演的）桌前艳舞, 桌上艳舞
 table fork	3		餐叉
 table knife	3		餐刀
 table lamp	3		台灯
@@ -72,7 +72,7 @@ table money	1		就餐费
 table mount	3		平顶海山
 table mountain	2		桌状山, 平顶山
 table napkin	5	ˈteibl ˈnæpkin	餐巾
-table saw	4	ˈteibl sɔ:	桌上型锯床
+table saw	1	ˈteibl sɔ:	桌上型锯床
 table set	1		成套餐具
 table soccer	3		n. 波比足球（是根据其法文原名BABYFOOT音译过来的）。是一种台面的足球运动; 操作时; 通过操作者脑、眼、手的配合来完成
 table talk	1		席间漫谈
@@ -87,11 +87,11 @@ table-flap	10	'teiblflæp	n. 折板
 table-hop	10	'teiblhɔp	vi. 周旋于餐桌之间
 table-water	10	'teibl,wɔ:tә(r),-,wɔ-	n. 饮用水,矿泉水
 tableau	6	'tæblәu	n. 生动场面, 戏剧性局面
-tableaus	10	'tæbləʊz	n. 人构成的画面或场景( tableau的复数形式 ); 舞台造型; 戏剧性的场面; 绚丽的场景
-tableaux	10	'tæblәj(z),tæ'blәj(z)	n. 舞台造型,(由活人扮演的)静态画面、场面
+tableaus	6	'tæbləʊz	n. 人构成的画面或场景( tableau的复数形式 ); 舞台造型; 戏剧性的场面; 绚丽的场景
+tableaux	6	'tæblәj(z),tæ'blәj(z)	n. 舞台造型,(由活人扮演的)静态画面、场面
 tablecloth	6	'teiblklɒθ	n. 台布
-tablecloths	10	ˈteɪbəlˌklɔ:θs	n. 桌布, 台布( tablecloth的复数形式 )
-tabled	10	'teɪb(ə)l	n. 桌子；表格；平地层	vt. 制表；搁置；嵌合	a. 桌子的	n. (Table)人名；(罗)塔布莱
+tablecloths	6	ˈteɪbəlˌklɔ:θs	n. 桌布, 台布( tablecloth的复数形式 )
+tabled	1	'teɪb(ə)l	n. 桌子；表格；平地层	vt. 制表；搁置；嵌合	a. 桌子的	n. (Table)人名；(罗)塔布莱
 tableed	10	'teɪb(ə)l	n. 桌子；台子；餐桌, 饭桌	a. 桌子的；桌上用的；食用的, 佐餐用的；适用于餐桌上的	vt. 把…列成(一览)表, 把…制成表格；把(钱、牌等)放在桌上, 置于桌上：
 tableful	10	'teiblfjl	n. 一桌人, 一桌东西
 tableing	10	'teɪb(ə)l	n. 桌子；台子；餐桌, 饭桌	a. 桌子的；桌上用的；食用的, 佐餐用的；适用于餐桌上的	vt. 把…列成(一览)表, 把…制成表格；把(钱、牌等)放在桌上, 置于桌上：
@@ -99,16 +99,16 @@ tableknoll	10	'teiblnәul	海底平顶山, 海台
 tableland	9	'teibllænd	n. 高地
 tableman	10	'teiblmәn	在工作台边工作或照管工作台的人
 tablemate	10	'teiblmeit	n. 餐桌同座,同席进餐者
-tables	8		n. 桌子；附录；表格（table的复数）
+tables	1		n. 桌子；附录；表格（table的复数）	n. 桌子, 餐桌, 工作台, 铭文, 表格, 表, 高原, 平地层	vt. 搁置, 嵌合, 制表, 把...列入议事日程	[计] 表格, 模拟运算表
 tablespace	10	ˊteiblspeis	表空间
 tablespoon	3	'teiblspu:n	n. 大汤匙	[医] 汤匙, 大匙(15毫升)
 tablespoonful	9	'teib(ә)lspu:nfjl	n. 一餐匙容量, 一大汤匙容量
-tablespoonfuls	10	'teɪbl,spuːnfʊl	n. 一满匙, 一大汤匙容量
-tablespoons	10	ˈteɪbəlˌspu:nz	n. 大汤匙, 大调羹( tablespoon的复数形式 ); 一大汤匙的量
+tablespoonfuls	9	'teɪbl,spuːnfʊl	n. 一满匙, 一大汤匙容量
+tablespoons	3	ˈteɪbəlˌspu:nz	n. 大汤匙, 大调羹( tablespoon的复数形式 ); 一大汤匙的量
 tablespread	10	'teiblspred	涂抹食品(奶油, 果酱等)
 tablet	4	'tæblit	n. 平板, 门牌, 笔记簿, 碑, 匾, 药片	[化] 片剂
 tabletop	6	'teibltɒp	n. 桌面
-tablets	8	'tæblɪts	n. 药片( tablet的名词复数 ); （木、竹）简; 碑; 一块肥皂
+tablets	4	'tæblɪts	n. 药片( tablet的名词复数 ); （木、竹）简; 碑; 一块肥皂
 tabletting	10	'tæblitiŋ	压挤团煤法
 tableware	8	'teiblwєә	n. 餐具
 tablier	10	,tɑ:bli:'ei	n. (女子的)围裙,(旧时女服上的)围裙式装饰
@@ -116,7 +116,7 @@ tabling	10	'teibliŋ	n. 盖顶, 束带层, 墙帽, 嵌合
 tabloid	5	'tæblɒid	n. 小报, 小型画报, 药片, 文摘	a. 轰动性的, 扼要的, 缩略的, 小报式的
 tabloidish	10	'tæblɔidiʃ	[美]小报的, 简短的, 非正式的
 tabloidism	10	'tæblɔɪdɪzəm	小型报的作风, 小题大做的作风
-tabloids	10	ˈtæblɔidz	n. 小报, 通俗小报（版面通常比大报小一半, 文章短, 图片多, 经常报道名人佚事）( tabloid的复数形式 ); 药片
+tabloids	5	ˈtæblɔidz	n. 小报, 通俗小报（版面通常比大报小一半, 文章短, 图片多, 经常报道名人佚事）( tabloid的复数形式 ); 药片
 tabnab	10	'tæbnæb	n. 蛋糕,小圆面包,美味小吃
 taboleiro	10	,tæbә'leirәu	沿海平顶方山
 taboo	5	tә'bu:	n. 禁忌, 禁止接近, 禁止使用	a. 禁忌的, 忌讳的	vt. 禁忌, 忌讳, 禁止
@@ -143,8 +143,8 @@ tabularized	10	'tæbjʊləraɪz	把(事实、数字等)列成表格	把…排成
 tabularizing	10	'tæbjʊləraɪz	把(事实、数字等)列成表格	把…排成表格式
 tabulata	10	'tæbjulətə	横板珊瑚亚纲, 床板珊瑚
 tabulate	7	'tæbjuleit	vt. 作成表, 作成一览表, 使成平面	a. 平板状的, 平面的	[计] 制表
-tabulated	9	ˈtæbjəˌleɪtid	v. 把（数字、事实）列成表( tabulate的过去式和过去分词 )
-tabulates	10	ˈtæbjəˌleɪts	v. 把（数字、事实）列成表( tabulate的第三人称单数 )
+tabulated	7	ˈtæbjəˌleɪtid	v. 把（数字、事实）列成表( tabulate的过去式和过去分词 )
+tabulates	7	ˈtæbjəˌleɪts	v. 把（数字、事实）列成表( tabulate的第三人称单数 )
 tabulation	8	.tæbju'leiʃәn	n. 作表, 表格	[经] 制表, 列表
 tabulator	10	'tæbjuleitә	n. 制表人, 定位装置	[计] 制表机
 tabulators	10	ˈtæbjuleitəz	n. 作表的人, 制表机, （打字机上为制表用的）跳格键( tabulator的复数形式 )
@@ -218,7 +218,7 @@ tack	5	tæk	n. 平头钉, 大头钉, 粗缝针脚, 行动方针, 食物	vt. 以�
 tackability	10	,tækә'biliti	粘着能力, 增粘能力
 tackboard	10	'tækbɔ:d	n. (钉通知等用的)布告板,图表板
 tackbolt	10	'tækbәult	装配螺栓
-tacked	10	tækt	v. 用平头钉钉( tack的过去式和过去分词 ); 附加, 增补; 帆船抢风行驶, 用粗线脚缝
+tacked	5	tækt	v. 用平头钉钉( tack的过去式和过去分词 ); 附加, 增补; 帆船抢风行驶, 用粗线脚缝
 tacker	10	'tækә	n. 敲平头钉的人, 敲平头钉器
 tacket	10	'tækit	n. <英方>钉(尤指平头钉)
 tackey	10	'tæki	a. 有些粘的, 缺乏教养或风度的, 俗气的
@@ -226,17 +226,17 @@ tackier	10	ˈtæki:ə	a. 俗气的( tacky的比较级 ); 粘而未干的; 价廉
 tackify	10	'tækifai	vt.使有黏性,增强…的黏着性,使更黏
 tackily	10	'tækili	adv. 有粘性地；发粘地
 tackiness	9	'tækinis	n. 粘着性
-tacking	8	'tækiŋ	[法] 抵押优先清偿
+tacking	5	'tækiŋ	[法] 抵押优先清偿
 tackle	3	'tækl	n. 工具, 复滑车, 滑车, 装备, 扭倒	vt. 固定, 处理, 抓住	vi. 扭倒
 tackle to	3		劲头十足地开始工作
-tackled	10	ˈtækld	v. 解决( tackle的过去式和过去分词 ); 应付; 与某人交涉; 向某人提起（问题或困难情况）
+tackled	3	ˈtækld	v. 解决( tackle的过去式和过去分词 ); 应付; 与某人交涉; 向某人提起（问题或困难情况）
 tackler	8	'tæklә	做抓和揪动作的人
-tackles	10	ˈtæklz	n. 用具( tackle的名词复数 ); 滑车; 钓具; 阻截队员	v. 解决( tackle的第三人称单数 ); 应付; 与某人交涉; 向某人提起（问题或困难情况）
+tackles	3	ˈtæklz	n. 用具( tackle的名词复数 ); 滑车; 钓具; 阻截队员	v. 解决( tackle的第三人称单数 ); 应付; 与某人交涉; 向某人提起（问题或困难情况）
 tackless	10	'tæklis	脱胶, 开胶
 tackline	10	'tæklain	分隔(信号旗用)短索
-tackling	7	'tækliŋ	n. 用具, 装备, 套具, 扭住, 抱住, 卷起
+tackling	3	'tækliŋ	n. 用具, 装备, 套具, 扭住, 抱住, 卷起
 tackmeter	10	'tækmi:tә	粘性计
-tacks	10	tæks	n. 大头钉( tack的名词复数 ); 平头钉; 航向; 方法	v. 用平头钉钉( tack的第三人称单数 ); 附加, 增补; 帆船抢风行驶, 用粗线脚缝
+tacks	5	tæks	n. 大头钉( tack的名词复数 ); 平头钉; 航向; 方法	v. 用平头钉钉( tack的第三人称单数 ); 附加, 增补; 帆船抢风行驶, 用粗线脚缝
 tacky	6	'tæki	a. 发粘的, 破烂的, 俗丽的
 taco	6	'tɑ:kәu	n. 墨西哥煎玉米卷；[美俚]墨西哥人
 tacoma	10	tә'kәumә	n. 塔科马港市（美国华盛顿州西部港市）
@@ -254,8 +254,8 @@ tactical range	5		战斗航程
 tactical voting	5	ˈtæktɪkəl ˈvəʊtɪŋ	n. 策略性投票（指为了防止某一方获胜, 而将票投给自己并不支持的一方）
 tactically	7	'tæktɪklɪ	adv. 在战术上
 tactician	8	tæk'tiʃәn	n. 战术家, 谋士
-tacticians	10	tæk'tɪʃnz	n. 战术家, 策士( tactician的复数形式 )
-tactics	8	'tæktiks	n. 用兵学, 战术, 兵法	[经] 战术, 策略
+tacticians	8	tæk'tɪʃnz	n. 战术家, 策士( tactician的复数形式 )
+tactics	3	'tæktiks	n. 用兵学, 战术, 兵法	[经] 战术, 策略
 tactile	6	'tæktail	a. 触觉的, 有触觉的	[医] 触觉的
 tactility	9	tæk'tiliti	n. 触感
 taction	10	'tækʃәn	n. <罕>接触,触摸
@@ -271,7 +271,7 @@ tad	6	tæd	n. (美)(非正式)男孩, 小孩子, 少量
 tadeusz	9		n. (Tadeusz)人名；(波)塔德乌什
 tadjik	10	'tɑ:dʒik; tʌ'dʒik	n. [复数]；＝Tajik
 tadpole	7	'tædpәul	n. 蝌蚪
-tadpoles	10	'tæd,pol	n. 蝌蚪( tadpole的名词复数 )
+tadpoles	7	'tæd,pol	n. 蝌蚪( tadpole的名词复数 )
 tae	7		abbr. 教学质量评估（Teaching Assessment Exercise）
 taedium	10	tə'dɪəm	厌倦
 taediumvitae	10	'ti:diәm'vaiti:	[拉]厌世观
@@ -327,9 +327,9 @@ tagboard	10	'tægbɒ:d	n. 标签纸
 tagetes	10	tæ'dʒi:ti:z,'tædʒi-	[单复同]n.[植]万寿菊
 tagetone	10	'tædʒitәun	万寿菊酮
 taggart	8		n. (Taggart)人名；(英)塔格特	塔格特
-tagged	8		a. 标记的；示踪的；加标记的
+tagged	4		a. 标记的；示踪的；加标记的
 tagger	9	'tægә	n. 垂下物, 尾随者, 薄铁片, 附加物
-tagging	8	'tæ^iŋ	[计] 标记, 特征, 标签	[化] 标记
+tagging	4	'tæ^iŋ	[计] 标记, 特征, 标签	[化] 标记
 tagine	9		n. 泰琼锅羊肉(北非炖菜, 已传入美国)
 tagler	10	'tæ^lә	一种德国渔船
 tagliarine	10	'tæ^ljәrain	窄扁形干面条
@@ -387,7 +387,7 @@ tailblock	10	'teɪlblɒk	尾轮
 tailboard	10	'teilbɒ:d	n. 可取下的尾板
 tailbone	8	ˈteɪlbəʊn	尾骨
 tailcoat	9	'teilkәut	n. 燕尾服
-tailed	9	teild	a. 有...尾的, 去掉尾的, 有...状尾的	[计] 尾部, 尾标, 结束符
+tailed	3	teild	a. 有...尾的, 去掉尾的, 有...状尾的	[计] 尾部, 尾标, 结束符
 tailee	10	,tei'li:	被盯梢的对象
 tailender	10	'teilendә	n. 倒数第一名者
 tailer	10	'teilә	n. 尾随者, 跟踪者, 侦探	[计] 结尾段
@@ -400,13 +400,13 @@ tailforemost	10	'teil'fɔ:mәjst	adv. 尾在前地
 tailgate	7	'teilgeit	n. 后挡板
 tailgated	10	ˈteilɡeitid	v. （卡车等的）后挡板( tailgate的过去式和过去分词 )
 tailgater	9		n. 后挡板；下闸门 (tailgate的变形)
-tailgates	10	ˈteilɡeits	n. （卡车等的）后挡板( tailgate的名词复数 )	v. （卡车等的）后挡板( tailgate的第三人称单数 )
-tailgating	9	ˈteilɡeitiŋ	n. 借道	v. （卡车等的）后挡板( tailgate的现在分词 )
+tailgates	7	ˈteilɡeits	n. （卡车等的）后挡板( tailgate的名词复数 )	v. （卡车等的）后挡板( tailgate的第三人称单数 )
+tailgating	7	ˈteilɡeitiŋ	n. 借道	v. （卡车等的）后挡板( tailgate的现在分词 )
 tailgunning	10	'teil,^ʌniŋ	a. 机尾枪(或炮)的
 tailhead	10	'teilhed	n. (动物的)尾基部
 tailheaviness	10	'teil'hevinis	后重心
-tailing	8	'teiliŋ	n. 下脚, 嵌入墙中砖石突出部, 尾料	[化] 谱尾
-tailings	10	'teɪlɪŋz	n. 残渣( tailing的复数形式 ); 尾料; 嵌入墙中砖石突出部; 屑
+tailing	3	'teiliŋ	n. 下脚, 嵌入墙中砖石突出部, 尾料	[化] 谱尾
+tailings	3	'teɪlɪŋz	n. 残渣( tailing的复数形式 ); 尾料; 嵌入墙中砖石突出部; 屑
 tailism	10	'teilizәm	n. 尾巴主义
 taille	10	teil	(法国封建时代君主及领主征收的)租税
 tailless	9	'teillis	a. 无尾的	[法] 无财产继承之限制的
@@ -422,11 +422,11 @@ tailor-fashion	10	'teilә,fæʃən	adv. 盘膝
 tailor-made	7		a. 裁缝做的, 特制的
 tailor-make	10	'teɪlərm'eɪk	v. 为…特别制作；专为…制作；为…量身定做
 tailorbird	10	ˊteilәbәːd	n. 缝叶鸟
-tailored	6	'teilәd	a. 裁缝做的, 似裁缝做的, 特制的, 定做的, 穿着考究的, 时髦的, 干净利索的
+tailored	5	'teilәd	a. 裁缝做的, 似裁缝做的, 特制的, 定做的, 穿着考究的, 时髦的, 干净利索的
 tailoress	10	'teilәris	n. 女裁缝
 tailoring	8	'teilәriŋ	n. 裁缝业, 做衣服, 成衣, 剪裁, 制作
 tailorism	10	'teilәrizm	裁缝的劳动、工作或产品
-tailors	10	ˈteiləz	n. 裁缝( tailor的名词复数 )	v. 裁制( tailor的第三人称单数 ); 调整使适应
+tailors	5	ˈteiləz	n. 裁缝( tailor的名词复数 )	v. 裁制( tailor的第三人称单数 ); 调整使适应
 tailorship	10	'teilәʃip	n. 裁缝业,成衣活
 tailory	10	'teilәri	裁缝业
 tailover	10	'teilәuvә	筛渣, 筛除物, 筛余
@@ -447,10 +447,10 @@ taimyrite	10	'taimirait	英纳粗面岩
 tain	10	tein	n. 锡箔
 tainiolite	10	'tainiәulait	(=tainolite)带云母
 taint	6	teint	n. 污点, 耻辱, 感染	vt. 污染, 使腐败, 沾染, 腐蚀
-tainted	7		a. 腐坏的, 污染的, 沾污的, 感染的	[法] 有污点的, 污染的
-tainting	10	teɪntɪŋ	v. 使变质( taint的现在分词 ); 使污染; 败坏; 被污染, 腐坏, 败坏
+tainted	6		a. 腐坏的, 污染的, 沾污的, 感染的	[法] 有污点的, 污染的
+tainting	6	teɪntɪŋ	v. 使变质( taint的现在分词 ); 使污染; 败坏; 被污染, 腐坏, 败坏
 taintless	10	'teintlis	a. 未玷污的, 纯洁的, 未感染的
-taints	10	teɪnts	n. 变质( taint的名词复数 ); 污染; 玷污; 丑陋或腐败的迹象	v. 使变质( taint的第三人称单数 ); 使污染; 败坏; 被污染, 腐坏, 败坏
+taints	6	teɪnts	n. 变质( taint的名词复数 ); 污染; 玷污; 丑陋或腐败的迹象	v. 使变质( taint的第三人称单数 ); 使污染; 败坏; 被污染, 腐坏, 败坏
 tainture	10	'teintʃә	n. 污染(处),污点,瑕疵
 taintwort	10	'teintwә:t	墙生铁角蕨
 taipan	10	'taipæn	[中]大班(旧中国洋行老板),澳大利亚北部产的一种毒蛇
@@ -470,7 +470,7 @@ takao	10	tɑ:'kau	n. 高雄（等于Kaohsiung）
 take	1	teik	vt. 拿, 取, 抓, 带领, 获得, 就座, 接受, 吃, 吸引, 采取, 乘, 需要, 花费	vi. 吃掉对方棋子, 抓住, 起作用, 依法获得财产	n. 拿, 取, 收成, 奏效
 take a bait	4		休息一会儿
 take a ballot	3		投票决定
-take a beating	4		挨打, 受打击
+take a beating	2		挨打, 受打击
 take a boat	2		乘船,搭船
 take a bow	4		鞠躬, 答谢
 take a brace	4		鼓起勇气,奋勇
@@ -522,7 +522,7 @@ take a run	1		跑步
 take a seat	1		坐下
 take a shit	3		拉屎（美国俚语）
 take a shoot	1		在激流中驶过, 走近路
-take a shot	2		猜测；尝试；射击；一饮而尽
+take a shot	1		猜测；尝试；射击；一饮而尽
 take a shower	3		洗淋浴
 take a snapshot	5		拍一张快照
 take a stand	1		採取某种立场
@@ -720,7 +720,7 @@ take turn	1		依次,轮流
 take up position	1		佔据适当位置
 take up residence	3		住家
 take up short	1		插嘴,打断别人的话
-take up teaching	2		从事教学
+take up teaching	1		从事教学
 take upon oneself	5		承担
 take vent	5		洩漏,排洩,发洩
 take warning	2		有所警戒
@@ -735,23 +735,23 @@ take-off	10	teɪk ɒf	n. 起飞
 take-out	10	'teɪkˌaʊt	债券买卖的现金盈差, 取消银行贷款
 take-up	10	'teik'ʌp	n. 收缩, 吸水, 调整, 提升装置, 松紧装置, 织缩, 卷取, 卷片装置
 takeaway	7		a. 外吃的, 外卖的	n. 外卖食品的餐馆, 外卖食品的商店
-takeaways	10	ˈteɪkəˌweɪz	n. 外卖餐馆, 外卖食品( takeaway的复数形式 )
+takeaways	7	ˈteɪkəˌweɪz	n. 外卖餐馆, 外卖食品( takeaway的复数形式 )
 takedown	8		n. 拆卸, (非正式)失面子, 羞辱	a. 可拆卸的	[计] 卸下
-taken	7	'teikәn	take的过去分词
+taken	1	'teikәn	take的过去分词	vt. 拿, 取, 抓, 带领, 获得, 就座, 接受, 吃, 吸引, 采取, 乘, 需要, 花费	vi. 吃掉对方棋子, 抓住, 起作用, 依法获得财产	n. 拿, 取, 收成, 奏效
 takeoff	5	'teikɒ:f	n. 起飞
-takeoffs	10	ˈteɪkˌɔ:fs	n. （飞机的）起飞( takeoff的复数形式 ); <喻>（经济的）起飞; 开始; 起跳
+takeoffs	5	ˈteɪkˌɔ:fs	n. （飞机的）起飞( takeoff的复数形式 ); <喻>（经济的）起飞; 开始; 起跳
 takeouts	10	ˈteɪkaʊts	n. <美>外卖餐馆，外卖食品( takeout的名词复数 )
 takeover	4		n. 接管, 接收	[经] 接收
 takeover bid	4	ˈteɪkˌəʊvə bid	收购发盘，接管出价
-takeovers	10	ˈteɪkˌəʊvəz	n. 收购( takeover的复数形式 ); 接收; 接管; 强行接管
+takeovers	4	ˈteɪkˌəʊvəz	n. 收购( takeover的复数形式 ); 接收; 接管; 强行接管
 taker	6	'teikә	n. 取者, 捕者, 接受者, 收取者	[法] 受者, 收票人, 接受打赌的人
 takerin	10	'teikәrin	(=licker-in)[纺](梳棉机的)刺毛辊
 takeup	10	'teikæp	n. 拿起, 收缩, 提升装置
 takia	10	'teikiә	一种斐济海独木舟
 takin	10	'tɑ:ki:n. -kin. 'tei-	n. 扭角羚；羚牛
-taking	5	'teikiŋ	n. 取得, 捕获, 进款	a. 迷人的, 可爱的, 会传染的
-taking apart	5		na. 把(机械等)拆开
-taking off	5	ˈteɪkɪŋ ɔf	v. （飞机的）起飞( takeoff的现在分词 ); <喻>（经济的）起飞; 开始; 起跳
+taking	1	'teikiŋ	n. 取得, 捕获, 进款	a. 迷人的, 可爱的, 会传染的
+taking apart	2		na. 把(机械等)拆开
+taking off	1	ˈteɪkɪŋ ɔf	v. （飞机的）起飞( takeoff的现在分词 ); <喻>（经济的）起飞; 开始; 起跳
 takingly	10	ˊteikiŋli	adv. 动人地;会传染地
 takktron	10	'tæktrɔn	高压辉光放电整流器
 takosis	10	tә'kәusis	传染性消耗病, 山羊消瘦病
@@ -781,7 +781,7 @@ talcomicaceous	10	,tælkәumai'keiʃәs	含滑石云母的, 滑石云母状的
 talcose	10	'tælkәus	a. 含滑石的, 滑石的
 talcosis	10	tæl'kәusis	滑石肺
 talcous	10	'tælkәs	a. (=talcose)滑石的, 含滑石的
-talcs	10	tælk	vt. 用滑石粉处理；撒滑石粉在…上	n. 滑石；云母
+talcs	8	tælk	vt. 用滑石粉处理；撒滑石粉在…上	n. 滑石；云母
 talcum	8	'tælkәm	n. 滑石	[医] 滑石, 滑石粉
 tale	3	teil	n. 故事, 谎言, 谣言, 陈述, 叙述	[法] 虚语, 诽语, 谣言
 tale-telling	10	'teil,teliŋ	n. 讲故事；搬弄是非
@@ -796,7 +796,7 @@ talent-spotter	10	'tæləntsp'ɒtər	n. 星探, （为电影界或体育界）�
 talented	4	'tælәntid	a. 天资高的, 有才能的
 talentless	9	'tælәntlis	a. 无能的
 taler	10	'tɑ:lә	n. 德国的旧银币名
-tales	10	'teili:z	n. 候补陪审员召集令
+tales	3	'teili:z	n. 候补陪审员召集令
 talesman	10	'teili:zmәn	n. 候补陪审员	[法] 补缺陪审员
 taleteller	10	'teil,telә(r)	n. (=talebearer)揭人隐私者, 搬弄是非者
 taletelling	10	'teilteliŋ	n. 讲故事, 搬弄是非	[法] 告密的, 谗言的
@@ -812,7 +812,7 @@ talipot	10	'tælipɒt	n. 伞干顶榈
 taliscanine	10	,tælis'kænin	它坎宁
 talisman	7	'tælizmәn	n. 护身符, 驱邪物, 法宝
 talismanic	9	,tæliz'mænik, - lis-	a. 护符的, 有护符般效力的
-talismans	10	ˈtælɪsmənz	n. 护身符( talisman的名词复数 ); 驱邪物; 有不可思议的力量之物; 法宝
+talismans	7	ˈtælɪsmənz	n. 护身符( talisman的名词复数 ); 驱邪物; 有不可思议的力量之物; 法宝
 talk	1	tɒ:k	n. 谈话, 交谈, 会谈, 讲话, 演讲, 空谈, 谣言, 方言, 语言	vi. 讲话, 演讲, 说话, 谈话, 交流, 闲聊, 说闲话	vt. 讲, 说, 讨论, 谈论	[计] 对话类, 聊天
 talk about	1	tɔ:k əˈbaut	讨论, 谈论; 考虑（做…）; 唠; 话
 talk against	1		讲某人的坏话
@@ -853,23 +853,23 @@ talkative	7	'tɒ:kәtiv	a. 喜欢说话的, 饶舌的, 多嘴的
 talkatively	10	'tɔ:kətɪvlɪ	adv. 爱说话地, 饶舌地
 talkativeness	9		n. 爱说话, 爱讲话；饶舌
 talkback	8	ˈtɔ:kbæk	n. 对讲系统, 对讲电话
-talked	10	tɔːkt	n. 讲话, 交谈 talk的过去式	v. 说( talk的过去式和过去分词 ); 讨论; 说话; （用以强调款额、情况严重程度等）讲的是
+talked	1	tɔːkt	n. 讲话, 交谈 talk的过去式	v. 说( talk的过去式和过去分词 ); 讨论; 说话; （用以强调款额、情况严重程度等）讲的是
 talkee-talkee	10	'tɒ:ki'tɒ:ki	n. 喋喋不休, 拙劣英语
 talker	6	'tɒ:kә	n. 说话的人, 饶舌者, 空谈者
-talkers	10	ˈtɔ:kəz	n. 讲话者, 谈话者( talker的复数形式 )
+talkers	6	ˈtɔ:kəz	n. 讲话者, 谈话者( talker的复数形式 )
 talkfest	10	'tɒ:kfest	n. 漫谈会, 议而不决的会议
 talkie	8	'tɒ:ki	n. 有声电影
-talkies	10	'tɔ:kɪz	n. <口>有声电影( talkie的复数形式 )
+talkies	9	'tɔ:kɪz	n. <口>有声电影( talkie的复数形式 )
 talkin	9		[人名] 托金
 talkiness	10	'tɔ:kinis	爱讲话, 多嘴
-talking	4	'tɒ:kiŋ	a. 说话的, 多嘴的, 富有表情的	n. 讲话, 谈论
-talking book	4		书刊录音唱片, 有声读物
+talking	1	'tɒ:kiŋ	a. 说话的, 多嘴的, 富有表情的	n. 讲话, 谈论
+talking book	1		书刊录音唱片, 有声读物
 talking drum	4		话鼓（西非的一种可通过声音变化传递不同信息的鼓）
-talking film	4		有声电影
-talking machine	4	ˈtɔ:kɪŋ məˈʃi:n	n. <旧>留声机
-talking of	4		谈到
-talking picture	4	ˈtɔ:kɪŋ ˈpiktʃə	n. 有声电影
-talking shop	4	ˈtɔ:kɪŋ ʃɔp	n. （只说不做的）清谈会；清谈委员会
+talking film	1		有声电影
+talking machine	1	ˈtɔ:kɪŋ məˈʃi:n	n. <旧>留声机
+talking of	1		谈到
+talking picture	1	ˈtɔ:kɪŋ ˈpiktʃə	n. 有声电影
+talking shop	1	ˈtɔ:kɪŋ ʃɔp	n. （只说不做的）清谈会；清谈委员会
 talking-point	10	'tɔ:kɪŋp'ɔɪnt	n. 话题, 论题
 talking-shop	10	'tɔ:kɪŋʃ'ɒp	n. 清谈俱乐部
 talky	9	'tɒ:ki	a. 对话过多的
@@ -885,11 +885,11 @@ tallage	10	'tælidʒ	n. 佃户缴的税	[法] 地租, 税
 tallahassee	10	,tælə'hæsi	n. 塔拉哈西（美国佛罗里达州首府）
 tallboy	9	'tɒ:lbɒi	n. 高脚五斗橱, 双层柜
 tallegalane	10	'tæli^әlein	沙梭鱼
-taller	10	'tɔ:lə(r)	a. 高的( tall的比较级 ); 难以置信的; 难以完成的; （用以表示或询问高度）有...高
+taller	2	'tɔ:lə(r)	a. 高的( tall的比较级 ); 难以置信的; 难以完成的; （用以表示或询问高度）有...高
 tallgrass	8	'tɔ:l^rɑ:s	高杆草
 talliate	10	'tælieit	vt.向…征税
-tallied	10	ˈtæli:d	v. 计算, 清点( tally的过去式和过去分词 ); 加标签（或标记）于; （使）符合; （使）吻合
-tallies	10	ˈtæli:z	n. 账( tally的名词复数 ); 符合; （计数的）签; 标签	v. 计算, 清点( tally的第三人称单数 ); 加标签（或标记）于; （使）符合; （使）吻合
+tallied	6	ˈtæli:d	v. 计算, 清点( tally的过去式和过去分词 ); 加标签（或标记）于; （使）符合; （使）吻合
+tallies	6	ˈtæli:z	n. 账( tally的名词复数 ); 符合; （计数的）签; 标签	v. 计算, 清点( tally的第三人称单数 ); 加标签（或标记）于; （使）符合; （使）吻合
 tallingite	10	'tɔ:liŋait	铜氯矾
 tallinn	9	'tælin	塔林[爱沙尼亚共和国首都]
 tallis	6	'tɑ:lis	n. 犹太教男人晨祷时的披巾
@@ -925,9 +925,9 @@ talmudic	8	tæl'mudik	a. <<塔木德经>>的
 talmudical	10	tæl'mudikəl; -'mju:-; -'mʌ-; tɑ:l-	a. Talmud的变形
 talmudism	10	'tælmudizəm; -məd-; 'tɑ:l-	n. 《塔木德》教义；对《塔木德》的信奉
 talon	7	'tælәn	n. 爪, 如爪的手, 魔爪, 爪饰	[医] 磨牙低尖
-taloned	9		（动物）有爪的	爪形的
+taloned	7		（动物）有爪的	爪形的
 talonid	10	'tælәnid	下磨牙远中部
-talons	10	'tælənz	n. （尤指猛禽的）爪( talon的复数形式 ); （如爪般的）手指; 爪状物; 锁簧尖状突出部
+talons	7	'tælənz	n. （尤指猛禽的）爪( talon的复数形式 ); （如爪般的）手指; 爪状物; 锁簧尖状突出部
 talose	10	'tælәus	塔罗糖(一种己醛糖)
 talpacoti	10	tælpә'kәuti	鸡鸠
 talpatate	10	tɑ:lpɑ:'tɑ:tei	表生岩石
@@ -946,7 +946,7 @@ tamability	10	,teim'biləti	n. tamable的变形
 tamable	10	'teimәbl	a. 可驯服的
 tamableness	10	ˊteimәblnis	n. 可驯服
 tamale	7	tә'mɑ:li	n. 玉米粉蒸肉
-tamales	10	təˈmɑ:liz	n. （墨西哥的）玉米面团包馅卷( tamale的复数形式 )
+tamales	7	təˈmɑ:liz	n. （墨西哥的）玉米面团包馅卷( tamale的复数形式 )
 tamanite	10	'tæmәnait	斜磷钙铁矿
 tamanu	10	tә'mɑ:nu:	深绿色树脂
 tamar	6	tә'mɑ:(r)	n. 他玛(基督教《圣经》故事人物)
@@ -958,10 +958,10 @@ tamari	10	tɑ:'mɑ:ri	<日> n.酱油
 tamarillo	10	,tæmә'rilәj	n. <新西兰>番茄
 tamarin	9	'tæmәrin	[动]绢毛猴(南美洲产)
 tamarind	8	'tæmәrind	n. 罗望子, 罗望子的果实	[医] 罗晃子
-tamarinds	10	ˈtæməˌrɪndz	n. 罗望子, 罗望子树( tamarind的复数形式 ); 罗望子果实
+tamarinds	8	ˈtæməˌrɪndz	n. 罗望子, 罗望子树( tamarind的复数形式 ); 罗望子果实
 tamarindus	10	'tæmәrindәs	罗望子(汁)
 tamarisk	8	'tæmәrisk	n. 柽柳
-tamarisks	10	ˈtæmərisks	n. 撑柳( tamarisk的复数形式 )
+tamarisks	8	ˈtæmərisks	n. 撑柳( tamarisk的复数形式 )	n. 柽柳
 tamarite	10	'tæmәrait	云母铜矿, 绿纳闪石
 tamarugite	10	tæmә'ru:^ait	斜钠明矾
 tamarugo	10	,tæmә'ru:^әj	n. (生长于智利北部的)塔马鲁戈牧豆树
@@ -976,28 +976,28 @@ tambookie	10	tæm'bu:ki	刺果刺桐
 tambor	10	'tæmbɔ:	河豚中的一种
 tambour	9	'tæm.buә	n. 鼓, 绷圈	vt. 在绷圈上刺绣	vi. 用绷圈刺绣
 tamboura	10	tæm'bjәrә, tɑ:m-	n. 坦布拉琴(一种印度长颈拨弦乐器)
-tamboured	10	ˈtæmbuəd	v. 在绷圈上绣, 用绷圈绣( tambour的过去式和过去分词 )
+tamboured	9	ˈtæmbuəd	v. 在绷圈上绣, 用绷圈绣( tambour的过去式和过去分词 )
 tambourin	10	'tæmbuәrin	n. 长鼓, 长鼓舞
 tambourine	7	.tæmbә'ri:n	n. 小手鼓
-tambourines	10	ˌtæmbəˈri:nz	n. 铃鼓, 手鼓( tambourine的复数形式 ); （鸣声似铃鼓的）白胸森鸠
+tambourines	7	ˌtæmbəˈri:nz	n. 铃鼓, 手鼓( tambourine的复数形式 ); （鸣声似铃鼓的）白胸森鸠
 tambouring	10	ˈtæmbuərɪŋ	v. 在绷圈上绣, 用绷圈绣( tambour的现在分词 )
 tambouti	10	tæm'bu:ti	(=tambuti, tamboti)非洲螺形穗花树
 tambura	10	tæm'bjәrә,tɑ:m-	n. 坦布拉琴(一种印度长颈拨弦乐器)
 tamburitza	10	tæm'buritsә	n. 坦姆布里扎琴(一种形似吉他而音似曼陀林的南斯拉夫拨弦乐器)
 tame	5	teim	a. 驯服的, 柔顺的, 被开垦的, 顺从的, 乏味的, 平淡的	vt. 驯养, 驯服, 制服, 失去锋芒	vi. 变得驯服
 tameable	10	ˈteiməbl	a. 可驯服的
-tamed	8	teimd	v. （使）服从, 驯服( tame的过去式和过去分词 )
+tamed	5	teimd	v. （使）服从, 驯服( tame的过去式和过去分词 )
 tamein	10	tә'main	n. (缅甸妇女穿的类似印度莎丽服的)艳丽裙服
 tameless	10	'teimlis	a. 未驯服的, 不能驯服的
 tamely	9	'teimli	adv. 驯服地, 温顺地, 没有骨气地
 tameness	9	'teimnis	n. 驯服, 温顺
-tamer	8	'teimә	n. 驯服手
+tamer	5	'teimә	n. 驯服手
 tamerlane	10	'tæməlein	n. 帖木儿（中亚的征服者）
-tames	10	teimz	v. （使）服从, 驯服( tame的第三人称单数 )
+tames	5	teimz	v. （使）服从, 驯服( tame的第三人称单数 )
 tamil	6	'tæmil	n. 泰米尔人, 泰米尔语
 tamilian	10	tə'miliən	a. ,n. Tamil的变形
 tamin	10	'tæmin	n. 塔明有光薄呢
-taming	8		n. 驯养
+taming	5		n. 驯养
 tamis	10	'tæmis	精纺毛筛绢
 tamisage	10	'tæmiseidʒ	筛滤法, 布漉法
 tamise	10	'tæmis	(=tamese)泰米斯薄呢
@@ -1011,22 +1011,22 @@ tamoxifen	7	tә'mɔksifen	[化] 他莫昔芬; 三苯氧胺
 tamp	7	tæmp	vt. 用粘土填塞, 捣固, 夯实	n. 捣棒, 夯
 tampa	8	'tæmpә	n. 坦帕市（美国佛罗里达州西部港市）
 tampax	9	'tæmpæks	n. 丹碧斯月经棉塞[商标名]
-tamped	10	tæmpt	v. 捣固( tamp的过去式和过去分词 ); 填充; （用炮泥）封炮眼口; 夯实
+tamped	7	tæmpt	v. 捣固( tamp的过去式和过去分词 ); 填充; （用炮泥）封炮眼口; 夯实
 tamper	6	'tæmpә	vi. 干预, 拨弄, 贿赂, 损害, 篡改	vt. 篡改	n. 捣棒, 打夯机, 填塞者
 tamper-proof	10	ˈtæmpə pru:f	防干扰
-tampered	10	ˈtæmpəd	v. 窜改( tamper的过去式 ); 篡改; （用不正当手段）影响; 瞎摆弄
-tampering	8		[法] 贿赂, 收买
+tampered	6	ˈtæmpəd	v. 窜改( tamper的过去式 ); 篡改; （用不正当手段）影响; 瞎摆弄
+tampering	6		[法] 贿赂, 收买
 tamperproof	10	'tæmpәpru:f	a. (机械装置等)可防止乱摆弄的
-tampers	10	ˈtæmpəz	n. 捣棒( tamper的名词复数 ); 打夯机; 夯具; 填塞者	v. 窜改( tamper的第三人称单数 ); 篡改; （用不正当手段）影响; 瞎摆弄
+tampers	6	ˈtæmpəz	n. 捣棒( tamper的名词复数 ); 打夯机; 夯具; 填塞者	v. 窜改( tamper的第三人称单数 ); 篡改; （用不正当手段）影响; 瞎摆弄
 tampicin	10	'tæmpisin	牵牛树脂
-tamping	10	'tæmpiŋ	n. 填塞, 填塞物, 捣固	[医] 填压法
+tamping	7	'tæmpiŋ	n. 填塞, 填塞物, 捣固	[医] 填压法
 tampion	10	'tæmpiәn	n. 炮口塞, 枪口盖, 风琴管上端的塞子
 tampon	7	'tæmpɒn	n. 塞子, 棉塞, 止血棉塞	vt. 用棉塞塞
 tamponade	9	,tæmpә'neid	[医] 填塞, 压塞
-tamponed	10	ˈtæmpənd	v. （妇女月经时用的）卫生棉塞( tampon的过去式和过去分词 )
-tamponing	10	'tæmpәniŋ	擦涂, 揩涂(用棉团蘸漆反复多次擦于器物之上)
-tampons	10	ˈtæmpənz	n. （妇女月经时用的）卫生棉塞( tampon的名词复数 )	v. （妇女月经时用的）卫生棉塞( tampon的第三人称单数 )
-tamps	10	tæmps	v. 捣固( tamp的第三人称单数 ); 填充; （用炮泥）封炮眼口; 夯实
+tamponed	7	ˈtæmpənd	v. （妇女月经时用的）卫生棉塞( tampon的过去式和过去分词 )
+tamponing	7	'tæmpәniŋ	擦涂, 揩涂(用棉团蘸漆反复多次擦于器物之上)
+tampons	7	ˈtæmpənz	n. （妇女月经时用的）卫生棉塞( tampon的名词复数 )	v. （妇女月经时用的）卫生棉塞( tampon的第三人称单数 )
+tamps	7	tæmps	v. 捣固( tamp的第三人称单数 ); 填充; （用炮泥）封炮眼口; 夯实
 tamtine	10	'tæmtain	(=taffetaline)绢丝塔夫绸
 tamure	10	tɑ:'mu:rei	<塔希提语> n.(南太平洋塔希提岛民的)塔希提舞
 tamworth	8	'tæmwә:θ	n. 塔姆沃思猪(一种皮毛呈红棕色的英国种肉用猪)
@@ -1046,7 +1046,7 @@ tanbark	10	'tænbɑ:k	n. 鞣料树皮	[机] 树皮鞣料
 tancred	9	'tæŋkrid	[人名] [英格兰人姓氏] 坦克雷德来源于古法语人名+日耳曼语, 含义是“思考+忠告”(thought+counsel)
 tandem	6	'tændәm	adv. 一前一后地, 纵排地	a. 纵排的, 串联的	n. 纵列两匹马拉的马车, 前后纵列的两匹马, 串座双人自行车
 tandemly	10	'tændәmli	adv. (遗传学用语)衔接着
-tandems	10	'tændəmz	n. 串联式自行车( tandem的复数形式 )
+tandems	6	'tændəmz	n. 串联式自行车( tandem的复数形式 )	adv. 一前一后地, 纵排地	a. 纵排的, 串联的	n. 纵列两匹马拉的马车, 前后纵列的两匹马, 串座双人自行车
 tandoor	10	tæn'dɔ:r	n. （印度的）筒状泥炉
 tandoori	9	tæn'djәri	n. 唐杜里烹饪法,泥炉炭火烹饪法(一种印度烹饪法)
 tandour	10	'tænduә	n. (中东地区烤火用的)方桌火盆
@@ -1063,10 +1063,10 @@ tangent	7	'tændʒәnt	a. 接触的, 正切的, 离题的	n. 切线, 正切
 tangential	8	tæn'dʒenʃәl	a. 切线的, 相切的, 正切的, 离题的, 扯远的	[医] 正切的, 切线的
 tangentially	8	tæn'dʒenʃlɪ	adv. 无关地
 tangentor	10	tæn'dʒentә	切线子
-tangents	10	ˈtændʒənts	n. <数>正切( tangent的复数形式 ); 突然转移话题; 突兀的转向; （铁路或道路的）直线区间
+tangents	7	ˈtændʒənts	n. <数>正切( tangent的复数形式 ); 突然转移话题; 突兀的转向; （铁路或道路的）直线区间
 tangeretin	10	'tændʒә'ri:tin	桔皮晶
 tangerine	7	.tændʒә'ri:n	n. 柑橘
-tangerines	10	tæn(d)ʒə'riːn	n. 橘子
+tangerines	7	tæn(d)ʒə'riːn	n. 橘子
 tangeritin	10	,tændʒә'raitin	红桔素, 桔皮黄酮
 tanghan	10	'tɑ:ŋ^әn, 'tæŋ-	n. (西藏产的)健壮小马
 tanghin	10	'tæŋ^in	(马达加斯加)海果
@@ -1085,17 +1085,17 @@ tangled	5		a. 纠缠的, 紊乱的	[法] 复杂的, 缠结的, 繁乱的
 tanglefoot	10	'tæŋ^lfut	n. 烈酒, 蹩脚的威士忌酒
 tanglehead	10	'tæŋ^lhed	黄茅, 扭黄茅
 tanglement	10	'tæŋ^lmәnt	n. 纠结,混乱
-tangles	10	'tæŋɡlz	v. （使）缠结, （使）乱作一团( tangle的第三人称单数 )
+tangles	5	'tæŋɡlz	v. （使）缠结, （使）乱作一团( tangle的第三人称单数 )
 tangleweed	10	'tæŋ^lwi:d	n. 混乱状态	v. 处于混乱状态
-tangling	10	ˈtæŋɡlɪŋ	v. （使）缠结, （使）乱作一团( tangle的现在分词 )
+tangling	5	ˈtæŋɡlɪŋ	v. （使）缠结, （使）乱作一团( tangle的现在分词 )
 tangly	10	'tæŋgli	a. 缠结的, 错综复杂的, 混乱的
 tango	6	'tæŋgәu	n. 探戈舞, 探戈舞曲	vi. 跳探戈舞
-tangoed	10	ˈtæŋgəʊd	v. 跳探戈舞( tango的过去式和过去分词 )
-tangoing	10	ˈtæŋgəʊɪŋ	v. 跳探戈舞( tango的现在分词 )
+tangoed	6	ˈtæŋgəʊd	v. 跳探戈舞( tango的过去式和过去分词 )
+tangoing	6	ˈtæŋgəʊɪŋ	v. 跳探戈舞( tango的现在分词 )	n. 探戈舞, 探戈舞曲	vi. 跳探戈舞
 tangoist	10	'tæŋ^әjist	n. 跳探戈舞者
 tangor	10	'tændʒә, -^ә	桔柑(树)
 tangoreceptor	10	'tæŋ^әuri,septә	触(觉感)受器
-tangos	10	ˈtæŋgəʊz	n. 探戈舞, 探戈舞曲( tango的复数形式 )	v. 跳探戈舞( tango的第三人称单数 )
+tangos	6	ˈtæŋgəʊz	n. 探戈舞, 探戈舞曲( tango的复数形式 )	v. 跳探戈舞( tango的第三人称单数 )
 tangram	10	'tæŋgrәm	n. 七巧板
 tanguile	10	'tɑ:ŋәli	菲律宾产的桃花心木
 tangun	10	'tɑ:ŋ^әn	n. (西藏产的)健壮小马
@@ -1104,7 +1104,7 @@ tania	8	'tæniә,-njә	n. [植]芋类
 tanist	10	'tænist	n. [史](爱尔兰)凯尔特族酋长继承人
 tank	2	tæŋk	n. 槽, 箱, 柜, 罐, 池塘, 储水池, 坦克	vt. 储于箱中
 tank engine	2	tæŋk ˈendʒin	n. 带有水和燃料的蒸气火车头
-tank farming	3	tæŋk ˈfɑ:miŋ	n. 培养液栽培植物法，水栽法
+tank farming	2	tæŋk ˈfɑ:miŋ	n. 培养液栽培植物法，水栽法
 tank locomotive	4	tæŋk ˈləukəˌməutiv	n. 带有水和燃料的蒸汽火车头
 tank ship	2	tæŋk ʃip	n. 油船
 tank suit	2		(无袖无领)单片背带式游泳衣
@@ -1115,11 +1115,11 @@ tank-truck	10	'tæŋktr'ʌk	汽车槽车
 tanka	9	'tɑ:ŋkә	[日]短歌(三十一音节字的日本诗体)
 tankage	10	'tæŋkidʒ	n. 油(或水)箱容量, 箱贮费, 箱装肥料	[化] 罐容量
 tankard	7	'tæŋkәd	n. 大啤酒杯, 一大杯的容量
-tankards	10	ˈtæŋkədz	n. 大啤酒杯, 一大杯( tankard的复数形式 )
+tankards	7	ˈtæŋkədz	n. 大啤酒杯, 一大杯( tankard的复数形式 )
 tankbuster	10	'tæŋk,bʌstә(r)	n. <俚>反坦克飞机,反坦克炮
 tanker	5	'tæŋkә	n. 坦克手, 油船, 空中加油飞机, 运油飞机, 油槽/水槽汽车	[化] 槽车; 油槽船
 tankerman	10	'tæŋkәmәn	n. 油船船员
-tankers	10	'tæŋkəz	n. 运送大量液体或气体的轮船[卡车]( tanker的复数形式 ); 油轮; 罐车; 油槽车
+tankers	5	'tæŋkəz	n. 运送大量液体或气体的轮船[卡车]( tanker的复数形式 ); 油轮; 罐车; 油槽车
 tankette	10	tæŋ'ket	n. 小坦克
 tankful	9	'tæŋkful	n. (一)满箱
 tanking	10	'tæŋkɪŋ	地下室防水层
@@ -1139,12 +1139,12 @@ tannalbin	10	tә'nælbin	鞣酸蛋白
 tannalum	10	'tænәlәm	鞣酸铝
 tannate	10	'tænit	n. 丹宁酸盐	[化] 单宁酸盐
 tannbuschite	10	'tænbuʃait	暗橄榄岩
-tanned	7	tænd	[医]鞣酸处理的
+tanned	5	tænd	[医]鞣酸处理的
 tannenbaum	9		n. (Tannenbaum)人名；(英、德、罗)坦嫩鲍姆
 tannenite	10	'tænәnait	硫铜铋矿
 tanner	7	'tænә	n. 制革工人, 硝皮匠, 六便士
-tanneries	10	ˈtænəri:z	n. 制革厂, 鞣皮厂( tannery的名词复数 )
-tanners	10	ˈtænəz	n. 制革工人( tanner的复数形式 ); <英><口>（英国旧时的）六便士币
+tanneries	8	ˈtænəri:z	n. 制革厂, 鞣皮厂( tannery的名词复数 )
+tanners	7	ˈtænəz	n. 制革工人( tanner的复数形式 ); <英><口>（英国旧时的）六便士币
 tannery	8	'tænәri	n. 制革厂, 硝皮厂	[化] 鞣革厂; 皮革厂
 tannic	8	'tænik	a. 丹宁酸的, 得自鞣革的	[医] 晒黑的, 鞣酸的
 tannide	10	'tænaid	鞣酸酐
@@ -1152,7 +1152,7 @@ tannie	10	'tæni	n. [用作昵称]大妈；大婶; 古板的老太太
 tanniferous	10	tæ'nifәrәs	a. 含丹宁酸的,生丹宁酸的
 tannigen	10	'tænidʒin	乙酰鞣酸
 tannin	7	'tænin	n. 丹宁酸	[化] 单宁; 鞣酸
-tanning	8	'tæniŋ	n. 鞣皮, 制革法, 晒成褐色	[化] 制革; 鞣制
+tanning	5	'tæniŋ	n. 鞣皮, 制革法, 晒成褐色	[化] 制革; 鞣制
 tannish	10	'tæniʃ	a. 浅棕色的,淡褐色的
 tannometer	10	tә'nɔmitә	鞣液比重计
 tannoy	8	'tænɒi	n. 天朗(扩音器的商名), 扩音系统
@@ -1165,9 +1165,9 @@ tantalising	6	'tæntәlaiziŋ	a. <主英>=tantalizing
 tantalisingly	7		adv. tantalising的变形
 tantalization	10	.tæntәlai'zeiʃәn	n. 逗弄, 使干着急
 tantalize	6	'tæntәlaiz	vt. 逗弄, 使干着急
-tantalized	10	ˈtæntəˌlaɪzd	v. 逗弄, 引诱, 折磨( tantalize的过去式和过去分词 )
-tantalizes	10	ˈtæntəˌlaɪziz	v. 逗弄, 引诱, 折磨( tantalize的第三人称单数 )
-tantalizing	7	'tæntәlaiziŋ	a. 逗引性的, 干着急的
+tantalized	6	ˈtæntəˌlaɪzd	v. 逗弄, 引诱, 折磨( tantalize的过去式和过去分词 )
+tantalizes	6	ˈtæntəˌlaɪziz	v. 逗弄, 引诱, 折磨( tantalize的第三人称单数 )
+tantalizing	6	'tæntәlaiziŋ	a. 逗引性的, 干着急的
 tantalizingly	8	'tæntəlaɪzɪŋlɪ	adv. …得令人着急, …到令人着急的程度
 tantalobetafite	10	,tæntәlәu'betәfait	钙铌钛铀矿
 tantalorutile	10	,tæntәlәu'ru:tail	钽金红石
@@ -1182,7 +1182,7 @@ tanto	10	'tæntәu	adv. 太多,那么多,这样
 tantra	10	'tæntrә, 'tʌn-, 'tɑ:n-	n. (印度教和佛教的)密教经典, 密教哲学
 tantric	8	'tæntrɪk	a. 与佛教（或印度教）中某一动作相关的
 tantrum	6	'tæntrәm	n. 发脾气, 发怒	[医] 暴怒, 发脾气
-tantrums	10	ˈtæntrəmz	n. 突然发怒( tantrum的复数形式 )
+tantrums	6	ˈtæntrəmz	n. 突然发怒( tantrum的复数形式 )	n. 发脾气, 发怒	[医] 暴怒, 发脾气
 tanya	8	'tænjә	n. 塔尼娅（女子名）
 tanyard	10	'tænjɑ:d	n. 鞣桶放置场, 制革厂
 tanzania	5	.tænzә'ni:ә	n. 坦桑尼亚
@@ -1193,7 +1193,7 @@ taoist	8	'tɑ:әuist, 'tauist	n. 道家, 道教徒	a. 道家的, 道教的
 tap	3	'tæp	n. 轻打, 水龙头	vt. 轻打, 轻敲, 敲打出, 选择, 装上嘴子, 使流出, 开发, 分接, 向...乞讨	vi. 轻叩, 轻拍, 啪塔啪塔地走	[计] 接头
 tap dance	3		踢蹋舞
 tap dancer	3		跳踢踏舞的人,踢踏舞演员
-tap dancing	4	tæp ˈdænsɪŋ	n. 踢踏舞
+tap dancing	3	tæp ˈdænsɪŋ	n. 踢踏舞
 tap into	3	tæp ˈɪntuː	利用, 开发
 tap off	3		打开龙头放出…
 tap on	3		轻轻叩打,轻敲,轻拍
@@ -1207,38 +1207,38 @@ tap-tap	10	'tæp'tæp	n. 连续的轻击(声)
 tapa	7	'tɑ:pә	n. 塔帕纤维布
 tapadera	10	,tæpә'deәrә	n. <美方>踏镫革片,革制马镫罩
 tapalpite	10	'tæpәlpait	铋银矿
-tapas	10	ˈtæpəs	n. （西班牙餐馆的）餐前小吃
+tapas	7	ˈtæpəs	n. （西班牙餐馆的）餐前小吃
 tapazole	10	'tæpәzɔl	他巴唑, 甲巯咪唑
 tape	2	teip	n. 带子, 录音带, 磁带, 窄带, 卷尺	vt. 以带子绑起, 测量, 录音	[计] 带
 tape grass	3	teip ɡrɑ:s	苦草
 tape machine	2	teip məˈʃi:n	n. 磁带录音机，电传打字机
 tape record	2		用磁带录
 tape recorder	4	'teiprikɔ:dә(r)	磁带录音机	[电] 胶带记录器
-tape recording	3	teip rɪˈkɔ:dɪŋ	n. 磁带录音; 录音带
+tape recording	2	teip rɪˈkɔ:dɪŋ	n. 磁带录音; 录音带
 tape-measure	10	'teip'meʒə, -'mei-	n. 卷尺；带尺；皮尺
 tape-record	10	'teipri'kɔ:d	vt. 用录音带录音	[法] 用磁带录音机录音
 tape-recording	10	'teɪprɪk'ɔ:dɪŋ	n. 磁带录音	v. 用录音带录音( tape-record的现在分词 )
-taped	6		n. 录播, 压胶
+taped	2		n. 录播, 压胶
 tapedrum	10	'teip,drʌm	带鼓, 卷带鼓轮
 tapeline	10	'teiplain	n. 卷尺
 tapeman	10	'teipmәn	n. [测]司链员(指使用卷尺从事测量的人员)
 tapenade	8		特芙娜（服装公司名, Tapenade）	橄榄酱
 taper	6	'teipә	n. 带子操作工, 小蜡烛, 尖细, 渐弱, 锥形, 尖塔	a. 尖细的, 分等级的	v. (使)一头逐渐变细, (使)逐渐减少
-tapered	7		a. 锥形的, 尖削的, 渐缩的
+tapered	6		a. 锥形的, 尖削的, 渐缩的
 taperer	10	'teɪpərər	n. （宗教仪式中的）手持小蜡烛者
-tapering	7	'teipәriŋ	a. 尖端细的
-tapers	10	ˈteɪpəz	n. （长形物体的）逐渐变窄( taper的名词复数 ); 微弱的光; 极细的蜡烛
+tapering	6	'teipәriŋ	a. 尖端细的
+tapers	6	ˈteɪpəz	n. （长形物体的）逐渐变窄( taper的名词复数 ); 微弱的光; 极细的蜡烛
 taperstick	10	'teipәstik	n. 小烛烛台
 tapescript	10	'teipskript	n. 磁带录音稿
-tapestried	10	'tæpistrid	a. 饰挂花毯的, 织在挂毯上的
-tapestries	10	ˈtæpɪstri:z	n. 挂毯( tapestry的名词复数 ); 绣帷, 织锦	v. 用挂毯（或绣帷）装饰( tapestry的第三人称单数 )
+tapestried	5	'tæpistrid	a. 饰挂花毯的, 织在挂毯上的
+tapestries	5	ˈtæpɪstri:z	n. 挂毯( tapestry的名词复数 ); 绣帷, 织锦	v. 用挂毯（或绣帷）装饰( tapestry的第三人称单数 )
 tapestry	5	'tæpistri	n. 挂毯, 绒绣	vt. 用挂毯装饰
 tapeta	10	tә'pi:tә	tapetum 的复数
 tapeti	10	'tæpәti	n. (南美)小野兔
 tapetis	10	'tæpəti	n. 南美林兔(Sylivilagu sbrazilienusis)[亦作 tapiti]
 tapette	10	tɑ:'pet	<法俚> n.搞同性性关系的男子,脂粉气的男人
 tapeworm	8	'teipwә:m	n. 绦虫	[医] 绦虫
-tapeworms	10	'teɪpwɜ:mz	n. 绦虫( tapeworm的复数形式 )
+tapeworms	8	'teɪpwɜ:mz	n. 绦虫( tapeworm的复数形式 )	n. 绦虫	[医] 绦虫
 taphocoenose	10	,tæfә'si:nәus	生物埋葬群
 taphole	10	'tæphәul	n. 放液口, 塞孔, 出铁口
 taphonomic	10	,tæfə'nɔmik	a. taphonomy的变形
@@ -1248,30 +1248,30 @@ taphrium	10	'tæfriәm	沟渠群落
 taphrogenesis	10	,tæfrәu'dʒenisis	[地质]断裂运动发生
 taphrogeny	10	tә'frɔdʒәni	地震[地裂]运动
 tapia	10	'tɑ:pjә	胶土胚
-taping	7	'teipiŋ	n. 磁带录音
+taping	2	'teipiŋ	n. 磁带录音
 tapinocephaly	10	,tæpinә'sefәli	(=tapeinocephaly)矮[低]型头
 tapioca	8	.tæpi'әukә	n. 木薯淀粉	[化] 木薯淀粉
 tapiolite	10	'tæpiә,lait	重钽铁矿
 tapir	8	'teipә	n. 貘	[医] 貘
 tapirid	10	'teipәrid	貘科动物
 tapiroid	10	'teipә,rɔid	n. 貘类动物
-tapirs	10	'teɪpəz	n. 貘( tapir的复数形式 )
+tapirs	8	'teɪpəz	n. 貘( tapir的复数形式 )	n. 貘	[医] 貘
 tapis	10	'tæpi(:)	n. 织锦, 毛毡
 tapiser	10	'tæpiː	n. [单数复数同][法语](议事桌上的)桌毯；挂毯；地毯
 taplash	10	'tæ,plæʃ	(木桶或玻璃杯冲洗下来的)液体污垢或残余物
 tapman	10	'tæpmәn	出铁工, 放渣工
 tapotement	10	tә'pәutmәnt	n. 叩抚法, 轻叩式按摩法	[医] 叩抚法
 tappable	10	'tæpәbl	可以[适于]轻轻敲打的
-tapped	9	tæpt	a. 分接的；抽头的；[语]发接触音的
+tapped	3	tæpt	a. 分接的；抽头的；[语]发接触音的
 tapper	8	'tæpә	n. 轻敲者, 电报键	[机] 攻螺丝机
 tappet	10	'tæpit	n. 梃杆, 凸轮从动件	[机] 挺杆
-tapping	7	'tæpiŋ	n. 轻敲声, 开孔, 导出液体, 放腹水, 分支, 抽头, 分流, 缠绝缘带, 出钢, 出渣	[化] 放液; 割浆; 割胶; 采脂; 采割松脂
+tapping	3	'tæpiŋ	n. 轻敲声, 开孔, 导出液体, 放腹水, 分支, 抽头, 分流, 缠绝缘带, 出钢, 出渣	[化] 放液; 割浆; 割胶; 采脂; 采割松脂
 tappit	10	'tæpit	a. <苏格兰>有顶饰的,有冠的
 tappoon	10	tæ'pu:n	n. 渠道闸板,渠道挡板
 taproom	9	'tæprum	n. 酒吧间
 taproot	8	'tæpru:t	n. 主根, 直根	[医] 直根
 taproots	10	ˈtæpru:ts	n. （植物的）主根，直根( taproot的名词复数 )
-taps	10	tæps	n. (美军)熄灯号, 熄灯鼓
+taps	3	tæps	n. (美军)熄灯号, 熄灯鼓
 tapsal-teerie	10	,tæpsəl'ti:ri	adv. [苏格兰英语]=topsy-turvy [亦作 tapsie-teerie]
 tapsalteerie	10	,tæpsәl'ti:ri	adv. <苏格兰>=topsyturvy[变体]
 tapster	10	'tæpstә	n. (酒吧的)酒保
@@ -1291,7 +1291,7 @@ tarantass	10	,tærәn'tæs	n. (无弹簧的)俄式大型四轮马车 ( 亦作tar
 tarantella	10	.tærәn'telә	n. 塔兰台拉舞
 tarantism	10	'tærәntizm	n. 毒蜘蛛舞蹈症	[医] 毒蛛病
 tarantula	8	tә'ræntjulә	n. 鸟蛛, 狼蛛	[医] 狼蛛
-tarantulas	10	təˈræntjuləz	n. 鸟蛛, 狼蛛( tarantula的名词复数 )
+tarantulas	8	təˈræntjuləz	n. 鸟蛛, 狼蛛( tarantula的名词复数 )
 tarantulid	10	tә'ræntjulid	舞蝎
 tarantulite	10	tә'ræntjulait	白岗英石岩
 tarapacaite	10	,tærәpә'kɑ:ait	黄铬钾石
@@ -1324,7 +1324,7 @@ tardive	10	'tɑ:div	a. 迟缓的
 tardo	10	'tɑ:dәu	a. 缓慢的	adv. 缓慢地
 tardy	8	'tɑ:di	a. 慢的, 迟到的, 勉强的, 拖拉的, 迟的
 tare	9	tєә	n. 巢菜, 稗子, 皮重	vt. 称皮重
-tared	10	teəd	v. 量皮重( tare的过去式和过去分词 )
+tared	9	teəd	v. 量皮重( tare的过去式和过去分词 )	n. 巢菜, 稗子, 皮重	vt. 称皮重
 tarente	10	tә'rɑ:nt	(=tarentola)塔兰托壁虎
 tarentism	10	'tærәntizәm	n. 跳舞病
 tarflower	10	'tɑ:flauә	焦白花
@@ -1340,21 +1340,21 @@ target range	2	ˈtɑ:ɡit reindʒ	n. 靶场，射击场; area of ground with tar
 target ship	2		靶舰
 target-card	10	'tɑ:^itkɑ:d	n. 射击记分卡
 targetable	10	'tərɡɪtəbl	可命中目标的
-targeted	6	'tɑːɡɪtɪd	[医]定向的
+targeted	2	'tɑːɡɪtɪd	[医]定向的
 targeteer	10	,tɑ:^i'tiә	持盾的兵士
-targeting	7	'tɑ:ɡitiŋ	n. 目标市场选择；确定目标市场
+targeting	2	'tɑ:ɡitiŋ	n. 目标市场选择；确定目标市场
 targhee	10	'tɑ:^i:	塔尔基羊
 targionite	10	'tɑ:dʒiәnait	锑方铅矿
 targumist	10	'tɑ:ɡəmist	塔古姆的译者、研究者
 targums	10	'tɑ:ɡəm; tɑ:'ɡu:m	n. 塔古姆（指《希伯来圣经》的意译本）
 tariff	4	'tærif	n. 关税, 关税表, 价格表, 收费表	vt. 课以关税	[计] 价目表
 tariff duty	4		关税
-tariffed	10	'tærɪf	n. 关税表；收费表	vt. 定税率；征收关税
+tariffed	4	'tærɪf	n. 关税表；收费表	vt. 定税率；征收关税
 tariffing	10	'tærɪfɪŋ	制定运价表
 tariffless	10	'tæriflis	a. 无关税的
-tariffs	10	'tærɪf	n. 关税制度; 关税( tariff的名词复数 ); 关税表; （旅馆或饭店等的）收费表; 量刑标准
+tariffs	4	'tærɪf	n. 关税制度; 关税( tariff的名词复数 ); 关税表; （旅馆或饭店等的）收费表; 量刑标准
 tarin	10	tә'rin	黄雀
-taring	10	'teәriŋ	配衡, 定皮重
+taring	9	'teәriŋ	配衡, 定皮重
 tariq	8		n. (Tariq)人名；(阿拉伯、巴基)塔里克
 tarlatan	10	'tɑ:lәtn	n. 塔勒坦布
 tarmac	5	'tɑ:mæk	n. 柏油碎石, 柏油碎石路
@@ -1362,17 +1362,17 @@ tarmacadam	9	.tɑ:mә'kædәm	n. 由柏油碎石铺成的道路
 tarmaced	10	'tɑ:mæk	n. 柏油碎石路面；铺有柏油碎石的飞机跑道
 tarmacked	@tarmac
 tarmacking	@tarmac
-tarmacs	10	'tɑ:mæk	n. 柏油碎石路面；铺有柏油碎石的飞机跑道
+tarmacs	5	'tɑ:mæk	n. 柏油碎石路面；铺有柏油碎石的飞机跑道
 tarn	8	tɑ:n	n. 冰斗湖, 山中小湖
 tarnal	10	'tɑ:nl	a. 该死的, 讨厌的, 要命的
 tarnation	10	tɑ:'neiʃәn	n. 诅咒, 咒骂	a. 讨厌的
 tarnish	6	'tɑ:niʃ	n. 失泽, 失泽膜, 污点	vt. 使失去光泽, 玷污	vi. 失去光泽, 被玷污
 tarnishable	10	tɑ:'nɪʃəbl	a. 易暗晦的, 易变色的
-tarnished	7		v. 使生锈；沾污
-tarnishes	10	ˈtɑ:nɪʃiz	n. 污点, 瑕疵, 无光泽( tarnish的名词复数 )	v. （通常指金属）（使）失去光泽, （使）变灰暗( tarnish的第三人称单数 ); 玷污, 败坏
+tarnished	6		v. 使生锈；沾污
+tarnishes	6	ˈtɑ:nɪʃiz	n. 污点, 瑕疵, 无光泽( tarnish的名词复数 )	v. （通常指金属）（使）失去光泽, （使）变灰暗( tarnish的第三人称单数 ); 玷污, 败坏
 tarnishproof	10	'tɑ:niʃpru:f	a. 保持光泽的, 不变色的
 tarnowitzite	10	'tɑ:nәuwitsait	铅霰石
-tarns	10	tɑ:nz	n. <地>冰斗湖, 山中小湖( tarn的复数形式 )
+tarns	8	tɑ:nz	n. <地>冰斗湖, 山中小湖( tarn的复数形式 )
 taro	8	'tɑ:rәu	n. 芋头	[医] 芋根(含淀粉可供食用)
 taroc	10	'tærɔk, -әk, tә'rɔk	n. 塔罗克纸牌戏
 tarok	10	'tærɔk, -әk, tә'rɔk	n. 塔罗克纸牌戏
@@ -1380,22 +1380,22 @@ tarot	8	'tærәut	n. (算命用的)有图纸牌
 tarp	6	tɑ:p	n. (=tarpaulin)防水布, 油布
 tarpaper	9	'tɑ:peipə	n. (用作防水材料的)防潮焦油纸, 沥青纸
 tarpaulin	7	tɑ:'pɒ:lin	n. 柏油帆布, 油布衣, 防水帽	[医] 帆布
-tarpaulins	10	tɑ:ˈpɔ:lɪnz	n. 防水帆布, 防水帆布罩( tarpaulin的复数形式 )
+tarpaulins	7	tɑ:ˈpɔ:lɪnz	n. 防水帆布, 防水帆布罩( tarpaulin的复数形式 )
 tarpon	7	'tɑ:pɒn	n. 大西洋大海鲢
 tarquin	9	'tɑ:kwin	n. 塔奎因（拉丁语, 男子名）
 tarr	9		v. 涂以焦油
 tarradiddle	10	ˊtærәdidl	n. 谎话
 tarragon	7	'tærәgәn	n. 龙蒿	[医] 龙艾
 tarrant	9		n. (Tarrant)人名；(英)塔兰特
-tarred	8	tɑ:d	a. 涂了焦油的
+tarred	6	tɑ:d	a. 涂了焦油的
 tarriance	10	'tæriәns	n. 拖延, 耽搁
-tarried	10	ˈtæri:d	v. 逗留( tarry的过去式和过去分词 ); 停留; 暂住; 徘徊
+tarried	8	ˈtæri:d	v. 逗留( tarry的过去式和过去分词 ); 停留; 暂住; 徘徊
 tarrier	10	'tæriә	拖延者, 逗留者
-tarries	10	ˈtæri:z	v. 逗留( tarry的第三人称单数 ); 停留; 暂住; 徘徊
+tarries	8	ˈtæri:z	v. 逗留( tarry的第三人称单数 ); 停留; 暂住; 徘徊
 tarriness	10	'tɑ:rinis	涂柏油, 柏油(质)
 tarry	8	'tæri	vi. 耽搁, 逗留, 留住, 等候	n. 逗留	a. 涂了焦油的
-tarrying	10	ˈtæri:ɪŋ	v. 逗留( tarry的现在分词 ); 停留; 暂住; 徘徊
-tars	10	tɑ:z	n. 焦油, 沥青, 柏油( tar的名词复数 )
+tarrying	8	ˈtæri:ɪŋ	v. 逗留( tarry的现在分词 ); 停留; 暂住; 徘徊
+tars	6	tɑ:z	n. 焦油, 沥青, 柏油( tar的名词复数 )
 tarsadenitis	10	,tɑ:sædi'naitis	睑板腺炎
 tarsal	9	'tɑ:sl	a. 跗骨的, 睑板的	n. 跗骨
 tarsala	10	tɑ:'sælә	跗毛
@@ -1411,14 +1411,14 @@ tarsungulus	10	tɑ:'sʌŋ^julәs	跗爪
 tarsus	9	'tɑ:sәs	n. 踝, 踝骨, 睑板, 跗骨	[医] 睑板, 跗骨
 tart	5	tɑ:t	a. 酸的, 辛辣的, 尖酸的	vt. 妖艳打扮	n. 果馅饼, 妓女
 tartan	6	'tɑ:tn	n. 格子呢, 方格花纹, 单桅小帆船	a. 格子呢的
-tartans	10	ˈtɑ:tnz	n. 花格图案( tartan的复数形式 ); （地中海）单桅帆船; 方格花纹; (T-)塔当（一种铺路用的塑料）
+tartans	6	ˈtɑ:tnz	n. 花格图案( tartan的复数形式 ); （地中海）单桅帆船; 方格花纹; (T-)塔当（一种铺路用的塑料）
 tartar	7	'tɑ:tә	n. 酒石, 牙垢, 鞑靼人	a. 鞑靼的
 tartare	10	tar'tar	a. 鞑靼的
 tartareous	10	'tɑ:tәriәs	糙粉末状的, 由酒石组成的
 tartaric	10	tɑ:'tærik	a. 酒石的, 似酒石的, 含有酒石的
 tartarlithine	10	'tɑ:tәliθi:n	酒石酸氢锂
 tartarly	10	'tɑ:tәli	a. 凶暴的,凶悍的
-tartars	10	ˈtɑ:təz	n. 酒石( tartar的复数形式 ); 牙垢; 鞑靼人; 凶悍的人
+tartars	7	ˈtɑ:təz	n. 酒石( tartar的复数形式 ); 牙垢; 鞑靼人; 凶悍的人
 tartily	10	'tɑːti	adj. 放荡女人的；妓女的
 tartine	10	tɑ:'ti:n	奶油果酱面包片
 tartish	10	'tɑ:tɪʃ	稍酸的, 稍辛辣的
@@ -1429,7 +1429,7 @@ tartramide	10	'tɑ:trәmaid	酒石酰胺
 tartrate	10	'tɑ:treit	n. 酒石酸盐	[医] 酒石酸盐
 tartrazine	10	'tɑ:trә,zi:n	n. 酒石黄
 tartronate	10	'tɑ:trә,neit	丙醇二酸
-tarts	10	tɑ:ts	n. 果馅饼( tart的复数形式 ); 轻佻的女人; 妓女; 小妞
+tarts	5	tɑ:ts	n. 果馅饼( tart的复数形式 ); 轻佻的女人; 妓女; 小妞
 tartufe	10	tɑ:'tuf, -'tu:f, tɑ:r'tju:f	n. 伪君子
 tartuffe	10	tɑ:'tuf	n. 伪善的人
 tartufite	10	'tɑ:tufait	纤方解石
@@ -1452,7 +1452,7 @@ task-based	10	'ta:sk,beist	adj. 基于作业的
 taskbar	8	'tæskbɑ:r	任务栏, 任务条
 taskforce	9		n. （为解决某总是而成立的）特别工作组
 taskmaster	8	'tɑ:sk.mɑ:stә	n. 工头
-taskmasters	10	ˈtæskˌmæstəz	n. 监工, 工头, 使人卖力工作的严厉的人( taskmaster的复数形式 )
+taskmasters	8	ˈtæskˌmæstəz	n. 监工, 工头, 使人卖力工作的严厉的人( taskmaster的复数形式 )
 taskmistress	10	'tɑ:sk,mistris; 'tæsk-	n. 女工头,女监工,严格的女监督
 taskmix	10	'tɑ:skmiks	作业混合
 taskname	10	ˊtaːskneim	任务名
@@ -1467,7 +1467,7 @@ tasse	10	tәs	n. (盔甲的)腿甲,腿罩
 tassel	7	'tæsl	n. 流苏, 缨, 穗	vt. 装缨于, 摘下...穗	vi. 抽穗
 tasseled	8	ˈtæsəld	v. 抽穗, （玉米）长穗须( tassel的过去式和过去分词 ); 使抽穗, （为了使作物茁壮生长）摘去穗状雄花; 用流苏装饰
 tasseling	10	ˈtæsəlɪŋ	v. 抽穗, （玉米）长穗须( tassel的现在分词 ); 使抽穗, （为了使作物茁壮生长）摘去穗状雄花; 用流苏装饰
-tasselled	9	ˈtæsld	a. 饰有穗（或缨、流苏）的
+tasselled	7	ˈtæsld	a. 饰有穗（或缨、流苏）的
 tasselling	10	'tæs(ə)l	n. 缨, 穗, 绶, 流苏；流苏状物	vt. 装缨于…；装流苏于…；使成流苏状	vi. (玉米)长出穗状雄花(与out连用)
 tasset	10	'tæsit	n. (盔甲的)腿甲,腿罩
 tassor	10	'tæsә	塔沙纬向条纹薄呢
@@ -1480,17 +1480,17 @@ taste perception	3	teist pəˈsepʃən	味知觉
 taste sensation	3	teist senˈseiʃən	味觉
 taste-maker	10	'teɪst,meɪkə	n. 创造时髦风尚的人
 taste-test	10	'teisttest	v. 用品尝来评测...的品质
-tasted	10	teistid	v. 尝, 品尝, 尝到( taste的过去式和过去分词 ); 吃; 喝; 浅尝
+tasted	3	teistid	v. 尝, 品尝, 尝到( taste的过去式和过去分词 ); 吃; 喝; 浅尝
 tasteful	7	'teistful	a. 有鉴赏力的, 趣味高雅的, 雅观的
 tastefully	7		adv. 高雅地；雅致地
 tasteless	7	'teistlis	a. 没味道的, 无鉴赏力的
 tastelessness	9		口淡
 tastemaker	9	'teist.meikә	n. 时髦风尚的首创者, 开创时髦风尚的事物
 taster	7	'teistә	n. 尝味道者, 审阅人, 试味仪
-tasters	10	ˈteistəz	n. 品尝员, 品酒师, 品茶师( taster的复数形式 )
-tastes	10	teists	n. 体验( taste的名词复数 ); 滋味; 味觉; 风味	v. 尝, 品尝, 尝到( taste的第三人称单数 ); 吃; 喝; 浅尝
+tasters	7	ˈteistəz	n. 品尝员, 品酒师, 品茶师( taster的复数形式 )
+tastes	3	teists	n. 体验( taste的名词复数 ); 滋味; 味觉; 风味	v. 尝, 品尝, 尝到( taste的第三人称单数 ); 吃; 喝; 浅尝
 tastily	10	'teistili	adv. 美味地, 风趣地, 爽口地, 风雅地
-tasting	6	'teistiŋ	n. 品尝, 尝味
+tasting	3	'teistiŋ	n. 品尝, 尝味
 tasty	5	'teisti	a. 好吃的, 可口的
 tat	7	tæt	v. 梭编, 梭织	n. 衣衫褴褛(的人), 粗麻布, 轻击
 tata	10	.tæ'tɑ:. .tɑ:-	int. [英国口语]再见
@@ -1503,7 +1503,7 @@ tatarus	10	'tɑ:tәrәs	酒石(酸氢钾)
 tatbeb	10	'tætbeb	n. ( 古埃及人穿的) 凉鞋
 tate	5	teit	n. 塔特（姓氏）
 tate modern	5		泰特现代美术馆
-tater	9	'teitә	[口]=potato
+tater	5	'teitә	[口]=potato
 tatiana	9	,tæti'ɑ:nә	n. 塔蒂阿娜(f.)
 tatler	9	'tætlə	[人名] 塔特勒
 tatpurusha	10	tæt'pjәrәʃә, tʌt-	n. 两个名词合成的复合词
@@ -1516,32 +1516,32 @@ tattered	5	'tætәd	a. 破烂的, 褴褛的
 tatters	7		n. 破旧衣服, 破衣服, 破布条, 碎纸片
 tattersalls	9	'tætəs(ə)l; -sɔːl	[纺织业]	n. 塔特萨尔花格(呢)	a. 用塔特萨尔花格呢做的
 tattie	10	'tæti	n. <苏格兰><方>马铃薯,土豆
-tatting	10	'tætiŋ	n. 梭编, 梭织, 梭结花边
+tatting	7	'tætiŋ	n. 梭编, 梭织, 梭结花边
 tattle	8	'tætl	n. 闲谈, 闲话, 饶舌	vi. 闲谈, 谈论, 泄露秘密	vt. 泄露
-tattled	10	ˈtætld	v. 闲谈, 闲聊( tattle的过去式和过去分词 ); 由闲谈而泄露（秘密）, 在闲谈中说出
+tattled	8	ˈtætld	v. 闲谈, 闲聊( tattle的过去式和过去分词 ); 由闲谈而泄露（秘密）, 在闲谈中说出
 tattler	10	'tæltә	n. 说闲话的人, 饶舌, 说长道短的人
 tattletale	9	'tætlteil	n. 告密者, 搬弄是非的人
-tattling	10	ˈtætlɪŋ	v. 闲谈, 闲聊( tattle的现在分词 ); 由闲谈而泄露（秘密）, 在闲谈中说出
+tattling	8	ˈtætlɪŋ	v. 闲谈, 闲聊( tattle的现在分词 ); 由闲谈而泄露（秘密）, 在闲谈中说出
 tattoo	4	tә'tu:	n. 归营号, 连续有节奏的敲击, 文身, 矮种马	vt. 连续有节奏地敲, 刺花纹于	vi. 作连续有节奏的敲击
 tattooed	7	tæˈtu:d	v. 刺青, 文身( tattoo的过去式和过去分词 ); 连续有节奏地敲击; 作连续有节奏的敲击
 tattooer	10	tə'tu:ə	文身师, 黥墨师
-tattooing	9	tæ'tu:iŋ	[医] 纹身[法]
+tattooing	4	tæ'tu:iŋ	[医] 纹身[法]
 tattooist	9	təˈtu:ɪst	文身的人
 tattooists	10	tə'tuːɪst	n. 文身的人
 tatty	7	'tæti	a. 穿破的, 粗糙的, 不值钱的
 tatum	9	'teitәm	泰特姆(①姓氏 ②Edward Lawrie, 1909-, 美国生物化学家, 曾获1958年诺贝尔生理学-医学奖)
 tatyana	8		塔吉亚娜（人名）
 tau	7	tɒ:	n. 希腊字母第19字
-taught	8	tɒ:t	teach的过去式和过去分词
+taught	1	tɒ:t	teach的过去式和过去分词	vt. 教, 讲授, 教导, 教育	vi. 教书, 教学, 可以教
 taula	10	'taulә	毛石平台
 taungya	10	'tɔ:ŋ^jә	n. (缅甸丛林地带的)轮翻垦殖(法)(亦作 toungya)
 taunt	5	tɒ:nt	n. 辱骂, 嘲弄	vt. 嘲弄, 奚落	a. 很高的
-taunted	10	tɔ:ntid	v. 嘲讽( taunt的过去式和过去分词 ); 嘲弄; 辱骂; 奚落
+taunted	5	tɔ:ntid	v. 嘲讽( taunt的过去式和过去分词 ); 嘲弄; 辱骂; 奚落
 taunter	10	'tɔ:ntə	n. taunt（嘲笑, 奚落；辱骂；说挖苦话）的变形
-taunting	8	tɔ:ntɪŋ	v. 嘲讽( taunt的现在分词 ); 嘲弄; 辱骂; 奚落
+taunting	5	tɔ:ntɪŋ	v. 嘲讽( taunt的现在分词 ); 嘲弄; 辱骂; 奚落
 tauntingly	9		adv. 嘲笑地, 辱骂地
 taunton	6	'tɔ:ntən; 'tɑ:n-	n. 陶顿（美国马萨诸塞州东南部城市）
-taunts	10	tɔ:nts	n. 嘲弄的言语, 嘲笑, 奚落( taunt的名词复数 )	v. 嘲讽( taunt的第三人称单数 ); 嘲弄; 辱骂; 奚落
+taunts	5	tɔ:nts	n. 嘲弄的言语, 嘲笑, 奚落( taunt的名词复数 )	v. 嘲讽( taunt的第三人称单数 ); 嘲弄; 辱骂; 奚落
 tauon	10	'tauɔn	τ介子
 taupe	8	tәup	n. 褐灰色
 tauremycin	10	tɔ:ri'maisin	牛蒿素
@@ -1558,15 +1558,15 @@ tauromorphic	10	,tɔ:rә'mɔ:fik	a. 牛形的
 taurus	7	'tɒ:rәs	n. 金牛星座, 金牛宫
 taut	5	tɒ:t	a. 拉紧的, 整洁的, 紧张的
 tauten	9	'tɒ:tn	v. 使绷紧, 拉紧
-tautened	10	ˈtɔ:tnd	v. （使某物）变紧( tauten的过去式和过去分词 ); 拉紧; 绷紧; 紧张
-tautening	10	ˈtɔ:tnɪŋ	v. （使某物）变紧( tauten的现在分词 ); 拉紧; 绷紧; 紧张
-tautens	10	ˈtɔ:tnz	v. （使某物）变紧( tauten的第三人称单数 ); 拉紧; 绷紧; 紧张
-tauter	10	tɔ:tə	a. 紧的( taut的比较级 ); 绷紧的; （指肌肉或神经）紧张的; 整洁的
+tautened	9	ˈtɔ:tnd	v. （使某物）变紧( tauten的过去式和过去分词 ); 拉紧; 绷紧; 紧张
+tautening	9	ˈtɔ:tnɪŋ	v. （使某物）变紧( tauten的现在分词 ); 拉紧; 绷紧; 紧张
+tautens	9	ˈtɔ:tnz	v. （使某物）变紧( tauten的第三人称单数 ); 拉紧; 绷紧; 紧张
+tauter	5	tɔ:tə	a. 紧的( taut的比较级 ); 绷紧的; （指肌肉或神经）紧张的; 整洁的
 tautly	8	tɔ:tlɪ	adv. 绷紧地; 紧张地; 结构严谨地; 紧凑地
 tautness	9		n. 拉紧；紧固度
 tautog	10	tɔ:'tɔ^	n. 遍罗
 tautological	9	,tɔ:tә'lɔdʒikәl	a. 重复的, 赘述的
-tautologies	10	tɔ:'tɒlədʒɪz	n. 同义反复, 赘述( tautology的复数形式 ); 恒真命题
+tautologies	8	tɔ:'tɒlədʒɪz	n. 同义反复, 赘述( tautology的复数形式 ); 恒真命题
 tautologist	10	tɒ:'tɒlәdʒist	n. 使用同义反复的人
 tautologize	10	tɒ:'tɒlәdʒaiz	vi. 赘述, 使用冗词
 tautologous	9	tɔː'tɒləɡəs	a. 赘述的；同义反复的（等于tautological）
@@ -1587,7 +1587,7 @@ taverna	8	'tævənə	n. （希腊的）酒馆, 餐馆
 taverner	9	'tævənər	酒店主
 taverning	10	'tæv(ə)n	n. 酒馆；小旅馆, 客栈, 旅店
 tavernkeeper	10	'tævən,kiːpə	n. 小餐馆老板，小酒店主
-taverns	10	ˈtævə:nz	n. 小旅馆, 客栈, 酒馆( tavern的复数形式 )
+taverns	5	ˈtævə:nz	n. 小旅馆, 客栈, 酒馆( tavern的复数形式 )
 tavistock	8		n. (Tavistock)人名；(英)塔维斯托克
 taw	10	tɒ:	vt. 用明矾和盐硝(皮), 鞣制(生皮)	vi. 射石弹	n. 石弹, 弹石弹游戏, 射石弹者站立的基线
 tawdrier	10	ˈtɔ:dri:ə	a. 俗丽的, 华而不实的( tawdry的比较级 )
@@ -1633,10 +1633,10 @@ taxable	5	'tæksәbl	a. 可征税的, 应征税的	[经] 可征税的, 应纳税
 taxad	10	'tæksәd	紫杉
 taxameter	10	tæk'sæmitә(r)	n. (出租汽车的)自动计费计,自动计程器
 taxation	3	tæk'seiʃәn	n. 课税, 征税, 抽税, 税款, 估定的税额	[经] 征税, 纳税, 税制
-taxed	9		vt. 使负重担（tax的过去式与过去分词形式）
+taxed	1		vt. 使负重担（tax的过去式与过去分词形式）	n. 税, 税款, 重负, 会费	vt. 课以税, 使负重荷, 斥责
 taxeme	10	'tæksi:m	n. 语法特点
 taxer	9		[法] 缴税人, 纳税人
-taxes	10	tæksi:z	n. 税务；税捐；税收, 税金
+taxes	1	tæksi:z	n. 税务；税捐；税收, 税金
 taxfree	10	ˈtæksˈfri:	免税的
 taxi	3	'tæksi	n. 出租车	vi. 乘出租车	vt. 用出租车送
 taxi dancer	3	ˈtæksi ˈdɑ:nsə	舞女
@@ -1647,20 +1647,20 @@ taxi stand	3		(侯租的)出租车行列
 taxi-cab	10	ˈtæksi kæb	n. 出租汽车
 taxi-driver	10	'tæksɪ'draɪvə	n. 出租汽车司机
 taxicab	7	'tæksikæb	n. 出租车
-taxicabs	10	ˈtæksikæbz	n. 出租车( taxicab的复数形式 )
+taxicabs	7	ˈtæksikæbz	n. 出租车( taxicab的复数形式 )	n. 出租车
 taxicatin	10	tæksi'keitin	红豆杉苷, 3,5-二甲氧苯酚葡糖苷
 taxidermal	10	.tæksi'dә:ml	a. 剥制术的
 taxidermic	10	,tæksi'də:mik	a. taxidermy的变形
 taxidermist	8	'tæksidә:mist	n. 动物标本剥制者
-taxidermists	10	ˈtæksidə:mists	n. （动物标本）剥制师( taxidermist的复数形式 )
+taxidermists	8	ˈtæksidə:mists	n. （动物标本）剥制师( taxidermist的复数形式 )
 taxidermy	9	'tæsidә:mi	n. 动物标本剥制术
-taxied	10	'tæksɪ	vi. 乘出租车；滑行	vt. 使滑行；用出租车送	n. 出租汽车
+taxied	8	'tæksɪ	vi. 乘出租车；滑行	vt. 使滑行；用出租车送	n. 出租汽车
 taxifolin	10	'tæksә'fɔlin	紫杉叶素
 taximan	10	'tæksimæn	n. 出租车驾驶员
 taximeter	10	'tæksi.mi:tә	n. (出租车)自动计费器	[法] 车费计算表
 taxine	10	'tæksi:n	紫杉碱
 taxinean	10	tæk'siniәn	紫杉的
-taxing	6	'tæksiŋ	a. 繁重的, 费力的	[法] 征税的, 评定的负担颇重的
+taxing	1	'tæksiŋ	a. 繁重的, 费力的	[法] 征税的, 评定的负担颇重的
 taxinine	10	'tæksini:n	紫杉宁
 taxiplane	10	'tæksiplein	n. 出租飞机
 taxiway	8	'tæksiwei	n. 滑行道
@@ -1676,16 +1676,16 @@ taxon	9	'tæksɔn. -sәn	n. 分类单元；分类学
 taxonomer	10	tækˌsɒnəmə	n. 分类学者
 taxonomic	7	tæksә'nɔmik	a. 分类学的, 分类的	[计] 分类的
 taxonomically	9	,tæksəu-'nɔmikəli	adv. 分类学的
-taxonomies	10	tækˈsɔnəmi:z	n. （生物）分类学, 分类系统( taxonomy的复数形式 )
+taxonomies	6	tækˈsɔnəmi:z	n. （生物）分类学, 分类系统( taxonomy的复数形式 )
 taxonomist	8	tæk'sɔnәmist	n. 分类学家
 taxonomy	6	tæk'sɒnәmi	n. 分类学, 分类系统	[医] 分类学
 taxpaid	10	'tækspeid	用税款支付的, 薪水出自税款的
 taxpayer	3	'tækspeiә	n. 纳税人	[法] 纳税人, 纳税义务人
-taxpayers	10	'tækspeɪəz	n. 纳税人, 纳税的机构( taxpayer的复数形式 )
+taxpayers	3	'tækspeɪəz	n. 纳税人, 纳税的机构( taxpayer的复数形式 )
 taxpaying	10	'tæks,peiiŋ	n. & adj.纳税(的)
 taxus	10	'tæksәs	[单复同] n.[植]紫杉
 taxy	8		[医] 回复, 整复, 趋...性
-taxying	10	'tæksiiŋ	taxi 的现在分词
+taxying	8	'tæksiiŋ	taxi 的现在分词	[医] 回复, 整复, 趋...性
 tay	8	tei	n. 泰河（北海的港湾, 位于英国苏格兰中部）；[方]茶（爱尔兰方言, 等于tea）
 tayassuid	10	tә'jɑ:seid	西
 tayberry	10	ˈteɪbəri	n. （英国苏格兰泰河流域产的）泰莓
@@ -1738,7 +1738,7 @@ tea maker	3	ti: ˈmeɪkə	沏茶匙
 tea napkin	5	ti: ˈnæpkin	茶布
 tea parlor	4		茶室
 tea room	2	ti: ru:m	茶水间
-tea rose	3	ti: rəuz	n. 任何具有茶味的玫瑰, 带黄的粉红色
+tea rose	2	ti: rəuz	n. 任何具有茶味的玫瑰, 带黄的粉红色
 tea service	2	ti: ˈsɜːvɪs	n. 茶具
 tea set	2	ti: set	n. 茶具
 tea shop	2	ti: ʃɔp	n. 茶馆, 小吃馆
@@ -1779,22 +1779,22 @@ teacherage	10	'ti:tʃәridʒ	n. (美国某些乡村地区等的)教师住宅兼�
 teacherly	9	'tiːtʃəlɪ	如师的; 为师的
 teachership	10	'ti:tʃәʃip	n. 教师职务(或职位)
 teachery	10	'ti:tʃәri	a. 教师似的
-teaches	10	'ti:tʃɪz	v. 教( teach的第三人称单数 ); 教书; 训练; 教育
-teaching	2	'ti:tʃiŋ	n. 教学, 学说, 教导
+teaches	1	'ti:tʃɪz	v. 教( teach的第三人称单数 ); 教书; 训练; 教育
+teaching	1	'ti:tʃiŋ	n. 教学, 学说, 教导
 teaching aid	2		教具
 teaching fellow	3		兼任助教的研究生
-teaching hospital	2	ˈti:tʃɪŋ ˈhɔspitəl	n. 教学医院, 医学院的附属医院
+teaching hospital	1	ˈti:tʃɪŋ ˈhɔspitəl	n. 教学医院, 医学院的附属医院
 teaching load	3		教学工作量
-teaching method	2	ˈti:tʃɪŋ ˈmeθəd	教学方法
+teaching method	1	ˈti:tʃɪŋ ˈmeθəd	教学方法
 teaching methodology	4		教学法
-teaching practice	2	ˈti:tʃɪŋ ˈpræktis	教学实习, 试教
-teaching programme	2		教学计划
+teaching practice	1	ˈti:tʃɪŋ ˈpræktis	教学实习, 试教
+teaching programme	1		教学计划
 teachware	10	'ti:tʃweә(r)	n. [总称]教学用视听材料
 teachy	10	'ti:tʃi	a. 爱说教的
 teacup	7	'ti:kʌp	n. 茶杯, 满茶杯
 teacupful	10	'ti:kʌp,fjl	n. 一满茶杯的量
 teacupfuls	10	'tiːkʌp,fʊl	n. 一满茶杯的量	a. 满一茶杯的
-teacups	10	ˈti:ˌkʌps	n. 茶杯( teacup的复数形式 ); 一杯之量
+teacups	7	ˈti:ˌkʌps	n. 茶杯( teacup的复数形式 ); 一杯之量
 teagirl	10	'ti:^\\\\:l	n. 端茶女侍
 teagle	10	'ti:^l	绞盘机, 卷扬机
 teague	8	ti:^	n. 爱尔兰人
@@ -1808,7 +1808,7 @@ tealer	10	tiːl	n. 【鸟类】水鸭(Anas 属)；= teal blue
 tealess	10	'ti:lis	a. 无茶的
 tealight	10	ˈti:laɪt	n. 装饰或芳香疗法用的小蜡烛
 teallite	10	'ti:lait	叶硫锡铅矿
-teals	10	ti:lz	n. 水鸭( teal的复数形式 )
+teals	7	ti:lz	n. 水鸭( teal的复数形式 )	n. 短颈野鸭
 team	1	ti:m	n. 队, 组	vt. 把马(牛)套在同一辆车上, 把...编成一组	vi. 驾驶卡车, 协作
 team doctor	1	ti:m ˈdɔktə	运动队大夫，队医
 team foul	4		(篮球比赛中的)全队侵人犯规次数
@@ -1816,22 +1816,22 @@ team player	1	ti:m ˈpleɪə	n. 合作意识强的人；有团队精神的人
 team score	2		团体分
 team spirit	2	ti:m ˈspirit	n. 合作精神, 团队精神
 team sport	1	ti:m spɔ:t	n. 团体性运动
-team teaching	2	ti:m ˈti:tʃɪŋ	分组教学制，小组协同教学制（美国的教师分队教学制）
+team teaching	1	ti:m ˈti:tʃɪŋ	分组教学制，小组协同教学制（美国的教师分队教学制）
 team up	1		合作, 协作
 team up with	1		与…合作,与…齐心协力
 team-mate	7	'ti:mm'eɪt	n. 同队队员, 队友
-teamed	10	ti:md	v. （与某人）一起工作( team的过去式和过去分词 ); 合作; （与某人）结成一队
+teamed	1	ti:md	v. （与某人）一起工作( team的过去式和过去分词 ); 合作; （与某人）结成一队
 teamer	10	'tiːmə	n. 驾驭联畜运输车的人; 卡车司机[亦作 teamster]
-teaming	9		v. 负载平衡；兽力运输；协同运作；组合, 合作（team的现在分词）
+teaming	1		v. 负载平衡；兽力运输；协同运作；组合, 合作（team的现在分词）
 teammate	4	'ti:mmeit	n. 队友
-teammates	10	'tiːmmeɪt	n. 队友, 同队队员
-teams	8		n. 团队, 参赛队伍（team的复数形式）
+teammates	4	'tiːmmeɪt	n. 队友, 同队队员
+teams	1		n. 团队, 参赛队伍（team的复数形式）	n. 队, 组	vt. 把马(牛)套在同一辆车上, 把...编成一组	vi. 驾驶卡车, 协作
 teamster	8	'ti:mstә	n. 联畜运输车驾驶者, 卡车驾驶员	[法] 卡车驾驶员, 运输工会会员, 驾驶一队牲畜者
-teamsters	10	'ti:mstəz	n. 赶一群牲畜者, 卡车驾驶员( teamster的复数形式 )
+teamsters	8	'ti:mstəz	n. 赶一群牲畜者, 卡车驾驶员( teamster的复数形式 )
 teamwork	6	'ti:mwә:k	n. 协同作业, 协力	[法] 联合工作, 联合行动, 协调工作
 teaplanting	10	'ti:,plɑ:ntiŋ;-,plæn-	n. 种茶事业
 teapot	6	'ti:pɒt	n. 茶壶
-teapots	10	'ti:pɒts	n. 茶壶( teapot的复数形式 )
+teapots	6	'ti:pɒts	n. 茶壶( teapot的复数形式 )	n. 茶壶
 teapoy	10	'ti:pɒi	n. 茶几, 小桌
 tear	2	tiә. tєә	n. 泪滴, 眼泪, 撕, 扯, 裂缝, 激怒, 飞奔	vi. 流泪, 撕破, 赶快, 飞奔, 被撕破	vt. 撕裂, 戳破, 拉掉, 撕掉, 使分裂, 使精神不安, 折磨
 tear apart	2	tiə əˈpɑ:t	扯开; 把…弄乱; 使心碎; 把…痛苦地分开
@@ -1860,16 +1860,16 @@ tear-out	10	'teər'aʊt	撕下
 tear-up	10	'teәrʌp	n. 连根拔起
 tearage	10	'tieәridʒ	精梳率
 tearaway	7	'tєәrә.wei	a. 野性十足的, 行动鲁莽的	n. 野蛮狂暴的人, 流氓
-tearaways	10	ˈteərəweiz	n. 行为鲁莽的人, 流氓, 阿飞( tearaway的复数形式 )
+tearaways	7	ˈteərəweiz	n. 行为鲁莽的人, 流氓, 阿飞( tearaway的复数形式 )
 teardown	9	'tєәdaun	n. 拆卸
 teardrop	7	'tiәdrɒp	n. 泪珠, 泪珠状物
-teardrops	10	ˈtɪəˌdrɔps	n. 泪珠, 泪状物( teardrop的复数形式 )
+teardrops	7	ˈtɪəˌdrɔps	n. 泪珠, 泪状物( teardrop的复数形式 )
 tearduct	10	teər'dʌkt	泪腺[管]
 tearer	10	'teərər	撕裂者, 极厉害的东西
 tearful	6	'tiәful	a. 含泪的, 使人流泪的, 流泪的
 tearfully	7	'tɪəfəlɪ	adv. 泪汪汪地, 流泪地
 teargas	9		vt. 用催泪瓦斯袭击
-tearing	8	'tєәriŋ	a. 撕裂般的, 痛苦的, 猛烈的	[化] 断开; 撕裂
+tearing	2	'tєәriŋ	a. 撕裂般的, 痛苦的, 猛烈的	[化] 断开; 撕裂
 tearjerker	10	'tiә.dʒә:kә	n. 使人流泪的电影(或歌曲、故事)
 tearless	9	'tiәlis	a. 无泪的, 不流泪的
 tearlet	10	'tiәlit	n. 小泪珠
@@ -1877,7 +1877,7 @@ tearoff	10	ˊtєәrɒ(ː)f	n. 可按虚线拆下的纸片
 tearoom	8	'ti:ru:m	n. 茶室
 tearpit	10	'tɪəpɪt	泪窝
 tearproof	10	'teәpru:f	a. 撕不破的
-tears	10	tiәz	n. 眼泪；泪水（tear复数形式）
+tears	2	tiәz	n. 眼泪；泪水（tear复数形式）
 tearstain	10	'tiəstein	n. 泪痕; 泪痕病
 tearstained	10	'tiәsteind	a. 泪水沾湿的
 teart	10	'tiәt	(在英格兰某些含钼过多的牧场中对)牛身的刷洗
@@ -1885,24 +1885,24 @@ teary	8	'tiәri	a. 哭泣的
 tease	4	ti:z	n. 揶揄, 戏弄, 逗惹	vt. 戏弄, 取笑, 强求, 梳理, 使起毛
 tease apart	4	ti:z əˈpɑ:t	梳理
 tease out	4	ti:z aut	哄取：通过或好象通过用锋利的工具或装置解开或放出而得到
-teased	8	ti:zd	v. 取笑, 戏弄( tease的过去式和过去分词 ); 梳理（羊毛等）
+teased	4	ti:zd	v. 取笑, 戏弄( tease的过去式和过去分词 ); 梳理（羊毛等）
 teasehole	10	'ti:z,hәul	燃料孔
 teasel	10	'ti:zl	n. 川续断	vt. 使起绒
 teaseler	10	'ti:zələ	起绒机, 拉毛工人
 teaselled	10	'tiːz(ə)l	n. 【植物】川续断[川续断属(Dipsacus)植物][参较 teasel family]；【纺织业】	a. 川续断科(Dipsaceae)的	vt. 使(织物)起绒；为(织物)拉绒[亦作 teazel, teazle]
 teaselling	10	'tiːz(ə)l	n. 【植物】川续断[川续断属(Dipsacus)植物][参较 teasel family]；【纺织业】	a. 川续断科(Dipsaceae)的	vt. 使(织物)起绒；为(织物)拉绒[亦作 teazel, teazle]
 teaser	7	'ti:zә	n. 戏弄者, 起绒机
-teasers	10	ˈti:zəz	n. 戏弄者, 喜欢戏弄别人的人( teaser的复数形式 )
-teases	10	ti:ziz	v. 取笑, 戏弄( tease的第三人称单数 ); 梳理（羊毛等）
+teasers	7	ˈti:zəz	n. 戏弄者, 喜欢戏弄别人的人( teaser的复数形式 )
+teases	4	ti:ziz	v. 取笑, 戏弄( tease的第三人称单数 ); 梳理（羊毛等）
 teaset	10	'ti:zet	n. 一套茶具
 teashop	9	'ti:ʃɒp	n. 茶馆, 茶室
-teasing	7		[医] 针拨开法
+teasing	4		[医] 针拨开法
 teasingly	8	'ti:ziŋli	adv. 烦恼地,受嘲弄地
 teasle	10	'ti:zl	川续断
 teaspoon	3	'ti:spu:n	n. 茶匙	[医] 茶匙(4毫升)
 teaspoonful	8		n. 一茶匙的容量
-teaspoonfuls	10	'tiːspuːn,fʊl	n. 一茶匙的量
-teaspoons	10	ˈti:ˌspu:nz	n. 茶匙( teaspoon的复数形式 ); 一茶匙的量
+teaspoonfuls	8	'tiːspuːn,fʊl	n. 一茶匙的量
+teaspoons	3	ˈti:ˌspu:nz	n. 茶匙( teaspoon的复数形式 ); 一茶匙的量
 teasy	10	'ti:zi	a. 爱戏弄人的,令人恼火的
 teat	8	ti:t	n. 奶头	[医] [乳房]乳头
 teated	10	tiːt	n. (人或动物的)乳头；乳头状物
@@ -1930,7 +1930,7 @@ technical foul	4	ˈteknikəl faul	技术犯规
 technical school	2	ˈteknikəl sku:l	工业学校
 technical sergeant	3		（美国空军）上士
 technical support	2	ˈteknikəl səˈpɔ:t	技术性支持
-technicalities	10	ˌteknɪˈkælɪti:z	n. 专门性( technicality的名词复数 ); 学术性; 技术性; （常复数）专门语
+technicalities	6	ˌteknɪˈkælɪti:z	n. 专门性( technicality的名词复数 ); 学术性; 技术性; （常复数）专门语
 technicality	6	.tekni'kælәti	n. 专门性, 学术性, 技术的使用	[法] 专门的事项, 细节, 用语
 technicalization	10	teknikәlai'zeiʃәn	n. 技术化, 专门化
 technicalize	10	'teknikәlaiz	vt. 使专门化
@@ -1951,7 +1951,7 @@ technify	10	'teknifai	v. (使)技术化
 technik	10	'teknik	n. （德）技术
 techniphone	10	'teknifәun	n. 练习弹奏指法的无声钢琴
 technique	1	tek'ni:k	n. 技巧, 技术, 方法	[化] 工艺方法; 技巧
-techniques	8		n. 方法；技巧；技术（technique的复数）
+techniques	1		n. 方法；技巧；技术（technique的复数）
 technism	10	'teknizәm	n. 技术, 手法
 techno	7		[计] 技术
 techno-babble	10	'teknəʊb'æbl	n. <贬>技术行话
@@ -1962,7 +1962,7 @@ technocracies	10	tekˈnɔkrəsiz	n. 技术专家治国（制）( technocracy的�
 technocracy	9	tek'nɒkrәsi	n. 技术专家政治论, 技术专家治国论	[经] 专家管理, 技术管理
 technocrat	7	'teknәukræt	n. 技术专家治国论者, 技术专家统治论者
 technocratic	7	ˌteknə'krætɪk	a. 由技术专家官员组成的；受技术官僚影响的
-technocrats	10	'teknəkræts	n. 技术专家, 专家政治论者( technocrat的复数形式 )
+technocrats	7	'teknəkræts	n. 技术专家, 专家政治论者( technocrat的复数形式 )
 technofear	10	'teknәjfiә(r)	n. 技术恐惧(指对技术对社会及环境造成不良影响的恐惧)
 technofreak	10	'teknәjfri:k	n. 技术迷
 technograph	10	'teknә^rɑ:f	发条力矩记录仪
@@ -1987,13 +1987,13 @@ technoscience	10	,teknəʊ'saɪəns	技性科学
 technosphere	10	tek'nәusfiә	n. (人类的)技术领域
 technostructure	10	teknә'strʌktʃә	n. 技术专家体制	[经] 技术专家控制体制
 technotronic	10	,teknәj'trɔnik	a. 电子技术所支配的
-techs	10	teks	n. 技术( tech的复数形式 ); <英>工学院; 技术员; 技术工作
+techs	4	teks	n. 技术( tech的复数形式 ); <英>工学院; 技术员; 技术工作
 techy	9	'tetʃi	a. 易怒的,暴躁的
 teck	10	tek	[美俚]=detective
 tecnology	10	tek'nɔlәdʒi	n. 儿童学
 tecography	10	tә'kɔ^rәfi	暂时影像存储法
 tecosis	10	ti'kәusis	山羊消瘦病
-tecs	7		n. Mixtec的变形
+tecs	6		n. Mixtec的变形
 tectibranchia	10	,tekti'brɑ:nʃiə	侧腔目
 tectiform	10	'tektifɔ:m	两侧下斜的
 tectite	10	'tektait	风化硅铝石
@@ -2002,7 +2002,7 @@ tectofacies	10	,tektә'feiʃi,i:z	构造相
 tectology	10	tek'tɒlәdʒi	n. 组织构造学	[医] 组织构造学
 tectonic	7	tek'tɒnik	a. 构造的, 建筑的	[医] 整形的, 整复的, 成形的
 tectonician	10	,tektә'niʃәn	n. 构造地质学家
-tectonics	8	tek'tɒniks	n. 构造学, 构造地质学
+tectonics	7	tek'tɒniks	n. 构造学, 构造地质学
 tectonophysics	10	,tektәnәu'fiziks	[复] n.[用作单] [物]地壳构造物理学
 tectoquinone	10	,tektәkwi'nәun	鸢尾醌
 tectorial	10	tek'tɒ:riәl	a. 顶盖的, 覆膜的	[医] 覆膜的, 顶盖的
@@ -2013,7 +2013,7 @@ tedded	10	tedid	v. 翻晒( ted的过去式和过去分词 )
 tedder	10	'tedә	n. 干草翻晒机
 teddered	10	'tedə	n. 摊晒干草者；摊晒机
 teddering	10	'tedə	n. 摊晒干草者；摊晒机
-teddies	10	ˈtediz	n. （流行于20世纪20年代的妇女）连衫衬裤( teddy的复数形式 )
+teddies	5	ˈtediz	n. （流行于20世纪20年代的妇女）连衫衬裤( teddy的复数形式 )
 tedding	10	tedɪŋ	v. 翻晒( ted的现在分词 )
 teddington	8	'tediŋtәn	特丁顿(英国国立物理研究所所在地)
 teddy	5	'tedi	n. 连衫衬裤；泰迪玩具熊
@@ -2028,22 +2028,22 @@ tee off on	4		猛烈抨击, 责备
 tee shirt	4		n. 短袖圆领男衫, T恤衫
 tee up	4		把球置于球座上, 安排
 tee-hee	10	'ti:'hi:	int. 嘻, 嘿
-teed	10	ti:d	v. 置（球）于球座上( tee的过去式和过去分词 ); 准备发球; （高尔夫球比赛）开赛; 使生气
-teeing	10	ti:ɪŋ	v. 置（球）于球座上( tee的现在分词 ); 准备发球; （高尔夫球比赛）开赛; 使生气
+teed	4	ti:d	v. 置（球）于球座上( tee的过去式和过去分词 ); 准备发球; （高尔夫球比赛）开赛; 使生气
+teeing	4	ti:ɪŋ	v. 置（球）于球座上( tee的现在分词 ); 准备发球; （高尔夫球比赛）开赛; 使生气
 teel	10	ti:l	(=sesame)[植]芝麻
 teem	7	ti:m	vi. 充满, 充足, 倾注	vt. 倒出
-teemed	10	ti:md	v. 充满( teem的过去式和过去分词 ); 到处都是; （指水、雨等）暴降; 倾注
+teemed	7	ti:md	v. 充满( teem的过去式和过去分词 ); 到处都是; （指水、雨等）暴降; 倾注
 teemful	10	'ti:mful	丰产的, 多果的
 teeming	6	'ti:miŋ	a. 充满的, 群集的, 多产的	[机] 浇铸
 teemless	10	'ti:mlis	a. 贫瘠的
-teems	10	ti:mz	v. 充满( teem的第三人称单数 ); 到处都是; （指水、雨等）暴降; 倾注
+teems	7	ti:mz	v. 充满( teem的第三人称单数 ); 到处都是; （指水、雨等）暴降; 倾注
 teen	3	ti:n	n. 愤怒, 悲哀
 teen-agers	10	'ti:n'eɪdʒərz	青少年
 teenage	3	'ti:nidʒ	a. 十三岁到十九岁的
 teenaged	7		a. 青少年的, 十几岁的少年的
 teenager	3	'ti:nidʒә	n. 十三岁到十九岁的少年
 teenier	10	ˈti:niə	a. <口>极小的, 极微的( teeny的比较级 )
-teens	8	ti:ns	n. 十三岁到十九岁
+teens	3	ti:ns	n. 十三岁到十九岁
 teenster	10	'ti:nstә	n. 青少年, 十几岁的少年
 teensy	8	'ti:nsi	a. 很小的, 小小的
 teensy-weensy	10	'ti:nsi'wi:nsi	a. 很小的,微小的,极小的;细微的
@@ -2057,17 +2057,17 @@ teenybop	10	'ti:n,bɔp	a. 十几岁的青少年(尤指女子)的；热衷于时�
 teenybopper	9	ti:nɪ'bɒpər	n. 少年颓废派; 少女流行音乐迷; 少女
 teepee	8	'ti:pi:	超视距雷达
 teepleite	10	'ti:plә,ait	氯硼钠石
-tees	5	ti:z	n. 高尔夫球的发球台（tee的复数）
+tees	4	ti:z	n. 高尔夫球的发球台（tee的复数）	n. T字形, T字形之物, 发球区, 球座, 目标	vt. 搁在球座上	a. T字形的
 teesside	5		蒂赛德（地区）（地名）（英国）
 teeter	6	'ti:tә	vi. 步履不稳地走动, 踉跄, 摇晃, 摇摆不定, 摇摇欲坠, 玩跷跷板	n. 踉跄, 摇摆, 跷跷板
 teeter-totter	10	ˈti:təˌtɔtə	n. 跷跷板	vi. 上下移动
 teeterboard	10	'ti:tәbɔ:d	n. 跷跷板
-teetered	10	ˈti:təd	v. 摇晃地站立或移动( teeter的过去式和过去分词 ); <美>玩跷跷板; 处在（灾难或危险的）边缘; 濒临
-teetering	8	ˈti:tərɪŋ	v. 摇晃地站立或移动( teeter的现在分词 ); <美>玩跷跷板; 处在（灾难或危险的）边缘; 濒临
-teeters	10	ˈti:təz	n. 踉跄( teeter的名词复数 ); 摇摆; <美>跷跷板; <鸟>斑鹬	v. 摇晃地站立或移动( teeter的第三人称单数 ); <美>玩跷跷板; 处在（灾难或危险的）边缘; 濒临
+teetered	6	ˈti:təd	v. 摇晃地站立或移动( teeter的过去式和过去分词 ); <美>玩跷跷板; 处在（灾难或危险的）边缘; 濒临
+teetering	6	ˈti:tərɪŋ	v. 摇晃地站立或移动( teeter的现在分词 ); <美>玩跷跷板; 处在（灾难或危险的）边缘; 濒临
+teeters	6	ˈti:təz	n. 踉跄( teeter的名词复数 ); 摇摆; <美>跷跷板; <鸟>斑鹬	v. 摇晃地站立或移动( teeter的第三人称单数 ); <美>玩跷跷板; 处在（灾难或危险的）边缘; 濒临
 teetertotter	10	'ti:tərˌtɑ:tər	n. 跷跷板	v. 玩跷跷板, 上下晃动
 teetery	10	'ti:tәri	a. <美>摇晃的,不稳的
-teeth	8	ti:θ	pl. 牙齿	[医] 牙
+teeth	2	ti:θ	pl. 牙齿	[医] 牙
 teethe	10	ti:ð	vi. 长牙齿
 teethed	10	ti:ðd	v. 出牙, 生乳牙( teethe的过去式和过去分词 )
 teether	10	'ti:ðә(r)	n. (供婴孩长牙时咬的)出牙嚼器
@@ -2144,7 +2144,7 @@ telecardiogram	10	tәlә'kɑ:diә^ræm	远距心电图
 telecast	7	'telikɑ:st	v. 电视广播	n. 电视广播
 telecasted	10	ˈtelikɑ:stid	v. 电视广播( telecast的过去式和过去分词 )
 telecaster	8		n. 电视广播员
-telecasts	10	ˈtelikɑ:sts	n. 电视广播( telecast的名词复数 )	v. 电视广播( telecast的第三人称单数 )
+telecasts	7	ˈtelikɑ:sts	n. 电视广播( telecast的名词复数 )	v. 电视广播( telecast的第三人称单数 )
 telecentre	10	'telɪsentərə	远程计算中心
 teleceptor	10	'telә,septә	距离感受器
 telechiric	10	'telә,tʃәrik	远距离操纵手
@@ -2213,7 +2213,7 @@ telegoniometer	10	'teli^әuni'ɔmitә	n. 方向计, 无线电测向仪, 遥远�
 telegony	10	ti'legәni	n. 先父遗传	[医] 前父遗传
 telegram	5	'teli^ræm	n. 电报, 一封电报	[计] 电报
 telegrammic	10	,teli'^ræmik	简短如电报的
-telegrams	10	ˈteliɡræmz	n. 电报( telegram的复数形式 )
+telegrams	5	ˈteliɡræmz	n. 电报( telegram的复数形式 )	n. 电报, 一封电报	[计] 电报
 telegraph	4	'teligrɑ:f	n. 电报, 电报机	vi. 打电报	vt. 打电报给, 电汇, 流露, 显示出要...的样子
 telegraph board	4		揭示板
 telegraph form	4	ˈtelɪˌgræf fɔ:m	电报用纸，电报格式纸; 电报纸
@@ -2230,7 +2230,7 @@ telegraphically	10	,teli'græfikli	adv. 通过电报, 用电报
 telegraphist	10	ti'legrәfist	n. 报务员, 电报员
 telegraphone	10	ti'legrәfәun	n. 录音电话机
 telegraphoscope	10	,telә'^ræfәskәup	n. 电传照相机
-telegraphs	10	ˈtelɪˌgræfs	n. 电报( telegraph的名词复数 ); 打电报; 电报机; （轮船的）车钟
+telegraphs	4	ˈtelɪˌgræfs	n. 电报( telegraph的名词复数 ); 打电报; 电报机; （轮船的）车钟
 telegraphy	9	ti'legrәfi	n. 电报学, 电信术, 电报通讯, 电报机装置	[电] 电报术
 teleguide	10	teli'^aid	vt.远距离控制(导弹等)
 telehoist	10	'teli,hɔist	伸缩式起重机
@@ -2322,7 +2322,7 @@ telephase	10	'telә,feiz	末期
 telephium	10	ti'lefiәm	顽固性溃疡
 telephonable	10	,teli'fәjnәbl	a. (地方、人)电话打得到的,可用电话联系上的
 telephone	2	'telifәun	n. 电话, 电话机	v. 打电话
-telephone banking	3	ˈtelifəun ˈbæŋkɪŋ	电话银行服务
+telephone banking	2	ˈtelifəun ˈbæŋkɪŋ	电话银行服务
 telephone book	2	ˈtelifəun buk	电话号簿
 telephone cord	4	ˈtelifəun kɔ:d	电话器软线
 telephone dial	4	ˈtelifəun ˈdaiəl	电话拨号盘
@@ -2334,13 +2334,13 @@ telephone subscriber	5		电话用户
 telephone tag	4		电话标签
 telephone traffic	2		电话业务,话务
 telephone wire	3	ˈtelifəun ˈwaiə	电话线
-telephoned	10	ˈtelifəund	v. 以电话传送（消息）, 给（某人）打电话( telephone的过去式和过去分词 )
+telephoned	2	ˈtelifəund	v. 以电话传送（消息）, 给（某人）打电话( telephone的过去式和过去分词 )
 telephoner	10	'telɪfəʊnə	打电话的人
 telephonic	9	.teli'fɒnik	a. 电话的, 用电话传送的
 telephonically	10	telɪ'fɒnɪklɪ	adv. telephonic（电话机的, 用电话传送的）的变形
-telephoning	10	'telɪfəʊnɪŋ	v. 以电话传送（消息）, 给（某人）打电话( telephone的现在分词 )
+telephoning	2	'telɪfəʊnɪŋ	v. 以电话传送（消息）, 给（某人）打电话( telephone的现在分词 )
 telephonist	8	ti'lefәnist	n. 接线员, 话务员
-telephonists	10	tiˈlefənists	n. 接线生, 话务员( telephonist的复数形式 )
+telephonists	8	tiˈlefənists	n. 接线生, 话务员( telephonist的复数形式 )
 telephonitis	10	,teli,fәu'naitis	n. 电话癖
 telephonograph	10	,teli'fәunә^rɑ:f	n. 电话录音机
 telephonometry	10	,telәfә'nɔmitri	通话时计
@@ -2362,7 +2362,7 @@ teleported	10	ˈtelipɔ:tid	v. （心灵学用语）心灵运输（物体、人�
 teleporting	10	ˈtelipɔ:tɪŋ	v. （心灵学用语）心灵运输（物体、人）( teleport的现在分词 )
 telepresence	8	ˈteliprezns	n. 远程监控
 teleprinter	9	'teli,printә	n. 电传打字电报机	[计] 电传打字机
-teleprinters	10	'telɪprɪntə	n. [通信] 电传打字机, 电传打字电报机
+teleprinters	9	'telɪprɪntə	n. [通信] 电传打字机, 电传打字电报机
 teleprompter	8	'teli.prɒmptә	n. 电子提词机
 teleprompters	10	ˈteliˌprɔmptə(璻)	n. 讲词提示装置( Teleprompter的名词复数 )
 telepsychic	10	,teli'psaikik	n. & adj.(心灵学用语)远距传心媒质(的)
@@ -2380,14 +2380,14 @@ telesale	9	'teliseil	n. 电话销售,电话售货
 telesat	10	'telisæt	n. 通信卫星
 telescan	10	'telә,skæn	文字电视
 telescope	3	'teliskәup	n. 望远镜	vi. 叠缩, 嵌进, 缩短	vt. 使叠缩, 使缩短
-telescoped	10	'tɛlə,skop	错开的; 窜边的; 套叠的
-telescopes	10	ˈteliskəups	n. 望远镜( telescope的名词复数 )
+telescoped	3	'tɛlə,skop	错开的; 窜边的; 套叠的
+telescopes	3	ˈteliskəups	n. 望远镜( telescope的名词复数 )
 telescopic	7	'teliskәupik	a. 望远镜的, 用望远镜看到的, 套管式的, 伸缩的	[医] 望远[镜]的
 telescopical	10	teli'skɔpikәl	a. (=telescopic)望远镜的, 用望远镜看的
 telescopically	9	ˌtelɪ'skɒpɪklɪ	adv. 望远镜地, 伸缩地
 telescopicity	10	teliskә'pisiti	(望远镜形)锥形度
 telescopiform	10	,telis'kɔpifɔ:m	a. 望远镜形的, 套迭的, 可伸缩的
-telescoping	8	'teləˌskəʊpɪŋ	套车
+telescoping	3	'teləˌskəʊpɪŋ	套车
 telescopist	10	ti'leskәpist	n. 使用望远镜的人, 用望远镜观测者
 telescopy	10	ti'leskәpi	n. 望远镜使用(学), 望远镜制造(学)
 telescreen	9	'teliskri:n	n. 电视屏幕, 荧光屏
@@ -2443,9 +2443,9 @@ televiewing	10	'telɪvju:ɪŋ	远方观察
 televisable	10	'teli,vaizәbl,,teli'v-	a. 可由电视播放的,适于电视播放的
 televise	7	'telivaiz	v. 用电视播放, 播映
 televised	5	ˈteləˌvaɪzd	v. 由电视播送( televise的过去式和过去分词 ); 电视拍摄
-televises	10	ˈteləˌvaɪziz	v. 由电视播送( televise的第三人称单数 ); 电视拍摄
+televises	7	ˈteləˌvaɪziz	v. 由电视播送( televise的第三人称单数 ); 电视拍摄
 televisible	10	,teli'vizәbl	a. 可由电视播放的,适于电视播放的
-televising	10	ˈteləˌvaɪzɪŋ	v. 由电视播送( televise的现在分词 ); 电视拍摄
+televising	7	ˈteləˌvaɪzɪŋ	v. 由电视播送( televise的现在分词 ); 电视拍摄
 television	1	'teli.viʒәn	n. 电视	[电] 电视
 television announcer	5		un. 电视播音员
 television antenna	5	ˈteliˌviʒən ænˈtenə	电视天线
@@ -2462,7 +2462,7 @@ television tube	3		电视显像管
 televisionary	10	teliˊviʒәnәri	a. 电视的
 televisionese	10	,telә'viʒәni:z	电视术语
 televisionless	10	'teli,viʒәnlis,,teli'v-	a. 无电视机的,不看电视的
-televisions	10	ˈteliˌviʒənz	n. 电视( television的复数形式 ); 电视机; 电视台; 电视系统
+televisions	1	ˈteliˌviʒənz	n. 电视( television的复数形式 ); 电视机; 电视台; 电视系统
 televisor	10	'telivaizә	n. 电视发射机, 电视接收机	[电] 电视机
 televisual	9	,teli'vizjuәl, -ʒuәl	a. 电视的, 适于拍电视的, 适于上电视镜头的
 televitis	10	'telәvaitis	电视病
@@ -2470,7 +2470,7 @@ televox	10	'telivɒks	n. 声控机器人
 telework	10	'teli:wɜ:k	n. 遥控工作
 teleworker	10	'telɪwɜ:kə(r)	n. 家庭办公者；远程工作者；在家上班的人
 telex	7	'teleks	n. 用户直通电报, 电传打字机	[计] 电传, 用户电报
-telexes	10	ˈtelˌeksiz	n. 用户电报( telex的名词复数 ); 电传系统; 经用户电报发或收的消息; 电传收发机
+telexes	7	ˈtelˌeksiz	n. 用户电报( telex的名词复数 ); 电传系统; 经用户电报发或收的消息; 电传收发机
 telextra	10	'telәkstrә	结子花线, 雪花波拉呢
 telfer	9	'telfә	n. 电动高架索道	a. 电动高架索道的	v. 以电动索道运输
 telferage	10	'telfәridʒ	n. 空中电动缆车运输系统
@@ -2505,17 +2505,17 @@ tell-tale	10	'tel'teɪl	液面高度指示牌
 tellable	10	'telәbl	a. 可讲的, 值得说的
 teller	5	'telә	n. 叙述者, 讲故事者, 出纳员	[经] 出纳员
 tellermine	10	'telә,main	饼形地雷
-tellers	10	ˈteləz	n. （银行）出纳员( teller的复数形式 ); （投票时的）计票员; 讲故事等的人; 讲述者
+tellers	5	ˈteləz	n. （银行）出纳员( teller的复数形式 ); （投票时的）计票员; 讲故事等的人; 讲述者
 tellerwort	10	'telәwɔ:t	血根
 tellevel	10	tә'levәl	液面(高度)计
-tellies	10	'teliz	[pl.][俚]电视节目
+tellies	4	'teliz	[pl.][俚]电视节目
 tellin	7	'telin	樱蛤
-telling	5	'teliŋ	a. 有效的, 显著的, 显露内心活动的
+telling	1	'teliŋ	a. 有效的, 显著的, 显露内心活动的
 telling-off	10	ˈtelɪŋ ɔf	n. 责骂
 tellingly	7	'teliŋli	adv. 有效地；显著地
 tellite	10	'telait	印刷电路基板, 指示灯
 telltale	6	'telteil	n. 搬弄是非者, 迹象, 指示器	a. 搬弄是非的, 泄露秘密的, 报警的
-telltales	10	ˈtelˌteɪlz	n. 搬弄是非者( telltale的复数形式 ); 指示器; <海>舵角指示器; 警告悬条标（铁路用标志, 表示前有旱桥等）
+telltales	6	ˈtelˌteɪlz	n. 搬弄是非者( telltale的复数形式 ); 指示器; <海>舵角指示器; 警告悬条标（铁路用标志, 表示前有旱桥等）
 telltruth	10	'teltru:θ	n. 说真话的人,坦率诚实的人
 tellural	10	te'ljuәrәl	a. 地球的, 地球上的
 tellurate	10	'teljureit	碲酸盐[酯]
@@ -2589,7 +2589,7 @@ temperable	10	'tempәrәbl	a. 可回火的
 temperament	5	'temprәmәnt	n. 气质, 性格, 性情	[医] 气质, 禀赋
 temperamental	7	.temprә'mentl	a. 气质的, 性格的, 易兴奋的
 temperamentally	8	ˌtemprə'mentəlɪ	adv. 在气质上; 易兴奋地, 神经质地
-temperaments	10	ˈtempərəmənts	n. 性格( temperament的复数形式 ); （人或动物的）气质; 易冲动; （性情）暴躁
+temperaments	5	ˈtempərəmənts	n. 性格( temperament的复数形式 ); （人或动物的）气质; 易冲动; （性情）暴躁
 temperance	6	'tempәrәns	n. 节欲, 戒酒, 禁酒, 节制	[医] 节制(饮食等), 戒酒
 temperantia	10	,tempә'rænʃiә	镇静剂
 temperate	5	'tempәrәt	a. 温和的, 适度的, 有节制的, 温带的
@@ -2598,20 +2598,20 @@ temperature	2	'temprәtʃә	n. 温度, 发烧, 热度	[化] 温度
 temperature drift	3	ˈtempəritʃə drift	温度漂移
 temperature gauge	4		温度计
 temperature reduction	2	ˈtempəritʃə riˈdʌkʃən	降温
-temperatures	10	'temprətʃəz	n. 温度( temperature的复数形式 ); 气温; 高烧; 发烧
-tempered	7	'tempәd	a. 回火的, 缓和的, 脾气...的
-tempering	9	'tempәriŋ	[医] 回火, 淬硬
+temperatures	2	'temprətʃəz	n. 温度( temperature的复数形式 ); 气温; 高烧; 发烧
+tempered	4	'tempәd	a. 回火的, 缓和的, 脾气...的
+tempering	4	'tempәriŋ	[医] 回火, 淬硬
 tempersome	10	'tempәsәm	a. 急性子的,易发脾气的
 tempest	6	'tempist	n. 暴风雨, 骚动	vt. 使受大风暴影响, 使骚动, 使激动
 tempest-tossed	10	'tempist,tɔst	a. 受暴风雨摆弄的, 动荡不定的
-tempests	10	ˈtempɪsts	n. 暴风雨( tempest的复数形式 ); 似风暴般的事物; 骚动; 风波
+tempests	6	ˈtempɪsts	n. 暴风雨( tempest的复数形式 ); 似风暴般的事物; 骚动; 风波
 tempestuous	8	tem'pestʃuәs	a. 有暴风雨的, 暴乱的
 tempestuously	10	temˊpestjuәsli	adv. 激烈地
 tempestuousness	10	temˊpestjuәsnis	n. 激烈
-tempi	10	'tempi:	n. 拍子, 发展速度
-temping	10	'tempɪŋ	v. 打临时工, 做临时工作, 打零工( temp的现在分词 )
+tempi	5	'tempi:	n. 拍子, 发展速度
+temping	6	'tempɪŋ	v. 打临时工, 做临时工作, 打零工( temp的现在分词 )
 templar	8	'templә	n. 圣殿骑士, 律师, 共济会会员
-templars	10	'templə	n. 法学生；律师
+templars	8	'templə	n. 法学生；律师
 template	5	'templit	n. 样板, 模板, 垫木	[计] 模板
 temple	3	templ	n. 圣堂, 庙宇, 教堂, 礼拜堂, 太阳穴, 鬓角	[医] 颞颥, 颞部
 temple orange	3		un. 坦坡橙
@@ -2619,7 +2619,7 @@ temple tree	3	ˈtempl tri:	鸡蛋花
 templed	10	'templd	有庙宇的	设在庙宇内的
 templelike	10	'templlaik	a. 似神殿的,似庙宇的
 templeman	8		n. (Templeman)人名；(英)坦普尔曼
-temples	8		n. 边撑, 伸幅器；寺庙（temple的复数形式）
+temples	3		n. 边撑, 伸幅器；寺庙（temple的复数形式）
 templet	10	'templit	n. 样板, 模板, 垫木	[化] 样板
 templeton	6		n. 英国牛津大学坦普利顿学院；坦普尔顿（姓氏）
 tempo	5	'tempәu	n. 速度, 节奏, 进行速度, (棋的)一着
@@ -2629,7 +2629,7 @@ tempora	10	'tempәrә	颞颥
 temporal	4	'tempәrәl	a. 时间的, 暂时的, 现世的, 世俗的, 颞的, 太阳穴的	n. 世间万物, 教会财产
 temporal peer	4		非神职的上院议员
 temporalis	9		[医] 颞肌
-temporalities	10	ˌtempəˈrælitiz	n. 此时, 暂时( temporality的名词复数 )
+temporalities	7	ˌtempəˈrælitiz	n. 此时, 暂时( temporality的名词复数 )
 temporality	7	.temә'ræliti	n. 暂时性, 暂存事物, 俗人	[法] 临时性, 一时的事物, 物质方面的权利与财产
 temporally	8		现世地	暂时地
 temporalness	10	tempə'rəlnɪs	暂时性
@@ -2641,35 +2641,35 @@ temporary duty	3	ˈtempərəri ˈdju:ti	短时工作方式, 临时性负载
 temporary worker	3	ˈtempərəri ˈwə:kə	临时工
 temporise	9		vi. 顺应时势, 迎合潮流, (为争取时间)拖延, 应付, 妥协
 temporize	9	'tempәraiz	vi. 随潮流, 拖延, 妥协, 调停
-temporized	10	ˈtempəˌraɪzd	v. 敷衍( temporize的过去式和过去分词 ); 拖延; 顺应时势; 暂时同意
+temporized	9	ˈtempəˌraɪzd	v. 敷衍( temporize的过去式和过去分词 ); 拖延; 顺应时势; 暂时同意
 temporizer	10	'tempәraizә	n. 见风使舵的人	[法] 顺应时势的人, 见风转舵的人
-temporizes	10	ˈtempəˌraɪziz	v. 敷衍( temporize的第三人称单数 ); 拖延; 顺应时势; 暂时同意
-temporizing	10	ˈtempəˌraɪzɪŋ	v. 敷衍( temporize的现在分词 ); 拖延; 顺应时势; 暂时同意
+temporizes	9	ˈtempəˌraɪziz	v. 敷衍( temporize的第三人称单数 ); 拖延; 顺应时势; 暂时同意
+temporizing	9	ˈtempəˌraɪzɪŋ	v. 敷衍( temporize的现在分词 ); 拖延; 顺应时势; 暂时同意
 temporizingly	10	'tempәraiziŋli	adv. 顺应时势地, 拖延应付地
 temporomandibular	9	,tempәrәjmæn'dibjjlә(r)	[医] 颞下颌的
 temporospatial	10	,tempәrәj'speiʃәl	a. 时间空间的,时空的
-tempos	10	'tempəʊz	n. <意><音>乐曲的速度或拍子( tempo的复数形式 ); （运动或活动的）速度, 进度
-temps	10	'temps	abbr. temperatures 温度; tempests 暴风雨; transportable electromagnet	n. 临时雇员, （尤指）临时秘书( temp的名词复数 )	v. 打临时工, 做临时工作, 打零工( temp的第三人称单数 )
+tempos	5	'tempəʊz	n. <意><音>乐曲的速度或拍子( tempo的复数形式 ); （运动或活动的）速度, 进度
+temps	6	'temps	abbr. temperatures 温度; tempests 暴风雨; transportable electromagnet	n. 临时雇员, （尤指）临时秘书( temp的名词复数 )	v. 打临时工, 做临时工作, 打零工( temp的第三人称单数 )
 tempt	4	tempt	vt. 诱惑, 引诱, 引起...的兴趣, 吸引, 冒...风险
 tempt fate	4		冒不必要的危险, 玩命
 tempt fortune	4		玩命, 冒险
 temptability	10	,temptә'biliti	n. 可诱惑性
 temptable	10	'temptәbl	a. 可诱惑的
 temptation	4	temp'teiʃәn	n. 诱惑, 诱惑物	[法] 诱惑, 诱惑物
-temptations	10	tempˈteiʃənz	n. 诱惑, 引诱( temptation的复数形式 ); 诱惑物
+temptations	4	tempˈteiʃənz	n. 诱惑, 引诱( temptation的复数形式 ); 诱惑物
 temptatious	10	temp'teiʃәs	[美]诱惑性的
-tempted	7	'temptid	v. 怂恿（某人）干不正当的事; 冒...的险（tempt的过去分词）
+tempted	4	'temptid	v. 怂恿（某人）干不正当的事; 冒...的险（tempt的过去分词）
 tempter	9	'temptә(r)	n. 引诱者, 诱惑者
-tempting	5	'temptiŋ	a. 诱惑人的, 吸引人的
+tempting	4	'temptiŋ	a. 诱惑人的, 吸引人的
 temptingly	9	'temptɪŋlɪ	adv. 吸引人地; 诱人地; 诱惑人地; 迷人地
 temptress	8	'temptris	n. 诱惑男人的女性
-tempts	10	tempts	v. 引诱或怂恿（某人）干不正当的事( tempt的第三人称单数 ); 使想要
+tempts	4	tempts	v. 引诱或怂恿（某人）干不正当的事( tempt的第三人称单数 ); 使想要
 tempura	8	'tempu,rɑ:, tem'purә	n. (Jap.)天麸罗（日本菜肴）
 temulent	10	'temju:lent	a. [美国口语]喝醉酒的；(喝醉后)跌跌撞撞的
 ten	1	ten	num. 十, 十个
 ten pence	4		十便士硬币
 ten thousand	1	ten ˈθaʊzənd	一万
-ten times easier	5		十倍地容易
+ten times easier	1		十倍地容易
 ten to one	1		十比一, 很可能
 ten-cent	10	'tensent	a. 便宜的
 ten-day	10	ten dei	旬日
@@ -2693,16 +2693,16 @@ tenacle	10	'tenәkl	(孔口)附着毛环
 tenacula	10	ti'nækjulə	n. （外科手术用的）持钩( tenaculum的名词复数 ); [医]n.（拉）持钩, 支持体
 tenaculum	10	ti'nækjulәm	n. 持钩	[医] 持钩, 支持体
 tenaille	10	'teneɪl	钳堡
-tenancies	10	ˈtenənsi:z	n. 租用, 租赁( tenancy的复数形式 ); 租用或租赁期
+tenancies	4	ˈtenənsi:z	n. 租用, 租赁( tenancy的复数形式 ); 租用或租赁期
 tenancy	4	'tenәnsi	n. 租用, 租赁	[经] 租赁, 租回
 tenant	3	'tenәnt	n. 承租人, 房客, 居住者	vt. 租借	[计] 占据者
 tenant farmer	3	ˈtenənt ˈfɑ:mə	土地租用人
 tenantable	10	'tenәntәbl	a. 可租赁的	[法] 可租赁的, 可居住的
-tenanted	9	'tenənt	n. 承租人；房客；佃户；居住者	vt. 租借（常用于被动语态）	n. (Tenant)人名；(法)特南
-tenanting	10	'tenənt	n. 承租人；房客；佃户；居住者	vt. 租借（常用于被动语态）	n. (Tenant)人名；(法)特南
+tenanted	3	'tenənt	n. 承租人；房客；佃户；居住者	vt. 租借（常用于被动语态）	n. (Tenant)人名；(法)特南
+tenanting	3	'tenənt	n. 承租人；房客；佃户；居住者	vt. 租借（常用于被动语态）	n. (Tenant)人名；(法)特南
 tenantless	10	'tenәntlis	a. 无人租赁的
 tenantlike	10	'tenәntlaik	a. 似承租人的,遵守承租人的权利和义务的
-tenants	10	ˈtenənts	n. 房客( tenant的名词复数 ); 佃户; <律>占用者; 占有者
+tenants	3	ˈtenənts	n. 房客( tenant的名词复数 ); 佃户; <律>占用者; 占有者
 tenantship	10	'tenәnt-ʃip	n. 租佃, 租赁
 tenaplate	10	'tenә,pleit	涂胶铝箔
 tenascin	8	te'næsɪn	生腱蛋白, 腱生蛋白
@@ -2721,9 +2721,9 @@ tend to	1		注意, 趋向
 tend towards	1		趋向, 走向
 tend upwards	4		上涨
 tendance	10	'tendәns	n. 照顾, 服侍, 照料
-tended	9	tendid	v. 照料( tend的过去式和过去分词 ); 照顾; 招待; 侍候
+tended	1	tendid	v. 照料( tend的过去式和过去分词 ); 照顾; 招待; 侍候
 tendence	10	'tendәns	n. 趋势,趋向
-tendencies	10	ˈtendənsiz	n. 倾向, 趋势( tendency的名词复数 ); （政党内的）极端派别
+tendencies	3	ˈtendənsiz	n. 倾向, 趋势( tendency的名词复数 ); （政党内的）极端派别
 tendencious	10	ten'denʃәs	a. 立场倾向的, 宣传性的
 tendency	3	'tendәnsi	n. 趋向, 倾向	[医] 趋向, 趋势
 tendential	10	ten'denʃәl	a. 有倾向的, 有偏见的
@@ -2732,26 +2732,26 @@ tendentiously	10	ten'denʃəslɪ	adv. 宣传性地, 不公平地, 有倾向性�
 tender	4	'tendә	a. 嫩的, 柔软的, 脆弱的, 温柔的, 亲切的, 未成熟的, 微妙的, 棘手的, 审慎的	vt. 使变嫩, 提供, 偿还	vi. 变柔软, 投标	n. 照料, 看管人, 供应船, 小船, 提出, 偿付, 投标
 tender place	4		痛处,要害
 tender-minded	10	'tendә'maindid	a. 空想的, 脱离实际的
-tendered	10	ˈtendəd	v. 提出( tender的过去式和过去分词 ); 使变温柔; 使变脆弱; [法律]清偿, 偿债
+tendered	4	ˈtendəd	v. 提出( tender的过去式和过去分词 ); 使变温柔; 使变脆弱; [法律]清偿, 偿债
 tenderer	9	'tendәrә(r)	n. 提出者, 投标者	[经] 投标人, 投标商, 投标单位
 tenderest	10	'tendə	a. 嫩的, 细嫩的；柔软的；纤弱的, 脆弱的；虚弱的；易损的	vt. 使变温柔；使变脆弱；[古语]温柔地对待	vi. 变柔软；变脆弱
 tenderfoot	9	'tendәfut	n. 新来者, 新手, 生手, 无经验者
 tenderhearted	10	'tendә'hɑ:tid	a. 心肠软的, 温厚的
-tendering	6	ˈtendərɪŋ	v. 提出( tender的现在分词 ); 使变温柔; 使变脆弱; [法律]清偿, 偿债
+tendering	4	ˈtendərɪŋ	v. 提出( tender的现在分词 ); 使变温柔; 使变脆弱; [法律]清偿, 偿债
 tenderise	10	'tendəraiz	vt. [英国英语] = tenderize
 tenderize	8	'tendәraiz	vt. 使嫩化
-tenderized	10	ˈtendəˌraizd	v. 把（肉）捶得很软, 把（肉）嫩化( tenderize的过去式和过去分词 )
+tenderized	8	ˈtendəˌraizd	v. 把（肉）捶得很软, 把（肉）嫩化( tenderize的过去式和过去分词 )
 tenderizer	9	'tendəraɪzə	嫩肉粉
-tenderizes	10	ˈtendəˌraiziz	v. 把（肉）捶得很软, 把（肉）嫩化( tenderize的第三人称单数 )
-tenderizing	10	ˈtendəˌraizɪŋ	v. 把（肉）捶得很软, 把（肉）嫩化( tenderize的现在分词 )
+tenderizes	8	ˈtendəˌraiziz	v. 把（肉）捶得很软, 把（肉）嫩化( tenderize的第三人称单数 )
+tenderizing	8	ˈtendəˌraizɪŋ	v. 把（肉）捶得很软, 把（肉）嫩化( tenderize的现在分词 )
 tenderling	10	'tendəliŋ	n. 幼儿；体弱者
 tenderloin	6	'tendәlɒin	n. 腰部嫩肉, 里脊肉
 tenderly	6		adv. 温和地；体贴地；柔和地
 tenderminded	10	'tendəmaɪndɪd	不实际的
 tenderness	5	'tendәnis	n. 柔软, 亲切, 柔和, 敏感, 易触痛	[医] 触痛
 tenderometer	10	.tendә'rɒmitә	n. 嫩度计, 柔软度计
-tenders	10	ˈtendəz	n. （正式）提出( tender的名词复数 ); （在大船和海岸之间载运人和货物的）供应船; 投标; 蒸汽机车的)煤水车	v. 提出( tender的第三人称单数 ); 使变温柔; 使变脆弱; [法律]清偿, 偿债
-tending	9		[化] 维护保养
+tenders	4	ˈtendəz	n. （正式）提出( tender的名词复数 ); （在大船和海岸之间载运人和货物的）供应船; 投标; 蒸汽机车的)煤水车	v. 提出( tender的第三人称单数 ); 使变温柔; 使变脆弱; [法律]清偿, 偿债
+tending	1		[化] 维护保养
 tendinitis	7	,tendi'naitis	[医] 腱炎
 tendinopathy	10	'tendɪnəpəθɪ	n. 跟腱病，跟腱炎
 tendinous	8	'tendinәs	a. 腱的	[医] 腱的, 腱性的
@@ -2760,12 +2760,12 @@ tendolysis	10	ten'dɔlisis	腱粘连松解术
 tendomucoid	10	,tendә'mju:kɔid	腱粘蛋白
 tendon	5	'tendәn	n. 腱	[医] 腱
 tendonitis	9	ten'dəʊnaɪtɪs	[医]腱炎
-tendons	10	ˈtendənz	n. <解>筋, 腱( tendon的复数形式 )
+tendons	5	ˈtendənz	n. <解>筋, 腱( tendon的复数形式 )
 tendril	6	'tendril	n. 卷须, 卷须状物
 tendriled	10	'tendrɪl	n. 【植物学】卷须；卷须状物
-tendrilled	10	'tendrɪl	n. 【植物学】卷须；卷须状物
-tendrils	10	'tendrəlz	n. （植物的）卷须( tendril的复数形式 ); 卷须状物, 卷发
-tends	10	tendz	v. 照料( tend的第三人称单数 ); 照顾; 招待; 侍候
+tendrilled	6	'tendrɪl	n. 【植物学】卷须；卷须状物
+tendrils	6	'tendrəlz	n. （植物的）卷须( tendril的复数形式 ); 卷须状物, 卷发
+tends	1	tendz	v. 照料( tend的第三人称单数 ); 照顾; 招待; 侍候
 tendu	10	ten'dʌ	[体]并步跳
 tene	10	ti:n	n. 悲哀, 不幸, 愤怒
 tenebrific	10	,teni'brifik	a. 阴沉的, 产生阴暗的, 造成黑暗的
@@ -2777,11 +2777,11 @@ tenebrosity	10	,teni'brɔsәti	n. 暗,黑暗, 阴暗
 tenebrous	10	'tenәbrәs	a. 黑暗的, 晦涩的
 tenement	6	'tenimәnt	n. 房屋, 住房, 保有物, 居所	[经] 地产, 住屋
 tenemental	10	.teni'mentl	a. 住房的, 保有物的	[法] 地产的, 住房的, 出租的
-tenements	10	'tenəmənts	n. 房屋, 住户, 租房子( tenement的复数形式 )
+tenements	6	'tenəmənts	n. 房屋, 住户, 租房子( tenement的复数形式 )
 tenent	10	'tenәnt	n. <废>=tenet
 tenerife	7	,tenə'rif; -ri:f; ,tene'ri:fe	n. 特纳利夫岛
 tenet	5	'tenit	n. 信条, 教义, 宗旨, 原则
-tenets	10	'tenɪts	n. 原则( tenet的复数形式 ); 信条; 教义; 教条
+tenets	5	'tenɪts	n. 原则( tenet的复数形式 ); 信条; 教义; 教条
 tenfold	7	'tenfәuld	a. 十倍的, 十重的	adv. 十倍地, 十重地
 tengerite	10	'tendʒәrait	水菱钇矿
 tenggara	10	'teŋ^әrә	坦格雷风
@@ -2801,7 +2801,7 @@ tennecetin	10	,tennә'si:tin	田纳西菌素
 tennent	9		[人名] [英格兰人姓氏] 坦南特 Tennant的变体; [地名] [美国] 滕嫩特
 tennents	9		(tennent 的复数) [人名] [英格兰人姓氏] 坦南特 Tennant的变体; [地名] [美国] 滕嫩特
 tenner	7	'tenә	n. 十英镑纸币, 十美元纸币, 十英镑, 十美元
-tenners	10	ˈtenəz	n. <美>十磅纸币, 十元纸币( tenner的复数形式 )
+tenners	7	ˈtenəz	n. <美>十磅纸币, 十元纸币( tenner的复数形式 )
 tennessee	6	.teni'si:	n. 田纳西州
 tennies	10	'teniz	[复]n.<美口>网球鞋
 tennis	3	'tenis	n. 网球
@@ -2819,7 +2819,7 @@ tenor	5	'tenә	n. 稳定的进程, 思路, 要旨, 大意, 誊本, 票据的限�
 tenoreceptor	10	,tenәri'septә	腱感受器
 tenorist	10	'tenәrist	n. 男高音歌手, 唱次中音者
 tenoroon	10	'tenəruːn	n. 中音芦笛（西欧古乐器）
-tenors	10	'tenəz	n. 男高音( tenor的复数形式 ); 大意; 男高音歌唱家; <律>（文件的）抄本
+tenors	5	'tenəz	n. 男高音( tenor的复数形式 ); 大意; 男高音歌唱家; <律>（文件的）抄本
 tenostosis	10	,tenɔs'tәusis	腱骨化
 tenosynovitis	10	,tenәu,sinә'vaitis	n. 〈医〉腱鞘炎
 tenotomy	10	ti'nɒtәmi	n. 割腱术	[医] 腱切断术
@@ -2828,7 +2828,7 @@ tenovaginitis	10	,tenә,vædʒi'naitis	腱鞘炎
 tenpence	9	'tenpәns	n. 十便士
 tenpenny	10	'tenpeni	a. 十便士的
 tenpin	9	'tenpin	[美](十柱戏的)柱子
-tenpins	10	'tenpinz	n. 十柱戏
+tenpins	9	'tenpinz	n. 十柱戏
 tenrec	9	'tenrek	n. [动]马岛猬（产于非洲马达加斯加的无尾猬）
 tensammetry	10	ten'sæmitri	表面张力电量法
 tense	4	tens	a. 紧张的, 拉紧的	v. (使)紧张, (使)拉紧	n. 时态
@@ -2837,7 +2837,7 @@ tenseless	10	'tenslis	a. 没有时态的
 tensely	8		adv. 拉紧地；紧张地
 tenseness	9	'tensnis	n. 紧张
 tenser	10	tensə	n. 伸张梢; 紧张器; 张量
-tenses	10	tensiz	n. <语>（动词的）时态( tense的名词复数 )
+tenses	4	tensiz	n. <语>（动词的）时态( tense的名词复数 )
 tensibility	10	.tensә'biliti	n. 伸长性
 tensible	10	'tensәbl	a. 可伸长的
 tenside	10	'tensaid	表面活性剂
@@ -2851,10 +2851,10 @@ tensiometer	10	.tensi'ɒmitә	n. 张力计	[医] 表面张力计
 tension	3	'tenʃәn	n. 紧张, 不安, 拉紧, 张力, 压力, 电压	vt. 拉紧, 使紧张
 tension headache	4	ˈtenʃən ˈhedeik	紧张性头痛
 tensional	10	'tenʃәnl	a. 紧张的, 张力的
-tensioned	10	'tenʃ(ə)n	n. 张力, 拉力；紧张, 不安；电压	vt. 使紧张；使拉紧
+tensioned	3	'tenʃ(ə)n	n. 张力, 拉力；紧张, 不安；电压	vt. 使紧张；使拉紧
 tensioner	10	'tenʃənə	n. 拉紧器, 张紧装置；皮带张力器
 tensionless	10	'tenʃnles	不紧张的, 无张力的
-tensions	10	ˈtenʃənz	n. （情绪上的）紧张( tension的复数形式 ); 张力; 紧张的状态; （作家或电影导演制造的）紧张气氛
+tensions	3	ˈtenʃənz	n. （情绪上的）紧张( tension的复数形式 ); 张力; 紧张的状态; （作家或电影导演制造的）紧张气氛
 tensity	10	'tensәti	n. 紧张, 紧张局势	[医] 紧张度
 tensive	10	'tensiv	a. 张力的	[医] 紧张的
 tenslator	10	ten'sleitә	张力控制装置
@@ -2870,8 +2870,8 @@ tent fly	3		(帐篷)门帘, 帐篷盖
 tent peg	5		帐篷桩
 tentability	10	,tentә'bilәti	n. 易被引诱(性),可诱惑(性)
 tentacle	5	'tentәkl	n. 触须, 触手, 触角	[医] 触角, 触须
-tentacled	9	'tentəkld	有触角[触手]的
-tentacles	10	'təntəkəlz	n. <动>触手( tentacle的复数形式 ); 触角; 触须; <植>触毛
+tentacled	5	'tentəkld	有触角[触手]的
+tentacles	5	'təntəkəlz	n. <动>触手( tentacle的复数形式 ); 触角; 触须; <植>触毛
 tentacula	10	ten'tækjjlә	tentaculum的复数
 tentacular	10	ten'tækjulә	a. 触角的, 有触手的
 tentaculata	10	ten,tækju'leitə	触手纲
@@ -2888,7 +2888,7 @@ tentative	5	'tentәtiv	n. 试验	a. 试验性的, 暂时的
 tentatively	5	'tentətɪvlɪ	adv. 试验性地, 暂时地; 权; 聊且
 tentativeness	8	'tentətɪvnəs	固定, 暂定价
 tentbed	10	ˊtentbed	n. 行军床
-tented	8	'tentid	a. 以帐篷遮盖的, 在帐篷里宿营的, 成帐篷形的
+tented	3	'tentid	a. 以帐篷遮盖的, 在帐篷里宿营的, 成帐篷形的
 tenter	10	'tentә	n. 拉幅机, 拉幅工人
 tentered	10	ˈtentəd	v. 张布钩, 张布架( tenter的过去式和过去分词 )
 tenterhook	10	'tentәhuk	n. 拉幅钩
@@ -2904,7 +2904,7 @@ tentiform	10	'tentifɔ:m	幕形的
 tentiginous	10	ten'tidʒinәs	色情狂的
 tentigo	10	ten'tai^әu	色情狂
 tentillum	10	ten'tilәm	触手支, 触角分支
-tenting	10	'tentiŋ	n. 盖孔法；封孔；斜张天幕；海冰隆起（海冰受挤压拱起成帐幕状）
+tenting	3	'tentiŋ	n. 盖孔法；封孔；斜张天幕；海冰隆起（海冰受挤压拱起成帐幕状）
 tentless	10	'tentlis	a. 无帐篷的,无掩蔽之所的,无掩护物的
 tentmaker	10	'tentmeikә	n. 制造帐篷的人
 tentorium	10	ten'tɔ:riәm	(骨)幕
@@ -2933,7 +2933,7 @@ tenuousness	9	'tenjʊəsnəs	n. 薄; 细; 空洞无物; 无关紧要
 tenurable	10	'tenjjәrәbl,'tenjә-	a. <主美>(大学教职)可成为终身职位的
 tenure	4	'tenjuә	n. 享有, 保有期	[经] (财产,职位等的)占有, 占有权
 tenure-track	10	'tenjuətræk, 'tenjə-	a. 终身职位的
-tenured	7		终身的；长期保有的
+tenured	4		终身的；长期保有的
 tenurial	9	te'njuәriәl	[法] 依赖于保有权的, 土地保有的
 tenuto	10	te'nu:tәu	a. [乐]持续的
 tenzon	10	'tenzәn	n. (中世纪法国普罗旺斯地方吟游诗人间的)吟诗比赛,论争诗
@@ -2943,7 +2943,7 @@ teosinte	9	,tiә'sinti	n. [植]墨西哥类蜀黍
 tepache	10	te'pætʃi:	丹板奇酒(墨西哥酒)
 tepe	10	'tepi	人工土丘
 tepee	7	'ti:pi:	n. (印地安人的)圆锥形帐篷
-tepees	10	ˈti:pi:z	n. （兽皮或树皮制的）圆锥帐篷( tepee的复数形式 )
+tepees	7	ˈti:pi:z	n. （兽皮或树皮制的）圆锥帐篷( tepee的复数形式 )
 tepefaction	10	.tepi'fækʃәn	n. 微温, 微热
 tepefied	10	'tepəfaɪ	vt. 使微热	vi. 变微热
 tepefy	10	'tepifai	vt. 使微温, 使微热	vi. 变微温
@@ -3065,7 +3065,7 @@ term infant	3	tə:m ˈinfənt	足月儿
 term paper	1		学期报告
 termagancy	10	'tә:mәgәnsi	n. 凶悍, 撒泼, 暴躁
 termagant	10	'tә:mә^әnt	n. 悍妇, 泼妇	a. 凶悍的, 暴躁的
-termed	10	tɜːm	n. 术语；学期；期限；条款	vt. 把…叫做	n. (Term)人名；(泰)丁
+termed	1	tɜːm	n. 术语；学期；期限；条款	vt. 把…叫做	n. (Term)人名；(泰)丁
 termer	10	'tә:mә	n. ...期任职者, ...期服刑者	[法] 刑期中的囚犯, 服刑者
 terminability	10	.tә:minә'biliti	n. 有期限, 可终止
 terminable	10	'tә:minәbl	a. 可终止的, 有期限的	[经] 有期限的, 可终止的
@@ -3083,20 +3083,20 @@ terminalina	10	,tә:mә'neilinә	榄仁树碱
 terminally	6	'tә:minәli	adv. 在末端, 末尾, 每期
 terminate	4	'tә:mineit	a. 有结尾的, (可)结束的	vi. 结束, 终止, 满期	vt. 使停止, 使结束, 使终止	[计] 终止
 terminate in	4		以...为结尾, 结局是...
-terminated	8	'tɜ:mɪneɪtɪd	vt.& vi. terminate的过去式	v. 结束( terminate的过去式和过去分词 ); 使终结; 解雇; （公共汽车或火车）到达终点站
-terminates	10	ˈtə:mineits	n. 结束( terminate的名词复数 ); 使终结; 解雇; （公共汽车或火车）到达终点站	v. 结束( terminate的第三人称单数 ); 使终结; 解雇; （公共汽车或火车）到达终点站
-terminating	8	'tә:mi,neitiŋ	[计] 终止, 终结
+terminated	4	'tɜ:mɪneɪtɪd	vt.& vi. terminate的过去式	v. 结束( terminate的过去式和过去分词 ); 使终结; 解雇; （公共汽车或火车）到达终点站
+terminates	4	ˈtə:mineits	n. 结束( terminate的名词复数 ); 使终结; 解雇; （公共汽车或火车）到达终点站	v. 结束( terminate的第三人称单数 ); 使终结; 解雇; （公共汽车或火车）到达终点站
+terminating	4	'tә:mi,neitiŋ	[计] 终止, 终结
 termination	5	.tә:mi'neiʃәn	n. 终止, 结束, 结果, 词尾	[化] 终止
 terminational	10	tɜ:mɪ'neɪʃnəl	a. 末端的, 终止的
-terminations	10	tɜ:mɪ'neɪʃnz	n. 终止妊娠( termination的复数形式 ); 结束; 终止处; 结局
+terminations	5	tɜ:mɪ'neɪʃnz	n. 终止妊娠( termination的复数形式 ); 结束; 终止处; 结局
 terminative	10	'tә:minәtiv	a. 终结的, 结束的, 限定的
 terminator	7	'tә:mineitә	n. 终结者, 明暗界限	[计] 终结器
 terminer	10	'tә:minә	n. 判决	[法] 决定, 判定
-terming	10	tɜːm	n. 术语；学期；期限；条款	vt. 把…叫做	n. (Term)人名；(泰)丁
-termini	10	'tә:minai	目的地, 界标
+terming	1	tɜːm	n. 术语；学期；期限；条款	vt. 把…叫做	n. (Term)人名；(泰)丁
+termini	6	'tә:minai	目的地, 界标
 terminism	10	'tә:minizm	n. 唯名论, 悔过期限说
 terminological	8	.tә:minә'lɒdʒikl	a. 术语的, 术语学的
-terminologies	10	ˌtɜ:məˈnɔlədʒi:z	n. 专门用语( terminology的复数形式 ); 术语; 术语学; 术语的正确使用
+terminologies	5	ˌtɜ:məˈnɔlədʒi:z	n. 专门用语( terminology的复数形式 ); 术语; 术语学; 术语的正确使用
 terminology	5	.tә:mi'nɒlәdʒi	n. 术语, 术语学	[医] 名词学, 命名法
 terminus	6	'tә:minәs	n. 终点, 界标, 终点站	[法] 界标, 界牌, 界石
 terminuses	10	ˈtɜ:mənəsiz	n. 终点( terminus的复数形式 ); 终点站; 界限; 界石
@@ -3105,7 +3105,7 @@ termitaria	10	tәːmiˊtєәriә	termitarium的复数
 termitarium	10	tә:mi'teәriәm	n. (=termitary)白蚁窝
 termitary	10	't\\\\:mitəri	n. (=termitarium)白蚁窝
 termite	6	'tә:mait	n. 白蚁
-termites	10	tɜ:maɪts	n. 白蚁( termite的名词复数 )
+termites	6	tɜ:maɪts	n. 白蚁( termite的名词复数 )
 termitifuge	10	tә:'mitifju:dʒ	驱白蚁剂, 驱卫剂
 termitocole	10	tә:'mitәkәul	栖白蚁冢动物
 termitologist	10	,tә:mi'tɔlәdʒist	白蚁专家
@@ -3119,7 +3119,7 @@ termone	10	'tә:mәun	藻类定性素, 定性(别)素, 配子定性激素
 termophyllin	10	tә:'mɔ:filin	耐热菌素
 termor	10	'tә:mә	n. 定期租户
 termotiocin	10	,tә:mә'tiәsin	(=thermothiocin)热硫菌素
-terms	2		n. 条件, 条款, 费用, 价钱, 关系, 地位, 交谊	[经] 条件
+terms	1		n. 条件, 条款, 费用, 价钱, 关系, 地位, 交谊	[经] 条件
 terms of reference	2		受权调查范围
 termwise	10	't\\\\:mwaiz	adv. &. adj.[数]逐项地(的)
 tern	7	tә:n	n. 三个一组, 燕鸥
@@ -3132,7 +3132,7 @@ ternion	10	'tә:niәn	[罕]三个一套, 三合一, 三人(事物或思想等)�
 ternitrate	10	tә'naitreit	三硝酸盐[酯]
 ternlet	10	'tә:nlit	小燕鸥
 ternovskite	10	tә'nɔ:fskait	青钠闪石
-terns	10	tə:nz	n. 三个一组, 燕鸥( tern的复数形式 )
+terns	7	tə:nz	n. 三个一组, 燕鸥( tern的复数形式 )	n. 三个一组, 燕鸥
 terone	10	'terәun	试钛灵
 teropterin	10	te'rɔptәrin	丁蝶翼素, 蝶呤氨苯甲酰三谷氨酸
 terotechnology	10	,terәtek'nɔlәdʒi	n. ( 设备) 维修工艺学
@@ -3165,7 +3165,7 @@ terrace	3	'terәs	n. 阶地, 梯田, 房屋之平顶, 阳台, 沿岸防地, 露�
 terrace house	3	ˈterəs haus	n. 一排房屋中的一座
 terraced	5		a. 阶地的；有平台的；沿斜坡建造的
 terrachlor	10	'terәklɔ:	五氯硝基苯
-terracing	8		[医] 多层缝术
+terracing	3		[医] 多层缝术
 terracotta	6	terә'kɔtә	n. 赤土, 赤陶器, 赤陶, 赤褐色, 一种带褐色的柑子
 terrain	4	'terein	n. 地带, 地区, 地形, 领域, 范围
 terral	10	'teræl	陆风
@@ -3177,7 +3177,7 @@ terrane	10	tә'rein	n. 岩层
 terraneous	10	te'reiniәs	a. 地上生长的, 陆生的
 terranera	10	'neәrә	(古代美术家用作颜料的)黑土
 terrapin	9	'terәpin	n. 水龟
-terrapins	10	ˈterəpɪnz	n. （北美的）淡水龟( terrapin的复数形式 )
+terrapins	9	ˈterəpɪnz	n. （北美的）淡水龟( terrapin的复数形式 )
 terraplane	10	'terә,plein	气垫车
 terraqueous	10	te'reikwiәs	a. 由水陆形成的, 水陆的
 terrarium	8	te'rєәriәm	n. 陆栖小动物饲养箱, 小植物裁培盒
@@ -3201,11 +3201,11 @@ terribleness	10	ˊterәblnis	n. 可怕
 terribly	4	'terәbli	adv. 可怕地, 甚为, 非常
 terricolous	10	tә'rikәlәs	a. 陆生的
 terrier	6	'teriә	n. 缉捕罪犯的人, 地籍册	[法] 地籍册
-terriers	10	ˈteri:əz	n. 小猎狗( terrier的复数形式 )
+terriers	6	ˈteri:əz	n. 小猎狗( terrier的复数形式 )	n. 缉捕罪犯的人, 地籍册	[法] 地籍册
 terrific	4	tә'rifik	a. 非常好的, 极端的, 可怕的
 terrifically	8	tә'rifikli	adv. 非常地, 极端地, 可怕地
 terrified	4	'terifaid	a. 受惊吓的；感到恐惧的
-terrifies	10	ˈterifaiz	v. 使恐怖, 使惊吓, 恐吓( terrify的第三人称单数 )
+terrifies	4	ˈterifaiz	v. 使恐怖, 使惊吓, 恐吓( terrify的第三人称单数 )
 terrify	4	'terifai	vt. 使恐惧, 恐吓
 terrifying	5	'tәrifaiiŋ	a. 令人恐惧的；骇人的；极大的
 terrifyingly	8		adv. 惊人地；令人害怕地
@@ -3221,9 +3221,9 @@ territorialism	10	.teri'tɒ:riәlizm	n. 地主阶级统治制, 犹太自治区�
 territoriality	8	,teri,tɔ:ri'æliti	[法] 领土权, 领土性质或状态
 territorialized	10	,terɪ'tɔːrɪəlaɪz	vt. 按地区分配；使成为领土
 territorially	9	,teri'tɔ:riəli	adv. 在领土方面
-territorials	10	ˌterɪˈtɔ:ri:əlz	n. （常大写）<英>地方自卫队士兵( territorial的复数形式 )
+territorials	4	ˌterɪˈtɔ:ri:əlz	n. （常大写）<英>地方自卫队士兵( territorial的复数形式 )
 territoried	10	'terɪt(ə)rɪ	n. 领土；领地；领海；版图；一片土地；地区；地带
-territories	10	ˈteritəriz	n. 领土( territory的名词复数 ); （某人负责的）地区; （个人、群体、动物等占据的）领域; 地盘
+territories	3	ˈteritəriz	n. 领土( territory的名词复数 ); （某人负责的）地区; （个人、群体、动物等占据的）领域; 地盘
 territory	3	'teritәri	n. 领土, 领地, 版图, 地区, 活动范围	[经] (推销员等的)推销区域
 terron	10	'terәn	草泥坯块
 terror	3	'terә	n. 恐怖, 可怕的人	[医] 惊吓, 惊悸
@@ -3234,10 +3234,10 @@ terrorist attack	3	ˈterərɪst əˈtæk	n. 恐怖袭击
 terrorist organization	3		恐怖组织
 terroristic	8	.terә'ristik	a. 恐怖主义的	[法] 恐怖行为的, 恐怖主义的
 terrorize	6	'terәraiz	vt. 使惊恐, 恐吓	vi. 实施恐怖统治
-terrorized	9	ˈterəˌraɪzd	v. 使恐怖( terrorize的过去式和过去分词 ); 使畏惧; 使用胁迫或暴力手段恐吓; 胁迫（某人做某事）
+terrorized	6	ˈterəˌraɪzd	v. 使恐怖( terrorize的过去式和过去分词 ); 使畏惧; 使用胁迫或暴力手段恐吓; 胁迫（某人做某事）
 terrorizer	10	'terәraizә	采取恐怖手段的人
-terrorizes	10	ˈterəˌraɪziz	v. 使恐怖( terrorize的第三人称单数 ); 使畏惧; 使用胁迫或暴力手段恐吓; 胁迫（某人做某事）
-terrorizing	10	ˈterəˌraɪzɪŋ	v. 使恐怖( terrorize的现在分词 ); 使畏惧; 使用胁迫或暴力手段恐吓; 胁迫（某人做某事）
+terrorizes	6	ˈterəˌraɪziz	v. 使恐怖( terrorize的第三人称单数 ); 使畏惧; 使用胁迫或暴力手段恐吓; 胁迫（某人做某事）
+terrorizing	6	ˈterəˌraɪzɪŋ	v. 使恐怖( terrorize的现在分词 ); 使畏惧; 使用胁迫或暴力手段恐吓; 胁迫（某人做某事）
 terrorless	10	'terəlɪs	a. 无恐惧的；免于恐惧的
 terry	3	'teri	n. 毛圈, 毛圈织物
 terry cloth	3	ˈteri klɔθ	n. （毛巾, 围巾等）两端的留有绒穗的物品
@@ -3246,14 +3246,14 @@ terrycloth	8	teraɪk'lɒθ	n. 毛巾布
 tersanctus	10	,tə:'sæŋktəs	n. = Sanctus
 terse	7	tә:s	a. 简洁的, 扼要的
 tersely	7	tɜ:slɪ	adv. 简洁地, 精练地
-terser	10	tɜ:sə	a. （说话、文笔等）精练的, 简洁的, 扼要的( terse的比较级 )
+terser	7	tɜ:sə	a. （说话、文笔等）精练的, 简洁的, 扼要的( terse的比较级 )
 tersulfate	10	,tә:'sʌlfeit	三硫酸盐
 tersulfide	10	tә:'sʌlfaid	三硫化物
 tertia	10	'tә:ʃiә	粗皮
 tertial	10	'tә:ʃәl	a. 第三列的(指鸟飞羽中最后一列的)
 tertian	10	'tә:ʃәn	a. 每三天发生一次的, 隔日的	n. 间日热
 tertianship	10	'tɜ:ʃənʃɪp	耶稣会教士在宣誓前的修戒期
-tertiaries	10	ˈtɜ:ʃi:ˌeri:z	n. (T-)<地>第三纪( tertiary的名词复数 ); 第三系; 三期梅毒病害; <宗>第三级教士
+tertiaries	5	ˈtɜ:ʃi:ˌeri:z	n. (T-)<地>第三纪( tertiary的名词复数 ); 第三系; 三期梅毒病害; <宗>第三级教士
 tertiary	5	'tә:ʃiәri	a. 第三的, 第三位的, 第三产业的	n. 第三修道会会员, 第三纪	第三的; 三代的(指无机盐)
 tertibrach	10	'tә:ti,bræk	三腕板
 tertio	10	'tә:ʃiәu	<拉>n.,adj.&adv.第三[字面意义：in the third place]
@@ -3267,7 +3267,7 @@ tervalent	10	tә:'veilәnt	a. 三价的
 terylene	9	'terili:n	n. 涤纶	[化] 涤纶
 terzet	10	't\\\\:tset,'teә-	<意>n.[音]三重唱,三重奏[字面意义： trio]
 terzetto	10	tә:t'setәu	<意>n.[音]三重唱,三重奏[字面意义：trio]
-tes	9		abbr. 热塑性弹性体, 苯乙烯类；苯乙烯热塑性弹性体；热能存贮（Thermal Energy Storage）
+tes	6		abbr. 热塑性弹性体, 苯乙烯类；苯乙烯热塑性弹性体；热能存贮（Thermal Energy Storage）
 tesco	5	teskəu	n. 特斯科（财富500强公司之一）
 tess	5	tes	n. 泰丝（女子名）
 tessa	5	'tesә	n. 泰萨(Tess的异体)(f.)
@@ -3319,7 +3319,7 @@ testalgia	10	tes'tældʒiә	睾丸痛
 testament	4	'testәmәnt	n. 遗嘱, <<圣约书>>	[法] 遗言, 遗嘱, 确实的证明
 testamental	10	-'mentәl	(根据)遗嘱的
 testamentary	8	.testә'mentәri	a. 遗嘱的, 据遗嘱的, 遗嘱中有的	[经] 遗嘱的, 遗嘱人的
-testaments	10	ˈtestəmənts	n. 遗嘱( testament的复数形式 ); 实际的证明
+testaments	4	ˈtestəmənts	n. 遗嘱( testament的复数形式 ); 实际的证明
 testamur	10	te'steimә	n. 考试及格证书	[法] 考试及格证
 testane	10	'testein	睾丸烷
 testate	10	'testeit	a. 留有遗嘱的	n. 留有遗嘱的死者, 立遗嘱之人
@@ -3328,29 +3328,29 @@ testatrix	10	te'steitriks	n. 立遗嘱的女人	[法] 女遗嘱人
 testbed	9		[计] 试验台
 testcross	10	'testkrɔs;-krɔ:s	n. 测交(一种使杂种子一代与隐性类型交配以测定杂种子一代遗传型的方法)
 teste	8		[法] 终结部分
-tested	7		a. 经过试验的, 经受过考验的, 经验定的, 检验无病的
+tested	1		a. 经过试验的, 经受过考验的, 经验定的, 检验无病的
 testee	10	te'sti:	n. 受试验者, 被试者, 应考人	[法] 测验对象, 接受测验者, 被试验者
 tester	5	'testә	n. 考试人, 做试验者, 试验装置, 天盖, 华盖	[化] 检验器; 试验仪器
-testers	10	ˈtestəz	n. 考试者( tester的复数形式 ); 试验装置; 检测器; 华盖
+testers	5	ˈtestəz	n. 考试者( tester的复数形式 ); 试验装置; 检测器; 华盖
 testibrachium	10	,testә'breikiәm	(=prepeduncle)小脑上脚, 小脑前脚
 testicle	6	'testikl	n. 睾丸	[医] 睾丸
 testicond	10	'testikәnd	睾丸未降的
 testicular	8	tes'tikjulә	a. 睾丸的, 睾丸状的	[医] 睾丸的
 testiculate	10	tes'tikjuleit	a. 睾丸状的, 双丸状的
-testified	10	ˈtestifaid	v. 作证, 证明( testify的过去式和过去分词 ); 证明, 证实; 炳炳凿凿
+testified	3	ˈtestifaid	v. 作证, 证明( testify的过去式和过去分词 ); 证明, 证实; 炳炳凿凿
 testifier	10	'testifɑiә(r)	n. 证人, 证明者
-testifies	10	ˈtestifaiz	v. 作证, 证明( testify的第三人称单数 ); 证明, 证实
+testifies	3	ˈtestifaiz	v. 作证, 证明( testify的第三人称单数 ); 证明, 证实
 testify	3	'testifai	v. 证明, 作证, 声明, 表明
-testifying	10	ˈtestifaiŋ	v. 作证, 证明( testify的现在分词 ); 证明, 证实
+testifying	3	ˈtestifaiŋ	v. 作证, 证明( testify的现在分词 ); 证明, 证实
 testily	8	'testili	adv. 易怒地, 暴躁地
 testimonial	6	,testi'mәunjәl, -niәl	n. 证明书, 介绍信, 奖品, 奖金, 奖状, 感谢信, 表扬信	a. (有关)证明书的, 鉴定书的, 表扬的, 褒奖的
-testimonials	10	ˌtestəˈməʊni:əlz	n. 推荐书( testimonial的复数形式 ); 证明书; 鉴定书; 表扬信
-testimonies	10	ˈtestiməniz	n. （法庭上证人的）证词( testimony的名词复数 ); 证明, 证据
+testimonials	6	ˌtestəˈməʊni:əlz	n. 推荐书( testimonial的复数形式 ); 证明书; 鉴定书; 表扬信
+testimonies	3	ˈtestiməniz	n. （法庭上证人的）证词( testimony的名词复数 ); 证明, 证据
 testimony	3	'testimәni	n. 证言, 证据, 声明	[医] 证据
 testiness	9	'testinis	n. 易怒, 暴躁
-testing	3	'testiŋ	n. 测试	a. 吃力的, 试验的
-testing ground	3	ˈtestiŋ ɡraund	试验场
-testing room	3	ˈtestiŋ ru:m	试验室
+testing	1	'testiŋ	n. 测试	a. 吃力的, 试验的
+testing ground	1	ˈtestiŋ ɡraund	试验场
+testing room	1	ˈtestiŋ ru:m	试验室
 testis	9	'testis	n. 睾丸	[医] 睾丸; 四迭体下丘
 testitis	10	tes'taitis	n. 睾丸炎	[医] 睾丸炎
 teston	10	'testən	n. 退斯通（一种英、法等国的古银币）
@@ -3398,9 +3398,9 @@ teth	10	teθ,tes,tet	n. 希伯来语的第九个字母(亦作tet)
 tethelin	10	'teθilin	垂体前叶激素
 tether	6	'teðә	n. 系绳, 系链, 界限, 范围	vt. 栓, 束缚, 限制
 tetherball	10	'teðәbɒ:l	n. 绳球
-tethered	8	ˈteðəd	v. 用绳子拴住（牲畜）( tether的过去式和过去分词 )
-tethering	10	ˈteðərɪŋ	v. 用绳子拴住（牲畜）( tether的现在分词 )
-tethers	10	ˈteðəz	n. （拴牲畜用的）系绳( tether的名词复数 ); 系链; （能力等的）限度; 范围	v. 用绳子拴住（牲畜）( tether的第三人称单数 )
+tethered	6	ˈteðəd	v. 用绳子拴住（牲畜）( tether的过去式和过去分词 )
+tethering	6	ˈteðərɪŋ	v. 用绳子拴住（牲畜）( tether的现在分词 )
+tethers	6	ˈteðəz	n. （拴牲畜用的）系绳( tether的名词复数 ); 系链; （能力等的）限度; 范围	v. 用绳子拴住（牲畜）( tether的第三人称单数 )
 tethyid	10	'teθiid	南瓜海鞘, 南瓜贝
 tetley	8		n. (Tetley)人名；(英)泰特利
 tetometamorphism	10	,tetәu,metә'mɔ:fizәm	异变态
@@ -3627,7 +3627,7 @@ text-to-speech	10	'teksttu'spi:tʃ	n. 语音合成；文字转语音；文字-�
 textbook	4	'tekstbuk	n. 教科书
 textbook-perfect	10	'tekstbuk'pə:fikt	adj. 似教科书那样完美的；无可挑剔的；准确无误的
 textbookish	10	'tekstbʊkɪʃ	a. 教科书式的, 呆板乏味的
-textbooks	10	'teksbʊks	n. 教科书, 课本( textbook的复数形式 )
+textbooks	4	'teksbʊks	n. 教科书, 课本( textbook的复数形式 )
 texter	10	ˈtekstə(r)	n. 拇指族。爱好发短信的人。
 textile	4	'tekstail	n. 纺织品, 纺织业	a. 织的, 纺织的
 textile fabric	4		纺织品
@@ -3644,9 +3644,9 @@ textually	9		[计] 正文处的
 textuary	10	'tekstjuәri	a. 原文的,文本的,正文的	n. =textualist
 textural	8	'tekstʃuәrәl	a. 组织上的, 构造上的	[医] 结构的, 构造的; 组织的
 texture	4	'tekstʃә	n. (织物的)密度, (材料等的)结构, 纹理	[化] 纹理
-textured	6		a. 有...样质地的
+textured	4		a. 有...样质地的
 textureless	10	'tekstʃәlis	a. 无明显结构的, 无定形的
-texturing	10	'tekstʃərɪŋ	织构化
+texturing	4	'tekstʃərɪŋ	织构化
 texturised	10	'tekstʃәraizd	组织化处理的
 texturize	10	'tekstʃәraiz	n. (织品的)质地, (木材, 岩石等的)纹理, (皮肤)肌理, (文艺作品)结构
 texturizer	10	'tekstʃәraizә	组织形成剂, 组织形成机
@@ -3769,21 +3769,21 @@ thank	1	θæŋk	n. 谢意, 感谢	vt. 谢谢, 感谢
 thank god	1		谢天谢地, 幸亏
 thank goodness	4		谢天谢地, 幸亏
 thank heaven	3		谢天谢地, 幸亏
-thank offering	3		感恩的供品
+thank offering	1		感恩的供品
 thank to	1		幸亏,由于
 thank you	1	θæŋk ju:	谢谢你
 thank-you	10	'θ,kjʊ	n. 谢谢, 感谢[亦作 thanks]	a. 感谢的
 thank-you-ma'am	10	'θæŋkjj,mæm	n. 坑坑洼洼, 路面横沟
-thanked	10	θæŋkt	v. 谢谢, 感谢( thank的过去式和过去分词 ); 责怪
+thanked	1	θæŋkt	v. 谢谢, 感谢( thank的过去式和过去分词 ); 责怪
 thankee	10	'θæŋki	interj. 谢谢
 thankful	5	'θæŋkfәl	a. 感谢的, 感激的, 欣慰的
 thankfully	5	'θæŋkfulli	adv. 感激地；感谢地
 thankfulness	9		n. 感激
-thanking	10	θæŋkɪŋ	v. 谢谢, 感谢( thank的现在分词 ); 责怪
+thanking	1	θæŋkɪŋ	v. 谢谢, 感谢( thank的现在分词 ); 责怪
 thankless	8	'θæŋklis	a. 不感谢的, 忘恩的, 不知感恩的
-thanks	2		n. 感谢, 谢意, 谢忱	interj. 谢谢, 谢谢你
-thanks a lot	2		多谢,非常感谢
-thanks to	2		由于
+thanks	1		n. 感谢, 谢意, 谢忱	interj. 谢谢, 谢谢你
+thanks a lot	1		多谢,非常感谢
+thanks to	1		由于
 thanksgiver	10	'θæŋks,^ivә(r)	n. 感谢者, 感恩者
 thanksgiving	4	'θæŋks.giviŋ	n. 感谢
 thanksgiving beard	4		感恩节假期期间不知不觉长出的胡茬
@@ -3793,7 +3793,7 @@ thankworthy	10	'θæŋkwә:ði	a. 应该感谢的, 值得感谢的
 thanky	10	'θæŋki	interj. 谢谢
 thankye	10	'θæŋkji	interj. 谢谢
 thankyou	9		n. 谢谢
-thankyous	10	ˈθæŋkju:z	n. 感激（的）, 致谢（的）( thankyou的复数形式 )
+thankyous	9	ˈθæŋkju:z	n. 感激（的）, 致谢（的）( thankyou的复数形式 )
 thar	10	ta:(r); ta:(r), tə:(r)	n. 塔尔（沙漠名, 位于南亚）
 tharfcake	10	'θɑ:fkeik	[英方]生面烙饼
 tharm	10	θɑ:m	n. 肠子, 腹
@@ -3802,7 +3802,7 @@ thasos	10	'θeisɔs,'θɑ:sɔ:s	萨索斯岛（希腊）; [地名] [希腊] 萨�
 that	1	ðæt	a. 那, 那个	conj. 以致, 因为	pron. 那	adv. 那么, 那样
 that many	1		那么多,同样多
 that much	1		那样多, 那些, 就那样多
-that said	5	ðæt sed	（引导让步说法）即便如此
+that said	1	ðæt sed	（引导让步说法）即便如此
 that way	1		那样,那边走,用那种方法
 that will do	1		够了;行
 that's	5	ðæts	(=that is)说得更精确些, 简而言之
@@ -3812,9 +3812,9 @@ thatched	6		a. 茅草盖的
 thatcher	3		n. 盖屋顶者
 thatcherism	7	'θætʃərizəm	n. 撒切尔主义
 thatcherite	7	'θætʃәrait	n. (英国首相)撒切尔夫人的支持者	a. 撒切尔夫人(或主义)的
-thatchers	10	ˈθætʃəz	n. 茅屋匠( thatcher的复数形式 )
-thatches	10	θætʃiz	n. （稻草、芦苇等盖的）茅草屋顶( thatch的复数形式 ); 乱蓬蓬的头发, 又脏又乱的头发
-thatching	10	'θætʃiŋ	n. 盖屋顶, 盖屋顶的材料
+thatchers	3	ˈθætʃəz	n. 茅屋匠( thatcher的复数形式 )	n. 盖屋顶者
+thatches	7	θætʃiz	n. （稻草、芦苇等盖的）茅草屋顶( thatch的复数形式 ); 乱蓬蓬的头发, 又脏又乱的头发
+thatching	7	'θætʃiŋ	n. 盖屋顶, 盖屋顶的材料
 thaumasite	10	'θɔ:mә,sait	硅灰石膏(风硬石)
 thaumatology	10	,θɔ:mә'tɔlәdʒi	n. 奇迹学, 奇迹论
 thaumatrope	10	'θɒ:mәtrәup	n. 幻影转盘, 西洋镜
@@ -3824,18 +3824,18 @@ thaumaturgics	10	,θɔːmə'tɜːdʒɪk	a. 奇迹的；魔术的；奇术的；�
 thaumaturgist	10	'θɔ:mәt\\\\:dʒist,,θɔ:mә't\\\\:-	n. 演奇术者, 魔术师
 thaumaturgy	10	'θɔ:mәtә:dʒi	n. 奇术, 魔术
 thaw	5	θɒ:	n. 融解, 融化, 解冻时期	vt. 使融解, 使缓和	vi. 融化, 解冻
-thawed	8	θɔ:d	v. （气候）解冻( thaw的过去式和过去分词 ); （态度、感情等）缓和; （冰、雪及冷冻食物）溶化; 软化
-thawing	9	'θɔ:iŋ	[化] 融化
+thawed	5	θɔ:d	v. （气候）解冻( thaw的过去式和过去分词 ); （态度、感情等）缓和; （冰、雪及冷冻食物）溶化; 软化
+thawing	5	'θɔ:iŋ	[化] 融化
 thawless	10	'θɔ:lis	a. 不融化的, 永不融化的
-thaws	10	θɔ:z	n. （足以解冻的）暖和天气( thaw的名词复数 ); （敌对国家之间）关系缓和	v. （气候）解冻( thaw的第三人称单数 ); （态度、感情等）缓和; （冰、雪及冷冻食物）溶化; 软化
+thaws	5	θɔ:z	n. （足以解冻的）暖和天气( thaw的名词复数 ); （敌对国家之间）关系缓和	v. （气候）解冻( thaw的第三人称单数 ); （态度、感情等）缓和; （冰、雪及冷冻食物）溶化; 软化
 thawy	10	'θɒ:i	a. 解冻的, 融化的
 the	1	ðә	art. 那
-the abandoned character	4		自暴自弃者,不可救药的人,无赖
+the abandoned character	3		自暴自弃者,不可救药的人,无赖
 the above	1		以上所述
 the academic year	2		学年
-the accused	4		被告
+the accused	2		被告
 the administration	1		行政部门;政府
-the aged	3		年老者,老人
+the aged	1		年老者,老人
 the americas	4		n. 美洲
 the arctic circle	4		n. 北极圈
 the arctic ocean	4		n. 北冰洋
@@ -3858,7 +3858,7 @@ the broad way	2		n. 作乐之路,宽路
 the brown touch	2		厄运缠身；碰什么事都变糟（戏称）
 the bulk of	3		大半,大多数,大部分
 the business end	1		n. 使用的一头,锐利的一头
-the chosen people	4		上帝的特选子民
+the chosen people	1		上帝的特选子民
 the civil administration	2		民政部门
 the clean potato	3		恰如其分的例子,合适的事物
 the clock round	3		连续一整天, 连续一昼夜
@@ -3940,8 +3940,8 @@ the little bear	2		小熊座
 the living theatre	2		舞台剧
 the long robe	4		法官服
 the lot	1		全部,全体
-the lower region	3		阴间,冥界,地狱;地下室
-the lower world	3		地狱
+the lower region	1		阴间,冥界,地狱;地下室
+the lower world	1		地狱
 the lump	4		转包工,临时工
 the main chance	1		好机会
 the majority of	1		大多数...
@@ -3950,7 +3950,7 @@ the marine corps	4		美国海军陆战队
 the matter	1	ðə ˈmætə	有问题, 有毛病
 the mighty ocean	4		汪洋大海
 the milky way	5		n. 银河
-the missing link	3		完整事物中缺少的一个环节
+the missing link	2		完整事物中缺少的一个环节
 the moment	1	ðə ˈməʊmənt	一…就; 此刻，那时
 the more	1		越发, 更
 the most high	1		n. 上帝
@@ -4011,7 +4011,7 @@ the secondary affection	4		n. 继发病
 the secular bird	4		不死鸟,凤凰
 the self way	3		用同样的方法
 the senior service	2		海军
-the setting sun	2		落日,夕阳
+the setting sun	1		落日,夕阳
 the seventh heaven	4		n. 七重天,极乐
 the shit	3		最棒的人或事；极好的（俚）
 the silent majority	3		不公开表态的多数人
@@ -4041,7 +4041,7 @@ the tunnel vision	3		狭隘的视野,坐井观天
 the ultimate ratio	3		最后的手段,最后的争论
 the unemployed	3	ðə ˌʌnemˈplɔɪd	失业者（集体）
 the union jack	2		n. 英国国旗
-the united states	2		美国, 美利坚合众国
+the united states	1		美国, 美利坚合众国
 the upper chamber	3		上议院
 the upper hand	2		优势
 the upper region	2		天国,天堂,上界
@@ -4082,9 +4082,9 @@ theaters	10	ˈθiətəz	n. 剧场( theater的复数形式 ); 戏剧界; 戏剧�
 theatre	2		n. 戏院, 电影院, 剧场, 全体观众, 戏剧, 戏剧效果, 阶梯式讲堂, 场所
 theatre of operation	2		战区,战场
 theatregoer	9	'θiәtә.gәuә	n. 看戏常客
-theatregoers	10	θɪətə'ɡəʊəz	爱看戏的人
+theatregoers	9	θɪətə'ɡəʊəz	爱看戏的人
 theatregoing	10	'θiәtә.gәuiŋ	n. 看戏
-theatres	10	ˈθiətəz	n. 戏剧( theatre的复数形式 ); 戏院; 手术室; 阶梯教室
+theatres	2	ˈθiətəz	n. 戏剧( theatre的复数形式 ); 戏院; 手术室; 阶梯教室
 theatric	10	θi'ætrik,θi:-	a. 剧场的, 戏剧的
 theatrical	5	θi'ætrikl	a. 剧场的, 夸张的, 戏剧性的	n. 戏剧演出
 theatrical performance	5	θiˈætrɪkəl pɚˈfɔrməns	文艺表演
@@ -4092,7 +4092,7 @@ theatricalism	10	θi'ætrikəlizəm,θi:-	n. 舞台作风, 夸耀作风
 theatricality	8	θi.ætri'kælәti	n. 戏剧风格, 不自然
 theatricalize	10	θi'ætriklaiz	vt. 改编为戏剧, 使具戏剧性, 使戏剧化
 theatrically	7	θɪ'ætrɪklɪ	adv. 戏剧化地
-theatricals	10	θiˈætrɪklz	n. （业余性的）戏剧演出, 舞台表演艺术; 职业演员; 戏剧的( theatrical的名词复数 ); 剧场的; 炫耀的; 戏
+theatricals	5	θiˈætrɪklz	n. （业余性的）戏剧演出, 舞台表演艺术; 职业演员; 戏剧的( theatrical的名词复数 ); 剧场的; 炫耀的; 戏
 theatrician	10	,θiә'triʃən, ,θi:ә-	n. 戏剧专家,戏剧艺术技巧熟练的人
 theatrics	7	θi'ætriks	n. 戏剧演出, 舞台效果
 theatromania	10	θi,ætrә'meiniә,-njә,θi:-	n. 观剧狂,过度爱好看戏
@@ -4121,7 +4121,7 @@ thee	5	ði:	pron. 你
 theelol	10	'θi:lɔ:l, -lәul	(=estriol)[废][医]雌三醇, 16,17-二羟甾酚
 theft	3	θeft	n. 盗窃, 失窃, 盗窃罪, 赃物	[法] 盗窃行为, 偷窃, 失窃
 theftproof	10	'θeftpru:f	a. 防盗的
-thefts	10	θefts	n. 偷盗( theft的复数形式 ); 偷窃; 盗窃之物; 失窃案例
+thefts	3	θefts	n. 偷盗( theft的复数形式 ); 偷窃; 盗窃之物; 失窃案例
 theftuous	10	'θeftʃuәs	a. 有偷窃习惯的, 象窃贼的, 偷偷摸摸的
 thegn	10	θein	n. [英史]大乡绅, 领主
 thegnly	10	'θeinli	a. 【英国历史】大乡绅的；适合于大乡绅的；(苏格兰)受封采邑的领主的；受封为男爵的酋长的
@@ -4159,7 +4159,7 @@ them	1	ðem	pron. 他们, 她们, 它们
 thema	10	'θi:mә	n. 拜占庭帝国的行政区
 thematic	5	θi:'mætik	a. 题目的, 主题的, 主旋律的
 thematically	7		adv. 主题上；主题方面
-thematics	8	θɪ'mætɪk	a. 主题的, 主旋律的；题目的；语干的
+thematics	5	θɪ'mætɪk	a. 主题的, 主旋律的；题目的；语干的
 thematization	10	,θi:mətai'zeiʃən	n. 主题化
 thematize	10	'θi:mətaiz	vt. 【语音学】变换…为句子主位
 theme	2	θi:m	n. 主题, 话题, 题目
@@ -4188,7 +4188,7 @@ theobald	9	'θiәbɔ:ld	西奥博尔德(男子名)
 theocalcin	10	,θi:ә'kælsin	利尿素钙, 水杨酸钙可可(豆)碱
 theocentric	9	,θiә'sentrik	a. [宗]以上帝为中心的
 theocentrism	10	,θi:ə'sentrizəm	n. theocentric的变形
-theocracies	10	θi:ˈɔkrəsi:z	n. 神权政治（国家）( theocracy的复数形式 )
+theocracies	7	θi:ˈɔkrəsi:z	n. 神权政治（国家）( theocracy的复数形式 )
 theocracy	7	θi'ɒkrәsi	n. 神权政治, 神权国
 theocrasy	10	θi'ɒkrәsi	n. 诸神混合崇拜, 神人融合
 theocrat	9	'θi:әkræt	n. 神权政治家, 神政主义者
@@ -4197,7 +4197,7 @@ theodicean	10	θi,ɔdi'si:әn	n. [宗]神正论者
 theodicy	9	θi'ɒdisi	n. 神正论
 theodidact	10	'θi:әdaidækt, -di-,'θiә-	a. & n.由上帝教授的(人)
 theodolite	9	θi'ɒdәlait	n. 经纬仪
-theodolites	10	θɪ'ɒdəlaɪt	n. 经纬仪
+theodolites	9	θɪ'ɒdəlaɪt	n. 经纬仪
 theodolitic	10	θi,ɔdə'litik	a. theodolite的变形
 theodor	8		n. (Theodor)人名；(德、罗、丹、挪、荷、捷、瑞典)特奥多尔；(英)西奥多
 theodora	6		n. 西奥多拉（女子名）；狄奥多拉（508年到548年拜占庭帝国皇后, 查世丁尼一世皇帝之妻）
@@ -4213,12 +4213,12 @@ theolog	10	'θiәlɔ^	n. 神学学生, 神学家
 theologaster	10	θi'ɔlә^æstә(r)	n. 浅薄的神学家,假神学家
 theologer	10	[美国口语] 'θi:əlɔɡ; 'θiə-; -lɔ:ɡ	n. (即将担任神职的)神学院学生；神学家
 theologian	4	.θi:ә'lәudʒәn	n. 神学者
-theologians	10	θiəˈləudʒənz	n. 神学家, 宗教研究家( theologian的复数形式 )
+theologians	4	θiəˈləudʒənz	n. 神学家, 宗教研究家( theologian的复数形式 )
 theologic	10	θiəˈlɔdʒik	a. 神学（上）的, 研究神学的
 theological	4	θiә'lɔdʒikәl	a. 神学上的
 theologically	7	ˌθi:ə'lɒdʒɪklɪ	adv. 神学地, 神学上地
 theologics	10	,θi:ə'lɔdʒik; ,θiə-	a. 神学的；神学上的；神学性质的；即将担任神职的
-theologies	10	θi:ˈɔlədʒi:z	n. 神学( theology的名词复数 ); 宗教研究; 宗教理论; （某种）宗教信仰
+theologies	3	θi:ˈɔlədʒi:z	n. 神学( theology的名词复数 ); 宗教研究; 宗教理论; （某种）宗教信仰
 theologise	10	θi'ɔlәdʒaiz	v. <主英>=theologize
 theologist	10	θi'ɔlәdʒist	n. 神学家
 theologists	10	θiˈɔlədʒists	n. 神学家( theologist的名词复数 )
@@ -4250,23 +4250,23 @@ theorbo	10	θi'ɔ:bәu	n. 琵琶的一种
 theorem	5	'θiәrәm	n. 定理, 原理	[化] 定理
 theorematic	10	.θiәrә'mætik	a. 定理的
 theorematical	10	,θiərə'mætikəl; ,θi:ə-	a. theorem的变形
-theorems	10	ˈθi:ərəmz	n. （尤指数学）定理( theorem的复数形式 ); 命题; 原理; 原则
+theorems	5	ˈθi:ərəmz	n. （尤指数学）定理( theorem的复数形式 ); 命题; 原理; 原则
 theoretic	9	.θi:ә'retik	a. 理论上的, 好理论的
 theoretical	3	θiә'retikәl	a. 理论的, 理论上的, 假设的, 推理的	[计] 理论的
 theoretical linguistics	4		理论语言学
 theoretically	5	.θi:ә'retikli	adv. 理论上, 理论地
 theoretician	7	.θiәri'tiʃәn	n. 理论家
-theoreticians	10	θɪərətɪʃzn	n. 精通于理论的人, 理论家( theoretician的复数形式 )
+theoreticians	7	θɪərətɪʃzn	n. 精通于理论的人, 理论家( theoretician的复数形式 )
 theoreticism	10	,θiə'rɛtɪsɪzəm	n. 理论主义
 theoretics	10	θiә'retiks	n. 理论
 theorise	7	'θiәraiz, 'θi:ә-	vi. 建立理论, 讲理论, 推理
-theorising	9	'θiəraiz, 'θi:ə-	vi. 建立理论	vt. 使理论化
+theorising	7	'θiəraiz, 'θi:ə-	vi. 建立理论	vt. 使理论化
 theorist	4	'θi:әrist	n. 理论家, 理论工作者
-theorists	10	ˈθiərists	n. 理论家( theorist的复数形式 )
+theorists	4	ˈθiərists	n. 理论家( theorist的复数形式 )	n. 理论家, 理论工作者
 theorization	8	.θiәrai'zeiʃәn	n. 理论化
 theorize	5	'θiәraiz	vi. 建立理论, 讲理论, 推理
-theorized	9	ˈθi:əˌraɪzd	v. 创建理论, 建立学说, 推理( theorize的过去式和过去分词 )
-theorizes	10	ˈθi:əˌraɪziz	v. 创建理论, 建立学说, 推理( theorize的第三人称单数 )
+theorized	5	ˈθi:əˌraɪzd	v. 创建理论, 建立学说, 推理( theorize的过去式和过去分词 )
+theorizes	5	ˈθi:əˌraɪziz	v. 创建理论, 建立学说, 推理( theorize的第三人称单数 )
 theorizing	7	ˈθi:əˌraɪzɪŋ	v. 创建理论, 建立学说, 推理( theorize的现在分词 )
 theory	1	'θiәri	n. 理论, 学说, 原理, 意见, 推测	[化] 理论
 theory of gravity	3		引力论
@@ -4292,10 +4292,10 @@ therapeutically	8	,θerə'pju:tikli	[医]adv.在治疗上
 therapeutics	8	.θerә'pju:tiks	n. 治疗学	[医] 治疗学; 疗法, 治疗
 therapeutist	10	.θerә'pju:tist	n. 治疗专家, 临床医学家	[医] 治疗学家
 therapia	10	θerә'pi:ә	疗法, 治疗
-therapies	10	ˈθerəpiz	n. 疗法( therapy的复数形式 )
+therapies	3	ˈθerəpiz	n. 疗法( therapy的复数形式 )	n. 治疗	[医] 疗法, 治疗
 therapin	10	'θerәpin	治疗酸甘油酯, 十八碳四烯酸甘油酯
 therapist	3	'θerәpist	n. 治疗学家	[医] 治疗学家
-therapists	10	ˈθerəpɪsts	n. 治疗专家, 特定疗法技师( therapist的复数形式 )
+therapists	3	ˈθerəpɪsts	n. 治疗专家, 特定疗法技师( therapist的复数形式 )
 theraplix	10	'θerәpliks	乙酰氧基苯甲酸钠与碳酸氢钠混合物
 therapsid	10	θi'ræpsid	[古生] n.兽孔目爬行动物	a. 兽孔目的
 therapy	3	'θerәpi	n. 治疗	[医] 疗法, 治疗
@@ -4362,7 +4362,7 @@ thermalization	10	,θә:mәlai'zeiʃәn	热化, 热能化
 thermalloy	10	'θә:mәlɔi	n. 热合金
 thermally	8	'θɜ:məlɪ	热地
 thermalox	10	'θә:mәlɔks	氧化铍陶瓷
-thermals	8	'θә:mәlz	热裂法炭黑
+thermals	5	'θә:mәlz	热裂法炭黑
 thermanalgesia	10	,θә:mænæl'dʒi:ziә	热性痛觉缺失
 thermantidote	10	θә:m'æntidәut	n. 轮状冷风机	[医] 冷风扇
 thermate	10	'θә:meit	n. 混合燃烧剂(燃烧弹及榴弹中所用由铝热剂等制成的混合剂)
@@ -4453,7 +4453,7 @@ thermometabolism	10	,θә:mәume'tæbәlizәm	热代谢作用
 thermometal	10	,θәmәu'metl	双金属片(受热时由于金属的膨胀系数不同而弯曲, 用于测量温度及其控制)
 thermometallurgy	10	,θә:mәume'tælәdʒi	火法(高温)冶金
 thermometer	5	θә'mɒmitә	n. 温度计, 体温计	[化] 温度计
-thermometers	10	θəˈmɔmitəz	n. 温度计, 体温表( thermometer的复数形式 )
+thermometers	5	θəˈmɔmitəz	n. 温度计, 体温表( thermometer的复数形式 )
 thermometre	10	θә'mɔmitә	(=[美]thermometer)寒暑表, 温度计, 体温表, 量热计
 thermometric	10	.θә:mәu'metrik	a. 温度计的	[化] 测温的
 thermometrical	10	,θә:mә'metrikәl	a. 温度计的, 寒暑表的
@@ -4490,7 +4490,7 @@ thermophyte	10	'θә:mә,fait	耐热植物, 喜温植物
 thermopile	10	'θә:mәpail	n. 温差电堆, 热电堆	[化] 温差电堆; 热电堆
 thermoplast	10	'θә:mәuplɑ:st	热塑(性)塑料, 热塑性
 thermoplastic	8	.θә:mәu'plæstik	a. 热塑性的	n. 热塑塑料
-thermoplastics	10	,θә:mә'plæstiks	热塑性塑料
+thermoplastics	8	,θә:mә'plæstiks	热塑性塑料
 thermopolymer	10	,θә:mәu'pɔlimә	热聚合物
 thermopositive	10	,θә:mәu'pɔzitiv	放热 的
 thermopotential	10	,θә:mәupәu'tenʃiәl	热力势
@@ -4531,7 +4531,7 @@ thermostated	10	'θɜːməstæt	n. 恒温器；自动调温器	vt. 为…配备�
 thermostatic	9	.θә:mәu'stætik	a. 趋温性的, 体温调节的
 thermostatically	9	ˌθɜːmə'stætɪkli	adv. 恒温地；自动调节温度地
 thermostatics	10	,θә:mә'stætiks	n. 静热力学	[化] 经典热力学
-thermostats	10	ˈθɜ:məˌstæts	n. 恒温（调节）器( thermostat的复数形式 )
+thermostats	6	ˈθɜ:məˌstæts	n. 恒温（调节）器( thermostat的复数形式 )
 thermoswitch	10	'θә:mәuswitʃ	热电偶继电器温度调节器
 thermosyphon	10	'θә:mәu,saifɔn	热虹吸(器)
 thermotactic	10	,θә:mәu'tæktik	趋温的, 向热的
@@ -4578,11 +4578,11 @@ thesiger	9		n. (Thesiger)人名；(英)塞西杰
 thesis	3	'θi:sis	n. 论题, 论文
 thesp	10	θesp	n. <口>=Thespian
 thespian	8	'θespiәn	a. 悲剧的, 戏剧的, 悲剧性的	n. 演员, 悲剧演员
-thespians	10	ˈθespi:ənz	n. 演员( thespian的复数形式 ); 悲剧演员
+thespians	8	ˈθespi:ənz	n. 演员( thespian的复数形式 ); 悲剧演员
 thessalian	10	,θeisə'liən; θə'seil-	a. 塞萨利(Thessaly) 的；塞萨利人的	n. 塞萨利人
 thessaly	8	'θesәli	塞萨利[希腊东部一地区](构成一行政区)
 theta	7	'θeitә	n. 希腊字母的第八字
-thetas	10	'θiːtə	n. 希蜡字母的第八字；时间递耗值
+thetas	7	'θiːtə	n. 希蜡字母的第八字；时间递耗值
 thetford	8	'θetfәd	ware [总称]塞特福特陶器
 thetic	10	'θetik	a. 武断的；独断的；扬音节开始的
 thetis	10	'θetis, 'θi:-	n. [希腊神话]西蒂斯（海神Nereus的女儿）
@@ -4648,15 +4648,15 @@ thick-skulled	10	'θik'skʌld	a. 迟钝的
 thick-wall	10	'θɪkw'ɔ:l	厚壁，厚壁的
 thick-witted	10	'θik'witid	a. 头脑迟钝的
 thicken	5	'θikәn	vi. 变浓, 变厚, 变得模糊, 变为复杂	vt. 使变厚, 加强, 使模糊
-thickened	8	'θɪkənd	v. （使）变厚（或粗、浓、密）, 使更厚（或更密、更浓、更粗）( thicken的过去式和过去分词 ); 使（话等）不清晰
+thickened	5	'θɪkənd	v. （使）变厚（或粗、浓、密）, 使更厚（或更密、更浓、更粗）( thicken的过去式和过去分词 ); 使（话等）不清晰
 thickener	8	'θikәnә	n. 增稠器, 增稠剂	[化] 浓缩机; 纸浆浓缩机; 增稠剂; 增稠器
-thickeners	10	'θɪkənərz	n. 增稠剂; 稠化, 增浓过程( thickener的复数形式 )
-thickening	8	'θikәniŋ	n. 增厚, 变厚, 增稠剂	[化] 加厚
-thickens	10	ˈθɪkənz	v. （使）变厚（或粗、浓、密）, 使更厚（或更密、更浓、更粗）( thicken的第三人称单数 ); 使（话等）不清晰
-thicker	10	θɪkə	n. 稠化剂, 增稠剂	a. 厚的；粗的；粘稠的
+thickeners	8	'θɪkənərz	n. 增稠剂; 稠化, 增浓过程( thickener的复数形式 )
+thickening	5	'θikәniŋ	n. 增厚, 变厚, 增稠剂	[化] 加厚
+thickens	5	ˈθɪkənz	v. （使）变厚（或粗、浓、密）, 使更厚（或更密、更浓、更粗）( thicken的第三人称单数 ); 使（话等）不清晰
+thicker	2	θɪkə	n. 稠化剂, 增稠剂	a. 厚的；粗的；粘稠的
 thicket	6	'θikit	n. 丛林, 草丛
 thicketed	10	'θikitid	a. 灌木丛密布的；密集的[亦作 thickety]
-thickets	10	ˈθɪkɪts	n. 灌木丛( thicket的复数形式 ); 丛状物
+thickets	6	ˈθɪkɪts	n. 灌木丛( thicket的复数形式 ); 丛状物
 thickety	10	'θikiti	n. 灌木丛
 thickhead	10	'θikhed	n. 笨人, 呆子
 thickheaded	10	'θik'hedid	a. 笨的, 愚蠢的
@@ -4665,7 +4665,7 @@ thickleaf	10	'θikli:f	n. 青锁龙属植物
 thickly	5		adv. 厚地；浓地
 thickness	4	'θiknis	n. 厚度, 密度, 愚钝, 含混不清	[医] 厚度
 thicknesser	10	'θiknizә	划线盘
-thicknesses	10	ˈθɪknɪsiz	n. 层( thickness的复数形式 ); 浓度; 厚（度）; 最厚的部分
+thicknesses	4	ˈθɪknɪsiz	n. 层( thickness的复数形式 ); 浓度; 厚（度）; 最厚的部分
 thicko	10	'θikәj	n. <口>傻瓜,笨蛋
 thickol	10	'θikɔl	聚硫橡胶(商业名称)
 thickset	9	'θik'set	a. 粗壮的, 繁茂的	n. 丛林, 密篱, 厚斜纹布
@@ -4677,10 +4677,10 @@ thienyl	10	'θaiә,nil	噻吩基
 thienylalanine	10	,θaieni'lælәni:n	噻吩丙氨酸
 thierry	8		n. 蒂埃里（男子名）
 thieve	9	θi:v	vt. 偷, 行窃	vi. 做贼
-thieved	10	θi:vd	v. 偷( thieve的过去式和过去分词 )
+thieved	9	θi:vd	v. 偷( thieve的过去式和过去分词 )	vt. 偷, 行窃	vi. 做贼
 thieveless	10	'θi:vlis	无效的, 无目的的
 thievery	8	'θi:vәri	n. 偷窃, 赃物	[法] 偷窃行为, 被窃之物, 偷窃事件
-thieves	10	θi:vz	pl. 小偷
+thieves	3	θi:vz	pl. 小偷
 thieving	8	ˈθi:vɪŋ	n. <正>偷窃, 行窃	v. 偷( thieve的现在分词 )
 thievish	10	'θi:viʃ	a. 有偷窃癖的, 偷窃成性的, 偷偷摸摸的	[法] 如窃盗的, 有窃盗习惯的, 像贼的
 thievishly	10	'θi:vɪʃlɪ	adv. 偷窃成性地, 鬼鬼祟祟地
@@ -4694,7 +4694,7 @@ thigh-length	10	'θaileŋkθ	adj. （衣服、袜子、靴子等）长及大腿�
 thigh-slapper	10	'θai,slæpə	n. [口语]令人拍腿捧腹的笑话
 thighbone	9	'θaibәun	n. 大腿骨, 股骨
 thighed	10	θaɪd	a. thigh的变形；有臀的
-thighs	10	θaiz	n. 股, 大腿( thigh的复数形式 ); 食用的鸡（等的）腿
+thighs	4	θaiz	n. 股, 大腿( thigh的复数形式 ); 食用的鸡（等的）腿
 thigmesthesia	10	'θi^mes'θi:zjә	触觉
 thigmomorphosis	10	'θi^mә'mɔ:fәsis	接触膨大(现象)
 thigmonasty	10	,θi^mә'næsti	感触性
@@ -4709,7 +4709,7 @@ thimbleflower	10	'θimbl,flauә	针箍花, 麦枯草, 毛地黄, 吉莉草
 thimbleful	9	'θimblful	n. 极少量
 thimblefuls	10	ˈθimblfulz	n. （酒等的）极少量( thimbleful的名词复数 )
 thimblerig	10	'θimblrig	n. 藏豆赌博戏	vi. 玩藏豆赌博戏骗钱, 欺骗
-thimbles	10	'θɪmblz	n. （缝纫用的）顶针( thimble的复数形式 ); 针箍; 套筒; 套管
+thimbles	7	'θɪmblz	n. （缝纫用的）顶针( thimble的复数形式 ); 针箍; 套筒; 套管
 thimbleweed	10	'θimbl'wi:d	银莲花属植物, 木本银莲花属
 thimblewit	10	'θimblwit	n. <主美>笨伯
 thimerosal	9	θai'merәsæl	n. 硫汞撒	[医] 硫汞撒, 乙汞硫代水杨酸钠
@@ -4729,7 +4729,7 @@ thingamabob	10	'θiŋәmibɔb	n. <口>(用以指某人或某事)某人, 某件�
 thingamabobs	10	'θɪŋəməbɒb	n. 某人；某东西（对不知名或暂时忘记名字的人或事物的代称, 等于thingumabob）
 thingamajig	9	'θiŋәmidʒi^	n. 装置, 小机件, 某人, 某物件, 某东西
 thingamy	10	'θiŋәmi	n. 某人, 某东西
-thingies	10	ˈθiŋiz	n. 物（体）的, 物质的, 实际的( thingy的复数形式 )
+thingies	7	ˈθiŋiz	n. 物（体）的, 物质的, 实际的( thingy的复数形式 )
 thingification	10	,θiŋifi'keiʃәn	n. 具体化
 thingumajig	10	'θiŋәmidʒi^	n. 装置, 小机件, 某人, 某物件, 某东西
 thingumbob	10	'θiŋәmbɔb	n. 装置, 小机件, 某人, 某物件, 某东西
@@ -4751,7 +4751,7 @@ think much of	1		认为...很不错
 think nothing of	1		把...看得很平常
 think of	1		考虑, 关心, 想起, 记起, 想像, 有...的看法
 think of as	1		把...看作
-think of doing	4		有...的看法, 对...有某种看法, 考虑...是否适合...
+think of doing	1		有...的看法, 对...有某种看法, 考虑...是否适合...
 think of for	1		考虑...合适于...
 think on	1		考虑
 think oneself silly	5		想得傻了
@@ -4771,25 +4771,25 @@ think well of	1		非常看重,尊重,钦佩
 think with	1		和…意见一致
 think-tank	7	'θɪŋkt'æŋk	n. 智囊团
 think-tanker	10	'θiŋk'tæŋkə	n. 智囊班子(或智囊机构)的成员, 智囊团成员[亦作 think tanker]
-think-tanks	10	'θɪŋkt'æŋks	n. 智囊团( think-tank的复数形式 )
+think-tanks	7	'θɪŋkt'æŋks	n. 智囊团( think-tank的复数形式 )
 thinkable	8	'θiŋkәbl	a. 能想到的, 可相信的
 thinker	4	'θiŋkә	n. 思想者, 思想家
-thinkers	10	'θɪŋkəz	n. 思想家( thinker的复数形式 ); 思考者
-thinking	2	'θiŋkiŋ	n. 思考, 思想	a. 思考的, 有理性的
+thinkers	4	'θɪŋkəz	n. 思想家( thinker的复数形式 ); 思考者
+thinking	1	'θiŋkiŋ	n. 思考, 思想	a. 思考的, 有理性的
 thinking cap	3		思考, 思考状态
-thinking part	2		没有台词的角色
+thinking part	1		没有台词的角色
 thinkings	10	'θɪŋkɪŋz	n. 思考（thinking的复数形式）
-thinks	10	θiŋks	v. 想( think的第三人称单数 ); 思索; 以为; 认为
+thinks	1	θiŋks	v. 想( think的第三人称单数 ); 思索; 以为; 认为
 thinkso	10	'θiŋksәu	[口]单纯的初步意见, [蔑]无人支持的意见
 thinly	5	'θinli	adv. 薄, 细, 瘦
-thinned	9	θind	v. （使）变稀薄, （使）变稀少, （使）变细( thin的过去式和过去分词 )
-thinner	9	'θinә	n. 稀释剂	[化] 稀释剂
+thinned	2	θind	v. （使）变稀薄, （使）变稀少, （使）变细( thin的过去式和过去分词 )
+thinner	2	'θinә	n. 稀释剂	[化] 稀释剂
 thinness	7	'θinis	n. 薄, 细, 瘦	[医] 薄, 弱
-thinnest	10	'θɪnɪst	a. 薄的, 瘦的
-thinning	7	'θiniŋ	[机] 钻刃磨薄
+thinnest	2	'θɪnɪst	a. 薄的, 瘦的
+thinning	2	'θiniŋ	[机] 钻刃磨薄
 thinnish	9	'θiniʃ	a. 稍薄的, 有点细的, 有点瘦的
 thinophilus	10	,θinә'filәs	适砂丘的, 喜砂丘的
-thins	10	θinz	v. （使）变稀薄, （使）变稀少, （使）变细( thin的第三人称单数 )
+thins	2	θinz	v. （使）变稀薄, （使）变稀少, （使）变细( thin的第三人称单数 )
 thioacetal	10	,θaiәu'æsitæl	硫缩醛
 thioacetate	10	,θaiәu'æsiteit	硫代乙酸盐[酯]
 thioacetyl	10	,θaiәu'æsitil	硫代乙酰
@@ -4933,11 +4933,11 @@ thirlage	10	'θә:lidʒ	封建时代佃农必须在某家碾谷厂碾谷的规�
 thirled	10	θə:l	vt. 钻孔；穿孔；开掘联络巷道	vi. 穿孔；刺穿	n. 孔
 thirling	10	'θɜ:lɪŋ	掏槽落煤法
 thirst	5	θә:st	n. 口渴, 渴望	vi. 口渴, 渴望
-thirsted	10	θə:stid	v. （口）渴( thirst的过去式和过去分词 ); 渴感; 长期的干渴; 渴望
-thirstier	10	ˈθə:stiə	a. 口渴的( thirsty的比较级 ); 渴望[求]…的; （植物、田地等） 干旱的; 缺水的
+thirsted	5	θə:stid	v. （口）渴( thirst的过去式和过去分词 ); 渴感; 长期的干渴; 渴望
+thirstier	5	ˈθə:stiə	a. 口渴的( thirsty的比较级 ); 渴望[求]…的; （植物、田地等） 干旱的; 缺水的
 thirstily	9	'θә:stili	adv. 口渴地, 渴求地, 急切地
-thirsting	10	θə:stɪŋ	v. （口）渴( thirst的现在分词 ); 渴感; 长期的干渴; 渴望
-thirsts	10	θə:sts	n. （口）渴( thirst的名词复数 ); 渴感; 长期的干渴; 渴望	v. （口）渴( thirst的第三人称单数 ); 渴感; 长期的干渴; 渴望
+thirsting	5	θə:stɪŋ	v. （口）渴( thirst的现在分词 ); 渴感; 长期的干渴; 渴望
+thirsts	5	θə:sts	n. （口）渴( thirst的名词复数 ); 渴感; 长期的干渴; 渴望	v. （口）渴( thirst的第三人称单数 ); 渴感; 长期的干渴; 渴望
 thirsty	5	'θә:sti	a. 口渴的, 渴望的, 干燥的
 thirteen	3	'θә:'ti:n	num. 十三, 十三个
 thirteenth	5	'θә:ti:nθ	num. 第十三, 十三分之一
@@ -4976,7 +4976,7 @@ thisbe	10	'θizbi	n. 提斯柏
 thisness	10	'ðisnis	n. (一事物的)现实性, '这一个', '此'性
 thistle	6	'θisl	n. 蓟
 thistledown	9	'θisldaun	n. 蓟花的冠毛
-thistles	10	ˈθɪsəlz	n. 蓟( thistle的复数形式 ); 苏格兰的国徽
+thistles	6	ˈθɪsəlz	n. 蓟( thistle的复数形式 ); 苏格兰的国徽
 thistly	10	'θisli	a. 像蓟的, 有刺的
 thitep	10	'θitep	硫特普
 thither	7	'θiðә	a. 位于那一边的, 向那边的	adv. 到那儿, 向那方
@@ -5052,11 +5052,11 @@ thorndike	9	'θɔ:ndaik	桑代克(姓氏)
 thorne	6		索恩（英格兰姓氏）
 thorney	9		索尼（人名）
 thornhill	8		n. (Thornhill)人名；(英)桑希尔
-thornier	10	ˈθɔ:ni:ə	a. 多刺的( thorny的比较级 ); 有刺的; 棘手的; 多障碍的
+thornier	6	ˈθɔ:ni:ə	a. 多刺的( thorny的比较级 ); 有刺的; 棘手的; 多障碍的
 thornless	9		a. 无刺的
 thornlet	10	'θɔ:nlit	小刺
 thornlike	10	'θɒ:nlaik	a. 像刺一样的
-thorns	9		n. 荆棘；刺, 刺尖（thorn的复数形式）
+thorns	5		n. 荆棘；刺, 刺尖（thorn的复数形式）	n. 刺, 棘, 荆棘
 thornton	5	'θɔ:ntәn	n. 桑顿（姓氏）
 thornveld	10	'θɔ:nvelt, -felt	n. <南非>金合欢丛生的草原
 thorny	6	'θɒ:ni	a. 多刺的, 令人苦恼的
@@ -5070,9 +5070,9 @@ thorough	4	'θʌrә	a. 十分的, 彻底的
 thoroughbass	10	'θʌrəbeis; 'θə:rəu-	n. 【音乐】；通奏低音,数字低音(=figured bass)
 thoroughbrace	10	'θʌrә,breis	拉条皮带, 起弹簧作用的皮带
 thoroughbred	7	'θʌrәbred	a. 受过严格训练的, 良种的	n. 受过严格训练的人, 良种动物
-thoroughbreds	10	ˈθɜ:rəʊˌbredz	n. 纯种的动物（尤指马）( thoroughbred的复数形式 ); （大写）撒拉布列特马（英国纯血马）; 受过严格训练的人;
+thoroughbreds	7	ˈθɜ:rəʊˌbredz	n. 纯种的动物（尤指马）( thoroughbred的复数形式 ); （大写）撒拉布列特马（英国纯血马）; 受过严格训练的人;
 thoroughfare	6	'θʌrәfєә	n. 通路, 大道
-thoroughfares	10	ˈθɜ:rəʊˌfeəz	n. 大道, 大街( thoroughfare的复数形式 ); 通行
+thoroughfares	6	ˈθɜ:rəʊˌfeəz	n. 大道, 大街( thoroughfare的复数形式 ); 通行
 thoroughgoing	8	'θʌrә.gәuiŋ	a. 受过完善训练的, 彻底的
 thoroughly	3	'θʌrәli	adv. 彻底地, 绝对地, 透彻地, 详尽地, 周到地, 完全地, 完善地, 全面地
 thoroughness	7	'θʌrәnis. 'θә:rәu-	n. 十分, 完全；彻底
@@ -5106,7 +5106,7 @@ thoughtfulness	8		n. 体贴；思虑
 thoughtless	7	'θɒ:tlis	a. 欠考虑的, 无深虑的, 轻率的
 thoughtlessly	8	'θɔ:tləslɪ	adv. 草率地, 不体贴地; 混; 等闲
 thoughtlessness	9		[法] 疏忽, 不注意
-thoughts	8		n. 思想；思维；想法（thought的复数）
+thoughts	1		n. 思想；思维；想法（thought的复数）	n. 想法, 思想, 思维, 关心, 挂念	think的过去式和过去分词
 thoughtway	10	'θɒ:twei	n. 思想方法
 thousand	1	'θauznd	num. 千	a. 成千的, 许多的	n. 许许多多
 thousand-fold	8		adv. 千倍, 千重	a. 千倍, 千重
@@ -5126,10 +5126,10 @@ thralls	10	θrɔ:lz	n. <文>奴隶( thrall的名词复数 ); 奴役; 奴隶制; 
 thrang	10	θræŋ	n. , v.& adj.<苏格兰> = throng
 thrapple	10	'θræpl	n. <苏格兰>(尤指马的)咽喉, 气管
 thrash	5	θræʃ	vt. 打, 使逆行, 胜过, 推敲, 鞭打	vi. 打谷, 痛打, 剧烈扭动, 逆行	n. 打谷, (划水)鞭状动作
-thrashed	10	θræʃt	v. 鞭打以示惩罚( thrash的过去式和过去分词 ); 战胜, 完全击败; 乱窜[跳], 辗转反侧; 打谷, 打麦
+thrashed	5	θræʃt	v. 鞭打以示惩罚( thrash的过去式和过去分词 ); 战胜, 完全击败; 乱窜[跳], 辗转反侧; 打谷, 打麦
 thrasher	10	'θræʃә	n. 打谷机, 脱粒机
-thrashes	10	θræʃiz	v. 鞭打以示惩罚( thrash的第三人称单数 ); 战胜, 完全击败; 乱窜[跳], 辗转反侧; 打谷, 打麦
-thrashing	7	'θræʃiŋ	n. 鞭打, 打谷	[计] 系统颠簸, 抖动
+thrashes	5	θræʃiz	v. 鞭打以示惩罚( thrash的第三人称单数 ); 战胜, 完全击败; 乱窜[跳], 辗转反侧; 打谷, 打麦
+thrashing	5	'θræʃiŋ	n. 鞭打, 打谷	[计] 系统颠簸, 抖动
 thrasonical	10	θrә'sɒnikl	a. 自夸的, 夸口的, 吹牛的
 thraustomycin	10	θrɔ:stә'maisin	脆霉素
 thrave	10	θreiv	n. <英方>廿四捆谷物
@@ -5145,10 +5145,10 @@ thread through	4		通过
 thread vein	4		（尤指透过皮肤可见的）毛细血管
 thread-needle	10	,θred'ni:dl, 'θred,n-	n. 穿针游戏
 threadbare	7	'θredbeә	a. 衣服磨薄了的, 穿旧了的, 衣着褴褛的, 俗套的, 乏味的
-threaded	7	θ'redid	a. 有线状图案装饰的
+threaded	4	θ'redid	a. 有线状图案装饰的
 threader	10	'θredә	n. 螺丝车床；穿线器
 threadiness	10	θ'redɪnəs	丝状; 线状; 纤维状
-threading	9	'θrediŋ	[计] 穿线	[化] 车螺纹
+threading	4	'θrediŋ	[计] 穿线	[化] 车螺纹
 threadless	9		a. 无线的, 无螺纹的
 threadlike	8	'θredlaik	a. 丝状的, 像丝的, 细长的
 threadworm	10	'θredwә:m	n. 线虫	[医] 线虫; 蛲虫
@@ -5156,11 +5156,11 @@ thready	9	'θredi	a. 线制的, 像线的, 纤维性的	[医] 线样的; 无力�
 threap	10	θri:p	v. 斥责, 责骂,争论
 threat	2	θret	n. 恐吓, 恶兆, 威胁	[经] 威胁
 threaten	2	'θretn	vt. 恐吓, 威胁, 预示...的凶兆	vi. 威胁, 恫吓, 可能来临
-threatened	5	'θretənd	a. 受到威胁的	v. 威胁(threaten的过去分词)
-threatening	6	'θretniŋ	a. 胁迫的, 危险的	[法] 威胁的, 恐吓的, 危险的
+threatened	2	'θretənd	a. 受到威胁的	v. 威胁(threaten的过去分词)
+threatening	2	'θretniŋ	a. 胁迫的, 危险的	[法] 威胁的, 恐吓的, 危险的
 threateningly	8	'θretnɪŋlɪ	adv. 威胁地, 胁迫地, 危险地
-threatens	10	ˈθretənz	v. 预示（某事）( threaten的第三人称单数 ); 恐吓; 危及; 预示凶兆
-threats	8	θrets	n. 威胁, 恐吓( threat的名词复数 ); 可能造成威胁的人[事, 想法]; 恶兆, 兆头
+threatens	2	ˈθretənz	v. 预示（某事）( threaten的第三人称单数 ); 恐吓; 危及; 预示凶兆
+threats	2	θrets	n. 威胁, 恐吓( threat的名词复数 ); 可能造成威胁的人[事, 想法]; 恶兆, 兆头
 three	1	θri:	num. 三, 三个
 three-act	10	θ'ri:'ækt	adj. 三幕的
 three-bagger	10	'θri:'bæ^ә(r)	n. (=three-base hit)[棒]三垒安打
@@ -5212,7 +5212,7 @@ threequarter	9		n. 大半身像
 threes	10	θ'ri:z	n. 三( three的复数形式 ); （表示赞扬或支持）（为…）欢呼三声; 读; （表示答应某人的要求但是觉得某人粗鲁或无礼）
 threescore	10	'θri:'skɒ:	n. 六十
 threesome	7	'θri:sәm	n. 三人一组, 三人的竞赛
-threesomes	10	ˈθri:səmz	n. 三倍的( threesome的复数形式 ); 三人一组; 三人的竞赛; 一人对两人的比赛
+threesomes	7	ˈθri:səmz	n. 三倍的( threesome的复数形式 ); 三人一组; 三人的竞赛; 一人对两人的比赛
 threlfall	8		n. (Threlfall)人名；(英)思雷福尔
 thremmatology	10	.θremә'tɒlәdʒi	n. 动植物培育学	[医] 育种学(生物)
 threnetic	10	θri'netik	a. 悲哀的, 哀悼的, 哀歌的
@@ -5225,14 +5225,14 @@ threnody	9	'θrenәdi	n. 哀歌, 葬歌, 挽歌, 悲哀, 哀悼
 threomycin	10	θri:ә'maisin	苏氨霉素(呋喃霉素)
 threpsology	10	θrep'sɔlәdʒi	n. 营养学	[医] 营养学
 thresh	7	θreʃ	vt. 打谷, 摔打, 反复研究, 推敲	vi. 打谷, 鞭打, 剧烈扭动
-threshed	10	θreʃt	v. 打（麦等）( thresh的过去式和过去分词 ); 脱粒; 反复地做; 推敲
+threshed	7	θreʃt	v. 打（麦等）( thresh的过去式和过去分词 ); 脱粒; 反复地做; 推敲
 thresher	8	'θreʃә	n. 打谷者, 打谷机, 长尾鲨
-threshes	10	θreʃiz	v. 打（麦等）( thresh的第三人称单数 ); 脱粒; 反复地做; 推敲
+threshes	7	θreʃiz	v. 打（麦等）( thresh的第三人称单数 ); 脱粒; 反复地做; 推敲
 threshhold	9		n. 阈值
 threshing	8	'θreʃiŋ	n. 打谷, 脱粒
 threshold	4	'θreʃәuld	n. 门槛, 入口, 开端, 阈	[计] 阈; 阈值
-thresholds	10	θ'reʃhəʊldz	n. 门槛( threshold的复数形式 ); [物理学]临界值; [英国英语]级限协定; [航空学]跑道入口
-threw	10	θru:	throw的过去式
+thresholds	4	θ'reʃhəʊldz	n. 门槛( threshold的复数形式 ); [物理学]临界值; [英国英语]级限协定; [航空学]跑道入口
+threw	1	θru:	throw的过去式	vt. 投, 掷, 抛, 发射, 摔下, 匆匆穿上(或脱下), 抛弃, 摆脱	vi. 丢, 掷, 抛	n. 投掷, 掷骰子, 冒险
 thribble	10	'θribl	三联管
 thrice	8	θrais	adv. 以三倍, 三次, 十分地
 thrid	10	θrid	vt.<古>=thread
@@ -5245,7 +5245,7 @@ thriftiness	9	θrɪftɪnɪs	n. 节俭, 节约
 thriftless	8	'θriftlis	a. 不节俭的, 浪费的, 无用的
 thriftlessly	10	θ'rɪftləslɪ	adv. 不节俭地, 挥霍地
 thriftly	10	ˊθriftli	adv. 俭省
-thrifts	10	θrifts	n. 节俭, 节约( thrift的复数形式 ); 海石竹（海边野生植物, 花鲜艳, 呈粉红色）
+thrifts	5	θrifts	n. 节俭, 节约( thrift的复数形式 ); 海石竹（海边野生植物, 花鲜艳, 呈粉红色）
 thrifty	7	'θrifti	a. 节俭的, 兴旺的, 繁茂的
 thril	7	θ'rɪl	联络小巷
 thrill	4	θril	n. 震颤, 激动, 刺激性, 一阵激动	vi. 震颤, 颤抖, 激动	vt. 使激动, 使颤动
@@ -5253,34 +5253,34 @@ thrill ride	4		刺激之旅
 thrill through	4		穿过, 闪过
 thrilled	5	θrɪld	a. 非常兴奋的; 极为激动的	vt. “thrill”的过去式和过去分词
 thriller	5	'θrilә	n. 使人激动的东西, 使人毛骨悚然的东西, 使人毛骨悚然的小说
-thrillers	10	ˈθriləz	n. 紧张刺激的故事( thriller的复数形式 ); 戏剧; 令人感到兴奋的事; （电影）惊悚片
+thrillers	5	ˈθriləz	n. 紧张刺激的故事( thriller的复数形式 ); 戏剧; 令人感到兴奋的事; （电影）惊悚片
 thrilling	5	'θriliŋ	a. 毛骨悚然的, 令人兴奋的, 令人发抖的
 thrillingly	8	'θrɪlɪŋlɪ	adv. 毛骨悚然地, 令人激动地
 thrillingness	10	ˊθriliŋnis	n. 毛骨悚然;震颤
-thrills	10	θrilz	n. 强烈的兴奋、恐惧或快乐感( thrill的名词复数 ); 震颤感; 兴奋感
+thrills	4	θrilz	n. 强烈的兴奋、恐惧或快乐感( thrill的名词复数 ); 震颤感; 兴奋感
 thrin	10	θrin	三者之一, 三个一组中的一个
 thrinter	10	'θrintә	[英方]三岁羊
 thrip	8	θ'rɪp	n. [昆虫]蓟马
 thrippence	10	'θripәns	n. 三便士银币, 三便士
 thripple	10	'θripl	车辆上向外伸的构架或栏杆(用于装草)
-thrips	10	θrips	n. 蓟马
+thrips	8	θrips	n. 蓟马
 thrive	4	θraiv	vi. 繁荣, 兴旺, 茁壮成长	[经] 兴旺, 繁荣, 旺盛
 thrive on	4		靠吃…而繁衍兴旺
-thriven	10	'θrivәn	thrive的过去分词
-thrives	10	θraivz	v. 兴盛, 兴隆( thrive的第三人称单数 ); 长得健壮
-thriving	5		a. 兴旺的, 旺盛的, 繁荣的
+thriven	4	'θrivәn	thrive的过去分词	vi. 繁荣, 兴旺, 茁壮成长	[经] 兴旺, 繁荣, 旺盛
+thrives	4	θraivz	v. 兴盛, 兴隆( thrive的第三人称单数 ); 长得健壮
+thriving	4		a. 兴旺的, 旺盛的, 繁荣的
 thro	9	θ'rəʊ	prep. & adv. <古>穿过; 通过; 从开始到结束; 经由
 throat	3	θrәut	n. 咽喉, 喉咙, 嗓音	vt. 用喉音说, 开沟于
 throatily	9	'θrәutili	adv. 喉音地, 嘶哑地
 throatiness	10	θrəʊ'ti:nəs	n. 喉音, 沙哑
 throating	10	'θrәutiŋ	滴水槽[线]
 throatlatch	10	'θrəʊtlætʃ	n. (马喉下的)缰带, 喉勒
-throats	10	θrəuts	n. 咽喉( throat的复数形式 ); 颈; 有…喉咙的; 嗓子…的
+throats	3	θrəuts	n. 咽喉( throat的复数形式 ); 颈; 有…喉咙的; 嗓子…的
 throaty	7	'θrәuti	a. 喉音的, 嘶哑的
 throb	6	θrɒb	n. 跳动, 搏动	vi. 博动, 抽动, 颤动
-throbbed	10	θrɔbd	v. 抽痛( throb的过去式和过去分词 ); （心脏、脉搏等）跳动
+throbbed	6	θrɔbd	v. 抽痛( throb的过去式和过去分词 ); （心脏、脉搏等）跳动
 throbbing	6		a. 跳动的, 悸动的, 抽动的, 震动的, 颤动的	[医] 搏动的
-throbs	10	θrɔbz	n. 体内的跳动( throb的名词复数 )	v. 抽痛( throb的第三人称单数 ); （心脏、脉搏等）跳动
+throbs	6	θrɔbz	n. 体内的跳动( throb的名词复数 )	v. 抽痛( throb的第三人称单数 ); （心脏、脉搏等）跳动
 throe	7	θrәu	n. 剧痛, 阵痛	[医] 剧痛
 throes	6		n. 阵痛, 临死的苦痛, 垂死的挣扎, 剧痛, 痛苦, 苦闷, 苦难, 艰苦的奋斗
 throgmorton	8		n. (Throgmorton)人名；(英)思罗格莫顿
@@ -5319,20 +5319,20 @@ thrombozyme	10	'θrɔmbә,zaim	凝血酶原激酶
 thrombus	9	'θrɒmbәs	n. 血栓	[医] 血栓
 throne	4	'θrәun	n. 王座, 君主
 throne room	4	θrəun ru:m	n. 王座室; 金銮殿
-thrones	10	θrəunz	n. 宝座（ throne的名词复数 ）; 御座; 王位; 帝位
+thrones	4	θrəunz	n. 宝座（ throne的名词复数 ）; 御座; 王位; 帝位
 throng	6	θrɒ:ŋ	n. 群, 人群, 群集, 众多	a. 拥挤的	vi. 群集, 蜂拥	vt. 在...群集, 使拥塞
-thronged	10	θrɔŋd	v. 成群, 挤满( throng的过去式和过去分词 )
-thronging	10	θrɔŋɪŋ	v. 成群, 挤满( throng的现在分词 )
-throngs	10	θrɔŋz	n. 人群( throng的名词复数 )	v. 成群, 挤满( throng的第三人称单数 )
+thronged	6	θrɔŋd	v. 成群, 挤满( throng的过去式和过去分词 )
+thronging	6	θrɔŋɪŋ	v. 成群, 挤满( throng的现在分词 )	n. 群, 人群, 群集, 众多	a. 拥挤的	vi. 群集, 蜂拥
+throngs	6	θrɔŋz	n. 人群( throng的名词复数 )	v. 成群, 挤满( throng的第三人称单数 )
 thropple	10	'θrɔpl	n. <主方>(尤指马的)咽喉, 气管
 throstle	10	'θrɒsl	n. 歌鸫, 精梳毛纺机
 throstling	10	'θrɒs(ə)l	n. [现主英国文学用语] = song thrush；[英国英语] 【纺织业】 = throstle-frame
 throttle	6	'θrɒtl	n. 节流阀, 节气阀, 喉咙	vt. 扼喉咙, 使窒息, 压制, 使节流	vi. 窒息, 节流, 减速
 throttleable	10	'θrɔtlәbl	a. 可节流的,可扼流的,可节流调节的
-throttled	10	ˈθrɔtld	v. 扼杀( throttle的过去式和过去分词 ); 勒死; 使窒息; 压制
+throttled	6	ˈθrɔtld	v. 扼杀( throttle的过去式和过去分词 ); 勒死; 使窒息; 压制
 throttlehold	10	'θrɔtlhәjld	n. 扼杀, 压制
 throttleman	10	'θrɔtlmæn	n. 节流工
-throttles	10	ˈθrɔtlz	n. 控制油、气流的阀门( throttle的名词复数 ); <罕>喉咙, 气管	v. 扼杀( throttle的第三人称单数 ); 勒死; 使窒息; 压制
+throttles	6	ˈθrɔtlz	n. 控制油、气流的阀门( throttle的名词复数 ); <罕>喉咙, 气管	v. 扼杀( throttle的第三人称单数 ); 勒死; 使窒息; 压制
 through	1	θru:	adv. 穿越, 从头至尾, 到底, 因为	prep. 经过, 穿过	a. 对穿的, 直达的, 完结的
 through ability	1		由于能力,凭本事
 through and through	1		完全, 彻底
@@ -5394,24 +5394,24 @@ throw-off	10	'θrәjɔf, -ɔ:f	n. 开始出猎
 throw-out	10	'θrәu'aut	n. 被抛弃的东西	[经] 次货
 throwaway	7	'θrouәwei	n. 免费散发的传单, 脱口而出的话, 一次性使用的物品	[经] 废品, 废件
 throwback	6	'θrәubæk	n. 掷回, 挫折, 阻止	[医] 返祖者, 隔代遗传者
-throwbacks	10	ˈθrəubæks	n. 掷回( throwback的复数形式 ); 挫折; 阻止; 大倒退
+throwbacks	6	ˈθrəubæks	n. 掷回( throwback的复数形式 ); 挫折; 阻止; 大倒退
 throwdown	10	'θrәudaun	[俚]拒绝, 败北, 失败
 thrower	7	'θrәuә	n. 投掷者, 发射器, 喷射器, 制陶坯的工人	[化] 抛油环; 甩水圈
-throwers	10	'θrəuə	n. 投掷者；抛油环；制陶坯的工人	n. (Thrower)人名；(英)思罗尔
-throwing	9	'θrәuiŋ	n. 投掷
-thrown	10	θrәun	throw的过去分词
+throwers	7	'θrəuə	n. 投掷者；抛油环；制陶坯的工人	n. (Thrower)人名；(英)思罗尔
+throwing	1	'θrәuiŋ	n. 投掷
+thrown	1	θrәun	throw的过去分词	vt. 投, 掷, 抛, 发射, 摔下, 匆匆穿上(或脱下), 抛弃, 摆脱	vi. 丢, 掷, 抛	n. 投掷, 掷骰子, 冒险
 throwster	10	'θrәjstә(r)	n. 捻丝工, 赌徒
 thru	7	θru:	adv. 穿越, 从头至尾	prep. 穿过
 thrum	8	θrʌm	n. 回丝, 花丝, 线头, 纱头, 乱弹	vt. 指弹, 敲打, 把绳毛夹杂于	vi. 乱弹, 轻敲
-thrummed	10	θrʌmd	v. 指弹( thrum的过去式和过去分词 ); 敲打; 乱弹; 轻敲
-thrumming	9	θrʌmɪŋ	v. 指弹( thrum的现在分词 ); 敲打; 乱弹; 轻敲
+thrummed	8	θrʌmd	v. 指弹( thrum的过去式和过去分词 ); 敲打; 乱弹; 轻敲
+thrumming	8	θrʌmɪŋ	v. 指弹( thrum的现在分词 ); 敲打; 乱弹; 轻敲
 thrummy	10	'θrʌmi	a. 用纱头做的, 表面粗糙的
 thrump	10	θrʌmp	n. 隆隆声,连续的重击声[拟声]
-thrums	10	θrʌmz	n. 织边( thrum的名词复数 ); 织余; 线头; 纱头	v. 指弹( thrum的第三人称单数 ); 敲打; 乱弹; 轻敲
+thrums	8	θrʌmz	n. 织边( thrum的名词复数 ); 织余; 线头; 纱头	v. 指弹( thrum的第三人称单数 ); 敲打; 乱弹; 轻敲
 thruout	10	θru:'aut	[美]=throughout
 thrush	5	θrʌʃ	n. 鸫, 鹅口疮, 蹄叉腐烂	[医] 鹅口疮, 真菌性口炎; 口炎性腹泻; 铸道(牙)
 thrusher	10	θrʌʃ	n. 【鸟类】鸫[鸫亚科(Turdinae)鸣禽]；[美国俚语](演唱流行歌曲的)女歌星
-thrushes	10	θrʌʃiz	n. （有褐灰色斑点的）画眉鸟( thrush的复数形式 ); （马的）蹄叉腐疽; <美><俚>演唱流行歌曲的女歌手; 霉菌性口
+thrushes	5	θrʌʃiz	n. （有褐灰色斑点的）画眉鸟( thrush的复数形式 ); （马的）蹄叉腐疽; <美><俚>演唱流行歌曲的女歌手; 霉菌性口
 thrust	4	θrʌst	n. 插, 戳, 刺, 猛推, 口头攻击, 推力	vt. 插入, 猛推, 刺, 戳, 强加, 延伸	vi. 插, 刺, 戳, 延伸, (用力)推
 thrust ashore	5		强行登岸
 thrust aside	4		把…勐地推到一旁;断然拒绝…
@@ -5423,11 +5423,11 @@ thrust out	4	θrʌst aut	推出, 逐出
 thrust stage	4	θrʌst steidʒ	（半岛式舞台）突出式舞台
 thrust up	4		长出,破土而出
 thruster	7	'θrʌstә	n. 向上钻营的人, 推进器
-thrusters	10	θ'rʌstəz	n. 推进器
+thrusters	7	θ'rʌstəz	n. 推进器
 thrustful	10	'θrʌstfjl	a. 有强大推进力的,劲头十足的, 积极进取的
-thrusting	7	'θrʌstiŋ	a. 有强大推进力的, 劲头十足的	[法] 用力推, 强拉, 猛拉
+thrusting	4	'θrʌstiŋ	a. 有强大推进力的, 劲头十足的	[法] 用力推, 强拉, 猛拉
 thrustor	10	'θrʌstә(r)	n. 向上钻营的人, 推进器
-thrusts	10	θrʌsts	n. 论据、政策等的)要点( thrust的名词复数 )	v. 猛推( thrust的第三人称单数 ); 猛塞; 刺; 戳
+thrusts	4	θrʌsts	n. 论据、政策等的)要点( thrust的名词复数 )	v. 猛推( thrust的第三人称单数 ); 猛塞; 刺; 戳
 thruway	9	'θru:wei	n. 过境道路, 直达道路
 thruways	10	ˈθru:weiz	n. 高速公路，快速公路( thruway的名词复数 )
 thryonomyid	10	θrai'ɔnә,maiid	藤鼠
@@ -5441,15 +5441,15 @@ thuban	10	'θʌbæn	n. 右枢, 紫微右垣（天龙座α）
 thuck	10	θʌk	n. (箭、子弹等射中目标时的)嚓声[拟声]
 thucydides	8	θju:'sididi:z	n. 修西得底斯（古希腊历史学家）
 thud	6	θʌd	n. 砰的一声, 重击	vi. 砰的一声掉下, 嘭的一声
-thudded	10	θʌdid	v. 重击, 砰然下落( thud的过去式和过去分词 )
-thudding	9	θʌdɪŋ	v. 重击, 砰然下落( thud的现在分词 )
-thuds	10	θʌdz	n. 重击声, 砰的一声( thud的名词复数 )	v. 重击, 砰然下落( thud的第三人称单数 )
+thudded	6	θʌdid	v. 重击, 砰然下落( thud的过去式和过去分词 )
+thudding	6	θʌdɪŋ	v. 重击, 砰然下落( thud的现在分词 )	n. 砰的一声, 重击	vi. 砰的一声掉下, 嘭的一声
+thuds	6	θʌdz	n. 重击声, 砰的一声( thud的名词复数 )	v. 重击, 砰然下落( thud的第三人称单数 )
 thug	5	θʌg	n. 恶棍, 刺客, 凶手	[法] 凶手, 刺客, 暴徒
 thuggee	10	'θʌgi:	n. 杀人越货行为, 谋财害命	[法] 暗杀抢掠行为
 thuggery	8	'θʌ^әri	n. 谋财害命
 thuggish	8	'θʌ^iʃ	[法] 暗杀的, 杀人的, 暴行的
 thuggism	10	'θʌ^izm	n. 暗杀
-thugs	10	θʌgz	n. 暴徒, 恶棍, 流氓( thug的复数形式 )
+thugs	5	θʌgz	n. 暴徒, 恶棍, 流氓( thug的复数形式 )
 thujaketone	10	,θju:'dʒækitәun	甲酮
 thujane	10	'θju:dʒein	烷, 1-甲-4-异丙-2,4-桥环己烷
 thujaplicine	10	θju:'dʒæplisi:n	侧醇
@@ -5478,11 +5478,11 @@ thumbkins	10	'θʌmkinz	[复] n.<苏格兰>拇指夹(旧时的一种刑具)
 thumbling	10	'θʌmbliŋ	个子非常矮小的人
 thumbmark	10	'θʌmmɑ:k	n. 拇指痕
 thumbnail	6	'θʌmneil	n. 大拇指指甲, 极小之物	a. 极小的, 极短的
-thumbnails	10	ˈθʌmˌneɪlz	n. 拇指甲, 极小的东西( thumbnail的复数形式 )
+thumbnails	6	ˈθʌmˌneɪlz	n. 拇指甲, 极小的东西( thumbnail的复数形式 )
 thumbnut	10	'θʌmnʌt	翼螺帽
 thumbpin	10	ˊθʌmpin	n. 图钉,揿钉
 thumbprint	8	'θʌmprint	n. 拇指指纹	[医] 拇指纹
-thumbs	10	θʌmz	n. 拇指( thumb的名词复数 ); （手套的）拇指部份
+thumbs	3	θʌmz	n. 拇指( thumb的名词复数 ); （手套的）拇指部份
 thumbs-down	10	'θʌmzdajn	n. 不赞成, 反对
 thumbs-up	10	'θʌmzʌp	n. 翘拇指
 thumbscrew	8	'θʌmskru:	n. 翼形螺钉, 拇指夹	[机] 翼形螺钉, 蝶形螺钉
@@ -5490,10 +5490,10 @@ thumbstall	10	'θʌmstɒ:l	n. 拇指套
 thumbtack	9	'θʌmtæk	n. 图钉
 thumbtacks	10	ˈθʌmˌtæks	n. 图钉( thumbtack的复数形式 )
 thump	5	θʌmp	n. 重打, 重击声	v. 重打, 撞击, 痛打
-thumped	10	θʌmpt	v. 重击, （指心脏）急速跳动( thump的过去式和过去分词 )
+thumped	5	θʌmpt	v. 重击, （指心脏）急速跳动( thump的过去式和过去分词 )
 thumper	8	'θʌmpә	n. 用力打的人, 捶击者, 庞然大物
-thumping	7	'θʌmpiŋ	a. 发出重击声的, 巨大的, 极大的
-thumps	10	θʌmps	猪肺病
+thumping	5	'θʌmpiŋ	a. 发出重击声的, 巨大的, 极大的
+thumps	5	θʌmps	猪肺病
 thunbergene	10	θʌn'bә:dʒi:n	黑松烯
 thunbergin	10	θʌn'bә:dʒin	寸拜精
 thunder	4	'θʌndә	n. 雷, 雷声	vi. 打雷, 轰隆地响, 怒喝	vt. 大声喊出, 轰隆地发出
@@ -5507,26 +5507,26 @@ thunderation	10	,θʌndә'reiʃәn	<美口>n.[用以加强语气]到底,究竟
 thunderbird	8	'θʌndәb\\\\:d	interj. 妙哇!
 thunderboat	10	'θʌndәbәjt	n. <美>大型水上飞机
 thunderbolt	7	'θʌndәbәult	n. 霹雳, 雷电, 晴天霹雳, 怒喝
-thunderbolts	10	ˈθʌndəˌbəʊlts	n. 雷电( thunderbolt的复数形式 ); 意外的事情; 恐吓; 大发雷霆
+thunderbolts	7	ˈθʌndəˌbəʊlts	n. 雷电( thunderbolt的复数形式 ); 意外的事情; 恐吓; 大发雷霆
 thunderburst	10	'θʌndәb\\\\:st	n. 雷声, 霹雳
 thunderclap	8	'θʌndәklæp	n. 雷声, 霹雳, 晴天霹雳
-thunderclaps	10	ˈθʌndəˌklæps	n. 雷声, 霹雳( thunderclap的复数形式 ); 突然而可怕的事情或消息
+thunderclaps	8	ˈθʌndəˌklæps	n. 雷声, 霹雳( thunderclap的复数形式 ); 突然而可怕的事情或消息
 thundercloud	8	'θʌndәklaud	n. 雷云
-thunderclouds	10	ˈθʌndəˌklaʊdz	n. 雷雨云( thundercloud的复数形式 ); 有威胁性或可怕的东西
-thundered	10	ˈθʌndəd	v. 打雷( thunder的过去式和过去分词 ); 发出隆隆声; 轰隆隆地快速移动; 使快速移动
+thunderclouds	8	ˈθʌndəˌklaʊdz	n. 雷雨云( thundercloud的复数形式 ); 有威胁性或可怕的东西
+thundered	4	ˈθʌndəd	v. 打雷( thunder的过去式和过去分词 ); 发出隆隆声; 轰隆隆地快速移动; 使快速移动
 thunderer	10	'θʌndәrә	n. 怒喝的人
 thunderflash	10	θʌndəf'læʃ	带闪光的巨声爆炸, 引起此种爆炸的炮弹或油桶
 thunderhead	8	'θʌndәhed	n. 雷雨云砧
-thundering	7	'θʌndәriŋ	a. 雷鸣般的, 雷一般响亮的, 非常的	adv. 非常, 异常
+thundering	4	'θʌndәriŋ	a. 雷鸣般的, 雷一般响亮的, 非常的	adv. 非常, 异常
 thunderous	7	'θʌndәrәs	a. 将要打雷的, 像打雷的
 thunderously	9	'θʌndərəsli	adv. 雷鸣般地
-thunders	10	ˈθʌndəz	n. 雷声( thunder的名词复数 ); 隆隆的响声	v. 打雷( thunder的第三人称单数 ); 发出隆隆声; 轰隆隆地快速移动; 使快速移动
+thunders	4	ˈθʌndəz	n. 雷声( thunder的名词复数 ); 隆隆的响声	v. 打雷( thunder的第三人称单数 ); 发出隆隆声; 轰隆隆地快速移动; 使快速移动
 thundersheet	10	'θʌndәʃi:t	n. [戏](击打或猛抖时可模仿雷声效果的)雷声金属条屏
 thundershower	9	'θʌndәʃauә	n. 雷阵雨
 thundershowers	10	ˈθʌndəˌʃauəz	n. 雷阵雨( thundershower的复数形式 )
 thunderstone	10	'θʌndәstәjn	n. 雷石陨石,黄铁矿团块
 thunderstorm	5	'θʌndәstɒ:m	n. 雷暴雨
-thunderstorms	10	'θʌndɚ,stɔrm	n. [气象] 雷暴；[气象] 雷雨（thunderstorm的复数）；雷暴雨
+thunderstorms	5	'θʌndɚ,stɔrm	n. [气象] 雷暴；[气象] 雷雨（thunderstorm的复数）；雷暴雨
 thunderstricken	10	'θʌndә,strikәn	a. 吓呆的,惊愕的
 thunderstrike	10	'θʌndəstraɪk	雷击, 使楞住[吓呆]
 thunderstroke	10	'θʌndәstrәjk	n. 雷击
@@ -5563,16 +5563,16 @@ thusly	8	'ðʌsli	adv. <口> = thus
 thusness	10	'ðʌsnis	n. 如此
 thuswise	10	'ðʌswaiz	adv. 如此,这样,那样
 thwack	8	θwæk	n. 拍打, 重击	v. 拍打
-thwacked	10	θwæk	n. 强打；拍地一声打	v. 打；重击
-thwacking	10	θwæk	n. 强打；拍地一声打	v. 打；重击
-thwacks	10	θwæks	n. 拍地一声打, 强打( thwack的名词复数 )
+thwacked	8	θwæk	n. 强打；拍地一声打	v. 打；重击
+thwacking	8	θwæk	n. 强打；拍地一声打	v. 打；重击
+thwacks	8	θwæks	n. 拍地一声打, 强打( thwack的名词复数 )
 thwaite	10	θweit	[英]新开地, 开垦地
 thwaites	9		n. (Thwaites)人名；(英)思韦茨
 thwart	5	θwɒ:t	a. 横放的	vt. 反对, 阻挠, 横过	prep. 横过	adv. 横过
-thwarted	7	θwɔ:tid	v. 阻挠( thwart的过去式和过去分词 ); 使受挫折; 挫败; <旧>横过
+thwarted	5	θwɔ:tid	v. 阻挠( thwart的过去式和过去分词 ); 使受挫折; 挫败; <旧>横过
 thwarter	10	θwɔ:tə	横越者
-thwarting	10	'θwɔ:tɪŋ	v. 阻挠( thwart的现在分词 ); 使受挫折; 挫败; <旧>横过
-thwarts	10	θwɔ:ts	v. 阻挠( thwart的第三人称单数 ); 使受挫折; 挫败; <旧>横过
+thwarting	5	'θwɔ:tɪŋ	v. 阻挠( thwart的现在分词 ); 使受挫折; 挫败; <旧>横过
+thwarts	5	θwɔ:ts	v. 阻挠( thwart的第三人称单数 ); 使受挫折; 挫败; <旧>横过
 thwartship	10	'θwɔ:t-ʃip, 'θɔ:t-	a. 横越船的
 thwartships	10	'θwɔ:t-ʃips, 'θɔ:t-	adv. (船)横向地
 thwartwise	10	'θwɒ:twais	a. 横着的	adv. 横着
@@ -5678,7 +5678,7 @@ tianjin	10	'tjɑ:n'dʒin	n. 天津（中国一城市）
 tiar	10	'taiә	[诗]=tiara
 tiara	7	ti'ɑ:rә	n. 冕状头饰
 tiaraed	10	taɪ'eərəd	a. 头戴王冕的, 有王冕装饰的
-tiaras	10	tiˈɑ:rəz	n. 罗马教皇的三重冠, 冠状头饰( tiara的复数形式 )
+tiaras	7	tiˈɑ:rəz	n. 罗马教皇的三重冠, 冠状头饰( tiara的复数形式 )
 tiber	9	'taibә	n. 台伯河（意大利中部, 流经罗马）
 tiberius	9	tai'biәriәs	台比留(前42-37, 全名为 Tiberius Claudius Nero Caesar
 tibet	7	ti'bet	n. 西藏
@@ -5697,10 +5697,10 @@ tick off	4		用记号勾出, 列举, 简略地描述
 tick over	4		踌躇, 吞吞吐吐, 慢吞吞地工作
 tick-tack-toe	10	ˌtɪktæk'təʊ	n. 画“连城”游戏
 tick-tock	10	ˌtɪk ˈtɒk	n. 动力, 动因
-ticked	10	tikt	n. 被套
+ticked	4	tikt	n. 被套
 ticker	7	'tikә	n. 滴答响的东西, 断续器	[经] 股票行情自动收录器
 ticker-tape	10	'tɪkərt'eɪp	彩带
-tickers	10	ˈtikəz	n. 老式的股票价格收报机( ticker的复数形式 ); 庆祝、欢迎等场合所散发的五彩纸带; <俚>心脏
+tickers	7	ˈtikəz	n. 老式的股票价格收报机( ticker的复数形式 ); 庆祝、欢迎等场合所散发的五彩纸带; <俚>心脏
 tickertape	9	'tɪkəteɪp	n. （电报、电传机等用的）纸带, （供欢迎名人时抛用的）彩色纸带
 ticket	2	'tikit	n. 票, 券, 车票, 标签, 入场券, 证明书	vt. 加标签于, 为...购票
 ticket book	2	ˈtikit buk	本票
@@ -5719,16 +5719,16 @@ ticketing	9	ˈtɪkɪtɪŋ	n. 售票；出票
 ticketinspector	10	ˊtikit-inspektә	n. 查票员
 ticketless	9	'tɪkɪtlɪs	无票的
 ticketoffice	10	ˊtikitɒfis	n. 票房,售票处
-tickets	8		n. 票；罚单（ticket的复数）
+tickets	2		n. 票；罚单（ticket的复数）	n. 票, 券, 车票, 标签, 入场券, 证明书	vt. 加标签于, 为...购票
 tickey	10	'tiki	n. <南非>三便士(硬币)
 tickicide	10	'tikisaid	n. 杀蜱药
 tickie	10	'tiki	n. <南非>三便士(硬币)
-ticking	6	'tikiŋ	n. 坚质棉布
+ticking	4	'tikiŋ	n. 坚质棉布
 tickle	5	'tikl	n. 胳肢, 痒	vt. 胳肢, 使发痒, 使快乐, 逗乐	vi. 觉得痒, 使人痒
-tickled	10	ˈtikld	v. （使）发痒( tickle的过去式和过去分词 ); （使）愉快, 逗乐
+tickled	5	ˈtikld	v. （使）发痒( tickle的过去式和过去分词 ); （使）愉快, 逗乐
 tickler	9	'tiklә	n. 难题, 难事, 备忘录, 呵痒的人	[经] 备忘录, 记事本, 到期票据记录簿
-tickles	10	ˈtiklz	v. （使）发痒( tickle的第三人称单数 ); （使）愉快, 逗乐
-tickling	9	'tikliŋ	[医] 撩痒
+tickles	5	ˈtiklz	v. （使）发痒( tickle的第三人称单数 ); （使）愉快, 逗乐
+tickling	5	'tikliŋ	[医] 撩痒
 ticklish	8	'tikliʃ	a. 易倒的, 不稳定的, 难对付的, 怕痒的
 ticklishly	10	'tɪklɪʃlɪ	adv. 怕痒地
 tickseed	10	'tik,si:d	(=coreopsis)金鸡菊
@@ -5742,19 +5742,19 @@ ticktocks	10	'tɪktɒk	n. 滴答声	vi. 发出滴答声
 ticky	10	'tiki	n. [南非]三便士
 ticky-tacky	10	ˌtɪki ˈtæki	a. & n. <美><口>质量低劣又难看的建筑物, 劣质材料（制成的）
 tico	10	'ti:kəu	n. 哥斯达黎加人
-tics	10	tɪks	n. （尤指面部或头部肌肉的）抽搐, 痉挛( tic的复数形式 )
+tics	6	tɪks	n. （尤指面部或头部肌肉的）抽搐, 痉挛( tic的复数形式 )
 tictac	10	'tik'tæk	n. 滴答声, 跳动声
 tictoc	10	'tiktɔk	v. 发出滴答声	n. 滴答声
 tidal	5	'taidl	a. 潮汐的, 受潮汐影响的
 tidal wave	5		潮汐波, 浪潮	[医] 潮波
 tidalite	10	'taidә,lait	潮积岩
 tidbit	7	'tidbit	n. 少量的美食, 珍馐, 珍品, 珍闻
-tidbits	10	'tɪbbɪts	花边新闻
+tidbits	7	'tɪbbɪts	花边新闻
 tiddled	10	'tidld	a. <英俚>喝醉的,微醉的
 tiddledies	10	'tidldiz	松软的冰或浮冰块
 tiddledywinks	10	'tidldiwiŋks	n. 挑圆片游戏
 tiddler	9	'tidlә	n. [英口]小鱼；小孩儿
-tiddlers	10	ˈtɪdləz	n. <口>小鱼（尤指丝鱼、米诺鱼）( tiddler的复数形式 ); 非常小的东西
+tiddlers	9	ˈtɪdləz	n. <口>小鱼（尤指丝鱼、米诺鱼）( tiddler的复数形式 ); 非常小的东西
 tiddlier	10	'tɪdlɪ	a. [主英国俚语]微醉的；喝醉的；醉醺醺的；[口语]很小的, 微不足道的	n. [主英国俚语]酒 [亦作 tiddley]
 tiddliest	10	'tɪdlɪ	a. [主英国俚语]微醉的；喝醉的；醉醺醺的；[口语]很小的, 微不足道的	n. [主英国俚语]酒 [亦作 tiddley]
 tiddly	9	'tidli	a. 很小的, 微不足道的
@@ -5771,25 +5771,25 @@ tidehead	10	'taidhed	n. 感潮界限(指在潮汐作用下潮水伸入内陆的�
 tideland	10	'taidlænd	n. 潮浸区, 潮间地
 tideless	10	'taidlis	a. 无潮(汐)的
 tideline	9		（海滩上的）潮汐线
-tidelines	10	'taɪd,laɪn	n. = tidemark
+tidelines	9	'taɪd,laɪn	n. = tidemark
 tidemark	9	'taidmɑ:k	n. 潮痕, 潮水标
-tidemarks	10	'taɪdmɑːk	n. 涨潮点；潮标
+tidemarks	9	'taɪdmɑːk	n. 涨潮点；潮标
 tidepool	9	'taidpu:l	n. 蓄潮池; 潮间带水坑	vi. 进行潮间生物观察
 tiderip	10	'taidrip	潮激
 tidewaiter	10	'taidweitә	n. 海关港口稽查
 tidewater	8	'taidwɒ:tә	n. 潮水, 有潮水域, 低洼海岸
 tideway	9	'taidwei	n. 潮路, 强潮流
-tidied	10	ˈtaidid	v. 使整洁( tidy的过去式和过去分词 ); 使整齐; 使有条理; 整理
-tidier	10	'taidiә(r)	n. 整理者,收拾者
-tidies	10	ˈtaidiz	v. 使整洁( tidy的第三人称单数 ); 使整齐; 使有条理; 整理
+tidied	4	ˈtaidid	v. 使整洁( tidy的过去式和过去分词 ); 使整齐; 使有条理; 整理
+tidier	4	'taidiә(r)	n. 整理者,收拾者
+tidies	4	ˈtaidiz	v. 使整洁( tidy的第三人称单数 ); 使整齐; 使有条理; 整理
 tidily	7		adv. 整洁地, 整齐地
 tidiness	7	'taidinis	n. 整齐, 整洁
-tiding	7	'taɪdɪŋ	vt. 顺应潮水航行（tide的现在分词形式）; 随潮漂移；潮汐涨落
-tidings	10	'taidiŋz	n. 消息
+tiding	3	'taɪdɪŋ	vt. 顺应潮水航行（tide的现在分词形式）; 随潮漂移；潮汐涨落
+tidings	3	'taidiŋz	n. 消息
 tidology	10	tai'dɔlәdʒi	n. 潮汐学
 tidy	4	'taidi	n. 椅子的背罩, 装杂物的容器	a. 整齐的, 有条理的	vt. 弄整齐, 收拾, 整理	vi. 整理, 收拾
 tidy up	4		整理
-tidying	10	ˈtaidiŋ	v. 使整洁( tidy的现在分词 ); 使整齐; 使有条理; 整理
+tidying	4	ˈtaidiŋ	v. 使整洁( tidy的现在分词 ); 使整齐; 使有条理; 整理
 tidytips	10	'taiditips	[复] n.[用作单或复][植](产于美国加利福尼亚州的) 宽舌莱氏菊
 tie	2	tai	n. 带子, 线, 鞋带, 领带, 领结, 关系, 束缚, 平局, 不分胜负	vt. 系, 打结, 扎, 约束, 与...成平局	vi. 结合, 打结, 不分胜负
 tie clip	4	tai klip	领带夹
@@ -5815,8 +5815,8 @@ tieback	9		n. 窗帘钩
 tiebar	10	taɪ'bɑ:	连接条
 tiebeam	10	'taɪbəm	枋
 tiebreaker	8	ˈtaɪbreɪkə(r)	n. 抢7决胜局； 线路中断器
-tied	6	taid	v. 系（tie的过去式和过去分词）
-tied up	6	taɪd ʌp	a. 忙得不可开交的；不得闲的；正在使用的
+tied	2	taid	v. 系（tie的过去式和过去分词）	n. 带子, 线, 鞋带, 领带, 领结, 关系, 束缚, 平局, 不分胜负	vt. 系, 打结, 扎, 约束, 与...成平局	vi. 结合, 打结, 不分胜负
+tied up	2	taɪd ʌp	a. 忙得不可开交的；不得闲的；正在使用的
 tiedown	10	'taɪdaʊn	n. 系紧（栓系）
 tieing	10	'taɪɪŋ	缝线接头；结头
 tieless	10	tailis	a. 没有支持的
@@ -5832,7 +5832,7 @@ tiercet	10	'tiәsit	n. 三行押韵诗句, 三拍子
 tiered	7	tɪəd	vt. 层层排列, 使层叠（tier的过去式与过去分词形式）
 tierney	9		n. (Tierney)人名；(英)蒂尔尼
 tierra	9	ti'erә	高山气候带
-tiers	10	tɪəz	n. 等级( tier的复数形式 ); 包扎的人; 一排高过前面一排的东西; 阶梯座位的一排
+tiers	5	tɪəz	n. 等级( tier的复数形式 ); 包扎的人; 一排高过前面一排的东西; 阶梯座位的一排
 tiewig	10	'taiwi^	n. 后系缎带的假发
 tiexiancum	10	ti:ksi'ænkәm	铁线皴(中国画皴法, 线条僵直, 粗细一致用于画垂直的岩石接合处, 明代画家唐寅、文征明多用此法)
 tiexianmiao	10	ti:ksi'ænmiәu	铁线描(中国画人物衣褶法之一种, 线条僵硬如铁线)
@@ -5840,7 +5840,7 @@ tiferron	10	'tifәrәn	1,2-二羟基苯-3,5-二磺酸二钠
 tiff	8	tif	n. 一口淡酒, 小争吵, 小口角, 淡酒	vi. 小争吵, 生气
 tiffany	8	'tifәni	n. 丝纱罗
 tiffin	10	'tifin	n. <印度>午餐	v. 吃午饭, 供应午餐
-tiffs	10	tɪfs	n. 争吵( tiff的复数形式 ); （酒的）一口; 小饮
+tiffs	8	tɪfs	n. 争吵( tiff的复数形式 ); （酒的）一口; 小饮
 tift	10	tift	特殊的状态、情况或心情
 tig	10	tiɡ	vi. 轻碰；戏弄
 tigaldehyde	10	ti'^ældihaid	惕各醛
@@ -5858,7 +5858,7 @@ tigerish	9	'taigәriʃ	a. 虎一般的, 狂暴的, 残忍的
 tigerling	10	'tai^әliŋ	虎崽子
 tight	3	tait	a. 紧的, 密封的, 吝啬的, 严厉的	adv. 紧紧地
 tight end	3	tait end	（美式足球）边锋; 紧经
-tight fitting	4	tait ˈfitiŋ	密封连接
+tight fitting	3	tait ˈfitiŋ	密封连接
 tight schedule	3	tait ˈʃedju:əl	排得紧紧的时间表，难以遵守的时间表
 tight-ass	10	'taitæs	[美国俚语]	n. 死板的人, 拘泥的人；死心眼儿；小气的人, 吝啬鬼	a. 死板的；(衣服)紧贴屁股的[亦作 tight-arse]
 tight-assed	10	'taitæst	a. [美国俚语、粗俗语]；死板的, 拘泥的, 一本正经的, 规矩的, 传统的, 有约束的, 夹着尾巴做人的
@@ -5868,11 +5868,11 @@ tight-laced	10	'taitleist	a. 带子扣得很紧的, 不苟言笑的
 tight-mouthed	10	'tait'majðd, -'majθt	a. 守口如瓶的
 tighten	4	'taitn	vt. 勒紧, 使变紧	vi. 变紧, 绷紧
 tighten up	4	ˈtaɪtn ʌp	使紧密, 加强; 收紧
-tightened	8	ˈtaɪtnd	v. 收紧( tighten的过去式和过去分词 ); （使）变紧; （使）绷紧; 加紧
+tightened	4	ˈtaɪtnd	v. 收紧( tighten的过去式和过去分词 ); （使）变紧; （使）绷紧; 加紧
 tightener	10	'taitәnә	n. 紧带轮	[化] 收紧器; 张紧装置
-tightening	6	'taitniŋ	[化] 拧紧
-tightens	10	ˈtaɪtnz	v. 收紧( tighten的第三人称单数 ); （使）变紧; （使）绷紧; 加紧
-tighter	8	taitə	a. 紧的( tight的比较级 ); （安排）紧凑的; 紧身的; 严密的
+tightening	4	'taitniŋ	[化] 拧紧
+tightens	4	ˈtaɪtnz	v. 收紧( tighten的第三人称单数 ); （使）变紧; （使）绷紧; 加紧
+tighter	3	taitə	a. 紧的( tight的比较级 ); （安排）紧凑的; 紧身的; 严密的
 tightfisted	8	'tait'fistid	a. 吝啬的
 tightfitting	10	'tait'fitiŋ	a. (衣服)紧身的,贴身的
 tightknit	10	'tait'nit	a. 编紧的, 组织严密的, 构造结实的
@@ -5880,8 +5880,8 @@ tightlipped	10	'tait'lipt	a. 闭紧双唇的；嘴紧的；守口如瓶的
 tightly	3	'taitli	adv. 紧紧地, 坚固地
 tightness	7	'taitnis	n. 坚固, 紧密	[化] 紧度; 严密度
 tightrope	7	'taitrәup	n. 拉紧的绳索
-tightropes	10	ˈtait-rəups	n. （供走索者表演用的）绷索, 钢丝( tightrope的复数形式 )
-tights	6	taits	n. 紧身衣裤
+tightropes	7	ˈtait-rəups	n. （供走索者表演用的）绷索, 钢丝( tightrope的复数形式 )
+tights	3	taits	n. 紧身衣裤
 tightwad	9	'taitwɒd	n. 吝啬鬼
 tightwire	10	'taitwaiә	n. 绷紧的钢索
 tiglaldehyde	10	ti^'lældhaid	(=tiglic aldehyde)惕各醛
@@ -5895,7 +5895,7 @@ tigon	10	ˊtaigәn	n. 虎狮
 tigonin	10	'tai^әnin	惕告宁
 tigre	9		n. (Tigre)人名；(西)蒂格雷	蒂格雷人
 tigress	9	'taigris	n. 母虎, 雌虎
-tigresses	10	ˈtaɪgrɪsiz	n. 母老虎( tigress的复数形式 ); 凶悍的女人
+tigresses	9	ˈtaɪgrɪsiz	n. 母老虎( tigress的复数形式 ); 凶悍的女人
 tigretier	10	,ti^reti'e	提格雷舞蹈狂(一种歇斯底里性舞蹈狂)
 tigrine	10	'tai^rain	a. 虎的,(尤指颜色)似虎的
 tigris	9	'tai^ris	n. 底格里斯河（西南亚, 流经土尔其和伊拉克）
@@ -5920,35 +5920,35 @@ tile cutter	5	tail ˈkʌtə	瓷砖刀
 tile in	4		用砖瓦围住
 tile roof	4	tail ru:f	瓦屋顶
 tileboard	10	'tail,bɔ:d	花砖饰板
-tiled	6	taid	a. 用砖瓦覆盖的, 瓦状叠覆的	[计] 平铺的
+tiled	4	taid	a. 用砖瓦覆盖的, 瓦状叠覆的	[计] 平铺的
 tilefishxanthin	10	tailfiʃ'zænθin	胡萝卜二醇
 tiler	9	'tailә	n. 砖瓦匠, 秘密会所看守人
-tiles	8		n. 瓷砖（tile的复数形式）
+tiles	4		n. 瓷砖（tile的复数形式）	n. 砖瓦, 瓷砖, 瓦片	vt. 铺以瓦, 铺以瓷砖	[计] 平铺
 tilestone	10	'tailstәjn	n. 石瓦, 石板
 tiliaceous	10	,tili'eiʃәs	a. 椴科植物的
-tiling	8	'tailiŋ	n. 盖瓦, 铺瓷砖, 瓦类, 花砖
+tiling	4	'tailiŋ	n. 盖瓦, 铺瓷砖, 瓦类, 花砖
 till	3	til	prep. 直到, 在...以前, 迄	conj. 直到...为止	vt. 耕种	n. 放钱的抽屉, 备用现金, 冰碛
 till now	3		直到目前
 till the earth	3		耕种,种地,务农
 till the land	3		耕地,种田,务农
 till then	3		直到那时
 tillage	8	'tilidʒ	n. 耕种, 耕地, 耕作
-tilled	9	tild	v. 耕作, 犁地( till的过去式和过去分词 )
+tilled	3	tild	v. 耕作, 犁地( till的过去式和过去分词 )
 tiller	6	'tilә	n. 耕种者, 分蘖	vi. 分蘖
-tillered	10	'tɪlə	n. [船] 舵柄；农夫	vi. 分蘖	n. (Tiller)人名；(英、德、捷)蒂勒
-tillering	10	'tɪlərɪŋ	分蘖
+tillered	6	'tɪlə	n. [船] 舵柄；农夫	vi. 分蘖	n. (Tiller)人名；(英、德、捷)蒂勒
+tillering	6	'tɪlərɪŋ	分蘖
 tillerman	10	'tɪlərmæn	舵工; 转舵手
-tillers	10	ˈtɪləz	n. <植>分蘖( tiller的名词复数 ); （小船的）舵柄; 耕种者; 耕作机
+tillers	6	ˈtɪləz	n. <植>分蘖( tiller的名词复数 ); （小船的）舵柄; 耕种者; 耕作机
 tilleul	10	ti'ljәl	淡绿黄色
 tilley	8	'tili	[植]巴豆籽
 tilleyite	10	'tileiait	粒硅钙石
 tillicum	10	'tilikәm	n. <美方>朋友
-tilling	9		v. 耕耘；耕种（till的现在分词）
+tilling	3		v. 耕耘；耕种（till的现在分词）	prep. 直到, 在...以前, 迄	conj. 直到...为止	vt. 耕种
 tilloid	10	'tilɔid	类冰碛岩, 类冰碛物
 tillot	10	'tilәt	织物包布, 包装用织物
 tillotson	9		n. (Tillotson)人名；(英)蒂洛森
 tillow	10	tɪ'ləʊ	分蘖
-tills	10	tilz	n. （大商店中的）交款处, 收银台( till的名词复数 ); （现金出纳机的）放钱的抽屉	v. 耕作, 犁地( till的第三人称单数 )
+tills	3	tilz	n. （大商店中的）交款处, 收银台( till的名词复数 ); （现金出纳机的）放钱的抽屉	v. 耕作, 犁地( till的第三人称单数 )
 tilly	8	'tili	n. 蒂莉(Mathilda 的昵称,亦作 Tillie)(f.)
 tilmadochoid	10	tilmә'dɔkɔid	具绒泡菌特性的
 tilmus	10	'tilmәs	摸空, 捉空摸床
@@ -5958,24 +5958,24 @@ tilt at	4		攻击,抨击,奚落,把矛头指向…
 tilt-a-whirl	10	tilt ei hwə:l	n. 摩天轮，旋转椅
 tilt-rotor	10	'tɪltr'əʊtər	n. 斜旋翼飞机
 tilt-top	10	'tɪltt'ɒp	俯仰云台
-tilted	7		a. 倾斜的, 翘起的
+tilted	4		a. 倾斜的, 翘起的
 tilter	10	'tiltә	n. 倾倒者
 tilth	9	tilθ	n. 耕作, 耕地
-tilting	8	'tiltiŋ	[电] 倾斜
+tilting	4	'tiltiŋ	[电] 倾斜
 tiltmeter	10	'tilt.mi:tә	n. 倾斜计
-tilts	10	tilts	n. （意欲赢得某物或战胜某人的）企图, 尝试( tilt的名词复数 )	v. （使）倾斜( tilt的第三人称单数 )
+tilts	4	tilts	n. （意欲赢得某物或战胜某人的）企图, 尝试( tilt的名词复数 )	v. （使）倾斜( tilt的第三人称单数 )
 tiltyard	10	'tiltjɑ:d	n. (古代)骑士比武场
 tim	3	tim	n. 蒂姆（男子名）
 timang	10	'timæŋ	锑锰钢
 timbal	10	'timbәl	n. 铜鼓, 鼓膜
 timbale	9	tæm'bɑ:l, 'timbәl	香烤三味(用鸡、虾、鱼, 加入大量作料, 在鼓形容器内烘烤)
-timbales	10	tim'bɑ:liz	[复] n.蒂姆巴尔鼓
+timbales	9	tim'bɑ:liz	[复] n.蒂姆巴尔鼓
 timber	3	'timbә	n. 木材, 木料	vt. 用木材建造
 timber toe	3		木腿
 timber tree	3	ˈtimbə tri:	成材木
 timber wolf	4	ˈtimbə wulf	n. 大灰狼（产于北美）; 林狼
 timber yard	3	ˈtimbə jɑ:d	n. 木场, 堆木场
-timbered	8	'timbәd	a. 长满树木的, 树木茂盛的, 木制的
+timbered	3	'timbәd	a. 长满树木的, 树木茂盛的, 木制的
 timberhead	10	'timbәhed	n. 船肋骨端头
 timberheaded	10	'timbәhedid	n. 愚蠢的
 timbering	10	'timbәriŋ	n. 木材, 木结构
@@ -6059,11 +6059,11 @@ time-weighted	10	'taɪmw'eɪtɪd	时间加权的
 time-worn	10	taim wɔ:n	a. 久经使用的；陈旧的；古旧的; 日久年深
 timebomb	9	taɪm'bɒm	定时炸弹
 timecard	9	table	n. 工作时间记录卡,考勤卡
-timed	7	taimd	a. 时控的；定时的, 同步的
+timed	1	taimd	a. 时控的；定时的, 同步的
 timeframe	8	taɪmfreɪm	n. 时间表
 timehonored	10	taɪm'həʊnrd	自古以来的; 历史悠久的; 久享盛名的; 由来已久的
 timekeeper	8	'taim.ki:pә	n. 工作时间记录员, 计时员, 钟表	[经] 记时员, 计工员
-timekeepers	10	ˈtaɪmˌki:pəz	n. （尤指体育赛事中的）计时员( timekeeper的复数形式 ); 计时器; 出勤时间计时员; 打拍子的人
+timekeepers	8	ˈtaɪmˌki:pəz	n. （尤指体育赛事中的）计时员( timekeeper的复数形式 ); 计时器; 出勤时间计时员; 打拍子的人
 timekeeping	8		[经] 计时
 timeless	5	'taimlis	a. 无时间限制的, 不受时间影响的, 永恒的
 timelessly	9	'taɪmləslɪ	adv. 无日期地; 永久地, 无限地
@@ -6074,14 +6074,14 @@ timely	5	'taili	a. 及时的, 适时的	adv. 及时地
 timely manner	5		及时的方式
 timeous	10	'taimәs	a. <苏格兰> = timely
 timepiece	8	'taimpi:s	n. 时钟, 钟
-timepieces	10	'taɪmpi:sɪz	n. 时钟, 座钟( timepiece的复数形式 )
+timepieces	8	'taɪmpi:sɪz	n. 时钟, 座钟( timepiece的复数形式 )
 timepleaser	10	'taim,pli:zә(r)	n. <废> = timeserver
 timer	6	'taimә	n. 计时员, 计时器	[计] 计时器
-timers	10	ˈtaɪməz	n. 定时器( timer的复数形式 ); 点火调节装置; 时计; （比赛中用的）跑表
-times	5	taimz	n. 时代, 境遇, 时报
-times sign	5		乘号
-times square	5		泰晤士广场（位于美国纽约市曼哈顿区）
-times without number	5		无数次, 常常
+timers	6	ˈtaɪməz	n. 定时器( timer的复数形式 ); 点火调节装置; 时计; （比赛中用的）跑表
+times	1	taimz	n. 时代, 境遇, 时报
+times sign	1		乘号
+times square	2		泰晤士广场（位于美国纽约市曼哈顿区）
+times without number	1		无数次, 常常
 timesaver	10	'taɪmseɪvər	n. 节省时间的事物或因素
 timesaving	10	'taimseiviŋ	a. 节省时间的
 timescale	6	ˈtaɪmskeɪl	时间表[尺度], 时标, 时间量程
@@ -6093,9 +6093,9 @@ timeset	10	ˊtaimset	时间设置
 timeshare	8		a. 分时享用度假别墅的
 timespan	8		[医]（罗氏公司）定时释放片剂
 timetable	4	'taimteibl	n. 时间表
-timetabled	8	'taɪmteɪb(ə)l	n. (火车、飞机等的)时刻表；计划表；时间表；课程表	vt., vi. [英国英语]为…编(或制定)时间表(或课程表)；把…编入时间表(或课程表)
-timetables	10	ˈtaɪmˌteɪbəlz	n. 交通工具的运行时间表( timetable的复数形式 ); 计划; 课程表
-timetabling	9	'taɪm,teblɪŋ	v. （英）为…编时间表（timetable的ing形式）	n. 根据时间表安排；制定时间表
+timetabled	4	'taɪmteɪb(ə)l	n. (火车、飞机等的)时刻表；计划表；时间表；课程表	vt., vi. [英国英语]为…编(或制定)时间表(或课程表)；把…编入时间表(或课程表)
+timetables	4	ˈtaɪmˌteɪbəlz	n. 交通工具的运行时间表( timetable的复数形式 ); 计划; 课程表
+timetabling	4	'taɪm,teblɪŋ	v. （英）为…编时间表（timetable的ing形式）	n. 根据时间表安排；制定时间表
 timetested	10	'tɪmi:tɪstɪd	经过时间检验的
 timework	10	'taimwә:k	n. 计时工作
 timeworks	10	'taɪmwɜːk	n. 计时工作
@@ -6159,7 +6159,7 @@ tinction	10	'tiŋkʃәn	着色, 染色
 tinctorial	10	tiŋk'tɔ:riәl	a. 色泽的, 染色的, 着色的	[医] 染色的
 tincts	10	tɪŋkt	n. 色彩；颜色	a. 染色的, 着色的	vt. 着色于；使有风味
 tincture	8	'tiŋktʃә	n. 酊, 颜色, 色调, 染料, 气息, 气味	vt. 染, 使有气息
-tinctures	10	ˈtiŋktʃəz	n. 酊剂( tincture的名词复数 )
+tinctures	8	ˈtiŋktʃəz	n. 酊剂( tincture的名词复数 )
 tind	10	tind	山峰；角峰
 tindal	9	'tindәl	n. (英国殖民统治时期的)印度籍海军军士,印度籍监工
 tindalo	10	tin'deilәu	菲律宾缅茄, 这种乔木的木材
@@ -6176,38 +6176,38 @@ tinfoil	8	'tinfɒil	n. 锡箔
 ting	7	tiŋ	n. 叮当声, 叮叮声	v. (使)发叮叮声
 tinge	6	tindʒ	n. 色调, 色彩, 气味, 气息	vt. 染, 使带气息
 tinger	10	tɪn(d)ʒ	vt. 着淡色于…；微染：；使带有…气息(或气味、味道、色彩等)：	n. (较淡的)色泽, 色调, 色彩；气息；风味；味道；痕迹
-tinges	10	tindʒz	n. 细微的色彩, 一丝痕迹( tinge的名词复数 )
-tinging	10	'tɪndʒɪŋ	v. （使）发丁丁声( ting的现在分词 )
+tinges	6	tindʒz	n. 细微的色彩, 一丝痕迹( tinge的名词复数 )
+tinging	7	'tɪndʒɪŋ	v. （使）发丁丁声( ting的现在分词 )	n. 叮当声, 叮叮声	v. (使)发叮叮声
 tingitamine	10	,tindʒi'tæmin	氨基嘧啶丙氨酸
 tinglass	10	'tin^lɑ:s; -^læs	n. <废>[化]铋
 tingle	6	'tiŋgl	vi. 激动, 感到刺痛, 抖动	vt. 使感刺痛	n. 刺痛, 震颤, 耳鸣
-tingled	10	ˈtiŋɡld	v. 有刺痛感( tingle的过去式和过去分词 )
-tingles	10	ˈtiŋɡlz	n. 刺痛感( tingle的名词复数 )	v. 有刺痛感( tingle的第三人称单数 )
-tingling	8		[医] 麻刺感
+tingled	6	ˈtiŋɡld	v. 有刺痛感( tingle的过去式和过去分词 )
+tingles	6	ˈtiŋɡlz	n. 刺痛感( tingle的名词复数 )	v. 有刺痛感( tingle的第三人称单数 )
+tingling	6		[医] 麻刺感
 tingly	10	'tiŋɡli	a. 有刺痛感的；引起激动的
-tings	10	tiŋz	v. （使）发丁丁声( ting的第三人称单数 )
+tings	7	tiŋz	v. （使）发丁丁声( ting的第三人称单数 )
 tinhorn	10	'tinhɒ:n	n. 假装有钱, 徒有虚名的人
-tinier	10	ˈtainiə	a. 极小的, 微小的( tiny的比较级 )
+tinier	2	ˈtainiə	a. 极小的, 微小的( tiny的比较级 )	a. 很少的, 微小的
 tinily	10	'tainili	adv. 极小地,微小地
 tininess	10	'taininis	n. 极小,微小
 tink	9	tiŋk	vi.& n.(发)丁当声,(发)丁零声
 tinkal	10	'tiŋkәl	n. 粗硼砂
 tinker	6	'tiŋkә	n. 补锅匠, 会做各种修补活计的人	vi. 做焊锅匠, 笨拙的修补	vt. 修补
 tinkerbell	9		n. 小叮当；小仙女（彼得・潘故事中的人物）
-tinkered	10	ˈtɪŋkəd	v. 做焊锅匠( tinker的过去式和过去分词 ); 焊补; 胡乱修补; 笨手笨脚地做某事
+tinkered	6	ˈtɪŋkəd	v. 做焊锅匠( tinker的过去式和过去分词 ); 焊补; 胡乱修补; 笨手笨脚地做某事
 tinkerer	8	'tɪŋkərər	n. 喜欢捣鼓小器具、小发明的人
-tinkering	8		[机] 铸补
+tinkering	6		[机] 铸补
 tinkerly	10	'tiŋkәli	a. 补锅工人似的, 粗笨的, 拙劣的
-tinkers	10	ˈtɪŋkəz	n. 笨拙的工人( tinker的名词复数 ); （补壶、锅等流动的）补锅工人; 能做各种小修小补的人; <美>小鲭鱼	v. 做焊锅匠( tinker的第三人称单数 ); 焊补; 胡乱修补; 笨手笨脚地做某事
+tinkers	6	ˈtɪŋkəz	n. 笨拙的工人( tinker的名词复数 ); （补壶、锅等流动的）补锅工人; 能做各种小修小补的人; <美>小鲭鱼	v. 做焊锅匠( tinker的第三人称单数 ); 焊补; 胡乱修补; 笨手笨脚地做某事
 tinkle	8	'tiŋkl	n. 叮当声	vt. 使发丁当的声, 叮当地发出	vi. 叮当作响
-tinkled	10	ˈtɪŋkəld	v. （使）发出丁当声, （使）发铃铃声( tinkle的过去式和过去分词 ); 叮当响着发出, 铃铃响着报出
+tinkled	8	ˈtɪŋkəld	v. （使）发出丁当声, （使）发铃铃声( tinkle的过去式和过去分词 ); 叮当响着发出, 铃铃响着报出
 tinkler	10	'tiŋklә	n. 补锅匠
-tinkles	10	ˈtɪŋkəlz	n. 丁当声, 铃铃声( tinkle的名词复数 ); <英><口>一次电话	v. （使）发出丁当声, （使）发铃铃声( tinkle的第三人称单数 ); 叮当响着发出, 铃铃响着报出
+tinkles	8	ˈtɪŋkəlz	n. 丁当声, 铃铃声( tinkle的名词复数 ); <英><口>一次电话	v. （使）发出丁当声, （使）发铃铃声( tinkle的第三人称单数 ); 叮当响着发出, 铃铃响着报出
 tinkling	7	'tiŋkliŋ	n. 叮叮声
 tinkly	9	'tiŋkli	a. 叮当响的
 tinman	10	'tinmәn	n. 锡匠, 镀锡铁皮制品经销商	[计] "锡人"要求
 tinmen	10	'tɪnmən	n. 洋铁器商；洋铁匠
-tinned	6	tind	a. 镀锡的, 包马口铁的, 包锡的, (英)罐装的	[电] 镀锡的
+tinned	3	tind	a. 镀锡的, 包马口铁的, 包锡的, (英)罐装的	[电] 镀锡的
 tinner	10	'tinә	n. 锡矿工, 洋铁匠, 罐头商	[机] 白铁工
 tinnery	10	'tinәri	n. 锡矿山,炼锡厂
 tinnient	10	'tiniәnt	a. 丁当响的,发丁零声的
@@ -6222,10 +6222,10 @@ tinpot	10	'tinpɒt	a. 劣质的, 不值钱的, 无足轻重的
 tinsel	8	'tinsl	n. 金属丝, 金属箔, 俗丽的东西	a. 金属箔制的, 闪亮的, 俗丽的, 华而不实的	vt. 用金属箔装饰, 虚饰
 tinseled	10	ˈtinsəld	v. 用金箔装饰( tinsel的过去式和过去分词 )
 tinseling	10	ˈtinsəlɪŋ	v. 用金箔装饰( tinsel的现在分词 )
-tinselled	10	'tɪns(ə)l	n. 金属箔；金属丝；夹有闪光金、银丝的毛织物, 金银丝交织物	a. 金属箔(或丝)制的；饰有金银箔(或丝)的；华而不实的；虚饰的	vt. 用金银箔(或丝)装饰；似用金属丝装饰：；使外表华丽, 虚饰
-tinselling	10	'tɪns(ə)l	n. 金属箔；金属丝；夹有闪光金、银丝的毛织物, 金银丝交织物	a. 金属箔(或丝)制的；饰有金银箔(或丝)的；华而不实的；虚饰的	vt. 用金银箔(或丝)装饰；似用金属丝装饰：；使外表华丽, 虚饰
+tinselled	8	'tɪns(ə)l	n. 金属箔；金属丝；夹有闪光金、银丝的毛织物, 金银丝交织物	a. 金属箔(或丝)制的；饰有金银箔(或丝)的；华而不实的；虚饰的	vt. 用金银箔(或丝)装饰；似用金属丝装饰：；使外表华丽, 虚饰
+tinselling	8	'tɪns(ə)l	n. 金属箔；金属丝；夹有闪光金、银丝的毛织物, 金银丝交织物	a. 金属箔(或丝)制的；饰有金银箔(或丝)的；华而不实的；虚饰的	vt. 用金银箔(或丝)装饰；似用金属丝装饰：；使外表华丽, 虚饰
 tinselly	10	'tɪnsəlɪ	a. 华而不实的, 虚有其表的; 金属箔(或丝)的；金属箔(或丝)状的
-tinsels	10	ˈtinsəlz	v. 用金箔装饰( tinsel的第三人称单数 )
+tinsels	8	ˈtinsəlz	v. 用金箔装饰( tinsel的第三人称单数 )
 tinseltown	9	'tinsəltaun	n. 浮华城（指好莱坞）
 tinsley	9		n. (Tinsley)人名；(英)廷斯利
 tinsmith	9	'tinsmiθ	n. 锡匠, 洋铁匠
@@ -6233,8 +6233,8 @@ tinsnips	10	'tɪnsnɪps	n. 夹铁钳
 tint	6	tint	n. 色彩, 浅色	vt. 染色于
 tintack	10	'tintæk	n. 镀锡大头钉
 tintantalite	10	tin'tæntә,lait	锡钽铁矿
-tinted	7		a. 着色的, 带色彩的
-tinting	8	'tintiŋ	着色, 染色(的阶段或过程)
+tinted	6		a. 着色的, 带色彩的
+tinting	6	'tintiŋ	着色, 染色(的阶段或过程)
 tintinnabular	10	,tinti'næbjjlә(r)	a. 铃的, 发丁丁声的
 tintinnabulary	10	tɪntɪ'næbjʊlərɪ	a. 铃的, 铃声的, 丁当响的
 tintinnabulation	10	tintinæbjj'leiʃ(ә)n	n. 铃声, 叮当声
@@ -6286,12 +6286,12 @@ tippet	8	'tipit	n. 女式披肩, (围巾等的)下垂部分
 tippett	9		n. (Tippett)人名；(英)蒂皮特
 tippex	9	'tɪpeks	[医]修正液
 tippiness	10	'tipinis	羊毛尖端风化损伤
-tipping	8	'tipiŋ	n. 倾卸台
+tipping	2	'tipiŋ	n. 倾卸台
 tipple	7	'tipl	vt. (习惯性地)少量饮(酒)	vi. 饮酒	n. 酒, 含酒饮料
-tippled	10	'tɪp(ə)l	n. 酒；烈酒	vi. 饮酒	vt. 习惯性地饮酒
+tippled	7	'tɪp(ə)l	n. 酒；烈酒	vi. 饮酒	vt. 习惯性地饮酒
 tippler	10	'tiplә	n. 酒鬼, 酒量大的人
-tipples	10	ˈtiplz	n. 致醉的饮料, 烈酒( tipple的名词复数 )
-tippling	10	'tɪp(ə)l	n. 酒；烈酒	vi. 饮酒	vt. 习惯性地饮酒
+tipples	7	ˈtiplz	n. 致醉的饮料, 烈酒( tipple的名词复数 )
+tippling	7	'tɪp(ə)l	n. 酒；烈酒	vi. 饮酒	vt. 习惯性地饮酒
 tippy	9	'tipi	a. 头等的, 容易倾斜的, 多绒尖的
 tippytoe	10	'tipitәj	n. , vi., a & adv.<口> = tiptoe
 tipsify	10	'tipsifai	vt.使喝醉,使微醉
@@ -6299,19 +6299,19 @@ tipsily	10	'tipsili	adv. 喝醉地, 倾斜地
 tipsiness	10	'tipsinis	n. 醉酒, 倾斜
 tipstaff	10	'tipstɑ:f	n. (法庭上的)法警,(旧时和以标志执法人员职位的)金属头手杖,(持金属头手杖的)执法人员
 tipster	9	'tipstә	n. 情报贩子	[法] 通报秘密消息者, 泄露内情者
-tipsters	10	ˈtipstəz	n. 提供（赛马等）内幕消息的人( tipster的复数形式 )
+tipsters	9	ˈtipstəz	n. 提供（赛马等）内幕消息的人( tipster的复数形式 )
 tipsy	7	'tipsi	a. 喝醉的, 倾斜的
 tiptilt	10	'tiptilt	vt.[常用过去分词形式]使尖端翘起
 tiptoe	6	'tiptәu	n. 脚尖	vi. 用脚尖走	adv. 踮着脚	a. 踮着脚走的, 偷偷摸摸的
-tiptoed	10	ˈtɪpˌtəʊd	v. 踮着脚走, 蹑手蹑脚地走( tiptoe的过去式和过去分词 ); 转弯抹角地谈论
-tiptoeing	10	ˈtɪpˌtəʊɪŋ	v. 踮着脚走, 蹑手蹑脚地走( tiptoe的现在分词 ); 转弯抹角地谈论
-tiptoes	10	ˈtɪpˌtəʊz	v. 踮着脚走, 蹑手蹑脚地走( tiptoe的第三人称单数 ); 转弯抹角地谈论
+tiptoed	6	ˈtɪpˌtəʊd	v. 踮着脚走, 蹑手蹑脚地走( tiptoe的过去式和过去分词 ); 转弯抹角地谈论
+tiptoeing	6	ˈtɪpˌtəʊɪŋ	v. 踮着脚走, 蹑手蹑脚地走( tiptoe的现在分词 ); 转弯抹角地谈论
+tiptoes	6	ˈtɪpˌtəʊz	v. 踮着脚走, 蹑手蹑脚地走( tiptoe的第三人称单数 ); 转弯抹角地谈论
 tiptop	9	'tiptɒp	n. 顶点, 绝顶, 头等	a. 最高的, 极好的	adv. 在顶点, 非常好地
 tiptopper	10	'tip,tɔpә(r)	n. <口>头等人物,第一流货色
 tiptronic	10	tɪpt'rɒnɪk	n. 手动/自动一体化变速箱
 tiradaet	10	'tirәdi:t	粘合剂
 tirade	7	'taireid	n. 激烈的长篇演说
-tirades	10	ˈtaɪˌreɪdz	n. 激烈的长篇指责或演说( tirade的复数形式 )
+tirades	7	ˈtaɪˌreɪdz	n. 激烈的长篇指责或演说( tirade的复数形式 )
 tirage	10	ti'rɑ:ʒ	香槟酒发酵
 tiramisu	8	ˌtɪrəmɪ'sʊ	n. 提拉米苏
 tirana	8		n. 地拉那（阿尔巴尼亚的首都）
@@ -6334,7 +6334,7 @@ tiresome	6	'taiәsәm	a. 累人的, 烦人的
 tiresomely	9	'taiəsəmli	adv. 令人厌倦地；累人地
 tirewoman	10	'taiә.wumәn	n. 侍女, 女化妆助手
 tirilite	10	'tiri,lait	条纹花岗闪长岩
-tiring	6	'taiәriŋ	a. 引起疲劳的, 累人的	[医] 轮箍术(髌骨骨折时)
+tiring	3	'taiәriŋ	a. 引起疲劳的, 累人的	[医] 轮箍术(髌骨骨折时)
 tirium	10	'tiriәm	瘠地群落, 崎岖地群落
 tirl	10	tə:l	vt. 使(门锁等)发出格格声; 使旋转	vi. (门锁等)发出格格声; (在下降等时)旋转	n. 旋转栅门；旋转式车轮
 tiro	10	'taiәrәu	n. 初学者, 生手
@@ -6352,7 +6352,7 @@ tissierography	10	tisiә'rɔ^rәfi	梯西埃凸雕法(将钢笔画或铅笔画�
 tissot	10	'tisɔt	船舷护索
 tissue	3	'tiʃu:	n. 薄的织物, 薄纱, 棉纸, 组织, 一套	[化] 组织
 tissue paper	3	ˈtisju: ˈpeipə	n. 棉纸, 薄纸; 薄棉纸; 绵纸; 薄页纸
-tissuing	10	'tɪʃuː; 'tɪsjuː	n. 纸巾；薄纱；一套	vt. 饰以薄纱；用化妆纸揩去
+tissuing	3	'tɪʃuː; 'tɪsjuː	n. 纸巾；薄纱；一套	vt. 饰以薄纱；用化妆纸揩去
 tiswin	10	tiz'wi:n	n. (美国西南部印第安人酿制的)发酵饮料
 tit	5	tit	n. 山雀, 打击, 轻佻女人, 奶头, 按钮	[医] 三碘甲状腺氨酸
 tit-bit	10	'tɪtbɪt	n. 珍品（少量吸引人的东西）；珍闻（有趣的消息）
@@ -6379,7 +6379,7 @@ titanothere	10	tai'tænәθiә(r)	n. [古生]雷兽(始新世和渐新世一种�
 titanyl	10	'taitәnil	钛氧(基)
 titar	10	'titә	蒂塔(亚洲南部一种鹧鸪)
 titbit	7	'titbit	n. 珍品, 珍闻
-titbits	10	ˈtɪtˌbɪts	n. （食物, 消息的）精选, 珍品( titbit的复数形式 ); 拾零; 花边新闻
+titbits	7	ˈtɪtˌbɪts	n. （食物, 消息的）精选, 珍品( titbit的复数形式 ); 拾零; 花边新闻
 titch	8		（用于谈论或称呼）小不点儿, 娃儿
 titchy	9	'tɪtʃi	a. 非常小的
 titer	9	'taitә	n. 滴定度, 滴定量	[化] 滴定度
@@ -6388,18 +6388,18 @@ titfers	10	'tɪtfə	n. 帽子
 titford	7		[人名] 蒂特福德
 tithable	10	'taiðәbl	a. 可征什一税的
 tithe	7	taið	n. 什一税, 十分之一, 小部分	vt. 课什一税	vi. 缴什一税
-tithed	10	taɪð	n. 什一税；小部分	vi. 缴什一税	vt. 课什一税
-tithes	10	taiðz	n. （宗教捐税）什一税, 什一的教区税, 小部分( tithe的名词复数 )
-tithing	8	'taiðiŋ	n. 什一的课税, 十家区
+tithed	7	taɪð	n. 什一税；小部分	vi. 缴什一税	vt. 课什一税
+tithes	7	taiðz	n. （宗教捐税）什一税, 什一的教区税, 小部分( tithe的名词复数 )
+tithing	7	'taiðiŋ	n. 什一的课税, 十家区
 tithingman	10	'taiðiŋmæn	n. (古时英国的)十户区区长; (英国的)地方治安官; 什一税收税员; 警察
 tithingmen	10	'taiðiŋmæn; -men; -mən	n. tithingman的变形
 titi	9	ti'ti:	狨(绢毛猴)(产于巴西和玻利维亚)
 titian	8	'tiʃiәn	n. 赤褐色, 橙红色
 titilla	10	tai'tilә	雄性突
 titillate	7	'titileit	vt. 呵...痒, 使觉得痒, 使兴奋, 使高兴, 使愉快
-titillated	10	ˈtɪtlˌeɪtid	v. 使觉得痒( titillate的过去式和过去分词 ); 逗引; 激发; 使高兴
-titillates	10	ˈtɪtlˌeɪts	n. 使觉得痒( titillate的名词复数 ); 逗引; 激发; 使高兴	v. 使觉得痒( titillate的第三人称单数 ); 逗引; 激发; 使高兴
-titillating	8	ˈtitileitiŋ	a. 使人痒痒的； 使人激动的, 令人兴奋的	v. 使觉得痒( titillate的现在分词 ); 逗引; 激发; 使高兴
+titillated	7	ˈtɪtlˌeɪtid	v. 使觉得痒( titillate的过去式和过去分词 ); 逗引; 激发; 使高兴
+titillates	7	ˈtɪtlˌeɪts	n. 使觉得痒( titillate的名词复数 ); 逗引; 激发; 使高兴	v. 使觉得痒( titillate的第三人称单数 ); 逗引; 激发; 使高兴
+titillating	7	ˈtitileitiŋ	a. 使人痒痒的； 使人激动的, 令人兴奋的	v. 使觉得痒( titillate的现在分词 ); 逗引; 激发; 使高兴
 titillation	8		[医] 搔痒, 撩痒
 titillator	10	'titileitә	(昆虫)阳(茎)端突
 titivate	10	'titiveit	v. 打扮, 装饰, 化妆
@@ -6414,10 +6414,10 @@ title role	1		剧名角色
 title track	2	ˈtaitl træk	n. （与专辑同名的）主打曲目, 主打歌
 title-deed	10	'taɪtld'i:d	土地证
 title-holder	10	ˈtaɪtlˌhəʊldə	n. 冠军保持者
-titled	8	'taitld	a. 有头衔的	[法] 有官衔的, 有爵位的
+titled	1	'taitld	a. 有头衔的	[法] 有官衔的, 有爵位的
 titleholder	10	'taitl.hәuldә	n. 冠军保持者, 有头衔者
 titler	10	'taɪtlər	字幕拍录装置, 字幕编写员
-titling	9	'taitliŋ	n. 标题的烫印, 烫印的标题
+titling	1	'taitliŋ	n. 标题的烫印, 烫印的标题
 titlist	9	'taitlist	n. 冠军保持者
 titlo	10	'titlәu	(教会斯拉夫语的)略语符号
 titman	10	'titmәn	n. (一窝猪中)最小的猪
@@ -6429,17 +6429,17 @@ titoki	10	ti'tәuki	高大鸡尾莲
 titone	10	'titәun	钛铅钡白
 titratable	10	'taitreitәbl	可滴定的
 titrate	9	'titreit	v. 用滴定法测量
-titrated	10	ˈtaitreitid	v. 用滴定法测量( titrate的过去式和过去分词 )
-titrating	10	ˈtaitreitɪŋ	v. 用滴定法测量( titrate的现在分词 )
+titrated	9	ˈtaitreitid	v. 用滴定法测量( titrate的过去式和过去分词 )
+titrating	9	ˈtaitreitɪŋ	v. 用滴定法测量( titrate的现在分词 )
 titration	8	ti'treiʃәn	n. 滴定	[化] 滴定; 滴定法
 titre	8		n. 滴定率, 效价, 滴度, 滴定度	[化] 滴度; 滴定度
-tits	10	'tɪts	n. 以牙还牙( tit的复数形式 ); <古>小马; 山雀; 奶头
+tits	5	'tɪts	n. 以牙还牙( tit的复数形式 ); <古>小马; 山雀; 奶头
 titter	8	'titә	n. 嗤笑, 傻笑	vi. 吃吃地笑, 傻笑
-tittered	10	ˈtitəd	v. 窃笑, 傻笑( titter的过去式和过去分词 )
-tittering	10	ˈtitərɪŋ	v. 窃笑, 傻笑( titter的现在分词 )
-titters	10	ˈtitəz	n. 短促而神经质的笑( titter的名词复数 )	v. 窃笑, 傻笑( titter的第三人称单数 )
+tittered	8	ˈtitəd	v. 窃笑, 傻笑( titter的过去式和过去分词 )
+tittering	8	ˈtitərɪŋ	v. 窃笑, 傻笑( titter的现在分词 )	n. 嗤笑, 傻笑	vi. 吃吃地笑, 傻笑
+titters	8	ˈtitəz	n. 短促而神经质的笑( titter的名词复数 )	v. 窃笑, 傻笑( titter的第三人称单数 )
 tittie	10	'titi:	[苏]姐妹
-titties	10	'tɪtɪ	n. 乳房, 乳头（等于teat）
+titties	8	'tɪtɪ	n. 乳房, 乳头（等于teat）
 tittivate	10	'titiveit	vi.vt. 打扮, 装饰
 tittle	9	'titl	n. 小符号, 微量, 一点点, 小点
 tittle-tattle	10	'tit(ә)ltæt(ә)l	n. 闲聊, 漫谈
@@ -6522,14 +6522,14 @@ to a turn	1		恰好
 to act up	1		调皮, 捣蛋, 表现不良
 to add up	1		讲得通, 有道理, 有可能
 to advantage	1		(使优点)突出, 有利, 效果好, 更加
-to advise doing	4		建议(做)...
+to advise doing	2		建议(做)...
 to all appearance	2		显然,显而易见
-to allow doing	4		考虑到..., 估计到...
+to allow doing	1		考虑到..., 估计到...
 to an inch	3		精确地, 丝毫不差地
 to and from	1		来往于,往返于
 to assert oneself	5		坚持自己的权利, 表明自己, 表现自己的权力/控制力, 引人注意
 to average out	2		达到平均数, 达到平均标准, 达到一般水平
-to avoid doing	4		避免(做)...
+to avoid doing	1		避免(做)...
 to back down	1		放弃(论点/意见/要求), 让步, 承认错误, 声明取消前言
 to band together	2		联合, 团结
 to bang up	4		砰地摔上, 弄伤, 弄坏
@@ -6672,29 +6672,29 @@ toadeating	10	'tәud.i:tiŋ	n. 谄媚, 奉承
 toadfish	10	'tәudfiʃ	n. 蟾鱼
 toadflax	10	'tәudflæks	n. 柳穿鱼
 toadhead	10	'təʊdhed	虾蟆形头（畸形）
-toadied	10	ˈtəʊdi:d	v. 拍马, 谄媚( toady的过去式和过去分词 )
-toadies	10	ˈtəʊdi:z	n. 谄媚者, 马屁精( toady的名词复数 )	v. 拍马, 谄媚( toady的第三人称单数 )
-toads	10	təudz	n. 蟾蜍, 癞蛤蟆( toad的复数形式 )
+toadied	8	ˈtəʊdi:d	v. 拍马, 谄媚( toady的过去式和过去分词 )
+toadies	8	ˈtəʊdi:z	n. 谄媚者, 马屁精( toady的名词复数 )	v. 拍马, 谄媚( toady的第三人称单数 )
+toads	5	təudz	n. 蟾蜍, 癞蛤蟆( toad的复数形式 )	n. 蟾蜍, 癞蛤蟆, 讨厌的家伙
 toadshade	10	'təud,ʃeid	无柄延令草
 toadstone	10	'tәudstәun	n. 蟾蜍石, 蟾蜍岩
 toadstool	8	'tәudstu:l	n. 伞菌	[医] 伞菌(蕈状毒菌)
-toadstools	10	ˈtəʊdˌstu:lz	n. 毒菌, 毒蕈( toadstool的复数形式 )
+toadstools	8	ˈtəʊdˌstu:lz	n. 毒菌, 毒蕈( toadstool的复数形式 )
 toady	8	'tәudi	n. 谄媚者, 马屁精	v. 谄媚, 拍马屁
-toadying	10	ˈtəʊdi:ɪŋ	v. 拍马, 谄媚( toady的现在分词 )
+toadying	8	ˈtəʊdi:ɪŋ	v. 拍马, 谄媚( toady的现在分词 )	n. 谄媚者, 马屁精	v. 谄媚, 拍马屁
 toadyish	10	'təʊdiːɪʃ	a. 谗媚的, 拍马溜须的
 toast	4	tәust	n. 吐司, 烤面包, 干杯	vt. 敬酒, 烤, 使暖和	vi. 烤, 烘
 toast list	4		敬酒名单
 toast rack	4		烤面包片架
-toasted	6	təustid	v. 向…祝酒, 为…干杯( toast的过去式和过去分词 ); 烤火, 取暖, 使暖和
+toasted	4	təustid	v. 向…祝酒, 为…干杯( toast的过去式和过去分词 ); 烤火, 取暖, 使暖和
 toastee	10	tәjs'ti:	n. 被祝酒的人
 toaster	6	'tәjstә(r)	n. 烤面包器, 烤面包炉, 祝酒人
-toasters	10	ˈtəustəz	n. 烤面包片机( toaster的复数形式 )
+toasters	6	ˈtəustəz	n. 烤面包片机( toaster的复数形式 )	n. 烤面包器, 烤面包炉, 祝酒人
 toastie	10	ˈtəʊsti	n. 烤三明治
-toasting	9	təustɪŋ	v. 向…祝酒, 为…干杯( toast的现在分词 ); 烤火, 取暖, 使暖和
+toasting	4	təustɪŋ	v. 向…祝酒, 为…干杯( toast的现在分词 ); 烤火, 取暖, 使暖和
 toastmaster	9	'tәjstmɑ:stә(r)	n. 宴会主持人
-toastmasters	10	ˈtəustmɑ:stəz	n. 主持人, 致敬酒辞者( toastmaster的复数形式 )
+toastmasters	9	ˈtəustmɑ:stəz	n. 主持人, 致敬酒辞者( toastmaster的复数形式 )
 toastmistress	10	'tәjst,mistris	n. 宴会女主持人,女祝酒提议人
-toasts	10	təusts	n. 干杯( toast的名词复数 ); 烤面包; 接受敬酒的人; （在某领域）广受赞誉的人	v. 向…祝酒, 为…干杯( toast的第三人称单数 ); 烤火, 取暖, 使暖和
+toasts	4	təusts	n. 干杯( toast的名词复数 ); 烤面包; 接受敬酒的人; （在某领域）广受赞誉的人	v. 向…祝酒, 为…干杯( toast的第三人称单数 ); 烤火, 取暖, 使暖和
 toasty	7	ˈtəʊsti	a. 温暖舒适的
 toat	10	tәut	台刨把手
 toatoa	10	'tәutәu	芹叶松
@@ -6706,7 +6706,7 @@ tobacco pipe	3		烟斗
 tobacco plant	3	təˈbækəu plɑ:nt	烟叶
 tobaccoman	10	tә'bækәjmæn, -mәn	n. 烟草商,烟草制造商
 tobacconist	7	tә'bækәnist	n. 烟草商
-tobacconists	10	təˈbækənɪsts	n. 烟草商, 烟草制品零售店( tobacconist的复数形式 )
+tobacconists	7	təˈbækənɪsts	n. 烟草商, 烟草制品零售店( tobacconist的复数形式 )
 tobago	8	tә'bei^әj	n. 多巴哥岛（南美洲特立尼达和多巴哥的第二大岛）
 tobe	10	tɔbe	n. 托比（男子名）
 tobermorite	10	tәubә'mɔ:rait	雪硅钙石, 水化硅酸钙
@@ -6716,7 +6716,7 @@ tobia	9		n. (Tobia)人名；(西)托维亚；(意)托比亚
 tobin	9	'tәubin	(=tobin's tube, tobin's ventilator)托宾式室内通风机
 toboggan	8	tә'bɔ^әn	n. 平底雪橇	vi. 突然下降
 tobogganing	10	tə'bɒɡənɪŋ	乘橇作滑雪运动
-toboggans	10	təˈbɔgənz	n. 雪橇( toboggan的名词复数 )
+toboggans	8	təˈbɔgənz	n. 雪橇( toboggan的名词复数 )
 tobralco	10	tә'brælkәu	宽幅平织棉布
 tobramycin	10	tәubrә'maisin	托普霉素
 tobreak	10	tә'breik	vt.<废>打碎, 破坏, 摧毁
@@ -6724,7 +6724,7 @@ tobruk	9	'tәubruk	托布鲁克[利比亚东北部港市]
 toby	4	'tәubi	n. 人形水罐
 toby jug	5	ˈtəubi dʒʌɡ	n. （形状像戴三角帽的胖老头的）小酒杯
 toccata	10	tә'kɑ:tә	n. 托卡塔(乐曲)
-toccatas	10	təˈkɑ:təz	n. 托卡塔( toccata的复数形式 )
+toccatas	10	təˈkɑ:təz	n. 托卡塔( toccata的复数形式 )	n. 托卡塔(乐曲)
 tocher	10	'tɔxә	<苏格兰>n.嫁妆
 tochka	10	'tɔtʃkɑ:	[苏]小地堡, 火力点
 tock	8	tɔk	托科鸟
@@ -6747,19 +6747,19 @@ tocuyo	10	'tɔkjәu	托丘约(南美洲对坯布、被单布、细布、印花�
 tod	6	tɒd	n. 狐, 托德(羊毛重量单位), 丛
 today	1	tә'dei	n. 今天, 当今, 现在	adv. 今天, 当今
 today week	1	təˈdei wi:k	（英）（从今日起算的）下星期
-todays	10	tə'deɪ	adv. 今天；现今	n. 今天；现今	n. (Today)人名；(英)托迪
+todays	1	tə'deɪ	adv. 今天；现今	n. 今天；现今	n. (Today)人名；(英)托迪
 todd	5	tɔd	n. 托德（姓氏, 英国化学家, 曾获1957年诺贝尔化学奖）
 toddaculin	10	tɔdә'kjulin	飞龙掌血素
 toddalia	10	'tɔdәliә	飞龙掌血
 toddel	10	'tɒdl	v. 蹒跚行走
-toddies	10	ˈtɔdi:z	n. 棕榈汁, 棕榈酒( toddy的复数形式 ); 香甜热酒
+toddies	8	ˈtɔdi:z	n. 棕榈汁, 棕榈酒( toddy的复数形式 ); 香甜热酒
 toddite	10	'tɔdait	铌钽铁铀矿
 toddle	8	'tɒdl	vi. 东倒西歪地走, 蹒跚学步, 溜达	n. 东倒西歪的走路, 蹒跚
-toddled	10	ˈtɔdld	v. （幼儿等）东倒西歪地走( toddle的过去式和过去分词 ); 蹒跚行走; <口>溜达; 散步
+toddled	8	ˈtɔdld	v. （幼儿等）东倒西歪地走( toddle的过去式和过去分词 ); 蹒跚行走; <口>溜达; 散步
 toddler	4	'tɔdlә	n. 蹒跚行走的人, 学步的小孩, 学步的幼儿, (非正式)信步走的人
-toddlers	10	'tɒdləz	n. 蹒跚行走的人, 学步的小孩( toddler的复数形式 ); 幼童装
-toddles	10	ˈtɔdlz	v. （幼儿等）东倒西歪地走( toddle的第三人称单数 ); 蹒跚行走; <口>溜达; 散步
-toddling	10	ˈtɔdlɪŋ	v. （幼儿等）东倒西歪地走( toddle的现在分词 ); 蹒跚行走; <口>溜达; 散步
+toddlers	4	'tɒdləz	n. 蹒跚行走的人, 学步的小孩( toddler的复数形式 ); 幼童装
+toddles	8	ˈtɔdlz	v. （幼儿等）东倒西歪地走( toddle的第三人称单数 ); 蹒跚行走; <口>溜达; 散步
+toddling	8	ˈtɔdlɪŋ	v. （幼儿等）东倒西歪地走( toddle的现在分词 ); 蹒跚行走; <口>溜达; 散步
 toddy	8	'tɒdi	n. 棕榈汁, 棕榈酒	[医] 棕榈汁; 棕榈酒
 todorokite	10	tә'dɔ:rәkait	钡镁锰矿
 todorov	8		托多洛夫（男子名）
@@ -6769,7 +6769,7 @@ toe a scratch	4		站在起跑线上,准备行动
 toe cap	3		鞋头
 toe dance	3		足尖舞
 toe dancer	3	təu ˈdɑ:nsə	n. 跳脚尖舞者
-toe dancing	4		toe-dance的变形
+toe dancing	3		toe-dance的变形
 toe shoe	3		芭蕾舞鞋
 toe the line	3		准备起跑, 听从
 toe the mark	3		用脚尖踏在起跑线上, 遵守规则, 符合标准
@@ -6780,15 +6780,15 @@ toe-nail	10	'təʊn'eɪl	爪
 toea	10	'tɪə	n. 托伊（巴布亚新几内亚辅币单位）
 toeboard	10	'tәubɔ:d	下部围护侧板
 toecap	9	ˈtəʊkæp	n. 鞋尖装饰, 鞋头
-toed	8	tәjd	a. 有趾的, 斜着钉进去的
+toed	3	tәjd	a. 有趾的, 斜着钉进去的
 toefl	10	'tәufl	abbr. 托福考试（Test of English as a Foreign Language）
 toehold	8		n. 不稳的小立足点, 克服困难的办法, 微小的优势
-toeholds	10	ˈtəʊˌhəʊldz	n. 攀登悬崖时的小立足点, 排除障碍的方法( toehold的复数形式 )
+toeholds	8	ˈtəʊˌhəʊldz	n. 攀登悬崖时的小立足点, 排除障碍的方法( toehold的复数形式 )
 toeic	10	ˈtəʊɪk	n. 国际交流英语考试
-toeing	10	'təʊɪŋ	轮子斜向
+toeing	3	'təʊɪŋ	轮子斜向
 toellite	10	'tәulait	(=tollite)榴英云玢岩
 toenail	6	'tәuneil	n. 脚趾甲, 斜钉	[医] 趾甲
-toenails	10	ˈtəʊˌneɪlz	n. 脚趾甲( toenail的名词复数 ); （木匠用的）斜钉
+toenails	6	ˈtəʊˌneɪlz	n. 脚趾甲( toenail的名词复数 ); （木匠用的）斜钉
 toepiece	8	'tәjpi:s	n. 鞋尖装饰, 鞋头
 toeplate	10	'tәjpleit	n. 鞋底前掌铁
 toernebohmite	10	'tәuәnә,bәu,mait	羟硅铈矿
@@ -6800,8 +6800,8 @@ tofesilate	10	tә'fesileit	四氢二甲基二氧嘌呤乙磺盐
 toff	8	tɒf	n. 花花公子, 有钱人, 爱打扮的人
 toffee	6	'tɒfi:	n. 乳脂糖, 太妃糖
 toffee-apple	10	'tɒfi:'æpl	n. 苹果棒糖
-toffees	10	ˈtɔ:fi:z	n. 太妃糖( toffee的复数形式 ); 做某事很蹩脚, 不能胜任某事
-toffs	10	tɔfs	n. 有钱人( toff的复数形式 ); 名人; 爱打扮的人; 花花公子
+toffees	6	ˈtɔ:fi:z	n. 太妃糖( toffee的复数形式 ); 做某事很蹩脚, 不能胜任某事
+toffs	8	tɔfs	n. 有钱人( toff的复数形式 ); 名人; 爱打扮的人; 花花公子
 toffy	10	'tɔfi;'tɔ:-	n. 乳脂糖, 太妃糖
 tofiseparator	10	,tɔfi'sepәreitә	撕烟机
 toft	9	tɔft	n. 宅地, 屋基	[法] 屋基, 宅地, 小丘
@@ -6811,20 +6811,20 @@ tog	9	tɒg	n. 衣服	vt. 给穿上
 toga	8	'tәugә	n. 宽外袍, 参议员的职位
 togae	10	'təʊɡi:	n. 制服, 官服
 togaed	10	'tәj^әd	a. 穿宽外袍的, 着官服的
-togas	10	ˈtəuɡəz	n. 宽外袍, 参议员的职位( toga的名词复数 )
+togas	8	ˈtəuɡəz	n. 宽外袍, 参议员的职位( toga的名词复数 )
 togate	10	'tәu^eit	穿官服的
 togated	10	'tәu^eitid	a. 着官服的, 庄严的
 toged	10	tɒg	n. [俚语]上衣；斗篷；披风；[复数][口语]衣服；(在一定场合穿的)成套服装	vt. [口语](使)穿衣；(给…)穿衣(常与 up, out 连用)：	vi. [口语]穿衣；打扮
 together	1	tә'geðә	adv. 一起, 共同, 彼此
 together with	1		和, 加之
 togetherness	7	tә'^eðәnis	n. 和睦, 友好
-togged	10	tɔɡd	v. 给穿上, <口>穿衣, 打扮( tog的过去式和过去分词 )
+togged	9	tɔɡd	v. 给穿上, <口>穿衣, 打扮( tog的过去式和过去分词 )
 toggenburg	10	'tɔ^әnbә:^	托根伯格山羊
 toggery	10	'tɒgәri	n. 衣服
-togging	10	tɔɡɪŋ	v. 给穿上, <口>穿衣, 打扮( tog的现在分词 )
+togging	9	tɔɡɪŋ	v. 给穿上, <口>穿衣, 打扮( tog的现在分词 )
 toggle	8	'tɒgl	n. 绳针, 套索钉	vt. 拴牢	[计] 切换
 toggle-switch	10	'tɒɡlsw'ɪtʃ	n. 搬钮开关, 拨动开关
-toggles	10	ˈtɔɡlz	n. 棒形纽扣( toggle的名词复数 )
+toggles	8	ˈtɔɡlz	n. 棒形纽扣( toggle的名词复数 )
 togo	8	'tәu^әu	n. 多哥（西非国家）
 togolese	9	,təuɡəu'li:z	n. 多哥人	a. 多哥的；多哥人的
 toho	10	'təuhəu	n. 东航船务有限公司；东邦（日本公司名）
@@ -6833,7 +6833,7 @@ toich	10	tɔitʃ	年泛滥湿地
 toienite	10	'tɔiәnait	(=windsorite)淡英二长岩
 toil	6	tɒil	n. 辛苦, 苦工, 网, 罗网, 圈套	vi. 苦干, 跋涉
 toile	8	twɑ:l	n. 一种棉质印花布；一种薄麻布
-toiled	10	'tɔɪld	v. 长时间或辛苦地工作( toil的过去式和过去分词 ); 艰难缓慢地移动, 跋涉
+toiled	6	'tɔɪld	v. 长时间或辛苦地工作( toil的过去式和过去分词 ); 艰难缓慢地移动, 跋涉
 toiler	9	'tɒilә	n. 辛苦工作的人, 劳动者	[机] 劳动者
 toilet	3	'tɒilit	n. 厕所, 梳妆	vi. 梳妆, 打扮, 上厕所	vt. 给...梳妆打扮
 toilet bag	3	ˈtɔilit bæɡ	n. （旅行用）盥洗用品袋
@@ -6852,10 +6852,10 @@ toilet-training	10	ˈtɔilit ˈtreiniŋ	n. 训练小孩使用的便器或厕所
 toilet-trains	10	'tɔilittrein	vt. 对…进行大小便训练, 训练(小孩)大小便；训练(小孩)使用厕所(或盥洗室)
 toileting	9	ˈtɔɪlɪt	n. 厕所, 盥洗室；梳妆, 打扮	vi. 梳妆, 打扮	vt. 给…梳妆打扮
 toiletry	7	'tɔilitri	n. 化妆用品, 梳妆用具, 化妆用具	[化] 化妆用品
-toilets	10	'tɔɪlɪts	n. 厕所( toilet的复数形式 ); （有几个分隔便池的）厕所间; <旧>洗漱; 坐便器
+toilets	3	'tɔɪlɪts	n. 厕所( toilet的复数形式 ); （有几个分隔便池的）厕所间; <旧>洗漱; 坐便器
 toilette	8	twɑ:'let	n. 化妆, 打扮
 toilful	10	'tɔilfjl	a. 辛苦的, 劳苦的
-toiling	8	'tɔɪlɪŋ	v. 长时间或辛苦地工作( toil的现在分词 ); 艰难缓慢地移动, 跋涉
+toiling	6	'tɔɪlɪŋ	v. 长时间或辛苦地工作( toil的现在分词 ); 艰难缓慢地移动, 跋涉
 toilless	10	'tɒilis	a. 不费力的, 容易的
 toilsome	9	'tɒilsәm	a. 费力的, 辛苦的, 劳苦的
 toilworn	10	'tɒilwɒ:n	a. 工作疲劳的, 憔悴的
@@ -6870,7 +6870,7 @@ token	4	'tәukәn	n. 表征, 记号, 代币	a. 象征的, 表意的	[计] 记号
 token economy	4	ˈtəukən iˈkɔnəmi	代（用货）币经济
 tokened	10	'təʊk(ə)n	n. 表征；代币；记号	a. 象征的；表意的；作为对某事的保证的	vt. 象征；代表
 tokenism	8		n. 装门面, 表面文章
-tokens	10	ˈtəukənz	n. 代币( token的复数形式 ); 象征
+tokens	4	ˈtəukənz	n. 代币( token的复数形式 ); 象征	n. 表征, 记号, 代币	a. 象征的, 表意的	[计] 记号
 tokio	10	'tәjkjәj,-kiәj,'tɔ:kjɔ:	n. 东京（日本首都, 等于Tokyo）
 toko	10	'tәukәu	n. 鞭打, 惩罚
 tokocyte	10	'tәukәusait	海绵生殖细胞
@@ -6887,7 +6887,7 @@ tolamex	10	'tɔlәmeks	陶拉袂克斯(炸药)
 tolamine	10	'tɔlәmin	对甲苯磺酰氯胺钠, 氯胺-T
 toland	10	'tәulәnd	n. 托兰（姓氏）
 tolbooth	10	'tәul,bu:θ	[苏]牢狱
-told	9	tәuld	tell的过去式和过去分词
+told	1	tәuld	tell的过去式和过去分词	vt. 告诉, 说, 吩咐, 断定, 知道	vi. 讲述, 泄密, 告发, 表明
 tole	9	tәul	n. 马口铁, 金属薄片
 toledo	8	tә'li:dәu	n. 托莱多（美国港市）
 toleosis	10	tɔlә'ɔsis	目的进化论
@@ -6898,13 +6898,13 @@ tolerably	8	'tɒlәrәbli	adv. 可容忍地, 差不多地, 相当地
 tolerance	4	'tɒlәrәns	n. 宽容, 忍受, 容忍, 容许量, 公差	[计] 允许误差
 tolerance juice	4		为忍受某人、某地或某种处境而喝的酒（戏称）
 tolerance zone	4		公差范围
-tolerances	10	ˈtɔlərənsiz	n. 宽容( tolerance的复数形式 ); 容忍; 忍耐力; 偏差
+tolerances	4	ˈtɔlərənsiz	n. 宽容( tolerance的复数形式 ); 容忍; 忍耐力; 偏差
 tolerant	5	'tɒlәrәnt	a. 宽容的, 容忍的, (对冷、热)能耐的	[医] 能耐受的
 tolerantly	9	'tɔlərəntli	adv. 宽容地, 容忍地
 tolerate	4	'tɒlәreit	vt. 宽容, 容许, 有耐力
-tolerated	10	ˈtɔləreitid	v. 容许( tolerate的过去式和过去分词 ); 承认; 忍受; 容忍（不同意或不喜欢的事物）
-tolerates	10	ˈtɔləreits	v. 容许( tolerate的第三人称单数 ); 承认; 忍受; 容忍（不同意或不喜欢的事物）
-tolerating	10	ˈtɔləreitɪŋ	v. 容许( tolerate的现在分词 ); 承认; 忍受; 容忍（不同意或不喜欢的事物）
+tolerated	4	ˈtɔləreitid	v. 容许( tolerate的过去式和过去分词 ); 承认; 忍受; 容忍（不同意或不喜欢的事物）
+tolerates	4	ˈtɔləreits	v. 容许( tolerate的第三人称单数 ); 承认; 忍受; 容忍（不同意或不喜欢的事物）
+tolerating	4	ˈtɔləreitɪŋ	v. 容许( tolerate的现在分词 ); 承认; 忍受; 容忍（不同意或不喜欢的事物）
 toleration	7	.tɒlә'reiʃәn	n. 宽容, 默认, 信仰自由	[医] 耐量; 耐受性, 耐力
 tolerative	10	'tɒlə,reɪtɪv	a. 宽容的, 宽恕的
 toleware	10	'tәulweә	n. [总称]马口铁制品
@@ -6930,11 +6930,11 @@ tolley	10	'tɔli	n. [台]（用来射击其他弹子的）击发弹
 tollgate	10	'tәulgeit	n. 收费门, 收费处
 tollgatherer	10	'tәjl,^æðәrә(r),'tɔl-	n. 收费员,收税员
 tollhouse	10	'tәulhaus	n. 通行税征收处
-tolling	9	təulɪŋ	[财]来料加工
+tolling	4	təulɪŋ	[财]来料加工
 tollkeeper	10	'tәul.ki:pә	n. 收费员	[法] 收通行税人
 tollman	10	'tәjlmәn,'tɔl-	n. 收税人
 tollmen	10	'təulmən	n. tollman的变形
-tolls	10	təulz	n. （缓慢而有规律的）钟声( toll的名词复数 ); 通行费; 损耗; （战争、灾难等造成的）毁坏
+tolls	4	təulz	n. （缓慢而有规律的）钟声( toll的名词复数 ); 通行费; 损耗; （战争、灾难等造成的）毁坏
 tollway	8	'tәjlwei,'tɔl-	n. <美>收费公路
 tolly	10	'tɔli	n. [英俚]蜡烛；塔尖；杖
 tolpuddle	9		[地名] [英国] 托尔帕德尔
@@ -6975,7 +6975,7 @@ tom-tom	10	'tɔmtɔm	n. 手鼓, 单调的拍打
 tomac	10	'tɔmæk	顿巴黄铜(铜锌合金)
 tomahawk	7	'tɒmәhɒ:k	n. (印第安)战斧, 短柄小斧	vt. 用战斧斩
 tomahawked	10	'tɒməhɔːk	n. 战斧；钺	vt. 用战斧斩
-tomahawks	10	ˈtɔməhɔ:ks	n. 美洲印第安人用的战斧( tomahawk的复数形式 )
+tomahawks	7	ˈtɔməhɔ:ks	n. 美洲印第安人用的战斧( tomahawk的复数形式 )
 tomalley	10	'tɔmæli	n. (当美味食品吃的)龙虾肝
 toman	10	'tәu'mɑ:n	古波斯之金币
 tomarin	10	'tɔmәrin	克灭鼠
@@ -6996,14 +6996,14 @@ tombarolo	10	,tɔmbә'rɔlәj	<意>n.盗墓贼
 tombed	10	tuːm	n. 坟墓；死亡	vt. 埋葬	n. (Tomb)人名；(英)图姆
 tombing	10	tuːm	n. 坟墓；死亡	vt. 埋葬	n. (Tomb)人名；(英)图姆
 tombola	8	'tɒmbәlә	n. "翻筋斗"赌戏
-tombolas	10	tɒm'bəʊlə	n. （英）一种彩券	n. (Tombola)人名；(意)通博拉
+tombolas	8	tɒm'bəʊlə	n. （英）一种彩券	n. (Tombola)人名；(意)通博拉
 tomboy	7	'tɒmbɒi	n. 似男孩的顽皮姑娘, 假小子
 tomboyish	9	'tɔm,bɔiiʃ	a. 顽皮的, 放肆的
-tomboys	10	ˈtɔmˌbɔɪz	n. （喜欢玩闹的）女孩, 假小子, 男孩似的顽皮姑娘( tomboy的复数形式 )
+tomboys	7	ˈtɔmˌbɔɪz	n. （喜欢玩闹的）女孩, 假小子, 男孩似的顽皮姑娘( tomboy的复数形式 )
 tombozine	10	'tɔmbәzi:n	妥包嗪
-tombs	10	tu:mz	n. 墓穴( tomb的复数形式 ); 墓葬; 墓群
+tombs	4	tu:mz	n. 墓穴( tomb的复数形式 ); 墓葬; 墓群
 tombstone	6	'tu:mstәun	n. 墓石, 墓碑	[经] 墓碑, 墓志铭
-tombstones	10	ˈtu:mˌstəʊnz	n. 墓碑( tombstone的复数形式 )
+tombstones	6	ˈtu:mˌstəʊnz	n. 墓碑( tombstone的复数形式 )	n. 墓石, 墓碑	[经] 墓碑, 墓志铭
 tomcat	8	'tɒmkæt	n. 雄猫
 tomcod	10	'tɒmkɒd	n. 大西洋小鳕
 tome	6	tәum	n. 册, 卷, 大本书
@@ -7014,7 +7014,7 @@ tomentose	10	tәu'mentәus	a. 绵毛的, 绒毛的
 tomentous	10	tɒ'mentəs	被绒毛的
 tomentulose	10	tә'mentjulәus	被微绒毛的
 tomentum	10	tәu'mentәm	n. 绒毛, 大脑绒被	[医] 大脑绒被(大脑软膜和皮质的小血管网)
-tomes	10	təumz	n. 大而重的书( tome的复数形式 )
+tomes	6	təumz	n. 大而重的书( tome的复数形式 )	n. 册, 卷, 大本书
 tomfool	10	'tɒm'fu:l	n. 笨伯, 傻瓜	vi. 做出愚蠢的举动	a. 极蠢的
 tomfoolery	9	tɒm'fu:lәri	n. 愚蠢的举动, 无聊的小玩意
 tomia	10	tɔmiә	(=tomium)啮缘
@@ -7076,7 +7076,7 @@ tone up	2		增强
 tone-up	10	təun ʌp	增益
 tonebrescence	10	,tәun'bresәns	磷光熄灭
 toneburst	10	'təʊnbɜ:st	短钝音
-toned	8	'tәund	a. 有声调的, 年久变色的
+toned	2	'tәund	a. 有声调的, 年久变色的
 toneless	9	'tәunlis	a. 缺乏声调的, 单调的, 沉闷的
 tonelessly	9	'təʊnləslɪ	adv. 声调平板地
 toneme	10	'tәuni:m	n. [语]调素,调位
@@ -7084,8 +7084,8 @@ tonemeter	10	tә'nemitә	音调计
 tonemic	10	təʊ'niːmɪk	a. 【语音学】调位的, 调素的
 toner	8	'tәunә	n. 调色剂	[计] 增色剂; 色粉
 tonerde	10	'tәunәd	一种优质粘土(因所含金属成分而呈各种颜色, 用于制作陶瓷等, 亦可用作颜料, 透明、稳定, 适宜于与各种色淀颜料调合
-toners	10	ˈtəunəz	n. 调色剂( toner的复数形式 ); （打印机或复印机使用的）墨粉; 护肤油; 美容霜
-tones	8		n. 声调；基本音色（tone的复数）
+toners	8	ˈtəunəz	n. 调色剂( toner的复数形式 ); （打印机或复印机使用的）墨粉; 护肤油; 美容霜
+tones	2		n. 声调；基本音色（tone的复数）	n. 音调, 音质, 语调, 语气, 色调, 气氛, 状况, 思想状态	vt. 给...定色调, 增强, 使...的声调和谐, 定音调	vi. 颜色调和
 tonetic	10	tәu'netik	a. 声调的
 tonetics	10	tәu'netiks	n. 声调学
 tonette	10	tәu'net	n. [音]小竖笛
@@ -7114,9 +7114,9 @@ tongueflower	10	'tʌŋfləʊər	舌形花
 tongueless	9	'tʌŋlis	a. 没有舌头的, 缄默的, 哑的
 tonguelet	10	'tʌŋlit	n. 小舌,小舌状物
 tonguelike	10	tʌŋ'laɪk	舌样的
-tongues	10	tʌŋz	n. 语言( tongue的名词复数 ); 舌头; 舌状物; 鞋舌
+tongues	3	tʌŋz	n. 语言( tongue的名词复数 ); 舌头; 舌状物; 鞋舌
 tonguester	10	'tʌŋstә(r)	n. 健谈的人, 饶舌的人
-tonguing	10	'tɔŋiŋ	n. 〈音〉（吹奏管乐器时的）运舌法
+tonguing	3	'tɔŋiŋ	n. 〈音〉（吹奏管乐器时的）运舌法
 tonguy	10	'tʌŋi	a. = tonguey
 toni	7	'tәuni	n. 托妮（女子名）
 tonic	5	'tɒnik	n. 补药, (音乐)主调音或基音	a. 滋补的, 声调的, 使精神振作的
@@ -7128,18 +7128,18 @@ tonier	9	ˈtəuniə	a. 高贵的, 时髦的( tony的比较级 )
 tonies	10	'təʊnɪ	a. 时髦的, 漂亮的；贵族化的
 toniest	9		a. 高贵的, 时髦的( tony的最高级 )
 tonight	1	tә'nait	n. 今晚, 今夜	adv. 今晚, 今夜
-toning	8	'tәuniŋ	n. 过调；调色；化妆水, 爽肤水
+toning	3	'tәuniŋ	n. 过调；调色；化妆水, 爽肤水
 tonish	10	'tɔniʃ	流行的, 时髦的
 tonite	10	'tәunait	n. 托奈特炸药
 tonk	10	tɔŋk	vi.强打, 轻易获胜
 tonkin	8	'tɔn'kin,'tɔŋ-	n. 东京(越南北部一地区的旧称)
 tonks	9	tɔŋk	vt. [英国俚语]猛打；彻底击败
 tonnage	7	'tʌnidʒ	n. 吨位	[化] 吨位
-tonnages	10	ˈtʌnɪdʒz	n. （衡量船舶大小的排水）吨位( tonnage的复数形式 ); （军舰的）排水量吨位; （货物的）每吨运费; 以吨计算的重量
+tonnages	7	ˈtʌnɪdʒz	n. （衡量船舶大小的排水）吨位( tonnage的复数形式 ); （军舰的）排水量吨位; （货物的）每吨运费; 以吨计算的重量
 tonne	3	tʌn	n. 吨, 公吨	[经] 吨
 tonneau	9	'tɒnәu	n. 汽车后面有座位的部分
-tonner	10	'tʌnә	n. 载重…吨的船 10000 tonner 万吨轮
-tonnes	10	tʌnz	n. 吨, 公吨( tonne的复数形式 )
+tonner	3	'tʌnә	n. 载重…吨的船 10000 tonner 万吨轮
+tonnes	3	tʌnz	n. 吨, 公吨( tonne的复数形式 )	n. 吨, 公吨	[经] 吨
 tonnish	10	'tɔniʃ	n. 吨, 大量, 许多
 tonofibril	10	,tɔnәu'faibrәl	张力原纤维
 tonogram	10	'tɔnә,^ræm	张力图, 音调图, 压力图
@@ -7165,7 +7165,7 @@ tonsillitic	10	,tɔnsi'litik	a. 扁桃体炎的	[医] 扁桃体炎的
 tonsillitid	10	'tɔnsilitid	扁桃体炎疹
 tonsillitis	9	.tɒnsi'laitis	n. 扁桃腺炎	[医] 扁桃体炎
 tonsillocentesis	10	,tɔnsilәusen'ti:sis	扁桃体穿刺术
-tonsils	10	'tɒnsɪlz	n. 扁桃体( tonsil的复数形式 )
+tonsils	7	'tɒnsɪlz	n. 扁桃体( tonsil的复数形式 )	n. 扁桃体	[医] 扁桃体
 tonsilsector	10	,tɔnsil'sektә	环形扁桃体切除
 tonsonite	10	'tɔnsә,nait	杆沸石
 tonsorial	8	tɒn'sɒ:riәl	a. 理发师的, 理发的
@@ -7188,7 +7188,7 @@ too right	1	tu: rait	（非正式）（表示积极赞同） 对啊, 太对啦
 too soon	1	tu: su:n	为时过早
 too too	1		简直太
 toodflax	10	'tu:dflæks	[Toodflax ]柳穿鱼属
-took	10	tuk	take的过去式
+took	1	tuk	take的过去式	vt. 拿, 取, 抓, 带领, 获得, 就座, 接受, 吃, 吸引, 采取, 乘, 需要, 花费	vi. 吃掉对方棋子, 抓住, 起作用, 依法获得财产	n. 拿, 取, 收成, 奏效
 tool	2	tu:l	n. 工具, 机床, 傀儡	vt. 用工具加工	vi. 使用工具
 tool bag	2	tu:l bæɡ	工作包
 tool case	2	tu:l keis	工具箱
@@ -7203,12 +7203,12 @@ tooled	9	tu:ld	vt. 用工具给…加工（tool的过去式与过去分词形式
 tooler	10	'tu:lә	n. 阔凿
 toolholder	10	'tu:l,hәjldә(r)	n. 工具的把柄
 toolhouse	10	'tu:lhajs	n. 工具房
-tooling	8	'tu:liŋ	n. 机床安装
+tooling	2	'tu:liŋ	n. 机床安装
 toolkit	7		[计] 工具包
 toolmaker	9	ˈtu:lmeɪkə(r)	n. 精密工具制造者
 toolmaking	10	'tu:l.meikiŋ	n. 工具制造；工具修理；机床维修
 toolroom	10	'tu:lru:m,-rjm	n. 工具间
-tools	8	tu:lz	n. 工具, 工具菜单；工具箱（tool的复数形式）
+tools	2	tu:lz	n. 工具, 工具菜单；工具箱（tool的复数形式）
 toolshed	8	'tu:lʃed	n. (园艺工具等的)工具房,工具室
 tooltip	10	'tuːltɪp	工具提示; 提示信息; 提示框; 提示文本
 toom	10	tu:m	a. 空的
@@ -7217,7 +7217,7 @@ toonie	10	ˈtu:ni	n. 加拿大两元硬币
 toorie	10	'tu:ri	帽缨
 toosendanin	10	,tu:sәn'dænin	川栋素
 toot	7	tu:t	n. 嘟嘟声, 作乐	vi. 吹喇叭	vt. 吹奏出
-tooted	10	tu:tid	v. 短鸣, 嘟嘟声( toot的过去式和过去分词 )
+tooted	7	tu:tid	v. 短鸣, 嘟嘟声( toot的过去式和过去分词 )
 tooth	2	tu:θ	n. 牙齿, 齿状物, 爱好	vt. 装以齿, 将...切成齿状	vi. 啮合
 tooth and nail	3		激烈地, 竭尽全力地
 tooth decay	4		蛀牙
@@ -7232,7 +7232,7 @@ toothachegrass	10	'tu:θ,eik'^rɑ:s	芳香栉茅
 toothaches	10	ˈtu:θˌeɪkiz	n. 牙痛，牙疼( toothache的名词复数 )
 toothbilled	10	'tu:θbild	a. (鸟)有齿喙的
 toothbrush	6	'tu:θbrʌʃ	n. 牙刷
-toothbrushes	10	ˈtu:θˌbrʌʃiz	n. 牙刷( toothbrush的复数形式 )
+toothbrushes	6	ˈtu:θˌbrʌʃiz	n. 牙刷( toothbrush的复数形式 )	n. 牙刷
 toothcomb	9	'tu:θkәum	n. 细齿梳子
 toothed	8	tu:θt	a. 有齿的, 锯齿的, 锯齿状的
 toothful	10	'tu:θful	n. 微量, 一小口
@@ -7242,10 +7242,10 @@ toothlet	10	'tu:θlit	n. 小齿
 toothleted	10	'tu:θlit	n. 贝壳等上的小齿
 toothlike	10	'tu:θlaɪk	如牙齿的, 牙齿的
 toothpaste	6	'tu:θpeist	n. 牙膏	[化] 牙膏
-toothpastes	10	ˈtu:θˌpeɪsts	n. 牙膏( toothpaste的复数形式 )
+toothpastes	6	ˈtu:θˌpeɪsts	n. 牙膏( toothpaste的复数形式 )	n. 牙膏	[化] 牙膏
 toothpick	6	'tu:θpik	n. 牙签
 toothpicker	10	'tuːθpɪk	n. 牙签；(放在餐桌上的)牙签盒
-toothpicks	10	ˈtu:θˌpɪks	n. 牙签( toothpick的复数形式 )
+toothpicks	6	ˈtu:θˌpɪks	n. 牙签( toothpick的复数形式 )	n. 牙签
 toothpowder	10	tu:θ'paʊdər	牙粉
 toothpowders	10	'tu:θ,paudə	n. 牙粉
 toothsome	9	'tu:θsәm	a. 可口的, 美味的
@@ -7253,10 +7253,10 @@ toothwort	10	'tu:θwɜ:t	石芥花（属）
 toothy	7	'tu:θi	a. 露齿的
 tooting	8		n. 图庭（位于伦敦南部）
 tootle	9	'tu:tl	n. 连续的嘟嘟吹奏, 休闲旅行	vi. 连续轻吹, (悠闲自得地)去	vt. 嘟嘟地发出
-tootled	10	'tu:tld	v. 轻吹, 胡说八道, 嘟嘟地发出( tootle的过去式和过去分词 )
-tootles	10	ˈtu:tlz	v. 轻吹, 胡说八道, 嘟嘟地发出( tootle的第三人称单数 )
-tootling	10	ˈtu:tlɪŋ	v. 轻吹, 胡说八道, 嘟嘟地发出( tootle的现在分词 )
-toots	10	tu:ts	n. 亲密的人
+tootled	9	'tu:tld	v. 轻吹, 胡说八道, 嘟嘟地发出( tootle的过去式和过去分词 )
+tootles	9	ˈtu:tlz	v. 轻吹, 胡说八道, 嘟嘟地发出( tootle的第三人称单数 )
+tootling	9	ˈtu:tlɪŋ	v. 轻吹, 胡说八道, 嘟嘟地发出( tootle的现在分词 )
+toots	7	tu:ts	n. 亲密的人
 tootsie	8		n. 宝贝儿, 亲爱的
 tootsies	10	ˈtʊtsɪz	n. 小脚, 脚趾
 tootsy	10	'tjtsi	n. 宝贝儿, 亲爱的
@@ -7268,7 +7268,7 @@ top brass	4	tɔp brɑ:s	上级, 高级官员
 top dog	1	tɔp dɔɡ	n. 胜利者, 夺魁者, 主要人物
 top dollar	3	tɔp ˈdɔlə	（北美, 非正式）很高的价钱
 top drawer	4		最上层抽屉, 社会最上层
-top dressing	4	tɔp ˈdresiŋ	顶肥
+top dressing	2	tɔp ˈdresiŋ	顶肥
 top flight	2		最高层, 最高级；第一流
 top gun	1	tɔp ɡʌn	最优秀的
 top hat	3		高顶黑色大礼帽
@@ -7327,13 +7327,13 @@ topazes	10	ˈtəupæziz	n. 黄玉, 黄宝石( topaz的复数形式 )
 topazfels	10	'tәupæz,fels	角砾黄玉岩
 topazine	10	'tɔpәzi:n	黄玉色
 topcoat	8	'tɔpkәjt	n. 夹大衣
-topcoats	10	ˈtɔpkəuts	n. 夹大衣( topcoat的复数形式 )
+topcoats	8	ˈtɔpkəuts	n. 夹大衣( topcoat的复数形式 )	n. 夹大衣
 topcross	10	'tɔpkrɔs	顶交, 公的良种与差的母畜的交配
 topcrossbred	10	'tɔp'krɔs,bred	导系杂种
 topdress	10	'tɒpdrəs	vt. 施肥于
 topdressing	10	'tɒpdrəsɪŋ	n. 顶肥, （道路的）表面处治	v. 施肥于( topdress的现在分词 )
 tope	10	tәup	n. 圆顶塔, 翅鲨	v. 豪饮
-toped	10	təupt	v. 豪饮( tope的过去式和过去分词 )
+toped	10	təupt	v. 豪饮( tope的过去式和过去分词 )	n. 圆顶塔, 翅鲨	v. 豪饮
 topedoman	10	tә'pi:dәumәn	鱼雷军械准尉级军官
 topek	10	tә'pek	爱斯基摩房屋
 topeka	10	tә'pi:kә	n. 托皮卡（美国堪萨斯州之首府）
@@ -7357,9 +7357,9 @@ topical	6	'tɒpikl	a. 论题的, 题目的, 时事问题的, 局部的	[医] 局
 topicality	9	tɔpi'kæliti	n. 时事性, 时事性话题
 topicalize	10	'tɔpikə,laiz	vt. 【语言学】话题化
 topically	8		adv. 总论地；时事问题地
-topics	8		abbr. 总联机程序和信息控制系统（Total On-line Program and Information Control
+topics	2		abbr. 总联机程序和信息控制系统（Total On-line Program and Information Control
 topincross	10	'tɔp'in,krɔs	同系杂种
-toping	10	təupɪŋ	v. 豪饮( tope的现在分词 )
+toping	10	təupɪŋ	v. 豪饮( tope的现在分词 )	n. 圆顶塔, 翅鲨	v. 豪饮
 topkhana	10	'tәjpkɑ:nә	n. <印英>军火修造库
 topkick	10	'tɔp'kik	n. 第一中士
 topknot	9	'tɒpnɒt	n. 头饰, 羽冠, 顶髻
@@ -7391,7 +7391,7 @@ topographer	9	tә'pɒgrәfә	n. 地志学者, 地形学者
 topographic	7	.tɒpә'græfik	a. 地形的, 地形学的	[医] 局部解剖的, 局部记载的
 topographical	7	,tɔpә'^ræfikәl	a. 地形的, 地形学的, 地形测量的
 topographically	9		adv. 从地形上；在地形构造方面
-topographies	10	təˈpɔgrəfi:z	n. 地形学( topography的复数形式 ); 地形测量学; 地貌
+topographies	6	təˈpɔgrəfi:z	n. 地形学( topography的复数形式 ); 地形测量学; 地貌
 topographist	10	tɒpəɡ'ræfɪst	地形测量员
 topography	6	tә'pɒgrәfi	n. 地志, 地形学, 地势, 局部解剖学	[医] 局部解剖, 局部记载
 topoi	10	'tɔpɔi,'tәj-	topos的复数
@@ -7411,7 +7411,7 @@ toponymist	10	tə'pɒnəmɪst	n. 地名学家
 toponymy	10	tә'pɒnәmi	n. 地名学, 地名, 部位命名法	[医] 部位命名法
 topophobia	10	,tɔpә'fәubiә	特殊场所恐怖
 topophototaxis	10	,tɔpә,fәutә'tæksis	趋光源性
-topos	9	'tɔpɔs,-әs,'tәjpɔs	n. (文学创作的)传统主题,(修辞学上的)惯用语句
+topos	7	'tɔpɔs,-әs,'tәjpɔs	n. (文学创作的)传统主题,(修辞学上的)惯用语句
 toposequence	10	,tɔpә'si:kwәns	地形系列
 topostratigraphy	10	,tɔpәstrә'ti^rәfi	地方地层学
 topotaxis	10	,tɔpә'tæksis	趋激性
@@ -7420,19 +7420,19 @@ topothermogram	10	,tɔpә'θә:mә,^ræm	局部温度自记曲线
 topotropism	10	tɔpә'trɔpizәm	(晶体的)准同形性, 变晶影响
 topotype	10	'tɔpә,taip	n. 地模标本
 topper	8	'tɔpә	n. 第一流的人物, 高档的东西, 胜过以前同类物的东西, 大礼帽, 轻便大衣	[经] 高档货
-toppers	10	'tɒpə	n. 大礼帽；轻便大衣；装顶盖者；高档的东西；第一流人物；给植物剪顶的人	n. (Topper)人名；(西、法)托佩尔
-topping	6	'tɒpiŋ	a. 极好的, 主要的, 一流的	n. 除顶部, 修剪树稍, 剪落之小树枝
+toppers	8	'tɒpə	n. 大礼帽；轻便大衣；装顶盖者；高档的东西；第一流人物；给植物剪顶的人	n. (Topper)人名；(西、法)托佩尔
+topping	1	'tɒpiŋ	a. 极好的, 主要的, 一流的	n. 除顶部, 修剪树稍, 剪落之小树枝
 topping-up	10	'tɒpɪŋ'ʌp	充气，液体补充，添油
-toppings	10	'tɒpɪŋz	n. 配品, 浇料, 装饰( topping的复数形式 )
+toppings	1	'tɒpɪŋz	n. 配品, 浇料, 装饰( topping的复数形式 )
 topple	5	'tɒpl	vt. 推翻, 颠覆	vi. 倒塌, 摇摇欲坠
 topple down	5		倒塌
 topple over	5		倒下, 倒塌
-toppled	8	ˈtɔpld	v. 不稳而倒下( topple的过去式和过去分词 ); 将…推翻, 打倒
-topples	10	ˈtɔplz	v. 不稳而倒下( topple的第三人称单数 ); 将…推翻, 打倒
-toppling	8	ˈtɔplɪŋ	v. 不稳而倒下( topple的现在分词 ); 将…推翻, 打倒
+toppled	5	ˈtɔpld	v. 不稳而倒下( topple的过去式和过去分词 ); 将…推翻, 打倒
+topples	5	ˈtɔplz	v. 不稳而倒下( topple的第三人称单数 ); 将…推翻, 打倒
+toppling	5	ˈtɔplɪŋ	v. 不稳而倒下( topple的现在分词 ); 将…推翻, 打倒
 toppy	10	'tɔpi	n. 桃美服饰（香港知名厂商）	a. （市场货币等）高而不稳的；高音太多的
 toprail	10	'tɔpreil	n. (椅背等最上部的)上扶手
-tops	10	tɔps	a. 第一流的, 最上等的
+tops	1	tɔps	a. 第一流的, 最上等的
 topsail	9	'tɒpsәl	n. 上桅帆
 topsailite	10	,tɔpsei'lait	中辉煌岩
 topsets	10	'tɔpsets	顶积层
@@ -7467,18 +7467,18 @@ torch race	4		火炬接力赛
 torch singer	4		专唱感伤恋歌的女歌手
 torch song	4		感伤恋歌
 torchbearer	9	'tɒ:tʃbєәrә	n. 持火炬者, 启蒙者
-torched	9	tɔ:tʃt	用火炬点燃的
+torched	4	tɔ:tʃt	用火炬点燃的
 torcher	10	tɔ:t'ʃər	以火炬照明者, 以火炬诱捕鱼者, 为石板屋顶塞灰泥的工人
 torchere	10	'tɔ:tʃeə	n. 高蜡扦，高灯架
-torches	10	tɔ:tʃiz	n. 手电筒( torch的名词复数 ); 火把, 火炬
-torching	9	'tɔ:tʃɪŋ	烧去漆; 喷灰泥
+torches	4	tɔ:tʃiz	n. 手电筒( torch的名词复数 ); 火把, 火炬
+torching	4	'tɔ:tʃɪŋ	烧去漆; 喷灰泥
 torchlight	7	'tɒ:tʃlait	n. 火炬之光
 torchon	10	'tɔ:ʃәn	n. 镶边花边, 饰带花边
 torchwood	10	'tɔːtʃwʊd	n. 火炬木；脂檀
 torchy	10	'tɒ:tʃi	a. 感伤恋歌的
 tordrillite	10	'tɔ:dri,lait	淡流纹岩
 torductor	10	tɔ:'dʌktә	扭矩测量仪
-tore	10	tɒ:	tear的过去式
+tore	2	tɒ:	tear的过去式	n. 泪滴, 眼泪, 撕, 扯, 裂缝, 激怒, 飞奔	vi. 流泪, 撕破, 赶快, 飞奔, 被撕破	vt. 撕裂, 戳破, 拉掉, 撕掉, 使分裂, 使精神不安, 折磨
 toreador	9	'tɔriәdɔ:	n. 斗牛士
 torendrikite	10	tә'rendri,kait	镁钠闪石
 torera	10	tәu'reirɑ:	(pl. toreras)女斗牛士
@@ -7502,25 +7502,25 @@ torino	8	tɔ'ri:nɔ	托里诺[意大利西北部城市](即都灵)
 torispherical	10	,tɔri'sferikl	准球形的
 torma	10	'tɔ:mә	上唇根
 torment	6	'tɒ:ment	n. 使人痛苦的东西, 折磨者, 苦痛	vt. 使苦恼, 纠缠, 歪曲, 拷问
-tormented	7	ˈtɔ:mentid	a. 饱受折磨的	v. 使备受折磨, 使痛苦, 烦扰( torment的过去式和过去分词 ); 折磨, 戏弄, 烦扰
+tormented	6	ˈtɔ:mentid	a. 饱受折磨的	v. 使备受折磨, 使痛苦, 烦扰( torment的过去式和过去分词 ); 折磨, 戏弄, 烦扰
 tormenter	9		n. 折磨者
 tormentil	10	'tɒ:mentil	n. 直立委陵菜	[医] 洋委陵菜, 洋翻白草
-tormenting	9	tɔ: 'mentiŋ, 'tɔ: m-	a. 使痛苦的, 使苦恼的
+tormenting	6	tɔ: 'mentiŋ, 'tɔ: m-	a. 使痛苦的, 使苦恼的
 tormento	10	'tɔ:mentә	托门图风
 tormentor	7	tɒ:'mentә	n. 使人苦痛之人, 使苦恼之物, 长肉叉
-tormentors	10	tɔ:ˈmentəz	n. 使苦痛之人, 使苦恼之物, （海船上厨师用的）长肉叉( tormentor的复数形式 )
+tormentors	7	tɔ:ˈmentəz	n. 使苦痛之人, 使苦恼之物, （海船上厨师用的）长肉叉( tormentor的复数形式 )
 tormentress	10	tɔ:'mentris,'tɔ:m-	n. 使痛苦的女人
-torments	10	ˈtɔ:ments	n. （肉体或精神上的）折磨, 痛苦( torment的名词复数 ); 造成痛苦的事物[人]	v. 使备受折磨, 使痛苦, 烦扰( torment的第三人称单数 ); 折磨, 戏弄, 烦扰
+torments	6	ˈtɔ:ments	n. （肉体或精神上的）折磨, 痛苦( torment的名词复数 ); 造成痛苦的事物[人]	v. 使备受折磨, 使痛苦, 烦扰( torment的第三人称单数 ); 折磨, 戏弄, 烦扰
 tormina	10	'tɔ:minә	n. 肠绞痛	[医] 绞痛
 tormogen	10	'tɔ:mәdʒin	膜原细胞
 tormona	10	tɔ:'mәunә	三氯苯氧基乙酸丁酯
-torn	5	tɒ:n	tear的过去分词
+torn	2	tɒ:n	tear的过去分词	n. 泪滴, 眼泪, 撕, 扯, 裂缝, 激怒, 飞奔	vi. 流泪, 撕破, 赶快, 飞奔, 被撕破	vt. 撕裂, 戳破, 拉掉, 撕掉, 使分裂, 使精神不安, 折磨
 torn-up	10	'tɔ:n'ʌp	磨耗的
 tornadic	9	tɔ:'nædik,-'nei-	a. 龙卷风(似)的,旋风(似)的
 tornado	4	tɒ:'neidәu	n. 旋风, 龙卷风, 大雷雨
 tornado cellar	4	tɔ:ˈneidəu ˈselə	<美>飓风避难地下室，安全地带，避难所
 tornadoes	10	tɔ:ˈneidəuz	n. 龙卷风, 旋风( tornado的名词复数 )
-tornados	10	tɔ:ˈneidəuz	n. 龙卷风, 旋风( tornado的复数形式 )
+tornados	4	tɔ:ˈneidəuz	n. 龙卷风, 旋风( tornado的复数形式 )
 tornal	10	'tɔ:nәl	内角的
 tornaria	10	tɔ:'neәriә	柱头幼虫
 tornate	10	'tɔ:neit	弄圆的
@@ -7539,7 +7539,7 @@ torotoro	10	,tɔ:rɔ'tɔ:rɔ	托罗翡翠
 torpedo	6	tɒ:'pi:dәu	n. 鱼雷, 水雷, 地雷	vt. 用鱼雷袭击, 破坏
 torpedoes	10	tɔ:ˈpi:dəʊz	n. 鱼雷( torpedo的名词复数 ); 油井爆破筒; <俚>刺客; 掼炮
 torpedograss	10	tɔ:'pi:dәu^rɑ:s	铺地黍
-torpedoing	10	tɔ:'pi:dəʊɪŋ	用爆破筒爆破
+torpedoing	6	tɔ:'pi:dəʊɪŋ	用爆破筒爆破
 torpedoman	10	tɔ:'pi:dәjmæn	n. 鱼雷兵
 torpefy	10	'tɔ:pifai	vt.使麻痹,使麻木,使迟钝
 torpescence	10	tɔ:'pesәns	迟钝, 不活泼
@@ -7596,7 +7596,7 @@ torsional	8	'tɒ:ʃәnl	a. 扭力的, 扭转的	[机] 扭转的
 torsite	10	'tɔ:sait	联苯酚
 torsk	10	tɔ:sk	(pl. torsk, torsks)[动]鳕科鱼
 torso	5	'tɔ:sәu	n. 躯干, 裸体躯干雕像	[医] 躯干
-torsos	10	ˈtɔ:səʊz	n. （人体的）躯干( torso的名词复数 ); （人体的）躯干雕塑像; 未完成的作品
+torsos	5	ˈtɔ:səʊz	n. （人体的）躯干( torso的名词复数 ); （人体的）躯干雕塑像; 未完成的作品
 tort	5	tɒ:t	n. 民事侵权行为	[经] 侵犯行为(不包括违约), 非法行为
 torta	10	'tɔ:tә	一平堆辗碎的湿银矿石
 torte	8	tɔ:t	n. 德国大蛋糕,果子奶油蛋糕
@@ -7607,18 +7607,18 @@ torticone	10	'tɔ:tә,kәun	扭曲贝
 tortile	10	'tɒ:tail	a. 扭曲的, 弯转的, 卷的
 tortility	10	tɔ:'tilәti	n. 扭曲,盘绕
 tortilla	5	tɔ:'tilә	n. 玉米饼
-tortillas	10	tɔː'tiːjəz	n. 玉米粉圆饼( tortilla的复数形式 )
+tortillas	5	tɔː'tiːjəz	n. 玉米粉圆饼( tortilla的复数形式 )
 tortillon	10	'tɔ:tilәn	n. 擦笔(指绘画或着色用的软木笔或纸卷、皮卷)
 tortious	8	'tɒ:ʃәs	a. 侵权行为的	[法] 不法占有的, 民事上侵害的, 侵犯行为的
 tortipelvis	10	'tɔ:ti'pelvis	骨盆扭转, 变形性肌张力障碍
 tortive	10	'tɔ:tiv	a. <古>(被)扭弯的,(被)扭转的,(被)扭曲的
 tortoise	6	'tɒ:tәs	n. 龟, 行动迟缓的人
 tortoise-shell	10	'tɔ:təsʃ'el	玳瑁
-tortoises	10	ˈtɔ:tɪsiz	n. 乌龟( tortoise的复数形式 ); 行动迟缓的人（或物）
+tortoises	6	ˈtɔ:tɪsiz	n. 乌龟( tortoise的复数形式 ); 行动迟缓的人（或物）
 tortoiseshell	8	'tɔ:tәʃel	n. 龟甲, 玳瑁壳, 龟板, 玳瑁色
-tortoiseshells	10	ˈtɔ:tɪsˌʃelz	n. 龟甲( tortoiseshell的复数形式 ); 龟板; 玳瑁壳; （毛色为黄褐黑白相间的）家猫
+tortoiseshells	8	ˈtɔ:tɪsˌʃelz	n. 龟甲( tortoiseshell的复数形式 ); 龟板; 玳瑁壳; （毛色为黄褐黑白相间的）家猫
 tortoni	10	tɒ:'tәuni	n. 重奶油果子冰淇淋
-torts	10	'tɔ:ts	n. <律>民事侵权行为( tort的复数形式 )
+torts	5	'tɔ:ts	n. <律>民事侵权行为( tort的复数形式 )
 tortua	10	'tɔ:tjuә	剧痛
 tortuose	10	tɔ:tj'ʊɒz	a. 扭曲的, 弯曲的
 tortuosity	10	.tɒ:tʃu'ɒsiti	n. 扭曲, 迂回曲折, 弯曲的部分	[化] 曲折因子
@@ -7626,11 +7626,11 @@ tortuous	7	'tɒ:tʃuәs	a. 扭曲的, 弯曲的, 转弯抹角的, 欺骗的	[医
 tortuously	9	'tɔ:tjuəsli	adv. 弯曲地；欺骗地；居心叵测地；转弯抹角地
 tortuousness	10	'tɔ:tjʊəsnɪs	曲折, 弯曲
 torture	4	'tɒ:tʃә	n. 拷问, 苦闷	vt. 拷问, 曲解, 折磨, 使弯曲
-tortured	6	ˈtɔ:tʃəd	v. 使痛苦( torture的过去式和过去分词 ); 使苦恼; 使焦急
+tortured	4	ˈtɔ:tʃəd	v. 使痛苦( torture的过去式和过去分词 ); 使苦恼; 使焦急
 torturer	7		n. 拷问者, 虐待者	[法] 拷问者, 虐待者, 酷吏
-tortures	10	ˈtɔ:tʃəz	n. 拷问( torture的名词复数 ); 折磨; 痛苦; （精神上或肉体上的）折磨	v. 使痛苦( torture的第三人称单数 ); 使苦恼; 使焦急
+tortures	4	ˈtɔ:tʃəz	n. 拷问( torture的名词复数 ); 折磨; 痛苦; （精神上或肉体上的）折磨	v. 使痛苦( torture的第三人称单数 ); 使苦恼; 使焦急
 torturesome	10	'tɔːtʃəsəm	a. 使人痛苦的；疼痛难忍的；极苦恼的
-torturing	9	'tɔ:tʃәriŋ	拷问的；使受苦的；使痛苦的
+torturing	4	'tɔ:tʃәriŋ	拷问的；使受苦的；使痛苦的
 torturous	7	'tɒ:tʃәrәs	a. 折磨人的, 极端痛苦的
 toru	10	'tɔ:ru:	夫勒契尔树
 torula	10	'tɔ:rulә	n. 圆酵母(亦作torula yeast)
@@ -7665,11 +7665,11 @@ toss out	3	tɔs aut	丢弃, 扔掉
 toss up	3		匆匆准备, 掷钱币
 toss-pot	10	'tɒspɒt	n. 醉汉；酒徒
 tossa	10	'tɔsә	黄麻纤维
-tossed	10	tɔst	v. （轻轻或漫不经心地）扔( toss的过去式和过去分词 ); （使）摇荡; 摇匀; （为…）掷硬币决定
+tossed	3	tɔst	v. （轻轻或漫不经心地）扔( toss的过去式和过去分词 ); （使）摇荡; 摇匀; （为…）掷硬币决定
 tossel	10	'tɔsәl,'tɔ:-	n. 穗, 缨
 tosser	9	ˈtɒsə(r)	二传队员
-tosses	10	tɔsiz	v. （轻轻或漫不经心地）扔( toss的第三人称单数 ); （使）摇荡; 摇匀; （为…）掷硬币决定
-tossing	8	'tɔsiŋ	n. 洗矿；抖动, 摇动；颠簸
+tosses	3	tɔsiz	v. （轻轻或漫不经心地）扔( toss的第三人称单数 ); （使）摇荡; 摇匀; （为…）掷硬币决定
+tossing	3	'tɔsiŋ	n. 洗矿；抖动, 摇动；颠簸
 tosspot	10	'tɔspɔt,'tɔ:s-	n. <古>酒徒, 醉汉
 tossup	10	'tɒsʌp	n. 各占一半的机会，碰运气的事; 扔钱币决定某事
 tost	10	tɔst	vbl.toss的过去式及过去分词
@@ -7695,11 +7695,11 @@ totality	6	'tәutæliti	n. 全体, 总数, 全食
 totalization	8	təʊtəlaɪ'zeɪʃən	n. 求和
 totalizator	10	'tәutәlaizeitә	n. 总额计算机,赛马赌金计算器
 totalize	8	'tәutәlaiz	vt. 计算...的总数
-totalized	10	ˈtəutəlaizd	v. 总计, 加起来( totalize的过去式和过去分词 )
+totalized	8	ˈtəutəlaizd	v. 总计, 加起来( totalize的过去式和过去分词 )
 totalizer	10	'tәutәlaizә	n. 加法计算器	[计] 累加器
-totalizes	10	ˈtəutəlaiziz	v. 总计, 加起来( totalize的第三人称单数 )
+totalizes	8	ˈtəutəlaiziz	v. 总计, 加起来( totalize的第三人称单数 )
 totalizing	8		[计] 总计, 累加
-totalled	10	'tәutld	vbl. 总计；共计
+totalled	1	'tәutld	vbl. 总计；共计
 totally	2	'tәutli	adv. 完全地
 totameter	10	tәu'tæmitә	流量计
 totarene	10	tәu'teәri:n	(=rimuene)桃拓烯, 芮木烯
@@ -7707,7 +7707,7 @@ totarol	10	tәu'teәrәl	桃柘酮
 totasuture	10	tәu'tæsәtʃә	腹侧沟
 totaxin	10	tәu'tæksin	生育酚
 tote	6	tәut	vt. 提, 负, 携带, 加, 合计	n. 负担, 携带
-toted	10	təutid	v. 手提, 背负, 携带( tote的过去式和过去分词 )
+toted	6	təutid	v. 手提, 背负, 携带( tote的过去式和过去分词 )
 totem	7	'tәutәm	n. 图腾, 标志物, 崇拜物
 totem-pole	10	'təʊtəmp'əʊl	推拉输出电路; 图腾柱
 totemic	8	tәu'temik	a. 图腾的
@@ -7715,13 +7715,13 @@ totemism	10	'tәutәmizm	n. 图腾崇拜, 图腾制度
 totemist	10	'tәutәmist	n. 图腾制氏族的人
 totemistic	10	.tәutә'mistik	a. 图腾崇拜的, 图腾制氏族成员的
 totemite	10	'tәjtәmait	n. 崇拜图腾种族的人
-totems	10	ˈtəʊtəmz	n. 图腾( totem的复数形式 ); 图腾形象; 图腾制度; 图腾的研究者
+totems	7	ˈtəʊtəmz	n. 图腾( totem的复数形式 ); 图腾形象; 图腾制度; 图腾的研究者
 toter	10	'tәutә	(导弹)装载起重机
-totes	10	'təʊts	n. 手提, 拖, 拉( tote的名词复数 )	v. 手提, 背负, 携带( tote的第三人称单数 )
+totes	6	'təʊts	n. 手提, 拖, 拉( tote的名词复数 )	v. 手提, 背负, 携带( tote的第三人称单数 )
 tother	10	'tʌðә(r)	a. 别的, 另一个的
 totidem	10	'tɔtidem	[拉]全部
 totient	10	'tәuʃәnt	欧拉φ函数
-toting	10	təutɪŋ	v. 手提, 背负, 携带( tote的现在分词 )
+toting	6	təutɪŋ	v. 手提, 背负, 携带( tote的现在分词 )
 totipalmate	10	tәuti'pælmeit	a. (鸟)全蹼的
 totipotence	10	,tәuti'pәutәns	全潜能
 totipotency	10	tәj'tipәtәnsi, ,tәjti'pәj-	n. 全能性	[医] 全能
@@ -7731,21 +7731,21 @@ toto	9	'tәutәu	n. 全部；总数
 totokaine	10	'tәutә,kein	(=totocaine)图托卡因, 丁卡因
 totomycin	10	tәutәu'maisin	妥妥霉素, 盐酸四环素
 totora	10	tәu'tәurә	高香蒲
-tots	10	tɔts	n. 幼儿( tot的名词复数 ); 小杯的酒（尤指烈酒）; 少量酒	v. 合计, 共计( tot的第三人称单数 )
-totted	10	tɔtid	v. 合计, 共计( tot的过去式和过去分词 )
+tots	6	tɔts	n. 幼儿( tot的名词复数 ); 小杯的酒（尤指烈酒）; 少量酒	v. 合计, 共计( tot的第三人称单数 )
+totted	6	tɔtid	v. 合计, 共计( tot的过去式和过去分词 )
 tottenham	5	'tɔtnəm	n. 托特纳姆（伦敦的一个区）
 totter	7	'tɒtә	vi. 蹒跚, 动摇	n. 蹒跚的步子
-tottered	10	ˈtɔtəd	v. 走得或动得不稳( totter的过去式和过去分词 ); 踉跄; 蹒跚; 摇摇欲坠
+tottered	7	ˈtɔtəd	v. 走得或动得不稳( totter的过去式和过去分词 ); 踉跄; 蹒跚; 摇摇欲坠
 totterer	10	'tɒtərə	蹒跚行走的人
-tottering	8	'tɒtәriŋ	a. 蹒跚的, 动摇的
+tottering	7	'tɒtәriŋ	a. 蹒跚的, 动摇的
 totteringly	10	'tɒtәriŋli	adv. 蹒跚地, 动摇着
-totters	10	ˈtɔtəz	v. 走得或动得不稳( totter的第三人称单数 ); 踉跄; 蹒跚; 摇摇欲坠
+totters	7	ˈtɔtəz	v. 走得或动得不稳( totter的第三人称单数 ); 踉跄; 蹒跚; 摇摇欲坠
 tottery	10	'tɒtәri	a. 蹒跚的, 摇摇欲坠的
-totting	10	ˈtɔtiŋ	n. <英><方>缠齿捕鳗（法）（将用作饵的蠕虫装在细线上, 从而使鳗的牙齿在线上缠住的捕鳗法）	v. 合计, 共计( tot的现在分词 )
+totting	6	ˈtɔtiŋ	n. <英><方>缠齿捕鳗（法）（将用作饵的蠕虫装在细线上, 从而使鳗的牙齿在线上缠住的捕鳗法）	v. 合计, 共计( tot的现在分词 )
 totty	10	'tɔti	a. <古>发昏的,喝醉的
 toucan	8	'tu:kәn	n. 巨嘴鸟
 toucanet	10	'tu:kәnit	小
-toucans	10	ˈtu:kænz	n. 巨嘴鸟, 犀鸟( toucan的复数形式 )
+toucans	8	ˈtu:kænz	n. 巨嘴鸟, 犀鸟( toucan的复数形式 )
 touch	2	tʌtʃ	n. 触觉, 碰, 触, 机灵, 轻触, 格调, 少许, 缺点, 弹力	vt. 接触, 触摸, 触及, 使接触, 达到, 涉及, 影响到, 使轻度受害, 感动	vi. 触摸, 接近, 涉及, 提到
 touch a bell	3		按铃
 touch a nerve	3		触及一个敏感的题目
@@ -7784,16 +7784,16 @@ touch-typing	10	tʌtʃ ˈtaɪpɪŋ	v. 按指法打( touch-type的现在分词 )
 touchable	9	'tʌtʃәbl	a. 可触的, 可使感动的
 touchback	9	'tʌtʃbæk	n. [美橄]持球触地
 touchdown	4	'tʌtʃdaun	n. 触地, 触地得分, 着地
-touchdowns	10	ˈtʌtʃˌdaʊnz	n. 触地得分( touchdown的复数形式 ); <空>着陆, 降落
+touchdowns	4	ˈtʌtʃˌdaʊnz	n. 触地得分( touchdown的复数形式 ); <空>着陆, 降落
 touche	7		int. 讲得好！；一针见血。
-touched	8	tʌtʃt	a. 精神不太正常的, 受感动的
+touched	2	tʌtʃt	a. 精神不太正常的, 受感动的
 toucher	10	'tʌtʃә	n. 触摸者
-touches	10	'tʌtʃis	n. 高光；绝技；笔致
+touches	2	'tʌtʃis	n. 高光；绝技；笔致
 touchhole	10	'tʌtʃhәul	n. 火门
-touchier	10	ˈtʌtʃi:ə	a. 易动气的( touchy的比较级 ); 小心眼的; 需要小心对待的; 棘手的
+touchier	7	ˈtʌtʃi:ə	a. 易动气的( touchy的比较级 ); 小心眼的; 需要小心对待的; 棘手的
 touchily	10	'tʌtʃili	adv. 难以取悦地
 touchiness	10	'tʌtʃɪnəs	n. 易动气, 过分敏感
-touching	5	'tʌtʃiŋ	a. 动人的, 令人同情的
+touching	2	'tʌtʃiŋ	a. 动人的, 令人同情的
 touchingly	8	'tʌtʃɪŋlɪ	adv. 令人同情地, 感人地, 动人地
 touchline	8	'tʌtʃlain	n. 边线
 touchmark	10	'tʌtʃmɑ:k	n. (打在白镴制品上的)制造者印记
@@ -7801,7 +7801,7 @@ touchpad	8	'tʌtʃpæd	n. 触摸屏设备, 触摸板
 touchpaper	9	ˈtʌtʃpeɪpə(r)	n. 火绒线
 touchscreen	8	tʌtʃɪzk'ri:n	n. 触摸屏
 touchstone	7	'tʌtʃstәun	n. 试金石, 检验标准
-touchstones	10	ˈtʌtʃstəunz	n. 试金石, （检验）标准( touchstone的复数形式 )
+touchstones	7	ˈtʌtʃstəunz	n. 试金石, （检验）标准( touchstone的复数形式 )
 touchwood	10	'tʌtʃwud	n. 火绒
 touchy	7	'tʌtʃi	a. 易怒的, 难以取悦的, 过于敏感的
 touchy-feely	10	ˈtʌtʃi:ˈfi:li:	a. <非正><贬>触摸（心理）治疗的
@@ -7813,21 +7813,21 @@ tough nut	3		大胆果断的人；暴躁的人
 tough-minded	10	'tʌf'maindid	a. 意志坚强的, 讲求实际的
 toughed	10	tʌft	v. [美国口语]忍耐，忍受，熬过（常与 out连用）( tough的过去式和过去分词 )
 toughen	6	'tʌfn	v. (使)变坚韧, (使)变顽强
-toughened	8	ˈtʌfnd	v. （使某物[人]）坚韧, 坚强, 强硬( toughen的过去式和过去分词 )
-toughening	10	'tʌfnɪŋ	v. （使某物[人]）坚韧, 坚强, 强硬( toughen的现在分词 )
-toughens	10	ˈtʌfnz	v. （使某物[人]）坚韧, 坚强, 强硬( toughen的第三人称单数 )
+toughened	6	ˈtʌfnd	v. （使某物[人]）坚韧, 坚强, 强硬( toughen的过去式和过去分词 )
+toughening	6	'tʌfnɪŋ	v. （使某物[人]）坚韧, 坚强, 强硬( toughen的现在分词 )
+toughens	6	ˈtʌfnz	v. （使某物[人]）坚韧, 坚强, 强硬( toughen的第三人称单数 )
 toughie	9	'tʌfi	n. 流氓, 恶棍, 生是非者, 难题, 劲敌	[法] 土匪, 恶棍, 难题
 toughing	10	'tʌfɪŋ	v. [美国口语]忍耐，忍受，熬过（常与 out连用）( tough的现在分词 )
 toughly	9	'tʌfli	adv. 强硬地, 有粘性地, 固执地
 toughness	6	'tʌfnis	n. 有粘性, 强硬, 强健	[化] 韧性
-toughs	10	tʌfs	n. 粗暴的人, 暴徒, 恶棍( tough的复数形式 )	v. [美国口语]忍耐, 忍受, 熬过（常与 out连用）( tough的第三人称单数 )
+toughs	2	tʌfs	n. 粗暴的人, 暴徒, 恶棍( tough的复数形式 )	v. [美国口语]忍耐, 忍受, 熬过（常与 out连用）( tough的第三人称单数 )
 toughy	10	'tʌfi	n. 流氓, 恶棍, 生是非者, 难题, 劲敌
 toulon	9	tu:'lɔ:ŋ	土伦[法国东南部港市](海军基地)
 toulouse	7	tu:'lu:z	n. 图卢兹（法国南部城市）
 toup	10	tu:p	n. <俚>=toupee
 toupee	8	'tu:pei	n. 男子假发
 toupeed	10	'tuːpeɪ	n. 男用假发；遮秃假发
-toupees	10	tu:'peɪz	n. 男用假发, 遮秃假发( toupee的复数形式 )
+toupees	8	tu:'peɪz	n. 男用假发, 遮秃假发( toupee的复数形式 )
 toupet	10	'tu:pei,tu:'pei	<法>n.=toupee
 touqing	10	'tәutʃiŋ	头青, 中国画颜料石青中之最深者
 tour	2	tuә	n. 旅游, 观光旅行, 任期	vi. 旅行, 周游, 巡回	vt. 周游, 观光, 游历, 使巡回演出
@@ -7840,7 +7840,7 @@ tourbillon	10	tuә'biljәn	n. 旋风, 旋风涡
 tourelle	10	tu'rel	滚动装置
 tourer	9		n. 游览车
 tourie	10	'tu:ri:	(=tourill)(吸收)坛
-touring	5	'tuәriŋ	n. 游览	a. 游览的
+touring	2	'tuәriŋ	n. 游览	a. 游览的
 tourism	4	'tuәrizm	n. 观光业, 游览	[经] 旅游业
 tourist	3	'tuәrist	n. 观光客, 旅行者	a. 旅游的
 tourist car	3		游览车
@@ -7854,7 +7854,7 @@ touriste	10	tu:'ri:st	n. <加拿大俚>旅游者腹泻症(加拿大法语地区�
 touristed	10	'tʊərɪst	n. 旅行者, 观光客	a. 旅游的	vt. 在旅行参观	vi. 旅游；观光
 touristic	9	tuəˈristik	a. 观光的, 旅游者的
 touristry	10	'tuәristri	n. 旅游, 旅行者, 观光者, 旅游者
-tourists	8	'tʊərɪsts	n. 旅行者, 观光客( tourist的名词复数 )
+tourists	3	'tʊərɪsts	n. 旅行者, 观光客( tourist的名词复数 )
 touristy	8	'tuәristi	a. 游览者的, 游览者喜欢的
 tourmaline	9	'tuәmәli:n	[化] 电气石
 tourmalinization	10	,tuәmәlini'zeiʃәn	电气石化(作用)
@@ -7862,37 +7862,37 @@ tourmalite	10	'tuәmә,lait	电英岩
 tourn	10	'tʊərn	abbr. tournament 比赛, 锦标赛, 联赛
 tournai	9	'tuə'nei	n. 图尔奈（比利时西南部城市）
 tournament	3	'tә:nәmәnt	n. 比赛, 竞赛, 锦标赛, 联赛
-tournaments	10	'tɔ:nəmənts	n. 锦标赛, 联赛( tournament的复数形式 ); 中世纪的骑士比武
+tournaments	3	'tɔ:nəmənts	n. 锦标赛, 联赛( tournament的复数形式 ); 中世纪的骑士比武
 tournasin	10	'tuәnәsin	毛刺削刀
 tournay	10	'tuәnei	陶奈印花呢
 tournedos	9	tuәni'dәu	n. tournedos 腓里牛排
 tournesol	10	'tuәnәsɔl	石蕊, 石蕊素
 tourney	7	'tuәni	n. 参加比赛
-tourneyed	10	ˈtuənid	v. 参加马上比武( tourney的过去式和过去分词 )
-tourneying	10	ˈtuəniŋ	v. 参加马上比武( tourney的现在分词 )
-tourneys	10	ˈtuəniz	n. 马上比武( tourney的名词复数 )	v. 参加马上比武( tourney的第三人称单数 )
+tourneyed	7	ˈtuənid	v. 参加马上比武( tourney的过去式和过去分词 )
+tourneying	7	ˈtuəniŋ	v. 参加马上比武( tourney的现在分词 )
+tourneys	7	ˈtuəniz	n. 马上比武( tourney的名词复数 )	v. 参加马上比武( tourney的第三人称单数 )
 tourniquet	7	'tuәniket	n. 止血器, 压脉器	[医] 止血带, 压脉器
-tourniquets	10	ˈtʊənɪkɪts	n. 止血带( tourniquet的复数形式 )
+tourniquets	7	ˈtʊənɪkɪts	n. 止血带( tourniquet的复数形式 )
 tournois	10	tjә'nwɑ:,tu:r-	a. (硬币)在(法国)图尔城铸造的
 tournure	10	'tuәnjuә	n. 腰垫, 姿态
-tours	9	tuәz	n. 图尔斯（姓氏）；图尔市（法国城市名）
+tours	2	tuәz	n. 图尔斯（姓氏）；图尔市（法国城市名）
 tous	9		n. 淘气小熊（品牌名）
 touse	10	tajz	n. 吵架,骚动	v. 使蓬乱, 粗暴对待
 toused	10	tauz	vt. 使蓬乱	vi. 粗暴对待；挣扎	n. 吵架；骚动（等于towse）
 tousing	10	tauz	vt. 使蓬乱	vi. 粗暴对待；挣扎	n. 吵架；骚动（等于towse）
 tousle	8	'tauzl	vt. 使蓬乱, 弄乱	n. 乱发, 杂乱, 凌乱
 tousled	8	ˈtaʊzəld	v. 使（尤指头发）蓬乱( tousle的过去式和过去分词 ); 粗鲁地处理
-tousles	10	ˈtaʊzəlz	v. 使（尤指头发）蓬乱( tousle的第三人称单数 ); 粗鲁地处理
-tousling	10	ˈtaʊzəlɪŋ	v. 使（尤指头发）蓬乱( tousle的现在分词 ); 粗鲁地处理
+tousles	8	ˈtaʊzəlz	v. 使（尤指头发）蓬乱( tousle的第三人称单数 ); 粗鲁地处理
+tousling	8	ˈtaʊzəlɪŋ	v. 使（尤指头发）蓬乱( tousle的现在分词 ); 粗鲁地处理
 tousse	10	'tru:s	(装小型工具用的)机械箱, 器械包
 tousy	10	'tauzi	a. 蓬乱的, 权宜的
 tout	4	taut	vi. 招徕顾客, 兜售物品	vt. 招徕, 刺探...情报	n. 兜售者, 侦查者
 tout de suite	4	,tu:də'swi:t	adv. 立刻, 立即,接连的
-touted	10	taʊtid	v. 兜售( tout的过去式和过去分词 ); 招揽; 侦查; 探听赛马情报
+touted	4	taʊtid	v. 兜售( tout的过去式和过去分词 ); 招揽; 侦查; 探听赛马情报
 touter	10	'tajtә(r)	n. (=tout)招徕顾客者
-touting	10	taʊtɪŋ	v. 兜售( tout的现在分词 ); 招揽; 侦查; 探听赛马情报
+touting	4	taʊtɪŋ	v. 兜售( tout的现在分词 ); 招揽; 侦查; 探听赛马情报
 toutology	10	tu:'tɔlәdʒi	重言式
-touts	10	taʊts	n. 招徕( tout的名词复数 ); （音乐会、体育比赛等的）卖高价票的人; 侦查者; 探听赛马的情报	v. 兜售( tout的第三人称单数 ); 招揽; 侦查; 探听赛马情报
+touts	4	taʊts	n. 招徕( tout的名词复数 ); （音乐会、体育比赛等的）卖高价票的人; 侦查者; 探听赛马的情报	v. 兜售( tout的第三人称单数 ); 招揽; 侦查; 探听赛马情报
 touzle	10	'tajzl	n. 乱七八糟的一团, 糟乱
 tovaglias	10	tɔ'væ^liәz	图瓦格利亚斯白亚麻布
 tovarich	10	təʊ'værɪtʃ	<俄>同志
@@ -7913,7 +7913,7 @@ towards	1	tә'wɔ:dz	prep. 向, 对于, 为了
 towards evening	1		傍晚,将晚时分
 towaway	10	'tәjә,wei	<美>n.(对违章停放车辆的)拖走扣押
 towboat	9	'tәubәut	n. 拖船
-towed	9	təud	v. 拖, 拉, 拽( tow的过去式和过去分词 )
+towed	5	təud	v. 拖, 拉, 拽( tow的过去式和过去分词 )
 towel	3	'tauәl	n. 手巾, 毛巾	v. 擦干身子
 towel bar	3	ˈtauəl bɑ:	毛巾杆，毛巾挂
 towel horse	3	ˈtauəl hɔ:s	n. 毛巾架
@@ -7923,8 +7923,8 @@ towel rail	3	ˈtauəl reil	n. 手巾架
 towel ring	3	ˈtauəl riŋ	毛巾挂环
 towelette	9	'tәuәlit	[医] 小毛巾(外科医师或产科医师用)
 toweling	8	'tauәliŋ	n. 毛巾料	[医] 巾擦法
-towelling	8	'tauәliŋ	n. 制毛巾的布料
-towels	10	ˈtauəlz	n. 毛巾, 手巾, 纸巾( towel的名词复数 )
+towelling	3	'tauәliŋ	n. 制毛巾的布料
+towels	3	ˈtauəlz	n. 毛巾, 手巾, 纸巾( towel的名词复数 )
 tower	3	'tauә	n. 塔, 高楼, 堡垒	vi. 高耸, 翱翔
 tower above	3		高出, 胜过
 tower block	3	ˈtauə blɔk	（高层建筑）塔式大楼
@@ -7936,16 +7936,16 @@ tower of strength	3		可信赖的人,中流砥柱
 tower over	3		高出, 超出, (喻)胜过
 tower-block	10	'tauə	摩天大楼, 塔式大楼
 tower-mounted	10	'taʊərm'aʊntɪd	塔上架设的
-towering	5	'tauәriŋ	a. 高耸的, 激烈的
+towering	3	'tauәriŋ	a. 高耸的, 激烈的
 towerman	10	'tauәmәn	n. 信号员
-towers	6		n. 塔；塔器；空中跳台（tower的复数）
+towers	3		n. 塔；塔器；空中跳台（tower的复数）	n. 塔, 高楼, 堡垒	vi. 高耸, 翱翔
 towery	10	'tauәri	a. 有塔的, 高耸的
 towfish	10	'tәjfiʃ	n. 拖鱼(指拖在船后的水下拖曳式测量或探测仪器箱)
 towhead	9	'tәuhed	n. 淡黄色头发的人
 towheaded	10	'təuhedid	a. 蓬松的；毛发带淡黄色的
 towhee	10	'tauhi:	n. 红眼雀
 towie	10	'taji	n. [牌]托维桥牌(3人玩的一种定约桥牌)
-towing	8	'tәjiŋ	n. 拖车, 拖吊
+towing	5	'tәjiŋ	n. 拖车, 拖吊
 towkay	10	'tajkei	<马来语>n.中国商人,中国老板
 towline	9	'tәulain	n. 拖绳, 拖缆
 towmond	10	'tәjmɔnd	n. <苏格兰>12个月,1年
@@ -7976,10 +7976,10 @@ townsend	5		n. 汤森（男子名）
 townsfolk	7		n. 镇民, 市民, 城里生长的人, 城镇居民
 townshend	8		n. (Townshend)人名；(英)汤曾德
 township	5	'taunʃip	n. 小镇, 镇区	[法] 镇区, 乡
-townships	10	ˈtaunʃips	n. 小镇（的居民）( township的复数形式 )
+townships	5	ˈtaunʃips	n. 小镇（的居民）( township的复数形式 )
 townsite	9	taʊn'saɪt	城镇所在地; 城址
 townsman	8	'taunzmәn	n. 镇民, 城里人, 市民, 同镇人, 同乡, 同市人
-townsmen	10	'taunzmən	n. 城市居民, 市民, 同城市的市民( townsman的名词复数 )
+townsmen	8	'taunzmən	n. 城市居民, 市民, 同城市的市民( townsman的名词复数 )
 townspeople	6	'tajnzpi:p(ә)l	n. 镇民, 市民, 城里生长的人, 城镇居民
 townswoman	10	'tajnz,wjmәn	n. 城镇的女居民,女同乡
 townswomen	9	'taunz,wimin	n. townswoman的变形
@@ -7991,7 +7991,7 @@ towpath	7	'tәupæθ	n. 纤路
 towplane	10	təʊp'leɪn	拖曳飞机
 towri	10	'tәuri	二雌云实
 towrope	10	'tәurәup	n. 拖曳缆, 拖缆
-tows	10	'təʊz	n. 拖, 拉, 牵引( tow的名词复数 )	v. 拖, 拉, 拽( tow的第三人称单数 )
+tows	5	'təʊz	n. 拖, 拉, 牵引( tow的名词复数 )	v. 拖, 拉, 拽( tow的第三人称单数 )
 towser	10	'tauzә	n. 大狗, (非正式)精力充沛的大个儿
 towveyor	10	tau'veiә	输送器
 towy	10	'tәui	a. 落纤的, 亚麻短纤维的
@@ -8023,7 +8023,7 @@ toxicology	7	.tɒksi'kɒlәdʒi	n. 毒理学, 毒物学	[医] 毒理学, 毒物�
 toxicophidia	10	,tɔksikәu'fidiә	毒蛇
 toxicophylaxin	10	,tɔksikәfi'læksin	抗毒防御素
 toxicosis	10	.tɒksi'kәusis	n. 中毒	[医] 中毒
-toxics	7		n. 毒物（toxic的复数形式）
+toxics	4		n. 毒物（toxic的复数形式）	a. 有毒的, 中毒的	[医] 中毒的, 毒物的
 toxicum	10	'tɔksikәm	毒
 toxicyst	10	'tɔksisist	毒胞
 toxiferous	10	tɔk'sifәrәs	泌毒的, 产毒的, 有毒的
@@ -8038,7 +8038,7 @@ toxinantitoxin	10	'tɔksin,ænti'tɔksin	毒素抗毒素合剂
 toxinemia	10	,tɔksi'ni:miә	毒血症
 toxinicide	10	tɔk'sinisaid	解毒剂
 toxinogeny	10	tɔksi'nɔdʒini	产毒性
-toxins	10	ˈtɔksɪnz	n. 毒素( toxin的复数形式 )
+toxins	5	ˈtɔksɪnz	n. 毒素( toxin的复数形式 )	n. 毒素	[化] 毒素
 toxipeptone	10	,tɔksi'peptәun	毒(蛋白)胨
 toxisterol	10	tɔk'sistәrәul	毒甾醇
 toxoflavin	10	,tɔksә'fleivin	毒(性)黄素
@@ -8078,7 +8078,7 @@ toyama	10	'təuja:ma:; təu'ja:mə	n. 富山（日本本州岛中北岸港市）
 toyamycin	10	tәujɑ:'maisin	富山霉素
 toyboy	9	'tɔɪbɔɪ	n. （年纪比女友小得多的）小情郎, 小情夫
 toye	9		[人名] [英格兰人姓氏] 托伊 Toy的变体
-toying	10	tɒɪ	n. 玩具；小装饰品；不值钱的东西	vi. 玩弄；调情；随随便便地对待	a. 作为玩具的；玩物似的	n. (Toy)人名；(英、土)托伊；(法)图瓦
+toying	3	tɒɪ	n. 玩具；小装饰品；不值钱的东西	vi. 玩弄；调情；随随便便地对待	a. 作为玩具的；玩物似的	n. (Toy)人名；(英、土)托伊；(法)图瓦
 toyish	10	'tɔiiʃ	a. 玩具般的；小的; 无实际价值的；无意义的；无足轻重的
 toyland	10	'tɔilænd	n. (虚构的富于传奇冒险色彩的)玩偶世界,小人国
 toymaker	8	'tɔɪmeɪkə	玩具制造者
@@ -8087,7 +8087,7 @@ toynbee	9	'tɔinbi	托因比（姓氏）
 toyocamycin	10	tɔ,jɔkә'maisin	(=toyokamycin)丰加霉素, 东洋霉素, 色霉素A3
 toyon	10	'tɒiɒn	n. 柳叶石楠树
 toyota	5		n. 日本丰田汽车（公司名）
-toys	8		n. 玩具（toy的复数）
+toys	3		n. 玩具（toy的复数）	n. 玩具, 小玩艺儿, 小型的东西, 消遣	a. 供玩耍的, 作为玩具的	vi. 玩弄, 戏弄, 调情
 toyshop	9	'tɒiʃɒp	n. 玩具店
 toytown	9	'tɔɪtaʊn	a. 幼稚愚蠢的；毫无价值的
 ]=])
@@ -8119,10 +8119,10 @@ trace the call	3		查出电话是谁打的
 trace to	3		上溯, 追查到
 traceability	10	,treisә'bilәti	n. 可描绘, 可描写,可追溯
 traceable	7	'treisәbl	a. 可追踪的, 可描绘的	[经] 可追溯的, 可追踪的
-traced	10	treist	v. 描绘( trace的过去式和过去分词 ); 追溯; 发现; 跟踪
+traced	3	treist	v. 描绘( trace的过去式和过去分词 ); 追溯; 发现; 跟踪
 traceless	10	'treislis	a. 无痕迹的, 没留痕迹的	[法] 无踪迹的, 无痕迹的
 tracer	7	'treisә	n. 追踪者, 描图者, 描绘工具	[计] 跟踪程序
-traceries	10	ˈtreisəriz	n. 花饰窗格, 窗饰( tracery的名词复数 )
+traceries	7	ˈtreisəriz	n. 花饰窗格, 窗饰( tracery的名词复数 )
 tracerlab	10	'treisәlæb	同位素示踪物实验室
 tracery	7	'treisәri	n. 窗花格, 装饰线条
 tracey	5		n. 特蕾西（女子名）
@@ -8155,7 +8155,7 @@ trachycarpous	10	treiki'kɑ:pәs	糙果的
 trachychromatic	10	,treikikrәu'mætik	粗色的, 深染色的
 trachyphonia	10	,træki'fәuniә	声嘶
 trachytoid	10	trəkɪ'tɔɪd	似粗面状
-tracing	7	'treisiŋ	n. 描摹, 描图, 追踪	[计] 跟踪
+tracing	3	'treisiŋ	n. 描摹, 描图, 追踪	[计] 跟踪
 tracitin	10	'treisitin	甲基亚乙基蒽甲胺
 track	2	træk	n. 轨迹, 足迹, 径迹, 小道, 轨道, 磁轨, 途径	vt. 循路而行, 追踪, 通过, 用纤拉	vi. 追踪, 留下足迹, 沿轨道运行	[计] 跟踪
 track about	2		走来走去
@@ -8163,7 +8163,7 @@ track and field	2		a. 田径运动的
 track by smell	3		凭嗅觉追踪…
 track event	2	træk iˈvent	n. 径赛项目
 track gauge	4		轨距规
-track lighting	3		活动式投射灯照明
+track lighting	2		活动式投射灯照明
 track man	2		田径运动员
 track meet	2		田径运动会
 track record	2		径赛成绩记录	[经] 工作履历, 业绩档案
@@ -8177,12 +8177,12 @@ track-suit	10	'træksju:t	n. 径赛服；田径服
 trackable	10	'trækәbl	a. 可跟踪的, 可追踪的
 trackage	10	'trækidʒ	n. 轨道, 拉纤	[法] 铁路使用权, 轨道使用所交的费
 trackball	8		n. 追踪球；轨迹球
-tracked	8		a. 有履带的
+tracked	2		a. 有履带的
 tracker	7	'trækә	n. 追踪者, 跟踪雷达, 拉纤者	[法] 追踪人, 探索者, 追踪空中移动物体的仪器
-trackers	10	ˈtrækəz	n. 追踪者, 追踪系统, 纤夫( tracker的复数形式 )
-tracking	5	'trækiŋ	[计] 跟踪, 追踪
-tracking shot	5	ˈtrækiŋ ʃɔt	n. 推拉镜头
-tracking stock	5		追踪股票
+trackers	7	ˈtrækəz	n. 追踪者, 追踪系统, 纤夫( tracker的复数形式 )
+tracking	2	'trækiŋ	[计] 跟踪, 追踪
+tracking shot	2	ˈtrækiŋ ʃɔt	n. 推拉镜头
+tracking stock	2		追踪股票
 tracklayer	10	'træk,leiә(r)	n. 铺轨工人, 铺轨机, 履带式车辆, 履带式拖拉机
 tracklaying	10	t'rækleɪɪŋ	铺轨
 trackless	8	'træklis	a. 无足迹的, 无路的	[法] 无足迹的, 不留足迹的, 无路的
@@ -8194,7 +8194,7 @@ trackside	9	'træksaid	[铁]n.轨道旁,线路旁
 trackslip	10	'trækslip	滑转, 打滑
 trackster	10	'trækstә(r)	n. 田径运动员
 tracksuit	7		n. 运动服
-tracksuits	10	ˈtræksu:ts	n. （供训练时穿的）保暖宽松的长袖运动衣裤, 田径服( tracksuit的复数形式 )
+tracksuits	7	ˈtræksu:ts	n. （供训练时穿的）保暖宽松的长袖运动衣裤, 田径服( tracksuit的复数形式 )
 trackwalker	10	'træk,wɔ:kә(r)	n. <美>[铁]保养或检查铁路的人员
 trackway	8	'trækwei	n. 踏出来的路,(英国的)古道
 tract	4	trækt	n. 大片土地, 地带, 小册子	[医] 束, 道
@@ -8216,7 +8216,7 @@ tractor-trailer	10	ˈtræktəˈtreɪlə	牵挂式运粮车, 牵引车挂车
 tractorcade	10	'træktәkeid	n. 拖拉机行列,成排的拖拉机
 tractorette	10	,træktә'ret	[美]拖拉机女驾驶员
 tractorman	10	'træktәmæn,-mәn	n. 拖拉机手
-tractors	10	t'ræktəz	n. 拖拉机( tractor的复数形式 ); 牵引机; （牵引式挂车的）牵引车; 拖车头
+tractors	4	t'ræktəz	n. 拖拉机( tractor的复数形式 ); 牵引机; （牵引式挂车的）牵引车; 拖车头
 tractrix	10	'træktriks	等切面曲线, 曳物线
 tracy	5	'treisi	n. 特蕾西（女子名）
 trad	9	træd	a. 传统的
@@ -8249,14 +8249,14 @@ trade-show	10	treid ʃəu	预映
 trade-unionist	10	t'reɪdj'u:nɪənɪst	n. 工会会员
 tradeable	9	t'reɪdeɪbl	可交换的
 tradecraft	9	'tredkræft	谍报技术
-traded	8		v. 交易；贸易（trade的过去分词形式）
+traded	1		v. 交易；贸易（trade的过去分词形式）	n. 贸易, 商业, 交易, 生意, 职业, 顾客, 信风	vi. 进行交易, 做买卖, 经商, 对换, 购物	vt. 用...进行交换
 trademark	4	'treidmɑ:k	n. 商标	[法] 商标
 trademarked	9	'treɪdmɑːk	n. 商标	标志
-trademarks	10	ˈtreidmɑ:ks	n. （注册）商标( trademark的复数形式 ); （人的行为或衣着的）特征, 标记
+trademarks	4	ˈtreidmɑ:ks	n. （注册）商标( trademark的复数形式 ); （人的行为或衣着的）特征, 标记
 tradename	10	t'reɪdneɪm	商业名称
 tradeoffs	10	'treid,ɔ:f	n. 权衡；折衷；（公平）交易（等于trade-off）
 trader	3	'treidә	n. 商人, 商船	[经] 交易者, 商船
-trades	10	'treidz	n. 交易；商业, 各种营业；贸易（trade的复数）
+trades	1	'treidz	n. 交易；商业, 各种营业；贸易（trade的复数）
 tradescantia	10	,trædis'kænʃiә	n. 紫露草, 紫鸭跖草
 tradesfolk	10	'treidzfәjk	n. 商人, 开商店者及其家属
 tradesman	5	'treidzmәn	n. 零售商, 工匠	[经] 商人, 店主, 零售商
@@ -8264,9 +8264,9 @@ tradespeople	9		n. 商人, 商界
 tradeswoman	10	'treidz,wjmәn	n. 女商人, 女零售商, 女店主
 tradeswomen	10	'treidz,wimin	n. 女商人, 女店主, 女零售商( tradeswoman的名词复数 )
 tradevman	10	trә'devmәn,'treid-	n. <美> 海军训练器具军士
-trading	3	'treidiŋ	[经] 交易
-trading estate	3	ˈtreɪdɪŋ isˈteit	n. 工商业区
-trading post	3		商埠,商栈;特种证券交易所; (尤指商人在人口稀少的地区所设立的)贸易站
+trading	1	'treidiŋ	[经] 交易
+trading estate	2	ˈtreɪdɪŋ isˈteit	n. 工商业区
+trading post	1		商埠,商栈;特种证券交易所; (尤指商人在人口稀少的地区所设立的)贸易站
 trading stamp	3		购物优待券,销售奖券
 tradition	2	trә'diʃәn	n. 传说, 传统, 交付	[法] 传统, 惯例, 移交
 tradition-bound	10	trəˈdiʃən baund	adj. 受传统束缚的
@@ -8275,7 +8275,7 @@ traditional chinese medicine	2	trəˈdɪʃənəl tʃaɪˈni:z ˈmedisin	中药; 
 traditionalism	8	trә'diʃәnlizm	n. 传统主义
 traditionalist	6		n. 传统主义者, 因循守旧者
 traditionalistic	10	.trәdiʃәnә'listik	a. 传统主义者的
-traditionalists	10	trəˈdiʃənəlists	n. 传统主义者( traditionalist的复数形式 )
+traditionalists	6	trəˈdiʃənəlists	n. 传统主义者( traditionalist的复数形式 )
 traditionalize	10	trә'diʃәnә,laiz	使传统化
 traditionally	3		adv. 传统上；传说上；习惯上
 traditionaries	10	trə'dɪʃənərɪ	a. 传统的（等于traditional）；世袭的；传说的；惯例的	n. 传统主义者；因循守旧者（等于traditionalist）
@@ -8283,16 +8283,16 @@ traditionarily	10	trədɪʃ'nərəlɪ	adv. 传统上
 traditionary	10	trә'diʃәnәri	a. 传说的, 传统的, 惯例的
 traditioner	10	trə'dɪʃ(ə)n	n. 传统；惯例；因袭；口传；传说
 traditionist	10	trә'diʃənist	n. 传统主义者
-traditions	10	trə'dɪʃnz	n. 传统( tradition的复数形式 ); 惯例
+traditions	2	trə'dɪʃnz	n. 传统( tradition的复数形式 ); 惯例
 traditive	10	'træditiv	[罕]=traditional
 traditor	10	'træditә	n. [宗]( 早期基督教徒中受不住罗马人迫害的)叛教者
 traduce	9	trә'dju:s	vt. 诽谤, 中伤, 背叛	[法] 诽谤, 中伤, 诋毁
-traduced	10	trəˈdu:st	v. 诋毁( traduce的过去式和过去分词 ); 诽谤; 违反; 背叛
-traduces	10	trəˈdu:siz	v. 诋毁( traduce的第三人称单数 ); 诽谤; 违反; 背叛
+traduced	9	trəˈdu:st	v. 诋毁( traduce的过去式和过去分词 ); 诽谤; 违反; 背叛
+traduces	9	trəˈdu:siz	v. 诋毁( traduce的第三人称单数 ); 诽谤; 违反; 背叛
 traducian	10	trә'dju:ʃәn	[宗]n.灵魂遗传论者
 traducianism	10	trә'dju:ʃәnizәm, -'du:-	n. [宗]灵魂遗传论
 traducianist	10	trә'dju:ʃənist	[宗]n.灵魂遗传论者
-traducing	10	trəˈdu:sɪŋ	v. 诋毁( traduce的现在分词 ); 诽谤; 违反; 背叛
+traducing	9	trəˈdu:sɪŋ	v. 诋毁( traduce的现在分词 ); 诽谤; 违反; 背叛
 traductor	10	trә'dʌktә(r)	n. 邮包吊放装置(装于车厢旁, 供列车在行驶时取放邮包之用)
 traf	10	t'rɑ:f	abbr. traffic 交通; 通行; 运输; 贸易
 trafalgar	6	trə'fælgə	n. 特拉法加（人名）
@@ -8317,9 +8317,9 @@ trafficable	10	'træfikәbәl	适于通行的,适于交易的
 trafficator	10	'træfikeitә	n. 臂式方向指示器
 trafficked	@traffic
 trafficker	5	'træfikә	n. 商人, 贩子	[法] 贩卖者, 买卖者, 商人
-traffickers	10	ˈtræfikəz	n. 商人, 贩子( trafficker的复数形式 ); 做（非法）买卖的人
+traffickers	5	ˈtræfikəz	n. 商人, 贩子( trafficker的复数形式 ); 做（非法）买卖的人
 trafficking	5	ˈtræfikɪŋ	n. 非法交易
-traffics	10	ˈtræfiks	n. 流动的车辆[行人], 交通( traffic的名词复数 ); （非法的）交易, 买卖; （沿固定路线的）航行, 行驶
+traffics	2	ˈtræfiks	n. 流动的车辆[行人], 交通( traffic的名词复数 ); （非法的）交易, 买卖; （沿固定路线的）航行, 行驶
 trafficway	10	'træfikwei	开放通行的道路, 公路
 trafford	5		n. 特拉福德（姓氏）；特拉福德（英格兰的一个都市自治市）
 tragacanth	10	'trægәkænθ	n. 黄芪胶, 胶黄芪	[医] 西黄蓍胶
@@ -8329,7 +8329,7 @@ tragalism	10	'trei^әlizm	(=sensualism)肉欲主义, 快乐主义
 traganth	10	'træ^ænθ	胺黄树胶
 tragedian	8	trә'dʒi:diәn	n. 悲剧演员, 悲剧作家
 tragedienne	10	trә.dʒi:di'en	n. 悲剧女演员
-tragedies	10	'trædʒədi	n. 惨事, 灾难( tragedy的名词复数 ); 悲剧
+tragedies	3	'trædʒədi	n. 惨事, 灾难( tragedy的名词复数 ); 悲剧
 tragedy	3	'trædʒidi	n. 悲剧, 惨案, 悲剧作品	[法] 惨事, 灾难, 不辛
 tragedy queen	3		悲剧女演员
 tragelaph	10	'trædʒәlæf	薮羚
@@ -8366,7 +8366,7 @@ trailblaze	10	'treil,bleiz	vt. 开路, 修路	vi. 做开拓者, 开拓, 开创
 trailblazer	8	'treil.bleizә	n. 开路的人, 开拓者
 trailblazing	9	'treil,bleiziŋ	领导性的, 带头的
 trailbreaker	10	'treil.brekә	n. 开路先锋
-trailed	10	treild	a. 被牵引的
+trailed	2	treild	a. 被牵引的
 trailer	4	'treilә	n. 追踪者, 拖车	[电] 拖车
 trailer camp	4		拖车式活动房停车场
 trailer court	4	ˈtreɪlə kɔ:t	<美>活动住屋或（家庭拖车的）停车场
@@ -8379,7 +8379,7 @@ trailerable	9	'treilәrәbl	a. <美><加拿大><澳><小艇>可放在拖车上�
 trailerite	10	'treilәrait	n. 活动房屋居住人,乘拖车式活动房屋旅行者
 trailership	10	'treilәʃip	n. (运输载货挂车和卡车的)挂车运载船
 trailhead	6	'treilhed	n. 小道的起点
-trailing	6	'treiliŋ	a. 牵引的；后面的；被拖动的；蔓延的；拖尾的
+trailing	2	'treiliŋ	a. 牵引的；后面的；被拖动的；蔓延的；拖尾的
 trailside	10	'treilsaid	a. 在小路边的,小径一侧的, 沿山路的
 train	2	trein	n. 火车, 列车, 行列, 长队, 一连串的后果, 顺序	vt. 训练, 教育, 对准	vi. 受训练, 锻炼
 train case	2	trein keis	小旅行箱
@@ -8400,9 +8400,9 @@ trainable	10	t'reɪnəbl	a. 可训练的, 可教育的
 trainband	10	'treinbænd	n. 民兵团
 trainbands	10	'treɪnbænd	n. 民兵队
 trainbearer	10	'trein.bєәrә	n. 挽裙裾者
-trained	4	treind	a. 训练过的, 受过培训的；培训
+trained	2	treind	a. 训练过的, 受过培训的；培训
 trainee	4	trei'ni:	n. 实习生, 新兵, 受培训者	[经] 学徒工, 培训人员
-trainees	10	treɪ'ni:z	n. 新兵( trainee的复数形式 ); 练习生; 接受训练的人; 训练中的动物
+trainees	4	treɪ'ni:z	n. 新兵( trainee的复数形式 ); 练习生; 接受训练的人; 训练中的动物
 traineeship	10	treɪ'ni:ʃɪp	受训练的情况[时间], 受训者的地位[津贴]
 trainer	3	'treinә	n. 训练员, 驯马师	[电] 列车器
 training	1	'treiniŋ	n. 训练, 培养	[医] 训练
@@ -8417,27 +8417,27 @@ training wheel	2		辅助轮
 trainload	8	'treinlәud	n. 装载量, 列车载重
 trainman	10	'treinmәn	n. 列车员, 乘务员
 trainmaster	10	'trein.mɑ:stә	n. 行车主任
-trains	9		n. 火车；行列（train的复数形式）
+trains	2		n. 火车；行列（train的复数形式）	n. 火车, 列车, 行列, 长队, 一连串的后果, 顺序	vt. 训练, 教育, 对准	vi. 受训练, 锻炼
 trainsick	10	'treinsik	a. 晕车的
 trainside	10	'treinsaid	a. <美>火车旁边的,靠近火车的,在火车旁边发生的
 trainspotter	10	ˈtreɪnspɒtə(r)	n. （作为爱好去火车站）搜集机车号码的人; （熟知某一领域全部细节的古怪或乏味的）迷恋狂
 traipse	7	treips	vi. 闲荡, 疲惫地走	n. 闲荡
-traipsed	10	treipst	v. 漫步( traipse的过去式和过去分词 ); 拖曳; 在…游荡; 走过
-traipses	10	treipsiz	v. 漫步( traipse的第三人称单数 ); 拖曳; 在…游荡; 走过
-traipsing	10	treipsɪŋ	v. 漫步( traipse的现在分词 ); 拖曳; 在…游荡; 走过
+traipsed	7	treipst	v. 漫步( traipse的过去式和过去分词 ); 拖曳; 在…游荡; 走过
+traipses	7	treipsiz	v. 漫步( traipse的第三人称单数 ); 拖曳; 在…游荡; 走过
+traipsing	7	treipsɪŋ	v. 漫步( traipse的现在分词 ); 拖曳; 在…游荡; 走过
 trait	3	treit	n. 特征, 特性, 一笔, 少许
 traitor	5	'treitә	n. 叛逆者, 叛国者	[法] 叛徒, 叛逆, 背信者
 traitoress	10	'treitəris	n. 女性叛逆者
 traitorous	8	'treitәrәs	a. 叛逆的, 不忠的, 背信弃义的	[法] 叛逆的, 背叛的, 不忠的
 traitorously	10	'treɪtərəslɪ	adv. 叛逆地, 不忠地
-traitors	10	ˈtreɪtəz	n. 卖国贼( traitor的复数形式 ); 叛徒; 背叛者; 背信弃义的人
+traitors	5	ˈtreɪtəz	n. 卖国贼( traitor的复数形式 ); 叛徒; 背叛者; 背信弃义的人
 traitress	10	'treitris	n. 女叛逆者	[法] 女叛徒, 女卖国贼
 trajan	9	'treidʒәn	图拉真(Marcus Ulpius Trajanus, 52?-117, 罗马皇帝, 在位期间 98-117)
 traject	10	trә'dʒekt	传导, 传达, 通过, 输送
 trajected	10	trə'dʒekt	vt. 传达；通过；输送	n. 穿越；过渡航道
 trajecting	10	trə'dʒekt	vt. 传达；通过；输送	n. 穿越；过渡航道
 trajection	10	trə'dʒekʃən	穿行
-trajectories	10	trəˈdʒektəri:z	n. <物>弹道( trajectory的名词复数 ); 轨道; <数>轨线; 常角轨道
+trajectories	5	trəˈdʒektəri:z	n. <物>弹道( trajectory的名词复数 ); 轨道; <数>轨线; 常角轨道
 trajectory	5	trә'dʒektri	n. 轨道, 弹道, 轨线	[化] 轨道
 tralatitious	10	,trælә'tiʃәs	比喻的
 tralee	10	trə'li:	特拉利(爱尔兰共和国西南部城市，克里郡首府)
@@ -8451,35 +8451,35 @@ trame	10	træm	n. 有轨电车, 电车轨道, 煤车, 吊车	v. 乘电车
 tramegger	10	'træme^ә	高阻表, 兆欧表, 摇表, 迈格表
 tramitis	10	trә'maitis	早期肺结核X线条痕
 tramline	9	'træmlain	n. 有轨电车路线
-tramlines	10	'træmlainz	(钢中夹杂在薄板表面上留下的) 条痕, 纵痕, (轧件在孔型中过充满造成的)耳线
+tramlines	9	'træmlainz	(钢中夹杂在薄板表面上留下的) 条痕, 纵痕, (轧件在孔型中过充满造成的)耳线
 trammage	10	'træmeidʒ	中国北方粗制丝, 缩拢疵点
 trammel	9	'træml	n. 鱼网, 拘束, 束缚	vt. 拘束, 束缚
 trammeled	10	ˈtræməld	v. 束缚, 妨碍( trammel的过去式和过去分词 ); 用网捕捉
 trammeling	10	ˈtræməlɪŋ	v. 束缚, 妨碍( trammel的现在分词 ); 用网捕捉
-trammelled	10	ˈtræməld	v. 束缚, 妨碍( trammel的过去式和过去分词 ); 用网捕捉
-trammelling	10	ˈtræməlɪŋ	v. 束缚, 妨碍( trammel的现在分词 ); 用网捕捉
-trammels	10	t'ræməlz	n. 限制( trammel的名词复数 ); 渔网; 椭圆规; 量规	v. 束缚, 妨碍( trammel的第三人称单数 ); 用网捕捉
+trammelled	9	ˈtræməld	v. 束缚, 妨碍( trammel的过去式和过去分词 ); 用网捕捉
+trammelling	9	ˈtræməlɪŋ	v. 束缚, 妨碍( trammel的现在分词 ); 用网捕捉
+trammels	9	t'ræməlz	n. 限制( trammel的名词复数 ); 渔网; 椭圆规; 量规	v. 束缚, 妨碍( trammel的第三人称单数 ); 用网捕捉
 tramontane	10	trә'mɔntein	a. 在山那边的, 来自山那边的, (喻)外国的, 野蛮的	n. 外国人, 来自异邦的人, 野蛮人
 tramosericeous	10	,træmәse'riʃiәs	[拉]光泽的, 似缎的
 tramp	5	træmp	n. 坚实(或沉重)的脚步声, 流浪者	vi. 践踏, 重步行走, 步行, 流浪	vt. 走过, 踩
-tramped	10	træmp	vi. 流浪；践踏, 踩；脚步沉重地行走	n. 流浪者；沉重的脚步声；徒步旅行	vt. 践踏, 踩；走过
+tramped	5	træmp	vi. 流浪；践踏, 踩；脚步沉重地行走	n. 流浪者；沉重的脚步声；徒步旅行	vt. 践踏, 踩；走过
 trample	6	'træmpl	n. 践踏(声), 蹂躏	v. 践踏, 无视
-trampled	8	ˈtræmpld	v. 踩( trample的过去式和过去分词 ); 践踏; 无视; 侵犯
-tramples	10	ˈtræmplz	v. 踩( trample的第三人称单数 ); 践踏; 无视; 侵犯
-trampling	9	ˈtræmplɪŋ	v. 踩( trample的现在分词 ); 践踏; 无视; 侵犯
+trampled	6	ˈtræmpld	v. 踩( trample的过去式和过去分词 ); 践踏; 无视; 侵犯
+tramples	6	ˈtræmplz	v. 踩( trample的第三人称单数 ); 践踏; 无视; 侵犯
+trampling	6	ˈtræmplɪŋ	v. 踩( trample的现在分词 ); 践踏; 无视; 侵犯
 trampolin	10	'træmpәlin	n. 蹦床
 trampoline	7	'træmpә,li:n, -lin; ,træmpә'li:n	n. 蹦床
-trampolines	10	træmpə'li:nz	n. 蹦床, （杂技表演中翻筋斗用的）蹦床, 弹床( trampoline的复数形式 )
+trampolines	7	træmpə'li:nz	n. 蹦床, （杂技表演中翻筋斗用的）蹦床, 弹床( trampoline的复数形式 )
 trampolinist	10	'træmpəlinɪst	蹦床运动员
-tramps	10	træmps	n. 重步声( tramp的名词复数 ); 长途跋涉; 游民; <美><俚>荡妇
+tramps	5	træmps	n. 重步声( tramp的名词复数 ); 长途跋涉; 游民; <美><俚>荡妇
 tramroad	10	'træmrәud	n. 矿车轨道
-trams	10	træmz	n. 有轨电车( tram的名词复数 )
+trams	4	træmz	n. 有轨电车( tram的名词复数 )
 tramway	5	'træmwei	n. 有轨电车路线, 电车道, (有轨)电车, (吊车)索道
 tramwayman	10	t'ræmweɪmæn	<英>市内有轨电车乘务员
-tramways	8	'træmweɪ	n. = tramroad；[英国英语]有轨电车路线；电车轨道
+tramways	5	'træmweɪ	n. = tramroad；[英国英语]有轨电车路线；电车轨道
 tran	8		n. (Tran)人名；(柬)德兰
 trance	6	træns	n. 昏睡状态, 恍惚, 着迷	vt. 使恍惚, 使发呆
-trances	10	trænsiz	n. 出神( trance的名词复数 ); 昏睡状态; 狂喜; 入迷
+trances	6	trænsiz	n. 出神( trance的名词复数 ); 昏睡状态; 狂喜; 入迷
 tranche	8	trɑ:nʃ	[经] 一片, 一期, 一批
 tranches	10	trɑ:nʃiz	n. 国际货币基金贷款划分的“部分”( tranche的复数形式 )
 tranformational	10	,trænsfә'meiʃәnәl	变形的, 变态的
@@ -8495,14 +8495,14 @@ tranquilization	10	træŋkwɪlaɪ'zeɪʃən	n. 安静, 稳定
 tranquilize	8	'træŋ.kwilaiz. 'træn-	vt. 使……安静；使……镇定
 tranquilized	10	ˈtræŋkwilaizd	v. 使平静, 使安静( tranquilize的过去式和过去分词 )
 tranquilizer	7	'træŋkwilaizә	[医] 安定药, 镇定药
-tranquilizers	10	'træŋkwɪlaɪzə	n. 镇定剂；使镇定的人或物
+tranquilizers	7	'træŋkwɪlaɪzə	n. 镇定剂；使镇定的人或物
 tranquilizes	10	ˈtræŋkwilaiziz	v. 使平静, 使安静( tranquilize的第三人称单数 )
 tranquilizing	9	'træŋkwɪlaɪzɪŋ	v. 使平静, 使安静( tranquilize的现在分词 )
 tranquilliser	7		n. 镇静剂, 安定药, 止痛药
 tranquillity	6	træŋ'kwɪlətɪ	心神稳定
 tranquillization	10	trænkwɪlaɪ'zeɪʃn	n. 安静; 静息
 tranquillizer	7		n. 镇静剂, 安定药, 止痛药
-tranquillizers	10	ˈtræŋkwɪˌlaɪzə(r)	n. 镇定剂, 精神安定剂( tranquillizer的复数形式 )
+tranquillizers	7	ˈtræŋkwɪˌlaɪzə(r)	n. 镇定剂, 精神安定剂( tranquillizer的复数形式 )
 tranquillizing	10	'træŋkwɪlaɪzɪŋ	v. 使平静, 使安静( tranquillize的现在分词 )
 tranquillo	10	trɑ:n'kwi:lәj	n. ,adv.& adj.[音]安静(地,的)
 tranquilly	9	'træŋkwɪlɪ	adv. 安静地, 平静地
@@ -8513,13 +8513,13 @@ trans-regional	10	t'rænzr'i:dʒənl	跨地区
 trans-sexual	10	træns'sekʃʊəl; trɑːns-; -nz-; -sjʊəl	n. 换性者；改变性别的人	a. 改变性别的；两性间的
 trans-species	10	trænz'spi:ʃi:z	adj. 涉及两种或两种以上物种的，物种转移的，特异性转移的
 transact	7	træn'sækt	vt. 办理, 处理	vi. 作交易, 谈判
-transacted	10	trænˈsæktid	v. 办理（业务等）( transact的过去式和过去分词 ); 交易, 谈判
-transacting	10	trænˈsæktɪŋ	v. 办理（业务等）( transact的现在分词 ); 交易, 谈判
+transacted	7	trænˈsæktid	v. 办理（业务等）( transact的过去式和过去分词 ); 交易, 谈判
+transacting	7	trænˈsæktɪŋ	v. 办理（业务等）( transact的现在分词 ); 交易, 谈判
 transactinide	10	træns'æktinaid,trænz-,trɑ:ns-,trɑ:nz-	a. 超锕系元素的,锕系后元素的
 transaction	3	træn'sækʃәn	n. 交易, 办理, 学报, 和解协议	[计] 事务处理
 transactional	7		a. 交易型的；事务性的；事务处理的
 transactor	10	træn'sæktә	n. 处理者, 办理人, 做交易的人	[法] 执行人, 经营人
-transacts	10	trænˈsækts	v. 办理（业务等）( transact的第三人称单数 ); 交易, 谈判
+transacts	7	trænˈsækts	v. 办理（业务等）( transact的第三人称单数 ); 交易, 谈判
 transad	10	'trænzәd	隔离种(同种或近缘种)
 transaldolase	10	,trænz'ældәleis	转二羟丙酮基酶, 转醛醇酶
 transalkylation	10	,trænz,ælki'leiʃәn	烷基交换作用
@@ -8541,35 +8541,35 @@ transcallosal	10	,trænzkæ'lәusәl	经胼胝体的
 transcarboxylase	10	,træns,kɑ:'bɔksileis	转羧基酶
 transceiver	7	træns'si:vә	n. 无线电收发机	[计] 收发器
 transcend	4	træn'send	vt. 超越, 胜过
-transcended	10	trænˈsendid	v. 超出或超越（经验、信念、描写能力等）的范围( transcend的过去式和过去分词 ); 优于或胜过…
+transcended	4	trænˈsendid	v. 超出或超越（经验、信念、描写能力等）的范围( transcend的过去式和过去分词 ); 优于或胜过…
 transcendence	6	træn'sendәns	n. 超越, 卓越, 卓绝
 transcendent	6	træn'sendәnt	a. 卓越的, 出类拔萃的, 超常的	n. 卓越的人, 超绝物
 transcendental	7	.trænsen'dentl	a. 卓越的, 超凡的, 先验的
 transcendentalism	9		n. 先验论
 transcendentalist	8	,trænsen'dentəlist	n. 先验论者
 transcendentally	9		adv. 直觉的；先验的, 超越地
-transcending	9	trænˈsendɪŋ	v. 超出或超越（经验、信念、描写能力等）的范围( transcend的现在分词 ); 优于或胜过…
-transcends	10	trænˈsendz	v. 超出或超越（经验、信念、描写能力等）的范围( transcend的第三人称单数 ); 优于或胜过…
+transcending	4	trænˈsendɪŋ	v. 超出或超越（经验、信念、描写能力等）的范围( transcend的现在分词 ); 优于或胜过…
+transcends	4	trænˈsendz	v. 超出或超越（经验、信念、描写能力等）的范围( transcend的第三人称单数 ); 优于或胜过…
 transcension	10	træn'senʃәn	超越的行为、过程或事例
 transcode	10	træns'kәud	n. 译码	[计] 译码
 transcolpate	10	træns'kәulpeit	具横沟的
 transcontinental	7	'trænzkɔnti'nentәl	a. 横贯大陆的, 大陆那边的
 transcortical	10	træns'kɔ:tikәl	经皮层的
 transcribe	5	træn'skraib	vt. 抄写, 译, 意译, 录制, 改编	[计] 转录
-transcribed	9	trænˈskraɪbd	v. （用不同的录音手段）转录( transcribe的过去式和过去分词 ); 改编（乐曲）（以适应他种乐器或声部）; 抄写;
+transcribed	5	trænˈskraɪbd	v. （用不同的录音手段）转录( transcribe的过去式和过去分词 ); 改编（乐曲）（以适应他种乐器或声部）; 抄写;
 transcriber	8	træns'kraibә	n. 抄写者, 誊写员, 抄录器, 信息转换器, 读数器	[计] 转录器
-transcribes	10	trænˈskraɪbz	v. （用不同的录音手段）转录( transcribe的第三人称单数 ); 改编（乐曲）（以适应他种乐器或声部）; 抄写; 用音
-transcribing	10	trænˈskraɪbɪŋ	v. （用不同的录音手段）转录( transcribe的现在分词 ); 改编（乐曲）（以适应他种乐器或声部）; 抄写; 用音标标
+transcribes	5	trænˈskraɪbz	v. （用不同的录音手段）转录( transcribe的第三人称单数 ); 改编（乐曲）（以适应他种乐器或声部）; 抄写; 用音
+transcribing	5	trænˈskraɪbɪŋ	v. （用不同的录音手段）转录( transcribe的现在分词 ); 改编（乐曲）（以适应他种乐器或声部）; 抄写; 用音标标
 transcript	4	'trænskript	n. 抄本, 副本, 成绩单	[法] 法院文本, 官方记录, 记录的副本
 transcriptase	9	træns'kripteis	[化] 转录酶
 transcription	4	træn'skripʃәn	n. 抄写, 抄本	[化] 转录; 转录作用
 transcriptional	8		转录的
 transcriptionist	10	træn'skripʃәnist,trænz'k-,trɑ:n-	n. <美>直接根据录音打字的打字员
-transcriptions	10	trænsk'rɪpʃnz	n. 抄本( transcription的复数形式 ); 抄写; 录音; 翻译
+transcriptions	4	trænsk'rɪpʃnz	n. 抄本( transcription的复数形式 ); 抄写; 录音; 翻译
 transcriptive	10	træns'kriptiv	a. 抄写的, 誊写的, 爱好抄写的, 好模仿的
 transcriptome	10	trænsk'rɪptɒm	转录物组
 transcriptor	10	'trænskriptә(r),'trænz-,'trɑ:n-	n. (听录音打字的打字员用的)录音重放装置
-transcripts	10	'træn,skrɪpt	n. 抄本（ transcript的复数形式 ）; 转写本; 文字本; 副本
+transcripts	4	'træn,skrɪpt	n. 抄本（ transcript的复数形式 ）; 转写本; 文字本; 副本
 transcrystalline	10	træns'kristәlain	穿晶的, 跨晶粒的
 transcultural	8	træns'kʌltʃәrәl,trænz-,trɑ:n-	a. 跨文化的,适合于多种文化的,交叉文化的,涉及多种文化的
 transculturation	10	træns,kʌltʃə'reiʃən	n. 文化嫁接
@@ -8585,15 +8585,15 @@ transducing	10	trænzˈdju:sɪŋ	v. 转换（能、信号等）( transduce的现
 transduction	9	træns'dʌkʃәn	n. 转导	[化] 转导
 transearth	10	'trænzә:θ	a. (宇宙飞船回程时)向着地球的
 transect	8	træn'sekt	vt. 横切, 横断
-transected	10	trænˈsektid	v. 横断, 横切( transect的过去式和过去分词 )
-transecting	10	trænˈsektɪŋ	v. 横断, 横切( transect的现在分词 )
+transected	8	trænˈsektid	v. 横断, 横切( transect的过去式和过去分词 )
+transecting	8	trænˈsektɪŋ	v. 横断, 横切( transect的现在分词 )
 transection	8	træn'sekʃәn,-'zek-,trɑ:n-	n. 横切, 横断面	[医] 横切, 横断
-transects	10	trænˈsekts	v. 横断, 横切( transect的第三人称单数 )
+transects	8	trænˈsekts	v. 横断, 横切( transect的第三人称单数 )
 transelectron	10	trænsi'lektrɔn	飞越电子
 transelement	10	trænz'eləmənt	vt. 改变...的成分
 transept	8	'trænsept	n. 交叉甬道
 transeptae	10	træn'septi:	横隔膜
-transepts	10	ˈtrænsepts	n. 教堂的十字型翼部( transept的复数形式 )
+transepts	8	ˈtrænsepts	n. 教堂的十字型翼部( transept的复数形式 )
 transeunt	10	'trænsiәnt	a. [哲]外在的, 超出己身之外的
 transexual	10	træn'seksjuәl. -ʃuәl. trɑ:n-	a. 有异性转化欲的
 transexualism	10	trænsekʃʊə'lɪzəm	易性癖
@@ -8615,21 +8615,21 @@ transferer	10	træns'fɜ:rə	n. 转让人，让与人
 transferor	8	træns'fә:rә	n. 让与人	[经] 转让人, 让与人
 transferrable	10	træns'f\\\\:rәbl,trænz-,trɑ:n-	a. 可转移的, 可转换的, 可传递的
 transferral	9		转移；调动；转换
-transferred	7		n. 呼叫转移；已转运
+transferred	2		n. 呼叫转移；已转运
 transferrer	10	træns'fә:rә	n. 让与人, 转让者
 transferrin	10	træns'ferin	n. 转铁蛋白, 转铁球蛋白	[化] 转铁蛋白
-transferring	10	træns'fә:riŋ	n. 转移, 传递
+transferring	2	træns'fә:riŋ	n. 转移, 传递
 transferror	10	træns'f\\\\:rә(r),trænz-,trɑ:n-	n. 让与人
 transfiguration	8	,trænsfi^ju'reiʃәn	n. 变形, 变貌, 变容
 transfigure	8	træns'figә	vt. 使变形, 使改观, 美化
-transfigured	9	trænsˈfɪgjəd	v. 改变…的外表, 美化, 使变得高尚或理想( transfigure的过去式和过去分词 )
-transfigures	10	trænsˈfɪgjəz	v. 改变…的外表, 美化, 使变得高尚或理想( transfigure的第三人称单数 )
-transfiguring	10	trænsˈfɪgjərɪŋ	v. 改变…的外表, 美化, 使变得高尚或理想( transfigure的现在分词 )
+transfigured	8	trænsˈfɪgjəd	v. 改变…的外表, 美化, 使变得高尚或理想( transfigure的过去式和过去分词 )
+transfigures	8	trænsˈfɪgjəz	v. 改变…的外表, 美化, 使变得高尚或理想( transfigure的第三人称单数 )
+transfiguring	8	trænsˈfɪgjərɪŋ	v. 改变…的外表, 美化, 使变得高尚或理想( transfigure的现在分词 )
 transfinite	10	,træns'fainait	a. 无限的, 超穷的, 超限的
 transfix	6	træns'fiks	vt. 刺穿, 使呆住, 使固定	[医] 贯穿, 刺通
-transfixed	10	trænsˈfikst	v. 刺穿( transfix的过去式和过去分词 ); 钉住; 使惊恐; 使惊呆
-transfixes	10	trænsˈfiksiz	v. 刺穿( transfix的第三人称单数 ); 钉住; 使惊恐; 使惊呆
-transfixing	10	trænsˈfiksɪŋ	v. 刺穿( transfix的现在分词 ); 钉住; 使惊恐; 使惊呆
+transfixed	6	trænsˈfikst	v. 刺穿( transfix的过去式和过去分词 ); 钉住; 使惊恐; 使惊呆
+transfixes	6	trænsˈfiksiz	v. 刺穿( transfix的第三人称单数 ); 钉住; 使惊恐; 使惊呆
+transfixing	6	trænsˈfiksɪŋ	v. 刺穿( transfix的现在分词 ); 钉住; 使惊恐; 使惊呆
 transfixion	10	træns'fikʃәn	n. 刺穿, 贯通, 贯穿	[医] 贯穿术
 transflux	10	t'rænsflʌks	n. 流过
 transform	3	træns'fɒ:m	vt. 使转换, 改变, 改造, 使...变形	vi. 改变, 转化, 变换	[计] 变换
@@ -8639,22 +8639,22 @@ transformable	10	træns'fɒ:mәbl	a. 可变形的, 可变化的	[法] 可转化�
 transformation	3	.trænsfә'meiʃәn	n. 变形, 变质, 变化, 改革, 变换	[化] 转化; 变换
 transformational	7	,trænsfә'meiʃәnәl,,trænz-,,trɑ:n-	[计] 变换的
 transformative	6	træns'fɔ:mәtiv	a. 有改革能力的, 起改造作用的
-transformed	7	trænsˈfɔ:md	v. 改变( transform的过去式和过去分词 ); 使改变形态, 使改变外观（或性质）, 使改观
+transformed	3	trænsˈfɔ:md	v. 改变( transform的过去式和过去分词 ); 使改变形态, 使改变外观（或性质）, 使改观
 transformer	6	træns'fɒ:mә	n. 变压器, 促使变化的人	[化] 变压器
 transformerless	10	træns'fɔ:mәlis,trænz-,trɑ:n-	a. 无变压器的, 不使用变压器而产生的
-transforming	9	trænsˈfɔ:mɪŋ	v. 改变( transform的现在分词 ); 使改变形态, 使改变外观（或性质）, 使改观
+transforming	3	trænsˈfɔ:mɪŋ	v. 改变( transform的现在分词 ); 使改变形态, 使改变外观（或性质）, 使改观
 transformism	10	træns'fɒ:mizm	n. 进化论
 transformist	10	træns'fɔ:mist,trænz-,trɑ:n-	n. 种族变化论者, 进化论者
-transforms	10	trænsˈfɔ:mz	v. 改变( transform的第三人称单数 ); 使改变形态, 使改变外观（或性质）, 使改观
+transforms	3	trænsˈfɔ:mz	v. 改变( transform的第三人称单数 ); 使改变形态, 使改变外观（或性质）, 使改观
 transfrontier	9	træns'frʌntjә	a. 在国境外的, 在国境外做的, 在国境外生活的
 transfuse	9	træns'fju:z	vt. 输血, 充满	[医] 输血, 输液
 transfused	9	trænsˈfju:zd	v. 输（血或别的液体）( transfuse的过去式和过去分词 ); 渗透; 使…被灌输或传达
-transfuses	10	trænsˈfju:ziz	v. 输（血或别的液体）( transfuse的第三人称单数 ); 渗透; 使…被灌输或传达
+transfuses	9	trænsˈfju:ziz	v. 输（血或别的液体）( transfuse的第三人称单数 ); 渗透; 使…被灌输或传达
 transfusible	10	trænsf'ju:zəbl	a. 可倾注的, 可输血的, 充满的
-transfusing	10	trænsˈfju:zɪŋ	v. 输（血或别的液体）( transfuse的现在分词 ); 渗透; 使…被灌输或传达
+transfusing	9	trænsˈfju:zɪŋ	v. 输（血或别的液体）( transfuse的现在分词 ); 渗透; 使…被灌输或传达
 transfusion	5	træns'fju:ʃәn	n. 倾注, 输血, 输液	[医] 输血, 输液
 transfusional	10	træns'fju:ʒәnәl,trænz-,trɑ:n-	a. 输血(法)的,输液(法)的,输血(或输液)引起的
-transfusions	10	trænsf'ju:ʒnz	n. 输血( transfusion的复数形式 ); 输液; 倾注; 渗透
+transfusions	5	trænsf'ju:ʒnz	n. 输血( transfusion的复数形式 ); 输液; 倾注; 渗透
 transgenation	10	,træns,dʒi'neiʃәn	基因突变
 transgender	10	trænzˈdʒendə(r)	n. 变性人
 transgendered	8	trænsˈdʒendəd	a. 变换性别的
@@ -8669,11 +8669,11 @@ transglycosylase	10	træns'^laikәusileis	转糖基酶
 transgranular	10	træns'^rænjulә	晶内的, 穿晶的
 transgranulation	10	trænz,^rænjә'leiʃәn	穿晶
 transgress	7	træns'gres	vt. 违反, 犯罪, 侵犯	vi. 越界, 违法
-transgressed	10	trænsˈgrest	v. 超越( transgress的过去式和过去分词 ); 越过; 违反; 违背
-transgresses	10	trænsˈgresiz	n. 超越( transgress的名词复数 ); 越过; 违反; 违背	v. 超越( transgress的第三人称单数 ); 越过; 违反; 违背
-transgressing	10	trænsˈgresɪŋ	v. 超越( transgress的现在分词 ); 越过; 违反; 违背
+transgressed	7	trænsˈgrest	v. 超越( transgress的过去式和过去分词 ); 越过; 违反; 违背
+transgresses	7	trænsˈgresiz	n. 超越( transgress的名词复数 ); 越过; 违反; 违背	v. 超越( transgress的第三人称单数 ); 越过; 违反; 违背
+transgressing	7	trænsˈgresɪŋ	v. 超越( transgress的现在分词 ); 越过; 违反; 违背
 transgression	6	træns'greʃәn	n. 违反, 犯罪	[医] 亲和转移
-transgressions	10	trænzɡ'reʃnz	n. 违反, 违法, 罪过( transgression的复数形式 )
+transgressions	6	trænzɡ'reʃnz	n. 违反, 违法, 罪过( transgression的复数形式 )
 transgressive	8		[法] 犯罪的, 犯法的, 违法的
 transgressor	8	træns'gresә	n. 违反者, 犯规者, 罪人	[法] 违反者, 违法者, 罪人
 transhape	10	træn'ʃeɪp	变像
@@ -8686,7 +8686,7 @@ transience	8	'trænziәns	n. 顷刻, 无常, 短暂
 transiens	10	'trænzjәns	飞蝗的过渡型
 transient	5	'trænziәnt	n. 瞬, 短期居留者, 过境鸟, 瞬变现象	a. 短暂的, 易变的, 瞬变的, 路过的	[计] 瞬变过程; 过渡过程; 过渡的; 瞬变的; 瞬时峰值电压
 transiently	9		[医]adv.短暂地, 仅持续片刻地
-transients	10	t'rænzɪənts	n. 暂住某地的人, 过往旅客, 临时工( transient的复数形式 )
+transients	5	t'rænzɪənts	n. 暂住某地的人, 过往旅客, 临时工( transient的复数形式 )
 transigent	10	'trænsidʒәnt	n. 愿意妥协者
 transilience	10	træn'siliəns	n. transilient的变形
 transilient	10	træn'siliәnt	a. 跳跃的, 飞越的, 骤变的, 突变的
@@ -8707,7 +8707,7 @@ transition metal	3	trænˈziʃən ˈmetl	过渡金属元素
 transitional	5	træn'siʒәnl	a. 变迁的, 过渡期的	[医] 转变的, 过渡的; 过渡型单核白细胞
 transitionally	10	træn'sɪʃənəlɪ	adv. 过渡地
 transitionary	10	træn'sɪʃənərɪ	a. 变迁的, 过渡的
-transitions	10	træn'zɪʃnz	n. 过渡, 转变, 变迁( transition的名词复数 )
+transitions	3	træn'zɪʃnz	n. 过渡, 转变, 变迁( transition的名词复数 )
 transitive	8	'trænzitiv	a. 及物的	n. 及物动词
 transitiveness	10	,trænsi'tivəti; -zi-; 'trɑ:n-	n. transitive的变形
 transitivity	9	,trænsi'tiviti	[计] 传递性
@@ -8725,10 +8725,10 @@ translatable	9	træns'leitәbl	a. 可译的, 可转变的
 translate	3	træns'leit	vt. 翻译, 解释, 转化, 转变为, 调动	vi. 翻译, 被译	[计] 转换
 translate into	3		翻译成, 转化为
 translate to	3		把...译成..., 把...转化成...
-translated	8		n. 译本
-translates	10	trænsˈleits	v. 翻译( translate的第三人称单数 ); 解释; 转化; 被翻译
+translated	3		n. 译本
+translates	3	trænsˈleits	v. 翻译( translate的第三人称单数 ); 解释; 转化; 被翻译
 translatese	10	,trænslei'ti:z,,trænz-,,trɑ:n-	n. (表达不流畅、不地道的)翻译文体,翻译腔
-translating	9		[计] 翻译, 转换
+translating	3		[计] 翻译, 转换
 translation	3	træns'leiʃәn	n. 翻译, 译文, 转化, 调任, 平移, 转译	[计] 转换
 translational	8		[机] 平移的
 translationese	10	træns,leiʃә'ni:z,trænz-,trɑ:n-	n. (表达不流畅、不地道的)翻译文体,翻译腔
@@ -8736,7 +8736,7 @@ translative	10	træns'leitiv	a. 转移的, 转让的, 翻译的	[法] 权利让�
 translatology	10	,trænslә'tɔlәdʒi,,trænz-,,trɑ:n-	n. 翻译学,译学
 translator	4	træn'leitә	n. 翻译者	[计] 翻译程序; 翻译器
 translatorese	10	træns,leitә'ri:z,trænz-,trɑ:n-	n. (表达不流畅、不地道的)翻译文体,翻译腔
-translators	10	trænz'leɪtəz	n. 译员( translator的复数形式 ); 翻译者; 翻译家; 翻译机
+translators	4	trænz'leɪtəz	n. 译员( translator的复数形式 ); 翻译者; 翻译家; 翻译机
 translatress	10	træns'leɪtrɪs	n. 女译者, 女翻译家
 transliterate	10	træns'litәreit	vt. 字译, 按另一字母体系拼出, 翻译	[计] 直译
 transliterated	10	trænzˈlitəreitid	v. 把（词、句子等）用另一字母体系拼出, 音译( transliterate的过去式和过去分词 )
@@ -8745,9 +8745,9 @@ transliterating	10	trænzˈlitəreitɪŋ	v. 把（词、句子等）用另一字
 transliteration	9	.trænslitә'reiʃәn	n. 字译, 音译
 transliterator	10	trænz'litәreitә(r),træns-,trɑ:n-	n. 音译者
 translocate	9	trænslәu'keit	改变...的位置
-translocated	10	trænsləuˈkeitid	v. 改变…的位置( translocate的过去式和过去分词 )
-translocates	10	trænsləuˈkeits	v. 改变…的位置( translocate的第三人称单数 )
-translocating	10	trænsləuˈkeitɪŋ	v. 改变…的位置( translocate的现在分词 )
+translocated	9	trænsləuˈkeitid	v. 改变…的位置( translocate的过去式和过去分词 )
+translocates	9	trænsləuˈkeits	v. 改变…的位置( translocate的第三人称单数 )
+translocating	9	trænsləuˈkeitɪŋ	v. 改变…的位置( translocate的现在分词 )
 translocation	8	,trænslәu'keiʃәn	n. 改变位置, 易位	[医] 易位(染色体)
 translucence	9	træns'lu:sns	n. 半透明
 translucency	8	trænz'lju:sәns,træns-,trɑ:n-	n. 半透明, 半透明度, 半透明性
@@ -8767,26 +8767,26 @@ transmissibility	9	.trænsmisә'biliti	n. 能递送, 可传性, 遗传性	[医] 
 transmissible	8	træns'misәbl	a. 能递送的, 可传递的, 可传达的	[医] 可传播的, 可传染的; 可传递的
 transmission	3	træns'miʃәn	n. 传输, 传送, 变速器	[计] 传输
 transmission shaft	4		传动轴
-transmissions	10	trænzˈmiʃənz	n. 播送( transmission的复数形式 ); 传送; （电台或电视）信息; 传动装置
+transmissions	3	trænzˈmiʃənz	n. 播送( transmission的复数形式 ); 传送; （电台或电视）信息; 传动装置
 transmissive	10	træns'misiv	a. 传送的, 传达的, 递送的
 transmissivity	10	trænzmi'siviti	透射比,透射率,透射系数
 transmissometer	10	,trænzmi'sɔmitә	n. [空](大气)透射表,视距测量计
 transmit	4	træns'mit	vt. 传输, 传染, 传达, 遗传, 发射, 传播	vi. 发射信号, 留传下来	[计] 传送
-transmits	10	trænzˈmits	v. 发射, 播送, 广播( transmit的第三人称单数 ); 传播; 传导; 传（热、声等）
+transmits	4	trænzˈmits	v. 发射, 播送, 广播( transmit的第三人称单数 ); 传播; 传导; 传（热、声等）
 transmittability	10	trænz,mitә'biliti	传输能力
 transmittable	9		[医]可传送的, 可传播的
 transmittal	9	trænz'mitәl	[计] 传输的
 transmittance	9		[计] 传递系数, 透明性	[化] 透射比; 相对透射比; 透光度
-transmitted	6		v. 传输；传送（transmit的过去分词）
+transmitted	4		v. 传输；传送（transmit的过去分词）	vt. 传输, 传染, 传达, 遗传, 发射, 传播	vi. 发射信号, 留传下来	[计] 传送
 transmitter	5	træns'mitә	n. 传送者, 传达人, (疾病的)传播者	[计] 发散机; 发送器
-transmitters	10	trænz'mɪtəz	n. 传送者( transmitter的复数形式 ); 传达者; 发射机; 发报机
-transmitting	9		v. 传递, 发射（transmite的现在分词形式）
+transmitters	5	trænz'mɪtəz	n. 传送者( transmitter的复数形式 ); 传达者; 发射机; 发报机
+transmitting	4		v. 传递, 发射（transmite的现在分词形式）
 transmittivity	10	trænzmi'tiviti	(非散射介质单位厚度的)透射率, 透射系数
 transmodulation	10	trænz,mɔdju'leiʃәn	交叉[交扰]调制
-transmogrified	10	trænsˈmɔgrəˌfaɪd	v. 使变形, 使完全改变性质( transmogrify的过去式和过去分词 )
-transmogrifies	10	trænsˈmɔgrəˌfaɪz	v. 使变形, 使完全改变性质( transmogrify的第三人称单数 )
+transmogrified	8	trænsˈmɔgrəˌfaɪd	v. 使变形, 使完全改变性质( transmogrify的过去式和过去分词 )
+transmogrifies	8	trænsˈmɔgrəˌfaɪz	v. 使变形, 使完全改变性质( transmogrify的第三人称单数 )
 transmogrify	8	træns'mɒgrifai	vt. 使变形, 使变成奇形怪状
-transmogrifying	10	trænsˈmɔgrəˌfaɪŋ	v. 使变形, 使完全改变性质( transmogrify的现在分词 )
+transmogrifying	8	trænsˈmɔgrəˌfaɪŋ	v. 使变形, 使完全改变性质( transmogrify的现在分词 )
 transmontane	10	trænz'mɔntein. træns-. trɑ:n-	a. 异邦的；位于山或山脉之彼边的；野蛮的
 transmountain	10	trænz'majntin,træns-,trɑ:n-	a. 越过山的,穿过山的
 transmundane	10	træns'mʌndein	另一世界的, 超人世间的, 超凡的
@@ -8796,9 +8796,9 @@ transmutation	8	.trænsmju:'teiʃәn	n. 变形, 变化, 演变	[医] 蜕变, 嬗
 transmutationist	10	,trænzmju:'teiʃәnist,,træns-,,trɑ:n-	n. 生物演变论者
 transmutative	10	træns'mju:tәtiv	a. 变质的, 变形的
 transmute	7	træns'mju:t	vt. 使变形, 使变质	vi. 变形, 变质
-transmuted	10	trænsˈmju:tid	v. 使变形, 使变质, 把…变成…( transmute的过去式和过去分词 )
-transmutes	10	trænsˈmju:ts	v. 使变形, 使变质, 把…变成…( transmute的第三人称单数 )
-transmuting	10	trænsˈmju:tɪŋ	v. 使变形, 使变质, 把…变成…( transmute的现在分词 )
+transmuted	7	trænsˈmju:tid	v. 使变形, 使变质, 把…变成…( transmute的过去式和过去分词 )
+transmutes	7	trænsˈmju:ts	v. 使变形, 使变质, 把…变成…( transmute的第三人称单数 )
+transmuting	7	trænsˈmju:tɪŋ	v. 使变形, 使变质, 把…变成…( transmute的现在分词 )
 transnational	5	træns'næʃәnl	a. 超越国界的, 跨国的	[法] 超越国界的, 超国家的, 跨国的
 transnationally	9		跨国地
 transnatural	10	trænz'nætʃәrәl	a. 超自然的
@@ -8817,7 +8817,7 @@ transpac	10	t'rænzpæk	abbr. transpacific 横渡太平洋的，太平洋彼岸�
 transpacific	10	.trænspә'sifik	a. 横渡太平洋的, 太平洋彼岸的
 transpadane	10	'trænspәdein	a. 波河彼岸的,来自波河彼岸的
 transparence	10	træns'pærәns	n. 透明, 透明度
-transparencies	10	trænsˈpeərənsi:z	n. 透明( transparency的名词复数 ); 透明度; 透明性; 透明的东西
+transparencies	5	trænsˈpeərənsi:z	n. 透明( transparency的名词复数 ); 透明度; 透明性; 透明的东西
 transparency	5	træns'pærәnsi	n. 透明, 透明度, 透过性, 透明物, 清晰	[计] 透明性; 透明
 transparent	4	træns'pærәnt	a. 透明的, 显然的, 清晰的	[计] 透明
 transparentize	10	træns'pærәntaiz,-'peә-,trænz-,trɑ:n-	vt.使透明, 使更接近透明
@@ -8831,9 +8831,9 @@ transpicuous	10	træns'pikjuәs	a. 透明的, (语言等)清晰的,明白易懂�
 transpierce	10	træns'piәs	vt. 刺穿, 贯穿
 transpiration	9	,trænspi'reiʃәn	n. 蒸发, 排出, 发散, 流逸, 不自觉性出汗	[医] 蒸散, 蒸腾, 不显汗
 transpire	6	træn'spaiә	vt. 使蒸发, 使排出	vi. 蒸发, 散发, 泄露
-transpired	10	trænˈspaɪəd	v. （事实, 秘密等）被人知道( transpire的过去式和过去分词 ); 泄露; 显露; 发生
-transpires	10	trænˈspaɪəz	v. （事实, 秘密等）被人知道( transpire的第三人称单数 ); 泄露; 显露; 发生
-transpiring	10	trænˈspaɪərɪŋ	v. （事实, 秘密等）被人知道( transpire的现在分词 ); 泄露; 显露; 发生
+transpired	6	trænˈspaɪəd	v. （事实, 秘密等）被人知道( transpire的过去式和过去分词 ); 泄露; 显露; 发生
+transpires	6	trænˈspaɪəz	v. （事实, 秘密等）被人知道( transpire的第三人称单数 ); 泄露; 显露; 发生
+transpiring	6	trænˈspaɪərɪŋ	v. （事实, 秘密等）被人知道( transpire的现在分词 ); 泄露; 显露; 发生
 transplace	10	træns'pleis	改变...的位置, 使互换位置
 transplacement	10	træns'pleismәnt	位数移调, 错位,由位数移调造成的差错
 transplacentally	10	,trænsplə'sentəli; ,trænz-; ,trɑ:n-	adv. transplacental（经胎盘的）的变形
@@ -8841,14 +8841,14 @@ transplanetary	10	træns'plænitәri	比某一行星更远离太阳的
 transplant	4	træns'plɑ:nt	vt. 使移居, 移植, 使迁移	vi. 移居, 耐移植	n. 移居者, 移植
 transplantable	10	t'rænsplɑ:ntəbl	a. 可移植的, 可移种的
 transplantation	6	trænsplɑ:n'teiʃәn	n. 移植, 移民, 移植术	[医] 移植术
-transplanted	7		vt. 移植（transplant的过去式与过去分词形式）
+transplanted	4		vt. 移植（transplant的过去式与过去分词形式）
 transplanter	10	træns'plɑ:ntә(r),trænz-,trɑ:n-;-'plæn-	n. 移植者, 移植机
-transplanting	9		[医] 移植
-transplants	10	'træns,plænt	n. （器官、皮肤、头发等的）移植( transplant的名词复数 ); 移植的器官, 移植物
+transplanting	4		[医] 移植
+transplants	4	'træns,plænt	n. （器官、皮肤、头发等的）移植( transplant的名词复数 ); 移植的器官, 移植物
 transplutonics	10	,trænsplu:'tɔniks	钚后元素
 transpolar	10	træns'pәulә	a. 横越南极(或北极)的, 穿过极地的
 transponder	7	træn'spɒndә	n. 发射机应答器	[电] 询答机
-transponders	10	træn'spɒndə; trɑːn-	n. 异频雷达收发机；转调器, 变换器
+transponders	7	træn'spɒndə; trɑːn-	n. 异频雷达收发机；转调器, 变换器
 transponible	10	træns'pәunibl	可转[置]换的, 有转换可能的
 transpontine	10	træns'pɒntain	a. 桥那边的, 泰晤士河南岸的
 transport	2	træns'pɒ:t	n. 运输, 运输工具, 激动, 狂喜, 流放犯	vt. 传送, 运输, 流放	[计] 传送
@@ -8857,19 +8857,19 @@ transport ship	2	trænsˈpɔ:t ʃip	运输船
 transportable	8	træns'pɒ:tәbl	a. 可运输的
 transportation	3	.trænspә'teiʃәn	n. 运输, 输送, 交通车辆	[经] 运转, 运输, 运输费
 transportation system	3	ˌtrænspɔ:ˈteiʃən ˈsistəm	运输系统
-transported	9	trænsˈpɔ:tid	a. 情不自禁的	v. 运送, 流放( transport的过去式和过去分词 ); 使万分激动
+transported	2	trænsˈpɔ:tid	a. 情不自禁的	v. 运送, 流放( transport的过去式和过去分词 ); 使万分激动
 transportee	10	,trænspɔ:'ti:	n. 被驱逐的人
 transporter	7	træns'pɒ:tә	n. 输送人, 运输机	[化] 运输船; 运输机
-transporters	10	træns'pɔ:təz	n. 输送人, 运输机( transporter的复数形式 )
+transporters	7	træns'pɔ:təz	n. 输送人, 运输机( transporter的复数形式 )
 transporton	10	træns'pɔ:tɔn	运送子
 transposability	10	trænspəʊzə'bɪlɪtɪ	n. 可换位性
 transposable	9	træns'pәuzәbl	可换位的, 有换位可能的
 transposal	10	træs'pәuzәl	n. 调换,易位
 transpose	6	træns'pәuz	vt. 调换, 颠倒顺序, 移项	vi. 互换位置	[计] 转置
-transposed	9		转置的
+transposed	6		转置的
 transposer	10	træns'pәusә	换位器
-transposes	10	trænsˈpəʊziz	n. <数>移项( transpose的名词复数 ); 使变位; <音>使变调; 变换顺序
-transposing	10	træns'pәusiŋ	n. 更换；置换
+transposes	6	trænsˈpəʊziz	n. <数>移项( transpose的名词复数 ); 使变位; <音>使变调; 变换顺序
+transposing	6	træns'pәusiŋ	n. 更换；置换
 transposition	7	trænspә'ziʃәn	n. 调换, 换位, 移项	[化] 转座
 transpositional	10	trænspə'zɪʃənəl	a. 置换的, 变换的, 变调的
 transpositive	10	træns'pɔzitiv	a. 互换位置的, 移项的, 变调的
@@ -8923,7 +8923,7 @@ transversalis	10	trænzvә'sælis	a. 横的(横贯体轴的)	n. 横肌
 transversality	10	,trænzvә'sæliti	横向性, 横断
 transversary	10	træns'vә:sәri	横向结构
 transverse	7	træns'vә:s	n. 横断物	a. 横的, 横向的
-transversed	10	trænz'vɜːs; trɑːnz-; -ns-	a. 横的；横向的；横切的；横断的；(笛子)横吹的[参较 end-blown]	n. 横向梁；横断面；横向物；【几何学】贯轴,横轴 ( = transverse axis)
+transversed	7	trænz'vɜːs; trɑːnz-; -ns-	a. 横的；横向的；横切的；横断的；(笛子)横吹的[参较 end-blown]	n. 横向梁；横断面；横向物；【几何学】贯轴,横轴 ( = transverse axis)
 transversely	9	træns'vә:sli	adv. 横着, 横切, 横断
 transverseness	10	'trænzvә:snis	横向[断]的性质或状态
 transverses	10	trænsˈvɜ:siz	n. 横向物( transverse的名词复数 ); 横轴; 横断面; <数>横截轴
@@ -8933,7 +8933,7 @@ transvestic	10	trænz'vestik; træns-; trɑ:n-	a. 易装癖的；易装癖者的
 transvestism	9	trænz'vestiz(ә)m, trɑ:-	n. 易装癖, 异性模仿欲	[医] 易装癖
 transvestist	10	træns'vestist	n. 男扮女装(或女扮男装)者, 易装癖者
 transvestite	7	træns'vestait	n. 易装癖者	a. 爱穿异性服装的, 易装癖的
-transvestites	10	trænsˈvestaits	n. 异性模仿欲, 易装癖者( transvestite的复数形式 )
+transvestites	7	trænsˈvestaits	n. 异性模仿欲, 易装癖者( transvestite的复数形式 )
 transveyer	10	'trænsveiә	运输机
 transworld	9	'trænsw\\\\:ld,'trænz-,'trɑ:n-	a. 环球旅游的, 遍及全球的, 世界范围的
 transylvania	8	,trænsil'veiniә,- njә	n. 特兰西瓦尼亚
@@ -8953,7 +8953,7 @@ trapball	10	'træpbɒ:l	n. 射球戏(古代球戏)
 trapdoor	7	'træpdɒ:	n. 地板门, 活板门, 活动天窗
 trapes	10	treips	n. (非正式)懒女人, 邋遢女人, (非正式)使人厌倦的步行	vi. 闲荡, 受差遣到处奔波, 疲乏地走
 trapeze	7	trә'pi:z	n. 吊秋千
-trapezes	10	træˈpi:ziz	n. 高空秋千, 吊架( trapeze的复数形式 )
+trapezes	7	træˈpi:ziz	n. 高空秋千, 吊架( trapeze的复数形式 )
 trapeziform	10	trә'pi:zifɔ:m	a. <美>不规则四边形的,<英>梯形的
 trapezist	10	trә'pi:zist,træ-	n. 高空秋千表演者
 trapezium	10	trә'pi:ziәm	n. 不规则四边形, 梯形	[医] 斜方形; 大多角骨
@@ -8965,11 +8965,11 @@ trapezoidal	8	,træpi'zɔidәl	梯形的
 trapline	9	t'ræplaɪn	陷丝
 trapnest	10	'træpnest	n. 自闭式产蛋箱
 trapp	10	træp	n. 暗色岩
-trapped	6	'træpid	a. 陷入困境的；受到限制的；捕获的；收集的
+trapped	3	'træpid	a. 陷入困境的；受到限制的；捕获的；收集的
 trapper	6	'træpә	n. 设陷阱捕兽者, 设陷阱猎兽者, 看门工
-trappers	10	t'ræpəz	n. 设陷阱捕兽的人( trapper的复数形式 )
-trapping	6	'træpiŋ	[计] 设陷, 陷入, 俘获	[化] 截留; 捕俘
-trappings	6	'træpiŋz	n. 马饰, 服饰, 礼服, 装饰品, 外部标志
+trappers	6	t'ræpəz	n. 设陷阱捕兽的人( trapper的复数形式 )
+trapping	3	'træpiŋ	[计] 设陷, 陷入, 俘获	[化] 截留; 捕俘
+trappings	3	'træpiŋz	n. 马饰, 服饰, 礼服, 装饰品, 外部标志
 trappist	9	'træpist	n. [宗](天主教西多会中的)特拉普派(的)(此派强调缄口苦修)
 trappy	10	'træpi	a. 设有陷阱的, (非正式)错综复杂的, (非正式)骗人的, 靠不住的
 traprock	10	'træp,rɔk	n. 圈套, 陷阱, 诡计, 活板门, 存水弯, 汽水闸, (双轮)轻便马车
@@ -8987,13 +8987,13 @@ trash recycling	4		垃圾回收
 trash talk	4	træʃ tɔ:k	n. 说脏话, 说别人的坏话
 trash talking	4		废话
 trashcan	8	'træʃkæn	n. <美>（公用）垃圾桶
-trashcans	10	'træʃkæn	n. 垃圾桶
-trashed	8		vt. 废弃（trash的过去式与过去分词形式）
+trashcans	8	'træʃkæn	n. 垃圾桶
+trashed	4		vt. 废弃（trash的过去式与过去分词形式）	n. 垃圾, 废物	vt. 丢弃
 trashery	10	'træʃәri	n. 废物, 垃圾
-trashes	10	træʃiz	n. 拙劣的材料[作品]( trash的名词复数 ); 垃圾; 废物; 没出息的人
+trashes	4	træʃiz	n. 拙劣的材料[作品]( trash的名词复数 ); 垃圾; 废物; 没出息的人
 trashier	10	ˈtræʃi:ə	a. <非正>蹩脚的, 无价值的( trashy的比较级 )
 trashiness	10	'træʃinis	n. 碎屑, 没用之物
-trashing	9		vt. 废弃（trash的现在分词形式）
+trashing	4		vt. 废弃（trash的现在分词形式）	n. 垃圾, 废物	vt. 丢弃
 trashman	10	'træʃmæn. -mәn	n. 垃圾清理工
 trashsport	10	'træʃspɔ:t	n. ( 由体育名人参加通过电视播放的) 体育运动表演
 trashy	7	'træʃi	a. 碎屑的, 没用的, 垃圾似的
@@ -9005,12 +9005,12 @@ trauma	4	'trɒ:mә	n. 外伤, 损伤	[医] 创伤, 外伤
 traumatic	5	trɒ:'mætik	a. 外伤的, 创伤的	[医] 创伤的, 外伤的
 traumatically	10	trɔ:'mætik; trau-	adv. traumatic（外伤的, 创伤的, 损伤的）的变形
 traumatise	8	'trɒmeˌtaɪz	vt. 使受精神创伤; 使受外伤
-traumatised	9		vt. 使受损伤
+traumatised	8		vt. 使受损伤
 traumatism	10	'trɔ:mә,tizәm	n. 损伤病, 创伤病	[医] 创伤病, 外伤病
 traumatize	6	'trɒ:mәtaiz	vt. 使受损伤, 使受精神创伤
-traumatized	8	'traʊməˌtaɪzd	v. 使受精神创伤( traumatize的过去式和过去分词 ); 使受外伤
-traumatizes	10	ˈtrɔ:mətaiziz	v. 使受精神创伤( traumatize的第三人称单数 ); 使受外伤
-traumatizing	10	ˈtrɔ:mətaizɪŋ	v. 使受精神创伤( traumatize的现在分词 ); 使受外伤
+traumatized	6	'traʊməˌtaɪzd	v. 使受精神创伤( traumatize的过去式和过去分词 ); 使受外伤
+traumatizes	6	ˈtrɔ:mətaiziz	v. 使受精神创伤( traumatize的第三人称单数 ); 使受外伤
+traumatizing	6	ˈtrɔ:mətaizɪŋ	v. 使受精神创伤( traumatize的现在分词 ); 使受外伤
 traumatology	10	,trɔ:mә'tɔlәdʒi	n. 外伤学	[医] 创伤学
 traumatonasty	10	'trɔ:mәtә,næsti	感伤性
 traumatophobia	10	,trɔ:mәtә'fәubiә	恐伤症, 惧战症
@@ -9018,9 +9018,9 @@ traumatosis	10	,trɔ:mә'tәusis	创伤病, 外伤病
 traumatotaxis	10	,trɔ:mә'tæksis	趋伤性
 traumatotropism	10	,trɔ:mәtә'trɔpizm	向(创)伤性
 travail	7	'træveil	n. 分娩的痛苦, 阵痛, 辛劳	vi. 发生阵痛, 辛劳
-travailed	10	'træveɪl	n. 分娩的痛苦；艰苦劳动	vi. 辛勤努力；经受分娩的阵痛
-travailing	10	'træveɪl	n. 分娩的痛苦；艰苦劳动	vi. 辛勤努力；经受分娩的阵痛
-travails	10	trəˈveɪlz	n. <文>艰苦劳动( travail的名词复数 ); 辛勤努力; 痛苦; 分娩的阵痛
+travailed	7	'træveɪl	n. 分娩的痛苦；艰苦劳动	vi. 辛勤努力；经受分娩的阵痛
+travailing	7	'træveɪl	n. 分娩的痛苦；艰苦劳动	vi. 辛勤努力；经受分娩的阵痛
+travails	7	trəˈveɪlz	n. <文>艰苦劳动( travail的名词复数 ); 辛勤努力; 痛苦; 分娩的阵痛
 trave	10	treiv	n. 天花板格；[建]横梁；木缚架
 travel	2	'trævl	n. 旅行, 游历, 行进	vi. 旅行, 行进, 移动, 被传播	vt. 旅行, 通过, 使移动
 travel agent	2		旅行代理人	[法] 旅行业者, 旅行社职员
@@ -9044,35 +9044,35 @@ traveler	3	'trævlә	n. 旅行者, 游客, 旅客, 旅行推销员, 活动起重
 traveler's check	3	ˈtrævələz, ˈtrævləz	n. 旅行支票
 traveler's joy	3		n. 葡萄叶铁线莲
 traveler's tree	3		na. 旅人蕉
-travelers	8		n. 旅行者；旅客（traveler的复数形式）
+travelers	3		n. 旅行者；旅客（traveler的复数形式）	n. 旅行者, 游客, 旅客, 旅行推销员, 活动起重架, 行车, 临时记帐单
 travelift	10	t'rævlɪft	集装箱升降机
 traveling	5	'trævliŋ	a. 旅行的, 旅行用的, 移动的
 traveling-wave	10	t'rævlɪŋw'eɪv	行波
 traveller	3	'trævlә	n. 旅行者	[经] 旅行商
 traveller's joy	3		na. 【植】葡萄叶铁线莲
 traveller's tale	3		无稽之谈
-travellers	10	ˈtrævələz	n. 旅行者（ traveller的复数形式 ）; 旅游者; 旅客; 游客
-travelling	4	'trævliŋ	a. 旅行的, 旅行用的, 移动的
-travelling bag	4		旅行手提包
-travelling case	4		旅行箱
-travelling fellow	4		享受旅行奖学金的人
+travellers	3	ˈtrævələz	n. 旅行者（ traveller的复数形式 ）; 旅游者; 旅客; 游客
+travelling	2	'trævliŋ	a. 旅行的, 旅行用的, 移动的
+travelling bag	2		旅行手提包
+travelling case	2		旅行箱
+travelling fellow	3		享受旅行奖学金的人
 travelog	10	'trævәlɔ^	n. 旅行见闻讲座, 旅行记录片
 travelogue	8	'trævәlɒ:g	n. 旅行见闻讲座
-travelogues	10	ˈtrævəˌlɔ:gz	n. 旅行纪录片( travelogue的复数形式 ); 旅行广播节目; 游记; 关于旅游的讲座
+travelogues	8	ˈtrævəˌlɔ:gz	n. 旅行纪录片( travelogue的复数形式 ); 旅行广播节目; 游记; 关于旅游的讲座
 travers	7		特拉弗斯（男子名）
 traversable	10	'trævәsәbl	a. 能横过的, 能越过的, 可否认的	[法] 可抗辩的, 可否认的, 可反驳的
 traversal	9	træ'vә:sl	[计] 遍历
 traverse	5	'trævә:s	n. 越过, 横贯, 横断物, 屏障, 否认, 反驳	vt. 横过, 穿过, 经过, 详细研究, 反对, 在...来回移动	vi. 横越, 横断, 旋转, 来回移动	a. 横亘的, 横贯的
-traversed	10	ˈtrævəst	v. 横越, 穿越, 横贯( traverse的过去式和过去分词 ); （爬山时）作Z形攀登
+traversed	5	ˈtrævəst	v. 横越, 穿越, 横贯( traverse的过去式和过去分词 ); （爬山时）作Z形攀登
 traversellite	10	,træ'vә:sәlait	绿透辉石
 traverser	10	'trævә:sә	n. 横过者, 输送机, 反驳者	[法] 抗辩人, 否认者, 反驳者
-traverses	10	ˈtrævəsiz	v. 横越, 穿越, 横贯( traverse的第三人称单数 ); （爬山时）作Z形攀登
+traverses	5	ˈtrævəsiz	v. 横越, 穿越, 横贯( traverse的第三人称单数 ); （爬山时）作Z形攀登
 traversetable	10	'trævәs,teibl	[铁路]转盘, 转 车台
 traversite	10	'trævәsait	伊丁石
 traversoite	10	træ'vә:sәait	硅钴孔雀石
 travertine	9	'trævәtin	n. [地]石灰华
-travestied	10	'trævɪstɪ	n. 歪曲；滑稽作品；拙劣的模仿作品	vt. 歪曲；滑稽地模仿
-travesties	10	ˈtrævɪsti:z	n. 拙劣的模仿作品, 荒谬的模仿, 歪曲( travesty的名词复数 )
+travestied	7	'trævɪstɪ	n. 歪曲；滑稽作品；拙劣的模仿作品	vt. 歪曲；滑稽地模仿
+travesties	7	ˈtrævɪsti:z	n. 拙劣的模仿作品, 荒谬的模仿, 歪曲( travesty的名词复数 )
 travesty	7	'trævisti	n. 拙劣的模仿作品, 嘲弄, 滑稽模仿	vt. 滑稽地模仿, 歪曲
 travis	4	'trævis	n. 崔维斯合唱团；特拉维斯（男子名）
 travois	9	trә'vɔiz	n. (北美印第安人的)一种旧式雪橇
@@ -9081,13 +9081,13 @@ travolater	10	'trævәleitә(r)	n. <美>(机场、车站、购物中心等处的
 travolta	9		特拉沃尔塔	成功的东山再起（尤指拍了数部卖座不佳的影片之后的东山再起）
 trawl	7	trɒ:l	n. 拖网	v. 用拖网捕鱼
 trawlboat	10	'trɒ:lbәut	n. 拖网渔船
-trawled	10	trɔ:ld	v. （在…）以拖网捕鱼( trawl的过去式和过去分词 ); 查阅（档案等）
+trawled	7	trɔ:ld	v. （在…）以拖网捕鱼( trawl的过去式和过去分词 ); 查阅（档案等）
 trawler	7	'trɒ:lә	n. 拖网渔船	[法] 拖网船, 拖网捕鱼的船, 拖网捕鱼的人
 trawlerman	10	'trɔ:lәmæn,-mәn	n. 拖网渔民, 拖网渔船工人(或船员)
-trawlers	10	ˈtrɔ:ləz	n. 拖网渔船( trawler的复数形式 ); 拖网捕鱼者, 拖网渔民
-trawling	9	trɔ:lɪŋ	v. （在…）以拖网捕鱼( trawl的现在分词 ); 查阅（档案等）
+trawlers	7	ˈtrɔ:ləz	n. 拖网渔船( trawler的复数形式 ); 拖网捕鱼者, 拖网渔民
+trawling	7	trɔ:lɪŋ	v. （在…）以拖网捕鱼( trawl的现在分词 ); 查阅（档案等）
 trawlnet	10	'trɒ:lnet	n. 拖网
-trawls	10	trɔ:lz	n. 拖网( trawl的名词复数 ); 排钩绳	v. （在…）以拖网捕鱼( trawl的第三人称单数 ); 查阅（档案等）
+trawls	7	trɔ:lz	n. 拖网( trawl的名词复数 ); 排钩绳	v. （在…）以拖网捕鱼( trawl的第三人称单数 ); 查阅（档案等）
 tray	3	trei	n. 托盘, 公文盘, 满盘, 发射箱	[化] 淋盘
 trayed	10	t'reɪd	铺盘的
 trayful	10	'treiful	n. 满盘, 一盘
@@ -9095,9 +9095,9 @@ trayfuls	10	'treɪfʊl	n. 满盘；一盘
 trayle	10	treil	英国古代用的葡萄串形装饰
 traymobile	10	'trei,mәjbi:l	n. <澳新>(送食品、茶具等的)手推托盘车
 traynor	9		n. (Traynor)人名；(英)特雷纳；(西)特赖诺尔
-trays	10	t'reɪz	n. 盘子( tray的名词复数 ); 托盘; 文件盘; （各种用途的）浅塑料盒
+trays	3	t'reɪz	n. 盘子( tray的名词复数 ); 托盘; 文件盘; （各种用途的）浅塑料盒
 tre	9		abbr. 高音（等于treble）
-treacheries	10	ˈtretʃəriz	n. 背信弃义( treachery的复数形式 ); 欺诈; 背叛行为; 欺诈行为
+treacheries	6	ˈtretʃəriz	n. 背信弃义( treachery的复数形式 ); 欺诈; 背叛行为; 欺诈行为
 treacherous	5	'tretʃәrәs	a. 不可信任的, 危险的, 背叛的, 不可靠的	[法] 奸诈的, 背叛的, 背信弃义的
 treacherously	9	'tretʃərəslɪ	adv. 背信弃义地; 背叛地; 靠不住地; 危险地
 treachery	6	'tretʃәri	n. 背叛, 变节	[法] 背叛, 变节, 背信弃义
@@ -9121,13 +9121,13 @@ tread with	4		与...交尾
 tread-wheel	10	t'redw'i:l	n. 踏车
 treadboard	10	'tredbɒ:d	n. 踏板
 treader	10	t'redə	表土细碎机
-treading	10	tredɪŋ	v. 踩, 踏( tread的现在分词 ); 踩成; 踏出; 步行于
+treading	4	tredɪŋ	v. 踩, 踏( tread的现在分词 ); 踩成; 踏出; 步行于
 treadle	9	'tredl	n. 踏木, 踏板	vi. 踏动踏板
-treadles	10	ˈtredlz	n. （尤指旧时驱动机器的）踏板( treadle的名词复数 )
+treadles	9	ˈtredlz	n. （尤指旧时驱动机器的）踏板( treadle的名词复数 )
 treadless	10	'tredlis	a. (轮胎)无花纹的
 treadmill	5	'tredmil	n. 踏车, 令人厌倦的工作	[法] 踏车
-treadmills	10	ˈtredˌmɪlz	n. 枯燥无味的工作[生活方式]( treadmill的复数形式 ); （尤指旧时由人或牲畜踩动踏板使之转动的）踏车; （锻炼身
-treads	10	tredz	v. 踩, 踏( tread的第三人称单数 ); 踩成; 踏出; 步行于
+treadmills	5	ˈtredˌmɪlz	n. 枯燥无味的工作[生活方式]( treadmill的复数形式 ); （尤指旧时由人或牲畜踩动踏板使之转动的）踏车; （锻炼身
+treads	4	tredz	v. 踩, 踏( tread的第三人称单数 ); 踩成; 踏出; 步行于
 treadwheel	10	'tredhwi:l	n. 踏车
 treas	10	t'reəs	abbr. treasure 财富; 财宝; treasury 财政部; 国库
 treason	5	'tri:zn	n. 叛逆, 不忠, 叛国罪	[法] 叛逆, 通敌, 叛国罪
@@ -9141,13 +9141,13 @@ treasure island	4		金银岛（一电影名, 书名）
 treasure ship	4	ˈtreʒə ʃip	载宝船
 treasure up	4		铭记
 treasure-trove	10	t'reʒərtr'əʊv	n. 埋藏于地下的宝藏
-treasured	7	ˈtreʒəd	a. 宝贵的, 珍贵的	v. 重视( treasure的过去式和过去分词 ); 珍惜; 珍视; 珍爱
+treasured	4	ˈtreʒəd	a. 宝贵的, 珍贵的	v. 重视( treasure的过去式和过去分词 ); 珍惜; 珍视; 珍爱
 treasurer	4	'treʒәrә	n. 会计, 出纳员, 司库	[经] 司库, 财务主任, 财政大臣
 treasurer's check	4		<美>银行本票
-treasurers	10	ˈtreʒəəz	n. （团体等的）司库, 财务主管( treasurer的复数形式 )
-treasures	10	ˈtreʒəz	n. 金银财宝( treasure的名词复数 ); 宝藏; 珍宝; 不可多得的人才	v. 重视( treasure的第三人称单数 ); 珍惜; 珍视; 珍爱
-treasuries	10	t'reʒərɪz	n. （政府的）财政部( treasury的名词复数 ); 国库, 金库
-treasuring	10	ˈtreʒərɪŋ	v. 重视( treasure的现在分词 ); 珍惜; 珍视; 珍爱
+treasurers	4	ˈtreʒəəz	n. （团体等的）司库, 财务主管( treasurer的复数形式 )
+treasures	4	ˈtreʒəz	n. 金银财宝( treasure的名词复数 ); 宝藏; 珍宝; 不可多得的人才	v. 重视( treasure的第三人称单数 ); 珍惜; 珍视; 珍爱
+treasuries	3	t'reʒərɪz	n. （政府的）财政部( treasury的名词复数 ); 国库, 金库
+treasuring	4	ˈtreʒərɪŋ	v. 重视( treasure的现在分词 ); 珍惜; 珍视; 珍爱
 treasury	3	'treʒәri	n. 国库, 宝库, 财政部, 国库券	[经] 库存, 国库, 金库
 treasurys	10	'treʒəriz	n. [复数]财政部债券
 treasuryship	10	'treʒәriʃip,'trei-	n. 司库(或会计、出纳、财务主管)职位( 亦作treasurership)
@@ -9158,19 +9158,19 @@ treat with	1		和…谈判
 treatability	10	,tri:tə'biləti	n. 可处理性；能治疗性
 treatable	7		a. 好对付的, 能处理的, 能治疗的
 treatablilty	10	,tri:tә'biliti	处理的可能性, 能治疗性
-treated	6	'tri:tid	v. 对待；招待；治疗（treat的过去分词）
+treated	1	'tri:tid	v. 对待；招待；治疗（treat的过去分词）	n. 宴请, 款待	vt. 视为, 对待, 论述, 治疗, 款待	vi. 讨论, 谈判, 作东
 treater	9	'tri:tә	n. 谈判者, 处理器, 提纯器	[化] 精制器; 净化器; 提纯器; 处理器
 treatise	6	'tri:tis	n. 论文, 专著
 treatiser	10	'triːtɪs; -ɪz	n. 论文；论述；专著；[废语]故事；叙事
-treatises	10	'tri:tɪzɪz	n. 专题著作, 专题论文, 专著( treatise的复数形式 )
+treatises	6	'tri:tɪzɪz	n. 专题著作, 专题论文, 专著( treatise的复数形式 )
 treatment	1	'tri:tmәnt	n. 治疗, 待遇, 处理	[医] 疗法, 治疗; 处理
-treatments	10	'tri:tmənts	n. 处理( treatment的复数形式 ); 对待; 治疗; 疗法
-treats	10	tri:ts	n. 款待( treat的名词复数 ); 招待; 乐事; 乐趣	v. 处理( treat的第三人称单数 ); 探讨; 对待; 请（客）
+treatments	1	'tri:tmənts	n. 处理( treatment的复数形式 ); 对待; 治疗; 疗法
+treats	1	tri:ts	n. 款待( treat的名词复数 ); 招待; 乐事; 乐趣	v. 处理( treat的第三人称单数 ); 探讨; 对待; 请（客）
 treaty	2	'tri:ti	n. 条约, 谈判	[经] 协议, 协定, 协商
 treble	6	'trebl	n. 最高声部, 三倍	a. 三倍的, 最高声部的	vt. 使增为三倍	vi. 成为三倍
-trebled	10	ˈtrebəld	v. （使）成三倍( treble的现在分词 )
-trebles	10	ˈtrebəlz	n. 最高音部( treble的名词复数 ); 能唱最高音部的男孩子	v. （使）成三倍( treble的第三人称单数 )
-trebling	9	t'reblɪŋ	三重; 三倍
+trebled	6	ˈtrebəld	v. （使）成三倍( treble的现在分词 )	n. 最高声部, 三倍	a. 三倍的, 最高声部的	vt. 使增为三倍
+trebles	6	ˈtrebəlz	n. 最高音部( treble的名词复数 ); 能唱最高音部的男孩子	v. （使）成三倍( treble的第三人称单数 )
+trebling	6	t'reblɪŋ	三重; 三倍
 trebly	10	'trebli	adv. 三倍地, 三重地
 trebuchet	9	'trebjuʃet	n. (中世的)抛石机, 小型秤, 小天平
 trecator	10	,tri:'keitә	乙基吡啶碳硫酰胺
@@ -9188,7 +9188,7 @@ tree cricket	3	tri: ˈkrikit	树蟋
 tree ear	2		木耳
 tree farm	2		林场
 tree farmer	2	tri: ˈfɑ:mə	树农
-tree farming	3	tri: ˈfɑ:miŋ	树木耕作
+tree farming	2	tri: ˈfɑ:miŋ	树木耕作
 tree frog	4	tri: frɔɡ	n. 树蛙, 雨蛙
 tree heath	4	tri: hi:θ	树木石南
 tree house	1	tri: haus	n. 树上小屋, 巢屋
@@ -9213,9 +9213,9 @@ tree-lined	10	'tri:laɪnd	adj. 绿树成排的，绿树成荫的
 tree-planting	10	t'ri:pl'ɑ:ntɪŋ	n. 植树造林
 tree-trunk	10	tri: trʌŋk	n. 树干
 treecreeper	10	'triːkriːpə	n. 旋木雀
-treed	10	tri:d	育林的, 植树的
+treed	1	tri:d	育林的, 植树的
 treehouse	8	tri:'haʊs	n. 树屋
-treeing	10	tri:ɪŋ	树枝状晶体; 树枝状组织; 不规则金属淀积; 丛生
+treeing	1	tri:ɪŋ	树枝状晶体; 树枝状组织; 不规则金属淀积; 丛生
 treelawn	10	'tri:lɔ:n	n. <美>(人行道与人行道边石之间的)绿化带
 treeless	7	'tri:lis	a. 无树木的
 treelike	9		树状
@@ -9223,28 +9223,28 @@ treeline	8	ˈtri:laɪn	n. 树木生长线（按海拔标示的树木生长上限
 treen	10	'tri:n	全部木造的, 全部木造器具, 小木器
 treenail	10	'tri:neil	n. 木栓
 treenware	10	'tri:әn,weә	n. [总称](北美洲拓荒者等所制的)木碗,木碟
-trees	8		n. 树木；乔木；树状结构（tree的复数）
+trees	1		n. 树木；乔木；树状结构（tree的复数）	n. 树, 木料, 树状物	vt. 把...赶上树	[计] 树; DOS外部命令:显示指定磁盘驱动器的目录结构
 treescape	10	'tri:skeip	n. 树木风景(画)
 treetop	6	'tri:tɒp	n. 树稍
-treetops	10	ˈtri:ˌtɔps	n. 树稍( treetop的复数形式 )
+treetops	6	ˈtri:ˌtɔps	n. 树稍( treetop的复数形式 )	n. 树稍
 tref	10	treif	a. (按犹太教食规) 不洁净的, 不可食用的
 trefa	10	'treifә	a. (按犹太教食规) 不洁净的, 不可食用的
 trefoil	9	'tri:fɒil	n. 车轴草, 三叶草	[医] 三叶草, 三叶豆
-trefoiled	10	'trefɔild	a. 做成三叶形的, 有三叶模饰的
+trefoiled	9	'trefɔild	a. 做成三叶形的, 有三叶模饰的
 trehala	10	tri'hɑ:lә	n. 虫茧蜜(小亚细亚一种甲虫所产,可食用)
 trehalose	10	'tri:hә,lәus	n. 海藻糖
 trehaloside	10	tri'hælәsaid	茧蜜糖苷
 treibgas	10	'treib,^æs	卡气, 压缩混烃
 treillage	10	'treilidʒ	n. (葡萄等的)棚架,格子荫棚
 trek	5	trek	vi. 牛拉货车, 艰苦跋涉	n. 牛车旅行, 艰苦跋涉
-trekked	10	trekt	v. 艰苦跋涉, 徒步旅行( trek的过去式和过去分词 ); （尤指在山中）远足, 徒步旅行, 游山玩水
+trekked	5	trekt	v. 艰苦跋涉, 徒步旅行( trek的过去式和过去分词 ); （尤指在山中）远足, 徒步旅行, 游山玩水
 trekker	8	'trekə	背包客
 trekkie	10	'treki	n. （美）太空旅行迷；《星球旅行》迷
-trekking	8	trekɪŋ	v. 艰苦跋涉, 徒步旅行( trek的现在分词 ); （尤指在山中）远足, 徒步旅行, 游山玩水
-treks	10	treks	n. 远距离行走 ( trek的名词复数 ); 长途跋涉, 艰难的旅程（尤指在山区）	v. 艰苦跋涉, 徒步旅行( trek的第三人称单数 ); （尤指在山中）远足, 徒步旅行, 游山玩水
+trekking	5	trekɪŋ	v. 艰苦跋涉, 徒步旅行( trek的现在分词 ); （尤指在山中）远足, 徒步旅行, 游山玩水
+treks	5	treks	n. 远距离行走 ( trek的名词复数 ); 长途跋涉, 艰难的旅程（尤指在山区）	v. 艰苦跋涉, 徒步旅行( trek的第三人称单数 ); （尤指在山中）远足, 徒步旅行, 游山玩水
 trelawney	8	tri'lɔ:ni	n. 特里劳尼（姓氏, 意思是属于神的）
 trellis	7	'trelis	n. 格构, 格子结构, 棚, 架, 棚架式拱道, 格子遮板, 格构遮板, 格构凉亭, 格构拱道	vt. 为...建棚架	[计] 框架, 格式结构
-trellised	9	'trelist	a. 成格状的,有格子架支撑的
+trellised	7	'trelist	a. 成格状的,有格子架支撑的
 trellises	10	ˈtrelisiz	n. 格架, （墙、篱、凉亭等的）格子( trellis的名词复数 )
 trelliswork	10	'trelisw\\\\:k	n. 格构
 trelon	10	'trelәn	聚酰胺纤维(商品名)
@@ -9254,10 +9254,10 @@ trematode	10	'tremәtәud	n. 吸虫	[医] 吸虫
 trematodiasis	10	,tremәtә'daiәsis	吸虫病
 tremblant	10	'tremblәnt	a. 为使颤动而装在弹簧上的,用弹簧颤动的
 tremble	4	'trembl	n. 战栗, 颤抖	vi. 战栗, 忧虑, 摇晃
-trembled	10	ˈtrembld	v. 发抖( tremble的过去式和过去分词 ); 焦虑; 颤动; 轻轻摇晃
+trembled	4	ˈtrembld	v. 发抖( tremble的过去式和过去分词 ); 焦虑; 颤动; 轻轻摇晃
 trembler	10	'tremblә	n. 发抖的人, 震颤的东西, 自动振动器, 蜂鸣器, 断续器, 电铃	[机] 电震板
-trembles	10	ˈtremblz	v. 发抖( tremble的第三人称单数 ); 焦虑; 颤动; 轻轻摇晃
-trembling	7	'trembliŋ	a. 发抖的, 战栗的	[医] 震颤, 震动
+trembles	4	ˈtremblz	v. 发抖( tremble的第三人称单数 ); 焦虑; 颤动; 轻轻摇晃
+trembling	4	'trembliŋ	a. 发抖的, 战栗的	[医] 震颤, 震动
 tremblingly	10	ˊtrebliŋli	adv. 发着抖
 trembly	9	'trembli	adv. 发抖地, 战栗地
 tremella	10	tremelə	n. 白木耳; 银耳
@@ -9280,9 +9280,9 @@ tremolando	10	tremә'lændәu, treimәu'lɑ:ndәu	a. & adv.用震音演奏(或�
 tremolant	10	'tremәulәnt	a. 震音的
 tremolite	9	'tremәlait	n. [矿]透闪石
 tremolo	8	'tremәlәu	n. 震音, 震音装置	[医] 颤音; 震动按摩器
-tremolos	10	ˈtremələuz	n. 颤音, 颤声( tremolo的复数形式 )
+tremolos	8	ˈtremələuz	n. 颤音, 颤声( tremolo的复数形式 )
 tremor	6	'tremә	n. 震动, 颤动	[医] 震颤
-tremors	10	'treməz	n. 震颤( tremor的复数形式 ); 战栗; 震颤声; 大地的轻微震动
+tremors	6	'treməz	n. 震颤( tremor的复数形式 ); 战栗; 震颤声; 大地的轻微震动
 tremulant	10	'tremjjlәnt	a. 震颤的
 tremulation	10	tremju'leiʃәn	战栗, 震动
 tremulous	8	'tremjulәs	a. 发抖的, 战栗的, 胆小的	[医] 震颤的
@@ -9301,27 +9301,27 @@ trenchant	7	'trentʃәnt	a. 锐利的, 尖锐的, 有力的, 鲜明的, 清晰�
 trenchantly	9	'trentʃəntli	adv. 尖锐地；锐利地
 trenchboard	10	'trentʃbɔ:d	壕板
 trenchcoat	8		逢凶化吉女福星; [电影]一炮两响
-trenched	10	t'rentʃt	挖有沟槽的
+trenched	4	t'rentʃt	挖有沟槽的
 trencher	9	'trentʃә	n. 挖沟者, 木盘	[化] 挖沟机
 trencher-fed	10	'trentʃәfed	a. <英>饲养于猎户家中的
 trencherwoman	10	'trentʃә,wumәn	女食客, 贪吃的女人, 女美食家
-trenches	10	trentʃiz	n. 深沟, 地沟( trench的名词复数 ); 战壕
-trenching	10	'trentʃiŋ	挖沟, 挖沟工作, 掘壕掩埋法
+trenches	4	trentʃiz	n. 深沟, 地沟( trench的名词复数 ); 战壕
+trenching	4	'trentʃiŋ	挖沟, 挖沟工作, 掘壕掩埋法
 trenchplough	10	'trentʃplaj	n. 深耕犁
 trend	2	trend	n. 趋势, 倾向, 走向	vi. 倾向, 转向	[计] 趋势
 trend to	2		倾向于…,朝…倾斜
 trend-setter	10	t'rends'etər	n. 领导新潮的人
 trend-setting	10	'trendsetiŋ	v. 创造潮流（trend-set的现在分词）
-trended	10	trendid	v. 伸向( trend的过去式和过去分词 ); 趋向; 倾向; 使趋向
+trended	2	trendid	v. 伸向( trend的过去式和过去分词 ); 趋向; 倾向; 使趋向
 trender	10	trend	n. (海岸、河流、道路等的)走向；倾向；趋势；动向	vi. 伸向；走向：；趋向；倾向；转向：	vt. 使趋向
-trendier	10	ˈtrendi:ə	a. 时髦的, 赶时髦的, 追随时髦的( trendy的比较级 )
-trendies	10	ˈtrendi:z	n. 时髦人物, 赶时髦的人( trendy的复数形式 )
+trendier	5	ˈtrendi:ə	a. 时髦的, 赶时髦的, 追随时髦的( trendy的比较级 )
+trendies	5	ˈtrendi:z	n. 时髦人物, 赶时髦的人( trendy的复数形式 )
 trendily	10	'trendili	adv. 时髦地
 trendiness	9	'trendinis	n. 时髦,时新
-trending	10	trendɪŋ	v. 伸向( trend的现在分词 ); 趋向; 倾向; 使趋向
+trending	2	trendɪŋ	v. 伸向( trend的现在分词 ); 趋向; 倾向; 使趋向
 trendle	10	'trendl	[英方]木制大而浅的圆形或椭圆形盆[槽]
 trendoid	10	tren'dɔɪd	n. 盲目或过分追求时尚的人
-trends	8		n. 动态, 趋势
+trends	2		n. 动态, 趋势
 trendsetter	8		n. 新式样的创立者, 新式样的推广者
 trendsetting	10	'trend,setiŋ	a. (在思想、服装式样等方面)创新风的
 trendy	5	'trendi	a. 随潮流的, 时髦的, 赶潮流的
@@ -9352,20 +9352,20 @@ tres	9	tres	a. 三（等于three）
 tresis	10	'tri:sis	穿破, 穿孔
 trespass	6	'trespәs	n. 擅自进入, 非法侵入, 侵害	vi. 侵害, 侵入, 打扰, 冒犯
 trespasser	7	'trespәsә	n. 侵害者, 违反者, 侵入者
-trespassers	10	'trespəsəz	n. 侵害者, 违反者, 侵入者( trespasser的复数形式 )
-trespasses	10	ˈtrespəsiz	n. 罪过( trespass的名词复数 ); 非法进入
-trespassing	8	ˈtrespəsɪŋ	n. [法]非法入侵
+trespassers	7	'trespəsəz	n. 侵害者, 违反者, 侵入者( trespasser的复数形式 )
+trespasses	6	ˈtrespəsiz	n. 罪过( trespass的名词复数 ); 非法进入
+trespassing	6	ˈtrespəsɪŋ	n. [法]非法入侵
 tress	7	tres	n. 一绺头发, 头发, 发辫
 tressed	10	trest	a. 梳成一绺绺的, 梳成辫子的, 有一绺绺长发的
 tressel	10	'tresl	n. 脚手架, 高架桥, 三角凳
-tresses	8		n. 女子的长发, 长而未束的女人头发
+tresses	7		n. 女子的长发, 长而未束的女人头发
 tressure	10	'treʃә	n. 双边线盾形纹章的较细内边线
 tressy	10	'tresi	a. <古>(似)有一绺头发(或发辫)的
 trester	10	'trestә	葡萄渣
 trestle	7	'tresl	n. 支架, 搁凳	[医] 栈桥
 trestle-table	10	ˈtresl ˈteibl	n. 用支架支撑的桌子
 trestleman	10	'treslmәn	松散货物卸车工
-trestles	10	ˈtreslz	n. （搁桌面等的）支架( trestle的复数形式 ); 搁凳; 搁板桌; （脚手架等的）栈架结构
+trestles	7	ˈtreslz	n. （搁桌面等的）支架( trestle的复数形式 ); 搁凳; 搁板桌; （脚手架等的）栈架结构
 trestletree	10	'tresltri:	n. 樯顶纵桁
 tret	10	tret	n. 添头, 补足斤量	[法] 添头
 tretamine	10	'tretәmi:n	不孕津
@@ -9375,7 +9375,7 @@ trevi	9		[地名] [意大利] 特雷维
 trevisin	10	'trevisin	四球菌素
 trevor	4	'trevə	n. 特雷弗（男子名）
 trew	9		[人名] 特鲁
-trews	10	tru:z	n. 苏格兰格子呢裤
+trews	9	tru:z	n. 苏格兰格子呢裤
 trey	8	trei	n. 三点的牌
 tri	8	trai	[计] 三
 tri-gram	10	'traiɡræm	n. 卦（中国、日本等国用作占卜等用的）；三字铭；三线形
@@ -9396,7 +9396,7 @@ triad	6	'traiәd	n. 三个一组, 三件一组, 三和音	[计] 三元组
 triadaxis	10	,traiә'dæksis	三次对称轴
 triadic	8		a. 三人组合的, 三合一的
 triadimenol	10	,traiә'daiminɔl	氯苯氧基二甲乙基三唑乙醇
-triads	10	ˈtraiədz	n. 三个一组, 三幅一组, 三和音( triad的复数形式 )
+triads	6	ˈtraiədz	n. 三个一组, 三幅一组, 三和音( triad的复数形式 )
 triaene	10	'traii:n	三叉体
 triaenophorid	10	,traii:'nɔfәrid	三枝钩虫
 triage	7	tri'ɑ:ʒ	[医] 伤员拣别分类
@@ -9426,13 +9426,13 @@ triandrian	10	t'raɪəndrɪən	三雄蕊花的
 trianethole	10	trai'ænәθәul	三聚茴香脑, 三聚对丙烯基苯甲醚
 triangle	4	'traiæŋgl	n. 三角形, 三个一组, 三角关系	[医] 三角, 三角形
 triangle inequality	4	ˈtraiæŋɡl ˌɪnɪˈkwɔlɪti:	三角不等式
-triangles	10	t'raɪæŋɡlz	n. 三角形( triangle的复数形式 ); 三人一组; 三角铁（打击乐器）; 三角板
+triangles	4	t'raɪæŋɡlz	n. 三角形( triangle的复数形式 ); 三人一组; 三角铁（打击乐器）; 三角板
 triangular	5	trai'æŋgjulә	a. 三角形的, 三人间的	[医] 三角的, 三角形的
 triangularity	10	trai.æŋgju'læriti	n. 成三角形
 triangularly	10	trai'æŋgjulәli	adv. 成三角形地
 triangulate	8	trai'æŋgjuleit	vt. 把...分成三角形, 作三角测量, 使...成三角形	a. 三角形的, 由三角形组成的, 有三角斑纹的
-triangulated	9	traɪ'æŋgjʊleɪt	vt. 把…分成三角形；使…成三角形；对…作三角测量	a. 由三角形组成的；有三角斑纹的
-triangulating	10	traɪ'æŋgjʊleɪt	vt. 把…分成三角形；使…成三角形；对…作三角测量	a. 由三角形组成的；有三角斑纹的
+triangulated	8	traɪ'æŋgjʊleɪt	vt. 把…分成三角形；使…成三角形；对…作三角测量	a. 由三角形组成的；有三角斑纹的
+triangulating	8	traɪ'æŋgjʊleɪt	vt. 把…分成三角形；使…成三角形；对…作三角测量	a. 由三角形组成的；有三角斑纹的
 triangulation	7	trai.æŋgju'leiʃәn	n. 三角测量, 三角形划分	[电] 三角测量
 triangulator	10	trai'æŋ^ju,leitә	三角测量员, 三角仪
 trianion	10	trai'æn,aiәn	三阴离子
@@ -9481,9 +9481,9 @@ tribe	3	traib	n. 宗族, 部落, 一群人	[医] 族(生物分类)
 tribenzamide	10	,trai'benzәmaid	三苯甲酰胺
 tribenzoin	10	,trai'benzɔin	三苯精, 甘油三苯甲酸酯
 tribenzyl	10	,trai'benzil	三苄基
-tribes	10	traibz	n. 部落( tribe的复数形式 ); （动、植物的）族; （一）帮; 大群
+tribes	3	traibz	n. 部落( tribe的复数形式 ); （动、植物的）族; （一）帮; 大群
 tribesman	7	'traibzmәn	n. 部落男子
-tribesmen	10	'traɪbzmən	n. 部落男子；部落成员
+tribesmen	7	'traɪbzmən	n. 部落男子；部落成员
 tribespeople	9	'traibz,pi:pl	[复]n.部落(或宗族等)成员
 tribeswoman	10	'traibz,wjmәn	n. 部落的女人
 triblet	10	'triblit	n. 心轴
@@ -9511,10 +9511,10 @@ tribrachius	10	trai'breikiәs	三臂畸胎
 tribromated	10	,trai'brәumeitid	三溴化的
 tribulate	10	'tribjjleit	vt.使经受苦难,给…磨难
 tribulation	7	.tribju'leiʃәn	n. 苦难, 困苦, 苦难的缘由
-tribulations	10	ˌtrɪbjəˈleɪʃənz	n. 苦难( tribulation的复数形式 ); 艰难; 苦难的缘由; 痛苦
+tribulations	7	ˌtrɪbjəˈleɪʃənz	n. 苦难( tribulation的复数形式 ); 艰难; 苦难的缘由; 痛苦
 tribuloid	10	'tribjulɔid	被硬毛的
 tribunal	3	trai'bju:nl	n. 法庭, 法官席, 裁决	[法] 法庭, 裁判所, 裁判
-tribunals	10	traɪˈbju:nəlz	n. 审理委员会( tribunal的复数形式 ); 特别法庭; 法官席; 裁决
+tribunals	3	traɪˈbju:nəlz	n. 审理委员会( tribunal的复数形式 ); 特别法庭; 法官席; 裁决
 tribunary	10	'tribjjnәri	a. (古罗马)保民官的
 tribune	6	'tribju:n	n. 护民官, 军团指挥官, 公民权利保护者, 讲坛
 tribuneship	10	'tribju:nʃip, tri'b-	护民官的职位, 护民官的任期
@@ -9522,13 +9522,13 @@ tribunicial	10	,tribjj'niʃəl	a. 护民官的
 tribunician	10	,tribju'niʃən	a. = tribunitian
 tribunitial	10	,tribjj'niʃəl	a. 护民官的
 tribunitian	10	,tribjj'niʃən	a. (古罗马)保民官的,保民官职位的,像保民官的
-tributaries	10	ˈtrɪbjəˌteri:z	n. 支流( tributary的名词复数 ); 进贡国; 附庸国; 进贡者
+tributaries	6	ˈtrɪbjəˌteri:z	n. 支流( tributary的名词复数 ); 进贡国; 附庸国; 进贡者
 tributary	6	'tribjutәri	a. 支流的, 纳贡的, 从属的, 辅助的	n. 支流, 纳贡者, 属国
 tribute	3	'tribju:t	n. 贡物, 礼物, 颂辞
 tribute band	3	ˈtribju:t bænd	n. 翻唱乐队
 tributed	10	'trɪbjuːt	n. 贡；贡品；贡金；贡税
 tributer	10	'trɪbjuːt	n. 贡；贡品；贡金；贡税
-tributes	8	t'rɪbju:ts	n. （尤指旧时一国向他国交纳的）贡品( tribute的名词复数 ); （良好效果或影响的）体现; （尤指对死者的）致敬; 称
+tributes	3	t'rɪbju:ts	n. （尤指旧时一国向他国交纳的）贡品( tribute的名词复数 ); （良好效果或影响的）体现; （尤指对死者的）致敬; 称
 tributing	10	'trɪbjuːt	n. 贡；贡品；贡金；贡税
 tributyl	10	trai'bju:til	phosphate[化]磷酸三丁酯
 tributyrin	10	,trai'butirin	三丁精, 三丁酸甘油酯
@@ -9542,7 +9542,7 @@ tricar	10	'traikɑ:	n. 三轮汽车
 tricarbocyanine	10	trai,kɑ:bә'saiәnain	三碳菁, 三碳菁染料
 tricarinate	10	trai'kɑ:rineit	具三隆线的, 有三条脊龙骨的
 trice	8	trais	vt. 吊起, 扯起并用绳缚住	n. 瞬间
-triced	10	traɪs	n. 瞬间	vt. 吊起；扯起并用绳缚住	n. (Trice)人名；(罗)特里切；(英)特赖斯
+triced	8	traɪs	n. 瞬间	vt. 吊起；扯起并用绳缚住	n. (Trice)人名；(罗)特里切；(英)特赖斯
 tricennial	10	traɪ'senɪəl	a. 30年的; 30年一度的
 tricentenary	10	,traisen'tinәri	a. 三百年的,三百周年纪念的
 tricentennial	10	,traisen'teniәl	a. 三百年的,三百周年纪念的
@@ -9619,7 +9619,7 @@ trichrome	10	t'rɪkrəʊm	a. 三色的
 trichromic	10	'traikrәum	a. 三色的	[医] 三色的; 三色视的
 trichromoscope	10	trai'krәumәskәup	三色镜
 tricia	8		n. 特里西娅（女子名）
-tricing	10	traɪs	n. 瞬间	vt. 吊起；扯起并用绳缚住	n. (Trice)人名；(罗)特里切；(英)特赖斯
+tricing	8	traɪs	n. 瞬间	vt. 吊起；扯起并用绳缚住	n. (Trice)人名；(罗)特里切；(英)特赖斯
 trick	3	trik	n. 诡计, 欺诈, 谋略, 恶作剧, 习惯, 决窍	vt. 愚弄, 欺骗, 装饰	vi. 哄骗, 戏弄	a. 有决窍的, 特技的, 欺诈的, 漂亮的, 靠不住的
 trick cyclist	4		特技自行车手, 精神病医生
 trick or treat	3	trik ɔ: tri:t	不请吃就捣蛋（指万圣节孩子们挨家逐户要糖果等礼物，如不遂愿便恶作剧一番的风俗）
@@ -9627,24 +9627,24 @@ trick out	3		装饰, 打扮
 trick up	3		装饰, 打扮
 trick with	3		v. 戏弄
 trick-or-treater	10	t'rɪkɔ:rtr'i:tər	n. 玩“不招待就使坏”的恶作剧者
-tricked	10	trikt	v. 哄骗, 欺骗( trick的过去式和过去分词 ); 打扮
+tricked	3	trikt	v. 哄骗, 欺骗( trick的过去式和过去分词 ); 打扮
 tricker	10	'trikә(r)	n. 耍诡计的人, 骗子	[法] 欺诈者, 恶作剧者
 trickeration	10	,trikә'reiʃən	n. <美>(黑人用语)诡计,计谋
 trickeries	10	ˈtrɪkəri:z	n. 欺骗，哄骗，耍花招( trickery的名词复数 )
 trickery	7	'trikәri	n. 欺骗, 欺诈, 诡计	[法] 诡计, 奸计, 诈骗
 trickily	10	'trikili	adv. 以欺骗手段, 狡猾地
 trickiness	10	'trikinis	n. 诡计多端, 狡猾, 棘手
-tricking	10	trikɪŋ	v. 哄骗, 欺骗( trick的现在分词 ); 打扮
+tricking	3	trikɪŋ	v. 哄骗, 欺骗( trick的现在分词 ); 打扮
 trickish	10	'trikiʃ	a. 诡计多端的, 狡猾的	[法] 狡猾的, 诡诈的, 惯用骗术的
 trickle	5	'trikl	n. 滴, 细流	vi. 滴, 细细地流	vt. 使滴, 使小量流动	[计] 信息透露
 trickle-down	10	ˈtrikl daun	a. 滴入论的, 垂滴说的（指一个体制中给予上层人的利益会传递给较低阶层的人）
-trickled	10	ˈtrikld	v. 滴( trickle的过去式和过去分词 ); 淌; 使)慢慢走; 缓慢移动
-trickles	10	ˈtriklz	n. 细流( trickle的名词复数 ); 稀稀疏疏缓慢来往的东西	v. 滴( trickle的第三人称单数 ); 淌; 使)慢慢走; 缓慢移动
+trickled	5	ˈtrikld	v. 滴( trickle的过去式和过去分词 ); 淌; 使)慢慢走; 缓慢移动
+trickles	5	ˈtriklz	n. 细流( trickle的名词复数 ); 稀稀疏疏缓慢来往的东西	v. 滴( trickle的第三人称单数 ); 淌; 使)慢慢走; 缓慢移动
 tricklet	10	'triklit	n. 细流
-trickling	8	'trikliŋ	[电] 移动
+trickling	5	'trikliŋ	[电] 移动
 trickster	7	'trikstә	n. 骗子, 魔术师	[法] 骗子, 欺骗者
 tricksterism	10	'trikstә,rizm	魔术师的把戏, 骗子手法
-tricksters	10	ˈtrikstəz	n. 骗子, 无赖( trickster的复数形式 )
+tricksters	7	ˈtrikstəz	n. 骗子, 无赖( trickster的复数形式 )
 tricksy	10	'triksi	a. 淘气的, 欺骗的, 狡猾的, 恶作剧的
 tricktrack	10	'triktræk	n. 与巴加门
 tricky	4	'triki	a. 狡猾的, 机敏的
@@ -9659,7 +9659,7 @@ tricolette	10	,trikә'let	n. 针织网眼丝织物
 tricoline	10	'trikәlin	n. 特里科林(府绸)
 tricolor	8	'trikәlә(r)	a. 三色的, 三色国旗的	n. 三色旗
 tricolour	9	'traikәlә	a. 三色的, 三色国旗的	n. 三色旗
-tricolours	10	ˈtraikələz	n. 三色旗( tricolour的复数形式 )
+tricolours	9	ˈtraikələz	n. 三色旗( tricolour的复数形式 )	a. 三色的, 三色国旗的	n. 三色旗
 tricontinental	10	tri,kɔnti'nentəl	a. (包括)三个大陆的
 tricorder	8		n. 手持科学分析仪：在<星际迷航>电影中, 通过这种仪器扫描并收集某一区域的地理、物理及生物信息。
 tricorn	10	'traikɒ:n	a. 有三只角的	n. 三角帽
@@ -9687,7 +9687,7 @@ tricyanomethide	10	,trai,saiә'nɔmiθaid	三氰甲基化合物
 tricycla	10	,trai'saiklә	三环萜醛
 tricycle	7	'traisikl	n. 三轮车
 tricyclene	10	,trai'saikl:n	三环烯, 三环萜
-tricycles	10	t'raɪsɪklz	n. 三轮车( tricycle的复数形式 )
+tricycles	7	t'raɪsɪklz	n. 三轮车( tricycle的复数形式 )	n. 三轮车
 tricyclic	9	trai'saiklik, -'siklik	[化]三环的, 三轮列的
 tricyclist	10	'traisiklist	n. 骑三轮车者
 tricycly	10	,trai'saikli	三轮列式
@@ -9711,7 +9711,7 @@ triductor	10	trai'dʌktә	三次倍频器, 磁心极化频率三倍器
 triduum	10	trɪd'jʊəm	n. 三天, 三日； （天主教教会的）三日祈祷
 tridymous	10	trai'dimәs	三数的
 tridynamous	10	trai'dinәmәs	三强雄蕊的
-tried	6	traid	a. 试验过的, 可靠的	[法] 已经审讯的, 已经查验的
+tried	1	traid	a. 试验过的, 可靠的	[法] 已经审讯的, 已经查验的
 tried-and-true	10	'traidәn'tru:	a. 经过检验而可靠的, 靠得住的
 trielide	10	'traiә,laid	第三族元素化物
 triels	10	'traiәls	第三族元素
@@ -9723,7 +9723,7 @@ triennium	10	trai'eniәm	n. 三年时间,三年
 trier	7	'traiә	n. 试验者, 试验物, 审问者	[化] 取样器
 trierarch	10	'trai,rɑ:k	(古希腊)三层桨(座)战船的司令官
 trierarchy	10	'traiә,rɑ:ki	(古希腊)三层桨(座)战船司令官的职务
-triers	10	ˈtraiəz	n. 实验者( trier的复数形式 )
+triers	7	ˈtraiəz	n. 实验者( trier的复数形式 )	n. 试验者, 试验物, 审问者	[化] 取样器
 trieste	8	tri:'est,-'este	的里雅斯特 [意大利东北部港市], 的里雅斯特湾(靠意大利东北岸和南斯拉夫西北岸)
 trieteric	10	,traiә'terik	a. (古希腊节日)每三年(举行)一次的
 trieterics	10	,traɪə'terɪk	a. (古希腊)三年一度的	n. 三年一度的节日
@@ -9741,8 +9741,8 @@ triffidian	10	tri'fidiәn	a. 巨型三裂植物般的, 生命力强的
 trifid	10	'traifid	a. 三裂的	[医] 三裂的
 trifilar	10	trai'failә(r)	a. 三股的,三点的
 trifle	6	'traifl	n. 琐事, 少量	vt. 浪费	vi. 开玩笑, 翻弄, 虚度光阴
-trifled	10	ˈtraifld	v. 轻视, 小看( trifle的过去式和过去分词 )
-trifling	7	'traifliŋ	a. 没什么价值的, 微不足道的, 轻浮的
+trifled	6	ˈtraifld	v. 轻视, 小看( trifle的过去式和过去分词 )
+trifling	6	'traifliŋ	a. 没什么价值的, 微不足道的, 轻浮的
 triflorous	10	t'raɪflərəs	三花的
 trifluoride	10	,trai'fluәraid	三氟化物
 trifluorinated	10	,trai'fluәrineitid	三氟化的
@@ -9772,7 +9772,7 @@ trigeminy	10	trai'dʒimini	三联(现象)(尤指三联脉)
 trigger	3	'trigә	n. 触发器, 扳机	vt. 触发, 发射, 引起	vi. 松开扳柄	[计] 切换开关
 trigger off	3		引起, 激起
 trigger warning	3		内容触及创伤或敏感主题前的提示语
-triggered	9	'triɡәd	a. 触发的；起动的；有扳机的
+triggered	3	'triɡәd	a. 触发的；起动的；有扳机的
 triggerfish	10	'tri^әfiʃ	n. 热带鱼的一种
 triggerman	9	'tri^әmæn, mәn	n. 刺客, 保镖
 trigla	10	'tri^lә	鲂, 黑海鲂
@@ -9823,7 +9823,7 @@ triisovalerin	10	,trai,aisәu'vælәrin	三异戊精, 甘油三异戊酸酯
 trijet	10	'trai'dʒet	n. 三喷气发动机飞机,三引擎喷气机
 trike	9	traik	n. 三轮车
 trikerion	10	tri'ki:rjɔn	n. [宗]三叉烛台(东正教主教行祝福礼、宣读祝福辞时用)
-trikes	10	traiks	n. 三轮车( trike的复数形式 )
+trikes	9	traiks	n. 三轮车( trike的复数形式 )	n. 三轮车
 triketone	10	trai'ki:tәun	三酮
 trikini	10	trai'ki:ni	n. 三点式女泳装
 trilabiate	10	trai'leibiit, -eit	a. 三唇的
@@ -9836,7 +9836,7 @@ trilateral	8	trai'lætәrәl	a. 有三边的, 三方之间的	n. 三角形
 trilateration	10	trai,lætә'reiʃәn	n. [测]三边测量(术)
 trilaurin	10	trai'lɔ:rin	三月桂精, 甘油三月桂酸酯
 trilaurylamine	10	,trai,lә:ri'læmi:n	三月桂胺
-trilbies	10	ˈtrilbiz	n. 软毡帽, 脚( trilby的复数形式 )
+trilbies	8	ˈtrilbiz	n. 软毡帽, 脚( trilby的复数形式 )	n. 男式软毡帽
 trilby	8	'trilbi	n. 男式软毡帽
 trilemma	10	trai'lemә	n. 三难困难,三难选择的窘境,[逻]三难推理
 trilevel	10	'trai,levəl	adj. (楼房等)三层的；三层楼面的; 具三个水平面的	n. 三层楼房
@@ -9851,12 +9851,12 @@ trilithon	10	trai'liθɔn, 'trail-	n. 巨石牌坊
 trilithons	10	traɪ'lɪθ(ə)n	n. 巨石牌坊（等于trilith）
 trill	7	tril	n. 颤声, 颤音, 啭鸣	vt. 用颤声说, 用颤音唱	vi. 发出颤音
 triller	10	t'rɪlər	发颤音者
-trilling	9	'triliŋ	n. 三连晶, 三胞胎中的一个孩子
+trilling	7	'triliŋ	n. 三连晶, 三胞胎中的一个孩子
 trillion	4	'triljәn	n. 大量	[经] 兆
 trillions	10	ˈtrɪljənz	n. （尤美、法）万亿( trillion的复数形式 ); 兆; （尤英、德）百万兆; 大量
 trillionth	9	'triljәnθ	n. 第一兆, 第一百万兆
 trillium	8	'triliәm	n. 延龄草
-trills	10	trilz	n. 颤声, 抖音, 啭声( trill的名词复数 )	v. 用抖动的声音说, 用卷舌发音, 发出抖动的声音( trill的第三人称单数 )
+trills	7	trilz	n. 颤声, 抖音, 啭声( trill的名词复数 )	v. 用抖动的声音说, 用卷舌发音, 发出抖动的声音( trill的第三人称单数 )
 trilobated	10	traɪləʊ'beɪtɪd	三裂片的
 trilobation	10	,trailә'beiʃәn	三裂
 trilobin	10	'trailәbin	三叶素
@@ -9865,7 +9865,7 @@ trilobite	8	'trailәubait	n. 三叶虫
 trilobitic	10	,trailəu'bitik	a. trilobite的变形
 trilobitus	10	,trai'lɔbitәs	三叶幼虫
 trilocular	10	trai'lɔkjulә	a. 有三室的, 有三腔的, 有三房的	[医] 三室的
-trilogies	10	ˈtrɪlədʒi:z	n. （小说、戏剧、音乐等的）三部曲( trilogy的复数形式 )
+trilogies	6	ˈtrɪlədʒi:z	n. （小说、戏剧、音乐等的）三部曲( trilogy的复数形式 )
 trilogy	6	'trilәdʒi	n. 三部剧, 三部曲	[医] 三联, 三联症
 trilon	10	'trai,lɔn	氨羧配合剂
 trilute	10	'trailjut	三碘甲状腺原氨酸
@@ -9891,9 +9891,9 @@ trimetrical	10	trɪ'metrɪkl	a. 有三音步的, 斜方晶系的
 trimetrogon	10	trai'metrәgɒn	n. 三镜头航空照相
 trimly	10	'trimli	adv. 整齐地, 整洁地
 trimmability	10	,traimә'biliti	可微调性, 可调平性
-trimmed	8	trimd	a. 切边；平衡的；纵倾的；修整过的
-trimmer	7	'trimә	n. 整理者, 装饰者, 修剪者	[医] 修整器
-trimming	6	'trimiŋ	n. 整理, 修剪, 装饰, 点缀物, 装饰物, 修剪下来的东西, 诈骗, 击败, 殴打	[化] 微调
+trimmed	4	trimd	a. 切边；平衡的；纵倾的；修整过的
+trimmer	4	'trimә	n. 整理者, 装饰者, 修剪者	[医] 修整器
+trimming	4	'trimiŋ	n. 整理, 修剪, 装饰, 点缀物, 装饰物, 修剪下来的东西, 诈骗, 击败, 殴打	[化] 微调
 trimness	10	'trimnis	n. 整齐, 整理, 整洁
 trimonite	10	'trimәnait	特里莫奈特炸药(商标名)
 trimonoecious	10	,traimә'ni:ʃәs	三性花同株的
@@ -9905,7 +9905,7 @@ trimorphism	10	trai'mɔ:fizm	同质三晶形
 trimorphous	10	trai'mɔ:fәs	三形的, 三晶的
 trimotor	10	'trai,mәutә	n. 由三个发动机发动的飞机
 trimotored	10	trɪ'məʊtəd	a. 有三个引擎的
-trims	10	trimz	v. 整理( trim的第三人称单数 ); 修剪; 装饰; 减少
+trims	4	trimz	v. 整理( trim的第三人称单数 ); 修剪; 装饰; 减少
 trimstone	10	'trim,stәun	镶边石
 trimyristin	10	,traimi'ristin	三肉豆蔻酸甘油酯, 三肉豆寇精
 trinacriform	10	trai'nækrai,fɔ:m	三尖形, 三叉形
@@ -9917,7 +9917,7 @@ trindle	10	'trindl	夹紧装置
 trinervate	10	trai'nә:veit	(=trinerved)具三脉的
 trinervious	10	'trai'nә:viәs	三出脉的
 trineutron	10	'trai'nju:trɔn	三中子
-tring	9		n. 特林（人名）；特陵（地名）
+tring	8		n. 特林（人名）；特陵（地名）
 tringle	10	'triŋ^l	n. 挂帘子的横杆, 帐子的支撑杆, 帐杆
 trinicon	10	'trinikɔn	相位分离式单管彩色光导摄象管
 trinidad	6	'trinidæd, ,tri:ni:'ðɑ:ð	n. 特立尼达拉岛
@@ -9936,7 +9936,7 @@ trinitrotoluol	10	traiˊnaitrouˊtouljuɒl	n. 炸药
 trinity	5	'triniti	n. 三人一组, 三个一组的东西, 三位一体
 trinket	7	'triŋkit	n. 小件饰物, 无价值的琐碎东西, 小玩意儿
 trinketry	10	'triŋkitri	n. 小件饰物
-trinkets	10	ˈtrɪŋkɪts	n. 小装饰品( trinket的复数形式 ); 小件饰物; 无价值的琐细杂物; 小玩意儿
+trinkets	7	ˈtrɪŋkɪts	n. 小装饰品( trinket的复数形式 ); 小件饰物; 无价值的琐细杂物; 小玩意儿
 trinkum	10	'triŋkәm	n. <方> = trinket
 trinocular	10	trai'nɔkjjlә(r)	a. 三目的 (指双目显微镜另备有一透镜作照相记录用的显微镜)
 trinodal	10	trai'nәudl	a. 三节的, 有三节的
@@ -9959,7 +9959,7 @@ trionychid	10	trai'ɔnәkid	鳖
 trionym	10	'traiәnim	n. 三字名(指由三个字或名词组成的名称)
 trior	10	'traiә	n. <英>[律]审判员
 triorthogonal	10	,traiɔ:'θɔ^әnәl	三直角的, 三重正交的
-trios	10	ˈtri:əʊz	n. 三重奏（ trio的复数形式 ）; 三人一组; 三重奏[三重唱]乐曲; （小步舞曲、谐谑曲等的）中段
+trios	4	ˈtri:əʊz	n. 三重奏（ trio的复数形式 ）; 三人一组; 三重奏[三重唱]乐曲; （小步舞曲、谐谑曲等的）中段
 triostat	10	'traiәustæt	快慢针调整装置, 三重调节器
 triostin	10	trai'әustin	三骨菌素
 triotechnology	10	,traiәutek'nɔlәdʒi	三元技术(工程, 管理, 财务)
@@ -10026,20 +10026,20 @@ triple-header	10	'tripl'hedə	n. [体育](同日同场)连续三次比赛; 涉�
 triple-space	10	,tripl'speis	vt.vi. 每空两行打字
 triple-tongue	10	,tripl'tʌŋ	vi. 【音乐】(演奏管乐器时)以三吐法吹奏[参较 double-tongue]
 triple-tongues	10	,tripl'tʌŋ	vi. 【音乐】(演奏管乐器时)以三吐法吹奏[参较 double-tongue]
-tripled	9	ˈtripld	v. （使）增至三倍( triple的过去式和过去分词 )
+tripled	5	ˈtripld	v. （使）增至三倍( triple的过去式和过去分词 )
 tripleheaded	10	'tripl'hedid	a. 三头的,有三个头的
-triples	10	ˈtriplz	v. （使）增至三倍( triple的第三人称单数 )
+triples	5	ˈtriplz	v. （使）增至三倍( triple的第三人称单数 )
 triplet	6	'triplit	n. 三个一组, 三件一套, 三胞胎中的一个	[计] 三位字节
 triplex	9	'tripleks	a. 三重的	n. 三倍的东西, 三层楼建筑物, 三拍子
 triplicate	8	'triplikit	a. 三倍的, 三重的, 三联的	n. 三个相似物之一, 一式三份(中之一), 三倍
-triplicated	10	ˈtrɪplɪkɪtid	v. 三倍的( triplicate的过去式和过去分词 ); 一式三份的; 第三份的; 有三个相同部分的
-triplicates	10	ˈtrɪplɪkɪts	v. 三倍的( triplicate的第三人称单数 ); 一式三份的; 第三份的; 有三个相同部分的
-triplicating	10	ˈtrɪplɪkɪtɪŋ	v. 三倍的( triplicate的现在分词 ); 一式三份的; 第三份的; 有三个相同部分的
+triplicated	8	ˈtrɪplɪkɪtid	v. 三倍的( triplicate的过去式和过去分词 ); 一式三份的; 第三份的; 有三个相同部分的
+triplicates	8	ˈtrɪplɪkɪts	v. 三倍的( triplicate的第三人称单数 ); 一式三份的; 第三份的; 有三个相同部分的
+triplicating	8	ˈtrɪplɪkɪtɪŋ	v. 三倍的( triplicate的现在分词 ); 一式三份的; 第三份的; 有三个相同部分的
 triplication	10	.tripli'keiʃәn	n. 三倍, 增至三倍的东西, 作成一式三份
 triplicity	10	tri'plisiti	n. 三倍, 三个一组, 三位一体
 triplicostate	10	traipli'kɔsteit	离基三出脉的
 triplinerved	10	'tripli'nә:vd	离基三出脉的
-tripling	8	'tripliŋ	[计] 三倍
+tripling	5	'tripliŋ	[计] 三倍
 triploblastica	10	'triplәu'blæstikә	三胚层动物
 triplocaulous	10	,trai,plә'kɔ:lәs	三级茎轴的
 triploid	9	'triplɒid	a. 三倍性的, 三倍体的	[医] 三倍的; 三倍体
@@ -10054,7 +10054,7 @@ tripod	6	'traipɒd	n. 三脚桌, 三脚架	[医] 三脚架, 三脚台
 tripodal	10	'traipәdәl	a. 有三脚的
 tripodand	10	'tripәdәnd	三足配体, 三节配体
 tripodia	10	trai'pәudiә	三足(畸形)
-tripods	10	t'raɪpɒdz	n. （照相机等的）三脚架( tripod的复数形式 ); 三脚凳; 三脚桌; 三脚台座
+tripods	6	t'raɪpɒdz	n. （照相机等的）三脚架( tripod的复数形式 ); 三脚凳; 三脚桌; 三脚台座
 tripody	10	'tripәdi	n. 三音步诗
 tripolar	10	trai'pәulә	a. 三极的
 tripoli	7	'tripәli	n. 硅藻土	[医] 硅藻岩
@@ -10065,10 +10065,10 @@ tripos	8	'traipɒs	n. 文学士荣誉学位考试, 荣誉学位考试及格者�
 tripositive	10	trai'pɔzәtiv	带三正电荷的
 trippant	10	'tripәnt	a. (纹章上的狮子或其他野兽)抬起前蹄行走的
 tripper	7	'tripә	n. 绊跌者, 旅行者, 远足者
-trippers	10	ˈtrɪpəz	n. 绊跌者( tripper的复数形式 ); <英, 贬>（尤指一日游的）旅游者; <机>倾卸装置; <铁>发信号装置
+trippers	7	ˈtrɪpəz	n. 绊跌者( tripper的复数形式 ); <英, 贬>（尤指一日游的）旅游者; <机>倾卸装置; <铁>发信号装置
 trippet	10	'tripit	n. (间隔一定时间敲击其它零件的)敲击装置
 trippier	8	'tripi	a. [美国、加拿大俚语]；被致幻剂引起幻觉的；头昏眼花的；恍惚的, 迷茫的, 迷离的
-tripping	10	'tripiŋ	a. 轻快的
+tripping	1	'tripiŋ	a. 轻快的
 trippkeite	10	'tripki,ait	软砷铜矿
 trippy	8	'tripi	a. (如)由致幻药引起幻觉的
 tripropanolamine	10	trai,prәupә'nɔlәmi:n	三(羟丙基)胺, 三丙醇胺
@@ -10081,13 +10081,13 @@ triptans	10	trɪp'tænz	n. 曲坦类药物
 tripteral	10	'triptәrәl	有三排列柱的
 tripton	10	'triptәn	非生物性浮游物
 triptych	7	'triptik	n. 三张相联的图画, 三幅一联
-triptychs	10	ˈtriptiks	n. 三张相联, 三幅一联( triptych的复数形式 )
+triptychs	7	ˈtriptiks	n. 三张相联, 三幅一联( triptych的复数形式 )
 triptyque	10	trip'ti:k	n. (三联折叠式)汽车临时入境证
 tripuhyite	10	,tripә'wi:,ait	锑铁矿
 tripupillate	10	trai'pju:pileit	三瞳的
 tripus	10	'traipәs	三足畸胎
 tripwire	9	'trip,waiә	绊网
-tripwires	10	ˈtripˌwaiəz	n. 绊网( tripwire的复数形式 )
+tripwires	9	ˈtripˌwaiəz	n. 绊网( tripwire的复数形式 )	绊网
 tripy	10	'traipi	a. <口>低劣的,废物似的,垃圾般的,无价值的
 tripylean	10	tripi'li:әn	三孔亚目原生动物
 tripyrrole	10	trai'pirәul	三吡咯
@@ -10208,9 +10208,9 @@ triumphalism	8	traɪˈʌmfəlɪzəm	n. 必胜信念
 triumphalist	8	trai'ʌmfәlist	n. 必胜信念者,必胜主义者
 triumphant	5	trai'ʌmfәnt	a. 得胜的, 得意洋洋的
 triumphantly	6	traɪ'ʌmfəntlɪ	adv. 耀武扬威地, 得意扬扬地; 胜利
-triumphed	10	ˈtraiəmft	v. 获胜( triumph的过去式和过去分词 ); 克服; 打败; 战胜
-triumphing	10	ˈtraiəmfɪŋ	v. 获胜( triumph的现在分词 ); 克服; 打败; 战胜
-triumphs	10	ˈtraiəmfs	n. 胜利( triumph的名词复数 ); 巨大的成就; （成功的）典范; （巨大成功或胜利的）心满意足	v. 获胜( triumph的第三人称单数 ); 克服; 打败; 战胜
+triumphed	3	ˈtraiəmft	v. 获胜( triumph的过去式和过去分词 ); 克服; 打败; 战胜
+triumphing	3	ˈtraiəmfɪŋ	v. 获胜( triumph的现在分词 ); 克服; 打败; 战胜
+triumphs	3	ˈtraiəmfs	n. 胜利( triumph的名词复数 ); 巨大的成就; （成功的）典范; （巨大成功或胜利的）心满意足	v. 获胜( triumph的第三人称单数 ); 克服; 打败; 战胜
 triumvir	10	trai'ʌmvә	n. 三执政官之一
 triumviral	10	trai'ʌmvәrәl	(古罗马)三执政之一的, 三人执政的
 triumvirate	8	trai'ʌmvireit	n. 三执政, 三头统治, 三人执政之职
@@ -10235,13 +10235,13 @@ trivial	4	'tiviәl	a. 琐碎的, 不重要的, 轻微的, 平常的
 trivialise	8	'trɪvəlaɪz	vt. <贬>使显得琐碎[不重要、不难等], 轻视
 trivialism	10	t'rɪvɪəlɪzəm	n. 琐碎, 平凡
 trivialist	10	'triviәlist	n. 对琐事感兴趣者,婆婆妈妈的人
-trivialities	10	ˌtrɪvi:ˈælɪti:z	n. 平凡( triviality的名词复数 ); 琐屑的事物; 无聊的事; （人的）浅薄
+trivialities	7	ˌtrɪvi:ˈælɪti:z	n. 平凡( triviality的名词复数 ); 琐屑的事物; 无聊的事; （人的）浅薄
 triviality	7	.trivi'æliti	n. 琐事, 平凡, 浅薄
 trivialization	8	ˌtrɪvɪəlaɪ'zeɪʃn	平凡化; 浅薄化
 trivialize	7	'triviәlaiz	vt. 使平凡, 使琐碎
-trivialized	10	ˈtrɪvɪəlaɪz,ˈtrɪvɪəˌlaɪzd	v. <贬>使显得琐碎[不重要、不难等], 轻视( trivialize的过去式和过去分词 )
-trivializes	10	ˈtrɪvɪəlaɪz,ˈtrɪvɪəˌlaɪziz	v. <贬>使显得琐碎[不重要、不难等], 轻视( trivialize的第三人称单数 )
-trivializing	10	ˈtrɪvɪəlaɪz,ˈtrɪvɪəˌlaɪzɪŋ	v. <贬>使显得琐碎[不重要、不难等], 轻视( trivialize的现在分词 )
+trivialized	7	ˈtrɪvɪəlaɪz,ˈtrɪvɪəˌlaɪzd	v. <贬>使显得琐碎[不重要、不难等], 轻视( trivialize的过去式和过去分词 )
+trivializes	7	ˈtrɪvɪəlaɪz,ˈtrɪvɪəˌlaɪziz	v. <贬>使显得琐碎[不重要、不难等], 轻视( trivialize的第三人称单数 )
+trivializing	7	ˈtrɪvɪəlaɪz,ˈtrɪvɪəˌlaɪzɪŋ	v. <贬>使显得琐碎[不重要、不难等], 轻视( trivialize的现在分词 )
 trivially	9	'trɪvɪəlɪ	adv. 琐细地; 很一般的; 无能地; 平凡地
 trivialness	10	t'rɪvɪəlnes	n. 琐碎, 平凡
 trivision	10	'traiviʒәn	立体摄影
@@ -10294,8 +10294,8 @@ trochus	10	'trәukәs	n. 圆锥形螺壳
 trocimine	10	'trɔsimain	八氢三甲基苯酰基氮杂环辛四烯
 troclia	10	'trәukliә	扩大节
 troctolite	10	'trɔktә,lait	橄长岩
-trod	10	trɔd	tread的过去式和过去分词
-trodden	9	'trɔdn	tread的过去分词
+trod	4	trɔd	tread的过去式和过去分词	n. 踏, 步态, 梯级, 交尾, 鞋底	vi. 踏, 行走, 交尾	vt. 踩, 踏, 践踏, 跳(舞)
+trodden	4	'trɔdn	tread的过去分词	n. 踏, 步态, 梯级, 交尾, 鞋底	vi. 踏, 行走, 交尾	vt. 踩, 踏, 践踏, 跳(舞)
 trode	10	trәud	<古>tread的过去式
 troegerite	10	'trә:^ә,rait	砷铀矿
 troemelite	10	'trә:me,lait	磷七钙石
@@ -10304,7 +10304,7 @@ trog	10	trɔɡ	n. 令人讨厌的人；举止粗野者	vi. 闲逛
 troglobiotic	10	,trɔ^lәubai'ɔtik	洞居的, 洞生的
 troglobite	10	'trɔ^lә,bait	n. (尤指居于水下无光线洞穴中的)穴居动物,洞生动物
 troglodyte	8	'trɔ^lәdait	n. 史前穴居人, (喻)隐居者, 隐士, 遁世者, 类人猿
-troglodytes	10	ˈtrɔgləˌdaɪts	n. 类人猿( troglodyte的名词复数 ); 隐居者; 穴居者; 极端保守主义者
+troglodytes	8	ˈtrɔgləˌdaɪts	n. 类人猿( troglodyte的名词复数 ); 隐居者; 穴居者; 极端保守主义者
 troglodytical	10	,trɔɡlə'ditikəl	a. troglodyte的变形
 troglophilous	10	,trɔ^lә'filәs	适洞的, 喜洞的
 trogloxenous	10	trɔ'^lɔksәnәs	偶来洞的
@@ -10321,7 +10321,7 @@ trolamine	10	'trәulә,mi:n	三乙醇胺
 trolite	10	'trәulait	一种塑胶绝缘材料
 trolitul	10	'trɔlitul	苯乙烯塑料材料
 troll	6	trɒl	vi. 滚动, 参加轮唱, 曳绳钓鱼	vt. 使转动, 轮唱, 高唱, 用曳绳钓(鱼)	n. 转动, 轮唱, 钓绳
-trolled	10	trəʊl; trɒl	vt. 轮唱, 使转动；放声高唱；拖饵钓鱼	vi. 参加轮唱；宏亮地唱；拖饵钓鱼	n. 轮唱；钓鱼	n. (Troll)人名；(西)特罗利；(德、匈)特罗尔
+trolled	6	trəʊl; trɒl	vt. 轮唱, 使转动；放声高唱；拖饵钓鱼	vi. 参加轮唱；宏亮地唱；拖饵钓鱼	n. 轮唱；钓鱼	n. (Troll)人名；(西)特罗利；(德、匈)特罗尔
 trolleite	10	'trәulait	羟磷铝石
 troller	9	'trəʊlə	轮唱者, 小钓船
 trolley	4	'trɒli	n. 电车, 手推车, 台车	vt. 用手推车运	vi. 乘电车
@@ -10331,22 +10331,22 @@ trolley line	4	ˈtrɔli lain	n. （有轨、无轨）电车路线
 trolley pilot	4		电车司机
 trolley-car	10	ˈtrɔli kɑ:	n. <美>有轨电车，电车
 trolleyman	10	'trɔlimæn	n. 司机, 电车司机, 售票员
-trolleys	10	ˈtrɔliz	n. （两轮或四轮的）手推车( trolley的复数形式 ); 装有脚轮的小台车; 电车
+trolleys	4	ˈtrɔliz	n. （两轮或四轮的）手推车( trolley的复数形式 ); 装有脚轮的小台车; 电车
 trollflower	10	'trәul,flauә	金莲花
 trolliflor	10	'trɔliflɔ:	脱二氢环氧四氢三羟基胡萝卜素
-trolling	8	'trәuliŋ	[计] 垂钓
+trolling	6	'trәuliŋ	[计] 垂钓
 trollixanthin	10	,trɔli'zænθin	金梅草黄素
 trollop	9	'trɒlәp	n. 堕落的女人, 妓女
 trollope	8	'trɔlәp	特罗洛普(姓氏)
-trollops	10	'trɒləp	n. 妓女；堕落的女人
+trollops	9	'trɒləp	n. 妓女；堕落的女人
 trollpoy	10	'trɔlәpi	a. 懒女人(般)的,邋遢的,行为不检的,放荡的
-trolls	10	trəulz	n. 旋转, 轮唱, 钓鱼( troll的名词复数 )
+trolls	6	trəulz	n. 旋转, 轮唱, 钓鱼( troll的名词复数 )
 trolly	10	'trɔli	n. 手推车, 货车
 tromba	10	'trɔmbә	<意>n.[音]小号,小喇叭
 trombiculid	10	trɔm'bikjjlid	a. 恙螨科的
 trombidiid	10	trɒmbi:'dɪɪd	恙螨
 trombone	7	'trɒmbәun	n. 长号	[电] 伸缩喇叭
-trombones	10	trɔmˈbəʊnz	n. 长号, 伸缩喇叭( trombone的复数形式 )
+trombones	7	trɔmˈbəʊnz	n. 长号, 伸缩喇叭( trombone的复数形式 )
 trombonist	8	'trɒmbәunist	n. 长号手
 tromexan	10	trә'meksәn	二吡喃乙酸乙酯
 trommel	9	'trɒml	n. 滚筒筛	[机] 圆筒筛
@@ -10377,7 +10377,7 @@ troop up	2		集合
 troop withdrawal	3		撤军
 troop-carrier	10	tru:p ˈkæriə	运兵飞机
 trooper	5	'tru:pә	n. 骑兵, 骑警, 伞兵
-troopers	10	ˈtru:pəz	n. （低军衔的）骑兵( trooper的复数形式 ); 骑警; 骑兵的马; <美>州警官
+troopers	5	ˈtru:pəz	n. （低军衔的）骑兵( trooper的复数形式 ); 骑警; 骑兵的马; <美>州警官
 troopership	10	'tru:pәʃip	运兵船, 军队运输船
 troopie	10	'tru:pi	n. <口>列兵,士兵(津巴布韦和南非没有军衔的军人)
 troopship	9		n. 部队运输船
@@ -10395,7 +10395,7 @@ trophic	8	'trɒfik	a. 营养的, 有关营养的	[医] 营养的
 trophicardyl	10	,trɔfi'kɑ:dil	次黄苷
 trophicity	10	trәu'fisiti	营养机能
 trophied	10	'trәufid	a. 用战利品装饰的
-trophies	10	ˈtrəufiz	n. （为竞赛获胜者颁发的）奖品( trophy的名词复数 ); 奖杯; （尤指狩猎或战争中获得的）纪念品; （用于比赛或赛跑名
+trophies	4	ˈtrəufiz	n. （为竞赛获胜者颁发的）奖品( trophy的名词复数 ); 奖杯; （尤指狩猎或战争中获得的）纪念品; （用于比赛或赛跑名
 trophism	10	'trɔfizm	营养作用, 营养性
 trophobia	10	trәu'fәubjә	食遗共生
 trophobiosis	10	,trɔfәubai'әusis	取食共生, 营养共生
@@ -10479,67 +10479,67 @@ trothless	10	'trәjθlis, 'trɔ:-, 'trɔ-	a. <古>不忠诚的,不忠实的, 背
 trothplight	10	'trәjθplait, 'trɔ:θ-, 'trɔθ-	<古>n.(尤指婚姻的)誓约, 订婚
 trothplighted	10	'trəʊθplaɪt	[古语]	n. 订婚	a. 订了婚的
 trotline	9	'trɒtlain	n. 曳钓绳
-trots	10	trɔts	n. 小跑, 急走( trot的名词复数 ); 匆匆忙忙地走	v. 小跑, 急走( trot的过去式 ); 匆匆忙忙地走
+trots	5	trɔts	n. 小跑, 急走( trot的名词复数 ); 匆匆忙忙地走	v. 小跑, 急走( trot的过去式 ); 匆匆忙忙地走
 trotsky	7	'trɔtski	n. 托洛茨基（前苏联托洛茨基集团领袖, 后被开除出党）
 trotskyist	9	'trɔtskiist	n. 托洛斯基分子, 托派分子
 trotskyite	9	'trɒtskɪaɪt	n. 托洛茨基分子, 托派分子
 trott	9		特罗特（人名）
-trotted	10	trɔtid	v. 小跑, 急走( trot的过去分词 ); 匆匆忙忙地走
+trotted	5	trɔtid	v. 小跑, 急走( trot的过去分词 ); 匆匆忙忙地走
 trotter	8	'trɔtә	n. 小跑步的马, 快步走的人, 猪脚, (谑)脚
-trotters	10	ˈtrɔtəz	n. 快跑的马( trotter的复数形式 )
+trotters	8	ˈtrɔtəz	n. 快跑的马( trotter的复数形式 )	n. 小跑步的马, 快步走的人, 猪脚, (谑)脚
 trottie	10	'trɔti	婴儿
-trotting	9	trɔtɪŋ	v. 小跑, 急走( trot的现在分词 ); 匆匆忙忙地走
+trotting	5	trɔtɪŋ	v. 小跑, 急走( trot的现在分词 ); 匆匆忙忙地走
 trottoir	10	'trɔtwɑ:	n. <法>人行道
 trotty	10	'trɔti	a. 快步的,疾走的,小跑的, 活泼的,轻快的
 trou	10	trau	(=trousers)[美俚]裤子
 troubadour	8	'tru:bә.duә	n. 行吟诗人
-troubadours	10	ˈtru:bəduəz	n. 行吟诗人, 民谣歌手( troubadour的复数形式 )
+troubadours	8	ˈtru:bəduəz	n. 行吟诗人, 民谣歌手( troubadour的复数形式 )
 trouble	1	'trʌbl	n. 烦恼, 麻烦, 困难, 动乱, 故障	vt. 困扰, 麻烦, 使烦恼, 折磨	vi. 烦恼, 费心
 trouble about	1		为…费事
 trouble oneself about	5		为…担心,费事
 trouble-plagued	10	t'rʌblpl'eɪɡd	adj. 麻烦缠身的
 trouble-shooting	10	t'rʌblʃ'u:tɪŋ	故障探测
 trouble-spot	10	t'rʌblsp'ɒt	易出故障处
-troubled	4	'trʌbld	a. 烦恼的, 混乱的, 不安的
+troubled	1	'trʌbld	a. 烦恼的, 混乱的, 不安的
 troublemaker	6	'trʌbl.meikә	n. 惹麻烦的人
-troublemakers	10	ˈtrʌbəlˌmeɪkəz	n. 惹是生非者, 捣乱者( troublemaker的复数形式 )
+troublemakers	6	ˈtrʌbəlˌmeɪkəz	n. 惹是生非者, 捣乱者( troublemaker的复数形式 )
 troublemaking	10	t'rʌblmeɪkɪŋ	n. 捣乱的行为
 troubleproof	10	'trʌblpru:f	a. 不生故障的, 无故障的
-troubles	10	ˈtrʌblz	n. 麻烦( trouble的名词复数 ); 困难; 困境; 动乱	v. 费神, 费心( trouble的第三人称单数 ); 使烦恼, 使忧虑
+troubles	1	ˈtrʌblz	n. 麻烦( trouble的名词复数 ); 困难; 困境; 动乱	v. 费神, 费心( trouble的第三人称单数 ); 使烦恼, 使忧虑
 troubleshoot	7		[电] 障碍修理
 troubleshooter	8	'trʌb(ә)lʃu:tә(r)	n. 故障检修工, 解决麻烦的能手	[法] 解决纠纷者, 调解人, 解决麻烦问题的能手
-troubleshooters	10	ˈtrʌb(ə)lʃu:təz	n. 纷争解决者, 调解纷争专家( troubleshooter的复数形式 )
-troubleshooting	9	'trʌbl.ʃu:tiŋ	n. 发现并修理故障, 解决纷争
+troubleshooters	8	ˈtrʌb(ə)lʃu:təz	n. 纷争解决者, 调解纷争专家( troubleshooter的复数形式 )
+troubleshooting	7	'trʌbl.ʃu:tiŋ	n. 发现并修理故障, 解决纷争
 troublesome	5	'trʌblsәm	a. 麻烦的, 令人讨厌的
 troublesomely	10	ˊtrәblsәmli	adv. 令人心烦地
 troublesomeness	10	'trʌbəlsəm,nis	a. 易出故障的
-troubling	5		n. 浊度；浑浊度
+troubling	1		n. 浊度；浑浊度
 troublingly	9		adv. trouble的变形
 troublous	10	'trʌblәs	a. 暴风雨般的, 棘手的, 动荡不安的
 trough	5	trɒ:f	n. 槽, 水槽, 饲料槽	[化] 料槽
-troughs	10	trɔ:fs	n. 低谷( trough的复数形式 ); 波谷; （喂动物的）食槽; 檐槽
+troughs	5	trɔ:fs	n. 低谷( trough的复数形式 ); 波谷; （喂动物的）食槽; 檐槽
 trounce	7	trauns	vt. 痛打, 严惩
-trounced	10	traʊnst	v. 使大败( trounce的过去式和过去分词 ); 痛打; 呵斥; 责骂
-trounces	10	traʊnsiz	v. 使大败( trounce的第三人称单数 ); 痛打; 呵斥; 责骂
-trouncing	9	traʊnsɪŋ	v. 使大败( trounce的现在分词 ); 痛打; 呵斥; 责骂
+trounced	7	traʊnst	v. 使大败( trounce的过去式和过去分词 ); 痛打; 呵斥; 责骂
+trounces	7	traʊnsiz	v. 使大败( trounce的第三人称单数 ); 痛打; 呵斥; 责骂
+trouncing	7	traʊnsɪŋ	v. 使大败( trounce的现在分词 ); 痛打; 呵斥; 责骂
 troupe	6	tru:p	n. 团, 班, 一伙	vi. 巡回演出
 trouper	8	'tru:pә	n. 剧团的团员, 有经验的演员, 老演员
-troupers	10	ˈtru:pəz	n. 演员, 戏团演员, 老练演员( trouper的复数形式 )
-troupes	10	tru:ps	n. 剧团, 艺术团体( troupe的复数形式 )
+troupers	8	ˈtru:pəz	n. 演员, 戏团演员, 老练演员( trouper的复数形式 )
+troupes	6	tru:ps	n. 剧团, 艺术团体( troupe的复数形式 )
 trouse	10	trajz	[复]n.<英>(爱尔兰人穿的)紧身格子呢裤
 trouser	10	'trauzә	a. 裤子的
 trousered	9	'trauzәd	a. 穿着裤子的
 trousering	10	'trauzәriŋ	n. 裤料
 trousers	3	'trauzәz	pl. 裤子, 长裤
 trousseau	8	'tru:sәu	n. 嫁妆
-trousseaus	10	'truːsəʊ	n. 嫁妆, 妆奁	n. (Trousseau)人名；(法)特鲁索
+trousseaus	8	'truːsəʊ	n. 嫁妆, 妆奁	n. (Trousseau)人名；(法)特鲁索
 trousseaux	10	ˈtru:səʊz	n. 妆奁, 嫁妆; 嫁装, 嫁妆( trousseau的复数形式 )
 trout	4	traut	n. 鲑鱼
 trout-perch	10	traʊt pə:tʃ	鲑鲈
 troutlet	10	'trautlit	n. 小鲑鱼
 troutling	10	'trajtliŋ	n. 小鳟鱼
 troutperch	10	'trautpә:tʃ	n. 鲈鲑
-trouts	10	traʊts	n. 鳟鱼( trout的复数形式 )
+trouts	4	traʊts	n. 鳟鱼( trout的复数形式 )	n. 鲑鱼
 trouty	10	'trajti	a. 有许多鲑鱼的, 有许多鳟鱼的
 trouvaille	10	'tru:vail	<法>n.意外收获, 横财[字面意义：find]
 trouvere	10	t'ru:vr	n. 叙事诗人
@@ -10551,9 +10551,9 @@ trowal	10	trә'wɔl	高空暖舌
 trowbridge	9	'trәjbridʒ	特罗布里奇[英国英格兰南部城镇](威尔特郡首府)
 trowel	7	'trauәl	n. 泥铲, 泥刀	vt. 用泥铲涂
 troweler	10	'traʊəl	n. 【建筑业】(抹灰用的)抹子, 镘子；(砌砖用的)泥刀；(园艺用的)小泥铲；移植铲	vt. 用抹子(或镘子)涂抹(或修平、拌和等)(灰浆)；用小泥铲挖
-trowelling	10	tra'ʊəllɪŋ	抹平, 镘平
+trowelling	7	tra'ʊəllɪŋ	抹平, 镘平
 trowelman	10	'trajәlmәn	n. 使用镘刀的工人,泥工
-trowels	10	ˈtraʊəlz	n. 泥刀, 抹子( trowel的名词复数 ); 小铲子
+trowels	7	ˈtraʊəlz	n. 泥刀, 抹子( trowel的名词复数 ); 小铲子
 trowlesworthite	10	,trәulis'wә:θait	萤电花岗岩
 trowman	10	'trәumәn	渔船船主
 trox	10	trɔks	谷象虫
@@ -10563,18 +10563,18 @@ trt	10	'ti:'ɑ:rt'i:	abbr. heat treated 热处理的
 truancy	7	'tru:әnsi	n. 玩忽职守, 旷课	[法] 旷学, 旷职, 玩忽职守
 truant	7	'tru:әnt	n. 懒惰的人, 玩忽职守者, 旷课者	a. 偷懒的, 旷课的, 游荡的	vi. 偷懒, 旷课
 truantry	10	'tru:әntri	n. 逃避
-truants	10	ˈtru:ənts	n. 旷课的小学生( truant的复数形式 ); 逃学生; 逃避责任者; <旧>懒散的人
+truants	7	ˈtru:ənts	n. 旷课的小学生( truant的复数形式 ); 逃学生; 逃避责任者; <旧>懒散的人
 trub	10	t'rʌb	冷却残渣; 含煤页岩
 truce	5	tru:s	n. 停战, 休战	vi. 停战, 休止	vt. 以休战结束
 truceless	10	t'ru:sles	a. 战乱永无止尽的
-truces	10	tru:siz	n. 休战( truce的复数形式 ); 停战（协定）; 停止争辩（的协议）; 中止
+truces	5	tru:siz	n. 休战( truce的复数形式 ); 停战（协定）; 停止争辩（的协议）; 中止
 trucial	10	'tru:sjәl,-ʃәl	a. 暂停的, 休战的
 truck	2	trʌk	n. 卡车, 货车, 对...进行交易, 来往, 实物工资, (供应市场的)蔬菜, 废物, 废话	vt. 对...进行交易, 交往, 以卡车运输	vi. 驾驶卡车, 以物易物
 truck bed	2		车箱
 truck driver	2	trʌk ˈdraivə	卡车司机
 truck farm	2		商品蔬菜农场
 truck farmer	2	trʌk ˈfɑ:mə	n. <美>为供应市场需要而植蔬菜的农民
-truck farming	3	trʌk ˈfɑ:miŋ	庭院经济, 商品蔬菜栽培
+truck farming	2	trʌk ˈfɑ:miŋ	庭院经济, 商品蔬菜栽培
 truck garden	2		蔬菜农场
 truck jockey	4		卡车司机
 truck stop	2	trʌk stɔp	n. <美>公路边的廉价餐馆
@@ -10583,9 +10583,9 @@ truck-trailer	10	t'rʌktr'eɪlər	挂车
 truckage	10	'trʌkidʒ	n. 卡车搬运, 货车运费	[经] 货车运输, 货车运货费, 货车租费
 truckdriver	10	'trʌk,draivә(r)	n. <美>运货汽车(或载重汽车)司机
 trucker	6	'trʌkә(r)	n. 卡车驾驶员, 从事货车运输业者, 以物易物者, 小贩
-truckers	10	ˈtrʌkəz	n. 卡车司机( trucker的复数形式 )
+truckers	6	ˈtrʌkəz	n. 卡车司机( trucker的复数形式 )	n. 卡车驾驶员, 从事货车运输业者, 以物易物者, 小贩
 truckie	10	'trʌki	n. <澳新口> = truckdriver
-trucking	7	'trʌkiŋ	n. 货车运输业；货车运输；以货易货
+trucking	2	'trʌkiŋ	n. 货车运输业；货车运输；以货易货
 truckle	10	'trʌkl	n. 小轮, 滑轮	vi. 屈从, 讨好
 truckled	10	ˈtrʌkld	v. 靠小脚轮移动( truckle的过去式和过去分词 ); 屈从; 讨好; 用小脚轮使移动
 truckles	10	ˈtrʌklz	v. 靠小脚轮移动( truckle的第三人称单数 ); 屈从; 讨好; 用小脚轮使移动
@@ -10593,7 +10593,7 @@ truckline	10	'trʌklain	n. 汽车货运线
 truckling	10	ˈtrʌklɪŋ	v. 靠小脚轮移动( truckle的现在分词 ); 屈从; 讨好; 用小脚轮使移动
 trucklingly	10	ˊtrʌkliŋli	adv. 谄媚的,婢奴似地
 truckload	7	'trʌklәjd	n. 货车荷载, 最低起运量
-truckloads	10	ˈtrʌkləudz	n. 一货车的容量( truckload的复数形式 )
+truckloads	7	ˈtrʌkləudz	n. 一货车的容量( truckload的复数形式 )
 truckman	10	'trʌkmәn	n. 卡车司机, 云梯消防车队队员
 truckmaster	10	'trʌk,mɑ:stә(r);-,mæs-	n. ( 美洲早期移民中主管与印第安人贸易的)商务官
 truckway	10	'trʌkwei	n. 运货汽车道
@@ -10603,7 +10603,7 @@ truculently	9		粗暴的（truculent的副词形式）
 trudge	5	trʌdʒ	n. 沉重的步伐, 长途跋涉	vi. 步履艰难地走, 蹒跚地走	vt. 跋涉
 trudgen	10	'trʌdʒәn	n. 特拉金式泳法
 trudger	10	t'rʌdʒər	跋涉[步行]者
-trudges	10	trʌdʒz	n. 跋涉, 长途疲劳的步行( trudge的名词复数 )
+trudges	5	trʌdʒz	n. 跋涉, 长途疲劳的步行( trudge的名词复数 )
 trudgill	9		特鲁吉尔（人名）
 trudy	9	'tru:di	n. 特鲁迪（女子名, Gertrude的昵称）
 true	1	tru:	a. 真实的, 正确的, 忠诚的, 可靠的, 纯粹的, 正式的	n. 真实, 准确	adv. 真实地, 准确地
@@ -10635,7 +10635,7 @@ trueman	8		特鲁曼（男子名）
 truename	10	ˊtruːneim	n. DOS命令:显示正确的驱动器符和驱动器上的子目录路径名,以及由ASSIGN,JOIN和SUBST命
 trueness	10	'tru:nis	n. 真, 真实, 纯真
 truepenny	10	'tru:,peni	n. 老实可靠的人
-truer	10	'tru:ә	a. 真的；确实的
+truer	1	'tru:ә	a. 真的；确实的
 truetype	8		n. 微软和苹果公司共同研制的字型标准
 truf	10	t'rʌf	abbr. transferrable underwriting facility 可移动式包销措施
 truff	10	trʌf	鳟鱼, 鲑鱼
@@ -10644,13 +10644,13 @@ truffinellae	10	,trʌfi'neli:	块菌子囊孢子
 truffite	10	'tru:fait	丝褐煤团块
 truffle	6	'trʌfl	n. 块菌
 truffled	9	'trʌfld,'tru:-	a. 用块菌烹调的,用块菌填馅的
-truffles	10	t'rʌflz	n. 块菌, 松露( truffle的复数形式 )
+truffles	6	t'rʌflz	n. 块菌, 松露( truffle的复数形式 )
 trufophobous	10	trʌfә'fәubәs	嫌块菌的
 trug	10	trʌg	n. 木条筐
 trugs	10	trʌɡz	n. 长方形浅底木条编制的粗篮( trug的复数形式 )
-truing	10	'tru:iŋ	n. 校准；修整；整形
+truing	1	'tru:iŋ	n. 校准；修整；整形
 truism	7	'tru:izm	n. 自明之理, 众所周知, 老生常谈	[法] 老生常谈, 陈词滥调
-truisms	10	ˈtru:ˌɪzəmz	n. 自明之理, 老生常谈( truism的复数形式 )
+truisms	7	ˈtru:ˌɪzəmz	n. 自明之理, 老生常谈( truism的复数形式 )
 truistic	10	'tru:istik	无人置疑的, 平凡的
 trujillo	9	tru:'hi:əu; -'hi:jɔ:	n. 特鲁希略（秘鲁港市）
 trull	10	trʌl	n. 娼妓
@@ -10660,39 +10660,39 @@ truman	6	'tru:mәn	n. 杜鲁门（男子名）
 trumbone	10	'trʌmbәun	[音]长号
 trumeau	10	trj'mәj, tru:-	n. (二窗或二门间的)间壁或间柱
 trump	6	trʌmp	n. 王牌, 法宝, 喇叭	vt. 打出王牌赢, 胜过	vi. 出王牌, 吹喇叭
-trumped	10	trʌmpt	v. （牌戏）出王牌赢（一牌或一墩）( trump的过去分词 ); <古><诗>吹号公告
+trumped	6	trʌmpt	v. （牌戏）出王牌赢（一牌或一墩）( trump的过去分词 ); <古><诗>吹号公告
 trumped-up	10	'trʌmpt'ʌp	a. 捏造的, 伪造的	[法] 捏造的
 trumper	8		n. (Trumper)人名；(法)特兰佩
 trumpery	8	'trʌmpәri	n. 华而不实的东西, 中看不中用的东西, 废物, 废话	a. 虚有其表的, 浅薄的, 无用的
 trumpet	5	'trʌmpit	n. 喇叭, 小号, 喇叭声	vi. 吹喇叭	vt. 用喇叭吹出, 吹嘘
 trumpeted	9		vt. 大声说出或宣告（trumpet的过去式与过去分词形式）
 trumpeter	7	'trʌmpitә	n. 小号吹奏者, 号兵, 吹鼓手
-trumpeters	10	ˈtrʌmpitəz	n. 号手, 号兵, 小号吹奏者( trumpeter的复数形式 )
+trumpeters	7	ˈtrʌmpitəz	n. 号手, 号兵, 小号吹奏者( trumpeter的复数形式 )
 trumpeting	9		vt. 大声说出或宣告（trumpet的现在分词形式）
-trumpets	10	ˈtrʌmpits	n. 喇叭( trumpet的名词复数 ); 小号; 喇叭形物; （尤指）绽开的水仙花
+trumpets	5	ˈtrʌmpits	n. 喇叭( trumpet的名词复数 ); 小号; 喇叭形物; （尤指）绽开的水仙花
 trumpetvine	10	'trʌmpit,vain	美国凌霄花
-trumping	10	trʌmpɪŋ	v. （牌戏）出王牌赢（一牌或一墩）( trump的现在分词 ); <古><诗>吹号公告
+trumping	6	trʌmpɪŋ	v. （牌戏）出王牌赢（一牌或一墩）( trump的现在分词 ); <古><诗>吹号公告
 trumpington	9		n. (Trumpington)人名；(英)特兰平顿
-trumps	10	trʌmps	abbr. trumpets 喇叭; 小号; 喇叭形状的东西; 喇叭筒	v. （牌戏）出王牌赢（一牌或一墩）( trump的过去式 ); <古><诗>吹号公告, 吹号庆祝; <古><诗>吹喇叭; 捏造
+trumps	6	trʌmps	abbr. trumpets 喇叭; 小号; 喇叭形状的东西; 喇叭筒	v. （牌戏）出王牌赢（一牌或一墩）( trump的过去式 ); <古><诗>吹号公告, 吹号庆祝; <古><诗>吹喇叭; 捏造
 truncal	10	'trʌŋkl	a. 树干的, 躯干的	[医] 躯干的, 干的
 truncate	7	'trʌŋkeit	vt. 切去头端, 缩短, 截棱, 使成平面	a. 切去了头的, 缩短了的
 truncated	7	'trʌŋkeitid	a. 切短的, 缩短了的, 截短的, 削去尖角的	[计] 截去的
-truncates	10	ˈtrʌŋˌkeɪts	v. 截面的( truncate的第三人称单数 ); 截头的; 缩短了的; 截去顶端或末端
-truncating	10	ˈtrʌŋˌkeɪtɪŋ	v. 截面的( truncate的现在分词 ); 截头的; 缩短了的; 截去顶端或末端
+truncates	7	ˈtrʌŋˌkeɪts	v. 截面的( truncate的第三人称单数 ); 截头的; 缩短了的; 截去顶端或末端
+truncating	7	ˈtrʌŋˌkeɪtɪŋ	v. 截面的( truncate的现在分词 ); 截头的; 缩短了的; 截去顶端或末端
 truncation	9	trʌŋ'keiʃәn	n. 切掉顶端, 截头, 截短	[计] 截断; 截除
 truncature	10	'trʌŋkә,tʃә	截断[短]
 trunch	10	t'rʌntʃ	abbr. truncheon （粗短的）棍子; 警棍; 权杖; 职杖
 truncheon	7	'trʌntʃәn	n. 警棍, 权杖, 职杖	vt. 用警棍打
 truncheoned	10	'trʌn(t)ʃ(ə)n	n. 警棍；棍子；权杖	vt. 用警棍打
-truncheons	10	ˈtrʌntʃənz	n. 警棍( truncheon的复数形式 ); （粗短的）棍子; 官杖; <旧>树干
+truncheons	7	ˈtrʌntʃənz	n. 警棍( truncheon的复数形式 ); （粗短的）棍子; 官杖; <旧>树干
 truncicole	10	'trʌnsikәul	干上生的
 trunciflory	10	'trʌnsiflɔ:ri	干花现象
 truncus	10	'trʌŋkәs	躯干, 干
 trundle	6	'trʌndl	n. 小车轮, 脚轮, 滚动	vi. 滚动, 移动, 投球	vt. 使滚动, 使移转
 trundle-tail	10	ˈtrʌndl teil	摇尾狗
-trundled	10	ˈtrʌndld	v. （使）沉重地滚动, （使）移动( trundle的过去式和过去分词 ); 旋转; （车辆）载（人）运送
-trundles	10	ˈtrʌndlz	v. （使）沉重地滚动, （使）移动( trundle的第三人称单数 ); 旋转; （车辆）载（人）运送
-trundling	10	ˈtrʌndlɪŋ	v. （使）沉重地滚动, （使）移动( trundle的现在分词 ); 旋转; （车辆）载（人）运送, （以车辆）运送; 慢步走
+trundled	6	ˈtrʌndld	v. （使）沉重地滚动, （使）移动( trundle的过去式和过去分词 ); 旋转; （车辆）载（人）运送
+trundles	6	ˈtrʌndlz	v. （使）沉重地滚动, （使）移动( trundle的第三人称单数 ); 旋转; （车辆）载（人）运送
+trundling	6	ˈtrʌndlɪŋ	v. （使）沉重地滚动, （使）移动( trundle的现在分词 ); 旋转; （车辆）载（人）运送, （以车辆）运送; 慢步走
 trunk	3	trʌŋk	n. 树干, 干线, 躯干, 主干, 象鼻, 箱子	vt. 把...放入旅行箱内	a. 树干的, 躯干的, 干线的, 箱形的	[计] 中继线; 母线
 trunk hose	4	trʌŋk həuz	n. 宽松短罩裤; 大脚短裤
 trunk lid	4	trʌŋk lid	后车箱盖
@@ -10702,8 +10702,8 @@ trunk-nail	10	'trʌŋkneil	n. 饰钉
 trunked	10	trʌŋkt	削去头[顶]的
 trunkfish	10	'trʌŋkfiʃ	n. 热带产的一种硬鳞鱼
 trunkful	9	'trʌŋkfjl	n. 一满箱, 许多
-trunkfuls	10	'trʌŋkfʊl	n. 许多；一满箱
-trunking	10	'trʌŋkiŋ	[信]中继
+trunkfuls	9	'trʌŋkfʊl	n. 许多；一满箱
+trunking	3	'trʌŋkiŋ	[信]中继
 trunkless	10	'trʌŋklis	a. 没有树干的, 无躯干的
 trunkload	10	t'rʌŋkləʊd	一箱之量
 trunkmaker	10	'trʌŋk.meikә	n. 制皮箱的人
@@ -10712,9 +10712,9 @@ trunnion	9	'trʌnjәn	n. 炮耳, 枢轴, 耳轴	[化] 枢轴
 truno	10	'trunәu	[澳]一种小艇
 truro	7		n. (Truro)人名；(英)特鲁罗	特鲁罗
 truss	7	trʌs	vt. 捆绑	n. 捆, 束
-trussed	9	trʌst	v. 捆绑( truss的过去式和过去分词 )
-trusses	10	trʌsiz	n. （干草的）一捆, 一束, 构架( truss的名词复数 )	v. 捆绑( truss的第三人称单数 )
-trussing	10	t'rʌsɪŋ	v. 捆绑( truss的现在分词 )
+trussed	7	trʌst	v. 捆绑( truss的过去式和过去分词 )	vt. 捆绑	n. 捆, 束
+trusses	7	trʌsiz	n. （干草的）一捆, 一束, 构架( truss的名词复数 )	v. 捆绑( truss的第三人称单数 )
+trussing	7	t'rʌsɪŋ	v. 捆绑( truss的现在分词 )	vt. 捆绑	n. 捆, 束
 trust	2	trʌst	n. 信任, 信赖, 相信, 受托, 职责, 信心, 托拉斯	a. 信托的, 托拉斯的	vt. 信赖, 信任, 相信, 盼望, 赊卖给	vi. 相信, 信赖, 依靠
 trust for	2		给
 trust fund	2	trʌst fʌnd	n. 信托基金; 托管基金
@@ -10723,9 +10723,9 @@ trust to	2		信赖,依靠…
 trust with	2		委托, 托付, 存放
 trustable	10	t'rʌsteɪbl	a. 可靠的; 可信赖的
 trustbuster	10	'trʌstbʌstә	n. 要求解散托拉斯的人
-trusted	5		a. 可信的；受信任的
+trusted	2		a. 可信的；受信任的
 trustee	3	.trʌs'ti:	n. 受托人, 理事	[计] 委托者
-trustees	10	trʌsˈti:z	n. 受托人( trustee的复数形式 ); 信托公司; （公司、学院）理事; （慈善事业或其他机构的）受托人
+trustees	3	trʌsˈti:z	n. 受托人( trustee的复数形式 ); 信托公司; （公司、学院）理事; （慈善事业或其他机构的）受托人
 trusteeship	8	trʌs'ti:ʃip	n. 托管制度, 托管人职责
 truster	10	'trʌstə	信托人
 trustful	9	'trʌstful	a. 轻信的, 容易相信的
@@ -10735,11 +10735,11 @@ trustier	10	ˈtrʌstiə	a. 可信赖( trusty的比较级 )
 trustify	10	'trʌstifai	v. (使)组成托拉斯
 trustily	10	'trʌstili	adv. 可信任地, 忠实地, 诚实地
 trustiness	10	'trʌstinis	n. 可信任, 忠实, 诚实
-trusting	6	'trʌstiŋ	a. 轻信的, 信任他人的, 深信不疑的
+trusting	2	'trʌstiŋ	a. 轻信的, 信任他人的, 深信不疑的
 trustingly	9	'trʌstɪŋlɪ	adv. 相信地, 信赖地
 trustless	10	'trʌstlis	a. 不可靠的	[法] 不可信任的:不可靠的, 不信任的, 怀疑的
 trustor	10	'trʌstә	设立信托资 产人, 委托人
-trusts	10	trʌsts	n. 信任( trust的名词复数 ); 信托; 照管; 受托基金机构	v. 相信, 信任( trust的第三人称单数 ); 认为可靠; 想; 希望
+trusts	2	trʌsts	n. 信任( trust的名词复数 ); 信托; 照管; 受托基金机构	v. 相信, 信任( trust的第三人称单数 ); 认为可靠; 想; 希望
 trustworthily	10	'trʌst.wә:ðili	adv. 可信赖地, 确实性地
 trustworthiness	7	'trʌst.wә:ðinis	n. 可信赖, 确实性
 trustworthy	6	'trʌst.wә:ði	a. 可信赖的	[法] 可信任的, 可靠的, 可信赖的
@@ -10761,7 +10761,7 @@ truvat	10	'tru:vәt	割绒刀
 trw	9		abbr. 天合汽车集团；汤姆森拉莫伍尔德里奇（美国汽车零件公司）（Thompson Ramo Wooldrige Inc）
 try	1	trai	n. 尝试, 试验, 审理, 审判	vt. 试, 尝试, 试验, 考验, 审问, 提炼	vi. 尝试, 试图
 try back	1		重新回到
-try doing	4		尝试(做), 试着(做)
+try doing	1		尝试(做), 试着(做)
 try for	1		争取, 谋求
 try hard	1	trai hɑrd	努力; 黾勉
 try it on	1		大胆无礼,唐突鲁莽
@@ -10772,11 +10772,11 @@ try to	1		试图/努力(做)...
 try up	1		校准, 为...最后加工
 try-out	10	t'raɪ'aʊt	n. 试验, 试演
 try-pot	10	'traipɔt	n. 鲸油提炼锅
-trying	7	'traiiŋ	a. 难受的, 难堪的	[法] 裁决, 审判, 审理; 使人痛苦的, 难堪的, 难处的
+trying	1	'traiiŋ	a. 难受的, 难堪的	[法] 裁决, 审判, 审理; 使人痛苦的, 难堪的, 难处的
 tryoff	10	'trai,ɔf	验箱
 tryon	9		n. 泰伦（姓氏）
 tryout	7	'traiaut	n. 试验, 试用, 选拔赛
-tryouts	10	ˈtraɪˌaʊts	n. 试验( tryout的复数形式 ); 试用; 选拔赛; 试演
+tryouts	7	ˈtraɪˌaʊts	n. 试验( tryout的复数形式 ); 试用; 选拔赛; 试演
 trypacidin	10	'traipә,saidin	杀锥曲菌素
 trypanblau	10	'tripәnblau	[德]台盼蓝, 锥虫蓝
 trypanid	10	'tripәnid	(=trypanide)锥虫病疹
@@ -10806,7 +10806,7 @@ tryptose	10	'triptәus	胰蛋白
 tryptosol	10	'triptә,sɔ:l	色氨醇
 trysail	10	'traiseil	n. 斜桁纵帆
 tryst	7	trist	n. 约会, 幽会	v. 约会
-trysts	10	trɪsts	n. <古>约会, 幽会( tryst的复数形式 ); 幽会地点
+trysts	7	trɪsts	n. <古>约会, 幽会( tryst的复数形式 ); 幽会地点
 tryworks	10	'trai,wә:ks	n. 提炼鲸油的设备
 ]=])
 B("ts", [=[
@@ -10823,7 +10823,7 @@ tsarina	9	zɑ:'rinә	n. 沙皇皇后, 女沙皇
 tsarism	10	'zɑ:rizәm, 'tsɑ:-	n. 沙皇制, 专制统治
 tsarist	7	'zɑ:rist, 'tsɑ:-	a. 沙皇的, 沙皇式的, 专制的, 沙皇时代的, 沙皇派的, 拥护沙皇制度的	n. 沙皇的支持者, 沙皇制度的支持者
 tsaritsa	10	za'ri:tsə	n. = czarina
-tsars	10	zɑ:z	n. 俄国沙皇( tsar的复数形式 ); 专制独裁者
+tsars	5	zɑ:z	n. 俄国沙皇( tsar的复数形式 ); 专制独裁者
 tsb	7		abbr. 信托储蓄银行（Trustee Savings Bank）
 tschermigite	10	'tʃɑ:mi,^ait	铵明矾
 tschernichewite	10	,tʃә:ni'tʃewait	似碱锰闪石
@@ -10873,13 +10873,13 @@ tub wheel	4		鼓形转轮
 tub-thumping	10	'tʌb,θʌmpiŋ	a. 讲话慷慨激昂的, 大肆宣扬的	n. 慷慨激昂的演说, 大肆宣扬
 tuba	7	'tju:bә	n. 大号	[医] 管
 tubal	8	'tju:bl	a. 管的, 输卵管的	[医] 管的
-tubas	10	ˈtju:bəz	n. （乐器）大号( tuba的复数形式 )
+tubas	7	ˈtju:bəz	n. （乐器）大号( tuba的复数形式 )	n. 大号	[医] 管
 tubbable	10	'tʌbәbl	可放在桶里洗的, 可放入桶中的, 可沐浴的
-tubbed	10	tʌb	n. 浴盆；桶	vt. 把…装入桶；为…洗盆浴	vi. 洗盆浴；（衣服等）被放在桶里洗
+tubbed	4	tʌb	n. 浴盆；桶	vt. 把…装入桶；为…洗盆浴	vi. 洗盆浴；（衣服等）被放在桶里洗
 tubber	10	'tʌbә	桶匠, 沐浴者
-tubbier	10	ˈtʌbiə	a. 桶状的( tubby的比较级 )
+tubbier	8	ˈtʌbiə	a. 桶状的( tubby的比较级 )	a. 桶状的, 肥胖的, 发钝音的
 tubbiness	10	'tʌbinis	n. 桶状, 粗短, 钝音
-tubbing	10	'tʌbiŋ	n. 桶的制造, 盆的制造, 制桶的材料, 制盆的材料
+tubbing	4	'tʌbiŋ	n. 桶的制造, 盆的制造, 制桶的材料, 制盆的材料
 tubbish	10	'tʌbiʃ	a. 桶状的, 肥胖的
 tubbs	9		n. (Tubbs)人名；(英、南非)塔布斯
 tubby	8	'tʌbi	a. 桶状的, 肥胖的, 发钝音的
@@ -10929,18 +10929,18 @@ tuberin	10	'tju:bәrin	马铃薯球蛋白
 tuberization	10	,tju:bәri'zeiʃәn	块茎形成, 生块茎
 tuberoid	10	'tju:bәrɔid	(菌核座)块茎形的
 tuberose	9	'tju:bәrәus	n. 晚香玉	[医] 有结节的, 结节状的, 隆凸的; 有块茎的, 块茎状的
-tuberosities	10	,tjuːbə'rɒsətɪ	n. 结节；有块茎；块茎状物
+tuberosities	9	,tjuːbə'rɒsətɪ	n. 结节；有块茎；块茎状物
 tuberosity	9	.tju:bә'rɒsiti	n. 块茎性, 结节	[医] 粗隆
 tuberous	9	'tju:bәrәs	a. 有块茎的, 块茎状的, 有结节的	[医] 有结节的, 结节状的, 隆凸的; 有块茎的, 块茎状的
-tubers	10	t'ju:bəz	n. （植物的）块茎（如马铃薯等）( tuber的复数形式 ); <解>结节; 隆起; 肿胀
+tubers	7	t'ju:bəz	n. （植物的）块茎（如马铃薯等）( tuber的复数形式 ); <解>结节; 隆起; 肿胀
 tubeworm	10	'tu:b,wə:m	n. 多毛虫
 tubful	10	'tʌbfjl	n. 一桶的容量
 tubfuls	10	'tʌbfʊl	n. 一桶的容量；一满桶
 tubicorn	10	'tju:bikɔ:n	a. (牛、羊等)有空角的,有洞角的
 tubiform	10	'tju:bifɔ:m	a. 管状的
-tubing	6	'tju:biŋ	n. 管料, 管道系统, 管状组织	[化] 管工; 管材; 管线; 管道; 管道系统; 铺设管道
+tubing	3	'tju:biŋ	n. 管料, 管道系统, 管状组织	[化] 管工; 管材; 管线; 管道; 管道系统; 铺设管道
 tuboid	10	'tju:bɔid	a. 似管的,管状的
-tubs	10	tʌbz	n. 盆( tub的复数形式 ); 浴盆; 一桶的量; 笨拙缓慢的船
+tubs	4	tʌbz	n. 盆( tub的复数形式 ); 浴盆; 一桶的量; 笨拙缓慢的船
 tubular	6	'tju:bjulә	a. 管状的	[医] 小管的, 管状的
 tubulate	10	'tju:bjuleit	a. 管的, 管状的	vt. 制成管状, 为...装管
 tubulated	10	'tjuːbjʊlɪt	a. 管状的；管的	vt. 制成管状；为…装管
@@ -10963,14 +10963,14 @@ tuck-in	10	'tʌk,in	n. 盛宴
 tuck-point	10	'tʌkpɔint	vt. 【建筑业】勾凸缝
 tuckahoe	10	'tʌkәhәu	n. 茯苓
 tuckaway	10	'tʌkә,wei	a. 可折叠起来放在一旁的
-tucked	9	tʌkt	v. 塞进( tuck的过去式和过去分词 ); 翻折; 盖住; 卷起
+tucked	4	tʌkt	v. 塞进( tuck的过去式和过去分词 ); 翻折; 盖住; 卷起
 tucker	6	'tʌkә	n. 打横褶的人, 打褶装置	vt. 使疲倦, 使筋疲力尽
 tuckered	10	ˈtʌkəd	v. 使疲倦, 使衰弱( tucker的过去式和过去分词 )
-tuckering	10	ˈtʌkərɪŋ	v. 使疲倦, 使衰弱( tucker的现在分词 )
-tuckers	10	ˈtʌkəz	n. 打横褶者( tucker的名词复数 ); 打褶装置; 打皱褶着; 领布	v. 使疲倦, 使衰弱( tucker的第三人称单数 )
+tuckering	6	ˈtʌkərɪŋ	v. 使疲倦, 使衰弱( tucker的现在分词 )
+tuckers	6	ˈtʌkəz	n. 打横褶者( tucker的名词复数 ); 打褶装置; 打皱褶着; 领布	v. 使疲倦, 使衰弱( tucker的第三人称单数 )
 tucket	10	'tʌkit	n. <古>(尤指作为骑兵行进信号的)喇叭调
 tuckett	8		n. (Tuckett)人名；(英)塔克特
-tucks	10	tʌks	v. 塞进( tuck的第三人称单数 ); 翻折; 盖住; 卷起
+tucks	4	tʌks	v. 塞进( tuck的第三人称单数 ); 翻折; 盖住; 卷起
 tuckshop	10	'tʌkʃɒp	n. <主英>学校内的糖果店
 tucson	9	tu:'sɔn	n. 图森（美国亚利桑那州南部城市）
 tucum	10	'tju:kәm	南美洲图皮棕榈, 刚毛棕榈
@@ -10995,27 +10995,27 @@ tuft	6	tʌft	n. 一簇, 矮树丛	vi. 丛生	vt. 用丛毛装饰
 tuft-hunter	10	'tʌft,hʌntә(r)	n. 逢迎权贵的人, 势利小人
 tuftaffeta	10	,tʌf'tæfitә	起毛塔夫绸
 tufted	7	'tʌftid	a. 植绒的, 有簇饰的, 成簇状的
-tufteds	10	'tʌftidz	栽绒织物, 簇绒织物
+tufteds	7	'tʌftidz	栽绒织物, 簇绒织物
 tufter	10	'tʌftә	驱赶者, 装衬物者
 tufthunter	10	'tʌft.hʌntә	n. 势利小人
 tufthunting	10	tʌf'θʌntɪŋ	n. 攀附权贵, 阿谀奉承	a. 攀附权贵的
-tufting	10	'tʌftiŋ	装丛毛, 用丛毛织或钉的行动
+tufting	6	'tʌftiŋ	装丛毛, 用丛毛织或钉的行动
 tuftlet	10	'tʌftlit	小簇, 小束
 tufty	10	'tʌfti	a. 簇生的, 多簇的, 丛生的
 tug	4	tʌg	n. 用力拉, 拖曳, 苦干, 挣扎, 绳索	v. 用力拉
 tug of war	4	tʌɡ ɔv wɔ:	n. 拔河，两派间的激烈竞争
 tugboat	7	'tʌgbәut	n. 拖船	[化] 拖轮
 tugboatman	10	'tʌ^,bәjtmәn	n. 拖船工人,拖船船夫
-tugboats	10	'tʌɡbəʊt	n. 拖船（等于towboat或tug）
+tugboats	7	'tʌɡbəʊt	n. 拖船（等于towboat或tug）
 tugee	10	tʌ'^i:	被拖带的船
 tuggage	10	'tʌ^idʒ	拖带, 拖带费
-tugged	10	tʌɡd	v. 用力拉, 使劲拉, 猛扯( tug的过去式和过去分词 )
+tugged	4	tʌɡd	v. 用力拉, 使劲拉, 猛扯( tug的过去式和过去分词 )
 tugger	10	'tʌ^ә	拖拉器, 拖拉式卷扬机
-tugging	9	'tʌ^iŋ	[医] 牵引感	[经] 拖带
+tugging	4	'tʌ^iŋ	[医] 牵引感	[经] 拖带
 tughrik	10	'tu:ɡrik; -ɡri:k	n. = tugrik
 tugmaster	10	'tʌɡmɑ:stə	拖轮船长
 tugrik	10	'tu:^rik	图格里克(蒙古人民共和国的货币单位)
-tugs	10	tʌɡz	n. 猛拉( tug的名词复数 ); 猛拖; 拖船	v. 用力拉, 使劲拉, 猛扯( tug的第三人称单数 )
+tugs	4	tʌɡz	n. 猛拉( tug的名词复数 ); 猛拖; 拖船	v. 用力拉, 使劲拉, 猛扯( tug的第三人称单数 )
 tuhualite	10	'tju:hwәlait	紫钠闪石
 tui	10	'tu:i	n. 蜜雀
 tuileries	10	'twi:ləriz; ,twi:lə'ri:	n. [the Tuileries]杜伊勒里宫(巴黎旧王宫,1871年被焚毁,现作公园 Tuileries Gardens)
@@ -11040,7 +11040,7 @@ tulip	6	'tju:lip	n. 郁金香
 tulipine	10	'tju:lipi:n	郁金香品
 tulipinolide	10	tjuli'pinәulaid	郁金香酯
 tulipomania	10	,tu:lipә'meiniә	n. 郁金香狂(指对种植或获取郁金香的一种狂热)
-tulips	10	t'ju:lɪps	n. 郁金香( tulip的复数形式 )
+tulips	6	t'ju:lɪps	n. 郁金香( tulip的复数形式 )	n. 郁金香
 tulipwood	10	'tju:lipwjd	n. 郁金香木
 tull	9		塔尔
 tulle	8	tju:l	n. 薄纱
@@ -11065,17 +11065,17 @@ tumble-down	10	'tʌmbld'aʊn	a. 即将坍塌的, 摇摇欲坠的
 tumble-drier	10	'tʌmbldr'aɪər	n. 滚筒式干洗机
 tumble-dryer	10	'tʌmbldr'aɪər	n. 衣服烘干机
 tumblebug	10	'tʌmblbʌg	n. 金龟子
-tumbled	8	ˈtʌmbld	v. 倒塌( tumble的过去式和过去分词 ); 翻滚; 突然摔倒; <非正>恍然大悟
+tumbled	4	ˈtʌmbld	v. 倒塌( tumble的过去式和过去分词 ); 翻滚; 突然摔倒; <非正>恍然大悟
 tumbledown	9	'tʌmbldaun	a. 摇摇欲坠的
 tumbledung	10	'tʌmbldʌŋ	n. 金龟子
 tumblehome	10	'tʌmblhəʊm	侧璧内倾
 tumbler	7	'tʌmblә	n. 平底玻璃杯, 一杯的容量, 杂技演员, 翻斤斗者	[机] 滚光机, 滚筒, 齿轮换向器
 tumblerful	10	'tʌmblәfjl	n. 一满杯
 tumblerfuls	10	ˈtʌmbləfulz	n. 杯子, 一杯的量( tumblerful的名词复数 )
-tumblers	10	ˈtʌmbləz	n. 翻筋斗者( tumbler的复数形式 ); <机>转臂; （机枪的）机心; （玩具）不倒翁
-tumbles	10	ˈtʌmblz	v. 倒塌( tumble的第三人称单数 ); 翻滚; 突然摔倒; <非正>恍然大悟
+tumblers	7	ˈtʌmbləz	n. 翻筋斗者( tumbler的复数形式 ); <机>转臂; （机枪的）机心; （玩具）不倒翁
+tumbles	4	ˈtʌmblz	v. 倒塌( tumble的第三人称单数 ); 翻滚; 突然摔倒; <非正>恍然大悟
 tumbleweed	8	'tʌmblwi:d	n. 风滚草
-tumbling	7	'tʌmbliŋ	n. 摔跤, 翻筋斗	a. 斜的
+tumbling	4	'tʌmbliŋ	n. 摔跤, 翻筋斗	a. 斜的
 tumbrel	10	'tʌmbrәl	n. 双轮运货车, 翻卸式肥料运送车, 军用两轮车
 tumefacient	10	,tju:mi'feiʃәnt, tu:-	a. 肿胀的, 肿大的, 引起肿胀的	[医] 使肿胀的
 tumefaction	10	.tju:mi'fækʃәn	n. 肿胀, 肿大	[医] 肿胀, 肿大
@@ -11089,7 +11089,7 @@ tumidity	10	tju:'miditi	n. 肿起, 肿胀
 tumidly	10	ˊtjuːmidli	adv. 肿胀地;隆起地;夸张地
 tumidness	10	ˊtjuːmidnis	n. 肿胀;隆起;夸张
 tumimycin	10	tumi'maisin	图密霉素
-tummies	10	ˈtʌmi:z	n. <非正>胃( tummy的复数形式 )
+tummies	5	ˈtʌmi:z	n. <非正>胃( tummy的复数形式 )	n. 胃, 肚子
 tummler	10	'tjmlә(r)	n. <美口>小丑,滑稽演员
 tummy	5	'tʌmi	n. 胃, 肚子
 tummyache	10	'tʌmieik	n. [儿语]腹痛，肚子痛
@@ -11097,7 +11097,7 @@ tumor	4	'tju:mә	n. 肿大, 肿块, 瘤, 赘生物, 肿瘤	[医] 瘤; 肿胀, �
 tumor virus	4	ˈtju:mə ˈvaiərəs	肿瘤病毒
 tumorigenesis	10	,tu:mәri'dʒenisis	肿瘤发生
 tumour	4	'tju:mә	n. 瘤, 肿块
-tumours	10	ˈtju:məz	n. 肿瘤( tumour的复数形式 )
+tumours	4	ˈtju:məz	n. 肿瘤( tumour的复数形式 )	n. 瘤, 肿块
 tump	10	tʌmp	小岗, 小丘
 tumped	10	tʌmp	n. [英国口语]；小山；小岗, 小土丘；古坟
 tumping	10	tʌmp	n. [英国口语]；小山；小岗, 小土丘；古坟
@@ -11108,7 +11108,7 @@ tumuli	10	'tju:mjuli, -lai	坟墓
 tumulose	10	'tju:mju,lәus, 'tu:-	(=tumulous)多小丘的, 丘陵地的
 tumult	7	'tju:mʌlt	n. 骚动, 吵闹, 混乱	[法] 骚乱, 骚动, 暴乱
 tumulter	10	'tjuːmʌlt	n. 吵闹, 喧闹, 喧嚣；喧哗；骚动, 骚乱, 动乱, 暴乱
-tumults	10	ˈtu:ˌmʌlts	n. 吵闹( tumult的复数形式 ); 喧哗; 激动的吵闹声; 心烦意乱
+tumults	7	ˈtu:ˌmʌlts	n. 吵闹( tumult的复数形式 ); 喧哗; 激动的吵闹声; 心烦意乱
 tumultuary	10	tju:'mʌltjuәri	a. 吵闹的, 骚动的, 喧哗的, 激动的, 混乱的, 不规则的, 无系统的
 tumultuate	10	tju:'mʌltjjeit, -tʃj-	vi.引起骚乱,引起骚动	vt.使骚乱,使骚动
 tumultuous	6	tju:'mʌltʃuәs	a. 吵闹的, 纷乱的, 骚乱的	[法] 喧嚣的, 骚乱的, 凶猛的
@@ -11124,7 +11124,7 @@ tunable	9	'tju:nәbl	a. 可调音的, 能调谐的, 音调美的
 tunami	10	tu:'nɑ:mi	海啸
 tundish	10	'tændiʃ	n. 浇口杯	[机] 喂槽
 tundra	6	'tʌndrә	n. 苔原, 冻原
-tundras	10	ˈtʌndrəz	n. （多数位于北极圈的）冻土带( tundra的复数形式 ); 苔原; 冻原; 寒漠
+tundras	6	ˈtʌndrəz	n. （多数位于北极圈的）冻土带( tundra的复数形式 ); 苔原; 冻原; 寒漠
 tundromycin	10	tʌndrә'maisin	苔原霉素
 tune	3	tju:n	n. 歌曲, 主旋律, 心情, 声调, 和谐, 一致, 语调, 程度	vt. 为...调音, 调整, 调谐, 使一致	vi. 协调, 调谐
 tune in	3		收听
@@ -11132,15 +11132,15 @@ tune out	3		关掉
 tune up	3		调音, 定弦, 调整, 调节
 tune-in	10	t'ju:n'ɪn	调准
 tuneable	10	'tju:nәbl	a. 可协调的, 能调出和声的,谱好曲的
-tuned	9	tju:nd	[计] 调谐的
+tuned	3	tju:nd	[计] 调谐的
 tuneful	8	'tju:nful	a. 和谐的, 音调优美的
 tunefully	10	'tju:nfəlɪ	adv. 声音悦耳地; 和谐地
 tunefulness	10	'tju:nflnəs	和调性
 tuneless	8	'tju:nlis	a. 不和谐的, 不成调子的
 tunelessly	9	'tju:nlisli	adv. 不入调地；不悦耳地
 tuner	7	'tju:nә	n. 调音师, 调音的人, 调节器	[电] 调谐器
-tuners	10	ˈtju:nəz	n. 无线电收音机( tuner的复数形式 ); 调音师
-tunes	10	tju:nz	n. 曲调, 曲子( tune的名词复数 )	v. 调音( tune的第三人称单数 ); 调整; （给收音机、电视等）调谐; 使协调
+tuners	7	ˈtju:nəz	n. 无线电收音机( tuner的复数形式 ); 调音师
+tunes	3	tju:nz	n. 曲调, 曲子( tune的名词复数 )	v. 调音( tune的第三人称单数 ); 调整; （给收音机、电视等）调谐; 使协调
 tunesmith	9	'tju:nsmiθ	n. 流行歌曲作曲者
 tuneup	10	'tju:nʌp	n. 调整,准备,预演
 tung	7	tʌŋ	n. 油桐
@@ -11164,8 +11164,8 @@ tunicate	10	'tju:nikeit	a. 有膜皮的, 有被囊的	[医] 被囊动物
 tunicated	10	'tu:nә,keitid	具外皮的
 tunicin	10	'tju:nisin	动物纤维素, 被囊纤维素, 外皮素
 tunicle	10	'tju:nikl	n. 短祭袍
-tunics	10	ˈtju:nɪks	n. （动植物的）膜皮( tunic的复数形式 ); 束腰宽松外衣; 一套制服的短上衣; （天主教主教等穿的）短祭袍
-tuning	7	'tju:niŋ	n. 调音, 调谐, 协调	[计] 调整
+tunics	6	ˈtju:nɪks	n. （动植物的）膜皮( tunic的复数形式 ); 束腰宽松外衣; 一套制服的短上衣; （天主教主教等穿的）短祭袍
+tuning	3	'tju:niŋ	n. 调音, 调谐, 协调	[计] 调整
 tunis	8	'tju:nis	n. 突尼斯(城)
 tunisia	6	tju:'nisiә	n. 突尼斯
 tunisian	8	tju:'niziәn	a. 突尼斯的, 突尼斯人的	n. 突尼斯人
@@ -11180,9 +11180,9 @@ tunnel-visioned	10	'tʌnlviʒənd	a. 井蛙之见的, 目光短浅的, 眼界狭
 tunneler	10	'tʌnәlә	n. 挖掘隧道的人, 隧道掘进机
 tunneling	8		[计] 隧道效应, 数据封装
 tunnellike	10	'tʌnәllaik	a. 象地道的, 象坑道的
-tunnelling	8	'tʌnәliŋ	隧道效应, 开挖隧道
+tunnelling	3	'tʌnәliŋ	隧道效应, 开挖隧道
 tunnellite	10	'tʌnә,lait	四水硼锶石
-tunnels	8	ˈtʌnəlz	n. 隧道, 地道( tunnel的名词复数 ); （动物栖息的）穴
+tunnels	3	ˈtʌnəlz	n. 隧道, 地道( tunnel的名词复数 ); （动物栖息的）穴
 tunneltron	10	'tʌnәltrɔn	隧道管
 tunnerite	10	'tʌnә,rait	锌锰土
 tunney	8		n. (Tunney)人名；(英)滕尼
@@ -11208,7 +11208,7 @@ turanite	10	'tju:rәnait	羟钒铜矿
 turban	6	'tә:bәn	n. (穆斯林的)头巾
 turbaned	9		a. 戴头巾的
 turbanned	10	'tə:bənd	a. 包着头巾的；戴头巾式无檐女帽的[亦作 turbaned]
-turbans	10	ˈtɜ:bənz	n. 长头巾( turban的复数形式 ); （伊斯兰教徒的）包头巾; 女用头巾; （妇女的）无檐帽
+turbans	6	ˈtɜ:bənz	n. 长头巾( turban的复数形式 ); （伊斯兰教徒的）包头巾; 女用头巾; （妇女的）无檐帽
 turbary	10	'tә:bәri	泥煤田, 泥炭采掘场
 turbator	10	'tә:beitә	环状谐振腔磁控管
 turbellarian	10	,tә:bi'leәriәn	n. & adj.[动]涡虫(的)
@@ -11228,7 +11228,7 @@ turbination	10	.tә:bi'neiʃәn	n. 倒圆锥形
 turbinatocave	10	tә:binә'tәukeiv	圆锥形凹陷的
 turbine	5	'tә:bain	n. 涡轮机	[化] 涡轮机
 turbiner	10	'tә:binә, -bainә	汽轮机船
-turbines	10	'tɜ:baɪnz	n. 涡轮机( turbine的复数形式 )
+turbines	5	'tɜ:baɪnz	n. 涡轮机( turbine的复数形式 )	n. 涡轮机	[化] 涡轮机
 turbinulate	10	'tә:binjulit	小陀螺状的
 turbit	10	'tә:bit	n. 浮羽鸽
 turbo	6	'tә:bәu	n. 涡轮增压器
@@ -11248,7 +11248,7 @@ turbojet	9	'tәbәjdʒet	n. 涡轮喷气发动机, 涡轮喷气飞机	[机] 轮�
 turbolator	10	'tә:bәuleitә	扰流子
 turboliner	10	't\\\\:bәj,lainә(r)	n. 燃气轮机列车(一种高速、轻型的客运列车)
 turboprop	8	'tә:bәuprɔp	n. 涡轮螺桨发动机, 涡轮螺桨飞机	[机] 轮机螺旋桨推进
-turbos	10	ˈtə:bəuz	n. 涡轮（发动机）, 增压涡轮( turbo的复数形式 )
+turbos	6	ˈtə:bəuz	n. 涡轮（发动机）, 增压涡轮( turbo的复数形式 )
 turboshaft	10	't\\\\:bәjʃæft	n. (驱动水泵等的)涡轮轴发动机
 turbot	9	'tә:bәt	n. 大菱鲆
 turbotrain	10	't\\\\:bәjtrein	n. 汽轮机列车
@@ -11260,9 +11260,9 @@ turbulivity	10	tә:bju'liviti	湍流度, 湍流系数
 turbulization	10	tә:bjuli'zeiʃәn	(产生)湍[紊, 涡]流, 紊流化
 turbulizer	10	'tә:bjulaizә	湍流增强器
 turd	7	tә:d	n. 粪
-turds	10	tə:dz	n. 粪, 可鄙的人( turd的复数形式 )
+turds	7	tə:dz	n. 粪, 可鄙的人( turd的复数形式 )	n. 粪
 tureen	8	tju'ri:n	n. 盖碗, 焙盘
-tureens	10	təˈri:nz	n. 有盖的汤盘, 盛汤的碗( tureen的复数形式 )
+tureens	8	təˈri:nz	n. 有盖的汤盘, 盛汤的碗( tureen的复数形式 )
 turf	4	tә:f	n. 草皮, 泥炭, 跑马场	vt. 覆草皮于
 turf accountant	4		n. 登记赌注者
 turf out	4	tɜ:f aut	把…赶出; 丟弃; <俚>抛出（东西）; 赶走（某人）
@@ -11270,12 +11270,12 @@ turf toe	4		(脚趾伸展过度引起的)草皮脚趾伤
 turf war	4	tɜ:f wɔ:	n. （黑帮之间的）地盘争夺战
 turface	10	'tә:feis	蒙脱石
 turfary	10	'tә:fәri	沼泽, 泥沼地
-turfed	10	tɜːf	n. 草皮；泥炭；跑马场	vt. 覆草皮于
+turfed	4	tɜːf	n. 草皮；泥炭；跑马场	vt. 覆草皮于
 turfen	10	'tә:fәn	a. 有草皮的, 覆盖草皮的
-turfing	10	'tɜ:fɪŋ	铺草皮
+turfing	4	'tɜ:fɪŋ	铺草皮
 turfite	10	'tә:fait	n. 赛马迷, 赛马通
 turfman	10	'tә:fmәn	n. 赛马迷
-turfs	10	tɜ:fs	n. 草皮( turf的名词复数 ); 泥炭; <非正>地盘; 赛马场
+turfs	4	tɜ:fs	n. 草皮( turf的名词复数 ); 泥炭; <非正>地盘; 赛马场
 turfski	10	't\\\\:fski:	n. [体]滑草板(一种用于滑草运动、形似雪橇、 底有小轮的套脚滑板)
 turfy	10	'tә:fi	a. 草皮的, 泥炭的, 与赛马有关的
 turgenev	9		n. 屠格涅夫（俄国作家名）
@@ -11306,7 +11306,7 @@ turkey shoot	3		一边倒的战争（或比赛）
 turkey-cock	10	'tә:kikɔk	n. 雄火鸡, 妄自尊大的人
 turkeybush	10	'tә:kibuʃ	少叶苏木
 turkeyfoot	10	'tә:ki,fut	欧洲花梗
-turkeys	10	'tɜ:kɪz	n. 火鸡, 火鸡肉( turkey的名词复数 ); 蠢货
+turkeys	3	'tɜ:kɪz	n. 火鸡, 火鸡肉( turkey的名词复数 ); 蠢货
 turkeytrot	10	't\\\\:kitrɔt	n. ( 20 世纪初盛行的 ) 火鸡舞
 turkic	8	'tә:kik	n. 突厥语
 turkis	10	'tə:ki:; '-ki; 'tuə-	n. 突厥语族的；南土耳其语系
@@ -11320,7 +11320,7 @@ turksrug	10	'tә:k,srʌ^	裂苞草
 turley	9		n. (Turley)人名；(英)特利
 turmeric	9	'tә:mәrik	n. 姜黄, 姜黄根粉末	[医] 姜黄
 turmoil	4	'tә:mɒil	n. 骚动, 混乱
-turmoiled	10	'tɜːmɒɪl	n. 骚乱, 骚动, 动乱；混乱；喧嚣；喧嚷	vt.,vi. [古语](使) 骚乱, (使)骚动；(使)混乱
+turmoiled	4	'tɜːmɒɪl	n. 骚乱, 骚动, 动乱；混乱；喧嚣；喧嚷	vt.,vi. [古语](使) 骚乱, (使)骚动；(使)混乱
 turmoiling	10	'tɜːmɒɪl	n. 骚乱, 骚动, 动乱；混乱；喧嚣；喧嚷	vt.,vi. [古语](使) 骚乱, (使)骚动；(使)混乱
 turn	1	tә:n	n. 转弯, 转动, 旋转, 翻转, 一圈, 顺次, 改动, 变化, 性格, 特色, 形状, 转折	vt. 使旋转, 转弯, 转动, 使转向, 驱赶, 阻挡, 兑换, 改写, 使作对, 绕过, 使流通	vi. 转动, 转弯, 转向, 翻转, 回转, 改变, 转身, 变成, 变质, 晕眩, 易脱手
 turn a trick	3	tə:n ə trik	（非正式）（妓女）接客
@@ -11368,67 +11368,67 @@ turn to advantage	1		使转为有利
 turn to bay	3		陷入困境, 困兽犹斗
 turn turtle	4		倾覆, 把海龟翻转过来捕捉
 turn up	1		开大, 找到, 发现, 出现, 突然发生, 翻掘出, 翘起, 折起, 卷起, 拐入, 使仰卧
-turn up doing	4		证明是
-turn up missing	3		失踪,不露面,缺席,不知去向
+turn up doing	1		证明是
+turn up missing	1		失踪,不露面,缺席,不知去向
 turn-around	10	'tɜ:nˌəraʊnd	回车场, 回车线
 turnable	10	'tɜːnəbl	a. 可转动的
 turnabout	8	'tә:nә.baut	n. 转向, 报复, 转变
-turnabouts	10	'tɜːnəbaʊt	n. 转变；旋转；转向
+turnabouts	8	'tɜːnəbaʊt	n. 转变；旋转；转向
 turnaround	5	'tә:nә.raund	n. 转向, 回车道, 转变	[化] 小修; 预防(性)修理
-turnarounds	10	'tɜ:nəraʊndz	n. 好转( turnaround的复数形式 ); （为给飞机检修和加油之类使其重新进入飞行状态所需的）周转时间; （接活到交活
+turnarounds	5	'tɜ:nəraʊndz	n. 好转( turnaround的复数形式 ); （为给飞机检修和加油之类使其重新进入飞行状态所需的）周转时间; （接活到交活
 turnback	10	'tɜ:nbæk	懦夫
 turnbench	10	't\\\\:nbentʃ	n. 钟表工人用的车床
 turnbuckle	9	'tә:n.bʌkl	n. 松紧螺旋扣	[机] 松紧螺旋扣
 turnbull	7		n. 特恩布尔（姓氏）
 turncap	10	'tә:nkæp	n. 旋转风帽
 turncoat	8	'tә:nkәut	n. 背叛者, 变节者	[法] 脱党者, 变节者, 判徒
-turncoats	10	ˈtə:nkəuts	n. 背叛者, 变节者( turncoat的复数形式 )
+turncoats	8	ˈtə:nkəuts	n. 背叛者, 变节者( turncoat的复数形式 )
 turncock	10	'tә:nkɒk	n. 供水栓, 龙头开关员
 turndown	9	'tә:ndaun	a. 可翻下的, 可折转的	n. 可翻下部分, 拒绝, 低落
-turned	8		a. 变质的；被转动的；[金属加工]车削的
+turned	1		a. 变质的；被转动的；[金属加工]车削的
 turned-on	10	't\\\\:nd'ɔn,-'ɔ:n	a. 赶时髦的, 兴奋的
 turner	4	'tә:nә	n. 车工, 体育协会会员
 turneresque	10	'tə:ne'resk	adj. 类似(英国风景画家)透纳风格的
 turnerite	10	'tә:nә,rait	独居石
 turnery	10	'tә:nәri	n. 车床加工, 车床工件, 车工车间
 turnhalle	10	't\\\\:n,hɑ:lә	n. 体操学校大楼
-turning	4	'tә:niŋ	n. 旋转, 转弯处, 车削工作	[化] 车削
-turning circle	4	ˈtɜ:nɪŋ ˈsə:kl	回转圆
-turning point	4		转折点	[经] 转折点
+turning	1	'tә:niŋ	n. 旋转, 转弯处, 车削工作	[化] 车削
+turning circle	2	ˈtɜ:nɪŋ ˈsə:kl	回转圆
+turning point	1		转折点	[经] 转折点
 turning-circle	10	'tɜ:nɪŋs'ɜ:kl	n. （车辆的）转向圆，回转圆
-turnings	10	ˈtɜ:nɪŋz	n. 旋转( turning的复数形式 ); 转弯处; 变向; 车工工艺
+turnings	1	ˈtɜ:nɪŋz	n. 旋转( turning的复数形式 ); 转弯处; 变向; 车工工艺
 turnip	6	'tә:nip	n. 芜菁, 芜菁甘蓝	[医] 芜菁, 萝卜
 turnip-shaped	10	'tɜ:nɪpʃ'eɪpt	芜菁根形的
-turnips	10	ˈtɜ:nɪps	n. 芜青( turnip的复数形式 ); 芜菁块根; 芜菁甘蓝块根; <俚>怀表
+turnips	6	ˈtɜ:nɪps	n. 芜青( turnip的复数形式 ); 芜菁块根; 芜菁甘蓝块根; <俚>怀表
 turnipwood	10	'tә:nip,wud	青龙木, 黑黄檀
 turnipy	10	't\\\\:nipi	a. 芜菁味的
 turnix	10	'tə:niks	n. = button quail
 turnkey	8	'tә:nki:	n. 监狱看守, 狱吏	[计] 总控钥匙
-turnkeys	10	ˈtə:nkiz	n. 可立即投入使用的( turnkey的名词复数 )
+turnkeys	8	ˈtə:nkiz	n. 可立即投入使用的( turnkey的名词复数 )
 turnmeter	10	'tә:n,mitә	转速[转率, 回转]计, 回转速度指示器
 turnning	10	tәːniŋ	n. 旋转,转变
 turnoff	7	'tә:nɒf	n. 岔开, 岔道, 关闭
 turnout	5	'tә:naut	n. 聚集的人群, 出席者, 产量	[化] 输出; 产额
-turnouts	10	'tɜ:naʊts	n. 产量( turnout的复数形式 ); 出来; 设备; 清理
+turnouts	5	'tɜ:naʊts	n. 产量( turnout的复数形式 ); 出来; 设备; 清理
 turnover	3	'tә:n.әuvә	n. 翻倒, 翻转, 半圆酥饼, 营业额, 流通, 周转	a. 可翻转的
-turnovers	10	'tɜ:nəʊvəz	n. 营业额( turnover的复数形式 ); 失误（篮球术语）; 职工流动率; （商店的）货物周转率
+turnovers	3	'tɜ:nəʊvəz	n. 营业额( turnover的复数形式 ); 失误（篮球术语）; 职工流动率; （商店的）货物周转率
 turnpike	7		n. 收税栅, 收税路, 收税高速公路, 公路, 大道
-turnpiked	10	'tɜːnpaɪk	n. 高速公路；= tollgate
-turnpikes	10	ˈtɜ:nˌpaɪks	n. 公路, 付费公路( turnpike的复数形式 ); （旧时的）收税关卡
-turnpiking	10	'tɜːnpaɪk	n. 高速公路；= tollgate
+turnpiked	7	'tɜːnpaɪk	n. 高速公路；= tollgate
+turnpikes	7	ˈtɜ:nˌpaɪks	n. 公路, 付费公路( turnpike的复数形式 ); （旧时的）收税关卡
+turnpiking	7	'tɜːnpaɪk	n. 高速公路；= tollgate
 turnplate	10	't\\\\:npleit	转盘
 turnround	9	'tә:nraund	(机车、货车)周转(时间)
-turnrounds	10	'tɜːnraʊnd	n. 突然好转（或恶化）；周转时间（等于turnaround）
+turnrounds	9	'tɜːnraʊnd	n. 突然好转（或恶化）；周转时间（等于turnaround）
 turnscrew	10	ˊtәːnskruː	n. 螺丝旋转具
 turnsick	10	't\\\\:nsik	n. [兽医]家畜晕倒病,蹒跚病
 turnside	10	't\\\\:nsaid	n. [兽医](牛、羊、犬等的)眩晕
 turnsole	10	'tә:nsәul	n. 向阳性植物
 turnspit	10	'tә:n,spit	n. 负责旋转烤肉叉的人, 转叉狗
 turnstile	7	'tә:nstail	n. 十字转门
-turnstiles	10	ˈtɜ:nˌstaɪlz	n. （入口处等的）旋转式栅门, 旋杆( turnstile的复数形式 )
+turnstiles	7	ˈtɜ:nˌstaɪlz	n. （入口处等的）旋转式栅门, 旋杆( turnstile的复数形式 )
 turnstone	10	'tә:nstәun	n. 翻石鹬
 turntable	7	'tә:nteibl	n. 转车台, 唱盘
-turntables	10	'tɜ:nteɪblz	n. （唱机的）转盘( turntable的复数形式 )
+turntables	7	'tɜ:nteɪblz	n. （唱机的）转盘( turntable的复数形式 )
 turntail	10	't\\\\:nteil	n. 逃跑者, 开小差者, 胆小鬼
 turnup	10	'tә:næp	n. 翻起物, 面朝上翻起的牌	a. 翻起的, 卷起的, 翘起的
 turonian	10	tə:'rəuniən	土仑阶
@@ -11441,11 +11441,11 @@ turpin	8		特平（人名）
 turpitude	9	'tә:pitju:d	n. 卑鄙行为, 卑鄙	[法] 邪恶, 可耻行为, 卑鄙
 turps	9	tә:ps	n. 松节油	[医] 松节油
 turquoise	6	'tә:kwɒiz	n. 绿松石, 绿松石色
-turquoises	10	ˈtɜ:ˌkwɔɪziz	n. 绿松石( turquoise的复数形式 ); 青绿色
+turquoises	6	ˈtɜ:ˌkwɔɪziz	n. 绿松石( turquoise的复数形式 ); 青绿色
 turret	6	'tʌrit	n. 塔楼, 角楼, 攻城用仰冲车	[机] 转塔, 多角刀架
 turreted	8	'tʌritid	a. 有角塔的, 有锥形螺旋状壳阶的
 turretgraver	10	'tʌrit,^reivә	回转刻图仪
-turrets	10	ˈtɜ:rɪts	n. <机>（六角）转台( turret的复数形式 ); （战舰和坦克等上的）转动炮塔; （摄影机等上的）镜头转台; （旧时攻城
+turrets	6	ˈtɜ:rɪts	n. <机>（六角）转台( turret的复数形式 ); （战舰和坦克等上的）转动炮塔; （摄影机等上的）镜头转台; （旧时攻城
 turrical	10	't\\\\:rikәl	a. 塔楼的, 似塔的
 turriculate	10	tә'rikju,leit, -lit	a. 有小角塔的, 有长螺旋的
 turriform	10	'tʌrifɔ:m	塔形
@@ -11458,12 +11458,12 @@ turtle-neck	10	'tɜ:tln'ek	n. 高领毛线衣，套头毛线衣
 turtleback	10	'tә:tlbæk	n. 龟甲, 龟背甲板
 turtleburger	10	't\\\\:tl,b\\\\:^ә(r)	n. 海龟肉汉堡包
 turtledove	9	'tә:tldʌv	n. 斑鸠, 情人
-turtledoves	10	'tə:tldʌv	n. 斑鸠；情人
+turtledoves	9	'tə:tldʌv	n. 斑鸠；情人
 turtlehead	10	't\\\\:tlhed	n. (产于美洲的)山玄参属的草本植物
 turtleneck	7	'tә:tlnek	n. 圆翻领, 高翻领毛衣
 turtlenecked	10	'tɜːt(ə)lnek	n. [美国英语]；(针织的)高圆套领	a. [亦作 turtlenecked] 高圆套领的；[常作定语](关心环保和社会问题的)龟领派
 turtlenecks	10	ˈtɜ:tlˌneks	n. 高领绒衣( turtleneck的复数形式 ); 高翻领, 圆翻领
-turtles	10	'tә:tlz	n. 乌龟（turtle的复数）
+turtles	4	'tә:tlz	n. 乌龟（turtle的复数）	n. 海龟
 turton	9		n. (Turton)人名；(英)特顿
 turunda	10	tә'rʌndә	塞条
 turves	10	tә:vz	n. 泥炭, 跑马场
@@ -11478,18 +11478,18 @@ tushy	10	tʊʃɪ	n. 屁股
 tusk	7	tʌsk	n. 长牙, 獠牙, 尖物	vt. 以长牙刺戳, 以长牙掘
 tusker	10	'tʌskә	n. 有长牙的动物
 tusklike	10	'tʌsklaɪk	獠牙[长牙]状的
-tusks	10	tʌsks	n. （象等动物的）长牙( tusk的名词复数 ); 獠牙; 尖形物; 尖头
+tusks	7	tʌsks	n. （象等动物的）长牙( tusk的名词复数 ); 獠牙; 尖形物; 尖头
 tusky	10	'tʌski	a. 有獠牙的, 有长牙的
 tussaud	9	'tu:sәu	图索(姓氏)
 tusses	10	'tʌsiz	墙面牙石
 tussicula	10	tʌ'sikjulә	轻咳
 tussive	10	'tʌsiv	a. 咳嗽的	[医] 咳的
 tussle	7	'tʌsl	n. 扭打, 争斗, 论争	vi. 扭打, 打斗
-tussled	10	'tʌs(ə)l	vi. 打斗；扭打；剧烈的斗争	n. 争斗, 扭打
-tussles	10	ˈtʌsəlz	n. <口>扭打, 争斗( tussle的名词复数 )
-tussling	10	'tʌs(ə)l	vi. 打斗；扭打；剧烈的斗争	n. 争斗, 扭打
+tussled	7	'tʌs(ə)l	vi. 打斗；扭打；剧烈的斗争	n. 争斗, 扭打
+tussles	7	ˈtʌsəlz	n. <口>扭打, 争斗( tussle的名词复数 )
+tussling	7	'tʌs(ə)l	vi. 打斗；扭打；剧烈的斗争	n. 争斗, 扭打
 tussock	8	'tʌsәk	n. 草丛
-tussocks	10	ˈtʌsəks	n. （比周围的草长得密或高的）草丛( tussock的复数形式 )
+tussocks	8	ˈtʌsəks	n. （比周围的草长得密或高的）草丛( tussock的复数形式 )
 tussocky	9	'tʌsәki	a. 多丛的, 丛状的, 成簇的
 tut	8	tʌt	interj. 啧啧(表示不赞成、责难)	n. 啧啧声音	vi. 发啧啧声
 tut-tut	10	'tʌt'tʌt	v. 发出嘘(啧)之声	int. (=tut)嘘, 啧
@@ -11508,26 +11508,26 @@ tutorage	10	'tju:tәridʒ	n. 家庭教师的职位, 家庭教师的工作, 指�
 tutored	10	ˈtju:təd	v. 当家庭教师( tutor的过去式和过去分词 ); 任大学导师; 任课
 tutoress	10	'tju:tәris	n. 女家庭教师, (英)女指导教师, (美)女助教	[法] 女家庭教师, 女监护人
 tutorial	5	tju:'tɒ:riәl	n. 个别指导, 论文, 学习指南, 指导手册	a. 个别指导的, 家庭教师的, 辅导的	[计] 教程
-tutorials	10	tu:ˈtɔ:ri:əlz	n. 导师的个别指导( tutorial的复数形式 ); 教程; 辅导材料; 使用说明书
-tutoring	5	ˈtju:tərɪŋ	v. 当家庭教师( tutor的现在分词 ); 任大学导师; 任课
+tutorials	5	tu:ˈtɔ:ri:əlz	n. 导师的个别指导( tutorial的复数形式 ); 教程; 辅导材料; 使用说明书
+tutoring	3	ˈtju:tərɪŋ	v. 当家庭教师( tutor的现在分词 ); 任大学导师; 任课
 tutorly	10	'tju:tәli	a. 有关(或适合)家庭教师的,有关(或适合)辅导教师的
 tutorship	10	'tju:tәʃip	n. 教师之职位	[法] 保护人的职责或权力, 保护权
 tutoyer	10	,tu:twa'jei; tytwa'je	vt.亲密地向…说话,亲密地对待
 tutress	10	'tju:tris	n. 女助教, 女家庭教师
 tutrix	10	t'ju:trɪks	女监护人
-tuts	10	tʌts	v. 发出嘘声( tut的第三人称单数 )
+tuts	8	tʌts	v. 发出嘘声( tut的第三人称单数 )	interj. 啧啧(表示不赞成、责难)	n. 啧啧声音	vi. 发啧啧声
 tutsi	7	'tjtsi	n. 图西人(卢旺达与布隆迪境内的少数民族人)
 tutte	9		n. (Tutte)人名；(德)图特
-tutted	10	tʌtid	v. 发出嘘声( tut的过去式和过去分词 )
+tutted	8	tʌtid	v. 发出嘘声( tut的过去式和过去分词 )	interj. 啧啧(表示不赞成、责难)	n. 啧啧声音	vi. 发啧啧声
 tutti	9	'tuti	a. 全体齐奏的	n. 合奏, 合唱
 tutti-frutti	10	'tjti 'fru:ti	n. 蜜饯百果, 搀有什锦水果的冰淇淋	a. 什锦水果味的
 tuttifrutti	10	'tu:ti'fruti	加有糖渍水果的冰淇淋(或糖果), 蜜饯百果
-tutting	10	tʌtɪŋ	v. 发出嘘声( tut的现在分词 )
+tutting	8	tʌtɪŋ	v. 发出嘘声( tut的现在分词 )	interj. 啧啧(表示不赞成、责难)	n. 啧啧声音	vi. 发啧啧声
 tuttle	9	'tʌtl	[计] 托特
 tutto	10	'tʊtəʊ	adj. 全体的
 tutty	10	'tʌti	n. 粉状氧化锌
 tutu	7	'tu:tu:	n. (芭蕾舞女演员用)短裙
-tutus	10	'tu:tu:z	n. 由腰部撑开的芭蕾舞用短裙( tutu的复数形式 )
+tutus	7	'tu:tu:z	n. 由腰部撑开的芭蕾舞用短裙( tutu的复数形式 )
 tutvetite	10	'tʌtvә,tait	钠正长细晶岩
 tutwork	10	'tʌtw\\\\:k	n. 计件工作
 tutworker	10	'tʌtwə:k	n. [英国方言]计件工作
@@ -11536,7 +11536,7 @@ tuwr	10	'tʌwr	abbr. turning wrench 旋转扳手
 tux	7	tʌks	n. 夜小礼服, 无尾夜常礼服
 tuxedo	6	tʌk'si:dәu	n. 无尾礼服, 男小礼服
 tuxedoed	9	tʌk'siːdəʊd	a. 穿无尾礼服的, 穿（夜）小礼服的
-tuxedos	10	tʌkˈsi:dəʊz	n. <美>餐服, 无尾晚礼服( tuxedo的复数形式 )
+tuxedos	6	tʌkˈsi:dəʊz	n. <美>餐服, 无尾晚礼服( tuxedo的复数形式 )
 tuxes	10	tʌksiz	n. 男士无尾半正式晚礼服( tux的名词复数 )
 tuya	10	'tju:jɑ:	平顶火山
 tuyere	10	twi:'jєә	n. 鼓风口	[机] 风口, 风嘴
@@ -11559,9 +11559,9 @@ tw	9		abbr. 工具车（Tool Wagon）；双心导线（Twin Wire）；台风警�
 twa	9	twɑ:	环球航空公司(美国)
 twaddell	10	'twɔdl	托窝德尔比重计(用以测量比水重的液体)
 twaddle	9	'twɒdl	n. 废话, 蠢话	vi. 讲废话
-twaddled	10	ˈtwɔdld	v. 说废话( twaddle的过去式和过去分词 )
-twaddles	10	ˈtwɔdlz	v. 说废话( twaddle的第三人称单数 )
-twaddling	10	ˈtwɔdlɪŋ	v. 说废话( twaddle的现在分词 )
+twaddled	9	ˈtwɔdld	v. 说废话( twaddle的过去式和过去分词 )
+twaddles	9	ˈtwɔdlz	v. 说废话( twaddle的第三人称单数 )	n. 废话, 蠢话	vi. 讲废话
+twaddling	9	ˈtwɔdlɪŋ	v. 说废话( twaddle的现在分词 )	n. 废话, 蠢话	vi. 讲废话
 twaddly	10	'twɔdli	a. 讲蠢话(或废话)的,通篇胡说八道的
 twae	10	twɑ:,twi:	n. & adj.<苏格兰> = twa
 twain	7	'twein	n. 二, 两, 一对
@@ -11570,15 +11570,15 @@ twang	7	twæŋ	n. 弦声, 砰然一声, 鼻音	vi. 砰然响, 发拨弦声, 带�
 twanger	10	twæŋ	n. 弦声；拨弦声；(琴弦的)弹拨	vi. (班卓琴等)发弦声：；发出鼻音, 用鼻音讲：	vt. 使发弦声：；使(箭)嗖地一声射出：
 twanginess	10	'twæŋinis	有拨弦声或鼻声的性质或状态
 twangle	10	'twæŋ^l	n. ,v.<罕> = twang
-twangs	10	twæŋz	n. 拨弦声( twang的名词复数 ); 鼻声; 土音; （琴弦的）弹拨
+twangs	7	twæŋz	n. 拨弦声( twang的名词复数 ); 鼻声; 土音; （琴弦的）弹拨
 twangy	9	t'wænɡɪ	似弦声的
 twat	8	twæt. twɔt	n. 笨蛋；阴门；[贬]娘们儿
 twattle	10	'twɑ:tl	n. ,v.<罕> =twaddle
 twattler	10	'twɒtl	n. ,vi.,vt. -tled,-tling = twaddle
 twe	9		abbr. tap-water enema 自来水灌肠剂; technology; work and environment 工
 tweak	5	twi:k	n. 拧, 扭, 焦急	vt. 扭, 开足马力
-tweaking	8		v. 捏, 扭, 拧；对…稍作调整（tweak的现在分词）
-tweaks	10	twi:ks	n. 拧( tweak的名词复数 ); 捏; 扭; 苦恼
+tweaking	5		v. 捏, 扭, 拧；对…稍作调整（tweak的现在分词）
+tweaks	5	twi:ks	n. 拧( tweak的名词复数 ); 捏; 扭; 苦恼
 twee	8	'twi:	a. 矫饰的, 过分艳丽的
 tweed	5	twi:d	n. (粗)花呢, 花呢服装
 tweeddale	9	'twi:ddeil	皮布尔斯郡[英国苏格兰原郡名]
@@ -11586,7 +11586,7 @@ tweeder	10	twiːd	特威德(英国河流, 经苏格兰南部与英格兰东北�
 tweedie	9		n. (Tweedie)人名；(英)特威迪
 tweediness	10	t'wi:dɪnəs	n. 粗花呢的品质
 tweedle	10	'twi:dl	n. 动听的尖细声, 鸟叫声	vi. 啭鸣	vt. 诱骗
-tweeds	10	twi:dz	n. （一套）粗花呢衣服; （用于缝制大衣和成套服装的）粗花呢( tweed的复数形式 ); 花呢套装
+tweeds	5	twi:dz	n. （一套）粗花呢衣服; （用于缝制大衣和成套服装的）粗花呢( tweed的复数形式 ); 花呢套装
 tweedy	8		a. 穿花呢服的, 穿着漂亮的, 松散悠闲的, 男子气概的
 tweek	10	twi:k	吱声, 大气干扰
 tweel	10	twi:l	炉闸门
@@ -11597,15 +11597,15 @@ tweeny	10	'twi:ni	n. 女佣, 帮手
 tweer	10	'twi:ә	(=twere)炉壁间, 鼓风管
 tweese	10	twi:z	v. 以镊子除去, 以钳子拔除
 tweet	8	twi:t	vi. 啁啾	n. 小鸟叫声
-tweeted	10	twiːt	n. 小鸟叫声；自录音再现装置发出的高音	vi. 吱吱地叫；啾鸣
+tweeted	8	twiːt	n. 小鸟叫声；自录音再现装置发出的高音	vi. 吱吱地叫；啾鸣
 tweeter	9	'twi:tә	n. 高频扬声器	[电] 高频扬声器
-tweets	10	twi:ts	n. 小鸟啼叫, 自录音再现装置发出的高音( tweet的名词复数 )
+tweets	8	twi:ts	n. 小鸟啼叫, 自录音再现装置发出的高音( tweet的名词复数 )
 tweeze	9	twi:z	v. 以镊子除去, 以钳子拔除
-tweezed	10	twi:zd	v. 以镊子除去, 以钳子拔除( tweeze的过去式和过去分词 )
+tweezed	9	twi:zd	v. 以镊子除去, 以钳子拔除( tweeze的过去式和过去分词 )
 tweezer	10	'twi:zә	vt. 用镊子钳	[医] 镊
 tweezers	7	'twi:zәz	n. 镊子
-tweezes	10	twi:ziz	v. 以镊子除去, 以钳子拔除( tweeze的第三人称单数 )
-tweezing	10	twi:zɪŋ	v. 以镊子除去, 以钳子拔除( tweeze的现在分词 )
+tweezes	9	twi:ziz	v. 以镊子除去, 以钳子拔除( tweeze的第三人称单数 )
+tweezing	9	twi:zɪŋ	v. 以镊子除去, 以钳子拔除( tweeze的现在分词 )
 twelfth	4	twelfθ	num. 第十二, 十二分之一
 twelfth day	4		主显节（耶诞节后第十二天）
 twelfth night	4		主显节前夕
@@ -11644,7 +11644,7 @@ twentymo	10	'twentimәj	n. 二十开本	a. 二十开的
 twentysomething	8	'twentisʌmθiŋ	n. 二十而立（歌名）
 twere	10	twә	炉壁间, 鼓风管
 twerp	8	twә:p	n. 讨厌的家伙, 蠢人
-twerps	10	twə:ps	n. 无用之人, 蠢人( twerp的复数形式 )
+twerps	8	twə:ps	n. 无用之人, 蠢人( twerp的复数形式 )
 twh	10	'ti:d'əbəlju:'etʃ	abbr. typically wavy hair 特色波浪发
 twibil	10	twə'bɪl	n. <古>两刃战斧； <英><方>鹤嘴斧, （收割用的）镰刀
 twibilled	10	'twibil	n. [英国方言]鹤嘴锄；镰刀；[古语]双刃战斧[亦作 twibil]
@@ -11657,19 +11657,19 @@ twicer	10	'twaisә(r)	n. 做两次的人, 兼做两事的人, (英)排字兼印�
 twicetold	10	ˊtwaisˊtould	a. 讲过多次的,陈旧的
 twickenham	6		n. 特威克纳姆 (英国国会选区)
 twiddle	7	'twidl	vt. 捻弄, 玩弄, 旋弄	vi. 旋弄	n. 捻弄
-twiddled	10	ˈtwɪdld	v. （心不在焉地）捻弄( twiddle的过去式和过去分词 )
-twiddles	10	ˈtwɪdlz	v. （心不在焉地）捻弄( twiddle的第三人称单数 )
-twiddling	10	ˈtwɪdlɪŋ	v. （心不在焉地）捻弄( twiddle的现在分词 )
+twiddled	7	ˈtwɪdld	v. （心不在焉地）捻弄( twiddle的过去式和过去分词 )
+twiddles	7	ˈtwɪdlz	v. （心不在焉地）捻弄( twiddle的第三人称单数 )
+twiddling	7	ˈtwɪdlɪŋ	v. （心不在焉地）捻弄( twiddle的现在分词 )
 twiddly	9	ˈtwɪdli	a. 琐碎的, 繁杂的
 twifold	10	'twaifәuld	adv. 两倍地	a. 两倍的
 twiformed	10	'twaifɔ:md	a. 有两种形式的,有两个部分的
 twig	5	twig	n. 小枝, 细枝	v. 懂得, 了解
-twigged	10	twi^d	a. 有细枝的, 有嫩枝的
+twigged	5	twi^d	a. 有细枝的, 有嫩枝的
 twigger	10	twɪg	n. 细枝, 嫩枝；【解剖学】(神经或血管的)末梢
 twiggery	10	'twi^әri	n. [总称]细枝,嫩枝
-twigging	10	twɪg	v. 理解	n. 小枝；嫩枝；末梢
+twigging	5	twɪg	v. 理解	n. 小枝；嫩枝；末梢
 twiggy	9	'twi^i	a. 象细枝的, 苗条的
-twigs	10	twiɡz	n. 细枝, 嫩枝( twig的名词复数 )
+twigs	5	twiɡz	n. 细枝, 嫩枝( twig的名词复数 )
 twilight	4	'twailait	n. 暮光, 曙光, 黎明, 黄昏, 微光, 朦胧状态	a. 微明的
 twilight glow	4		【气象学】曙暮气辉
 twilight zone	4	ˈtwailait zəun	n. 城市贫穷地区
@@ -11677,8 +11677,8 @@ twilight-zone	10	ˈtwailait zəun	半阴影区
 twilit	9	'twailit	a. 沉浸在柔和的微光中的
 twill	8	twil	n. 斜纹织物	vt. 把...织成斜纹
 twillettes	10	twi'letis	厚斜纹工服布
-twilling	10	twilɪŋ	v. 把…织成斜纹( twill的现在分词 )
-twills	10	t'wɪlz	n. 斜纹织物( twill的名词复数 )	v. 把…织成斜纹( twill的第三人称单数 )
+twilling	8	twilɪŋ	v. 把…织成斜纹( twill的现在分词 )	n. 斜纹织物	vt. 把...织成斜纹
+twills	8	t'wɪlz	n. 斜纹织物( twill的名词复数 )	v. 把…织成斜纹( twill的第三人称单数 )
 twin	3	twin	n. 双胞胎中一人, 一对非常相像的人(或物)中的一个	a. 双胞胎的, 成对的, 孪生的	vi. 生双胞胎, 成对	vt. 怀(双胞胎), 使成对
 twin bed	3	twin bed	n. （成对床之一的）成对单人床
 twin bedroom	3		（旅馆等的）有两张单人床的房间
@@ -11694,33 +11694,33 @@ twin-track	10	twin træk	adj. （尤指核武器裁减建议）双向的
 twinaxcable	10	twi'nækskәbl	双股电缆
 twinborn	10	'twinbɒ:n	a. 双胞胎的, 孪生的
 twine	6	twain	n. 合股线, 麻线, 搓	v. 搓, (使)交织, 编饰, (使)缠绕
-twined	10	twaind	a. 成双的；搓成的
+twined	6	twaind	a. 成双的；搓成的
 twiner	10	'twainә	n. 缠绕物, 缠绕植物
-twines	10	twaɪnz	n. 盘绕( twine的名词复数 ); 麻线; 捻; 缠绕在一起的东西
+twines	6	twaɪnz	n. 盘绕( twine的名词复数 ); 麻线; 捻; 缠绕在一起的东西
 twinflower	10	'twinflauә	n. 林萘花
 twinge	7	twindʒ	n. 一阵一阵痛, 刺痛, 剧痛	vt. 使一阵一阵痛, 使刺痛
-twinged	10	twɪn(d)ʒ	n. 阵痛；悔恨	vt. 使刺痛；使感到剧痛	vi. 刺痛；感到剧痛
-twinges	10	twɪndʒz	n. 阵痛( twinge的名词复数 ); 刺痛; 一阵思绪（通常指不快的）; 痛苦
-twinging	10	twɪn(d)ʒ	n. 阵痛；悔恨	vt. 使刺痛；使感到剧痛	vi. 刺痛；感到剧痛
+twinged	7	twɪn(d)ʒ	n. 阵痛；悔恨	vt. 使刺痛；使感到剧痛	vi. 刺痛；感到剧痛
+twinges	7	twɪndʒz	n. 阵痛( twinge的名词复数 ); 刺痛; 一阵思绪（通常指不快的）; 痛苦
+twinging	7	twɪn(d)ʒ	n. 阵痛；悔恨	vt. 使刺痛；使感到剧痛	vi. 刺痛；感到剧痛
 twinight	10	'twainait	a. <美>[棒](傍晚开始而)连续两场比赛的
-twining	9	'twiniŋ	缠绕的
+twining	6	'twiniŋ	缠绕的
 twinkie	9	'twiŋki	n. 奶油夹心蛋糕
 twinkle	6	'twiŋkl	n. 闪烁, 闪耀, 瞬息	vi. 闪烁	vt. 使闪耀
-twinkled	10	ˈtwɪŋkəld	v. 闪烁( twinkle的过去式和过去分词 ); （眼睛）闪亮; （经光照耀而）闪闪发光; （舞蹈者的双脚）轻快地移动
-twinkles	10	ˈtwɪŋkəlz	v. 闪烁( twinkle的第三人称单数 ); （眼睛）闪亮; （经光照耀而）闪闪发光; （舞蹈者的双脚）轻快地移动
-twinkling	8	'twiŋkliŋ	a. 闪烁的, 闪亮的, 闪光的	n. 闪烁, 瞬间
+twinkled	6	ˈtwɪŋkəld	v. 闪烁( twinkle的过去式和过去分词 ); （眼睛）闪亮; （经光照耀而）闪闪发光; （舞蹈者的双脚）轻快地移动
+twinkles	6	ˈtwɪŋkəlz	v. 闪烁( twinkle的第三人称单数 ); （眼睛）闪亮; （经光照耀而）闪闪发光; （舞蹈者的双脚）轻快地移动
+twinkling	6	'twiŋkliŋ	a. 闪烁的, 闪亮的, 闪光的	n. 闪烁, 瞬间
 twinkly	9	'twɪŋklɪ	a. 闪耀的, 耀眼的, 闪闪发光的; 微笑的；欣喜的
 twinlead	10	'twin,li:d	双芯引线
-twinned	9	twind	a. 成双成对的, 一胎双生的, [晶]孪晶生成
-twinning	10	'twiniŋ	n. 孪生, 成对	[医] 对裂, 成对; 双生, 双胎生成
+twinned	3	twind	a. 成双成对的, 一胎双生的, [晶]孪晶生成
+twinning	3	'twiniŋ	n. 孪生, 成对	[医] 对裂, 成对; 双生, 双胎生成
 twinset	10	ˈtwɪnset	n. 两件套, 运动衫裤
 twinship	10	t'wɪnʃɪp	孪生
 twire	10	twaɪə	vt. [古语、方言]；羞怯(或狡黠)地瞅着；偷看；窥视
 twirl	5	twә:l	vt. (使)快速转动, 捻弄	n. 转动, 万能钥匙, 旋转的东西
-twirled	10	twɜ:ld	v. （使）快速转动( twirl的过去式和过去分词 ); （使）快速旋转; 扭动; 卷曲
+twirled	5	twɜ:ld	v. （使）快速转动( twirl的过去式和过去分词 ); （使）快速旋转; 扭动; 卷曲
 twirler	9	'twә:lә	n. 军乐队领队
-twirling	9	'twә:liŋ	v. 使快速转动（twirl的ing形式）
-twirls	10	twɜ:lz	v. （使）快速转动( twirl的第三人称单数 ); （使）快速旋转; 扭动; 卷曲
+twirling	5	'twә:liŋ	v. 使快速转动（twirl的ing形式）
+twirls	5	twɜ:lz	v. （使）快速转动( twirl的第三人称单数 ); （使）快速旋转; 扭动; 卷曲
 twirly	10	'twə:li	adv. 急速旋转
 twirp	10	twә:p	n. 鄙劣之人, 粗俗的人
 twist	3	twist	n. 一扭, 扭曲, 曲折, 歪曲, 螺旋状, 新手法	vt. 拧, 扭, 捻, 编织, 使扭转, 缠绕, 盘绕, 歪曲, 使转动, 使苦恼, 使混乱, 使旋转	vi. 转向, 弯曲, 缠绕, 扭动, 呈螺旋形
@@ -11731,32 +11731,32 @@ twist off	3		扭断
 twist up	3		扭歪, 弄歪, 把...弄得很不正常
 twist-off	10	t'wɪst'ɔ:f	拧开
 twistable	10	'twistәbl	a. 可搓捻的, 可缠绕的, 可旋转的, 可扭卷的
-twisted	5	'twistid	a. 扭曲的
+twisted	3	'twistid	a. 扭曲的
 twister	7	'twistә	n. 缠绕者, 缠绕机, 不老实的人	[医] 扭转器
 twisteroo	10	,twistә'ru:	n. <口>(叙述等过程中的)意想不到的转折, 峰回路转的叙述
-twisters	10	ˈtwɪstəz	n. 难题( twister的复数形式 ); 旋风; 旋转的人; <体>旋转球
+twisters	7	ˈtwɪstəz	n. 难题( twister的复数形式 ); 旋风; 旋转的人; <体>旋转球
 twistification	10	,twistifi'keiʃәn	n. 扭曲, 歪曲, ( 被) 扭曲( 或歪曲) 的事物
-twisting	6	'twistiŋ	[医] 扭转, 捩转
-twists	10	twists	v. 扭, 搓, 缠绕( twist的第三人称单数 ); 歪曲; 转动; 扭转
+twisting	3	'twistiŋ	[医] 扭转, 捩转
+twists	3	twists	v. 扭, 搓, 缠绕( twist的第三人称单数 ); 歪曲; 转动; 扭转
 twisty	8	'twisti	a. 扭曲的, 狡猾的, 不老实的	[法] 歪曲事实的, 不正直的
 twit	8	twit	vt. 责难, 愚弄, 嘲笑	n. 谴责, 责骂, 嘲笑
 twitch	5	twitʃ	vi. 急拉, 抽搐, 阵痛	vt. 急拉, 攫取, 抽动	n. 急拉, 抽搐, 阵痛
 twitchel	10	'twitʃәl	[英方]树篱间小道
 twitcher	9	twɪtʃə(r)	n. 观察研究稀有鸟类的人
-twitches	10	twitʃiz	n. （使）抽动, （使）颤动, （使）抽搐( twitch的名词复数 )
+twitches	5	twitʃiz	n. （使）抽动, （使）颤动, （使）抽搐( twitch的名词复数 )
 twitchfire	10	'twitʃ,faiә	野火
-twitching	8	'twitʃiŋ	[医] 颤搐
+twitching	5	'twitʃiŋ	[医] 颤搐
 twitchy	8	ˈtwɪtʃi	a. 抽搐的, 抽动的, 痉挛性的； 焦躁不安的
 twite	10	twait	n. 黄嘴朱顶雀
-twits	10	twɪts	n. 蠢人( twit的名词复数 ); 傻子; 笨蛋; 嘲笑
-twitted	10	twɪt	n. 挖苦；嘲笑	vt. 嘲笑；责难；愚弄
+twits	8	twɪts	n. 蠢人( twit的名词复数 ); 傻子; 笨蛋; 嘲笑
+twitted	8	twɪt	n. 挖苦；嘲笑	vt. 嘲笑；责难；愚弄
 twitter	8	'twitә	n. 啁啾, 唧唧喳喳声	vi. 啭, 啁啾, 颤抖	vt. 嘁嘁喳喳地讲, 抖动
 twitteration	10	,twitә'reiʃәn	n. 颤抖, 紧张
-twittered	10	'twɪtə	n. 微博客, 鸟叫声	vt. 吱吱叫；嘁嘁喳喳地讲
-twittering	9	'twitәriŋ	n. 呢喃
-twitters	10	ˈtwɪtəz	n. （鸟）叽叽喳喳的叫声( twitter的名词复数 ); 格格的笑声; 一个网站名称
+twittered	8	'twɪtə	n. 微博客, 鸟叫声	vt. 吱吱叫；嘁嘁喳喳地讲
+twittering	8	'twitәriŋ	n. 呢喃
+twitters	8	ˈtwɪtəz	n. （鸟）叽叽喳喳的叫声( twitter的名词复数 ); 格格的笑声; 一个网站名称
 twittery	10	t'wɪtərɪ	a. 易兴奋的, 爱格格地笑的
-twitting	10	twɪt	n. 挖苦；嘲笑	vt. 嘲笑；责难；愚弄
+twitting	8	twɪt	n. 挖苦；嘲笑	vt. 嘲笑；责难；愚弄
 twixt	10	twikst	prep. <诗>=between
 twizzle	10	'twizl	导纱钩
 twm	10	'ti:d'əbəlju:'em	abbr. traveling-wave maser 行波微波激射器
@@ -11764,7 +11764,7 @@ two	1	tu:	num. 二, 二个
 two fold	3	'tuːfəʊld	adj. 双重的；两倍的	adv. 双重地；两倍地
 two hundred	1	tu: ˈhʌndrəd	二百
 two pence	4		（英国的）两便士硬币
-two times	5		两次
+two times	1		两次
 two-arm	10	'tu:'ɑ:m	双臂
 two-bagger	10	'tu:'bæ^ә(r)	n. (=twobase hit)[棒]二垒打
 two-beam	10	'tu:b'i:m	双束
@@ -11805,7 +11805,7 @@ two-party	10	'tu:'pɑ:ti	a. 两党的
 two-photon	10	'tu:f'əʊtɒn	双光子
 two-piece	7		a. 两件构成一套的, 上下两件的
 two-piecer	10	'tu:'pi:sə	n. 两件成套的衣服, 两件套衣服
-two-pieces	10	'tu:p'i:sɪz	n. （游泳衣等）两件一套的( two-piece的复数形式 )
+two-pieces	7	'tu:p'i:sɪz	n. （游泳衣等）两件一套的( two-piece的复数形式 )
 two-pole	10	'tu:p'əʊl	两极
 two-position	10	'tu:pəz'ɪʃn	双位置
 two-pronged	10	'tu:prɔŋd	a. 双叉的, 二叉的；双尖的, 双支的；双管齐下的
@@ -11870,7 +11870,7 @@ tychopotamius	10	,taikәupә'tæmiәs	(=tychopotamous)池河浮游生物的, 池
 tycoon	6	tai'ku:n	n. 企业界大亨, 将军	[经] 企业界巨头, 企业家
 tycoonate	10	tai'ku:nit	n. <日> 将军职位, 将军政治, 幕府时代
 tycooness	10	,taiku:'nes	n. (企业界、政界等的)女巨头
-tycoons	10	taɪˈku:nz	n. <日><史>大君( tycoon的复数形式 ); 将军; <口>企业巨头; 大亨
+tycoons	6	taɪˈku:nz	n. <日><史>大君( tycoon的复数形式 ); 将军; <口>企业巨头; 大亨
 tycoonship	10	tai'ku:nʃip	n. (企业界、政界等的)巨头地位,巨头身份
 tydie	10	'tidi	兰山雀
 tye	9	tai	上横桁升降索具
@@ -11880,9 +11880,9 @@ tygan	10	'tai^әn	混合纤维聚合物
 tyger	10	tiɡ	n. (17世纪时的)双柄(或多柄)陶制大酒杯
 tygon	10	'tai^әn	聚乙烯
 tygoweld	10	'ti^әweld	环氧树脂复合粘合剂
-tying	7	'taiiŋ	tie的现在分词
+tying	2	'taiiŋ	tie的现在分词	n. 带子, 线, 鞋带, 领带, 领结, 关系, 束缚, 平局, 不分胜负	vt. 系, 打结, 扎, 约束, 与...成平局	vi. 结合, 打结, 不分胜负
 tyke	8	taik	n. 小孩子, 狗(尤指杂种狗), 卑鄙的人
-tykes	10	taɪks	n. 小孩( tyke的复数形式 ); <英方>野狗; 乡下佬; 粗鲁的家伙
+tykes	8	taɪks	n. 小孩( tyke的复数形式 ); <英方>野狗; 乡下佬; 粗鲁的家伙
 tylan	10	'tilәn	(=tylosin)泰乐菌素
 tylarus	10	'tilәrʌs	有垫的
 tylaster	10	'tailæstә	结星针
@@ -11956,10 +11956,10 @@ type-founder	10	'taip,faundə	n. 铸字工人
 type-script	10	'taɪpskr'ɪpt	打印体，打印原稿，打字原稿
 type-writer	10	'taɪpˌraɪtə	打字机
 typecast	8	'taipkɑ:st	vt. (根据演员体形与性格)分配角色, 浇铸(铅字)
-typecasting	9	'taip.kɑ:stiŋ	n. 铸字
-typed	7		vt. 打字（type的过去式和过去分词）
+typecasting	8	'taip.kɑ:stiŋ	n. 铸字
+typed	1		vt. 打字（type的过去式和过去分词）	n. 类型, 样式, 典型, 榜样, 标志, 符号, 型, 式	vi. 打字	vt. 作为代表, 测定类型, 用打字机打
 typeface	7	'taipfeis	n. 字面, 字体, 印出的文字(或图样)	[计] 字体, 字样
-typefaces	10	ˈtaipfeisiz	n. 字体, 字样, 打字机字体( typeface的复数形式 )
+typefaces	7	ˈtaipfeisiz	n. 字体, 字样, 打字机字体( typeface的复数形式 )
 typefounder	10	'taipfaundә	n. 铸字工人
 typefounding	10	'taipfaundiŋ	n. 铸字业
 typefoundry	10	'taipfaundri	n. 铸字工场
@@ -11969,10 +11969,10 @@ typel	10	'taipl	乙酸酯纤维
 typeofounding	10	ˊtaipfaundiŋ	n. 铸字业
 typeprinter	10	'taip,printә	字母印刷机, 印字电报机
 typer	10	taipә	n. 打字者, 打字员	[计] 打字机, 印刷机
-types	8		v. 打字（type的第三人称单数形式）
+types	1		v. 打字（type的第三人称单数形式）	n. 类型, 样式, 典型, 榜样, 标志, 符号, 型, 式	vi. 打字	vt. 作为代表, 测定类型, 用打字机打
 typescript	7	'taipskript	n. 用打字机打的文件
 typeset	9	'taipset	vt. 排版
-typesets	10	ˈtaipsets	v. 排字, 把书稿输入计算机( typeset的第三人称单数 )
+typesets	9	ˈtaipsets	v. 排字, 把书稿输入计算机( typeset的第三人称单数 )
 typesetter	8	'taipsetә	n. 排字工人, 排字机
 typesetting	7	'taip,setiŋ	n. 排字	a. 排字用的	[计] 排字
 typetron	10	'taiptrәn	高速字标管(一种具有字象存储能力的阴极射线管)
@@ -11981,7 +11981,7 @@ typewriter	5	'taip.raitә	n. 打字机
 typewriter jockey	5		打字员
 typewriter keyboard	5	ˈtaipˌraitə ˈki:bɔ:d	控制台打字机键盘
 typewriter ribbon	5		打字机色带
-typewriters	10	'taɪpraɪtəz	n. 打字机( typewriter的复数形式 )
+typewriters	5	'taɪpraɪtəz	n. 打字机( typewriter的复数形式 )
 typewriting	9	'taip,raitiŋ	n. 打字, 打字工作, 打字稿, 打字文件, (美)(非正式)机枪火力
 typewritten	7	'taipritn	a. 用打字机打出的
 typewrote	10	'taiprəut	v. 打字, 用打字机打( typewrite的过去式 )
@@ -12004,7 +12004,7 @@ typhomania	10	,taifәu'meinjә	n. 伤寒谵妄症候
 typhon	10	'taifɔn	n. 大喇叭；“台风” 导弹
 typhonic	10	tai'fɒnik	a. 台风的, 台风似的
 typhoon	7	tai'fu:n	n. 台风
-typhoons	10	taɪ'fu:nz	n. 台风( typhoon的复数形式 )
+typhoons	7	taɪ'fu:nz	n. 台风( typhoon的复数形式 )	n. 台风
 typhopaludism	10	taifә'pælju,dizm	伤寒型疟疾
 typhorubeloid	10	,taifәuru:'belɔid	麻疹样伤寒
 typhosepsis	10	,taifәu'sepsis	伤寒毒血症
@@ -12015,14 +12015,14 @@ typical	2	'tipikl	a. 典型的, 象征性的	[医] 典型的
 typicality	9	,tipi'kæliti	n. 典型性, 特征
 typically	3	'tipikәli	adv. 代表性地；作为特色地
 typification	8	.tipifi'keiʃәn	n. 典型化, 代表, 象征
-typified	10	ˈtɪpəˌfaɪd	v. 作为…的典型( typify的过去式和过去分词 ); 具有…的特征; 代表; 象征
-typifies	10	ˈtɪpəˌfaɪz	v. 作为…的典型( typify的第三人称单数 ); 具有…的特征; 代表; 象征
+typified	6	ˈtɪpəˌfaɪd	v. 作为…的典型( typify的过去式和过去分词 ); 具有…的特征; 代表; 象征
+typifies	6	ˈtɪpəˌfaɪz	v. 作为…的典型( typify的第三人称单数 ); 具有…的特征; 代表; 象征
 typiform	10	'tipifɔ:m	正常型
 typify	6	'tipifai	vt. 代表, 象征, 为...之典型
-typifying	10	ˈtɪpəˌfaɪŋ	v. 作为…的典型( typify的现在分词 ); 具有…的特征; 代表; 象征
-typing	6	'taipiŋ	n. 打字, 键入	[计] 键入
+typifying	6	ˈtɪpəˌfaɪŋ	v. 作为…的典型( typify的现在分词 ); 具有…的特征; 代表; 象征
+typing	1	'taipiŋ	n. 打字, 键入	[计] 键入
 typist	6	'taipist	n. 打字员
-typists	10	ˈtaipists	n. 打字员( typist的复数形式 )
+typists	6	ˈtaipists	n. 打字员( typist的复数形式 )	n. 打字员
 typo	8	'taipәu	n. 排印(或打字)错误, 印刷工, 排字工
 typogenesis	10	,taipә'dʒenisis	典型发生
 typograph	10	'taipә,^rɑ:f	vt.活版印制(邮票)
@@ -12039,7 +12039,7 @@ typology	7	tai'pɒlәdʒi	n. 象征论, 象征主义, 类型学	[医] 类型学;
 typomorphic	10	,taipә'mɔ:fik	类吗啡的, 标型的
 typonym	10	'taipәnim	类型名称, 模式名称
 typophile	10	'taipә,fail	印刷品或印刷术爱好者
-typos	10	'taipәus	打字稿
+typos	8	'taipәus	打字稿
 typoscript	10	'taipәskript	n. 打字稿, 打字文件
 typosis	10	'taipәsis	周期性疾病
 typotelegraph	10	'taipә'telә,^rɑ:f	打印电报
@@ -12052,31 +12052,31 @@ tyrannic	10	ti'rænik	a. 暴君的, 专横的, 专制的, 暴虐的, 残酷的
 tyrannical	7	tai'rænikl	a. 暴虐的, 暴君的, 残暴的
 tyrannically	10	tiˊrænikәli	adv. 暴虐地;专横地
 tyrannicide	10	tai'rænisaid	n. 诛弑暴君, 诛杀暴君者
-tyrannies	10	ˈtirəniz	n. 暴虐( tyranny的复数形式 ); 专横; 暴行; 暴政
+tyrannies	5	ˈtirəniz	n. 暴虐( tyranny的复数形式 ); 专横; 暴行; 暴政
 tyrannize	9	'tirәnaiz	vi. 施行暴政, 实行专制统治, 欺压
-tyrannized	10	ˈtirənaizd	v. 施行暴政, 实施集权统治, 横行霸道( tyrannize的过去式和过去分词 )
-tyrannizes	10	ˈtirənaiziz	v. 施行暴政, 实施集权统治, 横行霸道( tyrannize的第三人称单数 )
-tyrannizing	10	ˈtirənaizɪŋ	v. 施行暴政, 实施集权统治, 横行霸道( tyrannize的现在分词 )
+tyrannized	9	ˈtirənaizd	v. 施行暴政, 实施集权统治, 横行霸道( tyrannize的过去式和过去分词 )
+tyrannizes	9	ˈtirənaiziz	v. 施行暴政, 实施集权统治, 横行霸道( tyrannize的第三人称单数 )
+tyrannizing	9	ˈtirənaizɪŋ	v. 施行暴政, 实施集权统治, 横行霸道( tyrannize的现在分词 )
 tyrannosaur	8	ti'rænә,sɔ:, tai-	(=tyrannosaurus)[动]恐龙
 tyrannosaurus	8	ti.rænә'sɒ:rәs	n. 霸王龙
 tyrannous	9	'tirәnәs	a. 暴虐的, 压制的
 tyrannously	10	ˊtirәnәsli	adv. 暴虐地;压制地
 tyranny	5	'tirәni	n. 专制, 暴政	[法] 苛政, 暴政, 专横
 tyrant	6	'taiәrәnt	n. 暴君	[法] 专制君主, 暴君, 压制他人者
-tyrants	10	ˈtaɪərənts	n. 专制统治者( tyrant的复数形式 ); 暴君似的人; （古希腊的）僭主; 严酷的事物
+tyrants	6	ˈtaɪərənts	n. 专制统治者( tyrant的复数形式 ); 暴君似的人; （古希腊的）僭主; 严酷的事物
 tyratol	10	'tirәtɔl	氨基甲酸百里酚酯
 tyratron	10	'tirәtrɔn	电子管
 tyre	4	'taiә	n. 轮胎	vt. 装轮胎于
 tyrein	10	'tairiin	凝固酪蛋白
 tyrell	8		n. (Tyrell)人名；(英、德、瑞典)蒂雷尔
-tyres	10	taɪəz	n. 轮胎( tyre的复数形式 )
+tyres	4	taɪəz	n. 轮胎( tyre的复数形式 )	n. 轮胎	vt. 装轮胎于
 tyro	9	'tairәu	n. 初学者, 生手, 新手
 tyrol	9	ti'rәjl,'tirәjl, ti:'rәjl	n. 蒂罗尔
 tyrolean	9	ti'rəuliən	n. 提洛尔人	a. 提洛尔人的；提洛尔区居民的（等于Tyrolese）
 tyroma	10	tai'rәumә	干酪样瘤
 tyron	8	'tairәn	[美]泰纶(高强力粘胶长丝)
 tyrone	7	ti'rәun	蒂龙(男子名)
-tyros	10	'taɪərəʊz	n. 初学者, 新手, 生手( tyro的名词复数 )
+tyros	9	'taɪərəʊz	n. 初学者, 新手, 生手( tyro的名词复数 )
 tyrosal	10	ti'rәusәl	水杨酸安替比林
 tyrosamine	10	tirәu'sæmi:n	酪胺
 tyrosin	10	'taɪərɒzɪn	酪氨酸

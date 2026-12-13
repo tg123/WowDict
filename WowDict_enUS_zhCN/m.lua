@@ -46,9 +46,9 @@ macaroncelli	10	,mækә'rәunsәli	细管状通心粉, 长条形夹心糖果, �
 macaroni	6	.mækә'rәuni	n. 通心面, 纨绔子弟
 macaronic	10	.mækә'rɒnik	a. 两种语言混合的	n. 两种语言混合的诗文
 macaronies	10	ˌmækəˈrəʊni:z	n. 意大利粉, 通心面( macaroni的名词复数 ); 通心粉
-macaronis	10	ˌmækəˈrəʊni:z	n. 意大利粉, 通心面( macaroni的名词复数 ); 通心粉
+macaronis	6	ˌmækəˈrəʊni:z	n. 意大利粉, 通心面( macaroni的名词复数 ); 通心粉
 macaroon	8	.mækә'ru:n	n. 蛋白杏仁饼干
-macaroons	10	,mækə'ruːn	n. 蛋白杏仁饼干
+macaroons	8	,mækə'ruːn	n. 蛋白杏仁饼干
 macarthur	7	mæ'kɑ:θә, mәk'ɑ:θә	n. 麦克阿瑟(美国五星上将)
 macau	9		n. 澳门（中国地名）
 macaulay	7	mә'kɔ:li	麦考利(姓氏)
@@ -78,7 +78,7 @@ macene	10	'meisi:n	肉豆蔻萜烯
 macer	10	'meisә	(=macebearer)执权杖者
 maceral	10	'mæsә,ræl	煤中矿物组分的细微组织, 煤素质
 macerate	9	'mæsәreit	vi. 浸软, 消瘦	vt. 把...浸软, 使消瘦
-macerates	10	'mæsəreɪt	vt. 把…浸软；使…消瘦	vi. 浸软；消瘦
+macerates	9	'mæsəreɪt	vt. 把…浸软；使…消瘦	vi. 浸软；消瘦
 maceration	10	,mæsә'reiʃәn	n. 浸软, 浸渍, 浸解, 消瘦, 饿瘦	[化] 浸渍
 macfadyen	8		n. (Macfadyen)人名；(英)麦克法迪恩
 macfarlane	8	mәk'fɑ:lin	麦克法兰大衣
@@ -95,7 +95,7 @@ machel	9		n. (Machel)人名；(英)梅切尔；(莫)马谢尔
 macher	10	'mɑ:hər	n. （德）实干的人；做事效率高的人；（自我感觉了不起的）大人物
 machera	10	mә'keәrә,-'kiә-	n. (古埃及和古希腊时的)双刃弯刀
 machete	6	mә'tʃeiti	n. 大砍刀	[化] 马歇特; 丁草胺
-machetes	10	mɑ:'tʃeiti	n. 弯刀；大砍刀；马谢特琴	n. (Machete)人名；(西)马切特；(葡)马谢特
+machetes	6	mɑ:'tʃeiti	n. 弯刀；大砍刀；马谢特琴	n. (Machete)人名；(西)马切特；(葡)马谢特
 machiavelli	8	.mɑ:kjɑ:'veli:	n. 马基雅弗利
 machiavellian	8	.mækiә'veliәn	a. 马基雅弗利的, 狡猾的	n. 权谋政治家
 machicolate	10	mæ'tʃikәuleit	vt. 开堞眼(枪眼)
@@ -127,14 +127,14 @@ machine-gunning	10	məˈʃi:n ˈɡʌniŋ	v. 用机关枪射击，扫射( machine
 machine-hour	10	mә'ʃi:n'ajә(r)	n. 机器工时
 machine-made	10	mә'ʃi:nmeid	a. 机器制的, 固定型式的, 千篇一律的	[机] 机械制作的
 machineable	10	mә'ʃi:nәbl	a. 可加工的
-machined	8		vt. 用机器制造, 用机器加工（machine的过去式与过去分词形式）
+machined	1		vt. 用机器制造, 用机器加工（machine的过去式与过去分词形式）
 machinelike	10	mә'ʃi:nlaik	a. 机器般的
 machineman	10	mә'ʃi:nmәn	n. 印刷工人, 钻石工人
 machiner	10	mə'ʃiːn	n. 机床, 机器, 机械；机关, 机构	a. 机器的, 机械的；机制的	vt. 用机器制造(加工)：；用缝纫机制作；用电动机印刷
 machinery	3	mә'ʃi:nәri	n. 机器, 机械装置, 机构	[化] 机械
-machines	8		n. 机器；机械（machine的复数）
+machines	1		n. 机器；机械（machine的复数）	n. 机器, 机械装置, 机构, 自动售货机, 机械般工作的人	vt. 以机器制造
 machineshop	10	mә'ʃi:nʃɔp	机工车间, 机械车间, 机器房
-machining	8	mә'ʃi:niŋ	[机] 机制
+machining	1	mә'ʃi:niŋ	[机] 机制
 machinist	7	mә'ʃi:nist	n. 机械师, 机械安装修理工, 机械工	[机] 机匠, 机器技工
 machinize	10	mә'ʃi:naiz	vt.使像机器, 使成为机器
 machisma	10	mɑ:'tʃi:zmә	n. 女强人气概
@@ -160,7 +160,7 @@ mackie	7		麦凯
 mackinaw	9	'mækinɒ:	n. 麦基诺毛毯, 由麦基诺毛毯制成的短衣
 mackinnon	8		n. (MacKinnon)人名；(英)麦金农
 mackintosh	7	'mækintɒʃ	n. 马金托什防水布, 马金托什雨衣	[化] 防水胶布; 胶布雨衣
-mackintoshes	10	'mækɪntɒʃ	n. 橡皮布防水衣；橡皮布
+mackintoshes	7	'mækɪntɒʃ	n. 橡皮布防水衣；橡皮布
 mackintoshite	10	'mækintɔ,ʃait	黑铀钍石, 钍脂铅铀矿
 mackle	10	'mækl	n. 墨污, 污斑[点], 重叠印刷
 macklin	9		n. (Macklin)人名；(英)麦克林
@@ -200,7 +200,7 @@ macrobiosis	10	,mækrәubai'әusis	n. 长寿,长命
 macrobiostamonic	10	,mækrәubaiәu'stæmɔnik	具宿存雄蕊的
 macrobiota	10	,mækrәubai'әutә	大型生物群, 大型生物区[系]
 macrobiotic	8	,mækrәubai'ɔtik	a. 能促进长寿的, 长命的	[医] 长寿的, 延年的, 大生物区的
-macrobiotics	10	.mækrәubai'ɒtiks	n. 长寿法
+macrobiotics	8	.mækrәubai'ɒtiks	n. 长寿法
 macroblast	10	'mækrә,blɑ:st	巨成红细胞, 幼巨红细胞
 macroblepharia	10	,mækrәble'feәriә	巨脸
 macrocarpa	10	,mækrә'kɑ:pә	n. 〈植〉大果柏
@@ -235,7 +235,7 @@ macrodemography	10	,mækrәdi:'mɔ^rәfi	总体人口统计学
 macrodome	10	'mækrә,dәum	长轴坡面
 macrodont	10	'mækrәdɔnt	a. 巨牙的
 macroeconomic	6	-mik	n. 整体经济
-macroeconomics	8	,mækrәu,i:kә'nɔmiks	n. 整体经济学, 宏观经济学	[经] 宏观经济学
+macroeconomics	6	,mækrәu,i:kә'nɔmiks	n. 整体经济学, 宏观经济学	[经] 宏观经济学
 macroeconomist	9	,mækrəʊɪ'kɒnəmɪst	n. 宏观经济学家
 macroeffect	10	,mækrәi'fekt	宏观效应
 macroengineering	10	'mækrәj,endʒi'niәriŋ	n. [亦用作定语]大规模工程
@@ -328,7 +328,7 @@ macroprism	10	,mækrә'prizәm	长轴柱
 macroprocedure	10	,mækrәprә'si:dʒә	常量法
 macroreaction	10	,mækrәri(:)'ækʃәn	宏观反应
 macrorheology	10	,mækrәri:'ɔlәdʒi	宏观流变学
-macros	10	'mækrɔs	n. 宏命令, 宏指令；巨指令（macro复数形式）
+macros	7	'mækrɔs	n. 宏命令, 宏指令；巨指令（macro复数形式）
 macrosahline	10	,mækrә'sɑ:lain	大叶鸭脚木灵
 macroscale	10	'mækrәskeil	n. 大规模, 宏观尺度
 macrosclere	10	'mækrәskliә	大骨片, 大骨针(海绵)
@@ -375,7 +375,7 @@ maculanin	10	'mækjulәnin	钾淀粉
 macular	10	'mækjulә	a. 有斑点的, 有污点的	[医] 斑[点]的
 maculate	8	'mækjuleit	a. 有斑点的, 有污点的	vt. 使有斑点, 使有污点
 maculated	8		有斑点的
-maculating	10	'mækjʊleɪt	vt. 使有污点；弄污	a. 有污点的
+maculating	8	'mækjʊleɪt	vt. 使有污点；弄污	a. 有污点的
 maculation	10	.mækju'leiʃәn	n. 斑点, 污点, 玷污	[医] 成斑[点]
 maculature	10	'mækjulә,tʃuә	废页
 maculose	10	'mækjulәus	[地质]斑结状
@@ -397,7 +397,7 @@ madagascan	10	ˌmædə'ɡæskən	a. 马达加斯加的
 madagascar	7	mædә'^æskә	n. 马达加斯加岛
 madam	4	'mædәm	n. 女士, 夫人
 madame	4	'mædәm	n. 夫人, 小姐, 太太, 女士, 主妇, (非正式)喜欢差使/指使别人的女子, 鸨母
-madams	10	'mædəmz	n. 女士( madam的名词复数 ); 小姐; 喜欢指使他人的年轻妇女; （妓院的）鸨母
+madams	4	'mædəmz	n. 女士( madam的名词复数 ); 小姐; 喜欢指使他人的年轻妇女; （妓院的）鸨母
 madapolams	10	,mædә'pɔlәms	[英]马德波勒姆细布
 madar	10	məˈdɑ:	n. 大牛角瓜，牛角瓜
 madarosis	10	.mædәu'rәusis	n. 睫毛脱落	[医] 睫毛脱落, 眉毛脱落
@@ -405,18 +405,18 @@ madbrain	10	'mædbrein	n. <古>性急的人, 鲁莽的人, 头脑发热的人
 madbrained	10	'mædbrein	n. [古词]性急的人；头脑发热的人	a. [废语] ＝mad-brained
 madcap	8	'mædkæp	a. 鲁莽的, 冲动的	n. 鲁莽的人
 madden	6	'mædn	vt. 使发狂, 激怒	vi. 发狂, 发怒
-maddened	9		(madden 的过去分词) vt. 使发狂, 激怒	vi. 发狂, 发怒
-maddening	7	'mædniŋ	a. 令人发狂的, 激怒的, 使人气极的
+maddened	6		(madden 的过去分词) vt. 使发狂, 激怒	vi. 发狂, 发怒
+maddening	6	'mædniŋ	a. 令人发狂的, 激怒的, 使人气极的
 maddeningly	8	'mædnɪŋlɪ	adv. 令人发狂地, 使人恼火地
-maddens	10	'mæd(ə)n	vt. 使疯狂；激怒	vi. 发狂	n. (Madden)人名；(英、意、捷)马登
-madder	9	'mædә	n. 茜草属的植物, 茜草根, 人造茜草染料	[化] 茜草
-maddest	10	'mædɪst	mad（疯狂的）的最高级形式
+maddens	6	'mæd(ə)n	vt. 使疯狂；激怒	vi. 发狂	n. (Madden)人名；(英、意、捷)马登
+madder	3	'mædә	n. 茜草属的植物, 茜草根, 人造茜草染料	[化] 茜草
+maddest	3	'mædɪst	mad（疯狂的）的最高级形式	a. 疯狂的, 发疯的, 生气的, 愚蠢的, 狂欢的	n. 狂怒
 madding	9	'mædiŋ	a. 发狂的, 狂乱的
 maddish	10	'mædiʃ	a. 有点疯狂(或发怒)的
 maddison	9		麦迪逊（姓氏）
 maddock	9		马多克
 maddox	8		马多克斯（人名）
-made	7	meid	a. 人工制成的, 成功的, 创造的	make的过去式和过去分词
+made	1	meid	a. 人工制成的, 成功的, 创造的	make的过去式和过去分词
 made-up	10	'meid'ʌp	a. 作成的, 化妆过的, 制成的, 捏造的	[法] 虚构的, 捏造的, 编制的
 madefact	10	'mædәfækt	弄湿
 madeira	5	mә'diәrә	n. 马德拉群岛, 马德拉白葡萄酒
@@ -432,7 +432,7 @@ maderization	10	mә,diәrai'zeiʃәn;-ri'z-	n. (白酒保存过久或贮藏不�
 maderizing	10	'mædәraiziŋ	马德拉化(马德拉葡萄酒的酸化法)
 madge	6	mædʒ	n. 马奇（女子名）
 madhouse	8	'mædhaus	n. 精神病院, 极为吵闹的场所
-madhouses	10	'mædhaʊs	n. 精神病院；极为吵闹的场所
+madhouses	8	'mædhaʊs	n. 精神病院；极为吵闹的场所
 madia	10	'meidiә	oil麻迪菊油(可用作橄榄油的代用品)
 madid	10	'mædid	a. 潮湿的,湿润的, 泪汪汪的
 madigan	9		n. (Madigan)人名；(英、瑞典)马迪根
@@ -440,7 +440,7 @@ madison	7	'mædisn	n. 麦迪逊（姓氏）；麦迪逊（美国城市）
 madisonite	10	'mædisә,nait	炉渣石
 madly	6	'mædli	adv. 发狂地, 精神失常地, 愚蠢地
 madman	6	'mædmәn	n. 疯子, 精神病患者	[法] 疯子, 狂人
-madmen	10	'mædmən	n. 疯子, 狂人；精神病患者
+madmen	6	'mædmən	n. 疯子, 狂人；精神病患者
 madness	4	'mædnis	n. 疯狂, 愚蠢的行为	[医] 狂, 疯狂
 madonna	5	mә'dɒnә	n. 圣母玛利亚, 圣母像
 madonna lily	5		白色百合花
@@ -461,7 +461,7 @@ madrier	10	'mædriә	军用厚橡木板
 madrigal	7	'mædrigәl	n. 情歌, 小调, 重唱歌曲
 madrigaler	10	'mædrɪg(ə)l	n. 抒情短诗；情歌；(无伴奏的)重唱歌曲
 madrigalist	10	'mædrɪɡəlɪst	情歌作曲家
-madrigals	10	'mædrɪg(ə)l	n. 情歌；小曲	n. (Madrigal)人名；(西)马德里加尔
+madrigals	7	'mædrɪg(ə)l	n. 情歌；小曲	n. (Madrigal)人名；(西)马德里加尔
 madrilene	10	'mædrilen,,mædri'len	n. [烹](通常结冻后冷吃的)番茄清炖肉汤
 madrilenian	10	,mɑ:dri'li:niən	a. ,n. Madrid的变形
 madrona	10	mə'drəʊnjə	n. 浆果鹃
@@ -471,7 +471,7 @@ madupite	10	'mædjupait	透辉金云白榴岩
 maduro	10	mә'duәrәu	a. 色深味浓的烟草做的, (雪茄)色深味浓的
 maduromycosis	10	,mædʒurәmai'kәusis	足分枝菌病, 足菌肿
 madwoman	8	'mædwumәn	n. 狂女, 疯女
-madwomen	10	'mædwʊmən	n. 疯女, 狂女
+madwomen	8	'mædwʊmən	n. 疯女, 狂女
 madwort	10	'mædwә:t	庭荠属植物
 madzoon	10	mɑ:d'zu:n	n. 亚美尼亚酸奶
 mae	7	mei	a. （苏格兰）更多（等于more）
@@ -548,7 +548,7 @@ magical realism	4		= magic realism
 magically	6		adv. 用魔法地；如魔法般地
 magicam	10	'mædʒikæm	(电子)魔相机
 magician	5	mә'dʒiʃәn	n. 魔术家, 幻术家, 术士
-magicians	10	məˈdʒɪʃənz	n. 魔术师( magician的复数形式 ); 巫师; 术士; 施妖术的人
+magicians	5	məˈdʒɪʃənz	n. 魔术师( magician的复数形式 ); 巫师; 术士; 施妖术的人
 magicore	10	'mæ^ikɔ:	高频铁粉芯
 magill	8		n. (Magill)人名；(英、法)马吉尔
 magilp	10	mә'^ilp	n. 油画用的油, 似冻子之油画材料
@@ -558,12 +558,12 @@ magister	9	mә'dʒistә	古罗马或中世纪的教师
 magisterial	7	.mædʒi'stiәriәl	a. 长官的, 威严的, 有权威的	[法] 长官的, 有权威的, 专横的
 magisterially	9	mædʒɪ'stɪərɪəlɪ	adv. 威严地
 magisterium	7	.mædʒis'tiәriәm	n. (天主教的)教诲职责
-magistracies	10	ˈmædʒɪstrəsi:z	n. 地方行政官, 执法官, 地方行政官员的职位( magistracy的名词复数 )
+magistracies	9	ˈmædʒɪstrəsi:z	n. 地方行政官, 执法官, 地方行政官员的职位( magistracy的名词复数 )
 magistracy	9	'mædʒistrәsi	n. 长官的职位, 地方行政长官	[法] 裁判司署, 地方法庭
 magistral	10	'mædʒistrәl	a. 教师的, 长官的, 主要的	[医] 按方配制的
 magistrand	10	'mædʒistrɑ:nd	研究生(苏格兰大学攻读文科硕士学位的学生)
 magistrate	3	'mædʒistreit	n. 长官, 法官, 推事	[法] 司法行政官, 治安法官, 地方法官
-magistrates	10	ˈmædʒistrits	n. 地方法官, 治安官( magistrate的复数形式 )
+magistrates	3	ˈmædʒistrits	n. 地方法官, 治安官( magistrate的复数形式 )
 magistrature	10	'mædʒistrәtjuә	n. 长官的职位, 地方行政长官
 maglev	8	'mæ^lev	n. & adj.磁力悬浮火车(的)
 maglevs	10	'mæɡlevs	abbr. magnetically-levitated superfast trains 磁悬浮高速列车; magnetica
@@ -617,17 +617,17 @@ magnetic resonance imaging	5	mæɡˈnetik ˈrezənəns iˈmædʒiŋ	磁共振成
 magnetic strip	4	mæɡˈnetik strip	磁条, 磁片
 magnetic stripe	4	mæɡˈnetik straip	（卡片或文件上的）磁条
 magnetically	8		adv. 有磁力地；有吸引力地
-magnetics	9	mæg'netiks	n. 磁学	[化] 磁学
+magnetics	4	mæg'netiks	n. 磁学	[化] 磁学
 magnetisation	10	,mæ^nitai'zeiʃәn;-ti'z-	n. <主英>=magnetization
 magnetise	9	'mæ^nitaiz	vt. 使磁化, 使有磁力, 使生磁性, 使醉迷, 吸引
-magnetised	10	'mægnɪtaɪzd	a. 被磁化的
+magnetised	9	'mægnɪtaɪzd	a. 被磁化的
 magnetism	6	'mægnitizm	n. 磁性, 吸引力, 磁学, 催眠术	[化] 磁学
 magnetist	10	'mæ^nitist	n. 磁学家, 催眠术家
 magnetite	9	'mægnitait	n. 磁铁矿	[医] 磁铁矿
 magnetizable	10	'mæ^nitaizәbl	可磁化的, 能产生磁性的
 magnetization	8	.mægnitai'zeiʃәn	n. 磁化	[化] 磁感应强度
 magnetize	8	'mægnitaiz	vt. 使带磁力, 吸引	vi. 受磁
-magnetized	9	'mægnə,taɪz	磁化的
+magnetized	8	'mægnə,taɪz	磁化的
 magnetizer	10	'mæ^nitaizә	n. 磁化器	[计] 导磁体
 magneto	9	mæg'ni:tәu	n. 磁发电机	[电] 永磁发电机
 magneto-optic	10	'mæɡni:təʊ'ɒptɪk	a. 磁光的, 磁场对光线的影响的
@@ -663,7 +663,7 @@ magnetostatics	10	mæ^,ni:tәj'stætiks	[复]n.[用作单][物]静磁学
 magnetostrictor	10	mæ^,ni:tәu'striktә	磁致伸缩体
 magnetrol	10	'mæ^nitrɔl	磁放大器
 magnetron	9	'mægnitrɒn	n. 磁控管	[化] 磁控管
-magnets	10	'mæɡnɪts	n. 磁铁, 磁体( magnet的复数形式 ); 有吸引力的人[物]; 磁石; 吸铁石
+magnets	4	'mæɡnɪts	n. 磁铁, 磁体( magnet的复数形式 ); 有吸引力的人[物]; 磁石; 吸铁石
 magnettor	10	'mæ^nitә	谐波型磁放大器, 二次谐波型磁性调制器
 magnicide	10	'mæ^nisaid	n. (行刺要人的)重大谋杀
 magnific	10	mæ^'nifik	a. 壮丽的, 宏伟的, 夸大的, 得意洋洋的, 崇高的
@@ -674,11 +674,11 @@ magnificence	7	mæg'nifisns	n. 富丽堂皇, 华丽, 宏大
 magnificent	3	mæg'nifisnt	a. 华丽的, 高尚的, 宏伟的
 magnificently	7	mæɡ'nɪfɪsntlɪ	adv. 壮丽地; 宏伟地; 极好地; 出色地
 magnifico	9	mæg'nifikәu	n. 贵族, 大官, 显要人物
-magnified	8		a. 放大的
+magnified	5		a. 放大的
 magnifier	8	'mægnifaiә	n. 放大镜, 放大器	[化] 放大镜
-magnifies	10	ˈmæɡnifaiz	v. 放大( magnify的第三人称单数 ); 扩大; 夸大; 夸奖
+magnifies	5	ˈmæɡnifaiz	v. 放大( magnify的第三人称单数 ); 扩大; 夸大; 夸奖
 magnify	5	'mægnifai	vt. 放大, 扩大, 赞美, 夸大	vi. 有放大能力
-magnifying	7	'mæ^nifaiiŋ	[医] 放大的
+magnifying	5	'mæ^nifaiiŋ	[医] 放大的
 magniloquence	10	mæg'nilәukwәns	n. 夸张的话, 大言, 自负
 magniloquent	8	mæg'nilәukwәnt	a. 使用夸大文句的, 夸张的, 吹牛的
 magniotriplite	10	,mæ^niә'triplait	镁磷锰矿
@@ -703,12 +703,12 @@ magnoscope	10	'mæ^nәu,skәup	电听诊器
 magnotest	10	'mæ^nәtest	手表磁性检查仪
 magnox	8	'mæ^nɔks	n. 镁诺克斯合金
 magnum	7	'mæ^nәm	[医] 大, 头状骨
-magnums	10	'mægnəm	n. 大酒瓶（容量为1.5升）；头状骨
+magnums	7	'mægnəm	n. 大酒瓶（容量为1.5升）；头状骨
 magnus	5	'mæ^nәs	[医] 大的
 magnusson	9		n. (Magnusson)人名；(挪)马格努松；(瑞典)芒努松；(英)马格努森
 magot	10	'mæ^әt, mɑ:'^әu	(中国及日本的瓷器或象牙制品等的、装在瓶盖等上面作捏手的) 奇形偶像
 magpie	6	'mægpai	n. 鹊, 珍种家鸽, 饶舌的人	a. 鹊的, 有收集癖的
-magpies	10	'mægpɚɪz	n. 喜鹊（magpie的复数形式）
+magpies	6	'mægpɚɪz	n. 喜鹊（magpie的复数形式）	n. 鹊, 珍种家鸽, 饶舌的人	a. 鹊的, 有收集癖的
 magritte	8		马格里特（人名）
 magron	10	mæ^'rɔn	氯酸镁
 magslep	10	'mæ^slep	旋转变压器
@@ -728,7 +728,7 @@ mahalo	10	mɑː'hɑːləʊ	n. [夏威夷语]感谢；谢意
 mahalstick	10	'mɑ:hәl,stik	支腕杖
 maharaja	9	,mɑ:hә'rɑ:dʒә	n. 印度王公, 土帮主
 maharajah	8	mɑ:hə'rɑ:dʒə	n. （印度的）土邦主, 王公（的称号）
-maharajas	10	,mɑː(h)ə'rɑːdʒə; ,məhɑː-	n. （印度的）王公
+maharajas	9	,mɑː(h)ə'rɑːdʒə; ,məhɑː-	n. （印度的）王公
 maharanee	10	mɑ:hә'rɑ:ni	n. <印> 王公之妻, 女君主
 maharani	10	maːhәˊraːniː	n. maharaja[h] 之妻
 maharashtra	9	,mɑ:hə'rɑ:ʃtrə	n. 马哈拉施特拉邦（印度西部邦）
@@ -770,7 +770,7 @@ maidenish	10	'meidniʃ	a. 少女的, 似少女的
 maidenlike	10	'meidәnlaik	a. 处女般的, 柔和的
 maidenliness	10	'meidnlinis	n. 少女的特性, 合乎少女身份的举动
 maidenly	9	'meidnli	a. 像处女的, 温柔的, 文雅的
-maidens	10	ˈmeidnz	n. 处女( maiden的复数形式 ); 少女; 未婚女子; （板球运动）未得分的一轮投球
+maidens	6	ˈmeidnz	n. 处女( maiden的复数形式 ); 少女; 未婚女子; （板球运动）未得分的一轮投球
 maidhood	10	'meidhjd	n. 处女性, 处女时代
 maiding	10	meɪd	n. 女仆；少女	vt. 侍候；做新娘的女傧相	vi. 当女仆
 maidless	10	'meidlis	a. 没有侍女的,不雇女仆的
@@ -811,29 +811,29 @@ mail-order	10	ˌmeɪl'ɔ:də	a. 邮购的
 mail-shot	10	'melʃɑt	n. 邮寄广告
 mailable	10	'meilәbl	a. 可邮寄的
 mailbag	8	'meilbæg	n. 邮袋
-mailbags	10	'meɪlbæg	n. 邮袋；邮差背包
+mailbags	8	'meɪlbæg	n. 邮袋；邮差背包
 mailboat	10	'meilbәjt	n. (装运邮件的)邮船
 mailbox	5	'meilbɒks	n. 邮筒, 邮箱	[计] 邮箱, 电子邮箱
 mailcatcher	10	'meil,kætʃә(r)	n. 邮包取送器(从邮包吊杆接取或发送邮包的装置)
 mailclad	10	'meɪlklæd	n. 穿盔甲的人
 mailcoach	10	'meilkәjtʃ	n. [铁]邮政车,邮车
-mailed	8	meild	a. 披甲的, 装甲的
+mailed	3	meild	a. 披甲的, 装甲的
 mailer	8	'meilә	n. 邮寄者, 邮船, 包装邮件的东西
-mailers	10	'meɪlə(r)	n. 邮寄者；邮船；邮寄的广告；邮件收发机	n. (Mailer)人名；(英)梅勒
-mailing	5	'meiliŋ	n. 邮寄, 投递, 邮件, 农场租金
-mailings	10	'meɪlɪŋ	n. 邮寄；邮件；（苏格兰）农场租金	a. 邮递的	v. 邮寄；给…装甲（mail的ing形式）	n. (Mailing)人名；(捷)迈林
+mailers	8	'meɪlə(r)	n. 邮寄者；邮船；邮寄的广告；邮件收发机	n. (Mailer)人名；(英)梅勒
+mailing	3	'meiliŋ	n. 邮寄, 投递, 邮件, 农场租金
+mailings	3	'meɪlɪŋ	n. 邮寄；邮件；（苏格兰）农场租金	a. 邮递的	v. 邮寄；给…装甲（mail的ing形式）	n. (Mailing)人名；(捷)迈林
 maillot	10	mɑ:'jәu	n. 紧身衣
 mailman	7	'meilmæn	n. 邮递员
-mailmen	10	'meɪlmən	n. 邮差, 邮递员
+mailmen	7	'meɪlmən	n. 邮差, 邮递员
 mailorder	10	'meɪlədər	n. 邮购订单; 函购
 mailroom	8	'meɪlru:m	邮件收发室
-mails	8		n. 邮件（mail的复数形式）
+mails	3		n. 邮件（mail的复数形式）	n. 邮件, 邮政, 邮递, 盔甲	vt. 邮寄, 给...穿盔甲	[计] 邮件
 mailshot	8	ˈmeɪlʃɒt	n. 邮寄广告
 maim	7	meim	vt. 使残废, 使不能工作, 使伤残	[医] 伤残, 残废
 maimed	7	meimd	a. 受伤的, 残废的
 maimedness	10	'meɪmdnɪs	n. 残废；重伤
-maiming	9		[法] 伤害他人身体
-maims	10	meɪm	vt. 使残废	n. (Maim)人名；(意、罗)马伊姆
+maiming	7		[法] 伤害他人身体
+maims	7	meɪm	vt. 使残废	n. (Maim)人名；(意、罗)马伊姆
 main	1	mein	n. 主要部分, 干线, 体力, 力量, 主群组	a. 主要的, 重要的, 全力的	[计] 主群组
 main chance	1		主要机会
 main character	1		主要人物
@@ -864,7 +864,7 @@ mainland	4	'meinlәnd	n. 大陆, 本土	[法] 大陆
 mainlander	10	ˈmeɪnlændə	n. 本土人, 大陆人
 mainline	6		n. 主线, 干线	vt.vi. (美)(非正式)把(毒品)直接注射入静脉
 mainliner	10	'meinlainә	n. 主干线列车
-mainlines	10	'meɪn,laɪn	n. 主线；静脉注射	vt. 把海洛因等毒品直接注入静脉	vi. 沉溺于；注入	a. 主流的；沿干线的；传统的
+mainlines	6	'meɪn,laɪn	n. 主线；静脉注射	vt. 把海洛因等毒品直接注入静脉	vi. 沉溺于；注入	a. 主流的；沿干线的；传统的
 mainly	2	'meinli	adv. 主要地, 大抵
 mainmast	9	'meinmɑ:st	n. 主桅
 mainour	10	'meinә	n. <旧>[英律]在盗贼身上搜到的赃物
@@ -879,7 +879,7 @@ mainstay	6	'meinstei	n. 主桅支索, 支柱, 中流砥柱
 mainstream	3	'meinstri:m	n. 主流
 mainstreamed	9		使……成为主流（mainstreamed是mainstream的过去形式）
 mainstreamer	10	'meɪnstriːm	n. (河流的)主流, (事物的)主流；主要倾向, 主要趋势, 主要潮流	a. 主流的, 主要倾向的；(在婚姻和道德上)反映(或符合)主流的	vt.,vi. 把(残疾儿童等)安排在正规班级学习, (把残疾人)转入正规班级或工作岗位[参较 traditional]
-mainstreaming	8	'mein.stri:miŋ	n. 回归主流；主流化
+mainstreaming	3	'mein.stri:miŋ	n. 回归主流；主流化
 mainstreet	10	'meinstri: t	vi.<美> <加拿大> 在大街上进行竞选活动
 maintain	1	mein'tein	vt. 维持, 维修, 保持, 坚持, 供养, 主张	[化] 维修
 maintain discipline	2		维持纪律
@@ -887,11 +887,11 @@ maintain equilibrium	4		保持平衡
 maintain oneself	5		自立,坚持己见
 maintain order	1		维持秩序
 maintainable	9		a. 可维持的, 可维修的, 可保持的, 可供养的, 可主张的, 可坚持的
-maintained	7		a. 被保持的
+maintained	1		a. 被保持的
 maintainer	9	men'teinә	[医] 保持器
-maintaining	9		[化] 维护; 保养
+maintaining	1		[化] 维护; 保养
 maintainor	10	mei'teinә(r)	n. [律]( 英美刑法) 犯包揽诉讼罪者
-maintains	10	meinˈteinz	v. 保持( maintain的第三人称单数 ); 保养; 坚持; 保卫
+maintains	1	meinˈteinz	v. 保持( maintain的第三人称单数 ); 保养; 坚持; 保卫
 maintenance	3	'meintәnәns	n. 维护, 保持, 维修, 生活费用, 坚持, 扶养	[计] 维护; 维修
 maintenance fuck	4		为免伴侣抱怨缺少性生活而发生的性行为（粗俗）
 maintenance man	3	ˈmeintinəns mæn	维修员，维护员
@@ -907,7 +907,7 @@ mais	9		n. 芒果黄
 maisie	5	'meizi	n. 梅齐(Margaret 的昵称)(f.)
 maison	8		n. （法）商店；房屋；家庭；公司
 maisonette	7	,meizә'net	n. 小屋, 小住宅, (公寓大楼中)占两层楼面的一套公寓, (二层楼的)公寓房子
-maisonettes	10	,meɪzə'net	n. 公寓；小房屋
+maisonettes	7	,meɪzə'net	n. 公寓；小房屋
 maisonnette	10	.meizә'net	n. 小屋
 maist	10	meist	a. , adv.& n.<苏格兰>= most
 maister	9		n. (Maister)人名；(俄)迈斯特尔
@@ -921,7 +921,7 @@ maja	10	'mɑ:hɑ:	n. 穿着俗艳的美女
 majestic	5	mә'dʒestik	a. 宏伟的, 庄严的
 majestical	10	mә'dʒestikl	a. 宏伟的, 庄严的
 majestically	7	mə'dʒestɪklɪ	adv. 雄伟地; 庄重地; 威严地; 崇高地
-majesties	10	ˈmædʒistiz	n. 雄伟( majesty的名词复数 ); 庄严; 陛下; 王权
+majesties	4	ˈmædʒistiz	n. 雄伟( majesty的名词复数 ); 庄严; 陛下; 王权
 majesty	4	'mædʒәsti	n. 最高权威, 威严, 王权, 雄伟, 庄严
 majid	9		n. 蜘蛛蟹	n. (Majid)人名；(阿拉伯、伊朗)马吉德；(西)马希德
 majlis	8	mædʒ'lis	n. (伊朗)议会
@@ -945,17 +945,17 @@ majorant	10	'meidʒәrәnt	强[控制]函数, 优函数
 majorca	7	mә'dʒɔ:kә, -'jɔ:-	n. 马略卡岛（位于西班牙东部）
 majordomo	9	.meidʒә'dәumәu	n. 男管家, 男总监
 majore	9		n. (Majore)人名；(意)马约雷；(葡)马若雷
-majored	10	'meɪdʒə	a. 主要的；重要的；主修的；较多的	n. [人类] 成年人；主修科目；陆军少校	vi. 主修	n. (Major)人名；(西)马霍尔；(法)马若尔；(捷、德、塞、瑞典)马约尔；(英)梅杰
+majored	9	'meɪdʒə	a. 主要的；重要的；主修的；较多的	n. [人类] 成年人；主修科目；陆军少校	vi. 主修	n. (Major)人名；(西)马霍尔；(法)马若尔；(捷、德、塞、瑞典)马约尔；(英)梅杰
 majorette	9	,meidʒә'ret	n. 鼓手队长, 军乐队队长或指挥
-majorettes	10	,meɪdʒə'ret	n. 鼓手队长；军乐队队长或指挥
+majorettes	9	,meɪdʒə'ret	n. 鼓手队长；军乐队队长或指挥
 majoritarian	8	mә.dʒɒri'tєәriәn	n. 多数主义者
 majoritarianism	10	mədʒɒrɪteə'rɪənɪzəm	多数主义
-majorities	10	məˈdʒɔritiz	n. 多数( majority的名词复数 ); （获胜的）票数; 票数差距; 法定年龄
+majorities	1	məˈdʒɔritiz	n. 多数( majority的名词复数 ); （获胜的）票数; 票数差距; 法定年龄
 majority	1	mә'dʒɒriti	n. 多数, 大半	[计] 多数逻辑
 majority leader	1	məˈdʒɔriti ˈli:də	多数党领袖
 majority opinion	2		主要意见书
 majorly	9		非常地；极端地
-majors	8		n. 专业；主修（major的复数）
+majors	1		n. 专业；主修（major的复数）	n. 主修课, 成年人, 陆军少校	a. 主要的, 较多的, 大部分的, 成年的, 严重的	vi. 主修
 majuscule	10	mә'dʒʌskju:l	n. 大字, 大写字母	a. 大字的, 大写的
 makable	10	'meikәbl	a. 可制作的；可标记的
 makar	10	'mɑ:kә(r), 'mei-	n. <苏格兰>诗人
@@ -982,7 +982,7 @@ make a difficulty	1		不同意,反对
 make a discovery	3		作出发现
 make a distinction	2		区分,区别
 make a draft	3		起草,打草稿;提款
-make a drawing	2		打图样
+make a drawing	1		打图样
 make a drive	1		驾驶,开车
 make a dust	3		骚动,闹事,制造麻烦
 make a face	1		做鬼脸
@@ -995,9 +995,9 @@ make a gold	2		射中靶心
 make a halt	4		停留,停顿,停住
 make a hit	1		获得成功
 make a hole	2		钻孔,打眼;大量消耗
-make a killing	3		爆发,突然赚取一大笔钱
+make a killing	1		爆发,突然赚取一大笔钱
 make a leg	1		弯一腿行礼
-make a living	2		谋生, 挣钱度日, 维持生活
+make a living	1		谋生, 挣钱度日, 维持生活
 make a mark	2		作记号
 make a match	2		做媒,撮合,使成夫妇;配成一对,结成夫妇
 make a mess	3		制造混乱;拉屎,解大便
@@ -1153,14 +1153,14 @@ make into	1		把...制成..., 使转变为
 make it	1		及时抵达, 做成
 make it up	1		和好,言归于好;赔偿某人的损失
 make judgment about	2		对…作判断,判断…
-make known	3	meik nəʊn	使知晓，传达; 表明; 揭晓; 泄漏
+make known	1	meik nəʊn	使知晓，传达; 表明; 揭晓; 泄漏
 make land	1		看见陆地
 make light of	1		轻视
 make like	1		模仿, 扮演
 make little of	1		不重视, 不理解
 make love	1	meik lʌv	做爱; 表达对…的爱
 make market of	1		把...作为赚钱的机会, 把...作为赚钱的目的
-make marks on	4		在…留下痕蹟
+make marks on	2		在…留下痕蹟
 make mention of	1		提到
 make merit with	3		理应受到…的感激
 make merry	5		作乐
@@ -1227,12 +1227,12 @@ make sure that	1		查明, 弄确实, 弄清楚, 保证, 设法一定做到, 务�
 make talk	1		闲谈, 引起议论
 make tea	2		泡, 沏茶
 make term	1		达成协议
-make terms	2		达成协议
+make terms	1		达成协议
 make the bed	1		铺床
 make the grade	2		成功, 爬上陡坡
 make the headline	3		成为报上的头条新闻,突然出名,轰动一时
 make the land	1		看到陆地,到岸
-make the running	3		开头, 带头
+make the running	1		开头, 带头
 make the scene	1		露面, 参与
 make the tea	2		沏茶, 泡茶
 make through	1	meik θru:	n. 使…通过使…度过
@@ -1276,8 +1276,8 @@ makeweight	9		n. 补足重量的东西, (喻)平衡力, 无关重要的人, 非�
 maki	9		n. [日]真希（女子名, 也可作为姓氏）
 makimono	10	,mɑ:ki'mәjnәj	<日>n.书画卷轴
 makin	9		梅金（人名）
-making	4	'meikiŋ	n. 制造, (手工)制造业, 制作, 形成, 发展, 要素, 内在因素, 赚头, 制造物
-making love	4	ˈmeɪkɪŋ lʌv	云雨
+making	1	'meikiŋ	n. 制造, (手工)制造业, 制作, 形成, 发展, 要素, 内在因素, 赚头, 制造物
+making love	1	ˈmeɪkɪŋ lʌv	云雨
 making-up	10	'meɪkɪŋ'ʌp	包装
 makite	10	'meikait	无水碱芒硝
 makkoli	10	'mækәli	<朝鲜语>n.麦酒(一种含酒精的淡褐色浑浊饮料)
@@ -1319,7 +1319,7 @@ maladept	10	,mælә'dept	a. 不熟练的,不内行的
 maladjusted	8	.mælә'dʒʌstid	a. 失调的, 不适应环境的
 maladjustive	10	'mælә'dʒʌstiv	a. 不利于调节的, 引起调节不良的,引起失调的
 maladjustment	8	.mælә'dʒʌstmәnt	n. 失调, 欠整理, 不适应	[医] 适应不良
-maladjustments	10	,mælə'dʒʌstmənt	n. 失调, 不适应
+maladjustments	8	,mælə'dʒʌstmənt	n. 失调, 不适应
 maladminister	10	.mælәd'ministә	vt. 胡乱处理
 maladministration	8	mælәdminis'treiʃ(ә)n	n. 管理不善, 弊政	[法] 管理不善, 弊政
 maladroit	9	.mælә'drɒit	a. 笨拙的, 拙劣的, 愚钝的
@@ -1363,7 +1363,7 @@ malaya	7	mә'leiә	n. 马来亚
 malayan	9	mә'leiәn	n. 马来人[语]	a. 马来半岛的, 马来人[语]的
 malaysia	5	mә'leiziә	n. 马来西亚	[经] 马来西亚
 malaysian	7	mә'leiziәn	a. 马来西亚的	n. 马来西亚人
-malaysians	10	məˈleiziənz	n. 马来群岛（的）( Malaysian的复数形式 ); 马来西亚（的）
+malaysians	7	məˈleiziənz	n. 马来群岛（的）( Malaysian的复数形式 ); 马来西亚（的）
 malbrouck	10	'mæl,bruk	狗尾猴
 malc	8		n. (Malc)人名；(波)马尔茨
 malchite	10	'mæl,kait	微闪长岩
@@ -1375,7 +1375,7 @@ malconduct	10	mæl'kɔndʌkt	n. (尤指公职人员的)胡作非为,错误行为
 malconformation	10	'mælkɔnfɔ:'meiʃәn	n. 不完善形态, 畸形结构( 尤指身体各部分之间的不相称)
 malcontent	8	'mælkәntent	a. 抱不平的, 不满的, 不服的	n. 不满现状的人
 malcontented	10	ˈmælkənˈten(t)əd	a. 不满的；不满现状的；反抗的
-malcontents	10	'mælkəntent	a. 不满的；不服的	n. 不满现状的人；反抗者
+malcontents	8	'mælkəntent	a. 不满的；不服的	n. 不满现状的人；反抗者
 malcrystalline	10	,mæl'kristәlain	残晶的, 过渡形结晶的
 maldanid	10	mæl'dænid	缩头虫
 malden	9	'mɔ:ldən	n. 莫尔登（姓氏, 岛屿名）
@@ -1400,7 +1400,7 @@ maledictory	10	.mæli'diktәri	a. 诅咒的, 坏话的
 malee	10	'mɑ:li:	n. <印英> = mali
 malefaction	10	.mæli'fækʃәn	n. 罪行, 罪恶	[法] 犯罪, 犯罪行为, 罪行
 malefactor	8	'mælifæktә	n. 罪人, 犯人, 坏人	[法] 罪犯, 作恶者
-malefactors	10	'mælɪ,fæktə	n. 作恶者；罪犯；坏人
+malefactors	8	'mælɪ,fæktə	n. 作恶者；罪犯；坏人
 malefactress	10	'mælifæktris	n. 女罪犯, 作恶的女人,坏女人
 malefic	10	mә'lefik	a. 邪恶的, 恶毒的, 有害的
 maleficence	10	mә'lefisns	n. 罪行, 罪恶, 有害	[法] 有害, 罪行, 恶行
@@ -1422,8 +1422,8 @@ malfeasant	10	mæl'fi:znt	a. 行为不正的, 不法行为的	n. 行为不正者
 malformation	7	.mælfɒ:'meiʃәn	n. 变形(体), 畸形	[医] 畸形, 变形
 malformed	8	mæl'fɒ:md	a. 变形的, 畸形的
 malfunction	6	.mæl'fʌŋʃәn	n. 故障, 失灵, 疾病	vi. 发生故障, 不起作用	[计] 故障
-malfunctioned	10	mælˈfʌŋkʃənd	发生故障(malfunction的过去式与过去分词)
-malfunctioning	8	mæl'fʌŋkʃənɪŋ	出故障
+malfunctioned	6	mælˈfʌŋkʃənd	发生故障(malfunction的过去式与过去分词)
+malfunctioning	6	mæl'fʌŋkʃənɪŋ	出故障
 mali	7	'mɑ:li	n. 马里
 malian	8	'mɑ:liən	n. 马里人	a. 马里的；马里人的
 maliasmus	10	,mæli'æsmәs	(马)鼻疽
@@ -1437,7 +1437,7 @@ malign	7	mә'lain	a. 有害的, 恶性的, 有恶意的	vt. 诽谤, 说坏话
 malignancy	7	mә'lignәnsi	n. 恶意, 邪恶, 恶性肿瘤	[医] 恶性
 malignant	5	mә'lignәnt	a. 有恶意的, 恶性的, 有害的	[化] 恶性的
 malignantly	10	məlɪɡ'nəntlɪ	adv. 怀恶意地; 恶毒地; 有害地; 恶性地
-maligned	8		vt. 污蔑, 诽谤（malign的过去式与过去分词形式）
+maligned	7		vt. 污蔑, 诽谤（malign的过去式与过去分词形式）
 maligner	10	mә'lainә	n. 诽谤者, 中伤者	[法] 诽谤者, 中伤者
 malignin	10	mә'li^nain	毒曲菌素
 malignity	10	mә'ligniti	n. 恶意, 歹意, 恶性	[法] 极端憎恨, 极大的恶意, 恶意言行
@@ -1446,10 +1446,10 @@ malik	6	'mɑ:lik	n. (巴基斯坦的)酋长
 maline	10	mæˊliːn	n. 一种坚韧的比利时产细丝网
 malines	10	mæ'li:n	n. 梅希林花边
 malinger	9	mә'liŋgә	vi. 装病	[医] 诈病, 装病
-malingered	10	mə'lɪŋgə	vi. 装病以逃避职责
+malingered	9	mə'lɪŋgə	vi. 装病以逃避职责
 malingerer	9		n. 装病逃差者, 装病以逃避职责的人	[医] 诈病者, 装病者
-malingerers	10	mə'liŋgərə	n. 装病逃差者
-malingers	10	mə'lɪŋgə	vi. 装病以逃避职责
+malingerers	9	mə'liŋgərə	n. 装病逃差者
+malingers	9	mə'lɪŋgə	vi. 装病以逃避职责
 malingery	10	mә'liŋ^әri	n. 装病
 malinois	10	'mælinɔis	玛伦牧羊犬
 malinowski	8		马利诺夫斯基（人名）
@@ -1485,7 +1485,7 @@ malleolus	9	mә'li:әlәs	n. 踝	[医] 踝
 mallet	7	'mælit	n. 木槌, 球棍, 棒	[化] 大锤; 手锤
 malleus	9	'mæliәs	n. 锤骨	[医] 锤骨, [马]鼻疽
 mallia	8		n. (Mallia)人名；(意、法、马耳他)马利亚
-malling	9	'mɔ:liŋ	n. 在一地区内兴建“购物中心”之行动过多；时常花时间在“购物中心”买东西或作社交活动	n. (Malling)人名；(德、葡、丹、瑞典、英)马林	v. 打伤；虐打（mall的ing形式）
+malling	3	'mɔ:liŋ	n. 在一地区内兴建“购物中心”之行动过多；时常花时间在“购物中心”买东西或作社交活动	n. (Malling)人名；(德、葡、丹、瑞典、英)马林	v. 打伤；虐打（mall的ing形式）
 mallon	9		n. (Mallon)人名；(德、法)马隆；(英)马伦；(西)马略恩
 mallorca	9	mɑ:'jɔ:kә, mɑ:l'jɔ:rkɑ:	马略卡岛[西班牙东部](巴利阿里群岛中的最大岛)
 mallorizer	10	,mælә'raizә	马拉林巴氏杀菌器, 瞬间巴氏杀菌器
@@ -1493,7 +1493,7 @@ mallory	8		n. 马洛里合金
 malloseismic	10	,mælәu'saizmik	频重震区的
 mallotoxin	10	,mælә'tɔksin	粗糠柴毒, 卡马拉素
 mallow	8	'mælәu	n. 锦葵	[医] 锦葵
-mallows	10	'mæləʊ	n. 锦葵；锦葵属植物	n. (Mallow)人名；(英)马洛
+mallows	8	'mæləʊ	n. 锦葵；锦葵属植物	n. (Mallow)人名；(英)马洛
 malloy	10	'mælɔi	镍钼铁超(级)导磁合金
 malm	10	mɑ:m	n. 白垩土
 malmaison	10	mæl'meizәn	n. 法国石竹
@@ -1525,10 +1525,10 @@ malpass	8		n. (Malpass)人名；(英)马尔帕斯
 malposition	10	.mælpә'ziʃәn	n. 位置不正, 胎位不正	[医] 错位, 异位
 malpositioned	10	,mælpə'zɪʃən	n. 【医学】错位，位置异常
 malpractice	5	mæl'præktis	n. 不当治疗, 不端行为, 渎职	[医] 疗法失当, 医疗差错
-malpractices	10	mælp'ræktɪsɪz	不正之风；舞弊
+malpractices	5	mælp'ræktɪsɪz	不正之风；舞弊
 malt	5	mɒ:lt	n. 麦芽	a. 麦芽的, 含麦芽的, 用麦芽作的	vt. 使成麦芽, 用麦芽处理	vi. 发麦芽
 malta	5	'mɒ:ltә	n. 马尔他
-malted	8	ˈmɔ:ltɪd	a. （大麦）被制成麦芽的
+malted	5	ˈmɔ:ltɪd	a. （大麦）被制成麦芽的
 maltene	10	'mɔ:lti:n	沥青中溶于低分子饱和烃的成分
 maltese	7	.mɒ:l'ti:z	a. 马尔他的	n. 马尔他人, 马尔他语
 maltesite	10	'mɔ:ltisait	空晶石
@@ -1541,8 +1541,8 @@ malthus	9	'mælθəs	n. 马尔萨斯（人名）	n. (Malthus)人名；(英)马�
 malthusian	8	mæl'θju:zjәn	a. 马尔萨斯的	n. 马尔萨斯主义者
 maltin	10	'mɔ:ltin	麦芽糖酶
 maltine	10	'mɔ:lti:n	麦芽制品
-malting	8	'mɔ:ltiŋ	n. 麦粒发芽, 制成麦芽糖, 麦芽作坊	n. 麦芽制造(法), 麦芽作坊
-maltings	8		(malting 的复数) n.麦粒发芽, 制成麦芽糖, 麦芽作坊	n. 麦芽制造(法), 麦芽作坊
+malting	5	'mɔ:ltiŋ	n. 麦粒发芽, 制成麦芽糖, 麦芽作坊	n. 麦芽制造(法), 麦芽作坊
+maltings	5		(malting 的复数) n.麦粒发芽, 制成麦芽糖, 麦芽作坊	n. 麦芽制造(法), 麦芽作坊
 maltitol	10	'mɔ:ltitәl	麦芽糖醇
 maltman	10	'mɔ:ltmәn	n. 制造(或出售)麦芽的人
 maltoflavin	10	,mɔ:ltәu'flævin	麦芽黄素
@@ -1553,11 +1553,11 @@ maltose	10	'mɒ:ltәus	n. 麦芽糖	[化] 麦芽糖
 maltosuria	10	,mɔ:ltәu'sju:riә	麦芽糖尿
 maltotriose	10	,mɔ:ltәu'triɔs	麦芽三糖
 maltreat	9	mæl'tri:t	vt. 虐待, 滥用	[法] 粗暴对待, 虐待, 乱用
-maltreated	10	mæl'triːt	vt. 虐待；滥用；粗暴对待
+maltreated	9	mæl'triːt	vt. 虐待；滥用；粗暴对待
 maltreater	10	mæl'tri:tə	n. maltreat（虐待, 乱用）的变形
-maltreating	10	mæl'triːt	vt. 虐待；滥用；粗暴对待
+maltreating	9	mæl'triːt	vt. 虐待；滥用；粗暴对待
 maltreatment	7		[法] 虐待, 粗暴对待
-maltreats	10	mæl'triːt	vt. 虐待；滥用；粗暴对待
+maltreats	9	mæl'triːt	vt. 虐待；滥用；粗暴对待
 maltster	9	'mɒ:ltstә	n. 麦芽制造(或出售)者
 maltworm	10	'mɔ:lt,w\\\\:m	n. 豪饮者, 酒徒
 malty	9	'mɒ:lti	a. 麦芽的, 有麦芽的, 喝醉的
@@ -1582,14 +1582,14 @@ mamaliga	10	,mɑ:mә'li:^ә	n. (罗马尼亚的)玉米面粥,玉米面糊
 maman	7		[地名] [印度尼西亚] 马曼
 mamani	10	'mæmәni	黄叶槐
 mamanite	10	,mæmә'nait	杂卤石
-mamas	10	'mæmə; mə'mɑː	n. 妈妈（口语）	n. (Mama)人名；(多哥、赞、贝宁)马马
+mamas	4	'mæmə; mə'mɑː	n. 妈妈（口语）	n. (Mama)人名；(多哥、赞、贝宁)马马
 mamatele	10	'mæmәtelә	马马特勒风(西西里岛的西北风)
 mamba	9	'mɑ:mbә	n. 树眼镜蛇	[医] 窄头眼镜蛇(南非产)
-mambas	10	ˈmɑ:mbəz	n. 树眼睛蛇, 曼巴（非洲有毒树蛇）( mamba的复数形式 )
+mambas	9	ˈmɑ:mbəz	n. 树眼睛蛇, 曼巴（非洲有毒树蛇）( mamba的复数形式 )
 mambo	8	'mɑ:mbәu	n. 曼博舞, 曼博音乐	vi. 跳曼博舞
-mamboed	10	ˈmɑ:mbəud	v. 曼波, 曼波音乐（源于古巴黑人音乐）( mambo的过去式和过去分词 )
-mamboing	10	ˈmɑ:mbəuɪŋ	v. 曼波, 曼波音乐（源于古巴黑人音乐）( mambo的现在分词 )
-mambos	10	ˈmɑ:mbəuz	n. 曼波, 曼波音乐（源于古巴黑人音乐）( mambo的名词复数 )
+mamboed	8	ˈmɑ:mbəud	v. 曼波, 曼波音乐（源于古巴黑人音乐）( mambo的过去式和过去分词 )
+mamboing	8	ˈmɑ:mbəuɪŋ	v. 曼波, 曼波音乐（源于古巴黑人音乐）( mambo的现在分词 )
+mambos	8	ˈmɑ:mbəuz	n. 曼波, 曼波音乐（源于古巴黑人音乐）( mambo的名词复数 )
 mameluke	10	'mæmәlu:k	n. 奴隶
 mamet	9		马梅特
 mameter	10	'mɑ:mitә	马赫表
@@ -1608,7 +1608,7 @@ mammalian	6	mæ'meiljәn	n. 哺乳动物	a. 哺乳动物的
 mammality	10	,mә'mæliti	哺乳动物
 mammalogy	10	mæ'mælәdʒi	n. 哺乳动物学	[医] 哺乳动物学
 mammary	8	'mæmәri	a. 乳房的	[医] 乳房的
-mammas	10	'mæmə; mə'mɑː	n. 妈妈；乳房	n. (Mamma)人名；(意)马马
+mammas	7	'mæmə; mə'mɑː	n. 妈妈；乳房	n. (Mamma)人名；(意)马马
 mammectomy	10	mә'mektәmi	n. 乳房切除术
 mammee	10	mæ'mi:	n. 曼密苹果树, 其果实
 mammegen	10	'mæmәdʒen	激乳腺素, 乳腺发育激素
@@ -1617,7 +1617,7 @@ mammered	10	'mæmə	vi. [英国方言]；口吃	vt. 使慌乱，使困惑
 mammet	10	'mæmit	偶象
 mammey	10	mæ'mi:, -'mei	n. 曼密苹果树(一种美洲热带树), 曼密苹果
 mammie	10	'mæmi	n. 妈咪, 保姆
-mammies	10	'mæmɪ	n. 妈咪；保姆
+mammies	8	'mæmɪ	n. 妈咪；保姆
 mammifer	10	'mæmifә(r)	n. <古> = mammal
 mammiferous	10	mæ'mifәrәs	a. 有乳房的
 mammiform	10	'mæmifɔ:m	a. 乳房状的	[医] 乳房形的
@@ -1639,7 +1639,7 @@ mammonite	10	'mæmәnait	n. 拜金主义者
 mammoplasia	10	,mæmә'pleiziә	[生理]乳腺生长
 mammose	10	'mæmәus	a. 具乳突形突起的	n. 年幼的鲟鱼
 mammoth	6	'mæmәθ	n. 猛犸, 庞然大物	a. 猛犸似的, 巨大的
-mammoths	10	'mæməθ	n. 长毛象；猛犸象；庞然大物	a. 巨大的, 庞大的；猛犸似的
+mammoths	6	'mæməθ	n. 长毛象；猛犸象；庞然大物	a. 巨大的, 庞大的；猛犸似的
 mammotomy	10	mæ'mɔtәmi	乳房切开术
 mammular	10	'mæmjulә	由小乳头组成的
 mammy	8	'mæmi	n. 妈妈, 保姆
@@ -1685,8 +1685,8 @@ manaca	10	'mænәkә	番茉莉
 manaccanite	10	'mænәkә,nait	磁铁钴矿
 manacine	10	'mænәsi:n	番茉莉碱
 manacle	8	'mænәkl	n. 手铐, 束缚	vt. 给...上手铐, 束缚
-manacled	10	'mænək(ə)l	n. 束缚；手铐	vt. 束缚；给…上手铐
-manacling	10	'mænək(ə)l	n. 束缚；手铐	vt. 束缚；给…上手铐
+manacled	8	'mænək(ə)l	n. 束缚；手铐	vt. 束缚；给…上手铐
+manacling	8	'mænək(ə)l	n. 束缚；手铐	vt. 束缚；给…上手铐
 manada	10	mә'nɑ:dә	马群(尤指育种用的马群)
 manage	1	'mænidʒ	vi. 处理	vt. 管理, 控制, 维持, 达成, 经营, 运用
 manage about	1		设法应付,处理,解决
@@ -1698,20 +1698,20 @@ manage with	1		用…对付
 manage without	1		没有…也能应付,设法不用
 manageability	9	.mænidʒә'biliti	n. 易办, 易处理, 顺从
 manageable	5	'mænidʒәbl	a. 易办的, 易管理的, 易控制的
-managed	5		a. 与中央化计划及管制有关的；托管的
+managed	1		a. 与中央化计划及管制有关的；托管的
 management	1	'mænidʒmәnt	n. 经营, 支配, 管理	[化] 管理处
 management personnel	3	ˈmænidʒmənt ˌpə:səˈnel	管理人员
 manager	1	'mænidʒә	n. 经理, 管理员, 管理器	[计] 管理器
 manageress	7	'mænidʒәris	n. 女经理, 女管理人	[经] 女经理, 女管理人员
-manageresses	10	,mænɪdʒə'res; 'mænɪdʒərɪs	n. （英）女经理；（英）女管理人
+manageresses	7	,mænɪdʒə'res; 'mænɪdʒərɪs	n. （英）女经理；（英）女管理人
 managerial	4	.mænә'dʒiәriәl	a. 管理的	[经] 管理上的, 经营上的
 managerialism	10	,mæni'dʒiәriәlizәm	管理主义
 managerialist	10	,mæni'dʒiәriәlist	n. 经理主义拥护者(或鼓吹者)	a. 经理主义的,经理主义拥护者(或鼓吹者)的
 managerially	9		adv. managerial的变形
 managership	10	'mænidʒәʃip	n. 经理地位	[经] 经理身份, 管理人身份
-managing	3	'mænidʒiŋ	a. 管理的, 节约的	[法] 管理的, 主管的, 善于经营的
-managing director	3	ˈmænidʒiŋ diˈrektə	n. 总经理; 常务董事
-managing editor	3		编辑主任,主编
+managing	1	'mænidʒiŋ	a. 管理的, 节约的	[法] 管理的, 主管的, 善于经营的
+managing director	1	ˈmænidʒiŋ diˈrektə	n. 总经理; 常务董事
+managing editor	2		编辑主任,主编
 managua	8	mә'nɑ:^wә	n. 马那瓜（尼加拉瓜首都）
 manaia	10	mә'naiә	蹲着的雕塑像(毛利人雕刻中经常出现的形象)
 manak	10	'mænæk	n. (爱斯基摩人用的)海豹打捞器
@@ -1753,7 +1753,7 @@ mandarine	10	'mændәri:n	n. 官话, 普通话, 满清官吏, 中国柑桔	a. �
 mandarining	10	'mænd(ə)rɪn	n. (中国清朝九品及九品以上的)官吏；(年长或保守的)政界要人, 官僚, 达官贵人	a. 中国式服装的；紧身马褂的；官僚的；保守的
 mandatary	10	'mændәtәri	受托人,代理人
 mandate	3	'mændeit	n. 命令, 指令, 要求	vt. 委任统治
-mandated	7		a. 委托统治的
+mandated	3		a. 委托统治的
 mandator	10	'mændeitә	n. 命令者, 委任者	[经] 委任者, 命令者
 mandatories	10	ˈmændəˌtɔ:ri:z	n. 受托管理国( mandatory的名词复数 )
 mandatory	4	'mændәtәri	a. 命令的, 托管的	[经] 受托者, 命令者
@@ -1769,7 +1769,7 @@ mander	9		n. 曼德（河名）
 mandeville	6		n. 曼德维尔（牙买加城市名）
 mandi	10	'mʌndi	n. (印度的)大市场, 大菜市, 大集市
 mandible	7	'mændibl	n. 颚, 上颚, 嘴的上(或下)部	[医] 下颌骨
-mandibles	10	'mændɪb(ə)l	n. 下颌骨；上颚, 嘴的上部
+mandibles	7	'mændɪb(ə)l	n. 下颌骨；上颚, 嘴的上部
 mandibula	10	mæn'dibjulә	下颌骨
 mandibular	8	mæn'dibjulә	a. 颚的	[医] 下颌[骨]的
 mandibulation	10	,mændibju'leiʃәn	鸟用嘴整理营巢材料
@@ -1784,14 +1784,14 @@ mandit	10	'mændit	[印尼]一种渔船
 mandola	10	mæn'dәjlә	n. 大型曼陀琳(琴)
 mandolin	7	'mændәlin	n. 曼陀林(琴)
 mandoline	9	mændə'li:n	n. 曼陀林（一种一琵琶类乐器）(mandolin)
-mandolins	10	'mændəlɪn; mændə'lɪn	n. 曼陀林（一种琵琶乐器）
+mandolins	7	'mændəlɪn; mændə'lɪn	n. 曼陀林（一种琵琶乐器）
 mandoris	10	'mændәris	咽间裂
 mandorla	10	mæn'dɔ:lә	圣像画中人体周围放射出来的柔和的光, (椭圆形)装饰板[图案]
 mandragorine	10	mæn'dræ^әri:n	毒参茄碱
 mandrake	9	'mændreik	n. 曼德拉草	[医] 毒参茄, 普达非伦根, 北美鬼臼根
-mandrakes	10	'mændreɪk	n. 曼德拉草（可作镇静药用）
+mandrakes	9	'mændreɪk	n. 曼德拉草（可作镇静药用）
 mandrel	9	'mændril	n. 心轴	[医] 轴柄
-mandrels	10	'mændr(ə)l	n. （圆形）心轴
+mandrels	9	'mændr(ə)l	n. （圆形）心轴
 mandrill	10	'mændril	n. 山魈	[医] 山魈
 mandrills	10	'mændrɪl	n. [脊椎] 山魈（西非洲产的大沸沸）
 mandrin	10	'mændrin	细探针
@@ -1808,7 +1808,7 @@ maned	10	meind	a. 有鬃毛的
 manege	10	mæ'neiʒ	n. 驯马术, 马术练习场
 manengine	10	'mænendʒin	坑内升降机
 manent	10	'mɑ:nent	vi. 留在台上（舞台用语）
-manes	10	'meini:z	n. 灵魂；阴间的诸神
+manes	6	'meini:z	n. 灵魂；阴间的诸神
 manet	8	'mɑ:net	vi.(他或她)留在台上(用作舞台指示语)
 manetei	10	mә'neti	马内蒂月季
 maneton	10	'mænәtәn	轴颈, 曲轴颈
@@ -1817,9 +1817,9 @@ manetotropism	10	,mænә'tɔtrә,pizәm	向磁性运动
 maneuver	5	mә'nu:vә	n. 演习, 调遣, 策略	v. 调遣, 演习, 用计
 maneuverability	7	mә.nu:vәrә'biliti	n. 操纵灵活性, 机动性	[化] 机动性
 maneuverable	8	mә'nu:vәrәbl	a. 操作灵活的, 有机动性的
-maneuvered	10	məˈnu:vəd	v. 移动, 用策略( maneuver的过去式和过去分词 ); 操纵
-maneuvering	7	mə'nu:vərɪŋ	v. 移动, 用策略( maneuver的现在分词 ); 操纵
-maneuvers	10	məˈnu:vəz	n. 策略, 谋略, 花招( maneuver的名词复数 )
+maneuvered	5	məˈnu:vəd	v. 移动, 用策略( maneuver的过去式和过去分词 ); 操纵
+maneuvering	5	mə'nu:vərɪŋ	v. 移动, 用策略( maneuver的现在分词 ); 操纵
+maneuvers	5	məˈnu:vəz	n. 策略, 谋略, 花招( maneuver的名词复数 )
 maney	10	'meini	鬃毛似的
 manfred	7	'mænfred	曼弗雷德(男子名)
 manful	8	'mænful	a. 男子气概的, 坚定的, 勇敢的, 果断的
@@ -1864,8 +1864,8 @@ mangrolle	10	['mæŋ^rәul	n. 红树丛林
 mangrove	6	'mæŋgrәuv	n. 红树属树木
 mangy	8	'meindʒi	a. 疥癣的, 污秽的
 manhandle	7	'mænhændl	vt. 人工推动, 粗暴地对付
-manhandles	10	'mænhænd(ə)l	vt. 粗暴地对付；人工推动
-manhandling	10	'mænhænd(ə)l	vt. 粗暴地对付；人工推动
+manhandles	7	'mænhænd(ə)l	vt. 粗暴地对付；人工推动
+manhandling	7	'mænhænd(ə)l	vt. 粗暴地对付；人工推动
 manhater	10	'mæn,heitә	愤世嫉俗者
 manhattan	5	mæn'hætәn	n. 曼哈顿
 manhead	10	'mænhed	孔盖, 人孔盖
@@ -1890,25 +1890,25 @@ manichean	9	mæni'kiәn	n. 摩尼教	a. 摩尼教的, 摩尼教徒的
 manicotti	9	,mænә'kɔti	[单复同]n.[烹](中间塞乳酪的)番茄沙司烙通心粉
 manicure	7	'mænikjuә	n. 修指甲术, 修指甲, 修指甲师	vt. 修指甲, 修剪
 manicured	6	ˈmænɪkjʊəd	a. （草坪、花园）修剪整齐的
-manicuring	10	ˈmænɪˌkjʊərɪŋ	v. 修指甲(manicure的ing形式)
+manicuring	7	ˈmænɪˌkjʊərɪŋ	v. 修指甲(manicure的ing形式)
 manicurist	8	'mænikjurist	n. 修指甲师
-manicurists	10	'mænɪkjʊərɪst	n. 指甲修饰师
+manicurists	8	'mænɪkjʊərɪst	n. 指甲修饰师
 manifer	10	'mænifә(r)	n. (中古比武时握马缰的左手戴的)护手铠甲
 manifest	4	'mænifest	n. 载货单, 运货单, 旅客名单	a. 显然的, 明白的	vi. 显示, 出现	vt. 表明, 表现, 证明
 manifest destiny	4		n. 19世纪中后期; 被美国人广泛持有的一种信条：扩张美国在北美洲的领土; 扩大美国政治; 经济
 manifestant	10	mæni'festәnt	n. 示威运动的参加(或发起)者
 manifestation	4	.mænifes'teiʃәn	n. 显示, 证明, 示威运动	[医] 表现, 表示
 manifestative	10	mæni'festәtiv	a. 显然的, 明了的
-manifesting	10	'mænɪfestɪŋ	v. 清楚表示( manifest的现在分词 ); 显露; 显现; 使人注意到
+manifesting	4	'mænɪfestɪŋ	v. 清楚表示( manifest的现在分词 ); 显露; 显现; 使人注意到
 manifestly	6	'mænifestli	adv. 明白地
 manifesto	4	.mæni'festәu	n. 宣言, 声明
 manifestoes	10	mænɪ'festəʊ	n. 宣言；声明；告示	vi. 发表宣言
-manifests	10	ˈmænifests	v. 清楚表示( manifest的第三人称单数 ); 显露; 显现; 使人注意到
+manifests	4	ˈmænifests	v. 清楚表示( manifest的第三人称单数 ); 显露; 显现; 使人注意到
 manifold	7	'mænifәuld	n. 复印本, 多种	a. 多种的, 有许多部分的, 多方面的	vt. 复写, 使多样化, 增多
-manifolded	10	ˈmænəˌfəʊldid	v. 多种多样的( manifold的过去式和过去分词 ); 多方面的; 有多种形式的; 有多种用途的
+manifolded	7	ˈmænəˌfəʊldid	v. 多种多样的( manifold的过去式和过去分词 ); 多方面的; 有多种形式的; 有多种用途的
 manifolder	10	ˊmænifouldә	n. 复印的人;复印机
 manifoldness	10	'mænɪfəʊldnes	多样性
-manifolds	10	ˈmænəˌfəʊldz	n. 具有多种形式的东西( manifold的名词复数 ); 多支管; 歧管（汽车引擎用于进气或排气）
+manifolds	7	ˈmænəˌfəʊldz	n. 具有多种形式的东西( manifold的名词复数 ); 多支管; 歧管（汽车引擎用于进气或排气）
 maniform	10	'mænifɔ:m	a. 手形的
 manigraphy	10	mә'ni^rәfi	精神病论
 manihot	10	'mænihɔt	(=cassava)木薯
@@ -1927,10 +1927,10 @@ maniple	10	'mænipl	n. 弥撒带, 步兵中队队	[医] 一把, 少量
 manipulable	9	mә'nipjulәbl	a. 可以操作的, 可操纵自如的
 manipular	10	mә'nipjulә	a. (古罗马步兵队的)支队的, 支队的士兵
 manipulate	4	mә'nipjuleit	vt. 操纵, 利用, 操作, 巧妙地处理, 假造
-manipulated	8	məˈnipjuleitid	v. 熟练控制[操作]( manipulate的过去式和过去分词 ); （暗中）控制, 操纵, 影响; 正骨; 治疗脱臼
-manipulates	10	məˈnipjuleits	v. 熟练控制[操作]( manipulate的第三人称单数 ); （暗中）控制, 操纵, 影响; 正骨; 治疗脱臼
+manipulated	4	məˈnipjuleitid	v. 熟练控制[操作]( manipulate的过去式和过去分词 ); （暗中）控制, 操纵, 影响; 正骨; 治疗脱臼
+manipulates	4	məˈnipjuleits	v. 熟练控制[操作]( manipulate的第三人称单数 ); （暗中）控制, 操纵, 影响; 正骨; 治疗脱臼
 manipulation	4	mә.nipju'leiʃәn	n. 操作, 处理	[化] (用手)操作; 使用
-manipulations	10	məˌnɪpjʊˈleɪʃɵnz	n. （熟练的）操作( manipulation的复数形式 ); 操纵; 控制; （对账目等的）伪造
+manipulations	4	məˌnɪpjʊˈleɪʃɵnz	n. （熟练的）操作( manipulation的复数形式 ); 操纵; 控制; （对账目等的）伪造
 manipulative	6	mә'nipjulәtiv	a. 处理的, 巧妙处理的, 操纵的
 manipulator	7	mә'nipjuleitә	n. 操作者, 机械手	[化] 机械手
 manipulatory	10	mә'nipjjlәtəri	a. (用手)操作的, 操纵的
@@ -1955,17 +1955,17 @@ manmade	9		[经] 人造的
 mann	5	mæn	n. 曼（姓氏）；曼恩法案（美国国会1910年6月通过的一项法案, 禁止州与州之间贩运妇女）
 manna	8	'mænә	n. 吗哪天赐食物, 精神食粮, 甘露	[医] 甘露, 木蜜
 mannase	10	'mæneis	甘露聚糖酶
-manned	6	mænd	a. 有人驾驶的, 有人操纵的
+manned	1	mænd	a. 有人驾驶的, 有人操纵的
 mannequin	6	'mænikin	n. 服装模特儿, 人体模型
 manner	2	'mænә	n. 样子, 礼貌, 风格	[法] 方式, 方法, 样式
 manner of working	2		工作方式
 mannered	7	'mænәd	a. 守规矩的, 矫饰的
 mannerism	6	'mænәrizm	n. 矫揉造作, 习性	[医] 装相, 作态
-mannerisms	10	'mænərɪz(ə)m	n. 特殊习惯；矫揉造作；怪癖
+mannerisms	6	'mænərɪz(ə)m	n. 特殊习惯；矫揉造作；怪癖
 mannerist	9	'mænәrist	n. 矫揉造作者
 mannerless	10	'mænәlis	a. 无礼貌的
 mannerly	9	'mænәli	a. 有礼貌的, 客气的	adv. 有礼貌地, 客气地
-manners	8	'mænәs	n. 礼貌
+manners	2	'mænәs	n. 礼貌
 mannheim	7	'mænhaim	曼海姆[德意志联邦共和国西南部城市]
 mannie	10	'mæni	矮小的人
 mannikin	10	'mænikin	n. 矮人, 侏儒
@@ -1995,9 +1995,9 @@ manoeuvrability	8	mә,nu:vrә'biliti	n. 机动性, 操纵的灵敏性
 manoeuvrable	9	mә'nu:vrәbl	a. 机动的, 易操纵的, 操纵灵敏的, 可调动的
 manoeuvre	4	mә'nu:vә	n. 调遣, 演习, 策略	vi. 调动, 演习, 用策略	vt. 调动, 操纵
 manoeuvred	10	mə'nuːvə	vi. 调动；演习；用策略	vt. 诱使；操纵；耍花招	n. 策略（等于maneuvre）
-manoeuvres	10	mə'nuːvə	vi. 调动；演习；用策略	vt. 诱使；操纵；耍花招	n. 策略（等于maneuvre）
-manoeuvring	7	mә'nu:vәriŋ	[军]调遣, 部署, 操纵
-manoeuvrings	10	mə'nu:vəriŋ	n. 调遣；谋略；部署	v. 调动（manoeuvre的现在分词）
+manoeuvres	4	mə'nuːvə	vi. 调动；演习；用策略	vt. 诱使；操纵；耍花招	n. 策略（等于maneuvre）
+manoeuvring	4	mә'nu:vәriŋ	[军]调遣, 部署, 操纵
+manoeuvrings	4	mə'nu:vəriŋ	n. 调遣；谋略；部署	v. 调动（manoeuvre的现在分词）
 manograph	10	'mænә,^rɑ:f	流(体)压力[强]记录器, 压力计, 示功器, 压力记录仪
 manoir	10	mɑ:'nwɑ:r	n. (法国)地主宅邸,地主庄园, (法国)乡间别墅
 manoletina	10	mɑ:nәulә'tinә	n. 马诺来特斗牛法(指西班牙著名斗牛士Manolete的诱牛动作)
@@ -2020,12 +2020,12 @@ manpack	10	'mænpæk	a. 单人可携带的	[电] 种手提式无线电发射/接
 manpower	4	'mænpauә	n. 人力	[经] 人力
 manque	10	ˈmɒŋkeɪ	a. （用在名词后面）愿望落空的, 不成功的
 manrope	10	'mænrәup	n. 绳梯
-mans	8		abbr. 自然科学学会会员（Member of the Academy of Sciences）
+mans	1		abbr. 自然科学学会会员（Member of the Academy of Sciences）
 mansard	9	'mænsɑ:d	n. 复折式屋顶, 复折式屋顶顶层间
 manse	8	mæns	n. 牧师住宅
 mansell	5		n. (Mansell)人名；(英)曼塞尔；(法)芒塞尔
 manservant	8	'mænsә:vәnt	n. 仆役, 男仆
-manses	10	mæns	n. 牧师住宅	n. (Manse)人名；(法)芒斯
+manses	8	mæns	n. 牧师住宅	n. (Manse)人名；(法)芒斯
 mansfield	5	'mænsfi:ld	n. 曼斯菲尔德（姓氏）
 mansfieldite	10	'mænsfi:l,dait	砷铝石
 manshift	10	'mæn'ʃift	n. 轮班, 一人工作量
@@ -2033,7 +2033,7 @@ manship	10	'mænʃɪp	丛林中生活的技能
 manshy	10	'mænʃi	(马)见人受惊的
 mansion	4	'mænʃәn	n. 大厦, 宅邸
 mansion house	4		大厦之屋, 民信大厦；府邸
-mansions	10	ˈmænʃənz	n. 宅第, 公馆, 大厦( mansion的复数形式 )
+mansions	4	ˈmænʃənz	n. 宅第, 公馆, 大厦( mansion的复数形式 )
 manslaughter	5	'mænslɒ:tә	n. 杀人, 过失杀人罪
 manslaughtering	10	'mænslɔːtə	n. 杀人；屠杀；【法律】 过失杀人(罪)，误杀(罪)
 manslayer	10	'mæn,sleiә(r)	杀人者, [律]过失杀人者,非故意杀人者
@@ -2054,8 +2054,8 @@ mantelet	10	'mæntәlit	n. 小斗蓬
 mantelletta	10	,mæntә'letә	n. (天主教红衣主教等所穿长及膝部的)无袖法衣
 mantellum	10	mæn'telәm	(外)套膜
 mantelpiece	6	'mænt(ә)lpi:s	n. 壁炉台, 壁炉架
-mantelpieces	10	'mænt(ə)lpiːs	n. 壁炉架；壁炉台
-mantels	10	'mænt(ə)l	n. 壁炉架	n. (Mantel)人名；(法)芒泰尔；(德、英、罗、瑞典)曼特尔
+mantelpieces	6	'mænt(ə)lpiːs	n. 壁炉架；壁炉台
+mantels	6	'mænt(ə)l	n. 壁炉架	n. (Mantel)人名；(法)芒泰尔；(德、英、罗、瑞典)曼特尔
 mantelshelf	9		n. 壁炉台, 壁炉架
 mantelshelves	10	'mæntl,ʃɛlf	n. 壁炉架
 manteltree	10	'mæntәltri:	n. 壁炉过梁
@@ -2091,29 +2091,29 @@ manufactory	8	.mænju'fæktәri	n. 制造厂, 工厂	[经] 工厂, 制造厂
 manufacturable	9	,mænju'fæktʃәrәbl	可制造的
 manufacture	4	.mænju'fæktʃә	n. 产品, 制造	vt. 制造, 假造	vi. 制造
 manufacture from	4		v. 用…制造
-manufactured	5	,mænju'fæktʃәd	a. 制造的, 已制成的
+manufactured	4	,mænju'fæktʃәd	a. 制造的, 已制成的
 manufacturer	3	.mænju'fæktʃәrә	n. 制造业者, 厂商	[经] 制造人, 制造商, 制造厂
 manufacturing	3	.mænju'fæktʃәriŋ	n. 制造业	a. 制造业的
 manul	10	'meinul	(西藏、蒙古的)小野猫, [动]兔狲
 manumission	9	.mænju'miʃәn	n. 解放
 manumit	8	.mænju'mit	vt. 解放, 释放
-manumits	10	ˌmænjəˈmɪts	v. <史>解放（奴隶）( manumit的第三人称单数 )
-manumitted	10	ˌmænjəˈmɪtid	v. <史>解放（奴隶）( manumit的过去式和过去分词 )
+manumits	8	ˌmænjəˈmɪts	v. <史>解放（奴隶）( manumit的第三人称单数 )
+manumitted	8	ˌmænjəˈmɪtid	v. <史>解放（奴隶）( manumit的过去式和过去分词 )
 manumitter	10	mænjʊ'mɪttɜ:	解放者
-manumitting	10	ˌmænjəˈmɪtɪŋ	v. <史>解放（奴隶）( manumit的现在分词 )
+manumitting	8	ˌmænjəˈmɪtɪŋ	v. <史>解放（奴隶）( manumit的现在分词 )
 manumotive	10	'mænjumәutiv	手动的, 手推的
 manumotor	10	'mænjumәutә	手推车
 manumycin	10	mænju'maisin	手霉素
 manurage	10	mә'njuridʒ	土地的耕作[占用]
 manure	5	mә'njuә	n. 肥料, 粪肥	vt. 施肥于
-manured	10	mə'njʊə	vt. 施肥于；耕种	n. 肥料；粪肥
-manures	10	mə'njʊə	vt. 施肥于；耕种	n. 肥料；粪肥
+manured	5	mə'njʊə	vt. 施肥于；耕种	n. 肥料；粪肥
+manures	5	mə'njʊə	vt. 施肥于；耕种	n. 肥料；粪肥
 manurial	10	mən'jʊərɪəl	肥效
-manuring	10	mә'njuәriŋ	施肥
+manuring	5	mә'njuәriŋ	施肥
 manus	9	'meinәs	n. 手, 前肢, 夫权	[医] 手
 manuscript	4	'mænjuskript	n. 手稿, 原稿, 底稿	a. 手写的
 manuscript paper	4	ˈmænjuskript ˈpeipə	稿纸
-manuscripts	10	'mænjʊskrɪpts	n. 手稿( manuscript的复数形式 ); 原稿; 底稿; 手写本
+manuscripts	4	'mænjʊskrɪpts	n. 手稿( manuscript的复数形式 ); 原稿; 底稿; 手写本
 manustupration	10	,mænjustju'preiʃәn	手淫
 manuterge	10	'mænju:tә:dʒ	洗手巾
 manutex	10	'mænju,teks	藻酸钠
@@ -2131,8 +2131,8 @@ many a time	1		许多次
 many an	1		许多, 一个又一个的(后接单数名词)
 many another	1	ˈmeni əˈnʌðər	许多, 一个又一个的（后接单数名词）
 many happy return	1		祝你长寿
-many thanks	2		多谢,非常感谢
-many times	5		多次, 常常
+many thanks	1		多谢,非常感谢
+many times	1		多次, 常常
 many's the	3		有许多
 many-body	10	'meni:b'ɒdɪ	多体的
 many-faceted	10	'meni'fæsitid	adj. 多面的，多方面的，多边的
@@ -2154,7 +2154,7 @@ mao-tai	10	'maʊt'aɪ	n. （中国的）茅台酒
 maoism	9	'mauizәm	毛泽东主义
 maoist	7	'majist	n. 毛泽东主义者	a. 毛泽东的,毛(泽东)主义的
 maori	9	'mauri	n. 毛利人, 毛利语	a. 毛利人的, 毛利语的
-maoris	9		n. 毛里人（Maori的复数形式）
+maoris	9		n. 毛里人（Maori的复数形式）	n. 毛利人, 毛利语	a. 毛利人的, 毛利语的
 map	2	mæp	n. 地图, 天体图, 映像	vt. 映射, 绘制...地图, 计划	[计] 实用程序, 映射, 制造自动化协议
 map collection	2	mæp kəˈlekʃən	地图收集
 map out	2		制订
@@ -2173,11 +2173,11 @@ maple-leaf	10	'meɪpll'i:f	n. 槭树叶
 mapmaker	8	'mæp,meikә(r)	n. 地图制作者, 制图师
 mapmaking	10	'mæp,meikiŋ	n. 绘图法
 mappable	10	'mæpәbl	a. 可在图上标示的；可用图表示的
-mapped	9		v. 计划；绘制...之地图；映射（map的过去式和过去分词形式）
+mapped	2		v. 计划；绘制...之地图；映射（map的过去式和过去分词形式）
 mapper	9	'mæpә	n. 制图人	[化] 绘图仪; 制图人
 mappery	10	'mæpәri	n. 地图绘制
 mappin	9		n. (Mappin)人名；(法)马潘；(英)马平
-mapping	5	'mæpiŋ	[计] 映射; 变换; 映象	[化] 测绘; 绘图
+mapping	2	'mæpiŋ	[计] 映射; 变换; 映象	[化] 测绘; 绘图
 mapple	10	'mæpl	abbr. macro-associative processor-programming language 宏观联想处理器——
 mapplethorpe	9		马普尔索普（人名）
 maq	10	'mæk	abbr. maquereau (French=mackerel) （法语）拉皮条的
@@ -2214,27 +2214,27 @@ marasmus	10	mә'ræzmәs	n. 消瘦, 消耗	[医] 消瘦, 消耗
 marathon	4	'mærәθәn	n. 马拉松, 耐力的考验
 marathoner	8		n. 马拉松运动员
 marathoning	10	'mærəθ(ə)n	n. 马拉松赛跑；耐力的考验	a. 马拉松式的；有耐力的	vi. 参加马拉松赛跑
-marathons	10	'mærəθ(ə)n	n. 马拉松赛跑；耐力的考验	a. 马拉松式的；有耐力的	vi. 参加马拉松赛跑
+marathons	4	'mærəθ(ə)n	n. 马拉松赛跑；耐力的考验	a. 马拉松式的；有耐力的	vi. 参加马拉松赛跑
 maraud	8	mә'rɒ:d	v. 劫掠, 掠夺, 袭击	n. 劫掠, 掠夺, 袭击
-marauded	10	məˈrɔ:did	v. 抢劫( maraud的过去式和过去分词 ); 掠夺
+marauded	8	məˈrɔ:did	v. 抢劫( maraud的过去式和过去分词 ); 掠夺
 marauder	8	mә'rɔ:dә	n. 掳掠者, 攫食的动物, 抢劫者	[法] 抢劫者, 掳掠者
 marauding	7	mә'rɔ:diŋ	a. 掳掠的, 抢劫的
 maraudor	10	mәˊrɒːdә	n. 掠夺者;抢劫者
-marauds	10	məˈrɔ:dz	v. 抢劫( maraud的第三人称单数 ); 掠夺
+marauds	8	məˈrɔ:dz	v. 抢劫( maraud的第三人称单数 ); 掠夺
 maravedi	10	'mærәveidi	n. 西班牙金币,铜币
 maravilla	9		[地名] [菲律宾] 马拉维利亚
 marbella	8	ma:bel'ə	n. 马贝拉（西班牙一城市）
 marble	4	'mɑ:bl	n. 大理石, 石弹, 雕刻品	a. 大理石的, 冷酷无情的, 有大理石花纹的
 marble arch	4		大理石拱门（有名的伦敦标志）
 marble cake	4	ˈmɑ:bl keik	n. 有大理石花纹的蛋糕
-marbled	7	'mɑ:bld	大理石的, 用大理石装饰或建造的
+marbled	4	'mɑ:bld	大理石的, 用大理石装饰或建造的
 marblehearted	10	'mɑ:bl'hɑ:tid	a. 冷酷无情的, 铁石心肠的
 marbleize	10	'mɑ:blaiz	vt. 把...弄上大理石花纹
 marbleized	9	'mɑːb(ə)laɪz	vt. 作成大理石状；使有大理石花纹
 marbleizing	10	'mɑ:bli:zɪŋ	仿大理石纹
-marbles	10	ˈmɑ:blz	n. （在地上玩的）弹子游戏; 大理石( marble的名词复数 ); （用玻璃、泥等制成的）弹子; 理智; 弹子游戏
+marbles	4	ˈmɑ:blz	n. （在地上玩的）弹子游戏; 大理石( marble的名词复数 ); （用玻璃、泥等制成的）弹子; 理智; 弹子游戏
 marblewood	10	'mɑ:blwud	大理石木
-marbling	10	'mɑ:bliŋ	n. 大理石花纹；大理石纹加工法；猪、牛肉的细脂肪纹路
+marbling	4	'mɑ:bliŋ	n. 大理石花纹；大理石纹加工法；猪、牛肉的细脂肪纹路
 marbly	10	'mɑ:bli	a. 大理石般的, 含有大理石的, 冷酷的
 marburg	9	'mɑ:b\\\\:^, 'mɑ:rbjrk	disease[医]马尔堡病,青猴病
 marc	5	mɑ:k	n. 榨渣	[计] 机器可读目录; 机读目录
@@ -2246,11 +2246,11 @@ marcel	7	mɑ:'sel	n. 波浪形鬈发	vt. 把...烫成波浪形	vi. 烫发
 marceline	10	'mɑ:si,lain	杂褐锰矿
 marcella	10	mɑ:'selə	n. 凹凸纹细布；玛塞拉（女名）
 marcelle	10	mɑ:'sel	n. 玛塞尔（女子名, 等于Marcella）
-marcelled	10	mɑ:ˈseld	v. 烫发( marcel的过去式和过去分词 )
-marcelling	10	mɑ:ˈselɪŋ	v. 烫发( marcel的现在分词 )
+marcelled	7	mɑ:ˈseld	v. 烫发( marcel的过去式和过去分词 )	n. 波浪形鬈发	vt. 把...烫成波浪形	vi. 烫发
+marcelling	7	mɑ:ˈselɪŋ	v. 烫发( marcel的现在分词 )	n. 波浪形鬈发	vt. 把...烫成波浪形	vi. 烫发
 marcello	9		n. (Marcello)人名；(葡)马尔塞洛
 marcellus	9	mɑːˈseləs	马塞勒斯（男子名）
-marcels	10	mɑ:ˈselz	n. 烫发( marcel的名词复数 )
+marcels	7	mɑ:ˈselz	n. 烫发( marcel的名词复数 )
 marcescence	10	mɑ:'sesәns	枯而不落(现象)
 marcescent	10	mɑ:'sesnt	a. 凋存的	n. 带凋存部分的植物
 march	1	mɑ:tʃ	n. 三月, 进行, 行军, 步伐, 长途跋涉, 进行曲, 边界	vi. 进军, 前进, 交界	vt. 使行军, 使行进
@@ -2261,13 +2261,13 @@ march past	1	mɑ:tʃ pɑ:st	检阅时列队行进
 march upon	1		与…毗邻
 march with	1		交界
 marchand	9		n. (Marchand)人名；(德、法)马尔尚；(英)马钱德；(西)马昌德
-marched	10	'mɑ:tʃt	v. （坚定地向某地）前进( march的过去式和过去分词 ); 进军; 进展; 游行示威（或抗议）
+marched	1	'mɑ:tʃt	v. （坚定地向某地）前进( march的过去式和过去分词 ); 进军; 进展; 游行示威（或抗议）
 marcher	7		n. 边界地区居民, 行进者, 游行者, 行军者
-marchers	10	'mɑːtʃə	n. 行进者, 游行者	n. (Marcher)人名；(法)马尔谢
-marches	10	'mɑ:tʃɪz	v. （坚定地向某地）前进( march的第三人称单数 ); 进军; 进展; 游行示威（或抗议）
+marchers	7	'mɑːtʃə	n. 行进者, 游行者	n. (Marcher)人名；(法)马尔谢
+marches	1	'mɑ:tʃɪz	v. （坚定地向某地）前进( march的第三人称单数 ); 进军; 进展; 游行示威（或抗议）
 marchesa	9	mɑ:'keizɑ:	<意> n.女侯爵, 侯爵夫人
 marchese	9	mɑ:'keize	<意> n.侯爵
-marching	6		[计] 步进式的
+marching	1		[计] 步进式的
 marchioness	8	'mɑ:ʃәnis	n. 侯爵夫人, 女侯爵
 marchionesses	10	,mɑːʃə'nes; 'mɑːʃ(ə)nɪs	n. 女侯爵, 侯爵夫人
 marchland	10	'mɑ:tʃlænd, -lәnd	n. <罕>=borderland
@@ -2317,7 +2317,7 @@ margarin	10	mɑ:dʒә'ri:n, 'mɑ:^әrin	n. (=margarine)人造奶油
 margarine	5	.mɑ:dʒә'ri:n	n. 人造黄油	[化] 人造奶油; 代奶油
 margarita	6	,mɑ:^ә'ri:tә	n. 玛格丽塔(Margaret的异体)(f.)
 margaritaceous	10	,mɑ:^әri'teiʃәs	a. 像珠母层的, 像珍珠的
-margaritas	10	ˌmɑ:ɡəˈri:təz	n. （由墨西哥龙舌兰酒、酸橙或柠檬汁以及橙味酒混合调制而成的）玛格丽塔酒( margarita的复数形式 )
+margaritas	6	ˌmɑ:ɡəˈri:təz	n. （由墨西哥龙舌兰酒、酸橙或柠檬汁以及橙味酒混合调制而成的）玛格丽塔酒( margarita的复数形式 )
 margarite	10	'mɑ:^әrait	n. 珍珠云母	[医] 珍珠云母
 margaritic	10	,mɑ:^ә'ritik	a. 珍珠的, 珍珠般的
 margarodite	10	'mɑ:^әrәu,dait	珠水云母
@@ -2337,17 +2337,17 @@ marginal	3	'mɑ:dʒinәl	a. 边缘的, 最低限度的, 有旁注的	[医] 缘�
 marginalia	8	.mɑ:dʒi'neiljә	pl. 旁注, 次要项目
 marginalisation	9	ˌma:dʒɪnəlaɪ'zeɪʃən	n. 边缘化
 marginalise	7	'mɑ:dʒɪnəlaɪz	v. 使显得微不足道；使处于边缘；使无实权
-marginalised	8		(marginalise 的过去分词) v.使显得微不足道；使处于边缘；使无实权
-marginalising	9		(marginalise 的现在分词) v.使显得微不足道；使处于边缘；使无实权
+marginalised	7		(marginalise 的过去分词) v.使显得微不足道；使处于边缘；使无实权
+marginalising	7		(marginalise 的现在分词) v.使显得微不足道；使处于边缘；使无实权
 marginalism	10	'mɑ:dʒinәlizәm	n. [经济]边际主义
 marginalist	10	'mɑ:dʒinәlist	a. 边际主义的
 marginality	7	,mɑ:dʒin'æliti	边缘[际]
 marginalization	7	,mɑ:dʒinəlai'zeiʃən,-li'z-	[医]边缘化
 marginalize	5	'mɑ:dʒinəlaiz	vt.使处于社会边缘,使脱离社会发展进程, 忽视,排斥
-marginalized	7		使边缘化	忽略	排斥(marginalize的过去式和过去分词)
-marginalizing	10	'mɑːdʒɪn(ə)laɪz	vt. 排斥；忽视；使处于社会边缘；使脱离社会发展进程
+marginalized	5		使边缘化	忽略	排斥(marginalize的过去式和过去分词)
+marginalizing	5	'mɑːdʒɪn(ə)laɪz	vt. 排斥；忽视；使处于社会边缘；使脱离社会发展进程
 marginally	5		adv. 记在页边, 有旁注, 边缘, 边沿地区, 边际, 限界, 勉强够格, 无关紧要, 少量
-marginals	10	'mɑːdʒɪn(ə)l	a. 边缘的；临界的；末端的
+marginals	3	'mɑːdʒɪn(ə)l	a. 边缘的；临界的；末端的
 marginate	10	'mɑ:dʒinit	a. 有边缘的
 marginatus	10	mɑ:dʒɪ'neɪtəs	有边缘的
 margo	9		[医] 缘
@@ -2392,8 +2392,8 @@ marinade	6	.mæri'neid	n. 腌泡汁	vt. 腌泡
 marinamycin	10	,mærinә'maisin	马里霉素
 marinara	7	,mærә'nærә	n. (意大利烹饪用的含西红柿、大蒜、洋葱等调制成的)海员式沙司	a. [意]杂菜的
 marinate	6	'mærineit	vt. 用腌泡汁腌/泡(肉/鱼)
-marinated	7		vt. 把…浸泡于腌泡汁中（marinate的过去式与过去分词形式）
-marinating	10	'mærɪneɪtɪŋ	海水腌制
+marinated	6		vt. 把…浸泡于腌泡汁中（marinate的过去式与过去分词形式）
+marinating	6	'mærɪneɪtɪŋ	海水腌制
 marination	10	,mærɪ'neɪʃən	腌泡
 marinda	10	mә'rindә	[西]马兰纳达风
 marine	3	mә'ri:n	n. 舰队, 水兵, 海景画	a. 海的, 海产的, 海底的, 船舶的, 海运的
@@ -2407,7 +2407,7 @@ marined	10	mə'riːn	a. 海的, 海洋的；海里发现的, 海产的, 海生�
 marineland	10	mә'ri:nlәnd	海产养殖场
 mariner	6	'mærinә	n. 水手
 marinera	10	,mɑ:ri'nerә	<西> n.马利内勒舞(一种南美洲民间舞蹈)
-mariners	10	'mærɪnəz	n. 海员, 水手（mariner的复数形式）
+mariners	6	'mærɪnəz	n. 海员, 水手（mariner的复数形式）	n. 水手
 marinescape	10	mә'ri:nskeip	n. 海景,海上风光
 marini	9		n. (Marini)人名；(西、意、俄、罗、塞、葡、法)马里尼
 marinism	10	mә'ri:nizәm	(意大利诗人马利诺 Marino式的)非常讲究技巧的文体
@@ -2417,7 +2417,7 @@ mario	5	'mæriәj, 'mɑ:-	n. 马里奥（男子名）
 mariograph	10	'mæriә,^rɑ:f	水位记录仪
 marion	5	'meәriәn, 'mæriәn	n. 马里恩（男子名）
 marionette	7	.mæriә'net	n. 牵线木偶
-marionettes	10	,mærɪə'net	n. 牵线木偶
+marionettes	7	,mærɪə'net	n. 牵线木偶
 marionite	10	'mæriә,nait	水锌矿
 mariotmeter	10	'mæriәt,mitә	马略特手表防水性能测试仪
 mariposa	9	mɑ:ri'pәusә	n. = mariposa lily , <西> n.斗牛士在身后挥动披风的逗牛动作[字面意义：butterfly]
@@ -2457,7 +2457,7 @@ mark-to-market	10	'mɑ:kt'əm'ɑ:kɪt	n. 市场决定期货价格
 mark-up	10	'mɑ:k'ʌp	增高标价, 增高标价
 markarian	10	mɑ:'kɑ:riәn	galaxy[天]马卡林星系
 markdown	8	'mɑ:kdaun	n. 标低价
-marked	3	mɑ:kt	a. 有记号的, 显著的, 醒目的	[化] 有记号的; 显著的
+marked	2	mɑ:kt	a. 有记号的, 显著的, 醒目的	[化] 有记号的; 显著的
 markedly	5	'mɑ:kidli	adv. 显著地, 醒目地, 明显地
 markedness	10	'mɑ:kidnis	n. 有记号, 醒目, 显著
 marker	4	'mɑ:kә	n. 作记号的人, 记分员, 书签, 纪念碑, 里程碑, 标识物, 标记	[计] 标记
@@ -2484,7 +2484,7 @@ market-place	10	'mɑ:kɪtpl'eɪs	n. 市场
 marketability	8	.mɑ:kitә'biliti	n. 可销售, 市场性	[经] 变现性, 销路, 适销性
 marketable	6	'mɑ:kitәbl	a. 可销售的, 销路好的, 市场的	[经] 有销路的, 可销售的
 marketbasket	10	'mɑ:kit,bɑ:skit; -,bæs-	n. 市场指数总览
-marketed	9		交易；销售；市场推广（market的过去分词）
+marketed	1		交易；销售；市场推广（market的过去分词）	n. 市场, 交易, 集市, 推销地区, 行情, 市面, 销路	vt. 在市场上交易, 使上市, 销售	vi. 在市场上买卖
 marketeer	8	.mɑ:ki'tiә	n. 市场商人
 marketer	5	'mɑ:kitә	n. 赶集者, 市场商人	[经] 在市场买卖的人, 市场商人
 marketeria	10	,mɑ:ki'teriә	自助市场, 自己取货的市场
@@ -2493,20 +2493,20 @@ marketization	8	'mɑ:rkɪtɪzeɪʃn	n. 自由市场经济化, 向自由市场经
 marketmaker	10	'mɑ:kit,meikə	n. 做市商；市场庄家
 marketman	10	'mɑ:kitmæn	n. 在市场上售货(或购物)的人
 marketplace	4	'mɑ:kit'pleis	n. 市场
-marketplaces	10	'mɑ:kɪtpleɪsɪz	n. 市场, 集市（marketplace的复数形式）
+marketplaces	4	'mɑ:kɪtpleɪsɪz	n. 市场, 集市（marketplace的复数形式）
 marketstead	10	'mɑ:kitsted	n. <古> = marketplace
 markham	6	'mɑ:kәm	n. 马卡姆（姓氏）
-marking	4	'mɑ:kiŋ	n. 印记, 印, 分	[计] 标志
+marking	2	'mɑ:kiŋ	n. 印记, 印, 分	[计] 标志
 marking ink	4	ˈmɑ:kɪŋ iŋk	n. 不褪色墨水
-markings	10	ˈmɑ:kiŋz	n. 成交量和价格记录
+markings	2	ˈmɑ:kiŋz	n. 成交量和价格记录
 markka	10	'mɑ:kә	n. 马克(芬兰货币单位)
 markman	10	'mɑ:kmәn	n. <废> = marksman
 markoff	10	'mɑ:kɔf	n. 马尔可夫链
 markov	8		[计] 马尔可夫
-marks	4		n. 标记, 记号；唛头, 分数；台面标志
+marks	2		n. 标记, 记号；唛头, 分数；台面标志
 marksman	7	'mɑ:ksmәn	n. 射手, 狙击兵, 神射手	[法] 按手印者, 不能用笔署名者
 marksmanship	8	'mɑ:ksmәnʃip	n. 射击术, 枪法
-marksmen	10	'mɑ:ksmən	n. 射手（markman的复数形式）
+marksmen	7	'mɑ:ksmən	n. 射手（markman的复数形式）	n. 射手, 狙击兵, 神射手	[法] 按手印者, 不能用笔署名者
 markstone	10	'mɑ:kstəʊn	标石
 markswoman	10	'mɑ:ks,wumәn	n. 射手, 神枪手
 markup	7	'mɑ:kʌp	n. 涨价, 利润, 标高价
@@ -2519,7 +2519,7 @@ marland	8		n. (Marland)人名；(英、法、瑞典)马兰
 marlboro	8		n. 万宝路（美国香烟品牌）	abbr. 男人们离不开女人的爱。（万宝路香烟：Man Always Remember Love
 marlboros	10	'ɑrbərəs	n. 万宝路（商标名，Marlboro的复数）
 marlborough	6	'mɔ:lbәrә	n. 马尔堡（姓氏）
-marled	10	mɑ:ld	v. 撒泥灰土( marl的过去式和过去分词 )
+marled	8	mɑ:ld	v. 撒泥灰土( marl的过去式和过去分词 )	n. 泥灰, 泥灰土, 土	vt. 撒泥灰土
 marlene	7	'mɑ:li:n, mɑ:'li:n	n. 马琳
 marler	8		n. (Marler)人名；(英)马勒
 marley	7		n. 马利（姓氏）
@@ -2552,7 +2552,7 @@ marmorean	10	mɑ:'mɔ:riәn	a. (象)大理石的, 冰冷的
 marmorekin	10	'mɑ:mәrekin	马莫雷克氏血清
 marmortinto	10	,mɑ:mә'tintә	19世纪装饰墙壁、天花板的艺术
 marmoset	9	'mɑ:mәzet	n. 狨
-marmosets	10	'mɑːməzet	n. 狨猴；小猿
+marmosets	9	'mɑːməzet	n. 狨猴；小猿
 marmot	8	'mɑ:mәt	n. 土拨鼠	[医] 土拨鼠
 marne	8	mɑ:n	n. 马恩（法国省名）；马恩河（法国东北部河流）
 marnier	9		n. (Marnier)人名；(法)马尼耶
@@ -2561,9 +2561,9 @@ maroc	10	mɑ:'rɔk	n. （法）摩洛哥（北非国家, 等于Morocco）
 marocain	10	'mærәkein	n. 马罗坎平纹绉
 maroil	10	'mærɔil	海军燃料油
 maronite	8	'mærәnait	n. [宗]( 流行于黎巴嫩的天主教教派) 马龙派教徒
-maronites	10	'mærənait	n. 马龙派教徒（流行于黎巴嫩的天主教教派）
+maronites	8	'mærənait	n. 马龙派教徒（流行于黎巴嫩的天主教教派）
 maroon	6	mә'ru:n	n. 逃亡黑人奴隶, 褐紫红色, 爆竹	a. 褐紫红色的	vt. 放逐到无人岛上, 使孤立	vi. 闲荡, 带帐篷旅行
-marooned	7	mə'ruːnd	a. 被围困的；孤立无援的；无法脱身的
+marooned	6	mə'ruːnd	a. 被围困的；孤立无援的；无法脱身的
 maroquin	10	,mærә'ki:n, 'mærәkwin	n. 搓纹革, 植鞣山羊搓纹革, 摩洛哥革
 maror	10	mɑ:'rɔ:(r)	[单复同] n.苦菜(犹太人在逾越节时食用,以象征以色列人昔时遭受埃及人压迫之苦)
 marosite	10	'mærә,sait	云辉等色岩
@@ -2573,9 +2573,9 @@ marplot	10	'mɑ:plɒt	n. 好干扰他人的人, 捣乱者
 marquand	9		n. (Marquand)人名；(法)马康；(英、西)马昆德
 marque	8	mɑ:k	n. 商品型号	[法] 商品的型号或样式, 报复性的捕夺
 marquee	6	mɑ:'ki:	n. 大帐篷, 遮篷, 选取框	[计] 选取框
-marquees	10	mɑ:'ki:z	n. 大帐篷（marquee的复数形式）
+marquees	6	mɑ:'ki:z	n. 大帐篷（marquee的复数形式）	n. 大帐篷, 遮篷, 选取框	[计] 选取框
 marquench	10	'mɑ:,kwentʃ	等温[分级]淬火, 马氏体淬火, 淬火时效
-marques	9		n. 马奎斯（男子名、姓氏）
+marques	8		n. 马奎斯（男子名、姓氏）
 marquesa	10	mɑ:'keizә	<西> n.(西班牙的)侯爵夫人, 女侯爵
 marquess	7	'mɑ:kwis	n. 侯爵, 侯爵长子的尊称
 marquessate	10	'mɑ:kwizit	n. 侯爵的身份, 侯爵领地
@@ -2584,13 +2584,13 @@ marquetry	8	'mɑ:kitri	n. 镶嵌细工
 marquis	6	'mɑ:kwis	n. 侯爵
 marquisate	10	'mɑ:kwizit	n. 侯爵身份, 侯爵领地
 marquise	9	mɑ:'ki:z	n. 侯爵夫人
-marquises	10	ˈmɑ:kwɪsiz	n. 侯爵夫人, 女侯爵( marquise的复数形式 )
+marquises	9	ˈmɑ:kwɪsiz	n. 侯爵夫人, 女侯爵( marquise的复数形式 )
 marquisette	10	.mɑ:ki'zet	n. 薄罗纱
 marquito	10	mɑ:'kwi:tәu	锡制品饰框
 marr	6		n. 马尔（男子名）
 marrakech	10	mə'rækeʃ	n. 马拉喀什
 marram	9	'mærәm	n. 滨草
-marred	9	'mɑ:d	v. 毁坏, 损坏, 玷污( mar的过去式和过去分词 )
+marred	5	'mɑ:d	v. 毁坏, 损坏, 玷污( mar的过去式和过去分词 )
 marresistance	10	,mæri'zistәns	耐擦伤性
 marriage	2	'mæridʒ	n. 婚姻, 结婚, 婚礼, 合并	[医] 婚姻, 结婚
 marriage bed	2		婚床
@@ -2602,13 +2602,13 @@ marriage proposal	2		提亲
 marriage union	2		结婚,婚姻
 marriageability	10	.mæridʒә'biliti	n. 适合结婚
 marriageable	8	'mæridʒәbl	a. 可结婚的, 适合结婚的
-marriages	10	ˈmæridʒz	n. 结婚( marriage的复数形式 ); 婚姻状况; 婚礼
+marriages	2	ˈmæridʒz	n. 结婚( marriage的复数形式 ); 婚姻状况; 婚礼
 married	2	'mærid	a. 已婚的, 婚姻的	[法] 结了婚的, 有配偶的, 夫妇的
 married couple	2	ˈmærid ˈkʌpl	已婚夫妇; 两口儿
 married person	2	ˈmærid ˈpə:sən	已婚人士
 marrier	10	'mæriә	n. 结婚的人, 主婚牧师	[法] 结婚人
-marries	10	ˈmæriz	v. （使）结婚( marry的第三人称单数 ); 娶; 嫁; 结合
-marring	10	'mɑ:rɪŋ	v. 毁坏, 损坏, 玷污( mar的现在分词 )
+marries	2	ˈmæriz	v. （使）结婚( marry的第三人称单数 ); 娶; 嫁; 结合
+marring	5	'mɑ:rɪŋ	v. 毁坏, 损坏, 玷污( mar的现在分词 )
 marriott	7		n. 马里奥特（美国第二大宴会承包商）
 marrite	10	'mɑ:rait	硫砷银铅矿
 marron	9	mɑ:'rjŋ	n. 栗色	a. 栗色的
@@ -2633,7 +2633,7 @@ marry into	2		结婚后成为...家中一员
 marry money	2	ˈmæri ˈmʌni	跟有钱人结婚
 marry off	2		嫁出,使完婚
 marry up	2		结婚,结合,配合
-marrying	9		v. 证婚；结婚；合成（marry的现在分词形式）
+marrying	2		v. 证婚；结婚；合成（marry的现在分词形式）
 marrymuffe	10	'mæri,mu:f	粗布料, 粗布衣
 mars	5	mɑ:z	n. 火星, 战神	[医] 铁
 marschland	10	'mɑ:ʃlәnd	海边低位沼
@@ -2654,13 +2654,13 @@ marsha	9	'mɑ:ʃә	n. 玛莎（女子名, 等于Marcia）
 marshal	5	'mɑ:ʃәl	n. 元帅, 陆空军高级将官, 典礼官, 执法官	vt. 整理, 引领, 统率	vi. 排列, 各就各位
 marshalate	10	'mɑ:ʃәlәt	[法国]元帅军街, [美国]执法官(司法官)职位
 marshall	4	'mɑ:ʃәl	n. 马歇尔（姓氏, 男子名, 等于Mar'shal）
-marshalling	8	'mɑ:ʃәliŋ	a. 把货车等编级的	[计] 排列的
-marshals	10	ˈmɑ:ʃəlz	n. 元帅( marshal的名词复数 ); 典礼官; 执法官; 消防局长
+marshalling	5	'mɑ:ʃәliŋ	a. 把货车等编级的	[计] 排列的
+marshals	5	ˈmɑ:ʃəlz	n. 元帅( marshal的名词复数 ); 典礼官; 执法官; 消防局长
 marshalsea	9	'mɑ:ʃәl,si:	[法] 监狱
-marshes	10	mɑ:ʃiz	n. 沼泽, 湿地( marsh的复数形式 )
+marshes	4	mɑ:ʃiz	n. 沼泽, 湿地( marsh的复数形式 )	n. 沼泽, 湿地	a. 沼泽的
 marshite	10	'mɑ:ʃait	碘铜矿
 marshland	7		n. 沼泽地区, 沼泽地
-marshlands	10	'mɑːʃlənd	n. 沼泽地, 沼泽地区
+marshlands	7	'mɑːʃlənd	n. 沼泽地, 沼泽地区
 marshmallow	6	'mɑ:ʃ.mælәu	n. 药用蜀葵, 蜀葵糖剂
 marshman	10	'mɑ:ʃmәn	n. 沼泽地居民, 在沼泽地谋生的人
 marshy	7	'mɑ:ʃi	a. 多沼地的, 湿地的, 沼地的
@@ -2672,7 +2672,7 @@ marstraining	10	mɑ:'streiniŋ	马氏体常温加工, 马氏体形变时效
 marsupia	10	mɑ:'su:pɪə	n. （有袋目动物腹部的）育幼袋( marsupium的名词复数 ); [医]（单marsupium）育儿袋, 卵袋, 阴囊
 marsupial	8	mɑ:'sju:piәl	n. 有袋类动物	a. 有袋的, 袋状的
 marsupialise	10	mɑ:'sju:piәlaiz	vt.<主英> = marsupialize
-marsupials	10	mɑ:'su:pɪəlz	有袋类
+marsupials	8	mɑ:'su:pɪəlz	有袋类
 marsupium	10	mɑ:'sju:piәm	n. 育幼袋
 marsut	10	'mɑ:sut	[俄]重油
 mart	8	mɑ:t	n. 商业中心, 市场	[经] 商业中心, 市场
@@ -2684,7 +2684,7 @@ martellato	10	'mɑ:tә'lɑ:tәu	a. & adv.槌弓奏法的(地)
 martello	9	mɑ:'telәj	n. [亦作m-]= Martello tower
 marten	7	'mɑ:tin	n. 貂, 貂皮
 martenite	10	'mɑ:tenait	一种合成平炉炉底打结料
-martens	9		n. 马顿斯（男子名）
+martens	7		n. 马顿斯（男子名）
 martensite	10	'mɑ:tinzait	n. 马氏体	[化] 马氏体
 martha	4	'mɑ:θә	n. 马大(<<圣经>>故事人物)
 martha graham	4		玛莎·葛兰姆（人名）
@@ -2707,16 +2707,16 @@ martine	9		n. 玛蒂娜（女子名）；马蒂娜（系列书名）；马丁尼
 martineau	9		n. (Martineau)人名；(英、法)马蒂诺
 martinet	9	.mɑ:ti'net	n. 严格执行纪律的人
 martinetism	10	'mɑ:tɪnɪtɪzəm	严格的训练, 严格
-martinets	10	,mɑːtɪ'net	n. 严格执行纪律的人	n. (Martinet)人名；(法)马蒂内；(英、德)马丁内特
+martinets	9	,mɑːtɪ'net	n. 严格执行纪律的人	n. (Martinet)人名；(法)马蒂内；(英、德)马丁内特
 martinez	8		n. 马丁内斯（男子名）
 martingale	10	'mɑ:tiŋ^eil	n. 手法,诀窍
 martini	5	mɑ:'ti:ni	n. 马提尼（一种鸡尾酒, 等于Martini）
 martinican	10	,mɑ:ti'ni:kən	a. 马提尼克岛的	n. (拉丁美洲)马提尼克岛人(或居民)
 martinique	8	,mɑ:ti'ni:k	n. 马提尼克（拉丁美洲向风群岛中部法属岛屿, 首府法兰西堡）
-martinis	10	mɑ:ˈti:ni:z	n. （一杯）马丁尼酒( martini的复数形式 )
+martinis	5	mɑ:ˈti:ni:z	n. （一杯）马丁尼酒( martini的复数形式 )
 martinite	10	'mɑ:ti,nait	板鳞钙石
 martino	9		马蒂诺（人名）
-martins	9		n. 马丁斯（男子名）
+martins	2		n. 马丁斯（男子名）
 martinsite	10	'mɑ:tinsait	盐镁矾
 martite	10	'mɑ:tait	假象赤铁矿
 martlet	10	'mɑ:tlit	n. 圣马丁鸟, 无足鸟
@@ -2726,8 +2726,8 @@ marty	8	'mɑ:ti	n. 马蒂（男子名, Martin的异体）
 martyn	7		n. 马丁（姓）
 martyr	5	'mɑ:tә	n. 烈士, 受苦者, 受难者	vt. 使成为烈士, 使受苦
 martyrdom	6	'mɑ:tәdәm	n. 殉教, 殉难, 殉节
-martyred	8	ˈmɑ:təd	a. （为博取同情或赞赏而）假装可怜的, 满脸苦相的
-martyring	10	'mɑːtə	vt. 牺牲；折磨；杀害	n. 烈士；殉道者	n. (Martyr)人名；(英)马特；(法)马蒂尔
+martyred	5	ˈmɑ:təd	a. （为博取同情或赞赏而）假装可怜的, 满脸苦相的
+martyring	5	'mɑːtə	vt. 牺牲；折磨；杀害	n. 烈士；殉道者	n. (Martyr)人名；(英)马特；(法)马蒂尔
 martyrion	10	mɑ:'tiriәn	[宗](纪念殉教者的)忠烈祠
 martyrise	10	'mɑ:təraiz	vt. 使殉难(或殉教)；折磨；使受痛苦	vi. 成为烈士, 殉难, 殉道
 martyrization	10	,mɑ:tərai'zeiʃən	n. martyrize,martyrise的变形
@@ -2735,7 +2735,7 @@ martyrize	10	'mɑ:tәraiz	vt.vi. (使)殉难	vt. 折磨	vi. 成为烈士
 martyrolatry	10	,mɑ:tә'rɔlәtri	n. (对烈士或殉道者等的)忠烈崇拜
 martyrologist	10	,mɑ:tә'rɔlәdʒist	n. 殉教史研究者, 殉教者传记作者
 martyrology	10	.mɑ:tә'rɒlәdʒi	n. 殉教史
-martyrs	10	ˈmɑ:təz	n. martyr的复数形式; 烈士( martyr的名词复数 ); 殉道者; 殉教者; 乞怜者（向人诉苦以博取同情）
+martyrs	5	ˈmɑ:təz	n. martyr的复数形式; 烈士( martyr的名词复数 ); 殉道者; 殉教者; 乞怜者（向人诉苦以博取同情）
 martyry	10	'mɑ:tәri	忠烈祠, 烈士纪念堂
 maru	9	'mɑ:ru	n. （日语）丸
 marumi	10	mә'ru:mi	(=kumquat)圆金柑
@@ -2747,14 +2747,14 @@ marveled	10	'mɑːv(ə)l	n. 奇迹	vt. 对…感到惊异	vi. 感到惊讶	n. (M
 marveling	10	'mɑːv(ə)l	n. 奇迹	vt. 对…感到惊异	vi. 感到惊讶	n. (Marvel)人名；(英)马弗尔
 marvell	9	'mɑ:vәl	马维尔(姓氏)
 marvella	10	'mɑ:vәlә	有光长毛绒
-marvelled	10	ˈmɑ:vəld	v. 惊奇, 对…感到惊奇( marvel的过去式和过去分词 )
-marvelling	10	ˈmɑ:vəlɪŋ	v. 惊奇, 对…感到惊奇( marvel的现在分词 )
+marvelled	5	ˈmɑ:vəld	v. 惊奇, 对…感到惊奇( marvel的过去式和过去分词 )
+marvelling	5	ˈmɑ:vəlɪŋ	v. 惊奇, 对…感到惊奇( marvel的现在分词 )
 marvellous	3	'mɑ:vilәs	a. 奇异的, 神奇的, 奇迹般的, 惊人的, 不可思议的, 绝妙的, 妙极的
 marvellously	6	'mɑ:vələslɪ	adv. 绝妙地, 惊奇地, 不可思议地
 marvelous	4	'mɑ:vәlәs	a. 令人惊异的, 了不起的, 不平常的
 marvelously	7	'mɑ:vləslɪ	adv. 令人惊讶地, 不可思议地, 妙极地
 marvelousness	10	'mɑ:vələsnəs	n. 惊奇, 奇妙
-marvels	10	ˈmɑ:vəlz	n. 奇迹( marvel的名词复数 ); 令人惊奇的事物（或事例）; 不平凡的成果; 成就	v. 惊奇, 对…感到惊奇( marvel的第三人称单数 )
+marvels	5	ˈmɑ:vəlz	n. 奇迹( marvel的名词复数 ); 令人惊奇的事物（或事例）; 不平凡的成果; 成就	v. 惊奇, 对…感到惊奇( marvel的第三人称单数 )
 marver	10	'mɑ:vә	玻璃成形用板, 滚料板
 marverer	10	'mɑ:vәrә	滚料工
 marvering	10	'mɑ:vәriŋ	滚压料泡, 滚料
@@ -2798,7 +2798,7 @@ mascle	10	'mæskl	(13世纪铠甲的)菱形钢铠片
 mascled	10	'mæskl	n. (13世纪铠甲的)菱形金属片穿成的盔甲；【纹章学】 中空菱形纹
 mascon	10	'mæskɒn	n. 质量密集
 mascot	6	'mæskәt	n. 福神, 吉祥的东西
-mascots	10	ˈmæsˌkɔts	n. 吉祥物( mascot的复数形式 )
+mascots	6	ˈmæsˌkɔts	n. 吉祥物( mascot的复数形式 )	n. 福神, 吉祥的东西
 masculation	10	mæskju'leiʃәn	男征发生
 masculin	10	'mæskjulin	雄性激素
 masculine	5	'mæskjulin	n. 阳性, 男性	a. 男性的, 阳性的, 有丈夫气的
@@ -2822,7 +2822,7 @@ masham	9	'mæsәm	n. (英国)马沙姆杂交羊
 mashed	5		a. 捣烂的；被捣成糊状的；捣碎的
 masher	8	'mæʃә	n. 捣碎者, 捣碎器, 调情求爱者
 mashie	10	'mæʃi	n. [高尔夫]5号铁头球棍
-mashing	10	'mæʃiŋ	n. 打浆；淀粉糖化
+mashing	6	'mæʃiŋ	n. 打浆；淀粉糖化
 mashlock	10	'mæʃlɔk	低级面粉面包, 次粉面包
 mashy	10	'mæʃi	n. [高尔夫]5号铁头球棍
 masicotite	10	'mæsikәtait	(=massicottite, massicot)铅黄
@@ -2830,10 +2830,10 @@ masiff	10	'mæsif	地块, 古地块, 山岳岩体
 masjid	10	'mʌsdʒid	n. (=masque)伊斯兰教寺院
 mask	3	mæsk	n. 面具, 假面具, 掩饰, 石膏面模	vt. 戴面具, 掩饰, 使模糊	vi. 化装, 戴面具, 掩饰, 参加化装舞会	[计] 屏蔽; 掩码
 mask of pregnancy	3	mɑ:sk ɔv ˈpreɡnənsi	妊娠面斑
-masked	6	mæskt	a. 戴假面具的, 隐现的, 伪装的	[医] 掩蔽的, 隐蔽的
+masked	3	mæskt	a. 戴假面具的, 隐现的, 伪装的	[医] 掩蔽的, 隐蔽的
 maskell	8		n. (Maskell)人名；(英)马斯克尔
 masker	8	'mɑ:skә(r);'mæ-	n. 戴假面具的人, 参加假面舞会的人
-masking	6	'mɑ:skiŋ	[计] 屏蔽, 掩蔽, 掩模	[化] 掩蔽; 隐蔽
+masking	3	'mɑ:skiŋ	[计] 屏蔽, 掩蔽, 掩模	[化] 掩蔽; 隐蔽
 maslin	8	'mæzlin	[英](小麦和黑麦等的)混合粉, 混合粉面包, 谷类和豆类间种的庄稼, 混合物
 masloff	10	'mæslɔf	马斯洛夫厚呢
 maslow	9	'mæzləu	n. 马斯洛（姓氏）
@@ -2841,7 +2841,7 @@ masochism	8	'mæzәkizm	n. 被虐待狂, 受虐狂	[医] 受虐狂
 masochist	8	'mæzәkist	n. 被虐待狂, 受虐待者	[医] 受虐狂者
 masochistic	8	ˌmæsə'kɪstɪk	a. 性受虐狂者的, 受虐狂者的
 masochistically	9		adv. masochistic的变形
-masochists	10	'mæsəʊkɪst	n. 受虐狂者；被虐待狂；性受虐狂者
+masochists	8	'mæsəʊkɪst	n. 受虐狂者；被虐待狂；性受虐狂者
 mason	4	meisn	n. 泥瓦匠, 共济会会员	vt. 用砖瓦砌成
 mason bee	4	ˈmeɪsən bi:	石巢蜂
 mason jar	4	ˈmeisn dʒɑ:	n. 有金属螺盖的玻璃瓶
@@ -2849,16 +2849,16 @@ mason's level	4		泥瓦工水准器
 masonic	7	mә'sɒnik	a. 共济会会员的
 masonite	10	'meisәnait	n. 梅森奈特纤维板	[电] Masonite公司的注册名
 masonry	6	'meisnri	n. (建筑物的)砖石部分
-masons	10	ˈmeɪsənz	n. 石匠, 砖瓦匠( mason的复数形式 )
+masons	4	ˈmeɪsənz	n. 石匠, 砖瓦匠( mason的复数形式 )	n. 泥瓦匠, 共济会会员	vt. 用砖瓦砌成
 masonwork	10	'meisәnwә:k	n. 石工(工程),砖瓦工(工程), 砖石建筑物
 masora	10	mə'səurə	n. [犹太教]马所拉(意为“传统”); 《圣经》马所拉本(6～10世纪一些犹太教学者根据《圣经》编写)[亦作Masorah
 masoretic	10	,mæsə'retik	a. 马所拉的（圣经抄本）
 masque	8	mæsk	n. 假面剧, 假面剧剧本, 化装舞会
 masquer	10	'mɑ:skә(r)	n. (尤指参加假面舞会的)戴面具者
 masquerade	6	.mɑ:skә'reid	n. 化装舞会, 伪装	vi. 参加化装舞会, 伪装, 假装
-masqueraded	10	ˌmæskəˈreɪdid	v. 假装（是）( masquerade的过去式和过去分词 ); 假扮; 乔装
+masqueraded	6	ˌmæskəˈreɪdid	v. 假装（是）( masquerade的过去式和过去分词 ); 假扮; 乔装
 masquerader	8		n. 参加化装舞会者, 伪装者	[计] 冒充程序
-masquerades	10	ˌmæskəˈreɪdz	n. 化装舞会( masquerade的名词复数 ); 伪装物, 掩饰	v. 假装（是）( masquerade的第三人称单数 ); 假扮; 乔装
+masquerades	6	ˌmæskəˈreɪdz	n. 化装舞会( masquerade的名词复数 ); 伪装物, 掩饰	v. 假装（是）( masquerade的第三人称单数 ); 假扮; 乔装
 masrite	10	'mæsrait	钴明矾
 mass	2	mæs	n. 块, 大多数, 质量, 大量, 群众, 弥撒	a. 群众的, 大规模的, 整个的	vt. 使集合, 集中	vi. 聚集
 mass card	2		弥撒柬
@@ -2876,33 +2876,33 @@ mass-produce	7		vt. 大量生产
 massachusetts	5	.mæsә'tʃu:sits	n. 麻萨诸塞州
 massacre	4	'mæsәkә	n. 大屠杀	vt. 大屠杀, 残杀
 massacred	9	'mæsəkə	vt. 残杀；彻底击败	n. 大屠杀；惨败	n. (Massacre)人名；(法)马萨克尔
-massacres	10	ˈmæsəkəz	n. 大屠杀( massacre的名词复数 ); <口>惨败
+massacres	4	ˈmæsəkəz	n. 大屠杀( massacre的名词复数 ); <口>惨败
 massacring	10	'mæsəkə	vt. 残杀；彻底击败	n. 大屠杀；惨败	n. (Massacre)人名；(法)马萨克尔
 massafuerite	10	'mæsәfuә,rait	多橄玄武斑岩
 massage	5	'mæsɑ:ʒ	n. 按摩, 揉	vt. 按摩, 揉
 massage parlor	5	ˈmæsɑ:ʒ ˈpɑ:lə	n. 按摩院, （挂按摩院招牌的）妓院
 massage parlour	5	ˈmæsɑ:ʒ ˈpɑ:lə	按摩院
-massaged	9	ˈmæsɑ:ʒd	v. 按摩, 推拿( massage的过去式和过去分词 )
+massaged	5	ˈmæsɑ:ʒd	v. 按摩, 推拿( massage的过去式和过去分词 )
 massager	9		n. 按摩师
-massaging	8		[计] 格式处理, 安排格式
+massaging	5		[计] 格式处理, 安排格式
 massagist	10	'mæsɑ:ʒist	n. 按摩师
 masscult	10	'mæskʌlt	n. 商业化的廉价大众文化
 masse	9	mæ'sei	[体]竖直挫球
 massecuite	10	'mæsikju:ait	n. (制糖时)煮沸浓缩后的甘蔗汁( 即糖结晶体与糖浆混合物)
-massed	7	mæst	a. （人们出于某种特殊目的）成群的, 聚集的, 联合的
+massed	2	mæst	a. （人们出于某种特殊目的）成群的, 聚集的, 联合的
 masseur	8	mæ'sә:	n. 男按摩师	[医] 按摩员, 按摩器
-masseurs	10	mæˈsɜ:z	n. 男按摩师( masseur的复数形式 )
+masseurs	8	mæˈsɜ:z	n. 男按摩师( masseur的复数形式 )	n. 男按摩师	[医] 按摩员, 按摩器
 masseuse	8	mæ'sә:z	n. 女按摩师	[医] 女按摩员
-masseuses	10	mæˈsə:ziz	n. 女按摩师( masseuse的复数形式 )
+masseuses	8	mæˈsə:ziz	n. 女按摩师( masseuse的复数形式 )	n. 女按摩师	[医] 女按摩员
 massey	7		n. 梅西；马西（女子名）
 massica	10	'mæsikә	(热带)雨季
 massicotite	10	'mæsikɔ,tait	(=masicotite)铅黄
 massif	8	'mæsi:f	n. 山丘
-massifs	10	ˈmæsi:fs	n. 山丘( massif的复数形式 )
+massifs	8	ˈmæsi:fs	n. 山丘( massif的复数形式 )	n. 山丘
 massify	10	'mæsifai	vt.使成整体, 使( 人民、 社会) 一体化
 massimo	9		n. 马西莫（男子名）
 massiness	10	'mæsinis	n. 厚重, 巨大, 坚实
-massing	8		块化；总体
+massing	2		块化；总体
 massingham	7		n. (Massingham)人名；(英)马辛厄姆
 massive	2	'mæsiv	a. 大而重的, 宽大的, 宏伟的	[医] 大块的, 整块的, 大量的
 massive attack	2		大举进攻（乐队名）
@@ -2926,7 +2926,7 @@ mastauxy	10	mæs'tɔ:ksi	乳房增大
 mastax	10	'mæs,tæks	(动物的)咀嚼囊
 mastectomies	10	mæsˈtektəmiz	n. 乳房切除术( mastectomy的复数形式 )
 mastectomy	7	mæ'stektәmi	n. 乳房切除术	[医] 乳房切除术
-masted	10	'mɑ:stid	a. 有桅的；…桅的
+masted	5	'mɑ:stid	a. 有桅的；…桅的
 master	2	'mɑ:stә. 'mæstә	n. 主人, 硕士, 大师, 母机	a. 主人的, 主要的	vt. 征服, 控制, 精通
 master bedroom	2	ˈmɑ:stə ˈbedˌru:m	n. 主卧
 master class	2		高级讲习班；由大师主讲的讲习班
@@ -2953,30 +2953,30 @@ masterless	10	'mɑ:stәlis;'mæs-	a. 无主人的, 无主的
 masterly	7	'mɑ:stәli	a. 巧妙的, 熟练的	adv. 巧妙地, 熟练地
 masterman	9	'mɑ:stәmәn;'mæs-	[法] 家长, 丈夫
 mastermind	6	'mɑ:stәmaind	n. 优秀策划者, 才子	vt. 指导, 主持, 策划
-masterminded	10	ˈmæstəˌmaɪndid	v. 巧妙地计划, 策划（某一行动）( mastermind的过去式和过去分词 )
-masterminding	10	ˈmæstəˌmaɪndɪŋ	v. 巧妙地计划, 策划（某一行动）( mastermind的现在分词 )
-masterminds	10	ˈmæstəˌmaɪndz	n. 策划者( mastermind的名词复数 ); 操纵者	v. 巧妙地计划, 策划（某一行动）( mastermind的第三人称单数 )
+masterminded	6	ˈmæstəˌmaɪndid	v. 巧妙地计划, 策划（某一行动）( mastermind的过去式和过去分词 )
+masterminding	6	ˈmæstəˌmaɪndɪŋ	v. 巧妙地计划, 策划（某一行动）( mastermind的现在分词 )
+masterminds	6	ˈmæstəˌmaɪndz	n. 策划者( mastermind的名词复数 ); 操纵者	v. 巧妙地计划, 策划（某一行动）( mastermind的第三人称单数 )
 masterpiece	5	'mɑ:stәpi:s	n. 杰作, 名著
-masterpieces	10	'mɑ:stəpi:sɪz	n. 杰作, 名作( masterpiece的复数形式 ); 佳作
+masterpieces	5	'mɑ:stəpi:sɪz	n. 杰作, 名作( masterpiece的复数形式 ); 佳作
 masterplan	9	'mɑ:stәplæn;'mæs-	v. 根据总体规划设计
 mastership	9	'mɑ:stʃip	n. 主人身份, 熟练
 mastersinger	10	'mɑ:stә,siŋә(r);'mæs-	n. 诗乐协会会员
 masterstroke	9	'mɑ:stәstrәuk	n. 巧妙动作, 神技, 卓越成就
-masterstrokes	10	ˈmɑ:stəstrəuks	n. 妙举, 巧妙的动作( masterstroke的复数形式 )
+masterstrokes	9	ˈmɑ:stəstrəuks	n. 妙举, 巧妙的动作( masterstroke的复数形式 )
 masterwork	7	'mɑ:stәw\\\\:k;'mæs-	n. 杰作, 杰出的事, 名作
 mastery	5	'mɑ:stәri	n. 征服, 统治权, 优势, 精通, 掌握	[法] 统治权, 控制权, 征服
 mastfed	10	'mɑ:st'fed;'mæs-	a. (猪)用橡树果实(或栗子、山毛榉坚果等)饲养的
 masthead	8	'mɑ:sthed	n. 桅顶, 刊头, 报刊名称	vt. 升于桅顶, 爬到桅顶
-mastheads	10	ˈmɑ:sthedz	n. 桅顶, 报头( masthead的复数形式 )
+mastheads	8	ˈmɑ:sthedz	n. 桅顶, 报头( masthead的复数形式 )
 masthelcosis	10	,mæsthel'kәusis	(=mastelcosis) 乳房溃疡
 masthouse	10	'mɑ:sthaus	桅室
 mastic	8	'mæstik	n. 乳香脂, 乳香, 胶合铺料	[化] 乳香; 玛┩脂; (抹墙用)厚浆涂料
 masticable	10	'mæstikәbl	a. 可咀嚼的
 masticate	9	'mæstikeit	v. 咀嚼
-masticated	10	ˈmæstɪˌkeɪtid	v. 咀嚼( masticate的过去式和过去分词 ); 粉碎, 磨烂
+masticated	9	ˈmæstɪˌkeɪtid	v. 咀嚼( masticate的过去式和过去分词 ); 粉碎, 磨烂
 masticater	10	'mæstɪkeɪt	vt. 咀嚼(食物等)；撕捏(橡胶等)	vi. 咀嚼；(经磨、碾)成浆状；(橡胶)塑炼
-masticates	10	ˈmæstɪˌkeɪts	v. 咀嚼( masticate的第三人称单数 ); 粉碎, 磨烂
-masticating	10	ˈmæstɪˌkeɪtɪŋ	v. 咀嚼( masticate的现在分词 ); 粉碎, 磨烂
+masticates	9	ˈmæstɪˌkeɪts	v. 咀嚼( masticate的第三人称单数 ); 粉碎, 磨烂
+masticating	9	ˈmæstɪˌkeɪtɪŋ	v. 咀嚼( masticate的现在分词 ); 粉碎, 磨烂
 mastication	9	.mæsti'keiʃәn	n. 咀嚼	[化] 素炼
 masticator	10	'mæstikeitә	n. 咀嚼物, 碎肉器, (橡胶)塑炼机	[机] 捏炼机
 masticatory	10	'mæstikәtәri	a. 咀嚼的, 适于咀嚼的	n. 咀嚼物
@@ -2984,7 +2984,7 @@ mastich	10	'mæsti:k	乳香脂
 mastiche	10	'mæstiki	乳香, 熏陆香
 masticic	10	mæs'tisik	乳香树的, 乳香树脂的
 mastiff	8	'mæstif	n. 大驯犬
-mastiffs	10	'mæstɪfs	n. 獒, 大驯犬（大型猛犬的一种）( mastiff的名词复数 )
+mastiffs	8	'mæstɪfs	n. 獒, 大驯犬（大型猛犬的一种）( mastiff的名词复数 )
 mastification	10	,mæstifi'keiʃәn	塑炼
 mastigium	10	mæ'stidʒiәm	(pl. -ia)套叠鞭
 mastigobranchia	10	,mæsti^әu'bræŋkiә	肢鳃
@@ -3017,11 +3017,11 @@ mastopexy	10	'mæstәpeksi	乳房固定术
 mastoplasty	10	'mæstә,plæsti	乳房成形术
 mastorrhagia	10	,mæstәu'reidʒiә	乳腺出血
 mastoscirrhus	10	,mæstәu'skirәs	乳腺硬化
-masts	10	mɑ:sts	n. 船桅( mast的复数形式 ); 桅杆; 旗杆; 天线塔	v. 船桅( mast的第三人称单数 ); 桅杆; 旗杆; 天线塔
+masts	5	mɑ:sts	n. 船桅( mast的复数形式 ); 桅杆; 旗杆; 天线塔	v. 船桅( mast的第三人称单数 ); 桅杆; 旗杆; 天线塔
 masturbate	7	'mæstәbeit	v. 手淫
-masturbated	10	ˈmæstəbeitid	v. （对…）进行手淫( masturbate的过去式和过去分词 )
-masturbates	10	ˈmæstəbeits	v. （对…）进行手淫( masturbate的第三人称单数 )
-masturbating	10	ˈmæstəbeitɪŋ	v. （对…）进行手淫( masturbate的现在分词 )
+masturbated	7	ˈmæstəbeitid	v. （对…）进行手淫( masturbate的过去式和过去分词 )
+masturbates	7	ˈmæstəbeits	v. （对…）进行手淫( masturbate的第三人称单数 )
+masturbating	7	ˈmæstəbeitɪŋ	v. （对…）进行手淫( masturbate的现在分词 )
 masturbation	6	,mæstә'beiʃәn	[医] 手淫
 masturbator	9		n. 手淫者
 masturbatory	9	'mæstәbeitəri,-bә-	a. 手淫的,自淫的
@@ -3035,7 +3035,7 @@ mat	4	mæt	n. 垫, 丛, 衬边	a. 粗糙的, 无光泽的	vi. 纠缠在一起	vt
 mata	9		n. 马塔（足球运动员）；枯叶龟
 matador	8	'mætәdɒ:	n. 斗牛士
 matadora	10	'mætә'dɔ:rә	n. 女斗牛士
-matadors	10	ˈmætəˌdɔ:z	n. 斗牛士( matador的复数形式 )
+matadors	8	ˈmætəˌdɔ:z	n. 斗牛士( matador的复数形式 )	n. 斗牛士
 matamycin	10	'mætәmaisin	马塔霉素
 matara	10	mә'tɑ:rә	n. 棕色海豹皮
 match	2	mætʃ	n. 比赛, 火柴, 对手	vt. 使相配, 使比赛, 与...竞争	vi. 结婚, 相配	[计] 比较
@@ -3049,28 +3049,28 @@ matchamycin	10	'mætʃәmaisin	绿茶霉素
 matchboard	10	'mætʃbɒ:d	n. 企口板
 matchbook	8	'mætʃbuk	n. 纸板火柴
 matchbox	7	'mætʃbɒks	n. 火柴盒
-matchboxes	10	ˈmætʃˌbɔksiz	n. 火柴盒( matchbox的复数形式 )
+matchboxes	7	ˈmætʃˌbɔksiz	n. 火柴盒( matchbox的复数形式 )	n. 火柴盒
 matchcoat	10	'mætʃ,kәut	印第安斗篷
-matched	7		a. 相配的；敌得过的
+matched	2		a. 相配的；敌得过的
 matchet	10	mæ'tʃet	n. 弯刀
-matching	4	'mætʃiŋ	a. 相同的, 协调的	[计] 匹配, 对比
-matchings	10	'mætʃiŋs	n. 拼毛；并级毛
+matching	2	'mætʃiŋ	a. 相同的, 协调的	[计] 匹配, 对比
+matchings	2	'mætʃiŋs	n. 拼毛；并级毛
 matchless	8	'mætʃlis	a. 无敌的, 无比的
 matchlessly	10	mætʃlisli	adv. 无双地;无比地
 matchlock	10	'mætʃlɒk	n. 火绳枪
 matchmaker	7	'mætʃ.meikә	n. 火柴制造者, 媒人, 安排比赛的人
-matchmakers	10	ˈmætʃˌmeɪkəz	n. 媒人, 介绍人( matchmaker的复数形式 )
+matchmakers	7	ˈmætʃˌmeɪkəz	n. 媒人, 介绍人( matchmaker的复数形式 )
 matchmaking	8	'mætʃ.meikiŋ	n. 火柴制造, 缔缘, 做媒
 matchmark	10	'mætʃmɑ:k	n. (为装配机器而在零件上所作的)装配标记
 matchsafe	10	'mætʃseif	n. 火柴盒
 matchstick	7	'mætʃstik	n. 火柴
-matchsticks	10	ˈmætʃstiks	n. 火柴杆, 火柴杆似的东西( matchstick的复数形式 )
+matchsticks	7	ˈmætʃstiks	n. 火柴杆, 火柴杆似的东西( matchstick的复数形式 )
 matchup	6	'mætʃ,ʌp	n. 火柴, 比赛, 竞赛, 匹配, (足球, 捧球, 蓝球)比赛	v. 相配, 相称, 比赛, 相比, 匹配
 matchwood	10	'mætʃwud	n. 做火柴杆的木材, 碎片
 mate	3	meit	n. 配偶, 对手, 助手, (象棋)将死	vt. 使配对, 使一致, 结伴, (象棋)将死	vi. 成配偶, 紧密配合
 mate up	3		使配对
 mate with	3		使紧密配合
-mated	9		成双的；成对的
+mated	3		成双的；成对的
 mateless	10	'meitlis	a. 无配偶的, 无伴的
 matelot	10	'mætlәu	n. <英俚>水手,海员
 matelote	10	'mætәlәut	n. 以葡萄酒和洋葱炖的鱼
@@ -3083,17 +3083,17 @@ materialise	6	mә'tiәriәlaiz	vi.vt. (使)物质化, (使)具体化, (使)追�
 materialism	6	mә'tiәriәlizm	n. 唯物主义
 materialist	7	mә'tiәriәlist	n. 唯物主义者
 materialistic	7	mә.tiәriә'listik	a. 唯物论的, 唯物主义的
-materialists	10	mə'tɪərɪəlɪst	n. 唯物主义者；实利主义者
+materialists	7	mə'tɪərɪəlɪst	n. 唯物主义者；实利主义者
 materiality	7	mә.tiәri'æliti	n. 实质性, 物质性, 实体	[经] 重要性
 materialization	9	mә,tiәriәlai'zeiʃən; -li'z-	n. 实现, 实体化, 具体化, 具体化的事物
 materialize	5	mә'tiәriәlaiz	vt. 赋予实质, 使体现, 物质化	vi. 成有形, 体现, 实现
-materialized	10	məˈtɪəri:əˌlaɪzd	v. 具体化, 成为现实( materialize的过去式和过去分词 )
+materialized	5	məˈtɪəri:əˌlaɪzd	v. 具体化, 成为现实( materialize的过去式和过去分词 )
 materializer	10	mə'tɪərɪəlaɪzər	使具体化者, 使物质化者, 实现者
-materializes	10	məˈtɪəri:əˌlaɪziz	v. 具体化, 成为现实( materialize的第三人称单数 )
-materializing	10	məˈtɪəri:əˌlaɪzɪŋ	v. 具体化, 成为现实( materialize的现在分词 )
+materializes	5	məˈtɪəri:əˌlaɪziz	v. 具体化, 成为现实( materialize的第三人称单数 )
+materializing	5	məˈtɪəri:əˌlaɪzɪŋ	v. 具体化, 成为现实( materialize的现在分词 )
 materially	6	mә'tiәriәli	adv. 实质上, 重大, 物质上
 materialman	10	mә'tiәriәlmәn	n. 材料供给人
-materials	8		n. 材料；材料费；材料科学；材质（material的复数）
+materials	1		n. 材料；材料费；材料科学；材质（material的复数）
 materiel	8	mәtiәri'el	n. 物料, 军品
 maternal	5	mә'tә:nl	a. 母亲的, 母系的, 母方的	[医] 属母的, 母的, 母性的
 maternal quality	5	məˈtə:nl ˈkwɔliti	母性能力
@@ -3104,7 +3104,7 @@ maternity	5	mә'tә:niti	n. 母性, 怀孕, 妇产科医院	a. 产妇的
 maternity clinic	5		妇女保健站
 maternity nurse	5		助产士
 maternity ward	5		产科病房,产房
-mates	8		n. 好朋友；伴侣牌, 伙伴
+mates	3		n. 好朋友；伴侣牌, 伙伴
 mateship	10	ˈmeɪtʃɪp	同事之谊, 同伴之谊
 matey	7	'meiti	a. 易为人亲近的, 融洽的	n. 伙伴, 朋友
 matglass	10	'mæt^lɑ:s	毛玻璃
@@ -3116,7 +3116,7 @@ mathematical relation	4		数学关系
 mathematical statement	4		数学的陈述
 mathematically	6	ˌmæθə'mætɪklɪ	adv. 算术地
 mathematician	5	.mæθәmә'tiʃәn	n. 数学家
-mathematicians	10	mæθə'mətɪʃnz	n. 数学家( mathematician的复数形式 )
+mathematicians	5	mæθə'mətɪʃnz	n. 数学家( mathematician的复数形式 )
 mathematics	3	.mæθә'mætiks	n. 数学	[机] 数学
 mathematization	10	mæθi,mæti'zeiʃәn	n. 数学化,数学处理
 mathematize	10	'mæθəmətaɪz	vt., vi. (使)数学化；用数学方法(或公式)表达
@@ -3139,8 +3139,8 @@ matildite	10	mә'til,dait	硫银铋矿
 matin	9	'mætin	n. 早课, 晨祷, 朝课	a. 早课的, 晨祷的
 matinal	10	'mætɪnəl	n. 早课, 晨祷, 晨歌	a. 早课的, 晨歌的
 matinee	7	'mætinei	n. 白天音乐会, 日场, 女式晨衣
-matinees	10	ˌmætnˈeɪz	n. （剧场、影院等的）午后的演出, 午场( matinee的复数形式 )
-mating	6	'meitiŋ	n. 交配	[化] 配套; 交配
+matinees	7	ˌmætnˈeɪz	n. （剧场、影院等的）午后的演出, 午场( matinee的复数形式 )
+mating	3	'meitiŋ	n. 交配	[化] 配套; 交配
 matins	9	mætnz	n. 晨祷
 matisse	6	mə'ti:s	n. 马蒂斯（法国画家、雕刻家和版画家）
 matitation	10	,mæti'teiʃәn	抖动, 颤动, 摇动
@@ -3163,13 +3163,13 @@ matriarch	7	'meitriɑ:k	n. 女家长, 女族长
 matriarchal	8	'meitriɑ:kl	a. 女家长的
 matriarchate	10	'meitriɑ:kit	n. 女家长制社会
 matriarchies	10	ˈmeɪtri:ˌɑ:ki:z	n. 女性统治的社会组织形态, 母权制, 母系氏族制( matriarchy的复数形式 )
-matriarchs	10	ˈmeitriɑ:ks	n. 女家长, 高雅的老妇人( matriarch的复数形式 )
+matriarchs	7	ˈmeitriɑ:ks	n. 女家长, 高雅的老妇人( matriarch的复数形式 )
 matriarchy	9	'meitriɑ:ki	n. 女家长制, 女族长制
 matric	10	mә'trik	n. (大学的)入学考试	[计] 矩阵的
 matricarianol	10	'mætrә,keriәnɔl	母菊醇
 matricentred	10	,mætri'sentәd, ,mei-	a. 以母亲为中心的,母权的
 matricentric	10	meɪt'rɪsentrɪk	a. 以母亲为中心的, 母权的
-matrices	10	'meitrisi:z	(专业术语)基质, 基体, 基岩, 子宫, 发源地, 母式, 真值表, 矩阵, 型片, 纸型, 模型	[经] 模型, 矩阵
+matrices	4	'meitrisi:z	(专业术语)基质, 基体, 基岩, 子宫, 发源地, 母式, 真值表, 矩阵, 型片, 纸型, 模型	[经] 模型, 矩阵
 matricidal	10	'meitrisaidәl	a. 杀母的	[法] 犯杀母罪的, 杀母的
 matricide	9	'meitrisaid	n. 杀母	[法] 杀母罪, 杀母的
 matricin	10	'mætrisin	母菊素
@@ -3180,9 +3180,9 @@ matriculability	10	mә,trikjjlә'bilәti	n. 符合入学资格
 matriculand	10	mә'trikjjlәnd	n. 投考者
 matriculant	10	mә'trikjulәnt	n. 报考者
 matriculate	8	mә'trikjuleit	vt. 准许入学, 录取	vi. 入学, 进大学	n. 获准入学者
-matriculated	10	məˈtrɪkjəˌleɪtid	v. 录取（学生）入大学( matriculate的过去式和过去分词 ); 被大学录取
-matriculates	10	məˈtrɪkjəˌleɪts	v. 录取（学生）入大学( matriculate的第三人称单数 ); 被大学录取
-matriculating	10	məˈtrɪkjəˌleɪtɪŋ	v. 录取（学生）入大学( matriculate的现在分词 ); 被大学录取
+matriculated	8	məˈtrɪkjəˌleɪtid	v. 录取（学生）入大学( matriculate的过去式和过去分词 ); 被大学录取
+matriculates	8	məˈtrɪkjəˌleɪts	v. 录取（学生）入大学( matriculate的第三人称单数 ); 被大学录取
+matriculating	8	məˈtrɪkjəˌleɪtɪŋ	v. 录取（学生）入大学( matriculate的现在分词 ); 被大学录取
 matriculation	8	mә.trikju'leiʃәn	n. 大学入学许可, 入学, 入学考试
 matridine	10	'meitridin	苦参次碱
 matrifocal	10	'mætrifәjkəl, 'mei-	a. 以母亲为中心的, 母权的
@@ -3211,7 +3211,7 @@ matronhood	10	'meitrənhjd	n. 主妇的身分
 matronize	10	'meitrә,naiz	vt. 使显出主妇的派头, 使庄重, 监护, 陪伴
 matronlike	10	'meitrənlaik	a. 主妇似的, 主管的, 安祥的, 尊严的
 matronly	8	'meitrәnli	a. 象主妇的, 有威严的, 稳重的
-matrons	10	ˈmeɪtrənz	n. （受人尊敬的）已婚老妇人( matron的复数形式 ); 夫人; 女看守; 女警卫
+matrons	5	ˈmeɪtrənz	n. （受人尊敬的）已婚老妇人( matron的复数形式 ); 夫人; 女看守; 女警卫
 matronship	10	'meitrənʃip	n. 主妇的身分
 matronymic	10	,mætrә'nimik	n. 出自母亲或女性祖先的名	a. 表示母系的, 母姓的
 matryoshka	10	meɪtri':ɒʃkə	n. 玩偶，嵌套玩偶
@@ -3226,7 +3226,7 @@ mattae	10	'mætә:	铺地植物, 葡萄植物
 mattamore	10	'mætәmɔ:	n. 地下室, 地下仓库
 mattao	10	'mætau	铺地植物
 matte	7	mæt	a. 表面粗糙的	n. 无光粗糙层, 冰铜
-matted	8	'mætid	a. 铺席子的, 织结的, 纠缠的, 暗淡的
+matted	4	'mætid	a. 铺席子的, 织结的, 纠缠的, 暗淡的
 mattefall	10	'mætfɔ:l	[治]铳的富信率
 matter	1	'mætә	n. 事件, 物质, 原因, 素材, 实体, 重要	vi. 有关系
 matter of course	1	ˈmætə ɔv kɔː(r)s	n. 必然发生的事
@@ -3236,7 +3236,7 @@ matter to	1	ˈmætə tu:	对…重要
 matter-of-course	10	,mætәrәv'kɔ:s	a. 当然的, 无疑的
 matter-of-fact	7	,mætәrәv'fækt	a. 事实的, 实际的, 事务性的, 平淡的
 matter-of-factly	10	ˌmætərəfˈfæktlɪ	adv. 实事求是地, 切合实际地, 就事论事地
-mattered	10	ˈmætəd	v. 要紧( matter的过去式和过去分词 ); 化脓; 有重大影响; 有重要性
+mattered	1	ˈmætəd	v. 要紧( matter的过去式和过去分词 ); 化脓; 有重大影响; 有重要性
 matterhorn	9	'mætә:,hɔ:n	马塔角, 陡角山峰
 mattering	10	ˈmætərɪŋ	v. 要紧( matter的现在分词 ); 化脓; 有重大影响; 有重要性
 mattery	10	'mætәri	a. 充满脓的, 有脓的
@@ -3248,7 +3248,7 @@ matthey	7		n. (Matthey)人名；(德、法)马泰
 matthias	8	mә'θaiәs	n. [宗]马提亚(耶稣受洗时所得诸使徒之一)
 mattie	8	'mæti	n. 马提（男子名）；玛蒂（女子名）
 mattin	10	'mætin	n. 早课, 晨祷, 晨歌	a. 早课的, 晨歌的
-matting	7	'mætiŋ	n. 席子, 麻袋, 无光表面
+matting	4	'mætiŋ	n. 席子, 麻袋, 无光表面
 mattins	10	'mætnz	(天主教的)晨祷
 matto	10	'mɑ:tәu	热带丛林
 mattock	9	'mætәk	n. 鹤嘴锄
@@ -3258,25 +3258,25 @@ mattress	4	'mætris	n. 床垫, 空气垫, 沉床	[医] 褥子, 床垫
 mattress pad	4	ˈmætris pæd	软床垫
 mattress worship	4		因不想起床去教堂而继续赖床（戏称）
 mattressed	10	'mætrɪs	n. 床垫；褥子；气垫[亦作air mattress]
-mattresses	10	'mætrɪsɪz	n. 褥垫, 床垫( mattress的复数形式 )
-matts	10	'mæts	n. 无光表面（matt的复数形式）
+mattresses	4	'mætrɪsɪz	n. 褥垫, 床垫( mattress的复数形式 )
+matts	4	'mæts	n. 无光表面（matt的复数形式）	a. 表面暗淡的, 无光泽的, 表面粗糙的, 不光滑的	[医] 无光泽
 matty	10	'mæti:	n. 马蒂（女子名, 姓氏）
 maturate	10	'mætʃureit	vi. 化脓, 成熟	vt. 使成熟, 使化脓
 maturated	10	ˈmætjureitid	v. 成熟( maturate的过去式和过去分词 )
-maturates	10	ˈmætjureits	v. 成熟( maturate的第三人称单数 )
-maturating	10	ˈmætjureitɪŋ	v. 成熟( maturate的现在分词 )
+maturates	10	ˈmætjureits	v. 成熟( maturate的第三人称单数 )	vi. 化脓, 成熟	vt. 使成熟, 使化脓
+maturating	10	ˈmætjureitɪŋ	v. 成熟( maturate的现在分词 )	vi. 化脓, 成熟	vt. 使成熟, 使化脓
 maturation	6	.mætʃu'reiʃәn	n. 化脓, 成熟	[医] 成熟, 化脓
 maturational	9		化脓的	成熟的	成熟阶段的	精子形成的
 maturative	10	mә'tjuәrәtiv	a. 促进成熟的, 使化脓的
 mature	4	mә'tjuә	a. 成熟的, 到期的, 充分考虑的	vt. 使成熟	vi. 成熟, 到期
 mature student	4	məˈtjuə ˈstju:dənt	n. 成人学生
-matured	9		a. 成熟的；到期的
+matured	4		a. 成熟的；到期的
 maturely	9		adv. 成熟地；充分地
 maturemeter	10	mә'tjuәmi:tә	成熟度测定仪(测定水果与蔬菜成熟度的仪器)
-maturer	10	mә'tjuәrә	成熟的人
-matures	10	məˈtjuəz	v. 成熟, 长成( mature的第三人称单数 ); （票据等）到期; （情感和认识）成熟; 使（技能或素质）成熟
+maturer	4	mә'tjuәrә	成熟的人
+matures	4	məˈtjuəz	v. 成熟, 长成( mature的第三人称单数 ); （票据等）到期; （情感和认识）成熟; 使（技能或素质）成熟
 maturescent	10	mә'tjuәsent	变成熟的, 近成熟的
-maturing	7	mә'tjuәriŋ	[计] 老化, 陈化
+maturing	4	mә'tjuәriŋ	[计] 老化, 陈化
 maturity	4	mә'tjuәriti	n. 成熟, 完备, 到期	[医] 成熟, 成熟期, 发育期
 maturityonset	10	mә'tjjәrәti'ɔnset,mә'tʃjә-	diabetes[医]成年糖尿病
 maturometer	10	mæ,tjuә'rɔmi:tә	成熟度计, 成熟度测定仪
@@ -3302,21 +3302,21 @@ mauguinite	10	'mau^winait	毛勾炸药, 毛勾那特, 氯化氰
 maukin	10	'mɔːkɪn	n. =malkin
 maul	7	mɒ:l	n. 大槌	vt. 打伤, 粗手粗脚地摆弄, 抨击
 maule	9		莫尔（人名）
-mauled	10	mɔ:ld	v. （尤指动物）撕裂…的皮肉( maul的过去式和过去分词 ); 伤害; 虐待; 粗手粗脚地摆弄
+mauled	7	mɔ:ld	v. （尤指动物）撕裂…的皮肉( maul的过去式和过去分词 ); 伤害; 虐待; 粗手粗脚地摆弄
 mauler	10	'mɔ:lә	使用木槌的人, 粗暴的人, [美俚]拳头, 拳击家, [军]拳击家式导弹
 maulers	10	'mɔ:lәz	[复]n.<英俚>双手
 mauley	10	'mɒ:li	n. 拳头, 手
-mauling	8	mɔ:lɪŋ	v. （尤指动物）撕裂…的皮肉( maul的现在分词 ); 伤害; 虐待; 粗手粗脚地摆弄
-mauls	10	mɔ:lz	v. （尤指动物）撕裂…的皮肉( maul的第三人称单数 ); 伤害; 虐待; 粗手粗脚地摆弄
+mauling	7	mɔ:lɪŋ	v. （尤指动物）撕裂…的皮肉( maul的现在分词 ); 伤害; 虐待; 粗手粗脚地摆弄
+mauls	7	mɔ:lz	v. （尤指动物）撕裂…的皮肉( maul的第三人称单数 ); 伤害; 虐待; 粗手粗脚地摆弄
 maulstick	10	'mɒ:lstik	n. 支腕杖
 maulvi	10	'majlvi	n. 大毛拉(印度伊斯兰教的法律专家), 先生( 用作印度伊斯兰教徒间的称呼)
 maumet	10	'mɔ:mit	[英方]玩偶, 傀儡, 怪样的人
 maun	10	mɔ:n	v. aux.<苏格兰>=must
 maund	10	mɒ:nd	n. 莫恩德(重量单位)
 maunder	9	'mɒ:ndә	vi. 唠叨地讲, 徘徊
-maundered	10	ˈmɔ:ndəd	v. 唠叨地讲, 徘徊( maunder的过去式和过去分词 )
-maundering	10	ˈmɔ:ndərɪŋ	v. 唠叨地讲, 徘徊( maunder的现在分词 )
-maunders	10	ˈmɔ:ndəz	v. 唠叨地讲, 徘徊( maunder的第三人称单数 )
+maundered	9	ˈmɔ:ndəd	v. 唠叨地讲, 徘徊( maunder的过去式和过去分词 )
+maundering	9	ˈmɔ:ndərɪŋ	v. 唠叨地讲, 徘徊( maunder的现在分词 )
+maunders	9	ˈmɔ:ndəz	v. 唠叨地讲, 徘徊( maunder的第三人称单数 )
 maundy	9	'mɔ:ndi	n. (天主教的)洗足礼
 maungy	10	'mɔ:ndʒi	a. <英方>(尤指小孩)坏脾气的,闹别扭的
 maura	7	'mɔ:rә	n. 莫拉(Mary的异体)(f.)
@@ -3335,12 +3335,12 @@ maurizio	9		n. (Maurizio)人名；(意)毛里齐奥；(西)毛里西奥
 mauro	9		莫罗（人名）
 mausolea	10	mɒːsәˊli(ː)ә	mausoleum的复数形
 mausoleum	7	.mɒ:sә'liәn	n. 陵墓, 阴森森的大厦
-mausoleums	10	mɔ:sə'li:əmz	n. 陵墓; 陵墓( mausoleum的名词复数 )
+mausoleums	7	mɔ:sə'li:əmz	n. 陵墓; 陵墓( mausoleum的名词复数 )
 mauve	6	mәuv	n. 苯胺紫, 淡紫色	a. 淡紫色的
-mauves	10	məʊvz	n. 淡紫色( mauve的复数形式 )
+mauves	6	məʊvz	n. 淡紫色( mauve的复数形式 )	n. 苯胺紫, 淡紫色	a. 淡紫色的
 maven	7	'meivin	n. 内行, 专家
 maverick	6	'mævәrik	n. 未烙饲主印记的小牛, 持不同意见的人	vi. 迷路
-mavericks	10	'mævərɪks	n. 未烙印的牲畜( maverick的复数形式 ); 标新立异的人, 不合常规的人
+mavericks	6	'mævərɪks	n. 未烙印的牲畜( maverick的复数形式 ); 标新立异的人, 不合常规的人
 mavin	10	'meivin	n. 专家, 行家
 mavis	7	'meivis	n. 歌鸫
 mavourneen	10	mә'vjәni:n	n. <爱尔兰语>宝贝,亲爱的
@@ -3354,7 +3354,7 @@ mawkish	9	'mɒ:kiʃ	a. 淡而无味的, 令人作呕的, 感伤的
 mawkishly	10	'mɔ:kɪʃlɪ	adv. mawkish（淡而无味的）的变形
 mawkishness	10	'mɔ:kiʃnis	n. 伤感；心情不佳
 mawl	10	mɔ:l	n. (打桩等用的)木制大槌
-maws	10	mɔ:z	n. 动物的胃( maw的复数形式 )
+maws	7	mɔ:z	n. 动物的胃( maw的复数形式 )	n. (反刍动物的)第四胃, 嗉囊, (人的)胃
 mawseed	10	'mɔ:si:d	罂粟籽
 mawsie	10	'mɔ:zi	n. <苏格兰>羊毛衫
 mawson	9	'mɔ:sn	莫森(①姓氏 ②Sir Douglas, 1882-1958, 英国南极探险家, 地质学家及矿物学家)
@@ -3373,7 +3373,7 @@ maxilliped	10	mæk'sili,ped	n. (甲壳动物的)颚足,(昆虫的)颚肢
 maxillofacial	9	mæk,silәu'tә:binәl	[医] 上颌面的
 maxillula	10	mæk'siljәlә	(甲壳类)第一小颚
 maxim	6	'mæksim	n. 格言, 座右铭	[法] 格言, 准则, 原则
-maxima	10	'mæksimә	最大量, 最大限度, 最大数, 顶点, 极大值, 极限	[医] 最大, 最高, 极大, 顶点, 最大量, 最高量, 最高数
+maxima	3	'mæksimә	最大量, 最大限度, 最大数, 顶点, 极大值, 极限	[医] 最大, 最高, 极大, 顶点, 最大量, 最高量, 最高数
 maximal	7	'mæksiml	a. 最大的, 最高的	[医] 最大的, 最高的
 maximalism	10	'mæksiməlizəm	n. 最高纲领主义；最高政策；最佳方法
 maximalist	9	'mæksimәlist	n. 俄国多数派成员
@@ -3387,14 +3387,14 @@ maximining	10	'mæksɪmɪn	n. 【数学】 极大极小；【博弈论】极大�
 maximisation	8		最大化
 maximise	5	'mæksimaiz	vt. 把...增加到最大限度, 把...扩大到最大限度, 充分重视, 找出...的最高值
 maximiser	10	'mæksimi'z-	n. maximise的变形
-maximising	10	'mæksɪmaɪz	vt. 把…增加到最大限度；尽量增大（等于maximize）
+maximising	5	'mæksɪmaɪz	vt. 把…增加到最大限度；尽量增大（等于maximize）
 maximite	10	'mæksi,mait	n. 马克沁炸药(一种以苦味酸为主要成分的高爆力炸药)
 maximization	8	,mæksәmai'zeiʃәn	[计] 极大化, 最大化
 maximize	4	'mæksimaiz	vt. 取...最大值, 使增加(或扩大)到最大限度	[计] 最大化
-maximized	10	ˈmæksəˌmaɪzd	v. 使（某事物）增至最大限度( maximize的过去式和过去分词 ); 最大限度地利用（某事物）
+maximized	4	ˈmæksəˌmaɪzd	v. 使（某事物）增至最大限度( maximize的过去式和过去分词 ); 最大限度地利用（某事物）
 maximizer	10	'mæksimi'z-	n. 达到极大
-maximizes	10	ˈmæksəˌmaɪziz	v. 使（某事物）增至最大限度( maximize的第三人称单数 ); 最大限度地利用（某事物）
-maxims	10	ˈmæksɪmz	n. 格言, 座右铭( maxim的复数形式 )
+maximizes	4	ˈmæksəˌmaɪziz	v. 使（某事物）增至最大限度( maximize的第三人称单数 ); 最大限度地利用（某事物）
+maxims	6	ˈmæksɪmz	n. 格言, 座右铭( maxim的复数形式 )	n. 格言, 座右铭	[法] 格言, 准则, 原则
 maximum	3	'mæksimәn	n. 极点, 最大量, 极大	a. 最高的, 最大的, 最大极限的	[计] 最大值
 maximum likelihood	4	ˈmæksiməm ˈlaiklihud	最大概似法
 maximus	9	'mæksimәs	n. 敲奏编钟的一种技巧
@@ -3424,14 +3424,14 @@ maybe later	1		委婉或讽刺地表示绝不；不可能
 maybird	10	'meɪbɜ:d	五月鸟
 maybush	10	'meɪbʊʃ	山楂
 mayday	8	'meidei	n. 救难信号
-maydays	10	ˈmeideiz	n. 救难信号( Mayday的复数形式 )
+maydays	8	ˈmeideiz	n. 救难信号( Mayday的复数形式 )	n. 救难信号
 mayduke	10	'meidju:k	n. [亦作M-][植]五月爵士樱桃(亦作 mayduke cherry)
 mayer	7	'meiә	[医] 迈尔(热容单位)
 mayes	9		梅斯（人名）
 mayest	10	'meiist, meist	<古>may的第二人称单数现在时(仅与thou连用)
 mayfair	6	'meifєә	n. 伦敦的上流住宅区, 伦敦的上流社会
 mayfield	8		n. (Mayfield)人名；(英、西)梅菲尔德
-mayflies	10	ˈmeiflaiz	n. 蜉蝣类, 飞蝼蛄( mayfly的复数形式 )
+mayflies	8	ˈmeiflaiz	n. 蜉蝣类, 飞蝼蛄( mayfly的复数形式 )
 mayflower	9	'mei.flauә	n. 五月开花的草木
 mayfly	8	'meiflai	n. 蜉蝣, 蜉蝣状钓饵
 mayhap	10	'meihæp	v. 希望；但愿
@@ -3447,7 +3447,7 @@ mayor	3	'mєә	n. 市长	[法] 市长
 mayoral	6	'mєәrәl	a. 市长的
 mayoralty	8	'mєәrәlti	n. 市长职位	[法] 市长职位, 市长任期
 mayoress	8	'mєәris	n. 市长夫人, 女市长
-mayors	10	mɛəz	n. （民选的）市长( mayor的复数形式 ); 镇长; （英格兰、威尔士和北爱尔兰由议员选举产生的）镇长
+mayors	3	mɛəz	n. （民选的）市长( mayor的复数形式 ); 镇长; （英格兰、威尔士和北爱尔兰由议员选举产生的）镇长
 mayorship	9	'meәʃip,'meiә-	n. 市长职位(或头衔)
 maypole	8	'meipәul	n. 五朔节花柱
 maypop	10	'meipɒp	n. 粉色西番莲, 粉色西番莲果实
@@ -3463,10 +3463,10 @@ mazarine	10	.mæzә'ri:n	a. 深蓝色的	n. 深蓝色
 mazda	8	'mæzdә	n. 马自达汽车
 mazdoor	10	mәz'djә(r)	n. (印度的) 劳工, 苦力
 maze	5	meiz	n. 迷宫, 迷惘	vt. 使迷惘, 使混乱, 迷失
-mazed	10	'meizd	迷惘的, 困惑的
+mazed	5	'meizd	迷惘的, 困惑的
 mazel	10	'mɑ:zәl	n. 运气
 mazer	10	'meizә	(金属或木制)大杯, 大盏
-mazes	10	meɪziz	n. 迷宫( maze的复数形式 ); 纷繁复杂的规则; 复杂难懂的细节; 迷宫图
+mazes	5	meɪziz	n. 迷宫( maze的复数形式 ); 纷繁复杂的规则; 复杂难懂的细节; 迷宫图
 mazopexy	10	mei'zɔpeksi	乳房固定术
 mazourka	10	mə'zə:kə; -'zəu-	n. =mazurka
 mazout	10	mә'zu:t	n. 重油(用作燃料油或润滑油)
@@ -3638,11 +3638,11 @@ meadow mushroom	4	ˈmedəu ˈmʌʃrum	洋蘑菇
 meadow pea	4		un. 草地山黧豆
 meadowland	9	'medәjlænd, -lәnd	n. 草地, 牧场, (割制干草用的)饲料种植地
 meadowlark	9	'medәjlɑ:k	n. [鸟](北美产)草地鹨
-meadows	7	medəuz	n. 梅多斯（姓氏）
+meadows	4	medəuz	n. 梅多斯（姓氏）
 meadowsweet	9	'medәuswi:t	n. 绣线菊属植物
 meadowwink	10	'medәuwiŋk	草地温克雀
 meadowy	10	'medәui	a. 草地的, 象草地的
-meads	9		n. (Meads)人名；(英)米兹
+meads	6		n. (Meads)人名；(英)米兹
 meager	5	'mi:gә	a. 质量差的, 贫乏的, 不毛的, 瘦的
 meagerly	9	'mi:gəlɪ	adv. 瘦地, 贫乏地
 meagerness	10	'mi:gənis	n. 贫乏；枯瘦
@@ -3653,11 +3653,11 @@ meal ticket	2	mi:l ˈtikit	n. <美>餐券; 饭票; <俚>提供生活来源的人
 mealer	10	'mi:lә	[美俚]住在一处而在另一处吃饭的人, 搭伙客
 mealie	9	'mi:li	n. 玉米
 mealier	10	'miːlɪ	n. [南非英语]；[复数]-lies玉米, 玉蜀黍
-mealiest	10	'miːlɪ	n. [南非英语]；[复数]-lies玉米, 玉蜀黍
+mealiest	8	'miːlɪ	n. [南非英语]；[复数]-lies玉米, 玉蜀黍
 mealiness	10	'mi:linis	粉状, 粉性, 婉转柔和的话, 甜言蜜语
-meals	8		n. 膳食；谷类（meal的复数）
+meals	2		n. 膳食；谷类（meal的复数）	n. 一餐, 膳食, 粗粉	vi. 进餐
 mealtime	7	'mi:ltaim	n. 进餐时间
-mealtimes	10	ˈmi:lˌtaɪmz	n. 进餐时间, 吃饭时间( mealtime的复数形式 )
+mealtimes	7	ˈmi:lˌtaɪmz	n. 进餐时间, 吃饭时间( mealtime的复数形式 )
 mealworm	9	'mi:lwә:m	n. 大黄粉虫幼体
 mealy	8	'mi:li	a. 粉状的
 mealybug	9	'mi:li:bʌ^	n. [昆]水蜡虫,粉蚧
@@ -3681,17 +3681,17 @@ mean well by	1		对…怀有好意
 mean-spirited	10	'mi:nsp'ɪrɪtɪd	a. 小气的, 自私的
 meand	10	'mi:nd	老露天矿
 meander	6	mi'ændә	n. (河流的)蜿蜒, 漫步, 迂回旅行	vi. 蜿蜒流动, 漫步	vt. 使蜿蜒曲折
-meandered	10	mi:ˈændəd	v. （指溪流、河流等）蜿蜒而流( meander的过去式和过去分词 )
-meandering	7	mi'ændәriŋ	a. 曲折的, 漫步的, 聊天的
-meanderings	8	mi'ændәriŋz	曲折的路, 迂回曲折的进程
-meanders	10	mi:ˈændəz	n. 曲径( meander的名词复数 ); 迂回曲折的旅程	v. （指溪流、河流等）蜿蜒而流( meander的第三人称单数 )
+meandered	6	mi:ˈændəd	v. （指溪流、河流等）蜿蜒而流( meander的过去式和过去分词 )
+meandering	6	mi'ændәriŋ	a. 曲折的, 漫步的, 聊天的
+meanderings	6	mi'ændәriŋz	曲折的路, 迂回曲折的进程
+meanders	6	mi:ˈændəz	n. 曲径( meander的名词复数 ); 迂回曲折的旅程	v. （指溪流、河流等）蜿蜒而流( meander的第三人称单数 )
 meandrine	10	mi'ændri(:)n	a. ( 尤指珊瑚表面) 成襞皱的, 多纡曲的
 meandrous	10	mi'ændrәs	a. 迂回曲折的
 meaner	10	miːn	vt. 表示…的意思；意思是；作…解释：；意味着；即是：	vi. 用意；怀有特定用意；有重要意义；有重要性；有影响：
 meanest	10	miːn	vt. 表示…的意思；意思是；作…解释：；意味着；即是：	vi. 用意；怀有特定用意；有重要意义；有重要性；有影响：
 meanie	9	'mi:ni	n. 小气鬼, 卑鄙家伙
-meanies	10	'mi:ni	n. 小气鬼；刻薄鬼；卑鄙家伙	n. (Meany)人名；(英)米尼
-meaning	2	'mi:niŋ	n. 意义, 含义, 目的, 意图	a. 意味深长的
+meanies	9	'mi:ni	n. 小气鬼；刻薄鬼；卑鄙家伙	n. (Meany)人名；(英)米尼
+meaning	1	'mi:niŋ	n. 意义, 含义, 目的, 意图	a. 意味深长的
 meaningful	3	'mi:niŋful	a. 意味深长的
 meaningfully	7	'mi:niŋfuli	adv. 意味深长地
 meaningfulness	8	'mi:nɪŋflnəs	n. 富有意义
@@ -3701,11 +3701,11 @@ meaninglessness	8	'mi:niŋlisnis	n. 无意义；无道理
 meaningly	10	'mi:niŋli	adv. 有意思地, 故意地
 meanly	9	'mi:nli	adv. 卑贱地；吝啬地；简陋地
 meanness	7	'mi:nnis	n. 吝啬；卑鄙；劣等
-means	2	mi:nz	n. 方法, 手段, 工具, 财产, 收入	[经] 方法, 手段, 工具; 意谓
+means	1	mi:nz	n. 方法, 手段, 工具, 财产, 收入	[经] 方法, 手段, 工具; 意谓
 means of exchange	2		交易方式
 means of expression	2		表达方式
 meanspirited	10	'mi:n'spritid	a. 卑鄙的
-meant	7	ment	mean的过去式和过去分词
+meant	1	ment	mean的过去式和过去分词	a. 低劣的, 卑贱的, 简陋的, 吝啬的, 惭愧的, 平均的, 中间的, 普通的	vt. 意谓, 想要, 意欲, 预定	vi. 用意, 有意义
 meantime	4	'mi:ntaim	n. 间隔时间, 其时	adv. 其间
 meanwhile	2	'mi:nhwail	n. 其时, 其间	adv. 同时, 于此时
 meany	9		n. 小气鬼, 卑鄙家伙
@@ -3723,30 +3723,30 @@ measure oneself against	5		同...较量
 measure out	1		配给
 measure up	1		合格
 measure up to	1		符合, 达到
-measured	5	'meʒәd	a. 整齐的, 慎重的, 基于标准的
+measured	1	'meʒәd	a. 整齐的, 慎重的, 基于标准的
 measureless	9	'meʒәdlis	a. 无限的, 不可量的
 measurement	3	'meʒәdmәnt	n. 尺寸, 度量, 度量单位	[计] 度量, 度量单位
-measurements	8		n. 测量值, 尺寸（measurement的复数）
+measurements	3		n. 测量值, 尺寸（measurement的复数）
 measurer	9	'meʒәrә	[计] 测量仪表, 测量器
-measures	8		n. 措施；层组（measure的复数）
-measuring	6	'meʒәriŋ	n. 测量	[计] 测量的
+measures	1		n. 措施；层组（measure的复数）	n. 尺寸, 量度器, 量度标准, 测量, 量具, 程度, 范围, 限度, 分寸, 措施, 方法	vt. 测量, 测度, 估量, 权衡, 调节, 拿(自己或自己的力量等)作较量	vi. 度量
+measuring	1	'meʒәriŋ	n. 测量	[计] 测量的
 meat	2	mi:t	n. 肉, 餐, 食物	[经] 肉类
 meat and potato	3		土豆烧肉,主食;主要的,重要的,关键部分
 meat hook	3	mi:t huk	挂肉钩
 meat loaf	4	mi:t ləuf	n. 肉糜糕, 肉馅糕
 meat man	2	'miːtmæn	n. 肉商，肉贩；屠夫
 meat meal	2		肉粉，肉骨粉
-meat offering	3		祭品
+meat offering	2		祭品
 meat pie	3		肉馅饼
 meat safe	2	mi:t seif	n. （有金属网纱的）食品橱
 meat-eater	10	'mi:t,i:tə	n. （贪婪索贿的）"荤"警官
 meatball	6	'mi:tbɒ:l	n. 肉团, 愚蠢, 飞机降落目标
-meatballs	10	ˈmi:tˌbɔ:lz	n. 肉丸( meatball的复数形式 )
+meatballs	6	ˈmi:tˌbɔ:lz	n. 肉丸( meatball的复数形式 )	n. 肉团, 愚蠢, 飞机降落目标
 meateater	10	'mi:t,i:tә(r)	n. <美俚>(贪婪索贿的)"荤"警官(与 grasseater 相对)
 meated	10	miːt	n. 肉；食用肉类；(蛋、坚果、贝等的)可食部分；肉；仁
 meath	9	mi:θ	米斯郡[爱尔兰东部伦斯特省的郡]
 meathead	9	'mi:thed	n. 笨蛋
-meatier	10	ˈmi:ti:ə	a. 多肉的( meaty的比较级 ); 肉厚的; <非正>内容丰富的; 发人深思的
+meatier	6	ˈmi:ti:ə	a. 多肉的( meaty的比较级 ); 肉厚的; <非正>内容丰富的; 发人深思的
 meatless	8		a. 无肉的, 无内容的
 meatloaf	7	mi:t'ləʊf	n. 烘肉卷
 meatman	10	'mi:tmæn	n. 屠夫, 肉商
@@ -3772,21 +3772,21 @@ mecaprine	10	mekә'prain	麦卡卜林(治疟药)
 mecarta	10	mә'kɑ:tә	胶木
 mecca	6	'mekә	n. 麦加
 meccano	9	mә'kɑ:nәu	(儿童)钢件结构玩具(商标名)
-meccas	10	ˈmekəz	n. 众人渴望去的地方( mecca的复数形式 )
+meccas	6	ˈmekəz	n. 众人渴望去的地方( mecca的复数形式 )
 mechanic	4	mi'kænik	n. 机械工, 技工	a. 手工的
 mechanical	3	mi'kænikәl	a. 机械的, 机械性的, 力学的	[医] 机械的, 力学的
 mechanical mixture	3	miˈkænikəl ˈmikstʃə	机械混合物
 mechanical press	3	miˈkænikəl pres	机械压力机
 mechanically	6	mi'kænikәli	adv. 机械, 用机械, 机械学, 物理, 力学, 呆板, 无意识, 手工操作, 技工
 mechanicalness	10	mɪ'kænɪklnəs	机械性, 自动
-mechanicals	10	mi'kænikәls	工业制品
+mechanicals	3	mi'kænikәls	工业制品
 mechanician	10	.mekә'niʃәn	n. 机械技师, 机械学者, 机械工	[化] 机械师
-mechanics	8	mi'kæniks	n. 机械学, 结构, 力学	[化] 力学
+mechanics	4	mi'kæniks	n. 机械学, 结构, 力学	[化] 力学
 mechanisation	7	,mekәnai'zeiʃən; -ni'z-	[经] 机械化
 mechanise	10	'mekәnaiz	vt. 使机械化, 用机器
 mechanised	7	'mekənaiz	vt. 使……用机械装置；使……机械化
 mechanism	2	'mekәnizm	n. 机械, 机构, 结构, 机理, 技巧	[化] 机理; 历程; 机构
-mechanisms	10	'mekənɪzəmz	n. 机械( mechanism的复数形式 ); 机械装置; [生物学] 机制; 机械作用
+mechanisms	2	'mekənɪzəmz	n. 机械( mechanism的复数形式 ); 机械装置; [生物学] 机制; 机械作用
 mechanist	10	'mekәnist	n. 机械技师, 机械学者, 机械论者	[化] 机械师
 mechanistic	7	.mekә'nistik	a. 机械学的, 机械论的, 机械论者的	[医] 机械论的
 mechanizable	10	mekә'naizәbl	可机械化的
@@ -3794,8 +3794,8 @@ mechanization	8	.mekәnai'zeiʃәn	n. 机械化, 机动化	[化] 机械化
 mechanize	8	'mekәnaiz	vt. 使机械化, 用机械装置, 机动化	[机] 机械化之, 令其机械化
 mechanized	7		a. 机械化的；呆板的
 mechanizer	10	'mekənaɪzər	进行机械化的人
-mechanizes	10	ˈmekəˌnaɪziz	v. 使（过程、工厂等）机械化( mechanize的第三人称单数 )
-mechanizing	10	ˈmekəˌnaɪzɪŋ	v. 使（过程、工厂等）机械化( mechanize的现在分词 )
+mechanizes	8	ˈmekəˌnaɪziz	v. 使（过程、工厂等）机械化( mechanize的第三人称单数 )
+mechanizing	8	ˈmekəˌnaɪzɪŋ	v. 使（过程、工厂等）机械化( mechanize的现在分词 )
 mechanocaloric	10	,mekәnәkә'lɔrik	功-热的
 mechanocyte	10	'mekәnәsait	成纤维细胞
 mechanogram	10	'mekәnә^ræm	机械(性运动)记录图, 肌动描记图
@@ -3819,7 +3819,7 @@ meconic	10	mi'kɔnik	a. (取自)罂粟的
 meconium	9	mi'kәuniәm	[化] 袂康; 阿片; 罂粟	[医] 胎粪, 鸦片, 阿片
 mecopterous	10	mi'kɔptərəs	a. mecopteran的变形
 mecystasis	10	mi'sistәsisi	[生理]塑造状态
-med	7	med	教育学硕士
+med	4	med	教育学硕士
 medaillon	10	meidɑ:juŋ	贺形薄肉片或鱼片
 medal	3	'medl	n. 奖牌, 勋章	vt. 授勋予
 medal play	3	ˈmedəl pleɪ	（高尔夫球）按全盘击数计分的比赛
@@ -3828,14 +3828,14 @@ medalist	6	'mædәlist	n. 奖章获得者, 奖章设计者, 奖章制作者, 勋
 medallic	10	mi'dælik	a. 奖章似的
 medalling	10	'med(ə)l	n. 奖章；勋章；奖牌；纪念章；圣牌；作为宗教象征的圆牌	vt. 授予…奖章(或勋章)	vi. [罕用语]接受奖章(尤指运动竞赛奖章)
 medallion	6	mi'dæljәn	n. 大奖章, 圆形浮雕, 圆形装饰
-medallions	10	mɪˈdæljənz	n. 大奖章, 大勋章( medallion的复数形式 ); （大奖章形的）圆形图案（饰物）
+medallions	6	mɪˈdæljənz	n. 大奖章, 大勋章( medallion的复数形式 ); （大奖章形的）圆形图案（饰物）
 medallist	7	'medәlist	n. 奖章获得者
-medallists	10	ˈmedɵlɪsts	n. 勋章或奖章的获得者( medallist的复数形式 )
+medallists	7	ˈmedɵlɪsts	n. 勋章或奖章的获得者( medallist的复数形式 )
 meddle	7	'medl	vi. 干涉, 干预, 擅自摸弄	[法] 干预, 插手, 弄乱
-meddled	10	ˈmedld	v. 干涉, 干预（他人事务）( meddle的过去式和过去分词 )
+meddled	7	ˈmedld	v. 干涉, 干预（他人事务）( meddle的过去式和过去分词 )
 meddler	9	'medlә	n. 爱管闲事的人, 干涉者	[法] 干预者
-meddlers	10	'medlə	n. 干涉者；爱管闲事的人
-meddles	10	ˈmedlz	v. 干涉, 干预（他人事务）( meddle的第三人称单数 )
+meddlers	9	'medlə	n. 干涉者；爱管闲事的人
+meddles	7	ˈmedlz	v. 干涉, 干预（他人事务）( meddle的第三人称单数 )
 meddlesome	8	'medlsәm	a. 爱管闲事的, 好干涉的
 meddling	7		n. 干预；瞎管
 mede	9	mi:d	n. 米堤亚人
@@ -3871,9 +3871,9 @@ mediashy	10	'mi:diәʃai	害怕新闻媒 介的, 不愿被采访报道的
 mediastinal	8		[医] 纵隔的
 mediastinum	9	,mi:diæs'tainәm	n. 纵隔	[医] 纵隔
 mediate	4	'mi:dieit	a. 居间的, 间接的	vt. 斡旋, 调停	vi. 处于中间, 调解
-mediated	8	'mi:dieitid	vt. 仲裁, 调停；调解（mediate的过去式及过去分词形式）
-mediates	10	ˈmi:dieits	v. 调停, 调解, 斡旋( mediate的第三人称单数 ); 居间促成; 影响…的发生; 使…可能发生
-mediating	7	ˈmi:dieitɪŋ	v. 调停, 调解, 斡旋( mediate的现在分词 ); 居间促成; 影响…的发生; 使…可能发生
+mediated	4	'mi:dieitid	vt. 仲裁, 调停；调解（mediate的过去式及过去分词形式）
+mediates	4	ˈmi:dieits	v. 调停, 调解, 斡旋( mediate的第三人称单数 ); 居间促成; 影响…的发生; 使…可能发生
+mediating	4	ˈmi:dieitɪŋ	v. 调停, 调解, 斡旋( mediate的现在分词 ); 居间促成; 影响…的发生; 使…可能发生
 mediation	5	.mi:di'eiʃәn	n. 调停, 调解, 中介	[医] 间介[作用], 居间[作用]
 mediational	9		a. mediation的变形
 mediatise	10	'mi:diәtaiz	v. <主英> = mediatize
@@ -3915,16 +3915,16 @@ medicalise	10	'mediklaiz	vt. [英国英语] =medicalize
 medicalization	9		n. 用医疗的方法处理
 medicalize	10	'medikәlaiz	vt.用医学方法处理(非医学问题等)
 medically	6		adv. 医学, 医疗, 医术, 内科, 医药
-medicals	10	ˈmedikəlz	n. 医学的( medical的复数形式 ); 医疗的; 医术的; 内科的
+medicals	1	ˈmedikəlz	n. 医学的( medical的复数形式 ); 医疗的; 医术的; 内科的
 medicament	9	me'dikәmәnt	n. 医药, 药剂	[化] 医药
 medicamental	10	,medikə'mentəl	a. medicament的变形
-medicaments	10	'mɪdɪkəmənts	药物
+medicaments	9	'mɪdɪkəmənts	药物
 medicare	8	'medi,keә	n. 医疗照顾方案, 医疗照顾项目	[法] 公办的医疗保险制
 medicaster	10	'medikæstә	n. 江湖医生, 庸医	[医] 庸医
 medicate	7	'medikeit	vt. 用药治疗	[医] 用药治疗, 投药, 加药, 使含药
 medicated	8		a. 加入药品/药物的, 药制的, 食药的	[医] 含药[物]的, 药制的
-medicates	10	ˈmedikeits	v. 用药医治, 加入药物( medicate的第三人称单数 )
-medicating	10	ˈmedikeitɪŋ	v. 用药医治, 加入药物( medicate的现在分词 )
+medicates	7	ˈmedikeits	v. 用药医治, 加入药物( medicate的第三人称单数 )
+medicating	7	ˈmedikeitɪŋ	v. 用药医治, 加入药物( medicate的现在分词 )
 medication	3	.medi'keiʃәn	n. 药物治疗, 药物处理, 医药	[医] 药疗法, 投药法
 medicative	10	'medikeitiv	a. 有药效的, 有治疗作用的
 medicean	10	ˌmediˈtʃi:ən	a. （中世纪意大利佛罗伦萨的）美第奇(Medici)家族的
@@ -3939,7 +3939,7 @@ medicine chest	2	ˈmedisin tʃest	药箱，药柜
 medicine hat	3		梅蒂逊哈特市（加拿大西南部城市）
 medicine man	2		医生,开业医生,巫医
 medicine show	2		药品宣传巡回演出(团)
-medicines	10	'medsnz	n. 药( medicine的复数形式 ); 内服药; 医术; 医学
+medicines	2	'medsnz	n. 药( medicine的复数形式 ); 内服药; 医术; 医学
 medick	10	'medɪk	n. 苜蓿
 medico	8	'medikәu	n. 医师, 医科学生
 medicoathletics	10	'medikәuæθ'letiks	[用作单或复]医疗体育
@@ -3960,17 +3960,17 @@ medii	10	'mi:diai	n. 中指（medius的复数）
 medina	8	me'di:nә	麦地那[沙特阿拉伯西部城市](伊斯兰教创立人穆罕默德的陵墓所在地,伊斯兰教圣地之一)	n. (北非城市中的) 阿拉伯人( 或非欧洲人) 聚居区
 medio	10	'mi:diәu	n. 中部；[美俚]五分镍币；[经贸]月中付款
 mediocre	5	.mi:di'әukә	a. 不好不坏的, 通常, 平凡的
-mediocrities	10	ˌmi:di:ˈɔkrɪti:z	n. 平庸, 第二流, 平庸人( mediocrity的复数形式 )
+mediocrities	7	ˌmi:di:ˈɔkrɪti:z	n. 平庸, 第二流, 平庸人( mediocrity的复数形式 )
 mediocritize	10	,mi: di'ɔkritaiz	vt.使变得普通 , 使变得平庸
 mediocrity	7	.mi:di'ɒkriti	n. 平常, 平庸之才
 mediography	10	,mi:di'ɔ^rәfi	n. (有关某一特定主题的)视听资料目录
 mediolingual	10	,midiәu'liŋ^wәl	[语]舌中音
 mediopalatal	10	,mi:diәu'pælәtl	[语]中腭音
 meditate	6	'mediteit	vt. 想, 考虑, 计划	vi. 沉思, 反省
-meditated	10	ˈmedɪˌteɪtid	v. 深思, 沉思, 冥想( meditate的过去式和过去分词 ); 内心策划, 考虑
-meditates	10	ˈmedɪˌteɪts	v. 深思, 沉思, 冥想( meditate的第三人称单数 ); 内心策划, 考虑
+meditated	6	ˈmedɪˌteɪtid	v. 深思, 沉思, 冥想( meditate的过去式和过去分词 ); 内心策划, 考虑
+meditates	6	ˈmedɪˌteɪts	v. 深思, 沉思, 冥想( meditate的第三人称单数 ); 内心策划, 考虑
 meditation	4	.medi'teiʃәn	n. 沉思, 冥想
-meditations	10	ˌmedɪˈteɪʃənz	n. 默想( meditation的复数形式 ); 默念; 沉思; 冥想
+meditations	4	ˌmedɪˈteɪʃənz	n. 默想( meditation的复数形式 ); 默念; 沉思; 冥想
 meditative	7	'mediteitiv	a. 默想的, 耽于默想的, 冥想的
 meditatively	9	'medɪtətɪvlɪ	adv. 冥想地
 meditator	8		n. 深思者, 策划者
@@ -4001,7 +4001,7 @@ medlab	10	'medlæb	医学实验室
 medlar	9	'medlә	n. 欧楂, 欧楂果
 medley	6	'medli	n. 混合, 混杂, 杂录	a. 混合的, 拼凑的
 medleyist	10	'medliist	[体]混合泳运动员
-medleys	10	ˈmedli:z	n. 混杂物( medley的名词复数 ); 混合物; 混杂的人群; 混成曲（多首声乐曲或器乐曲串联在一起）
+medleys	6	ˈmedli:z	n. 混杂物( medley的名词复数 ); 混合物; 混杂的人群; 混成曲（多首声乐曲或器乐曲串联在一起）
 medlin	10	'medlin	聚酰亚胺
 medoc	8	'meidɔk	n. 一种红葡萄酒
 medulan	10	'medjulәn	麦丢伦(骨髓制剂)
@@ -4053,7 +4053,7 @@ meeting place	1	ˈmi:tiŋ pleis	n. 会场, 聚会地点
 meeting-room	10	ˈmi:tiŋ ru:m	n. 会议室
 meetinghouse	9	'mi:tiŋhajs	n. (基督教教友会的)聚会所
 meetly	10	'mi:tli	adv. 恰当地, 适当地
-meets	10	mi:ts	v. 相遇( meet的第三人称单数 ); 相识; 开会; 接触（某物）
+meets	1	mi:ts	v. 相遇( meet的第三人称单数 ); 相识; 开会; 接触（某物）
 mefloquine	10	'mefləkwaɪn	n. 甲氟喹（抗疟药）
 mefoxin	10	'mefɔksin	头霉噻吩噻吩甲氧头孢菌素钠(抗生素)C16H17N3O7S2
 meg	4	me^	n. 梅格（女子名, 等于Margaret）
@@ -4088,7 +4088,7 @@ megajet	10	'me^әdʒet	n. 超大型喷气式飞机( 比波音747 等巨型喷气
 megaline	10	'me^әlain	兆力线(磁通单位, 10麦)
 megalith	8	'megәliθ	n. 巨石
 megalithic	9	.megә'liθik	a. 巨石的
-megaliths	10	'megəlɪθ	n. 巨石
+megaliths	8	'megəlɪθ	n. 巨石
 megaloblast	10	'me^әlәublɑ:st	n. 巨成红血细胞, 巨胚红血球
 megaloblastic	10	,me^әlәu'blæstik	有巨胚红血球的
 megalocephalic	10	,me^әlәusә'fælik	a. 大头的, 巨额的
@@ -4117,7 +4117,7 @@ megaohm	10	'me^әum	(=meg-ohm)兆欧, 10欧
 megaparsec	9	,me^ә'pɑ:sek	n. [天]百万秒差距
 megaphanerophyte	10	,me^ә'fænәu,fait	大高位芽植物(大乔木)
 megaphone	7	'megәfәun	n. 扩音器	[医] 反射扩音器
-megaphones	10	ˈmegəˌfəʊnz	n. 扩音器( megaphone的复数形式 )
+megaphones	7	ˈmegəˌfəʊnz	n. 扩音器( megaphone的复数形式 )	n. 扩音器	[医] 反射扩音器
 megaphylly	10	'meɡəfɪlɪ	巨型叶性
 megaphyric	10	,me^ә'firik	大班晶状的
 megapixel	8	'meɡəpɪksl	n. 兆像素
@@ -4158,7 +4158,7 @@ megathermal	10	me^ә'θә:mәl	高温性的, 高温型的
 megathermophyte	10	,me^ә'θә:mәfait	[生态]高温植物
 megaton	8	'megәtʌn	n. 兆吨
 megatonnage	10	'me^ә,tʌnidʒ	百万吨级
-megatons	10	ˈmeɡəˌtʌnz	n. 兆吨( megaton的复数形式 )
+megatons	8	ˈmeɡəˌtʌnz	n. 兆吨( megaton的复数形式 )	n. 兆吨
 megatrend	10	'me^әtrend	大趋势(如席卷社会的信息革命和走进千家万户的方便食品)
 megatron	10	'me^әtrɔn	n. 塔形管, 塔形电子管	[电] 灯塔式管
 megaverse	10	meɡeɪ'vɜ:s	n. 超大宇宙
@@ -4239,7 +4239,7 @@ melan	10	'melәn	草木犀浆
 melancholia	8	,melәn'kәuljә	n. 忧郁症	[医] 忧郁症
 melancholiac	10	,melәn'kәjliæk	a. 患忧郁症的	n. 忧郁症患者
 melancholic	8	.melәn'kɒlik	n. 忧郁症患者	a. 忧郁的
-melancholics	10	ˌmelənˈkɔliks	n. 忧郁症患者( melancholic的复数形式 )
+melancholics	8	ˌmelənˈkɔliks	n. 忧郁症患者( melancholic的复数形式 )
 melancholy	6	'melәnkɒli	n. 忧郁, 悲哀, 愁思	a. 忧郁的, 使人悲伤的, 愁思的
 melanesia	9	.melә'ni:ziә	n. 美拉尼西亚人, 美拉尼西亚语
 melanesian	8	.melә'ni:ʒәn	a. 美拉尼西亚的	n. 美拉尼西亚
@@ -4290,14 +4290,14 @@ melbourne	5	'melbәn	n. 墨尔本
 melchior	9	'melkiɔ:	n. [宗]梅尔基奥(朝拜婴孩耶稣的三博士之一)
 melchite	10	'melkait	n. 【宗教】；(古埃及、古叙利亚等的)正宗东方基督教徒	a. (古埃及、古叙利亚等的)正宗东方基督教徒的；东仪天主教徒的[亦作 Melkite]
 meld	6	meld	v. 混合, 合并
-melded	10	meld	vi. 合并；混合	vt. 使…合并；使…混合	n. 结合；融合
-melding	8		vt. 融合；使结合（meld的现在分词）；使合并	vi. 结合（meld的现在分词）；合并
+melded	6	meld	vi. 合并；混合	vt. 使…合并；使…混合	n. 结合；融合
+melding	6		vt. 融合；使结合（meld的现在分词）；使合并	vi. 结合（meld的现在分词）；合并
 meldometer	10	mel'dɔmitә	[Z](测溶点用的)高温温度计
 meldrum	9		n. (Meldrum)人名；(英)梅尔德伦
-melds	10	meld	vi. 合并；混合	vt. 使…合并；使…混合	n. 结合；融合
+melds	6	meld	vi. 合并；混合	vt. 使…合并；使…混合	n. 结合；融合
 mele	10	'mele	n. 夏威夷歌曲(或旋律)
 melee	7	me'lei	n. 互殴, 激烈的论战, 混战
-melees	10	ˈmeɪˌleɪz	n. <主文> 混战( melee的复数形式 ); 乱战; 混乱; 混乱的人群
+melees	7	ˈmeɪˌleɪz	n. <主文> 混战( melee的复数形式 ); 乱战; 混乱; 混乱的人群
 melene	10	'meli:n	蜂花烯, 三十碳烯
 melia	9		n. (Melia)人名；(英)米利亚；(意、西)梅利亚	楝属	苦楝皮
 melibiase	10	,meli'baieis	蜜二糖酶
@@ -4356,12 +4356,12 @@ mellophone	10	'melәfәun	n. [音]美乐号( 一种类似法国号的中音萨�
 mellor	5		梅勒（人名）
 mellorite	10	'melәrait	钙铁硅酸盐岩
 mellow	6	'melәu	a. 成熟的, 醇的, 熟练的
-mellowed	10	ˈmeləud	v. （使）成熟( mellow的过去式和过去分词 ); 使色彩更加柔和, 使酒更加醇香
-mellower	10	ˈmeləuə	a. 成熟的( mellow的比较级 ); （水果）熟透的; （颜色或声音）柔和的; 高兴的
-mellowing	9	'melәuriŋ	[机] 柔和
+mellowed	6	ˈmeləud	v. （使）成熟( mellow的过去式和过去分词 ); 使色彩更加柔和, 使酒更加醇香
+mellower	6	ˈmeləuə	a. 成熟的( mellow的比较级 ); （水果）熟透的; （颜色或声音）柔和的; 高兴的
+mellowing	6	'melәuriŋ	[机] 柔和
 mellowly	10	me'ləʊlɪ	adv. 柔软且甜地, 成熟地
 mellowness	9	'meləʊnɪs	n. 成熟; 芳醇; 肥沃; 怡然
-mellows	10	ˈmeləuz	v. （使）成熟( mellow的第三人称单数 ); 使色彩更加柔和, 使酒更加醇香
+mellows	6	ˈmeləuz	v. （使）成熟( mellow的第三人称单数 ); 使色彩更加柔和, 使酒更加醇香
 mellowy	10	'melәui	a. <古>= mellow
 mellozing	10	'melәuziŋ	金属喷涂
 melly	9		n. (Melly)人名；(德、英)梅利
@@ -4374,7 +4374,7 @@ melodica	10	mi'lɔdikә	n. [音]口风琴(一种小型管乐器,类似口琴, �
 melodically	9		旋律地（melodic的变体）	音调优美地（melodic的变体）
 melodics	10	mә'lɒdiks	n. 旋律学
 melodied	10	'melədi	梅洛迪(女子名)[亦作 Melodie]
-melodies	10	ˈmelədiz	n. 曲调( melody的名词复数 ); 旋律; 乐曲的音符编排; 美妙的音乐
+melodies	4	ˈmelədiz	n. 曲调( melody的名词复数 ); 旋律; 乐曲的音符编排; 美妙的音乐
 melodion	10	mi'lәjdiәn	n. 簧风琴之一种, 手风琴之一种
 melodious	8	mә'lәudiәs	a. 旋律美妙的, 旋律优美的, 有乐曲的
 melodiously	10	mi'ləudiəsli	adv. 悦耳地, 旋律优美地
@@ -4382,9 +4382,9 @@ melodise	10	'melәdaiz	v. <主英> = melodize
 melodist	10	'melәdist	n. 声乐家, 作曲家
 melodize	10	'melәdaiz	vt. 使调子优美, 给...谱曲	vi. 作曲
 melodized	10	ˈmelədaizd	v. 谱成乐曲( melodize的过去式和过去分词 )
-melodizing	10	ˈmelədaizɪŋ	v. 谱成乐曲( melodize的现在分词 )
+melodizing	10	ˈmelədaizɪŋ	v. 谱成乐曲( melodize的现在分词 )	vt. 使调子优美, 给...谱曲	vi. 作曲
 melodrama	6	'melәu.drɑ:mә	n. 音乐剧, 传奇剧, 戏剧似的事件
-melodramas	10	ˈmeləˌdrɑ:məz	n. 情节剧( melodrama的复数形式 )
+melodramas	6	ˈmeləˌdrɑ:məz	n. 情节剧( melodrama的复数形式 )	n. 音乐剧, 传奇剧, 戏剧似的事件
 melodramatic	7	.melәdrә'mætik	a. 传奇剧风格的, 戏剧似的, 夸张的
 melodramatically	9		感情夸张地	戏剧性地
 melodramatics	10	meloudrәˊmætiks	n. 戏剧般的
@@ -4422,14 +4422,14 @@ meltback	10	'melt,bæk	反复焙炼, 反复熔炼(法), 回熔
 meltcasted	10	'melt,kɑ:stid	熔铸的
 meltdown	6	'meltdaun	[经] 销毁(货币等), 变卖(财产)
 meltdowns	10	ˈmeltdaunz	n. 彻底垮台( meltdown的名词复数 )
-melted	6		melt的过去式和过去分词
+melted	3		melt的过去式和过去分词	n. 熔化, 熔化物, 溶解	v. (使)熔化, (使)溶解, (使)消散, (使)变软
 melteigite	10	'melti:gait	[地质]霞霓纳辉岩
 melter	10	'meltә	熔炉, 熔化器, 熔炼工, 炉工, 炼钢工
-melting	5	'meltiŋ	a. 熔化的, 温柔的, 令人感动的, 甜美的	[化] 熔化
+melting	3	'meltiŋ	a. 熔化的, 温柔的, 令人感动的, 甜美的	[化] 熔化
 melting-pot	10	'meltiŋpɔt	n. 各民族融合地区
 meltingly	9		adv. 溶化
 melton	7	'meltn	n. 麦尔登呢
-melts	10	melts	v. （使）融[溶, 熔]化( melt的第三人称单数 ); 溶解; （使）消散, 消失; （使）软化, 变得温柔
+melts	3	melts	v. （使）融[溶, 熔]化( melt的第三人称单数 ); 溶解; （使）消散, 消失; （使）软化, 变得温柔
 meltshop	10	'melt,ʃɔp	熔炼车间
 meltwater	8	'melt,wɔ:tә	n. 冰雪融化成的水,冰河融化后的水
 melungeon	10	mә'lʌndʒәn	n. 默伦琴人(美国田纳西州东部阿巴拉契亚山脉的深肤色人,为印第安人、白人和黑人的混血后裔)
@@ -4442,23 +4442,23 @@ member of parliament	1		国会议员, 下院议员	[法] 下议院议员
 membered	10	'membəd	a. 分成几部分的；由几个部分组成的；有手脚的
 memberless	10	'membәlis	a. 无会员的
 membership	2	'membәʃip	n. 会员的资格, 全体会员, 会员数目	[法] 会员资格, 成员资格, 会籍
-memberships	10	'membəʃɪps	n. 全体会员( membership的复数形式 ); 会员身份, 会员资格
+memberships	2	'membəʃɪps	n. 全体会员( membership的复数形式 ); 会员身份, 会员资格
 membra	10	'membrә	membrum 的复数
 membral	10	'membrəl	a. 成员的；肢体的
 membranaceous	10	,membrә'neiʃәs	a. 膜的, 膜状的
 membranate	10	'membrәneit, mem'breinit	a. 膜的,似膜的,有膜的
 membrane	4	'membrein	n. 薄膜, 膜, 羊皮纸	[化] 膜; 隔膜
 membraneous	10	mem'breiniәs	a. 膜的, 膜状的
-membranes	10	ˈmemˌbreɪnz	n. （动物或植物体内的）薄膜( membrane的复数形式 ); 隔膜; （可起防水、防风等作用的）膜状物
+membranes	4	ˈmemˌbreɪnz	n. （动物或植物体内的）薄膜( membrane的复数形式 ); 隔膜; （可起防水、防风等作用的）膜状物
 membraniform	10	mem'breinifɔ:m	a. 膜样的
 membranous	9	'membrәnәs, mem'breinәs	a. 膜的, 膜性的	[医] 膜的
 membrum	10	'membrәm	n. <拉>[植]阴茎, 阳具
 memcon	10	'memkɔn	n. <主美口>谈话备忘录
 meme	10	mi:m	n. 大脑模仿病毒；文化基因；弥母
 memento	6	mi'mentәu	n. 纪念物, 令人回忆的东西
-mementoes	10	mɪ'mentəʊz	n. 纪念品, 令人回忆的东西( memento的复数形式 )
+mementoes	6	mɪ'mentəʊz	n. 纪念品, 令人回忆的东西( memento的复数形式 )
 mementomori	10	me'mentәu'mɔ:rai	[拉]死的象征(骷髅等)
-mementos	10	mə'mentəʊz	n. 纪念品, 令人回忆的东西( memento的名词复数 )
+mementos	6	mə'mentəʊz	n. 纪念品, 令人回忆的东西( memento的名词复数 )
 memet	8		n. (Memet)人名；(土、罗、印尼)梅梅特
 memistor	10	'memistә	可调电存储器, 电解存储器
 memnescope	10	'memnәskәup	瞬变示波器(观察非周期过程的仪器)
@@ -4486,9 +4486,9 @@ memorialise	10	mi'mɔ: riәlaiz, - 'mәj-	vt.<主英> = memorialize
 memorialist	10	mi'mɒ:riәlist	n. 请愿书起草者, 请愿者, 回忆录作者
 memorialization	9	mi'mɔ:riəlai'zeiʃən; -li'z-	n. memorialize的变形
 memorialize	7	mi'mɒ:riәlaiz	vt. 提出请愿书, 纪念
-memorialized	10	miˈmɔ:riəlaizd	v. 请愿( memorialize的过去式和过去分词 )
-memorializes	10	miˈmɔ:riəlaiziz	v. 请愿( memorialize的第三人称单数 )
-memorializing	10	miˈmɔ:riəlaizɪŋ	v. 请愿( memorialize的现在分词 )
+memorialized	7	miˈmɔ:riəlaizd	v. 请愿( memorialize的过去式和过去分词 )
+memorializes	7	miˈmɔ:riəlaiziz	v. 请愿( memorialize的第三人称单数 )
+memorializing	7	miˈmɔ:riəlaizɪŋ	v. 请愿( memorialize的现在分词 )
 memoried	10	memәrid	充满往事的
 memorious	10	mɪ'mɔ:rɪəs	adj. 记忆力强的
 memorisation	10	.memәrai'zeiʃәn. -ri'z-	n. 背诵；熟记
@@ -4497,8 +4497,8 @@ memoriter	10	mɪ'mɒrɪtə	凭记忆
 memorizable	10	'memə,raɪzəbl	值得纪念的
 memorization	7	.memә'rizeiʃәn	n. 凭记忆, 暗记
 memorize	5	'memәraiz	vt. 记住, 熟记, 背熟
-memorized	8	ˈmeməraizd	v. 记住, 熟记( memorize的过去式和过去分词 )
-memorizes	10	ˈmeməraiziz	v. 记住, 熟记( memorize的第三人称单数 )
+memorized	5	ˈmeməraizd	v. 记住, 熟记( memorize的过去式和过去分词 )
+memorizes	5	ˈmeməraiziz	v. 记住, 熟记( memorize的第三人称单数 )
 memory	1	'memәri	n. 记忆, 记忆力, 回忆, 纪念, 存储	n. 内存	[计] 存储器, 内存, 查看内存实用程序
 memory card	1	ˈmeməri kɑ:d	记忆卡片, 存储器插件板
 memory lane	2		回忆往事；重游故地
@@ -4509,19 +4509,19 @@ memory-chip	10	'memərɪtʃɪp	n. 内存条
 memory-mapped	10	'meməri:m'æpt	存储映像
 memoryless	10	'meməri:les	无记忆的
 memorytron	10	'memәritrɔn	(阴极射线式)存储管, 记忆管
-memos	10	ˈmeməuz	n. 备忘录( memo的复数形式 ); （美）内部通知
+memos	4	ˈmeməuz	n. 备忘录( memo的复数形式 ); （美）内部通知
 memoscope	10	'memәskәup	存储管式示波器, 记忆管示波器
 memphis	7	'memfis	n. 孟菲斯
 memsahib	10	'mem.sɑ:hib	n. 太太
-men	7	men	pl. man的复数
+men	1	men	pl. man的复数	n. 男人, 人类, 人	vt. 为...配备人手, 操纵, 使振奋	[计] 城域网, 手册
 men's	10	menz	n. 男公共厕所; 男式
 men-at-arms	10	men æt ɑ:mz	n. 士兵, 重骑兵( man-at-arms的名词复数 )
 mena	8		n. 米纳（女子名）
 menace	5	'menis	n. 威胁, 胁迫	v. 威吓, 胁迫
-menaced	10	ˈmenəst	v. 威胁( menace的过去式和过去分词 ); 非常讨厌的人[事]; 恐吓; 令人恐怖的氛围
-menaces	10	ˈmenəsiz	n. 威胁( menace的名词复数 ); 非常讨厌的人[事]; 恐吓; 令人恐怖的氛围	v. 威胁( menace的第三人称单数 ); 非常讨厌的人[事]; 恐吓; 令人恐怖的氛围
+menaced	5	ˈmenəst	v. 威胁( menace的过去式和过去分词 ); 非常讨厌的人[事]; 恐吓; 令人恐怖的氛围
+menaces	5	ˈmenəsiz	n. 威胁( menace的名词复数 ); 非常讨厌的人[事]; 恐吓; 令人恐怖的氛围	v. 威胁( menace的第三人称单数 ); 非常讨厌的人[事]; 恐吓; 令人恐怖的氛围
 menachanite	10	'menәkәnait	(=menakanite)钛铁砂
-menacing	6	'menәsiŋ	a. 恐吓的, 威胁的	[法] 威胁的, 恐吓的, 险恶的
+menacing	5	'menәsiŋ	a. 恐吓的, 威胁的	[法] 威胁的, 恐吓的, 险恶的
 menacingly	7		adv. 威胁地, 恐吓地
 menacme	10	mә'nækmi	n. [生理]经潮期
 menage	9	mei'nɑ:ʒ	n. 家务, 家庭
@@ -4551,18 +4551,18 @@ mendez	8		门德斯（人名）
 mendicancy	10	'mendikәnsi	n. 乞丐生活, 乞讨
 mendicant	9	'mendikәnt	a. 行乞的, 托钵修道会的, 化缘的	n. 乞丐, 乞讨, 托钵僧
 mendicity	10	men'disiti	n. 乞丐生活, 化缘
-mending	8	'mendiŋ	n. 修补工作
+mending	5	'mendiŋ	n. 修补工作
 mendip	8	'mendip	[地质]内露潜丘, 沿海平原小丘
 mendips	9	'mendip	n. [地质学]；内露潜丘
 mendoza	9		n. 门多萨（阿根廷城市）
-mends	10	mendz	v. 修理, 修补( mend的第三人称单数 ); 改[纠]正; 改善[进]; 恢复
+mends	5	mendz	v. 修理, 修补( mend的第三人称单数 ); 改[纠]正; 改善[进]; 恢复
 menfolk	7	'menfәuk	n. 男人, 男成员
 menfolks	10	'menfәuks	n. 男人, 男成员
 mengite	10	'men^ait	独居石
 menhir	10	'menhiә	n. 屹立之史前时期纪念巨碑,竖石纪念碑
 menial	7	'mi:niәl	a. 适合仆人做的, 卑微的	n. 仆人
 menially	10	'mi:nɪəlɪ	奴仆似地, 奴颜婢膝地
-menials	10	ˈmi:ni:əlz	n. （干粗活的）家仆( menial的复数形式 )
+menials	7	ˈmi:ni:əlz	n. （干粗活的）家仆( menial的复数形式 )
 menilite	10	'menilait	[地质]硅乳石
 meningeal	9	mi'nindʒiәl	a. 脑膜的	[医] 脑[脊]膜的
 meninges	9	mi'nindʒi:z	[医] 脑[脊]膜
@@ -4594,20 +4594,20 @@ menopausic	10	,menәj'pɔ:zik	a. [生理]绝经期的,更年期的,[医]有绝�
 menophania	10	,menәu'feiniә	n. [生理]月经初现,初经
 menorah	7	mә'nɒ:rә	n. 九扦枝大烛台(犹太教仪式用)
 menorca	10	me'nɔ:kɑ:	n. 梅诺卡岛（西班牙）
-mens	9	menz	[医] 精神, 意志
+mens	1	menz	[医] 精神, 意志
 mensa	9	'mensә	[医] Ж面
 mensal	10	'mensәl	a. 每月一次的, 每月的, 餐桌的
 mensch	8	mentʃ	n. 公正的人；受尊敬的人；高洁的人
 menschen	10	'mentʃən	n. （德）人; 人类（Mensch的复数）
-menservants	10	'men,s\\\\:vənts	manservant 的复数
+menservants	8	'men,s\\\\:vənts	manservant 的复数	n. 仆役, 男仆
 menses	9	'mensi:z	n. 月经	[医] 月经
 menshevik	8	'menʃәvik	n. 孟什维克	a. 孟什维克的
 menstrua	10	'menstrjә	menstuum 的复数
 menstrual	6	'menstruәl	a. 月经的, 一月一次的, 每月的	[医] 月经的
 menstruate	8	'menstrueit	vi. 有月经	[医] 行经
-menstruated	10	ˈmenstru:ˌeɪtid	v. 行经, 月经来潮( menstruate的过去式和过去分词 )
-menstruates	10	ˈmenstru:ˌeɪts	v. 行经, 月经来潮( menstruate的第三人称单数 )
-menstruating	9	ˈmenstru:ˌeɪtɪŋ	v. 行经, 月经来潮( menstruate的现在分词 )
+menstruated	8	ˈmenstru:ˌeɪtid	v. 行经, 月经来潮( menstruate的过去式和过去分词 )
+menstruates	8	ˈmenstru:ˌeɪts	v. 行经, 月经来潮( menstruate的第三人称单数 )
+menstruating	8	ˈmenstru:ˌeɪtɪŋ	v. 行经, 月经来潮( menstruate的现在分词 )
 menstruation	7	.menstru'eiʃәn	n. 月经, 月经期间	[医] 月经, 行经
 menstruous	10	'menstruәs	a. 月经的, 行经的	[医] 月经的, 行经的
 menstruum	10	'menstruәm	n. 溶媒, 溶剂	[医] 溶媒
@@ -4643,7 +4643,7 @@ mental test	2	ˈmentl test	n. 智力测验
 mentalism	10	'mentlizm	n. 心灵主义
 mentalistic	10	mentә'listik	a. 心灵主义的, 精神作用的
 mentalite	10	'mentəlait	n. 心态
-mentalities	10	menˈtælitiz	n. 心态( mentality的复数形式 ); 思想方法; 智力; 智能
+mentalities	4	menˈtælitiz	n. 心态( mentality的复数形式 ); 思想方法; 智力; 智能
 mentality	4	men'tæliti	n. 精神力, 智力, 头脑作用, 心态	[医] 智力
 mentally	3	'mentli	adv. 心理上, 精神上, 智力上	[法] 精神上, 智力上
 mentally handicapped	4	ˈmentəlɪ ˈhændi:ˌkæpt	弱智的
@@ -4660,14 +4660,14 @@ menticide	10	'mentisaid	n. 心理上的伤害, 精神扼杀
 mention	1	'menʃәn	n. 提到, 言及, 陈述	vt. 提到, 提及
 mention by name	1		指名道姓
 mentionable	10	'menʃənəbl	可以提起的, 值得一提的
-mentioned	10	'menʃnd	v. 提到( mention的过去式和过去分词 ); 说起; 提名表扬; 传令嘉奖
-mentioning	10	ˈmenʃənɪŋ	v. 提到( mention的现在分词 ); 说起; 提名表扬; 传令嘉奖
-mentions	10	ˈmenʃənz	n. 提及( mention的名词复数 ); 通报表扬	v. 提到( mention的第三人称单数 ); 说起; 提名表扬; 传令嘉奖
+mentioned	1	'menʃnd	v. 提到( mention的过去式和过去分词 ); 说起; 提名表扬; 传令嘉奖
+mentioning	1	ˈmenʃənɪŋ	v. 提到( mention的现在分词 ); 说起; 提名表扬; 传令嘉奖
+mentions	1	ˈmenʃənz	n. 提及( mention的名词复数 ); 通报表扬	v. 提到( mention的第三人称单数 ); 说起; 提名表扬; 传令嘉奖
 mentor	4	'mentɔ:	n. 指导者, 良师益友
 mentored	10	ˈmenˌtɔ:d	v. （无经验之人的）有经验可信赖的顾问( mentor的过去式和过去分词 )
 mentorial	10	men'tɔ:riəl	a. 顾问的；导师的；良师益友的；指导的
 mentoring	7	ˈmenˌtɔ:ɪŋ	n. mentoring是一种工作关系。mentor通常是处在比mentee更高工作职位上的有影响力的人。他/她有比‘mente	v. （无经验之人的）有经验可信赖的顾问( mentor的现在分词 )
-mentors	10	ˈmenˌtɔ:z	n. （无经验之人的）有经验可信赖的顾问( mentor的名词复数 )	v. （无经验之人的）有经验可信赖的顾问( mentor的第三人称单数 )
+mentors	4	ˈmenˌtɔ:z	n. （无经验之人的）有经验可信赖的顾问( mentor的名词复数 )	v. （无经验之人的）有经验可信赖的顾问( mentor的第三人称单数 )
 mentorship	8	'mentɔːʃɪp	n. 导师制, 辅导教师；师徒制
 mentulomania	10	mentjulә'meiniә	手淫
 menu	3	'menju:	n. 菜单, (功能)选择单	[计] 菜单
@@ -4675,9 +4675,9 @@ menuhin	9	'menjuin, 'menuhin	梅纽因(姓氏)
 menzies	5		孟席斯（人名）
 meo	9	'mi:əu	n. (Meo)人名；(意、法、英)梅奥	abbr. 中轨道（Medium Earth Orbit）
 meow	8	mi'au	n. 猫叫声	vi. 猫叫
-meowed	10	mju:d	v. 猫叫( meow的过去式和过去分词 )
-meowing	10	mju:ɪŋ	v. 猫叫( meow的现在分词 )
-meows	10	mju:z	v. 猫叫( meow的第三人称单数 )
+meowed	8	mju:d	v. 猫叫( meow的过去式和过去分词 )	n. 猫叫声	vi. 猫叫
+meowing	8	mju:ɪŋ	v. 猫叫( meow的现在分词 )	n. 猫叫声	vi. 猫叫
+meows	8	mju:z	v. 猫叫( meow的第三人称单数 )	n. 猫叫声	vi. 猫叫
 mep	7		[化] 最低能量途径
 mepacrine	10	'mepәkrin	n. <英>[药]麦帕克林,阿的平(抗疟药)
 meperidine	10	mә'peridi:n	n. <主美>[药]盐酸麦佩里定,哌替啶,度冷丁(镇痛药)(亦作 meperidine hydrochloride)
@@ -4709,7 +4709,7 @@ mercaptotropone	10	mә:,kæptәu'trɔpәun	巯基酮
 mercast	10	'mә:kɑ:st	[美](政府)对商船(无线电)广播系统
 mercator	10	mә:'keitɔ:	n. 墨卡托（地理学家, 地图制作家）
 mercedes	5	'mә:sidi:z	n. 梅塞德斯（人名）；梅赛德斯（公司名）
-mercenaries	10	ˈmɜ:səˌneri:z	n. 雇用的, 为钱的, 唯利是图的( mercenary的名词复数 ); 雇用地, 唯利是图地
+mercenaries	6	ˈmɜ:səˌneri:z	n. 雇用的, 为钱的, 唯利是图的( mercenary的名词复数 ); 雇用地, 唯利是图地
 mercenarism	10	'mә:sinәrizәm	n. 充当外国雇佣兵
 mercenary	6	'mә:sinәri	n. 唯利是图者, 雇佣兵	a. 为钱而工作的, 被雇的, 图利的
 mercer	7	'mә:sә	n. 布商, 绸缎商人, 呢绒布商
@@ -4721,10 +4721,10 @@ mercerizing	10	mɜ:'səraɪzɪŋ	v. 作丝光处理( mercerize的现在分词 )
 mercery	10	'mә:sәri	n. 布店, 绸布业, 布类
 merch	10	'mɜ:tʃ	abbr. merchandise （总称）商品; 货物; merchant 商人; merchantable 适销的
 merchandise	5	'mә:tʃәndaiz	n. 商品, 货物	v. 交易, 买卖
-merchandised	10	'mɜːtʃ(ə)ndaɪs; -z	n. 商品；货物	vt. 买卖；推销	vi. 经商
+merchandised	5	'mɜːtʃ(ə)ndaɪs; -z	n. 商品；货物	vt. 买卖；推销	vi. 经商
 merchandiser	9	'mә:tʃәndaizә	n. 商人
-merchandisers	10	ˈmə:tʃəndaizəz	n. 商人( merchandiser的复数形式 )
-merchandising	7	'mә:tʃәndaiziŋ	[经] 商品销售, 商品学, 推销
+merchandisers	9	ˈmə:tʃəndaizəz	n. 商人( merchandiser的复数形式 )
+merchandising	5	'mә:tʃәndaiziŋ	[经] 商品销售, 商品学, 推销
 merchandize	10	'm\\\\ : tʃəndaiz	n. 商品, 货物
 merchant	3	'mә:tʃәnt	n. 商人, 店主	a. 商业的, 商人的
 merchant bank	3	ˈmə:tʃənt bæŋk	商业银行
@@ -4735,13 +4735,13 @@ merchanter	10	'mɜːtʃ(ə)nt	n. 商人；(尤指进出口)批发商；[美国�
 merchantlike	10	'm\\\\:tʃəntlaik	a. 商人似的
 merchantman	9	'mә:tʃәntmәn	n. 商船, 商人	[经] 远洋或沿海客货轮
 merchantry	10	'mɜːtʃəntrɪ	n. 商业; [总称]商人
-merchants	10	'mɜ:tʃənts	n. 商人( merchant的复数形式 ); （某活动的）爱好者, 热中于…的人
+merchants	3	'mɜ:tʃənts	n. 商人( merchant的复数形式 ); （某活动的）爱好者, 热中于…的人
 merchiston	7		n. (Merchiston)人名；(英)默奇斯顿
 merchrome	10	'mә:krәum	异色异构结晶
 merci	9	mεr'si:	int. 谢谢（法语）
 mercia	6	'mә:ʃә	n. 麦西亚（中世纪早期七国时代的七国之一, 位于今英格兰中部）
 mercian	8	'mә:ʃәn	莫西亚的, 莫西亚人的, 莫西亚方言的, 莫西亚人
-mercies	10	ˈmə:siz	n. 宽容( mercy的名词复数 ); 怜悯; 幸运之事; 侥幸
+mercies	4	ˈmə:siz	n. 宽容( mercy的名词复数 ); 怜悯; 幸运之事; 侥幸
 merciful	7	'mә:siful	a. 仁慈的, 慈悲的
 mercifully	6		adv. 仁慈地
 merciless	7	'mә:silis	a. 无慈悲心的, 残忍的
@@ -4794,24 +4794,24 @@ merge	4	mә:dʒ	vt. 使合并, 使消失, 吞没	vi. 合并, 渐渐消失	[计] 
 merge in	4		并入,吸收,消失在…
 merge into	4		并入,被吸收进…,消失在…
 merge with	4		与…合并
-merged	7		v. 合并；融合（merge的过去分词）
+merged	4		v. 合并；融合（merge的过去分词）	vt. 使合并, 使消失, 吞没	vi. 合并, 渐渐消失	[计] 合并
 mergee	10	'mә:dʒi:	n. (企业、团体等)合并的一方
 mergence	10	'mә:dʒәns	n. 没入, 合并
 merger	3	'mә:dʒә	n. 合并, 归并	[经] 购并
 merger agreement	3	ˈmɜ:dʒə əˈɡri:mənt	合并协议
-mergers	10	'mɜ:dʒəz	n. （两个公司的）合并( merger的复数形式 )
-merges	10	mə:dʒz	v. （使）混合( merge的第三人称单数 ); 相融; 融入; 渐渐消失在某物中
-merging	7		[计] 合并, 归并
+mergers	3	'mɜ:dʒəz	n. （两个公司的）合并( merger的复数形式 )
+merges	4	mə:dʒz	v. （使）混合( merge的第三人称单数 ); 相融; 融入; 渐渐消失在某物中
+merging	4		[计] 合并, 归并
 meridian	7	mә'ridiәn	n. 子午线, 经线, 顶点	a. 子午线的, 最高点的, 顶点的
-meridians	10	mə'rɪdɪənz	n. 子午圈( meridian的复数形式 ); 子午线; 顶点; （权力, 成就等的）全盛时期
+meridians	7	mə'rɪdɪənz	n. 子午圈( meridian的复数形式 ); 子午线; 顶点; （权力, 成就等的）全盛时期
 meridic	10	mә'ridik	a. (人工饲料)部分化学的
 meridional	9	mә'ridiәnәl	a. 南部的, 南欧的, 子午线的	n. 南欧人
 meridisk	10	'meridisk	(花)托附器
 merienda	10	me'rjendɑ:	<西>n.午后点心,傍晚小吃
 meringue	7	mә'ræŋ	n. 糕饼, 蛋白甜馅饼, 蛋白甜饼, 蛋白酥皮筒/酥皮卷, 蛋白酥皮	[化] 蛋糖霜
-meringues	10	məˈræŋz	n. （糖和蛋白混合制成的）蛋白糖饼( meringue的复数形式 )
+meringues	7	məˈræŋz	n. （糖和蛋白混合制成的）蛋白糖饼( meringue的复数形式 )
 merino	8	mә'ri:nәu	n. 美利奴羊, 美利奴呢绒, 美利奴丝绸
-merinos	10	məˈri:nəuz	n. 美利奴（细毛）羊, 美利奴呢绒, 美利奴丝绸( merino的名词复数 )
+merinos	8	məˈri:nəuz	n. 美利奴（细毛）羊, 美利奴呢绒, 美利奴丝绸( merino的名词复数 )
 merinthophobia	10	,merinθә'fәubiә	[心理]紧束恐怖
 merinyl	10	mә'rinil	羊毛耐纶混纺纱
 meriphyll	10	me'rifil	分生叶
@@ -4823,10 +4823,10 @@ meristematic	10	,meristә'mætik	分生组织的
 meristemoid	10	,meri'stemɔid	拟分生组织
 merit	3	'merit	n. 优点, 功绩, 价值, 功过, 真相	vt. 值得	vi. 应受
 merit badge	4		勋章	荣誉徽章
-merited	8	'meritid	a. 应得的；理所当然的
+merited	3	'meritid	a. 应得的；理所当然的
 merithal	10	'meriθәl	节间
-meriting	10	ˈmeritɪŋ	v. 值得, 应获得( merit的现在分词 ); [宗教]（因行善而）应得（善报）; 应受赏（或罚）
-meritocracies	10	ˌmeriˈtɔkrəsiz	n. 知识界精华( meritocracy的复数形式 )
+meriting	3	ˈmeritɪŋ	v. 值得, 应获得( merit的现在分词 ); [宗教]（因行善而）应得（善报）; 应受赏（或罚）
+meritocracies	8	ˌmeriˈtɔkrəsiz	n. 知识界精华( meritocracy的复数形式 )
 meritocracy	8	.meri'tɒkrәsi	n. 精英领导阶级
 meritocrat	10	'meritәkræt	n. 精英领导阶级(或阶层)的一员,精英管理班子的一员
 meritocratic	8	ˌmerɪtə'krætɪk	a. 精英管理的；贤能统治的
@@ -4840,9 +4840,9 @@ merlot	8	'mɜ:lɒt	n. 墨尔乐（法国酿酒用葡萄品种名）； 墨尔乐
 merluccio	10	mә:'lu:tʃiәu	毛娃鳕, 鹤鱼
 merlyn	8		n. (Merlyn)人名；(英)默林
 mermaid	7	'mә:meid	n. 美人鱼, 善泳的女子
-mermaids	10	ˈmɜ:ˌmeɪdz	n. （传说中的）美人鱼( mermaid的复数形式 )
+mermaids	7	ˈmɜ:ˌmeɪdz	n. （传说中的）美人鱼( mermaid的复数形式 )
 merman	8	'mә:mæn	n. 男性人鱼, 善泳的男子
-mermen	10	'mə:men	n. （传说中的）男性人鱼, 善泳的男子( merman的名词复数 )
+mermen	8	'mə:men	n. （传说中的）男性人鱼, 善泳的男子( merman的名词复数 )
 mermithaner	10	,mә:mi'θænә	索寄生雄蚁
 mermithergate	10	,mә:mi'θә:^eit	索寄生工蚁
 mermithid	10	'mә:miθid	n. 地丝虫(索科的蠕虫)	a. 索科的
@@ -4943,8 +4943,8 @@ mesenterium	10	,mesen'ti:riәm	[拉][解]肠系膜
 mesentery	10	'mesәntәri	n. 肠系膜	[医] 肠系膜
 mesfet	10	'mezfɪt	abbr. metallized semiconductor field-effect transistor 金属半导体场效应晶
 mesh	5	meʃ	n. 网孔, 网丝, 网眼, 网状物, 圈套, 陷阱, 啮合	vt. 以网捕捉, 啮合, 使缠住	vi. 落网, 相啮合
-meshes	10	meʃiz	n. 网孔( mesh的复数形式 ); 网状物; 陷阱; 困境
-meshing	9	'meʃɪŋ	结网, 啮合
+meshes	5	meʃiz	n. 网孔( mesh的复数形式 ); 网状物; 陷阱; 困境
+meshing	5	'meʃɪŋ	结网, 啮合
 meshuga	10	mi'ʃj^ә	a. 发疯似的, 失常的
 meshugaas	10	miʃj'^ɑ:s, ,miʃә-	n. <俚>疯癫,愚蠢,蠢话(亦作meshuggaas)
 meshugana	10	mi'ʃj^әnә	n. <俚>蠢人(亦作 meshuggana)
@@ -4965,16 +4965,16 @@ mesjid	10	'mesdʒid	(=masjid)伊斯兰教寺院
 mesmeric	8	mes'merik	a. 催眠术的	[医] 催眠术的
 mesmerisation	10	,mezmәrai'zeiʃən; -ri'z-	n. 催眠术
 mesmerise	7	'mezmәraiz, 'mes-	vt. 对...施催眠术, 使目瞪口呆, 使入迷
-mesmerised	9		vt. 施以催眠术；使…入迷；使…目瞪口呆 (mesmerise的变形)
-mesmerising	9	'mezməraiz, 'mes-	vt. 施以催眠术；使…入迷；使…目瞪口呆
+mesmerised	7		vt. 施以催眠术；使…入迷；使…目瞪口呆 (mesmerise的变形)
+mesmerising	7	'mezməraiz, 'mes-	vt. 施以催眠术；使…入迷；使…目瞪口呆
 mesmerism	8	'mezmәrizm	n. 催眠术, 催眠状态	[医] 催眠术
 mesmerist	10	'mezmәrist	n. 催眠术师
 mesmerization	10	.mezmәrai'zeiʃәn	n. 施催眠术, 催眠状态
 mesmerize	6	'mezmәraiz	vt. 施催眠术, 迷住, 迷惑	[医] 催眠
-mesmerized	8	ˈmezməˌraɪzd	v. 使入迷( mesmerize的过去式和过去分词 )
+mesmerized	6	ˈmezməˌraɪzd	v. 使入迷( mesmerize的过去式和过去分词 )
 mesmerizer	10	'mezməraɪzə	催眠者
-mesmerizes	10	ˈmezməˌraɪziz	v. 使入迷( mesmerize的第三人称单数 )
-mesmerizing	8	ˈmezməˌraɪzɪŋ	a. 有吸引力的, 有魅力的	v. 使入迷( mesmerize的现在分词 )
+mesmerizes	6	ˈmezməˌraɪziz	v. 使入迷( mesmerize的第三人称单数 )
+mesmerizing	6	ˈmezməˌraɪzɪŋ	a. 有吸引力的, 有魅力的	v. 使入迷( mesmerize的现在分词 )
 mesnalty	10	'mi:nәlti	n. [律]中间领主的封地(或身份)
 mesne	10	mi:n	a. 中的, 中间的	[法] 中间程序的, 中间的
 mesoamerican	8	,mesəuə'merikən	n. 美索美洲
@@ -5010,7 +5010,7 @@ mesomorphic	10	.mesәu'mɒ:fik	a. 体育型体质的, 中胚层体型的	[化] �
 mesomorphy	10	'mesәjmɔ:fi, 'mez-	n. 有强劲肌肉之体格
 meson	8	'mezɒn	n. 介子	[化] 介子
 mesonic	10	mi:'zɔnik	a. meson的变形
-mesons	10	'miːzɒn; 'mezɒn	n. [高能] 介子；正中面	n. (Meson)人名；(西)梅松
+mesons	8	'miːzɒn; 'mezɒn	n. [高能] 介子；正中面	n. (Meson)人名；(西)梅松
 mesopelagic	10	,mesәupә'lædʒik	a. (海洋)中层的
 mesophase	10	'mesәufeiz	中间期, 中间相
 mesophilic	9	,mesә'filik, ,mez-	[化] 亲中介态的	[医] 嗜常温的, 适温的(细菌)
@@ -5065,23 +5065,23 @@ mess-ups	10	'mesʌp	n. 乱七八糟；混乱
 message	1	'mesidʒ	n. 消息, 通讯, 讯息, 教训, 预言, 广告词	vt. 通知	vi. 通报, 报告, 报信	[计] 报文; 消息; 信息
 message anxiety	3		n. 信息焦虑
 message board	1	ˈmesidʒ bɔ:d	n. 留言板
-messaging	6		n. 消息传送；信息传送；通知
+messaging	1		n. 消息传送；信息传送；通知
 messaline	10	,mesә'li	n. 柔软丝织品
 messan	10	'mesən	n. 可怜虫
 messanomycin	10	,mesәnәu'maisin	(=mezzanomycin)梅扎诺霉素
 messbeef	10	'mesbi:f	桶装咸牛肉
 messcylinder	10	,mes'silindә	量筒
 messdeck	10	'mesdek	n. 住舱甲板
-messed	10	mest	v. 弄脏, 弄乱( mess的过去式和过去分词 )
+messed	3	mest	v. 弄脏, 弄乱( mess的过去式和过去分词 )
 messeigneurs	10	meɪseˈnjɜ:r	n. Monsei- gneur 的复数; 阁下, 有此荣衔的人( Monseigneur的名词复数 )
 messelite	10	'mesә,lait	次磷钙铁矿
 messenger	4	'mesindʒә	n. 报信者, 使者	[经] 使者, 送信者, 通信员
 messenger boy	4	ˈmesindʒə bɔi	n. 信童；送信的男孩；小通信员
 messengering	10	'mesɪn(d)ʒə	n. 报信者，送信者；先驱	n. (Messenger)人名；(德)梅森格；(英)梅辛杰
-messengers	10	ˈmesindʒəz	n. 信使, 信差, 送信人( messenger的复数形式 )
+messengers	4	ˈmesindʒəz	n. 信使, 信差, 送信人( messenger的复数形式 )
 messer	10	'mesə	n. 梅塞尔集团
 messerschmitt	9	'mesәʃmit	n. (第二次世界大战期间德国空军使用的) 梅塞施米特式战斗机(尤指 ME109 型)
-messes	10	mesiz	n. 杂乱, 脏乱( mess的名词复数 ); 脏东西; 不整洁[乱七八糟]的人[事]; 粪便
+messes	3	mesiz	n. 杂乱, 脏乱( mess的名词复数 ); 脏东西; 不整洁[乱七八糟]的人[事]; 粪便
 messiah	5	mә'saiә	n. 弥赛亚
 messianic	7	.mesi'ænik	a. 弥赛亚的
 messianism	9	mi'saiәnizm	n. 对救世主即将降临之信仰
@@ -5111,7 +5111,7 @@ mestizo	7	me'sti:zәu	n. 混血儿
 mestome	10	'mestәum	束内输导组织
 mesulphen	10	me'sʌlfәn	二甲基硫蒽
 mesyl	10	'mesil	甲磺酰基
-met	5	met	meet的过去式和过去分词	[化] 甲硫氨酸; 蛋氨酸
+met	1	met	meet的过去式和过去分词	[化] 甲硫氨酸; 蛋氨酸
 meta-analysis	10	'metəən'æləsɪs	元分析
 meta-narrative	10	'metən'ærətɪv	元叙述
 metaacetaldehyde	10	,metә,æsә'tældi,haid	三聚乙醛
@@ -5126,12 +5126,12 @@ metabolimeter	10	,metәbә'limitә	基础代谢计, 代谢测定器
 metabolin	10	mi'tæbәlin	代谢物
 metabolise	9	mi'tæbәlaiz, me-	v. 使物质替换, 使变形
 metabolism	5	mi'tæbәlizm	n. 新陈代谢, 变态	[化] 新陈代谢; 代谢
-metabolisms	10	'mɪtæbəlɪzəmz	n. 新陈代谢( metabolism的复数形式 )
+metabolisms	5	'mɪtæbəlɪzəmz	n. 新陈代谢( metabolism的复数形式 )
 metabolite	8	mi'tæbәlait	n. 代谢物	[化] 代谢物
 metabolize	7	mi'tæbәlaiz	vt. 使物质交替, 使新陈代谢, 使变形	[医] 引起代谢
-metabolized	10	mɪˈtæbəˌlaɪzd	v. 使发生新陈代谢( metabolize的过去式和过去分词 )
-metabolizes	10	mɪˈtæbəˌlaɪziz	v. 使发生新陈代谢( metabolize的第三人称单数 )
-metabolizing	10	mɪˈtæbəˌlaɪzɪŋ	v. 使发生新陈代谢( metabolize的现在分词 )
+metabolized	7	mɪˈtæbəˌlaɪzd	v. 使发生新陈代谢( metabolize的过去式和过去分词 )
+metabolizes	7	mɪˈtæbəˌlaɪziz	v. 使发生新陈代谢( metabolize的第三人称单数 )
+metabolizing	7	mɪˈtæbəˌlaɪzɪŋ	v. 使发生新陈代谢( metabolize的现在分词 )
 metabolon	10	me'tæbәlɔn	蜕变中间物质
 metabolor	10	'metәbәulә	基础代谢率计
 metaboly	10	me'tæbәli	n. 物质交替, 新陈代谢
@@ -5209,7 +5209,7 @@ metalhead	9	'metl,hed	n. [美国俚语]“重金属”（电子）摇滚乐迷[�
 metaliding	10	mi'tælidiŋ	金属沉积法
 metalignitious	10	,metәli^'niʃәs	不结块的
 metalimnion	10	,metә'limniәn	变相湖沼, 变温层
-metaling	10	'metlɪŋ	碎石料
+metaling	2	'metlɪŋ	碎石料
 metalinguistic	9	,metәliŋ'^wistik	[计] 元语言的
 metalinguistics	10	.metәliŋ'gwistiks	n. 元语言学
 metalist	10	'metəlist	n. <美>= metallist
@@ -5252,7 +5252,7 @@ metallotrophy	10	mi,tæ'lɔtrәfi	金属移变作用
 metallurgic	10	,metә'lә:dʒik	a. 冶金学的
 metallurgical	8	,metә'lә:dʒikәl	a. 冶金的, 冶金学的	[机] 治金的, 治金术的
 metallurgist	8	me'tælәdʒist	n. 冶金家, 冶金学者	[机] 治金学者, 治金家
-metallurgists	10	mɪ'tælədʒɪsts	n. 冶金家, 冶金学者( metallurgist的复数形式 )
+metallurgists	8	mɪ'tælədʒɪsts	n. 冶金家, 冶金学者( metallurgist的复数形式 )
 metallurgy	8	'metәlә:dʒi	n. 冶金学, 冶金术	[化] 冶金
 metalogue	10	'metәlɔ^	n. [戏]幕间(或场间)演说
 metaloma	10	metә'lәumә	前翅内缘
@@ -5277,9 +5277,9 @@ metamict	10	'metә,mikt	a. 变生的, 蜕变质的, 变生非晶质的	n. 位变
 metamorphic	8	.metә'mɒ:fik	a. 变化的, 变性的, 变态的	[医] 变态的
 metamorphism	9	.metә'mɒ:fizm	n. 变态, 变形, 变质
 metamorphose	7	.metә'mɒ:fәuz	vt. 使变形, 使变态, 使变质	vi. 变形, 变质
-metamorphosed	9	ˌmetəˈmɔ:ˌfəʊzd	v. 使变形, 使变质( metamorphose的过去式和过去分词 ); 变形, 变质
-metamorphoses	8	ˌmetə'mɔ:fəsi:z	v. 使变形, 使变质( metamorphose的第三人称单数 ); 变形, 变质	n. 变形（尤指从蛹变为昆虫）( metamorphosis的名词复数 ); （性格、环境等的）改变
-metamorphosing	10	ˌmetəˈmɔ:ˌfəʊzɪŋ	v. 使变形, 使变质( metamorphose的现在分词 ); 变形, 变质
+metamorphosed	7	ˌmetəˈmɔ:ˌfəʊzd	v. 使变形, 使变质( metamorphose的过去式和过去分词 ); 变形, 变质
+metamorphoses	7	ˌmetə'mɔ:fəsi:z	v. 使变形, 使变质( metamorphose的第三人称单数 ); 变形, 变质	n. 变形（尤指从蛹变为昆虫）( metamorphosis的名词复数 ); （性格、环境等的）改变
+metamorphosing	7	ˌmetəˈmɔ:ˌfəʊzɪŋ	v. 使变形, 使变质( metamorphose的现在分词 ); 变形, 变质
 metamorphosis	6	.metә'mɒ:fәsis	n. 蜕变, 变质, 变形	[医] 变态, 变形, 变质
 metamorphosize	10	,metә'mɔ:fәsaiz	v. 变形, 变质, 使变成
 metamorphous	10	,metә'mɔ:fәs	a. 变形的, 变质的, 改变结构的
@@ -5340,13 +5340,13 @@ metasilicate	10	,metә'silikit	n. 硅酸盐
 metasomite	10	me'teɪsəmaɪt	后环节
 metastable	9	.metә'steibl	a. 亚稳的	[化] 亚稳的; 亚稳态的; 介稳的; 介稳态的
 metastase	8		[医]转移酶
-metastases	10	mә'tæstәsi:z	转移, 转移瘤, 转移灶
+metastases	8	mә'tæstәsi:z	转移, 转移瘤, 转移灶
 metastasis	7	mә'tæstәsis	n. 转移, 新陈代谢, 移位变化	[化] 移位变化; 失α-微粒变化; 转移
 metastasise	10	mə'tæstəsaiz	vi. [英国英语] = metastasize
 metastasize	8	mi'tæstәsaiz	vi. 转移	[医] 转移, 迁徒
-metastasized	10	məˈtæstəˌsaizd	v. 转移( metastasize的过去式和过去分词 )
-metastasizes	10	məˈtæstəˌsaiziz	v. 转移( metastasize的第三人称单数 )
-metastasizing	10	məˈtæstəˌsaizɪŋ	v. 转移( metastasize的现在分词 )
+metastasized	8	məˈtæstəˌsaizd	v. 转移( metastasize的过去式和过去分词 )
+metastasizes	8	məˈtæstəˌsaiziz	v. 转移( metastasize的第三人称单数 )
+metastasizing	8	məˈtæstəˌsaizɪŋ	v. 转移( metastasize的现在分词 )
 metastatement	10	'metә'steitmәnt	元语句
 metastatic	7		a. 转移性的, 变态的, 变形的, 由转移所致的	[医] 转移的, 迁徒的
 metastatically	10	,metə'stætikəli	adv. metastasis的变形
@@ -5385,7 +5385,7 @@ metcalfe	8	'metkɑ:f	梅特卡夫(姓氏)
 metco	10	'metkәu	[商]镍-铝粉状复合材料(用于喷涂形成金属表面)
 metcolizing	10	'metkәulaiziŋ	铸铁表面(喷)渗铝法
 mete	7	mi:t	vt. 量, 测量, 分配	n. 边界, 界石
-meted	10	mi:tid	v. <正, 文>（对某人）施以, 给予（处罚等）( mete的过去式和过去分词 )
+meted	7	mi:tid	v. <正, 文>（对某人）施以, 给予（处罚等）( mete的过去式和过去分词 )
 metempiric	10	,metem'pirik	n. [哲学]; 超经验论者
 metempirical	10	,metem'pirikəl	a. [哲]超经验论的
 metempiricism	10	,setem'pirisizm	[复]n.[用作单][哲]超经验论
@@ -5400,7 +5400,7 @@ meteored	10	'miːtɪə; -tɪɔː	n. 【天文学】；流星；流星雨
 meteoric	7	.mi:ti'ɒrik	a. 流星的, 疾速的, 大气的
 meteorin	10	mi:'tiәrin	镍纹石
 meteorite	6	'mi:tiәrait	n. 陨星	[化] 陨石; 陨铁
-meteorites	10	'mi:tɪəraɪts	n. 陨星( meteorite的复数形式 )
+meteorites	6	'mi:tɪəraɪts	n. 陨星( meteorite的复数形式 )	n. 陨星	[化] 陨石; 陨铁
 meteoritic	9	,mi:tiә'ritik	[地质]陨石的
 meteoritical	10	,mi:tiə'ritikəl	a. meteorite的变形
 meteoritics	10	,mi:tiә'ritiks	n. 陨星学, 流星学
@@ -5414,22 +5414,22 @@ meteorologic	10	,mi:tjәrә'lɔdʒik	a. 气象的, 气象学的
 meteorological	6		a. 气象的, 气象学的
 meteorologically	10	,eərobaɪə'lɑdʒɪkli	adv. 与气象学有关地
 meteorologist	6	.mi:tiә'rɒlәdʒist	n. 气象学者
-meteorologists	10	ˌmi:ti:əˈrɔlədʒi:z	n. 气象学( meteorology的复数形式 )
+meteorologists	6	ˌmi:ti:əˈrɔlədʒi:z	n. 气象学( meteorology的复数形式 )
 meteorology	7	.mi:tiә'rɒlәdʒi	n. 气象学, 气象状态	[医] 气象学
 meteorotropism	10	,mi:tiәrә'trɔpizәm	气候向性, 气象官能症
 meteorous	10	'mi:tiәrәs	a. 流星的, 疾速的, 大气的, 辉煌而短暂的
-meteors	10	ˈmi:ti:əz	n. 流星( meteor的复数形式 )
+meteors	5	ˈmi:ti:əz	n. 流星( meteor的复数形式 )	n. 流星, 大气现象
 metepa	10	mә'ti:pә	n. 甲基涕巴,三膦化氧(一种昆虫化学不孕剂)
 meter	3	'mi:tә	n. 米, 公尺, 仪表, 计量器	vt. 以仪表计量
 meter maid	4	ˈmi:tə meid	处理违章停车的女警察; 停车表女管理员
 meter reading	3	ˈmi:tə ˈri:diŋ	计数器读数，仪表读数
 meterage	10	'mi:tәridʒ	n. 用仪表计量, 测量, 计量费
 metercandle	10	'mitkændl	[光]米一烛光
-metered	8	'mi:təd	[医]测定的, 测量的, 按计量的
+metered	3	'mi:təd	[医]测定的, 测量的, 按计量的
 metergasis	10	,metә'^æsis	机能变化, 功能变化
-metering	8	'mi:tәriŋ	n. 测光模式；计量, 测量
+metering	3	'mi:tәriŋ	n. 测光模式；计量, 测量
 meterstick	10	'mi:tәstik	n. 米尺(指长度为1米的尺)
-metes	10	mi:ts	v. <正, 文>（对某人）施以, 给予（处罚等）( mete的第三人称单数 )
+metes	7	mi:ts	v. <正, 文>（对某人）施以, 给予（处罚等）( mete的第三人称单数 )
 metestrus	10	met'i:strәs	n. <美> = metoestrus
 metewand	10	'mi:twɔnd	评价基准,尺度
 meteyard	10	'mi:tjɑ:d	(=metewand) 评价基准
@@ -5487,10 +5487,10 @@ methodization	10	mɪθədaɪ'zeɪʃn	条理化
 methodize	10	'meθәdaiz	vt. 使有条理
 methodological	5	.meθәdә'lɒdʒikl	a. 方法的
 methodologically	8		adv. 方法学(methodological的变形)
-methodologies	10	ˌmeθəˈdɔlədʒi:z	n. （从事某一活动的）一套方法( methodology的复数形式 ); 原则; 方法学; 方法论者
+methodologies	4	ˌmeθəˈdɔlədʒi:z	n. （从事某一活动的）一套方法( methodology的复数形式 ); 原则; 方法学; 方法论者
 methodologist	10	,meθә'dɔlәdʒist	n. 方法论者, 方法学者
 methodology	4	.meθә'dɒlәdʒi	n. 方法学, 方法论	[化] 操作法; 工艺
-methods	8		n. 方法, 方式；研究方法（method的复数）
+methods	1		n. 方法, 方式；研究方法（method的复数）
 methotrexate	9	,meθә'trekseit	[化] 甲氨蝶呤; 氨甲蝶呤
 methought	10	mi'θɔ:t	vbl.methink的过去式
 methuen	9		n. (Methuen)人名；(英)梅休因
@@ -5513,7 +5513,7 @@ meticulously	6		adv. 过细地, 细致地
 meticulousness	9	mə'tɪkjələsnəs	谨小慎微
 metier	9	ˈmetieɪ	n. 职业, 工作
 metif	10	'meitif	n. [亦作M-]= métis
-meting	10	mi:tɪŋ	v. <正, 文>（对某人）施以, 给予（处罚等）( mete的现在分词 )
+meting	7	mi:tɪŋ	v. <正, 文>（对某人）施以, 给予（处罚等）( mete的现在分词 )
 metis	10	mei'ti:s	n. 混血儿
 metisse	10	'metɪsi:	n. 女混血儿
 metol	10	'mi:tәul	n. 硫酸甲氨基酚	[化] 硫酸对甲氨基苯酚; 米吐尔
@@ -5527,7 +5527,7 @@ metopic	10	mi'tɔpik	a. 额的
 metralgia	10	mi'trældʒiә	n. 子宫痛
 metrazol	10	'metrәzәul	n. 强心剂, 戊四氮	[化] 戊四氮; 亚戊基四唑
 metre	3	'mi:tә	n. 公尺, 格律, 韵律	[医] 米, 公尺
-metres	10	ˈmi:təz	n. 米( metre的复数形式 ); （诗的）格律; 用于竞赛名称 metres
+metres	3	ˈmi:təz	n. 米( metre的复数形式 ); （诗的）格律; 用于竞赛名称 metres
 metric	5	'metrik	a. 公尺的, 公制的, 计量的	[医] 测量的, 米制的, 公制的
 metric ton	5		公吨	[经] 公吨, 法吨
 metrical	8	'metrikl	a. 韵律的, 有韵律的, 测量的
@@ -5536,7 +5536,7 @@ metricate	10	'metrikeit	vt. 采用公制
 metrication	10	metri'keiʃ(ә)n	n. 公制化, 改用公制	[经] 公制化
 metrician	10	me'triʃən	n. 韵律学家, 诗律家, 格律学家
 metricize	10	'metrɪsaɪz	vt. 改为公制
-metrics	7	'metriks	n. 韵律学, (诗等的)韵律特色
+metrics	5	'metriks	n. 韵律学, (诗等的)韵律特色
 metrificate	10	'metrifikeit	vt.施行公制度量衡制度
 metrification	10	,metrɪfɪ'keɪʃən	n. 作诗；用韵律写；韵文的创作; 采用公制(或米制)；采用十进制；改为公制；公制化
 metrifies	10	'metrifai	vt., vi. (把…)译成诗；用诗体写
@@ -5552,20 +5552,20 @@ metrology	9	mi'trɒlәdʒi	n. 度量衡学, 度量衡	[医] 度量衡学, 测量
 metromania	10	metrə'meɪnɪə	女子淫狂; 赋诗狂
 metronidazole	8	,metrә'naidәzәjl	[化] 甲硝唑; 灭滴灵	[医] 灭滴灵, 甲硝哒唑(口服治疗阴道滴虫)
 metronome	8	'metrәnәum	n. 节拍器	[医] 节拍器
-metronomes	10	ˈmetrənəumz	n. 节拍器( metronome的复数形式 )
+metronomes	8	ˈmetrənəumz	n. 节拍器( metronome的复数形式 )	n. 节拍器	[医] 节拍器
 metronomic	9	.metrә'nɒmik	a. 节拍器的
 metronymic	10	.metrә'nimik	a. 取自母亲名字的	n. 取自母亲的名字
 metroplex	9	'metrəpleks	n. （两个或两个以上城市构成的）大都会区
 metropol	10	'metrəpɒl	abbr. melropolis 首都; 主要都市; metropolitan 首都的; 主要都市的
 metropole	8		n. 都市酒店
 metropolis	6	mi'trɒpәlis	n. 大都市, 重要中心, 首府	[医] 产地, 生地
-metropolises	10	mɪˈtrɔpəlɪsiz	n. 一国的主要城市（不一定是首都）( metropolis的复数形式 ); 中心; 大都会; 大城市
+metropolises	6	mɪˈtrɔpəlɪsiz	n. 一国的主要城市（不一定是首都）( metropolis的复数形式 ); 中心; 大都会; 大城市
 metropolitan	3	.metrә'pɒlitn	n. 大都市居民, 都主教, 宗主国的公民	a. 大都市的, 都主教区的, 宗主国的
 metropolitan police department	3		公安厅
-metropolitans	10	metrə'pɒlɪtənz	n. 大都会的( metropolitan的复数形式 ); 大城市的; 中心地区的; 正宗的
+metropolitans	3	metrə'pɒlɪtənz	n. 大都会的( metropolitan的复数形式 ); 大城市的; 中心地区的; 正宗的
 metropolitical	10	,metrəpə'litikəl	a. 与(纽约)都市歌剧院经营方针相关的
 metrorrhagia	10	,mi:trɔ:'reidʒiә, ,me-	n. 子宫出血, 血崩症	[医] 子宫出血
-metros	10	ˈmetrəuz	n. 地下铁路( metro的复数形式 ); （尤指）巴黎地铁
+metros	5	ˈmetrəuz	n. 地下铁路( metro的复数形式 ); （尤指）巴黎地铁
 metrosexual	9	ˌmetrəˈsekʃuəl	n. 都市玉男, 城市魅男, 都市美直男
 metternich	9		n. 梅特涅（人名, 奥地利统治者）
 mettle	7	'metl	n. 气质, 耐力, 勇气
@@ -5575,8 +5575,8 @@ metz	8	mets, mes	梅斯[法国东北部城市](或译麦茨)
 meuer	10	mju:	n. 【植物】秃钱芹
 meum	10	'mi:әm, 'mejm	pron. 我的东西, 我的
 mew	8	mju:	n. 猫叫声, 海鸥	vi. 咪咪叫	n. 鹰笼, 巢, 隐匿处	vt. 关进笼子
-mewed	10	mju:d	v. 作猫或海鸟叫, 咪咪叫( mew的过去式和过去分词 )
-mewing	9	mju:ɪŋ	v. 作猫或海鸟叫, 咪咪叫( mew的现在分词 )
+mewed	8	mju:d	v. 作猫或海鸟叫, 咪咪叫( mew的过去式和过去分词 )
+mewing	8	mju:ɪŋ	v. 作猫或海鸟叫, 咪咪叫( mew的现在分词 )
 mewl	9	mju:l	vi. 低泣, 低叫, 咪咪叫
 mewling	10	mju:lɪŋ	v. 啜泣( mewl的现在分词 )
 mews	8		n. 小街, 街道, 小巷, 马厩
@@ -5596,7 +5596,7 @@ mezuza	10	me'zu:zɑ:	n. (犹太教)门柱圣卷(一面记有《圣经》文字�
 mezuzah	9	'metsu:zə	n. （犹太教）门柱圣卷
 mezz	10	mez	n. <美俚>大麻
 mezzanine	8	'mezәni:n	n. 两层楼之间的夹层楼面
-mezzanines	10	ˈmezəni:nz	n. （尤指介于一层与二层之间的）中层楼, （戏院中的）包厢( mezzanine的复数形式 )
+mezzanines	8	ˈmezəni:nz	n. （尤指介于一层与二层之间的）中层楼, （戏院中的）包厢( mezzanine的复数形式 )
 mezzo	8	'metsәu. 'meddzɔ:	a. （意）一半的；中央的
 mezzo-relievo	10	'metsəʊrɪl'i:vəʊ	n. 半浮雕（品）
 mezzo-soprano	10	ˌmetsəʊ səˈprɑ:nəʊ	n. 女中音部, 女中音, 女中音歌唱者
@@ -5637,13 +5637,13 @@ miai	10	'miai	n. 相亲(日本青年男女于婚前在父母陪同下互相见�
 miami	5	mai'æmi	n. 迈阿密
 miaou	10	'mi:aʊ	n. 咪, 喵（猫叫声）； 恶毒话	vi. 咪咪叫, 喵喵叫； 吐恶言
 miaow	9	mi'au	n. 猫叫声	vi. 猫叫
-miaowed	10	mɪˈaʊd	v. 猫叫( miaow的过去式和过去分词 )
-miaowing	10	mɪˈaʊɪŋ	v. 猫叫( miaow的现在分词 )
-miaows	10	mɪˈaʊz	n. 猫的叫声( miaow的名词复数 )	v. 猫叫( miaow的第三人称单数 )
-mias	10	ˌemaɪˈeɪz	abbr. mechanically insensitive afferent 机械不敏感性传入[纤维]; methylated	n. missing in action 战斗中失踪的（人）( MIA的名词复数 )
+miaowed	9	mɪˈaʊd	v. 猫叫( miaow的过去式和过去分词 )	n. 猫叫声	vi. 猫叫
+miaowing	9	mɪˈaʊɪŋ	v. 猫叫( miaow的现在分词 )	n. 猫叫声	vi. 猫叫
+miaows	9	mɪˈaʊz	n. 猫的叫声( miaow的名词复数 )	v. 猫叫( miaow的第三人称单数 )
+mias	7	ˌemaɪˈeɪz	abbr. mechanically insensitive afferent 机械不敏感性传入[纤维]; methylated	n. missing in action 战斗中失踪的（人）( MIA的名词复数 )
 miasma	8	mi'æzmә	n. 毒气, 沼气	[医] 瘴毒, 瘴气
 miasmal	10	m'ɪæzməl	a. 毒气的, 沼气的
-miasmas	10	m'ɪæzməz	n. 瘴气( miasma的复数形式 ); 烟雾弥漫的空气; 不良气氛或影响
+miasmas	8	m'ɪæzməz	n. 瘴气( miasma的复数形式 ); 烟雾弥漫的空气; 不良气氛或影响
 miasmatical	10	mi'æzmik	a. miasma的变形
 miasmic	9		a. 有害的；瘅气的
 miaul	10	mi'ajl, -'ɔ:l	n. 猫的叫声
@@ -5655,7 +5655,7 @@ mica	8	'maikә	n. 云母	[化] 云母
 micaceous	10	mai'keiʃәs	a. 云母的, 云母状的, 含云母的	[医] 云母的, 碎屑状的
 micah	9	'maikә	n. 弥迦(希伯来先知), <<弥迦书>>
 micawber	9	mi'kɔ:bə	n. 米考伯（男子名）
-mice	10	mais	pl. 老鼠
+mice	3	mais	pl. 老鼠
 micellae	10	mɪ'seli:	分子团
 micellar	10	mi'selə	a. 胶束的；微胞的
 michael	2	'maikl	n. 迈克尔（男子名）
@@ -5692,7 +5692,7 @@ micro-electrode	10	mɪk'rəʊel'ektrəʊd	微电极
 micro-film	10	mɪk'rəʊf'ɪlm	微型胶卷
 micro-level	10	mɪk'rəʊl'evl	微级
 micro-organism	7	ˌmaɪkrəʊˈɔ:gənɪzəm	n. 微生物
-micro-organisms	10	mɪk'rəʊ'ɔ:ɡənɪzəmz	n. 微生物( micro-organism的复数形式 )
+micro-organisms	7	mɪk'rəʊ'ɔ:ɡənɪzəmz	n. 微生物( micro-organism的复数形式 )
 micro-processor	10	mɪk'rəʊpr'əʊsesər	微型处理器
 micro-scale	10	mɪk'rəʊsk'eɪl	微型
 microalbuminuria	8	maɪkrəʊlbjʊmɪn'jʊərɪə	[医]微白蛋白尿
@@ -5709,7 +5709,7 @@ microbalance	10	.maikrәu'bælәns	n. 微量天平	[化] 微量天平
 microbe	5	'maikrәub	n. 微生物, 细菌	[医] 微生物
 microbeam	10	'maikrәubi:m	n. 微光束
 microbeer	10	'maɪkrəʊb	n. 微生物，细菌
-microbes	10	'maɪkrəʊbz	n. 微生物, 细菌( microbe的复数形式 )
+microbes	5	'maɪkrəʊbz	n. 微生物, 细菌( microbe的复数形式 )
 microbial	6	mai'krәubiәl	a. 微生物的, 由细菌引起的	[医] 微生物的
 microbian	10	mai'krәjbiәn	a. 微生物的, 由细菌引起的
 microbicidal	10	maɪkrəʊbɪ'saɪdl	杀微生物的
@@ -5738,7 +5738,7 @@ microcephaly	9	.maikrәu'sefәli	n. 小头畸型	[医] 小头
 microchemistry	10	maikrәu'kemistri	n. 微量化学	[化] 微量化学
 microchip	7	'maikrәjtʃip	n. 微型集成电路片, 微片, 芯片	[计] 微片
 microchipped	10	'maɪkrə(ʊ)tʃɪp	n. 【电子学】微型集成电路片
-microchips	10	'maɪkrəʊtʃɪps	n. 微晶片（微型集成电路片）( microchip的复数形式 )
+microchips	7	'maɪkrəʊtʃɪps	n. 微晶片（微型集成电路片）( microchip的复数形式 )
 microcircuit	10	'maikrәu.sә:kit	n. 微电路	[计] 微电路
 microclimate	8	'maikrәu.klaimit	n. 小气候	[医] 微气候, 小气候
 microclimatic	10	maɪkrəʊk'laɪmætɪk	a. 小范围气候的(microclimate的变形)
@@ -5747,7 +5747,7 @@ micrococci	10	maɪkrə'kɒkaɪ	n. 微球菌, 球状细菌( micrococcus的名词�
 micrococcus	10	.maikrәu'kɒkәs	n. 微球菌	[医] 细球菌
 microcode	9	'maikrәkәjd	[计] 微代码, 微码
 microcomputer	5	.maikrәu'kɒmpjutә	n. 微电脑, 微机	[计] 微型计算机; 微计算机
-microcomputers	10	maɪkrəʊkəmp'ju:təz	n. 微型计算机( microcomputer的复数形式 )
+microcomputers	5	maɪkrəʊkəmp'ju:təz	n. 微型计算机( microcomputer的复数形式 )
 microcontroller	9		[计] 微控制器
 microcoping	@microcopy
 microcopy	10	'maikrәukɒpi	n. 缩微本	v. 缩微复制
@@ -5756,7 +5756,7 @@ microcosmic	9	.maikrәu'kɒzmik	a. 小宇宙的, 小世界的, 微观的
 microcosmical	10	,maikrəu'kɔzmikəl	a. microcosm的变形
 microcosmically	10	,maikrəu'kɔzmikəli	adv. microcosm的变形
 microcosmos	10	,maikrәj'kɔzmɔs, -mәs	n. 微观世界
-microcosms	10	maɪkrəʊ'kɒzəmz	n. 微观世界( microcosm的复数形式 ); 小宇宙; 缩影; 小规模地
+microcosms	6	maɪkrəʊ'kɒzəmz	n. 微观世界( microcosm的复数形式 ); 小宇宙; 缩影; 小规模地
 microcrack	10	'maikrәjkræk	n. 微裂纹,显微裂纹(指微观尺度的裂纹)	v. (使)产生微裂纹
 microcredit	10	'maɪkrəʊkrɪdɪt	n. 小额信贷
 microcrystal	10	'maikrәj,kristəl, ,maikrәj'kri-	n. 微晶(体)
@@ -5769,7 +5769,7 @@ microdrive	10	maɪkrɒd'raɪv	n. 微硬碟机
 microearthquake	10	'maikrәj,\\\\:θkweik	n. 微震(指里氏震级2.5级以下的地震)
 microecology	10	,maikrәji:'kɔlәdʒi	n. 狭域生态学( 一门研究小块地区生态的学科)
 microeconomic	8	'maɪkrəʊˌɪkə'nɒmɪk	n. 个体经济, 微观经济
-microeconomics	9		n. 微观经济学
+microeconomics	8		n. 微观经济学
 microelectrode	10	,maikrәji'lektrәjd	n. 微电极(尤指插入神经细胞或肌肉组织、 用以检测其电脉冲的超小型电极)
 microelectronic	9		[计] 微电子学的
 microelectronics	7	'maikrәji,lek'trɔniks, -,i:lek-	n. 微电子学	[电] 微电子
@@ -5788,9 +5788,9 @@ microfibrillar	10	,maikrəu'faibrilə	a. microfibril的变形
 microfiche	8	'maikrәufi:ʃ	n. 缩微平片	[计] 缩微平片
 microfiches	10	ˈmaikrəufi:ʃiz	n. 单片缩影胶片( microfiche的复数形式 )
 microfilm	7	'maikrәufilm	n. 缩影胶卷	v. 缩微拍摄	[计] 缩微胶片; 缩微胶卷
-microfilmed	10	'maɪkrə(ʊ)fɪlm	n. 缩微胶卷, 微型胶卷；缩微照片；缩微放大照片	vt.,vi. (把…)拍摄在缩微胶卷上；用缩微胶卷拍摄；用缩微法照相
-microfilming	10	'maɪkrəʊfɪlmɪŋ	缩小摄影, 微型胶片录像
-microfilms	10	'maɪkrəʊfɪlmz	n. （拍摄文件等用的）缩微胶卷( microfilm的名词复数 )
+microfilmed	7	'maɪkrə(ʊ)fɪlm	n. 缩微胶卷, 微型胶卷；缩微照片；缩微放大照片	vt.,vi. (把…)拍摄在缩微胶卷上；用缩微胶卷拍摄；用缩微法照相
+microfilming	7	'maɪkrəʊfɪlmɪŋ	缩小摄影, 微型胶片录像
+microfilms	7	'maɪkrəʊfɪlmz	n. （拍摄文件等用的）缩微胶卷( microfilm的名词复数 )
 microflora	9		[医] 微[生]植物区系, 微植物丛
 microfluidic	9		n. 微流体
 microform	9	'maikrәufɒ:m	n. 缩微成像	[计] 缩微印刷品
@@ -5843,7 +5843,7 @@ micronesia	9	.maikrәu'ni:ʒә	n. 密克罗尼西亚
 micronesian	9	,maikrəu'ni:ziən; -ʒən	n. 密克罗尼西亚的语言；密克罗尼西亚的人	a. 密克罗尼西亚语的；密克罗尼西亚人的
 micronization	10	,maikrәjnai'zeiʃən; -ni'z-	n. 微粉化
 micronize	10	'maikrәnaiz	vt. 使微粉化	[医] 微粒化
-microns	10	ˈmaikrɔnz	n. 微米( micron的复数形式 )
+microns	7	ˈmaikrɔnz	n. 微米( micron的复数形式 )	n. 微米	[计] 微米
 micronutrient	8	,maikrәj'nju:triәnt	n. 微量营养素	[机] 微量营养
 microorganism	6	.maikrәu'ɒ:gәnizm	n. 微生物, 微小动植物	[化] 微生物
 micropaedia	10	,maikrәj'pi:diә	n. [亦作M-](《不列颠百科全书》第15版的)简编, 简编百科(共10卷)
@@ -5852,7 +5852,7 @@ microparticle	10	maɪkrəʊ'pɑ:tɪkl	n. 微粒子
 micropayment	9	maikrəu'peimənt	n. 小额付款；微额交易
 micropegmatite	10	maɪk'rəʊpeɡmətɪt	微文象岩
 microphone	4	'maikrәfәun	n. 扩音器, 麦克风	[医] 扩音器, 传声器
-microphones	10	'maɪkrəfəʊnz	n. 扩音器, 麦克风( microphone的复数形式 )
+microphones	4	'maɪkrəfəʊnz	n. 扩音器, 麦克风( microphone的复数形式 )
 microphoning	10	'maɪkrəfəʊn	n. 麦克风，扩音器，话筒，传声器
 microphotograph	10	maikrәj'fәjtә^rɑ:f	n. 缩影照片	[化] 显微照相; 显微照片
 microphotometer	10	,maikrәjfәj'tɔmitә(r)	n. 显微光度计(能高度精确测得亮度), [摄]测微光度计( 一种测量极小样品面积光强的仪器)
@@ -5875,7 +5875,7 @@ microprism	10	'maikrәjprizəm	n. & adj.[摄](照相机聚焦屏上的)微棱镜
 microprobe	9	'maikrәprәjb	[计] 微探针
 microprocess	10	maɪkrəprəʊ'ses	微观过程
 microprocessor	5	.maikrәu'prәusesә	n. 微处理器	[计] 微处理器; 微处理机
-microprocessors	10	maɪkrəprəʊ'sesəz	n. <计>微（信息）处理机( microprocessor的复数形式 )
+microprocessors	5	maɪkrəprəʊ'sesəz	n. <计>微（信息）处理机( microprocessor的复数形式 )
 microprojection	10	,maikrәjprә'dʒekʃən	n. 显微映象,显微投影
 microprojector	10	,maikrәjprә'dʒektә(r)	n. 显微映象器,显微投影器
 micropropagation	10	maɪkrəprɒpə'ɡeɪʃn	n. 微繁殖
@@ -5890,14 +5890,14 @@ microsatellite	10	maɪkrəʊzə'telaɪt	微卫星
 microscale	10	'maikrәjskeil	n. 微小的规模,微尺度	a. 微观大气现象的
 microscaler	10	'maikrəuskeil	n. 微小的规模；微尺度	a. 微观大气现象的
 microscope	5	'maikrәuskәup	n. 显微镜	[化] 显微镜
-microscopes	10	'maɪkrəskəʊps	n. 显微镜( microscope的复数形式 )
+microscopes	5	'maɪkrəskəʊps	n. 显微镜( microscope的复数形式 )
 microscopic	5	maikrә'skɔpik	a. 显微镜的, 用显微镜可见的, 微观的, (非正式)极微小的, 细微的	[计] 微观的
 microscopical	9	,maikrә'skɔpikəl	a. 显微镜的, 用显微镜可见的, 微观的, (非正式)极微小的, 细微的	[医] 显微镜的, 显微镜下的
 microscopically	8		adv. 用显微镜, 通过显微镜
 microscopist	9	mai'krɒskәpist	n. 显微镜技术员	[医] 显微镜工作者
 microscopy	7	mai'krɒskәpi	n. 显微镜使用, 用显微镜检查, 显微镜学	[医] 显微镜检查
 microsecond	8	'maikrәusekәnd	n. 微秒	[计] 微秒
-microseconds	10	ˈmaikrəusekəndz	n. 一百万分之一秒, 微秒( microsecond的复数形式 )
+microseconds	8	ˈmaikrəusekəndz	n. 一百万分之一秒, 微秒( microsecond的复数形式 )
 microsegment	10	'maikrәj,se^mәnt	n. [语]小音段
 microseism	10	'maikrәjsaizəm	n. 微震
 microseismic	10	,maikrəu'saizmik	a. 微震的
@@ -6022,7 +6022,7 @@ microwave mentality	4		n. 微波炉思维
 microwave minute	4		等待微波炉加热时感觉格外漫长的一分钟
 microwave radar	4	ˈmaɪkrəˌweɪv ˈreidə	微波雷达
 microwaveable	9	ˌmaikrəuweivˈeibl	a. 适合于微波炉烧煮的
-microwaved	9	'maɪkrə(ʊ)weɪv	n. 微波
+microwaved	4	'maɪkrə(ʊ)weɪv	n. 微波
 microweather	10	,maikrәu'weðә	小天气
 microweighing	10	,maikrәu'weiiŋ	微量称量
 microweld	10	'maikrәjweld	vt.微型焊接
@@ -6042,7 +6042,7 @@ mictomagnetism	10	,miktә'mæ^nitizәm	混磁性
 micturate	10	'miktjureit	vi. 排尿	[医] 排尿
 micturated	10	ˈmiktjureitid	v. 排尿( micturate的过去式和过去分词 )
 micturates	10	'mɪktjʊreɪt	vi. 排尿
-micturating	10	ˈmiktjureitɪŋ	v. 排尿( micturate的现在分词 )
+micturating	10	ˈmiktjureitɪŋ	v. 排尿( micturate的现在分词 )	vi. 排尿	[医] 排尿
 micturition	10	.miktjuә'riʃәn	n. 频尿, 排尿	[医] 排尿
 miculite	10	'mikjulait	超微鳞片
 mid	4	mid	a. 中间的, 中央的, 中部的	prep. 在...之中
@@ -6139,9 +6139,9 @@ middlebrow	9	'mid(ә)lbraj	a. 只有中等文化素养的, 自以为渊博实则
 middlebrows	10	'mɪd(ə)lbraʊ	n. 知能学识平凡的人；中庸	a. 极普通的；只有中等文化素养的
 middleman	7	'midlmæn	n. 中间人	[法] 调解人, 中间人, 中人
 middlemarch	9		米德尔马契（小说名）
-middlemen	10	'midlmen	n. 中间商；经纪商（middleman的复数）
+middlemen	7	'midlmen	n. 中间商；经纪商（middleman的复数）	n. 中间人	[法] 调解人, 中间人, 中人
 middlemost	10	'midlmәjst	正中的, 最当中的
-middles	10	ˈmidlz	n. 中部, 中间( middle的名词复数 ); 腰部
+middles	1	ˈmidlz	n. 中部, 中间( middle的名词复数 ); 腰部
 middlesbrough	3	'midlzbrә	米德尔斯布勒[英国英格兰东北部港市]( 克利夫兰郡首府)
 middlescent	10	,midə'lesənt	a. 中年的,中年期的	n. 中年人
 middlesex	5	'midlseks	n. 米德尔塞克斯（英国地名）；米都塞克斯大学（Middlesex
@@ -6160,10 +6160,10 @@ midfellow	10	mid'felәu	中间(墙)壁
 midfield	4	'midfi:ld	n. 球场中央部分	a. 中场的
 midfielder	5	'mid.fi:ldә	n. 中场队员
 midge	8	midʒ	n. 蠓, 侏儒	[医] 蠓, 蚋
-midges	10	midʒz	n. 蚊, 侏儒( midge的复数形式 )
+midges	8	midʒz	n. 蚊, 侏儒( midge的复数形式 )	n. 蠓, 侏儒	[医] 蠓, 蚋
 midget	7	'midʒit	n. 侏儒	a. 小型的
 midgetman	10	'midʒitmən	n. 侏儒导弹（美国小型洲际弹道飞弹）
-midgets	10	ˈmɪdʒɪts	n. 侏儒, 小矮人( midget的复数形式 )
+midgets	7	ˈmɪdʒɪts	n. 侏儒, 小矮人( midget的复数形式 )
 midgley	8		n. (Midgley)人名；(英)米奇利
 midgrass	10	'mid^rɑ:s	中高草
 midheaven	10	mɪ'hi:vn	天空中部, 中天, 子午圈
@@ -6175,7 +6175,7 @@ midiron	10	'mid.aiәn	n. 2号铁头球棒
 midiskirt	10	'midisk\\\\:t	n. (长至小腿肚的)中长裙
 midland	3	'midlәnd	n. 中部地方, 内地
 midlander	10	'mɪdlənd	米德兰(美国得克萨斯州西部城市)；米德兰(美国密歇根州中部城市)
-midlands	5		n. 英国中部
+midlands	3		n. 英国中部
 midleg	10	'midleg	n. 腿的中部, 中足	adv. 在腿的中部
 midler	9		n. (Midler)人名；(英)米德勒
 midlife	6	'midlaif	n. 中年
@@ -6196,14 +6196,14 @@ midparent	10	'mid,peәrәnt	中间亲, 双亲中值, 中亲值
 midperpendicular	10	mid,pә:pәn'dikjulә	舯垂线
 midplane	10	'mid,plein	盆腔中段平面
 midpoint	7	'midpɒint	n. 中点, 一半
-midpoints	10	'mɪdpɒɪnt	n. 中点；正中央
+midpoints	7	'mɪdpɒɪnt	n. 中点；正中央
 midpotential	10	,midpә'tenʃәl	等(电)位的
 midrange	8		[经] 适中范围
 midrash	10	'mid,rɑ:ʃ	(从犹太人被巴比伦俘虏奴役起至公元1200年间所作的)犹太法学博士的圣经注释
 midrashic	10	mid'ræʃik	a. midrash的变形
 midrib	10	'midrib	n. 中脉	[医] 中脉(叶)
 midriff	7	'midrif	n. 膈, 上腹部	[医] 膈
-midriffs	10	ˈmidrifs	n. 膈, 中腹部( midriff的复数形式 )
+midriffs	7	ˈmidrifs	n. 膈, 中腹部( midriff的复数形式 )
 midrol	10	'midrɔl	碘甲基苯基吡唑啉酮
 midseason	10	'mid,si:zən	季节中期(指仲春,仲夏,仲秋,仲冬),旺季,忙季
 midsection	7	'midsekʃәn	n. 中央部分, 上腹部	[医] 正中切开
@@ -6211,9 +6211,9 @@ midsemester	10	'midsә'mestә	n. 学期期中, 期中考试
 midsequent	10	'mid'si:kwәnt	中继式
 midship	9	'midʃip	n. 船体中部	a. 船体中部的
 midshipman	8	'midʃipmәn	n. 海军军官候补生, 海军军官学校学生
-midshipmen	10	'mɪdʃɪpmən	n. 海军学校学生；英国海军少尉之侯补军官；见习军官
+midshipmen	8	'mɪdʃɪpmən	n. 海军学校学生；英国海军少尉之侯补军官；见习军官
 midshipmite	10	'midʃipmait	n. <俚>=midshipman
-midships	10	'midʃips	adv. 在船中部
+midships	9	'midʃips	adv. 在船中部
 midsize	10	'midsaiz	a. 中等大小的,中号的,中型的
 midsized	10	'mɪdsaɪzd	a. 中等大小的；中型的；中号的
 midsole	8	'm id,sәul	鞋底夹层
@@ -6249,9 +6249,9 @@ miersite	10	'miә,zait	黄碘银矿
 miesite	10	'mi:sait	褐磷氯铅矿
 mifepristone	8	maɪfprɪs'təʊn	n. 米非司酮（一种堕胎药）
 miff	8	mif	n. 小争执, 愠怒	vt. 使恼怒	vi. 恼羞成怒
-miffed	9	mɪft	n. 稍有点恼火, 有点生气	v. 使恼怒, 恼羞成怒( miff的过去式和过去分词 )
-miffing	10	mifɪŋ	v. 使恼怒, 恼羞成怒( miff的现在分词 )
-miffs	10	mifs	v. 使恼怒, 恼羞成怒( miff的第三人称单数 )
+miffed	8	mɪft	n. 稍有点恼火, 有点生气	v. 使恼怒, 恼羞成怒( miff的过去式和过去分词 )
+miffing	8	mifɪŋ	v. 使恼怒, 恼羞成怒( miff的现在分词 )
+miffs	8	mifs	v. 使恼怒, 恼羞成怒( miff的第三人称单数 )
 miffy	10	'mifi	a. 易生气的, 易发脾气的
 mig	9	mig	n. 米格飞机
 miggle	10	'mi^l	(小孩玩的)玻璃弹子
@@ -6274,22 +6274,22 @@ mignonette	9	.minjә'net	n. 木犀草, 灰绿色, 精制梭结花边
 mignonne	10	'minjɔn, mi:'njɔn	a. (妇女)小巧玲珑的,娇小可爱的
 migod	10	mi'^ɔd	int. <口>天哪!哎呀! (=My God!)
 migraine	6	'mi:^rein, 'mai-	n. 严重的周期性偏头痛	[医] 偏头痛
-migraines	10	ˈmaɪˌgreɪnz	n. <医>偏头痛( migraine的复数形式 )
+migraines	6	ˈmaɪˌgreɪnz	n. <医>偏头痛( migraine的复数形式 )
 migraineur	10	mi:^re'n\\\\:r	偏头痛患者
 migrainoid	10	mi'ɡreinɔid; 'mai-	adj. migraine的变形
 migrancy	10	'mai^rәnsi	移住, 迁移, 移栖
 migrant	4	'maigrәnt	n. 候鸟, 移居者	[法] 移居者
-migrants	10	'maɪɡrənts	n. 移居者( migrant的复数形式 ); 移民; 候鸟; 迁移动物
+migrants	4	'maɪɡrənts	n. 移居者( migrant的复数形式 ); 移民; 候鸟; 迁移动物
 migrarc	10	'mai^rɑ:k	移栖圈
 migrate	4	'maigreit	vi. 移动, 移往, 随季节而移居	[计] 迁移程序
-migrated	10	maiˈɡreitid	v. 迁移, 移往( migrate的过去式和过去分词 )
+migrated	4	maiˈɡreitid	v. 迁移, 移往( migrate的过去式和过去分词 )
 migrater	10	maɪ'greɪt; 'maɪgreɪt	vt. 迁移；移居(尤指移居外国)：；(候鸟等)迁徙，移栖；(鱼类)回游：
-migrates	10	maiˈɡreits	v. 迁移, 移往( migrate的第三人称单数 )
+migrates	4	maiˈɡreits	v. 迁移, 移往( migrate的第三人称单数 )
 migratetic	10	,mai^rә'tetik	静电印刷的或与其有关的
-migrating	8		v. 迁徙；迁移；移居（migrate的ing形式）
+migrating	4		v. 迁徙；迁移；移居（migrate的ing形式）
 migration	4	mai'greiʃәn	n. 移民, 移往, 移动	[计] 迁移
 migration route	4	maɪˈgreɪʃən ru:t	回游路线
-migrations	10	maɪˈgreɪʃənz	n. 迁移, 移居( migration的复数形式 )
+migrations	4	maɪˈgreɪʃənz	n. 迁移, 移居( migration的复数形式 )
 migrator	10	mai'greitә	n. 候鸟, 移居者
 migratory	6	'maigrәtәri	a. 迁移的, 流浪的
 migronaut	10	'mai^rәnɔ:t	n. 无国籍游民,(因战争、饥荒、政治等原因) 被迫流落异国者
@@ -6305,7 +6305,7 @@ mikamycin	10	,mikә'maisin	蜜柑霉素
 mikanecine	10	mikә'nesi:n	阔叶千里光裂碱
 mikanoidine	10	'mikә,nɔidain	米甘草千里光碱
 mike	3	maik	vi. 偷懒, 游手好闲	n. 休息, 游手好闲, 扩音器, 话筒
-mikes	10	maɪks	n. (=microphone)<口>话筒, 送话器, 微音器( mike的复数形式 )
+mikes	3	maɪks	n. (=microphone)<口>话筒, 送话器, 微音器( mike的复数形式 )
 mikester	10	'maikstә	广播员
 mikey	9		n. 米奇（姓氏名）
 mikhail	5		米哈伊尔（人名）
@@ -6334,29 +6334,29 @@ mild-mannered	10	maild ˈmænəd	a. 温和的, 温柔的
 milden	10	maildn	v. (使)变温和
 mildew	7	'mildju:	n. 霉	vi. 发霉, 生霉	vt. 使发霉
 mildewcide	10	'mildu:said	防霉剂
-mildewed	9		a. 发了霉的, 陈腐的, 长了霉花的
-mildewing	10	ˈmɪlˌdu:ɪŋ	v. （使）发霉, （使）长霉( mildew的现在分词 )
+mildewed	7		a. 发了霉的, 陈腐的, 长了霉花的
+mildewing	7	ˈmɪlˌdu:ɪŋ	v. （使）发霉, （使）长霉( mildew的现在分词 )
 mildewproof	10	'mildju:'pru:f	a. 防霉的
-mildews	10	ˈmɪlˌdu:z	v. （使）发霉, （使）长霉( mildew的第三人称单数 )
+mildews	7	ˈmɪlˌdu:z	v. （使）发霉, （使）长霉( mildew的第三人称单数 )
 mildewy	9	'mildju:i	a. 发霉的
 mildly	5	'maildli	adv. 柔和地, 和善地, 适度地
 mildness	8	'maildnis	n. 温和, 温暖
 mildred	5	'mildrid	n. 米尔德里德（女子名, 意为温柔、和善的）
 mile	1	mail	n. 英里, 很大距离	[机] 英里, 哩
 mileage	5	'mailidʒ	n. 英里数	[经] 运费(按英里计算的)
-mileages	10	ˈmailidʒz	n. 里数( mileage的复数形式 ); 好处; 运费; 使用次数
+mileages	5	ˈmailidʒz	n. 里数( mileage的复数形式 ); 好处; 运费; 使用次数
 milemeter	10	'mailmi:tә(r)	n. 里程计
 mileometer	10	maili'ɔmitә	n. 计程表
 milepost	8	'mailpәust	n. 里程标志, 里程碑
-mileposts	10	'maɪlpəʊst	n. 里程碑；里程标志
+mileposts	8	'maɪlpəʊst	n. 里程碑；里程标志
 miler	9	'mailә	n. 一英里跑运动员
-miles	4		n. 英里（1英里约合1609米, mile的复数形式）
+miles	1		n. 英里（1英里约合1609米, mile的复数形式）
 miles davis	4		迈尔斯·戴维斯（人名）
 miles per gallon	4		每加仑汽油能行驶的英里数
-miles per hour	4		每小时...英里, 哩/时
+miles per hour	1		每小时...英里, 哩/时
 milesimo	10	mi'leisimәj	n. 米莱西莫(智利旧辅币名)
 milestone	5	'mailstәun	n. 里程碑, 里程石, 里程标
-milestones	10	ˈmaɪlˌstəʊnz	n. 重要事件( milestone的复数形式 ); 重要阶段; 转折点; 里程碑
+milestones	5	ˈmaɪlˌstəʊnz	n. 重要事件( milestone的复数形式 ); 重要阶段; 转折点; 里程碑
 milfoil	9	'milfɒil	n. 蓍属植物, 狐尾藻属植物	[医] 洋蓍草
 milford	7	'milfәd	米尔福德(姓氏, 男子名)
 milia	10	'miliә	milium的复数
@@ -6366,7 +6366,7 @@ miliband	8		n. (Miliband)人名；(英)米利班德
 milibis	10	'milibis	(=glycobiarsol)米利比斯, 甘铋胂
 milic	10	'mɪlɪk	毫米波图像带宽集成电路
 milieu	6	'mi:ljә:	n. 周围, 社会环境, 环境, 表达的手法	[医] 环境
-milieus	10	mi:ˈljɜ:z	n. <法>（周围）环境( milieu的复数形式 )
+milieus	6	mi:ˈljɜ:z	n. <法>（周围）环境( milieu的复数形式 )
 milieux	9	mi'ljɝ	n. <法>（周围）环境( milieu的名词复数 )
 miliolid	10	'miliәulid	粟孔虫
 miliolite	10	'miliәu,lait	风成细粒夹岩
@@ -6374,7 +6374,7 @@ militance	10	ˊmilitәns	n. 交战状态;好战好斗者
 militancy	7	'militәnsi	n. 战斗性
 militant	5	'militәnt	a. 好战的
 militantly	8	'militəntli	激进地, 好斗地
-militants	10	ˈmilitənts	n. 激进分子, 好斗分子( militant的复数形式 )
+militants	5	ˈmilitənts	n. 激进分子, 好斗分子( militant的复数形式 )
 militaria	10	,mili'teәriә	[复] n.[总称](具有历史意义的)军用物品(如枪支、 勋章、制服等)
 militaries	10	ˈmilitəriz	n. 军人，军队，武装力量( military的名词复数 )
 militarily	6	'militərili; ,mili'teәrili	adv. 在军事上
@@ -6385,8 +6385,8 @@ militaristic	7	.militә'ristik	a. 军国主义的
 militarization	8	.militәrai'zeiʃәn	n. 军事化, 军国主义化
 militarize	8	'militәraiz	vt. 使军事化, 使军国化, 鼓吹军国主义
 militarized	8	ˈmilitəraizd	v. 军事化( militarize的过去式和过去分词 )
-militarizes	10	ˈmilitəraiziz	v. 军事化( militarize的第三人称单数 )
-militarizing	10	ˈmilitəraizɪŋ	v. 军事化( militarize的现在分词 )
+militarizes	8	ˈmilitəraiziz	v. 军事化( militarize的第三人称单数 )
+militarizing	8	ˈmilitəraizɪŋ	v. 军事化( militarize的现在分词 )
 military	1	'militәri	n. 军队	a. 军事的, 军人的, 适于战争的
 military academy	4		陆军军官学校, 军事学院
 military advisory group	4		军事顾问团
@@ -6408,7 +6408,7 @@ military police	1		宪兵队	[法] 军事警察, 宪兵
 military policeman	3	ˈmilitəri pəˈli:smən	n. 宪兵
 military press	1	ˈmilitəri pres	硬推
 military rank	3	ˈmilitəri ræŋk	军衔，军阶
-military rating	2		un. 军用型参数；战斗功率额定值
+military rating	1		un. 军用型参数；战斗功率额定值
 military reservation	3		军事禁区
 military review	2		阅兵式
 military science	1	ˈmilitəri ˈsaiəns	n. 兵法, 军事学
@@ -6419,13 +6419,13 @@ military training	1	ˈmilitəri ˈtreiniŋ	军事训练
 military uniform	3	ˈmilitəri ˈju:nifɔ:m	军装；军服
 military vehicle	2	ˈmilitəri ˈvi:ɪkl	军用车辆; 军车
 militate	7	'militeit	vi. 产生作用(或影响)
-militated	10	ˈmiliteitid	v. 产生作用或影响( militate的过去式和过去分词 )
-militates	10	ˈmiliteits	v. 产生作用或影响( militate的第三人称单数 )
-militating	10	ˈmiliteitɪŋ	v. 产生作用或影响( militate的现在分词 )
+militated	7	ˈmiliteitid	v. 产生作用或影响( militate的过去式和过去分词 )
+militates	7	ˈmiliteits	v. 产生作用或影响( militate的第三人称单数 )
+militating	7	ˈmiliteitɪŋ	v. 产生作用或影响( militate的现在分词 )
 militia	4	mi'liʃә	n. 义勇军, 民兵组织, 国民军
 militiaman	7	mi'liʃәmәn	n. 国民兵, 民兵
-militiamen	10	mɪ'lɪʃəmən	n. 民兵；民兵组织
-militias	10	məˈlɪʃəz	n. 民兵组织, 民兵( militia的复数形式 )
+militiamen	7	mɪ'lɪʃəmən	n. 民兵；民兵组织
+militias	4	məˈlɪʃəz	n. 民兵组织, 民兵( militia的复数形式 )
 milk	2	milk	n. 奶, 乳状物	vt. 挤乳, 榨取	vi. 产乳
 milk and honey	3		丰饶,繁荣
 milk bar	2		牛奶供应部
@@ -6452,21 +6452,21 @@ milk-sop	10	'mɪlksɒp	n. 懦弱的人
 milk-walk	10	'milkwɔ:k	n. 送奶路线
 milk-white	10	'milkhwait	a. 乳白色的
 milkability	10	,milkә'biliti	产奶量
-milked	10	milkt	v. 产奶, 挤奶( milk的过去式和过去分词 ); 榨取, 勒索
+milked	2	milkt	v. 产奶, 挤奶( milk的过去式和过去分词 ); 榨取, 勒索
 milken	8		米尔肯（人名）
 milker	9	'milkә	n. 挤奶人, 挤奶器, 乳牛
 milkglass	10	,milk'^lɑ:s	乳白玻璃
 milkier	10	ˈmɪlki:ə	a. 牛奶的, 像牛奶的, 掺奶的( milky的比较级 )
 milkiness	10	'milkinis	n. 乳状, 乳白色, 奶的
-milking	6	'milkiŋ	n. 挤奶, 一次的挤奶量	[化] 挤奶
+milking	2	'milkiŋ	n. 挤奶, 一次的挤奶量	[化] 挤奶
 milkmaid	8	'milkmeid	n. 挤奶妇, 在牛奶场工作的女工
-milkmaids	10	ˈmilkmeidz	n. 挤奶的妇女, 在酪农场工作的女性( milkmaid的复数形式 )
+milkmaids	8	ˈmilkmeidz	n. 挤奶的妇女, 在酪农场工作的女性( milkmaid的复数形式 )
 milkman	6	'milkmәn	n. 牛奶商, 送奶工, 挤奶的男人
 milkness	10	'milknis	牛奶的产量
 milko	10	'milkәj	n. 售奶工人, 送奶工人
-milks	10	milks	v. 产奶, 挤奶( milk的第三人称单数 ); 榨取, 勒索
+milks	2	milks	v. 产奶, 挤奶( milk的第三人称单数 ); 榨取, 勒索
 milkshake	8		n. 奶昔
-milkshakes	10	ˈmɪlkʃeɪks	n. 奶昔（将牛奶或冰淇淋, 以及水果或巧克力味的香料混合或搅拌至起泡的饮料）( milkshake的复数形式 )
+milkshakes	8	ˈmɪlkʃeɪks	n. 奶昔（将牛奶或冰淇淋, 以及水果或巧克力味的香料混合或搅拌至起泡的饮料）( milkshake的复数形式 )
 milksop	10	'milksɒp	n. 懦弱的人
 milktoast	10	'milktәjst	n. 胆小者, 意志薄弱的人
 milkweed	8	'milkwi:d	n. 马利筋	[医] 马利筋属植物
@@ -6494,7 +6494,7 @@ millcourse	10	'milkɔ:s	磨槽
 milldam	10	'mildæm	n. 磨坊水坝
 mille	9	mil	n. 千（主要用于per mille 中）
 mille-feuille	10	'mɪlfɜ:'ɪ	n. <法>夹心千层糕
-milled	8	mild	碾碎的, 碾磨过的, 粉碎的, 铣过的
+milled	3	mild	碾碎的, 碾磨过的, 粉碎的, 铣过的
 millefleur	10	mi:lˈflɜ:, -ˈflʊə	a. （挂毯图案的）万花斑驳的
 millefleurs	10	,mi:l'flә:	(挂毯图案的)万花斑驳的
 millenarian	9	.mili'nєәriәn	a. 千禧年的, 一千年的	n. 千禧年信徒
@@ -6506,14 +6506,14 @@ millennial	7	mi'leniәl	a. 一千年的, 千福年的
 millennialism	9	mi'leniəlizəm	千禧年说；千禧年信奉者
 millennialist	10	mi'leniәlist	n. (基督教神学用语) 相信基督将复活并为王一千年的人,千禧年(或千年王国)的信徒
 millennium	4	mi'leniәm	n. 千禧年, 一千年
-millenniums	10	mɪ'lenɪəmz	n. 一千年( millennium的复数形式 ); 千年期; 千禧年; 全人类未来的幸福时代
+millenniums	4	mɪ'lenɪəmz	n. 一千年( millennium的复数形式 ); 千年期; 千禧年; 全人类未来的幸福时代
 milleped	10	'mɪlɪpt	千足虫
 millepede	10	'milipi:d	n. 倍足(亚)纲节肢动物
 millepore	10	'milipɒ:	n. 千孔虫
 milleporite	10	'milә,pɔrait	化石多孔螅
 miller	3	'milә	n. 厂主, 蛾	[机] 铣床
 millerite	10	'milәrait	n. 针硫镍矿	[化] 针镍矿
-millers	10	ˈmɪləz	n. （尤指面粉厂的）厂主( miller的复数形式 ); 磨房主; 碾磨工; 铣工
+millers	3	ˈmɪləz	n. （尤指面粉厂的）厂主( miller的复数形式 ); 磨房主; 碾磨工; 铣工
 millesimal	10	mi'lesimәl	a. 千分之一的, 千分之一组成的	n. 千分之一
 millet	7	'milit	n. 稷, 粟, 黍	[医] 小米
 milletgrass	10	'milit'^rɑ:s	粟草
@@ -6547,35 +6547,35 @@ milligoat	10	'mili,^әut	对方向不灵敏的辐射探测器
 milligram	8	'miligræm	n. 毫克	[电] 毫克
 milligrame	10	ˊmiligræm	n. 毫克
 milligramme	10	'miligræm	n. 毫克	[机] 公厘
-milligrams	10	ˈmɪlɪˌgræmz	n. 毫克（千分之一克）( milligram的复数形式 )
+milligrams	8	ˈmɪlɪˌgræmz	n. 毫克（千分之一克）( milligram的复数形式 )
 milligray	10	'milli^rei	毫戈瑞
 millijoule	10	'milidʒul	毫焦耳(能量、热量、功的绝对实用单位)
 millilambda	10	'mili'læmdә	毫微升
 milliliter	8	'milili:tә	n. 毫升	[医] 毫升
 millilitre	9	'milili:tә	n. 毫升
-millilitres	10	ˈmɪləˌli:təz	n. 千分之一升, 毫升(0。002品脱)( millilitre的复数形式 )
+millilitres	9	ˈmɪləˌli:təz	n. 千分之一升, 毫升(0。002品脱)( millilitre的复数形式 )
 millilux	10	'mililʌks	毫勒(克斯)(照度单位)
 millime	10	'mili:m, -im	n. 米利姆(突尼斯辅币名)
 millimeter	6	'milimi:tә	n. 毫米	[医] 毫米
 millimeters	10	ˈmilimi:təz	n. 毫米( millimeter的复数形式 )
 millimetre	5	'milimi:tә	n. 毫米	[机] 公厘
-millimetres	10	ˈmili-ˌmi:təz	n. 毫米( millimetre的复数形式 )
+millimetres	5	ˈmili-ˌmi:təz	n. 毫米( millimetre的复数形式 )	n. 毫米	[机] 公厘
 millimicra	10	'mili,maikrә	millimicron的复数
 millimicrofarad	10	'milimaikrә'færәd	毫微法拉
 millimicron	10	'milimaikrɒn	n. 毫微米	[医] 毫微米
 millimicrosecond	10	'mili,maikrәu'sekәnd	n. 毫微秒	[计] 纳秒, 毫微秒
 milline	10	'mil'lain	百万行(广告的计算单位)
 milliner	8	'milinә	n. 女帽制造商
-milliners	10	ˈmilinəz	n. 女帽制造及贩卖商( milliner的复数形式 )
+milliners	8	ˈmilinəz	n. 女帽制造及贩卖商( milliner的复数形式 )
 millinery	9	'milinәri	n. 女帽, 妇女的头饰
-milling	6	'miliŋ	n. 磨, 制粉, 轧齿边	[化] 混炼
+milling	3	'miliŋ	n. 磨, 制粉, 轧齿边	[化] 混炼
 millington	9		n. (Millington)人名；(英、西)米林顿
 millinile	10	'milinail	毫反应性单位
 millioersted	10	'mili'әusted	毫奥(斯特)
 milliohmmeter	10	'mili'әumitә	毫欧计[表]
 million	1	'miljәn	n. 百万, 无数	num. 百万
 millionaire	4	.miljә'nєә	n. 百万富翁, 大富豪	[经] 大资本家, 巨富, 百万富翁
-millionaires	10	ˌmiljəˈnɛəz	n. 百万富翁( millionaire的复数形式 ); 大富翁; 大财主; 有钱人
+millionaires	4	ˌmiljəˈnɛəz	n. 百万富翁( millionaire的复数形式 ); 大富翁; 大财主; 有钱人
 millionairess	9	,miljә'neәris	n. 女百万富翁
 millioned	10	'mɪljən	n. 百万；(人或物的)百万个；百万元(或镑、法郎等)	a. 百万；百万个；无数的；许多的
 millionette	10	,miljә'net	小百万富翁, 小富豪
@@ -6583,18 +6583,18 @@ millionfold	10	'miljәnfәuld	a. 百万倍的	adv. 百万倍地
 millionnaire	10	,miljә'neә(r)	n. 百万富翁, 大富豪
 millionnairess	10	,miljә'neәris	n. 女百万富翁,百万富翁的妻子
 millionth	7	'miljәnθ	a. 第一百万的, 百万分之一的	n. 第一百万, 百万分之一
-millionths	10	ˈmiljənθs	n. 第一百万, 百万分之一( millionth的复数形式 )
+millionths	7	ˈmiljənθs	n. 第一百万, 百万分之一( millionth的复数形式 )
 milliosmolarity	10	,mili' ɔzmә'læriti	毫渗量
 milliped	10	'mɪlɪpt	千足虫
 millipede	8	'milәpid	n. 千足虫	[医] 千足虫
-millipedes	10	mɪ'lɪpi:dz	n. 马陆, 千足虫( millipede的复数形式 )
+millipedes	8	mɪ'lɪpi:dz	n. 马陆, 千足虫( millipede的复数形式 )
 milliphot	10	'milifɔt	毫辐透(照度单位)
 millipoise	10	'milipɔiz	毫泊(粘度单位)
 milliroentgen	10	'mili.rɒntgәn	n. 毫伦琴
 millirutherford	10	mili'ruθәfɔ:d	毫卢(瑟福)(放射性单位)
 milliscope	10	'miliskәup	温度遥测器(当加热钢材达到预定温度时, 发出达到温度的信号)
 millisecond	7	'mili,sekәnd	n. 毫秒	[计] 毫秒
-milliseconds	10	ˈmiliˌsekəndz	n. 毫秒( millisecond的复数形式 )
+milliseconds	7	ˈmiliˌsekəndz	n. 毫秒( millisecond的复数形式 )
 millisievert	10	'milisevә:t	(mSv)毫西弗特
 millitorr	10	'militɔ:	毫托, 微米汞柱
 millivolt	9	'mili,vәult	n. 毫伏, 毫伏特	[计] 毫伏
@@ -6602,10 +6602,10 @@ milliwatt	10	'miliwɔt	n. 毫瓦, 毫瓦特	[计] 毫瓦
 millman	10	'milmәn	炼胶工
 millpond	9	'milpɒnd	n. 用水池, 水车用贮水池
 millrace	10	'milreis	n. 水车用的水流, (磨坊)引水槽
-mills	4		n. 米尔斯（人名）
+mills	3		n. 米尔斯（人名）
 millscale	10	'milskeil	轧制铁鳞(热轧钢锭表面的氧化皮)
 millstone	7	'milstәun	n. 磨石, 磨难, 重担
-millstones	10	ˈmilstəunz	n. 磨( millstone的复数形式 ); 磨石; 粉碎器; 重担
+millstones	7	ˈmilstəunz	n. 磨( millstone的复数形式 ); 磨石; 粉碎器; 重担
 millstream	10	'milstri:m	n. 水车用水流
 milltailings	10	'mil,teiliŋz	工场废渣, 尾矿, 尾砂
 millwall	6		n. 米尔沃尔足球俱乐部
@@ -6621,7 +6621,7 @@ milner	8	'milnә	米尔纳(姓氏)
 milo	9	'mailәj, 'mi:lɔ:	n. [植]蜀黍；麦洛（公元前6世纪的希腊摔跤能手）
 milometer	10	mai'lɔmitә(r)	n. 计程表
 milord	8	mi'lɒ:d	n. 老爷
-milords	10	mɪ'lɔːd	n. 老爷；英国绅士	n. (Milord)人名；(法)米洛尔
+milords	8	mɪ'lɔːd	n. 老爷；英国绅士	n. (Milord)人名；(法)米洛尔
 milorganite	10	mil'ɔ:^әnait	活性淤泥肥料
 milos	10	'maɪlɒs	n. 买罗高梁，西非高梁白[黄]穗芦粟( milo的名词复数 )
 miloschite	10	'milәʃait	蓝高岭石, 铬铝英石
@@ -6647,14 +6647,14 @@ mim	10	mim	a. 假正经的, 假装羞怯的
 mim-mem	10	'mim'mem	n. 模忆法的(指通过不断模仿加强记忆的方法的)
 mimbar	10	'mimbɑ:(r)	n. 敏拜尔,敏拜楼(指清真寺殿内的宣教台,形如楼梯)
 mime	6	maim	n. 哑剧, 小丑, 滑稽戏	v. 摸拟表演	[计] 多用途互连网邮件扩展
-mimed	10	'maɪmd	v. 指手画脚地表演, 用哑剧的形式表演( mime的过去式和过去分词 )
+mimed	6	'maɪmd	v. 指手画脚地表演, 用哑剧的形式表演( mime的过去式和过去分词 )
 mimella	10	mi'melә	拟态贝
 mimeo	10	'mimiә	n. & vt.<口>=mimeograph
 mimeograph	9	'mimiәgrɑ:f	n. 油印机	v. 油印
 mimeographed	8	ˈmɪmi:əˌgræft	v. 用誊写版印刷机印刷, 油印( mimeograph的过去式和过去分词 )
-mimeographing	10	ˈmɪmi:əˌgræfɪŋ	v. 用誊写版印刷机印刷, 油印( mimeograph的现在分词 )
-mimeographs	10	ˈmɪmi:əˌgræfs	n. 蜡纸油印机( mimeograph的名词复数 ); 誊写版印刷机; 蜡纸油印件; 誊写版印刷品
-mimes	10	maɪmz	n. 指手画脚( mime的名词复数 ); 做手势; 哑剧; 哑剧演员	v. 指手画脚地表演, 用哑剧的形式表演( mime的第三人称单数 )
+mimeographing	9	ˈmɪmi:əˌgræfɪŋ	v. 用誊写版印刷机印刷, 油印( mimeograph的现在分词 )
+mimeographs	9	ˈmɪmi:əˌgræfs	n. 蜡纸油印机( mimeograph的名词复数 ); 誊写版印刷机; 蜡纸油印件; 誊写版印刷品
+mimes	6	maɪmz	n. 指手画脚( mime的名词复数 ); 做手势; 哑剧; 哑剧演员	v. 指手画脚地表演, 用哑剧的形式表演( mime的第三人称单数 )
 mimesis	8	mai'mi:sis	n. 模仿, 拟态	[医] 拟态(生物), 模仿, 模拟, 疾病模仿
 mimesite	10	'mimisait	粒玄岩
 mimetic	7	mi'metik, mai-	a. 模仿的, 摹拟的, 好模仿的, 类似的	[计] 模拟的, 模仿的
@@ -6668,13 +6668,13 @@ mimicked	@mimic
 mimicker	10	'mimikә	n. 模仿者
 mimicking	@mimic
 mimicry	7	'mimikri	n. 模仿	[医] 拟态(生物), 模仿, 模拟
-mimics	10	ˈmɪmɪks	n. 模仿名人言行的娱乐演员, 滑稽剧演员( mimic的名词复数 ); 善于模仿的人或物	v. （尤指为了逗乐而）模仿( mimic的第三人称单数 ); 酷似
-miming	10	maɪmɪŋ	v. 指手画脚地表演, 用哑剧的形式表演( mime的现在分词 )
+mimics	4	ˈmɪmɪks	n. 模仿名人言行的娱乐演员, 滑稽剧演员( mimic的名词复数 ); 善于模仿的人或物	v. （尤指为了逗乐而）模仿( mimic的第三人称单数 ); 酷似
+miming	6	maɪmɪŋ	v. 指手画脚地表演, 用哑剧的形式表演( mime的现在分词 )
 mimiteller	10	'mimi,telә	小型出纳机
 mimmation	10	mi'meiʃәn	M音滥用
 mimophyre	10	mi'mɔfaiә	长斑角质岩
 mimosa	8	mi'mәusә	n. 含羞草	[医] 含羞草属
-mimosas	10	miˈməuzəz	n. 含羞草( mimosa的复数形式 )
+mimosas	8	miˈməuzəz	n. 含羞草( mimosa的复数形式 )	n. 含羞草	[医] 含羞草属
 mimose	10	mi'mәus	含羞草
 mimosine	10	mi'mɔsain	含羞草素, 含羞草氨酸, 含羞草碱
 mimotype	10	'mimә,taip	模拟型
@@ -6688,7 +6688,7 @@ minae	10	mɪ'ni:	n. mina的变形
 minaline	10	'minә,li:n	吡咯甲酸
 minar	10	mi'nɑ:	n. (尤指印度的)塔
 minaret	7	.minә'ret	n. 光塔
-minarets	10	ˌmɪnəˈrets	n. （清真寺旁由报告祈祷时刻的人使用的）光塔( minaret的复数形式 )
+minarets	7	ˌmɪnəˈrets	n. （清真寺旁由报告祈祷时刻的人使用的）光塔( minaret的复数形式 )
 minasragrite	10	,mi:nɑ:s'rɑ:,^rait	钒矾
 minatorially	10	,minə'tɔ:riəli	adv. minatory的变形
 minatorily	10	'minətərili	adv. minatory的变形
@@ -6700,16 +6700,16 @@ minced	5	mɪnst	v. 切碎( mince的过去式和过去分词 ); 剁碎; 绞碎; �
 mincemeat	8	'mins,mi:t	n. 剁碎的肉, 肉馅, 百果馅
 mincement	10	ˊminsmәnt	n. 剁碎,矫揉造作,扭扭捏捏;吞吞吐吐
 mincer	9	'minsә	n. 碎肉器	[医] 绞碎器
-mincers	10	ˈmɪnsəz	n. 切碎机, 绞肉机( mincer的复数形式 )
-minces	10	mɪnsiz	v. 切碎( mince的第三人称单数 ); 剁碎; 绞碎; 用绞肉机绞（食物, 尤指肉）
+mincers	9	ˈmɪnsəz	n. 切碎机, 绞肉机( mincer的复数形式 )
+minces	5	mɪnsiz	v. 切碎( mince的第三人称单数 ); 剁碎; 绞碎; 用绞肉机绞（食物, 尤指肉）
 minch	8		[人名] 明奇
-mincing	8	'minsiŋ	a. 矫饰的, 装腔作势的, 装模作样的, 切碎的
+mincing	5	'minsiŋ	a. 矫饰的, 装腔作势的, 装模作样的, 切碎的
 mind	1	maind	n. 思想, 愿望, 智力, 记忆, 心理, 情绪, 理智, 主意, 心意	vi. 介意, 注意, 留心	vt. 注意, 留意, 专心于, 照看, 介意
 mind game	1		（尤指为了压倒对方而展开的）心理游戏, 心理战术
 mind out	1		注意,当心
 mind over bladder	4		靠意志力压住尿意
 mind reader	2	maind ˈri:də	n. 测心术者, 能测人心思者
-mind reading	2	maind ˈri:diŋ	n. 测心术, 心灵感应
+mind reading	1	maind ˈri:diŋ	n. 测心术, 心灵感应
 mind set	1	'maɪn(d)set	n. 心态；倾向；习惯；精神状态
 mind stuff	1		精神素材
 mind the store	1		看铺子,值班
@@ -6723,10 +6723,10 @@ mind-expanding	10	'maɪndɪksp'ændɪŋ	a. 使感觉强烈的（药）
 mind-healer	10	'maɪndh'i:lər	唯心理治疗者
 mindanao	9	,mindɑ:'nau	棉兰老岛[菲律宾东南部](或译民大那峨岛)
 mindblower	10	'maɪnd'bləʊə	n. [俚语]；致幻药, 迷幻药, 幻觉剂, 引起幻觉的毒品
-minded	7	'maindid	a. 有意的, 有心的, 具有意志的
+minded	1	'maindid	a. 有意的, 有心的, 具有意志的
 mindedness	9	'maɪndɪdnɪs	n. 心思; 思想
 minder	6	'maindә	n. 看守者, 照顾者
-minders	10	ˈmaindəz	n. 看守者, 照顾者( minder的复数形式 )
+minders	6	ˈmaindəz	n. 看守者, 照顾者( minder的复数形式 )
 mindexpander	10	'maindik,spændә(r)	n. 致幻(觉)药
 mindfuck	10	maɪnd'fʌk	n. <俚>高度兴奋状态
 mindful	5	'maidful	a. 深切注意的, 留神的, 留心的
@@ -6747,16 +6747,16 @@ mine run	2		na. 原矿
 mine-detector	10	main dɪˈtektə	金属挥测器
 mine-worker	10	'maɪnwɜːkə	n. 矿工
 mineable	10	'mainәbl	a. 可开采的
-mined	8		n. 开采
+mined	2		n. 开采
 minefield	6		n. 布雷区, 布雷水域, 布雷场
-minefields	10	ˈmaɪnˌfi:ldz	n. 布雷区, 充满隐伏危险的事物( minefield的复数形式 )
+minefields	6	ˈmaɪnˌfi:ldz	n. 布雷区, 充满隐伏危险的事物( minefield的复数形式 )
 minehunter	10	ˈmaɪnhʌntə(r)	[船]猎雷舰艇
 minelayer	10	'mainleiә	n. 布雷舰
 minelite	10	'mainlait	采矿炸药
 miner	3	'mainә	n. 矿工, 开矿机, 坑道工兵	[经] 矿工
 mineragraphy	10	,minә'ræ^rәfi	n. 矿相学
 mineral	3	'minәrәl	n. 矿物, 无机物, 苏打水	a. 矿物的, 似矿物的
-mineral dressing	4	ˈminərəl ˈdresiŋ	选矿，富集
+mineral dressing	3	ˈminərəl ˈdresiŋ	选矿，富集
 mineral extraction	5	ˈminərəl ɪkˈstrækʃən	采矿
 mineral kingdom	3	ˈminərəl ˈkiŋdəm	n. 矿物界
 mineral salt	3		天然盐；无机盐；矿物盐
@@ -6770,13 +6770,13 @@ mineralizer	10	mɪnərə'laɪzər	矿化剂
 mineralizes	10	ˈminərəlaiziz	v. 使矿物化, 使含无机化合物, 采集矿物( mineralize的第三人称单数 )
 mineralizing	10	'minәrә,laiziŋ	矿化
 mineralogical	9	.minәrә'lɒdʒikl	a. 矿物学的
-mineralogies	10	mɪnə'rælədʒɪ	n. 矿物学；矿物学书籍
+mineralogies	8	mɪnə'rælədʒɪ	n. 矿物学；矿物学书籍
 mineralogist	10	.minә'rælәdʒist	n. 矿物学者
 mineralogy	8	.minә'rælәdʒi	n. 矿物学	[化] 矿物学
 mineraloid	10	'minәrәlɒid	n. 准矿物
 minerocoenology	10	,minәrәsi'nɔlәdʒi	矿物共生学
 minerogenesis	10	'maɪnrəʊdʒi:nəsɪs	成矿作用
-miners	10	ˈmaɪnəz	n. 矿工( miner的复数形式 )
+miners	3	ˈmaɪnəz	n. 矿工( miner的复数形式 )	n. 矿工, 开矿机, 坑道工兵	[经] 矿工
 minerslettuce	10	,mainә'sletәs	穿叶春美草
 minerva	8	mi'nә:vә	n. 密涅瓦(司智慧及工艺之神)
 minervite	10	'minә,vait	磷钾铝石
@@ -6785,12 +6785,12 @@ mineshaft	9		井筒；竖井
 minesite	10	'mainsait	敏勒炸药, 敏勒特
 minestrone	8	,mi:nei'strәunei	n. (加蔬菜,大麦,通心粉等煮成的)蔬菜通心粉汤
 minesweeper	9	'main,swi:pә	n. 扫雷舰	[计] 扫雷
-minesweepers	10	ˈmaɪnˌswi:pəz	n. 扫雷舰( minesweeper的复数形式 )
+minesweepers	9	ˈmaɪnˌswi:pəz	n. 扫雷舰( minesweeper的复数形式 )
 minetic	10	mi'netik	拟晶
 minette	10	mi'net	鲕褐铁矿, 云煌岩
 minever	10	'minivә	n. (=miniver)白鼬皮,[动]白鼬
 mineworker	7	'mainwә:kә	n. 矿工
-mineworkers	8	'maɪnwɜːkə	n. = miner
+mineworkers	7	'maɪnwɜːkə	n. = miner
 ming	8	miŋ	n. 明朝
 minge	10	mɪndʒ	软煤
 mingei	10	miŋ'^ei,i:	<日> n.& adj.[亦作M-] (日本)民间艺术(的), (日本) 传统地方手工艺(的)[日文汉字：民芸]
@@ -6798,10 +6798,10 @@ mingily	10	'mindʒili	adv. 吝啬地,小气地
 mingin	10	'mindʒin	明京(尿中的一种含氮物质)
 mingle	5	'miŋgl	v. (使)混合
 mingle-mangle	10	'miŋ^l'mæŋ^l	n. 杂乱之混合物
-mingled	8	ˈmiŋɡld	v. 混合, 混入( mingle的过去式和过去分词 ); 混进, 与…交往[联系]
+mingled	5	ˈmiŋɡld	v. 混合, 混入( mingle的过去式和过去分词 ); 混进, 与…交往[联系]
 mingler	10	'miŋ^lә	糖膏加热混和机
-mingles	10	ˈmiŋɡlz	v. 混合, 混入( mingle的第三人称单数 ); 混进, 与…交往[联系]
-mingling	8	'miŋɡliŋ	v. 混合, 混入( mingle的现在分词 ); 混进, 与…交往[联系]
+mingles	5	ˈmiŋɡlz	v. 混合, 混入( mingle的第三人称单数 ); 混进, 与…交往[联系]
+mingling	5	'miŋɡliŋ	v. 混合, 混入( mingle的现在分词 ); 混进, 与…交往[联系]
 mingrelian	10	miŋ'ɡri:liən	n. (高加索库塔伊西地区的)明格里利亚人；明格里利亚语	a. 明格里利亚人的；明格里利亚语的
 minguetite	10	'min^ә,tait	黑铁绿泥石
 minguzzite	10	'min^ә,zait	草酸钾铁石
@@ -6825,15 +6825,15 @@ miniature	4	'miniәtʃә	n. 缩图, 小画像	a. 小规模的, 纤小的
 miniature edition	4		袖珍本,微型版
 miniature golf	4	ˈminiətʃə ɡɔlf	小小高尔夫球
 miniatured	10	'mɪnɪtʃə	adj. 微型的，小规模的	n. 缩图；微型画；微型图画绘画术	vt. 是…的缩影
-miniatures	10	ˈminiətʃəz	n. 微型复制品( miniature的复数形式 ); 微小模型; 微型画; 微型人像画
+miniatures	4	ˈminiətʃəz	n. 微型复制品( miniature的复数形式 ); 微小模型; 微型画; 微型人像画
 miniaturisation	9	mɪnɪtʃəraɪ'zeɪʃən	[医]小型化, 微型化
 miniaturise	10	'miniәtʃәrɑiz	vt.<主英> = miniaturize
 miniaturist	9	'miniәtʃәrist	n. 微型图画画家
 miniaturization	8		n. 微型化	[化] 微型化
 miniaturize	8	'miniәtʃәraiz	vt. 使微型化
 miniaturized	8		小型的
-miniaturizes	10	'mɪnɪtʃəraɪz	vt. 使小型化；使微型化（等于miniaturise）
-miniaturizing	10	'mɪnɪtʃəraɪz	vt. 使小型化；使微型化（等于miniaturise）
+miniaturizes	8	'mɪnɪtʃəraɪz	vt. 使小型化；使微型化（等于miniaturise）
+miniaturizing	8	'mɪnɪtʃəraɪz	vt. 使小型化；使微型化（等于miniaturise）
 minibar	8	'minibɑ:	n. 小型条信号发生器
 minibars	10	ˈminibɑ:z	n. 小型条信号（发生器）( minibar的名词复数 )
 minibeast	10	'mɪnibi:st	n. 小型无脊椎动物	[网络] 迷你动物
@@ -6844,7 +6844,7 @@ minibulker	10	mini'bʌlkә	小型散货船
 minibus	6	'minibʌs	n. 中客车, 小型公共汽车
 minibuses	10	ˈminibʌsiz	n. 小型公共汽车( minibus的复数形式 )
 minicab	9	'minikæb	n. 微型出租汽车
-minicabs	10	ˈminikæbz	n. 微型出租汽车( minicab的复数形式 )
+minicabs	9	ˈminikæbz	n. 微型出租汽车( minicab的复数形式 )
 minicalculator	10	'mini,kælkjjleitә(r)	n. 袖珍电子计算器
 minicam	9	'minikæm	n. 小型照相机
 minicamp	10	mɪnɪ'kæmp	n. （尤指于春季或夏初举办的美式足球运动员）短期集训营
@@ -6860,18 +6860,18 @@ minidisc	9	ˈmɪnɪdɪsk	n. 微型碟片
 minidress	8	'minidres	n. 超短连衣裙
 minidrinier	10	mini'drainiә	留着率测定仪
 minifestival	10	'mini,festәvәl	n. <主美>小节日
-minified	10	ˈminifaid	v. 缩小( minify的过去式和过去分词 )
+minified	10	ˈminifaid	v. 缩小( minify的过去式和过去分词 )	vt. 使变小, 使缩小, 使降低	[医] 缩减, 缩小
 minifier	10	'mini,faiә	缩小镜
-minifies	10	ˈminifaiz	v. 缩小( minify的第三人称单数 )
+minifies	10	ˈminifaiz	v. 缩小( minify的第三人称单数 )	vt. 使变小, 使缩小, 使降低	[医] 缩减, 缩小
 minifundium	10	,mini'fʌndiәm	小农场, 小地产
 minify	10	'minifai	vt. 使变小, 使缩小, 使降低	[医] 缩减, 缩小
-minifying	10	ˈminifaiŋ	v. 缩小( minify的现在分词 )
+minifying	10	ˈminifaiŋ	v. 缩小( minify的现在分词 )	vt. 使变小, 使缩小, 使降低	[医] 缩减, 缩小
 minigene	10	,mini'dʒi:n	n. 小基因；微基因
 minigun	10	'mini^ʌn	n. (每秒100发的)急射小机枪
 minikin	10	'minikin	n. 娇小的人	a. 微小的, 纤小的, 装模作样的
 miniliform	10	'minilifɔ:m	念珠状的
 minim	9	'minim	n. 量滴(液量单位), 一滴, 微量	[医] 量滴
-minima	10	'minimә	最小量, 极小值, 极小, 最低限度, 最小数	[医] 最小, 最低, 极小, 最低点, 最小量, 最低量, 最低数
+minima	3	'minimә	最小量, 极小值, 极小, 最低限度, 最小数	[医] 最小, 最低, 极小, 最低点, 最小量, 最低量, 最低数
 minimal	4	'miniml	a. 最小的, 极微的, 最小限度的	[医] 最小的, 最低的
 minimal art	4	ˈminiməl ɑ:t	抽象派艺术; 最简单派艺术
 minimal brain damage	4	ˈminiməl brein ˈdæmidʒ	轻微脑功能损伤
@@ -6890,23 +6890,23 @@ minimise	4		vt. 使减到最少/最小, 使降到最低限度, 使缩到最小, 
 minimite	10	'mini,mait	共结花岗岩
 minimization	8	.minimai'zeiʃәn	n. 减到最小限度, 估到最低额, 轻视
 minimize	3	'minimaiz	vt. 将...减到最少	vt. 最小化	vi. 最小化	[计] 最小化
-minimized	9	ˈminimaizd	v. 把…减至最低数量[程度]( minimize的过去式和过去分词 ); 对（某事物）作最低估计
+minimized	3	ˈminimaizd	v. 把…减至最低数量[程度]( minimize的过去式和过去分词 ); 对（某事物）作最低估计
 minimizer	10	'minimaizә	n. 低估事物的人；轻视哲学难题等的人
-minimizes	10	ˈminimaiziz	v. 把…减至最低数量[程度]( minimize的第三人称单数 ); 对（某事物）作最低估计
+minimizes	3	ˈminimaiziz	v. 把…减至最低数量[程度]( minimize的第三人称单数 ); 对（某事物）作最低估计
 minimode	10	'minimәud	超小型模制
 minimodule	10	'minimɔdju:l	小型模件, 小型组匣
 minimole	10	'minimәul	小型掘进机
 minimovie	10	'mini,mu:vi	电视上放映的电影
-minims	10	ˈminimz	n. 半音符( minim的复数形式 ); 半休止符; 量滴; 极小之物
+minims	9	ˈminimz	n. 半音符( minim的复数形式 ); 半休止符; 量滴; 极小之物
 minimum	3	'minimәm	a. 最小的, 最低的	n. 最小值	[计] 最小值
 minimus	9	'minimәs	a. 最年轻的, 微小的
-mining	4	'mainiŋ	n. 采矿	[经] 采矿, 采矿业
-mining engineer	4		采矿工程师
+mining	2	'mainiŋ	n. 采矿	[经] 采矿, 采矿业
+mining engineer	2		采矿工程师
 mining geology	5	ˈmaɪnɪŋ dʒiˈɔlədʒi	采矿地质学
 mininuke	10	'mininu:k	n. <主美俚>微型核弹
 minion	7	'minjәn	n. 奴才, 宠臣
 minioning	10	'mɪnjən	n. 宠儿；宠臣；宠仆, 宠畜；部下, 部属, 僚属, 下级官员	a. [古语、罕用语]精致的；优雅的；娇美的；漂亮的
-minions	10	ˈmɪnjənz	n. <贬>奴颜婢膝的仆从( minion的复数形式 ); 走狗; 宠儿; 受人崇拜者
+minions	7	ˈmɪnjənz	n. <贬>奴颜婢膝的仆从( minion的复数形式 ); 走狗; 宠儿; 受人崇拜者
 minioscilloscope	10	,miniә'silә,skәup	小型示波器
 minipad	10	'mini,pæd	小垫片
 minipants	10	'mini,pænts	n. 超短裤
@@ -6924,7 +6924,7 @@ miniseries	6	ˈmɪnisɪəri:z	n. 电视连续短剧
 minish	10	'miniʃ	vt. 缩小, 减小
 miniskirt	7	'miniskә:t	n. 超短裙
 miniskirted	10	'mɪnɪskɜːtɪd	a. 穿超短裙的, 着迷你裙的
-miniskirts	10	ˈminiˌskə:ts	n. 迷你短裙, 超短裙( miniskirt的复数形式 )
+miniskirts	7	ˈminiˌskə:ts	n. 迷你短裙, 超短裙( miniskirt的复数形式 )
 minisome	10	'minisʌm	小型染色体
 minispread	10	'mini,spred	小排列
 ministate	10	'ministeit	n. (面积狭小、人口极少的)超小国家
@@ -6934,14 +6934,14 @@ minister to	1		照顾
 ministerial	4	.mini'stiәriәl	a. 部长的, 内阁的, 执政的	[法] 部长的, 部的, 公使的
 ministerialist	10	.mini'stiәriәlist	n. 执政党支持者
 ministerially	10	mɪnɪs'tɪərɪəlɪ	adv. 部长地, 大臣地, 公使地	作为部长[大臣, 牧师]
-ministering	10	ˈmɪnɪstərɪŋ	vi. 辅助, 服侍（minister的现在分词形式）
-ministers	10	ˈministəz	n. 大臣( minister的名词复数 ); 部长; 公使; 牧师
+ministering	1	ˈmɪnɪstərɪŋ	vi. 辅助, 服侍（minister的现在分词形式）
+ministers	1	ˈministəz	n. 大臣( minister的名词复数 ); 部长; 公使; 牧师
 ministership	9	'mɪnɪstəʃɪp	部长的职务（或官职）
 ministrable	10	'ministrәbl	a. 适合(或可能)当部长(或内阁大臣)的
 ministrant	10	'ministrәnt	a. 服务的, 服侍的	n. 服侍者
 ministration	7	.mini'streiʃәn	n. 牧师执职, 服侍, 援助
 ministrative	10	'ministrətiv	a. ministration的变形
-ministries	10	ˈministriz	n. （政府的）部( ministry的复数形式 ); 神职; 牧师职位; 神职任期
+ministries	2	ˈministriz	n. （政府的）部( ministry的复数形式 ); 神职; 牧师职位; 神职任期
 ministry	2	'ministri	n. 部, 内阁, 服务	[经] 部
 ministry of transport	2		检验旧车性能的测试
 minisub	10	'minisʌb	n. 小型潜水艇
@@ -6958,7 +6958,7 @@ minitunnel	10	'minitʌnl	小型隧道
 minitype	10	'minitaip	n. 小型, 微型	[化] 微型
 minivalence	10	,mini'veilәns	最低化合价
 minivan	5	'minivæn	n. 小型货车
-minivans	10	'mɪnɪvæn	n. 小型货车
+minivans	5	'mɪnɪvæn	n. 小型货车
 miniver	10	'minivә	n. 白鼬毛皮
 minivet	10	'mini'vet	山椒鸟
 miniwasher	10	'miniwɔʃә	小型鱼品洗涤机
@@ -6966,7 +6966,7 @@ miniwatt	10	'mini,wɔt	小功率
 mink	6	miŋk	n. 貂, 貂皮衣
 minke	8		小须鲸
 minkery	10	'miŋkәri	养貂场
-minks	10	mɪŋks	n. <动>水貂( mink的复数形式 ); 水貂皮
+minks	6	mɪŋks	n. <动>水貂( mink的复数形式 ); 水貂皮
 minna	10	'minə	n. 明娜（女子名）
 minneapolis	8	,mini'æpәlis	[经] 明尼亚波利
 minnelli	9		米纳利	明内利（人名）
@@ -7004,7 +7004,7 @@ minoriceine	10	minә'risii:n	小长春蔓因
 minoricine	10	mi'nɔ:risi:n	小长春蔓日辛
 minorine	10	'minәri:n	(=vincamine)长春蔓胺
 minoring	10	ˈmainərɪŋ	v. [主美国英语]副修，选修，兼修( minor的现在分词 )
-minorities	7	maiˈnɔritiz	n. 少数( minority的名词复数 ); 小部分; 少数民族; 未成年
+minorities	2	maiˈnɔritiz	n. 少数( minority的名词复数 ); 小部分; 少数民族; 未成年
 minority	2	mai'nɒriti	n. 少数, 未成年, 少数民族	a. 少数的, 属于少数派的
 minority government	2	maiˈnɔriti ˈɡʌvənmənt	n. 少数党政府
 minos	9	'mainɔs	[计] 米诺斯
@@ -7014,24 +7014,24 @@ minovar	10	'mainәvɑ:	米诺瓦合金
 minovincine	10	,mainә'vinsi:n	小长春蔓辛
 minovine	10	'mainәvi:n	小长春蔓文
 minoxidil	9		[化] 米诺地尔; 长压定
-mins	10	minz	abbr. 需监护的未成年人（Minors In Need of Supervision）；分钟（minutes）
+mins	4	minz	abbr. 需监护的未成年人（Minors In Need of Supervision）；分钟（minutes）
 minsk	8	minsk	n. 明斯克（白俄罗斯首都）
 minster	6	'minstә	n. 修道院附属的教堂, 大教堂
 minsteryard	10	'minstә,jɑ:d	教堂寺院
 minstrel	7	'minstrәl	n. 吟游诗人
-minstrels	10	ˈmɪnstrəlz	n. 游方音乐家( minstrel的复数形式 ); 游方艺人; 吟游; 吟游诗人
+minstrels	7	ˈmɪnstrəlz	n. 游方音乐家( minstrel的复数形式 ); 游方艺人; 吟游; 吟游诗人
 minstrelsy	9	'minstrәlsi	n. 吟游技艺
 mint	5	mint	n. 薄荷, 造币厂, 巨额	vt. 铸造, 铸币, 制造
 mintacol	10	'mintәkɔl	对氧磷
 mintage	10	'mintidʒ	n. 造币, 铸币材料, 创造	[经] 造币费, 硬币
-minted	10	ˈmɪntɪd	a. 崭新的；新制作的；刚完成的
+minted	5	ˈmɪntɪd	a. 崭新的；新制作的；刚完成的
 minter	8		n. 铸币工
 mintie	10	'mi:ntaɪ	abbr. minimum test instrumentation equipment 小型检测仪表装置
 mintmark	10	'mintmɑ:k	n. 造币厂印记
 mintmaster	10	'mint.mɑ:stә	n. 造币厂厂长
 minto	8	'mintәj	n. 明妥薄荷糖
 minton	4		n. 明顿（英国著名的卫浴品牌）
-mints	10	mints	n. 薄荷( mint的名词复数 ); 铸币厂; 薄荷糖; 巨额（的钱）
+mints	5	mints	n. 薄荷( mint的名词复数 ); 铸币厂; 薄荷糖; 巨额（的钱）
 minty	8	'minti	a. 有薄荷香的, 有薄荷味的
 minuend	10	'minjuend	n. 被减数	[计] 被减数
 minuent	10	'minjuәnt	低度(升降曲线)
@@ -7039,7 +7039,7 @@ minuet	8	.minju'et	n. 小步舞, 小步舞曲
 minus	4	'mainәs	n. 负号, 不足	a. 减的, 负的, 阴性的	prep. 减, 缺	[计] 负差
 minuscular	10	mi'nʌskjulә	微小的
 minuscule	6	'minәskju:l	n. 小书写体, 小写字	a. 用小书写体的, 小写字的
-minuses	10	ˈmainəsiz	n. 减号( minus的复数形式 ); 负号; 不利; 不足
+minuses	4	ˈmainəsiz	n. 减号( minus的复数形式 ); 负号; 不利; 不足
 minute	1	'minit. mai'nju:t	n. 分, 分钟, 片刻, 备忘录, 笔记	vt. 记录, 摘录, 测定时间	a. 微小的, 详细的
 minute gun	1	ˈminit ɡʌn	n. 每隔一分钟放一次的葬礼炮或遇难求助炮
 minute hand	1	ˈminit hænd	n. 分针; 长针
@@ -7048,11 +7048,11 @@ minute steak	4	ˈminit steik	n. 速烹牛排, 快餐牛排
 minute-book	10	'minit	n. 纪录簿；会议录
 minutely	7	mai'nju:tli	adv. 详细地, 精密地
 minuteman	7	'minitmæn	n. (美国独立战争时的)民兵
-minutemen	10	'minitmen	n. （美）民兵式洲际弹道导弹；（美）反共秘密武装组织成员；美国独立战争时期招之即来的民兵（Minuteman的复数）
+minutemen	7	'minitmen	n. （美）民兵式洲际弹道导弹；（美）反共秘密武装组织成员；美国独立战争时期招之即来的民兵（Minuteman的复数）
 minuteness	10	mai'nju:tnis	n. 微小, 微细, 缜密
-minutes	8		n. 会议记录	[法] 备忘录, 会议记录, 审判记录
+minutes	1		n. 会议记录	[法] 备忘录, 会议记录, 审判记录
 minutia	7	mai'nju:ʃiә	n. 细节, 琐事
-minutiae	10	mi'nju:ʃii:	n. 微小；不重要的细节（minutia的复数）
+minutiae	7	mi'nju:ʃii:	n. 微小；不重要的细节（minutia的复数）	n. 细节, 琐事
 minutial	10	mi'nju:ʃiәl	小节的, 细目的
 minutiose	10	mi'nju:ʃiәus	a. 关心小事的,注意琐碎细节的
 minutious	10	mi'nju:ʃәs	a. 关心小事的,注意琐碎细节的
@@ -7094,29 +7094,29 @@ miracle man	3	ˈmirəkl mæn	做众人认为不可能之事者
 miracle play	3	ˈmirəkl pleɪ	（中世纪表演<<圣经>>故事的）奇迹剧
 miracle worker	3	ˈmirəkl ˈwə:kə	n. 奇迹的创造者
 miracled	10	'mɪrək(ə)l	n. (神创造的)奇迹；人间奇迹；奇事，不可思议的事
-miracles	10	'mɪrəklz	n. 奇迹( miracle的复数形式 ); 奇事; 令人惊奇的事; 非凡的事
+miracles	3	'mɪrəklz	n. 奇迹( miracle的复数形式 ); 奇事; 令人惊奇的事; 非凡的事
 miraculin	10	mi'rækjjlin	n. 非洲奇果蛋白
 miraculous	5	mi'rækjulәs	a. 奇迹的, 不可思议的
 miraculously	6		adv. 超自然, 非凡, 不可思议, 令人惊叹, 象奇迹一样, 奇迹般, 能创造奇迹
 mirador	10	,mirә'dɔ:	n. (西班牙式房屋上可眺望优美景色的)塔楼,眺台,凸窗
 mirage	6	'mirɑ:ʒ	n. 海市蜃楼, 幻景, 妄想
-mirages	10	mɪˈrɑ:ʒz	n. 海市蜃楼, 幻景( mirage的复数形式 )
+mirages	6	mɪˈrɑ:ʒz	n. 海市蜃楼, 幻景( mirage的复数形式 )
 miramycin	10	mirә'maisin	奇霉素
 miranda	4	mi'rændә	n. 米兰达（女子名）
 miration	10	mai'reiʃәn	n. <美方>赞赏,惊讶,大惊小怪
 mirbane	10	'mә:bein	[ 化]硝基苯, 密斑油
 mire	6	maiә	n. 泥沼, 泥泞	vt. 使陷于泥泞, 使陷入困境	vi. 掉进泥坑
-mired	8	'maired	n. 微倒度；迈尔德（男子名）；微度
+mired	6	'maired	n. 微倒度；迈尔德（男子名）；微度
 mirene	10	'maiәri:n	米尔烯(一种双萜烯)
 mirepoix	10	miә'pwɑ:	[单复同] n.[烹]植物性调味香料(用作焖肉、鱼等的菜底或调味汁原料)
-mires	10	maɪəz	n. <尤文>泥潭( mire的名词复数 )
+mires	6	maɪəz	n. <尤文>泥潭( mire的名词复数 )
 miresnipe	10	'maiә,snaip	[苏]泥鹬
 mirex	10	'maiәreks	n. 灭蚁灵(尤用于防治作物蚁类)
 mirgil	10	'miә^әl	(=mirga, mirgal)小口
 miri	10	'miәri	mir的复数
 miriam	6	'miriәm	n. 米里亚姆（女子名）；[圣经]米里亚姆（希伯来女先知, 摩西和亚伦的姐姐）；苦难之洋
 mirin	8		n. （源于日语）甜米洒
-miring	10	maɪərɪŋ	v. 深陷( mire的现在分词 )
+miring	6	maɪərɪŋ	v. 深陷( mire的现在分词 )	n. 泥沼, 泥泞	vt. 使陷于泥泞, 使陷入困境	vi. 掉进泥坑
 mirk	10	mә:k	n. 黝暗, 阴郁
 mirky	10	'mә:ki	a. 黑暗地的, 阴郁地的
 mirliton	10	mi:rli:'tuŋ	n. [法语]；=kazoo
@@ -7129,7 +7129,7 @@ mirrnyong	10	'm\\\\:njɔŋ	<澳土著语> n.(澳土著烧煮食物后遗留下�
 mirror	2	'mirә	n. 镜子, 写真, 典范	vt. 反映, 映出
 mirror image	2		[计] 镜象	[化] 镜像
 mirror-smooth	10	'mɪrərsm'u:ð	平滑如镜的
-mirrored	7	ˈmɪrəd	v. 反映( mirror的过去式和过去分词 ); 反射; 映照; 将（玻璃）喷镀成镜子
+mirrored	2	ˈmɪrəd	v. 反映( mirror的过去式和过去分词 ); 反射; 映照; 将（玻璃）喷镀成镜子
 mirroring	9		[计] 反射
 mirrorlike	10	mɪ'rɔ:laɪk	镜似的
 mirrow	10	ˊmirә	n. 镜<br />vt. 反映,反射
@@ -7164,7 +7164,7 @@ misadjusted	10	,misә'dʒʌstid	失调的, 误调的
 misadjustment	10	,misә'dʒʌstmәnt	失调, 误调(整)
 misadventure	7	.misәd'ventʃә	n. 运气不佳的遭遇	[法] 意外事故, 不辛遭遇, 灾难
 misadventured	10	mɪsəd'ventʃə	n. 不幸事故；不幸遭遇, 灾难；【法律】意外事故
-misadventures	10	ˈmisədˈventʃəz	n. 运气不佳的遭遇( misadventure的复数形式 )
+misadventures	7	ˈmisədˈventʃəz	n. 运气不佳的遭遇( misadventure的复数形式 )
 misadvice	10	,misәd'vais	n. 错误的劝告
 misadvise	10	.misәd'vaiz	vt. 给错误的劝告
 misadvised	10	,mɪsəd'vaɪz	vt. 误导, 给错误的劝告
@@ -7181,29 +7181,29 @@ misallocation	9	,misәælә'keiʃәn	n. 错误的分配,分配不当
 misally	10	.misә'lai	vi. 作不相称的结合
 misandry	10	'misændri	n. 对男性之厌恶
 misanthrope	8	'mizәnθrәup	n. 厌恶人类的人, 不愿与人来往者
-misanthropes	10	ˈmɪsənˌθrəʊps	n. 厌恶人类者( misanthrope的复数形式 )
+misanthropes	8	ˈmɪsənˌθrəʊps	n. 厌恶人类者( misanthrope的复数形式 )
 misanthropic	8	.mizәn'θrɒpik	a. 厌恶人类的, 不愿与人来往的
 misanthropical	10	.mɪs(ə)n'θrɒpɪk	adj. 厌世(者)的	[网络] 愤世嫉俗的；厌恶人类的；反人类
 misanthropist	10	mi'zænθrәpist,-'sæn-	n. 厌恶人类者, 厌世者
 misanthropize	10	mi'zænθrәpaiz, mi'sæn-	vi. 厌恶人类, 愤世嫉俗, 厌世
 misanthropy	9	mi'zænθrәpi	n. 厌恶人类, 不愿与人来往
 misapplication	9	'mis.æpli'keiʃәn	n. 误用, 滥用	[化] 不正确使用
-misapplications	10	ˈmisˌæpliˈkeiʃənz	n. 误用, 滥用( misapplication的复数形式 )
-misapplied	10	mɪsəp'laɪd	v. 误用, 滥用( misapply的过去式和过去分词 )
-misapplies	10	ˈmisəˈplaiz	v. 误用, 滥用( misapply的第三人称单数 )
+misapplications	9	ˈmisˌæpliˈkeiʃənz	n. 误用, 滥用( misapplication的复数形式 )
+misapplied	8	mɪsəp'laɪd	v. 误用, 滥用( misapply的过去式和过去分词 )
+misapplies	8	ˈmisəˈplaiz	v. 误用, 滥用( misapply的第三人称单数 )
 misapply	8	.misә'plai	vt. 误用, 滥用
-misapplying	10	ˈmisəˈplaiŋ	v. 误用, 滥用( misapply的现在分词 )
+misapplying	8	ˈmisəˈplaiŋ	v. 误用, 滥用( misapply的现在分词 )
 misapprehend	10	'mis.æpri'hend	vt. 误会, 误解
 misapprehended	10	mɪsˌæprɪˈhendid	v. 误解（词语）, 误会（人）( misapprehend的过去式和过去分词 )
 misapprehending	10	mɪsˌæprɪˈhendɪŋ	v. 误解（词语）, 误会（人）( misapprehend的现在分词 )
 misapprehends	10	mɪsˌæprɪˈhendz	v. 误解（词语）, 误会（人）( misapprehend的第三人称单数 )
 misapprehension	7	'mis.æpri'henʃәn	n. 误会, 误解	[医] 误会, 领会错误
-misapprehensions	10	mɪsæprɪ'henʃnz	n. 误会, 误解( misapprehension的复数形式 )
+misapprehensions	7	mɪsæprɪ'henʃnz	n. 误会, 误解( misapprehension的复数形式 )
 misapprehensive	10	'mis.æpri'hensiv	a. 误会的, 误解的
 misappropriate	8	.misә'prәuprieit	vt. 侵占, 霸占, 盗用	[法] 侵占, 私吞, 贪污
-misappropriated	10	ˌmɪsəˈprəʊpri:ˌeɪtid	v. 不正确地使用( misappropriate的过去式和过去分词 ); 挪用; 侵吞（他人的钱等）; 盗用
-misappropriates	10	ˌmɪsəˈprəʊpri:ˌeɪts	n. 不正确地使用( misappropriate的名词复数 ); 挪用; 侵吞（他人的钱等）; 盗用
-misappropriating	10	ˌmɪsəˈprəʊpri:ˌeɪtɪŋ	v. 不正确地使用( misappropriate的现在分词 ); 挪用; 侵吞（他人的钱等）; 盗用
+misappropriated	8	ˌmɪsəˈprəʊpri:ˌeɪtid	v. 不正确地使用( misappropriate的过去式和过去分词 ); 挪用; 侵吞（他人的钱等）; 盗用
+misappropriates	8	ˌmɪsəˈprəʊpri:ˌeɪts	n. 不正确地使用( misappropriate的名词复数 ); 挪用; 侵吞（他人的钱等）; 盗用
+misappropriating	8	ˌmɪsəˈprəʊpri:ˌeɪtɪŋ	v. 不正确地使用( misappropriate的现在分词 ); 挪用; 侵吞（他人的钱等）; 盗用
 misappropriation	8		[经] 侵吞, 挪用, 滥用
 misarrange	10	'misәreindʒ	vt. 排错, 作不适当安排
 misarranging	10	,mɪsə'reɪndʒ	vt. 排错；作不适当的安排, 安排不当
@@ -7215,8 +7215,8 @@ misbecome	10	.misbi'kʌm	vt. 不合, 不适当, 不相称
 misbegot	10	'misbi,^ɔt	a. (=misbegotten)私生的, 可鄙的
 misbegotten	8	'misbigɒtn	a. 私生子的, 靠非法手段获得的
 misbehave	7	.misbi'heiv	v. (使)行为无礼貌, (使)行为不端
-misbehaves	10	ˌmɪsbɪˈheɪvz	v. 行为不端( misbehave的第三人称单数 )
-misbehaving	9	ˌmɪsbɪˈheɪvɪŋ	v. 行为不端( misbehave的现在分词 )
+misbehaves	7	ˌmɪsbɪˈheɪvz	v. 行为不端( misbehave的第三人称单数 )
+misbehaving	7	ˌmɪsbɪˈheɪvɪŋ	v. 行为不端( misbehave的现在分词 )
 misbehavior	7	'misbi'heivjә	n. 不正当的举止, 不规矩的行为	[法] 行为不端, 品行不良, 不正当的举止
 misbehaviour	7	.misbi'heivjә	n. 行为无礼貌, 行为不端
 misbelief	10	.misbi'li:f	n. 错误的信仰
@@ -7230,19 +7230,19 @@ misbound	10	'misbaund	a. (书籍)装订失当的,装订错误的
 misbrand	10	mis'brænd	vt. 贴错标签
 misbranded	10	mɪs'brænd	vt. 贴错标签；贴假商标于
 miscalculate	7	mis'kælkjuleit	vt. 误算	vi. 算错
-miscalculated	10	mɪsˈkælkjəˌleɪtid	v. （对数字、时间等）计算错误, 算错( miscalculate的过去式和过去分词 ); （对…）判断错误
-miscalculates	10	mɪsˈkælkjəˌleɪts	n. （对数字、时间等）计算错误, 算错( miscalculate的名词复数 ); （对…）判断错误	v. （对数字、时间等）计算错误, 算错( miscalculate的第三人称单数 ); （对…）判断错误
-miscalculating	10	mɪsˈkælkjəˌleɪtɪŋ	v. （对数字、时间等）计算错误, 算错( miscalculate的现在分词 ); （对…）判断错误
+miscalculated	7	mɪsˈkælkjəˌleɪtid	v. （对数字、时间等）计算错误, 算错( miscalculate的过去式和过去分词 ); （对…）判断错误
+miscalculates	7	mɪsˈkælkjəˌleɪts	n. （对数字、时间等）计算错误, 算错( miscalculate的名词复数 ); （对…）判断错误	v. （对数字、时间等）计算错误, 算错( miscalculate的第三人称单数 ); （对…）判断错误
+miscalculating	7	mɪsˈkælkjəˌleɪtɪŋ	v. （对数字、时间等）计算错误, 算错( miscalculate的现在分词 ); （对…）判断错误
 miscalculation	7		n. 算错, 失算, 估计错误	[计] 计算错误, 算错
 miscall	10	mis'kɒ:l	vt. 叫错...的名字, 误称
 miscanthus	10	mɪsˈkænθəs	n. 芒属	[网络] 芒草；芒属植物；芒草属植物
 miscarriage	6	mis'kæridʒ	n. 失败, 误送, 流产	[医] 流产
 miscarriage of justice	6		审判不公, 误判	[法] 审判不当, 审判不公, 错判
-miscarriages	10	ˈmɪsˌkærɪdʒz	n. 流产( miscarriage的复数形式 )
-miscarried	10	ˈmɪsˌkæri:d	v. （指妇女）流产( miscarry的过去式和过去分词 ); （指计划等）失败
-miscarries	10	ˈmɪsˌkæri:z	v. （指妇女）流产( miscarry的第三人称单数 ); （指计划等）失败
+miscarriages	6	ˈmɪsˌkærɪdʒz	n. 流产( miscarriage的复数形式 )
+miscarried	8	ˈmɪsˌkæri:d	v. （指妇女）流产( miscarry的过去式和过去分词 ); （指计划等）失败
+miscarries	8	ˈmɪsˌkæri:z	v. （指妇女）流产( miscarry的第三人称单数 ); （指计划等）失败
 miscarry	8	mis'kæri	vi. 失败, 被误送, 流产	[医] 流产
-miscarrying	10	ˈmɪsˌkæri:ɪŋ	v. （指妇女）流产( miscarry的现在分词 ); （指计划等）失败
+miscarrying	8	ˈmɪsˌkæri:ɪŋ	v. （指妇女）流产( miscarry的现在分词 ); （指计划等）失败
 miscast	8	mis'kɑ:st	vt. 加错(帐目等), 指配不适当的角色, 分配不适当的工作
 miscatalogued	10	,mis'kætәlɔ^d	a. (图书或商品等)编目错误(或不恰当)的
 miscegenation	8	.misidʒi'neiʃәn	n. 种族通婚	[医] 种族[间]通婚
@@ -7252,11 +7252,11 @@ miscella	10	mi'selә	油水混合物(用浸出法制油时的中间产物)
 miscellanea	10	,misi'leiniә	n. 杂集, 杂记, 杂录
 miscellaneity	10	,misilә'ni:iti	混杂性, 不均一
 miscellaneous	6	.misә'leinjәs	a. 各种的, 多方面的	[法] 各种的, 不同性质的
-miscellanies	10	'mɪsəˌleɪni:z	n. 混合物, 大杂烩( miscellany的名词复数 ); 文学著作汇编
+miscellanies	7	'mɪsəˌleɪni:z	n. 混合物, 大杂烩( miscellany的名词复数 ); 文学著作汇编
 miscellanist	10	mi'selәnist;'misәlei-	n. <主英>杂文作家,杂录家
 miscellany	7	mi'selәni	n. 杂集, 杂录, 混杂
 mischance	9	.mis'tʃæns	n. 不幸, 灾难
-mischances	10	mɪsˈtʃænsiz	n. 厄运, 不幸( mischance的复数形式 ); 倒霉事
+mischances	9	mɪsˈtʃænsiz	n. 厄运, 不幸( mischance的复数形式 ); 倒霉事
 mischcrystal	10	,mistʃ'kristәl	混晶
 mischief	5	'mistʃif	n. 损害, 伤害, 灾祸, 恶作剧, 淘气	[法] 损害, 伤害, 危害
 mischief-maker	10	'mistʃiʃ,meikә(r)	n. 挑拨离间的人
@@ -7284,21 +7284,21 @@ miscommunication	7	,miskә,mju:ni'keiʃәn	n. 错误传达
 miscomprehend	10	'mɪskɒmprɪ'hend	vt. =misunderstand
 miscomprehending	10	'mɪskɒmprɪ'hend	vt. =misunderstand
 misconceive	7	.miskәn'si:v	v. 误解
-misconceived	8	ˌmɪskənˈsi:vd	v. 对…有错误看法, 误解( misconceive的过去式和过去分词 )
-misconceives	10	ˌmɪskənˈsi:vz	v. 对…有错误看法, 误解( misconceive的第三人称单数 )
-misconceiving	10	ˌmɪskənˈsi:vɪŋ	v. 对…有错误看法, 误解( misconceive的现在分词 )
+misconceived	7	ˌmɪskənˈsi:vd	v. 对…有错误看法, 误解( misconceive的过去式和过去分词 )
+misconceives	7	ˌmɪskənˈsi:vz	v. 对…有错误看法, 误解( misconceive的第三人称单数 )
+misconceiving	7	ˌmɪskənˈsi:vɪŋ	v. 对…有错误看法, 误解( misconceive的现在分词 )
 misconception	5	.miskәn'sepʃәn	n. 误解
-misconceptions	10	mɪskən'sepʃnz	n. 误解; 错觉; 误解, 错误想法, 错误印象( misconception的复数形式 )
+misconceptions	5	mɪskən'sepʃnz	n. 误解; 错觉; 误解, 错误想法, 错误印象( misconception的复数形式 )
 misconduct	5	.mis'kɒndʌkt	vt. 办错, 使行为不端	n. 办错, 渎职, 通奸
-misconducted	10	mɪsˈkɔndʌktid	v. 对…管理不善, 对…经营不善( misconduct的过去式和过去分词 )
-misconducting	10	mɪsˈkɔndʌktɪŋ	v. 对…管理不善, 对…经营不善( misconduct的现在分词 )
-misconducts	10	mɪsˈkɔndʌkts	v. 对…管理不善, 对…经营不善( misconduct的第三人称单数 )
+misconducted	5	mɪsˈkɔndʌktid	v. 对…管理不善, 对…经营不善( misconduct的过去式和过去分词 )
+misconducting	5	mɪsˈkɔndʌktɪŋ	v. 对…管理不善, 对…经营不善( misconduct的现在分词 )
+misconducts	5	mɪsˈkɔndʌkts	v. 对…管理不善, 对…经营不善( misconduct的第三人称单数 )
 misconstruction	10	.miskәns'trʌkʃәn	n. 误解, 错误结构	[法] 曲解, 误解, 结构不对
 misconstructions	10	,miskən'strʌkʃən	n. 误解；曲解；错误结构
 misconstrue	7	.miskәn'stru:	vt. 误解, 曲解	[法] 曲解, 误解, 误会
-misconstrued	9	ˌmɪskənˈstru:d	v. 误解( misconstrue的过去式和过去分词 )
-misconstrues	10	ˌmɪskənˈstru:z	v. 误解( misconstrue的第三人称单数 )
-misconstruing	10	ˌmɪskənˈstru:ɪŋ	v. 误解( misconstrue的现在分词 )
+misconstrued	7	ˌmɪskənˈstru:d	v. 误解( misconstrue的过去式和过去分词 )
+misconstrues	7	ˌmɪskənˈstru:z	v. 误解( misconstrue的第三人称单数 )
+misconstruing	7	ˌmɪskənˈstru:ɪŋ	v. 误解( misconstrue的现在分词 )
 miscontact	10	,mis'kɔntækt	错误接触
 misconvergence	10	miskәn'vә:dʒәns	无收敛, 不会聚
 miscopy	10	'mɪskəpɪ	误抄, 错抄
@@ -7322,7 +7322,7 @@ misdealing	10	mis'di:liŋ	做错, 不正当行为, 不诚实的行为, 恶劣的
 misdealt	@misdeal
 misdeclaration	10	mis,deklә'reiʃәn	误报
 misdeed	7	'mis'di:d	n. 罪行, 犯罪	[法] 不端行为, 犯罪, 恶性
-misdeeds	10	mɪsdi:zd	n. 违法行为, 罪恶( misdeed的复数形式 )
+misdeeds	7	mɪsdi:zd	n. 违法行为, 罪恶( misdeed的复数形式 )
 misdeem	10	'mis'di:m	vt. 错认, 判断错
 misdelivery	10	misdi'livәri	交付错误(行李包裹或货物)
 misdemean	10	,misdi'mi:n	v. 做不规矩事, 行为不正
@@ -7330,9 +7330,9 @@ misdemeanant	10	.misdi'mi:nәnt	n. 行为不端的人	[法] 轻罪犯人, 行为
 misdemeaned	10	,mɪsdɪ'miːn	vi. 做不规矩事；行为不正	vt. 使行为不端	n. 不端正的行为
 misdemeaning	10	,mɪsdɪ'miːn	vi. 做不规矩事；行为不正	vt. 使行为不端	n. 不端正的行为
 misdemeanor	5	,misdi'mi:nә	n. 行为不检, 品行不良, 轻罪, 不端行为
-misdemeanors	10	mɪsdɪ'mi:nəz	n. 轻罪
+misdemeanors	5	mɪsdɪ'mi:nəz	n. 轻罪
 misdemeanour	6	.misdi'mi:nә	n. 行为不端	[法] 不轨行为, 轻罪, 行为失检
-misdemeanours	10	ˌmɪsdɪˈmi:nəz	n. 不法行为( misdemeanour的复数形式 ); （相对于重罪的）轻罪, 小罪
+misdemeanours	6	ˌmɪsdɪˈmi:nəz	n. 不法行为( misdemeanour的复数形式 ); （相对于重罪的）轻罪, 小罪
 misdemeans	10	,mɪsdɪ'miːn	vi. 做不规矩事；行为不正	vt. 使行为不端	n. 不端正的行为
 misdescribe	9	,misdi'skraib	vt.错误地描写(或叙述)
 misdescription	10	'misdis'kripʃәn	n. 错误的描写(或叙述)
@@ -7344,10 +7344,10 @@ misdialled	10	mɪs'daɪəl	vi. 拨错电话号码：	vt. 拨错(电话号码)
 misdialling	10	mɪs'daɪəl	vi. 拨错电话号码：	vt. 拨错(电话号码)
 misdid	10	,mis'did	vbl.misdo的过去式
 misdirect	7	'misdi'rekt	vt. 误导, 写错地址	[法] 对...作错误指示
-misdirected	8	ˌmɪsdɪˈrektid	v. 给…指错方向( misdirect的过去式和过去分词 )
-misdirecting	10	ˌmɪsdɪˈrektɪŋ	v. 给…指错方向( misdirect的现在分词 )
+misdirected	7	ˌmɪsdɪˈrektid	v. 给…指错方向( misdirect的过去式和过去分词 )
+misdirecting	7	ˌmɪsdɪˈrektɪŋ	v. 给…指错方向( misdirect的现在分词 )
 misdirection	8	,misdi'rekʃәn,-dai-	[法] 错误指示, 错误指导
-misdirects	10	ˌmɪsdɪˈrekts	v. 给…指错方向( misdirect的第三人称单数 )
+misdirects	7	ˌmɪsdɪˈrekts	v. 给…指错方向( misdirect的第三人称单数 )
 misdistribution	10	'mis,distri'bju: ʃәn	n. 分配 ( 或分布 ) 不当
 misdivision	10	,misdi'viʒәn	错分裂
 misdo	10	mis'du:	vt. 做错, 做坏事
@@ -7370,10 +7370,10 @@ miserables	9	'mɪz(ə)rəb(ə)l	a. 不幸的, 悲惨的, 可悲的, 可叹的；
 miserablism	10	'mizәrәblizm	愁苦主义(通过绘画反映作者本身痛苦经历和社会不幸)
 miserably	6	'mizәrәbli	adv. 非常不幸地, 可悲地, 贫困地
 misericord	9	mi'zerikɔ:d	n. 一种短剑, 凳下方的横木, 免戒室
-miseries	10	ˈmizəriz	n. 痛苦( misery的名词复数 ); 痛苦的事; 穷困; 常发牢骚的人
+miseries	4	ˈmizəriz	n. 痛苦( misery的名词复数 ); 痛苦的事; 穷困; 常发牢骚的人
 miserliness	9	'maizәlinis	n. 吝啬, 贪婪
 miserly	8	'maizәli	a. 吝啬的, 贪婪的
-misers	10	ˈmaɪzəz	n. 守财奴, 吝啬鬼( miser的复数形式 )
+misers	8	ˈmaɪzəz	n. 守财奴, 吝啬鬼( miser的复数形式 )
 misery	4	'mizәri	n. 痛苦, 悲惨, 不幸, 穷困
 misery index	4	ˈmizəri ˈindeks	经济失调指数
 misesteem	10	.misi'sti:m	vt. 轻视, 不予尊重	n. 轻视
@@ -7386,16 +7386,16 @@ misfeasor	10	,mis'fi:zә(r)	[律] 违法行为者
 misfeature	10	,mis'fi:tʃə	n. [计算机]性能不足, 令人头痛的性能（设计）, 让人失败（或白费力气）的特别机能
 misfile	10	.mis'fail	vt. 归错文挡
 misfire	8	.mis'faiә	vi. 不发火, 失败	n. 不发火, 失败
-misfired	10	mɪsˈfaɪəd	v. （指枪、发动机等）不发火, 不启动( misfire的过去式和过去分词 ); （指计划等）失败
-misfires	10	mɪsˈfaɪəz	v. （指枪、发动机等）不发火, 不启动( misfire的第三人称单数 ); （指计划等）失败
+misfired	8	mɪsˈfaɪəd	v. （指枪、发动机等）不发火, 不启动( misfire的过去式和过去分词 ); （指计划等）失败
+misfires	8	mɪsˈfaɪəz	v. （指枪、发动机等）不发火, 不启动( misfire的第三人称单数 ); （指计划等）失败
 misfit	7	'misfit	n. 不适合, 不适合的东西, 不适应环境的人	vt. (衣着)对...不合身	vi. 不适合
-misfits	10	ˈmɪsˌfɪts	n. 不适应生活环境的人, 不善和别人共事的人( misfit的复数形式 )
+misfits	7	ˈmɪsˌfɪts	n. 不适应生活环境的人, 不善和别人共事的人( misfit的复数形式 )
 misform	10	mɪs'fɔːm	vt. 使变畸形
 misformed	10	mɪs'fɔːm	vt. 使变畸形
 misforming	10	mɪs'fɔːm	vt. 使变畸形
 misfortune	5	mis'fɒ:tʃәn	n. 不幸, 灾祸, 坏运气	[法] 不幸事故, 不幸, 灾祸
 misfortuned	10	mɪs'fɔ:tʃu:nd	a. 遭受厄运的, 不幸的
-misfortunes	10	misˈfɔ:tʃənz	n. 不幸( misfortune的复数形式 ); 厄运; 不幸的事; 灾难
+misfortunes	5	misˈfɔ:tʃənz	n. 不幸( misfortune的复数形式 ); 厄运; 不幸的事; 灾难
 misfuel	10	,mis'fjjәl	v. (给机动车)加错油(尤指给该装非加铅汽油的车辆装加铅汽油)
 misgather	10	'mis'^æðә	失配(集装箱与船上定位穴)
 misgave	@misgive
@@ -7403,7 +7403,7 @@ misgive	10	.mis'giv	vi. 疑虑	vt. 使怀疑
 misgiven	@misgive
 misgives	10	mɪsˈgɪvz	v. 使（某人的情绪、精神等）疑虑, 担忧, 害怕( misgive的第三人称单数 )
 misgiving	6	mis'^iviŋ	n. 疑虑, 不安, 害怕, 担扰, 疑惧
-misgivings	10	.mis'giviŋz	n. 担忧, 疑虑, 焦虑
+misgivings	6	.mis'giviŋz	n. 担忧, 疑虑, 焦虑
 misgotten	10	mis'gɒtn	a. 不正当获得的	[法] 用不正当手段取得的
 misgovern	10	mis'gʌvәn	vt. 管理不当
 misgoverned	10	mɪs'gʌv(ə)n	vt. 管理不当；对…施行恶政
@@ -7421,15 +7421,15 @@ misguiding	10	mɪsˈgaɪdɪŋ	v. 对…指导错误, 把…引入歧途( misguid
 mish-mash	10	'mɪʃm'æʃ	n. 杂烩, 混杂物	vt. 使成为杂乱的一堆
 misha	9		n. 美莎（女子名）；米莎（1980年莫斯科夏季奥运会吉祥物名）
 mishandle	7	mis'hændl	vt. 虐待, 胡乱处理
-mishandled	9	mɪs'hændld	a. 胡乱操作的	v. 处理不当[不力]( mishandle的过去式和过去分词 ); 粗暴地对待
-mishandles	10	mɪsˈhændlz	n. 处理不当[不力]( mishandle的名词复数 ); 粗暴地对待	v. 处理不当[不力]( mishandle的第三人称单数 ); 粗暴地对待
-mishandling	8	'mis'hændliŋ	[化] 不正确运转; 违反运行规程
+mishandled	7	mɪs'hændld	a. 胡乱操作的	v. 处理不当[不力]( mishandle的过去式和过去分词 ); 粗暴地对待
+mishandles	7	mɪsˈhændlz	n. 处理不当[不力]( mishandle的名词复数 ); 粗暴地对待	v. 处理不当[不力]( mishandle的第三人称单数 ); 粗暴地对待
+mishandling	7	'mis'hændliŋ	[化] 不正确运转; 违反运行规程
 mishanter	10	mi'ʃæntә	n. <苏格兰>不幸的遭遇, 灾难
 mishap	6	'mishæp	n. 不幸之事, 灾祸, 恶运
-mishaps	10	ˈmɪsˌhæps	n. 轻微的事故, 小的意外( mishap的复数形式 )
+mishaps	6	ˈmɪsˌhæps	n. 轻微的事故, 小的意外( mishap的复数形式 )
 mishear	9	mis'hiә	v. 听错
 misheard	9	ˌmɪs'hɜ:d	v. 听错, 误听( mishear的过去式和过去分词 )
-mishearing	10	mɪsˈhɪərɪŋ	v. 听错, 误听( mishear的现在分词 )
+mishearing	9	mɪsˈhɪərɪŋ	v. 听错, 误听( mishear的现在分词 )
 mishears	10	mɪsˈhɪəz	v. 听错, 误听( mishear的第三人称单数 )
 mishellene	10	,mis'heli: n	n. 反对希腊 ( 人 ) 者 , 厌恶希腊 ( 人 ) 者
 mishima	10	'mi:ʃәmә	三岛法(朝鲜陶瓷彩饰法)
@@ -7440,29 +7440,29 @@ mishnaic	10	miʃ'neiik	a. Mishna的变形
 mishnic	10	'miʃnik	a. Mishna的变形
 mishook	10	,mis'hjk	[板]Ⅰvt.击(左曲球)失误
 misidentification	9	misai,dentifi'keiʃәn	[计] 错误识别
-misidentified	10	,misai'dentifai	vt. 识别错
+misidentified	7	,misai'dentifai	vt. 识别错
 misidentify	7	,misai'dentifai	v. 识别错
 misimpression	9	,misim'preʃәn	n. 错误的印象
 misinform	7	.misin'fɒ:m	vt. 提供错误消息
 misinformant	10	,misin'fɔ:mәnt	提供错误消息(或情报)者, 误报者
 misinformation	6	'misinfә'meiʃәn	n. 错误的消息, 误传	[法] 错误的消息, 误传
-misinformed	9	ˌmɪsɪnˈfɔ:md	v. 向…提供错误的消息, 误导( misinform的过去式和过去分词 )
-misinforming	10	ˌmɪsɪnˈfɔ:mɪŋ	v. 向…提供错误的消息, 误导( misinform的现在分词 )
-misinforms	10	ˌmɪsɪnˈfɔ:mz	v. 向…提供错误的消息, 误导( misinform的第三人称单数 )
+misinformed	7	ˌmɪsɪnˈfɔ:md	v. 向…提供错误的消息, 误导( misinform的过去式和过去分词 )
+misinforming	7	ˌmɪsɪnˈfɔ:mɪŋ	v. 向…提供错误的消息, 误导( misinform的现在分词 )
+misinforms	7	ˌmɪsɪnˈfɔ:mz	v. 向…提供错误的消息, 误导( misinform的第三人称单数 )
 misintelligence	10	mɪsɪn'telɪdʒəns	缺乏智力
 misinterpret	6	.misin'tә:prit	vt. 曲解
 misinterpretation	7	'misin,tә:pri'teiʃәn	[计] 错误判断
-misinterpreted	10	ˌmɪsɪnˈtɜ:prɪtid	v. 误解, 曲解( misinterpret的过去式和过去分词 )
+misinterpreted	6	ˌmɪsɪnˈtɜ:prɪtid	v. 误解, 曲解( misinterpret的过去式和过去分词 )
 misinterpreter	10	,misin'tә:pritә	误译者, 误解者, 误释者
 misinterpreting	10	ˌmɪsɪnˈtɜ:prɪtɪŋ	v. 误解, 曲解( misinterpret的现在分词 )
-misinterprets	10	ˌmɪsɪnˈtɜ:prɪts	n. 误解, 曲解( misinterpret的名词复数 )	v. 误解, 曲解( misinterpret的第三人称单数 )
+misinterprets	6	ˌmɪsɪnˈtɜ:prɪts	n. 误解, 曲解( misinterpret的名词复数 )	v. 误解, 曲解( misinterpret的第三人称单数 )
 misionin	10	mi'saiәunin	(=capacidin)能杀菌素
 misjoinder	10	,mis'dʒɔindә	n. [律]不合法的共同诉讼
 misjudge	7	mis'dʒʌdʒ	v. 判断错
-misjudged	9	mɪsˈdʒʌdʒd	v. 错误地判断, 冤枉( misjudge的过去式和过去分词 )
+misjudged	7	mɪsˈdʒʌdʒd	v. 错误地判断, 冤枉( misjudge的过去式和过去分词 )
 misjudgement	8		[法] 审判错误, 判断错误
-misjudges	10	mɪsˈdʒʌdʒz	v. 错误地判断, 冤枉( misjudge的第三人称单数 )
-misjudging	10	mɪsˈdʒʌdʒɪŋ	v. 错误地判断, 冤枉( misjudge的现在分词 )
+misjudges	7	mɪsˈdʒʌdʒz	v. 错误地判断, 冤枉( misjudge的第三人称单数 )
+misjudging	7	mɪsˈdʒʌdʒɪŋ	v. 错误地判断, 冤枉( misjudge的现在分词 )
 misjudgment	8		n. 估计错误；判断错误（等于misjudgement）
 miskey	10	ˌmɪsˈki:	（用键盘）输错信息
 miskeyite	10	'miski,ait	似蛇纹石
@@ -7474,38 +7474,38 @@ mislabeled	9	,mɪs'leɪbəl	vt. 贴错标签
 mislaid	@mislay
 misland	10	mis'lænd	[航海]弄错(起卸港), 卸错(船货)
 mislay	7	mis'lei	vt. 放错地方, 遗忘, 丢弃
-mislaying	10	mɪsˈleɪŋ	v. 把（东西）放在记不起来的地方( mislay的现在分词 )
-mislays	10	mɪsˈleɪz	v. 把（东西）放在记不起来的地方( mislay的第三人称单数 )
+mislaying	7	mɪsˈleɪŋ	v. 把（东西）放在记不起来的地方( mislay的现在分词 )
+mislays	7	mɪsˈleɪz	v. 把（东西）放在记不起来的地方( mislay的第三人称单数 )
 mislead	5	mis'li:d	vt. 误导
 misleading	4	mis'li:diŋ	a. 引入歧途的, 使人误解的, 骗人的	[法] 误写姓名的, 误称的, 令人误解的
 misleadingly	7	mis'li:diŋli	adv. 误导地
-misleads	10	ˌmisˈli:dz	v. 给…错误印象( mislead的第三人称单数 ); 使误解; 把…带错路; 把…带坏
+misleads	5	ˌmisˈli:dz	v. 给…错误印象( mislead的第三人称单数 ); 使误解; 把…带错路; 把…带坏
 misleared	10	,mis'liəd	a. 没礼貌的；粗鲁的；没有教养的; 糟糕的；条件恶劣的
-misled	9		mislead的过去式和过去分词
+misled	5		mislead的过去式和过去分词	vt. 误导
 mislike	10	mis'laik	vt. 嫌, 厌恶	n. 厌恶
 misline	10	,mis'lain	vt.(在抄写或印刷中)对(诗歌等)分行(或排行)有误, (印刷中)使(诗歌等)漏行
 misloading	10	mis'lәudiŋ	误装
 mismachined	10	'mismә'ʃi:nd	不正确加工的
 mismanage	7	mis'mænidʒ	vt. 处置失当, 对...管理不善
-mismanaged	9	mɪsˈmænɪdʒd	v. 对…管理不善, 对…经营不当( mismanage的过去式和过去分词 ); 措置失当
+mismanaged	7	mɪsˈmænɪdʒd	v. 对…管理不善, 对…经营不当( mismanage的过去式和过去分词 ); 措置失当
 mismanagement	6		n. 管理不善；处置失当
-mismanages	10	mɪsˈmænɪdʒz	v. 对…管理不善, 对…经营不当( mismanage的第三人称单数 )
-mismanaging	10	mɪsˈmænɪdʒɪŋ	v. 对…管理不善, 对…经营不当( mismanage的现在分词 )
+mismanages	7	mɪsˈmænɪdʒz	v. 对…管理不善, 对…经营不当( mismanage的第三人称单数 )
+mismanaging	7	mɪsˈmænɪdʒɪŋ	v. 对…管理不善, 对…经营不当( mismanage的现在分词 )
 mismarriage	10	mis'mæridʒ	n. 不相配的婚姻	[法] 不相配的婚姻, 不美满的婚姻
 mismatch	6	mis'mætʃ	n. 错配	vt. 错配, 使...成不相配的婚姻
-mismatched	7		a. 配错的
-mismatches	10	ˈmisˈmætʃiz	n. 错配, 失谐( mismatch的名词复数 )	v. 使配错, 使配合不当( mismatch的第三人称单数 )
-mismatching	10	'mis'mætʃiŋ	失配, 不匹配, 失谐
+mismatched	6		a. 配错的
+mismatches	6	ˈmisˈmætʃiz	n. 错配, 失谐( mismatch的名词复数 )	v. 使配错, 使配合不当( mismatch的第三人称单数 )
+mismatching	6	'mis'mætʃiŋ	失配, 不匹配, 失谐
 mismate	10	mis'meit	vt. 使匹配不当
 mismated	10	mɪs'meɪt	vt. 使配合不当, 使配合拙劣
 mismating	10	mis'meitiŋ	错误接合, 错配合
 misname	9	mis'neim	vt. 叫错名字
 misnamed	9	mis'neimd	a. 名不副实的
 misnamer	10	mɪs'neɪm	vt. 叫错…的名字，误称；给…取名不当；辱骂，谩骂，诋毁
-misnames	10	mɪs'neɪm	vt. 误称；给…取名不当
-misnaming	10	mɪs'neɪm	vt. 误称；给…取名不当
+misnames	9	mɪs'neɪm	vt. 误称；给…取名不当
+misnaming	9	mɪs'neɪm	vt. 误称；给…取名不当
 misnomer	7	mis'nәumә	n. 取名不当	[法] 叫错姓名, 用词不当, 使用不适名称
-misnomers	10	misˈnəuməz	n. 使用不当的名字或名称( misnomer的复数形式 )
+misnomers	7	misˈnəuməz	n. 使用不当的名字或名称( misnomer的复数形式 )
 miso	7	'mi:sәu	味噌, 日本豆面酱
 misocainea	10	,maisәu'kainiә	厌新症
 misocapnic	10	misәu'kæpnik	厌恶香烟的
@@ -7515,7 +7515,7 @@ misogamy	8	mi'sɒgәmi	n. 厌恶结婚	[医] 厌婚症
 misogynic	10	,maisә'dʒinik, ,mi-	a. 厌恶女人的
 misogynist	8	mai'sɒdʒinist	n. 厌恶女人的人
 misogynistic	8		歧视女性的	厌恶女人的
-misogynists	10	miˈsɔdʒinists	n. 厌恶女人的人( misogynist的复数形式 )
+misogynists	8	miˈsɔdʒinists	n. 厌恶女人的人( misogynist的复数形式 )
 misogynous	9	mai'sɒdʒinәs	a. 厌恶女人的
 misogyny	7	mai'sɒdʒini	n. 厌恶女人	[医] 厌女症, 厌恶女人
 misology	10	mai'sɒlәdʒi	n. 厌恶议论
@@ -7539,12 +7539,12 @@ mispickel	10	'mispikәl	n. 毒砂, 含砷黄铁矿
 misplace	6	mis'pleis	vt. 放错地方
 misplaced	6	ˌmɪsˈpleɪst	a. 错位的; 寄托错的	v. 错放(misplace的过去式)
 misplacement	9	mɪsp'leɪsmənt	n. 误放, 遗忘; 错位
-misplaces	10	mɪsˈpleɪsiz	v. 把（感情等）寄托于不值得寄托的对象( misplace的第三人称单数 ); 忘记把…放在什么地方, 把…放错位置
-misplacing	10	mɪsˈpleɪsɪŋ	v. 把（感情等）寄托于不值得寄托的对象( misplace的现在分词 ); 忘记把…放在什么地方, 把…放错位置
+misplaces	6	mɪsˈpleɪsiz	v. 把（感情等）寄托于不值得寄托的对象( misplace的第三人称单数 ); 忘记把…放在什么地方, 把…放错位置
+misplacing	6	mɪsˈpleɪsɪŋ	v. 把（感情等）寄托于不值得寄托的对象( misplace的现在分词 ); 忘记把…放在什么地方, 把…放错位置
 misplay	10	mis'plei	n. 失误	vt. 失误
 misplayed	10	ˈmisˈpleid	v. 失误( misplay的过去式和过去分词 )
-misplaying	10	ˈmisˈpleiŋ	v. 失误( misplay的现在分词 )
-misplays	10	ˈmisˈpleiz	v. 失误( misplay的第三人称单数 )
+misplaying	10	ˈmisˈpleiŋ	v. 失误( misplay的现在分词 )	n. 失误	vt. 失误
+misplays	10	ˈmisˈpleiz	v. 失误( misplay的第三人称单数 )	n. 失误	vt. 失误
 misplead	10	,mis'pli:d	v. [律](就…)作错误申诉(或抗辩)
 mispleading	10	,mis'pli:diŋ	n. [律]申诉(或抗辩)错误(或疏漏)
 misplug	10	'misplʌ^	v. 误插,误塞
@@ -7552,26 +7552,26 @@ mispointing	10	mis'pɔintiŋ	错定位
 misprice	10	mis'prais	vt.给…错定价格, 给…标错价格
 mispricing	8		n. 错误定价	v. 给…错定价格（misprice的ing形式）
 misprint	9	mis'print	n. 印错, 印刷错误	vt. 印错
-misprints	10	mɪsˈprɪnts	n. 印刷错误( misprint的名词复数 )
+misprints	9	mɪsˈprɪnts	n. 印刷错误( misprint的名词复数 )
 misprise	10	mis'praiz	vt.(=misprze)蔑视, 轻视,贬低
 misprision	10	mis'priʒәn	n. 渎职, 知情不告, 错误, 轻视, 蔑视	[法] 渎职, 玩忽职守, 知情不报
 misprize	10	.mis'praiz	vt. 轻视, 蔑视	[法] 轻视, 蔑视
 mispronounce	8	.misprә'nauns	v. 发错音
-mispronounced	10	ˌmɪsprəˈnaʊnst	v. 发错（词等的）音( mispronounce的过去式和过去分词 )
-mispronounces	10	ˌmɪsprəˈnaʊnsiz	v. 发错（词等的）音( mispronounce的第三人称单数 )
-mispronouncing	10	ˌmɪsprəˈnaʊnsɪŋ	v. 发错（词等的）音( mispronounce的现在分词 )
+mispronounced	8	ˌmɪsprəˈnaʊnst	v. 发错（词等的）音( mispronounce的过去式和过去分词 )
+mispronounces	8	ˌmɪsprəˈnaʊnsiz	v. 发错（词等的）音( mispronounce的第三人称单数 )
+mispronouncing	8	ˌmɪsprəˈnaʊnsɪŋ	v. 发错（词等的）音( mispronounce的现在分词 )
 mispronunciation	9	'misprә,nʌnsi'eiʃәn	n. 发音错误, 读错音的词
 misproportion	10	mɪsprə'pɔ:ʃn	不成比例
 misproud	10	'mɪs'praʊd	a. [古语]目空一切的；妄自尊大的
 mispunctuate	10	mɪs'pʌŋktʃʊeɪt	vt. 标点错误
 misquotation	10	,miskwәj'teiʃәn	n. 引用错误
 misquote	8	mis'kwәut	v. 错误地引用
-misquoted	10	mɪsˈkwəʊtid	v. 不确切地引用( misquote的过去式和过去分词 )
-misquotes	10	mɪsˈkwəʊts	v. 不确切地引用( misquote的第三人称单数 )
-misquoting	10	mɪsˈkwəʊtɪŋ	v. 不确切地引用( misquote的现在分词 )
+misquoted	8	mɪsˈkwəʊtid	v. 不确切地引用( misquote的过去式和过去分词 )
+misquotes	8	mɪsˈkwəʊts	v. 不确切地引用( misquote的第三人称单数 )
+misquoting	8	mɪsˈkwəʊtɪŋ	v. 不确切地引用( misquote的现在分词 )
 misread	6	mis'ri:d	vt. 读错, 看错
-misreading	8		[化] 错译
-misreads	10	mɪsˈri:dz	v. 读错, 念错, 对…判断错误( misread的第三人称单数 )
+misreading	6		[化] 错译
+misreads	6	mɪsˈri:dz	v. 读错, 念错, 对…判断错误( misread的第三人称单数 )
 misreckon	10	,mis'rekәn	v. 算错, 数错
 misreckoning	10	,mɪs'rekən	vt.,vi. 算错, 数错
 misrecognition	9		[计] 错误识别
@@ -7582,14 +7582,14 @@ misremember	9	.misri'membә	vt. 记错
 misreport	8	,misri'pɔ:t	[法] 谎报, 误报, 报导不实
 misrepresent	7	'mis.repri'zent	vt. 不如实地叙述(或说明), 不称职地代表
 misrepresentation	6	'mis,reprizen'teiʃәn	[计] 错误表示法	[经] 误列, 错误表示, 告知不实
-misrepresented	10	mɪsˌreprɪˈzentid	v. 故意对…作错误的报道( misrepresent的过去式和过去分词 )
+misrepresented	7	mɪsˌreprɪˈzentid	v. 故意对…作错误的报道( misrepresent的过去式和过去分词 )
 misrepresenter	10	mɪsreprɪ'zentər	传达错误的人
-misrepresenting	10	mɪsˌreprɪˈzentɪŋ	v. 故意对…作错误的报道( misrepresent的现在分词 )
-misrepresents	10	mɪsˌreprɪˈzents	v. 故意对…作错误的报道( misrepresent的第三人称单数 )
+misrepresenting	7	mɪsˌreprɪˈzentɪŋ	v. 故意对…作错误的报道( misrepresent的现在分词 )
+misrepresents	7	mɪsˌreprɪˈzents	v. 故意对…作错误的报道( misrepresent的第三人称单数 )
 misrouted	10	mis'ru:tid	误转
 misrouting	10	mis'ru:tiŋ	错误指南
 misrule	8	mis'ru:l	vt. 施暴政	n. 暴政
-misruled	10	ˈmisˈru:ld	v. 施暴政( misrule的过去式和过去分词 )
+misruled	8	ˈmisˈru:ld	v. 施暴政( misrule的过去式和过去分词 )
 misrules	10	ˈmisˈru:lz	v. 施暴政( misrule的第三人称单数 )
 misruling	10	ˈmisˈru:lɪŋ	v. 施暴政( misrule的现在分词 )
 miss	1	mis	n. 失误, 避免, 失败, 小姐	vt. 未得到, 未达到, 未听到, 未觉察, 逃脱, 遗漏, 错过, 思念	vi. 失败, 击不中
@@ -7614,13 +7614,13 @@ missable	10	'misәbl	a. [高尔夫]可能打不进穴的
 missal	8	'misl	n. 弥撒书
 missay	10	.mis'sei	vt. 说坏话, 说错
 missaying	10	,mɪs'seɪ	vt. 说坏话；说…的坏话	vi. 说错
-missed	6		v. 投偏；未抓住；错过（miss的过去分词）
+missed	1		v. 投偏；未抓住；错过（miss的过去分词）	n. 失误, 避免, 失败, 小姐	vt. 未得到, 未达到, 未听到, 未觉察, 逃脱, 遗漏, 错过, 思念	vi. 失败, 击不中
 misseem	10	mɪs'siːm	vt. [古语]不适合, 不合, 不配
 missel	10	'mizәl	n. (=mistle thrush)[鸟]獬鸫
 missend	10	'mis,send	vt. 送错(邮件)
 missense	10	'mis,sens	n. & adj.[生]错义(的)
 missent	10	,mis'sent	vbl.missend的过去式和过去分词
-misses	10	'mɪsɪz	n. （用于姓名或姓之前, 对未婚女子的称呼）小姐（miss的复数形式）	v. 漏掉（miss的第三人称单数形式）
+misses	1	'mɪsɪz	n. （用于姓名或姓之前, 对未婚女子的称呼）小姐（miss的复数形式）	v. 漏掉（miss的第三人称单数形式）
 missetting	10	'misetiŋ	错调, 未调准
 missexual	10	mi'sekjuәl	性平衡失调的
 misshape	10	.mis'ʃeip	vt. 使造型不佳, 弄成畸形	n. 畸形
@@ -7631,16 +7631,16 @@ missile unit	3		导弹部队
 missileer	10	,misi'liә	导弹手, 导弹设计[制造, 发射]者
 missileman	10	'misɑilmәn;-sәl-	n. 导弹手
 missilery	10	'misailri	n. 导弹, 导弹学, 导弹技术
-missiles	10	'mɪsaɪlz	n. 导弹( missile的复数形式 ); 投射物
-missing	3	'misiŋ	a. 不见的, 缺少的	[法] 行踪不明的, 失踪的, 遗失的
-missing link	3	ˈmisiŋ liŋk	n. （相关联的整个事物中）缺少的一环
+missiles	3	'mɪsaɪlz	n. 导弹( missile的复数形式 ); 投射物
+missing	1	'misiŋ	a. 不见的, 缺少的	[法] 行踪不明的, 失踪的, 遗失的
+missing link	2	ˈmisiŋ liŋk	n. （相关联的整个事物中）缺少的一环
 missiology	9	,misi'ɔlәdʒi	n. 传教学,传教工作研究
 mission	2	'miʃәn	n. 任务, 代表团, 使命, 传教团	vt. 派遣, 向...传教
 mission control	2		太空航行地面指挥中心
 mission in life	2		天职
 mission statement	2	ˈmiʃən ˈsteitmənt	n. 任务宣言, 使命说明书
 mission-critical	10	ˈmiʃən ˈkritikəl	关键使命
-missionaries	10	ˈmiʃənəriz	n. 传教士( missionary的名词复数 )
+missionaries	4	ˈmiʃənəriz	n. 传教士( missionary的名词复数 )
 missionary	4	'miʃәnәri	n. 传教士, 负有任务者, 工作人员	a. 传教的, 传教士的
 missionary position	4	ˈmiʃənəri pəˈziʃən	n. 传教士式体位, 男上女下式体位
 missionary ridge	4		传教士山脉(在美国田纳西州和佐治亚州境内)
@@ -7653,7 +7653,7 @@ missish	10	'misiʃ	a. 矜持的, 小姐似的
 mississippi	6	.misi'sipi	n. 密西西比河, 密西西比州
 mississippian	8	.misi'sipiәn	a. 密西西比的	n. 密西西比人
 missive	7	'misiv	n. 公文, 书信	a. 送出的
-missives	10	ˈmisivz	n. 信件( missive的复数形式 )
+missives	7	ˈmisivz	n. 信件( missive的复数形式 )	n. 公文, 书信	a. 送出的
 missort	10	mi'sɔ:t	分类错误的物件
 missouri	7	mi'zuәri	n. 密苏里州
 missout	10	ˈmisˌaut	n. （投骰子赌博中）赌输的一掷
@@ -7662,19 +7662,19 @@ misspeaker	10	mɪs'spiːk	vt. 说错，失言，发错…的音：；[misspeak o
 misspell	9	.mis'spel	vt. 拼错
 misspelled	9	mɪsˈspeld	v. 拼写错( misspell的过去式和过去分词 )
 misspelling	8	.mis'speliŋ	n. 拼错
-misspells	10	mɪsˈspelz	n. 拼写错误( misspell的名词复数 )	v. 拼写错( misspell的第三人称单数 )
+misspells	9	mɪsˈspelz	n. 拼写错误( misspell的名词复数 )	v. 拼写错( misspell的第三人称单数 )
 misspelt	9	,mis'spelt	vbl.misspell的过去式及过去分词,拼写错误
 misspend	9	.mis'spend	vt. 浪费
-misspending	10	ˈmisˈspendɪŋ	v. 浪费( misspend的现在分词 )
-misspends	10	ˈmisˈspendz	v. 浪费( misspend的第三人称单数 )
+misspending	9	ˈmisˈspendɪŋ	v. 浪费( misspend的现在分词 )	vt. 浪费
+misspends	9	ˈmisˈspendz	v. 浪费( misspend的第三人称单数 )	vt. 浪费
 misspent	8	ˌmɪsˈspent	a. 浪费的; misspend的过去式及过去分词
 misspoke	10	,mis'spәjk	vbl.misspeak的过去式,读错,念错
 misspoken	10	,mis'spәjkәn	vbl.misspeak的过去分词,读错,念错
 misstate	7	.mis'steit	vt. 说错, 作虚伪叙述
-misstated	10	ˈmisˈsteitid	v. 说错, 作虚伪叙述( misstate的过去式和过去分词 )
+misstated	7	ˈmisˈsteitid	v. 说错, 作虚伪叙述( misstate的过去式和过去分词 )
 misstatement	8	.mis'steitmәnt	n. 误述, 虚伪陈述	[经] 虚伪陈述
-misstates	10	ˈmisˈsteits	v. 说错, 作虚伪叙述( misstate的第三人称单数 )
-misstating	10	ˈmisˈsteitɪŋ	v. 说错, 作虚伪叙述( misstate的现在分词 )
+misstates	7	ˈmisˈsteits	v. 说错, 作虚伪叙述( misstate的第三人称单数 )
+misstating	7	ˈmisˈsteitɪŋ	v. 说错, 作虚伪叙述( misstate的现在分词 )
 misstep	6	.mis'step	n. 踏错, 错误, 失策	[法] 失足, 过失, 失策
 missus	7	'misiz	n. 太太（等于missis）
 missy	8	'misi	n. 少女, 姑娘, 小姐
@@ -7683,15 +7683,15 @@ mistakable	10	mis'teikәbl	a. 易弄错的
 mistake	2	mis'teik	n. 错误, 误会	vi. 犯错, 误认	vt. 误解, 弄错	[计] 错误
 mistake for	2		错认
 mistakeable	10	mi'steikәbl	a. 易弄错的
-mistaken	5	mis'teikәn	a. 犯错的, 错误的	mistake的过去分词
+mistaken	2	mis'teikәn	a. 犯错的, 错误的	mistake的过去分词
 mistakenly	6	mɪ'steɪkənlɪ	adv. 错误地, 被误解地
-mistakes	10	misˈteiks	n. 错误( mistake的名词复数 ); 过失; 误解; （用词或数字上的）错误	v. 弄错, 误解( mistake的第三人称单数 ); 认不出; 误会; 看错
-mistaking	9	misˈteikɪŋ	v. 弄错, 误解( mistake的现在分词 ); 认不出; 误会; 看错
+mistakes	2	misˈteiks	n. 错误( mistake的名词复数 ); 过失; 误解; （用词或数字上的）错误	v. 弄错, 误解( mistake的第三人称单数 ); 认不出; 误会; 看错
+mistaking	2	misˈteikɪŋ	v. 弄错, 误解( mistake的现在分词 ); 认不出; 误会; 看错
 mistal	10	'mistәl	[英方]奶牛棚
 mistaught	10	'mis'tɔ:t	a. 被教错的
 mistbow	10	'mistbәu	[光]雾虹, 白虹
 misteach	10	mi'sti:tʃ	vt.错误地教导, 拙劣地教导
-misted	9	mistid	v. （使）蒙上薄雾, （使）模糊( mist的过去式和过去分词 ); （眼）含泪水, 被泪水模糊; 朝（植物）喷雾; 迷离
+misted	4	mistid	v. （使）蒙上薄雾, （使）模糊( mist的过去式和过去分词 ); （眼）含泪水, 被泪水模糊; 朝（植物）喷雾; 迷离
 mistelle	10	mi'stel	混成葡萄酒
 mister	5	'mistә	n. 先生
 misterioso	10	mi:,steri:'әjsәj	<意> adj.& adv.[音]神秘的(地)
@@ -7707,12 +7707,12 @@ mistily	9	'mistili	adv. 雾浓地, 朦胧地, 模糊地
 mistime	9	.mis'taim	vt. 使不合时宜
 mistimed	8	'mɪstaɪmd	a. 时间错误的, 不合时宜的	v. 在不适宜的时候说或做( mistime的过去式和过去分词 )
 mistiness	10	'mistinis	n. 雾浓, 模糊, 不明了
-misting	9	mistɪŋ	v. （使）蒙上薄雾, （使）模糊( mist的现在分词 ); （眼）含泪水, 被泪水模糊; 朝（植物）喷雾
+misting	4	mistɪŋ	v. （使）蒙上薄雾, （使）模糊( mist的现在分词 ); （眼）含泪水, 被泪水模糊; 朝（植物）喷雾
 mistitle	10	mɪs'taɪtl	vt. 用错头衔, 叫错名字
 mistle	10	'misәl	n. (=missel)[鸟]獬鸫
 mistletoe	8	'misltәu	n. 槲寄生属植物	[医] 槲寄生(跗寄生属植物通称)
 mistold	10	mis'tәuld	被传错, 被误报
-mistook	10	mis'tuk	mistake的过去式
+mistook	2	mis'tuk	mistake的过去式	n. 错误, 误会	vi. 犯错, 误认	vt. 误解, 弄错
 mistorizer	10	'mistɔraizә	水雾化器, 水雾增湿器
 mistral	8	'mistrәl	n. 密史脱拉风
 mistranslate	10	.mistræns'leit	vt. 错译
@@ -7721,34 +7721,34 @@ mistranslates	10	mɪstræns'leɪt; -trɑːns-; -nz-	vt. 译错	vi. 错译
 mistranslating	10	mɪstræns'leɪt; -trɑːns-; -nz-	vt. 译错	vi. 错译
 mistranslation	9		[化] 错译
 mistreat	6	.mis'tri:t	vt. 虐待	[法] 虐待, 苛待
-mistreated	9	mɪsˈtri:tid	v. 虐待( mistreat的过去式和过去分词 )
+mistreated	6	mɪsˈtri:tid	v. 虐待( mistreat的过去式和过去分词 )
 mistreater	10	,mis'tri:tə	n. 虐待(他人)者；苛待(他人)者
-mistreating	10	mɪsˈtri:tɪŋ	v. 虐待( mistreat的现在分词 )
+mistreating	6	mɪsˈtri:tɪŋ	v. 虐待( mistreat的现在分词 )	vt. 虐待	[法] 虐待, 苛待
 mistreatment	7		n. 虐待
-mistreats	10	mɪsˈtri:ts	v. 虐待( mistreat的第三人称单数 )
+mistreats	6	mɪsˈtri:ts	v. 虐待( mistreat的第三人称单数 )	vt. 虐待	[法] 虐待, 苛待
 mistress	4	'mistris	n. 主妇, 女主人, 情妇
-mistresses	10	ˈmistrisiz	n. 情妇( mistress的复数形式 ); （尤指旧时雇用仆人的）女主人; 主妇; （尤指私立学校的）女教师
+mistresses	4	ˈmistrisiz	n. 情妇( mistress的复数形式 ); （尤指旧时雇用仆人的）女主人; 主妇; （尤指私立学校的）女教师
 mistrial	7	.mis'traiәl	n. 无效审判	[法] 无效审判, 误审, 审判失误
 mistrust	6	.mis'trʌst	n. 不信任, 疑惑	v. 不信任, 疑惑
-mistrusted	10	mɪsˈtrʌstid	v. 不信任( mistrust的过去式和过去分词 )
+mistrusted	6	mɪsˈtrʌstid	v. 不信任( mistrust的过去式和过去分词 )
 mistruster	10	mɪst'rʌstər	疑心者
 mistrustful	8	.mis'trʌstful	a. 不信任的, 深疑的
-mistrusting	10	mɪsˈtrʌstɪŋ	v. 不信任( mistrust的现在分词 )
-mistrusts	10	mɪsˈtrʌsts	n. 不信任( mistrust的名词复数 )	v. 不信任( mistrust的第三人称单数 )
+mistrusting	6	mɪsˈtrʌstɪŋ	v. 不信任( mistrust的现在分词 )	n. 不信任, 疑惑	v. 不信任, 疑惑
+mistrusts	6	mɪsˈtrʌsts	n. 不信任( mistrust的名词复数 )	v. 不信任( mistrust的第三人称单数 )
 mistune	10	,mi'stju:n	vt.使音调不准, 使音调不和谐, 使(音乐)走调
 mistuning	10	'mis'tju:niŋ	失调
 misty	6	'misti	a. 有雾的, 模糊的, 笼罩着雾的
 misty-eyed	10	ˈmɪsti: aid	a. （尤指因为回忆起过去而开心或感伤得）泪眼蒙眬的
 misunderstand	5	.misʌndә'stænd	vt. 误解, 误会
 misunderstanding	4	.misʌndә'stændiŋ	n. 误会, 误解	[法] 误解, 误会, 不和
-misunderstands	10	ˌmisʌndəˈstændz	v. 误会, 误解( misunderstand的第三人称单数 )
-misunderstood	7	,misʌndә'stjd	misunderstand的过去式和过去分词
+misunderstands	5	ˌmisʌndəˈstændz	v. 误会, 误解( misunderstand的第三人称单数 )
+misunderstood	5	,misʌndә'stjd	misunderstand的过去式和过去分词	vt. 误解, 误会
 misusage	10	.mis'ju:zidʒ	n. 误用, 滥用, 虐待	[法] 误用, 滥用, 苛待
 misuse	5	.mis'ju:z	n. 误用, 滥用	vt. 误用, 滥用, 虐待
-misused	8	mɪsˈju:zd	v. 使用…不当( misuse的过去式和过去分词 ); 把…派作不正当的用途; 虐待; 滥用
+misused	5	mɪsˈju:zd	v. 使用…不当( misuse的过去式和过去分词 ); 把…派作不正当的用途; 虐待; 滥用
 misuser	8	'misju:zә	n. 误用者, 虐待者, 滥用者	[法] 判断职权者, 滥用者, 误用者
-misuses	10	mɪsˈju:ziz	n. 用错, 滥用( misuse的名词复数 ); 误用者	v. 使用…不当( misuse的第三人称单数 ); 把…派作不正当的用途; 虐待; 滥用
-misusing	10	mɪsˈju:zɪŋ	v. 使用…不当( misuse的现在分词 ); 把…派作不正当的用途; 虐待; 滥用
+misuses	5	mɪsˈju:ziz	n. 用错, 滥用( misuse的名词复数 ); 误用者	v. 使用…不当( misuse的第三人称单数 ); 把…派作不正当的用途; 虐待; 滥用
+misusing	5	mɪsˈju:zɪŋ	v. 使用…不当( misuse的现在分词 ); 把…派作不正当的用途; 虐待; 滥用
 misvalue	10	,mis'vælju:	误估, 低估
 misventure	10	mis'ventʃә	n. 不幸遭遇( 或事件) , 倒霉, 灾难
 misword	10	mis'wә:d	vt.使…的措辞不当,使…的用词有错
@@ -7773,7 +7773,7 @@ mitered	9	'mɑitәd	a. 斜接的, 戴礼冠的
 miterer	10	'maɪtə	n. ,vt. [美国英语]=mitre
 mitering	10	'maɪtrɪŋ	斜接
 miterwort	10	'maitә,wә:t	n. <美>=mitrewort
-mites	10	'maɪts	n. （尤指令人怜悯的）小孩( mite的复数形式 ); 一点点; 一文钱; 螨
+mites	6	'maɪts	n. （尤指令人怜悯的）小孩( mite的复数形式 ); 一点点; 一文钱; 螨
 mitford	9	'mitfәd	米特福德(姓氏)
 mithan	10	maɪ'θæn	白肢野牛
 mither	10	'miðә(r)	n. <苏格兰>=mother
@@ -7792,9 +7792,9 @@ miticide	10	'maitisaid	n. 杀螨药	[化] 杀螨剂
 mitigable	10	'miti^әbl	a. 可缓和的, 可减轻的, 可镇静的, 可安慰的, 可调节的
 mitigant	10	'mitiɡәnt	a. 缓和的；减轻的
 mitigate	5	'mitigeit	vt. 温和, 缓和, 减轻	[医] 缓和, 减轻
-mitigated	10	ˈmɪtˌɪgeɪtid	v. 减轻, 缓和( mitigate的过去式和过去分词 )
-mitigates	10	ˈmɪtˌɪgeɪts	v. 减轻, 缓和( mitigate的第三人称单数 )
-mitigating	7	ˈmɪtɪgeɪtɪŋ	v. 减轻, 缓和( mitigate的现在分词 )
+mitigated	5	ˈmɪtˌɪgeɪtid	v. 减轻, 缓和( mitigate的过去式和过去分词 )
+mitigates	5	ˈmɪtˌɪgeɪts	v. 减轻, 缓和( mitigate的第三人称单数 )
+mitigating	5	ˈmɪtɪgeɪtɪŋ	v. 减轻, 缓和( mitigate的现在分词 )
 mitigation	6	.miti'geiʃәn	n. 缓和, 减轻	[法] 减, 减轻, 缓和
 mitigative	10	'mitigeitiv	a. 使缓和的, 减轻的	n. 起缓和(或减轻)作用的事物
 mitigator	10	'mitigeitә	n. 缓和者, 缓解物
@@ -7832,7 +7832,7 @@ mitraspecine	10	,maitrә'spesi:n	帽柱木辛
 mitraversine	10	,maitrә'vә:sin	异叶帽柱碱
 mitre	7	'maitә	n. 僧帽, 主教冠, 斜接, 斜榫
 mitred	9	'maitәd	a. <英>斜接的, [纺]斜拼接的,戴着主教冠的
-mitres	10	'maɪtə	n. 斜接；主教法冠；僧帽	vt. 将…斜接	vi. 斜接	n. (Mitre)人名；(西、罗)米特雷；(英)迈特；(法)米特
+mitres	7	'maɪtə	n. 斜接；主教法冠；僧帽	vt. 将…斜接	vi. 斜接	n. (Mitre)人名；(西、罗)米特雷；(英)迈特；(法)米特
 mitrewort	10	'maitəwə:t	n. 【植物】；[英国英语]唢呐草属(Mitella)植物[亦作 bishop's-cap,美国英语 miterwort]
 mitridatite	10	'mitridә,tait	胶磷钙铁矿
 mitriform	10	'mitrifɔ:m	a. 主教冠形状的
@@ -7845,11 +7845,11 @@ mitsui	9	mi'tsu:i	[日]三井
 mitsvah	10	'mitsvɑ:,-vә	<希伯来>n.=mitzvah
 mitt	7	mit	n. 棒球手套, 拳击手套, 连指手套	vt. 铐住, 握手
 mitten	7	'mitn	n. 连指手套, 拳击手套
-mittened	9		a. mitten的变形
-mittens	10	'mɪtnz	n. 连指手套, 露指手套( mitten的复数形式 )
+mittened	7		a. mitten的变形
+mittens	7	'mɪtnz	n. 连指手套, 露指手套( mitten的复数形式 )
 mitterrand	5		[经] 密特朗
 mittimus	10	'mitimәs	n. 收监令, 免职	[法] 徒刑执行令, 转移案卷令, 收监令
-mitts	10	mits	n. 露指手套, 棒球手套, 拳击手套( mitt的复数形式 )
+mitts	7	mits	n. 露指手套, 棒球手套, 拳击手套( mitt的复数形式 )
 mitty	9		n. (Mitty)人名；(英)米蒂	空想的	做白日梦者
 mity	10	'maiti	a. 多螨的
 mitzvah	7	mits'vɑ:	n. 戒律, 善行
@@ -7862,19 +7862,19 @@ mix with	2		和...混合
 mixage	10	'miksidʒ	n. [电影]影片剪辑
 mixangiocarpy	10	mik'sændʒiә,kɑ:pi	混生被果型
 mixblood	10	'miksblʌd	n. 混血儿
-mixed	3	mikst	a. 混合的, 形形色色的, 弄糊涂的	[计] 混合的
-mixed bag	3	mɪkst bæɡ	n. 杂集, 混合体, 大杂烩
+mixed	2	mikst	a. 混合的, 形形色色的, 弄糊涂的	[计] 混合的
+mixed bag	2	mɪkst bæɡ	n. 杂集, 混合体, 大杂烩
 mixed blessing	4	mɪkst ˈblesɪŋ	好坏掺半之事
 mixed bud	4	mɪkst bʌd	混合芽
 mixed cloth	3	mɪkst klɔθ	（玻璃纤维）混纺布
-mixed company	3		男女混合群
-mixed drink	3		混合鸡尾酒；调好的饮料
-mixed economy	3	mɪkst iˈkɔnəmi	n. 混合经济
-mixed farming	3	mɪkst ˈfɑ:miŋ	多种经营
+mixed company	2		男女混合群
+mixed drink	2		混合鸡尾酒；调好的饮料
+mixed economy	2	mɪkst iˈkɔnəmi	n. 混合经济
+mixed farming	2	mɪkst ˈfɑ:miŋ	多种经营
 mixed grill	4	mɪkst ɡril	n. 烤杂排; 烤什锦
 mixed metaphor	3	mɪkst ˈmetəfə	n. 混合隐喻
 mixed nuisance	4	mɪkst ˈnju:səns	混合妨害
-mixed up	3	mɪkst ʌp	a. （常指因情感或社会问题而）头脑混乱的, 迷惑不解的; 卷入…的；牵连进…的；与…厮混在一起的; 糊里糊涂; 舛错
+mixed up	2	mɪkst ʌp	a. （常指因情感或社会问题而）头脑混乱的, 迷惑不解的; 卷入…的；牵连进…的；与…厮混在一起的; 糊里糊涂; 舛错
 mixed-ability	10	mɪkst əˈbiliti	a. 学生智力水平参差不齐的
 mixed-blood	10	'mɪkstbl'ʌd	n. 混血儿
 mixed-doubles	10	'mɪkstd'ʌblz	混合双打
@@ -7882,7 +7882,7 @@ mixed-use	10	'mikstju:s	n. 混合使用；混合用途
 mixen	10	'miksn	n. <英方><古>粪堆, 混合肥料堆
 mixer	5	'miksә	n. 混合者, 混合器, 搅拌机, 搅拌器, 混频器, (非正式)交际家, 与人相处的人	[计] 混频器, 音装置
 mixi	10	miksi	长、中、短俱备的
-mixing	5	'miksiŋ	n. 混合, 混频	[计] 混合
+mixing	2	'miksiŋ	n. 混合, 混频	[计] 混合
 mixipterygium	10	'miksiptә'ridʒiәm	交合突
 mixis	10	'miksis	受精作用, 核融合
 mixite	10	'mik,sait	砷铋铜矿
@@ -7924,7 +7924,7 @@ mizzenmast	10	'mɪznmɑ:st	n. 后桅
 mizzle	10	'mizl	n. 蒙蒙雨, 细雨	vi. 下蒙蒙雨, 逃亡, 抱怨
 mizzled	10	ˈmizld	v. 下蒙蒙细雨( mizzle的过去式和过去分词 )
 mizzles	10	ˈmizlz	v. 下蒙蒙细雨( mizzle的第三人称单数 )
-mizzling	10	ˈmizlɪŋ	v. 下蒙蒙细雨( mizzle的现在分词 )
+mizzling	10	ˈmizlɪŋ	v. 下蒙蒙细雨( mizzle的现在分词 )	n. 蒙蒙雨, 细雨	vi. 下蒙蒙雨, 逃亡, 抱怨
 mizzly	10	'mizli	a. 下着蒙蒙雨的
 ]=])
 B("mj", [=[
@@ -7951,7 +7951,7 @@ B("mn", [=[
 mnemic	10	'ni:mik	a. 记忆的, 记忆力的
 mnemonic	7	ni:'mɒnik	a. 记忆的, 助记的	n. 助记符	[计] 助记的, 助记符
 mnemonical	10	ni:'mɔnikәl	a. 帮助记忆的, 记忆术的
-mnemonics	8	ni:'mɒniks	n. 记忆术	[医] 记忆术
+mnemonics	7	ni:'mɒniks	n. 记忆术	[医] 记忆术
 mnemonist	10	'ni:mәnist	n. 记忆能手
 mnemotechnic	10	,ni:mәj'teknik	a. 记忆的, 记忆术的
 mnemotechnics	10	,ni:mәj'tekniks	[复] n.[用作单]记忆术
@@ -7963,20 +7963,20 @@ B("mo", [=[
 mo	6	mәu	n. 顷刻, 瞬间, 函购, 邮购, 军医, 军医主任, 汇票, 邮政汇票	[化] 分子轨道
 moa	8	'mәuә	n. 恐鸟
 moan	4	mәun	n. 呻吟, 悲叹	vi. 呻吟, 抱怨, 悲叹	vt. 呻吟着说
-moaned	10	məund	v. 呻吟, 悲叹( moan的过去式和过去分词 ); 抱怨; 发出萧萧声
+moaned	4	məund	v. 呻吟, 悲叹( moan的过去式和过去分词 ); 抱怨; 发出萧萧声
 moaner	9	məʊnə(r)	n. 经常抱怨的人；爱发牢骚的人
-moaners	10	'məunə	n. 抱怨者；呻吟者
+moaners	9	'məunə	n. 抱怨者；呻吟者
 moanful	10	'mәunful	a. 呻吟的, 悲伤的
-moaning	7	'məʊnɪŋ	v. 呻吟, 悲叹( moan的现在分词 ); 抱怨; 发出萧萧声
+moaning	4	'məʊnɪŋ	v. 呻吟, 悲叹( moan的现在分词 ); 抱怨; 发出萧萧声
 moat	6	mәut	n. 壕沟, 护城河	vt. 将...围以壕沟
 moated	8	məʊt	n. 护城河；壕沟	vt. 将...围以壕沟
-moats	10	məʊts	n. （古时城堡为了防御而在四周挖的）壕沟
+moats	6	məʊts	n. （古时城堡为了防御而在四周挖的）壕沟
 mob	4	mɒb	n. 暴民, 民众, 暴徒	vt. 大举包围, 蜂拥进入, 围攻	vi. 聚众生事
 mob cap	4		（18、19世纪的）头巾式女帽
 mob scene	4		群众场面
 mob-cap	10	'mɒbk'æp	n. (18-19世纪的)头巾式女帽
 mobaltron	10	'mɔbәltrɔn	γ射线辐射仪
-mobbed	9		v. 围攻；成群围住（mob的过去式）
+mobbed	4		v. 围攻；成群围住（mob的过去式）	n. 暴民, 民众, 暴徒	vt. 大举包围, 蜂拥进入, 围攻	vi. 聚众生事
 mobbish	10	'mɒbiʃ	a. 暴徒似的, 暴乱的	[法] 无纪律的, 如暴徒的
 mobbism	10	'mɔbizәm	n. 暴乱行为,无法无天的行为
 mobbist	10	'mɔbist	n. 暴徒
@@ -7993,7 +7993,7 @@ mobile device	4	ˈməubail diˈvais	移动装置
 mobile home	4	ˈməubail həum	n. （由汽车拖拉的）活动房屋
 mobile library	4	ˈməubail ˈlaibrəri	流动图书馆
 mobile phone	4	ˈməubail fəun	移动电话
-mobiles	10	'məʊbaɪlz	abbr. motion sculptures (plastic forms in motion) 运动雕塑（运动造型）	n. 风铃, （可随风摆动的）悬挂饰物( mobile的复数形式 )
+mobiles	4	'məʊbaɪlz	abbr. motion sculptures (plastic forms in motion) 运动雕塑（运动造型）	n. 风铃, （可随风摆动的）悬挂饰物( mobile的复数形式 )
 mobilgrease	10	,mәubil'^ri:s	脂膏
 mobilideserta	10	mәu,bili'dezә:tә	流沙荒漠群落
 mobilisation	7	ˌməʊbɪlaɪ'zeɪʃən	n. 动员, 运用
@@ -8002,9 +8002,9 @@ mobility	4	mәu'biliti	n. 可动性, 流动性, 机动性	[化] 迁移率
 mobilizable	10	'mәubilaizәbl	a. 可动员的	[医] 可活动的, 可移动的
 mobilization	5	.mәubilai'zeiʃәn	n. 动员, 调动, 活动法	[化] 活动化
 mobilize	4	'mәubilaiz	vt. 动员, 调动, 使流通	vi. 动员
-mobilized	9	ˈməubilaizd	v. 动员起来, 调动, 鼓动起( mobilize的过去式和过去分词 )
-mobilizes	10	ˈməubilaiziz	v. 动员起来, 调动, 鼓动起( mobilize的第三人称单数 )
-mobilizing	9	ˈməubilaizɪŋ	v. 动员起来, 调动, 鼓动起( mobilize的现在分词 )
+mobilized	4	ˈməubilaizd	v. 动员起来, 调动, 鼓动起( mobilize的过去式和过去分词 )
+mobilizes	4	ˈməubilaiziz	v. 动员起来, 调动, 鼓动起( mobilize的第三人称单数 )
+mobilizing	4	ˈməubilaizɪŋ	v. 动员起来, 调动, 鼓动起( mobilize的现在分词 )
 mobillette	10	,mәjbi'let	n. 小型机器脚踏车
 mobiloil	10	mәubil'ɔil	流动油, 机(器)油, 润滑油
 mobilometer	10	,mәubi'lɔmitә	淌度计, 流散性测定仪
@@ -8014,13 +8014,13 @@ mobocrat	10	'mɔbәkræt	暴民领袖, 支持暴民政治的人
 mobocratic	10	,mɔbə'krætik	a. 暴民统治的；似暴民统治的
 mobot	10	'mәjbɔt	n. 移动式机器人
 mobster	7	'mɒbstә	n. 犯罪集团成员	[法] 暴徒, 盗匪
-mobsters	10	ˈmɔbstəz	n. <美俚>犯罪集团成员, 匪徒, 歹徒( mobster的复数形式 )
+mobsters	7	ˈmɔbstəz	n. <美俚>犯罪集团成员, 匪徒, 歹徒( mobster的复数形式 )
 mobutu	8		n. (Mobutu)人名；(刚(金))蒙博托
 moby	8	'mɔbi	a. 大的, 巨大的
 mocamp	10	'mәukæmp	n. (提供各种生活和服务设施的)汽车宿营地
 moccasin	7	'mɒkәsin	n. 鹿皮鞋, 软帮鞋	[医] 噬鱼蝮蛇, 水生噬鱼蝮蛇
 moccasined	10	'mɒkəsɪn	n. [美国英语]；“莫卡辛”鞋(北美印第安人穿的无跟软皮鞋)
-moccasins	10	ˈmɔkəsɪnz	n. （原为北美印第安人穿的无后跟）软皮平底鞋, 莫卡辛鞋( moccasin的复数形式 )
+moccasins	7	ˈmɔkəsɪnz	n. （原为北美印第安人穿的无后跟）软皮平底鞋, 莫卡辛鞋( moccasin的复数形式 )
 mocha	7	'mәukә	n. 穆哈上等咖啡	a. 用咖啡调味的
 mochi	9	'mɔtʃi	<日>n.糯米团(用糯米粉做的糕团)[日文汉字：饼]
 mochila	10	mәu'tʃi:lә	(=mochilla)马鞍袋
@@ -8033,19 +8033,19 @@ mock up	5	mɔk ʌp	仿制
 mock-heroic	10	'mɒkhɪr'əʊɪk	a. 模仿英雄气概的	n. 模仿英雄气概的行动, 模仿英雄诗
 mock-up	10	'mɔkʌp	n. (实验或教学用的)实物模型, 图样	[医] 模型机
 mockbird	10	'mɔkbə:d	n. [方言] =mockingbird；【鸟类】水蒲苇莺；黑顶林莺
-mocked	10	mɔkt	v. 愚弄, 嘲弄( mock的过去式和过去分词 ); 使受挫折; 不尊重, 蔑视
+mocked	5	mɔkt	v. 愚弄, 嘲弄( mock的过去式和过去分词 ); 使受挫折; 不尊重, 蔑视
 mocker	10	'mɒkә	n. 嘲弄者, 模仿者
-mockeries	10	ˈmɔkəri:z	n. 嘲笑( mockery的名词复数 ); 可鄙的东西; 取笑; 愚弄
+mockeries	6	ˈmɔkəri:z	n. 嘲笑( mockery的名词复数 ); 可鄙的东西; 取笑; 愚弄
 mockery	6	'mɒkәri	n. 嘲弄, 笑柄, 歪曲
 mocket	10	'mɔkit	(=mocketer)餐巾, 手帕
 mockie	10	'mɔki	<美俚><贬>n.犹太佬
-mocking	6	'mɔkiŋ	a. 嘲弄的
+mocking	5	'mɔkiŋ	a. 嘲弄的
 mocking-bird	10	'mɒkɪŋbɜːd	n. 模仿鸟；嘲鸫属鸣禽；蓝嘲鸫（等于mocking thrush）
 mockingbird	8	'mɒkiŋbә:d	n. 嘲鸫
 mockingbirds	10	ˈmɔkiŋbə:dz	n. 嘲鸟（善鸣叫，并能模仿别种鸟的叫声，故名）( mockingbird的名词复数 )
 mockingly	7	'mɒkiŋli	adv. 愚弄地, 取笑地
 mockingstock	10	'mɒkɪŋstɒk	笑柄
-mocks	10	mɔks	n. （英国）模拟考试( mock的名词复数 )	v. 愚弄, 嘲弄( mock的第三人称单数 ); 使受挫折; 不尊重, 蔑视
+mocks	5	mɔks	n. （英国）模拟考试( mock的名词复数 )	v. 愚弄, 嘲弄( mock的第三人称单数 ); 使受挫折; 不尊重, 蔑视
 mockumentary	10	mɒkə'mentrɪ	n. 假纪录片, 纪录形式的节目
 mockup	10	'mɔkʌp	n. 实物模型；假雷达
 mocky	10	'mɔki	n. & adj.<美俚><贬>犹太佬(的)(亦作mockey)
@@ -8055,9 +8055,9 @@ modacrylic	10	,mɔdә'krilik	n. 人造纤维之一种
 modafinil	10	'məʊdɑ:fənɪl	n. Modafinil is a mood-brightening and memory-enhancing psychost	[医]莫达非尼
 modal	7	'mәudl	a. 形式的, 样式的, 形态上的, 模态的	[计] 模态的
 modalism	10	'məʊdlɪzəm	三位形态式
-modalities	10	məuˈdælitiz	n. 形式( modality的复数形式 ); 模式; 方式
+modalities	6	məuˈdælitiz	n. 形式( modality的复数形式 ); 模式; 方式
 modality	6	mәu'dæliti	n. 样式, 形式, 形态	[医] 药征, 用药程式(顺势疗法派所用的名词)
-modals	10	'məʊdlz	n. <语法>情态动词( modal的复数形式 )
+modals	7	'məʊdlz	n. <语法>情态动词( modal的复数形式 )
 modcom	10	'mɒdkɒm	abbr. modernity commercialized 新式商品化的
 mode	3	mәud	n. 模态, 调式, 样式, 文体, 状态, 方式, 风尚	[计] 方式; DOS外部命令:设定各种设备命令
 mode of existence	3		生活方式
@@ -8072,22 +8072,22 @@ modeling	4	'mɔdliŋ	n. 模特儿职业, 立体感	[计] 建模, 模型化, 模�
 modellation	10	,mɔdl'leiʃәn	模拟作用
 modeller	8	ˈmɒdələ(r)	n. 塑像者; 分析员
 modelletto	10	,mɔdә'letәj	<意>n.=modello
-modelling	4		n. 模特儿职业, 立体感
+modelling	1		n. 模特儿职业, 立体感
 modello	10	'mɔdәlәu	<意> n.(大型艺术作品的)模型
 modelly	10	'mɔdәli	a. 模特儿似的,具有模特儿特点的
-models	10	'mɒdlz	n. 模型( model的名词复数 ); 模特儿; 模式; 典型
+models	1	'mɒdlz	n. 模型( model的名词复数 ); 模特儿; 模式; 典型
 modem	4	'mәudem	n. 调制解调器	[计] 调制解调器
 modemed	10	'məʊdem	n. 调制解调器（等于modulator-demodulator）
-modems	10	'məʊdemz	n. 调制解调器( modem的复数形式 )
+modems	4	'məʊdemz	n. 调制解调器( modem的复数形式 )	n. 调制解调器	[计] 调制解调器
 modena	9	'mɒdinә	n. 深紫色
 moder	10	'mәudә	n. 脉冲编码装置；中度腐殖质；酸性腐泥
 moderant	10	'mɔdәrәnt	和缓物
 moderate	3	'mɒdәrәt	a. 适度的, 稳健的, 中等的, 节制的	vt. 节制, 减轻, 使缓和	vi. 变缓和, 主持会议
 moderate breeze	4		和风
 moderate-sized	10	'mɒdərəts'aɪzd	中型的
-moderated	10	'mɔdәreitid	a. 慢化的, 适中的
+moderated	3	'mɔdәreitid	a. 慢化的, 适中的
 moderately	5	'mɒdәrәtli	adv. 适当地, 适度地, 中庸地
-moderating	8		a. 减速的；慢化的
+moderating	3		a. 减速的；慢化的
 moderation	5	.mɒdә'reiʃәn	n. 缓和, 适度, 温和	[化] 慢化
 moderatism	10	'mɔdәrәtizәm	n. 温和主义, 中庸主义, 稳健主义
 moderatist	10	'mɔdәrәtist	n. 温和主义者, 稳健主义者
@@ -8102,7 +8102,7 @@ modern greek	4		近代希腊语（等于New Greek）
 modern jazz	3		现代爵士音乐
 modern language	1	ˈmɔdən ˈlæŋɡwidʒ	现代语言
 modern man	1	ˈmɔdən mæn	近人
-modern times	5		摩登时代（电影名）
+modern times	1		摩登时代（电影名）
 modern-day	7	ˈmɔdən dei	a. 现代的；当代的
 modern-dress	10	'mɒdndr'es	adj. 穿现代服装演出的，时装的; （文学作品）人物塑造现代化的，具现代背景的，现代题材的
 modern-minded	10	'mɔdən'maindid	adj. 有现代头脑的，有新思想的
@@ -8111,19 +8111,19 @@ modernday	10	'mɔdәn'dei	a. 现代的,当代的
 moderne	9	'mɒdn	n. 现代风格
 modernisation	5	,mɔdәnai'zeiʃәn;-ni'z-	n. <主英>=modernization
 modernise	6	'mɔdәnaiz	vt.vi. (使)现代化, (使)适应现代需要	vi. 用现代方法
-modernised	8	'mɒdənaɪz	vi. 现代化（等于modernize）	vt. 使…现代化（等于modernize）
-modernising	9	'mɒdənaɪz	vi. 现代化（等于modernize）	vt. 使…现代化（等于modernize）
+modernised	6	'mɒdənaɪz	vi. 现代化（等于modernize）	vt. 使…现代化（等于modernize）
+modernising	6	'mɒdənaɪz	vi. 现代化（等于modernize）	vt. 使…现代化（等于modernize）
 modernism	5	'mɒdәnizm	n. 现代作风, 现代主义, 现代思想
 modernist	5	'mɒdәnist	n. 现代主义者, 现代人, 现代主义作家
 modernistic	9	.mɒdә'nistik	a. 现代的, 现代化的, 现代主义的
-modernists	10	'mɒdənɪsts	n. 现代主义者, 现代派( modernist的复数形式 )
+modernists	5	'mɒdənɪsts	n. 现代主义者, 现代派( modernist的复数形式 )
 modernity	5	mɒ'dә:nәti	n. 现代性, 现代状态, 现代东西
 modernization	5	.mɒdәnai'zeiʃәn	n. 现代化
 modernize	5	'mɒdәnaiz	vi. 现代化	vt. 使现代化
-modernized	8	'mɒdə(:)naɪzd	v. 使现代化, 使适应现代需要( modernize的过去式和过去分词 ); 现代化, 使用现代方法
+modernized	5	'mɒdə(:)naɪzd	v. 使现代化, 使适应现代需要( modernize的过去式和过去分词 ); 现代化, 使用现代方法
 modernizer	9	'mɒdənaɪzə	n. 实现现代化的人
-modernizes	10	ˈmɔdəˌnaɪziz	n. 现代化事物( modernize的名词复数 )	v. 使现代化, 使适应现代需要( modernize的第三人称单数 ); 现代化, 使用现代方法
-modernizing	8	ˈmɔdəˌnaɪzɪŋ	v. 使现代化, 使适应现代需要( modernize的现在分词 ); 现代化, 使用现代方法
+modernizes	5	ˈmɔdəˌnaɪziz	n. 现代化事物( modernize的名词复数 )	v. 使现代化, 使适应现代需要( modernize的第三人称单数 ); 现代化, 使用现代方法
+modernizing	5	ˈmɔdəˌnaɪzɪŋ	v. 使现代化, 使适应现代需要( modernize的现在分词 ); 现代化, 使用现代方法
 modernminded	10	'mɔdәn'maindid	a. 有现代头脑的,有新思想的
 modernness	10	'mɒdənnɪs	现代, 近代
 modernus	10	mә'd\\\\:nәs	<拉>n.现代人[见MODERN]
@@ -8139,16 +8139,16 @@ modifiability	10	mɔdi.faiә'bilәti	n. 可变性
 modifiable	9	'mɒdifaiәbl	a. 可修正的, 可变更的, 可修饰的, 可缓和的
 modificand	10	'mɔdifikænd	n. [语]被修饰词, 被限定词
 modification	3	.mɒdifi'keiʃәn	n. 修正, 修饰, 修改	[化] 修饰; 修改
-modifications	10	ˌmɔdəfɪˈkeɪʃənz	n. 缓和( modification的复数形式 ); 限制; 更改; 改变
+modifications	3	ˌmɔdəfɪˈkeɪʃənz	n. 缓和( modification的复数形式 ); 限制; 更改; 改变
 modificative	10	'mɔdifikeitiv	a. 修改的, 更正的, 修饰的
 modificator	10	'mɔdifikeitә	n. 更改者, 修饰语, 修改者
 modificatory	10	'mɒdifikәtәri	a. 起修改作用的
-modified	4	'mɔdifaid	a. 改良的；改进的, 修改的
+modified	3	'mɔdifaid	a. 改良的；改进的, 修改的
 modifier	8	'mɒdifaiә	n. 修正的人, 修饰语	[计] 修改量
-modifiers	10	'mɒdɪfaɪəz	n. 调节器( modifier的复数形式 ); <语>修饰语
-modifies	10	ˈmɔdifaiz	v. 修改, 更改( modify的第三人称单数 ); 改变; 修饰; 缓和
+modifiers	8	'mɒdɪfaɪəz	n. 调节器( modifier的复数形式 ); <语>修饰语
+modifies	3	ˈmɔdifaiz	v. 修改, 更改( modify的第三人称单数 ); 改变; 修饰; 缓和
 modify	3	'mɒdifai	vt. 修正, 变更, 修饰, 缓和, 减轻	vi. 被修改	[计] 修改
-modifying	10	ˈmɔdifaiŋ	v. 修改, 更改( modify的现在分词 ); 改变; 修饰; 缓和
+modifying	3	ˈmɔdifaiŋ	v. 修改, 更改( modify的现在分词 ); 改变; 修饰; 缓和
 modigliani	5		n. (Modigliani)人名；(意、英)莫迪利亚尼	莫迪利亚尼
 modillion	10	mәu'diljәn	n. 飞檐托饰
 modillioned	10	mə'dɪljən	n. 【建筑学】飞檐托饰
@@ -8158,18 +8158,18 @@ modistae	10	mәj'distɑi	[单复同]<拉>n.[总称]中世纪语法学家
 modiste	10	mәu'di:st	n. 女时装裁缝
 modlibovite	10	'mɔdlibәvait	云橄黄煌岩
 modom	10	'mɔdәm	n. <口>=madam
-mods	10	mɔdz	abbr. 载人的轨道研究站（manned orbital development station）
+mods	5	mɔdz	abbr. 载人的轨道研究站（manned orbital development station）
 modulability	10	,mɔdjulә'biliti	n. 调制能力, 调制本领
 modular	5	'mɒdjulә	a. 模数的, 有标准组件的	[计] 积木式的; 模块化的
 modularize	10	'mɔdjulәraiz	v. 模块化
 modulate	6	'mɒdjuleit	vt. 调整, 使转调, 控制	vi. 转调, 调制
-modulated	8	'mɔdjuleitid	a. 已调的；被调的
-modulates	10	ˈmɔdʒəˌleɪts	v. 调整( modulate的第三人称单数 ); （对波幅、频率的）调制; <音>转调; 调整或改变（嗓音）的音调
+modulated	6	'mɔdjuleitid	a. 已调的；被调的
+modulates	6	ˈmɔdʒəˌleɪts	v. 调整( modulate的第三人称单数 ); （对波幅、频率的）调制; <音>转调; 调整或改变（嗓音）的音调
 modulation	7	.mɒdju'leiʃәn	n. 调制, 调节, 语调	[计] 调制
 modulator	8	'mɒdjuleitә	n. 调节人, 调光器, 调制器	[医] 调制器, 调幅器
 modulatory	10	'mɒdjulәtәri	a. 调制的
 module	2	'mɒdju:l	n. 组件, 模数	[计] 模块
-moduli	10	'mɔdjulai	n. 模（模件；基本单位）
+moduli	6	'mɔdjulai	n. 模（模件；基本单位）
 modulization	10	,mɔdjulai'zeiʃәn	模数化
 modulus	6	'mɒdjulәs	n. 标准, 系数, 模数	[化] 模量
 modumite	10	'mәudәmait	霞辉斜长岩
@@ -8199,7 +8199,7 @@ mogitocia	10	,mɔdʒi'tәuʃiә	难产
 mogo	10	'mәj^әj	n. <澳>(土著居民用的)短柄小石斧[新南威尔士土著语]
 mogul	5	mәu'^ʌl, 'mәu^ʌl	n. 大人物, 有权势的人
 mogullizer	10	'mәu^әlizә	真空浸渗设备
-moguls	10	'məʊɡlz	n. 雪上特技; 大人物( mogul的复数形式 ); 巨头; 大亨; 莫卧儿人(16世纪到19世纪印度的穆斯林统治者)
+moguls	5	'məʊɡlz	n. 雪上特技; 大人物( mogul的复数形式 ); 巨头; 大亨; 莫卧儿人(16世纪到19世纪印度的穆斯林统治者)
 moha	10	'məʊhə	n. （梵语）愚痴, 现代常用的"马大哈"、“马虎”等词可能与此词有关。
 mohair	8	'mәuhєә	n. 马海毛	a. 马海毛制的
 mohamad	9		n. (Mohamad)人名；(阿拉伯、印尼)穆罕默德
@@ -8213,7 +8213,7 @@ mohavite	10	mәu'hɑ:vait	八面硼砂
 mohawk	8	'mәuhɒ:k	n. 莫霍克族, 莫霍克语, 前刃变后刃溜冰半周跳
 mohawking	10	'məuhɔ:k	n. 莫霍克人(居住在美国纽约州和加拿大的北美印第安人)；莫霍克语	adj. 莫霍克人的；莫霍克语的
 mohawkite	10	'mәuhɔ:kait	砷铜矿
-mohawks	10	ˈməuhɔ:ks	n. （北美印第安人中的）莫霍克人( Mohawk的复数形式 ); 莫霍克步; （莫霍克人说的）易洛魁语; 马希坎式发型
+mohawks	8	ˈməuhɔ:ks	n. （北美印第安人中的）莫霍克人( Mohawk的复数形式 ); 莫霍克步; （莫霍克人说的）易洛魁语; 马希坎式发型
 mohel	10	'mәjәl,mәj'heil	<希伯来>n.(犹太教)割礼执行人
 mohican	9	mәu'hi:kәn	n. 马希坎人
 mohsite	10	mәu'sait	钛铁矿
@@ -8221,7 +8221,7 @@ mohur	10	'mәuhә	印度旧金币名(值15卢比)
 moi	7		abbr. 惯性矩（Moment of Inertia）；感染复数（Multiplicity of Infection）
 moider	10	'mɒidә	vt. 使混乱, 迷惑
 moidore	10	'mɒidɒ:	n. 莫艾多(葡萄牙旧金币)
-moieties	10	ˈmɔɪɪti:z	n. 一半( moiety的名词复数 ); （两个组成部分中的一）部分
+moieties	9	ˈmɔɪɪti:z	n. 一半( moiety的名词复数 ); （两个组成部分中的一）部分
 moiety	9	'mɒiәti	n. 一半, 一部分, 应得之份	[医] 等分, 一半, 一部分
 moil	10	mɒil	vi. 辛劳工作, 忙碌工作, 焦虑	n. 辛苦, 劳苦, 泥潭
 moiled	10	mɔild	v. 辛苦工作, 做苦工( moil的过去式和过去分词 )
@@ -8236,10 +8236,10 @@ moissanite	10	'mɔisænait	碳硅石
 moissite	10	'mɔisait	铁泥矿
 moist	4	mɒist	a. 潮湿的, 多雨的, 感伤的, 含泪的	[医] 湿的
 moisten	6	'mɒisәn	vt. 弄湿	vi. 变潮湿
-moistened	8		a. 弄湿的
-moistening	10	'mɔisniŋ	润湿
-moistens	10	ˈmɔɪsənz	v. （使）变得潮湿, 变得湿润( moisten的第三人称单数 )
-moister	10	mɔistə	a. 潮湿的, 微湿的( moist的比较级 )
+moistened	6		a. 弄湿的
+moistening	6	'mɔisniŋ	润湿
+moistens	6	ˈmɔɪsənz	v. （使）变得潮湿, 变得湿润( moisten的第三人称单数 )
+moister	4	mɔistə	a. 潮湿的, 微湿的( moist的比较级 )	a. 潮湿的, 多雨的, 感伤的, 含泪的	[医] 湿的
 moistify	10	'mɔistifai	vt.<古><谑>=moisten
 moistly	9	'mɒistli	adv. 濡湿地, 有湿气地, 潮湿地
 moistness	8		n. 湿
@@ -8251,9 +8251,9 @@ moisturise	9	'mɔɪstʃəraɪz	vt. 给…增加水分, 使湿润
 moisturiser	8		n. moisturize的变形
 moisturising	8		(moisturise 的现在分词) vt. 给…增加水分, 使湿润
 moisturize	8	'mɒistʃәraiz	vi. 增加湿气, 增加水分	vt. 使增加水分
-moisturized	10	'mɔɪstʃəˌraɪzd	v. 给…增加水分, 使湿润( moisturize的过去式和过去分词 )
+moisturized	8	'mɔɪstʃəˌraɪzd	v. 给…增加水分, 使湿润( moisturize的过去式和过去分词 )
 moisturizer	6	ˈmɔɪstʃəraɪzə(r)	n. 润肤霜; 保湿霜
-moisturizes	10	ˈmɔɪstʃəˌraɪziz	v. 给…增加水分, 使湿润( moisturize的第三人称单数 )
+moisturizes	8	ˈmɔɪstʃəˌraɪziz	v. 给…增加水分, 使湿润( moisturize的第三人称单数 )
 moisturizing	7	ˈmɔɪstʃəˌraɪzɪŋ	v. 给…增加水分, 使湿润( moisturize的现在分词 )
 moisty	10	'mɔisti	a. [常与misty连用]潮湿的
 moither	10	'mɔiðә(r)	vt.使混乱, 迷惑
@@ -8270,7 +8270,7 @@ molal	10	'mәulәl	(重量)克分子的
 molar	6	'mәulә	a. 磨碎的, 臼齿的, 摩尔的, 克分子的	n. 臼齿, 磨牙
 molarity	10	mәu'læriti	n. 克分子浓度, 容模	[化] 体积摩尔浓度; 体积克分子浓度(中英文均已废除)
 molarization	10	,mәulæri'zeiʃәn	成臼齿作用
-molars	10	məʊ'ləz	n. 臼齿, 磨牙( molar的复数形式 )
+molars	6	məʊ'ləz	n. 臼齿, 磨牙( molar的复数形式 )	a. 磨碎的, 臼齿的, 摩尔的, 克分子的	n. 臼齿, 磨牙
 molasses	6	mә'læsiz	n. 糖蜜	[化] 糖蜜; 废糖蜜
 molassigenic	10	mә,læsi'dʒenik	(形)成(糖)蜜的
 molcohesion	10	'mәulkә'hi:ʒәn	分子内聚力
@@ -8279,7 +8279,7 @@ moldable	9	'mәuldәbl	[化] 可模压的; 适于模压的
 moldavia	8	mɔl'deivjә	摩尔达维亚(苏联加盟共和国), 摩尔达维亚人
 moldavian	8	mɔl'deiviən; -vjən	n. 摩尔达维亚人, 摩尔达维亚语	a. 摩尔达维亚人的；摩尔达维亚的
 moldboard	10	'mәuldbɒ:d	n. 犁壁, 推土板, 模板
-molded	7		a. 造形的；模塑的
+molded	4		a. 造形的；模塑的
 molder	8	'mәuldә	vi. 腐朽, 崩塌	vt. 使腐朽, 使崩塌	n. 造模者, 铸模工
 moldered	10	'məuldə	vi. 腐朽；崩塌	n. 铸工；造模者；砂模技工	vt. 使…崩塌；使…腐朽	n. (Molder)人名；(捷、罗、葡)莫尔德
 moldering	9	'məuldəriŋ	v. 腐朽；崩坏；使腐朽(molder的现在分词)
@@ -8303,15 +8303,15 @@ molecular mass	4	məˈlekjələ mæs	分子量
 molecularity	10	mәu.lekju'læriti	n. 分子状态, 分子性	[化] 反应分子数
 molecule	3	'mɒlikju:l	n. 分子, 些微	[化] 分子
 molehill	8	'mәulhil	n. 鼹鼠丘, 琐事
-molehills	10	'məʊlhɪlz	n. （由鼹鼠打洞扒出的泥土堆成的）鼹鼠丘, 无意义的事, 小困难（或障碍）( molehill的复数形式 )
+molehills	8	'məʊlhɪlz	n. （由鼹鼠打洞扒出的泥土堆成的）鼹鼠丘, 无意义的事, 小困难（或障碍）( molehill的复数形式 )
 molelike	10	'mәjllaik	a. 似鼹鼠的
 moleskin	8	'mәulskin	n. 鼹鼠皮, 斜纹棉布, 斜纹棉布裤
 molest	5	mә'lest	vt. 妨碍, 干扰, 调戏	[法] 调戏, 作弄, 恶意干涉
 molestation	6	.mәule'steiʃәn	n. 调戏, 干扰, 妨碍	[法] 干扰, 调戏, 作弄
-molested	9	məˈlestid	v. 骚扰( molest的过去式和过去分词 ); 干扰; 调戏; 猥亵
+molested	5	məˈlestid	v. 骚扰( molest的过去式和过去分词 ); 干扰; 调戏; 猥亵
 molester	7	mə'lestə	n. 猥亵者；性骚扰者
-molesting	10	məˈlestɪŋ	v. 骚扰( molest的现在分词 ); 干扰; 调戏; 猥亵
-molests	10	məˈlests	n. 骚扰( molest的名词复数 ); 干扰; 调戏; 猥亵	v. 骚扰( molest的第三人称单数 ); 干扰; 调戏; 猥亵
+molesting	5	məˈlestɪŋ	v. 骚扰( molest的现在分词 ); 干扰; 调戏; 猥亵
+molests	5	məˈlests	n. 骚扰( molest的名词复数 ); 干扰; 调戏; 猥亵	v. 骚扰( molest的第三人称单数 ); 干扰; 调戏; 猥亵
 molesworth	8		n. (Molesworth)人名；(英)莫尔斯沃思
 molgogger	10	'mɔl^ɔ^ә	导向滚柱
 molina	9		莫利纳（人名）
@@ -8329,28 +8329,28 @@ molliclavine	10	'mɔliklә,vi:n	软麦角碱
 mollie	8	'mɔli	n. 帆鳍鳉（等于mollienisia）
 mollient	10	'mɔliәnt	n. 软化剂, 缓和剂	v. 使柔软
 mollification	10	.mɒlifi'keiʃәn	n. 缓和, 减轻, 抚慰	[化] 软化; 软化作用
-mollified	10	ˈmɔləˌfaɪd	v. 使变软, 使平静, 抚慰( mollify的过去式和过去分词 )
+mollified	7	ˈmɔləˌfaɪd	v. 使变软, 使平静, 抚慰( mollify的过去式和过去分词 )
 mollifier	10	'mɔlifaiә	安慰者
-mollifies	10	ˈmɔləˌfaɪz	v. 使变软, 使平静, 抚慰( mollify的第三人称单数 )
+mollifies	7	ˈmɔləˌfaɪz	v. 使变软, 使平静, 抚慰( mollify的第三人称单数 )
 mollify	7	'mɒlifai	vt. 平息, 缓和, 减轻, 使变软
-mollifying	10	'mɔlifaiiŋ	a. 抚慰的；使软化的；使缓和的
+mollifying	7	'mɔlifaiiŋ	a. 抚慰的；使软化的；使缓和的
 molloy	8		n. (Molloy)人名；(英)莫洛伊
-molls	10	mɔl	n. 情妇；妓女
+molls	8	mɔl	n. 情妇；妓女
 mollusc	7	'mɔlәsk	n. 软体动物	[医] 软体动物
 molluscan	9	mɔ'lʌskәn	a. [动]软体动物的, 似软体动物的
 molluscicidal	10	mɔ,lʌski'saidəl; mə-	a. molluscicide的变形
 molluscicide	10	mɔ'lʌsisaid	n. 软体动物杀灭剂,灭螺剂(亦作molluscacide)
 mollusciciding	10	mɔ'lʌskisaid; mə-	n. 软体动物杀灭剂，灭螺剂，杀贝剂[亦作 molluscacide]
 molluscoid	10	mә'lʌskɒid	a. 软体动物似的, 拟软体动物门的	n. 拟软体动物
-molluscs	10	'mɑ:ləsk	n. <动>软体动物( mollusc的复数形式 ); 贝类
+molluscs	7	'mɑ:ləsk	n. <动>软体动物( mollusc的复数形式 ); 贝类
 mollusk	7	'mɔlәsk	n. 软体动物	[医] 软体动物
 molluskan	10	mɔ'lʌskәn,mә-	a. & n.<美>=molluscan
 mollusks	10	'mɒlʌsks	软体动物类
 molly	4	'mɔli	n. [俚]懦夫；娘娘腔的男人
 mollycoddle	9	'mɒlikɒdl	n. 女性化的男人, 娇生惯养的人, 伪善的人	vt. 溺爱, 娇养
-mollycoddled	10	ˈmɔli:ˌkɔdld	v. 娇养, 宠坏( mollycoddle的过去式和过去分词 )
-mollycoddles	10	ˈmɔli:ˌkɔdlz	v. 娇养, 宠坏( mollycoddle的第三人称单数 )
-mollycoddling	10	ˈmɔli:ˌkɔdlɪŋ	v. 娇养, 宠坏( mollycoddle的现在分词 )
+mollycoddled	9	ˈmɔli:ˌkɔdld	v. 娇养, 宠坏( mollycoddle的过去式和过去分词 )
+mollycoddles	9	ˈmɔli:ˌkɔdlz	v. 娇养, 宠坏( mollycoddle的第三人称单数 )
+mollycoddling	9	ˈmɔli:ˌkɔdlɪŋ	v. 娇养, 宠坏( mollycoddle的现在分词 )
 mollymawk	10	'mɔlimɔ:k	n. 大海鸟(泛指海燕、信天翁等海洋鸟)
 moloney	9		n. (Moloney)人名；(英)莫洛尼	莫洛尼
 molossus	10	mә'lɔsәs	n. (古典韵律学中的)3个长音节构成的音步
@@ -8359,11 +8359,11 @@ moloxide	10	mә'lɔksaid	分子氧化物
 molozonide	10	mәu'lәuzәu,naid	分子臭氧化物
 molsink	10	'mәul'siŋk	分子沉(陷)
 molt	8	mәult	n. 换毛, 脱皮, 脱落物	v. 脱毛, 换毛
-molted	10	məʊltid	v. 换羽, 脱毛( molt的过去式和过去分词 )
-molten	6	'mәultәn	a. 熔化的, 炽热的, 铸造的	melt的过去分词
-molting	9	'mәultiŋ	[医] 蜕皮, 换羽
+molted	8	məʊltid	v. 换羽, 脱毛( molt的过去式和过去分词 )
+molten	3	'mәultәn	a. 熔化的, 炽热的, 铸造的	melt的过去分词
+molting	8	'mәultiŋ	[医] 蜕皮, 换羽
 molto	10	'mɔltәu	adv. 甚；非常
-molts	10	məʊlts	v. 换羽, 脱毛( molt的第三人称单数 )
+molts	8	məʊlts	v. 换羽, 脱毛( molt的第三人称单数 )	n. 换毛, 脱皮, 脱落物	v. 脱毛, 换毛
 molucca	9		摩鹿加群岛
 moluranite	10	mә'ljuәrә,nait	黑钼铀矿, 多水钼铀矿
 moly	10	'mәuli	n. 有白花和黑根的魔草
@@ -8402,7 +8402,7 @@ momism	10	'mɒmizәm	n. 母亲主义, 过度依赖母亲
 momma	6		n. 妈咪
 mommas	10	ˈmɑ:məz	n. <口>妈妈（尤儿语）( momma的复数形式 ); （雌性哺乳动物的）乳房; （雄性哺乳动物的）乳房残迹
 mommie	9		姆米
-mommies	10	ˈmɔmi:z	n. <儿>妈咪( mommy的复数形式 )
+mommies	5	ˈmɔmi:z	n. <儿>妈咪( mommy的复数形式 )	n. 妈咪
 mommy	5	'mɒmi	n. 妈咪
 mompei	10	'mɔmpe	<日>n.(日本妇女劳动时穿的)裙裤
 momus	10	'mәumәs	n. 莫摩斯(非难之神), 爱挑剔的人, 难缠的人
@@ -8437,20 +8437,20 @@ monarchess	10	'mɔnәkis,-ɑ:k-	n. 女君主,女王,女皇
 monarchial	10	mɔ'nɑ:kiәl	a. (=monarchical)国王的, 帝王风度的
 monarchic	9	mɔ'nɑ:kik	a. 君主的, 君主政体的, 君主政治的
 monarchical	8	mɔ'nɑ:kikәl	a. 君主的, 君主政体的, 君主政治的
-monarchies	10	ˈmɔnəkiz	n. 君主统治( monarchy的名词复数 ); 君主制度; 君主国; 君主及其家庭成员
+monarchies	4	ˈmɔnəkiz	n. 君主统治( monarchy的名词复数 ); 君主制度; 君主国; 君主及其家庭成员
 monarchism	10	'mɒnәkizm	n. 君主主义, 君主政体
 monarchist	8	'mɒnәkist	n. 君主主义者
 monarchistic	10	,mɔnɑ:'kistik	君主主义的, 君主政治的
-monarchists	10	ˈmɔnəkists	n. 君主制主义者( monarchist的复数形式 )
+monarchists	8	ˈmɔnəkists	n. 君主制主义者( monarchist的复数形式 )
 monarchize	10	'mɒnəkaɪz	vi. 像君主那样统治, 实行君主统治	vt. 使君主政体化; 对...实行君主统治
 monarchizer	10	'mɒnəkaɪz	vi. 像君主那样统治, 实行君主统治	vt. 使君主政体化；对…实行君主统治
-monarchs	10	ˈmɔnəks	n. 君主, 帝王( monarch的复数形式 )
+monarchs	4	ˈmɔnəks	n. 君主, 帝王( monarch的复数形式 )
 monarchy	4	'mɒnәki	n. 君主政体, 君主国, 君主政治	[法] 君主政体, 君主制度, 君主国
 monarsenous	10	mɔnɑ:'senәs	一雄多雌的
 monascus	10	'mɔnәskәs	红曲霉
 monaster	10	mɔ'næstә	单星体
 monasterial	10	.mɒnәs'tiәriәl	a. 僧院的, 修道院的, 修道生活的
-monasteries	10	'mɒnəstrɪz	n. 修道院( monastery的名词复数 )
+monasteries	4	'mɒnəstrɪz	n. 修道院( monastery的名词复数 )
 monastery	4	'mɒnәstәri	n. 修道院, 僧侣
 monastic	5	mә'næstik	a. 修道院的, 僧尼的, 寺院的, 庙宇的, 禁欲生活的	n. 修道士
 monastical	10	mә'næstikәl	a. 僧院的, 出家的
@@ -8485,15 +8485,15 @@ monet	7		n. 莫奈（人名, 法国画家）
 monetarily	8	'mʌnitәrili	adv. 在货币问题上, 从金钱角度, 财政上
 monetarism	8	'mʌnitәrizәm	[经] 货币主义
 monetarist	7	'mʌnitәrist,'mɔn-	[经]n.货币主义者
-monetarists	10	ˈmʌnitərists	n. 货币主义者( monetarist的复数形式 )
+monetarists	7	ˈmʌnitərists	n. 货币主义者( monetarist的复数形式 )
 monetary	3	'mʌnitәri	a. 货币的, 金钱的	[经] 货币的, 金融的
 monetary value	3	ˈmʌnitəri ˈvælju	币值，货币价值
 monetise	10	'mʌnitaiz	vt. 使货币化；把…定位法定货币（等于monetize）
 monetization	9	.mʌnitai'zeiʃәn	n. 定为货币, 作为货币, 货币铸造
 monetize	8	'mʌnitaiz	vt. 定为货币, 铸造成货币
-monetized	10	ˈmʌnitaizd	a. 货币化, 定制成货币的	v. 定为货币, 铸造成货币( monetize的过去式和过去分词 )
-monetizes	10	ˈmʌnitaiziz	v. 定为货币, 铸造成货币( monetize的第三人称单数 )
-monetizing	10	ˈmʌnitaizɪŋ	v. 定为货币, 铸造成货币( monetize的现在分词 )
+monetized	8	ˈmʌnitaizd	a. 货币化, 定制成货币的	v. 定为货币, 铸造成货币( monetize的过去式和过去分词 )
+monetizes	8	ˈmʌnitaiziz	v. 定为货币, 铸造成货币( monetize的第三人称单数 )
+monetizing	8	ˈmʌnitaizɪŋ	v. 定为货币, 铸造成货币( monetize的现在分词 )
 money	1	'mʌni	n. 金钱, 一笔款, 财富, 货币, 金额	[经] 货币, 金钱, 财产
 money belt	3	ˈmʌni belt	n. 可存放现金的腰带
 money crop	3		供出售的农作物
@@ -8528,28 +8528,28 @@ moneymaker	7	ˈmʌnimeɪkə(r)	n. 很会赚钱的人
 moneymaking	10	'mʌni.meikiŋ	a. 热心赚钱的；会赚钱的；赚钱的
 moneyman	9	'mʌnimæn	n. 金融家, 投资者
 moneymonger	10	'mʌni,mʌŋ^ә(r),-,mɔŋ-	n. 放债的人, 放利者
-moneys	10	ˈmʌniz	n. 钱币, 钞票( money的名词复数 ); 款项, 钱款
+moneys	1	ˈmʌniz	n. 钱币, 钞票( money的名词复数 ); 款项, 钱款
 mong	10	mɔŋ	n. [澳俚]杂种狗
 monged	10	mɔŋ	n. [澳大利亚俚语]杂种狗
 mongeese	10	'mɔŋ^i:s	mongoose的复数
 monger	8	'mʌŋgә	n. 商人, ...商, ...贩	vt. 贩卖, 传播
-mongering	10	'mʌŋ^әriŋ	v. 买卖	a. 买卖的
+mongering	8	'mʌŋ^әriŋ	v. 买卖	a. 买卖的
 monging	10	'mʌŋ^iŋ	n. 商人, 贩子, 中间人
 mongo	10	'mɔŋ^әu	蒙戈(蒙古货币名, 等于1/100图格里克)
 mongol	7	'mɔŋ^ɔl	n. 先天愚型病患者
 mongolia	7	mɒŋ'gәuljә	n. 蒙古
 mongolian	7	mɒŋ'gәuljәn	n. 蒙古人, 属于蒙古人种的人, 蒙古语, 先天愚型患者	a. 蒙古人的, 蒙古语的, 先天愚型的
-mongolians	10	mɔŋˈgəʊli:ənz	n. 蒙古人, 蒙古国民, 蒙古语( Mongolian的名词复数 )
+mongolians	7	mɔŋˈgəʊli:ənz	n. 蒙古人, 蒙古国民, 蒙古语( Mongolian的名词复数 )
 mongolism	10	mɒŋ'gәulizm	n. 先天愚型	[医] 先天愚型, 伸舌样白痴
 mongoloid	9	'mɒŋgәlɒid	a. 象蒙古人的, 蒙古人种的, 先天愚型的	n. 属于蒙古人种的人, 先天愚型样者
-mongols	10	ˈmɔŋgəlz	n. 蒙古人( Mongol的名词复数 )
+mongols	7	ˈmɔŋgəlz	n. 蒙古人( Mongol的名词复数 )
 mongoose	7	'mɔŋɡu:s. mɔn-	n. 猫鼬；獴狐猴（等于mongoose lemur）
-mongooses	10	ˈmɔŋɡu:siz	n. 猫鼬( mongoose的复数形式 )
+mongooses	7	ˈmɔŋɡu:siz	n. 猫鼬( mongoose的复数形式 )	n. 猫鼬；獴狐猴（等于mongoose lemur）
 mongrel	7	'mʌŋgrәl	n. 杂种, 杂种狗, 混血儿	a. 杂种的, 混血儿的
 mongrelise	10	'mʌŋ^rәlaiz, 'mɔŋ-	vt.<主英> = mongrelize
 mongrelization	10	,mʌŋ^rәli'zei-ʃәn	[蔑]种族混杂
 mongrelize	10	'mʌŋɡrɪlaɪz	v. （种族主义者污蔑性用语）使血统混合, 使成杂种, 使成混合种
-mongrels	10	ˈmʌŋgrəlz	n. 杂种狗( mongrel的复数形式 ); 混合物
+mongrels	7	ˈmʌŋgrəlz	n. 杂种狗( mongrel的复数形式 ); 混合物
 monheimite	10	'mɔnhei,mait	铁菱锌矿
 monial	10	'mәjniәl	n. <古>=mullion
 monica	5	'mɔnikә	n. 莫尼卡（女子名）
@@ -8557,7 +8557,7 @@ monicanmycin	10	mɔnikәn'maisin	摩尼卡霉素
 monicker	10	'mɒnikә	n. 标记, 外号
 monie	8		n. 莫尼（女子名）
 monied	8	'mʌnid	a. 有钱的(作定语用)
-monies	10	'mʌniz	n. 货币；金钱（money的复数形式）
+monies	5	'mʌniz	n. 货币；金钱（money的复数形式）	a. [英俚]许多的（等于many）
 monika	8		n. 莫妮卡；莫尼卡（女子名）
 moniker	7	'mɔnikә(r)	n. 名字, 绰号
 monikers	10	ˈmɔnikəz	n. 名字，绰号( moniker的名词复数 )
@@ -8575,9 +8575,9 @@ monite	10	'mәunait	黄胶磷矿, 碳磷灰石
 monition	10	mәu'niʃәn	n. 忠告, 训诫, 警告	[法] 通告, 告诫, 警告
 monitor	3	'mɒnitә	n. 监督器, 级长, 监听员, 班长, 监视器, 告诫物	v. 监视, 监听, 监督	[计] 监视器, 监视程序; 监视
 monitor lizard	5		巨蜥
-monitored	8		v. 指导, 检测；监控（monitor的过去分词）
+monitored	3		v. 指导, 检测；监控（monitor的过去分词）
 monitorial	10	.mɒni'tɒ:riәl	a. 级长的, 使用监听器的, 告诫的
-monitoring	4	'mɔnitәriŋ	[计] 监控, 监督, 监视	[经] 检验, 检查, 控制
+monitoring	3	'mɔnitәriŋ	[计] 监控, 监督, 监视	[经] 检验, 检查, 控制
 monitorship	10	'mɒnɪtəʃɪp	n. 级长或学生纠查的职务
 monitory	10	'mɒnitәri	a. 训诫的	n. 诫谕信
 monitress	10	'mɔnitris	n. 女班长, 女级长
@@ -8657,7 +8657,7 @@ monochronic	10	,mɔnәu'krɔnik	出现一次的
 monocin	10	'mɔnәsin	单核细胞增多性李氏杆菌素
 monocle	8	'mɒnәkl	n. 单片眼镜	[医] 单眼镜, 单眼绷带
 monocled	10	'mɔnәkld	a. 戴单眼镜的
-monocles	10	ˈmɔnəklz	n. 单片眼镜( monocle的复数形式 )
+monocles	8	ˈmɔnəklz	n. 单片眼镜( monocle的复数形式 )	n. 单片眼镜	[医] 单眼镜, 单眼绷带
 monoclimax	10	,mɔnә'klaimæks	[生态]单元(演替)顶极
 monoclinal	10	.mɒnәu'klainәl	a. 单斜的
 monocline	10	'mɒnәuklain	n. 单斜
@@ -8732,12 +8732,12 @@ monogram	8	'mɒnәgræm	n. 字母组合	[法] 交织文字, 字母图案
 monogrammatic	10	,mɔnəɡrə'mætik	a. monogram的变形
 monogrammed	8	'mɔnә^ræmd	a. 有交织字母(或花押字)的
 monogrammic	10	,mɔnə'ɡræmik	a. monogram的变形
-monograms	10	ˈmɔnəuɡræmz	n. 字母组合( monogram的复数形式 )
+monograms	8	ˈmɔnəuɡræmz	n. 字母组合( monogram的复数形式 )	n. 字母组合	[法] 交织文字, 字母图案
 monograph	6	'mɒnәgrɑ:f	n. 专题论文, 专著, 专刊	vt. 写专题论文
 monographer	10	mɒ'nɒgrәfә	n. 专题论文作者
 monographic	9	.mɒnәu'græfik	a. 专题论文的
 monographist	10	mɔ'nɔ^rәfist,mә-	n. 专题论文作家
-monographs	10	ˈmɔnəˌgræfs	n. 专著, 专论( monograph的复数形式 )
+monographs	6	ˈmɔnəˌgræfs	n. 专著, 专论( monograph的复数形式 )
 monography	10	mɔ'nɔ^rәfi,mә-	n. 专论
 monogynopaedium	10	'mɔnәdʒi,nɔ'pidiәm	母子共居
 monogynous	10	mɒ'nɒdʒinәs	a. 一妻制的
@@ -8767,7 +8767,7 @@ monoliphic	10	,mɔnәu'lifik	单块的
 monolith	7	'mɒnәuliθ	n. 巨型独石, 大独石碑
 monolithic	6	.mɒnәu'liθik	a. 独石的, 完全统一的, 整体的	[化] 整体(铸,烧结)的; 龟甲网衬里; 单片; 单块
 monolithologic	10	,mɔnәu,liθә'lɔdʒik	单岩性的
-monoliths	10	ˈmɔnəuliθs	n. 独块巨石, 整体塑制品( monolith的复数形式 )
+monoliths	7	ˈmɔnəuliθs	n. 独块巨石, 整体塑制品( monolith的复数形式 )
 monolobular	10	'mɔnә'lɔbjulә	单裂片的
 monolocular	10	'mɔnә,lɔkjulә	单室的
 monolog	10	'mɔnәulɔ^	n. 独白, 独脚戏, 独白场面, (非正式)(贬)滔滔不绝的话
@@ -8776,7 +8776,7 @@ monological	9		a. 独白的, 独白式的
 monologist	9	mɔ'nɔlәdʒist,-^ist,'mɔnә,lɔ^ist	n. 独白者
 monologize	10	mɒ'nɒlәdʒaiz	vi. 独白, 发长篇大论
 monologue	5	'mɔnәlɔ^	n. 独白, 独脚戏, 独白场面, (非正式)(贬)滔滔不绝的话
-monologues	10	ˈmɔnəlɔɡz	n. （戏剧）长篇独白( monologue的复数形式 ); 滔滔不绝的讲话; 独角戏
+monologues	5	ˈmɔnəlɔɡz	n. （戏剧）长篇独白( monologue的复数形式 ); 滔滔不绝的讲话; 独角戏
 monologuist	10	'mɔnә,lɔ^ist	n. 独白者, 自言自语者
 monologuize	10	'mɔnә,lɔ^aiz	vi.发表长篇大论, [戏]独白, 表演独角戏
 monology	10	mɒ'nɒlədʒɪ	n. 自言自语; 独白（等于monologue）
@@ -8840,17 +8840,17 @@ monopode	10	'mɔnәu,pәud	a. 单足的,独脚的
 monopolar	10	,mɔnә'pәulә	单极的
 monopole	9	'mɔnәpәul	[计] 单级
 monopoler	10	'mɒnəpəʊl	n. 【电工学】单极；(磁)单极子；【无线电】单极天线
-monopolies	10	məˈnɔpəliz	n. 垄断( monopoly的名词复数 ); 专卖; 垄断权; 专利权
+monopolies	3	məˈnɔpəliz	n. 垄断( monopoly的名词复数 ); 专卖; 垄断权; 专利权
 monopolise	7	mә'nɔpәlaiz	vt. 垄断, 独占, 专营, 专利
 monopolism	10	mә'nɔpәlizәm	n. 垄断主义, 垄断制度	[经] 垄断主义(制度)
 monopolist	8	mɒ'nɒpәlist	n. 垄断者, 专卖者, 垄断论者	[经] 垄断者, 专利者
 monopolistic	7	mә.nɒpә'listik	a. 垄断性的, 专卖的, 垄断论者的
 monopolization	8	mә.nɒpәlai'zeiʃәn	n. 独占, 专卖	[经] 专利, 垄断
 monopolize	7	mә'nɒpәlaiz	vt. 独占, 垄断	[经] 垄断, 专营, 专利
-monopolized	9	məˈnɔpəˌlaɪzd	v. 垄断( monopolize的过去式和过去分词 ); 独占; 专卖; 专营
+monopolized	7	məˈnɔpəˌlaɪzd	v. 垄断( monopolize的过去式和过去分词 ); 独占; 专卖; 专营
 monopolizer	10	mә'nɒpәlaizә	n. 垄断者
-monopolizes	10	məˈnɔpəˌlaɪziz	n. 垄断( monopolize的名词复数 ); 独占; 专卖; 专营	v. 垄断( monopolize的第三人称单数 ); 独占; 专卖; 专营
-monopolizing	10	məˈnɔpəˌlaɪzɪŋ	v. 垄断( monopolize的现在分词 ); 独占; 专卖; 专营
+monopolizes	7	məˈnɔpəˌlaɪziz	n. 垄断( monopolize的名词复数 ); 独占; 专卖; 专营	v. 垄断( monopolize的第三人称单数 ); 独占; 专卖; 专营
+monopolizing	7	məˈnɔpəˌlaɪzɪŋ	v. 垄断( monopolize的现在分词 ); 独占; 专卖; 专营
 monopoly	3	mә'nɒpәli	n. 垄断, 专卖权, 独占事业	[经] 垄断, 专利品, 垄断(权)独占
 monopolylogue	10	,mɔnә'pɔlilɔ^	n. [戏]( 一人扮演多种角色的) 单人多角戏
 monoprint	10	'mɔnәuprint	油涂料印刷品
@@ -8865,7 +8865,7 @@ monopteros	10	mɔ'nɔptәrɔs	n. 圆形外柱廊式建筑(尤指庙宇)
 monopterous	10	mɔ'nɔptәrәs	单翅的
 monopyrenous	10	mɒnɒ'paɪrenəs	单核的
 monorail	8	'mɒnәreil	n. 单轨铁路	[化] 单轨梁
-monorails	10	ˈmɔnəˌreɪlz	n. 单轨（铁路）( monorail的复数形式 ); 单轨索道
+monorails	8	ˈmɔnəˌreɪlz	n. 单轨（铁路）( monorail的复数形式 ); 单轨索道
 monorailway	10	,mɔnә'reilwei	独轨铁路
 monorchid	10	mɔ'nɔ:ki:d	a. 单睾丸的, 单侧隐睾的
 monoreactant	10	,mɔnәuri(:)'æktәnt	单元燃料, 单一反应物
@@ -8912,7 +8912,7 @@ monosyllabicity	10	'mɔnəu,silə'bisəti	n. monosyllabic的变形
 monosyllabism	10	,mɔnәj'silәbizәm	n. [语]单音节性
 monosyllable	8	'mɒnәusilәbl	n. 单音节词
 monosyllabled	10	'mɒnə(ʊ)sɪləb(ə)l	n. 【语言学】单音节词
-monosyllables	10	ˈmɔnəˌsɪləbəlz	n. 单音节词( monosyllable的复数形式 )
+monosyllables	8	ˈmɔnəˌsɪləbəlz	n. 单音节词( monosyllable的复数形式 )
 monosystem	10	,mɔnәu'sistim	单系
 monotactic	10	'mɔnә'tæktik	构形的单中心规整性
 monotaxis	10	'mɔnә'tæksis	单趋性
@@ -8930,7 +8930,7 @@ monothem	10	'mɔnәðem	单相阶
 monothematic	10	,mɔnәjθi'mætik	a. [音]单主题的
 monothetic	10	,mɔnә'θetik	单生的, 单一生成的
 monotone	7	'mɒnәtәun	a. 单调的	n. 单调
-monotones	10	ˈmɔnəˌtəʊnz	n. 单调的语调, 单调的声音( monotone的复数形式 )
+monotones	7	ˈmɔnəˌtəʊnz	n. 单调的语调, 单调的声音( monotone的复数形式 )
 monotonic	9	mɔnәu'tɔnik	a. 单调的
 monotonically	9	mɒnə'tɒnɪklɪ	adv. 单调地(monotonic的变形)
 monotonicity	10	,mɔnәtә'nisiti	单调性, 单一性
@@ -8966,25 +8966,25 @@ monro	8		n. (Monro)人名；(英)门罗	门罗
 monroe	6	mәn'rәu	n. 门罗（男子名）；门罗（美国第五任总统）
 monrolite	10	mәn'rәu,lait	夕线石
 monrovia	8	mәn'rәuviә	n. 蒙罗维亚（利比里亚首都）
-mons	8	mɔnz	[医] 山, 阜
+mons	5	mɔnz	[医] 山, 阜
 monseigneur	10	mʊŋse'njɜːr	n. 阁下；有此荣衔的人
 monsieur	5	mә'sjә:	n. 先生, 绅士
 monsignor	8	mɔn'si:njә(r)	n. 大人,阁下, 有此荣衔神职者
 monsignorial	10	,mɔnsi:'njɔ:riəl	a. Monsignor的变形
-monsignors	10	mɔnˈsi:njəz	n. <意>阁下（对天主教高级神职教士的尊称）( Monsignor的名词复数 )
+monsignors	8	mɔnˈsi:njəz	n. <意>阁下（对天主教高级神职教士的尊称）( Monsignor的名词复数 )
 monsoon	7	mɒn'su:n	n. 季风, 吹季风的季节, 雨季
 monsoonal	10	mɒn'su:nl	季风的
-monsoons	10	mɒn'su:nz	n. （南亚、尤指印度洋的）季风( monsoon的复数形式 ); （与季风相伴的）雨季; （南亚地区的）雨季
+monsoons	7	mɒn'su:nz	n. （南亚、尤指印度洋的）季风( monsoon的复数形式 ); （与季风相伴的）雨季; （南亚地区的）雨季
 monspubis	10	,mɔnz 'pju:bis	[拉][解]阴阜
 monster	3	'mɒnstә	n. 怪物, 恶人, 巨物	[医] 畸胎
 monster fair	3		大型博览会
 monster truck	3		怪物卡车（游戏名）; 巨轮卡车
 monstering	10	'mɒnstə	n. 怪物；畸形动物(或植物)；丑八怪(指人)	adj. 巨大的，庞大的
-monsters	10	'mɒnstəz	n. 怪物( monster的复数形式 ); 小恶魔; 恶棍; 坏人
+monsters	3	'mɒnstəz	n. 怪物( monster的复数形式 ); 小恶魔; 恶棍; 坏人
 monstrance	9	'mɔnstrәns	n. 圣体匣
 monstripara	10	mɔn'stripәrә	产畸胎者
 monstrometer	10	mɔn'strɔmitә	坑道钻孔方向计
-monstrosities	10	mɔnˈstrɔsɪti:z	n. 庞然大物, 怪物, 巨兽( monstrosity的名词复数 )
+monstrosities	7	mɔnˈstrɔsɪti:z	n. 庞然大物, 怪物, 巨兽( monstrosity的名词复数 )
 monstrosity	7	mɒns'trɒsiti	n. 畸形, 奇怪, 怪异	[医] 畸形
 monstrous	5	'mɒnstrәs	a. 巨大的, 畸形的, 怪异的	[法] 巨大的, 异形的, 畸形的:荒诞的
 monstrously	8	'mɔnstrəsli	adv. 可怕地；荒唐地；强烈地
@@ -8994,7 +8994,7 @@ mont	7		n. 蒙特, 蒙脱石
 montadale	10	'mɔntәdeil	n. 蒙特代羊(一种产于美国密苏里州用哥伦比亚羊与雪福特羊杂交育成的羊,以毛厚肉美著称)
 montage	6	mɒn'tɑ:ʒ	n. 混合画, 画面剪辑, 蒙太奇
 montaged	10	mɒn'tɑːʒ; 'mɒntɑːʒ	n. 蒙太奇（电影的基本结构手段和叙事方式）；混合画，拼集的照片
-montages	10	mɔnˈtɑ:ʒz	n. 蒙太奇( montage的复数形式 ); （电影、电视的）镜头组接; 合成画; 叠化剪辑
+montages	6	mɔnˈtɑ:ʒz	n. 蒙太奇( montage的复数形式 ); （电影、电视的）镜头组接; 合成画; 叠化剪辑
 montagne	8		[地名] 山（法语）
 montague	7	'mɔntəɡju:	n. 蒙塔古（男子名）
 montaigne	9	man'tɛn	n. 蒙田（法国作家）
@@ -9060,7 +9060,7 @@ monumentalize	10	,mɔnju'mentәlaiz	vt. 永远纪念
 monumentalized	10	ˌmɔnjuˈmentəlaizd	v. 纪念, 为…立碑( monumentalize的过去式和过去分词 )
 monumentalizing	10	ˌmɔnjuˈmentəlaizɪŋ	v. 纪念, 为…立碑( monumentalize的现在分词 )
 monumentally	8	.mɒnju'mentli	adv. 纪念地, 非常地
-monuments	10	ˈmɔnjumənts	n. 纪念碑( monument的复数形式 ); 遗迹; 遗址; 丰碑
+monuments	4	ˈmɔnjumənts	n. 纪念碑( monument的复数形式 ); 遗迹; 遗址; 丰碑
 monuron	10	'mɔnjjrɔn	n. 灭草隆(一种除草剂)
 mony	5	'mɔni	a. [英俚]许多的（等于many）
 monza	8		n. (Monza)人名；(意、赞)蒙扎	蒙扎
@@ -9070,24 +9070,24 @@ moo-cow	10	'mu:kaj	n. 牛
 moo-moo	10	'mu:mu	n. (以筹款为目的的)牛排餐会，筹款宴会
 mooch	9	mu:tʃ	vi. 彷徨, 漫步	vt. 偷, 央求, 讨
 moocha	10	'mu:tʃә	n. (南非土著用作腰布的)短围裙
-mooched	10	mu:tʃt	v. <美, 俚>索取( mooch的过去式和过去分词 ); 逛; 闲荡; 闲着
+mooched	9	mu:tʃt	v. <美, 俚>索取( mooch的过去式和过去分词 ); 逛; 闲荡; 闲着
 moocher	9	'mu:tʃә	n. 乞丐, 敲诈者	[法] 招摇撞骗者, 小偷, 流浪人
-mooches	10	mu:tʃiz	v. <美, 俚>索取( mooch的第三人称单数 ); 逛; 闲荡; 闲着
+mooches	9	mu:tʃiz	v. <美, 俚>索取( mooch的第三人称单数 ); 逛; 闲荡; 闲着
 moochin	10	'mu:kin	n. <英方><口>[用于申斥、责骂]猪猡,猪猡坯(亦作mwchin)
-mooching	10	mu:tʃɪŋ	v. <美, 俚>索取( mooch的现在分词 ); 逛; 闲荡; 闲着
+mooching	9	mu:tʃɪŋ	v. <美, 俚>索取( mooch的现在分词 ); 逛; 闲荡; 闲着
 mood	3	mu:d	n. 心情, 气氛, 生气, 基调	[医] 心境
 mood disorder	3	mu:d disˈɔ:də	情感障碍
 mood music	3	mu:d ˈmju:zik	（为营造某种气氛而播放的）气氛音乐
 mooder	10	muːd	n. 心情, 心境, 情绪；精神状态, 思想倾向；郁郁寡欢；生气；心情不好
 moodie	8		n. (Moodie)人名；(英)穆迪
-moodier	10	ˈmu:di:ə	a. 喜怒无常的( moody的比较级 ); 忧悒的; （无缘无故）不高兴的; 脾气坏的
+moodier	6	ˈmu:di:ə	a. 喜怒无常的( moody的比较级 ); 忧悒的; （无缘无故）不高兴的; 脾气坏的
 moodily	8	'mu:dɪlɪ	adv. 喜怒无常地; 情绪多变地; 心情不稳地; 易生气地
 moodiness	8		n. 忧郁, 喜怒无常, 不快
 moody	6	'mu:di	a. 心情不稳的, 郁郁寡欢的, 喜怒无常的
 mooe	10	ˈmu:i	n. <俚>嘴巴, 面孔
 mooed	10	mu:d	v. （牛叫声）哞( moo的过去式和过去分词 )
 mooey	10	'mu:i	n. <俚>嘴巴, 面孔(亦作moey,mooe)
-mooing	10	mu:ɪŋ	v. （牛叫声）哞( moo的现在分词 )
+mooing	7	mu:ɪŋ	v. （牛叫声）哞( moo的现在分词 )	vi. 发哞声	n. 牛叫声
 mook	10	mu:k	n. 期刊型图书, 杂志型图书	n. (Mook)人名；(东南亚国家华语)木；(英)穆克；(荷)莫克
 mool	10	mu:l	腐植土, 耕土
 moola	10	'mu:lә	n. 金钱
@@ -9108,14 +9108,14 @@ moon-faced	10	'mu:nfeist	a. 圆脸的, 圆面的
 moonball	10	'mu:nbɔ:l	n. 【网球】呈弧线腾空高球，“月亮球”
 moonballing	10	'mu:nbɔ:l	n. 【网球】呈弧线腾空高球，“月亮球”
 moonbeam	8	'mu:nbi:m	n. 月光
-moonbeams	10	ˈmu:nbi:mz	n. 月光( moonbeam的复数形式 )
+moonbeams	8	ˈmu:nbi:mz	n. 月光( moonbeam的复数形式 )	n. 月光
 moonblind	10	'mu:nblaɪnd	月光盲
 moonbow	10	'mu:nbәj	n. 月虹(月光形成的虹,呈银色)
 mooncalf	10	'mu:nkɑ:f	n. 白痴
 mooncraft	10	'mu:nkrɑ:ft;-kræft	n. 月球探侧机
 moondoggle	10	'mu:ndɔ^l	n. <主美俚>(被看作为劳民伤财的)月球探测
 moondown	10	'mu:ndajn	n. 月落(时刻)
-mooned	10	mu:nd	[诗]月亮般的
+mooned	3	mu:nd	[诗]月亮般的
 mooner	10	'mu:nə	n. 多在月圆时作案的罪犯
 mooney	8	'mu:ni	n. 穆尼（姓氏）
 mooneye	10	'mu:nai	n. (马的)月盲症, 患月盲症的马眼
@@ -9127,15 +9127,15 @@ moonflower	9	'mu:nflaʊər	月光花
 moonglow	9		n. 月之城（歌曲名）；昇月城（游戏中的场景）
 moonhead	10	'mu:nhed	n. 傻瓜, 笨蛋, 神经错乱的人
 moonie	9	'mu:ni	(=moony)弹珠
-mooning	10	'mu:niŋ	n. 发黄（熔块瓷缺陷）, 月晕；冥思
+mooning	3	'mu:niŋ	n. 发黄（熔块瓷缺陷）, 月晕；冥思
 moonish	10	'mu:niʃ	a. 如月的, 反复无常的
 moonless	7	'mu:nlis	n. 无月亮的
 moonlet	9	'mu:nlit	n. 小卫星, 小人造卫星
 moonlight	5	'mu:nlait	n. 月光	a. 有月光的, 月夜的
-moonlighted	10	ˈmu:nˌlaɪtid	v. 月光( moonlight的过去式和过去分词 ); （通常为躲债而）潜逃; 月光下的活动; 参与夜袭的人
+moonlighted	5	ˈmu:nˌlaɪtid	v. 月光( moonlight的过去式和过去分词 ); （通常为躲债而）潜逃; 月光下的活动; 参与夜袭的人
 moonlighter	10	'mu:nˌlaɪtə	n. 参与夜袭的人; 非法酿[卖]酒的人; 同时兼两个职业的人; <美>月光团员
-moonlighting	9	'mu:n,laitiŋ	[经] 兼职工作
-moonlights	10	ˈmu:nˌlaɪts	n. 月光( moonlight的名词复数 ); （通常为躲债而）潜逃; 月光下的活动; 参与夜袭的人	v. 月光( moonlight的第三人称单数 ); （通常为躲债而）潜逃; 月光下的活动; 参与夜袭的人
+moonlighting	5	'mu:n,laitiŋ	[经] 兼职工作
+moonlights	5	ˈmu:nˌlaɪts	n. 月光( moonlight的名词复数 ); （通常为躲债而）潜逃; 月光下的活动; 参与夜袭的人	v. 月光( moonlight的第三人称单数 ); （通常为躲债而）潜逃; 月光下的活动; 参与夜袭的人
 moonlit	7	'mu:nlit	a. 月光照耀的
 moonpath	10	'mu:npɑ:θ;-pæθ	n. 水波月影
 moonport	10	'mu:npɔ:t	n. 月球火箭发射场
@@ -9172,24 +9172,24 @@ moores	8		n. (Moores)人名；(英)穆尔斯
 moorfield	9		n. (Moorfield)人名；(英)穆尔菲尔德
 moorfowl	10	'muәfaul	n. 苏格兰雷鸟
 moorhen	8	'muәhen	n. 雌苏格兰雷鸟, 黑水鸡
-moorhens	10	'mɔːhen; 'mʊə-	n. 黑水鸡；雌红松鸡
-mooring	6	'muәriŋ	n. 系泊, 系留, 停泊处, 系船处
+moorhens	8	'mɔːhen; 'mʊə-	n. 黑水鸡；雌红松鸡
+mooring	4	'muәriŋ	n. 系泊, 系留, 停泊处, 系船处
 moorish	7	'muәriʃ	a. 摩尔人的, 摩尔人式的, 摩尔人风格的
 moorland	5	'muәlәnd	n. 高沼地
-moorlands	10	ˈmuələndz	n. 高沼地, 广袤的荒野( moorland的复数形式 )
-moors	10	mʊəz	v. 停泊, 系泊（船只）( moor的第三人称单数 )
+moorlands	5	ˈmuələndz	n. 高沼地, 广袤的荒野( moorland的复数形式 )
+moors	4	mʊəz	v. 停泊, 系泊（船只）( moor的第三人称单数 )
 moorstone	10	'mjәstәjn,'mɔ:-	n. 花岗石
 moory	10	'mjәri,'mɔ:-	a. 荒野的, 沼地的
-moos	10	mu:z	n. （牛叫声）哞( moo的名词复数 )	v. （牛叫声）哞( moo的第三人称单数 )
+moos	7	mu:z	n. （牛叫声）哞( moo的名词复数 )	v. （牛叫声）哞( moo的第三人称单数 )
 moose	5	mu:s	n. 麋, 驼鹿
 moose jaw	5		n. 穆斯乔
 moose milk	5		驼鹿奶酒（用朗姆酒和牛奶调制而成）
 moot	6	mu:t	n. 大会, 模拟案件, 辩论会	a. 未决议的, 无实际意义的	vt. 讨论, 争论
 mootah	10	'mu:tә	n. <美俚>大麻
-mooted	10	'mu:tid	[美]未决定的, 有争议的, 有疑问的
-mooter	10	'mu:tə	n. =mootah
-mooting	10	mu:tɪŋ	v. 提出…供讨论( moot的现在分词 )
-moots	10	mu:ts	v. 提出…供讨论( moot的第三人称单数 )
+mooted	6	'mu:tid	[美]未决定的, 有争议的, 有疑问的
+mooter	6	'mu:tə	n. =mootah
+mooting	6	mu:tɪŋ	v. 提出…供讨论( moot的现在分词 )	n. 大会, 模拟案件, 辩论会	a. 未决议的, 无实际意义的	vt. 讨论, 争论
+moots	6	mu:ts	v. 提出…供讨论( moot的第三人称单数 )	n. 大会, 模拟案件, 辩论会	a. 未决议的, 无实际意义的	vt. 讨论, 争论
 mop	6	mɒp	n. 拖把, 鬼脸	vt. 用拖把洗擦, 擦, 拭	vi. 做鬼脸	[计] 维护操作协议
 mop-headed	10	'mɔp,hedid	a. （树木）顶部乱蓬蓬的
 mop-up	10	'mɔpʌp	n. 扫荡, 扫尾工作
@@ -9197,20 +9197,20 @@ mopar	10	məʊ'pɑ:r	abbr. master oscillator-power amplifier radar 主振功率�
 mopboard	10	'mɔpbɔ:d	n. 踢脚板
 mope	7	mәup	vi. 忧郁, 闲荡	vt. 使忧郁	n. 忧郁的人
 moped	8	'mәuped	n. 助动车
-mopeds	10	'məʊpedz	n. 摩托自行车( moped的复数形式 )
+mopeds	8	'məʊpedz	n. 摩托自行车( moped的复数形式 )	n. 助动车
 mopery	10	'mәupәri	n. 懒散	[法] 轻微的违法行为, 莫须有的罪名
-mopes	10	məʊps	v. <贬>忧郁地闲荡( mope的第三人称单数 )
+mopes	7	məʊps	v. <贬>忧郁地闲荡( mope的第三人称单数 )
 mopey	10	'mәjpi	a. 没精打采的,闷闷不乐的,消沉的
 mophead	10	'mɒphed	n. 拖把头, 乱糟糟的头
-moping	10	məʊpɪŋ	v. <贬>忧郁地闲荡( mope的现在分词 )
+moping	7	məʊpɪŋ	v. <贬>忧郁地闲荡( mope的现在分词 )	vi. 忧郁, 闲荡	vt. 使忧郁	n. 忧郁的人
 mopish	10	'mәupiʃ	a. 忧郁的, 闷闷不乐的
 mopoke	10	'mәupәuk	n. 蟆口鸱, 笨人
 mopper	10	'mɒppɜ:	擦洗者
 moppet	9	'mɒpit	n. 婴儿, 娃娃, 女孩
 moppie	10	'mɔpi	n. (南非的)街头小调
-mopping	9		刷漆
+mopping	6		刷漆
 moppy	10	'mɔpi	a. 拖把似的, 蓬乱的
-mops	10	mɔps	abbr. millions of operations per second 百万次运算/秒	n. （擦地板用的）拖把( mop的名词复数 ); 蓬乱的头发; 洗碗刷
+mops	6	mɔps	abbr. millions of operations per second 百万次运算/秒	n. （擦地板用的）拖把( mop的名词复数 ); 蓬乱的头发; 洗碗刷
 mopstick	10	'mɒpstik	n. 拖把柄
 mopus	10	'mәupәs	n. [常作mopus(s)es]<俚>钱(尤指现钞)
 mopy	10	'mәupi	a. 没精打采的,闷闷不乐的,消沉的
@@ -9242,27 +9242,27 @@ moralism	8	'mɒrәlizm	n. 道德主义, 格言, 说教
 moralist	7	'mɒrәlist	n. 道德家, 讲道德的人, 伦理学者
 moralistic	7	.mɒrә'listik	a. 道德家的, 说教的, 道德主义的
 moralistically	10	mɒrәˊlistikәli	adv. 教训地
-moralists	10	ˈmɔ:rəlɪsts	n. 道德家, 道德主义者, 说教者( moralist的复数形式 )
-moralities	10	məˈrælitiz	n. 道德( morality的名词复数 ); 道德准则; 道义; 合乎道德的程度
+moralists	7	ˈmɔ:rəlɪsts	n. 道德家, 道德主义者, 说教者( moralist的复数形式 )
+moralities	4	məˈrælitiz	n. 道德( morality的名词复数 ); 道德准则; 道义; 合乎道德的程度
 morality	4	mә'ræliti	n. 道德, 教训, 品行	[法] 道德, 道义
 morality play	4	məˈræliti plei	n. 道德剧, 寓意剧
 moralization	10	.mɒrәlai'zeiʃәn	n. 教化, 德化
 moralize	8	'mɒrәlaiz	vt. 教化, 使有德行	vi. 说教
-moralized	10	ˈmɔrəlaizd	v. 论道德, 说教( moralize的过去式和过去分词 )
+moralized	8	ˈmɔrəlaizd	v. 论道德, 说教( moralize的过去式和过去分词 )
 moralizer	10	'mɒrəlaɪzə	说教者
-moralizes	10	ˈmɔrəlaiziz	v. 论道德, 说教( moralize的第三人称单数 )
+moralizes	8	ˈmɔrəlaiziz	v. 论道德, 说教( moralize的第三人称单数 )
 moralizing	8		v. 说教；使有德行（moralize的ing形式）
 moralless	10	'mɔrәllis;'mɔ:-	a. (故事等)无寓意的
 morally	4	'mɒrәli	adv. 道德上, 德性上, 有道德地
 moran	5		n. 莫兰（人名）
 moranoline	10	mɔ'rænәlin	脱二氧亚胺基葡糖醇
 morass	7	mә'ræs	n. 沼泽, 困境, 乱糟糟的一堆
-morasses	10	məˈræsiz	n. 缠作一团( morass的复数形式 ); 困境; <文>沼泽; 陷阱
+morasses	7	məˈræsiz	n. 缠作一团( morass的复数形式 ); 困境; <文>沼泽; 陷阱
 morassy	10	mә'ræsi,mɔ:-	a. 沼泽的, 沼泽似的,湿软的
 morat	10	'mәuræt	n. 桑椹酒
 moratoria	10	,mɔrә'tɔ:riә	moratorium 的复数
 moratorium	5	.mɒrә'tɒ:riәm	n. 延期偿付, 暂停	[法] 延期偿付, 延缓履行, 延期偿还期
-moratoriums	10	ˌmɔ:rəˈtɔ:ri:əmz	n. 正式的延缓, 暂停( moratorium的复数形式 )
+moratoriums	5	ˌmɔ:rəˈtɔ:ri:əmz	n. 正式的延缓, 暂停( moratorium的复数形式 )
 moratorry	10	'mɔrәtәri	延期偿付的
 moratory	10	'mɒrәtәri	a. 延期偿付的	[法] 延期偿付的, 延期履行义务的
 moravia	8	mә'reiviә	n. 摩拉维亚
@@ -9333,7 +9333,7 @@ morganize	10	'mɔ:^әnaiz	vt.暗杀…以灭口
 morgans	9	'mɔ:ɡən	摩根(男子名)
 morgen	10	'mɔ:^әn	n. 摩根(荷兰、南非等的地积单位,合2.116英亩)
 morgue	6	mɔ:^	n. 陈尸所	[医] 停尸室
-morgues	10	mɔ:ɡz	n. 太平间, 停尸房( morgue的复数形式 )
+morgues	6	mɔ:ɡz	n. 太平间, 停尸房( morgue的复数形式 )
 mori	7		abbr. 国际市场研究公司（Market &Opinion Research International）
 moriarty	9		莫里亚蒂（人名）
 moribund	7	'mɒ:ribʌnd	a. 垂死的	n. 垂死的人
@@ -9353,7 +9353,7 @@ morland	7		n. (Morland)人名；(英)莫兰
 morley	5		莫利	摩尔利
 mormon	5	'mɒ:mәn	n. 摩门教徒
 mormonism	10	'mɔ:mənizəm	n. 摩门教
-mormons	10	ˈmɔ:mənz	n. 摩门教徒( Mormon的复数形式 )
+mormons	5	ˈmɔ:mənz	n. 摩门教徒( Mormon的复数形式 )	n. 摩门教徒
 morn	7	mɒ:n	n. 早晨, 明天
 mornay	10	'mɔ:nei, mɔ:'nei	n. 奶油蛋黄沙司（等于mornay sauce）	n. (Mornay)人名；(法)莫尔奈
 morning	1	'mɒ:niŋ	n. 早晨, 早上, 初期
@@ -9375,7 +9375,7 @@ morningtide	10	'mɔ:niŋtaid	n. 早晨, 晨间
 mornington	9		n. (Mornington)人名；(英)莫宁顿
 morns	10	mɔ:nz	n. <诗>黎明, 清晨( morn的复数形式 )
 moroccan	6	mә'rɒkәn	a. 摩洛哥的	n. 摩洛哥人
-moroccans	10	məˈrɔkəŋz	n. 摩洛哥人( Moroccan的复数形式 )
+moroccans	6	məˈrɔkəŋz	n. 摩洛哥人( Moroccan的复数形式 )	a. 摩洛哥的	n. 摩洛哥人
 morocco	5	mә'rɒkәu	n. 摩洛哥, 摩洛哥皮革	[机] 摩洛哥革
 morocochite	10	'mɔrәkɔ,kait	硫银铋矿
 morograph	10	'mɔrә^rɑ:f	(植物组织)死点记录器
@@ -9383,7 +9383,7 @@ moron	6	'mɒ:rɒn	n. 低能者, 笨人	[医] 痴愚者
 moronic	8	mɒ:'rɒnik	a. 低能的, 迟钝的
 moronism	10	'mɒ:rɒnizm	n. 低能, 迟钝	[医] 痴愚
 moronolite	10	'mɔrәnәlait	黄钾明矾
-morons	10	ˈmɔ:rˌɔnz	n. <口>傻子( moron的复数形式 ); 痴愚者（指心理年龄在8至12岁的成年人）
+morons	6	ˈmɔ:rˌɔnz	n. <口>傻子( moron的复数形式 ); 痴愚者（指心理年龄在8至12岁的成年人）
 moros	10	ˈmɔ:rəuz	n. 摩洛族（居住在菲律宾南部，多为伊斯兰教教徒，以制造武器闻名），摩洛语( Moro的名词复数 ); [地名] [西班牙] 莫
 morose	7	mә'rәus	a. 郁闷的, 孤僻的
 morosely	8	mə'rəʊslɪ	adv. 愁眉苦脸地, 忧郁地
@@ -9446,7 +9446,7 @@ morphothion	10	mɔ:'fәuθiәn	茂果
 morphotonemics	10	,mɔ:fә'tәuni:miks	语素调位学
 morphotropism	10	,mɔ:fәu'trɔpizәm	准同形性, 变形性
 morphotype	10	'mɔ:fәutaip	态模标本
-morphs	10	mɔfs	v. （动植物的）变种( morph的第三人称单数 ); 变体; 语子; 语素形式
+morphs	6	mɔfs	v. （动植物的）变种( morph的第三人称单数 ); 变体; 语子; 语素形式
 morpion	10	'mɔ:pɪən	阴虱
 morpurgo	8		n. (Morpurgo)人名；(意、西、葡)莫尔普戈；(英)莫珀戈
 morra	10	'mɔ:rә	n. (=mora)[律](由过失造成的)迟延,延误,(意大利)猜拳
@@ -9459,7 +9459,7 @@ morris	3	'mɒ:ris	n. 莫里斯舞
 morris chair	3		（椅背斜度可调节、椅垫可拆下的）莫里斯椅
 morris dance	3	'mɔris	n. 莫里斯舞(英国古代的一种化装舞蹈)
 morris dancer	3	ˈmɔris ˈdɑ:nsə	n. 莫里斯舞者
-morris dancing	4	'mɒrɪs ˌdɑːnsɪŋ, -ˌdæns-	n. 莫里斯舞（英格兰一种古老的乡村化装舞）
+morris dancing	3	'mɒrɪs ˌdɑːnsɪŋ, -ˌdæns-	n. 莫里斯舞（英格兰一种古老的乡村化装舞）
 morrison	5	'mɔrisn	n. 莫里森（姓氏）
 morrissey	5		n. 莫里西（姓）
 morro	9	'mɔrәj,'mɔ:-	n. [地]小丘, 岬角
@@ -9467,13 +9467,13 @@ morrow	7	'mɒrәu	n. 次日
 morse	5	mɒ:s	n. 摩尔斯电码
 morsel	6	'mɒ:sl	n. 一口, 少量, 小片
 morselling	10	'mɔ:sәliŋ	(=morcellation)分碎术
-morsels	10	ˈmɔ:səlz	n. 一口( morsel的复数形式 ); （尤指食物）小块, 碎屑
+morsels	6	ˈmɔ:səlz	n. 一口( morsel的复数形式 ); （尤指食物）小块, 碎屑
 mort	9	mɒ:t	n. 通知猎物已死的号角声, 很多, 许多
 mortadella	9	,mɔ:tә'delә	n. (生熏)摩泰台拉香肚(用牛肉、 猪肉、猪油加大蒜和胡椒调味作馅)
 mortal	5	'mɒ:tәl	n. 生物, 人类	a. 不免一死的, 人类的, 临终的
 mortality	3	mɒ:'tælәti	n. 必死的命运, 死亡数目, 死亡率	[医] 必死性, 死亡率
 mortally	7	'mɔ:t(ә)li	adv. 致命地, (非正式)极, 非常
-mortals	10	ˈmɔ:təlz	n. 凡人, 人类( mortal的复数形式 ); 浊骨凡胎
+mortals	5	ˈmɔ:təlz	n. 凡人, 人类( mortal的复数形式 ); 浊骨凡胎
 mortar	5	'mɒ:tә	n. 臼, 研钵, 灰泥	vt. 用灰泥涂抹, 用灰泥结合
 mortar board	5	ˈmɔ:tə bɔ:d	n. 灰砂浆托板, 托灰板
 mortarboard	9	'mɒ:tәbɒ:d	n. 灰泥搅拌托板, 学士帽
@@ -9481,37 +9481,37 @@ mortarboards	10	'mɔːtəbɔːd	n. 学位帽；灰泥板
 mortared	9	'mɔ:təd	a. 砂浆砌合的；砂浆涂抹的；黏合的	v. 用灰泥涂抹；用砂浆砌合（mortar的过去分词）
 mortarless	10	mɔ:tər'les	无灰泥的
 mortarman	10	'mɔ:tәmәn	n. 迫击炮手
-mortars	10	ˈmɔ:təz	n. 迫击炮( mortar的名词复数 ); 砂浆; 房产; 研钵
+mortars	5	ˈmɔ:təz	n. 迫击炮( mortar的名词复数 ); 砂浆; 房产; 研钵
 mortgage	3	'mɒ:gidʒ	n. 抵押, 约束性义务, 抵押借款	vt. 抵押, 以...作担保, 把...许给
 mortgage slave	3	ˈmɔ:ɡidʒ sleiv	n. 房奴，先买房子住，然后分期付款的低收入人群
-mortgaged	9	ˈmɔ:ɡidʒd	v. 抵押( mortgage的过去式和过去分词 )
+mortgaged	3	ˈmɔ:ɡidʒd	v. 抵押( mortgage的过去式和过去分词 )
 mortgagee	6	.mɒ:gi'dʒi:	n. 承受抵押人	[经] 承受抵押者, 押入者贷款人
-mortgagees	10	,mɔːgɪ'dʒiː	n. [会计] 承受抵押人；押入者贷款人
+mortgagees	6	,mɔːgɪ'dʒiː	n. [会计] 承受抵押人；押入者贷款人
 mortgager	10	'mɔ:^idʒә(r)	n. 抵押人, 出押人
-mortgaging	10	ˈmɔ:ɡidʒɪŋ	v. 抵押( mortgage的现在分词 )
+mortgaging	3	ˈmɔ:ɡidʒɪŋ	v. 抵押( mortgage的现在分词 )	n. 抵押, 约束性义务, 抵押借款	vt. 抵押, 以...作担保, 把...许给
 mortgagor	8	,mɔ:^i'dʒɔ:(r),'mɔ:^idʒә(r)	n. 抵押人, 出押人	[经] 抵押者, 押出者, 借款人
 mortice	9	'mɔ:tis	n. (=mortise)榫眼, 榫接
-morticed	10	ˈmɔ:tɪst	v. <术>榫眼, 卯眼, 接合( mortice的过去式和过去分词 )
+morticed	9	ˈmɔ:tɪst	v. <术>榫眼, 卯眼, 接合( mortice的过去式和过去分词 )
 mortician	8	mɒ:'tiʃәn	n. 殡仪业者	[医] 殡仪业者
-morticians	10	mɔ:ˈtiʃənz	n. 殡仪业者( mortician的复数形式 )
+morticians	8	mɔ:ˈtiʃənz	n. 殡仪业者( mortician的复数形式 )
 morticing	10	ˈmɔ:tɪsɪŋ	v. <术>榫眼, 卯眼, 接合( mortice的现在分词 )
 mortiferous	10	mɔ:'tifәrәs	a. 致命的
 mortification	8	.mɒ:tifi'keiʃәn	n. 坏疽, 丢失面子的感觉, 禁欲	[医] 坏疽
-mortified	8	ˈmɔ:təˌfaɪd	v. 使受辱( mortify的过去式和过去分词 ); 伤害（人的感情）; 克制; 抑制（肉体、情感等）
-mortifies	10	ˈmɔ:təˌfaɪz	v. 使受辱( mortify的第三人称单数 ); 伤害（人的感情）; 克制; 抑制（肉体、情感等）
+mortified	7	ˈmɔ:təˌfaɪd	v. 使受辱( mortify的过去式和过去分词 ); 伤害（人的感情）; 克制; 抑制（肉体、情感等）
+mortifies	7	ˈmɔ:təˌfaɪz	v. 使受辱( mortify的第三人称单数 ); 伤害（人的感情）; 克制; 抑制（肉体、情感等）
 mortify	7	'mɒ:tifai	vt. 抑制, 苦修, 使受辱	vi. 禁欲, 苦修
-mortifying	9	'mɒ:tifaiiŋ	a. 令人悔恨的, 遗憾的, 痛心的
+mortifying	7	'mɒ:tifaiiŋ	a. 令人悔恨的, 遗憾的, 痛心的
 mortimer	5	'mɔ:timә	n. 莫蒂默（男子名）
 mortise	8	'mɒ:tis	n. 榫眼	vt. 开榫眼于, 使上榫
-mortised	10	ˈmɔ:tɪst	v. <术>榫眼, 卯眼, 接合( mortise的过去式和过去分词 )
+mortised	8	ˈmɔ:tɪst	v. <术>榫眼, 卯眼, 接合( mortise的过去式和过去分词 )
 mortiser	10	'mɔ:tisә	凿榫机
-mortises	10	ˈmɔ:tɪsiz	n. <术>榫眼, 卯眼, 接合( mortise的名词复数 )
-mortising	10	ˈmɔ:tɪsɪŋ	v. <术>榫眼, 卯眼, 接合( mortise的现在分词 )
+mortises	8	ˈmɔ:tɪsiz	n. <术>榫眼, 卯眼, 接合( mortise的名词复数 )
+mortising	8	ˈmɔ:tɪsɪŋ	v. <术>榫眼, 卯眼, 接合( mortise的现在分词 )
 mortlake	9	'mɔ:tleik	n. <英>[地]弓形湖,牛轭湖
 mortling	10	'mɔtliŋ, mɔ:-	n. <英> 死羊皮板毛
 mortmain	10	'mɔ:tmein	n. 永久营业, 永久营业的土地
 morton	4	'mɔ:tən	n. 莫顿（男子名）
-mortuaries	10	ˈmɔ:tʃu:ˌeri:z	n. （丧葬前的）停尸室, 太平间( mortuary的名词复数 )
+mortuaries	6	ˈmɔ:tʃu:ˌeri:z	n. （丧葬前的）停尸室, 太平间( mortuary的名词复数 )
 mortuary	6	'mɒ:tʃuәri	n. 停尸间, 太平间	a. 丧葬的, 悲哀的, 埋葬的
 morty	10	'mɔ:ti	n. 莫蒂（男子名, 等于Morton）
 morulae	10	'mɔ:rjuli:	n. 桑葚胚( morula的名词复数 ); [医]桑椹胚
@@ -9520,7 +9520,7 @@ morvenite	10	'mɔ:vәnait	交沸石
 mosaic	4	mәu'zeiik	n. 马赛克, 镶嵌细工, 镶嵌工艺	a. 马赛克的, 镶嵌细工的, 拼花的	vt. 用镶嵌细工装饰	[计] Mosaic浏览程序
 mosaic culture	4	məʊˈzeɪɪk ˈkʌltʃə	模纹种植
 mosaicist	8	mәu'zeiisist	n. 马赛克设计者, 马赛克制作工
-mosaics	10	məʊ'zeɪɪks	n. 马赛克( mosaic的复数形式 ); 镶嵌; 镶嵌工艺; 镶嵌图案
+mosaics	4	məʊ'zeɪɪks	n. 马赛克( mosaic的复数形式 ); 镶嵌; 镶嵌工艺; 镶嵌图案
 mosambique	10	'mәusæm,bik	方格[点纹]纺毛织物
 mosandrite	10	mәu'sæn,drait	褐硅铈矿
 mosanon	10	'mәusәnɔn	藻酸钠
@@ -9537,21 +9537,21 @@ moser	9		n. 莫泽（姓氏）
 moses	5	'mәuziz	n. 摩西, 领导者, 立法者
 mosesite	10	'mәuzizait	黄铵汞矿
 mosey	8	'mәuzi	vi. 漫步, 徘徊, 离去
-moseyed	10	ˈməʊzi:d	v. <非正>漫步, 溜达( mosey的过去式和过去分词 )
-moseying	10	ˈməʊzi:ɪŋ	v. <非正>漫步, 溜达( mosey的现在分词 )
-moseys	10	ˈməʊzi:z	v. <非正>漫步, 溜达( mosey的第三人称单数 )
+moseyed	8	ˈməʊzi:d	v. <非正>漫步, 溜达( mosey的过去式和过去分词 )
+moseying	8	ˈməʊzi:ɪŋ	v. <非正>漫步, 溜达( mosey的现在分词 )
+moseys	8	ˈməʊzi:z	v. <非正>漫步, 溜达( mosey的第三人称单数 )
 mosh	9	mɔʃ	vi. [俚]狂舞
 moshav	9	mәu'ʃɑ:v	<希伯来>n.莫夏夫( 以色列的一种土地私有、本人劳动、共同销售的农业合作居民点)
 moshe	8		n. (Moshe)人名；(以)摩西
 moshed	10	mɔʃt	v. （跟随摇滚乐上下跳跃并撞击别人）狂舞( mosh的过去式和过去分词 )
 moshes	10	mɔʃiz	v. （跟随摇滚乐上下跳跃并撞击别人）狂舞( mosh的第三人称单数 )
-moshing	10	'mɒʃɪŋ	n. （指在重金属摇滚乐伴奏下跳的）快节奏狂舞	v. （跟随摇滚乐上下跳跃并撞击别人）狂舞( mosh的现在分词 )
+moshing	9	'mɒʃɪŋ	n. （指在重金属摇滚乐伴奏下跳的）快节奏狂舞	v. （跟随摇滚乐上下跳跃并撞击别人）狂舞( mosh的现在分词 )
 moskeneer	10	mɔski'ni:ә	vt.<英>以超出典品价格典当,超价典当
 mosker	10	'mɔskә	n. <英>超价典当者
 moslem	5	'mɒzlәm	n. 穆斯林	a. 穆斯林的, 伊斯兰教的
 mosley	5	'mɔzli, 'mәuzli	莫斯利(姓氏)
 mosque	4	mɒsk	n. 清真寺
-mosques	10	'mɒsks	n. 清真寺; 伊斯兰教寺院, 清真寺; 清真寺, 伊斯兰教寺院( mosque的复数形式 )
+mosques	4	'mɒsks	n. 清真寺; 伊斯兰教寺院, 清真寺; 清真寺, 伊斯兰教寺院( mosque的复数形式 )
 mosquito	4	mә'ski:tәu	n. 蚊子	[医] 蚊
 mosquito bite	4	məsˈki:təu bait	蚊叮咬
 mosquito boat	4	məsˈki:təu bəut	n. 鱼雷快艇
@@ -9601,11 +9601,11 @@ mot	7	mәu	n. 警句
 mota	10	'mɔtә	粘土
 motard	10	mɔ'tɑ:r	<法>n.摩托车巡警
 mote	7	mәut	n. 尘埃, 微粒
-moted	10	'məʊtɪd	充满灰尘的
+moted	7	'məʊtɪd	充满灰尘的
 motel	4	mәu'tel	n. 汽车旅馆
-motels	10	məʊ'telz	n. 汽车旅馆( motel的复数形式 )
+motels	4	məʊ'telz	n. 汽车旅馆( motel的复数形式 )	n. 汽车旅馆
 moteorite	10	'mɔtiәrait	陨石
-motes	10	məʊts	n. <过时>尘埃( mote的复数形式 ); 斑点
+motes	7	məʊts	n. <过时>尘埃( mote的复数形式 ); 斑点
 motet	8	mәu'tet	n. 圣歌, 经文歌
 moth	5	mɒθ	n. 蛾害, 蛾, 乌头叶菜豆	[医] 蠹, 蛾
 moth-eaten	10	'mɔθ,i:tən;'mɔ:θ-	a. 虫蛀的, 破烂的, 落伍的
@@ -9615,7 +9615,7 @@ moth-proofs	@mothproof
 mothball	8	'mɒθbɒ:l	n. 樟脑丸, 保藏	vt. 封存	a. 封存的
 mothballed	9	ˈmɔθˌbɔ:ld	v. 封存( mothball的过去式和过去分词 )
 mothballing	10	'mɒθb'ɔ:lɪŋ	v. 封存( mothball的现在分词 )
-mothballs	10	ˈmɔθˌbɔ:lz	n. 卫生球, 樟脑球( mothball的名词复数 )	v. 封存( mothball的第三人称单数 )
+mothballs	8	ˈmɔθˌbɔ:lz	n. 卫生球, 樟脑球( mothball的名词复数 )	v. 封存( mothball的第三人称单数 )
 mother	1	'mʌðә	n. 母亲, 修女院长	vt. 产生, 照看, 收养
 mother cell	1	ˈmʌðə sel	母细胞
 mother country	1		祖国
@@ -9634,7 +9634,7 @@ mother-in-law	7		n. 婆母, 岳母	[法] 岳母
 mother-to-be	10	ˈmʌðə tu: bi:	n. 孕妇; 准妈妈
 motherboard	7	'mʌðәbɒ:d	n. 底板, 母板	[计] 母板, 主板
 mothercraft	10	'mʌðəkrɑ:ft	n. 育儿法
-mothered	10	'mʌðə	n. 母亲；大娘；女修道院院长	vt. 生下；养育；像母亲般关怀或照管	a. 母亲的；出生地的
+mothered	1	'mʌðə	n. 母亲；大娘；女修道院院长	vt. 生下；养育；像母亲般关怀或照管	a. 母亲的；出生地的
 motherfucker	7	ˈmʌðəfʌkə(r)	n. （通常指男性）不要脸的家伙, 混账东西
 motherfucking	9	'mʌðә,fʌkiŋ	a. <美俚><粗>不要脸的,混帐的,讨厌的
 motherhood	5	'mʌðәhud	n. 母道, 母性, 母亲们
@@ -9650,10 +9650,10 @@ mothership	9	'mʌðəʃɪp	n. 航母
 motherwell	7		n. (Motherwell)人名；(英)马瑟韦尔	马瑟韦尔
 mothery	10	'mʌðəri	a. 含醋母的,醋母样的
 mothproof	10	'mɔθpru:f	a. 防蛀的, 不蛀的
-moths	10	mɔθs	n. 蛾( moth的名词复数 )
+moths	5	mɔθs	n. 蛾( moth的名词复数 )
 mothy	10	'mɒθi	a. 多蛾的, 多蛀虫的, 虫蛀的
 motif	4	mәu'ti:f	n. 主题, 基调, 动机, 基本图案	[法] 主旨, 主题, 动机
-motifs	10	məʊˈti:fs	n. <法> （文艺作品等的）主题( motif的复数形式 ); 中心思想; 基本模式; 基本图案
+motifs	4	məʊˈti:fs	n. <法> （文艺作品等的）主题( motif的复数形式 ); 中心思想; 基本模式; 基本图案
 motile	9	'mәutail	a. 能动的, 运动表象型的	n. 运动表象型
 motility	6	mәu'tiliti	n. 运动性, 自动力	[医] 能动性, 机动性, 能动力
 motion	2	'mәuʃәn	n. 移动, 手势, 动作, 意向, 请求, 提议	v. 打手势
@@ -9661,20 +9661,20 @@ motion picture	2		电影
 motion-picture	10	'məuʃən'piktʃə	a. 电影的
 motionless	5	'mәuʃәnlis	a. 不动的, 静止的	[机] 不动的, 静止的
 motionlessly	9		不动地（motionless的副词）
-motions	10	ˈməuʃənz	n. （物体的）运动( motion的名词复数 ); 提议; 通便
+motions	2	ˈməuʃənz	n. （物体的）运动( motion的名词复数 ); 提议; 通便
 motique	10	mәu'ti:k	流动商店(在市郊出售商品的车辆)
 motivate	3	'mәutiveit	vt. 给与动机, 刺激, 提高...的学习欲望, 促动	[经] 促动, 激发, 激励
-motivated	5	'mәutiveitid	a. 有动机的, 目的明确的
-motivates	10	ˈməutiveits	v. 作为…的动机, 激发, 诱发( motivate的第三人称单数 )
-motivating	7	ˈməutiveitɪŋ	v. 作为…的动机, 激发, 诱发( motivate的现在分词 )
+motivated	3	'mәutiveitid	a. 有动机的, 目的明确的
+motivates	3	ˈməutiveits	v. 作为…的动机, 激发, 诱发( motivate的第三人称单数 )
+motivating	3	ˈməutiveitɪŋ	v. 作为…的动机, 激发, 诱发( motivate的现在分词 )
 motivation	3	.mәuti'veiʃәn	n. 动机, 刺激, 推动	[医] 促动, 推动, 诱导
 motivational	5	.mәuti'veiʃәnәl	a. 激发性的	[法] 动机说明, 引起动机, 动机的形成
-motivations	10	məʊtɪ'veɪʃnz	n. 动力( motivation的复数形式 ); 刺激; 行动方式; 积极性
+motivations	3	məʊtɪ'veɪʃnz	n. 动力( motivation的复数形式 ); 刺激; 行动方式; 积极性
 motivative	10	'məutiveitiv	a. 使有动机的, 使产生动机的；促进的, 激发的, 为(行为、思想)提供理由(或促进因素)的
 motivator	6	'mәjtiveitә(r)	n. 激起行为(或行动)的人(或事物),促进因素, 激发因素
 motive	3	'mәutiv	n. 动机, 目的, 主题, 基调	a. 运动的, 成为动机的
 motiveless	9	'mәutivlis	a. 无动机的
-motives	10	ˈməutivz	n. 动机, 目的( motive的复数形式 )
+motives	3	ˈməutivz	n. 动机, 目的( motive的复数形式 )	n. 动机, 目的, 主题, 基调	a. 运动的, 成为动机的
 motivic	9	mәu'tivik	a. [音]动机的,乐旨的
 motivism	10	'mәutivizm	动机说
 motivity	10	mәu'tiviti	n. 发动力, 原动力
@@ -9705,29 +9705,29 @@ motor nerve fiber	3		un. 运动神经纤维
 motor park	2		公共汽车站；出租车停靠站
 motor pool	2	ˈməutə pu:l	n. 车辆调配场
 motor race	2		汽车比赛,赛车
-motor racing	5	ˈməutə ˈreisiŋ	赛车运动
+motor racing	2	ˈməutə ˈreisiŋ	赛车运动
 motor-assisted	10	'mәjtәrә'sistid	a. 有发动机辅助推动的
 motor-driven	10	'məʊtərdr'ɪvn	电动的，电动机拖动的，电机驱动的; 机动
 motor-lorry	10	'mәjtә,lɔri	n. 载重汽车
 motorable	10	'mәjtәrәbl	a. <主英>(道路或地区)可行驶汽车的
 motorbicycle	10	'mәjtә,baisikl	n. (机器脚踏)两用车,轻型摩托车
 motorbike	5	'mәjtәbaik	n. 机动脚踏两用车, 摩托车
-motorbikes	10	ˈməʊtəˌbaɪks	n. 摩托车( motorbike的复数形式 )
+motorbikes	5	ˈməʊtəˌbaɪks	n. 摩托车( motorbike的复数形式 )	n. 机动脚踏两用车, 摩托车
 motorboat	7		n. 汽船
-motorboats	10	ˈməʊtəˌbəʊts	n. 汽船, 汽艇( motorboat的复数形式 )
+motorboats	7	ˈməʊtəˌbəʊts	n. 汽船, 汽艇( motorboat的复数形式 )
 motorbus	10	'mәjtәbʌs	n. 公共汽车
 motorcade	7	'mәutәkeid	n. 汽车行列
-motorcades	10	ˈməʊtəˌkeɪdz	n. 一长列汽车, （汽）车队( motorcade的复数形式 )
+motorcades	7	ˈməʊtəˌkeɪdz	n. 一长列汽车, （汽）车队( motorcade的复数形式 )
 motorcar	8	'mәutәkɑ:	n. 汽车	[机] 汽车
 motorcoach	9	'mәjtәkәjtʃ	n. 公共汽车
 motorcross	10	'məʊtəkrɒs	abbr. motorcyle cross (country race) 跨国摩托车大赛
 motorcycle	4	'mәutәsaikl	n. 摩托车	[机] 机动车, 机踏车, 摩托车
 motorcycling	9	ˈməʊtəsaɪklɪŋ	n. 摩托运动; [体]摩托车运动
 motorcyclist	7	'mәutәsaiklist	n. 骑摩托车
-motorcyclists	10	ˈməʊtəˌsaɪklɪsts	n. 骑摩托车的人( motorcyclist的复数形式 )
+motorcyclists	7	ˈməʊtəˌsaɪklɪsts	n. 骑摩托车的人( motorcyclist的复数形式 )
 motordom	10	'mәjtәdәm	n. 汽车世界,汽车王国
 motordrome	10	'mәutәdrәum	n. 汽车试车场, 赛车道路
-motored	10	'mәutәd	有发动机的
+motored	2	'mәutәd	有发动机的
 motorhome	9	ˈməʊtəhəʊm	n. 旅宿车
 motorial	10	mәu'tɒ:riәl	a. 运动的, 引起运动的, 运动神经的	[医] 运动中枢的; 运动器官的; 运动的
 motoric	9	mәj'tɔ:rik	a. [生理]肌肉运动的
@@ -9736,7 +9736,7 @@ motoring	5	'mәutәriŋ	n. 驾车, 乘汽车
 motorise	10	'mәjtәraiz	vt. 给...装上马达, 使机械化, 用机动车辆装备...
 motorised	7	'məutəraiz	vt. [英国英语] ＝ motorize
 motorist	4	'mәutәrist	n. 开汽车者, 驾车旅行的人
-motorists	10	ˈməʊtərɪsts	n. 汽车驾驶员( motorist的复数形式 )
+motorists	4	ˈməʊtərɪsts	n. 汽车驾驶员( motorist的复数形式 )
 motorium	10	mәu'tɔ:riәm	运动中枢
 motorius	10	mәu'tɔ:riәs	运动神经
 motorization	10	.mәutәrai'zeiʃәn	n. 动力化, 摩托化
@@ -9752,7 +9752,7 @@ motorship	10	'mәjtәʃip	n. 内燃机船,柴油机船(略作MS)
 motorsport	7		n. 赛车运动; 摩托车运动
 motortruck	10	'mәjtәtrʌk	n. <美>=motor-lorry
 motorway	4	'mәutәwei	n. 高速公路
-motorways	10	ˈməʊtəˌweɪz	n. 高速公路( motorway的复数形式 )
+motorways	4	ˈməʊtəˌweɪz	n. 高速公路( motorway的复数形式 )	n. 高速公路
 motory	10	'mәutәri	a. 引起运动的, 运动神经的
 motoscafo	10	,mәjtәj'skɑ:fәj	<意>n.( 尤指在意大利威尼斯水道上航行的)摩托艇,汽艇
 motown	8	'mәutaun	n. 汽车城（指美国底特律）
@@ -9763,7 +9763,7 @@ mottle	9	'mɒtl	vt. 使呈杂色	n. 杂色, 斑点
 mottled	6	'mɒtld	a. 杂色的, 斑驳的	[医] 斑色的, 斑状的
 mottlement	10	'mɔtlmәnt	n. 斑驳状, 云纹状
 mottler	10	'mɔtlә	上色者
-mottles	10	ˈmɔtlz	v. 使成杂色, 使有斑点( mottle的第三人称单数 )
+mottles	9	ˈmɔtlz	v. 使成杂色, 使有斑点( mottle的第三人称单数 )
 mottling	9	'mɔtliŋ	[医] 斑[状阴]影, 斑点状阴影
 motto	5	'mɒtәu	n. 箴言, 座右铭, 警句
 mottram	9		n. (Mottram)人名；(英)莫特拉姆
@@ -9780,32 +9780,32 @@ moulage	10	mu:'lɑ:ʒ	n. 印模, 印痕	[医] 蜡模[型]
 mould	4	mәuld	n. 模子, 模制品, 松软沃土, 霉	vt. 形成, 浇铸, 用泥土覆盖	vi. 发霉
 mould on	4		按…模子制造
 mould up	4		用泥土覆盖,覆以泥土
-moulded	6	'məʊldɪd	a. 模具的, 模制的	v. 用模子做( mould的过去式和过去分词 ); 对…影响重大; 将…塑造成; （使）紧贴于
+moulded	4	'məʊldɪd	a. 模具的, 模制的	v. 用模子做( mould的过去式和过去分词 ); 对…影响重大; 将…塑造成; （使）紧贴于
 moulder	9	'mәuldә	n. 制模工	vi. 腐朽, 衰退	vt. 使腐朽, 使衰退
-mouldered	10	ˈməʊldəd	v. <美>腐朽( moulder的过去式和过去分词 ); 腐烂, 崩塌
+mouldered	9	ˈməʊldəd	v. <美>腐朽( moulder的过去式和过去分词 ); 腐烂, 崩塌
 mouldering	9	'məʊldərɪŋ	v. <美>腐朽( moulder的现在分词 ); 腐烂, 崩塌
-moulders	10	ˈməʊldəz	v. <美>腐朽( moulder的第三人称单数 ); 腐烂, 崩塌
+moulders	9	ˈməʊldəz	v. <美>腐朽( moulder的第三人称单数 ); 腐烂, 崩塌
 mouldier	10	'moldi	a. 发霉的；霉状的, 霉臭的
-mouldiest	10	'moldi	a. 发霉的；霉状的, 霉臭的
+mouldiest	7	'moldi	a. 发霉的；霉状的, 霉臭的
 mouldiness	10	'məʊldɪnəs	陈腐
-moulding	6	'mәuldiŋ	n. 模制, 浇铸	[医] 儿头变形; 塑型
-mouldings	10	ˈməuldiŋz	n. （墙壁、家具、画框等的）装饰线条( moulding的复数形式 ); 模制件, 铸造物
-moulds	10	'məʊldz	n. 铸模( mould的名词复数 ); 模型; 性格; 霉	v. 用模子做( mould的第三人称单数 ); 对…影响重大; 将…塑造成; （使）紧贴于
+moulding	4	'mәuldiŋ	n. 模制, 浇铸	[医] 儿头变形; 塑型
+mouldings	4	ˈməuldiŋz	n. （墙壁、家具、画框等的）装饰线条( moulding的复数形式 ); 模制件, 铸造物
+moulds	4	'məʊldz	n. 铸模( mould的名词复数 ); 模型; 性格; 霉	v. 用模子做( mould的第三人称单数 ); 对…影响重大; 将…塑造成; （使）紧贴于
 mouldwarp	10	'mәjld,wɔ:p	n. <英方>[动]欧洲鼹鼠
 mouldy	7	'mәuldi	a. 发霉的, 陈腐的, 乏味的
 moule	9	mu:l	<法>n.[动]贻贝,壳菜,淡菜
 moulin	9	mu:'læŋ	n. [地]冰川锅穴
 moulinet	10	'məʊlɪnet	扇闸, 风扇刹车
 moult	8	mәult	n. 换毛, 脱毛	v. 脱毛, 换毛
-moulted	10	məʊltid	v. 换羽, 脱毛( moult的过去式和过去分词 ); <喻>去掉（旧习惯、观点等）
+moulted	8	məʊltid	v. 换羽, 脱毛( moult的过去式和过去分词 ); <喻>去掉（旧习惯、观点等）
 moulton	8		莫尔顿（人名）	莫尔顿（地名）
-moults	10	məʊlts	v. 换羽, 脱毛( moult的第三人称单数 ); <喻>去掉（旧习惯、观点等）
+moults	8	məʊlts	v. 换羽, 脱毛( moult的第三人称单数 ); <喻>去掉（旧习惯、观点等）
 moulvi	10	'majlvi	n. 大毛拉(印度伊斯兰教的法律专家), 先生( 用作印度伊斯兰教徒间的称呼)
 mounce	8	mauns	公制两
 mound	4	maund	n. 土墩, 堤, 小山	vt. 筑堤, 用土堆防卫	vi. 积成堆
-mounded	9		a. 半埋设的	v. 把…拢成堆；用土堆覆盖（mound的过去分词）
-mounding	9		[医] 肌耸起, 肌耸肿(肌受击时所产生)
-mounds	10	maundz	n. 土堆, 土丘( mound的名词复数 ); 一大堆
+mounded	4		a. 半埋设的	v. 把…拢成堆；用土堆覆盖（mound的过去分词）
+mounding	4		[医] 肌耸起, 肌耸肿(肌受击时所产生)
+mounds	4	maundz	n. 土堆, 土丘( mound的名词复数 ); 一大堆
 moundsman	10	'majndzmәn	n. 棒球投手
 mount	3	maunt	n. 乘骑用马, 框, 衬纸, 山	vi. 乘马, 爬上, 增长	vt. 爬上, 使上马, 装上, 装裱, 安放, 制作...的标本, 设置, 上演	[计] 安装
 mount a hill	3		登山,爬上小山
@@ -9817,7 +9817,7 @@ mountain	2	'mauntin	n. 山, 山脉, 大堆
 mountain ash	4		n. 花楸树
 mountain bike	3	ˈmauntin baik	n. 山地车, 山地自行车
 mountain chain	2		山脉
-mountain climbing	4	ˈmauntin ˈklaimiŋ	爬山
+mountain climbing	2	ˈmauntin ˈklaimiŋ	爬山
 mountain goat	4	ˈmauntin ɡəut	n. 野生白山羊; 雪羊
 mountain leather	3		石棉
 mountain lion	3		n. 美洲狮
@@ -9836,36 +9836,36 @@ mountain wind	2		山风
 mountained	10	'mauntind	山一样的, 多山的
 mountaineer	7	.maunti'niә	n. 登山家, 山地人	vi. 登山
 mountaineering	7	.maunti'niәriŋ	n. 登山
-mountaineers	10	ˌmaʊntəˈnɪəz	n. 登山者, 登山运动员( mountaineer的名词复数 )
+mountaineers	7	ˌmaʊntəˈnɪəz	n. 登山者, 登山运动员( mountaineer的名词复数 )
 mountainer	10	ˈmaʊntən	n. 山, 山岳；[复数]山脉；山区	a. 山的；山脉的；巨大如山的；极大的
 mountainous	6	'mauntinәs	a. 多山的, 如山的, 巨大的
 mountainousness	10	'maʊntɪnəsnəs	多山性
 mountainside	6	'mauntinsaid	n. 山腹, 山腰
-mountainsides	10	ˈmaʊntənˌsaɪdz	n. 山腰, 山坡( mountainside的复数形式 )
+mountainsides	6	ˈmaʊntənˌsaɪdz	n. 山腰, 山坡( mountainside的复数形式 )
 mountaintop	6	'mauntintɒp	n. 山顶
 mountainward	10	'majntinwәd	a. & adv.向着山(的)
 mountbatten	7	maunt'bætn	蒙巴顿(姓氏)
 mountebank	9	'mauntәbæŋk	n. 江湖郎中, 骗子
 mountebankery	10	'maʊntɪbæŋkərɪ	n. 江湖医生的行业或行为
-mountebanks	10	'maʊntɪbæŋk	n. 江湖郎中, 骗子	vi. 行骗；走江湖卖假药
-mounted	6	'mauntid	a. 安在马上的, 裱好的
+mountebanks	9	'maʊntɪbæŋk	n. 江湖郎中, 骗子	vi. 行骗；走江湖卖假药
+mounted	3	'mauntid	a. 安在马上的, 裱好的
 mountie	10	'maunti	n. 加拿大骑警
 mounties	10	ˈmauntiz	abbr. mounted policemen (especially Royal Canadian Mounted Polic
-mounting	6	'mauntiŋ	n. 装备, 衬托纸, 舞台效果, 上马	[化] 装配
+mounting	3	'mauntiŋ	n. 装备, 衬托纸, 舞台效果, 上马	[化] 装配
 mountjoy	8		n. (Mountjoy)人名；(英)芒乔伊
 mourite	10	'mɔ:rait	紫钼铀矿
 mourn	4	mɒ:n	v. 哀悼, 忧伤, 服丧
 mourn over	4		哀悼
 mourne	8		n. 莫恩（爱尔兰山脉）
-mourned	10	mɔ:nd	v. 哀悼( mourn的过去式和过去分词 ); 为…哀痛, 向…志哀
+mourned	4	mɔ:nd	v. 哀悼( mourn的过去式和过去分词 ); 为…哀痛, 向…志哀
 mourner	6	'mɒ:nә	n. 悲伤者, 哀悼者, 送葬者
-mourners	10	ˈmɔ:nəz	n. 哀悼者; 哀悼者, 送葬者( mourner的复数形式 )
+mourners	6	ˈmɔ:nəz	n. 哀悼者; 哀悼者, 送葬者( mourner的复数形式 )
 mournful	6	'mɒ:nful	a. 悲恸的, 悲哀的, 令人惋惜的
 mournfully	8	'mɔ:nfəlɪ	adv. 悲哀地, 凄惨地
-mourning	5	'mɔ:niŋ	n. 哀痛, 居丧, 举哀, 哀悼, 丧服, 戴孝
+mourning	4	'mɔ:niŋ	n. 哀痛, 居丧, 举哀, 哀悼, 丧服, 戴孝
 mourning-band	10	'mɔ:niŋbænd,'mәjn-	n. 黑纱
 mournite	10	'mɔ:nait	拉长石
-mourns	10	mɔ:nz	v. 哀悼( mourn的第三人称单数 ); 为…哀痛, 向…志哀
+mourns	4	mɔ:nz	v. 哀悼( mourn的第三人称单数 ); 为…哀痛, 向…志哀
 mourolite	10	'maurәlait	碳草酸钙石
 mousaka	10	mj'sɑ:kә,,mu:sɑ:'kɑ:	n. [烹]碎肉茄子蛋(一种希腊菜肴)
 mouse	3	maus	n. 老鼠, 胆小羞怯的人, 鼠标	vi. 捕鼠, 窥探	vt. 探出	[计] 鼠标
@@ -9878,7 +9878,7 @@ mouse pad	3	maus pæd	鼠标垫
 mouse-ear	10	'majsiә(r)	n. 柔毛山柳菊, 沼泽勿忘草
 mouse-eared	10	'mausiə	n. 【植物】有卷耳状叶的植物,如毛山柳菊 (Hieracium pilosella), 沼泽
 mouseburger	10	'maus,bə:ɡə	n. (社会地位和才貌一般的)谨小慎微的商界女士；奋力拼搏才能有所作为的商界女士	adj. 奋力拼搏才能有所作为的商界女士的	vt. 通过奋力拼搏达到(目标等)
-moused	10	maʊs	n. 鼠标；老鼠；胆小羞怯的人	vt. 探出	vi. 捕鼠；窥探
+moused	3	maʊs	n. 鼠标；老鼠；胆小羞怯的人	vt. 探出	vi. 捕鼠；窥探
 mousehole	10	'maushәul	n. 鼠洞, 壁橱
 mouselet	10	'mauslit	(=mouseling)小老鼠
 mouselike	10	'mauslaik	a. 胆小如鼠的；灰头灰脸的；老鼠的
@@ -9887,11 +9887,11 @@ mouseproof	10	'mauspru:f	a. 防鼠的
 mouser	10	'mauzә	n. 捕鼠动物, 爱探听的人
 mousery	10	'maus(ә)ri	育鼠处
 mousetrap	8	'maustræp	n. 捕鼠器, 诡计	vt. 诱捕
-mousetraps	10	ˈmausətræps	n. 捕鼠器( mousetrap的复数形式 )
+mousetraps	8	ˈmausətræps	n. 捕鼠器( mousetrap的复数形式 )	n. 捕鼠器, 诡计	vt. 诱捕
 mousey	10	'mausi	a. 像老鼠的, 多鼠的
 mousie	10	'mausi	n. <苏格兰><昵>小老鼠
 mousiness	10	'mausinis	n. 象老鼠, 老鼠多
-mousing	10	'mauziŋ	捕鼠, [海]扎钩口的绳子
+mousing	3	'mauziŋ	捕鼠, [海]扎钩口的绳子
 moussa	8		穆萨； 穆萨
 moussaka	9	mu:'sɑ:kә	茄合(希腊的一道菜名, 盖以白酱汁和干酪然后烤熟)
 mousse	6	mu:s	n. 奶油冻	[化] 摩丝(日化)
@@ -9900,7 +9900,7 @@ mousses	10	mu:siz	n. 奶油冻( mousse的名词复数 ); （头发）定型摩�
 mousseux	10	mu:'s\\\\:	a. (酒等)起泡的
 moustache	5	'mʌstæʃ	n. 髭, 小胡子, 触须
 moustached	9		长胡子的；有胡子的
-moustaches	10	'məstɑ:ʃɪz	n. 胡子( moustache的复数形式 ); 上嘴唇的胡子; 髭; 长髭
+moustaches	5	'məstɑ:ʃɪz	n. 胡子( moustache的复数形式 ); 上嘴唇的胡子; 髭; 长髭
 moustachio	10	mә'stɑ:ʃiәj,-'stæ-	n. <主英>(尤指浓密的)髭, 八字须
 moustachioed	10	məs'tæʃiəʊd,-'tætʃəʊd	a. 留八字胡的；有八字须的
 mousy	8	'mausi	a. 象老鼠的, 多老鼠的, 胆小的
@@ -9915,17 +9915,17 @@ mouthbrooder	10	maʊθb'ru:dər	n. 口育鱼（泛指用口腔繁育幼仔的鱼
 mouther	10	'mauðә	n. 吹牛的人, 说话装腔作势的人
 mouthfeel	10	mu:θ'fi:l	n. （进食者对食品的）口觉, 口感
 mouthful	5	'mauθful	n. 一口, 满口
-mouthfuls	10	ˈmaʊθˌfʊlz	n. （食物、饮料）一口之量( mouthful的名词复数 ); 很长的词; 很长的短语; 很重要的话
+mouthfuls	5	ˈmaʊθˌfʊlz	n. （食物、饮料）一口之量( mouthful的名词复数 ); 很长的词; 很长的短语; 很重要的话
 mouthiness	10	'mauðinis	n. 说大话, 大声叫嚣, 多嘴
-mouthing	9	'mauðiŋ	n. 怪脸, 苦相
+mouthing	2	'mauðiŋ	n. 怪脸, 苦相
 mouthless	10	'majθlis	a. 无口的,无孔的
 mouthpart	8	'majθpɑ:t	n. [常作～s](昆虫等的)口器
 mouthpiece	6	'mauθpi:s	n. 发话筒, 代言人, (电话)送话口	[机] 钳口垫片
-mouthpieces	10	ˈmaʊθˌpi:siz	n. 烟斗的嘴( mouthpiece的复数形式 ); 乐器的吹口; 话筒; 喉舌
+mouthpieces	6	ˈmaʊθˌpi:siz	n. 烟斗的嘴( mouthpiece的复数形式 ); 乐器的吹口; 话筒; 喉舌
 mouthroot	10	'mauθrut	三叶黄连
-mouths	10	maʊðz	n. 口（ mouth的名词复数 ）; 出入口
+mouths	2	maʊðz	n. 口（ mouth的名词复数 ）; 出入口
 mouthwash	8	'majθwɔʃ	n. 漱口剂, 洗口药
-mouthwashes	10	'maʊðwɒʃɪz	n. 漱口剂, 洗口药( mouthwash的复数形式 )
+mouthwashes	8	'maʊðwɒʃɪz	n. 漱口剂, 洗口药( mouthwash的复数形式 )
 mouthwatering	9	'maʊðwɔ:tərɪŋ	a. 令人垂涎的
 mouthy	9	'mauði	a. 说大话的, 大声叫嚣的, 多嘴的
 mouton	9	'mu:tɔn	n. 染色羊皮
@@ -9957,14 +9957,14 @@ move through	1		穿过
 move upon	1		进逼
 move-up	10	'mu:v'ʌp	前进法
 moveable	7	'mu:vәbl	n. 活动的东西, 动产	a. 可动的, 可移动的, 不定的
-moved	9		v. 移动, 移动到；感动（move的过去式, 过去分词）
+moved	1		v. 移动, 移动到；感动（move的过去式, 过去分词）
 moveless	10	'mu:vlis	a. 静止的,不动的
 movelist	10	'mu:vәlist	电影小说作家
 moveman	10	'mu:vmәn	传送口
 movement	1	'mu:vmәnt	n. 运动, 动作, 运转, 移动, 倾向, 变化, 活动, 乐章	[医] 运动
 mover	5	'mu:vә	n. 移动的人, 原动力, 鼓动者
-movers	10	ˈmu:vəz	n. （会议上的）提议人( mover的复数形式 ); 搬家工人; …走动的人; 兴旺发达的事物
-moves	10	mu:vz	v. 移动；搬家；感动（move的第三人称单数）
+movers	5	ˈmu:vəz	n. （会议上的）提议人( mover的复数形式 ); 搬家工人; …走动的人; 兴旺发达的事物
+moves	1	mu:vz	v. 移动；搬家；感动（move的第三人称单数）	n. 移动, 迁居, 步骤	vt. 移动, 开动, 感动, 搬(家)	vi. 移动, 离开, 运行, 迁移, 摇动, 搬家, 交往, 进展, 脱手
 moveut	10	'mu:viәt	时差
 movie	1	'mu:vi	n. 电影
 movie actor	2	ˈmu:vi ˈæktə	电影演员
@@ -9978,18 +9978,18 @@ movie theatre	2	ˈmu:vi ˈθiətə	电影院
 movie-maker	10	'mu:vi,meikə	n. 电影制作人
 moviedom	10	'mu:vidәm	n. 电影界, 电影业
 moviegoer	7	'mu:vi.gәuә	n. 常看电影的人
-moviegoers	10	ˈmu:viˌɡəuəz	n. 常看电影的人( moviegoer的复数形式 )
+moviegoers	7	ˈmu:viˌɡəuəz	n. 常看电影的人( moviegoer的复数形式 )
 moviegoing	10	'mu:vi,ɡəuiŋ	n. 上电影院看电影的习惯	a. 上电影院的, 看电影的；常去看电影的
 movieland	10	'mu:vilænd	n. <美> = filmdom
 moviemaker	8	'mu:vi.meikә	n. 电影制作人
-movies	8	'mu:vis	n. 电影
-moving	4	'mu:viŋ	a. 动人的, 令人感动的, 鼓动的, 原动的, [无比较级]活动的, 转动的
-moving cluster	4	ˈmu:vɪŋ ˈklʌstə	移动星团
-moving company	4	ˈmu:vɪŋ ˈkʌmpəni	搬家公司
-moving forward	4		进步；往前行
-moving in	4	ˈmu:vɪŋ in	进入
-moving picture	4		电影
-moving van	4	ˈmu:vɪŋ væn	搬家卡车
+movies	1	'mu:vis	n. 电影
+moving	1	'mu:viŋ	a. 动人的, 令人感动的, 鼓动的, 原动的, [无比较级]活动的, 转动的
+moving cluster	3	ˈmu:vɪŋ ˈklʌstə	移动星团
+moving company	1	ˈmu:vɪŋ ˈkʌmpəni	搬家公司
+moving forward	1		进步；往前行
+moving in	1	ˈmu:vɪŋ in	进入
+moving picture	1		电影
+moving van	3	ˈmu:vɪŋ væn	搬家卡车
 moving-coil	10	'mu:vɪŋk'ɔɪl	动圈式
 movingly	8		adv. 感人地, 动人地
 movyl	10	'mәuvil	莫维尔(一种聚氯乙烯合成纤维)
@@ -9997,12 +9997,12 @@ mow	5	mau. mәu	n. 草堆, 皱眉, 怪脸	vt. 割草	vi. 割草, 做怪脸
 mowbray	6		莫布雷（人名）
 mowburnt	10	'mәubә:nt, 'mau-	a. (谷物、干草等)因堆积发热而霉烂的
 mowe	10	mau. mәu	n. 皱眉（等于mow）
-mowed	8		mow的过去式和过去分词
+mowed	5		mow的过去式和过去分词	n. 草堆, 皱眉, 怪脸	vt. 割草	vi. 割草, 做怪脸
 mower	5	'mәuә	n. 刈草的人, 刈草机
-mowers	10	ˈməʊəz	n. 割草机( mower的复数形式 ); 刈割者
-mowing	8	'mәuiŋ	n. 刈草, 一次收割量, 牧草地
+mowers	5	ˈməʊəz	n. 割草机( mower的复数形式 ); 刈割者
+mowing	5	'mәuiŋ	n. 刈草, 一次收割量, 牧草地
 mowlam	8		n. (Mowlam)人名；(英)莫勒姆
-mown	8	mәun	mow的过去分词
+mown	5	mәun	mow的过去分词	n. 草堆, 皱眉, 怪脸	vt. 割草	vi. 割草, 做怪脸
 moxa	10	'mɒksә	n. 艾, 艾蒿	[医] 灸料, 艾, 灼烙剂
 moxestrol	10	mɔk'sistrɔl	甲氧基降孕三烯炔二醇
 moxibustion	10	.mɒksi'bʌstʃәn	n. 灸术, 艾灼	[医] [艾]灸术
@@ -10030,7 +10030,7 @@ mpg	8		每加仑汽油能行驶的英里数
 mph	5		每小时...英里, 哩/时
 mphil	8		abbr. 哲学硕士（Master of Philosophy）
 mpla	10	mp'lə	掩模程控逻辑阵列
-mps	4		[计] 微处理机系统
+mps	2		[计] 微处理机系统
 ]=])
 B("mq", [=[
 mqorality	10	mә'ræliti	道德, 道义
@@ -10111,14 +10111,14 @@ muck	5	mʌk	n. 垃圾, 肥料	vt. 施肥, 弄脏, 弄糟	vi. 搬运矸石
 muck-a-muck	10	'mʌkəmʌk	n. 食物；大亨	v. 吃
 muckamuck	10	'mʌkәmʌk	v. 吃	n. 食物, 大亨
 muckbar	10	'mʌkbɑ:	熟铁条(熟铁搅炼炉的最初产物)
-mucked	10	mʌkt	v. 施粪肥于…( muck的过去式和过去分词 )
+mucked	5	mʌkt	v. 施粪肥于…( muck的过去式和过去分词 )
 mucker	10	'mʌkә	n. 重重跌倒, 灾难, 装岩工
 muckerer	10	'mʌkə	n. [俚语]粗俗的人；无赖
 mucket	10	'mʌkit	淡水珠贝
 muckheap	10	'mʌkhi:p	n. 粪堆
 muckhill	10	'mʌkhil	n. 粪堆
-muckier	10	ˈmʌkiə	a. 粪肥的, 肮脏的( mucky的比较级 )
-mucking	9	'mʌkiŋ	a. 清理坍方；清理岩石；清理
+muckier	7	ˈmʌkiə	a. 粪肥的, 肮脏的( mucky的比较级 )	a. 粪的, 脏的
+mucking	5	'mʌkiŋ	a. 清理坍方；清理岩石；清理
 muckite	10	'mukait	穆氏树脂石
 muckle	10	'mʌkl	n. 多量, 重要的事
 muckrake	10	'mʌkreik	n. 揭发丑闻	vi. 探听丑闻, 揭发丑闻
@@ -10126,7 +10126,7 @@ muckraked	10	ˈmʌkˌreɪkt	v. （尤指在名人间）搜集并揭发丑事( mu
 muckraker	9	'mʌkreikә	n. 探听丑闻的人	[法] 揭发贪污腐化者
 muckrakes	10	ˈmʌkˌreɪks	v. （尤指在名人间）搜集并揭发丑事( muckrake的第三人称单数 )
 muckraking	9	ˈmʌkreɪkɪŋ	n. 刺探并散布名人的“丑闻”	v. （尤指在名人间）搜集并揭发丑事( muckrake的现在分词 )
-mucks	10	mʌks	v. 施粪肥于…( muck的第三人称单数 )
+mucks	5	mʌks	v. 施粪肥于…( muck的第三人称单数 )	n. 垃圾, 肥料	vt. 施肥, 弄脏, 弄糟	vi. 搬运矸石
 mucksweat	10	'mʌkswet	n. <英>浑身大汗
 muckworm	10	'mʌkwә:m	n. 粪
 mucky	7	'mʌki	a. 粪的, 脏的
@@ -10163,12 +10163,12 @@ mud-pack	10	'mʌdpæk	n. （为面部美容的）泥敷膏
 mudbank	9	'mʌdbæŋk	n. (河、湖或海边的)泥滩
 mudcap	10	'mʌdkæp	n. 糊炮爆破(法),外部装药爆破(法)
 mudder	10	'mʌdә	n. 善于在泥地上跑的马
-muddied	8	ˈmʌdid	v. 使沾上泥( muddy的过去式和过去分词 )
-muddier	10	ˈmʌdiə	a. 泥泞的( muddy的比较级 ); 暗的; 模糊的; 糊涂的
-muddies	10	ˈmʌdiz	v. 使沾上泥( muddy的第三人称单数 )
+muddied	4	ˈmʌdid	v. 使沾上泥( muddy的过去式和过去分词 )
+muddier	4	ˈmʌdiə	a. 泥泞的( muddy的比较级 ); 暗的; 模糊的; 糊涂的
+muddies	4	ˈmʌdiz	v. 使沾上泥( muddy的第三人称单数 )	a. 泥泞的, 浑浊的, 模糊的	vt. 使污浊, 使沾上泥污
 muddily	10	'mʌdili	adv. 尽是泥, 浑身是泥, 污浊地
 muddiness	10	'mʌdinis	n. 沾满污泥, 混乱, 糊涂, 浑浊
-mudding	10	'mʌdiŋ	粘土灌注(法), 粘土灌浆
+mudding	3	'mʌdiŋ	粘土灌注(法), 粘土灌浆
 muddle	6	'mʌdl	vt. 混合, 使微醉, 使咬字不清晰	vi. 胡乱对付	n. 困惑, 混浊状态
 muddle-headed	10	ˈmʌdlˌhedɪd	a. 昏庸的, 笨拙的; 糊里糊涂; 傻头傻脑; 胡涂
 muddled	6	'mʌdld	a. 混乱的；糊涂的；头脑昏昏然的
@@ -10176,20 +10176,20 @@ muddledom	10	'mʌdldәm	n. 混乱状态, 糊涂状态
 muddlehead	10	'mʌdlhed	头脑不清的人
 muddleheaded	10	'mʌdlhedid	a. 混乱的, 糊涂的, 醉的
 muddler	10	'mʌdlә	n. 搅拌棒
-muddles	10	ˈmʌdlz	v. 弄乱, 弄糟( muddle的第三人称单数 ); 使糊涂; 对付, 混日子
-muddling	10	ˈmʌdlɪŋ	v. 弄乱, 弄糟( muddle的现在分词 ); 使糊涂; 对付, 混日子
+muddles	6	ˈmʌdlz	v. 弄乱, 弄糟( muddle的第三人称单数 ); 使糊涂; 对付, 混日子
+muddling	6	ˈmʌdlɪŋ	v. 弄乱, 弄糟( muddle的现在分词 ); 使糊涂; 对付, 混日子
 muddy	4	'mʌdi	a. 泥泞的, 浑浊的, 模糊的	vt. 使污浊, 使沾上泥污
 muddy helmet	4		肛交后阴茎头部沾上的粪便（粗俗俚语）
 muddy up	4		使沾上烂泥,将...弄得污浊不堪
-muddying	10	ˈmʌdiŋ	v. 使沾上泥( muddy的现在分词 )
+muddying	4	ˈmʌdiŋ	v. 使沾上泥( muddy的现在分词 )	a. 泥泞的, 浑浊的, 模糊的	vt. 使污浊, 使沾上泥污
 mudfat	10	'mʌdfæt	a. <英><澳>(动物)肥壮的
 mudfish	10	'mʌdfiʃ	n. 泥鱼
 mudflap	10	ˊmʌdflæp	n. 挡泥垂布
 mudflat	8	ˈmʌdflæt	n. 泥滩
-mudflats	10	'mʌdflæts	n. （涨潮时被海水淹没的）海边淤泥地, 潮泥滩
+mudflats	8	'mʌdflæts	n. （涨潮时被海水淹没的）海边淤泥地, 潮泥滩
 mudflow	9	'mʌdflәu	n. [地]泥流
 mudguard	9	'mʌdgɑ:d	n. 挡泥板
-mudguards	10	ˈmʌdˌɡɑ:dz	n. 挡泥板, 汽车的挡泥板( mudguard的复数形式 )
+mudguards	9	ˈmʌdˌɡɑ:dz	n. 挡泥板, 汽车的挡泥板( mudguard的复数形式 )
 mudhole	8	'mʌdhəʊl	污水坑[洞], 小镇
 mudir	10	mu'diә	n. 穆迪厄(指埃及、苏丹、土耳其、桑给巴尔等的地方长官)
 mudjack	10	'mʌd,dʒæk	压浆泵
@@ -10209,21 +10209,21 @@ muenster	10	'mʌnstә, 'mun-	n. 门斯特干酪（产于法国东北部的一种
 muesli	7	ˈmju:zli	n. 牛奶什锦早餐; 瑞士果蔬燕麦片（一种混合了蔬果干和坚果的燕麦片）
 muezzin	8	mju:'ezin	n. 宣礼员
 muff	8	mʌf	n. 暖手筒, 笨人, 接球失误	vt. 弄糟, 错过	vi. 行为笨拙
-muffed	10	mʌft	v. 弄糟, 漏接（球）, 失败( muff的过去式和过去分词 )
+muffed	8	mʌft	v. 弄糟, 漏接（球）, 失败( muff的过去式和过去分词 )
 muffetee	10	.mʌfi'ti:	n. 毛织围巾
 muffin	5	'mʌfin	n. 松饼
 muffineer	10	,mʌfi'niә	(供撒盐等用的)细孔瓶, 一种调味瓶
-muffing	10	mʌfɪŋ	v. 弄糟, 漏接（球）, 失败( muff的现在分词 )
-muffins	10	'mʌfɪnz	n. （涂牛油趁热吃的）松饼( muffin的复数形式 )
+muffing	8	mʌfɪŋ	v. 弄糟, 漏接（球）, 失败( muff的现在分词 )
+muffins	5	'mʌfɪnz	n. （涂牛油趁热吃的）松饼( muffin的复数形式 )
 muffle	6	'mʌfl	n. 低沉的声音, 拳击手套, 唇鼻部, 围巾, 头巾	vt. 围裹, 抑制, 发低沉的声音
 muffled	6		a. 听不清的；蒙住的
 muffler	7	'mʌflә	n. 围巾, 头巾, 无指手套, 消声器	[化] 消声器; 消音器
 mufflered	10	'mʌflə	n. 面纱；围巾；头巾；包裹物；遮盖物；罩
-mufflers	10	'mʌfləz	n. 围巾( muffler的复数形式 ); 消声器, 消音器
-muffles	10	ˈmʌfəlz	v. 压抑, 捂住( muffle的第三人称单数 ); 用厚厚的衣帽包着（自己）
-muffs	10	mʌfs	n. 皮手笼, 笨拙的人, 接球失败( muff的名词复数 )	v. 弄糟, 漏接（球）, 失败( muff的第三人称单数 )
+mufflers	7	'mʌfləz	n. 围巾( muffler的复数形式 ); 消声器, 消音器
+muffles	6	ˈmʌfəlz	v. 压抑, 捂住( muffle的第三人称单数 ); 用厚厚的衣帽包着（自己）
+muffs	8	mʌfs	n. 皮手笼, 笨拙的人, 接球失败( muff的名词复数 )	v. 弄糟, 漏接（球）, 失败( muff的第三人称单数 )
 mufti	6	'mʌfti	n. 常服, 便服, 穆夫提(伊斯兰法典说明官)
-muftis	10	ˈmʌftiz	n. 便服( mufti的名词复数 )
+muftis	6	ˈmʌftiz	n. 便服( mufti的名词复数 )
 mug	4	mʌg	n. 有柄大杯, 脸, 苦读者	vt. 给...拍照, 攻击, 苦读	vi. 拼命用功
 mug shot	4		面部照片, 嫌疑犯照片
 mug up	4	mʌɡ ʌp	<口>考前赶（功课）
@@ -10232,12 +10232,12 @@ mugabe	8		n. 穆加比（人名, 津巴布韦总统）
 mugful	10	'mʌ^fjl	n. 一大杯的容量
 mugg	10	mʌ^	[美俚]没能耐的拳击家, 无赖, 恶棍
 muggar	10	ˊmʌgә	n. 鳄鱼之一种
-mugged	9	mʌgd	vt. 对…行凶抢劫（mug的过去式与过去分词形式）
+mugged	4	mʌgd	vt. 对…行凶抢劫（mug的过去式与过去分词形式）
 muggee	10	,mʌ^'i:	n. 遭背后袭击及抢劫者
 mugger	7	'mʌgә	n. 泽鳄	[法] 行凶抢劫, 谋财害命的盗匪
-muggers	10	ˈmʌgəz	n. 抢劫犯, 拦路抢劫者( mugger的复数形式 )
+muggers	7	ˈmʌgəz	n. 抢劫犯, 拦路抢劫者( mugger的复数形式 )
 mugginess	10	'mʌginis	n. 闷热
-mugging	8	'mʌ^iŋ	n. 行凶抢劫；（美）哑剧
+mugging	4	'mʌ^iŋ	n. 行凶抢劫；（美）哑剧
 muggins	10	'mʌginz	n. 蠢人, 马金兹牌戏
 muggle	10	'mʌg(ə)l	n. 麻瓜（不会魔法的人）
 muggler	10	'mʌ^lә(r)	n. <俚>吸大麻成瘾的人
@@ -10274,24 +10274,24 @@ mulatto	7	mju'lætәu	n. (白人和黑人的)混血儿	a. (黑白)混血儿的, 
 mulattoes	10	mju(:)ˈlætəuz	n. 白黑混血儿( mulatto的名词复数 )
 mulattos	10	mju(:)ˈlætəuz	n. 白黑混血儿( mulatto的名词复数 )
 mulattress	10	mju:'lætris, mә-	n. 穆拉托女人
-mulberries	10	ˈmʌlˌberi:z	n. 桑树( mulberry的名词复数 ); 桑葚; 桑园
+mulberries	7	ˈmʌlˌberi:z	n. 桑树( mulberry的名词复数 ); 桑葚; 桑园
 mulberry	7	'mʌlbәri	n. 桑树, 桑椹, 深紫红色	[医] 桑树; 桑葚
 mulcahy	9		n. (Mulcahy)人名；(英)马尔卡希
 mulch	5	mʌltʃ	n. 覆盖物, 护根, 根篱	vt. 铺护盖物, 做护根
-mulched	10	mʌltʃt	v. 用护根覆盖（植物根部或其周围地面）( mulch的过去式和过去分词 )
+mulched	5	mʌltʃt	v. 用护根覆盖（植物根部或其周围地面）( mulch的过去式和过去分词 )
 mulcher	10	'mʌltʃә	表土疏松机
-mulches	10	mʌltʃiz	v. 用护根覆盖（植物根部或其周围地面）( mulch的第三人称单数 )
-mulching	9	mʌltʃɪŋ	v. 用护根覆盖（植物根部或其周围地面）( mulch的现在分词 )
+mulches	5	mʌltʃiz	v. 用护根覆盖（植物根部或其周围地面）( mulch的第三人称单数 )
+mulching	5	mʌltʃɪŋ	v. 用护根覆盖（植物根部或其周围地面）( mulch的现在分词 )
 mulct	8	mʌlkt	n. 罚金	vt. 科以罚金, 抢夺
-mulcted	10	mʌlktid	v. 处以罚金, 抢夺( mulct的过去式和过去分词 )
-mulcting	10	mʌlktɪŋ	v. 处以罚金, 抢夺( mulct的现在分词 )
-mulcts	10	mʌlkts	v. 处以罚金, 抢夺( mulct的第三人称单数 )
+mulcted	8	mʌlktid	v. 处以罚金, 抢夺( mulct的过去式和过去分词 )
+mulcting	8	mʌlktɪŋ	v. 处以罚金, 抢夺( mulct的现在分词 )
+mulcts	8	mʌlkts	v. 处以罚金, 抢夺( mulct的第三人称单数 )
 mulde	10	'mju:ld	向斜层, 凹地
 muldoon	8		n. (Muldoon)人名；(英)马尔登
 mule	4	mju:l	n. 骡, 倔强之人
 mule deer	4	mju:l diə	n. 长耳鹿, 黑尾鹿
 mule driver	4		赶骡人
-mules	10	mju:lz	n. 骡( mule的复数形式 ); 拖鞋; <口>顽固的人; 越境运毒者
+mules	4	mju:lz	n. 骡( mule的复数形式 ); 拖鞋; <口>顽固的人; 越境运毒者
 muleta	9	,mju:'leitә, -'letә	n. <西>斗牛士用的红布
 muleteer	10	,mju:li'tiә	n. 赶骡人
 muley	8	'mju:li	a. 无角的	n. 雌牛, 无角动物
@@ -10304,10 +10304,10 @@ mulish	9	'mju:liʃ	a. 似骡的, 执拗的, 顽固的
 mull	6	mʌl	n. 软薄布, 混乱	vt. 研磨, 细想	vi. 深思熟虑
 mulla	10	'mʌlә	n. 毛拉(伊斯兰教国家对老师,先生、学者的敬称)
 mullah	7	'mʌlә	n. 毛拉
-mullahs	10	ˈmʌləz	n. 毛拉（伊斯兰教国家对老师、先生、学者的敬称）( mullah的复数形式 )
+mullahs	7	ˈmʌləz	n. 毛拉（伊斯兰教国家对老师、先生、学者的敬称）( mullah的复数形式 )
 mullanite	10	'mʌlә,nait	块硫锑铅矿
 mullarkey	10	mʌl'ɑ:ki	奉承, 拍马 屁
-mulled	9	mʌld	v. 将（葡萄酒、啤酒等）制成热饮（加糖、香料等）( mull的过去式和过去分词 ); 思索或思考（某事物）; 认真琢磨; 反复
+mulled	6	mʌld	v. 将（葡萄酒、啤酒等）制成热饮（加糖、香料等）( mull的过去式和过去分词 ); 思索或思考（某事物）; 认真琢磨; 反复
 mullein	9	'mʌlin	[医] 毛蕊花
 mullen	8	'mʌlәn	n. (=mullein)毛蕊花属的植物
 muller	7	'mʌlә	n. 磨杵, 粉碎机, 研磨机	[医] 平底乳钵(研磨器)
@@ -10325,7 +10325,7 @@ mullioned	9	'mʌljәnd	a. 有竖框的
 mullock	10	'mʌlәk	n. 矿山垃圾, 破烂的东西, 废物
 mullocker	10	'mʌlәkә	废石装运工
 mulloway	10	'mʌlәwei	n. <澳>[鱼]石首鱼
-mulls	10	mʌlz	(高熔点)膏药
+mulls	6	mʌlz	(高熔点)膏药
 mulmul	10	'mʌlmʌl	(=mullmull)细软薄布, 薄纱
 mulroney	8		n. (Mulroney)人名；(英)穆罗尼
 mulser	10	'mʌlsә	乳化机
@@ -10551,7 +10551,7 @@ multiple fruit	2	ˈmʌltipl fru:t	复果，聚花果
 multiple sclerosis	6	ˈmʌltipl skləˈrəʊsɪs	n. [医]多发性硬化
 multiple star	2	ˈmʌltipl stɑ:	聚星
 multiple store	2	ˈmʌltipl stɔ:	n. 联号商店, 连锁商店
-multiple voting	4	ˈmʌltipl ˈvəʊtɪŋ	重复投票
+multiple voting	2	ˈmʌltipl ˈvəʊtɪŋ	重复投票
 multiple-effect	10	'mʌltɪplɪf'ekt	多重效应; 多效
 multiple-step	10	'mʌltɪplst'ep	多级的
 multiple-unit	10	'mʌltɪplj'u:nɪt	多组
@@ -10560,7 +10560,7 @@ multiplepoinding	10	,mʌltipl'pɔindiŋ	n. [律](苏格兰法)(数人就同一�
 multiplestand	10	'mʌltipl,stænd	多机座的, 多机架的
 multiplex	7	'mʌltipleks	a. 多样的, 许多的, 多路传输的	v. 多路传输
 multiplexer	9	'mʌlti,pleksә	[计] 多路开关选择器; 多路复用器; 多路转接器
-multiplexers	10	'mʌltɪpleksəz	n. 多工器; 多路复用器（multiplexer的复数）
+multiplexers	9	'mʌltɪpleksəz	n. 多工器; 多路复用器（multiplexer的复数）
 multiplexes	10	ˈmʌltipleksiz	n. 多元的( multiplex的名词复数 )
 multipliable	10	'mʌlti,plaiәbl	a. 可增加的, 可乘的, 可增殖的
 multiplicable	10	'mʌlti,plikәbl, ,mʌlti'pli-	a. 可增加的, 可乘的
@@ -10570,16 +10570,16 @@ multiplicated	10	'mʌltɪplɪkeɪt	adj. [罕用语]多的；多样的；多重�
 multiplication	6	.mʌltipli'keiʃәn	n. 乘法, 增加, 乘法运算	[医] 增殖; 倍增
 multiplicative	9	,mʌlti'plikәtiv	a. 倍增的	[计] 乘法的
 multiplicator	10	'mʌltiplikeitә	n. 乘数, 倍加器
-multiplicities	10	ˌmʌltiˈplisitiz	n. 多样性( multiplicity的复数形式 )
+multiplicities	6	ˌmʌltiˈplisitiz	n. 多样性( multiplicity的复数形式 )
 multiplicity	6	.mʌlti'plisiti	n. 相重性, 多重性, 多样	[化] 多重态; 多重性
-multiplied	10	'mʌltɪplaɪd	v. 乘( multiply的过去式和过去分词 ); （使）相乘; （使）增加; （使）繁殖
+multiplied	4	'mʌltɪplaɪd	v. 乘( multiply的过去式和过去分词 ); （使）相乘; （使）增加; （使）繁殖
 multiplier	6	'mʌltiplaiә	n. 增殖者, 倍加器, 乘数	[计] 乘数; 乘法器
-multiplies	10	'mʌltɪplaɪz	v. 乘( multiply的第三人称单数 ); （使）相乘; （使）增加; （使）繁殖
+multiplies	4	'mʌltɪplaɪz	v. 乘( multiply的第三人称单数 ); （使）相乘; （使）增加; （使）繁殖
 multiploid	10	'mʌltiplɔid	多倍体
 multiplow	10	'mʌltiplau	多铧的
 multiply	4	'mʌltiplai	v. 繁殖, 乘, 增加	[计] 乘
 multiply the earth	4		增加人口
-multiplying	9		[计] 乘法的
+multiplying	4		[计] 乘法的
 multipoint	9	'mʌltipɔint	[计] 多点
 multipolar	8	.mʌlti'pәulә	a. 多极的	[医] 多极的
 multipolarity	10	mʌlti:pəʊ'lærɪtɪ	多极性
@@ -10591,7 +10591,7 @@ multipotential	10	mʌltɪpəʊ'tenʃl	a. 有可能变成几种成熟细胞中的
 multiprocess	8		[计] 多过程, 多进程, 多重处理
 multiprocessing	8	'mʌlti,prɔsesiŋ	[计] 多重处理, 多道处理
 multiprocessor	8	'mʌlti'prәusesә	[计] 多处理机, 多处理器
-multiprocessors	10	mʌltɪ'prəʊsesə	n. 多重处理器
+multiprocessors	8	mʌltɪ'prəʊsesə	n. 多重处理器
 multipronged	10	mʌltɪp'rɒŋd	a. 多叉)的, 多齿的； 多方面的, 具有多种要素的
 multipunch	10	'mʌltipʌntʃ	多穿孔, 复穿孔
 multipurpose	7	'mʌlti'pә:pәs	[计] 多用途的, 通用的, 多功能的
@@ -10648,7 +10648,7 @@ multitube	10	'mʌlti,tju:b	复式管
 multituberculate	10	,mʌltitju'bә:kjulit	多结节的
 multitubular	10	mʌlti'tju:bjulә	多管的
 multitude	5	'mʌltitju:d	n. 多数, 群众
-multitudes	10	ˈmʌltitju:dz	n. 大量( multitude的复数形式 ); 许多; 大众; 人群
+multitudes	5	ˈmʌltitju:dz	n. 大量( multitude的复数形式 ); 许多; 大众; 人群
 multitudinal	10	,mʌlti'tju:dinәl	a. 大量的, 群集的, 多种多样的
 multitudinism	10	,mʌlti'tju:dinizәm	n. 大众利益至上主义
 multitudinous	8	.mʌlti'tju:dinәs	a. 多数的, 拥挤的, 种种的
@@ -10682,27 +10682,27 @@ multured	10	'mʌltʃə	n. [主苏格兰英语]磨谷费，磨面费(旧时常以
 mum	2	mʌm	n. 菊花, 沉默	a. 沉默的	vi. 演哑剧	interj. 别说话
 muma	10	'mju:mә	热带化脓性肌炎
 mumble	5	'mʌmbl	n. 喃喃而语, 咕哝	v. 喃喃而语, 咕哝
-mumbled	8		vi. 含糊的说话
-mumbles	10	ˈmʌmblz	n. 含糊的话或声音, 咕哝( mumble的名词复数 )	v. 含糊地说某事, 叽咕, 咕哝( mumble的第三人称单数 )
+mumbled	5		vi. 含糊的说话
+mumbles	5	ˈmʌmblz	n. 含糊的话或声音, 咕哝( mumble的名词复数 )	v. 含糊地说某事, 叽咕, 咕哝( mumble的第三人称单数 )
 mumblety-peg	10	'mʌmbltɪ,peɡ	n. 儿童掷刀游戏；将小刀投掷地上竖立的一种儿童游戏
 mumbletypeg	10	'mʌmblti.peg	n. 掷刀游戏
-mumbling	9		n. 喃喃；含糊话；晦涩词语
+mumbling	5		n. 喃喃；含糊话；晦涩词语
 mumchance	10	'mʌmtʃɑ:ns; -tʃæns	<古><方> adj.& adv.不出声的(地), 不说话的(地)
 mumford	9		n. (Mumford)人名；(英)芒福德
 mumia	10	'mʌmiә	蛹
 mumm	9	mʌm	n. [植](=chrysanthemum)菊花, 沉默	a. 沉默的	vi.演哑剧	int. 别说话!
 mummed	10	mʌm	a. 沉默的	n. 妈妈（口语）；沉默；菊花	vi. 演哑剧	int. 别说话
 mummer	9	'mʌmә	n. 哑剧演员, 演员
-mummeries	10	ˈmʌməriz	n. 哑剧表演, 可笑的仪式( mummery的名词复数 )
+mummeries	9	ˈmʌməriz	n. 哑剧表演, 可笑的仪式( mummery的名词复数 )
 mummery	9	'mʌmәri	n. 哑剧, 装模作样的仪式, 虚礼
 mummied	10	'mʌmid	变成了木乃伊的
-mummies	10	ˈmʌmi:z	n. <口>妈妈( mummy的名词复数 ); 木乃伊; 干尸; 软弱的男孩（或男人）
+mummies	3	ˈmʌmi:z	n. <口>妈妈( mummy的名词复数 ); 木乃伊; 干尸; 软弱的男孩（或男人）
 mummification	9	.mʌmifi'keiʃәn	n. 木乃伊化	[医] 干尸化, 木乃伊化, 干性坏疽
 mummified	8	'mʌmɪˌfaɪd	v. 成木乃伊状( mummify的过去式和过去分词 ); 干瘪; 使干瘪; 使成木乃伊
-mummifies	10	ˈmʌmifaiz	v. 成木乃伊状( mummify的第三人称单数 ); 干瘪; 使干瘪; 使成木乃伊
+mummifies	9	ˈmʌmifaiz	v. 成木乃伊状( mummify的第三人称单数 ); 干瘪; 使干瘪; 使成木乃伊
 mummiform	10	ˌmʌmiˈfɔ:m	n. 木乃伊（盛放）箱
 mummify	9	'mʌmifai	vi. 做成木乃伊	vt. 弄干保存, 弄枯干
-mummifying	10	ˈmʌmifaiŋ	v. 成木乃伊状( mummify的现在分词 ); 干瘪; 使干瘪; 使成木乃伊
+mummifying	9	ˈmʌmifaiŋ	v. 成木乃伊状( mummify的现在分词 ); 干瘪; 使干瘪; 使成木乃伊
 mumming	10	'mʌmɪŋ	n. （圣诞节时）戴面具化装表演
 mummy	3	'mʌmi	n. 木乃伊, 瘦而干瘪之人, 妈咪	[医] 干尸, 木乃伊; 普鲁士红
 mump	10	mʌmp	vi. 咕哝, 咀嚼, 愠怒
@@ -10710,15 +10710,15 @@ mumped	10	mʌmp	vi. 喃喃的说；行骗；乞求	vt. 含含糊糊地说；骗�
 mumping	10	mʌmp	vi. 喃喃的说；行骗；乞求	vt. 含含糊糊地说；骗取	n. 腮腺炎
 mumpish	10	'mʌmpiʃ	a. 愠怒的
 mumps	8	mʌmps	n. 流行性腮腺炎, 愠怒	[医] 流行性腮腺炎
-mums	10	mʌmz	n. <口>妈妈( mum的复数形式 )
+mums	2	mʌmz	n. <口>妈妈( mum的复数形式 )	n. 菊花, 沉默	a. 沉默的	vi. 演哑剧
 mumu	10	'mu:mu:	n. 丝虫病；穆穆袍（一种色彩鲜艳的女式宽大长袍）
 mun	10	mu:n	abbr. 模拟联合国（Model United Nations）	n. (Mun)人名；(东南亚国家华语)文；(日)文(姓)；(中)闵 (广东话 . 威妥玛)；(法)曼；(英)芒
 munch	6	mʌntʃ	v. 用力咀嚼, 大声咀嚼
 munchausenism	10	mʌn'tʃauzənizəm; -tʃɔ:-	n. (德国男爵)闵希豪生式的故事；荒诞不经的故事；夸张的故事；虚夸性；好夸张的倾向
-munched	10	mʌntʃt	v. 用力咀嚼（某物）, 大嚼( munch的过去式和过去分词 )
+munched	6	mʌntʃt	v. 用力咀嚼（某物）, 大嚼( munch的过去式和过去分词 )
 muncher	9		大声咀嚼
-munches	10	mʌntʃiz	v. 用力咀嚼（某物）, 大嚼( munch的第三人称单数 )
-munching	9	mʌntʃɪŋ	v. 用力咀嚼（某物）, 大嚼( munch的现在分词 )
+munches	6	mʌntʃiz	v. 用力咀嚼（某物）, 大嚼( munch的第三人称单数 )
+munching	6	mʌntʃɪŋ	v. 用力咀嚼（某物）, 大嚼( munch的现在分词 )
 munchkin	8	'mʌntʃkɪn	n. 小巧玲珑的人, 忙个不停的人
 muncie	10	'mʌnsi	n. 曼西（美国印第安纳州城市名）
 mundane	5	'mʌndein	a. 现世的, 世俗的, 宇宙的
@@ -10747,7 +10747,7 @@ municipal note	4	mjuˈnisipəl nəut	市政票据
 municipalise	10	mju: 'nisipәlaiz	vt.<主英> = municipalize
 municipalism	10	mju:'nisipәlizәm	n. 自治制, 地方自治论
 municipalist	10	mju:'nisipәlist	n. 地方自治主义者
-municipalities	10	mjuˌnisiˈpælitiz	n. 自治市, 自治区, 自治市或区的政府当局( municipality的名词复数 )
+municipalities	5	mjuˌnisiˈpælitiz	n. 自治市, 自治区, 自治市或区的政府当局( municipality的名词复数 )
 municipality	5	.mju:nisi'pæliti	n. 自治区, 市当局, 市民	[法] 市, 自治市, 自治地区
 municipalization	10	mju:,nisipәlai'zeiʃәn; -li'z-	n. 实施自治制, 归自治市管辖
 municipalize	10	mju:'nisipәlaiz	vt. 实施自治制, 置于市管辖下, 归市有
@@ -10759,10 +10759,10 @@ muniment	10	'mju:nimәnt	n. 契据, 证券, 文件, 防御手段	[法] 保护, �
 muniments	8		(muniment 的复数) n. 契据, 证券, 文件, 防御手段	[法] 保护, 保护的手段, 档案
 munis	10	ˈmju:nis	n. <美><非正>市政债券
 munition	6	mju:'niʃәn	n. 军需品	vt. 供给军需品
-munitioned	10	mjuˈniʃənd	v. 给某部门提供军火( munition的过去式和过去分词 )
+munitioned	6	mjuˈniʃənd	v. 给某部门提供军火( munition的过去式和过去分词 )
 munitioneer	10	mju(:),niʃә'niә	n. 军火投机商
 munitioner	10	mju:'niʃәnә(r)	n. 军火制造人
-munitioning	10	mjuˈniʃənɪŋ	v. 给某部门提供军火( munition的现在分词 )
+munitioning	6	mjuˈniʃənɪŋ	v. 给某部门提供军火( munition的现在分词 )
 munitionment	10	mju:'niʃәnmәnt	n. (一批)军火,(一批)军需品
 munitions	6		n. 军火, 军需品	[法] 军火, 军需品
 munjack	10	,mʌn'dʒæk	硬化沥青
@@ -10781,22 +10781,22 @@ murad	8		穆拉德（人名）
 murage	10	'mjuәridʒ	[英][史]城墙修筑捐
 mural	5	'mjuәrәl	a. 壁的, 壁上的, 壁似的	n. 壁画
 muralist	8	'mjjәrәlist	n. 壁画家, 壁饰家
-murals	10	ˈmjʊərəlz	n. （通常指大型的）壁画( mural的复数形式 ); 壁画家
+murals	5	ˈmjʊərəlz	n. （通常指大型的）壁画( mural的复数形式 ); 壁画家
 murambite	10	'mju:rәm,bait	暗白碧玄岩
 murchison	8		n. 默奇森河
 murdabad	10	'mjdɑ:bɑ:d	vt.[用于口号]打倒
 murder	2	'mә:dә	n. 谋杀	vt. 谋杀, 损毁, 破坏	vi. 犯杀人罪
 murder will out	2		终究要水落石出
-murdered	6	ˈmə:dəd	v. 糟蹋( murder的过去式和过去分词 ); （尤指在团队运动中）彻底打败; 打垮
+murdered	2	ˈmə:dəd	v. 糟蹋( murder的过去式和过去分词 ); （尤指在团队运动中）彻底打败; 打垮
 murderee	10	,mә:dә'ri:, 'mәdәri:	n. 被谋杀者
 murderer	4	'mә:dәrә	n. 凶手, 杀人者, 谋害者	[法] 谋杀犯, 凶手
-murderers	10	ˈmɜ:dəəz	n. 谋杀犯, 凶手( murderer的复数形式 )
+murderers	4	ˈmɜ:dəəz	n. 谋杀犯, 凶手( murderer的复数形式 )
 murderess	8	'mә:dәris	n. 女杀手
 murderesses	10	ˈmɜ:dərɪsiz	n. 女凶手( murderess的复数形式 )
-murdering	7	ˈmə:dərɪŋ	v. 糟蹋( murder的现在分词 ); （尤指在团队运动中）彻底打败; 打垮
+murdering	2	ˈmə:dərɪŋ	v. 糟蹋( murder的现在分词 ); （尤指在团队运动中）彻底打败; 打垮
 murderous	6	'mә:dәrәs	a. 凶狠的, 杀人的, 致命的	[法] 谋杀的, 杀人的, 残酷的
 murderously	9		adv. 蓄意谋杀地, 杀人地, 凶残地
-murders	10	ˈmə:dəz	n. 谋杀( murder的名词复数 ); 杀戮; 对某事物造成极大的伤害[不便]的事物; 极艰难[令人沮丧]的经历	v. 糟蹋( murder的第三人称单数 ); （尤指在团队运动中）彻底打败; 打垮
+murders	2	ˈmə:dəz	n. 谋杀( murder的名词复数 ); 杀戮; 对某事物造成极大的伤害[不便]的事物; 极艰难[令人沮丧]的经历	v. 糟蹋( murder的第三人称单数 ); （尤指在团队运动中）彻底打败; 打垮
 murdo	9		n. (Murdo)人名；(英)默多
 murdoch	5	'mә:dɔk	n. 默多克(m.)
 murdochite	10	'mә:dә,kait	方铜铅矿
@@ -10816,7 +10816,7 @@ murid	10	'mjuәrid	a. 鼠的, 鼠科的
 muriel	5		n. 穆里尔（女子名）
 murine	9	'mjuәrain	a. 鼠科的	n. 鼠科动物
 murk	8	mә:k	a. 暗的, 阴沉的	n. 黝暗, 阴沉
-murkier	10	'mɜ:kɪər	a. 阴暗的( murky的比较级 ); 昏暗的; （指水）脏的; 混浊的
+murkier	5	'mɜ:kɪər	a. 阴暗的( murky的比较级 ); 昏暗的; （指水）脏的; 混浊的
 murkily	9	'mә:kili	adv. 黝暗地, 阴沉地
 murkiness	9	'mә:kinis	n. 黝暗, 阴沉
 murky	5	'mә:ki	a. 黝暗的, 阴沉的, 朦胧的
@@ -10824,10 +10824,10 @@ murmanite	10	'mә:mәnait	硅钛钠石
 murmansk	9	muә'mɑ:nsk	摩尔曼斯克[苏联西北部港市](临科拉湾)
 murmur	3	'mә:mә	n. 低语, 低声的怨言	vi. 低语, 低声而言	vt. 低声说
 murmur against	3		小声抱怨
-murmured	8		v. 呐呐地说；喁喁细语（murmur的过去分词）
-murmuring	8		n. 抱怨的声音；喃喃的声音
+murmured	3		v. 呐呐地说；喁喁细语（murmur的过去分词）
+murmuring	3		n. 抱怨的声音；喃喃的声音
 murmurous	9	'mә:mәrәs	a. 发出持续细声的, 私语的, 喃喃低语的
-murmurs	10	ˈmə:məz	n. 低沉、连续而不清的声音( murmur的名词复数 ); 低语声; 怨言; 嘀咕
+murmurs	3	ˈmə:məz	n. 低沉、连续而不清的声音( murmur的名词复数 ); 低语声; 怨言; 嘀咕
 murolineum	10	,mjurә'liniәm	木材防腐剂(主要成分为硅氟化锌)
 murphy	4	'mә:fi	n. 马铃薯
 murphy bed	4		墨菲隐壁床（不用时可折入墙上柜内）	活动折叠床
@@ -10864,10 +10864,10 @@ muscle out	2		强行逐出
 muscle system	2	ˈmʌsl ˈsistəm	肌肉系统
 muscle-flexing	10	'mʌslfl'eksɪŋ	n. 武力炫耀; 武力威胁	adj. 炫耀武力的
 muscle-man	10	'mʌslm'æn	n. 肌肉发达的人
-muscled	8		vt. 硬挤（muscle的过去式与过去分词形式）
+muscled	2		vt. 硬挤（muscle的过去式与过去分词形式）
 muscleless	10	'mʌsllis	a. 无肌肉的, 无力的
 muscleman	9	'mʌslmæn	n. 打手
-muscles	8		n. 肌肉（muscle的复数）
+muscles	2		n. 肌肉（muscle的复数）	n. 肌肉, 臂力	[医] 肌
 muscly	9	'mʌsli	a. 肌肉的, 强健的
 muscoid	10	'mʌskɔid	a. 苔藓状的
 muscolide	10	'mʌskɔlaid	(=exaltolide)环十五内酯
@@ -10876,7 +10876,7 @@ muscology	10	mʌs'kɔlәdʒi	n. 苔藓植物学
 muscopyridine	10	'mʌskɔ,pirәdi:n	麝香吡啶
 muscovado	10	.mʌskә'vɑ:dәu	n. 粗糖, 混糖	[化] 混糖
 muscovite	8	'mʌskәvait	n. 莫斯科人	[化] 白云母
-muscovites	10	'mʌskəvaɪt	n. 俄国人；莫斯科居民	a. 俄国人的；莫斯科居民的
+muscovites	8	'mʌskəvaɪt	n. 俄国人；莫斯科居民	a. 俄国人的；莫斯科居民的
 muscovy	8	'mʌskәvi	n. 俄罗斯
 muscular	4	'mʌskjulә	a. 强壮的, 肌肉发达的, 有力的	[医] 肌的; 肌肉发达的
 muscularity	8	.mʌskju'læriti	n. 肌肉发达, 强壮, 力大	[医] 肌肉发达, 壮健
@@ -10884,7 +10884,7 @@ musculature	7	'mʌskjulәtʃә	n. 肌肉系统	[医] 肌肉系统
 musculin	10	'mʌskjulin	肌(球)蛋白
 musculoskeletal	7	,mʌskjulәu'skelitәl	a. 肌与骨骼的	[医] 肌[与]骨胳的
 muse	5	mju:z	n. 沉思, 冥想	v. 沉思, 冥想, 若有所思地凝望或说
-mused	10	m'ju:zd	v. 沉思, 冥想( muse的过去式和过去分词 ); 沉思自语说（某事）
+mused	5	m'ju:zd	v. 沉思, 冥想( muse的过去式和过去分词 ); 沉思自语说（某事）
 museful	10	'mu:zful	a. 沉思的
 museo	9		abbr. museololgy 博物馆学; museological 博物馆学的; museography 博物馆技术; mu
 museology	9	,mju:zi'ɔlәdʒi	n. 博物馆学
@@ -10896,9 +10896,9 @@ musgrave	8		n. (Musgrave)人名；(英)马斯格雷夫
 musgrove	9		[人名] 马斯格罗夫
 mush	7	mʌʃ	n. 浓粥, 感伤的话, 软块	vi. 带狗撬在雪上前进	interj. 走, 前进
 mush-mouthed	10	'mʌʃm'aʊðd	adj. <美><非正>张口结舌的，结结巴巴的
-mushed	10	mʌʃt	v. 软而稠的混合物或块( mush的过去式和过去分词 ); 糊状物; 玉米粥; 脆弱的感情
+mushed	7	mʌʃt	v. 软而稠的混合物或块( mush的过去式和过去分词 ); 糊状物; 玉米粥; 脆弱的感情
 musher	8	ˈmʌʃə(r)	赶狗拉雪橇的人
-mushes	10	mʌʃiz	v. 软而稠的混合物或块( mush的第三人称单数 ); 糊状物; 玉米粥; 脆弱的感情
+mushes	7	mʌʃiz	v. 软而稠的混合物或块( mush的第三人称单数 ); 糊状物; 玉米粥; 脆弱的感情
 mushily	10	'mʌʃili	adv. 浓粥状地, 糊状地, 感伤地
 mushing	10	mʌʃɪŋ	v. 软而稠的混合物或块( mush的现在分词 ); 糊状物; 玉米粥; 脆弱的感情
 mushroom	4	'mʌʃrum	n. 蘑菇形物, 蘑菇, 暴发户	vi. 迅速生长, 迅速增加, 采蘑菇	a. 蘑菇形的, 迅速生长的
@@ -10907,8 +10907,8 @@ mushroom cloud	4	ˈmʌʃrum klaud	蘑茹云
 mushroom growth	4		雨后春笋般增长,迅速发展
 mushroom sauce	4	ˈmʌʃrum sɔ:s	蘑菇酱油
 mushroom-shaped	10	'mʌʃrum, ʃeipt	a. 蘑菇形的
-mushroomed	10	'mʌʃrʊmd	vi. 迅速增长（mushroom的过去式与过去分词形式）
-mushrooming	8	'mʌʃrumiŋ	vi. 迅速延烧；激烈增殖；迅速增长；呈蘑菇状升腾（mushroom的现在分词形式）
+mushroomed	4	'mʌʃrʊmd	vi. 迅速增长（mushroom的过去式与过去分词形式）
+mushrooming	4	'mʌʃrumiŋ	vi. 迅速延烧；激烈增殖；迅速增长；呈蘑菇状升腾（mushroom的现在分词形式）
 mushroomy	10	'mʌʃ,ru:mi, -,rjmi	a. (似)蘑菇的
 mushtaq	8		n. (Mushtaq)人名；(阿拉伯、孟、巴基)穆什塔克
 mushy	7	'mʌʃi	a. 浓粥状的, 含糊不清, 感伤的
@@ -10941,7 +10941,7 @@ musical instrument	3	ˈmju:zikəl ˈinstrumənt	乐器
 musical interval	3	ˈmju:zikəl ˈintəvəl	音程
 musical note	3	ˈmju:zikəl nəut	音符，律音
 musical performance	3	ˈmju:zikəl pəˈfɔ:məns	n. 演奏（会）
-musical saw	4	ˈmju:zikəl sɔ:	（演奏用的）钢锯, 锯琴
+musical saw	3	ˈmju:zikəl sɔ:	（演奏用的）钢锯, 锯琴
 musical scale	3	ˈmju:zikəl skeil	n. 音阶
 musical theater	3		音乐剧
 musical theme	3		音乐主题
@@ -10953,17 +10953,17 @@ musically	6	'mju:zikli	adv. 音乐上
 musicassette	10	'mju:zikә.set	n. 盒式音乐录音带
 musician	3	mju:'ziʃәn	n. 音乐家, 乐师, 作曲家
 musicianly	10	mju:'ziʃәnli	a. 有音乐家的鉴赏力的, 音乐家似的
-musicians	10	mju:'zɪʃənz	n. 音乐家( musician的复数形式 )
+musicians	3	mju:'zɪʃənz	n. 音乐家( musician的复数形式 )	n. 音乐家, 乐师, 作曲家
 musicianship	7	mju:'ziʃәnʃip	n. 音乐技巧,音乐感,音乐才能,音乐修养, 音乐鉴赏力
 musicological	9		音乐学的
 musicologically	10	,mju:zikə'lɔdʒikəli	adv. musicology（音乐学）的变形
 musicologist	8	.mju:zi'kɒlәdʒist	n. 音乐学者
-musicologists	10	,mju:zi'kɔlədʒist	n. 音乐学者, 音乐理论家
+musicologists	8	,mju:zi'kɔlədʒist	n. 音乐学者, 音乐理论家
 musicology	8	.mju:zi'kɒlәdʒi	n. 音乐学
 musicomania	10	,mju:zikә'meiniә	n. 音乐狂
 musicophobia	10	,mju:zikә'fәjbiә	n. 对音乐的反常恐惧(或厌恶)
 musicotherapy	10	.mju:zikәu'θerәpi	n. 音乐疗法	[医] 音乐疗法
-musing	7	'mju:ziŋ	a. 沉思的, 冥想的
+musing	5	'mju:ziŋ	a. 沉思的, 冥想的
 musingly	9	m'ju:zɪŋlɪ	adv. 沉思地, 冥想地
 musjid	10	'mʌsdʒid	n. 清真寺
 musk	7	mʌsk	n. 麝香, 麝香的气味	[化] 麝香
@@ -10973,7 +10973,7 @@ musket	6	'mʌskit	n. 火枪
 musketeer	8	.mʌski'tiә	n. 火枪车, 步兵
 musketoon	10	,mʌski'tu:n	n. 短火枪,短滑膛枪(枪身短、枪膛大的火枪)
 musketry	9	'mʌskitri	n. 步枪, 步兵部队, 步枪射击术
-muskets	10	ˈmʌskɪts	n. <史>火枪, （尤指）滑膛枪( musket的复数形式 )
+muskets	6	ˈmʌskɪts	n. <史>火枪, （尤指）滑膛枪( musket的复数形式 )
 muskie	8	'mʌski	n. <口> = maskinonge
 muskine	10	'mʌski:n	麝香酮
 muskiness	10	'mʌskinis	n. 麝香, 产生麝香
@@ -10992,12 +10992,12 @@ musquash	10	'mʌskwɒʃ	n. 麝香鼠, 麝香鼠皮
 musquashing	10	'mʌskwɒʃ	n. [主英国英语]麝鼠毛皮( =muskrat)
 muss	8	mʌs	n. 混乱	vt. 使混乱
 mussal	10	mә'sɑ:l	n. <印英>(通常用浸油的破布燃着的)火炬
-mussed	9	mʌst	v. 使混乱( muss的过去式和过去分词 )
+mussed	8	mʌst	v. 使混乱( muss的过去式和过去分词 )	n. 混乱	vt. 使混乱
 mussel	6	'mʌsl	n. 贻贝, 珠蚌	[医] 贝壳类, 蛤贝
-mussels	5		n. 淡菜；贻贝（mussel的复数）；双壳类
-musses	10	mʌsiz	v. 使混乱( muss的第三人称单数 )
+mussels	5		n. 淡菜；贻贝（mussel的复数）；双壳类	n. 贻贝, 珠蚌	[医] 贝壳类, 蛤贝
+musses	8	mʌsiz	v. 使混乱( muss的第三人称单数 )	n. 混乱	vt. 使混乱
 mussily	10	'mʌsili	adv. 杂乱地, 紊乱地, 肮脏地
-mussing	10	mʌsɪŋ	v. 使混乱( muss的现在分词 )
+mussing	8	mʌsɪŋ	v. 使混乱( muss的现在分词 )	n. 混乱	vt. 使混乱
 mussite	10	mʌ'saɪt	透辉石
 mussolini	6	,musә'li:ni(:)	墨索里尼(①姓氏 ②enito, 1883-1945, 意大利法西斯党首领及独裁者, 掌权期间 1922-1945)
 mussuck	10	'mʌsәk	n. <印英>皮水袋
@@ -11013,7 +11013,7 @@ mustaches	10	məsˈtɑ:ʃiz	n. 胡子( mustache的名词复数 ); 髭; 须状物
 mustachioed	8		有大鬈曲八字胡的
 mustafa	8	'mjstɑ:fɑ:	Kemal 穆斯塔法·基马尔(即 Kemal Atatürk)
 mustang	8	'mʌstæŋ	n. 野马, (海军行伍出身的)军官
-mustangs	10	ˈmʌstæŋz	n. （墨西哥和北美平原的）野马, <美俚>海军行伍出身的军官( mustang的复数形式 )
+mustangs	8	ˈmʌstæŋz	n. （墨西哥和北美平原的）野马, <美俚>海军行伍出身的军官( mustang的复数形式 )
 mustapha	9		n. (Mustapha)人名；(阿拉伯)穆斯塔法
 mustard	4	'mʌstәd	n. 芥末, 芥菜, 强烈的兴趣	[医] 芥子; 芥属植物
 mustard sauce	4	ˈmʌstəd sɔ:s	酸辣芥末酱
@@ -11024,9 +11024,9 @@ mustee	10	mʌs'ti:, 'mʌsti:	白人与黑人混血者所生的子女
 mustelid	9	'mʌstɪlɪd	n. 鼬鼠; 鼬科动物
 musteline	10	'mʌstəlaɪn	鼬鼠科动物的	鼬鼠科动物
 muster	5	'mʌstә	n. 召集, 集合, 检阅, 清单, 花名册, 样品	vt. 召集, 集合, 应召	vi. 集合, 集中
-mustered	10	ˈmʌstəd	v. 集合, 召集, 集结（尤指部队）( muster的过去式和过去分词 ); （自他人处）搜集某事物; 聚集; 激发
-mustering	10	ˈmʌstərɪŋ	v. 集合, 召集, 集结（尤指部队）( muster的现在分词 ); （自他人处）搜集某事物; 聚集; 激发
-musters	10	ˈmʌstəz	v. 集合, 召集, 集结（尤指部队）( muster的第三人称单数 ); （自他人处）搜集某事物; 聚集; 激发
+mustered	5	ˈmʌstəd	v. 集合, 召集, 集结（尤指部队）( muster的过去式和过去分词 ); （自他人处）搜集某事物; 聚集; 激发
+mustering	5	ˈmʌstərɪŋ	v. 集合, 召集, 集结（尤指部队）( muster的现在分词 ); （自他人处）搜集某事物; 聚集; 激发
+musters	5	ˈmʌstəz	v. 集合, 召集, 集结（尤指部队）( muster的第三人称单数 ); （自他人处）搜集某事物; 聚集; 激发
 musth	10	mʌst	n. 狂暴状态	a. 狂暴状态的
 mustied	10	'mʌstɪ	adj. 霉的；发霉的；有霉臭的；老朽的；陈腐的；过时的
 mustine	10	'mʌsti:n	氮芥(抗肿瘤药)
@@ -11049,11 +11049,11 @@ mutamer	10	'mju:tәmә	变构物, 旋光异构物
 mutamycin	10	mjutә'maisin	突变霉素
 mutant	5	'mju:tәnt	n. 突变体	[化] 突变型
 mutant gene	5	ˈmju:tnt dʒi:n	突变基因
-mutants	10	m'ju:tənts	n. <生>突变体（因遗传基因结构改变以致与同类生物有异的生物）( mutant的复数形式 )
+mutants	5	m'ju:tənts	n. <生>突变体（因遗传基因结构改变以致与同类生物有异的生物）( mutant的复数形式 )
 mutate	7	'mju:teit	vi. 变化, 产生变异, 变化元音	vt. 使变异
-mutated	8	mju:ˈteitid	v. （使某物）变化( mutate的过去式和过去分词 ); 转变; 突变; 变异
-mutates	10	mju:ˈteits	v. （使某物）变化( mutate的第三人称单数 ); 转变; 突变; 变异
-mutating	10	mju:ˈteitɪŋ	v. （使某物）变化( mutate的现在分词 ); 转变; 突变; 变异
+mutated	7	mju:ˈteitid	v. （使某物）变化( mutate的过去式和过去分词 ); 转变; 突变; 变异
+mutates	7	mju:ˈteits	v. （使某物）变化( mutate的第三人称单数 ); 转变; 突变; 变异
+mutating	7	mju:ˈteitɪŋ	v. （使某物）变化( mutate的现在分词 ); 转变; 突变; 变异
 mutation	4	mju:'teiʃәn	n. 变化, 突变, 元音变化	[化] 突变
 mutationism	10	mju:'teiʃənizəm	n. 【生物学】突变论
 mutative	10	'mju:tәtiv	a. 变化的
@@ -11063,26 +11063,26 @@ mute	5	mju:t	n. 哑子, 哑音字母, 弱音器	a. 哑的, 无声的, 沉默的	
 muted	5		a. 变弱了的, 变柔和了的
 mutely	8	'mju:tli	adv. 无言地, 不发声地
 muteness	8	'mju:tnis	n. 哑, 无言
-mutes	10	mju:ts	n. 哑巴( mute的名词复数 ); （乐器上的）弱音器
+mutes	5	mju:ts	n. 哑巴( mute的名词复数 ); （乐器上的）弱音器
 mutha	10	'mʌθʌ	n. 重金属音乐迷
 muticous	10	m'ju:tɪkəs	a. 无芒的
 mutilate	7	'mju:tileit	vt. 切断, 使残废, 使不完整	[医] 致残毁
 mutilated	6	m'ju:tɪleɪtɪd	v. 严重残害…的身体, 使残缺不全, 肢解( mutilate的过去式和过去分词 )
 mutilater	10	'mjuːtɪleɪt	vt. 切去(手、足或身体的重要部分)；使断肢；使残废；残害：；使残缺不全；把…删改得支离破碎：
-mutilates	10	ˈmju:tlˌeɪts	v. 严重残害…的身体, 使残缺不全, 肢解( mutilate的第三人称单数 )
-mutilating	10	ˈmju:tlˌeɪtɪŋ	v. 严重残害…的身体, 使残缺不全, 肢解( mutilate的现在分词 )
+mutilates	7	ˈmju:tlˌeɪts	v. 严重残害…的身体, 使残缺不全, 肢解( mutilate的第三人称单数 )
+mutilating	7	ˈmju:tlˌeɪtɪŋ	v. 严重残害…的身体, 使残缺不全, 肢解( mutilate的现在分词 )
 mutilation	7	.mju:ti'leiʃәn	n. 切断, 毁损	[医] 残毁, 残缺
-mutilations	10	,mjuːt(ɪ)'leɪʃn	n. 毁损；残缺；切断
+mutilations	7	,mjuːt(ɪ)'leɪʃn	n. 毁损；残缺；切断
 mutilator	10	'mju:tileitә	n. 切断者, 毁损者
 mutine	10	'mjuːtɪn	反叛, 造反
 mutineer	8	.mju:ti'niә	n. 暴徒, 反抗者	vi. 暴动, 反抗
-mutineers	10	ˌmju:tnˈɪəz	n. 反叛者, 哗变者( mutineer的复数形式 )
-mutinied	10	ˈmju:tni:d	v. 违抗上级命令, 叛变, 反叛( mutiny的过去式和过去分词 ); （尤指士兵或船员）不服从, 反抗, 反叛
-mutinies	10	ˈmju:tni:z	n. 叛乱, 兵变, 哗变( mutiny的名词复数 )	v. 违抗上级命令, 叛变, 反叛( mutiny的第三人称单数 ); （尤指士兵或船员）不服从, 反抗, 反叛
+mutineers	8	ˌmju:tnˈɪəz	n. 反叛者, 哗变者( mutineer的复数形式 )
+mutinied	6	ˈmju:tni:d	v. 违抗上级命令, 叛变, 反叛( mutiny的过去式和过去分词 ); （尤指士兵或船员）不服从, 反抗, 反叛
+mutinies	6	ˈmju:tni:z	n. 叛乱, 兵变, 哗变( mutiny的名词复数 )	v. 违抗上级命令, 叛变, 反叛( mutiny的第三人称单数 ); （尤指士兵或船员）不服从, 反抗, 反叛
 mutinous	8	'mju:tinәs	a. 暴动的, 反抗的
 mutinously	9	'mju:tənəslɪ	adv. 反抗地, 叛变地
 mutiny	6	'mju:tini	n. 叛变, 兵变	vi. 叛变, 反抗, 暴动
-mutinying	10	ˈmju:tni:ɪŋ	v. 违抗上级命令, 叛变, 反叛( mutiny的现在分词 ); （尤指士兵或船员）不服从, 反抗, 反叛
+mutinying	6	ˈmju:tni:ɪŋ	v. 违抗上级命令, 叛变, 反叛( mutiny的现在分词 ); （尤指士兵或船员）不服从, 反抗, 反叛
 mutism	9	'mju:tizm	n. 哑, 缄默症	[医] 哑症; 缄默症
 mutograph	10	'mju:tә^rɑ:f	n. (早期的)电影摄影机
 mutomycin	10	,mju:tә'maisin	变种霉素
@@ -11091,16 +11091,16 @@ mutt	7	mʌt	n. 傻子, 笨蛋, 狗
 mutter	3	'mʌtә	n. 喃喃低语	vi. 喃喃自语, 作低沉声	vt. 出怨言, 抱怨地说
 mutter against	3		抱怨
 mutter to oneself	5		喃喃自语
-muttered	8	ˈmʌtəd	v. 轻声低语, 咕哝地抱怨( mutter的过去式和过去分词 )
-muttering	7		[医] 嗫语
+muttered	3	ˈmʌtəd	v. 轻声低语, 咕哝地抱怨( mutter的过去式和过去分词 )
+muttering	3		[医] 嗫语
 mutterlauge	10	'mʌtәlɔ:dʒ	母液
-mutters	10	ˈmʌtəz	v. 轻声低语, 咕哝地抱怨( mutter的第三人称单数 )
+mutters	3	ˈmʌtəz	v. 轻声低语, 咕哝地抱怨( mutter的第三人称单数 )
 muttnik	10	'mʌtnik	n. 带实验小狗的人造卫星
 mutton	6	'mʌtn	n. 羊肉
 muttonchops	10	mʌtntʃɒsp	圆形络腮胡子
 muttonhead	10	'mʌtnhed	n. 笨人, 傻瓜
 muttony	10	'mʌtәni	a. 羊肉味的
-mutts	10	mʌts	n. 蠢人, 笨蛋, 杂种狗( mutt的复数形式 )
+mutts	7	mʌts	n. 蠢人, 笨蛋, 杂种狗( mutt的复数形式 )
 mutual	3	'mju:tʃuәl	a. 相互的, 共有的	[经] 相互的
 mutual affection	4	ˈmju:tʃuəl əˈfekʃən	情分
 mutual benefit	3	ˈmju:tʃuəl ˈbenifit	互惠，互利
@@ -11127,12 +11127,12 @@ muzz	10	mʌz	vt. 使发呆, 使迟钝
 muzziness	10	'mʌzɪnəs	酩酊, 迷惑, 迟钝; 昏迷
 muzzle	6	'mʌzl	n. 动物之鼻口, 口套, 枪口	vt. 戴口套于, 使缄默
 muzzle-loading	10	'mʌzl,ləudiŋ	a. 前膛装填的；前装式的
-muzzled	10	ˈmʌzld	v. 给（狗等）戴口套( muzzle的过去式和过去分词 ); 使缄默, 钳制…言论
+muzzled	6	ˈmʌzld	v. 给（狗等）戴口套( muzzle的过去式和过去分词 ); 使缄默, 钳制…言论
 muzzleloader	8	'mʌzl,lәjdә(r)	n. [军]前装炮, 前装枪
 muzzleloading	10	'mʌzl,lәjdiŋ	a. 前装式的, 前膛装填的
 muzzler	10	'mʌzlә	带着口套的动物
-muzzles	10	ˈmʌzlz	n. 枪口( muzzle的名词复数 ); （防止动物咬人的）口套; （四足动物的）鼻口部; （狗）等凸出的鼻子和口	v. 给（狗等）戴口套( muzzle的第三人称单数 ); 使缄默, 钳制…言论
-muzzling	10	ˈmʌzlɪŋ	v. 给（狗等）戴口套( muzzle的现在分词 ); 使缄默, 钳制…言论
+muzzles	6	ˈmʌzlz	n. 枪口( muzzle的名词复数 ); （防止动物咬人的）口套; （四足动物的）鼻口部; （狗）等凸出的鼻子和口	v. 给（狗等）戴口套( muzzle的第三人称单数 ); 使缄默, 钳制…言论
+muzzling	6	ˈmʌzlɪŋ	v. 给（狗等）戴口套( muzzle的现在分词 ); 使缄默, 钳制…言论
 muzzy	9	'mʌzi	a. 发呆的, 无精神的, 含糊的
 ]=])
 B("mv", [=[
@@ -11363,7 +11363,7 @@ mypo	10	'maɪpəʊ	abbr. multiyear procurement objective 多年采购目标
 myra	7	'mairә	n. 迈拉（女子名）；米拉（小亚细亚西南部古国利西亚的城镇）
 myriad	5	'miriәd	n. 无数, 无数的人(或物)	a. 无数的, 种种的
 myriadoporous	10	,miriәdә'pɔ:rәs	多孔的
-myriads	10	'mɪrɪədz	n. 无数, 极大数量( myriad的复数形式 )
+myriads	5	'mɪrɪədz	n. 无数, 极大数量( myriad的复数形式 )
 myriagramme	10	'miriəɡræm	n. 万克,10公斤[亦作 myriagram,略作 myg.]
 myrialitre	10	'miriә,li:tә(r)	n. 万升(即10公升, 略作 myl.)
 myriameter	10	'miriәmi:tә	n. 万米	[医] 万米
@@ -11421,9 +11421,9 @@ mystification	8	.mistifi'keiʃәn	n. 神秘化, 骗人的把戏, 不可思议
 mystificator	10	'mistifikeitә(r)	n. 搞神秘化的人,使人困惑不解的事物
 mystificatory	10	'mistifikeitәri	a. 使人困惑不解的,使人大为惊奇的
 mystified	7	ˈmɪstəˌfaɪd	v. 使（某人）困惑不解, 使迷惑( mystify的过去式和过去分词 )
-mystifies	10	ˈmɪstəˌfaɪz	v. 使（某人）困惑不解, 使迷惑( mystify的第三人称单数 )
+mystifies	7	ˈmɪstəˌfaɪz	v. 使（某人）困惑不解, 使迷惑( mystify的第三人称单数 )
 mystify	7	'mistifai	vt. 使神秘化, 使难解, 迷惑	[计] 变幻线
-mystifying	8	ˈmɪstəˌfaɪŋ	v. 使（某人）困惑不解, 使迷惑( mystify的现在分词 ); 阴阳怪气
+mystifying	7	ˈmɪstəˌfaɪŋ	v. 使（某人）困惑不解, 使迷惑( mystify的现在分词 ); 阴阳怪气
 mystique	6	mis'ti:k	n. 神秘的气氛, 奥秘, 秘诀
 myth	3	miθ	n. 神话, 虚构的事, 虚构的人
 mythic	6	'miθik	a. 神话的, 存在于神话中的, 神话式的, 不真实的, 虚构的, 幻想出来的
@@ -11447,13 +11447,13 @@ mythologer	10	mi'θɔlәdʒә(r)	n. 神话学者, 神话作者
 mythologic	10	miθә'lɔdʒik	a. 神话的, 虚构的
 mythological	7	.miθә'lɒdʒikәl	a. 神话的, 神话学的, 虚构的
 mythologically	10	miθәˊlɒdʒikәli	adv. 虚构地
-mythologies	10	miˈθɔlədʒiz	n. 神话学( mythology的名词复数 ); 神话（总称）; 虚构的事实; 错误的观点
+mythologies	5	miˈθɔlədʒiz	n. 神话学( mythology的名词复数 ); 神话（总称）; 虚构的事实; 错误的观点
 mythologise	10	mi'θɔlәdʒaiz	v. <主英> = mythologize
 mythologist	9	mi'θɒlәdʒist	n. 神话学者, 神话作者
 mythologize	8	mi'θɒlәdʒaiz	vt. 使成为神话	vi. 研究神话, 讲神话
-mythologized	10	miˈθɔlədʒaizd	v. 讲神话( mythologize的过去式和过去分词 ); 编神话; 写神话; 给神话分类
-mythologizes	10	miˈθɔlədʒaiziz	v. 讲神话( mythologize的第三人称单数 ); 编神话; 写神话; 给神话分类
-mythologizing	10	miˈθɔlədʒaizɪŋ	v. 讲神话( mythologize的现在分词 ); 编神话; 写神话; 给神话分类
+mythologized	8	miˈθɔlədʒaizd	v. 讲神话( mythologize的过去式和过去分词 ); 编神话; 写神话; 给神话分类
+mythologizes	8	miˈθɔlədʒaiziz	v. 讲神话( mythologize的第三人称单数 ); 编神话; 写神话; 给神话分类
+mythologizing	8	miˈθɔlədʒaizɪŋ	v. 讲神话( mythologize的现在分词 ); 编神话; 写神话; 给神话分类
 mythology	5	mi'θɒlәdʒi	n. 神话
 mythomaniac	10	,miθəu'meiniæk	n. &adj. mythomania（说谎症, 谎语癖）的变形
 mythopeic	10	,miθәj'pi:ik	a. (=mythopoeic)创作神话的, 神话时代的
@@ -11467,7 +11467,7 @@ mythopoetics	10	,miθəupəu'etik;-kəl	adj. =mythopoeic
 mythopoetize	10	,miθәj'pәjitaiz	vi.创作神话,创作神话诗
 mythopoetry	10	,miθәj'pәjitri	n. 神话诗
 mythos	8	'maiθɒs	n. 神话, 主题
-myths	10	'mɪθs	n. 神话( myth的复数形式 ); 杜撰出来的人[事物]
+myths	3	'mɪθs	n. 神话( myth的复数形式 ); 杜撰出来的人[事物]
 mythus	10	'maiθәs	n. 神话
 mytilite	10	'mitilait	贻贝酚
 mytolin	10	'mitәlin	肌肉蛋白

@@ -31,7 +31,7 @@ sabbatarian	9	,sæbә'teәriәn	n. [宗]守安息日(星期六)的人, 严守星
 sabbath	6	'sæbәθ	n. 安息日
 sabbatic	10	sә'bætik	a. 安息日的, 周期性休息期的
 sabbatical	6	sә'bætikl	a. 安息日的, 休假的
-sabbaticals	10	səˈbætɪkəlz	n. 学术休假( sabbatical的复数形式 )
+sabbaticals	6	səˈbætɪkəlz	n. 学术休假( sabbatical的复数形式 )
 sabe	10	'sævi	v. 知道, 了解	n. 机智, 头脑, 理解, 悟性
 sabellarid	10	,sæbә'lærid	帚毛虫
 sabena	9		n. (Sabena)人名；(意)萨贝纳
@@ -39,10 +39,10 @@ saber	6	'seibә	n. 军刀, 骑兵	vt. 用马刀砍
 saber-rattling	10	'seɪbərr'ætlɪŋ	n. 武力威胁; 炫耀武力; 战争叫嚣
 saber-toothed	10	'seibәtu:θt	a. 有军刀形的, 上犬齿的
 saberbill	10	'seibә,bil	镰嘴鸟
-sabered	10	ˈseɪbəd	v. 用军刀斩( saber的过去式和过去分词 )
-sabering	10	ˈseɪbərɪŋ	v. 用军刀斩( saber的现在分词 )
+sabered	6	ˈseɪbəd	v. 用军刀斩( saber的过去式和过去分词 )
+sabering	6	ˈseɪbərɪŋ	v. 用军刀斩( saber的现在分词 )	n. 军刀, 骑兵	vt. 用马刀砍
 sabermetrics	10	'seɪbərmetrɪks	n. 棒球资料的统计分析
-sabers	10	ˈseɪbəz	n. 军刀( saber的名词复数 ); 马刀; （击剑时用的）尖细的轻剑; 武力威胁	v. 用军刀斩( saber的第三人称单数 )
+sabers	6	ˈseɪbəz	n. 军刀( saber的名词复数 ); 马刀; （击剑时用的）尖细的轻剑; 武力威胁	v. 用军刀斩( saber的第三人称单数 )
 sabertooth	10	'seibәtu:θ	n. <美> = sabre-toothed tiger
 sabertoothed	10	'seibətu:θ	n. [美国英语]= sabretoothed tiger
 saberwing	10	'seibәwiŋ	镰翅鸟
@@ -61,15 +61,15 @@ sabkha	10	'sæbkhə	萨布哈
 sable	7	'seibl	n. 黑貂, 黑貂皮, 深褐色, 丧服	a. 黑貂皮的, 黑色的, 昏暗的
 sabled	10	'seibld	a. 穿丧服的, 黑色的, 染黑的
 sablefish	9	'seiblfiʃ	n. [鱼]裸盖鱼
-sables	10	ˈseɪbəlz	n. 紫貂( sable的复数形式 ); 紫貂皮; 阴暗的; 暗夜
+sables	7	ˈseɪbəlz	n. 紫貂( sable的复数形式 ); 紫貂皮; 阴暗的; 暗夜
 sabling	10	'seɪb(ə)l	n. 【动物】紫貂,黑貂(Mustela zibellina)；石貂(Martes foina)	a. 紫貂皮制的；貂毛制的；深褐色的；黑色的
 sabot	9	'sæbәu	n. 木履, 木底皮鞋
 sabotage	6	'sæbәtɑ:ʒ	n. 怠工, 破坏活动, 破坏	vi. 从事破坏活动	vt. 妨害, 破坏
-sabotaged	10	ˈsæbəˌtɑ:ʒd	v. 阴谋破坏（某事物）( sabotage的过去式和过去分词 )
-sabotages	10	ˈsæbəˌtɑ:ʒz	v. 阴谋破坏（某事物）( sabotage的第三人称单数 )
-sabotaging	10	ˈsæbəˌtɑ:ʒɪŋ	v. 阴谋破坏（某事物）( sabotage的现在分词 )
+sabotaged	6	ˈsæbəˌtɑ:ʒd	v. 阴谋破坏（某事物）( sabotage的过去式和过去分词 )
+sabotages	6	ˈsæbəˌtɑ:ʒz	v. 阴谋破坏（某事物）( sabotage的第三人称单数 )
+sabotaging	6	ˈsæbəˌtɑ:ʒɪŋ	v. 阴谋破坏（某事物）( sabotage的现在分词 )
 saboteur	8	.sæbә'tә:	n. 从事破坏活动者, 阴谋破坏者	[法] 破坏者, 破坏份子, 怠工者
-saboteurs	10	ˌsæbəˈtɜ:z	n. 搞阴谋破坏的人( saboteur的复数形式 )
+saboteurs	8	ˌsæbəˈtɜ:z	n. 搞阴谋破坏的人( saboteur的复数形式 )
 sabra	9	'sɑ:brә	n. 土生土长的以色列人, 出生在以色列的犹太人
 sabre	7	'seibә	n. 军刀, 骑兵	vt. 用马刀砍
 sabre-rattle	10	'seibә,rætl	v. 炫耀武力,进行武力恫吓
@@ -77,7 +77,7 @@ sabrecut	10	'seibәkæt	n. 马刀的劈砍, 被砍的伤口
 sabred	10	'seɪbə	n. 军刀；马刀；击剑或决斗用的长剑	vt. 用马刀砍（等于saber）	n. (Sabre)人名；(法)萨布尔
 sabrejet	10	'seibә,dʒet	佩刀式喷气飞机
 sabreplay	10	'seibәplei	刀术
-sabres	10	ˈseɪbəz	n. 军刀( sabre的复数形式 ); 马刀; （击剑时用的）尖细的轻剑; 武力威胁
+sabres	7	ˈseɪbəz	n. 军刀( sabre的复数形式 ); 马刀; （击剑时用的）尖细的轻剑; 武力威胁
 sabretache	10	'seibәtæʃ	n. 马刀挂套
 sabreur	10	sa'broer	n. 佩马刀者(尤指骑兵)
 sabrina	7	sә'bri:nә	n. 塞布丽娜(f.)
@@ -151,7 +151,7 @@ sachem	9	'seitʃәm	n. (印第安)酋长, (政党)领袖
 sachemship	10	'seɪtʃəmʃɪp	n. (北美印第安人的)酋长职位
 sachet	7	sæ'ʃei	n. 小袋, 香料袋	[医] 香囊, 小药囊
 sacheted	10	'sæʃeɪ	n. 小袋；(熏衣服的)小香袋;香粉(= sachet powder)
-sachets	10	sæˈʃeɪz	n. 小袋洗发剂, 香囊( sachet的复数形式 )
+sachets	7	sæˈʃeɪz	n. 小袋洗发剂, 香囊( sachet的复数形式 )
 sachin	9		n. (Sachin)人名；(印)萨钦；(日)茶珍(姓)
 sachs	7	zaks	n. 萨克斯（汽车零配件生产厂商）
 sack	4	sæk	n. 麻布袋, 洗劫	vt. 把...装入袋, 洗劫
@@ -164,14 +164,14 @@ sack up	4	sæk ʌp	<美, 口>获取利润
 sackable	10	'sækәbl	a. 可据以解雇理由的
 sackbut	10	'sækbʌt	n. 萨克布号, 三角竖琴
 sackcloth	8	'sækklɒθ	n. 制袋用粗麻布, 粗布衣, 麻衣
-sacked	8		v. 解雇；洗劫；把…装进袋里；睡觉（sack的过去分词）	a. 袋装的；被洗劫的
+sacked	4		v. 解雇；洗劫；把…装进袋里；睡觉（sack的过去分词）	a. 袋装的；被洗劫的
 sacker	10	'sækә	n. 垒手, 掠夺者, 装袋者	[化] 装袋器
 sackful	8	'sækful	n. 满袋, 多量
-sacking	6	'sækiŋ	n. 袋布, 麻袋布
-sackings	10	ˈsækiŋz	n. 口袋布, 制袋子用的粗麻布, 帆布( sacking的复数形式 )
+sacking	4	'sækiŋ	n. 袋布, 麻袋布
+sackings	4	ˈsækiŋz	n. 口袋布, 制袋子用的粗麻布, 帆布( sacking的复数形式 )
 sackless	10	'sæklis	a. 无害的, 软弱无能的, 麻木的
 sackload	10	'sæklәjd	n. 一大袋,一大包
-sacks	9		麻布袋
+sacks	4		麻布袋
 sackville	9	'sækvil	萨克维尔(姓氏)
 saclike	10	'sæklaik	a. 囊状的
 sacoleva	10	'sækәulevә	[希]一种帆船
@@ -189,7 +189,7 @@ sacramentality	9		n. sacramental的变形
 sacramentarian	10	,sækәmen'teәriәn	a. 圣礼的
 sacramentary	10	,sækrə'mentərɪ	a. 圣事的, 圣礼的; 圣餐的; 神圣的	n. 圣礼书
 sacramento	8	,sækrә'mentәu	n. 萨克拉门托（美国加州首府）
-sacraments	10	ˈsækrəmənts	n. （天主教的）圣事( sacrament的复数形式 ); 圣礼; 神圣的东西; 庄严的誓言
+sacraments	5	ˈsækrəmənts	n. （天主教的）圣事( sacrament的复数形式 ); 圣礼; 神圣的东西; 庄严的誓言
 sacrarium	10	sә'kreәriәm	(古罗马)神龛
 sacratama	10	,sɑ:krә'tɑ:mә	血脂水肌公式
 sacre	9		萨克（人名）	萨克雷（厄瓜多尔地名）
@@ -202,11 +202,11 @@ sacredness	8	'seɪkrɪdnəs	n. 神圣不可侵犯性
 sacrifice	4	'sækrifais	n. 牺牲, 供奉, 祭品	vt. 牺牲, 祭祀, 贱卖	vi. 献祭
 sacrifice fly	4	ˈsækrifais flai	n. <美>牺牲高飞球长打
 sacrifice hit	4	ˈsækrifais hit	n. （棒球）牺牲打
-sacrificed	9	ˈsækrifaist	a. [医]被处死的	v. 牺牲, 献出( sacrifice的过去式和过去分词 )
-sacrifices	10	ˈsækrifaisiz	n. 牺牲( sacrifice的名词复数 ); 舍身; 献祭; 祭品	v. 牺牲, 献出( sacrifice的第三人称单数 )
+sacrificed	4	ˈsækrifaist	a. [医]被处死的	v. 牺牲, 献出( sacrifice的过去式和过去分词 )
+sacrifices	4	ˈsækrifaisiz	n. 牺牲( sacrifice的名词复数 ); 舍身; 献祭; 祭品	v. 牺牲, 献出( sacrifice的第三人称单数 )
 sacrificial	6	.sækri'fiʃәl	a. 牺牲的, 献祭的, 亏本的
 sacrificially	10	sækriˊfiʃәli	adv. 牺牲地
-sacrificing	9	ˈsækrifaisɪŋ	v. 牺牲, 献出( sacrifice的现在分词 )
+sacrificing	4	ˈsækrifaisɪŋ	v. 牺牲, 献出( sacrifice的现在分词 )
 sacrilege	7	'sækrilidʒ	n. 亵渎圣物, 冒渎, 渎圣行为	[法] 橇门入教堂行窃, 窃取圣物
 sacrilegious	8	.sækri'lidʒәs	a. 冒渎的, 犯渎圣罪的
 sacrilegiously	10	sækrɪ'lɪdʒəslɪ	adv. 冒渎地
@@ -215,7 +215,7 @@ sacrilegist	10	,sækri'li:dʒist	渎神者, 亵渎圣物者
 sacring	10	'seikriŋ	n. 弥撒圣别式, 圣别式
 sacrist	10	'sækrist	n. 圣器保管人, 教堂司事
 sacristan	9	'sækristәn	n. 教堂司事
-sacristies	10	ˈsækristiz	n. （天主教教堂里）圣器收藏室, 圣器安置所( sacristy的名词复数 )
+sacristies	8	ˈsækristiz	n. （天主教教堂里）圣器收藏室, 圣器安置所( sacristy的名词复数 )
 sacristy	8	'sækristi	n. 圣器收藏室, 圣器安置所
 sacrococcyx	10	,seikrәu'kɔksiks	骶尾骨
 sacrocoxalgia	10	,seikrәukɔk'sældʒjә	骶尾骨痛
@@ -229,7 +229,7 @@ sacrosanctity	10	.sækrә'sæŋktiti	n. 神圣不可侵犯, 至圣
 sacrospinous	10	,seikrәu'spainәs	骶棘的
 sacrotransverse	10	,seikrәu'trænsvә:s	骶横位(产位)
 sacrum	9	'seikrәm	n. 骶骨	[医] 骶骨
-sacs	10	sæks	n. （动植物组织中的）液囊( sac的名词复数 )
+sacs	7	sæks	n. （动植物组织中的）液囊( sac的名词复数 )
 sacsac	10	'sæksæk	n. 萨克萨克椰子
 sactosalpinx	10	,sæktәu'sælpiŋks	输卵管积液
 sad	3	sæd	a. 忧愁的, 悲哀的
@@ -240,10 +240,10 @@ sadat	8		萨达特（人名）
 sadd	10	sæd	(白尼罗河上游的)大块漂浮植物
 saddam	4		n. 萨达姆（伊拉克前总统）
 sadden	6	sædn	vt. 使忧愁, 使悲哀	vi. 忧愁, 悲哀
-saddened	8	ˈsædnd	v. （使某人）悲哀, 忧愁( sadden的过去式和过去分词 ); 怛; 惨然
-saddening	10	'sædәniŋ	(初轧头道的)轻压或小压下量轧制, 小变形锻造
-saddens	10	ˈsædnz	v. （使某人）悲哀, 忧愁( sadden的第三人称单数 )
-saddest	10	sædist	a. 悲伤的（sad的最高级）
+saddened	6	ˈsædnd	v. （使某人）悲哀, 忧愁( sadden的过去式和过去分词 ); 怛; 惨然
+saddening	6	'sædәniŋ	(初轧头道的)轻压或小压下量轧制, 小变形锻造
+saddens	6	ˈsædnz	v. （使某人）悲哀, 忧愁( sadden的第三人称单数 )
+saddest	3	sædist	a. 悲伤的（sad的最高级）	a. 忧愁的, 悲哀的
 saddhu	10	'sɑ:du:	n. (印度的)圣人, 哲人, 苦行僧
 saddish	10	'sædiʃ	a. 略带悲伤的
 saddle	4	'sædl	n. 鞍, 马鞍, 车座, 鞍状物	vt. 装以马鞍, 使负担	vi. 跨上马鞍
@@ -262,15 +262,15 @@ saddle-sore	10	'sædlˌsɔ:	a. 因骑马而引起的肌肉酸痛和僵硬的（�
 saddleback	10	'sædlbæk	n. 鞍状峰, 鞍形屋顶, 鞍背鸟
 saddlebacked	10	'sædlbækt	a. 鞍形的
 saddlebag	7	'sædlbæg	n. 鞍囊
-saddlebags	10	ˈsædlˌbægz	n. 鞍囊, 马褡裢( saddlebag的名词复数 ); （挂在自行车或摩托车后座上的）挂包
+saddlebags	7	ˈsædlˌbægz	n. 鞍囊, 马褡裢( saddlebag的名词复数 ); （挂在自行车或摩托车后座上的）挂包
 saddlebow	10	'sædlbәu	n. 前鞍桥
 saddlebred	10	'sædlbred	a. & n.消遣用马种(的),乘骑马种(的)
 saddlecloth	10	'sædlklɒθ	n. 鞍褥
 saddlefast	10	'sædlfɑ:st;-fæst	a. 稳坐马上的
 saddler	9	'sædlә	n. 制造马鞍的人, 马具商, 骑用马
-saddlers	10	ˈsædləz	n. 制造马鞍的人, 马具商, 乘坐用的马( saddler的复数形式 )
+saddlers	9	ˈsædləz	n. 制造马鞍的人, 马具商, 乘坐用的马( saddler的复数形式 )
 saddlery	9	'sædlәri	n. 马具, 马具店, 马具业
-saddles	10	ˈsædlz	n. 马鞍( saddle的名词复数 ); （自行车或摩托车的）车座; （动物的）脊肉
+saddles	4	ˈsædlz	n. 马鞍( saddle的名词复数 ); （自行车或摩托车的）车座; （动物的）脊肉
 saddletree	10	'sædltri:	n. 鞍架, 百合树
 saddo	10	ˈsædəʊ	n. <英><口>差劲的人, 土老帽
 sade	8	'tsɑ:di:	Sade marquis de, 萨德(1740-1814),法国作家(其著作多描写性变态)
@@ -288,7 +288,7 @@ sadism	8	'sædizm	n. 虐待狂, 施虐欲, 残忍	[法] 性虐待狂, 虐待狂
 sadist	7	'sædist	n. 虐待狂者	[法] 性虐待狂者, 虐待狂者
 sadistic	6	sæ'distik	a. 虐待狂的, 残酷成性的
 sadistically	9		虐待地
-sadists	10	ˈseɪˌdɪzəmz	n. （性）施虐狂( sadism的复数形式 )
+sadists	7	ˈseɪˌdɪzəmz	n. （性）施虐狂( sadism的复数形式 )	n. 虐待狂者	[法] 性虐待狂者, 虐待狂者
 saditty	10	'sædәti	a. <美>(黑人用语)摆出优越神气的
 sadler	6		n. (Sadler)人名；(德)扎德勒；(英)萨德勒
 sadly	3	'sædli	adv. 悲痛地, 悲惨地, 悲伤地, 说来遗憾
@@ -307,7 +307,7 @@ saeed	9		n. 萨伊德（男子名）
 saernaite	10	'seiәnait	钙霞正长斑岩
 saeter	10	'si:tә(r)	n. (斯堪的纳维亚的) 高地牧场
 safari	6	sә'fɑ:ri	n. 旅行, 旅行队, 科学考察
-safaris	10	səˈfɑ:ri:z	n. 游猎, 陆路旅行（尤指在东非或中非）( safari的复数形式 ); 类似游猎的假日旅行
+safaris	6	səˈfɑ:ri:z	n. 游猎, 陆路旅行（尤指在东非或中非）( safari的复数形式 ); 类似游猎的假日旅行
 safe	2	seif	n. 保险箱, 冷藏室	a. 安全的, 可靠的, 平安的, 稳健的, 有把握的
 safe and sound	2		安然无恙的
 safe area	2		[计] 安全区, 有效区
@@ -330,14 +330,14 @@ safecracker	9	'seifkrækә	n. 保险箱窃贼
 safecracking	10	'seif,krækiŋ	n. 撬窃保险箱的行为(或技术)
 safeguard	4	'seifgɑ:d	n. 保卫, 保护措施, 防护设施	vt. 保卫, 保护
 safeguard independence	4		捍卫独立
-safeguarding	9		n. 安全防护；安全措施
+safeguarding	4		n. 安全防护；安全措施
 safekeep	10	'seifki:p	vt.<罕>保护,维护
 safekeeping	7	'seif'ki:piŋ	n. 保护, 保管	[经] 安全保管
 safelight	10	'seiflait	n. 安全灯	[医] 安全灯
 safely	3	'seifli	adv. 安全地, 确实地
 safen	10	'seifәn	vt.使安全,以安全剂降低…的毒性
 safenet	10	ˊseifnet	安全网络
-safer	6		a. 更安全（safe的比较级）
+safer	2		a. 更安全（safe的比较级）	n. 保险箱, 冷藏室	a. 安全的, 可靠的, 平安的, 稳健的, 有把握的
 safeties	10	ˈseiftiz	n. 安全( safety的复数形式 ); 平安; 安全性; 无危险
 safety	2	'seifti	n. 安全, 保险, 平安, 保安设备	vt. 保护, 防护
 safety arch	4	ˈseifti ɑ:tʃ	安全拱，分载拱，辅助拱
@@ -393,7 +393,7 @@ sagamicin	10	sɑ:^ә'maisin	相模湾霉素
 sagamore	10	'sægәmɒ:	n. (印第安)酋长
 sagan	9		n. (Sagan)人名；(法)萨冈；(英)萨根	萨根
 sagapenum	10	,sæ^ә'pi:nәm	(波斯)阿魏树脂(取自阿魏 Ferula)
-sagas	10	ˈsɑ:gəz	n. 萨迦（尤指古代挪威或冰岛讲述冒险经历和英雄业绩的长篇故事）( saga的名词复数 ); （讲述许多年间发生的事情的）长篇故
+sagas	5	ˈsɑ:gəz	n. 萨迦（尤指古代挪威或冰岛讲述冒险经历和英雄业绩的长篇故事）( saga的名词复数 ); （讲述许多年间发生的事情的）长篇故
 sagathy	10	'sæ^әθi	萨加塞毛织物
 sage	5	seidʒ	n. 圣人, 哲人, 鼠尾草属植物	a. 贤明的, 明智的
 sagebrush	7	'seidʒbrʌʃ	[医] 三齿嵩
@@ -402,9 +402,9 @@ sageness	10	'seidʒinis	n. 贤明, 明智
 sagenite	10	'sædʒәnait	网金红石
 sagenitic	10	,seidʒ'nitik	a. [地质学]网针的, 网金红石的
 saggar	10	'sægә	n. 匣钵, 匣钵土	vt. 用匣钵烘
-sagged	10	sægd	a. 下垂的	v. 向下凹或中间下陷( sag的过去式和过去分词 ); 松弛或不整齐地悬着
+sagged	5	sægd	a. 下垂的	v. 向下凹或中间下陷( sag的过去式和过去分词 ); 松弛或不整齐地悬着
 sagger	10	'sæ^ә(r)	n. 烧箱, 烧盆, 耐火粘土
-sagging	7	'sæ^iŋ	[化] 流挂
+sagging	5	'sæ^iŋ	[化] 流挂
 saggy	8	'sægi	a. 松懈的, 下垂的
 sagina	10	sә'dʒainә	n. 漆姑草属植物(尤指平铺漆姑草)
 sagittal	10	'sædʒitl	弧矢的, 矢状的, 径向的
@@ -415,7 +415,7 @@ sagittate	10	'sædʒiteit	a. 镞型的, 箭头形的	[医] 箭头状的(叶基)
 sagittated	10	'sædʒɪteɪt	a. 箭头状的,镞形的[亦作 sagittiform]
 sagittocyst	10	sә'dʒitә,sist	矢囊
 sago	8	'seigәu	n. 西谷米, 西米	[医] 西米(西谷椰子淀粉)
-sags	10	sæɡz	v. 向下凹或中间下陷( sag的第三人称单数 ); 松弛或不整齐地悬着
+sags	5	sæɡz	v. 向下凹或中间下陷( sag的第三人称单数 ); 松弛或不整齐地悬着
 saguaro	7	sә'gwɑ:rәu	n. 树形仙人掌
 saguin	10	sә'^win	(南美洲产的)一种猿
 sagum	10	'sei^әm	n. (古罗马士兵和下级军官穿的)军大衣
@@ -428,13 +428,13 @@ sahel	9	'sɑ:hel	荒漠草原(西非)
 sahelian	9	sә'heiliәn,-'hi:-	a. 萨赫勒地区的
 sahib	9	'sɑ:hib	n. 大人, 阁下, 先生
 sahibhood	10	'sɑ:hibhjd,'sɑ:b-	n. 先生身份,老爷身份
-sahibs	10	ˈsɑ:hibz	n. 先生( sahib的复数形式 ); 阁下; 大人; 欧洲官员或欧洲移民
+sahibs	9	ˈsɑ:hibz	n. 先生( sahib的复数形式 ); 阁下; 大人; 欧洲官员或欧洲移民
 sahitya	10	sɑ:'hitjә,'sɑ:h-	<梵>n.(印度)舞曲诗句
 sahlite	10	'sɑ:lait	次透辉石
 sahuaro	10	sә'wɑ:rәj	n. 仙人掌之一种
 saibling	10	'saibliŋ	高山红点鲑
 saic	10	saik	爱琴海双桅纵帆船
-said	5	sed	a. 上述的	say的过去式和过去分词
+said	1	sed	a. 上述的	say的过去式和过去分词
 saidst	10	'sedzt,'sedst	<古>say的过去式
 saie	10	'saii	(=sav)细哔叽, 细纺毛呢
 saigon	8	sai'^ɔn	n. 西贡（越南一座城市, 现称胡志明市）
@@ -454,19 +454,19 @@ sailboat	6	'seilbәut	n. 帆船
 sailboater	10	'seɪlbəʊtə	n. [美国、加拿大英语]驾驶帆船的人(尤指以娱乐为目的者)
 sailboating	10	'seɪl,bəʊtɪŋ	n. [美国、加拿大英语](尤指以娱乐为目的之)驾驶帆船
 sailcloth	9	'seilklɒθ	n. 帆布
-sailed	10	seild	v. 驾驶( sail的过去式和过去分词 ); 起航; 坐船旅行; 掠
+sailed	3	seild	v. 驾驶( sail的过去式和过去分词 ); 起航; 坐船旅行; 掠
 sailer	10	'seilә	n. 帆船
 sailfin	10	'seilfin	日本叉牙鱼
 sailfish	8	'seilfiʃ	n. 旗鱼
 sailfluke	10	'seil,flu:k	帆丽鲆
 sailflying	10	'seil,flaiiŋ	n. 滑翔飞行
-sailing	4	'seiliŋ	n. 航行, 航海术, 启航	a. 航行的
-sailing boat	4		帆船
-sailing master	4	ˈseɪlɪŋ ˈmɑ:stə	n. 航海官，军舰领航员
-sailing ship	4	ˈseɪlɪŋ ʃip	n. 帆船
-sailing vessel	4		帆船
+sailing	3	'seiliŋ	n. 航行, 航海术, 启航	a. 航行的
+sailing boat	3		帆船
+sailing master	3	ˈseɪlɪŋ ˈmɑ:stə	n. 航海官，军舰领航员
+sailing ship	3	ˈseɪlɪŋ ʃip	n. 帆船
+sailing vessel	3		帆船
 sailing-ship	10	'seɪlɪŋʃ'ɪp	n. 帆船
-sailings	10	ˈseɪlɪŋz	n. 帆船运动( sailing的复数形式 ); （乘帆船的）航行; （轮船的）航班
+sailings	3	ˈseɪlɪŋz	n. 帆船运动( sailing的复数形式 ); （乘帆船的）航行; （轮船的）航班
 sailmaker	9	'seil,meikә(r)	n. 修帆工
 sailor	4	'seilә	n. 水手, 船员, 海员	[法] 水手, 船员, 海员
 sailor boy	4		na. 小水手；见习水手
@@ -475,7 +475,7 @@ sailor suit	4	ˈseilə sju:t	n. 男童水手装, 海军装
 sailoring	10	'seilәriŋ	n. 海员生活
 sailorly	10	'seilәli	a. 海员般的
 sailorman	10	'seilәmæn	n. 水手
-sailors	10	'seɪləz	n. 水手, 海员( sailor的复数形式 ); 驾船人
+sailors	4	'seɪləz	n. 水手, 海员( sailor的复数形式 ); 驾船人
 sailplane	9	'seilplein	n. (轻型)滑翔机
 sailship	10	'seilʃip	帆船
 saimin	10	'seɪmi:n	n. 夏威夷细面汤； （配日本菜用的）夏威夷细面
@@ -494,10 +494,10 @@ saint paul	4		圣保罗（美国明尼苏达州首府）；门徒保罗（BBC纪
 saint thomas	4		n. 圣汤玛斯（圣经中人名）；圣托马斯（美国维京群岛地名）
 saint vincent	4		圣文森特岛（位于西印度群岛东南部）
 saint's day	4	seɪnts	n. 圣徒纪念日，圣徒节（一般为圣徒的忌日）
-sainted	8	'seintid	a. 成为圣人的, 上天堂的, 德高的
+sainted	4	'seintid	a. 成为圣人的, 上天堂的, 德高的
 saintess	10	'seintis	n. 圣女, 女圣徒
 sainthood	8	'seinthud	n. 圣徒地位, 圣徒
-sainting	10	seɪnt	n. 圣人；圣徒；道德崇高的人	a. 神圣的	vt. 成为圣徒
+sainting	4	seɪnt	n. 圣人；圣徒；道德崇高的人	a. 神圣的	vt. 成为圣徒
 saintish	10	'seintiʃ	a. 圣人似的, 像圣徒的
 saintlike	10	'seintlaik	a. 圣徒一般的, 德高的
 saintliness	9	'seintlinis	n. 圣洁；慈爱；至善
@@ -518,7 +518,7 @@ sakata	8		n. 坂田（日本姓氏）；酒田（日本港口名）
 sake	3	seik	n. 目的, 缘故, 理由
 sakebiose	10	'sɑ:kbiәus	糖化曲二糖
 saker	10	'seikә	n. 猎隼
-sakes	10	seiks	n. 缘故( sake的复数形式 ); 理由; 日本米酒; 目的
+sakes	3	seiks	n. 缘故( sake的复数形式 ); 理由; 日本米酒; 目的
 sakhalin	9	sækә'li:n	n. 库页岛
 sakharov	8		n. (Sakharov)人名；(俄)萨哈罗夫
 sakharovaite	10	,sækә'rɔvait	铋脆硫锑铅矿
@@ -529,7 +529,7 @@ sala	9	'sɑ:lә	n. 大厅
 salaam	8	sә'lɑ:m	n. 额手礼, 问安	v. 行额手礼
 salaamed	10	səˈlɑ:md	v. 行额手礼( salaam的过去式和过去分词 )
 salaaming	10	səˈlɑ:mɪŋ	v. 行额手礼( salaam的现在分词 )
-salaams	10	səˈlɑ:mz	n. （穆斯林的）额手礼, 问安, 敬礼( salaam的名词复数 )	v. 行额手礼( salaam的第三人称单数 )
+salaams	8	səˈlɑ:mz	n. （穆斯林的）额手礼, 问安, 敬礼( salaam的名词复数 )	v. 行额手礼( salaam的第三人称单数 )
 salability	10	.seilә'biliti	n. 适于销售, 畅销, 可售性	[经] 销路好, 畅销, 易卖
 salable	8	'seilәbl	a. 适销的, 畅销的	[经] 有销路的, 可出售的
 salacetol	10	'seilәsәtɔl	水杨酸丙酮酯
@@ -541,26 +541,26 @@ salad	3	'sælәd	n. 色拉
 salad bar	3	ˈsæləd bɑːr	（餐馆内放置沙拉的）沙拉吧
 salad bowl	3	ˈsæləd bəul	n. 色拉盘
 salad cream	3	ˈsæləd kri:m	n. 色拉酱, 色拉奶油
-salad dressing	4	ˈsæləd ˈdresiŋ	n. 生菜食品的调味汁, 色拉味调料
+salad dressing	3	ˈsæləd ˈdresiŋ	n. 生菜食品的调味汁, 色拉味调料
 salad fork	3	ˈsæləd fɔ:k	n. 生菜叉，糕点叉
 salad plate	3		色拉盘; (一道)色拉
 salade	10	sә'leid,-'lɑ:d,'sælәd	n. 盔的一种
 saladfish	10	'sælәd,fiʃ	云纹石斑鱼
 saladin	10	'sælədin	n. 萨拉丁（埃及阿尤布王朝的创建者）
 salading	10	'sæləd	n. (社会)自由民主党人
-salads	10	'sælədz	n. 色拉( salad的复数形式 ); （或生或熟, 多拌有蛋黄酱
+salads	3	'sælədz	n. 色拉( salad的复数形式 ); （或生或熟, 多拌有蛋黄酱
 salah	8	sә'lɑ:	n. = salat [变体]
 salam	9		n. (Salam)人名；(阿拉伯、西、哈萨、塔吉、乌兹、吉尔、土库)萨拉姆
 salamanca	8	,sælə'mæŋkə; ,sɑ:lɑ:'mɑ:ŋkɑ:	n. 萨拉曼卡（西班牙西北部城市）
 salamander	7	.sælә'mændә	n. 火蜥蜴, 火怪, 耐火的人	[医] 蝾螈
 salamanderin	10	,sælә'mændәrin	蝾螈毒素
-salamanders	10	ˈsæləmændəz	n. 火蜥蜴, 火怪, 耐火的人( salamander的复数形式 )
+salamanders	7	ˈsæləmændəz	n. 火蜥蜴, 火怪, 耐火的人( salamander的复数形式 )
 salamandrid	10	sælә'mændrid	蝾螈
 salamandrine	10	.sælә'mændrain	a. 火蜥蜴的, 似火蜥蜴的
 salamandroidea	10	,sælə'mændrɔdi:i:	n. 【脊椎动物】蝾螈亚目
 salamantrin	10	,sælә'mæntrin	鲵毒碱
 salami	7	sә'lɑ:mi	n. 萨拉米腊肠(意大利产)
-salamis	10	sæˈlɑ:mi(:)z	n. 意大利腊肠( salami的复数形式 )
+salamis	7	sæˈlɑ:mi(:)z	n. 意大利腊肠( salami的复数形式 )	n. 萨拉米腊肠(意大利产)
 salampore	10	sә'lɑ:mpɔ:	(=salempore)[英]萨蓝波小彩格布
 salang	10	sә'lɑ:ŋ	萨兰呢
 salangane	10	'sælәŋgein	n. 金丝燕
@@ -570,7 +570,7 @@ salanx	10	sә'læŋks	日本银鱼
 salar	10	'sælɑ:	n. 薪酬, 工资
 salariat	10	sә'leәriæt	n. 薪水阶层
 salaried	6	'sælәrid	a. 拿薪水的, 拿薪金的, 有薪金的, 有薪水的	[经] 有薪金的, 拿薪金的
-salaries	10	ˈsæləriz	n. 薪水( salary的名词复数 )
+salaries	3	ˈsæləriz	n. 薪水( salary的名词复数 )
 salary	3	'sælәri	n. 薪水	vt. 给...加薪
 salary boost	3		增加工资,加薪
 salarying	10	'sælərɪ	vt. 给...加薪；给...薪水	n. 薪水
@@ -615,17 +615,17 @@ sales tax	1		营业税	[经] 销货税, 营业税
 sales woman	1		女店员
 salesclerk	8	'seilzklә:k	n. 店员	[经] 售货员, 推销员
 salesgirl	8	'seilzgә:l	n. 女店员
-salesgirls	10	ˈseɪlzˌgɜ:lz	n. 女售货员( salesgirl的复数形式 )
+salesgirls	8	ˈseɪlzˌgɜ:lz	n. 女售货员( salesgirl的复数形式 )
 salesian	9	sә'li:ʒәn,-ʃәn	n. 方济各·撒肋爵的信徒,(天主教)撒肋爵会(又称"慈幼会")教徒
 saleslady	9	'seilzleidi	n. 女售货员
 salesman	4	'seilzmәn	n. 售货员, 推销员	[经] 售货员, 店员, 推销员
 salesmanship	8	'seilzmәnʃip	n. 售货, 售货术, 推销, 推销术, 游说, 游说术, 善于推销	[经] 推销术, 售货术
 salespeople	6	'seilz,pi:pl	n. 售货员,店员
 salesperson	7	'seilzpә:sәn	n. 售货员
-salespersons	10	ˈseɪlzˌpɜ:sənz	n. 售货员( salesperson的复数形式 )
+salespersons	7	ˈseɪlzˌpɜ:sənz	n. 售货员( salesperson的复数形式 )
 salesroom	9	'seilzru:m	n. 产品展销室, 拍卖场	[经] 拍卖物, 商品出售处
 saleswoman	7	'seilzwumәn	n. 女售货员, 女店员
-saleswomen	10	'seɪlzwɪmɪn	n. 女售货员, 女店员( saleswoman的名词复数 )
+saleswomen	7	'seɪlzwɪmɪn	n. 女售货员, 女店员( saleswoman的名词复数 )
 salet	10	'sælit	n. 盔的一种
 salethyl	10	'sælәθil	水杨酸乙酯
 salework	10	'seɪlwɜːk	n. 供销售的产品, 商品; 次品, 劣质品
@@ -665,7 +665,7 @@ salience	7	'seiliәns	n. 显著, 卓越, 突出, 突起, 特征
 saliency	8		n. 凸起, 突出, 特点, 特色
 salient	5	'seiliәnt	a. 显著的, 突出的, 跳跃的	n. 凸角, 突出部分
 saliently	10	'seiljənt; -liənt	adv. salient（突起的, 凸出的；凸角）的变形
-salients	10	ˈseɪli:ənts	n. 凸角( salient的复数形式 ); <军>进攻或防卫阵地的突出部分
+salients	5	ˈseɪli:ənts	n. 凸角( salient的复数形式 ); <军>进攻或防卫阵地的突出部分
 saliferous	8	sә'lifәrәs	a. 含盐的
 salification	10	sælifi'keiʃәn	n. 成盐作用
 salified	10	'sælɪfaɪ	vt. 使成盐；使与盐结合
@@ -719,9 +719,9 @@ salivantia	10	,sæli'vænʃә	(=salivator) 催涎剂
 salivarium	10	,sæli'væriәm	唾窦, 涎窦
 salivary	7	'sælivәri	a. 唾液的, 分泌唾液的	[医] 涎的, 唾液的
 salivate	7	'sæliveit	vi. 分泌唾液, 流涎	vt. 使分泌唾液
-salivated	10	ˈsæliveitid	v. （过量地）分泌唾液( salivate的过去式和过去分词 )
-salivates	10	ˈsæliveits	v. （过量地）分泌唾液( salivate的第三人称单数 )
-salivating	10	ˈsæliveitɪŋ	a. 垂涎三尺	v. （过量地）分泌唾液( salivate的现在分词 )
+salivated	7	ˈsæliveitid	v. （过量地）分泌唾液( salivate的过去式和过去分词 )
+salivates	7	ˈsæliveits	v. （过量地）分泌唾液( salivate的第三人称单数 )
+salivating	7	ˈsæliveitɪŋ	a. 垂涎三尺	v. （过量地）分泌唾液( salivate的现在分词 )
 salivation	9	.sæli'veiʃәn	n. 分泌唾液, 汞中毒	[医] 流涎, 多涎
 salivia	10	'sæliviә	(pl.saliviae)舌前片
 salivin	10	'sælivin	涎液素, 涎淀粉酶
@@ -735,8 +735,8 @@ sallee	10	'sæli	n. <澳>金合欢属植物[土著语]
 sallenders	10	'sælәndәz	[复]n.[常用作单][兽医]马膝湿疹
 sallet	10	'sælit	n. 轻盔
 salleting	10	'sælɪt	n. 【盔甲】 = salade
-sallied	10	'sællaɪd	v. 突围, 出发( sally的过去式和过去分词 )
-sallies	10	'sællaɪz	n. 突围( sally的名词复数 ); （感情等）迸发; 俏皮话; 远足	v. 突围, 出发( sally的第三人称单数 )
+sallied	4	'sællaɪd	v. 突围, 出发( sally的过去式和过去分词 )
+sallies	4	'sællaɪz	n. 突围( sally的名词复数 ); （感情等）迸发; 俏皮话; 远足	v. 突围, 出发( sally的第三人称单数 )
 sallow	7	'sælәu	a. 灰黄色的, 土色的, 气色不好的	v. (使)成土色	n. 黄华柳, 黄华柳细枝
 sallowish	10	'sælәuiʃ	a. 带灰黄色的
 sallowness	10	'sæləunis	n. 灰黄（形容肤色）；病态
@@ -764,7 +764,7 @@ salmonellosis	9	,sælmәne'lәusis	[医] 沙门氏菌病
 salmonfly	10	'sælmәnflai	鲑蝇
 salmonid	9	'sælmənid	[鱼类]	a. (属于)鲑科(Salmonidae)的	n. 鲑科鱼
 salmonoid	10	'sælmәnɔid	a. 鲑科的, 似鲑的
-salmons	10	ˈsæmənz	n. 鲑鱼, 大马哈鱼( salmon的名词复数 )
+salmons	3	ˈsæmənz	n. 鲑鱼, 大马哈鱼( salmon的名词复数 )
 salmonsite	10	'sælmәn,zait	黄磷锰铁矿
 salnatron	10	sæl'nætrәn	粗碳酸钠
 salocoll	10	'sælәkɔl	萨罗可, 水杨酸非诺可
@@ -776,7 +776,7 @@ salomonica	10	,sælә'mɔnikә	螺旋形柱, 绞绳形柱
 salon	4	'sælɔ:ŋ	n. 大会客室, 大厅, 客厅, 交谊室, 沙龙, 美术展览馆, 画廊, 美容院, 发廊
 salonika	9	sә'lɔnikә,,sælә'ni:kә	萨洛尼卡[希腊中北部港市](临萨洛尼卡湾) , 萨洛尼卡湾(靠希腊中北岸)
 salonnard	10	sә'lɔnɑ:d	(=salonist)沙龙常客
-salons	10	ˈsælɔ:ŋz	n. <法>（营业性质的）店( salon的复数形式 ); 厅; 沙龙（旧时在上流社会女主人家的例行聚会或聚会场所）; （大宅中
+salons	4	ˈsælɔ:ŋz	n. <法>（营业性质的）店( salon的复数形式 ); 厅; 沙龙（旧时在上流社会女主人家的例行聚会或聚会场所）; （大宅中
 saloon	5	sә'lu:n	n. 大厅, 沙龙, 酒吧, 会客室
 saloon bar	5		酒馆,酒吧间
 saloon car	5	səˈlu:n kɑ:	n. 轿车, 豪华客车
@@ -785,7 +785,7 @@ saloon-cabin	10	sә'lu:n,kæbin	n. 头等舱
 saloonatic	10	sә'lu:nәtik	n. 沉溺于酒馆的酒徒
 saloonist	10	sә'lu:nist	n. 酒吧间老板
 saloonkeeper	10	sә'lu:n,ki:pә(r)	n. 酒馆[酒店]的主人
-saloons	10	səˈlu:nz	n. 大厅( saloon的复数形式 ); 酒吧间; 轿车; 有某用途的公共大厅或建筑物
+saloons	5	səˈlu:nz	n. 大厅( saloon的复数形式 ); 酒吧间; 轿车; 有某用途的公共大厅或建筑物
 saloop	10	sә'lu:p	n. 以黄樟皮等加味的热饮料
 saloquinine	10	,sælә'kwini:n	萨罗奎宁
 salosalicylide	10	,sælә'sælisilid	(=disalicylide)双水杨内酯
@@ -846,19 +846,19 @@ saltcellar	10	'sɒ:ltә.selә	n. 盐瓶, 盐碟
 saltchuck	10	'sɔ:lt,tʃʌk	n. <美口><加拿大口>海,海洋
 saltchucker	10	'sɔ:lt,tʃʌkә(r)	n. <美口><加拿大口>海钓者
 saltcut	10	'sɔ:lt,kʌt	盐块
-salted	6	'sɒ:ltid	a. 盐腌的, 盐味的, 有经验的, 虚报的
+salted	2	'sɒ:ltid	a. 盐腌的, 盐味的, 有经验的, 虚报的
 salter	8	'sɔ:ltә	n. 制盐人, 卖盐人, 腌制者, (非正式)矿山骗子
 saltern	10	'sɒ:ltәn	n. 盐田, 盐场
 saltery	10	'sɔ:ltәri	盐场
 saltglaze	10	'sɔ:lt^leiz	n. (陶瓷的)盐釉
 salticid	10	'sæltisid	跳蛛
-saltier	10	'sɔ:ltaiә. 'sæl-	n. 圣安得鲁十字；X形十字
+saltier	5	'sɔ:ltaiә. 'sæl-	n. 圣安得鲁十字；X形十字
 saltimbanco	10	,sæltim'bæŋkәu	n. 骗子,江湖骗子,江湖医生
 saltimbanque	10	'sæltimbæŋk	n. 骗子,江湖骗子,江湖医生
 saltimbocca	10	,sɑ:lti:m'bɔ:kkɑ:	<意>n.意式煎小牛肉火腿卷
 saltine	8	sɒ:l'ti:n	n. 撒盐饼干
 saltiness	8		n. 咸性
-salting	10	'sɔ:ltiŋ	n. 经常为潮水淹没的土地
+salting	2	'sɔ:ltiŋ	n. 经常为潮水淹没的土地
 saltire	8	'sæltaiә	n. X形十字
 saltirewise	10	'sɔ:ltaiәwaiz,-tiә-,'sæl-	adv. (纹章学用语)成X形地
 saltish	10	'sɔ:ltiʃ	a. 有点咸的
@@ -872,7 +872,7 @@ saltpan	10	'sɔ:ltpæn	n. 盐田, 盐场
 saltpeter	9	'sɒ:lpi:tә	n. 硝石, 硝酸钾, 硝酸钠	[化] 硝石
 saltpetre	9		n. 硝石, 硝酸钾	[化] 硝石; 硝酸钾
 saltpetrous	10	'sɔ:lt,pi:trәs	硝石的
-salts	10	sɔ:lts	n. 盐( salt的名词复数 ); 风趣; 味道或外观等像盐的物质; 增添趣味[活跃气氛]的事物	v. （撒盐似的）散布( salt的第三人称单数 ); 使更有趣; 加盐于…以调味; 把盐撒在路面上（以使冰雪融化）
+salts	2	sɔ:lts	n. 盐( salt的名词复数 ); 风趣; 味道或外观等像盐的物质; 增添趣味[活跃气氛]的事物	v. （撒盐似的）散布( salt的第三人称单数 ); 使更有趣; 加盐于…以调味; 把盐撒在路面上（以使冰雪融化）
 saltshaker	9	'sɔ:lt,ʃeikә	n. 盐瓶(调味用)
 saltus	10	'sæltәs	n. 跳越判断, 骤然中断, 逻辑的飞跃, 跃度, 振幅
 saltwater	7	'sɒ:ltwɒ:tә	a. 盐水的, 海产的, 海上的
@@ -892,14 +892,14 @@ salut	10	sɑ:'lju:	<法>int.祝你健康,干杯[字面意义：health]
 salutarium	10	,sælju:'teәriәm	疗养地
 salutary	6	'sæljutәri	a. 有益的, 有用的, 有益健康的	[医] 适于健康的
 salutation	8	.sælju:'teiʃәn	n. 招呼, 寒喧, 问候
-salutations	10	ˌsæljəˈteɪʃənz	n. 招呼( salutation的复数形式 ); 致意; 致敬; 信函中的称呼语
+salutations	8	ˌsæljəˈteɪʃənz	n. 招呼( salutation的复数形式 ); 致意; 致敬; 信函中的称呼语
 salutatorian	9	sә,lu:tә'tɔ:riәn	n. (毕业典礼时)致词的学生
 salutatory	10	sә'lu:tәtәri	n. (毕业典礼的)开幕词, 祝词	a. 致意的, 表示欢迎的
 salute	5	sә'lu:t	vi. 行礼, 致意, 问候, 放礼炮	vt. 向...致意, 迎接, 赞扬	n. 招呼, 敬礼, 礼炮
-saluted	10	səˈlu:tid	v. 欢迎, 致敬( salute的过去式和过去分词 ); 赞扬, 赞颂
-salutes	10	səˈlu:ts	n. 致敬, 欢迎, 敬礼( salute的名词复数 )	v. 欢迎, 致敬( salute的第三人称单数 ); 赞扬, 赞颂
+saluted	5	səˈlu:tid	v. 欢迎, 致敬( salute的过去式和过去分词 ); 赞扬, 赞颂
+salutes	5	səˈlu:ts	n. 致敬, 欢迎, 敬礼( salute的名词复数 )	v. 欢迎, 致敬( salute的第三人称单数 ); 赞扬, 赞颂
 salutiferous	10	,sælju'tifәrәs	a. 有益的
-saluting	9	səˈlu:tɪŋ	v. 欢迎, 致敬( salute的现在分词 ); 赞扬, 赞颂
+saluting	5	səˈlu:tɪŋ	v. 欢迎, 致敬( salute的现在分词 ); 赞扬, 赞颂
 salvable	10	'sælvәbl	a. 可救的
 salvador	5	'sælvәdɔ:	[经] 萨尔瓦多
 salvadoran	7	,sælvə'dɔ:rən	n. 萨尔瓦多人	a. 萨尔瓦多的；萨尔瓦多人的
@@ -907,9 +907,9 @@ salvadorean	8	ˌsælvə'dɔ:rɪən	a. 萨尔瓦多(El Salvador)的
 salvadorite	10	,sælvә'dɔ:rait	多铜绿矾
 salvage	5	'sælvidʒ	n. 海上救助, 抢救, 打捞, 抢救出来的财物	vt. 海上救助, 抢救, 打捞, 营救	[计] 文件恢复程序
 salvageable	8	'sælvidʒәbl	a. 可抢救的；可打捞的；可挽回的；能利用的
-salvaged	8	ˈsælvidʒd	v. （从火灾、海难等中）抢救（某物）( salvage的过去式和过去分词 ); 回收利用（某物）
+salvaged	5	ˈsælvidʒd	v. （从火灾、海难等中）抢救（某物）( salvage的过去式和过去分词 ); 回收利用（某物）
 salvager	9		n. 拯救者；救援人员
-salvages	10	ˈsælvidʒz	n. 海上营救( salvage的名词复数 ); 抢救出的财产; 救援费; 经加工后重新利用的废物	v. （从火灾、海难等中）抢救（某物）( salvage的第三人称单数 ); 回收利用（某物）
+salvages	5	ˈsælvidʒz	n. 海上营救( salvage的名词复数 ); 抢救出的财产; 救援费; 经加工后重新利用的废物	v. （从火灾、海难等中）抢救（某物）( salvage的第三人称单数 ); 回收利用（某物）
 salvar	10	'sælvɑ:(r)	n. (南亚国家中尤指女子穿的)宽松裤,纱丽(亦作shalvar)
 salvatella	10	,sælvә'telә	小指背和手静脉
 salvation	4	sæl'veiʃә	n. 拯救, 救助, 救世
@@ -919,15 +919,15 @@ salvationist	10	sæl'veiʃәnist	n. 救世军军人, 传道者	a. 救世军的
 salvator	9		n. (Salvator)人名；(意、法)萨尔瓦托
 salvatore	9	'sælvәtɔ:(r)	n. 塞尔瓦托（男子名）
 salve	7	sælv	n. 油膏, 药膏, 安慰, 奉承话	vt. 涂油膏于, 安慰, 缓和, 抢救, 打捞
-salved	10	sævd	v. <正>使良心得到宽慰, 减轻内疚感( salve的过去式和过去分词 )
+salved	7	sævd	v. <正>使良心得到宽慰, 减轻内疚感( salve的过去式和过去分词 )
 salvelike	10	'sɑ:vlaik	药膏状的
 salvene	10	'sælvi:n	鼠尾草烯
 salver	8	'sælvә	n. 浅盘, 托盘
-salvers	10	ˈsælvəz	n. 托盘, 盘子( salver的复数形式 )
-salves	10	sævz	n. 药膏, 软膏, 油膏( salve的名词复数 )	v. <正>使良心得到宽慰, 减轻内疚感( salve的第三人称单数 )
+salvers	8	ˈsælvəz	n. 托盘, 盘子( salver的复数形式 )	n. 浅盘, 托盘
+salves	7	sævz	n. 药膏, 软膏, 油膏( salve的名词复数 )	v. <正>使良心得到宽慰, 减轻内疚感( salve的第三人称单数 )
 salvia	8	'sælviә	n. 鼠尾草	[化] 鼠尾草属
 salvific	8	sæl'vɪfɪk	a. 救苦救难的；有意救人的
-salving	10	sævɪŋ	v. <正>使良心得到宽慰, 减轻内疚感( salve的现在分词 )
+salving	7	sævɪŋ	v. <正>使良心得到宽慰, 减轻内疚感( salve的现在分词 )
 salvo	7	'sælvәu	n. 保留条款, 遁辞, 保护手段, 齐射, 齐鸣	[法] 保留条款, 但书, 托辞
 salvoconducto	10	,sɑ:lvәjkɔn'djktәj	<西> n.护照, 通行证
 salvoes	10	ˈsælvəʊz	n. （炮火）齐射, （礼炮）齐鸣( salvo的复数形式 ); （掌声、欢呼声）一阵
@@ -948,7 +948,7 @@ samaras	10	ˈsæmərəz	n. 翼果( samara的名词复数 )
 samardine	10	'sæmәdi:n	法国哔叽
 samaria	9	sә'meәriә	[化] 氧化钐
 samaritan	6	sә'mæritәn	n. 乐善好施者
-samaritans	10	səˈmæritənz	n. <宗>撒马利坦会; 撒马利亚人, 撒马利亚人的( Samaritan的复数形式 ); 见义勇为者
+samaritans	6	səˈmæritənz	n. <宗>撒马利坦会; 撒马利亚人, 撒马利亚人的( Samaritan的复数形式 ); 见义勇为者
 samarium	10	sә'mєәriәm	n. 钐	[化] 钐Sm
 samarkand	9	,sæmә'kænd	撒马尔罕[苏联乌兹别克东部城市]
 samarous	10	sә'meәrәs	亚钐(化物)
@@ -958,7 +958,7 @@ samba	7	'sæmbә	n. 桑巴舞	vi. 跳桑巴舞
 sambal	9	'sæmbәl,'sɑ:mbɑ:l	<马来语>n.(源出马来西亚、印度尼西亚的) 咖喱饭调味品
 sambaqui	10	sɑ:m'bɑ:ki	<图皮语>n.萨姆巴凯贝壳堆(在巴西南部海岸)
 sambar	9	'sæmbә	n. 水鹿, 黑鹿
-sambas	10	ˈsæmbəz	n. 桑巴舞（一种源自非洲的巴西舞）( samba的名词复数 )
+sambas	7	ˈsæmbəz	n. 桑巴舞（一种源自非洲的巴西舞）( samba的名词复数 )
 sambhar	10	'sæmbә(r),'sɑ:-	n. =sambar , <泰米尔语>n.=sambar
 sambo	9	'sæmbәu	[拉丁美洲]黑人与印第安人或欧洲人的混血儿
 sambuca	10	sɑ:m'bjkә	<意>n.萨姆布卡酒,意大利茴香酒
@@ -1004,23 +1004,23 @@ samora	9		n. (Samora)人名；(葡、莫)萨莫拉
 samos	9	'seimɔs	abbr.satellite antimissile observation system 卫星反导弹观测系统
 samosa	9		n. 萨莫萨三角饺
 samovar	8	,sæmәu'vɑ:	n. 俄国的一种茶壶
-samovars	10	ˌsæməuˈvɑ:z	n. 俄国的一种茶壶( samovar的复数形式 )
+samovars	8	ˌsæməuˈvɑ:z	n. 俄国的一种茶壶( samovar的复数形式 )
 samoyede	10	sæmɒiˊed	n. 撒摩耶人[语.犬]
 samp	10	sæmp	n. 玉米粥
 sampan	9	'sæmpæn	n. 舢板
-sampans	10	'sæmpæn	n. 舢板；小船
+sampans	9	'sæmpæn	n. 舢板；小船
 sampdoria	8		桑普多利亚（意大利职业足球队）
 samphire	10	'sæmfaiә	n. 一种伞形科植物
 sample	2	'sæmpl	n. 样品, 范例, 样本	vt. 抽样, 尝试	[计] 示例, 字样
 sample copy	2		样书
-sampled	8		a. 取样的, 抽样的
+sampled	2		a. 取样的, 抽样的
 sampleite	10	'sɑ:mplәait	氯磷钠铜矿
 sampleman	10	'sɑ:mplmәn	样品的制作者[分配者, 试验者]
 sampler	6	'sæmplә	n. 样品检验员, 刺绣样品	[化] 取样器; 进样器
-samplers	10	ˈsæmpləz	n. 刺绣样品( sampler的复数形式 ); 样板; 采样器; 样品检查员
-sampling	4	'sɑ:mpliŋ	[计] 抽样; 采样	[化] 取样
-sampling frequency	4	ˈsæmplɪŋ ˈfri:kwənsi	取样频率; 量化频率; 采样率; 采样频率
-sampling station	4	ˈsæmplɪŋ ˈsteiʃən	取样站，监测站
+samplers	6	ˈsæmpləz	n. 刺绣样品( sampler的复数形式 ); 样板; 采样器; 样品检查员
+sampling	2	'sɑ:mpliŋ	[计] 抽样; 采样	[化] 取样
+sampling frequency	3	ˈsæmplɪŋ ˈfri:kwənsi	取样频率; 量化频率; 采样率; 采样频率
+sampling station	2	ˈsæmplɪŋ ˈsteiʃən	取样站，监测站
 samploscope	10	'sɑ:mplәskәup	取样示波器, 抽样示波器
 sampras	8		桑普拉斯（人名, 著名网球运动员）
 sampson	7		n. 桑普森（人名）
@@ -1053,25 +1053,25 @@ sanclomycin	10	,sænklә'maisin	四环素
 sancord	10	'sænkɔ:d	斑点无鳔
 sancta	10	'sæŋktә	sanctum的复数
 sanctification	8	.sæŋktifi'keiʃәn	n. 神圣化, 灵化, 认可
-sanctified	8	'sæŋktifaid	a. 神圣化的, 认可的, 批准的
+sanctified	7	'sæŋktifaid	a. 神圣化的, 认可的, 批准的
 sanctifier	10	'sæŋktifaiә(r)	n. 净化者, 认可者, 批准者
-sanctifies	10	ˈsæŋktəˌfaɪz	v. 使神圣( sanctify的第三人称单数 ); 洗清…的罪孽; 批准; 认可
+sanctifies	7	ˈsæŋktəˌfaɪz	v. 使神圣( sanctify的第三人称单数 ); 洗清…的罪孽; 批准; 认可
 sanctify	7	'sæŋktifai	vt. 使神圣, 奉献给神, 使成为神圣之物
-sanctifying	10	ˈsæŋktəˌfaɪŋ	v. 使神圣( sanctify的现在分词 ); 洗清…的罪孽; 批准; 认可
+sanctifying	7	ˈsæŋktəˌfaɪŋ	v. 使神圣( sanctify的现在分词 ); 洗清…的罪孽; 批准; 认可
 sanctimonial	10	,sæŋktә'mәuniәl	n. 修女
 sanctimonious	8	.sæŋkti'mәuniәs	a. 假装圣洁的, 假装虔诚的, 假装诚实的
 sanctimoniously	9	,sæŋkti'məunjəsli	adv. 伪善地；伪装虔诚地
 sanctimony	9	'sæŋktimәni	n. 假装的圣人气派, 假装的虔诚, 道貌岸然
 sanction	3	'sæŋkʃәn	n. 核准, 制裁, 处罚, 约束力	vt. 制定制裁规则, 认可, 核准, 同意
 sanctionative	10	'sæŋkʃәnәtiv	认可的, 制裁的, 约束的
-sanctioned	8	ˈsæŋkʃənd	v. 实施惩罚( sanction的过去式和过去分词 ); 实施制裁
-sanctioning	8	ˈsæŋkʃənɪŋ	v. 实施惩罚( sanction的现在分词 ); 实施制裁
+sanctioned	3	ˈsæŋkʃənd	v. 实施惩罚( sanction的过去式和过去分词 ); 实施制裁
+sanctioning	3	ˈsæŋkʃənɪŋ	v. 实施惩罚( sanction的现在分词 ); 实施制裁
 sanctionist	10	'sæŋkʃәnist	n. 制裁国(对违反国际法实行制裁的国家)
-sanctities	10	ˈsæŋktɪti:z	n. 圣洁, 神圣( sanctity的名词复数 ); 不可侵犯
+sanctities	6	ˈsæŋktɪti:z	n. 圣洁, 神圣( sanctity的名词复数 ); 不可侵犯
 sanctitude	10	'sæŋktitjud	n. 神圣, 圣洁
 sanctity	6	'sæŋktiti	n. 神圣, 尊严, 圣洁	[法] 神圣不可侵犯性, 神圣的义务
 sanctorium	10	,sæŋk'tɔ:riәm	n. 圣祠,圣庙
-sanctuaries	10	ˈsæŋktʃu:ˌeri:z	n. 避难所( sanctuary的名词复数 ); 庇护; 圣所; 庇护所
+sanctuaries	4	ˈsæŋktʃu:ˌeri:z	n. 避难所( sanctuary的名词复数 ); 庇护; 圣所; 庇护所
 sanctuarize	10	'sæŋktʃuәraiz	vt.借助圣所庇护,以神圣特权庇护
 sanctuary	4	'sæŋktʃuәri	n. 圣所(指教堂、寺院等), 耶路撒冷的神殿, 避难所	[法] 庇护所, 避难所, 教堂
 sanctum	7	'sæŋktәm	n. 圣所, 密室, 私室
@@ -1105,16 +1105,16 @@ sandalwood	8	'sændlwud	n. 檀香木, 棕色, 檀香木色	[医] 檀木, 檀香
 sandarac	10	'sændәræk	n. 山达脂	[化] 山达脂; 桧树胶
 sandatone	10	'sændәtәun	檀香酮
 sandbag	7	'sændbæg	n. 沙袋	vt. 堆沙袋于, 用沙袋打
-sandbagged	9	ˈsændbæɡd	v. 堆沙袋, 用沙袋打( sandbag的过去式和过去分词 )
+sandbagged	7	ˈsændbæɡd	v. 堆沙袋, 用沙袋打( sandbag的过去式和过去分词 )
 sandbagger	10	'sændbæɡə	n. 以沙袋为凶器袭击他人的恶徒
-sandbagging	10	ˈsændbæɡɪŋ	v. 堆沙袋, 用沙袋打( sandbag的现在分词 )
-sandbags	10	ˈsændbæɡz	n. 沙袋( sandbag的名词复数 )	v. 堆沙袋, 用沙袋打( sandbag的第三人称单数 )
+sandbagging	7	ˈsændbæɡɪŋ	v. 堆沙袋, 用沙袋打( sandbag的现在分词 )
+sandbags	7	ˈsændbæɡz	n. 沙袋( sandbag的名词复数 )	v. 堆沙袋, 用沙袋打( sandbag的第三人称单数 )
 sandbank	8	'sændbæŋk	n. 沙洲, 沙滩, 沙坝
-sandbanks	10	ˈsændbæŋks	n. 沙洲, 沙丘( sandbank的复数形式 )
+sandbanks	8	ˈsændbæŋks	n. 沙洲, 沙丘( sandbank的复数形式 )
 sandbar	7	'sændbɑ:(r)	n. 沙洲, 河堤
 sandblast	8	'sændblæst	n. 喷砂, 喷砂器	v. 喷砂
 sandblaster	10	'sændblæstɜ:	喷砂器, 喷砂装置
-sandblasting	9		[化] 喷砂处理	[医] 喷砂
+sandblasting	8		[化] 喷砂处理	[医] 喷砂
 sandblasts	10	ˈsændblɑ:sts	v. 喷沙( sandblast的第三人称单数 )
 sandboard	10	'sændbɔ:d	挡沙板
 sandbox	7	'sændbɒks	n. 沙箱, 沙盒
@@ -1123,7 +1123,7 @@ sandbur	10	'sændbә	(=sandbunr)蒺藜草
 sandburg	10	'sændb\\\\:^, 'zɑ:ntbjrk	n. 沙堡
 sandcalcite	10	'sænd'kælsait	沙方解石
 sandcastle	9	'sændkɑ:s(ә)l	n. 沙堡
-sanded	9	'sændid	a. 铺沙的, 满地是沙的, 沙地的
+sanded	3	'sændid	a. 铺沙的, 满地是沙的, 沙地的
 sandek	10	'sɑ:ndek	n. (犹太教行割礼时)抱男童的人
 sander	7	'sændә	[电] 散沙
 sanderite	10	'sændә,rait	二水泻盐
@@ -1145,9 +1145,9 @@ sandhya	10	'sɑ:ndjə; 'sʌndjɑ:	n. [印度教]；晦冥(指日出前、日落�
 sandia	10	sɑ:n'diә	n. 西瓜
 sandie	9		桑迪（男子名）
 sandiego	10	sændi(ː)ˊeigou	n. 圣地牙哥
-sandier	10	ˈsændi:ə	a. 沙的( sandy的比较级 ); 含沙的; 多沙的; 沙色的
+sandier	4	ˈsændi:ə	a. 沙的( sandy的比较级 ); 含沙的; 多沙的; 沙色的
 sandiness	10	'sændinis	n. 沙质, 含沙
-sanding	9	'sændiŋ	[化] 打磨
+sanding	3	'sændiŋ	[化] 打磨
 sandinista	6	,sa:ndi'ni:sta:	n. 桑地诺的支持者
 sandiver	10	'sændivә	n. 玻璃沫
 sandix	10	'sændiks	(=sandyx)山迪克斯(颜料)
@@ -1159,25 +1159,25 @@ sandmark	10	'sændmɑ:k	砂印(轧制时落入耐火材料等物形成的钢板�
 sandon	9		n. (Sandon)人名；(土)桑东；(英)桑登
 sandor	10	'sændə	n. 桑德尔（男子名）
 sandpaper	7	'sændpeipә	n. 砂纸	[机] 砂纸
-sandpapered	10	ˈsændˌpeɪpəd	v. 用砂纸磨光（某物）( sandpaper的过去式和过去分词 )
-sandpapering	10	'sændpeɪpərɪŋ	v. 用砂纸磨光（某物）( sandpaper的现在分词 )
-sandpapers	10	ˈsændˌpeɪpəz	v. 用砂纸磨光（某物）( sandpaper的第三人称单数 )
+sandpapered	7	ˈsændˌpeɪpəd	v. 用砂纸磨光（某物）( sandpaper的过去式和过去分词 )
+sandpapering	7	'sændpeɪpərɪŋ	v. 用砂纸磨光（某物）( sandpaper的现在分词 )
+sandpapers	7	ˈsændˌpeɪpəz	v. 用砂纸磨光（某物）( sandpaper的第三人称单数 )
 sandpapery	10	'sænd,peipәri	a. 砂纸似的,粗糙的
 sandpile	10	'sændpail	n. 沙堆
 sandpiper	8	'sændpaipә	n. 鹬
 sandpit	8	'sændpit	n. 采沙场, 沙坑
-sandpits	10	sænd'pɪts	n. 采沙坑( sandpit的复数形式 )
+sandpits	8	sænd'pɪts	n. 采沙坑( sandpit的复数形式 )	n. 采沙场, 沙坑
 sandra	5		n. 桑德拉（女子名）
 sandro	9	'sændrәj	n. 桑德罗(m.)
-sands	7		n. 沙滩；沙漠；含油砂岩地层（sand复数）
+sands	3		n. 沙滩；沙漠；含油砂岩地层（sand复数）
 sandsailer	10	'sænd,seilә(r)	n. (三轮单帆双人)海滩沙地帆车
 sandslinger	10	'sændsliŋ^ә	(铸工的)抛砂机, 投砂器
 sandsoap	10	'sændsәjp	n. 砂皂
 sandspit	10	sænds'pɪt	沙嘴
 sandstone	5	'sændstәun	n. 沙岩	[化] 砂岩
-sandstones	10	ˈsændˌstəʊnz	n. 砂岩( sandstone的复数形式 )
+sandstones	5	ˈsændˌstəʊnz	n. 砂岩( sandstone的复数形式 )	n. 沙岩	[化] 砂岩
 sandstorm	7	'sændstɒ:m	n. (沙漠地带的)沙暴
-sandstorms	10	'sændstɔ:mz	n. 沙暴, 尘暴( sandstorm的复数形式 )
+sandstorms	7	'sændstɔ:mz	n. 沙暴, 尘暴( sandstorm的复数形式 )
 sandunga	10	sɑ:n'du:ŋ^ɑ:	n. 萨恩杜加舞(一种墨西哥民间舞蹈)
 sandusky	10	sən'dʌski; sɑ:n-	n. 桑达斯基（美国俄亥俄州北部港市）
 sandvik	9		n. 山特维克（公司名）
@@ -1190,9 +1190,9 @@ sandwich course	3	ˈsænwidʒ kɔː(r)s	n. 课堂教学与工作实践相结合�
 sandwich man	3		挂广告牌的人
 sandwich plate	3	ˈsænwidʒ pleit	夹层板
 sandwich shop	3		小吃店
-sandwiched	10	ˈsænwidʒd	v. 插入( sandwich的过去式和过去分词 ); 把…夹在…之间; 挤在…中间; 把…夹在面包片中
-sandwiches	10	ˈsænwidʒz	n. 三明治( sandwich的名词复数 ); 夹层; 夹心蛋糕; 状似三明治的东西	v. 插入( sandwich的第三人称单数 ); 把…夹在…之间; 挤在…中间; 把…夹在面包片中
-sandwiching	10	'sænwɪdʒɪŋ	v. 插入( sandwich的现在分词 ); 把…夹在…之间; 挤在…中间; 把…夹在面包片中
+sandwiched	3	ˈsænwidʒd	v. 插入( sandwich的过去式和过去分词 ); 把…夹在…之间; 挤在…中间; 把…夹在面包片中
+sandwiches	3	ˈsænwidʒz	n. 三明治( sandwich的名词复数 ); 夹层; 夹心蛋糕; 状似三明治的东西	v. 插入( sandwich的第三人称单数 ); 把…夹在…之间; 挤在…中间; 把…夹在面包片中
+sandwiching	3	'sænwɪdʒɪŋ	v. 插入( sandwich的现在分词 ); 把…夹在…之间; 挤在…中间; 把…夹在面包片中
 sandwicine	10	'sændwisin	散得(萝芙)辛
 sandworm	10	'sændwɔ:m	沙虫
 sandwort	10	'sændwә:t	n. 蚤缀
@@ -1200,12 +1200,12 @@ sandy	4	'sændi	a. 沙的, 沙地的, 多沙的
 sandy hook	4		桑迪岬（美国一半岛）
 sane	5	sein	a. 神智健全的, 稳健的, 没病的, 合理的	[医] 精神健全的
 saneness	10	'seɪnnes	n. 心智健全, 稳健
-saner	10	seinə	a. 心智健全的( sane的比较级 ); 神志正常的; 明智的; 稳健的
+saner	5	seinə	a. 心智健全的( sane的比较级 ); 神志正常的; 明智的; 稳健的
 sanford	9	'sænfәd	n. 桑福德（男子名）
 sanforizer	10	'sænfәraizә	预缩整理机
 sanforizing	10	'sænfәraiziŋ	机械预缩整理(指织物经机械预缩整理, 缩水率在1%以内)
 sanfrancisco	10	sænfrәnˊsiskou	n. 旧金山
-sang	10	sæŋ	sing的过去式
+sang	2	sæŋ	sing的过去式	vi. 唱, 唱歌, 演唱, 鸣, 啼	vt. 唱, 歌颂	n. 嗖嗖声
 sang-froid	10	'sa:ŋfrwa	n. （在危险或困难面前）沉着，临危不乱
 sanga	10	'sæŋ^ә	[非]桑格牛
 sangar	10	'sæn^ә	散兵壕
@@ -1263,13 +1263,13 @@ sanitization	9	,sænitai'zeiʃәn	[医] 卫生处理(特别指杯碗碟的卫生
 sanitize	7	'sænitaiz	vt. 对...采取卫生措施, 消毒, 使无害	[医] 卫生处理
 sanitized	8	ˈsænitaizd	v. 使清洁( sanitize的过去式和过去分词 ); 进行消毒; 审查; 净化
 sanitizer	8		[化] 卫生洗涤剂
-sanitizes	10	ˈsænitaiziz	v. 使清洁( sanitize的第三人称单数 ); 进行消毒; 审查; 净化
-sanitizing	9	'sænitaiziŋ	消毒
+sanitizes	7	ˈsænitaiziz	v. 使清洁( sanitize的第三人称单数 ); 进行消毒; 审查; 净化
+sanitizing	7	'sænitaiziŋ	消毒
 sanitorium	10	,sæni'tɔ:riәm	n. 疗养院, 休养地, 休养所, 疗养所
 sanity	6	'sæniti	n. 神智健全, 头脑清楚, 通情达理	[医] 精神健全
 sanjak	10	'sændʒæk	n. (土耳其的省之下的行政区划)区
 sanjay	9		n. 桑杰（男子名）
-sank	10	sæŋk	sink的过去式
+sank	3	sæŋk	sink的过去式	n. 藏垢的场所, 沟渠, 污水槽	vi. 下沉, 沉没, 下陷, 减弱, 衰退, 消沉, 堕落, 渗透	vt. 使低落, 使下沉, 陷于, 投入(资金等), 挖掘
 sankey	8		n. (Sankey)人名；(英)桑基
 sanman	10	'sænmæn	n. <美口>垃圾清洁工
 sanna	10	'sænә	[英]桑纳布(白色或蓝色棉织物)
@@ -1352,7 +1352,7 @@ sapide	10	'sæpaid	合成洗涤剂
 sapidity	10	sә'piditi	n. 有味道, 美味, 滋味	[医] 有味, 味
 sapien	9		n. 智慧
 sapience	8	'seipjәns	n. 象有学识, 装聪明, 智慧
-sapiens	10	'seipjәnz	a. （拉）现代人的
+sapiens	9	'seipjәnz	a. （拉）现代人的
 sapient	9	'seipjәnt	a. 装聪明样的, 聪明的, 伶俐的, 有见识的
 sapiential	9	.seipi'enʃәl	a. 有关智慧的
 sapients	10	'seɪpɪənt	adj. 聪明的；伶俐的；装聪明样的；有见识的	n. （史前的）智人
@@ -1362,7 +1362,7 @@ sapiphore	10	'sæpәfɔ:	生味基, 生味团
 sapless	10	'sæplis	a. 无树液的, 枯萎的, 无生气的
 saplier	10	'sæpliә	打包粗布
 sapling	6	'sæpliŋ	n. 树苗, 小树
-saplings	10	ˈsæplɪŋz	n. 幼树, 树苗( sapling的复数形式 )
+saplings	6	ˈsæplɪŋz	n. 幼树, 树苗( sapling的复数形式 )
 sapodilla	10	sæpә'dilә	n. 赤铁科常青树或其果实
 sapogenol	10	'seipәdʒәnɔl	皂草精醇
 sapoit	10	'sæpɔid	[英]萨波伊特棉围巾布
@@ -1375,24 +1375,24 @@ saponifiability	10	sәpɔnifiә'biliti	皂化性
 saponifiable	10	sә'pɔnifaiәbl	a. 可皂化的
 saponification	10	sә.pɒnifi'keiʃәn	n. 皂化	[化] 皂化
 saponify	10	sә'pɒnifai	vt. 使皂化	[化] 皂化
-saponifying	10	sæ'pɒnɪfaɪɪŋ	v. 使皂化( saponify的现在分词 )
+saponifying	10	sæ'pɒnɪfaɪɪŋ	v. 使皂化( saponify的现在分词 )	vt. 使皂化	[化] 皂化
 saponin	9	'sæpәnin	[化] 皂草苷	[医] 皂甙, 皂角甙
 saponine	10	'sæpәnin, -ni:n	n. <罕>=saponin
 sapor	10	'seipә	n. 味, 风味, 味觉
 sapote	10	sæ'pәuti:	美洲几种热带树或其果实
 sapotinetin	10	,sæpә'tinitin	山榄裂碱
 sapotoxin	10	,sæpә'tɔksin	皂角毒苷
-sapped	10	sæpt	a. 受冰川作用侵蚀(或裂碎)的
+sapped	6	sæpt	a. 受冰川作用侵蚀(或裂碎)的
 sapper	8	'sæpә	n. 坑道工兵, 地雷工兵, 扫雷工兵, 挖掘器, 暗中破坏者
 sapphic	10	'sæfik	a. 沙弗诗体的；沙弗风格的
 sapphire	7	'sæfaiә	a. 天蓝色的	n. 蓝宝石, 刚玉宝石, 天蓝色
-sapphires	10	ˈsæfˌaɪəz	n. 蓝宝石, 钢玉宝石( sapphire的复数形式 ); 蔚蓝色
+sapphires	7	ˈsæfˌaɪəz	n. 蓝宝石, 钢玉宝石( sapphire的复数形式 ); 蔚蓝色
 sapphirewing	10	'sæfaiәwiŋ	青翅蜂鸟
 sapphiric	10	sә'firik	a. 像蓝宝石的,蓝宝石质的
 sapphirine	10	'sæfәrain	a. 蓝宝石的	n. 假蓝宝石, 蓝尖晶石
 sapphism	10	'sæfizm	n. 女同性恋	[医] 女子同性恋爱
 sappho	9	'sæfәu	n. 莎孚（古代希腊的女诗人）
-sapping	10	'sæpɪŋ	v. 逐渐削弱（某人[某事物]的力量、活力等）( sap的现在分词 ); 逐渐消耗（某人的力量、活力等）; 近迫作业; 下切
+sapping	6	'sæpɪŋ	v. 逐渐削弱（某人[某事物]的力量、活力等）( sap的现在分词 ); 逐渐消耗（某人的力量、活力等）; 近迫作业; 下切
 sapporo	10	'sɑ:pəurəu	n. 札幌（日本的城市）
 sappy	8	'sæpi	a. 树液多的, 精力充沛的
 sapraemia	10	sæ'pri:miә	n. 腐血症, 脓毒中毒
@@ -1430,7 +1430,7 @@ saproxanthin	10	,sæprә'zænθin	腐菌黄素
 saproxylobios	10	,sæprә,zailә'baiɔs	死木生物
 saprozoic	10	,sæprәu'zәuik	a. 动物腐生的, 食腐的	n. 食腐动物
 saprozoite	10	'sæprәzɔit	腐生动物
-saps	10	'sæps	n. <口>傻瓜( sap的名词复数 ); 笨蛋; 树液; 元气	v. 逐渐削弱（某人[某事物]的力量、活力等）( sap的第三人称单数 ); 逐渐消耗（某人的力量、活力等）
+saps	6	'sæps	n. <口>傻瓜( sap的名词复数 ); 笨蛋; 树液; 元气	v. 逐渐削弱（某人[某事物]的力量、活力等）( sap的第三人称单数 ); 逐渐消耗（某人的力量、活力等）
 sapsago	10	sæp'sei^әu	n. 绿干酪(原产于瑞士)
 sapstain	10	'sæpstein	木材变色
 sapstreak	10	'sæp,stri:k	汁液条纹病
@@ -1519,11 +1519,11 @@ sardana	10	sɑ:'dɑ:nә	萨达纳舞(西班牙加泰隆尼亚的一种民间舞�
 sardar	10	sә'dɑ:(r), 'sɑ:dɑ:(r)	n. (印度等国的)将领, 司令官
 sardellas	10	sɑ:'delәs	粗短灌肠
 sardine	6	sɑ:'di:n	n. 沙丁鱼
-sardines	10	sɑ:ˈdi:nz	n. 沙丁鱼（罐装的）( sardine的复数形式 )
+sardines	6	sɑ:ˈdi:nz	n. 沙丁鱼（罐装的）( sardine的复数形式 )
 sardinia	8	sɑ:'dinjә	n. 撒丁岛
 sardinian	9	sɑ:'diniәn	a. 撒丁岛的, 撒丁岛语的, 撒丁岛人的	n. 撒丁岛人, 撒丁岛语
 sardinianite	10	sɑ:'diniәnait	铅矾(硫酸铅矿)
-sardinians	10	sɑ:'diniәns	珠皮大衣呢
+sardinians	9	sɑ:'diniәns	珠皮大衣呢
 sardius	10	'sɑ:dɪəs	肉红玉髓
 sardonic	6	sɑ:'dɒnik	a. 嘲笑的, 冷笑的, 讥讽的	[医] 痉笑的
 sardonically	8	sɑ:'dɒnɪklɪ	adv. 讽刺地, 冷嘲地
@@ -1542,7 +1542,7 @@ sari	7	'sɑ:ri:	n. 莎丽(印度妇女用的裹身布)
 sarie	10	sə'ri:	abbr. selective automatic-radar-identification equipment 选择性的自动雷
 sarin	8	'sɑ:rin, 'sæ-, zɑ:'ri:n	[化] 沙林	[医] 沙林, 甲氟磷酸异丙酯
 sarinda	10	,sɑ:rin'dɑ:	萨伦达琴
-saris	10	ˈsɑ:ri:z	n. 莎丽( sari的复数形式 )
+saris	7	ˈsɑ:ri:z	n. 莎丽( sari的复数形式 )	n. 莎丽(印度妇女用的裹身布)
 sark	8	sɑ:k	n. 衬衣
 sarka	10	'sɑ:kә	n. <罕> = sharka
 sarked	10	sɑːk	n. 衬衣	n. (Sark)人名；(塞)萨尔克
@@ -1561,7 +1561,7 @@ sarnie	10	ˈsɑ:ni	n. 三明治, 夹心面包
 sarocodine	10	,sɑ:rә'kәudi:n	野扇花定
 sarod	10	sә'rәjd	n. 萨罗达琴(古代印度北方的一种拨弦乐器,亦作saroda, sarode)
 sarong	8	sә'rɒŋ	n. 莎笼(马来人服装), 围裙
-sarongs	10	ˈsɑ:rɔŋz	n. 马来群岛土人所穿的围裙, 布裙( sarong的复数形式 )
+sarongs	8	ˈsɑ:rɔŋz	n. 马来群岛土人所穿的围裙, 布裙( sarong的复数形式 )
 sarothamnine	10	,sɑ:rә'θæmni:n	萨参碱, 沙诺赛宁
 sarothrum	10	sɑ:'rɔθrәm	采粉跗节
 sarpagine	10	'sɑ:pәdʒi:n	蛇根精
@@ -1587,10 +1587,10 @@ sash	6	sæʃ	n. 框格, 肩带, 腰带	vt. 装以窗框, 系上腰带
 sash-window	10	'sæʃw'ɪndəʊ	n. 框格窗, 上下拉动的窗
 sasha	9		n. 萨莎（女子名）
 sashay	8	sæ'ʃei	vi. 行走, 漫步, 探身, 短途旅行
-sashayed	10	sæˈʃeid	v. 到处走动( sashay的过去式和过去分词 ); 行走; 滑步而舞; 大摇大摆地走
-sashaying	10	sæˈʃeiŋ	v. 到处走动( sashay的现在分词 ); 行走; 滑步而舞; 大摇大摆地走
-sashays	10	sæˈʃeiz	v. 到处走动( sashay的第三人称单数 ); 行走; 滑步而舞; 大摇大摆地走
-sashes	10	sæʃiz	n. 腰带, 肩带( sash的复数形式 )
+sashayed	8	sæˈʃeid	v. 到处走动( sashay的过去式和过去分词 ); 行走; 滑步而舞; 大摇大摆地走
+sashaying	8	sæˈʃeiŋ	v. 到处走动( sashay的现在分词 ); 行走; 滑步而舞; 大摇大摆地走
+sashays	8	sæˈʃeiz	v. 到处走动( sashay的第三人称单数 ); 行走; 滑步而舞; 大摇大摆地走
+sashes	6	sæʃiz	n. 腰带, 肩带( sash的复数形式 )	n. 框格, 肩带, 腰带	vt. 装以窗框, 系上腰带
 sashimi	8	sɑ:'ʃi:mi	n. <日>生鱼片
 sashing	10	sæʃ	n. 腰带；肩带；饰带；框格	vt. 系上腰带；装以窗框
 sashless	10	'sæʃlis	a. 无框格的
@@ -1605,15 +1605,15 @@ sasquatch	9	'sæskwætʃ	n. 北美野人
 sass	8	sæs	n. 狂妄的话, 炖水果	vt. 顶嘴, 出言无理
 sassafras	8	'sæsәfræs	n. 擦树属, 黄樟	[化] 黄樟
 sasse	10	sæs	木闸
-sassed	10	sæst	v. 对…无礼, 粗鲁对待( sass的过去式和过去分词 )
-sasses	10	sæsiz	v. 对…无礼, 粗鲁对待( sass的第三人称单数 )
-sassing	10	sæsɪŋ	v. 对…无礼, 粗鲁对待( sass的现在分词 )
+sassed	8	sæst	v. 对…无礼, 粗鲁对待( sass的过去式和过去分词 )
+sasses	8	sæsiz	v. 对…无礼, 粗鲁对待( sass的第三人称单数 )
+sassing	8	sæsɪŋ	v. 对…无礼, 粗鲁对待( sass的现在分词 )
 sassoline	10	sæ'səʊli:n	天然硼酸
 sassoon	8		萨松（男子名）
 sassy	6	'sæsi	a. 无礼的, 充满生气的, 时髦的
 sastra	10	'sɑ:strә	有关艺术或科学的权威著作
 sastrugi	10	'sɑ:stru:dʒi:	n. <俄>雪面波纹; 雪波; 砂波
-sat	8	sæt	n. 饱和度	sit的过去式和过去分词	[计] 饱和度
+sat	1	sæt	n. 饱和度	sit的过去式和过去分词	[计] 饱和度
 sat.	7		[医] 饱和的
 satai	10	'sɑ:tei	n. (马来西亚、印度尼西亚的)加香烤肉
 satalian	10	'sætәliәn	萨塔利安衬里布
@@ -1628,10 +1628,10 @@ sataras	10	sә'tærәs	萨塔拉斯亩纹呢
 satay	9	'sɑ:tei, sɑ:'tei	n. (马来西亚、印度尼西亚的)加香烤肉
 satchel	7	'sætʃәl	n. 书包, 小背包
 satchell	7		n. (Satchell)人名；(英)萨切尔
-satchels	10	ˈsætʃəlz	n. 书包( satchel的复数形式 )
+satchels	7	ˈsætʃəlz	n. 书包( satchel的复数形式 )	n. 书包, 小背包
 satco	10	'sætkәu	萨特科铝合金
 sate	7	seit	vt. 充分满足, 过分满意, 使厌腻
-sated	9	ˈseɪtɪd	a. <正>厌腻的
+sated	7	ˈseɪtɪd	a. <正>厌腻的
 sateen	9	sæ'ti:n	n. 棉缎
 sateenwood	10	sæ'ti:nwud	黄缎木
 sateless	10	'seitlis	a. 贪得无厌的
@@ -1640,7 +1640,7 @@ satellite dish	3	ˈsætəlait diʃ	n. 圆盘式卫星电视天线
 satellite station	3	ˈsætəlait ˈsteiʃən	卫星站, 星际站
 satellite television	3	ˈsætəlait ˈteliˌviʒən	卫星电视
 satellite town	3		卫星城
-satellites	10	ˈsætəlaits	n. 卫星( satellite的复数形式 ); 人造卫星; 卫星国; 附庸国
+satellites	3	ˈsætəlaits	n. 卫星( satellite的复数形式 ); 人造卫星; 卫星国; 附庸国
 satellitic	10	.sætә'litik	a. 卫星的
 satellitism	10	'sætәli,tizәm	卫星现象(指联合菌落)
 satellitium	10	,sætə'litiәm, -'liʃi-,	n. (占星术用语)黄道宫中3个以上的一组行星
@@ -1650,7 +1650,7 @@ satelloid	10	'sætә,lɔid	n. 准卫星,卫星体(指绕地球或其他天体飞
 satelloon	10	,sætә'lu:n	(=balloon satellite)气象卫星, 气球式卫星
 satem	10	'sɑ:tәm, 'seit-	a. [语]S类语言的,咝音语言的
 satepparent	10	'step,peәrәnt	继父[母]
-sates	10	seɪt	v. 使心满意足, 使饱享（sit 的过去式和过去分词）
+sates	7	seɪt	v. 使心满意足, 使饱享（sit 的过去式和过去分词）
 satholith	10	'sæθәliθ	残留土
 sathrophilous	10	,sæθrә'filәs	喜腐物的
 sathrophyta	10	,sæθrә'faitә	腐殖质植物
@@ -1658,9 +1658,9 @@ sathrophytia	10	,sæθrә'faitiә	腐殖质植物群落
 sati	10	'sʌti:. sʌ'ti:	n. 殉死（等于suttee）
 satiable	10	'seiʃәbl	a. 可满足的
 satiate	8	'seiʃieit	vt. 使饱足, 使厌腻, 充分满足	a. 饱足的, 厌腻的
-satiated	9	'seiʃieitid	a. [对...厌倦的；充分满足的；生腻的[with]
-satiates	10	ˈseɪʃi:ˌeɪts	v. 充分满足, 使厌腻( satiate的第三人称单数 )
-satiating	10	ˈseɪʃi:ˌeɪtɪŋ	v. 充分满足, 使厌腻( satiate的现在分词 )
+satiated	8	'seiʃieitid	a. [对...厌倦的；充分满足的；生腻的[with]
+satiates	8	ˈseɪʃi:ˌeɪts	v. 充分满足, 使厌腻( satiate的第三人称单数 )
+satiating	8	ˈseɪʃi:ˌeɪtɪŋ	v. 充分满足, 使厌腻( satiate的现在分词 )
 satiation	9	.seiʃi'eiʃәn	n. 饱足, 厌腻, 满足	[医] 满足, 饱满
 saticon	10	'sætikɔn	塞蒂康视象管, 硒砷碲视象管
 satie	9		萨蒂（人名）
@@ -1677,17 +1677,17 @@ satinpoppy	10	'sætin,pɔpi	瓦利希氏绿绒蒿
 satinwood	9	'sætinwud	n. 缎木, 缎木木材
 satiny	8	'sætini	a. 缎子似的, 柔软的, 光滑的
 satire	5	'sætaiә	n. 讽刺文学, 讽刺
-satires	10	'sætaiəz	n. 讽刺, 讥讽( satire的复数形式 ); 讽刺作品
+satires	5	'sætaiəz	n. 讽刺, 讥讽( satire的复数形式 ); 讽刺作品
 satiric	8	sә'tirik	a. 讽刺的, 挖苦的
 satirical	6	sә'tirik(ә)l	a. 讽刺的, 讥讽的, 好挖苦的, 写讽刺作品的
 satirically	9	sə'tɪrɪklɪ	adv. 讽刺地, 讥讽地
 satirise	9	'sætәraiz	vt. 讽刺, 讥刺, 用讽刺文抨击, 讽刺地描绘	vi. 写讽刺文, 讲讽刺话
 satirist	7	'sætәrist	n. 讽刺作者, 爱挖苦的人
-satirists	10	ˈsætərɪsts	n. 讽刺作家( satirist的复数形式 )
+satirists	7	ˈsætərɪsts	n. 讽刺作家( satirist的复数形式 )	n. 讽刺作者, 爱挖苦的人
 satirize	7	'sætәraiz	vt. 讽刺, 挖苦	vi. 写讽刺作品
-satirized	10	ˈsætəˌraɪzd	v. 讽刺, 讥讽( satirize的过去式和过去分词 )
-satirizes	10	ˈsætəˌraɪziz	v. 讽刺, 讥讽( satirize的第三人称单数 )
-satirizing	10	ˈsætəˌraɪzɪŋ	v. 讽刺, 讥讽( satirize的现在分词 )
+satirized	7	ˈsætəˌraɪzd	v. 讽刺, 讥讽( satirize的过去式和过去分词 )
+satirizes	7	ˈsætəˌraɪziz	v. 讽刺, 讥讽( satirize的第三人称单数 )
+satirizing	7	ˈsætəˌraɪzɪŋ	v. 讽刺, 讥讽( satirize的现在分词 )
 satis	10	'sætis	abbr. 社会中的科学与技术（Science and Technology in Society）
 satisfaction	3	.sætis'fækʃәn	n. 满足, 满意, 快事, 赔偿, 赎罪, 报仇的机会	[经] 偿还, 赎回
 satisfactorily	5	.sætis'fæktәrili	adv. 令人满意地
@@ -1700,7 +1700,7 @@ satisfied with	3		满意；对…感到满意
 satisfier	10	'sætɪsfaɪə	致满足物
 satisfy	3	'sætisfai	vt. 使满意, 满足, 符合, 使确信, 赔偿	vi. 令人满意, 替人赎罪
 satisfy oneself	5		彻底弄明白
-satisfying	4	'sætisfaiiŋ	a. 满意的, 充分的, 足可相信的
+satisfying	3	'sætisfaiiŋ	a. 满意的, 充分的, 足可相信的
 satisfyingly	8	'sætis,faiiŋli	adv. 使人满意地
 sativa	9	sә'tivә	漂白亚麻纤维卷(混纺用)
 satnav	10	'sætnæv	n. （卫星信息辅助的）航行; （可接收卫星信息的）航海系统
@@ -1711,17 +1711,17 @@ satrap	9	'sætrәp	n. 总督
 satrapy	10	'seitrәpi	n. 总督辖地
 satsang	10	'sɑ:t'sɑ:ŋ	n. (印度人的)布道,讲道
 satsuma	9	sætˈsu:mə	n. 无核小蜜橘
-satsumas	10	sætˈsu:məz	n. 无核小蜜橘( satsuma的复数形式 )
+satsumas	9	sætˈsu:məz	n. 无核小蜜橘( satsuma的复数形式 )	n. 无核小蜜橘
 saturability	10	,sætʃәrә'biliti	饱和能力
 saturable	10	'sætʃәrәbl	a. 可饱和的, 能浸透的
 saturant	10	'sætʃәrәnt	n. 饱和剂	[化] 饱和剂
 saturate	6	'sætʃәreit	vt. 使渗透, 浸透, 使充满, 使饱和	a. 浸透的, 饱和度高的, 深颜色的	n. 饱和化合物, 饱和脂肪酸
 saturated	4	'sætʃәreitid	a. 饱和的, 渗透的	[医] 饱和的
 saturated fat	4	ˈsætʃəreitid fæt	（来自肉类和乳类的）饱和脂肪
-saturates	10	ˈsætʃəreits	v. 浸湿, 浸透( saturate的第三人称单数 ); 使…大量吸收或充满某物
-saturating	10	ˈsætʃəreitɪŋ	v. 浸湿, 浸透( saturate的现在分词 ); 使…大量吸收或充满某物
+saturates	6	ˈsætʃəreits	v. 浸湿, 浸透( saturate的第三人称单数 ); 使…大量吸收或充满某物
+saturating	6	ˈsætʃəreitɪŋ	v. 浸湿, 浸透( saturate的现在分词 ); 使…大量吸收或充满某物
 saturation	6	.sætʃә'reiʃәn	n. 饱和, 渗透, 浸透, 色饱和度	[计] 饱和度
-saturations	10	ˌsætʃəˈreɪʃənz	n. 浸湿( saturation的复数形式 ); 浸透; （达到）饱和状态; 饱和度
+saturations	6	ˌsætʃəˈreɪʃənz	n. 浸湿( saturation的复数形式 ); 浸透; （达到）饱和状态; 饱和度
 saturator	10	'sætʃә,reitә	饱和器
 saturday	2	'sætәdi	n. 星期六
 saturex	10	'sætʃәreks	饱和器
@@ -1741,7 +1741,7 @@ satyric	10	sә'tirik	a. 好色的
 satyrical	10	sә'tiәrikəl, sei-, sæ-	a. <古> = satyric
 satyromania	10	,sætirәu'meiniә	n. 男子色情狂
 satyromaniac	10	,sætirәj'meiniæk, ,sei-	n. & adj.男性色情狂者(的)
-satyrs	10	ˈsætəz	n. （希腊及罗马神话）半人半兽的森林之神, 好色之徒, 性欲极强的男人( satyr的复数形式 )
+satyrs	8	ˈsætəz	n. （希腊及罗马神话）半人半兽的森林之神, 好色之徒, 性欲极强的男人( satyr的复数形式 )
 sau	10	sau. sә'u:	n. 分（越南货币名）
 saualpite	10	sɔ:'ælpait	黝帘石
 sauce	3	sɒ:s	n. 酱油, 调味汁, 酱	vt. 给...调味, 使增加趣味
@@ -1749,7 +1749,7 @@ sauce boat	3	sɔ:s bəut	调味汁瓶, 酱油壶
 sauceboat	10	'sɒ:sbәut	n. 船形调味汁碟
 saucebox	10	'sɒ:sbɒks	n. 傲慢的家伙, 冒失鬼
 saucepan	5	'sɒ:spәn	n. (长柄有盖)深平底锅, 炖锅
-saucepans	10	ˈsɔ:spænz	n. 深平底锅( saucepan的复数形式 )
+saucepans	5	ˈsɔ:spænz	n. 深平底锅( saucepan的复数形式 )	n. (长柄有盖)深平底锅, 炖锅
 saucepot	8	'sɔ:spɔt	n. 炖锅,蒸煮锅
 saucer	5	'sɒ:sә	n. 茶碟, 茶托	[医] 碟
 saucer-eyed	10	'sɔ:sәraid	a. 大大的圆眼睛的, 眼睛圆睁的
@@ -1757,10 +1757,10 @@ saucerful	10	'sɔ:sәfjl	n. 一(茶)碟的量
 saucerian	10	sɔ:'siәriәn	a. 飞碟的
 saucerization	10	,sɔ:sәri'zeiʃәn	碟形手术
 saucerman	10	'sɔ:sәmәn	n. 乘坐飞碟的外星人
-saucers	10	ˈsɔ:səz	n. （放茶杯的）浅碟, 茶托, 茶碟( saucer的复数形式 )
-sauces	10	sɔ:siz	n. 调味汁( sauce的名词复数 ); 酱汁; 无礼的话; 顶撞的话
+saucers	5	ˈsɔ:səz	n. （放茶杯的）浅碟, 茶托, 茶碟( saucer的复数形式 )
+sauces	3	sɔ:siz	n. 调味汁( sauce的名词复数 ); 酱汁; 无礼的话; 顶撞的话
 sauch	10	sɔ:k, sɔk	n. <主苏格兰> = sallow
-saucier	10	sәj'sjei	<法>n.调味汁厨师
+saucier	7	sәj'sjei	<法>n.调味汁厨师
 saucily	10	'sɒ:sili	adv. 莽撞地, 调皮地, 别致地
 sauciness	10	'sɒ:sinis	n. 鲁莽
 saucisse	10	'sɔ:kɪs	大型长梢捆, 柴把滚笼
@@ -1776,12 +1776,12 @@ sauks	10	sɔ:k	n. 索克语；索克人（以前居住于密执安州一带的�
 saul	7	sɔ:l	n. 索尔（男名）
 sault	10	su:	n. 瀑布；急流
 sauna	6	'saunә	n. 桑拿浴
-saunas	10	ˈsɔ:nəz	n. 桑拿浴, 蒸气浴( sauna的复数形式 ); 蒸气浴室
+saunas	6	ˈsɔ:nəz	n. 桑拿浴, 蒸气浴( sauna的复数形式 ); 蒸气浴室
 saunders	5	'sɔ:ndәs	[医] 檀木, 檀香
 saunter	6	'sɒ:ntә	n. 闲逛, 漫步	vi. 闲逛, 漫步
-sauntered	10	ˈsɔ:ntəd	v. 漫步, 闲逛( saunter的过去式和过去分词 )
-sauntering	10	'sɔ:ntərɪŋ	v. 漫步, 闲逛( saunter的现在分词 )
-saunters	10	ˈsɔ:ntəz	n. 漫步, 闲逛( saunter的名词复数 )	v. 漫步, 闲逛( saunter的第三人称单数 )
+sauntered	6	ˈsɔ:ntəd	v. 漫步, 闲逛( saunter的过去式和过去分词 )
+sauntering	6	'sɔ:ntərɪŋ	v. 漫步, 闲逛( saunter的现在分词 )
+saunters	6	ˈsɔ:ntəz	n. 漫步, 闲逛( saunter的名词复数 )	v. 漫步, 闲逛( saunter的第三人称单数 )
 sauria	10	'sɔ:riə	蜥蜴目
 saurian	9	'sɒ:riәn	a. 蜥蜴的	n. 蜥蜴
 sauriasis	10	sɔ:'raiәsis	(鱼)鳞癣
@@ -1806,7 +1806,7 @@ sausage meat	4	ˈsɔsidʒ mi:t	n. 做香肠用的肉
 sausage roll	4		香肠肉
 sausage tree	4		香肠树, 吊灯树, 腊肠树 （产于非洲, 果实香肠状）
 sausageburger	10	'sɔsidʒ,b\\\\:^ә(r);'sɔ:-	n. 夹香肠肉糜的面包
-sausages	10	'sɒsɪdʒɪz	n. 腊肠, 香肠; 香肠( sausage的复数形式 )
+sausages	4	'sɒsɪdʒɪz	n. 腊肠, 香肠; 香肠( sausage的复数形式 )
 saussure	8		n. 索绪尔（瑞士语言学家）
 saussurite	10	'sɔ:sә,rait	槽化石
 saussuritization	10	sɔ:,suriti'zeiʃәn	[地质]槽化作用
@@ -1824,18 +1824,18 @@ sava	10	'sɑ:vɑ:; -və	n. 萨瓦河（位于南斯拉夫北部的河流）
 savable	10	'seivәbl	a. 可救的, 可储蓄的, 可节省的
 savage	5	'sævidʒ	a. 未开化的, 野蛮的, 无礼的, 残酷的, 原始的, 粗鲁的, 未开发的	vt. 用暴力对付, 凶猛攻击	n. 原始人, 粗鲁人
 savage mountain scenery	5		荒野的山景
-savaged	10	ˈsævidʒd	v. （动物）凶狠地攻击（或伤害）( savage的过去式和过去分词 ); 残害; 猛烈批评; 激烈抨击
+savaged	5	ˈsævidʒd	v. （动物）凶狠地攻击（或伤害）( savage的过去式和过去分词 ); 残害; 猛烈批评; 激烈抨击
 savagely	6		adv. 野蛮地；残忍地
 savageness	10	'sævɪdʒnɪs	n. 天然, 野蛮
 savagery	6	'sævidʒәri	n. 兽性, 原始状态, 野蛮人
-savaging	10	ˈsævidʒɪŋ	v. （动物）凶狠地攻击（或伤害）( savage的现在分词 ); 残害; 猛烈批评; 激烈抨击
+savaging	5	ˈsævidʒɪŋ	v. （动物）凶狠地攻击（或伤害）( savage的现在分词 ); 残害; 猛烈批评; 激烈抨击
 savagism	10	'sævidʒizəm	n. 野性
 savanna	7	sә'vænә	n. 热带草原
 savannah	7	sә'vænә	n. 大草原, 热带草原（等于savanna）
-savannahs	10	səˈvænəz	n. （热带和亚热带）无树大草原( savannah的复数形式 )
+savannahs	7	səˈvænəz	n. （热带和亚热带）无树大草原( savannah的复数形式 )
 savannakhet	10	sə,vɑ:nə'ket	n. 沙湾拿吉（老挝城市）
 savant	7	'sævәnt	n. 学者, 专家
-savants	10	sæˈvɑ:nts	n. 博学之士, 学者, 专家( savant的名词复数 )
+savants	7	sæˈvɑ:nts	n. 博学之士, 学者, 专家( savant的名词复数 )
 savarin	10	sɑ:vɑ:'ræŋ	n. 萨伐仑松饼(一种圈状重油发面饼,在酒味糖浆中浸渍过)
 savary	9		n. (Savary)人名；(意、法、英)萨瓦里
 savate	10	sә'vɑ:t, sæ'væt	n. <法>踢打术,一种法国式拳击
@@ -1857,28 +1857,28 @@ save trouble	1		省事
 save up	1		储蓄, 贮存
 save-all	10	'seivɔ:l	n. 节约装置, 储蓄罐, 围裙
 saveable	10	'seivәbl	a. 可救的, 可节省的, 可储蓄的
-saved	7		a. 已保存的；获救的
+saved	1		a. 已保存的；获救的
 savelha	10	sә'veljә	步鱼
 saveloy	10	'sævәlɒi	n. 萨维罗干腊肠
 saver	5	'seivә	n. 节省...的器具, 节约装置, 省俭的人	[化] 回收器; 收集器
-savers	10	ˈseɪvəz	n. 拯救者( saver的复数形式 ); 储蓄者; 救星; 救球的运动员
+savers	5	ˈseɪvəz	n. 拯救者( saver的复数形式 ); 储蓄者; 救星; 救球的运动员
 savet	10	'sævit	萨维特风(北苏门答腊托巴湖的风)
 savey	10	'sævi	v. 知道, 了解	n. 机智, 头脑, 理解, 悟性
 savile	7		n. (Savile)人名；(英)萨维尔
 saville	7		n. (Saville)人名；(英)萨维尔；(葡)萨维莱
 savin	9		[化] 桧; 圆柏	[医] 沙芬, 新疆圆柏, 沙比桧
 savine	10	'sævin	n. 双子柏
-saving	3	'seiviŋ	n. 存款, 挽救, 节约	a. 搭救的, 节约的, 保留的, 补偿的	prep. 除...之外
-saving account	3		存折
-saving bank	3		储蓄银行
-saving bond	3		储蓄债券
+saving	1	'seiviŋ	n. 存款, 挽救, 节约	a. 搭救的, 节约的, 保留的, 补偿的	prep. 除...之外
+saving account	1		存折
+saving bank	1		储蓄银行
+saving bond	2		储蓄债券
 saving grace	4	ˈseiviŋ ɡreis	n. 可取之处, 长处
-saving your presence	3		恕我冒昧
-savings	5	'seiviŋz	n. 储蓄, 存款	[经] 储金, 储蓄
+saving your presence	2		恕我冒昧
+savings	1	'seiviŋz	n. 储蓄, 存款	[经] 储金, 储蓄
 savior	5	'seivjә	n. 救助者, 救世主, 救星
 saviors	10	ˈseɪvjəz	n. 救助者( savior的复数形式 ); 救星; (S-)救世主; 上帝
 saviour	6	'seivjә	n. 救助者, 救世主, 救星
-saviours	10	ˈseɪvjəz	n. 救助者( saviour的复数形式 ); 救星; 救世主; 耶稣基督
+saviours	6	ˈseɪvjəz	n. 救助者( saviour的复数形式 ); 救星; 救世主; 耶稣基督
 savite	10	'sævait	钠沸石
 savodinskite	10	,sɑ:vә'dinskait	碲银矿
 savoir-faire	10	'sævwɑ:'feә	n. 圆滑, 处世的手段/手腕, 才干, 机敏, 机智
@@ -1895,28 +1895,28 @@ savorquin	10	'seivәkwin	沙沃喹, 二碘羟基喹啉
 savors	10	ˈseivəz	v. 意味, 带有…的性质( savor的第三人称单数 ); 给…加调味品; 使有风味; 品尝
 savory	6	'seivәri	a. 风味极佳的, 可口的, 味香的	n. 开胃菜
 savour	5	'seivә	n. 滋味, 气味, 食欲	vi. 有...的滋味	vt. 品味, 加调味品于, 使有风味, 尝到
-savoured	10	ˈseivəd	v. 欣赏（某物）的味道或风味( savour的过去式和过去分词 )
-savouries	10	ˈseɪvəri:z	n. 咸的或辣的食物（通常为一顿饭最后吃的）, （烹调用的）香薄荷( savoury的复数形式 )
+savoured	5	ˈseivəd	v. 欣赏（某物）的味道或风味( savour的过去式和过去分词 )
+savouries	7	ˈseɪvəri:z	n. 咸的或辣的食物（通常为一顿饭最后吃的）, （烹调用的）香薄荷( savoury的复数形式 )
 savourily	10	ˊseivәrili	a. 有味道;有滋味
 savouriness	10	ˊseivәrinis	a. 可口;好风味;舒适
-savouring	10	'seɪvərɪŋ	v. 欣赏（某物）的味道或风味( savour的现在分词 )
+savouring	5	'seɪvərɪŋ	v. 欣赏（某物）的味道或风味( savour的现在分词 )
 savourless	10	'seivәlis	a. 无风趣的, 缺少风味的
-savours	10	ˈseivəz	v. 欣赏（某物）的味道或风味( savour的第三人称单数 )
+savours	5	ˈseivəz	v. 欣赏（某物）的味道或风味( savour的第三人称单数 )
 savoury	7	'seivәri	a. 风味极佳的, 可口的, 味香的	n. 开胃菜
 savoy	6	sә'vɔi	n. [植]皱叶甘兰
-savvied	10	ˈsævid	v. 知道, 了解( savvy的过去式和过去分词 )
+savvied	5	ˈsævid	v. 知道, 了解( savvy的过去式和过去分词 )
 savvier	9		较聪明的; 较精明的
-savvies	10	ˈsæviz	v. 知道, 了解( savvy的第三人称单数 )
+savvies	5	ˈsæviz	v. 知道, 了解( savvy的第三人称单数 )
 savvy	5	'sævi	v. 理解, 领悟	n. 理解能力, 机智, 悟性
-savvying	10	ˈsæviŋ	v. 知道, 了解( savvy的现在分词 )
-saw	4	sɒ:	n. 锯子, 谚语	vt. 锯, 锯开, 来回移动	vi. 拉锯, 移动	see的过去式
-saw down	4		锯倒
-saw log	4	sɔ: lɔɡ	锯架
-saw off	4		锯掉,锯下来
-saw set	4	sɔ: set	锯齿修整器, 整锯器
-saw the air	4		挥舞手臂
-saw up	4		锯成一块块
-saw wood	4		一心只管干自己的事, 不管闲事, 打鼾, 睡觉
+savvying	5	ˈsæviŋ	v. 知道, 了解( savvy的现在分词 )	v. 理解, 领悟	n. 理解能力, 机智, 悟性
+saw	1	sɒ:	n. 锯子, 谚语	vt. 锯, 锯开, 来回移动	vi. 拉锯, 移动	see的过去式
+saw down	1		锯倒
+saw log	3	sɔ: lɔɡ	锯架
+saw off	1		锯掉,锯下来
+saw set	1	sɔ: set	锯齿修整器, 整锯器
+saw the air	1		挥舞手臂
+saw up	1		锯成一块块
+saw wood	2		一心只管干自己的事, 不管闲事, 打鼾, 睡觉
 saw-cut	10	'sɔ:k'ʌt	陡峻峡谷
 saw-grass	10	sɔ: ɡrɑ:s	n. 踞草
 saw-mill	10	'sɔ:m'ɪl	大型锯机
@@ -1931,7 +1931,7 @@ sawbones	9	'sɔ:bәjnz	n. 外科医生
 sawbuck	9	'sɔ:bʌk	n. 锯木架
 sawder	10	'sɔ:dә	<口>n.奉承,恭维,花言巧语,谀辞
 sawdust	6	'sɒ:dʌst	n. 锯屑	[机] 锯屑
-sawed	9		saw的过去式和过去分词
+sawed	1		saw的过去式和过去分词	n. 锯子, 谚语	vt. 锯, 锯开, 来回移动	vi. 拉锯, 移动
 sawed-off	10	'sɔ:d'ɔ:f	a. 锯短的, 个子矮的
 sawedoff	10	ˊsɒːdɒ(ː)f	锯短
 sawer	10	'sɔ:ər	锯工
@@ -1939,17 +1939,17 @@ sawfish	10	'sɒ:fiʃ	n. 锯鳐
 sawfly	10	'sɒ:flai	n. 锯蜂
 sawgrass	9	'sɔːgrɑːs	n. 索格拉斯球场
 sawhorse	8	'sɒ:hɒ:s	n. 锯木架
-sawing	8	'sɔ:iŋ	[机] 锯解
+sawing	1	'sɔ:iŋ	[机] 锯解
 sawlog	10	'sɔ:lɔ^; -lɔ:^	n. 可锯木
 sawm	10	səʊm	n. 斋戒（伊斯兰历九月里的日间禁饮食）	[网络] 斋功；排队；斋戒阿拉伯语为
 sawmill	7	'sɒ:mil	n. 锯木厂, 锯木机
 sawmilling	10	'sɔ:mɪlɪŋ	锯木
-sawmills	10	ˈsɔ:ˌmɪlz	n. 锯木厂( sawmill的复数形式 )
-sawn	9	sɔ:n	saw的过去分词
+sawmills	7	ˈsɔ:ˌmɪlz	n. 锯木厂( sawmill的复数形式 )	n. 锯木厂, 锯木机
+sawn	1	sɔ:n	saw的过去分词	n. 锯子, 谚语	vt. 锯, 锯开, 来回移动	vi. 拉锯, 移动
 sawn-off	10	'sɔ:n'ɔ:f	a. 锯短了的
 sawney	10	'sɔ:ni	n. 呆子	a. 愚蠢的
 sawpit	10	'sɒ:pit	n. 锯木坑
-saws	10	'sɔ:z	n. 锯( saw的复数形式 ); 谚语, 格言	v. 往复移动( saw的第三人称单数 ); 浸( soak的过去式和过去分词 ); 观看; 领会
+saws	1	'sɔ:z	n. 锯( saw的复数形式 ); 谚语, 格言	v. 往复移动( saw的第三人称单数 ); 浸( soak的过去式和过去分词 ); 观看; 领会
 sawsetter	10	'sɔ:,setә	锯齿修整器
 sawtimber	10	'sɔ:,timbә(r)	n. 锯材,锯材原木
 sawtooth	8	'sɒ:tu:θ	n. 锯齿
@@ -1961,7 +1961,7 @@ saxaphone	10	'sæksә,fәun	顶馈直线性天线
 saxatile	10	'sæksәtil	a. 岩生的,岩栖的
 saxboard	10	'sæksbɔ:d	n. [船](无甲板船的)最高一列舷板
 saxe	10	sæks	n. 撒克逊蓝(一种染料), 蛋白照相纸
-saxes	10	sæksiz	n. <美口>萨克斯管, 石板斧( sax的复数形式 )
+saxes	7	sæksiz	n. <美口>萨克斯管, 石板斧( sax的复数形式 )
 saxhorn	10	'sækshɒ:n	n. 萨克斯号
 saxicole	10	'sæksikәul	石生的
 saxicoles	10	'sæksikәulz	岩苔类
@@ -1974,9 +1974,9 @@ saxon	5	sæksn	n. 撒克逊人
 saxonite	10	'sæksәnait	色克桑那特(炸药)
 saxony	7	'sæksәni	n. 光毛呢
 saxophone	6	'sæksәfәun	n. 萨克斯管	[电] 俱有余割平方辐射图案的线性排列天线
-saxophones	10	ˈsæksəˌfəʊnz	n. <音>萨克斯管( saxophone的复数形式 )
+saxophones	6	ˈsæksəˌfəʊnz	n. <音>萨克斯管( saxophone的复数形式 )
 saxophonist	7	sæk'sɔfәnist; 'sæksәfәj-	n. 萨克斯管吹奏者
-saxophonists	10	sækˈsɔfənists	n. 萨克斯管吹奏者( saxophonist的复数形式 )
+saxophonists	7	sækˈsɔfənists	n. 萨克斯管吹奏者( saxophonist的复数形式 )
 saxton	8	'sækstn	n. 萨克斯顿（姓氏）
 saxtuba	10	'sækstju:bә	n. 低音大萨克斯管
 say	1	sei	vt. 说, 讲, 念, 说明, 指明	vi. 说, 讲	n. 意见, 发言权
@@ -2002,12 +2002,12 @@ sayer	8		n. 说话的人
 sayers	8	'seiәz, seәz	n. 塞耶斯（姓氏）
 sayest	10	'seiist	v. say的第二人称,单数(古)
 sayid	10	'saɪjɪd	n. 赛伊德（男子名）
-saying	4	'seiiŋ	n. 叙述, 话, 说, 言论
+saying	1	'seiiŋ	n. 叙述, 话, 说, 言论
 sayle	9		[人名] 塞尔
 saynite	10	'seinait	辉铋镍矿
 sayonara	9	'sɑ:jɔ:'nɑ:rɑ:	n. <日>再会,再见
 sayphos	10	'seifәs	灭蚜松(药)
-says	10	sez	v. 说（第三人称单数）
+says	1	sez	v. 说（第三人称单数）	vt. 说, 讲, 念, 说明, 指明	vi. 说, 讲	n. 意见, 发言权
 sayso	10	ˊseisou	许可,决定权
 sayst	10	seist	<古>= sayest
 sayyid	10	'seɪi:ɪd	n. 伊斯兰教主； 赛义德（对贵族出身等的伊斯兰教徒的尊称）
@@ -2024,8 +2024,8 @@ B("sc", [=[
 sc	9		[计] 系统控制, 存储容量, 半导体, 会话控制	[医] 钪(21号元素)
 scab	6	skæb	n. 痂, 恶棍, 工贼	vi. 结痂, 当工贼
 scabbard	8	'skæbәd	n. 鞘	vt. 放入鞘内, 装鞘
-scabbards	10	ˈskæbədz	n. <史>鞘( scabbard的复数形式 )
-scabbed	10	skæbd, -id	a. 结痂的, 生疥癣的, 卑鄙的, 下贱的	[医] 有痂的
+scabbards	8	ˈskæbədz	n. <史>鞘( scabbard的复数形式 )	n. 鞘	vt. 放入鞘内, 装鞘
+scabbed	6	skæbd, -id	a. 结痂的, 生疥癣的, 卑鄙的, 下贱的	[医] 有痂的
 scabbiness	10	s'kæbɪnəs	瑕
 scabble	10	'skæbl	v. (将石)粗加整修,(使石)初具形态
 scabbling	10	'skæbliŋ	粗琢(石)工作
@@ -2046,15 +2046,15 @@ scabrine	10	'skæbri:n	(粗)糙赛菊芋碱
 scabrock	10	'skæbrɔk	岩石劣地, 剥蚀高原
 scabrosity	10	skæ'brɔsiti	隆起, 突起
 scabrous	9	'skeibrәs	a. 粗糙的, 多痂的, 难解决的, 猥亵的
-scabs	10	skæbz	n. （伤口或疮口上所结的）痂( scab的名词复数 ); （植物的）斑点病; 拒不参加罢工的工人; 破坏罢工者
+scabs	6	skæbz	n. （伤口或疮口上所结的）痂( scab的名词复数 ); （植物的）斑点病; 拒不参加罢工的工人; 破坏罢工者
 scacchite	10	'skækait	氯锰矿
 scad	8	skæd	n. 竹荚鱼, 许多
 scaddle	10	'skædl	a. 凶猛的,易惊的
 scads	8		n. 很多；巨额
 scaffold	7	'skæfәld	n. 脚手架, 绞刑台	[化] 脚手架
-scaffolded	9	'skæfəʊld; -f(ə)ld	n. 脚手架；鹰架；绞刑台	vt. 给…搭脚手架；用支架支撑
+scaffolded	7	'skæfəʊld; -f(ə)ld	n. 脚手架；鹰架；绞刑台	vt. 给…搭脚手架；用支架支撑
 scaffolding	6	'skæfәldiŋ	n. 脚手架, 台架, (搭脚手架用的)支杆和木板, (喻)(论点等的)支柱	[化] 搭脚手架
-scaffolds	10	ˈskæfəldz	n. 脚手架( scaffold的名词复数 ); <史>断头台
+scaffolds	7	ˈskæfəldz	n. 脚手架( scaffold的名词复数 ); <史>断头台
 scafing	10	'skæfiŋ	火焰清理
 scag	10	skæ^	n. 海洛因
 scagliola	10	skæl'jәulә	n. 仿云石
@@ -2067,14 +2067,14 @@ scalar	8	'skeilә	n. 数量, 纯量	a. 数量的, 分等级的, 梯状的	[计] 
 scalariform	10	skә'lærifɒ:m	a. 梯状的, 阶纹的	[医] 梯级形的, 梯纹形的
 scalawag	10	'skælәwæ^	n. 流氓, 无赖, 不中用的牲口
 scald	7	skɒ:ld	n. 烫伤, 烫洗	v. 烫伤, 烫洗
-scalded	9	skɔ:ldid	v. （沸水等）烫伤（皮肤）( scald的过去式和过去分词 ); 把（尤指牛奶）加热到接近沸腾
+scalded	7	skɔ:ldid	v. （沸水等）烫伤（皮肤）( scald的过去式和过去分词 ); 把（尤指牛奶）加热到接近沸腾
 scalder	10	'skɔ:ldә	n. 汤洗工(器)
 scaldfish	10	'skɔ:ldfiʃ	n. 灯笼,羊舌鲆
 scaldic	10	'skɔ:ldik	(=skaldic)古代北欧的吟唱诗人的
 scaldig	10	'skɔ:ldiŋ	滚烫的, 灼人的
-scalding	8	'skɔ:ldiŋ	a. 滚烫的, 将近沸腾的, 沸腾的, 灼人的, 尖锐辛辣的	[化] 烫伤
+scalding	7	'skɔ:ldiŋ	a. 滚烫的, 将近沸腾的, 沸腾的, 灼人的, 尖锐辛辣的	[化] 烫伤
 scaldino	10	skɑ:l'di:nәu	n. (意大利式)小陶火钵
-scalds	10	skɔ:ldz	n. （沸水或蒸汽造成的）烫伤( scald的名词复数 )	v. （沸水等）烫伤（皮肤）( scald的第三人称单数 ); 把（尤指牛奶）加热到接近沸腾
+scalds	7	skɔ:ldz	n. （沸水或蒸汽造成的）烫伤( scald的名词复数 )	v. （沸水等）烫伤（皮肤）( scald的第三人称单数 ); 把（尤指牛奶）加热到接近沸腾
 scale	2	skeil	n. 刻度, 衡量, 比例, 比例尺, 数值范围, 等级, 规模, 天平, 秤, 鳞, 积垢	vt. 依比例决定, 攀登, 测量, 绘制, 刮鳞, 使生垢, 过秤	vi. 剥落, 生水垢, 重量为, 攀登, 衡量	[计] 刻度
 scale back	2	skeil bæk	vt. 按比例缩减，相应缩减
 scale insect	3		介壳虫
@@ -2086,7 +2086,7 @@ scale-up	10	'skeilʌp	n. 按比例增加	[经] 按比例增加扩大, 升高
 scale-work	10	'skeilw\\\\:k	n. 鳞状排列
 scaleboard	10	'skeilbɒ:d	n. 底板
 scalecitite	10	'skælәsi,tait	钙沸石岩
-scaled	8	skeild	a. 有鳞(斑)的, 瓦片迭盖的, 栉比鳞次的
+scaled	2	skeild	a. 有鳞(斑)的, 瓦片迭盖的, 栉比鳞次的
 scaled-down	10	s'keɪldd'aʊn	adj. 缩小比例的
 scaled-up	10	s'keɪld'ʌp	比例增大
 scaleless	10	'skeillis	a. 没有鳞的
@@ -2097,32 +2097,32 @@ scalepan	10	'skeilpæn	n. 天平盘,秤盘
 scaler	10	'skeilә	n. 定标器, 攀登者, 刮刀, 过秤者, 刮鳞人	[化] 定标器; 除锈剂; 自动记录仪
 scalewing	10	'skeilwiŋ	n. 蛾, 蝴蝶
 scaliness	10	'skeilinis	n. 有鳞, 积水垢, 小气
-scaling	7	'skeiliŋ	n. 鱼鳞, 鳞片排列, 去鳞, 鳞片剥落, 攀登进攻, 按比例测量, 按比例缩放	[计] 缩放比例
+scaling	2	'skeiliŋ	n. 鱼鳞, 鳞片排列, 去鳞, 鳞片剥落, 攀登进攻, 按比例测量, 按比例缩放	[计] 缩放比例
 scall	10	skɔ:l	n. 痂病, 鳞癣	[医] 痂, 痂病, 动物黄癣
 scallawag	10	'skælәwæ^	n. 饭桶, 无赖汉
 scalled	10	skɔːl	n. 【医学】；痂
 scallion	10	'skæljәn	n. 青葱, 冬葱, 韭葱
 scallions	6	ˈskæljənz	n. 青葱( scallion的名词复数 ); 冬葱; 大葱; 韭菜
 scallop	6	'skɒlәp	n. 扇贝	vt. 用扇贝状碟烘烤	vi. 拾扇贝
-scalloped	7	'skɔlәpt	有圆齿的
+scalloped	6	'skɔlәpt	有圆齿的
 scalloper	10	'skɔlәpә	海扇采集船
-scalloping	10	'skɔlәpiŋ	n. 海扇贝采集业, 扇形边
+scalloping	6	'skɔlәpiŋ	n. 海扇贝采集业, 扇形边
 scallopini	10	,skɔlә'pi:ni	油炸薄肉片
 scalloppine	10	,skælә'pi:ni,,skɑ:-	n. 煎(或炒)小牛肉片
-scallops	10	'skɒləp	n. 扇贝( scallop的名词复数 ); 扇形皱褶; 扇形饰边; 扇贝壳
+scallops	6	'skɒləp	n. 扇贝( scallop的名词复数 ); 扇形皱褶; 扇形饰边; 扇贝壳
 scally	10	ˈskæli	n. <英><俚>浪子, 自以为是游手好闲的捣蛋鬼
 scallywag	9	'skæliwæ^	n. 小流氓, 无赖	[法] 恶棍, 流氓, 无赖
 scalogram	10	'skeilә^ræm	n. (心理学、社会学测验中)由易到难的试题程序
 scaloppine	10	,skɑ:lә'pi:ni, ,skæl-	n. 煎(或炒)小牛肉片
 scalp	5	skælp	v. 剥头皮	n. 头皮, 战利品
-scalped	10	skælpt	v. 剥去…的头皮( scalp的过去式和过去分词 ); 转手倒卖以牟利
+scalped	5	skælpt	v. 剥去…的头皮( scalp的过去式和过去分词 ); 转手倒卖以牟利
 scalpel	6	'skælpәl	n. 解剖刀	vt. 用解剖刀切开
 scalpelliform	10	skæl'pelifɔ:m	柳叶刀形
 scalpellum	10	skæl'pelәm	口针
-scalpels	10	ˈskælpəlz	n. 外科手术刀( scalpel的复数形式 )
+scalpels	6	ˈskælpəlz	n. 外科手术刀( scalpel的复数形式 )	n. 解剖刀	vt. 用解剖刀切开
 scalper	8	'skælpә	n. 剥头皮的人, 做投机倒卖的人, 雕刻刀	[法] 投机倒把者
-scalping	10	'skælpiŋ	剥头皮, 刮[剥]光
-scalps	10	skælps	n. 头皮( scalp的名词复数 ); （表明战胜某人的）战利品, 胜利的象征	v. 剥去…的头皮( scalp的第三人称单数 ); 转手倒卖以牟利
+scalping	5	'skælpiŋ	剥头皮, 刮[剥]光
+scalps	5	skælps	n. 头皮( scalp的名词复数 ); （表明战胜某人的）战利品, 胜利的象征	v. 剥去…的头皮( scalp的第三人称单数 ); 转手倒卖以牟利
 scalptura	10	'skæltjurә	[拉]宝石雕刻
 scaly	7	'skeili	a. 有鳞的, 鳞状的, 覆有鳞片的, 积垢的, 积水垢的, 介壳虫蛀的	[医] 鳞状的, 有鳞屑的
 scam	5	skæm	n. 骗局, 诡计；故事
@@ -2133,13 +2133,13 @@ scammonia	10	skә'mәuniә	司格蒙旋花, 药旋花(根)
 scammony	10	'skæmәni	n. 药旋花	[医] 司格蒙旋花, 药旋花[根]
 scamp	8	skæmp	n. 流氓	vt. 草率地做
 scamper	6	'skæmpә	n. 蹦跳, 奔跑, 浏览	vi. 蹦跳, 奔跑, 浏览
-scampered	10	ˈskæmpəd	v. 蹦蹦跳跳地跑, 惊惶奔跑( scamper的过去式和过去分词 )
-scampering	10	ˈskæmpərɪŋ	v. 蹦蹦跳跳地跑, 惊惶奔跑( scamper的现在分词 )
-scampers	10	ˈskæmpəz	v. 蹦蹦跳跳地跑, 惊惶奔跑( scamper的第三人称单数 )
+scampered	6	ˈskæmpəd	v. 蹦蹦跳跳地跑, 惊惶奔跑( scamper的过去式和过去分词 )
+scampering	6	ˈskæmpərɪŋ	v. 蹦蹦跳跳地跑, 惊惶奔跑( scamper的现在分词 )
+scampers	6	ˈskæmpəz	v. 蹦蹦跳跳地跑, 惊惶奔跑( scamper的第三人称单数 )
 scampi	9	'skæmpi	n. 挪威海螯虾
-scamping	10	'skæmpiŋ	n. 磨洋工
+scamping	8	'skæmpiŋ	n. 磨洋工
 scampish	10	'skæmpiʃ	a. 流氓的
-scamps	10	s'kæmps	n. 流氓( scamp的名词复数 ); （昵称）顽皮的家伙
+scamps	8	s'kæmps	n. 流氓( scamp的名词复数 ); （昵称）顽皮的家伙
 scamster	10	'skæmstə	n. 骗子
 scan	4	skæn	n. 审视, 浏览, 扫描, 细查	vt. 细看, 浏览, 扫描, 详细调查, 标出格律	vi. 押韵, 扫描	[计] 网络软件目录, 编码与分析系统
 scanatron	10	'skænә,trɔn	扫描管, 电子分色机
@@ -2151,15 +2151,15 @@ scandalise	9		vt. 使(某人)愤慨, 使感震惊, 使(某人)反感, 诽谤, �
 scandalised	9		vt. （英）使感震惊；使愤慨；诽谤；使丢脸（等于scandalize） (scandalise的变形)
 scandaliser	10	'skændəlaizә(r)	n. <主英>=scandalizer
 scandalize	7	'skændәlaiz	vt. 使生反感, 使震惊, 诽谤
-scandalized	9	ˈskændlˌaɪzd	v. 使震惊( scandalize的过去式和过去分词 ); 使…愤慨; 诽谤; 使…受耻辱
-scandalizes	10	ˈskændlˌaɪziz	v. 使震惊( scandalize的第三人称单数 ); 使…愤慨; 诽谤; 使…受耻辱
-scandalizing	10	ˈskændlˌaɪzɪŋ	v. 使震惊( scandalize的现在分词 ); 使…愤慨; 诽谤; 使…受耻辱
+scandalized	7	ˈskændlˌaɪzd	v. 使震惊( scandalize的过去式和过去分词 ); 使…愤慨; 诽谤; 使…受耻辱
+scandalizes	7	ˈskændlˌaɪziz	v. 使震惊( scandalize的第三人称单数 ); 使…愤慨; 诽谤; 使…受耻辱
+scandalizing	7	ˈskændlˌaɪzɪŋ	v. 使震惊( scandalize的现在分词 ); 使…愤慨; 诽谤; 使…受耻辱
 scandalmonger	10	'skændlmʌŋgә	n. 专事诽谤的人, 传播丑闻的人
 scandalmongering	10	'skænd(ə)lmʌŋgə	n. 散布流言蜚语的人；散布丑闻者
 scandalmongers	10	'skænd(ə)lmʌŋgə	n. 专事诽谤的人；散布丑闻者
 scandalous	6	'skændәlәs	a. 不体面的, 可耻的, 诽谤性的, 爱传播丑闻的
 scandalously	8	'skændələsli	adv. 过分地；诽谤性地；令人愤慨地
-scandals	10	ˈskændlz	n. 丑事( scandal的复数形式 ); 流言蜚语; 闲话; 诽谤
+scandals	3	ˈskændlz	n. 丑事( scandal的复数形式 ); 流言蜚语; 闲话; 诽谤
 scandenin	10	'skændәnin	蔓生鱼藤素
 scandian	10	'skændiәn	n. (北欧一地区,包括挪威、瑞典、丹麦、冰岛的)斯堪的纳维亚人[语]
 scandinavia	5	,skændi'neivjә, -viә	n. 斯堪的纳维亚(半岛)
@@ -2168,29 +2168,29 @@ scandium	9	'skændiәm	n. 钪	[化] 钪Sc
 scania	9		n. 斯堪尼亚公司（瑞典商用车制造商）
 scanlon	9		n. (Scanlon)人名；(意)斯坎隆；(英)斯坎伦
 scannable	10	'skænәbl	a. 可细察的,可校验的,能扫描的
-scanned	8		a. 已扫描的
+scanned	4		a. 已扫描的
 scanner	5	'skænә	n. 扫描仪, 扫描盘, 审视者	[计] 扫描器; 词法分析程序; 扫描程序; 扫视程序
-scanners	10	s'kænəz	n. 检测装置( scanner的复数形式 ); 扫描设备; 扫描器; 扫掠天线
-scanning	6	'skæniŋ	[计] 扫描	[医] 断续言语, 扫描
+scanners	5	s'kænəz	n. 检测装置( scanner的复数形式 ); 扫描设备; 扫描器; 扫掠天线
+scanning	4	'skæniŋ	[计] 扫描	[医] 断续言语, 扫描
 scanoite	10	'skænәuait	斑沸碧玄岩
 scansion	9	'skænʃәn	n. 韵律分析	[医] 断续言语
 scansorial	10	skæn'sɒ:riәl	a. 攀附的, 适于攀爬的, 攀禽类的
 scant	5	skænt	a. 不充分的, 不足的	vt. 减少, 吝啬, 限制, 藐视, 忽略
-scanted	10	skæntid	v. 不足的, 缺乏的( scant的过去式和过去分词 )
+scanted	5	skæntid	v. 不足的, 缺乏的( scant的过去式和过去分词 )
 scantier	10	ˈskænti:ə	a. （大小或数量）不足的, 勉强够的( scanty的比较级 )
-scanties	10	'skæntiz	n. 女衬裤
+scanties	7	'skæntiz	n. 女衬裤
 scantily	7	ˈskæntɪlɪ	adv. 缺乏地; 不充足地; 吝啬地; 狭窄地
 scantiness	10	'skæntinis	n. 缺乏
-scanting	10	skæntɪŋ	v. 不足的, 缺乏的( scant的现在分词 )
+scanting	5	skæntɪŋ	v. 不足的, 缺乏的( scant的现在分词 )
 scantling	10	'skæntliŋ	n. 小块木材, 少量
 scantly	10	'skæntli	adv. 缺乏地, 不足地, 仅仅
 scanty	7	'skænti	a. 缺乏的, 仅有的, 不够的, 狭小的, 吝啬的
 scapa	8		abbr. Society for Checking the Abuses of Public Advertizing <英>制
 scape	8	skeip	[医] 柄节(昆虫)
-scaped	10	skeɪp	n. ,vt.,vi. scaped, scaping [古语]＝escape [亦作 'scape]
+scaped	8	skeɪp	n. ,vt.,vi. scaped, scaping [古语]＝escape [亦作 'scape]
 scapegoat	6	'skeipgәut	n. 替罪羔羊, 替人顶罪者, 替身	[法] 替罪羊, 代人受过者
-scapegoating	9	'skeɪpgəʊtɪŋ	v. 使成为替罪羊( scapegoat的现在分词 )
-scapegoats	10	ˈskeɪpˌgəʊts	n. 代人受过的人, 替罪羊( scapegoat的复数形式 )	v. 使成为替罪羊( scapegoat的第三人称单数 )
+scapegoating	6	'skeɪpgəʊtɪŋ	v. 使成为替罪羊( scapegoat的现在分词 )
+scapegoats	6	ˈskeɪpˌgəʊts	n. 代人受过的人, 替罪羊( scapegoat的复数形式 )	v. 使成为替罪羊( scapegoat的第三人称单数 )
 scapegrace	10	'skeipgreis	n. 不可救药的恶棍, 饭桶	[法] 恶棍, 无赖, 流氓
 scapement	10	'skeipmәnt	n. (钟表的)擒纵轮
 scaper	10	skeipә	擦鞋垫子
@@ -2229,14 +2229,14 @@ scaramouch	10	'skærәmautʃ	n. 虚张声势的胆小鬼
 scarborough	5		n. 士嘉堡（多伦多一区名）；斯卡伯勒（英格兰一自治市）
 scarbroite	10	'skɑ:brәait	n. 羟碳酸铝矿
 scarce	4	skɑ:s	a. 难得的, 稀罕的, 缺乏的
-scarce times	5		艰难时世,萧条时期
+scarce times	4		艰难时世,萧条时期
 scarcely	4	'skɑ:sli	adv. 简直不, 一定不, 仅仅
 scarcely any	4		几乎没有, 几乎从不, 几乎不, 很少
 scarcely at all	4		几乎没有, 几乎从不, 几乎不, 很少
 scarcely ever	4		几乎没有, 几乎从不, 几乎不, 很少
 scarcement	10	'skeәsmәnt	n. 墙上/堤岸上的手架, 壁阶
 scarceness	10	'skɛəsnis	n. 稀少；缺乏
-scarcer	10	skɛəsə	a. 缺乏的, 罕见的( scarce的比较级 )
+scarcer	4	skɛəsə	a. 缺乏的, 罕见的( scarce的比较级 )
 scarcity	5	'skɑ:siti	n. 缺乏, 不足, 缺少	[经] 缺乏, 不足
 scard	10	s'kɑ:rd	abbr. signal conditioning and recording device 信号调节和记录装置
 scare	3	skєә	n. 惊吓, 恐慌	vt. 惊吓, 使恐慌	vi. 受惊
@@ -2247,7 +2247,7 @@ scare out	3		把…吓出来,威逼某人说出,逼供
 scare someone stiff	4		使人吓得呆若木鸡, 吓傻
 scare up	3		凑合
 scarecrow	7	'skєәkrәu	n. 稻草人, 衣衫褴褛的人
-scarecrows	10	ˈskeəˌkrəʊz	n. （竖在田里吓鸟的）稻草人( scarecrow的复数形式 ); <非正>邋遢的人, 骨瘦如柴的人
+scarecrows	7	ˈskeəˌkrəʊz	n. （竖在田里吓鸟的）稻草人( scarecrow的复数形式 ); <非正>邋遢的人, 骨瘦如柴的人
 scared	3	skeәd	a. 害怕的, 担惊受怕的, 惊慌的, 吓坏了的
 scarehead	10	'skєәhed	n. 耸人听闻的大标题
 scareheading	10	ˊskєәhediŋ	n. 报纸的大标题
@@ -2255,24 +2255,24 @@ scareheadline	10	ˊskєәhedlain	n. 耸人听闻的大标题
 scaremonger	9	'skєәmʌŋgә	n. 散布谣言的人, 危言耸听者
 scaremongers	10	'skeəmʌŋgə	n. 散布谣言的人
 scarer	10	'skeәrә	吓人的人[物]
-scares	10	'skærәs	n. 砂岩中透镜状煤体；煤中黄铁矿薄片
+scares	3	'skærәs	n. 砂岩中透镜状煤体；煤中黄铁矿薄片
 scarey	10	'skeәri	a. 引起惊慌的
 scarf	4	skɑ:f	n. 围巾, 头巾, 领带, 领巾, 嵌接	vt. 用围巾围, 嵌接
 scarf-ring	10	'skɑ:friŋ	n. 领带扣环, 围巾扣环
-scarfed	10	s'kɑ:ft	斜接的
+scarfed	4	s'kɑ:ft	斜接的
 scarfer	10	'skɑ:fә	钢坯烧剥器
-scarfing	10	'skɑ:fiŋ	嵌接, 斜嵌槽
+scarfing	4	'skɑ:fiŋ	嵌接, 斜嵌槽
 scarfpin	10	'skɑ:fpin	n. 领带针, 围巾针
 scarfskin	10	'skɑ:fskin	n. 表皮	[医] 表皮
 scarfweld	10	'skɑ:fweld	n. 嵌焊, 斜面焊接
 scarification	10	.skærifi'keiʃәn	n. 划破, 划痕, 松土, 严厉批评	[医] 划痕, 划破
-scarified	10	'skeәri,faid	具搔痕的
+scarified	9	'skeәri,faid	具搔痕的
 scarifier	10	'skærifaiә	n. 松土用农具, 划痕器
 scarify	9	'skærifai	vt. 在...上划痕, 吓唬, 松(土), 擦破硬皮, 割破硬皮	[医] 划痕, 划破
-scarifying	10	skærɪ'faɪɪŋ	v. 乱刺( scarify的现在分词 ); 乱割（划）; 严厉指责; 松（土）
+scarifying	9	skærɪ'faɪɪŋ	v. 乱刺( scarify的现在分词 ); 乱割（划）; 严厉指责; 松（土）
 scarily	9		可怕地	容易受惊地
 scariness	9		n. scary的变形
-scaring	10	skeərɪŋ	vt. 惊吓, 受惊, 威吓	v. 恐吓, 使惊恐( scare的现在分词 ); 受惊吓, 感到害怕
+scaring	3	skeərɪŋ	vt. 惊吓, 受惊, 威吓	v. 恐吓, 使惊恐( scare的现在分词 ); 受惊吓, 感到害怕
 scariose	10	'skeәriәs	(=scarious)干膜质的
 scariosus	10	'skeәriәsәs	瘦的, 干的, 似薄膜的, 干鳞状的, 纸状的
 scarious	10	s'keərɪəs	a. 干膜质的
@@ -2287,29 +2287,29 @@ scarlet oak	5	ˈskɑ:lɪt əuk	猩红栎
 scarlet runner	5	ˈskɑ:lɪt ˈrʌnə	n. 红花菜豆
 scarlet runner bean	5	ˈskɑ:lɪt ˈrʌnə bi:n	红花菜豆
 scarlet woman	5		淫妇
-scarlets	10	ˈskɑ:lɪts	n. 鲜红色, 猩红色( scarlet的复数形式 )
+scarlets	5	ˈskɑ:lɪts	n. 鲜红色, 猩红色( scarlet的复数形式 )
 scarlett	9	'ska:lət	n. 斯嘉丽（女子名或《飘》中的女主人公）
 scaroid	10	'skærɔid,'skeә-	n. 鹦嘴鱼
 scarp	8	skɑ:p	n. 悬崖	vt. 使成陡坡
-scarped	10	skɑ:pt	v. 在…设内斜坡, 将…辟成陡坡( scarp的过去式和过去分词 )
+scarped	8	skɑ:pt	v. 在…设内斜坡, 将…辟成陡坡( scarp的过去式和过去分词 )
 scarpellino	10	'skɑ:pelinәu	[意]雕塑家雇佣来雕琢大理石的工匠
 scarper	9	'skɑ:pә	vi. 逃跑, 跑掉
 scarphed	10	skɑ:f	n., vt. 【造船】 = scarf
 scarping	10	skɑ:pɪŋ	v. 在…设内斜坡, 将…辟成陡坡( scarp的现在分词 )
-scarred	7		a. 伤痕累累, 有疤痕的；瘢痕性的
-scarring	8		[医] 瘢痕形成
+scarred	4		a. 伤痕累累, 有疤痕的；瘢痕性的
+scarring	4		[医] 瘢痕形成
 scarrow	10	'skɑ:rәu	暗淡朦胧的光
 scarry	10	'skɑ:ri	a. 疤痕斑斑的, 断层毕露的
 scarrys	10	s'kæri:z	岩岛群
 scart	10	skɑ:t	n. (尤指书写时的)刮擦, 污痕
-scarves	10	skɑ:vz	肩上的披巾, 头巾, 围巾, 领带, 领巾, 狭长台布, 绶带, 斜面, 槽, 截面, 切口
+scarves	4	skɑ:vz	肩上的披巾, 头巾, 围巾, 领带, 领巾, 狭长台布, 绶带, 斜面, 槽, 截面, 切口
 scary	3	'skєәri	a. 容易受惊的, 胆小的, 提心吊胆的
 scat	7	skæt	interj. 嘘, 快走	vi. 用拟声唱法唱	n. (模仿乐器的)拟声唱法
 scatacratia	10	,skætә'kreitiә	大便失禁
 scatback	10	'skætbæk	n. <美俚>[美橄]快速敏捷的持球队员
 scatemia	10	skә'ti:miә	肠性毒血症
 scathe	8	skeið	n. 危害, 损伤, 损害	vt. 损伤, 伤害, 痛斥
-scathed	10	skeɪðd	v. <诗>伤害, 损害（尤指使之枯萎）( scathe的过去式和过去分词 )
+scathed	8	skeɪðd	v. <诗>伤害, 损害（尤指使之枯萎）( scathe的过去式和过去分词 )
 scatheless	10	'skeiðlis	a. 无损伤的, 平安的
 scathing	6	'skeiðiŋ	a. 伤害的, 损伤的, 严厉的
 scathingly	8	'skeɪðɪŋlɪ	adv. 严厉地, 尖刻地
@@ -2321,7 +2321,7 @@ scatophagy	10	skә'tɔfәdʒi	食粪的
 scatophilia	10	,skætә'filiә	嗜粪癖
 scatoxyl	10	skә'tɔksil	粪臭基
 scatt	10	skæt	int. 嘘!	vi.迅速走开, 乱喊乱叫, 无意义地乱唱	vt.嘘叫着赶	n. 爵士音乐中无意义的音节的演唱, 敲打声
-scatted	10	skætid	v. 迅速走开( scat的过去式和过去分词 ); 乱喊乱叫; 无意义地乱唱; 嘘叫着赶
+scatted	7	skætid	v. 迅速走开( scat的过去式和过去分词 ); 乱喊乱叫; 无意义地乱唱; 嘘叫着赶
 scatter	3	'skætә	n. 消散, 分散, 散播, 散射, 散布, 酒馆	vi. 散布, 散播, 消散	vt. 使消散, 使分散, 撒, 散布, 散播, 散射	[计] 散点图
 scatter about	3		四散奔跑
 scatter cushion	4	ˈskætə ˈkuʃən	n. （散放在沙发或椅子上的）小靠垫
@@ -2332,17 +2332,17 @@ scatteration	10	,skætә'reiʃәn	散开
 scatterbrain	10	'skætәbrein	n. 注意力不集中的人
 scatterbrained	9	'skætәbreind	a. 注意力不集中的
 scatterbrains	10	'skætəbreɪn	n. 注意力不集中的人
-scattered	5	'skætәd	a. 分散的, 散乱的	[计] 分散的
+scattered	3	'skætәd	a. 分散的, 散乱的	[计] 分散的
 scatterer	10	'skætәrә	n. 分散者, 散射体, 撒播者	[计] 散射体, 散射物质
 scattergood	10	'skætәgud	n. 大肆挥霍的人
 scattergram	10	'skætә^ræm	n. 散点图, 散布图, 散形图
 scattergraph	10	'skætә^rɑ:f;-^ræf	n. 散点图, 散布图, 散形图
 scattergun	10	'skætә^ʌn	n. 猎枪,机关枪
-scattering	6	'skætәriŋ	n. 分散, 散射, 稀疏的少量	a. 四散开的, 分散的	[计] 散射, 扩散, 杂散
-scatterings	10	ˈskætəriŋz	n. 散射( scattering的复数形式 )
-scatters	10	ˈskætəz	v. （使）散开, （使）分散, 驱散( scatter的第三人称单数 ); 撒
+scattering	3	'skætәriŋ	n. 分散, 散射, 稀疏的少量	a. 四散开的, 分散的	[计] 散射, 扩散, 杂散
+scatterings	3	ˈskætəriŋz	n. 散射( scattering的复数形式 )	n. 分散, 散射, 稀疏的少量	a. 四散开的, 分散的	[计] 散射, 扩散, 杂散
+scatters	3	ˈskætəz	v. （使）散开, （使）分散, 驱散( scatter的第三人称单数 ); 撒
 scattershot	10	'skætәʃɒt	a. 漫无目标的
-scatting	10	skætɪŋ	v. 迅速走开( scat的现在分词 ); 乱喊乱叫; 无意义地乱唱; 嘘叫着赶
+scatting	7	skætɪŋ	v. 迅速走开( scat的现在分词 ); 乱喊乱叫; 无意义地乱唱; 嘘叫着赶
 scatty	9	'skæti	a. 轻率的, 愚蠢的
 scatula	10	'skætjulә	配药盒
 scaturient	10	skә'turiәnt	涌出的, 流出的
@@ -2350,10 +2350,10 @@ scaup	9	skɒ:p	n. 斑背潜鸭
 scauper	10	'skɔ:pә	一种用于切削大面积的雕刻刀
 scaur	10	skɑ:, skɔ:	(=scar) n.伤痕, 疮疤
 scavenge	7	'skævindʒ	vt. 打扫, 排除废气, 在...中找有用之物, 以...为食, 清除	vi. 清扫
-scavenged	10	ˈskævəndʒd	v. （动物）以（垃圾、腐肉）为食( scavenge的过去式和过去分词 ); 在（废弃物中）搜寻（食物、可用物品等）
+scavenged	7	ˈskævəndʒd	v. （动物）以（垃圾、腐肉）为食( scavenge的过去式和过去分词 ); 在（废弃物中）搜寻（食物、可用物品等）
 scavenger	6	'skævindʒә	n. (英)清道夫, 清扫工, 拾垃圾的人, 清除剂, 净化剂, 食腐动物, 黄色作家	[计] 清除器
-scavengers	10	'skævɪn(d)ʒə	n. 食腐动物；清道夫；[助剂] 清除剂；拾荒者
-scavenges	10	ˈskævəndʒz	v. （动物）以（垃圾、腐肉）为食( scavenge的第三人称单数 ); 在（废弃物中）搜寻（食物、可用物品等）
+scavengers	6	'skævɪn(d)ʒə	n. 食腐动物；清道夫；[助剂] 清除剂；拾荒者
+scavenges	7	ˈskævəndʒz	v. （动物）以（垃圾、腐肉）为食( scavenge的第三人称单数 ); 在（废弃物中）搜寻（食物、可用物品等）
 scavenging	8	'skævindʒiŋ	[化] 除气; 除气法; 清除的	[医] 清除
 scawtite	10	'skɔ:tait	片柱钙石
 scazon	10	'skeizən,'skæ-	n. (希腊或拉丁诗中的)跛脚抑扬格
@@ -2398,11 +2398,11 @@ scent marking	4	sent ˈmɑ:kɪŋ	气味标记
 scent of	4		发出...的气味, 有...的迹象
 scent out	4		察觉到	闻出
 scent-bottle	10	'sent,bɔtl	n. 香水瓶
-scented	6	'sentid	a. 有香味的, 洒了香水的, 有嗅觉的
+scented	4	'sentid	a. 有香味的, 洒了香水的, 有嗅觉的
 scentful	10	'sentfəl	气味浓厚的, 嗅觉敏锐的
 scentless	9	'sentlis	a. 无气味的, 无臭的, 无嗅觉的
 scentometer	10	sen'tɔmitә	n. 呼吸测污仪
-scents	10	sents	n. 香水( scent的名词复数 ); 气味; （动物的）臭迹; （尤指狗的）嗅觉
+scents	4	sents	n. 香水( scent的名词复数 ); 气味; （动物的）臭迹; （尤指狗的）嗅觉
 scentwood	10	'sent,wud	黄杨叶念珠藤
 scepsis	10	'skepsis	n. 怀疑论, 怀疑哲学
 scepter	8	'septә	n. 节杖, 王权	vt. 拥登王位, 授与王权
@@ -2414,10 +2414,10 @@ sceptical	4	'skeptikl	a. 怀疑论的, 怀疑的
 sceptically	8	'skeptɪklɪ	adv. 怀疑地
 scepticism	4	'skeptisizm	n. 怀疑论, 怀疑主义	[医] 多疑癖
 scepticize	10	'skeptisaiz	vi.<英>持怀疑论,怀疑一切
-sceptics	10	ˈskeptɪks	n. 多疑者( sceptic的复数形式 ); 怀疑宗教的人
+sceptics	6	ˈskeptɪks	n. 多疑者( sceptic的复数形式 ); 怀疑宗教的人
 sceptral	10	'septrəl	a. scepter的变形；sceptre的变形
 sceptre	7		n. 节杖, 王权	vt. 拥登王位, 授与王权
-sceptres	10	ˈseptəz	n. （尤指象征君主权位的）权杖( sceptre的复数形式 ); 王权, 君权
+sceptres	7	ˈseptəz	n. （尤指象征君主权位的）权杖( sceptre的复数形式 ); 王权, 君权
 sceptring	10	'septə	vt. 授与王权；拥登王位	n. 权杖；王权
 sceptron	10	'septrɔn	频(谱)比(较)识别器
 scfd	10	'ess'i:'efd'i:	abbr. standard cubic feet per day 每天的标准立方英尺
@@ -2451,11 +2451,11 @@ schcarite	10	'ʃɑ:rait	硅重晶石
 sched	7	ʃed. sked	n. [口]（无线电）固定播送时间
 schedular	10	'ʃedjulә; 'skedʒulә	a. 一览表的, 制表方面的
 schedule	3	'skedʒuәl	n. 时间表, 一览表, 计划表, 议事日程	vt. 预定, 编制目录, 制...表, 安排
-scheduled	5	'skedʒuәld	a. 预定的
-scheduled flight	5	ˈskedʒu:ld flait	n. 定期航班
-scheduled tribe	5		表列部族（列在印度宪法第八表的部族, 建议在教育和就业方面给予特别帮助）
+scheduled	3	'skedʒuәld	a. 预定的
+scheduled flight	3	ˈskedʒu:ld flait	n. 定期航班
+scheduled tribe	3		表列部族（列在印度宪法第八表的部族, 建议在教育和就业方面给予特别帮助）
 scheduler	8	'ʃedju:lә	n. 制表人, 程序机	[计] 调度程序
-scheduling	6	'skedʒuәliŋ	n. 行程安排, 时间表制定	[计] 调度
+scheduling	3	'skedʒuәliŋ	n. 行程安排, 时间表制定	[计] 调度
 scheebergite	10	'ʃei,bә:^ait	锑铁钙石
 scheelite	10	'ʃi:lait	n. 白钨矿	[化] 白钨矿
 scheelitine	10	'ʃeilitain	钨铅矿
@@ -2468,22 +2468,22 @@ schema	5	'ski:mә	n. 概要, 图解, 略图	[计] 模式
 schemata	@schema
 schematic	6	ski:'mætik	a. 概要的, 图解的, 略图的	n. 图表
 schematically	8		adv. 计划性地, 按照图式
-schematics	8		n. 图表；电路图（schematic的复数）
+schematics	6		n. 图表；电路图（schematic的复数）	a. 概要的, 图解的, 略图的	n. 图表
 schematise	10	'ski: mәtaiz	vt.<主英> = schematize
 schematism	10	'ski:mәtizm	n. 系统性组合
 schematization	10	ski:mətaɪ'zeɪʃn	图式化
 schematize	9	'ski:mәtaiz	vt. 把...图式化, 将...列入计划
-schematized	10	'skiːmətaɪz	vt. 系统化；计划；扼要表示
-schematizing	10	'skiːmətaɪz	vt. 系统化；计划；扼要表示
+schematized	9	'skiːmətaɪz	vt. 系统化；计划；扼要表示
+schematizing	9	'skiːmətaɪz	vt. 系统化；计划；扼要表示
 schematogram	10	ski:'mætә,^ræm	用轮廓描绘器描下的图形
 schematograph	10	ski'mætә,^rɑ:f	视野轮廓测定器, 身体轮廓记 录器
 scheme	1	ski:m	n. 方案, 计划, 组合, 系统, 图解, 诡计, 阴谋	v. 计划, 设计, 图谋, 策划
 scheme arch	4	ski:m ɑ:tʃ	平弧拱
 scheme out	1		设计出
-schemed	10	ski:md	v. 策划, 图谋( scheme的过去式和过去分词 ); 设计, 计划; 设计, 制定计划
+schemed	1	ski:md	v. 策划, 图谋( scheme的过去式和过去分词 ); 设计, 计划; 设计, 制定计划
 schemer	8	'ski:mә	n. 计划者, 阴谋家	[法] 阴谋家, 计划人, 设计人
-schemes	10	ski:mz	n. 计划( scheme的名词复数 ); 体系; 阴谋	v. 策划, 图谋( scheme的第三人称单数 ); 设计, 计划; 设计, 制定计划
-scheming	8	'ski:miŋ	a. 计划的, 诡计多端的	[法] 诡计多的:诡诈的, 计划的, 设计的
+schemes	1	ski:mz	n. 计划( scheme的名词复数 ); 体系; 阴谋	v. 策划, 图谋( scheme的第三人称单数 ); 设计, 计划; 设计, 制定计划
+scheming	1	'ski:miŋ	a. 计划的, 诡计多端的	[法] 诡计多的:诡诈的, 计划的, 设计的
 schemozzle	10	ʃi'mɔzl, ʃә-	n. 困难, 吵闹
 schenectady	10	ski'nektədi	n. 斯克内克塔迪（美国纽约州东部城市）
 schepel	10	'skeipәl	古时荷兰容积单位(=3/4蒲式耳)
@@ -2508,7 +2508,7 @@ schillerfels	10	'ʃilәfels	顽火橄榄岩
 schillerization	10	ʃilәri'zeiʃәn	[光]色闪动现象, 呈现光彩
 schillerize	10	'ʃilәraiz	vt.使( 晶体) 具有青铜光泽
 schilling	9	'ʃiliŋ	n. 先令(奥地利货币单位)	[经] 先令
-schillings	10	'ʃɪlɪŋ	n. 先令（奥地利的货币单位）	n. (Schilling)人名；(德、匈)席林
+schillings	9	'ʃɪlɪŋ	n. 先令（奥地利的货币单位）	n. (Schilling)人名；(德、匈)席林
 schipperke	10	'skipәki	n. (比利时种)无尾短毛小黑狗
 schirmerite	10	'ʃә:mә,rait	块辉铋铅银矿
 schism	7	'sizm	n. 分裂, 分立, 分裂教会罪	[法] 分裂, 分裂宗教罪, 宗派
@@ -2516,7 +2516,7 @@ schismatic	9	siz'mætik	n. 宗教分立派论, 分离教会会员	a. 分离的, 
 schismatical	10	siz'mætikəl, skiz-	a. (=schismatic)分裂的, 分离的
 schismatist	10	'sizmәtist, 'skiz-	n. <罕>=schismatic
 schismatize	10	'sizmәtaiz	vi. 从事分裂活动	vt. 引诱...从事分裂活动
-schisms	10	ˈsɪzəmz	n. 教会分立, 分裂( schism的复数形式 )
+schisms	7	ˈsɪzəmz	n. 教会分立, 分裂( schism的复数形式 )
 schist	9	ʃist	n. 片岩
 schistaceous	10	'ʃistәʃiәs	板瓦色的
 schistic	10	'ʃɪstɪk	页岩的
@@ -2563,7 +2563,7 @@ schizophasia	10	,skizәu'feizjә	杂语症
 schizophrene	10	'skizәufri:n	n. 精神分裂症患者
 schizophrenia	5	.skizәu'fri:niә	n. 精神分裂症	[医] 精神分裂症
 schizophrenic	7	.skizәu'frenik	a. 精神分裂症的	[医] 精神分裂症的, 精神分裂症患者
-schizophrenics	10	skɪtsəʊf'renɪks	n. 精神分裂症的( schizophrenic的复数形式 )
+schizophrenics	7	skɪtsəʊf'renɪks	n. 精神分裂症的( schizophrenic的复数形式 )
 schizophrenosis	10	,skizәufri'nәusis	精神分裂症
 schizophyte	10	'skizәufait	n. 裂殖植物
 schizopod	10	'skizәpɔd	n. & adj.[动]裂足类动物(的)
@@ -2586,9 +2586,9 @@ schleiermacher	8		施莱尔马赫（人名）
 schlemiel	9	ʃlә'mi:l	n. 倒楣的人, 笨手笨脚的人
 schlep	8	ʃlep	v. 拖曳, 缓慢费力地行进	n. 笨蛋
 schlepp	10	ʃlep	vt.vi. 拖曳, 掮, 拉	n. 笨蛋, 无所作为的人
-schlepped	10	ʃlept	v. 携带, 搬运( schlep的过去式和过去分词 )
-schlepping	10	ʃlepɪŋ	v. 携带, 搬运( schlep的现在分词 )
-schleps	10	ʃleps	n. 笨蛋( schlep的名词复数 )	v. 携带, 搬运( schlep的第三人称单数 )
+schlepped	8	ʃlept	v. 携带, 搬运( schlep的过去式和过去分词 )
+schlepping	8	ʃlepɪŋ	v. 携带, 搬运( schlep的现在分词 )	v. 拖曳, 缓慢费力地行进	n. 笨蛋
+schleps	8	ʃleps	n. 笨蛋( schlep的名词复数 )	v. 携带, 搬运( schlep的第三人称单数 )
 schlesinger	8		n. (Schlesinger)人名；(英、德、捷、瑞典)施莱辛格	施莱辛格
 schlieren	10	'ʃli:rәn	条纹照相, 暗线照相, 纹景法, 纹影法
 schlimazel	10	ʃli:'mɑ:zәl	n. 经常倒霉的人,生来倒霉的人
@@ -2618,10 +2618,10 @@ schmollnitzite	10	'ʃmɔlni,tsait	水铁矾
 schmoo	10	ʃ'mu:	abbr. space cargo handier and manipulator for orbital operations
 schmoose	10	ʃmu:z; ʃmu:s	n. = schmooze[亦作 schmoos]
 schmooze	7	ʃmu:z	n. 闲谈	vi. 闲谈
-schmoozed	10	ʃmu:zd	v. 闲谈( schmooze的过去式和过去分词 )
+schmoozed	7	ʃmu:zd	v. 闲谈( schmooze的过去式和过去分词 )
 schmoozer	9	ʃmu:zə(r)	n. 健谈者
-schmoozes	10	ʃmu:ziz	v. 闲谈( schmooze的第三人称单数 )
-schmoozing	10	ʃmu:zɪŋ	v. 闲谈( schmooze的现在分词 )
+schmoozes	7	ʃmu:ziz	v. 闲谈( schmooze的第三人称单数 )	n. 闲谈	vi. 闲谈
+schmoozing	7	ʃmu:zɪŋ	v. 闲谈( schmooze的现在分词 )	n. 闲谈	vi. 闲谈
 schmuck	8	ʃmʌk	n. 笨人
 schmutz	10	ʃmjts	n. <俚>污物,垃圾,废物
 schnabel	9		n. (Schnabel)人名；(英、德、法、捷、瑞典)施纳贝尔	施纳贝尔
@@ -2648,14 +2648,14 @@ schohartite	10	'skɔhәtait	重晶石
 scholar	3	'skɒlә	n. 学者, 奖学金获得者, 有文化者, 学习者
 scholarch	10	'skɔlɑ:k	n. 学校校长(尤指古代雅典哲学学校校长)
 scholarly	4	'skɔlәli	a. 学者派头的, 学者风度的, 有学问的, 博学的, 好学的
-scholars	10	s'kɒləz	n. 奖学金获得者( scholar的复数形式 ); 学者; 聪颖勤奋的学生; 文人学士
+scholars	3	s'kɒləz	n. 奖学金获得者( scholar的复数形式 ); 学者; 聪颖勤奋的学生; 文人学士
 scholarship	3	'skɒlәʃip	n. 学问, 学术成就, 奖学金
-scholarships	10	ˈskɔləʃips	n. 学问, 学识( scholarship的复数形式 ); 奖学金
+scholarships	3	ˈskɔləʃips	n. 学问, 学识( scholarship的复数形式 ); 奖学金
 scholastic	6	skә'læstik	a. 学校的, 学校教育的, 学者的, 学究的	n. 经院哲学家, 学究, 墨守成规者, 学生
 scholastical	10	skә'læstikəl	a. 学校的, 学校教育的, 学者的, 学究的, 经院的或经院哲学家的	n. 经院哲学家, 学究, 墨守成规者, 学生
 scholasticate	10	skә'læstikeit, -kit	n. (尤指天主教耶稣会的)神学院
 scholasticism	9	skә'læstisizm	n. 繁琐哲学, 墨守成规, 经院哲学	[法] 宗教哲学
-scholastics	8	skə'læstɪk	a. 学校的；学者的；学术的（等于scholastical）	n. 学者；学生；墨守成规者；经院哲学家
+scholastics	6	skə'læstɪk	a. 学校的；学者的；学术的（等于scholastical）	n. 学者；学生；墨守成规者；经院哲学家
 scholes	8		n. 斯科尔斯（姓氏）
 scholia	10	'skәuljә	scholium 的复数
 scholiast	10	'skәuliæst	n. 注释者, 评注者
@@ -2672,7 +2672,7 @@ school attendance law	3		义务教育法
 school board	1	sku:l bɔ:d	n. 教育委员会; 学校董事会
 school boy	1	'skuːlbɒɪ	n. 男学生；学童
 school bus	2		校车
-school crossing	4		护送小学生过马路
+school crossing	2		护送小学生过马路
 school day	1	sku:l dei	教学日
 school district	2	sku:l ˈdistrikt	n. <美>学区
 school friend	1	sku:l frend	n. 同学, 校友
@@ -2702,23 +2702,23 @@ school-mate	10	'skuːlmeɪt	n. 同学；同窗
 schoolbag	8	'sku:lbæ^	n. 书包
 schoolboard	10	ˊskuːlbɒːd	教育委员会
 schoolbook	8	'sku:lbuk	n. 教科书
-schoolbooks	10	'skuːlbʊk	n. 教科书	a. （美）教科书式的；过于简单的
+schoolbooks	8	'skuːlbʊk	n. 教科书	a. （美）教科书式的；过于简单的
 schoolboy	5	'sku:lbɒi	n. 男学生
 schoolboyish	10	s'ku:lbɔɪɪʃ	a. 中小学生似的, 中小学生特点的
-schoolboys	10	s'ku:lbɔɪz	n. （中小学的）男生( schoolboy的复数形式 )
+schoolboys	5	s'ku:lbɔɪz	n. （中小学的）男生( schoolboy的复数形式 )
 schoolchild	5	'sku:ltʃaild	n. 学童
 schoolchildren	5		n. 小学生（schoolchild的复数）
 schoolcraft	10	'sku:lkrɑ:ft;-kræft	n. <古>学校教的知识
 schoolday	7	'sku:ldei	n. 教学日；学生时代
-schooled	9	sku:ld	a. 受过教育的, 受过训练的
+schooled	1	sku:ld	a. 受过教育的, 受过训练的
 schoolfellow	10	'sku:l.felәu	n. 同窗, 同学, 校友
 schoolfriend	7		n. 校友, 老同学
 schoolgirl	5	'sku:lgә:l	n. 女学生
 schoolgirlish	10	'skuːlɡɜːlɪʃ	a. 女学生气的；女生特点的
-schoolgirls	10	s'ku:lɡɜ:lz	n. （中小学的）女生( schoolgirl的复数形式 )
+schoolgirls	5	s'ku:lɡɜ:lz	n. （中小学的）女生( schoolgirl的复数形式 )
 schoolhouse	6	'sku:lhaus	n. 校舍
-schoolhouses	10	ˈsku:lˌhaʊsiz	n. （尤指乡村学校的）校舍( schoolhouse的复数形式 )
-schooling	5	'sku:liŋ	n. 学校教育, 学费
+schoolhouses	6	ˈsku:lˌhaʊsiz	n. （尤指乡村学校的）校舍( schoolhouse的复数形式 )
+schooling	1	'sku:liŋ	n. 学校教育, 学费
 schoolkid	9		= schoolchild
 schoolma'am	10	'sku:lˌmæm	n. <美口>女教师，女学究
 schoolmaid	10	'sku:lmeid	n. <古>=schoolgirl
@@ -2727,26 +2727,26 @@ schoolmarm	8	'sku:lmɑ:m	n. 女教师, 女学究
 schoolmarmish	10	'skuːl,mɑːmɪʃ	a. [口语]；女教师的；女校长的
 schoolmaster	6	'sku:lmɑ:stә	n. 男教师, 男校长, 教导者
 schoolmasterly	10	'skuːl,mɑːstəlɪ	a. (中小学)校长的；校长特点的；校长似的
-schoolmasters	10	s'ku:lmɑ:stəz	n. 公办学校的教师( schoolmaster的复数形式 ); <旧>（中、小学的）男校长
+schoolmasters	6	s'ku:lmɑ:stəz	n. 公办学校的教师( schoolmaster的复数形式 ); <旧>（中、小学的）男校长
 schoolmate	7	'sku:lmeit	n. 同窗, 同学
-schoolmates	10	ˈsku:lˌmeɪts	n. 同学, 校友( schoolmate的复数形式 )
+schoolmates	7	ˈsku:lˌmeɪts	n. 同学, 校友( schoolmate的复数形式 )
 schoolmen	10	sku:l'men	n. 学校教师, 教授, 烦琐哲学家( schoolman的名词复数 ); 经院学者
 schoolmiss	10	'sku:lmis	n. 装模作样的女学生, 天真少女
 schoolmistress	9	'sku:lmistris	n. 女教师, 女校长
-schoolmistresses	10	ˈsku:lˌmɪstrɪsiz	n. 女教师( schoolmistress的复数形式 )
+schoolmistresses	9	ˈsku:lˌmɪstrɪsiz	n. 女教师( schoolmistress的复数形式 )
 schoolmistressy	10	'sku:l,mistrisi	a. 女教师式的
 schoolroom	7	'sku:lru:m	n. 教室, 讲堂
-schoolrooms	10	ˈsku:lˌru:mz	n. 教室( schoolroom的复数形式 ); （小村庄里只有一间教室的）学堂
+schoolrooms	7	ˈsku:lˌru:mz	n. 教室( schoolroom的复数形式 ); （小村庄里只有一间教室的）学堂
 schoolship	10	s'ku:lʃɪp	n. 教练船
 schoolteacher	5	'sku:lti:tʃә	n. 教师
-schoolteachers	10	ˈsku:lˌti:tʃəz	n. （中、小学的）教师( schoolteacher的复数形式 )
+schoolteachers	5	ˈsku:lˌti:tʃəz	n. （中、小学的）教师( schoolteacher的复数形式 )
 schoolteaching	10	'sku:lti:tʃiŋ	n. 授课, 教师职务
 schooltime	10	'sku:ltaim	n. 上课时间, 温习时间, 学校时代
 schoolwork	7	'sku:lw\\\\:k	n. 学校作业, 家庭作业
 schoolyard	7	'sku:ljɑ:d	n. 校园, 运动场
 schooner	7	'sku:nә	n. 纵帆船, 大酒杯
 schooner-rigged	10	'sku:nəriɡd	a. [造船]装有纵帆装置的, 纵帆式的
-schooners	10	ˈsku:nəz	n. （有两个以上桅杆的）纵帆船( schooner的复数形式 )
+schooners	7	ˈsku:nəz	n. （有两个以上桅杆的）纵帆船( schooner的复数形式 )
 schooping	10	'sku:piŋ	金属喷镀
 schopenhauer	8	'ʃәupәnhauә	叔本华(Arthur, 1788-1860, 德国哲学家)
 schorenbergite	10	'ʃɔrәnbә:^ait	黝白霓霞斑岩
@@ -2852,7 +2852,7 @@ scientifico	10	,saiәn'tifikәu	科学工作者
 scientism	8	'saiәntizm	n. 科学至上主义, 科学态度
 scientist	2	'saiәntist	n. 科学家	[医] 科学家
 scientistic	9		a. scientism的变形
-scientists	8	'saɪəntɪsts	n. 科学家( scientist的名词复数 )
+scientists	2	'saɪəntɪsts	n. 科学家( scientist的名词复数 )
 scientize	10	'saiәntaiz	vt.使科学化,用科学方法处理, 按科学原理组织
 scientologist	10	,saiən'tɔlədʒist	n. 科学论派的鼓吹者；教徒
 scientology	9	,saiәn'tɔlәdʒi	信仰疗法, 基督教科学派
@@ -2862,7 +2862,7 @@ scillocephaly	10	,silә'sefәli	尖小头(畸形)
 scilly	7	'sili;'sili	n. 锡利群岛（地名）
 scimetar	10	ˊsimitә	n. 弯刀;半月形刀
 scimitar	8	'simitә	n. 短弯刀, 半月形刀, 短弯刀状物
-scimitars	10	ˈsimitəz	n. 弯刀, 半月形刀( scimitar的复数形式 )
+scimitars	8	ˈsimitəz	n. 弯刀, 半月形刀( scimitar的复数形式 )
 scimiter	10	'simitә(r)	n. 弯刀,半月形刀,单刃刀,曲剑
 scincid	10	'sɪnsɪd	石龙子
 scincoid	10	'sinkɔid	a. 石龙子的,似石龙子的
@@ -2873,8 +2873,8 @@ scintigraphy	10	sɪn'tɪgrəfɪ	n. [特医] 闪烁扫描术
 scintilla	8	sin'tilә	n. 火花, 闪烁, 微量	[法] 火花, 一点点
 scintillant	10	'sintilәnt	a. 产生火花的, 闪烁的
 scintillate	8	'sintileit	v. 发出火花, 闪耀光芒
-scintillated	10	ˈsɪntlˌeɪtid	v. （言谈举止中）焕发才智( scintillate的过去式和过去分词 ); 谈笑洒脱; 闪耀; 闪烁
-scintillates	10	ˈsɪntlˌeɪts	v. （言谈举止中）焕发才智( scintillate的第三人称单数 ); 谈笑洒脱; 闪耀; 闪烁
+scintillated	8	ˈsɪntlˌeɪtid	v. （言谈举止中）焕发才智( scintillate的过去式和过去分词 ); 谈笑洒脱; 闪耀; 闪烁
+scintillates	8	ˈsɪntlˌeɪts	v. （言谈举止中）焕发才智( scintillate的第三人称单数 ); 谈笑洒脱; 闪耀; 闪烁
 scintillating	7		a. 妙趣横生的, 才气横溢的
 scintillation	9	,sinti'leiʃәn	[医] 闪烁[现象], 光闪视
 scintillator	10	'sɪntɪleɪtə	n. 发出闪光的东西；[核] 闪烁计数器
@@ -2893,7 +2893,7 @@ sciolto	10	'ʃɔltәu	adv. 自由地, 断音地
 sciomachy	10	sai'ɔmәki	n. 模拟战
 sciomancy	10	'saiәmәnsi	n. 鬼魂占卜
 scion	7	'saiәn	n. 接穗, 子孙	[医] 嫩枝, 接穗
-scions	10	ˈsaɪənz	n. 接穗, 幼枝( scion的复数形式 ); （尤指富家）子孙
+scions	7	ˈsaɪənz	n. 接穗, 幼枝( scion的复数形式 ); （尤指富家）子孙
 sciophiles	10	,saiә'filis	适阴植物, 喜阴植物
 sciophilic	10	saiә'filik	(=sciophilous)喜阴的, 适阴的
 scioptic	10	sai'ɒptik	a. 用暗箱的
@@ -2992,19 +2992,19 @@ scobinate	10	'skɔbinit	粗锉状的, 表面粗糙的
 scobination	10	,skɔbi'neiʃәn	结节
 scobs	10	skɔbz	n. 锯屑
 scoff	6	skɒf	n. 嘲笑, 愚弄, 笑柄, 食品	v. 嘲笑, 嘲弄, 贪吃, 狼吞虎咽地吃
-scoffed	10	skɔft	v. 嘲笑, 嘲弄( scoff的过去式和过去分词 )
+scoffed	6	skɔft	v. 嘲笑, 嘲弄( scoff的过去式和过去分词 )
 scoffer	9	'skɒfә	n. 嘲笑者
-scoffing	10	skɔfɪŋ	v. 嘲笑, 嘲弄( scoff的现在分词 )
+scoffing	6	skɔfɪŋ	v. 嘲笑, 嘲弄( scoff的现在分词 )	n. 嘲笑, 愚弄, 笑柄, 食品	v. 嘲笑, 嘲弄, 贪吃, 狼吞虎咽地吃
 scoffingly	10	'skɒfiŋli	adv. 嘲笑地
 scofflaw	8	'skɒflɒ:	n. 常违反法规者, 藐视法律者
-scoffs	10	skɔfs	v. 嘲笑, 嘲弄( scoff的第三人称单数 )
+scoffs	6	skɔfs	v. 嘲笑, 嘲弄( scoff的第三人称单数 )
 scofield	9		n. 斯可飞得（韩国男装品牌）；斯科菲尔德（《越狱》里的男主角名）
 scold	5	skәuld	n. 好骂街的人, 责骂	v. 责骂
-scolded	10	skəuldid	v. 责骂, 斥责( scold的过去式和过去分词 )
+scolded	5	skəuldid	v. 责骂, 斥责( scold的过去式和过去分词 )
 scolder	10	'skəuldə	n. 骂人者；爱骂街的(妇)人
-scolding	8	'skәuldiŋ	n. 责骂, 叱责
-scoldings	10	ˈskəʊldɪŋz	n. 责骂, 斥责( scolding的复数形式 )
-scolds	10	skəuldz	v. 责骂, 斥责( scold的第三人称单数 )
+scolding	5	'skәuldiŋ	n. 责骂, 叱责
+scoldings	5	ˈskəʊldɪŋz	n. 责骂, 斥责( scolding的复数形式 )
+scolds	5	skəuldz	v. 责骂, 斥责( scold的第三人称单数 )
 scoleces	10	skәj'li:si:z	scolex的复数
 scoleciasis	10	,skәuli'saiәsis	害病
 scoleciform	10	'skɔlisifɔ:m	头节样的
@@ -3043,7 +3043,7 @@ sconce	7	skɒns	n. 壁式烛台, 头, 头盔	vt. 遮蔽
 sconced	10	skɒns	n. 头；头盖；突出的烛台	vt. 遮蔽；受罚请客	n. (Sconce)人名；(英)斯康斯
 sconcing	10	skɒns	n. 头；头盖；突出的烛台	vt. 遮蔽；受罚请客	n. (Sconce)人名；(英)斯康斯
 scone	7	skәun	n. 烤饼
-scones	10	skɔnz	n. 烤饼, 烤小圆面包( scone的复数形式 )
+scones	7	skɔnz	n. 烤饼, 烤小圆面包( scone的复数形式 )
 sconlion	10	'skɔnliәn	门窗框内屋角石
 scoop	4	sku:p	n. 铲子, 勺子, 穴, 口, 独家新闻	vt. 汲取, 舀取, 挖空, 抢先报道
 scoop in	4		v. 筹集
@@ -3052,22 +3052,22 @@ scoop out	4		接应, 舀出
 scoop shovel	5	sku:p ˈʃʌvl	斗式挖土机; 单斗电铲; 铲斗挖土机; 勺铲
 scoop up	4	sku:p ʌp	铲起; 舀
 scoop-neck	10	sku:p nek	n. 圆口领
-scooped	8	sku:pt	v. 抢先报道( scoop的过去式和过去分词 ); （敏捷地）抱起; 抢先获得; 用铲[勺]等挖（洞等）
+scooped	4	sku:pt	v. 抢先报道( scoop的过去式和过去分词 ); （敏捷地）抱起; 抢先获得; 用铲[勺]等挖（洞等）
 scooper	9	'sku:pə	斗式升运机; 勺子
 scoopfish	10	'sku:pfiʃ	在航(的)采样戽, 铲泥枪
 scoopful	10	'sku:pful	n. 一满勺
 scoopfuls	10	'skuːpfʊl	n. 满满的一勺子；满满的一铲子
-scooping	10	'sku:piŋ	n. 捞球
+scooping	4	'sku:piŋ	n. 捞球
 scoopmobile	10	'sku:p,mәubail	前端式铲斗装载机
-scoops	10	sku:ps	n. 小铲( scoop的名词复数 ); 小勺; 一勺[铲]之量; （抢先刊载、播出的）独家新闻	v. 抢先报道( scoop的第三人称单数 ); （敏捷地）抱起; 抢先获得; 用铲[勺]等挖（洞等）
+scoops	4	sku:ps	n. 小铲( scoop的名词复数 ); 小勺; 一勺[铲]之量; （抢先刊载、播出的）独家新闻	v. 抢先报道( scoop的第三人称单数 ); （敏捷地）抱起; 抢先获得; 用铲[勺]等挖（洞等）
 scooptram	10	'sku:ptrәm	铲运机
 scoopy	10	'sku:pi	a. <俚>(衣领)汤匙式的
 scoot	6	sku:t	vi. 快跑, 奔跑
-scooted	10	sku:tid	v. 溜走( scoot的过去式和过去分词 )
+scooted	6	sku:tid	v. 溜走( scoot的过去式和过去分词 )	vi. 快跑, 奔跑
 scooter	6	'sku:tә	n. 小型摩托车, 踏板车	[机] 机车
 scooterist	10	-әrist	n. 骑小轮摩托车的人
-scooting	10	sku:tɪŋ	v. 溜走( scoot的现在分词 )
-scoots	10	sku:ts	v. 溜走( scoot的第三人称单数 )
+scooting	6	sku:tɪŋ	v. 溜走( scoot的现在分词 )	vi. 快跑, 奔跑
+scoots	6	sku:ts	v. 溜走( scoot的第三人称单数 )	vi. 快跑, 奔跑
 scop	10	skɔp, skәup	n. (古代盎格鲁-撒克逊的)吟游诗人
 scopafungin	10	,skɔpә'fʌndʒin	吸水真菌素
 scoparin	10	'skәupәrin	金雀花素
@@ -3097,11 +3097,11 @@ scoradato	10	skɔ:'dɑ:tәu	[音]不合音调的, 特别调整反常音调的
 scorbutic	10	skɒ:'bju:tik	a. 坏血病的, 患坏血病的	n. 坏血病患者
 scorbutus	10	skɔ:'bju:tәs	a. 下流的, 卑鄙的, 无礼的	n. [医]坏血病
 scorch	6	skɒ:tʃ	n. 烧焦, 枯萎	v. 烧焦, 拷焦, (使)枯萎, 讽刺
-scorched	7	skɔ:tʃt	n. 焦头烂额；烧焦, 烤焦
+scorched	6	skɔ:tʃt	n. 焦头烂额；烧焦, 烤焦
 scorcher	8	'skɔ:tʃә	n. 大热天
-scorchers	10	'skɔːtʃə	n. 大热天；炎热的天；以飞快速度驾车的人；尖酸刻薄的话
-scorches	10	skɔ:tʃiz	v. 烧焦, 烤焦( scorch的第三人称单数 ); 使（植物）枯萎, 把…晒枯; <非正>高速行驶
-scorching	7	'skɒ:tʃiŋ	a. 灼热的, 激烈的	[化] 焦烧; 过早硫化
+scorchers	8	'skɔːtʃə	n. 大热天；炎热的天；以飞快速度驾车的人；尖酸刻薄的话
+scorches	6	skɔ:tʃiz	v. 烧焦, 烤焦( scorch的第三人称单数 ); 使（植物）枯萎, 把…晒枯; <非正>高速行驶
+scorching	6	'skɒ:tʃiŋ	a. 灼热的, 激烈的	[化] 焦烧; 过早硫化
 scorchpencil	10	'skɔ:tʃpensl	烤画笔, 烙画用笔
 scordato	10	skɔ:'dɑ:tәj	a. [音]变格定弦的
 scordatura	10	,skɔ:dɑ:'tu:rɑ:	n. [音]变格定弦
@@ -3115,18 +3115,18 @@ score under	2		在下面划线, 强调
 score up	2		记下, 记入帐
 score-card	10	s'kɔ:rk'ɑ:d	n. 记分卡
 scoreboard	6	'skɒ:bɒ:d	n. 记分板
-scoreboards	10	ˈskɔ:bɔ:dz	n. 记分板( scoreboard的复数形式 )
+scoreboards	6	ˈskɔ:bɔ:dz	n. 记分板( scoreboard的复数形式 )
 scorebook	10	'skɒ:buk	n. 得分记录簿
 scorecard	7	'skɒ:kɑ:d	n. 记分卡
-scorecards	10	ˈskɔ:ˌkɑ:dz	n. 记分卡( scorecard的复数形式 )
-scored	10	skɔ:d	a. 折叠的；刮伤的
+scorecards	7	ˈskɔ:ˌkɑ:dz	n. 记分卡( scorecard的复数形式 )	n. 记分卡
+scored	2	skɔ:d	a. 折叠的；刮伤的
 scorekeeper	9	'skɒ:.ki:pә	n. 记分员
 scoreless	7	'skɒ:lis	a. 没得分的
 scoreline	8	'skɔ:lain	n. (报刊上报道体育比赛结果的)分数栏
 scorepad	10	'skɔ:pæd	n. [体]记分簿
 scorer	5	'skɒ:rә	n. 记录员, 刻痕者
-scorers	10	ˈskɔ:rəz	n. （体育比赛时的）记分员( scorer的复数形式 ); 得分或进球的运动员
-scores	8	skɔ:z	n. 大量, 众多; 二十( score的名词复数 ); （游戏或比赛中的）得分; 大量; 百分数
+scorers	5	ˈskɔ:rəz	n. （体育比赛时的）记分员( scorer的复数形式 ); 得分或进球的运动员
+scores	2	skɔ:z	n. 大量, 众多; 二十( score的名词复数 ); （游戏或比赛中的）得分; 大量; 百分数
 scoresheet	9	'skɔ:ʃi:t	n. [体]记分单
 scoretemia	10	,skɔ:rә'ti:miә	粪中毒
 scoria	10	'skɒ:riә	n. 铁渣, 矿渣, 火山渣
@@ -3135,29 +3135,29 @@ scoriae	10	s'kɔ:rɪi:	n. 火山的岩烬(scoria的复数)
 scorifier	10	s'kɔ:rɪfaɪə	渣化皿, 试金坩埚
 scoriform	10	'skɔ:rifɔ:m	a. 熔渣状的,像火山渣的
 scorify	10	'skɒ:rifai	vt. 使变成矿渣, 铅析
-scoring	4	'skɔ:riŋ	[化] 擦伤; 划伤
+scoring	2	'skɔ:riŋ	[化] 擦伤; 划伤
 scorn	6	skɒ:n	n. 轻蔑, 藐视, 嘲笑, 被嘲弄的人	vt. 轻蔑, 不屑做
-scorned	8	skɔ:nd	v. 轻视, 蔑视( scorn的过去式和过去分词 ); 不屑做; 不屑于（接受或做）, 轻蔑地拒绝
+scorned	6	skɔ:nd	v. 轻视, 蔑视( scorn的过去式和过去分词 ); 不屑做; 不屑于（接受或做）, 轻蔑地拒绝
 scorner	10	'skɔ:nә	n. 轻蔑者；藐视者；嘲笑者
 scornful	7	'skɒ:nful	a. 轻蔑的
 scornfully	7	'skɔ:nfəlɪ	adv. 鄙视地, 轻蔑地
 scornfulness	10	ˊskɒːnfulnis	n. 轻蔑;侮辱
-scorning	10	skɔ:nɪŋ	v. 轻视, 蔑视( scorn的现在分词 ); 不屑做; 不屑于（接受或做）, 轻蔑地拒绝
-scorns	10	skɔ:nz	v. 轻视, 蔑视( scorn的第三人称单数 ); 不屑做; 不屑于（接受或做）, 轻蔑地拒绝
+scorning	6	skɔ:nɪŋ	v. 轻视, 蔑视( scorn的现在分词 ); 不屑做; 不屑于（接受或做）, 轻蔑地拒绝
+scorns	6	skɔ:nz	v. 轻视, 蔑视( scorn的第三人称单数 ); 不屑做; 不屑于（接受或做）, 轻蔑地拒绝
 scorpaenid	10	skɔ:'pi:nid	n. 鲉科鱼
 scorpaenoid	10	skɔ:'pi:nɔid	n. 鲉科鱼
 scorpio	7	'skɔ:piәu	[医] 蝎属
 scorpioid	10	'skɔ:piɔid	蝎科的
 scorpion	6	'skɒ:piәn	n. 蝎子, 心黑的人, 蝎尾鞭	[医] 蝎
-scorpions	10	s'kɔ:pɪənz	n. 蝎子( scorpion的复数形式 )
+scorpions	6	s'kɔ:pɪənz	n. 蝎子( scorpion的复数形式 )	n. 蝎子, 心黑的人, 蝎尾鞭	[医] 蝎
 scorsese	9		斯科塞斯（人名）
 scorteal	10	'skɔ:tiәl	厚皮(生)的
 scot	4	skɒt	n. 摊派的款项, 税赋	[化] 涂载体空心柱
 scot-free	10	'skɔtfri:	a. 不受处罚的, 无伤的, 平安的	[法] 免于受罪的, 未受损害的, 免税的
 scotch	5	skɔtʃ	n. 苏格兰人, 苏格兰语, 刻痕	a. 苏格兰人的, 苏格兰语的	vt. 刻痕于, 伤害, 镇压, 妨碍
-scotched	10	skɔtʃt	v. 阻止( scotch的过去式和过去分词 ); 制止（车轮）转动; 弄伤; 镇压
-scotches	10	skɔtʃiz	n. 伤口, 刻痕( scotch的名词复数 ); 阻止车轮滑动的木块	v. 阻止( scotch的第三人称单数 ); 制止（车轮）转动; 弄伤; 镇压
-scotching	10	'skɔtʃiŋ	琢石, 擦伤
+scotched	5	skɔtʃt	v. 阻止( scotch的过去式和过去分词 ); 制止（车轮）转动; 弄伤; 镇压
+scotches	5	skɔtʃiz	n. 伤口, 刻痕( scotch的名词复数 ); 阻止车轮滑动的木块	v. 阻止( scotch的第三人称单数 ); 制止（车轮）转动; 弄伤; 镇压
+scotching	5	'skɔtʃiŋ	琢石, 擦伤
 scoter	10	'skәutә	n. 黑海番鸭
 scotia	7	'skәuʃә	n. 凹形边饰
 scotiolite	10	'skɔtiә,lait	暗硅镁铁石
@@ -3172,9 +3172,9 @@ scotophor	10	'skɔtәfɔ:	[材]暗光磷光体, 暗迹粉
 scotopia	10	skәu'tәupiә	n. 暗视力	[医] 暗适应, 暗视
 scotopsin	10	skɔ'tәupsin	暗视蛋白
 scotospore	10	'skɔtәspɔ:	暗色孢子
-scots	5	skɔts	a. 苏格兰的, 苏格兰式的
+scots	4	skɔts	a. 苏格兰的, 苏格兰式的
 scotsman	5	'skɔtsmәn	n. 苏格兰人
-scotsmen	9	'skɔtsmən	n. 苏格兰人
+scotsmen	5	'skɔtsmən	n. 苏格兰人
 scott	3	skɔt	n. 斯科特（男子名）
 scottice	10	'skɔtisi	adv. 以苏格兰英语
 scotticism	10	'skɔtisizəm	n. 苏格兰语风, 苏格兰方言
@@ -3186,18 +3186,18 @@ scoulerite	10	'skaulә,rait	杆沸石
 scoundrel	7	'skaundrәl	n. 恶棍	a. 卑鄙的
 scoundrelism	10	'skajndrəlizəm	n. 卑鄙, 无赖	a. 无赖的
 scoundrelly	10	'skajndrəli	adv. 恶棍地, 流氓地
-scoundrels	10	ˈskaʊndrəlz	n. 恶棍, 坏蛋( scoundrel的复数形式 ); 鼠辈
+scoundrels	7	ˈskaʊndrəlz	n. 恶棍, 坏蛋( scoundrel的复数形式 ); 鼠辈
 scour	5	'skauә	vt. 擦亮, 洗涤, 清洗, 冲刷成, 急速穿过	vi. 擦, 洗, 冲刷, 腹泻, 急速穿行	n. 擦, 洗, 腹泻, 洗涤剂
 scourage	10	'skauәrәdʒi	洗余水, 洗剩液
-scoured	9	ˈskauəd	v. 走遍（某地）搜寻（人或物）( scour的过去式和过去分词 ); （用力）刷; 擦净; 擦亮
+scoured	5	ˈskauəd	v. 走遍（某地）搜寻（人或物）( scour的过去式和过去分词 ); （用力）刷; 擦净; 擦亮
 scourer	9	'skauәrә	n. 锅刷
-scourers	10	'skauərə	n. 擦洗者, 洗刷器；泻药；打光机
+scourers	9	'skauərə	n. 擦洗者, 洗刷器；泻药；打光机
 scourge	6	skә:dʒ	n. 鞭, 苦难根源, 灾祸	vt. 鞭打, 痛斥, 蹂躏
-scourged	10	skɜ:dʒd	v. 鞭打( scourge的过去式和过去分词 ); 惩罚, 压迫
-scourges	10	skɜ:dʒz	n. 带来灾难的人或东西, 祸害( scourge的名词复数 ); 鞭子	v. 鞭打( scourge的第三人称单数 ); 惩罚, 压迫
-scourging	10	skɜ:dʒɪŋ	v. 鞭打( scourge的现在分词 ); 惩罚, 压迫
-scouring	8	'skauriŋ	[医] 家畜腹泻
-scourings	10	'skauriŋs	n. 擦洗下的污垢, 社会渣滓
+scourged	6	skɜ:dʒd	v. 鞭打( scourge的过去式和过去分词 ); 惩罚, 压迫
+scourges	6	skɜ:dʒz	n. 带来灾难的人或东西, 祸害( scourge的名词复数 ); 鞭子	v. 鞭打( scourge的第三人称单数 ); 惩罚, 压迫
+scourging	6	skɜ:dʒɪŋ	v. 鞭打( scourge的现在分词 ); 惩罚, 压迫
+scouring	5	'skauriŋ	[医] 家畜腹泻
+scourings	5	'skauriŋs	n. 擦洗下的污垢, 社会渣滓
 scourway	10	'skajә,wei	n. 冲刷水道(尤指冰川侵蚀的河道)
 scouse	8	skaus	n. （海员常吃的）炖杂烩（肉和蔬菜和饼干等混成的炖菜）
 scouser	9	'skajsә(r)	n. [亦作s-]<英俚>利物浦人
@@ -3209,37 +3209,37 @@ scout car	4		巡逻车
 scout for	4		侦察,守望
 scout out	4		侦察
 scoutcraft	10	'skajtkrɑ:ft; -kræft	n. 侦察活动, 童子军活动
-scouted	10	skautid	v. 寻找, 侦察( scout的过去式和过去分词 ); 物色（优秀运动员、演员、音乐家等）
+scouted	4	skautid	v. 寻找, 侦察( scout的过去式和过去分词 ); 物色（优秀运动员、演员、音乐家等）
 scouter	10	'skautә	n. 侦察者, 男童子军
 scouth	10	sku:θ	n. 机会；余地[亦作 skouth]; 丰富, 充裕
 scouther	10	'sku:ðә	小阵雨
-scouting	7	'skautiŋ	n. 侦察活动, 童子军活动	[经] 初步勘探
+scouting	4	'skautiŋ	n. 侦察活动, 童子军活动	[经] 初步勘探
 scoutmaster	8	'skaut.mɑ:stә	n. 侦察队长, 童子军团长
-scouts	10	skauts	n. 侦察员[机, 舰]( scout的名词复数 ); 童子军; 搜索; 童子军成员	v. 寻找, 侦察( scout的第三人称单数 ); 物色（优秀运动员、演员、音乐家等）
+scouts	4	skauts	n. 侦察员[机, 舰]( scout的名词复数 ); 童子军; 搜索; 童子军成员	v. 寻找, 侦察( scout的第三人称单数 ); 物色（优秀运动员、演员、音乐家等）
 scove	10	skәuv	泥封
 scovens	10	'skәuvәns	装煤叉
 scovillite	10	'skәuvilait	磷铈钇矿
 scow	9	skau	n. 平底驳船
 scowcroft	9		n. (Scowcroft)人名；(英)斯考克罗夫特
 scowl	6	skaul	n. 愁容, 阴沉脸色	vi. 皱眉, 绷着脸	vt. 怒视
-scowled	10	skauld	v. 怒视, 生气地皱眉( scowl的过去式和过去分词 )
-scowling	9	skaulɪŋ	v. 怒视, 生气地皱眉( scowl的现在分词 )
-scowls	10	skaulz	n. 不悦之色, 怒容( scowl的名词复数 )	v. 怒视, 生气地皱眉( scowl的第三人称单数 )
+scowled	6	skauld	v. 怒视, 生气地皱眉( scowl的过去式和过去分词 )
+scowling	6	skaulɪŋ	v. 怒视, 生气地皱眉( scowl的现在分词 )
+scowls	6	skaulz	n. 不悦之色, 怒容( scowl的名词复数 )	v. 怒视, 生气地皱眉( scowl的第三人称单数 )
 scowly	10	'skajli	a. 闷闷不乐的,愁眉不展的
 scr	9		[计] 系统更改请求
 scrabble	6	'skræbl	vi. 扒寻, 摸索, 挣扎	vt. 扒成, 急急搜索	n. 扒, 抓, 摸索, 挣扎
-scrabbled	10	ˈskræbəld	v. 乱摸( scrabble的过去式和过去分词 ); 扒寻
-scrabbles	10	ˈskræbəlz	v. 乱摸( scrabble的第三人称单数 ); 扒寻
-scrabbling	8	ˈskræbəlɪŋ	v. 乱摸( scrabble的现在分词 ); 扒寻
+scrabbled	6	ˈskræbəld	v. 乱摸( scrabble的过去式和过去分词 ); 扒寻
+scrabbles	6	ˈskræbəlz	v. 乱摸( scrabble的第三人称单数 ); 扒寻
+scrabbling	6	ˈskræbəlɪŋ	v. 乱摸( scrabble的现在分词 ); 扒寻
 scrabbly	10	'skræbli	次要的, 不重要的, 没价值的, 不足取的
 scrag	9	skræg	n. 骨瘦如柴的人, 生长受阻的植物, 颈肉	vt. 绞死, 缠住...的颈项
-scragged	10	skræɡd	v. 绞死, 扭住…脖子( scrag的过去式和过去分词 )
+scragged	9	skræɡd	v. 绞死, 扭住…脖子( scrag的过去式和过去分词 )
 scraggier	10	ˈskrægi:ə	a. <贬>（人或动物）骨瘦如柴的, 面黄肌瘦的( scraggy的比较级 )
-scragging	10	sk'ræɡɪŋ	v. 绞死, 扭住…脖子( scrag的现在分词 )
+scragging	9	sk'ræɡɪŋ	v. 绞死, 扭住…脖子( scrag的现在分词 )
 scraggling	10	'skræ^liŋ	分配不均匀的, 轮廓不规则的
 scraggly	8	'skrægli	a. 蓬乱的, 锯齿状的, 凸凹不平的
 scraggy	9	'skrægi	a. 骨瘦如柴的, 瘦弱的, 凸凹不平的
-scrags	10	skræɡz	v. 绞死, 扭住…脖子( scrag的第三人称单数 )
+scrags	9	skræɡz	v. 绞死, 扭住…脖子( scrag的第三人称单数 )
 scram	9	skræm	n. 紧急刹车	vi. 快速离去
 scramasax	10	'skræmә,sæks	n. (早期撒克逊人、法兰克人用作武器或猎刀的)大刀
 scramb	10	skræm	vt.<英方>用指甲(或爪子)抓
@@ -3250,15 +3250,15 @@ scramble for	4		争夺, 勉强拼凑
 scramble into	4		匆匆钻进,赶忙穿上…
 scramble through	4		勉强设法通过…
 scramble up	4		攀上,爬上,扒拢
-scrambled	7		n. 密码形式；扰频
+scrambled	4		n. 密码形式；扰频
 scrambler	8	'skræmblә	n. 扰频器, 爬行者	[计] 密码器
-scramblers	10	ˈskræmbləz	n. 爬行者, 扰频器( scrambler的复数形式 )
-scrambles	10	ˈskræmblz	n. 抢夺( scramble的名词复数 )	v. 快速爬行( scramble的第三人称单数 ); 攀登; 争夺; （军事飞机）紧急起飞
-scrambling	7		n. 混乱；不规则性；攀登；加扰
+scramblers	8	ˈskræmbləz	n. 爬行者, 扰频器( scrambler的复数形式 )
+scrambles	4	ˈskræmblz	n. 抢夺( scramble的名词复数 )	v. 快速爬行( scramble的第三人称单数 ); 攀登; 争夺; （军事飞机）紧急起飞
+scrambling	4		n. 混乱；不规则性；攀登；加扰
 scramjet	9	'skræmdʒet	n. 超音速燃烧冲压喷气发动机
-scrammed	10	skræmd	v. <非正>迅速走开, 跑开( scram的过去式和过去分词 )
-scramming	10	skræmɪŋ	v. <非正>迅速走开, 跑开( scram的现在分词 )
-scrams	10	skræmz	v. <非正>迅速走开, 跑开( scram的第三人称单数 )
+scrammed	9	skræmd	v. <非正>迅速走开, 跑开( scram的过去式和过去分词 )
+scramming	9	skræmɪŋ	v. <非正>迅速走开, 跑开( scram的现在分词 )
+scrams	9	skræmz	v. <非正>迅速走开, 跑开( scram的第三人称单数 )
 scran	10	skræn	n. 食物
 scrannel	10	'skrænl	a. 刺耳的, 难听的
 scranton	10	'skræntәn	n. 斯克兰顿（美国宾夕法尼亚州东北部城市）
@@ -3270,7 +3270,7 @@ scrap paper	4	skræp ˈpeipə	n. 便条纸
 scrap-heap	10	'skræphi:p	废料堆
 scrapbasket	10	'skræp,bɑ:skit; -,bæs-	n. 废纸篓
 scrapbook	6	'skræpbuk	n. 剪贴簿
-scrapbooks	10	ˈskræpˌbʊks	n. （粘贴相片、剪报等的）剪贴簿( scrapbook的复数形式 )
+scrapbooks	6	ˈskræpˌbʊks	n. （粘贴相片、剪报等的）剪贴簿( scrapbook的复数形式 )
 scrape	4	skreip	n. 刮, 擦, 挖, 擦痕, 刮擦声, 困境	vi. 刮掉, 擦掉, 刮出刺耳声	vt. 刮, 擦, 擦伤, 挖成, 积蓄
 scrape a bow	4		打躬作揖
 scrape a leg	4		行礼姿势笨拙别扭
@@ -3285,17 +3285,17 @@ scrape out	4		挖成
 scrape through	4		勉强通过
 scrape together	4		积蓄,凑集,勉强凑足
 scrape up	4		积攒, 拼凑到
-scraped	8	skreipt	v. 刮掉(scrape的过去式和过去分词); 擦伤
+scraped	4	skreipt	v. 刮掉(scrape的过去式和过去分词); 擦伤
 scraper	7	'skreipә	n. 刮刀, 刮的人, 守财奴	[化] 刮料机; 刮料装置; 滤饼刮刀
-scrapes	10	skreips	n. 擦痕( scrape的名词复数 ); 困境	v. 刮( scrape的第三人称单数 ); 艰难取得; 挖洞; 把头发拢在后面
+scrapes	4	skreips	n. 擦痕( scrape的名词复数 ); 困境	v. 刮( scrape的第三人称单数 ); 艰难取得; 挖洞; 把头发拢在后面
 scrapground	10	'skræp^rajnd	n. 废品堆放场
 scrapheap	9	'skræphi:p	n. 废料堆, 废物堆
 scrapie	8	'skræpi	[医] [羊]瘙痒病
-scraping	7	'skreipiŋ	n. 擦去, 抹去, 削去, 刮擦声, 碎屑	a. 刮擦的, 吝啬的
+scraping	4	'skreipiŋ	n. 擦去, 抹去, 削去, 刮擦声, 碎屑	a. 刮擦的, 吝啬的
 scrapnel	10	'skræpnәl	n. (用废碎金属制成的土炸弹爆炸后散发的)炸弹破片
-scrapped	9		a. 报废的；已经销毁的
+scrapped	4		a. 报废的；已经销毁的
 scrapper	9	'skræpә	n. 好打架的人, 拳击手
-scrapping	8	skræpɪŋ	刮, 切除坯体余泥
+scrapping	4	skræpɪŋ	刮, 切除坯体余泥
 scrapple	9	'skræpl	n. 玉米肉饼
 scrappy	7	'skræpi	a. 杂凑的, 不连贯的, 爱打架的, 坚决的
 scrapyard	9	ˈskræpjɑ:d	n. 废品堆放场
@@ -3320,18 +3320,18 @@ scratchboard	9	'skrætʃbɔ:d	n. <美> = scraperboard
 scratchbrush	10	sk'rætʃbrʌʃ	钢丝刷
 scratchbuild	10	'skrætʃbild	vt.从头开始制造,用非预制件制造(模型)
 scratchcat	10	ˊskrætʃkæt	n. 怀恶意的小孩
-scratched	8	skrætʃt	[体]弃权
+scratched	4	skrætʃt	[体]弃权
 scratcher	9	'skrætʃә	n. 抓扒者, 抓扒工具
-scratches	10	skrætʃiz	n. 搔痒( scratch的名词复数 ); 抓痕; 刮擦声
-scratching	6		v. 擦伤；划伤；刮痕（scratch的ing形式）
+scratches	4	skrætʃiz	n. 搔痒( scratch的名词复数 ); 抓痕; 刮擦声
+scratching	4		v. 擦伤；划伤；刮痕（scratch的ing形式）
 scratchpad	10	'skrætʃpæd	便签簿,中间结果暂存器
 scratchwork	10	'skrætʃwə:k	n. [建筑学]刮涂; 涂画装饰
 scratchy	7	'skrætʃi	a. 潦草的, 刺痛的, 发痒的, 凑合的, 发擦刮声的, 乖戾的
 scrawl	6	skrɒ:l	vt. 潦草地写	vi. 乱写	n. 潦草的笔迹
-scrawled	8	skrɔ:ld	v. 乱涂, 潦草地写( scrawl的过去式和过去分词 )
-scrawling	10	skrɔ:lɪŋ	v. 乱涂, 潦草地写( scrawl的现在分词 )
-scrawls	10	skrɔ:lz	n. 潦草的笔迹( scrawl的名词复数 )	v. 乱涂, 潦草地写( scrawl的第三人称单数 )
-scrawnier	10	ˈskrɔ:ni:ə	a. 瘦的, 皮包骨的( scrawny的比较级 )
+scrawled	6	skrɔ:ld	v. 乱涂, 潦草地写( scrawl的过去式和过去分词 )
+scrawling	6	skrɔ:lɪŋ	v. 乱涂, 潦草地写( scrawl的现在分词 )
+scrawls	6	skrɔ:lz	n. 潦草的笔迹( scrawl的名词复数 )	v. 乱涂, 潦草地写( scrawl的第三人称单数 )
+scrawnier	7	ˈskrɔ:ni:ə	a. 瘦的, 皮包骨的( scrawny的比较级 )
 scrawny	7	'skrɒ:ni	a. 瘦的, 骨瘦如柴的
 scray	10	skrei	n. <英>[鸟]普通燕鸥
 screak	10	skri:k	vi. 嘎嘎作响	n. 刺耳声音
@@ -3342,17 +3342,17 @@ scream	3	skri:m	n. 尖叫声	vi. 尖叫, 大笑, 尖啸, 令人震惊	vt. 尖叫
 scream for	3		强烈要求
 scream out	3		大叫
 scream with laughter	3		尖声大笑
-screamed	10	sk'ri:md	v. （因伤痛、害怕、激动等）尖叫 ~发出尖叫声( scream的过去式和过去分词 ); （向某人或为某事）高声喊; 发出大而尖
+screamed	3	sk'ri:md	v. （因伤痛、害怕、激动等）尖叫 ~发出尖叫声( scream的过去式和过去分词 ); （向某人或为某事）高声喊; 发出大而尖
 screamer	8	'skri:mә	n. 尖声叫喊的人；令人惊叹的事；惊叹符号；耸人听闻的标题
-screaming	6	'skri:miŋ	a. 发出尖叫声的, 极滑稽的, 惊人的
+screaming	3	'skri:miŋ	a. 发出尖叫声的, 极滑稽的, 惊人的
 screamingly	9	'skri:miŋli	adv. 尖叫地, 令人惊愕地
-screams	10	skri:mz	v. （因伤痛、害怕、激动等）尖叫 ~发出尖叫声( scream的第三人称单数 ); （向某人或为某事）高声喊; 发出大而尖的声
+screams	3	skri:mz	v. （因伤痛、害怕、激动等）尖叫 ~发出尖叫声( scream的第三人称单数 ); （向某人或为某事）高声喊; 发出大而尖的声
 screamy	10	sk'ri:mɪ	尖亮的（声音）, 尖声怪气的
 scree	7	skri:	n. 山麓碎石, 岩屑堆
 screech	6	skri:tʃ	n. 尖声喊叫, 尖叫声, 煞车声	vt. 尖声讲	vi. 发出尖声
-screeched	10	skri:tʃt	v. 发出尖叫声( screech的过去式和过去分词 ); 发出粗而刺耳的声音; 高叫
-screeches	10	skri:tʃiz	n. 尖锐的声音( screech的名词复数 )	v. 发出尖叫声( screech的第三人称单数 ); 发出粗而刺耳的声音; 高叫
-screeching	7	sk'ri:tʃɪŋ	v. 发出尖叫声( screech的现在分词 ); 发出粗而刺耳的声音; 高叫
+screeched	6	skri:tʃt	v. 发出尖叫声( screech的过去式和过去分词 ); 发出粗而刺耳的声音; 高叫
+screeches	6	skri:tʃiz	n. 尖锐的声音( screech的名词复数 )	v. 发出尖叫声( screech的第三人称单数 ); 发出粗而刺耳的声音; 高叫
+screeching	6	sk'ri:tʃɪŋ	v. 发出尖叫声( screech的现在分词 ); 发出粗而刺耳的声音; 高叫
 screechy	9	sk'ri:tʃɪ	a. 声音尖锐的, 喜欢尖声喊叫的
 screed	8	skri:d	n. 冗长的文章, (瓦工用的)抹灰靠尺	[法] 事故陈述书, 呈文, 冗长文章
 screen	2	skri:n	n. 幕, 银幕, 屏风, 掩蔽物, 屏蔽, 筛子	vt. 掩蔽, 放映, 拍摄, 掩护, 筛, 甄别	vi. 拍电影	[计] 筛选; 屏幕
@@ -3369,15 +3369,15 @@ screen shot	2	skri:n ʃɔt	遮蔽射门
 screen-based	10	skri:n beɪst	adj. 基于屏幕的
 screen-test	10	'skri:ntest	vt. 让…试镜头	vi. 试镜头
 screenager	10	sk'ri:neɪdʒər	屏幕青少年，社会不适者
-screened	7		a. 筛过的, 屏蔽的
+screened	2		a. 筛过的, 屏蔽的
 screener	7	'skri:nә	筛
 screenerator	10	'skri:nәreitә	筛砂松砂机
-screening	4	'skri:niŋ	[医] 筛选, 筛分(如普查癌、结核等病), 萤光屏检查
+screening	2	'skri:niŋ	[医] 筛选, 筛分(如普查癌、结核等病), 萤光屏检查
 screenland	10	'skri:nlænd	n. 电影界
 screenload	10	ˊskriːnloud	全屏承载
 screeno	10	'skri:nәj	n. [亦作S-]电影院宾戈( 原来在电影院玩的一种宾戈)
 screenplay	5	'skri:nplei	n. 电影剧本
-screenplays	10	ˈskri:nˌpleɪz	n. 电影剧本( screenplay的复数形式 )
+screenplays	5	ˈskri:nˌpleɪz	n. 电影剧本( screenplay的复数形式 )
 screenprint	10	'skri:nprint	vt. 【印刷】加网印刷
 screenprinter	10	'skri:nprint	vt. 【印刷】加网印刷
 screensaver	9	skrɪn'seɪvə	n. 屏幕保护（程序）
@@ -3388,9 +3388,9 @@ screenwash	10	'skri:nwɔʃ, -wɔ:ʃ	n. <英>挡风玻璃自动清洗器所作的
 screenwasher	10	'skri:n,wɔʃә(r), -,wɔ:-	n. <英>挡风玻璃自动清洗器
 screenwiper	10	'skri:n,waipә(r)	n. <英>(汽车挡风玻璃的)雨刷,风挡刷,刮水器
 screenwriter	6	'skri:nraitә	n. 电影剧本作家, 编剧家
-screenwriters	10	ˈskri:nˌraitəz	n. 电影剧本作家, 编剧家( screenwriter的复数形式 )
+screenwriters	6	ˈskri:nˌraitəz	n. 电影剧本作家, 编剧家( screenwriter的复数形式 )
 screenwriting	9	'skri:n,raitiŋ	n. & adj.电影剧本创作(的)
-screes	10	skri:z	n. （常用复数）小石子, 岩屑堆( scree的复数形式 )
+screes	7	skri:z	n. （常用复数）小石子, 岩屑堆( scree的复数形式 )
 screeve	10	'skri:v	vi. 做马路画家	n. 书信(尤指乞求信)
 screever	10	'skri:vә	n. 马路画家, 告地状者
 screw	4	skru:	n. 螺旋, 螺杆, 螺钉, 螺旋桨, 吝啬鬼	vt. 调节, 扭紧, 旋, 拧, 加强, 压榨, 勒索	vi. 转动, 旋, 拧
@@ -3419,12 +3419,12 @@ screw-up	10	ˈskru:ˌʌp	n. 一团糟, 乱七八糟
 screwball	8	'skru:bɒ:l	n. 怪人, 疯子, 内曲线球	a. 怪僻的, 精神有点怪的
 screwbean	10	'skru:bi:n	n. 【植物】螺丝豆树(Prosopis pubescens)；螺丝豆(用作饲料)[亦称作 tornillo]
 screwdriver	6	'skru:draivә	n. 螺丝起子	[机] 活动扳手
-screwdrivers	10	ˈskru:ˌdraɪvəz	n. 螺丝刀( screwdriver的复数形式 ); 螺丝起子; 改锥; 伏特加橙汁鸡尾酒
-screwed	10	skru:d	a. 以螺丝拧紧的, 螺丝状的, 喝醉了的
-screwed up	10		a. 困惑的；担忧的；神经质的
+screwdrivers	6	ˈskru:ˌdraɪvəz	n. 螺丝刀( screwdriver的复数形式 ); 螺丝起子; 改锥; 伏特加橙汁鸡尾酒
+screwed	4	skru:d	a. 以螺丝拧紧的, 螺丝状的, 喝醉了的
+screwed up	4		a. 困惑的；担忧的；神经质的
 screwer	10	skru':ər	螺纹刀, 开（手）表起子
 screwhead	10	'skru:hed	n. 螺丝头,螺钉头
-screwing	9		n. 螺丝接合；车削螺纹
+screwing	4		n. 螺丝接合；车削螺纹
 screwloose	10	'skru:lu:s	a. & n.古怪的(人)
 screwman	10	'skru:mæn	n. <美>[史](将打包的棉花装船的)棉花装船工
 screwup	10	'skruːʌp	n. 弄糟事情的人
@@ -3432,13 +3432,13 @@ screwworm	9	'skru:wә:m	n. 旋丽蝇幼虫
 screwy	8	'skru:i	a. 螺旋形的, 扭曲的, 乖诞的, 疯颠的, 讨价精明苛刻的
 scribal	9	'skraibәl	a. 抄写员的, 抄写的
 scribble	5	'skribl	n. 潦草的写法, 潦草写成的东西, 拙劣的作品	v. 潦草地书写, 乱写, 滥写
-scribbled	8	ˈskrɪbəld	v. 潦草的书写( scribble的过去式和过去分词 ); 乱画; 草草地写; 匆匆记下
+scribbled	5	ˈskrɪbəld	v. 潦草的书写( scribble的过去式和过去分词 ); 乱画; 草草地写; 匆匆记下
 scribbler	8	'skriblә	n. 潦草书写的人, 三流作家, 小文人
-scribbles	10	ˈskrɪbəlz	n. 潦草的书写( scribble的名词复数 ); 乱画; 草草地写; 匆匆记下	v. 潦草的书写( scribble的第三人称单数 ); 乱画; 草草地写; 匆匆记下
-scribbling	8	'skribliŋ	乱涂[写], [pl.]胡[乱]写的文章[作品]
+scribbles	5	ˈskrɪbəlz	n. 潦草的书写( scribble的名词复数 ); 乱画; 草草地写; 匆匆记下	v. 潦草的书写( scribble的第三人称单数 ); 乱画; 草草地写; 匆匆记下
+scribbling	5	'skribliŋ	乱涂[写], [pl.]胡[乱]写的文章[作品]
 scribe	6	skraib	n. 文书, 抄写员, 划线器	vi. 担任抄写员	vt. 用划线器划
 scriber	10	'skraibә	n. 画线器, 抄写员	[机] 划线针
-scribes	10	skraibz	n. （印刷术发明之前的）抄写员, 抄书吏( scribe的名词复数 )
+scribes	6	skraibz	n. （印刷术发明之前的）抄写员, 抄书吏( scribe的名词复数 )
 scried	10	skraɪ	vi. 用水晶球占卜
 scries	10	skraɪ	vi. 用水晶球占卜
 scrieve	10	skri:v	vi.<苏格兰>迅速移动, 快速滑动
@@ -3446,14 +3446,14 @@ scrieves	10	skri:v	vi. [苏格兰英语]迅速移动(或滑动)：
 scrim	8	skrim	n. 平纹棉麻织物
 scrimer	10	skrɪm	n. (常用作窗帘的)薄棉布, 薄亚麻布, 窗帘布；【戏剧】背景幕布, 透明幕
 scrimmage	7	'skrimidʒ	n. 混战, 并列争球
-scrimmaged	10	ˈskrimidʒd	v. 混战, 并列争球( scrimmage的过去式和过去分词 )
+scrimmaged	7	ˈskrimidʒd	v. 混战, 并列争球( scrimmage的过去式和过去分词 )
 scrimmager	10	sk'rɪmɪdʒɜ:	参加混战者
-scrimmages	10	ˈskrimidʒz	n. 混战, 并列争球( scrimmage的名词复数 )	v. 混战, 并列争球( scrimmage的第三人称单数 )
-scrimmaging	10	ˈskrimidʒɪŋ	v. 混战, 并列争球( scrimmage的现在分词 )
+scrimmages	7	ˈskrimidʒz	n. 混战, 并列争球( scrimmage的名词复数 )	v. 混战, 并列争球( scrimmage的第三人称单数 )
+scrimmaging	7	ˈskrimidʒɪŋ	v. 混战, 并列争球( scrimmage的现在分词 )
 scrimp	8	skrimp	vt. 过度缩减	vi. 力求节省	a. 不足的, 吝啬的
-scrimped	10	skrɪmpt	v. （较平时）节省着过日子( scrimp的过去式和过去分词 ); 一点一滴地省钱; 吝啬; 克扣
-scrimping	10	skrɪmpɪŋ	v. （较平时）节省着过日子( scrimp的现在分词 ); 一点一滴地省钱; 吝啬; 克扣
-scrimps	10	skrɪmps	v. （较平时）节省着过日子( scrimp的第三人称单数 ); 一点一滴地省钱; 吝啬; 克扣
+scrimped	8	skrɪmpt	v. （较平时）节省着过日子( scrimp的过去式和过去分词 ); 一点一滴地省钱; 吝啬; 克扣
+scrimping	8	skrɪmpɪŋ	v. （较平时）节省着过日子( scrimp的现在分词 ); 一点一滴地省钱; 吝啬; 克扣
+scrimps	8	skrɪmps	v. （较平时）节省着过日子( scrimp的第三人称单数 ); 一点一滴地省钱; 吝啬; 克扣
 scrimpy	10	'skrimpi	a. 不足的, 缩减的
 scrimshander	10	'skrim,ʃændә(r)	n. 贝雕者
 scrimshank	10	'skrimʃæŋk	vi. 逃避任务
@@ -3466,10 +3466,10 @@ scrinium	10	'skriniәm	n. (古罗马)装卷轴用的圆筒
 scrip	8	skrip	n. 便条, 纸条, 纸片	[经] 股票临时收据, 临时凭单, 代价券
 scripsit	10	'skripsit	<拉>(这)由他(或她)所著(一般置于手稿上作者姓名之后)[字面意义：he (or she) wrote (it)]
 script	3	skript	n. 手迹, 手稿, 正本, 手写体	vt. 改编为演出本	[计] 手写体, 小型程序
-scripted	7	ˈskrɪptɪd	v. 为电影（或戏剧等）写剧本( script的过去式和过去分词 )
+scripted	3	ˈskrɪptɪd	v. 为电影（或戏剧等）写剧本( script的过去式和过去分词 )
 scripter	10	'skriptә	n. 编剧
 scriptgirl	10	skrɪptd'ʒɜ:l	女场记员
-scripting	9		n. 脚本语言；脚本撰写；脚本处理
+scripting	3		n. 脚本语言；脚本撰写；脚本处理
 scripton	10	'skriptɔn	转录子
 scriptoria	@scriptorium
 scriptorium	9	skrip'tɒ:riәm	n. 缮写室
@@ -3479,7 +3479,7 @@ scripturally	9	sk'rɪptʃərəlɪ	adv. 根据圣经地
 scripture	5	'skriptʃә	n. 圣经, 圣经的一节, 圣经的一句, 铭文
 scriptus	10	'skriptәs	文字状的
 scriptwriter	8	'skript.raitә	n. 编剧
-scriptwriters	10	ˈskrɪptˌraɪtəz	n. 电影剧本作者( scriptwriter的复数形式 )
+scriptwriters	8	ˈskrɪptˌraɪtəz	n. 电影剧本作者( scriptwriter的复数形式 )
 scrivello	10	skri'velәj	n. 小象牙
 scrivener	9	'skrivnә	n. 代书人, 公证人, 代笔人	[法] 代笔人, 代书人, 公证人
 scrobe	10	skrәub	窝
@@ -3497,7 +3497,7 @@ scrollbar	10	ˊskroulbaː	滚动条
 scrolled	7	skrәuld	a. 具有涡卷装饰的；弯曲的
 scrollhead	10	'skrәjlhed	n. [船]船头涡卷装饰
 scrolling	8	'skrәuliŋ	n. 卷动
-scrolls	10	skrəʊlz	n. （常用于录写正式文件的）纸卷( scroll的名词复数 ); 卷轴; 涡卷形（装饰）; 卷形花纹	v. （电脑屏幕上）从上到下移动（资料等）
+scrolls	5	skrəʊlz	n. （常用于录写正式文件的）纸卷( scroll的名词复数 ); 卷轴; 涡卷形（装饰）; 卷形花纹	v. （电脑屏幕上）从上到下移动（资料等）
 scrollwork	9	'skrәulwә:k	n. 漩涡形装饰, 用线锯锯成的装饰
 scrooch	10	skru:tʃ	v. <口>(使)蹲伏,(使)蜷缩
 scrooge	8	'skru:dʒ	vt. 推；挤
@@ -3508,12 +3508,12 @@ scrotal	9	'skrәutl	a. 阴囊的	[医] 阴囊的
 scrotiform	10	'skrәutifɔ:m	囊状的
 scrottye	10	'skrɔtai	藻纹梅衣
 scrotum	8	'skrәutәm	n. 阴囊	[医] 阴囊
-scrotums	10	ˈskrəutəmz	n. 阴囊( scrotum的复数形式 )
+scrotums	8	ˈskrəutəmz	n. 阴囊( scrotum的复数形式 )	n. 阴囊	[医] 阴囊
 scrouge	10	skraudʒ, skru:dʒ	v. 挤,推
 scrounge	7	skraundʒ	vt. 乞讨, 搜寻	vi. 东张西望, 搜寻, 乞讨
-scrounged	10	skraʊndʒd	v. 乞讨, 骗取( scrounge的过去式和过去分词 )
+scrounged	7	skraʊndʒd	v. 乞讨, 骗取( scrounge的过去式和过去分词 )
 scrounger	8	'skraundʒə	n. 乞讨者；行乞者
-scrounges	10	skraʊndʒz	v. 乞讨, 骗取( scrounge的第三人称单数 )
+scrounges	7	skraʊndʒz	v. 乞讨, 骗取( scrounge的第三人称单数 )
 scrounging	10	skraʊndʒɪŋ	v. 乞讨, 骗取( scrounge的现在分词 )
 scroungy	10	sk'raʊnɡɪ	a. <俚>褴褛的, 不整洁的, 脏的
 scrub	5	skrʌb	n. 用力擦洗, 矮树, 矮人, 渺小之物	vt. 用力擦洗, 擦掉, 摩擦	vi. 擦洗干净, 进行手臂消毒	a. 次等的, 矮小的, 非正规球队的, 临时凑合的
@@ -3524,9 +3524,9 @@ scrub room	5		刷手间
 scrub up	5	skrʌb ʌp	在施行或参与手术之前把手和臂彻底洗净
 scrub-up	10	'skrʌbʌp	n. 彻底擦洗
 scrubbable	10	skrʌb	a. scrub的（擦洗, 擦净；用力擦净）变形
-scrubbed	8	sk'rʌbd	v. 用力擦洗, 刷洗( scrub的过去式和过去分词 ); 取消（原有安排）; 对…不予考虑, 取消
+scrubbed	5	sk'rʌbd	v. 用力擦洗, 刷洗( scrub的过去式和过去分词 ); 取消（原有安排）; 对…不予考虑, 取消
 scrubber	7	'skrʌbә	[化] 涤气器; 洗涤器; 洗涤塔; 擦洗粉	[医] 洗涤器, 洗氧器, 清洁工
-scrubbing	7		[化] 洗涤
+scrubbing	5		[化] 洗涤
 scrubbird	10	skrʌ'bɜ:d	灌丛鸟
 scrubboard	10	'skrʌbbɔ:d	n. 洗衣板
 scrubby	8	'skrʌbi	a. 个子矮的, 矮小的, 灌木丛生的, 多短硬毛的
@@ -3534,10 +3534,10 @@ scrubdown	10	'skrʌbdajn	n. 擦洗(尤指对甲板等的彻底擦洗)
 scrubland	8	'skrʌblænd	n. 灌木丛林地
 scrubwoman	10	'skrʌb.wumәn	n. 女清洁工
 scruff	7	skrʌf	n. 颈背, 后颈
-scruffier	10	ˈskrʌfi:ə	a. 肮脏的, 不整洁的( scruffy的比较级 )
+scruffier	6	ˈskrʌfi:ə	a. 肮脏的, 不整洁的( scruffy的比较级 )
 scruffily	10	'skrʌfili	adv. 不整洁地; 邋遢地
 scruffiness	10	'skrʌfinis	n. 邋遢；不整洁
-scruffs	10	skrʌf	n. 颈背；后颈
+scruffs	7	skrʌf	n. 颈背；后颈
 scruffy	6	'skrʌfi	a. 不整齐的, 肮脏的, 破旧的, 褴褛的
 scrum	5	skrʌm	n. (橄榄球中)扭夺, 并列争球
 scrumhalf	10	skru:m'hæf	n. 前锋
@@ -3545,16 +3545,16 @@ scrummage	8	'skrʌmidʒ	n. 参与争球	vi. 排成争球队形, 参与争球
 scrump	10	sk'rʌmp	vt. （从树上）偷摘（尤指苹果）
 scrumptious	8	'skrʌmpʃәs	a. 可口的, 绝妙的, 缩紧的
 scrumpy	9	ˈskrʌmpi	n. （英国西南部产的）苹果烈酒
-scrums	10	skrʌmz	n. 混战, 争夺( scrum的复数形式 )	v. 混战, 争夺( scrum的第三人称单数 )
+scrums	5	skrʌmz	n. 混战, 争夺( scrum的复数形式 )	v. 混战, 争夺( scrum的第三人称单数 )
 scrunch	7	skrʌntʃ	vt. 碾碎, 缩紧	vi. 嘎吱地响, 蜷缩	n. 嘎嘎响声
-scrunched	9	skrʌntʃt	v. <非正>发出喀嚓声( scrunch的过去式和过去分词 ); 蜷缩; 压; 挤压
-scrunches	10	skrʌntʃiz	v. <非正>发出喀嚓声( scrunch的第三人称单数 ); 蜷缩; 压; 挤压
+scrunched	7	skrʌntʃt	v. <非正>发出喀嚓声( scrunch的过去式和过去分词 ); 蜷缩; 压; 挤压
+scrunches	7	skrʌntʃiz	v. <非正>发出喀嚓声( scrunch的第三人称单数 ); 蜷缩; 压; 挤压
 scrunchie	9		n. 发束
-scrunching	10	skrʌntʃɪŋ	v. <非正>发出喀嚓声( scrunch的现在分词 ); 蜷缩; 压; 挤压
+scrunching	7	skrʌntʃɪŋ	v. <非正>发出喀嚓声( scrunch的现在分词 ); 蜷缩; 压; 挤压
 scruple	7	'skru:pl	n. 踌躇, 犹豫, 微量	vi. 踌躇, 有顾忌
-scrupled	10	ˈskru:pəld	v. 感到于心不安, 有顾忌( scruple的过去式和过去分词 )
-scruples	10	ˈskru:pəlz	n. 良心上的不安( scruple的名词复数 ); 顾虑, 顾忌	v. 感到于心不安, 有顾忌( scruple的第三人称单数 )
-scrupling	10	ˈskru:pəlɪŋ	v. 感到于心不安, 有顾忌( scruple的现在分词 )
+scrupled	7	ˈskru:pəld	v. 感到于心不安, 有顾忌( scruple的过去式和过去分词 )
+scruples	7	ˈskru:pəlz	n. 良心上的不安( scruple的名词复数 ); 顾虑, 顾忌	v. 感到于心不安, 有顾忌( scruple的第三人称单数 )
+scrupling	7	ˈskru:pəlɪŋ	v. 感到于心不安, 有顾忌( scruple的现在分词 )
 scrupulosity	10	.skru:pju'lɒsiti	n. 顾虑, 谨慎, 慎重	[医] 顾虑过度
 scrupulous	7	'skru:pjulәs	a. 小心谨慎的, 细心的
 scrupulously	7		adv. 严谨, 一丝不苟, 用心, 准确, 多顾虑, 小心翼翼, 审慎, 诚实, 真心实意
@@ -3564,9 +3564,9 @@ scrutator	10	skru:'teitә	n. 仔细检查的人, 检查者, 监票人	[法] 水�
 scrutineer	9	.skru:ti'niә	n. 检查者, 监票人
 scrutinise	6		vt.vi. 细看, 仔细检查, 审查, 细阅	[经] 详细检查, 细细地看
 scrutinize	5	'skrutinaiz	vt.vi. 细看, 仔细检查, 审查, 细阅	[法] 细看, 细阅, 仔细检查
-scrutinized	9	ˈskru:tnˌaɪzd	v. 仔细检查, 详审( scrutinize的过去式和过去分词 )
-scrutinizes	10	ˈskru:tnˌaɪziz	v. 仔细检查, 详审( scrutinize的第三人称单数 )
-scrutinizing	10	ˈskru:tnˌaɪzɪŋ	v. 仔细检查, 详审( scrutinize的现在分词 )
+scrutinized	5	ˈskru:tnˌaɪzd	v. 仔细检查, 详审( scrutinize的过去式和过去分词 )
+scrutinizes	5	ˈskru:tnˌaɪziz	v. 仔细检查, 详审( scrutinize的第三人称单数 )
+scrutinizing	5	ˈskru:tnˌaɪzɪŋ	v. 仔细检查, 详审( scrutinize的现在分词 )
 scrutinous	10	'skru:tinәs	a. 仔细查看的,好刨根问底的
 scrutiny	4	'skru:tini	n. 细看, 仔细检查, 监视, 选票检查	[经] 复查, 评核, 仔细检查
 scry	10	skrai	vi. 以水晶球算卦
@@ -3576,50 +3576,50 @@ scu	9		abbr. 存储控制部件（Storage Control Unit）；硫包衣尿素（Su
 scuba	6	'skju:bә	n. 自携式水中呼吸器
 scuba-diving	10	ˈsku:bə daɪvɪŋ	n. 配戴水肺的潜水
 scud	8	skʌd	vi. 飞奔, 疾行	n. 飞奔, 飞云, 小阵雨, 皮垢
-scudded	10	skʌdid	v. （尤指船、舰或云彩）笔直、高速而平稳地移动( scud的过去式和过去分词 )
-scudding	9	'skʌdiŋ	[机] 刮面
+scudded	8	skʌdid	v. （尤指船、舰或云彩）笔直、高速而平稳地移动( scud的过去式和过去分词 )
+scudding	8	'skʌdiŋ	[机] 刮面
 scudo	10	s'ku:dəʊ	n. 19世纪以前的意大利银币单位
-scuds	10	skʌdz	v. （尤指船、舰或云彩）笔直、高速而平稳地移动( scud的第三人称单数 )
+scuds	8	skʌdz	v. （尤指船、舰或云彩）笔直、高速而平稳地移动( scud的第三人称单数 )
 scuff	7	skʌf	vi. 拖着脚走, 磨损	vt. 拳打, 攻击, 用足尖触, 使磨损	n. 拖着脚走, 磨损, 家用平底拖鞋
-scuffed	8	skʌft	v. 使磨损( scuff的过去式和过去分词 ); 拖着脚走
+scuffed	7	skʌft	v. 使磨损( scuff的过去式和过去分词 ); 拖着脚走
 scuffer	10	skʌf	vt. 拖着(脚)走路：；(因不安等)用脚擦(地)：	vi. 拖着脚步：；磨损, 磨坏：	n. 拖着脚行走；拖着脚行走发出的声音, 嚓嚓声
-scuffing	10	'skʌfiŋ	刮[磨, 擦, 划]伤
+scuffing	7	'skʌfiŋ	刮[磨, 擦, 划]伤
 scuffle	7	'skʌfl	vi. 扭打, 混战, 拖着脚走, 敷衍了事	n. 扭打, 混战, 拖着脚走
-scuffled	10	ˈskʌfəld	v. 扭打, 混战( scuffle的过去式和过去分词 )
+scuffled	7	ˈskʌfəld	v. 扭打, 混战( scuffle的过去式和过去分词 )
 scuffler	10	'skʌflә	两端可伸缩的行间中耕器
-scuffles	10	ˈskʌfəlz	n. 扭打, 混战( scuffle的名词复数 )	v. 扭打, 混战( scuffle的第三人称单数 )
-scuffling	9	ˈskʌflɪŋ	v. 扭打, 混战( scuffle的现在分词 )
-scuffs	10	skʌfs	v. 使磨损( scuff的第三人称单数 ); 拖着脚走
+scuffles	7	ˈskʌfəlz	n. 扭打, 混战( scuffle的名词复数 )	v. 扭打, 混战( scuffle的第三人称单数 )
+scuffling	7	ˈskʌflɪŋ	v. 扭打, 混战( scuffle的现在分词 )
+scuffs	7	skʌfs	v. 使磨损( scuff的第三人称单数 ); 拖着脚走
 scug	10	skʌ^	n. <英俚>令人讨厌的家伙
 sculduddery	10	skʌl'dʌdәri	n. 欺骗, 作假, 使诈, 诡计
 sculk	10	skʌlk	vi.偷偷隐躲, 偷懒
 scull	7	skʌl	n. 短桨, 尾橹	vt. 摇桨, 划	vi. 划船
 scullcap	10	'skʌlkæp	美黄芩
-sculled	10	skʌld	v. （用桨）划船( scull的过去式和过去分词 )
+sculled	7	skʌld	v. （用桨）划船( scull的过去式和过去分词 )
 sculler	10	'skʌlә	n. 摇桨者, 划船的人, 比赛用小艇
-sculleries	10	ˈskʌləri:z	n. （洗碗盘、蔬菜等的）后厨房, （炊具食品等的）洗涤室( scullery的名词复数 )
+sculleries	7	ˈskʌləri:z	n. （洗碗盘、蔬菜等的）后厨房, （炊具食品等的）洗涤室( scullery的名词复数 )
 scullery	7	'skʌlәri	n. 食品与炊具洗涤处, 食品与炊具存放室
-sculling	10	'skʌliŋ	双桨式划水(仰卧水面, 两脚并拢, 两手放身旁划水并带出水和入水动作)
+sculling	7	'skʌliŋ	双桨式划水(仰卧水面, 两脚并拢, 两手放身旁划水并带出水和入水动作)
 scullion	10	'skʌljәn	n. 厨房帮手
-sculls	10	skʌlz	n. 短桨( scull的名词复数 ); 橹; 赛艇	v. （用桨）划船( scull的第三人称单数 )
+sculls	7	skʌlz	n. 短桨( scull的名词复数 ); 橹; 赛艇	v. （用桨）划船( scull的第三人称单数 )
 scully	9		斯库利（人名）
 sculp	10	skʌlp	v. 雕刻, 雕塑
 sculpin	8	'skʌlpin	n. 杜父鱼, 无用之辈
-sculpins	10	'skʌlpins	杜父鱼
+sculpins	8	'skʌlpins	杜父鱼
 sculpserunt	10	'skʌl'psiәrʌnt	[拉](=They sculptured.)某某等人谨刻
 sculpsit	10	'skʌlpsit	n. (这)由...所雕刻
 sculpt	6	skʌlpt	v. 雕刻, 造型
 sculpted	6	skʌlptid	v. 雕刻( sculpt的过去式和过去分词 ); 雕塑; 做（头发）; 梳（发式）
 sculptine	10	'skʌlptin	雕纹层, 纹饰带
-sculpting	8	skʌlptɪŋ	v. 雕刻( sculpt的现在分词 ); 雕塑; 做（头发）; 梳（发式）
+sculpting	6	skʌlptɪŋ	v. 雕刻( sculpt的现在分词 ); 雕塑; 做（头发）; 梳（发式）
 sculptor	5	'skʌlptә	n. 雕刻家
-sculptors	10	ˈskʌlptəz	n. 雕刻家, 雕塑家( sculptor的复数形式 ); [天]玉夫座
+sculptors	5	ˈskʌlptəz	n. 雕刻家, 雕塑家( sculptor的复数形式 ); [天]玉夫座
 sculptress	9	'skʌlptris	n. 女雕刻家
-sculpts	10	skʌlpts	v. 雕刻( sculpt的第三人称单数 ); 雕塑; 做（头发）; 梳（发式）
+sculpts	6	skʌlpts	v. 雕刻( sculpt的第三人称单数 ); 雕塑; 做（头发）; 梳（发式）
 sculptural	6	'skʌlptʃәrәl	a. 雕刻的, 雕刻般的
 sculpture	3	'skʌlptʃә	n. 雕刻, 雕塑	vt. 雕刻, 雕塑	vi. 当雕刻师
-sculptured	7	'skʌlptʃәd	a. 用刻纹装饰的；具刻纹的
-sculptures	10	ˈskʌlptʃəz	n. 雕刻( sculpture的名词复数 ); 雕刻品; 雕刻术; 雕塑术
+sculptured	3	'skʌlptʃәd	a. 用刻纹装饰的；具刻纹的
+sculptures	3	ˈskʌlptʃəz	n. 雕刻( sculpture的名词复数 ); 雕刻品; 雕刻术; 雕塑术
 sculpturesque	10	,skʌlptʃә'resk	a. 雕刻般的
 sculpturing	10	'skʌlptʃәriŋ	雕刻
 scum	5	skʌm	n. 浮渣, 糟粕, 浮藻, 熔渣, 不起好作用的人	vt. 撇去(浮沫)	vi. 产生泡沫
@@ -3629,11 +3629,11 @@ scumbled	10	s'kʌmbled	v. 将色彩变淡, 渐使颜色变浅( scumble的过去�
 scumbles	10	ˈskʌmblz	v. 将色彩变淡，渐使颜色变浅( scumble的第三人称单数 )
 scumbling	10	ˈskʌmblɪŋ	v. 将色彩变淡, 渐使颜色变浅( scumble的现在分词 ); 薄涂
 scumboard	10	'skʌmbɔ:d	n. (置于流水中的)拦渣板
-scummed	10	skʌmd	v. 浮渣( scum的过去式和过去分词 ); 卑鄙的人; 人渣; 社会渣滓
+scummed	5	skʌmd	v. 浮渣( scum的过去式和过去分词 ); 卑鄙的人; 人渣; 社会渣滓
 scummer	10	s'kʌmə	撇[除]渣杓[器]
 scummily	10	skʌm	n. 槽粕；渣滓；卑贱之人	v. 形成浮渣；去除浮渣
 scummy	8	'skʌmi	a. 满是浮渣的, 浮渣一般的, 下流的
-scums	10	skʌmz	v. 浮渣( scum的第三人称单数 ); 卑鄙的人; 人渣; 社会渣滓
+scums	5	skʌmz	v. 浮渣( scum的第三人称单数 ); 卑鄙的人; 人渣; 社会渣滓
 scun	10	skʌn	小脉
 scunge	10	skʌndʒ	vt.借,借入
 scungilli	10	sku:'dʒi:li	形如海螺壳的营养糊状物
@@ -3642,24 +3642,24 @@ scunner	10	'skʌnә	n. 反感, 厌恶
 scunthorpe	8	'skʌnθɔ:p	n. 斯肯索普（英格兰东部城市）
 scup	10	skʌp	n. 变色窄牙鲷
 scupper	7	'skʌpә	n. 甲板排水孔, 泄水口
-scuppered	10	ˈskʌpəd	v. 破坏, 毁坏( scupper的过去式和过去分词 )
-scuppering	10	ˈskʌpərɪŋ	v. 破坏, 毁坏( scupper的现在分词 )
+scuppered	7	ˈskʌpəd	v. 破坏, 毁坏( scupper的过去式和过去分词 )
+scuppering	7	ˈskʌpərɪŋ	v. 破坏, 毁坏( scupper的现在分词 )
 scuppernong	9	'skʌpәnɒ:ŋ	n. 斯卡珀农葡萄
-scuppers	10	ˈskʌpəz	v. 破坏, 毁坏( scupper的第三人称单数 )
+scuppers	7	ˈskʌpəz	v. 破坏, 毁坏( scupper的第三人称单数 )
 scuppit	10	'skʌpit	小铲
 scupseat	10	'skʌpsi:t	n. (水手在桅杆高处工作时用的)木座
 scurf	10	skә:f	n. 头屑, 皮屑	[医] 头皮屑, 皮屑
 scurfy	10	'skә:fi	a. 满是头屑的, 皮屑的
-scurried	10	ˈskɜ:ri:d	v. 急匆匆地走( scurry的过去式和过去分词 )
+scurried	5	ˈskɜ:ri:d	v. 急匆匆地走( scurry的过去式和过去分词 )
 scurrier	10	'skʌrɪ	n. 快速奔跑；急促的跑步声；阵雨；骤雪	vt. 使紧追；使疾行：	vi. 疾走,急赶(away,off):；迅速旋转, 乱转：
-scurries	10	ˈskɜ:ri:z	v. 急匆匆地走( scurry的第三人称单数 )
+scurries	5	ˈskɜ:ri:z	v. 急匆匆地走( scurry的第三人称单数 )
 scurril	10	'skʌril	a. 恶语毁谤的 (=scurrilous)
 scurrile	10	'skʌril	a. 恶语毁谤的 (=scurrilous)
 scurrility	10	skә'riliti	n. 谈吐卑劣粗鄙, 刻薄嘴, 下流	[法] 粗鲁的语言, 庸俗下流, 滥骂
 scurrilous	7	'skʌrilәs	a. 说话粗鄙恶劣的, 下流的	[法] 语言粗鄙的, 庸俗的
 scurrilously	10	'skʌrələslɪ	adv. 粗俗地; 下流地, 粗野无礼地
 scurry	5	'skʌri	vi. 急赶, 急跑, 急转	n. 急赶, 急跑, 急转, 阵雪, 阵雨
-scurrying	9	ˈskɜ:ri:ɪŋ	v. 急匆匆地走( scurry的现在分词 )
+scurrying	5	ˈskɜ:ri:ɪŋ	v. 急匆匆地走( scurry的现在分词 )	vi. 急赶, 急跑, 急转	n. 急赶, 急跑, 急转, 阵雪, 阵雨
 scurvily	10	'skә:vili	adv. 粗鄙地, 下流地, 无礼地
 scurviness	10	'skә:vinis	n. 粗鄙, 恶劣, 无礼
 scurvish	10	'skә:viʃ	月见病
@@ -3692,10 +3692,10 @@ scutoprescutum	10	,skju:tәpri:'skju:tәm	中胸前盾片
 scutter	8	'skʌtә	vi. 急跑；疾走
 scuttle	6	'skʌtl	n. 箩, 筐, 急速逃走, 天窗, 小舱口	vi. 急速逃走, 急忙撤退	vt. 凿沉, 毁坏
 scuttlebutt	8	'skʌtlbʌt	n. 饮水容器, 清水桶, 谣言
-scuttled	10	s'kʌtld	v. 使船沉没( scuttle的过去式和过去分词 ); 快跑, 急走
+scuttled	6	s'kʌtld	v. 使船沉没( scuttle的过去式和过去分词 ); 快跑, 急走
 scuttler	10	'skʌtlə	n. 疾驰者; (尤指短跑的)赛跑运动员; 逃避者; (尤指为获取保险金而)沉船者
-scuttles	10	ˈskʌtlz	n. 天窗( scuttle的名词复数 )	v. 使船沉没( scuttle的第三人称单数 ); 快跑, 急走
-scuttling	9	'skʌtliŋ	[法] 故意弃船
+scuttles	6	ˈskʌtlz	n. 天窗( scuttle的名词复数 )	v. 使船沉没( scuttle的第三人称单数 ); 快跑, 急走
+scuttling	6	'skʌtliŋ	[法] 故意弃船
 scutulis	10	'skju:tәlis	小盾片
 scutulum	10	'skju:tʃәlәm	黄癣痂
 scutum	8	'skju:tәm	n. 长形盾, 鳞甲	[医] 鼓室盾板, 甲状软骨, 髌骨, 盾片(昆虫)
@@ -3718,9 +3718,9 @@ scyphopolyp	10	,saifәu'pɔlip	钵水螅体
 scyphozoan	10	,saifә'zәuәn	n. 钵水母
 scyphus	10	'saifәs	(古希腊)双柄无脚杯
 scythe	7	saið	n. 长柄大镰刀, 大钐镰	vt. 用大镰刀割
-scythed	10	saɪðd	v. （长柄）大镰刀( scythe的过去式和过去分词 )
+scythed	7	saɪðd	v. （长柄）大镰刀( scythe的过去式和过去分词 )
 scytheman	10	'saiðmәn	n. 使用长柄大镰刀者
-scythes	10	saɪðz	n. （长柄）大镰刀( scythe的名词复数 )	v. （长柄）大镰刀( scythe的第三人称单数 )
+scythes	7	saɪðz	n. （长柄）大镰刀( scythe的名词复数 )	v. （长柄）大镰刀( scythe的第三人称单数 )
 scythestone	10	'saiәstәun	磨刀石
 scythian	9	'siðiәn, -θiәn	n. 斯基台人[语]	a. 斯基台的, 斯基台人[语]的
 scything	10	saɪðɪŋ	v. （长柄）大镰刀( scythe的现在分词 )
@@ -3816,7 +3816,7 @@ seabeach	10	'si:bi:tʃ	n. 海滩
 seabed	7	'si:bed	n. 海底, 海床
 seaberry	10	'si:beri	小二仙草属植物
 seabird	7	'si:bә:d	n. 海鸟
-seabirds	10	ˈsi:bɜ:dz	n. 海鸟( seabird的复数形式 )
+seabirds	7	ˈsi:bɜ:dz	n. 海鸟( seabird的复数形式 )	n. 海鸟
 seaboard	7	'si:bɒ:d	n. 海岸, 沿海地带	a. 海边的
 seaboards	10	ˈsi:ˌbɔ:dz	n. 沿海地区, 海滨( seaboard的复数形式 )
 seaborgium	10	si:ˈbɔ:giəm	n. 钅喜（第106号元素）▽
@@ -3836,20 +3836,20 @@ seaflower	10	'si:,flajә(r)	n. [动物]海葵
 seafoam	10	si:'fəʊm	海泡石
 seafolk	10	'si:fәjk	n. [总称]海员,水手, 航海者
 seafood	4	'si:fu:d	n. 海味, 海鲜, 鱼类
-seafoods	10	'si:fu:dz	n. 海产食品, 海鲜( seafood的复数形式 )
+seafoods	4	'si:fu:dz	n. 海产食品, 海鲜( seafood的复数形式 )
 seaford	9		n. (Seaford)人名；(英)西福德
 seafowl	10	'si:faul	n. 海鸟
 seafox	10	'si:fɔks	n. [动物]长尾鲛
 seafront	7	'si:frʌnt	n. 面向海的一面
-seafronts	10	ˈsi:frʌnts	n. 海岸区, 海滨区( seafront的复数形式 )
+seafronts	7	ˈsi:frʌnts	n. 海岸区, 海滨区( seafront的复数形式 )
 seagirt	10	'si:gә:t	a. 四面环海的
 seagoing	8	'si:.gәuiŋ	a. 适于远航的
 seagrass	8		海草
 seagull	6	'si:^ʌl	n. 鸥
-seagulls	10	ˈsi:gʌlz	n. 海鸥( seagull的复数形式 )
+seagulls	6	ˈsi:gʌlz	n. 海鸥( seagull的复数形式 )	n. 鸥
 seaham	8		锡厄姆
 seahorse	8		n. 海马, 马头鱼
-seahorses	10	ˈsi:hɔ:siz	n. 海马( seahorse的复数形式 )
+seahorses	8	ˈsi:hɔ:siz	n. 海马( seahorse的复数形式 )	n. 海马, 马头鱼
 seajack	10	'si:dʒæk	n. 海轮的劫持
 seakale	10	ˈsi:keɪl	n. 海甘蓝
 seakeeping	10	'si:.ki:piŋ	a. 经得起海上风浪的
@@ -3861,16 +3861,16 @@ seal up	4		密封住
 sealability	10	,si:lә'biliti	密封性能, 胶粘性
 sealable	9	si:ləbl	a. 可密封的
 sealant	8	'si:lәnt	n. 密封剂	[化] 密封胶
-sealants	10	'si:lænts	n. 密封剂( sealant的复数形式 )
+sealants	8	'si:lænts	n. 密封剂( sealant的复数形式 )	n. 密封剂	[化] 密封胶
 seale	9		n. 西鲁结构
-sealed	5	si:ld	a. 未知的, 密封的	[法] 盖印的, 经盖章批准或证实的, 密封的
+sealed	4	si:ld	a. 未知的, 密封的	[法] 盖印的, 经盖章批准或证实的, 密封的
 sealer	8	'si:lә	[计] 密封层, 密封器	[化] 表面保护层
 sealery	10	'si:lәri	n. 海豹渔场
 sealift	9	'si:lift	n. 海上补给
-sealing	8	'si:liŋ	[化] 封闭; 封闭处理	[医] 封闭, 封口(创伤)
+sealing	4	'si:liŋ	[化] 封闭; 封闭处理	[医] 封闭, 封口(创伤)
 sealing-off	10	'si:lɪŋ'ɔ:f	封口，开焊; 拆焊
 sealink	8		文件传输通讯协议
-seals	10	si:lz	n. 海豹( seal的名词复数 ); 批准; （火漆）封印; 印章	v. 密封( seal的第三人称单数 ); 决定; 确定; 封上（信封）
+seals	4	si:lz	n. 海豹( seal的名词复数 ); 批准; （火漆）封印; 印章	v. 密封( seal的第三人称单数 ); 决定; 确定; 封上（信封）
 sealskin	9	'si:lskin	n. 海豹皮
 sealwort	10	'si:lwә:t	n. 黄精, 漆枯草
 seam	5	si:m	n. 缝合线, 衔接口, 接缝, 线缝, 伤疤	vt. 缝合, 接合, 焊合, 使留下伤痕	vi. 裂开, 发生裂痕
@@ -3881,33 +3881,33 @@ seamanlike	10	'si:mәnlaik	a. 海员般的,熟练水手似的
 seamanly	10	'si:mәnli	adv. 水手一样地
 seamanship	8	'si:mәnʃip	n. 航海技术
 seamark	10	'si:mɑ:k	n. 航线标识, 潮讯线, 满潮水位线
-seamed	9	si:md	vt. 缝合, 接合（seam的过去式与过去分词形式）
-seamen	8		水兵, 海员, 水手
+seamed	5	si:md	vt. 缝合, 接合（seam的过去式与过去分词形式）
+seamen	5		水兵, 海员, 水手
 seamer	8	'si:mә	缝纫机[工]
-seamier	10	ˈsi:mi:ə	a. 丑恶的( seamy的比较级 ); 污秽的; 有线缝的; （生活等的）丑陋的一面
-seaming	10	'si:miŋ	n. 缝合, 接缝；接合；折弯重叠加工
+seamier	8	ˈsi:mi:ə	a. 丑恶的( seamy的比较级 ); 污秽的; 有线缝的; （生活等的）丑陋的一面
+seaming	5	'si:miŋ	n. 缝合, 接缝；接合；折弯重叠加工
 seamless	6	'si:mlis	a. 无缝的, 无缝合线的	[医] 无缝的
 seamlessly	7	'si:mlisli	adv. 无空隙地; 无停顿地
 seamlessness	9		无缝性	流畅性
 seamost	10	'si:mәust	a. 最靠近海的
 seamount	8	'si:maunt	n. 海山
-seams	10	si:mz	n. 缝( seam的名词复数 ); （合在一起的两块木板等之间的）接缝; 层; 接口
+seams	5	si:mz	n. 缝( seam的名词复数 ); （合在一起的两块木板等之间的）接缝; 层; 接口
 seamster	10	'semstә(r),'si:m-	n. 裁缝
 seamstering	10	'semstәriŋ,'si:m-	n. 女裁缝的工作
 seamstress	7	'si:mstris	n. 女裁缝, 做针线活的妇女
-seamstresses	10	ˈsi:mstrɪsiz	n. 女裁缝, 做针线活的妇女( seamstress的复数形式 )
+seamstresses	7	ˈsi:mstrɪsiz	n. 女裁缝, 做针线活的妇女( seamstress的复数形式 )
 seamus	7		n. 谢默斯（男子名）
 seamy	8	'si:mi	a. 露出线缝的, 丑恶的
 sean	4	ʃɔ:n	n. 肖恩（男子名）
 seance	8	'seiɒns	n. 会议, 降神会
-seances	10	ˈseɪɔŋsiz	n. （招魂术士搞的） 降神会( seance的复数形式 )
+seances	8	ˈseɪɔŋsiz	n. （招魂术士搞的） 降神会( seance的复数形式 )
 seans	10	ʃɔ:n	n. 肖恩（男子名）
 seapeak	10	'si:pi:k	海(底)峰
 seapiece	10	'si:pi:s	n. 海景画
 seaplane	8	'si:plein	n. 水上飞机
-seaplanes	10	ˈsi:ˌpleɪnz	n. 水上飞机( seaplane的复数形式 )
+seaplanes	8	ˈsi:ˌpleɪnz	n. 水上飞机( seaplane的复数形式 )	n. 水上飞机
 seaport	7	'si:pɒ:t	n. 海港, 港口城市
-seaports	10	'si:pɔ:ts	n. 海港( seaport的复数形式 )
+seaports	7	'si:pɔ:ts	n. 海港( seaport的复数形式 )	n. 海港, 港口城市
 seaq	9		abbr. Stock Exchange Automated Quotations 证券交易自动化行情表
 seaquake	10	'si:kweik	n. 海震,海啸
 sear	6	siә	a. 枯萎的, 凋谢的	vt. 烤焦, 使枯萎	vi. 凋谢, 干枯
@@ -3924,27 +3924,27 @@ search party	2		搜索队
 search through	2		把…仔细搜寻一遍
 search warranty	4		n. 搜查证
 searchable	8		[计] 可检索的
-searched	10	sə:tʃt	v. 找寻( search的过去式和过去分词 ); 搜查; 探查; [医学]（用仪器）探测（外伤）
+searched	2	sə:tʃt	v. 找寻( search的过去式和过去分词 ); 搜查; 探查; [医学]（用仪器）探测（外伤）
 searcher	7	'sә:tʃә	n. 搜索者, 调查官, 检查官	[法] 搜查者, 检查者, 搜寻者
-searchers	10	ˈsə:tʃəz	n. 搜索者, 检查官( searcher的复数形式 )
-searching	6	'sә:tʃiŋ	a. 搜索的, 遍寻的, 彻底的, 敏锐的	n. 搜索, 检查
+searchers	7	ˈsə:tʃəz	n. 搜索者, 检查官( searcher的复数形式 )
+searching	2	'sә:tʃiŋ	a. 搜索的, 遍寻的, 彻底的, 敏锐的	n. 搜索, 检查
 searchingly	9	'sɜ:tʃɪŋlɪ	adv. 锐利地
 searchless	10	's\\\\:tʃlis	a. 无法探究的, 不可理解的, 不可测知的
 searchlight	7	'sә:tʃlait	n. 探照灯
-searchlights	10	ˈsɜ:tʃˌlaɪts	n. 探照灯( searchlight的复数形式 )
+searchlights	7	ˈsɜ:tʃˌlaɪts	n. 探照灯( searchlight的复数形式 )
 searchpath	10	ˊsәːtʃpaːθ	搜索路径
 searchspace	10	ˊsәːtʃspeis	搜索空间
-seared	8	sɪəd	v. 烧焦( sear的过去式和过去分词 )
+seared	6	sɪəd	v. 烧焦( sear的过去式和过去分词 )	a. 枯萎的, 凋谢的	vt. 烤焦, 使枯萎	vi. 凋谢, 干枯
 searing	6	'siәriŋ	a. 灼热的
 searingly	10	siə	adv. 灼人地; 火辣辣地; 猛烈批评地
 searle	7		n. (Searle)人名；(英)瑟尔	塞尔
-sears	7		v. 使干枯；灼伤（sear的单三形式）
+sears	6		v. 使干枯；灼伤（sear的单三形式）
 seascape	7	'si:skeip	n. 海景, 海景画
-seascapes	10	ˈsi:ˌskeɪps	n. 海景画( seascape的复数形式 )
+seascapes	7	ˈsi:ˌskeɪps	n. 海景画( seascape的复数形式 )	n. 海景, 海景画
 seashell	7	'si:ʃel	n. 海贝壳
-seashells	10	'si:ʃelz	n. 贝壳, 海洋贝类(seashell的复数形式); 海中软体动物的壳, 贝壳( seashell的复数形式 )
+seashells	7	'si:ʃelz	n. 贝壳, 海洋贝类(seashell的复数形式); 海中软体动物的壳, 贝壳( seashell的复数形式 )
 seashore	7	'siʃɒ:	n. 海岸, 海滨
-seashores	10	ˈsi:ˌʃɔ:z	n. 海岸, 海滨( seashore的复数形式 )
+seashores	7	ˈsi:ˌʃɔ:z	n. 海岸, 海滨( seashore的复数形式 )
 seasick	8	'si:sik	a. 晕船的
 seasickness	8	'si:,siknis	[医] 晕船
 seaside	5	'si:said	a. 海边的, 海滨的	n. 海滨
@@ -3968,19 +3968,19 @@ seat	1	si:t	n. 座, 座位, 位子, 席位, 所在地	vt. 使坐下, 使就座, 
 seat belt	3		安全带
 seat cushion	4	si:t ˈkuʃən	弹性座垫
 seat of honour	3		座上席;屁股
-seat of learning	2		学术中心,学府
+seat of learning	1		学术中心,学府
 seat of war	1		战场,战区
 seat oneself	5		坐,就座;就职
 seatainer	10	'si:teinә	船用集装箱
 seatbelt	8		n. 座位安全带
-seatbelts	10	si:tbelt	n. 座位安全带
-seated	6		a. 就座的；固定的；根深蒂固的
+seatbelts	8	si:tbelt	n. 座位安全带
+seated	1		a. 就座的；固定的；根深蒂固的
 seater	7	'si:tә	n. 有...座位之交通工具
-seating	5	'si:tiŋ	n. 使就座, 就座, 座位
+seating	1	'si:tiŋ	n. 使就座, 就座, 座位
 seatmate	8	'si:tmeit	n. (汽车、火车、飞机等上的)同座乘客
 seaton	7		n. (Seaton)人名；(英)西顿
 seatrain	10	'si:'trein	火车渡船, 海上运输队
-seats	8		n. 座椅, 座位（seat的复数形式）
+seats	1		n. 座椅, 座位（seat的复数形式）	n. 座, 座位, 位子, 席位, 所在地	vt. 使坐下, 使就座, 为...设座于, 使就职	vi. 安装在底座上
 seattle	7	si'ætl	n. 西雅图
 seatwork	9	'si:t,wә:k	n. 课堂作业, 课间自修
 seau	10	sәu	陶桶
@@ -3994,7 +3994,7 @@ seaware	10	'si:wєә	n. 海草, 海藻
 seawater	6	'si:.wɒtә	n. 海水	[化] 海水
 seaway	9	'si:wei	[经] 海运航线
 seaweed	6	'si:wi:d	n. 海草, 海藻	[医] 海藻
-seaweeds	10	'si:wi:dz	n. 海草, 海藻( seaweed的复数形式 )
+seaweeds	6	'si:wi:dz	n. 海草, 海藻( seaweed的复数形式 )
 seawise	10	'si:wais	a. 受过航海训炼的
 seaworthiness	9	'si:wә:ðinis	n. (船舶的)适航性	[经] 海值, 适航能力
 seaworthy	8	'si:wә:ði	a. 适于航海的, 经得起航海的	[法] 适于航海的
@@ -4024,15 +4024,15 @@ secalose	10	'sekәlәus	黑麦糖
 secant	10	'si:kәnt	a. 正割的	n. 割线, 正割
 secasine	10	,sikә'sain	西卡菌素
 secateur	8	'sekәtә:	n. 修枝,剪
-secateurs	10	.sekә'tә:	n. 修枝剪, 整枝剪
+secateurs	8	.sekә'tә:	n. 修枝剪, 整枝剪
 secchio	10	'sekjәu	桶, 奶桶
 secco	10	'sekәu	n. 干壁绘画法	a. 无伴奏的, 简朴的
 seccotine	10	'sekәti:n,,sekә't-	n. 强力胶的一种	v. 用seccotine强力胶黏合
 secede	7	si'si:d	vi. 正式脱离(或退出), 分离	[法] 退出, 脱离
-seceded	10	sɪˈsi:did	v. 脱离, 退出( secede的过去式和过去分词 )
+seceded	7	sɪˈsi:did	v. 脱离, 退出( secede的过去式和过去分词 )
 seceder	10	si'si:dә(r)	n. 脱离者, 分离者
-secedes	10	sɪˈsi:dz	v. 脱离, 退出( secede的第三人称单数 )
-seceding	10	sɪˈsi:dɪŋ	v. 脱离, 退出( secede的现在分词 )
+secedes	7	sɪˈsi:dz	v. 脱离, 退出( secede的第三人称单数 )
+seceding	7	sɪˈsi:dɪŋ	v. 脱离, 退出( secede的现在分词 )	vi. 正式脱离(或退出), 分离	[法] 退出, 脱离
 secern	10	si'sә:n	v. 区别, 分开, 分泌
 secerned	10	sɪ'sɜːn	vt. 区别；分泌	vi. 分开；分泌
 secernent	10	si'sә:nәnt	a. 分泌的	n. 分泌器官, 分泌促进剂
@@ -4042,15 +4042,15 @@ secesh	10	'sɪs	abbr. secessionist 脱离论者，分离论者
 secession	6	si'seʃәn	n. 脱离, 分离
 secessionism	10	si'seʃәnizәm	n. 脱离论, 分离主义
 secessionist	8	si'seʃәnist	n. 脱离论者, 分离论者
-secessionists	10	siˈseʃənists	n. 脱离论者, 分离论者( secessionist的复数形式 )
+secessionists	8	siˈseʃənists	n. 脱离论者, 分离论者( secessionist的复数形式 )
 sechar	10	'si:kә	蛇丘
 sechidazole	10	,sikhi'deizәul	二甲基硝基咪唑乙醇
 secker	9		n. (Secker)人名；(英)塞克；(德)泽克
 secko	10	'sekәj	n. <澳俚>性反常者, 性犯罪者
 seclude	8	si'klu:d	vt. 使隔离, 使孤立, 隔开
 secluded	6	si'klu:did	a. 隐退的, 隐蔽的
-secludes	10	sɪˈklu:dz	v. 使隔开, 使隔绝, 使隐退( seclude的第三人称单数 )
-secluding	10	sɪˈklu:dɪŋ	v. 使隔开, 使隔绝, 使隐退( seclude的现在分词 )
+secludes	8	sɪˈklu:dz	v. 使隔开, 使隔绝, 使隐退( seclude的第三人称单数 )
+secluding	8	sɪˈklu:dɪŋ	v. 使隔开, 使隔绝, 使隐退( seclude的现在分词 )
 seclusion	7	si'klu:ʒәn	n. 隔离, 隐退
 seclusive	10	si'klu:siv	a. 喜隐居的
 seclusively	10	siˊkluːsivli	adv. 隐居性地
@@ -4071,7 +4071,7 @@ second birth	2		再生,新生
 second blessing	4		【天主教】第二次恩赐, 成圣
 second childhood	3		老年的智力衰退时期
 second class	1		二等, 二流
-second coming	4		（世界末日前的）基督复临
+second coming	1		（世界末日前的）基督复临
 second cousin	3		远房姐妹或兄弟
 second empire	3		法兰西第二帝國
 second floor	1		三楼,二楼
@@ -4129,16 +4129,16 @@ secondary-level	10	ˈsekəndəri ˈlevl	二级甲等
 seconde	10	si'kɒnd	n. 第二姿势(击剑中一种防守姿势)
 secondee	8	səˌkɒn'di:	n. 借调员工
 seconder	7	'sekәndә	n. 后援者, 附议者	[法] 附议人, 赞成人, 赞助人
-seconders	10	'sekəndə	n. 附议者；后援者；赞成人
+seconders	7	'sekəndə	n. 附议者；后援者；赞成人
 secondhand	6	'sekәnd'hænd	a. 间接获得的, 旧的, 二手的, 做旧货买卖的	adv. 间接地, 间接听来, 以旧货
 secondi	10	sei'kɔndi:,-'kәj-	secondo的复数
-seconding	10	ˈsekəndɪŋ	v. 支持( second的现在分词 ); 临时调派; 附议; 赞成某提案
+seconding	1	ˈsekəndɪŋ	v. 支持( second的现在分词 ); 临时调派; 附议; 赞成某提案
 secondly	3	'sekәndli	adv. 第二, 其次
 secondman	10	'sekәndmæn,-mәn	n. (内燃机车或电气列车上的)助理驾驶员
 secondment	7	si'kɔndmәnt	[法] 暂调, 调用
-secondments	10	siˈkɔndmənts	n. 暂借, 借调( secondment的复数形式 )
+secondments	7	siˈkɔndmənts	n. 暂借, 借调( secondment的复数形式 )
 secondo	10	se'kɒndəʊ	n. <意>第二声部
-seconds	7		n. 次级品, 二等品
+seconds	1		n. 次级品, 二等品
 seconesin	10	'sekɔnesin	西可尼辛(成药, 镇痛药)
 secord	8		n. (Secord)人名；(英)西科德
 secrecy	4	'si:krisi	n. 秘密, 保密	[法] 秘密, 秘密状态, 保密
@@ -4153,21 +4153,21 @@ secretagogue	10	si'kri:tә^ɔ^	促分泌素
 secretaire	10	.sekrә'tєә	n. 写字台, 书桌, 秘书
 secretarial	6	.sekrә'tєәriәl	a. 秘书的, 书记的
 secretariat	5	.sekrә'tєәriәt	n. 书记处, 秘书之职, 秘书处
-secretariats	10	ˌsekrɪˈteəri:ɪts	n. 秘书处, 书记处( secretariat的复数形式 )
-secretaries	10	ˈsekrətəriz	n. 秘书( secretary的名词复数 ); [英]大臣; （政府机关等的） 秘书官; [印刷]草书体大号铅字
+secretariats	5	ˌsekrɪˈteəri:ɪts	n. 秘书处, 书记处( secretariat的复数形式 )
+secretaries	1	ˈsekrətəriz	n. 秘书( secretary的名词复数 ); [英]大臣; （政府机关等的） 秘书官; [印刷]草书体大号铅字
 secretary	1	'sekrәtәri	n. 秘书, 书记, 大臣	[经] 秘书
 secretary bird	2	ˈsekrətəri bə:d	n. 蛇鹫
 secretary of state	1	ˈsekrətəri ɔv steit	国务卿
 secretarygeneral	10	ˊsekrәtriˊdʒenәrәl	秘书长
 secretaryship	9	'sekrәtәriʃip	n. 书记,秘书等之地位,任期或职权
 secrete	6	si'kri:t	vt. 隐秘, 隐藏, 隐匿, 分泌	[医] 分泌
-secreted	10	sɪˈkri:tid	v. （尤指动物或植物器官）分泌( secrete的过去式和过去分词 ); 隐匿, 隐藏
-secretes	10	sɪˈkri:ts	v. （尤指动物或植物器官）分泌( secrete的第三人称单数 ); 隐匿, 隐藏
+secreted	6	sɪˈkri:tid	v. （尤指动物或植物器官）分泌( secrete的过去式和过去分词 ); 隐匿, 隐藏
+secretes	6	sɪˈkri:ts	v. （尤指动物或植物器官）分泌( secrete的第三人称单数 ); 隐匿, 隐藏
 secretin	8	si'kri:tn	n. 促胰液素	[化] 肠促胰液肽; 胰泌素
 secretinase	10	si'kri:tineis	肠促胰液体[肽]酶
-secreting	10	sɪˈkri:tɪŋ	v. （尤指动物或植物器官）分泌( secrete的现在分词 ); 隐匿, 隐藏
+secreting	6	sɪˈkri:tɪŋ	v. （尤指动物或植物器官）分泌( secrete的现在分词 ); 隐匿, 隐藏
 secretion	4	si'kri:ʃәn	n. 分泌, 分泌物, 分泌液, 隐蔽	[医] 分泌; 分泌物
-secretions	10	sɪˈkri:ʃənz	n. 分泌（物）( secretion的复数形式 )
+secretions	4	sɪˈkri:ʃənz	n. 分泌（物）( secretion的复数形式 )
 secretive	6	si'kri:tiv	a. 秘密的, 偷偷摸摸的, 分泌的, 促进分泌的
 secretively	9		adv. 隐匿地
 secretiveness	9		n. 隐匿；分泌
@@ -4176,7 +4176,7 @@ secretogogue	10	si'kri:tә,^ɔ^	促分泌的
 secretomotor	10	si'kri:tәu'mәutә	促进分泌的
 secretor	10	si'kri:tә	分泌器[管], 分泌腺
 secretory	8	si'kri:tәri	a. 分泌作用的, 分泌的, 促进分泌的	n. 分泌腺, 分泌器官
-secs	9		abbr. 半导体设备通信标准（SEMI Equipment Communication Standard）
+secs	8		abbr. 半导体设备通信标准（SEMI Equipment Communication Standard）
 sect	5	sekt	n. 宗派, 教派
 secta	10	'sektә	n. (古代英国法律用语)审理中的案件,诉讼
 sectarial	10	sek'teәriәl	n. 宗派主义者
@@ -4202,7 +4202,7 @@ sectionalist	10	'sekʃәnәlist	n. 地方主义者,本位主义者
 sectionalize	10	'sekʃәnәlaiz	v. 使具有地方性
 sectionally	10	'sekʃənəlɪ	adv. 部分性地
 sectionals	10	'sekʃ(ə)n(ə)l	a. 部分的, 节的；可组合的	n. 组合式家俱
-sectioned	9	ˈsekʃənd	[医]切开的, 断面的, 切面的
+sectioned	1	ˈsekʃənd	[医]切开的, 断面的, 切面的
 sector	1	'sektә	n. 扇形, 部门, 部分, 函数尺, 象限仪, 段, 区段	vt. 把...分成扇形	[计] 扇面; 扇区; 段; 区段
 sectoral	7	'sektərə	a. 扇形的
 sectorial	10	sek'tɔ:riәl	n. (食肉动物的)裂齿	a. 扇形的
@@ -4216,8 +4216,8 @@ secularity	9	.sekju'læriti	n. 世俗主义, 俗心
 secularization	7	,sekjulәrai'zeiʃәn	n. 俗化, 还俗, 把教育与宗教分离
 secularize	8	'sekjulәraiz	vt. 使世俗化, 使还俗, 改作俗用
 secularized	8	ˈsekjuləraizd	v. 使凡俗化, 使还俗, 改作俗用( secularize的过去式和过去分词 )
-secularizes	10	ˈsekjuləraiziz	v. 使凡俗化, 使还俗, 改作俗用( secularize的第三人称单数 )
-secularizing	10	ˈsekjuləraizɪŋ	v. 使凡俗化, 使还俗, 改作俗用( secularize的现在分词 )
+secularizes	8	ˈsekjuləraiziz	v. 使凡俗化, 使还俗, 改作俗用( secularize的第三人称单数 )
+secularizing	8	ˈsekjuləraizɪŋ	v. 使凡俗化, 使还俗, 改作俗用( secularize的现在分词 )
 secund	10	'si:kʌnd	a. 偏向一方的, 只有一边的, 只生在一边的, 侧的
 secundaxil	10	sikʌn'dæksil	次分歧腕板
 secundigravida	10	si,kʌndi'^rævidә	第二次怀孕孕妇
@@ -4228,16 +4228,16 @@ secundum	10	si'kʌndәm	prep. 依照, 按照
 secundus	10	siˊkʌndәs	a. 第二
 securable	10	si'kjuәrәbl	a. 可到手的, 可获得的, 可使安全的
 secure	2	si'kjuә	a. 无虑的, 安心的, 安全的, 可靠的, 保险的	vt. 固定, 获得, 保证, 使安全, 掩护, 招致	vi. 停止操作, 船抛锚
-secured	7		a. 有担保的
+secured	2		a. 有担保的
 securely	5	si'kjuәli	adv. 安全地；安心地；牢固地；有把握地
 securement	10	si'kjuəmənt	n. 有把握；获得
 securer	10	sɪ'kjʊərə	保卫者, 保证者, 把…弄到手的人
-secures	10	siˈkjuəz	v. 保护( secure的第三人称单数 ); （使）获得; 使安全; 担保
+secures	2	siˈkjuəz	v. 保护( secure的第三人称单数 ); （使）获得; 使安全; 担保
 securiform	10	si'kju:rifɔ:m	斧形的
-securing	9		a. 固定住的；作为固定用的
+securing	2		a. 固定住的；作为固定用的
 securinol	10	si'kju:rinɔl	一叶醇
 securite	10	si'kju:rait	n. 安全炸药
-securities	8	si'kjuәritis	n. 有价证券	[经] 证券
+securities	1	si'kjuәritis	n. 有价证券	[经] 证券
 securitisation	10	si,kjurətai'zeiʃən	n. 证券化
 securitization	9	sɪ'kjʊrətɪzeɪʃn	n. 证券化
 securitize	10	sɪk'jʊərɪtaɪz	vt. （通常为筹集现金）把（资产）转化为证券
@@ -4257,14 +4257,14 @@ sedan	4	si'dæn	n. 轿车, 轿子
 sedan chair	4	sɪˈdæn tʃɛə	n. 轿子
 sedanolid	10	si'dænәlid	瑟丹内酯
 sedate	7	si'deit	a. 沉着的, 镇静的, 安静的	vt. 给...服镇静剂
-sedated	9	sɪˈdeɪtid	v. 使昏昏入睡, 使镇静( sedate的过去式和过去分词 )
+sedated	7	sɪˈdeɪtid	v. 使昏昏入睡, 使镇静( sedate的过去式和过去分词 )
 sedately	8	sɪ'deɪtlɪ	adv. 镇静地, 安详地
 sedateness	10	siˊdeitnis	n. 沉着;平静;严肃
-sedates	10	sɪˈdeɪts	v. 使昏昏入睡, 使镇静( sedate的第三人称单数 )
-sedating	9	sɪˈdeɪtɪŋ	v. 使昏昏入睡, 使镇静( sedate的现在分词 )
+sedates	7	sɪˈdeɪts	v. 使昏昏入睡, 使镇静( sedate的第三人称单数 )
+sedating	7	sɪˈdeɪtɪŋ	v. 使昏昏入睡, 使镇静( sedate的现在分词 )
 sedation	8	si'deiʃәn	n. 镇静	[医] 镇静
 sedative	7	'sedәtiv	a. 使安静的, 使镇静的	n. 镇静剂
-sedatives	10	'sedətɪvz	n. 镇静药, 镇静剂( sedative的复数形式 )
+sedatives	7	'sedətɪvz	n. 镇静药, 镇静剂( sedative的复数形式 )
 seddon	8		n. (Seddon)人名；(英、加纳)塞登；(西、塞)塞东
 sedenion	10	si'denjәn	十六元数
 sedentarily	10	'sedntrəlɪ	adv. 坐着地, 不动地
@@ -4276,7 +4276,7 @@ sederunt	10	si'diәrʌnt	集会, 会议, 联欢会, 座谈会, (长时间坐在�
 sedge	7	sedʒ	n. 莎草, 蓑衣草
 sedged	10	sedʒd	a. 莎草丛生的, 长满莎草的; 用莎草制成的
 sedgeland	10	'sedʒlænd	n. 莎草地,苔草地(指高低水位之间的陆地)
-sedges	10	'sedʒɪz	n. <植>莎草( sedge的复数形式 )
+sedges	7	'sedʒɪz	n. <植>莎草( sedge的复数形式 )	n. 莎草, 蓑衣草
 sedgwick	8	'sedʒwik	塞奇威克(①姓氏②Anne Douglas,1873-1935, 美国小说家)
 sedgy	10	'sedʒi	a. 莎草茂密的, 莎草的
 sedile	10	se'daili	n. (教堂骨殿圣坛南侧的)祭司席
@@ -4299,14 +4299,14 @@ seditty	10	'sediti	a. <美>(黑人用语)摆出优越神气的
 sedley	9		n. (Sedley)人名；(英)塞德利
 seduce	5	si'dju:s	vt. 唆使, 怂恿, 引诱, 诱奸	[法] 勾引, 诱惑, 诱奸
 seduceable	10	si'dju:sәbl	a. 容易受人诱惑的
-seduced	10	siˈdju:st	v. 诱奸( seduce的过去式和过去分词 ); 勾引; 诱使堕落; 使入迷
+seduced	5	siˈdju:st	v. 诱奸( seduce的过去式和过去分词 ); 勾引; 诱使堕落; 使入迷
 seducement	10	si'dju:smәnt	n. 怂恿, 诱惑, 诱惑手段	[法] 勾引, 引诱, 诱惑
 seducer	8	si'dju:sә	n. 诱惑者, 骗子, 玩弄女性的人	[法] 勾引者, 诱奸者
-seduces	10	siˈdju:siz	v. 诱奸( seduce的第三人称单数 ); 勾引; 诱使堕落; 使入迷
+seduces	5	siˈdju:siz	v. 诱奸( seduce的第三人称单数 ); 勾引; 诱使堕落; 使入迷
 seducible	10	si'dju:sibl	a. 容易受人诱惑的	[法] 可诱惑的, 易被勾引的
-seducing	10	siˈdju:sɪŋ	v. 诱奸( seduce的现在分词 ); 勾引; 诱使堕落; 使入迷
+seducing	5	siˈdju:sɪŋ	v. 诱奸( seduce的现在分词 ); 勾引; 诱使堕落; 使入迷
 seduction	6	si'dʌkʃәn	n. 教唆, 怂恿, 诱惑, 诱惑物, 诱饵	[法] 诱奸, 勾引, 引诱
-seductions	10	sɪ'dʌkʃ(ə)n	n. 诱惑；魅力；（复数）诱惑物
+seductions	6	sɪ'dʌkʃ(ə)n	n. 诱惑；魅力；（复数）诱惑物
 seductive	5	si'dʌktiv	a. 诱惑的, 引人注意的, 有魅力的
 seductively	7	sɪ'dʌktɪvlɪ	adv. 诱惑地; 富有魅力地; 勾引地
 seductiveness	9		n. 富有魅力, 诱人
@@ -4390,21 +4390,21 @@ seed-pearl	10	'si:dp'ɜ:l	n. 小珍珠, 小粒珍珠
 seed-pod	10	'siːdpɒd	n. 心皮
 seedage	10	'si:didʒ	n. 种子式(指植物的种子繁殖方式)
 seedbed	8	'si:dbed	n. 苗床
-seedbeds	10	ˈsi:dbedz	n. 苗床, <喻>温床, 发源地( seedbed的复数形式 )
+seedbeds	8	ˈsi:dbedz	n. 苗床, <喻>温床, 发源地( seedbed的复数形式 )
 seedcake	10	'si:dkeik	n. 撒有芳香种子的糕饼
 seedcakes	10	'siːdkeɪk	n. 油饼, 糕饼
 seedcase	10	'si:dkeis	n. 种壳
 seedcorn	10	'si:dkɔ:n	n. <英>谷种,<美>玉米种
-seeded	8	'si:did	a. 已播种了的；去籽的
+seeded	2	'si:did	a. 已播种了的；去籽的
 seeder	10	'si:dә	n. 播种者, 播种机, 去核器
-seedier	10	ˈsi:di:ə	a. 破衣烂衫的, 肮脏的( seedy的比较级 )
+seedier	6	ˈsi:di:ə	a. 破衣烂衫的, 肮脏的( seedy的比较级 )
 seedily	10	'si:dili	adv. 不体面地
 seediness	9	'sidɪnɪs	n. 破衣烂衫, 肮脏; 多籽
-seeding	8	'si:diŋ	[机] 晶种
+seeding	2	'si:diŋ	[机] 晶种
 seedleaf	10	'si:dli:f	n. (用于制雪茄的)宽叶烟草
 seedless	7	'si:dlis	a. 无核的
 seedling	5	'si:dliŋ	n. 秧苗, 树苗	[医] 籽苗, 幼苗, 实生苗
-seedlings	10	'si:dɪŋz	n. 刚出芽的幼苗( seedling的复数形式 )
+seedlings	5	'si:dɪŋz	n. 刚出芽的幼苗( seedling的复数形式 )
 seedman	10	'si:dmәn	n. 播种者, 卖种子的店铺
 seedness	10	'siːdnɪs	n. [方言]播种期
 seednet	10	ˊsiːdnet	资讯工业策进会之种子网路
@@ -4412,7 +4412,7 @@ seedpod	9	'si:dpɔd	n. [植]心皮
 seedsman	9	'si:dzmәn	n. 播种者, 种子商
 seedtime	10	'si:dtaim	n. 播种时期
 seedy	6	'si:di	a. 多种子的, 结籽的, 破烂的, 肮脏的
-seeing	6	'si:iŋ	n. 视觉, 视力, 观看	conj. 鉴于
+seeing	1	'si:iŋ	n. 视觉, 视力, 观看	conj. 鉴于
 seek	1	si:k	vt. 寻求, 寻找, 探索, 追求, 搜索, 请求	vi. 寻找, 搜索	[计] 查找
 seek a quarrel	5		寻衅
 seek admission to	3		设法进入
@@ -4426,9 +4426,9 @@ seek shelter	3		寻求庇护,躲藏,找住处
 seek shelter from	3		躲避…
 seek through	1		搜遍
 seeker	5	'si:kә	n. 搜索者, 探求者	[法] 搜索人, 搜查人
-seekers	10	ˈsi:kəz	n. 搜索者, 探求者( seeker的复数形式 )
-seeking	7		[计] 查找, 寻找, 故障检查
-seeks	10	si:ks	v. 寻找, 探寻( seek的第三人称单数 ); 企图; 试图; 探索
+seekers	5	ˈsi:kəz	n. 搜索者, 探求者( seeker的复数形式 )
+seeking	1		[计] 查找, 寻找, 故障检查
+seeks	1	si:ks	v. 寻找, 探寻( seek的第三人称单数 ); 企图; 试图; 探索
 seel	10	si:l	vt. 缝起来, 蒙住...的眼睛, 蒙骗
 seelandite	10	'si:lәndait	水镁铝矾
 seeled	10	siːl	vt. 蒙住...的眼；闭目；训鹰时以线缝合眼睑	n. (Seel)人名；(德)泽尔；(英)西尔
@@ -4437,18 +4437,18 @@ seem	1	si:m	vi. 象是, 似乎
 seem like	1	si:m laik	仿佛…似的
 seem to	1		似乎，好象；看起来
 seemer	10	'si:mər	装模作样的人, 做作的人
-seeming	6	'si:miŋ	a. 表面上的	n. 外观
+seeming	1	'si:miŋ	a. 表面上的	n. 外观
 seemingly	3	'si:miŋli	adv. 看来似乎, 表面上看来
 seemliness	10	'si:mlinis	n. 适当, 恰当, 合乎礼节
 seemly	9	'si:mli	a. 适当的, 恰当的, 合适的, 好看的
-seems	10	si:mz	v. 好像, 仿佛（ seem的第三人称单数 ）
-seen	10	si:n	see的过去分词
+seems	1	si:mz	v. 好像, 仿佛（ seem的第三人称单数 ）	vi. 象是, 似乎
+seen	1	si:n	see的过去分词	vt. 看见, 查看, 参观, 游览, 理解, 知道, 同意	vi. 看, 观看, 注意, 知道, 考虑	n. 主教的职位
 seep	5	si:p	vi. 渗出, 渗流, 漏	n. 小泉, 水陆两用吉普车
 seepage	8	'si:pidʒ	n. 渗漏, 渗出物	[化] 渗流
-seeped	10	si:pt	v. （液体）渗( seep的过去式和过去分词 ); 渗透; 渗出; 漏出
+seeped	5	si:pt	v. （液体）渗( seep的过去式和过去分词 ); 渗透; 渗出; 漏出
 seeper	10	ˊsiːpә	n. 积水
-seeping	10	si:pɪŋ	v. （液体）渗( seep的现在分词 ); 渗透; 渗出; 漏出
-seeps	10	si:ps	n. （液体）渗( seep的名词复数 ); 渗透; 渗出; 漏出	v. （液体）渗( seep的第三人称单数 ); 渗透; 渗出; 漏出
+seeping	5	si:pɪŋ	v. （液体）渗( seep的现在分词 ); 渗透; 渗出; 漏出
+seeps	5	si:ps	n. （液体）渗( seep的名词复数 ); 渗透; 渗出; 漏出	v. （液体）渗( seep的第三人称单数 ); 渗透; 渗出; 漏出
 seepweed	10	'si:pwi:d	碱蓬草
 seepy	10	'si:pi	充满水分的, 排水不良的, 湿气很重的
 seer	7	'siә	n. 预言者, 先知, 幻想家
@@ -4456,15 +4456,15 @@ seerband	10	'siәbænd	印度缠头纱
 seeress	10	'siәris	n. 女预言家
 seerhand	10	'si:әhænd	细薄平纹布
 seerhandconat	10	,si:әhænd'kɔnæt	东南亚薄细布
-seers	10	siəz	n. 预言家, 先知者, 幻想家( seer的复数形式 )
+seers	7	siəz	n. 预言家, 先知者, 幻想家( seer的复数形式 )
 seersucker	8	'siәsʌkә	n. 绉条纹薄织物, 泡泡沙
 seesaw	7	'si:sɒ:	n. 跷跷板, 跷跷板游戏, 起伏交替的动作	a. 上下或前后摇动的, 交互的	vi. 玩跷跷板, 上下或来回摇动	vt. 使上下或来回摇动
-seesawed	10	ˈsi:ˌsɔ:d	v. 使上下（来回）摇动( seesaw的过去式和过去分词 ); 玩跷跷板, 上下（来回）摇动
-seesawing	10	ˈsi:ˌsɔ:ɪŋ	v. 使上下（来回）摇动( seesaw的现在分词 ); 玩跷跷板, 上下（来回）摇动
-seesaws	10	ˈsi:ˌsɔ:z	n. 跷跷板, 上下动( seesaw的名词复数 )	v. 使上下（来回）摇动( seesaw的第三人称单数 ); 玩跷跷板, 上下（来回）摇动
+seesawed	7	ˈsi:ˌsɔ:d	v. 使上下（来回）摇动( seesaw的过去式和过去分词 ); 玩跷跷板, 上下（来回）摇动
+seesawing	7	ˈsi:ˌsɔ:ɪŋ	v. 使上下（来回）摇动( seesaw的现在分词 ); 玩跷跷板, 上下（来回）摇动
+seesaws	7	ˈsi:ˌsɔ:z	n. 跷跷板, 上下动( seesaw的名词复数 )	v. 使上下（来回）摇动( seesaw的第三人称单数 ); 玩跷跷板, 上下（来回）摇动
 seethe	6	si:ð	vi. 冒泡, 沸腾	vt. 使煮沸, 使浸透	n. 翻腾
-seethed	10	si:ðd	v. （液体）沸腾( seethe的过去式和过去分词 ); 激动
-seethes	10	si:ðz	v. （液体）沸腾( seethe的第三人称单数 ); 激动
+seethed	6	si:ðd	v. （液体）沸腾( seethe的过去式和过去分词 ); 激动
+seethes	6	si:ðz	v. （液体）沸腾( seethe的第三人称单数 ); 激动
 seething	7	'si:ðiŋ	a. 沸腾的, 火热的
 seex	10	'si:ks	abbr. systems evaluation experiment 系统鉴定实验
 sefstromite	10	'sefstrәmait	钒钛铁矿
@@ -4483,7 +4483,7 @@ segmental	8	seg'mentl	a. 部分的, 断节的	[医] 节的, 段的, 分节的
 segmentalize	10	se^'mentәlaiz	vt.使分成部分,分割,[语]把…切分
 segmentary	9	'se^mәntәri	a. 部分的, 辅助的, 零碎的, 分割的, 弓形的, 分节的, 体节的, 环节的
 segmentation	6	.segmәn'teiʃәn	n. 分割, 割断, 细胞分裂	[计] 分段; 分割; 段式调度; 分段法
-segmented	7	seɡ'mentid. 'seɡmәntid	a. 分段的
+segmented	3	seɡ'mentid. 'seɡmәntid	a. 分段的
 segmentiform	10	,se^'mentifɔ:m	裂断状
 segmentocyte	10	se^'mentәsait	多形核白细胞
 segmentum	10	se^'mentәm	节, 段
@@ -4494,16 +4494,16 @@ segovia	9		n. (Segovia)人名；(德、西、葡)塞戈维亚	塞哥维亚
 segregant	10	'se^ri^ænt	v. 隔离
 segregate	6	'segrigeit	a. 分离的, 被隔离的	vi. 分离, 隔离, 分凝	vt. 使分离, 使隔离
 segregated	6		a. 被分离的, 被隔离的, 实行种族隔离政策的, 偏析的
-segregates	10	ˈseɡriɡeits	v. （使）分开( segregate的第三人称单数 ); 分离; 隔离; 隔离并区别对待（不同种族、宗教或性别的人）
-segregating	10	'segrɪˌgeɪtɪŋ	v. （使）分开( segregate的现在分词 ); 分离; 隔离; 隔离并区别对待（不同种族、宗教或性别的人）
+segregates	6	ˈseɡriɡeits	v. （使）分开( segregate的第三人称单数 ); 分离; 隔离; 隔离并区别对待（不同种族、宗教或性别的人）
+segregating	6	'segrɪˌgeɪtɪŋ	v. （使）分开( segregate的现在分词 ); 分离; 隔离; 隔离并区别对待（不同种族、宗教或性别的人）
 segregation	5	.segri'geiʃәn	n. 隔离, 偏析, 被隔离的部分, 种族隔离	[化] 分离; 分凝; 离析; 偏析; 分聚
 segregationist	7	,se^ri'^eiʃәnist	n. 种族隔离主义者
 segregative	10	'segrigeitiv	a. 分离的, 种族隔离的, 不喜交际的
 segregator	10	'segrigeitә	n. 分离者, 分离器	[医] 分隔采尿器
 segue	7	'se^wei, 'sei^wei	n. [用作指示语][音]继续
-segued	10	ˈseɡweid	v. （用作指示语）继续( segue的过去式和过去分词 )
-segueing	10	ˈseɡweiŋ	v. （用作指示语）继续( segue的现在分词 )
-segues	10	ˈseɡweiz	n. （用作指示语）继续( segue的名词复数 )	v. （用作指示语）继续( segue的第三人称单数 )
+segued	7	ˈseɡweid	v. （用作指示语）继续( segue的过去式和过去分词 )
+segueing	7	ˈseɡweiŋ	v. （用作指示语）继续( segue的现在分词 )
+segues	7	ˈseɡweiz	n. （用作指示语）继续( segue的名词复数 )	v. （用作指示语）继续( segue的第三人称单数 )
 seguidilla	10	,se^ә'di(:)ljә	塞吉迪里亚诗节(一种由四个或七个部分半韵的短诗行组成的西班牙体诗节)
 sei	9	sei. sai	n. 大须鲸；鰛鲸
 seicentist	10	sei'tʃentist	[意]17世纪的艺术家、文人
@@ -4531,8 +4531,8 @@ seiko	9		n. 日本精工株式会社（打印机生产商）
 seine	7	sein	n. 曳网, 拖地大网	vt. 用曳网围捕	vi. 用曳网捕鱼
 seined	10	'seɪnd	v. 用围网捕鱼( seine的过去式和过去分词 )
 seiner	10	'seɪnər	围网渔船, 使用围网捕鱼的人
-seines	10	'seɪnz	n. （捕鱼用）围网( seine的名词复数 )	v. 用围网捕鱼( seine的第三人称单数 )
-seining	10	'seɪnɪŋ	v. 用围网捕鱼( seine的现在分词 )
+seines	7	'seɪnz	n. （捕鱼用）围网( seine的名词复数 )	v. 用围网捕鱼( seine的第三人称单数 )
+seining	7	'seɪnɪŋ	v. 用围网捕鱼( seine的现在分词 )	n. 曳网, 拖地大网	vt. 用曳网围捕	vi. 用曳网捕鱼
 seiospore	10	'saiәuspɔ:	散落孢子
 seir	10	siә(r)	n. 预言家, 先知者, 幻想家
 seis	10	saiz	检波器, 地震检波器
@@ -4552,7 +4552,7 @@ seismogram	10	'saizmәgræm	n. 震波图
 seismograph	8	'saizmәgrɑ:f	n. 地震仪	[电] 地震计
 seismographer	10	saiz'mɔ^rәfә	n. 地震学者
 seismographic	10	saizmә'^ræfik	a. 地震学的, 地震记录的, 地震仪的
-seismographs	10	ˈsaizməɡrɑ:fs	n. 地震仪, 测震仪( seismograph的复数形式 )
+seismographs	8	ˈsaizməɡrɑ:fs	n. 地震仪, 测震仪( seismograph的复数形式 )
 seismography	10	saiz'mɔ^rәfi	n. 地震学, 地震记录法, 地震记录
 seismologic	10	,saizmə'lɔdʒik	a. 地震学的
 seismological	9	.saizmә'lɒdʒikl	a. 地震学上的
@@ -4576,11 +4576,11 @@ seize hold of	3		抓住, 占领
 seize on	3		抓住, 占有
 seize the power	3		夺取权力
 seize up	3		中止
-seized	8	'si:zd	v. 抓住( seize的过去式和过去分词 ); 逮捕; 捉拿; 俘获
+seized	3	'si:zd	v. 抓住( seize的过去式和过去分词 ); 逮捕; 捉拿; 俘获
 seizer	10	'si:zә	n. 抓的人, 捕捉器, 不动产占有人	[法] 捕捉者, 夺取者, 查封者
-seizes	10	si:ziz	v. 抓住( seize的第三人称单数 ); 逮捕; 捉拿; 俘获
+seizes	3	si:ziz	v. 抓住( seize的第三人称单数 ); 逮捕; 捉拿; 俘获
 seizin	10	'si:zin	n. 依法占有, 依法占有的财产
-seizing	7	'si:ziŋ	n. 抓, 夺, 捆绑
+seizing	3	'si:ziŋ	n. 抓, 夺, 捆绑
 seizor	10	'si:zә	n. 不动产占有人	[法] 占有人, 扣押者, 查封人
 seizure	5	'si:ʒә	n. 捕获, 夺取, 占领, 捕获物, 没收, 充公	[医] 发作; 癫痫发作
 sejant	10	'si:dʒәnt	a. 伸直前脚而坐的
@@ -4633,7 +4633,7 @@ select school	2		私立学校
 select society	2		上流社会
 select thread	4		选择线程
 selectable	9		[计] 可选择的
-selected	4	si'lektid	a. 挑选出来的, 精选的	[计] 被选的
+selected	2	si'lektid	a. 挑选出来的, 精选的	[计] 被选的
 selectee	9	si.lek'ti:	n. 征召员
 selectin	10	sɪ'lektɪn	选择蛋白
 selection	2	si'lekʃәn	n. 选择, 选文, 精选品	[医] 选择, 淘汰
@@ -4652,7 +4652,7 @@ selectode	10	si'lektәud	变互导管, 变跨导管
 selectomycin	10	si,lektә'maisin	螺旋霉素
 selector	5	si'lektә	n. 选择者, 选择器	[计] 选择器
 selectorate	10	si'lektәrәt	n. (政党的)代表选举团
-selectors	10	sɪ'lektəz	n. 选择者, 选择器( selector的复数形式 )
+selectors	5	sɪ'lektəz	n. 选择者, 选择器( selector的复数形式 )
 selectric	10	si'lektrik	n. 电动打字机
 selectrode	10	si'lektrәud	选择(性)电极
 selena	10	si'linə	n. 哭泣的玫瑰（电影名）；萨琳娜（女子名, 特指著名歌手）
@@ -5142,18 +5142,18 @@ sell up	1		卖完, 为还债而变卖
 sell well	1		销路广
 sell-off	7		n. (证券的)跌价
 sell-out	7		n. 客满的演出, 售完, 客满, 售缺, (非正式)出卖, 背叛
-sell-outs	10	'selaut	n. 出卖, 背叛；票已售完
+sell-outs	7	'selaut	n. 出卖, 背叛；票已售完
 sell-through	10	sel θru:	a. （预录带等）只供销售不供租借的
 sellable	9	'selәbl	a. 适于销售的
 sellanders	10	'selәndәz	[复]n.=sallenders[变体]
 sellars	8		n. (Sellars)人名；(英)塞拉斯
 selleck	9		赛莱克（人名）
 seller	3	'selә	n. 销售者	[化] 卖方
-sellers	7		n. 塞勒斯（姓氏）
-selling	4	'seliŋ	a. 卖的, 销路好的, 出售的	[经] 卖盘, 出售, 销路好
+sellers	3		n. 塞勒斯（姓氏）
+selling	1	'seliŋ	a. 卖的, 销路好的, 出售的	[经] 卖盘, 出售, 销路好
 selling climax	4	ˈseliŋ ˈklaimæks	（证券）抛售顶点
-selling point	4	ˈseliŋ pɔint	n. （有助于推销的）货品的特点或优点
-selling race	4	ˈseliŋ reis	为拍卖马而举行的赛马（优胜的马赛后立即公开拍卖）
+selling point	1	ˈseliŋ pɔint	n. （有助于推销的）货品的特点或优点
+selling race	1	ˈseliŋ reis	为拍卖马而举行的赛马（优胜的马赛后立即公开拍卖）
 selling-plater	10	'seliŋ,pleitə	n. 拍卖赛马的参赛马；能力有限的人；价值有限的东西
 selloff	10	'sel,ɔf	n. 卖清存货；清除存货（廉价出售）
 sellotape	7		n. 透明胶带
@@ -5171,7 +5171,7 @@ selvaged	10	'selvidʒd	a. 有织边的
 selvagee	10	.selvi'dʒi:	n. 绕匝索套
 selvedge	10	'selvidʒ	n. 织边, 镶边
 selvedged	10	'selvidʒ	n. 布边, 织边；(织物、纸等的)切边, 余边
-selves	10	selvz	自己, 自我, 本性, 本质, 私心, 本人
+selves	3	selvz	自己, 自我, 本性, 本质, 私心, 本人
 selwyn	7	'selwin	n. 塞尔温（男子名）
 selznick	9		塞尔兹尼克(人名)
 sem	8		abbr. 标准电子组件（Standard Electronic Modules）
@@ -5187,10 +5187,10 @@ semantics	5	si'mæntiks	n. [语]语义学；语义论
 semantide	10	'semәntaid	带信息分子
 semantization	10	,semәntai'zeiʃәn	语义化
 semaphore	8	'semәfɒ:	n. 信号, 臂板信号, 旗语	vt. 用信号联络	vi. 打信号, 发旗语	[计] 信号; 号志; 信号灯
-semaphored	10	ˈseməˌfɔ:d	v. 发出信号, 打旗语( semaphore的过去式和过去分词 )
-semaphores	10	ˈseməˌfɔ:z	n. 臂板信号系统, （铁道）臂板信号装置( semaphore的名词复数 )	v. 发出信号, 打旗语( semaphore的第三人称单数 )
+semaphored	8	ˈseməˌfɔ:d	v. 发出信号, 打旗语( semaphore的过去式和过去分词 )
+semaphores	8	ˈseməˌfɔ:z	n. 臂板信号系统, （铁道）臂板信号装置( semaphore的名词复数 )	v. 发出信号, 打旗语( semaphore的第三人称单数 )
 semaphoric	10	,semә'fɔrik,-'fɔ:-	a. 信号灯的, 信号装置的, (用)旗语通信的
-semaphoring	10	ˈseməˌfɔ:ɪŋ	v. 发出信号, 打旗语( semaphore的现在分词 )
+semaphoring	8	ˈseməˌfɔ:ɪŋ	v. 发出信号, 打旗语( semaphore的现在分词 )
 semasiography	10	si,meisi'ɔ^rәfi	会意文字, 意符文字
 semasiology	10	si,meisi'ɔlәdʒi	n. 语义学
 sematic	10	si'mætik	a. 令人警惕的, 警告的, 使警戒的
@@ -5216,7 +5216,7 @@ sementera	10	,seimәn'teirә	[菲]耕种了的田地
 semenuria	10	,si:mә'njuәriә	精液尿
 semester	4	si'mestә	n. 学期
 semester hour	4		学期课时
-semesters	10	siˈmestəz	n. （尤指美国的大专院校的）学期( semester的复数形式 )
+semesters	4	siˈmestəz	n. （尤指美国的大专院校的）学期( semester的复数形式 )
 semet	10	si'met	花药
 semi	6	'semi	[计] 半
 semi-annual	10	'semɪ'ænjʊəl	adj. （发生、出版等）半年一次的
@@ -5234,7 +5234,7 @@ semi-detached	10	ˈsemi dɪˈtætʃt	a. （房屋）半独立式的, 与他屋�
 semi-enclosed	10	'semɪenkl'əʊzd	半封闭的
 semi-final	7	ˈsemi:ˌfaɪnəl, ˈsemaɪ-	n. 半决赛; 准决赛; 复赛
 semi-finalist	10	ˈsemi ˈfaɪnəlɪst	n. 半决赛选手；半决赛参赛队
-semi-finals	10	'semɪf'aɪnlz	n. 半决赛( semi-final的复数形式 )
+semi-finals	7	'semɪf'aɪnlz	n. 半决赛( semi-final的复数形式 )
 semi-liquid	10	'semɪl'ɪkwɪd	半液体的
 semi-manufacture	10	'semɪmænjʊf'æktʃər	半成品
 semi-natural	10	'semɪn'ætʃrəl	半野生
@@ -5278,7 +5278,7 @@ semiblind	10	,semi'blaind,,semai-	a. 半盲的
 semibrachiator	10	,semi'breikieitә(r),,semai-	n. 半臂跃动物
 semibreadth	10	'semi'bredθ	半宽度
 semibreve	10	'semibri:v	n. 全音符
-semibreves	10	ˈsemibri:vz	n. 全音符( semibreve的复数形式 )
+semibreves	10	ˈsemibri:vz	n. 全音符( semibreve的复数形式 )	n. 全音符
 semibright	10	'semi'brait	半光亮的, 半光泽的
 semibull	10	'semibjl,'semai-	n. [宗]准诏书(教皇于选任后加冕前颁布,只盖一半玺印)
 semicarbazide	10	'semi'kɑ:bәzaid	氨基脲
@@ -5293,7 +5293,7 @@ semichina	10	'semi'tʃainә	低温烧制的瓷器
 semichorus	10	'semi'kɒ:rәs	n. 半部合唱, 半部合唱曲
 semicircle	7	'semi.sә:kl	n. 半圆形
 semicircled	10	'semɪsɜːkl	n. 半圆,半圆弧;半圆形[亦作 semicircumference]；半圆形之物
-semicircles	10	ˈsemɪˌsɜ:kəlz	n. 半圆形, 半圆形的周长, 半圆形的东西( semicircle的复数形式 )
+semicircles	7	ˈsemɪˌsɜ:kəlz	n. 半圆形, 半圆形的周长, 半圆形的东西( semicircle的复数形式 )
 semicircular	8	.semi'sә:kjulә	a. 半圆的	[医] 半环形的
 semicirque	10	'semis\\\\:k,'semai-	n. <诗>半圆形
 semicivilized	10	'sem'sivilaizd	a. 半文明的, 半开化的
@@ -5315,7 +5315,7 @@ semicompreg	10	'semi'kɔmpre^	半压缩木
 semicon	10	'semikɔn	半导体
 semiconductivity	10	'semi,kɔndʌk'tiviti	半导性, 半导率
 semiconductor	5	.semikәn'dʌktә	n. 半导体	[化] 半导体
-semiconductors	10	semɪkən'dʌktəz	n. <物>半导体( semiconductor的复数形式 )
+semiconductors	5	semɪkən'dʌktəz	n. <物>半导体( semiconductor的复数形式 )
 semiconic	10	,semi'kɔnik,,semai-	a. 半圆锥形的
 semiconnate	10	'semi'kɔneit	半合生的
 semiconscious	10	semi'kɒnʃәs	a. 半意识的	[医] 半意识的, 半清醒的
@@ -5367,7 +5367,7 @@ semifeudal	10	'semi'fju:dl	a. 半封建的
 semifictional	10	,semi'fikʃәnәl,,semai-	a. 半虚构的
 semifinal	5	.semi'fainl	n. 半决赛
 semifinalist	10	.semi'fainәlist	n. 半决赛选手
-semifinals	10	semɪ'faɪnlz	半决赛
+semifinals	5	semɪ'faɪnlz	半决赛
 semifinished	10	'semi'finiʃt	a. 经轧制的	[机] 半完成的
 semifinishing	10	'semi'finiʃiŋ	半精加工
 semifitted	10	,semi'fitid,,semai-	a. (衣服)半紧身的
@@ -5433,9 +5433,9 @@ seminal	6	'seminl	a. 精液的, 种子的, 生殖的	[医] 种子的; 精液的
 seminality	10	semɪ'nælɪtɪ	种子[精液]性
 seminar	3	'seminɑ:	n. 研究班, 专题讨论会	[经] 讨论会, 专家讨论会
 seminarian	7	.semi'nєәriәn	n. 神学院学生
-seminaries	10	ˈseməˌneri:z	n. 神学院( seminary的名词复数 ); 中等学校; 神学院学生
+seminaries	5	ˈseməˌneri:z	n. 神学院( seminary的名词复数 ); 中等学校; 神学院学生
 seminarist	10	'seminәrist	n. 神学院学生
-seminars	10	'semɪnɑ:z	n. 研讨班( seminar的复数形式 ); 研讨小组; 研讨会; 培训会
+seminars	3	'semɪnɑ:z	n. 研讨班( seminar的复数形式 ); 研讨小组; 研讨会; 培训会
 seminary	5	'seminәri	n. 神学院, 发源地
 seminase	10	'semineis	半酶(琼脂中的一种酶)
 seminate	8	'semineit	vt.播种于, 传播,散布
@@ -5471,7 +5471,7 @@ semiotic	7	.semi'ɒtik	a. 符号学的, 症状的	[医] 症状的; 特殊的
 semiotical	10	,semi'ɔtikәl	a. 症状学的, 符号学的
 semiotician	9		n. 符号学者
 semioticist	10	,si:mi'ɔtisist	n. 符号学家
-semiotics	8	.semi'ɒtiks	n. 符号论, 症状学	[计] 符号语言学; 形式语言学
+semiotics	7	.semi'ɒtiks	n. 符号论, 症状学	[计] 符号语言学; 形式语言学
 semioutdoor	10	'semi'autdɔ:	半露天的, 半户外的
 semioval	10	,semi'әjvәl,,semai-	a. 半椭圆形的
 semioviparous	10	.semiәu'vipәrәs	a. 半卵生的
@@ -5522,7 +5522,7 @@ semirigid	10	.semi'ridʒid	a. 半刚性的
 semirotary	10	,semi'rәutәri	半回转的, 摇摆半周的
 semiround	10	'semi'raund	a. 半圆的
 semirural	10	,semi'rjәrәl,,semai-	a. 半农村的, 半农业的
-semis	10	'semis	n. 半制成品
+semis	6	'semis	n. 半制成品
 semisacerdotal	10	'semi,sæsә'dәjtәl,'semai-	a. 半教士的
 semisacred	10	,semi'seikrid,,semai-	a. 半神圣的,半宗教(性)的
 semisagittate	10	'semi'sædʒiteit	半箭头形的
@@ -5580,7 +5580,7 @@ semitight	10	'semi'tait	半密封的
 semitism	10	,semitizəm; 'si:-	n. 闪族人特质；闪族语
 semitonal	10	,semi'tәjnәl,,semai-	a. [音](含)半音的
 semitone	8	'semitәun	n. 半音, 半音程	[电] 半音
-semitones	10	ˈsemitəunz	n. 半音, 半音程( semitone的复数形式 )
+semitones	8	ˈsemitəunz	n. 半音, 半音程( semitone的复数形式 )
 semitonic	10	,semi'tɔnik,,semai-	a. [音](含)半音的
 semitotalitarian	10	'semi,tәjtæli'teәriәn,'semai-	a. 半极权主义的
 semitragic	10	,semi'trædʒik,,semai-	a. 半悲剧的
@@ -5634,7 +5634,7 @@ senate house	2		n. 参议院议厅,评议员办公室
 senator	3	'senәtә	n. 参议员, (某些大学的)理事	[法] 参议员, 上议员
 senatorial	7	.senә'tɒ:riәl	a. 参议院的, 由参议员组成的	[法] 上议院的, 参议院的, 参议员的
 senatorian	10	,senә'tɔ:riәn	a. (古罗马)元老院的,元老院议员的
-senators	10	ˈsenətəz	n. 参议员( senator的复数形式 )
+senators	3	ˈsenətəz	n. 参议员( senator的复数形式 )	n. 参议员, (某些大学的)理事	[法] 参议员, 上议员
 senatorship	10	'senәtәʃip	n. 参议员之职
 senatus	10	si'neitәs	(古罗马的)元老院
 send	1	send	vt. 发送, 使进入, 寄, 派遣, 发射, 使陷于	vi. 寄信, 派人, 播送	n. (船的)上升运动	[计] 发送
@@ -5666,8 +5666,8 @@ sendal	10	'sendl	n. 森德尔绸; 森德尔绸衣服
 sended	10	send	vt. 打发, 派遣, 差遣, 派…前去(请人等)：；使前往；使进入(to ):	vi. 派遣；发出, 派人：；【电子学】发信号	a. [仅用作定语]用于发送的
 sendee	10	sen'di:	n. 接收人,收件人
 sender	6	'sendә	n. 寄件人, 发报机	[经] 送货人, 发送者
-senders	10	ˈsendəz	n. 寄件人( sender的复数形式 ); 发报机; 发话机; 发送人
-sending	7	'sendiŋ	n. 发送, 派遣, 发射, 信件, 神赐, 天降	[计] 发送
+senders	6	ˈsendəz	n. 寄件人( sender的复数形式 ); 发报机; 发话机; 发送人
+sending	1	'sendiŋ	n. 发送, 派遣, 发射, 信件, 神赐, 天降	[计] 发送
 sendoff	10	ˈsɛndˌɒf	n. 送行，欢送
 sendout	10	'sendaut	n. 输出量
 sendust	10	'sendʌst	铝硅铁粉, 山达斯特合金, 铁硅铝磁合金
@@ -5739,11 +5739,11 @@ sensationalism	7	sen'seiʃәnәliz(ә)m	n. 故意使用的煽情手段, 耸人�
 sensationalist	8	sen'seiʃənәlist	n. 爱采用耸人听闻手法的人, 感觉论者
 sensationalistic	8		a. sensationalist的变形
 sensationalize	8	sen'seiʃәn,laiz	vt. 使引起轰动, 耸人听闻地报道, 耸人听闻地描绘	[法] 使引起轰动, 耸人听闻的报导
-sensationalized	9	senˈseiʃənˌlaizd	v. 使引起轰动, 以耸人听闻的手法处理( sensationalize的过去分词 )
+sensationalized	8	senˈseiʃənˌlaizd	v. 使引起轰动, 以耸人听闻的手法处理( sensationalize的过去分词 )
 sensationalizes	10	senˈseiʃənˌlaiziz	v. 使引起轰动，以耸人听闻的手法处理( sensationalize的第三人称单数 )
 sensationalizing	10	senˈseiʃənˌlaizɪŋ	v. 使引起轰动，以耸人听闻的手法处理( sensationalize的现在分词 )
 sensationally	9		耸人听闻地
-sensations	10	senˈseiʃənz	n. 感觉( sensation的复数形式 ); 感受; 知觉; 激动
+sensations	3	senˈseiʃənz	n. 感觉( sensation的复数形式 ); 感受; 知觉; 激动
 sensatory	10	'sensәtəri	a. 感觉的, 感官的
 sense	1	sens	n. 感应, 感觉, 感官, 意识, 观念, 情理, 知觉, 理智	vt. 感觉, 觉察, 检测	[计] 阅读; 检测
 sense cell	1		感觉细胞
@@ -5770,7 +5770,7 @@ senseless	6	'senslis	a. 无感觉的, 无意识的, 不省人事的
 senselessly	8	'senslisli	毫无知觉地; 无意识地; 不省人事地
 senselessness	9		无知觉; 无意义
 sensibilia	10	,sensi'biliә	[复] n.可被感知的事物
-sensibilities	10	ˌsensəˈbɪlɪti:z	n. 识别力( sensibility的名词复数 ); 敏感性; 灵敏性; （易生气或易受刺激的）感情
+sensibilities	4	ˌsensəˈbɪlɪti:z	n. 识别力( sensibility的名词复数 ); 敏感性; 灵敏性; （易生气或易受刺激的）感情
 sensibility	4	.sensi'biliti	n. 感性, 感觉, 情感	[医] 感觉性, 感受性; 感觉, 感觉能力
 sensibilize	10	'sensibilaiz	vt.使感觉敏锐
 sensible	3	'sensәbl	a. 有感觉的, 敏感的, 明智的	[医] 可感觉的
@@ -5780,22 +5780,22 @@ sensible idea	3		明智的想法
 sensibly	5	'sensәbli	adv. 容易感知地；聪明地；明显地
 sensiferous	10	'sensɪfərəs	传导感觉的
 sensile	10	'sensail	可感觉的, 感觉出的
-sensing	7	'sensiŋ	n. 测向, 偏航显示	[电] 测知
+sensing	1	'sensiŋ	n. 测向, 偏航显示	[电] 测知
 sensitisation	10	,sensitai'zeiʃən;-ti'z-	n. <主英>=sensitization
 sensitise	8	'sensitaiz	v. <主英> = sensitize
-sensitised	9	'sensitaiz	vt. 使敏感（等于sensitize）	vi. 变得敏感（等于sensitize）
+sensitised	8	'sensitaiz	vt. 使敏感（等于sensitize）	vi. 变得敏感（等于sensitize）
 sensitiser	10	'sensitaizә(r)	n. <主英> = sensitizer
-sensitising	10	sen'sɪtɪsɪŋ	n. 感光
+sensitising	8	sen'sɪtɪsɪŋ	n. 感光
 sensitive	3	'sensitiv	a. 敏感的, 易感的, 灵敏的, 感光的	[机] 敏感的, 灵敏的, 感度高的
 sensitive plant	3		含羞草
 sensitively	7		adv. 易感知地；敏感地
-sensitivities	10	ˌsensɪˈtɪvɪti:z	n. 敏感( sensitivity的复数形式 ); 敏感度; 体贴; 体恤
+sensitivities	3	ˌsensɪˈtɪvɪti:z	n. 敏感( sensitivity的复数形式 ); 敏感度; 体贴; 体恤
 sensitivity	3	.sensә'tiviti	n. 敏感, 灵敏度	[计] 灵敏度
 sensitization	8	.sensitai'zeiʃәn	n. 敏感化, 致敏作用	[化] 敏化作用; 致敏作用
 sensitize	7	'sensitaiz	vt. 使敏感, 使具有感光性	vi. 变得敏感
-sensitized	9	'sensitaizd	a. 敏化的；激活的
+sensitized	7	'sensitaizd	a. 敏化的；激活的
 sensitizer	10	'sensi,taizә	n. 敏化剂, 激敏物	[化] 敏化剂; 光敏剂
-sensitizes	10	ˈsensitaiziz	v. 使某事物或某人敏感( sensitize的第三人称单数 ); （摄影）使（胶片、纸等）易于感光
+sensitizes	7	ˈsensitaiziz	v. 使某事物或某人敏感( sensitize的第三人称单数 ); （摄影）使（胶片、纸等）易于感光
 sensitizin	10	'sensitaizin	过敏原
 sensitogram	10	'sensitә,^ræm	感光度图
 sensitometer	10	,sensi'tɔmitә	n. 感光计, 曝光表	[化] 感光计
@@ -5826,16 +5826,16 @@ sensum	10	'sensәm	n. [哲]感觉材料
 sensuous	6	'senʃuәs	a. 感觉上的, 使感官以快感的, 敏感的
 sensuously	8	'senʃʊəslɪ	adv. 感觉上
 sensuousness	9	'senʃʊəsnəs	n. 知觉
-sent	10	sent	send的过去式和过去分词
+sent	1	sent	send的过去式和过去分词	vt. 发送, 使进入, 寄, 派遣, 发射, 使陷于	vi. 寄信, 派人, 播送	n. (船的)上升运动
 sente	10	'senti:	n. 森梯（莱索托王国辅币名）
 sentence	2	'sentәns	n. 句子, 命题, 宣判	vt. 宣判, 判决	[计] 句子
 sentence fragment	3	ˈsentəns ˈfræɡmənt	句子片段
 sentence stress	2	ˈsentəns stres	n. 句中重读
-sentenced	9	ˈsentənst	v. 宣判, 判决( sentence的过去式和过去分词 )
+sentenced	2	ˈsentənst	v. 宣判, 判决( sentence的过去式和过去分词 )
 sentencehood	10	'sentənshjd	n. [语]完整句状态
 sentencer	8	'sentənsə	n. 宣判者；判决
-sentences	8	ˈsentənsiz	n. [律]判决, 宣判; 句子（ sentence的名词复数 ）	v. 宣判, 判决（ sentence的第三人称单数 ）
-sentencing	6		[法] 判决, 宣判
+sentences	2	ˈsentənsiz	n. [律]判决, 宣判; 句子（ sentence的名词复数 ）	v. 宣判, 判决（ sentence的第三人称单数 ）
+sentencing	2		[法] 判决, 宣判
 sententia	10	sen'tenʃiә	n. [常作 sententiae]警句, 格言
 sentential	9	sen'tenʃәl	a. 判决的, 命题的, 句子的
 sententious	9	sen'tenʃәs	a. 简洁的, 警句的, 富于格言的
@@ -5852,18 +5852,18 @@ sentimentalist	8	senti'mentәlist	n. 感伤主义者
 sentimentalities	10	ˌsentimenˈtælitiz	n. 多愁善感，感伤癖( sentimentality的名词复数 )
 sentimentality	7	.sentimen'tæliti	n. 多愁善感	[医] 情感生活
 sentimentalize	9	.senti'mentәlaiz	vi. 流于感伤	vt. 使感伤
-sentimentalized	10	ˌsentiˈmentəlaizd	v. 伤感( sentimentalize的过去式和过去分词 )
-sentimentalizes	10	ˌsentiˈmentəlaiziz	v. 伤感( sentimentalize的第三人称单数 )
-sentimentalizing	10	ˌsentiˈmentəlaizɪŋ	v. 伤感( sentimentalize的现在分词 )
+sentimentalized	9	ˌsentiˈmentəlaizd	v. 伤感( sentimentalize的过去式和过去分词 )
+sentimentalizes	9	ˌsentiˈmentəlaiziz	v. 伤感( sentimentalize的第三人称单数 )
+sentimentalizing	9	ˌsentiˈmentəlaizɪŋ	v. 伤感( sentimentalize的现在分词 )
 sentimentally	9	ˌsentɪ'mentəlɪ	adv. 富情感地
-sentiments	10	'sentɪmənts	n. （基于情感的）观点( sentiment的复数形式 ); （对怜悯、怀旧等的）柔情; （失之过度或不恰当的）伤感; 态度或
+sentiments	4	'sentɪmənts	n. （基于情感的）观点( sentiment的复数形式 ); （对怜悯、怀旧等的）柔情; （失之过度或不恰当的）伤感; 态度或
 sentimo	10	'sentimәu	n. 分(菲律宾辅币名)
 sentinel	7	'sentinl	n. 哨兵, 标记	vt. 警戒, 守卫	[计] 标记
-sentinelled	10	'sentɪn(ə)l	n. 看守者；哨兵；步哨	vt. 警卫, 守卫；警戒：；在…放哨；在…设岗哨
+sentinelled	7	'sentɪn(ə)l	n. 看守者；哨兵；步哨	vt. 警卫, 守卫；警戒：；在…放哨；在…设岗哨
 sentinelling	10	'sentɪn(ə)l	n. 看守者；哨兵；步哨	vt. 警卫, 守卫；警戒：；在…放哨；在…设岗哨
-sentinels	10	ˈsentənəlz	n. 岗哨, 哨兵( sentinel的复数形式 )
+sentinels	7	ˈsentənəlz	n. 岗哨, 哨兵( sentinel的复数形式 )
 sentisection	10	,senti'sekʃәn	活体解剖
-sentries	10	ˈsentriz	n. 哨兵, 步兵( sentry的复数形式 )
+sentries	6	ˈsentriz	n. 哨兵, 步兵( sentry的复数形式 )	n. 哨兵, 看守	vt. 设岗哨	vi. 站岗, 放哨
 sentron	10	'sentrɔn	防阴极回轰式磁控管(短波电子管), 防阴极反加热式磁控管A-type sentron A型仙台放电管
 sentry	6	'sentri	n. 哨兵, 看守	vt. 设岗哨	vi. 站岗, 放哨
 sentus	10	'sentәs	(pl. sentusi)毛刺
@@ -5888,19 +5888,19 @@ separate oneself from	5		脱离,和…分开
 separate out	2	ˈsepəreit aut	分开, 隔开
 separate school	2		非公立学校,私立学校,教会学校
 separate text with	2		文本分隔符
-separated	6	'sepәreitid	a. 分居；分开的；不在一起生活的
+separated	2	'sepәreitid	a. 分居；分开的；不在一起生活的
 separately	3	'sepәrәtli	adv. [表]分开, 不相连, 分隔, 分离, 不同, 单独, 独立, 各自, 各别, 脱离肉体, 灵魂	[计] 分离地
 separateness	7	'sepәritnis	n. 分开, 分离, 单独
-separates	10	ˈseprəts	n. 可搭配穿着的女服	v. 分开( separate的第三人称单数 ); （使）分离; 区分; 隔开
-separating	7	'sepәreitiŋ	[计] 分离的, 分隔的
+separates	2	ˈseprəts	n. 可搭配穿着的女服	v. 分开( separate的第三人称单数 ); （使）分离; 区分; 隔开
+separating	2	'sepәreitiŋ	[计] 分离的, 分隔的
 separation	3	.sepә'reiʃәn	n. 分离, 分居, 缺口, 退职	[化] 分离
 separation anxiety	3	ˌsepəˈreɪʃən ænˈzaiəti	分离焦虑
 separationist	10	,sepə'reiʃənist	n. 主张脱离者, 主张分裂者
-separations	10	sepə'reɪʃnz	n. 分离, 分开, 隔开, 分割, 隔离( separation的复数形式 ); 分居, 离别; 主张脱离[分裂]者
+separations	3	sepə'reɪʃnz	n. 分离, 分开, 隔开, 分割, 隔离( separation的复数形式 ); 分居, 离别; 主张脱离[分裂]者
 separatism	7	'sepәrәtizm	n. 分离主义
 separatist	6	'sepәreitist	n. 分离主义者, 独立派
 separatistic	10	,sepərə'tistik	a. separatist的变形
-separatists	10	ˈsepəreitists	n. 分离主义者, 独立派( separatist的复数形式 )
+separatists	6	ˈsepəreitists	n. 分离主义者, 独立派( separatist的复数形式 )
 separative	10	'sepәreitiv	a. 倾向分离的, 倾向的, 引起分离的
 separatography	10	,sepәrә'tɔ^rәfi	无色化合物的吸附分离
 separator	8	'sepәreitә	n. 区分者, 从事分离的人, 分离器	[计] 分隔符
@@ -5914,7 +5914,7 @@ sepharose	10	'sefәrәus	琼脂糖(凝胶)
 sepia	7	'si:pjә	n. 乌贼, 乌贼墨颜料, 深褐色, 乌贼汁	a. 乌贼墨色的, 使用乌贼墨颜料的
 sepiaceous	10	'si:piәsiәus	淡墨色的
 sepiae	10	'si:pii:	n. 乌贼( sepia的名词复数 ); 乌贼属; 乌贼的墨; 颜料
-sepias	10	ˈsi:pjəz	n. 乌贼( sepia的名词复数 ); 乌贼属; 乌贼的墨; 颜料
+sepias	7	ˈsi:pjəz	n. 乌贼( sepia的名词复数 ); 乌贼属; 乌贼的墨; 颜料
 sepiment	10	'si:pimәnt	隔膜, 隔壁, 篱栅
 sepium	10	'si:piәm	乌贼骨, 海螵蛸
 sepoy	8	'si:pɒi	n. 印度兵
@@ -5991,7 +5991,7 @@ septometer	10	sep'tɔmitә	鼻中隔厚度计
 septoplasty	10	septəʊp'læstɪ	鼻中隔成形术
 septorhinoplasty	10	septəhɪ'nɒplæstɪ	鼻中隔鼻成形术
 septuagenarian	9	septjjәdʒi'neәriәn	a. 七十至七十九岁的	n. 七十至七十九岁的人
-septuagenarians	10	septjuədʒiˈneəriənz	n. 七十岁老者( septuagenarian的复数形式 )
+septuagenarians	9	septjuədʒiˈneəriənz	n. 七十岁老者( septuagenarian的复数形式 )
 septuagenary	10	septʃu'ædʒәnәri	a. 七十几岁的
 septulum	10	'septjulәm	小隔膜, 小隔
 septum	8	'septәm	n. 隔膜	[化] 隔膜; 隔片; 隔墙; 隔板
@@ -6009,7 +6009,7 @@ sepulchering	10	ˈsepəlkərɪŋ	v. 埋葬( sepulcher的现在分词 )
 sepulchral	8	si'pʌkrәl	a. 坟墓的, 埋葬的
 sepulchre	8	'sepәlkә	n. 坟墓	vt. 埋葬
 sepulchred	10	ˈsepəlkəd	v. 坟墓( sepulchre的过去式和过去分词 )
-sepulchres	10	ˈsepəlkəz	n. 坟墓( sepulchre的复数形式 )
+sepulchres	8	ˈsepəlkəz	n. 坟墓( sepulchre的复数形式 )	n. 坟墓	vt. 埋葬
 sepulchring	10	ˈsepəlkərɪŋ	v. 坟墓( sepulchre的现在分词 )
 sepultate	10	'sepәlteit	埋生的
 sepulture	10	'sepәltʃә	n. 埋葬, 坟墓
@@ -6020,25 +6020,25 @@ sequal	10	'si:kwəl	结构化查询语言
 sequel	5	'si:kwәl	n. 继续, 续集, 后果	[计] 结构的英语查询语言
 sequela	8	si'kwi:lә	n. 结果, 后遗症	[医] 后遗症, 后发病, 遗患
 sequelize	10	'si:kwәlaiz	(作品等)写续篇, (电影等)拍连续集
-sequels	10	ˈsi:kwəlz	n. 继续( sequel的复数形式 ); 续集; 结局; 余波
+sequels	5	ˈsi:kwəlz	n. 继续( sequel的复数形式 ); 续集; 结局; 余波
 sequencable	10	'si:kwәnsәbl	可排序的
 sequence	2	'si:kwәns	n. 序列, 续发事件, 顺序, 连续	vt. 按顺序排好	[计] 顺序
-sequenced	8		vt. 使按顺序排列, 安排顺序（sequence的过去式与过去分词形式）
+sequenced	2		vt. 使按顺序排列, 安排顺序（sequence的过去式与过去分词形式）
 sequencer	8	'si:kwәnsә	n. 程序装置	[计] 音序器
-sequences	10	ˈsi:kwənsiz	n. 后果( sequence的名词复数 ); （纸牌中的）顺牌; 有关联的一组事物; （电影中表现同一主题或场面的）一组镜头
-sequencing	6	'si:kwәnsiŋ	[计] 排序; 定序
+sequences	2	ˈsi:kwənsiz	n. 后果( sequence的名词复数 ); （纸牌中的）顺牌; 有关联的一组事物; （电影中表现同一主题或场面的）一组镜头
+sequencing	2	'si:kwәnsiŋ	[计] 排序; 定序
 sequent	8	'si:kwәnt	n. 后果, 随之而来的事	a. 连续的, 结果的
 sequential	5	si'kwenʃәl	a. 继续的, 后果的	[计] 顺序的
 sequentially	7	si'kwenʃәli	adv. 继续地, 从而	[电] 循序地
 sequester	7	si'kwestә	vt. 使隐退, 使隔绝, 扣押, 没收	[化] 螯合剂; 多价螯合剂
-sequestered	8	si'kwestәd	a. 隐退的, 幽静的, 偏僻的
-sequestering	10	sɪˈkwestərɪŋ	v. 使隔绝, 使隔离( sequester的现在分词 ); <律>扣押
-sequesters	10	sɪˈkwestəz	v. 使隔绝, 使隔离( sequester的第三人称单数 ); <律>扣押
+sequestered	7	si'kwestәd	a. 隐退的, 幽静的, 偏僻的
+sequestering	7	sɪˈkwestərɪŋ	v. 使隔绝, 使隔离( sequester的现在分词 ); <律>扣押
+sequesters	7	sɪˈkwestəz	v. 使隔绝, 使隔离( sequester的第三人称单数 ); <律>扣押
 sequestrable	10	si'kwestrәbl	a. 可隔绝的, 可分离的, 可扣押的, 可没收的	[法] 可查封的, 可没收的, 可扣押的
 sequestrate	9	si'kwestreit	vt. 扣押, 没收	[法] 扣押, 没收, 把系争物交第三者保管
-sequestrated	10	ˈsi:kwɪˌstreɪtid	v. 没收, 接收( sequestrate的过去式和过去分词 ); 扣押（债务人的房产等）
-sequestrates	10	ˈsi:kwɪˌstreɪts	v. 没收, 接收( sequestrate的第三人称单数 ); 扣押（债务人的房产等）
-sequestrating	10	ˈsi:kwɪˌstreɪtɪŋ	v. 没收, 接收( sequestrate的现在分词 ); 扣押（债务人的房产等）
+sequestrated	9	ˈsi:kwɪˌstreɪtid	v. 没收, 接收( sequestrate的过去式和过去分词 ); 扣押（债务人的房产等）
+sequestrates	9	ˈsi:kwɪˌstreɪts	v. 没收, 接收( sequestrate的第三人称单数 ); 扣押（债务人的房产等）
+sequestrating	9	ˈsi:kwɪˌstreɪtɪŋ	v. 没收, 接收( sequestrate的现在分词 ); 扣押（债务人的房产等）
 sequestration	7	,si:kwe'streiʃən,,si:kwә-,,se-,si,kwe-	[化] 螯合作用; 多价螯合作用	[医] 死骨形成; 隔离, 分离	[经] 查封, 扣押
 sequestrator	10	'si:kwestreitә	n. 有争议财产的暂行保管人, 扣押令执行者
 sequestrectomy	10	,si:kwes'trektәmi	n. 死骨切除(术)
@@ -6046,8 +6046,8 @@ sequestrotomy	10	,si:kwes'trɔtәmi	n. 死骨切除(术)
 sequestrum	10	si'kwestrәm	n. 死骨(片)	[医] 死骨
 sequin	7	'si:kwin	n. 装饰衣服用的金属或塑料小圆片
 sequined	7	'si:kwind	a. 闪闪的	vt. 用小金属片装饰（sequin的过去分词）
-sequinned	9	'si:kwɪnd	a. （衣服）缀有闪亮小圆片的
-sequins	10	ˈsi:kwɪnz	n. （衣服上的圆形）闪光装饰片( sequin的复数形式 )
+sequinned	7	'si:kwɪnd	a. （衣服）缀有闪亮小圆片的
+sequins	7	ˈsi:kwɪnz	n. （衣服上的圆形）闪光装饰片( sequin的复数形式 )
 sequitur	10	'sekwitә	n. (根据前提得出的)推断, 推理, 结论
 sequoia	7	si'kwɔiә	n. 红杉
 sequoyitol	10	'sekwɔitɔl	红杉醇
@@ -6069,7 +6069,7 @@ serape	9	se'rɑ:pi	n. 瑟拉佩彩色毛毯
 seraph	9	'serәf	n. 六翼天使
 seraphic	9	sә'ræfik	a. 六翼天使的, 天使一般的, 纯洁的
 seraphical	10	sə'ræfɪk	adj. 天使般的；纯洁的	[网络] 如天使般的；美丽的；天使一般的
-seraphim	10	'serәfim	seraph 的复数
+seraphim	9	'serәfim	seraph 的复数	n. 六翼天使
 seraphs	10	ˈserəfs	n. 六翼天使( seraph的名词复数 )
 seraskier	10	,serәs'kiә	n. [史](土耳其的)将军(或总司令、陆军大臣)
 seraya	10	sә'raiә	(=seriah)马来红柳桉
@@ -6078,7 +6078,7 @@ serb-croat	10	sə:b ˈkrəuət	abbr. Serbo-Croatian 塞波-克罗地亚语（斯
 serbia	5	'sә:bjә	n. 塞尔维亚（南斯拉夫成员共和国名）
 serbian	4	'sә:bjәn	a. 塞尔维亚人（语）的；塞尔维亚的
 serbo-croat	10	ˌsɜːbəʊ 'krəʊæt	n. （前南斯拉夫使用的）塞尔维亚－克罗地亚语
-serbs	5		n. 塞尔维亚人（Serb的复数形式）
+serbs	5		n. 塞尔维亚人（Serb的复数形式）	n. 塞尔维亚人[语]	a. 塞尔维亚的, 塞尔维亚人[语]的
 serclimax	10	sә'klaimæks	演替系列顶极(植物)群落
 sercophags	10	sә:'kɔfә^z	古罗马有肖像雕刻的石棺
 serdab	10	'sә:dæb	(西亚的)地窟, 地下室
@@ -6088,9 +6088,9 @@ seredine	10	'serәdin	蛇根定
 serein	10	sәr:ŋ, sәr	n. 晴空雨
 serena	8	sә'ri:nә	n. 塞丽娜(f.)	n. 爱情小夜曲
 serenade	7	'serineid	n. 小夜曲	v. 唱小夜曲
-serenaded	10	ˌserəˈneɪdid	v. <音>（尤指男子在所爱慕的女子窗外唱的或演奏的）小夜曲( serenade的过去式和过去分词 ); 唱[奏]小夜曲的人
-serenades	10	ˌserəˈneɪdz	n. <音>（尤指男子在所爱慕的女子窗外唱的或演奏的）小夜曲( serenade的名词复数 ); 唱[奏]小夜曲的人	v. <音>（尤指男子在所爱慕的女子窗外唱的或演奏的）小夜曲( serenade的第三人称单数 ); 唱[奏]小夜曲的人
-serenading	10	ˌserəˈneɪdɪŋ	v. <音>（尤指男子在所爱慕的女子窗外唱的或演奏的）小夜曲( serenade的现在分词 ); 唱[奏]小夜曲的人
+serenaded	7	ˌserəˈneɪdid	v. <音>（尤指男子在所爱慕的女子窗外唱的或演奏的）小夜曲( serenade的过去式和过去分词 ); 唱[奏]小夜曲的人
+serenades	7	ˌserəˈneɪdz	n. <音>（尤指男子在所爱慕的女子窗外唱的或演奏的）小夜曲( serenade的名词复数 ); 唱[奏]小夜曲的人	v. <音>（尤指男子在所爱慕的女子窗外唱的或演奏的）小夜曲( serenade的第三人称单数 ); 唱[奏]小夜曲的人
+serenading	7	ˌserəˈneɪdɪŋ	v. <音>（尤指男子在所爱慕的女子窗外唱的或演奏的）小夜曲( serenade的现在分词 ); 唱[奏]小夜曲的人
 serenata	10	seri'nɑ:tә	合唱剧
 serendipitous	7	,serәn'dipitәs	a. 偶然发现的
 serendipity	7	,serәn'dipiti	n. 偶然发现珍宝的运气/才能, 易遇奇缘的运气
@@ -6106,14 +6106,14 @@ serfdom	8	'sә:fdәm	n. 农权制, 农奴地位, 农奴境遇, 奴役
 serfhood	10	'sә:fhud	n. 农奴
 serfin	10	'sә:fin	(=reserpine)塞尔芬, 蛇根碱
 serfowner	10	'sә:fәunә	农奴主
-serfs	10	sɜ:fs	n. 农奴, 奴隶( serf的复数形式 ); 像农奴般遭受奴役的人
+serfs	7	sɜ:fs	n. 农奴, 奴隶( serf的复数形式 ); 像农奴般遭受奴役的人
 serge	8	sә:dʒ	n. 哔叽
 sergeancy	10	'sɑ:dʒәnsi	n. 军士职衔
 sergeant	3	'sɑ:dʒәnt	n. 警察小队长, 军士
 sergeant first class	3	ˈsɑrdʒənt fɚst klæs	上士
 sergeant fish	3		na. 军曹鱼(属)；军曹鱼(科)
 sergeant major	3	ˈsɑ:dʒənt ˈmeidʒə	n. 军士长
-sergeants	10	'sɑ:dʒənts	n. 警官( sergeant的复数形式 ); （美国警察）警佐; （英国警察）巡佐; 陆军（或空军）中士
+sergeants	3	'sɑ:dʒənts	n. 警官( sergeant的复数形式 ); （美国警察）警佐; （英国警察）巡佐; 陆军（或空军）中士
 sergeantship	10	'sɑ:dʒənt-ʃip	n. 军士之地位,职权或阶级
 sergeanty	10	'sɑ:dʒənti	n. 服役土地占有权
 sergei	7		塞奇（人名）
@@ -6134,8 +6134,8 @@ seriality	10	'sɪərɪəlɪtɪ	连续
 serialization	9	.siәriәlai'zeiʃәn	n. 连载	[计] 串行化
 serialize	8	'siәriәlaiz	vt. 连载
 serialized	8	ˈsɪəri:əˌlaɪzd	v. 连载, 连播（故事）( serialize的过去式和过去分词 )
-serializes	10	ˈsɪəri:əˌlaɪziz	v. 连载, 连播（故事）( serialize的第三人称单数 )
-serializing	10	ˈsɪəri:əˌlaɪzɪŋ	v. 连载, 连播（故事）( serialize的现在分词 )
+serializes	8	ˈsɪəri:əˌlaɪziz	v. 连载, 连播（故事）( serialize的第三人称单数 )
+serializing	8	ˈsɪəri:əˌlaɪzɪŋ	v. 连载, 连播（故事）( serialize的现在分词 )
 serially	8		[计] 可连续地
 seriary	10	'siәriәri	a. 序列的
 seriate	10	'siәrieit	a. 连续的	vt. 使连续排列
@@ -6207,11 +6207,11 @@ sermonic	10	sә:'mɒnik	a. 说教的, 布道的
 sermoning	10	'sɜːmən	n. 布道；训诫；启示；冗长的讲话	vt. 对…布道；对…说教	vi. 布道	n. (Sermon)人名；(英)瑟蒙；(意)塞尔蒙
 sermonise	10	'sə:mnaiz	vt., vi. [英国英语] = sermonize
 sermonize	9	'sә:mәnaiz	v. 说教, 布道, 说大道理与人听
-sermonized	10	ˈsɜ:məˌnaɪzd	v. 说教, 讲大道理( sermonize的过去式和过去分词 )
-sermonizes	10	ˈsɜ:məˌnaɪziz	v. 说教, 讲大道理( sermonize的第三人称单数 )
-sermonizing	10	ˈsɜ:məˌnaɪzɪŋ	v. 说教, 讲大道理( sermonize的现在分词 )
+sermonized	9	ˈsɜ:məˌnaɪzd	v. 说教, 讲大道理( sermonize的过去式和过去分词 )
+sermonizes	9	ˈsɜ:məˌnaɪziz	v. 说教, 讲大道理( sermonize的第三人称单数 )
+sermonizing	9	ˈsɜ:məˌnaɪzɪŋ	v. 说教, 讲大道理( sermonize的现在分词 )
 sermonology	10	,sә:mә'nɔlәdʒi	n. [宗]讲道术,布道术
-sermons	10	ˈsə:mənz	n. 布道( sermon的复数形式 ); 讲道; 讲道文章; 一大通教训
+sermons	4	ˈsə:mənz	n. 布道( sermon的复数形式 ); 讲道; 讲道文章; 一大通教训
 serochrome	10	'siәrәkrәum	血清色素
 serocolitis	10	,siәrәkә'laitis	结肠浆膜炎
 seroconversion	8	,siәrәjkәn'v\\\\:ʒәn,,ser-	n. [生][医]血清转化
@@ -6267,7 +6267,7 @@ serpenting	10	'sɜːp(ə)nt	n. 蛇(尤指大蛇或毒蛇)；= sea serpent
 serpentinine	10	,sәpәn'tini:n	蛇根亭宁
 serpentinous	10	'sә:pәntainәs	a. (似)蛇纹石的
 serpentry	10	'sә:pәntri	n. 蛇类
-serpents	10	ˈsɜ:pənts	n. 蛇( serpent的复数形式 ); 诱人犯错的人; 狡猾的人
+serpents	6	ˈsɜ:pənts	n. 蛇( serpent的复数形式 ); 诱人犯错的人; 狡猾的人
 serpentuate	10	sә:'pentjueit	盘旋, 蛇行
 serpentuator	10	sә:'pentju,eitә	蛇形(蜿蜒)管
 serpex	10	'sә:peks	塞佩克斯碱性耐火材料
@@ -6296,7 +6296,7 @@ serrasoid	10	'serәsɔid	锯齿波(调制)
 serratamolide	10	,serә'teimɔlaid	沙雷氏菌缩肽
 serrate	8	'serit	a. 锯齿状的	[医] 锯齿状的
 serrated	7	se'reitid	a. 锯齿状的	[医] 锯齿状的
-serrating	10	se'reɪtɪŋ	刻齿纹
+serrating	8	se'reɪtɪŋ	刻齿纹
 serration	10	se'reiʃәn	n. 锯齿状, 锯齿边	[医] 锯齿形, 锯齿构造
 serrature	10	'seәrәtʃә	锯齿
 serrefine	10	serә'fi:n	<法> n.小弹簧镊(外科手术中用以压迫血管,防止出血)
@@ -6320,7 +6320,7 @@ serval	10	'sә:vl	n. 薮猫
 servant	2	'sә:vәnt	n. 仆人, 有用物, 公务员, 雇员	[法] 受雇人, 服务者, 公务员
 servant girl	2	ˈsə:vənt ɡə:l	n. 女仆
 servantgirl	10	's\\\\:vənt^\\\\:l	n. 年轻女仆,小保姆
-servants	10	'sɜ:vənts	n. 仆人( servant的复数形式 ); 雇员; 奴仆般受制（或献身）于…的人; 服务于…的事物
+servants	2	'sɜ:vənts	n. 仆人( servant的复数形式 ); 雇员; 奴仆般受制（或献身）于…的人; 服务于…的事物
 serve	1	sә:v	vt. 可作...用, 服务, 经历, 招待, 供应, 送交, 对待	vi. 服务, 服役, 侍应, 适合, 有用, 开球	n. 发球, 轮到发球
 serve a function	1		发挥功能,起作用
 serve a term	1		服刑,服兵役,任满一届
@@ -6346,7 +6346,7 @@ serve well	1		球发得好	服务好
 serve with	1		向…提供
 server	3	'sә:vә	n. 服伺者, 上菜用具, 发球员	n. 服务器	[计] 服务器, 服务器启动程序, 服务台程序
 servery	10	'sә:vәri	n. 放菜橱和餐具的小间
-serves	10	sə:vz	v. （为…）服务( serve的第三人称单数 ); 任（职）; 提供; 端上
+serves	1	sə:vz	v. （为…）服务( serve的第三人称单数 ); 任（职）; 提供; 端上
 servette	10	sә:'vet	小折叠桌
 service	1	'sә:vis	n. 服务, 贡献, 雇佣, 公职, 服役, 功劳, 仪式, 送达, 行政部门	vt. 保养, 维修	a. 武装部队的, 服务性的, 仆人的, 耐用的	[计] 服务, 业务
 service abroad	3		域外送达
@@ -6381,14 +6381,14 @@ serviceman	6	's\\\\:vismәn	n. 军人, 维修人员	[化] 机械师; 维修人�
 serviceperson	10	'sə:vis,pə:sən	n. 维修员; 军人
 servicer	8	'sә:visә	[计] 服务程序, 服务器
 servicewoman	9	ˈsɜ:vɪsmən	n. 女军人
-servicing	6	'sә:visiŋ	n. 维修	[计] 维护, 修理
+servicing	1	'sә:visiŋ	n. 维修	[计] 维护, 修理
 servient	10	'sә:viәnt	a. [律]从属的
 serviette	9	,sә:vi'et	n. 揩嘴布, 餐巾纸, 餐巾
-serviettes	10	ˌsɜ:vi:ˈets	n. 餐巾( serviette的复数形式 )
+serviettes	9	ˌsɜ:vi:ˈets	n. 餐巾( serviette的复数形式 )	n. 揩嘴布, 餐巾纸, 餐巾
 servile	7	'sә:vail	a. 奴隶的, 奴性的, 卑屈的
 servility	9	sә:'viliti	n. 奴态, 卑屈
-serving	3	'sә:viŋ	n. 服务, 招待, 上菜, 一份食物
-serving dish	3	ˈsə:viŋ diʃ	大盘子
+serving	1	'sә:viŋ	n. 服务, 招待, 上菜, 一份食物
+serving dish	2	ˈsə:viŋ diʃ	大盘子
 servingman	10	's\\\\:viŋmæn	n. 男佣人
 servingwoman	10	's\\\\:viŋ,wjmәn	n. 女佣人
 servitor	9	'sә:vitә	n. 仆人, 跟班, 工读生
@@ -6491,7 +6491,7 @@ set piece	1	set pi:s	n. 具有众所周知的固定形式
 set purpose	1		既定目标,决意,决心
 set right	1		使恢复正常, 校正, 纠正...的错误
 set sail	3		张帆, 开航
-set shot	2	set ʃɔt	立定投篮
+set shot	1	set ʃɔt	立定投篮
 set store by	1		重视
 set the fashion	2		开创新风尚
 set the pace	3		领先, 起领头作用
@@ -6520,7 +6520,7 @@ setae	10	'si:ti:	n. 刚毛(seta的复数形式)
 setarid	10	si'teәrid	刚毛虫
 setation	10	si'teiʃәn	刚毛[棘毛]的覆盖或生长
 setback	5	'setbæk	n. 挫折, 退步, 逆流
-setbacks	10	'setbæks	周折
+setbacks	5	'setbæks	周折
 setdate	10	ˊsetdeit	设置日期
 setdisk	10	ˊsetdisk	设置磁盘
 setdown	10	'setdaun	n. 叱责, 着陆
@@ -6543,14 +6543,14 @@ setscrew	10	'setskru:	n. 定位螺钉	[机] 固定螺钉, 止动螺钉
 sett	8	set	n. 铺路用的石头（等于pitcher）；（獾等的）洞穴
 settecento	10	,sette'tʃentәu	<意> n.(意大利文学艺术史上的)18世纪
 settee	5	se'ti:	n. 长靠背椅
-settees	10	seˈti:z	n. 长沙发( settee的复数形式 )
+settees	5	seˈti:z	n. 长沙发( settee的复数形式 )	n. 长靠背椅
 setter	7	'setә	n. 从事安装的人, 调节器, (警察)眼线
 setter-on	10	'setәr'ɔn	n. 煽动者, 攻击者
-setters	10	'setəz	n. 蹲伏猎狗( setter的复数形式 )
-setting	2	'setiŋ	n. 环境, 背景, 布景, 镶嵌, 调整, 沉落, 一副餐具	[计] 设置
-setting board	2		昆虫标本板
+setters	7	'setəz	n. 蹲伏猎狗( setter的复数形式 )	n. 从事安装的人, 调节器, (警察)眼线
+setting	1	'setiŋ	n. 环境, 背景, 布景, 镶嵌, 调整, 沉落, 一副餐具	[计] 设置
+setting board	1		昆虫标本板
 setting circle	2	ˈsetiŋ ˈsə:kl	定位圆
-setting rule	2		排字尺
+setting rule	1		排字尺
 settle	2	'setl	n. 有背长椅	vt. 决定, 整理, 安放, 使定居, 使平静, 支付, 安排, 解决, 结算	vi. 停留, 下陷, 沉淀, 澄清, 安下心来, 结清, 定居, 安家
 settle a dispute	3		解决争端
 settle a matter	2		解决问题,处理问题
@@ -6569,20 +6569,20 @@ settle up	2		付清, 了结
 settle up with	2		与...成交, 与...商谈生意, 与...算帐
 settle with	2		与...清算, 和...和解
 settleable	10	'setlәbl	a. 会沉淀的
-settled	6	'setld	a. 固定的, 决定的, 持续的, 难以消除的	[经] 付讫的, 固定的, 结过帐的
+settled	2	'setld	a. 固定的, 决定的, 持续的, 难以消除的	[经] 付讫的, 固定的, 结过帐的
 settlement	2	'setlmәnt	n. 安顿, 解决, 处理, 结算, 殖民, 殖民地, 沉降	[医] 居住区; 沉渣
 settlement house	2	ˈsetlmənt haus	（慈善团体或大学举办的）娱乐、教育和社会中心
-settlements	10	'setlmənts	n. 解决( settlement的复数形式 ); 结算; <律>金钱或财产的转让（契约）; 移民
+settlements	2	'setlmənts	n. 解决( settlement的复数形式 ); 结算; <律>金钱或财产的转让（契约）; 移民
 settler	4	'setlә	n. 移民者, 解决者, 结算员	[化] 沉淀池; 沉降器; 澄清槽
-settlers	10	'setləz	n. 移民, 侨民( settler的复数形式 )
-settles	10	ˈsetlz	v. 安排( settle的第三人称单数 ); 安放; 安家; （使）安定
-settling	8	'setliŋ	n. 沉淀物	[法] 固定, 移住, 殖民
+settlers	4	'setləz	n. 移民, 侨民( settler的复数形式 )
+settles	2	ˈsetlz	v. 安排( settle的第三人称单数 ); 安放; 安家; （使）安定
+settling	2	'setliŋ	n. 沉淀物	[法] 固定, 移住, 殖民
 settlor	6	'setlә	n. 财产授予者	[经] 财产授与人
 settltment	10	ˊsetlmәnt	n. 解决,决定,殖民地
 setula	10	set'jʊlə	小刚毛; 小短毛
 setup	4	'setʌp	n. 装备, 组织, 计划, 机构, 调整, 设置	[计] 设置
 setup will	4		安装程序将要
-setups	10	'setʌps	安装(setup的复数); 设置
+setups	4	'setʌps	安装(setup的复数); 设置	n. 装备, 组织, 计划, 机构, 调整, 设置	[计] 设置
 seurat	9		n. (Seurat)人名；(法)瑟拉
 sevcorine	10	'sevkɔri:n	瑟扣任(生物碱)
 seven	1	'sevn	num. 七, 七个
@@ -6604,29 +6604,29 @@ sevenths	10	ˈsevənθs	n. 第七（个）( seventh的复数形式 ); 处于极�
 seventies	10	'sevntɪz	n. 七十( seventy的名词复数 ); 从七十到七十九的数目、年数或温度
 seventieth	9	'sevntiiθ	num. 第七十, 七十分之一
 seventy	3	'sevnti	num. 七十, 七十个
-seventy times seven	5		很大的数目
+seventy times seven	3		很大的数目
 seventy-four	10	'sevənti'fɔ:	n. (古代)装有74门大炮的军舰
 sever	5	'sevә	vt. 切断, 脱离, 分开, 使分离, 断绝, 中断	vi. 断, 裂开
 severability	10	,sevərə'biləti	可分割性
 several	1	'sevәrәl	a. 几个的, 一些的, 各自的	pron. 几个
-several times	5		数次
+several times	1		数次
 several-fold	10	'sevrəlf'əʊld	adj. 好几倍的，数倍的	adv. 好几倍地
 severalfold	10	'sevәrәlfәuld	adv. 有几部分地, 几倍地	a. 有几部分的, 几倍的
 severally	9	'sevәrәli	adv. 各自地, 各个地, 各别地	[法] 分别地, 个别地, 有连带责任地
 severalty	10	'sevәrәlti	n. 各自, 各别, 单独所有的土地	[法] 各自, 各个, 单独制
 severance	6	'sevәrәns	n. 切断, 分离, 断绝	[经] 解雇
 severe	2	si'viә	a. 严格的, 尖锐的, 严肃的, 严重的, 严厉的, 朴素的	[法] 严厉的, 苛刻的, 严重的
-severed	6		a. 隔断的；切断的
+severed	5		a. 隔断的；切断的
 severely	3	si'viәli	adv. 严格, 尖锐, 严肃, 严重, 严厉, 朴素
 severeness	10	siˊviәnis	n. 严厉
-severer	10	siˈviəə	a. 严厉的( severe的比较级 ); 艰难的; 精确的; 极为恶劣的
+severer	2	siˈviəə	a. 严厉的( severe的比较级 ); 艰难的; 精确的; 极为恶劣的
 severginite	10	se'vә:^inait	锰斧石
-severing	9	ˈsevərɪŋ	v. 切断, 断绝( sever的现在分词 ); 断, 裂
+severing	5	ˈsevərɪŋ	v. 切断, 断绝( sever的现在分词 ); 断, 裂
 severite	10	'sevәrait	埃洛石
-severities	10	səˈverɪti:z	n. 严重( severity的名词复数 ); 严格; 严谨; 严厉的对待
+severities	5	səˈverɪti:z	n. 严重( severity的名词复数 ); 严格; 严谨; 严厉的对待
 severity	5	si'veriti	n. 严格, 朴素, 激烈
 severn	5	'sevәn	n. 塞汶河（英国西南部地方的河名）
-severs	10	ˈsevəz	v. 切断, 断绝( sever的第三人称单数 ); 断, 裂
+severs	5	ˈsevəz	v. 切断, 断绝( sever的第三人称单数 ); 断, 裂
 severus	9		塞维鲁	西弗勒斯（人名）
 sevicaine	10	'sevikɑ:in	盐酸普鲁卡因
 seviche	10	'seviki	n. 酸橘汁腌鱼
@@ -6651,13 +6651,13 @@ sewer main	5	ˈsu:ə mein	污水干管
 sewer rat	5	ˈsu:ə ræt	n. 褐家鼠
 sewer system	5	ˈsu:ə ˈsistəm	污水管道系统
 sewerage	7	'su:әridʒ	n. 排水设备, 污水	[化] 污水
-sewers	10	s'ju:əz	n. 阴沟, 污水管, 下水道( sewer的复数形式 )
-sewing	5	'sәuiŋ	n. 缝制品, 缝纫
-sewing machine	5		[机] 缝纫机
+sewers	5	s'ju:əz	n. 阴沟, 污水管, 下水道( sewer的复数形式 )
+sewing	4	'sәuiŋ	n. 缝制品, 缝纫
+sewing machine	4		[机] 缝纫机
 sewing-machine	10	'səʊɪŋməʃ'i:n	n. 缝纫机
-sewn	10	sәun	sew的过去分词
+sewn	4	sәun	sew的过去分词	vt. 缝纫, 缝合, 缝	vi. 缝纫
 sewnee	10	sәu'ni:	印度麻, 菽麻
-sews	10	səuz	v. 缝( sew的第三人称单数 )
+sews	4	səuz	v. 缝( sew的第三人称单数 )	vt. 缝纫, 缝合, 缝	vi. 缝纫
 sex	1	seks	n. 性别, 性欲	vt. 区别...的性别, 引起...的性欲
 sex act	1	seks ækt	n. 性交
 sex appeal	1		性感, 吸引力
@@ -6708,7 +6708,7 @@ sexiness	8	'seksinis	n. <口>性感
 sexipolar	10	,seksi'pәulә	a. (有)六极的
 sexism	6	'seksizm	n. 性别歧视, 歧视女性
 sexist	5	'seksist	n. 性别歧视者
-sexists	10	ˈseksists	n. 男性至上主义者( sexist的复数形式 )
+sexists	5	ˈseksists	n. 男性至上主义者( sexist的复数形式 )
 sexisyllabic	10	,seksisi'læbik	a. & n.六个音节的(词)
 sexisyllable	10	'seksi:sɪləbl	a. & n. 六个音节的（词）
 sexless	8	'sekslis	a. 无性的, 中性的, 无性别的, 缺乏性感的, 性欲冷淡的
@@ -6724,9 +6724,9 @@ sext	10	sekst	n. 第四段祷告
 sextain	10	'sekstein	n. 六行诗节
 sextan	10	'sekstәn	a. 每六天发生一次的	n. 六日热
 sextant	8	'sekstәnt	n. 六分仪
-sextants	10	ˈsekstənts	n. （航海用的）六分仪( sextant的复数形式 )
+sextants	8	ˈsekstənts	n. （航海用的）六分仪( sextant的复数形式 )
 sextet	8	seks'tet	n. 六重唱, 六重唱曲, 六重奏, 六重唱的演出小组, 曲棍球队	[计] 六位字节
-sextets	10	seksˈtets	n. 六重唱曲, 六重奏曲( sextet的复数形式 )
+sextets	8	seksˈtets	n. 六重唱曲, 六重奏曲( sextet的复数形式 )
 sextette	10	seks'tet	n. 六重唱, 六重唱曲, 六重奏, 六重唱的演出小组, 曲棍球队
 sextic	10	'sekstik	a. 六次的	n. 六次线
 sextile	10	'sekstail	n. 六十度角距(的)
@@ -6737,7 +6737,7 @@ sexto	10	'sekstәu	n. 六开本
 sextodecimo	10	.sekstәu'desimәu	n. 十六开本, 十六开纸
 sextolet	10	sekstəʊ'let	六联音
 sexton	8	'sekstәn	n. 教堂司事
-sextons	10	ˈsekstənz	n. （负责管理教堂、教堂墓地并打钟和挖墓穴等事务的）教堂司事( sexton的复数形式 )
+sextons	8	ˈsekstənz	n. （负责管理教堂、教堂墓地并打钟和挖墓穴等事务的）教堂司事( sexton的复数形式 )
 sextuple	10	'sekstjupl	a. 六倍的, 六重的, 由六个部分构成的	n. 六倍	v. (使)变成六倍
 sextuplet	9	seks'tju:plit	n. 六胞胎之一, 六个一组	[医] 六胎儿
 sextuplex	10	'sekstju:pleks	六倍的
@@ -6802,7 +6802,7 @@ B("sh", [=[
 sh	5	ʃ	interj. 嘘
 sha	10	ʃɔ:	abbr. 恒星时角（Sideral Hour Angle）
 shabbat	10	ʃə'bɑ:t; 'ʃɑ:; 'ʃɑ:bəs	n. （犹太教）安息日（等于Shabbos, Shabbas）
-shabbier	10	ˈʃæbiə	a. （指东西）因使用过久或照管不善而破旧的( shabby的比较级 ); 衣衫褴褛的; 卑鄙的; 下流的
+shabbier	5	ˈʃæbiə	a. （指东西）因使用过久或照管不善而破旧的( shabby的比较级 ); 衣衫褴褛的; 卑鄙的; 下流的
 shabbily	8	'ʃæbili	adv. 衣衫褴褛地, 不体面地, 卑鄙地
 shabbiness	9	'ʃæbinis	n. 衣衫褴褛, 吝啬, 卑鄙
 shabble	10	'ʃæbәl	[古]军刀, 弯曲的刀
@@ -6822,9 +6822,9 @@ shackanite	10	'ʃækә,nait	方沸响岩
 shackel	10	'ʃækәl	刺网片
 shackle	7	'ʃækl	n. 桎梏, 束缚物	vt. 加枷锁, 束缚
 shacklebone	10	'ʃæklbәjn	n. <苏格兰>腕
-shackled	9	ˈʃækəld	v. 给（某人）带上手铐或脚镣( shackle的过去式和过去分词 )
+shackled	7	ˈʃækəld	v. 给（某人）带上手铐或脚镣( shackle的过去式和过去分词 )
 shackleton	8	'ʃækltәn	沙克尔顿(①姓氏 ②Sir Ernest Henry, 1874-1922, 英国南极探险家)
-shackling	10	ˈʃækəlɪŋ	v. 给（某人）带上手铐或脚镣( shackle的现在分词 )
+shackling	7	ˈʃækəlɪŋ	v. 给（某人）带上手铐或脚镣( shackle的现在分词 )
 shad	7	ʃæd	n. 西鲱
 shadberry	10	'ʃædbәri	n. 唐棣, 唐棣果实
 shadbush	10	'ʃædbuʃ	n. 唐棣
@@ -6835,14 +6835,14 @@ shade	3	ʃeid	n. 荫, 阴暗, 遮光物, 灯罩, 帘, 浓淡, 微量, 底纹	vi.
 shade into	3		v. 渐渐变为
 shade tree	3	ʃeid tri:	n. 能遮荫的树; 行道树
 shade-lover	10	'ʃeid,lʌvə	n. = shade plant
-shaded	6		a. 荫蔽的；色彩较暗的
+shaded	3		a. 荫蔽的；色彩较暗的
 shadeless	9	'ʃeidlis	a. 没有阴影的
 shadepull	10	'ʃeidpjl	n. <美>遮帘的拉绳
-shadier	10	ˈʃeɪdi:ə	a. 背阴的( shady的比较级 ); 阴凉的; 靠不住的; 可疑的
+shadier	5	ˈʃeɪdi:ə	a. 背阴的( shady的比较级 ); 阴凉的; 靠不住的; 可疑的
 shadily	10	'ʃeidili	a. 多荫地, 阴暗地, 隐蔽地, 可疑地
 shadiness	10	'ʃeidinis	n. 有阴影, 可疑, 暧昧
-shading	7	'ʃeidiŋ	n. 留下阴影, 描影法, 明暗法, 细微变化	[计] 底纹
-shadings	10	ˈʃeidiŋz	n. 留下阴影( shading的复数形式 ); 描影法; 明暗法; 底纹
+shading	3	'ʃeidiŋ	n. 留下阴影, 描影法, 明暗法, 细微变化	[计] 底纹
+shadings	3	ˈʃeidiŋz	n. 留下阴影( shading的复数形式 ); 描影法; 明暗法; 底纹
 shadoof	10	ʃɑ:'du:f, ʃә'du:f	n. (埃及等地汲水用的)桔槔
 shadow	2	'ʃædәu	n. 阴影, 荫, 影子, 影像, 阴暗, 幽灵, 少许, 隐蔽处, 庇护	vt. 遮蔽, 使朦胧, 预示, 尾随	vi. 渐变, 变阴暗	[计] 阴影
 shadow a suspect	3		秘密尾随嫌疑犯
@@ -6854,7 +6854,7 @@ shadow play	2		皮影戏
 shadow-boxing	10	ˈʃædəu ˈbɔksɪŋ	n. （拳击）空拳练习
 shadowbox	10	'ʃædәubɒks	vi. 与假想敌作拳击训练, 推委
 shadowboxing	10	'ʃædәubɒksiŋ	n. 假想拳
-shadowed	7		a. 附有阴影
+shadowed	2		a. 附有阴影
 shadowgraph	10	'ʃædәugrɑ:f	n. 投影术, 皮影戏, X光照相
 shadowiness	10	'ʃædәuinis	n. 有阴影, 阴暗, 朦胧
 shadowland	10	'ʃædәulænd	n. 虚幻境界
@@ -6866,22 +6866,22 @@ shady	5	'ʃeidi	a. 荫凉的, 成荫的, 阴暗的, 隐蔽的	[法] 成问题的
 shaffer	9		谢弗（人名）
 shaft	4	ʃæft	n. 轴, 箭杆, 矛, 矿井	vt. 装杆于, 利用
 shaft-driven	10	'ʃɑ:ftdr'ɪvn	轴驱动的
-shafted	9	'ʃɑ:ftɪd	有箭杆的, 有柄的, 有羽轴的
+shafted	4	'ʃɑ:ftɪd	有箭杆的, 有柄的, 有羽轴的
 shaftesbury	7	'ʃɑ:ftsbәri	沙夫茨伯里(姓氏)
-shafting	10	'ʃæftiŋ	n. 轴系	[机] 轴系
+shafting	4	'ʃæftiŋ	n. 轴系	[机] 轴系
 shaftman	10	'ʃɑ:ftmæn	凿井工
 shaftment	10	'ʃɑ:ftmənt	箭杆粘羽毛和涂色的部分
-shafts	10	ʃɑ:fts	n. 轴( shaft的名词复数 ); （箭、高尔夫球棒等的）杆; 通风井; 一阵（疼痛、害怕等）
+shafts	4	ʃɑ:fts	n. 轴( shaft的名词复数 ); （箭、高尔夫球棒等的）杆; 通风井; 一阵（疼痛、害怕等）
 shag	7	ʃæg	n. 粗毛, 蓬乱一团	vt. 使蓬松, 使杂乱	vi. 蓬松
 shaganappi	10	'ʃæ^ә næpi	n. [总称](用生牛皮制成的)生皮带, 生皮条
 shagbark	10	'ʃægbɑ:k	n. 小糙皮山核桃树
-shagged	10	'ʃæ^id	a. 精疲力尽的, 非常疲倦的
+shagged	7	'ʃæ^id	a. 精疲力尽的, 非常疲倦的
 shaggier	10	ˈʃægi:ə	a. （毛发等）粗浓的( shaggy的比较级 ); 长满粗毛的
 shagginess	10	'ʃæginis	n. 毛茸茸, 草木丛生
 shaggy	6	'ʃægi	a. 毛发蓬乱的, 粗浓的, 草木丛生的
 shaggymane	10	'ʃæ^imein	n. <美>毛头卑伞,一种可食用的蘑菇
 shagreen	10	ʃæ'gri:n	n. 绿皮, 鲨革
-shags	10	ʃæɡz	n. 浓味粗烟丝( shag的名词复数 )
+shags	7	ʃæɡz	n. 浓味粗烟丝( shag的名词复数 )
 shah	4	ʃɑ:	n. 沙(伊朗国王的称号)
 shahada	10	ʃɑ:'hɑ:də	n. 萨哈达（伊斯兰教清真言）
 shahdom	10	'ʃədəm	伊朗国王的领土, 王位
@@ -6905,23 +6905,23 @@ shake-up	7	'ʃeik'ʌp	n. 动摇, 骚动, 革新, 振作, 剧变, 权宜之计
 shakeable	10	'ʃeikәbl	a. 可摇动的, 可震动的可动摇的
 shakedown	7	'ʃeikdaun	n. 便床, 整顿, 调整	a. 试航的
 shakefork	10	'ʃeɪkfək	长柄叉
-shaken	7	'ʃeikәn	shake的过去分词
+shaken	1	'ʃeikәn	shake的过去分词	n. 摇动, 震动	vt. 摇动, 动摇, 使震动, 挥舞	vi. 震动, 发抖, 动摇
 shakeout	8	'ʃeik,aut	n. 轻度经济衰退,股票市场震动
 shaker	6	'ʃeikә	n. 摇动者, 摇动器, 混和器	[计] 筛选
 shakerful	10	'ʃeikәfjl	n. (鸡尾酒)摇动(混和)器中的各种酒
 shakerism	10	'ʃeikərizəm	n. 震颤派教义及宗教仪式
-shakers	10	'ʃeɪkəz	n. <非正>有影响的人士
+shakers	6	'ʃeɪkəz	n. <非正>有影响的人士
 shakespeare	3	'ʃeik.spiә	n. 莎士比亚
 shakespearean	7	ʃeik'spiәriәn	莎士比亚(Shakespeare)的
 shakespearian	8		莎士比亚(Shakespeare)的
 shakespearize	10	'ʃeikspiә,raiz	在思想与写作上模仿莎士比亚
 shakesperian	10	ʃeiksˊpiәriәn	a. 莎士比亚的
 shakeup	10	'ʃeikʌp	n. 摇动；抖摇；震惊；打扰
-shakier	10	ˈʃeɪki:ə	a. 摇晃的( shaky的比较级 ); 发抖的; 不坚定的; 不稳定的
+shakier	5	ˈʃeɪki:ə	a. 摇晃的( shaky的比较级 ); 发抖的; 不坚定的; 不稳定的
 shakily	7	'ʃeikili	adv. 颤抖着, 摇动着, 不可靠地
 shakiness	9	'ʃeikinis	n. 震动, 颤抖, 动摇
-shaking	6	'ʃeikiŋ	n. 摇动, 挥动	[医] 震动法(一种按摩法); 摇动, 振荡
-shakings	10	'ʃeɪkɪŋ	n. 震动, 震惊；挥动, 摇动	v. 握手（shake的ing形式）；摇动；颤动
+shaking	1	'ʃeikiŋ	n. 摇动, 挥动	[医] 震动法(一种按摩法); 摇动, 振荡
+shakings	1	'ʃeɪkɪŋ	n. 震动, 震惊；挥动, 摇动	v. 握手（shake的ing形式）；摇动；颤动
 shako	10	'ʃækәu	n. 有檐平顶筒状军帽
 shakspearian	10	ʃeik'spiәriәn	a. (英国作家)莎士比亚的,莎士比亚似的,莎士比亚作品[风格]的
 shakti	10	'ʃʌkti	n. 夏克提（性力女神）；性力（女性生殖器官）；生命力（等于Sakti）
@@ -6933,14 +6933,14 @@ shall not	1		vi. 将不要, 不会, 必须不, 不可, 不应, 不好吗?, 要�
 shalloon	10	ʃә'lu:n	n. 斜纹里子布(主做衣服衬里用)
 shallop	9	'ʃælәp	n. 小舟, 轻舟
 shallot	6	ʃә'lɒt	n. 葱
-shallots	10	ʃəˈlɔts	n. 青葱( shallot的复数形式 )
+shallots	6	ʃəˈlɔts	n. 青葱( shallot的复数形式 )	n. 葱
 shallow	4	'ʃælәu	n. 水浅的地方, 浅滩	a. 浅的, 肤浅的	v. (使)变浅
 shallow-brained	10	'ʃælәjbreind	a. 头脑简单的
 shallow-rooted	10	'ʃæləʊr'u:tɪd	浅根的
 shallowheaded	10	ˊʃælouˊhedid	a. 头脑简单的
 shallowly	8	ˈʃæləʊlɪ	adv. 浅浅地; 不深地; 肤浅地; 浅薄地
 shallowness	8	'ʃæləunis	n. 浅；肤浅
-shallows	7	ˈʃæləʊz	n. （河、湖、海的）浅滩; 海涂; 滩涂
+shallows	4	ˈʃæləʊz	n. （河、湖、海的）浅滩; 海涂; 滩涂
 shallu	10	'ʃælu:	高粱
 shally	10	'ʃæli	犹豫不决
 shalom	10	ʃә'lәum	interj. 您好, 再见
@@ -6959,12 +6959,12 @@ shamateur	10	'ʃæmәtә:	n. 冒牌的业余运动员
 shamateurism	10	'ʃæmətʃərɪzəm	用职业选手假冒业余选手的做法
 shamba	10	'ʃæmbә	n. (东非的)一块耕地
 shamble	7	'ʃæmbl	vi. 蹒跚地走, 摇摇晃晃地走, 摇晃不稳	n. 蹒跚
-shambled	10	ˈʃæmbəld	v. 蹒跚而行, 拖着脚走, 踉跄地走( shamble的过去式和过去分词 )
+shambled	7	ˈʃæmbəld	v. 蹒跚而行, 拖着脚走, 踉跄地走( shamble的过去式和过去分词 )
 shambles	6	'ʃæmblz	n. 肉店, 屠宰场, 混乱, 废墟
-shambling	9		a. 蹒跚的, 拖沓的, 呆滞的, 死气沉沉的
+shambling	7		a. 蹒跚的, 拖沓的, 呆滞的, 死气沉沉的
 shambolic	9	ʃæm'bɒlik	a. 大混乱的
 shame	3	ʃeim	n. 羞耻, 羞愧, 耻辱	vt. 使羞愧, 侮辱
-shamed	9	ʃeimd	v. 使蒙羞( shame的过去式和过去分词 ); 玷辱; 使感到羞愧; 使相形见绌
+shamed	3	ʃeimd	v. 使蒙羞( shame的过去式和过去分词 ); 玷辱; 使感到羞愧; 使相形见绌
 shameer	10	ʃeɪm	n. 羞耻, 羞愧；羞耻心；廉耻心；羞愧感	vt. 使丢人, 使感到羞耻：；使蒙羞, 使不名誉：	vi. [古语]感到羞耻
 shamefaced	8	'ʃeimfeist	a. 害羞的, 谦逊的, 不惹眼的, 羞耻的
 shamefacedly	9	ˌʃeɪm'feɪsɪdlɪ	adv. 羞愧地, 羞怯地
@@ -6975,44 +6975,44 @@ shamefulness	10	ˊʃeimfulnis	n. 可耻;不名誉
 shameless	7	'ʃeimlis	a. 不知羞耻的
 shamelessly	7	'ʃeimlisli	adv. 不知羞耻地
 shamelessness	9		无耻
-shames	10	ʃeimz	n. 羞愧( shame的名词复数 ); 羞辱; 可耻的人[事]; 羞愧感	v. 使蒙羞( shame的第三人称单数 ); 玷辱; 使感到羞愧; 使相形见绌
-shaming	8	ˈʃeɪmɪŋ	v. 使蒙羞( shame的现在分词 ); 玷辱; 使感到羞愧; 使相形见绌
+shames	3	ʃeimz	n. 羞愧( shame的名词复数 ); 羞辱; 可耻的人[事]; 羞愧感	v. 使蒙羞( shame的第三人称单数 ); 玷辱; 使感到羞愧; 使相形见绌
+shaming	3	ˈʃeɪmɪŋ	v. 使蒙羞( shame的现在分词 ); 玷辱; 使感到羞愧; 使相形见绌
 shamir	6		沙米尔（人名）
-shammed	10	ʃæmd	v. 假装, 冒充( sham的过去式和过去分词 )
+shammed	6	ʃæmd	v. 假装, 冒充( sham的过去式和过去分词 )
 shammer	10	'ʃæmә	n. 骗子, 欺诈者, 撒谎者
 shammes	10	'ʃæmz	n. 犹太教堂司事； （在犹太教光明节大烛台上点亮其他蜡烛的）引烛
-shamming	10	ʃæmɪŋ	v. 假装, 冒充( sham的现在分词 )
+shamming	6	ʃæmɪŋ	v. 假装, 冒充( sham的现在分词 )	n. 假, 赝品, 骗子, 哄骗	a. 假的, 伪造的	vt. 假装, 冒充
 shammy	10	'ʃæmi	n. 麂皮革
 shamoying	10	'ʃæmɔi	n. 羚羊皮
 shampoo	5	ʃæm'pu:	n. 洗头, 洗发剂	vt. 洗头, 洗发
 shampooed	10	ʃæmˈpu:d	v. 用洗发剂洗头( shampoo的过去式和过去分词 )
-shampooing	10	ʃæm'pu:ɪŋ	v. 用洗发剂洗头( shampoo的现在分词 )
-shampoos	10	ʃæmˈpu:z	n. 洗发剂( shampoo的名词复数 ); 洗发香波; 洗头; （洗地毯、家具罩套、汽车等的）洗涤剂
+shampooing	5	ʃæm'pu:ɪŋ	v. 用洗发剂洗头( shampoo的现在分词 )
+shampoos	5	ʃæmˈpu:z	n. 洗发剂( shampoo的名词复数 ); 洗发香波; 洗头; （洗地毯、家具罩套、汽车等的）洗涤剂
 shamrock	7	'ʃæmrɒk	n. 天蓝, 三叶草
-shamrocks	10	ˈʃæmrɔks	n. 三叶草（爱尔兰的国花）( shamrock的复数形式 ); 红（或白）三叶草; 天蓝; 天蓝苜蓿
-shams	10	ʃæmz	n. 假象( sham的名词复数 ); 假货; 虚假的行为（或感情、言语等）; 假装…的人	v. 假装, 冒充( sham的第三人称单数 )
+shamrocks	7	ˈʃæmrɔks	n. 三叶草（爱尔兰的国花）( shamrock的复数形式 ); 红（或白）三叶草; 天蓝; 天蓝苜蓿
+shams	6	ʃæmz	n. 假象( sham的名词复数 ); 假货; 虚假的行为（或感情、言语等）; 假装…的人	v. 假装, 冒充( sham的第三人称单数 )
 shamus	10	'ʃeimәs	n. 警察, 私家侦探
 shamyanas	10	'ʃæmjɑ:nәs	丝绣华盖毛织物
 shan	9	ʃɑ:n, ʃæn	n. 掸人, 掸族（居住在东南亚一带）；掸邦（前缅甸联邦的成员国之一）
 shanachy	10	'ʃænәki	n. <爱尔兰>(以爱尔兰历史或传统为题材的) 吟游歌手,吟游说书人
 shanahan	9		n. (Shanahan)人名；(英)沙纳汉
 shand	9		n. (Shand)人名；(英)尚德
-shandies	10	ˈʃændiz	n. 一种搀干姜汁麦酒或柠檬汁的啤酒( shandy的复数形式 )
+shandies	8	ˈʃændiz	n. 一种搀干姜汁麦酒或柠檬汁的啤酒( shandy的复数形式 )
 shandrydan	10	'ʃændridæn	n. 破旧马车, 带篷轻马车
 shandy	8	'ʃændi	n. 搀姜汁的啤酒
 shandygaff	10	'ʃændi^æf	n. <美>=shandy
 shane	7	ʃein	n. 谢恩（女子名）
 shang	10	ʃæŋ	n. 商（中国古朝代名）
 shanghai	6	'ʃæŋhai	n. 上海, 浦东鸡	a. 上海的, 上海时行的, 上海风格的	vt. 拐骗, 胁迫
-shanghaiing	10	,ʃæŋ'haɪ	n. 上海（中国东部港市）
+shanghaiing	6	,ʃæŋ'haɪ	n. 上海（中国东部港市）
 shanghainese	10	'ʃæŋhai'ni:z	上海人; 上海话; 沪语; 上海菜
 shangles	10	'ʃæŋ^lz	胶料亮斑(纸病)
 shangrila	10	ˌʃæŋgrɪˈlɑ:	n. 理想乐园
 shank	6	ʃæŋk	n. 胫, 腿骨, 杆, 柄	vt. 用铁球棒末端击球	vi. 花从病梗上枯萎脱落
 shankar	9		n. (Shankar)人名；(印、尼、苏里)尚卡尔	尚卡
 shankara	10	'ʃʌŋkərə	n. 商羯罗（印度经院哲学家, 等于Shankaracharya）
-shanked	10	'ʃæŋkt	带柄的
-shanking	10	'ʃæŋkɪŋ	[体]慢速跑
+shanked	6	'ʃæŋkt	带柄的
+shanking	6	'ʃæŋkɪŋ	[体]慢速跑
 shankpiece	10	'ʃæŋkpi:s	n. (插在鞋底腰窝部分的)弓形垫
 shanllite	10	'ʃænlait	硫铅镍矿
 shanna	10	'ʃɑ:nə	n. 莎娜（女子名）
@@ -7022,7 +7022,7 @@ shannonite	10	'ʃænә,nait	钙镁橄榄石
 shant	10	ʃænt	n. <俚>一壶酒, 酒
 shantey	10	'ʃɑ:nti, 'ʃæn-	n. 劳动号子
 shanti	8	'ʃɑ:nti	n. 亮丽人生（专辑名）
-shanties	10	ˈʃænti:z	n. 简陋的小木屋( shanty的名词复数 ); 铁皮棚屋; 船工号子; 船歌
+shanties	7	ˈʃænti:z	n. 简陋的小木屋( shanty的名词复数 ); 铁皮棚屋; 船工号子; 船歌
 shanty	7	'ʃænti	n. 棚屋
 shantyman	10	'ʃæntimæn	n. 伐木者; 边远林区居民; 偏僻落后地区的居民
 shantytown	7	'ʃæntitaun	n. 棚户区
@@ -7036,7 +7036,7 @@ shape to	2		v. 使适合于
 shape up	2		成形, 形成, 顺利发展
 shape-up	10	'ʃeipʌp	n. 码头临时工的雇佣
 shapeable	10	'ʃeipәbl	a. 可成形的, 可塑造的, 可成型的, 样子好的
-shaped	5	ʃeipt	a. 成某种形状的, 制成一定形状的, 有某种形状的, 合适的, 计划好的, 有目标的	[医] 具形的, 形似的
+shaped	2	ʃeipt	a. 成某种形状的, 制成一定形状的, 有某种形状的, 合适的, 计划好的, 有目标的	[医] 具形的, 形似的
 shapeless	7	'ʃeiplis	a. 无形状的, 不定形的, 破相的, 不象样的, 不匀称的
 shapelessly	10	'ʃeɪpləslɪ	adv. 不成形地, 无定形地
 shapeliness	10	'ʃeiplinis	n. 像样子, 形状好
@@ -7044,7 +7044,7 @@ shapely	7	'ʃeipli	a. 样子好的, 定形的, 形状美好的
 shapen	10	'ʃeɪpən	做成一定形状的
 shaper	8	'ʃeipә	n. 成形机, 牛头刨床, 造型者, 塑造者	[计] 脉冲整形器
 shapewear	10	ʃeɪp'wɜ:r	塑身内衣
-shaping	6	'ʃeipiŋ	n. 成形, 塑造	a. 成形的, 塑造的	[计] 整形
+shaping	2	'ʃeipiŋ	n. 成形, 塑造	a. 成形的, 塑造的	[计] 整形
 shapiro	8	ʃә'pirәu	n. 夏皮罗（姓氏）
 shapka	10	'ʃæpkɑ:	<俄>n.裘皮(或羊皮)无檐帽[字面意义：hat]
 shapometer	10	ʃei'pɔmitә	形状测定器
@@ -7054,7 +7054,7 @@ shara	10	'ʃɑ:ə	n. 沙罗双树（电影名）；萨拉（人名）
 sharable	10	'ʃeәrәbl	a. 可分摊的, 可分享的, 可分担的
 shard	5	ʃɑ:d	n. 陶瓷碎片, 鞘翅, 薄硬壳
 sharded	10	ʃɑːd	n. (尤指陶瓷等的)碎片；【动物学】鳞片, 鳞甲
-shards	10	ʃɑ:dz	n. （玻璃、金属或其他硬物的）尖利的碎片( shard的复数形式 )
+shards	5	ʃɑ:dz	n. （玻璃、金属或其他硬物的）尖利的碎片( shard的复数形式 )
 share	1	ʃєә	n. 部分, 参与, 一份, 参股, 份额	vt. 均分, 分担, 分享, 分配, 共有	vi. 分享	[计] 共享; DOS外部命令:在网络或多工系统中提供文件共享
 share alike	4		平均分摊
 share in	1		分享, 分担
@@ -7072,19 +7072,19 @@ sharebroker	10	'ʃєә.brәukә	n. 股票经纪人
 sharecrop	10	'ʃєәkrɒp	v. 收益分成耕种
 sharecropper	7	'ʃєә.krɒpә	n. 小佃农
 sharecropping	9		(sharecrop 的现在分词) vt. 收益分成耕种	vi. 收益分成耕种
-shared	4	ʃεәd	a. 共享的
+shared	1	ʃεәd	a. 共享的
 sharefarmer	10	'ʃeә,fɑ:mә(r)	n. <澳>与农场工人共享收益的农场主
 shareholder	3	'ʃєә.hәuldә	n. 股东	[法] 股东, 股票持有人
-shareholders	10	'ʃeəhəʊldəz	n. 股东( shareholder的复数形式 )
+shareholders	3	'ʃeəhəʊldəz	n. 股东( shareholder的复数形式 )
 shareholding	5	'ʃεә.hәuldiŋ	n. 股权
-shareholdings	10	ˈʃeəˌhəuldiŋz	n. 股权( shareholding的复数形式 )
+shareholdings	5	ˈʃeəˌhəuldiŋz	n. 股权( shareholding的复数形式 )
 shareowner	9	'ʃeəəʊnər	n. 股东, 股票持有人
 sharer	8	'ʃєәrә	n. 分配者, 共同收受者, 参与者	[计] 共享者
 shareware	7		[计] 试用软件
 shari	10	'ʃæri	n. 莎丽（女子名）
 sharia	7	ʃә'ri:ә	n. 伊斯兰教教法
 sharif	7	ʃɑ:'ri:f	n. 沙里夫(m.)	n. =sherif
-sharing	5	'ʃeәriŋ	[计] 共享, 公用
+sharing	1	'ʃeәriŋ	[计] 共享, 公用
 sharjah	9	'ʃɑ:dʒə	n. 沙迦
 shark	4	ʃɑ:k	n. 鲨鱼, 骗子	v. 诈骗
 shark up	4		v. 敲诈
@@ -7092,7 +7092,7 @@ shark's manner	4		贪婪
 sharker	10	'ʃɑ:kər	骗子
 sharkey	9		n. (Sharkey)人名；(英)夏基
 sharklet	10	'ʃɑ:klit	小型的鲨
-sharks	10	ʃɑ:ks	n. 鲨鱼( shark的名词复数 ); 坑蒙拐骗的人, 诈骗者
+sharks	4	ʃɑ:ks	n. 鲨鱼( shark的名词复数 ); 坑蒙拐骗的人, 诈骗者
 sharkskin	9	'ʃɑ:kskin	n. 鲨鱼皮, 鲨皮革	[医] 鲨皮样皮肤
 sharma	9		n. 沙玛（印度和巴基斯坦地区的姓氏）
 sharman	9		n. (Sharman)人名；(英)沙曼
@@ -7115,21 +7115,21 @@ sharp-sighted	10	'ʃɑ:p'saitid	a. 眼光锐利的, 精明的
 sharp-tongued	10	'ʃɑ:p'tʌŋd	a. 说话尖酸的, 话中带刺的
 sharpe	4	'ʃa:p	n. 夏普指数；夏普指标；夏普（人名）
 sharpen	5	'ʃɑ:pn	vt. 使尖锐, 使敏捷, 加重, 削尖	vi. 尖锐化, 变锋利
-sharpened	7		a. 尖锐的
+sharpened	5		a. 尖锐的
 sharpener	8	'ʃɑ:pnә	n. 研磨者, 卷笔刀, 研磨工具
-sharpeners	10	ˈʃɑ:pənəz	n. 削刀( sharpener的复数形式 ); 磨床; 磨器; 磨具
-sharpening	8	'ʃɑ:pәniŋ	n. 加强；刻石；削尖；锐磨
-sharpens	10	ˈʃɑ:pənz	v. （使）提高( sharpen的第三人称单数 ); （使声音）变得尖锐; （使）变得更好（或技术更高、更有效等）; （使）变
-sharper	10	'ʃɑ:pә	n. 骗子, 欺诈者, 赌棍	[法] 欺骗者, 欺诈犯
+sharpeners	8	ˈʃɑ:pənəz	n. 削刀( sharpener的复数形式 ); 磨床; 磨器; 磨具
+sharpening	5	'ʃɑ:pәniŋ	n. 加强；刻石；削尖；锐磨
+sharpens	5	ˈʃɑ:pənz	v. （使）提高( sharpen的第三人称单数 ); （使声音）变得尖锐; （使）变得更好（或技术更高、更有效等）; （使）变
+sharper	4	'ʃɑ:pә	n. 骗子, 欺诈者, 赌棍	[法] 欺骗者, 欺诈犯
 sharpie	8	'ʃɑ:pi	n. 骗子, 非常机灵的人, 狡诈精明的人, 时髦人物	[法] 骗子, 狡猾的人
 sharping	10	ʃɑ:pɪŋ	vt. [音乐]把音调升高（sharp的现在分词形式）
 sharpish	9	ˈʃɑ:pɪʃ	a. & adv. 相当锐利的（地）
 sharples	9		n. (Sharples)人名；(英)沙普尔斯
 sharply	3	'ʃɑ:pli	adv. 锐利地, 严厉地, 厉害地	[经] 剧烈地
 sharpness	6	'ʃɑ:pnis	n. 锐利, 严厉, 疾速	[计] 清晰度
-sharps	10	ʃɑ:ps	n. 升半音 ( sharp的复数形式 ); 锋利的刃, 尖头
+sharps	3	ʃɑ:ps	n. 升半音 ( sharp的复数形式 ); 锋利的刃, 尖头
 sharpshooter	7	'ʃɑ:pʃu:tә	n. 射击名手, 神枪手, 奸商
-sharpshooters	10	ˈʃɑ:pʃu:təz	n. 射击名手, 神枪手, <俚>（追求暴利的）奸商( sharpshooter的复数形式 )
+sharpshooters	7	ˈʃɑ:pʃu:təz	n. 射击名手, 神枪手, <俚>（追求暴利的）奸商( sharpshooter的复数形式 )
 sharpshooting	10	'ʃɑ:pʃu:tɪŋ	[体]准确射箭
 sharpy	10	'ʃɑ:pi	n. 骗子, 非常机灵的人, 狡诈精明的人, 时髦人物
 shashlik	10	'ʃɑ:ʃlik	n. 烤肉串
@@ -7140,11 +7140,11 @@ shat	9	ʃæt	v. 大便, 拉屎( shit的过去式和过去分词 ); 拉屎弄脏�
 shatter	4	'ʃætә	n. 碎片, 粉碎, 落叶, 喷洒	vt. 打碎, 使散开, 粉碎, 破坏	vi. 粉碎, 损坏, 脱落
 shatter cone	4	ˈʃætə kəun	撞裂锥
 shatter-proof	10	ˈʃætə pru:f	不碎的; 耐震
-shattered	5		a. 极度疲劳的；破碎的
-shattering	6	'ʃætәriŋ	a. 令人震惊的；令人极度疲劳的；破碎的
+shattered	4		a. 极度疲劳的；破碎的
+shattering	4	'ʃætәriŋ	a. 令人震惊的；令人极度疲劳的；破碎的
 shatteringly	9		破碎地（shatter现在分词的副词形式）; 令人震惊地
 shatterproof	9	'ʃætәpru:f	a. 防碎的
-shatters	10	ˈʃætəz	v. 砸碎( shatter的第三人称单数 ); 大大扰乱; 毁坏; 使极为惊愕难过
+shatters	4	ˈʃætəz	v. 砸碎( shatter的第三人称单数 ); 大大扰乱; 毁坏; 使极为惊愕难过
 shattery	10	'ʃætərɪ	易粉碎的, 易变成碎末的
 shattuckite	10	'ʃætʌ,kait	斜硅铜矿
 shaun	5		n. 肖恩（男子名）
@@ -7154,20 +7154,20 @@ shave off	4		剃掉,挂去,削掉
 shave through	4		勉强通过…
 shave up	4		剃光,刮掉
 shavecoat	10	'ʃeivkәjt	n. 男子便装,家常男便服
-shaved	7		shave的过去式和过去分词
+shaved	4		shave的过去式和过去分词	n. 修面, 刮胡子, 幸免, 剃刀	vt. 修面, 剃, 修剪, 掠过	vi. 刮脸, 勉强通过
 shaveling	10	'ʃeivliŋ	n. 削发僧侣, 和尚, 小伙子
 shaven	7	'ʃeivn	a. 修过脸的, 修剪过的, 削发的	shave的过去分词
 shaver	8	'ʃeivә	n. 修面的人, 电动剃刀, 刨刀, 杀价买进期票的人, 善于讨价还价的人
-shavers	10	ˈʃeɪvəz	n. 修面人( shaver的复数形式 ); 刨削器; 剃刀; （尤指）电动剃须刀
-shaves	10	ʃeivz	v. （用剃刀）刮（胡须等）, 为（某人）剃毛发( shave的第三人称单数 ); 刨（木头等）; 削; <口>掠过
+shavers	8	ˈʃeɪvəz	n. 修面人( shaver的复数形式 ); 刨削器; 剃刀; （尤指）电动剃须刀
+shaves	4	ʃeivz	v. （用剃刀）刮（胡须等）, 为（某人）剃毛发( shave的第三人称单数 ); 刨（木头等）; 削; <口>掠过
 shavetail	10	'ʃeivteil	n. (新任)陆军少尉
 shavie	10	'ʃeivi	n. <苏格兰>恶作剧
-shaving	7	'ʃeiviŋ	n. 薄片, 修胡须, 削	[医] 刮屑
-shavings	8		n. 刨花；剃须（shaving的复数形式）
+shaving	4	'ʃeiviŋ	n. 薄片, 修胡须, 削	[医] 刮屑
+shavings	4		n. 刨花；剃须（shaving的复数形式）	n. 薄片, 修胡须, 削	[医] 刮屑
 shaw	4	ʃɒ:	n. 杂木林
 shawcross	9		n. (Shawcross)人名；(英)肖克罗斯
 shawl	6	ʃɒ:l	n. 披肩, 围巾	vt. 用披肩裹
-shawls	10	ʃɔ:lz	n. 围巾, 披肩( shawl的复数形式 )
+shawls	6	ʃɔ:lz	n. 围巾, 披肩( shawl的复数形式 )	n. 披肩, 围巾	vt. 用披肩裹
 shawm	10	ʃɔ:m	n. 芦笛
 shawmist	10	'ʃɔ:mist	n. 肖姆管演奏者
 shawn	9	ʃɔ:n	n. 肖恩（男子、女子名）
@@ -7189,26 +7189,26 @@ sheafer	10	'ʃi:fə	n. 束禾机
 sheal	10	'ʃi:l	n. [暗黑破坏神]13号神符。有20ias（武器）, 20fhr（头盔, 盔甲）, 20fbr（盾）的属性
 shealing	10	'ʃi:liŋ	n. <苏格兰>=shieling
 shear	5	ʃiә	n. 修剪, 剪下的东西, 大剪刀, 切变, 剪切机, 切	vt. 修剪, 割, 剥夺, 横越, 削剪	vi. 剪, 修剪, 剪羊毛, 切断
-sheared	9		shear的过去式和过去分词	[化] 剪切; 剪下
+sheared	5		shear的过去式和过去分词	[化] 剪切; 剪下
 shearer	5	'ʃiәrә	n. 剪切者, 剪羊毛者, 剪刀工人, 剪切机, 剪床	[化] 剪切机
 sheargrass	10	'ʃiә^rɑ:s;-^ræs	n. (有锋利叶边的)剪刀草
 shearhog	10	'ʃiәrә^	n. <英方>第一次剪毛后的羊
-shearing	9	'ʃiәriŋ	n. 剪羊毛, 剪取的羊毛	[机] 剪切, 剪割
+shearing	5	'ʃiәriŋ	n. 剪羊毛, 剪取的羊毛	[机] 剪切, 剪割
 shearling	9	'ʃiәliŋ	n. 剪过一次毛的羊	[化] 剪毛绵羊革
 shearman	8		n. (Shearman)人名；(英)希尔曼
-shears	10	ʃiәz	n. 大剪刀	[化] 剪床; 剪切机
+shears	5	ʃiәz	n. 大剪刀	[化] 剪床; 剪切机
 shearwater	9	'ʃiә.wɒ:tә	n. 剪嘴鸥
 sheatfish	10	'ʃi:tfiʃ	n. 六须鲇
 sheath	6	ʃi:θ	n. 鞘, 叶鞘, 翅鞘	[化] 护套
 sheathbill	10	'ʃi:θbil	n. 鞘嘴鸥
 sheathe	7	ʃi:ð	vt. 插入鞘, 覆盖
-sheathed	9	ʃi:θt	雕塑像下半身包在鞘中的, 覆盖的, 铠装的, 装鞘了的
-sheathes	10	ʃi:ðz	v. 将（刀、剑等）插入鞘( sheathe的第三人称单数 ); 包, 覆盖
+sheathed	7	ʃi:θt	雕塑像下半身包在鞘中的, 覆盖的, 铠装的, 装鞘了的
+sheathes	7	ʃi:ðz	v. 将（刀、剑等）插入鞘( sheathe的第三人称单数 ); 包, 覆盖
 sheathing	8	'ʃi:ðiŋ	n. 入鞘, 外层覆盖, 护套, 外包物, 盖板, 夹衬板, 覆材
 sheathy	10	'ʃi:θi	a. 紧身的, 合身的
 sheave	10	ʃi:v	n. 滑车轮, 绞缆车	vt. 捆成束	vi. 反桨划船
 sheaved	10	ʃi:vd	v. 捆, 反桨划船( sheave的过去分词 )
-sheaves	10	ʃi:vz	n. 束；捆；扎（sheaf的复数形式）；滑车轮（sheave的复数形式）
+sheaves	7	ʃi:vz	n. 束；捆；扎（sheaf的复数形式）；滑车轮（sheave的复数形式）
 sheba	8	'ʃi:bә	Queen of ~ (基督教《圣经》中朝觐所罗门王以测其智慧的) 示巴女王
 shebang	8	ʃi'bæŋ	n. 事情, 工作, 陋屋, 住所
 shebeen	10	ʃi'bi:n	n. 非法酒吧
@@ -7217,16 +7217,16 @@ shed	4	ʃed	n. 车棚, 小屋, 脱落之物, 分水岭	vt. 使流出, 放射, �
 shed blood	4		流血, 屠杀
 shed light on	4		为...提供线索, 对...透露情况, 使...清楚地显出, 阐明...
 shedder	10	'ʃedә	n. 流血者, 脱毛动物, 脱壳期的蟹
-shedding	8	'ʃediŋ	n. 脱落, 蜕落, 蜕落物, 流出, 散发, 梭口, 梭道	[医] 脱落
+shedding	4	'ʃediŋ	n. 脱落, 蜕落, 蜕落物, 流出, 散发, 梭口, 梭道	[医] 脱落
 sheder	10	'ʃi:dә	牝羊
-sheds	10	ʃedz	n. 棚, 库( shed的名词复数 )	v. 流出( shed的第三人称单数 ); 流下; 蜕皮; 树叶脱落
+sheds	4	ʃedz	n. 棚, 库( shed的名词复数 )	v. 流出( shed的第三人称单数 ); 流下; 蜕皮; 树叶脱落
 shee	10	ʃi:	n. 细胞系, 细胞株
 sheehan	9		n. (Sheehan)人名；(英)希恩	希恩
 sheelite	10	'ʃi:lait	白钨矿
 sheen	6	ʃi:n	n. 光辉, 光彩, 光泽	a. 光辉的, 发光的, 有光泽的	vi. 发出光泽
 sheena	9	'ʃi:nә	n. 希娜(f.)
 sheeney	10	'ʃi:ni	a. 光亮的, 有光泽的	n. <俚><贬> 犹太人
-sheens	10	ʃi:nz	v. （表面的）光泽, 光辉( sheen的第三人称单数 )
+sheens	6	ʃi:nz	v. （表面的）光泽, 光辉( sheen的第三人称单数 )
 sheeny	10	'ʃi:ni	a. 光亮的, 有光泽的	n. 犹太人
 sheep	3	ʃi:p	n. 羊, 胆小者
 sheep dip	4	ʃi:p dip	羊用防腐浸液
@@ -7240,10 +7240,10 @@ sheepcot	10	'ʃi:pkɔt	n. 羊栏, 羊圈
 sheepcote	10	'ʃi:pkəʊt	n. 羊栏, 羊圈
 sheepdip	10	'ʃi:pdɪp	n. 洗羊消毒药水
 sheepdog	8		n. 牧羊狗
-sheepdogs	10	ˈʃi:pˌdɔ:gz	n. 牧羊犬( sheepdog的复数形式 )
+sheepdogs	8	ˈʃi:pˌdɔ:gz	n. 牧羊犬( sheepdog的复数形式 )	n. 牧羊狗
 sheeped	10	ʃiːp	n. [单数复数同]；【动物】绵羊(Ovis aries)
 sheepfold	9	'ʃi:pfәuld	n. 羊圈
-sheepfolds	10	'ʃiːpfəʊld	n. 羊圈；羊栏
+sheepfolds	9	'ʃiːpfəʊld	n. 羊圈；羊栏
 sheepherder	8	'ʃi:phә:dә	n. 牧羊人
 sheepherding	10	'ʃi:p,h\\\\:diŋ	n. & adj.牧羊(的)
 sheephook	10	'ʃi:phuk	n. 牧羊杖
@@ -7256,7 +7256,7 @@ sheepshank	10	'ʃi:pʃæŋk	n. 羊小腿, 缩结
 sheepshead	9	'ʃi:pshed	n. 羊头, 蠢人
 sheepshearer	10	'ʃi:p,ʃiәrә(r)	n. 剪羊毛的人, 剪毛机, 剪羊毛机
 sheepskin	7	'ʃi:pskin	n. 绵羊毛皮, 羊皮袄, 羊皮纸, 羊皮革, 羊皮毯, (写在羊皮纸上的)文件, 毕业文凭
-sheepskins	10	'ʃi:pskɪnz	n. 带毛的羊皮( sheepskin的复数形式 )
+sheepskins	7	'ʃi:pskɪnz	n. 带毛的羊皮( sheepskin的复数形式 )
 sheepsplit	10	ʃi:psp'lɪt	绵羊副层皮
 sheepwalk	10	'ʃi:pwɒ:k	n. 牧羊场
 sheer	3	ʃiә	a. 绝对的, 全然的, 纯粹的, 透明的, 峻峭的	vi. 偏转, 偏航	vt. 使急转向, 使偏航	adv. 完全, 全然, 峻峭
@@ -7264,13 +7264,13 @@ sheer away	3		避开,回避
 sheer nonsense	4		一派胡言,胡说八道
 sheer off	3		避开, 转向
 sheer robbery	4		明火执仗,明目张胆的掠夺,过高的要价
-sheered	10	ʃiəd	v. 避开, 突然转向( sheer的过去式和过去分词 )
+sheered	3	ʃiəd	v. 避开, 突然转向( sheer的过去式和过去分词 )
 sheerhulk	10	'ʃiәhʌlk	n. 立桅起重船,人字起重架船
-sheering	10	ʃiərɪŋ	v. 避开, 突然转向( sheer的现在分词 )
+sheering	3	ʃiərɪŋ	v. 避开, 突然转向( sheer的现在分词 )
 sheerlegs	10	'ʃiәle^z	n. 起重三角架, 人字起重架
 sheerly	9	'ʃiәli	adv. 全然地, 完全地
 sheerness	9		n. 透迷；透明薄织物
-sheers	10	ʃiәs	n. 起重三角架, 人字起重架
+sheers	3	ʃiәs	n. 起重三角架, 人字起重架
 sheesh	10	ʃi:ʃ	interj. [委婉语] = shir
 sheet	2	ʃi:t	n. 床单, 张, 纸张, 印刷品, 裹尸布, 薄片	vt. 盖上被单, 遍布	vi. 大片落下	a. 片状的, 成薄片的
 sheet anchor	4		备用大锚, 最后的希望, 最后的手段
@@ -7278,7 +7278,7 @@ sheet copper	3		铜片
 sheet down	2		大片大片地落下
 sheet home	2	ʃi:t həum	用帆脚索扣住（风帆）, 归咎于
 sheet home to	2		把...归咎于
-sheet lighting	3		un. 片状闪电
+sheet lighting	2		un. 片状闪电
 sheet music	2		活页乐谱
 sheet pile	3	ʃi:t pail	板桩
 sheet-fed	10	ʃi:t fed	adj. （影印机、打印机等）单张给纸的; 单张纸
@@ -7296,7 +7296,7 @@ sheikh	6	ʃeik, ʃi:k	n. 酋长, 王子, 村长, 族长, 教长, 导师, 有威�
 sheila	4	'ʃi:lә	n. 姑娘, 小姐
 shekarry	10	ʃi'kæri	n. 猎人
 shekel	8	'ʃekl	n. 钱, 财富, 硬币	[经] 以色列币
-shekels	10	'ʃeklz	n. 古希伯来或巴比伦的衡量单位（或钱币）( shekel的复数形式 )
+shekels	8	'ʃeklz	n. 古希伯来或巴比伦的衡量单位（或钱币）( shekel的复数形式 )
 shekhar	8		n. (Shekhar)人名；(印)谢卡尔
 shekinah	10	ʃi'kainә	(犹太教)神的显现, 神显现时可见的光芒四射的云
 shelagh	9		n. (Shelagh)人名；(英)希拉
@@ -7330,21 +7330,21 @@ shell-like	10	'ʃellaik	a. 似壳的
 shell-shocked	10	ʃel ʃɔkt	a. （通常指因为发生某些不好的事而）非常震惊的, 极度惊恐的; 患炮弹休克症的
 shell-type	10	'ʃelt'aɪp	铁壳式
 shellac	8	ʃә'læk	n. 虫胶	vt. 涂上虫胶, 以虫胶处理, 殴打
-shellacked	9		打败
-shellacking	10	ʃә'lækiŋ	n. 鞭打, 彻底击败, 殴打
-shellacs	10	ʃəˈlæks	n. 虫漆( shellac的名词复数 )
+shellacked	8		打败
+shellacking	8	ʃә'lækiŋ	n. 鞭打, 彻底击败, 殴打
+shellacs	8	ʃəˈlæks	n. 虫漆( shellac的名词复数 )
 shellane	10	'ʃelein	壳烷
 shellback	10	'ʃelbæk	n. 老水手
 shellbark	10	'ʃelbɑ:k	n. (=shagbark) 小糙皮山核桃
 shellburst	10	'ʃelb\\\\:st	n. 炮弹的爆炸
-shelled	8	ʃeld	a. 带壳的；去壳的
+shelled	3	ʃeld	a. 带壳的；去壳的
 sheller	10	'ʃelә	n. 剥壳者, 脱壳机
 shelley	4	'ʃeli	n. 谢莉（女子名）
 shellfire	9	'ʃelfaiә	n. 炮火
 shellfish	6	'ʃelfiʃ	n. 贝, 甲壳类水生物	[医] 牡蛎
 shellfishery	10	'ʃel,fiʃәri	n. 贝类渔业
 shellflower	10	'ʃel,flauə	n. 龟头花; 贝壳花; 艳山姜
-shelling	7	'ʃeliŋ	n. 去壳, 谷壳, 贝壳的采集, 炮轰
+shelling	3	'ʃeliŋ	n. 去壳, 谷壳, 贝壳的采集, 炮轰
 shellmoulding	10	'ʃelmәuldiŋ	壳型造型
 shellproof	10	ʃel'pru:f	a. 防弹的
 shellshock	10	'ʃelʃɒk	n. 弹震症（士兵因战争而得的一种精神疾病）
@@ -7358,20 +7358,20 @@ shelter from	3		躲避
 shelter oneself	5		v. 掩护自己,为自己辩护
 shelter tent	3	ˈʃeltə tent	n. <美>军中两人用帐篷
 shelterbelt	10	'ʃeltәbelt	n. 防风林
-sheltered	5		a. 受庇护的, 受保护的
-sheltered workshop	5	ˈʃeltəd ˈwə:kʃɔp	遮屏工作间
-sheltering	8		vt. 掩蔽（shelter的现在分词形式）
+sheltered	3		a. 受庇护的, 受保护的
+sheltered workshop	3	ˈʃeltəd ˈwə:kʃɔp	遮屏工作间
+sheltering	3		vt. 掩蔽（shelter的现在分词形式）	n. 庇护所, 避难所, 庇护, 隐蔽处, 掩蔽	vt. 庇护, 保护, 隐匿	vi. 躲避
 shelterless	10	'ʃeltәlis	a. 无遮盖的, 无处藏身的
-shelters	10	ˈʃeltəz	n. 居所( shelter的名词复数 ); 避难所; （无家可归者或受虐待者的）收容所; 遮蔽
+shelters	3	ˈʃeltəz	n. 居所( shelter的名词复数 ); 避难所; （无家可归者或受虐待者的）收容所; 遮蔽
 sheltery	10	'ʃeltәri	a. 遮蔽的,庇护的
 sheltie	10	'ʃeltaɪ	n. 设得兰矮种马； 设得兰牧羊犬
 shelton	8	'ʃeltәn	n. 谢尔顿(m.)
 sheltopusik	10	,ʃeltәu'pju:zik	褐蛇蜥
 shelty	10	'ʃeltɪ	n. 设得兰矮种马； 设得兰牧羊犬
 shelve	6	ʃelv	vt. 放置架子上, 搁置	vi. 渐渐倾斜
-shelved	9		a. 搁置的；废置不用的
-shelves	10	ʃelvz	pl. 架子
-shelving	7	'ʃelviŋ	n. 一组搁板, 搁板材料, 倾斜, 倾斜度, 斜坡
+shelved	6		a. 搁置的；废置不用的
+shelves	3	ʃelvz	pl. 架子
+shelving	6	'ʃelviŋ	n. 一组搁板, 搁板材料, 倾斜, 倾斜度, 斜坡
 shelvy	10	'ʃelvi	a. 渐渐倾斜的
 shem	10	ʃem	n. 闪（基督教《圣经》中挪亚的长子, 被认为是闪米特人的祖先）
 shemale	10	'ʃi:meil	[美俚]女人, 女性
@@ -7392,18 +7392,18 @@ shepherd check	4		黑白格子布
 shepherd dog	4	ˈʃepəd dɔɡ	n. 牧羊犬
 shepherd's pie	4	ˈʃepədz	n. 上铺马铃薯泥的肉饼
 shepherd's purse	4		荠菜
-shepherded	10	'ʃepəd	vt. 牧羊；带领；指导；看管	n. 牧羊人；牧师；指导者	n. (Shepherd)人名；(英)谢泼德
+shepherded	4	'ʃepəd	vt. 牧羊；带领；指导；看管	n. 牧羊人；牧师；指导者	n. (Shepherd)人名；(英)谢泼德
 shepherdess	8	'ʃepәdis	牧羊女
-shepherdesses	10	ˈʃepədisiz	n. 牧羊女( shepherdess的复数形式 )
-shepherding	10	'ʃepəd	vt. 牧羊；带领；指导；看管	n. 牧羊人；牧师；指导者	n. (Shepherd)人名；(英)谢泼德
+shepherdesses	8	ˈʃepədisiz	n. 牧羊女( shepherdess的复数形式 )
+shepherding	4	'ʃepəd	vt. 牧羊；带领；指导；看管	n. 牧羊人；牧师；指导者	n. (Shepherd)人名；(英)谢泼德
 shepherdless	10	'ʃepәdlis	a. 没有牧羊人的, 没有指导的
-shepherds	9		n. 牧羊人；牧人（shepherd的复数）；牧师	v. 带领（shepherd的三单形式）；放牧；照看
+shepherds	4		n. 牧羊人；牧人（shepherd的复数）；牧师	v. 带领（shepherd的三单形式）；放牧；照看
 sheppard	7		n. 谢泼德（姓氏）；雪柏街（位于加拿大多伦多市）
 sher	9		谢尔（人名）
 sheraton	7	'ʃerәt(ә)n	n. (英国细木工)谢拉顿家具式样	a. 谢拉顿风格的, 谢拉顿式的
 sherbert	10	'ʃ\\\\:b\\\\:t	n. 果汁牛奶冻
 sherbet	8	'ʃә:bәt	n. (英)冰冻果子露, 果汁粉, 果汁饮料, (美)果汁冰糕
-sherbets	10	ˈʃə:bəts	n. <英>冰冻果子露( sherbet的复数形式 )
+sherbets	8	ˈʃə:bəts	n. <英>冰冻果子露( sherbet的复数形式 )
 sherd	8	ʃәd	n. (瓷)碎片, 破片
 shereef	10	ʃә'ri:f	n. (阿拉伯国家的)王子, 首领, 酋长
 shergottite	10	'ʃә:^ә,tait	辉熔长石, 无球粒陨石
@@ -7422,7 +7422,7 @@ sherman	6	'ʃә:mәn	n. 谢尔曼（男子名）
 sheron	9		n. (Sheron)人名；(英)谢伦
 sherpa	8	'ʃә:pә	n. 夏尔巴人（西藏的一个种族）
 sherried	10	'ʃeri	n. 雪利酒（西班牙产的一种烈性白葡萄酒）；葡萄酒	n. (Sherry)人名；(英)谢里
-sherries	10	ˈʃeri:z	n. 雪利酒( sherry的复数形式 )
+sherries	5	ˈʃeri:z	n. 雪利酒( sherry的复数形式 )	n. 雪利酒, 葡萄酒
 sherrin	9		n. (Sherrin)人名；(英)谢林
 sherris	10	'ʃeris	n. <古>=sherry
 sherry	5	'ʃeri	n. 雪利酒, 葡萄酒
@@ -7441,11 +7441,11 @@ sheva	10	ʃwɑ:, ʃvɑ:	n. 中性元音的名称
 shevardnadze	7		n. (Shevardnadze)人名；(格鲁)谢瓦尔德纳泽
 shew	8	ʃәu	n. 表示, 展览, 炫耀, 外观, 假装	v. 出示, 指示, 引导, 说明, 显示, 展出, 放映
 shewbread	10	'ʃәjbred	n. (古犹太教祭司于主日用于祭神的)未发酵的面包
-shewed	10	ʃəʊ	v. 展出；炫耀, 卖弄（show的过去分词）	n. 展览；表示（等于show）	n. (Shew)人名；(英)休
+shewed	8	ʃəʊ	v. 展出；炫耀, 卖弄（show的过去分词）	n. 展览；表示（等于show）	n. (Shew)人名；(英)休
 shewer	10	ʃəʊ	n. , adj. [英国古语]= show
-shewing	10	ʃəʊ	v. 展出；炫耀, 卖弄（show的过去分词）	n. 展览；表示（等于show）	n. (Shew)人名；(英)休
-shewn	10	ʃәun	[英方]=shown
-shews	10	ʃəʊ	v. 展出；炫耀, 卖弄（show的过去分词）	n. 展览；表示（等于show）	n. (Shew)人名；(英)休
+shewing	8	ʃəʊ	v. 展出；炫耀, 卖弄（show的过去分词）	n. 展览；表示（等于show）	n. (Shew)人名；(英)休
+shewn	8	ʃәun	[英方]=shown
+shews	8	ʃəʊ	v. 展出；炫耀, 卖弄（show的过去分词）	n. 展览；表示（等于show）	n. (Shew)人名；(英)休
 shg	10	'es'etʃdʒ'i:	abbr. shipping 装运，海运
 shh	6	ʃ	int. 嘘, 安静一点, shew [古]show
 shi	9		abbr. 三星重工（Samsung Heavy Industries）；日本芝蒲电气公司
@@ -7455,7 +7455,7 @@ shiatsu	8	ʃiˈætsu:	n. <日>指压, 指压按摩疗法
 shiatzu	10	ʃiˈætsu:	n. <日>指压按摩
 shibah	10	ʃi'vɑ:	n. [犹太教]服丧期(一般为七天)
 shibboleth	9	'ʃibәleθ	n. 暗语, 暗号, 口令, 口号, 行话, 术语, 习俗, 习惯, 陈词滥调, 过时的信仰
-shibboleths	10	ˈʃɪbəlɪθs	n. （党派、集团等的）准则( shibboleth的复数形式 ); 教条; 用语; 行话
+shibboleths	9	ˈʃɪbəlɪθs	n. （党派、集团等的）准则( shibboleth的复数形式 ); 教条; 用语; 行话
 shibilant	10	'ʃibilәnt	n. 咝音
 shibui	10	'ʃibji	a. 典雅的,雅致的
 shicer	10	'ʃaisә	骗子, 不择手段的人
@@ -7467,14 +7467,14 @@ shield	4	'ʃi:ld	n. 盾, 防卫物, 保护者, 屏蔽	vt. 保护, 遮蔽, 屏蔽
 shield law	4		新闻保障法
 shield off	4		挡开, 避开
 shield volcano	4	ʃi:ld vɔlˈkeinəu	盾状火山
-shielded	8	'ʃi:ldid	a. 隔离的；屏蔽了的；防护的；铠装的
-shielding	8	'ʃi:ldiŋ	[计] 屏幕, 掩盖, 隔离	[化] 屏蔽
+shielded	4	'ʃi:ldid	a. 隔离的；屏蔽了的；防护的；铠装的
+shielding	4	'ʃi:ldiŋ	[计] 屏幕, 掩盖, 隔离	[化] 屏蔽
 shieldlet	10	'ʃi:ldlit	小板
-shields	5		n. 盾, 防卫物（shield的复数形式）
+shields	4		n. 盾, 防卫物（shield的复数形式）	n. 盾, 防卫物, 保护者, 屏蔽	vt. 保护, 遮蔽, 屏蔽, 庇护, 挡开, 避开	vi. 起保护作用
 shieldtail	10	'ʃi:lteɪl	盾尾蛇
 shieling	10	'ʃi:liŋ	n. 草棚, 茅屋, 运动员更衣棚, 运动员休息棚, 羊栏, 羊圈
-shier	10	'ʃaiә	易受惊的马
-shies	10	ʃaiz	n. 害羞的( shy的名词复数 ); 怕羞的; 害怕（做）; <美>缺乏的	v. 惊退, 畏缩( shy的第三人称单数 )
+shier	4	'ʃaiә	易受惊的马
+shies	4	ʃaiz	n. 害羞的( shy的名词复数 ); 怕羞的; 害怕（做）; <美>缺乏的	v. 惊退, 畏缩( shy的第三人称单数 )
 shiest	10	'ʃaiist	形容词 shy 的最高级
 shift	2	ʃift	n. 变化, 移动, 轮班, 手段, 应急办法, 移位	vt. 替换, 转移, 改变, 推卸, 变速	vi. 转换, 移动, 转变, 推托, 变速	[计] DOS内部命令:该命令可将批处理参数向左移动一个位置
 shift date format	3		日期短格式
@@ -7484,13 +7484,13 @@ shift the scene	2		换幕,换景,改变环境
 shifta	10	'ʃiftә	n. (主要在肯尼亚北部活动的)索马里匪徒(或游击队员)
 shiftability	10	,ʃiftә'bilәti	n. [语]音变性
 shiftable	10	'ʃɪfteɪbl	可移动[变换]的, 可转让的
-shifted	9	ʃiftid	v. 改变( shift的过去式和过去分词 ); 去掉; 摆脱掉; 换挡
+shifted	2	ʃiftid	v. 改变( shift的过去式和过去分词 ); 去掉; 摆脱掉; 换挡
 shifter	7	'ʃiftә	n. 搬移东西者, 回避论点者, 领班, 辅助工, 移动装置, 开关	[计] 移头器; 移位器; 移带器
 shiftiness	8		奸诈
-shifting	5	'ʃiftiŋ	[计] 移位, 移位操作
-shifting cultivation	5	ˈʃiftiŋ ˌkʌltəˈveɪʃən	移动耕作, 轮垦, 毁林轮垦; 烧垦
+shifting	2	'ʃiftiŋ	[计] 移位, 移位操作
+shifting cultivation	4	ˈʃiftiŋ ˌkʌltəˈveɪʃən	移动耕作, 轮垦, 毁林轮垦; 烧垦
 shiftless	8	'ʃiftlis	a. 无计谋的, 偷懒的, 不中用的, 无能的
-shifts	10	ʃifts	n. 转换( shift的名词复数 ); 切换键; （汽车等的）变速; 更换	v. 改变( shift的第三人称单数 ); 去掉; 摆脱掉; 换挡
+shifts	2	ʃifts	n. 转换( shift的名词复数 ); 切换键; （汽车等的）变速; 更换	v. 改变( shift的第三人称单数 ); 去掉; 摆脱掉; 换挡
 shiftwork	9	'ʃɪftwɜ:k	轮班工作
 shifty	7	'ʃifti	a. 变化的	[法] 善于应变的, 多策略的, 诡诈的
 shifty-eyed	10	'ʃiftiaid	a. 目光诡诈的
@@ -7516,7 +7516,7 @@ shillalah	10	ʃɪ'lɑ:lə	n. 橡木棍
 shillelagh	9	ʃi'leilә	n. 橡木棍
 shillelah	10	ʃɪ'leɪlə	n. 橡木棍
 shilling	4	'ʃiliŋ	n. 先令	[经] 先令
-shillings	10	'ʃɪlɪŋz	n. 先令（英国1971年以前的货币单位, 为一镑的二十分之一）( shilling的复数形式 )
+shillings	4	'ʃɪlɪŋz	n. 先令（英国1971年以前的货币单位, 为一镑的二十分之一）( shilling的复数形式 )
 shillingsworth	10	'ʃiliŋzw\\\\:θ	n. <英>1先令的价值, 1先令钱能购买的数量
 shilly-shallied	@shillyshally
 shilly-shallies	@shillyshally
@@ -7528,54 +7528,54 @@ shily	10	'ʃaili	adv. 羞怯地, 胆小地
 shim	8	ʃim	n. 填片, 万能开锁片	vt. 用填片填
 shimizu	10	ʃi'mi:zu:; ,ʃimizu:	n. 清水（财富500强公司之一, 总部位于日本, 主要经营工程建筑）
 shimmer	6	'ʃimә	n. 微光, 闪光	vi. 闪烁	vt. 使闪烁
-shimmered	10	ˈʃɪməd	v. 闪闪发光, 发微光( shimmer的过去式和过去分词 )
+shimmered	6	ˈʃɪməd	v. 闪闪发光, 发微光( shimmer的过去式和过去分词 )
 shimmering	5	'ʃɪmərɪŋ	v. 闪闪发光, 发微光( shimmer的现在分词 )
-shimmers	10	ˈʃɪməz	n. 闪闪发光, 发微光( shimmer的名词复数 )	v. 闪闪发光, 发微光( shimmer的第三人称单数 )
+shimmers	6	ˈʃɪməz	n. 闪闪发光, 发微光( shimmer的名词复数 )	v. 闪闪发光, 发微光( shimmer的第三人称单数 )
 shimmery	8	'ʃimәri	a. 微微发亮的
 shimmey	10	'ʃimi	n. 西迷舞, 摇动	v. 摇动,震颤,晃动
-shimmied	10	ˈʃimid	v. 摇动, 震颤, 晃动( shimmy的过去式和过去分词 )
-shimmies	10	ˈʃimiz	n. 西迷舞, 摇动( shimmy的名词复数 )	v. 摇动, 震颤, 晃动( shimmy的第三人称单数 )
+shimmied	7	ˈʃimid	v. 摇动, 震颤, 晃动( shimmy的过去式和过去分词 )
+shimmies	7	ˈʃimiz	n. 西迷舞, 摇动( shimmy的名词复数 )	v. 摇动, 震颤, 晃动( shimmy的第三人称单数 )
 shimmy	7	'ʃimi	n. (非正式)女式衬衣, (美)不正常振动	vi. (美)摇晃, 振动, 颤动
-shimmying	10	ˈʃimiŋ	v. 摇动, 震颤, 晃动( shimmy的现在分词 )
+shimmying	7	ˈʃimiŋ	v. 摇动, 震颤, 晃动( shimmy的现在分词 )
 shimon	9		n. (Shimon)人名；(日)施门(名)；(塞、以)希蒙
 shin	6	ʃin	n. 胫骨	v. 攀, 爬
 shinar	10	'ʃainɑ:	n. 希纳尔（基督教《圣经》中提到的名称, 即苏美尔或巴比伦尼亚地区）
 shinbone	9	'ʃinbәun	n. 胫骨
 shindies	10	ˈʃɪndi:z	n. <口>争吵, 扰乱, 喧闹( shindy的名词复数 )
 shindig	8	'ʃindig	n. 喧哗, 盛大舞会
-shindigs	10	ˈʃindiɡz	n. 狂欢会( shindig的复数形式 ); 舞会; 吵闹; 骚动
+shindigs	8	ˈʃindiɡz	n. 狂欢会( shindig的复数形式 ); 舞会; 吵闹; 骚动
 shindy	10	'ʃindi	n. 喧哗, 舞会, 大宴会
 shine	3	ʃain	n. 光泽, 阳光	vt. 使发光	vi. 照耀, 发光, 发亮
 shine as	3		当…很出色
 shine at	3	ʃain æt	<非正>擅长于
 shine up	3	ʃain ʌp	（使）向上照; 尽可能地使发亮; 倾心专注
 shine up to	3		百般讨好,对…献媚
-shined	9		shine的过去式和过去分词
+shined	3		shine的过去式和过去分词	n. 光泽, 阳光	vt. 使发光	vi. 照耀, 发光, 发亮
 shiner	8	'ʃainә	n. 出色的人, 发亮物, 发光体, (英)(非正式)钱币, (英)(非正式)金钱
 shingle	6	'ʃiŋgl	n. 墙面板, 小招牌
-shingled	8	ˈʃɪngld	a. 盖木瓦的; 贴有墙面板的	v. 用木瓦盖(shingle的过去式和过去分词形式)
+shingled	6	ˈʃɪngld	a. 盖木瓦的; 贴有墙面板的	v. 用木瓦盖(shingle的过去式和过去分词形式)
 shingler	10	'ʃɪŋɡlər	挤渣压力机（从熟铁中将渣挤出）
 shingles	8	'ʃiŋ^lz	n. 带状疱疹	[医] 带状疱疹
-shingling	10	'ʃɪŋɡlɪŋ	压挤熟铁块, 叠瓦作用
+shingling	6	'ʃɪŋɡlɪŋ	压挤熟铁块, 叠瓦作用
 shingly	10	'ʃiŋgli	a. 小石子多的
 shinguard	10	'ʃin^ɑ:d	n. (足球、冰球等运动员戴的)护胫
-shinier	10	ˈʃaɪni:ə	a. 发光的( shiny的比较级 ); 反光的; 明亮的; 磨光的
+shinier	4	ˈʃaɪni:ə	a. 发光的( shiny的比较级 ); 反光的; 明亮的; 磨光的
 shininess	10	'ʃaininis	n. 发光,发亮
-shining	5	'ʃainiŋ	a. 光亮的, 华丽的
+shining	3	'ʃainiŋ	a. 光亮的, 华丽的
 shinkansen	10	'ʃi:n'kɑ:nsen	[单复同] n.新干线(日本的高速客运列车)
 shinkin	10	'ʃiŋkin	n. <威尔士方>卑微的人
 shinleaf	10	'ʃinli:f	n. <美>[植]鹿蹄草, 椭圆叶鹿蹄草
-shinned	10	ʃind	v. 攀( shin的过去式和过去分词 )
+shinned	6	ʃind	v. 攀( shin的过去式和过去分词 )	n. 胫骨	v. 攀, 爬
 shinnery	10	'ʃɪnərɪ	n. 茂密的矮树林； （美国西部或西南部的）矮栎植被
 shinney	10	'ʃɪnɪ	[体]儿童的非正式曲棍球赛
 shinnied	10	ˈʃinid	v. 击球, 攀爬( shinny的过去式 )
 shinnies	10	ˈʃiniz	v. 击球, 攀爬( shinny的第三人称单数 )
-shinning	10	ʃinɪŋ	v. 攀( shin的现在分词 )
+shinning	6	ʃinɪŋ	v. 攀( shin的现在分词 )	n. 胫骨	v. 攀, 爬
 shinny	9	'ʃini	vi. 攀, 爬
 shinnying	10	ˈʃiniŋ	v. 击球, 攀爬( shinny的现在分词 )
 shinomycin	10	ʃainә'maisin	志野霉素
 shinplaster	10	'ʃinplæstә	n. 敷贴胫上的膏药, 辅币
-shins	10	ʃinz	n. 胫, 小腿( shin的名词复数 )	v. 攀( shin的第三人称单数 )
+shins	6	ʃinz	n. 胫, 小腿( shin的名词复数 )	v. 攀( shin的第三人称单数 )
 shinsplints	10	'ʃin,splints	[复] n.[用作单][医]外胫夹( 指田径运动员的胫部发炎及酸痛)
 shinto	10	'ʃintәu	n. 日本的神道教（1945年前为日本国教 ）
 shintoistic	10	,ʃintəu'istik	a. Shintoist的变形
@@ -7608,7 +7608,7 @@ shipborne	10	'ʃipbɔ:n	a. 用船装运的,为船运设计的,船用的
 shipbreaking	10	ʃɪpb'reɪkɪŋ	拆船; 拆船业务
 shipbroker	10	ʃɪpb'rəʊkər	船舶经纪人, 水险掮客
 shipbuilder	8	'ʃipbildә	n. 造船专家, 造船工程师
-shipbuilders	9		n. 造船业主, 造船工程师, 造船公司( shipbuilder的复数形式 )
+shipbuilders	8		n. 造船业主, 造船工程师, 造船公司( shipbuilder的复数形式 )
 shipbuilding	6	'ʃipbildiŋ	n. 造船
 shipentine	10	'ʃipәnti:n	n. 四桅帆船
 shipfitter	10	'ʃip,fitә(r)	n. 造船装配工, 船钳工
@@ -7624,35 +7624,35 @@ shipowner	7	'ʃipәunә	n. 船主
 shippable	10	'ʃipәbl	a. 可装运的
 shippen	10	'ʃipәn	n. 牛棚
 shipper	7	'ʃipә	n. 托运人, 发货人	[经] 货主, 运货者, 装货人
-shippers	10	ˈʃɪpəz	n. 承运商, 托运人, 发货人( shipper的复数形式 )
-shipping	4	'ʃipiŋ	n. 装运, 航行, 船舶, 船舶吨数	[经] 装运, 运送, 海运
-shipping center	4		航运中心
-shipping clerk	4	ˈʃɪpɪŋ klɑ:k	n. （负责监管和记录货物运输的）运务员, 货物打包及装运者
-shipping forecast	4		海上天气预报
-shipping lane	4		航道,航线
-shipping room	4	ˈʃɪpɪŋ ru:m	n. 工厂等的发货室
+shippers	7	ˈʃɪpəz	n. 承运商, 托运人, 发货人( shipper的复数形式 )
+shipping	2	'ʃipiŋ	n. 装运, 航行, 船舶, 船舶吨数	[经] 装运, 运送, 海运
+shipping center	2		航运中心
+shipping clerk	3	ˈʃɪpɪŋ klɑ:k	n. （负责监管和记录货物运输的）运务员, 货物打包及装运者
+shipping forecast	3		海上天气预报
+shipping lane	2		航道,航线
+shipping room	2	ˈʃɪpɪŋ ru:m	n. 工厂等的发货室
 shippon	10	'ʃipәn	n. 牛棚
 shipshape	8	'ʃipʃeip	a. 整洁干净的, 整整齐齐的	adv. 整洁地, 整齐地
 shipside	10	'ʃipsaid	n. (码头)供船舶停靠的地区
 shipway	10	'ʃipwei	n. 造船台
 shipworm	9	'ʃipwә:m	n. 船蛆
 shipwreck	7	'ʃiprek	n. 遇难船, 海难	vt. 遇海难, 毁灭, 使失事
-shipwrecked	8		n. 海滩, 海难；失事
-shipwrecking	10	'ʃɪprek	n. 海难；遇难船	vt. 使失事；使毁灭；使失败
-shipwrecks	10	ˈʃɪpˌreks	n. 海难, 船只失事( shipwreck的名词复数 ); 沉船
+shipwrecked	7		n. 海滩, 海难；失事
+shipwrecking	7	'ʃɪprek	n. 海难；遇难船	vt. 使失事；使毁灭；使失败
+shipwrecks	7	ˈʃɪpˌreks	n. 海难, 船只失事( shipwreck的名词复数 ); 沉船
 shipwright	9	'ʃiprait	n. 造船木匠
 shipyard	6	'ʃipjɑ:d	n. 造船厂	[经] 船坞, 造船厂, 修船厂
-shipyards	10	'ʃɪpjɑ:dz	n. 船坞( shipyard的复数形式 )
+shipyards	6	'ʃɪpjɑ:dz	n. 船坞( shipyard的复数形式 )	n. 造船厂	[经] 船坞, 造船厂, 修船厂
 shir	10	ʃә:	n. 宽紧线, 橡皮线
 shiralee	10	'ʃirәli:	n. <澳俚>(步行旅人的)行囊
 shiraz	9	ʃiә'rɑ:z	设拉子[伊朗西南部城市]
 shire	5	'ʃaiә	n. 郡
-shires	10	ˈʃaiəz	n. 郡( shire的复数形式 )
+shires	5	ˈʃaiəz	n. 郡( shire的复数形式 )	n. 郡
 shirk	7	ʃә:k	vi. 溜掉, 逃避, 推卸	vt. 逃避
-shirked	10	ʃɜ:kt	v. 逃避（工作）, 偷懒( shirk的过去式和过去分词 )
+shirked	7	ʃɜ:kt	v. 逃避（工作）, 偷懒( shirk的过去式和过去分词 )
 shirker	10	'ʃә:kә	n. 逃避责任者, 懒骨头
-shirking	10	ʃɜ:kɪŋ	v. 逃避（工作）, 偷懒( shirk的现在分词 )
-shirks	10	ʃɜ:ks	v. 逃避（工作）, 偷懒( shirk的第三人称单数 )
+shirking	7	ʃɜ:kɪŋ	v. 逃避（工作）, 偷懒( shirk的现在分词 )
+shirks	7	ʃɜ:ks	v. 逃避（工作）, 偷懒( shirk的第三人称单数 )
 shirlacrol	10	ʃә'lækrәl	酚焦油和氢氧化钠溶液
 shirlan	10	'ʃә:lәn	歇利防霉剂
 shirlastain	10	'ʃә:læstein	鉴别织物纤维染色剂
@@ -7668,7 +7668,7 @@ shirt-tail	10	'ʃɜ:tt'eɪl	n. 衬衫的下摆
 shirtband	10	'ʃә:tbænd	n. (衬衫的)衬布
 shirtdress	9	'ʃ\\\\:tdres	n. (上身像衬衫的)衬衣式连衣裙
 shirtfront	9	'ʃә:tfrʌnt	n. 胸衣
-shirtfronts	10	'ʃə:tfrʌnt	n. 衬衫的胸部；胸衣
+shirtfronts	9	'ʃə:tfrʌnt	n. 衬衫的胸部；胸衣
 shirting	10	'ʃә:tiŋ	n. 衬衫衣料
 shirtless	7		a. 赤膊的；无上装的
 shirtmaker	10	'ʃɜːt,meɪkə	n. 衬衫制作人；[美国英语] ＝ shirtdress
@@ -7684,15 +7684,15 @@ shists	10	ʃist	n. 片岩
 shit	3	ʃit	vi. 拉屎	vt. 欺骗, 在...拉屎	n. 粪, 屎	interj. 狗屁
 shite	8	'ʃait	n. [戏谑语, 委婉语]屎；粪便
 shithead	8	'ʃɪthed	n. 笨蛋
-shitheads	10	'ʃithed	n. 白痴；笨蛋
+shitheads	8	'ʃithed	n. 白痴；笨蛋
 shithouse	9		厕所；卫生间
 shitless	8	'ʃitlis	adv. <俚><粗>极度,非常
 shitlist	10	'ʃɪtlɪst	n. 黑名单
-shits	10	ʃits	n. 屎( shit的名词复数 ); 拉屎; 假话; 运气	v. 大便, 拉屎( shit的第三人称单数 ); 拉屎弄脏（某物）; 取笑; 欺骗
+shits	3	ʃits	n. 屎( shit的名词复数 ); 拉屎; 假话; 运气	v. 大便, 拉屎( shit的第三人称单数 ); 拉屎弄脏（某物）; 取笑; 欺骗
 shitter	9	'ʃitə	n. 厕所；坐桶；[美国英语]马
 shitticism	10	'ʃitisizәm	n. <谑>污言秽语
 shittim	10	'ʃitim	n. 西提姆（摩押人的首都）
-shitting	10	ʃitɪŋ	v. 大便, 拉屎( shit的现在分词 ); 拉屎弄脏（某物）; 取笑; 欺骗
+shitting	3	ʃitɪŋ	v. 大便, 拉屎( shit的现在分词 ); 拉屎弄脏（某物）; 取笑; 欺骗
 shitty	7	'ʃiti	劣等的, 较差的
 shitwork	10	'ʃitw\\\\:k	n. 侍候人的工作,日常工作,家务劳动
 shiur	10	'ʃi:jә(r)	n. 犹太人传统课
@@ -7703,10 +7703,10 @@ shivaree	10	,ʃivә'ri:	n. 喧闹的庆祝
 shive	10	ʃaiv	n. 碎片, 薄型软木塞	vt. 切, 戳
 shiver	4	'ʃivә	vi. 颤抖, 哆嗦, 被打碎	vt. 使迎风飘动, 粉碎	n. 战栗, 碎块
 shiver with cold	4		冷得发抖
-shivered	10	ˈʃivəd	v. （因寒冷, 害怕等）颤抖, 哆嗦( shiver的过去式和过去分词 )
-shivering	8	'ʃivәriŋ	n. 发抖, 打碎	[医] 战栗
+shivered	4	ˈʃivəd	v. （因寒冷, 害怕等）颤抖, 哆嗦( shiver的过去式和过去分词 )
+shivering	4	'ʃivәriŋ	n. 发抖, 打碎	[医] 战栗
 shiveringly	10	'ʃivәriŋli	adv. 颤抖地
-shivers	10	ˈʃivəz	n. 寒战( shiver的名词复数 ); 寒噤（因恐惧或发高烧）	v. （因寒冷, 害怕等）颤抖, 哆嗦( shiver的第三人称单数 )
+shivers	4	ˈʃivəz	n. 寒战( shiver的名词复数 ); 寒噤（因恐惧或发高烧）	v. （因寒冷, 害怕等）颤抖, 哆嗦( shiver的第三人称单数 )
 shivery	8	'ʃivәri	a. 颤抖的, 令人悚然的, 寒冷的, 易碎的
 shivoo	10	ʃi'vu:	[澳俚]兴高采烈的庆祝(宴)会, 吵闹的庆祝会
 shlemiel	10	ʃiә'mi:әl	n. 倒楣的人, 笨手笨脚的人
@@ -7729,8 +7729,8 @@ sho	8	ʃәu	abbr. 超高输出（Super High Output）
 shoad	10	'ʃəʊd	漂流矿石, 矿砾
 shoal	6	ʃәul	n. 浅水, 浅滩, 沙洲, 鱼群, 暗礁, 潜在危险	a. 浅的	vi. 鱼成群而游, 变浅	vt. 使变浅
 shoaler	10	'ʃәulә	n. 沿海贸易商船, 沿海贸易水手
-shoaling	10	'ʃəʊlɪŋ	浅水作用
-shoals	7	ʃəʊlz	n. 浅滩( shoal的名词复数 ); 沙洲; 鱼群; 大量
+shoaling	6	'ʃəʊlɪŋ	浅水作用
+shoals	6	ʃəʊlz	n. 浅滩( shoal的名词复数 ); 沙洲; 鱼群; 大量
 shoaly	10	'ʃәuli	a. 多浅滩的
 shoat	9	ʃәut	n. 小猪
 shock	2	ʃɒk	n. 震动, 冲突, 震惊, 冲击, 突击, 禾束堆, 休克, 长毛狗	vt. 使震动, 使休克, 使受电击, 震惊得	vi. 震动, 吓人	a. 蓬乱浓密的
@@ -7740,20 +7740,20 @@ shock therapy	3	ʃɔk ˈθerəpi	n. 休克疗法
 shock wave	2		冲击波	[化] 冲击波; 激波
 shock-absorbing	10	'ʃɒkəbs'ɔ:bɪŋ	adj. （建筑物或机械）减震的
 shock-head	10	'ʃɔkhed	a. 头发蓬乱的
-shocked	4	ʃɔkt	a. 震撼的；震惊的
+shocked	2	ʃɔkt	a. 震撼的；震惊的
 shocker	7	'ʃɔkә	n. 令人震惊的东西, 令人震惊的人, 令人愤慨的人, 令人厌恶的人
-shockers	10	ˈʃɔkəz	n. （因下流、粗野或不道德而）令人震惊的人或东西( shocker的复数形式 )
+shockers	7	ˈʃɔkəz	n. （因下流、粗野或不道德而）令人震惊的人或东西( shocker的复数形式 )
 shockheaded	10	'ʃɔkhedid	a. 头发乱蓬蓬的
-shocking	4	'ʃɒkiŋ	a. 令人震惊的, 极坏的, 不正当的
-shocking pink	4	ˈʃɔkɪŋ piŋk	n. 鲜粉红色
+shocking	2	'ʃɒkiŋ	a. 令人震惊的, 极坏的, 不正当的
+shocking pink	3	ˈʃɔkɪŋ piŋk	n. 鲜粉红色
 shockingly	7		adv. 令人震惊地, 极糟地, 极度地, 极厉害地
 shockley	10	'ʃɔkli	n. 肖克利（美国物理学家, 曾获1956年诺贝尔物理学奖）
 shockproof	10	'ʃɔkpru:f	a. 防震的
 shockwave	8		n. 震荡波；爆震波；冲击波
-shod	9	ʃɔd	shoe的过去式和过去分词
+shod	2	ʃɔd	shoe的过去式和过去分词	n. 鞋, 靴, 外胎	vt. 给...穿鞋, 为马钉蹄铁
 shodden	10	'ʃɔdәn	shoe 的过去分词
 shodder	10	ʃɒd	shoe 的过去式和过去分词	adj. 穿着鞋的；(汽车)装有轮胎的
-shoddier	10	ˈʃɔdi:ə	a. 劣质的( shoddy的比较级 ); 劣等的; 吝啬的; 卑鄙的
+shoddier	7	ˈʃɔdi:ə	a. 劣质的( shoddy的比较级 ); 劣等的; 吝啬的; 卑鄙的
 shoddily	9	'ʃɔdili	adv. 恶劣地
 shoddiness	9	'ʃɔdinis	n. 劣质；粗制滥造
 shoddy	7	'ʃɒdi	a. 用长弹毛做的, 以次充好的	n. 长弹毛, 软再生毛, 赝品
@@ -7777,21 +7777,21 @@ shoebox	7	ˈʃu:bɒks	鞋盒
 shoeboy	10	'ʃu:bɔɪ	n. 擦鞋人
 shoebrush	10	'ʃu:brʌʃ	n. 鞋刷
 shoehorn	8	'ʃu:hɒ:n	n. 鞋拔	vt. 硬塞进
-shoehorned	10	ˈʃu:hɔ:nd	v. 硬塞进( shoehorn的过去式和过去分词 )
+shoehorned	8	ˈʃu:hɔ:nd	v. 硬塞进( shoehorn的过去式和过去分词 )
 shoehorning	10	ˈʃu:hɔ:nɪŋ	v. 硬塞进( shoehorn的现在分词 )
 shoehorns	10	ˈʃu:hɔ:nz	n. 鞋拔( shoehorn的名词复数 )	v. 硬塞进( shoehorn的第三人称单数 )
 shoelace	7	'ʃu:leis	n. 鞋带
-shoelaces	10	ˈʃu:ˌleɪsiz	n. 鞋带( shoelace的复数形式 )
+shoelaces	7	ˈʃu:ˌleɪsiz	n. 鞋带( shoelace的复数形式 )	n. 鞋带
 shoeless	8	'ʃu:lis	a. 不穿鞋的, 赤脚的, 没有鞋的
 shoemaker	7	'ʃu:.meikә	n. 鞋店营业员, 皮鞋匠
-shoemakers	10	ˈʃu:ˌmeɪkəz	n. 鞋匠( shoemaker的复数形式 )
+shoemakers	7	ˈʃu:ˌmeɪkəz	n. 鞋匠( shoemaker的复数形式 )	n. 鞋店营业员, 皮鞋匠
 shoemaking	10	'ʃu:.meikiŋ	n. 制鞋业
 shoer	10	'ʃu:ә	n. 钉蹄铁工人
-shoes	8		n. 鞋子（shoe的复数）
+shoes	2		n. 鞋子（shoe的复数）	n. 鞋, 靴, 外胎	vt. 给...穿鞋, 为马钉蹄铁
 shoeshine	8	'ʃu:ʃain	n. 擦亮的皮鞋面, 擦皮鞋
 shoeshop	10	'ʃu:ʃɔp	n. 鞋店
 shoestring	7	'ʃu:striŋ	n. 鞋带, 小额资本
-shoestrings	10	ˈʃu:ˌstrɪŋz	n. <非正>以极少的钱( shoestring的复数形式 )
+shoestrings	7	ˈʃu:ˌstrɪŋz	n. <非正>以极少的钱( shoestring的复数形式 )
 shoetree	10	'ʃu:tri:	n. 鞋楦
 shoetrees	10	'ʃu:tri:	n. 鞋楦
 shofar	9	'ʃәufɑ:	n. 羊角号
@@ -7801,7 +7801,7 @@ shogunate	10	'ʃәugʌneit	n. 将军职位, 将军政治, 幕府时代
 shoji	9	'ʃәudʒi:	n. 障子（本房屋用的纸糊木框, 等于shoji screen）
 shokku	10	'ʃɔku:	<日> n.<谑>(有关日本的)轰动事件
 shona	9	'ʃәunɑ:	(pl.Shona, Shonas)修纳人(罗得西亚与邻近的莫桑比克的农民)
-shone	10	ʃɔn	shine的过去式和过去分词
+shone	3	ʃɔn	shine的过去式和过去分词	n. 光泽, 阳光	vt. 使发光	vi. 照耀, 发光, 发亮
 shonk	10	ʃɔŋk	n. <俚><贬>犹太佬
 shonkinite	10	'ʃɔnkinait	[地质]等色岩
 shonky	10	ˈʃɒŋki	a. 不诚实的, 不可靠的, 质量低劣的
@@ -7810,11 +7810,11 @@ shooda	10	'ʃu:dә	苏达斜纹薄呢
 shooed	10	ʃu:d	v. 用“嘘”声赶走, 吓走( shoo的过去式和过去分词 )
 shoofly	10	'ʃu:flai	n. 摇动木马
 shoogle	10	'ʃj^l	vt.来回摇
-shooing	10	ʃu:ɪŋ	v. 用“嘘”声赶走, 吓走( shoo的现在分词 )
-shook	10	ʃuk	shake的过去式
+shooing	7	ʃu:ɪŋ	v. 用“嘘”声赶走, 吓走( shoo的现在分词 )
+shook	1	ʃuk	shake的过去式	n. 摇动, 震动	vt. 摇动, 动摇, 使震动, 挥舞	vi. 震动, 发抖, 动摇
 shool	10	ʃu:l	n. 一铲的量
 shoon	10	ʃu:n	<古> shoe 的复数
-shoos	10	ʃu:z	v. 用“嘘”声赶走, 吓走( shoo的第三人称单数 )
+shoos	7	ʃu:z	v. 用“嘘”声赶走, 吓走( shoo的第三人称单数 )
 shoot	1	ʃu:t	n. 射击, 狩猎, 芽, 射伤, 发射, 发芽, 急流, 推力, 摄影, 急送, 滑运道, 浪费	vt. 射击, 射中, 损毁, 拍摄, 喷出, 投射, 挥出, 飞速行进, 挥霍, 给...注射	vi. 射出, 射击, 发出, 拍电影, 射门, 发芽
 shoot a film	1		拍摄电影
 shoot a line	1		吹牛
@@ -7837,7 +7837,7 @@ shoot the cat	2		呕吐
 shoot the crap	5		v. 吹牛
 shoot the moon	3		夜逃
 shoot the pit	3		不付房租而潜逃;仓惶逃走,逃之夭夭
-shoot the works	2		孤注一掷, 作最大努力
+shoot the works	1		孤注一掷, 作最大努力
 shoot through	1	ʃu:t θru:	（澳/新西兰, 非正式）（尤指为躲避而）离开
 shoot up	1		射出, 发芽, 暴涨
 shoot-off	10	'ʃu:tɔf, -ɔ:f	n. 决赛
@@ -7848,19 +7848,19 @@ shootable	10	'ʃu:tәbl	a. 可射击的, 适天于猎的
 shootaround	8		n. 投篮训练
 shooter	4	'ʃu:tә	n. 射手, 狩猎者, 手枪
 shootin	10	'ʃu:tɪn	abbr. shooting 发射，射击
-shooting	3	'ʃu:tiŋ	n. 发射, 猎场, 射击
-shooting box	3	ˈʃu:tɪŋ bɔks	n. <主英>狩猎小屋
+shooting	1	'ʃu:tiŋ	n. 发射, 猎场, 射击
+shooting box	1	ˈʃu:tɪŋ bɔks	n. <主英>狩猎小屋
 shooting brake	4		小型载货汽车,客货两用车
-shooting gallery	3		射击场
+shooting gallery	2		射击场
 shooting lodge	4		（狩猎者）在狩猎季节住的小屋
-shooting match	3	'ʃu:tiŋ	射击竞赛, 全部的人或物
+shooting match	2	'ʃu:tiŋ	射击竞赛, 全部的人或物
 shooting preserve	3		un. 禁猎区
-shooting range	3		射击场
+shooting range	1		射击场
 shooting script	3	ˈʃu:tɪŋ skript	拍摄手稿
-shooting star	3		流星
-shooting stick	3		折叠座手杖
-shooting war	3		热战
-shootings	10	ˈʃu:tɪŋz	n. 射击( shooting的复数形式 ); 打猎; 射击竞赛; （通常指犯罪行为的）开枪
+shooting star	1		流星
+shooting stick	2		折叠座手杖
+shooting war	1		热战
+shootings	1	ˈʃu:tɪŋz	n. 射击( shooting的复数形式 ); 打猎; 射击竞赛; （通常指犯罪行为的）开枪
 shootout	6	'ʃʊtɚʊt	交火; 点球大战; 枪战
 shop	1	ʃɒp	n. 商店, 工厂, 车间	vi. 购物, 到处寻找	vt. 选购
 shop around	1		逐店进行搜购, 到处寻找好职业, 到处寻找好主意
@@ -7877,10 +7877,10 @@ shopfront	9	'ʃɔpfrʌnt	n. 店面, 店堂
 shopgirl	9	'ʃɒpgә:l	n. 女店员
 shophar	10	'ʃәjfɑ:(r), -fә(r), ʃәj:'fɑ:(r)	n. (古代希伯来人作战或举行宗教仪式时吹的)羊角号
 shopkeeper	5	'ʃɒp.ki:pә	n. 零售商, 店主, 老板
-shopkeepers	10	ˈʃɔpˌki:pəz	n. 店主( shopkeeper的复数形式 )
+shopkeepers	5	ˈʃɔpˌki:pəz	n. 店主( shopkeeper的复数形式 )	n. 零售商, 店主, 老板
 shopkeeping	10	'ʃɔp,ki:piŋ	n. 店务管理
 shoplift	8		vi.vt. 入店偷窃商品
-shoplifted	10	ˈʃɔpˌlɪftid	v. 在商店偷窃( shoplift的过去式和过去分词 )
+shoplifted	8	ˈʃɔpˌlɪftid	v. 在商店偷窃( shoplift的过去式和过去分词 )
 shoplifter	8	'ʃɒp.liftә	n. 商店扒手
 shoplifting	7	'ʃɒp.liftiŋ	n. 入店行窃	[法] 冒充顾客进入商店行窃
 shoplifts	10	ˈʃɔpˌlɪfts	v. 在商店偷窃( shoplift的第三人称单数 )
@@ -7889,12 +7889,12 @@ shopmen	10	'ʃɒpmən	n. （英）店员, 伙计；店主, 零售商
 shopowner	10	ʃə'pəʊnər	财东
 shoppe	9	ʃɔp	n. 商店,专柜
 shopper	4	'ʃɒpә	n. 购物者	[经] 顾客, 购物的人
-shopping	3	'ʃɒpiŋ	n. 买东西, 购物	[经] 购物, 买东西
-shopping bag	3	ˈʃɔpɪŋ bæɡ	n. （带挽手的）购物袋; 提包
+shopping	1	'ʃɒpiŋ	n. 买东西, 购物	[经] 购物, 买东西
+shopping bag	2	ˈʃɔpɪŋ bæɡ	n. （带挽手的）购物袋; 提包
 shopping basket	3	ˈʃɔpɪŋ ˈbɑ:skit	购物筐
 shopping cart	4	ˈʃɔpɪŋ kɑ:t	购物车
-shopping centre	3	ˈʃɔpɪŋ ˈsentə	n. 商业区; 购物中心
-shopping list	3	ˈʃɔpɪŋ list	n. 购物清单
+shopping centre	1	ˈʃɔpɪŋ ˈsentə	n. 商业区; 购物中心
+shopping list	1	ˈʃɔpɪŋ list	n. 购物清单
 shopping mall	3	ˈʃɔpɪŋ mɔ:l	n. 大型购物中心
 shopping plaza	5		n. 购物广场
 shopping-bag	10	'ʃɔpiŋbæg	n. 购物袋
@@ -7922,17 +7922,17 @@ shorefront	9	'ʃɔ:frʌnt	n. (海边、河边、湖边等的)沿岸陆地
 shoreham	8		肖勒姆
 shoreless	10	'ʃɒ:lis	a. 没有岸的, 无限的
 shoreline	5	'ʃɒ:lain	n. 海岸线
-shorelines	10	ˈʃɔ:ˌlaɪnz	n. 海[湖]滨线, 海[湖]岸线( shoreline的复数形式 )
+shorelines	5	ˈʃɔ:ˌlaɪnz	n. 海[湖]滨线, 海[湖]岸线( shoreline的复数形式 )
 shorer	10	'ʃɔ:rə	n. 支撑物；做支架的工人
-shores	10	ʃɔ:z	n. 岸, 滨( shore的名词复数 ); 国家（尤指濒海国家）
+shores	3	ʃɔ:z	n. 岸, 滨( shore的名词复数 ); 国家（尤指濒海国家）
 shoreside	10	'ʃɔ:said	a. 岸的,岸上的,沿岸的,近岸的
 shoresman	10	'ʃɔ:zmәn	n. 陆上勤务人员
 shoreward	9	'ʃɒ:wәd	adv. 向岸, 朝岸, 朝向陆地	a. 向岸的
 shorewards	9		adv. 向海岸
-shoring	10	'ʃɒ:riŋ	n. 支撑设备, 支柱
+shoring	3	'ʃɒ:riŋ	n. 支撑设备, 支柱
 shorinophon	10	'ʃɔ:rinәfәun	机械录音机
 shorl	10	ʃɔ:l	黑电(气)石
-shorn	8	ʃɔ:n	shear的过去分词
+shorn	5	ʃɔ:n	shear的过去分词	n. 修剪, 剪下的东西, 大剪刀, 切变, 剪切机, 切	vt. 修剪, 割, 剥夺, 横越, 削剪	vi. 剪, 修剪, 剪羊毛, 切断
 shorsuite	10	'ʃɔ:sju,ait	铁镁明矾
 short	1	ʃɒ:t	a. 短的, 近的, 矮的, 短期的, 简短的, 少量的	adv. 简短地, 突然	n. 扼要, 短片, 缺乏	vt. 故意少给, 使短路
 short and sweet	2	ʃɔ:t ænd swi:t	<口>简单明了
@@ -7981,7 +7981,7 @@ short-tempered	10	ʃɔ:t'tempәd	a. 脾气坏的, 易怒的
 short-weight	10	'ʃɔ:tw'eɪt	n. 短装, 短重
 short-weighted	10	,ʃɔ:t'weitid	a. 缺斤短两的；重量不足的
 shortage	3	'ʃɒ:tidʒ	n. 不足, 缺乏	[化] 缺额
-shortages	10	'ʃɔ:tɪdʒɪz	n. 不足( shortage的复数形式 ); 缺少; 缺少量; 不足额
+shortages	3	'ʃɔ:tɪdʒɪz	n. 不足( shortage的复数形式 ); 缺少; 缺少量; 不足额
 shortall	10	'ʃɔ:tɔ:l	n. <美>(儿童穿的短袖、短裤脚管的)短连衣裤
 shortbread	8	'ʃɒ:tbred	n. 白脱甜酥饼
 shortcake	8		n. (英)厚的奶油酥饼, (美)脆饼, 水果松糕, 松饼
@@ -7989,33 +7989,33 @@ shortchange	10	'ʃɒ:t'tʃeindʒ	vt. 少找零钱, 欺骗
 shortclothes	10	'ʃɔ:tklәjðz	n. (小儿用)短裤
 shortcoat	10	'ʃɔ:tkәjt	vt. 给孩子开始穿童装
 shortcoming	5	'ʃɒ:t'kʌmiŋ	n. 缺点, 短处
-shortcomings	10	'ʃɔ:tkʌmɪŋz	n. 短处, 缺点( shortcoming的复数形式 ); 不足之处
+shortcomings	5	'ʃɔ:tkʌmɪŋz	n. 短处, 缺点( shortcoming的复数形式 ); 不足之处
 shortcrust	9	ʃɔ:tk'rʌst	n. 酥皮糕点
 shortcut	6	'ʃɒ:tkʌt	n. 捷径, 最短路线	[计] 快捷方式
 shortdated	10	'ʃɒ:t'deitid	a. 短期的
-shorted	10	ʃɔ:tid	abbr. short circuited 电路短路	v. 故意少给…的零头, 骗取( short的过去式 ); 卖空（商品、证券、股票等）
+shorted	1	ʃɔ:tid	abbr. short circuited 电路短路	v. 故意少给…的零头, 骗取( short的过去式 ); 卖空（商品、证券、股票等）
 shorten	5	'ʃɒ:tn	vt. 弄短, 缩短, 减少	vi. 缩小, 变短
 shorten sail	5		收帆减速
-shortened	7	ˈʃɔ:tnd	v. 弄短, 缩短( shorten的过去式和过去分词 )
+shortened	5	ˈʃɔ:tnd	v. 弄短, 缩短( shorten的过去式和过去分词 )
 shortener	10	'ʃɔ:tnә	缩短器
-shortening	8	'ʃɔ:tniŋ	n. 缩短, 使糕饼松脆的油	[化] 起酥油
-shortens	10	ˈʃɔ:tnz	v. 弄短, 缩短( shorten的第三人称单数 )
+shortening	5	'ʃɔ:tniŋ	n. 缩短, 使糕饼松脆的油	[化] 起酥油
+shortens	5	ˈʃɔ:tnz	v. 弄短, 缩短( shorten的第三人称单数 )
 shorterizing	10	'ʃɔ:tәraiziŋ	表面火焰淬火, 表面火焰淬硬
 shortfall	5	'ʃɒ:tfɒ:l	n. 不足, 不足量	[经] 缺少, 不足, 亏舱运费
-shortfalls	10	ˈʃɔ:tˌfɔ:lz	n. 不足之量( shortfall的复数形式 ); 差额; 缺口; 亏空
+shortfalls	5	ˈʃɔ:tˌfɔ:lz	n. 不足之量( shortfall的复数形式 ); 差额; 缺口; 亏空
 shortfield	10	'ʃɔ:tfi:ld	[体]游击手分管的位置
 shortgrass	9	'ʃɔ:t^rɑ:s; -^ræs	n. 矮草,短禾草
 shorthair	10	'ʃɔ:theә(r)	n. (身材细长的)短毛猫(亦作shorthair cat)
 shorthand	6	'ʃɒ:thænd	n. 速记	[法] 速记法, 速记, 记录文字
-shorthanded	10	'ʃɒ:t'hændid	a. 人手不足的
+shorthanded	6	'ʃɒ:t'hændid	a. 人手不足的
 shorthands	10	ˈʃɔ:thændz	n. 速记（法）( shorthand的名词复数 ); （对某事的）简短且常为故意搞得隐晦的表达方法
 shorthead	10	'ʃɒ:thed	a. 圆头型的人
 shorthorn	8	'ʃɒ:thɒ:n	n. 短角牛
 shortie	10	'ʃɔ:ti	n. 矮子
-shorties	10	ˈʃɔ:tiz	n. 矮子, 特别短的东西（尤指衣, 裤）( shorty的复数形式 )
+shorties	8	ˈʃɔ:tiz	n. 矮子, 特别短的东西（尤指衣, 裤）( shorty的复数形式 )
 shortish	9	'ʃɒ:tiʃ	a. 相当短的
 shortlist	7	'ʃɔ:tlist	n. <英>供最后挑选(或考虑)用的候选人名单
-shortlisted	9		a. 筛选后的（候选人名单）
+shortlisted	7		a. 筛选后的（候选人名单）
 shortlived	9	'ʃɔ:t'livd	a. 短命的；短暂的
 shortly	3	'ʃɒ:tli	adv. 不久, 简短, 唐突地
 shortly after noon	3		中午后不久
@@ -8030,15 +8030,15 @@ shortweight	10	'ʃɔ:t,weit	n. 重量不足,短斤缺两
 shorty	8	'ʃɒ:ti	n. 矮个子, 特别短的东西
 shoshone	10	ʃəu'ʃəuni	n. 美国肖松尼族印第安人；肖松尼语	a. 肖松尼人的；肖松尼语的（等于Shoshoni）
 shostakovich	8		肖斯塔科维奇（人名）
-shot	2	ʃɒt	n. 发射, 炮弹, 射击, 射手, 投篮, 射门, 子弹, 射程, 拍摄, 注射	vt. 装弹, 使成颗粒状	a. 杂色的, 交织着的, 渗透的, 点焊的, 破旧的	shoot的过去式和过去分词
+shot	1	ʃɒt	n. 发射, 炮弹, 射击, 射手, 投篮, 射门, 子弹, 射程, 拍摄, 注射	vt. 装弹, 使成颗粒状	a. 杂色的, 交织着的, 渗透的, 点焊的, 破旧的	shoot的过去式和过去分词
 shot clock	3	ʃɔt klɔk	n. 时限钟（进攻方在24秒内必须投篮, 并且球必须触及篮框, 否则即违例）
-shot down	2		被击落的
-shot glass	2		小酒杯(尤指饮用威士忌等烈性酒者)
+shot down	1		被击落的
+shot glass	1		小酒杯(尤指饮用威士忌等烈性酒者)
 shot hole	2		爆破井, 炮眼
 shot metal	2	ʃɔt ˈmetl	铁豆（铸件缺陷），铁丸
-shot put	2		推铅球
+shot put	1		推铅球
 shot tower	3		（采用入水滴铅法的）制弹塔
-shot up	2		喷出; 发芽; 急升
+shot up	1		喷出; 发芽; 急升
 shot-hole	10	ʃɔt həul	穿孔
 shot-proof	10	'ʃɔtpru:f	a. 防弹的
 shot-put	10	ʃɔt put	n. 掷铅球
@@ -8049,7 +8049,7 @@ shotgun house	4	ˈʃɔtˌgʌn haus	排房
 shotgun marriage	4	ˈʃɔtˌgʌn ˈmæridʒ	n. （主美）强迫婚姻; 特指男方被迫与某一被自己损害了名声的女人结婚。; （主中国）拉郎配; 强拉男子与女子结婚奉子成婚
 shotgun wedding	4	ˈʃɔtˌgʌn ˈwediŋ	n. 强制婚姻, 勉强的妥协
 shotgunner	10	'ʃɒtgʌn	n. 猎枪, 滑膛枪；盒式建筑物(两排房间夹走廊)	a. 猎枪的；滑膛枪的；用猎枪打的；猎枪使用的；滑膛枪用的	vt. 用猎枪打(或威胁、逼迫)：；[美国口语]逼迫, 胁迫：
-shotguns	10	ˈʃɔtˌgʌnz	n. （双管）猎枪( shotgun的复数形式 ); 霰弹枪; （因女方怀孕而）不得不举行的婚礼; 奉子成婚
+shotguns	4	ˈʃɔtˌgʌnz	n. （双管）猎枪( shotgun的复数形式 ); 霰弹枪; （因女方怀孕而）不得不举行的婚礼; 奉子成婚
 shotholes	10	'ʃɔt,hәulz	爆破孔, 弹孔[痕], 圆虫孔
 shotmaking	10	'ʃɔt,meikiŋ	n. <美>[体]击[投]球,准确击[投]球,击[投]球成功率
 shotpoint	10	'ʃɔt,pɔint	爆破点, 激发点
@@ -8084,7 +8084,7 @@ shoulder-bag	10	'ʃəʊldərb'æɡ	n. （带肩带的）手提包
 shoulder-length	10	ˈʃəuldə leŋθ	a. 齐肩的
 shoulder-pad	10	'ʃəʊldərp'æd	n. （衣服的）垫肩
 shoulder-strap	10	'ʃəʊldərstr'æp	n. 肩带, 背带, 肩章
-shouldered	9	'ʃәuldәd	a. 带凸肩的；肩膀…的（用以构成复合词）
+shouldered	1	'ʃәuldәd	a. 带凸肩的；肩膀…的（用以构成复合词）
 shoulderette	10	,ʃәuldә'ret	肩披
 shoulderhigh	10	ˊʃouldәhai	adv. 齐肩离地
 shouldest	10	'ʃudist	[古]=shouldst
@@ -8096,16 +8096,16 @@ shout down	2	ʃaut daun	大声呼喊使不能继续讲下去
 shout out	2		突然呼喊
 shout song	2		(领唱与会众应答喊唱的)宗教歌曲
 shout the odds	3		说大话
-shouted	8	'ʃaʊtɪd	v. 呼, 喊, 叫( shout的过去式和过去分词 ); 大声讲
+shouted	2	'ʃaʊtɪd	v. 呼, 喊, 叫( shout的过去式和过去分词 ); 大声讲
 shouter	9		n. 高呼者, 喊叫者
-shouting	7	'ʃajtiŋ	n. 呼喊, 喊话
-shouts	10	ʃauts	n. 呼喊, 喊叫( shout的名词复数 ); 轮到请客	v. 呼, 喊, 叫( shout的第三人称单数 ); 大声讲
+shouting	2	'ʃajtiŋ	n. 呼喊, 喊话
+shouts	2	ʃauts	n. 呼喊, 喊叫( shout的名词复数 ); 轮到请客	v. 呼, 喊, 叫( shout的第三人称单数 ); 大声讲
 shove	4	ʃʌv	n. 推, 挤	vt. 推挤, 猛推, 强使	vi. 推
 shove along	4	ʃʌv əˈlɔŋ	推着走
 shove off	4		开船, 离开
 shove out	4		把船撑开;离开,出发
 shove up	4	ʃʌv ʌp	挪出地方
-shoved	10	ʃʌvd	v. 推, 猛推, 乱推( shove的过去式和过去分词 ); 乱放; 随便放; 胡乱丢
+shoved	4	ʃʌvd	v. 推, 猛推, 乱推( shove的过去式和过去分词 ); 乱放; 随便放; 胡乱丢
 shovel	5	'ʃʌvl	n. 铲, 铁铲	v. 铲
 shovel hat	5		（教士等戴的）铲形宽边帽
 shovel in	5		用铁锨铲
@@ -8117,15 +8117,15 @@ shoveler	9	'ʃʌvəlә(r)	n. 用铲者, 挖土机驾驶员
 shovelful	8	'ʃʌvəlfjl	n. 满铲, 一铲的量
 shovelhead	10	'ʃʌvlhed	n. 窄头双髻鲨
 shoveling	10	'ʃʌv(ə)l	n. 铁铲；一铲的量；铲车	vt. 铲除；用铲挖；把…胡乱塞入	vi. 铲
-shovelled	10	ˈʃʌvld	v. 铲子( shovel的过去式和过去分词 ); 锹; 推土机、挖土机等的)铲; 铲形部份
+shovelled	5	ˈʃʌvld	v. 铲子( shovel的过去式和过去分词 ); 锹; 推土机、挖土机等的)铲; 铲形部份
 shoveller	10	'ʃʌvlә	n. 用铲者, 挖土机驾驶员
-shovelling	10	ʃʌ'vəlɪŋ	v. 铲子( shovel的现在分词 ); 锹; 推土机、挖土机等的)铲; 铲形部份
+shovelling	5	ʃʌ'vəlɪŋ	v. 铲子( shovel的现在分词 ); 锹; 推土机、挖土机等的)铲; 铲形部份
 shovelman	10	'ʃʌvəlmæn, -mәn	n. 用铲子的人
 shovelnose	10	'ʃʌvəlnәjz	n. 鲸鲛
-shovels	10	ˈʃʌvlz	n. 铲子( shovel的名词复数 ); 锹; 推土机、挖土机等的)铲; 铲形部份	v. 铲子( shovel的第三人称单数 ); 锹; 推土机、挖土机等的)铲; 铲形部份
+shovels	5	ˈʃʌvlz	n. 铲子( shovel的名词复数 ); 锹; 推土机、挖土机等的)铲; 铲形部份	v. 铲子( shovel的第三人称单数 ); 锹; 推土机、挖土机等的)铲; 铲形部份
 shovelware	10	'ʃʌvəlwεə	n. [计算机]铲件，盗版件
-shoves	10	ʃʌvz	v. 推, 猛推, 乱推( shove的第三人称单数 ); 乱放; 随便放; 胡乱丢
-shoving	9		v. 推开, 挤浆（shove的ing形式）
+shoves	4	ʃʌvz	v. 推, 猛推, 乱推( shove的第三人称单数 ); 乱放; 随便放; 胡乱丢
+shoving	4		v. 推开, 挤浆（shove的ing形式）
 shovings	10	ʃʌviŋ	v. 推开，挤浆（shove的ing形式）
 show	1	ʃәu	n. 显示, 表现, 展览, 卖弄, 炫耀, 外观, 演出, 洋相	vt. 表示, 显示, 展现, 陈列, 演出, 表明, 指出, 带领	vi. 露面, 显现, 演出	[计] 显示
 show a film	1		放电影,放映
@@ -8142,7 +8142,7 @@ show house	1	ʃəu haus	n. 样品房, 作为样品的房屋
 show in	1		领进来,引进
 show itself	1		呈现
 show jumper	5	ʃəu ˈdʒʌmpə	un. 超越障碍的骑手
-show jumping	6	ʃəu ˈdʒʌmpiŋ	un. 超越障碍比赛
+show jumping	2	ʃəu ˈdʒʌmpiŋ	un. 超越障碍比赛
 show leg	1		逃跑
 show me	1		让我知道（歌曲名，又名秀出真我、展现自己）
 show off	1		炫耀, 卖弄, 使显眼
@@ -8171,9 +8171,9 @@ showbread	10	'ʃәjbred	n. 祭神用的面包
 showbusiness	7		演艺业; 娱乐业
 showcard	10	'ʃəʊkɑ:d	广告牌, 货样卡片
 showcase	5	'ʃәukeis	n. 陈列橱	[经] 商品陈列所, 货物陈列架
-showcases	10	ˈʃəʊˌkeɪsiz	n. （商店或博物馆等的）玻璃柜台, 玻璃陈列柜( showcase的复数形式 ); 展示（本领、才华或优良品质）的场合	v. （商店或博物馆等的）玻璃柜台, 玻璃陈列柜( showcase的第三人称单数 ); 展示（本领、才华或优良品质）的场合
+showcases	5	ˈʃəʊˌkeɪsiz	n. （商店或博物馆等的）玻璃柜台, 玻璃陈列柜( showcase的复数形式 ); 展示（本领、才华或优良品质）的场合	v. （商店或博物馆等的）玻璃柜台, 玻璃陈列柜( showcase的第三人称单数 ); 展示（本领、才华或优良品质）的场合
 showdown	5	'ʃәudaun	n. 摊牌, 暴露, 紧要关头
-showdowns	10	ˈʃəʊˌdaʊnz	n. 摊牌, 一决胜负( showdown的复数形式 )
+showdowns	5	ˈʃəʊˌdaʊnz	n. 摊牌, 一决胜负( showdown的复数形式 )
 shower	3	'ʃauә	n. 阵雨, 淋浴, 一阵, 展出者, 显示者	vi. 淋浴, 下阵雨	vt. 淋湿, 倾注
 shower cap	3	ˈʃauə kæp	n. 淋浴时用的塑胶浴帽
 shower curtain	3	ˈʃauə ˈkə:tn	浴帘
@@ -8181,30 +8181,30 @@ shower down	3		像雨点般地落下
 shower on	3		大量而来
 shower room	3	ˈʃauə ru:m	淋浴室，浴室; 湢
 shower stall	4	ˈʃauə stɔ:l	淋浴隔间，淋浴室
-showered	10	ˈʃauəd	v. 下阵雨( shower的过去式和过去分词 ); 似阵雨般降落; 洒落; 纷纷降落
+showered	3	ˈʃauəd	v. 下阵雨( shower的过去式和过去分词 ); 似阵雨般降落; 洒落; 纷纷降落
 showerer	10	'ʃaʊə	n. 阵雨；冰雹(或风雪等的)一阵；阵雨般纷纷落下之物；(眼泪、火花等的)阵, 一阵	vi. 下阵雨；(冰雹、风雪等)一阵阵袭来：；阵雨般落下(或到来)：	vt. 为…洗淋浴：；喷淋, 溅；把…弄湿：
 showerhead	8	'ʃaʊəhed	n. 淋喷头, 莲蓬头
-showering	9	ˈʃauərɪŋ	v. 下阵雨( shower的现在分词 ); 似阵雨般降落; 洒落; 纷纷降落
+showering	3	ˈʃauərɪŋ	v. 下阵雨( shower的现在分词 ); 似阵雨般降落; 洒落; 纷纷降落
 showery	9	'ʃauәri	a. 阵雨的
 showfolk	10	'ʃәjfәjk	n. 文艺界人士, 艺人
 showgirl	8	'ʃәj^\\\\:l	n. 广告女郎；歌舞女郎
-showgirls	10	ˈʃəuɡə:lz	n. 歌舞女郎, 广告女郎( showgirl的复数形式 )
+showgirls	8	ˈʃəuɡə:lz	n. 歌舞女郎, 广告女郎( showgirl的复数形式 )
 showground	9	'ʃәj^rajnd	n. 展览场地
 showier	9	ˈʃəʊi:ə	a. 引人注目的( showy的比较级 ); 过分装饰的, 太华丽的
 showiest	9		a. 引人注目的( showy的最高级 ); 过分装饰的, 太华丽的
 showily	10	'ʃәuili	adv. 华丽地, 华贵地, 过于盛大的
 showiness	10	'ʃəʊɪnɪs	n. 炫耀；卖弄；华丽
-showing	5	'ʃәuiŋ	n. 显示, 陈列, 展览, 成绩, 表现, 表演, 夸耀, 陈述, 叙述, 外表, 迹象
+showing	1	'ʃәuiŋ	n. 显示, 陈列, 展览, 成绩, 表现, 表演, 夸耀, 陈述, 叙述, 外表, 迹象
 showjumping	9	ˈʃəʊdʒʌmpɪŋ	n. 超越障碍马术比赛
 showman	7	'ʃәumәn	n. 演出主持人, 玩杂耍的人
 showmanship	8	'ʃәjmәnʃip	n. 安排演出的窍门, 吸引观众的窍门, 经营术, 招徕生意的手腕
-shown	10	ʃәun	show的过去分词
+shown	1	ʃәun	show的过去分词	n. 显示, 表现, 展览, 卖弄, 炫耀, 外观, 演出, 洋相	vt. 表示, 显示, 展现, 陈列, 演出, 表明, 指出, 带领	vi. 露面, 显现, 演出
 showpiece	7	'ʃәupi:s	n. 展出品, 样品
-showpieces	10	ˈʃəʊˌpi:siz	n. 样板, 典范( showpiece的复数形式 )
+showpieces	7	ˈʃəʊˌpi:siz	n. 样板, 典范( showpiece的复数形式 )
 showplace	8	'ʃәupleis	n. 名胜地, 剧院
 showplaces	10	'ʃəʊpleɪs	n. 剧院；名胜地
 showroom	5	'ʃәuru:m	n. 陈列室	[经] 样品间, 陈列室
-showrooms	10	ˈʃəurumz	n. （商品样品的）陈列室( showroom的复数形式 )
+showrooms	5	ˈʃəurumz	n. （商品样品的）陈列室( showroom的复数形式 )
 showstopper	8	'ʃәu.stɒpә	n. 被热烈掌声打断的表演
 showstoppers	10	ˈʃəʊˌstɔpəz	n. 因特别精彩而被掌声打断的表演( showstopper的名词复数 )
 showstopping	10	ˈʃəustɔpiŋ	a. <褒>因特别精彩而被观众的掌声打断的
@@ -8214,29 +8214,29 @@ showy	7	'ʃәui	a. 艳丽的, 炫耀的
 shox	10	ʃɔks	n. （汽车的）减震器
 shoyu	10	'ʃәjju:	<日> n.酱油
 shram	10	ʃræm	vt. 使冷得麻木
-shrank	10	'ʃræŋk	shrink的过去式
+shrank	4	'ʃræŋk	shrink的过去式	n. 收缩, 萎缩, 回避	vi. 收缩, 退缩, 萎缩, 缩小, 回避	vt. 使收缩, 使缩小
 shrapnel	6	'ʃræpnәl	n. 零钱, 榴霰弹, 弹片
 shred	5	ʃred	n. 碎布条, 细片, 少量	v. 撕碎
-shredded	5		shred的过去式和过去分词
+shredded	5		shred的过去式和过去分词	n. 碎布条, 细片, 少量	v. 撕碎
 shredder	7	'ʃredә	n. 切菜器, 碎纸机
-shredders	10	ʃ'redəz	n. （食品）磨碎机( shredder的复数形式 ); 碎纸机
-shredding	9		v. 撕裂（shred的ing形式）
-shreds	10	ʃredz	v. 撕碎, 切碎( shred的第三人称单数 ); 用撕毁机撕毁（文件）
+shredders	7	ʃ'redəz	n. （食品）磨碎机( shredder的复数形式 ); 碎纸机
+shredding	5		v. 撕裂（shred的ing形式）
+shreds	5	ʃredz	v. 撕碎, 切碎( shred的第三人称单数 ); 用撕毁机撕毁（文件）
 shreveport	10	'ʃri:vpɔ:t	n. 什里夫波特（美国路易斯安那州西北部城市）
 shrew	7	ʃru:	n. 泼妇	[法] 捍妇, 泼妇
 shrewd	5	ʃru:d	a. 精明的, 锐利的, 剧烈的, 机灵的, 厉害的
-shrewder	10	ʃru:də	a. 精明的( shrewd的比较级 ); 敏锐的; 有眼光的; 精于盘算的
+shrewder	5	ʃru:də	a. 精明的( shrewd的比较级 ); 敏锐的; 有眼光的; 精于盘算的
 shrewdly	7		adv. 精明干练地；机灵地；刁钻地
 shrewdness	8	ʃru:dnəs	机灵
 shrewish	9	'ʃru:iʃ	a. 泼妇一样的, 脾气暴躁的
 shrewmouse	10	'ʃru:majs	n. 形如老鼠的动物
-shrews	10	ʃru:z	n. 泼妇, 悍妇( shrew的复数形式 )
+shrews	7	ʃru:z	n. 泼妇, 悍妇( shrew的复数形式 )	n. 泼妇	[法] 捍妇, 泼妇
 shrewsbury	5	'ʃrәjzbəri, 'ʃru:z-	什鲁斯伯里[英国英格兰西部城市](即萨洛普)
 shri	10	ʃri:, sri:	n. 先生(印度人对男子的尊称)
 shriek	5	ʃri:k	n. 尖锐的响声	vi. 尖叫, 发尖声	vt. 尖声发出
-shrieked	10	ʃri:kt	v. 尖叫( shriek的过去式和过去分词 )
-shrieking	8	ʃri:kɪŋ	v. 尖叫( shriek的现在分词 )
-shrieks	10	ʃri:ks	n. 尖叫声( shriek的名词复数 )	v. 尖叫( shriek的第三人称单数 )
+shrieked	5	ʃri:kt	v. 尖叫( shriek的过去式和过去分词 )	n. 尖锐的响声	vi. 尖叫, 发尖声	vt. 尖声发出
+shrieking	5	ʃri:kɪŋ	v. 尖叫( shriek的现在分词 )	n. 尖锐的响声	vi. 尖叫, 发尖声	vt. 尖声发出
+shrieks	5	ʃri:ks	n. 尖叫声( shriek的名词复数 )	v. 尖叫( shriek的第三人称单数 )
 shrieval	10	'ʃri:vəl	a. [英国英语]郡长的; 行政司法官员的; [美国英语]县级司法官员的; 地方司法官的
 shrievalty	10	'ʃri:vәlti	n. 郡长的任期
 shrieve	10	ʃri:v	n. [古语] = sheriff
@@ -8246,18 +8246,18 @@ shrill	6	ʃril	n. 尖声	a. 尖锐的, 刺耳的	vt. 尖声说出	vi. 发出刺�
 shrilled	10	ʃrɪld	v. （声音）尖锐的, 刺耳的, 高频率的( shrill的过去式和过去分词 )
 shrilling	10	ʃrɪlɪŋ	v. （声音）尖锐的, 刺耳的, 高频率的( shrill的现在分词 ); 凄厉
 shrillness	9	ʃrɪlnəs	n. 尖锐刺耳
-shrills	10	ʃrɪlz	v. （声音）尖锐的, 刺耳的, 高频率的( shrill的第三人称单数 )
+shrills	6	ʃrɪlz	v. （声音）尖锐的, 刺耳的, 高频率的( shrill的第三人称单数 )
 shrilly	8	'ʃrili	adv. 尖声地, 刺耳地
 shrimp	4	ʃrimp	n. 虾, 小虾, 矮子	vi. 捕小虾
 shrimp cocktail	4	ʃrimp ˈkɔkteil	n. 鲜虾盅（正餐前的一道开胃菜）
 shrimp sauce	4	ʃrimp sɔ:s	虾油; 虾酱
 shrimper	8	'ʃrɪmpə(r)	捕虾者[器]
 shrimpfish	10	'ʃrimpfiʃ	虾鱼；玻甲鱼
-shrimping	9	ˈʃrɪmpɪŋ	捕虾
-shrimps	10	ʃ'rɪmps	n. 虾, 小虾( shrimp的名词复数 ); 矮小的人
+shrimping	4	ˈʃrɪmpɪŋ	捕虾
+shrimps	4	ʃ'rɪmps	n. 虾, 小虾( shrimp的名词复数 ); 矮小的人
 shrimpy	10	'ʃrimpi	a. 多虾的；矮小的
 shrine	4	ʃrain	n. 圣地, 神龛, 庙	vt. 将...置于神龛内
-shrines	10	ʃrainz	n. 圣地, 圣坛, 神圣场所( shrine的名词复数 )
+shrines	4	ʃrainz	n. 圣地, 圣坛, 神圣场所( shrine的名词复数 )
 shrink	4	ʃriŋk	n. 收缩, 萎缩, 回避	vi. 收缩, 退缩, 萎缩, 缩小, 回避	vt. 使收缩, 使缩小
 shrink from	4	ʃriŋk frɔm	因害怕而避开; 憷
 shrink into oneself	5		缩成一团, 变得沉默
@@ -8265,17 +8265,17 @@ shrink on	4		乘其热胀时把...套上
 shrink-wrap	10	ʃ'rɪŋkr'æp	用收缩性薄膜包装
 shrinkable	10	'ʃriŋkәbl	a. 会收缩的
 shrinkage	7	'ʃriŋkidʒ	n. 收缩, 收缩量, 减低	[化] 起皱; 收缩; 收缩量
-shrinking	6		[医] 皱缩
+shrinking	4		[医] 皱缩
 shrinkingly	10	ʃ'rɪŋkɪŋlɪ	adv. 畏缩地, 踌躇地
 shrinkproof	10	'ʃriŋkpruf	a. 防缩的
-shrinks	10	ʃriŋks	v. 收缩( shrink的第三人称单数 ); （使）缩水; 退缩; 畏缩
+shrinks	4	ʃriŋks	v. 收缩( shrink的第三人称单数 ); （使）缩水; 退缩; 畏缩
 shrinkwrap	10	ʃ'rɪŋkræp	n. （收缩性）薄膜
 shrive	10	ʃraiv	vi. 听忏悔	vt. 听忏悔后赦免
 shrivel	6	'ʃrivl	v. (使)起皱纹, (使)枯萎, (使)束手无策
 shriveled	8	'ʃrɪvəld	v. （因热力, 严寒、干燥、年老等而）枯萎, 皱缩( shrivel的过去式和过去分词 )
-shrivelled	8	ˈʃrɪvəld	v. （因热力, 严寒、干燥、年老等而）枯萎, 皱缩( shrivel的过去式和过去分词 ); 瘪; 干巴; 干瘪
-shrivelling	10	ʃrɪ'vəlɪŋ	v. （因热力, 严寒、干燥、年老等而）枯萎, 皱缩( shrivel的现在分词 )
-shrivels	10	ˈʃrɪvəlz	v. （因热力, 严寒、干燥、年老等而）枯萎, 皱缩( shrivel的第三人称单数 )
+shrivelled	6	ˈʃrɪvəld	v. （因热力, 严寒、干燥、年老等而）枯萎, 皱缩( shrivel的过去式和过去分词 ); 瘪; 干巴; 干瘪
+shrivelling	6	ʃrɪ'vəlɪŋ	v. （因热力, 严寒、干燥、年老等而）枯萎, 皱缩( shrivel的现在分词 )
+shrivels	6	ˈʃrɪvəlz	v. （因热力, 严寒、干燥、年老等而）枯萎, 皱缩( shrivel的第三人称单数 )
 shriven	10	'ʃrivәn	shrive的过去分词
 shriver	9		n. (Shriver)人名；(英)施赖弗
 shrives	10	ʃraivz	v. 听忏悔, 听忏悔后赦免( shrive的第三人称单数 )
@@ -8284,23 +8284,23 @@ shroff	10	ʃrɒf	n. 钱币兑换商, 钱币鉴定人	vt. 鉴定(钱币)
 shroffage	10	ʃrɔfidʒ	n. 钱币的鉴别; 钱币鉴别费
 shropshire	5	'ʃrɔpʃiә	(黑头黑脚白毛无角)肉用羊, 萨罗普羊
 shroud	6	ʃraud	n. 尸衣, 寿衣, 覆盖物, (船的)横桅索	vt. 包以尸衣, 遮蔽, 隐藏, 覆盖
-shrouded	8	ʃraudid	v. 隐瞒( shroud的过去式和过去分词 ); 保密
+shrouded	6	ʃraudid	v. 隐瞒( shroud的过去式和过去分词 ); 保密
 shroudless	10	ʃ'raʊdles	a. 无罩的
-shrouds	10	ʃ'raʊdz	n. 裹尸布( shroud的名词复数 ); 寿衣; 遮蔽物; 覆盖物	v. 隐瞒( shroud的第三人称单数 ); 保密
-shrove	9	ʃrәuv	shrive的过去式
+shrouds	6	ʃ'raʊdz	n. 裹尸布( shroud的名词复数 ); 寿衣; 遮蔽物; 覆盖物	v. 隐瞒( shroud的第三人称单数 ); 保密
+shrove	9	ʃrәuv	shrive的过去式	vi. 听忏悔	vt. 听忏悔后赦免
 shroving	10	ʃrəʊv	shrive的过去式
 shrub	4	ʃrʌb	n. 矮树, 灌木, 果汁甜酒
-shrubberies	10	ˈʃrʌbəriz	n. 灌木, 灌木林( shrubbery的名词复数 )
+shrubberies	7	ˈʃrʌbəriz	n. 灌木, 灌木林( shrubbery的名词复数 )
 shrubbery	7	'ʃrʌbәri	n. 灌木, 灌木林
 shrubby	8	'ʃrʌbi	a. 灌木的, 灌木一般的, 灌木繁茂的
-shrubs	10	ʃrʌbz	n. 灌木( shrub的复数形式 )
+shrubs	4	ʃrʌbz	n. 灌木( shrub的复数形式 )	n. 矮树, 灌木, 果汁甜酒
 shrug	3	ʃrʌg	n. 耸肩	v. 耸肩
 shrug off	3		耸肩表示蔑视, 抖落, 摆脱
-shrugged	10	ʃ'rʌɡd	vt. 耸肩（shrug的过去式与过去分词形式）
-shrugging	10	ʃrʌg	vt. 耸肩, 耸肩表示	n. 耸肩	vi. 耸肩
-shrugs	10	ʃrʌɡz	n. 耸肩（以表示冷淡, 怀疑等）( shrug的名词复数 )
-shrunk	10	'ʃrʌnk	shrink的过去式和过去分词
-shrunken	7	'ʃrʌnkәn	a. 缩小的	shrink的过去分词
+shrugged	3	ʃ'rʌɡd	vt. 耸肩（shrug的过去式与过去分词形式）	n. 耸肩	v. 耸肩
+shrugging	3	ʃrʌg	vt. 耸肩, 耸肩表示	n. 耸肩	vi. 耸肩
+shrugs	3	ʃrʌɡz	n. 耸肩（以表示冷淡, 怀疑等）( shrug的名词复数 )
+shrunk	4	'ʃrʌnk	shrink的过去式和过去分词	n. 收缩, 萎缩, 回避	vi. 收缩, 退缩, 萎缩, 缩小, 回避	vt. 使收缩, 使缩小
+shrunken	4	'ʃrʌnkәn	a. 缩小的	shrink的过去分词
 shtetel	10	'ʃteitl	n. [意第绪语](尤指第二次世界大战前东欧的)犹太人小城镇(或小村庄)
 shtetl	8	'ʃtetl	<意第绪> n.(尤指第二次世界大战前东欧的)犹太人小村(或小镇)
 shtick	7	ʃtik	n. 滑稽场面, 特色
@@ -8308,15 +8308,15 @@ shtik	10	ʃtik	n. [美国俚语]；滑稽动作,小噱头;滑稽场面 (＝schti
 shtoom	10	ʃtjm	<意第绪><俚>adj.沉默无语的,默不作声的
 shuba	10	'ʃu:bә	<俄> n.长皮大衣
 shuck	7	ʃʌk	n. 壳, 外皮, 牡蛎壳	v. 剥去, 脱去
-shucked	9	ʃʌkt	v. 剥壳, 剥外皮, 脱去( shuck的过去式和过去分词 )
+shucked	7	ʃʌkt	v. 剥壳, 剥外皮, 脱去( shuck的过去式和过去分词 )
 shucker	10	'ʃʌkər	剥壳机, 剥壳器, 剥玉米穗苞叶机
-shucking	10	'ʃʌkɪŋ	v. 剥壳, 剥外皮, 脱去( shuck的现在分词 ); 去壳
-shucks	8	ʃʌks	interj. 呸(表示不满或失望), 那有这回事
+shucking	7	'ʃʌkɪŋ	v. 剥壳, 剥外皮, 脱去( shuck的现在分词 ); 去壳
+shucks	7	ʃʌks	interj. 呸(表示不满或失望), 那有这回事
 shudder	4	'ʃʌdә	n. 战栗, 发抖	vi. 战栗, 发抖
 shudder with cold	4		冷得发抖
-shuddered	10	ˈʃʌdəd	v. 战栗( shudder的过去式和过去分词 ); 发抖; （机器、车辆等）突然震动; 颤动
-shuddering	8	'ʃʌdərɪŋ	v. 战栗( shudder的现在分词 ); 发抖; （机器、车辆等）突然震动; 颤动
-shudders	10	ˈʃʌdəz	n. 颤动, 打颤, 战栗( shudder的名词复数 )	v. 战栗( shudder的第三人称单数 ); 发抖; （机器、车辆等）突然震动; 颤动
+shuddered	4	ˈʃʌdəd	v. 战栗( shudder的过去式和过去分词 ); 发抖; （机器、车辆等）突然震动; 颤动
+shuddering	4	'ʃʌdərɪŋ	v. 战栗( shudder的现在分词 ); 发抖; （机器、车辆等）突然震动; 颤动
+shudders	4	ˈʃʌdəz	n. 颤动, 打颤, 战栗( shudder的名词复数 )	v. 战栗( shudder的第三人称单数 ); 发抖; （机器、车辆等）突然震动; 颤动
 shuffle	5	'ʃʌfl	n. 拖着脚走, 曳步, 混乱, 蒙混, 洗纸牌	v. 拖曳, 马虎地做, 笨手笨脚地穿(脱)衣, 推诿, 洗牌	[计] 混洗
 shuffle along	5		拖着脚走
 shuffle into	5		笨拙地穿上
@@ -8325,9 +8325,9 @@ shuffle shame	5		音乐随机播放时，恰好被人听到自己歌单中尴尬
 shuffle through	5		马虎地做
 shuffle up	5		草草做成
 shuffleboard	8	'ʃʌflbɒ:d	n. 推圆盘游戏
-shuffled	9	ˈʃʌfəld	v. 洗（纸牌）( shuffle的过去式和过去分词 ); 拖着脚步走; 粗心地做; 摆脱尘世的烦恼
-shuffles	10	ˈʃʌfəlz	n. 洗（纸牌）( shuffle的名词复数 ); 拖着脚步走; 粗心地做; 摆脱尘世的烦恼	v. 洗（纸牌）( shuffle的第三人称单数 ); 拖着脚步走; 粗心地做; 摆脱尘世的烦恼
-shuffling	6		[法] 支唔的, 含混的, 可疑的:躲躲闪闪的
+shuffled	5	ˈʃʌfəld	v. 洗（纸牌）( shuffle的过去式和过去分词 ); 拖着脚步走; 粗心地做; 摆脱尘世的烦恼
+shuffles	5	ˈʃʌfəlz	n. 洗（纸牌）( shuffle的名词复数 ); 拖着脚步走; 粗心地做; 摆脱尘世的烦恼	v. 洗（纸牌）( shuffle的第三人称单数 ); 拖着脚步走; 粗心地做; 摆脱尘世的烦恼
+shuffling	5		[法] 支唔的, 含混的, 可疑的:躲躲闪闪的
 shufti	10	ˈʃʊfti	n. 一瞥, 掠影
 shufty	10	'ʃjfti, 'ʃʌ-	n. 一瞥；掠影
 shuggy	10	'ʃʌ^i	n. <英方>(集市场所等的)起落,波动
@@ -8339,23 +8339,23 @@ shune	10	ʃu:n	<主方> shoe的复数
 shunga	10	'ʃjn^ɑ:	[单复同]<日> n.春宫画
 shungite	10	'ʃʌŋ^ait	[地质]次石墨
 shunless	10	'ʃʌnlis	a. 不可避免的,回避不了的,避不开的
-shunned	9	ʃʌnd	v. 避开, 回避, 避免( shun的过去式和过去分词 )
-shunning	10	ʃʌnɪŋ	v. 避开, 回避, 避免( shun的现在分词 )
+shunned	5	ʃʌnd	v. 避开, 回避, 避免( shun的过去式和过去分词 )
+shunning	5	ʃʌnɪŋ	v. 避开, 回避, 避免( shun的现在分词 )
 shunpike	10	'ʃʌnpaik	n. 支路
 shunpiker	10	'ʃʌn,paikә(r)	n. <美>驾车走支路的人
 shunpiking	10	'ʃʌn,paikiŋ	n. <美>(为避免高速公路收费或拥挤的) 走支路驾车行驶
-shuns	10	ʃʌnz	v. 避开, 回避, 避免( shun的第三人称单数 )
+shuns	5	ʃʌnz	v. 避开, 回避, 避免( shun的第三人称单数 )
 shunt	6	ʃʌnt	vt. 使转轨, 使分流, 回避讨论, 推延	vi. 转向一边, 转轨, 往返	n. 转轨, 分流
 shunt-wound	10	'ʃʌntwajnd	a. 并联的
-shunted	10	'ʃʌntɪd	a. 分路的	v. 把（铁路货车等）调到另一轨道上, 使转轨( shunt的过去式和过去分词 )
+shunted	6	'ʃʌntɪd	a. 分路的	v. 把（铁路货车等）调到另一轨道上, 使转轨( shunt的过去式和过去分词 )
 shunter	8	'ʃʌntә	n. 扳道员, 能干的组织者
-shunting	9	'ʃʌntiŋ	[电]分流
-shunts	10	ʃʌnts	v. 把（铁路货车等）调到另一轨道上, 使转轨( shunt的第三人称单数 )
+shunting	6	'ʃʌntiŋ	[电]分流
+shunts	6	ʃʌnts	v. 把（铁路货车等）调到另一轨道上, 使转轨( shunt的第三人称单数 )
 shura	10	'ʃu:rɑ:	n. 舒拉（伊斯兰政治协商制度, 具体指阿富汗人民立法会议）
 shush	8	ʃʌʃ	interj. 嘘	n. 嘘声
-shushed	10	ʃʌʃt	v. 嘘, 别出声( shush的过去式和过去分词 )
-shushes	10	ʃʌʃiz	v. 嘘, 别出声( shush的第三人称单数 )
-shushing	10	ʃʌʃɪŋ	v. 嘘, 别出声( shush的现在分词 )
+shushed	8	ʃʌʃt	v. 嘘, 别出声( shush的过去式和过去分词 )
+shushes	8	ʃʌʃiz	v. 嘘, 别出声( shush的第三人称单数 )
+shushing	8	ʃʌʃɪŋ	v. 嘘, 别出声( shush的现在分词 )	interj. 嘘	n. 嘘声
 shut	2	ʃʌʃ	n. 关闭	vt. 关上, 闭起, 幽禁, 合拢, 轧住	vi. 关上, 停止营业
 shut away	2	ʃʌt əˈwei	关起来
 shut down on	2		制止
@@ -8369,29 +8369,29 @@ shut-down	10	'ʃʌtd'aʊn	停堆
 shut-in	10	'ʃʌtin	n. 被关在屋内的人	a. 被关在屋内的, 诡密的, 被围在中间的
 shut-off	10	'ʃʌt'ɔ:f	n. 中止
 shutdown	6	'ʃʌtdaun	n. 关门, 停工, 停机	[经] 停工
-shutdowns	10	ˈʃʌtdaunz	n. 关闭, 倒闭( shutdown的复数形式 )
+shutdowns	6	ˈʃʌtdaunz	n. 关闭, 倒闭( shutdown的复数形式 )
 shute	9	ʃu:t	n. 经线；纬纱；斜道
 shuteye	10	'ʃʌtai	睡眠
 shutheight	10	'ʃʌt,hait	(压机的)闭合高度
 shutoff	9	'ʃʌtɒ:f	n. 关闭器(如阀、开关), 遮断, 停止
 shutout	7	'ʃʌtaut	n. 关厂, 停业, 被关在外面的人, 不让对方得分	[经] 退关, 闭厂, 停业
-shuts	10	ʃʌts	v. 关( shut的第三人称单数 ); 关上; （使）停止营业; 关门
+shuts	2	ʃʌts	v. 关( shut的第三人称单数 ); 关上; （使）停止营业; 关门
 shutt	9	ʃʌt	n. <方>[鱼]茴鱼(亦作 shut)
 shutter	5	'ʃʌtә	n. 百叶窗, 关闭物, 照相机快门, 关闭者	vt. 为...装百叶窗, 以百叶窗遮闭
 shutterbug	9	'ʃʌtәbʌ^	n. 摄影爱好者, 摄影迷
-shuttered	7	ˈʃʌtəd	a. 关上百叶窗的; 装有百叶窗的
-shuttering	9	'ʃʌtәriŋ	模板[壳]
+shuttered	5	ˈʃʌtəd	a. 关上百叶窗的; 装有百叶窗的
+shuttering	5	'ʃʌtәriŋ	模板[壳]
 shuttle	3	'ʃʌtl	n. 穿梭, 梭子, 往返移动之物	v. (使)穿梭移动, 往返运送
 shuttle bus	3		区间公共汽车,区间车
 shuttle diplomacy	4	ˈʃʌtl dɪˈpləʊməsi:	n. 穿梭外交
 shuttle race	3		穿梭接力跑
 shuttle through	3		穿梭般地通过,乘航天飞机通过
 shuttlecock	9	'ʃʌtlkɒk	n. 羽毛球, 一来一回的事物(如争论)	vt. 往返递送	vi. 往返移动
-shuttlecocked	10	ˈʃʌtlkɔkt	v. 羽毛球( shuttlecock的过去分词 )
+shuttlecocked	9	ˈʃʌtlkɔkt	v. 羽毛球( shuttlecock的过去分词 )
 shuttlecocking	10	ˈʃʌtlkɔkɪŋ	v. 羽毛球( shuttlecock的现在分词 )
-shuttlecocks	10	ˈʃʌtlkɔks	n. 羽毛球( shuttlecock的名词复数 )
-shuttled	10	'ʃʌt(ə)l	n. 航天飞机；穿梭；梭子；穿梭班机、公共汽车等	vt. 使穿梭般来回移动；短程穿梭般运送	vi. 穿梭往返
-shuttles	10	ˈʃʌtlz	n. （织机的）梭子( shuttle的名词复数 ); 航天飞机; （缝纫机的）滑梭; 短程穿梭运行的飞机（或火车, 汽车）
+shuttlecocks	9	ˈʃʌtlkɔks	n. 羽毛球( shuttlecock的名词复数 )
+shuttled	3	'ʃʌt(ə)l	n. 航天飞机；穿梭；梭子；穿梭班机、公共汽车等	vt. 使穿梭般来回移动；短程穿梭般运送	vi. 穿梭往返
+shuttles	3	ˈʃʌtlz	n. （织机的）梭子( shuttle的名词复数 ); 航天飞机; （缝纫机的）滑梭; 短程穿梭运行的飞机（或火车, 汽车）
 shuttleworth	9		n. (Shuttleworth)人名；(英)沙特尔沃思
 shvartze	10	'ʃvɑ:tsә	<意第绪>n.<贬>黑人,黑人姑娘
 shw	10	'es'etʃd'əbəlju:	abbr. safety; health; and welfare 安全; 健康与福利
@@ -8401,8 +8401,8 @@ shy away	4		避开, 回避
 shy from	4		厌恶
 shy of	4		尚缺
 shy off	4		避开, 回避
-shyer	10	ʃaɪə	a. 害羞的( shy的比较级 ); 怕羞的; 害怕（做）; <美>缺乏的
-shying	10	ʃaiŋ	v. 惊退, 畏缩( shy的现在分词 )
+shyer	4	ʃaɪə	a. 害羞的( shy的比较级 ); 怕羞的; 害怕（做）; <美>缺乏的
+shying	4	ʃaiŋ	v. 惊退, 畏缩( shy的现在分词 )	n. 惊跳, 惊避	a. 胆怯的, 畏缩的, 迟疑的, 羞怯的	vi. 惊退, 乱投, 乱掷, 厌恶, 避开
 shylock	9	'ʃailɔk	n. (喻)敲诈勒索的放债者, 冷酷无情的商人, 冷酷无情的人, 夏洛克
 shyly	6		adv. 害羞地；羞怯地；胆怯地；小心地
 shyness	6	'ʃainis	n. 羞怯, 胆怯
@@ -8433,7 +8433,7 @@ sibilating	10	'sɪbɪleɪt	vi. 发咝音；咝咝作响	vt. 用咝咝声说；�
 sibilation	10	.sibi'leiʃәn	n. 齿擦音发音, 咝咝作响	[医] 发咝音
 sibling	4	'sibliŋ	n. 兄弟, 同胞	[医] 同胞(兄弟姐妹)
 sibling species	4	ˈsɪblɪŋ ˈspi:ʃi:z	两似种, 兄弟种, 姊妹种
-siblings	10	'sɪblɪŋz	n. 兄弟, 姐妹( sibling的复数形式 )
+siblings	4	'sɪblɪŋz	n. 兄弟, 姐妹( sibling的复数形式 )
 sibyl	8	'sibil	n. 女巫, 女算命者, 女预言家
 sibylic	10	si'bilik	a. 女巫的, 预言性的
 sibyllic	10	si'bilk	a. = sibylline
@@ -8450,7 +8450,7 @@ sichromal	10	si'krɔmәl	耐热铝钢, 罐管用铝钢
 sichuan	8	'si:tʃ'wɑ:n	四川(位于中国西南部、长江上游)
 sicilian	7	si'siljәn, -liәn	a. 西西里岛的
 siciliano	10	si.sili'ɑ:nәu	n. 西西里乡村舞
-sicilians	10	siˈsiljənz	n. 西西里岛人( Sicilian的复数形式 )
+sicilians	7	siˈsiljənz	n. 西西里岛人( Sicilian的复数形式 )
 sicily	5		n. 西西里岛（意大利一岛名）
 sick	2	sik	n. 病人	a. 不舒服, 有病的, 恶心的, 厌恶的, 渴望的, 病态的	vt. 呕吐, 追击, 使(狗)去攻击
 sick bag	2		（船或飞机上的）呕吐用袋, 卫生袋
@@ -8467,17 +8467,17 @@ sick-room	10	'sɪkruːm; -rʊm	n. 病房
 sickbay	9	ˈsɪkbeɪ	n. 船上的医务室
 sickbed	9	'sikbed	n. 病床
 sickbeds	10	ˈsikbedz	n. 病床, 卧床( sickbed的复数形式 )
-sicked	10	sikt	v. sick sth. up 吐出( sick的过去式和过去分词 )
+sicked	5	sikt	v. sick sth. up 吐出( sick的过去式和过去分词 )
 sickee	10	'siki:, -ki	n. 精神病患者, 道德败坏者
 sicken	7	'sikәn	vt. 患病, 使厌倦, 使恶心	vi. 生病, 作呕
-sickened	9	ˈsɪkənd	v. （使）生病( sicken的过去式和过去分词 ); 使厌恶, 使恶心
+sickened	7	ˈsɪkənd	v. （使）生病( sicken的过去式和过去分词 ); 使厌恶, 使恶心
 sickener	10	'sikәnә	n. 催吐物, 令人厌倦的事物
 sickening	6	'sikniŋ	a. 引起疾病的, 引起呕吐的, 令人厌恶的, 使人作呕的
 sickeningly	8	'sikniŋli	adv. 令人厌恶地
-sickens	10	ˈsɪkənz	v. （使）生病( sicken的第三人称单数 ); 使厌恶, 使恶心
-sicker	10	'sikә	a. 可靠的；安全的
+sickens	7	ˈsɪkənz	v. （使）生病( sicken的第三人称单数 ); 使厌恶, 使恶心
+sicker	2	'sikә	a. 可靠的；安全的
 sickie	10	ˈsɪki	n. <美><俚>精神病患者, 道德败坏者； <澳><口>一天的病假
-sicking	10	sikɪŋ	v. sick sth. up 吐出( sick的现在分词 )
+sicking	5	sikɪŋ	v. sick sth. up 吐出( sick的现在分词 )
 sickish	10	'sikiʃ	a. 多病的, 像要吐的
 sicklanemia	10	,siklә'ni:miә	镰状细胞性贫血
 sickle	6	sikl	n. 镰刀
@@ -8488,15 +8488,15 @@ sicklebill	10	'siklbil	n. 弯嘴鸟(如鹬)
 sickleman	10	'siklmæn	n. 使用镰刀的人,收割者
 sicklemen	10	'siklmən	n. sickleman的变形
 sicklemia	10	sik'li:miә	n. 镰状细胞贫血症	[医] 镰状细胞性贫血
-sickles	10	ˈsɪkəlz	n. 镰刀( sickle的复数形式 )
-sicklied	10	'sɪklɪ	a. 有病的, 苍白的；疾病流行的；令人作呕的	adv. 病态地	vt. 使苍白, 使现病容
-sicklier	10	ˈsɪkli:ə	a. 有病的( sickly的比较级 ); 多病的; 不健康的; 无力的
+sickles	6	ˈsɪkəlz	n. 镰刀( sickle的复数形式 )	n. 镰刀
+sicklied	6	'sɪklɪ	a. 有病的, 苍白的；疾病流行的；令人作呕的	adv. 病态地	vt. 使苍白, 使现病容
+sicklier	6	ˈsɪkli:ə	a. 有病的( sickly的比较级 ); 多病的; 不健康的; 无力的
 sicklily	10	'siklili	a. 有病的, 苍白的, 惨淡的, 疾病流行的, 令人作呕的, 多病的
 sickliness	10	'siklinis	n. 多病
 sickly	6	'sikli	a. 病弱的, 令人不快的, 无精打采的	adv. 病态地	vt. 使现病容
 sickness	4	'siknis	n. 疾病, 不健康, 呕吐	[医] 病
 sickness benefit	4	ˈsɪknɪs ˈbenifit	n. （英国政府向因病6个月内不能工作者发的）救济金
-sicknesses	10	ˈsɪknɪsiz	n. 疾病( sickness的复数形式 ); 恶心; 呕吐; 弊病
+sicknesses	4	ˈsɪknɪsiz	n. 疾病( sickness的复数形式 ); 恶心; 呕吐; 弊病
 sicko	8	'sikәj	n. <美俚>有精神病的人,道德败坏的人
 sickout	10	'sikajt	n. <主美> = sick-in
 sickroom	9	'sikru:m	n. 病房
@@ -8514,7 +8514,7 @@ side against	1		联合反对…
 side arm	1	said ɑ:m	n. 佩枪（刀/剑），随身携带的武器; 侧臂; 单面横臂; 单面线担; 前架
 side bar	1	said bɑ:	侧砂坝
 side bar job	1		零活,零工,兼职
-side bearing	4	said ˈbɛəriŋ	侧轴承; 旁承
+side bearing	2	said ˈbɛəriŋ	侧轴承; 旁承
 side bet	3		n. 超过一般赌注的赌博
 side by side	1		并排, 并肩
 side chapel	3	said ˈtʃæpəl	附属，礼拜堂
@@ -8568,24 +8568,24 @@ sidebar	5	'saidbɑ:(r)	n. 其他选项,工具条
 sideboard	7	'saidbɒ:d	n. 餐具柜
 sidebone	10	'saidbәun	n. 叉骨	[医] 环骨肿(马)
 sideburn	7	ˈsaɪdbɜ:n	鬓角
-sideburns	10	'saidbә:nz	n. 连鬓胡子, 鬓脚
+sideburns	7	'saidbә:nz	n. 连鬓胡子, 鬓脚
 sidecar	8	'saidkɑ:	n. (摩托车的)边车
-sidecars	10	ˈsaidkɑ:z	n. 轻快的双轮马车, （附于摩托车旁的）边车, 跨斗( sidecar的复数形式 )
-sided	10	'saidid	a. 有边的, 有面的
+sidecars	8	ˈsaidkɑ:z	n. 轻快的双轮马车, （附于摩托车旁的）边车, 跨斗( sidecar的复数形式 )
+sided	1	'saidid	a. 有边的, 有面的
 sidefoot	10	'saidfjt	[足]v.用脚侧踢(球)
 sidehill	9	'saidhil	n. 山坡, 山侧	a. 山坡的
 sidekick	6	'saidkik	n. 伙伴, 插袋
 sidekicker	10	ˊsaidkikә	n. 伙伴;友伴;亲友
-sidekicks	10	ˈsaɪdˌkɪks	n. [非正式, 俚]亲近的同事或朋友( sidekick的复数形式 ); [俚]死党; 好友; [非正式, 俚]助手
+sidekicks	6	ˈsaɪdˌkɪks	n. [非正式, 俚]亲近的同事或朋友( sidekick的复数形式 ); [俚]死党; 好友; [非正式, 俚]助手
 sidelamp	10	saɪde'læmp	侧灯
 sidelight	8	'saidlait	n. 侧线, 侧灯, 舷灯, 杂闻
-sidelights	10	'saɪdlaɪts	n. 侧面射进来的光线( sidelight的复数形式 ); 侧灯; 舷灯; 拾零
+sidelights	8	'saɪdlaɪts	n. 侧面射进来的光线( sidelight的复数形式 ); 侧灯; 舷灯; 拾零
 sideline	5	'saidlain	n. 副业, 旁线, 界线, 兼职, 旁观者看法	vt. 使退出比赛场地
-sidelined	10	ˈsaɪdˌlaɪnd	v. 使退出比赛( sideline的过去式和过去分词 ); 使下场（尤指由于受伤）; 把…排除在核心之外; 使靠边
+sidelined	5	ˈsaɪdˌlaɪnd	v. 使退出比赛( sideline的过去式和过去分词 ); 使下场（尤指由于受伤）; 把…排除在核心之外; 使靠边
 sideliner	10	'saidlainə	n. 不参与活动的人, 置身于活动之外的人; 局外人；旁观者
-sidelines	10	ˈsaɪdˌlaɪnz	n. 副业( sideline的名词复数 ); 兼职; （球场等的）边线; 两侧场外区域	v. 使退出比赛( sideline的第三人称单数 ); 使下场（尤指由于受伤）; 把…排除在核心之外; 使靠边
+sidelines	5	ˈsaɪdˌlaɪnz	n. 副业( sideline的名词复数 ); 兼职; （球场等的）边线; 两侧场外区域	v. 使退出比赛( sideline的第三人称单数 ); 使下场（尤指由于受伤）; 把…排除在核心之外; 使靠边
 sideling	10	'saidliŋ	adv. 斜着	a. 斜的
-sidelining	10	'saidlainiŋ	侧[边]内衬
+sidelining	5	'saidlainiŋ	侧[边]内衬
 sidelock	9	'said,lɔk	n. = earlock
 sidelong	8	'saidlɒŋ	adv. 横向地, 向侧面, 斜着, 间接地	a. 横的, 斜的, 间接的
 sideman	8	'saidmæn	n. 伴奏者
@@ -8623,11 +8623,11 @@ siderosis	10	,sidә'rәusis	n. 铁质沉着病	[医] 铁质沉着; 肺铁末沉�
 siderosome	10	'sidәrәsәum	铁蛋白体
 siderous	10	'sidәrәs	铁的, 钢铁的
 siders	10	'sidәz	n. 支持者（sider的复数形式）；十字头；横梁
-sides	10	saidz	n. 边；面数；台词表（side的复数形式）
+sides	1	saidz	n. 边；面数；台词表（side的复数形式）	n. 旁边, 侧, 方面, 胁, 侧边, 血统	a. 旁的, 侧的, 次要的	vt. 同意, 支持
 sidesaddle	9	'saidsædl	n. 横鞍, 女鞍
 sideseat	10	'saidsi:t	n. 边座
 sideshow	7	'saidʃәu	n. 杂耍, 附属活动, 枝节问题
-sideshows	10	ˈsaidʃəuz	n. （正戏中的）穿插表演( sideshow的复数形式 ); 附带游乐项目; 附带事件或活动; 次要问题或事情
+sideshows	7	ˈsaidʃəuz	n. （正戏中的）穿插表演( sideshow的复数形式 ); 附带游乐项目; 附带事件或活动; 次要问题或事情
 sideslip	9	'saidslip	n. 侧滑, 私生子	vi. 侧滑
 sidesman	10	'saidzmәn	n. 教会副执事
 sidesmen	10	'saidzmən	n. 教会执事；教区候补委员
@@ -8635,23 +8635,23 @@ sidespin	10	'saidspin	n. 侧旋
 sidesplitter	10	'saidsplitә	n. 极滑稽的故事
 sidesplitting	8	'saidsplitiŋ	a. 令人捧腹大笑的
 sidestep	6	'saidstep	n. 横跨的一步, 台阶	vt. 横跨一步躲避, 回避	vi. 回避问题, 躲避打击
-sidestepped	10	ˈsaɪdˌstept	v. 横跨一步避开( sidestep的过去式和过去分词 ); 回避, 避免
-sidestepping	10	ˈsaɪdˌstepɪŋ	v. 横跨一步避开( sidestep的现在分词 ); 回避, 避免
-sidesteps	10	ˈsaɪdˌsteps	v. 横跨一步避开( sidestep的第三人称单数 ); 回避, 避免
+sidestepped	6	ˈsaɪdˌstept	v. 横跨一步避开( sidestep的过去式和过去分词 ); 回避, 避免
+sidestepping	6	ˈsaɪdˌstepɪŋ	v. 横跨一步避开( sidestep的现在分词 ); 回避, 避免
+sidesteps	6	ˈsaɪdˌsteps	v. 横跨一步避开( sidestep的第三人称单数 ); 回避, 避免
 sidestroke	10	'saidstrәuk	n. 侧泳	vi. 侧泳
 sideswipe	8	'saidswaip	vt. 沿边擦过	n. 侧击, 间接的抨击
-sideswiped	10	ˈsaidswaipt	v. 擦边撞击( sideswipe的过去式和过去分词 )
-sideswipes	10	ˈsaidswaips	n. 擦边撞击( sideswipe的名词复数 )
-sideswiping	10	ˈsaidswaipɪŋ	v. 擦边撞击( sideswipe的现在分词 )
+sideswiped	8	ˈsaidswaipt	v. 擦边撞击( sideswipe的过去式和过去分词 )
+sideswipes	8	ˈsaidswaips	n. 擦边撞击( sideswipe的名词复数 )
+sideswiping	8	ˈsaidswaipɪŋ	v. 擦边撞击( sideswipe的现在分词 )
 sidetone	10	'saidtәjn	n. 侧音	[电] 侧音
 sidetrack	7	'saidtræk	n. 侧线, 次要地位	vt. 转入侧轨, 转变话题, 拖延处理
-sidetracked	8	ˈsaidtrækt	a. 转变话题的, 转向的	v. 导入侧线, 转移目标, 使受牵制( sidetrack的过去式和过去分词 )
-sidetracking	10	'saɪdtrækɪŋ	v. 导入侧线, 转移目标, 使受牵制( sidetrack的现在分词 )
-sidetracks	10	ˈsaidtræks	v. 导入侧线, 转移目标, 使受牵制( sidetrack的第三人称单数 )
+sidetracked	7	ˈsaidtrækt	a. 转变话题的, 转向的	v. 导入侧线, 转移目标, 使受牵制( sidetrack的过去式和过去分词 )
+sidetracking	7	'saɪdtrækɪŋ	v. 导入侧线, 转移目标, 使受牵制( sidetrack的现在分词 )
+sidetracks	7	ˈsaidtræks	v. 导入侧线, 转移目标, 使受牵制( sidetrack的第三人称单数 )
 sidewalk	3	'saidwɒ:k	n. 人行道
 sidewalk artist	3	ˈsaɪdˌwɔ:k ˈɑ:tist	n. 路边肖像画家
 sidewalk superintendent	4	ˈsaɪdˌwɔ:k ˌsju:pərinˈtendənt	<美口>站在人行道上观看房屋拆建的旁观者
-sidewalks	10	ˈsaɪdˌwɔ:ks	n. 人行道( sidewalk的复数形式 )
+sidewalks	3	ˈsaɪdˌwɔ:ks	n. 人行道( sidewalk的复数形式 )	n. 人行道
 sidewall	8		n. 边墙, 侧壁, 轮胎侧壁
 sideward	10	'saidwәd	a. 侧面的, 从旁边的, 向旁边的	adv. 侧面地, 从旁边, 向旁边
 sidewards	10	'saidwәdz	adv. 向旁边地
@@ -8664,11 +8664,11 @@ sidewise	9	'saidwaiz	a. 向一边的, 横斜的
 sidgwick	9		西奇威克（人名）
 sidi	8	'si:di	n. (印度和东非的)埃塞俄比亚人, 黑人
 siding	6	'saidiŋ	n. 侧线, 旁轨, 边宽
-sidings	10	ˈsaidiŋz	n. 铁路的侧线, 旁轨( siding的复数形式 )
+sidings	6	ˈsaidiŋz	n. 铁路的侧线, 旁轨( siding的复数形式 )
 sidle	7	'saidl	v. 横着走, 悄悄贴近, 侧身而行	n. 侧走, 挨近
-sidled	10	ˈsaɪdld	v. 悄悄地走, 偷偷地走近( sidle的过去式和过去分词 )
-sidles	10	ˈsaɪdlz	v. 悄悄地走, 偷偷地走近( sidle的第三人称单数 )
-sidling	10	ˈsaɪdlɪŋ	v. 悄悄地走, 偷偷地走近( sidle的现在分词 )
+sidled	7	ˈsaɪdld	v. 悄悄地走, 偷偷地走近( sidle的过去式和过去分词 )
+sidles	7	ˈsaɪdlz	v. 悄悄地走, 偷偷地走近( sidle的第三人称单数 )
+sidling	7	ˈsaɪdlɪŋ	v. 悄悄地走, 偷偷地走近( sidle的现在分词 )
 sidmouth	9		n. (Sidmouth)人名；(英)西德茅斯
 sidney	5		n. 西德尼（男子名）；茜德尼（女子名）
 sidon	8	'saidn	西顿[黎巴嫩西南部港市](即赛伊达)
@@ -8680,7 +8680,7 @@ siege gun	4		攻城加农炮
 siege mentality	4	si:dʒ menˈtæliti	n. 受围心态（感觉别人总想伤害或击败自己, 因而一味想要自卫的心理）
 siege-works	10	'si:dʒw\\\\:ks	n. 攻城设施
 siegel	9		n. 西格尔（姓氏）
-sieges	10	si:dʒz	n. 围攻, 围困, 围城（期间）( siege的复数形式 )
+sieges	4	si:dʒz	n. 围攻, 围困, 围城（期间）( siege的复数形式 )
 siegeworks	10	'si:dʒwɜ:ks	攻城设施
 siegfried	7	'si:^fri:d	n. 齐格弗里德( 德国民间史诗《尼贝龙根之歌》中的英雄人物)
 siemens	5	'si:mәnz	n. 西门子（财富500强公司之一, 总部所在地德国, 主要经营电子电气）
@@ -8690,24 +8690,24 @@ sienese	9	,saiә'ni:z, ,si:-	a. 锡耶纳的, 锡耶纳人的
 sienite	10	si'enait	正长岩, 一种含有角闪岩和长石的大理石(用于雕刻和装饰)
 sienna	7	si'enә	n. 黄褐色(或赭色)颜料, 黄褐色, 赭色
 sierra	5	si'єәrә	n. 呈齿状起伏的山脉
-sierras	10	ˈsiərəz	n. 齿状山脊, 马鲛( sierra的复数形式 )
+sierras	5	ˈsiərəz	n. 齿状山脊, 马鲛( sierra的复数形式 )
 siesta	7	si'estә	n. 午睡, 午休
-siestas	10	si:ˈestəz	n. （气候炎热国家的）午睡, 午休( siesta的复数形式 )
+siestas	7	si:ˈestəz	n. （气候炎热国家的）午睡, 午休( siesta的复数形式 )
 sieur	10	sjә:	<法> n.先生,阁下(旧时法国对男子的尊称)
 sieva	10	'si:vә, 'sivi	bean [植]棉豆(籽),金甲豆(籽),香豆(籽),雪豆(籽)
 sieve	6	siv	n. 筛子, 滤网	vt. 筛, 滤
-sieved	10	sivd	v. 筛, 漏勺( sieve的过去式和过去分词 )
-sieves	10	sivz	n. 筛, 漏勺( sieve的名词复数 )	v. 筛, 漏勺( sieve的第三人称单数 )
+sieved	6	sivd	v. 筛, 漏勺( sieve的过去式和过去分词 )
+sieves	6	sivz	n. 筛, 漏勺( sieve的名词复数 )	v. 筛, 漏勺( sieve的第三人称单数 )
 siff	10	sif	n. <俚> = syph
 siffleur	10	si'flә:	n. 吹哨手
 siffleuse	10	si:'fl\\\\:z	<法> n.(职业的)女吹哨手
 sift	5	sift	vt. 筛, 过滤, 撒, 详查	vi. 筛, 被筛下, 精选
 sift the data	5		选择资料
 sift through	5		被筛下, 通过
-sifted	8	siftid	v. 筛( sift的过去式和过去分词 ); 筛滤; 细查; 详审
+sifted	5	siftid	v. 筛( sift的过去式和过去分词 ); 筛滤; 细查; 详审
 sifter	8	'siftә	n. 筛选工, 筛子	[医] 筛粉机
-sifting	9	'siftiŋ	n. 筛, 过滤, 筛过的东西, 滤下来的杂质, 筛下来的杂质, 滤过的东西	[计] 筛选, 淘汰
-sifts	10	sifts	v. 筛( sift的第三人称单数 ); 筛滤; 细查; 详审
+sifting	5	'siftiŋ	n. 筛, 过滤, 筛过的东西, 滤下来的杂质, 筛下来的杂质, 滤过的东西	[计] 筛选, 淘汰
+sifts	5	sifts	v. 筛( sift的第三人称单数 ); 筛滤; 细查; 详审
 sigh	3	sai	n. 叹息	vi. 叹息, 渴望	vt. 叹息着说
 sigh about	3		为…而叹息
 sigh away	3		叹息着度过
@@ -8715,19 +8715,19 @@ sigh for	3		渴望
 sigh forth	3		叹息着诉说
 sigh out	3		v. 叹息着说
 sigh over	3		为…而叹息
-sighed	10	said	v. 叹气, 叹息( sigh的过去式和过去分词 ); 悲鸣; 叹着气说; 叹息道
-sighing	9	saiŋ	v. 叹气, 叹息( sigh的现在分词 ); 悲鸣; 叹着气说; 叹息道
+sighed	3	said	v. 叹气, 叹息( sigh的过去式和过去分词 ); 悲鸣; 叹着气说; 叹息道
+sighing	3	saiŋ	v. 叹气, 叹息( sigh的现在分词 ); 悲鸣; 叹着气说; 叹息道
 sighingly	10	'saiiŋli	adv. 叹息地, 呼啸着, 哀鸣着
 sight	2	sait	n. 景观, 视力, 眼界, 阅读, 见解, 意见	vt. 看见, 瞄准	vi. 瞄准, 观看	a. 即席的, 见票即付的
 sight line	2	sait lain	照准线; 视线
 sight reader	2		能视读(或唱、奏)的人；擅长见文即译成外文的人
 sight the land	2		看到陆地,到岸
 sight-reader	10	'sait,ri:d	vt. 视读(或唱、奏), 不加准备(或练习)即诵读(或唱、奏)：	vi. 无准备(或练习)即朗读文章(或演唱、演奏等)：
-sighted	7	'saitid	a. 有视力的, 不盲的
+sighted	2	'saitid	a. 有视力的, 不盲的
 sighter	10	'saitə	[体]观测弹
 sighthole	10	'saithәjl	n. (测量用仪器等上的)观察孔,检查孔,窥视孔
-sighting	5	saitiŋ	n. 照准；瞄准；视线
-sightings	10	ˈsaɪtɪŋz	n. 照准, 观察, 视线( sighting的复数形式 )
+sighting	2	saitiŋ	n. 照准；瞄准；视线
+sightings	2	ˈsaɪtɪŋz	n. 照准, 观察, 视线( sighting的复数形式 )
 sightless	8	'saitlis	a. 盲的, 不可见的
 sightlessly	9		看不见地
 sightline	8	'saitlain	n. (从眼睛至所见物之间的或剧场内各处至舞台的) 视线
@@ -8740,7 +8740,7 @@ sightsee	9	'saitsi:	vt. 游览；观光
 sightseeing	6	'saitsi:iŋ	n. 观光, 游览	a. 观光的, 游览的
 sightseen	@sightsee
 sightseer	8	'saitsi:ә(r)	n. 观光客
-sightseers	10	ˈsaɪtˌsi:əz	n. 观光客, 游客( sightseer的复数形式 )
+sightseers	8	ˈsaɪtˌsi:əz	n. 观光客, 游客( sightseer的复数形式 )
 sightsinging	10	'sait.siŋiŋ	n. 视唱
 sightworthy	10	'sait.wә:ði	a. 值得一看的
 sigil	9	'sidʒil	n. 图章, 印章, 印记, 魔符
@@ -8756,7 +8756,7 @@ siglos	10	'si^lɔs	n. 西格劳斯(古波斯的银币)
 siglure	10	'si^ljuә	地中海果蝇引诱剂
 sigma	6	'si^mә	[计] 求和	[医] σ(希腊文第十八个字母)
 sigmar	8		n. (Sigmar)人名；(葡、瑞典、德)西格马尔
-sigmas	10	ˈsiɡməz	n. 希腊字母表的第十八字母（∑, σ）( sigma的名词复数 )
+sigmas	6	ˈsiɡməz	n. 希腊字母表的第十八字母（∑, σ）( sigma的名词复数 )
 sigmate	10	'si^meit	a. Σ形的, S形的
 sigmatism	10	'si^mә,tizәm	s发音困难
 sigmatron	10	'si^mә,trɔn	高能 X 射线仪, [核]西格马加速器
@@ -8805,18 +8805,18 @@ signalize	10	'signәlaiz	vt. 使著名, 使显著, 使显眼
 signalized	10	ˈsiɡnəlaizd	v. 使著名( signalize的过去分词 ); 使显著; 使显眼; 向…发信号
 signalizes	10	ˈsiɡnəlaiziz	v. 使著名( signalize的第三人称单数 ); 使显著; 使显眼; 向…发信号
 signalizing	10	ˈsiɡnəlaizɪŋ	v. 使著名( signalize的现在分词 ); 使显著; 使显眼; 向…发信号
-signalled	10	'sɪgnəld	v. 发信号, 用信号传达, 用信号通讯( signal的过去式和过去分词 ); 发暗号; 示意
+signalled	2	'sɪgnəld	v. 发信号, 用信号传达, 用信号通讯( signal的过去式和过去分词 ); 发暗号; 示意
 signaller	9		n. 信号手, 通信兵, 信号装置	[化] 信号装置
-signalling	6	'si^nәliŋ	[计] 信号传输法
+signalling	2	'si^nәliŋ	[计] 信号传输法
 signally	8	'signәli	adv. 显著地, 显眼地
 signalman	8	'signәlmәn	n. 信号手
 signalment	10	'signәlmәnt	n. 对某人特征的描述	[法] 有关通缉犯特征的描述, 特殊记号
-signals	10	ˈsiɡnəlz	n. 信号( signal的名词复数 ); （无线电或电视所传送的）讯号; 标志; （尤指铁路和公路上的）指示灯	v. 发信号, 用信号传达, 用信号通讯( signal的第三人称单数 ); 发暗号; 示意
+signals	2	ˈsiɡnəlz	n. 信号( signal的名词复数 ); （无线电或电视所传送的）讯号; 标志; （尤指铁路和公路上的）指示灯	v. 发信号, 用信号传达, 用信号通讯( signal的第三人称单数 ); 发暗号; 示意
 signans	10	'si^nænz	n. [语]能指
 signary	10	'si^nәri	n. (古代语言的)字汇(如古埃及的象形文字符号表)
 signatary	10	'si^nәtәri	n. 签名人, 签字者
 signate	10	'si^neit	某方面特殊的, [动]有字母状之斑点或记号的
-signatories	10	ˈsiɡnətəriz	n. 签字人, 签约国( signatory的复数形式 )
+signatories	5	ˈsiɡnətəriz	n. 签字人, 签约国( signatory的复数形式 )
 signatory	5	'si^nәtәri	n. 协议的签署者, 签约国	a. 签署的, 签约的
 signatron	10	'si^nәtrɔn	数字式液晶显示管
 signatum	10	si^'nɑ:tәm	n. = signifié
@@ -8824,12 +8824,12 @@ signature	3	'signәtʃә	n. 签字, 识别标志, 调号	[计] 签名附件
 signature tune	3	ˈsiɡnitʃə tju:n	n. 音调
 signatureless	10	'si^nәtʃәlis	a. 未签名(或签字)的
 signboard	8	'sainbɒ:d	n. 招牌, 布告板
-signboards	10	'saɪnbɔ:dz	n. <英>广告牌, 布告牌( signboard的复数形式 )
+signboards	8	'saɪnbɔ:dz	n. <英>广告牌, 布告牌( signboard的复数形式 )
 signe	8		[医] 征
-signed	6	saind	a. 有符号的；有正负之分的；已签字的
+signed	1	saind	a. 有符号的；有正负之分的；已签字的
 signee	10	sai'ni:, 'saini:	n. (尤指请愿书、合同等的)签名者,签字者
 signer	7	'sainә	n. 签名者, 使用手势语者
-signers	10	ˈsaɪnəz	n. 签名者( signer的复数形式 )
+signers	7	ˈsaɪnəz	n. 签名者( signer的复数形式 )	n. 签名者, 使用手势语者
 signet	8	'signit	n. 印, 图章	vt. 盖章于
 signeted	10	'sɪgnɪt	n. 印；图章	vt. 盖章于	n. (Signet)人名；(法)西涅
 signif	10	'saɪɡnɪf	abbr. significance 重要; significative(ly) 有意义的（地）; signify 表示; si
@@ -8845,12 +8845,12 @@ signification	7	.signifi'keiʃәn	n. 含义, 意义, 表示
 significative	10	si^'nifikәtiv, -keit-	a. 有意义的, 意味深长的, 意义深长的, 表明...的, 为...提供推定证据的	[法] 有意义的, 表示的, 提供推定证据的
 significatory	10	si^nifikәtəri	a. 表示的,表明的,用以表示的,示意用的
 significs	10	si^'nifiks	[复] n.[用作单或复]符号学,语义学,意义学
-signified	8		n. [语]意指；受指；所指
+signified	4		n. [语]意指；受指；所指
 signifier	7	ˈsɪgnɪfaɪə(r)	信号物
-signifies	10	ˈsiɡnifaiz	v. 表示…的意思, 意味( signify的第三人称单数 ); 具有重要性, 要紧
+signifies	4	ˈsiɡnifaiz	v. 表示…的意思, 意味( signify的第三人称单数 ); 具有重要性, 要紧
 signify	4	'signifai	vt. 象征, 预示	vi. 要紧, 重要
-signifying	10	ˈsiɡnifaiiŋ	n. <美><俚>吹牛游戏； （辱骂对方亲属的）对骂游戏	v. 表示…的意思, 意味( signify的现在分词 ); 具有重要性, 要紧
-signing	4		[法] 签署, 签字
+signifying	4	ˈsiɡnifaiiŋ	n. <美><俚>吹牛游戏； （辱骂对方亲属的）对骂游戏	v. 表示…的意思, 意味( signify的现在分词 ); 具有重要性, 要紧
+signing	1		[法] 签署, 签字
 signior	10	'si:njɔ:(r),si:'njɔ:(r)	n. 先生,绅士
 signiory	10	'si:njәri	n. 领土, 主权, 领域
 signman	10	'sainmәn	n. 画广告牌的人
@@ -8864,9 +8864,9 @@ signorini	10	siːnjәˊriːniː	signorino的复数形
 signorino	10	si:njәu'ri:nәu	n. 少爷, 年轻男子
 signory	10	'si:njәri	n. 执政团
 signpost	6	'sainpәust	n. 招牌柱, 广告柱, 路标
-signposted	10	saɪn'pəʊstɪd	v. 指示牌, 标志杆( signpost的过去式和过去分词 ); 路标
-signposting	9	'saɪnpəʊstɪŋ	v. 指示牌, 标志杆( signpost的现在分词 ); 路标
-signposts	10	ˈsaɪnˌpəʊsts	n. 指示牌, 标志杆( signpost的名词复数 ); 路标
+signposted	6	saɪn'pəʊstɪd	v. 指示牌, 标志杆( signpost的过去式和过去分词 ); 路标
+signposting	6	'saɪnpəʊstɪŋ	v. 指示牌, 标志杆( signpost的现在分词 ); 路标
+signposts	6	ˈsaɪnˌpəʊsts	n. 指示牌, 标志杆( signpost的名词复数 ); 路标
 signwriter	9	'sainraitә	n. 写招牌的人
 sigourney	9		西戈尼（人名）	锡古尼（地名）
 sigri	10	'si^ri:	<古吉拉特语>n.(做饭用的)炉灶
@@ -8881,7 +8881,7 @@ sike	8	saik	n. 小溪
 siker	10	'sikә(r)	a. <苏格兰>安全的,可靠的
 sikh	7	si:k	n. 锡克教教徒
 sikhism	10	ˊsiːkizәm	n. 西克教
-sikhs	10	si:ks	n. 印度锡克教徒( Sikh的名词复数 )
+sikhs	7	si:ks	n. 印度锡克教徒( Sikh的名词复数 )
 sikimin	10	'sikimin	莽草素
 sikkim	10	'sikim	n. 锡金（南亚国家）
 sikorsky	9		n. (Sikorsky)人名；(英、波、俄)西科尔斯基	西科尔斯基
@@ -8905,11 +8905,11 @@ sild	10	sild	n. 小鲱鱼(挪威用以制罐头鱼)
 sildenafil	10	'sɪldnəfɪl	n. 西地那非; [医]昔多芬, 一氧化氮样药物, 商品名Viagra（伟哥）
 sile	10	sail	vi. 大雨如注；流下
 silence	2	'sailәns	n. 沉默, 无声, 静寂, 湮没, 无声息	vt. 使缄默	interj. 安静
-silenced	8	ˈsailənst	v. 使安静( silence的过去式和过去分词 ); 使沉默; 压制; （用以让人们安静）安静
+silenced	2	ˈsailənst	v. 使安静( silence的过去式和过去分词 ); 使沉默; 压制; （用以让人们安静）安静
 silencer	8	'sailәnsә	n. 使沉默的人, 消音器, 消音装置	[化] 消声器; 消音器
-silencers	10	'saɪlənsəz	n. <英>（发动机的）消音器( silencer的复数形式 ); （枪支的）消音器
-silences	10	ˈsailənsiz	v. 使安静( silence的第三人称单数 ); 使沉默; 压制; （用以让人们安静）安静
-silencing	8	'sailәnsiŋ	n. 沉默；消声；噪声抑制
+silencers	8	'saɪlənsəz	n. <英>（发动机的）消音器( silencer的复数形式 ); （枪支的）消音器
+silences	2	ˈsailənsiz	v. 使安静( silence的第三人称单数 ); 使沉默; 压制; （用以让人们安静）安静
+silencing	2	'sailәnsiŋ	n. 沉默；消声；噪声抑制
 silenosterone	10	sailә'nɔstәrәun	三羟基胆甾烯二酮
 silent	3	'sailәnt	a. 沉默的, 安静的, 无声的, 静止的	[医] 静止的, 无症状的
 silent butler	4		“哑仆”（一种有盖带柄器具, 常用于收烟灰等）
@@ -8928,8 +8928,8 @@ silex	10	'saileks	n. 石英玻璃,硅石
 silexite	10	'sailek,sait	英石岩, 燧石岩
 silfbergite	10	'silf,bә:^ait	铁镁锰闪石
 silhouette	5	.silu:'et	n. 黑色半身侧面影, 影子, 轮廓, 剪影	vt. 描绘...成侧面影, 使照出影子来, 使仅仅显出轮廓
-silhouetted	8	ˌsɪlu:ˈetɪd	a. 显出轮廓的, 显示影像的
-silhouettes	10	ˌsɪlu:ˈets	n. 轮廓( silhouette的名词复数 ); （人的）体形; （事物的）形状; 剪影
+silhouetted	5	ˌsɪlu:ˈetɪd	a. 显出轮廓的, 显示影像的
+silhouettes	5	ˌsɪlu:ˈets	n. 轮廓( silhouette的名词复数 ); （人的）体形; （事物的）形状; 剪影
 silica	7	'silikә	n. 硅石, 二氧化硅	[化] 二氧化硅
 silicane	10	'silikein	硅烷, 甲硅烷
 silicasol	10	sili'kæsɔl	硅溶胶
@@ -8985,7 +8985,7 @@ silk hat	3	silk hæt	n. （帽身呈圆筒形的）大礼帽
 silk oak	3		= silky oak
 silk painting	3		绢画
 silk road	3		丝绸之路
-silk stocking	4	silk ˈstɔkiŋ	n. 穿着华丽的人, 丝袜
+silk stocking	3	silk ˈstɔkiŋ	n. 穿着华丽的人, 丝袜
 silk tree	3	silk tri:	木棉树; 合欢
 silk wood	3	silk wud	巨盘木
 silk-stocking	10	'silk'stɔkiŋ	a. 穿绸袜的, 贵族一般的, 奢华的
@@ -8996,7 +8996,7 @@ silkete	10	'silket	丝光
 silkette	10	sil'ket	缎纹光亮棉布
 silkgrower	10	'silk,^rәjә(r)	n. 养蚕人,蚕农
 silkie	10	ˈsɪlki	丝光鸡
-silkier	10	ˈsɪlki:ə	a. 柔软的, 光滑的( silky的比较级 )
+silkier	6	ˈsɪlki:ə	a. 柔软的, 光滑的( silky的比较级 )	a. 丝的, 柔滑的
 silkily	8	'silkili	adv. 如丝绸一般地；（谈吐等）温和的
 silkiness	10	'sɪlkɪnəs	n. 丝般, 柔软
 silking	10	'silkiŋ	丝纹, 丝条, 漆膜走丝(漆病)
@@ -9004,13 +9004,13 @@ silklike	10	'silklaik	a. 似丝的,丝状的
 silkman	10	'silkmæn	n. 丝织品的制造者, 丝织品的出售者
 silkmen	10	'sikmæn	n. 丝织品制造商；丝织品的出售者
 silkolene	10	'silkәli:n	西科林(充丝薄棉布, 印花轧光)
-silks	10	'sɪlks	n. 丝( silk的复数形式 ); 绸; （用于缝纫的）丝线王室律师; 王室法律顾问
+silks	3	'sɪlks	n. 丝( silk的复数形式 ); 绸; （用于缝纫的）丝线王室律师; 王室法律顾问
 silkscreen	10	'silk'skri:n	n. 丝网印刷,丝网印刷品	a. 丝网印刷的,用丝网印刷术印制的
 silkstocking	10	ˊsilkstɒkiŋ	a. 穿着华丽的
 silkweed	10	'silk,wi:d	n. 芳草属植物
 silkwood	10	'silk,wud	(木材有光泽的)乔木
 silkworm	8	'silkwә:m	n. 蚕
-silkworms	10	ˈsɪlkˌwɜ:mz	n. 蚕( silkworm的复数形式 )
+silkworms	8	ˈsɪlkˌwɜ:mz	n. 蚕( silkworm的复数形式 )	n. 蚕
 silky	6	'silki	a. 丝的, 柔滑的
 sill	6	sil	n. 基石, 槛, 窗台, 岩床, 海底山脊, 梁
 sillabub	10	'silәbʌb	n. 乳酒冻
@@ -9026,7 +9026,7 @@ sillitoe	9		n. (Sillitoe)人名；(英)西利托
 sillock	10	'silɔk	幼绿鳕
 sillographer	10	si'lɔ^rәfә(r)	n. 讽刺文学作家
 sillometer	10	si'lɔmitә	航速表, 测速计
-sills	10	sɪlz	n. 窗台（板）( sill的复数形式 ); 门槛; 侵入火成岩席; 平巷底
+sills	6	sɪlz	n. 窗台（板）( sill的复数形式 ); 门槛; 侵入火成岩席; 平巷底
 sillsite	10	'silsait	杂锡石
 silly	3	'sili	a. 愚蠢的, 糊涂的
 silly billy	3	ˈsili ˈbɪli:	n. <口>傻瓜, 蠢货
@@ -9042,7 +9042,7 @@ silocell	10	'silәsel	绝热砖
 silochrom	10	'silәkrәm	粗孔硅胶
 siloed	10	'saɪləʊ	n. 筒仓；青贮窖；飞弹发射井	vt. 把…存入青贮窖；把…储存在筒仓内	n. (Silo)人名；(意、西、芬、瑞典)西洛
 silopren	10	'silәpren	[西德]硅酮橡胶
-silos	10	'saɪləʊs	n. 筒仓( silo的复数形式 ); （核武器的）发射井; （危险物品的）地下贮藏库; 青贮窖
+silos	7	'saɪləʊs	n. 筒仓( silo的复数形式 ); （核武器的）发射井; （危险物品的）地下贮藏库; 青贮窖
 siloxene	10	'silɔksen	硅氧烯
 siloxicon	10	si'lɔksikәn	硅碳耐火材料
 silp	10	'sɪlp	单列直插式组件
@@ -9054,10 +9054,10 @@ silphology	10	sil'fɔlәdʒi	幼虫学
 silt	6	silt	n. 淤泥	vt. 使淤塞	vi. 淤塞
 silt-laden	10	'sɪltl'eɪdn	adj. 塞满淤泥的
 siltation	9	sɪl'teɪfən	沉积作用, 淤积
-silted	10	sɪltid	v. （河流等）为淤泥淤塞( silt的过去式和过去分词 ); （使）淤塞
+silted	6	sɪltid	v. （河流等）为淤泥淤塞( silt的过去式和过去分词 ); （使）淤塞
 silthiane	10	'silθiein	硅硫烷(具有Si-S-Si 键的有机硅化合物)
-silting	9	'siltiŋ	n. 淤积；淤塞；充填
-silts	10	sɪlts	v. （河流等）为淤泥淤塞( silt的第三人称单数 ); （使）淤塞
+silting	6	'siltiŋ	n. 淤积；淤塞；充填
+silts	6	sɪlts	v. （河流等）为淤泥淤塞( silt的第三人称单数 ); （使）淤塞
 siltstone	9	'siltstәjn	n. [地]粉砂岩
 silty	8	'silti	a. 淤泥的, 塞满了淤泥的
 silundum	10	si'lʌndәm	n. 硅碳刚石
@@ -9086,7 +9086,7 @@ silver dollar	3	ˈsilvə ˈdɔlə	银元; 现洋; 洋钱; 大洋
 silver foil	4		银箔
 silver fox	4	ˈsilvə fɔks	n. 银狐; 玄狐
 silver grey	3	ˈsilvə ɡrei	银灰色
-silver lining	5	ˈsilvə ˈlaɪnɪŋ	n. （不幸或失望中的）一线希望
+silver lining	3	ˈsilvə ˈlaɪnɪŋ	n. （不幸或失望中的）一线希望
 silver maple	4	ˈsilvə ˈmeipl	银槭
 silver medal	3		[计] 银牌
 silver mine	3	ˈsilvə main	银矿
@@ -9112,11 +9112,11 @@ silver-white	10	ˈsilvə hwait	银白色
 silverback	9	'silvәbæk	n. [动]银背大猩猩(指背部颈下方有银白色毛的雄性成年大猩猩)
 silverbeater	10	'silvә,bi:tә(r)	n. 银(箔)匠
 silverbill	10	'sɪlvərbɪl	银嘴鸟
-silvered	8	'silvәd	v. 镀银（变成银白色）
+silvered	3	'silvәd	v. 镀银（变成银白色）
 silverer	10	'sɪlvərər	镀银的人[设备]
 silverfish	9	'silvәfiʃ	n. 银色的鱼, 蠹虫
 silveriness	10	sɪlvə'ri:nɪs	n. 银白; 清脆, 悦耳; 似银
-silvering	10	'silvәriŋ	n. 镀银, 包银, 镀上的白银, 包上的白银, 银色光泽	[医] 镀银
+silvering	3	'silvәriŋ	n. 镀银, 包银, 镀上的白银, 包上的白银, 银色光泽	[医] 镀银
 silverize	10	'silvəraiz	vt. 给…镀银(或包银)；给…镀(或包)银色物; 使成银(白)色
 silverless	10	'silvәlis	a. 无银的, 不用银制的
 silverling	10	'silvəliŋ	n. 一枚小银币
@@ -9130,7 +9130,7 @@ silverside	10	'silvәsaid	n. 牛臀肉, 银汉鱼
 silversides	9	'silvәsaidz	n. 银河鱼
 silversmith	8	'silvәsmiθ	n. 银(器)匠
 silversmithing	10	'silvə,smiθiŋ	n. 银器的制作
-silversmiths	10	ˈsɪlvəˌsmɪθs	n. 银（器）匠( silversmith的复数形式 )
+silversmiths	8	ˈsɪlvəˌsmɪθs	n. 银（器）匠( silversmith的复数形式 )
 silverstone	8		西尔弗斯通（人名）	锡尔弗斯通（地名）
 silvertail	10	'silvәteil	n. <澳新口>有钱人, 有权势的人
 silvertip	10	'sɪlvəˌtɪp	灰熊
@@ -9171,12 +9171,12 @@ simfibrate	10	'simfibreit	氯苯氧基甲基丙酸丙酯
 simian	8	'simiәn	a. 类人猿的, 猴子一般的	n. 猴子, 类人猿
 similar	1	'similә	a. 相似的, 类似的	n. 相似的东西
 similar to	1	ˈsimilə tu:	跟。。。类似得，与。。。同样的; 如同
-similarities	10	ˌsɪməˈlærɪti:z	n. [ similarity ]的复数形式; 类似( similarity的复数形式 ); 相像性; 相仿性; 类似性
+similarities	3	ˌsɪməˈlærɪti:z	n. [ similarity ]的复数形式; 类似( similarity的复数形式 ); 相像性; 相仿性; 类似性
 similarity	3	.simi'læriti	n. 类似, 类似处	[法] 类似, 相似, 类似事例
 similarly	3	'similәli	adv. 相像地, 类似于
 similative	10	si'milәtiv	相似的事物
 simile	7	'simili	n. 明喻, 明喻说法
-similes	10	'sɪmɪlɪz	n. （使用like或as等词语的）明喻( simile的名词复数 )
+similes	7	'sɪmɪlɪz	n. （使用like或as等词语的）明喻( simile的名词复数 )
 similiflorous	10	,simili'flɔ:rәs	花式相同的, 同花的
 similitude	9	si'militjud	n. 相似, 外表
 similize	10	'similaiz	v. 用明喻法
@@ -9194,9 +9194,9 @@ simmer over	4		沸腾,爆发
 simmer with	4		v. 内心充满
 simmer with laughter	4		忍俊不禁
 simmer with rage	4		怒火中烧
-simmered	10	ˈsiməd	v. 炖, 慢煮( simmer的过去式和过去分词 ); 充满势将爆发的（怒气等）
-simmering	6	'sɪmərɪŋ	v. 炖, 慢煮( simmer的现在分词 ); 充满势将爆发的（怒气等）
-simmers	10	ˈsiməz	v. 炖, 慢煮( simmer的第三人称单数 ); 充满势将爆发的（怒气等）
+simmered	4	ˈsiməd	v. 炖, 慢煮( simmer的过去式和过去分词 ); 充满势将爆发的（怒气等）
+simmering	4	'sɪmərɪŋ	v. 炖, 慢煮( simmer的现在分词 ); 充满势将爆发的（怒气等）
+simmers	4	ˈsiməz	v. 炖, 慢煮( simmer的第三人称单数 ); 充满势将爆发的（怒气等）
 simmonds	7		n. (Simmonds)人名；(英、意、西)西蒙兹
 simmons	5		西蒙斯（人名）
 simnel	10	'simnәl	n. （为圣诞节或复活节做的）重油水果蛋糕
@@ -9219,10 +9219,10 @@ simous	10	'simәs	扁平的
 simp	10	simp	n. 笨人
 simpatico	10	sim'pɑ:tikәu	a. 令人喜爱的, 和蔼可亲的, 和谐的
 simper	9	'simpә	n. 假笑, 傻笑, 痴笑	vi. 假笑, 傻笑, 痴笑	vt. 假笑着说
-simpered	10	ˈsɪmpəd	v. 傻笑, 假笑( simper的过去式和过去分词 ); 傻[假]笑着说出
+simpered	9	ˈsɪmpəd	v. 傻笑, 假笑( simper的过去式和过去分词 ); 傻[假]笑着说出
 simpering	8		a. 傻笑的
 simperingly	10	'simpәriŋli	adv. 假笑地, 皮笑肉不笑地
-simpers	10	ˈsɪmpəz	n. 傻笑, 假笑( simper的名词复数 ); 傻[假]笑着说出	v. 傻笑, 假笑( simper的第三人称单数 ); 傻[假]笑着说出
+simpers	9	ˈsɪmpəz	n. 傻笑, 假笑( simper的名词复数 ); 傻[假]笑着说出	v. 傻笑, 假笑( simper的第三人称单数 ); 傻[假]笑着说出
 simple	1	'simpl	a. 简单的, 普通的, 朴素的, 单纯的, 绝对的, 初级的, 原始的, 迟钝的	n. 出身低微者, 傻子
 simple equation	3	ˈsimpl iˈkweiʃən	一次方程
 simple eye	1	ˈsimpl ai	单眼
@@ -9237,7 +9237,7 @@ simplehearted	10	'simpl'hɑ:tid	a. 纯洁的, 真诚的, 天真的
 simpleminded	10	'simpl'maindid	a. 纯朴的, 头脑简单的, 迟钝的, 智能低下的
 simpleness	10	'sɪmplnɪs	n. 简单, 单纯
 simpleton	8	'simpltәn	n. 笨蛋, 傻子
-simpletons	10	ˈsimpltənz	n. 头脑简单的人, 傻子( simpleton的复数形式 )
+simpletons	8	ˈsimpltənz	n. 头脑简单的人, 傻子( simpleton的复数形式 )
 simplex	9	'simpleks	a. 简单的, 单一的	[电] 单工
 simplexin	10	'simpleksin	单纯杆菌素
 simplicial	10	,sim'pliʃәl	单纯的, 单形的
@@ -9246,14 +9246,14 @@ simplicissimum	10	,sim'plisisimәm	单形
 simplicissimus	10	sim'plisisimәs	同步画派(参见simultaneism)
 simplicist	10	'simplisist	n. 主张过分简单化的人,处事过分简单化的人
 simpliciter	9	sim'plisitә	adv. 绝对地, 普遍地, 无限地, 完全地
-simplicities	10	simˈplisitiz	n. 简单, 朴素, 率直( simplicity的复数形式 )
+simplicities	4	simˈplisitiz	n. 简单, 朴素, 率直( simplicity的复数形式 )
 simplicity	4	sim'plisiti	n. 单纯, 简朴, 朴素, 坦率, 天真	[计] 简明性
 simplification	6	.simplifi'keiʃәn	n. 单一化, 单纯化, 简单化
-simplifications	10	ˌsɪmplɪfɪˈkeɪʃənz	n. 单纯化, 简单化( simplification的复数形式 )
+simplifications	6	ˌsɪmplɪfɪˈkeɪʃənz	n. 单纯化, 简单化( simplification的复数形式 )
 simplified	5		a. 简化了的
-simplifies	10	ˈsimplifaiz	v. 使（某事物）简单[简明], 简化( simplify的第三人称单数 )
+simplifies	5	ˈsimplifaiz	v. 使（某事物）简单[简明], 简化( simplify的第三人称单数 )
 simplify	5	'simplifai	vt. 单一化, 简单化
-simplifying	7	ˈsimplifaiŋ	v. 使（某事物）简单[简明], 简化( simplify的现在分词 ); 单纯化
+simplifying	5	ˈsimplifaiŋ	v. 使（某事物）简单[简明], 简化( simplify的现在分词 ); 单纯化
 simplism	10	'simplizm	n. 过分简单的主张
 simplist	10	'simplist	n. 看问题简单化的人
 simplistic	5	sim'plistik	a. 过分简单化的
@@ -9274,13 +9274,13 @@ simuland	10	'simjjlænd	n. (数学模式或计算机模式的)模拟对象
 simulant	10	'simjulәnt	a. 拟态的, 模拟的
 simular	10	'simjulә	a. & n.<古>=simulant
 simulate	5	'simjuleit	vt. 模拟, 假装, 模仿	[法] 伪装的, 模拟的; 假装的, 伪装的, 冒充
-simulated	6		a. 模仿的	[计] 模拟的
-simulates	10	ˈsimjuleits	v. 假装( simulate的第三人称单数 ); 模仿; （用计算机或模型等）模拟
-simulating	10	'simjuleitiŋ	n. 模拟
+simulated	5		a. 模仿的	[计] 模拟的
+simulates	5	ˈsimjuleits	v. 假装( simulate的第三人称单数 ); 模仿; （用计算机或模型等）模拟
+simulating	5	'simjuleitiŋ	n. 模拟
 simulation	4	.simju'leiʃәn	n. 模拟, 假冒物, 模仿	[计] 模拟
 simulative	10	'simjuleitiv	a. 模拟的, 假装的
 simulator	6	'simjuleitә	n. 模拟器, 假装者	[计] 模拟器
-simulators	10	'sɪmjʊleɪtəz	n. 模拟装置, 模拟器( simulator的复数形式 )
+simulators	6	'sɪmjʊleɪtəz	n. 模拟装置, 模拟器( simulator的复数形式 )
 simulcast	8	'simәlkɑ:st	n. 同时联播	v. 同时联播
 simulcasts	10	ˈsiməlkɑ:sts	n. （无线电和电视）同时联播( simulcast的复数形式 )	v. （无线电和电视）同时联播( simulcast的第三人称单数 )
 simulfix	10	'siməlfiks	n. [语](用以表示语调顺序或重音形式的)同存词缀
@@ -9319,12 +9319,12 @@ sindonology	10	,sindә'nɔlәdʒi	n. 都灵尸衣学(一门研究据说曾包裹
 sindy	9		n. 辛迪（女人名）
 sine	7	sain	n. 正弦	[计] 正弦
 sinecure	9	'saini.kjuә	n. 闲职	[经] 领干俸的职位
-sinecures	10	ˈsaɪnɪˌkjʊəz	n. 工作清闲但报酬优厚的职位, 挂名的好差事( sinecure的复数形式 )
+sinecures	9	ˈsaɪnɪˌkjʊəz	n. 工作清闲但报酬优厚的职位, 挂名的好差事( sinecure的复数形式 )
 sinecurist	10	'saini.kjurist	n. 担任闲职的人员
 sinew	7	'sinju:	n. 肌肉, 精力, 体力, 力量的源泉, 腱	vt. 赋予力量, 加强
-sinewed	10	'sɪnjuː	n. 筋；肌腱；体力；精力	vt. 加强；使牢固
+sinewed	7	'sɪnjuː	n. 筋；肌腱；体力；精力	vt. 加强；使牢固
 sinewing	10	'sɪnjuː	n. 筋；肌腱；体力；精力	vt. 加强；使牢固
-sinews	10	ˈsɪnju:z	n. 腱( sinew的复数形式 ); 肌肉; 精力; 体力
+sinews	7	ˈsɪnju:z	n. 腱( sinew的复数形式 ); 肌肉; 精力; 体力
 sinewy	7	'sinju:i	a. 强壮的, 结实的, 多腱的
 sinfonia	8	.sinfә'niә	n. 交响乐, 管弦乐曲(尤指歌剧序曲)
 sinfonietta	9	,sɪnfəʊnɪ'etə	n. 小交响曲；小型交响乐团
@@ -9355,16 +9355,16 @@ singalong	9		n. (非正式的)歌唱聚会, 歌咏会
 singapore	4	.siŋgә'pɒ:	n. 新加坡
 singaporean	8	,siŋ^ә'pɔ:riәn	n. 新加坡人
 singe	7	sindʒ	v. 烧焦, 烤焦
-singed	8	sɪndʒd	v. 浅表烧焦( singe的过去式和过去分词 ); （毛发）燎, 烧焦尖端[边儿]
-singeing	10	sɪnd'ʒɪŋ	v. 浅表烧焦( singe的现在分词 ); （毛发）燎, 烧焦尖端[边儿]; 烧毛
+singed	7	sɪndʒd	v. 浅表烧焦( singe的过去式和过去分词 ); （毛发）燎, 烧焦尖端[边儿]
+singeing	7	sɪnd'ʒɪŋ	v. 浅表烧焦( singe的现在分词 ); （毛发）燎, 烧焦尖端[边儿]; 烧毛
 singer	3	'siŋә	n. 歌手
 singer-songwriter	7	'sɪnɡərs'ɒŋraɪtə	n. 写词并演唱的歌手
-singers	10	ˈsɪŋəz	n. 歌手, 歌唱家( singer的复数形式 ); 唱歌的人
-singes	10	sɪndʒz	v. 浅表烧焦( singe的第三人称单数 ); （毛发）燎, 烧焦尖端[边儿]
+singers	3	ˈsɪŋəz	n. 歌手, 歌唱家( singer的复数形式 ); 唱歌的人
+singes	7	sɪndʒz	v. 浅表烧焦( singe的第三人称单数 ); （毛发）燎, 烧焦尖端[边儿]
 singh	5	siŋ	n. 辛格（印度总理）；查理·拉杰（电影名）
-singing	4	'siŋiŋ	n. 歌唱, 歌声	[计] 振鸣; 蜂鸣
-singing game	4		唱游
-singing voice	4	ˈsɪŋɪŋ vɔis	歌喉
+singing	2	'siŋiŋ	n. 歌唱, 歌声	[计] 振鸣; 蜂鸣
+singing game	2		唱游
+singing voice	2	ˈsɪŋɪŋ vɔis	歌喉
 single	1	'siŋgl	a. 单身的, 单程的, 单一的, 个别的, 孤独的, 专一的	n. 一个, 单打, 单程票	vt. 选出	vi. 击出一垒打
 single ale	4		淡啤酒
 single bar	1		=dating bar
@@ -9434,7 +9434,7 @@ single-turn	10	'sɪŋɡlt'ɜ:n	单匝
 single-unit	10	'sɪŋɡlj'u:nɪt	单机制，单一机组
 single-user	10	'sɪŋɡlj'u:zə	n. 单用户，单一用户，
 single-valued	10	'sɪŋɡlv'ælju:d	单值的
-singled	10	ˈsiŋɡld	v. 挑选( single的过去式和过去分词 )
+singled	1	ˈsiŋɡld	v. 挑选( single的过去式和过去分词 )	a. 单身的, 单程的, 单一的, 个别的, 孤独的, 专一的	n. 一个, 单打, 单程票	vt. 选出
 singlehanded	10	'siŋgl'hændid	a. 单手的, 单独一人进行的, 独力的, 单独无助的
 singleminded	10	sɪŋɡl'maɪndɪd	一心一意的
 singleness	8	'siŋglnis	n. 单一, 真诚, 独身
@@ -9442,14 +9442,14 @@ singlestick	10	'siŋglstik	n. 单棍, 单棍击剑, 短棍
 singlet	8	'siŋglit	n. 汗衫, 运动衫	[化] 单峰; 单态; 单线态
 singleton	8	'siŋgltәn	n. 一个, 独生子, 独身
 singletree	10	'siŋgltri:	n. 车前横木
-singlets	10	sɪŋɡ'lɪts	n. 汗衫, 单衬衣( singlet的复数形式 )
-singling	10	ˈsiŋɡlɪŋ	v. 挑选( single的现在分词 )
+singlets	8	sɪŋɡ'lɪts	n. 汗衫, 单衬衣( singlet的复数形式 )
+singling	1	ˈsiŋɡlɪŋ	v. 挑选( single的现在分词 )	a. 单身的, 单程的, 单一的, 个别的, 孤独的, 专一的	n. 一个, 单打, 单程票	vt. 选出
 singly	6	'siŋgli	adv. 一个一个地, 各自地, 单身地
 singsong	8	'siŋsɒŋ	n. 单调无味, 单调的歌	a. 单调的	v. 单调地唱
 singspiel	10	'ziŋ,ʃpi:l	<德> n.
 singular	5	'siŋgjulә	n. 单数	a. 异常的, 单一的
 singularism	10	'siŋ^jjlәrizəm	n. 单元论
-singularities	10	ˌsɪŋgjəˈlærɪti:z	n. <正>异常( singularity的名词复数 ); 奇怪; 奇特; 奇点
+singularities	5	ˌsɪŋgjəˈlærɪti:z	n. <正>异常( singularity的名词复数 ); 奇怪; 奇特; 奇点
 singularity	5	.siŋgju'læriti	n. 奇异, 突出, 稀有	[化] 奇点
 singularization	10	sɪŋɡjʊləraɪ'zeɪʃn	成单数
 singularize	10	'siŋgjulәraiz	vt. 使显著, 使成为唯一, 使成为单数
@@ -9484,15 +9484,15 @@ sinkaline	10	'siŋkәlain	胆碱
 sinker	7	'siŋkә	n. 使下沉的人, 铅锤, 凿井工
 sinkful	10	'siŋkfjl	n. 一满洗涤槽,满水池
 sinkhole	7	'siŋkhәul	n. 阴沟口, 污水坑	[化] 缩孔
-sinking	6	'siŋkiŋ	n. 沉没, 降低, 衰颓感	[法] 偿还债务
+sinking	3	'siŋkiŋ	n. 沉没, 降低, 衰颓感	[法] 偿还债务
 sinless	9	'sinlis	a. 无罪的, 清白的	[法] 无罪的, 无辜的, 清白的
 sinlessly	10	ˊsinlisli	adv. 清白地
 sinlessness	10	ˊsinlisnis	n. 清白
-sinned	10	sind	v. 犯罪, 犯过错( sin的过去式和过去分词 )
+sinned	3	sind	v. 犯罪, 犯过错( sin的过去式和过去分词 )
 sinner	6	'sinә	n. 罪人, 不知礼仪的人, 无赖	[法] 罪人, 无赖
-sinners	10	ˈsɪnəz	n. 罪人( sinner的复数形式 )
+sinners	6	ˈsɪnəz	n. 罪人( sinner的复数形式 )	n. 罪人, 不知礼仪的人, 无赖	[法] 罪人, 无赖
 sinnet	10	'sinit	n. [航海]编绳, 扁索
-sinning	10	sinɪŋ	v. 犯罪, 犯过错( sin的现在分词 )
+sinning	3	sinɪŋ	v. 犯罪, 犯过错( sin的现在分词 )	n. 罪, 犯罪, 过失, 失礼	v. 犯
 sinomenine	10	,sainәu'meni:n	青藤碱, 汉防己碱
 sinoper	10	si'nəupi	n. 【天文学】木卫九
 sinopia	10	'sinәpiә	一种优质氧化铁红颜料(多见于庞贝等地的壁画)
@@ -9539,10 +9539,10 @@ siphonapterology	10	,saifә,næptә'rɔlәdʒi	蚤类学
 siphonata	10	saɪfəʊ'nɑ:tə	管形部
 siphonate	10	'saifəneit	a. 有虹吸管的
 siphonaxanthin	10	,saifәnә'zænθin	管藻黄质, 管藻黄素
-siphoned	10	ˈsaɪfənd	v. 用虹吸管吸（或输送）（液体）( siphon的过去式和过去分词 )
+siphoned	6	ˈsaɪfənd	v. 用虹吸管吸（或输送）（液体）( siphon的过去式和过去分词 )
 siphoneum	10	,sai'fәuniәm	连管
 siphonic	10	sai'fɔnik	a. 虹吸管的, 虹吸管状的
-siphoning	10	'saɪfənɪŋ	v. 用虹吸管吸（或输送）（液体）( siphon的现在分词 )
+siphoning	6	'saɪfənɪŋ	v. 用虹吸管吸（或输送）（液体）( siphon的现在分词 )
 siphonium	10	saɪ'fəʊnjəm	连管; 弯管
 siphonochalynol	10	,sifәnә'kælinɔl	廿二碳烯五炔醇
 siphonogam	10	,saifә'nɔ^әm	粉管受精植物
@@ -9551,7 +9551,7 @@ siphonophore	9	sai'fɔnә,fɔ:, 'saifәnә-	n. [动]管水母目动物
 siphonopore	10	'saifәnә,pɔ:	管孔
 siphonostomata	10	,saifәnәu'stәumәtә	管口类
 siphonostomatous	10	saɪfɒ'nɒstəmætəs	沟口螺形
-siphons	10	ˈsaɪfənz	n. 虹吸管( siphon的名词复数 )	v. 用虹吸管吸（或输送）（液体）( siphon的第三人称单数 )
+siphons	6	ˈsaɪfənz	n. 虹吸管( siphon的名词复数 )	v. 用虹吸管吸（或输送）（液体）( siphon的第三人称单数 )
 siphonula	10	sai'fɔnjulә	管胚
 siphosome	10	'saifәsәum	管水母下体
 siphuncled	10	'saɪfʌŋkl	n. 【动物学】(头足纲动物的)体管；【昆虫学】 = siphonet
@@ -9560,12 +9560,12 @@ siphunculus	10	sai'fʌŋkjulәs	(软体动物的)通管
 sipid	10	'sɪpɪd	a. 滋味好的；味道香的; 怡人的, 惹人喜欢的
 siping	10	'sipiŋ	刀槽花纹
 sipo	10	'si:pәu	n. 桃花心木（sipomahogany）
-sipped	10	sipt	v. 小口喝, 呷, 抿( sip的过去式和过去分词 )
+sipped	4	sipt	v. 小口喝, 呷, 抿( sip的过去式和过去分词 )
 sipper	9	'sɪpə	吸者, 饮者, 吸浆管
 sippet	10	'sipit	n. 浸在肉汁里的一小块烤面包, 浸在肉汤里的一小块烤面包, 小片
-sipping	10	sipɪŋ	v. 小口喝, 呷, 抿( sip的现在分词 )
+sipping	4	sipɪŋ	v. 小口喝, 呷, 抿( sip的现在分词 )	n. 啜饮, 小口喝, 抿	vi. 啜饮	vt. 啜
 sippy	9	'sɪpɪ	n. 夕皮士（指50～80岁有稳固收入的消费者）
-sips	10	sips	n. 小口喝, 一小口的量( sip的名词复数 )	v. 小口喝, 呷, 抿( sip的第三人称单数 )
+sips	4	sips	n. 小口喝, 一小口的量( sip的名词复数 )	v. 小口喝, 呷, 抿( sip的第三人称单数 )
 sipunculan	10	sai'pʌŋkjjlәn	n. & adj.[动]星虫(的)
 sipunculid	10	sai'pʌŋkjulid	(=sipunculoid)星虫
 siquis	10	sai'kwis	<拉>[宗](公布人选以便反对者发表意见的)圣职人选公告
@@ -9573,21 +9573,21 @@ sir	1	sә:	n. 先生, 阁下
 sir-reverence	10	sə: ˈrevərəns	n. <废>说句有渎清听的话； （一堆）人粪
 sirdar	10	sә:'dɑ:	n. 司令官, 将领, 酋长
 sire	7	saiә	n. 陛下, 殿下, 父亲	vt. 生殖, 创作
-sired	10	saɪəd	v. 公畜( sire的过去式和过去分词 ); 陛下
+sired	7	saɪəd	v. 公畜( sire的过去式和过去分词 ); 陛下
 siree	10	sә:'ri:	n. 先生
 siren	4	'saiәrin	n. 女海妖, 妖女, 警报器, 汽笛, 迷人的美女	a. 诱惑的	vi. 响着警报器前进
 sirenian	10	sai'ri:niәn	a. 海牛目哺乳动物的
-sirens	10	ˈsaiərinz	n. 汽笛( siren的复数形式 ); 妖冶而危险的女人; 危险的诱惑; 塞壬（古希腊传说中半人半鸟的女海妖
-sires	10	saɪəz	n. 公畜( sire的名词复数 ); 陛下	v. 公畜( sire的第三人称单数 ); 陛下
+sirens	4	ˈsaiərinz	n. 汽笛( siren的复数形式 ); 妖冶而危险的女人; 危险的诱惑; 塞壬（古希腊传说中半人半鸟的女海妖
+sires	7	saɪəz	n. 公畜( sire的名词复数 ); 陛下	v. 公畜( sire的第三人称单数 ); 陛下
 siri	10	siri	n. iPhone 4S上的语音控制功能
 siriasis	10	si'raiәsis	n. 中暑, 日光浴治疗	[医] 日射病, 中暑, 中暑性热
 siricid	10	si'risid	树蜂
-siring	10	saɪərɪŋ	v. 公畜( sire的现在分词 ); 陛下
+siring	7	saɪərɪŋ	v. 公畜( sire的现在分词 ); 陛下	n. 陛下, 殿下, 父亲	vt. 生殖, 创作
 siriometer	10	,sairi'ɔmitә	兆(天文单位)
 sirius	8	'siriәs	n. 天狼星
 sirkeer	10	'sә:kiә	短嘴杜鹃
 sirloin	7	'sә:lɒin	n. 牛的上部腰肉, 牛里脊肉
-sirloins	10	ˈsɜ:ˌlɔɪnz	n. 牛里脊肉( sirloin的复数形式 )
+sirloins	7	ˈsɜ:ˌlɔɪnz	n. 牛里脊肉( sirloin的复数形式 )	n. 牛的上部腰肉, 牛里脊肉
 sirmate	10	'sә:meit	抑草灵
 siro	9		赛络纺
 sirocco	10	si'rɒkәu	n. 西罗科风, 热风
@@ -9625,7 +9625,7 @@ sistering	10	'sɪstə	n. 姐妹；修女；护士	vt. 姐妹般对待	a. 如同�
 sisterless	10	'sistәlis	a. 无姐妹的
 sisterly	8	'sistәli	a. 姊妹一般的, 象姊妹的
 sistern	10	'sistә(:)n	<美方>sister的复数
-sisters	9		n. 姐妹们（sister的复数形式）
+sisters	1		n. 姐妹们（sister的复数形式）	n. 姐妹, 姐, 妹, 护士, 修女	vt. 姐妹般对待
 sistership	10	'sistәʃip	n. 姐妹关系, 姐妹之谊, 妇女团体
 sistine	7	'sistain, 'sisti:n	a. 罗马教宗西克斯图斯的
 sistor	10	'sistә	薄膜晶体管
@@ -9665,17 +9665,17 @@ sitan	10	'sitæn	印度被单布
 sitaparite	10	si'tæpә,rait	胶铁锰矿
 sitar	8	si'tɑ:	n. 西他(印度弦乐器)
 sitarist	10	'sɪtərɪst	西塔尔琴演奏者
-sitars	10	siˈtɑ:z	n. 锡塔尔琴（印度的一种大弦弹拨乐器）( sitar的复数形式 )
+sitars	8	siˈtɑ:z	n. 锡塔尔琴（印度的一种大弦弹拨乐器）( sitar的复数形式 )
 sitcom	5	'sitkɔm	abbr. 情景喜剧（situation comedy）
 sitcome	10	'sitkʌm	(=situation comedy)(广播、电视中的)系列幽默剧
-sitcoms	10	ˈsɪtˌkɔmz	n. 情景喜剧( sitcom的复数形式 )
+sitcoms	5	ˈsɪtˌkɔmz	n. 情景喜剧( sitcom的复数形式 )	abbr. 情景喜剧（situation comedy）
 site	1	sait	n. 位置, 场所, 地点	vt. 给...择址
-sites	8		n. 遗址, 举办地点；网站（site的复数）
+sites	1		n. 遗址, 举办地点；网站（site的复数）	n. 位置, 场所, 地点	vt. 给...择址
 sitfast	10	'sitfɑ:st	n. [兽医]坐輶瘤
 sith	10	siθ	(=since) prep.之后, 以前
 sithed	10	sɪθ	adv. , prep., conj. [口语] = since [亦作sithence ／'siðəns／
 sitieirgia	10	,siti'aiәdʒiә	拒食症
-siting	6	'saitiŋ	n. 建设地点的决定, 道路定线
+siting	1	'saitiŋ	n. 建设地点的决定, 道路定线
 sitka	9	'sitkə	n. 锡特卡（美国一城镇）；北美云杉
 sitofibrate	10	,sitә'faibreit	豆甾烯醇氯苯氧基甲基丙酸酯
 sitology	10	sai'tɒlәdʒi	n. 营养学, 饮食学	[医] 饮食学, 营养学
@@ -9691,20 +9691,20 @@ sittable	10	'sitәbl	a. 可坐的, 自始至终不必离座的
 sitten	10	'sitən	<废>sit的过去分词
 sitter	6	'sitә	n. 坐着的人, 坐着被画像的人
 sitter-in	10	'sitәr'in	n. 替人临时照顾小孩的人, 参加者, 旁听者
-sitters	10	ˈsɪtəz	n. 临时照看孩子的人( sitter的复数形式 ); 不在飞行中或运动中的鸟或兽; 被画像或拍照的人; 容易命中的猎物
-sitting	4	'sitiŋ	n. 入席, 就坐, 开庭, 孵卵	a. 坐着的, 就座的, 在职的, 在孵卵中的, 易被击中的
+sitters	6	ˈsɪtəz	n. 临时照看孩子的人( sitter的复数形式 ); 不在飞行中或运动中的鸟或兽; 被画像或拍照的人; 容易命中的猎物
+sitting	1	'sitiŋ	n. 入席, 就坐, 开庭, 孵卵	a. 坐着的, 就座的, 在职的, 在孵卵中的, 易被击中的
 sitting bull	4		坐着的公牛（北美印第安人部落首领）
-sitting pretty	4		处于极有利的位置, 成功
-sitting room	4		起居室
-sitting target	4	ˈsitiŋ ˈtɑ:ɡit	<非正>无防备的易受攻击的人或物
-sitting tenant	4	ˈsitiŋ ˈtenənt	n. 老房客, 原住户
+sitting pretty	1		处于极有利的位置, 成功
+sitting room	1		起居室
+sitting target	2	ˈsitiŋ ˈtɑ:ɡit	<非正>无防备的易受攻击的人或物
+sitting tenant	3	ˈsitiŋ ˈtenənt	n. 老房客, 原住户
 sitting-room	7		n. 起居室
-sitting-rooms	10	ˈsɪtɪŋru:mz	n. 起居厅（室）, 客厅( sitting-room的复数形式 ); 可以坐的地方
-sittings	10	'sɪtɪŋz	n. （摆姿势让人画像或拍照的）一次（时间）( sitting的复数形式 ); 开会; 入席; （饭店等）一批
+sitting-rooms	7	ˈsɪtɪŋru:mz	n. 起居厅（室）, 客厅( sitting-room的复数形式 ); 可以坐的地方
+sittings	1	'sɪtɪŋz	n. （摆姿势让人画像或拍照的）一次（时间）( sitting的复数形式 ); 开会; 入席; （饭店等）一批
 situate	3	'sitjueit	vt. 使位于, 使处于
-situated	9	'sitjueitid	a. 位于...的, 坐落在...的, 处于某种境地的	[法] 坐落...的, 位于...的, 处于某种境地的
-situates	10	ˈsɪtʃu:ˌeɪts	v. 使位于, 使处于…地位（位置）( situate的第三人称单数 )
-situating	10	ˈsɪtʃu:ˌeɪtɪŋ	v. 使位于, 使处于…地位（位置）( situate的现在分词 )
+situated	3	'sitjueitid	a. 位于...的, 坐落在...的, 处于某种境地的	[法] 坐落...的, 位于...的, 处于某种境地的
+situates	3	ˈsɪtʃu:ˌeɪts	v. 使位于, 使处于…地位（位置）( situate的第三人称单数 )
+situating	3	ˈsɪtʃu:ˌeɪtɪŋ	v. 使位于, 使处于…地位（位置）( situate的现在分词 )
 situation	1	.sitju'eiʃәn	n. 情形, 境遇, 位置	[医] 情境, 处境
 situation comedy	3		情景喜剧
 situation room	1		(军事或政治机构中收集最新局势变化信息的)情报室
@@ -9722,7 +9722,7 @@ sividicon	10	si'vidikɔn	硅靶光导摄象管, 硅靶视象管
 siwash	10	'saiwɔʃ	北美太平洋沿岸的印第安人
 six	1	siks	num. 六, 六个
 six pack	3	sɪks pæk	n. 连续6次全中
-six times	5	sɪks taɪmz	六倍
+six times	1	sɪks taɪmz	六倍
 six to one	1		六对一, 相差悬殊
 six-fold	10	'sɪksfəʊld	a. 六倍的；六重的, 有六部分的
 six-footer	10	'siks'fjtә(r)	n. 身高六英尺的人
@@ -9737,7 +9737,7 @@ sixes	10	sɪksiz	n. 六( six的复数形式 ); （常指不愉快的事物）令
 sixfold	8	'siksfәuld	a. 六倍的, 六重的
 sixmo	10	'sɪksməʊ	（纸张）六开
 sixpence	6	'sikspәns	n. 六便士硬币, 六便士
-sixpences	10	ˈsikspənsiz	n. 六便士银币, 六便士( sixpence的名词复数 )
+sixpences	6	ˈsikspənsiz	n. 六便士银币, 六便士( sixpence的名词复数 )
 sixpenny	9	'sikspәni	a. 六便士的, 廉价的, 不值钱的
 sixpennyworth	10	sik'speni,w\\\\:θ,'sikspә-	n. 六便士可购买的数量, 价值六便士的数量
 sixscore	10	'siks'skɒ:	n. 一百二十
@@ -9771,18 +9771,18 @@ size up	1		估计, 合格
 size zero	4	saiz ˈziərəu	n. 零号
 size-up	10	'saizʌp	n. 估计, 估量
 sizeable	5	'saizәbl	a. 相当大的, 可观的
-sized	6	'saizd	a. 依大小排列的, 依大小调整的, 型号的, ...尺码的
+sized	1	'saizd	a. 依大小排列的, 依大小调整的, 型号的, ...尺码的
 sizer	10	'saizә	n. 筛分器	[化] 填料器; 上胶器
-sizes	8		n. 象素显示尺寸, 尺寸（size复数形式）
-sizing	8	'saiziŋ	n. 涂料, 上浆	[计] 调整大小
+sizes	1		n. 象素显示尺寸, 尺寸（size复数形式）
+sizing	1	'saiziŋ	n. 涂料, 上浆	[计] 调整大小
 sizy	10	'saizi	a. 浆料(似)的, 黏稠的
 sizz	10	siz	vi. 发咝咝声	n. 咝咝声
 sizzard	10	'sizәd	n. 潮热天, 热浪
 sizzle	6	'sizl	vi. 发出嘶嘶声	vt. 烧灼	n. 咝咝声
-sizzled	10	ˈsɪzəld	v. 发咝咝声( sizzle的过去式和过去分词 ); 表现良好, 进行顺利; 把…烧得哧哧响, 烧焦; 恶言相骂
+sizzled	6	ˈsɪzəld	v. 发咝咝声( sizzle的过去式和过去分词 ); 表现良好, 进行顺利; 把…烧得哧哧响, 烧焦; 恶言相骂
 sizzler	8	'sizlә	n. 极烫的东西, 炎热天
-sizzles	10	ˈsɪzəlz	v. 发咝咝声( sizzle的第三人称单数 ); 表现良好, 进行顺利; 把…烧得哧哧响, 烧焦; 恶言相骂
-sizzling	7	ˈsɪzlɪŋ	v. 发咝咝声( sizzle的现在分词 ); 表现良好, 进行顺利; 把…烧得哧哧响, 烧焦; 恶言相骂
+sizzles	6	ˈsɪzəlz	v. 发咝咝声( sizzle的第三人称单数 ); 表现良好, 进行顺利; 把…烧得哧哧响, 烧焦; 恶言相骂
+sizzling	6	ˈsɪzlɪŋ	v. 发咝咝声( sizzle的现在分词 ); 表现良好, 进行顺利; 把…烧得哧哧响, 烧焦; 恶言相骂
 ]=])
 B("sj", [=[
 sj	8		abbr. 耶稣会（Society of Jesus）；软焊接头（Soldered Joint）
@@ -9805,18 +9805,18 @@ skate over	4		掠过, 滑过
 skatebarrow	10	'skeit,bærәj	n. 板鳃亚纲鱼的卵囊
 skateboard	7	'skeitbɔ:d	n. 溜冰板
 skateboarder	7	'skeɪtbɔ:də(r)	n. [体]滑板运动员
-skateboarding	9	'skeit.bɔ:diŋ	n. 滑板运动
-skateboards	10	ˈskeɪtˌbɔ:dz	n. 滑板( skateboard的复数形式 )
-skated	10	skeitid	v. 溜冰, 滑冰( skate的过去式和过去分词 )
+skateboarding	7	'skeit.bɔ:diŋ	n. 滑板运动
+skateboards	7	ˈskeɪtˌbɔ:dz	n. 滑板( skateboard的复数形式 )	n. 溜冰板
+skated	4	skeitid	v. 溜冰, 滑冰( skate的过去式和过去分词 )
 skatemobile	10	'skeitmәj,bi:l	n. 滑轮车(一种用装有滑轮的滑板改装的儿童玩具车)
 skatepark	10	'skeitpɑ:k	n. 滑板运动场地
 skater	5	'skeitә	n. 溜冰者
-skaters	10	s'keɪtəz	n. 滑冰者（ skater的复数形式 ）
-skating	6	'skeitiŋ	n. 溜冰
+skaters	5	s'keɪtəz	n. 滑冰者（ skater的复数形式 ）	n. 溜冰者
+skating	4	'skeitiŋ	n. 溜冰
 skatol	10	s'keɪtɒl	n. 粪臭素
 skatology	10	skә'tɔlәdʒi	粪便学
 skean	10	ski:n	n. 双刃短剑
-sked	10	sked	程序表,计划表
+sked	9	sked	程序表,计划表
 skedaddle	9	ski'dædl	n. 逃走	vi. 逃走
 skedaddler	10	skɪ'dæd(ə)l	n. ,vi. -dled,-dling [口语]匆匆离去,逃走
 skedasticity	10	skidæs'tisiti	离中趋势
@@ -9830,7 +9830,7 @@ skeg	10	ske^	[船]龙骨的后部, 导流尾鳍
 skegger	10	'ske^ә(r)	n. 一龄鲑,幼鲑
 skeigh	10	ski:k	a. [主苏格兰英语]；(女人)倨傲的；难对付的	adv. 傲慢地[亦作skeech,skiech]
 skein	7	skein	n. 一束, 飞鸟群, 纠纷	[医] 染色质纽, 丝球; 线团, 线球
-skeins	10	skeɪnz	n. （纱、线等）一绞( skein的复数形式 ); （飞行中的雁等）一群; 混乱一团; 一团糟
+skeins	7	skeɪnz	n. （纱、线等）一绞( skein的复数形式 ); （飞行中的雁等）一群; 混乱一团; 一团糟
 skelecton	10	ˊskelitn	n. 骨骼,骨架
 skeletal	6	'skelәtәl	a. 骨骼的, 框架的	[医] 骨胳的
 skeletogenous	10	,skeli'tɔdʒәnәs	a. 成骨骼的,长骨骼的
@@ -9842,7 +9842,7 @@ skeletonize	10	'skelitәnaiz	vt. 使成骸骨, 记下概要, 大量减掉人员	
 skeletonizer	10	'skelitənaizə	n. [昆虫]雕叶虫, 食叶虫
 skeletonizing	10	s'kelɪtənaɪzɪŋ	v. 使成骸骨( skeletonize的现在分词 ); 节略成概要; 非常瘦
 skeletonless	10	'skelitənlis	a. 无骨骼的,无骨架的
-skeletons	10	ˈskelitnz	n. （建筑物等的）骨架( skeleton的复数形式 ); 骨骼; 梗概; 骨瘦如柴的人（或动物）
+skeletons	4	ˈskelitnz	n. （建筑物等的）骨架( skeleton的复数形式 ); 骨骼; 梗概; 骨瘦如柴的人（或动物）
 skeletony	10	'skelitəni	a. 骨骼似的,骨架似的,骨瘦如柴的,梗概的
 skellat	10	'skelit	小铃
 skellum	10	'skelәm	n. <古><英方>流氓, 无赖
@@ -9862,7 +9862,7 @@ skepticism	4	'skeptisizm	n. 怀疑论	[医] 多疑癖
 skepticize	10	'skeptisaiz	vi.<美> = scepticize
 skeptophylaxis	10	,skeptәfi'læksis	微量免疫性
 skerrick	10	'skerik	n. <澳><美口>[常用于否定句]最少量,一点点
-skerries	10	ˈskeriz	n. <苏格兰>孤岩, 碎礁, 低小岛( skerry的名词复数 )
+skerries	9	ˈskeriz	n. <苏格兰>孤岩, 碎礁, 低小岛( skerry的名词复数 )
 skerry	9	'skeri	n. 礁, 石岛
 sket	10	sket	vt. （英）使溅湿
 sketch	4	sketʃ	n. 素描, 草图, 小品	v. 描绘略图, 画素描或速写
@@ -9874,16 +9874,16 @@ sketch out	4		草拟, 概略地叙述
 sketch pad	4		速写本
 sketch-book	10	sketʃˌbʊk	n. 写生簿, 素描簿
 sketchbook	7		n. 写生簿, 素描簿, 短文集, 随笔集
-sketchbooks	10	ˈsketʃˌbʊks	n. 速写集( sketchbook的复数形式 ); 素描册; 速写簿; 写生簿
-sketched	9		v. 草拟（sketch的过去式与过去分词形式）
-sketches	10	sketʃiz	n. 草图( sketch的名词复数 ); 素描; 速写; 梗概
-sketchier	10	ˈsketʃi:ə	a. 概要的, 不完全的, 粗略的( sketchy的比较级 )
+sketchbooks	7	ˈsketʃˌbʊks	n. 速写集( sketchbook的复数形式 ); 素描册; 速写簿; 写生簿
+sketched	4		v. 草拟（sketch的过去式与过去分词形式）	n. 素描, 草图, 小品	v. 描绘略图, 画素描或速写
+sketches	4	sketʃiz	n. 草图( sketch的名词复数 ); 素描; 速写; 梗概
+sketchier	6	ˈsketʃi:ə	a. 概要的, 不完全的, 粗略的( sketchy的比较级 )
 sketchily	9	'sketʃili	adv. 大略地
 sketchiness	10	'sketʃinis	n. 大概；肤浅
-sketching	7	'sketʃiŋ	[机] 草图
+sketching	4	'sketʃiŋ	[机] 草图
 sketchmaster	10	'sketʃ,mɑ:stә	相片转绘仪
 sketchpad	9	'sketʃpæd	[计] 略图, 草图
-sketchpads	10	ˈsketʃˌpædz	n. 画板, 略图, 草图( sketchpad的复数形式 )
+sketchpads	9	ˈsketʃˌpædz	n. 画板, 略图, 草图( sketchpad的复数形式 )
 sketchy	6	'sketʃi	a. 概略的, 草草完成的
 skete	10	ski:t	n. (希腊正教会的)僧侣团体,隐士团体
 skew	6	skju:	a. 斜的, 歪的	n. 歪斜, 偏态家庭关系	vi. 歪斜, 侧转	vt. 使歪斜, 曲解
@@ -9891,14 +9891,14 @@ skew-eyed	10	'skju:aid	a. 斜眼的
 skew-whiff	10	skju: hwɪf	a. 歪斜的
 skewback	10	'skju:bæk	n. 拱脚斜(石)块, 拱座
 skewbald	10	'skju:bɒ:ld	a. 花斑的
-skewed	7	skju:d	v. 歪曲( skew的过去式和过去分词 ); 曲解; 使不公允; 影响…的准确性
+skewed	6	skju:d	v. 歪曲( skew的过去式和过去分词 ); 曲解; 使不公允; 影响…的准确性
 skewer	6	skju:ә	n. 串肉棒, 烤肉叉子, 针状物	vt. 刺穿, 串住, 讽刺
-skewered	9	ˈskju:əd	v. （用串肉扦或类似物）串起, 刺穿( skewer的过去式和过去分词 )
-skewering	10	ˈskju:ərɪŋ	v. （用串肉扦或类似物）串起, 刺穿( skewer的现在分词 )
-skewers	10	ˈskju:əz	n. 串肉扦( skewer的复数形式 ); 烤肉扦; 棒	v. （用串肉扦或类似物）串起, 刺穿( skewer的第三人称单数 )
-skewing	9	'skju:iŋ	[计] 时滞, 偏移, 斜移
+skewered	6	ˈskju:əd	v. （用串肉扦或类似物）串起, 刺穿( skewer的过去式和过去分词 )
+skewering	6	ˈskju:ərɪŋ	v. （用串肉扦或类似物）串起, 刺穿( skewer的现在分词 )
+skewers	6	ˈskju:əz	n. 串肉扦( skewer的复数形式 ); 烤肉扦; 棒	v. （用串肉扦或类似物）串起, 刺穿( skewer的第三人称单数 )
+skewing	6	'skju:iŋ	[计] 时滞, 偏移, 斜移
 skewness	8		[计] 倾斜度	[医] 偏斜
-skews	10	skju:z	v. 歪曲( skew的第三人称单数 ); 曲解; 使不公允; 影响…的准确性
+skews	6	skju:z	v. 歪曲( skew的第三人称单数 ); 曲解; 使不公允; 影响…的准确性
 skewwhiff	10	'skju:hwif	a. 歪斜的
 ski	3	ski:	n. 滑雪橇	vi. 滑雪
 ski boot	3	ski: bu:t	n. 滑雪靴
@@ -9929,26 +9929,26 @@ skibobber	10	'ski:,bɔbә(r)	n. [体]雪犁运动员,连橇运动员
 skibobbing	10	'ski:,bɔbiŋ	n. [体]雪犁运动,连橇运动
 skice	10	skais	vi.<英方>迅速奔跑,匆匆而行,疾行
 skid	5	skid	vt. 刹住, 滚滑	vi. 打滑	n. 刹车, 滑动垫木
-skidded	10	skɪdid	v. （通常指车辆） 侧滑( skid的过去式和过去分词 ); 打滑; 滑行; （住在）贫民区
-skidding	9	'skidiŋ	v. 滑移；地面上拖行；轮滑；侧滑滑行（skid的现在分词）
+skidded	5	skɪdid	v. （通常指车辆） 侧滑( skid的过去式和过去分词 ); 打滑; 滑行; （住在）贫民区
+skidding	5	'skidiŋ	v. 滑移；地面上拖行；轮滑；侧滑滑行（skid的现在分词）
 skiddoo	10	ski'du:	vi. 走开, 跑开
 skiddy	10	'skidi	a. 滑的
 skidoo	10	ski'du:	vi. 出去, 走开
 skidpan	10	ˈskɪdpæn	n. <英>溜滑路, 试车场
 skidproof	10	'skidpru:f	a. 防滑的
-skids	10	skɪdz	n. 滑向一侧( skid的名词复数 ); 滑道; 滚道; 制轮器	v. （通常指车辆） 侧滑( skid的第三人称单数 ); 打滑; 滑行; （住在）贫民区
-skied	10	s'kaɪd	v. 滑雪( ski的过去式和过去分词 )
+skids	5	skɪdz	n. 滑向一侧( skid的名词复数 ); 滑道; 滚道; 制轮器	v. （通常指车辆） 侧滑( skid的第三人称单数 ); 打滑; 滑行; （住在）贫民区
+skied	2	s'kaɪd	v. 滑雪( ski的过去式和过去分词 )	n. 天空, 天色, 天堂	vt. 击向空中, 挂在高处	vi. 高涨
 skier	4	'ski:ә	n. 滑雪的人
-skiers	10	'skiːə	n. 滑雪的人
-skies	10	skaiz	n. 天空（sky的复数）
+skiers	4	'skiːə	n. 滑雪的人
+skies	2	skaiz	n. 天空（sky的复数）	n. 天空, 天色, 天堂	vt. 击向空中, 挂在高处	vi. 高涨
 skiey	10	'skaii	a. 天空的, 天蓝色的, 高耸云霄的
 skiff	7	skif	n. 小艇, 轻舟, 小型帆船
 skiffed	10	skɪf	n. 小划艇, 小帆船；轻舟, 快艇
 skiffing	10	skɪf	n. 小划艇, 小帆船；轻舟, 快艇
 skiffle	9	'skif(ә)l	n. 噪音爵士乐(英国的一种摇滚乐)
 skiffling	10	'skɪf(ə)l	n. 早期爵士乐（自制乐器所奏的）；噪音爵士乐（（五十年代流行于英国的）
-skiffs	10	skɪfs	n. 小艇, 小型帆船( skiff的复数形式 ); 摩托小快艇
-skiing	4	'ski:iŋ	n. 滑雪运动, 滑雪术
+skiffs	7	skɪfs	n. 小艇, 小型帆船( skiff的复数形式 ); 摩托小快艇
+skiing	3	'ski:iŋ	n. 滑雪运动, 滑雪术
 skijoring	10	ski:'dʒɒ:riŋ	n. 马拉滑雪
 skilful	5	'skilful	a. 灵巧的, 熟练的, 制作精巧的
 skilfully	6		adv. 熟练地（等于skillfully）
@@ -9960,34 +9960,34 @@ skill-less	10	'skillis	a. = skilless
 skilled	3	'skild	a. 熟练的	[经] 熟练的, 有技能的
 skilless	10	'skɪllɪs	熟练
 skillet	4	'skilit	n. 煮锅, 长柄浅锅
-skillets	10	ˈskɪlɪts	n. 煎锅( skillet的复数形式 ); 长柄锅
+skillets	4	ˈskɪlɪts	n. 煎锅( skillet的复数形式 ); 长柄锅
 skilley	10	'skili	[美俚]=gravy
 skillful	6	'skilful	a. 熟练的, 巧妙的	[机] 熟练的
 skillfully	6		adv. 巧妙地；精巧地
 skilligalee	10	'skili^әli:	燕麦片做的稀粥
 skilling	10	'skiliŋ	斯吉林(斯堪的纳维亚旧铜币和货币单位)
 skillion	10	'skiliәn	n. <澳>棚屋,披屋
-skills	8		n. 技术；技能；技巧（skill的复数形式）
+skills	1		n. 技术；技能；技巧（skill的复数形式）	n. 技术, 技巧, 技能, 熟练, 熟练工人	[化] 技能
 skilly	10	'skili	n. 麦片粥, 羹汤
 skim	5	skim	vt. 撇取浮沫, 略读, 掠过	vi. 擦过, 浏览	n. 脱脂乳, 擦过, 表层物	a. 撇去浮沫的
 skimble-scamble	10	'skimbl'skæmbl	a. 纷乱的, 不统一的
 skimble-skamble	10	'skimbl,skæmbl	a. 随口说来的, 杂乱而无意义的, 互不关联的
 skimboard	10	'skimbɔ:d	n. 浅水滑水板,浅水冲浪板
 skimeister	10	'ski:maistә	n. 滑雪能手
-skimmed	7	skimd	v. 撇去( skim的过去式和过去分词 ); 掠过; 轻轻擦过; 略读
+skimmed	5	skimd	v. 撇去( skim的过去式和过去分词 ); 掠过; 轻轻擦过; 略读
 skimmer	7	'skimә	n. 撇去浮沫的器具, 浏览者, 蛤, 蜻, 剪嘴鸥	[化] 撇沫板; 撇乳器
 skimmianine	10	ski'maiәni:n	茵芋碱
-skimming	10	'skimiŋ	n. 撇去浮沫, 略读	[化] 贴胶
+skimming	5	'skimiŋ	n. 撇去浮沫, 略读	[化] 贴胶
 skimmiwallichin	10	,skimi'wɔlitʃin	甲氧基甲基甲乙基环羊毛甾烯
 skimobile	10	'ski:mә?bi:l	n. 履带式雪上汽车
 skimp	7	skimp	vt. 少给, 克扣	vi. 吝啬	a. 少的, 不足的
-skimped	10	skɪmpt	v. 少用( skimp的过去式和过去分词 ); 少给; 克扣; 节省
+skimped	7	skɪmpt	v. 少用( skimp的过去式和过去分词 ); 少给; 克扣; 节省
 skimpier	10	ˈskɪmpi:ə	a. （衣服）小而暴露的( skimpy的比较级 ); <贬>（数量或大小）不足的, 不够的
 skimpily	10	s'kɪmpɪlɪ	adv. 吝啬地
 skimpingly	10	'skimpiŋli	adv. 吝啬地, 小气地
-skimps	10	skɪmps	v. 少用( skimp的第三人称单数 ); 少给; 克扣; 节省
+skimps	7	skɪmps	v. 少用( skimp的第三人称单数 ); 少给; 克扣; 节省
 skimpy	7	'skimpi	a. 不足的, 吝啬的
-skims	10	skimz	v. 撇去( skim的第三人称单数 ); 掠过; 轻轻擦过; 略读
+skims	5	skimz	v. 撇去( skim的第三人称单数 ); 掠过; 轻轻擦过; 略读
 skin	2	skin	n. 皮肤, 皮	vt. 剥皮, 在...植皮	vi. 长皮, 愈合, 蜕皮
 skin a razor	5		徒劳无益,白费力气,蜀犬吠日;缘木求鱼
 skin a tourist	3		骗取游客的钱财,宰客
@@ -10017,19 +10017,19 @@ skinflint	9	'skinfliŋt	n. 吝啬鬼
 skinflints	10	ˈskɪnˌflɪnts	n. 吝啬鬼, 一毛不拔的人( skinflint的复数形式 )
 skinful	9	'skinful	n. 满满一皮囊, 足以吃饱喝足的量
 skinhead	6	'skinhed	n. 理光头的男人
-skinheads	10	s'kɪnhedz	n. 理平头的男人( skinhead的复数形式 )
+skinheads	6	s'kɪnhedz	n. 理平头的男人( skinhead的复数形式 )
 skink	9	skiŋk	n. 石龙子
 skinked	10	skɪŋk	n. [脊椎] 石龙子；小蜥蜴
 skinker	10	'skɪŋkə	n. [方言]酒吧侍者
 skinking	10	skɪŋk	n. [脊椎] 石龙子；小蜥蜴
 skinless	7		a. 无皮的, 易受感动的, 敏感的
-skinned	8	'skind	a. 具有...皮肤的, 具有...肤色的, 没有草皮的
+skinned	2	'skind	a. 具有...皮肤的, 具有...肤色的, 没有草皮的
 skinner	5	'skinә	n. 皮商, 剥皮工人, 骗子	[电] 剥波者
 skinniness	10	'skininis	n. 皮质, 消瘦
-skinning	9	'skiniŋ	[化] 结皮现象
+skinning	2	'skiniŋ	[化] 结皮现象
 skinny	4	'skini	a. 似皮的, 极瘦的, 少的, 小气的	[医] 皮的; 消瘦的
 skinpopping	10	'skinpɒpiŋ	n. 皮下注射(麻醉品)
-skins	10	skinz	n. （美）连皮烤土豆；面板；皮囊；皮肤（skin的复数）
+skins	2	skinz	n. （美）连皮烤土豆；面板；皮囊；皮肤（skin的复数）
 skint	8	skint	a. 身无分文的, 穷光蛋的
 skintight	9	'skin'tait	a. 紧身的
 skiograph	10	'skaiә^rɑ:f; -^ræf	n. 照 X 光照片
@@ -10046,46 +10046,46 @@ skipjack	8	'skipdʒæk	n. 跳跃玩偶, 飞鱼类(如鲣鱼), 叩头虫
 skiplane	10	'ski:plein	n. 滑橇起落架飞机,雪上飞机
 skippable	10	'skipәbl	a. 可跳过的,可略过的
 skipper	4	'skipә	n. 船长, 机长, 队长
-skippered	10	ˈskɪpəd	v. 担任船长、球队队长等( skipper的过去式和过去分词 )
-skippering	10	ˈskipəriŋ	n. <俚>抢占空屋	v. 担任船长、球队队长等( skipper的现在分词 )
-skippers	10	ˈskɪpəz	n. 船长( skipper的名词复数 ); 队长; 机长	v. 担任船长、球队队长等( skipper的第三人称单数 )
+skippered	4	ˈskɪpəd	v. 担任船长、球队队长等( skipper的过去式和过去分词 )
+skippering	4	ˈskipəriŋ	n. <俚>抢占空屋	v. 担任船长、球队队长等( skipper的现在分词 )
+skippers	4	ˈskɪpəz	n. 船长( skipper的名词复数 ); 队长; 机长	v. 担任船长、球队队长等( skipper的第三人称单数 )
 skippet	10	'skipit	n. ( 旧时保护文件封印的) 封蜡盒
-skipping	8	'skipiŋ	[计] 跳跃
+skipping	4	'skipiŋ	[计] 跳跃
 skippingly	10	'skipiŋli	adv. 跳跳蹦蹦地, 跳跃地, 东拉西扯地, 省略地
 skippy	10	'skipi	n. [美俚]日本女人（尤其指妓女）
-skips	10	skips	v. 跳( skip的第三人称单数 ); 跳绳; 悄悄溜走; 快速转移
+skips	4	skips	v. 跳( skip的第三人称单数 ); 跳绳; 悄悄溜走; 快速转移
 skipton	7		斯基普顿
 skirl	9	skә:l	n. 尖叫声, 风笛声音	vi. 发出尖锐声	vt. 用风笛演奏
 skirmish	6	'skә:miʃ	n. 前哨战, 小争论, 小冲突	vi. 发生小争论, 侦察
-skirmished	10	ˈskɜ:mɪʃt	v. 小规模战斗, 小冲突( skirmish的过去式和过去分词 )
+skirmished	6	ˈskɜ:mɪʃt	v. 小规模战斗, 小冲突( skirmish的过去式和过去分词 )
 skirmisher	9	'skә:miʃә	n. 进行小争斗者, 散兵
-skirmishes	10	ˈskɜ:mɪʃiz	n. 小规模战斗, 小冲突( skirmish的名词复数 )
-skirmishing	9	ˈskɜ:mɪʃɪŋ	v. 小规模战斗, 小冲突( skirmish的现在分词 )
+skirmishes	6	ˈskɜ:mɪʃiz	n. 小规模战斗, 小冲突( skirmish的名词复数 )
+skirmishing	6	ˈskɜ:mɪʃɪŋ	v. 小规模战斗, 小冲突( skirmish的现在分词 )
 skirr	10	skә:	n. 轰轰声	v. 急忙离开, 逃走
 skirt	3	skә:t	n. 裙子, 下摆, 边缘, 郊区	vt. 位于...边缘, 绕过, 回避	vi. 位于边缘
 skirt around	3		沿着边走,绕道而行
 skirt steak	4		侧腹横肌牛排
 skirt the coast	3		v. 沿海岸行驶
-skirted	9	'skә:tid	a. 有缘的（带裙的）
+skirted	3	'skә:tid	a. 有缘的（带裙的）
 skirter	10	'skə:tə	n. [澳大利亚英语]【纺织业】套毛除边工, 除边毛工
-skirting	7	'skә:tiŋ	n. 裙料, 壁脚板
+skirting	3	'skә:tiŋ	n. 裙料, 壁脚板
 skirting-board	10	s'kɜ:tɪŋb'ɔ:d	n. 壁脚板
-skirtings	10	s'kɜ:tɪŋz	套毛去边
+skirtings	3	s'kɜ:tɪŋz	套毛去边
 skirtlike	10	s'kɜ:tlaɪk	裙状的
 skirtron	10	'skә:trɔn	宽频带速调管
-skis	10	ski:z	n. 滑雪板( ski的名词复数 )	v. 滑雪( ski的第三人称单数 )
+skis	3	ski:z	n. 滑雪板( ski的名词复数 )	v. 滑雪( ski的第三人称单数 )
 skiscooter	10	'ski:,sku:tә(r)	n. <英>= skidoo
 skish	10	skiʃ	n. <美>(使用钓鱼用具远距离垂钓目标的)旱地垂钓游戏
 skit	7	skit	n. 讽刺文, 戏文, 小喜剧
 skitch	10	skitʃ	n. 穿着轮鞋搭着公共汽车或汽车的保险杆滑行，搭便车溜冰
 skite	10	skait	n. 突然的一击, 一拳
 skitron	10	'skaitrɔn	暗迹(示波)管, 阴[黑]影管(一种 Ｘ光管)
-skits	10	skɪts	n. 讽刺文( skit的复数形式 ); 小喜剧; <口>若干; 一群
+skits	7	skɪts	n. 讽刺文( skit的复数形式 ); 小喜剧; <口>若干; 一群
 skitter	7	'skitә	vi. 飞掠而过, 蹦跳	vt. 使掠过水面
-skittered	10	ˈskitəd	v. 掠过水面, 沿水面拉动鱼钩钓鱼, 使掠过水面( skitter的过去式和过去分词 )
+skittered	7	ˈskitəd	v. 掠过水面, 沿水面拉动鱼钩钓鱼, 使掠过水面( skitter的过去式和过去分词 )
 skitteriness	10	'skitәrinis	染色小斑疵点, 花筒嵌浆斑
-skittering	10	ˈskitərɪŋ	v. 掠过水面, 沿水面拉动鱼钩钓鱼, 使掠过水面( skitter的现在分词 )
-skitters	10	ˈskitəz	v. 掠过水面, 沿水面拉动鱼钩钓鱼, 使掠过水面( skitter的第三人称单数 )
+skittering	7	ˈskitərɪŋ	v. 掠过水面, 沿水面拉动鱼钩钓鱼, 使掠过水面( skitter的现在分词 )
+skitters	7	ˈskitəz	v. 掠过水面, 沿水面拉动鱼钩钓鱼, 使掠过水面( skitter的第三人称单数 )
 skittery	10	s'kɪtərɪ	滑溜溜的
 skittish	7	'skitiʃ	a. 易惊的, 轻佻的, 三心二意的, 不可靠的, 羞怯的, 活泼的, 爱蹦跳的, 活跃的
 skittishly	9		adv. skittish的变形
@@ -10093,12 +10093,12 @@ skittishness	9		n. 活泼好动; 难以驾驭
 skittle	8	'skitl	n. 撞柱游戏的木柱
 skiv	10	skiv	[俚]一镑(金币)
 skive	9	skaiv	vt. 削, 剥, 割, 研磨
-skived	10	skaɪvd	v. <英, 非正>旷工( skive的过去式和过去分词 ); 旷课; 逃学
+skived	9	skaɪvd	v. <英, 非正>旷工( skive的过去式和过去分词 ); 旷课; 逃学
 skiver	10	'skaivә	n. 割皮革的人, 一贯逃避工作的人
-skives	10	skaɪvz	v. <英, 非正>旷工( skive的第三人称单数 ); 旷课; 逃学
+skives	9	skaɪvz	v. <英, 非正>旷工( skive的第三人称单数 ); 旷课; 逃学
 skivey	10	'skivi	n. 女佣人, 女仆, 内衣
-skiving	10	'skaiviŋ	车修(电瓷坯), 切片, 刮, 削磨
-skivvies	10	s'kɪvɪz	n. <美><非正>男用内衣（尤指汗衫和衬裤）; 女佣人, 女仆, 内衣( skivvy的复数形式 )
+skiving	9	'skaiviŋ	车修(电瓷坯), 切片, 刮, 削磨
+skivvies	8	s'kɪvɪz	n. <美><非正>男用内衣（尤指汗衫和衬裤）; 女佣人, 女仆, 内衣( skivvy的复数形式 )
 skivvy	8	'skivi	n. 女佣人, 女仆, 男式汗衫
 skiwear	8	'ski:weә(r)	n. [总称]滑雪服装
 skleriasis	10	skliә'raiәsis	硬皮病
@@ -10120,10 +10120,10 @@ skua	8	'skju:ә	n. 贼鸥
 skuld	10	skʌld	n. 诗蔻蒂（北欧神话中命运三女神之一）
 skulduggery	8	skʌl'dʌgәri	n. 欺骗, 欺诈, 作假
 skulk	7	'skʌlk	vi. 偷偷隐躲, 偷懒
-skulked	10	skʌlkt	v. <贬>潜伏, 偷偷摸摸地走动, 鬼鬼祟祟地活动( skulk的过去式和过去分词 )
+skulked	7	skʌlkt	v. <贬>潜伏, 偷偷摸摸地走动, 鬼鬼祟祟地活动( skulk的过去式和过去分词 )
 skulker	10	'skʌlkә	n. 隐躲起来的人, 偷懒的人
-skulking	10	skʌlkɪŋ	v. <贬>潜伏, 偷偷摸摸地走动, 鬼鬼祟祟地活动( skulk的现在分词 )
-skulks	10	skʌlks	v. <贬>潜伏, 偷偷摸摸地走动, 鬼鬼祟祟地活动( skulk的第三人称单数 )
+skulking	7	skʌlkɪŋ	v. <贬>潜伏, 偷偷摸摸地走动, 鬼鬼祟祟地活动( skulk的现在分词 )
+skulks	7	skʌlks	v. <贬>潜伏, 偷偷摸摸地走动, 鬼鬼祟祟地活动( skulk的第三人称单数 )
 skull	4	skʌl	n. 头盖骨, 头脑, 好学生	[医] 头颅
 skull session	4		战术讲解课, 情况交流会
 skullcap	8	'skʌlkæp	n. 无边便帽, 黄芩属植物	[医] 美黄芩
@@ -10132,12 +10132,12 @@ skulled	@skunk
 skullfish	10	'skʌlfiʃ	n. 老鲸(鱼),两岁以上的鲸
 skullguard	10	'skʌl^ɑ:d	n. (建筑工人等戴的)防护帽
 skulling	10	skʌŋkɪŋ	v. <俚>使惨败, 使得零分( skunk的现在分词 ); 烂醉如泥
-skulls	10	skʌlz	n. 颅骨( skull的复数形式 ); 脑袋; 脑子; 脑瓜
+skulls	4	skʌlz	n. 颅骨( skull的复数形式 ); 脑袋; 脑子; 脑瓜
 skunk	6	skʌŋk	n. 臭鼬, 臭鼬皮, 讨厌鬼	vt. 使惨败, 欺骗
 skunkbrush	10	skʌŋkb'rʌʃ	臭灌木
 skunkbush	10	s'kʌŋkbʊʃ	三裂漆木
 skunkery	10	'skʌŋkәri	n. 臭鼬饲养场
-skunks	10	skʌŋks	n. 臭鼬( skunk的名词复数 ); 臭鼬毛皮; <口>卑鄙的人; 可恶的人
+skunks	6	skʌŋks	n. 臭鼬( skunk的名词复数 ); 臭鼬毛皮; <口>卑鄙的人; 可恶的人
 skunkweed	10	ˈskʌŋkwi:d	臭菘（属植物）
 skurfing	10	'sk\\\\:fiŋ	n. 溜冰板(一种装有滑轮的椭圆形滑板)
 sky	2	skai	n. 天空, 天色, 天堂	vt. 击向空中, 挂在高处	vi. 高涨
@@ -10156,10 +10156,10 @@ skybus	10	'skaibʌs	n. 空中巴士; 航空班机
 skycap	9	'skaikæp	n. 机场行李搬运员
 skycoach	10	'skaikәjtʃ	n. (票价较低但不提供多种服务的)空中大客车,普通客机
 skydive	8	'skaidaiv	v. 跳伞运动员在降落伞张开前做空中造型动作
-skydived	10	ˈskaidaivd	v. 跳伞运动员在降落伞张开前做空中造型动作( skydive的过去式和过去分词 )
+skydived	8	ˈskaidaivd	v. 跳伞运动员在降落伞张开前做空中造型动作( skydive的过去式和过去分词 )
 skydiver	8	'skaɪdaɪvə(r)	n. 做空中造型动作的跳伞运动员
-skydives	10	ˈskaidaivz	v. 跳伞运动员在降落伞张开前做空中造型动作( skydive的第三人称单数 )
-skydiving	9		n. 尽量延缓张伞的跳伞运动
+skydives	8	ˈskaidaivz	v. 跳伞运动员在降落伞张开前做空中造型动作( skydive的第三人称单数 )
+skydiving	8		n. 尽量延缓张伞的跳伞运动
 skye	6	skai	n. 匐犬（一种猎狐犬）；斯凯岛（苏格兰西部的岛）
 skyed	10	skai	n. =Skye terrier
 skyer	10	'skaiә	n. 高飞球
@@ -10175,14 +10175,14 @@ skyjacks	10	ˈskaɪˌdʒæks	v. 劫机( skyjack的第三人称单数 )
 skylab	10	'skailæb	n. 天空实验室
 skylark	8	'skailɑ:k	n. 云雀	vi. 嘻闹, 闲荡
 skylarker	10	'skai.lɑ:kә	n. 爱胡闹的人, 疯狂玩乐的人
-skylarks	10	ˈskailɑ:ks	n. 云雀, 发疯般的胡闹( skylark的名词复数 )
+skylarks	8	ˈskailɑ:ks	n. 云雀, 发疯般的胡闹( skylark的名词复数 )
 skyless	10	'skailis	a. 看不见天的, 多云的, 为云所遮蔽的
 skylift	10	s'kaɪlɪft	空运
 skylight	6	'skailait	n. 天窗
 skylighted	10	'skaɪlaɪt	n. 天窗
-skylights	10	ˈskaɪˌlaɪts	n. 天窗( skylight的复数形式 )
+skylights	6	ˈskaɪˌlaɪts	n. 天窗( skylight的复数形式 )	n. 天窗
 skyline	5	'skailain	n. 天涯, 地平线, 空中轮廓线
-skylines	10	ˈskaɪˌlaɪnz	n. （以天空为背景的）轮廓线( skyline的复数形式 )
+skylines	5	ˈskaɪˌlaɪnz	n. （以天空为背景的）轮廓线( skyline的复数形式 )
 skylit	9	'skailit	skylight的过去式和过去分词
 skylounge	10	'skailajndʒ	n. 空运航站客车
 skymark	10	'skaimɑ:k	n. 显示在天空背景前的物体
@@ -10192,13 +10192,13 @@ skyport	10	'skaipɔ:t	n. (建造在大楼顶上的)直升机机场
 skyrocket	6	'skai.rɒkit	vi. 飞涨, 突升	n. 焰火
 skyrocketed	10	ˈskaɪˌrɔkɪtid	v. 突升, 猛涨( skyrocket的过去式和过去分词 )
 skyrocketing	8	s'kaɪrɒkɪtɪŋ	v. 突升, 猛涨( skyrocket的现在分词 )
-skyrockets	10	ˈskaɪˌrɔkɪts	v. 突升, 猛涨( skyrocket的第三人称单数 )
+skyrockets	6	ˈskaɪˌrɔkɪts	v. 突升, 猛涨( skyrocket的第三人称单数 )
 skyros	10	'skairɔs; 'ski:-	n. 斯基罗斯岛（位于爱琴海中部）
 skysail	10	'skaiseil	n. 天帆
 skyscape	9	'skaiskeip	n. 天空景色(画)
 skyscrape	10	'skaiskreip	vi. 建造摩天楼
 skyscraper	5	'skaiskreipә	n. 摩天楼, 三角形天帆
-skyscrapers	10	'skaɪˌskreɪpəz	n. 摩天大楼( skyscraper的复数形式 ); 层楼高耸; 广厦高楼
+skyscrapers	5	'skaɪˌskreɪpəz	n. 摩天大楼( skyscraper的复数形式 ); 层楼高耸; 广厦高楼
 skyscraping	10	'skai,skreipiŋ	a. 极高的, 高耸的
 skyteens	10	'skaiti:nz	衬衫衣料(深色条天蓝底经缎织物)
 skytrooper	10	'skaitrupә	n. 伞兵
@@ -10232,67 +10232,67 @@ slack up	4		减弱, 放松
 slack water	4	slæk ˈwɔ:tə	n. 缓慢流动的水, 静水; 憩流; 平潮
 slack-jawed	10	'slækdʒɔ:d	a. 发呆的, 目瞪口呆的
 slackage	10	'slækidʒ	n. (绳索的)可松弛量
-slacked	10	slækt	v. 偷懒( slack的过去式和过去分词 ); 减速; 放松
+slacked	4	slækt	v. 偷懒( slack的过去式和过去分词 ); 减速; 放松
 slacken	6	'slækәn	vt. 使松弛, 放松, 放慢	vi. 变松弛, 减弱, 松劲
-slackened	9	ˈslækənd	v. （使）松弛( slacken的过去式和过去分词 ); （使某物）放慢; 松懈下来; 变迟缓
-slackening	8	ˈslækənɪŋ	v. （使）松弛( slacken的现在分词 ); （使某物）放慢; 松懈下来; 变迟缓
-slackens	10	ˈslækənz	v. （使）松弛( slacken的第三人称单数 ); （使某物）放慢; 松懈下来; 变迟缓
-slacker	8	'slækә	n. 懒惰虫, 逃避兵役者
-slackers	10	ˈslækəz	n. <非正>逃避工作的人, 偷懒的人( slacker的复数形式 ); 懒鬼
-slacking	10	slækɪŋ	v. 偷懒( slack的现在分词 ); 减速; 放松
+slackened	6	ˈslækənd	v. （使）松弛( slacken的过去式和过去分词 ); （使某物）放慢; 松懈下来; 变迟缓
+slackening	6	ˈslækənɪŋ	v. （使）松弛( slacken的现在分词 ); （使某物）放慢; 松懈下来; 变迟缓
+slackens	6	ˈslækənz	v. （使）松弛( slacken的第三人称单数 ); （使某物）放慢; 松懈下来; 变迟缓
+slacker	4	'slækә	n. 懒惰虫, 逃避兵役者
+slackers	4	ˈslækəz	n. <非正>逃避工作的人, 偷懒的人( slacker的复数形式 ); 懒鬼
+slacking	4	slækɪŋ	v. 偷懒( slack的现在分词 ); 减速; 放松
 slackly	9		adv. 松弛地；懈怠地；不活跃地
 slackness	8	'slæknɪs	n. 懈怠
-slacks	7		n. 宽松的裤子, 便裤
+slacks	4		n. 宽松的裤子, 便裤
 slade	6	sleid	abbr.Society of Lithographic Artists,Designers, Engravers
 slag	7	slæg	n. 熔渣, 矿渣, 无足轻重的人	vt. 使变成熔渣	vi. 变熔渣
-slagged	10	slægd	v. （使）成渣（状）( slag的过去式和过去分词 ); 诋毁; 贬损; 辱骂
-slagging	10	'slæ^iŋ	v. 造渣
+slagged	7	slægd	v. （使）成渣（状）( slag的过去式和过去分词 ); 诋毁; 贬损; 辱骂
+slagging	7	'slæ^iŋ	v. 造渣
 slaggy	10	'slægi	a. 熔渣的
 slagheap	10	'slæghi:p	n. 矿渣堆
-slags	10	slægz	n. 矿渣( slag的名词复数 ); 贱妇; 淫妇; 妓女	v. （使）成渣（状）( slag的第三人称单数 ); 诋毁; 贬损; 辱骂
-slain	7	slein	slay的过去分词
+slags	7	slægz	n. 矿渣( slag的名词复数 ); 贱妇; 淫妇; 妓女	v. （使）成渣（状）( slag的第三人称单数 ); 诋毁; 贬损; 辱骂
+slain	6	slein	slay的过去分词	v. 杀害, 残杀
 slaister	10	'sleistә(r)	n. <苏格兰><英方>混乱,一团糟
 slake	8	sleik	vt. 消除, 使清凉, 熄灭	[医] 消, 灭; 消和(石灰); 松, 缓和
-slaked	10	sleɪkt	v. <文>满足( slake的过去式和过去分词 )
+slaked	8	sleɪkt	v. <文>满足( slake的过去式和过去分词 )
 slakeless	10	'sleiklis	a. 无法消除的, 不能平息的
 slaker	10	'sleikә	石灰消和器
-slakes	10	sleɪks	v. <文>满足( slake的第三人称单数 )
-slaking	10	'sleikiŋ	熟化
+slakes	8	sleɪks	v. <文>满足( slake的第三人称单数 )	vt. 消除, 使清凉, 熄灭	[医] 消, 灭; 消和(石灰); 松, 缓和
+slaking	8	'sleikiŋ	熟化
 slaky	10	'sleiki	a. 多烂泥的,泥泞的
 slalom	6	'slælәm	n. 障碍滑雪
-slaloms	10	ˈsleiləmz	n. 障碍滑雪( slalom的名词复数 )
+slaloms	6	ˈsleiləmz	n. 障碍滑雪( slalom的名词复数 )
 slam	3	slæm	n. 砰然声, 猛然, 猛烈的抨击	vt. 猛然关上, 砰地关上, 猛烈抨击	vi. 砰地关上, 猛攻
 slam off	3		离开, 死去
 slam the door	3		关门, 无礼排斥, 摈弃, 拒绝讨论, 拒绝考虑
 slam-dunk	10	ˈslæmˈdʌŋk	v. （篮球比赛中）扣篮, 塞篮； <美><非正>断然拒绝, 彻底击败
 slambang	10	'slæm'bæŋ	巨响
-slammed	9	slæmd	v. 砰地关上（门或窗）( slam的过去式和过去分词 ); 用力一放; 使劲一推; 猛劲一摔
+slammed	3	slæmd	v. 砰地关上（门或窗）( slam的过去式和过去分词 ); 用力一放; 使劲一推; 猛劲一摔
 slammer	8	'slæmә	[法] 监狱
-slamming	8	'slæmiŋ	n. [船舶]砰击
+slamming	3	'slæmiŋ	n. [船舶]砰击
 slanchwise	10	'slæntʃwaiz	adv. 斜向地
 slander	7	'slændә	n. 中伤, 诽谤	vt. 中伤, 诽谤
-slandered	10	ˈslændərt	v. 造谣中伤( slander的过去式和过去分词 )
+slandered	7	ˈslændərt	v. 造谣中伤( slander的过去式和过去分词 )
 slanderella	10	,slændә'relә	n. 恶言中伤好人的女人
 slanderous	8	'slændәrәs	a. 中伤性的, 中伤的, 挖苦人的	[法] 诽谤的, 造谣中伤的, 诋毁的
 slanderously	10	s'lɑ:ndərəslɪ	adv. 造谣中伤地, 诽谤地
-slanders	10	ˈslændərs	n. 诽谤, 诋毁( slander的名词复数 )	v. 造谣中伤( slander的第三人称单数 )
+slanders	7	ˈslændərs	n. 诽谤, 诋毁( slander的名词复数 )	v. 造谣中伤( slander的第三人称单数 )
 slang	6	slæŋ	n. 俚语	v. 辱骂, 用俚语说
 slanged	10	slæŋ	n. 俚语；行话	a. 俚语的	vi. 用粗话骂	vt. 用俚语说
 slanger	10	ˈslæŋɡə	n. <美><俚>贩毒者
-slanging	8	slæŋ	n. 俚语；行话	a. 俚语的	vi. 用粗话骂	vt. 用俚语说
-slangs	10	slæŋz	n. 俚语( slang的名词复数 ); 黑话
+slanging	6	slæŋ	n. 俚语；行话	a. 俚语的	vi. 用粗话骂	vt. 用俚语说
+slangs	6	slæŋz	n. 俚语( slang的名词复数 ); 黑话
 slangster	10	'slæŋstә(r)	n. 使用俚语者
 slanguage	10	'slæŋgwidʒ	n. 大量使用俚语的文章
 slangy	9	'slæŋi	a. 俚语的, 俗话多的
 slank	10	slæŋk	vbl.slink的过去式
 slant	6	slænt	n. 倾斜, 斜面, 观点, 偏见, 歪曲	a. 倾斜的	v. (使)倾斜
 slant-eye	10	'slɑ:ntal;'slæn-	n. 眼角上斜的人
-slanted	7	ˈslɑ:ntɪd	a. 有偏见的; 倾斜的	v. （使）倾斜, 歪斜( slant的过去式 ); 有倾向性地编写或报道
+slanted	6	ˈslɑ:ntɪd	a. 有偏见的; 倾斜的	v. （使）倾斜, 歪斜( slant的过去式 ); 有倾向性地编写或报道
 slantendicular	10	,slɑ:ntin'dikjjlә(r); ,slæn-	a. 有点倾斜的
 slantindicular	10	,slɑ:ntin'dikjjlә(r);,slæn-	a. <谑> 有点斜的, 偏斜的
-slanting	8	'slɑ:ntiŋ	a. 倾斜的, 歪斜的
+slanting	6	'slɑ:ntiŋ	a. 倾斜的, 歪斜的
 slantingways	10	'slɑ:ntiŋweiz;'slæn-	a. 倾斜的	adv. 倾斜地
-slants	10	slɑ:nts	v. （使）倾斜, 歪斜( slant的第三人称单数 ); 有倾向性地编写或报道
+slants	6	slɑ:nts	v. （使）倾斜, 歪斜( slant的第三人称单数 ); 有倾向性地编写或报道
 slantways	10	'slæntweiz	adv. 倾斜地
 slantwise	9	'slæntwaiz	a. 倾斜的	adv. 倾斜地
 slap	4	slæp	n. 掴, 掌击, 侮辱, 拍击声	v. 拍击, 惩罚	adv. 正面地, 直接地, 突然地
@@ -10308,19 +10308,19 @@ slapdashery	10	'slæp,dæʃәri	n. 草率,随便马虎,邋遢
 slaphappy	10	'slæphæpi	a. 头昏眼花的, 轻率的, 莽撞的, 愚笨的, 傻的, 振奋的, 忘乎所以的, 得意忘形的
 slapjack	10	'slæpdʒæk	n. 一种薄饼, 一种纸牌戏
 slapman	10	'slæpmæn,-mәn	n. 便衣警官
-slapped	10	slæpt	v. 掌击, 拍打( slap的过去式和过去分词 ); 制止; 镇压; （尤指生气地）啪的一声放下
+slapped	4	slæpt	v. 掌击, 拍打( slap的过去式和过去分词 ); 制止; 镇压; （尤指生气地）啪的一声放下
 slapper	10	'slæpə	n. 飞片；粘舌
-slapping	7	'slæpiŋ	a. 出奇快的, 巨大的	[医] 掌拍法
-slaps	10	slæps	n. 拍打声, 类似拍打的声音( slap的名词复数 )	v. 掌击, 拍打( slap的第三人称单数 ); 制止; 镇压; （尤指生气地）啪的一声放下
+slapping	4	'slæpiŋ	a. 出奇快的, 巨大的	[医] 掌拍法
+slaps	4	slæps	n. 拍打声, 类似拍打的声音( slap的名词复数 )	v. 掌击, 拍打( slap的第三人称单数 ); 制止; 镇压; （尤指生气地）啪的一声放下
 slapshot	10	ˊslæpʃɒt	n. [曲棍球] 强打
 slapstick	8	'slæpstik	n. 闹剧, 趣剧
 slash	4	slæʃ	v. 猛砍, 乱砍	n. 猛砍, 乱砍, 删减	[计] 斜线
 slash pine	4	slæʃ pain	沼泽松
 slash pocket	4		(衣服的)斜袋, 插袋
-slashed	8	slæʃt	v. 挥砍( slash的过去式和过去分词 ); 鞭打; 割破; 削减
+slashed	4	slæʃt	v. 挥砍( slash的过去式和过去分词 ); 鞭打; 割破; 削减
 slasher	8	'slæʃә	n. 猛砍者, 乱砍者, 好殴斗者, 恃强欺弱的人, 刀, 泥刀, 剃刀片, 剑, 浆纱机
-slashes	10	slæʃiz	n. （用刀等）砍( slash的名词复数 ); （长而窄的）伤口; 斜杠; 撒尿	v. 挥砍( slash的第三人称单数 ); 鞭打; 割破; 削减
-slashing	8	'slæʃiŋ	a. 猛烈的, 苛刻的, 鲜明的, 猛砍的
+slashes	4	slæʃiz	n. （用刀等）砍( slash的名词复数 ); （长而窄的）伤口; 斜杠; 撒尿	v. 挥砍( slash的第三人称单数 ); 鞭打; 割破; 削减
+slashing	4	'slæʃiŋ	a. 猛烈的, 苛刻的, 鲜明的, 猛砍的
 slat	6	slæt	n. 条板	vi. 劈啪劈啪地碰撞	vt. 用条板制造
 slate	4	sleit	n. 板岩, 页岩, 提名名单, 人选, 记录, 石板	a. 石板色的	vt. 铺石板, 责骂, 痛打
 slate black	4		石板黑, 灰黑色
@@ -10328,34 +10328,34 @@ slate blue	4	sleit blu:	石板蓝
 slate club	4	sleit klʌb	信用互助金
 slate pencil	4		石笔
 slate roof	4	sleit ru:f	板岩顶板
-slated	9	ˈsleɪtɪd	v. 用石板瓦盖( slate的过去式和过去分词 )
+slated	4	ˈsleɪtɪd	v. 用石板瓦盖( slate的过去式和过去分词 )
 slater	5	'sleitә	n. 石板瓦工, 铺石板者
-slates	10	s'leɪts	n. （旧时学生用以写字的）石板( slate的名词复数 ); 板岩; 石板瓦; 石板色	v. 用石板瓦盖( slate的第三人称单数 )
+slates	4	s'leɪts	n. （旧时学生用以写字的）石板( slate的名词复数 ); 板岩; 石板瓦; 石板色	v. 用石板瓦盖( slate的第三人称单数 )
 slath	10	slæθ	篮底中心编织开始处
 slather	7	'slæðә	vt. 厚厚地涂, 大量使用	n. 大量
-slathered	10	ˈsleiðəd	v. 大量地用, 厚厚地涂( slather的过去式和过去分词 )
+slathered	7	ˈsleiðəd	v. 大量地用, 厚厚地涂( slather的过去式和过去分词 )
 slathering	10	ˈsleiðərɪŋ	v. 大量地用, 厚厚地涂( slather的现在分词 )
 slathers	10	ˈsleiðəz	v. 大量地用, 厚厚地涂( slather的第三人称单数 )
-slating	10	'sleitiŋ	n. 石板瓦, 盖石板瓦, 叱责
-slats	10	slæts	n. 板条, 狭板( slat的名词复数 )
-slatted	7	'slætid	a. 装有板条的,用板条做的,覆有板条的
+slating	4	'sleitiŋ	n. 石板瓦, 盖石板瓦, 叱责
+slats	6	slæts	n. 板条, 狭板( slat的名词复数 )
+slatted	6	'slætid	a. 装有板条的,用板条做的,覆有板条的
 slatter	10	'slætә	vt.<英>使溢出,使溅出,溅污
 slattern	9	'slætәn	n. 衣着不整的女人, 荡妇	a. 不整洁的	vt. 浪费掉
 slatternly	10	'slætәnli	a. 不自检点的, 自甘堕落的
-slatterns	10	ˈslætə:nz	n. 懒妇, 妓女( slattern的复数形式 )
+slatterns	9	ˈslætə:nz	n. 懒妇, 妓女( slattern的复数形式 )
 slattery	9		n. (Slattery)人名；(英)斯莱特里
 slatting	10	s'lætɪŋ	v. 用板条做或装备, 打, 猛投( slat的现在分词 )
 slaty	9	'sleiti	a. 石板一样的, 石板色的
 slaughter	5	'slɒ:tә	n. 残杀, 屠杀, 杀戮	vt. 残杀, 屠杀, 亏本出售
-slaughtered	8	ˈslɔ:təd	v. 屠杀, 杀戮, 屠宰( slaughter的过去式和过去分词 )
+slaughtered	5	ˈslɔ:təd	v. 屠杀, 杀戮, 屠宰( slaughter的过去式和过去分词 )
 slaughterer	9		n. 屠夫, 屠杀者, 刽子手	[法] 屠夫, 屠杀者, 刽子手
 slaughterhouse	7	'slɒ:tәhaus	n. 屠杀场
-slaughterhouses	10	ˈslɔ:təhausiz	n. 屠宰场( slaughterhouse的复数形式 )
-slaughtering	9	'slɔ:tərɪŋ	v. 屠杀, 杀戮, 屠宰( slaughter的现在分词 )
+slaughterhouses	7	ˈslɔ:təhausiz	n. 屠宰场( slaughterhouse的复数形式 )
+slaughtering	5	'slɔ:tərɪŋ	v. 屠杀, 杀戮, 屠宰( slaughter的现在分词 )
 slaughterman	10	s'lɔ:təmæn	屠夫, 刽子手
 slaughtermen	10	'slɔːtəmæn	n. 刽子手；屠夫
 slaughterous	10	'slɒ:tәrәs	a. 好杀戮的, 杀生的, 残忍的
-slaughters	10	ˈslɔ:təz	v. 屠杀, 杀戮, 屠宰( slaughter的第三人称单数 )
+slaughters	5	ˈslɔ:təz	v. 屠杀, 杀戮, 屠宰( slaughter的第三人称单数 )
 slav	7	slɑ:v, slæv	a. 斯拉夫人的；斯拉夫语的
 slave	3	sleiv	n. 奴隶, 从动装置, 卑鄙的人	vi. 拼命工作	[计] 从设备
 slave coast	3		【历史】(16～19世纪西非贝宁湾运送黑人到美洲的)奴隶海岸
@@ -10368,30 +10368,30 @@ slave trader	3	sleiv ˈtreɪdə	n. 奴隶贩子
 slave way	3		连续不断地干下去
 slave-drive	10	'sleivdraiv	v. 无情地驱策, 苛酷驱使
 slave-driver	10	sleiv ˈdraivə	n. 驱使奴隶作工的人
-slaved	10	sleivd	v. 奴隶般地工作, 做苦工( slave的过去式和过去分词 )
+slaved	3	sleivd	v. 奴隶般地工作, 做苦工( slave的过去式和过去分词 )
 slaveholder	8	'sleiv.hәuldә	n. 奴隶所有者
 slaveholding	10	'sleiv,hәjldiŋ	a. 占有奴隶的
 slaveocracy	10	s'lævi:əʊkrəsɪ	n. 美国南北战争前南方的奴隶主集团
 slaver	8	'sleivә	n. 奴隶商人, 奴隶贩卖船, 口水	vi. 垂涎, 淌口水, 奉承	vt. 淌口水弄脏
-slavered	10	ˈslævəd	v. 流口水( slaver的过去式和过去分词 ); 垂涎, 极想得到
+slavered	8	ˈslævəd	v. 流口水( slaver的过去式和过去分词 ); 垂涎, 极想得到
 slaverer	10	'sleɪvə	n. 奴隶贩子；奴隶贩运船
-slavering	9	ˈslævərɪŋ	v. 流口水( slaver的现在分词 ); 垂涎, 极想得到
-slavers	10	ˈslævəz	n. 口水( slaver的名词复数 ); 奉承; <史>贩运奴隶的船; 胡言	v. 流口水( slaver的第三人称单数 ); 垂涎, 极想得到
+slavering	8	ˈslævərɪŋ	v. 流口水( slaver的现在分词 ); 垂涎, 极想得到
+slavers	8	ˈslævəz	n. 口水( slaver的名词复数 ); 奉承; <史>贩运奴隶的船; 胡言	v. 流口水( slaver的第三人称单数 ); 垂涎, 极想得到
 slavery	4	'sleivәri	n. 奴隶的身分, 奴隶状态, 奴隶制度	[法] 奴隶制度, 奴役, 苦役
 slaveship	10	sleɪ'veʃɪp	奴隶贸易船
 slavey	10	'sleivi	n. 女佣人
 slavic	7	'slævik, 'slɑ:v-	a. 斯拉夫的, 斯拉夫人的
-slaving	10	'sleiviŋ	强制同步, 从属(作用)
+slaving	3	'sleiviŋ	强制同步, 从属(作用)
 slavish	8	'sleiviʃ	a. 奴隶的, 奴性的, 盲从的
 slavishly	8	'sleɪvɪʃlɪ	adv. 奴隶般地, 盲目地
 slavocracy	10	slei'vɒkrәsi	n. 奴隶主统治
 slavonic	8	slә'vɔnik	a. 斯拉夫的, 斯拉夫人的
-slavs	10	slɑ:vz	n. 斯拉夫人( Slav的名词复数 )
+slavs	7	slɑ:vz	n. 斯拉夫人( Slav的名词复数 )
 slaw	7	slɒ:	n. 酸卷心菜丝
 slay	6	slei	v. 杀害, 残杀
 slayer	7		n. 杀人者, 凶手, 屠宰者	[法] 杀人者, 凶手
 slaying	6	sleɪŋ	n. 杀戮。	v. 杀死, 宰杀, 杀戮( slay的现在分词 )
-slays	10	sleɪz	v. 杀死, 宰杀, 杀戮( slay的第三人称单数 )
+slays	6	sleɪz	v. 杀死, 宰杀, 杀戮( slay的第三人称单数 )
 sleak	10	sli:k	冲淡, 稀释, 溶化
 sleave	10	sli:v	n. 纠缠一团, 细丝, 乱丝	vt. 解开, 理开	vi. 分成细丝
 sleaved	10	sli:vd	v. 解开, 分成细丝( sleave的过去式和过去分词 )
@@ -10399,30 +10399,30 @@ sleaving	10	sli:vɪŋ	v. 解开, 分成细丝( sleave的现在分词 )
 sleaze	8	sli:z	n. 劣等品；卑鄙的人；肮脏；不名誉的状况
 sleazebag	10	'sli:zbæɡ	n. 下贱的人；可鄙之人
 sleazeball	10	'sli:zbɔ:l	n. <俚>卑劣的人
-sleazier	10	ˈsli:zi:ə	a. 肮脏的, 污秽的, 破烂的( sleazy的比较级 )
+sleazier	6	ˈsli:zi:ə	a. 肮脏的, 污秽的, 破烂的( sleazy的比较级 )
 sleazo	10	'sli:zәj	a. & ([复]-zos)n.<美俚>低级庸俗的(东西), 色情的(作品)
 sleazy	6	'sleizi	a. 质地薄的, 没有内容的, 低级庸俗的
 sled	6	sled	n. 雪撬	vt. 用雪撬搬运	vi. 乘雪撬	[计] 单一大型贵重磁盘
 sledded	10	sledid	v. <美>乘雪橇( sled的过去式和过去分词 )
 sledder	10	s'ledər	坐雪撬者, 拉雪撬的动物
-sledding	8	'slediŋ	n. 乘雪撬
+sledding	6	'slediŋ	n. 乘雪撬
 sledge	7	sledʒ	n. 雪橇, 大锤	vt. 用雪橇搬运	vi. 坐雪橇
-sledged	10	sledʒd	v. 乘雪橇( sledge的过去式和过去分词 ); 用雪橇运载
+sledged	7	sledʒd	v. 乘雪橇( sledge的过去式和过去分词 ); 用雪橇运载
 sledgehammer	7	'sledʒ.hæmә	n. 大锤, 极有分量的事物	a. 强力的, 手下不留情的	v. 用大锤打, 沉重打击
-sledgehammers	10	ˈsledʒˌhæməz	n. 大锤( sledgehammer的名词复数 ); 杀鸡用牛刀, 小题大做
+sledgehammers	7	ˈsledʒˌhæməz	n. 大锤( sledgehammer的名词复数 ); 杀鸡用牛刀, 小题大做
 sledgemeter	10	'sledʒ,mi:tә(r)	n. 雪橇里程计
 sledger	10	s'ledʒər	击石工人, 露天采矿工人
-sledges	10	sledʒz	n. 雪橇, 雪车( sledge的复数形式 )	v. 乘雪橇( sledge的第三人称单数 ); 用雪橇运载
-sledging	10	'sledʒɪŋ	v. 乘雪橇( sledge的现在分词 ); 用雪橇运载
-sleds	10	sledz	n. 雪橇( sled的名词复数 )	v. <美>乘雪橇( sled的第三人称单数 )
+sledges	7	sledʒz	n. 雪橇, 雪车( sledge的复数形式 )	v. 乘雪橇( sledge的第三人称单数 ); 用雪橇运载
+sledging	7	'sledʒɪŋ	v. 乘雪橇( sledge的现在分词 ); 用雪橇运载
+sleds	6	sledz	n. 雪橇( sled的名词复数 )	v. <美>乘雪橇( sled的第三人称单数 )
 sleech	10	sli:tʃ	沉积的稀泥
 sleek	5	sli:k	a. 光滑的, 油嘴滑舌的, 线条明快的, 圆滑的, 时髦的	vt. 使光滑, 掩盖	vi. 打扮漂亮, 滑动
-sleeked	10	sli:kt	v. 使…光滑而发亮( sleek的过去式 )
+sleeked	5	sli:kt	v. 使…光滑而发亮( sleek的过去式 )	a. 光滑的, 油嘴滑舌的, 线条明快的, 圆滑的, 时髦的	vt. 使光滑, 掩盖	vi. 打扮漂亮, 滑动
 sleeken	10	s'li:ken	使光滑[有光泽]
 sleekit	10	'sli:kit	光滑的
 sleekly	8	sli:klɪ	adv. 光滑地, 光泽地
 sleekness	9	sli:knəs	n. 油滑; 油光发亮; 时髦阔气; 线条明快
-sleeks	10	sli:ks	v. 使…光滑而发亮( sleek的第三人称单数 )
+sleeks	5	sli:ks	v. 使…光滑而发亮( sleek的第三人称单数 )
 sleeky	10	s'li:kɪ	光滑的
 sleep	2	sli:p	n. 睡眠, 静止, 昏迷, 麻木, 长眠, 冬眠	vi. 睡觉, 睡眠, 静止	vt. 睡
 sleep away	2		以睡眠消除
@@ -10435,7 +10435,7 @@ sleep on it	2		把问题留到第二天解决
 sleep out	2		睡在露天, 不住在工作处
 sleep over	2		不在家过夜
 sleep rough	3		睡得难受(常指露宿)
-sleep talking	4	sli:p ˈtɔ:kɪŋ	梦呓
+sleep talking	2	sli:p ˈtɔ:kɪŋ	梦呓
 sleep through	2		睡过头
 sleep tight	3	sli:p tait	n. 睡得香; 睡个好觉; 睡安稳; 安眠
 sleep together	2		同床, 发生性关系, 性交
@@ -10447,41 +10447,41 @@ sleepcoat	10	'sli:pkәjt	n. (长及膝盖、腰间束带的)男睡衣
 sleeper	5	'sli:pә	n. 睡眠者, 枕木, 卧铺	[法] 睡眠者, 懒人, 死人
 sleeperette	10	,sli:pә'ret	[英]火车或船上的卧室
 sleepful	10	'sli:pf?l	a. 睡眠的, 睡得很安宁的
-sleepier	10	ˈsli:pi:ə	a. 欲睡的( sleepy的比较级 ); 困乏的; 安静的; 冷清的
+sleepier	5	ˈsli:pi:ə	a. 欲睡的( sleepy的比较级 ); 困乏的; 安静的; 冷清的
 sleepily	7	'sli:pili	adv. 想睡地, 困倦地
 sleepiness	8	'sli:pinis	n. 睡意	[医] 瞌睡, 欲睡
-sleeping	4	'sli:piŋ	n. 睡眠	a. 睡着的
-sleeping accommodation	4	ˈsli:pɪŋ əˌkɔməˈdeiʃən	卧铺容纳量
-sleeping bag	4	'sli:piŋ	睡袋
-sleeping beauty	4		睡美人
-sleeping car	4	ˈsli:pɪŋ kɑ:	n. 卧车
-sleeping giant	4	ˈsli:pɪŋ ˈdʒaiənt	n. 沉睡中的巨人（指力量巨大但没有充分展示其威力的人）
-sleeping pill	4		安眠药片	[法] 安眠药丸
-sleeping policeman	4	ˈsli:pɪŋ pəˈli:smən	n. “隐身警察”, 道路上使车辆减速的坎坎
-sleeping porch	4		凉台
-sleeping rent	4		固定租金
-sleeping room	4	ˈsli:pɪŋ ru:m	卧室
+sleeping	2	'sli:piŋ	n. 睡眠	a. 睡着的
+sleeping accommodation	3	ˈsli:pɪŋ əˌkɔməˈdeiʃən	卧铺容纳量
+sleeping bag	2	'sli:piŋ	睡袋
+sleeping beauty	2		睡美人
+sleeping car	2	ˈsli:pɪŋ kɑ:	n. 卧车
+sleeping giant	3	ˈsli:pɪŋ ˈdʒaiənt	n. 沉睡中的巨人（指力量巨大但没有充分展示其威力的人）
+sleeping pill	3		安眠药片	[法] 安眠药丸
+sleeping policeman	3	ˈsli:pɪŋ pəˈli:smən	n. “隐身警察”, 道路上使车辆减速的坎坎
+sleeping porch	3		凉台
+sleeping rent	3		固定租金
+sleeping room	2	ˈsli:pɪŋ ru:m	卧室
 sleeping tablet	4	ˈsli:pɪŋ ˈtæblit	n. 安眠药片
 sleeping-bag	10	ˈsli:pɪŋ bæɡ	n. 睡袋
 sleepless	6	'sli:plis	a. 不睡眠的, 睡不着的, 不休息的
 sleeplessness	8		[医] 失眠
 sleepout	10	sli:'paʊt	不在雇主家住的
 sleepover	7	ˈsli:pəʊvə(r)	n. 就是孩子到别的小朋友家过夜。
-sleeps	10	sli:ps	v. 为…提供床位( sleep的第三人称单数 )
+sleeps	2	sli:ps	v. 为…提供床位( sleep的第三人称单数 )
 sleepwalk	7	'sli:pwɔ:k	vi. 梦游
-sleepwalked	10	ˈsli:pˌwɔ:kt	v. 梦游( sleepwalk的过去式和过去分词 )
+sleepwalked	7	ˈsli:pˌwɔ:kt	v. 梦游( sleepwalk的过去式和过去分词 )
 sleepwalker	8	'sli:pwɒ:kә	n. 梦游病者
-sleepwalking	9	'sli:pwɒ:kiŋ	n. 梦游病
-sleepwalks	10	ˈsli:pˌwɔ:ks	n. 梦游( sleepwalk的名词复数 )	v. 梦游( sleepwalk的第三人称单数 )
+sleepwalking	7	'sli:pwɒ:kiŋ	n. 梦游病
+sleepwalks	7	ˈsli:pˌwɔ:ks	n. 梦游( sleepwalk的名词复数 )	v. 梦游( sleepwalk的第三人称单数 )
 sleepwear	9	'sli:pwєә	n. 睡衣裤
 sleepy	5	'sli:pi	a. 困乏的, 欲睡的
 sleepy-eyed	10	'sli:piaid	a. (因困倦而)眼皮下垂的, 睡眼惺忪的
 sleepyhead	9	'sli:pihed	n. 贪睡者, 懒鬼
 sleepyheads	10	'sliːpɪhed	n. 懒鬼；贪睡者
 sleet	7	sli:t	n. 雨夹雪	vi. 下雨夹雪
-sleeted	10	sli:tid	v. 下雨夹雪, 下冻雨( sleet的过去式和过去分词 )
-sleeting	10	sli:tɪŋ	v. 下雨夹雪, 下冻雨( sleet的现在分词 )
-sleets	10	sli:ts	v. 下雨夹雪, 下冻雨( sleet的第三人称单数 )
+sleeted	7	sli:tid	v. 下雨夹雪, 下冻雨( sleet的过去式和过去分词 )
+sleeting	7	sli:tɪŋ	v. 下雨夹雪, 下冻雨( sleet的现在分词 )
+sleets	7	sli:ts	v. 下雨夹雪, 下冻雨( sleet的第三人称单数 )
 sleety	10	'sli:ti	a. 下雨夹雪的
 sleeve	4	sli:v	n. 袖子, 套管	vt. 缝上袖子
 sleeve link	4		袖口钮
@@ -10490,15 +10490,15 @@ sleeve target	4		筒形拖靶
 sleeve-fish	10	'sli:vfiʃ	n. 鱿鱼
 sleeve-note	10	'sli:vnəut	n. [主英国英语]唱片(或唱片集)套子上的文字说明
 sleeveboard	10	ˊsliːvbɒːd	n. [熨袖子用的] 熨袖架
-sleeved	9		a. 装有袖子的
+sleeved	4		a. 装有袖子的
 sleeveen	10	'sli:vi:n, sli:'vi: n	n. <爱尔兰> 不能信任的人, 狡诈的人
 sleeveless	7	'sli:vlis	a. 无袖的
 sleevelet	10	'sli:vlit	n. 袖套
-sleeving	10	'sli:viŋ	套管
+sleeving	4	'sli:viŋ	套管
 sleigh	7	slei	n. 雪撬	vt. 用雪撬搬运	vi. 乘雪撬
-sleighed	10	sleɪd	v. 乘雪橇( sleigh的过去式和过去分词 )
-sleighing	10	'sleiiŋ	n. 乘橇, 橇运
-sleighs	10	sleɪz	n. 雪橇( sleigh的名词复数 )	v. 乘雪橇( sleigh的第三人称单数 )
+sleighed	7	sleɪd	v. 乘雪橇( sleigh的过去式和过去分词 )
+sleighing	7	'sleiiŋ	n. 乘橇, 橇运
+sleighs	7	sleɪz	n. 雪橇( sleigh的名词复数 )	v. 乘雪橇( sleigh的第三人称单数 )
 sleight	7	slait	n. 技巧, 诡计, 熟练
 slendang	10	'slendæŋ	(=slendong)棉披巾, 棉围巾
 slender	4	'slendә	a. 苗条的, 纤弱的, 微少的, 微薄的	[机] 细的, 纤细的
@@ -10508,16 +10508,16 @@ slenderly	10	'slendəlɪ	adv. 细长地, 苗条地
 slenderness	9	'slɛndɚnɪs	细长度
 slent	10	s'lent	abbr. slentando (Italian=slackening of time tempo) （意大利语）放慢节奏
 slentando	10	slen'tɑ:ndәj	<意>adj.[音]渐慢的
-slept	10	slept	sleep的过去式和过去分词
+slept	2	slept	sleep的过去式和过去分词	n. 睡眠, 静止, 昏迷, 麻木, 长眠, 冬眠	vi. 睡觉, 睡眠, 静止	vt. 睡
 sleugh	10	slu:	n. 泥沼,沼泽
 sleuth	7	slu:θ	n. 警犬, 侦探	vi. 做侦探
 sleuthhound	10	haʊnd	n. （一种尤指对血迹嗅觉敏锐的）警犬
 sleuthing	8	ˈslu:θɪŋ	n. （非警方人员所做的）调查, 侦察
-sleuths	10	slu:θs	n. 足迹, 警犬, 侦探( sleuth的名词复数 )
+sleuths	7	slu:θs	n. 足迹, 警犬, 侦探( sleuth的名词复数 )
 slew	6	slu:	n. 沼地, 回转, 旋转, 扭转, 大量	vt. 使旋转, 使猛拐, 使侧滑	vi. 回转, 扭转, 侧滑, 猛拐	slay的过去式
 slewability	10	slu:ә'biliti	回转机动性, 旋转机动性
-slewed	10	s'lu:d	a. <旧><俚>喝醉的	v. 杀死, 宰杀, 杀戮( slay的过去式 )( slew的过去式和过去分词 )
-slews	10	slu:z	n. 许多, 大量( slew的复数形式 )	v. 螫伤, 刺伤( sting的过去式和过去分词 )
+slewed	6	s'lu:d	a. <旧><俚>喝醉的	v. 杀死, 宰杀, 杀戮( slay的过去式 )( slew的过去式和过去分词 )
+slews	6	slu:z	n. 许多, 大量( slew的复数形式 )	v. 螫伤, 刺伤( sting的过去式和过去分词 )
 slice	3	slais	n. 薄的切片, 一部分, 菜刀	vt. 切成薄片, 切下	vi. 切	[计] 片
 slice from	3		切开, 割掉
 slice into	3	slais ˈɪntuː	切开, 切成
@@ -10527,33 +10527,33 @@ slice through	3	slais θru:	切断, 截断
 slice up	3	slais ʌp	切片
 slice-of-life	10	'slaisәv'laif	a. 如实反映现实生活一个侧面的
 sliceable	10	'slaisәbl	a. 可切成(薄)片的,可分割的
-sliced	5	slaist	刨切的
-sliced bread	5		n. 极好的东西（赞赏）; （出售时已切好的）切片面包
+sliced	3	slaist	刨切的
+sliced bread	3		n. 极好的东西（赞赏）; （出售时已切好的）切片面包
 slicer	8	'slaisә	n. 切片机	[电] 截剪器
-slices	10	slaisiz	n. 部分( slice的名词复数 ); 锅铲; 削球
-slicing	8	'slaisiŋ	[计] 切片, 切断, 限制, 分片
+slices	3	slaisiz	n. 部分( slice的名词复数 ); 锅铲; 削球
+slicing	3	'slaisiŋ	[计] 切片, 切断, 限制, 分片
 slick	5	slik	a. 光滑的, 熟练的, 聪明的, 华而不实的, 老套的, 陈腐的	adv. 灵活地, 聪明地	vt. 使光滑, 使漂亮	vi. 打扮整洁
 slick down	5		使平, 捋平; 使平静
 slick up	5		使漂亮, 打扮漂亮
 slick-ear	10	'slikiə	n. 未打耳记的牲畜
-slicked	9	slikt	v. 顺利而有效的( slick的过去式和过去分词 ); 不费力的; 圆滑的; 光滑的
+slicked	5	slikt	v. 顺利而有效的( slick的过去式和过去分词 ); 不费力的; 圆滑的; 光滑的
 slicked-up	10	'slikt'ʌp	adj. 极好的；漂亮的; 打扫干净的，收拾整洁的
 slicken	10	'slikәn	a. <英方>光滑的,擦亮的
 slickens	10	'slikәnz	石泥, 水力矿的浮泥
 slickenside	10	'slikәn,said	n. 岩石光滑面
 slickensides	10	'slɪk(ə)nsaɪd	n. （与邻石摩擦而成之）岩石光滑面；镜岩
-slicker	7	'slikә	n. 防水衣, 雨衣, 骗子	[机] 抹镘
+slicker	5	'slikә	n. 防水衣, 雨衣, 骗子	[机] 抹镘
 slickered	10	'slɪkə	n. 雨衣；骗子；[机][皮革] 刮刀
-slicking	10	'slikiŋ	修型, 修[磨]光, 狭矿脉, (皮革)鞣光
+slicking	5	'slikiŋ	修型, 修[磨]光, 狭矿脉, (皮革)鞣光
 slickly	8	'slikli	adv. 平滑地；灵巧地；熟练地
 slickness	8	'sliknis	n. 光滑, 巧妙, 花言巧语
 slickolite	10	'slikә,lait	[地质]擦痕岩面
 slickrock	10	'slikrɔk	n. 平滑的岩石
-slicks	10	sliks	n. 顺利而有效的( slick的名词复数 ); 不费力的; 圆滑的; 光滑的	v. 顺利而有效的( slick的第三人称单数 ); 不费力的; 圆滑的; 光滑的
+slicks	5	sliks	n. 顺利而有效的( slick的名词复数 ); 不费力的; 圆滑的; 光滑的	v. 顺利而有效的( slick的第三人称单数 ); 不费力的; 圆滑的; 光滑的
 slickster	10	'slikstә(r)	n. <美俚>滑头,骗子
-slid	10	slid	slide的过去式和过去分词
+slid	3	slid	slide的过去式和过去分词	n. 滑, 滑道, 山崩, 雪崩, 幻灯片	vt. 使滑动, 偷偷放入	vi. 滑动, 滑落, 不知不觉陷入, 偷偷地走
 slidac	10	'slidæk	滑线电阻调压器
-slidden	10	'slidn	slide的过去分词
+slidden	3	'slidn	slide的过去分词	n. 滑, 滑道, 山崩, 雪崩, 幻灯片	vt. 使滑动, 偷偷放入	vi. 滑动, 滑落, 不知不觉陷入, 偷偷地走
 slidder	10	slɪd	slide的过去式和过去分词	vi. slide的变形
 slidding	10	slɪd	v. 滑；滑落；不知不觉地陷入（slide的过去分词）
 slide	3	slaid	n. 滑, 滑道, 山崩, 雪崩, 幻灯片	vt. 使滑动, 偷偷放入	vi. 滑动, 滑落, 不知不觉陷入, 偷偷地走
@@ -10566,16 +10566,16 @@ slide presentation	3		放映幻灯片
 slider	6	'slaidә	[电] 滑动器
 slideshow	9	slaid'ʃəu	n. 幻灯片, 幻灯片放映, 播放幻灯片方式
 slideway	10	'slaidwei	n. 滑道, 滑斜面
-sliding	5	'slaidiŋ	a. 滑行的, 变化的	[机] 滑动
+sliding	3	'slaidiŋ	a. 滑行的, 变化的	[机] 滑动
 slight	3	slait	n. 轻蔑, 怠慢	a. 轻微的, 纤细的, 脆弱的, 苗条的	vt. 轻视, 忽略, 怠慢
 slight over	3		轻视,玩忽,敷衍…
-slighted	9	slaitid	v. 轻蔑, 忽视, 怠慢( slight的过去式和过去分词 )
-slighter	10	slaitə	a. 微小的( slight的比较级 ); 细小的; 不结实的; 无须重视的
-slighting	10	'slaitiŋ	a. 轻视的, 轻蔑的, 忽视的
+slighted	3	slaitid	v. 轻蔑, 忽视, 怠慢( slight的过去式和过去分词 )
+slighter	3	slaitə	a. 微小的( slight的比较级 ); 细小的; 不结实的; 无须重视的
+slighting	3	'slaitiŋ	a. 轻视的, 轻蔑的, 忽视的
 slightingly	10	s'laɪtɪŋlɪ	adv. 轻视地, 疏忽地
 slightly	2	'slaitli	adv. 些微地, 苗条地
 slightness	10	'slaitnis	n. 些微, 少许, 细长
-slights	10	slaits	n. 轻蔑, 忽视, 冷落( slight的名词复数 )	v. 轻蔑, 忽视, 怠慢( slight的第三人称单数 )
+slights	3	slaits	n. 轻蔑, 忽视, 冷落( slight的名词复数 )	v. 轻蔑, 忽视, 怠慢( slight的第三人称单数 )
 sligo	8		n. (Sligo)人名；(英)斯莱戈
 slik	10	s'lɪk	潮泥滩
 slily	10	'slaili	adv. 狡猾的, 顽皮地
@@ -10585,18 +10585,18 @@ slim-jim	10	'slimdʒim	n. 瘦子	a. 细长的
 slime	6	slaim	n. 烂泥, 粘液	vt. 涂上泥	vi. 变粘滑
 slimebag	10	'slaimbæɡ	n. [俚语]恶棍, 歹徒
 slimeball	9	ˈslaɪmbɔ:l	粘球
-slimed	10	slaɪmd	v. 黏质物( slime的过去式和过去分词 ); 黏液; 黏泥; 软泥
+slimed	6	slaɪmd	v. 黏质物( slime的过去式和过去分词 ); 黏液; 黏泥; 软泥
 slimer	10	'slaimә	细粒摇床
-slimes	10	slaɪmz	v. 黏质物( slime的第三人称单数 ); 黏液; 黏泥; 软泥
+slimes	6	slaɪmz	v. 黏质物( slime的第三人称单数 ); 黏液; 黏泥; 软泥
 slimicide	10	'slaimi,said	n. 杀黏菌剂
-slimier	10	ˈslaɪmi:ə	a. 似黏液的( slimy的比较级 ); 黏滑的; <贬>谄媚的; 虚伪的
+slimier	6	ˈslaɪmi:ə	a. 似黏液的( slimy的比较级 ); 黏滑的; <贬>谄媚的; 虚伪的
 sliminess	10	'slaiminis	n. 滑溜, 粘性
-sliming	10	'slaimiŋ	泥浆化, 细粒化
+sliming	6	'slaimiŋ	泥浆化, 细粒化
 slimline	8	ˈslɪmlaɪn	细线电缆
-slimmed	10	slimd	v. 减肥( slim的过去式和过去分词 ); 使体重减轻, 使变瘦, 使苗条
-slimmer	7	'slimә(r)	n. <英>(通过节食、运动等)减轻体重者,减肥者
-slimmers	10	'slimə	n. 减肥者；减轻体重者
-slimming	7	'slimiŋ	n. 减轻体重, 减肥	a. 减轻体重的
+slimmed	4	slimd	v. 减肥( slim的过去式和过去分词 ); 使体重减轻, 使变瘦, 使苗条
+slimmer	4	'slimә(r)	n. <英>(通过节食、运动等)减轻体重者,减肥者
+slimmers	4	'slimə	n. 减肥者；减轻体重者
+slimming	4	'slimiŋ	n. 减轻体重, 减肥	a. 减轻体重的
 slimmish	10	'slimiʃ	a. 有点细长的, 有些苗条的, 相当微小的, 不很充分的, 相当稀少的
 slimnastics	10	,slim'næstiks	[复]n.[用作单]减重体操,减肥操
 slimness	9	'slimnis	n. 细长；微薄
@@ -10608,13 +10608,13 @@ sling-back	10	s'lɪŋb'æk	n. （后帮为带状的）露跟女鞋
 slingback	9	'sliŋbæk	n. (鞋后帮呈带状的)露跟女鞋
 slinger	10	'sliŋә	n. 投石者, 吊运工	[机] 摔砂造模机
 slingman	10	'sliŋmәn	n. (古时的)使用投石环索者,投石手
-slings	10	sliŋz	v. 抛( sling的第三人称单数 ); 吊挂; 遣送; 押往
+slings	5	sliŋz	v. 抛( sling的第三人称单数 ); 吊挂; 遣送; 押往
 slingshot	7	'sliŋʃɒt	n. 弹弓
 slink	7	sliŋk	vi. 鬼鬼祟祟地走, (动物)早产	vt. 早产	n. 鬼鬼祟祟的人, 早产的动物	a. 早产的
-slinkier	10	ˈsliŋkiə	a. 偷偷摸摸的, 体态富于曲线的( slinky的比较级 )
-slinking	10	slɪŋkɪŋ	v. 偷偷溜走( slink的现在分词 ); 早产
+slinkier	7	ˈsliŋkiə	a. 偷偷摸摸的, 体态富于曲线的( slinky的比较级 )
+slinking	7	slɪŋkɪŋ	v. 偷偷溜走( slink的现在分词 ); 早产
 slinkingly	10	'sliŋkiŋli	adv. 偷偷地, 偷偷摸摸地
-slinks	10	slɪŋks	v. 偷偷溜走( slink的第三人称单数 ); 早产
+slinks	7	slɪŋks	v. 偷偷溜走( slink的第三人称单数 ); 早产
 slinkskin	10	'sliŋkskin	n. 早产仔畜皮革,胎牛革
 slinky	7	'slinki	a. 鬼鬼祟祟的, 苗条的
 slip	2	slip	n. 滑, 滑行, 事故, 溜, 差错, 滑台, 下降, 插条, 后裔, 板条, 瘦长的年轻人	vi. 滑动, 滑倒, 失足, 溜走, 滑落, 犯错, 变坏	vt. 使滑动, 滑过, 摆脱, 闪开, 塞入, 从...取接枝	a. 滑动的, 滑移的, 活络的, 有活结的
@@ -10645,7 +10645,7 @@ slipcase	10	'slipkeis	n. 书套
 slipcased	10	'slɪpkeɪs	n. 唱片套；书套
 slipcover	8	'slip.kʌvә	n. 封套, 套子, 沙发套
 slipcovered	9	'slɪp,kʌvə(r)	n. 沙发套；套子；覆盖物	vt. 给…加封套
-slipcovers	10	ˈslipˌkʌvəz	n. 覆盖物, 沙发套, 套子( slipcover的复数形式 )
+slipcovers	8	ˈslipˌkʌvəz	n. 覆盖物, 沙发套, 套子( slipcover的复数形式 )
 slipform	10	'slipfɔ:m	vt.用滑动模板铺筑
 sliphorn	10	'sliphɔ:n	n. <口>长号(一种乐器)
 slipknot	9	'slipnɒt	n. 活结
@@ -10653,13 +10653,13 @@ slipknots	10	'slɪpnɒt	n. 活结, 滑结
 slipover	10	'slip.әuvә	n. 套衫	a. 套领的
 slipovers	10	'slɪpəʊvə	a. 套领的, 从头上套穿的	n. 套衫, 套头的衣服
 slippage	7	'slipidʒ	n. 滑移, 滑动, 滑程	[经] 延误
-slipped	8		a. 打滑的
+slipped	2		a. 打滑的
 slipper	5	'slipә	n. 拖鞋, 制轮器	vt. 用拖鞋打
-slippered	9		a. 穿着拖鞋的
+slippered	5		a. 穿着拖鞋的
 slipperiness	9		n. 滑溜
 slippery	5	'slipәri	a. 滑的, 光滑的, 靠不住的, 圆滑的, 不稳固的	[法] 狡猾的, 不可靠的, 不安定的
 slippery slope	5	ˈslipəri sləup	n. 灾难性的急剧下滑
-slipping	8	'slipiŋ	[经] 不严重的价格下跌
+slipping	2	'slipiŋ	[经] 不严重的价格下跌
 slippy	9	'slipi	a. 快的
 sliprail	10	'slipreil	n. <澳>(篱笆上可移开的)活动栅栏
 slipsheet	10	'slipʃi:t	n. 插页(指衬护刚印好的书页以防粘脏的薄衬纸)
@@ -10673,23 +10673,23 @@ slipt	10	slipt	vbl.slip的过去式
 slipup	10	'slipæp	n. 错误, 疏忽, 不幸
 slipware	10	'slipweә(r)	n. [总称]施釉陶器
 slipway	8	'slipwei	n. 滑台, 船台
-slipways	10	ˈslipweiz	n. 滑台, 船台, 下水滑道( slipway的复数形式 )
+slipways	8	ˈslipweiz	n. 滑台, 船台, 下水滑道( slipway的复数形式 )
 slit	5	slit	n. 裂缝, 投币口, 狭长裂口	vt. 切开, 扯裂, 使有狭缝	vi. 纵切, 纵裂
 slit-eyed	10	'slitaid	a. 眼睛细长的
 slither	6	'sliðә	vi. 不稳地滑动	vt. 使滑动
-slithered	10	ˈslɪðəd	v. （因地面陡峭或湿滑等）跌跌撞撞地溜行( slither的过去式和过去分词 ); 滑行; 蛇行; 爬行
-slithering	8	ˈslɪðərɪŋ	v. （因地面陡峭或湿滑等）跌跌撞撞地溜行( slither的现在分词 ); 滑行; 蛇行; 爬行
-slithers	10	ˈslɪðəz	v. （因地面陡峭或湿滑等）跌跌撞撞地溜行( slither的第三人称单数 ); 滑行; 蛇行; 爬行
+slithered	6	ˈslɪðəd	v. （因地面陡峭或湿滑等）跌跌撞撞地溜行( slither的过去式和过去分词 ); 滑行; 蛇行; 爬行
+slithering	6	ˈslɪðərɪŋ	v. （因地面陡峭或湿滑等）跌跌撞撞地溜行( slither的现在分词 ); 滑行; 蛇行; 爬行
+slithers	6	ˈslɪðəz	v. （因地面陡峭或湿滑等）跌跌撞撞地溜行( slither的第三人称单数 ); 滑行; 蛇行; 爬行
 slithery	9	'sliðri	a. 滑的, 滑溜的
-slits	10	slits	n. 狭长的口子, 裂缝( slit的名词复数 )	v. 切开, 撕开( slit的第三人称单数 ); 在…上开狭长口子
-slitted	9	slɪt	vt. 撕裂；使有狭缝	n. 裂缝；投币口	vi. 纵裂
+slits	5	slits	n. 狭长的口子, 裂缝( slit的名词复数 )	v. 切开, 撕开( slit的第三人称单数 ); 在…上开狭长口子
+slitted	5	slɪt	vt. 撕裂；使有狭缝	n. 裂缝；投币口	vi. 纵裂
 slitter	10	'slitә	n. 开切口的人, 切开的器具, 切刀	[医] 纵断器
-slitting	10	'slitiŋ	纵裂(缝)
+slitting	5	'slitiŋ	纵裂(缝)
 slitty	10	s'lɪtɪ	有裂缝的
 sliver	6	'slivә	n. 裂片, 薄片, 梳毛	vt. 切成长片	vi. 剖开, 分裂
-slivered	8		vt.& vi. 使成薄片（sliver的过去式与过去分词形式）
-slivering	10	'slivәriŋ	辊痕(板材 、 带材表面热轧缺陷)
-slivers	10	ˈslɪvəz	n. （切割或断裂下来的）薄长条, 碎片( sliver的名词复数 )
+slivered	6		vt.& vi. 使成薄片（sliver的过去式与过去分词形式）
+slivering	6	'slivәriŋ	辊痕(板材 、 带材表面热轧缺陷)
+slivers	6	ˈslɪvəz	n. （切割或断裂下来的）薄长条, 碎片( sliver的名词复数 )
 slivery	10	s'lɪvərɪ	a. 如银的
 slivovitz	10	'slivә,vits	n. 梅子白兰地(东欧人饮的一种烈性酒)
 slo-mo	10	ˈsləʊ məʊ	n. 慢动作
@@ -10699,33 +10699,33 @@ sloane	7		n. 英国上流社会中衣着时髦的传统女子
 sloat	10	slәut	n. 舞台布景升降机
 slob	7	slɒb	n. 泥, 软泥, 粗俗平庸的人
 slobber	8	'slɒbә	vi. 垂涎, 流口水, 情不自禁地说	vt. 流口水弄湿, 口齿不清地说, 处事马虎	n. 口水, 涎, 过分动情的话, 语无伦次的话
-slobbered	10	ˈslɔbəd	v. 流口水( slobber的过去式和过去分词 ); 垂涎; （说话时）过分伤感; 极端感情用事
-slobbering	9		[医] 垂涎
-slobbers	10	ˈslɔbəz	v. 流口水( slobber的第三人称单数 ); 垂涎; （说话时）过分伤感; 极端感情用事
+slobbered	8	ˈslɔbəd	v. 流口水( slobber的过去式和过去分词 ); 垂涎; （说话时）过分伤感; 极端感情用事
+slobbering	8		[医] 垂涎
+slobbers	8	ˈslɔbəz	v. 流口水( slobber的第三人称单数 ); 垂涎; （说话时）过分伤感; 极端感情用事
 slobbery	9	'slɔbәri	a. 淌口水的, 潮湿的, 肮脏的, 泥泞的, 过分伤感的, 感情迸发的, 懒散的
 slobodan	8		n. (Slobodan)人名；(塞、瑞典、马其)斯洛博丹
-slobs	10	slɔbz	n. <口>懒汉, 粗俗汉, 笨蛋( slob的复数形式 )
+slobs	7	slɔbz	n. <口>懒汉, 粗俗汉, 笨蛋( slob的复数形式 )
 slocker	10	'slɔkә	落水洞
 slocombe	8		索坎比（人名）
 sloe	9	slәu	n. 黑刺李	[医] 黑刺李
 sloe-eyed	10	'slәjaid	a. 又黑又大眼睛的
 sloe-gin	10	sləu dʒɪn	n. 黑刺李杜松子酒
-sloes	10	sləuz	n. 黑刺李, 野李( sloe的复数形式 )
+sloes	9	sləuz	n. 黑刺李, 野李( sloe的复数形式 )	n. 黑刺李	[医] 黑刺李
 slog	7	slɒg	n. 猛击, 苦干, 跋涉	v. 猛击, 苦干
 slogan	4	'slәugәn	n. 呐喊声, 标语, 口号
 sloganeer	9	.slәugә'niә	vi. 使用标语口号	n. 标语口号作者
 sloganeering	9	ˌsləʊgəˈnɪərɪŋ	v. 大量使用标语口号( sloganeer的现在分词 )
 sloganise	10	'slauɡəuaiz	vt. [英国英语] =sloganize
-slogans	10	s'ləʊɡənz	n. 标语, 口号, 广告语( slogan的复数形式 )
-slogged	10	slɔgd	v. 猛击( slog的过去式和过去分词 ); 努力苦干; 辛勤地工作; （人、组织、竞争者等） 决出胜负
+slogans	4	s'ləʊɡənz	n. 标语, 口号, 广告语( slogan的复数形式 )
+slogged	7	slɔgd	v. 猛击( slog的过去式和过去分词 ); 努力苦干; 辛勤地工作; （人、组织、竞争者等） 决出胜负
 slogger	10	'slɔ^ә(r)	n. 猛击者, 顽强地工作的人, 顽强地行进的人
-slogging	10	'slɔ^iŋ	n. 苦工
-slogs	10	slɔgz	v. 猛击( slog的第三人称单数 ); 努力苦干; 辛勤地工作; （人、组织、竞争者等） 决出胜负
+slogging	7	'slɔ^iŋ	n. 苦工
+slogs	7	slɔgz	v. 猛击( slog的第三人称单数 ); 努力苦干; 辛勤地工作; （人、组织、竞争者等） 决出胜负
 sloid	10	slɔid	n. 工艺教育[训练]
 sloke	10	slәuk	[方]悄悄离去, 溜走	n. [植]紫菜
 sloom	10	slu:m	煤层下的软泥[软页岩]
 sloop	7	slu:p	n. 单桅帆船
-sloops	10	slu:ps	n. 单桅纵帆船( sloop的复数形式 )
+sloops	7	slu:ps	n. 单桅纵帆船( sloop的复数形式 )	n. 单桅帆船
 sloot	10	slu:t	n. <南非>(大雨冲成的)深沟
 slop	7	slɒp	n. 外衣, 工作服, 泥浆, 污水, 过分热情, 口若悬河	vi. 溅出, 踏着泥泞前进	vt. 使溢出, 使溅出, 弄脏
 slope	3	slәup	n. 倾斜, 斜坡, 斜率, 扛枪姿势	vt. 使倾斜, 弄斜, 扛	vi. 倾斜, 走, 逃走
@@ -10733,56 +10733,56 @@ slope about	3		闲荡,徘徊
 slope down	3		向下倾斜
 slope off	3		逃走
 slope up	3		向上倾斜
-sloped	8		a. 倾斜的
+sloped	3		a. 倾斜的
 slopehead	10	'slәjphed	n. <美俚><贬>东方人,亚洲人,越南人
 sloper	10	'slәupә	n. 斜面点；铲坡机；异径接头；服装尺寸样板
-slopes	10	sləups	n. 斜坡( slope的名词复数 ); 斜面; 倾斜; 山坡	v. 有斜度( slope的第三人称单数 ); 悄悄地走; 潜行
+slopes	3	sləups	n. 斜坡( slope的名词复数 ); 斜面; 倾斜; 山坡	v. 有斜度( slope的第三人称单数 ); 悄悄地走; 潜行
 slopewise	10	s'ləʊpwaɪz	倾斜着
-sloping	6	'slәjpiŋ	a. 成斜坡的, 倾斜的
-slopped	10	slɔpt	脏的
+sloping	3	'slәjpiŋ	a. 成斜坡的, 倾斜的
+slopped	7	slɔpt	脏的
 slopper	10	slɒp	vt. 泼出，溅出；溢出：；溅污，弄脏，在…上溅泼：	vi. 溅出，泼出，溢出(over):；泼洒;撒出(about):	n. 溅出，泼出，溢出；溢出物；流体食物
-sloppier	10	ˈslɔpi:ə	a. 过于伤感的( sloppy的比较级 ); 宽松的; 太稀的; 衣着不整的
+sloppier	5	ˈslɔpi:ə	a. 过于伤感的( sloppy的比较级 ); 宽松的; 太稀的; 衣着不整的
 sloppily	8	'slɒpɪlɪ	adv. 马虎地, 草率地
 sloppiness	8		n. 凌乱；马虎
-slopping	10	s'lɒpɪŋ	v. 溢出, 泼出( slop的现在分词 ); 在泥浆（或雪泥）中走; （液体）晃出; 休息
+slopping	7	s'lɒpɪŋ	v. 溢出, 泼出( slop的现在分词 ); 在泥浆（或雪泥）中走; （液体）晃出; 休息
 sloppy	5	'slɒpi	a. 泥泞的, 潮湿的, 粗心的
 slopseller	10	'slɔp,selә(r)	n. 经售廉价现成衣服的商人
 slopshop	10	'slɒpʃɒp	n. 廉价成衣商店
 slopwork	10	'slɒpwә:k	n. 廉价成衣的裁制, 廉价成衣, 马虎草率的工作
 slopy	10	'slәjpi	a. 倾斜的
 slosh	6	slɒʃ	n. 泥泞, 溅泼声	v. 走泥泞路, 液体晃动, 溅, 泼
-sloshed	9		a. 喝醉的
-sloshes	10	slɔʃiz	v. 溅, 泼, 泼溅在…上( slosh的第三人称单数 ); （尤指钱）大量存在; 涉水而行; （液体）（在容器里）晃荡作响
-sloshing	9	slɒʃɪŋ	v. 溅, 泼, 泼溅在…上( slosh的现在分词 ); （尤指钱）大量存在; 涉水而行; （液体）（在容器里）晃荡作响
+sloshed	6		a. 喝醉的
+sloshes	6	slɔʃiz	v. 溅, 泼, 泼溅在…上( slosh的第三人称单数 ); （尤指钱）大量存在; 涉水而行; （液体）（在容器里）晃荡作响
+sloshing	6	slɒʃɪŋ	v. 溅, 泼, 泼溅在…上( slosh的现在分词 ); （尤指钱）大量存在; 涉水而行; （液体）（在容器里）晃荡作响
 sloshy	10	s'lɒʃɪ	a. 雪泥的, 稀泥的
 slot	4	slɒt	n. 水沟, 细长孔, 硬币投币口, 缝, 狭槽, 狭通道, 位置, 一档(广播节目等)	vt. 开槽于, 把...纳入机构	[计] 槽; 存储槽
 slot car	4	slɔt kɑ:	遥控玩具汽车
 slot man	4		负责新闻文字编辑的副主编
-slot racing	5		电动玩具赛车比赛
+slot racing	4		电动玩具赛车比赛
 slotback	10	'slɔtbæk	n. [橄]进攻前卫
 slote	10	slәut	n. (旧时的)舞台布景升降机
 sloth	7	slәuθ	n. 怠惰, 懒惰
 slothful	8	'slәuθful	a. 怠惰的, 懒惰的
 slothfully	10	ˊslouθfuli	adv. 怠惰地;迟钝地
 slothfulness	10	ˊslouθfulnis	n. 怠惰;懒惰;迟钝
-sloths	10	slɔ:θs	n. 懒散( sloth的复数形式 ); 懒惰; <动>树獭; （经济）停滞。
+sloths	7	slɔ:θs	n. 懒散( sloth的复数形式 ); 懒惰; <动>树獭; （经济）停滞。
 slouch	6	slautʃ	n. 没精打采的样子, 耷拉, 笨人	vi. 没精打采地走, 耷拉着	vt. 使低垂
-slouched	9	slaʊtʃt	v. 无精打采地立、坐或行走( slouch的过去式和过去分词 )
-slouches	10	slaʊtʃiz	n. 没精打采地站（或坐）的姿态( slouch的名词复数 )	v. 无精打采地立、坐或行走( slouch的第三人称单数 )
-slouching	9	'slautʃiŋ	a. 没精打采的, 懒散的
+slouched	6	slaʊtʃt	v. 无精打采地立、坐或行走( slouch的过去式和过去分词 )
+slouches	6	slaʊtʃiz	n. 没精打采地站（或坐）的姿态( slouch的名词复数 )	v. 无精打采地立、坐或行走( slouch的第三人称单数 )
+slouching	6	'slautʃiŋ	a. 没精打采的, 懒散的
 slouchingly	10	s'laʊtʃɪŋlɪ	懒洋洋
 slouchy	8	'slautʃi	a. 没精打采的, 不整齐的
 slough	6	slau	n. 泥沼, 沼泽, 蜕下的皮, 腐肉	vt. 使陷入泥沼, 使沉沦, 脱落, 抛弃	vi. 在泥浆中跋涉, 蜕皮, 脱落
-sloughed	10	s'lʌft	v. 使蜕下或脱落( slough的过去式和过去分词 ); 舍弃; 除掉; 摒弃
+sloughed	6	s'lʌft	v. 使蜕下或脱落( slough的过去式和过去分词 ); 舍弃; 除掉; 摒弃
 slougher	10	slʌf；slaʊ	n. 沼泽；浅滩；泥坑，泥潭，泥塘	vt. 使陷入泥坑；使沦入绝境(up):；[美国俚语] 逮捕；监禁(in， up):	vi. 在泥浆中艰难行进：
-sloughs	10	slu:z	n. 沼泽( slough的名词复数 ); 苦难的深渊; 难以改变的不良心情; 斯劳(Slough)	v. 使蜕下或脱落( slough的第三人称单数 ); 舍弃; 除掉; 摒弃
+sloughs	6	slu:z	n. 沼泽( slough的名词复数 ); 苦难的深渊; 难以改变的不良心情; 斯劳(Slough)	v. 使蜕下或脱落( slough的第三人称单数 ); 舍弃; 除掉; 摒弃
 sloughy	10	'slaui	a. 泥泞的, 泥沼的, 坏死组织的, 腐肉的
 slovak	6	'slәuvæk	n. 斯洛伐克语
 slovakia	7	slәu'vækiә	n. 斯洛伐克
 slovakian	9	slәu'vækiәn	n. 斯洛伐克人[语]	a. 斯洛伐克人[语]的
 sloven	8	'slʌvn	n. 懒散的人, 散漫的人
 slovene	7	'slәuvi:n	n. 斯洛文尼亚人[语]	a. 斯洛文尼亚人[语]的
-slovenes	10	'sləuvi:n; sləu'vi:n	n. 斯洛文尼亚人	a. 斯洛文尼亚人的
+slovenes	7	'sləuvi:n; sləu'vi:n	n. 斯洛文尼亚人	a. 斯洛文尼亚人的
 slovenia	5	slәu'vi:njә	n. 斯洛文尼亚
 slovenian	8	slәu'vi:njәn	n. 斯洛文尼亚人[语]	a. 斯洛文尼亚人[语]的
 slovenliness	9	'slʌvnlinis	n. 邋遢；马虎；懒散
@@ -10816,12 +10816,12 @@ slow-spoken	10	'slәj'spәjkәn	a. 说话缓慢的
 slow-witted	10	'slәj'witid	a. 头脑不好的
 slowcoaches	10	'sləukəutʃ	n. 行动迟缓的人；笨拙迟钝的人
 slowdown	5	'slәudaun	n. 降低速度, 减速
-slowdowns	10	'sləʊdəʊn	n. 减速；怠工；降低速度
-slowed	10	sləud	v. （使）缓行, （使）减速( slow的过去式和过去分词 )
-slower	5		[计] 减慢
+slowdowns	5	'sləʊdəʊn	n. 减速；怠工；降低速度
+slowed	2	sləud	v. （使）缓行, （使）减速( slow的过去式和过去分词 )
+slower	2		[计] 减慢
 slowgoing	10	'slәu'gәuiŋ	a. 缓步的, 不想有所作为的
 slowhound	10	'slәjhajnd	n. (一种尤指对血迹嗅觉敏锐的)警犬
-slowing	8		n. 放慢；减速；慢化
+slowing	2		n. 放慢；减速；慢化
 slowish	10	'slәjiʃ	a. 比较慢的, 有点儿慢的, 有点迟钝的, 有点沉闷的
 slowly	2	'slәuli	adv. 慢慢地, 迟缓地
 slowness	6	'slәunis	n. 缓慢, 迟钝
@@ -10843,40 +10843,40 @@ slubbering	10	'slʌbə	vt. 草率地做；（英）使有污点
 slubbing	10	'slʌbiŋ	n. 粗纺
 sludge	6	slʌdʒ	n. 软泥, 泥泞	[化] 沉淀物; 泥状沉淀
 sludger	10	s'lʌdʒər	泥浆泵及其他挖泥装置
-sludges	10	slʌdʒz	n. 油泥和类似油泥之物, 污水, 下水道的污泥( sludge的复数形式 )
+sludges	6	slʌdʒz	n. 油泥和类似油泥之物, 污水, 下水道的污泥( sludge的复数形式 )
 sludgy	9	'slʌdʒi	a. 泥泞的, 淤泥多的
 slue	8	slu:	v. (使)旋转	n. 旋转
-slued	10	s'lu:d	v. 使（突然）转向, 使旋转( slue的过去分词 ); （突然）转向, 旋转
+slued	8	s'lu:d	v. 使（突然）转向, 使旋转( slue的过去分词 ); （突然）转向, 旋转
 sluefoot	10	'slu:fut	[美俚]侦探
-slues	10	slu:z	v. 使（突然）转向, 使旋转( slue的第三人称单数 ); （突然）转向, 旋转
+slues	8	slu:z	v. 使（突然）转向, 使旋转( slue的第三人称单数 ); （突然）转向, 旋转
 sluff	10	slʌf	小滑雪
 slug	5	slʌg	n. 鼻涕虫, 刺蛾, 懒汉, 弹丸, 金属小块, 重击	vi. 偷懒, 动作迟缓	vt. 重击
 slugabed	10	'slʌgәbed	n. 睡懒觉的人
 slugfest	8	'slʌgfest	n. 激烈殴斗
 sluggard	9	'slʌgәd	n. 偷懒者, 游手好闲的人, 懒鬼
 sluggardly	10	'slʌ^әdli	a. 懒惰的
-slugged	10	slʌɡd	v. 用力打, 狠揍( slug的过去式和过去分词 ); 猛击（球）
+slugged	5	slʌɡd	v. 用力打, 狠揍( slug的过去式和过去分词 ); 猛击（球）
 slugger	7	'slʌgә	n. 打击力强的选手, 重击者
-slugging	8	'slʌ^iŋ	n. 用拳的犯规动作, 用前臂的犯规动作	[化] 节涌; 腾涌
+slugging	5	'slʌ^iŋ	n. 用拳的犯规动作, 用前臂的犯规动作	[化] 节涌; 腾涌
 sluggings	10	slʌg	n. 重击；缓涌；填料焊接	v. 猛击；装上子弹；激战（slug的ing形式）
 sluggish	5	'slʌgiʃ	a. 偷懒的, 懒惰的, 迟钝的	[经] 萧条的, 呆滞的
 sluggishly	8		adv. 懒怠地；慢吞吞地
 sluggishness	8	'slʌɡɪʃnəs	不振, 萧条, 呆滞; 惰性; 滞性; 惯性
 sluice	7	slu:s	n. 水门, 水闸, 蓄水	vt. 泄洪, 冲洗	vi. 奔流
-sluiced	10	slu:st	v. 冲洗( sluice的过去式和过去分词 ); （指水）喷涌而出; 漂净; 给…安装水闸
-sluices	10	slu:siz	n. 水闸( sluice的名词复数 ); （用水闸控制的）水; 有闸人工水道; 漂洗处	v. 冲洗( sluice的第三人称单数 ); （指水）喷涌而出; 漂净; 给…安装水闸
+sluiced	7	slu:st	v. 冲洗( sluice的过去式和过去分词 ); （指水）喷涌而出; 漂净; 给…安装水闸
+sluices	7	slu:siz	n. 水闸( sluice的名词复数 ); （用水闸控制的）水; 有闸人工水道; 漂洗处	v. 冲洗( sluice的第三人称单数 ); （指水）喷涌而出; 漂净; 给…安装水闸
 sluiceway	10	'slu:swei	n. 闸沟, 人造水道
-sluicing	10	s'lu:sɪŋ	v. 冲洗( sluice的现在分词 ); （指水）喷涌而出; 漂净; 给…安装水闸
-sluing	10	slu:ɪŋ	v. 使（突然）转向, 使旋转( slue的现在分词 ); （突然）转向, 旋转
+sluicing	7	s'lu:sɪŋ	v. 冲洗( sluice的现在分词 ); （指水）喷涌而出; 漂净; 给…安装水闸
+sluing	8	slu:ɪŋ	v. 使（突然）转向, 使旋转( slue的现在分词 ); （突然）转向, 旋转
 sluit	10	slu:t	n. <南非>(大雨冲成的)深沟
 slum	5	slʌm	n. 贫民窟	vi. 访问贫民区
 slum-dweller	10	'slʌm,dwelə	贫民窟居民
 slumber	6	'slʌmbә	n. 睡眠, 麻木状态	vi. 微睡, 静止, 麻木	vt. 睡着度过(时间)
 slumbercoach	10	'slʌmbәkәjtʃ	n. <美>经济卧铺车厢
-slumbering	8		v. 微睡, 睡眠（slumber的现在分词形式）
+slumbering	6		v. 微睡, 睡眠（slumber的现在分词形式）
 slumberland	10	'slʌmbәlænd	n. 睡乡,梦乡
 slumberous	10	'slʌmbәrәs	a. 瞌睡的, 昏昏欲睡的, 使人瞌睡的, 催眠的, 寂静的, 沉睡般的
-slumbers	10	ˈslʌmbəz	n. 睡眠, 安眠( slumber的名词复数 )
+slumbers	6	ˈslʌmbəz	n. 睡眠, 安眠( slumber的名词复数 )
 slumbery	10	'slʌmbәri	a. <古>=slumberous
 slumbrous	10	'slʌmbrәs	a. 瞌睡的, 昏昏欲睡的, 使人瞌睡的, 催眠的, 寂静的, 沉睡般的
 slumdweller	10	'slʌm,dwelә(r)	n. 贫民窟居民
@@ -10888,34 +10888,34 @@ slummer	10	'slʌmә	n. 住在贫民区的人, 出入贫民区工作的人
 slummock	10	'slʌmәk	v. 不修边幅的人
 slummy	10	'slʌmi	a. 贫民区的
 slump	4	slʌmp	n. 暴跌, 垂头弯腰的姿态	vi. 猛然掉落, 陷入, 衰落(经济等)
-slumped	10	slʌmpt	v. 大幅度下降, 暴跌( slump的过去式和过去分词 ); 沉重或突然地落下[倒下]
-slumping	8	s'lʌmpɪŋ	v. 大幅度下降, 暴跌( slump的现在分词 ); 沉重或突然地落下[倒下]
-slumps	10	slʌmps	n. 萧条期( slump的名词复数 ); <美>（个人、球队等的）低潮状态; （销售量、价格、价值等的）骤降; 猛跌	v. 大幅度下降, 暴跌( slump的第三人称单数 ); 沉重或突然地落下[倒下]
-slums	10	slʌmz	n. 贫民窟, 贫民区( slum的名词复数 )
-slung	10	slʌŋ	sling的过去式和过去分词
+slumped	4	slʌmpt	v. 大幅度下降, 暴跌( slump的过去式和过去分词 ); 沉重或突然地落下[倒下]
+slumping	4	s'lʌmpɪŋ	v. 大幅度下降, 暴跌( slump的现在分词 ); 沉重或突然地落下[倒下]
+slumps	4	slʌmps	n. 萧条期( slump的名词复数 ); <美>（个人、球队等的）低潮状态; （销售量、价格、价值等的）骤降; 猛跌	v. 大幅度下降, 暴跌( slump的第三人称单数 ); 沉重或突然地落下[倒下]
+slums	5	slʌmz	n. 贫民窟, 贫民区( slum的名词复数 )
+slung	5	slʌŋ	sling的过去式和过去分词	n. 投石器, 抛掷, 吊索, 吊钩	vt. 用投石器投掷, 用吊钩吊上, 吊起
 slungshot	10	'slʌŋʃɒt	n. 硬头软鞭
 slunk	8	slʌŋk	slink的过去式和过去分词
 slup	10	slʌp	vt.出声地吞吃(或喝)
 slur	6	slә:	n. 连音符, 诽谤, 玷污, 印刷模糊	vt. 草率地看过, 忽略, 含糊地念	vi. 模糊不清
 slurb	10	slә:b	[俚]市郊贫民区
 slurp	7	slә:p	n. 吃的声音	v. 出声地吃(或喝)
-slurped	10	slə:pt	v. 啜食( slurp的过去式和过去分词 )
+slurped	7	slə:pt	v. 啜食( slurp的过去式和过去分词 )	n. 吃的声音	v. 出声地吃(或喝)
 slurpee	9		思乐冰饮料
-slurping	9	slə:pɪŋ	v. 啜食( slurp的现在分词 )
-slurps	10	slə:ps	n. 啧啧吃的声音( slurp的名词复数 )	v. 啜食( slurp的第三人称单数 )
-slurred	8	slə:d	v. 含糊地说出( slur的过去式和过去分词 ); 含糊地发…的声; 侮辱; 连唱
-slurring	9		n. 型芯粘合法
+slurping	7	slə:pɪŋ	v. 啜食( slurp的现在分词 )	n. 吃的声音	v. 出声地吃(或喝)
+slurps	7	slə:ps	n. 啧啧吃的声音( slurp的名词复数 )	v. 啜食( slurp的第三人称单数 )
+slurred	6	slə:d	v. 含糊地说出( slur的过去式和过去分词 ); 含糊地发…的声; 侮辱; 连唱
+slurring	6		n. 型芯粘合法
 slurry	7	'slә:ri. 'slʌ-	n. 泥浆；悬浮液
-slurs	10	slə:z	n. 含糊的发音( slur的名词复数 ); 玷污; 连奏线; 连唱线	v. 含糊地说出( slur的第三人称单数 ); 含糊地发…的声; 侮辱; 连唱
+slurs	6	slə:z	n. 含糊的发音( slur的名词复数 ); 玷污; 连奏线; 连唱线	v. 含糊地说出( slur的第三人称单数 ); 含糊地发…的声; 侮辱; 连唱
 slush	7	slʌʃ	n. 烂泥, 雪水, 无聊的言情内容, 胡说八道	vt. 溅湿, 灌泥浆于	vi. 在雪泥(或泥浆)中走
-slushed	10	slʌʃ	n. 烂泥；污水；水泥砂浆；胡说八道	vt. 溅湿；给…灌砂浆；给…上润滑油	vi. 溅泼；在融雪中走
+slushed	7	slʌʃ	n. 烂泥；污水；水泥砂浆；胡说八道	vt. 溅湿；给…灌砂浆；给…上润滑油	vi. 溅泼；在融雪中走
 slusher	10	s'lʌʃər	活动拖铲, 铲泥机; 耙斗
-slushes	10	slʌʃiz	n. 烂泥, 稀泥浆( slush的名词复数 )
-slushier	10	ˈslʌʃiə	a. 泥泞的( slushy的比较级 )
+slushes	7	slʌʃiz	n. 烂泥, 稀泥浆( slush的名词复数 )
+slushier	8	ˈslʌʃiə	a. 泥泞的( slushy的比较级 )	a. 融雪的, 泥泞的, 胡说八道的
 slushiness	10	s'lʌʃɪnəs	多稀泥
 slushy	8	'slʌʃi	a. 融雪的, 泥泞的, 胡说八道的
 slut	6	slʌt	n. 懒妇, 荡妇
-sluts	10	s'lʌts	n. 荡妇, 懒妇, 母狗( slut的复数形式 )
+sluts	6	s'lʌts	n. 荡妇, 懒妇, 母狗( slut的复数形式 )
 sluttery	10	'slʌtәri	n. 邋塌, 懒惰, 淫荡
 sluttish	10	'slʌtiʃ	a. 邋遢的, 懒惰的, 淫荡的
 slutty	8	slʌtɪ	a. 淫荡的
@@ -10931,13 +10931,13 @@ sm	8		理科硕士	[计] 仿真器, 同步调制解调器
 smack	5	smæk	n. 风味, 滋味, 少量, 拍击声, 咂嘴声, 小渔船, 海洛因	vi. 有味道, 咂嘴, 发出拍击声	vt. 拍, 打, 掴, 咂, 出声地吻	adv. 啪地一声, 猛然
 smack down	5		责骂, 使丧失地位, 使失去身分
 smack of	5		有…的味道,有点像…
-smacked	10	smækt	v. 拍, 打, 掴( smack的过去式和过去分词 )
+smacked	5	smækt	v. 拍, 打, 掴( smack的过去式和过去分词 )
 smacker	9	'smækә	n. 掴打者, 猛击者, 啪的一击, 出声的一吻, 出众的东西, 极好的东西
 smackeroo	10	,smækә'ru:	n. <美俚>1美元, <英俚>1英镑
-smackers	10	'smækə	n. 发出声音的接吻；发出咂咂声的人；一块钱
+smackers	9	'smækə	n. 发出声音的接吻；发出咂咂声的人；一块钱
 smackhead	10	'smækhed	n. <美俚>吸海洛因者,海洛因瘾君子
-smacking	9	'smækiŋ	a. 活泼的, 发出响声的, 精力充沛的	n. 掴
-smacks	10	smæks	n. 掌掴（声）( smack的名词复数 ); 海洛因; （打的）一拳; 打巴掌	v. 拍, 打, 掴( smack的第三人称单数 )
+smacking	5	'smækiŋ	a. 活泼的, 发出响声的, 精力充沛的	n. 掴
+smacks	5	smæks	n. 掌掴（声）( smack的名词复数 ); 海洛因; （打的）一拳; 打巴掌	v. 拍, 打, 掴( smack的第三人称单数 )
 smacksman	10	'smæksmәn	n. 渔帆船的船员
 smail	10	smeil	n. 斯梅尔（姓氏）；简讯邮件（手机发送电子邮件业务）
 smale	9		n. 斯梅尔（人名）
@@ -11010,17 +11010,17 @@ smart set	2		最时髦的人
 smart-assed	10	'smɑ:tæst	a. = smart-aleck [亦作 smart-arsed ／-ɑ:st／]
 smart-mouth	10	'smɑ:tmauθ	vt. 取笑；冒犯(某人)
 smartdrive	10	ˊsmaːtdraiv	n. DOS磁盘缓冲器
-smarted	10	smɑ:tid	v. （伤口）疼痛( smart的过去式和过去分词 ); 感到刺痛; 引起疼痛; 受罪
+smarted	2	smɑ:tid	v. （伤口）疼痛( smart的过去式和过去分词 ); 感到刺痛; 引起疼痛; 受罪
 smarten	7	'smɑ:tn	vt. 使潇洒, 使整洁	vi. 变潇洒, 变强烈
-smartened	10	ˈsmɑ:tnd	v. 使（更）漂亮( smarten的过去式和过去分词 ); 使（更）聪明; 变得（更）漂亮; 变得（更）聪明
-smartening	10	ˈsmɑ:tnɪŋ	v. 使（更）漂亮( smarten的现在分词 ); 使（更）聪明; 变得（更）漂亮; 变得（更）聪明
-smartens	10	ˈsmɑ:tnz	v. 使（更）漂亮( smarten的第三人称单数 ); 使（更）聪明; 变得（更）漂亮; 变得（更）聪明
-smarting	10	'smɑ:tiŋ	n. 剧烈疼痛；刺痛
+smartened	7	ˈsmɑ:tnd	v. 使（更）漂亮( smarten的过去式和过去分词 ); 使（更）聪明; 变得（更）漂亮; 变得（更）聪明
+smartening	7	ˈsmɑ:tnɪŋ	v. 使（更）漂亮( smarten的现在分词 ); 使（更）聪明; 变得（更）漂亮; 变得（更）聪明
+smartens	7	ˈsmɑ:tnz	v. 使（更）漂亮( smarten的第三人称单数 ); 使（更）聪明; 变得（更）漂亮; 变得（更）聪明
+smarting	2	'smɑ:tiŋ	n. 剧烈疼痛；刺痛
 smartish	10	'smɑ:tiʃ	有点时髦的
 smartless	10	'smɑ:tlis	a. 无剧痛的
 smartly	6	'smɑ:ti	adv. 潇洒地, 火辣辣地, 刺痛地
 smartness	9	'smɑ:tnis	n. 现代风格, 敏捷, 机灵
-smarts	7		n. 刺痛；头脑（smart的复数）
+smarts	2		n. 刺痛；头脑（smart的复数）	a. 聪明的, 漂亮的, 刺痛的, 剧烈的, 敏捷的, 巧妙的, 伶俐的, 潇洒的	n. 刺痛, 痛苦	vi. 刺痛
 smarty	8	'smɑ:ti	n. 自作聪明的人
 smarty-pants	10	'smɑ:tipænts	n. 自作聪明的人, (美)(非正式)势利鬼
 smash	4	smæʃ	n. 打碎, 粉碎, 打碎时哗啦声, 猛击, 扣球, 杀球, 经营失败, 破产, 硬币, 假硬币	a. 非常轰动的, 了不起的	vt. 打碎, 粉碎, 击溃, 使破产, 使裂变, 使用假硬币	vi. 碎裂, 猛撞, 破产, 扣球, 杀球
@@ -11028,26 +11028,26 @@ smash hit	4		轰动的演出
 smash into	4		砰然坠入,撞上
 smash up	4	smæʃ ʌp	砸坏（某物）, 使受损坏; 捣毁
 smash-ups	10	'smæʃʌp	n. 铁路车祸；公路车祸
-smashed	6	smæʃt	a. 喝醉酒的	[法] 酒醉的
+smashed	4	smæʃt	a. 喝醉酒的	[法] 酒醉的
 smasher	9	'smæʃә	n. 打碎者, 善于叩球者, 摔跟头, (非正式)出色的人, 使用假钞票者, 收买脏物者	[法] 使用假钞票者, 收买赃物者
 smasheroo	10	,smæʃә'ru:	n. <俚>大成功
-smashers	10	'smæʃə	n. 击碎者；撞击物；扣球手；猛烈的打击
-smashes	10	smæʃiz	v. 打碎, 捣烂( smash的第三人称单数 ); 捣毁; 重击; 撞毁（车辆）
-smashing	6	'smæʃiŋ	a. 猛烈的, 发出撞击声的, 了不起的, 轰动的
+smashers	9	'smæʃə	n. 击碎者；撞击物；扣球手；猛烈的打击
+smashes	4	smæʃiz	v. 打碎, 捣烂( smash的第三人称单数 ); 捣毁; 重击; 撞毁（车辆）
+smashing	4	'smæʃiŋ	a. 猛烈的, 发出撞击声的, 了不起的, 轰动的
 smashup	10	'smæʃʌp	n. 猛撞, 撞车, 惨败
 smatch	10	smætʃ	[古]=smack
 smatter	10	'smætә	v. 略知, 略懂	n. 一知半解, 肤浅知识, 少数
-smattered	10	ˈsmætəd	v. 充内行( smatter的过去分词 )
+smattered	10	ˈsmætəd	v. 充内行( smatter的过去分词 )	v. 略知, 略懂	n. 一知半解, 肤浅知识, 少数
 smattering	7	'smætәriŋ	n. 肤浅的知识, 一知半解的知识, 片断的知识, 少数, 少量
-smatters	10	ˈsmætəz	v. 充内行( smatter的第三人称单数 )
+smatters	10	ˈsmætəz	v. 充内行( smatter的第三人称单数 )	v. 略知, 略懂	n. 一知半解, 肤浅知识, 少数
 smattery	10	'smætәri	a. 点滴的,肤浅的
 smaze	10	smeiz	n. 烟霾
 smear	5	smiә	vt. 涂, 擦上, 玷污, 把...擦模糊	vi. 被弄脏	n. 污点, 污迹, 污蔑
 smearcase	10	'smiәkeis	n. <美> cottage cheese,农家鲜干酪
-smeared	8	smiəd	v. 弄脏; 玷污; 涂抹; 擦上	a. 弄脏的; 污迹斑斑的
+smeared	5	smiəd	v. 弄脏; 玷污; 涂抹; 擦上	a. 弄脏的; 污迹斑斑的
 smearer	10	'smiәrә	消冲电路
-smearing	9	'smiәriŋ	n. 污点, 拖尾效应；弄脏的；蹭脏（smear进行时形式）
-smears	10	smiəz	n. 污迹( smear的名词复数 ); 污斑; （显微镜的）涂片; 诽谤	v. 弄脏( smear的第三人称单数 ); 玷污; 涂抹; 把…擦模糊
+smearing	5	'smiәriŋ	n. 污点, 拖尾效应；弄脏的；蹭脏（smear进行时形式）
+smears	5	smiəz	n. 污迹( smear的名词复数 ); 污斑; （显微镜的）涂片; 诽谤	v. 弄脏( smear的第三人称单数 ); 玷污; 涂抹; 把…擦模糊
 smeary	9	'smiәri	a. 污染的, 油污的, 能产生污迹的
 smeaton	9		n. (Smeaton)人名；(英)斯米顿
 smectic	10	'smektik	a. 净化的
@@ -11074,16 +11074,16 @@ smell-less	10	'smellis	a. 无臭的, 没有嗅觉的
 smellage	10	'smelidʒ	n. [总称]芳香植物
 smeller	10	'smelә	n. 闻的人, 触须, 鼻子
 smellie	10	'smeli	n. <口>(配合特定场景发出气味的)气味电影
-smellier	10	ˈsmeli:ə	a. 发出难闻气味的, 有臭味的( smelly的比较级 )
-smelling	9	smelɪŋ	v. 嗅, 闻( smell的现在分词 ); 闻到; 嗅出; 觉察出
+smellier	6	ˈsmeli:ə	a. 发出难闻气味的, 有臭味的( smelly的比较级 )
+smelling	3	smelɪŋ	v. 嗅, 闻( smell的现在分词 ); 闻到; 嗅出; 觉察出
 smelly	6	'smeli	a. 发臭的, 有臭味的
-smelt	7	smelt	n. 胡瓜鱼	vt. 精炼, 熔炼	smell的过去式和过去分词
-smelted	10	smeltid	v. 熔炼, 提炼（矿石）( smelt的过去式和过去分词 ); 合演( costar的过去式和过去分词 ); 闻到; 嗅出
+smelt	3	smelt	n. 胡瓜鱼	vt. 精炼, 熔炼	smell的过去式和过去分词
+smelted	3	smeltid	v. 熔炼, 提炼（矿石）( smelt的过去式和过去分词 ); 合演( costar的过去式和过去分词 ); 闻到; 嗅出
 smelter	7	'smeltә	n. 熔铸工, 冶炼者, 熔炉, 冶金厂, 冶炼厂	[化] 冶炼厂
-smelters	10	ˈsmeltəz	n. 熔炉, 熔炼工( smelter的复数形式 )
+smelters	7	ˈsmeltəz	n. 熔炉, 熔炼工( smelter的复数形式 )
 smeltery	10	'smeltәri	n. 冶炼厂	[化] 冶炼厂
-smelting	7	'smeltiŋ	[化] 熔炼; 冶炼
-smelts	10	smelts	v. 熔炼, 提炼（矿石）( smelt的第三人称单数 )
+smelting	3	'smeltiŋ	[化] 熔炼; 冶炼
+smelts	3	smelts	v. 熔炼, 提炼（矿石）( smelt的第三人称单数 )
 smergal	10	'smә:^әl	(=smirgel)刚玉粉
 smetana	9		n. (Smetana)人名；(捷)斯梅塔娜 (女名), 斯梅塔纳
 smethwick	9		斯梅西克（英国地名）
@@ -11100,31 +11100,31 @@ smile on	1		对...赞许
 smile upon	1		对...赞许, 对...加以青睐, (运气)向...开颜, 厚待...
 smileless	10	'smailis	a. 不笑的, 严肃的
 smiler	9		n. 微笑者
-smiles	8		n. 微笑；喜色（smile的复数）
+smiles	1		n. 微笑；喜色（smile的复数）	n. 微笑, 喜色, 笑容	vi. 微笑, 觉得好笑	vt. 微笑着表示
 smiley	7		[计] 微笑符
-smiling	4	'smailiŋ	a. 微笑的, 欢快的
+smiling	1	'smailiŋ	a. 微笑的, 欢快的
 smilingly	8		adv. 微笑地, 含笑地
 smilodon	10	'smailәdɔn	n. [古生] (灭绝于冰川期的)剑齿虎
 sminthurid	10	smin'θurid	圆跳虫
 smirch	8	smә:tʃ	vt. 沾污, 弄脏	n. 脏污, 污点
-smirched	10	smɜ:tʃt	v. <正>弄脏, 玷污, 污辱( smirch的过去分词 )
-smirching	10	smɜ:tʃɪŋ	v. <正>弄脏, 玷污, 污辱( smirch的现在分词 )
+smirched	8	smɜ:tʃt	v. <正>弄脏, 玷污, 污辱( smirch的过去分词 )
+smirching	8	smɜ:tʃɪŋ	v. <正>弄脏, 玷污, 污辱( smirch的现在分词 )
 smirk	6	smә:k	vi. 傻笑, 假笑, 得意地笑	n. 傻笑, 假笑, 得意的笑
-smirked	10	smɜ:kt	v. 傻笑( smirk的过去分词 )
-smirking	9	smɜ:kɪŋ	v. 傻笑( smirk的现在分词 )
-smirks	10	smɜ:ks	n. 傻笑, 得意的笑( smirk的名词复数 )	v. 傻笑( smirk的第三人称单数 )
+smirked	6	smɜ:kt	v. 傻笑( smirk的过去分词 )	vi. 傻笑, 假笑, 得意地笑	n. 傻笑, 假笑, 得意的笑
+smirking	6	smɜ:kɪŋ	v. 傻笑( smirk的现在分词 )	vi. 傻笑, 假笑, 得意地笑	n. 傻笑, 假笑, 得意的笑
+smirks	6	smɜ:ks	n. 傻笑, 得意的笑( smirk的名词复数 )	v. 傻笑( smirk的第三人称单数 )
 smirky	9	'sm\\\\:ki	a. 假笑的,傻笑的,得意地笑的
 smirnovine	10	'smә:nә,vain	没药豆碱
 smirnovite	10	'smә:nә,vait	钍金红石
 smirnovskite	10	smә:'nɔf,skait	磷钍石
 smitch	10	smitʃ	n. <口>一点点
 smite	6	smait	vt. 重击, 打, 击败, 毁灭, 侵袭, 打动	vi. 重击, 打	n. 重击, 打
-smites	10	smaɪts	v. 猛打, 重击, 打击( smite的第三人称单数 )
+smites	6	smaɪts	v. 猛打, 重击, 打击( smite的第三人称单数 )
 smith	2	smiθ	n. 铁匠, 金属品工匠	[机] 锻造工, 上手
 smitham	10	'smiðәm	细粒矿石
 smithcraft	10	'smiθkrɑ:ft;-kræft	n. 锻工(或铁匠)职业(或技巧)
 smithereen	8	,smiðә'ri:n	vt.把…击碎,把…炸成碎片
-smithereens	10	'smiðә'ri:nz	n. 碎片
+smithereens	8	'smiðә'ri:nz	n. 碎片
 smithers	8	'smiðәz	[口]=smithereens
 smithery	10	'smiθәri	n. 锻冶技术, 锻冶工作, 锻工车间
 smithing	10	s'mɪθɪŋ	n. 锻造	a. 锻工的
@@ -11133,19 +11133,19 @@ smithsonian	8		n. 史密森尼（美国博物馆）；史密森学会
 smithsonite	10	'smiθsә,nait	n. 菱锌矿
 smithwork	10	'smiθw\\\\:k	n. 锻工(或铁匠)活
 smithy	8	'smiði	n. 锻工车间	[机] 锻工场
-smiting	10	smaɪtɪŋ	v. 猛打, 重击, 打击( smite的现在分词 )
-smitten	10	'smitn	smite的过去分词
+smiting	6	smaɪtɪŋ	v. 猛打, 重击, 打击( smite的现在分词 )
+smitten	6	'smitn	smite的过去分词	vt. 重击, 打, 击败, 毁灭, 侵袭, 打动	vi. 重击, 打	n. 重击, 打
 smitty	10	'smiti	n. 斯米梯（男子名, 等于Smith）
 smock	7	smɒk	n. 工作服, 罩衫, 长罩衣	vt. 使穿上工作服, 缝制装饰用衣褶
-smocked	10	smɒkt	a. （衣服上面有）刺绣的
-smocking	10	'smɒkiŋ	n. 装饰用衣褶
-smocks	10	smɔks	n. 工作服( smock的名词复数 )
+smocked	7	smɒkt	a. （衣服上面有）刺绣的
+smocking	7	'smɒkiŋ	n. 装饰用衣褶
+smocks	7	smɔks	n. 工作服( smock的名词复数 )
 smog	6	smәug	n. 烟雾	[化] 烟雾
 smog-control	10	s'mɒɡkəntr'əʊl	烟雾控制
 smogbound	10	'smɔ^bajnd,'smɔ:-	a. 烟雾笼罩的,烟雾弥漫的
 smoggy	8	'smɔ^i,'smɔ:-	a. 烟雾弥漫的
 smogout	10	'smɔ^ajt,'smɔ:-	n. 烟雾笼罩,烟雾弥漫
-smogs	10	smɔɡz	n. 烟雾( smog的复数形式 )
+smogs	6	smɔɡz	n. 烟雾( smog的复数形式 )	n. 烟雾	[化] 烟雾
 smokable	10	'smәjkәbl	a. 可抽的, 可吸的
 smokatron	10	'smәukә,trɔn	烟圈式加速器, 电子环加速器
 smoke	3	smәuk	n. 烟, 雾气, 烟熏剂, 抽烟, 烟色	vi. 吸烟, 冒烟, 弥漫	vt. 以烟熏, 抽烟而导致...
@@ -11168,8 +11168,8 @@ smoke-free	10	sməuk fri:	a. 无烟的, 禁止吸烟的（地点）
 smokeable	10	'smәjkәbl	a. 可以点燃抽吸的
 smokebox	10	'smәjkbɔks	n. 烟箱
 smokechaser	10	'smәjk,tʃeisә(r)	n. 森林灭火员
-smoked	5	smәukt	a. 熏制的
-smoked salmon	5	sməʊkt ˈsæmən	n. 熏鲑鱼
+smoked	3	smәukt	a. 熏制的
+smoked salmon	3	sməʊkt ˈsæmən	n. 熏鲑鱼
 smokehouse	8	'smәukhaus	n. 熏制室
 smokejumper	8	'sməuk,dʒʌmpə	n. 空降森林灭火员
 smokeless	8	'smәuklis	a. 无烟的	[机] 无烟的, 不出烟的
@@ -11177,27 +11177,27 @@ smokemeter	10	'smәjk,mi:tә(r)	n. (用以测定烟雾的浓度或成分的)烟�
 smokepot	10	'smәjkpɔt	n. (产生烟幕的)发烟罐
 smokeproof	10	'smәukpru:f	a. 防烟的
 smoker	4	'smәukә	n. 吸烟者, 吸烟的人, 吸烟车厢, (美)(非正式)蒸汽火车头
-smokers	8	ˈsməʊkəz	n. 吸烟者( smoker的名词复数 )
+smokers	4	ˈsməʊkəz	n. 吸烟者( smoker的名词复数 )
 smokery	10	'smәjkәri	n. 吸烟处, 吸烟室
-smokes	10	s'məʊks	v. 冒烟( smoke的第三人称单数 ); 抽烟; 用烟熏制; 吸（烟）, 抽
+smokes	3	s'məʊks	v. 冒烟( smoke的第三人称单数 ); 抽烟; 用烟熏制; 吸（烟）, 抽
 smokescreen	7		n. 烟幕, 掩盖某人真实意图的东西
 smokestack	7	'smәukstæk	n. 烟囱	[机] 烟堆
-smokestacks	10	ˈsməʊkˌstæks	n. 大烟囱( smokestack的复数形式 )
+smokestacks	7	ˈsməʊkˌstæks	n. 大烟囱( smokestack的复数形式 )
 smoketight	10	'smәjktait	a. 不透烟的,烟密的
 smokey	9	'smәuki	a. 多烟的
 smokie	10	'smәuki	除内脏去头熏鳕
-smokier	10	ˈsməʊki:ə	a. 多烟的( smoky的比较级 ); 冒烟的; 有烟熏味的; 烟状的
+smokier	5	ˈsməʊki:ə	a. 多烟的( smoky的比较级 ); 冒烟的; 有烟熏味的; 烟状的
 smokily	10	'smәukili	adv. 冒着烟, 烟熏着
 smokiness	9	s'məʊkɪnəs	烟雾性
-smoking	4	'smәukiŋ	n. 抽烟, 冒烟	[医] 烟熏; 吸烟
-smoking car	4		吸烟车厢
-smoking cigarette end	4		n. 冒烟的烟蒂
+smoking	3	'smәukiŋ	n. 抽烟, 冒烟	[医] 烟熏; 吸烟
+smoking car	3		吸烟车厢
+smoking cigarette end	3		n. 冒烟的烟蒂
 smoking compartment	4	ˈsməʊkɪŋ kəmˈpɑ:tmənt	（客车）吸烟间
-smoking gun	4	ˈsməʊkɪŋ ɡʌn	n. 确切的证据
-smoking jacket	4	ˈsməʊkɪŋ ˈdʒækit	n. 男子晚间在家穿的便服
-smoking lamp	4		(飞机、轮船等表示允许的)吸烟灯
-smoking mixture	4		na. 混合烟丝
-smoking room	4		吸烟室
+smoking gun	3	ˈsməʊkɪŋ ɡʌn	n. 确切的证据
+smoking jacket	3	ˈsməʊkɪŋ ˈdʒækit	n. 男子晚间在家穿的便服
+smoking lamp	3		(飞机、轮船等表示允许的)吸烟灯
+smoking mixture	3		na. 混合烟丝
+smoking room	3		吸烟室
 smoking-room	10	'smәjkiŋ,rjm,-,ru:m	a. 淫猥的, 肮脏的
 smoko	10	'smәukәu	n. 工间休息(抽烟时间)
 smokometer	10	,smәu'kɔmitә	烟密度计, 烟尘计
@@ -11213,14 +11213,14 @@ smolmitza	10	'smɔ:lmitsә	黑粘土
 smolt	9	smәult	n. 三龄大的小鲑鱼
 smolyanskite	10	'smɔ:ljɑ:ŋ,skait	土砷钴镍矿
 smooch	8	smu:tʃ	n. 搂抱接吻, 污迹	vi. 搂抱着接吻	vt. 与...搂抱接吻, 弄脏
-smooched	10	smu:tʃt	v. 接吻( smooch的过去式和过去分词 )
-smooches	10	smu:tʃiz	n. 接吻( smooch的名词复数 )	v. 接吻( smooch的第三人称单数 )
-smooching	10	smu:tʃɪŋ	v. 接吻( smooch的现在分词 )
+smooched	8	smu:tʃt	v. 接吻( smooch的过去式和过去分词 )	n. 搂抱接吻, 污迹	vi. 搂抱着接吻	vt. 与...搂抱接吻, 弄脏
+smooches	8	smu:tʃiz	n. 接吻( smooch的名词复数 )	v. 接吻( smooch的第三人称单数 )
+smooching	8	smu:tʃɪŋ	v. 接吻( smooch的现在分词 )	n. 搂抱接吻, 污迹	vi. 搂抱着接吻	vt. 与...搂抱接吻, 弄脏
 smoochy	9	s'mu:tʃaɪ	a. （歌曲）慢节奏的; 浪漫的
 smoodge	10	smu:dʒ	vi.<澳>搂抱接吻
 smooth	3	smu:ð	a. 平滑的, 平稳的, 流畅的, 和蔼的, 安祥的, 圆滑的, 调匀的, 无毛的	vt. 使光滑, 烫平, 使平和, 消除	vi. 变平滑, 变平静	n. 一块平地, 平滑部分
 smooth away	3		消除...
-smooth breathing	4		(希腊语中的)不送气音；不送气符号(’)
+smooth breathing	3		(希腊语中的)不送气音；不送气符号(’)
 smooth down	3		弄平, 变平静
 smooth muscle cell	3	smu:ð ˈmʌsl sel	平滑肌细胞
 smooth on	3		擦匀面霜
@@ -11234,51 +11234,51 @@ smooth-spoken	10	'smu:ð'spәjkәn	a. 娓娓动听的, 花言巧语讨好的
 smooth-talking	10	smu:ð ˈtɔ:kɪŋ	a. 能说会道的；巧舌如簧的
 smoothbark	10	smu:θ'bɑ:k	光皮
 smoothbore	9	'smu:ðbɒ:	n. 无膛线枪, 无膛线炮
-smoothed	9		a. 平滑的；平滑后的
+smoothed	3		a. 平滑的；平滑后的
 smoothen	10	'smu:ðәn	v. 使平滑, 使平和
 smoothened	10	'smuːðən	vt. 使平滑, 使平和；使平息
 smoothening	10	'smuːðən	vt. 使平滑, 使平和；使平息
 smoothens	10	'smuːðən	vt. 使平滑, 使平和；使平息
-smoother	10	'smu:ðә	n. 弄平的人, 路面平整机, 修光工具	[机] 光镘
+smoother	3	'smu:ðә	n. 弄平的人, 路面平整机, 修光工具	[机] 光镘
 smoothie	8	'smu:ði	n. 举止优雅的人, 善于奉承的人, 油嘴滑舌的人
-smoothies	10	s'mu:ðɪz	abbr. smooth ones 举止优雅的人	n. 善于讨好女人的男子( smoothie的复数形式 ); 举止优雅的人; 冰沙; 冰果露
-smoothing	9	'smu:ðiŋ	[计] 修匀, 平滑, 使平滑
+smoothies	8	s'mu:ðɪz	abbr. smooth ones 举止优雅的人	n. 善于讨好女人的男子( smoothie的复数形式 ); 举止优雅的人; 冰沙; 冰果露
+smoothing	3	'smu:ðiŋ	[计] 修匀, 平滑, 使平滑
 smoothly	4	'smu:ðli	adv. 平滑地, 流畅地, 流利地
 smoothness	7	'smu:ðnis	n. 柔滑, 平滑, 平坦	[化] 平稳性; 平稳度
 smoothy	8	'smu:ði	n. 举止优雅的人, 善于奉承的人, 油嘴滑舌的人
 smorgasbord	7	'smɔ:^әsbɔ:d	n. 瑞典式自助餐
 smorzando	10	'smɔrtsɑ:ndәu	<意>adj.[音]渐次消失的
-smote	10	smәut	smite的过去式和过去分词
+smote	6	smәut	smite的过去式和过去分词	vt. 重击, 打, 击败, 毁灭, 侵袭, 打动	vi. 重击, 打	n. 重击, 打
 smother	5	'smʌðә	vt. 使喘不过气, 使窒息, 闷熄, 忍住, 抑制, 覆盖	vi. 窒息, 被抑制	n. 浓烟, 窒息状态, 杂乱无章
 smotheration	10	,smʌðә'reiʃәn	n. 窒息
-smothered	9	ˈsmʌðəd	v. （使）窒息, （使）透不过气( smother的过去式和过去分词 ); 覆盖; 忍住; 抑制
-smothering	8		n. 窒息
-smothers	10	ˈsmʌðəz	v. （使）窒息, （使）透不过气( smother的第三人称单数 ); 覆盖; 忍住; 抑制
+smothered	5	ˈsmʌðəd	v. （使）窒息, （使）透不过气( smother的过去式和过去分词 ); 覆盖; 忍住; 抑制
+smothering	5		n. 窒息
+smothers	5	ˈsmʌðəz	v. （使）窒息, （使）透不过气( smother的第三人称单数 ); 覆盖; 忍住; 抑制
 smothery	10	'smʌðәri	a. 令人透不过气的
 smouch	10	smajtʃ,smu:tʃ	v. & n.<古>接吻
 smoulder	7	'smәuldә	vi. 闷烧, 郁积	n. 闷烧
-smouldered	10	ˈsməʊldəd	v. 用文火焖烧, 熏烧, 慢燃( smoulder的过去式和过去分词 )
+smouldered	7	ˈsməʊldəd	v. 用文火焖烧, 熏烧, 慢燃( smoulder的过去式和过去分词 )
 smouldering	7	'smәuldәriŋ	闷烧, 低温炼焦, 低温干馏
-smoulders	10	ˈsməʊldəz	v. 用文火焖烧, 熏烧, 慢燃( smoulder的第三人称单数 )
+smoulders	7	ˈsməʊldəz	v. 用文火焖烧, 熏烧, 慢燃( smoulder的第三人称单数 )
 smouse	10	smaus	[俚]犹太人, (南非的)商贩
 smp	7		n. 磺胺甲氧嗪, 长效磺胺	[化] 磺胺甲氧嗪; 磺胺甲氧基哒嗪; 长效磺胺
 smudge	6	smʌdʒ	n. 污点, 脏污, 熏烟	vt. 弄脏, 使模糊, 用浓烟熏	vi. 被弄脏
-smudged	8	smʌdʒd	v. 弄脏, 留下污迹, （使）变脏( smudge的过去式 )
-smudges	10	s'mʌdʒɪz	n. （尤指因擦而形成的）污点, 污迹, 污斑( smudge的名词复数 )
+smudged	6	smʌdʒd	v. 弄脏, 留下污迹, （使）变脏( smudge的过去式 )
+smudges	6	s'mʌdʒɪz	n. （尤指因擦而形成的）污点, 污迹, 污斑( smudge的名词复数 )
 smudgier	10	ˈsmʌdʒiə	a. 脏污的, 满是污垢的( smudgy的比较级 )
 smudgily	10	'smʌdʒili	adv. 有污迹地, 模糊不清地, 烟雾弥漫地
 smudginess	10	'smʌdʒinis	n. 脏污
 smudgy	8	'smʌdʒi	a. 脏污的, 模糊不清的
 smug	6	smʌg	a. 自以为是的, 自鸣得意的, 整洁的	n. 书呆子, 自命不凡的家伙
 smugged	10	smʌg	a. 自命不凡的, 自鸣得意的, 沾沾自喜的；整洁的；潇洒的	n. 自命不凡的人；自鸣得意者；[英国俚语] 不喜活动死用功的学生
-smugger	10	smʌgə	a. 自满的, 沾沾自喜的( smug的比较级 )
+smugger	6	smʌgə	a. 自满的, 沾沾自喜的( smug的比较级 )
 smugging	10	smʌg	a. 自命不凡的, 自鸣得意的, 沾沾自喜的；整洁的；潇洒的	n. 自命不凡的人；自鸣得意者；[英国俚语] 不喜活动死用功的学生
 smuggle	5	'smʌgl	vt. 偷运, 走私, 私运	vi. 走私
-smuggled	8	ˈsmʌɡld	v. 偷运( smuggle的过去式和过去分词 ); 私运; 走私; 不按规章地偷带（人或物）
+smuggled	5	ˈsmʌɡld	v. 偷运( smuggle的过去式和过去分词 ); 私运; 走私; 不按规章地偷带（人或物）
 smuggler	5	'smʌglә	n. 走私者, 走私船	[经] 走私者, 走私船
-smugglers	10	ˈsmʌɡ(ə)lərs	n. 走私者( smuggler的复数形式 ); 走私船
-smuggles	10	ˈsmʌɡlz	v. 偷运( smuggle的第三人称单数 ); 私运; 走私; 不按规章地偷带（人或物）
-smuggling	6		n. 走私	[经] 走私
+smugglers	5	ˈsmʌɡ(ə)lərs	n. 走私者( smuggler的复数形式 ); 走私船
+smuggles	5	ˈsmʌɡlz	v. 偷运( smuggle的第三人称单数 ); 私运; 走私; 不按规章地偷带（人或物）
+smuggling	5		n. 走私	[经] 走私
 smugly	7		adv. 沾沾自喜地；自鸣得意地
 smugness	8		n. 矫矜；装模做样
 smurf	10	smɜːf	n. 拆分洗钱（者）
@@ -11288,12 +11288,12 @@ smutched	10	smʌtʃ	vt. 弄脏	n. 污迹
 smutches	10	smʌtʃ	vt. 弄脏	n. 污迹
 smutching	10	smʌtʃ	vt. 弄脏	n. 污迹
 smutchy	10	'smʌtʃi	a. 弄脏的, 涂污的；污垢的
-smuts	10	smʌts	n. （一小块）污垢( smut的名词复数 ); 煤烟; 淫秽的书籍（故事, 谈话等）; （禾草、禾谷类的）黑粉病	v. （一小块）污垢( smut的第三人称单数 ); 煤烟; 淫秽的书籍（故事, 谈话等）; （禾草、禾谷类的）黑粉病
-smutted	10	smʌtid	v. （一小块）污垢( smut的过去式和过去分词 ); 煤烟; 淫秽的书籍（故事, 谈话等）; （禾草、禾谷类的）黑粉病
-smuttier	10	ˈsmʌtɪə	a. 猥亵的, 淫秽的, 下流的( smutty的比较级 )
+smuts	8	smʌts	n. （一小块）污垢( smut的名词复数 ); 煤烟; 淫秽的书籍（故事, 谈话等）; （禾草、禾谷类的）黑粉病	v. （一小块）污垢( smut的第三人称单数 ); 煤烟; 淫秽的书籍（故事, 谈话等）; （禾草、禾谷类的）黑粉病
+smutted	8	smʌtid	v. （一小块）污垢( smut的过去式和过去分词 ); 煤烟; 淫秽的书籍（故事, 谈话等）; （禾草、禾谷类的）黑粉病
+smuttier	9	ˈsmʌtɪə	a. 猥亵的, 淫秽的, 下流的( smutty的比较级 )
 smuttily	10	s'mʌtɪlɪ	adv. 猥亵地	淫秽地
 smuttiness	10	ˊsmʌtinis	n. 污;淫猥;猥亵
-smutting	10	smʌtɪŋ	v. （一小块）污垢( smut的现在分词 ); 煤烟; 淫秽的书籍（故事, 谈话等）; （禾草、禾谷类的）黑粉病
+smutting	8	smʌtɪŋ	v. （一小块）污垢( smut的现在分词 ); 煤烟; 淫秽的书籍（故事, 谈话等）; （禾草、禾谷类的）黑粉病
 smutty	9	'smʌti	a. 煤灰色的, 患黑穗病的, 猥亵的	[法] 污染的, 猥亵的
 smyrna	9	'smә:nә	士麦那(土耳其西部港市伊兹密尔)
 smyth	7	smiθ, smaiθ	史密斯(姓氏)
@@ -11312,24 +11312,24 @@ snackery	10	'snækәri	n. 快餐部,快餐厅,点心店,小吃店(亦作snackeri
 snacketeer	10	'snæke'ti:ә	[美俚]经常急匆匆地吃一顿快餐的人, 爱吃闲食的人
 snacketeria	10	,snækә'tiәriә	n. <美> 快餐店, 小吃店
 snackette	10	snæ'ket	n. (西印度群岛用语)=snack bar
-snacks	8		n. 快餐；小吃；零嘴（snack的复数）
+snacks	4		n. 快餐；小吃；零嘴（snack的复数）	n. 小吃, 点心, 快餐	vi. 吃零食, 吃快餐
 snaffle	9	'snæfl	n. 马嚼子	vt. 装以马嚼子, 轻勒, 偷窃
-snaffled	10	ˈsnæfld	v. 马嚼子( snaffle的过去式和过去分词 )
-snaffles	10	ˈsnæflz	n. 马嚼子( snaffle的名词复数 )	v. 马嚼子( snaffle的第三人称单数 )
-snaffling	10	ˈsnæflɪŋ	v. 马嚼子( snaffle的现在分词 )
+snaffled	9	ˈsnæfld	v. 马嚼子( snaffle的过去式和过去分词 )
+snaffles	9	ˈsnæflz	n. 马嚼子( snaffle的名词复数 )	v. 马嚼子( snaffle的第三人称单数 )
+snaffling	9	ˈsnæflɪŋ	v. 马嚼子( snaffle的现在分词 )	n. 马嚼子	vt. 装以马嚼子, 轻勒, 偷窃
 snafu	7	snæ'fu:	a. 一团槽的, 大混乱的	vt. 使混乱, 使一团槽	n. 混乱
-snafued	10	snæˈfu:d	v. 使混乱, 闹成天翻地覆( snafu的过去分词 )
-snafuing	10	snæˈfu:ɪŋ	v. 使混乱, 闹成天翻地覆( snafu的现在分词 )
+snafued	7	snæˈfu:d	v. 使混乱, 闹成天翻地覆( snafu的过去分词 )
+snafuing	7	snæˈfu:ɪŋ	v. 使混乱, 闹成天翻地覆( snafu的现在分词 )
 snag	5	snæg	n. (尖利的)突出物, (衣服等的)戳破处, 断牙, 意外障碍	vt. 造成阻碍, 抓住机会, 抢到, 清除障碍物
-snagged	9	'snæ^id	a. 被根株钩住的, 被隐树损坏的
-snagging	10	'snægɪŋ	v. （被尖锐物）挂住( snag的现在分词 ); 迅速抓到; 抢到; 抓住
+snagged	5	'snæ^id	a. 被根株钩住的, 被隐树损坏的
+snagging	5	'snægɪŋ	v. （被尖锐物）挂住( snag的现在分词 ); 迅速抓到; 抢到; 抓住
 snaggle-toothed	10	'snægltu:θt	a. 牙齿不齐的
 snaggleteeth	10	snæɡlɪ'ti:θ	n. 断齿( snaggletooth的名词复数 )
 snaggletooth	10	'snægltu:θ	n. 参差不齐的牙齿, 凸牙, 断牙
 snaggletoothed	10	'snæ^ltu:θt	a. 长歪齿的
 snaggy	10	'snæ^i	a. 多根株的, 多隐树的
 snagline	10	'snæ^,lain	快钓
-snags	10	snægz	n. （尤指潜伏的）困难( snag的名词复数 ); 尖利的突出物; 根株; 被刮破或钩坏的裂口	v. （被尖锐物）挂住( snag的第三人称单数 ); 迅速抓到; 抢到; 抓住
+snags	5	snægz	n. （尤指潜伏的）困难( snag的名词复数 ); 尖利的突出物; 根株; 被刮破或钩坏的裂口	v. （被尖锐物）挂住( snag的第三人称单数 ); 迅速抓到; 抢到; 抓住
 snail	5	sneil	n. 蜗牛, 行动迟缓的人, 脑筋迟钝的人, 蜗形凸轮	vt. (蜗牛般)缓慢地打发(时间)	vi. 缓慢移动
 snail-paced	10	'sneilpeist	a. 蜗牛般慢行的, 慢吞吞的
 snail-slow	10	'sneilslәj	a. 蜗牛般慢行的, 慢吞吞的
@@ -11360,12 +11360,12 @@ snakeless	10	'sneiklis	a. 无蛇的
 snakelet	10	'sneiklit	n. 小蛇
 snakelike	10	'sneiklaik	a. 蛇形的, 蛇般的
 snakeroot	10	'sneikru:t	n. 总状升麻, 总状升麻根	[医] 美蛇根, 蛇根马兜铃
-snakes	10	sneiks	n. 蛇( snake的名词复数 ); 奸险的人; 卑劣的人; 蛇形浮动汇率制
+snakes	3	sneiks	n. 蛇( snake的名词复数 ); 奸险的人; 卑劣的人; 蛇形浮动汇率制
 snakeskin	8	'sneikskin	n. 蛇皮, 蛇皮革
 snakestone	10	'sneikstәun	n. 菊石, 拔蛇毒石(据说能治好蛇咬伤的一种多孔石)
 snakewood	10	'sneikwud	n. 蛇纹木
 snakey	10	'sneiki	a. 有蛇缠住的, 形状像蛇的, 弯曲的, 蛇性的, 阴险的, 多蛇的
-snaking	8	'sneikiŋ	板玻璃的纵向裂纹, (飞机作)蛇形飞行
+snaking	3	'sneikiŋ	板玻璃的纵向裂纹, (飞机作)蛇形飞行
 snakish	10	'sneikiʃ	a. 似蛇的
 snaky	8	'sneiki	a. 蛇的, 蛇一般的, 弯弯曲曲的, 阴险的, 多蛇的
 snallygaster	10	'snæli^ɑ:stә(r)	n. <美方>斯纳利加斯特(传说中的爬行鸟形怪物)
@@ -11386,34 +11386,34 @@ snap up	3	snæp ʌp	抢购
 snap-brim	10	'snæpbrim	n. 可推上或拉下的帽檐; 可翻式帽檐的
 snapback	10	'snæpbæk	n. 快速传球, 很快的恢复
 snapdragon	8	'snæpdræ^әn	n. 金鱼草
-snapdragons	10	ˈsnæpˌdrægənz	n. 金鱼草( snapdragon的复数形式 )
+snapdragons	8	ˈsnæpˌdrægənz	n. 金鱼草( snapdragon的复数形式 )
 snape	8		n. 斯内普（姓氏, 或地名, 指英国小镇名）
 snaphance	10	'snæphæns	n. (用弹簧击发的)早期燧发机,燧发枪
-snapped	9		v. 啪啪作响；突然中断；猛咬；给…拍快照（snap的过去分词）
+snapped	3		v. 啪啪作响；突然中断；猛咬；给…拍快照（snap的过去分词）
 snapper	6	'snæpә	n. 咬人的狗, 厉声说话的人, 揿钮
 snapper-back	10	'snæpəbæk	n. 【美式橄榄球】(扭抱争球中向后传球的)中锋
-snappier	10	ˈsnæpi:ə	a. 迅速的( snappy的比较级 ); 敏捷的; 漂亮的; 时髦的
+snappier	7	ˈsnæpi:ə	a. 迅速的( snappy的比较级 ); 敏捷的; 漂亮的; 时髦的
 snappily	9	'snæpili	adv. 漂亮地, 时髦地
-snapping	9		adv. 显著地, 强烈地, 非常地
+snapping	3		adv. 显著地, 强烈地, 非常地
 snappish	9	'snæpiʃ	a. 要咬人的, 厉声说话的, 没好气的
 snappy	7	'snæpi	a. 厉声说话的；生气勃勃的；时髦的；爽快的
 snapshoot	10	'snæpʃut	vt. 快镜拍摄, 抽点打印
 snapshooter	10	'snæp	n. 拍快照者; 快射者；快枪手
 snapshot	5	'snæpʃɒt	n. 快照, 抽点打印	[计] 瞬象; 抽点打印
-snapshots	10	ˈsnæpˌʃɔts	n. （快照）照片( snapshot的复数形式 ); 简介, 简要说明
+snapshots	5	ˈsnæpˌʃɔts	n. （快照）照片( snapshot的复数形式 ); 简介, 简要说明
 snare	7	snєә	n. 陷阱, 诱惑, 圈套	vt. 以陷阱捕获, 诱惑
-snared	10	sneəd	v. 用罗网捕捉, 诱陷, 陷害( snare的过去式和过去分词 )
-snares	10	sneəz	n. 陷阱( snare的名词复数 ); 圈套; 诱人遭受失败（丢脸、损失等）的东西; 诱惑物	v. 用罗网捕捉, 诱陷, 陷害( snare的第三人称单数 )
+snared	7	sneəd	v. 用罗网捕捉, 诱陷, 陷害( snare的过去式和过去分词 )
+snares	7	sneəz	n. 陷阱( snare的名词复数 ); 圈套; 诱人遭受失败（丢脸、损失等）的东西; 诱惑物	v. 用罗网捕捉, 诱陷, 陷害( snare的第三人称单数 )
 snarf	10	snɑ:f	vt. 很快地吃[或喝], 贪婪地吃[或喝]
-snaring	10	sneərɪŋ	v. 用罗网捕捉, 诱陷, 陷害( snare的现在分词 )
+snaring	7	sneərɪŋ	v. 用罗网捕捉, 诱陷, 陷害( snare的现在分词 )
 snark	10	snɑ:k	n. 蛇鲨
 snarky	8	ˈsnɑ:ki	a. 恶声恶气的, （突然）咬人的
 snarl	5	snɑ:l	vi. 吼叫, 怒骂, 缠结	vt. 咆哮着说, 搞乱, 使缠结	n. 咆哮, 吼叫, 怒骂, 缠结, 混乱
-snarled	8	snɑ:rld	v. （指狗）吠, 嗥叫, （人）咆哮( snarl的过去式和过去分词 ); 咆哮着说, 厉声地说
+snarled	5	snɑ:rld	v. （指狗）吠, 嗥叫, （人）咆哮( snarl的过去式和过去分词 ); 咆哮着说, 厉声地说
 snarler	10	'snɑ:lә	n. 狂吠的动物, 咆哮者
-snarling	7	snɑ:lɪŋ	v. （指狗）吠, 嗥叫, （人）咆哮( snarl的现在分词 ); 咆哮着说, 厉声地说
+snarling	5	snɑ:lɪŋ	v. （指狗）吠, 嗥叫, （人）咆哮( snarl的现在分词 ); 咆哮着说, 厉声地说
 snarlingly	10	'snɑ:liŋli	adv. 咆哮地
-snarls	10	snɑ:lz	n. （动物的）龇牙低吼( snarl的名词复数 ); 愤怒叫嚷（声）; 咆哮（声）; 疼痛叫声	v. （指狗）吠, 嗥叫, （人）咆哮( snarl的第三人称单数 ); 咆哮着说, 厉声地说
+snarls	5	snɑ:lz	n. （动物的）龇牙低吼( snarl的名词复数 ); 愤怒叫嚷（声）; 咆哮（声）; 疼痛叫声	v. （指狗）吠, 嗥叫, （人）咆哮( snarl的第三人称单数 ); 咆哮着说, 厉声地说
 snarly	9	'snɑ:li	a. 要咆哮的, 脾气坏的, 纠缠在一起的
 snash	10	snæʃ	n. & vi.<苏格兰>侮辱,辱骂
 snatch	4	snætʃ	n. 抢夺, 攫取, 片断	vt. 夺取, 攫取	vi. 想抢走, 攫取
@@ -11423,16 +11423,16 @@ snatch block	4	snætʃ blɔk	扒矿机钢丝绳的导轮, 扣线滑轮, 开口�
 snatch squad	4	snætʃ skwɔd	追捕队
 snatch up	4	snætʃ ʌp	夺取
 snatchback	10	'snætʃbæk	n. (情况的)恶化,逆转, 收回, 退回
-snatched	9	snætʃt	v. 突然伸手拿取, 攫取, 抓住( snatch的过去式和过去分词 ); 抓紧时间做; 乘机获得; 夺去
+snatched	4	snætʃt	v. 突然伸手拿取, 攫取, 抓住( snatch的过去式和过去分词 ); 抓紧时间做; 乘机获得; 夺去
 snatcher	8	'snætʃә	n. 攫夺者, 诱拐者, 绑架者	[法] 抢夺者, 绑架者
-snatchers	10	'snætʃə	n. 绑架者；抢夺贼
-snatching	9		n. 冲动；抢掠；[印]纸张撕裂
+snatchers	8	'snætʃə	n. 绑架者；抢夺贼
+snatching	4		n. 冲动；抢掠；[印]纸张撕裂
 snatchy	10	'snætʃi	a. 断断续续的, 不规则的
 snath	10	snæθ	n. 大镰刀的柄
 snathe	10	s'nəð	n. 大镰刀的柄
 snax	10	snæks	n. (商业用语)快餐, 快餐店
 snazox	10	'snæzɔks	羟基磺萘偶氮基喹啉磺酸
-snazzier	10	ˈsnæzi:ə	a. <俚>漂亮的, 时髦的, 艳丽的( snazzy的比较级 )
+snazzier	7	ˈsnæzi:ə	a. <俚>漂亮的, 时髦的, 艳丽的( snazzy的比较级 )
 snazzy	7	'snæzi	a. 华丽的, 华丽而俗气的, 时髦的
 snc	8		abbr. 立体声噪声控制；镍铬钢（Steel Nickel Chrome）
 snead	10	sni:d	n. [方]大镰刀刀柄（等于snath）
@@ -11445,34 +11445,34 @@ sneak preview	5	sni:k ˌpri:ˈvju:	（尤指影片）先睹为快的机会, （�
 sneak thief	4		顺手牵羊的小偷
 sneak up	4	sni:k ʌp	悄悄来临
 sneak up on	4		不知不觉地来到,潜上
-sneaked	10	sni:kt	v. 潜行( sneak的过去式和过去分词 ); 偷偷溜走; （儿童向成人）打小报告; 告状
+sneaked	4	sni:kt	v. 潜行( sneak的过去式和过去分词 ); 偷偷溜走; （儿童向成人）打小报告; 告状
 sneaker	8	'sni:kә	n. 鬼鬼祟祟做事的人, 卑鄙者, 帆布胶底运动鞋
 sneakered	9		a. sneaker的变形
-sneakers	5		n. 胶底运动鞋（sneaker的复数形式）
-sneakier	10	ˈsni:kiə	a. 鬼祟的, 卑鄙的( sneaky的比较级 )
+sneakers	5		n. 胶底运动鞋（sneaker的复数形式）	n. 鬼鬼祟祟做事的人, 卑鄙者, 帆布胶底运动鞋
+sneakier	7	ˈsni:kiə	a. 鬼祟的, 卑鄙的( sneaky的比较级 )
 sneakily	9	ˈsni:kɪlɪ	adv. 偷偷摸摸地
-sneaking	8	'sni:kiŋ	a. 偷偷逃走的, 暗中的, 卑微的	[法] 隐密的, 鬼祟的, 卑怯的
+sneaking	4	'sni:kiŋ	a. 偷偷逃走的, 暗中的, 卑微的	[法] 隐密的, 鬼祟的, 卑怯的
 sneakingly	10	s'ni:kɪŋlɪ	adv. 偷偷地, 卑鄙地
-sneaks	10	sni:ks	abbr. sneakers (tennis shoes) 胶底运动鞋（网球鞋）	v. 潜行( sneak的第三人称单数 ); 偷偷溜走; （儿童向成人）打小报告; 告状
+sneaks	4	sni:ks	abbr. sneakers (tennis shoes) 胶底运动鞋（网球鞋）	v. 潜行( sneak的第三人称单数 ); 偷偷溜走; （儿童向成人）打小报告; 告状
 sneaksby	10	'sni:ksbi	n. 偷偷摸摸的人,鬼鬼祟祟的人
 sneaky	7	'sni:ki	a. 鬼祟的, 卑微的
 sneap	10	sni:p	[古语]	vt. 捏；掐；夹：；使受冻, 使冻坏：	n. 责骂, 申斥
 sneck	10	s'nek	n. （砌石墙时填补空隙用的）方形小垫石; <英><方>门闩, 窗闩	vi. <英><方>闩上
 sned	10	sned	vt.<英方>砍掉,修剪
 sneer	6	sniә	n. 冷笑, 嘲笑	vi. 嘲笑, 冷笑	vt. 嘲笑着说, 嘲笑得使
-sneered	10	sniəd	v. 讥笑, 冷笑( sneer的过去式和过去分词 )
-sneering	9	'sniәriŋ	a. 嘲笑的, 轻蔑的
+sneered	6	sniəd	v. 讥笑, 冷笑( sneer的过去式和过去分词 )
+sneering	6	'sniәriŋ	a. 嘲笑的, 轻蔑的
 sneeringly	9	'sniәriŋli	adv. 嘲笑地, 轻蔑地
-sneers	10	sniəz	n. 讥笑的表情（言语）( sneer的名词复数 )	v. 讥笑, 冷笑( sneer的第三人称单数 )
+sneers	6	sniəz	n. 讥笑的表情（言语）( sneer的名词复数 )	v. 讥笑, 冷笑( sneer的第三人称单数 )
 sneery	10	'sniәri	a. 嗤笑的,讥讽的
 sneesh	10	sni:ʃ	n. <英方>(一撮)鼻烟
 sneeze	6	sni:z	n. 喷嚏	vi. 打喷嚏
-sneezed	10	sni:zd	v. 打喷嚏( sneeze的过去式和过去分词 )
+sneezed	6	sni:zd	v. 打喷嚏( sneeze的过去式和过去分词 )
 sneezer	10	'sni:zə	打喷嚏者; 鼻子
 sneezeweed	10	sni:z'wi:d	堆心菊（属）
 sneezewood	10	s'ni:zwʊd	喷嚏木
 sneezewort	10	s'ni:zwɜ:t	珠蓍
-sneezing	9		[医] 喷嚏
+sneezing	6		[医] 喷嚏
 sneezy	10	'sni:zi	a. 老打喷嚏的, 引起喷嚏的
 snell	7	snel	n. 系钩线	a. 厉害的, 精明的
 snelling	9		n. (Snelling)人名；(英)斯内林
@@ -11480,15 +11480,15 @@ snelskrif	10	'snelskrif	n. 斯耐斯克利夫速记(南非荷兰语的速记符�
 snezhura	10	'snezurә	[水]湿雪, 雪浆
 snib	10	snib	n. 门闩, 插销	vt. 插上(门、窗)的插销, 闩门
 snick	9	snik	n. 刻痕, 削球	vt. 刻痕于, 割开, 猛击
-snicked	10	snikt	v. 刻细痕于, 留刻痕于( snick的过去分词 ); （在板球比赛中）用球棒的边沿撞击（球）
+snicked	9	snikt	v. 刻细痕于, 留刻痕于( snick的过去分词 ); （在板球比赛中）用球棒的边沿撞击（球）
 snicker	7	'snikә	n. 窃笑	vi. 窃笑	vt. 窃笑着说
-snickered	10	ˈsnɪkəd	v. =sni^^er( snicker的过去式和过去分词 )
-snickering	9	ˈsnɪkərɪŋ	v. =sni^^er( snicker的现在分词 )
-snickers	10	ˈsnɪkəz	n. =sni^^er( snicker的名词复数 )	v. =sni^^er( snicker的第三人称单数 )
+snickered	7	ˈsnɪkəd	v. =sni^^er( snicker的过去式和过去分词 )
+snickering	7	ˈsnɪkərɪŋ	v. =sni^^er( snicker的现在分词 )
+snickers	7	ˈsnɪkəz	n. =sni^^er( snicker的名词复数 )	v. =sni^^er( snicker的第三人称单数 )
 snickersnee	10	'snikәsni:	n. 短刀
 snicket	10	'snikit	n. <英方>墙(或篱)间过道
-snicking	10	snikɪŋ	v. 刻细痕于, 留刻痕于( snick的现在分词 ); （在板球比赛中）用球棒的边沿撞击（球）
-snicks	10	sniks	n. 刻细痕于, 留刻痕于( snick的名词复数 ); （在板球比赛中）用球棒的边沿撞击（球）
+snicking	9	snikɪŋ	v. 刻细痕于, 留刻痕于( snick的现在分词 ); （在板球比赛中）用球棒的边沿撞击（球）
+snicks	9	sniks	n. 刻细痕于, 留刻痕于( snick的名词复数 ); （在板球比赛中）用球棒的边沿撞击（球）
 sniddle	10	'snidl	(苔草)粗壮的禾草
 snide	7	snaid	n. 赝品, 假珠宝	a. 伪造的, 不诚实的, 卑鄙的, 险恶的
 snideesman	10	'snaidzmәn	使用假钱的人
@@ -11499,62 +11499,62 @@ sniff around	4		四处探寻	探查	试图追求（某人）	企图挖走（某�
 sniff at	4		蔑视,轻视;不理睬,瞧不起
 sniff out	4	snif aut	发现, 寻找
 sniffable	10	'snifәbl	a. 可嗅的,可闻的, 可吸入的
-sniffed	10	snift	v. 以鼻吸气, 嗅, 闻( sniff的过去式和过去分词 ); 抽鼻子（尤指哭泣、患感冒等时出声地用鼻子吸气）; 抱怨
+sniffed	4	snift	v. 以鼻吸气, 嗅, 闻( sniff的过去式和过去分词 ); 抽鼻子（尤指哭泣、患感冒等时出声地用鼻子吸气）; 抱怨
 sniffer	8	'snifә	n. 嗅探器
-sniffing	9		[计] 测错
+sniffing	4		[计] 测错
 sniffish	10	'snifiʃ	a. 轻蔑的
 sniffle	7	'snifl	vi. 吸着鼻子说话, 抽鼻涕	n. 抽鼻子
-sniffled	10	ˈsnɪfəld	v. 抽鼻子( sniffle的过去式和过去分词 ); 抽噎
-sniffles	10	ˈsnɪfəlz	n. 抽噎, 抽噎声( sniffle的名词复数 )	v. 抽鼻子( sniffle的第三人称单数 ); 抽噎
-sniffling	9	ˈsnɪfəlɪŋ	v. 抽鼻子( sniffle的现在分词 ); 抽噎
-sniffs	10	snifs	v. 以鼻吸气, 嗅, 闻( sniff的第三人称单数 ); 抽鼻子（尤指哭泣、患感冒等时出声地用鼻子吸气）; 抱怨
+sniffled	7	ˈsnɪfəld	v. 抽鼻子( sniffle的过去式和过去分词 ); 抽噎
+sniffles	7	ˈsnɪfəlz	n. 抽噎, 抽噎声( sniffle的名词复数 )	v. 抽鼻子( sniffle的第三人称单数 ); 抽噎
+sniffling	7	ˈsnɪfəlɪŋ	v. 抽鼻子( sniffle的现在分词 ); 抽噎
+sniffs	4	snifs	v. 以鼻吸气, 嗅, 闻( sniff的第三人称单数 ); 抽鼻子（尤指哭泣、患感冒等时出声地用鼻子吸气）; 抱怨
 sniffy	9	'snifi	a. 傲慢的, 轻蔑的, 微臭的
 snift	10	snift	v. <主方>=sniff
 snifted	10	snift	vt. 吸入；取样
 snifter	8	'sniftә	n. 狭口大肚酒杯, 一口酒
-snifters	10	ˈsniftəz	n. 窄口的酒杯, 一口, 一杯( snifter的复数形式 )
+snifters	8	ˈsniftəz	n. 窄口的酒杯, 一口, 一杯( snifter的复数形式 )
 snifting	10	'sniftiŋ	吸入空气
 snifty	10	'snifti	a. 傲慢的, 轻蔑的, 卑下的
 snig	10	sni^	n. <方>小鳗鱼
 snigger	7	'snigә	vi. 窃笑	n. 窃笑, 暗笑
-sniggered	10	ˈsnɪgəd	v. 暗笑, 窃笑( snigger的过去式和过去分词 )
-sniggering	10	ˈsnɪgərɪŋ	v. 暗笑, 窃笑( snigger的现在分词 )
-sniggers	10	ˈsnɪgəz	n. 暗笑（声）, 窃笑（声）( snigger的名词复数 )	v. 暗笑, 窃笑( snigger的第三人称单数 )
+sniggered	7	ˈsnɪgəd	v. 暗笑, 窃笑( snigger的过去式和过去分词 )
+sniggering	7	ˈsnɪgərɪŋ	v. 暗笑, 窃笑( snigger的现在分词 )
+sniggers	7	ˈsnɪgəz	n. 暗笑（声）, 窃笑（声）( snigger的名词复数 )	v. 暗笑, 窃笑( snigger的第三人称单数 )
 sniggle	10	'snigl	v. (向鳝鱼洞垂下钓钩)钓
 sniggled	10	s'nɪɡld	v. 向鳝鱼洞垂下钓钩钓( sniggle的过去分词 )
 sniol	10	'sniәul	聚氯乙烯纤维
 snip	6	snip	v. 剪, 剪断, 削减, 删节	n. 剪, (剪刀的)一剪, 不足道的人
 snip-snap	10	'snipsnæp	n. 针锋相对的答辩, 机智的对答
 snipe	7	snaip	n. 沙锥, 香烟屁股, 狙击, 街头流浪儿	vi. 猎鸟, 狙击, 诽谤	vt. 狙击
-sniped	10	snaɪpt	v. 伏击( snipe的过去式和过去分词 ); 狙击（未参战的敌人等）; 诽谤; 中伤
+sniped	7	snaɪpt	v. 伏击( snipe的过去式和过去分词 ); 狙击（未参战的敌人等）; 诽谤; 中伤
 snipehunt	10	'snaiphʌnt	n. <美>(约友人至偏僻处与其他多人一起猎鹬但届时仅受骗者一人赴约的)猎鹬恶作剧
 snipehunter	10	'snaip,hʌntә(r)	n. 猎鹬者
 sniper	5	'snaipә	n. 狙击兵
-snipers	10	'snaipəz	n. 狙击手( sniper的复数形式 )
+snipers	5	'snaipəz	n. 狙击手( sniper的复数形式 )	n. 狙击兵
 sniperscope	10	'snaipәskәjp	n. 红外线瞄准镜, 夜袭镜
-snipes	10	snaɪps	n. 狙击手( snipe的名词复数 )	v. 伏击( snipe的第三人称单数 ); 狙击（未参战的敌人等）; 诽谤; 中伤
-sniping	10	snaɪpɪŋ	n. 狙击	v. 伏击( snipe的现在分词 ); 狙击（未参战的敌人等）; 诽谤; 中伤
-snipped	10	snɪpt	v. 剪( snip的过去式和过去分词 )
+snipes	7	snaɪps	n. 狙击手( snipe的名词复数 )	v. 伏击( snipe的第三人称单数 ); 狙击（未参战的敌人等）; 诽谤; 中伤
+sniping	7	snaɪpɪŋ	n. 狙击	v. 伏击( snipe的现在分词 ); 狙击（未参战的敌人等）; 诽谤; 中伤
+snipped	6	snɪpt	v. 剪( snip的过去式和过去分词 )	v. 剪, 剪断, 削减, 删节	n. 剪, (剪刀的)一剪, 不足道的人
 snippers	10	'snipәz	[复] n.手剪(一种剪刀)
 snippersnapper	10	'snipәsnæpә	n. 不重要的人, 妄自尊大的年轻人
 snippet	7	'snipit	n. 小片, 片断, 摘录
-snippets	10	ˈsnipits	n. （尤指讲话或文字的）小片, 片段, 零星的话( snippet的复数形式 )
+snippets	7	ˈsnipits	n. （尤指讲话或文字的）小片, 片段, 零星的话( snippet的复数形式 )
 snippety	10	'snipiti	a. 由片断组成的, 零碎的
-snipping	10	'snipiŋ	n. 碎片
+snipping	6	'snipiŋ	n. 碎片
 snippy	8	'snipi	a. 暴躁的, 傲慢的
 snipy	10	'snaipi	(动物)口鼻长的
 snit	8	snit	n. 发怒, 焦急状态, 心情紧张(或紊乱)
 snitch	8	snitʃ	vt. 偷, 扒(不太值钱的东西)	vi. 进行小偷小摸, 告密, 告发	n. 告密者, 告发者
-snitched	10	snitʃt	v. 偷( snitch的过去式和过去分词 )
+snitched	8	snitʃt	v. 偷( snitch的过去式和过去分词 )	vt. 偷, 扒(不太值钱的东西)	vi. 进行小偷小摸, 告密, 告发	n. 告密者, 告发者
 snitcher	10	'snitʃə	n. [俚语]告密者, 告发者
-snitches	10	snitʃiz	n. 告密者, 告发者( snitch的名词复数 )	v. 偷( snitch的第三人称单数 )
-snitching	10	snitʃɪŋ	v. 偷( snitch的现在分词 )
+snitches	8	snitʃiz	n. 告密者, 告发者( snitch的名词复数 )	v. 偷( snitch的第三人称单数 )
+snitching	8	snitʃɪŋ	v. 偷( snitch的现在分词 )	vt. 偷, 扒(不太值钱的东西)	vi. 进行小偷小摸, 告密, 告发	n. 告密者, 告发者
 snivel	8	'snivl	vi. 流鼻涕, 哭泣	n. 流鼻涕, 哭泣, 假哭
 sniveled	10	ˈsnɪvəld	v. 啜泣, 呜咽, 哭诉( snivel的过去式和过去分词 )
 sniveling	9	'snɪv(ə)l	n. 流鼻涕；啜泣	vi. 流鼻涕；哭泣
-snivelled	10	ˈsnɪvəld	v. 啜泣, 呜咽, 哭诉( snivel的过去式和过去分词 )
-snivelling	9	ˈsnɪvlɪŋ	v. 啜泣, 呜咽, 哭诉( snivel的现在分词 )
-snivels	10	ˈsnɪvəlz	n. 啜泣, 呜咽, 哭诉( snivel的名词复数 )	v. 啜泣, 呜咽, 哭诉( snivel的第三人称单数 )
+snivelled	8	ˈsnɪvəld	v. 啜泣, 呜咽, 哭诉( snivel的过去式和过去分词 )
+snivelling	8	ˈsnɪvlɪŋ	v. 啜泣, 呜咽, 哭诉( snivel的现在分词 )
+snivels	8	ˈsnɪvəlz	n. 啜泣, 呜咽, 哭诉( snivel的名词复数 )	v. 啜泣, 呜咽, 哭诉( snivel的第三人称单数 )
 snm	8		abbr. 美国核医学学会（Society of Nuclear Medicine）
 snmp	8		[计] 简单网络管理协议
 snnuliform	10	'ænjuli,fɔ:m	环形
@@ -11568,70 +11568,70 @@ snobbism	10	'snɔbizәm	n. 势利
 snobby	8	'snɔbi	a. 势利的（等于snobbish）
 snobling	10	'snɒbliŋ	n. 势利的年轻人
 snobocracy	10	snɔ'bɔkrәsi	n. 势利者的集团
-snobs	10	snɔbz	n. （谄上傲下的）势利小人( snob的复数形式 ); 自高自大者, 自命不凡者
+snobs	7	snɔbz	n. （谄上傲下的）势利小人( snob的复数形式 ); 自高自大者, 自命不凡者
 snockered	10	'snɔkәd	a. <俚>醉的,喝醉的
 snodgrass	8		n. (Snodgrass)人名；(英)斯诺德格拉斯
 snoe	10	s'nu:	abbr. smart noise equipment 精确的噪声设备
 snoek	10	snu:k	n. 杖鱼
 snofari	10	snәu'fɑ:ri	n. 雪地探险
 snog	9	snɒg	n. 接吻, 爱抚
-snogged	10	snɔgd	v. <英, 非正>长时间地搂抱着接吻( snog的过去式和过去分词 )
-snogging	10	snɔgɪŋ	v. <英, 非正>长时间地搂抱着接吻( snog的现在分词 )
-snogs	10	snɔgz	n. <英, 非正>长时间地搂抱着接吻( snog的名词复数 )	v. <英, 非正>长时间地搂抱着接吻( snog的第三人称单数 )
+snogged	9	snɔgd	v. <英, 非正>长时间地搂抱着接吻( snog的过去式和过去分词 )
+snogging	9	snɔgɪŋ	v. <英, 非正>长时间地搂抱着接吻( snog的现在分词 )
+snogs	9	snɔgz	n. <英, 非正>长时间地搂抱着接吻( snog的名词复数 )	v. <英, 非正>长时间地搂抱着接吻( snog的第三人称单数 )
 snollygoster	10	'snɔli^ɔstә	n. 不讲原则而善为自己打算的人
 snood	10	snu:d	n. 妇女发网	vt. 用发网束发
 snooded	10	snu(:)did	v. 用发网束发( snood的过去分词 )
 snook	9	snu:k. snuk	n. [口]大拇指按鼻端, 其余四指张开以示轻蔑的手势
 snooker	5	'snu:kә	n. 彩色台球	vt. 阻挠
-snookered	10	ˈsnʊkəd	v. 使陷入困境, 使受挫折( snooker的过去式和过去分词 )
-snookering	10	ˈsnʊkərɪŋ	v. 使陷入困境, 使受挫折( snooker的现在分词 )
-snookers	10	ˈsnʊkəz	n. 使陷入困境, 使受挫折( snooker的名词复数 )	v. 使陷入困境, 使受挫折( snooker的第三人称单数 )
+snookered	5	ˈsnʊkəd	v. 使陷入困境, 使受挫折( snooker的过去式和过去分词 )
+snookering	5	ˈsnʊkərɪŋ	v. 使陷入困境, 使受挫折( snooker的现在分词 )
+snookers	5	ˈsnʊkəz	n. 使陷入困境, 使受挫折( snooker的名词复数 )	v. 使陷入困境, 使受挫折( snooker的第三人称单数 )
 snoop	7	snu:p	vi. 调查, 窥探	n. 窥视行为, 爱管闲事的人, 私家侦探
-snooped	10	snu:pt	v. 探听, 窥探, 管闲事( snoop的过去式和过去分词 )
+snooped	7	snu:pt	v. 探听, 窥探, 管闲事( snoop的过去式和过去分词 )
 snooper	9	'snu:pә	n. 探听者, 窥探者, 管闲事者	[计] 探听, 窥探
-snoopers	10	'snu:pə	n. 刺探者；爱管闲事者
+snoopers	9	'snu:pə	n. 刺探者；爱管闲事者
 snooperscope	10	'snu:pәskәup	n. 夜望镜	[电] 窥察镜
 snoopery	10	'snu:pәri	n. 窥探(或打探)行为
-snooping	9	snu:pɪŋ	v. 探听, 窥探, 管闲事( snoop的现在分词 )
-snoops	10	snu:ps	n. 探听( snoop的名词复数 ); 窥探; 管闲事	v. 探听, 窥探, 管闲事( snoop的第三人称单数 )
+snooping	7	snu:pɪŋ	v. 探听, 窥探, 管闲事( snoop的现在分词 )
+snoops	7	snu:ps	n. 探听( snoop的名词复数 ); 窥探; 管闲事	v. 探听, 窥探, 管闲事( snoop的第三人称单数 )
 snoopy	8	'snu:pi	a. 爱窥探的, 爱管闲事的
 snoot	9	snu:t	n. 鼻子, 脸, 鬼脸, 势利者
 snootful	10	'snu:tfjl	n. <美俚>(足以使人喝醉的)一份酒
 snootier	10	ˈsnu:ti:ə	a. <口>高傲自大的, 媚上傲下的( snooty的比较级 )
 snooty	8	'snu:ti	a. 傲慢的, 自大自满的, 鄙视别人的
 snooze	7	snu:z	vi. 小睡, 打盹儿	vt. 懒散地打发日子	n. 打盹儿, 小睡
-snoozed	10	snu:zd	v. 小睡, 打盹, 打瞌睡( snooze的过去式和过去分词 )
-snoozes	10	snu:ziz	n. 小睡( snooze的名词复数 )	v. 小睡, 打盹, 打瞌睡( snooze的第三人称单数 )
-snoozing	10	snu:zɪŋ	v. 小睡, 打盹, 打瞌睡( snooze的现在分词 )
+snoozed	7	snu:zd	v. 小睡, 打盹, 打瞌睡( snooze的过去式和过去分词 )
+snoozes	7	snu:ziz	n. 小睡( snooze的名词复数 )	v. 小睡, 打盹, 打瞌睡( snooze的第三人称单数 )
+snoozing	7	snu:zɪŋ	v. 小睡, 打盹, 打瞌睡( snooze的现在分词 )
 snoozle	10	'snu:zl	vt. 把(鼻子)伸近；用(鼻子)挨擦; 使紧贴；紧抱, 偎
 snore	5	snɒ:	n. 鼾声, 打鼾	vi. 打鼾	vt. 打鼾度过
-snored	10	snɔ:d	v. 打呼噜, 打鼾( snore的过去式和过去分词 )
+snored	5	snɔ:d	v. 打呼噜, 打鼾( snore的过去式和过去分词 )
 snorer	9	'snɒ:rә	n. 打鼾者
-snores	10	snɔ:z	v. 打呼噜, 打鼾( snore的第三人称单数 )
-snoring	8	snɔ:ɪŋ	v. 打呼噜, 打鼾( snore的现在分词 )
+snores	5	snɔ:z	v. 打呼噜, 打鼾( snore的第三人称单数 )
+snoring	5	snɔ:ɪŋ	v. 打呼噜, 打鼾( snore的现在分词 )	n. 鼾声, 打鼾	vi. 打鼾	vt. 打鼾度过
 snorkel	7	'snɔ:kl	n. 通气管
 snorkeler	9		n. 通气管；潜艇换气装置 (snorkel的变形)
-snorkeling	9	ˈsnɔ:klɪŋ	v. 用通气管潜泳
+snorkeling	7	ˈsnɔ:klɪŋ	v. 用通气管潜泳
 snorkelled	10	ˈsnɔ:kəld	v. 使用水下呼吸管潜游( snorkel的过去式和过去分词 )
-snorkelling	10	ˈsnɔ:kəlɪŋ	v. 使用水下呼吸管潜游( snorkel的现在分词 )
-snorkels	10	ˈsnɔ:kəlz	n. （潜泳者或潜水艇的）水下通气管( snorkel的名词复数 ); [消防]高空作业车, 按展臂方式分为直臂式和曲臂式	v. 使用水下呼吸管潜游( snorkel的第三人称单数 )
+snorkelling	7	ˈsnɔ:kəlɪŋ	v. 使用水下呼吸管潜游( snorkel的现在分词 )
+snorkels	7	ˈsnɔ:kəlz	n. （潜泳者或潜水艇的）水下通气管( snorkel的名词复数 ); [消防]高空作业车, 按展臂方式分为直臂式和曲臂式	v. 使用水下呼吸管潜游( snorkel的第三人称单数 )
 snort	5	snɒ:t	vi. 喷着气弄响鼻子, 轻蔑地哼, 嘶嘶响着排气	vt. 哼着鼻子说, 喷出, 吸入(毒品)	n. 喷鼻息, (潜艇的)水下通气管
-snorted	10	snɔ:tid	v. 喷鼻息（以表示不耐烦, 轻蔑等）( snort的过去式和过去分词 ); （俚） 用鼻子吸（毒品）
+snorted	5	snɔ:tid	v. 喷鼻息（以表示不耐烦, 轻蔑等）( snort的过去式和过去分词 ); （俚） 用鼻子吸（毒品）
 snorter	10	'snɔ:tә	n. 鼻息粗的人, 表示轻蔑的人, 表示愤怒的人, 令人咋舌的人, 大风
-snorting	9	snɔ:tɪŋ	v. 喷鼻息（以表示不耐烦, 轻蔑等）( snort的现在分词 ); （俚） 用鼻子吸（毒品）
-snorts	10	snɔ:ts	n. 喷鼻息, 鼻息声( snort的名词复数 ); （潜水艇的）通气管	v. 喷鼻息（以表示不耐烦, 轻蔑等）( snort的第三人称单数 ); （俚） 用鼻子吸（毒品）
+snorting	5	snɔ:tɪŋ	v. 喷鼻息（以表示不耐烦, 轻蔑等）( snort的现在分词 ); （俚） 用鼻子吸（毒品）
+snorts	5	snɔ:ts	n. 喷鼻息, 鼻息声( snort的名词复数 ); （潜水艇的）通气管	v. 喷鼻息（以表示不耐烦, 轻蔑等）( snort的第三人称单数 ); （俚） 用鼻子吸（毒品）
 snorty	10	'snɒ:ti	a. 喷鼻息的, 轻蔑的
 snot	7	snɒt	n. 鼻水, 鼻涕, 惹人嫌的人, 蛮横无理的话
 snot-nosed	10	'snɔtnəuzd	a. [俚语]；鼻涕等恶臭的
 snot-rag	10	'snɔtræ^	n. 手帕, 手绢
 snotnose	10	'snɔtnәjz	n. <俚>(对卑鄙小人或狂妄自大者表示的)不屑一顾,蔑视
-snots	10	snɒt	n. 鼻涕；惹人嫌的人；蛮横无理的话
+snots	7	snɒt	n. 鼻涕；惹人嫌的人；蛮横无理的话
 snotter	10	'snɔtә	钢铸件中的氧化铈夹杂物
 snotty	8	'snɒti	a. 流鼻涕的, 蛮横无礼的
 snotty-nosed	10	'snɔti,nəuzd	a. 流鼻涕的
 snottynose	10	'snɔtinәjz	n. <罕>=snotnose
 snout	6	snaut	n. 鼻口部, 鼻子, 口吻状物, 烟草
-snouts	10	snaʊts	n. （猪等动物的）长鼻子, 口鼻部( snout的复数形式 )
+snouts	6	snaʊts	n. （猪等动物的）长鼻子, 口鼻部( snout的复数形式 )
 snouty	10	'snauti	a. 口鼻部突出的
 snow	2	snәu	n. 雪, 积雪, 下雪, 雪花形干扰	vi. 下雪, 似雪般落下	vt. 使雪白, 用雪覆盖, 使像雪般落下
 snow bank	2	snəu bæŋk	雪堤
@@ -11662,7 +11662,7 @@ snow-white	7		a. 雪白的, 纯白的
 snowball	6	'snәubɒ:l	n. 雪球, 果味冰霜卷, 滚雪球式的募捐法	vt. 向...丢雪球, 使滚雪球般增长	vi. 打雪仗, 滚雪球般增长
 snowballed	10	ˈsnəʊˌbɔ:ld	v. （计划、问题等）滚雪球似地迅速增大( snowball的过去式和过去分词 ); 根本不可能（做某事）, 机会渺茫
 snowballing	9	ˈsnəʊˌbɔ:lɪŋ	v. （计划、问题等）滚雪球似地迅速增大( snowball的现在分词 ); 根本不可能（做某事）, 机会渺茫
-snowballs	10	ˈsnəʊˌbɔ:lz	n. 雪球( snowball的名词复数 )	v. （计划、问题等）滚雪球似地迅速增大( snowball的第三人称单数 ); 根本不可能（做某事）, 机会渺茫
+snowballs	6	ˈsnəʊˌbɔ:lz	n. 雪球( snowball的名词复数 )	v. （计划、问题等）滚雪球似地迅速增大( snowball的第三人称单数 ); 根本不可能（做某事）, 机会渺茫
 snowbank	8	'snәubæŋk	n. 雪堤
 snowbelt	10	'snəubelt	n. 多雪地带；冬季严寒之美国东北和中西部
 snowberry	10	'snәubәri	n. 白浆果
@@ -11673,8 +11673,8 @@ snowblower	9	ˈsnəʊbləʊə(r)	n. 吹雪机
 snowboard	7	'snәubɔ:d	n. 滑雪板
 snowboarded	10	ˈsnəʊˌbɔ:did	v. 测雪板( snowboard的过去式和过去分词 ); 滑雪板
 snowboarder	7		雪山飞魂
-snowboarding	8	ˈsnəʊbɔ:dɪŋ	v. 测雪板(snowboard的现在分词 )	n. 单板滑雪; 滑板滑雪; 滑雪板
-snowboards	10	ˈsnəʊˌbɔ:dz	n. 滑雪板( snowboard的名词复数 )	v. 测雪板( snowboard的第三人称单数 ); 滑雪板
+snowboarding	7	ˈsnəʊbɔ:dɪŋ	v. 测雪板(snowboard的现在分词 )	n. 单板滑雪; 滑板滑雪; 滑雪板
+snowboards	7	ˈsnəʊˌbɔ:dz	n. 滑雪板( snowboard的名词复数 )	v. 测雪板( snowboard的第三人称单数 ); 滑雪板
 snowbound	8	'snәjbajnd	a. 被雪困住的, 被雪困在室内的, 被雪封住的
 snowbreak	10	'snәjbreik	n. 防雪林, 雪之融化
 snowcap	10	'snәukæp	n. 山顶积雪
@@ -11686,15 +11686,15 @@ snowden	8	'snәudn	斯诺登(姓氏)
 snowdon	7	'snәjdәn	斯诺登峰[英国威尔士西北部](海拔1085米)
 snowdonia	7		n. 斯诺登尼亚（英国山峰）
 snowdrift	7	'snәudrift	n. (被风刮在一起的)雪堆, 随风飘飞的雪
-snowdrifts	10	ˈsnəʊˌdrɪfts	n. （被风吹成的）雪堆( snowdrift的复数形式 )
+snowdrifts	7	ˈsnəʊˌdrɪfts	n. （被风吹成的）雪堆( snowdrift的复数形式 )
 snowdrop	7	'snәjdrɔp	n. 雪花莲, (美)(非正式)宪兵
-snowdrops	10	ˈsnəudrɔps	n. 雪花莲（春天开白花）( snowdrop的复数形式 )
-snowed	10	snəud	v. （用花言巧语）蒙( snow的过去式和过去分词 ); 使雪片般地落下; 用雪覆盖; 用雪阻困(over, under)
+snowdrops	7	ˈsnəudrɔps	n. 雪花莲（春天开白花）( snowdrop的复数形式 )
+snowed	2	snəud	v. （用花言巧语）蒙( snow的过去式和过去分词 ); 使雪片般地落下; 用雪覆盖; 用雪阻困(over, under)
 snowfall	6	'snәufɒ:l	n. 降雪, 降雪量
-snowfalls	10	ˈsnəʊˌfɔ:lz	n. 下雪, 降雪, 降雪量( snowfall的复数形式 )
+snowfalls	6	ˈsnəʊˌfɔ:lz	n. 下雪, 降雪, 降雪量( snowfall的复数形式 )
 snowfield	8	'snәjfi:ld	n. 雪原, 雪野
 snowflake	6	'snәufleik	n. 雪片, 雪花, 雪片莲
-snowflakes	10	'snəʊfleɪks	n. 雪花, 雪片( snowflake的复数形式 )
+snowflakes	6	'snəʊfleɪks	n. 雪花, 雪片( snowflake的复数形式 )
 snowhole	10	'snәjhәjl	n. (登山运动员挖掘的供临时栖身的)雪坑
 snowhouse	10	'snәjhajs	n. 雪屋(一种用坚厚雪块砌成的小屋)
 snowier	10	ˈsnəʊi:ə	a. 多雪的( snowy的比较级 ); 下雪的; 雪白的; 纯白的
@@ -11704,26 +11704,26 @@ snowmageddon	10	ˌsnəʊˌməˈɡedən	n. 〈非正式〉雪魔，由“snow”�
 snowmaking	7	'snәj,meikiŋ	n. 人工造雪
 snowman	7	'snәumæn	n. 雪人
 snowmelt	8	'snәjmelt	n. 融雪水
-snowmen	10	'snəumen	n. 雪人( snowman的复数形式 )
+snowmen	7	'snəumen	n. 雪人( snowman的复数形式 )	n. 雪人
 snowmobile	6	'snәumәubi:l	n. 雪上机动车
 snowmobiled	10	ˈsnəuməˌbi:ld	v. 摩托雪橇, 雪地机动车( snowmobile的过去式和过去分词 )
 snowmobiler	10	ˊsnoumou,biːlә	n. [美]驾驶雪上汽车的人;参加雪上运动的人
-snowmobiles	10	ˈsnəuməˌbi:lz	n. 摩托雪橇, 雪地机动车( snowmobile的名词复数 )	v. 摩托雪橇, 雪地机动车( snowmobile的第三人称单数 )
-snowmobiling	10	ˈsnəuməˌbi:lɪŋ	v. 摩托雪橇, 雪地机动车( snowmobile的现在分词 )
+snowmobiles	6	ˈsnəuməˌbi:lz	n. 摩托雪橇, 雪地机动车( snowmobile的名词复数 )	v. 摩托雪橇, 雪地机动车( snowmobile的第三人称单数 )
+snowmobiling	6	ˈsnəuməˌbi:lɪŋ	v. 摩托雪橇, 雪地机动车( snowmobile的现在分词 )
 snowmobilist	10	'snәjmәj,bi:list	n. 雪上汽车
 snowpack	8	'snәupæk	n. 积雪场
 snowplow	8	'snәjplaj	n. 雪犁, 扫雪机, 犁雪机
-snows	10	snəuz	n. 雪( snow的名词复数 ); 下雪; [用复数] 积雪; （某地或某时的）降雪量	v. （用花言巧语）蒙( snow的第三人称单数 ); 使雪片般地落下; 用雪覆盖; 用雪阻困(over, under)
+snows	2	snəuz	n. 雪( snow的名词复数 ); 下雪; [用复数] 积雪; （某地或某时的）降雪量	v. （用花言巧语）蒙( snow的第三人称单数 ); 使雪片般地落下; 用雪覆盖; 用雪阻困(over, under)
 snowscape	10	'snәjskeip	n. 雪景
 snowshed	10	'snәuʃed	n. (铁路等的)防雪棚
 snowshoe	7	'snәuʃu:	n. 雪鞋	vi. 穿雪鞋走路
-snowshoed	10	ˈsnəuʃu:d	v. 雪鞋( snowshoe的过去式和过去分词 )
-snowshoeing	10	ˈsnəuʃu:ɪŋ	v. 雪鞋( snowshoe的现在分词 )
-snowshoes	10	s'nəʊʃu:z	n. 雪鞋( snowshoe的名词复数 )	v. 雪鞋( snowshoe的第三人称单数 )
+snowshoed	7	ˈsnəuʃu:d	v. 雪鞋( snowshoe的过去式和过去分词 )
+snowshoeing	7	ˈsnəuʃu:ɪŋ	v. 雪鞋( snowshoe的现在分词 )	n. 雪鞋	vi. 穿雪鞋走路
+snowshoes	7	s'nəʊʃu:z	n. 雪鞋( snowshoe的名词复数 )	v. 雪鞋( snowshoe的第三人称单数 )
 snowslide	10	'snәuslaid	n. 雪崩
 snowslip	10	'snәuslip	n. 雪崩
 snowstorm	6	'snәustɒ:m	n. 暴风雪	[化] 雪暴
-snowstorms	10	ˈsnəʊˌstɔ:mz	n. 暴风雪, 雪崩( snowstorm的复数形式 )
+snowstorms	6	ˈsnəʊˌstɔ:mz	n. 暴风雪, 雪崩( snowstorm的复数形式 )
 snowsuit	8	'snәusju:t	n. 孩童风雪装
 snowswept	10	'snәjswept	a. 大雪纷飞的
 snowthrower	10	ˈsnəuˌθrəuə	n. （吹除家中车道和人行道积雪）吹雪机
@@ -11733,39 +11733,39 @@ snp	6		abbr. （英国）苏格兰国民党（Scottish National Party）
 snr	9		[计] 信噪比
 snub	7	snʌb	n. 冷落, 怠慢, 斥责, 制止	a. 制动用的, 短而扁的	vt. 冷落, 怠慢, 制止, 使...停住, 掐灭
 snub-nosed	10	'snʌbnәjzd	a. 炮筒短的, 塌鼻的
-snubbed	10	snʌbd	v. 冷落( snub的过去式和过去分词 ); 拒不出席; 拒不接受; 抵制
+snubbed	7	snʌbd	v. 冷落( snub的过去式和过去分词 ); 拒不出席; 拒不接受; 抵制
 snubber	10	'snʌbә	n. 冷落他人者, 痛叱者, 减震器, 缓冲器	[化] 减震器; 消声器; 消音器
-snubbing	10	snʌbɪŋ	v. 冷落( snub的现在分词 ); 拒不出席; 拒不接受; 抵制
+snubbing	7	snʌbɪŋ	v. 冷落( snub的现在分词 ); 拒不出席; 拒不接受; 抵制
 snubbingly	10	'snʌbiŋli	adv. 斥责地, 冷落怠慢地
 snubby	10	'snʌbi	a. 短而往上翘的, 好轻视人的
-snubs	10	snʌbz	n. 冷落, 怠慢( snub的名词复数 )	v. 冷落( snub的第三人称单数 ); 拒不出席; 拒不接受; 抵制
+snubs	7	snʌbz	n. 冷落, 怠慢( snub的名词复数 )	v. 冷落( snub的第三人称单数 ); 拒不出席; 拒不接受; 抵制
 snuck	9	snʌk	<方>sneak的过去式和过去分词
 snuff	6	snʌf	n. 烛花, 用鼻吸气, 嗅, 闻, 鼻烟, 气味	vt. 剪烛花, 掐灭, 扼杀, 消灭, 用鼻吸, 嗅出, 闻出	vi. 嗅, 闻
 snuff-box	10	s'nʌfb'ɒks	n. 鼻烟壶
 snuffbox	9	'snʌfbɒks	n. 鼻烟盒
-snuffed	10	snʌft	v. 剪（烛）花( snuff的过去式和过去分词 ); 熄灭（烛光）; 消灭; 谋杀
+snuffed	6	snʌft	v. 剪（烛）花( snuff的过去式和过去分词 ); 熄灭（烛光）; 消灭; 谋杀
 snuffer	10	'snʌfә	n. 烛剪, 蜡烛熄灭器, 大声吸鼻子者, 吸鼻烟者, 海豚
 snuffers	10	s'nʌfəz	n. 剪蜡烛芯用剪刀
-snuffing	10	snʌfɪŋ	v. 剪（烛）花( snuff的现在分词 ); 熄灭（烛光）; 消灭; 谋杀
+snuffing	6	snʌfɪŋ	v. 剪（烛）花( snuff的现在分词 ); 熄灭（烛光）; 消灭; 谋杀
 snuffle	8	'snʌfl	n. 鼻音, 鼻息, 鼻塞	vi. 抽鼻子, 嗅, 闻, 带鼻音说话	vt. 发出鼻音说, 嗅着去找
-snuffled	10	ˈsnʌfəld	v. （吸气时）发出响声( snuffle的过去式和过去分词 ); 带鼻音说话; 抽鼻儿地说; （鼻塞时）带鼻音地呼吸
+snuffled	8	ˈsnʌfəld	v. （吸气时）发出响声( snuffle的过去式和过去分词 ); 带鼻音说话; 抽鼻儿地说; （鼻塞时）带鼻音地呼吸
 snuffless	10	'snʌflis	a. 不需剪烛花的
-snuffling	10	'snʌfliŋ	a. 抽着鼻子的, 虚情假意的
-snuffs	10	snʌfs	n. 鼻烟( snuff的名词复数 )	v. 剪（烛）花( snuff的第三人称单数 ); 熄灭（烛光）; 消灭; 谋杀
+snuffling	8	'snʌfliŋ	a. 抽着鼻子的, 虚情假意的
+snuffs	6	snʌfs	n. 鼻烟( snuff的名词复数 )	v. 剪（烛）花( snuff的第三人称单数 ); 熄灭（烛光）; 消灭; 谋杀
 snuffy	10	'snʌfi	a. 鼻烟似的, 沾有鼻烟的, 吸鼻烟成瘾的, 生气的, 傲慢的
 snug	6	snʌg	a. 舒适的, 温暖的, 整洁的, 紧身的, 隐藏的	vt. 使整洁干净, 使紧身, 隐藏
-snugged	10	snʌgd	v. 整洁的( snug的过去式和过去分词 ); 温暖而舒适的; <口>非常舒适的; 紧身的
-snugger	10	snʌgə	a. 整洁的( snug的比较级 ); 温暖而舒适的; <口>非常舒适的; 紧身的
+snugged	6	snʌgd	v. 整洁的( snug的过去式和过去分词 ); 温暖而舒适的; <口>非常舒适的; 紧身的
+snugger	6	snʌgə	a. 整洁的( snug的比较级 ); 温暖而舒适的; <口>非常舒适的; 紧身的
 snuggies	10	'snʌ^iz	[复] n.<美>女式保暖长内衣
 snugging	10	snʌgɪŋ	v. 整洁的( snug的现在分词 ); 温暖而舒适的; <口>非常舒适的; 紧身的
 snuggish	10	'snʌ^iʃ	a. 尚舒适的
 snuggle	6	'snʌgl	vi. 偎依	vt. 使舒适温暖, 紧抱
-snuggled	10	ˈsnʌgəld	v. 依偎( snuggle的过去式和过去分词 ); 舒适地蜷伏; 紧靠; 拥抱
-snuggles	10	ˈsnʌgəlz	v. 依偎( snuggle的第三人称单数 ); 舒适地蜷伏; 紧靠; 拥抱
-snuggling	10	ˈsnʌgəlɪŋ	v. 依偎( snuggle的现在分词 ); 舒适地蜷伏; 紧靠; 拥抱
+snuggled	6	ˈsnʌgəld	v. 依偎( snuggle的过去式和过去分词 ); 舒适地蜷伏; 紧靠; 拥抱
+snuggles	6	ˈsnʌgəlz	v. 依偎( snuggle的第三人称单数 ); 舒适地蜷伏; 紧靠; 拥抱
+snuggling	6	ˈsnʌgəlɪŋ	v. 依偎( snuggle的现在分词 ); 舒适地蜷伏; 紧靠; 拥抱
 snugly	7	'snʌgli	adv. 舒适地, 整洁干净地, 紧密地
 snugness	10	'snʌgnis	n. 紧贴合身；舒适
-snugs	10	snʌgz	n. 整洁的( snug的复数形式 ); 温暖而舒适的; <口>非常舒适的; 紧身的	v. 整洁的( snug的第三人称单数 ); 温暖而舒适的; <口>非常舒适的; 紧身的
+snugs	6	snʌgz	n. 整洁的( snug的复数形式 ); 温暖而舒适的; <口>非常舒适的; 紧身的	v. 整洁的( snug的第三人称单数 ); 温暖而舒适的; <口>非常舒适的; 紧身的
 snurfing	10	'sn\\\\:fiŋ	n. [体]冲雪运动
 snuzzle	10	'snʌzl	vi.<方>用鼻子挨擦
 snyder	9		n. 斯奈德（美国得克萨斯州城市名）
@@ -11805,10 +11805,10 @@ soak through	4	səuk θru:	浸透
 soak up	4		吸收
 soakage	10	'sәukidʒ	n. 浸润, 浸渍, 浸透, 渗透量
 soakaway	10	'səʊkəweɪ	n. 污水渗透坑; 渗坑
-soaked	6		a. 湿透的
+soaked	4		a. 湿透的
 soaker	8	'sәukә	n. 浸洗人, 酒量大的人, 倾盆大雨	[化] 裂化反应室; 浸渍剂
-soaking	8	'sәukiŋ	a. 湿透的, 使人湿透的	adv. 湿透地	n. 浸, 渍, 泡
-soaks	10	səuks	v. 浸( soak的第三人称单数 ); 泡; 浸透; 湿透
+soaking	4	'sәukiŋ	a. 湿透的, 使人湿透的	adv. 湿透地	n. 浸, 渍, 泡
+soaks	4	səuks	v. 浸( soak的第三人称单数 ); 泡; 浸透; 湿透
 soames	8		索姆斯（人名）
 soane	8		n. (Soane)人名；(英)索恩
 soap	4	sәup	n. 肥皂, 阿谀	vt. 以肥皂洗, 阿谀	[计] 评语
@@ -11824,7 +11824,7 @@ soap-operatic	10	'səup,ɔpə'rætik	a. (似)肥皂剧的；具有肥皂剧特�
 soapbark	10	'sәupbɑ:k	n. 皂树, 皂树皮
 soapberry	10	'sәupbәri	n. 无患子
 soapbox	8	'sәupbɒks	n. 肥皂盒, 临时演说台	a. 街头演说的
-soapboxes	10	ˈsəupbɔksiz	n. 肥皂箱( soapbox的复数形式 )
+soapboxes	8	ˈsəupbɔksiz	n. 肥皂箱( soapbox的复数形式 )	n. 肥皂盒, 临时演说台	a. 街头演说的
 soaper	10	'sәupә	n. 肥皂制造商	[化] 煮皂工
 soapery	10	'sәjpәri	n. 肥皂厂
 soapfish	10	'səʊpfɪʃ	肥皂鱼
@@ -11832,7 +11832,7 @@ soapie	10	'sәjpi	n. <口>肥皂剧(=soap opera)
 soapier	10	ˈsəʊpi:ə	a. 含有肥皂的, 沾满肥皂的( soapy的比较级 ); 似肥皂的
 soapily	10	'səʊpɪlɪ	adv. 沾满肥皂地
 soapiness	10	'səʊpɪnəs	n. 沾满肥皂
-soaping	10	'sәupiŋ	v. 用肥皂擦洗；吹捧；贿赂（soap的ing形式）
+soaping	4	'sәupiŋ	v. 用肥皂擦洗；吹捧；贿赂（soap的ing形式）
 soapmaking	10	'sәjp,meikiŋ	n. 制皂
 soapolallie	10	'sәjpә,læli	n. <加拿大>无患子果制成的饮料
 soaprock	10	'sәjprɔk	n. 皂石
@@ -11844,10 +11844,10 @@ soar	4	sɒ:	n. 高扬, 翱翔	vi. 往上飞舞, 高耸, 翱翔
 soar up	4	sɔ: ʌp	高飞, 翱翔, 升高
 soarable	10	'sɔ:rәbl	a. 可高飞(抵达)的, 允许飞行的
 soaraway	9	'sɔ:rә,wei	a. 腾飞的,进展神速的
-soared	10	sɔ:d	v. 高飞( soar的过去式和过去分词 ); 猛增; （音乐）升高; 高耸
+soared	4	sɔ:d	v. 高飞( soar的过去式和过去分词 ); 猛增; （音乐）升高; 高耸
 soares	8		n. (Soares)人名；(英)索尔斯；(葡)苏亚雷斯
-soaring	5	'sɔ:riŋ 'sɔәr-	a. 高飞的, 翱翔的, 高耸入云的, 崇高的, 高涨的	[经] 飞涨的, 高涨的
-soars	10	sɔ:z	v. 高飞( soar的第三人称单数 ); 猛增; （音乐）升高; 高耸
+soaring	4	'sɔ:riŋ 'sɔәr-	a. 高飞的, 翱翔的, 高耸入云的, 崇高的, 高涨的	[经] 飞涨的, 高涨的
+soars	4	sɔ:z	v. 高飞( soar的第三人称单数 ); 猛增; （音乐）升高; 高耸
 soave	10	sәj'ɑ:vei,'swɑ:vei	n. (意大利)苏瓦韦白葡萄酒(一种不带甜味的白葡萄酒) , <意>adj.& adv.[音]甜蜜的(地), 柔和的(地)
 soavemente	10	sәj,ɑ:vei'mentei	n. (意大利)苏瓦韦白葡萄酒(一种不带甜味的白葡萄酒) , <意>adj.& adv.[音]甜蜜的(地)柔和的(地)
 sob	5	sɒb	vi. 啜泣, 呜咽	vt. 哭诉, 哭得使	n. 啜泣, 呜咽
@@ -11856,28 +11856,28 @@ sob sister	5		写感伤文章的女记者,演感伤角色的女演员,多愁善�
 sob story	5		悲感故事
 sob stuff	5		感伤材料,感伤故事
 soba	8		[地名] [厄立特里亚、尼日利亚] 索巴; [地名] [俄罗斯] 索巴河
-sobbed	10	'sɒbd	v. 哭泣, 啜泣( sob的过去式和过去分词 ); 哭诉, 呜咽地说
-sobbing	8	'sɔbiŋ	[医] 呜咽
+sobbed	5	'sɒbd	v. 哭泣, 啜泣( sob的过去式和过去分词 ); 哭诉, 呜咽地说
+sobbing	5	'sɔbiŋ	[医] 呜咽
 sobbingly	10	'sɔbiŋli	adv. 啜泣地, 抽抽噎噎地, 呜咽地
 sobby	10	'sɔbi	a. 湿透的
 sobeit	10	sәj'bi:it	conj.<古>倘使,设或
 sober	5	'sәubә	a. 未醉的, 稳重的, 节制的, 严肃的, 不夸大的, 合理的, 朴素的	vt. 使醒酒, 使严肃	vi. 从醉里醒来, 变严肃
 sober down	5		变严肃
 sober up	5		清醒起来
-sobered	10	ˈsəubəd	v. （使）冷静, （使）清醒( sober的过去式和过去分词 )
+sobered	5	ˈsəubəd	v. （使）冷静, （使）清醒( sober的过去式和过去分词 )
 soberer	10	ˈsəubəə	a. 没喝醉的( sober的比较级 ); 头脑清醒的; 未醉的; （人及其行为） 持重的
-sobering	6	ˈsəʊbərɪŋ	a. 有节制的; 清醒的, 冷静的; 朴素的, 柔和的; 持重的	v. 使清醒(sober的ing形式); 使冷静
+sobering	5	ˈsəʊbərɪŋ	a. 有节制的; 清醒的, 冷静的; 朴素的, 柔和的; 持重的	v. 使清醒(sober的ing形式); 使冷静
 soberize	10	'sәjbәraiz	vt. 使清醒, 使庄重严肃
 soberly	7		adv. 严肃地；冷静地；朴素地
 soberminded	10	'sәjbә'maindid	a. 头脑清醒的,自我节制的,严肃的,持重的
-sobers	10	ˈsəubəz	v. （使）冷静, （使）清醒( sober的第三人称单数 )
+sobers	5	ˈsəubəz	v. （使）冷静, （使）清醒( sober的第三人称单数 )
 sobersided	10	'səubə,saidid	a. 持重的；认真的; 严肃的；正式的
 sobersides	10	'sәubәsaidz	n. 镇定不乱的人, 不苟言笑的人
 soboles	10	'sɔbə,li:	n. 【植物学】根出条
 sobrieties	10	sə'braɪətɪ	n. 清醒，冷静；节制；严肃
 sobriety	7	sә'braiiti	n. 节制饮酒, 戒酒, 节制, 一本正经, 庄重
 sobriquet	8	'sәubrikei	n. 绰号
-sobs	10	'sɒbz	n. 啜泣（声）, 呜咽（声）( sob的名词复数 )	v. 哭泣, 啜泣( sob的第三人称单数 ); 哭诉, 呜咽地说
+sobs	5	'sɒbz	n. 啜泣（声）, 呜咽（声）( sob的名词复数 )	v. 哭泣, 啜泣( sob的第三人称单数 ); 哭诉, 呜咽地说
 soc	8		[计] 社科新闻类
 socage	10	'sɔkidʒ	n. 农役租佃
 socal	9		abbr. 南加州（Southern California）
@@ -11899,7 +11899,7 @@ social climber	4	ˈsəuʃəl ˈklaɪmə	n. <美>想法挤入上流社会者, 攀
 social club	1	ˈsəuʃəl klʌb	n. 联谊会
 social conscience	4		社会良知；社会责任感
 social construct	3		社会建构
-social dancing	4	ˈsəuʃəl ˈdænsɪŋ	交际舞
+social dancing	2	ˈsəuʃəl ˈdænsɪŋ	交际舞
 social democracy	2	ˈsəuʃəl diˈmɔkrəsi	n. 社会民主主义, 社会主义
 social democrat	1	ˈsəuʃəl ˈdeməkræt	n. 社会民主党党员
 social democratic	1	ˈsəuʃəl ˌdeməˈkrætik	a. 社会民主主义的; 社会民主党的
@@ -11907,10 +11907,10 @@ social engineer	2		社会工程师
 social engineering	2	ˈsəuʃəl ˌendʒiˈniəriŋ	社会工程
 social function	1	ˈsəuʃəl ˈfʌŋkʃən	盛大的公共集会，正式社交集会
 social fund	1	ˈsəuʃəl fʌnd	社会基金
-social gathering	3		社交聚会
+social gathering	2		社交聚会
 social gospel	4	ˈsəuʃəl ˈɡɔspəl	社会福音
 social group	1	ˈsəuʃəl ɡru:p	社会团体
-social housing	2	ˈsəuʃəl ˈhauziŋ	n. 社会住房（指由住房协会和地方市政会提供的廉租房或廉价房）
+social housing	1	ˈsəuʃəl ˈhauziŋ	n. 社会住房（指由住房协会和地方市政会提供的廉租房或廉价房）
 social insect	3	ˈsəuʃəl ˈinsekt	群居昆虫，社会性昆虫
 social intercourse	4	ˈsəuʃəl ˈintəkɔ:s	社交; 酬应
 social ladder	4		社会阶梯
@@ -11927,7 +11927,7 @@ social scientist	2	ˈsəuʃəl ˈsaiəntist	n. 社会科学家
 social secretary	1		社交秘书（负责为机构或个人组织社交活动）
 social security	1	ˈsəuʃəl siˈkjuəriti	n. 社会保障, 社会保险; <美>政府的公共福利计划
 social services	1	ˈsəuʃəl /ˈsɜːvɪsis/	社会服务, 社会福利事业
-social standing	3		社会地位
+social standing	1		社会地位
 social status	2		社会地位
 social terrorism	3		熟人突然来访并久留，令人难以脱身（戏称）
 social tie	2		社会联系
@@ -11937,27 +11937,27 @@ social worker	1	ˈsəuʃəl ˈwə:kə	n. 社会工作者
 social-cultural	10	ˈsəuʃəl ˈkʌltʃərəl	社会文化
 socialisation	7	,səuʃəlai'zeiʃən, -li'z-	n. 社会化
 socialise	6	'sәjʃәlaiz	vt. 使社会化, 使社会主义化, 使适合社会需要	vi. (美)(非正式)参加社交活动, 发生社交往来
-socialised	9	'səʊʃəlaɪz	vt. 使社会化；使社会主义化	vi. 参加社交活动；发生社交往来（等于socialize）
-socialising	9	'səʊʃəlaɪz	vt. 使社会化；使社会主义化	vi. 参加社交活动；发生社交往来（等于socialize）
+socialised	6	'səʊʃəlaɪz	vt. 使社会化；使社会主义化	vi. 参加社交活动；发生社交往来（等于socialize）
+socialising	6	'səʊʃəlaɪz	vt. 使社会化；使社会主义化	vi. 参加社交活动；发生社交往来（等于socialize）
 socialism	4	'sәuʃәlizm	n. 社会主义, 社会主义运动
 socialist	3	'sәuʃәlist	n. 社会主义者, 社会党党员	[法] 社会主义的
 socialist realism	4	ˈsəuʃəlist ˈri:əˌlɪzəm	社会主义现实主义
 socialistic	8	.sәuʃә'listik	a. 社会主义的
-socialists	10	ˈsəuʃəlists	n. 社会主义者( socialist的复数形式 )
+socialists	3	ˈsəuʃəlists	n. 社会主义者( socialist的复数形式 )
 socialite	7	'sәuʃәlait	n. 社交名流
-socialites	10	ˈsəʊʃəˌlaɪts	n. 上流社会人士, 社交界头面人物( socialite的复数形式 )
+socialites	7	ˈsəʊʃəˌlaɪts	n. 上流社会人士, 社交界头面人物( socialite的复数形式 )
 sociality	8	,sәuʃi'æliti	n. 好交际, 社交性, 社交行为, 社会性, 群居性
 socialization	5	.sәuʃәlai'zeiʃәn	n. 社会化, 社会主义化
 socialize	5	'sәuʃәlaiz	vt. 使社会化, 使社会主义化, 使适合社会需要	vi. (美)(非正式)参加社交活动, 发生社交往来
-socialized	7		a. 社会化
+socialized	5		a. 社会化
 socializee	10	,sәjʃәlai'zi:	n. 适应社会生活者
-socializes	10	ˈsəʊʃəˌlaɪziz	n. （与…）交往, 联谊( socialize的名词复数 ); 使适合于过社会生活	v. （与…）交往, 联谊( socialize的第三人称单数 ); 使适合于过社会生活
-socializing	8		n. 交往, 交际
+socializes	5	ˈsəʊʃəˌlaɪziz	n. （与…）交往, 联谊( socialize的名词复数 ); 使适合于过社会生活	v. （与…）交往, 联谊( socialize的第三人称单数 ); 使适合于过社会生活
+socializing	5		n. 交往, 交际
 socially	4	'sәuʃәli	adv. 在社会上, 在社交上, 以社会生活方式
 socials	10	ˈsəuʃəlz	n. 联谊会, 联欢会( social的复数形式 )
 societal	4	sә'saiәtl	a. 社会的
 societe	9		兴业
-societies	10	səˈsaiətiz	n. 社会( society的名词复数 ); 上流社会; 社团; 社群
+societies	1	səˈsaiətiz	n. 社会( society的名词复数 ); 上流社会; 社团; 社群
 society	1	sә'saiәti	n. 社会；社交界；交往；社团
 socio-economic	7		a. 社会经济学的
 socio-political	10	səʊsi':əʊpəl'ɪtɪkl	adj. 社会政治的
@@ -11982,14 +11982,14 @@ sociohistorical	10	səʊsi:əʊhɪs'tɒrɪkl	a. 社会历史的, 涉及社会和
 sociolect	10	'sәjsiәjlekt, -ʃi-	n. (在语言集团内某一群人或某一阶层内使用的) 社会方言
 sociolinguist	8	ˌsəusiəuˈliŋɡwist	n. 社会语言学家
 sociolinguistic	8	,sәuʃiәuliŋ^'wistik	社会语言学的
-sociolinguistics	10	,sәjsiәjliŋ'^wistiks, -ʃi-	n. 社会语言学
+sociolinguistics	8	,sәjsiәjliŋ'^wistiks, -ʃi-	n. 社会语言学
 sociologese	10	'sәjsi,ɔlә'dʒi:z, -ʃi-	n. (以艰涩等为特征的)社会学特有用语, 社会学家特有的写作风格
 sociological	4	.sәusiә'lɒdʒikl	a. 社会的, 社会学的
 sociologically	8	ˌsəʊsɪə'lɒdʒɪklɪ	adv. 在社会学上地
 sociologise	10	,sәjsi'ɔlәdʒaiz, -ʃi-	v. <英>=sociologize
 sociologism	10	,sәjsi'ɔlәdʒizәm, -ʃi-	n. 唯社会学论
 sociologist	4	.sәusi'ɒlәdʒist	n. 社会学家	[法] 社会学家
-sociologists	10	,səʊsɪ'ɒlədʒɪst	n. 社会学家
+sociologists	4	,səʊsɪ'ɒlədʒɪst	n. 社会学家
 sociologize	10	,sәjsi'ɔlәdʒaiz, -ʃi-	v. 用社会学观点解释( 或研究)
 sociology	3	.sәusi'ɒlәdʒi	n. 社会学	[医] 社会学
 sociomatrix	10	,sәuʃiәu'mætriks	社会关系模式
@@ -12005,16 +12005,16 @@ sock	4	sɒk	n. 短袜, 鞋垫, 一击	vt. 重击, 猛投, 给...穿袜	vi. 打�
 sock away	4		把钱存放在一边
 sock in	4		阻止...飞行, 关闭(机场)
 sockdolager	10	sɒk'dɒlәdʒә	n. 决定性的打击, 杰出的人
-socked	9	sɒk	n. 短袜；一击	vt. 重击；给……穿袜	adv. 正着地；不偏不倚地	a. 非常成功的
+socked	4	sɒk	n. 短袜；一击	vt. 重击；给……穿袜	adv. 正着地；不偏不倚地	a. 非常成功的
 socker	10	'sɒkә	n. 猛击者
 sockerino	10	sɔkә'ri:nәu	[美俚]大成功
 sockeroo	10	.sɒkә'ru:	n. 非常卓越的东西
 socket	4	'sɒkit	n. 窝, 穴, 插座, 眼窝	vt. 插进插座	[计] 套接字
 socketed	10	ˈsɔkitid	v. 把…装入托座（或插座）, 给…装上托座（或插座）( socket的过去分词 ); [高尔夫球]用棒头承口部位击（球）
 sockeye	8	'sɒkai	n. 红大马哈鱼
-socking	10	ˈsɒkɪŋ	adv. <非正><英>非常（大）
+socking	4	ˈsɒkɪŋ	adv. <非正><英>非常（大）
 socko	10	'sɒkәu	a. 轰动性的, 非常卖座的	n. 具有轰动效应的事, 猛击	vt. 猛击, 使人一举成功
-socks	8		短袜, 袜子, 鞋内的衬垫, 轻软鞋, 巨款, 存款, 存钱处, 银箱, 拳打, 一击, 重击
+socks	4		短袜, 袜子, 鞋内的衬垫, 轻软鞋, 巨款, 存款, 存钱处, 银箱, 拳打, 一击, 重击
 socle	9	'sɒkl	n. 台石, 柱脚
 socman	10	'sɔkmәn, 'sәj-	n. [英史]农役租佃制度下的佃户
 socmen	10	'sɔkmən	n. socman的变形
@@ -12029,14 +12029,14 @@ soda fountain	4		冷饮柜
 soda lake	4	ˈsəudə leik	碱湖, 高碱湖
 soda pop	4	ˈsəudə pɔp	n. 汽水
 sodalist	10	'sәjdәlist, sәj'dæ-	n. (天主教)慈善团体成员
-sodalities	10	səuˈdælitiz	n. 联谊会( sodality的名词复数 )
+sodalities	9	səuˈdælitiz	n. 联谊会( sodality的名词复数 )
 sodality	9	sәu'dæliti	n. 友好, 伙伴关系, 慈善团体, 联谊会
 sodamide	10	'sәjdәmaid	n. =sodium amide [缩合]
-sodas	10	ˈsəudəz	n. 苏打( soda的复数形式 ); 碱; 苏打水; 汽水
+sodas	4	ˈsəudəz	n. 苏打( soda的复数形式 ); 碱; 苏打水; 汽水
 sodbuster	10	'sɒdbʌstə	n. 农夫； 耕具, 犁
-sodded	10	sɔdid	v. （液体）沸腾( seethe的过去式和过去分词 )( sod的过去式和过去分词 ); 激动
+sodded	5	sɔdid	v. （液体）沸腾( seethe的过去式和过去分词 )( sod的过去式和过去分词 ); 激动
 sodden	7	'sɒdn	a. 浑身湿透的, 饱含的, (因沉湎于酒而)迷糊的	vt. 拿水浸, 使变呆	vi. 被浸湿
-sodding	9	ˈsɒdɪŋ	v. 给予帮助( succor的过去式和过去分词 ); 激动
+sodding	5	ˈsɒdɪŋ	v. 给予帮助( succor的过去式和过去分词 ); 激动
 soddish	10	'sɔdiʃ	a. 极坏的,糟糕的
 soddy	10	'sɒdi	a. 草皮的, 草皮遮覆的, 草泥制成的	n. 草泥墙房屋
 sodion	10	'sәudiɔn	钠离子
@@ -12051,7 +12051,7 @@ sodomy	7	'sɔdәmi	n. 鸡奸, 兽奸	[法] 鸡奸, 兽奸, 猥亵行为
 sodos	10	'sәudɔs	磷酸二氢钠和碳酸氢钠的混合物
 sodosha	10	sә'dәuʃә	鼠咬热
 sodothiol	10	,sәudә'θaiәul	硫代硫酸二钠盐
-sods	10	sɔdz	n. 愚笨的（男）人( sod的名词复数 ); 讨厌鬼; 招惹麻烦的事情; 草皮	v. 颠覆, 破坏（政治制度、宗教信仰等）( subvert的过去式和过去分词 ); 激动
+sods	5	sɔdz	n. 愚笨的（男）人( sod的名词复数 ); 讨厌鬼; 招惹麻烦的事情; 草皮	v. 颠覆, 破坏（政治制度、宗教信仰等）( subvert的过去式和过去分词 ); 激动
 sodwork	10	'sɔdw\\\\:k	n. 草皮建筑物(如草皮护墙)
 soe	8		abbr. 事件顺序记录（Sequence Of Event）
 soever	10	sәu'evә	adv. 无论, 不论何种, 任何
@@ -12059,7 +12059,7 @@ sofa	4	'sәufә	n. 沙发
 sofa bed	4	ˈsəufə bed	n. 坐卧两用的长沙发
 sofa-bed	10	'səʊfəb'ed	坐卧两用沙发；沙发床
 sofar	10	'sәufɑ:	n. 声发
-sofas	10	ˈsəufəz	abbr. survivable optical forward acquisition sensor 可存光敏探测传感器	n. （长）沙发( sofa的名词复数 )
+sofas	4	ˈsəufəz	abbr. survivable optical forward acquisition sensor 可存光敏探测传感器	n. （长）沙发( sofa的名词复数 )
 soffit	9	'sɒfit	n. 拱圈内面, 拱腹
 sofia	7	'sәufjә	n. 索非亚（保加利亚首都）
 soft	2	sɒft	a. 软的, 温和的, 柔和的, 柔滑的, 温柔的, 软弱的, 坡度小的, 笨的, 纸币的	n. 柔软的东西, 笨人, 纸币	adv. 柔软地, 温和地
@@ -12072,7 +12072,7 @@ soft fruit	2	sɔft fru:t	n. 无核小水果（指草莓等）
 soft glass	2	sɔft ɡlɑ:s	软质玻璃（指易熔化、高温黏度小、软化温度低、硬度小的玻璃）; 软玻璃
 soft hail	4	sɔft heil	雪丸
 soft intelligence	2		不可靠的情报
-soft landing	3		软着陆
+soft landing	2		软着陆
 soft lens	3		软性接触透镜
 soft light	2		柔光
 soft mark	2		傻瓜,容易胡弄的对象
@@ -12119,11 +12119,11 @@ softdog	10	ˊsɒftdɒg	n. 软件狗
 soften	4	'sɒftn	v. (使)变柔软, (使)变柔和
 soften up	4		使软化
 soften with heat	4		受热后变软
-softened	7		a. 退火的, 软化
+softened	4		a. 退火的, 软化
 softener	8	'sɔfnә	n. 软化剂, 硬水软化器	[化] 软化剂
-softeners	10	'sɒfnəz	n. 软化剂, 柔软剂( softener的复数形式 )
-softening	7	'sɔfniŋ	[机] 软化处理
-softens	10	ˈsɔ:fənz	v. （使）变软( soften的第三人称单数 ); 缓解打击; 缓和; 安慰
+softeners	8	'sɒfnəz	n. 软化剂, 柔软剂( softener的复数形式 )
+softening	4	'sɔfniŋ	[机] 软化处理
+softens	4	ˈsɔ:fənz	v. （使）变软( soften的第三人称单数 ); 缓解打击; 缓和; 安慰
 softgel	10	'sɒftˌdʒel	n. 软胶囊
 softgoods	10	'sɔft'^udz	[复] n.纺织品,匹头,非耐用品(如服装、地毯等)(亦作soft goods)
 softhead	10	'sɒfthed	n. 无主见的人
@@ -12131,7 +12131,7 @@ softheaded	10	'sɒft'hedid	a. 愚蠢的, 傻的
 softhearted	10	'sɒft'hɑ:tid	a. 心地好的, 和蔼的, 性情温和的
 softhome	10	ˊsɒfthoum	n. 软件之家联谊会
 softie	8	'sɔ(:)fti	n. 1.柔弱的人 2.笨人
-softies	10	ˈsɔ:fti:z	n. 柔弱的人, 笨人( softie的复数形式 ); 傻子( softy的复数形式 ); 笨蛋; 笨人; 多愁善感的人
+softies	8	ˈsɔ:fti:z	n. 柔弱的人, 笨人( softie的复数形式 ); 傻子( softy的复数形式 ); 笨蛋; 笨人; 多愁善感的人
 softifume	10	'sɔfti,fju:m	烟砂(氰化钠、 氯酸钠和砂的混合物)
 softish	10	'sɒftiʃ	a. 有点软的
 softland	10	'sɒft'lænd	v. 缓慢地降落, 软着陆
@@ -12144,7 +12144,7 @@ software engineer	2	ˈsɔftwɛə ˌendʒiˈniə	软件工程师
 software error	2	ˈsɔftwɛə ˈerə	软件错误
 software product	2	ˈsɔftwɛə ˈprɔdʌkt	软件产品
 softwood	8	'sɒftwud	n. 软木材
-softwoods	10	ˈsɔftwudz	n. 软木材( softwood的复数形式 )
+softwoods	8	ˈsɔftwudz	n. 软木材( softwood的复数形式 )	n. 软木材
 softy	8	'sɒfti	n. 傻子, 多愁善感的人
 soggier	10	'sɔɡiə	a. 湿透的, 浸透的( soggy的比较级 )
 soggy	6	'sɒgi	a. 浸水的, 沉闷的	[化] 欠硫; 硫化不足
@@ -12167,22 +12167,22 @@ soil series	2	sɔil ˈsiəri:z	土壤系列, 土系
 soilage	10	'sɒilidʒ	n. 青刈饲料, 青饲料饲养法, 弄脏, 污秽
 soilborne	10	'sɔilbɔ:n	a. 土壤带有的,土壤传播的
 soilbrom	10	'sɔil,brɔm	二溴乙烷
-soiled	7		a. 污染的
-soiling	8	sɔilɪŋ	v. 弄脏, 污辱( soil的现在分词 ); 喂青饲料
+soiled	2		a. 污染的
+soiling	2	sɔilɪŋ	v. 弄脏, 污辱( soil的现在分词 ); 喂青饲料
 soilless	10	'sɒillis	a. 不用泥土的
-soils	10	sɔilz	n. 泥土( soil的名词复数 ); 国土; 领土; 土地	v. 弄脏, 污辱( soil的第三人称单数 )
+soils	2	sɔilz	n. 泥土( soil的名词复数 ); 国土; 领土; 土地	v. 弄脏, 污辱( soil的第三人称单数 )
 soilure	10	sɔɪl'jʊə	涂污, 污染
 soily	10	'sɔili	a. 脏的,有污迹的
 soin	10	'səʊɪn	n. 硕信科技有限公司
 soiree	7	swɑ:'rei	n. 晚会, 社交聚会
-soirees	10	ˈswɑ:reiz	n. 晚会, 黄昏时的聚会( soiree的复数形式 )
+soirees	7	ˈswɑ:reiz	n. 晚会, 黄昏时的聚会( soiree的复数形式 )
 soisson	9		n. (Soisson)人名；(法)苏瓦松
 soja	10	'sәujә	n. 大豆
 sojourn	7	'sɒdʒә:n	n. 逗留, 旅居	vi. 逗留, 旅居
-sojourned	10	'sɒdʒɜːn	n. 逗留；旅居	vi. 逗留；旅居
+sojourned	7	'sɒdʒɜːn	n. 逗留；旅居	vi. 逗留；旅居
 sojourner	7	'sɔdʒ\\\\:nә(r),'sʌ-,sәj'dʒ-	n. 旅居的人, 逗留的人
-sojourning	10	'sɒdʒɜːn	n. 逗留；旅居	vi. 逗留；旅居
-sojourns	10	ˈsəʊˌdʒɜ:nz	n. 逗留, 旅居( sojourn的名词复数 )
+sojourning	7	'sɒdʒɜːn	n. 逗留；旅居	vi. 逗留；旅居
+sojourns	7	ˈsəʊˌdʒɜ:nz	n. 逗留, 旅居( sojourn的名词复数 )
 sok	10	sɔk	氯灭杀威
 soke	10	sәuk	n. 司法权, 司法辖区
 sokeman	10	'sәjkmәn	n. [英史]农役租佃制度下的佃户
@@ -12191,10 +12191,10 @@ sokolov	9		n. (Sokolov)人名；(俄、芬、保、塞)索科洛夫；(乌克)�
 sol	6	sәul	n. 溶胶, 索尔(秘鲁货币单位)	[化] 溶胶
 sol-fa	10	.sɒl'fɑ:	n. 首调唱名法	v. 用唱名唱
 solace	6	'sɒlis	n. 安慰, 安慰之物	vt. 安慰, 抚慰, 给与安慰, 使轻松
-solaced	10	ˈsɔlɪst	v. 安慰, 慰藉( solace的过去分词 )
+solaced	6	ˈsɔlɪst	v. 安慰, 慰藉( solace的过去分词 )	n. 安慰, 安慰之物	vt. 安慰, 抚慰, 给与安慰, 使轻松
 solaceful	10	'sɔlәsfjl, -lis-	a. 充满慰藉的,带来安慰的
-solaces	10	ˈsɔlɪsiz	n. 安慰, 安慰物( solace的名词复数 )
-solacing	10	ˈsɔlɪsɪŋ	v. 安慰, 慰藉( solace的现在分词 )
+solaces	6	ˈsɔlɪsiz	n. 安慰, 安慰物( solace的名词复数 )
+solacing	6	ˈsɔlɪsɪŋ	v. 安慰, 慰藉( solace的现在分词 )	n. 安慰, 安慰之物	vt. 安慰, 抚慰, 给与安慰, 使轻松
 solana	9		n. 索拉纳（男子名）
 solander	10	sәj'lændә(r)	n. 索兰德盒(一种放文件、标本等的书状盒)
 solanum	10	sәu'leinәm	n. 茄	[化] 茄属
@@ -12229,31 +12229,31 @@ solaris	5		[计] Solaris操作系统
 solarise	10	'sәjlәraiz	v. <主英>=solarize
 solarism	10	'sәulәrizm	n. 太阳神话中心说
 solarium	8	sәu'lєәriәm	n. 日光浴室, 日晷	[医] 日光浴室
-solariums	10	səuˈlɛəriəmz	n. 日光浴室, 日晷( solarium的复数形式 )
+solariums	8	səuˈlɛəriəmz	n. 日光浴室, 日晷( solarium的复数形式 )
 solarization	9	.sәulәrai'zeiʃәn	n. 负感作用, 晒	[医] 日晒, 曝晒
 solarize	10	'sәulәraiz	vt. 使过度曝光, 晒	vi. 曝光过度
 solarizes	10	'səʊləraɪz	vt. 使…过度曝光	vi. 曝光过度
 solarizing	10	'səʊləraɪz	vt. 使…过度曝光	vi. 曝光过度
 solatia	10	souˊleiʃjә	solatium的复数形
 solatium	10	sәu'leiʃiәm	n. 赔偿, 赡养费, 抚慰金	[法] 贴偿费, 慰问金, 赔偿
-sold	8	sәuld	sell的过去式和过去分词
-sold out	8	səʊld aut	v. 卖光(sell-out的过去式和过去分词); 脱销; 演出（或比赛等的）满座; 背叛
+sold	1	sәuld	sell的过去式和过去分词	vt. 卖, 背叛, 销售, 出卖	vi. 卖, 销售	n. 卖, 推销术, 失望
+sold out	1	səʊld aut	v. 卖光(sell-out的过去式和过去分词); 脱销; 演出（或比赛等的）满座; 背叛
 sold-out	10	'səʊld'aʊt	a. （尤指门票等）全部预售完的
 soldan	10	'sɔldәn	n. (中世纪埃及等伊斯兰教国家的)苏丹
 solder	8	'sɒldә	n. 焊接剂, 接合物	v. 施以焊接, 焊合, 联结
 solderable	10	'sɔldәrәbl;'sɔdә-	a. 可软焊的
-soldered	9	ˈsɔdəd	v. （使）焊接, 焊合( solder的过去式和过去分词 )
+soldered	8	ˈsɔdəd	v. （使）焊接, 焊合( solder的过去式和过去分词 )
 solderer	10	'sɒldərər	焊工
-soldering	9	'sɔldәriŋ	[计] 锡焊	[化] 钎焊; 软钎焊
+soldering	8	'sɔldәriŋ	[计] 锡焊	[化] 钎焊; 软钎焊
 solderless	10	'sɒldəles	无焊料的，无焊剂的
-solders	10	ˈsɔdəz	n. 焊料, 焊锡( solder的名词复数 )	v. （使）焊接, 焊合( solder的第三人称单数 )
+solders	8	ˈsɔdəz	n. 焊料, 焊锡( solder的名词复数 )	v. （使）焊接, 焊合( solder的第三人称单数 )
 soldi	10	'sɔldi:,'sɔ:-	soldo的复数
 soldier	2	'sәuldʒә	n. 军人, 士兵, 兵蚁	vi. 从军, 尽职, 偷懒, 磨洋工
 soldier of fortune	3		雇佣军
 soldier on	2		迎着困难干, 坚持着干
-soldiered	10	'səʊldʒə	n. 军人；[昆] 兵蚁；懒汉；一片烤面包	vi. 当兵；磨洋工；坚持干；假称害病
+soldiered	2	'səʊldʒə	n. 军人；[昆] 兵蚁；懒汉；一片烤面包	vi. 当兵；磨洋工；坚持干；假称害病
 soldierfish	10	'səuldʒə,fiʃ	条纹天竺鲷
-soldiering	9	'sәuldʒәriŋ	n. 当兵
+soldiering	2	'sәuldʒәriŋ	n. 当兵
 soldierlike	10	'sәuldʒәlaik	a. 有军人样的, 雄纠纠的
 soldierly	9	'sәuldʒәli	a. 军人的, 像军人的, 适于军人的
 soldiership	10	'sәuldʒәʃip	n. 军人职务, 军事手腕
@@ -12263,7 +12263,7 @@ sole	3	sәul	n. 脚掌, 鞋底, 底部	a. 唯一的, 仅有的, 单独的, 独�
 sole leather	3		鞋底皮
 solebar	10	'sәjlbɑ:(r)	n. 车架纵梁,底部过梁
 solecism	9	'sɒlisizm	n. 语法错误, 失礼
-solecisms	10	'sɒlɪsɪz(ə)m	n. 语法错误, 文理不通；谬误, 失礼
+solecisms	9	'sɒlɪsɪz(ə)m	n. 语法错误, 文理不通；谬误, 失礼
 solecist	10	'sɒlisist	n. 违反语法者, 失礼者
 solecistic	10	.sɒli'sistik	a. 违反语法的, 失礼的
 solecize	10	'sɔlisaiz	vi.犯语法错误
@@ -12273,13 +12273,13 @@ solely	3	'sәulli	adv. 仅仅, 单独地
 solemn	5	'sɒlәm	a. 严肃的, 郑重的, 庄严的
 solemnify	10	sә'lemnifai	vt.使庄严,使严肃,使隆重,使神圣
 solemnise	10	'sɔlәmnaiz	vt. 隆重庆祝, 隆重纪念, 使庄严, 使严肃
-solemnities	10	səˈlemnɪti:z	n. 庄严( solemnity的名词复数 ); 严肃; 庄重; 庄严的举止
+solemnities	7	səˈlemnɪti:z	n. 庄严( solemnity的名词复数 ); 严肃; 庄重; 庄严的举止
 solemnity	7	sә'lemniti	n. 严肃, 一本正经	[法] 要式, 庄严的仪式, 严肃
 solemnization	10	.sɒlәmnai'zeiʃәn	n. 隆重庆祝, 举行仪式, 庄严化	[法] 仪式, 举行, 仪式
 solemnize	9	'sɒlәmnaiz	vt. 隆重地庆祝, 庄重举行, 使庄严
-solemnized	10	ˈsɔləmnaizd	v. 隆重庆祝( solemnize的过去分词 )
-solemnizes	10	ˈsɔləmnaiziz	v. 隆重庆祝( solemnize的第三人称单数 )
-solemnizing	10	ˈsɔləmnaizɪŋ	v. 隆重庆祝( solemnize的现在分词 )
+solemnized	9	ˈsɔləmnaizd	v. 隆重庆祝( solemnize的过去分词 )
+solemnizes	9	ˈsɔləmnaiziz	v. 隆重庆祝( solemnize的第三人称单数 )
+solemnizing	9	ˈsɔləmnaizɪŋ	v. 隆重庆祝( solemnize的现在分词 )
 solemnly	6		adv. 庄严地；严肃地
 solemnness	10	'sɒləmnɪs	n. 严肃, 认真
 solen	10	'sәulәn	n. 竹蛏
@@ -12291,7 +12291,7 @@ solepiece	10	'sәulpi:s	底座, 底板, 承担(扩散)柱[支柱]侧向压 力�
 soleplate	10	'sәulpleit	n. 熨斗底面, 基础底板	[化] 底板; 基础底板
 soleprint	10	'sәjlprint	n. 足底印
 soler	10	'sɒlər	钎焊剂
-soles	10	'sɔːles	n. 鞋底( sole的名词复数 ); 有...底的 -soled; 脚掌; 鳎（可食用比目鱼）
+soles	3	'sɔːles	n. 鞋底( sole的名词复数 ); 有...底的 -soled; 脚掌; 鳎（可食用比目鱼）
 soleus	9	'sәjliәs	[医] 比目鱼肌
 soley	9		n. (Soley)人名；(西)索莱；(英)索利；(土)索莱伊
 solfege	10	sɒl'feʒ	n. 唱名法
@@ -12301,15 +12301,15 @@ soli	10	'sәuli:	独奏曲, 独唱, 独奏, 独唱曲, 单独表演, 单飞, 单
 solicit	5	sә'lisit	v. 请求, 乞求, 招揽, 征求
 solicitant	10	sә'lisitәnt	n. 请求者, 征求者
 solicitation	6	sә.lisi'teiʃәn	n. 恳求, 恳请, 教唆, 诱惑
-solicitations	10	səˌlɪsɪˈˈteɪʃənz	n. 诱惑( solicitation的复数形式 ); 揽货; 恳切地要求; 游说
-solicited	9		a. 请求的
-soliciting	10	sə'lɪsɪtɪŋ	v. 恳求( solicit的现在分词 ); （指娼妇）拉客; 索求; 征求
+solicitations	6	səˌlɪsɪˈˈteɪʃənz	n. 诱惑( solicitation的复数形式 ); 揽货; 恳切地要求; 游说
+solicited	5		a. 请求的
+soliciting	5	sə'lɪsɪtɪŋ	v. 恳求( solicit的现在分词 ); （指娼妇）拉客; 索求; 征求
 solicitor	2	sә'lisitә	n. (英)律师, 初级律师, (美)法务官, (美)掮客, 游说者, (美)募捐者	[经] 募损者, 律师
-solicitors	10	səˈlisitəz	n. 初级律师( solicitor的复数形式 )
+solicitors	2	səˈlisitəz	n. 初级律师( solicitor的复数形式 )
 solicitorship	10	sә'lisitәʃip	n. 掮客(或推销员)的职务(或职责), 募捐者的职务(或职责)
 solicitous	7	sә'lisitәs	a. 关心的, 渴望的, 热切期望的, 十分讲究的
 solicitously	8	sə'lɪsɪtəslɪ	adv. 热心地, 热切地
-solicits	10	səˈlisits	v. 恳求( solicit的第三人称单数 ); （指娼妇）拉客; 索求; 征求
+solicits	5	səˈlisits	v. 恳求( solicit的第三人称单数 ); （指娼妇）拉客; 索求; 征求
 solicitude	8	sә'lisitju:d	n. 焦虑, 关心, 担心, 挂念, 渴望, 担心的事情
 solicitudes	10	səˈlɪsɪˌtu:dz	n. 关心，挂念，渴望( solicitude的名词复数 )
 solicitudinous	10	sә,lisi'tju:dinәs	a. 关心的,焦虑的,担忧的,挂念的
@@ -12330,15 +12330,15 @@ solider	9		机动战士
 solidi	10	'sɔlidai	solidus 的复数
 solidifiable	10	sә'lidifaiәbl	a. 可团结一致的, 能凝固的, 可变硬的, 可充实的
 solidification	9	sә.lidifi'keiʃәn	n. 团结, 凝固, 固体化	[化] 凝固
-solidified	9		a. 固化的, 变硬的；凝固的
-solidifies	10	sə'lɪdɪfaɪz	v. （使）成为固体, （使）变硬, （使）变得坚固( solidify的第三人称单数 ); 使团结一致; 充实
+solidified	5		a. 固化的, 变硬的；凝固的
+solidifies	5	sə'lɪdɪfaɪz	v. （使）成为固体, （使）变硬, （使）变得坚固( solidify的第三人称单数 ); 使团结一致; 充实
 solidify	5	sә'lidifai	v. (使)凝固, (使)团结, 巩固
-solidifying	10	sə'lɪdəfaɪŋ	v. （使）成为固体, （使）变硬, （使）变得坚固( solidify的现在分词 ); 使团结一致; 充实, 巩固; 具体化
+solidifying	5	sə'lɪdəfaɪŋ	v. （使）成为固体, （使）变硬, （使）变得坚固( solidify的现在分词 ); 使团结一致; 充实, 巩固; 具体化
 solidity	7	sә'liditi	n. 固体性, 坚硬, 坚固, 稳健, 体积
 solidlooking	10	ˊsɒlidlukiŋ	a. 看来生活得不错的
 solidly	6		adv. 坚硬地；坚固地；团结一致地
 solidness	9	'sɒlɪdnɪs	n. 坚硬, 厚重
-solids	10	'sɒlɪdz	n. 固体( solid的复数形式 ); 立体图形; 立方体; 硬粒
+solids	3	'sɒlɪdz	n. 固体( solid的复数形式 ); 立体图形; 立方体; 硬粒
 solidungular	10	sɔli'dʌŋ^julә	a. 单蹄的, 似马的, 马的
 solidungulate	10	,sɔli'dʌŋ^jjlit, -leit	a. 单蹄的, 似马的, 马的
 solidus	9	'sɒlidәs	n. 苏勒德斯(古罗马金币), 斜线	[化] 固相线
@@ -12349,7 +12349,7 @@ solifluction	10	,sɔli'flʌkʃәn, ,sәj-	n. 泥流, 泥流作用
 solifluxion	10	,sɔli'flʌkʃ(ә)n	n. 泥流, 泥流作用
 soligenous	10	sәj'lidʒәnәs	a. 由地面水流入(或地下水上升)造成的
 solihull	7		索利哈尔（地名, 英国）
-soliloquies	10	səˈlɪləkwi:z	n. 自言自语( soliloquy的名词复数 ); （戏剧中的）独白
+soliloquies	7	səˈlɪləkwi:z	n. 自言自语( soliloquy的名词复数 ); （戏剧中的）独白
 soliloquise	10	sә'lilәkwaiz	v. <主英> = soliloquize
 soliloquist	10	sә'lilәkwist	n. 独语者
 soliloquize	10	sә'lilәkwaiz	v. 自言自语, 独白
@@ -12389,7 +12389,7 @@ solo climbing	4		单人徒手攀岩（或登山）；单人攀登
 solodyne	10	'sәulәudain	只用一个电池组工作的接收机(线路)
 soloist	6	'sәulәuist	n. 独奏者, 独唱者
 soloistic	10	,sәjlәj'istik	a. 独唱的, 独奏的
-soloists	10	ˈsəʊləʊɪsts	n. 独唱者, 独奏者, 单飞者( soloist的复数形式 )
+soloists	6	ˈsəʊləʊɪsts	n. 独唱者, 独奏者, 单飞者( soloist的复数形式 )
 solomon	5	'sɒlәmәn	n. 所罗门(古以色列国王), 聪明人, 贤人	[计] 所罗门阵列处理机
 solomonic	9	,sɔlə'mɔnik	a. 所罗门王的；大智大慧的, 智的
 solomons	9		所罗门斯	所罗门人
@@ -12399,11 +12399,11 @@ solozone	10	'sәulәzәun	过氧化氢(商品名)
 solphone	10	'sɔlfәun	砜
 solpugid	10	sɔl'pju:dʒid	避日虫
 solstice	7	'sɒlstis	n. 至, 至日, 至点, 极限, 决定性时刻
-solstices	10	'sɒlstɪsɪz	n. 至, 至日, 至点( solstice的复数形式 )
+solstices	7	'sɒlstɪsɪz	n. 至, 至日, 至点( solstice的复数形式 )
 solstitial	10	sɒl'stiʃәl	a. 至的, 冬至的, 夏至的
 solubilisation	10	,sɔljubilai'zeiʃәn	n. <主英> = solubilization
 solubilise	10	'sɔljjbilaiz	v. <主英> = solubilize
-solubilities	10	,sɒljʊ'bɪlətɪ	n. 溶解度；可解决性
+solubilities	8	,sɒljʊ'bɪlətɪ	n. 溶解度；可解决性
 solubility	8	.sɒlju'biliti	n. 可溶性, 溶解度, 解决之可能性	[化] 溶解度
 solubilization	10	,sɔljjbilai'zeiʃәn; -li'z-	n. 增溶, 溶解	[化] 增溶作用
 soluble	6	'sɒljubl	a. 溶解的, 可溶解的, 可以解决的	[医] 溶解的, 可溶的
@@ -12430,16 +12430,16 @@ solvation	10	sɔl'veiʃən	n. [化学] 溶解；[化学] 溶剂化作用；溶�
 solvatochromism	10	,sɔlvәtә'krәumizm	溶剂化显色(现象)
 solve	2	sɒlv	vt. 解决, 付给, 溶解	vt. 求解	vi. 求解	[计] 求解
 solve a dilemma	4		摆脱困境
-solved	8		a. 解决了的
+solved	2		a. 解决了的
 solvellae	10	'sɔlvli:	溶片剂
 solvency	7	'sɒlvәnsi	n. 偿付能力, 溶解力	[法] 有清偿能力, 偿付能力, 支付能力
 solvent	4	'sɒlvәnt	n. 溶剂	a. 有偿付能力的, 有溶解力的
 solvent abuse	4	ˈsɔlvənt əˈbju:s	吸食强力胶的习惯
 solvent-free	10	'sɒlvəntfr'i:	无溶剂的
-solvents	10	'sɒlvənts	n. <化>溶剂( solvent的复数形式 )
+solvents	4	'sɒlvənts	n. <化>溶剂( solvent的复数形式 )	n. 溶剂	a. 有偿付能力的, 有溶解力的
 solver	7	'sɔlvә	[计] 解算机, 求解程序
-solves	10	sɔlvz	v. 解决( solve的第三人称单数 ); 解答; 解释; 揭示
-solving	5		v. 解决
+solves	2	sɔlvz	v. 解决( solve的第三人称单数 ); 解答; 解释; 揭示
+solving	2		v. 解决
 solvolyte	10	'sɔlvә,lait	溶剂分解(作用)产物
 solvolyze	10	'sɔlvәlaiz	加溶剂分解
 solvophilic	10	sɔlvә'filik	亲溶剂的
@@ -12453,7 +12453,7 @@ somaesthesis	10	səmi:s'θesɪs	躯体觉; 体感觉
 somali	6	sәu'mɑ:li	n. 索马里人
 somalia	5	sәu'mɑ:liә	n. 索马里
 somalian	8		a. , n. Somalia的变形
-somalis	10	səuˈmɑ:liz	n. （东非国家）索马里族（人）索马里语( Somali的复数形式 )
+somalis	6	səuˈmɑ:liz	n. （东非国家）索马里族（人）索马里语( Somali的复数形式 )
 somaplasm	10	'sәumәplæzәm	n. 体细胞原生质, 体细胞浆
 somascope	10	'sәumәskәup	n. 超声波检查仪
 somasteroid	10	sәj'mæstәrɔid	a. 体海星纲的,体海星亚纲的
@@ -12494,7 +12494,7 @@ somberness	9		n. 暗淡；昏暗
 sombre	5	'sɔmbә(r)	a. 昏暗的, 阴沉的, 阴暗的, 忧郁的, 暗淡的, 浅黑的
 sombrely	8	'sɔmbəli	adv. 昏暗地；阴沉沉地；忧郁地；严肃地
 sombrero	8	sɒm'brerәu	n. 阔边帽
-sombreros	10	sɔmˈbrɛərəuz	n. （墨西哥的）宽边帽( sombrero的复数形式 )
+sombreros	8	sɔmˈbrɛərəuz	n. （墨西哥的）宽边帽( sombrero的复数形式 )
 sombrous	10	'sɔmbrәs	a. 昏暗的, 阴沉的
 some	1	sʌm	pron. 一些, 一部分, 若干	adv. 大约	a. 一些的, 少许的, 某一的
 some day	1		来日
@@ -12519,9 +12519,9 @@ someones	10	'sʌmwʌn	pron. 有人, 某人
 someplace	5	'sʌmpleis	adv. 在某处	n. 某处
 somers	9		n. 萨默斯（姓氏）
 somersault	7	'sʌmәsɒ:lt	n. 筋斗	vi. 翻筋斗
-somersaulted	10	ˈsʌməˌsɔ:ltid	v. 翻筋斗( somersault的过去式和过去分词 )
-somersaulting	10	ˈsʌməˌsɔ:ltɪŋ	v. 翻筋斗( somersault的现在分词 )
-somersaults	10	ˈsʌməˌsɔ:lts	n. 翻筋斗( somersault的名词复数 )	v. 翻筋斗( somersault的第三人称单数 )
+somersaulted	7	ˈsʌməˌsɔ:ltid	v. 翻筋斗( somersault的过去式和过去分词 )
+somersaulting	7	ˈsʌməˌsɔ:ltɪŋ	v. 翻筋斗( somersault的现在分词 )
+somersaults	7	ˈsʌməˌsɔ:lts	n. 翻筋斗( somersault的名词复数 )	v. 翻筋斗( somersault的第三人称单数 )
 somerset	4	'sʌmәsit. -set	n. 有衬垫的马鞍（独腿者乘坐的）
 somerset island	4		索默塞特岛(加拿大北部岛屿)
 somerton	9		n. (Somerton)人名；(英)萨默顿
@@ -12603,7 +12603,7 @@ sonar	6	'sәunɑ:	n. 声纳	[计] 声纳
 sonarman	10	'sәjnɑ:mæn	n. 声纳兵
 sonastretcher	10	'sәunә,stretʃә	记录语言用的延时器
 sonata	7	sә'nɑ:tә	n. 奏鸣曲
-sonatas	10	sə'nɑ:təz	n. <音>奏鸣曲( sonata的复数形式 )
+sonatas	7	sə'nɑ:təz	n. <音>奏鸣曲( sonata的复数形式 )	n. 奏鸣曲
 sonatina	10	.sɒnә'ti:nә	n. 小奏鸣曲
 sonation	10	sәj'neiʃәn	n. 发音
 soncoya	10	'sɔn'kɔiә	紫番荔枝
@@ -12622,7 +12622,7 @@ song hit	1		大受欢迎的歌曲,流行歌曲
 song-book	10	'sɔŋbuk, 'sɔ:ŋ-	n. 歌集；歌谣集
 song-writer	10	'sɒŋraɪtə	n. 流行歌曲的作者；歌曲作家
 songbird	7	'sɒŋbә:d	n. 燕雀, 歌鸟, 女歌手
-songbirds	10	ˈsɔŋbə:dz	n. 鸣禽( songbird的复数形式 ); 鸣鸟; 女歌手; <俚>告密者
+songbirds	7	ˈsɔŋbə:dz	n. 鸣禽( songbird的复数形式 ); 鸣鸟; 女歌手; <俚>告密者
 songbook	8	'sɒŋbuk	n. 歌谣集, 歌集
 songcraft	10	'sɔŋkrɑ:ft; 'sɔ:ŋkræft	n. 诗歌创作方法,作诗技巧
 songfest	10	'sɒŋfest	n. 民谣歌唱大会
@@ -12637,13 +12637,13 @@ songsmith	10	'sɒŋsmiθ	n. 作曲家
 songster	9	'sɒŋstә	n. 歌手, 作曲者, 诗人, 鸣禽
 songstress	8	'sɒŋstris	n. 女歌手, 女诗人
 songwriter	6		n. 流行歌曲的作者
-songwriters	10	ˈsɔ:ŋˌraɪtəz	n. 歌词作者, 歌曲的词曲作者( songwriter的复数形式 )
+songwriters	6	ˈsɔ:ŋˌraɪtəz	n. 歌词作者, 歌曲的词曲作者( songwriter的复数形式 )
 songwriting	7		歌曲创作
 sonia	6		n. 索尼亚（女子名）
 sonic	6	'sɒnik	a. 音波的, 音速的, 声音的	[电] 音波
 sonically	9		adv. sonic的变形
 sonicleaning	10	'sɔni,kli:niŋ	超声波清洗
-sonics	10	'sɔniks	n. 声能学
+sonics	6	'sɔniks	n. 声能学
 soniferous	10	sәu'nifәrәs	a. 发声音的, 有响声的, 传声的
 sonification	10	,sɔnifi'keiʃәn	发音
 sonim	10	'sɔnim	(=solid nonmetallic impurity) 固体非金属杂物, 夹灰, 夹砂
@@ -12659,7 +12659,7 @@ sonneteering	10	,sɒnɪ'tɪə	n. 拙劣诗人；十四行诗人	vt. 写十四行
 sonneter	10	'sɒnɪt	【韵律学】	n. 十四行诗	vi. 写作十四行诗
 sonnetist	10	'sɔnitist	n. 十四行诗作者, 小诗人, 拙劣诗人
 sonnetize	10	'sɒnitaiz	v. 写十四行诗
-sonnets	10	ˈsɔnɪts	n. 十四行诗( sonnet的名词复数 )
+sonnets	6	ˈsɔnɪts	n. 十四行诗( sonnet的名词复数 )
 sonny	7	'sʌni	n. 宝贝, 小家伙
 sonobuoy	10	'sɒnәbɒi	n. 声纳浮标	[电] 音响标记
 sonochemical	10	,sɔnәj'kemikәl, ,sәj-	a. 声化学的,由声化学现象产生的
@@ -12711,14 +12711,14 @@ sooner	3	'su:nә	n. (美)(非正式)抢先占有土地者, 抢先而获得不正
 sooner or later	3		迟早
 soonest	8	su:nɪst	a. 不久( soon的最高级 ); 即刻; 早; 快
 soot	6	sut	n. 煤烟, 炭黑色	vt. 熏以煤烟
-sooted	10	sʊtid	v. 煤烟, 烟灰( soot的过去分词 )
+sooted	6	sʊtid	v. 煤烟, 烟灰( soot的过去分词 )	n. 煤烟, 炭黑色	vt. 熏以煤烟
 sooterkin	10	'sutəkin; 'su:-	n. [古语] 胎盘；流产的计划(或事情)；不完美的文学作品
 sootfall	10	'sjtfɔ:l, 'su:-	n. (工业区的)煤烟降落(量)
 sooth	9	su:θ	n. 真实	a. 真实的
 soothe	5	su:ð	vt. 缓和, 使安静, 安慰, 奉承	vi. 起安慰作用
-soothed	10	su:ðd	v. 安慰( soothe的过去式和过去分词 ); 抚慰; 使舒服; 减轻痛苦
+soothed	5	su:ðd	v. 安慰( soothe的过去式和过去分词 ); 抚慰; 使舒服; 减轻痛苦
 soother	9	'su:ðә	n. 抚慰者, 橡皮奶头
-soothes	10	su:ðz	v. 安慰( soothe的第三人称单数 ); 抚慰; 使舒服; 减轻痛苦
+soothes	5	su:ðz	v. 安慰( soothe的第三人称单数 ); 抚慰; 使舒服; 减轻痛苦
 soothfast	10	sʊθ'fɑ:st	忠实的, 可靠的, 真实的
 soothing	5	'su:ðiŋ	a. 抚慰的, 使人宽心的	[医] 缓解的, 安抚的
 soothingly	8	su:ðɪŋlɪ	adv. 抚慰地, 安慰地; 镇痛地
@@ -12728,9 +12728,9 @@ soothsayer	8	'su:θseiә	n. 预言者, 占卜者, 预测未来者, 螳螂
 soothsaying	10	'su:θseiiŋ	n. 占卜, 预言
 sootily	10	'sutili	adv. 熏得乌黑地
 sootiness	10	'sutinis	n. 烟熏
-sooting	10	sʊtɪŋ	v. 煤烟, 烟灰( soot的现在分词 )
+sooting	6	sʊtɪŋ	v. 煤烟, 烟灰( soot的现在分词 )	n. 煤烟, 炭黑色	vt. 熏以煤烟
 sootlike	10	'su:tlaik	a. 似煤烟的,似煤炱的
-soots	10	sʊts	v. 煤烟, 烟灰( soot的第三人称单数 )
+soots	6	sʊts	v. 煤烟, 烟灰( soot的第三人称单数 )	n. 煤烟, 炭黑色	vt. 熏以煤烟
 sooty	7	'suti	a. 煤烟熏黑的, 乌黑的
 sop	8	sɒp	n. 面包片, 湿透的东西, 一滩(液体), 小贿赂, 懦夫	vt. 浸湿, 吸水, 贿赂	vi. 渗透, 湿透
 sopaipilla	10	,sәjpai'pi:ljә	n. 油炸蜜糕(一种甜点心)
@@ -12750,11 +12750,11 @@ sophistical	10	sә'fistikәl	a. 诡辩的, 诡辩法的, 古代诡辩派的
 sophisticate	8	sә'fistikeit	n. 久经世故的人, 精于...之道的人	vt. 篡改, 曲解, 使变得世故, 掺合, 弄复杂	vi. 诡辩
 sophisticated	3	sә'fistikeitid	a. 复杂的, 久经世故的	[法] 尖端的, 高级的, 非常有经验的
 sophisticatedly	10	sәˊfistikeitidli	adv. 老练地,老于世故地
-sophisticates	10	səˈfɪstɪˌkeɪts	n. 老于世故的人( sophisticate的名词复数 ); 见多识广的人
-sophisticating	10	sə'fɪstɪkeɪt	vt. 弄复杂；使变得世故；曲解	n. 久经世故的人；精通者	vi. 诡辩
+sophisticates	8	səˈfɪstɪˌkeɪts	n. 老于世故的人( sophisticate的名词复数 ); 见多识广的人
+sophisticating	8	sə'fɪstɪkeɪt	vt. 弄复杂；使变得世故；曲解	n. 久经世故的人；精通者	vi. 诡辩
 sophistication	5	sә.fisti'keiʃәn	n. 诡辩, 老于世故, 复杂(性)	[医] 掺假
 sophisticator	10	sә'fistikeitә(r)	n. 搀杂者, 诡辩者
-sophistries	10	ˈsɔfɪstri:z	n. 诡辩术( sophistry的复数形式 ); （一次）诡辩
+sophistries	8	ˈsɔfɪstri:z	n. 诡辩术( sophistry的复数形式 ); （一次）诡辩
 sophistry	8	'sɒfistri	n. 诡辩	[法] 诡辩, 辩术, 诡辩法
 sophocarpine	10	sәufә'kɑ:pi:n	槐果碱
 sophocarpinol	10	,sәufә'kɑ:pinɔl	槐子壳醇
@@ -12775,16 +12775,16 @@ soporiferous	10	sәupә'rifәrәs	a. 引起酣睡的, 催眠的	[医] 引起迷�
 soporific	8	.sәupә'rifik	a. 催眠的, 想睡的, 令人麻木不仁的	n. 催眠剂, 安眠药
 soporose	10	'sɔpәrәus	a. 迷睡的, 酣睡的	[医] 迷睡的
 soporous	10	'sәupәrәs	a. 酣睡的	[医] 迷睡的
-sopped	10	sɔpt	a. 湿透的,浸透的
-soppier	10	ˈsɔpi:ə	a. <非正>一味情意缠绵的, 感情过于丰富的, 多愁善感的( soppy的比较级 )
+sopped	8	sɔpt	a. 湿透的,浸透的
+soppier	8	ˈsɔpi:ə	a. <非正>一味情意缠绵的, 感情过于丰富的, 多愁善感的( soppy的比较级 )
 sopping	8	'sɒpiŋ	a. 浑身湿透的
 soppy	8	'sɒpi	a. 浑身湿透的, 多雨的, 假情假义的
 soprani	10	sә'prɑ:ni:, -'præ-	soprano 的复数
 sopranino	10	'sәuprә'ni:nәu	a. (乐器)高音的
 sopranist	10	sә'prɑ:nist, -'præ-	n. 女高音歌手, 唱最高音者
 soprano	6	sә'prænәu	n. 女高音, 最高音部, 女高音歌手	a. 女高音的
-sopranos	10	səˈprænəʊz	n. 女高音（部）( soprano的名词复数 ); 女高音歌手; 唱最高音者
-sops	10	'sɒps	n. 用以慰藉或讨好某人的事物( sop的名词复数 ); 泡湿的面包片等	v. 将（面包等）在液体中蘸或浸泡( sop的第三人称单数 ); 用海绵、布等吸起（液体等）
+sopranos	6	səˈprænəʊz	n. 女高音（部）( soprano的名词复数 ); 女高音歌手; 唱最高音者
+sops	8	'sɒps	n. 用以慰藉或讨好某人的事物( sop的名词复数 ); 泡湿的面包片等	v. 将（面包等）在液体中蘸或浸泡( sop的第三人称单数 ); 用海绵、布等吸起（液体等）
 sopwith	9		索普威斯（人名）
 sor	9		abbr. 特殊操作要求（Specific Operating Requirement）
 soralium	10	sә'ræliәm	粉芽堆
@@ -12795,7 +12795,7 @@ sorbed	10	sɔːb	vt. 吸附；吸收	n. 山梨（树）
 sorbefacient	10	.sɒ:bi'feiʃәnt	a. 促进吸收的, 吸收的, 吸附的	n. 吸收促进剂, 吸收体, 吸附体
 sorbent	10	'sɒ:bәnt	n. 吸附剂, 吸着作用	[化] 吸着剂
 sorbet	7	'sɔ:bәt	n. 加果汁的冰水
-sorbets	10	ˈsɔ:bəts	n. 果汁冰糕( sorbet的复数形式 )
+sorbets	7	ˈsɔ:bəts	n. 果汁冰糕( sorbet的复数形式 )	n. 加果汁的冰水
 sorbierite	10	'sɔ:biәrait	山梨醇
 sorbinose	10	'sɔ:binәus	(=sorbose)山梨糖
 sorbitan	10	'sɔ:bitәn	山梨聚糖
@@ -12807,10 +12807,10 @@ sorbonne	7	sɔ:'bɔn	n. 索邦神学院(巴黎大学的前身),巴黎大学
 sorboside	10	'sɔ:bәsaid	山梨糖酐
 sorbus	9	'sɔ:bәs	山梨
 sorcerer	7	'sɒ:sәrә	n. 男巫士, 魔术师	[法] 男巫师, 魔法师
-sorcerers	10	'sɔ:sərəz	n. 男巫, 方士, 施魔法者( sorcerer的复数形式 )
+sorcerers	7	'sɔ:sərəz	n. 男巫, 方士, 施魔法者( sorcerer的复数形式 )
 sorceress	8	'sɔ:sәris	n. 女巫女术士, 女魔术师
-sorceresses	10	ˈsɔ:sərisiz	n. 女魔法师, 女巫( sorceress的复数形式 )
-sorceries	10	'sɔːs(ə)rɪ	n. 魔术, 巫术
+sorceresses	8	ˈsɔ:sərisiz	n. 女魔法师, 女巫( sorceress的复数形式 )
+sorceries	7	'sɔːs(ə)rɪ	n. 魔术, 巫术
 sorcerize	10	'sɔ:sәraiz	vt.用魔法改变
 sorcerous	10	'sɔ:sərəs	a. 巫术的, 妖术的; 施用巫术(或妖术)的
 sorcery	7	'sɒ:sәri	n. 巫术, 魔术	[法] 巫术
@@ -12863,7 +12863,7 @@ sorrow	4	'sɒrәu	n. 悲伤, 哀惜, 不幸	vi. 悲伤, 懊悔, 遗憾
 sorrowful	7	'sɒrәuful	a. 悲伤的
 sorrowfully	8	'sɒrəʊfəlɪ	adv. 伤心地, 悲伤地
 sorrowing	9	'sɒrəʊ	n. 悲伤；懊悔；伤心事	vi. 懊悔；遗憾；感到悲伤	vt. 为…悲痛
-sorrows	10	'sɔrəuz	n. 悲痛( sorrow的名词复数 ); 遗憾; 不幸的事; 忧患
+sorrows	4	'sɔrəuz	n. 悲痛( sorrow的名词复数 ); 遗憾; 不幸的事; 忧患
 sorry	1	'sɒri	a. 难过的, 悲哀的, 遗憾的
 sorry for	1		为…感到可惜
 sort	1	sɒ:t	n. 种类, 方式, 品质, 态度, 举止	vt. 分类, 排序, 挑选	vi. 交往, 协调	[计] 排序; DOS外部命令:从标准输入设备接收数据, 整个数据输入完后
@@ -12880,13 +12880,13 @@ sort-outs	10	'sɔ:taut	n. 清理；整理
 sorta	9	'sɔ:tә	adv. 有几分地
 sortable	10	'sɒ:tәbl	a. 可分类的
 sortation	10	sɔ:'teiʃәn	n. 分类
-sorted	9	'sɔ:tid	a. 分选的；分类的；挑选的
+sorted	1	'sɔ:tid	a. 分选的；分类的；挑选的
 sorter	8	'sɒ:tә	n. 从事分类的人, 分拣的人	[计] 分类机; 分类人员
 sortes	10	'sɔ:ti:z	[复] <拉> n.任意抽翻占卜法(任意抽翻基督教《圣经》或经典书籍中字句以占卜吉凶)
 sortie	6	'sɒ:ti:	n. 出击, 突围
-sorties	10	ˈsɔ:ti:z	n. 出击, 突击( sortie的复数形式 ); 到陌生或环境不亲切的地方的短暂旅行	v. 出击, 突击( sortie的第三人称单数 ); 到陌生或环境不亲切的地方的短暂旅行
+sorties	6	ˈsɔ:ti:z	n. 出击, 突击( sortie的复数形式 ); 到陌生或环境不亲切的地方的短暂旅行	v. 出击, 突击( sortie的第三人称单数 ); 到陌生或环境不亲切的地方的短暂旅行
 sortilege	10	'sɒ:tilidʒ	n. 抽签决定, 巫术
-sorting	7	'sɔ:tiŋ	[计] 排序	[经] 分类拣选, 整理
+sorting	1	'sɔ:tiŋ	[计] 排序	[经] 分类拣选, 整理
 sortita	10	sɔ:'ti:tә	n. (歌剧主角上场所唱的)出场咏叹调
 sortition	10	sɒ:'tiʃәn	n. 抽签
 sorus	10	'sәurәs	n. 孢子堆
@@ -12904,7 +12904,7 @@ soteriology	9	sәtiәri'ɔlәdʒi	n. [宗]耶稣救世学, 救世神学
 soterocyte	10	'sɔtәrәsait	血小板
 sotheby	5		n. 苏富比；索斯比（拍卖公司名, 等于Sotheby's）
 soto	9		n. 索托（手表品牌）
-sots	10	sɔts	n. 苏刺艺术(一种持不同政见的讽刺社会主义现实主义风格的苏维埃艺术形式)
+sots	8	sɔts	n. 苏刺艺术(一种持不同政见的讽刺社会主义现实主义风格的苏维埃艺术形式)
 sotted	10	'sɔtid	a. 醉得稀里胡涂的,麻木迟钝的
 sottish	10	'sɒtiʃ	a. 酗酒的, 酒徒的, 糊涂的, 粗鲁的	[法] 饮酒过多而糊涂的, 滥喝酒的, 酒徒的
 sou	8	su:	n. 苏（昔日法国之一种铜币）；无价值之物
@@ -12918,13 +12918,13 @@ soucar	10	'sajkɑ:(r)	n. (印度的)银行家,放债人
 souchong	10	'su:'ʃɔŋ, -tʃɔŋ	n. 小种茶, 一种中国红茶
 souesite	10	'su:ә,sait	铁镍齐
 souffle	7	'su:fl	n. 杂音	[医] 杂音, 吹气音
-souffles	10	'suːf(ə)l	n. 吹气音；[临床] 杂音
+souffles	7	'suːf(ə)l	n. 吹气音；[临床] 杂音
 soufflons	10	'su:flәnz	薄皮茧
 sough	9	sau	n. 飒飒声	vi. 飒飒响, 哗哗地响
-soughed	10	saud	v. 飒飒而鸣, 哗拉哗拉地响( sough的过去式 )
-soughing	10	sauɪŋ	v. 飒飒而鸣, 哗拉哗拉地响( sough的现在分词 )
-soughs	10	sauz	v. 飒飒而鸣, 哗拉哗拉地响( sough的第三人称单数 )
-sought	7	sɒ:t	seek的过去式和过去分词
+soughed	9	saud	v. 飒飒而鸣, 哗拉哗拉地响( sough的过去式 )
+soughing	9	sauɪŋ	v. 飒飒而鸣, 哗拉哗拉地响( sough的现在分词 )
+soughs	9	sauz	v. 飒飒而鸣, 哗拉哗拉地响( sough的第三人称单数 )
+sought	1	sɒ:t	seek的过去式和过去分词	vt. 寻求, 寻找, 探索, 追求, 搜索, 请求	vi. 寻找, 搜索	[计] 查找
 sought-after	7	'sɔ:tɑ:ftə	a. 很吃香的, 广受欢迎的
 souk	8	su:k	n. （穆斯林国家的）露天剧场
 soukous	10	'saʊkəs	n. 索卡斯（一种中非舞曲, 糅和拉丁美洲音乐节奏的成分）
@@ -12969,7 +12969,7 @@ sound out	1		试探
 sound perception	2	saund pəˈsepʃən	声音感觉; 声觉
 sound pollution	3		噪音污染
 sound projection	4	saund prəˈdʒekʃən	声投射，声辐射
-sound recording	3	saund rɪˈkɔ:dɪŋ	录音
+sound recording	1	saund rɪˈkɔ:dɪŋ	录音
 sound reflection	3	saund riˈflekʃən	声反射
 sound reproduction	4	saund ˌri:prəˈdʌkʃən	放声，声重发，（电影）还音; 放音
 sound shift	2	saund ʃift	语音演变
@@ -12989,12 +12989,12 @@ soundblaster	10	ˊsaundblaːstә	n. 声霸卡
 soundboard	9	'saʊndbɔ:d	n. 共鸣板, 响板; 音板
 soundbox	10	ˈsaʊndbɒks	n. 共鸣箱
 soundcard	10	'saʊndkɑ:d	n. 声卡
-sounded	9		vbl. 听起来
-sounder	8	'saundә	n. 发声者, 鸣响的东西, 音响发声器, 测深员	[电] 音响器
+sounded	1		vbl. 听起来
+sounder	1	'saundә	n. 发声者, 鸣响的东西, 音响发声器, 测深员	[电] 音响器
 soundful	10	'sajndfjl	a. 充满声音的, 音调悦耳的
-sounding	6	'saundiŋ	a. 发出声音的, 响亮的, 夸大的, 听上去堂皇的, 夸张的	n. 测深, 水深测量, 探空, 试探, 调查, 搜集意见
+sounding	1	'saundiŋ	a. 发出声音的, 响亮的, 夸大的, 听上去堂皇的, 夸张的	n. 测深, 水深测量, 探空, 试探, 调查, 搜集意见
 sounding-board	10	'saʊndɪŋb'ɔ:d	n. 共鸣板
-soundings	10	'saʊndɪŋz	n. 探通术( sounding的复数形式 )
+soundings	1	'saʊndɪŋz	n. 探通术( sounding的复数形式 )	a. 发出声音的, 响亮的, 夸大的, 听上去堂皇的, 夸张的	n. 测深, 水深测量, 探空, 试探, 调查, 搜集意见
 soundless	8	'saundlis	a. 无声的, 完全静寂的, 静悄悄的
 soundlessly	7	'saundlisli	adv. 无声地, 完全静寂地, 静悄悄地
 soundly	6	'saundli	adv. 完全地, 健全地, 坚牢地
@@ -13002,12 +13002,12 @@ soundman	9	'saʊndmæn	n. 负责音响效果的人
 soundmark	10	ˊsaundmaːk	n. 音标
 soundness	7	'saundnis	n. 完全坚固, 稳固, 公正	[机] 无疵
 soundproof	8	'saundpru:f	a. 隔音的
-soundproofed	10	ˈsaʊndˌpru:ft	v. 给（房屋等）装以隔音设备, 使隔音( soundproof的过去式和过去分词 )
-soundproofing	9	saʊndp'ru:fɪŋ	v. 给（房屋等）装以隔音设备, 使隔音( soundproof的现在分词 ); 消声
-soundproofs	10	ˈsaʊndˌpru:fs	n. 隔音的( soundproof的名词复数 ); 给（房屋等）装以隔音设备, 使隔音	v. 给（房屋等）装以隔音设备, 使隔音( soundproof的第三人称单数 )
+soundproofed	8	ˈsaʊndˌpru:ft	v. 给（房屋等）装以隔音设备, 使隔音( soundproof的过去式和过去分词 )
+soundproofing	8	saʊndp'ru:fɪŋ	v. 给（房屋等）装以隔音设备, 使隔音( soundproof的现在分词 ); 消声
+soundproofs	8	ˈsaʊndˌpru:fs	n. 隔音的( soundproof的名词复数 ); 给（房屋等）装以隔音设备, 使隔音	v. 给（房屋等）装以隔音设备, 使隔音( soundproof的第三人称单数 )
 soundscape	9	'saundskeip	n. 音响范围
 soundtrack	5		n. 声迹, 声槽, 声带
-soundtracks	10	ˈsaʊndˌtræks	n. 声道, 音带, 声迹( soundtrack的复数形式 )
+soundtracks	5	ˈsaʊndˌtræks	n. 声道, 音带, 声迹( soundtrack的复数形式 )
 soup	3	su:p	n. 汤, 马力	vt. 加速, 增加马力
 soup and fish	3		晚礼服
 soup bowl	3	su:p bəul	汤碗
@@ -13021,7 +13021,7 @@ soupcon	9	su:p'sɒŋ	n. 细微的痕迹, 少许, 些微, 点滴暗示
 soupery	10	'su:pәri	[美]餐厅, 食堂
 soupiness	10	'su:pinis	n. <口>多愁善感,伤感
 souping	10	'su:pɪŋ	vt. 加大马力（soup的现在分词形式）
-soups	10	su:ps	n. 汤, 羹( soup的名词复数 )
+soups	3	su:ps	n. 汤, 羹( soup的名词复数 )
 soupspoon	10	'su:pspu:n	n. 汤匙
 soupy	8	'su:pi	a. 汤汁一样的, 糊状的, 雾浓的
 sour	4	'sauә	a. 酸的, 酸臭的, 发酵的, 愠怒的, 讨厌的, 拙劣的, 不健全的	vi. 变酸, 发酵, 厌烦, 变坏	vt. 使变酸, 使失望	n. 酸味, 酸饮料
@@ -13041,21 +13041,21 @@ source	1	sɒ:s	n. 来源, 水源, 根源, 原始资料, 源	[计] 来源, 源程
 source in	1		源盘
 source of energy	1		能源
 sourcebook	8	'sɔ:sbjk	n. 原始资料(集),资料读物
-sourced	10	sɔ:st	a. 有来源的, 有出处的
+sourced	1	sɔ:st	a. 有来源的, 有出处的
 sourceless	9		a. source的变形
-sources	8		n. 输入源；发起者；来源（source的复数）
-sourcing	9		[电] 纯源化
+sources	1		n. 输入源；发起者；来源（source的复数）	n. 来源, 水源, 根源, 原始资料, 源	[计] 来源, 源程序
+sourcing	1		[电] 纯源化
 sourcrout	10	'sajәkrajt	n. 泡菜
 sourdine	10	suә'di:n	n. 噪音抑制器, 弱音器
 sourdough	8	'sajәdәj	n. 含酵母的面团
-soured	8	ˈsauəd	v. （使某物）变酸, 变馊, （使某人）阴郁( sour的过去式和过去分词 ); 关系、态度、人等（使）变坏, 恶化
-souring	9		v. 变酸；发酵；变质（sour的现在分词）
+soured	4	ˈsauəd	v. （使某物）变酸, 变馊, （使某人）阴郁( sour的过去式和过去分词 ); 关系、态度、人等（使）变坏, 恶化
+souring	4		v. 变酸；发酵；变质（sour的现在分词）	a. 酸的, 酸臭的, 发酵的, 愠怒的, 讨厌的, 拙劣的, 不健全的	vi. 变酸, 发酵, 厌烦, 变坏	vt. 使变酸, 使失望
 sourish	10	'sauәriʃ	a. 微酸的
 sourkrout	10	'sajәkrajt	n. 泡菜
 sourly	8	'sauәli	adv. 性情乖僻地, 阴郁地, 坏心眼地
 sourness	8	'sauәnis	n. 酸味, 性情乖僻, 坏心眼
 sourpuss	9	'sauәpus	n. 整天绷着脸的人, 讨人嫌的家伙
-sours	10	ˈsauəz	v. （使某物）变酸, 变馊, （使某人）阴郁( sour的第三人称单数 ); 关系、态度、人等（使）变坏, 恶化
+sours	4	ˈsauəz	v. （使某物）变酸, 变馊, （使某人）阴郁( sour的第三人称单数 ); 关系、态度、人等（使）变坏, 恶化
 soursop	10	'sajәsɔp	n. 刺果番荔枝
 sourwood	9		[医] 酸浆树
 sous	9		n. 苏斯（摩洛哥地区）
@@ -13064,8 +13064,8 @@ sousa	9		苏萨（人名）
 sousaphone	9	'su:zәfәun	n. 苏萨号
 souse	9	saus	n. 溅落, 浸入, 腌渍用盐汁, 腌制物, 浸水	vt. 把...浸如水中, 腌制, 弄醉	vi. 被浸透, 喝醉	adv. 扑通一声地, 出其不意地
 soused	10	saʊst	a. 喝醉的, 醉酒的	v. 将（某人或某物）投入或浸入水中, 将水泼在…上( souse的过去式 ); 腌制（鱼等）
-souses	10	saʊsiz	v. 将（某人或某物）投入或浸入水中, 将水泼在…上( souse的第三人称单数 ); 腌制（鱼等）
-sousing	10	saʊsɪŋ	v. 将（某人或某物）投入或浸入水中, 将水泼在…上( souse的现在分词 ); 腌制（鱼等）
+souses	9	saʊsiz	v. 将（某人或某物）投入或浸入水中, 将水泼在…上( souse的第三人称单数 ); 腌制（鱼等）
+sousing	9	saʊsɪŋ	v. 将（某人或某物）投入或浸入水中, 将水泼在…上( souse的现在分词 ); 腌制（鱼等）
 souslik	10	'su:slik	n. =suslik
 souston	10	'su:stәn	多次波消去法
 soutache	10	su:'tɑ:ʃ	n. 饰带
@@ -13134,7 +13134,7 @@ southern hemisphere	4	ˈsʌðən ˈhemiˌsfiə	n. 南半球
 southern ocean	2		南冰洋	南大洋
 southern states	2		美国南方诸州
 southerner	7	'sʌðәnә	n. 南方人
-southerners	10	ˈsʌðənəz	n. 南方人, 居住在南方的人( southerner的复数形式 )
+southerners	7	ˈsʌðənəz	n. 南方人, 居住在南方的人( southerner的复数形式 )
 southernization	10	,sʌðәnai'zeiʃәn; -ni'z-	n. 南方化(过程)
 southernly	10	'sʌðәnli	a. 在南方的, 向南方的, 来自南方的	adv. 在南方, 向南方, 来自南方	n. 南风
 southernmost	7	'sʌð(ә)nmәjst	a. 最南的
@@ -13166,7 +13166,7 @@ southwood	9		索思伍德（人名）
 southworth	9		n. (Southworth)人名；(英)索思沃思
 soutirage	10	'sautiridʒ	厚煤层双输送机液压支架
 souvenir	5	.su:vә'niә	n. 纪念品
-souvenirs	8	su:və'nɪəz	n. 纪念品( souvenir的名词复数 )
+souvenirs	5	su:və'nɪəz	n. 纪念品( souvenir的名词复数 )
 souvlaki	10	su:v'lɑ:ki	<希> n.= shish kebab
 souvlakia	10	su:v'leɪkjə	n. 烤羊肉串, 串型多晶结构
 souza	9		n. (Souza)人名；(西、葡)索萨；(法)苏扎
@@ -13178,8 +13178,8 @@ sovereign	5	'sɒvrin	n. 元首, 独立国	a. 具有主权的, 至高无上的, �
 sovereign authority	5		主权,最高权力
 sovereign good	5		至善至美
 sovereign remedy	5		特效药,灵丹妙药
-sovereigns	10	ˈsɔvrinz	n. 君主( sovereign的复数形式 ); 国王; 女王; 旧时价值为一镑的英国金币
-sovereignties	10	ˈsɔvərɪnti:z	n. 最高统治权( sovereignty的名词复数 ); 君权; 国家的主权; 独立自主
+sovereigns	5	ˈsɔvrinz	n. 君主( sovereign的复数形式 ); 国王; 女王; 旧时价值为一镑的英国金币
+sovereignties	4	ˈsɔvərɪnti:z	n. 最高统治权( sovereignty的名词复数 ); 君权; 国家的主权; 独立自主
 sovereignty	4	'sɒvrәnti	n. 主权, 独立国	[法] 主权, 主权国家, 统治权
 soviet	1	'sәuviәt	n. 代表会议, 苏维埃, 苏联	a. 苏维埃的, 苏联的
 soviet russia	3		n. 苏联
@@ -13212,16 +13212,16 @@ sowens	10	'sәuәnz, su:-	[复] n.[用作单或复] <苏格兰><爱尔兰>(用�
 sower	9	'sәuә	n. 播种者, 播种机, 四下传播的人
 sowerby	8		n. (Sowerby)人名；(英)索尔比
 soweto	8	sɔ:'wetj	索韦托[南非]
-sowing	7	'sәuiŋ	播种
-sown	10	sәun	sow的过去分词
-sows	10	səuz	v. 播（种）, 播种于( sow的第三人称单数 ); 灌输; 激起; 散布
+sowing	4	'sәuiŋ	播种
+sown	4	sәun	sow的过去分词	n. 母猪, 懒胖女人	vt. 播种, 散布, 使密布	vi. 播种
+sows	4	səuz	v. 播（种）, 播种于( sow的第三人称单数 ); 灌输; 激起; 散布
 sox	10	sɔks	短袜, 袜子, 鞋内的衬垫, 轻软鞋, 巨款, 存款, 存钱处, 银箱, 拳打, 一击, 重击
 soy	4	sɒi	n. 酱油, 大豆	[医] 大豆; 酱油
 soy sauce	4	sɔi	n. 酱
 soya	7	'sɔiә	[医] 大豆
 soyaburger	10	'sɔiә,b\\\\:^ә(r)	n. 大豆(牛肉)煎饼,大豆牛肉糜
 soybean	5	'sɒibi:n	n. 大豆	[化] 大豆
-soybeans	10	'sɔɪbi:nz	n. 大豆, 黄豆( soybean的复数形式 )
+soybeans	5	'sɔɪbi:nz	n. 大豆, 黄豆( soybean的复数形式 )
 soymilk	8	'sɔimilk	n. 豆奶,豆浆
 sozzle	10	'sɔzl	vt. 泼水冲洗; 使喝醉	vi. 闲荡；懒洋洋地倚靠
 sozzled	10	'sɒzld	a. 烂醉的
@@ -13234,7 +13234,7 @@ space age	1		航天时代,空间时代
 space capsule	5		航天舱
 space flight	2		太空飞行,宇航
 space frame	2	speis freim	空间构架, 立体构架
-space heating	3	speis ˈhi:tɪŋ	场地加热, 空间加热
+space heating	2	speis ˈhi:tɪŋ	场地加热, 空间加热
 space helmet	4	speis ˈhelmit	宇宙飞行帽
 space laboratory	3	speis ləˈbɔrətəri	空间实验室，宇宙实验室
 space mark	2		间隔符
@@ -13245,7 +13245,7 @@ space probe	4		太空探索飞船;航天探测器;空间探测器
 space program	1	speis ˈprəuɡræm	航天计划
 space race	1		(美苏间的)空间竞赛
 space rate	1		按篇幅计算的稿酬
-space shot	2		宇宙飞船发射
+space shot	1		宇宙飞船发射
 space shuttle	3		航天飞机
 space station	1		[计] 空间站
 space travel	2		宇宙航行,太空旅行
@@ -13259,26 +13259,26 @@ space-suit	10	speis sju:t	宇航服, 太空服
 space-time	10	'speis'taim	a. 时空	[化] 时空
 spaceborne	10	'speisbɔ:n	空运的, 宇宙飞行器上的, 卫星[飞船]上的, 在宇宙间的
 spacecraft	4	'speiskræft	n. 航天飞船
-spaced	9	speist	a. 以规定距离排列的；间隔排列的；隔开的
+spaced	1	speist	a. 以规定距离排列的；间隔排列的；隔开的
 spacefarer	10	'speis,feәrә(r)	n. 航天员,宇宙飞行员
 spaceflight	8	'speisflait	n. 外层空间飞行
 spaceless	10	'speislis	a. 无穷的, 不占地位的, 无限的
 spacelift	10	'speislift	n. [空]宇宙运输
 spaceman	8	'speismæn	n. 航天专家, 宇航员
 spacemark	10	'speismɑ:k	n. (引导宇宙航行的)太空标志
-spacemen	10	'speɪsmen	n. 太空船上的飞行员, 宇宙人( spaceman的复数形式 )
+spacemen	8	'speɪsmen	n. 太空船上的飞行员, 宇宙人( spaceman的复数形式 )
 spaceplane	9	'speisplein	n. [空]航天飞机
 spaceport	8	'speispɔ:t	n. 火箭、导弹和卫星的试验发射中心
 spacer	7	'speisә	n. 空格杆, 逆电流器, 定位格架	[化] 间隔区; 垫片; 定距片; 间距短管
 spaceship	6	'speisʃip	n. 宇宙飞船
-spaceships	10	ˈspeɪsˌʃɪps	n. （尤指小说中的）宇宙飞船( spaceship的复数形式 )
+spaceships	6	ˈspeɪsˌʃɪps	n. （尤指小说中的）宇宙飞船( spaceship的复数形式 )
 spacesuit	7		n. 太空衣
-spacesuits	10	'speɪssuːt; -sjuːt	n. 航天服；太空服
+spacesuits	7	'speɪssuːt; -sjuːt	n. 航天服；太空服
 spacewalk	8	'speiswɒ:k	n. 太空行走
-spacewalked	10	'speɪswɔːk	n. 太空漫步, 太空行走；航天舱外活动
+spacewalked	8	'speɪswɔːk	n. 太空漫步, 太空行走；航天舱外活动
 spacewalker	9	speɪswɔ:k:ɜ	太空漫步者
-spacewalking	10	speɪswɔ:'kɪŋ	太空漫步
-spacewalks	10	'speɪswɔːk	n. 太空漫步, 太空行走；航天舱外活动
+spacewalking	8	speɪswɔ:'kɪŋ	太空漫步
+spacewalks	8	'speɪswɔːk	n. 太空漫步, 太空行走；航天舱外活动
 spaceward	10	'speiswәd	adv. 向太空
 spacewards	10	'speɪswəd	adv. 向太空, 向宇宙空间[亦作 spacewards]
 spaceway	10	'speiswei	n. (科学幻想小说中的)太空旅游之路,航天之路
@@ -13286,7 +13286,7 @@ spacewoman	10	'speiswumәn	n. 女宇航员
 spaceworthy	10	'speis,w\\\\ : ði	a. 能作航天飞行的, 具有太空耐航力的
 spacey	9	ˈspeɪsi	a. 迷乱的, 麻木的, 疯疯颠颠的
 spacial	10	'speiʃәl	a. 空间的, 存在于空间的
-spacing	6	'speisiŋ	n. 留间隔, 空隙, 空白, 间隔	[计] 间隔
+spacing	1	'speisiŋ	n. 留间隔, 空隙, 空白, 间隔	[计] 间隔
 spacious	5	'speiʃәs	a. 广大的, 宽广的
 spaciousness	8		n. 宽广；宽敞
 spackle	8	'spækl	一种抹墙粉的商标名；抹墙粉于...
@@ -13298,7 +13298,7 @@ spadaite	10	'spɑ:dә,ait	红硅镁石
 spaddle	10	'spædl	长柄小铲
 spade	5	speid	n. 铲子, 锄, 铲刀, 黑桃	vt. 以锄掘, 把...弄实抹平	vi. 铲
 spadebone	10	'speidbәjn	n. <主英方>[解]肩胛骨
-spaded	10	speɪd	n. 铁锹, 铲子	vt. 铲；把……弄实抹平	vi. 铲	n. (Spade)人名；(英)斯佩德；(法)斯帕德
+spaded	5	speɪd	n. 铁锹, 铲子	vt. 铲；把……弄实抹平	vi. 铲	n. (Spade)人名；(英)斯佩德；(法)斯帕德
 spadefish	10	s'peɪdi:fɪʃ	白鲟, 细鳞白鲳; 铲鱼
 spadefoot	8	'speidfjt	n. [动]锄足蟾(亦作spadefoot toad)
 spadeful	10	'speidful	n. 一满铲
@@ -13308,7 +13308,7 @@ spadger	10	'spædʒә	n. 麻雀
 spadiceous	10	spei'diʃәs	a. 浅褐色的, 栗色的
 spadices	10	spei'daisi:z, 'speidi-	spadix 的复数
 spadille	10	spә'dil	n. [牌]最大王牌
-spading	9	s'peɪdɪŋ	铁锹捣实
+spading	5	s'peɪdɪŋ	铁锹捣实
 spadish	10	'speidiʃ	a. 直率的,不转弯抹角的,生硬的
 spadix	10	'speidiks	n. 肉穗花序	[医] 佛焰花序, 肉穗花序
 spado	10	'speidәu	n. 无生育能力的人	[法] 无生育能力的人, 无性能力的人, 阉者
@@ -13341,7 +13341,7 @@ spalpeen	10	spæl'pi:n	n. 地痞流氓, 无用之人
 spalt	10	spɔ:lt	剥落的, 碎裂的, 劈开的
 spalttupfel	10	spɔ:l'tʌpfәl	裂纹孔
 spam	6		n. 罐头猪肉, 垃圾邮件	v. 发送垃圾邮件
-spammed	10	spæmd	v. 香火腿( spam的过去式和过去分词 ); （斯帕姆）午餐肉; 垃圾邮件; （非索要的）电邮广告
+spammed	6	spæmd	v. 香火腿( spam的过去式和过去分词 ); （斯帕姆）午餐肉; 垃圾邮件; （非索要的）电邮广告
 spammer	8	'spæmә	n. 垃圾邮件制作者
 spams	10	spæmz	abbr. spiced hams 五香火腿	n. 香火腿( spam的名词复数 ); （斯帕姆）午餐肉; 垃圾邮件; （非索要的）电邮广告	v. 香火腿( spam的第三人称单数 ); （斯帕姆）午餐肉; 垃圾邮件; （非索要的）电邮广告
 span	4	spæn	n. 指距, 全长, 跨距, 一段时间, 小范围	vt. 以手指测量, 跨越, 架设, 持续
@@ -13362,13 +13362,13 @@ spang	10	spæŋ	adv. 恰好, 突然, 完全地
 spanged	10	spæŋ	adv. [美国口语]；直接地；恰好地
 spangle	8	'spæŋgl	n. 亮晶晶的小物件	v. (使)闪烁
 spangled	8	'spæŋgəld	a. 缀满亮晶晶的饰片的, 有闪闪发光的小物件的	v. 用闪光饰片等小物件布满或装饰某物, 使闪烁发光( spangle的过去式和过去分词 )
-spangles	10	s'pæŋɡlz	n. 闪光的饰片, 小而亮的东西( spangle的名词复数 )	v. 用闪光饰片等小物件布满或装饰某物, 使闪烁发光( spangle的第三人称单数 )
-spangling	10	ˈspæŋgəlɪŋ	v. 用闪光饰片等小物件布满或装饰某物, 使闪烁发光( spangle的现在分词 )
+spangles	8	s'pæŋɡlz	n. 闪光的饰片, 小而亮的东西( spangle的名词复数 )	v. 用闪光饰片等小物件布满或装饰某物, 使闪烁发光( spangle的第三人称单数 )
+spangling	8	ˈspæŋgəlɪŋ	v. 用闪光饰片等小物件布满或装饰某物, 使闪烁发光( spangle的现在分词 )
 spangly	10	'spæŋgli	a. （衣服）装饰着小亮片的
 spaniard	5	'spænjәd	n. 西班牙人
-spaniards	10	ˈspænjədz	n. 西班牙人, 西班牙居民( Spaniard的复数形式 )
+spaniards	5	ˈspænjədz	n. 西班牙人, 西班牙居民( Spaniard的复数形式 )
 spaniel	7	'spænjәl	n. 一种长毛垂耳狗, 马屁精
-spaniels	10	ˈspænjəlz	n. 獚狗, 西班牙猎狗( spaniel的复数形式 )
+spaniels	7	ˈspænjəlz	n. 獚狗, 西班牙猎狗( spaniel的复数形式 )
 spanish	3	'spæniʃ	n. 西班牙人, 西班牙语	a. 西班牙的
 spanish america	3		通用西班牙语的美洲国家(主指中、南美洲及西印度群岛国家)
 spanish american	3		美国的拉丁美洲裔居民；美国的西班牙语居民
@@ -13379,17 +13379,17 @@ spanish onion	3		n. 西班牙洋葱
 spanish rice	3		西班牙式什锦饭菜
 spanishing	10	'spæniʃiŋ	堵墨, 凹纹印刷
 spank	6	spæŋk	vt. 打, 拍击, 飞跑	vi. 飞跑	n. 拍打, 一巴掌
-spanked	10	spæŋkt	v. 用手掌打( spank的过去式和过去分词 )
+spanked	6	spæŋkt	v. 用手掌打( spank的过去式和过去分词 )
 spanker	9		n. 急行的人, 飞跑的马, (非正式)出色的人
-spanking	8	'spæŋkiŋ	a. 清爽的, 疾行的, 强烈的	adv. 显著地	n. 拍击, 打屁股
-spankings	10	ˈspæŋkɪŋz	n. 打屁股( spanking的复数形式 )
-spanks	10	spæŋks	v. 用手掌打( spank的第三人称单数 )
+spanking	6	'spæŋkiŋ	a. 清爽的, 疾行的, 强烈的	adv. 显著地	n. 拍击, 打屁股
+spankings	6	ˈspæŋkɪŋz	n. 打屁股( spanking的复数形式 )	a. 清爽的, 疾行的, 强烈的	adv. 显著地	n. 拍击, 打屁股
+spanks	6	spæŋks	v. 用手掌打( spank的第三人称单数 )	vt. 打, 拍击, 飞跑	vi. 飞跑	n. 拍打, 一巴掌
 spanless	10	'spænlis	a. 不可测量的
 spanner	6	'spænә	n. 扳手	[化] 扳手; 紧固扳手; 紧固器
-spanners	10	ˈspænəz	n. 扳手( spanner的复数形式 ); 破坏计划; 阻挠进程; 从中捣乱
+spanners	6	ˈspænəz	n. 扳手( spanner的复数形式 ); 破坏计划; 阻挠进程; 从中捣乱
 spanomenorrhea	10	,spænә,menә'ri:ә	月经减少
 spanrail	10	'spænreil	n. (家具的)两腿间横木
-spans	10	spænz	n. 跨度( span的名词复数 ); 持续时间; 一段时间; （五指张开时的）指距
+spans	4	spænz	n. 跨度( span的名词复数 ); 持续时间; 一段时间; （五指张开时的）指距
 spansule	10	ˊspænsjuːl	n. 分时溶解长效胶囊(源出商标名)
 spanwise	10	'spænwaiz	a. [空]顺翼展方向的
 spanworm	10	'spænwә:m	n. 尺蠖
@@ -13412,17 +13412,17 @@ spare time	3	spɛə taim	n. 消遣时间; 闲空; 余; 工余
 spare tire	3	spɛə ˈtaiə	n. 备用轮胎
 spare tyre	4	spɛə ˈtaiə	n. <英>备用轮胎； 肥胖的腰, 肉肚
 spare-rib	10	s'peərr'ɪb	n. 排骨, 排骨肉
-spared	10	spɛəd	v. 抽出( spare的过去式和过去分词 ); 节省; （尤指不会造成不便或损失地）供给; 剩下
+spared	3	spɛəd	v. 抽出( spare的过去式和过去分词 ); 节省; （尤指不会造成不便或损失地）供给; 剩下
 sparely	9	'spєәli	adv. 缺乏着, 节俭地, 瘦瘦地
 spareness	9	'spєәnis	n. 缺乏, 贫乏, 瘦弱
 sparerib	10	'spєәrib	n. 排骨
 spareribs	8	'speərɪbz	n. 排骨, 小排骨
 sparge	10	spɑ:dʒ	vt. 喷雾于, 喷射	n. 喷雾
-sparged	10	spɑ:dʒd	v. 喷射( sparge的过去式和过去分词 )
+sparged	10	spɑ:dʒd	v. 喷射( sparge的过去式和过去分词 )	vt. 喷雾于, 喷射	n. 喷雾
 sparging	10	'spɑ:dʒiŋ	飞溅, 泼溅, 起泡, 喷射
 sparid	10	'spærid	n. 鲷
 sparine	10	'speәri:n	司派林, 普马嗪, 10-(3-二甲氨基丙)吩嗉
-sparing	9	'speәriŋ	a. 节约的, 节制的, 吝啬的, 爱惜的, 吝惜的, 节省的, 贫乏的, 少量的
+sparing	3	'speәriŋ	a. 节约的, 节制的, 吝啬的, 爱惜的, 吝惜的, 节省的, 贫乏的, 少量的
 sparingly	7		adv. 节约地, 爱惜地, 吝惜地, 少量地, 贫乏地
 spark	4	spɑ:k	n. 火花, 火星, 闪光, 无线电报务员, 瞬间放电, 活力, 朝气, 花花公子, 情郎	vi. 闪光, 发火花, 求婚	vt. 发动, 鼓舞, 使有朝气, 求婚
 spark advance	4	spɑ:k ədˈvɑ:ns	火花提前
@@ -13433,13 +13433,13 @@ spark lever	4	spɑ:k ˈli:və	点火杆
 spark off	4	spɑ:k ɔf	导致, 为…的直接原因
 sparker	9	s'pɑ:kər	火花捕捉器, 电火花器
 sparkily	10	spɑ:'kɪlɪ	adv. 活泼地, 充满活力地
-sparking	9	'spɑ:kiŋ	[电] 发电花
+sparking	4	'spɑ:kiŋ	[电] 发电花
 sparkish	10	'spɑ:kiʃ	a. 俊俏的, 美男子般的
 sparkle	5	'spɑ:kl	n. 闪耀, 火花, 活力, 发泡	vi. 闪耀, 冒火花	vt. 使闪耀
-sparkled	10	ˈspɑ:kld	v. 发火花, 闪耀( sparkle的过去式和过去分词 ); （饮料）发泡; 生气勃勃, 热情奔放, 神采飞扬
+sparkled	5	ˈspɑ:kld	v. 发火花, 闪耀( sparkle的过去式和过去分词 ); （饮料）发泡; 生气勃勃, 热情奔放, 神采飞扬
 sparkler	8	'spɑ:klә(r)	n. 钻石, 花炮, 烟火, 才华焕发的人
-sparklers	10	ˈspɑ:kləz	n. 闪烁发光物（尤指烟火）, <口>宝石( sparkler的复数形式 )
-sparkles	10	ˈspɑ:klz	v. 发火花, 闪耀( sparkle的第三人称单数 ); （饮料）发泡; 生气勃勃, 热情奔放, 神采飞扬
+sparklers	8	ˈspɑ:kləz	n. 闪烁发光物（尤指烟火）, <口>宝石( sparkler的复数形式 )
+sparkles	5	ˈspɑ:klz	v. 发火花, 闪耀( sparkle的第三人称单数 ); （饮料）发泡; 生气勃勃, 热情奔放, 神采飞扬
 sparkless	10	'spɑ:klis	a. 不发火花的
 sparklet	10	'spɑ:klit	n. 小火花, 亮晶晶的小物体
 sparkling	5	'spɑ:liŋ	a. 闪闪发光的, 闪烁的, 闪烁着才华的
@@ -13449,24 +13449,24 @@ sparklingly	10	ˊspaːkliŋli	adv. 闪烁地;灿烂地
 sparkly	7	'spɑ:klɪ	闪耀的
 sparkplug	10	'spɑ:kplʌg	vt. 倡导, 激励	n. 火花塞, 中坚
 sparkproof	10	'spɑ:kpru:f	a. 不发出闪光的,不发出火花的
-sparks	9	spɑ:ks	n. （船或飞机上的）无线电通信师
+sparks	4	spɑ:ks	n. （船或飞机上的）无线电通信师
 sparky	8	ˈspɑ:ki	a. 活泼的, 充满活力的
 sparling	10	'spɑ:liŋ	(pl. sparling, sparlings)[动](欧洲)胡瓜鱼
 sparmate	10	'spɑ:meit	n. 拳击练习的对手, 进行友好争论(或辩论)的对手
 sparoid	10	'speәrɔid, 'spær-	(=sparid )鲷科鱼
-sparred	10	s'pɑ:d	v. （拳击练习中）不用力打( spar的过去式和过去分词 ); 试击; 争论; 争吵
+sparred	7	s'pɑ:d	v. （拳击练习中）不用力打( spar的过去式和过去分词 ); 试击; 争论; 争吵
 sparring	7	'spɑ:riŋ	n. 对打；夹条板, 保护条
 sparrow	6	'spærәu	n. 麻雀
 sparrow-hawk	10	s'pærəʊh'ɔ:k	n. 雀鹰
 sparrowgrass	10	'spærәj^rɑ:s;-^ræs	n. 芦笋
 sparrowhawk	9		雀鹰
-sparrows	10	ˈspærəʊz	n. 麻雀( sparrow的复数形式 )
+sparrows	6	ˈspærəʊz	n. 麻雀( sparrow的复数形式 )	n. 麻雀
 sparry	10	'spɑ:ri	a. 晶石的, 像晶石的
-spars	10	s'pɑ:z	n. 圆材( spar的名词复数 )	v. （拳击练习中）不用力打( spar的第三人称单数 ); 试击; 争论; 争吵
+spars	7	s'pɑ:z	n. 圆材( spar的名词复数 )	v. （拳击练习中）不用力打( spar的第三人称单数 ); 试击; 争论; 争吵
 sparse	5	'spɑ:s	a. 稀疏的, 稀稀落落的, 稀薄的
 sparsely	6	spɑ:slɪ	adv. 稀疏地; 稀少地; 不足地; 贫乏地
 sparseness	9	spɑ:snəs	n. 稀疏, 稀少
-sparser	10	spɑ:sə	a. 稀疏的, 稀少的( sparse的比较级 )
+sparser	5	spɑ:sə	a. 稀疏的, 稀少的( sparse的比较级 )
 sparsiflorine	10	,spɑ:si'flɔ:ri:n	散花(巴豆)碱
 sparsity	9	'spɑ:siti	n. 稀疏, 稀少, 贫乏
 sparsogenin	10	spɑ:'sɔdʒәnin	稀疏菌素
@@ -13481,7 +13481,7 @@ sparth	10	'spɑ:θ	中世纪爱尔兰人用的一种战斧
 sparticle	10	'spɑ:tikl	n. 【原子物理学】超对称(性)粒子
 spartoid	10	'spɑ:tɔid	皮层菌丝体
 spartoidine	10	'spɑ:tɔi,di:n	鹰爪(千里光)碱
-spas	10	spɑ:z	n. 矿泉( spa的复数形式 ); 矿泉疗养地; （矿泉）旅游胜地
+spas	5	spɑ:z	n. 矿泉( spa的复数形式 ); 矿泉疗养地; （矿泉）旅游胜地
 spascore	10	'speiskɔ:	人造卫星位置显示屏
 spasm	6	'spæzm	n. 痉挛, 抽搐, 发作	[医] 痉挛
 spasmic	10	'spæzmik	a. 痉挛的, 间歇性的
@@ -13496,20 +13496,20 @@ spasmomyxorrhea	10	,spæzmә,miksә'ri:ә	肠粘液溢
 spasmoneme	10	'spæzmә,ni:m	痉挛线, 柄肌
 spasmophemia	10	,spæzmә'fi:miә	口吃, 讷吃
 spasmotoxin	10	,spæzmә'tɔksin	破伤风毒素
-spasms	10	ˈspæzəmz	n. 痉挛( spasm的复数形式 ); 抽搐; （能量、行为等的）突发; 发作
+spasms	6	ˈspæzəmz	n. 痉挛( spasm的复数形式 ); 抽搐; （能量、行为等的）突发; 发作
 spastic	8	'spæstik	a. 痉挛的, 痉挛性的, 痉挛引起的, 患痉挛性麻痹的, 突发的	n. 痉挛性麻痹患者, 肌肉痉挛患者
 spastically	9	'spæstik	adv. spastic（痉挛的；肌肉痉挛患者）的变形
 spasticity	8		[医] 痉挛状态, 强直
-spastics	9	ˈspæstɪks	n. <医>患痉挛性麻痹症的( spastic的名词复数 ); 痉挛性麻痹症引起的; <非正>（有时儿童用以骂人愚蠢）笨拙的;
+spastics	8	ˈspæstɪks	n. <医>患痉挛性麻痹症的( spastic的名词复数 ); 痉挛性麻痹症引起的; <非正>（有时儿童用以骂人愚蠢）笨拙的;
 spastolith	10	'spæztә,liθ	变形鲕状岩
 spasur	10	'spæsә	宇宙监视系统(=space surveillance system )
-spat	7	spæt	n. 蚝卵, 口角, 拍打	vi. 拍打, 争吵	spit的过去式和过去分词
+spat	4	spæt	n. 蚝卵, 口角, 拍打	vi. 拍打, 争吵	spit的过去式和过去分词
 spatchcock	10	'spætʃkɒk	n. 杀后立刻烹调的家禽	vt. 杀后立刻烹调, 插入(字句等)
 spatchcocked	10	ˈspætʃkɔkt	v. （把家禽）杀后洗净即煮( spatchcock的过去分词 ); <英, 口>（尤指不适宜地）插入（短语、句子、故事等）
 spatchcocking	10	ˈspætʃkɔkɪŋ	v. （把家禽）杀后洗净即煮( spatchcock的现在分词 ); <英, 口>（尤指不适宜地）插入（短语、句子、故事等）
 spatchcocks	10	ˈspætʃkɔks	n. 杀后洗净即煮的鸡[猎禽]( spatchcock的名词复数 )
 spate	6	speit	n. 泛滥, 洪水, 大雨, 大量, 一阵
-spates	10	speɪts	n. 大量( spate的复数形式 ); （河流）暴涨; 发洪水; （人）口若悬河
+spates	6	speɪts	n. 大量( spate的复数形式 ); （河流）暴涨; 发洪水; （人）口若悬河
 spath	10	spæθ	冰洲石
 spatha	10	'spæθә	(阳端)剑形突(膜翅目雄虫)
 spathaceous	10	spә'θeiʃәs	有佛焰苞的
@@ -13531,19 +13531,19 @@ spatiography	10	,speiʃi'ɔ^rәfi	n. 空间物理学
 spationautics	10	,speiʃiәu'nɔ:tiks	宇宙航行学
 spatiotemporal	10	,speiʃiәu'tempәrәl	a. 空间与时间的, 时空的
 spatium	10	'speiʃiәm	隙, 间隙
-spatted	10	'spætid	a. 穿着鞋罩的
+spatted	4	'spætid	a. 穿着鞋罩的
 spatter	7	'spætә	vt. 溅, 中伤	vi. 飞溅	n. 溅, 少量
 spatterdash	10	'spætәdæʃ	n. 防泥水的护腿
 spatterdashes	10	'spætədæʃ	n. 防泥绑腿
 spatterdock	10	'spætәdɒk	n. 萍蓬草
-spattered	10	ˈspætəd	v. 溅, 洒落( spatter的过去式和过去分词 )
-spattering	9		[机] 焊溅物
-spatters	10	s'pætəz	v. 溅, 洒落( spatter的第三人称单数 )
+spattered	7	ˈspætəd	v. 溅, 洒落( spatter的过去式和过去分词 )
+spattering	7		[机] 焊溅物
+spatters	7	s'pætəz	v. 溅, 洒落( spatter的第三人称单数 )
 spatterware	10	'spætәweә(r)	n. [总称]杂色釉陶(指用喷印作业绘制了图案的陶器)
 spatting	10	'spætiŋ	喷溅麻点(喷枪中有水珠、油滴, 喷涂时造成漆膜缺陷)(漆病)
 spattle	10	'spætl	油漆刀
 spatula	6	'spætʃәlә	n. 刮刀, 压舌片, 匙突	[医] 药刀, 软膏刀; 铲; 压舌板
-spatulas	10	ˈspætʃələz	n. （搅拌或涂敷用的）铲, 漆工抹刀( spatula的复数形式 ); <医>压舌板
+spatulas	6	ˈspætʃələz	n. （搅拌或涂敷用的）铲, 漆工抹刀( spatula的复数形式 ); <医>压舌板
 spatulate	10	'spætʃәlit	a. 刮刀状的	[医] 药刀状的; 匙形的, 铲形的(叶)
 spatule	10	'spætjul	刮刀, 刮铲
 spatuliform	10	'spætjulifɔ:m	a. 竹片状的
@@ -13553,12 +13553,12 @@ spavin	10	'spævin	n. (马的)跗节内肿
 spavined	10	'spævind	a. 跛的, 残废的	[医] 患飞节内肿的
 spawn	4	spɒ:n	n. (鱼)卵, 产物	vt. 产卵, 酿成, 大量生产	vi. 产卵, 大量生产
 spawner	8	s'pɔ:nər	产卵鱼（或虾、蟹等）, 已成熟的雌鱼
-spawning	7	'spɔ:niŋ	v. 播种, 产卵；大量生成（spawn的现在分词）
-spawns	10	spɔ:nz	n. （鱼、蛙等的）子, 卵( spawn的名词复数 )	v. （鱼、蛙等）大量产（卵）( spawn的第三人称单数 ); 大量生产
+spawning	4	'spɔ:niŋ	v. 播种, 产卵；大量生成（spawn的现在分词）
+spawns	4	spɔ:nz	n. （鱼、蛙等的）子, 卵( spawn的名词复数 )	v. （鱼、蛙等）大量产（卵）( spawn的第三人称单数 ); 大量生产
 spawny	10	'sɔ:ni	a. 似鱼卵的
 spay	8	spei	vt. 取掉卵巢	[医] 切除卵巢
-spayed	10	speid	v. 切除卵巢( spay的过去式和过去分词 )
-spays	10	speiz	v. 切除卵巢( spay的第三人称单数 )
+spayed	8	speid	v. 切除卵巢( spay的过去式和过去分词 )	vt. 取掉卵巢	[医] 切除卵巢
+spays	8	speiz	v. 切除卵巢( spay的第三人称单数 )	vt. 取掉卵巢	[医] 切除卵巢
 spaz	9	spæz	n. <俚>(被人蔑视的)笨家伙,怪人
 spcb	10	'esp'i:s'i:b'i:	abbr. single-pole circuit breaker 单刀断路器
 spck	9		abbr. （英国）基督教知识普及协会（Society for Promoting Christian Knowledge）
@@ -13600,8 +13600,8 @@ speakerphone	8	'spi:kәfәun	n. 扬声电话
 speakerphones	10	ˈspi:kəfəunz	n. 喇叭扩音器( speakerphone的名词复数 )
 speakership	8	'spi:kәʃip	n. 议长的职位	[法] 议长的职务, 议长的任期
 speakies	10	'spi:kiz	[美口]有声电影, 话剧
-speaking	6	'spi:kiŋ	n. 谈话, 演说	a. 讲话的, 适于说的, 讲某种语言的
-speaks	10	spi:ks	v. 讲, 谈( speak的第三人称单数 ); 说; 演说; 从某种观点来说
+speaking	1	'spi:kiŋ	n. 谈话, 演说	a. 讲话的, 适于说的, 讲某种语言的
+speaks	1	spi:ks	v. 讲, 谈( speak的第三人称单数 ); 说; 演说; 从某种观点来说
 spealbone	10	'spi:l,bәun	肩胛骨
 spean	10	spiːn	vt. [主苏格兰英语]；使断奶
 spear	5	spiә	n. 矛, 枪, 持矛者, 嫩枝	vt. 用矛刺	vi. 刺, 戳	a. 父系的
@@ -13609,10 +13609,10 @@ spear-carrier	10	'spiə,kæriə	n. 歌剧团合唱队成员
 spearfish	9	'spiә,fiʃ	n. 旗鱼	v. 用鱼叉捕鱼
 spearfisherman	10	'spiәfiʃәmәn	n. 用鱼叉捕鱼的渔民
 spearhead	6	'spiәhed	n. 矛尖, 先锋队, 先头部队	vt. 做先锋, 带头
-spearheaded	10	ˈspɪəˌhedid	v. 当…的先锋, 带头( spearhead的过去式和过去分词 )
-spearheading	10	ˈspɪəˌhedɪŋ	v. 当…的先锋, 带头( spearhead的现在分词 )
-spearheads	10	ˈspɪəˌhedz	n. 先锋, 先头部队( spearhead的名词复数 )	v. 当…的先锋, 带头( spearhead的第三人称单数 )
-spearing	10	'spiәriŋ	大头狗母鱼, 用杆刃戳人
+spearheaded	6	ˈspɪəˌhedid	v. 当…的先锋, 带头( spearhead的过去式和过去分词 )
+spearheading	6	ˈspɪəˌhedɪŋ	v. 当…的先锋, 带头( spearhead的现在分词 )
+spearheads	6	ˈspɪəˌhedz	n. 先锋, 先头部队( spearhead的名词复数 )	v. 当…的先锋, 带头( spearhead的第三人称单数 )
+spearing	5	'spiәriŋ	大头狗母鱼, 用杆刃戳人
 spearman	8	'spiәmәn	n. 持矛士兵
 spearmint	8	'spiәmint	n. 留兰香, 绿薄荷	[化] 薄荷
 spearmints	10	'spɪəmɪnt	n. 绿薄荷；[园艺] 留兰香（等于Mentha spicata）
@@ -13628,23 +13628,23 @@ special district	2	ˈspeʃəl ˈdistrikt	特区
 special education	1	ˈspeʃəl ˌedju:ˈkeiʃən	特殊教育
 special effect	1	ˈspeʃəl iˈfekt	n. 特殊效果
 special k	4		老k
-special needs	10	ˈspeʃəl ni:dz	n. （身体或智力有缺陷的人的）特殊需求	a. （计划、方法、机构等）为有特殊需求人群提供的
+special needs	1	ˈspeʃəl ni:dz	n. （身体或智力有缺陷的人的）特殊需求	a. （计划、方法、机构等）为有特殊需求人群提供的
 special offer	1	ˈspeʃəl ˈɔfə	n. 特殊报价, 特价优待
 special school	1	ˈspeʃəl sku:l	（专为智力或身体有缺陷的孩子设的）特殊学校
 specialisation	6	,speʃәlai'zeiʃәn	n. <主英> =specialization
 specialise	4	'speʃә,laiz	vt. 特加指明, 列举, 使专门化, 限定...的范围	vt.vi. (使)特化, (使)专化	vi. 成为专家, 专务, 专攻, 专门研究, 逐条详述
 specialised	4		a. 专门的, 特别的, 专科的, 特化的, 专化的
-specialising	10	ˈspeʃəlaizɪŋ	v. 专门从事, 专攻( specialise的现在分词 )
+specialising	4	ˈspeʃəlaizɪŋ	v. 专门从事, 专攻( specialise的现在分词 )
 specialism	7	'speʃәlizm	n. 专长, 专业
-specialisms	10	ˈspeʃəlizəmz	n. 专门, 专攻( specialism的复数形式 )
+specialisms	7	ˈspeʃəlizəmz	n. 专门, 专攻( specialism的复数形式 )
 specialist	2	'speiʃәlist	n. 专门医师, 专家	a. 专业的, 专家的
-specialities	10	ˌspeʃiˈælitiz	n. 专门研究( speciality的名词复数 ); 专业; 特制品; 特产
+specialities	4	ˌspeʃiˈælitiz	n. 专门研究( speciality的名词复数 ); 专业; 特制品; 特产
 speciality	4	.speʃi'æliti	n. 专长, 擅长, 特种技能, 详细说明, 特性, 特产, 专业	[化] 特制品
 specialization	6	.speʃәlai'zeiʃәn	n. 专业化, 特殊化, 专门化	[经] 特殊化, 专门化
 specialize	4	'speʃәlaiz	vt. 使特殊化, 列举, 特别指明, 限定...的范围	vi. 成为专家, 专攻
 specialize in	4		专门研究...
 specialized	4		a. 专门的, 特别的, 专科的, 特化的, 专化的	[计] 专业化的
-specializes	10	ˈspeʃəlaiziz	v. 专门从事, 专攻( specialize的第三人称单数 )
+specializes	4	ˈspeʃəlaiziz	v. 专门从事, 专攻( specialize的第三人称单数 )
 specially	3	'speʃәli	adv. 特别地, 专门地
 specialness	8		n. 特殊, 专门
 specialty	4	'speʃәlti	n. 专业, 专长, 特产, 特制品, 特性, 特点	a. 专门的, 独立的
@@ -13662,13 +13662,13 @@ specifically	2	spi'sifikli	adv. 特定地, 明确地, 按特性
 specification	3	.spesifi'keiʃәn	n. 规格, 详述, 详细说明书	[计] 规范; 形式说明; 说明; 说明书; 规格
 specificator	10	'spesifikeitә	区分符, 分类符
 specificity	5	,spesi'fisiti	n. 特异性, 专一性, 特殊性, 特性, 特征	[化] 专一性
-specifics	7	spi'sifiks	n. 详情；细节；特性（specific的复数）
-specified	4		a. 规定的；详细说明的
+specifics	1	spi'sifiks	n. 详情；细节；特性（specific的复数）	n. 特效药, 特性	a. 特殊的, 明确的, 具有特效的, 特定地, 具体地
+specified	3		a. 规定的；详细说明的
 specifier	9		n. 说明符；指示语；区分符
 specify	3	'spesifai	vt. 详列, 指定, 说明	[计] 指定
 specimen	3	'spesimәn	n. 样品, 标本, 试料	[化] 试样
 specimen plant	3		（花园的）罕见植物, 特色植物
-specimens	10	ˈspesimənz	n. 样品( specimen的复数形式 ); 范例; （化验的）抽样; 某种类型的人
+specimens	3	ˈspesimənz	n. 样品( specimen的复数形式 ); 范例; （化验的）抽样; 某种类型的人
 speciogenesis	10	,spi:ʃiәu'dʒenisis	种发生
 speciology	10	.spi:ʃi'ɒlәdʒi	n. 物种学
 speciomycin	10	,spi:ʃiәu'maisin	特霉素
@@ -13677,29 +13677,29 @@ speciosity	10	.spi:ʃi'ɒsiti	n. 徒有其表, 似是而非
 specious	7	'speiʃәs	a. 徒有其表的, 似是而非的, 外表美观的
 speciously	10	s'pi:ʃəslɪ	adv. 似是而非地; 外观好看地, 像是真实地
 speck	5	spek	n. 斑点, 有斑点的东西, 污点, 缺点, 微粒, 肥肉	vt. 使有斑点
-specking	10	s'pekɪŋ	铁点污染
+specking	5	s'pekɪŋ	铁点污染
 speckle	8	'spekl	n. 小的斑点, 亮斑, 斑	vt. 弄上斑点, 弄成斑纹, 点缀
 speckled	6	'spekld	a. 有斑点的
-speckles	10	s'peklz	n. （皮肤、羽毛、蛋壳等上的）斑点, 色斑( speckle的名词复数 )
+speckles	8	s'peklz	n. （皮肤、羽毛、蛋壳等上的）斑点, 色斑( speckle的名词复数 )
 speckless	10	'speklis	a. 无斑点的
-speckling	10	ˈspeklɪŋ	v. （皮肤、羽毛、蛋壳等上的）斑点, 色斑( speckle的现在分词 )
-specks	10	speks	n. 眼镜
+speckling	8	ˈspeklɪŋ	v. （皮肤、羽毛、蛋壳等上的）斑点, 色斑( speckle的现在分词 )
+specks	5	speks	n. 眼镜
 speckstone	10	'spek,stәun	滑石
 specktioneer	10	,spekʃә'niә(r)	n. (捕鲸船上的)捕鲸主炮手
 specky	10	'speki	a. 有斑点的,有瑕疵的
 specpure	10	'spek,pjuә	(=spectroscopically pure)光谱纯的
-specs	10	speks	n. 眼镜, 规格, 说明书
+specs	6	speks	n. 眼镜, 规格, 说明书
 spectacle	4	'spektәkl	n. 引人羡慕的东西, 景象, 眼镜, 场面, 公开展示
-spectacled	9	'spektәkld	a. 戴了眼镜的, 有眼镜状斑纹的
+spectacled	4	'spektәkld	a. 戴了眼镜的, 有眼镜状斑纹的
 spectacular	3	spek'tækjulә	a. 公开展示的, 惊人的, 壮观的	n. 奇观, 惊人之举, 展览物
 spectacularity	10	spek, tækju'læriti	n. 壮观, 惊人
 spectacularly	6		adv. 引人注目地；壮观地
-spectaculars	10	spekˈtækjuləz	n. 壮观的场面, 精彩的表演( spectacular的复数形式 )
+spectaculars	3	spekˈtækjuləz	n. 壮观的场面, 精彩的表演( spectacular的复数形式 )
 spectalinine	10	,spek'tælini:n	羟基二甲基六氢吡啶十三烷醇
 spectate	9	'spekteit	vi. 出席观看
-spectated	10	ˈspekteitid	v. 出席观看( spectate的过去式和过去分词 )
+spectated	9	ˈspekteitid	v. 出席观看( spectate的过去式和过去分词 )
 spectates	10	ˈspekteits	v. 出席观看( spectate的第三人称单数 )
-spectating	10	ˈspekteitɪŋ	v. 出席观看( spectate的现在分词 )
+spectating	9	ˈspekteitɪŋ	v. 出席观看( spectate的现在分词 )	vi. 出席观看
 spectator	4	spek'teitә	n. 观众, 目击者, 旁观者
 spectator pump	4	spekˈteitə pʌmp	船形中高跟鞋（女式便鞋之一）
 spectator sport	4	spekˈteitə spɔ:t	n. 吸引许多观众的体育比赛
@@ -13708,12 +13708,12 @@ spectatoritis	10	,spek'teitәraitis	n. 观众病(指热中于观看他人竞赛�
 spectatress	10	'spɛk'tetrɪs	n. 女旁观者；女目击者
 specter	8	'spektә	n. 幽灵, 妖怪, 凶兆
 spector	9		n. 斯佩克特（姓氏）
-spectra	8		系列, 范围, 谱, 光谱, 波谱, 射频频谱, 无线电信号频谱, 余象	[计] , 光谱, 频谱
+spectra	3		系列, 范围, 谱, 光谱, 波谱, 射频频谱, 无线电信号频谱, 余象	[计] , 光谱, 频谱
 spectracon	10	'spektrәkɔn	光谱摄象管
 spectral	6	'spektrәl	a. 光谱的, 鬼怪的, 幻觉的	[医] 光谱的
 spectrally	10	'spektrəli	adv. 可怕地；幽灵似地
 spectre	6	'spektә	n. 幽灵, 妖怪, 凶兆
-spectres	10	ˈspektəz	n. 鬼怪( spectre的复数形式 ); 幽灵; 缠绕心头的恐惧; 凶兆
+spectres	6	ˈspektəz	n. 鬼怪( spectre的复数形式 ); 幽灵; 缠绕心头的恐惧; 凶兆
 spectroanalysis	10	'spektrә ,ә'nælisis	光谱分析
 spectrobologram	10	,spektrәu'bәulә^ræm	分光变阻测热图
 spectrochemistry	10	,spektrә'kemistri	n. 光谱化学
@@ -13746,21 +13746,21 @@ specularite	10	'spekjulә,rait	镜铁矿
 speculate	4	'spekjuleit	vi. 深思, 推测, 投机	[经] 投机
 speculate in	4		做…投机生意
 speculate on	4		考虑, 推测
-speculated	10	ˈspekjuleitid	v. 思索, 猜测, 推测( speculate的过去式和过去分词 ); 投机
-speculates	10	ˈspekjuleits	v. 思索, 猜测, 推测( speculate的第三人称单数 ); 投机
-speculating	10	ˈspekjuleitɪŋ	v. 思索, 猜测, 推测( speculate的现在分词 ); 投机
+speculated	4	ˈspekjuleitid	v. 思索, 猜测, 推测( speculate的过去式和过去分词 ); 投机
+speculates	4	ˈspekjuleits	v. 思索, 猜测, 推测( speculate的第三人称单数 ); 投机
+speculating	4	ˈspekjuleitɪŋ	v. 思索, 猜测, 推测( speculate的现在分词 ); 投机
 speculation	3	.spekju'leiʃәn	n. 沉思, 推测, 投机	[经] 投机交易, 买空卖空
-speculations	10	ˌspekjəˈleɪʃənz	n. 投机买卖( speculation的复数形式 ); 思考; 投机活动; 推断
+speculations	3	ˌspekjəˈleɪʃənz	n. 投机买卖( speculation的复数形式 ); 思考; 投机活动; 推断
 speculative	4	'spekjuleitiv	a. 思索性的, 投机的, 推测的	[经] 投机的, 冒险的
 speculatively	7		adv. 思考地, 思索地; 投机地
 speculativeness	10	s'pekjʊlətɪvnəs	n. 思考，思索; 投机
 speculator	6	'spekjuleitә	n. 投机者, 投机商人, 思索者	[经] 投机买卖者, 投机商
-speculators	10	ˈspekjəˌleɪtəz	n. 投机倒把者, 投机商( speculator的复数形式 )
+speculators	6	ˈspekjəˌleɪtəz	n. 投机倒把者, 投机商( speculator的复数形式 )
 speculatory	10	'spekjjlәtәri	a. 投机的
 speculum	8	'spekjulәm	n. 金属镜, 反射镜, 扩张器	[医] 窥器, 张开器; 透明隔; 翼斑, 翼镜(鸟)
 specus	10	'spi:kәs	高梁水渠
 specvestment	10	,spek'vestmәnt	(=speculative investment)投机活动
-sped	10	sped	speed的过去式和过去分词
+sped	2	sped	speed的过去式和过去分词	n. 速率, 速度, 迅速	vi. 加速, 超速, 快进	vt. 快速传送, 促进, 使加速
 speech	2	spi:tʃ	n. 演讲, 说话, 谈话, 言语, 引语, 民族语言	[医] 言语, 语言
 speech bubble	4		话泡泡（漫画中圈出人物所说的话的圆圈）
 speech community	2	spi:tʃ kəˈmju:niti	使用某种语言的社区
@@ -13768,7 +13768,7 @@ speech day	2	spi:tʃ dei	n. 一年一度的授奖演讲日
 speech defect	4	spi:tʃ diˈfekt	语言缺陷
 speech disorder	3	spi:tʃ disˈɔ:də	语言失常
 speech form	2		言语形式,语言形式(= linguistic form)
-speech marks	4		= quotation marks
+speech marks	2		= quotation marks
 speech organ	3		发音器官
 speech perception	2	spi:tʃ pəˈsepʃən	言语感受
 speech production	2	spi:tʃ prəˈdʌkʃən	语言产生
@@ -13777,7 +13777,7 @@ speech synthesis	4	spi:tʃ ˈsinθisis	言语合成
 speech therapist	3	spi:tʃ ˈθerəpɪst	n. 语言治疗师
 speech therapy	3	spi:tʃ ˈθerəpi	n. 语言障碍矫正
 speechcraft	10	'spi:tʃkræft	n. 口才
-speeches	10	s'pi:tʃɪz	n. 说话( speech的复数形式 ); 演说; 说话方式; 口语
+speeches	2	s'pi:tʃɪz	n. 说话( speech的复数形式 ); 演说; 说话方式; 口语
 speechful	10	s'pi:tʃfəl	话多的, 健谈的
 speechifier	10	'spi:tʃifaiә(r)	n. (滔滔不绝的)演说者
 speechify	10	'spi:tʃifai	vi. 演说, 滔滔不绝地讲个不完
@@ -13788,14 +13788,14 @@ speechlessly	10	ˈspi:tʃlɪslɪ	adv. 说不出话地
 speechlessness	9	'spi:tʃlisnis	n. 说不出话
 speechmaker	10	'spi:tʃmeikә	n. 演讲人
 speechread	8	'spi'tʃ,ri:d	vt., vi. 通过视话(或唇读)法理解[参较 lip-read]
-speechreading	10	'spi:tʃri:diŋ	n. 聋哑人的唇读法
+speechreading	8	'spi:tʃri:diŋ	n. 聋哑人的唇读法
 speechway	10	'spi:tʃwei	n. 特有的语言方式
 speechwriter	7	'spi:tʃ,raitә(r)	n. 演讲稿撰写人
 speed	2	spi:d	n. 速率, 速度, 迅速	vi. 加速, 超速, 快进	vt. 快速传送, 促进, 使加速	[计] 中央处理机速度设置程序
 speed bump	4	spi:d bʌmp	（横置马路上以防止车辆速度过快的）路面减速装置
 speed camera	2	spi:d ˈkæmərə	n. （用来自动拍摄超速车辆的）超速摄像头, 电子警察, 电子眼
 speed data	2	spi:d ˈdeitə	速率数据
-speed dating	4	spi:d ˈdeitiŋ	n. 快速交友; 极速配对; 闪电配对; 快速配对
+speed dating	2	spi:d ˈdeitiŋ	n. 快速交友; 极速配对; 闪电配对; 快速配对
 speed demon	4		高速驾车者；乘高速交通工具的人; 工作极快的人
 speed limit	2		[电] 速度限制
 speed skate	4	spi:d skeit	速滑刀, 跑刀
@@ -13805,20 +13805,20 @@ speedball	9		n. 掺海洛因的可卡因, 掺吗啡的可卡因
 speedballer	10	'spi:d,bɔ:lә(r)	n. <美>[棒]快速球投手
 speedboat	7	'spi:dbәut	n. 高速游艇
 speedboating	10	s'pi:dbəʊtɪŋ	操纵高速艇的运动、技术或体育运动
-speedboats	10	ˈspi:dˌbəʊts	n. 高速游艇( speedboat的复数形式 )
+speedboats	7	ˈspi:dˌbəʊts	n. 高速游艇( speedboat的复数形式 )
 speedcop	10	'spi:dkɔp	n. 取缔汽车超速的骑摩托车的警察
 speeded-up	10	s'pi:dɪd'ʌp	速成的
 speeder	8	'spi:dә	n. 调速装置, 超速驾车者	[化] 增速装置
 speedily	6	'spi:dili	adv. 赶紧, 快快地
 speediness	10	'spi:dinis	n. 快速, 迅速
-speeding	7	'spi:diŋ	n. 超速行驶
+speeding	2	'spi:diŋ	n. 超速行驶
 speedlight	10	'spi:dlait	n. 闪光管, 频闪放电管
 speedo	8		n. 示速器, 里程计, 速度计
 speedomax	10	'spi:dәmæks	电子自动电势计
 speedometer	7	spi:'dɒmitә	n. 速度计, 里程计	[机] 里程计, 速度计
-speedometers	10	spɪˈdɔmɪtəz	n. <机>示速器, 速度计( speedometer的复数形式 )
+speedometers	7	spɪˈdɔmɪtəz	n. <机>示速器, 速度计( speedometer的复数形式 )
 speedread	10	'spi:dri:d	vi. 快速阅读
-speeds	10	spi:dz	n. 速度( speed的名词复数 ); 快速; 快门速度; 感光度	v. 急行, 加速( speed的第三人称单数 ); 超速行驶; 快速运送; 加速, 促进
+speeds	2	spi:dz	n. 速度( speed的名词复数 ); 快速; 快门速度; 感光度	v. 急行, 加速( speed的第三人称单数 ); 超速行驶; 快速运送; 加速, 促进
 speedster	8	'spi:dstә	n. 高速竞走者, 高速汽车, 超速驾驶者	[法] 高速驾驶者, 高速双人座汽车
 speedup	10	'spi:dʌp	n. 加速
 speedwalk	10	'spi:dwɔ:k	n. <美>电动人行道[原商标名]
@@ -13859,10 +13859,10 @@ spelldown	10	'speldaun	n. 拼字比赛
 speller	8	'spelә	n. 拼字者, 缀字课本
 spellerizing	10	'spelәraiziŋ	破鳞轧制
 spellican	10	'spelikәn	n. =spillikin[变体]
-spelling	4	'speliŋ	n. 拼, 拼字, 拼法	[计] 拼写检查
+spelling	3	'speliŋ	n. 拼, 拼字, 拼法	[计] 拼写检查
 spelling bee	4		拼字比赛会
-spelling book	4		单词拼写课本
-spelt	10	spelt	spell的过去式和过去分词	[医] 德国小麦
+spelling book	3		单词拼写课本
+spelt	3	spelt	spell的过去式和过去分词	[医] 德国小麦
 spelter	10	'speltә	n. 粗锌	[医] 商品锌, 铜焊料
 speltz	10	speltz	n. 斯佩耳特小麦
 spelunk	10	spi'lʌŋk	v. 洞穴探险, 洞穴研究
@@ -13884,18 +13884,18 @@ spend the pack	3		用光
 spend-all	10	'spendɔ:l	n. 挥霍者
 spendable	10	'spendәbl	a. 可使用的, 可花费的	[经] 可花费的
 spender	7	'spendә	n. 挥霍者, 挥金如土的人	[法] 挥金如土者, 挥霍钱财者
-spenders	10	ˈspendəz	n. 花钱者（通常有形容词修饰）( spender的复数形式 )
-spending	3	'spendiŋ	n. 经费, 开销	[经] 开支, 开销, 经费
-spending money	3	ˈspendɪŋ ˈmʌni	n. 零用钱
-spends	10	s'pendz	v. 用钱, 花钱( spend的第三人称单数 ); 花费; 消耗; 花（时间）
+spenders	7	ˈspendəz	n. 花钱者（通常有形容词修饰）( spender的复数形式 )
+spending	1	'spendiŋ	n. 经费, 开销	[经] 开支, 开销, 经费
+spending money	1	ˈspendɪŋ ˈmʌni	n. 零用钱
+spends	1	s'pendz	v. 用钱, 花钱( spend的第三人称单数 ); 花费; 消耗; 花（时间）
 spendthrift	8	'spendθrift	n. 浪费的人	a. 浪费的, 挥霍无度的
 spendthriftiness	10	'spend,θriftinis	n. <罕>挥霍(性),浪费(性)
-spendthrifts	10	ˈspendˌθrɪfts	n. <贬>花钱无度的人, 挥霍者( spendthrift的复数形式 ); 败家子
+spendthrifts	8	ˈspendˌθrɪfts	n. <贬>花钱无度的人, 挥霍者( spendthrift的复数形式 ); 败家子
 spendthrifty	10	'spend,θrifti	n. 挥霍者
 spens	9		(spen 的第三人称 -s形式) abbr. Spencer; Spencerian 斯宾塞; 斯宾塞哲学的; 斯宾塞哲学体系
 spense	10	spens	n. [古]食品间（英国方言）；食橱
 spenser	7	'spensә	n. 斯宾塞（男子名）
-spent	6	spent	a. 用尽的, 精疲力竭的	spend的过去式和过去分词
+spent	1	spent	a. 用尽的, 精疲力竭的	spend的过去式和过去分词
 speos	10	'spi:ɔs	n. [考古]古埃及的洞穴庙宇(或坟墓)
 spergenite	10	'spә:dʒәnait	微壳岩屑
 sperling	10	'spә:liŋ	小鲱鱼, 美洲胡瓜鱼
@@ -13981,14 +13981,14 @@ spermosphere	10	'spә:mәsfiә	精细胞球
 spermospore	10	'spә:mәspɔ:	雄孢子
 spermostrychnine	10	'spә:mәs'trikni:n	裸籽马钱子碱
 spermotype	10	'spә:mә,taip	种子模式
-sperms	10	spɜ:mz	n. 精子( sperm的复数形式 )
+sperms	4	spɜ:mz	n. 精子( sperm的复数形式 )	n. 精液, 精虫, 鲸油, 抹香鲸	[化] 鲸蜡油
 sperone	10	spә'rәuni	黑榴白榴岩
 sperry	9		斯佩里（人名）
 spetch	10	spetʃ	[pl.]碎皮
 spew	5	spju:	vi. 呕吐, 喷涌	vt. 呕出, 喷	n. 呕吐物, 喷涌物
-spewed	10	spju:d	v. 呕吐( spew的过去式和过去分词 ); （使某事物）喷出; 射出; （使）喷涌出
-spewing	10	sp'ju:ɪŋ	v. 呕吐( spew的现在分词 ); （使某事物）喷出; 射出; （使）喷涌出
-spews	10	spju:z	v. 呕吐( spew的第三人称单数 ); （使某事物）喷出; 射出; （使）喷涌出
+spewed	5	spju:d	v. 呕吐( spew的过去式和过去分词 ); （使某事物）喷出; 射出; （使）喷涌出
+spewing	5	sp'ju:ɪŋ	v. 呕吐( spew的现在分词 ); （使某事物）喷出; 射出; （使）喷涌出
+spews	5	spju:z	v. 呕吐( spew的第三人称单数 ); （使某事物）喷出; 射出; （使）喷涌出
 spewy	10	'spju:i	a. 潮湿的,散发湿气的
 spey	9		n. (Spey)人名；(英)斯佩	斯佩
 spf	9		abbr. 防晒系数（Sun Protect Factor）；存储保护特征（Storage Protect Feature）
@@ -14044,7 +14044,7 @@ sphenoturbinal	10	,sfinәu'tә:binәl	蝶鼻甲骨
 spheral	10	'sfiәrәl	a. 球的, 球状的
 spherator	10	'sfi,reitә	球形结构热核装置(等离体)球形器
 sphere	3	sfiә	n. 球, 球面, 球体, 天体, 地球仪, 范围	vt. 包围, 使成球体, 放入球内
-spheres	10	sfiəz	n. 球（体）( sphere的复数形式 ); （兴趣或活动的）范围; （包围地球等的大气的）层; 圆球
+spheres	3	sfiəz	n. 球（体）( sphere的复数形式 ); （兴趣或活动的）范围; （包围地球等的大气的）层; 圆球
 spheric	9	'sferik	a. 球的, 球状的, 球面的, 球形的, 天体的	[机] 球状的, 球形的, 圆的
 spherical	6	'sferikl	a. 球的, 球面的, 球状的, 天体的	[医] 球形的, 球状的
 spherically	10	'sferɪklɪ	adv. 球状地, 球地
@@ -14128,10 +14128,10 @@ spice cake	4	spais keik	香草蛋糕
 spice up	4	spais ʌp	增添情趣, 增添趣味
 spiceberry	10	'spaisbәri	n. 香料作物
 spicebush	10	'spaisbuʃ	n. 山胡椒	[医] 桂皮钓樟
-spiced	7		a. 调过味的；含香料的；五香的
+spiced	4		a. 调过味的；含香料的；五香的
 spicer	8		斯派瑟（美国）
 spicery	10	'spaisәri	n. 香料, 药料, 调味品, 芳香	[化] 香料; 调味品; 香气; 香味
-spicier	10	ˈspaɪsi:ə	a. 用香料调味的( spicy的比较级 ); 有香料味的; 有刺激性的; （故事、新闻等） 刺激的
+spicier	5	ˈspaɪsi:ə	a. 用香料调味的( spicy的比较级 ); 有香料味的; 有刺激性的; （故事、新闻等） 刺激的
 spiciferous	10	spai'sifәrәs	具穗的
 spiciform	10	'spaisifɔ:m	a. 穗状的
 spicilegium	10	,spaisi'ledʒiәm	搜集
@@ -14162,21 +14162,21 @@ spiderman	10	'spaidәmæn	n. <主英>高空作业的建筑工人
 spiderweb	8	s'paɪdəweb	n. 蜘蛛网
 spiderwort	10	'spaidәwә:t	n. 紫露草
 spidery	8	'spaidәri	a. 蜘蛛一般的, 细长足的, 蜘蛛网一般的
-spied	10	spaɪd	v. 看见, 发现（ spy的过去式和过去分词 ）; 当间谍; 从事间谍活动; 搜集情报
+spied	4	spaɪd	v. 看见, 发现（ spy的过去式和过去分词 ）; 当间谍; 从事间谍活动; 搜集情报
 spiedino	10	,spi:ә'di:nәj	n. [烹]蘸面烤肉卷(或肉圆)
 spiegel	9	'spi:^әl	[机] 镜铁
 spiegeleisen	10	'spi:gәlaizәn	n. 镜铁
 spiel	7	'spi:l	n. 演说, 招揽生意的言辞, 电台广告稿	v. 高谈阔论, 演奏音乐
 spielberg	7		n. 斯皮尔伯格（美国著名导演）
-spieled	10	ʃpiːl; spiːl	vi. 演奏音乐；高谈阔论	n. 流利夸张的讲话；招揽生意的言辞	vt. 演奏音乐；喋喋不休地高谈阔论	n. (Spiel)人名；(德)施皮尔
+spieled	7	ʃpiːl; spiːl	vi. 演奏音乐；高谈阔论	n. 流利夸张的讲话；招揽生意的言辞	vt. 演奏音乐；喋喋不休地高谈阔论	n. (Spiel)人名；(德)施皮尔
 spieler	10	'spi:lә	n. 招揽顾客的人, 电台广告广播员, 专事欺诈的人, 能说会道的人
-spieling	10	ʃpiːl; spiːl	vi. 演奏音乐；高谈阔论	n. 流利夸张的讲话；招揽生意的言辞	vt. 演奏音乐；喋喋不休地高谈阔论	n. (Spiel)人名；(德)施皮尔
-spiels	10	spi:lz	n. <俚>滔滔不绝的演讲[描述], 口若悬河的推销言辞( spiel的名词复数 )
+spieling	7	ʃpiːl; spiːl	vi. 演奏音乐；高谈阔论	n. 流利夸张的讲话；招揽生意的言辞	vt. 演奏音乐；喋喋不休地高谈阔论	n. (Spiel)人名；(德)施皮尔
+spiels	7	spi:lz	n. <俚>滔滔不绝的演讲[描述], 口若悬河的推销言辞( spiel的名词复数 )
 spier	10	ˈspaiə	n. 侦探, 密探
 spiers	9	'spaiə	n. [古语]侦探, 密探
 spif	10	spif	n. <主英口>打有公司名称首字母孔眼的邮票
 spiff	9	spif	<俚>vt.把…打扮整齐(up)
-spiffing	10	'spifiŋ	a. 好看的,漂亮的,出色的
+spiffing	9	'spifiŋ	a. 好看的,漂亮的,出色的
 spifflicate	10	'spiflikeit	vt. 痛打, 使混乱, 干掉
 spiffy	8	'spifi	a. 出色的, 显眼耀目的, 整洁的, 绝妙的
 spiflicate	10	'spiflikeit	v. 痛打, 使混乱,使沮丧
@@ -14192,10 +14192,10 @@ spik	10	spik	n. <美俚><贬>美籍西班牙人,在美国讲西班牙语的人
 spike	5	spaik	n. 长钉, 鞋钉, 钉状物, 尖峰状物, 穗	vt. 以大钉钉牢, 用尖物刺穿, 阻止, 弃置不用	[计] 尖峰信号
 spike heel	5		(女皮鞋)高后跟
 spike oil	5	spaɪk ɔil	穗花油
-spiked	7		a. 有穗的
+spiked	5		a. 有穗的
 spikelet	10	'spaiklit	n. 小穗
 spikenard	10	'spaiknɑ:d	n. 芳香油膏, 甘松香	[医] 印度甘松香
-spiking	9	'spaikiŋ	[化] 掺加; 掺加示踪剂
+spiking	5	'spaikiŋ	[化] 掺加; 掺加示踪剂
 spiky	6	'spaiki	a. 大钉一般的, 长而尖的, 钉满钉子的, 有穗的
 spiladophytia	10	,spilә'dɔfitiә	粘土植物群落
 spilanthene	10	spi'lænθi:n	千日菊烯
@@ -14214,18 +14214,18 @@ spill salt	3		洒翻盐
 spill the milk	3		把事情搞糟,造成不可挽回的损失
 spill-over	10	s'pɪl'əʊvər	泛溢；满溢
 spillage	7	'spilidʒ	n. 漏, 溢出, 溢出物	[化] 泄漏量
-spillages	10	ˈspilidʒz	n. 溢出, 溢出量( spillage的复数形式 )
-spilled	7		spill的过去式和过去分词
+spillages	7	ˈspilidʒz	n. 溢出, 溢出量( spillage的复数形式 )
+spilled	3		spill的过去式和过去分词	n. 溢出, 溅出, 摔下, 溢出量, 木片, 小塞子	vt. 使溢出, 使散落, 洒, 使流出, 倒出, 使摔下	vi. 溢出, 涌流, 摔下
 spiller	9	'spilә	n. 使溢出者, 使溅出者, 堕落网
 spillikin	10	'spilikin	n. (挑棒游戏用的)游戏棒, 挑棒游戏
 spilliness	10	'spilinis	鳞片, 毛刺(钢丝表面缺陷)
-spilling	9	'spiliŋ	v. 跌下；溢漏, 泄漏（spill的现在分词）
+spilling	3	'spiliŋ	v. 跌下；溢漏, 泄漏（spill的现在分词）	n. 溢出, 溅出, 摔下, 溢出量, 木片, 小塞子	vt. 使溢出, 使散落, 洒, 使流出, 倒出, 使摔下	vi. 溢出, 涌流, 摔下
 spillover	7	'spil.әuvә	n. 溢出, 外流人口, 伴随的发展, 间接影响	[电] 流溢
 spillway	8	'spilwei	n. 溢洪道, 泄洪道	[电] 流溢水路
 spiloma	10	spai'lәumә	痣
 spiloplania	10	,spailәu'pleiniә	一时性红斑
 spiloplaxia	10	,spailәu'plæksiә	红斑
-spilt	8	spilt	spill的过去式和过去分词
+spilt	3	spilt	spill的过去式和过去分词	n. 溢出, 溅出, 摔下, 溢出量, 木片, 小塞子	vt. 使溢出, 使散落, 洒, 使流出, 倒出, 使摔下	vi. 溢出, 涌流, 摔下
 spilter	10	spɪlt	spill的过去式和过去分词
 spilth	10	spilθ	n. 溢出物, 多余量, 垃圾
 spilus	10	'spilәs	痣
@@ -14272,9 +14272,9 @@ spindled	10	ˈspɪndld	v. 纺锤, 纱锭( spindle的过去式和过去分词 ); 
 spindleful	10	'spindlfjl	n. 一纺锤的线(或纱)
 spindlelegs	10	'spindllegs	n. 细长的腿
 spindler	10	s'pɪndlər	将卷筒纸放在轮转印刷机轴上的人[机械]
-spindles	10	ˈspɪndlz	n. 纺锤, 纱锭( spindle的复数形式 ); 轴
+spindles	7	ˈspɪndlz	n. 纺锤, 纱锭( spindle的复数形式 ); 轴
 spindlier	10	ˈspɪndli:ə	a. （尤指腿）细长的, 纤弱的( spindly的比较级 )
-spindling	10	'spindliŋ	n. 细长的人或物
+spindling	7	'spindliŋ	n. 细长的人或物
 spindly	7	'spindli	a. 纺锤形的, 细长的
 spindrift	9	'spindrift	n. 海浪的飞沫
 spine	4	spain	n. 背骨, 脊柱, 尖刺	[医] 脊柱; 棘, 刺; 马蹄嵴
@@ -14284,7 +14284,7 @@ spinebill	10	s'paɪnbɪl	刺嘴吸蜜鸟
 spined	8	'spaind	a. 有背骨的, 有脊柱的, 有刺的
 spineless	8	'spainlis	a. 无脊椎的, 没有骨气的, 懦弱的
 spinelet	8		[医] 细刺
-spines	10	spainz	n. 脊柱( spine的复数形式 ); 脊椎; （动植物的）刺; 书脊
+spines	4	spainz	n. 脊柱( spine的复数形式 ); 脊椎; （动植物的）刺; 书脊
 spinet	9	'spinit	n. 小型拨弦古钢琴, 小型立式钢琴
 spinetail	10	spaɪ'nɪteɪl	刺尾鸟[雨燕]
 spineted	10	spɪ'net; 'spɪnɪt	n. 小型竖式钢琴；[亦作 spinet organ]小型电子琴
@@ -14305,13 +14305,13 @@ spinnaker	8	'spinәkә	n. 大三角帆
 spinner	5	'spinә	n. 纺纱工人, 旋床工人, 纺纱机, 机头罩, 旋转动作, (美)(非正式)卡车司机	[计] 微调控制项
 spinneret	9	'spinәret	n. 喷丝头	[化] 喷丝头
 spinnerette	10	'spinәret	n. 喷丝头	[化] 喷丝头
-spinners	10	ˈspinəz	n. （板球投手投出的）旋转球( spinner的复数形式 ); （某些游戏中的）旋转指针; （钓鱼用）旋式诱饵; 纺纱工
+spinners	5	ˈspinəz	n. （板球投手投出的）旋转球( spinner的复数形式 ); （某些游戏中的）旋转指针; （钓鱼用）旋式诱饵; 纺纱工
 spinnerule	10	s'pɪnərʊl	吐丝口, 纺织管
 spinnery	10	'spinәri	n. 纱厂
 spinney	9	'spini	n. 矮林
-spinneys	10	ˈspɪni:z	n. 矮林, 灌木林( spinney的名词复数 )
+spinneys	9	ˈspɪni:z	n. 矮林, 灌木林( spinney的名词复数 )
 spinnies	10	'spɪnɪ	n. 矮林, 灌木林
-spinning	6	'spiniŋ	n. 纺纱	[化] 纺丝
+spinning	3	'spiniŋ	n. 纺纱	[化] 纺丝
 spinning-top	10	'spiniŋtɔp	n. 陀螺
 spinny	10	'spini	n. <英>灌木林, 矮林
 spinoblast	10	'spainәu,blɑ:st	带钩毛自由飘浮的生殖孢, 刺芽
@@ -14324,11 +14324,11 @@ spinosity	10	spai'nɒsiti	n. 有刺, 难题, 带刺的话
 spinous	9	'spainәs	a. 多刺的, 刺状的, 尖尖的	[医] 棘状的; 棘的, 刺的; 棘突的
 spinout	10	'spinajt	n. (汽车的)回形滑行
 spinoza	8	spi'nәuzә	斯宾诺莎(Baruch 或 Benedict, 1632-1677, 荷兰唯物主义哲学家)
-spins	10	spinz	n. 旋转；暴跌；尖硬纤维（spin的复数）
+spins	3	spinz	n. 旋转；暴跌；尖硬纤维（spin的复数）	n. 旋转, 自旋, 疾驰, 情绪低落	vt. 纺织, 纺, 使旋转, 编造	vi. 纺纱, 吐丝, 作茧, 结网, 旋转, 自旋, 疾驰
 spinster	6	'spinstә	n. 未婚女人, 老处女
 spinsterhood	9	'spinstәhud	n. 未婚妇女身分	[法] 未婚女子的身分, 老处女的身分
 spinsterish	10	s'pɪnstərɪʃ	a. 似老处女的, 适合于老处女的
-spinsters	10	ˈspɪnstəz	n. 未婚女人, 老处女( spinster的复数形式 )
+spinsters	6	ˈspɪnstəz	n. 未婚女人, 老处女( spinster的复数形式 )
 spinstress	10	'spinstris	n. [律]未婚妇女, 老处女
 spinstry	10	'spinstri	n. 纺织工作(或职业)
 spinthere	10	'spinθiә	绿榍石
@@ -14361,9 +14361,9 @@ spiralis	10	'spaiәrәlis	腋索
 spirality	10	spaiә'ræliti	n. 螺旋形
 spiralium	10	spaiә'reiliәm	腕螺
 spiralization	10	,spairәlai'zeiʃәn	螺旋形成
-spiralled	10	ˈspaiərəld	v. 盘旋上升（或下降）( spiral的过去式和过去分词 ); （物价等）不断急剧地上升（或下降）
-spiralling	7	'spaiәrәliŋ	螺型位移, 螺旋运动
-spirals	10	ˈspaiərəlz	n. 螺旋（线）( spiral的名词复数 ); 螺旋式的上升（或下降）	v. 盘旋上升（或下降）( spiral的第三人称单数 ); （物价等）不断急剧地上升（或下降）
+spiralled	5	ˈspaiərəld	v. 盘旋上升（或下降）( spiral的过去式和过去分词 ); （物价等）不断急剧地上升（或下降）
+spiralling	5	'spaiәrәliŋ	螺型位移, 螺旋运动
+spirals	5	ˈspaiərəlz	n. 螺旋（线）( spiral的名词复数 ); 螺旋式的上升（或下降）	v. 盘旋上升（或下降）( spiral的第三人称单数 ); （物价等）不断急剧地上升（或下降）
 spiraltron	10	'spaiәrәltrәn	螺旋线管
 spirane	10	'spaiәrein	螺烷
 spirant	10	'spaiәrәnt	n. 擦音
@@ -14374,7 +14374,7 @@ spiratron	10	'spaiәrәtrɔn	旋束管(离心静电聚焦行波管), 径向聚�
 spire	5	spaiә	n. 尖塔, 尖顶, 锥形体, 螺旋	vi. 突出, 耸立, 螺旋形上升	vt. 给...加塔尖
 spirea	9	'spairiә	n. 绣线菊
 spirelet	10	'spaiәlit	n. 小尖塔,小尖顶
-spires	10	spaɪəz	n. （教堂的） 塔尖, 尖顶( spire的复数形式 )
+spires	5	spaɪəz	n. （教堂的） 塔尖, 尖顶( spire的复数形式 )
 spiricle	10	'spaiәrikәl	螺旋纹
 spirillicidal	10	spai,rili'saidәl	杀螺菌的
 spirillicide	10	spaiә'rilisaid	杀螺菌剂
@@ -14382,7 +14382,7 @@ spirillolysis	10	,spaiәri'lɔlisis	螺菌溶解
 spirillosis	10	,spaiәri'lәusis	螺菌病
 spirilloxanthin	10	spaiә,rilәuk'sænθin	螺菌黄质, 紫菌红醚
 spirillum	10	spai'rilәm	n. 螺菌	[医] 螺菌属
-spiring	10	spaɪərɪŋ	v. （教堂的） 塔尖, 尖顶( spire的现在分词 )
+spiring	5	spaɪərɪŋ	v. （教堂的） 塔尖, 尖顶( spire的现在分词 )
 spirit	2	'spirit	n. 精神, 心灵, 灵魂, 态度, 志气, 人格, 情绪, 心情, 烈酒	vt. 诱拐, 鼓励, 鼓舞
 spirit away	2		偷走, 拐走
 spirit gauge	4		酒精比重计
@@ -14392,7 +14392,7 @@ spirit off	2		= spirit away
 spirit on	2		鼓舞,鼓励
 spirit stove	4		酒精炉
 spirit up	2		鼓励, 激励
-spirited	6	'spiritid	a. 有精神的, 活泼的, 生气勃勃的
+spirited	2	'spiritid	a. 有精神的, 活泼的, 生气勃勃的
 spiritedly	9	'spɪrɪtɪdlɪ	adv. 有精神地, 活泼地
 spiritedness	9		n. 有精神；活泼；勇敢
 spiriting	10	'spɪrɪt	n. 精神；心灵；情绪；志气；烈酒	vt. 鼓励；鼓舞；诱拐
@@ -14414,12 +14414,12 @@ spiritualise	10	'spiritjjәlaiz,-tʃjә-	v. 使成精神上
 spiritualism	8	'spiritjjәlizәm,-tʃjә-	n. 唯灵论
 spiritualist	8	'spiritjjәlist,-tʃjә-	n. 唯灵论者, 迷信招魂术者
 spiritualistic	10	.spiritʃuә'listik	a. 唯灵论的, 招魂术的
-spiritualities	10	ˌspiritjuˈælitiz	n. 精神性, 灵性( spirituality的名词复数 )
+spiritualities	4	ˌspiritjuˈælitiz	n. 精神性, 灵性( spirituality的名词复数 )
 spirituality	4	,spiritju'æliti	n. 精神性, 灵性, 教士, 牧师
 spiritualize	10	'spiritjuәlaiz	vt. 使精神化, 使超俗, 赋予...以精神上的意义, 从精神上来解释
 spiritualized	10	ˈspɪrɪtʃuəlaɪzd	v. 使精神化, 使灵化( spiritualize的过去式和过去分词 )
 spiritually	5		adv. 在精神上地
-spirituals	10	spɪ'rɪtʃʊəlz	n. 精神上的( spiritual的复数形式 ); 心灵的; 教会的; 宗教的
+spirituals	3	spɪ'rɪtʃʊəlz	n. 精神上的( spiritual的复数形式 ); 心灵的; 教会的; 宗教的
 spiritualty	10	'spiritjuәlti	n. 教士, 牧师
 spirituel	10	,spiritju'el	a. 活泼的, 愉快的
 spirituelle	10	,spiritju'el	a. 活泼的, 愉快的
@@ -14489,15 +14489,15 @@ spite	4	spait	n. 恶意, 怨恨, 使人烦恼的事物	vt. 故意刁难, 欺侮
 spiteful	7	'spaitful	a. 怀恨的, 怀有恶意的, 恶意的
 spitefully	8	'spaɪtfəlɪ	adv. 怀恨地, 怀有恶意地
 spitefulness	10	'spaitfəlnis	n. 怀恨在心；充满恶意
-spites	10	spaits	n. 恶意( spite的名词复数 )
+spites	4	spaits	n. 恶意( spite的名词复数 )
 spitfire	6	'spitfaiә	n. 烈性子的人, 喷火的东西
-spitfires	10	'spɪtfaɪə	n. 喷火的东西；烈性子的人
+spitfires	6	'spɪtfaɪə	n. 喷火的东西；烈性子的人
 spitrack	10	'spitræk	n. (昔时用以支撑烤肉叉的)烤肉架
-spits	10	spits	v. 吐痰( spit的第三人称单数 ); 发出呼噜呼噜声; 咝咝地冒油; 下小雨
+spits	4	spits	v. 吐痰( spit的第三人称单数 ); 发出呼噜呼噜声; 咝咝地冒油; 下小雨
 spitsticker	10	'spit,stikә(r)	n. (刀尖呈船首形、用以刻曲线的)船首形木刻刀
 spittals	8		(spittal 的复数) [人名] 斯皮塔尔; [地名] [英国] 斯皮特尔
 spitter	9	'spitә	n. 用灸叉拷肉的人, 吐唾沫的人
-spitting	7	'sptiŋ	v. 吐痰；啐唾沫；吐出；用炙叉叉住（spit的ing形式）
+spitting	4	'sptiŋ	v. 吐痰；啐唾沫；吐出；用炙叉叉住（spit的ing形式）
 spittle	8	'spitl	n. 唾沫, 吐出的泡沫	[医] 唾沫, 涎液
 spittle-bug	10	'spɪtlbʌɡ	n. 吹沫虫, 沫蝉
 spittoon	8	spi'tu:n	n. 痰盂	[医] 痰盂
@@ -14538,36 +14538,36 @@ splashback	10	ˈsplæʃbæk	n. （厨房内水槽与墙之间的）防溅板
 splashboard	10	'splæʃbɒ:d	n. 挡泥板
 splashdown	9	'splæʃdaun	n. 在海中溅落
 splashe	10	'splæʃi	弹着点
-splashed	8	sp'læʃt	v. 使（液体）溅起( splash的过去式和过去分词 ); （指液体）溅落
+splashed	4	sp'læʃt	v. 使（液体）溅起( splash的过去式和过去分词 ); （指液体）溅落
 splasher	10	'splæʃә(r)	n. 溅起泥浆的人, 溅洒器, 挡泥板, 防护板, (非正式)挥霍无度的人
-splashes	10	splæʃiz	n. （光、色等的）斑点( splash的名词复数 ); 溅泼声; 溅上的斑点; 溅泼的量	v. 使（液体）溅起( splash的第三人称单数 ); （指液体）溅落
+splashes	4	splæʃiz	n. （光、色等的）斑点( splash的名词复数 ); 溅泼声; 溅上的斑点; 溅泼的量	v. 使（液体）溅起( splash的第三人称单数 ); （指液体）溅落
 splashily	10	'splæʃi	adv. splashy（溅泼的, 飞溅的）的变形
-splashing	7		[医] 击水声
+splashing	4		[医] 击水声
 splashplate	10	'splæʃpleit	n. (厨灶上金属制的)防溅挡板
 splashy	7	'splæʃi	a. 容易溅开的, 泥泞的, 遍布斑点的
 splat	8	splæt	n. 椅背纵板
 splatch	10	splætʃ	n. 斑点
 splatter	6	'splætә	vt. 使水等飞溅, 结结巴巴地讲	vi. 发溅泼声, 说话结巴	n. 飞溅
 splatterdash	10	sp'lætədæʃ	<口>嘈杂声, 喧闹, 鞋罩
-splattered	9	ˈsplætəd	v. （使某物）溅泼( splatter的过去式和过去分词 )
-splattering	10	ˈsplætərɪŋ	v. （使某物）溅泼( splatter的现在分词 )
-splatters	10	ˈsplætəz	v. （使某物）溅泼( splatter的第三人称单数 )
+splattered	6	ˈsplætəd	v. （使某物）溅泼( splatter的过去式和过去分词 )
+splattering	6	ˈsplætərɪŋ	v. （使某物）溅泼( splatter的现在分词 )
+splatters	6	ˈsplætəz	v. （使某物）溅泼( splatter的第三人称单数 )
 splatterwork	10	'splætә,wә:k	用刮刀制的艺术品或类似制品
 splay	7	splei	vt. 展开, 张开, 使成八字形	vi. 伸展开	n. 展开	a. 八字形的, 倾斜的
 splay-footed	10	splei ˈfutid	（马）蹄外向的
 splay-legged	10	'splei,leɡid	adj. 膝内翻的，弓形腿的
-splayed	8	spleid	v. 张开( splay的过去式和过去分词 ); 八字形
+splayed	7	spleid	v. 张开( splay的过去式和过去分词 ); 八字形
 splayeder	10	'spleidә	斜形油盒
 splayfoot	10	'spleifut	n. 八字脚	a. 八字脚的
 splayfooted	10	'splei,fjtid	a. 扁平足的, 外八字脚的
-splaying	10	spleiŋ	v. 张开( splay的现在分词 )
+splaying	7	spleiŋ	v. 张开( splay的现在分词 )	vt. 展开, 张开, 使成八字形	vi. 伸展开	n. 展开
 splaymouth	10	spleɪ'maʊθ	大嘴
-splays	10	spleiz	v. 张开( splay的第三人称单数 )
+splays	7	spleiz	v. 张开( splay的第三人称单数 )	vt. 展开, 张开, 使成八字形	vi. 伸展开	n. 展开
 spleen	6	spli:n	n. 脾脏, 坏脾气, 怨恨	[医] 脾
 spleened	10	spliːn	n. 【解剖学】脾脏；脾气；[废语]情感之源的器官
 spleenful	10	'spli:nful	a. 脾气坏的
 spleenish	10	'spli:niʃ	a. 脾气坏的
-spleens	10	spli:nz	n. 坏脾气, 怒气, 怨气( spleen的复数形式 )
+spleens	6	spli:nz	n. 坏脾气, 怒气, 怨气( spleen的复数形式 )
 spleenwort	10	'spli:nwә:t	n. 铁角蕨
 spleeny	10	'spli:ni	a. 脾气坏的
 splenalgia	10	spli'nældʒiә	n. 脾痛	[医] 脾痛
@@ -14580,7 +14580,7 @@ splendiferous	10	splen'difәrәs	a. 了不起的, 极好的, 浮华的
 splendor	5	'splendә	n. 光辉, 壮丽, 显赫
 splendorous	10	'splendə	a. 华丽的
 splendour	5	'splendә	n. 光辉, 壮丽, 显赫
-splendours	10	ˈsplendəz	n. 华丽( splendour的复数形式 ); 壮丽; 光辉; 显赫
+splendours	5	ˈsplendəz	n. 华丽( splendour的复数形式 ); 壮丽; 光辉; 显赫
 splenectomy	9	spli'nektәmi	n. 脾切除术	[医] 脾切除术
 splenectopia	10	,spli:nek'tәupiә	脾异位, 游动脾
 splenelcosis	10	,splinel'kәusis	脾溃疡
@@ -14608,23 +14608,23 @@ splent	10	splent	n. 藤条, 薄木条, 薄金属片, (外科用的)夹板	v. 用
 splenulus	10	'splenjulәs	副脾[小脾]
 spleuchan	10	'splu:xәn	n. <苏格兰><爱尔兰>烟袋,钱袋(亦作spleughan)
 splice	7	splais	vt. 接合, 捻接, 胶接, 使结婚	n. 接合, 胶接, 结婚	[计] 接头
-spliced	10	splaist	(针织品)加固的,[地质]叠接
+spliced	7	splaist	(针织品)加固的,[地质]叠接
 spliceosome	10	sp'laɪʃeɪəʊsəʊm	剪接体
 splicer	9	'splaisә	n. 接合东西的人, 连接工具
-splices	10	splaɪsiz	v. 绞接( splice的第三人称单数 ); 捻接（两段绳子）; 胶接; 粘接（胶片、磁带等）
+splices	7	splaɪsiz	v. 绞接( splice的第三人称单数 ); 捻接（两段绳子）; 胶接; 粘接（胶片、磁带等）
 spliff	9	splɪf	n. <俚>大麻烟卷
 splinate	10	'splineit	夹固定术
 spline	9	splain	n. 曲线尺, 齿条, 塞缝片, 花键	vt. 用花键联接, 开键槽
 splint	7	splint	n. 薄木片, 细木梗, 夹板, 薄金属片	vt. 用夹板固定
-splinted	10	splɪnt	n. 夹板；薄木条；薄金属片	vt. 用夹板固定	n. (Splint)人名；(德)施普林特；(英)斯普林特
+splinted	7	splɪnt	n. 夹板；薄木条；薄金属片	vt. 用夹板固定	n. (Splint)人名；(德)施普林特；(英)斯普林特
 splinter	6	'splintә	n. 碎片, 尖片, 分裂出来的小派别, 微小的东西	v. 使分裂, (使)破裂
-splintered	7	ˈsplɪntəd	v. 木头、玻璃、石头等（使）裂成碎片( splinter的过去式和过去分词 ); 团体分裂, 分离出来
-splintering	8	sp'lɪntərɪŋ	v. 木头、玻璃、石头等（使）裂成碎片( splinter的现在分词 ); 团体分裂, 分离出来
+splintered	6	ˈsplɪntəd	v. 木头、玻璃、石头等（使）裂成碎片( splinter的过去式和过去分词 ); 团体分裂, 分离出来
+splintering	6	sp'lɪntərɪŋ	v. 木头、玻璃、石头等（使）裂成碎片( splinter的现在分词 ); 团体分裂, 分离出来
 splinterless	10	'splintәlis	a. (玻璃等)不会裂成碎片的
 splinterproof	10	'splintәpru:f	a. 防碎片的, 防弹片的
-splinters	10	ˈsplɪntəz	n. 尖片, 碎片, 刺( splinter的名词复数 )	v. 木头、玻璃、石头等（使）裂成碎片( splinter的第三人称单数 ); 团体分裂, 分离出来
+splinters	6	ˈsplɪntəz	n. 尖片, 碎片, 刺( splinter的名词复数 )	v. 木头、玻璃、石头等（使）裂成碎片( splinter的第三人称单数 ); 团体分裂, 分离出来
 splintery	8	'splintәri	a. 破片的, 裂片一般的, 容易裂开的
-splints	10	splɪnts	n. （固定骨折的）夹板( splint的名词复数 )
+splints	7	splɪnts	n. （固定骨折的）夹板( splint的名词复数 )
 split	3	split	n. 劈开, 裂片, 裂缝, 分裂, 派系, 派别, 柳条	a. 劈开的	vi. 分离, 分开, 裂开, 被劈开	vt. 劈开, 切开, 使分裂, 使分离
 split away	3		分离,分裂,噼开
 split decision	3	split diˈsiʒən	非一致性决定, 反映裁判员不同意见的判定
@@ -14651,34 +14651,34 @@ split-run	10	sp'lɪtr'ʌn	分割法
 split-screen	10	split skri:n	n. （电影、电视）分画面, 多画面
 split-second	10	split ˈsekənd	a. 瞬间发生的, 刹那间发生的
 splitpath	10	ˊsplitpaːθ	分裂路径
-splits	10	splits	n. 劈叉; 划分( split的名词复数 ); 分歧; 裂缝; 劈叉	v. （使）裂开, （使）破裂( split的第三人称单数 ); 分裂; 分开; [俚语]（迅速）离开
+splits	3	splits	n. 劈叉; 划分( split的名词复数 ); 分歧; 裂缝; 劈叉	v. （使）裂开, （使）破裂( split的第三人称单数 ); 分裂; 分开; [俚语]（迅速）离开
 splitsaw	10	'splitsɔ:	n. 粗齿锯
 splitsville	10	'splɪtsvɪl	分居
 splittail	10	'split,teil	n. [鱼类]裂尾鱼(Pogonichthys macrolepidotus)
 splitter	8	'splitә	n. 进行劈(切、割)的人, 劈裂机, 分离机, 分解器	[化] 分流器; 导流板; 片皮机
-splitting	7	'splitiŋ	a. 爆裂似的, 极快的	[化] 剖层
+splitting	3	'splitiŋ	a. 爆裂似的, 极快的	[化] 剖层
 splittism	10	'splitizm	n. 分裂主义
 splittist	10	sp'lɪtɪst	分裂主义分子
 splodge	9	splɔdʒ	n. 污点
 splore	10	splɔ:	狂饮, 嬉戏
 splosh	9	splɒʃ	n. 金钱, 突然泼下的水
-sploshed	10	splɔʃ	n. (突然)泼下的水；[俚语]钱	vt.,vi. (使)溅着水(或泥等)行进：	adv. 带着溅泼声地
-sploshes	10	splɔʃ	n. 金钱；突然倒下的大量水	v. 泼, 溅	adv. 带着溅泼声地
-sploshing	10	splɔʃ	n. (突然)泼下的水；[俚语]钱	vt.,vi. (使)溅着水(或泥等)行进：	adv. 带着溅泼声地
+sploshed	9	splɔʃ	n. (突然)泼下的水；[俚语]钱	vt.,vi. (使)溅着水(或泥等)行进：	adv. 带着溅泼声地
+sploshes	9	splɔʃ	n. 金钱；突然倒下的大量水	v. 泼, 溅	adv. 带着溅泼声地
+sploshing	9	splɔʃ	n. (突然)泼下的水；[俚语]钱	vt.,vi. (使)溅着水(或泥等)行进：	adv. 带着溅泼声地
 splotch	7	splɒtʃ	n. 斑点, 污点	vt. 使有斑点
-splotched	10	splɔtʃt	v. 斑点( splotch的过去式和过去分词 )
-splotches	10	splɔtʃiz	n. 斑点( splotch的名词复数 )	v. 斑点( splotch的第三人称单数 )
-splotching	10	splɔtʃɪŋ	v. 斑点( splotch的现在分词 )
+splotched	7	splɔtʃt	v. 斑点( splotch的过去式和过去分词 )
+splotches	7	splɔtʃiz	n. 斑点( splotch的名词复数 )	v. 斑点( splotch的第三人称单数 )
+splotching	7	splɔtʃɪŋ	v. 斑点( splotch的现在分词 )	n. 斑点, 污点	vt. 使有斑点
 splotchy	9	'splɔtʃi	a. 有斑点的, 沾上污迹的
 splurge	7	splә:dʒ	n. 炫耀, 夸示	vi. 炫耀, 卖弄, 挥霍	vt. 挥霍
-splurged	10	splɜ:dʒd	v. 乱花（钱）, 糟蹋（钱）, 挥霍( splurge的过去式和过去分词 )
-splurges	10	splɜ:dʒz	n. <非正>乱花钱, 糟蹋钱, 挥霍( splurge的名词复数 )	v. 乱花（钱）, 糟蹋（钱）, 挥霍( splurge的第三人称单数 )
-splurging	10	splɜ:dʒɪŋ	v. 乱花（钱）, 糟蹋（钱）, 挥霍( splurge的现在分词 )
+splurged	7	splɜ:dʒd	v. 乱花（钱）, 糟蹋（钱）, 挥霍( splurge的过去式和过去分词 )
+splurges	7	splɜ:dʒz	n. <非正>乱花钱, 糟蹋钱, 挥霍( splurge的名词复数 )	v. 乱花（钱）, 糟蹋（钱）, 挥霍( splurge的第三人称单数 )
+splurging	7	splɜ:dʒɪŋ	v. 乱花（钱）, 糟蹋（钱）, 挥霍( splurge的现在分词 )
 splurgy	10	'spl\\\\:dʒi	a. <口>奢侈的, 铺张浪费的
 splutter	6	'splʌtә	n. 喷溅声	vi.vt. 急促而慌乱地说	vi. 发出吐唾沫声
-spluttered	10	ˈsplʌtəd	v. 急促而激动地说( splutter的过去式和过去分词 ); 发出嘶嘶声, 作噼啪声, 发爆裂声
-spluttering	9	sp'lʌtərɪŋ	v. 急促而激动地说( splutter的现在分词 ); 发出嘶嘶声, 作噼啪声, 发爆裂声
-splutters	10	ˈsplʌtəz	n. 急促而激动地说( splutter的名词复数 ); 发出嘶嘶声, 作噼啪声, 发爆裂声	v. 急促而激动地说( splutter的第三人称单数 ); 发出嘶嘶声, 作噼啪声, 发爆裂声
+spluttered	6	ˈsplʌtəd	v. 急促而激动地说( splutter的过去式和过去分词 ); 发出嘶嘶声, 作噼啪声, 发爆裂声
+spluttering	6	sp'lʌtərɪŋ	v. 急促而激动地说( splutter的现在分词 ); 发出嘶嘶声, 作噼啪声, 发爆裂声
+splutters	6	ˈsplʌtəz	n. 急促而激动地说( splutter的名词复数 ); 发出嘶嘶声, 作噼啪声, 发爆裂声	v. 急促而激动地说( splutter的第三人称单数 ); 发出嘶嘶声, 作噼啪声, 发爆裂声
 spluttery	10	'splʌtəri	a. (说话)语无伦次的, 急切的；爆响的, 劈啪作响的
 spo	10	s'pəʊ	abbr. sausages; potatoes; and onions （英俚）（专售香肠, 洋芋
 spock	9		n. 斯波克（姓氏）
@@ -14693,25 +14693,25 @@ spoil	4	spɒil	n. 战利品, 赃物, 奖品, 变质, 次品	vt. 损坏, 破坏, 
 spoil-sport	10	'spɒɪlspɔːt	n. 专事破坏他人乐趣者
 spoilage	8	'spɒilidʒ	n. 变质, 糟蹋, 损耗, 损坏	[经] (原料,材料,产品)损坏
 spoilbank	10	'spɔilbæŋk	n. 弃土堆,废石堆,(煤矿的)矸石堆
-spoiled	6		spoil的过去式和过去分词	[经] 损坏的
+spoiled	4		spoil的过去式和过去分词	[经] 损坏的
 spoiler	7		n. 掠夺者, 搞坏事情的人, 宠坏别人的人
 spoilfive	10	'spɔilfaiv	n. [牌]废五(一种纸牌游戏)
-spoiling	8		v. 扫兴；损坏, 破坏（spoil的现在分词）
-spoils	6		n. 赃物；战利品（spoil的复数）
+spoiling	4		v. 扫兴；损坏, 破坏（spoil的现在分词）	n. 战利品, 赃物, 奖品, 变质, 次品	vt. 损坏, 破坏, 溺爱	vi. 腐坏, 掠夺
+spoils	4		n. 赃物；战利品（spoil的复数）	n. 战利品, 赃物, 奖品, 变质, 次品	vt. 损坏, 破坏, 溺爱	vi. 腐坏, 掠夺
 spoilsman	10	'spɔilzmәn	n. 为了获得官职而为某政党效劳的人, 赞成政党分赃制的人
 spoilsmen	10	'spɒɪlzmən	n. 分肥者；以获益为目的而支持政党者
 spoilsmonger	10	'spɔilzmʌŋ^ә	[美]卖官鬻爵的政党分肥制政客
 spoilsport	9	'spɒilspɒ:t	n. 扫兴者
-spoilt	7		spoil的过去式和过去分词
+spoilt	4		spoil的过去式和过去分词	n. 战利品, 赃物, 奖品, 变质, 次品	vt. 损坏, 破坏, 溺爱	vi. 腐坏, 掠夺
 spokane	10	spəu'kæn	n. 斯波坎市（美国华盛顿州）
-spoke	6	spәuk	n. 轮辐	vt. 装轮辐, 用刹车刹住	speak的过去式
-spoked	9	spəʊk	v. 说话（speak的过去分词）；为…装轮辐	n. 轮辐；刹车；扶梯棍
-spoken	4	'spәukәn	a. 口头讲的, 口语的	speak的过去分词
-spoken english	4		英语口语
-spoken for	4	ˈspəʊkən fɔ:	（东西）为某人留下的； （人）与异性有密切关系的
-spoken language	4		口语
-spoken word	4	ˈspəʊkən wə:d	n. 口头说的话（相对书面语言或音乐而言）
-spokes	10	spəʊks	n. （车轮的）辐条( spoke的复数形式 ); 轮辐; 破坏某人的计划; 阻挠某人的行动
+spoke	1	spәuk	n. 轮辐	vt. 装轮辐, 用刹车刹住	speak的过去式
+spoked	1	spəʊk	v. 说话（speak的过去分词）；为…装轮辐	n. 轮辐；刹车；扶梯棍
+spoken	1	'spәukәn	a. 口头讲的, 口语的	speak的过去分词
+spoken english	2		英语口语
+spoken for	1	ˈspəʊkən fɔ:	（东西）为某人留下的； （人）与异性有密切关系的
+spoken language	1		口语
+spoken word	1	ˈspəʊkən wə:d	n. 口头说的话（相对书面语言或音乐而言）
+spokes	1	spəʊks	n. （车轮的）辐条( spoke的复数形式 ); 轮辐; 破坏某人的计划; 阻挠某人的行动
 spokeshave	9	'spәukʃeiv	n. 辐刨片, 辐刨	[医] 鼻用环形刀
 spokesman	3	'spәuksmәn	n. 发言人, 代言者
 spokesmodel	10	'spɔksmɔdl	n. 模特代言人
@@ -14720,7 +14720,7 @@ spokesperson	5	'spәukspә:sn	n. 发言人, 代言人
 spokestitching	10	'spәukstitʃiŋ	双边花饰[抽丝]线迹
 spokeswoman	4	'spәuks,wumәn	n. 女发言人, 女代言人
 spokewise	10	'spәukwaiz	adv. 辐射状地
-spoking	10	'spәukiŋ	频闪效应
+spoking	1	'spәukiŋ	频闪效应
 spoliaopima	10	'spәjliәәj'paimә	<拉>(古罗马将军单骑与敌将决斗时) 所夺得的武器[战利品]
 spoliate	10	'spәulieit	vt. 强夺, 掠夺	[法] 抢劫, 掠夺, 因损坏而受到的损失; 抢劫, 掠夺
 spoliation	10	.spәuli'eiʃәn	n. 强夺, 掠夺, 毁灭文件	[法] 抢劫, 掠夺, 毁减文件
@@ -14760,7 +14760,7 @@ spongecake	10	s'pʌndʒkeɪk	海绵（松）蛋糕
 spongedown	10	ˊspʌndʒdaun	n. 用湿海棉擦洗[身体]
 spongeous	10	'spʌndʒәs	a. <古>=spongy
 sponger	9	'spʌndʒә	n. 使用海绵擦拭的人, 海绵采集者, 食客
-spongers	10	ˈspʌndʒəz	n. <贬>依赖他人生活者, 食客( sponger的复数形式 )
+spongers	9	ˈspʌndʒəz	n. <贬>依赖他人生活者, 食客( sponger的复数形式 )
 spongeware	10	'spʌndʒweә(r)	n. [总称](仿)海绵釉陶
 spongier	10	'spʌn(d)ʒɪ	a. 似海绵的；有弹性的；多孔的；具吸水性的
 spongiest	10	'spʌn(d)ʒɪ	a. 似海绵的；有弹性的；多孔的；具吸水性的
@@ -14787,10 +14787,10 @@ spongy	7	'spʌndʒi	a. 海绵状的, 海绵质的, 多孔的	[医] 海绵状的,
 sponsion	10	'spɒnʃәn	n. 保证, 担保, 作保, 未经授权的代表所作的约定	[法] 作保, 私人担保, 保证
 sponson	10	'spɒnsn	n. 舷台, 舰侧凸出炮座, 翼梢浮筒
 sponsor	3	'spɒnsә	n. 保证人, 赞助者, 发起者, 倡议者, 教父	vt. 发起, 赞助, 倡议
-sponsored	5	ˈspɔnsəd	v. 赞助( sponsor的过去式和过去分词); 资助（某人的培训或教育）; 为慈善活动捐资; 发起, 倡议	a. 赞助的; 发起的
+sponsored	3	ˈspɔnsəd	v. 赞助( sponsor的过去式和过去分词); 资助（某人的培训或教育）; 为慈善活动捐资; 发起, 倡议	a. 赞助的; 发起的
 sponsorial	10	spɒn'sɒ:riәl	a. 保证人的, 教父的
-sponsoring	8		[法] 发起人的, 倡办的
-sponsors	10	ˈspɔnsəz	n. 保人( sponsor的名词复数 ); （广播电视节目、音乐会或运动会的）赞助者; （培训或教育的）资助者; （法案等的）	v. 赞助( sponsor的第三人称单数 ); 资助（某人的培训或教育）; 为慈善活动捐资; 倡议
+sponsoring	3		[法] 发起人的, 倡办的
+sponsors	3	ˈspɔnsəz	n. 保人( sponsor的名词复数 ); （广播电视节目、音乐会或运动会的）赞助者; （培训或教育的）资助者; （法案等的）	v. 赞助( sponsor的第三人称单数 ); 资助（某人的培训或教育）; 为慈善活动捐资; 倡议
 sponsorship	4	'spɔnsәʃip	n. 发起, 倡议, 主办, 保证人的地位, 教父的地位, 教母的地位
 spontaneities	10	ˌspɔntəˈni:ɪti:z	n. 自发性, 自动( spontaneity的名词复数 )
 spontaneity	6	.spɒntә'ni:iti	n. 自然发生, 自生, 自发
@@ -14800,19 +14800,19 @@ spontaneously	5		adv. 自发, 一时冲动, 出自自然, 不依赖人工, 自�
 spontaneousness	10	spɒnˊteinjәsnis	n. 自然;任意
 spontoon	10	spɒn'tu:n	n. 警棍
 spoof	7	spu:f	n. 幽默的讽刺诗文, 愚弄, 戏弄	v. 对...作幽默讽刺, 戏弄, 哄骗	a. 哄骗认的
-spoofed	10	spuːf	vt. 哄骗；戏弄；对…作幽默讽刺	vi. 行骗；开玩笑	n. 诳骗；愚弄；戏弄；讽刺性文章	a. 哄骗的
+spoofed	7	spuːf	vt. 哄骗；戏弄；对…作幽默讽刺	vi. 行骗；开玩笑	n. 诳骗；愚弄；戏弄；讽刺性文章	a. 哄骗的
 spoofery	10	'spuːfərɪ	n. 开玩笑；哄骗; 幽默的讽刺诗
-spoofs	10	spu:fs	n. <口>（进行）滑稽的模仿( spoof的名词复数 ); 哄骗; 戏弄; 讽刺
+spoofs	7	spu:fs	n. <口>（进行）滑稽的模仿( spoof的名词复数 ); 哄骗; 戏弄; 讽刺
 spook	6	spu:k	n. 幽灵, 鬼	vt. 惊吓, 鬼怪般地出没	vi. 惊吓而逃窜, 受惊
-spooked	8	spu:kt	v. 吓, 吓唬( spook的过去式和过去分词 )
-spookier	10	ˈspu:ki:ə	a. 使人想到鬼的, 吓人的( spooky的比较级 )
+spooked	6	spu:kt	v. 吓, 吓唬( spook的过去式和过去分词 )
+spookier	6	ˈspu:ki:ə	a. 使人想到鬼的, 吓人的( spooky的比较级 )
 spookily	9	'spu:kili	adv. spooky（鬼一般的, 令人害怕的）的变形
 spookish	10	'spu:kiʃ	a. 有点象鬼的, 有点怪的, 略带神经质的
-spooks	10	spu:ks	n. 鬼( spook的名词复数 )	v. 吓, 吓唬( spook的第三人称单数 )
+spooks	6	spu:ks	n. 鬼( spook的名词复数 )	v. 吓, 吓唬( spook的第三人称单数 )
 spooky	6	'spu:ki	a. 幽灵一般的, 吓人的, 令人毛骨悚然的
 spool	7	spu:l	n. 线轴, 缠线框	vt. 缠绕在线轴上, 缠绕	[计] 盘; 假脱机输入输出; 卷
-spooled	10	s'pu:ld	a. 假脱机的	v. 把…绕到线轴上（或从线轴上绕下来）( spool的过去式和过去分词 ); 假脱机（输出或输入）
-spools	10	spu:lz	n. （绕线、铁线、照相软片等的）管( spool的名词复数 ); 络纱; 纺纱机; 绕圈轴工人	v. 把…绕到线轴上（或从线轴上绕下来）( spool的第三人称单数 ); 假脱机（输出或输入）
+spooled	7	s'pu:ld	a. 假脱机的	v. 把…绕到线轴上（或从线轴上绕下来）( spool的过去式和过去分词 ); 假脱机（输出或输入）
+spools	7	spu:lz	n. （绕线、铁线、照相软片等的）管( spool的名词复数 ); 络纱; 纺纱机; 绕圈轴工人	v. 把…绕到线轴上（或从线轴上绕下来）( spool的第三人称单数 ); 假脱机（输出或输入）
 spoolwright	10	'spu:lrait	伐木工指引滑道时在树桩[木材]上插入的圆筒
 spoon	4	spu:n	n. 匙, 调羹, 匙形工具	vt. 以匙舀起, 调情, 使成匙状
 spoon food	4		na. 半流汁食物；汤类；面包粥
@@ -14821,15 +14821,15 @@ spoon-billed	10	'spu:nbild	a. 【动物学】(尤指鸟、鱼类)嘴宽而扁平
 spoon-fashion	10	'spu:n,fæʃәn	adv. 面对背叠着, 面对背紧贴着
 spoonbill	8	'spu:nbil	n. 琵鹭
 spoondrift	10	'spu:ndrift	n. 浪花, 浪涛飞沫
-spooned	10	s'pu:nd	vt. 用汤匙舀取（spoon的过去式与过去分词形式）
+spooned	4	s'pu:nd	vt. 用汤匙舀取（spoon的过去式与过去分词形式）
 spooner	8	'spu:nə	n. 斯普纳（姓氏）
 spoonerism	9	'spu:nәrizm	n. 首音互换
-spoonerisms	10	ˈspu:nərizəmz	n. 斯本内现象, 首音互换( spoonerism的复数形式 )
+spoonerisms	9	ˈspu:nərizəmz	n. 斯本内现象, 首音互换( spoonerism的复数形式 )
 spooney	10	'spu:ni	a. (英)愚蠢的, 多愁善感的, (非正式)痴情的, 迷恋的	n. 蠢人, 傻瓜, 痴情者, 轻佻的情人
 spoonful	6	'spu:nful	n. 一匙	[医] 一匙, 匙
-spoonfuls	10	ˈspu:nˌfʊlz	n. 一匙的量( spoonful的名词复数 )
+spoonfuls	6	ˈspu:nˌfʊlz	n. 一匙的量( spoonful的名词复数 )
 spoonnet	10	ˊspuːn-net	n. 捞网
-spoons	8	spu:nz	n. 匙, 调羹( spoon的名词复数 ); 一匙的量
+spoons	4	spu:nz	n. 匙, 调羹( spoon的名词复数 ); 一匙的量
 spoonworm	10	'spu:nwə:m	n. 【动物】星虫门(Echiuroidea)动物
 spoonwort	10	'spu:n,wә:t	辣根菜
 spoony	10	'spu:ni	a. 痴情的, 笨的, 愚蠢的	n. 痴情人, 蠢人, 傻子
@@ -14855,7 +14855,7 @@ sporaviridin	10	,spɔ:rәvә'ridin	孢绿菌素
 spore	6	spɒ:	n. 孢子	vi. 长孢子
 spore-forming	10	s'pɔ:rf'ɔ:mɪŋ	产芽胞厌氧菌
 spored	10	spɔ:d	v. （细菌、苔藓、蕨类植物）孢子( spore的过去式和过去分词 )
-spores	10	spɔ:z	n. （细菌、苔藓、蕨类植物）孢子( spore的复数形式 )	v. （细菌、苔藓、蕨类植物）孢子( spore的第三人称单数 )
+spores	6	spɔ:z	n. （细菌、苔藓、蕨类植物）孢子( spore的复数形式 )	v. （细菌、苔藓、蕨类植物）孢子( spore的第三人称单数 )
 sporicidal	10	,spɔ:ri'saidl	a. 杀孢子的	[医] 杀孢子的
 sporicide	10	'spɔ:risaid	n. 杀孢子剂	[医] 杀孢子的; 杀孢子剂
 sporidesm	10	'spɔ:ridezәm	孢子球[束]
@@ -14910,18 +14910,18 @@ sportfisherman	9	'spɔːt,fɪʃəmən	n. (比赛或消遣性的)垂钓者；垂�
 sportfishing	10	'spɔ:t,fiʃiŋ	n. 消遣性钓鱼,垂钓	a. 从事垂钓的, 垂钓用的
 sportful	10	'spɒ:tful	a. 玩耍着的, 娱乐的, 消遣的, 闹着玩的
 sportif	10	spɔ:ˈtif	a. 像运动员的
-sporting	4	'spɒ:tiŋ	a. 喜好运动的, 运动用的, 冒险性的
-sporting chance	4	ˈspɔ:tɪŋ tʃɑ:ns	n. 成败可能参半的机会
-sporting goods	4		体育用品
-sporting house	4		妓院,赌场
-sporting lady	4		轻佻的女人;妓女
-sporting page	4		体育版
-sporting woman	4		妓女
+sporting	1	'spɒ:tiŋ	a. 喜好运动的, 运动用的, 冒险性的
+sporting chance	1	ˈspɔ:tɪŋ tʃɑ:ns	n. 成败可能参半的机会
+sporting goods	1		体育用品
+sporting house	1		妓院,赌场
+sporting lady	1		轻佻的女人;妓女
+sporting page	1		体育版
+sporting woman	1		妓女
 sportingly	9		adv. 在体育运动方面
 sportive	9	'spɒ:tiv	a. 嬉戏着的, 戏谑的, 闹着玩的, 运动的
 sportively	10	s'pɔ:tɪvlɪ	adv. 嬉戏地, 闹着玩地
-sports	8	spɔ:ts	n. (英)运动会, 运动的, 适用于运动的, 运动会的, 与运动会有关的
-sports car	8		跑车
+sports	1	spɔ:ts	n. (英)运动会, 运动的, 适用于运动的, 运动会的, 与运动会有关的
+sports car	1		跑车
 sportsbag	10	'spɒ:tsbæg	n. 运动袋
 sportscar	9	spɔ:ts'kɑ:	n. 跑车; 运动车; 比赛用车
 sportscast	9	'spɒ:tskɑ:st	n. 运动比赛转播, 比赛实况说明
@@ -14935,9 +14935,9 @@ sportsperson	10	ˈspɔ:tspɜ:sn	n. 运动员
 sportster	10	'spɔːtstə	n. [口语]赛车, 跑车；[罕用语]运动衣
 sportswear	7	'spɒ:tswєә	n. 运动装, 休闲服
 sportswoman	9	'spɒ:tswumәn	n. 女运动员
-sportswomen	10	'spɔ:tswɪmɪn	n. 女运动家( sportswoman的复数形式 )
+sportswomen	9	'spɔ:tswɪmɪn	n. 女运动家( sportswoman的复数形式 )
 sportswriter	7	'spɔ:ts,raitә(r)	n. 体育专栏作家
-sportswriters	10	'spɔːts,raɪtə	n. 体育专栏作家；体育新闻记者
+sportswriters	7	'spɔːts,raɪtə	n. 体育专栏作家；体育新闻记者
 sportswriting	10	'spɔ:ts,raitiŋ	n. 体育新闻的写作(或报道)
 sportsy	10	'spɔ:tsi	a. 运动时穿的, 运动服般的
 sporty	6	'spɔ:ti	a. 象运动员的, 有体育道德精神的, 炫耀的, 华而不实的, 花哨的, 供娱乐的
@@ -14967,26 +14967,26 @@ spot-welding	10	s'pɒtw'eldɪŋ	a. 点焊
 spotless	7	'spɒtlis	a. 无脏污的, 无缺点的, 无可挑剔的
 spotlessly	8	'spɔtlisli	adv. 纯洁地；一尘不染地
 spotlight	4	'spɒtlait	n. 照明灯, 反光灯, 聚光灯
-spotlighted	9	ˈspɔtlaitid	v. 聚光照明( spotlight的过去式和过去分词 ); 使公众注意, 使突出醒目
-spotlighting	10	s'pɒtlaɪtɪŋ	v. 聚光照明( spotlight的现在分词 ); 使公众注意, 使突出醒目
-spotlights	10	'spɒtlaɪts	n. 聚光灯（的光）( spotlight的名词复数 ); 公众注意的中心	v. 聚光照明( spotlight的第三人称单数 ); 使公众注意, 使突出醒目
-spotlit	9	ˈspɒtlɪt	v. 聚光照明( spotlight的过去式和过去分词 ); 使公众注意, 使突出醒目
+spotlighted	4	ˈspɔtlaitid	v. 聚光照明( spotlight的过去式和过去分词 ); 使公众注意, 使突出醒目
+spotlighting	4	s'pɒtlaɪtɪŋ	v. 聚光照明( spotlight的现在分词 ); 使公众注意, 使突出醒目
+spotlights	4	'spɒtlaɪts	n. 聚光灯（的光）( spotlight的名词复数 ); 公众注意的中心	v. 聚光照明( spotlight的第三人称单数 ); 使公众注意, 使突出醒目
+spotlit	4	ˈspɒtlɪt	v. 聚光照明( spotlight的过去式和过去分词 ); 使公众注意, 使突出醒目
 spottable	10	'spɔtәbl	a. (织物等)容易沾上污渍的
-spotted	5	'spɒtid	a. 有斑点的, 斑纹的, 弄污了的
+spotted	2	'spɒtid	a. 有斑点的, 斑纹的, 弄污了的
 spotter	7	'spɒtә	n. 私家侦探, 着弹点观察员	[法] 私家侦探, 秘密监视人
-spotters	10	ˈspɔtəz	n. 寻找某物或某人并作记录的人( spotter的复数形式 )
+spotters	7	ˈspɔtəz	n. 寻找某物或某人并作记录的人( spotter的复数形式 )
 spottier	10	ˈspɔti:ə	a. 多粉刺的（尤指脸上）( spotty的比较级 ); 带斑点的, 有污迹的
 spottiness	10	'spɒtinis	n. 有斑点, 有污渍	[电] 斑点
-spotting	10	'spɔtiŋ	n. 测定点位；合模
+spotting	2	'spɔtiŋ	n. 测定点位；合模
 spotty	7	'spɒti	a. 有斑点的, 有污点的, 质量不一的, 发疹的
 spotweld	10	,spɔtweld	点焊(缝, 接点)
 spousal	7	'spauzl	n. 结婚, 结亲, 婚礼	a. 结婚的
 spouse	3	spauz	n. 配偶
-spouses	10	spauziz	n. 配偶, 夫或妻( spouse的复数形式 )
+spouses	3	spauziz	n. 配偶, 夫或妻( spouse的复数形式 )
 spout	6	spaut	n. 喷口, 从喷口流出的水, 水落管, 水龙卷	vt. 喷出, 喷射, 滔滔不绝说出, 典押	vi. 喷射, 高谈阔论
-spouted	10	'spautid	装有嘴的
+spouted	6	'spautid	装有嘴的
 spoutless	10	'spajtlis	a. 无喷嘴的
-spouts	10	spaʊts	n. 管口( spout的名词复数 ); （喷出的）水柱; （容器的）嘴; 在困难中	v. （指液体）喷出( spout的第三人称单数 ); 滔滔不绝地讲; 喋喋不休地说; 喷水
+spouts	6	spaʊts	n. 管口( spout的名词复数 ); （喷出的）水柱; （容器的）嘴; 在困难中	v. （指液体）喷出( spout的第三人称单数 ); 滔滔不绝地讲; 喋喋不休地说; 喷水
 spp	8		abbr. 太阳光度测定器（Solar Photometry Probe）
 sppressed	10	sә'prest	抑制的, 忍住的, 删去的
 spr	5		abbr. 心灵研究学会（Society for Psychical Research）
@@ -14997,17 +14997,17 @@ spragged	10	spræg	n. 止轮垫（防止车子在斜坡往下滑）	vt. 用止�
 spragging	10	spræg	n. 止轮垫（防止车子在斜坡往下滑）	vt. 用止轮木使…停下
 sprain	7	sprein	vt. 挫伤, 扭筋, 错筋	n. 扭伤, 扭筋
 sprained	7	spreɪnd	v. 扭伤（关节）( sprain的过去式和过去分词 )
-spraining	10	spreɪnɪŋ	v. 扭伤（关节）( sprain的现在分词 )
-sprains	10	spreɪnz	n. 扭伤( sprain的名词复数 )	v. 扭伤（关节）( sprain的第三人称单数 )
+spraining	7	spreɪnɪŋ	v. 扭伤（关节）( sprain的现在分词 )	vt. 挫伤, 扭筋, 错筋	n. 扭伤, 扭筋
+sprains	7	spreɪnz	n. 扭伤( sprain的名词复数 )	v. 扭伤（关节）( sprain的第三人称单数 )
 spraints	10	spreints	[复]n.水獭粪
-sprang	10	spræŋ	spring的过去式
+sprang	1	spræŋ	spring的过去式	n. 春天, 弹簧, 跳跃, 弹性, 活力, 泉, 源泉	a. 春天的	vi. 跳, 弹跳, 涌出, 生长, 裂开, 高耸
 sprat	9	spræt	n. 西鲱, 瘦小个子
-sprats	10	spræts	n. 鲱鱼属的小鱼, 瘦小个子, 小人物( sprat的复数形式 )	v. 鲱鱼属的小鱼, 瘦小个子, 小人物( sprat的第三人称单数 )
+sprats	9	spræts	n. 鲱鱼属的小鱼, 瘦小个子, 小人物( sprat的复数形式 )	v. 鲱鱼属的小鱼, 瘦小个子, 小人物( sprat的第三人称单数 )
 spratt	9		n. (Spratt)人名；(英)斯普拉特
 sprawl	5	sprɒ:l	vi. 伸开手足躺, 爬行, 蔓生, 蔓延	vt. 懒散地伸开, 使蔓生, 使不规则地伸展	n. 伸开手足躺卧姿势
-sprawled	9	sprɔ:ld	v. 伸开四肢坐[躺]( sprawl的过去式和过去分词); 蔓延; 杂乱无序地拓展; 四肢伸展坐着（或躺着）
+sprawled	5	sprɔ:ld	v. 伸开四肢坐[躺]( sprawl的过去式和过去分词); 蔓延; 杂乱无序地拓展; 四肢伸展坐着（或躺着）
 sprawling	5		a. 蔓生的, 不规则地伸展的
-sprawls	10	sprɔ:lz	n. （城市）杂乱无序拓展的地区( sprawl的名词复数 ); 随意扩展; 蔓延物	v. 伸开四肢坐[躺]( sprawl的第三人称单数 ); 蔓延; 杂乱无序地拓展; 四肢伸展坐着（或躺着）
+sprawls	5	sprɔ:lz	n. （城市）杂乱无序拓展的地区( sprawl的名词复数 ); 随意扩展; 蔓延物	v. 伸开四肢坐[躺]( sprawl的第三人称单数 ); 蔓延; 杂乱无序地拓展; 四肢伸展坐着（或躺着）
 sprawly	10	'sprɔ:li	a. 喜欢伸开四肢的；四散的；蔓延的
 spray	4	sprei	n. 水沫, 浪花, 水花, 喷雾, 喷雾器, 小树枝	vt. 喷雾, 扫射, 喷射	vi. 喷, 溅开
 spray can	4	sprei kæn	n. 喷壶, 喷雾器
@@ -15023,14 +15023,14 @@ sprayable	10	sp'reɪeɪbl	可喷射的
 sprayarch	10	'spreiɑ:tʃ	弧形喷杆, 拱形喷杆
 spraybar	10	sp'reɪbɑ:	喷嘴架
 sprayboard	10	'spreibɔ:d	n. 防溅船舷
-sprayed	8		a. 喷雾的
+sprayed	4		a. 喷雾的
 sprayer	8	'spreiә	n. 喷水车, 喷枪, 喷雾器	[化] 喷水器; 喷头
-sprayers	10	sp'reɪəz	n. 喷出水沫者, 喷雾, 喷雾器( sprayer的复数形式 )
+sprayers	8	sp'reɪəz	n. 喷出水沫者, 喷雾, 喷雾器( sprayer的复数形式 )
 sprayey	10	'spreii	a. 似飞沫的, 溅起飞沫的, 带飞沫的, 有小枝的
 spraygun	10	sp'reɪɡən	喷枪
-spraying	7	'spreiiŋ	[化] 喷镀; 喷涂	[医] 喷雾, 喷水
+spraying	4	'spreiiŋ	[化] 喷镀; 喷涂	[医] 喷雾, 喷水
 sprayograph	10	'spreiɔ^rɑ:f	喷雾分散度测定仪, 喷雾质量测定仪
-sprays	10	spreiz	n. 喷雾( spray的名词复数 ); 浪花; 喷雾器; （用作装饰的）小树枝	v. 喷( spray的第三人称单数 ); 向…扫射（或抛洒）, 往…上撒; 尤指雄猫撒尿（以示领地占有）
+sprays	4	spreiz	n. 喷雾( spray的名词复数 ); 浪花; 喷雾器; （用作装饰的）小树枝	v. 喷( spray的第三人称单数 ); 向…扫射（或抛洒）, 往…上撒; 尤指雄猫撒尿（以示领地占有）
 spread	2	spred	n. 传播, 散布, 伸展	a. 双唇展开的, 伸展的	vt. 展开, 铺开, 传播, 推广, 伸出, 涂, 敷, 延伸	vi. 展开, 扩大, 传开, 延伸
 spread eagle	3		张开翅膀的鹰,美国沙文主义;吹牛,吹嘘
 spread into	2		传入
@@ -15045,11 +15045,11 @@ spreadable	9	'spredәbl	a. (黄油等) 容易被涂开的
 spreadeagled	10	ˌspredˈi:gld	a. 张开四肢躺着的
 spreader	8	'spredә	n. 散布者, 传播者, 涂黄油用的小刀, 撒布机, 分纱器, 分经筘	[化] 刮胶机; 分流梭; 分布器; 涂胶机; 涂布机; 涂铺器; 扩张器; 沥青喷洒车
 spreadhead	10	'spredhed	n. 大标题
-spreading	5	'sprediŋ	[医] 摊开, 涂布	[经] 套期图利
+spreading	2	'sprediŋ	[医] 摊开, 涂布	[经] 套期图利
 spreadometer	10	'spre'dɔmitә	平行板粘度计, (油墨)铺展仪, 涂胶机
 spreadover	10	'spredәuvә	n. 工作时间可依需要伸缩的制度
 spreadsheet	4	'spredʃi:t	n. 空白表格程序, 电子制表软件, 电子数据表	[计] 电子表格
-spreadsheets	10	'spredʃi:ts	n. 电子制表软件, 电子数据表( spreadsheet的复数形式 )
+spreadsheets	4	'spredʃi:ts	n. 电子制表软件, 电子数据表( spreadsheet的复数形式 )
 spreathed	10	spri:ðd	a. <英方>痛的, (皮肤)发红的
 sprechgesang	10	'ʃprek^әzɑ:ŋ	<德>n.[音]诵唱(介乎歌唱和说话之间的一种发声法)[字面意义：speaking-song]
 sprechstimme	10	'ʃpre,ʃtimmә	<德>n.[音]诵唱(声部)[字面意义：speaking voice]
@@ -15057,15 +15057,15 @@ spree	6	spri:	n. 戏耍, 喧闹, 宴会, 狂饮	vi. 狂欢, 狂饮
 sprent	10	sprent	a. <古>被喷洒的,被点缀的
 sprier	10	spraɪ	a. (尤指老年人)轻快的, 敏捷的；活泼的, 生气勃勃的
 sprig	5	sprig	n. 小树枝, 无头钉	vt. 用小树枝装饰, 用钉子钉上, 使蔓生
-sprigged	10	sprɪɡd	a. 有小枝图案的（薄棉布）	v. （烹饪或装饰用）带叶小枝( sprig的过去式和过去分词 )
+sprigged	5	sprɪɡd	a. 有小枝图案的（薄棉布）	v. （烹饪或装饰用）带叶小枝( sprig的过去式和过去分词 )
 sprigger	10	sp'rɪɡə	用无头钉钉鞋的机器
-sprigging	10	sp'rɪɡɪŋ	v. （烹饪或装饰用）带叶小枝( sprig的现在分词 )
+sprigging	5	sp'rɪɡɪŋ	v. （烹饪或装饰用）带叶小枝( sprig的现在分词 )
 spriggy	10	'sprigi	a. 小树枝多的, 嫩枝多的
 sprightful	10	'spraitful	a. 轻快的
-sprightlier	10	ˈspraɪtli:ə	a. 生气勃勃的, 活泼的( sprightly的比较级 )
+sprightlier	7	ˈspraɪtli:ə	a. 生气勃勃的, 活泼的( sprightly的比较级 )
 sprightliness	10	'spraitlinis	n. 愉快, 快活
 sprightly	7	'spraitli	a. 活泼的, 愉快的	adv. 活泼地, 愉快地
-sprigs	10	sprɪgz	n. （烹饪或装饰用）带叶小枝( sprig的复数形式 )	v. （烹饪或装饰用）带叶小枝( sprig的第三人称单数 )
+sprigs	5	sprɪgz	n. （烹饪或装饰用）带叶小枝( sprig的复数形式 )	v. （烹饪或装饰用）带叶小枝( sprig的第三人称单数 )
 spring	1	spriŋ	n. 春天, 弹簧, 跳跃, 弹性, 活力, 泉, 源泉	a. 春天的	vi. 跳, 弹跳, 涌出, 生长, 裂开, 高耸	vt. 使跳起, 使爆炸, 突然提出
 spring a leak	4		生漏缝
 spring at	1		向…跳去,扑向…
@@ -15098,9 +15098,9 @@ spring-loaded	10	ˈsprɪŋˈləʊdɪd	弹簧支承, 受弹簧力作用
 springal	10	'spriŋәl	n. 小伙子
 springall	8		[人名] [英格兰人姓氏] 斯普林格尔绰号, 来源于中世纪英语, 含义是“年轻人”(youth
 springboard	6	'spriŋbɒ:d	n. 跳板, 出发点
-springboards	10	ˈsprɪŋˌbɔ:dz	n. （有助于成功的）跳板( springboard的复数形式 ); （跳水、体操等体育运动中的）跳板, 踏板
+springboards	6	ˈsprɪŋˌbɔ:dz	n. （有助于成功的）跳板( springboard的复数形式 ); （跳水、体操等体育运动中的）跳板, 踏板
 springbok	7	'spriŋbɒk	n. 跳羚
-springboks	10	ˈspriŋbɔks	n. 跳羚（产于非洲南部, 受惊时能跳很高）( springbok的复数形式 )
+springboks	7	ˈspriŋbɔks	n. 跳羚（产于非洲南部, 受惊时能跳很高）( springbok的复数形式 )
 springe	10	sprindʒ	n. 圈套, 陷阱	vt. 使上圈套	vi. 设圈套
 springer	8	'spriŋә	n. 跳的人
 springfield	7	'spriŋfi:ld	n. 斯普林菲尔德（美伊利诺斯州首府）
@@ -15109,7 +15109,7 @@ springhalt	10	'spriŋhɒ:lt	n. 马后腿痉挛
 springhead	10	'spriŋhed	n. 根源, 泉源
 springhouse	9	'spriŋhajs	n. 冷藏所
 springiness	10	'spriŋinis	n. 富于弹性, 弹性, 轻快
-springing	9	'spriŋiŋ	n. 船体纵向二阶波振；弹簧现象；弹性装置
+springing	1	'spriŋiŋ	n. 船体纵向二阶波振；弹簧现象；弹性装置
 springlet	10	'spriŋlit	n. 小泉
 springsteen	8		斯普林斯汀（姓氏）
 springtail	10	'spriŋteil	n. 跳虫
@@ -15120,15 +15120,15 @@ springwood	10	'spriŋwud	n. 春材
 springwort	10	' spriŋ,wә:t	神草根
 springy	7	'spriŋi	a. 有弹力的, 轻快的, 多泉水的
 sprinkle	4	'spriŋkl	vt. 洒, 散置, 撒, 点缀	vi. 洒, 撒, 下小雨	n. 洒, 撒, 散置, 小雨, 少量
-sprinkled	10	ˈspriŋkld	vt. 撒（某物）于（某物之表面）, 洒, 喷撒
+sprinkled	4	ˈspriŋkld	vt. 撒（某物）于（某物之表面）, 洒, 喷撒
 sprinkler	6	'spriŋklә	n. 洒水车, 洒水器
-sprinklers	10	ˈsprɪŋkləz	n. 洒水器, 喷洒器( sprinkler的复数形式 ); （建筑物内的）自动喷水灭火装置
-sprinkles	10	ˈsprɪŋklz	n. 少量, 少数( sprinkle的名词复数 )
-sprinkling	7	'spriŋkliŋ	n. 洒, 撒, 少量, 点滴, 稀落
+sprinklers	6	ˈsprɪŋkləz	n. 洒水器, 喷洒器( sprinkler的复数形式 ); （建筑物内的）自动喷水灭火装置
+sprinkles	4	ˈsprɪŋklz	n. 少量, 少数( sprinkle的名词复数 )
+sprinkling	4	'spriŋkliŋ	n. 洒, 撒, 少量, 点滴, 稀落
 sprint	5	sprint	n. 短距离赛跑	vi. 全速跑, 冲刺	vt. 全速跑过
-sprinted	10	sprɪntid	v. 短距离疾跑( sprint的过去式和过去分词 )
+sprinted	5	sprɪntid	v. 短距离疾跑( sprint的过去式和过去分词 )
 sprinter	7	'sprintә	n. 短跑选手
-sprinters	10	sp'rɪntəz	n. 短距离全速奔跑者, 短跑运动员( sprinter的复数形式 )
+sprinters	7	sp'rɪntəz	n. 短距离全速奔跑者, 短跑运动员( sprinter的复数形式 )
 sprit	9	'sprit	n. 斜撑帆杆
 sprite	8	sprait	n. 小妖, 小鬼, 妖精	[计] 子图形; 子画面
 spritsail	10	'spritseil	n. 撑杆帆
@@ -15139,26 +15139,26 @@ spritzes	10	spritsiz	v. 喷( spritz的第三人称单数 )
 spritzing	10	spritsɪŋ	v. 喷( spritz的现在分词 )
 sproat	10	sprәut	弯度小的轻型鱼钩
 sprocket	8	'sprɒkit	n. 链轮齿	[机] 链轮
-sprockets	10	ˈsprɔkits	n. 链轮齿( sprocket的复数形式 )
+sprockets	8	ˈsprɔkits	n. 链轮齿( sprocket的复数形式 )	n. 链轮齿	[机] 链轮
 sprod	10	sprɔd	幼海鳟
 sprog	9	sprɔ^	[口]新飞行员, 新兵, 新手
 spron	10	sprɔn	卸载槽
 sprout	5	spraut	n. 芽, 萌芽	vt. 使发芽, 摘去芽	vi. 长芽, 抽条
-sprouted	9		a. 已发芽的；萌芽的；发了芽的
+sprouted	5		a. 已发芽的；萌芽的；发了芽的
 sprouter	10	sp'raʊtər	谷物发芽装置
-sprouting	8		n. 发芽；催芽；抹芽
-sprouts	10	spraʊts	n. 新芽, 嫩枝( sprout的名词复数 )	v. 发芽( sprout的第三人称单数 ); 抽芽; 出现; （使）涌现出
+sprouting	5		n. 发芽；催芽；抹芽
+sprouts	5	spraʊts	n. 新芽, 嫩枝( sprout的名词复数 )	v. 发芽( sprout的第三人称单数 ); 抽芽; 出现; （使）涌现出
 sprowsie	10	'sprajzi	n. <英俚>6便士,6便士硬币
 sprs	7		abbr. Society for Psychical Reseach 通灵研究学会
 spruce	6	spru:s	n. 云杉	a. 颇为干净的, 俏的, 整洁的	v. (使)显干净, 打扮整齐
-spruced	10	spru:st	v. （把…）打扮得整洁漂亮( spruce的过去式和过去分词 ); 打扮, 把…收拾整洁
-spruces	10	spru:siz	n. 针枞, 云杉( spruce的名词复数 )	v. （把…）打扮得整洁漂亮( spruce的第三人称单数 ); 打扮, 把…收拾整洁
-sprucing	10	spru:sɪŋ	v. （把…）打扮得整洁漂亮( spruce的现在分词 ); 打扮, 把…收拾整洁
+spruced	6	spru:st	v. （把…）打扮得整洁漂亮( spruce的过去式和过去分词 ); 打扮, 把…收拾整洁
+spruces	6	spru:siz	n. 针枞, 云杉( spruce的名词复数 )	v. （把…）打扮得整洁漂亮( spruce的第三人称单数 ); 打扮, 把…收拾整洁
+sprucing	6	spru:sɪŋ	v. （把…）打扮得整洁漂亮( spruce的现在分词 ); 打扮, 把…收拾整洁
 sprucy	10	'spru:si	n. 云杉	a. 整洁的
 sprue	10	spru:	n. 浇口, 熔渣, 口炎性腹泻	[化] 浇口; 铸口; 流道
 spruik	10	'spru:ik	vi.<澳俚>(尤指推销员或节目主持人)演说,当众滔滔不绝地讲话
 spruit	10	spreit, spru:t	n. (只在雨季有水的南非的)小河道
-sprung	9	sprʌŋ	spring的过去式和过去分词
+sprung	1	sprʌŋ	spring的过去式和过去分词	n. 春天, 弹簧, 跳跃, 弹性, 活力, 泉, 源泉	a. 春天的	vi. 跳, 弹跳, 涌出, 生长, 裂开, 高耸
 sprunstron	10	'sprʌnstrɔn	聚丙烯化纤
 sprunt	10	sprʌnt	痉挛性动作
 spry	8	sprai	a. 精神好的, 活泼的, 敏捷的
@@ -15166,34 +15166,34 @@ spryest	10	spraɪ	a. (尤指老年人)轻快的, 敏捷的；活泼的, 生气�
 spss	9		[电] 社会科学统计套装软件
 sptt	10	'esp'i:t'i:t'i:	abbr. single-pole triple-throw (switch) 单刀三掷（开关）
 spud	8	spʌd	n. 除草铲, 剥树皮用的铲刀, 马铃薯	vt. 用除草铲挖掘
-spudded	10	spʌdid	v. 用小锄锄( spud的过去式和过去分词 )
-spudding	10	s'pʊdɪŋ	v. 用小锄锄( spud的现在分词 )
+spudded	8	spʌdid	v. 用小锄锄( spud的过去式和过去分词 )	n. 除草铲, 剥树皮用的铲刀, 马铃薯	vt. 用除草铲挖掘
+spudding	8	s'pʊdɪŋ	v. 用小锄锄( spud的现在分词 )	n. 除草铲, 剥树皮用的铲刀, 马铃薯	vt. 用除草铲挖掘
 spuddle	10	'spʌdl	vi. 轻挖, 翻掘
 spuddy	10	'spʌdi	a. 矮胖的, 短而粗的
-spuds	10	spʌdz	n. 土豆; 小锄, 剥树皮的铲凿, 马铃薯( spud的名词复数 )	v. 用小锄锄( spud的第三人称单数 )
+spuds	8	spʌdz	n. 土豆; 小锄, 剥树皮的铲凿, 马铃薯( spud的名词复数 )	v. 用小锄锄( spud的第三人称单数 )
 spue	10	spju:	v. 吐出, 呕吐
 spued	10	spju:d	v. 吐出, 呕吐( spue的过去式和过去分词 )
 spug	10	spʌ^	n. <英方>[鸟]家麻雀
 spuggy	10	'spj^i	n. <英方>[鸟]家麻雀
-spuing	10	spju:ɪŋ	v. 吐出, 呕吐( spue的现在分词 )
+spuing	10	spju:ɪŋ	v. 吐出, 呕吐( spue的现在分词 )	v. 吐出, 呕吐
 spumante	10	sp'ju:mənti:	n. 意大利苏打白葡萄酒
 spume	8	spju:m	n. 泡沫	v. (使)起泡沫
-spumed	10	spju:md	v. （使）起泡沫( spume的过去式和过去分词 )
-spumes	10	spju:mz	v. （使）起泡沫( spume的第三人称单数 )
+spumed	8	spju:md	v. （使）起泡沫( spume的过去式和过去分词 )
+spumes	8	spju:mz	v. （使）起泡沫( spume的第三人称单数 )
 spumescence	10	spju:'mesns	n. 泡沫状
 spumescent	10	spju:'mesnt	a. 起泡沫的, 泡沫状的
-spuming	10	spju:mɪŋ	v. （使）起泡沫( spume的现在分词 )
+spuming	8	spju:mɪŋ	v. （使）起泡沫( spume的现在分词 )	n. 泡沫	v. (使)起泡沫
 spumone	10	sp'ju:mən	n. <意>千层冰淇淋（一种意大利式冰淇淋）
 spumoni	9	spә'mәuni	n. 意大利冰糕
 spumous	10	'spju:mәs	a. 起泡沫的, 泡沫状的	[化] 泡沫的; 多泡沫的
 spumulite	10	'spu:mә,lait	白榴透辉杆岩
 spumy	10	'spju:mi	a. 泡沫的, 泡沫状的
-spun	8	spʌn	a. 纺成的	spin的过去式和过去分词
+spun	3	spʌn	a. 纺成的	spin的过去式和过去分词
 spund	10	spʌnd	履带链板, 履带瓦
 spunge	10	spʌndʒ	n. ,v.<古>=sponge
 spunk	8	spʌŋk	n. 精神, 勇气, 怒意, 引火柴
 spunkie	10	'spʌŋki	n. 鬼火, 磷火; 威士忌, 烈性酒; 勇敢的人; 暴躁的人
-spunkier	10	ˈspʌŋkiə	a. 充满勇气的, 精神十足的, 灿烂的( spunky的比较级 )
+spunkier	7	ˈspʌŋkiə	a. 充满勇气的, 精神十足的, 灿烂的( spunky的比较级 )
 spunky	7	'spʌŋki	a. 有精神的, 生气蓬勃的, 容易发怒的
 spur	4	spә:	n. 马刺, 刺激物, 鼓舞	vt. 刺激, 激励, 用马刺策(马)前进	vi. 用马刺驱马, 疾驰
 spur on	4		鼓舞,鞭策,激励
@@ -15203,7 +15203,7 @@ spur-gear	10	s'pɜ:rɡ'ɪər	直齿轮
 spurgall	10	'sp\\\\:^ɔ:l	n. (马腹上的)靴刺伤斑
 spurge	8	spә:dʒ	n. 大戟	[医] 大戟属植物
 spurgeon	8		n. (Spurgeon)人名；(英)斯珀吉翁
-spurging	10	'spә:dʒiŋ	起泡
+spurging	8	'spә:dʒiŋ	起泡
 spuria	10	'spjjәriә	[复] n.伪造的作品
 spurion	10	'spjuәriɔn	虚假粒子(模方为零的粒子)
 spurious	6	'spjuriәs	a. 假造的, 伪造的, 欺骗的	[医] 假的, 伪的
@@ -15212,32 +15212,32 @@ spurium	10	'spә:rjәm	寄生射束
 spurius	10	'spjuәriәs	a. 假的	n. 伪足
 spurling	9		n. (Spurling)人名；(英)斯珀林
 spurn	6	spә:n	n. 踢开, 拒斥	vt. 踢开, 冷落, 践踏, 唾弃	vi. 藐视, 摒弃
-spurned	8	spɜ:nd	v. 一脚踢开, 拒绝接受( spurn的过去式和过去分词 )
-spurning	10	spɜ:nɪŋ	v. 一脚踢开, 拒绝接受( spurn的现在分词 )
-spurns	10	spɜ:nz	v. 一脚踢开, 拒绝接受( spurn的第三人称单数 )
-spurred	10	sp\\\\:d	a. 靴上装有踢马刺的
+spurned	6	spɜ:nd	v. 一脚踢开, 拒绝接受( spurn的过去式和过去分词 )
+spurning	6	spɜ:nɪŋ	v. 一脚踢开, 拒绝接受( spurn的现在分词 )
+spurns	6	spɜ:nz	v. 一脚踢开, 拒绝接受( spurn的第三人称单数 )
+spurred	4	sp\\\\:d	a. 靴上装有踢马刺的
 spurrer	10	s'pɜ:rər	激励者
 spurrier	10	'spә:riә	n. 马刺制造者
-spurring	10	spə:ɪŋ	v. 策（马）前进( spur的现在分词 ); （尤指用马刺）策（马）加速; 鞭策; 策马飞奔
-spurs	10	spə:z	n. 马刺( spur的名词复数 ); 支柱; （公路或铁路的）支线; 激励因素	v. 策（马）前进( spur的第三人称单数 ); （尤指用马刺）策（马）加速; 鞭策; 策马飞奔
+spurring	4	spə:ɪŋ	v. 策（马）前进( spur的现在分词 ); （尤指用马刺）策（马）加速; 鞭策; 策马飞奔
+spurs	4	spə:z	n. 马刺( spur的名词复数 ); 支柱; （公路或铁路的）支线; 激励因素	v. 策（马）前进( spur的第三人称单数 ); （尤指用马刺）策（马）加速; 鞭策; 策马飞奔
 spurt	6	spә:t	n. 喷射, 冲刺	vt. 喷射	vi. 喷出, 迸发, 冲刺
-spurted	10	spɜ:tid	v. （液体, 火焰等）喷出, （使）涌出( spurt的过去式和过去分词 ); （短暂地）加速前进, 冲刺
+spurted	6	spɜ:tid	v. （液体, 火焰等）喷出, （使）涌出( spurt的过去式和过去分词 ); （短暂地）加速前进, 冲刺
 spurtle	10	'spә:tl	n. <苏格兰>拌粥木棒
-spurts	10	spɜ:ts	n. 短暂而突然的活动或努力( spurt的名词复数 ); 突然奋起	v. （液体, 火焰等）喷出, （使）涌出( spurt的第三人称单数 ); （短暂地）加速前进, 冲刺
+spurts	6	spɜ:ts	n. 短暂而突然的活动或努力( spurt的名词复数 ); 突然奋起	v. （液体, 火焰等）喷出, （使）涌出( spurt的第三人称单数 ); （短暂地）加速前进, 冲刺
 sputa	10	'spju:tә	痰, 唾液
 sputnik	8	'sputnik	n. 人造卫星
 sputter	6	'spʌtә	n. 喷溅声, 劈啪声, 语无伦次	vi. 唾沫飞溅, 结结巴巴地讲, 发劈啪声	vt. 喷出, 飞溅出, 气急败坏地说
-sputtered	9	ˈspʌtəd	v. 唾沫飞溅( sputter的过去式和过去分词 ); 发劈啪声; 喷出; 飞溅出
-sputtering	8	'spʌtәriŋ	[计] 溅射	[化] 溅射
+sputtered	6	ˈspʌtəd	v. 唾沫飞溅( sputter的过去式和过去分词 ); 发劈啪声; 喷出; 飞溅出
+sputtering	6	'spʌtәriŋ	[计] 溅射	[化] 溅射
 sputteringly	10	'spʌtәriŋli	adv. 唾沫飞溅地, 气急败坏地, 语无伦次地, 劈啪作响地, 毕剥作响地
-sputters	10	ˈspʌtəz	n. 喷溅声( sputter的名词复数 ); 劈啪声; 急语; 咕哝	v. 唾沫飞溅( sputter的第三人称单数 ); 发劈啪声; 喷出; 飞溅出
+sputters	6	ˈspʌtəz	n. 喷溅声( sputter的名词复数 ); 劈啪声; 急语; 咕哝	v. 唾沫飞溅( sputter的第三人称单数 ); 发劈啪声; 喷出; 飞溅出
 sputum	8	'spju:tәm	n. 唾液, 痰
 spy	4	spai	n. 间谍, 侦探, 侦察	vt. 侦察, 找出, 发现	vi. 做密探, 侦查
 spy into	4		侦查
 spy on	4		侦查, 暗中监视
 spyglass	8	'spaiglæs	n. 小望远镜
 spyhole	9	'spaihәul	n. 窥视孔
-spying	7		[法] 间谍活动, 侦探
+spying	4		[法] 间谍活动, 侦探
 spymaster	9	'spai,mɑ:stә(r); -,mæs-	n. 间谍组织的首脑
 spymasters	10	ˈspaimɑ:stəz	n. 间谍组织的首脑( spymaster的名词复数 )
 spytomycin	10	spaitә'maisin	(=puromycin)嘌呤霉素
@@ -15250,9 +15250,9 @@ sqn	8		abbr. squadron
 squab	9	skwɒb	a. 尚未生毛的, 矮胖的, 刚孵出的	n. 雏鸟, 矮胖子	adv. 沉重地
 squabbish	10	'skwɔbiʃ	a. 有点胖的
 squabble	7	'skwɒbl	vi. 争吵, 口角	n. 争吵, 口角
-squabbled	10	ˈskwɔbəld	v. （为小事而）争论, 吵嘴( squabble的过去式和过去分词 )
-squabbles	10	ˈskwɔbəlz	n. （为小事而）争论, 吵嘴( squabble的名词复数 )	v. （为小事而）争论, 吵嘴( squabble的第三人称单数 )
-squabbling	8	ˈskwɔbəlɪŋ	v. （为小事而）争论, 吵嘴( squabble的现在分词 )
+squabbled	7	ˈskwɔbəld	v. （为小事而）争论, 吵嘴( squabble的过去式和过去分词 )
+squabbles	7	ˈskwɔbəlz	n. （为小事而）争论, 吵嘴( squabble的名词复数 )	v. （为小事而）争论, 吵嘴( squabble的第三人称单数 )
+squabbling	7	ˈskwɔbəlɪŋ	v. （为小事而）争论, 吵嘴( squabble的现在分词 )
 squabby	10	'skwɒbi	a. 矮胖的
 squad	3	skwɒd	n. 班, 小队, 小集团	vt. 编成班
 squad car	3		巡逻警车
@@ -15261,8 +15261,8 @@ squaddie	9	ˈskwɒdi	n. （英国）新兵, 二等兵
 squadron	4	'skwɒdrәn	n. 骑兵营, 分遣队, 小舰队
 squadron leader	4	ˈskwɔdrən ˈli:də	n. （英国）皇家空军中队长, 空军少校
 squadroned	10	'skwɒdrən	n. 空军中队；一群；骑兵中队；分遣队；小舰队	vt. 把…编成中队	n. (Squadron)人名；(英)斯夸德伦
-squadrons	10	ˈskwɔdrənz	n. 中队( squadron的复数形式 )
-squads	10	skwɔdz	n. （军队中的）班( squad的复数形式 ); （暗杀）小组; 体育运动的运动（代表）队; （对付某类犯罪活动的）警察队伍
+squadrons	4	ˈskwɔdrənz	n. 中队( squadron的复数形式 )	n. 骑兵营, 分遣队, 小舰队
+squads	3	skwɔdz	n. （军队中的）班( squad的复数形式 ); （暗杀）小组; 体育运动的运动（代表）队; （对付某类犯罪活动的）警察队伍
 squadsman	10	'skwɔdzmәn	n. 班(或小队)的一员
 squagging	10	'skwɔ^iŋ	自锁, 自动联锁队
 squail	10	skweil	掷木碟游戏
@@ -15271,9 +15271,9 @@ squalid	6	'skwɒlid	a. 污秽的, 肮脏的, 悲惨的, 可怜的, 卑劣的
 squalidity	10	skwɒ'liditi	n. 脏污, 污秽, 肮脏
 squalidness	10	skwɒ'lɪdnəs	穷困
 squall	7	skwɒ:l	n. 飑, 喊叫	vi. 起飑, 嚎啕, 叫嚷	vt. 尖叫
-squalled	10	skwɔ:ld	v. 号啕, 尖叫( squall的过去式和过去分词 )
+squalled	7	skwɔ:ld	v. 号啕, 尖叫( squall的过去式和过去分词 )
 squalling	9	skwɔ:lɪŋ	v. 号啕, 尖叫( squall的现在分词 )
-squalls	10	skwɔ:lz	n. 飑( squall的名词复数 ); 号啕, 高声喊叫	v. 号啕, 尖叫( squall的第三人称单数 )
+squalls	7	skwɔ:lz	n. 飑( squall的名词复数 ); 号啕, 高声喊叫	v. 号啕, 尖叫( squall的第三人称单数 )
 squally	9	'skwɒ:li	a. 多飑的, 多风波的
 squaloid	10	'skweilɔid	a. 似鲨鱼的
 squalor	6	'skwɒlә	n. 肮脏, 贫穷, 不干净
@@ -15289,18 +15289,18 @@ squamous	7	'skweimәs	a. 有鳞的, 多鳞的, 鳞状的	[医] 鳞状的, 鳞屑
 squamous-cell	10	ˈskweiməs sel	[生物学]鳞状细胞，扁平细胞
 squamula	10	skwəm'jʊlə	翅瓣, 翅基片
 squander	6	'skwɒndә	vt. 浪费, 使分散	vi. 浪费, 漂泊, 四散
-squandered	9	ˈskwɔndəd	v. （指钱, 财产等）浪费, 乱花( squander的过去式和过去分词 )
+squandered	6	ˈskwɔndəd	v. （指钱, 财产等）浪费, 乱花( squander的过去式和过去分词 )
 squanderer	10	'swɒndәrә	n. 浪费者, 放荡者	[法] 挥霍浪费者
-squandering	9	ˈskwɔndərɪŋ	v. （指钱, 财产等）浪费, 乱花( squander的现在分词 )
+squandering	6	ˈskwɔndərɪŋ	v. （指钱, 财产等）浪费, 乱花( squander的现在分词 )
 squandermania	10	.skwɒndә'meiniә	n. 浪费狂, 乱花狂
-squanders	10	ˈskwɔndəz	v. （指钱, 财产等）浪费, 乱花( squander的第三人称单数 )
+squanders	6	ˈskwɔndəz	v. （指钱, 财产等）浪费, 乱花( squander的第三人称单数 )
 squantum	10	'skwɔntәm	n. <美方>(海滨)烤蛤野餐会
 square	2	skwєә	n. 正方形, 街区, 广场, 平方, 直角尺	a. 正方形的, 正直的, 公正的, 平方的, 方正的, 结清的	adv. 成直角地, 对准地	vi. 一致, 符合, 结清
 square away	2		迎风扬帆, 摆好姿势, 把一切弄整齐
 square cash	2		充足的现款
 square dance	2	skwɛə dɑ:ns	n. 方块舞; 方形舞; 方形舞会; 广场舞
 square dancer	3		方块舞（四对男女跳的方形舞） (square dance的变形)
-square dancing	4		广场舞；方块舞（四对男女跳的方形舞） (square dance的变形)
+square dancing	2		广场舞；方块舞（四对男女跳的方形舞） (square dance的变形)
 square foot	2	skwɛə fut	平方英尺
 square inch	3	skwɛə intʃ	平方英寸
 square knot	4	skwɛə nɔt	n. 平结
@@ -15328,7 +15328,7 @@ square-rigger	10	'skweә'ri^ә(r)	n. 横帆船
 square-toed	10	'skweә'tәjd	a. 方头鞋的, 古板的
 square-toes	10	'skweәtәjz	n. 古板的人, 拘谨的人, 老派的人
 squarebash	10	'skweә,bæʃ	vi.<英军俚>(在兵营操场上)操练步伐
-squared	7		a. 方格的；成正方形的
+squared	2		a. 方格的；成正方形的
 squareface	10	'skweәfeis	n. 廉价烈酒
 squarehead	10	'skwєәhed	n. 北欧佬
 squarely	5	'skwєәli	adv. 干脆地, 正好, 直角地
@@ -15338,7 +15338,7 @@ squarer	10	'skweәrә	n. 把木材锯方的工人, 凿石方工人, 方形剥刀
 squaresville	10	'skweәzvil	<俚>Ⅰ n.守旧的社会,老派社会
 squarial	10	sk'weərɪəl	n. 矩形天线（用以接收卫星电视广播）
 squariance	10	'skweәriәns	(离差)平方和
-squaring	10	'skweәriŋ	n. 四扭编组；扯平测长法
+squaring	2	'skweәriŋ	n. 四扭编组；扯平测长法
 squarish	8	'skwєәriʃ	a. 有点方的
 squark	10	sk'wɔ:k	n. 超对称性夸克
 squarrose	10	'skwærәus, 'skwɔr-	a. 粗糙的, 多皮屑的	[医] 有头皮屑的
@@ -15348,52 +15348,52 @@ squash bug	4	skwɔʃ bʌɡ	n. <美>南瓜虫
 squash court	4	skwɔʃ kɔ:t	壁球场
 squash in	4		挤进
 squash tennis	4		【球类】墙网球
-squashed	7	skwɔʃd	a. 压碎的, 压扁的	v. 挤进( squash的过去式和过去分词 ); 将（某人[某物]）压扁; 将（某人[某物]）向某方挤; 平定（叛乱等）
-squashes	10	skwɔʃiz	n. 拥挤的人群( squash的名词复数 ); 果汁汽水; 南瓜小果（主要种类为笋瓜 winter squash 和西葫芦 s	v. 挤进( squash的第三人称单数 ); 将（某人[某物]）压扁; 将（某人[某物]）向某方挤; 平定（叛乱等）
+squashed	4	skwɔʃd	a. 压碎的, 压扁的	v. 挤进( squash的过去式和过去分词 ); 将（某人[某物]）压扁; 将（某人[某物]）向某方挤; 平定（叛乱等）
+squashes	4	skwɔʃiz	n. 拥挤的人群( squash的名词复数 ); 果汁汽水; 南瓜小果（主要种类为笋瓜 winter squash 和西葫芦 s	v. 挤进( squash的第三人称单数 ); 将（某人[某物]）压扁; 将（某人[某物]）向某方挤; 平定（叛乱等）
 squashy	9	'skwɒʃi	a. 又湿又软的, 柔软的, 熟透的
 squassation	10	skwɔ'seiʃәn	n. 吊刑( 一种将犯人手臂反绑脚悬重物后吊起和坠下的刑罚)
 squat	5	skwɒt	n. 蹲, 窝	a. 蹲着的, 矮胖的	vi. 蹲下, 蹲坐, 蹲伏	vt. 使蹲下, 擅自占有
 squat down	5		坐下
 squat hot	5		坐电椅
 squat thrust	5	skwɔt θrʌst	下蹲后促腿动作
-squats	10	skwɔts	n. 蹲坐, 蹲姿( squat的名词复数 ); 被擅自占用的建筑物	v. 像动物一样蹲下( squat的第三人称单数 ); 非法擅自占用（土地或房屋）; 为获得其所有权; 而占用某片公共用地。
+squats	5	skwɔts	n. 蹲坐, 蹲姿( squat的名词复数 ); 被擅自占用的建筑物	v. 像动物一样蹲下( squat的第三人称单数 ); 非法擅自占用（土地或房屋）; 为获得其所有权; 而占用某片公共用地。
 squattage	10	'skwɔtidʒ	n. <澳>牧羊场主占有的财产
-squatted	10	skwɔtid	v. 像动物一样蹲下( squat的过去式和过去分词 ); 非法擅自占用（土地或房屋）; 为获得其所有权; 而占用某片公共用地。
+squatted	5	skwɔtid	v. 像动物一样蹲下( squat的过去式和过去分词 ); 非法擅自占用（土地或房屋）; 为获得其所有权; 而占用某片公共用地。
 squatter	6	'skwɒtә	n. 蹲着的人, 擅自占用土地或房屋者	vi. 涉水而过
-squatters	10	ˈskwɔtəz	n. 蹲着的人( squatter的复数形式 ); 擅自占用房屋或土地的人
-squatting	9	'skwɔtiŋ	n. 航行尾倾
+squatters	6	ˈskwɔtəz	n. 蹲着的人( squatter的复数形式 ); 擅自占用房屋或土地的人
+squatting	5	'skwɔtiŋ	n. 航行尾倾
 squattocracy	10	skwɔ'tɔkrәsi	n. <澳>[总称]有财有势的牧场主
 squatty	10	'skwɒti	a. 矮胖的
 squaw	8	'skwɒ:	n. 女人, 妻子
 squawfish	9	'skwɔ:fiʃ	n. 大型食用淡水鱼
 squawk	7	skwɒ:k	n. 响而粗的叫声, 夜鹭	vi. 发出响而粗的叫声, 发牢骚, 诉苦
 squawkbox	10	'skwɔ:kbɔks	n. <美俚>(供内部联系用的)扬声器,通话盒
-squawked	10	skwɔ:kt	v. 发出粗厉的叫声, 咯咯地叫( squawk的过去式和过去分词 )
+squawked	7	skwɔ:kt	v. 发出粗厉的叫声, 咯咯地叫( squawk的过去式和过去分词 )
 squawkies	10	'skwɔki:z	[pl. ][美谑]有声电影
-squawking	8	skwɔ:kɪŋ	v. 发出粗厉的叫声, 咯咯地叫( squawk的现在分词 )
-squawks	10	skwɔ:ks	n. （尤指鸟受惊时）粗厉的叫声( squawk的名词复数 )	v. 发出粗厉的叫声, 咯咯地叫( squawk的第三人称单数 )
+squawking	7	skwɔ:kɪŋ	v. 发出粗厉的叫声, 咯咯地叫( squawk的现在分词 )
+squawks	7	skwɔ:ks	n. （尤指鸟受惊时）粗厉的叫声( squawk的名词复数 )	v. 发出粗厉的叫声, 咯咯地叫( squawk的第三人称单数 )
 squawky	10	sk'wɔ:kaɪ	沙哑的, 刺耳的, 喧哗的
 squawroot	10	skwɔ:'ru:t	美洲黄鳞草
-squaws	10	skwɔ:z	n. 北美印第安女子或妻子( squaw的复数形式 )
+squaws	8	skwɔ:z	n. 北美印第安女子或妻子( squaw的复数形式 )
 squdgy	10	skwd'ʒɪ	adj. 易压碎的
 squeak	6	skwi:k	n. 吱吱声, 侥幸	vi. 吱吱叫, 告密, 侥幸成功	vt. 以短促尖声发出
-squeaked	10	skwi:kt	v. 短促地尖叫( squeak的过去式和过去分词 ); 吱吱叫; 告密; 充当告密者
+squeaked	6	skwi:kt	v. 短促地尖叫( squeak的过去式和过去分词 ); 吱吱叫; 告密; 充当告密者
 squeaker	8	'skwi:kә	n. 吱吱叫的东西, 小猪, 雏鸽
-squeaking	8		n. 滑音测试；锐音
-squeaks	10	skwi:ks	n. 短促的尖叫声, 吱吱声( squeak的名词复数 )	v. 短促地尖叫( squeak的第三人称单数 ); 吱吱叫; 告密; 充当告密者
+squeaking	6		n. 滑音测试；锐音
+squeaks	6	skwi:ks	n. 短促的尖叫声, 吱吱声( squeak的名词复数 )	v. 短促地尖叫( squeak的第三人称单数 ); 吱吱叫; 告密; 充当告密者
 squeaky	7	'skwi:ki	a. 吱吱响的, 发轧声的
 squeaky-clean	10	sk'wi:ki:kl'i:n	<口>非常干净的; ; 道德高尚的, 无可指责的
 squeal	6	skwi:l	n. 尖叫, 抱怨	vi. 发出尖叫声, 高声埋怨	vt. 用尖声说
-squealed	10	skwi:ld	v. 长声尖叫, 用长而尖锐的声音说( squeal的过去式和过去分词 )
+squealed	6	skwi:ld	v. 长声尖叫, 用长而尖锐的声音说( squeal的过去式和过去分词 )
 squealer	9		n. 告密者, 尖叫的动物, 雏鸟	[法] 发出尖叫声音者, 告密人, 大声诉苦人
-squealing	8	'skwi:liŋ	n. 振鸣声, 啸声；号叫
-squeals	10	skwi:lz	n. 长而尖锐的叫声( squeal的名词复数 )	v. 长声尖叫, 用长而尖锐的声音说( squeal的第三人称单数 )
+squealing	6	'skwi:liŋ	n. 振鸣声, 啸声；号叫
+squeals	6	skwi:lz	n. 长而尖锐的叫声( squeal的名词复数 )	v. 长声尖叫, 用长而尖锐的声音说( squeal的第三人称单数 )
 squeamish	7	'skwi:miʃ	a. 过于拘谨的, 神经质的, 易呕吐的
 squeamishness	8		n. squeamish的变形
 squeegee	8	'skwi:dʒi:	n. 涂刷器, 橡胶滚轴	vt. 用涂刷器涂刷, 用橡胶滚轴压
 squeegeed	10	ˈskwi:dʒi:d	v. 使用橡胶扫帚, 用橡胶滚轴压( squeegee的过去式和过去分词 )
 squeegeeing	10	ˈskwi:dʒi:ɪŋ	v. 使用橡胶扫帚, 用橡胶滚轴压( squeegee的现在分词 )
-squeegees	10	ˈskwi:dʒi:z	n. 橡胶扫帚, 橡胶滚轴( squeegee的名词复数 )
+squeegees	8	ˈskwi:dʒi:z	n. 橡胶扫帚, 橡胶滚轴( squeegee的名词复数 )
 squeezability	10	,skwi:zә'bilәti	威吓, 压迫
 squeezable	10	'skwi:zәbl	a. 可压榨的, 可榨取的, 可敲诈的
 squeeze	3	skwi:z	n. 紧握, 挤, 榨, 榨取, 佣金	vt. 紧握, 挤, 榨取	vi. 压榨, 榨
@@ -15406,15 +15406,15 @@ squeeze off	3		扣扳机射击
 squeeze play	3		抢分战术, 施加压力
 squeeze through	3		挤过, 勉强通过
 squeezebox	9	'skwi:zbɔks	n. <口>(六角形)手风琴
-squeezed	8	skwi:zd	squeeze（挤压）的过去式与过去分词
+squeezed	3	skwi:zd	squeeze（挤压）的过去式与过去分词	n. 紧握, 挤, 榨, 榨取, 佣金	vt. 紧握, 挤, 榨取	vi. 压榨, 榨
 squeezer	9	'skwi:zә	n. 压榨者, 剥夺者, 敲诈者, 压榨机, 轧水机, (美)(非正式)小气鬼, 吝啬者	[化] 挤水机; 压榨机
-squeezes	10	skwi:ziz	n. 拥挤( squeeze的名词复数 ); 男朋友; 亲切的拥抱或握手
-squeezing	8		[机] 推挤
+squeezes	3	skwi:ziz	n. 拥挤( squeeze的名词复数 ); 男朋友; 亲切的拥抱或握手
+squeezing	3		[机] 推挤
 squelch	7	'skweltʃ	n. 嘎吱声, 压碎的一堆, 使对手哑口无言的话	vt. 压碎, 镇压, 使咯吱咯吱响	vi. 咯吱咯吱响, 涉水而过	[计] 撤消权限
-squelched	10	skweltʃt	v. 发吧唧声, 发扑哧声( squelch的过去式和过去分词 ); <美>制止; 压制; 遏制
+squelched	7	skweltʃt	v. 发吧唧声, 发扑哧声( squelch的过去式和过去分词 ); <美>制止; 压制; 遏制
 squelcher	10	'skweltʃә	n. 使对手哑口无言的话
-squelches	10	skweltʃiz	v. 发吧唧声, 发扑哧声( squelch的第三人称单数 ); <美>制止; 压制; 遏制
-squelching	9	skweltʃɪŋ	v. 发吧唧声, 发扑哧声( squelch的现在分词 ); <美>制止; 压制; 遏制
+squelches	7	skweltʃiz	v. 发吧唧声, 发扑哧声( squelch的第三人称单数 ); <美>制止; 压制; 遏制
+squelching	7	skweltʃɪŋ	v. 发吧唧声, 发扑哧声( squelch的现在分词 ); <美>制止; 压制; 遏制
 squelchy	9	'skweltʃi	a. 嘎吱声的
 squelette	10	skwe'let	翼形中线(弧线), 剖面中线
 squeteague	10	skwi:'ti:^	[单复同] n.[鱼]犬牙石首鱼
@@ -15422,15 +15422,15 @@ squetee	10	skwi'ti:	[单复同] n.= squeteague
 squib	8	skwib	n. 爆竹, 嘲讽, 讽刺文章	v. 放爆竹, 砰然爆开, 嘲弄
 squibbed	10	sk'wɪbbed	v. 爆竹( squib的过去式和过去分词 )
 squibbing	10	sk'wɪbɪŋ	v. 爆竹( squib的现在分词 ); 掏壶
-squibs	10	skwibz	v. 爆竹( squib的第三人称单数 )
+squibs	8	skwibz	v. 爆竹( squib的第三人称单数 )	n. 爆竹, 嘲讽, 讽刺文章	v. 放爆竹, 砰然爆开, 嘲弄
 squid	6	skwid	n. 枪乌贼, 鱿鱼, 反潜水雷发射装置	[电] 超导量子干涉元件
 squidgy	8		a. 软而湿的
-squids	10	skwɪdz	n. 乌贼, 墨鱼( squid的复数形式 ); 鱿鱼
+squids	6	skwɪdz	n. 乌贼, 墨鱼( squid的复数形式 ); 鱿鱼
 squiffed	10	'skwift	a. 喝醉的
 squiffer	10	'skwifә	n. <英俚>六角形手风琴
 squiffy	10	'skwifi	a. 微醉的, 稍带醉意的
 squiggle	8	'skwigl	n. 波形曲线, 花体
-squiggles	10	ˈskwɪgəlz	n. 歪扭或波形短线, 难认的笔迹( squiggle的复数形式 )	v. 作蜿曲线, 蠕动( squiggle的第三人称单数 )
+squiggles	8	ˈskwɪgəlz	n. 歪扭或波形短线, 难认的笔迹( squiggle的复数形式 )	v. 作蜿曲线, 蠕动( squiggle的第三人称单数 )
 squiggly	8	'skwɪɡlɪ	a. 弯弯曲曲的
 squilgee	10	'skwil'dʒi:	n. & vt.= squeegee[受 squelch 影响的变体]
 squilla	10	'skwilә	n. 虾蛄
@@ -15443,42 +15443,42 @@ squint	4	skwint	n. 斜视眼, 斜着	a. 斜视的	vt. 使变斜视眼	vi. 斜视
 squint at	4		倾向于, 斜眼看
 squint towards	4		倾向于
 squint-eyed	10	'skwintaid	a. 斜视的
-squinted	10	skwɪntid	v. <医>斜视( squint的过去式和过去分词 ); 眯着眼睛; 瞟; 从小孔或缝隙里看
-squints	10	skwɪnts	n. 斜视症( squint的名词复数 ); 瞥	v. <医>斜视( squint的第三人称单数 ); 眯着眼睛; 瞟; 从小孔或缝隙里看
+squinted	4	skwɪntid	v. <医>斜视( squint的过去式和过去分词 ); 眯着眼睛; 瞟; 从小孔或缝隙里看
+squints	4	skwɪnts	n. 斜视症( squint的名词复数 ); 瞥	v. <医>斜视( squint的第三人称单数 ); 眯着眼睛; 瞟; 从小孔或缝隙里看
 squinty	9	'skwinti	a. 斜视眼的, 斗鸡眼的
 squirarch	10	'skwaiәrɑ:k	n. 地主,乡绅
 squirarchy	10	'skwaiә,rɑ:ki	n. 地主政治, 地主阶级
 squire	5	skwaiә	n. 乡绅, 大地主, 治安官	vt. 随侍, 护卫	vi. 当乡绅
 squirearch	10	'skwaiәrɑ:k	n. 地主
 squirearchy	9	'skwaiә.rɑ:ki	n. 地主政治, 地主阶级	[法] 地主势力, 地主政治, 地主阶级
-squired	10	skwaɪə	n. 乡绅；侍从；大地主；地方法官	vt. 随侍；护卫	n. (Squire)人名；(英)斯夸尔
+squired	5	skwaɪə	n. 乡绅；侍从；大地主；地方法官	vt. 随侍；护卫	n. (Squire)人名；(英)斯夸尔
 squireen	10	.skwaiә'ri:n	n. 小地主
 squirehood	10	sk'waɪərhʊd	乡绅的势力[地位]
 squirelet	10	'skwaiәlit	n. 小地主
 squirely	10	'skwaiәli	a. 乡绅(似)的,适合乡绅身份的
-squires	10	skwaɪəz	n. <英>地主, 乡绅( squire的名词复数 )
+squires	5	skwaɪəz	n. <英>地主, 乡绅( squire的名词复数 )
 squiress	10	'skwaiәris	n. 乡绅之妻,(特定地区内)最大的地主之妻
-squiring	10	skwaɪə	n. 乡绅；侍从；大地主；地方法官	vt. 随侍；护卫	n. (Squire)人名；(英)斯夸尔
+squiring	5	skwaɪə	n. 乡绅；侍从；大地主；地方法官	vt. 随侍；护卫	n. (Squire)人名；(英)斯夸尔
 squirish	10	'skwaiәriʃ	a. 乡绅(似)的,适合乡绅身份的,样子像乡绅的
 squirm	5	skә:m	vi. 蠕动, 辗转不安	n. 蠕动
-squirmed	10	skwɜ:md	v. 蠕动( squirm的过去式和过去分词 ); 扭曲身体; 难为情; 不舒服
-squirming	8	skwɜ:rmɪŋ	v. 蠕动（ squirm的现在分词 ）; 扭曲身体; 难为情; 不舒服	a. 扭动的; 动来动去的
-squirms	10	skwɜ:mz	v. 蠕动( squirm的第三人称单数 ); 扭曲身体; 难为情; 不舒服
+squirmed	5	skwɜ:md	v. 蠕动( squirm的过去式和过去分词 ); 扭曲身体; 难为情; 不舒服
+squirming	5	skwɜ:rmɪŋ	v. 蠕动（ squirm的现在分词 ）; 扭曲身体; 难为情; 不舒服	a. 扭动的; 动来动去的
+squirms	5	skwɜ:mz	v. 蠕动( squirm的第三人称单数 ); 扭曲身体; 难为情; 不舒服
 squirmy	9	'skә:mi	a. 蠕动的
 squirrel	4	'skwә:rәl	n. 松鼠, 松鼠毛皮	vt. 贮藏
 squirrel away	4		贮存
 squirrel cage	4		无休止的乏味工作
 squirrelly	9	'skwirәli; 'skw\\\\:-, 'skwʌ-	a. 古怪的, 毫无意义的, 发疯的
-squirrels	10	ˈskwirəlz	n. 松鼠( squirrel的复数形式 )
+squirrels	4	ˈskwirəlz	n. 松鼠( squirrel的复数形式 )	n. 松鼠, 松鼠毛皮	vt. 贮藏
 squirrely	10	'skwirәli;'skw\\\\:-,'skwʌ-	a. 古怪的, 毫无意义的, 发疯的
 squirt	6	skwә:t	v. 喷出, 溅迸, 注射	n. 水枪, 注射器, 喷出
-squirted	10	skwɜ:tid	v. （指液体或粉末） 喷出, 喷射( squirt的过去式和过去分词 )
+squirted	6	skwɜ:tid	v. （指液体或粉末） 喷出, 喷射( squirt的过去式和过去分词 )
 squirter	10	skwɜ:tə	喷射者
-squirts	10	skwɜ:ts	n. 喷射出的一股液体 ( squirt的名词复数 ); 妄自尊大的年轻人, 不知天高地厚的人	v. （指液体或粉末） 喷出, 喷射( squirt的第三人称单数 )
+squirts	6	skwɜ:ts	n. 喷射出的一股液体 ( squirt的名词复数 ); 妄自尊大的年轻人, 不知天高地厚的人	v. （指液体或粉末） 喷出, 喷射( squirt的第三人称单数 )
 squish	7	skwiʃ	n. 咯吱声, 挤扁	vt. 把...挤扁, 压扁	vi. 咯吱咯吱地走
-squished	10	skwiʃt	v. 压扁, 压烂, 咯吱吱地走( squish的过去式 )
-squishes	10	skwiʃiz	v. 压扁, 压烂, 咯吱吱地走( squish的第三人称单数 )
-squishing	10	skwiʃɪŋ	v. 压扁, 压烂, 咯吱吱地走( squish的现在分词 )
+squished	7	skwiʃt	v. 压扁, 压烂, 咯吱吱地走( squish的过去式 )
+squishes	7	skwiʃiz	v. 压扁, 压烂, 咯吱吱地走( squish的第三人称单数 )
+squishing	7	skwiʃɪŋ	v. 压扁, 压烂, 咯吱吱地走( squish的现在分词 )
 squishy	7	'skwiʃi	a. 湿软的, 粘糊糊的
 squit	10	skwit	n. 无足轻重的人；废话
 squiteague	10	skwi'ti:^	[单复同] n.= squeteague
@@ -15525,30 +15525,30 @@ st louis	3		圣路易斯（美国城市）
 st paul	1		圣保罗
 sta	8		abbr. 无线电台临时使用许可证（Special Temporary Authority）
 stab	4	stæb	n. 刺, 戳, 剧痛, 尝试, 努力	vt. 刺, 戳, 刺入, 刺痛, 直入, 使伤心	vi. 刺, 刺伤
-stabbed	9		v. 刺穿；刺伤（stab的过去式和过去分词）
+stabbed	4		v. 刺穿；刺伤（stab的过去式和过去分词）	n. 刺, 戳, 剧痛, 尝试, 努力	vt. 刺, 戳, 刺入, 刺痛, 直入, 使伤心	vi. 刺, 刺伤
 stabber	10	'stæbә	n. 刺的东西, 锥子, 刺客, 穿索针
-stabbing	7	'stæbiŋ	a. (疼痛)剧烈而突然的
+stabbing	4	'stæbiŋ	a. (疼痛)剧烈而突然的
 stabilidyne	10	'stæbili,dain	高稳电路, 高稳式接收机
 stabilify	10	stә'bilifai	vt.使稳定,使稳固,使可靠
 stabilimeter	10	,stæbi'limitә	稳定计, 稳定仪, 稳定性量测仪
 stabilisation	7	ˌsteɪbɪlaɪ'zeɪʃən	稳定
 stabilise	6	'steibilaiz	vt.vi. (使)稳定, (使)安定, (使)坚固	vt. 装稳定器
-stabilised	9	'steɪbɪlaɪz	vi. 稳定；安定	vt. 使…坚固；使…安定；装稳定器（等于stablize）
+stabilised	6	'steɪbɪlaɪz	vi. 稳定；安定	vt. 使…坚固；使…安定；装稳定器（等于stablize）
 stabiliser	8		n. 稳定器, 安定器, 安定剂
-stabilising	7	'steɪbɪlaɪz	vi. 稳定；安定	vt. 使…坚固；使…安定；装稳定器（等于stablize）
+stabilising	6	'steɪbɪlaɪz	vi. 稳定；安定	vt. 使…坚固；使…安定；装稳定器（等于stablize）
 stabilitate	10	stә'biliteit	vt.使稳定,使稳固
-stabilities	10	stəˈbilitiz	n. 稳定（性）, 稳固( stability的复数形式 )
+stabilities	3	stəˈbilitiz	n. 稳定（性）, 稳固( stability的复数形式 )
 stabilitron	10	'stæbilitrɔn	稳频管
 stability	3	stә'biliti	n. 安定, 稳定性, 坚实, 巩固	[化] 稳定性
 stabilivolt	10	stei'bilә,vәult	稳压管
 stabilizability	10	,steibilaizә'biliti	可稳定性
 stabilization	5	.steibilai'zeiʃәn	n. 安定, 稳定, 平抑, 安定化, 稳定化	[医] 稳定, 安定
 stabilize	4	'steibilaiz	vt. 使安定, 使稳固	vi. 稳定, 安定
-stabilized	8		a. 稳定的；减摇的
+stabilized	4		a. 稳定的；减摇的
 stabilizer	7	'steibilaizә	n. 有安定作用之物, 安定装置, 水平安定面	[化] 稳定剂; 稳定器; 稳流板; 稳流器
-stabilizers	10	s'teɪbəlaɪzəz	n. 安定装置( stabilizer的复数形式 ); 安定翼; 有安定作用之人（或物）; 稳定者
-stabilizes	10	ˈsteibəlaiziz	n. （使）稳定, （使）稳固( stabilize的名词复数 )	v. （使）稳定, （使）稳固( stabilize的第三人称单数 )
-stabilizing	7	'steibә,laiziŋ	[计] 稳定化
+stabilizers	7	s'teɪbəlaɪzəz	n. 安定装置( stabilizer的复数形式 ); 安定翼; 有安定作用之人（或物）; 稳定者
+stabilizes	4	ˈsteibəlaiziz	n. （使）稳定, （使）稳固( stabilize的名词复数 )	v. （使）稳定, （使）稳固( stabilize的第三人称单数 )
+stabilizing	4	'steibә,laiziŋ	[计] 稳定化
 stabilometer	10	,steibi'lɔmitә	稳定计[仪], 稳定性量测[记录]仪
 stabilotron	10	stә'bilә,trɔn	厘米波功率振荡管, 稳频管
 stable	3	'steibl	n. 马房, 牛棚	a. 稳定的, 安定的, 坚固的, 坚定的	vt. 赶入马房	vi. 被关在马厩
@@ -15563,11 +15563,11 @@ stableboy	9	'steiblbɔi	n. 小马倌, 马僮
 stableman	9	'steiblmәn	n. 马夫
 stablemate	8		n. 受雇于同一老板的拳击手
 stableness	10	'steblnɪs	稳定性
-stables	10	ˈsteiblz	n. （养马作特定用途的）养马场( stable的名词复数 ); 畜舍; 统称某人拥有（或训练的）赛马; 在同一地方工作或训练的
+stables	3	ˈsteiblz	n. （养马作特定用途的）养马场( stable的名词复数 ); 畜舍; 统称某人拥有（或训练的）赛马; 在同一地方工作或训练的
 stabling	9	'steibliŋ	n. 厩, 牛棚, 马厩
 stablish	10	'stæbliʃ	vt. [古]使坚固（等于establish）
 stably	9	'steibli	adv. 坚固地, 安定地
-stabs	10	stæbz	n. 戳( stab的名词复数 ); 捅; 刺痛	v. 刺( stab的第三人称单数 ); 扎; 刺入; 刺伤
+stabs	4	stæbz	n. 戳( stab的名词复数 ); 捅; 刺痛	v. 刺( stab的第三人称单数 ); 扎; 刺入; 刺伤
 stac	9		abbr. 科技咨询委员会（Science and Technology Advisory Committee）
 staccato	7	stә'kɑ:tәu	a. 断奏的, 断续的, 不连贯的	adv. 断奏地, 断续地, 不连贯地	n. 不连贯的东西
 stacey	7		n. 史黛丝（女子名）
@@ -15579,9 +15579,9 @@ stack room	4		书库
 stack up	4		加起来
 stack up against	4		较量, 争胜负
 stackable	10	'stækәbl	a. 可叠起堆放的,易叠起堆放的
-stacked	6		a. 体态漂亮的	[计] 入栈的, 栈式的
+stacked	4		a. 体态漂亮的	[计] 入栈的, 栈式的
 stacker	9	'stækә	n. 堆垛者, 堆垛工	[计] 接卡箱, 接盘箱, 堆积箱
-stacking	9	'stækiŋ	[计] 叠卡
+stacking	4	'stækiŋ	[计] 叠卡
 stackstand	10	'stækstænd	n. 干草堆的支撑架
 stackup	10	'stækʌp	n. 分层盘旋飞行
 stackyard	10	'stækjɑ:d	n. 堆谷场,干草堆场
@@ -15590,12 +15590,12 @@ stactometer	10	stæk'tɒmitә	n. 滴重计	[医] 测滴计, 滴量计
 staddle	10	'stædl	n. 承架, 基础, 根底
 stade	10	steid	(古希腊罗马的)赛跑场(长607英尺, 周围有台阶式看台)
 stadholder	10	'stædhәuldә	n. 省长, 总督
-stadia	8	'steidiә	n. 视距仪, 视距测量, stadium的复数	[医] 期, 病期
+stadia	4	'steidiә	n. 视距仪, 视距测量, stadium的复数	[医] 期, 病期
 stadial	10	'steidjәl	冰退阶段
 stadimeter	10	stә'dimitә	n. 手操测距仪
 stadiometer	10	,steidi'ɔmitә	测[视]距仪
 stadium	4	'steidiәm	n. 露天大型运动场	[医] 期, 病期
-stadiums	10	steidiəmz	n. 体育馆；露天大型运动场（stadium的复数）
+stadiums	4	steidiəmz	n. 体育馆；露天大型运动场（stadium的复数）
 stadtholder	10	'stæt,hәjldә(r)	n. 荷兰的省长
 staff	1	stɑ:f	n. 全体人员, 工作班子, 棍棒, 杆, 拐杖, 支柱, 权杖	a. 职员的, 雇员的, 参谋的	vt. 为...配备人员
 staff member	1		职员,职工
@@ -15605,17 +15605,17 @@ staff officer	1	stɑ:f ˈɔfisə	n. 参谋, 非军事工作的军官
 staff sergeant	3	stɑ:f ˈsɑ:dʒənt	n. <美>空军参谋军士, 陆军或海军陆战队上士
 staff tree	1		adj. 卫茅科 的	n. 【植】南蛇藤属 植物
 staffage	10	'stɑ:fidʒ	n. 画中的陪衬物( 尤指风景画中的点景人物)
-staffed	8	stɑ:ft	v. 雇用( staff的过去式和过去分词 ); 担任…的职员（或雇员）; 为…配备工作人员; 给（职员）下发学习（或工作）指令
+staffed	1	stɑ:ft	v. 雇用( staff的过去式和过去分词 ); 担任…的职员（或雇员）; 为…配备工作人员; 给（职员）下发学习（或工作）指令
 staffella	10	'stɑ:fәlә	斯氏虫
 staffer	4	'stɑ:fә	n. (一名)职员(尤指编辑或记者)
-staffers	10	ˈstɑ:fə(r),ˈstæ-	n. 编辑, 职员( staffer的复数形式 )
+staffers	4	ˈstɑ:fə(r),ˈstæ-	n. 编辑, 职员( staffer的复数形式 )
 staffing	4	'stɑ:fiŋ	[计] 人员指挥	[经] 配备职工
 staffman	10	'stɑ:fmæn; 'stæ-	n. (一名)职员( 尤指编辑或记者)
 staffmen	10	'stɑ:fmən	n. staffman的变形
 stafford	6		n. 斯塔福郡（英格兰中西部一郡）
 staffordshire	5	'stæfәdʃiә(r)	斯塔福德郡[英国英格兰郡名]
 staffroom	8		教师室；教员室
-staffs	7	stɑ:fs	n. 参谋( staff的名词复数 ); 全体职员; （大、中、小学的）管理人员; 权杖	v. 雇用( staff的第三人称单数 ); 担任…的职员（或雇员）; 为…配备工作人员; 给（职员）下发学习（或工作）指令（通
+staffs	1	stɑ:fs	n. 参谋( staff的名词复数 ); 全体职员; （大、中、小学的）管理人员; 权杖	v. 雇用( staff的第三人称单数 ); 担任…的职员（或雇员）; 为…配备工作人员; 给（职员）下发学习（或工作）指令（通
 staffwork	10	'stɑ:fw\\\\:k; 'stæf-	n. 参谋工作, 管理工作
 staflux	10	'stæflәks	烧结熔剂(铁矿石与石灰烧结成的产品)
 stag	5	stæg	n. 牡鹿, 男性社交晚会	vi. 不带女伴参加晚会	a. 全是男人的
@@ -15635,18 +15635,18 @@ stage manager	1		舞台监督
 stage name	1	steidʒ neim	n. 演员的艺名
 stage party	1		只有男人参加的交谊会
 stage set	1		舞台布景
-stage setting	2		舞台布景,舞台设备
+stage setting	1		舞台布景,舞台设备
 stage whisper	3		(舞台上的)高声耳语
 stage-dive	10	'steidʒ,daiv	vi. (演员从台上)扑下, 扑入另一演员的怀里
 stage-hand	10	s'teɪdʒh'ænd	n. 舞台工作人员
 stage-manage	10	steidʒ'mænidʒ	vt. 为加强效果对(舞台)进行安排, 对...进行幕后安排与指挥
 stage-struck	10	steidʒ strʌk	a. 迷上戏剧表演的；一心想当演员的
 stagecoach	7	'steidʒkәutʃ	n. 公共马车
-stagecoaches	10	ˈsteidʒkəutʃiz	n. 驿马车( stagecoach的复数形式 )
+stagecoaches	7	ˈsteidʒkəutʃiz	n. 驿马车( stagecoach的复数形式 )
 stagecraft	8	'steidʒkrɑ:ft; -kræft	n. 演剧技巧
-staged	7	steidʒd	a. 分期的
+staged	1	steidʒd	a. 分期的
 stagehand	8	'steidʒhænd	n. 舞台工作人员
-stagehands	10	ˈsteidʒhændz	n. 舞台管理( stagehand的复数形式 )
+stagehands	8	ˈsteidʒhændz	n. 舞台管理( stagehand的复数形式 )
 stagehouse	10	s'teɪdʒhaʊs	舞台用房
 stager	8	'steidʒә	n. 老练的人, 老手, 演员
 stagestruck	10	'steidʒstrʌk	a. 一心想做演员的
@@ -15659,35 +15659,35 @@ staggart	10	'stæ^әt	n. 4岁的雄性赤鹿
 stagged	10	stægd	v. 成年牡鹿( stag的过去式和过去分词 ); 炒新股者
 stagger	5	'stægә	n. 蹒跚, 踌躇	vi. 蹒跚, 犹豫	vt. 使摇摆, 使踌躇, 交错, 错开	a. 交错的, 错开的
 stagger bush	5		na. 【植】马氏南烛
-staggered	7		a. 吃惊的；错列的
+staggered	5		a. 吃惊的；错列的
 staggerer	10	'stæ^әrә(r)	n. 蹒跚的人, 犹豫的人, 难事, 难题	[法] 犹豫的人, 摇摆不定的人, 难题
 staggering	5	'stægәriŋ	a. 蹒跚的, 巨大的, 惊人的	[电] 参差
 staggeringly	8	'stæɡərɪŋlɪ	adv. 难以置信地; 令人震惊地; 摇晃地; 蹒跚地
 staggerwort	10	'stæ^ә,wә:t	金色千里光
 staggery	10	'stæ^әri	a. 摇晃的, 蹒跚的
-stagging	10	stægɪŋ	v. 成年牡鹿( stag的现在分词 ); 炒新股者
+stagging	5	stægɪŋ	v. 成年牡鹿( stag的现在分词 ); 炒新股者
 staggy	10	'stæ^i	a. 像成年雄畜的
 staghead	10	'stæ^hed	n. (树木的)上部树枝枯萎病
 stagheaded	10	'stæ^,hedid	树的上部树枝枯死的
 staghorn	9	'stæghɒ:n	n. 鹿角, 石松, 大珊瑚
 staghound	10	stæɡ'haʊnd	n. 狩鹿用猎犬
-staging	6	'steidʒiŋ	n. 脚手架, 上演, 公共马车业	[计] 登台
+staging	1	'steidʒiŋ	n. 脚手架, 上演, 公共马车业	[计] 登台
 stagmalite	10	'stæ^mә,lait	滴水石
 stagmometer	10	stæ^'mɔmitә	滴数计
 stagnancy	10	'stægnәnsi	n. 停滞, 迟钝, 不景气, 萧条
 stagnant	6	'stægnәnt	a. 不流动的, 停滞的, 不景气的, 萧条的, 污浊的, 迟钝的	[经] 萧条的
 stagnantly	10	s'tæɡnəntlɪ	adv. 淤积地, 萧条地
 stagnate	7	'stægneit	v. (使)淤塞, (使)停滞, (使)变萧条
-stagnated	10	ˈstæɡneitid	v. 停滞, 不流动, 不发展( stagnate的过去式和过去分词 )
-stagnates	10	ˈstæɡneits	v. 停滞, 不流动, 不发展( stagnate的第三人称单数 )
-stagnating	9	ˈstæɡneitɪŋ	v. 停滞, 不流动, 不发展( stagnate的现在分词 )
+stagnated	7	ˈstæɡneitid	v. 停滞, 不流动, 不发展( stagnate的过去式和过去分词 )
+stagnates	7	ˈstæɡneits	v. 停滞, 不流动, 不发展( stagnate的第三人称单数 )
+stagnating	7	ˈstæɡneitɪŋ	v. 停滞, 不流动, 不发展( stagnate的现在分词 )
 stagnation	6	stæg'neiʃәn	n. 淤塞, 停滞	[医] 停滞, 滞留, 郁积
 stagnicolous	10	stæg'nikәlәs	a. 生活在死水中的
 stagnophile	10	'stæ^nәfail	静水生物
 stagnum	10	'stæ^nәm	[水]滞水体
 stagonometer	10	stæ^ә'nɔmitә	(表面张力)滴重计
 stagoscopy	10	stæ'^ɔskәpi	液滴观测镜法
-stags	10	stægz	n. 成年牡鹿( stag的名词复数 ); 炒新股者	v. 成年牡鹿( stag的第三人称单数 ); 炒新股者
+stags	5	stægz	n. 成年牡鹿( stag的名词复数 ); 炒新股者	v. 成年牡鹿( stag的第三人称单数 ); 炒新股者
 stagy	9	'steidʒi	a. 戏剧的, 戏一般的, 夸大的, 做作的
 stahl	9		n. （德）斯特尔（姓氏）；德国施塔尔公司
 staid	7	steid	a. 认真的, 沉着的, 固定的
@@ -15695,11 +15695,11 @@ staidness	10	'steidnis	n. 认真, 沉着
 staig	10	stei^	n. <苏格兰>小马,马驹
 stain	4	stein	n. 污染, 污点, 着色剂	vt. 沾染, 染污, 着色	vi. 变脏
 stainability	10	,steinә'bilәti	n. (细胞的)可染性
-stained	5	steind	a. 沾污的, 褪色的, 着色的, 染色的	[化] 染污
-stained glass	5	steind ɡlɑ:s	n. 彩色的玻璃（常于镶嵌在教堂的窗户）
+stained	4	steind	a. 沾污的, 褪色的, 着色的, 染色的	[化] 染污
+stained glass	4	steind ɡlɑ:s	n. 彩色的玻璃（常于镶嵌在教堂的窗户）
 stainer	10	'steinә	n. 着色工, 染色工, 色料
 staines	8		n. (Staines)人名；(英、葡)斯坦斯
-staining	7	'steiniŋ	[医] 染色法, 染色
+staining	4	'steiniŋ	[医] 染色法, 染色
 stainless	5	'steinlis	a. 无瑕疵的, 不锈的	[机] 不绣的, 污染的
 stainless steel	5		不锈钢	[化] 不锈钢
 stainton	9		n. (Stainton)人名；(英)斯坦顿
@@ -15707,15 +15707,15 @@ stair	3	stєә	n. 梯级, 楼梯, 阶梯
 stair-rod	10	s'teərr'ɒd	n. （楼梯上防止地毯滑落的）地毯棍
 stair-step	10	s'teərst'ep	楼梯踏步
 staircase	4	'stєәkeis	n. 楼梯, 梯子, 楼梯部分	[医] 阶梯现象
-staircases	10	s'teəkeɪsɪz	n. 楼梯( staircase的复数形式 )
+staircases	4	s'teəkeɪsɪz	n. 楼梯( staircase的复数形式 )	n. 楼梯, 梯子, 楼梯部分	[医] 阶梯现象
 stairhead	10	'steәhed	n. 楼梯顶
 stairlift	10	ˈsteəlɪft	n. （供老人或病人上楼梯使用的）座椅电梯
 stairs	3		n. 楼梯
 stairstep	10	steəs'tep	楼梯或阶梯的一级，<俗>年龄与身高相差有规律的兄弟姐妹中的任何一个; 梯级
 stairway	5	'stєәwei	n. 楼梯, 阶梯
-stairways	10	ˈsteəˌweɪz	n. 楼梯( stairway的复数形式 )
+stairways	5	ˈsteəˌweɪz	n. 楼梯( stairway的复数形式 )	n. 楼梯, 阶梯
 stairwell	5		n. 楼梯井
-stairwells	10	ˈstɛəwelz	n. 楼梯井( stairwell的复数形式 )
+stairwells	5	ˈstɛəwelz	n. 楼梯井( stairwell的复数形式 )	n. 楼梯井
 staitinodermia	10	,steitinәu'dә:mjә	皮肤松软
 stake	3	steik	n. 桩, 炮烙刑, 木柱, 赌注, 奖金	vt. 打桩, 用桩撑, 下赌注, 资助	vi. 打赌
 stake boat	3		航标艇
@@ -15724,7 +15724,7 @@ stake driver	3	steik ˈdraivə	打桩机
 stake off	3		打桩标出
 stake truck	3		栅栏式货运卡车
 stakeholder	5	'steikhәuldә	n. 赌金保管者	[法] 赌款保存人, 保存保证金的人
-stakeholders	10	s'teɪkhəʊldəz	n. 赌金保管者( stakeholder的复数形式 )
+stakeholders	5	s'teɪkhəʊldəz	n. 赌金保管者( stakeholder的复数形式 )
 stakeout	8	'steikaut	n. 监视
 stakeouts	10	ˈsteɪkˌaʊts	n. 监视( stakeout的复数形式 )
 staker	10	'steikә	桩支撑的植物
@@ -15732,22 +15732,22 @@ stalactic	10	stә'læktik	a. 钟乳石(状)的,生有钟乳石的
 stalactical	10	s'tæləktɪkəl	a. 钟乳石（状）的, 生有钟乳石的
 stalactiform	10	stә'lækti,fɔ:m	a. 钟乳石状的
 stalactite	8	'stælәktait	n. 钟乳石	[医] 钟乳石
-stalactites	10	s'tæləktaɪts	n. 钟乳石( stalactite的名词复数 )
+stalactites	8	s'tæləktaɪts	n. 钟乳石( stalactite的名词复数 )
 stalactitic	10	.stælәk'titik	a. 钟乳石的, 钟乳石状的, 钟乳石质的
 stalag	10	'stælæ^, 'ʃtɑ:lɑ:k	n. <德>战俘营
 stalagmite	8	'stælәgmait	n. 石笋
-stalagmites	10	stæ'ləɡmaɪts	n. 石笋( stalagmite的复数形式 )
+stalagmites	8	stæ'ləɡmaɪts	n. 石笋( stalagmite的复数形式 )	n. 石笋
 stalagmitic	10	.stælәg'mitik	a. 石笋的, 石笋状的
 stalagmometer	10	,stælә^'mɔmitә	n. 滴重计	[化] 滴重计(测表面或界面张力)
 stalagmospore	10	stә'læ^mәspɔ:	长泪滴状孢子
 stalagnate	10	stә'læ^neit	(滴)石柱
 stale	5	steil	n. 尿	a. 不新鲜的, 陈腐的, 疲惫的, 陈旧的	vt. 使变旧, 走味	vi. 变陈旧, 走味, 失时效, 撒尿
 stalemate	6	'steilmeit	n. 僵持状态, 僵局, 陷于困境, 胶着状况	vt. 将...逼和, 使僵持, 使陷入困境
-stalemated	9	s'teɪlmeɪtɪd	v. （国际象棋的）和棋( stalemate的过去式和过去分词 ); （争执的）僵持, 僵局
-stalemates	10	ˈsteɪlˌmeɪts	n. （国际象棋的）和棋( stalemate的名词复数 ); （争执的）僵持, 僵局	v. （国际象棋的）和棋( stalemate的第三人称单数 ); （争执的）僵持, 僵局
-stalemating	10	ˈsteɪlˌmeɪtɪŋ	v. （国际象棋的）和棋( stalemate的现在分词 ); （争执的）僵持, 僵局
+stalemated	6	s'teɪlmeɪtɪd	v. （国际象棋的）和棋( stalemate的过去式和过去分词 ); （争执的）僵持, 僵局
+stalemates	6	ˈsteɪlˌmeɪts	n. （国际象棋的）和棋( stalemate的名词复数 ); （争执的）僵持, 僵局	v. （国际象棋的）和棋( stalemate的第三人称单数 ); （争执的）僵持, 僵局
+stalemating	6	ˈsteɪlˌmeɪtɪŋ	v. （国际象棋的）和棋( stalemate的现在分词 ); （争执的）僵持, 僵局
 staleness	9	'steilnis	n. 泄气, 腐败, 陈腐
-stales	10	steilz	n. 不新鲜的( stale的名词复数 ); 味道变坏的; 无趣味的; 老掉牙的
+stales	5	steilz	n. 不新鲜的( stale的名词复数 ); 味道变坏的; 无趣味的; 老掉牙的
 stalin	5	'stɑ:lin	n. 斯大林（前苏联领导人）
 stalingrad	8	'stɑ:lin^ræd	斯大林格勒(现称伏尔加格勒)
 stalinism	8	'stɑ:liniz(ә)m	n. 斯大林主义
@@ -15755,12 +15755,12 @@ stalinist	7	'stalinist	n. 斯大林主义者	a. 斯大林主义的；斯大林�
 stalinite	10	'stɑ:linait	钢化玻璃
 stalk	4	stɒ:k	n. 茎, 追踪, 高视阔步	vi. 悄悄靠近, 蹑手蹑脚地走近, 蔓延, 高视阔步	vt. 追踪, 搜索
 stalk deer	4		偷偷地逼进猎鹿
-stalked	10	'stɔ:kt	a. 有茎的；长于茎上的
+stalked	4	'stɔ:kt	a. 有茎的；长于茎上的
 stalker	7		n. 潜随猎物者
-stalking	7		n. 围捕；潜行追踪
+stalking	4		n. 围捕；潜行追踪
 stalking-horse	10	'stɔ:kiŋhɔ:s	n. 掩蔽马, 隐蔽, 口实, 假托
 stalkless	10	s'tɔ:kles	无茎的
-stalks	10	stɔ:ks	n. 主茎, 花梗, 叶柄( stalk的名词复数 )
+stalks	4	stɔ:ks	n. 主茎, 花梗, 叶柄( stalk的名词复数 )
 stalky	10	s'tɔ:kɪ	有茎的; 似茎的; 聪明的; 狡猾的
 stall	4	stɒ:l	n. 厩, 停车处, 牧师职位, 货摊, 托辞, 拖延	vt. 关入厩, 停顿, 推托, 支吾, 使陷于泥中	vi. 被关在厩内, 陷于泥中, 停止, 支吾
 stall stall	4		如厕后留在隔间里等待，避免与他人碰面（戏称）
@@ -15768,11 +15768,11 @@ stall waiting	4		与旁人同时如厕后暂缓离开隔间，以避免尴尬碰
 stall-fed	10	'stɔ:lfed	a. 在厩中养肥的
 stall-feed	10	'stɔ:lfi:d	vt. 厩养长肥
 stallage	10	'stɒ:lidʒ	n. 设摊权, 摊租	[经] 摆摊税, 摆摊场所
-stalled	7		失速的
+stalled	4		失速的
 stallholder	8	ˈstɔ:lhəʊldə(r)	n. 摊贩
-stalling	9		n. 失速, 停转
+stalling	4		n. 失速, 停转
 stallion	6	'stæljәn	n. 种马
-stallions	10	ˈstæljənz	n. 种马( stallion的复数形式 )
+stallions	6	ˈstæljənz	n. 种马( stallion的复数形式 )	n. 种马
 stallman	10	'stɔ:lmәn	n. 摊贩
 stallmen	10	'stɔ:lmən	n. 摊贩	n. (Stallman)人名；(英)斯托尔曼
 stallometer	10	stɔ:'lɔmitә	失速信号器, 气流分离指示器
@@ -15781,7 +15781,7 @@ stalloy	10	'stælɔi	硅钢片, 电工用钢片
 stalo	10	'stælәu	稳定本机振荡器
 staltic	10	'stæltik	(=styptic) 收敛的, 止血的
 stalwart	7	'stɒ:lwәt	n. 健壮的人	a. 高大结实的, 坚定的
-stalwarts	10	ˈstɔ:lwəts	n. 忠实拥护者( stalwart的复数形式 )
+stalwarts	7	ˈstɔ:lwəts	n. 忠实拥护者( stalwart的复数形式 )
 stalworth	10	'stɔ:lw\\\\:θ	a. <古> = stalwart
 stam	10	stæm	n. 斯塔姆（男子名）；敌稗（除草剂）
 stamen	8	'steimәn	n. 雄蕊, 雄性花蕊	[医] 雄蕊
@@ -15793,10 +15793,10 @@ staminate	10	'stæminit	a. 有雄蕊的
 stamineous	10	'stæmi,niәs	雄蕊状的
 stammel	10	'stæml	一种粗毛布(常染成红色, 过去常用于外衣布料)
 stammer	6	'stæmә	v. 口吃, 结结巴巴地说	n. 口吃, 结巴
-stammered	10	ˈstæməd	v. 结巴地说出( stammer的过去式和过去分词 )
+stammered	6	ˈstæməd	v. 结巴地说出( stammer的过去式和过去分词 )
 stammerer	10	'stæmәrә	n. 口吃的人
-stammering	9		a. 口吃的, 患口吃的	n. 口吃
-stammers	10	ˈstæməz	n. 口吃, 结巴( stammer的名词复数 )	v. 结巴地说出( stammer的第三人称单数 )
+stammering	6		a. 口吃的, 患口吃的	n. 口吃
+stammers	6	ˈstæməz	n. 口吃, 结巴( stammer的名词复数 )	v. 结巴地说出( stammer的第三人称单数 )
 stammrel	10	'stæmrәl	a. & n.<苏格兰> = staumrel
 stamnos	10	'stæmnɔs	n. (古希腊、罗马的)贮酒罐
 stamp	3	stæmp	n. 印, 邮票, 打印器, 戳子, 图章, 印花税票, 标志, 特征, 类型, 跺脚	vt. 盖章于, 顿足, 贴上邮票, 铭刻, 捣碎, 扑灭	vi. 捣碎, 跺脚
@@ -15810,25 +15810,25 @@ stamp out	3		扑灭, 踩灭
 stamp pad	3	stæmp pæd	印台
 stamp with	3		在…上面印上
 stampcollector	10	ˊstæmp-kәˊlektә	n. 集邮者
-stamped	6	stæmpt	a. 盖上邮戳的；铭刻的；顿足的
-stamped addressed envelope	7		n. <英>写上自己姓名地址的回邮信封
+stamped	3	stæmpt	a. 盖上邮戳的；铭刻的；顿足的
+stamped addressed envelope	3		n. <英>写上自己姓名地址的回邮信封
 stampede	7	stæm'pi:d	v. (使)惊跑, (使)蜂拥	n. 惊跑, 蜂拥
-stampeded	10	stæmˈpi:did	v. （使）惊逃, （使）奔逃( stampede的过去式和过去分词 )
-stampedes	10	stæmˈpi:dz	n. （畜群）惊逃, 奔逃( stampede的名词复数 ); 蜂拥	v. （使）惊逃, （使）奔逃( stampede的第三人称单数 )
-stampeding	9	stæmˈpi:dɪŋ	v. （使）惊逃, （使）奔逃( stampede的现在分词 )
+stampeded	7	stæmˈpi:did	v. （使）惊逃, （使）奔逃( stampede的过去式和过去分词 )
+stampedes	7	stæmˈpi:dz	n. （畜群）惊逃, 奔逃( stampede的名词复数 ); 蜂拥	v. （使）惊逃, （使）奔逃( stampede的第三人称单数 )
+stampeding	7	stæmˈpi:dɪŋ	v. （使）惊逃, （使）奔逃( stampede的现在分词 )
 stamper	10	'stæmpә	n. 盖印人, 打印器, 印章	[医] 顿足者
-stamping	7	'stæmpiŋ	[计] 冲压, 模压	[化] 冲压; 标记
+stamping	3	'stæmpiŋ	[计] 冲压, 模压	[化] 冲压; 标记
 stamptax	10	ˊstæmptæks	n. 印花税
 stan	5	stæn	n. 斯坦（男子名）
 stance	3	stæns	n. 准备击球姿势, 站立的姿势, 位置, 姿态	[经] 地位, 形势
-stances	10	stænsiz	n. （运动员的）始发姿势( stance的复数形式 ); 站姿; 被放置的姿势; 看法
+stances	3	stænsiz	n. （运动员的）始发姿势( stance的复数形式 ); 站姿; 被放置的姿势; 看法
 stanch	8	stænʃ	vt. 使止血, 止住, 止血	a. 坚固的, 防水的, 忠实的
 stanched	10	stɔ:ntʃt	v. 使（伤口）止血( stanch的过去式 ); 止（血）; 使不漏; 使不流失
 stanches	10	stɔ:ntʃiz	v. 使（伤口）止血( stanch的第三人称单数 ); 止（血）; 使不漏; 使不流失
 stanching	10	stɔ:ntʃɪŋ	v. 使（伤口）止血( stanch的现在分词 ); 止（血）; 使不漏; 使不流失
 stanchion	8	'stɑ:nʃәn	n. 支柱, 标柱	vt. 用支柱支撑
 stanchioned	10	'stænʃ(ə)n	n. 支柱	vt. 用支柱支撑
-stanchions	10	ˈstɑ:nʃənz	n. 立柱, 支柱( stanchion的复数形式 )
+stanchions	8	ˈstɑ:nʃənz	n. 立柱, 支柱( stanchion的复数形式 )
 stanchless	10	s'tɑ:ntʃles	止不住的, 不停的
 stanchly	10	s'tɑ:ntʃlɪ	adv. 坚强地, 忠实地
 stand	1	stænd	n. 站立, 站住, 停顿, 讲台, 看台, 立场, 法院证人席	vi. 站, 立, 坐落, 停滞, 位于, 坚持, 维持原状	vt. 忍受, 使站立, 抵挡
@@ -15906,8 +15906,8 @@ standard	1	'stændәd	n. 标准, 规格, 旗, 军旗, 本位	a. 标准的, 合�
 standard english	2		标准英语；常速英语；规范英语
 standard grade	2		标准等级
 standard lamp	3	ˈstændəd læmp	n. 落地灯
-standard of living	2	ˈstændəd ɔv ˈliviŋ	生活标准, 生活水平
-standard operating procedure	3		标准操作规定, 标准做法
+standard of living	1	ˈstændəd ɔv ˈliviŋ	生活标准, 生活水平
+standard operating procedure	1		标准操作规定, 标准做法
 standard position	1	ˈstændəd pəˈziʃən	标准位置
 standard procedure	1	ˈstændəd prəˈsi:dʒə	标准程序，标准过程
 standard score	2	ˈstændəd skɔ:	标准分
@@ -15920,28 +15920,28 @@ standardised	6	'stændədaiz	vt. 使…符合标准；使…标准化；使…�
 standardization	6	,stændәdai'zeiʃәn	[计] 标准化, 规格化	[化] 标准化; 标定
 standardize	6	'stændәdaiz	vt. 使标准化, 使合于标准, 用标准检验	[计] 标准化; 规格化
 standardized	4	'stændә,daizd	a. 标准化的；标准的；定型的
-standardizes	10	ˈstændəˌdaɪziz	v. 使合乎规格, 使标准化( standardize的第三人称单数 )
+standardizes	6	ˈstændəˌdaɪziz	v. 使合乎规格, 使标准化( standardize的第三人称单数 )
 standardly	10	'stændəd	adv. standard（基准；规范；规范的）的变形
-standards	8		n. 标准；规格（standard的复数）
+standards	1		n. 标准；规格（standard的复数）	n. 标准, 规格, 旗, 军旗, 本位	a. 标准的, 合规格的	[计] 标准
 standaway	10	'stændә,wei	a. 不贴住身子的
 standby	7	'stændbai	n. 可依靠的人, 被喜爱的食品, 备用品, 准备发报, 准备收报	[电] 备用的
-standbys	10	ˈstændˌbaɪz	n. 待命（状态）( standby的复数形式 ); 备用的人或物; 随时准备行动; 等退票（或余票）
+standbys	7	ˈstændˌbaɪz	n. 待命（状态）( standby的复数形式 ); 备用的人或物; 随时准备行动; 等退票（或余票）
 standee	9	stæn'di:	n. 站立者, 站票观众
 stander	9	'stændə	采伐残留木
 stander-by	10	'stændә'bai	n. 旁观者
 standfast	10	'stændfɑ:st; -fæst	n. 固执的态度, 坚定的立场
-standing	3	'stændiŋ	n. 起立, 持续, 身分	a. 立着的, 不动的, 经常的, 持续的
+standing	1	'stændiŋ	n. 起立, 持续, 身分	a. 立着的, 不动的, 经常的, 持续的
 standing crop	3	ˈstændɪŋ krɔp	资源量
-standing dish	3		家常菜;老生常谈,老一套
+standing dish	2		家常菜;老生常谈,老一套
 standing o	5		起立鼓掌
-standing operating procedure	3		标准操作规定, 标准做法
-standing order	3		固定的议事规则;常规检查;长期订单
+standing operating procedure	1		标准操作规定, 标准做法
+standing order	1		固定的议事规则;常规检查;长期订单
 standing ovation	6	ˈstændɪŋ əʊˈveɪʃən	n. 长时间起立鼓掌
-standing press	3	ˈstændɪŋ pres	站立推，硬推
-standing room	3	ˈstændɪŋ ru:m	n. 站立的空间, 只容站立的地方
-standing stone	3	ˈstændɪŋ stəun	孤赏石
+standing press	1	ˈstændɪŋ pres	站立推，硬推
+standing room	1	ˈstændɪŋ ru:m	n. 站立的空间, 只容站立的地方
+standing stone	1	ˈstændɪŋ stəun	孤赏石
 standing-room	10	s'tændɪŋr'u:m	n. （剧院、公共交通车辆的）站席
-standings	10	s'tændɪŋz	n. [体]战绩; 名望( standing的复数形式 ); 身份; 地位; 级别
+standings	1	s'tændɪŋz	n. [体]战绩; 名望( standing的复数形式 ); 身份; 地位; 级别
 standish	8	'stændiʃ	n. 墨水台
 standoff	5	'stændɒf	a. 冷淡的, 有支架的	n. 冷淡, 平衡, 和局
 standoffish	9	'stændɒfiʃ	a. 冷淡的
@@ -15952,9 +15952,9 @@ standpat	10	'stændpæt	a. 保守的
 standpatter	10	'stændpætә	n. 保守分子
 standpattism	10	'stænd,pætizәm	n. <美口>保守主义,墨守成规,反对变革
 standpipe	9	'stændpaip	n. 竖管	[化] 立管; 竖管
-standpipes	10	ˈstændpaips	n. 竖管, 管体式水塔( standpipe的复数形式 )
+standpipes	9	ˈstændpaips	n. 竖管, 管体式水塔( standpipe的复数形式 )
 standpoint	4	'stændpɒint	n. 立场, 观点
-standpoints	10	s'tændpɔɪnts	n. 立场, 观点( standpoint的复数形式 )
+standpoints	4	s'tændpɔɪnts	n. 立场, 观点( standpoint的复数形式 )
 standstill	6	'stændstil	n. 停止, 停顿	[医] 停顿
 standup	10	'stændʌp	n. 直立领；竖立领
 stane	10	stein	n. , adj.& vt.<英格兰> = stone
@@ -15965,7 +15965,7 @@ staniel	10	'stænjәl	n. 一种鹰
 stanier	9		n. (Stanier)人名；(英)斯塔尼尔
 stanine	10	'steinain	n. 9级记分(评分制)
 stanislav	9	'stænəslɑ:f	n. 斯坦尼斯拉夫（男子名）
-stank	10	stæŋk	n. 池塘, 水沟, 小水坝	stink的过去式
+stank	5	stæŋk	n. 池塘, 水沟, 小水坝	stink的过去式
 stanley	4	'stænli	n. 斯坦利（男子名）
 stanley baldwin	4		斯坦利·鲍德温（人名）
 stanley pool	4		斯坦利湖（刚果湖泊）
@@ -15987,7 +15987,7 @@ stansfield	8		n. (Stansfield)人名；(英)斯坦斯菲尔德
 stansted	7		n. 斯坦斯特德（英国伦敦一机场名）
 stanton	7	'stɑ:ntәn, 'stæntәn	n. 斯坦顿(m.)
 stanza	6	'stænzә	n. 演出期, (体育比赛的)局
-stanzas	10	s'tænzəz	n. 节, 段( stanza的名词复数 )
+stanzas	6	s'tænzəz	n. 节, 段( stanza的名词复数 )
 stap	10	stæp	vt.<古>堵塞,阻止,中止
 stapedectomy	9	,steipi'dektәmi	[医] 镫骨切除术
 stapedial	10	stә'pi:diәl	a. 镫骨的	[医] 镫骨的
@@ -16009,12 +16009,12 @@ staple	5	'steipl	n. 主要产物, 常用品, 主要要素, 原料, 订书钉, �
 staple diet	5		（某人或动物的）主要食物
 staple fibre	5	ˈsteipl ˈfaibə	定长短纤维
 staple gun	5	ˈsteipl ɡʌn	n. （把钉书钉或U形钉打进坚实物料的）钉枪
-stapled	9	ˈsteipld	v. 用钉书钉钉住( staple的过去式和过去分词 )
+stapled	5	ˈsteipld	v. 用钉书钉钉住( staple的过去式和过去分词 )
 stapler	8	'steiplә	n. 主要物产商, 把羊毛分级的人, 订书机	[经] 主要商品批发商
-staplers	10	ˈsteɪpləz	n. （铁丝）订书机( stapler的复数形式 ); 装订工; 主要产品经营商; 按纤维长短分级的人
-staples	8		n. 主要产物, 主要原料（staple的复数）	n. (Staples)人名；(英)斯特普尔斯	v. 分类, 选择（staple的第三人称单数）
+staplers	8	ˈsteɪpləz	n. （铁丝）订书机( stapler的复数形式 ); 装订工; 主要产品经营商; 按纤维长短分级的人
+staples	5		n. 主要产物, 主要原料（staple的复数）	n. (Staples)人名；(英)斯特普尔斯	v. 分类, 选择（staple的第三人称单数）
 stapleton	7		斯泰普尔顿
-stapling	10	'steipliŋ	n. 环套角钢；网衣装网法；纤维长度分级；装订
+stapling	5	'steipliŋ	n. 环套角钢；网衣装网法；纤维长度分级；装订
 stapylococcus	10	stæfilouˊkɒkәs	n. 葡萄球菌
 star	1	stɑ:	n. 星, 恒星, 星形物, 运气, 明星	vt. 以星状物装饰, 用星号标, 使成为明星	vi. 变成明星
 star apple	3	stɑ: ˈæpl	金星果
@@ -16037,12 +16037,12 @@ starboards	10	ˈstɑ:bədz	v. （船舶、飞机的）右舷, 右侧( starboard�
 starbuck	10	'sta:bʌk	n. 星巴克（咖啡公司）
 starburst	8	ˈstɑ:bɜ:st	n. 星暴; 光芒四射的亮光
 starch	6	stɑ:tʃ	n. 淀粉, 浆糊, 刻板	vt. 浆硬
-starched	7	stɑ:tʃt	a. 浆硬的, 拘泥刻板的
+starched	6	stɑ:tʃt	a. 浆硬的, 拘泥刻板的
 starcher	10	'stɑːtʃə	n. 上浆者, 上浆工；上浆机
-starches	10	stɑ:tʃiz	n. 淀粉( starch的名词复数 ); 含淀粉的食物; 浆粉	v. 把（衣服、床单等）浆一浆( starch的第三人称单数 )
+starches	6	stɑ:tʃiz	n. 淀粉( starch的名词复数 ); 含淀粉的食物; 浆粉	v. 把（衣服、床单等）浆一浆( starch的第三人称单数 )
 starchier	10	ˈstɑ:tʃi:ə	a. （食物）含大量淀粉的( starchy的比较级 ); 刻板的, 拘谨的
 starchiness	10	'stɑ:tʃinis	n. 淀粉质, 浆糊状, 刻板
-starching	10	s'tɑ:tʃɪŋ	v. 把（衣服、床单等）浆一浆( starch的现在分词 ); 上浆
+starching	6	s'tɑ:tʃɪŋ	v. 把（衣服、床单等）浆一浆( starch的现在分词 ); 上浆
 starchy	7	'stɑ:tʃi	a. 淀粉的, 浆糊的, 浆糊状的, 古板的
 starcraft	10	'stɑ:krɑ:ft. -kræft	n. 占星学
 stardom	6	'stɑ:dәm	n. 明星身分, 明星们
@@ -16053,7 +16053,7 @@ stare at	2		凝视, 盯住
 stare down	2	stɛə daun	盯得局促不安：盯视或仿佛盯视而导致动摇或屈服
 stare into	2		v. 凝视
 stare with astonishment	5		惊讶地瞪着眼
-stares	10	stɛəz	v. 凝视, 瞪视( stare的第三人称单数 )
+stares	2	stɛəz	v. 凝视, 瞪视( stare的第三人称单数 )
 starets	10	s'tærets	n. （俄罗斯正教会的）长老, 灵性导师
 starfighter	9		星座式战斗机
 starfish	7	'stɑ:fiʃ	n. 海星
@@ -16062,31 +16062,31 @@ starfruit	10	ˈstɑ:fru:t	n. 杨桃
 stargaze	10	'stɑ:geiz	vi. 眺望星辰, 耽入梦想, 做白日梦
 stargazer	8	'stɑ:geizә	n. 看星星的人, 占星师, 天文学家
 stargazing	9		n. 凝视, 心不在焉, 空想
-staring	8	'stєәriŋ	a. 凝视的, 瞪着眼的, 显眼的
+staring	2	'stєәriŋ	a. 凝视的, 瞪着眼的, 显眼的
 stark	4	stɑ:k	a. 僵硬的, 完全的, 刻板的, 明显的, 荒凉的, 结实的	adv. 突出地, 简直, 全然
 stark naked	4	stɑ:k ˈneikid	一丝不挂的; 光屁股; 赤条精光
 starke	8		[人名] 斯塔克; [地名] [美国] 斯塔克
-starker	10	stɑ:kə	a. （指区别）明显的( stark的比较级 ); 完全的; 了无修饰的; 僵硬的
-starkers	10	ˈstɑ:kəz	a. 赤裸的, 光屁股的
+starker	8	stɑ:kə	a. （指区别）明显的( stark的比较级 ); 完全的; 了无修饰的; 僵硬的
+starkers	8	ˈstɑ:kəz	a. 赤裸的, 光屁股的
 starkey	9		n. (Starkey)人名；(英)斯塔基	斯塔基
 starkly	7		adv. 完全, 分明地, 赤裸裸地
 starkness	8	'sta:knis	n. 严厉；质朴无华；严酷；明显（stark的名词形式）
 starless	8	'stɑ:lis	a. 没有星的, 没有星光的
 starlet	7	'stɑ:lit	n. 小星星, 小明星
-starlets	10	ˈstɑ:lɪts	n. 崭露头角的年轻演员, 年轻女明星( starlet的复数形式 )
+starlets	7	ˈstɑ:lɪts	n. 崭露头角的年轻演员, 年轻女明星( starlet的复数形式 )
 starlifter	10	'stɑ:,liftә	[航空]运输星
 starlight	7	'stɑ:lait	n. 星光
 starlike	8	'stɑ:laik	a. 星形的, 星般闪烁的
 starling	7	'stɑ:liŋ	n. 欧椋鸟, 桥墩尖端
-starlings	10	ˈstɑ:liŋz	n. 八哥( starling的复数形式 )
+starlings	7	ˈstɑ:liŋz	n. 八哥( starling的复数形式 )	n. 欧椋鸟, 桥墩尖端
 starlit	8	'stɑ:lit	a. 星光照耀的
 starlite	10	'stɑ:lait	蓝锆石
 starnose	10	/'stɑ:nəuz/	n. = star-nosed mole
 starquake	10	'stɑ:,kweik	星震
 starr	8		n. 斯塔尔（姓氏）
-starred	9	stɑ:d	a. 用星装饰的, 用星号标明的, 受命运支配的, 担任主角的	[计] 加星号的
+starred	1	stɑ:d	a. 用星装饰的, 用星号标明的, 受命运支配的, 担任主角的	[计] 加星号的
 starriness	10	'stɑ:rinis	n. 满天星斗, 星光闪烁
-starring	7		n. 扮演主角, 领衔主演；纯锑表面呈星状花纹
+starring	1		n. 扮演主角, 领衔主演；纯锑表面呈星状花纹
 starry	6	'stɑ:ri	a. 星光照耀的, 多星的, 星形的, 明亮的
 starshine	10	'stɑ:ʃain	星光
 starship	6	ˈstɑ:ʃɪp	恒星飞船
@@ -16115,40 +16115,40 @@ start something	1		制造麻烦, 制造骚乱
 start up	1		突然站起, 突然出现, 发动, 开动
 start up in	1		开始从事,恢复
 start with	1		从...开始
-started	10	s'tɑ:tɪd	v. 出发, 启程( start的过去式和过去分词 ); 起动; 提出（问题）; 开办
+started	1	s'tɑ:tɪd	v. 出发, 启程( start的过去式和过去分词 ); 起动; 提出（问题）; 开办
 starter	3	'stɑ:tә	n. 开端者, 在起跑线上的人, 参加赛跑的人, 调度员, 起动机, 酵母	[计] 启动程序, 启动器
 starter motor	3	ˈstɑ:tə ˈməutə	起动电动机
-starting	3	'stɑ:tiŋ	n. 开端, 开始, 出发, 起动, 开动	[机] 开动, 起动
-starting gate	3	ˈstɑ:tiŋ ɡeit	n. （马或狗起跑时打开的）起跑门栅
-starting handle	3	ˈstɑ:tiŋ ˈhændl	起动摇把
-starting line	3		起跑线
-starting motor	3	ˈstɑ:tiŋ ˈməutə	起动电动机，起动马达，发动机起动机
+starting	1	'stɑ:tiŋ	n. 开端, 开始, 出发, 起动, 开动	[机] 开动, 起动
+starting gate	2	ˈstɑ:tiŋ ɡeit	n. （马或狗起跑时打开的）起跑门栅
+starting handle	2	ˈstɑ:tiŋ ˈhændl	起动摇把
+starting line	1		起跑线
+starting motor	2	ˈstɑ:tiŋ ˈməutə	起动电动机，起动马达，发动机起动机
 starting pitcher	3	ˈstɑ:tiŋ ˈpɪtʃə	（棒球）先发投手
-starting point	3		[计] 出发点, 起始点
-starting post	3	ˈstɑ:tiŋ pəust	n. 出发点
-starting price	3	ˈstɑ:tiŋ prais	n. 赛马或赛狗开始时生效的投注赔率
+starting point	1		[计] 出发点, 起始点
+starting post	1	ˈstɑ:tiŋ pəust	n. 出发点
+starting price	1	ˈstɑ:tiŋ prais	n. 赛马或赛狗开始时生效的投注赔率
 starting-point	10	'stɑ:tiŋpɔint	n. 起点
 startle	4	'stɑ:tl	n. 惊愕, 惊恐	vt. 吃惊, 使惊愕	vi. 惊起
 startle response	4	ˈstɑ:tl riˈspɔns	吃惊反应
-startled	5		v. 震惊（startle的过去分词）
+startled	4		v. 震惊（startle的过去分词）	n. 惊愕, 惊恐	vt. 吃惊, 使惊愕	vi. 惊起
 startler	10	'stɑ:tlә	n. 令人惊骇的人(或事件)
-startles	10	ˈstɑ:tlz	n. 使惊跳, 使大吃一惊( startle的名词复数 )	v. 使惊跳, 使大吃一惊( startle的第三人称单数 )
-startling	5	'stɑ:tliŋ	a. 令人吃惊的
+startles	4	ˈstɑ:tlz	n. 使惊跳, 使大吃一惊( startle的名词复数 )	v. 使惊跳, 使大吃一惊( startle的第三人称单数 )
+startling	4	'stɑ:tliŋ	a. 令人吃惊的
 startlingly	7	'sta:tliŋli	adv. 惊人地
 startsy	10	'stɑ:tsi	n. starets的变形
 starvation	5	stɑ:'veiʃәn	n. 饥饿, 饿死	[医] 绝食, 饥锇(指长时期的)
 starve	5	stɑ:v	v. (使)饿死, (使)挨饿
 starve for	5		急需, 渴望
-starved	7	stɑ:vd	a. （等于starving）饥饿的
+starved	5	stɑ:vd	a. （等于starving）饥饿的
 starveling	10	'stɑ:vliŋ	n. 挨饿者	a. 挨饿的, 贫穷的
-starves	10	stɑ:vz	v. （使）挨饿, 饥饿( starve的第三人称单数 ); 缺乏, 急需
+starves	5	stɑ:vz	v. （使）挨饿, 饥饿( starve的第三人称单数 ); 缺乏, 急需
 starving	5		a. 挨饿的；饥饿的
 starward	10	s'tɑ:rwɔ:d	朝星星地[的]
 starwheel	10	'stɑ:wi:l	星形轮
 stash	5	stæʃ	vt. 藏起来	n. 隐藏处, 隐藏物
-stashed	10	stæʃt	v. 贮藏( stash的过去式和过去分词 ); 隐藏; 藏匿; 藏起
-stashes	10	stæʃiz	n. 隐藏处( stash的名词复数 )	v. 贮藏( stash的第三人称单数 ); 隐藏; 藏匿; 藏起
-stashing	10	stæʃɪŋ	v. 贮藏( stash的现在分词 ); 隐藏; 藏匿; 藏起
+stashed	5	stæʃt	v. 贮藏( stash的过去式和过去分词 ); 隐藏; 藏匿; 藏起
+stashes	5	stæʃiz	n. 隐藏处( stash的名词复数 )	v. 贮藏( stash的第三人称单数 ); 隐藏; 藏匿; 藏起
+stashing	5	stæʃɪŋ	v. 贮藏( stash的现在分词 ); 隐藏; 藏匿; 藏起
 stasi	8	'stæsi:	n. 斯塔西（前民主德国国家安全局）
 stasigenesis	10	stæsi'dʒenisis	安定发生
 stasimon	10	'stæsəmɔn	n. (古希腊戏剧尤指悲剧中的)合唱颂歌
@@ -16175,7 +16175,7 @@ state funeral	3		国葬
 state highway	3	steit ˈhaiwei	州道
 state house	1	steit haus	n. 州议会的议场
 state line	1		（美国）州界, 州界线
-state of affairs	8		事态, 情势	[法] 事态, 形势
+state of affairs	1		事态, 情势	[法] 事态, 形势
 state of art	1	steit ɔv ɑ:t	目前工艺水平，工艺现状
 state of grace	4	steit ɔv ɡreis	蒙受天恩，天恩眷顾
 state of life	1		身分,地位
@@ -16191,7 +16191,7 @@ state-of-art	10	'steɪtˌəvˌa:t	技术发展水平
 state-of-the-art	7		a. 已经发展的, 最新型的
 state-run	10	'steɪtrʌn	adj. 国有，公办; 国立; 国营
 statecraft	8	'steitkræft	n. 治国才能
-stated	5	'steitid	a. 决定了的, 一定的, 阐明的, 规定的	[经] 固定的, 规定的, 定期的
+stated	1	'steitid	a. 决定了的, 一定的, 阐明的, 规定的	[经] 固定的, 规定的, 定期的
 statedly	10	s'teɪtɪdlɪ	a. 庄重的	adv. 壮观地
 stateful	10	'steitful	a. 状态性的；有状态的
 statehood	6	'steithud	n. 州的状态(或地位)	[法] 国家地位, 州的地位
@@ -16205,8 +16205,8 @@ statement	1	'steitmәnt	n. 陈述, 指令, 声明	[计] 程序语句; 语句
 staten	9		n. 斯塔恩（岛）
 stater	9	'steitә	n. (古希腊)金币
 stateroom	7	'steitru:m	n. 政府公寓, 特等舱
-staterooms	10	ˈsteɪtˌru:mz	n. 特等客舱( stateroom的复数形式 )
-states	2		n. 美国
+staterooms	7	ˈsteɪtˌru:mz	n. 特等客舱( stateroom的复数形式 )
+states	1		n. 美国
 stateside	8		a. 大陆美国的, 美国国内的	adv. 在大陆美国
 statesman	5	'steitsmәn	n. 政治家
 statesmanlike	8	'steitsmәnlaik	a. 政治家的, 有政治家才能的, 有政治家风度的
@@ -16222,7 +16222,7 @@ static line	4	ˈstætik lain	静压操纵管路, 强制开伞拉绳
 statically	9		adv. 静止地；静态地
 statice	10	'stætisi	(=sea lavender)[植]匙叶草属植物(原产于地中海沿岸, 栽植供切花用)
 staticon	10	'stæti,kɔn	光导电视摄象机
-statics	10	'stætiks	n. 静力学	[化] 静力学
+statics	4	'stætiks	n. 静力学	[化] 静力学
 statiflux	10	'stæti,flʌks	静电探伤法
 statin	7	'stætɪn	n. 斯达汀（药物名）; [医]抑制素[类名, 包括促生长素抑制素、促黑素抑制素、促乳素抑制素等]
 station	1	'steiʃәn	n. 车站, 站, 局, 驻地, 位置, 身分, 地位	vt. 安置, 配置, 驻扎	[计] 站
@@ -16235,12 +16235,12 @@ stational	10	'steiʃənəl	a. 【天主教】；(教皇主持之)守斋弥撒礼
 stationarity	10	,steiʃә'næriti	固定性, 平稳性, 稳态
 stationary	5	'steiʃ(ә)nәri	a. 不动的, 静止的, 不变的, 固定的, 停留的	[计] 定常, 定态, 固定的
 stationer	8	'steiʃәnә	n. 文具商, 书商
-stationers	10	ˈsteɪʃənəz	n. 文具店店主( stationer的复数形式 )
+stationers	8	ˈsteɪʃənəz	n. 文具店店主( stationer的复数形式 )
 stationery	5	'steiʃәnәri	n. 文具, 信纸	[法] 文具
-stationing	9		n. 驻军
+stationing	1		n. 驻军
 stationmaster	9	'steiʃәn.mɑ:stә	n. 站长
-stationmasters	10	ˈsteiʃ(ə)nmɑ:stəz	n. 站长( stationmaster的复数形式 )
-stations	8		n. 车站；驻地；位置（station的复数形式）
+stationmasters	9	ˈsteiʃ(ə)nmɑ:stəz	n. 站长( stationmaster的复数形式 )
+stations	1		n. 车站；驻地；位置（station的复数形式）
 statism	8	'steitizm	n. 中央集权制	[法] 国家主义
 statist	9	'steitist	n. 统计学者, 中央集权论者
 statistic	5	stә'tistik	n. 统计量	a. 统计的, 统计学的
@@ -16249,7 +16249,7 @@ statistical procedure	3	stəˈtɪstɪkəl prəˈsi:dʒə	统计程序
 statistical regression	4	stəˈtɪstɪkəl riˈɡreʃən	统计回归现象
 statistically	4		adv. 用统计的方法, 统计学上
 statistician	6	.stæti'stiʃәn	n. 统计员, 统计学家	[经] 统计家
-statisticians	10	ˌstætɪˈstɪʃənz	n. 统计学家, 统计员( statistician的复数形式 )
+statisticians	6	ˌstætɪˈstɪʃənz	n. 统计学家, 统计员( statistician的复数形式 )
 statistics	3	stә'tistiks	n. 统计学, 统计资料	[计] 统计信息
 statitron	10	'steititrɔn	n. 静电加速器, 静电发生器, 静电振荡器
 stative	9	'steitiv	n. 状态
@@ -16270,10 +16270,10 @@ statuary	7	'stætjuәri	n. 雕像, 雕像艺术, 雕像家	a. 雕像的, 雕像�
 statue	3	'stætju	vt. 以雕像装饰	n. 雕像
 statue of liberty	3		自由女神像
 statued	10	'stætjud	a. 摆着雕像的
-statues	10	s'tætʃu:z	n. 雕像, 塑像( statue的复数形式 )
+statues	3	s'tætʃu:z	n. 雕像, 塑像( statue的复数形式 )	vt. 以雕像装饰	n. 雕像
 statuesque	8	.stætju'esk	a. 雕像一般的, 均称的, 轮廓优美的
 statuette	7	.stætju'et	n. 小雕像
-statuettes	10	ˌstætʃu:ˈets	n. 小雕像, 小塑像, 小铸像( statuette的复数形式 )
+statuettes	7	ˌstætʃu:ˈets	n. 小雕像, 小塑像, 小铸像( statuette的复数形式 )
 statuing	10	'stætjuː; -tʃuː	n. 雕像, 塑像	vt. 以雕像装饰
 stature	5	'stætʃә	n. 身材, 身高, 高度	[医] 身材, 身高
 statured	10	'stætʃəd	a. [尤用于复合词]身高的；高度的；水平的, 程度的
@@ -16294,10 +16294,10 @@ statutory instrument	3	ˈstætjutəri ˈinstrumənt	法定文件
 statutory offence	3	ˈstætjutəri əˈfens	<美>法定罪行
 staumrel	10	'stæmrәl	[苏]愚蠢的, 笨拙的
 staunch	6	stɒ:ntʃ	vt. 止住, 止血	a. 坚固的, 坚强的, 忠实的, 忠诚的, 不透水的
-staunched	10	stɔ:ntʃt	v. 使（伤口）止血( staunch的过去式和过去分词 )
+staunched	6	stɔ:ntʃt	v. 使（伤口）止血( staunch的过去式和过去分词 )
 stauncher	10	stɔ:ntʃə	a. 可信赖的, 可靠的, 忠诚的( staunch的比较级 )
-staunches	10	stɔ:ntʃiz	v. 使（伤口）止血( staunch的第三人称单数 )
-staunching	10	stɔ:ntʃɪŋ	v. 使（伤口）止血( staunch的现在分词 )
+staunches	6	stɔ:ntʃiz	v. 使（伤口）止血( staunch的第三人称单数 )
+staunching	6	stɔ:ntʃɪŋ	v. 使（伤口）止血( staunch的现在分词 )
 staunchly	7	'stɔ:ntʃli	adv. 坚定地；忠实地
 staunton	8	'stæntən	n. 斯汤顿（男子名）
 stauroscope	10	'stɒ:rәskәup	n. 十字镜
@@ -16305,8 +16305,8 @@ stavanger	8	stә'væŋә	斯塔万格(挪威港市)-3
 stave	6	steiv	n. 狭板, 梯级, 棍棒, 诗句	vt. 击穿, 弄破, 敲打, 赶走	vi. 穿孔, 破碎
 staveley	8		n. 士迪佛立
 staver	10	'steivә	[美俚]活动家, 精力充沛的干将, 努力而忙乱的工人
-staves	10	steivz	n. 法杖, 棍棒（stave的复数）；工作人员（staff的复数）
-staving	10	'steiviŋ	[俚]特好[大]的, 很, 非常, 格外, 极端
+staves	1	steivz	n. 法杖, 棍棒（stave的复数）；工作人员（staff的复数）
+staving	6	'steiviŋ	[俚]特好[大]的, 很, 非常, 格外, 极端
 stavrite	10	'stævrait	黑云角闪岩
 stay	1	stei	n. 停留, 逗留, 制止, 延缓, 停止, 支柱, 支撑物, 支索	vt. 制止, 延缓, 坚持, 支持, 支撑, 用支索固定	vi. 停留, 逗留, 暂停, 坚持, 中止
 stay ahead of	2		领先
@@ -16338,7 +16338,7 @@ stay-maker	10	'stei,meikə	n. (女用)胸衣制造商
 staybelite	10	'steibәlit	松香的氢化物(清澈的浅黄色物质, 用作绘画、雕塑等表面的涂料, 制作增韧剂, 为纸上胶, 陶瓷印花等)
 staycation	10	ˌsteɪ'keɪʃn	n. 居家度假
 stayer	9	'steiә	n. 滞留者, 耐性极强的人, 抑制物, 支持者
-staying	7	'steiiŋ	n. 刚性结合；撑法；加劲；拉线
+staying	1	'steiiŋ	n. 刚性结合；撑法；加劲；拉线
 staylace	10	'steileis	n. 胸衣带
 staysail	10	'steiseil, 'steis(ә)l	n. 支索帆
 stb	8		abbr. 机顶盒（Set-Top-Box）；神学学士（Sacrae Theologiae Baccalaureus）
@@ -16348,17 +16348,17 @@ stead	6	sted	n. 代替, 接替, 有利, 用处, 好处	vt. 对...有利
 steadfast	6	'stedfәst	a. 坚定的, 踏实的, 固定的, 不变的
 steadfastly	7	'stedfɑ:stlɪ	adv. 踏实地, 不变地; 岿然; 坚定不渝
 steadfastness	8	s'tedfɑ:stn'es	n. 坚定, 稳当
-steadied	10	ˈstedid	v. 使稳( steady的过去式和过去分词 ); 使平稳; 稳住; 恢复平稳
-steadier	10	'stediә	支架, 支座, 底座3
-steadies	10	ˈstediz	v. 使稳( steady的第三人称单数 ); 使平稳; 稳住; 恢复平稳
+steadied	3	ˈstedid	v. 使稳( steady的过去式和过去分词 ); 使平稳; 稳住; 恢复平稳
+steadier	3	'stediә	支架, 支座, 底座3
+steadies	3	ˈstediz	v. 使稳( steady的第三人称单数 ); 使平稳; 稳住; 恢复平稳
 steadily	3	'stedili	adv. 稳定地, 无变化地, 有规则地
 steadiness	8	'stedinis	n. 稳健, 坚定, 不变
-steading	9	'stediŋ	n. 农场的建筑物, 小农场
+steading	6	'stediŋ	n. 农场的建筑物, 小农场
 steadman	9		n. (Steadman)人名；(英、瑞典)斯特德曼
 steady	3	'stedi	a. 稳定的, 不动摇的, 沉着的, 稳固的, 坚定的, 经常的	vt. 使稳定, 使坚定	vi. 变为沉着, 稳固
 steady down	3		un. 使…改邪归正；安顿下来
 steady state theory	3	ˈstedi steit ˈθiəri	（宇宙学中的）稳恒状态学说
-steadying	8	ˈstediŋ	v. 使稳( steady的现在分词 ); 使平稳; 稳住; 恢复平稳
+steadying	3	ˈstediŋ	v. 使稳( steady的现在分词 ); 使平稳; 稳住; 恢复平稳
 steaglate	10	'ste^leit	硬脂酰乙醇酸盐
 steak	4	steik	n. 牛排, 鱼排, 肉排
 steak house	4	steik haus	n. 牛排馆
@@ -16366,7 +16366,7 @@ steak knife	4	steik naif	吃牛排用的餐刀
 steak sauce	4	steik sɔ:s	n. 瓶装辣肉酱 （这里说的辣酱并非是用牛肉做的，并且"steak"这个词并非专指牛肉，所以这种酱是专指烹制肉类而用的辣酱）
 steak-house	10	s'teɪkh'aʊs	n. 牛排餐厅
 steakhouse	7	'steikhaus	n. 牛排餐厅
-steaks	10	steiks	n. 牛排( steak的复数形式 ); 肉排; 鱼排; 碎牛肉（不是最佳部位, 常剁碎出售, 可以炖或做馅等）
+steaks	4	steiks	n. 牛排( steak的复数形式 ); 肉排; 鱼排; 碎牛肉（不是最佳部位, 常剁碎出售, 可以炖或做馅等）
 steal	2	sti:l	vt. 剽窃；偷偷地做；偷窃；vi. 窃取；偷偷地行动；[棒球]偷垒；n. [口]偷窃；便宜货；偷垒；[篮球]断球
 steal a look	2		偷看一眼
 steal away	2		溜掉
@@ -16376,18 +16376,18 @@ steal over	2		悄悄地到来,不知不觉地到来,逐渐弥漫
 steal the show	2		抢出风头
 steal the spotlight	4		把观众的注意力吸引过来,哗众取宠
 stealer	8		n. 偷取者, 偷干者, 僭据者	[法] 小偷
-stealing	8	'sti:liŋ	n. 偷窃, 贼赃	a. 有偷窃行为的
+stealing	2	'sti:liŋ	n. 偷窃, 贼赃	a. 有偷窃行为的
 stealingly	10	s'ti:lɪŋlɪ	偷偷地, 暗中
-steals	10	sti:lz	v. 偷( steal的第三人称单数 ); 悄悄地做, 悄悄地走
+steals	2	sti:lz	v. 偷( steal的第三人称单数 ); 悄悄地做, 悄悄地走
 stealth	6	stelθ	n. 秘密行动, 秘密, 鬼祟	[法] 秘密行动, 鬼祟
-stealthier	10	ˈstelθi:ə	a. 悄悄的, 鬼鬼祟祟的( stealthy的比较级 )
+stealthier	7	ˈstelθi:ə	a. 悄悄的, 鬼鬼祟祟的( stealthy的比较级 )
 stealthily	7	'stelθili	adv. 暗地里, 悄悄地
 stealthy	7	'stelθi	a. 秘密的, 掩人耳目的, 鬼鬼祟祟的	[法] 隐密的, 暗中的
 steam	3	sti:m	n. 蒸汽, 精力	a. 蒸汽的	vi. 蒸发, 行驶, 发怒	vt. 蒸, 煮, 散发
 steam box	3		蒸汽室, 蒸笼
 steam brake	4		汽闸
 steam coal	3	sti:m kəul	锅炉用煤
-steam fitting	4	sti:m ˈfitiŋ	蒸汽管道配件
+steam fitting	3	sti:m ˈfitiŋ	蒸汽管道配件
 steam heat	3	sti:m hi:t	n. 蒸汽热
 steam iron	3	sti:m ˈaiən	n. <美>蒸汽熨斗
 steam organ	3		蒸汽风琴
@@ -16401,20 +16401,20 @@ steam-driven	10	s'ti:mdr'ɪvn	汽动
 steam-engine	10	'sti:m,endʒin	n. 蒸汽机
 steam-powered	10	s'ti:mp'aʊəd	蒸汽驱动的
 steamboat	7	'sti:mbәut	n. 汽船, 轮船
-steamboating	10	'stiːmbəʊt	n. 汽船, 轮船, 汽艇
-steamed	6		a. 蒸熟的, 蒸的
+steamboating	7	'stiːmbəʊt	n. 汽船, 轮船, 汽艇
+steamed	3		a. 蒸熟的, 蒸的
 steamed-up	10	s'ti:md'ʌp	adj. <非正>激动的，生气的
 steamer	6	'sti:mә	n. 汽船, 蒸汽机	[化] 蒸汽发生器; 蒸汽机
-steamers	10	s'ti:məz	abbr. steamed clams 汽船, 蒸汽机	n. 汽船( steamer的复数形式 ); 大轮船; 汽锅; 蒸锅
+steamers	6	s'ti:məz	abbr. steamed clams 汽船, 蒸汽机	n. 汽船( steamer的复数形式 ); 大轮船; 汽锅; 蒸锅
 steamiest	9		steamy（蒸汽的, 充满水汽的）的最高级形式
 steaminess	10	stɪə'mɪnɪs	雾深
-steaming	6	'sti:miŋ	[化] 通入蒸汽
+steaming	3	'sti:miŋ	[化] 通入蒸汽
 steamroll	8	'sti:mrɒl	vt. 用压路机碾, 压倒	vi. 以不可抗拒之势前进
 steamroller	8	'sti:mrәjlә(r)	vt.vi. 压垮, 压服	n. 蒸汽压路机, 高压力量, 高压手段
-steamrollered	10	ˈsti:mˌrəʊləd	v. （凭借力量或权威）打败, 压服, 迫使( steamroller的过去式和过去分词 )
-steamrollering	10	ˈsti:mˌrəʊlərɪŋ	v. （凭借力量或权威）打败, 压服, 迫使( steamroller的现在分词 )
-steamrollers	10	ˈsti:mˌrəʊləz	n. 蒸汽压路机( steamroller的名词复数 )	v. （凭借力量或权威）打败, 压服, 迫使( steamroller的第三人称单数 )
-steams	10	sti:mz	v. 冒蒸汽( steam的第三人称单数 ); 快速行走, 疾行; （靠蒸汽）行驶; 蒸煮
+steamrollered	8	ˈsti:mˌrəʊləd	v. （凭借力量或权威）打败, 压服, 迫使( steamroller的过去式和过去分词 )
+steamrollering	8	ˈsti:mˌrəʊlərɪŋ	v. （凭借力量或权威）打败, 压服, 迫使( steamroller的现在分词 )
+steamrollers	8	ˈsti:mˌrəʊləz	n. 蒸汽压路机( steamroller的名词复数 )	v. （凭借力量或权威）打败, 压服, 迫使( steamroller的第三人称单数 )
+steams	3	sti:mz	v. 冒蒸汽( steam的第三人称单数 ); 快速行走, 疾行; （靠蒸汽）行驶; 蒸煮
 steamship	7	'sti:mʃip	n. 汽船, 轮船
 steamtight	10	'sti:mtait	a. 汽密的	[机] 汽密
 steamy	6	'sti:mi	a. 蒸汽的, 充满蒸汽的
@@ -16454,7 +16454,7 @@ stecometer	10	ste'kɔmitә	自动记录立体坐标仪
 stedfast	10	'stedfәst	a. 笃定的, 踏实的
 stedman	9		n. (Stedman)人名；(英、瑞典)斯特德曼
 steed	8	sti:d	n. 战马
-steeds	10	sti:dz	n. 马, 坐骑( steed的复数形式 )
+steeds	8	sti:dz	n. 马, 坐骑( steed的复数形式 )	n. 战马
 steek	10	sti:k	[苏]关(门, 窗),缝
 steeking	10	sti:k	vi. （苏）关门窗等；缝	vt. （苏）关上（门、窗等）；缝合；禁闭	n. （苏）（缝纫的）一针
 steel	3	sti:l	n. 钢, 钢制品, 钢铁, 坚硬, 坚固	a. 钢的, 钢制的, 钢铁业的, 坚强的	vt. 使坚强, 钢化, 使冷酷
@@ -16479,7 +16479,7 @@ steeler	10	stiːl	n. 钢, 钢铁；钢制品	a. 钢的；钢制的	vt. 给…包
 steelhead	7	'sti:l'hed	虹鳟
 steelie	10	s'ti:laɪ	n. （游戏用）铁弹子
 steeliness	9	'sti:linis	n. 钢制, 顽固
-steeling	10	'sti:liŋ	n. 包钢；用钢作刀口
+steeling	3	'sti:liŋ	n. 包钢；用钢作刀口
 steelmaker	8	'sti:lˌmeɪkə	n. 炼钢工; 钢铁制造商
 steelmaster	10	'stilmæstɚ	n. 钢铁炼制人；钢铁炼制商
 steelmet	10	'sti:lmet	铁系烧结机械零件合金
@@ -16488,7 +16488,7 @@ steeloscope	10	'sti:lә,skәup	钢用光谱仪
 steelrim	10	'sti:lrim	篮圈
 steelwork	7		n. 钢铁工程, 钢结构, 钢制品	[化] 钢结构
 steelworker	7	'sti:lwә:kә	n. 炼钢工人
-steelworks	10	'sti:lw\\\\:ks	n. 炼钢厂
+steelworks	7	'sti:lw\\\\:ks	n. 炼钢厂
 steely	6	'sti:li	a. 钢的, 钢制的, 钢铁般的
 steely-eyed	10	s'ti:li:'aɪd	adj. 目光坚毅的
 steelyard	10	'sti:ljɑ:d	n. 杆秤
@@ -16498,29 +16498,29 @@ steening	10	'sti:niŋ	(=steining, steyning)干砌(砖石)衬壁
 steenkirk	10	'sti:nkə:k	n. = stein-kirk
 steenstrupine	10	'sti:nstrә,pi:n	(=steenstrupite)菱黑稀土矿
 steep	3	sti:p	n. 浸渍, 悬崖	a. 险峻的, 陡峭的, 急剧升降的, 夸大的	v. 浸, 泡
-steeped	7	'sti:pt,'stipt	a. 充满…的; 沉浸在…中的	v. 浸; 泡( steep的过去式和过去分词)
+steeped	3	'sti:pt,'stipt	a. 充满…的; 沉浸在…中的	v. 浸; 泡( steep的过去式和过去分词)
 steepen	8	'sti:pәn	vt. 使陡峭	vi. 变陡峭
-steepened	10	ˈsti:pənd	v. （使）变得陡峭( steepen的过去式和过去分词 )
-steepening	10	ˈsti:pənɪŋ	v. （使）变得陡峭( steepen的现在分词 )
-steepens	10	ˈsti:pənz	v. （使）变得陡峭( steepen的第三人称单数 )
-steeper	10	'sti:pә	n. 浸泡用的桶子	[化] 浸渍器
+steepened	8	ˈsti:pənd	v. （使）变得陡峭( steepen的过去式和过去分词 )
+steepening	8	ˈsti:pənɪŋ	v. （使）变得陡峭( steepen的现在分词 )
+steepens	8	ˈsti:pənz	v. （使）变得陡峭( steepen的第三人称单数 )
+steeper	3	'sti:pә	n. 浸泡用的桶子	[化] 浸渍器
 steepgrass	10	'sti:p,^rɑ:s	捕虫堇
-steeping	10	'sti:piŋ	a. 浸渍的
+steeping	3	'sti:piŋ	a. 浸渍的
 steepish	10	s'ti:pɪʃ	a. 较陡的, 有点陡峭的
 steeple	7	'sti:pl	n. 尖顶, (教堂的)尖塔, 锥形体
 steeplebush	10	'sti:plbuʃ	n. 绒毛绣线菊
 steeplechase	8	'sti:p(ә)ltʃeis	n. 越野赛马, 障碍赛马, 越野赛跑, 阻障赛跑
 steeplechaser	9	ˈsti:pltʃeɪsə(r)	[体]障碍赛跑运动员
-steeplechases	10	ˈsti:pltʃeisiz	n. 越野障碍赛马( steeplechase的复数形式 ); （指3000米有35个障碍的）障碍赛跑	v. 越野障碍赛马( steeplechase的第三人称单数 ); （指3000米有35个障碍的）障碍赛跑
-steeplechasing	10	sti:plt'ʃeɪsɪŋ	v. 越野障碍赛马( steeplechase的现在分词 ); （指3000米有35个障碍的）障碍赛跑
-steepled	9	'sti:pld	a. 有尖塔的, 尖顶的
+steeplechases	8	ˈsti:pltʃeisiz	n. 越野障碍赛马( steeplechase的复数形式 ); （指3000米有35个障碍的）障碍赛跑	v. 越野障碍赛马( steeplechase的第三人称单数 ); （指3000米有35个障碍的）障碍赛跑
+steeplechasing	8	sti:plt'ʃeɪsɪŋ	v. 越野障碍赛马( steeplechase的现在分词 ); （指3000米有35个障碍的）障碍赛跑
+steepled	7	'sti:pld	a. 有尖塔的, 尖顶的
 steeplejack	10	'sti:pljæk	n. 高空作业工人
 steeplejacks	10	'stiːp(ə)ldʒæk	n. 高空作业工人；尖塔修建工	vi. 修建尖顶；在高空做修建工作
-steeples	10	ˈsti:pəlz	n. （教堂的）尖塔( steeple的复数形式 )	v. （教堂的）尖塔( steeple的第三人称单数 )
+steeples	7	ˈsti:pəlz	n. （教堂的）尖塔( steeple的复数形式 )	v. （教堂的）尖塔( steeple的第三人称单数 )
 steeplifting	10	'sti:p,liftiŋ	(农具的)垂直提升
 steeply	6	'sti:pli	adv. 险峻地
 steepness	8	'sti:pnis	n. 险峻
-steeps	10	sti:ps	v. 浸, 泡( steep的第三人称单数 )
+steeps	3	sti:ps	v. 浸, 泡( steep的第三人称单数 )	n. 浸渍, 悬崖	a. 险峻的, 陡峭的, 急剧升降的, 夸大的	v. 浸, 泡
 steepy	10	'sti:pi	a. 险峻的
 steer	4	stiә	vt. 引导, 驾驶, 航行, 控制	vi. 驾驶, 掌舵, 行驶	n. 驾驶指示, 劝告
 steer a boat	4		驾驶船只
@@ -16529,7 +16529,7 @@ steer clear of	4		避开, 绕开
 steer for	4		驶向,驶往,前往…
 steerable	9		a. 易驾驶的, 易操纵的, 易改变位置的	[计] 可操纵的, 可控制的
 steerage	8	'stiәridʒ	n. 统舱, 掌舵, 操纵, 管理
-steered	10	stiəd	v. 驾驶( steer的过去式和过去分词 ); 操纵; 控制; 引导
+steered	4	stiəd	v. 驾驶( steer的过去式和过去分词 ); 操纵; 控制; 引导
 steerer	8		n. 驾驶者, 舵手, (美)(非正式)骗人去赌场者, 骗人去上当者, 骗人去妓院者
 steering	4	'stiәriŋ	n. 掌舵, 操纵, 指导
 steering column	4	ˈstiəriŋ ˈkɔləm	n. 驾驶杆
@@ -16538,7 +16538,7 @@ steering system	4	ˈstiəriŋ ˈsistəm	转向系统
 steering wheel	4	'stiәriŋ	[机] 轮船舵轮, 驾驶盘
 steerless	10	s'tɪəles	无舵的
 steerling	10	'stiәliŋ	小阉牛
-steers	8	stiəz	n. 阉公牛, 肉用公牛( steer的名词复数 )	v. 驾驶( steer的第三人称单数 ); 操纵; 控制; 引导
+steers	4	stiəz	n. 阉公牛, 肉用公牛( steer的名词复数 )	v. 驾驶( steer的第三人称单数 ); 操纵; 控制; 引导
 steershead	10	'stiәʃi:d	单花荷包牡丹
 steersman	10	'stiәzmәn	n. 舵手	[法] 司机, 轮机手, 操纵转向机的人
 steeve	10	sti:v	n. 装货吊杆	vt. 用吊杆装(货)入船舱
@@ -16613,11 +16613,11 @@ stem-winder	10	s'temw'aɪndər	n. 以转钮上发条的手表
 stemlike	10	s'temlaɪk	茎[柄]状的
 stemma	10	'stemә	n. 家系, 家谱, (昆虫的)单眼
 stemmata	10	ste'mətə	n. （昆虫的）侧单眼, 家系, 家谱( stemma的名词复数 ); 家谱, 血统
-stemmed	8	stemd	a. 有...茎的, 装有...柄的, 有...梗的, 去掉茎的, 去掉梗的
+stemmed	3	stemd	a. 有...茎的, 装有...柄的, 有...梗的, 去掉茎的, 去掉梗的
 stemmer	10	'stemә	n. 抽梗机, 去梗机, 抽梗工人, 炮棍, 导火线留孔针, 塞药棒, (非正式)乞丐
 stemmery	10	s'temərɪ	烟叶抽梗车间
 stemminess	10	'steminis	多梗[茎]的状态
-stemming	10	'stemiŋ	n. 炮泥；填塞物；大字式攀登法
+stemming	3	'stemiŋ	n. 炮泥；填塞物；大字式攀登法
 stemphylone	10	stem'filәun	葡柄菌素
 stemple	10	'stempl	n. 巷道横梁
 stempost	10	'stem,pәust	艏柱
@@ -16626,16 +16626,16 @@ stemware	9	'stemwєә	n. 高脚的器皿
 stemwinder	9	'stem'waində	n. 用转柄上发条的表; 〈俚〉第一流人物[东西] ; 烟斗管
 sten	9	sten	n. 斯特恩式轻机关枪
 stench	6	stentʃ	n. 恶臭, 臭气	v. (使)发恶臭
-stenches	10	stentʃiz	n. 臭气, 恶臭( stench的复数形式 )
+stenches	6	stentʃiz	n. 臭气, 恶臭( stench的复数形式 )	n. 恶臭, 臭气	v. (使)发恶臭
 stencil	7	'stensil	n. 模版, 蜡纸	vt. 用蜡纸印, 用模版印刷
 stencil-like	10	s'tensɪll'aɪk	模板型的
 stencile	10	'stensail	钢印
 stenciled	8	ˈstensəld	v. 用模板印（文字或图案）( stencil的过去式和过去分词 )
 stenciling	10	'stensәliŋ	镂花涂装
 stencilization	10	,stensilai'zeiʃәn	模版印刷
-stencilled	9	ˈstensəld	v. 用模板印（文字或图案）( stencil的过去式和过去分词 )
-stencilling	10	sten'səlɪŋ	v. 用模板印（文字或图案）( stencil的现在分词 ); 型版
-stencils	10	ˈstensəlz	n. 蜡纸( stencil的名词复数 ); （有图案或文字的）模板; 刻蜡纸者; 用模板印出的文字或图案	v. 用模板印（文字或图案）( stencil的第三人称单数 )
+stencilled	7	ˈstensəld	v. 用模板印（文字或图案）( stencil的过去式和过去分词 )
+stencilling	7	sten'səlɪŋ	v. 用模板印（文字或图案）( stencil的现在分词 ); 型版
+stencils	7	ˈstensəlz	n. 蜡纸( stencil的名词复数 ); （有图案或文字的）模板; 刻蜡纸者; 用模板印出的文字或图案	v. 用模板印（文字或图案）( stencil的第三人称单数 )
 stendhal	9	stæŋ'dɑ:l	n. 司汤达（又译斯丹达尔, 1783～1842, 法国小说家, 评论家马利亨利贝尔的笔名）
 stendomycin	10	,stendә'maisin	涂链霉素
 stenion	10	'steniɔn	狭穴(颅蝶颞合缝的最内点)
@@ -16650,7 +16650,7 @@ stenocoriasis	10	,stenәukә'raiәsis	瞳孔狭小
 stenodont	10	'stenәdɔnt	牙齿过细
 stenograph	10	'stenәgrɑ:f	n. 速记文字, 速记机	vt. 速记
 stenographer	8	stә'nɒgrәfә	n. 速记员
-stenographers	10	stəˈnɔgrəfəz	n. 速记员( stenographer的复数形式 )
+stenographers	8	stəˈnɔgrəfəz	n. 速记员( stenographer的复数形式 )
 stenographic	10	.stenә'græfik	a. 速记的, 利用速记的
 stenographically	10	stenәˊgræfikәli	adv. 速记地
 stenographs	10	'stenəɡrɑːf	n. 速记机；速记文字	vt. 速记
@@ -16714,7 +16714,7 @@ step-on	10	'stepɔn	adj. 一踩踏板就能打开的
 step-son	10	'stepsʌn	n. 过继的儿子, 继子
 stepan	8		n. (Stepan)人名；(塞)斯特潘；(俄、罗)斯捷潘
 stepbrother	8	'stepbrʌðә	n. 异父(母)兄弟	[法] 继父与其前妻所生的儿子, 继兄弟
-stepbrothers	10	ˈstepˌbrʌðəz	n. （继母与其前夫或继父与其前妻所生的）哥哥, 弟弟( stepbrother的复数形式 )
+stepbrothers	8	ˈstepˌbrʌðəz	n. （继母与其前夫或继父与其前妻所生的）哥哥, 弟弟( stepbrother的复数形式 )
 stepchild	10	'steptʃaild	n. 前夫(或前妻)所生子女	[法] 妻与前夫所生的孩子, 继子女
 stepchildren	9	ˈsteptʃɪldrən	n. 丈夫与其前妻或妻子与其前夫所生的孩子( stepchild的名词复数 )
 stepdame	10	'step,deim	n. 继母, 后娘
@@ -16722,7 +16722,7 @@ stepdaughter	7	'step,dɔ:tә	n. 妻与前夫所生的女儿, 夫与前妻所生�
 stepfamily	10	ˈstepfæməli	n. 有继父（或继母）的家庭
 stepfather	5	'step,fɑ:ðә	n. 继父	[法] 继父
 stepfatherland	10	'step,fɑ:ðәlәnd	[美]归化国
-stepfathers	10	ˈstepˌfɑ:ðəz	n. 继父( stepfather的复数形式 )
+stepfathers	5	ˈstepˌfɑ:ðəz	n. 继父( stepfather的复数形式 )	n. 继父	[法] 继父
 stephan	9		n. 斯蒂芬（男子名）
 stephane	9		n. 史蒂芬（男子名）
 stephanie	5		n. 斯蒂芬妮（女子名）
@@ -16736,25 +16736,25 @@ stephen	2	'sti:vn	n. 斯蒂芬（男子名）
 stephens	6		n. 斯蒂芬斯（地名）；史蒂芬斯（人名）
 stephenson	5	'sti:vnsn	n. 斯蒂芬森（姓氏）
 stepladder	8	'step.lædә	n. 活梯	[机] 梯子, 脚踏凳, 架梯
-stepladders	10	s'teplædərz	n. 活梯( stepladder的复数形式 )
+stepladders	8	s'teplædərz	n. 活梯( stepladder的复数形式 )	n. 活梯	[机] 梯子, 脚踏凳, 架梯
 stepmother	6	'step.mʌðә	n. 继母
-stepmothers	10	ˈstepˌmʌðəz	n. 继母( stepmother的复数形式 )
+stepmothers	6	ˈstepˌmʌðəz	n. 继母( stepmother的复数形式 )	n. 继母
 stepney	7	'stepni	n. 充气备用轮胎
 stepparent	7	'steppeәrәnt	n. 继父, 继母	[法] 继父
 stepparenting	10	'step,peərənt	n. 继父, 后爹；继母, 后妈
 steppe	7	step	n. 大草原
-stepped	7	stept	v. 踏；行走（step的过去式和过去分词）
+stepped	1	stept	v. 踏；行走（step的过去式和过去分词）	n. 步骤, 步, 步幅, 脚步声, 踏级, 步伐, 短距离, 步态, 手段, 等级	vt. 踏, 以步测量, 跨步, 使成阶梯状	vi. 跨步, 轻快地走, 跳舞, 踩, 踏上, 行走
 stepper	8	'stepә	n. 快马, 跳舞者, (美)(非正式)花很多时间参加社交活动的学生	[计] 步进
-steppes	10	s'teps	n. 干草原( steppe的复数形式 )
-stepping	6	'stepiŋ	[计] 步进式, 改变
-stepping stone	6	ˈstepiŋ stəun	n. 垫脚石, 跳板
+steppes	7	s'teps	n. 干草原( steppe的复数形式 )	n. 大草原
+stepping	1	'stepiŋ	[计] 步进式, 改变
+stepping stone	1	ˈstepiŋ stəun	n. 垫脚石, 跳板
 stepping-stone	10	'stepiŋ,stәun	n. 踏脚石, 进身之价
 steppingstone	10	'stepiŋ,stəun	n. 踏脚石，达到目的的手段
-steps	8		n. （楼外的）台阶；步伐；步幅；步数
+steps	1		n. （楼外的）台阶；步伐；步幅；步数
 stepsister	8	'stepsistә	n. 异父(母)姊妹
-stepsisters	10	ˈstepˌsistəz	n. （继父与其前妻或继母与其前夫所生的）姐姐, 妹妹( stepsister的复数形式 )
+stepsisters	8	ˈstepˌsistəz	n. （继父与其前妻或继母与其前夫所生的）姐姐, 妹妹( stepsister的复数形式 )
 stepson	7	'stepsʌn	n. 妻与前夫所生的儿子, 夫与前妻所生的儿子	[法] 妻与前夫所生的儿子, 继子
-stepsons	10	ˈstepsʌnz	n. 继子( stepson的复数形式 )
+stepsons	7	ˈstepsʌnz	n. 继子( stepson的复数形式 )	n. 妻与前夫所生的儿子, 夫与前妻所生的儿子	[法] 妻与前夫所生的儿子, 继子
 stepstone	10	'stepstәun	n. 楼梯石级
 steptoe	9	'step,təʊ	n. 竖趾丘；岩流竖趾丘	n. (Steptoe)人名；(英)斯特普托
 stepwise	7	'stepwaiz	a. 楼梯式的, 逐步的
@@ -16842,7 +16842,7 @@ stereoradar	10	,stiәriә'reidә	立体雷达
 stereoradiograph	10	,stiәriә'reidiәu^rɑ:f	立体放射线摄影图
 stereoregular	10	,stiәriә're^julә	有规立构的
 stereoregularity	10	,stiәriә,re^ju'læriti	立构规整性
-stereos	10	ˈstiəriəuz	n. 立体声( stereo的复数形式 ); 立体声音响器材
+stereos	4	ˈstiəriəuz	n. 立体声( stereo的复数形式 ); 立体声音响器材
 stereoscope	9	'stiәriәskәup	n. 体视镜	[医] 实体镜, 体视镜
 stereoscopic	8	.stiәriә'skɒpik	a. 体视镜的	[医] 实体镜的
 stereoscopically	10	stɪərɪəskɒ'pɪklɪ	adv. 实立体镜地
@@ -16865,7 +16865,7 @@ stereotomist	10	,stiәri'ɔtәmist	实体解剖师
 stereotomy	10	,stiәri'ɔtәmi	n. 实体物切割术
 stereotype	4	'stiәriәtaip	n. 铅版, 陈规, 老套	vt. 使用铅版, 把...印制成盲文, 套用老套, 使一成不变
 stereotyped	6	'steriәjtaipt	a. 用铅版印的, 老一套的, 套用老调的, 千篇一律的, 已成陈规的
-stereotypes	10	ˈsteriəˌtaɪps	n. 老套, 模式化的见解, 有老一套固定想法的人( stereotype的名词复数 )	v. 把…模式化, 使成陈规( stereotype的第三人称单数 )
+stereotypes	4	ˈsteriəˌtaɪps	n. 老套, 模式化的见解, 有老一套固定想法的人( stereotype的名词复数 )	v. 把…模式化, 使成陈规( stereotype的第三人称单数 )
 stereotypic	8	,sterɪəʊ'tɪpɪk	刻板的	定型的
 stereotypical	6	,steriə'tipikl	a. 典型的; 带有成见的
 stereotypically	8		adv. 带有成见地(stereotype的副词形式)
@@ -16886,17 +16886,17 @@ sterilant	10	'sterilәnt	止繁殖剂, 杀菌剂, 消毒剂
 sterile	5	'sterail	a. 不毛的, 不孕的, 无菌的, 贫瘠的, 无效的, 枯燥的	[医] 无菌的, 消毒的; 不育的
 sterilisation	8	ˌsterɪlaɪ'zeɪʃən	[医]绝育, 消毒, 灭菌
 sterilise	7	'sterɪlaɪz	vt. 使无用; 使无菌; 使绝育; 使贫瘠化
-sterilised	9		杀菌
+sterilised	7		杀菌
 steriliser	9	sterɪ'laɪzə	[医]消毒器, 灭菌器
 sterilitas	10	ste'rilitәs	不育(性), 不实(性)
 sterility	7	ste'riliti	n. 不毛, 不孕, 内容贫乏	[医] 不育, 不孕; 无菌
 sterilizability	10	sterilaizә'biliti	可消毒性
 sterilization	6	.sterәlai'zeiʃәn	n. 使成不毛, 无用状态, 杀菌, 绝育	[化] 消毒
 sterilize	6	'sterәlaiz	vt. 使成不毛, 使绝育, 杀菌, 使不起作用	[医] 灭菌, 消毒; 绝育
-sterilized	8	s'terəlaɪzd	v. 消毒( sterilize的过去式和过去分词 ); 使无菌; 使失去生育能力; 使绝育
+sterilized	6	s'terəlaɪzd	v. 消毒( sterilize的过去式和过去分词 ); 使无菌; 使失去生育能力; 使绝育
 sterilizer	9	'sterilaizә	n. 消毒者, 消毒器	[化] 杀菌器; 消毒器
-sterilizes	10	ˈsterɪlaɪziz	n. 消毒者, 消毒器( sterilize的名词复数 )	v. 消毒( sterilize的第三人称单数 ); 使无菌; 使失去生育能力; 使绝育
-sterilizing	10	s'terəlaɪzɪŋ	v. 消毒( sterilize的现在分词 ); 使无菌; 使失去生育能力; 使绝育
+sterilizes	6	ˈsterɪlaɪziz	n. 消毒者, 消毒器( sterilize的名词复数 )	v. 消毒( sterilize的第三人称单数 ); 使无菌; 使失去生育能力; 使绝育
+sterilizing	6	s'terəlaɪzɪŋ	v. 消毒( sterilize的现在分词 ); 使无菌; 使失去生育能力; 使绝育
 sterin	10	'sterin	硬脂酸甘油酯, 硬脂酸精
 sterling	4	'stә:liŋ	n. 英国货币, 标准纯银	a. 英国货币的, 标准纯银的, 含标准成分的
 sterling silver	4	ˈstə:liŋ ˈsilvə	n. 标准纯银（纯度为92。5%）
@@ -16917,7 +16917,7 @@ sternbergite	10	stɜ:n'bɜ:ɡaɪt	硫铁银矿
 sterncastle	10	'stɝn,kæsl	n. [造船]艉楼
 sterne	7		[人名] [英格兰人姓氏] 斯特恩 Stern的变体; [电影]星
 sterned	10	stə:n	n. 【天文学】船尾(星)座
-sterner	10	stɜ:n	stern（严厉的, 严峻的）的比较级形式
+sterner	7	stɜ:n	stern（严厉的, 严峻的）的比较级形式	[人名] [英格兰人姓氏] 斯特恩 Stern的变体; [电影]星
 sternite	10	s'tɜ:naɪt	腹片; 腹甲
 sternly	6	'stә:nli	adv. 严格地, 严肃地, 严厉地
 sternman	10	s'tɜ:nmæn	[体]赛艇尾桨手
@@ -16931,7 +16931,7 @@ sternopleura	10	stә:nә'pluәrә	(双翅目)腹侧板
 sternopleurite	10	stә:nә'pluәrait	腹侧片
 sternorhabdite	10	,stә:nɔ:'hæbdait	(膜翅目幼虫)产卵器
 sternpost	10	'stә:npәust	n. 船尾柱
-sterns	10	stə:nz	n. 苛刻的( stern的复数形式 ); 严格的; 严肃的; 严厉的
+sterns	5	stə:nz	n. 苛刻的( stern的复数形式 ); 严格的; 严肃的; 严厉的
 sternson	10	s'tɜ:nsʌn	n. 船尾龙骨肘材
 sterntrawler	10	'stә:n,trɔ:lә	船尾(滑道)拖网渔船
 sternum	7	'stә:nәm	n. 胸骨, 胸片, 胸板	[医] 胸骨; 腹板(昆虫)
@@ -16966,7 +16966,7 @@ stethidium	10	ste'θidiәm	胸部
 stethometer	10	ste'θɔmitә	胸围计(胸廓张度计)
 stethophone	10	'steθәfәun	胸音传播器
 stethoscope	7	'steθәskәup	n. 听诊器	vt. 用听诊器诊断
-stethoscopes	10	ˈsteθəˌskəʊps	n. 听诊器( stethoscope的复数形式 )
+stethoscopes	7	ˈsteθəˌskəʊps	n. 听诊器( stethoscope的复数形式 )
 stethoscopic	10	.steθә'skɒpik	a. 听诊器的	[医] 听诊器的
 stethoscopist	10	ste'θɔskəpist	n. 擅长听诊的医生；能熟练使用金属探伤器的人
 stethoscopy	10	ste'θɒskәpi	n. 听诊, 听诊法	[医] 听诊器检查
@@ -16978,7 +16978,7 @@ steubenville	10	'stju:bənvil	n. 斯托本维尔（美国俄亥俄州东部城�
 steve	3		n. 史蒂夫（男子名）
 stevedorage	10	,sti:vi'dɔreidʒ	码头工人搬运费
 stevedore	8	'sti:vәdɒ:	n. 装卸工, 码头工, 脚夫	vi. 装载货物	vt. 装货于
-stevedores	10	ˈsti:vidɔ:z	n. 码头装卸工人, 搬运工( stevedore的复数形式 )
+stevedores	8	ˈsti:vidɔ:z	n. 码头装卸工人, 搬运工( stevedore的复数形式 )
 steven	4	'sti:vn	n. 史蒂文（男子名）
 stevenage	7	'sti:vənidʒ	n. 斯蒂夫尼奇（英国东南赫特福德郡北部城镇）
 stevens	5	'sti:vnz	n. 史蒂文斯（姓氏）
@@ -16992,17 +16992,17 @@ stew	5	stju:	n. 炖, 烦恼, 热浴, 妓院, 鱼塘	vi. 炖, 焖, 忧虑	vt. 炖
 stew oneself	5		忧心如焚,心急如火
 steward	4	'stju:wәd	n. 管理人, 招待员, 管家, 乘务员	[经] 轮船, 飞机的服务员, (财务)管理员
 stewardess	7	'stju:wәdis	n. 空中小姐, 女管理人, 女管家
-stewardesses	10	ˈstu:ədɪsiz	n. （飞机上的）女服务员, 空中小姐( stewardess的复数形式 )
-stewards	10	stjuədz	n. （轮船、飞机等的）乘务员( steward的复数形式 ); （俱乐部、旅馆、工会等的）管理员; （大型活动的）组织者; （
+stewardesses	7	ˈstu:ədɪsiz	n. （飞机上的）女服务员, 空中小姐( stewardess的复数形式 )
+stewards	4	stjuədz	n. （轮船、飞机等的）乘务员( steward的复数形式 ); （俱乐部、旅馆、工会等的）管理员; （大型活动的）组织者; （
 stewardship	6	'stju:wәdʃip	n. steward的职务, 管理工作
 stewart	3	'stjuәt	n. 斯图尔特（男子名）
 stewart island	3		斯图尔特岛(新西兰岛屿)
 stewartite	10	'stju:ә,tait	斜磷锰矿
 stewbum	10	'stju:bæm	n. 酒鬼
-stewed	8	stju:d	a. 炖煮的, (非正式)喝醉酒的
+stewed	5	stju:d	a. 炖煮的, (非正式)喝醉酒的
 stewpan	10	'stju:pæn	n. 炖锅
 stewpot	9	'stju:pɒt	n. 炖锅
-stews	10	stju:z	n. 炖煮的菜肴( stew的名词复数 ); 烦恼, 焦虑	v. 炖( stew的第三人称单数 ); 煨; 思考; 担忧
+stews	5	stju:z	n. 炖煮的菜肴( stew的名词复数 ); 烦恼, 焦虑	v. 炖( stew的第三人称单数 ); 煨; 思考; 担忧
 stey	10	stei	[苏]=steep
 steyn	9		n. (Steyn)人名；(英、南非)斯泰恩
 stg	8		abbr. 射击游戏（Shooting Game）；系统与科技事业部（System & Technology Group）
@@ -17080,27 +17080,27 @@ stickball	8	ˈstɪkbɔ:l	n. <美>棍子球（孩子们在街巷内玩的一种�
 sticker	4	'stikә	n. 屠夫, 尖刀, 刺, 芒, 尖物, 携带尖刀者, 张贴物, 滞销品, (非正式)难题	[经] 呆滞商品
 sticker price	4	ˈstɪkə prais	n. 标价, 定价
 sticker shock	4	ˈstɪkə ʃɔk	n. 这是一个美国术语; 直译是“标签震惊”; 也就是“看了标签上的价钱后震惊不已”; 形容定价太高。
-stickers	10	ˈstɪkəz	n. 有背胶的标签( sticker的复数形式 ); 坚持不懈的人, 锲而不舍的人
+stickers	4	ˈstɪkəz	n. 有背胶的标签( sticker的复数形式 ); 坚持不懈的人, 锲而不舍的人
 stickfuls	10	'stɪkfʊl	n. 【印刷】(排字盘)一满盘；一满盘排字量
 stickhandle	10	'stik,hændl	vi. [体育]用棍击球
 stickhandler	10	'stik,hændlə	n. (冰球、曲棍球等)善于用球棍的运动员[亦作 stick handler]
-stickier	10	ˈstikiə	a. 粘性的( sticky的比较级 ); 潮湿的; 闷热的; 难对付的
+stickier	4	ˈstikiə	a. 粘性的( sticky的比较级 ); 潮湿的; 闷热的; 难对付的
 stickily	10	'stikili	adv. 粘的；粘乎乎地
 stickiness	8	'stikinis	n. 粘性, 胶粘
-sticking	6	'stikiŋ	a. 粘的, 有粘性的	[计] 坚持性
-sticking point	6		顶住点, 关键, 症结
+sticking	2	'stikiŋ	a. 粘的, 有粘性的	[计] 坚持性
+sticking point	2		顶住点, 关键, 症结
 stickingplace	10	ˊstikiŋpleis	n. 黏贴处
 stickingplaster	10	ˊstikiŋplaːstә	n. 黏胶布
 stickit	10	'stikit	(事物、产品等) 不完全的, (做事)失败的
 stickjaw	10	'stikdʒɒ:	n. 粘牙的食品
 stickle	10	'stikl	vi. 为小事争吵, 固执己见, 犹豫, 强词夺理
 stickleback	8	'stiklbæk	n. 刺鱼
-sticklebacks	10	ˈstik(ə)lbæks	n. 棘鱼( stickleback的复数形式 )
+sticklebacks	8	ˈstik(ə)lbæks	n. 棘鱼( stickleback的复数形式 )
 stickled	10	ˈstikld	v. 坚持己见( stickle的过去式和过去分词 )
 stickler	7	'stiklә	n. 坚持要求某种品质的人, 坚持要求一丝不苟者, 难题, 费解的事物
 sticklerite	10	'stiklә,rait	锂磷锰石
-sticklers	10	ˈstɪkləz	n. 坚持…的人( stickler的复数形式 )
-stickling	10	ˈstiklɪŋ	v. 坚持己见( stickle的现在分词 )
+sticklers	7	ˈstɪkləz	n. 坚持…的人( stickler的复数形式 )
+stickling	10	ˈstiklɪŋ	v. 坚持己见( stickle的现在分词 )	vi. 为小事争吵, 固执己见, 犹豫, 强词夺理
 stickman	10	s'tɪkmæn	n. <俚>赌场筹码管理人, 曲棍球手
 stickpin	9	'stikpin	n. 领带夹
 stickpins	10	'stɪkpɪn	n. 领带夹（指插于领带上的装饰别针）
@@ -17117,38 +17117,38 @@ sticky tape	4	ˈstiki teip	n. 胶带
 sticky wicket	4	ˈstiki ˈwikit	n. （板球）因雨后迅速晒干而很难进行
 stickybeak	10	'stikibi:k	n. 爱管闲事
 stied	10	staɪ	vt. 关入猪栏	n. 猪圈；妓院	vi. 住在猪圈里
-sties	10	staɪz	n. 猪圈( sty的名词复数 ); 肮脏的屋子[住所]; 睑腺炎, 麦粒肿
+sties	8	staɪz	n. 猪圈( sty的名词复数 ); 肮脏的屋子[住所]; 睑腺炎, 麦粒肿
 stiff	4	stif	a. 坚硬的, 严厉的, 呆板的, 生硬的, 刚强的, 强烈的, 粘的, 稠的, 艰难的	n. 死尸, 醉鬼, 钞票	vt. 不肯付...小费
 stiff upper lip	4		不露感情, 坚定
 stiff-backed	10	'stɪf'bækt	高傲
 stiffen	5	'stifn	vt. 使变硬, 使僵硬, 使顽强, 使严厉	vi. 变粘, 变硬, 变强烈
-stiffened	8	ˈstɪfənd	n. 加强的	v. （使）变硬, （使）强硬( stiffen的过去式和过去分词 )
+stiffened	5	ˈstɪfənd	n. 加强的	v. （使）变硬, （使）强硬( stiffen的过去式和过去分词 )
 stiffener	9	'stifnә	n. 使坚硬的人, 加固物, 加强板, 支肋, 强壮剂, 兴奋剂	[化] 加强件; 加强肋
-stiffening	9	'stifniŋ	[化] 加劲
-stiffens	10	ˈstɪfənz	v. （使）变硬, （使）强硬( stiffen的第三人称单数 )
+stiffening	5	'stifniŋ	[化] 加劲
+stiffens	5	ˈstɪfənz	v. （使）变硬, （使）强硬( stiffen的第三人称单数 )
 stiffly	5	'stifli	adv. 呆板地, 顽固地, 僵硬地
 stiffness	6	'stifnis	n. 坚硬, 呆板, 刻板	[医] 强直, 僵硬
-stiffs	10	stɪf	a. 呆板的；坚硬的；严厉的；拘谨的；拘谨的	adv. 僵硬地；彻底地	n. 死尸；令人讨厌者；流通票据；劳动者	vt. 亏待侍者等
+stiffs	4	stɪf	a. 呆板的；坚硬的；严厉的；拘谨的；拘谨的	adv. 僵硬地；彻底地	n. 死尸；令人讨厌者；流通票据；劳动者	vt. 亏待侍者等
 stifle	5	'staifl	vt. 使窒息, 抑止, 扼杀	vi. 窒息, 被扼杀
-stifled	8		堵
+stifled	5		堵
 stifler	10	'staiflә	窒息物, 绞索
-stifles	10	ˈstaiflz	v. （使）窒息, （使）窒闷( stifle的第三人称单数 ); 镇压, 遏制
-stifling	7	'staifliŋ	a. 令人窒息的, 发闷的
+stifles	5	ˈstaiflz	v. （使）窒息, （使）窒闷( stifle的第三人称单数 ); 镇压, 遏制
+stifling	5	'staifliŋ	a. 令人窒息的, 发闷的
 stigma	5	'stigmә	n. 耻辱, 污名, 烙印	[医] 柱头; 小孔, 眼点; 气孔; 小斑; 特征
-stigmas	10	s'tɪɡməz	n. 耻辱的标记, 瑕疵( stigma的名词复数 )
+stigmas	5	s'tɪɡməz	n. 耻辱的标记, 瑕疵( stigma的名词复数 )
 stigmata	8		[医] 柱头; 小孔, 眼点; 气孔; 小斑; 特征
 stigmatic	10	stig'mætik	a. 污辱的, 有烙印的, 丑恶的	[医] 柱头的; 小孔的, 眼点的; 气孔的; 小斑的; 特征的
 stigmatiferous	10	,sti^mә'tifәrәs	具气门的
 stigmatiform	10	'sti^mætifɔ:m	眼点形
 stigmatise	8	'stɪgmətaɪz	vt. 使受耻辱, 指责, 污辱
-stigmatised	9	'stiɡmətaiz	v. 使……蒙上污名
+stigmatised	8	'stiɡmətaiz	v. 使……蒙上污名
 stigmatism	10	'sti^mәtizm	n. 有小斑(状态),有圣疤, 折光正常
 stigmatist	10	'stiɡmətist	n. 【宗教】有圣疤者
 stigmatization	8		[医] 斑痕形成; 瘀斑形成; 特征发生
 stigmatize	7	'stigmәtaiz	vt. 打烙印, 诬蔑
-stigmatized	8	ˈstɪgməˌtaɪzd	v. 使受耻辱, 指责, 污辱( stigmatize的过去式和过去分词 )
-stigmatizes	10	ˈstɪgməˌtaɪziz	v. 使受耻辱, 指责, 污辱( stigmatize的第三人称单数 )
-stigmatizing	9	ˈstɪgməˌtaɪzɪŋ	v. 使受耻辱, 指责, 污辱( stigmatize的现在分词 )
+stigmatized	7	ˈstɪgməˌtaɪzd	v. 使受耻辱, 指责, 污辱( stigmatize的过去式和过去分词 )
+stigmatizes	7	ˈstɪgməˌtaɪziz	v. 使受耻辱, 指责, 污辱( stigmatize的第三人称单数 )
+stigmatizing	7	ˈstɪgməˌtaɪzɪŋ	v. 使受耻辱, 指责, 污辱( stigmatize的现在分词 )
 stigmator	10	'sti^mætә	象散校正装置
 stigmatose	10	'sti^mәtәus	a. 有小斑的
 stilb	10	stilb	(光学)熙提(亮度单位, 等于每平方公分一烛光的强度)
@@ -17160,11 +17160,11 @@ stilbene	10	'stilbi:n	芪, 1,2-二苯乙烯, 均二苯代乙烯
 stilbestrol	10	stil'bestrɔl	已烯雌酚
 stilbite	10	'stilbait	辉沸石
 stile	6	'stail	n. 墙两边的阶梯
-stiles	9		n. 斯泰尔斯（姓氏）
+stiles	6		n. 斯泰尔斯（姓氏）
 stiletto	7	sti'letәu	n. 短剑, 钻孔锥	[电] 机载探测地面雷达电子系统
 stilettoed	10	stɪ'letəʊ	n. 匕首；小剑；细高跟女鞋
 stilettoing	10	stɪ'letəʊ	n. 匕首；小剑；细高跟女鞋
-stilettos	10	stɪˈletəʊz	n. 短剑( stiletto的名词复数 ); 细高跟鞋; 打眼锥
+stilettos	7	stɪˈletəʊz	n. 短剑( stiletto的名词复数 ); 细高跟鞋; 打眼锥
 still	1	stil	n. 蒸馏室, 寂静, 剧照	v. 蒸馏, (使)平静, (使)静止	a. 静止的, 不动的, 静寂的, 不起泡的, 静物摄影的	adv. 仍然, 更, 静止地
 still and all	1		尽管如此,然而,不过
 still down	1		静下来,停下来
@@ -17178,18 +17178,18 @@ still-life	10	'stil'laif	a. 静物的; 静物画(或照)的
 still-room	10	s'tɪlr'u:m	n. 蒸馏室, 储藏室
 stillage	10	'stilidʒ	n. 酿酒厂的放桶台, 釜馏物
 stillbirth	8	'stilbә:θ	n. 死产, 死胎	[医] 死产
-stillbirths	10	ˈstɪlˌbɜ:θs	n. 死产( stillbirth的复数形式 )
+stillbirths	8	ˈstɪlˌbɜ:θs	n. 死产( stillbirth的复数形式 )	n. 死产, 死胎	[医] 死产
 stillborn	7	'stilbɒ:n	a. 生下来已死的, 死产的	[医] 死产的
-stilled	9		vt.& vi. （使某物）平静下来, 安静（still的过去式与过去分词形式）
+stilled	1		vt.& vi. （使某物）平静下来, 安静（still的过去式与过去分词形式）
 stillhouse	10	'stilhaus	n. 蒸馏室；酒厂
 stilliards	10	'stiliәdz	存坯架, 运坯架
 stillicide	10	'stilә,said	滴液, 慢滴
 stillicidium	10	,stili'sidiәm	滴流
 stilliform	10	'stilifɔ:m	水滴状的
 stilligout	10	'stili,^aut	点滴管
-stilling	10	'stiliŋ	釜馏
+stilling	1	'stiliŋ	釜馏
 stillness	5	'stilnis	n. 静止, 沉静
-stills	10	stilz	n. 平静( still的名词复数 ); （电影片中某一镜头的）剧照; [摄影术]静止摄影; （制酒的）蒸馏器
+stills	1	stilz	n. 平静( still的名词复数 ); （电影片中某一镜头的）剧照; [摄影术]静止摄影; （制酒的）蒸馏器
 stillstand	10	s'tɪlstænd	静衡的; 停变期
 stilly	10	'stili	a. 不动的, 平静的	adv. 静静地, 默默地
 stilpnomelane	10	stɪlpnəʊ'melæn	黑硬绿泥石
@@ -17199,27 +17199,27 @@ stilt-walker	10	stɪlt ˈwɔ:kə	n. 踩高跷的人
 stilted	7	'stiltid	a. 踏上高跷的, 虚饰的, 夸大的, 夸张的, 呆板的, 不自然的, 做作的
 stilting	10	stɪlt	n. 高跷；支柱, 支撑物	vt. 使踏上高跷
 stilton	8	'stiltәn	n. 斯第尔顿奶酪
-stilts	10	stɪlts	n. （支撑建筑物高出地面或水面的）桩子, 支柱( stilt的复数形式 ); 高跷
+stilts	7	stɪlts	n. （支撑建筑物高出地面或水面的）桩子, 支柱( stilt的复数形式 ); 高跷
 stilus	10	'stilәs	通管丝, 管心针
 stime	10	staim	[苏、爱]少量, 一点点, 少许, 一瞥
 stimson	9	'stimsn	斯廷森(姓氏)
 stimulant	6	'stimjulәnt	a. 兴奋性的, 激励的, 鼓舞的	n. 兴奋剂, 酒精饮料
 stimulate	3	'stimjuleit	vt. 刺激, 激励, 鼓舞	vi. 起刺激作用
-stimulated	7		a. 受激的
-stimulates	10	ˈstimjuleits	v. 刺激( stimulate的第三人称单数 ); 激励; 使兴奋; 起兴奋作用, 起刺激作用, 起促进作用
-stimulating	5	'stimjuleitiŋ	a. 刺激的, 有刺激性的
+stimulated	3		a. 受激的
+stimulates	3	ˈstimjuleits	v. 刺激( stimulate的第三人称单数 ); 激励; 使兴奋; 起兴奋作用, 起刺激作用, 起促进作用
+stimulating	3	'stimjuleitiŋ	a. 刺激的, 有刺激性的
 stimulation	4	.stimju'leiʃәn	n. 刺激, 激励, 鼓舞	[医] 兴奋, 刺激
 stimulative	8	'stimjulәtiv	n. 刺激, 促进因素	a. 刺激的, 促进的
 stimulator	7	'stimjuleitә	[医] 刺激质; 刺激器
 stimulatory	9		a. 刺激, 激励, 激发, 鼓舞, 促进, 鼓励, 起刺激作用
-stimuli	8		剌激, 剌激物, 促进因素, 动因	[医] 刺激特, 刺激
+stimuli	3		剌激, 剌激物, 促进因素, 动因	[医] 刺激特, 刺激
 stimulin	10	'stimjulin	n. 鼓励, 刺激物
 stimulus	3	'stimjulәs	n. 刺激, 激励, 刺激品	[医] 刺激特, 刺激
 stimy	10	'staimi	n. [高尔夫]妨碍球	v. 妨碍, 阻挠
 sting	5	stiŋ	n. 叮, 刺痛, 刺激, 讽刺	vt. 叮, 刺痛, 刺激, 使苦恼	vi. 叮, 刺痛
 stingbull	10	stɪŋ'bʊl	锯鮋
 stinger	7	'stiŋә	n. 刺激者, 讽刺者
-stingers	10	'stɪŋə	n. 讽刺者；好讽刺人的人；有刺的动物；鸡尾酒	n. (Stinger)人名；(英)斯廷杰
+stingers	7	'stɪŋə	n. 讽刺者；好讽刺人的人；有刺的动物；鸡尾酒	n. (Stinger)人名；(英)斯廷杰
 stingfish	10	'stiŋfiʃ	n. [鱼类]毒鲉；鲉；锯鲉
 stingier	10	ˈstɪndʒi:ə	a. 小气的, 吝啬的( stingy的比较级 )
 stingiest	9		a. 小气的, 吝啬的( stingy的最高级 )
@@ -17227,7 +17227,7 @@ stinginess	9		n. 吝啬
 stinging	6	'stiŋiŋ	a. 刺人的, 刺一般的, 激烈的
 stingo	10	'stiŋgәu	n. (高酒度)啤酒, 烈性麦芽酒
 stingray	7	'stiŋrei	n. [鱼]黄貂鱼
-stingrays	10	ˈstiŋreiz	n. 黄貂鱼( stingray的复数形式 )
+stingrays	7	ˈstiŋreiz	n. 黄貂鱼( stingray的复数形式 )	n. [鱼]黄貂鱼
 stingy	7	'stindʒi	a. 小气的, 吝啬的, 缺乏的, 有刺的
 stink	5	stiŋk	n. 臭味, 臭气	vi. 发臭味, 名声臭	vt. 用臭味赶
 stinkaroo	10	,stiŋkә'ru:	(pl. stinkaroos ) [俚](电影等)很坏的东西
@@ -17235,24 +17235,24 @@ stinkball	10	'stiŋkbɒ:l	n. 臭弹
 stinkbird	10	s'tɪŋkbɜ:d	臭鸟
 stinkbug	10	'stiŋkbʌg	n. 蝽
 stinker	8	'stiŋkә	n. 发恶臭之人, 臭鬼
-stinking	7	'stiŋkiŋ	a. 发恶臭的, 非常讨厌的, 烂醉如泥的
+stinking	5	'stiŋkiŋ	a. 发恶臭的, 非常讨厌的, 烂醉如泥的
 stinko	10	'stiŋkәu	a. 喝醉了的, 有气味的, 讨厌的, 蹩脚的
 stinkometer	10	stiŋ'kɔmitә	(鱼)鲜度测定仪
-stinks	10	stɪŋk	v. 散发出恶臭( stink的第三人称单数 ); 发臭味; 名声臭; 糟透
+stinks	5	stɪŋk	v. 散发出恶臭( stink的第三人称单数 ); 发臭味; 名声臭; 糟透
 stinkstone	10	'stiŋkstәun	n. 臭石
 stinkumnasty	10	,stiŋkum'nɑ:sti	硫醇
 stinkweed	10	'stiŋkwi:d	n. 曼陀罗, 发出臭味的植物, 望江南羊豆角
 stinky	7	'stiŋki	a. 发恶臭的
 stint	5	stint	vt. 节省, 限制, 停止	vi. 节约	n. 吝惜, 节约, 限额
-stints	10	stɪnts	n. 定额工作( stint的名词复数 ); 定量; 限额; 慷慨地做某事
+stints	5	stɪnts	n. 定额工作( stint的名词复数 ); 定量; 限额; 慷慨地做某事
 stipate	10	'stipeit	拥挤的, 密集的
 stipe	10	staip	n. 柄, 叶柄, 菌柄	[医] 叶柄
 stipel	10	'staipl	n. 小托叶
 stipellate	10	stai'pelit	具小托叶的
 stipend	6	'staipend	n. 薪金, 定期生活津贴	[经] 薪水
-stipendiaries	10	ˈstaipendjəriz	n. 领薪金者, 受俸给者( stipendiary的名词复数 )
+stipendiaries	8	ˈstaipendjəriz	n. 领薪金者, 受俸给者( stipendiary的名词复数 )
 stipendiary	8	stai'pendiәri	a. 薪金的, 领薪金的	n. 领薪金者
-stipends	10	ˈstaɪˌpendz	n. （尤指牧师的）薪俸( stipend的复数形式 )
+stipends	6	ˈstaɪˌpendz	n. （尤指牧师的）薪俸( stipend的复数形式 )
 stipes	10	'staipi:z	n. 昆虫的茎节
 stipitate	10	'stipәteit	具柄的, 由小叶柄支持的
 stipites	10	'stipiti:z	茎节
@@ -17261,13 +17261,13 @@ stipitocardinal	10	,stipitә'kɑ:dinәl	茎轴节的
 stipodema	10	,stipә'di:mә	上唇内突
 stipolac	10	'stipә,læk	四碘波拉克, 四碘酚酞钠(造影剂)
 stipple	8	'stipl	n. 点刻法, 点画, 点彩	vt. 点刻, 点画, 点彩
-stippled	9	ˈstɪpəld	v. 加点、绘斑, 加粒( stipple的过去式和过去分词 ); （把油漆、水泥等的表面）弄粗糙
-stipples	10	ˈstɪpəlz	v. 加点、绘斑, 加粒( stipple的第三人称单数 ); （把油漆、水泥等的表面）弄粗糙
+stippled	8	ˈstɪpəld	v. 加点、绘斑, 加粒( stipple的过去式和过去分词 ); （把油漆、水泥等的表面）弄粗糙
+stipples	8	ˈstɪpəlz	v. 加点、绘斑, 加粒( stipple的第三人称单数 ); （把油漆、水泥等的表面）弄粗糙
 stipular	10	'stipjulә	a. 托叶的, 有托叶的, 生在托叶上的
 stipulate	5	'stipjuleit	v. 规定, 保证
-stipulated	7	ˈstipjuleit	vt.& vi. 规定; 约定	a. [法]合同规定的
-stipulates	10	ˈstɪpjəˌleɪts	n. （尤指在协议或建议中）规定, 约定, 讲明（条件等）( stipulate的名词复数 ); 规定, 明确要求	v. （尤指在协议或建议中）规定, 约定, 讲明（条件等）( stipulate的第三人称单数 ); 规定, 明确要求
-stipulating	10	ˈstɪpjəˌleɪtɪŋ	v. （尤指在协议或建议中）规定, 约定, 讲明（条件等）( stipulate的现在分词 ); 规定, 明确要求
+stipulated	5	ˈstipjuleit	vt.& vi. 规定; 约定	a. [法]合同规定的
+stipulates	5	ˈstɪpjəˌleɪts	n. （尤指在协议或建议中）规定, 约定, 讲明（条件等）( stipulate的名词复数 ); 规定, 明确要求	v. （尤指在协议或建议中）规定, 约定, 讲明（条件等）( stipulate的第三人称单数 ); 规定, 明确要求
+stipulating	5	ˈstɪpjəˌleɪtɪŋ	v. （尤指在协议或建议中）规定, 约定, 讲明（条件等）( stipulate的现在分词 ); 规定, 明确要求
 stipulation	6	.stipju'leiʃәn	n. 约束, 约定, 契约	[经] 订定, 规定, 条款
 stipulator	10	'stipjuleitә	n. 订约者, 规定者	[法] 约定书, 规定者, 订定者
 stipulatory	10	'stipjulətəri	n. 合同的, 规定的, 条款的
@@ -17285,7 +17285,7 @@ stir up mud	3		张扬丑闻,揭人隐私
 stir up trouble	2		兴风作浪
 stir-crazy	10	ˈstɜ:ˌkreɪzi:	a. 因长期禁闭而发疯的
 stir-fried	10	stə: fraid	a. 用旺火炒的	v. 用旺火煸, 用旺火炒( stir-fry的过去式和过去分词 )
-stir-fries	10	stə: fraɪz	n. 用旺火煸, 用旺火炒( stir-fry的复数形式 )	v. 用旺火煸, 用旺火炒( stir-fry的第三人称单数 )
+stir-fries	7	stə: fraɪz	n. 用旺火煸, 用旺火炒( stir-fry的复数形式 )	v. 用旺火煸, 用旺火炒( stir-fry的第三人称单数 )
 stir-fry	7	ˈstɜ:ˌfraɪ	v. 用旺火煸, 用旺火炒	n. 炒出来的菜, 炒菜
 stir-frying	10	s'tɜ:rfr'aɪɪŋ	v. 用旺火煸, 用旺火炒( stir-fry的现在分词 )
 stirabout	10	'stә:rәbaut	n. 麦片(或玉米)粥, 吵闹, 活动分子
@@ -17300,22 +17300,22 @@ stirlingshire	9	'stə:liŋʃiə	n. 斯特灵郡（英国地名）
 stirp	10	stә:p	n. 血统	[医] 后裔, 种系, 种族; 树桩; 茎枝
 stirpiculture	10	'stә:pikʌltʃә	n. 优生法	[医] 优种繁殖法
 stirps	10	'stә:ps	n. 种族, 祖先	[法] 家系, 血统, 族
-stirred	10	stə:d	v. （使）移动( stir的过去式和过去分词 ); 搅拌; （使）行动; （使）微动
+stirred	2	stə:d	v. （使）移动( stir的过去式和过去分词 ); 搅拌; （使）行动; （使）微动
 stirrer	8	'stә:rә	n. 搅拌者, 搅拌器	[化] 搅拌器
-stirrers	10	ˈstə:rəz	n. 喜欢制造事端的人, （尤指）好播弄是非者( stirrer的复数形式 )
-stirring	6	'stә:riŋ	a. 活跃的, 忙碌的, 激动人心的	[化] 调和; 搅拌
-stirrings	10	'stɜ:rɪŋz	n. （感情、想法或发展的）开始( stirring的复数形式 ); 出现; 萌动; 酝酿
+stirrers	8	ˈstə:rəz	n. 喜欢制造事端的人, （尤指）好播弄是非者( stirrer的复数形式 )
+stirring	2	'stә:riŋ	a. 活跃的, 忙碌的, 激动人心的	[化] 调和; 搅拌
+stirrings	2	'stɜ:rɪŋz	n. （感情、想法或发展的）开始( stirring的复数形式 ); 出现; 萌动; 酝酿
 stirrup	7	'stә:rәp	n. 马镫, 镫具, U形物	[化] 钢箍
-stirrups	10	s'tɪrəps	n. 马蹬( stirrup的复数形式 )
-stirs	10	stə:z	v. （使）移动( stir的第三人称单数 ); 搅拌; （使）行动; （使）微动
+stirrups	7	s'tɪrəps	n. 马蹬( stirrup的复数形式 )	n. 马镫, 镫具, U形物	[化] 钢箍
+stirs	2	stə:z	v. （使）移动( stir的第三人称单数 ); 搅拌; （使）行动; （使）微动
 stishovite	10	'stiʃә,vait	超石英(比重为4.2的高压变体石英)
 stitch	4	stitʃ	n. 一针, 疼痛, 针法, 碎布条, 针脚	v. 缝, 缝合, 装订
 stitch up	4		缝合,缝起来
 stitch-up	10	stitʃ ʌp	缝补
-stitched	8	stitʃt	v. 缝, 缝补, 缝合( stitch的过去式和过去分词 ); [引申]把某物连在一起
+stitched	4	stitʃt	v. 缝, 缝补, 缝合( stitch的过去式和过去分词 ); [引申]把某物连在一起
 stitcher	9	'stitʃә	钉书机
 stitchery	9	'stitʃәri	针线活, [pl. ]刺绣品
-stitching	7	'stitʃiŋ	[机] 缀缝熔接, 柄, 货; 库存的, 现有的; 买进, 装柄, 储藏
+stitching	4	'stitʃiŋ	[机] 缀缝熔接, 柄, 货; 库存的, 现有的; 买进, 装柄, 储藏
 stitchwork	10	'stitʃwә:k	n. 刺绣, 缝纫
 stithy	10	'stiði	n. 铁砧, 打铁铺
 stive	10	staiv	粉末, 粉尘
@@ -17328,7 +17328,7 @@ stnd	10	'est'i:'end'i:	abbr. stained 有瑕疵的，有污点的
 stoa	10	'stәuә	n. 拱廊, 柱廊
 stoadite	10	'stәuәdait	一种含钨钼镍的硬合金钢
 stoat	8	stәut	n. 白鼬
-stoats	10	stəuts	n. 白鼬( stoat的复数形式 )
+stoats	8	stəuts	n. 白鼬( stoat的复数形式 )	n. 白鼬
 stoccado	10	stɒ'kɑ:dəʊ	n. <古>（用剑、矛等）刺, 戳; 以轻剑刺入
 stochastic	8	stәu'kæstik	a. 随机的	[计] 随机的
 stock	1	stɒk	n. 树干, 祖先, 血统, 原料, 备料, 库存, 牲畜, 股票, 股份, 保留剧目	a. 存货的, 常备的, 平凡的, 普通的, 股票的, 保留剧目的, 繁殖用的	vt. 装把手于, 进货, 备有, 放牧	vi. 出新芽, 备货, 囤积
@@ -17344,7 +17344,7 @@ stock market forecast	3		股市行情预测
 stock market index	2	stɔk ˈmɑ:kit ˈindeks	股市指数
 stock play	1		保留剧目;老码戏
 stock purchase plan	3	stɔk ˈpə:tʃəs plæn	职工优先购股办法
-stock raising	5		畜牧业
+stock raising	1		畜牧业
 stock share	1		股票,股份
 stock still	1		完全静止,一动不动
 stock subject	1		陈腐的题材
@@ -17357,20 +17357,20 @@ stock-cars	10	'stɔk,kɑ:	n. 比赛汽车；家畜车
 stock-jobber	10	s'tɒkdʒ'ɒbər	n. 股票经纪人
 stock-take	10	'stɔkteik	n. 盘点
 stockade	8	stɒ'keid	n. 栅栏, 围起的地方	vt. 用栅栏围住
-stockaded	10	stɒ'keɪd	n. 栅栏；围起的地方	vt. 用栅栏围住；用栅栏防卫
-stockades	10	stɔˈkeɪdz	n. （防御用的）栅栏, 围桩( stockade的名词复数 )
-stockading	10	stɒ'keɪd	n. 栅栏；围起的地方	vt. 用栅栏围住；用栅栏防卫
+stockaded	8	stɒ'keɪd	n. 栅栏；围起的地方	vt. 用栅栏围住；用栅栏防卫
+stockades	8	stɔˈkeɪdz	n. （防御用的）栅栏, 围桩( stockade的名词复数 )
+stockading	8	stɒ'keɪd	n. 栅栏；围起的地方	vt. 用栅栏围住；用栅栏防卫
 stockage	10	'stɔkidʒ	贮藏
 stockateer	10	,stɔkә'tiә	[俚]推销或强销不可靠股票的经纪人
 stockboy	10	'stɔkbɔi	n. 货品管理员; 理货勤杂工（等于stock boy）
 stockbreeder	10	'stɔkbri:dә(r)	n. 畜产业者
 stockbreeding	10	'stɒkbri:diŋ	n. 畜牧业
 stockbroker	5	'stɒk.brәukә	n. 股票经纪人
-stockbrokers	10	ˈstɔkˌbrəʊkəz	n. 股票经纪人( stockbroker的复数形式 )
+stockbrokers	5	ˈstɔkˌbrəʊkəz	n. 股票经纪人( stockbroker的复数形式 )
 stockbroking	8		n. 代客买卖证券业务
 stockcar	10	stɔk'kɑ:(r)	n. 运牲口的火车车辆, 常备的普通式样汽车, 比赛用汽车
 stockdale	9		n. (Stockdale)人名；(英)斯托克代尔
-stocked	9		vt. 提供货物（stock的过去式与过去分词形式）
+stocked	1		vt. 提供货物（stock的过去式与过去分词形式）
 stocker	9	'stɔkә	n. 碎料工, 装料工, 储料器, 堆料机, 加煤机	[化] 堆料机; 堆垛机
 stockfish	10	'stɒkfiʃ	n. 淡鳕鱼干
 stockhausen	9		n. (Stockhausen)人名；(英)斯托克豪森；(德)施托克豪森
@@ -17379,19 +17379,19 @@ stockholding	9	'stɔk.hәuldiŋ	a. 持有股份的
 stockholm	6	'stɒkhәulm	n. 斯德哥尔摩
 stockhorn	10	'stɔkhɔ:n	畜牧号
 stockhouse	10	'stɔkhaus	仓库, 货栈, 储室
-stockier	10	ˈstɔki:ə	a. （指人、动物、植物）粗短而结实的, 矮而粗壮的( stocky的比较级 )
+stockier	6	ˈstɔki:ə	a. （指人、动物、植物）粗短而结实的, 矮而粗壮的( stocky的比较级 )
 stockily	10	'stɒkili	adv. 矮胖
 stockinet	10	.stɒki'net	n. 弹力织物	[医] 松紧织物
 stockinette	10	,stɒkə'net	n. 弹力织物；布袋；松紧织物（等于stockinet）
-stocking	4	'stɒkiŋ	n. 长袜	[医] 马足水肿; 长袜
-stocking cap	4		绒线帽
-stocking mask	4		(罪犯等使用的)尼龙蒙面套
+stocking	1	'stɒkiŋ	n. 长袜	[医] 马足水肿; 长袜
+stocking cap	3		绒线帽
+stocking mask	3		(罪犯等使用的)尼龙蒙面套
 stocking-filler	10	ˈstɔkiŋ ˈfilə	n. 圣诞节小礼物
 stockinged	8		a. 穿袜的
 stockinger	10	'stɒkɪŋ	n. 袜子；长统(女)袜；袜子似的东西
 stockish	10	'stɔkiʃ	(象木石一样)愚蠢的
 stockist	7	'stɔkist	n. 存有货物出售的商人, 存有货物出售的商行	[经] 存货商
-stockists	10	ˈstɔkists	n. 有库存的批发商或零售商( stockist的复数形式 )
+stockists	7	ˈstɔkists	n. 有库存的批发商或零售商( stockist的复数形式 )
 stockjobber	10	'stɒkdʒɒbә	n. 股票投机商, 股票经纪人, 证券公司	[经] 证券商
 stockjobbing	10	'stɒkdʒɒbiŋ	n. 股票买卖, 投机
 stocklist	9	s'tɒklɪst	n. （标有现价等的）库存货物表
@@ -17399,14 +17399,14 @@ stockman	8	'stɔkmәn	n. 牧场主, 牧场工人, 饲养员, 仓库管理员	[�
 stockmarket	7	s'tɒkmɑ:kɪt	证券市场; 证券交易所; 证券行情
 stockout	10	ˊstɒkaut	n. 缺货
 stockpile	6	'stɒkpail	n. 储蓄, 积蓄, 库存	vt. 储蓄, 贮存
-stockpiled	9	ˈstɔkˌpaɪld	v. 大量贮备( stockpile的过去式和过去分词 )
-stockpiles	10	ˈstɔkˌpaɪlz	n. 囤聚的物资( stockpile的名词复数 )	v. 大量贮备( stockpile的第三人称单数 )
-stockpiling	9		n. 贮存, 积聚, 堆存	[经] 增加库存, 囤积
+stockpiled	6	ˈstɔkˌpaɪld	v. 大量贮备( stockpile的过去式和过去分词 )
+stockpiles	6	ˈstɔkˌpaɪlz	n. 囤聚的物资( stockpile的名词复数 )	v. 大量贮备( stockpile的第三人称单数 )
+stockpiling	6		n. 贮存, 积聚, 堆存	[经] 增加库存, 囤积
 stockport	5	'stɔkpɔ:t	n. 斯托克波特（英国一城市）
 stockpot	8	'stɒkpɒt	n. 汤锅
 stockrider	10	'stɒkraidә	n. 骑马放牧人
 stockroom	8	'stɔkru:m. -rum	n. 商品储藏室；仓库
-stockrooms	10	ˈstɔkˌru:mz	n. 仓库, 储藏室( stockroom的复数形式 )
+stockrooms	8	ˈstɔkˌru:mz	n. 仓库, 储藏室( stockroom的复数形式 )
 stocktake	10	'stɔkteik	n. 盘点; 估计，估量
 stocktaker	10	'stɔkteik	n. (一次)盘库, (一次)清点存货；估计, 估量
 stocktaking	8	'stɒkteikiŋ	n. 存货盘点, 估量
@@ -17431,21 +17431,21 @@ stoichiometric	10	,stɒɪkɪə(ʊ)'metrɪk	a. 化学计量的；化学计算的
 stoichiometrical	10	s'tɔɪtʃɪəmɪtrɪkl	化学计算的
 stoichiometry	9	,stɔiki'ɔmitri	n. 化学计算, 化学计算法, 化学计量学	[化] 化学计量学; 化学计量法
 stoicism	8	'stәuisizәm	n. 斯多葛哲学, 禁欲主义, 淡泊
-stoics	10	ˈstəʊɪks	n. 禁欲主义者, 恬淡寡欲的人, 不以苦乐为意的人( stoic的复数形式 )
+stoics	7	ˈstəʊɪks	n. 禁欲主义者, 恬淡寡欲的人, 不以苦乐为意的人( stoic的复数形式 )
 stoit	10	stɔit	[英方]蹒跚, 行走不稳
 stok	8		n. 斯多克 （印度北部的一个村庄及同名的博物馆）
 stoke	5	stәuk	v. 司炉, (使)大吃
-stoked	10	stəʊkt	a. <俚>热烈的, 振奋的	v. 煽动( stoke的过去式和过去分词 ); 预先吃饱; 拨旺火; 往（火里等）加燃料
+stoked	5	stəʊkt	a. <俚>热烈的, 振奋的	v. 煽动( stoke的过去式和过去分词 ); 预先吃饱; 拨旺火; 往（火里等）加燃料
 stokehole	10	'stәukhәul	n. 炉膛口, 锅炉舱
 stoker	8	'stәukә	n. 司炉, 加煤机, 自动添煤装置	[化] 加煤机
-stokes	6		n. 斯托克斯（姓氏）
+stokes	5		n. 斯托克斯（姓氏）
 stokesia	10	stəʊ'kiːsɪə	n. 【植物】琉璃菊(Stokesia laevis)
-stoking	10	stəʊkɪŋ	v. 煽动( stoke的现在分词 ); 预先吃饱; 拨旺火; 往（火里等）加燃料
+stoking	5	stəʊkɪŋ	v. 煽动( stoke的现在分词 ); 预先吃饱; 拨旺火; 往（火里等）加燃料
 stola	10	'stәulә	古罗马妇女的外套
-stole	8	stәul	n. 女用披肩, 圣衣	steal的过去式
+stole	2	stәul	n. 女用披肩, 圣衣	steal的过去式
 stoled	10	stəʊl	n. 圣衣；女用披肩	v. 偷窃, 偷盗（steal的过去式）
-stolen	4	'stәulәn	steal的过去分词	[经] 被偷窃的
-stoles	10	stəʊlz	n. 女用披肩( stole的复数形式 )
+stolen	2	'stәulәn	steal的过去分词	[经] 被偷窃的
+stoles	2	stəʊlz	n. 女用披肩( stole的复数形式 )	n. 女用披肩, 圣衣	steal的过去式
 stolid	7	'stɒlid	a. 缺乏热情的, 神经麻木的
 stolidity	9	stә'liditi	n. 迟钝, 感觉麻木
 stolidly	8	'stɒlidli	adv. 迟钝地, 神经麻木地
@@ -17466,13 +17466,13 @@ stomach upset	3	ˈstʌmək ʌpˈset	n. 肠胃不适，消化不良
 stomach-churning	10	s'tʌməktʃ'ɜ:nɪŋ	adj. 令人反胃的；令人恶心的
 stomachache	8	'stʌmәkeik	n. 胃痛, 肚子痛
 stomachaches	10	ˈstʌməkˌeɪkiz	n. 胃痛，腹痛( stomachache的名词复数 )
-stomached	10	'stʌmək	n. 胃；腹部；胃口	vt. 忍受；吃下	vi. 忍受
+stomached	3	'stʌmək	n. 胃；腹部；胃口	vt. 忍受；吃下	vi. 忍受
 stomacher	10	'stʌmәkә	n. 兜包
-stomaches	10	ˈstʌməkiz	n. 胃( stomach的名词复数 ); 腹部; 食欲; 欲望
+stomaches	3	ˈstʌməkiz	n. 胃( stomach的名词复数 ); 腹部; 食欲; 欲望
 stomachia	10	'stʌmәkiә	健胃药
 stomachic	10	stәu'mækik	a. 胃的, 健胃的, 增进食欲的	n. 健胃剂, 开胃药
 stomachical	10	stəu'mækikəl	a. = stomachic
-stomaching	10	'stʌmək	n. 胃；腹部；胃口	vt. 忍受；吃下	vi. 忍受
+stomaching	3	'stʌmək	n. 胃；腹部；胃口	vt. 忍受；吃下	vi. 忍受
 stomachus	10	'stʌmәkәs	胃
 stomachy	10	'stʌmәki	a. (英)(非正式)易怒的, 脾气急躁的, 肚子大的
 stomatal	9		a. 气孔的, 有气门的, 气门的, 有气孔的	[医] 口的, 小孔的; 气孔的(植物)
@@ -17496,9 +17496,9 @@ stomatous	10	'stәumәtәs, 'stɔ-	有孔的, 有气孔的
 stomodaeal	10	ˌstəuməˈdi:əl	a. 口道的, 口凹的
 stomodaeum	10	stəməʊ'di:əm	n. 口道, 口凹; 原口
 stomp	5	stɒmp	n. 跺脚	vt. 跺, 践踏	vi. 跺脚, 践踏
-stomped	10	stɔmpt	v. 跺脚, 践踏, 重踏( stomp的过去式和过去分词 )
-stomping	8	stɔmpɪŋ	v. 跺脚, 践踏, 重踏( stomp的现在分词 )
-stomps	10	stɔmps	v. 跺脚, 践踏, 重踏( stomp的第三人称单数 )
+stomped	5	stɔmpt	v. 跺脚, 践踏, 重踏( stomp的过去式和过去分词 )
+stomping	5	stɔmpɪŋ	v. 跺脚, 践踏, 重踏( stomp的现在分词 )
+stomps	5	stɔmps	v. 跺脚, 践踏, 重踏( stomp的第三人称单数 )
 ston	9		n. 上海四通（电器品牌）
 stone	1	stәun	n. 石头, 宝石, 果核, 纪念碑, 结石	vt. 投扔石子, 铺石头	a. 石的, 石制的, 完全的
 stone age	1		石器时代
@@ -17529,7 +17529,7 @@ stonebridge	9		n. (Stonebridge)人名；(英)斯通布里奇
 stonechat	10	s'təʊntʃæt	n. 野翁鸟（其惊叫声似卵石相击）
 stonecrop	10	'stәunkrɒp	n. 景天
 stonecutter	9	'stәunkʌtә	n. 石工, 石匠, 琢石机
-stoned	7	stәund	a. 有核的, 除去核的, 醉酒的
+stoned	1	stәund	a. 有核的, 除去核的, 醉酒的
 stonefall	10	s'təʊnfɔ:l	[体]滚石
 stonefish	10	s'təʊnfɪʃ	n. 石鱼（背脊上的刺有毒, 鱼肉鲜美）
 stonefly	9	s'təʊnflaɪ	石蝇
@@ -17541,13 +17541,13 @@ stonelike	10	s'təʊnlaɪk	a. 岩石般的
 stoneman	10	'stәunmәn	n. 石工, 石匠
 stonemason	8	'stәunmeisn	n. 石工, 石匠
 stonemasonry	10	s'təʊnmeɪsənrɪ	琢石艺术, 石匠的工作
-stonemasons	10	s'təʊnmeɪsnz	n. 石工, 石匠( stonemason的复数形式 )
+stonemasons	8	s'təʊnmeɪsnz	n. 石工, 石匠( stonemason的复数形式 )
 stoner	8	'stəʊnə	投石者; 铺石块者; 琢石者; 去果核的工具
-stones	8		n. 小石头；石子（stone的复数）
+stones	1		n. 小石头；石子（stone的复数）	n. 石头, 宝石, 果核, 纪念碑, 结石	vt. 投扔石子, 铺石头	a. 石的, 石制的, 完全的
 stonewall	8	stәun'wɒ:l	vi. 防守挡击, 围以石墙, 妨碍或阻碍
 stonewalled	10	ˈstəʊnˌwɔ:ld	v. （用冗长发言或拒绝回答问题等）拖延[阻碍]议事, 设置障碍( stonewall的过去式和过去分词 ); 拒绝执行命令
 stonewalling	9	stәun'wɒ:liŋ	n. 防守挡击, 妨碍议事, 石墙
-stonewalls	10	ˈstəʊnˌwɔ:lz	v. （用冗长发言或拒绝回答问题等）拖延[阻碍]议事, 设置障碍( stonewall的第三人称单数 ); 拒绝执行命令
+stonewalls	8	ˈstəʊnˌwɔ:lz	v. （用冗长发言或拒绝回答问题等）拖延[阻碍]议事, 设置障碍( stonewall的第三人称单数 ); 拒绝执行命令
 stoneware	7	'stәunwєә	n. 瓷器	[化] 炻器
 stonewash	10	'stəunwɔ:ʃ; -wɔf	vt. 石磨洗; 用小卵石洗（衣服等）
 stoneweed	10	'stəunwi:d	紫草
@@ -17555,7 +17555,7 @@ stonework	6	'stәjnw\\\\:k	n. 石造物, 建筑物的石造部分, 石方工程,
 stonewort	10	'stәunwә:t	n. 轮藻
 stoney	9	'stәuni	a. 多石的, 坚硬如石的, 铺着石块的, 石质的, 冷酷的, 没有表情的, 无情的
 stoneyard	10	stəʊn'jɑ:d	采石场
-stonier	10	ˈstəʊni:ə	a. 多石头的( stony的比较级 ); 冷酷的, 无情的
+stonier	6	ˈstəʊni:ə	a. 多石头的( stony的比较级 ); 冷酷的, 无情的
 stonily	9	ˈstəʊnɪli	adv. 石头地, 冷酷地
 stoniness	10	stəʊ'naɪnəs	n. 冷漠, 一文不名
 stoning	9		n. 河床铺石
@@ -17565,23 +17565,23 @@ stonk	10	stɒŋk	n. 猛烈炮击
 stonker	10	'stɒŋkә	vt. 使挫折, 使败北, 打倒
 stony	6	'stәuni	a. 多石的, 无情的
 stony-broke	10	s'təʊni:br'əʊk	a. 一文不名的, 身无分文的
-stood	10	stud	stand的过去式和过去分词
+stood	1	stud	stand的过去式和过去分词	n. 站立, 站住, 停顿, 讲台, 看台, 立场, 法院证人席	vi. 站, 立, 坐落, 停滞, 位于, 坚持, 维持原状	vt. 忍受, 使站立, 抵挡
 stooge	8	stu:dʒ	n. 喜剧配角(或丑角), 下手, 助手	vi. 充当配角
-stooges	10	stu:dʒz	n. 喜剧里的配角或丑角, 助手, 伙伴( stooge的名词复数 )
+stooges	8	stu:dʒz	n. 喜剧里的配角或丑角, 助手, 伙伴( stooge的名词复数 )
 stook	9	stuk	n. 稻堆	vt. 堆起来	vi. 堆禾束
-stooked	10	stʊk; stuːk	vi. 堆禾束	vt. 堆起来	n. 稻堆
-stooking	10	stʊk; stuːk	vi. 堆禾束	vt. 堆起来	n. 稻堆
+stooked	9	stʊk; stuːk	vi. 堆禾束	vt. 堆起来	n. 稻堆
+stooking	9	stʊk; stuːk	vi. 堆禾束	vt. 堆起来	n. 稻堆
 stool	4	stu:l	n. 凳子, 大便, 粪便, 厕所	vi. 长新枝	vt. 引诱, 诱捕
 stool pigeon	4		诱捕用的鸽子, 诱饵, 密探
 stool test	4	stu:l test	验粪
 stoolball	10	'stu:lbɒ:l	n. 老式(女子)板球
 stoolie	10	'stuːlɪ	n. 暗探
-stooling	10	s'tu:lɪŋ	分蘖力; 托芯
+stooling	4	s'tu:lɪŋ	分蘖力; 托芯
 stoop	5	stu:p	n. 佝偻, 屈从, 弯腰	vi. 弯下, 屈从, 弯腰, 堕落	vt. 使屈从, 使弯曲
 stoop-shouldered	10	'stu:p'ʃəuldəd	adj. 驼背的
-stooped	8	stu:pt	a. 弯腰的, 曲背的	v. 弯腰( stoop的过去式和过去分词 ); 屈身; 俯首; 屈尊
-stooping	10	ˈstu:piŋ	a. （尤指肩和背部）弯曲的	v. 弯腰( stoop的现在分词 ); 屈身; 俯首; 屈尊
-stoops	10	stu:ps	n. 门廊( stoop的名词复数 ); 门阶; 门口平台	v. 弯腰( stoop的第三人称单数 ); 屈身; 俯首; 屈尊
+stooped	5	stu:pt	a. 弯腰的, 曲背的	v. 弯腰( stoop的过去式和过去分词 ); 屈身; 俯首; 屈尊
+stooping	5	ˈstu:piŋ	a. （尤指肩和背部）弯曲的	v. 弯腰( stoop的现在分词 ); 屈身; 俯首; 屈尊
+stoops	5	stu:ps	n. 门廊( stoop的名词复数 ); 门阶; 门口平台	v. 弯腰( stoop的第三人称单数 ); 屈身; 俯首; 屈尊
 stop	1	stɒp	n. 停止, 车站, 逗留, 填塞, 障碍, (风琴的)音栓	vi. 停止, 被塞住	vt. 塞住, 堵塞, 阻止, 击落, 停止, 终止, 断绝
 stop a gap	2		填补空白,弥合差距,消除分歧
 stop a packet	3		遭受不幸,倒霉;受到打击,受到处罚
@@ -17618,22 +17618,22 @@ stoped	10	stəupt	v. 在采矿场采矿( stope的过去式和过去分词 )
 stoper	10	'stәupә	[采矿]伸缩式凿岩机
 stopes	9		n. (Stopes)人名；(英)斯托普斯
 stopgap	8	'stɒpgæp	n. 权宜之计, 补缺者	a. 暂时的, 权宜的
-stopgaps	10	ˈstɔpˌgæps	n. 临时替代者, 临时应急措施( stopgap的复数形式 )
+stopgaps	8	ˈstɔpˌgæps	n. 临时替代者, 临时应急措施( stopgap的复数形式 )
 stoping	10	'stәupiŋ	顶蚀作用
 stoplight	7	'stɒplait	n. 交通信号灯
 stoplights	10	ˈstɔpˌlaɪts	n. 停止行进号志( stoplight的名词复数 ); 红色尾灯, 煞车灯
 stopover	7	'stɒp.әuvә	n. 中途停留
-stopovers	10	ˈstɔpˌəʊvəz	n. （尤指飞行旅程中的）中途停留( stopover的复数形式 )
+stopovers	7	ˈstɔpˌəʊvəz	n. （尤指飞行旅程中的）中途停留( stopover的复数形式 )
 stoppable	10	'stɔpәbl	a. 可停止的
 stoppage	6	'stɔpidʒ	n. 停止, 中止, 阻塞, 阻碍, 堵塞, 故障, 停付, 扣除, 扣留, 停工, 罢工	[化] 停机
-stoppages	10	ˈstɔpɪdʒz	n. 停止, 中止( stoppage的复数形式 )
+stoppages	6	ˈstɔpɪdʒz	n. 停止, 中止( stoppage的复数形式 )
 stoppard	8		斯托帕德
-stopped	7	stɔpt	v. 停止；停下来（stop的过去式和过去分词）
+stopped	1	stɔpt	v. 停止；停下来（stop的过去式和过去分词）	n. 停止, 车站, 逗留, 填塞, 障碍, (风琴的)音栓	vi. 停止, 被塞住	vt. 塞住, 堵塞, 阻止, 击落, 停止, 终止, 断绝
 stopper	7	'stɒpә	n. 阻止的人, 木塞, 制止器	vt. 用塞子塞住, 闭嘴
-stoppered	10	'stɒpə	n. 塞子；阻塞物；制止者；妨碍物	vt. 用塞子塞住
-stoppers	10	ˈstɔpəz	n. 阻塞物, （尤指）瓶塞( stopper的名词复数 )
+stoppered	7	'stɒpə	n. 塞子；阻塞物；制止者；妨碍物	vt. 用塞子塞住
+stoppers	7	ˈstɔpəz	n. 阻塞物, （尤指）瓶塞( stopper的名词复数 )
 stoppie	10	s'tɒpaɪ	n. 反对者
-stopping	7	'stɔpiŋ	n. 停止, 制动, 中止, 制止, 堵塞, 阻塞, 填充物, 填塞料, 风幛, 隔墙, 风墙	[计] 停机的
+stopping	1	'stɔpiŋ	n. 停止, 制动, 中止, 制止, 堵塞, 阻塞, 填充物, 填塞料, 风幛, 隔墙, 风墙	[计] 停机的
 stopping-off	10	s'tɒpɪŋ'ɔ:f	阻止
 stopple	10	'stɒpl	n. 塞子	vt. 用塞子塞住
 stoppled	10	ˈstɔpld	v. 用塞子塞住( stopple的过去式和过去分词 )
@@ -17655,30 +17655,30 @@ store up	1		储存,积聚
 store window	1		= shop window
 store-house	10	s'tɔ:rh'aʊs	堆栈
 storebought	10	'stɔ:'bɔ:t	店铺买的(非自家制的)
-stored	6		a. 储存的
+stored	1		a. 储存的
 storefront	5	'stɒ:frʌnt	n. 店面
-storefronts	10	ˈstɔ:ˌfrʌnts	n. <美>店面（房）, 铺面（房）, 临街房( storefront的复数形式 )
+storefronts	5	ˈstɔ:ˌfrʌnts	n. <美>店面（房）, 铺面（房）, 临街房( storefront的复数形式 )
 storehouse	7	'stɒ:haus	n. 仓库, 储藏所, 宝库	[机] 库房, 贮藏库, 仓库
-storehouses	10	ˈstɔ:ˌhaʊsiz	n. 仓库( storehouse的复数形式 ); 货栈; 知识宝库; 知识丰富的人
+storehouses	7	ˈstɔ:ˌhaʊsiz	n. 仓库( storehouse的复数形式 ); 货栈; 知识宝库; 知识丰富的人
 storekeeper	8	'stɒ:.ki:pә	n. 店主
-storekeepers	10	ˈstɔ:ˌki:pəz	n. （小商店）店主人, 零售商( storekeeper的复数形式 )
+storekeepers	8	ˈstɔ:ˌki:pəz	n. （小商店）店主人, 零售商( storekeeper的复数形式 )
 storeman	9		n. 零售店店主, 仓库工人, 仓库管理员
 storer	10	s'tɔ:rər	存储器, 贮藏物资者
 storeroom	7	'stɒ:rum	n. 储藏室, 库房	[经] 仓库货栈, 储藏室
-storerooms	10	ˈstɔ:ˌru:mz	n. 贮藏室, 商品陈列室( storeroom的复数形式 )
-stores	8		n. (英)百货商店	a. 贮藏的, 用作贮藏处的, 贮存的
+storerooms	7	ˈstɔ:ˌru:mz	n. 贮藏室, 商品陈列室( storeroom的复数形式 )
+stores	1		n. (英)百货商店	a. 贮藏的, 用作贮藏处的, 贮存的
 storeship	10	'stɒ:ʃip	n. 军需船
 storesin	10	stәu'rezin	苏合香树脂
 storewide	10	'stɒ:waid	a. 店内全部商品的, 全店范围的
 storey	5	'stɔ:ri	n. 楼, 楼层, 层楼
-storeys	10	ˈstɔ:riz	n. 楼层( storey的复数形式 )
+storeys	5	ˈstɔ:riz	n. 楼层( storey的复数形式 )	n. 楼, 楼层, 层楼
 storiated	10	'stɔ:rieitid	用历史故事或传说事迹为图案装饰的
 storied	7	'stɒ:rid	a. 传说上有名的, 以历史画装饰的, 分层的
 storiette	10	.stɒ:ri'et	n. 小故事
-storing	10	'stɔ:riŋ	n. 储存；保管
+storing	1	'stɔ:riŋ	n. 储存；保管
 storiology	10	,stɔ:ri'ɔlәdʒi	n. 传说研究, 传说学
 stork	7	stɒ:k	n. 鹳
-storks	10	stɔ:ks	n. <动>鹳( stork的复数形式 )
+storks	7	stɔ:ks	n. <动>鹳( stork的复数形式 )	n. 鹳
 storm	2	stɒ:m	n. 暴风雨, 骚动, 风波, 风暴, 猛攻	vi. 起风, 猛冲, 怒吼	vt. 猛攻
 storm a castle	2		勐攻城堡,攻城
 storm and stress	2		大风大浪,风暴,社会动荡
@@ -17708,9 +17708,9 @@ stormcoat	10	'stɔ:mkәjt	n. 风雪大衣
 stormcock	10	'stɒ:mkɒk	n. 田鸫
 stormer	9		n. 猛攻者, 发怒者, 大发雷霆者
 stormful	10	'stɔ:mful	a. 多暴风雨的,为暴风雨所困扰的
-stormier	10	ˈstɔ:mi:ə	a. 有暴风雨的( stormy的比较级 ); 暴风雨般的; 热烈的; 激烈的
+stormier	5	ˈstɔ:mi:ə	a. 有暴风雨的( stormy的比较级 ); 暴风雨般的; 热烈的; 激烈的
 stormily	10	stɔ:'mɪlɪ	adv. 有暴风雨地, 愤怒地, 冲动地
-storming	8		n. 震荡, 激荡期；调整阶段
+storming	2		n. 震荡, 激荡期；调整阶段
 stormograph	10	'stɔ:mә^rɑ:f	气压记录器
 stormont	7		n. (Stormont)人名；(英)斯托蒙特
 stormproof	10	'stɒ:mpru:f	a. 抵御风暴的
@@ -17729,10 +17729,10 @@ story line	1	ˈstɔ:ri lain	n. 故事的本事, 情节
 story-book	10	'stɔ:rɪ bʊk	故事书
 storyboard	8	'stɔ:ribɔ:d	n. （电影、电视节目或商业广告等的）情节串连图板
 storybook	7	'stɒ:ribuk	n. 故事书, 小说
-storybooks	10	ˈstɔ:ribuks	n. 故事书, 小说( storybook的复数形式 )
+storybooks	7	ˈstɔ:ribuks	n. 故事书, 小说( storybook的复数形式 )
 storyline	7		n. 故事情节
 storyteller	5	'stɒ:ritelә	n. 说故事的人, 故事作者
-storytellers	10	ˈstɔ:ri:ˌteləz	n. 讲故事的人, 说书人( storyteller的复数形式 )
+storytellers	5	ˈstɔ:ri:ˌteləz	n. 讲故事的人, 说书人( storyteller的复数形式 )
 storytelling	5	'stɒ:riteliŋ	n. 说故事, 说谎话
 storyville	10	'stɔ:rivil	n. 斯特利维尔（美国新奥尔良红灯区）
 storywriter	10	'stɔ:ri,raitә(r)	n. 小说作者, 小说家
@@ -17756,11 +17756,11 @@ stoush	10	stauʃ	打架, 骚动
 stout	5	staut	a. 结实的；矮胖的；勇敢的；激烈的	n. 矮胖子；烈性啤酒
 stoute	9		n. (Stoute)人名；(西、英)斯托特
 stouten	10	'stautn	vt. 使坚定, 使坚固	vi. 变矮胖, 变坚定
-stouter	10	stautə	a. 粗壮的( stout的比较级 ); 结实的; 坚固的; 坚定的
+stouter	5	stautə	a. 粗壮的( stout的比较级 ); 结实的; 坚固的; 坚定的
 stouthearted	8	'staut'hɑ:tid	a. 刚毅的, 大胆的
 stoutly	7	'stautli	adv. 刚强地, 坚决地
 stoutness	10	'stautnis	n. 坚固, 刚毅
-stouts	10	stauts	n. 烈性黑啤酒( stout的复数形式 )
+stouts	5	stauts	n. 烈性黑啤酒( stout的复数形式 )	a. 结实的；矮胖的；勇敢的；激烈的	n. 矮胖子；烈性啤酒
 stovaine	10	'stɔvә,i:n	斯妥伐因(局部麻醉药)
 stove	4	stәuv	n. 火炉, 窑	vt. 用火炉烤	stave的过去式和过去分词
 stove bolt	4	stəuv bəult	炉用螺栓，（丝扣到根的）短螺栓
@@ -17768,24 +17768,24 @@ stovemaker	10	'stәjv,meikә(r)	n. 火炉制造者
 stovepipe	8	'stәuvpaip	n. 火炉烟囱, 大礼帽
 stovepiped	10	'stəʊvpaɪp	n. 火炉烟囱管；[美国口语] = stovepipe hat	a. 瘦裤腿的；无折直筒裤腿的, (裤子)直统无折缝的
 stover	8	'stәuvә	n. 秸杆, 冬饲料
-stoves	10	s'təʊvz	n. 炉, 火炉( stove的复数形式 )
+stoves	4	s'təʊvz	n. 炉, 火炉( stove的复数形式 )	n. 火炉, 窑	vt. 用火炉烤	stave的过去式和过去分词
 stovetop	10	'stəʊvtɒp	n. 炉顶面, 炉面	a. 炉面的；适于在炉面烹制的
 stoving	10	s'təvɪŋ	硫熏, 烘干
 stow	6	stәu	vt. 收藏, 装填, 贮藏, 装满, 使暂留, 堆垛	[经] 堆装, 装载
 stow-wood	10	'stәjwjd	n. 垫木
 stowage	8	'stәuidʒ	n. 装载, 装货, 装载方法, 装载物	[经] 堆装(法), 装载(法), 贮藏(法)
 stowaway	8	'stәuә.wei	n. 偷渡者, 匿身处	[法] 偷乘火车, 轮船的人, 偷渡者
-stowaways	10	s'təʊəweɪz	n. 偷乘船[飞机]者( stowaway的复数形式 )
+stowaways	8	s'təʊəweɪz	n. 偷乘船[飞机]者( stowaway的复数形式 )
 stowboard	10	s'təʊbɔ:d	充填巷道
 stowce	10	stәus	(=stowse)提升矿石的绞车
 stowe	7	stəu	n. 斯陀园（英国的园林名字）；斯托（地名, 滑雪胜地）；史杜威（姓氏）
-stowed	10	s'təʊd	v. 装( stow的过去式和过去分词 ); 装载; 无票偷乘（交通工具, 尤指船或飞机）; 将某物收好（或保存好）
+stowed	6	s'təʊd	v. 装( stow的过去式和过去分词 ); 装载; 无票偷乘（交通工具, 尤指船或飞机）; 将某物收好（或保存好）
 stowell	9		n. (Stowell)人名；(英)斯托厄尔
 stower	10	stәuә	撑船篙
-stowing	10	s'təʊɪŋ	v. 装( stow的现在分词 ); 装载; 无票偷乘（交通工具, 尤指船或飞机）; 将某物收好（或保存好）
+stowing	6	s'təʊɪŋ	v. 装( stow的现在分词 ); 装载; 无票偷乘（交通工具, 尤指船或飞机）; 将某物收好（或保存好）
 stownlins	10	'stajnlinz	adv. <苏格兰>秘密地,偷偷地
 stowp	10	stәjp	n. <苏格兰> = stoup
-stows	10	stəʊz	v. 装( stow的第三人称单数 ); 装载; 无票偷乘（交通工具, 尤指船或飞机）; 将某物收好（或保存好）
+stows	6	stəʊz	v. 装( stow的第三人称单数 ); 装载; 无票偷乘（交通工具, 尤指船或飞机）; 将某物收好（或保存好）
 strabismal	10	strә'bizmәl	a. 斜视的	[医] 斜视的
 strabismic	10	strә'bizmik	a. 斜视的, 斜眼的
 strabismus	9	strә'bizmәs	n. 斜视	[医] 斜视, 斜眼
@@ -17798,21 +17798,21 @@ strachey	8		n. (Strachey)人名；(英)斯特雷奇
 strada	9		n. 速达路（松下汽车导航系统）；道路（意大利语）	n. (Strada)人名；(意)斯特拉达
 stradap	10	'strædæp	(=storm radar data processor)风暴预警雷达数据处理机
 straddle	5	'strædl	n. 跨坐, 观望	v. 跨坐, 两腿叉开坐, 观望
-straddled	10	ˈstrædld	v. 叉开腿( straddle的过去式和过去分词 ); 跨坐; 横跨…的两边; 跨越…的两边
-straddles	10	ˈstrædlz	v. 叉开腿( straddle的第三人称单数 ); 跨坐; 横跨…的两边; 跨越…的两边
-straddling	10	'strædlɪŋ	v. 叉开腿( straddle的现在分词 ); 跨坐; 横跨…的两边; 跨越…的两边
+straddled	5	ˈstrædld	v. 叉开腿( straddle的过去式和过去分词 ); 跨坐; 横跨…的两边; 跨越…的两边
+straddles	5	ˈstrædlz	v. 叉开腿( straddle的第三人称单数 ); 跨坐; 横跨…的两边; 跨越…的两边
+straddling	5	'strædlɪŋ	v. 叉开腿( straddle的现在分词 ); 跨坐; 横跨…的两边; 跨越…的两边
 stradivarius	9	,strɑ:di'veәriәs	n. 弦乐器(尤指斯特拉迪瓦里及其子制作的小提琴)
 strafe	8	streif	vt. 猛烈炮轰, 惩罚, 用机枪扫射, 损害	n. 猛烈炮轰, 机枪扫射, 损害
-strafed	10	strɑ:ft	v. 用机枪扫射, 猛烈炮轰, 惩罚( strafe的过去式和过去分词 )
-strafes	10	strɑ:fs	v. 用机枪扫射, 猛烈炮轰, 惩罚( strafe的第三人称单数 )
+strafed	8	strɑ:ft	v. 用机枪扫射, 猛烈炮轰, 惩罚( strafe的过去式和过去分词 )
+strafes	8	strɑ:fs	v. 用机枪扫射, 猛烈炮轰, 惩罚( strafe的第三人称单数 )
 strafford	9	'stræfәd	, Thomas Wentworth 斯特拉福德
-strafing	10	strɑ:fɪŋ	v. 用机枪扫射, 猛烈炮轰, 惩罚( strafe的现在分词 )
+strafing	8	strɑ:fɪŋ	v. 用机枪扫射, 猛烈炮轰, 惩罚( strafe的现在分词 )
 straggle	7	strægl	vi. 掉队, 落伍, 蔓延, 散乱	n. 低空扫射
-straggled	10	ˈstrægəld	v. 蔓延( straggle的过去式和过去分词 ); 散漫; 落伍; 落后
+straggled	7	ˈstrægəld	v. 蔓延( straggle的过去式和过去分词 ); 散漫; 落伍; 落后
 straggler	7	'stræglә	n. 游荡者, 朱经请假擅离船舰的人员, 掉队者
-stragglers	10	'stræɡlɚ	n. 流浪者；落伍的士兵；离群的动物；[植] 蔓生的枝叶
-straggles	10	ˈstrægəlz	v. 蔓延( straggle的第三人称单数 ); 散漫; 落伍; 落后
-straggling	8	'stræ^liŋ	[医] 歧离, 离散
+stragglers	7	'stræɡlɚ	n. 流浪者；落伍的士兵；离群的动物；[植] 蔓生的枝叶
+straggles	7	ˈstrægəlz	v. 蔓延( straggle的第三人称单数 ); 散漫; 落伍; 落后
+straggling	7	'stræ^liŋ	[医] 歧离, 离散
 stragglingly	10	st'ræɡlɪŋlɪ	adv. 脱离队伍地, 落后地
 straggly	8	'stræ^li	a. 蔓延的, 散落的, 散乱的
 stragulum	10	'stræ^julәm	n. 鸟背及收缩的两翼
@@ -17854,10 +17854,10 @@ straighten	4	'streitn	vt. 弄直, 整顿, 清理, 使改正	vi. 直起来, 改�
 straighten oneself	5		直起身子,挺直腰桿
 straighten out	4		改正, 清理, 澄清
 straighten up	4		挺直, 改正, 清理, 澄清
-straightened	10	ˈstreɪtnd	v. （使）变直, 把…弄直( straighten的过去式和过去分词 ); 整理; 解决问题（或困难）; 挺直身子
+straightened	4	ˈstreɪtnd	v. （使）变直, 把…弄直( straighten的过去式和过去分词 ); 整理; 解决问题（或困难）; 挺直身子
 straightener	10	'streitәnә	校直装置, 矫直机, 调直器
-straightening	9	'streitniŋ	[计] 线性化	[化] 校直; 调直; 整直
-straightens	10	ˈstreɪtnz	v. （使）变直, 把…弄直( straighten的第三人称单数 ); 整理; 解决问题（或困难）; 挺直身子
+straightening	4	'streitniŋ	[计] 线性化	[化] 校直; 调直; 整直
+straightens	4	ˈstreɪtnz	v. （使）变直, 把…弄直( straighten的第三人称单数 ); 整理; 解决问题（或困难）; 挺直身子
 straightforward	3	streit'fɒ:wәd	a. 笔直的, 率直的, 明确的, 简单的, 直接的
 straightforwardly	7	ˌstreɪt'fɔ:wədlɪ	adv. 正直地
 straightforwardness	9		n. 坦率
@@ -17876,13 +17876,13 @@ strain after	3		拼命争取
 strain at	3		紧拉, 紧拖
 strain every nerve	3		竭力
 strain tea	3		泸茶
-strained	5	'streind	a. 紧张的, 滤过的, 矫饰的	[法] 牵强附会的, 勉强的, 紧张的
+strained	3	'streind	a. 紧张的, 滤过的, 矫饰的	[法] 牵强附会的, 勉强的, 紧张的
 strainer	7	'streinә	n. 用力拉的人, 松紧扣, 过滤器	[化] 粗滤器; 滤网
-strainers	10	st'reɪnəz	n. 滤器, 滤盆, 滤网( strainer的复数形式 )
-straining	8	'streiniŋ	[医] 应变; 使劲, 用力; 滤过
+strainers	7	st'reɪnəz	n. 滤器, 滤盆, 滤网( strainer的复数形式 )
+straining	3	'streiniŋ	[医] 应变; 使劲, 用力; 滤过
 strainmeter	10	strei'nɔmitә	n. (测量物体在应力下形变或长度变化的)应变计
 strainometer	10	strei'nɔmitә	n. 应变计, 张力计, 伸长计
-strains	10	streinz	v. 拉紧( strain的第三人称单数 ); 尽量利用; 尽全力; 过滤
+strains	3	streinz	v. 拉紧( strain的第三人称单数 ); 尽量利用; 尽全力; 过滤
 strait	5	streit	n. 海峡, 困境	a. 困难的, 窘迫的, 狭窄的
 strait-laced	10	ˌstreɪt ˈleɪst	a. 固守道德观念的, 拘谨的
 strait-waistcoat	10	,streit'weiskәjt, -'weskәt	n. 拘束身子用的紧身衣
@@ -17891,7 +17891,7 @@ straitened	9	ˈstreɪtnd	a. 困苦的, 拮据的, 困苦的
 straitening	10	'streɪt(ə)n	vt. 限制；使…穷困；使…为难	vi. 变窄；变紧
 straitens	10	'streɪt(ə)n	vt. 限制；使…穷困；使…为难	vi. 变窄；变紧
 straitjacket	7	'streitdʒækit	n. 紧身衣
-straitjackets	10	ˈstreitdʒækits	n. 紧身衣( straitjacket的复数形式 )
+straitjackets	7	ˈstreitdʒækits	n. 紧身衣( straitjacket的复数形式 )
 straitlace	10	'streitleis	vt.用系带缚紧, 约束
 straitlaced	10	'streit'leist	a. 严格的, 刻板的, 固执的
 straitly	10	'streitli	adv. 狭窄地, 严格地
@@ -17904,10 +17904,10 @@ stramineous	10	strә'miniәs	稻草状的, 蒿状的
 straminol	10	'streiminɔl	麦秆醇
 stramonium	10	strә'mәuniәm	n. 曼陀罗叶	[化] 曼陀罗
 strand	4	strænd	n. (绳索的)股, 绳, 串, 海滨, 河岸	vi. 搁浅	vt. 使搁浅, 使落后, 使陷于困境, 弄断, 搓
-stranded	5		a. 处于困境的, 进退两难的
+stranded	4		a. 处于困境的, 进退两难的
 strander	10	'strændә	n. 绳缆搓绞机
-stranding	9		[经] 搁浅, 触礁
-strands	10	strændz	n. （线、绳、金属线、毛发等的）股( strand的名词复数 ); 缕; 海洋、湖或河的)岸; （观点、计划、故事等的）部份	v. 使滞留, 使搁浅( strand的第三人称单数 )
+stranding	4		[经] 搁浅, 触礁
+strands	4	strændz	n. （线、绳、金属线、毛发等的）股( strand的名词复数 ); 缕; 海洋、湖或河的)岸; （观点、计划、故事等的）部份	v. 使滞留, 使搁浅( strand的第三人称单数 )
 strang	8	s'traŋ	n. 斯特朗（姓氏）
 strange	2	streindʒ	a. 奇怪的, 陌生的, 生疏的, 不熟悉的, 不可思议的, 外行的, 外地的, 异乡的
 strange particle	3	streindʒ ˈpɑ:tikl	奇异粒子
@@ -17919,16 +17919,16 @@ strangelove	9	'streindʒlʌv	n. 核战争狂(指人)
 strangely	4	'streindʒli	adv. 奇妙地, 奇怪地, 不可思议地
 strangely enough	4	ˈstreɪndʒlɪ iˈnʌf	（用作插入语）说也奇怪, 最奇怪的是
 strangeness	7	'streindʒnis	n. 奇妙, 不可思议, 陌生	[化] 奇异性
-stranger	3	'streindʒә	n. 陌生人, 门外汉	[法] 局外人, 非当事人, 第三者
-strangers	10	st'reɪndʒəz	n. 陌生人( stranger的复数形式 ); 外地人, 初到者
+stranger	2	'streindʒә	n. 陌生人, 门外汉	[法] 局外人, 非当事人, 第三者
+strangers	2	st'reɪndʒəz	n. 陌生人( stranger的复数形式 ); 外地人, 初到者
 strangford	9		n. 斯特兰福德 (英国国会选区)
 strangle	5	'stræŋgl	vt. 勒死, 扼死, 压制, 使窒息, 抑制	vi. 被扼死, 被绞死, 窒息而死
-strangled	7	ˈstræŋgld	v. 扼死( strangle的过去式和过去分词 ); 使窒息; 抑制; 压制
+strangled	5	ˈstræŋgld	v. 扼死( strangle的过去式和过去分词 ); 使窒息; 抑制; 压制
 stranglehold	7	'stræŋglhәuld	n. 勒颈, 压制自由, 抑制, 束缚
 strangler	8	'stræŋ^lә	n. 扼杀者, 压制者, (英)阻气门, 阻塞门
-stranglers	10	'stræŋɡlə	n. 压制者；扼杀者；阻气门	n. (Strangler)人名；(瑞典)斯特朗勒
-strangles	10	'stræŋ^lz	n. 腺疫	[医] 腺疫, 传染性卡他(幼马呼吸道传染病)
-strangling	8	ˈstræŋɡlɪŋ	n. 扼杀	v. 扼死( strangle的现在分词 ); 使窒息; 抑制; 压制
+stranglers	8	'stræŋɡlə	n. 压制者；扼杀者；阻气门	n. (Strangler)人名；(瑞典)斯特朗勒
+strangles	5	'stræŋ^lz	n. 腺疫	[医] 腺疫, 传染性卡他(幼马呼吸道传染病)
+strangling	5	ˈstræŋɡlɪŋ	n. 扼杀	v. 扼死( strangle的现在分词 ); 使窒息; 抑制; 压制
 strangulate	10	'stræŋgjuleit	vt. 绞死, 勒杀, 使窒息, 绞窄(血管等)	vi. 窒息
 strangulated	9	ˈstræŋgjuleɪtɪd	v. 勒死( strangulate的过去式和过去分词 )
 strangulates	10	ˈstræŋɡjuleits	v. 勒死( strangulate的第三人称单数 )
@@ -17943,18 +17943,18 @@ straphanger	10	'stræphæŋә	n. (乘车时)拉着吊环站立的人
 strapless	7	'stræplis	a. 无带的, 无背带的
 strapontin	10	strә'pɔntin	n. (汽车或剧院等中可翻起的)折叠式加座
 strappado	10	strә'peidәu	n. 吊刑, 处以吊刑
-strapped	8	stræpt	a. 用皮绳捆住的, 用皮带装饰的, 身无分文的
+strapped	4	stræpt	a. 用皮绳捆住的, 用皮带装饰的, 身无分文的
 strapper	10	'stræpә	n. 包扎工(机), 彪形大汉
-strapping	7	'stræpiŋ	a. 魁伟的, 巨大的	n. 绑扎法, 裹伤胶带, 鞭打
+strapping	4	'stræpiŋ	a. 魁伟的, 巨大的	n. 绑扎法, 裹伤胶带, 鞭打
 strappy	8	'stræpi	a. (鞋类或衣服)有襻的,有带子的
 strapwork	10	'stræpw\\\\:k	n. 用窄带折迭而成的装饰图案, 用窄带交织而成的装饰图案
 strasbourg	5	'stræsb\\\\:^, strɑ:z'bu:r	n. 斯特拉斯堡（法国东北部城市）
 strass	10	stræs	n. 富铅晶质玻璃	[机] 假钻石
 strasse	9		双宫废丝	捻丝下脚
 strat	7		n. (Strat)人名；(法)斯特拉；(罗、塞)斯特拉特	abbr. strategic 战略的； strategist 战略家； strategy 战略
-strata	8	'streitә	pl. 层, 地层, 阶层	[医] 层
+strata	5	'streitә	pl. 层, 地层, 阶层	[医] 层
 stratagem	7	'strætidʒәm	n. 策略, 计谋
-stratagems	10	ˈstrætədʒəmz	n. 诡计, 计谋( stratagem的复数形式 ); 花招
+stratagems	7	ˈstrætədʒəmz	n. 诡计, 计谋( stratagem的复数形式 ); 花招
 stratal	10	'streitl	a. 层的, 地层的
 strategetic	10	,stræti'dʒetik	a. 战略的, 战略上的
 strategic	3	strә'ti:dʒik	a. 战略的, 战略上的	[经] 战略的
@@ -17965,9 +17965,9 @@ strategic warning	3	strəˈti:dʒik ˈwɔ:nɪŋ	战略性警报
 strategical	9	strә'ti:dʒikl	a. 战略的
 strategically	5	strә'ti:dʒikәli	adv. 在战略上, 颇策略地
 strategics	10	strә'ti:dʒiks	n. 兵法, 战略学
-strategies	10	ˈstrætidʒiz	n. 策略( strategy的复数形式 ); 战略; 战略学; 对策
+strategies	1	ˈstrætidʒiz	n. 策略( strategy的复数形式 ); 战略; 战略学; 对策
 strategist	4	'strætidʒist	n. 战略家
-strategists	10	st'rætɪdʒɪsts	n. 善于策划的人, （尤指）战略家( strategist的复数形式 )
+strategists	4	st'rætɪdʒɪsts	n. 善于策划的人, （尤指）战略家( strategist的复数形式 )
 strategize	7	'strætidʒaiz	vi.制订战略[行动计划]	vt.为…制订战略[行动计划]
 strategos	10	strә'ti:^ɔs	n. (古希腊等的)将军
 strategus	10	strә'ti:^әs	n. (古希腊等的)将军
@@ -17984,7 +17984,7 @@ stratification	5	.strætifi'keiʃәn	n. 层化, 阶层的形成, 成层	[医] �
 stratified	7	'strætifaid	a. 分层的；形成阶层的；分为不同等级的
 stratiform	10	'stræti,fɔ:m	a. 层状的	[医] 层状的
 stratify	7	'strætifai	vt. (使)成层	[经] 分层
-stratifying	10	ˈstrætəˌfaɪŋ	v. <正, 术>（使）分层, 成层( stratify的现在分词 )
+stratifying	7	ˈstrætəˌfaɪŋ	v. <正, 术>（使）分层, 成层( stratify的现在分词 )
 stratigrapher	10	strә'tigrәfә	n. 地层学家
 stratigraphic	8	,stræti'^ræfik	a. 地层学的
 stratigraphical	8	,stræti'^ræfikәl	a. 地层学的
@@ -18034,7 +18034,7 @@ straw wine	4		白葡萄酒, 甜葡萄酒（酿造前先在草床上把葡萄晒�
 straw yellow	4		淡黄色
 straw-colored	10	st'rɔ:k'ɒlərd	a. 淡黄色的
 straw-coloured	10	st'rɔ:k'ʌləd	a. （尤指头发）麦秆色的, 淡黄色的
-strawberries	10	st'rɔ:brɪz	n. 草莓( strawberry的复数形式 )
+strawberries	4	st'rɔ:brɪz	n. 草莓( strawberry的复数形式 )	n. 草莓
 strawberry	4	'strɒ:bәri	n. 草莓
 strawberry blond	4		微红金黄色; 微红金黄色头发的女郎
 strawberry blonde	4	ˈstrɔ:bəri blɔnd	n. 头发略带红色的金发女子
@@ -18044,39 +18044,39 @@ strawberry jam	4	ˈstrɔ:bəri dʒæm	草莓酱
 strawberry tomato	4	ˈstrɔ:bəri təˈmɑ:təu	茶蔗子属
 strawberry tree	4	ˈstrɔ:bəri tri:	杨梅, 莓实树
 strawboard	10	'strɒ:bɒ:d	n. 硬纸板	[化] 黄纸板
-strawed	10	strɔː	n. 稻草；吸管；一文不值的东西	a. 稻草的；无价值的	n. (Straw)人名；(英)斯特劳
+strawed	4	strɔː	n. 稻草；吸管；一文不值的东西	a. 稻草的；无价值的	n. (Straw)人名；(英)斯特劳
 strawhat	10	'strɔ:hæt	n. 草帽, <美>夏季剧场
 strawman	10	st'rɔ:mæn	稻草人
-straws	10	st'rɔ:z	n. 稻草( straw的名词复数 ); 麦秆; 吸管; 毫无价值的东西
+straws	4	st'rɔ:z	n. 稻草( straw的名词复数 ); 麦秆; 吸管; 毫无价值的东西
 strawy	10	'strɒ:i	a. 稻草的, 稻草状的
 stray	5	strei	n. 走失的家畜, 浪子	a. 迷途的, 偶然的	vi. 迷路, 彷徨, 流浪
-strayed	10	streid	v. 走失( stray的过去式和过去分词 ); 偏离正题; 走入歧途; （已婚者或有固定关系者）有外遇
-straying	9	streiŋ	v. 走失( stray的现在分词 ); 偏离正题; 走入歧途; （已婚者或有固定关系者）有外遇
+strayed	5	streid	v. 走失( stray的过去式和过去分词 ); 偏离正题; 走入歧途; （已婚者或有固定关系者）有外遇
+straying	5	streiŋ	v. 走失( stray的现在分词 ); 偏离正题; 走入歧途; （已婚者或有固定关系者）有外遇
 streak	4	stri:k	n. 条理, 斑纹, 倾向	vt. 加条纹	vi. 变成条纹, 飞跑
 streak camera	4	stri:k ˈkæmərə	（等离子）超高速扫描照相机
-streaked	8	stri:kt	a. 有条纹的
+streaked	4	stri:kt	a. 有条纹的
 streaker	10	ˈstri:kə(r)	n. (1970年代出现的)裸跑者
 streakier	10	ˈstri:kiə	a. 有斑点的, 有条纹的, 容易变的( streaky的比较级 )
 streakily	10	ˊstriːkili	adv. 有纹地;容易发怒地
 streakiness	10	ˊstriːkinis	n. 有条[斑] 纹;易怒
-streaking	9	'stri:kiŋ	n. 裸奔	[电] 条纹
+streaking	4	'stri:kiŋ	n. 裸奔	[电] 条纹
 streaky	7	'stri:ki	a. 有条纹的, 有斑点的, 容易变的
 stream	3	stri:m	n. 水流, 小河, 流出, 趋势, 人潮	vt. 流出, 流动, 展开	vi. 流, 涌, 飘扬	[计] 流
 stream of consciousness	3	stri:m ɔv ˈkɔnʃəsnɪs	n. 意识流
 streambed	8	'stri:mbed	n. 河床
 streamer	7	'stri:mә	n. 横幅, 饰带, 流光, 通栏标题
-streamers	10	ˈstri:məz	n. （作装饰用的）彩色纸带( streamer的复数形式 ); 长条旗; 帷幔
+streamers	7	ˈstri:məz	n. （作装饰用的）彩色纸带( streamer的复数形式 ); 长条旗; 帷幔
 streamflood	10	stri:mf'lʌd	槽洪
 streamflow	10	'stri:mflәu	n. 河流流量
 streamhandling	10	'stri:m,hændliŋ	流动式处理, 连续进料或输送
-streaming	8	'stri:miŋ	[电] 流
+streaming	3	'stri:miŋ	[电] 流
 streamless	10	'stri:mlis	a. 无溪流的
 streamlet	10	'stri:mlit	n. 小溪, 细流
 streamline	6	'stri:mlain	n. 流线, 流线型	vt. 使成流线型, 使合理化
 streamlined	6	'stri:mlaind	a. 流线的, 流线型的, 集成一个整体的, 现代化了的, 精简了的, 合理化了的
 streamliner	8	'stri:mlainә	n. 流线型火车, 流线型物, 现代化了之物
-streamlines	10	ˈstri:mlainz	n. 把…做成流线型( streamline的名词复数 ); 简化使效率更高; （系统、机构等）效率更高; （尤指）使增产节约
-streamlining	8		n. 吝形化, 流线型化
+streamlines	6	ˈstri:mlainz	n. 把…做成流线型( streamline的名词复数 ); 简化使效率更高; （系统、机构等）效率更高; （尤指）使增产节约
+streamlining	6		n. 吝形化, 流线型化
 streamside	10	'stri:msaid	n. 河滨,河边地带
 streamy	10	'stri:mi	a. 多河流的, 流水般的
 streatham	7		n. (Streatham)人名；(英)斯特里特姆
@@ -18089,7 +18089,7 @@ street address	2	stri:t əˈdres	街道地址
 street angel	3		马路天使,娼妓
 street arab	3		n. 流浪儿
 street child	1	stri:t tʃaild	n. 无家可归的流浪儿；小乞丐
-street cleaner	4	stri:t ˈkli:nə	n. 清道夫
+street cleaner	2	stri:t ˈkli:nə	n. 清道夫
 street corner	2	stri:t ˈkɔ:nə	转角；街头
 street credibility	4	stri:t ˌkredəˈbɪlɪti:	n. 街头信誉
 street front	2		临街空地；街面
@@ -18108,9 +18108,9 @@ streetcar	6	'stri:tkɑ:	n. 有轨电车
 streetcars	10	ˈstri:tˌkɑ:z	n. 有轨电车( streetcar的复数形式 )
 streetlamp	7	'stri:tlæmp	n. 街灯
 streetlight	6	'stri:tlait	n. 街灯, 路灯
-streetlights	10	ˈstri:tlaits	n. 街灯( streetlight的复数形式 )
+streetlights	6	ˈstri:tlaits	n. 街灯( streetlight的复数形式 )
 streetmap	10	ˊstriːtmæp	n. 街道图
-streets	10	stri:ts	n. 街道；市区；城市道路（street的复数形式）
+streets	1	stri:ts	n. 街道；市区；城市道路（street的复数形式）
 streetscape	8	stri:ts'keɪp	街景画
 streetwalk	10	st'ri:twɔ:k	毫不费力地走过场
 streetwalker	8	'stri:t.wɒ:kә	n. 拉客妓女
@@ -18121,10 +18121,10 @@ streetworker	10	'stri:t,w\\\\:kә(r)	n. <美><加拿大>街道工作者
 streisand	8		n. (Streisand)人名；(英)斯特赖桑德	斯特赖桑德
 strength	2	streŋθ	n. 力量, 实力, 强度, 浓度, 人数, 抵抗力	[化] 强度
 strengthen	3	'streŋθәn	vt. 加强, 变坚固	vi. 变强, 股票上涨
-strengthened	7	ˈstreŋθnd	v. 加强, 巩固( strengthen的过去式和过去分词 )
+strengthened	3	ˈstreŋθnd	v. 加强, 巩固( strengthen的过去式和过去分词 )
 strengthener	9	'sreŋθənə	助力器
-strengthening	6	'streŋθәniŋ	[医] 强化的; 强化, 加固
-strengthens	10	ˈstreŋθnz	v. 加强, 巩固( strengthen的第三人称单数 )
+strengthening	3	'streŋθәniŋ	[医] 强化的; 强化, 加固
+strengthens	3	ˈstreŋθnz	v. 加强, 巩固( strengthen的第三人称单数 )
 strengthing	10	streŋθ; streŋkθ	n. 力, 气力, 力量；实力, 活力；效力；影响力；资力；权力
 strengthless	10	'streŋθlis	a. 无力量的
 strenuosity	10	,strenju'ɔsiti	n. 费力, 艰辛
@@ -18163,15 +18163,15 @@ stress on	2		强调
 stress test	2	stres test	负荷试验
 stress-relieving	10	st'resrɪl'i:vɪŋ	消除噪声抗扰
 stressable	10	'stresәbl	a. 可用重音读的, 可重读的
-stressed	7		a. 感到有压力的；紧张的
+stressed	2		a. 感到有压力的；紧张的
 stressed-out	10	st'rest'aʊt	a. 因心理紧张而被压垮的
-stresses	10	stresiz	n. 强调( stress的名词复数 ); 重音; 压力; 重力	v. 重读( stress的第三人称单数 ); [机械学]使承受压力; 给…加压力（或应力）
+stresses	2	stresiz	n. 强调( stress的名词复数 ); 重音; 压力; 重力	v. 重读( stress的第三人称单数 ); [机械学]使承受压力; 给…加压力（或应力）
 stressful	5		a. 着重, 强调, 重读, 使受应力
-stressing	10	stresɪŋ	v. 重读( stress的现在分词 ); [机械学]使承受压力; 给…加压力（或应力）; 加载
+stressing	2	stresɪŋ	v. 重读( stress的现在分词 ); [机械学]使承受压力; 给…加压力（或应力）; 加载
 stressor	5	'stresә	[医] 紧张性刺激; 应激物
 stretch	2	stretʃ	n. 伸展, 张开, 连绵, 一段路, 一段时间	a. 可伸缩的, 弹性的	vt. 伸展, 张开, 曲解, 使过度伸展	vi. 伸展, 延伸
 stretch a point	2		破例让步
-stretch marks	4		n. 肥胖纹；妊娠纹
+stretch marks	2		n. 肥胖纹；妊娠纹
 stretch oneself	5		伸展身体,伸懒腰
 stretch oneself out	5		伸开四肢
 stretch out	2		伸手, 开始大踏步走
@@ -18180,13 +18180,13 @@ stretch runner	4		末段直道跑运动员(或赛马)；善于直道冲刺的运
 stretch the rule	2		放宽限制
 stretch the truth	2		夸张,夸大事实
 stretchable	9	'strɛtʃəbl	[医]有弹性的
-stretched	7		a. 拉伸的, 伸展了的
+stretched	2		a. 拉伸的, 伸展了的
 stretched-out	10	'stretʃt'ajt	a. 伸长的, 延长的
 stretcher	6	'stretʃә	n. 担架, 延伸器	[医] 担架
-stretchers	10	ˈstretʃəz	n. 担架( stretcher的复数形式 )
-stretches	10	stretʃiz	n. 一段时间( stretch的名词复数 ); 一片; 方向	v. 伸展, 拉紧( stretch的第三人称单数 ); 延伸; 拉长; 损伤
+stretchers	6	ˈstretʃəz	n. 担架( stretcher的复数形式 )	n. 担架, 延伸器	[医] 担架
+stretches	2	stretʃiz	n. 一段时间( stretch的名词复数 ); 一片; 方向	v. 伸展, 拉紧( stretch的第三人称单数 ); 延伸; 拉长; 损伤
 stretchier	10	ˈstretʃiə	a. 有弹性的( stretchy的比较级 )
-stretching	7	'stretʃiŋ	[机] 伸展作业, 锻伸作业
+stretching	2	'stretʃiŋ	[机] 伸展作业, 锻伸作业
 stretchmark	10	ˈstretʃmɑ:k	n. 萎缩纹
 stretchy	8	'stretʃi	a. 可延伸的, 有弹性的, 易延伸过长的
 stretford	8	'stretfәd	斯特雷特福德(英国西北部一城市)
@@ -18195,16 +18195,16 @@ stretto	10	'stretәu	提前进入
 streusel	9	'stru:zl,'ʃtrәizәl	(撒在糕点上的)糖粉奶油细末, 长面包
 streuth	10	stru:θ	int. （表示惊讶、厌烦等）哎哟
 strew	5	stru:	vt. 散播, 撒满
-strewing	10	stru:ɪŋ	v. 撒在…上( strew的现在分词 ); 散落于; 点缀; 撒满
+strewing	5	stru:ɪŋ	v. 撒在…上( strew的现在分词 ); 散落于; 点缀; 撒满
 strewment	10	'stru:mәnt	n. <古>撒(或用来撒)的东西(如鲜花等)
-strewn	7	stru:n	strew的过去分词
-strews	10	stru:z	v. 撒在…上( strew的第三人称单数 ); 散落于; 点缀; 撒满
+strewn	5	stru:n	strew的过去分词	vt. 散播, 撒满
+strews	5	stru:z	v. 撒在…上( strew的第三人称单数 ); 散落于; 点缀; 撒满
 strewth	9	stru:θ	int. （表示惊讶、厌烦等）哎哟
 stria	10	'straiә	n. 线条, 条纹	[医] 纹
 striate	9	'straieit	a. 有条纹的	vt. 加条纹
 striated	8	'straieitid	a. 有条纹的, 有线纹的	[医] 纹状的
-striates	10	'straɪət; 'straɪeɪt	a. 有条纹的	vt. 加条纹, 加条痕
-striating	10	'straɪət; 'straɪeɪt	a. 有条纹的	vt. 加条纹, 加条痕
+striates	9	'straɪət; 'straɪeɪt	a. 有条纹的	vt. 加条纹, 加条痕
+striating	9	'straɪət; 'straɪeɪt	a. 有条纹的	vt. 加条纹, 加条痕
 striation	8	stai'eiʃәn	n. 条纹, 条纹状	[医] 条纹状态; 纹
 strich	10	st'rɪtʃ	毫米
 strick	10	strik	n. 击球；小麻耙；一束麻, 一束丝
@@ -18218,7 +18218,7 @@ striction	10	'strikʃәn	n. 收缩；约束；拉紧
 strictly	3	'striktli	adv. 严格地, 确实地
 strictness	8	'stiktnis	n. 严格, 严密, 严重
 stricture	5	'striktʃә	n. 狭窄, 指责, 束缚	[医] 狭窄
-strictures	10	ˈstrɪktʃəz	n. 苛评( stricture的复数形式 ); 指责; 紧束; 约束
+strictures	5	ˈstrɪktʃəz	n. 苛评( stricture的复数形式 ); 指责; 紧束; 约束
 stricturoscope	10	'striktʃәrә,skәup	直肠狭窄镜
 strid	10	strid	stride的过去分词
 stridden	10	'stridn	stride的过去分词
@@ -18229,8 +18229,8 @@ stridency	9		n. 刺耳；尖锐
 strident	6	'straidnt	a. 刺耳的, 吱吱尖叫的, 尖锐的, 刺眼的	[医] 喘鸣性的
 stridently	8	'straidentli	adv. 刺耳地；尖声地
 strider	8	'straidə	n. 出击飞龙（游戏名）
-strides	10	straidz	n. <非正><澳>裤子; 大步( stride的名词复数 ); 步法; 步态; 进展	v. 大踏步走, 跨过( stride的第三人称单数 )
-striding	9	straidɪŋ	v. 大踏步走, 跨过( stride的现在分词 )
+strides	4	straidz	n. <非正><澳>裤子; 大步( stride的名词复数 ); 步法; 步态; 进展	v. 大踏步走, 跨过( stride的第三人称单数 )
+striding	4	straidɪŋ	v. 大踏步走, 跨过( stride的现在分词 )
 stridor	9	'straidә	[医] 喘鸣
 stridulant	10	'stridjjlәnt	a. 发出刺耳声的,尖声的
 stridulate	10	'stridjuleit	vi. 发出刺耳叫声
@@ -18295,11 +18295,11 @@ strikeless	10	'straiklis	a. 无罢工的
 strikeout	6	'straikaut	n. 三击未中出局, 失败
 strikeover	10	'straik,әjvә(r)	n. 两字母重叠
 striker	4	'straikә	n. 打击者, 罢工者	[经] 罢工者
-strikes	10	straiks	n. 袭击( strike的名词复数 ); 罢工[课, 市]; 突然发现	v. 打( strike的第三人称单数 ); 击; 敲响; 报时
-striking	3	'straikiŋ	a. 醒目的, 惊人的, 打击的, 罢工的	[法] 罢工的, 罢市的, 罢课的
-striking circle	3	ˈstraikiŋ ˈsə:kl	击球圈
-striking force	3		打击力量;机动兵力
-striking price	3	ˈstraikiŋ prais	n. 协定价格, 定约价
+strikes	2	straiks	n. 袭击( strike的名词复数 ); 罢工[课, 市]; 突然发现	v. 打( strike的第三人称单数 ); 击; 敲响; 报时
+striking	2	'straikiŋ	a. 醒目的, 惊人的, 打击的, 罢工的	[法] 罢工的, 罢市的, 罢课的
+striking circle	2	ˈstraikiŋ ˈsə:kl	击球圈
+striking force	2		打击力量;机动兵力
+striking price	2	ˈstraikiŋ prais	n. 协定价格, 定约价
 strikingly	6		adv. 显著地, 惊人地, 引人注目地
 strikle	10	st'rɪkl	斗刮, 刮平器
 strimmer	10	ˈstrɪmə(r)	n. 草坪修剪器
@@ -18324,14 +18324,14 @@ stringendo	10	strin'dʒendәu	a. 渐快的	adv. [乐]逐渐加快地, 渐快地
 stringent	5	'strindʒәnt	a. 迫切的, 严厉的, 银根紧的	[医] 约束的, 紧迫的
 stringently	8	ˈstrɪndʒəntlɪ	adv. 严格地, 严厉地
 stringer	7	'striŋә	n. 纵梁, 楼梯基, 上弦工人, 出售弓弦的人, 制造弓弦的人
-stringers	10	ˈstriŋəz	n. 上弦匠, 长条支承木材( stringer的复数形式 )
+stringers	7	ˈstriŋəz	n. 上弦匠, 长条支承木材( stringer的复数形式 )
 stringhalt	10	'striŋhɔ:lt	n. 跛行症	[医] 跛行症(马)
-stringier	10	ˈstriŋiə	a. 纤维的( stringy的比较级 )
+stringier	7	ˈstriŋiə	a. 纤维的( stringy的比较级 )	a. 线, 绳的, 纤维的, 粘性的
 stringiness	10	st'rɪdʒɪnəs	粘性; 延性
-stringing	10	'striŋiŋ	n. 串接, 捆接；接下油套管
+stringing	3	'striŋiŋ	n. 串接, 捆接；接下油套管
 stringless	10	'striŋlis	a. 无弦的
 stringpiece	10	'striŋpi:s	n. 纵梁, 楼梯基
-strings	8		n. 附带条件, 弦乐部分, 弦乐器
+strings	3		n. 附带条件, 弦乐部分, 弦乐器
 stringy	7	'striŋi	a. 线, 绳的, 纤维的, 粘性的
 stringybark	10	strɪnɡɪ'bɑ:k	澳洲桉树或桉树皮
 striograph	10	'straiәu^rɑ:f	影象图
@@ -18349,7 +18349,7 @@ strip lighting	3	strip ˈlaɪtɪŋ	n. 条形照明
 strip mall	3		（公路旁边的）购物饮食街, 商店街
 strip mine	3		露天矿
 strip miner	3	strip ˈmaɪnə	露天矿工
-strip mining	4		露天开採
+strip mining	3		露天开採
 strip of	3		剥夺,搬掉
 strip off	3		剥去,脱去,除去
 strip out	3		拿走所有东西	剥除	剔除
@@ -18361,20 +18361,20 @@ strip-mined	10	'stripmain	vt. 露天开采
 strip-search	10	strip sə:tʃ	v. （通常指为检查是否携带毒品或武器而）对…进行裸体搜查
 stripdown	10	st'rɪpdaʊn	把（墙上门上的东西）刮干净, 拆干净, 拆卸
 stripe	4	straip	n. 斑纹, 条纹	[医] 纹, 条纹
-striped	5	straipt	a. 有斑纹的
+striped	4	straipt	a. 有斑纹的
 striped-pants	10	'straiptpænts, 'straipid-	a. 刻板的, 过于注重形式的
 striper	7	'straipә	[美俚](戴有臂章的)现役军人或海军军官
 stripfilm	10	'stripfilm	n. 幻灯片, (幻灯)片带,片条
-striping	10	st'rɪpɪŋ	n. 条纹（图案）
+striping	4	st'rɪpɪŋ	n. 条纹（图案）
 stripling	9	'stripliŋ	n. 年轻人, 小伙子
-striplings	10	ˈstrɪplɪŋz	n. 青年, 小伙子( stripling的复数形式 )
+striplings	9	ˈstrɪplɪŋz	n. 青年, 小伙子( stripling的复数形式 )
 stripmine	10	'stripmain	vt., vi. [美国英语]【采矿】露天开采(矿石)[亦作strip]
 strippable	10	st'rɪpəbl	可露天开采的, 可剥夺的
 strippant	10	'stripәnt	反萃取剂, 洗涤剂
-stripped	7	stript	a. 剥去的
+stripped	3	stript	a. 剥去的
 stripper	6	'stripә	n. 剥...的人, 刮毛器, 折卸器, 剥皮器, 露天矿矿工, 低产井, 枯竭井	[化] 汽提塔; 去漆药水
-strippers	10	ˈstripəz	n. 脱衣舞表演者, 脱衣舞女( stripper的复数形式 )
-stripping	8	'stripiŋ	[计] 撤销, 剥离, 拆封	[化] 反萃取; 汽提; 剥离
+strippers	6	ˈstripəz	n. 脱衣舞表演者, 脱衣舞女( stripper的复数形式 )
+stripping	3	'stripiŋ	[计] 撤销, 剥离, 拆封	[化] 反萃取; 汽提; 剥离
 stript	10	stript	<罕>strip 的过去式和过去分词
 striptease	8	'stripti:z	n. 脱衣舞	vi. 跳脱衣舞
 stripteases	10	ˈstripti:ziz	n. 脱衣舞( striptease的复数形式 )
@@ -18386,18 +18386,18 @@ strive against	4		反抗
 strive for	4		奋斗, 争取
 strive to	4	straiv tu:	力图；力求
 strive with	4		与...作斗争
-strived	10	straivd	v. 努力奋斗, 力求( strive的过去式和过去分词 )
-striven	10	'strivn	strive的过去分词
+strived	4	straivd	v. 努力奋斗, 力求( strive的过去式和过去分词 )
+striven	4	'strivn	strive的过去分词	vi. 努力, 奋斗, 斗争
 striver	8		n. 奋斗者
-strives	10	straivz	n. 争吵, 斗争, 冲突( strife的名词复数 )	v. 努力奋斗, 力求( strive的第三人称单数 )
-striving	7	'straiviŋ	n. 努力；斗争
+strives	4	straivz	n. 争吵, 斗争, 冲突( strife的名词复数 )	v. 努力奋斗, 力求( strive的第三人称单数 )
+striving	4	'straiviŋ	n. 努力；斗争
 stroam	10	strәum	vi.<英方>散步,闲逛
 stroan	10	strәun	(=strone)[苏]小便
 strobe	7	strәub	n. 闪光, 频闪仪, 频闪管
 strobic	10	'strɔbik	a. 旋转的, 似旋转的
 strobilaceous	10	strəʊbɪ'leɪʃəs	a. （似）球果的
 strobilae	10	strəʊbɪ'li:	链体
-strobing	9		[计] 选通
+strobing	7		[计] 选通
 strobinin	10	'strɔbinin	黑蚜虫红色素
 strobo	10	'strәubә	闪光放电管
 strobolux	10	'strәubә,lʌks	(大功率)频闪观测器
@@ -18405,7 +18405,7 @@ strobophonometer	10	,strәubәfәu'nɔmitә	爆震测声计(测量汽油在发�
 stroboradiograph	10	,strәjbә'reidiә^rɑ:f, ,strɔ-; -^ræf	n. 频闪射线照片
 stroboscope	10	'strәubәskәup	n. 频闪观测器	[计] 闪光仪
 stroboscopic	9	,strәjbәj'skɔpik, ,strɔ-	[医] 动态镜的
-strode	10	strәud	stride的过去式
+strode	4	strәud	stride的过去式	n. 大步, 步幅, 步态, 进步	v. 迈大步走, 跨过, 跨
 stroganoff	9	'strɔ^әnɔf	a. (肉类等切丝后) 加蘑菇和酸奶油炒的
 stroke	3	strәuk	n. 笔划, 打, 中风, 抚, 摩, 冲程	vt. 划尾桨, 抚, 摩, 划去	[计] 笔划
 stroke down	3		平息,抚慰
@@ -18414,12 +18414,12 @@ stroke path	3		勾划路径
 strokeed	10	strəʊk	n. 打, 击, 敲；抽打；打击；击中；撞击	vt. (用笔等)画；划掉：；【体育】击(球), 打(球)	vi. 【体育】击球；【划船】作尾桨手；指挥划桨
 strokeing	10	strəʊk	n. 打, 击, 敲；抽打；打击；击中；撞击	vt. (用笔等)画；划掉：；【体育】击(球), 打(球)	vi. 【体育】击球；【划船】作尾桨手；指挥划桨
 strokesman	10	st'rəʊksmæn	后桨手
-stroking	9		n. 扩程；按抚法
+stroking	3		n. 扩程；按抚法
 stroll	4	strәul	n. 闲逛, 漫步	v. 闲逛, 漫步
 stroller	6	'strәulә	n. 散步者, 流浪者
-strollers	10	ˈstrəuləz	n. 散步者, 闲逛者( stroller的复数形式 )
-strolling	9	'strәuliŋ	a. 巡回演出的；消闲散步的
-strolls	10	strəulz	n. 溜达, 散步, 闲逛( stroll的名词复数 )
+strollers	6	ˈstrəuləz	n. 散步者, 闲逛者( stroller的复数形式 )
+strolling	4	'strәuliŋ	a. 巡回演出的；消闲散步的
+strolls	4	strəulz	n. 溜达, 散步, 闲逛( stroll的名词复数 )
 stroma	8	'strәumә	n. 基质, 底质, 底座	[化] 叶绿体基质
 stromal	9		[医] 基质的
 stromatite	10	'strәumә,tait	[地质]叠层混合岩
@@ -18453,10 +18453,10 @@ strong-headed	10	'strɔŋhɛdɪd	adj. 刚愎自用的，固执的，任性的; �
 strong-willed	10	'strɔŋ'wild; 'strɔ:ŋ-	a. 意志坚强的
 strongarm	10	st'rɒnɡɑ:m	adj. <非正><贬>使用暴力的
 strongbox	9	'strɒŋbɒks	n. 保险箱
-stronger	8		[经] 强劲的
+stronger	1		[经] 强劲的
 stronghearted	10	'strɒŋ'hɑ:tid	a. 勇敢的
 stronghold	5	'strɒŋhәuld	n. 要塞, 堡垒, 大本营
-strongholds	10	ˈstrɔ:ŋˌhəʊldz	n. 要塞( stronghold的复数形式 ); 据点; 某事业备受支持的地方; 根据地
+strongholds	5	ˈstrɔ:ŋˌhəʊldz	n. 要塞( stronghold的复数形式 ); 据点; 某事业备受支持的地方; 根据地
 strongly	2	'strɒŋli	adv. 强有力地, 坚强地, 激烈地
 strongman	7	ˈstrɒŋmæn	n. 大力士
 strongpoint	9	'strɒŋpɒint	n. 据点, 长处
@@ -18472,20 +18472,20 @@ strook	10	strjk	<废>strike的过去式和过去分词
 strop	9	strɒp	n. 磨剃刀皮带, 滑索	vt. 磨
 strophanthus	10	strәu'fænθәs	(pl.strophanthuses)[植]毒毛旋花子
 strophe	9	'strәufi	n. 古希腊歌队唱的歌,诗节
-strophes	10	ˈstrəufiz	n. 古希腊歌队唱的歌, 诗节( strophe的名词复数 )
+strophes	9	ˈstrəufiz	n. 古希腊歌队唱的歌, 诗节( strophe的名词复数 )
 strophic	10	'strəʊfɪk	a. 反复曲式的, （歌曲）分节的
 strophism	10	'strɔfizәm	缠绕性
-stropped	10	strɔpt	v. 恼怒, 懊恼( strop的过去式和过去分词 )
+stropped	9	strɔpt	v. 恼怒, 懊恼( strop的过去式和过去分词 )
 stroppier	10	ˈstrɔpi:ə	a. 蛮横的, 刁蛮的( stroppy的比较级 )
-stropping	10	strɔpɪŋ	v. 恼怒, 懊恼( strop的现在分词 )
+stropping	9	strɔpɪŋ	v. 恼怒, 懊恼( strop的现在分词 )	n. 磨剃刀皮带, 滑索	vt. 磨
 stroppy	8	ˈstrɒpi	a. 蛮横的, 刁蛮的
-strops	10	strɔps	n. 恼怒, 懊恼( strop的名词复数 )
+strops	9	strɔps	n. 恼怒, 懊恼( strop的名词复数 )
 stroud	6	strajd	n. 粗呢衣服,粗呢毯子
 strouding	10	straud	n. (早期与北美印第安人做物物交换的)斯特劳德粗呢毯；粗毛织物；粗毛呢服
-strove	10	strәuv	strive的过去式
+strove	4	strәuv	strive的过去式	vi. 努力, 奋斗, 斗争
 strow	10	strәu	v. 散播
 stroy	10	strɔi	vt. [古]破坏（等于destroy）
-struck	8	strʌk	a. 受罢工影响的	strike的过去式和过去分词
+struck	2	strʌk	a. 受罢工影响的	strike的过去式和过去分词
 strucken	10	'strʌkən	<废>strike的过去分词
 structon	10	'strʌktɔn	结构单元(指无定形固体, 例如玻璃中的原子结构单元)
 structural	3	'strʌktʃәrәl	a. 结构的, 建筑的	[医] 结构的
@@ -18496,9 +18496,9 @@ structuralist	7	'strʌktʃәrәlist	n. 结构主义者, 结构语言学家
 structuralize	10	'strʌktʃәrәlaiz	vt. 使机能体现于组织结构中, 把...吸收到结构中去
 structurally	6		[计] 结构地
 structure	1	'strʌktʃә	n. 结构, 构造, 建筑物	vt. 构成, 组织
-structured	4		a. 有结构的	[计] 结构的
+structured	1		a. 有结构的	[计] 结构的
 structureless	10	'strʌktʃәlis	a. 无结构的, 无细胞结构的
-structuring	7		[计] 结构的
+structuring	1		[计] 结构的
 structurism	10	'strʌktʃәrizəm	n. [艺]结构主义(现代艺术流派之一,强调基本几何图形或结构的艺术)
 structurist	10	'strʌktʃәrist	n. 结构主义者,结构派成员
 structurize	10	'strʌktʃәraiz	vt.使具有结构, 使结构化, 在结构上组织
@@ -18511,29 +18511,29 @@ struggle on	2		斗争下去
 struggle together	2		一起挣扎
 struggle with	2		向…作斗争,同…搏斗
 struggler	9		n. 斗争者, 奋斗者, 挣扎着的人
-struggles	10	ˈstrʌɡlz	n. 打斗( struggle的名词复数 )	v. 搏斗( struggle的第三人称单数 ); 奋斗; 努力; 争取
-struggling	5	'strʌgliŋ	a. 努力的, 奋斗的, 苦斗的
+struggles	2	ˈstrʌɡlz	n. 打斗( struggle的名词复数 )	v. 搏斗( struggle的第三人称单数 ); 奋斗; 努力; 争取
+struggling	2	'strʌgliŋ	a. 努力的, 奋斗的, 苦斗的
 struldbrug	10	'strʌldbrʌ^	n. 老而不死的人
 struldbruggian	10	strʌld'brʌ^iәn	腐败的, 老朽的, 昏庸的
 strum	7	strʌm	n. 弹拨(声)	v. 漫不经心地弹, 漫不经心地奏
 struma	10	'stru:mә	n. 甲状腺肿, 腺病	[医] 甲状腺肿; 腺病, 瘰疬
 strumae	10	ˊstruːmiː	struma的复数形
-strummed	10	strʌmd	v. （漫不经心地）弹（弦乐器）( strum的过去式和过去分词 ); （漫不经心地）弹拨
-strumming	9	strʌmɪŋ	v. （漫不经心地）弹（弦乐器）( strum的现在分词 ); （漫不经心地）弹拨
+strummed	7	strʌmd	v. （漫不经心地）弹（弦乐器）( strum的过去式和过去分词 ); （漫不经心地）弹拨
+strumming	7	strʌmɪŋ	v. （漫不经心地）弹（弦乐器）( strum的现在分词 ); （漫不经心地）弹拨
 strumous	10	'stru:mәs	a. 甲状腺肿的, 腺病的	[医] 腺病的, 瘰疬的
 strumpet	9	'strʌmpit	n. 妓女
 strumpets	10	'strʌmpɪt	n. 妓女；娼妓
-strums	10	strʌmz	v. （漫不经心地）弹（弦乐器）( strum的第三人称单数 ); （漫不经心地）弹拨
-strung	8	strʌŋ	string的过去式和过去分词
+strums	7	strʌmz	v. （漫不经心地）弹（弦乐器）( strum的第三人称单数 ); （漫不经心地）弹拨
+strung	3	strʌŋ	string的过去式和过去分词	n. 线, 细绳, 一串, 字符串	vt. 串起, 成串, 收紧, 缚, 扎	vi. 成一串
 strung-out	10	st'rʌŋ'aʊt	有吸毒瘾的, 因吸毒而身体虚弱的
 strunt	10	strʌnt	n. [苏]马尾等的根部	n. 将马、羊尾等剪短
 strut	6	strʌt	n. 高视阔步, 支柱, 压杆	vi. 趾高气扬地走, 肿胀	vt. 用支柱支撑, 炫耀
 strutbeam	10	'strʌtbi:m	n. 支梁
 struthonian	10	stru:'θәjniәn	a. (鸵鸟似地把头钻进沙里) 不敢正视现实的
 strutt	9	strʌt	斯特拉特(姓氏)
-strutted	10	strʌtid	v. 趾高气扬地走, 高视阔步( strut的过去式和过去分词 )
+strutted	6	strʌtid	v. 趾高气扬地走, 高视阔步( strut的过去式和过去分词 )
 strutter	10	'strʌtә	n. 高视阔步者
-strutting	9	'strʌtiŋ	a. 肿胀的, 高视阔步的
+strutting	6	'strʌtiŋ	a. 肿胀的, 高视阔步的
 struverite	10	'stru:vә,rait	钛铌钽矿, 钽金红石
 strychnia	10	'strikniә	n. <罕> = strychnine
 strychnic	10	'striknik	a. 马钱子碱的
@@ -18546,11 +18546,11 @@ sts	9		abbr. 舰对岸（ship to shore）；特殊处理钢（Special Treatment 
 stu	8	stju:	n. 斯图（男子名, 等于Stuart）
 stuart	3	stjuәt	n. 英国斯图亚特王室；斯图尔特（男子名, 等于Stewart）
 stub	6	stʌb	n. 断肢, 烟蒂, 树桩, 残余, 存根	vt. 连根拔除, 踩熄	[计] 存根
-stubbed	9	'stʌbd	a. 多残根的, 残段的, 粗短的
-stubbier	10	'stʌbi	a. stubby（树桩的, 残枝的）的变形
-stubbing	10	stʌbɪŋ	v. 使（脚趾）碰到某物( stub的现在分词 ); （在硬物上）碾灭（烟头）; 把（香烟等）弄灭
+stubbed	6	'stʌbd	a. 多残根的, 残段的, 粗短的
+stubbier	6	'stʌbi	a. stubby（树桩的, 残枝的）的变形
+stubbing	6	stʌbɪŋ	v. 使（脚趾）碰到某物( stub的现在分词 ); （在硬物上）碾灭（烟头）; 把（香烟等）弄灭
 stubble	6	'stʌbl	n. 残株, 茬
-stubbled	9	'stʌbld	a. 花茬的, 满是茬的
+stubbled	6	'stʌbld	a. 花茬的, 满是茬的
 stubbly	8	'stʌbli	a. 多残株的, 短而硬的
 stubborn	5	'stʌbәn	a. 顽固的, 不听话的, 执拗的, 棘手的
 stubbornly	6		adv. 倔强地；顽固地
@@ -18562,16 +18562,16 @@ stuccoed	9	ˈstʌkəud	v. 用拉毛粉饰法粉饰( stucco的过去式和过去�
 stuccoer	10	'stʌkəʊ	n. 【建筑业】；粉饰灰泥, 灰泥, 灰墁	vt. 用拉毛粉饰法粉饰, 粉刷：
 stuccoes	10	ˈstʌkəuz	v. 用拉毛粉饰法粉饰( stucco的第三人称单数 )
 stuccowork	10	'stʌkәjw\\\\:k	n. 毛粉饰, 拉毛粉饰
-stuck	4	stʌk	stick的过去式和过去分词
-stuck on	4	stʌk ɔn	<俚>被…迷住
-stuck up	4		傲慢的; 自大的
-stuck with	4		被迫接受；无法摆脱；肩负
+stuck	2	stʌk	stick的过去式和过去分词	n. 棍, 棒, 刺, 枯枝, 茎, 条状物	vt. 插进, 刺入, 钉住, 伸出, 粘贴, 停止	vi. 粘住, 停留, 坚持, 陷住, 伸出
+stuck on	2	stʌk ɔn	<俚>被…迷住
+stuck up	2		傲慢的; 自大的
+stuck with	2		被迫接受；无法摆脱；肩负
 stuck-up	10	'stʌk'ʌp	a. 高傲的, 自大的
 stud	5	stʌd	n. 装饰钮扣, 大头钉, 领扣, 种马	vt. 镶嵌, 点缀, 散布
 studbook	10	'stʌdbuk	n. 良种登记册
-studded	8	ˈstʌdɪd	v. 布满颗粒, 打上装饰钉, 镶嵌; 镶嵌(stud的过去式和过去分词)
+studded	5	ˈstʌdɪd	v. 布满颗粒, 打上装饰钉, 镶嵌; 镶嵌(stud的过去式和过去分词)
 studdie	10	'stʌdi, 'stj-	n. <苏格兰> = stithy
-studding	10	'stʌdiŋ	n. 板墙筋
+studding	5	'stʌdiŋ	n. 板墙筋
 studdle	10	'stʌdl	棚梁中柱
 student	1	'stju:dnt	n. 学生, 研究者, 学者
 student assistant	3		助教
@@ -18580,15 +18580,15 @@ student government	1		学生自治会
 student lamp	3	ˈstju:dənt læmp	书桌台灯
 student policy	1		学生保险
 student teacher	1	ˈstju:dənt ˈti:tʃə	n. 实习教师
-student teaching	2	ˈstju:dənt ˈti:tʃɪŋ	教学实习
+student teaching	1	ˈstju:dənt ˈti:tʃɪŋ	教学实习
 student union	1		学生会
 student-oriented	10	st'ju:dnt'ɔ:rɪəntɪd	adj. 以学生为中心的
 studentship	8		n. 学生身分, (英)大学奖学金
-studentships	10	'stjuːdentʃɪp	n. 学生身分；（英）奖学金
+studentships	8	'stjuːdentʃɪp	n. 学生身分；（英）奖学金
 studfish	10	'stʌdfiʃ	n. [鱼类]; 星点底鳉(Fundulus catenatus); 链条底鳉(Fundulus stellifer)
 studhorse	10	'stʌdhɒ:s	n. 种马
-studied	6	'stʌdid	a. 有计划的, 慎重的
-studies	8		n. 研究；学习；学业（study的复数）
+studied	1	'stʌdid	a. 有计划的, 慎重的
+studies	1		n. 研究；学习；学业（study的复数）	n. 学习, 研究, 学科, 论文, 求学, 书房, 试作	vt. 学习, 读书, 研究, 考虑, 计划	vi. 学习, 思索
 studio	2	'stju:diәu	n. 工作室, 画室, 演播室, 电影制片厂
 studio apartment	2	ˈstju:diəu əˈpɑ:tmənt	n. 一个房间的小公寓住宅
 studio couch	3	ˈstju:diəu kautʃ	n. 可以当床用的长沙发
@@ -18604,29 +18604,29 @@ study hall	1		自修室
 study out	1		解决, 设计, 拟定
 study up	1		钻研
 study up on	1		对...进行仔细的研究
-studying	8		v. 学习；研究（study的ing形式）
+studying	1		v. 学习；研究（study的ing形式）
 stuff	1	stʌf	n. 原料, 要素, 东西, 材料, 素质, 织品, 废物, 废话	vt. 装填	vi. 狼吞虎咽
 stuff and nonsense	4		胡说八道,废话
-stuff shot	2		(篮球运动中将球塞入篮框的)塞篮(=dunk shet)
+stuff shot	1		(篮球运动中将球塞入篮框的)塞篮(=dunk shet)
 stuff up	1		塞满,堵塞
 stuff with	1		把…塞满
-stuffed	5		已经喂饱了的；塞满了的
+stuffed	1		已经喂饱了的；塞满了的
 stuffer	8	'stʌfә	n. 填塞工人, (非正式)贩卖假货的人	[计] 填充器
-stuffier	10	ˈstʌfi:ə	a. 空气不好的( stuffy的比较级 ); 通风不好的; （观点、举止）陈腐的; 鼻塞的
+stuffier	6	ˈstʌfi:ə	a. 空气不好的( stuffy的比较级 ); 通风不好的; （观点、举止）陈腐的; 鼻塞的
 stuffiness	8		n. 闷热；不通风；自负
-stuffing	6	'stʌfiŋ	n. 填塞物, 填料
+stuffing	1	'stʌfiŋ	n. 填塞物, 填料
 stuffless	10	'stʌflis	a. 无实质性东西的,不充实的,单薄的
-stuffs	10	stʌfs	v. 塞住( stuff的第三人称单数 ); 把…装进; 把…装满; （使）吃撑
+stuffs	1	stʌfs	v. 塞住( stuff的第三人称单数 ); 把…装进; 把…装满; （使）吃撑
 stuffy	6	'stʌfi	a. 闷热的, 窒息的, 乏味的, 固步自封的, 自以为是的
 stuggy	10	'stʌgi	a. 矮胖的, 健壮的
 stukeley	8		n. (Stukeley)人名；(英)斯蒂克利
 stull	10	stʌl	n. 横梁, 支柱
 stulm	10	stʌlm	平巷, 平峒
 stultification	10	.stʌltifi'keiʃәn	n. 使显得愚笨, 使无效	[法] 愚弄, 被愚弄
-stultified	10	ˈstʌltəˌfaɪd	v. 使成为徒劳, 使变得无用( stultify的过去式和过去分词 )
-stultifies	10	ˈstʌltəˌfaɪz	v. 使成为徒劳, 使变得无用( stultify的第三人称单数 )
+stultified	8	ˈstʌltəˌfaɪd	v. 使成为徒劳, 使变得无用( stultify的过去式和过去分词 )
+stultifies	8	ˈstʌltəˌfaɪz	v. 使成为徒劳, 使变得无用( stultify的第三人称单数 )
 stultify	8	'stʌltifai	vt. 使显得愚笨, 使变无效
-stultifying	9	ˈstʌltɪfaɪɪŋ	v. 使成为徒劳, 使变得无用( stultify的现在分词 )
+stultifying	8	ˈstʌltɪfaɪɪŋ	v. 使成为徒劳, 使变得无用( stultify的现在分词 )
 stum	10	stʌm	n. 未发酵的葡萄汁, 重酿葡萄酒
 stuma	10	'stju:mә; 'stu:-	n. 激动,焦虑,不安
 stumble	4	'stʌmbl	n. 绊倒, 蹒跚而行, 失足	vt. 使绊倒, 使困惑	vi. 绊倒, 失足, 失策, 犯错, 蹒跚, 踌躇
@@ -18636,11 +18636,11 @@ stumble into	4		跌入,无意中进入,误入,无意中发现,偶然找到
 stumble on	4		无意中发现,偶然找到
 stumble over	4		被…拌跌;结结巴巴地说出
 stumble upon	4		偶然发现
-stumbled	10	ˈstʌmbld	v. （不顺畅地）说( stumble的过去式和过去分词 ); 跌跌撞撞地走; 绊脚; （说话、演奏等）出错
+stumbled	4	ˈstʌmbld	v. （不顺畅地）说( stumble的过去式和过去分词 ); 跌跌撞撞地走; 绊脚; （说话、演奏等）出错
 stumbler	10	'stʌmblə	跌跤者; 有过失者; 结结巴巴说话者; 蹒跚行走者
-stumbles	10	ˈstʌmblz	v. （不顺畅地）说( stumble的第三人称单数 ); 跌跌撞撞地走; 绊脚; （说话、演奏等）出错
-stumbling	6		a. 障碍的
-stumbling block	6		障碍物, 绊脚石
+stumbles	4	ˈstʌmblz	v. （不顺畅地）说( stumble的第三人称单数 ); 跌跌撞撞地走; 绊脚; （说话、演奏等）出错
+stumbling	4		a. 障碍的
+stumbling block	4		障碍物, 绊脚石
 stumbling-block	10	s'tʌmblɪŋbl'ɒk	n. 造成困难或引起疑虑的事物, 障碍物, 绊脚石
 stumblingly	10	s'tʌmblɪŋlɪ	adv. 绊倒地, 蹒跚地
 stumer	10	'stju:mә	n. 伪造的支票, 赝品, 不中用的东西, 愚蠢可笑的错误	[法] 假钞票, 假支票, 错误
@@ -18651,31 +18651,31 @@ stump	5	stʌmp	n. 残株, 树桩, 烟蒂, 讲演台	vt. 砍断, 挑战, 难住	v
 stump speech	5	stʌmp spi:tʃ	n. 政治演说
 stump up	5		付出所需要的钱, 拿出一笔钱, 拿出
 stumpage	9	'stʌmpidʒ	n. 立木, 未砍伐的林木
-stumped	8	stʌmpt	v. 僵直地行走, 跺步行走( stump的过去式和过去分词 ); 把（某人）难住; 使为难; （选举前）在某一地区作政治性巡回
+stumped	5	stʌmpt	v. 僵直地行走, 跺步行走( stump的过去式和过去分词 ); 把（某人）难住; 使为难; （选举前）在某一地区作政治性巡回
 stumper	9	'stʌmpә	n. 砍伐树桩的人, 难题, (美)树桩演说家, 竞选演说者, 板球三柱门守球员
-stumping	9		n. 回采煤柱
-stumps	10	stʌmps	n. （被砍下的树的）树桩( stump的名词复数 ); 残肢; （板球三柱门的）柱; 残余部分	v. 僵直地行走, 跺步行走( stump的第三人称单数 ); 把（某人）难住; 使为难; （选举前）在某一地区作政治性巡回演说
+stumping	5		n. 回采煤柱
+stumps	5	stʌmps	n. （被砍下的树的）树桩( stump的名词复数 ); 残肢; （板球三柱门的）柱; 残余部分	v. 僵直地行走, 跺步行走( stump的第三人称单数 ); 把（某人）难住; 使为难; （选举前）在某一地区作政治性巡回演说
 stumpster	10	'stʌmpstә	[美]政治演说家
 stumpy	8	'stʌmpi	a. 树墩似的, 多根茬的	n. 矮胖者
 stun	4	stʌn	vt. 使昏迷, 使震惊, 打昏	n. 昏迷, 猛击
 stun grenade	5	stʌn grəˈneɪd	眩晕手榴弹（以响声、闪光令人眩晕的防暴武器）
 stun gun	4	stʌn ɡʌn	高压电枪
-stung	10	stʌŋ	sting的过去式和过去分词
+stung	5	stʌŋ	sting的过去式和过去分词	n. 叮, 刺痛, 刺激, 讽刺	vt. 叮, 刺痛, 刺激, 使苦恼	vi. 叮, 刺痛
 stunk	9	stʌŋk	stink的过去式和过去分词
 stunned	5		a. 受惊的
 stunner	8	'stʌnә	n. 令人震惊的事物, 绝妙的东西, 出色的人
-stunners	10	ˈstʌnəz	n. 把人打昏的人, 绝妙的东西, 出色的人( stunner的复数形式 )
+stunners	8	ˈstʌnəz	n. 把人打昏的人, 绝妙的东西, 出色的人( stunner的复数形式 )
 stunning	4	'stʌniŋ	a. 打昏迷的, 弄得人昏头昏脑的, 令人震惊的
 stunningly	7	'stʌnɪŋlɪ	adv. 绝妙地; 极好地; 令人震惊地; 使人目瞪口呆地
-stuns	10	stʌnz	v. 击晕( stun的第三人称单数 ); 使大吃一惊; 给（某人）以深刻印象; 使深深感动
+stuns	4	stʌnz	v. 击晕( stun的第三人称单数 ); 使大吃一惊; 给（某人）以深刻印象; 使深深感动
 stunsail	10	'stʌnsəl	n. 补助帆, 翼横帆
 stunt	5	stʌnt	n. 特技, 绝技, 花招, 噱头, 手腕, 发育不良	vt. 阻碍成长	vi. 表演特技
-stunted	7	'stʌntid	a. 成长受妨碍的, 发育不良的	[医] 发育障碍的, 短小的
+stunted	5	'stʌntid	a. 成长受妨碍的, 发育不良的	[医] 发育障碍的, 短小的
 stunter	10	stʌnt	vt. 阻碍…的正常发育(或成长)：妨碍…的正常增长(或发展)；使停止(发育、发展等)：；阻止, 妨碍：	n. 发育(或成长)的障碍；发育不良(或迟缓)；发展(或成长)不足
-stunting	10	s'tʌntɪŋ	v. 阻碍…发育[生长], 抑制, 妨碍( stunt的现在分词 )
+stunting	5	s'tʌntɪŋ	v. 阻碍…发育[生长], 抑制, 妨碍( stunt的现在分词 )
 stuntman	8		n. 特技人, 特技替身演员；表演者
-stuntmen	10	'stʌntmæn	n. 特技人, 特技替身演员；表演者
-stunts	10	stʌnts	n. 惊人的表演( stunt的名词复数 ); （广告中）引人注目的花招; 愚蠢行为; 危险举动	v. 阻碍…发育[生长], 抑制, 妨碍( stunt的第三人称单数 )
+stuntmen	8	'stʌntmæn	n. 特技人, 特技替身演员；表演者
+stunts	5	stʌnts	n. 惊人的表演( stunt的名词复数 ); （广告中）引人注目的花招; 愚蠢行为; 危险举动	v. 阻碍…发育[生长], 抑制, 妨碍( stunt的第三人称单数 )
 stuntster	10	'stʌntstә	[美]特技表演者
 stuntwoman	10	'stʌnt,wjmәn	n. 女特技替身演员
 stunty	10	'stʌnti	a. (过分)艳丽的, 炫耀的
@@ -18687,10 +18687,10 @@ stuped	10	stjuːp	n. 热敷布；笨人	vt. 热敷
 stupefacient	10	,stju:pi'feiʃәnt	a. 麻醉性的, 使不省人事的	n. 麻醉剂
 stupefaction	9	.stju:pi'fækʃәn	n. 麻醉, 昏睡, 昏迷
 stupefactive	10	,stju:pi'fæktiv	a. 麻醉性的,使人麻木的,使失去知觉的,致昏迷的
-stupefied	9	'stju:pɪfaɪd	v. 使发呆, 使昏昏沉沉( stupefy的过去式和过去分词 ); 使惊讶; 木然
-stupefies	10	ˈstu:pəˌfaɪz	v. 使发呆, 使昏昏沉沉( stupefy的第三人称单数 ); 使惊讶
+stupefied	8	'stju:pɪfaɪd	v. 使发呆, 使昏昏沉沉( stupefy的过去式和过去分词 ); 使惊讶; 木然
+stupefies	8	ˈstu:pəˌfaɪz	v. 使发呆, 使昏昏沉沉( stupefy的第三人称单数 ); 使惊讶
 stupefy	8	'stju:pifai	vt. 使麻醉, 使失去知觉, 使惊呆	[法] 使昏迷, 使失知觉, 使保若木鸡
-stupefying	9	ˈstju:pɪfaɪɪŋ	v. 使发呆, 使昏昏沉沉( stupefy的现在分词 ); 使惊讶
+stupefying	8	ˈstju:pɪfaɪɪŋ	v. 使发呆, 使昏昏沉沉( stupefy的现在分词 ); 使惊讶
 stupefyingly	9		令人震惊地
 stupend	10	stju:'pend	a. <古>=stupendous
 stupendous	7	stju:'pendәs	a. 惊人的, 巨大的
@@ -18701,7 +18701,7 @@ stupid	3	'stju:pid	a. 愚蠢的, 麻木的
 stupid person	3	ˈstju:pid ˈpɜːsn	笨汉
 stupid-looking	10	ˈstju:pid ˈlukiŋ	寿头寿脑
 stupidest	8		a. 蠢的( stupid的最高级 ); 笨的; 没趣的; 欠考虑的
-stupidities	10	stu:ˈpɪdɪti:z	n. 愚蠢( stupidity的复数形式 ); 愚行; 蠢事; 蠢话
+stupidities	6	stu:ˈpɪdɪti:z	n. 愚蠢( stupidity的复数形式 ); 愚行; 蠢事; 蠢话
 stupidity	6	stju:'piditi	n. 愚蠢, 糊涂事	[医] 迟钝
 stupidly	7	'stju:pidli	adv. 愚蠢地
 stuping	10	stjuːp	n. 热敷布；笨人	vt. 热敷
@@ -18710,7 +18710,7 @@ stuporous	9	'stju:pәrәs	a. 无感觉的, 人事不省的, 昏睡的	[医] 木�
 stupors	10	ˈstu:pəz	n. 目光呆滞( stupor的复数形式 ); 恍惚; 昏迷; 惊愕
 stupulose	10	'stju:pjulәus	具倒毛的, 被短细毛的
 sturdied	10	'stә:did	(羊)晕倒病的
-sturdier	10	ˈstə:diə	a. 强壮的( sturdy的比较级 ); 结实的; 坚定的; 不退让的
+sturdier	4	ˈstə:diə	a. 强壮的( sturdy的比较级 ); 结实的; 坚定的; 不退让的
 sturdily	8	'stә:dili	adv. 强壮地, 坚强地, 坚毅地
 sturdiness	8	'stә:dinis	n. 强健, 坚固, 强壮
 sturdy	4	'stә:di	a. 强健的, 健全的	[医] 羊晕倒病, 羊蹒跚病
@@ -18725,11 +18725,11 @@ sturting	10	stɜːt	vi. 受惊扰	vt. 惊动	n. 骚乱	n. (Sturt)人名；(英)�
 sturtite	10	'stә:tait	水硅铁锰矿
 stut	10	stʌt	v. <英方> = stutter
 stutter	6	'stʌtә	n. 口吃, 结结巴巴	v. 结结巴巴地说
-stuttered	10	ˈstʌtəd	v. 结结巴巴地说( stutter的过去式和过去分词 ); 不顺畅的工作, 时断时续地移动
+stuttered	6	ˈstʌtəd	v. 结结巴巴地说( stutter的过去式和过去分词 ); 不顺畅的工作, 时断时续地移动
 stutterer	9		n. 口吃者, 说话结巴者
-stuttering	9		n. 口吃, 结巴	[医] 口吃, 讷吃
+stuttering	6		n. 口吃, 结巴	[医] 口吃, 讷吃
 stutteringly	10	'stʌtәriŋli	adv. 结结巴巴地
-stutters	10	ˈstʌtəz	v. 结结巴巴地说( stutter的第三人称单数 ); 不顺畅的工作, 时断时续地移动
+stutters	6	ˈstʌtəz	v. 结结巴巴地说( stutter的第三人称单数 ); 不顺畅的工作, 时断时续地移动
 stuttgart	6	'stut^ɑ:t	n. 斯图加特（德国城市）
 stuttle	10	'stʌtl	方框支架纵向横梁
 stv	8		abbr. stove 炉; 加热炉; submersible trausport vehicle 可潜水运载工具; subsc
@@ -18741,9 +18741,9 @@ stylar	10	'stailә	花柱的
 style	1	stail	n. 风格, 时尚, 文体, 风度, 字体, 类型	vt. 称呼, (根据新款式)设计, 使合潮流	n. 风格, 样式	[计] 风格, 样式
 style of architecture	3	stail ɔv ˈɑ:kitektʃə	建筑式样
 stylebook	9	'stailbuk	n. 体例样本, 时装样本
-styled	9	staild	[医]具花柱的
+styled	1	staild	[医]具花柱的
 styler	9	'stailə	n. 式样设计者；装潢设计师；时装设计师；发型设计师
-styles	8		n. 风格；样式；模式（style的复数形式）
+styles	1		n. 风格；样式；模式（style的复数形式）	n. 风格, 时尚, 文体, 风度, 字体, 类型	vt. 称呼, (根据新款式)设计, 使合潮流	n. 风格, 样式
 stylet	10	'stailit	n. 探针, 匕首	[医] 通管丝, 管心针; 细探子; 锥刺; 花柱(植物)
 styletable	10	'stailtәbl	(花)柱端(用于萝摩科)
 stylewise	10	s'taɪlwaɪz	<俚>就时式而言
@@ -18763,13 +18763,13 @@ stylistic	5	stai'listik	a. 格式上的, 体裁上的
 stylistically	7	staɪ'lɪstɪklɪ	adv. 在文体上
 stylistician	10	,stailis'tiʃən	n. 文体学家,语体学家,文体(或语体)研究者
 stylistics	8	stai'listiks	n. 文体学
-stylists	10	ˈstaɪlɪsts	n. 具有或追求优美或独特风格的人（尤指作家）( stylist的复数形式 ); 文体家; 设计或制作时新款式或花样的人; 设计
+stylists	6	ˈstaɪlɪsts	n. 具有或追求优美或独特风格的人（尤指作家）( stylist的复数形式 ); 文体家; 设计或制作时新款式或花样的人; 设计
 stylite	10	'stailait	n. 高柱修士
 stylization	8		n. 风格上的仿效, 因袭
 stylize	9	'stailaiz	vt. 使风格化, 使程式化
 stylized	6		a. 程式化的；按固定格式的
-stylizes	10	ˈstaɪˌlaɪziz	v. 按固定的传统风格处理某事物( stylize的第三人称单数 )
-stylizing	10	ˈstaɪˌlaɪzɪŋ	v. 按固定的传统风格处理某事物( stylize的现在分词 )
+stylizes	9	ˈstaɪˌlaɪziz	v. 按固定的传统风格处理某事物( stylize的第三人称单数 )
+stylizing	9	ˈstaɪˌlaɪzɪŋ	v. 按固定的传统风格处理某事物( stylize的现在分词 )
 stylo	10	'stailәu	n. 尖管状的自来水笔
 stylobol	10	'stailәbɔl	僵顶病
 stylocerite	10	,stailәu'sirait	柄刺
@@ -18796,9 +18796,9 @@ stylus	7	'stailәs	n. 铁笔, 尖笔, 唱针	[计] 指示笔
 styluses	10	ˈstaɪləsiz	n. （留声机的）唱针( stylus的复数形式 ); （古代刻写用的）尖笔
 stymie	6	'staimi	n. (喻)困难的境地	vt. 使(球)处于困难的位置, 使为难, 使处困境, 妨碍, 阻挠, 阻碍
 stymied	9	'staimi:d	[美]被侵袭的
-stymieing	10	ˈstaɪmi:ɪŋ	v. 妨碍, 阻挠( stymie的现在分词 )
+stymieing	6	ˈstaɪmi:ɪŋ	v. 妨碍, 阻挠( stymie的现在分词 )	n. (喻)困难的境地	vt. 使(球)处于困难的位置, 使为难, 使处困境, 妨碍, 阻挠, 阻碍
 stymy	9		n. (喻)困难的境地	vt. 使(球)处于困难的位置, 使为难, 使处困境, 妨碍, 阻挠, 阻碍
-stymying	10	'staimi	n. 妨碍球；困难的境地（等于stymie）	vt. 完全妨碍；从中作乱
+stymying	9	'staimi	n. 妨碍球；困难的境地（等于stymie）	vt. 完全妨碍；从中作乱
 styphnate	10	'staifneit	收敛酸盐
 styptic	10	'stiptik	a. 收敛性的, 止血的	n. 止血剂
 stypticin	10	'stiptisin	止血素, 盐酸可他宁
@@ -18907,7 +18907,7 @@ subaltern	7	sәb'ɒ:ltәn	n. 部下, 中尉	a. 下级的
 subalternate	10	sәb'ɔ:ltәnit	n. [哲]特称命题	a. 循次序的, 连续的
 subalternated	10	sʌb'ɔːltənɪt	adj. 下级的，部下的，属下的；循序的，接连的	n. 【逻辑学】特称命题
 subalternating	10	sʌb'ɔːltənɪt	a. 下级的, 部下的, 属下的；循序的, 接连的	n. 【逻辑学】特称命题
-subalterns	10	ˈsʌbltənz	n. 次长, 中尉, 副官( subaltern的复数形式 )
+subalterns	7	ˈsʌbltənz	n. 次长, 中尉, 副官( subaltern的复数形式 )
 subalutaceous	10	'sʌbәlu'teiʃәs	近黄褐色的
 subangiocarp	10	'sʌb'ændʒiәukɑ:p	半被果型, 近被果型
 subangle	10	'sʌb'æŋ^l	分角, 副角
@@ -18944,9 +18944,9 @@ subbase	10	'sʌb,beis	n. 底基层, 副基层
 subbasement	10	'sʌb.beismәnt	n. 地下第二层
 subbasis	10	'sʌb'beisis	子基
 subbass	10	'sʌb'beis	n. (风琴的)最低音栓
-subbed	10	sʌbd	v. 做替身, 做替补队员( sub的过去式和过去分词 ); 审校（文稿）
+subbed	5	sʌbd	v. 做替身, 做替补队员( sub的过去式和过去分词 ); 审校（文稿）
 subbiconic	10	'sʌb,bai'kɔnik	近双锥形的
-subbing	10	'sʌbiŋ	n. 做代替者, 做替工, 地下灌溉
+subbing	5	'sʌbiŋ	n. 做代替者, 做替工, 地下灌溉
 subbituminous	10	,sʌbbi'tju:minәs	a. 亚烟煤的
 subbolster	10	'sʌb'bɔlstә	辅助模座, 辅助垫板
 subbottom	10	'sʌb'bɔtәm	底基
@@ -19003,7 +19003,7 @@ subcolumelliform	10	sʌb,kɔlju'melifɔ:m	近囊轴形的
 subcolumnar	10	'sʌbkә'lʌmnә	a. 略似柱形的
 subcommission	10	'sʌbkә'miʃәn	n. 分会
 subcommittee	5	'sʌbkә.miti	n. 小组委员会
-subcommittees	10	ˈsʌbkəˌmɪti:z	n. （由大委员会的成员组成的）小组委员会( subcommittee的复数形式 ); 下属委员会, 附属委员会
+subcommittees	5	ˈsʌbkəˌmɪti:z	n. （由大委员会的成员组成的）小组委员会( subcommittee的复数形式 ); 下属委员会, 附属委员会
 subcommunity	10	'sʌb,kә'mju:niti	n. <美>城市(或市郊)居住小区(的全体居民)
 subcommutator	10	'sʌb'kɔmjuteitә	副时分开关
 subcompact	8	'sʌb'kɔmpækt	n. 超小型汽车
@@ -19018,11 +19018,11 @@ subcontinent	7	sʌb'kɒntinәnt	n. 次大陆
 subcontinental	9	sʌbkɒntɪ'nentl	a. 次大陆的
 subcontinents	10	ˈsʌbˌkɔntənənts	n. 次大陆( subcontinent的复数形式 )
 subcontract	7	sʌb'kɒntrækt	n. 转包合同, 分包合同	v. 转包
-subcontracted	10	sʌbˈkɔnˌtræktid	v. （将大工程）转包, 分包( subcontract的过去式和过去分词 ); 制定[履行]转包
-subcontracting	9	sʌb'kəntræktɪŋ	n. 分包, 转包	v. （将大工程）转包, 分包( subcontract的现在分词 ); 制定[履行]转包
+subcontracted	7	sʌbˈkɔnˌtræktid	v. （将大工程）转包, 分包( subcontract的过去式和过去分词 ); 制定[履行]转包
+subcontracting	7	sʌb'kəntræktɪŋ	n. 分包, 转包	v. （将大工程）转包, 分包( subcontract的现在分词 ); 制定[履行]转包
 subcontractor	6	,sʌbkәn'træktә(r)	n. 转包工作的承包者, 分包者, 转包人
-subcontractors	10	sʌb'kəntræktəz	n. 转包商, 次承包者( subcontractor的复数形式 )
-subcontracts	10	sʌbˈkɔnˌtrækts	n. 转包契约( subcontract的名词复数 )	v. （将大工程）转包, 分包( subcontract的第三人称单数 ); 制定[履行]转包
+subcontractors	6	sʌb'kəntræktəz	n. 转包商, 次承包者( subcontractor的复数形式 )
+subcontracts	7	sʌbˈkɔnˌtrækts	n. 转包契约( subcontract的名词复数 )	v. （将大工程）转包, 分包( subcontract的第三人称单数 ); 制定[履行]转包
 subcontraoctave	10	,sʌbkɔntrә'ɔktiv	n. [音]大字二组
 subcontrariety	10	'sʌb,kɔntrә'raiәti	n. 小反对关系, 下反对关系
 subcontrary	10	sʌb'kɒntrәri	a. 小反对关系的	n. 小反对命题
@@ -19052,7 +19052,7 @@ subcultivation	10	'sʌb,kʌlti'veiʃәn	转种, 移种
 subcultrate	10	'sʌb'kʌltrit	近小刀形的
 subcultural	8		[医]亚文化
 subculture	6	'sʌb,kʌltʃә	n. 再次培养, 亚文化群	[医] 次代培养物, 次培养物
-subcultures	10	ˈsʌbˌkʌltʃəz	n. 次培养基, 次培养菌( subculture的复数形式 )
+subcultures	6	ˈsʌbˌkʌltʃəz	n. 次培养基, 次培养菌( subculture的复数形式 )
 subculturing	10	'sʌb,kʌltʃәriŋ	移种, 接种
 subcurve	10	'sʌbkә:v	波浪线痕
 subcutaneous	7	.sʌbkju:'teiniәs	a. 皮下的, 皮下用的	[医] 皮下的
@@ -19081,11 +19081,11 @@ subdiscipline	8	'sʌb'disiplin	n. 学科的分支
 subdistrict	10	'sʌb,distrikt	n. 分区,小区
 subdividable	10	,sʌbdi'vaidәbl	a. 可再分的
 subdivide	6	'sʌbdi'vaid	vt.vi. (把...)再分, (把...)细分	[法] 再分, 细分
-subdivided	9	ˌsʌbdɪˈvaɪdid	v. 再分, 细分( subdivide的过去式和过去分词 )
-subdivides	10	ˌsʌbdɪˈvaɪdz	v. 再分, 细分( subdivide的第三人称单数 )
+subdivided	6	ˌsʌbdɪˈvaɪdid	v. 再分, 细分( subdivide的过去式和过去分词 )
+subdivides	6	ˌsʌbdɪˈvaɪdz	v. 再分, 细分( subdivide的第三人称单数 )
 subdivisible	10	.sʌbdi'vizәbl	a. 可以再分的, 可以细分的
 subdivision	5	.sʌbdi'viʒәn	n. 细分, 分部	[医] 再分; 亚门
-subdivisions	10	'sʌbdɪvɪʒnz	n. 细分, 一部( subdivision的复数形式 ); 分支
+subdivisions	5	'sʌbdɪvɪʒnz	n. 细分, 一部( subdivision的复数形式 ); 分支
 subdolous	10	'sʌbdәlәs	a. 有点狡猾的,有点诡谲的
 subdominant	10	.sʌb'dɒminәnt	n. 次属音	a. 占第二位优势的
 subdouble	10	sʌb'dʌbl	二分之一的
@@ -19097,8 +19097,8 @@ subduct	8		vt. 减去, 拿掉	[医] 下转
 subduction	8	sʌb'dʌkʃәn	[医] 下转, 眼球下转
 subdue	6	sәb'dju:	vt. 使服从, 压制, 减弱, 抑制, 克制
 subdued	5	sәb'dju:d	a. 屈服的, 被抑制的, 减弱的, 柔和的
-subdues	10	səbˈdju:z	v. 征服( subdue的第三人称单数 ); 克制; 制服
-subduing	10	səbˈdju:ɪŋ	v. 征服( subdue的现在分词 ); 克制; 制服; 色变暗
+subdues	6	səbˈdju:z	v. 征服( subdue的第三人称单数 ); 克制; 制服
+subduing	6	səbˈdju:ɪŋ	v. 征服( subdue的现在分词 ); 克制; 制服; 色变暗
 subduple	10	'sʌb'dju:pl	a. 二分之一的,一比二的
 subdural	9	sʌb'djjәrәl	[医] 硬膜下的
 subdwarf	10	'sʌbdwɔ:f	n. 亚矮星
@@ -19149,7 +19149,7 @@ subhabitat	10	sʌb'hæbitæt	亚生境
 subhalide	10	sʌb'hælaid	低卤化物, 卤化低价物
 subhead	9	'sʌbhed	n. 小标题, 副标题
 subheading	9	'sʌb.hediŋ	n. 副标题
-subheadings	10	sʌb'hedɪŋz	n. 副标题( subheading的复数形式 )
+subheadings	9	sʌb'hedɪŋz	n. 副标题( subheading的复数形式 )
 subhealth	10	'sʌb,helθ	不完全健康的状况
 subhedral	10	sʌb'hi:drәl	a. [晶]半形的,仅有部分晶面的
 subhexagonal	10	'sʌb,heksә'^ɔnәl	近六角形的
@@ -19185,10 +19185,10 @@ subject	1	'sʌbdʒekt	n. 科目, 主题, 臣民, 主语, 题目, (事物的)经�
 subject area	1	ˈsʌbdʒikt ˈɛəriə	主题范围
 subject matter	1	ˈsʌbdʒikt ˈmætə	n. 主题, 论题; 创作的题材, 素材
 subject-matter	10	'sʌbdʒɪkt'mætɚ	n. 主题, 素材
-subjected	8		v. 使从属；受…影响；使遭受（subject的过去分词形式）
+subjected	1		v. 使从属；受…影响；使遭受（subject的过去分词形式）
 subjecter	10	ˈsʌbdʒɪkt	n. 主题：题材；题目，问题，议题，论题，课题；话题；学科，科目，课程，	adj. 我(…)支配的，受(…)影响的；隶属的，臣服的(常与 to 连用)；易受…的；常受…的(常与 to连用)	vt. 使服从，使从属；使受…的影响(常与 to 连用) ：；使经受，使受到(常与 to 连用) ：
 subjectify	10	sәb'dʒektifai	vt.使主观化, 主观地阐述
-subjecting	10	ˈsʌbdʒiktɪŋ	v. 提交( subject的现在分词 ); 使经受; 使遭受; 使服从
+subjecting	1	ˈsʌbdʒiktɪŋ	v. 提交( subject的现在分词 ); 使经受; 使遭受; 使服从
 subjection	7	sәb'dʒekʃәn	n. 征服, 服从, 隶属	[法] 隶属, 服从, 屈从
 subjectival	10	sәbdʒek'taivә l	主体的, 主语的
 subjective	4	sәb'dʒektiv	a. 主观的, 个人的	[医] 主观的, 自觉的
@@ -19202,15 +19202,15 @@ subjectivity	5	,sʌbdʒek'tivәti	n. 主观, 主观性	[医] 主观性
 subjectivization	10	səb,dʒɛktɪvɪ'zeʃən	n. subjectivize（使主观化；主观地阐述）的变形
 subjectivize	10	sәb'dʒektivaiz	vt.使主观化, 主观地处理( 资料等)
 subjectless	10	'sʌbdʒiktlis, -dʒek-	a. 没题目的, 无主题的, 无主旨的
-subjects	8		n. 主题；被试者；学科；科目（subject的复数）
+subjects	1		n. 主题；被试者；学科；科目（subject的复数）
 subjoin	10	.sʌb'jʒɒin	vt. 增补, 附加
 subjoinder	10	sʌb'dʒɔindә(r), sәb-	n. 添加的东西(如附加的评注)
 subjoint	10	'sʌbdʒɒint	n. 副关节
 subjugable	10	'sʌbdʒә^әbl	a. 可征服的, 可制服的
 subjugate	7	'sʌbdʒugeit	vt. 征服, 使服从, 抑制, 克制
-subjugated	9	ˈsʌbdʒəˌgeɪtid	v. 征服, 降伏( subjugate的过去式和过去分词 )
-subjugates	10	ˈsʌbdʒəˌgeɪts	v. 征服, 降伏( subjugate的第三人称单数 )
-subjugating	10	ˈsʌbdʒəˌgeɪtɪŋ	v. 征服, 降伏( subjugate的现在分词 )
+subjugated	7	ˈsʌbdʒəˌgeɪtid	v. 征服, 降伏( subjugate的过去式和过去分词 )
+subjugates	7	ˈsʌbdʒəˌgeɪts	v. 征服, 降伏( subjugate的第三人称单数 )
+subjugating	7	ˈsʌbdʒəˌgeɪtɪŋ	v. 征服, 降伏( subjugate的现在分词 )
 subjugation	7	.sʌbdʒu'geiʃәn	n. 征服, 镇压, 平息	[法] 征服, 镇压, 克制
 subjunct	10	sәb'dʒʌŋkt	次修饰语
 subjunction	10	sәb'dʒʌŋkʃәn	n. 增补(部分),附加(部分),添加(部分)
@@ -19225,16 +19225,16 @@ sublate	10	.sʌb'leit	vt. 否定, 消除
 sublateral	10	'sʌb'lætәrәl	分支沟渠
 sublation	10	sʌb'leiʃәn	否认, 消除
 sublease	9	'sʌbli:s	n. 转租	vt. 转租, 分租
-subleased	10	ˈsʌbˈli:st	v. 转租( sublease的过去式和过去分词 )
-subleases	10	ˈsʌbˈli:siz	n. 转租( sublease的名词复数 )
-subleasing	10	ˈsʌbˈli:sɪŋ	v. 转租( sublease的现在分词 )
+subleased	9	ˈsʌbˈli:st	v. 转租( sublease的过去式和过去分词 )
+subleases	9	ˈsʌbˈli:siz	n. 转租( sublease的名词复数 )
+subleasing	9	ˈsʌbˈli:sɪŋ	v. 转租( sublease的现在分词 )	n. 转租	vt. 转租, 分租
 sublenticular	10	,sʌblen'tikjulә	近双凸透镜的
 sublessee	10	.sʌble'si:	n. 转借人
 sublessor	10	sʌb'lesә	n. 转租人
 sublet	8	.sʌb'let	v. 转租	n. 转租的房屋
 sublethal	10	sʌb'li:θәl	a. 尚不致命的	[医] 亚致死的, 次致死的
-sublets	10	ˈsʌbˈlets	n. 转租( sublet的名词复数 )	v. 转租( sublet的第三人称单数 )
-subletting	10	sʌb'letɪŋ	v. 转租( sublet的现在分词 )
+sublets	8	ˈsʌbˈlets	n. 转租( sublet的名词复数 )	v. 转租( sublet的第三人称单数 )
+subletting	8	sʌb'letɪŋ	v. 转租( sublet的现在分词 )	v. 转租	n. 转租的房屋
 sublevel	10	'sʌb'levl	n. 支级, 分段	[计] 子级, 次层
 sublexical	10	'sʌb'leksikәl	次词汇
 sublibrarian	10	'sʌblai'breәriәn	n. 图书馆副馆长, 图书馆副管理员
@@ -19243,20 +19243,20 @@ sublicensing	10	'sʌb'laisnsiŋ	转授使用许可证, 分让专利权
 sublieutenant	10	.sʌblu:'tenәnt	n. 陆军少尉, 海军中尉
 sublimability	10	'sʌblimә'biliti	升华性, 升华能力
 sublimate	8	'sʌblimeit	vt. 使升华, 使高尚	vi. 升华, 纯化	a. 纯净化的, 高尚的, 理想化的	n. 升华物
-sublimated	9	sʌb'lɪmeɪtɪd	v. （使某物质）升华( sublimate的过去式和过去分词 ); 使净化; 纯化
-sublimates	10	sʌb'lɪmeɪts	v. （使某物质）升华( sublimate的第三人称单数 ); 使净化; 纯化
-sublimating	10	ˈsʌblɪmətɪŋ	v. （使某物质）升华( sublimate的现在分词 ); 使净化; 纯化
+sublimated	8	sʌb'lɪmeɪtɪd	v. （使某物质）升华( sublimate的过去式和过去分词 ); 使净化; 纯化
+sublimates	8	sʌb'lɪmeɪts	v. （使某物质）升华( sublimate的第三人称单数 ); 使净化; 纯化
+sublimating	8	ˈsʌblɪmətɪŋ	v. （使某物质）升华( sublimate的现在分词 ); 使净化; 纯化
 sublimation	8	.sʌbli'meiʃәn	n. 净化, 升华作用, 高尚化	[化] 升华
 sublimator	10	'sʌblimeitә	升华器
 sublimatory	10	,sʌb'limәtәri	n. 升华器	a. 升华用的
 sublime	5	sә'blaim	a. 高尚的, 壮观的, 卓越的	v. 提高, (使)变高尚, (使)纯化, (使)升华	n. 庄严, 崇高, 顶点
-sublimed	10	səb'laɪmd	v. 伟大的( sublime的过去式和过去分词 ); 令人赞叹的; 极端的; 不顾后果的
+sublimed	5	səb'laɪmd	v. 伟大的( sublime的过去式和过去分词 ); 令人赞叹的; 极端的; 不顾后果的
 sublimely	8	sə'blaɪmlɪ	adv. 高尚地, 卓越地
 subliminal	7	sʌb'liminl	a. 下意识的, 潜在意识的	[医] 阈下的, 限下的
 subliminally	8	sʌb'liminəli	adv. 下意识地
-subliming	10	sʌb'laɪmɪŋ	v. 伟大的( sublime的现在分词 ); 令人赞叹的; 极端的; 不顾后果的
+subliming	5	sʌb'laɪmɪŋ	v. 伟大的( sublime的现在分词 ); 令人赞叹的; 极端的; 不顾后果的
 sublimit	10	sʌb'limit	n. 次极限
-sublimities	10	səˈblimitiz	n. 崇高, 庄严, 气质高尚( sublimity的名词复数 )
+sublimities	8	səˈblimitiz	n. 崇高, 庄严, 气质高尚( sublimity的名词复数 )
 sublimity	8	sʌb'limiti	n. 庄严, 崇高, 高尚
 sublimize	10	'sʌblimaiz	vt.使高尚(或崇高、壮丽、庄严等), 使升高
 sublinear	10	sʌb'liniә	置于线下的
@@ -19306,9 +19306,9 @@ submenu	9		[计] 子菜单, 子选单; DOS内部命令:在启动菜单中建立�
 submerge	6	sәb'mә:dʒ	vt. 使浸水, 使陷入, 淹没	vi. 潜入水中
 submerged	6	sәb'mә:dʒd	a. 水下的, 在水中的
 submergence	9	sәb'mә:dʒәns	n. 下沉, 下潜, 淹没
-submerges	10	səbˈmə:dʒz	v. （使）潜入水中, 淹没( submerge的第三人称单数 ); 完全掩盖, 遮掩
+submerges	6	səbˈmə:dʒz	v. （使）潜入水中, 淹没( submerge的第三人称单数 ); 完全掩盖, 遮掩
 submergible	10	sʌb'mә:dʒәbl	a. 可浸没的, 可没入水中的, 可潜水中的
-submerging	10	səbˈmə:dʒɪŋ	v. （使）潜入水中, 淹没( submerge的现在分词 ); 完全掩盖, 遮掩
+submerging	6	səbˈmə:dʒɪŋ	v. （使）潜入水中, 淹没( submerge的现在分词 ); 完全掩盖, 遮掩
 submerse	10	sәb'mә:s	vt.vi. (使)浸没, 淹没, 浸泡	vi. 没入水中, 潜下去, 潜入水中	a. 在水下的, 生长在水下的, 适于水下使用的
 submersed	9	sәb'mә:st	a. 生长水中的
 submersible	7	sәb'mә:sәbl	a. 能沉入水中的, 能潜水的
@@ -19337,17 +19337,17 @@ subminimal	10	'sʌb'miniml	亚极小的
 submiss	10	sәb'mis	[古]恭顺的, 卑下的
 submissile	10	'sʌb'misail	子导弹
 submission	4	sәb'miʃәn	n. 屈服, 服从, 谦恭, 呈递, 提交, 意见	[经] 提交, 提出, 提交公断
-submissions	10	səb'mɪʃnz	n. 提交( submission的复数形式 ); 屈从; 归顺; <律>向法官或陪审团提出的意见或论据
+submissions	4	səb'mɪʃnz	n. 提交( submission的复数形式 ); 屈从; 归顺; <律>向法官或陪审团提出的意见或论据
 submissive	7	sәb'misiv	a. 服从的, 顺从的
 submissively	9	səb'mɪsɪvlɪ	adv. 顺从地, 服从地
 submissiveness	8		n. 柔顺；服从
 submit	3	sәb'mit	vt. 使服从, 使受到, 委托, 提交, 认为	vi. 屈服, 服从
 submit a report	3		提出一份报告
 submit to	3		使服从, 使受到, 服从, 忍受, 顺从
-submits	10	səbˈmits	v. 顺从( submit的第三人称单数 ); 听从; 屈服; 甘受
+submits	3	səbˈmits	v. 顺从( submit的第三人称单数 ); 听从; 屈服; 甘受
 submittal	9	sәb'mitl	[法] 建议
-submitted	9		v. 递交；主张；屈服（submit的过去分词）
-submitting	10	səbˈmitɪŋ	v. 顺从( submit的现在分词 ); 听从; 屈服; 甘受
+submitted	3		v. 递交；主张；屈服（submit的过去分词）	vt. 使服从, 使受到, 委托, 提交, 认为	vi. 屈服, 服从
+submitting	3	səbˈmitɪŋ	v. 顺从( submit的现在分词 ); 听从; 屈服; 甘受
 submodulation	10	'sʌb,mɔdju'leiʃәn	副调制
 submolecule	10	'sʌb'mɔlikju:l	链段, 亚分子
 submono	10	'sʌb'mɔnәu	n. 亚单原子层
@@ -19389,10 +19389,10 @@ subordinary	10	sʌb'ɔ:dinәri	n. (纹章的)次普通图记
 subordinate	4	sә'bɒ:dnit	n. 属下, 附属物	a. 下级的, 次要的, 附属的	vt. 使居下位, 使服从
 subordinate clause	4	səˈbɔ:dinit klɔ:z	n. <语法>从句
 subordinate conjunction	5	səˈbɔ:dinit kənˈdʒʌŋkʃən	从属连词
-subordinated	8	sə'bɔ:dɪneɪtɪd	v. 从属( subordinate的过去式和过去分词 )
+subordinated	4	sə'bɔ:dɪneɪtɪd	v. 从属( subordinate的过去式和过去分词 )
 subordinateness	10	sə'bɔ:dɪnətnəs	下属
-subordinates	10	səˈbɔ:dinits	n. 级别或职位较低的( subordinate的名词复数 ); 下级的; 次要的; 附属的	v. 从属( subordinate的第三人称单数 )
-subordinating	10	sә'bɔ:dineitiŋ	a. [语]连接主句和从句的
+subordinates	4	səˈbɔ:dinits	n. 级别或职位较低的( subordinate的名词复数 ); 下级的; 次要的; 附属的	v. 从属( subordinate的第三人称单数 )
+subordinating	4	sә'bɔ:dineitiŋ	a. [语]连接主句和从句的
 subordination	6	sә.bɒ:di'neiʃәn	n. 下级地位, 隶属, 第二位	[医] 附属, 从属
 subordinative	10	sә'bɔ:dinәtiv	a. 从属的, 表示从属关系的
 subordinator	10	sә'bɔ:dinitә	主从连词(如 while, since, when)
@@ -19400,9 +19400,9 @@ suboriferous	10	sʌbә'rifәrәs	汗腺
 suborn	9	sʌ'bɒ:n	vt. 使作伪证, 唆使, 怂恿, 收买
 subornation	9	,sʌbɔ:'neiʃәn	n. 收买
 subornative	10	sә'bɔ:nәtiv	a. 教唆的,买通的,[律]教唆伪证罪的
-suborned	10	səˈbɔ:nd	v. 行贿, 教唆[买通]…作伪证( suborn的过去式 )
-suborning	10	sə'bɔ:nɪŋ	v. 行贿, 受贿, 贿赂; 行贿, 教唆[买通]…作伪证( suborn的现在分词 )
-suborns	10	səˈbɔ:nz	v. 行贿, 教唆[买通]…作伪证( suborn的第三人称单数 )
+suborned	9	səˈbɔ:nd	v. 行贿, 教唆[买通]…作伪证( suborn的过去式 )
+suborning	9	sə'bɔ:nɪŋ	v. 行贿, 受贿, 贿赂; 行贿, 教唆[买通]…作伪证( suborn的现在分词 )
+suborns	9	səˈbɔ:nz	v. 行贿, 教唆[买通]…作伪证( suborn的第三人称单数 )
 suboscillator	10	sʌ'bɔsileitә	副振荡器
 suboscine	10	sʌb'ɔsain; -sin	【鸟类】	adj. 亚鸣禽亚目(Suboscines)的	n. 亚鸣禽亚目鸟，亚鸣禽
 subovate	10	'sʌb'әuveit	a. 近似卵圆形的
@@ -19434,9 +19434,9 @@ subplan	10	'sʌb,plæn	辅助方案
 subplinth	10	'sʌb'plinθ	在主要基座下面并稍超出基座的底座
 subplot	7	'sʌbplɒt	n. 陪衬情节, 次要情节
 subpoena	5	sәb'pi:nә	n. 传票	vt. 传审, 传唤
-subpoenaed	9	səˈpi:nəd	v. <律>（用传票）传唤（某人）( subpoena的过去式和过去分词 )
-subpoenaing	10	səˈpi:nərɪŋ	v. <律>（用传票）传唤（某人）( subpoena的现在分词 )
-subpoenas	10	səˈpi:nəz	n. <律>（传唤出庭的）传票( subpoena的名词复数 )	v. <律>（用传票）传唤（某人）( subpoena的第三人称单数 )
+subpoenaed	5	səˈpi:nəd	v. <律>（用传票）传唤（某人）( subpoena的过去式和过去分词 )
+subpoenaing	5	səˈpi:nərɪŋ	v. <律>（用传票）传唤（某人）( subpoena的现在分词 )
+subpoenas	5	səˈpi:nəz	n. <律>（传唤出庭的）传票( subpoena的名词复数 )	v. <律>（用传票）传唤（某人）( subpoena的第三人称单数 )
 subpoint	10	'sʌb,pɔint	下点, 投影点, 副点
 subpolar	10	.sʌb'pәulә	a. 靠近北极(或南极)的, 近极的
 subpolyhedron	10	'sʌb,pɔli'hedrәn	子多面体
@@ -19497,17 +19497,17 @@ subscore	9		分项分数
 subscribe	4	sәb'skraib	vt. 捐献, 签署	vi. 赞成, 同意, 捐款, 预订, 认购	[计] 订阅
 subscribe for	4		预订, 认购
 subscribe to	4		预订, 同意, 订阅
-subscribed	10	səbˈskraibd	v. 捐助( subscribe的过去式和过去分词 ); 签署, 题词; 订阅; 同意
+subscribed	4	səbˈskraibd	v. 捐助( subscribe的过去式和过去分词 ); 签署, 题词; 订阅; 同意
 subscriber	5	sʌbs'kraibә	n. 签署者, 捐献者, 订户	[经] 定户
-subscribes	10	səbˈskraibz	v. 捐助( subscribe的第三人称单数 ); 签署, 题词; 订阅; 同意
-subscribing	10	səbˈskraibɪŋ	v. 捐助( subscribe的现在分词 ); 签署, 题词; 订阅; 同意
+subscribes	4	səbˈskraibz	v. 捐助( subscribe的第三人称单数 ); 签署, 题词; 订阅; 同意
+subscribing	4	səbˈskraibɪŋ	v. 捐助( subscribe的现在分词 ); 签署, 题词; 订阅; 同意
 subscript	8	'sʌbskript	a. 下标的, 写在底下的	n. 下标	[计] 下标
 subscription	4	sәb'skripʃәn	n. 捐献, 订金, 订阅, 签署, 同意	[化] 订购
 subscription concert	4	səbˈskrɪpʃən ˈkɔnsət	n. 联票音乐会
 subscription edition	4		预约本
 subsea	9	sʌb'si:	a. 海底的	adv. 在海底
 subsection	5	'sʌb.sekʃәn	n. 分部, 分区, 分支	[经] 分部, 分段, 小小组
-subsections	10	ˈsʌbˈsekʃənz	n. 分部( subsection的复数形式 ); 分段; 小部分; 小单位
+subsections	5	ˈsʌbˈsekʃənz	n. 分部( subsection的复数形式 ); 分段; 小部分; 小单位
 subsector	9	sʌb'sektə	子截口
 subsellia	10	sʌb'seliə	n. subsellium的变形
 subsellium	10	sʌb'seliәm	n. (教堂座位的活动座板底面的) 凸出托板
@@ -19518,45 +19518,45 @@ subsequent to	3	ˈsʌbsikwənt tu:	继后
 subsequential	10	,sʌbsi'kwenʃəl	a. 后来的, 并发的
 subsequently	3	'sʌbsikwәntli	adv. 后来, 随后
 subserve	9	sәb'sә:v	vt. 对...有用, 对...有帮助, 对...有益, 促进
-subserved	10	səbˈsə:vd	v. 促进, 推动（目标、行动等）( subserve的过去式和过去分词 )
-subserves	10	səbˈsə:vz	v. 促进, 推动（目标、行动等）( subserve的第三人称单数 )
+subserved	9	səbˈsə:vd	v. 促进, 推动（目标、行动等）( subserve的过去式和过去分词 )
+subserves	9	səbˈsə:vz	v. 促进, 推动（目标、行动等）( subserve的第三人称单数 )
 subservience	7	sәb's\\\\:viәns	n. 辅助性, 从属性, 有帮助, 有用, 奉承, 奴性, 谄媚
 subservient	7	sәb'sә:viәnt	a. 有帮助的, 有用的, 奉承的
-subserving	10	səbˈsə:vɪŋ	v. 促进, 推动（目标、行动等）( subserve的现在分词 )
+subserving	9	səbˈsə:vɪŋ	v. 促进, 推动（目标、行动等）( subserve的现在分词 )
 subset	6	'sʌbset	n. 子集	[计] 子集; 子设备
-subsets	10	'sʌbsets	n. 子集( subset的复数形式 )
+subsets	6	'sʌbsets	n. 子集( subset的复数形式 )	n. 子集	[计] 子集; 子设备
 subsextuple	10	sʌb'sekstjupl	1：6的, 六分之一的
 subshare	10	'sʌbʃeә	股息券, 利息单
 subshell	10	'sʌbʃel	n. 支壳层
 subside	5	sәb'said	vi. 沉淀, 沉降, 平息
-subsided	9	səbˈsaidid	v. （土地）下陷（因在地下采矿）( subside的过去式和过去分词 ); 减弱; 下降至较低或正常水平; 一下子坐在椅子等上
+subsided	5	səbˈsaidid	v. （土地）下陷（因在地下采矿）( subside的过去式和过去分词 ); 减弱; 下降至较低或正常水平; 一下子坐在椅子等上
 subsidence	6	sәb'saidәns	n. 沉淀, 下沉, 陷没
 subsidency	10	səb'saɪdnsɪ	沉下
 subsider	10	sәb'saidә	n. 沉降槽	[化] 沉降槽
-subsides	10	səbˈsaidz	v. （土地）下陷（因在地下采矿）( subside的第三人称单数 ); 减弱; 下降至较低或正常水平; 一下子坐在椅子等上
-subsidiaries	10	səbˈsidiəriz	n. 附属事物, 附属机构, 子公司( subsidiary的名词复数 )
+subsides	5	səbˈsaidz	v. （土地）下陷（因在地下采矿）( subside的第三人称单数 ); 减弱; 下降至较低或正常水平; 一下子坐在椅子等上
+subsidiaries	3	səbˈsidiəriz	n. 附属事物, 附属机构, 子公司( subsidiary的名词复数 )
 subsidiarily	10	səb'sidiərili	adv. subsidiary（辅助的, 补充的）的变形
 subsidiarity	8	səbˌsɪdiˈærɪti	n. 权力自主原则, 权力下放原则（允许成员针对影响自身的问题自作主张）
 subsidiary	3	sәb'sidiәri	n. 子公司, 附件, 辅助者	a. 辅助的, 次要的, 津贴的
 subsidiary bank	3		分行
-subsidies	10	ˈsʌbsidiz	n. 补贴, 津贴, 补助金( subsidy的名词复数 )
-subsiding	8		n. 下沉
+subsidies	3	ˈsʌbsidiz	n. 补贴, 津贴, 补助金( subsidy的名词复数 )
+subsiding	5		n. 下沉
 subsidise	5		vt. 给...补助金, 津贴, 资助
-subsidised	6	'sʌbsɪdaɪz	vi. 消退；下沉；平息	vt. 资助（等于subsidize）；给...补助金
+subsidised	5	'sʌbsɪdaɪz	vi. 消退；下沉；平息	vt. 资助（等于subsidize）；给...补助金
 subsidization	8	.sʌbsidai'zeiʃәn. -di'zei-	n. 补助；提供津贴；奖金
 subsidize	5	'sʌbsidaiz	vt. 补助, 资助, 贿赂	[经] 资助, 津贴, 给...补助金
-subsidized	6	ˈsʌbsidaizd	v. 给…津贴或补贴, 资助或补助…( subsidize的过去式和过去分词 )
-subsidizes	10	ˈsʌbsidaiziz	n. 给…津贴或补贴, 资助或补助…( subsidize的名词复数 )	v. 给…津贴或补贴, 资助或补助…( subsidize的第三人称单数 )
-subsidizing	9	ˈsʌbsidaizɪŋ	v. 给…津贴或补贴, 资助或补助…( subsidize的现在分词 )
+subsidized	5	ˈsʌbsidaizd	v. 给…津贴或补贴, 资助或补助…( subsidize的过去式和过去分词 )
+subsidizes	5	ˈsʌbsidaiziz	n. 给…津贴或补贴, 资助或补助…( subsidize的名词复数 )	v. 给…津贴或补贴, 资助或补助…( subsidize的第三人称单数 )
+subsidizing	5	ˈsʌbsidaizɪŋ	v. 给…津贴或补贴, 资助或补助…( subsidize的现在分词 )
 subsidy	3	'sʌbsidi	n. 补助金, 津贴	[经] 补助金, 津贴, 补贴
 subsieve	10	'sʌbsi:v	亚筛
 subsilicate	10	'sʌb'silәkit	碱式硅酸盐[酯]
 subsinuate	10	'sʌb'sinjueit	微波曲的
 subsist	7	sәb'sist	vt. 供给食物, 供养	vi. 生存, 存在
-subsisted	10	səbˈsɪstid	v. （靠很少的钱或食物）维持生活, 生存下去( subsist的过去式和过去分词 )
+subsisted	7	səbˈsɪstid	v. （靠很少的钱或食物）维持生活, 生存下去( subsist的过去式和过去分词 )
 subsistence	5	sәb'sistәns	n. 生存, 生活	[医] 生存
 subsistent	10	sәb'sistәnt	a. 实际存在的, 现实的
-subsists	10	səbˈsɪsts	v. （靠很少的钱或食物）维持生活, 生存下去( subsist的第三人称单数 )
+subsists	7	səbˈsɪsts	v. （靠很少的钱或食物）维持生活, 生存下去( subsist的第三人称单数 )
 subskill	10	'sʌbskɪl	次级技能
 subsocial	10	sʌb'sәuʃәl	a. 不完全群居的, 群居而无固定社会性结构的
 subsoil	8	'sʌbsɒil	n. 下层土, 底土	vt. 掘起...的底土
@@ -19578,7 +19578,7 @@ subsporangium	10	sʌb,spɔ:'rændʒiәm	下孢囊
 subsporin	10	sʌb'spɔ:rin	亚孢菌素
 substage	10	'sʌb,steidʒ	a. (显微镜)台下的	n. 辅台
 substance	3	'sʌbstәns	n. 物质, 实质, 主旨, 资产, 本质, 牢固	[化] 物质
-substances	10	ˈsʌbstənsiz	n. 物质( substance的复数形式 ); 实质; 物体; [哲学]1)。 本质
+substances	3	ˈsʌbstənsiz	n. 物质( substance的复数形式 ); 实质; 物体; [哲学]1)。 本质
 substand	10	səbs'tænd	abbr. substandard 标准以下的，不合规格的
 substandard	7	.sʌb'stændәd	a. 标准以下的, 不合规格的	[化] 低于定额的
 substantia	10	sәb'stænʃiә	nigra[解]黑质, 塞梅林氏神经节
@@ -19594,9 +19594,9 @@ substantially	4	sәb'stænʃәli	adv. 实质上, 本质上, 大体上
 substantialness	10	səbs'tænʃlnes	n. 实质性
 substantials	10	səbs'tænʃlz	n. 实质性的东西( substantial的名词复数 ); 内容充实的东西; 重要的事物（或材料等）
 substantiate	6	sәb'stænʃieit	vt. 使实体化, 证实	[经] 确证
-substantiated	9	səbˈstænʃi:ˌeɪtid	v. 用事实支持（某主张、说法等）, 证明, 证实( substantiate的过去式和过去分词 )
-substantiates	10	səbˈstænʃi:ˌeɪts	v. 用事实支持（某主张、说法等）, 证明, 证实( substantiate的第三人称单数 )
-substantiating	10	səbˈstænʃi:ˌeɪtɪŋ	v. 用事实支持（某主张、说法等）, 证明, 证实( substantiate的现在分词 )
+substantiated	6	səbˈstænʃi:ˌeɪtid	v. 用事实支持（某主张、说法等）, 证明, 证实( substantiate的过去式和过去分词 )
+substantiates	6	səbˈstænʃi:ˌeɪts	v. 用事实支持（某主张、说法等）, 证明, 证实( substantiate的第三人称单数 )
+substantiating	6	səbˈstænʃi:ˌeɪtɪŋ	v. 用事实支持（某主张、说法等）, 证明, 证实( substantiate的现在分词 )
 substantiation	8	sәb.stænʃi'eiʃәn	n. 实体化, 证实, 证明
 substantiative	10	sәb'stænʃi,eitiv	表示存在[实在]的
 substantify	10	'sʌbstəntifai	vt.[语]使名词化,使体词化, 把…用作名词性实词
@@ -19619,9 +19619,9 @@ substitute	4	'sʌbstitju:t	n. 代理, 代理人, 代用品, 代替者, 代替物
 substitute for	4		代替…,替换…,取代…
 substitute teacher	4	ˈsʌbstitju:t ˈti:tʃə	n. 代课教师
 substitute teaching	4		替代性教学	临时代课
-substituted	9		a. 取代的, 代替的
-substitutes	10	ˈsʌbstitju:ts	n. 代替者( substitute的名词复数 ); 替补（运动员）; 替代物; [语法学]代用词	v. 代替, 替换, 代用( substitute的第三人称单数 ); 做…的代理人, 接替
-substituting	10	'sʌbstitju:tiŋ	n. 代入；取代
+substituted	4		a. 取代的, 代替的
+substitutes	4	ˈsʌbstitju:ts	n. 代替者( substitute的名词复数 ); 替补（运动员）; 替代物; [语法学]代用词	v. 代替, 替换, 代用( substitute的第三人称单数 ); 做…的代理人, 接替
+substituting	4	'sʌbstitju:tiŋ	n. 代入；取代
 substitution	4	.sʌbsti'tju:ʃәn	n. 代替, 替换, 代替物	[计] 置换
 substitutional	10	.sʌbsti'tju:ʃәnәl	a. 代替的, 代用的, 取代的	[法] 替代的, 替换的
 substitutionary	9	,sʌbsti'tju:ʃənәri	[法] 同substitutional
@@ -19639,7 +19639,7 @@ substratum	8	'sʌb'strɑ:tәm, 'sʌb'streitәm	n. 基础, 根据, 下层, 基层
 substriate	10	sʌb'straiit	微具条的
 substruction	10	sʌb'strʌkʃən	n. 基础, 下部结构, 下层建筑, 路基
 substructure	8	'sʌbstrʌktʃә	n. 下部结构, 路基, 基础	[化] 子结构; 底部结构
-substructures	10	'sʌbstrʌktʃə	n. 基础；信念；底部构造
+substructures	8	'sʌbstrʌktʃə	n. 基础；信念；底部构造
 subsubarray	10	'sʌbsәbә'rei	子子数组
 subsubmicron	10	'sʌbsәb'maikrɔn	次微粒
 subsulfate	10	'sʌb'sʌlfeit	碱式硫酸盐
@@ -19648,9 +19648,9 @@ subsultive	10	sәb'sʌltiv	a. 震动的,突然跳动的, 痉挛的
 subsultory	10	sәb'sʌltәri	a. 震动的,突然跳动的, 痉挛的
 subsultus	10	sʌb'sʌltәs	[拉][医]痉挛, 跳动
 subsume	6	sʌb'sju:m	vt. 把...归入, 把...纳入, 把...列入某一类, 把...归类
-subsumed	10	səbˈsu:md	v. 归入, 包括( subsume的过去式和过去分词 )
-subsumes	10	səbˈsu:mz	v. 归入, 包括( subsume的第三人称单数 )
-subsuming	10	səbˈsu:mɪŋ	v. 归入, 包括( subsume的现在分词 )
+subsumed	6	səbˈsu:md	v. 归入, 包括( subsume的过去式和过去分词 )
+subsumes	6	səbˈsu:mz	v. 归入, 包括( subsume的第三人称单数 )
+subsuming	6	səbˈsu:mɪŋ	v. 归入, 包括( subsume的现在分词 )
 subsumption	9	sʌb'sʌmpʃәn	n. 包含, 归类, 包括, 小前题	[计] 包孕
 subsurface	8	'sʌb'sә:fis	a. 表面下的
 subswitch	10	'sʌb,switʃ	分机键
@@ -19664,10 +19664,10 @@ subtemplate	10	sʌb'templeit	子样板
 subtenancy	10	.sʌb'tenәnsi	n. 转借, 转租的承租(权)	[法] 转租, 转借, 转佃
 subtenant	10	.sʌb'tenәnt	n. 转借者, 转租承租人	[法] 转租人, 次承租人
 subtend	9	sәb'tend	vt. 对
-subtended	10	səbˈtendid	v. 对向, 包在叶腋内( subtend的过去式和过去分词 )
+subtended	9	səbˈtendid	v. 对向, 包在叶腋内( subtend的过去式和过去分词 )
 subtender	10	'sʌb'tendә	n. 潜水艇供应船
-subtending	10	səbˈtendɪŋ	v. 对向, 包在叶腋内( subtend的现在分词 )
-subtends	10	səbˈtendz	v. 对向, 包在叶腋内( subtend的第三人称单数 )
+subtending	9	səbˈtendɪŋ	v. 对向, 包在叶腋内( subtend的现在分词 )
+subtends	9	səbˈtendz	v. 对向, 包在叶腋内( subtend的第三人称单数 )
 subtenolin	10	sʌb'tenәlin	枯草醇素
 subtense	10	sәb'tens	n. 弦, 对边
 subtentacula	10	sʌbtәn'tækjulә	下触手
@@ -19675,7 +19675,7 @@ subtenure	10	sʌb'tenjuә	n. 次承租人的租佃权
 subterconscious	10	,sʌbtә'kɔnʃәs	a. 下意识的
 subterebratulid	10	sʌbteri'brætjulid	亚穿孔贝型
 subterfuge	7	'sʌbtәfju:dʒ	n. 遁辞, 借口, 托辞	[法] 遁词, 托词, 藉口
-subterfuges	10	ˈsʌbtəˌfju:dʒz	n. （用说谎或欺骗以逃脱责备、困难等的）花招, 遁词( subterfuge的复数形式 )
+subterfuges	7	ˈsʌbtəˌfju:dʒz	n. （用说谎或欺骗以逃脱责备、困难等的）花招, 遁词( subterfuge的复数形式 )
 subterhuman	10	,sʌbtә'hju:mәn	a. 低于人类的
 subterminal	10	'sʌb'tә:minl	a. 接近端点的, 几乎在末端的	[医] 近末端的
 subternatural	10	,sʌbtә'nætʃәrәl	a. 逊于天然的
@@ -19701,13 +19701,13 @@ subtilization	10	sʌtɪlaɪ'zeɪʃn	稀薄
 subtilize	10	'sʌtilaiz	vt.vi. (使)趋于精细, (使)敏锐, (使)微妙化, 详尽地讨论, 精细地分析
 subtilty	10	'sʌbtəlti	n. 狡诈, 微妙
 subtitle	6	'sʌb.taitl	n. 副标题
-subtitled	9	ˈsʌbˌtaitld	a. 有[加]副标题的
-subtitles	8		n. 说明字幕, 印在外国影片上的对白翻译字幕, 译文对白字幕
-subtitling	10	'sʌbˌtaɪtlɪŋ	n. 字幕
+subtitled	6	ˈsʌbˌtaitld	a. 有[加]副标题的
+subtitles	6		n. 说明字幕, 印在外国影片上的对白翻译字幕, 译文对白字幕
+subtitling	6	'sʌbˌtaɪtlɪŋ	n. 字幕
 subtle	3	'sʌtl	a. 敏锐的, 精细的, 狡猾的, 稀薄的, 灵巧的, 微妙的	[医] 锐敏的; 精细的
 subtleness	10	'sʌtlnes	n. 微妙（巧妙）
 subtler	10	ˈsʌtlə	a. 微妙的( subtle的比较级 ); 敏感的; 狡猾的; 巧妙的
-subtleties	10	'sʌtltɪz	n. 细微( subtlety的名词复数 ); 精细; 巧妙; 细微的差别等
+subtleties	5	'sʌtltɪz	n. 细微( subtlety的名词复数 ); 精细; 巧妙; 细微的差别等
 subtlety	5	'sʌtlti	n. 微妙, 精明
 subtly	5	'sʌtli	adv. 敏锐地, 巧妙地, 精细地
 subtonic	10	sʌb'tɒnik	n. 音阶第七音
@@ -19719,7 +19719,7 @@ subtract	5	sәb'trækt	vt. 减去, 扣掉, 减少	vi. 做减法	[计] 减
 subtracter	10	sәb'træktә	n. 减去者, 减少者, 扣除者	[计] 减法器
 subtraction	7	sәb'trækʃәn	n. 减少	[计] 减法
 subtractive	8	sәb'træktiv	a. 减去的, 有负号的, 负的
-subtracts	10	səbˈtrækts	v. 减, 扣除, 做减法( subtract的第三人称单数 )
+subtracts	5	səbˈtrækts	v. 减, 扣除, 做减法( subtract的第三人称单数 )
 subtrahend	10	'sʌbtrәhend	n. 减数	[计] 减数
 subtranslucent	10	'sʌb,trænz'lju:snt	半透明的
 subtransmission	10	sʌb,træns'miʃәn	中(等电)压输电
@@ -19768,12 +19768,12 @@ subversion	6	sәb'vә:ʃәn	n. 颠覆, 打倒, 破坏	[法] 颠覆, 死亡, 败�
 subversive	6	sәb'vә:siv	a. 从事颠覆的, 破坏性的	n. 破坏分子, 颠覆分子
 subversively	9	sʌb'və:sivli	adv. 颠覆性地；破坏性地
 subversiveness	10	sʌb'və:sivnis	n. 颠覆；破坏
-subversives	10	səbˈvɜ:sɪvz	n. 颠覆分子( subversive的复数形式 )
+subversives	6	səbˈvɜ:sɪvz	n. 颠覆分子( subversive的复数形式 )
 subvert	6	sәb'vә:t	vt. 推翻, 颠覆, 毁灭	[法] 颠覆, 推翻, 减亡
-subverted	9	səbˈvɜ:tid	v. 颠覆, 破坏（政治制度、宗教信仰等）( subvert的过去式和过去分词 ); 使（某人）道德败坏或不忠
+subverted	6	səbˈvɜ:tid	v. 颠覆, 破坏（政治制度、宗教信仰等）( subvert的过去式和过去分词 ); 使（某人）道德败坏或不忠
 subverticillate	10	sʌb,vә:'tisilit	近轮生的
-subverting	10	səbˈvɜ:tɪŋ	v. 颠覆, 破坏（政治制度、宗教信仰等）( subvert的现在分词 ); 使（某人）道德败坏或不忠
-subverts	10	səbˈvɜ:ts	v. 颠覆, 破坏（政治制度、宗教信仰等）( subvert的第三人称单数 ); 使（某人）道德败坏或不忠
+subverting	6	səbˈvɜ:tɪŋ	v. 颠覆, 破坏（政治制度、宗教信仰等）( subvert的现在分词 ); 使（某人）道德败坏或不忠
+subverts	6	səbˈvɜ:ts	v. 颠覆, 破坏（政治制度、宗教信仰等）( subvert的第三人称单数 ); 使（某人）道德败坏或不忠
 subvisible	10	sʌb'vizibl	a. 在显微镜下才能看到的,不用显微镜看不见的
 subvital	10	sʌb'vaitl	生命力低下的
 subvitaminosis	10	sʌbvitәmi'nәusis	维生素缺乏[不足]症
@@ -19784,7 +19784,7 @@ subvocalized	10	sʌb'vəukə,laiz	vi. 默读
 subway	4	'sʌbwei	n. 地铁, 地道	vi. 乘地铁
 subway station	4	ˈsʌbwei ˈsteiʃən	n. 地铁车站
 subway train	4	ˈsʌbwei trein	n. 地铁
-subways	10	'sʌbweɪz	n. 地下人行道( subway的复数形式 ); <美>地铁
+subways	4	'sʌbweɪz	n. 地下人行道( subway的复数形式 ); <美>地铁
 subwoofer	8		（扩音器的）低音炮, 低音音箱
 suby	10	sə'bɪ	abbr. subsidiary 附属的，子公司
 subzero	10	,sʌb'ziәrәu	a. 零度以下的（温度）
@@ -19804,24 +19804,24 @@ succeed in	2		在...方面成功
 succeed oneself	5		重新当选, 连任, 留任
 succeed to	2		继承…
 succeed with	2		在…获得成功,受到…欢迎
-succeeding	6	sәk'si:diŋ	a. 随后的, 以后的
-succeeds	10	səkˈsi:dz	v. 成功( succeed的第三人称单数 ); 完成; 继承; 达到目的
+succeeding	2	sәk'si:diŋ	a. 随后的, 以后的
+succeeds	2	səkˈsi:dz	v. 成功( succeed的第三人称单数 ); 完成; 继承; 达到目的
 succentor	10	sәk'sentә	n. (唱诗班)副指挥, (唱诗班)副领唱
 success	1	sәk'ses	n. 成功, 成就, 胜利
 success story	1	səkˈses ˈstɔ:ri	n. 一个人的成名史; 发迹史, 大获成功之事例
-successes	10	sək'sesɪz	n. 成功( success的复数形式 ); 成就; 成功者; 成功的事迹
+successes	1	sək'sesɪz	n. 成功( success的复数形式 ); 成就; 成功者; 成功的事迹
 successful	1	sәk'sesful	a. 成功的, 一帆风顺的, 顺利的	[经] 成功的
 successfully	3	sәk'sesfjli	adv. 成功, 结果良好, 有成就
 succession	3	sәk'seʃәn	n. 连续, 继承权, 继位, 演替, 地层次序	[法] 继承, 继承权, 继位
 succession planning	3	səkˈseʃən ˈplænɪŋ	接替规划; 继承计划
 successional	8	sәk'seʃәnәl	a. 接连的, 连续性的	[法] 继续的, 连续的, 继承的
-successions	10	səkˈseʃənz	n. 连续( succession的复数形式 ); 连续不断的人[事物]; 继承, 继任; 继承权
+successions	3	səkˈseʃənz	n. 连续( succession的复数形式 ); 连续不断的人[事物]; 继承, 继任; 继承权
 successive	3	sәk'sesiv	a. 继承的, 连续的	[经] 接续承运人; 连续的
 successively	6		adv. 接连着地；相继地
 successiveness	10	sək'sesɪvˌnɪs	n. 相继
 successivity	10	sәk,se'sivәti	n. 连续,接连, 依次相继
 successor	3	sәk'sesә	n. 继承者, 接任者	[计] 后继
-successors	10	səkˈsesəz	n. 接替的人或事物, 继任者, 继承人( successor的复数形式 )
+successors	3	səkˈsesəz	n. 接替的人或事物, 继任者, 继承人( successor的复数形式 )
 succimide	10	'sʌksimaid	琥珀酰亚胺, (正) 丁二酰亚胺
 succinaceus	10	sʌksi'neisiәs	琥珀色的
 succinaldehyde	10	sʌksi'nældihaid	丁二醛, 琥珀醛
@@ -19845,10 +19845,10 @@ succory	10	'sʌkәri	n. 菊苣
 succose	10	'sʌkәus	a. 多液的,多汁的
 succotash	9	'sʌkәtæʃ	n. 青玉米粒煮利马豆
 succour	8	'sʌkә	n. 解救, 援助者	vt. 解救, 援助
-succoured	10	ˈsʌkəd	v. 给予帮助( succour的过去式和过去分词 )
+succoured	8	ˈsʌkəd	v. 给予帮助( succour的过去式和过去分词 )
 succourer	10	'sʌkə	n. succour（帮助，支援；援助，救济；救助，解救）的变形
-succouring	10	ˈsʌkərɪŋ	v. 给予帮助( succour的现在分词 )
-succours	10	ˈsʌkəz	n. <古, 正>救助, 帮助（尤指需要时）( succour的名词复数 )	v. 给予帮助( succour的第三人称单数 )
+succouring	8	ˈsʌkərɪŋ	v. 给予帮助( succour的现在分词 )	n. 解救, 援助者	vt. 解救, 援助
+succours	8	ˈsʌkəz	n. <古, 正>救助, 帮助（尤指需要时）( succour的名词复数 )	v. 给予帮助( succour的第三人称单数 )
 succous	10	'sʌkәs	a. 体液的, 汁的,液的
 succuba	10	'sʌkjjbә	n. 魔女, 妖魔
 succubae	10	sʌkjʊ'bi:	n. 女妖, 妖魔
@@ -19859,13 +19859,13 @@ succulence	9	'sʌkjulәns	n. 多汁, 青饲料
 succulency	10	sʌk'jʊlənsɪ	n. 多汁, 多液; 多汁性
 succulent	7	'sʌkjulәnt	a. 多汁的, 多水分的	[医] 多汁的(植物)
 succulently	10	sʌk'jʊləntlɪ	adv. 多汁地, 有兴趣地
-succulents	10	'sʌkjʊlənts	n. （水果及肉类）汁多味美的( succulent的复数形式 ); （植物）茎叶肥厚含水分多的, 肉质的
+succulents	7	'sʌkjʊlənts	n. （水果及肉类）汁多味美的( succulent的复数形式 ); （植物）茎叶肥厚含水分多的, 肉质的
 succulometer	10	,sʌkju'lɔmitә	湿度计
 succumb	5	sә'kʌm	vi. 屈从, 屈服, 死
 succumb to	5		屈服于…,屈从于…,死于…
-succumbed	10	səˈkʌmd	v. 不再抵抗（诱惑、疾病、攻击等）( succumb的过去式和过去分词 ); 屈从; 被压垮; 死
-succumbing	10	səˈkʌmɪŋ	v. 不再抵抗（诱惑、疾病、攻击等）( succumb的现在分词 ); 屈从; 被压垮; 死
-succumbs	10	səˈkʌmz	v. 不再抵抗（诱惑、疾病、攻击等）( succumb的第三人称单数 ); 屈从; 被压垮; 死
+succumbed	5	səˈkʌmd	v. 不再抵抗（诱惑、疾病、攻击等）( succumb的过去式和过去分词 ); 屈从; 被压垮; 死
+succumbing	5	səˈkʌmɪŋ	v. 不再抵抗（诱惑、疾病、攻击等）( succumb的现在分词 ); 屈从; 被压垮; 死
+succumbs	5	səˈkʌmz	v. 不再抵抗（诱惑、疾病、攻击等）( succumb的第三人称单数 ); 屈从; 被压垮; 死
 succursal	10	sә'kә:sәl	a. 附属的,从属的,次要的	n. 附属机构
 succus	10	'sʌkәs	n. 液, 汁	[医] 汁, 液
 succuss	10	sә'kʌs	猛摇(病人, 以确定体腔内有无积液)
@@ -19896,14 +19896,14 @@ suck up	3		吸收
 suck up to	3		讨好,拍…的马屁
 suck-up	10	'sʌkʌp	n. 奉承者, 马屁精
 sucker	5	'sʌkә	n. 乳儿, 吸管	[医] 吸盘
-suckered	10	ˈsʌkəd	v. 蒙骗某人使（做某事）, 诱使（做某事）( sucker的过去式和过去分词 )
-suckering	10	ˈsʌkərɪŋ	v. 蒙骗某人使（做某事）, 诱使（做某事）( sucker的现在分词 )
-sucking	8	'sʌkiŋ	a. 吸奶的, 授乳的, 尚未断奶的, 乳臭未干的	[医] 吮, 吸; 吮的, 吮乳的
+suckered	5	ˈsʌkəd	v. 蒙骗某人使（做某事）, 诱使（做某事）( sucker的过去式和过去分词 )
+suckering	5	ˈsʌkərɪŋ	v. 蒙骗某人使（做某事）, 诱使（做某事）( sucker的现在分词 )
+sucking	3	'sʌkiŋ	a. 吸奶的, 授乳的, 尚未断奶的, 乳臭未干的	[医] 吮, 吸; 吮的, 吮乳的
 suckle	7	'sʌkl	vt. 哺乳, 养育, 吮吸	[医] 哺乳
-suckled	10	ˈsʌkld	v. 给…喂奶( suckle的过去式和过去分词 )
+suckled	7	ˈsʌkld	v. 给…喂奶( suckle的过去式和过去分词 )
 suckler	9	'sʌklər	哺乳动物
-suckles	10	ˈsʌklz	v. 给…喂奶( suckle的第三人称单数 )
-suckling	8	'sʌkliŋ	n. 乳儿, 乳臭未干的小子
+suckles	7	ˈsʌklz	v. 给…喂奶( suckle的第三人称单数 )	vt. 哺乳, 养育, 吮吸	[医] 哺乳
+suckling	7	'sʌkliŋ	n. 乳儿, 乳臭未干的小子
 sucky	9	'sʌki	a. [俚语]令人不快的, 让人讨厌的
 sucralose	9	'su:krələʊs	n. 三氯蔗糖
 sucramine	10	'sʌkrәmi:n	糖精的铵盐
@@ -19916,9 +19916,9 @@ sucrolite	10	'su:krәlait	糖脲塑料
 sucrose	8	'sju:krәus	n. 蔗糖	[化] 蔗二糖(即蔗糖)
 sucrosuria	10	su:krә'sjuәriә	蔗糖尿
 suction	6	'sʌkʃәn	n. 吸, 吸入, 吸上, 吸引, 吸力	[化] 吸气; 吸入
-suctioned	10	ˈsʌkʃənd	v. 吸, 抽吸( suction的过去式和过去分词 )
-suctioning	10	ˈsʌkʃənɪŋ	v. 吸, 抽吸( suction的现在分词 )
-suctions	10	ˈsʌkʃənz	n. 吸, 抽吸( suction的名词复数 )	v. 吸, 抽吸( suction的第三人称单数 )
+suctioned	6	ˈsʌkʃənd	v. 吸, 抽吸( suction的过去式和过去分词 )
+suctioning	6	ˈsʌkʃənɪŋ	v. 吸, 抽吸( suction的现在分词 )	n. 吸, 吸入, 吸上, 吸引, 吸力	[化] 吸气; 吸入
+suctions	6	ˈsʌkʃənz	n. 吸, 抽吸( suction的名词复数 )	v. 吸, 抽吸( suction的第三人称单数 )
 suctorial	10	sʌk'tɒ:riәl	a. 会吸住的, 适于吸的, 有吸盘的	[医] 吸吮的
 suctorian	10	sʌk'tɔ:riәn	n. 吸管类动物
 suctorious	10	sʌk'tɔ:riәs	a. 吸的, 有吸附的, 有吸盘的, 吸吮的
@@ -19950,7 +19950,7 @@ sudoriferous	10	.su:dә'rifәrәs	a. 分泌汗的, 发汗的
 sudorific	10	.su:dә'rifik	a. 使发汗的, 促使发汗的	n. 发汗药
 sudorifica	10	sju:dә'rifikә	发汗剂
 sudoriparous	10	,sju:dә'ripәrәs	a. 分泌汗的,出汗的
-suds	10	sʌdz	n. 肥皂水, 泡沫	vt. 用肥皂水洗	vi. 形成起泡肥皂水
+suds	8	sʌdz	n. 肥皂水, 泡沫	vt. 用肥皂水洗	vi. 形成起泡肥皂水
 sudser	10	'sʌdzər	能起泡沫的东西
 sudsy	8	'sʌdzi	a. 肥皂一般的, 起着泡沫的
 sue	3	su:	vt. 控告, 起诉, 请求	vi. 提出诉讼, 提出请求
@@ -19972,31 +19972,31 @@ suffer the loss	1		蒙受损失
 suffer through	1		受尽,遭受…
 sufferable	10	'sʌfәrәbl	a. 可容忍的, 可忍耐的
 sufferance	8	'sʌfәrәns	n. 容许, 默认, 默许	[法] 容许, 容忍
-suffered	10	'sʌfəd	v. 受痛苦( suffer的过去式和过去分词 ); 受损害; 变糟; 变差
+suffered	1	'sʌfəd	v. 受痛苦( suffer的过去式和过去分词 ); 受损害; 变糟; 变差
 sufferer	4	'sʌfәrә	n. 受难者, 被害者, 患者	[法] 受害者, 受难者
-sufferers	10	ˈsʌfɵrəz	n. 受害者, 受难者( sufferer的复数形式 ); 患病者
-suffering	3	'sʌfәriŋ	n. 苦难, 受苦
-sufferings	10	'sʌfərɪŋz	n. 身体或心灵的痛苦( suffering的复数形式 ); 苦难; 各种苦恼; 折磨
-suffers	10	ˈsʌfəz	v. 受痛苦( suffer的第三人称单数 ); 受损害; 变糟; 变差
+sufferers	4	ˈsʌfɵrəz	n. 受害者, 受难者( sufferer的复数形式 ); 患病者
+suffering	1	'sʌfәriŋ	n. 苦难, 受苦
+sufferings	1	'sʌfərɪŋz	n. 身体或心灵的痛苦( suffering的复数形式 ); 苦难; 各种苦恼; 折磨
+suffers	1	ˈsʌfəz	v. 受痛苦( suffer的第三人称单数 ); 受损害; 变糟; 变差
 suffice	4	sә'fais	vi. 足够, 有能力	vt. 满足
-sufficed	10	səˈfaist	v. 足够( suffice的过去式和过去分词 ); 满足…的需要
-suffices	10	səˈfaisiz	v. 足够( suffice的第三人称单数 ); 满足…的需要
+sufficed	4	səˈfaist	v. 足够( suffice的过去式和过去分词 ); 满足…的需要
+suffices	4	səˈfaisiz	v. 足够( suffice的第三人称单数 ); 满足…的需要
 sufficiency	7	sә'fiʃәnsi	n. 充足, 充分的数量, 自负
 sufficient	2	sә'fiʃәnt	a. 充分的, 足够的	[法] 充分的, 足够的
 sufficiently	3	sә'fiʃәntli	adv. 足够, 充分
-sufficing	10	səˈfaisɪŋ	v. 足够( suffice的现在分词 ); 满足…的需要
+sufficing	4	səˈfaisɪŋ	v. 足够( suffice的现在分词 ); 满足…的需要
 suffix	7	'sʌfiks	n. 后缀, 下标	vt. 添后缀	[计] 后缀
 suffixal	10	'sʌfiksәl	a. 后缀的
 suffixation	10	sʌfik'seiʃәn	n. 加后缀, 加词尾
-suffixed	10	'sʌfɪks	vt. 添后缀	n. 后缀；下标
-suffixes	10	ˈsʌfɪksiz	n. 后缀, 词尾( suffix的名词复数 )
-suffixing	10	'sʌfɪks	vt. 添后缀	n. 后缀；下标
+suffixed	7	'sʌfɪks	vt. 添后缀	n. 后缀；下标
+suffixes	7	ˈsʌfɪksiz	n. 后缀, 词尾( suffix的名词复数 )
+suffixing	7	'sʌfɪks	vt. 添后缀	n. 后缀；下标
 suffixion	10	sə'fikʃən	n. suffix的变形
 sufflate	10	sә'fleit	vt.<废> = inflate
 sufflation	10	sə'fleiʃən	n. sufflate的变形
 suffocate	6	'sʌfәkeit	vt. 使窒息, 噎住, 闷熄	vi. 闷死, 窒息, 受阻
-suffocates	10	ˈsʌfəˌkeɪts	v. （使某人）窒息而死( suffocate的第三人称单数 ); （将某人）闷死; 让人感觉闷热; 憋气
-suffocating	7		[医] 窒息性的
+suffocates	6	ˈsʌfəˌkeɪts	v. （使某人）窒息而死( suffocate的第三人称单数 ); （将某人）闷死; 让人感觉闷热; 憋气
+suffocating	6		[医] 窒息性的
 suffocatingly	10	ˊsʌfәkeitiŋli	adv. 足以窒息地
 suffocation	7	.sʌfә'keiʃәn	n. 窒息	[医] 窒息
 suffocative	10	'sʌfәkeitiv	a. 喘不过气的, 令人窒息的
@@ -20004,16 +20004,16 @@ suffolk	4	'sʌfәk	n. 萨福克（英国东部一郡）；萨克福马；萨福�
 suffragan	9	'sʌfrәgәn	n. 副监督, 副主教	a. 辅佐的, 副的, 副监督的
 suffrage	5	'sʌfridʒ	n. 投票, 选举权, 参政权, 代祷	[法] 选举权, 投票权, 参政权
 suffragette	7	.sʌfrә'dʒet	n. 妇女参政权论者
-suffragettes	10	sʌfrəˈdʒets	n. 妇女参政权论者( suffragette的复数形式 )
+suffragettes	7	sʌfrəˈdʒets	n. 妇女参政权论者( suffragette的复数形式 )
 suffragettism	10	,sʌfrә'dʒetizm	妇女有选举权的主张, 妇女参政主义
 suffragist	8	'sʌfrәdʒist	n. 参政权扩大论者, 妇女参政权论者
 suffrutex	10	sʌf'ru:teks	<拉>半灌木
 suffruticose	10	sʌf'ru:ti:kəʊs	a. 半灌木状的
 suffumigate	10	sә'fju:mi^eit	vt.从下面熏蒸, 用烟在下面熏
 suffuse	7	sә'fju:z	vt. 遍布, 弥漫, 充满
-suffused	9	səf'ju:zd	v. （指颜色、水气等）弥漫于, 布满( suffuse的过去式和过去分词 )
-suffuses	10	səˈfju:ziz	v. （指颜色、水气等）弥漫于, 布满( suffuse的第三人称单数 )
-suffusing	10	səˈfju:zɪŋ	v. （指颜色、水气等）弥漫于, 布满( suffuse的现在分词 )
+suffused	7	səf'ju:zd	v. （指颜色、水气等）弥漫于, 布满( suffuse的过去式和过去分词 )
+suffuses	7	səˈfju:ziz	v. （指颜色、水气等）弥漫于, 布满( suffuse的第三人称单数 )
+suffusing	7	səˈfju:zɪŋ	v. （指颜色、水气等）弥漫于, 布满( suffuse的现在分词 )
 suffusion	10	sә'fju:ʒәn	n. 充满, 弥漫, 满布	[医] 溢血, 涨红
 suffusive	10	sә'fju:siv	充满的, 洋溢的, 弥漫的
 sufi	10	'su:fi	n. 苏非派
@@ -20060,7 +20060,7 @@ sugarcoats	10	'ʃʊɡə,kəʊt	vt. 裹以糖衣；粉饰, 使有吸引力	n. 糖
 sugared	8	'ʃuɡәd	a. 加了糖的；甜蜜的
 sugarhouse	10	'ʃugәhaus	n. 制糖厂, 炼糖厂
 sugariness	10	'ʃugәrinis	n. 含糖, 甜蜜, 甘味
-sugaring	10	'ʃu^әriŋ	n. 糖渍；加糖
+sugaring	2	'ʃu^әriŋ	n. 糖渍；加糖
 sugarless	9	'ʃj^әlis	a. 无糖的, 不含糖的
 sugarloaf	10	'ʃugәlәuf	n. 塔糖, 圆锥形帽子
 sugarplum	9	'ʃugәplæm	n. 小糖果, 甜言蜜语, 甜头
@@ -20070,11 +20070,11 @@ sugden	8		n. (Sugden)人名；(英)萨格登
 sugg	10	sʌ^	(船在搁浅时)随浪颠簸
 suggest	1	sәg'dʒest	vt. 提议, 建议, 促成, 暗示, 启发, 使人想起	[法] 建议, 提出, 提议
 suggest itself to	1		浮现在脑海里
-suggested	5		a. 建议的；暗示的
+suggested	1		a. 建议的；暗示的
 suggestibility	9	sә.dʒestә'biliti	n. 易受影响, 易受暗示性
 suggestible	9	sә'dʒestәbl	a. 易受影响的, 可提议的, 容易受暗示的	[医] 易暗示的
 suggestion	2	sә'dʒestʃәn	n. 提议, 意见	[医] 暗示
-suggestions	8		n. 民众意见箱；员工意见箱
+suggestions	2		n. 民众意见箱；员工意见箱
 suggestive	5	sә'dʒestiv	a. 提示性的, 影射的, 暗示的	[医] 暗示的
 suggestively	8	sə'dʒestivli	adv. 提示地；引起联想地；暗示地
 suggestiveness	9		n. 启发性暗示性
@@ -20089,7 +20089,7 @@ suicide	3	'sjuisaid	n. 自杀, 自杀者	v. 自杀	a. 自杀的
 suicide mission	3		（极其危险的）自杀性任务
 suicide oneself	5		自杀
 suicide pact	4		(两人或数人商定一同自杀的)自杀合约
-suicides	10	ˈsjuisaidz	n. 自杀( suicide的复数形式 ); 自取灭亡; 自杀者; 自杀性行为
+suicides	3	ˈsjuisaidz	n. 自杀( suicide的复数形式 ); 自取灭亡; 自杀者; 自杀性行为
 suicidology	10	,sjjisai'dɔlәdʒi	n. ( 研究自杀及如何防止自杀等的) 自杀学
 suine	10	'su:in	n. (人造黄油与熟猪油等混合而成的)代黄油,代白脱油
 suint	10	's(j)u:int; swint	n. (羊毛中干固了的)羊毛汗,脂汗,羊毛粗脂(含钾碱)
@@ -20107,13 +20107,13 @@ suitable for	2		适合...的
 suitably	4	'sju:tәbli	adv. 合适地, 适当地, 相配地
 suitamycin	10	,sju:tә'maisin	吹田霉素
 suitcase	4	'sju:tkeis	n. 手提箱
-suitcases	10	ˈsju:tkeisiz	n. （旅行用的）手提箱( suitcase的复数形式 ); 衣箱
+suitcases	4	ˈsju:tkeisiz	n. （旅行用的）手提箱( suitcase的复数形式 ); 衣箱
 suite	4	swi:t	n. 随员, 套房, (一)组, (一)套, 组曲, 继之而来的事	[电] 程序组
-suited	7	'sju:tid	a. 适合的
+suited	2	'sju:tid	a. 适合的
 suiter	9	s'wi:tər	n. 放…套衣服的小提箱
-suiting	9	'sju:tiŋ	n. 西服料
+suiting	2	'sju:tiŋ	n. 西服料
 suitor	6	'sju:tә	n. 起诉者, 请愿者, 求婚者	[法] 起诉人, 原告, 求婚者
-suitors	10	ˈsu:təz	n. 追求某女子的人( suitor的复数形式 )
+suitors	6	ˈsu:təz	n. 追求某女子的人( suitor的复数形式 )
 suk	10	su:k	n. 苏克人；苏克族
 sukari	10	sju:'kɑ:raɪ	[体]悬舌呼吸法
 sukarno	8		n. (Sukarno)人名；(印尼)苏加诺	苏加诺
@@ -20149,9 +20149,9 @@ sulfarsenide	10	sʌl'fɑ:si,naid	n. <美>[化]硫砷化物
 sulfatase	10	'sʌlfә,teis	n. <美> = sulphatase
 sulfate	7	'sʌlfeit	n. 硫酸盐, 硫酸脂	[化] 硫酸盐; 硫酸盐或酯、根
 sulfate-reducing	10	'sʌlfeɪtrɪdj'u:sɪŋ	硫酸盐还原
-sulfated	10	ˈsʌlˌfeɪtid	v. 用硫酸（盐）处理 ( sulfate的过去式和过去分词 ); 使成硫酸盐; 使在（蓄电池极板）上形成硫酸铅沉淀; 硫酸盐化
+sulfated	7	ˈsʌlˌfeɪtid	v. 用硫酸（盐）处理 ( sulfate的过去式和过去分词 ); 使成硫酸盐; 使在（蓄电池极板）上形成硫酸铅沉淀; 硫酸盐化
 sulfatemia	10	,sʌlfei'ti:miә	硫酸盐血症
-sulfates	10	ˈsʌlˌfeɪts	n. =sulphate( sulfate的名词复数 ); 用硫酸（盐）处理; 使成硫酸盐; 使在（蓄电池极板）上形成硫酸铅沉淀	v. 用硫酸（盐）处理 ( sulfate的第三人称单数 ); 使成硫酸盐; 使在（蓄电池极板）上形成硫酸铅沉淀; 硫酸盐化
+sulfates	7	ˈsʌlˌfeɪts	n. =sulphate( sulfate的名词复数 ); 用硫酸（盐）处理; 使成硫酸盐; 使在（蓄电池极板）上形成硫酸铅沉淀	v. 用硫酸（盐）处理 ( sulfate的第三人称单数 ); 使成硫酸盐; 使在（蓄电池极板）上形成硫酸铅沉淀; 硫酸盐化
 sulfatidase	10	'sʌlfәtideis	硫(酸脑苷)脂酶
 sulfating	10	'sʌlfeitiŋ	用硫酸或硫酸盐处理或浸渍
 sulfatize	10	'sʌlfәtaiz	vt.<美> = sulphatise
@@ -20216,24 +20216,24 @@ sulfurylase	10	'sʌlfjurә,leis	硫酸化酶
 sulibenzone	10	,sʌli'benzәun	苯酰羟基甲氧基苯磺酸单钠盐
 sulk	6	sʌlk	n. 闹情绪, 闷闷不乐	vi. 不高兴, 闷闷不乐, 不悦, 生气, 愠怒
 sulka	10	'sʌlkә	(多)硫化钙
-sulked	10	sʌlkt	v. 生闷气, 愠怒( sulk的过去式和过去分词 )
+sulked	6	sʌlkt	v. 生闷气, 愠怒( sulk的过去式和过去分词 )
 sulkies	10	ˈsʌlki:z	n. 愠怒的( sulky的名词复数 ); 绷着脸的; 生闷气的; 不搭理人的
 sulkily	9	'sʌlkili	adv. 乖戾地, 悻悻然, 闷闷不乐地
 sulkiness	10	'sʌlkinis	n. 不高兴, 闷闷不乐的样子
-sulking	9	sʌlkɪŋ	v. 生闷气, 愠怒( sulk的现在分词 )
+sulking	6	sʌlkɪŋ	v. 生闷气, 愠怒( sulk的现在分词 )	n. 闹情绪, 闷闷不乐	vi. 不高兴, 闷闷不乐, 不悦, 生气, 愠怒
 sulkol	10	'sʌlkɔl	硫黄粉
-sulks	10	sʌlks	n. 生闷气, 愠怒; 生闷气, 愠怒( sulk的名词复数 )	v. 生闷气, 愠怒( sulk的第三人称单数 )
+sulks	6	sʌlks	n. 生闷气, 愠怒; 生闷气, 愠怒( sulk的名词复数 )	v. 生闷气, 愠怒( sulk的第三人称单数 )
 sulky	7	'sʌlki	a. 生气的, 阴沉的
 sull	10	sʌl	vt. 黄化
 sullage	10	'sʌlidʒ	n. 残渣, 淤泥, 污水	[医] 污水, 污物
 sullen	6	'sʌlәn	a. 愠怒的, 沉闷的, 阴沉的
 sullenly	7	'sʌlənlɪ	adv. 不高兴地, 绷着脸, 忧郁地
 sullenness	9	'sʌlənnis	愠怒, 闷闷不乐, （天气等）阴沉
-sullied	9	ˈsʌli:d	v. 玷污, 破坏名声( sully的过去式和过去分词 )
-sullies	10	ˈsʌli:z	v. 玷污, 破坏名声( sully的第三人称单数 )
+sullied	7	ˈsʌli:d	v. 玷污, 破坏名声( sully的过去式和过去分词 )
+sullies	7	ˈsʌli:z	v. 玷污, 破坏名声( sully的第三人称单数 )
 sullivan	5		n. 沙利文, 苏利文（人名）
 sully	7	'sʌli	vt. 玷污, 弄脏	n. 污点, 脏污
-sullying	10	ˈsʌli:ɪŋ	v. 玷污, 破坏名声( sully的现在分词 )
+sullying	7	ˈsʌli:ɪŋ	v. 玷污, 破坏名声( sully的现在分词 )
 sulmycin	10	sʌl'maisin	庆大霉素硫酸盐
 sulochrin	10	'sʌlәkrin	硫赭曲菌素
 sulphactin	10	sʌl'fæktin	硫放线菌素
@@ -20288,10 +20288,10 @@ sulphury	10	'sʌlfәri	a. 硫的, 硫黄的
 sulphydryl	10	sʌl'faidril	n. 巯基,氢硫基
 sultan	6	'sʌltn	n. 苏丹(某些伊斯兰国家统治者的称号)
 sultana	8	sʌl'tɑ:nә	n. 无核小葡萄干
-sultanas	10	sʌl'tɑ:nəz	n. 苏丹女眷（指王后、妃、亩、姐或妹等）, 无子葡萄的一种( sultana的复数形式 )
+sultanas	8	sʌl'tɑ:nəz	n. 苏丹女眷（指王后、妃、亩、姐或妹等）, 无子葡萄的一种( sultana的复数形式 )
 sultanate	9	'sʌltәnit	n. 苏丹的职务, 苏丹统治的领土
 sultaness	10	'sʌltәnis	n. 苏丹女眷
-sultans	10	ˈsʌltənz	n. 苏丹( sultan的复数形式 )
+sultans	6	ˈsʌltənz	n. 苏丹( sultan的复数形式 )	n. 苏丹(某些伊斯兰国家统治者的称号)
 sultone	10	'sʌltәun	磺内酯, (专指)萘-1,8-磺酸内酯
 sultrily	10	'sʌltrili	adv. 闷热地, 酷热地, 狂暴地
 sultriness	10	'sʌltrinis	n. 闷热, 急躁, 纵情声色
@@ -20317,27 +20317,27 @@ sumitomo	9		n. 住友商事（财富500强公司之一）
 sumless	10	'sʌmlis	a. 无数的, 无数量的
 summa	8	'sumә	n. 总结, 总结性论文
 summand	10	'sʌmәnd	n. 被加数
-summaries	10	ˈsʌməriz	n. 摘要, 概要( summary的名词复数 )
+summaries	3	ˈsʌməriz	n. 摘要, 概要( summary的名词复数 )
 summarily	7	'sʌmәrili	adv. 概要地, 概略地, 立刻
 summarisation	10	sʌməraɪ'zeɪʃən	n. 综述；概括
 summarise	4	'sʌmәraiz	vt. 概括, 总结, 摘要, 概述
-summarised	9		概述的	总结的
+summarised	4		概述的	总结的
 summarist	10	'sʌmәrist	n. 总结者,概括者
 summarization	9	.sʌmәrai'zeiʃәn	n. 摘要, 概要
 summarize	4	'sʌmәraiz	v. 概述, 总结
 summarize by	4		摘要方式
-summarized	9	ˈsʌməraizd	v. 总结, 概述( summarize的过去式和过去分词 )
-summarizes	10	ˈsʌməraiziz	v. 总结, 概述( summarize的第三人称单数 )
-summarizing	9		[计] 求和, 总计, 汇总	[经] 汇总
+summarized	4	ˈsʌməraizd	v. 总结, 概述( summarize的过去式和过去分词 )
+summarizes	4	ˈsʌməraiziz	v. 总结, 概述( summarize的第三人称单数 )
+summarizing	4		[计] 求和, 总计, 汇总	[经] 汇总
 summary	3	'sʌmәri	n. 摘要, 概要	a. 摘要的, 简略的	[计] 摘要; 概要
 summary judgement	3	ˈsʌməri ˈdʒʌdʒmənt	即决审判
 summary of	3		摘要信息
 summat	5	ˈsʌmət	pron. <英><方>某事, 某物, 某东西
 summation	7	sʌ'meiʃәn	n. 总和, 和, 合计	[医] 总和, 总合
-summations	10	səˈmeɪʃənz	n. 总和( summation的复数形式 ); 加在一起; 总结; 概括
+summations	7	səˈmeɪʃənz	n. 总和( summation的复数形式 ); 加在一起; 总结; 概括
 summative	8	'sʌmətɪv	a. 总结性；总结的
 summator	10	'sʌmeitә	n. 加法器
-summed	9		v. 总计, 概括, 总结（sum的过去时和过去分词）
+summed	2		v. 总计, 概括, 总结（sum的过去时和过去分词）
 summer	1	'sʌmә	n. 夏季, 全盛时期	vi. 避暑, 过夏天	[计] 加法器
 summer camp	2	ˈsʌmə kæmp	n. 夏令营
 summer home	1		消夏寓所	避暑别墅
@@ -20354,16 +20354,16 @@ summer theater	2	ˈsʌmə ˈθiətə	n. 夏日剧场, 夏令剧场
 summer time	1	ˈsʌmə taim	n. 夏令时; 暑季; 夏时制
 summer vacation	3		暑假
 summer-house	10	'sʌmərh'aʊs	n. 凉亭
-summered	10	'sʌmə	n. 夏季；全盛时期	vi. 避暑；过夏天	a. 夏季的	n. (Summer)人名；(德)祖默；(英)萨默
+summered	1	'sʌmə	n. 夏季；全盛时期	vi. 避暑；过夏天	a. 夏季的	n. (Summer)人名；(德)祖默；(英)萨默
 summerfield	9		n. (Summerfield)人名；(英)萨默菲尔德
 summerhouse	8	'sʌmәhaus	n. 凉亭, 亭子
-summerhouses	10	ˈsʌməˌhaʊsiz	n. 凉亭( summerhouse的名词复数 )
-summering	10	'sʌmәriŋ	n. 夏季放牧, 避暑
+summerhouses	8	ˈsʌməˌhaʊsiz	n. 凉亭( summerhouse的名词复数 )
+summering	1	'sʌmәriŋ	n. 夏季放牧, 避暑
 summerise	10	'sʌməraiz	vt. [英国英语] = summerize
 summerize	10	'sʌməraiz	vt. 为…配备防暑设备, 作…的防暑准备; 使防暑
 summerlike	10	'sʌməlaɪk	a. 夏季般的, 有如夏天的；适合于夏季的
 summerly	10	'sʌmәli	a. 夏的, 夏天似的
-summers	7		n. 萨莫斯（人名）
+summers	1		n. 萨莫斯（人名）
 summersault	10	'sʌmәsɔ:lt	n. & vi.= somersault [变体]
 summerset	10	'sʌmәset	n. 翻筋斗
 summerson	9		n. (Summerson)人名；(英)萨默森
@@ -20371,21 +20371,21 @@ summertide	10	'sʌmәtaid	n. 夏季
 summertime	6	'sʌmәtaim	n. 全盛时期, 夏季
 summerwood	10	'sʌmәwud	n. 夏材
 summery	8	'sʌmәri	a. 夏的, 夏天似的
-summing	9	'sʌmiŋ	[计] 求和
+summing	2	'sʌmiŋ	[计] 求和
 summing-up	7	'sʌmiŋ'ʌp	n. 总结, 结论, 评估	[法] 证据概述, 总结, 结论
 summit	3	'sʌmit	n. 顶点, 最高阶层, 最高级会议	a. 政府首脑的, 最高级的
 summit meeting	3		最高级会议,高峰会谈,首脑会议
 summiteer	9	,sʌmi'tiә	n. 最高级会议参加者
 summitry	9	'sʌmitri	n. 最高级会议的举行
-summits	10	ˈsʌmits	n. （山等的）最高点, 峰顶( summit的复数形式 ); 高层会议
+summits	3	ˈsʌmits	n. （山等的）最高点, 峰顶( summit的复数形式 ); 高层会议
 summon	4	'sʌmәn	vt. 召唤, 召集, 号召, 振奋, 唤起, 鼓起	[经] 传唤, 传讯
 summon up	4		振作, 鼓起
-summoned	10	ˈsʌmənd	v. 传唤( summon的过去式和过去分词 ); 召唤; 传讯（出庭）; 鼓起（勇气）
+summoned	4	ˈsʌmənd	v. 传唤( summon的过去式和过去分词 ); 召唤; 传讯（出庭）; 鼓起（勇气）
 summoner	10	'sʌmәnә	n. 召唤者, 法院传票送达员	[法] 传唤者, 送法院传票的人
-summoning	9	ˈsʌmənɪŋ	v. 传唤( summon的现在分词 ); 召唤; 传讯（出庭）; 鼓起（勇气）
+summoning	4	ˈsʌmənɪŋ	v. 传唤( summon的现在分词 ); 召唤; 传讯（出庭）; 鼓起（勇气）
 summons	4	'sʌmәnz	n. 召唤, 传唤, 召集, 传票	vt. 传唤, 唤出, 传到
 summonsed	10	'sʌm(ə)nz	n. 召唤；传票；传唤；召集	vt. 唤出；传到；传唤到法院
-summonses	10	ˈsʌmənzɪz	n. 传票( summons的名词复数 )
+summonses	4	ˈsʌmənzɪz	n. 传票( summons的名词复数 )
 summonsing	10	'sʌm(ə)nz	n. 召唤；传票；传唤；召集	vt. 唤出；传到；传唤到法院
 sumner	8	'sʌmnә	n. 萨姆纳（男子名）
 sumo	8	'sju:mәu	n. （日）相扑
@@ -20394,7 +20394,7 @@ sump	7	sʌmp	n. 污水坑, 水坑, 机油箱	[化] 污水槽
 sumper	10	'sʌmpә	井筒中心炮眼
 sumph	10	sʌmf	n. 笨蛋, 愠怒的人
 sumpitan	10	'sʌmpitәn	n. (婆罗洲人用的)毒矢吹管
-sumps	10	sʌmps	n. 污水坑( sump的复数形式 ); 池; 机油箱
+sumps	7	sʌmps	n. 污水坑( sump的复数形式 ); 池; 机油箱
 sumpsimus	10	'sʌmpsimәs	n. (用以代替流行的错误用语的)正确措辞
 sumpter	9	'sʌmptә	n. 赶驮马的人, 驮兽
 sumption	10	'sʌmpʃәn	n. 大前提, 设想
@@ -20434,14 +20434,14 @@ sunback	10	'sʌnbæk	a. (为图凉快或沐日光浴把衣服后片裁得很低�
 sunbake	10	'sʌnbeik	n. <澳口>沐日光浴的一段时间
 sunbath	10	'sʌnbɑ:θ	n. 日光浴
 sunbathe	7	'sʌnbeið	n. 日光浴
-sunbathed	10	ˈsʌnˌbeɪðd	v. 日光浴( sunbathe的过去式和过去分词 )
+sunbathed	7	ˈsʌnˌbeɪðd	v. 日光浴( sunbathe的过去式和过去分词 )
 sunbather	8		n. 日光浴者；晒太阳的人
-sunbathers	10	'sʌnbeiðə	n. 日光浴者；晒太阳的人
-sunbathes	10	ˈsʌnˌbeɪðz	v. 日光浴( sunbathe的第三人称单数 )
+sunbathers	8	'sʌnbeiðə	n. 日光浴者；晒太阳的人
+sunbathes	7	ˈsʌnˌbeɪðz	v. 日光浴( sunbathe的第三人称单数 )
 sunbathing	9		n. 日光浴
 sunbaths	10	ˈsʌnˌbæθs	n. 日光浴( sunbath的名词复数 )
 sunbeam	7	'sʌnbi:m	n. 阳光
-sunbeams	10	ˈsʌnbi:mz	n. 阳光光束, 快乐的人( sunbeam的复数形式 )
+sunbeams	7	ˈsʌnbi:mz	n. 阳光光束, 快乐的人( sunbeam的复数形式 )
 sunbed	9	ˈsʌnbed	n. （人躺在上面照紫外线太阳灯的）太阳灯浴浴床
 sunbelt	8	'sʌnbelt	n. 阳光地带（美国南部地区）
 sunbird	9	'sʌnbә:d	n. 太阳鸟
@@ -20457,15 +20457,15 @@ sunbreaker	10	'sʌn,breikә(r)	n. (窗口等处用的)遮阳板
 sunbright	10	'sʌnbrait	adj. 充满阳光的; 阳光般明亮的; 非常聪明的
 sunbrowned	10	'sʌnbrajnd	a. 被太阳晒黑的
 sunburn	7	'sʌnbә:n	n. 日炙, 晒斑, 晒焦, 晒黑	vt.vi. (使)晒黑, (使)晒得退色, (使)晒焦
-sunburned	8		a. 晒黑的, 有晒斑的, 日炙的
-sunburning	10	'sʌnbɜːn	n. 晒黑；[皮肤] 晒斑	vi. 晒伤皮肤；晒红皮肤；晒黑皮肤	vt. 晒伤；晒黑；晒红
-sunburns	10	ˈsʌnˌbɜ:nz	n. 晒伤, 晒太阳过量而引起皮肤灼痛( sunburn的复数形式 )
+sunburned	7		a. 晒黑的, 有晒斑的, 日炙的
+sunburning	7	'sʌnbɜːn	n. 晒黑；[皮肤] 晒斑	vi. 晒伤皮肤；晒红皮肤；晒黑皮肤	vt. 晒伤；晒黑；晒红
+sunburns	7	ˈsʌnˌbɜ:nz	n. 晒伤, 晒太阳过量而引起皮肤灼痛( sunburn的复数形式 )
 sunburnt	8	'sʌnb\\\\:nt	a. 晒黑的, 有晒斑的, 日炙的
 sunburst	8	'sʌnbә:st	n. 阳光突现
 sunbury	9	'sʌnbəri; -bεəri	n. 森伯里（美国宾夕法尼亚州中东部一座城市）
 sunchoke	8	'sʌntʃəuk	n. =Jerusalem artichoke
 sundae	7	'sʌndi:	n. 圣代冰淇淋
-sundaes	10	ˈsʌndi:z	n. 圣代冰淇淋( sundae的复数形式 )
+sundaes	7	ˈsʌndi:z	n. 圣代冰淇淋( sundae的复数形式 )	n. 圣代冰淇淋
 sundance	9		n. 太阳舞（车名）；日之舞（歌曲名）；圣丹斯（电影节名）；圣得西（服装品牌名）
 sunday	1	'sʌndi	n. 星期日	a. 星期日的, 业余的	vi. 度星期日
 sunday best	1	ˈsʌndi best	节日服装，最好的服装
@@ -20478,20 +20478,20 @@ sunday-school	10	'sʌdisku:l; -dei-	a. 灌输道德伦理的, 一本正经说教
 sundeck	9	'sʌndek	n. 客轮的上层甲板, 建筑物或游泳池等的日光浴处所
 sundecks	10	'sʌndek	n. 客轮的上层甲板；建筑物等的阳台；建筑物或游泳池等的日光浴处所
 sunder	8	'sʌndә	v. 切开, 分离
-sundered	10	ˈsʌndəd	v. <文>隔开, 分开( sunder的过去式和过去分词 )
-sundering	10	ˈsʌndərɪŋ	v. <文>隔开, 分开( sunder的现在分词 )
+sundered	8	ˈsʌndəd	v. <文>隔开, 分开( sunder的过去式和过去分词 )
+sundering	8	ˈsʌndərɪŋ	v. <文>隔开, 分开( sunder的现在分词 )
 sunderland	4	'sʌndәlәnd	森德兰[英国英格兰东北部港市](或译散德兰)
-sunders	10	ˈsʌndəz	v. <文>隔开, 分开( sunder的第三人称单数 )
+sunders	8	ˈsʌndəz	v. <文>隔开, 分开( sunder的第三人称单数 )
 sundew	9	'sʌndju:	n. 茅膏菜	[医] 茅膏菜[属植物]
 sundial	7	'sʌndaiәl	n. 日规, 日晷
-sundials	10	'sʌndaɪəlz	n. 日晷, 日规( sundial的复数形式 )
+sundials	7	'sʌndaɪəlz	n. 日晷, 日规( sundial的复数形式 )
 sundisk	10	'sʌndɪsk	日轮（埃及太阳神象征）
 sundown	6	'sʌndaun	n. 日落, 阔边女帽
 sundowner	10	'sʌn,dajnә(r)	n. (澳)无业游民, (非正式)日落时喝的饮料, (非正式)执行纪律严格者
 sundrenched	10	sʌnd'rentʃt	adj. 阳光普照的
 sundress	8	'sʌn,dres	n. 太阳裙,背心裙
 sundried	10	'sʌndraid	a. 晒干的
-sundries	10	'sʌndriz	pl. 杂物, 杂事	[经] 杂物, 杂项, 杂货
+sundries	6	'sʌndriz	pl. 杂物, 杂事	[经] 杂物, 杂项, 杂货
 sundriesman	10	'sʌndrizmәn	n. <主英>杂货商
 sundrikite	10	'sʌndrikait	朽长木
 sundrops	10	'sʌndrɔps	[复] n.[用作单或复][植]月见草
@@ -20501,8 +20501,8 @@ sunfall	10	'sʌnfɔ:l	n. 日落, 日落时分
 sunfast	10	'sʌnfɑ:st	a. 耐晒的, 不退色的
 sunfish	8	'sʌnfiʃ	n. 翻车鱼, 太阳鱼
 sunflower	6	'sʌnflauә	n. 向日葵
-sunflowers	10	ˈsʌnˌflauəz	n. 向日葵, 葵花( sunflower的复数形式 )
-sung	8	sʌŋ	sing的过去式和过去分词
+sunflowers	6	ˈsʌnˌflauəz	n. 向日葵, 葵花( sunflower的复数形式 )
+sung	2	sʌŋ	sing的过去式和过去分词	vi. 唱, 唱歌, 演唱, 鸣, 啼	vt. 唱, 歌颂	n. 嗖嗖声
 sungei	10	'sʌn^ei	河流
 sunglass	6	'sʌnglæs	n. 凸透镜, 太阳眼镜
 sunglasses	5		n. 太阳镜, 墨镜, 太阳眼镜
@@ -20513,8 +20513,8 @@ suni	10	'su:ni	(李氏)岛羚
 sunil	8		n. 苏尼尔（男子名）
 sunitizing	10	'sunitaiziŋ	卫生剂
 sunjectivism	10	sʌb'dʒektivizәm	[哲]主观主义
-sunk	8	sʌŋk	a. 凹陷的	sink的过去式和过去分词
-sunken	6	'sʌŋkәn	a. 沉没的, 下凹的	sink的过去分词
+sunk	3	sʌŋk	a. 凹陷的	sink的过去式和过去分词
+sunken	3	'sʌŋkәn	a. 沉没的, 下凹的	sink的过去分词
 sunket	10	'sʌŋkit, 'suŋ-	n. 美味的糕饼
 sunkissed	10	'sʌnkist	a. 受阳光照射的
 sunkist	10	'sʌnkɪst	adj. 受阳光照射的
@@ -20526,7 +20526,7 @@ sunlit	7	'sʌnlit	a. 阳光照射的
 sunlounge	10	sʌn'laʊndʒ	日光（浴）室
 sunn	10	'sʌn	柽麻
 sunni	4	'suni:	n. 〈伊斯兰〉逊尼派教徒
-sunnier	10	ˈsʌniə	a. 阳光充足的( sunny的比较级 ); 阳光明媚的; 令人愉快的; 快活的
+sunnier	4	ˈsʌniə	a. 阳光充足的( sunny的比较级 ); 阳光明媚的; 令人愉快的; 快活的
 sunnily	10	'sʌnili	adv. 照着阳光, 快活地
 sunniness	10	'sʌninis	n. 阳光照射, 阳光充足
 sunny	4	'sʌni	a. 阳光充足的, 乐观的, 快乐的, 像太阳的
@@ -20539,7 +20539,7 @@ sunrise	5	'sʌnraiz	n. 日出, 黎明, 拂晓
 sunrise industry	5	ˈsʌnraiz ˈindəstri	朝阳工业, 新兴工业（指电子业、电脑制造业等无须用重型机械的工业）
 sunrising	10	'sʌnraɪz	n. 日出；日出的景色	a. 新兴的, 兴起的；处于成长(或发展)时期的
 sunroof	8	'sʌnru:f. -ruf	n. 汽车顶上可开启的遮阳篷顶
-sunroofs	10	ˈsʌnru:fs	n. 平屋顶( sunroof的复数形式 )
+sunroofs	8	ˈsʌnru:fs	n. 平屋顶( sunroof的复数形式 )	n. 汽车顶上可开启的遮阳篷顶
 sunroom	8	'sʌnru(:)m	n. (=sun parlor)日光浴室
 sunscreen	5	'sʌnskri:n	n. (防晒油中的)遮光剂
 sunseeker	10	'sʌn,si:kә	向日仪, 寻日器
@@ -20547,7 +20547,7 @@ sunset	4	'sʌnset	n. 日落, 晚年
 sunset clause	4	ˈsʌnset klɔ:z	<美>自动消减条款, 夕阳条款
 sunset industry	4	ˈsʌnset ˈindəstri	夕阳产业
 sunset provision	4		日落条款
-sunsets	10	ˈsʌnsets	n. 日落（时）, 薄暮( sunset的复数形式 ); 晚霞
+sunsets	4	ˈsʌnsets	n. 日落（时）, 薄暮( sunset的复数形式 ); 晚霞
 sunsetting	10	'sʌnsetɪŋ	日落方向
 sunsetty	10	'sʌn,seti	a. (似)日落的
 sunshade	9	'sʌnʃeid	n. 遮阳伞, 天棚, 帽遮
@@ -20558,15 +20558,15 @@ sunshiny	9	'sʌnʃaini	a. 阳光照耀的, 向阳极好的, 晴朗的
 sunside	10	'sʌn,said	向日面
 sunspecs	10	'sʌnspeks	[复] n.<口> = sunglasses
 sunspot	7	'sʌnspɒt	n. 太阳黑子, 雀斑
-sunspots	10	ˈsʌnspɔts	n. 太阳黑子( sunspot的复数形式 ); 雀斑
+sunspots	7	ˈsʌnspɔts	n. 太阳黑子( sunspot的复数形式 ); 雀斑
 sunspottedness	10	sʌn'spɔtidnis	有黑子状态
 sunstone	10	'sʌnstәun	n. 日长石
 sunstroke	9	'sʌnstrәuk	n. 中暑	[医] 日射病, 中暑
 sunstruck	10	'sʌnstrʌk	a. 中暑的
 sunsuit	10	'sʌnsu:t	n. 日光浴装
 suntan	7	'sʌntæn	n. 晒黑, 土黄色军服
-suntanned	9	'sʌntænd	a. 给太阳晒黑的
-suntans	10	ˈsʌnˌtænz	n. 晒黑( suntan的复数形式 )
+suntanned	7	'sʌntænd	a. 给太阳晒黑的
+suntans	7	ˈsʌnˌtænz	n. 晒黑( suntan的复数形式 )	n. 晒黑, 土黄色军服
 suntex	10	'sʌnteks	干式纤维板的一种
 suntrap	10	ˈsʌntræp	n. 阳光特别充足的地方
 sunup	8	'sʌnʌp	n. 日出
@@ -20657,9 +20657,9 @@ supercargo	10	'sju:pә.kɑ:gәu	n. 货载管理员, 押运员	[经] 上等货, (
 supercarrier	10	'sju:pә,kæriә	n. 超级航空母舰
 supercavitation	10	'sju:pә,kævi'teiʃәn	超空化, 超成穴
 supercede	8	,sju:pә'si:d	vt.代替, 取代, 接替, 紧接着...而到来, [律]延期	vi.推迟行动
-superceded	10	,sju:pə'si:d	vt. 取代；延期；紧接着…而到来	vi. 推迟行动
-supercedes	10	,sju:pə'si:d	vt. 取代；延期；紧接着…而到来	vi. 推迟行动
-superceding	10	,sju:pə'si:d	vt. 取代；延期；紧接着…而到来	vi. 推迟行动
+superceded	8	,sju:pə'si:d	vt. 取代；延期；紧接着…而到来	vi. 推迟行动
+supercedes	8	,sju:pə'si:d	vt. 取代；延期；紧接着…而到来	vi. 推迟行动
+superceding	8	,sju:pə'si:d	vt. 取代；延期；紧接着…而到来	vi. 推迟行动
 supercelestial	10	,sju:pəsi'lestjəl	a. 天外的；超天国的
 supercell	10	su:pər'sel	超级单体
 supercenter	9	'sju:pә,sentә	n. <美>(尤指郊区的)大商店区,特大购物中心
@@ -20667,8 +20667,8 @@ supercentrifuge	10	,sju:pә'sentrifjudʒ	超速离心机
 supercharge	9	'sju:pәtʃɑ:dʒ	vt. 对...增压, 使超负荷, 使过度, 使过分	[化] 增压器
 supercharged	7	ˈsu:pətʃɑ:dʒd	a. 超动力的	v. 对…增压( supercharge的过去式和过去分词 )
 supercharger	9	'sju:pә.tʃɑ:dʒә	n. 增压器	[化] 增压器
-supercharges	10	sju:pət'ʃɑ:dʒɪz	v. 对…增压( supercharge的第三人称单数 )
-supercharging	10	'sju:pәtʃɑ:dʒiŋ	增压(作用)
+supercharges	9	sju:pət'ʃɑ:dʒɪz	v. 对…增压( supercharge的第三人称单数 )
+supercharging	9	'sju:pәtʃɑ:dʒiŋ	增压(作用)
 superchopper	10	'sju:pә,tʃɔpә	特快[超速]断路器
 superchurch	10	'sju:pәtʃ\\\\:tʃ	n. (由一批小教会联合组成的)超级教会
 superciliary	10	.sju:pә'siliәri	a. 眼睛上方的, 眼睑上的, 眉毛的	[医] 眉的
@@ -20689,7 +20689,7 @@ supercomplex	10	,sju:pә'kɔmpleks	超复数
 supercompression	10	,sju:pәkәm'preʃәn	过度压缩
 supercompressor	10	,sju:pәkәm'presә	超压缩器
 supercomputer	7	,sju:pәkәm'pju:tә	[计] 巨型计算机, 巨型机, 超级计算机
-supercomputers	10	ˌsju:pəkəmˈpju:təz	n. 超型计算机( supercomputer的复数形式 )
+supercomputers	7	ˌsju:pəkəmˈpju:təz	n. 超型计算机( supercomputer的复数形式 )
 supercomputing	9		[计] 超级计算
 superconduct	10	,sju:pәkәn'dʌkt	vi.vt. 显示超导性, 无电阻导电, 起超导性作用
 superconducting	7	,sju:pәkәn'dʌktiŋ	a. 超导的, 超导电的	[计] 超导
@@ -20774,7 +20774,7 @@ superflood	10	'sju:pә,flʌd	特大洪水
 superfluent	10	'sju:pә,fluәnt	顶流熔岩
 superfluid	9	'sju:pә.flu:id	n. 超流体	[化] 超流体
 superfluidity	9	,sju:pәflu-'iditi	[化] 超流动性
-superfluities	10	ˌsju:pəˈflu:ɪtiz	n. 过多( superfluity的名词复数 ); 过剩; 多余物; 过剩品
+superfluities	9	ˌsju:pəˈflu:ɪtiz	n. 过多( superfluity的名词复数 ); 过剩; 多余物; 过剩品
 superfluity	9	,sju:pә'fluiti	n. 多余, 过剩, 多余物, 过剩品, 奢侈
 superfluous	6	sju'pә:fluәs	a. 多余的, 过剩的
 superfluously	10	sju:'pə:fluəsli	adv. 过分地; 过剩地
@@ -20814,9 +20814,9 @@ superhigh	10	.sju:pә'hai	a. 超高的
 superhighway	7	.sju:pә'haiwei	n. 超级高速公路
 superhuman	7	.sju:pә'hju:mәn	a. 超人的, 人类能力所不能及的
 superimpose	6	'sju:pәrim'pәuz	vt. 把(一物)放在另一物的上面, 添上, 附加, 加上, 添加	[计] , 重叠, 叠加
-superimposed	8	,sju:pәrim'pәuzd	成阶层的, 有层理的
-superimposes	10	ˌsju:pərɪmˈpəʊziz	v. 使重叠, 使叠加( superimpose的第三人称单数 )
-superimposing	10	ˌsju:pərɪm'pəʊzɪŋ	v. 使重叠, 使叠加( superimpose的现在分词 )
+superimposed	6	,sju:pәrim'pәuzd	成阶层的, 有层理的
+superimposes	6	ˌsju:pərɪmˈpəʊziz	v. 使重叠, 使叠加( superimpose的第三人称单数 )
+superimposing	6	ˌsju:pərɪm'pəʊzɪŋ	v. 使重叠, 使叠加( superimpose的现在分词 )
 superimposition	8	'sju:pәr,impә'ziʃәn	n. 重迭, 添上, 附加, 加上
 superincumbent	10	,sju:pәrin'kʌmbәnt	a. 置于他物之上的, 横在上面的, 在上面的, 自上而下的
 superindividual	10	,sju:pә,indi'vidjuәl	a. 超个体的
@@ -20825,13 +20825,13 @@ superinducement	10	,sju:pərin'dʌkʃən-	n. superinduce的变形
 superinduction	10	su:pərɪn'dʌkʃn	超感应, 增加感应, 添加
 superintelligent	10	,sju:pәrin'telidʒәnt	a. 特别聪明的,有超常智慧的
 superintend	9	.sju:pәrin'tend	v. 指挥, 管理, 监督
-superintended	10	ˌsju:pərɪnˈtendid	v. 管理, 监督, 主管( superintend的过去式和过去分词 )
+superintended	9	ˌsju:pərɪnˈtendid	v. 管理, 监督, 主管( superintend的过去式和过去分词 )
 superintendence	10	,sju:pәrin'tendәns	n. 指挥, 管理, 监督权	[法] 监督, 管理, 指挥
 superintendency	9	,sju:pәrin'tendәnsi	n. 监督者的地位	[法] 主管人的职位
 superintendent	4	,sju:pәrin'tendәnt	n. 监督人, 主管人, 主日学校校长	[经] 监督人, 主管人(部门)
-superintendents	10	su:pərɪn'tendənts	n. 警长( superintendent的复数形式 ); （大楼的）管理人; 监管人; （美国）警察局长
-superintending	10	ˌsju:pərɪnˈtendɪŋ	v. 管理, 监督, 主管( superintend的现在分词 )
-superintends	10	ˌsju:pərɪnˈtendz	v. 管理, 监督, 主管( superintend的第三人称单数 )
+superintendents	4	su:pərɪn'tendənts	n. 警长( superintendent的复数形式 ); （大楼的）管理人; 监管人; （美国）警察局长
+superintending	9	ˌsju:pərɪnˈtendɪŋ	v. 管理, 监督, 主管( superintend的现在分词 )
+superintends	9	ˌsju:pərɪnˈtendz	v. 管理, 监督, 主管( superintend的第三人称单数 )
 superior	3	sju:'piәriә	n. 长者, 占优势的人, 上级	a. 上级的, 出众的, 高傲的
 superior conjunction	5	sjuˈpiəriə kənˈdʒʌŋkʃən	上合
 superior lake	3	sju:'piәriә leik	苏必利尔湖(美国和加拿大边境处世界最大的淡水湖)
@@ -20839,14 +20839,14 @@ superior planet	3	sjuˈpiəriə ˈplænit	外行星
 superioress	10	sju:'piəriəris	n. 女上级, 女长官；女长者; 女修道院院长
 superiority	4	sju:.piәri'ɒriti	n. 优越, 高傲	[化] 优越性
 superiorly	9	sju:'piәriәli, sә-	adv. 卓越地, 超越其他地
-superiors	10	sjuˈpiəriəz	n. 上级, 长官, 上司( superior的复数形式 ); 较好的人[事物], 优胜者; 修道院院长; 方丈
+superiors	3	sjuˈpiəriəz	n. 上级, 长官, 上司( superior的复数形式 ); 较好的人[事物], 优胜者; 修道院院长; 方丈
 superisocon	10	,sju:pә'raisәukɔn	分流正摄象管, 移象式摄象管
 superjacent	10	,sju:pә'dʒeisnt	a. 盖在上面的, 压在上面的
 superjet	10	'sju:pәdʒet	n. 超音速喷气机
 superjunket	10	'sju:pәdʒʌŋkit	[美]大宴会
 superlative	7	sju:'pә:lәtiv	a. 最上的, 无比的, 过度的	n. 最好的人(物), 最高程度, 最高级
 superlatively	10	sə'pɝlətɪvli	adv. 最高地, 无上地
-superlatives	10	sʊˈpɜ:lətɪvz	n. <语>（形容词或副词的）最高级（形式）( superlative的复数形式 ); 最高级形容词或副词
+superlatives	7	sʊˈpɜ:lətɪvz	n. <语>（形容词或副词的）最高级（形式）( superlative的复数形式 ); 最高级形容词或副词
 superlattice	10	sju:pә'lætis	n. 超点阵, 超结晶格子	[医] 超点阵, 超格子
 superleak	10	'sju:pә,li:k	n. 超漏
 superlinear	10	,sju:pә'liniә(r)	a. 在字行上面的
@@ -20866,19 +20866,19 @@ supermanly	10	'sju:pәmænli	a. 超人(式)的,超人特有的
 supermarine	10	'sju:pәmә'ri:n	海上飞机
 supermarket	4	'sju:pәmɑ:kit	n. 超级市场	[经] 超级市场, 自助售货商店
 supermarketeer	10	'sju:pә,mɑ:ki'tiә(r)	n. 经营超级市场的人(或公司)
-supermarkets	10	'su:pəmɑ:kɪts	n. 超级市场( supermarket的复数形式 )
+supermarkets	4	'su:pəmɑ:kɪts	n. 超级市场( supermarket的复数形式 )
 supermart	10	'sju:pәmɑ:t	n. 超级市场
 supermartingale	10	,sju:pә'mɑ:tiŋ^eil	上鞅
 supermatic	10	,sju:pә'mætik	高度[完全]自动化的
 supermature	10	,sju:pәmә'tjuә	[地质]超成熟的
 supermax	8		n. 超最大值；速伯玛公司（经销及出口胶乳手套的公司）
-supermen	10	'sju:pəmen	n. 超人（superman的复数）
+supermen	7	'sju:pəmen	n. 超人（superman的复数）	n. 具有超人能力的人, 超人
 supermendur	10	sju:pә'mendjuә	铁钴钒(磁性)合金材料
 supermicro	10	su:pərmaɪk'rəʊ	n. 超级微型（电子）计算机, 超级微型电脑
 supermicroscope	10	sju:pә'maikrәskәup	超级[大功率](电子)显微镜
 supermiser	10	'sju:pә,maizә	超级节热器
 supermodel	7	ˈsu:pəmɒdl	n. 超级名模
-supermodels	10	ˈsju:pəˌmɔdəlz	n. 超级名模( supermodel的复数形式 )
+supermodels	7	ˈsju:pəˌmɔdəlz	n. 超级名模( supermodel的复数形式 )
 supermom	10	'suːpə(r).mɒm	[网络] 超级妈妈；妈妈超人；超级嬷嬷
 supermumetal	10	sju:pә'mjumetәl	超μ合金
 supermundane	10	sju:pә'mʌndein	a. 超越现世的, 超凡的
@@ -20901,9 +20901,9 @@ supernilvar	10	,sju:pә'nilvә	尼尔瓦超低膨胀系数合金, 尼尔瓦超�
 supernormal	9	.sju:pә'nɒ:ml	a. 非凡的, 异于寻常的	[医] 超常的, 逾常的
 supernova	5	.sju:pә'nәuvә	n. 超新星
 supernovae	10	,sju:pə'nəuvi:	n. 超新星
-supernovas	10	ˌsju:pəˈnəʊvəz	n. （天文中的）超新星( supernova的名词复数 )
+supernovas	5	ˌsju:pəˈnəʊvəz	n. （天文中的）超新星( supernova的名词复数 )
 supernucleus	10	'sju:pә'nju:kliәs	超(量)核
-supernumeraries	10	sjupəˈnju:mərəriz	n. 定额以外的人, 临时雇工( supernumerary的名词复数 )
+supernumeraries	9	sjupəˈnju:mərəriz	n. 定额以外的人, 临时雇工( supernumerary的名词复数 )
 supernumerary	9	sjupә'nju:mәrәri	a. 额外的, 多余的	n. 跑龙套的角色, 杂工, 临时演员, 多余的人/物, 冗员
 supernutrition	10	,sju:pәnju:'triʃәn	n. 营养过多(剩)
 superoctane	10	,sju:pә'rɔktein	超辛烷值的
@@ -20912,8 +20912,8 @@ superometer	10	,sju:pә'rɔmitә	(装在车上的)超高测量仪
 superorder	10	'sju:pә,ɔ:dә	n. 总目
 superordinary	10	,sju:pә'ɔ:dinәri; -neri	a. 超常的
 superordinate	8	,sju:pә'ɔ:dinit, -,neit	高级的, 地位高的, 上级的
-superordinated	10	ˌsju:pəˈɔ:dinitid	v. 高级的, 地位高的, 上级的( superordinate的过去式和过去分词 )
-superordinating	10	ˌsju:pəˈɔ:dinitɪŋ	v. 高级的, 地位高的, 上级的( superordinate的现在分词 )
+superordinated	8	ˌsju:pəˈɔ:dinitid	v. 高级的, 地位高的, 上级的( superordinate的过去式和过去分词 )
+superordinating	8	ˌsju:pəˈɔ:dinitɪŋ	v. 高级的, 地位高的, 上级的( superordinate的现在分词 )
 superordination	10	'sju:pә,ɔ:di'neiʃәn	n. 上位
 superorganic	10	.sju:pәrɒ:'gænik	a. 超机体的
 superorganism	9	,sju:pә'ɔ:^әnizm	n. [生]超个体(指群居昆虫等的群体)
@@ -20935,15 +20935,15 @@ superpolymer	10	,sju:pә'pɔlimә	高聚物
 superport	10	'sju:pәpɔ:t	n. (尤指建在近海的)超级港口,超级大港
 superposable	10	,sju:pә'pәuzәbl	可置于上面的, [数]可重合的, 可叠合的
 superpose	9	.sju:pә'pәuz	vt. 放在上面, 重叠
-superposed	10	.sju:pә'pәuzd	a. 叠覆的；上叠的；叠加的
-superposes	10	sju:pəˈpəuziz	v. 放在上面, 重叠( superpose的第三人称单数 )
-superposing	10	sju:pəˈpəuzɪŋ	v. 放在上面, 重叠( superpose的现在分词 )
+superposed	9	.sju:pә'pәuzd	a. 叠覆的；上叠的；叠加的
+superposes	9	sju:pəˈpəuziz	v. 放在上面, 重叠( superpose的第三人称单数 )
+superposing	9	sju:pəˈpəuzɪŋ	v. 放在上面, 重叠( superpose的现在分词 )
 superposition	8	.sju:pәpә'ziʃәn	n. 重叠, 叠合, 重合	[化] 叠加
 superpotency	10	,sju:pә'pәutәnsi	n. 效力(或性交能力等)过高
 superpotent	10	,sju:pә'pәjtәnt	a. 效力(或性交能力等)过高的
 superpotential	10	,sju:pәpә'tenʃәl	超电势(的), 过电压(的)
 superpower	5	.sju:pә'pauә	n. 超级强权, 超级大国	[经] 超级大国
-superpowers	10	ˈsju:pəˌpaʊəz	n. 超级大国( superpower的复数形式 )
+superpowers	5	ˈsju:pəˌpaʊəz	n. 超级大国( superpower的复数形式 )
 superprecision	10	,sju:pә,pri'sizәn	超精密, 高精密度
 superpredator	10	,sju:pə'predətə	n. 超级恶煞，(年轻的)暴力犯罪者
 superpressure	10	sju:pә'preʃә	超(高)压(力), 超过大气压的气压
@@ -20977,8 +20977,8 @@ supersecretion	10	,sju:pәsi'kri:ʃәn	分泌过多
 supersede	5	.sju:pә'si:d	vt. 代替, 取代, 接替	[法] 替代, 替换, 充任
 supersedeas	10	,sju:pә'si:diæs	n. 中止执行令状, 暂缓执行令状	[法] 中止执行令, 中止上诉令状
 supersedence	10	,sju:pә'si:dәns	n. 取代, 废弃
-supersedes	10	ˌsju:pəˈsi:dz	v. 取代, 接替( supersede的第三人称单数 )
-superseding	10	ˌsju:pəˈsi:dɪŋ	v. 取代, 接替( supersede的现在分词 )
+supersedes	5	ˌsju:pəˈsi:dz	v. 取代, 接替( supersede的第三人称单数 )
+superseding	5	ˌsju:pəˈsi:dɪŋ	v. 取代, 接替( supersede的现在分词 )
 supersedure	10	,sju:pә'sidʒә	n. 取代,接替,撤换
 supersell	10	'sju:pәsel	n. 超级推销,特畅销
 superseniority	10	,sju:pәsi:ni'ɔriti	n. (非根据年龄或服务年限计算的) 超资深
@@ -21018,14 +21018,14 @@ superstage	10	'sju:pә,steidʒ	超阶
 superstainless	10	,sju:pә'steinlis	超级不锈的
 superstar	5	'sju:pәstɑ:	n. 超级明星
 superstardom	8	'sjuːpə,stɑːdəm	超级明星界
-superstars	10	ˈsju:pəˌstɑ:z	n. 超级明星（演员、音乐师等）( superstar的复数形式 )
+superstars	5	ˈsju:pəˌstɑ:z	n. 超级明星（演员、音乐师等）( superstar的复数形式 )
 superstate	9	'sju:pәsteit	n. 超级大国, 极权主义国家	[法] 超级大国, 超国家
 superstation	8	,sju:pәs'teiʃәn	特大功率电台, 强力电台
 supersteel	10	'sju:pә,sti:l	超钢(一种高速钢)
 superstish	10	'sju:pәstiʃ	[美]迷信的
 superstition	6	.sju:pә'stiʃәn	n. 迷信	[法] 迷信
 superstitionist	10	,sju:pә'stiʃәnist	n. 醉心于迷信的人
-superstitions	10	ˌsju:pəˈstiʃənz	n. 迷信, 迷信行为( superstition的复数形式 )
+superstitions	6	ˌsju:pəˈstiʃənz	n. 迷信, 迷信行为( superstition的复数形式 )
 superstitious	6	.sju:pә'stiʃәs	a. 迷信的	[法] 迷信的, 由迷信引起的
 superstitiously	9	,su:pə'stiʃəsli	adv. 被邪教所支配
 superstore	6	'sju:pә,stɔ:	[经] 超级商店
@@ -21036,7 +21036,7 @@ superstrength	10	,sju:pә'streŋθ	n. 极大的力量
 superstring	9	'su:pəstrɪŋ	n. 超弦
 superstruct	10	,sju:pә'strʌkt	vt.把…建在另一结构之上,把…建为上层建筑
 superstructure	6	'sju:pәstrʌktʃә	n. 上部构造, 上层建筑	[化] 超结构
-superstructures	10	ˈsju:pəˌstrʌktʃəz	n. 上部结构, 上层建筑( superstructure的复数形式 ); （建筑物、船等的）上面部分
+superstructures	6	ˈsju:pəˌstrʌktʃəz	n. 上部结构, 上层建筑( superstructure的复数形式 ); （建筑物、船等的）上面部分
 supersubmarine	10	'sju:pә'sʌbmәri:n	n. 超级潜水艇
 supersubstantial	10	,sju:pәsәb'stænʃәl	a. 超物质的
 supersubtle	10	.sju:pә'sʌtl	a. 过分微妙的
@@ -21064,20 +21064,20 @@ supervacaneous	10	,sju:pәvә'keiniәs	a. 多余的, 不需要的
 supervarnish	10	'sju:pә,vɑ:niʃ	桐油清漆
 supervene	9	,sju:pә'vi:n	vi. 并发, 伴随产生, 意外发生, 附带发生	[医] 附加, 并发
 supervened	10	ˌsju:pəˈvi:nd	v. 接着发生, 被附加( supervene的过去式和过去分词 )
-supervenes	10	ˌsju:pəˈvi:nz	v. 接着发生, 被附加( supervene的第三人称单数 )
+supervenes	9	ˌsju:pəˈvi:nz	v. 接着发生, 被附加( supervene的第三人称单数 )
 supervenient	10	,sju:pә'vi:njәnt	a. 伴随产生的, 随后发生的, 意外发生的
 supervening	10	ˌsju:pəˈvi:nɪŋ	v. 接着发生, 被附加( supervene的现在分词 )
 supervention	10	,sju:pә'venʃәn	n. 意外发生, 并发, 伴随产生, 附带发生	[医] 附加, 并发
 supervisal	10	,sju:pә'vaizәl	n. 监督,管理
 supervise	4	'sju:pәvaiz	v. 监督, 管理, 指导
-supervised	7		a. 有监督的
+supervised	4		a. 有监督的
 supervisee	10	-'zi:	n. 被监督者,被管理者,被指导者
-supervising	7		[计] 管理, 监督, 监控
+supervising	4		[计] 管理, 监督, 监控
 supervision	3	.sju:pә'viʒәn	n. 监督, 管理	[经] 监督, 管理
 supervision order	3		监督令（英国法院要求地方政府或缓刑监视官对少年进行监督）
 supervisior	10	ˊsjuːpәvaizә	n. 监考官
 supervisor	3	.sju:pә'vaizә	n. 管理者, 监督者, 指导者, 视导员	[计] 管理程序
-supervisors	10	'su:pəvaɪzəz	n. 监督者, 管理者( supervisor的复数形式 )
+supervisors	3	'su:pəvaɪzəz	n. 监督者, 管理者( supervisor的复数形式 )
 supervisorship	10	'sju:pә,vaizәʃip	n. 管理人的职位, 主管人的职位, 监督人的职位
 supervisory	5	.sju:pә'vaizәri	a. 管理的, 监督的, 管理人的	[经] 监督的, 管理的
 supervital	10	,sju:pә'vaitl	生命力增强的
@@ -21097,19 +21097,19 @@ supinely	10	sʊ'paɪnli	adv. 掌心向上地, 仰卧地
 suplagotoxin	10	sju:,plei^әu'tɔksin	猪疫毒素
 suplex	10	'sju:pleks	n. [体](摔跤中的)后拉抱
 suppawn	10	sə'pɔ:n	n. 玉米面粥
-supped	10	sʌpt	v. 小口地喝( sup的过去式和过去分词 ); 用汤匙喝; 抿（汤、茶等）; <美, 口>喝（酒）
+supped	7	sʌpt	v. 小口地喝( sup的过去式和过去分词 ); 用汤匙喝; 抿（汤、茶等）; <美, 口>喝（酒）
 suppedania	10	,sʌpi'deiniә	足底贴用药
 supper	4	'sʌpә	n. 晚餐
 supper club	4	ˈsʌpə klʌb	n. （尤指小型而豪华的）夜总会
 supperless	10	'sʌpәlis	a. 未吃晚饭的,没有晚饭的
-suppers	10	ˈsʌpəz	n. 晚饭, 晚餐( supper的复数形式 )
+suppers	4	ˈsʌpəz	n. 晚饭, 晚餐( supper的复数形式 )	n. 晚餐
 suppertime	8	'sʌpәtaim	n. 晚饭时间
-supping	10	sʌpɪŋ	v. 小口地喝( sup的现在分词 ); 用汤匙喝; 抿（汤、茶等）; <美, 口>喝（酒）
+supping	7	sʌpɪŋ	v. 小口地喝( sup的现在分词 ); 用汤匙喝; 抿（汤、茶等）; <美, 口>喝（酒）
 supplant	6	sә'plɑ:nt	vt. 排挤掉, 代替
 supplantation	10	,sʌplæn'teʃən	n. 排挤后取而代之
-supplanted	10	səˈplæntid	v. 把…排挤掉, 取代( supplant的过去式和过去分词 )
-supplanting	10	səˈplæntɪŋ	v. 把…排挤掉, 取代( supplant的现在分词 )
-supplants	10	səˈplænts	v. 把…排挤掉, 取代( supplant的第三人称单数 )
+supplanted	6	səˈplæntid	v. 把…排挤掉, 取代( supplant的过去式和过去分词 )
+supplanting	6	səˈplæntɪŋ	v. 把…排挤掉, 取代( supplant的现在分词 )
+supplants	6	səˈplænts	v. 把…排挤掉, 取代( supplant的第三人称单数 )
 supple	6	'sʌpl	a. 柔软的, 逢迎的, 顺从的	vt. 使柔软, 使顺从
 supplejack	10	'sʌpldʒæk	n. 泡林藤, 泡林藤手杖
 supplely	10	'sʌplli	adv. 柔软地, 易弯地
@@ -21129,17 +21129,17 @@ suppliance	10	'sʌpliәns	n. 恳求, 哀求
 suppliant	9	'sʌpliәnt	a. 恳求的, 哀求的	n. 恳求者, 哀求者
 suppliantly	10	ˊsʌpliәntli	adv. 恳求地;哀求地
 supplicant	8	'sʌplikәnt	[法] 恳求者, 哀求者; 恳求, 哀求, 祈求
-supplicants	10	ˈsʌplɪkənts	n. 恳求者( supplicant的复数形式 )
+supplicants	8	ˈsʌplɪkənts	n. 恳求者( supplicant的复数形式 )
 supplicat	10	'sʌplikæt	n. (英国大学中的)学位正式申请书
 supplicate	9	'sʌplikeit	v. 恳求, 哀求, 恳请
-supplicated	10	ˈsʌplɪˌkeɪtid	v. 祈求, 哀求, 恳求( supplicate的过去式和过去分词 )
-supplicating	10	ˈsʌplɪˌkeɪtɪŋ	v. 祈求, 哀求, 恳求( supplicate的现在分词 )
+supplicated	9	ˈsʌplɪˌkeɪtid	v. 祈求, 哀求, 恳求( supplicate的过去式和过去分词 )
+supplicating	9	ˈsʌplɪˌkeɪtɪŋ	v. 祈求, 哀求, 恳求( supplicate的现在分词 )
 supplicatingly	10	'sʌplikeitiŋli	adv. 恳求似地
 supplication	8	.sʌpli'keiʃәn	n. 恳求, 哀求, 祈愿	[法] 恳求, 祈求
-supplications	10	ˌsʌpliˈkeiʃənz	n. 恳求, 祈愿, 哀求( supplication的复数形式 )
+supplications	8	ˌsʌpliˈkeiʃənz	n. 恳求, 祈愿, 哀求( supplication的复数形式 )
 supplicator	10	'sʌplikeitә	n. 恳求者, 哀求者, 祈祷者
 supplicatory	10	'sʌplikәtәri	a. 恳求的, 祈愿的
-supplied	8		a. 有...提供的；备有...的
+supplied	2		a. 有...提供的；备有...的
 supplier	3	sә'plaiә	n. 供应者, 供给国, 供应商	[化] 承制厂; 供应厂商
 supply	2	sә'plai	n. 补给, 供给, 供应品	vt. 补给, 供给, 提供, 补充	vi. 替代
 supply a gap	2		填补空白, 弥补缺陷
@@ -21149,7 +21149,7 @@ supply ship	2	səˈplai ʃip	供应船
 supply teacher	2		代课教师
 supply the lack	2		补缺
 supply-side	10	səˈplaɪˌsaɪd	a. 通过减税而刺激生产和投资的, 供应经济学政策的
-supplying	9		n. 供应；补给
+supplying	2		n. 供应；补给
 support	1	sә'pɒ:t	n. 支持, 支撑, 援助, 供养, 支撑物	vt. 支援, 支撑, 帮助, 支持, 忍受, 供养, 证实	[计] 后援; 支持
 support a family	1		养家煳口
 support column	3	səˈpɔ:t ˈkɔləm	支承杆柱，支承管，支承柱
@@ -21162,11 +21162,11 @@ supportable	9	sә'pɒ:tәbl	a. 可支持的, 可忍耐的, 可援助的
 supportably	10	sәˊpɒːtәbli	adv. 可支持地;可忍耐地
 supportation	10	səpɔ:'teɪʃn	支承式接头
 supportative	10	sә'pɔ:tәtiv	a. <罕> = supportive
-supported	7		n. 被支持的
+supported	1		n. 被支持的
 supporter	3	sә'pɒ:tә	n. 支持者, 后盾, 迫随者, 护身织物	[法] 支持者, 赡养者, 抚养者
-supporting	4	sә'pɔ:tiŋ	a. 次要的；支持的；辅助性的
-supporting sentence	4		论证主题的句子
-supporting structure	4	səˈpɔ:tiŋ ˈstrʌktʃə	支承结构，固定架; 支护结构
+supporting	1	sә'pɔ:tiŋ	a. 次要的；支持的；辅助性的
+supporting sentence	2		论证主题的句子
+supporting structure	1	səˈpɔ:tiŋ ˈstrʌktʃə	支承结构，固定架; 支护结构
 supportive	4	sә'pɔ:tiv	a. 支撑, 支承, 资助, 赞助, 支援, 经受, 忍受, 扶养, 证实, 鼓励, 维持, 伴奏
 supportively	9		支持的
 supportiveness	9		n. 支持力
@@ -21176,35 +21176,35 @@ supporttation	10	,sәpɔ:'teiʃәn	支承式接头
 supposable	10	sә'pәuzәbl	a. 可假定的, 可想像得到的
 supposal	10	sә'pәuzl	n. 假定, 推测, 想像
 suppose	1	sә'pәuz	vt. 推想, 假设, 以为, 想像, 假定	vi. 料想
-supposed	2	sә'pәuzd	a. 想象上的, 假定的, 被信以为真的	[法] 推测的, 想像的, 被信以为真的
-supposed to	2	səˈpəʊzd tu:	猜想会
+supposed	1	sә'pәuzd	a. 想象上的, 假定的, 被信以为真的	[法] 推测的, 想像的, 被信以为真的
+supposed to	1	səˈpəʊzd tu:	猜想会
 supposedly	4	sә'pәuzidli	adv. 想象上, 看上去像, 被认为是, 恐怕, 按照推测
 supposeer	10	sə'pəʊz	vt. 假使, 假定：；[用于祈使句]让：	vi. 猜想, 料想；认为：	conj. 假使, 假如；假使…结果如何(或怎样)
-supposes	10	səˈpəuziz	v. 料想( suppose的第三人称单数 ); 意味着; [用于被动语态]认为应该; [用于祈使句]让
-supposing	6	sә'pәjziŋ	conj. 如果, 假使
+supposes	1	səˈpəuziz	v. 料想( suppose的第三人称单数 ); 意味着; [用于被动语态]认为应该; [用于祈使句]让
+supposing	1	sә'pәjziŋ	conj. 如果, 假使
 supposition	6	.sʌpә'ziʃәn	n. 想像, 推测, 推想	[法] 假定, 推定, 推测
 suppositional	10	.sʌpә'ziʃәnl	a. 想像的, 推测的, 推想的
-suppositions	10	ˌsʌpəˈzɪʃənz	n. 猜测( supposition的复数形式 ); 推测; 假定; 猜想
+suppositions	6	ˌsʌpəˈzɪʃənz	n. 猜测( supposition的复数形式 ); 推测; 假定; 猜想
 suppositious	10	,sʌpә'ziʃәs	a. 假的, 冒充的, 顶替的, 私生的, 假定的, 想象的, 假想的, 假设的
 supposititious	10	sә.pɒzi'tiʃәs	a. 偷偷掉换的, 冒充的, 想像的, 假的	[法] 伪的, 伪造的, 冒充的
 suppositive	10	sә'pɒzitiv	a. 想像的, 假定的
-suppositories	10	səˈpɔzitəriz	n. 栓剂( suppository的名词复数 )
+suppositories	8	səˈpɔzitəriz	n. 栓剂( suppository的名词复数 )
 suppository	8	sә'pɒzitәri	n. 栓剂	[化] 栓剂
 suppress	4	sә'pres	vt. 镇压, 使止住, 禁止, 抑制, 查禁	[法] 镇压, 平定, 禁止出版
 suppress a rebellion	4		平定叛乱
 suppressant	8	sә'presәnt	[化] 抑制剂
-suppressed	6		a. 被抑制的, 被忍住的	[计] 抑制的
+suppressed	4		a. 被抑制的, 被忍住的	[计] 抑制的
 suppresser	10	sә'presә(r)	n. 镇压者, 禁止[删除]者,抑制器
-suppresses	10	səˈpresiz	v. 抑制（感情等）( suppress的第三人称单数 ); 压制; 禁止发表; 阻止…的生长（或发展）
+suppresses	4	səˈpresiz	v. 抑制（感情等）( suppress的第三人称单数 ); 压制; 禁止发表; 阻止…的生长（或发展）
 suppressible	10	sә'presәbl	a. 可以压制的, 可以抑制的
 suppression	5	sә'preʃәn	n. 抑压, 镇压, 抑制	[计] 抑制
 suppressive	8	sә'presiv	a. 镇压的, 抑制的
 suppressor	8	sә'presә	n. 抑制器, 消除器, 抑制栅极	[计] 抑制器
 suppurant	10	'sʌpjuәrәnt	a. 化脓的, 化脓性的, 足使化脓的	n. 化脓促进剂, 吸脓药
 suppurate	9	'sʌpjureit	vi. 生脓, 化脓, 流脓	[医] 化脓
-suppurated	10	ˈsʌpjəˌreɪtid	v. 化脓( suppurate的过去式和过去分词 ); 溃烂
-suppurates	10	ˈsʌpjəˌreɪts	v. 化脓( suppurate的第三人称单数 ); 溃烂
-suppurating	10	ˈsʌpjəˌreɪtɪŋ	v. 化脓( suppurate的现在分词 ); 溃烂
+suppurated	9	ˈsʌpjəˌreɪtid	v. 化脓( suppurate的过去式和过去分词 ); 溃烂
+suppurates	9	ˈsʌpjəˌreɪts	v. 化脓( suppurate的第三人称单数 ); 溃烂
+suppurating	9	ˈsʌpjəˌreɪtɪŋ	v. 化脓( suppurate的现在分词 ); 溃烂
 suppuration	10	.sʌpju'reiʃәn	n. 生脓, 化脓, 流脓	[医] 化脓
 suppurative	9	'sʌpjureitiv	a. 使化脓的, 化脓性的	n. 化脓剂, 吸脓药
 supputation	10	,sʌpju'teiʃәn	计算
@@ -21271,7 +21271,7 @@ supreme measure	2		死刑,极刑
 supremely	6		adv. 崇高地；至上地
 supremo	7	sju'pri:mәu	[英口]最高领导人, 总裁, 首脑
 supronil	10	'sju:prәnil	包装用塑料薄膜
-sups	10	sʌps	v. 小口地喝( sup的第三人称单数 ); 用汤匙喝; 抿（汤、茶等）; <美, 口>喝（酒）
+sups	7	sʌps	v. 小口地喝( sup的第三人称单数 ); 用汤匙喝; 抿（汤、茶等）; <美, 口>喝（酒）
 supt	7		abbr. 监督人, 管理人员（superintendent）
 suq	10	su:k	n. （穆斯林国家的）露天剧场
 suquamish	10	sə'kwɔmiʃ	n. (北美印第安人中操萨利希语的)苏魁米什人
@@ -21284,9 +21284,9 @@ surbase	10	'sә:beis	n. 柱基座线脚装饰
 surbiton	9		瑟比顿（英国地名）
 surcease	9	sә:'si:s	n. 停止	v. 中止, 停止
 surcharge	7	'sә:tʃɑ:dʒ	n. 装载过多, 超载, 追加罚款, 附加税	vt. 使装载过多, 追加罚款, 收附加税
-surcharged	10	'sɜːtʃɑːdʒ	n. 超载；额外费	vt. 追加罚款；使…装载过多；使…负担过重
-surcharges	10	ˈsɜ:ˌtʃɑ:dʒz	n. 附加费, 额外费用( surcharge的名词复数 )
-surcharging	10	'sɜːtʃɑːdʒ	n. 超载；额外费	vt. 追加罚款；使…装载过多；使…负担过重
+surcharged	7	'sɜːtʃɑːdʒ	n. 超载；额外费	vt. 追加罚款；使…装载过多；使…负担过重
+surcharges	7	ˈsɜ:ˌtʃɑ:dʒz	n. 附加费, 额外费用( surcharge的名词复数 )
+surcharging	7	'sɜːtʃɑːdʒ	n. 超载；额外费	vt. 追加罚款；使…装载过多；使…负担过重
 surcingle	10	'sә:siŋgl	n. 肚带, (法衣)腰带	vt. 套上肚带, 用腰带束
 surcingled	10	'sɜːsɪŋg(ə)l	vt. 套上肚带；用腰带束	n. 肚带；法衣的腰带
 surcoat	9	'sә:kәut	n. 外衣
@@ -21307,7 +21307,7 @@ surefooted	10	'ʃuә'futid	a. 脚踏实地的, 稳健的, 准没错的
 surely	2	'ʃuәli	adv. 的确地, 安全地	[经] 保证, 保证人, 保证金
 sureness	8	'ʃuәnis	n. 确实, 踏实, 安全
 sureshot	10	'ʃjәʃɔt, 'ʃɔ:-	n. 神枪手
-sureties	10	ˈʃuətiz	n. 保证人, 担保, 保证( surety的名词复数 )
+sureties	6	ˈʃuətiz	n. 保证人, 担保, 保证( surety的名词复数 )
 surety	6	'ʃuәti	n. 保证人, 保证, 担保	[法] 保证人, 担保人, 保证
 suretyship	10	'ʃjәrәtiʃip, 'ʃjәti-	n. 保人的地位, 保人的责任, 保人的资格	[经] 保证人的地位
 surexcitation	10	's\\\\:,eksi'teiʃәn, -sai-	n. 过度兴奋,过度激动
@@ -21320,17 +21320,17 @@ surface fire	1	ˈsə:fis ˈfaiə	地表火
 surface lift	2	ˈsə:fis lift	地面隆起
 surface mine	2	ˈsə:fis main	露天矿
 surface mount	3		表面黏着方式
-surface printing	4		凸板印刷
+surface printing	3		凸板印刷
 surface ship	2	ˈsə:fis ʃip	水面舰艇
 surface soil	2	ˈsə:fis sɔil	n. （用于农耕的）地面土壤，表土
 surface-ripened	10	'sə:fis,raipənd	a. 由表面成熟的, 表面催熟的
 surface-to-air	10	's\\\\:fistә'eә(r)	a. 地对空的
-surfaced	9	'sә:fist	成平面的；刨平的；刨光的
+surfaced	1	'sә:fist	成平面的；刨平的；刨光的
 surfacely	10	's\\\\:fisli	adv. 表面地,肤浅地
 surfaceman	10	's\\\\:fismәn	n. 护路工人, 井上工人
 surfacer	10	'sә:fisә	n. 平面刨床	[化] 二道底漆
 surfacewise	10	'sә:fiswaiz	沿着表面
-surfacing	9	'sә:fisiŋ	n. 铺面, 铺面材料	[化] 表面处理; 表面准备; 表面堆焊
+surfacing	1	'sә:fisiŋ	n. 铺面, 铺面材料	[化] 表面处理; 表面准备; 表面堆焊
 surfactant	9	sә:'fæktәnt	[化] 表面活性剂	[医] 表面活性剂, 表面活化剂
 surfactivity	10	sә:fæk'tiviti	表面活性
 surfagage	10	'sә:fә^eidʒ	表面光洁度测量仪(表面粗糙度测量仪)
@@ -21338,30 +21338,30 @@ surfascope	10	'sә:fәskәup	光学表面光洁度测量仪
 surfbird	10	'sә:fbә:d	n. 千鸟属的一种海鸟
 surfboard	7	'sә:fbɒ:d	n. 冲浪板, 用冲浪板滑水
 surfboarder	10	'sɜ:fbɔ:dər	作冲浪运动者
-surfboards	10	ˈsə:fbɔ:dz	n. 冲浪板( surfboard的复数形式 )
+surfboards	7	ˈsə:fbɔ:dz	n. 冲浪板( surfboard的复数形式 )	n. 冲浪板, 用冲浪板滑水
 surfboat	10	'sә:fbәut	n. 凌波舟, 冲浪艇
 surfcast	10	's\\\\:fkɑ:st; -kæst	vi.激浪投钓,从岸上向激浪抛钓线钓鱼
 surfcaster	10	's\\\\:f,kɑ:stә(r);-,kæ-	n. 激浪投钓者
 surfcasting	10	's\\\\:f,kɑ:stiŋ; -,kæ-	n. 激浪投钓,从岸上向激浪抛钓线钓鱼
-surfed	10	sə:ft	v. 滑浪( surf的过去式和过去分词 ); 作冲浪运动; （互联网上）冲浪; 漫游
+surfed	5	sə:ft	v. 滑浪( surf的过去式和过去分词 ); 作冲浪运动; （互联网上）冲浪; 漫游
 surfeit	7	'sә:fit	n. 过食, 过度, 恶心	vt. 使厌腻, 使沉溺于	vi. 饮食过度
-surfeited	10	ˈsɜ:fɪtid	v. 吃得过多( surfeit的过去式和过去分词 ); 由于过量而厌腻
-surfeiting	10	ˈsɜ:fɪtɪŋ	v. 吃得过多( surfeit的现在分词 ); 由于过量而厌腻
-surfeits	10	ˈsɜ:fɪts	v. 吃得过多( surfeit的第三人称单数 ); 由于过量而厌腻
+surfeited	7	ˈsɜ:fɪtid	v. 吃得过多( surfeit的过去式和过去分词 ); 由于过量而厌腻
+surfeiting	7	ˈsɜ:fɪtɪŋ	v. 吃得过多( surfeit的现在分词 ); 由于过量而厌腻
+surfeits	7	ˈsɜ:fɪts	v. 吃得过多( surfeit的第三人称单数 ); 由于过量而厌腻
 surfer	6	'sә:fә	n. 冲浪运动员
-surfers	9	'sɜːfə	n. 冲浪运动员	a. surfy的变形
+surfers	6	'sɜːfə	n. 冲浪运动员	a. surfy的变形
 surffish	10	'sә:fiʃ	海鲫科, 滨鱼(生于太平洋沿海浅水中, 为胎生)
 surfgrass	10	'sә:f^rɑ:s	拍岸浪草
 surficial	10	sә:'fiʃәl	a. 地表的, 地面的
 surfie	10	's\\\\:fi	n. <主澳俚>冲浪运动员,冲浪迷
-surfing	8	'sә:fiŋ	n. 冲浪运动
+surfing	5	'sә:fiŋ	n. 冲浪运动
 surflaes	10	'sә:fli:s	残土
 surfman	10	's\\\\:fmәn	n. 善于在浪中驾船的船夫
 surfmanship	10	's\\\\:fmәnʃip	n. 凌波舟驾驶技巧
 surfon	10	'sә:fɔn	表面振荡能量量子
 surfride	10	's\\\\:fraid	vi.冲浪,驾冲浪板
 surfrider	10	's\\\\:f,raidә(r)	n. 冲浪者,冲浪运动员
-surfs	10	sə:fs	v. 滑浪( surf的第三人称单数 ); 作冲浪运动; （互联网上）冲浪; 漫游
+surfs	5	sə:fs	v. 滑浪( surf的第三人称单数 ); 作冲浪运动; （互联网上）冲浪; 漫游
 surfusion	10	sә:'fju:ʒәn	过冷(现象)
 surfy	10	'sә:fi	a. 浪花的, 波涛多的, 波涛汹涌的
 surge	4	sә:dʒ	n. 巨涌, 汹涌, 澎湃	vi. 汹涌, 澎湃, 颠簸, 猛冲, 突然放松	vt. 使汹涌奔腾, 急放	[计] 电压尖峰
@@ -21371,22 +21371,22 @@ surgeon	3	'sә:dʒәn	n. 外科医生, 军医, 船医	[医] 外科医师
 surgeon general	3		军医总监
 surgeoncy	10	's\\\\:dʒәnsi	n. 外科医师的职位(或资格、职责),军医(或船上医生)职位
 surgeonfish	10	's\\\\:dʒәnfiʃ	n. 热带鱼的一种
-surgeons	10	'sɜ:dʒənz	n. 外科医生; 外科医生( surgeon的复数形式 )
-surgeries	10	ˈsə:dʒəriz	n. 外科手术( surgery的复数形式 ); 外科诊所; 门诊时间; （议员的）接待时间
+surgeons	3	'sɜ:dʒənz	n. 外科医生; 外科医生( surgeon的复数形式 )
+surgeries	2	ˈsə:dʒəriz	n. 外科手术( surgery的复数形式 ); 外科诊所; 门诊时间; （议员的）接待时间
 surgery	2	'sә:dʒәri	n. 外科, 手术, 手术室, 换球术
 surgical	4	'sә:dʒikl	a. 外科的, 外科医生的, 手术上的	n. 外科病例, 外科病房, 外科手术
 surgical knife	4	ˈsɜ:dʒɪkəl naif	手术刀
 surgical operation	4	ˈsɜ:dʒɪkəl ˌɔpəˈreiʃən	外科手术
 surgical strike	4	ˈsɜ:dʒɪkəl straik	外科手术式的突袭（指迅速而准确的军事进攻）
 surgically	7		adv. 如外科手术般地
-surging	7	'sә:dʒiŋ	v. 浪涌；冲击（surge的ing形式）
+surging	4	'sә:dʒiŋ	v. 浪涌；冲击（surge的ing形式）
 surgy	10	'sә:dʒi	a. 动摇得很厉害的, 大浪翻腾的
 suribachi	10	,suərə'bɑ:tʃi	摺钵山(日本硫磺岛上的死火山, 第二次世界大战的战场)
 surimi	10	sju:'rɪmaɪ	鱼糜
 surinam	8	,suәri'næm	n. 苏里南
 surinamese	9	,suərinə'mi:z; -'mi:s	n. 苏里南公民（单数复数同）	a. 苏里南的
 surkov	8		n. (Surkov)人名；(俄)苏尔科夫
-surlier	10	ˈsɜ:li:ə	a. 脾气坏的, 不友好的( surly的比较级 )
+surlier	7	ˈsɜ:li:ə	a. 脾气坏的, 不友好的( surly的比较级 )
 surlily	10	'sә:lili	adv. 乖戾地, 敌意地, 粗鲁地
 surliness	9	'sә:linis	n. 不和蔼, 粗鲁, 阴沉的天气
 surloin	10	'sә:lɔin	n. 牛的上部腰肉
@@ -21394,29 +21394,29 @@ surly	7	'sә:li	a. 不和蔼的, 无礼的, 板面孔的, 阴沉的, 粗暴的, 
 surmark	10	'sә:mɑ:k	样板上肋骨斜角标记
 surmisable	10	sә'maizәbl	a. 可以推测的, 可猜测的
 surmise	6	'sә:maiz	n. 推测, 猜测	v. 推测, 臆测
-surmised	10	səˈmaɪzd	v. 臆测, 推断( surmise的过去式和过去分词 ); 揣测; 猜想
-surmises	10	səˈmaɪziz	v. 臆测, 推断( surmise的第三人称单数 ); 揣测; 猜想
-surmising	10	səˈmaɪzɪŋ	v. 臆测, 推断( surmise的现在分词 ); 揣测; 猜想
+surmised	6	səˈmaɪzd	v. 臆测, 推断( surmise的过去式和过去分词 ); 揣测; 猜想
+surmises	6	səˈmaɪziz	v. 臆测, 推断( surmise的第三人称单数 ); 揣测; 猜想
+surmising	6	səˈmaɪzɪŋ	v. 臆测, 推断( surmise的现在分词 ); 揣测; 猜想
 surmontil	10	'sɜ:mɒntɪl	马来酸三甲丙咪嗪
 surmount	6	sә:'maunt	vt. 战胜, 超越, 克服
 surmountable	9	sә:'mauntәbl	a. 可克服的；可超越的, 可战胜的
-surmounted	10	sɚ'maʊnt	v. 战胜( surmount的过去式和过去分词 ); 克服（困难）; 居于…之上; 在…顶上
+surmounted	6	sɚ'maʊnt	v. 战胜( surmount的过去式和过去分词 ); 克服（困难）; 居于…之上; 在…顶上
 surmounter	10	sə:'maunt	n. surmount（爬过, 越过）的变形
-surmounting	10	səˈmaʊntɪŋ	v. 战胜( surmount的现在分词 ); 克服（困难）; 居于…之上; 在…顶上
-surmounts	10	səˈmaʊnts	v. 战胜( surmount的第三人称单数 ); 克服（困难）; 居于…之上; 在…顶上
+surmounting	6	səˈmaʊntɪŋ	v. 战胜( surmount的现在分词 ); 克服（困难）; 居于…之上; 在…顶上
+surmounts	6	səˈmaʊnts	v. 战胜( surmount的第三人称单数 ); 克服（困难）; 居于…之上; 在…顶上
 surmullet	10	sә'mʌlit	n. 羊鱼
 surname	5	'sә:neim	n. 姓, 别号, 绰号	vt. 呼以姓氏, 起绰号
-surnames	10	ˈsə:neimz	n. 姓( surname的复数形式 )
+surnames	5	ˈsə:neimz	n. 姓( surname的复数形式 )	n. 姓, 别号, 绰号	vt. 呼以姓氏, 起绰号
 surnominal	10	sә'nɔminәl	a. 姓的, 别名的
 suroit	10	sә'rɔit	(常使法国西岸下雨的)西南风
 surpass	4	sә'pɑ:s	vt. 超越, 凌驾, 胜过
-surpassed	10	səˈpɑ:st	v. 超过( surpass的过去式和过去分词 ); 优于; 多于; 非…所能办到
-surpasses	10	səˈpɑ:siz	v. 超过( surpass的第三人称单数 ); 优于; 多于; 非…所能办到
-surpassing	9	sә'pɑ:siŋ	a. 胜过的, 卓越的, 优秀的, 非凡的	adv. 非凡地, 卓越地
+surpassed	4	səˈpɑ:st	v. 超过( surpass的过去式和过去分词 ); 优于; 多于; 非…所能办到
+surpasses	4	səˈpɑ:siz	v. 超过( surpass的第三人称单数 ); 优于; 多于; 非…所能办到
+surpassing	4	sә'pɑ:siŋ	a. 胜过的, 卓越的, 优秀的, 非凡的	adv. 非凡地, 卓越地
 surpassingly	9	sə'pɑ:sɪŋlɪ	adv. 卓越地, 超群地
 surplice	9	'sә:plis	n. 白法衣, 白袈裟
 surpliced	10	's\\\\:plist	a. 穿着白色法袍的,穿白袈裟的
-surplices	10	ˈsə:plisiz	n. 白色法衣, 白袈裟( surplice的复数形式 )
+surplices	9	ˈsə:plisiz	n. 白色法衣, 白袈裟( surplice的复数形式 )
 surplus	4	'sә:plәs	n. 剩余, 过剩, 盈余	a. 过剩的, 剩余的
 surplus labor	4		剩余劳力
 surplus population	4		过剩人口
@@ -21429,8 +21429,8 @@ surprise	2	sә'praiz	n. 惊奇, 奇袭, 诧异	vt. 使惊奇, 撞见, 奇袭
 surprise attack	2	səˈpraiz əˈtæk	突然袭击; 突袭; 偷袭; 奇袭
 surprised	2	sә'praizd	a. 感到惊讶的
 surprisedly	10	sә'praizidli	adv. 惊奇地, 诧异地
-surprises	10	səˈpraiziz	v. 使惊奇, 使诧异( surprise的第三人称单数 ); 意外发现[撞见], 出其不意获得
-surprising	3	sә'praiziŋ	a. 令人惊讶的
+surprises	2	səˈpraiziz	v. 使惊奇, 使诧异( surprise的第三人称单数 ); 意外发现[撞见], 出其不意获得
+surprising	2	sә'praiziŋ	a. 令人惊讶的
 surprisingly	3		adv. 使人惊奇, 出人意外, 惊人, 令人惊讶
 surprize	10	sә'praiz	n. 惊奇, 诧异, 惊人之事, 奇袭	vt.使惊奇, 奇袭	a. 令人惊讶的
 surra	10	'sʌrә, 'su:rә	n. [兽医]苏拉病,伊(凡斯)氏锥虫病
@@ -21439,7 +21439,7 @@ surrealism	7	sә'riәlizm	n. 超现实主义	[法] 超现实主义
 surrealist	7	sә'riәlist	n. 超现实主义者
 surrealistic	8	sә.riә'listik	a. 超现实主义的
 surrealistically	10	sərɪəlɪs'tɪklɪ	adv. 超现实主义地
-surrealists	10	səˈrɪəlɪsts	n. 超现实主义者( surrealist的复数形式 )
+surrealists	7	səˈrɪəlɪsts	n. 超现实主义者( surrealist的复数形式 )
 surreally	9		超现实主义地	不真实地
 surrebut	10	.sʌri'bʌt	vi. 第三次辩驳被告	[法] 对被告的第三次答辩作辩驳
 surrebuter	10	,sʌri'bʌt; ,sə:-	vi. 【法律】(原告)对被告的第三次答辩作辩驳
@@ -21451,32 +21451,32 @@ surrender	4	sә'rendә	vt. 交出, 放弃, 使投降, 让与	vi. 投降, 自首	
 surrender at discretion	4		无条件投降
 surrender oneself to	5		沉溺于
 surrender to	4		投降, 自首
-surrendered	9	səˈrendəd	n. 电子放单; Telex released	v. 投降( surrender的过去式和过去分词 ); 放弃, 抛弃
+surrendered	4	səˈrendəd	n. 电子放单; Telex released	v. 投降( surrender的过去式和过去分词 ); 放弃, 抛弃
 surrenderee	10	sә,rendә'ri:	n. [律]受让人,受让者
-surrendering	10	səˈrendərɪŋ	v. 投降( surrender的现在分词 ); 放弃, 抛弃
+surrendering	4	səˈrendərɪŋ	v. 投降( surrender的现在分词 ); 放弃, 抛弃
 surrenderor	10	sә'rendәrә(r)	n. [律]让与人,让与者
-surrenders	10	səˈrendəz	v. 投降( surrender的第三人称单数 ); 放弃, 抛弃
+surrenders	4	səˈrendəz	v. 投降( surrender的第三人称单数 ); 放弃, 抛弃
 surreptitious	7	.sʌrәp'tiʃәs	a. 秘密的, 暗中的, 偷偷摸摸的	[法] 鬼鬼祟祟的, 秘密的, 欺骗的
 surreptitiously	7		adv. 秘密地；偷偷地；不正当地
 surrey	4	'sʌri	n. 四轮双座轻便游览马车
 surreys	10	ˈsʌriz	n. <美>（四轮双座通常有篷的）萨里式游览马车( surrey的名词复数 )
 surrogacy	8	ˈsʌrəgəsi	n. 代孕
 surrogate	5	'sʌrәgit	n. 替代者, 代用品	vt. 代理, 替代
-surrogates	10	ˈsɜ:rəgɪts	n. 替代, 代理( surrogate的复数形式 )
+surrogates	5	ˈsɜ:rəgɪts	n. 替代, 代理( surrogate的复数形式 )
 surrogateship	10	sʌrə'ɡeɪtʃɪp	n. 代理的任期（职务）
 surrogation	10	,sɝrə'ɡeʃən	代理
 surrosion	10	sә'rәuʒәn	腐蚀增重(作用)
 surround	2	sә'raund	vt. 包围, 环绕, 围绕	n. 围绕物
 surround sound	2	səˈraund saund	环绕立体声
-surrounded	9		a. 被…环绕着的
-surrounding	3	sә'raundiŋ	n. 环境	a. 周围的
+surrounded	2		a. 被…环绕着的
+surrounding	2	sә'raundiŋ	n. 环境	a. 周围的
 surroundings	4	sә'rajndiŋz	n. 环境, 周围的事物	[化] 环境
 surroyal	10	sә:'rɔiәl	n. 鹿角冠上的头叉之一
 sursassite	10	sә:'sæsait	锰帘石
 surtax	8	'sә:tæks	n. 附加税	[经] 附加税
-surtaxed	10	ˈsə:tækst	v. （对高收入所收取的）附加税( surtax的过去式和过去分词 )
-surtaxes	10	ˈsə:tæksiz	n. （对高收入所收取的）附加税( surtax的名词复数 )
-surtaxing	10	ˈsə:tæksɪŋ	v. （对高收入所收取的）附加税( surtax的现在分词 )
+surtaxed	8	ˈsə:tækst	v. （对高收入所收取的）附加税( surtax的过去式和过去分词 )
+surtaxes	8	ˈsə:tæksiz	n. （对高收入所收取的）附加税( surtax的名词复数 )
+surtaxing	8	ˈsə:tæksɪŋ	v. （对高收入所收取的）附加税( surtax的现在分词 )
 surtees	8		n. (Surtees)人名；(英)瑟蒂斯
 surtitle	10	'sɜ:taɪtl	n. （歌剧的）唱词字幕
 surtout	10	'sә:tu:, sә:'tu:	n. 男用外套或大衣
@@ -21485,33 +21485,33 @@ surveil	10	s\\\\:'veil, sә-	vt.使受监视(或监督), 对…实施监视(或�
 surveillance	4	sә:'veilәns	n. 监视, 监督	[电] 侦测
 surveillance of disease	4	səˈveɪləns ɔv diˈzi:z	疾病监视
 surveillance system	4	səˈveɪləns ˈsistəm	观测系统
-surveillances	10	sə'veɪl(ə)ns; -'veɪəns	n. 监督；监视
+surveillances	4	sə'veɪl(ə)ns; -'veɪəns	n. 监督；监视
 surveillant	10	sә:'veilәnt	n. 监视者, 监督者	a. 监视的, 监督的
 surveille	10	sә:'veil	vt.使受监视(或监督), 对…实施监视(或监督)
 survey	2	sә'vei	n. 纵览, 视察, 测量, 俯瞰, 调查	vt. 审视, 视察, 俯瞰, 通盘考虑	vi. 测量土地
 survey course	2		概况课程
 surveyal	10	sә'veiәl	n. 调查,测勘,俯瞰
-surveyed	8	ˈsɜrˌveɪd	v. 调查( survey的过去式和过去分词 ); 测量; 检查; 眺望
-surveying	8	sә'veiiŋ	n. 测量
+surveyed	2	ˈsɜrˌveɪd	v. 调查( survey的过去式和过去分词 ); 测量; 检查; 眺望
+surveying	2	sә'veiiŋ	n. 测量
 surveyor	4	sә'veiә. sә:-	n. 测量员；检验员
 surveyor's level	4	səˈveɪəz	测量水平仪
-surveyors	10	sə'veɪəz	n. 测量员( surveyor的复数形式 ); 勘测员; 勘探员; 鉴定人
+surveyors	4	sə'veɪəz	n. 测量员( surveyor的复数形式 ); 勘测员; 勘探员; 鉴定人
 survivability	8	ˌsəvɚɪvə'bɪlɪtɪ	残存性, 生存性, 耐受性
 survivable	8	sә'vaivәbl	可长存的, 可存活的, 可免于死亡的
 survival	3	sә'vaivәl	n. 生存, 残存, 幸存者	a. 赖以生存的
 survival kit	3	səˈvaivəl kit	n. 求生背包
 survivalism	10	sə'vaɪvəlɪzəm	生存第一论, 生存第一主义
 survivalist	8	sә'vaivәlist	n. 成功地活下来的人,活命主义者
-survivals	10	səˈvaivəlz	n. 幸存, 生存( survival的复数形式 ); 残存的人[物]; 遗物; 遗风
+survivals	3	səˈvaivəlz	n. 幸存, 生存( survival的复数形式 ); 残存的人[物]; 遗物; 遗风
 survivance	10	sә'vaivәns	n. 生存, 幸存, 残存, 幸存者, 残存物
 survive	2	sә'vaiv	vt. 比...活得长, 生存, 生还, 幸免于	vi. 活下来, 幸存
-survived	10	səˈvaivd	v. 幸存, 活下来( survive的过去式和过去分词 ); 比…活得长, 经历…之后还存在; 幸免于难; 挺过
+survived	2	səˈvaivd	v. 幸存, 活下来( survive的过去式和过去分词 ); 比…活得长, 经历…之后还存在; 幸免于难; 挺过
 surviver	10	sə'vaivə	n. [古语] =survivor
-survives	10	səˈvaivz	v. 幸存, 活下来( survive的第三人称单数 ); 比…活得长, 经历…之后还存在; 幸免于难; 挺过
-surviving	4	sә'vaiviŋ	[法] 继续存在的, 未死的, 依然健在的
+survives	2	səˈvaivz	v. 幸存, 活下来( survive的第三人称单数 ); 比…活得长, 经历…之后还存在; 幸免于难; 挺过
+surviving	2	sә'vaiviŋ	[法] 继续存在的, 未死的, 依然健在的
 survivor	3	sә'vaivә	n. 生还者, 幸存者	[法] 生还者, 生存者, 辛存者
 survivor guilt	3		幸存者（或生还者）内疚感
-survivors	10	sə'vaɪvəz	n. 幸存者, 残存者, 生还者( survivor的复数形式 )
+survivors	3	sə'vaɪvəz	n. 幸存者, 残存者, 生还者( survivor的复数形式 )
 survivorship	10	sә'vaivәʃip	n. 幸存, 残存, 未死, 生者对死者名下财产的享有权	[经] 生存者所有权
 sus	9	sʌs	n. 可疑行为；嫌疑犯
 susa	10	'su:sә	n. 苏萨（突尼斯东北部港市）；苏萨城（古波斯城市）
@@ -21521,7 +21521,7 @@ susannah	7	su:'zænә	n. 苏珊娜(Susan 的异体,亦作 Susanna)(f.)
 susanne	9		n. 苏珊娜（女子名）
 suscept	10	sә'sept	感病体, 病主
 susceptance	10	sә'septәns	n. 电纳	[化] 电纳
-susceptibilities	10	səseptə'bɪlɪtɪz	n. 易受影响或损害的状态, 感受性( susceptibility的名词复数 ); 感情（脆弱之处）
+susceptibilities	6	səseptə'bɪlɪtɪz	n. 易受影响或损害的状态, 感受性( susceptibility的名词复数 ); 感情（脆弱之处）
 susceptibility	6	sә.septә'biliti	n. 敏感性, 感情	[电] 磁化系数
 susceptible	4	sә'septәbl	a. 易受影响的, 易感动的, 容许...的	[法] 易感的, 易受影响的, 容许
 susceptibly	10	sә'septәbli	adv. 容易感动地
@@ -21536,17 +21536,17 @@ suslik	10	'sʌslik	欧黄鼠, 花金鼠(产于欧亚大陆北部和中部)
 suspect	3	sә'spekt	n. 被怀疑者, 嫌疑犯	a. 令人怀疑的, 不可信的, 可疑的	v. 怀疑, 猜想
 suspect of	3		怀疑
 suspectable	10	sә'spektәbl	a. 有嫌疑的, 可疑的, 值得怀疑的	[法] 可疑的
-suspected	4	sә'spektid	a. 有嫌疑的
+suspected	3	sә'spektid	a. 有嫌疑的
 suspectful	10	sə'spektʃul	a. 引起怀疑的; 多疑的
-suspecting	10	səˈspektɪŋ	v. 猜疑（是）( suspect的现在分词 ); 怀疑; 不信任; 怀疑…有罪
+suspecting	3	səˈspektɪŋ	v. 猜疑（是）( suspect的现在分词 ); 怀疑; 不信任; 怀疑…有罪
 suspectless	10	sʌs'pektles	不可疑的
-suspects	10	səˈspekts	v. 猜疑（是）( suspect的第三人称单数 ); 怀疑; 不信任; 怀疑…有罪
+suspects	3	səˈspekts	v. 猜疑（是）( suspect的第三人称单数 ); 怀疑; 不信任; 怀疑…有罪
 suspend	3	sә'spend	vt. 悬, 吊, 使悬浮, 暂停, 中止, 推迟	vi. 暂停, 中止, 悬浮, 停止偿付债务	[计] 暂停
-suspended	5		a. 悬浮的；暂停的, 缓期的（宣判）
+suspended	3		a. 悬浮的；暂停的, 缓期的（宣判）
 suspender	8	sә'spendә	n. 悬挂者(物), 袜吊, 吊裤带	[医] 悬吊带, 悬吊器
 suspendered	10	sə'spɛndɚ	n. 悬挂者；悬挂物；吊杆；吊索；[英国英语]吊袜带
 suspenders	7		n. 背带
-suspends	10	səˈspendz	v. 悬( suspend的第三人称单数 ); 延缓; 暂停; 使暂时停职（或停学等）
+suspends	3	səˈspendz	v. 悬( suspend的第三人称单数 ); 延缓; 暂停; 使暂时停职（或停学等）
 suspense	6	sә'spens	n. 悬疑, 焦虑, 悬念, 悬而不决	[经] 未定, 暂记
 suspenseful	8	sәs'pensful	a. 悬疑的, 令人紧张的
 suspenser	10	səs'pensər	n. <非正>悬念电影
@@ -21556,14 +21556,14 @@ suspension	4	sә'spenʃәn	n. 悬挂, 暂停, 中止	[化] 悬浮; 悬浮体; �
 suspension bridge	4		吊桥
 suspension point	4	səˈspenʃən pɔint	悬挂点
 suspension system	4	səˈspenʃən ˈsistəm	悬挂装置; 悬架系统; 悬置系统; 摇动法
-suspensions	10	səs'penʃnz	n. 悬( suspension的复数形式 ); 悬架; 暂停; 悬浮液
+suspensions	4	səs'penʃnz	n. 悬( suspension的复数形式 ); 悬架; 暂停; 悬浮液
 suspensive	10	sә'spensiv	a. 未决定的, 可疑的, 暧昧的, 暂停的, 悬而不决的	[法] 未决定的, 未确定的, 停止的
 suspensively	10	sәsˊpensivli	adv. 未决定;可疑地
 suspensoid	10	sәs'pensɔid	n. 悬胶, 悬胶体	[化] 悬浮体; 悬浮液; 悬胶体
 suspensor	10	sәs'pensә	n. 悬带, 吊绷带
 suspensory	10	sә'spensәri	a. 悬吊的, 暂时中止的	n. 悬吊式, 悬带
 suspicion	3	sә'spiʃәn	n. 怀疑, 觉察, 嫌疑	[法] 怀疑, 疑心, 嫌疑
-suspicions	10	səsˈpiʃənz	n. 怀疑( suspicion的复数形式 ); 疑心; 感觉; 一点儿
+suspicions	3	səsˈpiʃənz	n. 怀疑( suspicion的复数形式 ); 疑心; 感觉; 一点儿
 suspicious	4	sә'spiʃәs	a. 可疑的, 多疑的, 怀疑的	[法] 怀疑的, 令人怀疑的, 可疑的
 suspiciously	5		adv. 猜疑地；怀疑地
 suspiciousness	9		[医]多疑, 可疑
@@ -21574,23 +21574,23 @@ suspires	10	səsˈpaiəz	v. 叹息, 叹气( suspire的第三人称单数 )
 suspiring	10	səsˈpaiərɪŋ	v. 叹息, 叹气( suspire的现在分词 )
 suspirious	10	sәs'piriәs	a. <书>叹息的,长叹的
 suss	7	sʌs	n. &vt. （常与out连用）推测; 推断; 调查; 调查发现
-sussed	10	sust	v. （常与out连用）推测( suss的过去式和过去分词 ); 推断; 调查; 调查发现
+sussed	7	sust	v. （常与out连用）推测( suss的过去式和过去分词 ); 推断; 调查; 调查发现
 susses	10	sʌsiz	v. （常与out连用）推测( suss的第三人称单数 ); 推断; 调查; 调查发现
 sussex	3	'sʌsiks	n. 苏塞克斯（英国郡名）
 sussexite	10	'sʌsik,sait	硼锰矿
-sussing	10	sʌsɪŋ	v. （常与out连用）推测( suss的现在分词 ); 推断; 调查; 调查发现
+sussing	7	sʌsɪŋ	v. （常与out连用）推测( suss的现在分词 ); 推断; 调查; 调查发现
 sussy	10	'sʌsi	a. <俚>可疑的
 sustain	3	sә'stein	vt. 承受, 支持, 供养, 继续, 忍受, 蒙受, 证实, 准许	[电] 持续
 sustainability	5	sə,stenə'bɪlɪti	n. 持续性, 能维持性, 永续性
 sustainable	4	sә'steinәbl	a. 足可支撑的, 养得起的, 可以忍受的
 sustainable development	4	səˈsteinəbl diˈveləpmənt	可持续发展
 sustainably	9		adv. 支撑得住；能保持住地
-sustained	4	sәs'teind	a. 持续的, 持久不变的, 持久的, 不懈的	[计] 持续的
-sustained yield	4	səˈsteɪnd ji:ld	持续产量, 保存率
+sustained	3	sәs'teind	a. 持续的, 持久不变的, 持久的, 不懈的	[计] 持续的
+sustained yield	3	səˈsteɪnd ji:ld	持续产量, 保存率
 sustainer	9	sә'steinә	n. 支持者, 维持者	[法] 证实者, 认可者, 扶养者
-sustaining	10	sә'steiniŋ	a. 支持的, 持续的
+sustaining	3	sә'steiniŋ	a. 支持的, 持续的
 sustainment	9	sə'steɪnmənt	支持, 维持, 支持物
-sustains	10	səˈsteinz	v. 维持( sustain的第三人称单数 ); 支撑; 忍受; 长期保持
+sustains	3	səˈsteinz	v. 维持( sustain的第三人称单数 ); 支撑; 忍受; 长期保持
 sustenance	6	'sʌstinәns	n. 生活资料, 生计, 食物, 支持	[法] 营养物, 维持, 支持
 sustentation	10	.sʌsten'teiʃәn	n. 支撑, 支持, 保持, 供养, 维持, 资助, 支持者, 食物
 sustentative	10	'sʌstenteitiv, -tәtiv	a. (受到)支持的, 维持、支撑的	n. 支[维]持物
@@ -21623,7 +21623,7 @@ sutton	4	'sʌtәn	n. 萨顿（英国英格兰东南部城市）
 suttons	9	'sʌtən	萨顿(英国英格兰东南部城市)
 sutural	10	'su:tʃәrәl	a. 缝口的, 针脚的, 缝合线的	n. 缝间骨
 suture	8	'su:tʃә	n. 缝合, 缝合处, 缝合线	vt. 缝合
-sutured	10	'suːtʃə	n. 缝合；缝合处；缝合用的线	vt. 缝合
+sutured	8	'suːtʃə	n. 缝合；缝合处；缝合用的线	vt. 缝合
 suva	9	'su:vә	苏瓦[南太平洋岛国斐济首都]
 suzanne	6	su'zæn	n. 苏珊娜（人名）
 suze	10	su:z	n. 苏士酒（一种黄色龙胆开胃酒）
@@ -21648,17 +21648,17 @@ svq	6		abbr. Seville, Spain 西班牙, 塞维利亚机场（代码）
 B("sw", [=[
 sw	7		[计] 软件, 状态字, 开关
 swab	7	swɒb	n. 拖把, 药签	vt. 擦洗, 拭抹
-swabbed	10	swɔbd	v. 用拭子拭抹或擦净（某物）( swab的过去式和过去分词 ); （用拖把、抹布等）擦洗（某物）
+swabbed	7	swɔbd	v. 用拭子拭抹或擦净（某物）( swab的过去式和过去分词 ); （用拖把、抹布等）擦洗（某物）
 swabber	10	'swɒbә	n. 水手, 拖把, 笨手笨脚的人
 swabby	10	'swɔbi	n. 水手
 swabian	9	'sweibiәn, -bjәn	a. 斯瓦比亚的,斯瓦比亚人的
-swabs	10	swɔbz	n. （医用的）拭子, 药签( swab的名词复数 ); （用拭子取下的）化验标准	v. 用拭子拭抹或擦净（某物）( swab的第三人称单数 ); （用拖把、抹布等）擦洗（某物）
+swabs	7	swɔbz	n. （医用的）拭子, 药签( swab的名词复数 ); （用拭子取下的）化验标准	v. 用拭子拭抹或擦净（某物）( swab的第三人称单数 ); （用拖把、抹布等）擦洗（某物）
 swack	10	swæk	n. <苏格兰>重击[拟声]
 swacked	10	swækt	a. <俚>喝醉了的
 swad	10	swɔd	n. <俚>一群,一束,一簇
 swaddle	7	swɒdl	n. 襁褓	vt. 用襁褓包, 束缚
-swaddled	9	ˈswɔdld	v. 束缚, 用襁褓包( swaddle的过去式和过去分词 )
-swaddles	10	ˈswɔdlz	v. 束缚, 用襁褓包( swaddle的第三人称单数 )
+swaddled	7	ˈswɔdld	v. 束缚, 用襁褓包( swaddle的过去式和过去分词 )
+swaddles	7	ˈswɔdlz	v. 束缚, 用襁褓包( swaddle的第三人称单数 )
 swaddling	9	ˈswɔdlɪŋ	v. 束缚, 用襁褓包( swaddle的现在分词 )
 swaddy	10	'swɔdi	n. <俚>士兵
 swag	7	swæg	n. 摇晃, 赃物, 洼地, 珍贵物, 垂花饰	vi. 摇晃, 垂下
@@ -21667,21 +21667,21 @@ swaged	10	s'wæɡd	v. 用型铁弄弯曲n,型铁, 铁模( swage的过去式和�
 swagelok	10	sweɪdʒ'ləʊk	接头锁紧螺母，接头套管
 swager	10	'sweidʒә	锻造机
 swages	10	sweidʒz	v. 用型铁弄弯曲n,型铁, 铁模( swage的第三人称单数 )
-swagged	10	swæ^d	a. 挂着(或装饰着)帷幕的
+swagged	7	swæ^d	a. 挂着(或装饰着)帷幕的
 swagger	6	'swægә	n. 大摇大摆, 吹牛, 妄自尊大, 威吓	vi. 虚张声势吓人, 大摇大摆, 吹牛	vt. 吓唬, 恫吓	a. 漂亮的, 时髦的
-swaggered	10	ˈswægəd	v. 大摇大摆地走路, 昂首阔步( swagger的过去式和过去分词 )
-swaggering	8	'swæɡәriŋ	a. 大摇大摆的
+swaggered	6	ˈswægəd	v. 大摇大摆地走路, 昂首阔步( swagger的过去式和过去分词 )
+swaggering	6	'swæɡәriŋ	a. 大摇大摆的
 swaggeringly	10	'swægәriŋli	adv. 傲慢地
-swaggers	10	ˈswægəz	n. 自鸣得意( swagger的名词复数 ); 大摇大摆地走路的人; 昂首阔步者	v. 大摇大摆地走路, 昂首阔步( swagger的第三人称单数 )
+swaggers	6	ˈswægəz	n. 自鸣得意( swagger的名词复数 ); 大摇大摆地走路的人; 昂首阔步者	v. 大摇大摆地走路, 昂首阔步( swagger的第三人称单数 )
 swaggie	10	'swæ^i	n. 狂妄自大者, 大摇大摆, 吹牛	vi.昂首阔步, 虚张声势吓人, 大摇大摆, 吹牛	vt.吓唬, 恫吓	a. 漂亮的, 时髦的
-swagging	10	swæg	n. 赃物, 掠夺品；摇晃；大量	vi. 垂下；摇晃, 倾斜	vt. 使……摇摆；用垂挂物装饰
+swagging	7	swæg	n. 赃物, 掠夺品；摇晃；大量	vi. 垂下；摇晃, 倾斜	vt. 使……摇摆；用垂挂物装饰
 swagman	10	'swæ^mәn	n. 流浪汉, 收买赃货的人
-swags	10	swæɡz	n. 摇晃( swag的名词复数 ); 水潭; 赃物; 珍贵物
+swags	7	swæɡz	n. 摇晃( swag的名词复数 ); 水潭; 赃物; 珍贵物
 swahili	8	swɑ:'hi:li	n. 斯瓦希里人；斯瓦希里语
 swahilis	10	swɑ:ˈhi:liz	n. 斯瓦希里人（语）( Swahili的名词复数 )
 swain	8	swein	n. 乡村青年；情郎；求爱者
 swainish	10	'sweiniʃ	[诗、古]土头土脑的, 情人的, 情郎的
-swains	10	sweinz	n. <诗><古>情人( swain的复数形式 ); 求爱者; 乡村青年; 乡村情郎
+swains	8	sweinz	n. <诗><古>情人( swain的复数形式 ); 求爱者; 乡村青年; 乡村情郎
 swale	8	sweil	n. 沼泽地, 低洼地	vt. 放火烧	vi. 烧焦
 swales	8		n. 斯韦尔斯（姓氏）
 swallet	10	'swɔlit	[英]地下川, 小溪流入地下的进口
@@ -21698,15 +21698,15 @@ swallow up	3		淹没, 耗尽
 swallow whole	3		整吞下去
 swallow-tail	10	s'wɒləʊt'eɪl	n. 凤蝶, 燕尾, 燕尾服
 swallow-tailed	10	'swɔlәjteild	a. 燕尾状的
-swallowed	7		vt.& vi. 吞, 咽（swallow的过去式与过去分词形式）
+swallowed	3		vt.& vi. 吞, 咽（swallow的过去式与过去分词形式）
 swallowhole	10	ˊswɒlouhoul	n. 石灰坑
-swallowing	9		[医] 吞咽
+swallowing	3		[医] 吞咽
 swallowling	10	'swɔlәuliŋ	雏燕
-swallows	10	ˈswɔləuz	n. （吃或喝的）一口( swallow的名词复数 )
+swallows	3	ˈswɔləuz	n. （吃或喝的）一口( swallow的名词复数 )
 swallowtail	8	'swɒlәuteil	n. 燕尾, 燕尾服, 燕尾叉形旗子的末端
 swallowwort	10	'swɔlәu,wә:t	白屈菜(有毒, 可作镇痛药)
 swally	10	'swɔli	向斜层, 向斜
-swam	10	swæm	swim的过去式
+swam	3	swæm	swim的过去式	n. 游泳, 漂浮, 潮流, 眩晕	vi. 游泳, 游, 漂浮, 浸, 覆盖, 充溢, 大量拥有, 旋转, 眩晕	vt. 游过, 使浮起
 swami	8	'swɑ:mi	n. 偶像, 哲人
 swamp	4	swɒmp	n. 沼泽, 进退两难的困境	vt. 淹没, 击溃, 清除, 使陷于沼泽	vi. 陷于沼泽, 淹没
 swamp chestnut oak	5	swɔmp ˈtʃesˌnʌt əuk	沼生栎
@@ -21715,10 +21715,10 @@ swamp white oak	4	swɔmp hwait əuk	二色栎
 swamper	10	'swɔ:mpә	n. 沼泽地居民, 帮手, 清洁工
 swamphen	10	'swɔmp,hen	n. [鸟类]紫水鸡
 swampier	10	ˈswɔmpɪə	a. 沼泽的( swampy的比较级 ); 似沼泽的, 软而湿的
-swamping	10	s'wɒmpɪŋ	沼泽化
+swamping	4	s'wɒmpɪŋ	沼泽化
 swampland	8	'swɔmplænd, 'swɔ:m-	n. 沼泽地
 swamproot	10	'swɔmprәut	[美]威士忌酒
-swamps	10	swɔmps	n. 沼泽（地）( swamp的名词复数 )
+swamps	4	swɔmps	n. 沼泽（地）( swamp的名词复数 )
 swampy	7	'swɒmpi	a. 沼泽的, 沼泽多的, 湿地的, 松软的
 swamy	10	'swɑ:mi	n. (印度教的)偶像, 专家, 学者, 哲人
 swan	4	swɒn	n. 天鹅, 天鹅星座, 有才华的诗人	vi. 闲荡, 蜿蜒而行
@@ -21731,18 +21731,18 @@ swanflower	10	s'wɒnflaʊər	天鹅花
 swang	10	swæŋ	vbl.swing的过去式
 swanherd	10	'swɔnh\\\\:d, 'swɔ:n-	n. (尤指王室的)天鹅饲养员
 swank	7	swæŋk	vi. 出风头, 炫耀	n. 出风头, 炫耀, 虚张声势, 优雅
-swanked	10	swæŋkt	v. <英, 非正, 贬>炫耀, 卖弄( swank的过去式和过去分词 ); （使）加快
-swanking	10	swæŋkɪŋ	v. <英, 非正, 贬>炫耀, 卖弄( swank的现在分词 )
-swanks	10	swæŋks	v. <英, 非正, 贬>炫耀, 卖弄( swank的第三人称单数 )
+swanked	7	swæŋkt	v. <英, 非正, 贬>炫耀, 卖弄( swank的过去式和过去分词 ); （使）加快
+swanking	7	swæŋkɪŋ	v. <英, 非正, 贬>炫耀, 卖弄( swank的现在分词 )
+swanks	7	swæŋks	v. <英, 非正, 贬>炫耀, 卖弄( swank的第三人称单数 )
 swanky	8	'swæŋki	a. 爱出风头的, 炫耀的
 swanlike	10	'swɔnlaik, 'swɔ:n-	a. 天鹅似的, 优雅的, 弯曲的
 swanmark	10	s'wɒnmɑ:k	刻在天鹅上喙的所有权的标志
 swann	8		n. (Swann)人名；(英)斯旺
 swanneck	10	s'wɒnek	鹅颈弯曲段；鹅颈
 swannery	10	'swɒnәri	n. 天鹅饲养场
-swanning	10	'swɔniŋ, 'swɔ:n-	n. <主英口>漂游
+swanning	4	'swɔniŋ, 'swɔ:n-	n. <主英口>漂游
 swanpan	10	'swæn'pæn	n. (中国的)算盘
-swans	10	swɔnz	n. 天鹅( swan的名词复数 )
+swans	4	swɔnz	n. 天鹅( swan的名词复数 )
 swansdown	9	'swɒnzdaun	n. 天鹅绒, 天鹅绒女式呢
 swansea	5	'swɔnzi	n. 斯温西（英国威尔斯南部一海港）
 swanskin	10	'swɒnskin	n. 天鹅皮, 原密法蓝绒
@@ -21755,9 +21755,9 @@ swap out	4	swɔp aut	换出
 swape	10	sweip	用作杠杆或转臂的杆件
 swaper	10	'swɔpә	[美]酒吧间中的侍者
 swapo	8	'swɑ:pәj	abbr.Southwest African People's Organization,西南非洲人民组织
-swapped	10	s'wɒpt	v. 交换（工作）( swap的过去式和过去分词 ); 用…替换, 把…换成, 掉换（过来）
-swapping	8	'swæpiŋ	[计] 交换, 调动, 转储
-swaps	10	swɔps	n. 交换( swap的名词复数 ); 交换物, 被掉换者	v. 交换（工作）( swap的第三人称单数 ); 用…替换, 把…换成, 掉换（过来）
+swapped	4	s'wɒpt	v. 交换（工作）( swap的过去式和过去分词 ); 用…替换, 把…换成, 掉换（过来）
+swapping	4	'swæpiŋ	[计] 交换, 调动, 转储
+swaps	4	swɔps	n. 交换( swap的名词复数 ); 交换物, 被掉换者	v. 交换（工作）( swap的第三人称单数 ); 用…替换, 把…换成, 掉换（过来）
 swaraj	10	swә'rɑ:dʒ	n. 自治, 独立
 swarajist	10	swә'rɑ:dʒist	n. 印度独立运动者
 sward	8	swɒ:d	n. 草地, 草皮	v. 铺草皮
@@ -21765,9 +21765,9 @@ swarding	10	swɔːd	n. 草地；草皮	vt. 给…铺上草皮	vi. 成为草地
 sware	10	swεә	v. 发誓（swear的过去式）
 swarf	10	swɔ:f	n. 金属的切屑, 细铁屑	[机] 油污金属切屑
 swarm	5	swɒ:m	n. 群, 大群, 蜂群, 分蜂群	vi. 分群, 群集, 聚集一块, 云集, 攀	vt. 挤满, 爬, 攀
-swarmed	10	swɔ:md	v. 密集( swarm的过去式和过去分词 ); 云集; 成群地移动; 蜜蜂或其他飞行昆虫成群地飞来飞去
-swarming	8		[医] 丛集的(菌)
-swarms	10	swɔ:mz	n. 蜂群, 一大群( swarm的名词复数 )	v. 密集( swarm的第三人称单数 ); 云集; 成群地移动; 蜜蜂或其他飞行昆虫成群地飞来飞去
+swarmed	5	swɔ:md	v. 密集( swarm的过去式和过去分词 ); 云集; 成群地移动; 蜜蜂或其他飞行昆虫成群地飞来飞去
+swarming	5		[医] 丛集的(菌)
+swarms	5	swɔ:mz	n. 蜂群, 一大群( swarm的名词复数 )	v. 密集( swarm的第三人称单数 ); 云集; 成群地移动; 蜜蜂或其他飞行昆虫成群地飞来飞去
 swart	10	swɔ:t	a. 有害的, 恶性的, 恶毒的
 swarth	10	swɔ:θ	n. <方> = sward
 swarthily	10	'swɒ:ðili	adv. 黑黝黝地
@@ -21777,37 +21777,37 @@ swash	9	swɒʃ	vi. 飞溅, 溅泼, 恐吓	vt. 泼, 冲洗	n. 泼水声, 吓唬, 
 swashbuckle	9	'swɔʃ,bʌkl, 'swɔ:-	vi.虚张声势	vt.虚张声势地做
 swashbuckler	9	'swɒʃbʌklә	n. 流氓, 恃强凌弱者
 swashbuckling	8	'swɒʃbʌkliŋ	a. 恃强凌弱的, 虚张声势的
-swashed	10	swɔʃt	v. 虚张声势( swash的过去式和过去分词 ); 冲激; 摇晃; 冲洗
+swashed	9	swɔʃt	v. 虚张声势( swash的过去式和过去分词 ); 冲激; 摇晃; 冲洗
 swasher	10	'swɔʃə; 'swɔ:-	n. =swashbuckler
-swashes	10	swɔʃiz	v. 虚张声势( swash的第三人称单数 ); 冲激; 摇晃; 冲洗
-swashing	10	'swɔʃiŋ	(水等)飞溅的, 冲击的
+swashes	9	swɔʃiz	v. 虚张声势( swash的第三人称单数 ); 冲激; 摇晃; 冲洗
+swashing	9	'swɔʃiŋ	(水等)飞溅的, 冲击的
 swashplate	10	'swɔʃ'pleit	旋转斜盘
 swashy	10	'swɔʃi	a. 溅泼的,湿软的
 swastika	7	'swɔstikә	n. 纳粹党所用的十字记号
-swastikas	10	s'wɒstɪkəz	n. 纳粹党所用的十字记号( swastika的复数形式 )
+swastikas	7	s'wɒstɪkəz	n. 纳粹党所用的十字记号( swastika的复数形式 )
 swat	6	swɒt	vt. 用力打下去, 重拍	n. 用劲打击, 长打, 全垒打
 swatch	7	swɒtʃ	n. 样品, 样本
 swath	5	swɔ:θ	n. 刈幅, 刈下的一行草, 刈下的一行麦, 行, 一条, 条, 一行
 swathe	6	sweiθ	vt. 绑, 裹, 包围	n. 带子, 绷带
-swathed	10	swɔðd	v. 用布裹, 缠( swathe的过去式和过去分词 )
+swathed	6	swɔðd	v. 用布裹, 缠( swathe的过去式和过去分词 )
 swather	10	'swɔ:θә	n. 割谷机
-swathes	10	swɔðz	n. 用布裹, 缠( swathe的名词复数 )	v. 用布裹, 缠( swathe的第三人称单数 )
+swathes	6	swɔðz	n. 用布裹, 缠( swathe的名词复数 )	v. 用布裹, 缠( swathe的第三人称单数 )
 swathing	10	'sweiðiŋ	包扎, 包裹, 包扎物
 swathmaker	10	'swɔ:θmeikә	铺条机
 swathturner	10	'swɔ:θ'tә:nә	草条翻晒机
-swats	10	swæts	[pl.][苏]新鲜啤酒
-swatted	10	swɔtid	v. 重拍（苍蝇等）( swat的过去式和过去分词 ); 猛击
+swats	6	swæts	[pl.][苏]新鲜啤酒
+swatted	6	swɔtid	v. 重拍（苍蝇等）( swat的过去式和过去分词 ); 猛击
 swatter	9	'swɒtә	n. 拍打的人, 苍蝇拍
-swatting	10	swɔtɪŋ	v. 重拍（苍蝇等）( swat的现在分词 ); 猛击
+swatting	6	swɔtɪŋ	v. 重拍（苍蝇等）( swat的现在分词 ); 猛击
 sway	4	swei	n. 摇摆, 影响力, 支配	vt. 摇动, 支配, 弄歪, 使倾斜, 使动摇, 影响	vi. 摇动, 摇摆, 倾斜, 动摇, 统治, 转向
 sway bar	4	swei bɑ:	活动连结杆
 sway the emotion	4		影响情绪
 swayback	10	'sweibæk	n. 由于负重过度而特别凹陷的背部	[医] 羊羔蹒跚病, 羊缺铜病, 马背凹陷
 swaybacked	9	'sweibækt	a. 背部特别凹陷的
-swayed	10	sweid	v. （使）摇摆, （使）摇动( sway的过去式和过去分词 ); 影响、改变…的观点[行动]
-swaying	8	sweiŋ	v. （使）摇摆, （使）摇动( sway的现在分词 ); 影响、改变…的观点[行动]; 横荡; 晃晃悠悠
+swayed	4	sweid	v. （使）摇摆, （使）摇动( sway的过去式和过去分词 ); 影响、改变…的观点[行动]
+swaying	4	sweiŋ	v. （使）摇摆, （使）摇动( sway的现在分词 ); 影响、改变…的观点[行动]; 横荡; 晃晃悠悠
 swayless	10	'sweilis	a. 不摇摆的,不倾侧的
-sways	10	sweiz	v. （使）摇摆, （使）摇动( sway的第三人称单数 ); 影响、改变…的观点[行动]
+sways	4	sweiz	v. （使）摇摆, （使）摇动( sway的第三人称单数 ); 影响、改变…的观点[行动]
 swayze	9		n. (Swayze)人名；(英)斯韦兹
 swazi	9	'swɑ:zi	(非洲东南部)斯威士人
 swaziland	8	'swɑ:zilænd	n. 斯威士兰
@@ -21826,8 +21826,8 @@ swear on	3		凭...发誓
 swear to	3		断言
 swear word	3	swɛə wə:d	n. 骂人的话；粗话；脏话
 swear-word	10	s'weərw'ɜ:d	n. 臭骂, 诅咒; 坏话
-swearing	7		[法] 发誓, 宣誓
-swears	10	swɛəz	v. 诅咒, 咒骂( swear的第三人称单数 ); （使某人）就…宣誓; 郑重承诺; 发誓要
+swearing	3		[法] 发誓, 宣誓
+swears	3	swɛəz	v. 诅咒, 咒骂( swear的第三人称单数 ); （使某人）就…宣誓; 郑重承诺; 发誓要
 swearword	10	'swєәwә:d	n. 亵渎语, 坏话, 咒骂
 sweat	3	swet	n. 汗, 汗水, 水珠, 焦急	vi. 出汗, 渗出, 冒出水气, 结水珠, 烦恼, 懊恼	vt. 使出汗, 流出, 榨出, 使汗流浃背
 sweat all over	3		满头大汗,浑身是汗
@@ -21845,30 +21845,30 @@ sweat shirt	3		运动衫
 sweat suit	3	swet sju:t	运动服
 sweatband	9	'swetbænd	n. 防汗带
 sweatbox	10	'swetbɒks	n. 发汗箱
-sweated	10	'swetid	a. 从事血汗劳动的	sweat的过去式和过去分词
+sweated	3	'swetid	a. 从事血汗劳动的	sweat的过去式和过去分词
 sweater	4	'swetә	n. 毛衣, 毛线衫, 运动衫, 出汗者	[化] 发汗器
 sweater girl	4	ˈswetə ɡə:l	<俚>胸脯发达的女郎, 穿着紧身上衣突出胸脯的女郎
 sweatered	10	'swetəd	adj. 穿针织套衫的，穿运动衫的女子，胸部曲线优美的女子
-sweaters	10	ˈswetəz	n. 毛衣( sweater的复数形式 )
+sweaters	4	ˈswetəz	n. 毛衣( sweater的复数形式 )	n. 毛衣, 毛线衫, 运动衫, 出汗者	[化] 发汗器
 sweatful	10	'swetful	a. 出汗的,发汗的,吃力的,劳累的
 sweathog	10	'swethɔ^, -hɔ:^	n. <美>流大汗的苦学生
 sweathouse	10	s'wethaʊz	发汗室
 sweatily	10	'swetili	adv. 汗流浃背地, 流着汗
 sweatiness	10	'swetinis	n. 发汗, 出汗, 汗流夹背
-sweating	7	'swetiŋ	[化] 发汗	[医] 出汗	[经] 汗损
+sweating	3	'swetiŋ	[化] 发汗	[医] 出汗	[经] 汗损
 sweatpants	10	ˈswetpænts	n. 运动裤
 sweatproof	10	'swetpru:f	a. 不透汗水的,防汗的
-sweats	10	swets	vt. 发汗；夜间盗汗（sweat的三单形式）
+sweats	3	swets	vt. 发汗；夜间盗汗（sweat的三单形式）
 sweatshirt	5		n. 园领长袖运动衫
-sweatshirts	10	ˈswetˌʃɜ:ts	n. （圆领长袖）运动衫( sweatshirt的复数形式 )
+sweatshirts	5	ˈswetˌʃɜ:ts	n. （圆领长袖）运动衫( sweatshirt的复数形式 )
 sweatshop	7	'swet,ʃɔp	n. 血汗工厂
-sweatshops	10	ˈswetˌʃɔps	n. 血汗工厂（指工人劳动条件差, 工作时间长, 工资低的工场或工厂）( sweatshop的复数形式 )
+sweatshops	7	ˈswetˌʃɔps	n. 血汗工厂（指工人劳动条件差, 工作时间长, 工资低的工场或工厂）( sweatshop的复数形式 )
 sweatsuit	8	ˈswetsu:t	n. （长袖）运动服
 sweaty	5	'sweti	a. 出汗的, 吃力的
 swede	6	swi:d	n. 瑞典人
 sweden	4	'swi:dn	n. 瑞典
 swedenborgian	9	'swi:dn'bɔ:dʒiәn	a. 斯韦登伯格的
-swedes	10	swi:dz	n. 蕉青甘蓝( swede的复数形式 )
+swedes	6	swi:dz	n. 蕉青甘蓝( swede的复数形式 )	n. 瑞典人
 swedge	10	swedʒ	陷型模
 swedish	4	'swi:diʃ	n. 瑞典人, 瑞典语	a. 瑞典的, 瑞典人的, 瑞典语的
 swedish massage	5		瑞典式按摩（控制肌肉运动的按摩方法）
@@ -21890,13 +21890,13 @@ sweep-second	10	'swi:p,sekәnd	n. 长秒针, 长三针钟表
 sweepage	10	s'wi:peɪdʒ	拂掠, 扫掠
 sweepback	10	'swi:pbæk	n. 后掠角
 sweeper	6	'swi:pә	n. 清扫夫	[机] 扫刷
-sweepers	10	ˈswi:pəz	n. 打扫者, 扫除机( sweeper的复数形式 ); 自由中卫
+sweepers	6	ˈswi:pəz	n. 打扫者, 扫除机( sweeper的复数形式 ); 自由中卫
 sweepforward	10	'swi:p,fɔ:wәd	n. 前掠
-sweeping	4	'swi:piŋ	n. 扫除, 垃圾	a. 扫荡的, 彻底的, 广泛的
+sweeping	3	'swi:piŋ	n. 扫除, 垃圾	a. 扫荡的, 彻底的, 广泛的
 sweepingly	9		adv. 扫荡地；彻底地
-sweeps	10	swi:ps	n. 清扫；废屑；[俚]无赖汉（sweep的复数）；赌金（等于sweepstakes）
+sweeps	3	swi:ps	n. 清扫；废屑；[俚]无赖汉（sweep的复数）；赌金（等于sweepstakes）
 sweepstake	7	'swi:psteik	n. 竞赛, 比赛, 各种抽彩赌博法, 赌金独得
-sweepstakes	10	'swi:psteiks	n. 赌金全赢制
+sweepstakes	7	'swi:psteiks	n. 赌金全赢制
 sweepup	10	'swi:pʌp	n. 大扫除
 sweepy	10	'swi:pi	威仪堂堂的
 sweet	2	swi:t	n. 甜蜜, 糖果, 情人	a. 甜的, 芳香的, 悦耳的, 漂亮的, 和蔼的, 不咸的, 灵活的, 轻快的
@@ -21933,25 +21933,25 @@ sweetbread	10	'swi:tbred	n. (小牛或小羊的)胰脏(或胸腺)
 sweetbreads	8	'swi:tbredz	n. 小牛或小羊的胰脏或胸腺, 杂碎( sweetbread的名词复数 )
 sweetcorn	8	ˈswi:tkɔ:n	n. 甜玉米
 sweeten	6	'swi:tn	vt. 使变甜, 加糖于, 使悦耳, 使温和, 减轻	vi. 变甜
-sweetened	7		a. 变甜的
+sweetened	6		a. 变甜的
 sweetener	7	'swi:tnә	n. 代糖, 甜料	[化] 脱硫设备
-sweeteners	10	s'wi:tnəz	n. 食糖( sweetener的复数形式 ); 糖精; 糖浆; 甜味剂
-sweetening	10	'swi:tniŋ	n. 弄甜, 变甜, 甜味剂
-sweetens	10	ˈswi:tnz	v. 使甜, 变甜( sweeten的第三人称单数 ); 送礼以说服
+sweeteners	7	s'wi:tnəz	n. 食糖( sweetener的复数形式 ); 糖精; 糖浆; 甜味剂
+sweetening	6	'swi:tniŋ	n. 弄甜, 变甜, 甜味剂
+sweetens	6	ˈswi:tnz	v. 使甜, 变甜( sweeten的第三人称单数 ); 送礼以说服
 sweetheart	5	'swi:thɑ:t	n. 心上人, 爱人	vi. 爱慕	vt. 向...求爱
 sweethearting	10	'swiːthɑːt	n. 爱人；心上人	vt. 向…求爱；与…恋爱	vi. 爱慕；恋爱	a. 私下签订的；私下达成的
-sweethearts	10	ˈswi:tˌhɑ:ts	n. 情人, 爱人( sweetheart的复数形式 ); 猪殃殃; 情侣
+sweethearts	5	ˈswi:tˌhɑ:ts	n. 情人, 爱人( sweetheart的复数形式 ); 猪殃殃; 情侣
 sweetie	6	'swi:ti	n. 情人, 爱人, 甜食
 sweeting	10	'swi:tiŋ	n. 甜苹果, 情人
 sweetish	9	'swi:tiʃ	a. 有点甜的, 过甜的
 sweetly	6	'swi:tli	adv. 甜美地, 惬意地, 讨人喜欢地
 sweetmeat	8	'swi:tmi:t	n. 糖果, 甜食, 蜜饯
-sweetmeats	10	swi:t'mi:ts	n. 糖果, 蜜饯( sweetmeat的复数形式 ); 糖食; 甜品; 甜食
+sweetmeats	8	swi:t'mi:ts	n. 糖果, 蜜饯( sweetmeat的复数形式 ); 糖食; 甜品; 甜食
 sweetmouth	10	'swi:tmajθ	vt.<俚>奉承,讨好,向…献媚
 sweetness	5	'swi:tnis	n. 甜蜜, 芳香, 美妙
 sweetpea	9	swi:t'pi:	香豌豆
 sweetroot	10	'swi:tru:t	n. 洋甘草; 黄洋叶念珠藤; 香根芹属(Osmorhiza)植物
-sweets	10	swi:ts	n. 糖果；甜食（sweet的复数）
+sweets	2	swi:ts	n. 糖果；甜食（sweet的复数）	n. 甜蜜, 糖果, 情人	a. 甜的, 芳香的, 悦耳的, 漂亮的, 和蔼的, 不咸的, 灵活的, 轻快的
 sweetshop	9	'swi:tʃɒp	n. 糖果店
 sweetsop	10	'swi:tsɒp	n. 番荔枝
 sweetwater	10	'swi:twɔtə	n. 淡水
@@ -21968,25 +21968,25 @@ swellelegous	10	'swelәli^әs	[美]优雅的, 漂亮的
 swellfish	10	'swelfiʃ	n. 河豚
 swellhead	10	'swelhed	n. 骄傲自大的人
 swellheaded	10	s'welhedɪd	a. 自大的, 骄傲的
-swelling	5	'sweliŋ	n. 肿胀, 肿大, 隆起部, 身上的肿胀处, 膨胀, 增大	a. 肿大的, 突起的
-swellings	10	ˈswelɪŋz	n. 身上的肿胀处( swelling的复数形式 ); 膨胀, 浮肿
+swelling	4	'sweliŋ	n. 肿胀, 肿大, 隆起部, 身上的肿胀处, 膨胀, 增大	a. 肿大的, 突起的
+swellings	4	ˈswelɪŋz	n. 身上的肿胀处( swelling的复数形式 ); 膨胀, 浮肿
 swellish	10	'sweliʃ	a. 俊俏的, 潇洒的, 时髦的
-swells	10	swelz	v. 增强( swell的第三人称单数 ); 肿胀; （使）凸出; 充满（激情）
+swells	4	swelz	v. 增强( swell的第三人称单数 ); 肿胀; （使）凸出; 充满（激情）
 swelp	10	swelp	可怜的抗议者
 swelt	10	swelt	vt. 使热得难受, 使热得喘不过气来	vi. 热得难受, 热得喘不过气来; 晕倒, 昏厥; 死亡；灭亡
 swelter	8	'sweltә	vi. 闷热, 被暑气所苦, 汗流浃背	vt. 使闷热, 使热得出汗	n. 闷热
-sweltered	10	ˈsweltəd	v. 热得难受( swelter的过去式和过去分词 )
+sweltered	8	ˈsweltəd	v. 热得难受( swelter的过去式和过去分词 )
 sweltering	7	'sweltәriŋ	a. 闷热的, 热得难受的, 中暑的
-swelters	10	ˈsweltəz	v. 热得难受( swelter的第三人称单数 )
+swelters	8	ˈsweltəz	v. 热得难受( swelter的第三人称单数 )
 sweltry	10	'sweltri	a. 闷热的,热得难受的
-swept	8	swept	sweep的过去式和过去分词
+swept	3	swept	sweep的过去式和过去分词	n. 扫除, 打扫, 肃清, 视野, 范围, 全胜	vt. 扫除, 掸去, 猛拉, 扫荡, 肃清, 冲走, 刮起, 环视, 掠过, 扫射	vi. 扫, 打扫, 袭击, 席卷, 扫视, 掠过
 swept-wing	10	s'weptw'ɪŋ	adj. 有后掠翼的（飞机）
 sweptback	10	'sweptbæk	a. 向后倾斜的
 swerve	6	swә:v	n. 转向, 弯曲, 背离	vi. 突然转向, 转弯, 背离	vt. 使突然转向, 使转弯, 使背离
-swerved	10	swə:vd	v. （使）改变方向, 改变目的( swerve的过去式和过去分词 )
+swerved	6	swə:vd	v. （使）改变方向, 改变目的( swerve的过去式和过去分词 )
 swerveless	10	'sw\\\\:vlis	a. 不转向的, 坚定不移的
-swerves	10	swə:vz	n. （使）改变方向, 改变目的( swerve的名词复数 )	v. （使）改变方向, 改变目的( swerve的第三人称单数 )
-swerving	10	'swɜ:vɪŋ	v. （使）改变方向, 改变目的( swerve的现在分词 )
+swerves	6	swə:vz	n. （使）改变方向, 改变目的( swerve的名词复数 )	v. （使）改变方向, 改变目的( swerve的第三人称单数 )
+swerving	6	'swɜ:vɪŋ	v. （使）改变方向, 改变目的( swerve的现在分词 )
 swetbread	10	'swetbred	(=thymus gland)胸腺
 sweven	10	'swevn	[古]梦, 幻影
 swicky	10	'swi:ki	[美]威士忌酒
@@ -21997,24 +21997,24 @@ swift-footed	10	'swift'fjtid	a. 脚步快的
 swift-handed	10	'swift'hændid	a. 手快的
 swift-winged	10	'swift'wiŋd	a. 飞得快的
 swiften	10	'swiftәn	v. (使)快速进行,加快
-swifter	10	'swiftә	n. 绞盘加固索
-swiftest	10	swɪf'test	a. 迅速的( swift的最高级 ); 敏捷的; 立即作出的; 突然发生的
+swifter	4	'swiftә	n. 绞盘加固索
+swiftest	4	swɪf'test	a. 迅速的( swift的最高级 ); 敏捷的; 立即作出的; 突然发生的
 swifthanded	10	ˊswifthændid	a. 手快的
 swiftie	10	'swifti	n. [口语]飞毛腿; 思路敏捷者; 诡计
 swiftlet	9	'swiftlit	n. 东亚雨燕
 swiftly	4	'swiftli	adv. 很快地, 即刻
 swiftness	8	'swiftnis	n. 迅速, 快
-swifts	10	swifts	n. 雨燕( swift的复数形式 ); （梳棉机等的）大滚筒; [动物]（爬行迅速的）小蜥蜴( = spiny lizard)
+swifts	4	swifts	n. 雨燕( swift的复数形式 ); （梳棉机等的）大滚筒; [动物]（爬行迅速的）小蜥蜴( = spiny lizard)
 swifty	10	'swifti	[美]极引人注意的
 swig	7	swig	n. 痛饮, 牛饮, 鲸饮	v. 满满一口喝下, 牛饮, 大喝特喝
-swigged	10	swɪgd	v. <非正>大口喝（酒等）( swig的过去式和过去分词 )
+swigged	7	swɪgd	v. <非正>大口喝（酒等）( swig的过去式和过去分词 )
 swigger	10	s'wɪɡər	n. 畅饮者, 牛饮者
-swigging	10	swɪgɪŋ	v. <非正>大口喝（酒等）( swig的现在分词 )
-swigs	10	swɪgz	n. 痛饮, 大喝( swig的名词复数 )	v. <非正>大口喝（酒等）( swig的第三人称单数 )
+swigging	7	swɪgɪŋ	v. <非正>大口喝（酒等）( swig的现在分词 )
+swigs	7	swɪgz	n. 痛饮, 大喝( swig的名词复数 )	v. <非正>大口喝（酒等）( swig的第三人称单数 )
 swill	7	swil	vt. 冲洗, 痛饮	vi. 大口地喝, 冲刷	n. 涮, 冲洗, 痛饮, 泔脚
-swilled	10	swɪld	v. 冲洗( swill的过去式和过去分词 ); 猛喝; 大口喝; （使）液体流动
-swilling	10	swɪlɪŋ	v. 冲洗( swill的现在分词 ); 猛喝; 大口喝; （使）液体流动
-swills	10	swɪlz	v. 冲洗( swill的第三人称单数 ); 猛喝; 大口喝; （使）液体流动
+swilled	7	swɪld	v. 冲洗( swill的过去式和过去分词 ); 猛喝; 大口喝; （使）液体流动
+swilling	7	swɪlɪŋ	v. 冲洗( swill的现在分词 ); 猛喝; 大口喝; （使）液体流动
+swills	7	swɪlz	v. 冲洗( swill的第三人称单数 ); 猛喝; 大口喝; （使）液体流动
 swim	3	swim	n. 游泳, 漂浮, 潮流, 眩晕	vi. 游泳, 游, 漂浮, 浸, 覆盖, 充溢, 大量拥有, 旋转, 眩晕	vt. 游过, 使浮起
 swim bladder	4	swim ˈblædə	n. 浮囊, 鱼鳔
 swimathon	10	'swimәθәn	n. 马拉松式的游泳比赛,长距离游泳比赛
@@ -22023,7 +22023,7 @@ swimgloat	10	'swim^lәjt	n. (在取得短暂胜利之后的)继续奋发的喜�
 swimmable	10	'swimәbl	a. 可以游泳的,适合游泳的
 swimmer	5	'swimә	n. 游泳者
 swimmeret	10	'swimәret	n. 游泳足
-swimmers	10	s'wɪməz	n. 游泳者( swimmer的复数形式 )
+swimmers	5	s'wɪməz	n. 游泳者( swimmer的复数形式 )	n. 游泳者
 swimming	3	'swimiŋ	n. 游泳, 眩晕
 swimming bath	3	ˈswɪmɪŋ bɑ:θ	n. 室内游泳池
 swimming bladder	4		鱼鳔
@@ -22036,21 +22036,21 @@ swimming-pool	10	s'wɪmɪŋp'u:l	游泳池
 swimmingly	8	'swimiŋli	adv. 顺利地, 如意地
 swimmy	10	'swimi	a. 眩晕的, 模糊的
 swimpool	10	swimpuːl	n. 游泳池
-swims	10	swimz	n. 熏鱼上附着的鳔	v. 游泳( swim的第三人称单数 ); 眩晕; 浸; 泡
+swims	3	swimz	n. 熏鱼上附着的鳔	v. 游泳( swim的第三人称单数 ); 眩晕; 浸; 泡
 swimsuit	6	'swimsju:t	n. 游泳衣
-swimsuits	10	ˈswɪmˌsu:ts	n. （女）游泳衣( swimsuit的复数形式 )
+swimsuits	6	ˈswɪmˌsu:ts	n. （女）游泳衣( swimsuit的复数形式 )
 swimwear	8	ˈswɪmweə(r)	n. 游泳衣
 swinburne	9		斯温伯恩 Swinburn的变体； 斯温伯恩
 swindle	7	swindl	n. 骗取, 欺诈, 骗局	v. 骗取, 诈取
-swindled	10	ˈswɪndld	v. 诈骗, 骗取钱财( swindle的过去式和过去分词 )
+swindled	7	ˈswɪndld	v. 诈骗, 骗取钱财( swindle的过去式和过去分词 )
 swindler	8	'swindlә	n. 骗子	[法] 骗子, 诈骗者
-swindles	10	ˈswɪndlz	n. 诈骗, 骗取( swindle的名词复数 )	v. 诈骗, 骗取钱财( swindle的第三人称单数 )
+swindles	7	ˈswɪndlz	n. 诈骗, 骗取( swindle的名词复数 )	v. 诈骗, 骗取钱财( swindle的第三人称单数 )
 swindon	3		n. 史云顿（英国城市名）
 swine	6	swain	n. 猪, 卑鄙的家伙
 swineherd	10	'swainhә:d	n. 养猪的人
 swinepox	10	'swainpɔks	n. [兽医]猪痘
 swinery	10	'swainәri	n. 猪栏, 猪群, 粗鲁
-swines	10	swaɪn	n. 猪；卑贱的人
+swines	6	swaɪn	n. 猪；卑贱的人
 swinestone	10	swaɪ'nestəʊn	臭灰岩, 臭石灰
 swing	3	swiŋ	n. 摇摆, 振幅, 音律, 节奏, 涨落, 秋千, 旋转, 行动自由	vi. 摇摆, 悬挂, 旋转, 大摇大摆地走, 转向	vt. 挥舞, 使旋转, 使转向, 悬挂, 吊运	a. 旋转的, 悬挂的, 强节奏爵士音乐的
 swing against	3		转过来反对
@@ -22079,9 +22079,9 @@ swinged	10	swindʒd	v. 打鞭挞( swinge的过去式和过去分词 )
 swingeing	8	'swindʒiŋ	a. 惩罚的, 一流的, 句大的, 有力的, 巨额的
 swinger	8	'swiŋә	n. 赶时髦的人, 摆动的人, 摆动的物, 有力的事物, 轰动的事物, 责打者
 swingeroo	10	,swiŋdʒә'ru:	[美]=swing music
-swingers	10	ˈswiŋəz	n. 摆动（或挥动）的人, 赶时髦的人( swinger的复数形式 )
-swinges	10	swindʒz	v. 打鞭挞( swinge的第三人称单数 )
-swinging	6	'swiŋiŋ	a. 极大的, 大幅度的, 大量的, 极好的, 大力的, 极有力的, 活跃的, 时髦的	adv. 极大地, 非常地
+swingers	8	ˈswiŋəz	n. 摆动（或挥动）的人, 赶时髦的人( swinger的复数形式 )
+swinges	10	swindʒz	v. 打鞭挞( swinge的第三人称单数 )	vt. 责打, 烤焦
+swinging	3	'swiŋiŋ	a. 极大的, 大幅度的, 大量的, 极好的, 大力的, 极有力的, 活跃的, 时髦的	adv. 极大地, 非常地
 swingle	10	'swiŋgl	n. 打麻器	vt. 用打麻器打清
 swinglebar	10	'swiŋ^lbɑ:(r)	n. 马车前端的横木
 swingletree	10	'swiŋ^ltri:	n. 马车前端的横木
@@ -22096,21 +22096,21 @@ swinking	10	swiŋkɪŋ	v. 劳动( swink的现在分词 ); 做苦工; 使劳累; 
 swinney	10	'swini	n. <美>[兽医](马的)肌肉萎缩
 swinton	7		斯温顿（人名）	斯温顿（地名）
 swipe	6	swaip	n. 强打, 用力挥击, 尖刻的话, 碰擦, 起重杆	vt. 强打, 用力挥击, 偷
-swiped	10	swaɪpt	v. 偷盗( swipe的过去式和过去分词 ); 刷（磁卡）
-swipes	10	swaips	n. 啤酒
-swiping	10	swaɪpɪŋ	v. 偷盗( swipe的现在分词 ); 刷（磁卡）
+swiped	6	swaɪpt	v. 偷盗( swipe的过去式和过去分词 ); 刷（磁卡）
+swipes	6	swaips	n. 啤酒
+swiping	6	swaɪpɪŋ	v. 偷盗( swipe的现在分词 ); 刷（磁卡）
 swiple	10	'swipl	n. (连枷上的)打禾棍,连枷头
 swire	8		n. 太古集团
 swirl	4	swә:l	n. 漩涡, 涡动	vt. 使成漩涡	vi. 打漩, 盘绕, 眩晕
-swirled	10	swɜ:ld	v. 旋转, 打旋( swirl的过去式和过去分词 )
-swirling	6		n. 漩涡；涡流
-swirls	10	swɜ:lz	n. 旋转( swirl的名词复数 ); 卷状物; 漩涡; 尘旋	v. 旋转, 打旋( swirl的第三人称单数 )
+swirled	4	swɜ:ld	v. 旋转, 打旋( swirl的过去式和过去分词 )
+swirling	4		n. 漩涡；涡流
+swirls	4	swɜ:lz	n. 旋转( swirl的名词复数 ); 卷状物; 漩涡; 尘旋	v. 旋转, 打旋( swirl的第三人称单数 )
 swirly	9		a. 纠结的, 缠绕的, 成涡旋形的
 swish	6	swiʃ	n. 嗖嗖声	vi. 发嗖嗖声, 嗖地挥动	vt. 嗖地挥动	a. 漂亮的, 时髦的
-swished	10	swɪʃt	v. （使）发飒飒声( swish的过去式和过去分词 ); 发嗖嗖声
+swished	6	swɪʃt	v. （使）发飒飒声( swish的过去式和过去分词 ); 发嗖嗖声
 swisher	10	s'wɪʃər	a. 时髦而昂贵的( swish的比较级 )
-swishes	10	swɪʃiz	n. （使）发飒飒声( swish的名词复数 ); 发嗖嗖声; 时髦而昂贵的	v. （使）发飒飒声( swish的第三人称单数 ); 发嗖嗖声
-swishing	9	swɪʃɪŋ	v. （使）发飒飒声( swish的现在分词 ); 发嗖嗖声; 噪声
+swishes	6	swɪʃiz	n. （使）发飒飒声( swish的名词复数 ); 发嗖嗖声; 时髦而昂贵的	v. （使）发飒飒声( swish的第三人称单数 ); 发嗖嗖声
+swishing	6	swɪʃɪŋ	v. （使）发飒飒声( swish的现在分词 ); 发嗖嗖声; 噪声
 swishy	9		a. 发嗖嗖声的, 作沙沙声的, 发声的, (美)(非正式)搞同性关系的
 swiss	4	swis	n. 瑞士人, 瑞士腔调	a. 瑞士的, 瑞士风格的
 swiss cheese	4		蜂窝乳酪；瑞士硬干酪
@@ -22125,11 +22125,11 @@ switch tower	3		信号塔
 switch-hit	10	'switʃhit	vi. 左右两边都能击球
 switchable	9	s'wɪtʃeɪbl	可有开关控制
 switchback	7	'switʃbæk	n. Z形爬坡路线
-switchbacks	10	ˈswitʃbæks	n. 在Z形路轨向原来的方向返驶, 改变角度( switchback的复数形式 )
+switchbacks	7	ˈswitʃbæks	n. 在Z形路轨向原来的方向返驶, 改变角度( switchback的复数形式 )
 switchblade	8	'switʃbleid	n. 弹簧小折刀（按钮式弹簧开启的, 等于switchblade knife）
 switchboard	6	'switʃbɒ:d	n. 配电盘, 接线总机	[电] 交换台
-switchboards	10	s'wɪtʃbɔ:dz	n. 电话总机, 电话交换台( switchboard的复数形式 )
-switched	8	switʃt	a. 转换的
+switchboards	6	s'wɪtʃbɔ:dz	n. 电话总机, 电话交换台( switchboard的复数形式 )
+switched	2	switʃt	a. 转换的
 switched-off	10	'swɪtʃt,ɔf	adj. 关着（开关）的
 switched-on	10	s'wɪtʃt'ən	adj. 警觉的; 警惕的; 时髦的; 入时的
 switchel	10	'switʃәl	生姜醋味糖蜜饮料
@@ -22140,7 +22140,7 @@ switchgear	10	'switʃ^iә	n. 开关齿轮
 switchgrass	8	'switʃ^rɑ:s; -^ræs	n. [植]柳枝稷
 switchgroup	10	'switʃ^ru:p	组合开关
 switchhitter	10	ˊswitʃhitә	左右手均能击球的选手
-switching	6	'switʃiŋ	[计] 交换	[经] 转换, 调换, 调头
+switching	2	'switʃiŋ	[计] 交换	[经] 转换, 调换, 调头
 switchknife	10	ˊswitʃnait	n. 弹簧刀
 switchman	10	'switʃmәn	n. 扳道工
 switchmen	10	s'wɪtʃmən	n. 转辙员( switchman的名词复数 )
@@ -22156,13 +22156,13 @@ swivel	6	'swivl	n. 转环, 旋转轴承, 转椅座架	v. (使)旋转
 swivel-eye	10	'swivlai	n. 斜视眼
 swivel-eyed	10	'swivәlaid	a. 斜视的
 swivel-hipped	10	'swivəlhipt	a. (尽量)扭动臀部的；以扭动臀部为特征的
-swiveled	10	s'wɪvld	v. （使）旋转( swivel的过去式和过去分词 ); 在枢轴上转动; （把身子或脸等）转向另一方; 转身
+swiveled	6	s'wɪvld	v. （使）旋转( swivel的过去式和过去分词 ); 在枢轴上转动; （把身子或脸等）转向另一方; 转身
 swiveleye	10	ˊswivl-ai	n. 斜视
-swiveling	9	'swivliŋ	转动的
-swivelled	10	swɪvdl	v. （使）旋转( swivel的过去式和过去分词 ); 在枢轴上转动; （把身子或脸等）转向另一方; 转身
-swivelling	9	ˈswɪvəlɪŋ	v. （使）旋转( swivel的现在分词 ); 在枢轴上转动; （把身子或脸等）转向另一方; 转身
+swiveling	6	'swivliŋ	转动的
+swivelled	6	swɪvdl	v. （使）旋转( swivel的过去式和过去分词 ); 在枢轴上转动; （把身子或脸等）转向另一方; 转身
+swivelling	6	ˈswɪvəlɪŋ	v. （使）旋转( swivel的现在分词 ); 在枢轴上转动; （把身子或脸等）转向另一方; 转身
 swivelpin	10	'swivәlpin	n. <英>(汽车的)转向节主销
-swivels	10	ˈswɪvəlz	n. 转节( swivel的名词复数 ); 转环; 旋轴; 旋转接头	v. （使）旋转( swivel的第三人称单数 ); 在枢轴上转动; （把身子或脸等）转向另一方; 转身
+swivels	6	ˈswɪvəlz	n. 转节( swivel的名词复数 ); 转环; 旋轴; 旋转接头	v. （使）旋转( swivel的第三人称单数 ); 在枢轴上转动; （把身子或脸等）转向另一方; 转身
 swivet	10	'swivit	n. 极度激动, 狂乱
 swiz	10	swiz	n. 欺骗, 诈取
 swizz	10	swiz	n. 欺骗, 诈取
@@ -22173,30 +22173,30 @@ swobbed	10	swɒb	n. , vt. swobbed,swobbing = swab
 swobbing	10	swɒb	n. , vt. swobbed,swobbing = swab
 swobble	10	'swɒbl	v. 大口地吃
 swobs	10	swɒb	n. 拖把；海绵；棉签	vt. 擦洗；给…涂药水（等于swab）
-swollen	5	'swәulәn	a. 肿大的, 涨水的, 夸张的, 骄傲的	swell的过去分词
+swollen	4	'swәulәn	a. 肿大的, 涨水的, 夸张的, 骄傲的	swell的过去分词
 swollen-headed	10	'swәjlәn'hedid	a. 傲慢的, 自负的
 swoln	10	swәjln	a. 肿胀的, 膨胀的
 swonk	10	swʌŋk	v. 劳动( swink的过去式 ); 做苦工; 使劳累; 使工作过度
 swonken	10	'swʌŋkən	v. 劳动( swink的过去分词 ); 做苦工; 使劳累; 使工作过度
 swoon	7	swu:n	n. 昏晕, 晕厥	vi. 昏晕, 着迷, 渐渐消失
-swooned	10	swu:nd	v. <文>昏厥, 昏倒( swoon的过去式和过去分词 )
+swooned	7	swu:nd	v. <文>昏厥, 昏倒( swoon的过去式和过去分词 )
 swooner	10	swu:n	vi. 晕厥, 昏倒：；着迷, 神魂颠倒, 心醉神迷：	n. 晕厥, 昏晕；着迷, 神魂颠倒
-swooning	9	swu:nɪŋ	v. <文>昏厥, 昏倒( swoon的现在分词 )
-swoons	10	swu:nz	v. <文>昏厥, 昏倒( swoon的第三人称单数 )
+swooning	7	swu:nɪŋ	v. <文>昏厥, 昏倒( swoon的现在分词 )
+swoons	7	swu:nz	v. <文>昏厥, 昏倒( swoon的第三人称单数 )
 swoony	10	'swu:ni	a. [口语]；致人昏厥的, 令人昏倒的
 swoop	5	swu:p	n. 俯冲, 攫取	vt. 抓取	vi. 猛扑, 突然袭击
-swooped	10	swu:pt	v. 俯冲, 猛冲( swoop的过去式和过去分词 )
-swooping	9	swu:pɪŋ	v. 俯冲, 猛冲( swoop的现在分词 )
-swoops	10	swu:ps	n. 猛扑, 突然下降( swoop的名词复数 )	v. 俯冲, 猛冲( swoop的第三人称单数 )
+swooped	5	swu:pt	v. 俯冲, 猛冲( swoop的过去式和过去分词 )
+swooping	5	swu:pɪŋ	v. 俯冲, 猛冲( swoop的现在分词 )	n. 俯冲, 攫取	vt. 抓取	vi. 猛扑, 突然袭击
+swoops	5	swu:ps	n. 猛扑, 突然下降( swoop的名词复数 )	v. 俯冲, 猛冲( swoop的第三人称单数 )
 swoopstake	10	'swu:psteik	adv. 不加区别地, 不分青红皂白地; (所有赌注)统吃地
 swoose	10	swu:s	n. (天鹅与家鹅的杂交后代)天鹅鹅
 swoosh	8	swuʃ	vi. 哗哗响, 作嗖嗖声	vt. 使发哗哗声, 嗖地发射	n. 嗖的一声, 哗哗声
-swooshed	10	swu:ʃt	v. 哗哗响, 作嗖嗖声, 嗖地发射( swoosh的过去式和过去分词 )
-swooshes	10	swu:ʃiz	v. 哗哗响, 作嗖嗖声, 嗖地发射( swoosh的第三人称单数 )
-swooshing	10	swu:ʃɪŋ	v. 哗哗响, 作嗖嗖声, 嗖地发射( swoosh的现在分词 )
+swooshed	8	swu:ʃt	v. 哗哗响, 作嗖嗖声, 嗖地发射( swoosh的过去式和过去分词 )
+swooshes	8	swu:ʃiz	v. 哗哗响, 作嗖嗖声, 嗖地发射( swoosh的第三人称单数 )
+swooshing	8	swu:ʃɪŋ	v. 哗哗响, 作嗖嗖声, 嗖地发射( swoosh的现在分词 )
 swop	7	swɔp	n. 以货易货	v. 交换, 替换, 交易
-swopped	10	swɒp	vt. 交换；替换	n. 交换；以货易货
-swopping	10	swɒp	vt. 交换；替换	n. 交换；以货易货
+swopped	7	swɒp	vt. 交换；替换	n. 交换；以货易货
+swopping	7	swɒp	vt. 交换；替换	n. 交换；以货易货
 sword	3	sɒ:d	n. 刀, 剑, 战争, 武力, 剑状物
 sword arm	3		右臂
 sword bean	3		刀豆
@@ -22220,19 +22220,19 @@ swordplay	9	'sɒ:dplei	n. 剑术, 击剑, 巧辩
 swordproof	10	'sɔ:dpru:f	a. 刀剑戳不穿的
 swordsman	8	'sɒ:dzmәn	n. 剑术家, 剑客, 武士
 swordsmanship	10	'sɔ:dzmәnʃip	n. 剑术
-swordsmen	10	'sɔ:dzmən	n. 剑士（swordsman的复数形式）
+swordsmen	8	'sɔ:dzmən	n. 剑士（swordsman的复数形式）	n. 剑术家, 剑客, 武士
 swordsmith	10	'sɒ:dsmiθ	n. 打造刀剑的铁匠
 swordtail	10	'sɔːdteɪl	n. [鱼类]剑尾鱼属(Xiphophorus )淡水鱼,剑尾鱼; [动物]鲎
-swore	10	swɔ:, swɔә	swear的过去式	[法] 宣过誓的, 宣誓证明的, 决不改变的
-sworn	6	swɒ:n	swear的过去分词
+swore	3	swɔ:, swɔә	swear的过去式	[法] 宣过誓的, 宣誓证明的, 决不改变的
+sworn	3	swɒ:n	swear的过去分词	vt. 发誓, 咒骂, 使宣誓	vi. 发誓, 诅咒	n. 诅咒, 誓言
 swot	9	swɒt	vi. 苦读, 用力打下去	vt. 用功学习	n. 刻苦读书, 辛苦工作, 刻苦学习者, 努力工作者
-swots	10	swɔts	v. <英, 非正>（尤指为准备考试）刻苦学习, 用功( swot的第三人称单数 ); （尤指为准备考试）刻苦学习（某门课程）
-swotted	10	swɔtid	v. <英, 非正>（尤指为准备考试）刻苦学习
-swotting	10	swɔtɪŋ	v. <英, 非正>（尤指为准备考试）刻苦学习, 用功( swot的现在分词 ); （尤指为准备考试）刻苦学习（某门课程）
+swots	9	swɔts	v. <英, 非正>（尤指为准备考试）刻苦学习, 用功( swot的第三人称单数 ); （尤指为准备考试）刻苦学习（某门课程）
+swotted	9	swɔtid	v. <英, 非正>（尤指为准备考试）刻苦学习
+swotting	9	swɔtɪŋ	v. <英, 非正>（尤指为准备考试）刻苦学习, 用功( swot的现在分词 ); （尤指为准备考试）刻苦学习（某门课程）
 swound	10	swaund	n. (=swoon)暂时失去知觉, 昏厥	v. 昏眩
 swounds	10	swaundz	(=zounds)[古]畜牲! 该死的家伙!(为God's wounds 的缩简形式)
-swum	10	swʌm	swim的过去分词
-swung	10	swʌŋ	swing的过去式和过去分词
+swum	3	swʌm	swim的过去分词	n. 游泳, 漂浮, 潮流, 眩晕	vi. 游泳, 游, 漂浮, 浸, 覆盖, 充溢, 大量拥有, 旋转, 眩晕	vt. 游过, 使浮起
+swung	3	swʌŋ	swing的过去式和过去分词	n. 摇摆, 振幅, 音律, 节奏, 涨落, 秋千, 旋转, 行动自由	vi. 摇摆, 悬挂, 旋转, 大摇大摆地走, 转向	vt. 挥舞, 使旋转, 使转向, 悬挂, 吊运
 swuzzy	10	'swʌzi	[美]可爱的, 有趣的, 有吸引力的
 ]=])
 B("sx", [=[
@@ -22249,7 +22249,7 @@ sybil	6	'sibil	n. 女巫；女预言家（等于sibyl）
 syblet	10	'siblit	[信]子字母
 sycamine	10	'sikәmain	n. 西克曼(<<圣经>>故事中的桑树)
 sycamore	7	'sikәmɒ:	n. 西克莫(<<圣经>>故事中的桑树), 悬铃木
-sycamores	10	ˈsɪkəˌmɔ:z	n. 西克莫槭( sycamore的复数形式 ); <美>悬铃木（指树及木头）, 西克莫无花果
+sycamores	7	ˈsɪkəˌmɔ:z	n. 西克莫槭( sycamore的复数形式 ); <美>悬铃木（指树及木头）, 西克莫无花果
 syce	10	sais	n. <印英>马夫,马倌
 sycee	10	sai'si:	n. 纹银, 银锭
 sychnocarpous	10	,siknә'kɑ:pәs	a. 能多次结果的, 多年生的
@@ -22263,7 +22263,7 @@ sycophancy	9	'sikәfәnsi	n. 追随, 奉承, 谄媚
 sycophant	8	'sikәfәnt	n. 奉承者, 谄媚者, 追随者	a. 拍马的, 奉承的
 sycophantic	8	.sikә'fæntik	a. 说奉承话的, 阿谀的
 sycophantism	10	sɪkə'fæntɪzəm	n. 阿谀； 诽谤
-sycophants	10	ˈsɪkəfənts	n. 谄媚者, 拍马屁者( sycophant的复数形式 )
+sycophants	8	ˈsɪkəfənts	n. 谄媚者, 拍马屁者( sycophant的复数形式 )
 sycorax	8		天卫十七（天王星的卫星）
 sycosis	10	sai'kәusis	n. 疮	[医] 须疮, 睑疮
 syd	8		n. 悉德（男子名）
@@ -22284,7 +22284,7 @@ syllabaries	10	ˈsiləbəriz	n. 字音表，音节文字表( syllabary的名词�
 syllabarium	10	,silә'bæriәm	n. [语]字音表, 音节文字表
 syllabary	9	'silәbәri	n. 音节表, (日语的)假名表
 syllabeme	10	'silәbi:m	音节单位
-syllabi	10	'silәbai	n. 判决理由书的要旨
+syllabi	4	'silәbai	n. 判决理由书的要旨
 syllabic	8	si'læbik	n. 音节主音	a. 音节的
 syllabically	10	si'læbikli	adv. 每音节地, 分成音节地
 syllabicate	10	si'læbikeit	vt. 使分成音节, 读出各个音节
@@ -22301,8 +22301,8 @@ syllabise	10	'silәbaiz	vt.<主英>=syllabize
 syllabism	10	'sɪləbɪzəm	n. 音节文字的书写; (书写、诗律的)音节法; 音节节律诗; [语音学]音节划分
 syllabize	10	'silәbaiz	v. [语]分成各个音节
 syllable	4	'silәbl	n. 音节	vt. 分成音节	[计] 字节
-syllabled	10	'sɪləbld	有…音节的
-syllables	10	ˈsiləblz	n. 音节( syllable的复数形式 )
+syllabled	4	'sɪləbld	有…音节的
+syllables	4	ˈsiləblz	n. 音节( syllable的复数形式 )	n. 音节	vt. 分成音节	[计] 字节
 syllabogram	10	'silәbә^ræm	n. 代表一个音节的书写符号,字
 syllabub	10	'silәbʌb	n. 奶油葡萄酒
 syllabus	4	'silәbәs	n. 摘要, 提纲, 课程表, 教学大纲	[医] 摘要, 要目
@@ -22360,7 +22360,7 @@ symbolic	4	sim'bɒlik	a. 象征的, 符号的	[电] 符号化
 symbolical	10	sim'bɔlikl	a. 象征的, 象征性的, 符号的, 用作符号的, 使用符号的, 象征派的
 symbolically	6	sɪm'bɒlɪklɪ	adv. 象征性地
 symbolicism	10	ˊsimbәlizәm	符号主义
-symbolics	10	sim'bɔliks	n. 对古代信条和议式的研究
+symbolics	4	sim'bɔliks	n. 对古代信条和议式的研究
 symbolisation	10	,simbәlai'zeiʃən;-li'z-	n. <主英>=symbolization
 symbolise	6	'simbәlaiz	vt. 象征, 代表, 作为...的象征	vt.vi. 用符号表示, 使用符号
 symbolism	5	'simbәlizm	n. 象征主义, 符号论	[医] 象征主义
@@ -22368,9 +22368,9 @@ symbolist	8	'simbәlist	n. 符号使用者, 象征主义者, 符号学者
 symbolistic	10	.simbә'listik	a. 象征主义的, 象征性的
 symbolization	9	.simbәlai'zeiʃәn	n. 符号化, 符号表现	[医] 象征化, 象征作用
 symbolize	4	'simblaiz	vt. 符号化, 用符号表现	vi. 采用象征, 使用符号
-symbolized	10	ˈsɪmbəˌlaɪzd	v. 象征, 作为…的象征( symbolize的过去式和过去分词 )
-symbolizes	10	ˈsɪmbəˌlaɪziz	v. 象征, 作为…的象征( symbolize的第三人称单数 )
-symbolizing	10	ˈsɪmbəˌlaɪzɪŋ	v. 象征, 作为…的象征( symbolize的现在分词 )
+symbolized	4	ˈsɪmbəˌlaɪzd	v. 象征, 作为…的象征( symbolize的过去式和过去分词 )
+symbolizes	4	ˈsɪmbəˌlaɪziz	v. 象征, 作为…的象征( symbolize的第三人称单数 )
+symbolizing	4	ˈsɪmbəˌlaɪzɪŋ	v. 象征, 作为…的象征( symbolize的现在分词 )
 symbologist	10	sɪm'bɒlədʒɪst	n. 符号学家
 symbology	9	sim'bɒlәdʒi	n. 符号学, 符号使用
 symbololatry	10	,simbə'lɔlәtri	n. 对符号的崇拜,象征崇拜
@@ -22383,7 +22383,7 @@ symmetallism	10	sim'metәlizәm	n. 混合本位制
 symmetric	5	si'metrik	a. 对称的, 均匀的, 匀称的	[计] 对称的
 symmetrical	6	si'metrikl	a. 对称的, 匀称的	[医] 对称的, 均称的
 symmetrically	8	si'metikli	adv. 匀称地, 对称地
-symmetries	10	ˈsimitriz	n. 对称（性）, 匀称, 整齐( symmetry的复数形式 )
+symmetries	4	ˈsimitriz	n. 对称（性）, 匀称, 整齐( symmetry的复数形式 )
 symmetrise	10	ˌsɪmɪtraɪz	vt. 使对称, 使匀称, 使整齐
 symmetrization	10	.simәtri'zeiʃәn	n. 使对称, 使匀称
 symmetrize	10	'simәtraiz	vt. 使匀称, 使对称
@@ -22411,11 +22411,11 @@ sympathise	6	'simpәθaiz	vi. 同情, 表示同情, 同感, 一致, 共鸣, 同�
 sympathiser	7	'sɪmpəθaɪzə	n. 同情者; 同意者; 支持者
 sympathism	10	'simpә,θizәm	n. 同情,同感
 sympathize	6	'simpәθaiz	vi. 同情, 怜悯, 同意, 体谅
-sympathized	10	ˈsimpəθaizd	v. 同情, 支持( sympathize的过去式和过去分词 )
+sympathized	6	ˈsimpəθaizd	v. 同情, 支持( sympathize的过去式和过去分词 )
 sympathizer	6	'simpәθaizә	n. 同情者, 怜悯者, 同意者, 支持者	[医] 同感眼, 交感眼
-sympathizers	10	ˈsɪmpəθaɪzəz	n. 同情者( sympathizer的复数形式 ); 同意者; 支持者
-sympathizes	10	ˈsimpəθaiziz	v. 同情, 支持( sympathize的第三人称单数 )
-sympathizing	10	ˈsimpəθaizɪŋ	v. 同情, 支持( sympathize的现在分词 )
+sympathizers	6	ˈsɪmpəθaɪzəz	n. 同情者( sympathizer的复数形式 ); 同意者; 支持者
+sympathizes	6	ˈsimpəθaiziz	v. 同情, 支持( sympathize的第三人称单数 )
+sympathizing	6	ˈsimpəθaizɪŋ	v. 同情, 支持( sympathize的现在分词 )
 sympatholytic	10	,simpәθәu'litik	a. (药物)抗交感(神经)的, 阻滞交感神经的
 sympathomimetic	10	,simpәθәumi'metik	a. 模仿交感神经作用的, 拟交感的	[医] 拟交感[神经]的, 类交感[神经]的, 拟交感神经药
 sympathy	3	'simpәθi	n. 同情, 赞同, 怜悯, 慰问, 吊唁	[医] 交感[作用], 同感[作用], 感应, 同情
@@ -22429,7 +22429,7 @@ sympexis	10	sim'peksis	红细胞集结
 symphonette	10	,simfә'net	n. 流行交响曲,小型交响曲
 symphonia	10	sim'fәuniә	中世纪各种乐器
 symphonic	7	sim'fɒnik	a. 交响乐的, 交响性的, 和声的
-symphonies	10	ˈsimfəniz	n. 交响乐, 交响曲( symphony的名词复数 )
+symphonies	4	ˈsimfəniz	n. 交响乐, 交响曲( symphony的名词复数 )
 symphonious	10	sim'fәuniәs	a. 和声的, 和谐的, 调和的
 symphonise	10	'simfənaiz	vi. [英国英语] = symphonize
 symphonism	10	'simfәnizəm	n. [总称]交响乐,交响曲
@@ -22478,7 +22478,7 @@ synaesthesis	10	,sinis'θi:sis,-ni:s-	n. (艺术作品所产生的)不同冲动�
 synaesthetic	10	,sinis'θetik,-ni:s-	a. [生理][心]联觉的,牵连感觉的, 共同感觉的
 synagogical	10	.sinә'gɒdʒikl	a. 犹太教的, 犹太会堂的
 synagogue	5	'sinәgɒg	n. 犹太人集会, 犹太教会堂, 犹太教
-synagogues	10	ˈsɪnəˌgɔgz	n. 犹太教堂( synagogue的复数形式 )
+synagogues	5	ˈsɪnəˌgɔgz	n. 犹太教堂( synagogue的复数形式 )
 synalbumin	10	si'nælbjumin	抗胰岛素
 synalepha	10	'sɪnəlɪfə	n. 元音溶合
 synalgia	10	si'nældʒiә	连带痛
@@ -22494,7 +22494,7 @@ synantigen	10	si'næntidʒen	同系抗原
 synapan	10	si'næpәn	二羟基羟丙基二甲基
 synaposematism	10	si,næpә'si:mә,tizәm	生物防卫拟态的出现或拥有
 synapse	7	si'næps	n. (神经)突触, 神经键	[医] 突触, 神经键
-synapses	10	saɪ'næpsɪs	n. <生>（神经元的）突触( synapse的复数形式 ); 染色体结合( synapsis的复数形式 ); 联会; 突触;
+synapses	7	saɪ'næpsɪs	n. <生>（神经元的）突触( synapse的复数形式 ); 染色体结合( synapsis的复数形式 ); 联会; 突触;
 synapsid	10	saɪ'næpsɪd	联会
 synapsida	10	si'næpsidә	合弓型
 synapsis	10	si'næpsis	n. 染色体结合, 联会, 突触	[医] 接合, 联会(指染色体), 突触, 神经键
@@ -22545,14 +22545,14 @@ synchronically	10	siŋˈkrɔnikəli	adv. 同时发生地, 同步地； 共时地
 synchronicity	8	,siŋkrә'nisәti,,sin-	n. [心]同步性,同时发生
 synchronisation	9	ˌsɪŋkrənaɪ'zeɪʃən	n. 同步
 synchronise	7	'siŋkrәnaiz, 'sin-	vi. (使)同时发生, (使)整步, (使)同步, (使)同速进行	vt. 使在时间上一致, 校准, 把钟表拨至相同的时间, 把...并列对照
-synchronised	8		a. 同步的	v. 使同时（synchronise的过去式和过去分词）
+synchronised	7		a. 同步的	v. 使同时（synchronise的过去式和过去分词）
 synchronism	10	'siŋkrәnizәm	n. 同时发生, [the]历史人物和事件的编年表, 同步性	[计] 同步性
 synchronistic	9	,sɪnkrə'nɪstɪk	a. = synchronous同时发生的, 同步性的
 synchronization	7	,siŋkrәnai'zeiʃәn	[计] 同步
 synchronize	6	'siŋkrәnaiz	vt. 使同步, 使合拍	vi. 同时发生	[计] 同步
-synchronized	7		a. 同步化的；同步的
+synchronized	6		a. 同步化的；同步的
 synchronizer	9	'siŋkrәnaizә	n. 同步装置, 同步闪光装置	[电] 同步器
-synchronizes	10	ˈsɪŋkrəˌnaɪziz	n. 同步器( synchronize的名词复数 )
+synchronizes	6	ˈsɪŋkrəˌnaɪziz	n. 同步器( synchronize的名词复数 )
 synchronological	10	siŋ,krɔnә'lɔdʒikəl,sin-	a. 展示同时发生(或存在)的
 synchronology	10	siŋkrә'nɔlɔdʒi	古植物群落分布学
 synchronome	10	'siŋkrә,nәum	雪特钟
@@ -22565,7 +22565,7 @@ synchroscope	10	'siŋkrәskәup	n. 同步示波器	[电] 同步仪
 synchrosyn	10	'siŋkrәsin	乙酰氧基氯孕二烯二酮
 synchrotron	8	'siŋkrәtrәn	n. 同步加速器	[化] 同步加速器
 syncillin	10	sin'silin	合成青霉素, 苯氧乙基青霉素
-syncing	10	sɪŋk	[口语]【电影、电视】	n. [亦作 synch]；= synchronization	vi., vt. = synchronize
+syncing	6	sɪŋk	[口语]【电影、电视】	n. [亦作 synch]；= synchronization	vi., vt. = synchronize
 synclastic	10	sin'klæstik	a. 同方向的
 synclinal	10	'siŋklainl	a. 向斜的	[医] 互倾的
 syncline	10	'siŋklain	n. 向斜
@@ -22574,8 +22574,8 @@ synclinorium	10	,siŋklә'nɔ:riәm	n. 复向斜
 syncon	10	'siŋkɔn	电话会议, 电视会议
 syncopate	9	'siŋkәpeit	vt. 把中间的字母省略掉
 syncopated	8	ˈsɪŋkəpeɪtɪd	v. （音乐的）切分( syncopate的过去式和过去分词 ); 词中省略, 中略
-syncopates	10	ˈsɪŋkəˌpeɪts	v. （音乐的）切分( syncopate的第三人称单数 ); 词中省略, 中略
-syncopating	10	ˈsɪŋkəˌpeɪtɪŋ	v. （音乐的）切分( syncopate的现在分词 ); 词中省略, 中略
+syncopates	9	ˈsɪŋkəˌpeɪts	v. （音乐的）切分( syncopate的第三人称单数 ); 词中省略, 中略
+syncopating	9	ˈsɪŋkəˌpeɪtɪŋ	v. （音乐的）切分( syncopate的现在分词 ); 词中省略, 中略
 syncopation	8	.siŋkә'peiʃәn	n. 省略中间的音节, 中略
 syncope	9	'siŋkәpi	n. (词中)音省略, 中略	[医] 晕厥
 syncranterian	10	siŋkrәn'teriәn	不具齿间隙的
@@ -22592,7 +22592,7 @@ syncretizing	10	ˈsiŋkrəˌtaizɪŋ	v. 结合, 融合( syncretize的现在分�
 syncrisis	10	siŋ'krisis	n. <罕>(修辞学中的)对立事物比较法
 syncromesh	10	'siŋkrәumeʃ	n. 同步啮合
 syncrude	10	'sinkru:d	n. & adj.合成原油(的)
-syncs	10	sɪŋk	n. 同步, 同时	vi. 同时发生	vt. 使同步
+syncs	6	sɪŋk	n. 同步, 同时	vi. 同时发生	vt. 使同步
 syncurine	10	'siŋkjurain	碘化癸烷双胺
 syncyanin	10	sin'saiәnin	脓蓝素
 syncytiotoxin	10	sin,siʃiәu'tɔksin	合胞体毒素
@@ -22616,15 +22616,15 @@ syndicalism	9	'sindiklizm	n. 工团主义	[经] 工团主义, 工联主义
 syndicalist	9	'sindiklist	n. 工团主义者
 syndicate	5	'sindikit	n. 企业联合, 辛迪加, 财团	v. 联合成辛迪加
 syndicated	5		a. 成为企业组合的
-syndicates	10	ˈsindikits	n. 辛迪加, 企业联合组织, 财团( syndicate的名词复数 )	v. （使）联合组成辛迪加( syndicate的第三人称单数 ); （通过报业联合组织）出售（稿件）
-syndicating	10	ˈsindikitɪŋ	v. （使）联合组成辛迪加( syndicate的现在分词 ); （通过报业联合组织）出售（稿件）
+syndicates	5	ˈsindikits	n. 辛迪加, 企业联合组织, 财团( syndicate的名词复数 )	v. （使）联合组成辛迪加( syndicate的第三人称单数 ); （通过报业联合组织）出售（稿件）
+syndicating	5	ˈsindikitɪŋ	v. （使）联合组成辛迪加( syndicate的现在分词 ); （通过报业联合组织）出售（稿件）
 syndication	7	.sindi'keiʃәn	n. 企业联合组织；辛迪加组织
 syndicator	9	'sindikeitә(r)	n. 组织辛迪加者, 经营辛迪加者, 参加辛迪加者
 syndiotacticity	10	,sindiәutæk'tisiti	间同(立构)规正度
 syndiploid	10	'sindiplɔid	共双倍体, 加倍体(有丝分裂未完成)
 syndiploidy	10	sin'diplɔidi	共双倍性
 syndrome	4	'sindrәum	n. 并发症状, 综合征, 同时存在的事物	[计] 校验子; 并发位
-syndromes	10	'sɪndrəʊmz	n. 综合征( syndrome的复数形式 ); （某种条件下有共同特征的）一系列表现（事件、举动等）
+syndromes	4	'sɪndrəʊmz	n. 综合征( syndrome的复数形式 ); （某种条件下有共同特征的）一系列表现（事件、举动等）
 syndromic	10	sin'drәumik, -'drɔ-	综合病征的, 症候群的
 syndrox	10	'sindrɔks	辛德罗克斯, 盐酸去氧麻黄碱
 syndrum	10	'sindrәm	n. (使用电子放大声音或改变音高等的)电子综合鼓
@@ -22641,7 +22641,7 @@ synergel	10	'sinә,dʒel	琼脂、磷酸铝、果胶混合物
 synergetic	10	,sinә'dʒetik	a. 协同的,协作的, 协同作用的
 synergia	10	si'nә:dʒiә	协同, 协作
 synergic	8	si'nә:dʒik	a. 协作的, 协同的	[计] 协作的; 合作的
-synergies	10	sɪ'nɚdʒɪd; 'sɪnədʒɪd	n. 协同, 配合, 企业合并后的协力优势或协合作用( synergy的复数形式 )
+synergies	6	sɪ'nɚdʒɪd; 'sɪnədʒɪd	n. 协同, 配合, 企业合并后的协力优势或协合作用( synergy的复数形式 )
 synergism	9	'sinәdʒizm	n. 协助作用, 协同	[医] 协同, 协作, 增效, 协作(指药物)
 synergist	10	'sinәdʒist	n. 合作剂, 增效剂, 协作器	[化] 增效剂
 synergistic	7		[计] 协同的, 协作的	[医] 协同的, 协作的
@@ -22694,7 +22694,7 @@ synod	6	'sinәd	n. 教会会议, 会议
 synodal	10	'sinәdl	a. 教会会议的, 会议的
 synodic	9	si'nɔdik	a. 会议的, 讨论会的
 synodical	10	si'nɔdikәl	a. 会议的, 讨论会的
-synods	10	ˈsinədz	n. 大会, 会议, 宗教会议( synod的复数形式 )
+synods	6	ˈsinədz	n. 大会, 会议, 宗教会议( synod的复数形式 )
 synoecious	10	si'ni:ʃәs	雌雄混生同苞的
 synoecism	10	si'ni:sizəm	n. (把数镇或数村联合成市或社区的)村镇联合(主义)
 synoecize	10	si'ni:saiz	vt.使联合成市(或社区)
@@ -22711,7 +22711,7 @@ synonymized	10	sɪ'nɒnɪmaɪz	vt. 分析…的各同义词；举出…的各同
 synonymizing	10	sɪ'nɒnɪmaɪz	vt. 分析…的各同义词；举出…的各同义词
 synonymous	5	si'nɒnimәs	a. 同义词的, 同义的
 synonymously	9		同义
-synonyms	10	'sɪnənɪmz	n. 同义词( synonym的名词复数 )
+synonyms	5	'sɪnənɪmz	n. 同义词( synonym的名词复数 )
 synonymy	10	si'nɔnimi	n. 同义, 同义字重复, 同义字研究
 synophylate	10	si'nɔfileit	辛诺菲拉特, 甘氨酸钠茶碱
 synopses	@synopsis
@@ -22766,15 +22766,15 @@ synthenol	10	'sinθinәl	脱水蓖麻油(快干, 不会变黄, 可用作油画�
 syntheses	@synthesis
 synthesis	4	'sinθisis	n. 综合, 组织, 综合体	[化] 合成
 synthesise	7	'sinθisaiz	vt.vi. 综合, 合成, 接合	vt. 用合成法合成, 综合地处理
-synthesised	9	'sɪnθɪsaɪz	vi. 合成, 接合	vt. 综合地处理；人工合成
+synthesised	7	'sɪnθɪsaɪz	vi. 合成, 接合	vt. 综合地处理；人工合成
 synthesiser	8	'sɪnθɪsaɪz	vt., vi. [英国英语] = synthesize
 synthesist	10	'sinθisist	n. 综合者, 合成法使用者
 synthesize	5	'sinθisaiz	v. 综合, 合成
-synthesized	8		a. 综合的；[化]合成的
-synthesizer	7	'sinθisaizә	n. 合成器, 综合者	[计] 合成器
-synthesizers	10	ˈsinθisaizəz	n. 综合者, 合成器( synthesizer的复数形式 )
-synthesizes	10	ˈsɪnθɪˌsaɪziz	v. 综合( synthesize的第三人称单数 ); 人工合成; （通过化学手段或生物过程）合成; （音响）合成
-synthesizing	10	'sɪnθə,saɪz	v. 综合( synthesize的现在分词 ); 人工合成; （通过化学手段或生物过程）合成; （音响）合成
+synthesized	5		a. 综合的；[化]合成的
+synthesizer	5	'sinθisaizә	n. 合成器, 综合者	[计] 合成器
+synthesizers	5	ˈsinθisaizəz	n. 综合者, 合成器( synthesizer的复数形式 )
+synthesizes	5	ˈsɪnθɪˌsaɪziz	v. 综合( synthesize的第三人称单数 ); 人工合成; （通过化学手段或生物过程）合成; （音响）合成
+synthesizing	5	'sɪnθə,saɪz	v. 综合( synthesize的现在分词 ); 人工合成; （通过化学手段或生物过程）合成; （音响）合成
 synthetic	4	sin'θetik	n. 合成物质	a. 综合(性)的, 人造的, 合成的
 synthetic division	4	sinˈθetik diˈviʒən	综合除法
 synthetic fabric	4		合成纤维
@@ -22784,7 +22784,7 @@ synthetic heroin	4	sinˈθetik ˈherəʊɪn	合成海洛因
 synthetic substance	4		un. 合成物质
 synthetical	10	sin'θetikl	a. 综合的, 合成的
 synthetically	9	sin'θetikli	adv. 综合地, 合成地
-synthetics	10	sin'θetiks	n. [用作复]人工合成（绝缘）材料
+synthetics	4	sin'θetiks	n. [用作复]人工合成（绝缘）材料
 synthetise	10	'sinθitaiz	vt.<主英> = synthetize
 synthetism	10	sin'θetizәm	综合主义, 象征主义, 骨折接合术
 synthetist	10	'sinθitist	n. 综合者,合成者
@@ -22822,8 +22822,8 @@ syphilologist	10	,sifi'lɔlәdʒist	n. 梅毒学家,梅毒专科医师
 syphilology	10	,sifi'lɔlәdʒi	n. 梅毒学	[医] 梅毒学
 syphiloma	10	,sifi'lәumә	n. 梅毒瘤	[医] 梅毒瘤, 树胶肿
 syphon	8	'saifәn	n. 虹吸, 虹吸管, 苏打水瓶, 虹管, 存水弯	vi. 通过虹吸管	vt. 用虹吸管吸出, 用虹吸管输送, 吮吸
-syphoned	10	ˈsaɪfənd	v. 用虹吸管吸上来( syphon的过去式和过去分词 ); 通过虹吸管吸
-syphoning	10	ˈsaɪfənɪŋ	v. 用虹吸管吸上来( syphon的现在分词 ); 通过虹吸管吸
+syphoned	8	ˈsaɪfənd	v. 用虹吸管吸上来( syphon的过去式和过去分词 ); 通过虹吸管吸
+syphoning	8	ˈsaɪfənɪŋ	v. 用虹吸管吸上来( syphon的现在分词 ); 通过虹吸管吸
 syracuse	8	'saiәrәkju:z	n. 锡拉库扎（意大利西西里岛东部一港市）
 syrah	9		n. 席拉（一种葡萄）
 syren	10	'saiәrәn	n. 妖女, 诱惑者
@@ -22832,7 +22832,7 @@ syrian	5	'siriәn	n. 叙利亚人, 叙利亚语	a. 叙利亚语的, 叙利亚人
 syringa	10	si'riŋgә	n. 山梅花, 丁香花
 syringe	5	'sirindʒ	n. 注射器, 洗涤器	vt. 注射, 洗涤
 syringeal	10	si'rindʒiәl	a. (鸟的)鸣管的,与鸣管连接的
-syringes	10	si'rindʒi:z	n. 鸣管, 耳咽管
+syringes	5	si'rindʒi:z	n. 鸣管, 耳咽管
 syrinx	10	'siriŋks	n. 排箫, 鸣管	[医] 瘘管, 咽鼓管, 鸣管(鸟类)
 syrphian	10	's\\\\:fiәn	n. & adj.[昆]食蚜蝇(的)
 syrphid	10	's\\\\:fid	n. & adj.[昆]食蚜蝇(的)
@@ -22841,7 +22841,7 @@ syrtic	10	's\\\\:tik	a. (似)流沙的
 syrtis	10	'sә:tis	n. <古>流沙
 syrup	4	'sirәp	n. 糖浆, 果汁	[化] 糖浆剂
 syruped	10	'sɪrəp	n. 糖浆, 果汁；含药糖浆
-syrups	10	'sɪrəps	n. 糖浆, 糖汁( syrup的复数形式 ); 糖浆类药品
+syrups	4	'sɪrəps	n. 糖浆, 糖汁( syrup的复数形式 ); 糖浆类药品
 syrupy	7	'sirәpi	a. 糖浆的, 糖浆状的, 甜蜜的, 美妙的, 太甜的, 伤感的
 systaltic	10	si'stæltik	a. 博动的, (心脏)收缩的	[医] 舒缩交替的
 system	1	'sistәm	n. 系统, 体系, 制度, 方式, 秩序, 分类原则	[计] 系统; 体制; 体系
@@ -22858,25 +22858,25 @@ systematic theology	4		系统神学
 systematical	8	,sisti'mætikәl	a. 有系统的, 成体系的, 有秩序的, 有组织的, 分类学的, 故意的, 彻底的
 systematically	4	.sisti'mætikli	adv. 有系统地, 有组织地, 有条理地
 systematician	10	,sistimә'tiʃən	n. 组织主义者
-systematics	8	,sisti'mætiks	n. 分类学	[计] 分类学, 系统学
+systematics	4	,sisti'mætiks	n. 分类学	[计] 分类学, 系统学
 systematise	9	'sistimәtaiz	vt. 使系统化, 使成体系, 使有秩序, 使组织化, 把...分类
-systematised	10	'sistimətaiz	vt. 使系统化；使有秩序（等于systematize）
+systematised	9	'sistimətaiz	vt. 使系统化；使有秩序（等于systematize）
 systematiser	10	'sistimәtaizә(r)	n. <主英>=systematizer
 systematism	10	'sistimәtizm	n. 制度化, 体系化
 systematist	10	'sistimәtist	n. 系统制订者, 分类学家
 systematization	9		n. 体系化, 系统化, 分类	[医] 系统化, 分类
 systematize	8	'sistimәtaiz	vt. 使组织化, 使系统化, 把...分类	[医] 系统化, 分类
-systematized	9	ˈsistimətaizd	v. 使系统化, 使成体系( systematize的过去式和过去分词 )
+systematized	8	ˈsistimətaizd	v. 使系统化, 使成体系( systematize的过去式和过去分词 )
 systematizer	10	'sistimәtaizә	n. 使体系化的人, 分类者	[经] 使系统化者, 制度设计者
 systematizes	10	ˈsistimətaiziz	v. 使系统化, 使成体系( systematize的第三人称单数 )
-systematizing	10	ˈsistimətaizɪŋ	v. 使系统化, 使成体系( systematize的现在分词 )
+systematizing	8	ˈsistimətaizɪŋ	v. 使系统化, 使成体系( systematize的现在分词 )
 systemic	5	si'stemik	a. 系统的, 体系的, 全身的	[医] 系统的, 全身的
 systemically	8		全身, 影响全身
 systemise	10	'sistəmaiz	vt. [英国英语] = systemize
 systemized	10	ˈsistəmaizd	v. 组织起来, 系统化( systemize的过去式和过去分词 )
 systemizing	10	ˈsistəmaizɪŋ	v. 组织起来, 系统化( systemize的现在分词 )
 systemless	10	'sistәmlis	a. 无系统的, 无秩序的, 无规则的
-systems	8		n. 体制, 体系；制度；系统（system的复数形式）
+systems	1		n. 体制, 体系；制度；系统（system的复数形式）
 systole	9	'sistәli	n. 心脏收缩	[医] 收缩[期](心)
 systolic	7	si'stɒlik	a. 心脏收缩的	[医] 收缩[期]的
 systran	10	sɪst'ræn	abbr. systems analysis translator 系统分析翻译者

@@ -30,7 +30,7 @@ rabbinic	8	ræ'binik,rә-	[法] 犹太教法学博士的, 犹太法学博士的�
 rabbinical	8	'ræbinikәl	a. 希伯莱语的
 rabbinism	10	'ræbinizm	n. 拉比用语, 拉比传统
 rabbinist	10	'ræbinist	n. 拉比信徒
-rabbis	10	ˈræbaɪz	n. 犹太教祭司, 犹太教律法专家, 大师( rabbi的名词复数 )
+rabbis	5	ˈræbaɪz	n. 犹太教祭司, 犹太教律法专家, 大师( rabbi的名词复数 )
 rabbit	3	'ræbit	n. 兔子	vi. 猎兔	vt. 让...见鬼去
 rabbit brush	3	ˈræbit brʌʃ	一枝黄（一种多年生橡胶植物）
 rabbit food	3	ˈræbit fu:d	n. 绿色蔬菜，生蔬菜
@@ -67,7 +67,7 @@ rabot	10	'ræbәt	(用于大理石雕刻磨光的)一种硬木板
 rac	7		abbr. 英国皇家飞行俱乐部（Royal Aero Club）
 raca	10	'rɑ:kә, 'rei-	a. <古>一文不值的,无价值的
 raccoon	6	ræ'ku:n	n. 浣熊, 浣熊毛皮
-raccoons	10	rə'ku:nz	n. 浣熊( raccoon的复数形式 ); 浣熊毛皮
+raccoons	6	rə'ku:nz	n. 浣熊( raccoon的复数形式 ); 浣熊毛皮
 race	1	reis	n. 种族, 人种, 赛跑, 比赛, 急流, 人类, 同道, 姜根	vi. 赛跑, 竞赛, 疾走	vt. 与...赛跑, 使疾走, 使猛转	[计] 竞争; 追赶; 欧州高级通信研究开发计划
 race about	1		奔走各处
 race against	1		与…竞赛
@@ -77,7 +77,7 @@ race card	1	reis kɑ:d	n. <英>（赛马、赛狗等的）比赛程序单
 race course	1		比赛场地,赛场
 race horse	1		赛马,比赛用的马
 race meeting	1	reis ˈmi:tiŋ	n. <英>（通常延续数天的多项目）赛马大会
-race relations	8	reis riˈleiʃənz	n. （同一国家中的）种族关系
+race relations	1	reis riˈleiʃənz	n. （同一国家中的）种族关系
 race riot	3		种族骚乱
 race runner	4	'reɪsrʌnə	n. 鞭尾蜥（产于南美和北美）
 race suicide	3		种族自杀
@@ -93,10 +93,10 @@ raceball	10	reisbɒːl	n. 赛马时举行的跳舞会
 racecar	8	'reis,kɑ:	n. 赛车
 racecard	10	'reiskɑ:d	n. 比赛程序单
 racecourse	7	'reiskɔ:s	n. 赛马场, 水道, 跑道
-racecourses	10	ˈreɪsˌkɔ:siz	n. 赛马跑道, 赛马场( racecourse的复数形式 ); （赛马、赛车、赛跑的）跑道
+racecourses	7	ˈreɪsˌkɔ:siz	n. 赛马跑道, 赛马场( racecourse的复数形式 ); （赛马、赛车、赛跑的）跑道
 racegoer	9		n. 经常去看赛马的人
 racehorse	7	'reishɒ:s	n. (赛马用的)马
-racehorses	10	ˈreishɔ:siz	n. 比赛用的马( racehorse的复数形式 )
+racehorses	7	ˈreishɔ:siz	n. 比赛用的马( racehorse的复数形式 )
 racemase	10	'reis,meis	消旋酶
 racemation	10	reisi'meiʃәn	串, 簇
 raceme	10	rә'si:m	n. 总状花序	[化] 外消旋体; 外消旋物; 总状花序
@@ -109,10 +109,10 @@ racemous	10	'reɪsməs	总状的
 racemule	10	'ræsi,mju:l	n. 小串状花, 小总状花序
 racemulose	10	ræ'semjulәus	a. 小串状花序的, 串状排列的
 racer	5	'reisә	n. 比赛者, 游蛇属黑蛇
-racers	10	ˈreɪsəz	n. 专供比赛用的动物, 比赛用的车辆( racer的复数形式 )
+racers	5	ˈreɪsəz	n. 专供比赛用的动物, 比赛用的车辆( racer的复数形式 )
 racetrack	6	'reistræk	n. 跑道
 racetracker	10	'reis,trækə	n. = racegoer
-racetracks	10	ˈreɪsˌtræks	n. 跑道, 赛马场, 赛车场( racetrack的复数形式 )
+racetracks	6	ˈreɪsˌtræks	n. 跑道, 赛马场, 赛车场( racetrack的复数形式 )
 raceway	8	'reiswei	n. 水道, 座圈	[电] 槽板
 rachael	8		n. 蕾切尔（女子名）
 rachel	3	'reitʃәl	n. 雷切尔（女子名）
@@ -135,25 +135,25 @@ racial immunity	4	ˈreiʃəl ɪˈmju:nɪti:	种族免疫
 racialism	9	'reiʃәlizm	n. 种族主义, 人种优劣论
 racialist	9	'reiʃәlist	a. 种族主义的, 种族歧视的, 种族迫害的, 种族隔离的, 种族主义者
 racialistic	10	,reɪʃə'lɪstɪk	a. 种族主义的；种族主义者的
-racialists	10	'reiʃəlist	n. 种族主义者
+racialists	9	'reiʃəlist	n. 种族主义者
 racialize	10	ˈreiʃəlaiz	vt. 使种族化
 racialized	8		种族化（racialize的过去时）	种族化的（racialize的过去时）
 racially	5	'reiʃәli	adv. 按人种, 人种上
-racier	10	ˈreɪsi:ə	a. （风格）活泼的( racy的比较级 ); 味美的; 不雅的; 猥亵的
+racier	7	ˈreɪsi:ə	a. （风格）活泼的( racy的比较级 ); 味美的; 不雅的; 猥亵的
 racily	10	'reisili	adv. 保持原味地, 活泼地, 粗鄙地, 尖锐泼辣地
 racinage	10	,ræsi'nɑ:ʒ	n. 酸显法(用酸使革上装饰花样显现出来)
 racine	9	rә'si:n	n. 拉辛（姓氏）
 raciness	10	'reisinis	n. 活泼, 纯正, 辛辣
-racing	5	'reisiŋ	n. 赛马, 赛车	[机] 空转, 急转
-racing boat	5	ˈreisiŋ bəut	赛艇
-racing car	5		赛车
-racing form	5	ˈreisiŋ fɔ:m	n. 赛马新闻, 赛马消息报
-racing skate	5		比赛用冰刀
-racing yacht	5	ˈreisiŋ jɔt	赛艇
+racing	1	'reisiŋ	n. 赛马, 赛车	[机] 空转, 急转
+racing boat	2	ˈreisiŋ bəut	赛艇
+racing car	1		赛车
+racing form	1	ˈreisiŋ fɔ:m	n. 赛马新闻, 赛马消息报
+racing skate	4		比赛用冰刀
+racing yacht	4	ˈreisiŋ jɔt	赛艇
 racing-car	10	'reɪsɪŋk'ɑ:r	n. 赛车，跑车
 racism	3	'reisizm	n. 种族主义, 种族偏见	[法] 种族主义, 种族歧视, 种族歧视主张
 racist	4	'reisist	n. 种族主义者	[法] 种族主义的, 种族歧视
-racists	10	ˈreisists	n. 种族歧视者( racist的复数形式 )
+racists	4	ˈreisists	n. 种族歧视者( racist的复数形式 )	n. 种族主义者	[法] 种族主义的, 种族歧视
 rack	4	ræk	n. 架, 行李架, 饲草架, 搁物架, 痛苦, 折磨, 齿条, 行云团	vt. 把...放在架上, 在架上制作, 折磨, 使痛苦, 压榨, 榨取, 猛烈撕拉, 拷问	vi. 变形, 倾斜, (云)随风飘, (马)小步跑	[计] 机架
 rack and ruin	4		破败景象, 毁坏状态
 rack rail	4		齿轨
@@ -164,19 +164,19 @@ rack-and-pinion	10	'ræk'ændp'ɪnɪən	齿轮齿条副, 齿条和小齿轮
 rack-mounted	10	'rækm'aʊntɪd	安装在机架上的
 rackabones	10	'rækәbәunz	n. 骨瘦如柴的人, 瘦马
 rackarock	10	'rækәrɔk	氯酸钾-硝基苯炸药
-racked	10	'rækt	v. 使痛苦, 使焦虑, 绞尽脑汁( rack的过去式和过去分词 )
+racked	4	'rækt	v. 使痛苦, 使焦虑, 绞尽脑汁( rack的过去式和过去分词 )
 racker	10	'rækә	n. 行拷刑者, 使人痛苦者
 racket	5	'rækit	n. 球拍, 喧闹, 杂乱无章	vi. 喧闹	vt. 用球拍打
 racketed	10	'rækɪt	n. 球拍；吵闹, 喧闹	v. 过着花天酒地的生活
 racketeer	8	.ræki'tiә	n. 敲诈者, 骗子	v. 诈骗钱财
 racketeering	7	,ræki'tiәriŋ	n. 诈骗, 敲诈勒索
-racketeers	10	ˌrækɪˈtɪəz	n. 干非法勾当者, 骗子( racketeer的名词复数 )
+racketeers	8	ˌrækɪˈtɪəz	n. 干非法勾当者, 骗子( racketeer的名词复数 )
 racketer	10	'rækɪt	n. 喧哗, 吵吵闹闹；欢宴；社交；花天酒地；应酬	vi. 喧哗；大声吵闹(about):；过放荡生活(about):
 racketing	10	'rækɪt	n. 球拍；吵闹, 喧闹	v. 过着花天酒地的生活
-rackets	10	ˈrækits	n. （网球等）球拍( racket的复数形式 ); 敲诈; 墙网球; 吵闹声
+rackets	5	ˈrækits	n. （网球等）球拍( racket的复数形式 ); 敲诈; 墙网球; 吵闹声
 rackety	10	'rækiti	a. 喧扰的, 喧闹的, 寻欢作乐的
 rackham	9		n. (Rackham)人名；(英)拉克姆
-racking	7	'rækiŋ	n. 推压动作
+racking	4	'rækiŋ	n. 推压动作
 rackingly	10	'rækɪŋlɪ	adv. rack的变形；痛楚地；受折磨地；干扰地
 rackle	10	'rækl	任性的, 刚愎的, 鲁莽的, 激烈的, 匆忙的
 rackman	10	'rækmәn	油桶管理员, 滤网工, 台架工, 加油工, 电解挂架工, 电镀挂架工
@@ -185,7 +185,7 @@ rackwork	10	'ræk,wә:k	齿条, 齿条加工, 齿条机构
 raclette	9	rɑ:'klet; ræ-	n. [瑞士烹饪]；拉克莱特, 热融干酪土豆；干酪面包(将融化的干酪涂抹在煮熟的土豆或面包上而成)
 racontage	10	,rɑ:kjŋ'tɑ:ʒ	n. 讲故事, 说掌故, 轶事集
 raconteur	8	rækɔn'tә:	n. 说书者, 擅长讲故事的人, 健谈者
-raconteurs	10	ˌrækɔnˈtɜ:z	n. 善于讲轶事的人( raconteur的复数形式 )
+raconteurs	8	ˌrækɔnˈtɜ:z	n. 善于讲轶事的人( raconteur的复数形式 )
 raconteuse	10	,rækɔn't\\\\:z	n. 健谈的女人, 女说书者
 racoon	9	rә'ku:n	n. 浣熊
 racquet	7	'rækit	n. 球拍, 网拍式墙球
@@ -203,7 +203,7 @@ radar gap	4		根号与文字高度间距
 radar navigation	5		雷达导航
 radar trap	4	ˈreidə træp	n. （公路交通管理部门安装的）雷达测速器
 radarman	10	'reidɑ:mæn	n. 雷达员
-radars	10	ˈreidəz	n. 雷达( radar的复数形式 ); 雷达装置
+radars	4	ˈreidəz	n. 雷达( radar的复数形式 ); 雷达装置
 radarscope	10	'reidɑ:skәup	n. 雷达屏, 雷达示波器	[电] 雷达镜
 radcliffe	6	'rædklif	n. 拉德克利夫（姓氏）
 radcrete	10	'rædkri:t	“放射”混凝土, 辐射处理混凝土
@@ -227,7 +227,7 @@ radialium	10	,reidi'æliәm	辐状鳍条
 radialization	10	,reidiәlai'zeiʃәn	n. 辐射, 放射
 radialized	10	'reidiәlaizd	a. 辐射状的, 放射的
 radially	8		adv. 光线, 射线, 辐射状, 放射, 半径, 沿半径转动, 径向, 桡骨
-radials	10	'reidiәlz	辐板
+radials	5	'reidiәlz	辐板
 radian	9	'reidiәn	n. 弧度	[计] 弧度
 radiance	7	'reidiәns	n. 光辉, 发光, 容光焕发	[电] 闪光
 radiancy	10	'reidiәnsi	n. 辐射, 辐射率, 光辉, 光彩
@@ -235,9 +235,9 @@ radiant	5	'reidiәnt	a. 发光的, 明亮的, 辐射的, 容光焕发的	[医] �
 radiantly	8	'reɪdɪəntlɪ	adv. 辉煌地, 清朗地
 radiar	10	'reidiә	辐射式
 radiate	5	'reidieit	vt. 放射, 散发, 辐射, 传播, 广播	vi. 发光, 辐射, 流露	a. 有射线的, 辐射状的
-radiated	9	'reidieitid	a. 辐射的；放射状的；有辐射棱线的
-radiates	10	ˈreidieits	v. 发射出（光、热等）( radiate的第三人称单数 ); （使品质或情感）显出, 流露; 射出, 向四周伸出
-radiating	9		a. 辐射的
+radiated	5	'reidieitid	a. 辐射的；放射状的；有辐射棱线的
+radiates	5	ˈreidieits	v. 发射出（光、热等）( radiate的第三人称单数 ); （使品质或情感）显出, 流露; 射出, 向四周伸出
+radiating	5		a. 辐射的
 radiation	3	.reidi'eiʃәn	n. 辐射	[化] 放射
 radiation diagram	3	ˌreidiˈeiʃən ˈdaiəɡræm	辐射图
 radiation syndrome	4	ˌreidiˈeiʃən ˈsindrəum	辐射并发（征）
@@ -247,7 +247,7 @@ radiativity	10	reidiә'tiviti	辐射性, 放射性, 发射率, 发射性
 radiator	5	'reidieitә	n. 暖气装置, 散热器, 辐射体	[化] 散热器
 radiator cap	5	ˈreɪdi:ˌeɪtə kæp	（汽车）水箱盖
 radiator hose	5	ˈreɪdi:ˌeɪtə həuz	散热器软管
-radiators	10	'reɪdɪeɪtəz	n. （暖气设备的）散热器( radiator的复数形式 ); 汽车引擎的冷却器, 散热器
+radiators	5	'reɪdɪeɪtəz	n. （暖气设备的）散热器( radiator的复数形式 ); 汽车引擎的冷却器, 散热器
 radiatory	10	'reidiәtәri, -ei-	a. 辐射的
 radical	3	'rædikl	n. 激进分子, 词根, 基础, 根式, 根	a. 激进的, 根本的, 基本的, 根的
 radical party	3		急进党
@@ -257,12 +257,12 @@ radicalism	6	'rædikәlizm	n. 激进主义
 radicality	10	,rædi'kæləti	n. radical（基本的）的变形
 radicalization	8	,rædikәlai'zeiʃәn	n. 激进化
 radicalize	7	'rædiklaiz	vt. 使激进
-radicalized	8	ˈrædikəlɑizd	v. 使激进( radicalize的过去式和过去分词 )
-radicalizes	10	ˈrædikəlɑiziz	v. 使激进( radicalize的第三人称单数 )
-radicalizing	10	ˈrædikəlɑizɪŋ	v. 使激进( radicalize的现在分词 )
+radicalized	7	ˈrædikəlɑizd	v. 使激进( radicalize的过去式和过去分词 )
+radicalizes	7	ˈrædikəlɑiziz	v. 使激进( radicalize的第三人称单数 )
+radicalizing	7	ˈrædikəlɑizɪŋ	v. 使激进( radicalize的现在分词 )
 radically	4	'rædikәli	adv. 根本地, 完全地
 radicalness	10	'rædɪklnəs	n. 激进, 极端
-radicals	10	'rædɪklz	n. 激进分子( radical的复数形式 ); 根基; 基本原理; [数学]根数
+radicals	3	'rædɪklz	n. 激进分子( radical的复数形式 ); 根基; 基本原理; [数学]根数
 radicand	10	'rædikænd	n. 被开方数
 radicantia	10	,rædi'kænʃiә	有柄生物
 radicate	10	'rædikeit	vt. 使生根
@@ -283,7 +283,7 @@ radicular	10	ræ'dikjjlә(r), rә-	a. 根的, 小根的
 radicule	10	ræ'dɪkju:l	胚根
 radiculodium	10	rædikju'lәudiәm	(禾本科)胚根端
 radiesthesia	10	,reidies'θi:ziә	n. 感应力（用“魔杖”寻矿、水源等非常能力）, 感应力学
-radii	10	'reidiai	pl. 半径	[医] 半径, 辐射线(解)
+radii	5	'reidiai	pl. 半径	[医] 半径, 辐射线(解)
 radin	10	'reidin	弧度
 radio	1	'reidiәu	n. 无线电, 收音机, 无线电报, 无线电广播, 无线电台	v. 用无线电发送
 radio astronomer	3	ˈreidiəu əˈstrɔnəmə	n. 射电天文学
@@ -360,16 +360,16 @@ radiogoniometer	10	'reidiәu,^әuni'ɔmitә	n. 无线电罗盘	[电] 无线电�
 radiogoniometry	10	,reidiәu,^әuni'ɔmitri	n. (使用无线电罗盘的) 无线电测向术
 radiogram	9	'reidiәu^ræm	n. 无线电报	[计] 无线电报, 射线照片
 radiogramophone	10	,reidiәj'^ræmәfәjn	n. 收音电唱两用机
-radiograms	10	'reɪdɪə(ʊ)græm	n. 无线电报；射线照相；[电讯] 收音电唱两用机；收音机
+radiograms	9	'reɪdɪə(ʊ)græm	n. 无线电报；射线照相；[电讯] 收音电唱两用机；收音机
 radiograph	8	'reidiәugrɑ:f	n. 射线照片, 射线照相	vt. 拍射线照片
 radiographer	9	.reidi'ɒgrәfә	n. 射线照相技师	[医] 放射照相技术员
 radiographic	8	.reidiәu'græfik	a. 射线照相术的	[医] 放射照相的
 radiographically	9		[医]X线摄影地
-radiographs	10	ˈreidiəuɡrɑ:fs	v. 拍…的射线照片, 拍射线照片( radiograph的第三人称单数 )
+radiographs	8	ˈreidiəuɡrɑ:fs	v. 拍…的射线照片, 拍射线照片( radiograph的第三人称单数 )
 radiography	8	.reidi'ɒgrәfi	n. 射线照相术	[化] 射线照相术; 放射线照相术; 射线照相法; 放射线照相法
 radioheating	10	'reidiәu'hi:tiŋ	n. 射频加热
 radioimmunoassay	8	'reidiәu,imjunәu'æsei	n. 放射免疫测定, 放射免疫测定法	[化] 放射免疫测定; 放射免疫分析
-radioing	10	'reɪdɪəʊ	n. 收音机；无线电广播设备	vi. 用无线电进行通信	vt. 用无线电发送	n. (Radio)人名；(西)拉迪奥
+radioing	1	'reɪdɪəʊ	n. 收音机；无线电广播设备	vi. 用无线电进行通信	vt. 用无线电发送	n. (Radio)人名；(西)拉迪奥
 radioiodinated	10	,reidiәj'aiәjdineitid	a. 放射性碘(标记) 的
 radioiodine	10	,reidiəu'aiəudi:n	n. [特医][核] 放射碘
 radioisotope	9	.reidiәu'aisәtәup	n. 放射性同位素	[化] 放射性同位素
@@ -480,7 +480,7 @@ radiotronic	10	,reidiәu'trɔnik	辐射波频操作的
 radioulnar	10	,reidiәj'ʌlnә(r)	a. 桡尺骨的
 radiovision	10	'reidiәu,viʒәn	n. (无线)电视	[电] 无线电视
 radish	6	'rædiʃ	n. 小萝卜
-radishes	10	ˈrædɪʃiz	n. （做色拉用的）小萝卜( radish的复数形式 )
+radishes	6	ˈrædɪʃiz	n. （做色拉用的）小萝卜( radish的复数形式 )
 radist	10	'reidist	无线电导航系统, 无线电测距
 radium	8	'reidiәm	n. 镭	[化] 镭Ra
 radiumization	10	,reidiәmai'zeiʃәn; -mi'z-	n. 镭(射线)治疗
@@ -516,19 +516,19 @@ raffinator	10	'ræfineitә	单动盘磨机
 raffing	10	ræf	n. = riffraff；[英国方言]废料；垃圾
 raffish	8	'ræfiʃ	a. 名誉不好的, 无赖的, 卑鄙的, 俗艳的
 raffle	5	'ræfl	n. 抽彩售货, 废物	vt. 抽彩售货	vi. 抽彩
-raffled	10	ˈræfld	v. 以抽彩方式售（物）( raffle的过去式和过去分词 )
-raffles	10	ˈræflz	n. 抽彩售物( raffle的名词复数 )	v. 以抽彩方式售（物）( raffle的第三人称单数 )
-raffling	10	ˈræflɪŋ	v. 以抽彩方式售（物）( raffle的现在分词 )
+raffled	5	ˈræfld	v. 以抽彩方式售（物）( raffle的过去式和过去分词 )
+raffles	5	ˈræflz	n. 抽彩售物( raffle的名词复数 )	v. 以抽彩方式售（物）( raffle的第三人称单数 )
+raffling	5	ˈræflɪŋ	v. 以抽彩方式售（物）( raffle的现在分词 )
 rafiq	8		n. (Rafiq)人名；(伊朗、阿富、巴基、阿拉伯、阿塞)拉菲克
 rafraichometer	10	,ræfrei'tʃɔmitә	体温表
 raft	5	ræft	n. 筏, 救生筏, 大量	vi. 乘筏	vt. 筏运, 制成筏
 raft bridge	5		浮桥
 raft foundation	5	rɑ:ft faunˈdeiʃən	木筏基础; 满堂基础
-rafted	10	rɑːft	n. 筏；救生艇；（美）大量	vt. 筏运；制成筏	vi. 乘筏	n. (Raft)人名；(匈、瑞典)拉夫特
+rafted	5	rɑːft	n. 筏；救生艇；（美）大量	vt. 筏运；制成筏	vi. 乘筏	n. (Raft)人名；(匈、瑞典)拉夫特
 rafter	5	'ræftә	n. 椽, 筏夫	vt. 装椽于
-raftered	10	'rɑ:ftәd	a. 用椽建筑的, 椽在天花板上显现的
-rafting	7	'rɑ:ftiŋ	筏运
-rafts	10	rɑ:fts	n. 木筏( raft的名词复数 ); 橡皮艇; 充气船; 大量
+raftered	5	'rɑ:ftәd	a. 用椽建筑的, 椽在天花板上显现的
+rafting	5	'rɑ:ftiŋ	筏运
+rafts	5	rɑ:fts	n. 木筏( raft的名词复数 ); 橡皮艇; 充气船; 大量
 raftsman	10	'ræftsmәn	n. 撑筏者
 raftsmen	10	'rɑ:ftsmən	n. 撑筏者( raftsman的名词复数 )
 rag	4	ræg	n. 碎布, 抹布, 碎片, 碎屑, 少量, 破旧衣服	vt. 责骂, 揶揄, 戏弄	vi. 喧闹
@@ -544,38 +544,38 @@ rag wheel	4		布抛光轮
 raga	9	'rɑ:ɡә	n. 拉格（印度教的一种传统曲调）
 ragabash	10	'ræ^әbæʃ	n. <英方> = riffraff
 ragamuffin	9	'rægә.mʌfin	n. 衣衫褴褛的人, 寒酸样子的孩子
-ragamuffins	10	ˈræɡəˌmʌfinz	n. 衣裳褴褛的而又肮脏的人（尤指儿童）( ragamuffin的复数形式 )
+ragamuffins	9	ˈræɡəˌmʌfinz	n. 衣裳褴褛的而又肮脏的人（尤指儿童）( ragamuffin的复数形式 )
 ragas	10	ˈrɑ:ɡəz	n. 拉格（印度教的一种传统曲调）( raga的复数形式 )
 ragazza	10	rɑ:'^ɑ:ttsɑ:	n. <意>女孩, 女郎(中等阶层的)
 ragbag	8	'rægbæg	n. 装碎布的袋
-ragbags	10	'rægbæg	n. 装破布的袋
+ragbags	8	'rægbæg	n. 装破布的袋
 rage	3	reidʒ	n. 愤怒, 情绪激动, 狂暴	vi. 大怒, 狂吹, 流行
 rage itself out	3		(暴风雨等)肆虐后平息
 rageful	10	'reidʒfjl	a. 狂怒的, 盛怒的
-rages	10	reidʒz	n. 狂怒, 盛怒( rage的名词复数 )
+rages	3	reidʒz	n. 狂怒, 盛怒( rage的名词复数 )
 ragga	10	ˈrægə	n. <主英>雷格乐（一种快节奏舞曲）
-ragged	5	'rægid	a. 衣衫褴褛的, 参差不齐的, 不协调的, 粗糙的, 刺耳的
-ragged edge	5		参差不齐的边, 边缘
-ragged robin	5	ˈræɡid ˈrɔbɪn	n. 仙翁花
+ragged	4	'rægid	a. 衣衫褴褛的, 参差不齐的, 不协调的, 粗糙的, 刺耳的
+ragged edge	4		参差不齐的边, 边缘
+ragged robin	4	ˈræɡid ˈrɔbɪn	n. 仙翁花
 raggedly	8	'ræɡɪdlɪ	adv. 破烂地, 粗糙地
 raggedness	10	ˊrægidnis	n. 破烂;粗糙;崎岖
 raggedy	8	'ræ^idi	a. 有些破的, 有些参差不齐的, 有些刺耳的
 ragger	10	'ræ^ә	n. (英)(非正式)恶作剧者, 捣蛋鬼, (美)(非正式)新闻记者
 raggiatura	10	,ræ^i'ætәrә	强陆风
 raggie	10	'ræ^i:	n. 非常亲密的朋友
-ragging	9	'ræ^iŋ	[口]欺负, 开玩笑, 恶作剧, (学生的)胡闹
+ragging	4	'ræ^iŋ	[口]欺负, 开玩笑, 恶作剧, (学生的)胡闹
 raggle	10	'ræ^l	n. (尤指屋檐下的)(石)水槽
 raggle-taggle	10	'rægl'tægl	a. 杂乱的
 raggy	9	'ræ^i	a. <方>= ragged
 ragi	10	'rægi	n. 鸭脚粟
-raging	6	'reidʒiŋ	a. 愤怒的, 狂暴的, 猛烈的, 使极痛的
+raging	3	'reidʒiŋ	a. 愤怒的, 狂暴的, 猛烈的, 使极痛的
 ragingly	10	ˊreidʒiŋli	adv. 发狂地
 ragis	10	'rɑːgiː	n. 鸭脚稗
 raglan	9	'ræglәn	n. 套袖大衣
 ragman	10	'rægmæn	n. 收买破烂的人
 ragout	8	ræ'gu:	n. 五香菜炖肉片
 ragpicker	10	'rægpikә	n. 拾破烂的人
-rags	10	ræɡz	n. 破旧衣服; 破布( rag的名词复数 ); 碎布; 破旧衣服; （质量差的）报纸
+rags	4	ræɡz	n. 破旧衣服; 破布( rag的名词复数 ); 碎布; 破旧衣服; （质量差的）报纸
 rags-to-riches	10	'ræɡzt'ər'ɪtʃɪz	贫穷到富裕的；白手起家的
 ragstone	10	'ræ^stәun	质地粗糙的岩石
 ragtag	8	'rægtæg	n. 群氓, 贱民, 乌合之众
@@ -593,8 +593,8 @@ rai	9		abbr. 随机存取及查询（random access and inquiry）
 raia	10	'rɑ:jә,'raiә	n. 非伊斯兰教徒的土耳其人
 raid	3	reid	n. 袭击, 突袭, 搜捕	v. 奇袭, 搜捕	[计] 廉价磁盘冗余阵列
 raider	5	'reidә	n. 奇袭者, 侵入者	[法] 袭击者, 侵入者, 劫掠商船的武装快船
-raiders	10	ˈreidəz	n. 进行袭击、抢劫或搜查的人, 进行突袭的舰队、飞机等( raider的复数形式 )
-raiding	8		vi. 对…进行突然袭击（raid的现在分词形式）
+raiders	5	ˈreidəz	n. 进行袭击、抢劫或搜查的人, 进行突袭的舰队、飞机等( raider的复数形式 )
+raiding	3		vi. 对…进行突然袭击（raid的现在分词形式）
 rail	2	reil	n. 横杆, 围栏, 栏杆, 铁轨, 扶手, 秧鸡	vt. 以横木围栏, 给...铺铁轨	vi. 责骂, 抱怨
 rail against	2		责骂,挑剔,抱怨
 rail at	2		责骂,挑剔,抱怨
@@ -611,22 +611,22 @@ railboat	10	'reilbәut	石英舟
 railbus	10	'reilbʌs	n. 有轨(公共)汽车
 railcar	8	'reilkɑ:	n. 有轨机动车
 railcard	9	ˈreɪlkɑ:d	n. 火车优惠购票卡
-railcards	10	'reilkɑ:d	n. （英）铁路卡；火车车票证
-railcars	10	'reɪlkɑː	n. 气动车, 轨道车
+railcards	9	'reilkɑ:d	n. （英）铁路卡；火车车票证
+railcars	8	'reɪlkɑː	n. 气动车, 轨道车
 railchair	10	'reiltʃeә(r)	n. (铁道)轨座
-railed	9		vi. 责备（rail的过去式与过去分词形式）
+railed	2		vi. 责备（rail的过去式与过去分词形式）	n. 横杆, 围栏, 栏杆, 铁轨, 扶手, 秧鸡	vt. 以横木围栏, 给...铺铁轨	vi. 责骂, 抱怨
 railer	10	'reilә	n. 斥责者, 骂人者	[计] 报尾
 railex	10	'reileks	快邮, 快运
 railfan	10	'reilfæn	n. <英>(对铁路运作及铁路模型等兴趣浓烈的)铁路迷
 railhead	9	'reilhed	n. 铁路末站, 铁路线的终点, 铁路线的起点
 railing	5	'reiliŋ	n. 扶手, 栏杆, 抱怨	[电] 高重回率的雷达脉冲排挤
-railings	10	'reɪlɪŋz	n. 栏杆( railing的复数形式 ); 由横木做成的篱笆; 栅; 栅栏
+railings	5	'reɪlɪŋz	n. 栏杆( railing的复数形式 ); 由横木做成的篱笆; 栅; 栅栏
 raillery	8	'reilәri	n. 戏谑, 逗趣
 railroad	3	'reilrәud	n. 铁路, 铁路公司	vt. 铺设铁路, 用铁路运输	vi. 在铁路工作
 railroad bed	3	ˈreilrəud bed	铁路路基
 railroad bridge	3		铁路桥梁
 railroad car	3		有轨电车
-railroad crossing	4		= level crossing
+railroad crossing	3		= level crossing
 railroad flat	3	ˈreilrəud flæt	纵长排列的一套狭窄的公寓房间（如一排列车车厢）
 railroad line	3	ˈreilrəud lain	铁路线
 railroad station	3	ˈreilrəud ˈsteiʃən	火车站
@@ -634,8 +634,8 @@ railroad terminal	4	ˈreilrəud ˈtə:minəl	铁路终点站，枢纽站
 railroad tie	3	ˈreilrəud tai	铁路轨枕
 railroad track	3	ˈreilrəud træk	铁路轨道
 railroadiana	10	,reilrәjdi'ɑ:nә,-'ænә	n. 铁路文献
-railroading	10	'reil,rәjdiŋ	n. 铁路修筑, 铁路经营
-railroads	10	ˈreilrəudz	n. 铁路, 铁道( railroad的名词复数 ); 铁路系统	v. 铁路, 铁道( railroad的第三人称单数 ); 铁路系统
+railroading	3	'reil,rәjdiŋ	n. 铁路修筑, 铁路经营
+railroads	3	ˈreilrəudz	n. 铁路, 铁道( railroad的名词复数 ); 铁路系统	v. 铁路, 铁道( railroad的第三人称单数 ); 铁路系统
 railsplitter	10	'reil,splitә(r)	n. 劈木编篱者
 railway	2	'reilwei	n. 铁路, 轨道	[经] 铁路
 railway car	2		铁路车厢
@@ -650,7 +650,7 @@ railway-station	10	'reilwei'steiʃən	n. 火车站
 railwayac	10	'reilwei,æk	n. <英>(对铁路运作及铁路模型等兴趣浓烈的)铁路迷
 railwayed	10	'reilweid	a. <主英>有铁路的
 railwayman	7	'reilweimæn	n. 铁路职工
-railways	10	'reɪlweɪz	n. 铁路, 铁道( railway的复数形式 ); 铁路系统
+railways	2	'reɪlweɪz	n. 铁路, 铁道( railway的复数形式 ); 铁路系统
 railworker	10	'reɪl,wɜːkə	n. 铁路职工
 raiment	9	'reimәnt	n. 衣服
 rain	2	rein	n. 雨, 下雨, 雨天	vi. 下雨	vt. 使大量落下
@@ -669,7 +669,7 @@ rain gauge	4	'rein^eidʒ	n. 雨量测量器
 rain gear	3	rein ɡiə	雨具
 rain glass	2		晴雨表
 rain influence on	2		对…施加影响
-rain making	4		人工降雨
+rain making	2		人工降雨
 rain man	2		雨人/手足情未了（美国电影名）
 rain off	2		因下雨而取消…
 rain on	2		雨点般落在…上面;纷纷落在…头上
@@ -694,19 +694,19 @@ rainbow perch	4		un. 虹鲈
 rainbow shower	4	ˈreinbəu ˈʃauə	虹光花
 rainbow trout	4	ˈreinbəu traʊt	n. 虹鳟鱼
 rainbowed	10	'reɪnbəʊ	n. 彩虹；五彩缤纷的排列；幻想	a. 五彩缤纷的；彩虹状的	vt. 使呈彩虹状；如彩虹般装饰	vi. 呈彩虹状
-rainbows	10	ˈreinbəuz	n. 彩虹( rainbow的复数形式 )
+rainbows	4	ˈreinbəuz	n. 彩虹( rainbow的复数形式 )	n. 彩虹	a. 五彩缤纷的
 rainbox	10	ˊreinbɒks	n. 雨声的拟音盒
 raincape	10	'reinkeip	n. 雨披
 raincoat	6	'reinkәut	n. 雨衣
-raincoats	10	ˈreinkəuts	n. 雨衣( raincoat的复数形式 )
+raincoats	6	ˈreinkəuts	n. 雨衣( raincoat的复数形式 )	n. 雨衣
 raindrop	7	'reindrɒp	n. 雨滴, 雨点
-raindrops	10	'reɪndrɒps	n. 雨点, 雨滴( raindrop的复数形式 )
+raindrops	7	'reɪndrɒps	n. 雨点, 雨滴( raindrop的复数形式 )
 raine	8		雷恩（人名）
 rainer	8	'reinә	n. 人工降雨装置；喷灌装置
 rainey	8		n. (Rainey)人名；(英)雷尼
 rainfall	5	'reinfɒ:l	n. 降雨, 降雨量	[经] 降雨量
 rainforest	5	'rein'fɔrist	[生态]雨林
-rainforests	10	ˈreinfɔrists	n. （热带）雨林( rainforest的复数形式 )
+rainforests	5	ˈreinfɔrists	n. （热带）雨林( rainforest的复数形式 )
 raingraph	10	'rein^rɑ:f	等降雨曲线图, 雨量图
 raingun	10	'reingʌn	远射程人工降雨器, 喷雨枪
 rainhat	10	ˊreinhæt	n. 防雨帽
@@ -720,7 +720,7 @@ rainproof	10	'rein'pru:f	a. 防雨的	n. 雨衣, 雨披
 rainspout	10	'reinspaut	n. 水落管
 rainsquall	10	'reinskwɔ:l	n. 暴风雨
 rainstorm	7	'reinstɒ:m	n. 雨暴
-rainstorms	10	ˈreɪnˌstɔ:mz	n. 暴风雨, 大暴雨( rainstorm的复数形式 )
+rainstorms	7	ˈreɪnˌstɔ:mz	n. 暴风雨, 大暴雨( rainstorm的复数形式 )
 rainsuit	10	'reɪnsu:t	n. 有帽的雨衣
 raintight	10	'reintait	a. 不漏雨的
 rainwater	6	'reinwɒ:tә	n. 雨水
@@ -759,12 +759,12 @@ raise the siege	4		解除围困
 raise the standard	1		揭竿而起,高举义旗
 raise up	1	reiz ʌp	举起
 raise up seed	2		繁殖后代
-raised	4	reizd	a. 凸起的, 浮雕的, 发酵的	[医] 隆起的
+raised	1	reizd	a. 凸起的, 浮雕的, 发酵的	[医] 隆起的
 raised ranch	4		双层平房
 raiser	7	'reizә	n. 提高者, 饲养者, 招募者
 raisin	5	'reizn	n. 葡萄干
-raising	5	'reiziŋ	[机] 起油
-raisins	10	'reɪzɪnz	n. 葡萄干( raisin的复数形式 )
+raising	1	'reiziŋ	[机] 起油
+raisins	5	'reɪzɪnz	n. 葡萄干( raisin的复数形式 )	n. 葡萄干
 raison	9		[人名] [英格兰人姓氏] 雷森绰号, 有才智者, 来源于中世纪英语、古法语, 含义是“推论, 智能”(reasoning
 raisonne	10	'reɪzɒn	a. 合理排列的, 按系统排列的
 raisonneur	10	,rezɔ'n\\\\:(r)	n. 说教者(指戏剧或小说中担任评论、说教、 解说的角色)
@@ -777,15 +777,15 @@ rajasthan	9	,rɑ:dʒә'stɑ:n	拉贾斯坦邦[印度邦名]
 rajiv	8		n. (Rajiv)人名；(印)拉吉夫
 rake	5	reik	n. 耙子, 钱耙, 斜度, 浪子	v. 搜索, 掠过, (用耙子)耙, (使)倾斜
 rake-off	10	'reikɔf	n. 分赃, 佣金, 回扣	[法] 佣月, 回扣
-raked	8	reɪkt	v. 搜索( rake的过去式和过去分词 ); 以耙子耙平（泥土等）; 用耙子把…耙在一起; （翻阅旧记录、文件等以）搜寻事实等
+raked	5	reɪkt	v. 搜索( rake的过去式和过去分词 ); 以耙子耙平（泥土等）; 用耙子把…耙在一起; （翻阅旧记录、文件等以）搜寻事实等
 rakee	10	rɑ:'ki:,'ræki	n. 葡萄酒, 梅酒
 rakehell	10	'reikhel	n. 浪子, 放荡者
 rakehelly	10	reɪk'helɪ	a. 放荡的, 无赖的
 raker	10	'reikә	n. 耙地机, 用耙子耙的人
 rakery	10	'reɪkərɪ	n. 流氓行为；放荡；道德败坏
-rakes	10	reiks	n. 耙子( rake的名词复数 ); 放荡的男人, 舞台等的倾斜度,	v. 搜索( rake的第三人称单数 ); 以耙子耙平（泥土等）; 用耙子把…耙在一起; （翻阅旧记录、文件等以）搜寻事实等
+rakes	5	reiks	n. 耙子( rake的名词复数 ); 放荡的男人, 舞台等的倾斜度,	v. 搜索( rake的第三人称单数 ); 以耙子耙平（泥土等）; 用耙子把…耙在一起; （翻阅旧记录、文件等以）搜寻事实等
 raki	9	rɑ:'ki:,'ræki	n. 葡萄酒, 梅酒
-raking	8	'reikiŋ	n. 用耙子扒垄；侧面进针；粗筛
+raking	5	'reikiŋ	n. 用耙子扒垄；侧面进针；粗筛
 rakish	8	'reikiʃ	a. 轻快的, 潇洒的, 放荡的
 rakishly	9	'reikiʃli	adv. 外形灵巧地；浪荡地
 ral	10	ræl	n. (Ral)人名；(缅)拉；(朝)辣；(俄)拉尔	abbr. 卢瑟福实验室（Rutherford Appleton Laboratory）
@@ -795,15 +795,15 @@ rallentando	10	rælen'tændәu	adv. 逐渐缓慢地	a. [乐] 逐渐缓慢的
 ralli	10	'ræli	car(t) 拉利马车(一种可坐4人的两轮轻便马车)
 rallicar	10	'rælikɑ:, -kɑ:t	n. 四人座的小型二轮马车
 rallicart	10	'rælikɑ:, -kɑ:t	n. 四人座的小型二轮马车
-rallied	10	ˈrælid	v. 恢复( rally的过去式和过去分词 ); 价格回升; 集合起来; 嘲笑
-rallies	10	ˈræliz	n. 集会( rally的名词复数 ); [网球、羽毛球]连续对打; 公路汽车赛; （精神等方面）振作	v. 恢复( rally的第三人称单数 ); 价格回升; 集合起来; 嘲笑
+rallied	4	ˈrælid	v. 恢复( rally的过去式和过去分词 ); 价格回升; 集合起来; 嘲笑
+rallies	4	ˈræliz	n. 集会( rally的名词复数 ); [网球、羽毛球]连续对打; 公路汽车赛; （精神等方面）振作	v. 恢复( rally的第三人称单数 ); 价格回升; 集合起来; 嘲笑
 ralliform	10	'rælifɔ:m	a. (鸟)似秧鸡的
 rally	4	'ræli	n. 重振旗鼓, 集合, 群众集会, 跌停回升	v. 重整旗鼓, 集合, 恢复精神, 团结, 挖苦, 嘲笑
 rally around	4		(或 round, to)；(使)团结(或聚集)起来：
 rally round	4		在困难时前来帮助某人
 rallycross	10	ˈrælikrɒs	n. 汽车拉力赛
 rallye	10	ˊræli	n. 长距离赛车
-rallying	7	ˈræliɪŋ	v. 恢复( rally的现在分词 ); 价格回升; 集合起来; 嘲笑
+rallying	4	ˈræliɪŋ	v. 恢复( rally的现在分词 ); 价格回升; 集合起来; 嘲笑
 rallyingly	10	'ræliŋli	adv. 嘲笑地
 rallyist	10	'ræliist	n. 参加汽车竞赛者
 rallyman	10	'rælimæn	n. 参加公路汽车赛的人
@@ -826,10 +826,10 @@ ramapithecine	10	,rɑ:mә'piθәsain, -si:n	a. 腊玛古猿的
 ramate	10	'reimeit	a. 有分枝的, 分枝的
 rambert	9		n. (Rambert)人名；(英)兰伯特；(法)朗贝尔；(德)兰贝特
 ramble	7	'ræmbl	n. 漫步, 随笔	vi. 漫步, 漫谈, 漫游, 蔓延	vt. 闲逛于
-rambled	10	ˈræmbəld	v. （无目的地）漫游( ramble的过去式和过去分词 ); （喻）漫谈; 扯淡; 长篇大论
+rambled	7	ˈræmbəld	v. （无目的地）漫游( ramble的过去式和过去分词 ); （喻）漫谈; 扯淡; 长篇大论
 rambler	6	'ræmblә	n. 漫步者, 蔓生植物
-ramblers	10	ˈræmbləz	n. 漫步者, 漫谈者( rambler的复数形式 ); 攀缘蔷薇
-rambles	10	ˈræmbəlz	v. （无目的地）漫游( ramble的第三人称单数 ); （喻）漫谈; 扯淡; 长篇大论
+ramblers	6	ˈræmbləz	n. 漫步者, 漫谈者( rambler的复数形式 ); 攀缘蔷薇
+rambles	7	ˈræmbəlz	v. （无目的地）漫游( ramble的第三人称单数 ); （喻）漫谈; 扯淡; 长篇大论
 rambling	6	'ræmbliŋ	a. 漫步的, 布局零乱的, 散漫的
 rambo	8	'ræmbəu	n. 蓝博（电影第一滴血男主角名）
 rambunctious	7	ræm'bʌŋkʃәs	a. 粗暴的, 难控制的, 喧闹的
@@ -839,7 +839,7 @@ ramed	10	ræm	n. 【计算机】随机存取存储[参较ROM]；[复数] RAMs �
 ramee	10	'ræmi, 'rei-	n. 苎麻
 ramekin	8	'ræmikin	n. 小干酪蛋糕
 ramellus	10	'ræmәlәs	a. 小枝的	n. 中脉残(姬蜂总科的前翅)
-ramen	10	'rɑːmen	n. 拉面；面条
+ramen	8	'rɑːmen	n. 拉面；面条
 rament	10	'rəmənt	气质激素说
 ramentaceous	10	rəmen'teɪʃjəs	被鳞秕的
 rameous	10	'ræmiәs	枝的
@@ -852,19 +852,19 @@ ramie	9	'ræmi, 'rei-	n. [植]苎麻,（纺织等用的）苎麻纤维
 ramiferous	10	ræ'mifәrәs	具枝的
 ramificate	10	ræ'mifikit	分枝的
 ramification	5	.ræmifi'keiʃәn	n. 分枝, 分叉, 枝状物, 支脉, 支流, 衍生物	[医] 分支, 支状分布
-ramifications	10	ˌræməfɪˈkeɪʃənz	n. 结果, 后果( ramification的复数形式 )
-ramified	10	'ræmifaid	分歧的, 有分枝的
-ramifies	10	ˈræməˌfaɪz	v. 使分枝, 使分叉( ramify的第三人称单数 ); 成枝杈状
+ramifications	5	ˌræməfɪˈkeɪʃənz	n. 结果, 后果( ramification的复数形式 )
+ramified	9	'ræmifaid	分歧的, 有分枝的
+ramifies	9	ˈræməˌfaɪz	v. 使分枝, 使分叉( ramify的第三人称单数 ); 成枝杈状
 ramiflory	10	ræmi'flɔ:ri	枝花
 ramiform	10	'ræmi,fɔ:m	a. 枝状的, 有分枝的
 ramify	9	'ræmifai	v. (使)分枝, (使)分叉, (使)成枝岔状
-ramifying	10	ræmɪ'faɪɪŋ	v. 使分枝, 使分叉( ramify的现在分词 ); 成枝杈状
+ramifying	9	ræmɪ'faɪɪŋ	v. 使分枝, 使分叉( ramify的现在分词 ); 成枝杈状
 ramigenous	10	ræ'midʒәnәs	生枝的
 ramillary	10	'ræmilәri	成短枝的
 ramin	10	ræ'miːn	n. 拉明（男子名）；东南亚棱柱木；白木（生长在东南亚的热带硬木树）
 ramirez	9		拉米雷斯	拉米雷兹
 ramjet	8	'ræmdʒet	n. 冲压式喷气发动机
-rammed	9	'ræmd	v. 夯实（土等）( ram的过去式和过去分词 ); 猛撞; 猛压; 反复灌输
+rammed	4	'ræmd	v. 夯实（土等）( ram的过去式和过去分词 ); 猛撞; 猛压; 反复灌输
 rammel	10	'ræməl	松石
 rammer	10	'ræmә	n. 撞槌, 推弹器	[机] 捣砂锤
 rammish	10	'ræmiʃ	a. 像公羊的, 淫荡好色的, 膻气强烈的
@@ -879,27 +879,27 @@ ramous	10	'reimәs	a. 多枝的, 分枝的
 ramp	4	ræmp	n. 斜坡, 坡道, 敲诈	vi. 狂跳乱撞, 乱冲, 敲诈, 蔓延	vt. 使有斜面, 敲诈
 ramp-up	10	'ræmp'ʌp	上升; 提升
 rampage	6	'ræmpeidʒ	n. 乱闹, 乱冲, 暴跳	vi. 乱闹, 狂暴
-rampaged	10	ˈræmˌpeɪdʒd	v. （因兴奋或愤怒而）乱跑, 乱冲( rampage的过去式和过去分词 )
+rampaged	6	ˈræmˌpeɪdʒd	v. （因兴奋或愤怒而）乱跑, 乱冲( rampage的过去式和过去分词 )
 rampageous	10	ræm'peidʒәs	a. 乱闹的, 粗暴的, 狂暴的
-rampages	10	ˈræmˌpeɪdʒz	n. （在街上）橫冲直撞, 撒野( rampage的名词复数 )	v. （因兴奋或愤怒而）乱跑, 乱冲( rampage的第三人称单数 )
-rampaging	8	ˈræmˌpeɪdʒɪŋ	v. （因兴奋或愤怒而）乱跑, 乱冲( rampage的现在分词 )
+rampages	6	ˈræmˌpeɪdʒz	n. （在街上）橫冲直撞, 撒野( rampage的名词复数 )	v. （因兴奋或愤怒而）乱跑, 乱冲( rampage的第三人称单数 )
+rampaging	6	ˈræmˌpeɪdʒɪŋ	v. （因兴奋或愤怒而）乱跑, 乱冲( rampage的现在分词 )
 rampancy	10	'ræmpәnsi	n. 猖獗, 蔓生	[法] 过激, 猖獗, 猖狂
 rampant	5	'ræmpәnt	a. 猖獗的, 蔓生的, 猛烈的, 跃立作扑击状的
 rampantly	9	'ræmpəntlɪ	adv. 粗暴地, 猖獗的
 rampart	7	'ræmpɑ:t	n. 垒, 壁垒, 防御土墙	vt. 用壁垒围绕, 防卫, 守卫
 ramparted	10	'ræmpɑ:t	n. 壁垒；垒；防御土墙	vt. 用壁垒围绕；防卫
 ramparting	10	'ræmpɑ:t	n. 壁垒；垒；防御土墙	vt. 用壁垒围绕；防卫
-ramparts	10	ˈræmˌpɑ:ts	n. （城堡等周围宽阔的）防御土墙( rampart的复数形式 ); 防御, 保护
-ramped	9	ræmpt	v. 土堤斜坡( ramp的过去式和过去分词 ); 斜道; 斜路; （装车或上下飞机的）活动梯
+ramparts	7	ˈræmˌpɑ:ts	n. （城堡等周围宽阔的）防御土墙( rampart的复数形式 ); 防御, 保护
+ramped	4	ræmpt	v. 土堤斜坡( ramp的过去式和过去分词 ); 斜道; 斜路; （装车或上下飞机的）活动梯
 rampike	10	'ræmpaik	n. 死树, 枯树
-ramping	10	ræmpɪŋ	v. 土堤斜坡( ramp的现在分词 ); 斜道; 斜路; （装车或上下飞机的）活动梯
+ramping	4	ræmpɪŋ	v. 土堤斜坡( ramp的现在分词 ); 斜道; 斜路; （装车或上下飞机的）活动梯
 rampion	10	'ræmpiәn	n. 匍匐风铃草
 rampiston	10	'ræm,pistәn	压力机活塞
-ramps	10	ræmps	abbr. resources allocation and multiproject scheduling 资源分配和多项目的	n. 土堤斜坡( ramp的名词复数 ); 斜道; 斜路; （装车或上下飞机的）活动梯	v. 土堤斜坡( ramp的第三人称单数 ); 斜道; 斜路; （装车或上下飞机的）活动梯
+ramps	4	ræmps	abbr. resources allocation and multiproject scheduling 资源分配和多项目的	n. 土堤斜坡( ramp的名词复数 ); 斜道; 斜路; （装车或上下飞机的）活动梯	v. 土堤斜坡( ramp的第三人称单数 ); 斜道; 斜路; （装车或上下飞机的）活动梯
 rampton	8		n. (Rampton)人名；(英)兰普顿
 ramrod	8	'ræmrɒd	n. 输弹机, 死板的人	a. 笔直的, 生硬的
 ramrodding	10	ˈræmrɔdɪŋ	v. 推弹杆，严厉的负责人( ramrod的现在分词 ); 严厉的，生硬的
-ramrods	10	ˈræmrɔdz	n. 推弹杆, 严厉的负责人( ramrod的复数形式 )	v. 推弹杆, 严厉的负责人( ramrod的第三人称单数 ); 严厉的, 生硬的
+ramrods	8	ˈræmrɔdz	n. 推弹杆, 严厉的负责人( ramrod的复数形式 )	v. 推弹杆, 严厉的负责人( ramrod的第三人称单数 ); 严厉的, 生硬的
 ramsay	5	'ræmzi	拉姆齐(①姓氏 ②Sir William, 1852-1916, 英国化学家, 氦的发现者, 曾获1904年诺贝尔化学奖)
 ramsayite	10	'ræmzi,ait	褐硅钠钛矿
 ramsbottom	9		n. (Ramsbottom)人名；(英)拉姆斯博顿
@@ -912,7 +912,7 @@ ramstam	10	'ræmstæm	a. 固执的, 任性的	adv. 固执地,任性地	n. 固执
 ramular	10	'ræmjulә	小枝的
 ramuli	10	rəm'jʊli:	小分支
 ramulose	10	'ræmju,lәus	a. 多小枝的
-ran	10	ræn	run的过去式
+ran	1	ræn	run的过去式	n. 跑, 赛跑, 奔跑, 奔跑的路程, 趋向, 流出, 运转时间, 连续	vi. 跑, 奔跑, 跑步, 赛跑, 竞赛, 行驶, 运转, 进行, 蔓延	vt. 使跑, 参赛, 追究, 驾驶, 开动, 管理, 经营, 使流出, 运行
 rana	9		[医] 蛙属
 ranald	8		n. (Ranald)人名；(英)拉纳尔德(男子教名Ronald的变体)
 ranber	10	'rænbә	薄层腐殖质土
@@ -926,10 +926,10 @@ ranchera	8	'rɑ:ntʃərə	n. 一种传统的西班牙乡土音乐
 rancheria	9	,ræntʃә'ri:ә	n. 大牧场工人住屋, 大农场工人住屋
 rancherie	10	'rɑ:ntʃәri; 'ræn-	n. <加拿大>(加拿大西部的)(印第安人) 居留地
 ranchero	8	ræn'tʃeәrәu	n. 大农场经营者, 牧场工人
-ranchers	10	ˈræntʃəz	n. 大农场主( rancher的复数形式 )
-ranches	10	rɑ:ntʃiz	n. <美>大农场, （兼种果树, 养鸡等的）大牧场( ranch的名词复数 )
+ranchers	5	ˈræntʃəz	n. 大农场主( rancher的复数形式 )	n. 大农场经营者, 牧场工人
+ranches	4	rɑ:ntʃiz	n. <美>大农场, （兼种果树, 养鸡等的）大牧场( ranch的名词复数 )
 ranchette	9	,ræn'tʃet	n. 小牧场, 小农场
-ranching	6	ˈrɑ:ntʃɪŋ	n. 经营大牧场
+ranching	4	ˈrɑ:ntʃɪŋ	n. 经营大牧场
 ranchman	10	'rɑ:ntʃmæn; 'ræn-	n. 大农场经营者, 牧场工人
 rancho	8	'ræntʃәu	n. 牧人, (农场工人住的)棚屋, 牧场
 ranchos	10	ˈræntʃəuz	n. 大牧场（或大农场）工人住的棚屋( rancho的名词复数 )
@@ -958,12 +958,12 @@ randomization	7	,rændәmai'zeiʃәn; -mi'z-	[计] 随机性	[化] 随机化; �
 randomize	7	'rændәmaiz	vt. 使随机化	[计] 随机化
 randomized	7		a. 随机化的, 随机的
 randomizer	10	'rændәmaizә(r)	n. 随机性发生器[程序]
-randomizes	10	ˈrændəmaiziz	v. 使随机化, 完全打乱, （使）作任意排列( randomize的第三人称单数 )
+randomizes	7	ˈrændəmaiziz	v. 使随机化, 完全打乱, （使）作任意排列( randomize的第三人称单数 )
 randomly	4		adv. 偶然, 胡乱, 无目的, 任意, 随便, 任取, 无规则, 机遇, 胡乱地, 任意地, 随便地	[计] 随机地
 randomness	7		[计] 随机性
 randy	7	'rændi	a. 喧闹的, 大声的, 好色的	n. 粗鲁悍妇, 莽汉
 ranee	10	rɑ:'ni:	n. 女邦主, 王后
-rang	10	ræŋ	ring的过去式
+rang	2	ræŋ	ring的过去式	n. 环, 环形物, 拳击场, 戒指, 角逐, 小集团, 铃声, 钟声, 声调	vt. 包围, 套住, 按铃, 敲钟	vi. 成环形, 响, 鸣, 按铃, 敲钟, 回响
 rangatira	10	,ræŋ^ә'tiәrә	n. <新西兰>兰格蒂勒(指毛利人的首领或酋长)
 range	1	'reindʒ	n. 排, 行, 山脉, 范围, 行列, 射程	vt. 排列, 归类于, 使并列, 放牧	vi. 平行, 延伸, 漫游	[计] 量程; 范围; 域; 距离
 range from	1	reindʒ frɔm	从…变化到…
@@ -986,7 +986,7 @@ rangers	10	ˈreindʒəz	n. 护林者( ranger的复数形式 ); <美>突击队员
 rangette	10	rein'dʒet	n. <美>小电灶,小煤气灶
 rangey	10	'reindʒi	a. 徘徊的, 喜欢漫游的, 有回旋余地的, 宽广的, 四肢和身体细长的
 rangiferoid	10	ræn'dʒifәrɔid	鹿角状分枝
-ranging	7	'reindʒiŋ	n. 距离修正, 广泛搜索
+ranging	1	'reindʒiŋ	n. 距离修正, 广泛搜索
 rangoon	8	ræŋ'^u:n	n. 仰光（缅甸首都）
 rangy	8	'reindʒi	a. 适于远行的, 广阔的, 四肢修长的
 rani	10	'rɑ:ni	n. 王妃；王侯夫人
@@ -1005,36 +1005,36 @@ rank past	3		列队前进,列队经过
 rank second to	3		位居…之下,次于…
 rank with	3		与…并列
 rank-and-file	10	'ræŋk'ændf'aɪl	a. 一般大众的
-ranked	6		vt.& vi. 排列, 使成横排（rank的过去式与过去分词形式）
+ranked	3		vt.& vi. 排列, 使成横排（rank的过去式与过去分词形式）
 ranker	9	'ræŋkә	n. 士兵, 出身行伍的军官
 rankin	8		n. (Rankin)人名；(英、葡、瑞典)兰金	兰金
-ranking	4	'ræŋkiŋ	n. 等级, 地位	a. 上级的, 头等的, 超群的
-rankings	10	'ræŋkɪŋz	n. 地位, 等级( ranking的复数形式 ); 某项体育运动的)最佳运动员排名表
+ranking	3	'ræŋkiŋ	n. 等级, 地位	a. 上级的, 头等的, 超群的
+rankings	3	'ræŋkɪŋz	n. 地位, 等级( ranking的复数形式 ); 某项体育运动的)最佳运动员排名表
 rankle	7	'ræŋkl	vi. 化脓, 怨恨	vt. 使怨恨
-rankled	10	ˈræŋkəld	v. （使）痛苦不已, （使）怨恨不已( rankle的过去式和过去分词 )
-rankles	10	ˈræŋkəlz	v. （使）痛苦不已, （使）怨恨不已( rankle的第三人称单数 )
-rankling	10	ˈræŋkəlɪŋ	v. （使）痛苦不已, （使）怨恨不已( rankle的现在分词 )
+rankled	7	ˈræŋkəld	v. （使）痛苦不已, （使）怨恨不已( rankle的过去式和过去分词 )
+rankles	7	ˈræŋkəlz	v. （使）痛苦不已, （使）怨恨不已( rankle的第三人称单数 )
+rankling	7	ˈræŋkəlɪŋ	v. （使）痛苦不已, （使）怨恨不已( rankle的现在分词 )
 rankly	10	'ræŋklɪ	adv. 繁茂地, 恶臭地
 rankness	10	'ræŋknɪs	n. 繁茂, 恶臭
 ransack	7	'rænsæk	vt. 到处搜索, 遍寻, 掠夺, 洗劫	[法] 洗劫, 抢劫, 掠夺
-ransacked	9	ˈrænˌsækt	v. 彻底搜查( ransack的过去式和过去分词 ); 抢劫, 掠夺
-ransacking	10	ˈrænˌsækɪŋ	v. 彻底搜查( ransack的现在分词 ); 抢劫, 掠夺
-ransacks	10	ˈrænˌsæks	v. 彻底搜查( ransack的第三人称单数 ); 抢劫, 掠夺
+ransacked	7	ˈrænˌsækt	v. 彻底搜查( ransack的过去式和过去分词 ); 抢劫, 掠夺
+ransacking	7	ˈrænˌsækɪŋ	v. 彻底搜查( ransack的现在分词 ); 抢劫, 掠夺
+ransacks	7	ˈrænˌsæks	v. 彻底搜查( ransack的第三人称单数 ); 抢劫, 掠夺
 ransom	6	'rænsәm	n. 赎金, 赎身, 赎回	vt. 赎, 赎身, 赎回, 勒索赎金
 ransome	8		[人名] [英格兰人姓氏] 兰塞姆取自父名, 来源于Rand↑1, 含义是“兰德之子”(son of Rand)
-ransomed	10	ˈrænsəmd	v. 付赎金救人, 赎金( ransom的过去式和过去分词 )
+ransomed	8	ˈrænsəmd	v. 付赎金救人, 赎金( ransom的过去式和过去分词 )
 ransomer	10	'rænsəmə	n. 要挟者, 索赎者
-ransoming	10	ˈrænsəmɪŋ	v. 付赎金救人, 赎金( ransom的现在分词 )
-ransoms	10	ˈrænsəmz	n. 付赎金救人, 赎金( ransom的名词复数 )	v. 付赎金救人, 赎金( ransom的第三人称单数 )
+ransoming	8	ˈrænsəmɪŋ	v. 付赎金救人, 赎金( ransom的现在分词 )
+ransoms	6	ˈrænsəmz	n. 付赎金救人, 赎金( ransom的名词复数 )	v. 付赎金救人, 赎金( ransom的第三人称单数 )
 ranson	9		n. (Ranson)人名；(法)朗松；(英)兰森
 rant	7	rænt	v. 咆哮, 痛骂	n. 咆哮, 大话
 rantan	10	'ræntæn	[俚]敲打声, 重击声, [美]喝酒吵闹
 rantankerous	10	ræn'tæŋkәrәs	a. 不怀好意的
-ranted	10	ræntid	v. 夸夸其谈( rant的过去式和过去分词 ); 大叫大嚷地以…说教; 气愤地)大叫大嚷; 不停地大声抱怨
+ranted	7	ræntid	v. 夸夸其谈( rant的过去式和过去分词 ); 大叫大嚷地以…说教; 气愤地)大叫大嚷; 不停地大声抱怨
 ranter	9	'ræntә	n. 喧嚣夸张地说话的人
-ranting	8	ræntɪŋ	v. 夸夸其谈( rant的现在分词 ); 大叫大嚷地以…说教; 气愤地)大叫大嚷; 不停地大声抱怨
+ranting	7	ræntɪŋ	v. 夸夸其谈( rant的现在分词 ); 大叫大嚷地以…说教; 气愤地)大叫大嚷; 不停地大声抱怨
 rantipole	10	'ræntipәjl	n. 顽童,粗野的人,泼妇	a. 喧闹的,粗野的,放荡的
-rants	10	rænts	n. 夸夸其谈( rant的名词复数 ); 大叫大嚷地以…说教; 气愤地)大叫大嚷; 不停地大声抱怨	v. 夸夸其谈( rant的第三人称单数 ); 大叫大嚷地以…说教; 气愤地)大叫大嚷; 不停地大声抱怨
+rants	7	rænts	n. 夸夸其谈( rant的名词复数 ); 大叫大嚷地以…说教; 气愤地)大叫大嚷; 不停地大声抱怨	v. 夸夸其谈( rant的第三人称单数 ); 大叫大嚷地以…说教; 气愤地)大叫大嚷; 不停地大声抱怨
 ranula	9	'rænjulә	[医] 舌下囊肿
 ranunculine	10	rә'nʌŋkjulain	毛茛碱
 ranunculus	10	rә'nʌŋkjælәs	n. 毛茛属植物
@@ -1054,9 +1054,9 @@ rapacity	9	rә'pæsiti	n. 抢夺, 贪欲, 贪婪	[法] 强取, 掠夺, 掠夺性
 rapamycin	10	rə'peɪmi:sɪn	纳巴霉素；雷怕霉素；雷帕霉素
 rape	3	reip	n. 抢夺, 掠夺, 强奸, 葡萄渣, 芸苔	vt. 掠夺, 抢夺, 强奸
 rape oil	3		菜油
-raped	8		vbl. 强暴
+raped	3		vbl. 强暴
 raper	9		[法] 强奸犯
-rapes	10	reips	n. 芸苔( rape的名词复数 ); 强奸罪; 强奸案; 肆意损坏	v. 以暴力夺取, 强夺( rape的第三人称单数 ); 强奸
+rapes	3	reips	n. 芸苔( rape的名词复数 ); 强奸罪; 强奸案; 肆意损坏	v. 以暴力夺取, 强夺( rape的第三人称单数 ); 强奸
 rapeseed	9	'reipsi:d	n. 油菜籽
 raphael	7	'reifl, 'ræfeil	n. 拉斐尔（姓氏）；拉斐尔（意大利画家、建筑学家）
 raphal	10	'ræfәl	脊的
@@ -1075,32 +1075,32 @@ rapide	10	ræ'pɪd	很快
 rapidity	7	rә'piditi	n. 迅速, 急速, 速度
 rapidly	2	'ræpidli	adv. 飞快地, 迅速地, 赶紧地
 rapido	10	'rɑ:pidәj	n. 快车
-rapids	7	ræpidz	n. 湍流；急流
+rapids	3	ræpidz	n. 湍流；急流
 rapier	8	'reipjә	n. 双刃长剑
 rapier-thrust	10	'reipiәθrʌst	n. 机智灵敏的对答
-rapiers	10	'reɪpɪəz	n. 轻剑( rapier的复数形式 )
+rapiers	8	'reɪpɪəz	n. 轻剑( rapier的复数形式 )	n. 双刃长剑
 rapine	10	'ræpain	n. 抢夺, 掠夺	[法] 抢劫, 掠夺, 强夺
-raping	8	reipɪŋ	v. 以暴力夺取, 强夺( rape的现在分词 ); 强奸
+raping	3	reipɪŋ	v. 以暴力夺取, 强夺( rape的现在分词 ); 强奸
 rapist	5	'reipist	n. 强奸犯	[法] 强奸犯
-rapists	10	ˈreɪpɪsts	n. 强奸犯( rapist的复数形式 )
+rapists	5	ˈreɪpɪsts	n. 强奸犯( rapist的复数形式 )	n. 强奸犯	[法] 强奸犯
 raplot	10	'rei,plɔt	等点绘图法
 rappage	10	rə'peɪdʒ	起模胀砂
 rapparee	10	,ræpә'ri:	n. 土匪, 强盗, 无业游民, 流浪者	[法] 土匪, 强盗, 海盗
-rapped	10	ræpt	v. 突然说出( rap的过去式和过去分词 ); （公开地）严厉批评; 突然大声说出; 连续敲叩
+rapped	4	ræpt	v. 突然说出( rap的过去式和过去分词 ); （公开地）严厉批评; 突然大声说出; 连续敲叩
 rappee	10	ræ'pi:	n. 浓烈粗鼻烟
 rappel	8	ræ'pel	n. 绕绳下降
-rappelled	10	ræˈpeld	v. 用绳索下口( rappel的过去式和过去分词 )
-rappelling	10	ræˈpelɪŋ	v. 用绳索下口( rappel的现在分词 )
-rappels	10	ræˈpelz	v. 用绳索下口( rappel的第三人称单数 )
+rappelled	8	ræˈpeld	v. 用绳索下口( rappel的过去式和过去分词 )
+rappelling	8	ræˈpelɪŋ	v. 用绳索下口( rappel的现在分词 )	n. 绕绳下降
+rappels	8	ræˈpelz	v. 用绳索下口( rappel的第三人称单数 )
 rappen	10	'rɑ:pәn	n. <德> 分(瑞士货币单位)
 rapper	5	'ræpә	n. 敲门人, (美)(非正式)控告人, 证人, 检举人	[机] 敲杆
-rappers	10	ˈræpəz	n. 叩击者, 敲门者( rapper的复数形式 ); 说唱乐歌手
-rapping	9	'ræpiŋ	[机] 轻敲, 起模
+rappers	5	ˈræpəz	n. 叩击者, 敲门者( rapper的复数形式 ); 说唱乐歌手
+rapping	4	'ræpiŋ	[机] 轻敲, 起模
 rappini	10	ræ'pi:ni	[复] n.(作绿叶菜用的)嫩芜青
 rapport	6	ræ'pɒ:	n. 关系, 融洽, 一致	[医] 关系, 协调(病人与医师间), 感通(唯心的灵交术时)
 rapporteur	9	.ræpɒ:'tә:	n. 做报告者, 大会报告起草人	[法] 负责整理编辑报告者, 主要起草人
 rapprochement	7	ræ'prɔʃmә:ŋ	n. 和解, 恢复邦交, 恢复友好关系, 重归于好
-raps	10	ræps	n. （轻快的）敲击（声）( rap的名词复数 ); 说唱音乐; 说唱歌; 速度快的谈话	v. 突然说出( rap的第三人称单数 ); （公开地）严厉批评; 突然大声说出; 连续敲叩
+raps	4	ræps	n. （轻快的）敲击（声）( rap的名词复数 ); 说唱音乐; 说唱歌; 速度快的谈话	v. 突然说出( rap的第三人称单数 ); （公开地）严厉批评; 突然大声说出; 连续敲叩
 rapscallion	8	ræp'skæljәn	n. 流氓, 恶棍
 rapt	7	ræpt	a. 全神贯注的, 入迷的, 出神的	rap的过去式和过去分词
 raptatorial	10	,ræptә'tɔ:riәl	a. 食肉的
@@ -1109,10 +1109,10 @@ rapter	10	ræpt	a. 欣喜若狂的；全神贯注的
 raptly	8		全神贯注地
 raptor	7	'ræptә(r)	n. 猛禽
 raptorial	10	ræp'tɒ:riәl	a. 捕食动物的, 猛禽类的
-raptors	10	ˈræptəz	n. 猛禽, 肉食鸟( raptor的复数形式 )
+raptors	7	ˈræptəz	n. 猛禽, 肉食鸟( raptor的复数形式 )
 rapture	7	'ræptʃә	n. 兴高采烈, 着迷, 欢天喜地, 狂喜	vt. 使狂喜
-raptured	10	'ræptʃәd	a. 欢天喜地的, 狂喜的
-raptures	10	ˈræptʃəz	n. 极度欢喜( rapture的复数形式 )
+raptured	7	'ræptʃәd	a. 欢天喜地的, 狂喜的
+raptures	7	ˈræptʃəz	n. 极度欢喜( rapture的复数形式 )	n. 兴高采烈, 着迷, 欢天喜地, 狂喜	vt. 使狂喜
 rapturous	7	'ræptʃәrәs	a. 兴高采烈的, 狂喜的, 欢天喜地的
 rapturously	8	'ræptʃərəslɪ	adv. 兴高采烈地, 狂喜地
 rapturousness	10	'ræptʃərəsnəs	n. 着迷, 狂喜
@@ -1133,7 +1133,7 @@ rarefication	10	,reәrifi'keiʃәn	n. 变稀薄, 稀薄
 rarefied	7	'rєәrifaid	a. 变成稀薄的, 纯化的, 精炼过的, 崇高的
 rarefies	10	'reərɪfaɪz	vt. 使稀薄（rarefy的第三人称单数形式）
 rarefy	8	'rєәrifai	vt. 使稀少, 使稀薄, 使纯化, 精炼	vi. 变稀少, 变稀薄
-rarefying	10	'reərɪfaɪɪŋ	v. 使稀薄( rarefy的现在分词 ); （思想等）精炼; 使纯化; 使变得精妙深奥
+rarefying	8	'reərɪfaɪɪŋ	v. 使稀薄( rarefy的现在分词 ); （思想等）精炼; 使纯化; 使变得精妙深奥
 rarely	3	'rєәli	adv. 很少地, 罕有地
 rareness	10	'rєәnis	n. 稀罕, 珍奇, 稀薄
 rareripe	10	'rєәraip	a. 早熟的	n. 早熟水果
@@ -1141,8 +1141,8 @@ rarified	8	'reәrifaid	a. 纯净的, 稀薄的
 rarifies	10	'rεərifai	vt. 使成精细；使变稀薄	vi. 变稀薄；纯化
 rarify	10	'rεərifai	vt. 使成精细；使变稀薄	vi. 变稀薄；纯化
 rarifying	10	'rεərifai	vt. 使成精细；使变稀薄	vi. 变稀薄；纯化
-raring	10	'rєәriŋ	a. 渴望的, 急切的
-rarities	10	ˈreərɪti:z	n. 稀有( rarity的名词复数 ); 罕见; 稀罕的东西; 珍品
+raring	2	'rєәriŋ	a. 渴望的, 急切的
+rarities	5	ˈreərɪti:z	n. 稀有( rarity的名词复数 ); 罕见; 稀罕的东西; 珍品
 rarity	5	'rєәrәti	n. 稀罕, 罕有, 珍奇, 稀薄
 raromycin	10	,reәrәu'maisin	罕霉素
 rasa	8	'rʌsɜː	[人名] 拉萨, 拉莎（女名）; [地名] [马来西亚] 叻思（拉沙）
@@ -1153,15 +1153,15 @@ rascalism	10	'rɑ:skәlizәm	n. 流氓行为, 恶事
 rascality	10	ræs'kæliti	n. 坏事, 恶行, 歹徒行径	[法] 流氓行为, 卑鄙行为, 恶事
 rascallion	10	rɑ:'skæljәn	n. 流氓, 恶棍
 rascally	9	'ræskli	a. 无赖的, 恶棍的, 不诚实的	adv. 无赖地
-rascals	10	ˈræskəlz	n. 流氓( rascal的复数形式 ); 无赖; （开玩笑说法）淘气的人（尤指小孩）; 恶作剧的人
+rascals	7	ˈræskəlz	n. 流氓( rascal的复数形式 ); 无赖; （开玩笑说法）淘气的人（尤指小孩）; 恶作剧的人
 rascle	10	'rɑ:sl	灰岩参差饰面
 rase	10	reiz	v. 消除(记忆等), 破坏
 rased	10	reizd	v. 消除（记忆等）, 破坏( rase的过去式和过去分词 )
 rases	10	reiziz	v. 消除（记忆等）, 破坏( rase的第三人称单数 )
 rash	5	ræʃ	a. 轻率的, 匆忙的, 鲁莽的	n. 皮疹
 rasher	8	'ræʃә	n. 熏肉薄片
-rashers	10	ˈræʃəz	n. 咸肉（或火腿）的薄片( rasher的复数形式 )
-rashes	10	ræʃiz	n. 发疹( rash的复数形式 ); 疹子; 大量; （涌现的）令人不快的事物
+rashers	8	ˈræʃəz	n. 咸肉（或火腿）的薄片( rasher的复数形式 )
+rashes	5	ræʃiz	n. 发疹( rash的复数形式 ); 疹子; 大量; （涌现的）令人不快的事物
 rashid	8		n. 拉希德（男子名）；拉希德（埃及城市, 位于尼罗河畔）
 rashing	10	'ræʃiŋ	煤层底板的软碳质页岩
 rashly	7	'ræʃli	adv. 轻率地
@@ -1174,13 +1174,13 @@ rasophore	10	'ræzәfɔ:(r)	n. 穿黑色宽袖长袍的教士
 rasorial	10	rә'sɒ:riәl	a. 抓地觅食的, 鸡类的
 rasp	7	ræsp	n. 粗锉刀, 刺耳声	vt. 用粗锉刀锉, 粗声粗气地说	vi. 粗锉, 锉磨, 发刺耳声
 raspatory	10	'rɑ:spәtәri;'ræ-	n. (医用)骨锉,骨刮
-raspberries	10	ˈræzˌberi:z	n. 悬钩子（树）( raspberry的复数形式 ); 木莓（树）; （将舌头伸出并吹气而发出的粗鲁的声音）呸声; 嘘声
+raspberries	5	ˈræzˌberi:z	n. 悬钩子（树）( raspberry的复数形式 ); 木莓（树）; （将舌头伸出并吹气而发出的粗鲁的声音）呸声; 嘘声
 raspberry	5	'ræzbәri	n. 悬钩子, 呸声	[化] 覆盆子; 悬钩子
-rasped	10	rɑ:spt;ræspt	a. 易怒的；刺耳的（等于raspy）
+rasped	7	rɑ:spt;ræspt	a. 易怒的；刺耳的（等于raspy）
 rasping	7	'ræspiŋ	a. 锉磨声的, 令人焦躁的
 raspingly	10	'rɑ:spɪŋlɪ	adv. 刺耳地, 锉地
 raspite	10	'ræspait	斜钨铅矿
-rasps	10	ræsps	n. 粗锉( rasp的名词复数 )
+rasps	7	ræsps	n. 粗锉( rasp的名词复数 )
 rasputin	9		拉斯普京（人名）
 raspy	7	'ræspi	a. 刺耳的, 粗糙的, 易怒的
 rassemblement	9		集合；收集；联合
@@ -1224,7 +1224,7 @@ ratchel	10	'rætʃl	卵石; 大石块
 ratchet	7	'rætʃit	n. 棘轮, 棘爪	[机] 棘轮, 棘齿轮
 ratcheted	10	ˈrætʃitid	v. （防倒转的）棘齿( ratchet的过去式和过去分词 )
 ratcheting	9	'rætʃitiŋ	棘轮效应, 齿合, 联轴节, 离合器
-ratchets	10	ˈrætʃits	n. （防倒转的）棘齿( ratchet的名词复数 )	v. （防倒转的）棘齿( ratchet的第三人称单数 )
+ratchets	7	ˈrætʃits	n. （防倒转的）棘齿( ratchet的名词复数 )	v. （防倒转的）棘齿( ratchet的第三人称单数 )
 ratching	10	'rætʃiŋ	作棘齿, 刻锯齿
 ratcliffe	7		n. (Ratcliffe)人名；(英)拉特克利夫
 rate	1	reit	n. 比率, 率, 速度, 价格, 费用, 等级	vt. 估价, 认为, 鉴定等级, 责骂	vi. 被评价, 责骂
@@ -1235,7 +1235,7 @@ rate up	1		向...征收较高额保险费
 rate-limiting	10	'reɪtl'ɪmɪtɪŋ	限速
 rate-making	10	'reɪtm'eɪkɪŋ	确定保险费率
 rateable	8	'reitәbl	a. 可估价的, 可评论的, 按比例的, (英)该纳税的
-rated	7	'reitid	[电] 额定的
+rated	1	'reitid	[电] 额定的
 ratee	10	rə'ti:	受评者
 rateen	10	rә'ti:n	n. =ratiné[变体]
 ratel	10	'reitәl	n. 蜜獾
@@ -1262,11 +1262,11 @@ rathskeller	10	'rɑ:t.skelә	n. 地下室啤酒间, 地下室餐厅
 raticide	10	'rætisaid	n. 杀鼠药, 灭鼠药	[医] 杀鼠药
 ratification	5	.rætifi'keiʃәn	n. 批准, 承认, 认可	[经] 追认, 批准
 ratifier	9	'rætifaiә	n. 批准者	[法] 批准者, 认可者
-ratifies	10	ˈrætifaiz	v. 批准, 签认（合约等）( ratify的第三人称单数 )
+ratifies	5	ˈrætifaiz	v. 批准, 签认（合约等）( ratify的第三人称单数 )
 ratify	5	'rætifai	vt. 批准, 认可	[经] 证实, 肯定, 确认
-ratifying	10	ˈrætifaiŋ	v. 批准, 签认（合约等）( ratify的现在分词 )
+ratifying	5	ˈrætifaiŋ	v. 批准, 签认（合约等）( ratify的现在分词 )
 ratine	10	ræ'ti:n	n. 平纹结子花呢, 珠皮大衣呢
-rating	2	'reitiŋ	n. 等级, 额定功率, 责骂	[经] 等级评定
+rating	1	'reitiŋ	n. 等级, 额定功率, 责骂	[经] 等级评定
 ratio	3	'reiʃәu	n. 比, 比率	[医] 比, 比率, 比例
 ratiocinate	10	.ræti'ɒsineit	vi. 推理, 推论, 采用三段论法
 ratiocinated	10	ˌrætiˈɔsineitid	v. （尤指用三段论法）推理( ratiocinate的过去式和过去分词 )
@@ -1278,20 +1278,20 @@ rational	3	'ræʃәnl	a. 理性的, 合理的	n. 有理数
 rationale	4	.ræʃә'nɑ:li	n. 基本原理	[医] 原理, 理论
 rationalisation	6	,ræʃәnәlai'zeiʃәn;-li'z-	n. <主英>=rationalization
 rationalise	6	'ræʃәnәlaiz	v. <主英>=rationalize
-rationalised	9	'ræʃənəlaiz	vt. 合理地说明（等于rationalize）
+rationalised	6	'ræʃənəlaiz	vt. 合理地说明（等于rationalize）
 rationalism	7	'ræʃәnәlizm	n. 合理主义, 理性论, 纯理论
 rationalist	7	'ræʃәnәlist	n. 理性论者, 纯理论者, 理性主义者
 rationalistic	8	.ræʃәn'listik	a. 纯理论的, 理性主义的
-rationalists	10	'ræʃnəlɪsts	n. 唯理论者, 理性主义者( rationalist的复数形式 )
+rationalists	7	'ræʃnəlɪsts	n. 唯理论者, 理性主义者( rationalist的复数形式 )
 rationality	5	.ræʃә'næliti	n. 合理性, 纯理性
 rationalization	6	,ræʃәnәlai'zeiʃәn	n. 合理化	[计] 有理化
 rationalize	6	'ræʃәnәlaiz	vt. 使合理, 合理地处理, 使有理化	vi. 合理地思考
-rationalized	9	ˈræʃənəˌlaɪzd	v. 使合理化( rationalize的过去式和过去分词 ); 为错误的或有害的行为找理由
-rationalizes	10	ˈræʃənəˌlaɪziz	n. 使合理化( rationalize的名词复数 ); 为错误的或有害的行为找理由	v. 使合理化( rationalize的第三人称单数 ); 为错误的或有害的行为找理由
+rationalized	6	ˈræʃənəˌlaɪzd	v. 使合理化( rationalize的过去式和过去分词 ); 为错误的或有害的行为找理由
+rationalizes	6	ˈræʃənəˌlaɪziz	n. 使合理化( rationalize的名词复数 ); 为错误的或有害的行为找理由	v. 使合理化( rationalize的第三人称单数 ); 为错误的或有害的行为找理由
 rationally	6		adv. 理性地；讲道理地
-rationed	9	ˈræʃənd	v. 限量供应, 配给供应( ration的过去式和过去分词 )
-rationing	6	'ræʃәniŋ	n. 定量配给	[经] 限额配给
-ratios	10	ˈreiʃiəuz	n. 比, 比率( ratio的复数形式 )
+rationed	5	ˈræʃənd	v. 限量供应, 配给供应( ration的过去式和过去分词 )
+rationing	5	'ræʃәniŋ	n. 定量配给	[经] 限额配给
+ratios	3	ˈreiʃiəuz	n. 比, 比率( ratio的复数形式 )	n. 比, 比率	[医] 比, 比率, 比例
 ratissage	10	,rɑ:ti:'sɑ:ʒ	<法>n."回扒"(指法兰西银行为暂时缓解外汇短缺向全法商业银行征调外汇积余)
 ratite	10	'rætait	a. 平胸类的	n. 平胸鸟
 ratline	10	'rætlin	n. 横索的梯绳
@@ -1305,13 +1305,13 @@ ratoon	10	ræ'tu:n	n. 根蘖	vi. 长根蘖
 rator	10	'reitә	n. 分段线性函数发生器
 ratproof	10	'rætpru:f	a. 防鼠的	v. 对...作防鼠处理	v. 使能防鼠
 ratracer	10	'ræt,reisә(r)	n. <口>参加无休止激烈竞争的人,庸碌的小公务员
-rats	10	ræts	int. [俚]胡说；瞎扯
+rats	3	ræts	int. [俚]胡说；瞎扯
 ratsbane	10	'rætsbein	n. 灭鼠药	[医] 毒鼠药(尤指白砷)
 ratsbaned	10	'rætsbeɪn	n. 灭鼠药(尤指亚砷酸)；有杀鼠毒性的植物
 rattail	10	'rætteil	n. 没毛的马尾巴
 rattan	8	ræ'tæn	n. 藤, 白藤茎, 藤杖	[化] 藤材
 rattat	10	,ræt'tæt	砰砰(不断的叩击声)
-ratted	10	ˈrætid	a. <俚>醉了的, 喝醉的
+ratted	3	ˈrætid	a. <俚>醉了的, 喝醉的
 ratteen	10	ræ'ti:n	n. =ratiné[变体]
 ratteening	10	ræ'ti:niŋ	毛绒成珠工艺, 毛绒卷曲工艺
 ratten	10	'rætn	v. 毁坏
@@ -1333,18 +1333,18 @@ rattlebladder	10	'rætl,blædә(r)	n. 嘎嘎泡泡(摇动时内藏物件碰撞�
 rattlebox	10	'rætlbɒks	n. 嘎嘎匣(玩具)
 rattlebrain	10	'rætlbrein	n. 头脑混沌的人, 愚蠢多嘴的人
 rattlebrained	10	'rætlbreind	a. 头脑混沌的, 愚蠢多嘴的
-rattled	9	'rætld	a. 慌乱的, 激动得不知所措的, 愚蠢的
+rattled	4	'rætld	a. 慌乱的, 激动得不知所措的, 愚蠢的
 rattlehead	10	'rætlhed	n. 头脑混沌的人, 愚蠢多嘴的人
 rattleheaded	10	'rætlhedid	a. 头脑混沌的, 愚蠢多嘴的
 rattlepate	10	'rætlpeit	n. 头脑空虚的人, 愚蠢多嘴的人
 rattlepated	10	'rætlpeitid	a. 头脑空虚的, 愚蠢多嘴的
 rattler	7	'rætlә	n. (美)响尾蛇, 饶舌的人, (美)(非正式)有轨电车, 磨砖机	[机] 打磨滚筒
-rattlers	10	ˈrætləz	n. 嘎声, 喋喋不休者, 绝顶典型( rattler的复数形式 )
-rattles	10	ˈrætlz	v. （使）发出格格的响声, （使）作嘎嘎声( rattle的第三人称单数 ); 喋喋不休地说话; 迅速而嘎嘎作响地移动
+rattlers	7	ˈrætləz	n. 嘎声, 喋喋不休者, 绝顶典型( rattler的复数形式 )
+rattles	4	ˈrætlz	v. （使）发出格格的响声, （使）作嘎嘎声( rattle的第三人称单数 ); 喋喋不休地说话; 迅速而嘎嘎作响地移动
 rattlesnake	6	'rætlsneik	n. 响尾蛇	[医] 响尾蛇
-rattlesnakes	10	'rætlsneɪks	n. 响尾蛇( rattlesnake的复数形式 )
+rattlesnakes	6	'rætlsneɪks	n. 响尾蛇( rattlesnake的复数形式 )
 rattletrap	9	'rætltræp	n. 破马车, 老爷汽车, 破旧不堪的东西	a. 破旧的
-rattling	7	'rætliŋ	a. 格格作响的, 轻快的, 很好的	adv. 很, 非常
+rattling	4	'rætliŋ	a. 格格作响的, 轻快的, 很好的	adv. 很, 非常
 rattly	10	'rætli	a. 格格响的, 吵闹的
 ratton	10	'rætәn	n. <英方>老鼠,耗子
 rattoon	10	ræ'tu:n	n. (农作物, 尤指甘蔗的)截根苗
@@ -1365,48 +1365,48 @@ raucousness	10	ˊrɒːkәsnis	n. 沙声;粗声;刺耳
 raughty	10	'rɔ:ti	a. 愉快的, 痛快的
 raul	9		n. 劳尔（男子名）
 raunch	9	rɔ:ntʃ	粗野, 粗俗
-raunchier	10	ˈrɔ:ntʃiə	a. 脏的( raunchy的比较级 ); 臭的; 淫秽的; 色情的
+raunchier	7	ˈrɔ:ntʃiə	a. 脏的( raunchy的比较级 ); 臭的; 淫秽的; 色情的
 raunchiness	10	'rɔ:ntʃɪnəs	n. 不整洁
 raunchy	7	'rɒ:ntʃi	a. 不整洁的, 不修边幅的, 肮脏的, 淫秽的
 rauwolfine	10	rɔ:'wulfi:n	萝芙木碱
 ravage	6	'rævidʒ	n. 破坏, 蹂躏	v. 毁坏, 破坏, 掠夺
-ravaged	7	ˈrævɪdʒd	v. 毁坏( ravage的过去式和过去分词 ); 蹂躏; 劫掠; 抢劫
-ravages	7		n. 劫掠后的残迹, 破坏的结果, 毁坏后的残迹
-ravaging	9	ˈrævɪdʒɪŋ	v. 毁坏( ravage的现在分词 ); 蹂躏; 劫掠; 抢劫
+ravaged	6	ˈrævɪdʒd	v. 毁坏( ravage的过去式和过去分词 ); 蹂躏; 劫掠; 抢劫
+ravages	6		n. 劫掠后的残迹, 破坏的结果, 毁坏后的残迹
+ravaging	6	ˈrævɪdʒɪŋ	v. 毁坏( ravage的现在分词 ); 蹂躏; 劫掠; 抢劫
 ravagings	10	'rævɪdʒ	vt. 毁坏；破坏；掠夺	n. 蹂躏，破坏	vi. 毁坏；掠夺
 rave	5	reiv	n. 狂吼, 狂暴	v. 愤怒地说, 叫嚷, 咆哮
 rave-up	10	'reivʌp	n. 喧嚣热闹的聚会, 狂欢会
 rave-ups	10	'reivʌp	n. 喧闹的宴会
-raved	10	reivd	v. 胡言乱语( rave的过去式和过去分词 ); 愤怒地说; 咆哮; 痴心地说
+raved	5	reivd	v. 胡言乱语( rave的过去式和过去分词 ); 愤怒地说; 咆哮; 痴心地说
 ravel	8	'rævәl	vt. 使纠缠, 使混乱, 拆开, 弄清	vi. 散开, 解除	n. 纠缠的一团, 散纱
 raveled	9	ˈrævəld	v. 使纠缠, 变得错综复杂( ravel的过去式和过去分词 ); 磨损
 raveler	10	'rævələr	n. 拆散者；使变得复杂者
 ravelin	10	'rævlin	n. V形棱堡
 raveling	10	'rævliŋ	n. 被拆散的东西, 纠缠
-ravelled	10	ˈrævəld	v. 使纠缠, 变得错综复杂( ravel的过去式和过去分词 ); 磨损
-ravelling	10	ræ'vəlɪŋ	v. 使纠缠, 变得错综复杂( ravel的现在分词 ); 磨损
+ravelled	8	ˈrævəld	v. 使纠缠, 变得错综复杂( ravel的过去式和过去分词 ); 磨损
+ravelling	8	ræ'vəlɪŋ	v. 使纠缠, 变得错综复杂( ravel的现在分词 ); 磨损
 ravelment	10	'rævәlmәnt	n. 纠缠, 混乱
 raven	6	'reivn	n. 渡鸦, 掠夺	a. 乌黑的	v. 掠夺, 狼吞虎咽
 raven-haired	10	'rævnh'eərd	adj. <正>有乌黑发亮的头发的
-ravening	9	'rævniŋ	a. 贪婪地捕食的, 掠食的
+ravening	6	'rævniŋ	a. 贪婪地捕食的, 掠食的
 ravenna	8	rә'venә,rɑ:'vennɑ:	拉文纳[意大利东北部港市](或译腊万纳)
 ravenous	7	'rævinәs	a. 贪婪的, 饿极的, 狼吞虎咽的
 ravenously	8	'rævənəslɪ	adv. 大嚼地, 饥饿地
-ravens	10	'rævәnz	n. 乌鸦（raven的复数）；低质煤
+ravens	6	'rævәnz	n. 乌鸦（raven的复数）；低质煤	n. 渡鸦, 掠夺	a. 乌黑的	v. 掠夺, 狼吞虎咽
 raver	9	'reivә(r)	n. 说胡话的人, 社交场常客
-ravers	10	ˈreivəz	n. 说胡话的人, 社交场常客( raver的复数形式 )
-raves	10	reivz	n. 狂欢晚会( rave的名词复数 )	v. 胡言乱语( rave的第三人称单数 ); 愤怒地说; 咆哮; 痴心地说
+ravers	9	ˈreivəz	n. 说胡话的人, 社交场常客( raver的复数形式 )
+raves	5	reivz	n. 狂欢晚会( rave的名词复数 )	v. 胡言乱语( rave的第三人称单数 ); 愤怒地说; 咆哮; 痴心地说
 ravi	9		n. 拉维（男子名）；拉维河（印度西北部和巴基斯坦东北部河流）
 ravidous	10	'rævidәs	(=ravous)灰褐色的, 土红褐色的, 淡灰色的
 ravin	10	'rævin	n. 掠夺, 猎食, 掠夺物
 ravine	6	rә'vi:n	n. 峡谷, 冲沟, 溪谷
 ravined	10	rә'vi:nd	a. 布满沟壑的
-ravines	10	rəˈvi:nz	n. 既深又狭、坡度很大的山谷( ravine的复数形式 )
-raving	8	'reiviŋ	a. 胡说的, 疯狂的, 狂暴的	n. 胡说
+ravines	6	rəˈvi:nz	n. 既深又狭、坡度很大的山谷( ravine的复数形式 )
+raving	5	'reiviŋ	a. 胡说的, 疯狂的, 狂暴的	n. 胡说
 ravioli	7	rɑvi'әjli	n. 肉馅小方包子
 ravish	8	'ræviʃ	vt. 强夺, 夺走, 使出神, 强奸	[法] 强夺, 抢去, 强奸
-ravished	10	ˈrævɪʃt	v. 使欣喜若狂, 使着迷, 使心醉( ravish的过去式和过去分词 )
-ravishes	10	ˈrævɪʃiz	v. 使欣喜若狂, 使着迷, 使心醉( ravish的第三人称单数 )
+ravished	8	ˈrævɪʃt	v. 使欣喜若狂, 使着迷, 使心醉( ravish的过去式和过去分词 )
+ravishes	8	ˈrævɪʃiz	v. 使欣喜若狂, 使着迷, 使心醉( ravish的第三人称单数 )
 ravishing	7	'ræviʃiŋ	a. 引人入胜的
 ravishingly	9	'ræviʃiŋli	adv. 迷人地；令人神魂颠倒地
 raw	3	rɒ:	n. 擦伤处, 半成品	a. 生的, 未加工的, 生疏的, 不成熟的, 阴冷的, 刺痛的, 擦掉皮的	vt. 擦伤	[计] 写后读
@@ -1445,7 +1445,7 @@ ray gun	3	rei ɡʌn	射线枪
 rayah	10	'rɑ:jә	n. 非穆斯林臣民
 rayed	10	'reɪd	有射线的, 有边花的
 rayer	9		n. 喷头；喷雾器
-raying	10	'reɪɪŋ	n. 暴露在辐射中; 照射
+raying	3	'reɪɪŋ	n. 暴露在辐射中; 照射
 rayleigh	8	'reili	n. 瑞利（姓氏）；雷利（极光和夜天光的发光强度的单位）
 rayless	10	'reilis	a. 无光线的, 昏暗的
 raymark	10	'reɪmɑ:k	雷达信标，雷达指向标
@@ -1455,18 +1455,18 @@ raynor	8		n. (Raynor)人名；(英)雷纳
 rayon	8	'reiɒn	n. 人造丝	[化] 人造纤维; 人造丝
 rayonism	10	'reiɔnizәm	四元空间派, 辐射主义
 rayonnant	10	'reiәnәnt	a. 辐射式的(指建筑)的
-rayons	10	'reɪɒn	n. 人造丝；人造纤维	n. (Rayon)人名；(法、西)拉永
+rayons	8	'reɪɒn	n. 人造丝；人造纤维	n. (Rayon)人名；(法、西)拉永
 rayotube	10	'reiәutju:b	n. (测量运行中轧件温度的)光电高温计
 rayox	10	rei'ɔks	二氧化钛
 raytheon	9	'reiθiɔn	n. （美）雷声（公司名）
 raza	10	'rɑ:sɑ:	n. (美国墨西哥人的)种族意识	n. (Raza)人名；(巴基)拉扎
 raze	7	reiz	vt. 毁灭, 刮去, 把...夷为平地, 消除, 抹去, 破坏
-razed	10	reɪzd	v. 彻底摧毁, 将…夷为平地( raze的过去式和过去分词 )
+razed	7	reɪzd	v. 彻底摧毁, 将…夷为平地( raze的过去式和过去分词 )
 razee	10	rei'zi:	n. 拆除上层甲板的船
 razeed	10	reɪ'ziː	vt. 删节, 削减	n. 拆除上层甲板的船
 razeeing	10	reɪ'ziː	vt. 删节, 削减	n. 拆除上层甲板的船
-razes	10	reɪziz	v. 彻底摧毁, 将…夷为平地( raze的第三人称单数 )
-razing	9	reɪzɪŋ	v. 彻底摧毁, 将…夷为平地( raze的现在分词 )
+razes	7	reɪziz	v. 彻底摧毁, 将…夷为平地( raze的第三人称单数 )
+razing	7	reɪzɪŋ	v. 彻底摧毁, 将…夷为平地( raze的现在分词 )
 razoo	10	rəˈzu:	n. <澳><口>空（角）子儿（指想像的、实际乌有的小钱）； （一对）睾丸
 razor	5	'reizә	n. 剃刀	vt. 剃
 razor blade	5	ˈreizə bleid	（剃刀的）刀片
@@ -1484,15 +1484,15 @@ razorable	10	'reɪzərəbl	a. 适于修面的, 适于刮脸的
 razorback	8	'reizәbæk	n. 狭尖的背脊, 鳍鲸
 razorbill	9	'reizәbil	n. 刀嘴海雀
 razored	9	'reɪzə	vt. 剃, 用剃刀刮	n. 剃刀
-razors	10	'reɪzəz	n. 剃刀, 刮面刀( razor的复数形式 )
+razors	5	'reɪzəz	n. 剃刀, 刮面刀( razor的复数形式 )	n. 剃刀	vt. 剃
 razorstrop	10	'reizәstrɔp	n. 磨剃刀皮带
 razz	8	ræz	n. 砸舌声	vt. 冷笑, 嘲弄
 razzamatazz	10	'ræzәmәtæz	n. <俚>活力, 精力
 razzberry	10	'rɑ:zbәri;'ræ-	n. & int.<俚>=raspberry
 razzed	10	ræzd	v. 冷笑, 嘲弄( razz的过去式和过去分词 )
-razzes	10	ræziz	v. 冷笑, 嘲弄( razz的第三人称单数 )
+razzes	8	ræziz	v. 冷笑, 嘲弄( razz的第三人称单数 )	n. 砸舌声	vt. 冷笑, 嘲弄
 razzia	10	'ræziә	n. 侵略, 掠夺, 远征
-razzing	10	'ræzɪŋ	v. 冷笑, 嘲弄( razz的现在分词 )
+razzing	8	'ræzɪŋ	v. 冷笑, 嘲弄( razz的现在分词 )	n. 砸舌声	vt. 冷笑, 嘲弄
 razzle	10	ræzl	n. 混乱, 喧闹, 旋转木马
 razzle-dazzle	10	'ræzldæzl	n. 混乱, 骗局
 razzmatazz	8	'ræzmәtæz	n. 兴奋, 欺人之谈, 狂欢
@@ -1608,7 +1608,7 @@ re-echo	10	ri:'ekәj	n. 回响之回声
 re-edify	10	.ri:'edifai	vt. 重建, 增强
 re-educate	10	ri:ˈedjukeit	vt. 对（某人）再培训或再教育
 re-elect	7	'ri:i'lekt	vt 重选, 重新推选
-re-elected	10	'reɪel'ektɪd	v. 重选, 重新推选( re-elect的过去式和过去分词 )
+re-elected	7	'reɪel'ektɪd	v. 重选, 重新推选( re-elect的过去式和过去分词 )
 re-embark	10	'ri:em'bɑ:k	vt, vi. 重新上（船等）
 re-emerge	10	reɪ iˈmə:dʒ	vi. 重新浮现
 re-emit	10	rii'mit	vt. 重发射
@@ -1623,8 +1623,8 @@ re-engage	10	'ri:in'^eidʒ	vt 1.重新雇用 2.重新啮合
 re-engagement	10	'reɪenɡ'eɪdʒmənt	再次接入; 再次起动; 再联锁; 再啮合
 re-enlist	10	'reɪenl'ɪst	v. 重新入伍
 re-enter	7	ri:ˈentə	v. 重新进入
-re-entered	10	'reɪ'entəd	v. 再次进入或加入（某事物）中, 重返, 重新报名或再次报名（尤指参加考试）( re-enter的过去式和过去分词 )
-re-entering	10	'reɪ'entərɪŋ	v. 再次进入或加入（某事物）中, 重返, 重新报名或再次报名（尤指参加考试）( re-enter的现在分词 )
+re-entered	7	'reɪ'entəd	v. 再次进入或加入（某事物）中, 重返, 重新报名或再次报名（尤指参加考试）( re-enter的过去式和过去分词 )
+re-entering	7	'reɪ'entərɪŋ	v. 再次进入或加入（某事物）中, 重返, 重新报名或再次报名（尤指参加考试）( re-enter的现在分词 )
 re-entrainment	10	'reɪentr'eɪnmənt	二次夹带
 re-entrant	10	ri:'entrәnt	a. 凹的（角）
 re-entry	10	ri:ˈentrɪ	n. 再进入
@@ -1819,9 +1819,9 @@ reach the proportion	2		达到…程度
 reach to	1		传到,达到
 reach up	1		举手,伸脖子
 reachable	8		[计] 可达的
-reached	10	ri:tʃt	v. 到达( reach的过去式和过去分词 ); 联络; 伸出手臂, 延伸
-reaches	7	'riːtʃiz	n. 河段；流域；（上、中或下）游; （外）围；（远）处; （组织或机构中的）层级
-reaching	9	ri:tʃɪŋ	v. 到达( reach的现在分词 ); 联络; 伸出手臂, 延伸
+reached	1	ri:tʃt	v. 到达( reach的过去式和过去分词 ); 联络; 伸出手臂, 延伸
+reaches	1	'riːtʃiz	n. 河段；流域；（上、中或下）游; （外）围；（远）处; （组织或机构中的）层级
+reaching	1	ri:tʃɪŋ	v. 到达( reach的现在分词 ); 联络; 伸出手臂, 延伸
 reachless	10	'ri:tʃlis	a. 遥不可及的, 无法达到的
 reacquaint	8	ˌri:əˈkweɪnt	vt. 重新认识, 重新熟悉
 reacquire	9	ˌrɪə'kwaɪə	[医]再获得, 再得到
@@ -1833,23 +1833,23 @@ react to	3		作出反应
 react with	3		对…起反应
 reactance	9	ri'æktәns	n. 电抗	[化] 电抗
 reactant	8	ri'æktәnt	n. 反应物	[化] 反应物
-reacted	10	riˈæktid	v. 起反应( react的过去式和过去分词 ); 反对; （对食物等）有不良反应; 物质起化学反应
+reacted	3	riˈæktid	v. 起反应( react的过去式和过去分词 ); 反对; （对食物等）有不良反应; 物质起化学反应
 reaction	2	ri'ækʃәn	n. 反应, 反作用, 反动	[医] 反应
 reaction engine	2		喷气发动机
 reactionary	6	ri'ækʃәnәri	n. 反动分子	a. 反动的, 反动主义的, 反对改革的
 reactionism	10	ri'ækʃәnizәm,ri:-	n. 反动思想, 极端保守主义
 reactionist	10	ri'ækʃәnist	n. 反动分子
 reactivate	7	ri'æktiveit	v. (使)恢复活动
-reactivated	10	ri:ˈæktəˌveɪtid	v. 使恢复活动, 重起作用( reactivate的过去式和过去分词 )
-reactivates	10	ri:ˈæktəˌveɪts	v. 使恢复活动, 重起作用( reactivate的第三人称单数 )
-reactivating	10	ri:ˈæktəˌveɪtɪŋ	v. 使恢复活动, 重起作用( reactivate的现在分词 )
+reactivated	7	ri:ˈæktəˌveɪtid	v. 使恢复活动, 重起作用( reactivate的过去式和过去分词 )
+reactivates	7	ri:ˈæktəˌveɪts	v. 使恢复活动, 重起作用( reactivate的第三人称单数 )
+reactivating	7	ri:ˈæktəˌveɪtɪŋ	v. 使恢复活动, 重起作用( reactivate的现在分词 )
 reactivation	8	ri,ækti'veiʃәn	[计] 重激活, 再生	[医] 复能[作用], 再活化[作用]
 reactive	5	ri'æktiv	a. 反动的, 反应的	[医] 反应的
-reactivities	10	,riæk'tivəti, ri:-	n. 反应；反动
+reactivities	7	,riæk'tivəti, ri:-	n. 反应；反动
 reactivity	7	,ri(:)æk'tiviti	n. 反应, 反动, 反应性, 活动性, 反应率	[医] 反应性
 reactor	4	ri'æktә	n. 反应者, 反应器, 反应堆, 电抗器	[化] 反应釜; 反应锅
-reactors	10	r'ɪæktəz	n. 起反应的人( reactor的复数形式 ); 反应装置; 原子炉; 核反应堆
-reacts	10	riˈækts	v. 起反应( react的第三人称单数 ); 反对; （对食物等）有不良反应; 物质起化学反应
+reactors	4	r'ɪæktəz	n. 起反应的人( reactor的复数形式 ); 反应装置; 原子炉; 核反应堆
+reacts	3	riˈækts	v. 起反应( react的第三人称单数 ); 反对; （对食物等）有不良反应; 物质起化学反应
 read	1	ri:d	v. 读, 阅读, 理解	a. 有学问的	n. 读取, 阅读	[计] 读取
 read a bill	1		将议案提交议会讨论
 read a dream	1		圆梦
@@ -1873,44 +1873,44 @@ readatron	10	'ri:dәtrɔn	印刷数据变成数字数据系统, 印刷数据读�
 readdress	9	.ri:ә'dres	vt. 使重新着手, 更改收信人地址
 reade	9		n. 里德（男子名）
 reader	2	'ri:dә	n. 读者, 读物, 文选, 校对人, 讲师	[计] 阅读程序; 阅读器
-readers	8		n. 读者, 读物（reader的复数形式）
+readers	2		n. 读者, 读物（reader的复数形式）	n. 读者, 读物, 文选, 校对人, 讲师	[计] 阅读程序; 阅读器
 readership	5	'ri:dәʃip	n. 读者, 读者人数
-readerships	10	ˈri:dəˌʃɪps	n. （报纸杂志拥有者的）读者（数）( readership的复数形式 )
-readied	10	ˈredid	v. 做好…的准备, （为…）做好准备( ready的过去式和过去分词 )
-readies	10	ˈrediz	n. 现钱( ready的名词复数 )	v. 做好…的准备, （为…）做好准备( ready的第三人称单数 )
+readerships	5	ˈri:dəˌʃɪps	n. （报纸杂志拥有者的）读者（数）( readership的复数形式 )
+readied	1	ˈredid	v. 做好…的准备, （为…）做好准备( ready的过去式和过去分词 )
+readies	1	ˈrediz	n. 现钱( ready的名词复数 )	v. 做好…的准备, （为…）做好准备( ready的第三人称单数 )
 readily	3	'redili	adv. 迅速地, 轻易地, 乐意地
 readiness	5	'redinis	n. 预备, 准备, 敏捷
-reading	2	'ri:diŋ	n. 阅读, 知识, 读物	a. 阅读的
-reading age	2	ˈri:diŋ eidʒ	阅读年龄
-reading book	2		读本
+reading	1	'ri:diŋ	n. 阅读, 知识, 读物	a. 阅读的
+reading age	1	ˈri:diŋ eidʒ	阅读年龄
+reading book	1		读本
 reading desk	2		斜面书桌, 读经台
 reading frame	2	ˈri:diŋ freim	读框
-reading glass	2		阅读用放大镜
-reading group	2		书社
+reading glass	1		阅读用放大镜
+reading group	1		书社
 reading lamp	3		阅读用台灯
-reading list	2		阅读书目
-reading material	2		阅读材料
-reading matter	2		阅读材料
+reading list	1		阅读书目
+reading material	1		阅读材料
+reading matter	1		阅读材料
 reading passage	2		供阅读的短文
-reading public	2		读者大众,广大读者
-reading room	2		阅览室
+reading public	1		读者大众,广大读者
+reading room	1		阅览室
 reading-room	10	'ri:dɪŋru:m	n. 阅览室
 readjourn	10	,ri:ә'dʒ\\\\:n	v. (使)再次休会, (使)再次中止
 readjust	7	.ri:ә'dʒʌst	vt. 重新调整, 再调整	[法] 再整理, 再调整
-readjusted	10	ˌri:əˈdʒʌstid	v. 再整理, 再调整( readjust的过去式和过去分词 )
-readjusting	10	ˌri:əˈdʒʌstɪŋ	v. 再整理, 再调整( readjust的现在分词 ); 重调
+readjusted	7	ˌri:əˈdʒʌstid	v. 再整理, 再调整( readjust的过去式和过去分词 )
+readjusting	7	ˌri:əˈdʒʌstɪŋ	v. 再整理, 再调整( readjust的现在分词 ); 重调
 readjustment	7	ri:ә'dʒʌstmәnt	n. 再整理, (使)重新进入正常状态/正常位置, 再调整, (使)重新适应	[化] 重调; 重新调整
-readjusts	10	ˌri:əˈdʒʌsts	v. 再整理, 再调整( readjust的第三人称单数 )
+readjusts	7	ˌri:əˈdʒʌsts	v. 再整理, 再调整( readjust的第三人称单数 )
 readmission	8	,ri:әd'miʃәn	n. 重新接纳
 readmit	7	.ri:әd'mit	vt. 重新接纳
 readmittance	10	riːəd'mɪtəns	n. 再次允许参加；重新接纳
 readopt	10	ri:ә'dɔpt	vt.重新采取,再采纳
 readorn	10	,ri:ә'dɔ:n	vt.重新装饰
 readout	7	'ri:daut	n. 宣读, 读出	[电] 读出
-reads	10	ri:dz	v. 读, 看懂, 理解( read的第三人称单数 ); 显示, 标明
+reads	1	ri:dz	v. 读, 看懂, 理解( read的第三人称单数 ); 显示, 标明
 readvance	10	,ri:әd'vɑ:ns;-'væns	v. (使)再前进	n. (冰川等)再推进	v. 再前进
 ready	1	'redi	n. 预备好的状态, 现款	a. 准备好的, 备用的, 可以使用的	adv. 预先, 迅速	vt. 使准备好
-ready and waiting	4		准备妥当并等待着
+ready and waiting	1		准备妥当并等待着
 ready box	1	ˈredi bɔks	炮位弹药箱
 ready for	1	ˈredi fɔ:	准备好干某事; 准备供（某人、事）用的; 准备应付; 对付
 ready meal	2	ˈredi mi:l	n. 现成食品；方便食品
@@ -1920,15 +1920,15 @@ ready to hand	1		在手头, 在手边, 伸手可取
 ready up	1		即付,现金支付;诈骗,骗取
 ready-made	7		a. 现成的, 做好的
 ready-mix	10	'redi'miks	a. (混泥土、油漆)预拌的, (食物)速煮的
-readying	10	ˈrediŋ	v. 做好…的准备, （为…）做好准备( ready的现在分词 )
+readying	1	ˈrediŋ	v. 做好…的准备, （为…）做好准备( ready的现在分词 )
 readymade	9		n. <准备好>杂志, 美国
 readywitted	10	'redi'witid	a. 机敏的, 有机智的, 有急智的
 reaeration	10	ri,eiә'reiʃәn	再充气, 再吹风
 reaffirm	5	.ri:ә'fә:m	vt. 重申, 再确认
 reaffirmation	8	'ri:.æfә'meiʃәn	n. 再断言, 再确认
-reaffirmed	10	ˌri:əˈfɜ:md	v. 重申, 再确认( reaffirm的过去式和过去分词 )
-reaffirming	10	ˌri:əˈfɜ:mɪŋ	v. 重申, 再确认( reaffirm的现在分词 )
-reaffirms	10	ˌri:əˈfɜ:mz	v. 重申, 再确认( reaffirm的第三人称单数 )
+reaffirmed	5	ˌri:əˈfɜ:md	v. 重申, 再确认( reaffirm的过去式和过去分词 )
+reaffirming	5	ˌri:əˈfɜ:mɪŋ	v. 重申, 再确认( reaffirm的现在分词 )
+reaffirms	5	ˌri:əˈfɜ:mz	v. 重申, 再确认( reaffirm的第三人称单数 )
 reafforest	10	'ri:æ'fɔrist	vt.在...重新造林
 reafforestation	10	ˌri:əˌfɒrɪˈsteɪʃn	n. 重新植林; 再造林
 reagan	4		n. 里根（姓氏）
@@ -1937,7 +1937,7 @@ reaganite	8	'reiɡənait	n. (美国前总统)里根工作班子成员
 reagency	10	ri:'eidʒәnsi	n. 反应力,反应作用
 reagent	8	ri:'eidʒәnt	n. 试剂, 反应物	[化] 试剂
 reagentizing	10	,ri:'eidʒәntaiziŋ	用试剂处理, 用试剂加工
-reagents	10	ri':eɪdʒənts	n. 反应物, 试剂( reagent的复数形式 )
+reagents	8	ri':eɪdʒənts	n. 反应物, 试剂( reagent的复数形式 )
 reaggregate	10	ri'æ^ri^eit	vt.使再聚集,使重新积聚
 reaging	10	'ri:'eidʒiŋ	反复老化, 再老化
 real	1	'riәl	a. 真的, 真实的, 实际的, 实在的, 不动(产)的, 实数的	n. 实数, 现实	adv. 真正地
@@ -1957,19 +1957,19 @@ real-live	10	riəl liv	adj. 真实存在的
 realgar	10	ri'ælgә	n. 雄黄	[化] 雄黄
 realia	10	ri:'eiliә	n. 实观教具, 实际存在
 realign	7	,riә'lain	vt.vi. 重新排列, 重新组合
-realigned	10	ˌriəˈlaind	v. 重新排列, 再结盟( realign的过去式和过去分词 )
+realigned	7	ˌriəˈlaind	v. 重新排列, 再结盟( realign的过去式和过去分词 )
 realignment	6	,ri:ә'lainmәnt	n. 重新排列, 改组, 重新组合	[计] 重新调整
-realigns	10	ˌriəˈlainz	v. 重新排列, 再结盟( realign的第三人称单数 )
+realigns	7	ˌriəˈlainz	v. 重新排列, 再结盟( realign的第三人称单数 )
 realisable	8	'riәlaizәbl,'ri:-	a. <主英>=realizable
 realisation	5	.riәlai'zeiʃәn. ri:-. -li'z-	n. 实现, 完成（等于realization）
 realise	2	'riәlaiz,'ri:-	vt. 实现, 认识到, 体会到, 了解, 认清, 使显得逼真, 变卖财产为现钱
-realised	8	'riəlaizd	v. 实现（realise的过去分词）	a. 实现的
+realised	2	'riəlaizd	v. 实现（realise的过去分词）	a. 实现的
 realism	4	'riәlizm	n. 写实主义, 现实, 实在论	[法] 现实主义
 realist	5	'riәlist	n. 现实主义者, 写实主义者, 实在论者
 realistic	3	riә'listik	a. 现实的, 逼真的, 现实主义的, 实在论的
 realistically	5	riә'listikli	adv. 写实地, 逼真地, 现实地
-realists	10	'rɪəlɪsts	n. 现实主义者, 写实主义者( realist的复数形式 )
-realities	10	riˈælitiz	n. 现实, 实际( reality的名词复数 ); 真实的事物
+realists	5	'rɪəlɪsts	n. 现实主义者, 写实主义者( realist的复数形式 )
+realities	2	riˈælitiz	n. 现实, 实际( reality的名词复数 ); 真实的事物
 reality	2	ri'æliti	n. 实在, 事实, 实体, 逼真	[法] 现实, 实在存在的事物, 实在性
 reality check	2	riˈæliti tʃek	n. 真情实况；现实的提醒
 reality tv	2		现实电视
@@ -1979,13 +1979,13 @@ realization	4	.riәlai'zeiʃәn	n. 实现, 领悟, 实得	[医] 现实化, 实�
 realizator	10	,riәlai'zeitә	性决定因子
 realize	1	'riәlaiz	vt. 了解, 实现, 使显得逼真, 变卖	vi. 变卖
 realize on	1		从…赚得
-realized	8		a. 实现的；已实现
-realizes	10	ˈriəlaiziz	v. 实现( realize的第三人称单数 ); 了解; （所担心的事）发生; 以…价格卖出
-realizing	10	'riәlaiziŋ. 'ri:-	a. 明确无误的；清晰生动地
+realized	1		a. 实现的；已实现
+realizes	1	ˈriəlaiziz	v. 实现( realize的第三人称单数 ); 了解; （所担心的事）发生; 以…价格卖出
+realizing	1	'riәlaiziŋ. 'ri:-	a. 明确无误的；清晰生动地
 reallocate	8	ri:'ælәkeit	[经] 重新分派
-reallocated	10	ri:ˈæləkeitid	v. 再分配, 再指派( reallocate的过去式和过去分词 )
-reallocates	10	ri:ˈæləkeits	v. 再分配, 再指派( reallocate的第三人称单数 )
-reallocating	10	ri':æləkeɪtɪŋ	v. 再分配, 再指派( reallocate的现在分词 )
+reallocated	8	ri:ˈæləkeitid	v. 再分配, 再指派( reallocate的过去式和过去分词 )
+reallocates	8	ri:ˈæləkeits	v. 再分配, 再指派( reallocate的第三人称单数 )
+reallocating	8	ri':æləkeɪtɪŋ	v. 再分配, 再指派( reallocate的现在分词 )
 reallocation	8		[计] 再分配
 really	1	'riәli	adv. 实际上, 真实地, 实在
 really and truly	2		千真万确
@@ -1996,29 +1996,29 @@ realpolitik	8	rei'ɑ:lpәuli'ti:k	n. <德>权力政治, 现实政治
 realtor	7	'riәltә	n. 房地产经纪人	[法] 房地产经纪人
 realty	8	'ri:lti	n. 不动产, 房地产	[经] 不动产, 房地产
 ream	7	ri:m	n. 令, 大量	vt. 扩(孔), 榨取, 挖
-reamed	10	ri:md	v. 令（纸张的计数单位）( ream的过去式和过去分词 ); 许多（文字）
+reamed	7	ri:md	v. 令（纸张的计数单位）( ream的过去式和过去分词 ); 许多（文字）
 reamer	8	'ri:mә	n. 钻孔器, 铰刀, 果汁压榨器	[化] 铰刀; 铰床
-reaming	9	'ri:miŋ	[机] 纹孔
+reaming	7	'ri:miŋ	[机] 纹孔
 reamplify	10	'ri:mplɪfaɪ	再放大
-reams	10	ri:mz	n. 令（纸张的计数单位）( ream的名词复数 ); 许多（文字）
+reams	7	ri:mz	n. 令（纸张的计数单位）( ream的名词复数 ); 许多（文字）
 reanalysis	8	'ri:nələsɪs	[计]再分析, 重新分析
 reanimate	8	ri:'ænimeit	vt. 使复活, 鼓舞, 鼓励	[医] 复苏, 回苏
-reanimated	10	ri:ˈænimeitid	v. 鼓舞( reanimate的过去式和过去分词 )
-reanimating	10	ri:ˈænimeitɪŋ	v. 鼓舞( reanimate的现在分词 )
+reanimated	8	ri:ˈænimeitid	v. 鼓舞( reanimate的过去式和过去分词 )
+reanimating	8	ri:ˈænimeitɪŋ	v. 鼓舞( reanimate的现在分词 )	vt. 使复活, 鼓舞, 鼓励	[医] 复苏, 回苏
 reanimation	9	.ri:æni'meiʃәn	n. 复活, 鼓舞, 鼓励
 reannex	10	,riːə'neks	vt. 再次并入(如领土)
 reap	5	ri:p	vt. 收割, 收获, 获得	vi. 收割, 得到报应
-reaped	10	ri:pt	v. 收割庄稼, 收获( reap的过去式和过去分词 ); （因自己或他人所为）获得（某事物）
+reaped	5	ri:pt	v. 收割庄稼, 收获( reap的过去式和过去分词 ); （因自己或他人所为）获得（某事物）
 reaper	8	'ri:pә	n. 收割者, 收割机
-reapers	10	ˈri:pəz	n. 收割者, 收获者( reaper的复数形式 ); 收割机
+reapers	8	ˈri:pəz	n. 收割者, 收获者( reaper的复数形式 ); 收割机
 reaphook	10	'ri:phjk	n. 镰刀, 弯月刀
 reapparel	10	,ri:ә'pærәl	v. 再穿衣
 reapparition	10	,ri:æpә'riʃәn	n. 再出现
 reappear	5	.ri:ә'piә	vi. 再出现
 reappearance	7	.ri:ә'piәrәns	n. 再现
-reappeared	10	ˌri:əˈpiəd	v. 再（出）现( reappear的过去式和过去分词 )
-reappearing	10	ˌri:əˈpiərɪŋ	v. 再（出）现( reappear的现在分词 )
-reappears	10	ri:ə'pɪəz	vi. 再现, 重现	v. 再（出）现( reappear的第三人称单数 )
+reappeared	5	ˌri:əˈpiəd	v. 再（出）现( reappear的过去式和过去分词 )
+reappearing	5	ˌri:əˈpiərɪŋ	v. 再（出）现( reappear的现在分词 )
+reappears	5	ri:ə'pɪəz	vi. 再现, 重现	v. 再（出）现( reappear的第三人称单数 )
 reapper	10	ˊriːpә	收割者,收割机
 reapplication	9	ri:æplɪ'keɪʃən	n. 再运用, 再申请
 reapply	8	,ri:ә'plai	[法] 再申请, 再运用
@@ -2027,15 +2027,15 @@ reappointment	8	ˌri:ə'pɔɪnmənt	n. 连任, 复职
 reapportion	10	.ri:ә'pɒ:ʃәn	vt. 重新分配
 reapportionment	8		[经] 再分摊
 reappraisal	7	.ri:ә'preizl	n. 重新估计, 重新评价	[经] 重新估价
-reappraisals	10	ˌri:əˈpreɪzəlz	n. 再评价( reappraisal的复数形式 )
+reappraisals	7	ˌri:əˈpreɪzəlz	n. 再评价( reappraisal的复数形式 )
 reappraise	8	.ri:ә'preiz	vt. 重新评估, 重新评价
-reappraised	10	ˈri:əˈpreizd	v. 重新评估, 重新评价( reappraise的过去式和过去分词 )
-reappraises	10	ˈri:əˈpreiziz	v. 重新评估, 重新评价( reappraise的第三人称单数 )
-reappraising	10	ˈri:əˈpreizɪŋ	v. 重新评估, 重新评价( reappraise的现在分词 )
+reappraised	8	ˈri:əˈpreizd	v. 重新评估, 重新评价( reappraise的过去式和过去分词 )
+reappraises	8	ˈri:əˈpreiziz	v. 重新评估, 重新评价( reappraise的第三人称单数 )
+reappraising	8	ˈri:əˈpreizɪŋ	v. 重新评估, 重新评价( reappraise的现在分词 )
 reapproach	10	,ri:ә'prәjtʃ	v. 再接近,再接洽
 reappropriate	10	,riːə'prəʊpriːeɪt	vt. 再次挪用；再次盗取
 reappropriation	9	,ri:ә,prәupri'eiʃәn	重拨款, 延长拨款
-reaps	10	ri:ps	v. 收割庄稼, 收获( reap的第三人称单数 ); （因自己或他人所为）获得（某事物）
+reaps	5	ri:ps	v. 收割庄稼, 收获( reap的第三人称单数 ); （因自己或他人所为）获得（某事物）
 rear	4	riә	n. 后面, 背后, 后方	a. 后面的, 背面的, 后方的	vt. 养育, 培养, 饲养, 举起, 树立, 栽种	vi. 高耸, 暴跳
 rear admiral	4		海军少将
 rear end	4		后部, 臀部
@@ -2050,24 +2050,24 @@ rear-engined	10	'rɪər'endʒɪnd	发动机置于尾部的
 rear-guard	10	riə ɡɑ:d	后驱
 rear-most	10	'rɪərm'əʊst	adj. 最后面的
 rear-wheel	10	'rɪərw'i:l	后轮
-reared	10	riəd	v. 饲养( rear的过去式和过去分词 ); 养育; 抚养; 抬起
+reared	4	riəd	v. 饲养( rear的过去式和过去分词 ); 养育; 抚养; 抬起
 rearer	10	'rɪərər	n. 养育栽培者, 用后脚站立的马; 中耕机
 rearguard	7	ˈrɪəgɑ:d	n. 后卫
 reargue	10	ri:'ɑ:^ju:	v. 再辩论, 重新辩论
 reargument	10	'reərɡjʊmənt	n. 再争论, 重新辩论
-rearing	7		n. 饲养；抚养；养育
+rearing	4		n. 饲养；抚养；养育
 rearm	8	ri:'ɑ:m	v. 重整军备, 重新武装
 rearmament	8	.ri:'ɑ:mәmәnt	n. 重整军备, 改良装备
-rearmed	10	ri:ˈɑ:md	v. 再武装, 改善（…的）装备( rearm的过去式和过去分词 )
-rearming	10	ri:r'mɪŋ	v. 再武装, 改善（…的）装备( rearm的现在分词 )
+rearmed	8	ri:ˈɑ:md	v. 再武装, 改善（…的）装备( rearm的过去式和过去分词 )
+rearming	8	ri:r'mɪŋ	v. 再武装, 改善（…的）装备( rearm的现在分词 )
 rearmost	9	'riәmәust	a. 最后的
 rearmounted	10	rɑ:'maʊntɪd	后悬挂（式）的，后置的
-rearms	10	ri:ˈɑ:mz	v. 再武装, 改善（…的）装备( rearm的第三人称单数 )
+rearms	8	ri:ˈɑ:mz	v. 再武装, 改善（…的）装备( rearm的第三人称单数 )
 rearrange	5	.ri:ә'reindʒ	vt. 再排列, 重新整理	[计] 重新排列; 重新整理
-rearranged	10	ˌri:əˈreɪndʒd	v. 重新安排( rearrange的过去式和过去分词 ); 重新布置; 改变既定的（计划等）; 做无用功
+rearranged	5	ˌri:əˈreɪndʒd	v. 重新安排( rearrange的过去式和过去分词 ); 重新布置; 改变既定的（计划等）; 做无用功
 rearrangement	6	,ri:ә'reindʒmәnt	[计] 重排, 重列	[化] 重排
-rearrangements	10	ˌri:əˈreindʒmənts	n. 重新整理( rearrangement的复数形式 )
-rearranges	10	ˌri:əˈreɪndʒz	v. 重新安排( rearrange的第三人称单数 ); 重新布置; 改变既定的（计划等）; 做无用功
+rearrangements	6	ˌri:əˈreindʒmənts	n. 重新整理( rearrangement的复数形式 )
+rearranges	5	ˌri:əˈreɪndʒz	v. 重新安排( rearrange的第三人称单数 ); 重新布置; 改变既定的（计划等）; 做无用功
 rearranging	9	ˌri:ə'reɪndʒɪŋ	v. 重新安排( rearrange的现在分词 ); 重新布置; 改变既定的（计划等）; 做无用功
 rearrest	9	ri:ә'rest	vt. 重新逮捕, 重新扣留, 重新拘留	[法] 再拘捕, 再拘留; 再拘捕, 拘留
 rearticulate	9	,ri:ɑ:'tikjuleit	vt. 再次阐明
@@ -2087,29 +2087,29 @@ reason with	1		与...评理
 reasonable	2	'ri:znәbl	a. 合理的, 明理的, 适当的	[法] 合理的, 公道的, 正当的
 reasonableness	5		[计] 合理性
 reasonably	3	'ri:znәbli	adv. 适度地, 相当地
-reasoned	6	'ri:z(ә)nd	a. 思路清晰的, 言之有据的
+reasoned	1	'ri:z(ә)nd	a. 思路清晰的, 言之有据的
 reasoner	9		[人名] 里森纳
-reasoning	4	'ri:zniŋ	n. 推论, 推理, 论证	[化] 推理
+reasoning	1	'ri:zniŋ	n. 推论, 推理, 论证	[化] 推理
 reasonless	10	'ri:znlis	a. 无理性的, 不明道理的, 不合理的
-reasons	8		n. 理由；理智；原因（reason的复数）
+reasons	1		n. 理由；理智；原因（reason的复数）	n. 理由, 原因, 理智, 道理, 前提, 理性	vt. 说服, 推论, 辩论	vi. 推论, 劝说, 思考
 reassemble	6	.ri:ә'sembl	vt. 重新召集, 重新装配	vi. 重新集合
-reassembled	10	ˌri:əˈsembəld	v. 重新组装( reassemble的过去式和过去分词 )
-reassembles	10	ˌri:əˈsembəlz	v. 重新组装( reassemble的第三人称单数 )
+reassembled	6	ˌri:əˈsembəld	v. 重新组装( reassemble的过去式和过去分词 )
+reassembles	6	ˌri:əˈsembəlz	v. 重新组装( reassemble的第三人称单数 )
 reassembly	9		[计] 重组
 reassert	6	.ri:ә'sә:t	vt. 再断言, 重复主张
-reasserted	10	ˈri:əˈsə:tid	v. 再断言, 重复主张( reassert的过去式和过去分词 )
-reasserting	10	ˈri:əˈsə:tɪŋ	v. 再断言, 重复主张( reassert的现在分词 )
+reasserted	6	ˈri:əˈsə:tid	v. 再断言, 重复主张( reassert的过去式和过去分词 )
+reasserting	6	ˈri:əˈsə:tɪŋ	v. 再断言, 重复主张( reassert的现在分词 )
 reassertion	8	.ri:ә'sә:ʃәn	n. 再主张
-reasserts	10	ˈri:əˈsə:ts	v. 再断言, 重复主张( reassert的第三人称单数 )
+reasserts	6	ˈri:əˈsə:ts	v. 再断言, 重复主张( reassert的第三人称单数 )
 reassess	6	.ri:ә'ses	vt. 再评价, 再摊派, 再课税
-reassessed	10	ˈri:əˈsest	v. 再估价, 再评价, 再课税( reassess的过去式和过去分词 )
-reassesses	10	ˈri:əˈsesiz	v. 再估价, 再评价, 再课税( reassess的第三人称单数 )
-reassessing	10	ˈri:əˈsesɪŋ	v. 再估价, 再评价, 再课税( reassess的现在分词 )
+reassessed	6	ˈri:əˈsest	v. 再估价, 再评价, 再课税( reassess的过去式和过去分词 )
+reassesses	6	ˈri:əˈsesiz	v. 再估价, 再评价, 再课税( reassess的第三人称单数 )
+reassessing	6	ˈri:əˈsesɪŋ	v. 再估价, 再评价, 再课税( reassess的现在分词 )
 reassessment	6		[经] 重新估价
-reassessments	10	ˌri:əˈsesmənts	n. 重新估计( reassessment的复数形式 )
+reassessments	6	ˌri:əˈsesmənts	n. 重新估计( reassessment的复数形式 )
 reassign	7	.ri:ә'sain	vt. 再分配, 再指定	[经] 转交, 转让
 reassignment	8		[计] 重赋值, 再赋值
-reassigns	10	riːə'saɪn	vt. 再分配；再指定
+reassigns	7	riːə'saɪn	vt. 再分配；再指定
 reassimilate	10	,riːə'sɪmɪleɪt	vt. 再吸收；再融合
 reassociate	10	,ri:ә'sәuʃieit	v. 再聚集
 reassociated	10	,riːə'səʊʃɪeɪt	vi. 再结合；再聚集	vt. 再结合；再聚集
@@ -2117,11 +2117,11 @@ reassorted	10	,riːə'sɔːt	vt. 再分类；再搭配
 reassume	9	.ri:ә'sju:m	vt. 再采取, 再接受, 再假定
 reassumption	10	.ri:ә'sʌmpʃәn	n. 再接受, 再假定
 reassurance	5	.ri:ә'ʃurәns	n. 安心, 放心, 再保证
-reassurances	10	ˌri:əˈʃʊərɵnsiz	n. 消除恐惧或疑虑( reassurance的复数形式 ); 恢复信心; 使人消除恐惧或疑虑的事物; 使人恢复信心的事物
+reassurances	5	ˌri:əˈʃʊərɵnsiz	n. 消除恐惧或疑虑( reassurance的复数形式 ); 恢复信心; 使人消除恐惧或疑虑的事物; 使人恢复信心的事物
 reassure	4	.ri:ә'ʃuә	vt. 使...安心, 向...再保证	[法] 重新保证, 再保险, 使清除疑虑
-reassured	9	,ri:ə'ʃuəd	a. 使消除疑虑的; 使放心的	v. 再保证, 恢复信心( reassure的过去式和过去分词)
-reassures	10	ˌri:əˈʃuəz	v. 消除恐惧或疑虑, 恢复信心( reassure的第三人称单数 )
-reassuring	5	.ri:ә'ʃuriŋ	a. 安心的, 可靠的, 鼓励的
+reassured	4	,ri:ə'ʃuəd	a. 使消除疑虑的; 使放心的	v. 再保证, 恢复信心( reassure的过去式和过去分词)
+reassures	4	ˌri:əˈʃuəz	v. 消除恐惧或疑虑, 恢复信心( reassure的第三人称单数 )
+reassuring	4	.ri:ә'ʃuriŋ	a. 安心的, 可靠的, 鼓励的
 reassuringly	7	ˌri:ə'ʃʊərɪŋlɪ	adv. 安慰地, 鼓励地
 reast	10	ri:st	vi. 拒绝前往（等于reest）
 reata	10	ri(:)'ɑ:tә	n. 套索
@@ -2132,9 +2132,9 @@ reattempt	10	,ri:ә'tempt	n. 再尝试, 重新尝试	v. 再尝试
 reaumur	10	'reiəmjuə	n. 列氏寒暑表	a. 列氏（温度计）的
 reave	10	ri:v	v. 剥夺, 抢走
 reaves	10	ri:vz	v. 剥夺, 抢走( reave的第三人称单数 )
-reaving	10	ri:vɪŋ	v. 剥夺, 抢走( reave的现在分词 )
+reaving	10	ri:vɪŋ	v. 剥夺, 抢走( reave的现在分词 )	v. 剥夺, 抢走
 reawaken	7	ri:ә'weikәn	vi.再度觉醒
-reawakening	8		v. 再度觉醒( reawaken的现在分词 )
+reawakening	7		v. 再度觉醒( reawaken的现在分词 )	vi.再度觉醒
 reb	10	reb	n. 犹太人的尊称（相当于“先生”, 与姓名连用）
 reba	10	'ri:bə	n. (Reba)人名；(英)里巴, 里芭(女名)；(塞)雷巴	abbr. 放射免疫电泳结合测定（radioimmunoelectrophoretic binding assay）
 rebab	10	ri'bɑ:b,rә-	n. 雷贝琴(乐器的一种)
@@ -2168,9 +2168,9 @@ rebel against	3		反抗
 rebel at	3		厌恶
 rebeldom	10	'rebәldәm	n. [总称]起义者, 叛乱者,叛区
 rebeller	10	'reb(ə)l	n. 反叛者；造反者；叛乱分子；反抗者；反对任何权威和控制的人	a. 反叛的；造反的；反抗的；反叛者的；造反者的；反抗者的	vi. 反叛；造反：；反抗；不服从：
-rebelling	10	ˈrebəlɪŋ	a. 叛逆性的	v. 反抗政府( rebel的现在分词 ); 反抗权威
+rebelling	3	ˈrebəlɪŋ	a. 叛逆性的	v. 反抗政府( rebel的现在分词 ); 反抗权威
 rebellion	4	ri'beljәn	n. 谋反, 叛乱, 反抗	[法] 造反, 反叛, 叛乱
-rebellions	10	riˈbeliənz	n. 对政府的（尤指武装）反抗( rebellion的复数形式 ); 造反; （对权威的）反抗; 背叛行为
+rebellions	4	riˈbeliənz	n. 对政府的（尤指武装）反抗( rebellion的复数形式 ); 造反; （对权威的）反抗; 背叛行为
 rebellious	6	ri'beljәs	a. 造反的, 反抗的	[法] 造反的, 反抗的, 反判的
 rebelliously	9	rɪ'beljəslɪ	adv. 造反地, 难以控制地
 rebelliousness	8	rɪ'beljəsnəs	n. 造反, 难以控制
@@ -2201,10 +2201,10 @@ reboso	10	ri'bәjsәj,rei-	n. 西班牙和美洲国家妇女用的长围巾(或�
 rebound	4	ri'baund	vi. 弹回, 返回, 产生事与愿违的结果	vt. 使弹回, 使返回	n. 反弹, 返回, 篮板球, 振作	rebind的过去式和过去分词
 rebound job	4		临时过渡的工作
 rebound team	4		（球队淘汰后）转而支持的球队
-rebounded	10	ˈri:ˈbaʊndid	v. 弹回( rebound的过去式和过去分词 ); 反弹; 产生反作用; 未能奏效
+rebounded	4	ˈri:ˈbaʊndid	v. 弹回( rebound的过去式和过去分词 ); 反弹; 产生反作用; 未能奏效
 rebounder	10	'ri:bajndә(r),ri'b-	n. 善于篮板球之球员
-rebounding	8	riˈbaundiŋ	n. 蹦跳运动	v. 弹回( rebound的现在分词 ); 反弹; 产生反作用; 未能奏效
-rebounds	10	'ri:'bɑʊndz	n. 反弹球( rebound的名词复数 ); 回弹球; 抢断篮板球; 复兴	v. 弹回( rebound的第三人称单数 ); 反弹; 产生反作用; 未能奏效
+rebounding	4	riˈbaundiŋ	n. 蹦跳运动	v. 弹回( rebound的现在分词 ); 反弹; 产生反作用; 未能奏效
+rebounds	4	'ri:'bɑʊndz	n. 反弹球( rebound的名词复数 ); 回弹球; 抢断篮板球; 复兴	v. 弹回( rebound的第三人称单数 ); 反弹; 产生反作用; 未能奏效
 rebozo	10	ri'bәuzәu	n. 长围巾
 rebrand	10	ˌri:ˈbrænd	v. 给（产品或组织）重新命名（或包装）, 重塑…的形象
 rebranding	10	ˌri:'brændɪŋ	n. 重新包装；重塑形象
@@ -2214,19 +2214,19 @@ rebroadcasted	10	ri:ˈbrɔ:dkɑ:stid	v. 转播, 重播( rebroadcast的过去式�
 rebroadcasting	10	reb'rɔ:dkɑ:stɪŋ	v. 转播, 重播( rebroadcast的现在分词 )
 rebudgeting	10	'ri:'bʌdʒitiŋ	重审预算, 重编预算
 rebuff	6	ri'bʌf	n. 断然拒绝, 严厉拒绝, 漠不关心	vt. 严厉拒绝
-rebuffed	10	rɪˈbʌft	v. 粗暴拒绝, 冷落( rebuff的过去式和过去分词 )
-rebuffing	10	rɪˈbʌfɪŋ	v. 粗暴拒绝, 冷落( rebuff的现在分词 )
-rebuffs	10	rɪˈbʌfs	n. 粗暴拒绝, 轻蔑回绝( rebuff的名词复数 )	v. 粗暴拒绝, 冷落( rebuff的第三人称单数 )
+rebuffed	6	rɪˈbʌft	v. 粗暴拒绝, 冷落( rebuff的过去式和过去分词 )
+rebuffing	6	rɪˈbʌfɪŋ	v. 粗暴拒绝, 冷落( rebuff的现在分词 )
+rebuffs	6	rɪˈbʌfs	n. 粗暴拒绝, 轻蔑回绝( rebuff的名词复数 )	v. 粗暴拒绝, 冷落( rebuff的第三人称单数 )
 rebuild	3	ri'bild	vt. 改建, 重建, 改造	vi. 重建
 rebuilder	9	ri:'bildә	重建者
-rebuilding	5		n. 重建
-rebuilds	10	ri:ˈbɪldz	v. 重建( rebuild的第三人称单数 ); 重新组装; 再形成某事物; 恢复
-rebuilt	7		rebuild的过去式和过去分词	[经] 重新组装
+rebuilding	3		n. 重建
+rebuilds	3	ri:ˈbɪldz	v. 重建( rebuild的第三人称单数 ); 重新组装; 再形成某事物; 恢复
+rebuilt	3		rebuild的过去式和过去分词	[经] 重新组装
 rebuke	6	ri'bju:k	n. 指责, 谴责, 非难	vt. 斥责, 指责, 制止
-rebuked	10	riˈbju:kt	v. 责难或指责( rebuke的过去式和过去分词 )
+rebuked	6	riˈbju:kt	v. 责难或指责( rebuke的过去式和过去分词 )
 rebukeful	10	rɪb'ju:kfəl	a. 充满责备的, 责骂性的
-rebukes	10	riˈbju:ks	v. 责难或指责( rebuke的第三人称单数 )
-rebuking	10	riˈbju:kɪŋ	v. 责难或指责( rebuke的现在分词 )
+rebukes	6	riˈbju:ks	v. 责难或指责( rebuke的第三人称单数 )
+rebuking	6	riˈbju:kɪŋ	v. 责难或指责( rebuke的现在分词 )	n. 指责, 谴责, 非难	vt. 斥责, 指责, 制止
 rebunk	10	ri:'bʌŋk	vt.恢复…的名誉
 reburial	8		再掩埋
 reburn	10	'ri:'bә:n	再烧
@@ -2235,13 +2235,13 @@ rebury	8	ri'beri	v. 再埋葬, 重新埋葬
 rebus	9	'ri:bәs	n. 谜, 画谜
 rebuses	10	ri:'bəsɪz	n. （以画代词语, 尤其是名字的）画谜, 组字画( rebus的名词复数 )
 rebut	7	ri'bʌt	vi. 反驳	vt. 辩驳, 反驳, 揭露
-rebuts	10	rɪˈbʌts	v. 反驳, 驳回( rebut的第三人称单数 ); 击退
+rebuts	7	rɪˈbʌts	v. 反驳, 驳回( rebut的第三人称单数 ); 击退
 rebuttable	9		a. 可辩驳的, 可驳回的, 可反驳的	[法] 可反驳的, 可辩驳的, 举出反证的
 rebuttal	6	ri'bʌtәl	n. 辩驳, 驳回, 反驳, 反驳的证据, 反证	[法] 辩驳, 反驳, 驳回
-rebuttals	10	rɪˈbʌtlz	n. 举反例, 反驳, 抗辩( rebuttal的复数形式 )
-rebutted	10	rɪ'bʌtɪd	v. 反驳, 驳回( rebut的过去式和过去分词 ); 击退
+rebuttals	6	rɪˈbʌtlz	n. 举反例, 反驳, 抗辩( rebuttal的复数形式 )
+rebutted	7	rɪ'bʌtɪd	v. 反驳, 驳回( rebut的过去式和过去分词 ); 击退
 rebutter	10	ri'bʌtә	n. 反驳者, 第三次答辩, 反证	[法] 辩驳的人, 第三次答辩, 反驳的论点
-rebutting	10	rɪ'bʌtɪŋ	v. 反驳, 驳回( rebut的现在分词 ); 击退
+rebutting	7	rɪ'bʌtɪŋ	v. 反驳, 驳回( rebut的现在分词 ); 击退
 rec	7		[计] 接收, 记录, 恢复, 补偿, 娱乐
 recalcitrance	8	ri'kælsitrәns	n. 反抗, 不服从, 顽抗
 recalcitrancy	10	ri'kælsitrәnsi	n. 反抗, 不顺从
@@ -2249,24 +2249,24 @@ recalcitrant	6	ri'kælsitrәnt	a. 反抗的, 反对的, 顽抗的	n. 反抗者, 
 recalcitrate	10	ri'kælsitreit	vi. 不服从, 执拗, 反抗, 踢回去
 recalcitration	10	ri.kælsi'treiʃәn	n. 反对, 反抗, 顽抗
 recalculate	8	ri:'kælkjuleit	vt. 重新计算, 重新估计
-recalculated	10	riː'kælkjʊleɪt	vt. 重新计算；重新估计
-recalculates	10	riː'kælkjʊleɪt	vt. 重新计算；重新估计
-recalculating	10	riː'kælkjʊleɪt	vt. 重新计算；重新估计
+recalculated	8	riː'kælkjʊleɪt	vt. 重新计算；重新估计
+recalculates	8	riː'kælkjʊleɪt	vt. 重新计算；重新估计
+recalculating	8	riː'kælkjʊleɪt	vt. 重新计算；重新估计
 recalculation	9	ri:'kælkjuleiʃәn	n. 重算	[计] 重算
 recalesce	10	,ri:kә'les	v. 产生复辉现象, 再炽热
 recalibrate	10	rɪ'kælɪbreɪt	重新刻度, 再校准
 recalibration	9		[计] 重新校准, 再校准
 recall	2	ri'kɒ:l	n. 回忆, 召回, 撤消	vt. 回想, 回忆, 召回, 撤消, 使恢复	[计] 检索
-recalled	8	riˈkɔ:ld	v. 回忆起( recall的过去式和过去分词 ); 使想起; 使想到; 勾起
-recalling	9	riˈkɔ:lɪŋ	v. 回忆起( recall的现在分词 ); 使想起; 使想到; 勾起
-recalls	10	riˈkɔ:lz	v. 回忆起( recall的第三人称单数 ); 使想起; 使想到; 勾起
+recalled	2	riˈkɔ:ld	v. 回忆起( recall的过去式和过去分词 ); 使想起; 使想到; 勾起
+recalling	2	riˈkɔ:lɪŋ	v. 回忆起( recall的现在分词 ); 使想起; 使想到; 勾起
+recalls	2	riˈkɔ:lz	v. 回忆起( recall的第三人称单数 ); 使想起; 使想到; 勾起
 recamier	10	,reikә'mjei	n. (设有高头靠、低搁脚板的)贵族式卧榻
 recandescence	10	,ri:kæn'desәns	n. 复亮, 复辉
 recant	7	ri'kænt	vt. 放弃	vi. 放弃信仰, 撤回声明, 公开认错
 recantation	9	.ri:kæn'teiʃәn	n. 放弃信仰, 改变论调
-recanted	10	rɪˈkæntid	v. 撤回（声明）, 放弃（信仰或主张）( recant的过去式和过去分词 )
-recanting	10	rɪˈkæntɪŋ	v. 撤回（声明）, 放弃（信仰或主张）( recant的现在分词 )
-recants	10	rɪˈkænts	v. 撤回（声明）, 放弃（信仰或主张）( recant的第三人称单数 )
+recanted	7	rɪˈkæntid	v. 撤回（声明）, 放弃（信仰或主张）( recant的过去式和过去分词 )
+recanting	7	rɪˈkæntɪŋ	v. 撤回（声明）, 放弃（信仰或主张）( recant的现在分词 )
+recants	7	rɪˈkænts	v. 撤回（声明）, 放弃（信仰或主张）( recant的第三人称单数 )
 recap	7	ri:'kæp	vt. 翻新胎面	n. 翻新的轮胎
 recapitalise	10	ri:'kæpitəlaiz	vt. [主英国英语] = recapitalize
 recapitalization	9	ri:,kæpitәlai'zeiʃәn;-li'z-	n. 调整资本	[经] 调整资本, 改变资本的构成
@@ -2274,37 +2274,37 @@ recapitalize	9	ri:'kæpitәlaiz	vt. 调整...的资本
 recapitalized	10	ˈri:kəˈpitəlaizd	v. 调整…的资本( recapitalize的过去分词 )
 recapitalizing	10	ˈri:kəˈpitəlaizɪŋ	v. 调整…的资本( recapitalize的现在分词 )
 recapitulate	8	.ri:kә'pitjuleit	v. 重述要点, 概括, 摘要
-recapitulated	10	ˌri:kəˈpɪtʃəˌleɪtid	v. 总结, 扼要重述( recapitulate的过去式和过去分词 )
-recapitulates	10	ˌri:kəˈpɪtʃəˌleɪts	n. 总结, 扼要重述( recapitulate的名词复数 )	v. 总结, 扼要重述( recapitulate的第三人称单数 )
-recapitulating	10	ˌri:kəˈpɪtʃəˌleɪtɪŋ	v. 总结, 扼要重述( recapitulate的现在分词 )
+recapitulated	8	ˌri:kəˈpɪtʃəˌleɪtid	v. 总结, 扼要重述( recapitulate的过去式和过去分词 )
+recapitulates	8	ˌri:kəˈpɪtʃəˌleɪts	n. 总结, 扼要重述( recapitulate的名词复数 )	v. 总结, 扼要重述( recapitulate的第三人称单数 )
+recapitulating	8	ˌri:kəˈpɪtʃəˌleɪtɪŋ	v. 总结, 扼要重述( recapitulate的现在分词 )
 recapitulation	8	ri:kәpitjj'leiʃ(ә)n	n. 重述要点, 概括, 摘要	[医] 再演, 重演
 recapitulatory	10	ri:kə'pɪtjʊlətərɪ	a. 概括性的, 着重阐述要点的
-recapped	10	ri:ˈkæpt	v. 翻新（轮胎）的胎面( recap的过去式和过去分词 ); 扼要重述, 概括
+recapped	7	ri:ˈkæpt	v. 翻新（轮胎）的胎面( recap的过去式和过去分词 ); 扼要重述, 概括
 recapper	10	ri:'kæpə	轮胎翻新器
-recapping	10	ri:ˈkæpɪŋ	v. 翻新（轮胎）的胎面( recap的现在分词 ); 扼要重述, 概括
-recaps	10	ri:ˈkæps	n. 胎面翻新的轮胎( recap的名词复数 ); 重述要点; <新闻>简明新闻	v. 翻新（轮胎）的胎面( recap的第三人称单数 ); 扼要重述, 概括
+recapping	7	ri:ˈkæpɪŋ	v. 翻新（轮胎）的胎面( recap的现在分词 ); 扼要重述, 概括
+recaps	7	ri:ˈkæps	n. 胎面翻新的轮胎( recap的名词复数 ); 重述要点; <新闻>简明新闻	v. 翻新（轮胎）的胎面( recap的第三人称单数 ); 扼要重述, 概括
 recaption	10	ri:'kæpʃәn	n. 取回, 领回
 recapture	5	.ri:'kæptʃә	n. 取回, 夺回	vt. 再捕获, 夺回, 重温
-recaptured	10	ri:ˈkæptʃəd	v. 重新捕获[夺回]( recapture的过去式和过去分词 ); 再次经历、体验或产生
-recaptures	10	ri:ˈkæptʃəz	n. 重新捕获, 再次体验( recapture的名词复数 )	v. 重新捕获[夺回]( recapture的第三人称单数 ); 再次经历、体验或产生
-recapturing	10	ri:ˈkæptʃərɪŋ	v. 重新捕获[夺回]( recapture的现在分词 ); 再次经历、体验或产生
+recaptured	5	ri:ˈkæptʃəd	v. 重新捕获[夺回]( recapture的过去式和过去分词 ); 再次经历、体验或产生
+recaptures	5	ri:ˈkæptʃəz	n. 重新捕获, 再次体验( recapture的名词复数 )	v. 重新捕获[夺回]( recapture的第三人称单数 ); 再次经历、体验或产生
+recapturing	5	ri:ˈkæptʃərɪŋ	v. 重新捕获[夺回]( recapture的现在分词 ); 再次经历、体验或产生
 recarbonation	10	'ri:kɑ:bә'neiʃәn	再碳酸化
 recarbonize	10	'ri:'kɑ:bәnaiz	再碳化
 recarburize	10	ri:'kɑ:bjә,raiz	使再碳化, 使再渗碳
 recast	6	.ri:'kɑ:st	vt. 重铸, 重作, 改造	n. 重铸, 改换角色
-recasting	9		[机] 重铸
-recasts	10	ri:ˈkæsts	v. 再铸( recast的第三人称单数 ); 重塑; 改正; 改作
+recasting	6		[机] 重铸
+recasts	6	ri:ˈkæsts	v. 再铸( recast的第三人称单数 ); 重塑; 改正; 改作
 recausticizer	10	ri'kɔ:stisaizә	辅助苛化器
 recce	8	'reki	n. 侦察, 搜索	v. 侦察
 recco	10	'rekəʊ	abbr. reconnaissance 侦察
 recd	10	'rekd	abbr. received 被接受的
 recede	5	ri'si:d	vi. 向后退, 退却, 收回, 降低, 减弱	[医] 退缩
 recede from	5		撤回, 收回
-receded	10	riˈsi:did	v. 逐渐远离( recede的过去式和过去分词 ); 向后倾斜; 自原处后退或避开别人的注视; 尤指问题
-recedes	10	riˈsi:dz	v. 逐渐远离( recede的第三人称单数 ); 向后倾斜; 自原处后退或避开别人的注视; 尤指问题
-receding	7	riˈsi:dɪŋ	v. 逐渐远离( recede的现在分词 ); 向后倾斜; 自原处后退或避开别人的注视; 尤指问题
+receded	5	riˈsi:did	v. 逐渐远离( recede的过去式和过去分词 ); 向后倾斜; 自原处后退或避开别人的注视; 尤指问题
+recedes	5	riˈsi:dz	v. 逐渐远离( recede的第三人称单数 ); 向后倾斜; 自原处后退或避开别人的注视; 尤指问题
+receding	5	riˈsi:dɪŋ	v. 逐渐远离( recede的现在分词 ); 向后倾斜; 自原处后退或避开别人的注视; 尤指问题
 receipt	3	ri'si:t	n. 收据, 收入, 收到	vt. 开...的收据
-receipting	10	rɪ'siːt	n. 收到；收据；收入	vt. 收到
+receipting	3	rɪ'siːt	n. 收到；收据；收入	vt. 收到
 receiptor	10	ri'si:tә(r)	n. 收受人, [律]被扣押财产的受托保管人
 receivability	10	rɪsi:və'bɪlɪtɪ	n. 可以接受, 可接纳
 receivable	8	ri'si:vәbl	a. 可接受的, 可收到的	n. 应收帐款
@@ -2318,12 +2318,12 @@ receive into	1		接受,接纳,接收…
 receive odds	3		接受让步
 receive publicity	3		受到关注,引起注目
 receive wide advertisement	3		广为流传
-received	6	ri'si:vd	a. 被一般承认的, 公认的
+received	1	ri'si:vd	a. 被一般承认的, 公认的
 receiver	3	ri'si:vә	n. 接收器；接受者；收信机；收款员, 接待者
 receiver general	3	riˈsi:və ˈdʒenərəl	税收局长
-receivers	10	rɪ'si:vəz	n. 接受者( receiver的复数形式 ); 听筒; 无限电接收机; （破产公司的）官方接管人
+receivers	3	rɪ'si:vəz	n. 接受者( receiver的复数形式 ); 听筒; 无限电接收机; （破产公司的）官方接管人
 receivership	6	ri'si:vәʃip	[经] 清算人(接收人)办公室, 清算人职能
-receiving	6	ri'si:viŋ	[计] 接收
+receiving	1	ri'si:viŋ	[计] 接收
 recelebrate	10	ri:'selәbreit	v. 重新庆祝, 再庆祝
 recency	9	'ri:snsi	n. 崭新, 新近
 recense	10	ri'sens	v. 校订, 修正
@@ -2336,7 +2336,7 @@ recently	1	'ri:sntli	adv. 最近
 recentness	10	'ri:sntnes	n. 最近
 recept	10	'ri:sept	n. 对相似物体之连续感觉而形成感觉
 receptacle	7	ri'septәkl	n. 容器, 花托, 插座	[医] 容器, [接]受器, 花托
-receptacles	10	rɪ'septəklz	n. 容器, 放置物品的地方( receptacle的复数形式 )
+receptacles	7	rɪ'septəklz	n. 容器, 放置物品的地方( receptacle的复数形式 )
 receptible	10	ri'septәbl	a. 能接受的, 能被接受的
 reception	3	ri'sepʃәn	n. 接待, 接受, 招待会	[医] 接受, 感受
 reception center	3	riˈsepʃən ˈsentə	接待站
@@ -2345,22 +2345,22 @@ reception class	3	riˈsepʃən klɑ:s	n. <英>（幼儿学校中的）小班
 reception desk	3		接待处
 reception room	3		接待室
 receptionist	5	ri'sepʃәnist	n. 接待员
-receptionists	10	rɪˈsepʃənɪsts	n. （旅馆、事务所等雇用的）接待员( receptionist的复数形式 )
+receptionists	5	rɪˈsepʃənɪsts	n. （旅馆、事务所等雇用的）接待员( receptionist的复数形式 )
 receptive	5	ri'septiv	a. 能接纳的	[医] 接受的, 感受的
 receptiveness	9	rɪ'septɪvnəs	感受性
 receptivity	7	.ri:sep'tiviti	n. 感受性, 接受能力
 receptor	4	ri'septә	n. 受体, 感觉器官	[化] 接受器; 受体
 receptorology	10	ri,septә'rɔlәdʒi	n. (研究受体单元分子的)受体学
-receptors	10	rɪˈseptəz	n. <生>感受器, 受体( receptor的复数形式 )
+receptors	4	rɪˈseptəz	n. <生>感受器, 受体( receptor的复数形式 )
 recertification	9	'ri:,s\\\\:tifi'keiʃәn	n. 换发新证
 recess	5	ri'ses	n. 休息, 休会, 放假, 凹进处, 深处	vt. 使凹进	vi. 休假, 休息
-recessed	7		a. 嵌壁式的；深底的
-recesses	10	rɪ'sesɪz	n. 壁凹( recess的名词复数 ); （工作或业务活动的）中止或暂停期间; 学校的课间休息; 某物内部的凹形空间	v. 把某物放在墙壁的凹处( recess的第三人称单数 ); 将（墙）做成凹形, 在（墙）上做壁龛; 休息, 休会, 休庭
-recessing	10	rɪ'sesɪŋ	v. 把某物放在墙壁的凹处( recess的现在分词 ); 将（墙）做成凹形, 在（墙）上做壁龛; 休息, 休会, 休庭
+recessed	5		a. 嵌壁式的；深底的
+recesses	5	rɪ'sesɪz	n. 壁凹( recess的名词复数 ); （工作或业务活动的）中止或暂停期间; 学校的课间休息; 某物内部的凹形空间	v. 把某物放在墙壁的凹处( recess的第三人称单数 ); 将（墙）做成凹形, 在（墙）上做壁龛; 休息, 休会, 休庭
+recessing	5	rɪ'sesɪŋ	v. 把某物放在墙壁的凹处( recess的现在分词 ); 将（墙）做成凹形, 在（墙）上做壁龛; 休息, 休会, 休庭
 recession	3	ri'seʃәn	n. 后退, 凹处, 衰退, 归还	[医] 退缩
 recessional	9	ri'seʃәnl	a. 归还的, 后退的, (基督教仪式结束时)唱的, (议会)休会的	n. 退场乐曲
 recessionary	7	ri'seʃәnәri	a. (经济)衰退的, 衰退期的
-recessions	10	riˈseʃənz	n. 经济衰退( recession的复数形式 ); 不景气; 后退; 撤退
+recessions	3	riˈseʃənz	n. 经济衰退( recession的复数形式 ); 不景气; 后退; 撤退
 recessive	8	ri'sesiv	a. 后退的, 逆行的, 隐性的	n. 隐性性状
 recesso	10	ri'sesәu	浴室陶瓷装置件(如凹式肥皂盒)
 rechallenge	10	ret'ʃæləndʒ	激发试验
@@ -2369,10 +2369,10 @@ rechannel	10	ri:'tʃænl	vt. 使改道
 rechanneling	10	ri:'tʃænəl	vt. 使改道
 recharge	6	ri:'tʃɑ:dʒ	vt. 再充电, 再装填, 再控告, 再袭击	vi. 再袭击	n. 再袭击, 再装填
 rechargeable	7		[电] 接充电
-recharged	9	ri:ˈtʃɑ:dʒd	v. 充电( recharge的过去式和过去分词 ); 给（枪）再装弹药; 养精蓄锐; 休整
+recharged	6	ri:ˈtʃɑ:dʒd	v. 充电( recharge的过去式和过去分词 ); 给（枪）再装弹药; 养精蓄锐; 休整
 recharger	9		[化] 再装填器
-recharges	10	ri:ˈtʃɑ:dʒz	v. 充电( recharge的第三人称单数 ); 给（枪）再装弹药; 养精蓄锐; 休整
-recharging	9	rɪ'tʃa:dʒɪŋ	v. 充电( recharge的现在分词 ); 给（枪）再装弹药; 养精蓄锐; 休整
+recharges	6	ri:ˈtʃɑ:dʒz	v. 充电( recharge的第三人称单数 ); 给（枪）再装弹药; 养精蓄锐; 休整
+recharging	6	rɪ'tʃa:dʒɪŋ	v. 充电( recharge的现在分词 ); 给（枪）再装弹药; 养精蓄锐; 休整
 recharter	10	ri:'tʃɑ:tә	重租(船)
 rechauffe	10	'retʃɔ:f	n. 回锅的菜肴，再煮热的剩菜
 recheat	10	ri'tʃi:t	n. <古>召唤猎犬的号声,猎犬集合号
@@ -2387,12 +2387,12 @@ recidivate	10	ri: 'sidәveit	vi.复返, 再犯
 recidivation	10	ri,sidi'veiʃәn	n. 复返, 再犯
 recidivism	7	ri'sidivizm	n. 累犯	[医] 复发趋向, 再发趋向, 再犯趋向
 recidivist	8	ri'sidivist	n. 惯犯	[医] 复发者, 再犯罪者, 累犯
-recidivists	10	riˈsidivists	n. 惯犯, 累犯( recidivist的复数形式 )
+recidivists	8	riˈsidivists	n. 惯犯, 累犯( recidivist的复数形式 )
 recidivity	10	,resi'divәti	n. 再犯之倾向,累犯习性
 recidivous	10	ri'sidivәs	a. 经常犯罪的, 有经常犯罪倾向的
 recife	10	re'si:fə	n. 累西腓（巴西东北部城市）
 recipe	3	'resipi	n. 食谱, 处方, 秘诀	[医] 取(处方头语), 处方
-recipes	10	'resəpɪz	n. 烹饪法( recipe的名词复数 ); 食谱; 方法; 秘诀
+recipes	3	'resəpɪz	n. 烹饪法( recipe的名词复数 ); 食谱; 方法; 秘诀
 recipher	10	ri:'saifә(r)	vt.将…重译成密码
 recipience	10	ri'sipiәns	n. 感受, 容纳
 recipiency	10	rɪ'sɪpɪənsɪ	容纳
@@ -2400,17 +2400,17 @@ recipient	3	ri'sipiәnt	a. 领受的, 容易接受的, 感受性强的	n. 领受
 reciprocal	5	ri'siprәkl	a. 互惠的, 相互的, 相等的, 倒数的, 彼此相反的	n. 倒数, 互相起作用的事物
 reciprocally	8		adv. 相互地；相反地；互惠地
 reciprocate	6	ri'siprәkeit	vt. 回报, 互换, 交换, 报答, 使往复运动	vi. 往复运动, 回报, 互换, 酬答
-reciprocated	9	rɪˈsɪprəˌkeɪtid	v. 报答, 酬答( reciprocate的过去式和过去分词 ); （机器的部件）直线往复运动
-reciprocates	10	rɪˈsɪprəˌkeɪts	n. 报答, 酬答( reciprocate的名词复数 ); （机器的部件）直线往复运动	v. 报答, 酬答( reciprocate的第三人称单数 ); （机器的部件）直线往复运动
-reciprocating	9	ri'siprәkeitiŋ	[医] 交互的, 往复的
+reciprocated	6	rɪˈsɪprəˌkeɪtid	v. 报答, 酬答( reciprocate的过去式和过去分词 ); （机器的部件）直线往复运动
+reciprocates	6	rɪˈsɪprəˌkeɪts	n. 报答, 酬答( reciprocate的名词复数 ); （机器的部件）直线往复运动	v. 报答, 酬答( reciprocate的第三人称单数 ); （机器的部件）直线往复运动
+reciprocating	6	ri'siprәkeitiŋ	[医] 交互的, 往复的
 reciprocation	9	ri.siprә'keiʃәn	n. 交互作用, 交换, 往复运动	[电] 互易法
 reciprocator	10	ri'siprәkeitә	n. 报答者, 往复式机器	[计] 倒数器
 reciprocitarian	10	,resiprɔsi'teәriәn	n. 支持通商互惠者	a. (通商)互惠的
 reciprocity	6	.resi'prɒsiti	n. 相互性, 相互作用, 互惠主义	[经] 互惠性, 相关性
 recircle	10	ri:'s\\\\:kl	v. 再盘旋
 recirculate	8	ri'sә:kjuleit	[计] 重循环	[化] 循环; 再循环
-recirculated	9		a. 再循环的	v. 再循环（recirculate的过去式和过去分词）
-recirculating	9	rɪ'sɜ:kjʊleɪtɪŋ	再循环
+recirculated	8		a. 再循环的	v. 再循环（recirculate的过去式和过去分词）
+recirculating	8	rɪ'sɜ:kjʊleɪtɪŋ	再循环
 recirculation	8	,ri:'s\\\\:kjj'leiʃәn	[计] 信息再循环	[医] 再循环, 再流转
 recision	9	ri'siʒәn	n. 取消, 废除
 recission	10	rɪ'sɪʒən	n. 撤销，解除
@@ -2418,17 +2418,17 @@ recit	10	ri:'sɪt	abbr. recitation 朗诵; 背诵; recitativo (Italian=recitativ
 recitable	10	riˊsaitәbl	a. 可吟诵的,适于吟诵的,可细说的
 recital	6	ri'saitl	n. 背诵, 吟诵, 详述	[法] 叙述, 评述, 列举
 recitalist	10	ri'saitəlist	n. 独唱者；独奏者；单独演出者
-recitals	10	rɪˈsaɪtlz	n. 独唱会( recital的复数形式 ); 独奏会; 小型音乐会、舞蹈表演会等; 一系列事件等的详述
+recitals	6	rɪˈsaɪtlz	n. 独唱会( recital的复数形式 ); 独奏会; 小型音乐会、舞蹈表演会等; 一系列事件等的详述
 recitatif	10	,resitә'ti:f	a. 背诵的, 吟诵的, 叙述的
 recitation	6	.resi'teiʃәn	n. 详述, 吟诵, 背诵的诗	[法] 叙述, 评述, 书面陈述
-recitations	10	resɪ'teɪʃnz	n. 复习/实习课程; 朗诵( recitation的复数形式 ); 背诵; 习题课
+recitations	6	resɪ'teɪʃnz	n. 复习/实习课程; 朗诵( recitation的复数形式 ); 背诵; 习题课
 recitative	8	'resiteitiv	a. 吟诵的, 背诵的, 叙述的
 recitativo	10	,resitә'ti:vәj	a. 背诵的, 吟诵的, 叙述的
 recite	4	ri'sait	v. 背诵, 朗读, 叙述
-recited	10	riˈsaitid	v. 背诵( recite的过去式和过去分词 ); 详述, 列举
+recited	4	riˈsaitid	v. 背诵( recite的过去式和过去分词 ); 详述, 列举
 reciter	10	ri'saitә	n. 背诵者, 吟诵者, 朗诵者
-recites	10	riˈsaits	v. 背诵( recite的第三人称单数 ); 详述, 列举
-reciting	10	riˈsaitɪŋ	v. 背诵( recite的现在分词 ); 详述, 列举
+recites	4	riˈsaits	v. 背诵( recite的第三人称单数 ); 详述, 列举
+reciting	4	riˈsaitɪŋ	v. 背诵( recite的现在分词 ); 详述, 列举
 recitingnote	10	ri'saitiŋnәut	[音]朗吟符, 朗吟调
 recivilize	10	'ri:'sivilaiz	vt.使恢复文明
 reck	10	rek	vt. 介意, 和...相关	vi. 有关系, 介意
@@ -2446,37 +2446,37 @@ reckon on	3		指望, 依赖
 reckon up	3		合计,累计,统计
 reckon with	3		和...算帐, 认真对付
 reckon without	3		未考虑到,忽略了…
-reckoned	10	ˈrekənd	v. <正>计算( reckon的过去式和过去分词 ); 猜想; 考虑; <非正>思忖
+reckoned	3	ˈrekənd	v. <正>计算( reckon的过去式和过去分词 ); 猜想; 考虑; <非正>思忖
 reckoner	10	'rekәnә	n. 计算者, 清算人, 计算手册
-reckoning	6	'rekәniŋ	n. 计算, 算帐, 清算	[经] 计算, 算帐, 估计
-reckonings	10	ˈrekənɪŋz	n. 计算( reckoning的复数形式 ); 船只位置的推算; 账目; （尤指体育运动）属于可能胜出者行列之内
-reckons	10	ˈrekənz	v. <正>计算( reckon的第三人称单数 ); 猜想; 考虑; <非正>思忖
+reckoning	3	'rekәniŋ	n. 计算, 算帐, 清算	[经] 计算, 算帐, 估计
+reckonings	3	ˈrekənɪŋz	n. 计算( reckoning的复数形式 ); 船只位置的推算; 账目; （尤指体育运动）属于可能胜出者行列之内
+reckons	3	ˈrekənz	v. <正>计算( reckon的第三人称单数 ); 猜想; 考虑; <非正>思忖
 reclad	10	'ri:'klæd	reclothe 的过去式及过去分词
 reclaim	5	ri'kleim	vt. 开垦, 改造, 感化, 纠正, 回收	vi. 喊叫, 抗议
 reclaimable	10	ri'kleimәbl	a. 可收回的, 可教化的	[法] 可改造的, 可悔改的, 可感化的
 reclaimant	10	ri'kleim	n. reclaim（改造, 感化, 挽救）的变形
-reclaimed	8		a. 回收的, 再生的；翻造的
-reclaiming	9	rɪ'kleɪmɪŋ	v. 开拓( reclaim的现在分词 ); 要求收回; 从废料中回收（有用的材料）; 挽救
-reclaims	10	riˈkleimz	v. 开拓( reclaim的第三人称单数 ); 要求收回; 从废料中回收（有用的材料）; 挽救
+reclaimed	5		a. 回收的, 再生的；翻造的
+reclaiming	5	rɪ'kleɪmɪŋ	v. 开拓( reclaim的现在分词 ); 要求收回; 从废料中回收（有用的材料）; 挽救
+reclaims	5	riˈkleimz	v. 开拓( reclaim的第三人称单数 ); 要求收回; 从废料中回收（有用的材料）; 挽救
 reclama	10	ri'kleimә, -'klɑ:-	vi.(尤指在军队中)申请复议
 reclamation	6	.reklә'meiʃәn	n. 开垦, 教化	[经] 经济上的复原再造
 reclasp	10	riː'klɑːsp	vi.,vt. 重行掌握
 reclassification	8	ri:.klæsifi'keiʃәn	n. 重新分类；再次分级
-reclassified	10	ri:ˈklæsifaid	v. 将…再次（重新）分类( reclassify的过去式和过去分词 )
+reclassified	7	ri:ˈklæsifaid	v. 将…再次（重新）分类( reclassify的过去式和过去分词 )
 reclassify	7	'ri:'klæsifai	[经] 三级分类
-reclassifying	10	ri:ˈklæsifaiŋ	v. 将…再次（重新）分类( reclassify的现在分词 )
+reclassifying	7	ri:ˈklæsifaiŋ	v. 将…再次（重新）分类( reclassify的现在分词 )
 reclinate	10	'reklineit	a. 前后对折的, 拱垂的
 recline	6	ri'klain	vt. 使斜靠	vi. 靠, 斜倚, 依赖
-reclined	10	rɪˈklaɪnd	v. 斜倚, 倚靠, 躺卧( recline的过去式和过去分词 )
+reclined	6	rɪˈklaɪnd	v. 斜倚, 倚靠, 躺卧( recline的过去式和过去分词 )
 recliner	7	ri'klainә	n. 躺椅
 recliners	10	riˈklainəz	n. 斜躺者，可躺式椅( recliner的名词复数 )
-reclines	10	rɪˈklaɪnz	v. 斜倚, 倚靠, 躺卧( recline的第三人称单数 )
-reclining	7	rɪˈklaɪnɪŋ	v. 斜倚, 倚靠, 躺卧( recline的现在分词 )
+reclines	6	rɪˈklaɪnz	v. 斜倚, 倚靠, 躺卧( recline的第三人称单数 )
+reclining	6	rɪˈklaɪnɪŋ	v. 斜倚, 倚靠, 躺卧( recline的现在分词 )
 reclosable	10	ri:'klәjzәbl	a. (打开后)能重新盖紧的
 recloser	10	ri:'klәuzә	n. 自动开关, 自动继电器
 reclothe	10	ri:'klәuð	vt. 使重新穿着
 recluse	7	ri'klu:s	a. 隐遁的, 偏僻的	n. 隐遁者, 遁世者
-recluses	10	ˈrekˌlu:siz	n. 隐居者, 遁世者, 隐士( recluse的复数形式 )
+recluses	7	ˈrekˌlu:siz	n. 隐居者, 遁世者, 隐士( recluse的复数形式 )
 reclusion	10	ri'klu:ʒәn	n. 隐遁, 隐遁生活	[法] 单独监禁, 幽禁
 reclusive	7	ri'klu:siv	a. 隐遁的, 隐居的
 recoal	10	ri:'kәul	v. (使)重新添煤
@@ -2488,7 +2488,7 @@ recogging	10	'ri:'kɔ^iŋ	重新开坯
 recognisable	5		a. 可辨认的；可认识的；可承认的（=recognizable）
 recognisance	10	rɪ'kɒgnɪzəns	n. 具结, 保证书； （交付法院的）保证金
 recognise	2	'rekә^naiz	vt. 认识, 辩认, 认出, 承认, 认可, 清楚地认识到, 自认, 公认, 赏识, 准许某人发言
-recognised	4		v. 承认；认出；辨别（recognise的过去分词）	a. 认可的
+recognised	2		v. 承认；认出；辨别（recognise的过去分词）	a. 认可的
 recognition	2	.rekәg'niʃәn	n. 赞誉, 认得, 识别, 承认, 认可, 认识	[电] 认识
 recognitory	10	rekəɡ'nɪtərɪ	a. 承认的, 认识的
 recognizability	10	rekəɡnaɪzə'bɪlɪtɪ	n. 可辨认性, 可认可
@@ -2497,26 +2497,26 @@ recognizably	7	ˌrekəɡ'naɪzəblɪ	adv. 可被认识地, 可辨别地
 recognizance	8	ri'kɒgnizәns	n. 具结, 保证书, 保证金, 保释金	[经] 保证, 保释金
 recognizant	10	ri'kɒgnizәnt	a. 认识到的, 意识到的
 recognize	1	'rekәgnaiz	vt. 认出, 认可, 承认, 公认, 识别, 赏识	vi. 承认, 具结
-recognized	6		a. 经过验证的；公认的
+recognized	1		a. 经过验证的；公认的
 recognizee	10	ri,kɔ^ni'zi:	n. [律] 被保人
 recognizer	10	'rekә^,naizә	承认者
-recognizes	10	ˈrekəɡnaiziz	v. 认出( recognize的第三人称单数 ); 承认[认清]（某事物）; 赏识; 承认…有效[属实]
+recognizes	1	ˈrekəɡnaiziz	v. 认出( recognize的第三人称单数 ); 承认[认清]（某事物）; 赏识; 承认…有效[属实]
 recognizor	10	ri,kɔ^ni'zɔ:(r)	n. [律] 担保人, 具结人
 recoil	6	ri'kɒil	n. 畏缩, 后退, 弹回, 反作用, 后坐力	vi. 退却, 畏缩, 弹回, 撤退, 反冲, 报应
 recoil-operated	10	rɪ'kɔɪl'ɒpəreɪtɪd	受反冲力而动作的
-recoiled	10	rɪˈkɔɪld	v. 畏缩( recoil的过去式和过去分词 ); 退缩; 报应; 返回
+recoiled	6	rɪˈkɔɪld	v. 畏缩( recoil的过去式和过去分词 ); 退缩; 报应; 返回
 recoiler	10	ri'kɔilә	卷取机, 重卷机, 卷料重绕装置
 recoilless	9	ri'kɔillis	a. 无后坐力的
-recoils	10	rɪˈkɔɪlz	n. （尤指枪炮的）反冲, 后坐力( recoil的名词复数 )	v. 畏缩( recoil的第三人称单数 ); 退缩; 报应; 返回
+recoils	6	rɪˈkɔɪlz	n. （尤指枪炮的）反冲, 后坐力( recoil的名词复数 )	v. 畏缩( recoil的第三人称单数 ); 退缩; 报应; 返回
 recoin	10	ri'kɒin	vt. 重铸
 recoinage	10	ri'kɒinidʒ	n. 重铸, 重铸货币
 recollapse	10	rekə'læps	再坍缩
 recollect	6	.rekә'lekt	vt. 回忆, 回想, 忆起	vi. 回忆
-recollected	9	,rekә'lektid	a. 镇静的, 镇定的, 回忆到的
-recollecting	10	ˌrekəˈlektɪŋ	v. 记起, 想起( recollect的现在分词 )
+recollected	6	,rekә'lektid	a. 镇静的, 镇定的, 回忆到的
+recollecting	6	ˌrekəˈlektɪŋ	v. 记起, 想起( recollect的现在分词 )
 recollection	5	.rekә'lekʃәn	n. 记忆, 回想, 回忆
-recollections	10	ˌrekəˈlekʃənz	n. 回忆( recollection的复数形式 ); 追忆; 往事; 回忆录
-recollects	10	ˌrekəˈlekts	v. 记起, 想起( recollect的第三人称单数 )
+recollections	5	ˌrekəˈlekʃənz	n. 回忆( recollection的复数形式 ); 追忆; 往事; 回忆录
+recollects	6	ˌrekəˈlekts	v. 记起, 想起( recollect的第三人称单数 )
 recolonization	9	,ri:kɔlәnai'zeiʃәn; -ni'z-	n. 开拓殖民地, 再度移民
 recolonize	9	ri:'kɔlәnaiz	v. 开拓殖民地, 再度移民到...
 recolor	10	ri:'kʌlә	vt. 重新着色
@@ -2528,35 +2528,35 @@ recombine	8	.ri:kәm'bain	vt. 再结合, 重组
 recombiner	10	'ri:kәm'bainә	复合器
 recomfort	10	ri:'kʌmfәt	v. 再安慰, 鼓励
 recommence	7	.ri:kә'mens	v. (使)重新开始
-recommenced	10	ˈri:kəˈmenst	v. （使）重新开始( recommence的过去式和过去分词 )
+recommenced	7	ˈri:kəˈmenst	v. （使）重新开始( recommence的过去式和过去分词 )
 recommencement	10	ri:kə'mensmənt	n. 重新开始, 重头再做
-recommences	10	ˈri:kəˈmensiz	v. （使）重新开始( recommence的第三人称单数 )
-recommencing	10	ˈri:kəˈmensɪŋ	v. （使）重新开始( recommence的现在分词 )
+recommences	7	ˈri:kəˈmensiz	v. （使）重新开始( recommence的第三人称单数 )
+recommencing	7	ˈri:kəˈmensɪŋ	v. （使）重新开始( recommence的现在分词 )
 recommend	2	.rekә'mend	vt. 推荐, 介绍, 劝告, 使受欢迎, 托付	[经] 建议, 推荐
 recommend for	2		推荐…作为某种用途
 recommend to	2		向…推荐
 recommendable	10	,rekә'mendәbl	a. 可推荐的, 值得推荐的, 得当的, 明智的
 recommendation	3	.rekәmen'deiʃәn	n. 推荐, 介绍, 推荐信, 劝告	[经] 建议书
-recommendations	10	ˌrekəmenˈdeiʃənz	n. 推荐( recommendation的复数形式 ); 推荐信; 正式建议; 提议
+recommendations	3	ˌrekəmenˈdeiʃənz	n. 推荐( recommendation的复数形式 ); 推荐信; 正式建议; 提议
 recommendatory	10	.rekә'mendәtәri	a. 推荐的, 劝告的
-recommended	5		a. 被推荐的
-recommending	10	ˌrekəˈmendɪŋ	v. 托( recommend的现在分词 ); 推荐; 劝告; 使显得吸引人
-recommends	10	ˌrekəˈmendz	v. 托( recommend的第三人称单数 ); 推荐; 劝告; 使显得吸引人
+recommended	2		a. 被推荐的
+recommending	2	ˌrekəˈmendɪŋ	v. 托( recommend的现在分词 ); 推荐; 劝告; 使显得吸引人
+recommends	2	ˌrekəˈmendz	v. 托( recommend的第三人称单数 ); 推荐; 劝告; 使显得吸引人
 recommission	10	'ri:kә'miʃәn	vt.重新委任, 把(已退伍的人员、军舰等) 再编入服役
 recommit	8	.ri:kә'mit	vt. 把...再委托, 再犯	[法] 再委托, 重提, 再犯
 recommitment	9		[法] 再委托, 重提, 再犯
 recommittal	10	.ri:kә'mitl	n. 再犯, 再委托
-recommitted	10	ˈri:kəˈmitid	v. 再委托, 再犯( recommit的过去式和过去分词 )
-recommitting	10	ˈri:kəˈmitɪŋ	v. 再委托, 再犯( recommit的现在分词 )
+recommitted	8	ˈri:kəˈmitid	v. 再委托, 再犯( recommit的过去式和过去分词 )
+recommitting	8	ˈri:kəˈmitɪŋ	v. 再委托, 再犯( recommit的现在分词 )
 recomp	10	'rekəmp	abbr. recomplement (ary) 重新补足（的）; repairs completed 修理完成; retrie
 recompense	7	'rekәmpens	n. 报偿, 酬金, 赔偿	vt. 报偿, 赔偿, 报酬
-recompensed	10	ˈrekəmˌpenst	v. 赔偿( recompense的过去式和过去分词 ); 补偿; 酬报; 酬谢
-recompenses	10	ˈrekəmˌpensiz	v. 赔偿( recompense的第三人称单数 ); 补偿; 酬报; 酬谢
-recompensing	10	ˈrekəmˌpensɪŋ	v. 赔偿( recompense的现在分词 ); 补偿; 酬报; 酬谢
+recompensed	7	ˈrekəmˌpenst	v. 赔偿( recompense的过去式和过去分词 ); 补偿; 酬报; 酬谢
+recompenses	7	ˈrekəmˌpensiz	v. 赔偿( recompense的第三人称单数 ); 补偿; 酬报; 酬谢
+recompensing	7	ˈrekəmˌpensɪŋ	v. 赔偿( recompense的现在分词 ); 补偿; 酬报; 酬谢
 recompletion	10	'ri:kәm'pli:ʃәn	重新完成
 recompose	8	.ri:kәm'pәuz	vt. 重组, 修改, 使镇定
-recomposed	10	ri:kəmˈpəuzd	v. 将…再次（重新）安排[组成、谱写等], 使恢复平静( recompose的过去式和过去分词 )
-recomposing	10	ri:kəmˈpəuzɪŋ	v. 将…再次（重新）安排[组成、谱写等], 使恢复平静( recompose的现在分词 )
+recomposed	8	ri:kəmˈpəuzd	v. 将…再次（重新）安排[组成、谱写等], 使恢复平静( recompose的过去式和过去分词 )
+recomposing	8	ri:kəmˈpəuzɪŋ	v. 将…再次（重新）安排[组成、谱写等], 使恢复平静( recompose的现在分词 )
 recomposition	9	.ri:kɒmpә'ziʃәn	n. 改写, 改编, 重排	[医] 再构成, 重组成
 recompounding	10	'ri:kәm'paundiŋ	再次配合
 recompression	10	,ri:kәm'preʃәn	再压缩
@@ -2571,30 +2571,30 @@ reconcile	4	'rekәnsail	vt. 使和解, 调停, 使和谐, 使一致, 使听从	[
 reconcile oneself to	5		甘心于…,乐于…;顺从…
 reconcile oneself with	5		与….和解
 reconcile with	4		与...和解
-reconciled	9	'rekənsaɪld	v. 使和好( reconcile的过去式和过去分词 ); 和解; 使一致; 使和谐
+reconciled	4	'rekənsaɪld	v. 使和好( reconcile的过去式和过去分词 ); 和解; 使一致; 使和谐
 reconciler	10	'rekənsaɪlə	调解人
-reconciles	10	ˈrekənsailz	v. 使和好( reconcile的第三人称单数 ); 和解; 使一致; 使和谐
+reconciles	4	ˈrekənsailz	v. 使和好( reconcile的第三人称单数 ); 和解; 使一致; 使和谐
 reconciliation	4	,rekәnsili'eiʃәn	n. 和解, 和好, 复交, 调解, 调停, 和谐, 一致, 甘愿, 顺从	[经] (银行往来)调节, 调和, 一致
-reconciliations	10	ˌrekənsiliˈeiʃənz	n. 和解( reconciliation的复数形式 ); 一致; 勉强接受; （争吵等的）止息
+reconciliations	4	ˌrekənsiliˈeiʃənz	n. 和解( reconciliation的复数形式 ); 一致; 勉强接受; （争吵等的）止息
 reconciliatory	10	.rekәn'siliәtәri	a. 和解的, 调停的, 调和的
-reconciling	10	ˈrekənsailɪŋ	v. 使和好( reconcile的现在分词 ); 和解; 使一致; 使和谐
+reconciling	4	ˈrekənsailɪŋ	v. 使和好( reconcile的现在分词 ); 和解; 使一致; 使和谐
 recondensation	10	,ri:kɔnden'seiʃәn	n. 浓缩, 凝结
 recondense	10	,ri:kәn'dens	v. 再浓缩, 再凝结
 recondite	9	'rekәndait	a. 深奥的, 难解的, 隐藏的
 reconditely	10	rekən'daɪtlɪ	adv. 深奥地, 鲜为人知地, 隐秘地
 reconditeness	10	rekən'daɪtnes	n. 深奥难懂, 无名
 recondition	8	.ri:kәn'diʃәn	vt. 修理, 修复	[经] 修理, 检修, 改善
-reconditioned	9	ˌri:kənˈdɪʃənd	v. 修理, 修复, 修补翻新( recondition的过去式和过去分词 )
-reconditions	10	ˌri:kənˈdɪʃənz	v. 修理, 修复, 修补翻新( recondition的第三人称单数 )
+reconditioned	8	ˌri:kənˈdɪʃənd	v. 修理, 修复, 修补翻新( recondition的过去式和过去分词 )
+reconditions	8	ˌri:kənˈdɪʃənz	v. 修理, 修复, 修补翻新( recondition的第三人称单数 )
 reconduct	10	,riːkən'dʌkt	vt. 再次指引; 重新指引
 reconfigurable	9		[计] 可重构的
 reconfiguration	8	'ri:kәnfi^ju'reiʃәn	[计] 重新配置
 reconfigure	6	.ri:kәn'fiɡә. -ɡjuә	vt. 重新配置
-reconfigured	8	riːkən'fɪgə	vt. 重新配置
+reconfigured	6	riːkən'fɪgə	vt. 重新配置
 reconfirm	8	.ri:kәn'fә:n	vt. 再证实, 再确认	[法] 重新证实, 重行批准, 重新确认
 reconfirmation	9	,ri:kɔnfә'meiʃәn	[法] 重新确认, 重新证实
-reconfirmed	10	ˌri:kənˈfɜ:md	v. 重新确认, 使更巩固, 重新批准( reconfirm的过去式和过去分词 )
-reconfirming	10	ˌri:kənˈfɜ:mɪŋ	v. 重新确认, 使更巩固, 重新批准( reconfirm的现在分词 )
+reconfirmed	8	ˌri:kənˈfɜ:md	v. 重新确认, 使更巩固, 重新批准( reconfirm的过去式和过去分词 )
+reconfirming	8	ˌri:kənˈfɜ:mɪŋ	v. 重新确认, 使更巩固, 重新批准( reconfirm的现在分词 )
 reconfirms	10	ˌri:kənˈfɜ:mz	v. 重新确认, 使更巩固, 重新批准( reconfirm的第三人称单数 )
 reconnaissance	6	ri'kɒnisәns	n. 侦察, 勘察队	[电] 勘查
 reconnect	6	.ri:kә'nekt	vt. 使再接合
@@ -2606,45 +2606,45 @@ reconnoitering	10	ˌri:kəˈnɔɪtərɪŋ	v. <军>侦察( reconnoiter的现在�
 reconnoiters	10	ˌri:kəˈnɔɪtəz	v. <军>侦察( reconnoiter的第三人称单数 ); 勘察, 踏勘; 侦察, 踏勘
 reconnoitre	8	.rekә'nɒitә	v. 侦察, 勘探
 reconnoitred	10	ˌrekəˈnɔitəd	v. 侦察, 勘探( reconnoitre的过去式和过去分词 )
-reconnoitres	10	ˌrekəˈnɔitəz	n. 侦察, 勘探( reconnoitre的名词复数 )	v. 侦察, 勘探( reconnoitre的第三人称单数 )
-reconnoitring	10	'rekənɔɪtərɪŋ	v. 侦察, 勘探( reconnoitre的现在分词 )
+reconnoitres	8	ˌrekəˈnɔitəz	n. 侦察, 勘探( reconnoitre的名词复数 )	v. 侦察, 勘探( reconnoitre的第三人称单数 )
+reconnoitring	8	'rekənɔɪtərɪŋ	v. 侦察, 勘探( reconnoitre的现在分词 )
 reconquer	9	'ri:'kɔŋkә	vt. 再征服, 夺回
 reconquest	10	ri:'kɒŋkwest	n. 再征服, 夺回
 reconsider	5	.ri:kәn'sidә	v. 再考虑, 重新考虑
 reconsideration	7		n. 再考虑, 再审查, 再议
-reconsidered	10	ˌri:kənˈsɪdəd	v. 重新考虑( reconsider的过去式和过去分词 )
-reconsidering	10	ˌri:kənˈsɪdərɪŋ	v. 重新考虑( reconsider的现在分词 )
-reconsiders	10	ˌri:kənˈsɪdəz	v. 重新考虑( reconsider的第三人称单数 )
+reconsidered	5	ˌri:kənˈsɪdəd	v. 重新考虑( reconsider的过去式和过去分词 )
+reconsidering	5	ˌri:kənˈsɪdərɪŋ	v. 重新考虑( reconsider的现在分词 )
+reconsiders	5	ˌri:kənˈsɪdəz	v. 重新考虑( reconsider的第三人称单数 )
 reconsignment	10	,rikәn'sainmәnt	再交付
 reconsolidate	10	.ri:kәn'sɒlideit	v. 重新巩固, 重新合并
 reconsolidation	10	ri:kən,sɔli'deiʃən	n. 再压密；重新巩固
 reconstitutable	10	'ri:kɔn'tju:tәbl	可复水的
 reconstitute	6	.ri:'kɒnstitju:t	vt. 重新组成, 重新设立	[法] 重新构成, 重新组成, 重新设立
-reconstituted	7	,ri:'kɔnstitju:tid	a. 再造的, 再生的
+reconstituted	6	,ri:'kɔnstitju:tid	a. 再造的, 再生的
 reconstituter	10	riː'kɒnstɪtjuːt	vt. 改组；重新组成：；使还原；(通过加水)恢复(脱水食物的)原状：
-reconstitutes	10	ri:ˈkɔnstɪˌtu:ts	n. 再组成, 再构成( reconstitute的名词复数 ); 加水使（脱水食物）复原	v. 再组成, 再构成( reconstitute的第三人称单数 ); 加水使（脱水食物）复原
-reconstituting	10	ri:ˈkɔnstɪˌtu:tɪŋ	v. 再组成, 再构成( reconstitute的现在分词 ); 加水使（脱水食物）复原
+reconstitutes	6	ri:ˈkɔnstɪˌtu:ts	n. 再组成, 再构成( reconstitute的名词复数 ); 加水使（脱水食物）复原	v. 再组成, 再构成( reconstitute的第三人称单数 ); 加水使（脱水食物）复原
+reconstituting	6	ri:ˈkɔnstɪˌtu:tɪŋ	v. 再组成, 再构成( reconstitute的现在分词 ); 加水使（脱水食物）复原
 reconstitution	8	ˌri:ˌkɒnstɪ'tju:ʃn	n. 重新组建, 重新构建
 reconstruct	5	.ri:kәns'trʌkt	vt. 重建, 改造	[化] 按原样修复
 reconstruct a crime	5		设想犯罪的经过
-reconstructed	7	,ri:kәn'strʌktid	a. 重建的, 改造的
-reconstructing	10	ˌri:kənˈstrʌktɪŋ	v. 重建( reconstruct的现在分词 ); 重现, 重整
+reconstructed	5	,ri:kәn'strʌktid	a. 重建的, 改造的
+reconstructing	5	ˌri:kənˈstrʌktɪŋ	v. 重建( reconstruct的现在分词 ); 重现, 重整
 reconstruction	4	.ri:kәn'strʌkʃәn	n. 改造, 再建	[医] 改建, 改造, 翻造
 reconstructionist	9		a. , n. Reconstructionism的变形
-reconstructions	10	ˌri:kənˈstrʌkʃənz	n. 重建( reconstruction的复数形式 ); 再现; 重建物; 复原物
+reconstructions	4	ˌri:kənˈstrʌkʃənz	n. 重建( reconstruction的复数形式 ); 再现; 重建物; 复原物
 reconstructive	7	.ri:kәn'strʌktiv	a. 再建的, 改造的
-reconstructs	10	ˌri:kənˈstrʌkts	v. 重建( reconstruct的第三人称单数 ); 重现, 重整
+reconstructs	5	ˌri:kənˈstrʌkts	v. 重建( reconstruct的第三人称单数 ); 重现, 重整
 recontaminate	10	,ri:kәn'tæmineit	v. 再污染
 recontamination	10	'ri:kәn,tæmi'neiʃәn	n. 再污染
 recontextualization	9		语境重构
 reconvene	8	.ri:kәn'vi:n	vi. 再聚会；再集会
 reconvened	10	ˈri:kənˈvi:nd	v. 重新集合, 重新召集( reconvene的过去式和过去分词 )
-reconvenes	10	ˈri:kənˈvi:nz	v. 重新集合, 重新召集( reconvene的第三人称单数 )
+reconvenes	8	ˈri:kənˈvi:nz	v. 重新集合, 重新召集( reconvene的第三人称单数 )
 reconvening	10	ˈri:kənˈvi:nɪŋ	v. 重新集合, 重新召集( reconvene的现在分词 )
 reconversion	9	.ri:kәn'vә:ʃәn	n. 再转变, 恢复信仰, 复原	[经] 恢复重建
 reconvert	9	.ri:kәn'vә:t	v. (使)再转变, (使)恢复信仰, (使)恢复故态
-reconverted	10	ˈri:kənˈvə:tid	v. （使）再改宗, （使）恢复党籍, （使）恢复故态( reconvert的过去式和过去分词 )
-reconverting	10	ˈri:kənˈvə:tɪŋ	v. （使）再改宗, （使）恢复党籍, （使）恢复故态( reconvert的现在分词 )
+reconverted	9	ˈri:kənˈvə:tid	v. （使）再改宗, （使）恢复党籍, （使）恢复故态( reconvert的过去式和过去分词 )
+reconverting	9	ˈri:kənˈvə:tɪŋ	v. （使）再改宗, （使）恢复党籍, （使）恢复故态( reconvert的现在分词 )
 reconvey	10	,ri:kәn'vei	v. 取回, 送还, 再载送
 reconvict	10	'ri:kәn'vikt	v. 再判决, 重新判决
 reconviction	10	,ri:kәn'vikʃәn	n. 再判决, 重新判决
@@ -2662,29 +2662,29 @@ recordable	8	ri'kɔ:dәbl	a. 可记录的, 可录音的, 适于记录的, 适于
 recordance	10	rɪ'kɔ:dəns	记录, 登记
 recordation	10	,rekә'deiʃәn	n. 记录, 记载	[经] 登记
 recordative	10	ri'kɔ:dәtiv	a. 纪念的, 记忆的
-recorded	4		a. 记录的
+recorded	1		a. 记录的
 recorder	4	ri'kɒ:dә	n. 记录员, 录音机	n. 记录器	[计] 宏录制器, 记录器
-recorders	10	riˈkɔ:dəz	n. 录音机( recorder的复数形式 ); 记录员; （英国）刑事法院的临时法官; 竖笛
+recorders	4	riˈkɔ:dəz	n. 录音机( recorder的复数形式 ); 记录员; （英国）刑事法院的临时法官; 竖笛
 recordership	10	ri'kɔ:dәʃip	n. 记录员的职位[任期]
-recording	3	ri'kɒ:diŋ	a. 记录的, 记录用的	n. 录音
-recording film	3		n. 录音胶片
-recording machine	3	rɪˈkɔ:dɪŋ məˈʃi:n	录音机
-recording studio	3	rɪˈkɔ:dɪŋ ˈstju:diəu	录音棚
-recordings	10	rɪˈkɔ:dɪŋz	n. 记录( recording的复数形式 ); 录音; 录像; 唱片
+recording	1	ri'kɒ:diŋ	a. 记录的, 记录用的	n. 录音
+recording film	1		n. 录音胶片
+recording machine	1	rɪˈkɔ:dɪŋ məˈʃi:n	录音机
+recording studio	2	rɪˈkɔ:dɪŋ ˈstju:diəu	录音棚
+recordings	1	rɪˈkɔ:dɪŋz	n. 记录( recording的复数形式 ); 录音; 录像; 唱片
 recordist	9	ri'kɒ:dist	n. 录音师
 recordmaker	10	'rekɔ:d,meikә(r);'rekәd-	n. 唱片制造工, 唱片制造商
-records	8		n. 记录, 录音；唱片, 档案（record的复数形式）
+records	1		n. 记录, 录音；唱片, 档案（record的复数形式）
 recoronation	10	,ri:kɔrә'neiʃәn	vt.从新为...加冕, 从立..君
 recount	4	ri'kaunt	vt. 详述, 叙述, 重新计算	n. 重新计算
 recountal	10	ri'kauntl	n. 详细叙说, 详述
-recounted	9	rɪˈkaʊntid	v. 详细叙述某事, 讲述某事( recount的过去式和过去分词 ); 重新计算
-recounting	8	rɪˈkaʊntɪŋ	v. 详细叙述某事, 讲述某事( recount的现在分词 ); 重新计算
-recounts	10	rɪˈkaʊnts	n. 重数, 重新计算选票( recount的名词复数 )	v. 详细叙述某事, 讲述某事( recount的第三人称单数 ); 重新计算
+recounted	4	rɪˈkaʊntid	v. 详细叙述某事, 讲述某事( recount的过去式和过去分词 ); 重新计算
+recounting	4	rɪˈkaʊntɪŋ	v. 详细叙述某事, 讲述某事( recount的现在分词 ); 重新计算
+recounts	4	rɪˈkaʊnts	n. 重数, 重新计算选票( recount的名词复数 )	v. 详细叙述某事, 讲述某事( recount的第三人称单数 ); 重新计算
 recoup	6	ri'ku:p	vt. 偿还, 赔偿, 补偿, 扣除	vi. 补偿损失
-recouped	10	rɪˈku:pt	v. 重获（所失的东西）( recoup的过去式和过去分词 ); 补偿, 偿还
-recouping	10	rɪˈku:pɪŋ	v. 重获（所失的东西）( recoup的现在分词 ); 补偿, 偿还
+recouped	6	rɪˈku:pt	v. 重获（所失的东西）( recoup的过去式和过去分词 ); 补偿, 偿还
+recouping	6	rɪˈku:pɪŋ	v. 重获（所失的东西）( recoup的现在分词 ); 补偿, 偿还
 recoupment	9		[经] 赔偿, 补偿, 偿还
-recoups	10	rɪˈku:ps	v. 重获（所失的东西）( recoup的第三人称单数 ); 补偿, 偿还
+recoups	6	rɪˈku:ps	v. 重获（所失的东西）( recoup的第三人称单数 ); 补偿, 偿还
 recourse	5	ri'kɒ:s	n. 求援, 求助, 追索权	[经] 追索权
 recover	2	ri'kʌvә	vt. 重新获得, 恢复, 复原, 拯救	vi. 痊愈, 复原, 胜诉	[计] 恢复
 recover from	2		恢复知觉, 恢复
@@ -2692,16 +2692,16 @@ recover oneself	5		恢复过来,清醒过来,镇定下来
 recover the scent	4		重新找到线索
 recoverability	9	ri,kʌvәrә'biliti	可复(原)性
 recoverable	6	ri'kʌvәrәbl	a. 可回复的, 可痊愈的, 可收回的	[经] 可收回的, 可补偿的
-recovered	7		v. 重新获得；恢复（recover的过去分词）
-recoveries	10	rɪ'kʌvərɪz	n. 改善( recovery的复数形式 ); 恢复健康; 重获; （供刚做完手术的病人使用的）监护室
-recovers	10	riˈkʌvəz	v. 恢复( recover的第三人称单数 ); 重新获得; 找回; <正>恢复（适当的状态或位置）
+recovered	2		v. 重新获得；恢复（recover的过去分词）	vt. 重新获得, 恢复, 复原, 拯救	vi. 痊愈, 复原, 胜诉	[计] 恢复
+recoveries	3	rɪ'kʌvərɪz	n. 改善( recovery的复数形式 ); 恢复健康; 重获; （供刚做完手术的病人使用的）监护室
+recovers	2	riˈkʌvəz	v. 恢复( recover的第三人称单数 ); 重新获得; 找回; <正>恢复（适当的状态或位置）
 recovery	3	ri'kʌvәri	n. 恢复, 复原, 痊愈, 重获	[计] 恢复
 recreance	10	'rekriәns	n. 懦弱, 怯懦
 recreancy	10	'rekriәnsi	n. 胆小, 怯懦, 不忠
 recreant	10	'rekriәnt	a. 胆小的, 怯懦的, 不忠的	n. 胆怯者, 不忠的人, 叛徒, 懦夫
 recreate	6	'rekrieit	v. (使)得到休养, (使)得到娱乐, 再创造
 recreated	10	ˈrekri:ˌeɪtid	v. 再创造( recreate的过去式和过去分词 ); 再现; 消遣; 娱乐
-recreates	10	ˈrekri:ˌeɪts	v. 再创造( recreate的第三人称单数 ); 再现; 消遣; 娱乐
+recreates	6	ˈrekri:ˌeɪts	v. 再创造( recreate的第三人称单数 ); 再现; 消遣; 娱乐
 recreating	10	ˈrekri:ˌeɪtɪŋ	v. 再创造( recreate的现在分词 ); 再现; 消遣; 娱乐
 recreation	4	.rekri'eiʃәn	n. 娱乐, 消遣, 休息, 再创造	[医] 娱乐, 休养
 recreation facility	4	ˌrekriˈeiʃn fəˈsiliti	游憩设施
@@ -2712,7 +2712,7 @@ recreational	4	.rekri'eiʃәnәl	a. 消遣的, 娱乐的
 recreational drug	4	ˌrekriˈeiʃənəl drʌɡ	n. （尤指人们社交时服用的）消遣性毒品
 recreational vehicle	4	ˌrekriˈeiʃənəl ˈvi:ɪkl	n. <美>（野营游乐用的）游艺车
 recreationist	10	.rekri'eiʃәnist	n. 爱好消遣的人, 主张发展娱乐设施的人
-recreations	10	ˌrekriˈeiʃnz	n. 娱乐（方式）, 消遣（方式）( recreation的复数形式 )
+recreations	4	ˌrekriˈeiʃnz	n. 娱乐（方式）, 消遣（方式）( recreation的复数形式 )
 recreative	10	'rekrieitiv	a. 有益于保养的, 消遣的
 recrement	10	'rekrimәnt	n. 废物, 渣滓, [生理] 再吸收物质
 recremental	10	,rekri'mentәl	a. 渣滓的, 废物的
@@ -2722,7 +2722,7 @@ recriminate	10	ri'krimәneit	v. 反责, 反唇相讥, 反控
 recriminated	10	rɪˈkrɪməˌneɪtid	v. 反责, 反诉( recriminate的过去式和过去分词 )
 recriminating	10	rɪˈkrɪməˌneɪtɪŋ	v. 反责, 反诉( recriminate的现在分词 )
 recrimination	6	ri.krimi'neiʃәn	n. 反责, 反唇相讥	[法] 反诉, 反控, 反责
-recriminations	10	rɪˌkrɪməˈneɪʃənz	n. 吵架, 相互指责( recrimination的复数形式 )
+recriminations	6	rɪˌkrɪməˈneɪʃənz	n. 吵架, 相互指责( recrimination的复数形式 )
 recriminatory	10	ri'kriminәtәri	a. 互相责备的, 反控诉的
 recross	8	'ri:krɔ(:)s	v. 再越过, 再穿过
 recrudesce	10	.ri:kru:'des	vi. 复发, 再发作, 再爆发
@@ -2732,20 +2732,20 @@ recrudescency	10	ri:k'ru:desnsɪ	复发
 recrudescent	10	.ri:kru:'desnt	a. 复发的	[医] [短期后]复发的
 recrudescing	10	ˌri:kru:ˈdesɪŋ	v. 复发, 再发作( recrudesce的现在分词 )
 recruit	3	ri'kru:t	n. 新兵, 新手, 新会员, 补给品	vt. 恢复, 补充, 充实, 征募	vi. 征募新兵, 复原, 得到补充
-recruited	10	riˈkru:tid	v. 招聘( recruit的过去式和过去分词 ); 吸收某人为新成员; 动员…（提供帮助）; 雇用
+recruited	3	riˈkru:tid	v. 招聘( recruit的过去式和过去分词 ); 吸收某人为新成员; 动员…（提供帮助）; 雇用
 recruiter	5	ri'kru:tә	n. 招聘人员, 征兵人员
-recruiters	10	rɪ'kruːtə	n. 招聘人员, 征兵人员
-recruiting	5	riˈkru:tɪŋ	v. 招聘( recruit的现在分词 ); 吸收某人为新成员; 动员…（提供帮助）; 雇用
-recruiting system	5		征兵制
+recruiters	5	rɪ'kruːtə	n. 招聘人员, 征兵人员
+recruiting	3	riˈkru:tɪŋ	v. 招聘( recruit的现在分词 ); 吸收某人为新成员; 动员…（提供帮助）; 雇用
+recruiting system	3		征兵制
 recruitment	4	ri'kru:tmәnt	n. 新兵征召	[医] 募集[反应], 募集[现象](生理), 复聪(耳科)
-recruits	10	riˈkru:ts	n. 新兵( recruit的名词复数 ); （机构中的）新成员; 就业; 人才开发	v. 招聘( recruit的第三人称单数 ); 吸收某人为新成员; 动员…（提供帮助）; 雇用
+recruits	3	riˈkru:ts	n. 新兵( recruit的名词复数 ); （机构中的）新成员; 就业; 人才开发	v. 招聘( recruit的第三人称单数 ); 吸收某人为新成员; 动员…（提供帮助）; 雇用
 recrystallize	10	ri:'kristәlaiz	v. ( 使) 再结晶
 recrystallizing	10	ri:'kristəlaiz	vt. （使）再结晶	vi. 再结晶
 recta	10	'rektә	pl. 直肠	[经] 记名提单
 rectal	6	'rektl	a. 直肠的	[医] 直肠的
 rectangle	5	'rektæŋgl	n. 长方形, 矩形	[化] 矩形
 rectangled	10	'rektæŋgld	直角的
-rectangles	10	ˈrektæŋɡlz	n. <数>长方形, 矩形( rectangle的复数形式 )
+rectangles	5	ˈrektæŋɡlz	n. <数>长方形, 矩形( rectangle的复数形式 )
 rectangular	5	rek'tæŋgjulә	a. 成直角的	[化] 矩形的
 rectangulate	10	rek'tæŋ^julit	(拉, rectangulatus)直角的, 矩形的
 rectangulometer	10	rek,tæŋ^ju'lɔmitә	直角测试仪
@@ -2755,7 +2755,7 @@ rectificate	10	rek'tifikeit	整流
 rectification	7	.rektifi'keiʃәn	n. 改正, 矫正, 整流	[化] 精馏
 rectificative	10	'rektifikeitiv	a. 纠正的, 矫正的,校正的	a. [化]精馏的,[电]整流的
 rectifier	9	'rektifaiә	n. 改正者, 矫正者, 整流器	[化] 整流器; 精馏器
-rectifies	10	ˈrektifaiz	v. 改正, 矫正( rectify的第三人称单数 ); 精馏
+rectifies	5	ˈrektifaiz	v. 改正, 矫正( rectify的第三人称单数 ); 精馏
 rectify	5	'rektifai	vt. 订正, 矫正, 改正, 调正, 校正, 精馏, 整流	[化] 精馏
 rectilineal	10	.rekti'liniәl	a. 直线的, (哥特式建筑)以垂直线条为特征的
 rectilinear	8		[电] 成直线
@@ -2768,15 +2768,15 @@ rectometer	10	rek'tɔmitә	精馏计
 rector	5	'rektә	n. 教区长, 校长, 院长
 rectorate	10	'rektәrit	n. 教区长之职位及任期
 rectorial	10	rek'tɒ:riәl	a. 教区长的, 校长的, 院长的
-rectories	10	ˈrektəri:z	n. 教区长的住宅( rectory的名词复数 )
-rectors	10	ˈrektəz	n. （某些学校、大学的）校长( rector的复数形式 ); （天主教神学院的）院长; 主任; （英国国教、圣公会等的）教区牧
+rectories	5	ˈrektəri:z	n. 教区长的住宅( rectory的名词复数 )
+rectors	5	ˈrektəz	n. （某些学校、大学的）校长( rector的复数形式 ); （天主教神学院的）院长; 主任; （英国国教、圣公会等的）教区牧
 rectorship	10	'rektәʃip	n. 教区长之职位及任期
 rectory	5	'rektәri	n. 教区长的住所
 rectrices	10	'rektraɪsɪz	n. （鸟的）舵羽; 舵羽（鸟尾上的硬毛）( rectrix的名词复数 )
 rectrix	10	'rektriks	n. 舵羽
 rectron	10	'rektrɔn	电子管整流器
 rectum	7	'rektәm	n. 直肠	[医] 直肠, 背侧肛(动物)
-rectums	10	ˈrektəmz	n. 直肠( rectum的复数形式 )
+rectums	7	ˈrektəmz	n. 直肠( rectum的复数形式 )	n. 直肠	[医] 直肠, 背侧肛(动物)
 rectus	8	'rektәs	[医] 直的, 直肌
 recultivate	10	ri:'kʌltiveit	v. 再耕种, 再培养
 recumbency	10	ri'kʌmbәnsi	n. 斜靠着, 躺着, 休息	[医] 斜卧, 躺
@@ -2784,22 +2784,22 @@ recumbent	8	ri'kʌmbәnt	a. 斜靠着的, 躺着的, 不活泼的, 休息着的	
 recumbently	10	riˊkʌmbәntli	adv. 躺着地;靠着地
 recuperability	10	ri,kju:pәrә'biliti	n. 恢复力, 可回收性
 recuperate	7	ri'kju:pәreit	vt. 恢复, 使复原, 使恢复健康, 使恢复精神	vi. 复原, 恢复健康, 挽回损失
-recuperated	10	rɪˈku:pəˌreɪtid	v. 恢复（健康、体力等）, 复原( recuperate的过去式和过去分词 )
-recuperates	10	rɪˈku:pəˌreɪts	v. 恢复（健康、体力等）, 复原( recuperate的第三人称单数 )
-recuperating	10	rɪˈku:pəˌreɪtɪŋ	v. 恢复（健康、体力等）, 复原( recuperate的现在分词 )
+recuperated	7	rɪˈku:pəˌreɪtid	v. 恢复（健康、体力等）, 复原( recuperate的过去式和过去分词 )
+recuperates	7	rɪˈku:pəˌreɪts	v. 恢复（健康、体力等）, 复原( recuperate的第三人称单数 )
+recuperating	7	rɪˈku:pəˌreɪtɪŋ	v. 恢复（健康、体力等）, 复原( recuperate的现在分词 )
 recuperation	7	ri.kju:pә'reiʃәn	n. 恢复	[医] 复原, 恢复
 recuperative	9	ri'kju:pәreitiv	a. 恢复的, 有恢复力的	[医] 复原的, 恢复的
 recuperator	10	ri'kju:pәreitә	n. 复原的人	[化] 回收装置
 recuperatory	10	ri'kju:pәrәtәri	a. 使恢复的, 有恢复力的
 recur	5	ri'kә:	vi. 复发, 回到, 重现, 再来, 诉诸, 采用, 循环
-recurred	10	riˈkə:d	v. 再发生, 复发( recur的过去式和过去分词 ); 治愈
+recurred	5	riˈkə:d	v. 再发生, 复发( recur的过去式和过去分词 ); 治愈
 recurrence	5	ri'kʌrәns	n. 再现, 再发生, 反复, 循环	[医] 复发, 再发
-recurrences	10	riˈkʌrənsiz	n. 复发, 反复, 重现( recurrence的复数形式 )
+recurrences	5	riˈkʌrənsiz	n. 复发, 反复, 重现( recurrence的复数形式 )
 recurrent	5	ri'kʌrәnt	a. 再发生的, 定期重复的, 循环的	[医] 复发的, 再发的, 回归的
 recurrent event	5	rɪˈkɜ:rənt iˈvent	递归事件
 recurrently	9	rɪ'kʌrəntlɪ	时作时辍
 recurring	5		[计] 循环的	[医] 复发的, 再发的
-recurs	10	riˈkə:z	v. 再发生, 复发( recur的第三人称单数 )
+recurs	5	riˈkə:z	v. 再发生, 复发( recur的第三人称单数 )
 recursion	9	ri'kә:ʃәn	[计] 递归; 循环
 recursive	8	ri'kә:siv	a. 循环的, 递归的	[计] 循环的; 递归的
 recursively	9		[计] 递归地
@@ -2823,9 +2823,9 @@ recyclability	9		[电] 再循环能力
 recyclable	7	ˌri:ˈsaɪkləbl	a. 可循环再用的
 recycle	4	.ri:'saikl	vt. 使再循环, 重新利用, 再制	n. 再循环
 recycle bin	4	ˌri:ˈsaikl bin	回收站
-recycled	5	ˌri:ˈsaikld	v. 回收利用( recycle的过去式和过去分词 ); 再利用; 再次应用; 重新使用（概念、方法、玩笑等）
+recycled	4	ˌri:ˈsaikld	v. 回收利用( recycle的过去式和过去分词 ); 再利用; 再次应用; 重新使用（概念、方法、玩笑等）
 recycler	7		[计] 再循环器, 反复循环器
-recycles	10	ˌri:ˈsaiklz	v. 回收利用( recycle的第三人称单数 ); 再利用; 再次应用; 重新使用（概念、方法、玩笑等）
+recycles	4	ˌri:ˈsaiklz	v. 回收利用( recycle的第三人称单数 ); 再利用; 再次应用; 重新使用（概念、方法、玩笑等）
 recycling	4		[电] 再循环
 red	1	red	a. 红的, 红色的, 红肿的, 流血的	n. 红色, 红颜料, 赤字	[计] 简化, 减少
 red admiral	4	red ˈædmərəl	n. 赤蛱蝶
@@ -2932,16 +2932,16 @@ redcap	10	'redkæp	n. 红帽子, 宪兵, 红额金翅雀
 redcar	5		雷德卡
 redcliffe	9		n. (Redcliffe)人名；(英)雷德克利夫
 redcoat	8	'redkәut	a. 英国军人
-redcoats	10	'redkəʊt	a. 英国军人的	n. 英国军人（美国独立战争时期的）
+redcoats	8	'redkəʊt	a. 英国军人的	n. 英国军人（美国独立战争时期的）
 redcurrant	9		n. 红醋栗, 红醋栗树
-redcurrants	10	,red'kʌrənt	n. 红浆果树丛；红醋栗树
+redcurrants	9	,red'kʌrənt	n. 红浆果树丛；红醋栗树
 redd	9	red	整顿, 弄整洁
 redded	10	redid	v. <美方>整顿，弄整洁( redd的过去式和过去分词 )
 redden	7	'redn	vi. 变红, 脸红	vt. 使变红
 reddendum	10	re'dendәm	<拉> n.[律]( 写明租赁金额及付款期限的)租约条款
-reddened	8	ˈrednd	v. （使）变红( redden的过去式和过去分词 ); （由于羞愧、愤怒、天气热等）脸变红
-reddening	9	'rednɪŋ	v. （使）变红( redden的现在分词 ); （由于羞愧、愤怒、天气热等）脸变红
-reddens	10	ˈrednz	v. （使）变红( redden的第三人称单数 ); （由于羞愧、愤怒、天气热等）脸变红
+reddened	7	ˈrednd	v. （使）变红( redden的过去式和过去分词 ); （由于羞愧、愤怒、天气热等）脸变红
+reddening	7	'rednɪŋ	v. （使）变红( redden的现在分词 ); （由于羞愧、愤怒、天气热等）脸变红
+reddens	7	ˈrednz	v. （使）变红( redden的第三人称单数 ); （由于羞愧、愤怒、天气热等）脸变红
 redding	9		n. 干熏鲱鱼	n. (Redding)人名；(英)雷丁	v. 整理；清理（redd的ing形式）
 reddish	6	'rediʃ	a. 微红的, 略带红色的
 reddish-brown	10	redɪʃ'braʊn	a. 红褐色的	n. 红褐色
@@ -2953,31 +2953,31 @@ rede	10	ri:d	vt. 忠告, 解开(迷), 叙述	n. 忠告, 计划, 解释
 redeceive	10	,ri:di'si:v	v. 再欺骗
 redecide	10	,ri:di'said	v. 再决定, 重新决定
 redecorate	7	'ri:'dekәreit	vt.vi. 重新装饰
-redecorated	10	ri:ˈdekəˌreɪtid	v. （给建筑物的内部）再装修( redecorate的过去式和过去分词 )
-redecorates	10	ri:ˈdekəˌreɪts	n. （给建筑物的内部）再装修( redecorate的名词复数 )	v. （给建筑物的内部）再装修( redecorate的第三人称单数 )
-redecorating	10	ri:ˈdekəˌreɪtɪŋ	v. （给建筑物的内部）再装修( redecorate的现在分词 )
+redecorated	7	ri:ˈdekəˌreɪtid	v. （给建筑物的内部）再装修( redecorate的过去式和过去分词 )
+redecorates	7	ri:ˈdekəˌreɪts	n. （给建筑物的内部）再装修( redecorate的名词复数 )	v. （给建筑物的内部）再装修( redecorate的第三人称单数 )
+redecorating	7	ri:ˈdekəˌreɪtɪŋ	v. （给建筑物的内部）再装修( redecorate的现在分词 )
 redecoration	7	ˌri:ˌdekə'reɪʃn	n. 重新装饰, 再装饰（装修）
 reded	10	riːd	vt. 忠告, 劝告；解开；叙述	n. 忠告；计划；解释	n. (Rede)人名；(德、西、意)雷德；(英)里德
 redeem	5	ri'di:m	vt. 赎回, 挽回, 恢复, 偿还, 补偿	[经] 履行(契约), 买回, 赎回
 redeemability	10	rɪdi:mə'bɪlɪtɪ	清偿能力, 赎回, 赎买
 redeemable	8	ri'di:mәbl	a. 可赎回的, 可挽救的, 可偿还的	[经] 可赎回的, 可换成现款的
-redeemed	9		n. 债券收徊溢价
+redeemed	5		n. 债券收徊溢价
 redeemer	7	ri'di:mә	n. 买回者, 赎当者, 赎身者, 救世主	[法] 赎买者, 履行者, 偿还者
-redeemers	10	ri'di:mə	n. 救世主；赎身者；偿还者；买回者
-redeeming	7	ri'di:miŋ	a. 补偿的, 可弥补的
-redeems	10	riˈdi:mz	v. 补偿( redeem的第三人称单数 ); 实践; 解救; 使…免受责难
+redeemers	7	ri'di:mə	n. 救世主；赎身者；偿还者；买回者
+redeeming	5	ri'di:miŋ	a. 补偿的, 可弥补的
+redeems	5	riˈdi:mz	v. 补偿( redeem的第三人称单数 ); 实践; 解救; 使…免受责难
 redefect	10	'ri:di'fekt	v. 再度背叛, 再度投奔, 再逃跑
 redefine	5	.ri:di'fain	vt. 重新定义	[计] 重新定义
-redefined	8	'ri:dɪ'faɪnd	v. 重新定义( redefine的过去式和过去分词 )
-redefines	10	ˈri:diˈfainz	v. 重新定义( redefine的第三人称单数 )
-redefining	9		v. 给…重新下定义（redefine的ing形式）
+redefined	5	'ri:dɪ'faɪnd	v. 重新定义( redefine的过去式和过去分词 )
+redefines	5	ˈri:diˈfainz	v. 重新定义( redefine的第三人称单数 )
+redefining	5		v. 给…重新下定义（redefine的ing形式）
 redefinition	7	.ri:defi'niʃәn	n. 重新定义
 redeliver	10	'ri:di'livә	v. 再投递, 再交付
 redemand	10	,ri:di'mɑ:nd	v. 再要求, 要求归还
 redemonstrate	10	ri:'demәnstreit	v. 再作示范, 再次表现
 redemption	5	ri'dempʃәn	n. 赎回, 赎身, 偿还, 拯救	[经] 偿还, 买回, 赎回
 redemptioner	10	rɪ'dempʃnər	n. 出卖劳力来抵偿船资的移民
-redemptions	10	rɪˈdempʃənz	n. 赎回, 补救, 兑现( redemption的复数形式 )
+redemptions	5	rɪˈdempʃənz	n. 赎回, 补救, 兑现( redemption的复数形式 )
 redemptive	7	ri'demptiv	a. 赎回的, 救世的, 赎身的
 redemptor	10	ri'demptә(r)	n. 买回者,赎身者,救世主,耶稣基督；救世主
 redemptory	10	ri'demptәri	a. 买回的,收回的,赎回[赎身], 折旧的
@@ -2985,10 +2985,10 @@ redensification	10	'ri:densifi'keiʃәn	再稠化, 再致密化
 redented	10	ri'dentid	齿的, 锯齿形的
 redeny	10	'ri:di'nai	v. 再次否认, 再次拒绝接受
 redeploy	7	.ri:di'plɒi	vt. 调动, 调换, 重新部署	vi. 重新部署
-redeployed	10	ˌri:diˈplɔid	v. 重新部署, 调遣（士兵）, 调配（工人、设备）( redeploy的过去式和过去分词 )
-redeploying	10	ˌri:diˈplɔiŋ	v. 重新部署, 调遣（士兵）, 调配（工人、设备）( redeploy的现在分词 )
+redeployed	7	ˌri:diˈplɔid	v. 重新部署, 调遣（士兵）, 调配（工人、设备）( redeploy的过去式和过去分词 )
+redeploying	7	ˌri:diˈplɔiŋ	v. 重新部署, 调遣（士兵）, 调配（工人、设备）( redeploy的现在分词 )
 redeployment	7	ˌri:dɪ'plɔɪmənt	n. 调动, 调配, 重新布署
-redeploys	10	ˌri:diˈplɔiz	v. 重新部署, 调遣（士兵）, 调配（工人、设备）( redeploy的第三人称单数 )
+redeploys	7	ˌri:diˈplɔiz	v. 重新部署, 调遣（士兵）, 调配（工人、设备）( redeploy的第三人称单数 )
 redeposit	9	'ri:di'pɔzit	再沉积
 redeposition	10	'ri:depә'ziʃәn	再沉淀
 reder	10	'ri:dә	红(外)光测距仪
@@ -2998,18 +2998,18 @@ redescribe	10	,ri:di'skraib	v. 重新描述, 完全重新描述
 redescription	9	,ri:di'skripʃәn	n. 重新描写,重新描述, (生物分类单元的) 完备新描述
 redesign	5	,ri:di'zain	[化] 重新设计
 redesignate	9	ri:'dezi^neit	v. 再次指派, 重新指定
-redesigned	7	ˌri:diˈzaind	a. 修订的, 重建的, 重新设计的	v. 重新设计( redesign的过去式和过去分词 )
-redesigning	10	ˌri:diˈzainɪŋ	v. 重新设计( redesign的现在分词 )
-redesigns	10	ˌri:diˈzainz	v. 重新设计( redesign的第三人称单数 )
+redesigned	5	ˌri:diˈzaind	a. 修订的, 重建的, 重新设计的	v. 重新设计( redesign的过去式和过去分词 )
+redesigning	5	ˌri:diˈzainɪŋ	v. 重新设计( redesign的现在分词 )	[化] 重新设计
+redesigns	5	ˌri:diˈzainz	v. 重新设计( redesign的第三人称单数 )
 redetermination	10	'ri:di,tə:mi'neiʃən	n. 重新决定；再决定
 redetermine	10	'ri:di'tә:min	v. 重新决定, 再决定
 redevelop	7	,ri:di'velәp	v. 恢复(促进)经济发展, 重点恢复
-redeveloped	10	ˌri:diˈveləpt	v. 重建, 重新开发( redevelop的过去式和过去分词 )
+redeveloped	7	ˌri:diˈveləpt	v. 重建, 重新开发( redevelop的过去式和过去分词 )
 redeveloper	10	ri:dɪ'veləpər	n. 恢复（促进）经济发展, 重点恢复
 redeveloping	10	ˌri:diˈveləpɪŋ	v. 重建, 重新开发( redevelop的现在分词 )
 redevelopment	5		n. 再开发；重点恢复
-redevelopments	10	,ridɪ'vɛləpmənt	n. 再开发；重点恢复
-redevelops	10	ˌri:diˈveləps	v. 重建, 重新开发( redevelop的第三人称单数 )
+redevelopments	5	,ridɪ'vɛləpmənt	n. 再开发；重点恢复
+redevelops	7	ˌri:diˈveləps	v. 重建, 重新开发( redevelop的第三人称单数 )
 redfern	8		n. (Redfern)人名；(英)雷德芬
 redfine	10	ˊredfain	重新定义
 redfish	8	'redfiʃ	n. 鲑鱼
@@ -3017,11 +3017,11 @@ redford	8		雷德福德（人名）	雷德福德（地名）
 redgrave	8		雷德格雷夫
 redhead	6	'redhed	n. 红发的人
 redheaded	10	'red'hedid	a. 红发的, 红头羽毛的
-redheads	10	ˈredˌhedz	n. 红发的人( redhead的复数形式 ); 红头啄木鸟
+redheads	6	ˈredˌhedz	n. 红发的人( redhead的复数形式 ); 红头啄木鸟
 redhibition	10	,redhi'biʃәn	n. 买卖无效, 原货退回
 redial	8	ˈri:daɪəl	[计][NT]重拨
 redias	10	'riːdɪə	n. [无脊椎] 雷蚴；[无脊椎] 雷迪幼虫
-redid	10	ri:'did	vbl.再做, 重做(redo的过去式)
+redid	9	ri:'did	vbl.再做, 重做(redo的过去式)	vt. 再做, 重做, 改装	[计] 重做
 redif	10	rei'dif	n. 土耳其的预备兵
 rediffusion	10	.ri:di'fju:ʒәn	n. 转播
 redigest	10	'ri:di'dʒest	vt.再消化,(经反复思考)重新领悟
@@ -3031,15 +3031,15 @@ redintegration	10	re.dinti'greiʃәn	n. 复兴, 复原	[医] 复原, 恢复, 重
 redip	10	ri:'dip	(redipped, redipping) 再浸渍
 redire	10	'ri:diә	(pl. redair)雨后储水区, 短期湖
 redirect	6	.ri:di'rekt	vt. 重新寄送, 使改道, 使改方向	[计] 重定向, 重新引导
-redirected	9	ˌri:dɪˈrektid	v. （以新的方式或目的）重新使用( redirect的过去式和过去分词 ); 改寄, 改变投递方向
-redirecting	10	ˌri:dɪˈrektɪŋ	v. （以新的方式或目的）重新使用( redirect的现在分词 ); 改寄, 改变投递方向
+redirected	6	ˌri:dɪˈrektid	v. （以新的方式或目的）重新使用( redirect的过去式和过去分词 ); 改寄, 改变投递方向
+redirecting	6	ˌri:dɪˈrektɪŋ	v. （以新的方式或目的）重新使用( redirect的现在分词 ); 改寄, 改变投递方向
 redirection	8	.ri:di'rekʃәn	n. 更改收信人地址	[计] 重定向
 redirector	10	ˊriː-diˊrektә	重定向器,转发程序
-redirects	10	ˌri:dɪˈrekts	v. （以新的方式或目的）重新使用( redirect的第三人称单数 ); 改寄, 改变投递方向
+redirects	6	ˌri:dɪˈrekts	v. （以新的方式或目的）重新使用( redirect的第三人称单数 ); 改寄, 改变投递方向
 rediscount	10	ri:'diskaunt	vt. 再打折扣, 重贴现	n. 再折扣, 重贴现票据
 rediscover	5	.ri:dis'kʌvә	vt. 重新发现
-rediscovered	8	ri:dɪs'kʌvəd	v. 再次（重新）发现( rediscover的过去式和过去分词 )
-rediscovers	10	ri:diˈskʌvəz	v. 再次（重新）发现( rediscover的第三人称单数 )
+rediscovered	5	ri:dɪs'kʌvəd	v. 再次（重新）发现( rediscover的过去式和过去分词 )
+rediscovers	5	ri:diˈskʌvəz	v. 再次（重新）发现( rediscover的第三人称单数 )
 rediscovery	7	.ri:dis'kʌvәri	n. 重新发现
 redispatch	10	'ri:dis'pætʃ	再发送
 redispersion	10	'ri:dis'pә:ʃәn	再分散(作用)
@@ -3048,9 +3048,9 @@ redissolve	10	'ri:di'zɔlv	v. 再溶解, 再驱散
 redistill	10	'ri:dis'til	v. 再蒸馏, 复馏
 redistillate	10	'ri:'distileit	n. 复蒸馏物
 redistribute	6	.ri:di'stribjut	vt. 重新分配, 再分发	[经] 再分配, 重新分配
-redistributed	10	ˌri:dɪˈstrɪbju:tid	v. 重新分配( redistribute的过去式和过去分词 )
-redistributes	10	ˌri:dɪˈstrɪbju:ts	v. 重新分配( redistribute的第三人称单数 )
-redistributing	10	ˌri:dɪˈstrɪbju:tɪŋ	v. 重新分配( redistribute的现在分词 )
+redistributed	6	ˌri:dɪˈstrɪbju:tid	v. 重新分配( redistribute的过去式和过去分词 )
+redistributes	6	ˌri:dɪˈstrɪbju:ts	v. 重新分配( redistribute的第三人称单数 )
+redistributing	6	ˌri:dɪˈstrɪbju:tɪŋ	v. 重新分配( redistribute的现在分词 )
 redistribution	5	'ri:distri'bju:ʃәn	n. 重新分配, 再分发	[计] 重新分配
 redistributional	9		a. redistribute的变形
 redistributive	8	ˌri:dɪ'strɪbjətɪv	重新分配的
@@ -3069,28 +3069,28 @@ redmond	7	'redmәnd	n. 雷德蒙（姓氏）；雷德蒙德（美国华盛顿州
 redmouth	10	'redmaʊð	大口水牛鱼, 红口石鲈
 redneck	7	'rednek	n. 红脖子（指美国南方保守的露天劳动者）；乡下人
 rednecked	10	'rednek	n. [美国俚语](在美国南部农场做工的)红脖佬；贫苦的白种人佃农；乡巴佬[常带有贬义]	a. = red-necked [亦作red-neck]
-rednecks	10	ˈredˌneks	n. 乡下人, 农人( redneck的复数形式 )
+rednecks	7	ˈredˌneks	n. 乡下人, 农人( redneck的复数形式 )
 redness	7	'rednis	n. 红, 红色
 redo	9	.ri:'du:	vt. 再做, 重做, 改装	[计] 重做
-redoes	10	ˌri:ˈdʌz	v. 再做, 改装( redo的第三人称单数 )
-redoing	10	ri:ˈdu:ɪŋ	v. 再做, 改装( redo的现在分词 )
+redoes	9	ˌri:ˈdʌz	v. 再做, 改装( redo的第三人称单数 )	vt. 再做, 重做, 改装	[计] 重做
+redoing	9	ri:ˈdu:ɪŋ	v. 再做, 改装( redo的现在分词 )	vt. 再做, 重做, 改装	[计] 重做
 redolence	9	'redәjlәns	n. 芬芳, 香味,香气
 redolency	10	ˊredoulәnsi	n. 芳香
 redolent	7	'redәulәnt	a. 芬芳的, 有...香味的, 令人想起...的
-redone	9	.ri:'dʌn	v. 重做（redo的过去分词）
+redone	9	.ri:'dʌn	v. 重做（redo的过去分词）	vt. 再做, 重做, 改装	[计] 重做
 redouble	7	ri'dʌbl	vi.vt. (使)加倍, (使)增强, 倍增, 加强, (使)大量增加	vt. 重复, 再做, 再说	vi. 重折, 重迭	[计] 重复, 再作, 加强
-redoubled	9	ri:ˈdʌbəld	v. 进一步加强, 大大增加( redouble的过去式和过去分词 ); 再加倍, 翻两番
-redoubles	10	ri:ˈdʌbəlz	v. 进一步加强, 大大增加( redouble的第三人称单数 ); 再加倍, 翻两番
-redoubling	10	rɪ'dʌblɪŋ	v. 进一步加强, 大大增加( redouble的现在分词 ); 再加倍, 翻两番
+redoubled	7	ri:ˈdʌbəld	v. 进一步加强, 大大增加( redouble的过去式和过去分词 ); 再加倍, 翻两番
+redoubles	7	ri:ˈdʌbəlz	v. 进一步加强, 大大增加( redouble的第三人称单数 ); 再加倍, 翻两番
+redoubling	7	rɪ'dʌblɪŋ	v. 进一步加强, 大大增加( redouble的现在分词 ); 再加倍, 翻两番
 redoubt	8	ri'daut	n. 多面堡, 防御阵地
 redoubtable	7	ri'dautәbl	a. 可怕的, 厉害的, 可敬的
 redoubted	10	ri'dajtid	a. 可怕的, 可惧的, 可敬的
 redoubting	10	rɪ'daʊt	n. 【军事】棱堡, 多面堡；胸墙；内堡；防御性障碍物
-redoubts	10	riˈdauts	n. （防御系统中的）最后阵地( redoubt的复数形式 ); 孤立的前哨站
+redoubts	8	riˈdauts	n. （防御系统中的）最后阵地( redoubt的复数形式 ); 孤立的前哨站
 redound	9	ri'daund	vi. 被累加, 有助于, 报偿	[经] 增加(信誉,利益等)
-redounded	10	rɪˈdaʊndid	v. 有助益( redound的过去式和过去分词 ); 及于; 报偿; 报应
-redounding	10	rɪˈdaʊndɪŋ	v. 有助益( redound的现在分词 ); 及于; 报偿; 报应
-redounds	10	rɪˈdaʊndz	v. 有助益( redound的第三人称单数 ); 及于; 报偿; 报应
+redounded	9	rɪˈdaʊndid	v. 有助益( redound的过去式和过去分词 ); 及于; 报偿; 报应
+redounding	9	rɪˈdaʊndɪŋ	v. 有助益( redound的现在分词 ); 及于; 报偿; 报应
+redounds	9	rɪˈdaʊndz	v. 有助益( redound的第三人称单数 ); 及于; 报偿; 报应
 redout	10	ri'dajt	n. (飞行中出现的)红视(因头部充血引起的视野变红)
 redowa	10	'redәwә, -vә	n. 雷多瓦舞（一种19世纪流行的快三步波希米亚舞）, 雷多瓦舞曲
 redox	9	ri'dɒks	n. 氧化还原作用	[化] 氧化还原; 氧化还原作用
@@ -3101,14 +3101,14 @@ redpoll	10	'redpәul	n. 朱顶雀
 redraft	7	.ri:'dræft	n. 改写稿, 再起草, 新汇票	vt. 改写, 重新起草
 redrape	10	ri:'dreip	vt.再披挂(或悬挂)在…上
 redraw	7	.ri:'drɒ:	vt. 重画	vi. 刷新屏幕	[计] 刷新屏幕
-redrawing	9		[化] 重拉伸
+redrawing	7		[化] 重拉伸
 redrawn	@redraw
 redress	6	ri'dres	n. 赔偿, 补救, 矫正	vt. 纠正, 赔偿, 救济
 redressal	10	ri'dresәl	n. 调整, 修正
-redressed	10	rɪˈdrest	v. 改正( redress的过去式和过去分词 ); 重加权衡; 恢复平衡
+redressed	6	rɪˈdrest	v. 改正( redress的过去式和过去分词 ); 重加权衡; 恢复平衡
 redresser	10	'rɪdresɜ:	改正[修正, 调整, 补偿]者; 解调器
-redresses	10	rɪˈdresiz	n. 补偿, 赔偿, 矫正( redress的名词复数 )	v. 改正( redress的第三人称单数 ); 重加权衡; 恢复平衡
-redressing	10	rɪˈdresɪŋ	v. 改正( redress的现在分词 ); 重加权衡; 恢复平衡
+redresses	6	rɪˈdresiz	n. 补偿, 赔偿, 矫正( redress的名词复数 )	v. 改正( redress的第三人称单数 ); 重加权衡; 恢复平衡
+redressing	6	rɪˈdresɪŋ	v. 改正( redress的现在分词 ); 重加权衡; 恢复平衡
 redressment	10	ri'dresmәnt	n. 赔偿, 救济, 矫正
 redrew	10	,ri:'dru:	redraw的过去式
 redrier	10	ri'draiә	二次干燥器[机], 胶合板烘干装置
@@ -3131,12 +3131,12 @@ reduce oneself into	5		陷入…境地,沦落为…
 reduce to	1		使处于, 迫使, 使变弱为, 归纳为
 reduce to order	1		使得…秩序井然
 reduce to silence	2		使某人住嘴
-reduced	4	ri'dju:st	a. 减少的；简化的；缩减的
+reduced	1	ri'dju:st	a. 减少的；简化的；缩减的
 reducer	8	ri'dju:sә	n. 渐缩管, 缩减者, 还原剂	[化] 变径段; 变径管; 异径管; 大小头; 还原剂; 减速器; 减振器; 节流器
 reducible	8	ri'dju:sәbl	a. 可缩小的, 可降低的	[医] 可复位的, 可还原的
 reducibleness	10	rɪdju:səbl'nəs	可粉碎性; 可还原性; 可简化性; 可减少性
 reducin	10	'redju:sin	尿色素毒
-reducing	7	ri'dju:siŋ	n. 减低；减轻体重法, 减肥法
+reducing	1	ri'dju:siŋ	n. 减低；减轻体重法, 减肥法
 reductase	9	ri'dʌkteis	n. 还原酶	[化] 还原酶
 reductibility	10	rɪdʌktɪ'bɪlɪtɪ	还原性
 reduction	2	ri'dʌkʃәn	n. 减少, 缩影, 变化	[化] 还原
@@ -3144,20 +3144,20 @@ reduction division	2	riˈdʌkʃən diˈviʒən	减数分裂
 reductionism	8	ri'dʌkʃәnizm	n. 简化论
 reductionist	8	rɪ'dʌkʃənɪst	还原论者
 reductionistic	9		还原论	简化论	还原论者
-reductions	10	riˈdʌkʃənz	n. 减少( reduction的复数形式 ); 降低; [数学]约简; [摄影术]减薄
+reductions	2	riˈdʌkʃənz	n. 减少( reduction的复数形式 ); 降低; [数学]约简; [摄影术]减薄
 reductive	7	ri'dʌktiv	a. 减少的, 还原论的	n. 还原剂
 reductivism	10	ri'dʌktivizәm	n. 抽象派还原艺术,极少艺术,最简单派艺术( 亦称 minimal art)
 reductivist	8	ri'dʌktivist	n. 抽象派还原艺术家
 reductometry	10	ridʌk'tɔmitri	还原滴定法
 reductone	10	ri'dʌktәun	还原酮
 reductor	10	ri'dʌktә	n. 减速器, 减压器, 还原器, 还原剂	[医] 还原剂, 复位器
-redundancies	10	rɪˈdʌndənsi:z	n. 过多( redundancy的复数形式 ); （机器的）多余度; （尤指文字）冗长; （因劳动力过剩而造成的）裁员
+redundancies	3	rɪˈdʌndənsi:z	n. 过多( redundancy的复数形式 ); （机器的）多余度; （尤指文字）冗长; （因劳动力过剩而造成的）裁员
 redundancy	3	ri'dʌndәnsi	n. 过多, 冗长, 累赘, 多余, 冗余位, 冗余度, 冗余码, 多余信息	[计] 冗余
 redundant	4	ri'dʌndәnt	a. 多余的, 过多的, 冗长的	[医] 过多的, 多余的
 redundantly	9	rɪ'dʌndəntlɪ	adv. 多余地, 冗余地
 reduplicate	9	ri'dju:plikeit	a. 反复的, 双重的, 重复的	vt. 重复, 使加倍	vi. 重复
-reduplicates	10	rɪ'djuːplɪkeɪt	a. 重复的；加倍的	vt. 使加倍	vi. 重复
-reduplicating	10	rɪ'djuːplɪkeɪt	a. 重复的；加倍的	vt. 使加倍	vi. 重复
+reduplicates	9	rɪ'djuːplɪkeɪt	a. 重复的；加倍的	vt. 使加倍	vi. 重复
+reduplicating	9	rɪ'djuːplɪkeɪt	a. 重复的；加倍的	vt. 使加倍	vi. 重复
 reduplication	10	ri,dju:pli'keiʃәn	n. 复制器, 复本, 加倍
 reduplicative	10	ri'dju:plikeitiv	a. 反复的, 双重的, 重复的
 reduster	10	'ri:'dʌstә	再除尘器
@@ -3168,7 +3168,7 @@ redward	10	'redwәd	adv. （在光谱上）朝红色, 向着红色
 redware	9	'redweә(r)	[化] 紫砂
 redwing	9	'redwiŋ	n. 红翼鸫
 redwood	6	'redwud	n. (美国)红杉, 红树
-redwoods	10	ˈredˌwʊdz	n. （美国加州产的高大的）红杉( redwood的复数形式 )
+redwoods	6	ˈredˌwʊdz	n. （美国加州产的高大的）红杉( redwood的复数形式 )
 redworm	10	'redwə:m	n. [美国中北部、中南部和南部英语]；= bloodworm
 redye	10	ri:'dai	vt. 重染
 ree	10	ri:	vt. 筛（豆等）
@@ -3189,7 +3189,7 @@ reed-bed	10	'ri:db'ed	n. 芦苇床垫
 reedbird	10	'ri:dbә:d	n. 芦苇莺
 reeded	10	'ri:did	a. 用小凸嵌线装饰的
 reedify	10	ri:'edifai	v. 重建, 改筑
-reeding	10	'ri:diŋ	n. 小凸嵌线(装饰), (硬币周缘的)刻槽
+reeding	5	'ri:diŋ	n. 小凸嵌线(装饰), (硬币周缘的)刻槽
 reedit	10	,ri:'edit	v. 重新编辑, 修订
 reedited	10	ˌri:ˈeditid	v. 重新编辑，修订( reedit的过去式和过去分词 )
 reedman	10	'ri:dmæn	n. 簧乐器乐师
@@ -3201,13 +3201,13 @@ reeducation	10	'ri:.edju'keiʃәn	n. 再教育	[法] 再教育, 重新教育
 reedy	8	'ri:di	a. 芦苇丛生的, 芦苇做的, 芦苇状的
 reef	4	ri:f	n. 暗礁, 礁, 缩帆	v. 缩(帆)
 reefer	8	'ri:fә(r)	n. 女式紧身双排上衣, (非正式)大麻卷烟, 冰箱, 冷藏室, 冷藏船, 冷藏车
-reefers	10	ˈri:fəz	n. 收帆的人( reefer的复数形式 ); 双排扣水手上衣; <美俚>大麻卷烟; 冷藏车
-reefs	10	ri:fs	礁体
+reefers	8	ˈri:fəz	n. 收帆的人( reefer的复数形式 ); 双排扣水手上衣; <美俚>大麻卷烟; 冷藏车
+reefs	4	ri:fs	礁体
 reefy	10	'ri:fi	a. 多暗礁的, 多暗滩的
 reek	6	ri:k	n. 烟, 水蒸气, 臭气散发	vi. 冒烟, 发臭气, 散发	vt. 用烟熏, 散发
-reeked	10	ri:kt	v. 发出浓烈的臭气( reek的过去式和过去分词 ); 散发臭气; 发出难闻的气味 (of sth); 明显带有（令人不快或生
-reeking	9	'rɪkɪŋ	v. 发出浓烈的臭气( reek的现在分词 ); 散发臭气; 发出难闻的气味 (of sth); 明显带有（令人不快或生疑的跡象
-reeks	10	ri:ks	n. 恶臭( reek的名词复数 )	v. 发出浓烈的臭气( reek的第三人称单数 ); 散发臭气; 发出难闻的气味 (of sth); 明显带有（令人不快或生疑的
+reeked	6	ri:kt	v. 发出浓烈的臭气( reek的过去式和过去分词 ); 散发臭气; 发出难闻的气味 (of sth); 明显带有（令人不快或生
+reeking	6	'rɪkɪŋ	v. 发出浓烈的臭气( reek的现在分词 ); 散发臭气; 发出难闻的气味 (of sth); 明显带有（令人不快或生疑的跡象
+reeks	6	ri:ks	n. 恶臭( reek的名词复数 )	v. 发出浓烈的臭气( reek的第三人称单数 ); 散发臭气; 发出难闻的气味 (of sth); 明显带有（令人不快或生疑的
 reeky	10	'ri:ki	a. 冒烟的, 烟雾弥漫的, 热气腾腾的, 散发臭气的
 reel	5	ri:l	n. 卷轴, 一卷, 纺车, 旋转, 蹒跚	vt. 卷...于轴上, 绕, 使旋转	vi. 蹒跚地走, 旋转, 眩晕, 摇晃, 退缩	[计] 卷; 盘
 reel in	5		卷, 绕
@@ -3216,16 +3216,16 @@ reel out	5		放出
 reel up	5		收绕
 reelect	10	.ri:i'lekt	vt. 重选, 改选
 reelected	10	ˈri:ɪˈlektid	v. 重选( reelect的过去式和过去分词 )
-reelecting	10	ˈri:ɪˈlektɪŋ	v. 重选( reelect的现在分词 )
+reelecting	10	ˈri:ɪˈlektɪŋ	v. 重选( reelect的现在分词 )	vt. 重选, 改选
 reelection	9	.ri:i'lekʃәn	n. 再选, 改选	[法] 再选, 重选, 再次当选
-reelects	10	ˈri:ɪˈlekts	v. 重选( reelect的第三人称单数 )
-reeled	10	ri:ld	v. 把东西用卷轴卷起来, 从卷轴上放出来( reel的过去式和过去分词 ); 感到震惊; 发昏; 似乎在不停旋转
+reelects	10	ˈri:ɪˈlekts	v. 重选( reelect的第三人称单数 )	vt. 重选, 改选
+reeled	5	ri:ld	v. 把东西用卷轴卷起来, 从卷轴上放出来( reel的过去式和过去分词 ); 感到震惊; 发昏; 似乎在不停旋转
 reelevate	10	ri:'eliveit	vt.再提高(或举起),使再上升
 reeligible	10	.ri:'elidʒәbl	a. 有资格重新当选的
 reelimination	10	'ri:ilimi'neiʃәn	再消去, 再删除
-reeling	9	'ri:liŋ	n. 卷取；摇纱；矫直；轧管机均整
+reeling	5	'ri:liŋ	n. 卷取；摇纱；矫直；轧管机均整
 reelingly	10	'ri:liŋli	adv. 眩晕地, 摇晃地
-reels	10	ri:lz	n. 卷轴( reel的名词复数 ); 卷盘; 卷筒; 绕在卷轴上的线（或金属丝、胶卷等）	v. 把东西用卷轴卷起来, 从卷轴上放出来( reel的第三人称单数 ); 感到震惊; 发昏; 似乎在不停旋转
+reels	5	ri:lz	n. 卷轴( reel的名词复数 ); 卷盘; 卷筒; 绕在卷轴上的线（或金属丝、胶卷等）	v. 把东西用卷轴卷起来, 从卷轴上放出来( reel的第三人称单数 ); 感到震惊; 发昏; 似乎在不停旋转
 reem	10	'ri:m	扩缝
 reembark	10	ri:m'bɑ:k	v. （使）重新上船[机、车], 重新搭载
 reembarkation	10	ri:mbɑ:'keɪʃn	n. 重登机, 重新出发
@@ -3257,7 +3257,7 @@ reenlistment	10	'ri:nlɪstmənt	n. 延长服役期限, 再从军
 reenrichment	10	'ri:in'ritʃmәnt	再浓缩, 再浓集
 reenslave	10	,ri:in'sleiv,-en-	vt.再奴役,使受二次奴役,再征服 (=re-enslave)
 reenter	9	.ri:'entә	n. 重进入	[法] 重新占有, 再进入, 再登记
-reentering	10	ri:ˈentərɪŋ	v. 再进入( reenter的现在分词 ); 重返; 重新加入（团体、政党等）; 重新登入
+reentering	9	ri:ˈentərɪŋ	v. 再进入( reenter的现在分词 ); 重返; 重新加入（团体、政党等）; 重新登入
 reentrainment	10	'ri:in'treinmәnt	(集尘的)再飞散
 reentrance	10	.ri:'entrәns	n. 再进入
 reentrant	10	.ri:'entrәnt	a. 再进去的, 凹角的	n. 凹角	[计] 可重入, 可再入
@@ -3278,10 +3278,10 @@ reevaluation	10	'ri:ivælju'eiʃәn	重估计, 重求值
 reevaporate	10	'ri:i'væpәreit	v. 再度蒸发	n. 重蒸发器
 reeve	7	ri:v	n. 地方长官	v. 穿(绳索), 穿过
 reeves	7		n. 里夫斯（姓氏）
-reeving	10	ri:vɪŋ	v. 穿（绳索）, 穿过( reeve的现在分词 )
+reeving	7	ri:vɪŋ	v. 穿（绳索）, 穿过( reeve的现在分词 )
 reexamine	9	.ri:ig'zæmin	vt. 重考, 再检查, 再审查	[经] 再检查, 再调查
-reexamined	10	ˌri:ɪɡˈzæmind	v. 复试, 再调查( reexamine的过去式和过去分词 )
-reexamining	10	ˌri:ɪɡˈzæminɪŋ	v. 复试, 再调查( reexamine的现在分词 )
+reexamined	9	ˌri:ɪɡˈzæmind	v. 复试, 再调查( reexamine的过去式和过去分词 )
+reexamining	9	ˌri:ɪɡˈzæminɪŋ	v. 复试, 再调查( reexamine的现在分词 )
 reexchange	10	.ri:eks'tʃeindʒ	n. 再交换	[法] 再交换, 再交易
 reexhibit	10	,ri:i^'zibit,-e^-	n. 第二度展览v.再展示
 reexpand	10	,ri:ik'spænd,-ek-	v. 再扩展, 再次膨胀
@@ -3298,11 +3298,11 @@ refabricate	10	'ri:'fæbrikeit	再加工[制备], 再[重复]制备
 reface	10	.ri:'feis	vt. 重修表面
 refaced	10	ˈri:ˈfeist	v. 重修表面( reface的过去式和过去分词 )
 refacer	10	'ri:'feisә	光面器, 磨光机, 表面修整器
-refaces	10	ˈri:ˈfeisiz	v. 重修表面( reface的第三人称单数 )
-refacing	10	ri:'feɪsɪŋ	v. 重修表面( reface的现在分词 )
+refaces	10	ˈri:ˈfeisiz	v. 重修表面( reface的第三人称单数 )	vt. 重修表面
+refacing	10	ri:'feɪsɪŋ	v. 重修表面( reface的现在分词 )	vt. 重修表面
 refashion	8	.ri:'fæʃәn	vt. 再做, 重制	[经] 再做, 重制
-refashioned	10	ˈri:fæʃənd	v. 再做, 重制( refashion的过去式和过去分词 )
-refashioning	9	ˈri:fæʃənɪŋ	v. 再做, 重制( refashion的现在分词 )
+refashioned	8	ˈri:fæʃənd	v. 再做, 重制( refashion的过去式和过去分词 )
+refashioning	8	ˈri:fæʃənɪŋ	v. 再做, 重制( refashion的现在分词 )
 refashionment	10	ri:'fæʃnmənt	n. 再作, 重作
 refasten	10	ri:'fɑ:sәn;-'fæ-	v. 再次固定, 再次稳固
 refect	10	ri'fekt	v. 使精力恢复, 使精神振作
@@ -3310,7 +3310,7 @@ refection	10	ri'fekʃәn	n. 便餐, 点心, 茶点, 恢复体力	[医] 恢复(�
 refectioner	10	ri'fekʃәnә(r)	n. 管理餐厅者, 管理膳食者
 refective	10	rɪ'fektɪv	反射的
 refectorian	10	,ri:fek'tɔ:riәn	n. 管理餐厅者, 管理膳食者
-refectories	10	rɪˈfektəri:z	n. （修道院、学院等的）食堂, 餐厅( refectory的名词复数 )
+refectories	7	rɪˈfektəri:z	n. （修道院、学院等的）食堂, 餐厅( refectory的名词复数 )
 refectory	7	ri'fektәri	n. 餐厅
 refeed	10	re'fi:d	重新喂料
 refer	1	ri'fә:	vt. 提交, 归诸于, 把...提交, 使求助于	vi. 提到, 涉及, 查阅, 查询, 咨询
@@ -3322,32 +3322,32 @@ refer to arbitration	5		交付公断
 refer to as	1	riˈfə: tu: æz	被称为，被认为
 referable	9	ri'fә:rәbl	a. 可归诸...的, 与...有关的
 referee	4	.refә'ri:	n. 仲裁人, 调解人, 裁判员	v. 仲裁, 裁判
-refereed	8		vi. 担任裁判（referee的过去式与过去分词形式）
-refereeing	8		[计]仲裁, 审稿工作, 稿件评审
-referees	8	ˌrefəˈri:z	n. 裁判员( referee的名词复数 ); 证明人; 公断人; （专业性强的文章的）审阅人
+refereed	4		vi. 担任裁判（referee的过去式与过去分词形式）
+refereeing	4		[计]仲裁, 审稿工作, 稿件评审
+referees	4	ˌrefəˈri:z	n. 裁判员( referee的名词复数 ); 证明人; 公断人; （专业性强的文章的）审阅人
 reference	2	'refәrәns	n. 参考, 索引, 参照	vt. 给...加上参考资料	vt. 引用	vi. 引用
 reference book	2		参考书
 reference grid	4	ˈrefrəns grɪd	坐标方格（网）
 reference library	2		参考书阅览室
 reference manual	4		n. 参考手册
 reference work	2	ˈrefrəns wə:k	考证工作
-referenced	9		a. 引用的, 参考的
-referencing	9		[计] 引用的
+referenced	2		a. 引用的, 参考的
+referencing	2		[计] 引用的
 referend	10	'refәrәnd	n. 指示物
-referenda	10	.refә'rendә	n. 普通投票
+referenda	4	.refә'rendә	n. 普通投票
 referendary	10	,refә'rendәri	n. 审查官, 谘询官
 referendum	4	.refә'rendәm	n. （就重大政治或社会问题进行的）全民公决，全民投票
-referendums	10	refə'rendəmz	n. （就某政治问题的）公民投票( referendum的复数形式 )
+referendums	4	refə'rendəmz	n. （就某政治问题的）公民投票( referendum的复数形式 )
 referent	6	'refәrәnt	n. 指示物
 referential	7	.refә'renʃәl	a. 与...有关的, 有所指的	[法] 参考的, 参照的, 指示的
 referment	10	rɪ'fɜ:mənt	再度发酵
 referrable	10	ri'f\\\\:rәbl	可归咎于..., 可交付的
 referral	4	ri'fә:rәl	n. 参照, 介绍, 被介绍人, 转诊病人
-referrals	10	riˈfə:rəlz	n. 转交, 呈交, 提供( referral的复数形式 )
-referred	8		v. 归类, 谈及, 送交；参考, 查阅（refer的过去式）
+referrals	4	riˈfə:rəlz	n. 转交, 呈交, 提供( referral的复数形式 )
+referred	1		v. 归类, 谈及, 送交；参考, 查阅（refer的过去式）
 referrer	10	rɪ'fɜːrə	推荐人; 介绍人; 提到某人（或某事）的人
 referrible	10	ri'fә:ribl	a. 可归究于, 可参考的
-refers	10	riˈfə:z	v. 提到( refer的第三人称单数 ); 针对; 关系到; 请教
+refers	1	riˈfə:z	v. 提到( refer的第三人称单数 ); 针对; 关系到; 请教
 refertilize	10	ri'fә:tilaiz	v. 再施肥
 reffo	10	'refәu	n. <澳俚>（尤指第二次世界大战前逃离德国纳粹统治的）欧洲难民, 欧洲避难者
 refight	10	ri'fait	vt. 再战
@@ -3356,34 +3356,34 @@ refikite	10	'refikait	褐煤树脂
 refil	8		abbr. recharge from inversion layer 反型层再荷电
 refill	6	ri:'fil	n. 再注满, 替换物	vt. 再将...注满	vi. 被再注满
 refillable	9	ˌri:'fɪləbl	适于再装的（如包装材料等）
-refilled	10	ri:ˈfɪld	v. 再注满, 重新装满( refill的过去式和过去分词 )
-refills	10	ri:ˈfɪlz	n. （放在容器中）可重新注满某物的材料( refill的名词复数 )	v. 再注满, 重新装满( refill的第三人称单数 )
+refilled	6	ri:ˈfɪld	v. 再注满, 重新装满( refill的过去式和过去分词 )
+refills	6	ri:ˈfɪlz	n. （放在容器中）可重新注满某物的材料( refill的名词复数 )	v. 再注满, 重新装满( refill的第三人称单数 )
 refiltration	10	'ri:fil'treiʃәn	n. 再过滤
 refinance	6	.ri:fai'næns	vt. 再为...筹钱, 再供...资金
-refinanced	10	ˈrifiˈnænst	v. 再为…筹钱, 再供…资金( refinance的过去式和过去分词 )
-refinances	10	ˈrifiˈnænsiz	v. 再为…筹钱, 再供…资金( refinance的第三人称单数 )
+refinanced	6	ˈrifiˈnænst	v. 再为…筹钱, 再供…资金( refinance的过去式和过去分词 )
+refinances	6	ˈrifiˈnænsiz	v. 再为…筹钱, 再供…资金( refinance的第三人称单数 )
 refinancing	8	rifi'nænsiŋ	[经] 重新集资金
 refine	4	ri'fain	vt. 精炼, 净化, 使优雅, 使精炼	vi. 被精炼, 被净化
 refine on	4		提鍊,改善,改进,精益求精;超过,优于
-refined	5	ri'faind	a. 精炼的, 优雅的, 精细的	[医] 精制过的, 精练过的
+refined	4	ri'faind	a. 精炼的, 优雅的, 精细的	[医] 精制过的, 精练过的
 refinement	5	ri'fainmәnt	n. 精致, 高尚, 精巧	[医] 精制, 精练
-refinements	10	rɪ'faɪnmənts	n. （生活）风雅; 精炼( refinement的复数形式 ); 改良品; 细微的改良; 优雅或高贵的动作
+refinements	5	rɪ'faɪnmənts	n. （生活）风雅; 精炼( refinement的复数形式 ); 改良品; 细微的改良; 优雅或高贵的动作
 refiner	7	ri'fainә	n. 炼制业者, 精炼机	[经] 精炼业, 精炼机
-refineries	10	rɪˈfaɪnəri:z	n. 精炼厂( refinery的名词复数 )
-refiners	10	riˈfainəz	n. 精炼者, 精炼机( refiner的复数形式 )
+refineries	5	rɪˈfaɪnəri:z	n. 精炼厂( refinery的名词复数 )
+refiners	7	riˈfainəz	n. 精炼者, 精炼机( refiner的复数形式 )
 refinery	5	ri'fainәri	n. 精炼厂	[化] 精炼厂炼糖厂
-refines	10	riˈfainz	v. 精炼( refine的第三人称单数 ); 精制; 使纯净; 使文雅高尚
-refining	8	ri'fainiŋ	[计] 精炼, 提纯	[化] 精炼; 精制; 提炼; 匀料; 匀浆
+refines	4	riˈfainz	v. 精炼( refine的第三人称单数 ); 精制; 使纯净; 使文雅高尚
+refining	4	ri'fainiŋ	[计] 精炼, 提纯	[化] 精炼; 精制; 提炼; 匀料; 匀浆
 refinish	8	ri:'finiʃ	vt. 整修表面	[化] 返工修光
-refinished	9	ˈri:ˈfiniʃt	v. 整修表面( refinish的过去式和过去分词 )
+refinished	8	ˈri:ˈfiniʃt	v. 整修表面( refinish的过去式和过去分词 )
 refinisher	10	rɪ'fɪnɪʃər	n. 整修表面, 再修光
-refinishing	10	ˈri:ˈfiniʃɪŋ	v. 整修表面( refinish的现在分词 )
+refinishing	8	ˈri:ˈfiniʃɪŋ	v. 整修表面( refinish的现在分词 )	vt. 整修表面	[化] 返工修光
 refire	10	ri:'faiә(r)	v. 再点燃, 重新点燃
 refit	7	.ri:'fit	v. 整修, 改装	n. 整修, 改装
 refitment	10	ri:'fɪtmənt	n. 修理, 改装
-refits	10	ˌri:ˈfits	n. （尤指船）整修, 重新装置, 给…整修( refit的名词复数 )	v. （尤指船）整修, 重新装置, 给…整修( refit的第三人称单数 )
-refitted	10	ˌri:ˈfitid	v. （尤指船）整修, 重新装置, 给…整修( refit的过去式和过去分词 )
-refitting	9	ri:'fɪtɪŋ	v. （尤指船）整修, 重新装置, 给…整修( refit的现在分词 )
+refits	7	ˌri:ˈfits	n. （尤指船）整修, 重新装置, 给…整修( refit的名词复数 )	v. （尤指船）整修, 重新装置, 给…整修( refit的第三人称单数 )
+refitted	7	ˌri:ˈfitid	v. （尤指船）整修, 重新装置, 给…整修( refit的过去式和过去分词 )
+refitting	7	ri:'fɪtɪŋ	v. （尤指船）整修, 重新装置, 给…整修( refit的现在分词 )
 refix	9	ri:'fiks	vt. 再设立；重新装设
 refixation	10	,ri: fik'seiʃәn	n. 再设立, 重新装设
 reflag	10	ref'læɡ	vt. 改变（商船）的注册国
@@ -3399,9 +3399,9 @@ reflect credit on	2		使...增光
 reflect from	1		从…反射,折射
 reflect on	1		深思, 反省, 导致, 招致非议
 reflectance	7	ri'flektәns	n. 反射比	[电] 反射本领
-reflected	6	ri'flektid	a. 反射的；得自他人的
+reflected	1	ri'flektid	a. 反射的；得自他人的
 reflectible	10	ri'flektәbl	a. 可反射的, 可映出的
-reflecting	9	ri'flektiŋ	a. 反射的, 引起反射的, 思考的, 沉思的
+reflecting	1	ri'flektiŋ	a. 反射的, 引起反射的, 思考的, 沉思的
 reflectingly	10	ri'flektiŋli	adv. 反射地, 深思熟虑地
 reflection	3	ri'flekʃәn	n. 反映, 沉思, 映像, 想法, 责难	[计] 反射
 reflectional	10	ri'flekʃәnәl	a. 反射的, 反照的, 反映的, 反射引起的, 反照引起的
@@ -3414,13 +3414,13 @@ reflectometry	10	-tri	n. 反射计
 reflector	6	ri'flektә	n. 反射镜, 反射物	[医] 反光镜, 反射器
 reflectorise	10	ri'flektəraiz	vt. [主英国英语] = reflectorize
 reflectorize	10	ri'flektәraiz	装反射器
-reflectors	10	rɪf'lektəz	n. 反射器, 反射光[热、声音]的物体( reflector的复数形式 )
+reflectors	6	rɪf'lektəz	n. 反射器, 反射光[热、声音]的物体( reflector的复数形式 )
 reflectoscope	10	ri:'flektәskәup	n. 超声探伤仪, 反射测试仪	[医] 投射灯, 反射灯
-reflects	10	riˈflekts	v. 反射（光、热、声或影像）( reflect的第三人称单数 ); 考虑; 反照; 表达
+reflects	1	riˈflekts	v. 反射（光、热、声或影像）( reflect的第三人称单数 ); 考虑; 反照; 表达
 reflet	10	rә'fle	n. (光、色的)反射, 光泽
 reflex	5	'ri:fleks	n. 反射, 反射光, 映像	a. 反射的, 折转的	vt. 使折转, 使折回
 reflexed	10	ri'flekst	a. 下弯的, 反折的
-reflexes	10	ˈri:ˌfleksiz	n. 反应能力, 反射作用( reflex的复数形式 )
+reflexes	5	ˈri:ˌfleksiz	n. 反应能力, 反射作用( reflex的复数形式 )
 reflexible	10	ri'fleksәbl	a. 可反射的, 反射性的
 reflexion	8	ri'flekʃәn	[医] 反射[作用], 反折
 reflexive	7	ri'fleksiv	a. 反射的, 折回的, 折转的, 内省的, 反省的, 反身的	n. 反身代词, 反身动词
@@ -3432,9 +3432,9 @@ reflexology	8	,ri:flek'sɔlәdʒi	[医] 反射学
 reflexometer	10	ri:flek'sɔmitә	(肌肉)反射计
 reflextonus	10	ri,fleks'tәunәs	反射性紧张
 refloat	9	.ri:'flәut	v. (使)再浮起
-refloated	10	,ri:'fləut	vt. 使再浮起；打捞
-refloating	10	,ri:'fləut	vt. 使再浮起；打捞
-refloats	10	,ri:'fləut	vt. 使再浮起；打捞
+refloated	9	,ri:'fləut	vt. 使再浮起；打捞
+refloating	9	,ri:'fləut	vt. 使再浮起；打捞
+refloats	9	,ri:'fləut	vt. 使再浮起；打捞
 reflorescence	10	,ri:flɔ:'resәns	n. 再开花,第二次开花(期)
 reflorescent	10	,ri:flɔ:'resәnt	a. 再开花的
 reflourish	10	ri:'flʌriʃ	v. 复活, 再开花
@@ -3463,26 +3463,26 @@ reformation	5	.refә'meiʃәn	n. 改革, 改正, 重新形成, 重新组成
 reformational	10	refәˊmeiʃәnl	a. 改革的
 reformative	10	ri'fɒ:mәtiv	a. 改良的, 矫正的, 旨在改造的
 reformatory	9	ri'fɔ:mәtәri	n. 教养院	a. 改革的, 革新的
-reformed	6	ri'fɒ:md	a. 改革过的, 改革派的
+reformed	2	ri'fɒ:md	a. 改革过的, 改革派的
 reformer	4	ri'fɒ:mә	n. 改革家, 改革运动者	[化] 转化炉; 转化器; 重整器; 重整炉
-reformers	10	rɪ'fɔ:məz	n. 社会改革者( reformer的复数形式 )
-reforming	6	ri'fɔ:miŋ	[计] 变换, 重整, 改进	[化] 重整
+reformers	4	rɪ'fɔ:məz	n. 社会改革者( reformer的复数形式 )
+reforming	2	ri'fɔ:miŋ	[计] 变换, 重整, 改进	[化] 重整
 reformism	9	ri'fɒ:mizm	n. 改良主义
 reformist	7	ri'fɒ:mist	n. 改良主义者, 改革者
-reformists	10	riˈfɔ:mists	n. 改革主义者, 改革者( reformist的复数形式 ); 改良派
-reforms	10	riˈfɔ:mz	n. 改革, 改良, 改造( reform的名词复数 )	v. 改善( reform的第三人称单数 )
+reformists	7	riˈfɔ:mists	n. 改革主义者, 改革者( reformist的复数形式 ); 改良派
+reforms	2	riˈfɔ:mz	n. 改革, 改良, 改造( reform的名词复数 )	v. 改善( reform的第三人称单数 )
 reformulate	7	ri'fɒ:mjuleit	vt. 再用公式表示
-reformulated	8	ri:ˈfɔ:mjuleitid	v. 再用形式表示( reformulate的过去式和过去分词 )
-reformulating	10	ri:ˈfɔ:mjuleitɪŋ	v. 再用形式表示( reformulate的现在分词 )
+reformulated	7	ri:ˈfɔ:mjuleitid	v. 再用形式表示( reformulate的过去式和过去分词 )
+reformulating	7	ri:ˈfɔ:mjuleitɪŋ	v. 再用形式表示( reformulate的现在分词 )
 reformulation	8	.ri:fɔ:mju'leiʃәn	n. 再形成
 refortify	10	ri:'fɔ:tifai	v. 使再加固, 再强化
 refound	9		重新找到
 refr	10	'refr	abbr. refrigerating 冷冻（的）; refrigeration 冷冻; refrigerate 冷藏; ref
 refract	7	ri'frækt	vt. 使折射, 测定...的屈光度	[医] 使折射
-refracted	9	rɪˈfræktid	v. <物>（使）折射( refract的过去式和过去分词 )
+refracted	7	rɪˈfræktid	v. <物>（使）折射( refract的过去式和过去分词 )
 refractidine	10	ri'fræktidi:n	.折裂白坚木定
 refractile	10	ri'fræktail	a. 折射的, 能折射的,有折射力的
-refracting	9	rɪf'ræktɪŋ	v. <物>（使）折射( refract的现在分词 )
+refracting	7	rɪf'ræktɪŋ	v. <物>（使）折射( refract的现在分词 )
 refraction	8	ri'frækʃәn	n. 折光, 折射	[医] 折射, 屈光
 refractional	10	rifrækʃәnl	a. 屈折的;折射的
 refractive	8	ri'fræktiv	a. 折射的, 有折射力的	[医] 折射的, 屈光的
@@ -3494,13 +3494,13 @@ refractorily	10	rɪf'ræktərɪlɪ	耐火
 refractory	8	ri'fræktәri	a. 不听话的, 执拗的, 难治疗的, 耐火的	[医] 不应的(期), 难治的, 顽固性的
 refractory-lined	10	rɪf'ræktəri:l'aɪnd	耐火材料衬里的
 refractoscope	10	ri'fræktәs,kәup	折射测定仪, 光率仪
-refracts	10	rɪˈfrækts	v. <物>（使）折射( refract的第三人称单数 )
+refracts	7	rɪˈfrækts	v. <物>（使）折射( refract的第三人称单数 )
 refracture	10	'ri:'fræktʃә	骨再折术
 refragable	10	'refrә^әbl	a. 可证明为妄想的
 refrain	5	ri'frein	n. 重复的话, 叠句, 副歌	vi. 节制, 避免, 克制
-refrained	10	riˈfreind	v. 抑制, 克制, 戒除( refrain的过去式和过去分词 )
-refraining	10	rɪ'freɪn	v. 抑制, 克制, 戒除( refrain的现在分词 )
-refrains	10	riˈfreinz	v. 抑制, 克制, 戒除( refrain的第三人称单数 )
+refrained	5	riˈfreind	v. 抑制, 克制, 戒除( refrain的过去式和过去分词 )
+refraining	5	rɪ'freɪn	v. 抑制, 克制, 戒除( refrain的现在分词 )
+refrains	5	riˈfreinz	v. 抑制, 克制, 戒除( refrain的第三人称单数 )
 reframe	10	'ri:'freim	vt. 再构造, 重新制订, 再组织, 给...装上新框架
 reframing	9	ri:f'reɪmɪŋ	v. 再构造, 再组织( reframe的现在分词 )
 refrangibility	10	ri.frændʒi'biliti	n. 可折射性, 可折射度	[医] 折射性, 屈光性
@@ -3509,59 +3509,59 @@ refrax	10	ri'fræks	金刚砂砖, 碳化硅耐火材料
 refreeze	10	'ri:'fri:z	v. 再冰冻, 再结冰
 refresh	6	ri'freʃ	vt. 使清新, 使恢复, 使生气蓬勃	vi. 提起精神, 恢复精神, 吃点心, 喝饮料	vt. 刷新, 重新整理	vi. 刷新, 重新整理
 refreshant	10	ri'freʃәnt	n. 提神物,提神清凉饮料
-refreshed	8		v. 使清凉；使重新提起精神；得到补充给养（refresh的过去分词）
+refreshed	6		v. 使清凉；使重新提起精神；得到补充给养（refresh的过去分词）
 refreshen	10	ri'freʃәn,ri:-	v. (使)精神振作, (使)精力恢复, 更新
 refresher	7	'ri'freʃә	n. 使清新的事物, 使恢复记忆的事物, 饮料, 酒, 复习, 最新动态介绍, 补习材料	[医] 复习课程
-refreshes	10	riˈfreʃiz	v. 使恢复, 使振作( refresh的第三人称单数 ); 使…记起; 重新斟满
+refreshes	6	riˈfreʃiz	v. 使恢复, 使振作( refresh的第三人称单数 ); 使…记起; 重新斟满
 refreshing	5	ri'freʃiŋ	a. 使清爽的, 有精神的, 爽快的
 refreshingly	7	rɪ'freʃɪŋlɪ	adv. 清爽地, 有精神地
 refreshment	5	ri'freʃmәnt	n. 点心, 起提神作用的事物, 精神爽快
 refreshment bar	5		小吃部
-refreshments	8		n. 茶点；点心；小吃
+refreshments	5		n. 茶点；点心；小吃
 refrigerant	7	ri'fridʒәrәnt	a. 冷冻的, 冷却的, 清凉的	n. 清凉剂, 冷却剂, 冷冻剂	[计] 致冷剂
 refrigerate	5	ri'fridʒәreit	vt. 使冷却, 使清凉, 冷藏	[机] 冷冻
-refrigerated	7	rɪf'rɪdʒəreɪtɪd	v. 冷藏( refrigerate的过去式和过去分词 ); 冷冻
-refrigerates	10	rɪˈfrɪdʒəˌreɪts	v. 冷藏( refrigerate的第三人称单数 ); 冷冻
-refrigerating	10	rɪˈfrɪdʒəˌreɪtɪŋ	v. 冷藏( refrigerate的现在分词 ); 冷冻
+refrigerated	5	rɪf'rɪdʒəreɪtɪd	v. 冷藏( refrigerate的过去式和过去分词 ); 冷冻
+refrigerates	5	rɪˈfrɪdʒəˌreɪts	v. 冷藏( refrigerate的第三人称单数 ); 冷冻
+refrigerating	5	rɪˈfrɪdʒəˌreɪtɪŋ	v. 冷藏( refrigerate的现在分词 ); 冷冻
 refrigeration	6	ri.fridʒә'reiʃәn	n. 冷却, 冷藏, 冷冻	[计] 致冷
 refrigerative	10	ri'fridʒәreitiv	a. 致冷的
 refrigerator	4	ri'fridʒәreitә	n. 电冰箱, 冷藏库	[计] 冷冻机; 致冷器
 refrigerator car	4	riˈfridʒəreitə kɑ:	n. 冷藏车
-refrigerators	10	rɪf'rɪdʒəreɪtəz	n. 冰箱( refrigerator的复数形式 )
+refrigerators	4	rɪf'rɪdʒəreɪtəz	n. 冰箱( refrigerator的复数形式 )
 refrigeratory	10	ri'fridʒәreitәri	n. 制冰室, 冷凝装置	a. 致冷的, 消热的
 refringency	10	'rɪfrɪndʒənsɪ	折射系数
 refringent	10	ri'frindʒәnt	a. 折射的, 有折射力的
-refs	10	refs	abbr. references （与to连用）提及, 涉及, 参考	n. 裁判员( ref的复数形式 )
+refs	3	refs	abbr. references （与to连用）提及, 涉及, 参考	n. 裁判员( ref的复数形式 )
 reft	10	reft	reave的过去式和过去分词
 refuel	6	ri:'fju:әl	v. 补给燃料
 refueling	8		n. 再加燃料；再加油
-refuelled	10	ri:ˈfju:əld	v. （给）加油, （给）加燃料( refuel的过去式和过去分词 )
+refuelled	6	ri:ˈfju:əld	v. （给）加油, （给）加燃料( refuel的过去式和过去分词 )
 refueller	10	ri:f'ju:ələ	汽油加油车
-refuelling	8	ri:f'ju:əlɪŋ	v. （给）加油, （给）加燃料( refuel的现在分词 ); 换料
-refuels	10	ri:ˈfju:əlz	v. （给）加油, （给）加燃料( refuel的第三人称单数 )
+refuelling	6	ri:f'ju:əlɪŋ	v. （给）加油, （给）加燃料( refuel的现在分词 ); 换料
+refuels	6	ri:ˈfju:əlz	v. （给）加油, （给）加燃料( refuel的第三人称单数 )
 refuge	4	'refju:dʒ	n. 避难所, 安全地带, 避难, 庇护	vi. 躲避	vt. 给予...庇护
 refugee	3	.refju'dʒi:	n. 难民, 流亡者	[法] 避难者, 流亡者, 难民
-refugees	10	'refjʊdʒi:z	n. 避难者, 难民( refugee的复数形式 )
-refuges	10	ˈrefju:dʒz	n. 避难（所, 处）( refuge的复数形式 ); 避难所; 庇护者; 慰藉
+refugees	3	'refjʊdʒi:z	n. 避难者, 难民( refugee的复数形式 )
+refuges	4	ˈrefju:dʒz	n. 避难（所, 处）( refuge的复数形式 ); 避难所; 庇护者; 慰藉
 refulgence	10	ri'fʌldʒәns	n. 光辉, 辉煌, 灿烂
 refulgent	8	ri'fʌldʒәnt	a. 辉煌的, 灿烂的
 refund	5	'ri:fʌnd	n. 偿还	vt. 付还, 偿还借款	vi. 归还, 偿还
 refundable	8	ri'fʌndәbl	a. 可偿还的, 可归还的
-refunded	10	ˈri:fʌndid	v. 归还, 退还( refund的过去式和过去分词 )
-refunding	10	ri:'fʌndiŋ	借新债还旧债, 再融资, 债务延展, 发行新债券取代旧债券
-refunds	10	ˈri:fʌndz	n. 归还, 偿还额, 退款( refund的名词复数 )	v. 归还, 退还( refund的第三人称单数 )
+refunded	5	ˈri:fʌndid	v. 归还, 退还( refund的过去式和过去分词 )
+refunding	5	ri:'fʌndiŋ	借新债还旧债, 再融资, 债务延展, 发行新债券取代旧债券
+refunds	5	ˈri:fʌndz	n. 归还, 偿还额, 退款( refund的名词复数 )	v. 归还, 退还( refund的第三人称单数 )
 refurb	10	ri:'fɜ:b	abbr. refurbish(ed) 重新擦亮, 重新刷新
 refurbish	6	.ri:'fә:biʃ	vt. 再磨光, 刷新
-refurbished	7	ri:ˈfɜ:bɪʃt	vt.& vi. (refurbish的动词过去式或过去分词形式), 再磨光, 刷新	v. 刷新( refurbish的过去式和过去分词 ); 擦亮; 使清洁; 整修
-refurbishes	10	ri:ˈfɜ:bɪʃiz	v. 刷新( refurbish的第三人称单数 ); 擦亮; 使清洁; 整修
-refurbishing	8	ri:ˈfɜ:bɪʃɪŋ	v. 刷新( refurbish的现在分词 ); 擦亮; 使清洁; 整修
+refurbished	6	ri:ˈfɜ:bɪʃt	vt.& vi. (refurbish的动词过去式或过去分词形式), 再磨光, 刷新	v. 刷新( refurbish的过去式和过去分词 ); 擦亮; 使清洁; 整修
+refurbishes	6	ri:ˈfɜ:bɪʃiz	v. 刷新( refurbish的第三人称单数 ); 擦亮; 使清洁; 整修
+refurbishing	6	ri:ˈfɜ:bɪʃɪŋ	v. 刷新( refurbish的现在分词 ); 擦亮; 使清洁; 整修
 refurbishment	5		n. 整修; 翻新; 重新磨亮
 refurnish	9	.ri:'fә:niʃ	vt. 再供给, 重新装备
-refurnished	10	ˈri:ˈfə:niʃt	v. 再供给, 重新装备( refurnish的过去式和过去分词 )
-refurnishing	10	ˈri:ˈfə:niʃɪŋ	v. 再供给, 重新装备( refurnish的现在分词 )
+refurnished	9	ˈri:ˈfə:niʃt	v. 再供给, 重新装备( refurnish的过去式和过去分词 )
+refurnishing	9	ˈri:ˈfə:niʃɪŋ	v. 再供给, 重新装备( refurnish的现在分词 )
 refusable	10	ri'fju:zәbl	a. 可拒绝的
 refusal	3	ri'fju:zl	n. 拒绝, 推却, 优先决定权	[法] 拒绝, 谢绝, 取舍权
-refusals	10	rɪf'ju:zlz	n. 拒绝( refusal的复数形式 ); 优先取舍权
+refusals	3	rɪf'ju:zlz	n. 拒绝( refusal的复数形式 ); 优先取舍权
 refuse	1	ri'fju:z	vt. 拒绝, 谢绝	vi. 拒绝	n. 废物	a. 扔掉的, 无用的
 refuse admission to	3		不让…入内,拒绝接纳…拒绝某人
 refuse battle	2		v. 拒绝应战
@@ -3569,10 +3569,10 @@ refuse collector	3	riˈfju:z kəˈlektə	垃圾收集车（站）
 refuse heap	4	riˈfju:z hi:p	矸石山
 refuse to	1		拒绝
 refuse to burn	2		烧不着
-refused	9		a. 遭拒绝的
+refused	1		a. 遭拒绝的
 refusenik	9	rɪˈfju:znɪk	n. 被拒绝移民者
-refuses	10	riˈfju:ziz	v. 拒绝, 回绝( refuse的第三人称单数 ); 推却, 回绝; 拒绝给（所需之物）
-refusing	10	riˈfju:zɪŋ	v. 拒绝, 回绝( refuse的现在分词 ); 推却, 回绝; 拒绝给（所需之物）
+refuses	1	riˈfju:ziz	v. 拒绝, 回绝( refuse的第三人称单数 ); 推却, 回绝; 拒绝给（所需之物）
+refusing	1	riˈfju:zɪŋ	v. 拒绝, 回绝( refuse的现在分词 ); 推却, 回绝; 拒绝给（所需之物）
 refusnik	10	ri:'fʌsnɪk	n. 被拒移民者
 refutability	10	refjʊtə'bɪlɪtɪ	可反驳性, 可驳性
 refutable	10	'refjutәbl	a. 可驳倒的	[法] 可驳诉的, 可驳倒的
@@ -3581,20 +3581,20 @@ refutal	10	ri'fju:tl	n. 驳斥, 反驳
 refutation	7	.refju'teiʃәn	n. 反驳, 辩驳, 反驳的证据	[计] 反驳
 refutatory	10	refjʊ'teɪtərɪ	a. 反驳的, 辩驳的, 驳斥的
 refute	6	ri'fju:t. ri:-	vt. 反驳, 驳斥；驳倒
-refuted	10	riˈfju:tid	v. 驳斥, 驳倒( refute的过去式和过去分词 )
-refutes	10	riˈfju:ts	v. 驳斥, 驳倒( refute的第三人称单数 )
-refuting	10	riˈfju:tɪŋ	v. 驳斥, 驳倒( refute的现在分词 )
+refuted	6	riˈfju:tid	v. 驳斥, 驳倒( refute的过去式和过去分词 )
+refutes	6	riˈfju:ts	v. 驳斥, 驳倒( refute的第三人称单数 )
+refuting	6	riˈfju:tɪŋ	v. 驳斥, 驳倒( refute的现在分词 )	vt. 反驳, 驳斥；驳倒
 reg	5	redʒ	abbr. [计]注册表文件；寄存器（register ）
 regain	4	ri'gein	vt. 取回, 恢复, 重回, 复得	[化] 回潮
-regained	10	ri:ˈgeɪnd	v. 复得( regain的过去式和过去分词 ); 赢回; 重回; 复至某地
-regaining	10	ri:ˈgeɪnɪŋ	v. 复得( regain的现在分词 ); 赢回; 重回; 复至某地
-regains	10	ri:ˈgeɪnz	v. 复得( regain的第三人称单数 ); 赢回; 重回; 复至某地
+regained	4	ri:ˈgeɪnd	v. 复得( regain的过去式和过去分词 ); 赢回; 重回; 复至某地
+regaining	4	ri:ˈgeɪnɪŋ	v. 复得( regain的现在分词 ); 赢回; 重回; 复至某地
+regains	4	ri:ˈgeɪnz	v. 复得( regain的第三人称单数 ); 赢回; 重回; 复至某地
 regal	6	'ri:gl	a. 帝王的, 适于帝王的
 regale	7	ri'geil	vt. 款待, 使快乐	vi. 享用	n. 盛宴, 佳肴, 款待
-regaled	10	rɪ'geɪl	vt. 盛情款待	vi. 享用；享受	n. 款待
+regaled	7	rɪ'geɪl	vt. 盛情款待	vi. 享用；享受	n. 款待
 regalement	10	rɪ'ɡeɪlmənt	n. 盛宴, 丰餐
 regalia	7	ri'geiljә	n. 王权, 王位标识, 标记, 徽章	[法] 王权, 王室的特权, 王权的标记
-regaling	10	rɪ'geɪl	vt. 盛情款待	vi. 享用；享受	n. 款待
+regaling	7	rɪ'geɪl	vt. 盛情款待	vi. 享用；享受	n. 款待
 regalism	10	'ri:gәlizm	n. 王权至上论	[法] 帝王教权论
 regalist	10	'ri:^әlist	n. 王权至上主义者, 君主主义者
 regalities	10	ri:ˈɡælitiz	n. 君权( regality的名词复数 ); 王位; 王国; 国王的特权
@@ -3605,39 +3605,39 @@ regan	7	'ri:^әn	n. 里根（人名）
 regard	1	ri'gɑ:d	n. 关心, 注意, 尊敬, 关系, 问候	vt. 视为, 注意, 考虑, 和...有关, 看待	vi. 注视, 注意
 regard as	1		把...认作
 regardant	10	ri'gɑ:dәnt	a. 头朝后看的, 注视的
-regarded	9	riˈɡɑ:did	v. 关系( regard的过去式和过去分词 ); 注意; （尤指以某种方式）注视; 尊敬
+regarded	1	riˈɡɑ:did	v. 关系( regard的过去式和过去分词 ); 注意; （尤指以某种方式）注视; 尊敬
 regardful	10	ri'gɑ:dful	a. 留心的, 关心的, 深切注意的, 表示敬意的
-regarding	3	ri'gɑ:diŋ	prep. 关于
+regarding	1	ri'gɑ:diŋ	prep. 关于
 regardless	3	ri'gɑ:dlis	a. 不管, 不注意, 不顾
 regardless of	3		不注意, 不关心
 regardless of expense	3		不惜成本,不管费用多大
 regardlessly	10	rɪ'ɡɑ:dləslɪ	adv. 不受注意地, 毫无价值地
 regardlessness	10	rɪ'ɡɑ:dləsnəs	n. 不顾一切, 不重视
-regards	7		n. 问候, 致意
+regards	1		n. 问候, 致意
 regasification	10	'ri:^æsifi'keiʃәn	再气化, 再蒸发
 regasify	10	'ri:'^æsifai	再气化, 再蒸发
 regassing	10	ri'^æsiŋ	加油, 中途加油, 加注燃料
 regather	10	ri:'^æðә(r)	v. 再收集, 再聚集
 regatta	7	ri'gætә	n. 赛舟会
-regattas	10	rɪ'ɡætəz	n. 划船比赛( regatta的名词复数 )
+regattas	7	rɪ'ɡætəz	n. 划船比赛( regatta的名词复数 )
 regauge	10	rɪ'ɡɔ:dʒ	隔距修正
 regelate	10	'ri:dʒileit	vi. 再胶凝
 regelation	10	.ri:dʒә'leiʃәn	n. 再胶凝
-regencies	10	ˈri:dʒənsiz	n. 摄政权, 摄政统治, 摄政统治区( regency的名词复数 )
+regencies	7	ˈri:dʒənsiz	n. 摄政权, 摄政统治, 摄政统治区( regency的名词复数 )
 regency	7	'ri:dʒәnsi	n. 摄政统治, 摄政权, 摄政统治区	[法] 摄政, 摄政权, 统治
 regency-style	10	ˈri:dʒənsi: stail	n. 摄政风格：其中又分为英国式和法国式
 regeneracy	10	ri'dʒenәrәsi	n. 新生, 更生, 更新, 再生
 regenerate	6	ri'dʒenәreit	vt. 使再生, 重建, 革新	vi. 新生, 再生	a. 新生的, 再生的	[计] 再生; 重写
-regenerated	9	rɪˈdʒenəˌreɪtid	v. 新生, 再生( regenerate的过去式和过去分词 )
-regenerates	10	rɪˈdʒenəˌreɪts	n. 新生, 再生( regenerate的名词复数 )	v. 新生, 再生( regenerate的第三人称单数 )
-regenerating	9	rɪˈdʒenəˌreɪtɪŋ	v. 新生, 再生( regenerate的现在分词 ); 正反馈
+regenerated	6	rɪˈdʒenəˌreɪtid	v. 新生, 再生( regenerate的过去式和过去分词 )
+regenerates	6	rɪˈdʒenəˌreɪts	n. 新生, 再生( regenerate的名词复数 )	v. 新生, 再生( regenerate的第三人称单数 )
+regenerating	6	rɪˈdʒenəˌreɪtɪŋ	v. 新生, 再生( regenerate的现在分词 ); 正反馈
 regeneration	5	ri.dʒenә'reiʃәn	n. 再生, 重建	[化] 再生作用
 regenerative	7	ri'dʒenәreitiv	a. 再生的, 更生的, 更新的	[医] 再生的
 regenerator	10	ri'dʒenәreitә	n. 更生者, 更新者, 改革者	[化] 交流换热炉; 交流蓄热炉; 再生炉; 再生剂
 regenesis	10	ri:'dʒenisis	n. 再生, 更生, 复活
 regensburg	9	'rei^әnsbjrk,-b\\\\:^	雷根斯堡[德意志联邦共和国东南部城市]
 regent	5	'ri:dʒәnt	n. 摄政者, 摄政王	a. 摄政的
-regents	9	'riːdʒ(ə)nt	n. 摄政者；摄政王；(大学等机构的)董事, 校务委员；学监	a. [用在名词后]摄政的；[古语]统治的
+regents	5	'riːdʒ(ə)nt	n. 摄政者；摄政王；(大学等机构的)董事, 校务委员；学监	a. [用在名词后]摄政的；[古语]统治的
 regentship	10	'ri:dʒәnt-ʃip	n. （= regency）摄政王的地位(任期)
 regerminate	10	ri:'dʒә:mineit	vi. 重新发芽
 regermination	10	,ri:dʒ\\\\:mi'neiʃәn	n. 再发芽, 重新生长
@@ -3646,20 +3646,20 @@ reggie	7		n. 雷吉（男子名）
 reggio	10	'redʒiəu; 'reddʒɔ:	n. 雷焦（意大利南部港市）
 regicidal	10	.redʒi'saidl	a. 弑君王的
 regicide	9	'redʒisaid	n. 弑君	[法] 弑君, 弑君者, 参与宣判查理一世死刑者
-regicides	10	ˈredʒisaidz	n. 弑君者, 弑君( regicide的复数形式 )
+regicides	9	ˈredʒisaidz	n. 弑君者, 弑君( regicide的复数形式 )
 regie	10	ˌre'ʒi:	n. 专卖，专卖局
 regild	10	,ri:'^ild	v. 再镀金于
 regime	2	rei'ʒi:m	n. 政权, 当权期间, 政体, 社会制度, 体制, 情态	[医] 制度, 生活制度
 regimen	5	'redʒimen	n. 养生法, 常规强化训练课, 体制, 情态	[医] 制度, 生活制度
-regimens	10	ˈredʒəmənz	n. （为病人规定的）生活规则, 养生法( regimen的复数形式 ); 养生之道
+regimens	5	ˈredʒəmənz	n. （为病人规定的）生活规则, 养生法( regimen的复数形式 ); 养生之道
 regiment	4	'redʒimәnt	n. （军队）团, 大量（人或物）	v. 组编成团，组织，严格管制
 regimental	6	.redʒi'mentl	a. 团的, 附属于团的	n. 团服, 军服
-regimentals	10	redʒɪ'mentlz	n. 特种部队的服装, 军服
+regimentals	6	redʒɪ'mentlz	n. 特种部队的服装, 军服
 regimentation	8	.redʒimen'teiʃәn	n. 团的编制, 系统化, 严格控制	[法] 组成, 编组, 统制
-regimented	8	ˈredʒɪmentɪd	a. 受到严格管制的
-regimenting	10	'redʒɪm(ə)nt	vt. 把…编成团；严格地管制	n. 团；大量
-regiments	10	ˈredʒimənts	n. （军队的）团( regiment的名词复数 ); 大量的人或物
-regimes	10	reɪ'ʒi:mz	n. 政治制度, 政权, 政体( regime的复数形式 ); 组织方法; 管理体制; [物理]（某类现象发生时所需的
+regimented	4	ˈredʒɪmentɪd	a. 受到严格管制的
+regimenting	4	'redʒɪm(ə)nt	vt. 把…编成团；严格地管制	n. 团；大量
+regiments	4	ˈredʒimənts	n. （军队的）团( regiment的名词复数 ); 大量的人或物
+regimes	2	reɪ'ʒi:mz	n. 政治制度, 政权, 政体( regime的复数形式 ); 组织方法; 管理体制; [物理]（某类现象发生时所需的
 regina	7	ri'dʒainә	n. 女王	[法] 女王, 女王称号
 reginal	10	ri'dʒain(ә)l	a. 女王的, 像女王的, 威严的
 reginald	7	'redʒinәld	n. 雷金纳德（男子名）
@@ -3679,24 +3679,24 @@ register	3	'redʒistә	n. 寄存器, 记录, 登记簿, 注册	vt. 记录, 注�
 register for	3		登记参加,报名参加
 register oneself	5		在选民册上登记姓名
 register with	3		向…登记,给…留下印象
-registered	4	'redʒistәd	a. 注册的, 登记过的, 记名的, 挂号的	[法] 已注册的, 已登记的, 挂号的
+registered	3	'redʒistәd	a. 注册的, 登记过的, 记名的, 挂号的	[法] 已注册的, 已登记的, 挂号的
 registered luggage	5		託运的行李
-registered representative	4	ˈredʒɪstəd ˌrepriˈzentətiv	（交易所）登记代表，注册代表
-registered text offender	4		连续发多条短信却未获回复的人（戏称）
-registering	10	'redʒistәriŋ	a. 登记的；套版
+registered representative	3	ˈredʒɪstəd ˌrepriˈzentətiv	（交易所）登记代表，注册代表
+registered text offender	3		连续发多条短信却未获回复的人（戏称）
+registering	3	'redʒistәriŋ	a. 登记的；套版
 registrable	10	'redʒistrәbl	a. 可登记的, 可挂号的, 可表示的
 registral	10	'redʒistrәl	a. 保存在登记处的, 注册确认的
 registrant	8	'redʒistrәnt	n. 登记者	[医] 登记护士
-registrants	10	'redʒɪstr(ə)nt	n. 登记者
+registrants	8	'redʒɪstr(ə)nt	n. 登记者
 registrar	5	'redʒistrɑ:	n. 记录者, 登记者, 登记官员	[医] 登记员, 挂号员, 专科住院医师
-registrars	10	ˈredʒɪˌstrɑ:z	n. 主管注册者( registrar的复数形式 ); 记录者; 登记员; 注册主任
+registrars	5	ˈredʒɪˌstrɑ:z	n. 主管注册者( registrar的复数形式 ); 记录者; 登记员; 注册主任
 registrary	10	'redʒistrәri	n. <英>剑桥大学教务主任
 registrate	10	re'dʒi,streit	vt. 【音乐】调整音栓；选择音域
 registration	3	.redʒi'streiʃәn	n. 登记, 挂号, 注册	[计] 登记; 定位; 对齐; 记录
 registration fire	3	ˌredʒɪˈstreɪʃən ˈfaiə	试射
 registration number	3	ˌredʒɪˈstreɪʃən ˈnʌmbə	n. 汽车牌照号码, （软件）注册号
-registrations	10	ˌredʒɪˈstreɪʃənz	n. 登记( registration的复数形式 ); 登记项目; 登记（或注册、挂号）人数; <音>（管风琴）音栓配合（法）
-registries	10	ˈredʒɪstri:z	n. 档案室( registry的复数形式 ); 登记簿存放处; 注册处; 挂号处
+registrations	3	ˌredʒɪˈstreɪʃənz	n. 登记( registration的复数形式 ); 登记项目; 登记（或注册、挂号）人数; <音>（管风琴）音栓配合（法）
+registries	5	ˈredʒɪstri:z	n. 档案室( registry的复数形式 ); 登记簿存放处; 注册处; 挂号处
 registry	5	'redʒistri	n. 登记处, 登记名册	[计] 登录库
 regius	9	'ri:dʒiәs	a. 钦定的, 皇家的
 reglage	10	rei'^lɑ:ʒ	调整
@@ -3717,8 +3717,8 @@ regnum	10	're^nәm	n. 统治, 统治期间
 regolith	8	're^әliθ	n. （=mantlerock）[地质]风化层, 土被
 regorge	10	ri:'gɒ:dʒ	vt. 吐出, 使倒流	vi. 倒流
 regorged	10	riˈɡɔ:dʒd	v. 倒流( regorge的过去式和过去分词 )
-regorges	10	riˈɡɔ:dʒz	v. 倒流( regorge的第三人称单数 )
-regorging	10	riˈɡɔ:dʒɪŋ	v. 倒流( regorge的现在分词 )
+regorges	10	riˈɡɔ:dʒz	v. 倒流( regorge的第三人称单数 )	vt. 吐出, 使倒流	vi. 倒流
+regorging	10	riˈɡɔ:dʒɪŋ	v. 倒流( regorge的现在分词 )	vt. 吐出, 使倒流	vi. 倒流
 regradation	10	,ri:^rei'deiʃәn	n. 倒退, 后退
 regrade	9	ri'^rɑ:d, ri:'^reid	v. 重分等级, 重新分类
 regrading	9	rɪɡ'reɪdɪŋ	二次筛分
@@ -3734,9 +3734,9 @@ regreet	10	ri:'^ri:t	v. 再问候, 回敬
 regreets	10	ri:'gri:t	vi. 再问候；回敬
 regress	7	'ri:^res	n. 退回, 复归权, 回归, 倒退, 退步, 退化, 退行	vi. 退回, 复归, 回归, 倒退, 退步, 退化, 退行
 regressand	10	ri'^resәnd	回归方程中的从属变量
-regressed	10	rɪˈɡrest	v. 退化, 退步, 倒退( regress的过去式和过去分词 )
-regresses	10	rɪˈɡresiz	v. 退化, 退步, 倒退( regress的第三人称单数 )
-regressing	10	rɪˈɡresɪŋ	v. 退化, 退步, 倒退( regress的现在分词 )
+regressed	7	rɪˈɡrest	v. 退化, 退步, 倒退( regress的过去式和过去分词 )
+regresses	7	rɪˈɡresiz	v. 退化, 退步, 倒退( regress的第三人称单数 )
+regressing	7	rɪˈɡresɪŋ	v. 退化, 退步, 倒退( regress的现在分词 )
 regression	4	ri'greʃәn	n. 退步, 回归	[计] 回归
 regressive	7	ri'gresiv	a. 后退的, 退化的, 回归的	[医] 退化的, 退行的, 消退的, 回归的
 regressor	10	ri'^resә(r)	n. [统]回归量
@@ -3747,24 +3747,24 @@ regretful	8	ri'gretful	a. 惋惜的, 遗憾的, 抱歉的
 regretfully	7	rɪˈgretfəli	adv. 懊悔地, 抱歉地
 regretfulness	10	ri'ɡretful	n. regretful（懊悔的；后悔的；遗憾的；歉意的）的变形
 regretless	10	ri'^retlis	a. 无悔的, 不后悔的, 没有遗憾的
-regrets	10	riˈɡrets	n. （用于礼貌地表示拒绝）辞谢邀请的短柬或口信; 痛惜( regret的名词复数 ); 惆怅	v. 懊悔, 惋惜, 遗憾( regret的第三人称单数 ); 抱歉; 痛惜, 怀念; 感到懊悔, 感到遗憾
+regrets	3	riˈɡrets	n. （用于礼貌地表示拒绝）辞谢邀请的短柬或口信; 痛惜( regret的名词复数 ); 惆怅	v. 懊悔, 惋惜, 遗憾( regret的第三人称单数 ); 抱歉; 痛惜, 怀念; 感到懊悔, 感到遗憾
 regrettable	6	ri'gretәbl	a. 可悲的, 可惜的, 抱歉的
 regrettably	6	ri'^retәbli	adv. 抱歉地, 遗憾地,可悲地
-regretted	10	rɪɡ'retɪd	a. 后悔的
+regretted	3	rɪɡ'retɪd	a. 后悔的
 regrew	@regrow
 regrind	10	ri'^raind	v. 再磨研,再压榨
 regroover	10	ri'^ru:vә	开槽器, 压槽器
 reground	10	ri'^raund	重新研磨的
 regroup	6	'ri:'^ru:p	vt. 重新聚集	vt.vi. 重新组合	vi. 变更部署
-regrouped	10	ri:ˈgru:pt	v. （使）重新组合, （使）重新编组( regroup的过去式和过去分词 )
-regrouping	9	ri:ˈgru:pɪŋ	v. （使）重新组合, （使）重新编组( regroup的现在分词 )
+regrouped	6	ri:ˈgru:pt	v. （使）重新组合, （使）重新编组( regroup的过去式和过去分词 )
+regrouping	6	ri:ˈgru:pɪŋ	v. （使）重新组合, （使）重新编组( regroup的现在分词 )
 regroupment	10	ˊriːgruːpmәnt	n. 重组;重编;再集合
-regroups	10	ri:ˈgru:ps	v. （使）重新组合, （使）重新编组( regroup的第三人称单数 )
+regroups	6	ri:ˈgru:ps	v. （使）重新组合, （使）重新编组( regroup的第三人称单数 )
 regrow	8	ri:'ɡrәu	vt. 再生；重新长出
-regrowing	10	ri:ɡreuɪŋ	v. 再生, 继续生长( regrow的现在分词 )
+regrowing	8	ri:ɡreuɪŋ	v. 再生, 继续生长( regrow的现在分词 )
 regrown	@regrow
 regrowth	8	'reɡrəʊθ	再生长, 再生苗; 再生物
-regs	10	reɡs	n. 海军学校规则
+regs	5	reɡs	n. 海军学校规则
 regu	10	re'ɡu:	abbr. regular 有规则的; regularly 有规则地; regulable 可调整的; regulation 控
 reguardant	10	ri'ɡɑ:dnt	a. 【纹章学】 = regardant
 regula	10	'regjulә	n. 平条；边条；方嵌条
@@ -3777,26 +3777,26 @@ regular passage	2		定期航行
 regular solid	3		正多面体
 regularisation	10	,reɡjulərai'zeiʃən	n. regularise的变形
 regularise	8	're^jjlәraiz	vt.<主英> = regularize
-regularities	10	reɡjʊ'lærɪtɪz	n. 规则性( regularity的复数形式 ); 正规; 有规律的事物; 端正
+regularities	5	reɡjʊ'lærɪtɪz	n. 规则性( regularity的复数形式 ); 正规; 有规律的事物; 端正
 regularity	5	.regju'læriti	n. 规则性, 匀整, 正规, 经常	[医] 规律性
 regularization	9	,re^julәrai'zeiʃәn	n. 规则化, 调整
 regularize	8	'regjulәraiz	vt. 使有规则, 使有秩序, 调整
-regularized	9	ˈreɡjuləraizd	v. 使有规则( regularize的过去式和过去分词 ); 使有秩序; 调整; 使系统化
-regularizes	10	ˈreɡjuləraiziz	v. 使有规则( regularize的第三人称单数 ); 使有秩序; 调整; 使系统化
-regularizing	10	ˈreɡjuləraizɪŋ	v. 使有规则( regularize的现在分词 ); 使有秩序; 调整; 使系统化
+regularized	8	ˈreɡjuləraizd	v. 使有规则( regularize的过去式和过去分词 ); 使有秩序; 调整; 使系统化
+regularizes	8	ˈreɡjuləraiziz	v. 使有规则( regularize的第三人称单数 ); 使有秩序; 调整; 使系统化
+regularizing	8	ˈreɡjuləraizɪŋ	v. 使有规则( regularize的现在分词 ); 使有秩序; 调整; 使系统化
 regularly	3	'regjulәli	adv. 有规则地, 一丝不苟地, 正式地
 regularobufagin	10	,re^julәrә'bufәdʒin	正规蟾蜍精
-regulars	10	ˈreɡjuləz	n. 正规军人( regular的复数形式 ); 主力（或正式）队员; 常客; 僧侣
+regulars	2	ˈreɡjuləz	n. 正规军人( regular的复数形式 ); 主力（或正式）队员; 常客; 僧侣
 regulate	3	'regjuleit	vt. 管理, 控制, 调节, 调整, 校准	[经] 控制, 管理
-regulated	6		v. 管制；管理；规定（regulate的过去分词）
-regulates	10	ˈreɡjuleits	v. 控制( regulate的第三人称单数 ); 管理; 调整; 调节
-regulating	9	're^juleitiŋ	vt. 调节；校正（regulate的现在分词）
+regulated	3		v. 管制；管理；规定（regulate的过去分词）
+regulates	3	ˈreɡjuleits	v. 控制( regulate的第三人称单数 ); 管理; 调整; 调节
+regulating	3	're^juleitiŋ	vt. 调节；校正（regulate的现在分词）	vt. 管理, 控制, 调节, 调整, 校准	[经] 控制, 管理
 regulation	2	.regju'leiʃәn	n. 规则, 管理, 调整	[计] 调整; 规章; 规则; 调节
 regulation speed	2		规定速度
-regulations	8		n. 章则；条例；规程（regulation的复数）
+regulations	2		n. 章则；条例；规程（regulation的复数）
 regulative	8	'regjuleitiv	a. 调整的, 调节的
 regulator	4	'regjuleitә	n. 调整者, 校准者, 校准器, 调整器, 标准钟	[化] 调节剂; 调节器
-regulators	10	'regjʊleɪtəz	n. 调节器( regulator的复数形式 ); 校准器; 整时器; 监管者
+regulators	4	'regjʊleɪtəz	n. 调节器( regulator的复数形式 ); 校准器; 整时器; 监管者
 regulatory	3	'regjulәtәri	a. 受控制的, 统制的, 调整的	[经] 规则的
 regulatory authority	3	ˈreɡjələtɔːri əˈθɔrɪti	制定规章的机构
 regulex	10	're^juleks	磁饱和放大器
@@ -3808,18 +3808,18 @@ regulus	10	'regjulәs	n. 轩辕十四, 锑块, 金属渣	[医] 金属渣, 熔块
 reguluses	10	'reɡjuləs	n. 锑块, 金属渣；狮子座的一等星
 regur	10	ri:'ɡɜ:r	黑棉土
 regurgitate	7	ri'gә:dʒiteit	v. (使)回涌, (使)回流, (使)反胃
-regurgitated	9	ri:ˈgɜ:dʒɪˌteɪtid	v. 使反胃( regurgitate的过去式和过去分词 ); 使反哺; 使反刍; 依样复述
-regurgitates	10	ri:ˈgɜ:dʒɪˌteɪts	v. 使反胃( regurgitate的第三人称单数 ); 使反哺; 使反刍; 依样复述
-regurgitating	10	rɪ'gɜːdʒɪteɪt	vi. 回流；回涌；反胃；反刍	vt. 使回流；使回涌；使反刍
+regurgitated	7	ri:ˈgɜ:dʒɪˌteɪtid	v. 使反胃( regurgitate的过去式和过去分词 ); 使反哺; 使反刍; 依样复述
+regurgitates	7	ri:ˈgɜ:dʒɪˌteɪts	v. 使反胃( regurgitate的第三人称单数 ); 使反哺; 使反刍; 依样复述
+regurgitating	7	rɪ'gɜːdʒɪteɪt	vi. 回流；回涌；反胃；反刍	vt. 使回流；使回涌；使反刍
 regurgitation	9	ri.gә:dʒi'teiʃәn	n. 回流, 逆流, 反刍	[医] 回流, 反流, 反胃
 regusted	10	ri'^ʌstid	[美俚]=disgusted
 rehab	5	'ri:hæb	n. 修复（等于rehabilitation）
 rehabbed	9		康复（rehabbed是rehab的过去式）	修复（rehabbed是rehab的过去式）
 rehabilitant	10	,ri:(h)ә'bilitәnt	n. 治疗期间的残废者, 复原期间的残废者
 rehabilitate	6	.ri:hә'biliteit	vt. 恢复原状, 修复, 使康复	[法] 恢复, 使恢复心理健康, 修复
-rehabilitated	8	ˌri:həˈbiliteitid	v. 改造（罪犯等）( rehabilitate的过去式和过去分词 ); 使恢复正常生活; 使恢复原状; 修复
-rehabilitates	10	ˌri:həˈbiliteits	v. 改造（罪犯等）( rehabilitate的第三人称单数 ); 使恢复正常生活; 使恢复原状; 修复
-rehabilitating	10	ˌri:həˈbiliteitɪŋ	v. 改造（罪犯等）( rehabilitate的现在分词 ); 使恢复正常生活; 使恢复原状; 修复
+rehabilitated	6	ˌri:həˈbiliteitid	v. 改造（罪犯等）( rehabilitate的过去式和过去分词 ); 使恢复正常生活; 使恢复原状; 修复
+rehabilitates	6	ˌri:həˈbiliteits	v. 改造（罪犯等）( rehabilitate的第三人称单数 ); 使恢复正常生活; 使恢复原状; 修复
+rehabilitating	6	ˌri:həˈbiliteitɪŋ	v. 改造（罪犯等）( rehabilitate的现在分词 ); 使恢复正常生活; 使恢复原状; 修复
 rehabilitation	4	'ri:(h)ә,bili'teiʃәn	n. 复原	[医] 复原, 恢复, 康复
 rehabilitation program	4	ˌri:həˌbɪlɪˈteɪʃən ˈprəuɡræm	康复方案
 rehabilitative	7	.ri:hә'biliteitiv	a. 使复原的, 复职的
@@ -3827,23 +3827,23 @@ rehabilitator	9		n. rehabilitate（恢复…的地位；被修复；复兴）的
 rehandle	10	ri:'hændl	vt. 重新处理
 rehang	10	ri:'hæŋ	vt. 重新悬挂, 改挂
 rehash	7	.ri:'hæʃ	vt. 重讲, 改头换面地重复	n. 改头换面的作品
-rehashed	10	riː'hæʃ	vt. 重讲；重新处理	n. 改变；略加修改的老作品
-rehashes	10	riː'hæʃ	vt. 重讲；重新处理	n. 改变；略加修改的老作品
-rehashing	9		[计] 重散列
+rehashed	7	riː'hæʃ	vt. 重讲；重新处理	n. 改变；略加修改的老作品
+rehashes	7	riː'hæʃ	vt. 重讲；重新处理	n. 改变；略加修改的老作品
+rehashing	7		[计] 重散列
 rehear	9	.ri:'hiә	vt. 复审, 再审	[法] 复审, 再审问
-reheard	10	ˌri:ˈhɜ:d	v. 复审, 再审( rehear的过去式和过去分词 )
+reheard	9	ˌri:ˈhɜ:d	v. 复审, 再审( rehear的过去式和过去分词 )
 rehearing	9		[法] 复审, 再审, 重新审理
 rehearsal	4	ri'hә:sl	n. 预演, 排演, 练习, 叙述, 复述	[法] 详述, 列举事实, 复述
-rehearsals	10	riˈhə:səlz	n. 练习( rehearsal的复数形式 ); 排练; 复述; 重复
+rehearsals	4	riˈhə:səlz	n. 练习( rehearsal的复数形式 ); 排练; 复述; 重复
 rehearse	5	ri'hә:s	vt. 预演, 排演, 使熟练掌握, 练习, 复述	vi. 排练, 练习, 演习
-rehearsed	8	rɪˈhɜ:st	v. 排练, 排演( rehearse的过去式和过去分词 ); 详述
-rehearses	10	rɪˈhɜ:siz	v. 排练, 排演( rehearse的第三人称单数 ); 详述
-rehearsing	10	rɪˈhɜ:sɪŋ	v. 排练, 排演( rehearse的现在分词 ); 详述
+rehearsed	5	rɪˈhɜ:st	v. 排练, 排演( rehearse的过去式和过去分词 ); 详述
+rehearses	5	rɪˈhɜ:siz	v. 排练, 排演( rehearse的第三人称单数 ); 详述
+rehearsing	5	rɪˈhɜ:sɪŋ	v. 排练, 排演( rehearse的现在分词 ); 详述
 reheat	6	ri:'hi:t	vt. 再热	[化] 再热; 再热炉
-reheated	9	ˌri:ˈhi:tid	v. 把…再加热( reheat的过去式和过去分词 )
+reheated	6	ˌri:ˈhi:tid	v. 把…再加热( reheat的过去式和过去分词 )
 reheater	10	'ri:'hi:tә	n. 再热器, 加热器, 预热器, 回热器	[机] 重热器, 再热器
-reheating	9	ri:'hi:tiŋ	[机] 重热
-reheats	10	ˌri:ˈhi:ts	v. 把…再加热( reheat的第三人称单数 )
+reheating	6	ri:'hi:tiŋ	[机] 重热
+reheats	6	ˌri:ˈhi:ts	v. 把…再加热( reheat的第三人称单数 )
 rehire	9	ri:'haiә	[法] 再雇用
 rehmanin	10	ri'mænin	地黄宁
 rehmanniae	10	ri'mænii:	地黄
@@ -3851,12 +3851,12 @@ rehoboam	10	ˌri:əˈbəʊəm	n. 罗波安(<圣经>中的人物Solomon之子)；
 rehome	10	ˌri:'həʊm	v. 为（狗、猫等宠物）找新家	[网络] 家园重建；帅气忠哥；新的家
 rehospitalize	10	ri:'hɔspitәlaiz	v. 再进医院, 再入院治疗
 rehouse	7	'ri:'hauz	vt. 给...安排新房子, 给...安排好房屋
-rehousing	9	ri'haʊz	v. 给（某人）提供新住房( rehouse的现在分词 )
+rehousing	7	ri'haʊz	v. 给（某人）提供新住房( rehouse的现在分词 )
 rehumanize	10	'ri:'hju:mәnaiz	v. 使改邪归正, 再教化
 rehumidify	10	ri:'hju:'midifai	v. 使再潮湿
 rehybridization	10	'ri:haibridai'zeiʃәn	再次杂化
 rehydrate	8	ri'hai,dreit	v. [化] 再水化, 再水合
-rehydrated	9	riˈhaiˌdreitid	v. 再水化, 再水合( rehydrate的过去式和过去分词 )
+rehydrated	8	riˈhaiˌdreitid	v. 再水化, 再水合( rehydrate的过去式和过去分词 )
 rehydrating	10	riˈhaiˌdreitɪŋ	v. 再水化，再水合( rehydrate的现在分词 )
 rehydration	8	,ri:hai'dreiʃәn	[医] 再水化[作用], 再水合[作用]
 reich	5	raik	n. 德国；德意志帝国
@@ -3866,24 +3866,24 @@ reif	10	ri:f	n. <废>赃物, 抢夺
 reification	8	.ri:ifi'keiʃәn	n. 具体化, 物化
 reified	8	ˈri:iˌfaid	v. 使具体化( reify的过去式和过去分词 )
 reify	8	'ri:ifai	vt. 使具体化, 使人为物
-reifying	10	ˈri:iˌfaiŋ	v. 使具体化( reify的现在分词 )
+reifying	8	ˈri:iˌfaiŋ	v. 使具体化( reify的现在分词 )	vt. 使具体化, 使人为物
 reigate	8		n. 赖盖特 (英国国会选区)
 reign	3	rein	v. 为王，为君；当政；统治	n. 为王，为君；当政；统治
 reign of terror	3	rein ɔv ˈterə	n. 恐怖统治
-reigning	6	'reiniŋ	a. 统治的；在位的；本届的；起支配作用的
+reigning	3	'reiniŋ	a. 统治的；在位的；本届的；起支配作用的
 reignite	7	,ri:i^'nait	v. 再点火, 再点燃, 重新激起
 reignited	10	ˌri:iɡˈnaitid	v. 再点火, 再点燃, 重新激起( reignite的过去式和过去分词 )
 reigniting	10	ˌri:iɡˈnaitɪŋ	v. 再点火, 再点燃, 重新激起( reignite的现在分词 )
-reigns	10	reinz	n. 君主的统治( reign的名词复数 ); 君主统治时期; 任期; 当政期
+reigns	3	reinz	n. 君主的统治( reign的名词复数 ); 君主统治时期; 任期; 当政期
 reiki	9		灵气疗法（通过触摸向人体内输送能量）
 reillusion	10	,ri:i'lu:ʃәn	v. 使恢复信念,使重抱幻想
 reilly	7		n. 赖利（姓氏）
 reimburse	6	.ri:im'bә:s	vt. 付还, 偿还, 赔偿	[经] 偿付, 赔还, 付还; 偿还
-reimbursed	10	ˌri:ɪmˈbɜ:st	v. 偿还, 付还( reimburse的过去式和过去分词 )
+reimbursed	6	ˌri:ɪmˈbɜ:st	v. 偿还, 付还( reimburse的过去式和过去分词 )
 reimbursement	5	.ri:im'bә:smәnt	n. 付还, 退还	[经] 偿付, 赔还
-reimbursements	10	ˌri:ɪmˈbɜ:smənts	n. 偿还( reimbursement的复数形式 ); 退款; 补偿; 赔偿
-reimburses	10	ˌri:ɪmˈbɜ:siz	v. 偿还, 付还( reimburse的第三人称单数 )
-reimbursing	10	ˌri:ɪmˈbɜ:sɪŋ	v. 偿还, 付还( reimburse的现在分词 )
+reimbursements	5	ˌri:ɪmˈbɜ:smənts	n. 偿还( reimbursement的复数形式 ); 退款; 补偿; 赔偿
+reimburses	6	ˌri:ɪmˈbɜ:siz	v. 偿还, 付还( reimburse的第三人称单数 )
+reimbursing	6	ˌri:ɪmˈbɜ:sɪŋ	v. 偿还, 付还( reimburse的现在分词 )
 reimport	10	'ri:im'pɔ:t	vt. 再输入, 再进口	n. 再输入的商品, 再进口的商品
 reimportation	9	,ri:impɔ:'teiʃәn	n. 再输入, 再输入的东西
 reimpose	8	.ri:im'pәuz	vt. 再强加, 重新征收	[经] 再征收, 重新征收
@@ -3900,12 +3900,12 @@ rein up	4		放慢, 止住, 控制
 reina	8		雷纳
 reinaugurate	10	,ri:in'ɔ:^jureit	vt.重新开始, 为...重新举行就职仪式
 reincarnate	8	.ri:in'kɑ:neit	vt. 使转世化身, 使重新体现	a. 转世化身的, 再生的
-reincarnated	9	ˌri:ɪnˈkɑ:neɪtid	v. 赋予新形体, 使转世化身( reincarnate的过去式和过去分词 )
-reincarnates	10	ˌri:ɪnˈkɑ:neɪts	v. 赋予新形体, 使转世化身( reincarnate的第三人称单数 )
-reincarnating	10	ˌri:ɪnˈkɑ:neɪtɪŋ	v. 赋予新形体, 使转世化身( reincarnate的现在分词 )
+reincarnated	8	ˌri:ɪnˈkɑ:neɪtid	v. 赋予新形体, 使转世化身( reincarnate的过去式和过去分词 )
+reincarnates	8	ˌri:ɪnˈkɑ:neɪts	v. 赋予新形体, 使转世化身( reincarnate的第三人称单数 )
+reincarnating	8	ˌri:ɪnˈkɑ:neɪtɪŋ	v. 赋予新形体, 使转世化身( reincarnate的现在分词 )
 reincarnation	7	.ri:inkɑ:'neiʃәn	n. 转世化身, 再生
 reincarnationist	10	'ri:inkɑ:'neiʃәnist	vt.灵魂转世说信徒
-reincarnations	10	ˌri:ɪnkɑ:ˈneɪʃənz	n. 再投胎( reincarnation的复数形式 ); 再生; 化身而成的生物; 再生化身
+reincarnations	7	ˌri:ɪnkɑ:ˈneɪʃənz	n. 再投胎( reincarnation的复数形式 ); 再生; 化身而成的生物; 再生化身
 reincite	10	,ri:in'sait	vt.再煽动, 再鼓励
 reincorporate	9	.ri:in'kɔ:pәreit	vt. 再合并；再并入
 reincorporation	9	ri:ɪnkɔ:pə'reɪʃn	[医]重掺入, 重（新）参入
@@ -3917,7 +3917,7 @@ reindoctrinate	10	,ri:in'dɔktrineit	vt.再灌输
 reindoctrination	10	'ri:in,dɔktri'neiʃәn	n. 向...再灌输, 再予以思想训练
 reindustrialize	10	,ri:in'dʌstriə,laiz	vt. 使再工业化, 使重新工业化	vi. 再工业化
 reine	8		n. (Reine)人名；(德)赖内；(西、芬)雷内
-reined	10	reind	v. 勒缰绳使（马）停步( rein的过去式和过去分词 ); 驾驭; 严格控制; 加强管理
+reined	4	reind	v. 勒缰绳使（马）停步( rein的过去式和过去分词 ); 驾驭; 严格控制; 加强管理
 reiner	9		n. (Reiner)人名；(英、德、意、罗、捷、匈、葡、瑞典)赖纳
 reinfect	10	.ri:in'fekt	vt. 使再感染
 reinfecta	10	,ri:in'fektә	n. .<拉>事情尚未完成
@@ -3926,23 +3926,23 @@ reinflame	10	,ri:in'fleim	vt.使再点燃,使再次极度激动,再次激起
 reinflate	10	,ri:in'fleit	vt.(使)再膨胀
 reinflation	10	-'fleiʃәn	n. (使)再膨胀
 reinforce	3	.ri:in'fɒ:s	vt. 加强, 增援, 补充	vi. 求援, 得到增援	n. 加固材料
-reinforced	7		a. 加强的；加固的；加筋的
+reinforced	3		a. 加强的；加固的；加筋的
 reinforcement	5	.ri:in'fɒ:smәnt	n. 加强, 增援, 补充, 援军, 加固物	[化] 补强; 加强件
 reinforcement cage	5		钢筋骨架
 reinforcer	7	,ri:in'fɔ:sә(r)	[化] 增强材料; 增强填料; 增强剂
-reinforces	10	ˌri:ɪnˈfɔ:siz	v. 加固( reinforce的第三人称单数 ); 使更结实; 加强; 充实
-reinforcing	8		[化] 增强; 补强
+reinforces	3	ˌri:ɪnˈfɔ:siz	v. 加固( reinforce的第三人称单数 ); 使更结实; 加强; 充实
+reinforcing	3		[化] 增强; 补强
 reinform	10	,ri:in'fɔ:m	vt.再通知, 用新方式从新通知
 reinhabit	10	,ri:in'hæbit	vt.再居住于
 reinhard	9		n. (Reinhard)人名；(法)雷纳尔；(英)莱因哈德；(德、捷、瑞典)赖因哈德
 reinhardt	9		莱因哈特（人名）
 reinhold	9	'rainhәuld	n. 莱因霍尔德（男子名）
-reining	10	reinɪŋ	v. 勒缰绳使（马）停步( rein的现在分词 ); 驾驭; 严格控制; 加强管理
+reining	4	reinɪŋ	v. 勒缰绳使（马）停步( rein的现在分词 ); 驾驭; 严格控制; 加强管理
 reinject	10	,ri:in'dʒekt	vt.再注入,给……作再注射
 reink	10	'ri:'iŋk	vt.重新涂墨水于
 reinless	10	'reinlis	a. 没有缰绳的, 不受限制的, 不受控制的
 reinoculate	10	'ri:i'nɔkjuleit	再接种
-reins	10	reinz	pl. 肾脏, 腰部, 肺腑
+reins	4	reinz	pl. 肾脏, 腰部, 肺腑
 reinscribe	10	,ri:in'skraib	vt.再登记, 再注册
 reinsert	8	.ri:in'sә:t	vt. 再插入, 重新插入
 reinsertion	9	'ri:in'sә:ʃәn	[计] 恢复, 重新插入
@@ -3957,10 +3957,10 @@ reinstalled	10	ˌri:inˈstɔ:ld	v. 使重新正式就职, 重新设置( reinstal
 reinstalling	10	ˌri:ɪn'stɔ:lɪŋ	v. 使重新正式就职, 重新设置( reinstall的现在分词 )
 reinstallment	10	ri:ɪns'tɔ:lmənt	n. 重新装配, 再装置
 reinstate	5	.ri:in'steit	vt. 使复原, 使恢复, 使复立
-reinstated	10	'ri:ɪn'steɪtɪd	v. 使恢复原职, 使恢复原有权利( reinstate的过去式和过去分词 ); 把…放回原处
+reinstated	5	'ri:ɪn'steɪtɪd	v. 使恢复原职, 使恢复原有权利( reinstate的过去式和过去分词 ); 把…放回原处
 reinstatement	7		[经] 恢复, 补足(保险), 恢复原状
-reinstates	10	ˌri:ɪnˈsteɪts	v. 使恢复原职, 使恢复原有权利( reinstate的第三人称单数 ); 把…放回原处
-reinstating	10	ˌri:ɪnˈsteɪtɪŋ	v. 使恢复原职, 使恢复原有权利( reinstate的现在分词 ); 把…放回原处
+reinstates	5	ˌri:ɪnˈsteɪts	v. 使恢复原职, 使恢复原有权利( reinstate的第三人称单数 ); 把…放回原处
+reinstating	5	ˌri:ɪnˈsteɪtɪŋ	v. 使恢复原职, 使恢复原有权利( reinstate的现在分词 ); 把…放回原处
 reinstitute	10	ri: 'institju:t	vt.重新建立,再设立,再制订,再开创
 reinstitution	9	'ri:insti'tju:ʃәn	n. 重新建立,再建立,再设立
 reinsurance	8	.ri:in'ʃurәns	n. 再保险, 再保险金额	[医] 再保险
@@ -3969,8 +3969,8 @@ reinsured	10	ri:ɪn'ʃʊəd	n. 分保投保人	v. 再保险, 分保( reinsure的
 reinsures	10	ˈri:inˈʃuəz	v. 再保险, 分保( reinsure的第三人称单数 )
 reinsuring	10	ˈri:inˈʃuərɪŋ	v. 再保险, 分保( reinsure的现在分词 )
 reintegrate	8	ri'intigreit	vt. 使重新统一, 恢复, 重建, 复兴
-reintegrated	10	ˈri:ˈintiɡreitid	v. 再重新完整, 复兴( reintegrate的过去式和过去分词 )
-reintegrating	10	ˈri:ˈintiɡreitɪŋ	v. 再重新完整, 复兴( reintegrate的现在分词 )
+reintegrated	8	ˈri:ˈintiɡreitid	v. 再重新完整, 复兴( reintegrate的过去式和过去分词 )
+reintegrating	8	ˈri:ˈintiɡreitɪŋ	v. 再重新完整, 复兴( reintegrate的现在分词 )
 reintegration	7		[医] 再整合[作用], 重整[作用](指精神活动)
 reinter	10	.ri:in'tә:	vt. 改葬
 reinterpret	8	.ri:in'tә:prit	vt. 重新解释
@@ -3979,41 +3979,41 @@ reinterpreted	10	ˌriinˈtə:pritid	v. 重新解释( reinterpret的过去式和�
 reinterpreting	10	ˌriinˈtə:pritɪŋ	v. 重新解释( reinterpret的现在分词 )
 reinterrogate	10	,ri:in'terәj^eit	vt.重新审问,再审讯
 reintroduce	6	ri:intrә'dju:s	vt. 再引进, 再介绍
-reintroduced	9	ˈri:ˌintrəˈdju:st	v. 再引入, 再提出( reintroduce的过去式和过去分词 )
-reintroduces	10	ˈri:ˌintrəˈdju:siz	v. 再引入, 再提出( reintroduce的第三人称单数 )
-reintroducing	10	ˈri:ˌintrəˈdju:sɪŋ	v. 再引入, 再提出( reintroduce的现在分词 )
+reintroduced	6	ˈri:ˌintrəˈdju:st	v. 再引入, 再提出( reintroduce的过去式和过去分词 )
+reintroduces	6	ˈri:ˌintrəˈdju:siz	v. 再引入, 再提出( reintroduce的第三人称单数 )
+reintroducing	6	ˈri:ˌintrəˈdju:sɪŋ	v. 再引入, 再提出( reintroduce的现在分词 )
 reintroduction	7	.ri:intrә-'dʌkʃәn	n. 再介绍；再引入
 reinvade	10	,ri:in'veid	vt.再侵犯,轮番侵犯
 reinvent	5	.ri:in'vent	vt. 重新使用；彻底改造；重复发明（在不知他人已发明的情况下）
-reinvented	9	ˌri:inˈventid	v. （在不知他人以发明的情况下）重复发明, 彻底改造, 重新使用( reinvent的过去式和过去分词 )
-reinventing	10	ˌri:inˈventɪŋ	v. （在不知他人以发明的情况下）重复发明, 彻底改造, 重新使用( reinvent的现在分词 )
+reinvented	5	ˌri:inˈventid	v. （在不知他人以发明的情况下）重复发明, 彻底改造, 重新使用( reinvent的过去式和过去分词 )
+reinventing	5	ˌri:inˈventɪŋ	v. （在不知他人以发明的情况下）重复发明, 彻底改造, 重新使用( reinvent的现在分词 )
 reinvention	7	ri:ɪn'venʃn	n. 再创造、重塑。
-reinvents	10	ˌri:inˈvents	v. （在不知他人以发明的情况下）重复发明, 彻底改造, 重新使用( reinvent的第三人称单数 )
+reinvents	5	ˌri:inˈvents	v. （在不知他人以发明的情况下）重复发明, 彻底改造, 重新使用( reinvent的第三人称单数 )
 reinvest	8	.ri:in'vest	vt. 再投资于, 再授给	[经] 再投资
-reinvested	9	ˈri:inˈvestid	v. 再投资于, 再授给( reinvest的过去式和过去分词 )
+reinvested	8	ˈri:inˈvestid	v. 再投资于, 再授给( reinvest的过去式和过去分词 )
 reinvestigate	9	,ri:in'vesti^eit	[法] 再调查, 重新调查
 reinvestigation	10	'ri:in,vesti'^eiʃәn	n. 再调查, 重新调查
 reinvestment	9	,ri:in'vestmәnt	[经] 再投资
 reinvigorate	7	.ri:in'vigәreit	vt. 使再振作, 使复兴
-reinvigorated	8	ˈri:inˈviɡəreitid	v. 使再振作, 使复兴( reinvigorate的过去式和过去分词 )
-reinvigorating	10	ˈri:inˈviɡəreitɪŋ	v. 使再振作, 使复兴( reinvigorate的现在分词 )
+reinvigorated	7	ˈri:inˈviɡəreitid	v. 使再振作, 使复兴( reinvigorate的过去式和过去分词 )
+reinvigorating	7	ˈri:inˈviɡəreitɪŋ	v. 使再振作, 使复兴( reinvigorate的现在分词 )
 reinvigoration	9	'ri:in,viɡə'reiʃən	n. 重新振作
 reinvite	10	,ri:in'vait	vt.再邀请
 reirradiate	10	,ri:i'reidieit	再照耀,重新用辐射处理, 再用辐射
 reis	10	reis,reiʃ,reiz,reiʒ	n. 里斯(葡萄牙及巴西的旧货币单位)
 reissue	7	.ri:'isju:	vt. 再发给, 重新发行	vi. 再发给	n. 重新发行, 再版物
-reissued	9	ˌri:ˈisju:d	v. 再版, 再印( reissue的过去式和过去分词 )
-reissues	10	ˌri:ˈisju:z	n. 再版, 再印( reissue的名词复数 )	v. 再版, 再印( reissue的第三人称单数 )
-reissuing	10	ˌri:ˈisju:ɪŋ	v. 再版, 再印( reissue的现在分词 )
+reissued	7	ˌri:ˈisju:d	v. 再版, 再印( reissue的过去式和过去分词 )
+reissues	7	ˌri:ˈisju:z	n. 再版, 再印( reissue的名词复数 )	v. 再版, 再印( reissue的第三人称单数 )
+reissuing	7	ˌri:ˈisju:ɪŋ	v. 再版, 再印( reissue的现在分词 )
 reist	10	ri:st	v. 拒绝前进
 reiter	10	'ri:ɪtə	n. （尤指16-17世纪战时的）德国骑兵
 reiterant	10	ri:'itәrәnt	a. 反复的
 reiterate	5	ri:'itәreit	vt. 反复地说, 重申, 反复地做	[法] 重述, 重申, 反覆地做
-reiterated	9	ri:'ɪtəreɪt	v. 反复地说, 重申( reiterate的过去式和过去分词 )
-reiterates	10	ri:ˈɪtəˌreɪts	v. 反复地说, 重申( reiterate的第三人称单数 )
-reiterating	10	ri:ˈɪtəˌreɪtɪŋ	v. 反复地说, 重申( reiterate的现在分词 )
+reiterated	5	ri:'ɪtəreɪt	v. 反复地说, 重申( reiterate的过去式和过去分词 )
+reiterates	5	ri:ˈɪtəˌreɪts	v. 反复地说, 重申( reiterate的第三人称单数 )
+reiterating	5	ri:ˈɪtəˌreɪtɪŋ	v. 反复地说, 重申( reiterate的现在分词 )
 reiteration	7	.ri:itә'reiʃәn	n. 重复, 反复, 重说
-reiterations	10	ri:,itə'reiʃən	n. 重复；反复；重说
+reiterations	7	ri:,itə'reiʃən	n. 重复；反复；重说
 reiterative	10	.ri:'itәreitiv	a. 反复的	n. 叠词
 reith	8		n. (Reith)人名；(德、匈)赖特；(英)里思
 reive	10	'ri:v	v. 掠夺
@@ -4026,42 +4026,42 @@ reject a proposal	2		否决一项提议;拒绝求婚
 reject a suggestion	2		否决一条建议
 reject an offer	2		拒绝提婚;不接受提议
 rejectamenta	10	ri,dʒektә'mentә	n. 废弃物, 垃圾,排泄物（被海水冲到岸上的）海上漂浮物
-rejected	7	riˈdʒektid	n. 被弃之物, 落选者	a. 拒绝的	v. 拒绝( reject的过去式和过去分词 ); （因质量差）不用; 排斥; 拒收
+rejected	2	riˈdʒektid	n. 被弃之物, 落选者	a. 拒绝的	v. 拒绝( reject的过去式和过去分词 ); （因质量差）不用; 排斥; 拒收
 rejectee	10	ri,dʒek'ti:	n. 遭拒绝者, 被剔除者
 rejecter	9	ri'dʒektә	n. 拒绝者, 抛弃者, 否决者
-rejecting	10	riˈdʒektɪŋ	v. 拒绝( reject的现在分词 ); （因质量差）不用; 排斥; 拒收
+rejecting	2	riˈdʒektɪŋ	v. 拒绝( reject的现在分词 ); （因质量差）不用; 排斥; 拒收
 rejection	4	ri'dʒekʃәn	n. 拒绝, 抛弃, 驳回, 被抛弃的东西, 呕出物	[化] 报废; 拒收
 rejection slip	4	ri'dʒekʃ(ә)n	n. 退稿附条
 rejectionist	8	ri'dʒekʃənist	n. 拒绝承认以色列的阿拉伯国家
-rejections	10	rɪd'ʒekʃnz	n. 拒绝( rejection的复数形式 ); 摒弃; 剔除物; <医>排斥
+rejections	4	rɪd'ʒekʃnz	n. 拒绝( rejection的复数形式 ); 摒弃; 剔除物; <医>排斥
 rejective	10	ri'dʒektiv	a. 拒绝的, 排斥的
 rejectivist	10	ri'dʒektivist	n. 最低限要求者, 最低纲领主义者
 rejector	10	ri'dʒektә	n. 拒绝者, 否决者, 陷波器	[电] 陷阱
 rejig	9	ˌri:ˈdʒɪg	vt. 重新装备	n. 重新安排；调整
-rejigged	10	ri:d'ʒɪɡd	v. 重新装备( rejig的过去式和过去分词 )
+rejigged	9	ri:d'ʒɪɡd	v. 重新装备( rejig的过去式和过去分词 )
 rejigger	9	'ri:'dʒi^ә	vt. 重新安排, 更改
 rejiggered	10	ˈri:ˈdʒiɡəd	v. <美俚>重新安排，重新装备，更改( rejigger的过去式和过去分词 )
 rejiggering	10	ˈri:ˈdʒiɡərɪŋ	v. <美俚>重新安排，重新装备，更改( rejigger的现在分词 )
-rejigging	10	ri:d'ʒɪɡɪŋ	v. 重新装备( rejig的现在分词 )
-rejigs	10	ri:ˈdʒɪgz	v. 重新装备( rejig的第三人称单数 )
+rejigging	9	ri:d'ʒɪɡɪŋ	v. 重新装备( rejig的现在分词 )	vt. 重新装备	n. 重新安排；调整
+rejigs	9	ri:ˈdʒɪgz	v. 重新装备( rejig的第三人称单数 )	vt. 重新装备	n. 重新安排；调整
 rejoice	5	ri'dʒɒis	vt. 使欢喜	vi. 欣喜, 高兴, 庆祝
-rejoiced	10	riˈdʒɔist	v. （使）欣喜[高兴, 快乐]( rejoice的过去式和过去分词 ); 非常高兴; 深感欣喜
-rejoices	10	riˈdʒɔisiz	v. （使）欣喜[高兴, 快乐]( rejoice的第三人称单数 ); 非常高兴; 深感欣喜
-rejoicing	9	ri'dʒɒisiŋ	n. 欣喜, 高兴, 欢欣之事
-rejoicings	10	rɪd'ʒɔɪsɪŋz	n. 欢庆, 欢宴; 欣喜( rejoicing的复数形式 ); 喜悦; 庆祝; 欢庆
+rejoiced	5	riˈdʒɔist	v. （使）欣喜[高兴, 快乐]( rejoice的过去式和过去分词 ); 非常高兴; 深感欣喜
+rejoices	5	riˈdʒɔisiz	v. （使）欣喜[高兴, 快乐]( rejoice的第三人称单数 ); 非常高兴; 深感欣喜
+rejoicing	5	ri'dʒɒisiŋ	n. 欣喜, 高兴, 欢欣之事
+rejoicings	5	rɪd'ʒɔɪsɪŋz	n. 欢庆, 欢宴; 欣喜( rejoicing的复数形式 ); 喜悦; 庆祝; 欢庆
 rejoin	5	ri'dʒɒin	vt. 使再结合, 再加入, 回答	vi. 重新聚合, 回答, 第二次答辩
 rejoinder	7	ri'dʒɒindә	n. 回答, 答辩, 答复	[法] 答辩, 反驳, 第二次答辩
-rejoinders	10	rɪˈdʒɔɪndəz	n. 回答, 反驳, 答辩( rejoinder的复数形式 )
-rejoined	10	rɪˈdʒɔɪnd	v. 重新加入( rejoin的过去式和过去分词 ); 重返; 回答; 与…再会合
-rejoins	10	rɪˈdʒɔɪnz	v. 重新加入( rejoin的第三人称单数 ); 重返; 回答; 与…再会合
+rejoinders	7	rɪˈdʒɔɪndəz	n. 回答, 反驳, 答辩( rejoinder的复数形式 )
+rejoined	5	rɪˈdʒɔɪnd	v. 重新加入( rejoin的过去式和过去分词 ); 重返; 回答; 与…再会合
+rejoins	5	rɪˈdʒɔɪnz	v. 重新加入( rejoin的第三人称单数 ); 重返; 回答; 与…再会合
 rejon	10	rei'hәjn	<西> n.(马背斗牛士用的)木柄长矛
 rejoneador	10	rei,hәjniә'dɔ:r	<西> n.马背斗牛士
 rejoneo	10	,reihәj'neiәj	<西> n.马背斗牛术
 rejudge	10	ri:d'ʒʌdʒ	v. 重新判断
 rejuvenate	7	ri'dʒu:vineit	vt. 使年轻, 使复原, 使恢复精神	vi. 返老还童, 复原
 rejuvenated	7		a. 更生的；恢复活力的
-rejuvenates	10	rɪˈdʒu:vəˌneɪts	v. 使变得年轻, 使恢复活力( rejuvenate的第三人称单数 )
-rejuvenating	9	rɪˈdʒu:vəˌneɪtɪŋ	v. 使变得年轻, 使恢复活力( rejuvenate的现在分词 )
+rejuvenates	7	rɪˈdʒu:vəˌneɪts	v. 使变得年轻, 使恢复活力( rejuvenate的第三人称单数 )
+rejuvenating	7	rɪˈdʒu:vəˌneɪtɪŋ	v. 使变得年轻, 使恢复活力( rejuvenate的现在分词 )
 rejuvenation	7		[医] 回春, 返老还童
 rejuvenator	10	ri'dʒu:vineitә	n. 使返老还童的人, 返老还童药, 回春剂
 rejuvenesce	10	.ri:dʒu:vi'nes	v. (使)恢复精神, (使)返老还童
@@ -4069,24 +4069,24 @@ rejuvenescence	10	.ri:dʒu:vi'nesns	n. 返老还童, 回春, 更新	[医] 回春
 rejuvenescent	10	.ri:dʒu:vә'nesnt	a. 返老还童的, 使返老还童的, 回春的
 rejuvenize	10	ri'dʒu:vinaiz	vt.（=rejuvenate）使年轻, 使更生
 rekindle	6	.ri:'kindl	vt. 再点火, 重新激起	vi. 重新燃烧
-rekindled	9	ri:ˈkɪndld	v. 使再燃( rekindle的过去式和过去分词 )
-rekindles	10	ri:ˈkɪndlz	v. 使再燃( rekindle的第三人称单数 )
-rekindling	9	ri:'kɪndlɪŋ	v. 使再燃( rekindle的现在分词 )
+rekindled	6	ri:ˈkɪndld	v. 使再燃( rekindle的过去式和过去分词 )
+rekindles	6	ri:ˈkɪndlz	v. 使再燃( rekindle的第三人称单数 )
+rekindling	6	ri:'kɪndlɪŋ	v. 使再燃( rekindle的现在分词 )	vt. 再点火, 重新激起	vi. 重新燃烧
 reknit	10	ri:'nit	v. 再织, 再扣牢
 relabel	9	.ri:'leibәl	vt. 重新贴标签于；重新用标签标明
 relacing	10	'ri:'leisiŋ	(脱钩安全器的)再接合
 reladling	10	,ri:'lædliŋ	(钢)倒桶, 倒罐, 倒包(从一桶倒入另一桶)
-relaid	10	,ri:'leid	relay的过去式和过去分词
+relaid	5	,ri:'leid	relay的过去式和过去分词	n. 驿马, 替班, 中继, 接力	vt. 分程传递, 转播, 使接替	vi. 接力传送, 转播
 relanex	10	ri'læneks	一种环氧树脂
 relapse	6	ri'læps	n. 回复, 故态复萌, 复发	vi. 故态复萌, 再陷邪道, 再度堕落
-relapsed	10	rɪˈlæpst	v. 再度恶化, 故态复萌( relapse的过去式和过去分词 )
-relapses	10	rɪˈlæpsiz	n. 再度恶化, 旧病复发, 故态复萌( relapse的名词复数 )	v. 再度恶化, 故态复萌( relapse的第三人称单数 )
+relapsed	6	rɪˈlæpst	v. 再度恶化, 故态复萌( relapse的过去式和过去分词 )
+relapses	6	rɪˈlæpsiz	n. 再度恶化, 旧病复发, 故态复萌( relapse的名词复数 )	v. 再度恶化, 故态复萌( relapse的第三人称单数 )
 relatable	9		有关系的(relate的形容词形式)
 relate	1	ri'leit	vt. 讲, 叙述, 使互相关联	vi. 有关, 符合, 相处得好
 relate a story	1		讲故事
 relate to	1		涉及
-related	3	ri'leitid	a. 讲述的, 叙述的；有关系的, 有关联的
-related to	3		与…有关
+related	1	ri'leitid	a. 讲述的, 叙述的；有关系的, 有关联的
+related to	1		与…有关
 related-party	10	rɪˈleɪtɪd ˈpɑ:ti	关联方
 relatedly	9		adv. 与…有亲戚关系地, 有关系地
 relatedness	7	rɪ'leɪtɪdnəs	n. 与…有亲戚关系, 有关系
@@ -4097,11 +4097,11 @@ relational	5	ri'leiʃәnәl	a. 有关系的, 有联系的, 亲属的, 有亲属�
 relational grammar	5	riˈleiʃənəl ˈɡræmə	关系语法
 relationally	10	ri'leiʃənəl	adv. relational（有关系的；有联系的, 相关的）的变形
 relationing	10	rɪ'leɪʃ(ə)n	n. 关系；联系；亲属关系
-relations	8		n. 交往, 关系, 事务
+relations	1		n. 交往, 关系, 事务
 relationship	1	ri'leiʃәnʃip	n. 关系, 关联	[医] 关系
 relationship material	1		适合发展恋爱关系的人
 relationship test	1		考验恋爱对象的秘密任务或条件；为试探伴侣而撒的重要谎；带伴侣见家人以评估关系前景
-relationships	10	rɪ'leɪʃnʃɪps	n. （事物之间的）关系( relationship的复数形式 ); （人、团体、国家之间的）关系; 情爱关系; 血缘关系
+relationships	1	rɪ'leɪʃnʃɪps	n. （事物之间的）关系( relationship的复数形式 ); （人、团体、国家之间的）关系; 情爱关系; 血缘关系
 relatival	10	.relә'taivәl	a. 关系词的
 relative	3	'relәtiv	n. 亲戚, 关系词	a. 有关系的, 相对的, 比较的
 relative clause	3	ˈrelətiv klɔ:z	n. 关系从句
@@ -4116,12 +4116,12 @@ relativist	8	'relәtivist	n. 相对论者, 相对主义者	[法] 相对主义者
 relativistic	7	.relәti'vistik	a. 相对论的	[化] 相对论性(的)
 relativity	6	.relә'tiviti	n. 有关系, 相关性, 相对性	[化] 相对性
 relativize	8	'relәti,vaiz	vt.使相对化, 把...视为相对物, 相对论应用于
-relativized	10	'relətɪvaɪz	vt. 用相对论处理…
-relativizing	10	'relətɪvaɪz	vt. 用相对论处理…
+relativized	8	'relətɪvaɪz	vt. 用相对论处理…
+relativizing	8	'relətɪvaɪz	vt. 用相对论处理…
 relator	9	ri'leitә	n. 叙述者, 告发人	[法] 叙述者, 陈述者, 原告
 relatum	10	ri'leitәm	<拉>n.[逻]被关系者
 relaunch	7	ˌri:ˈlɔ:ntʃ	v. 重新发动, 重新发射	n. 再下水, 再发射; 重整旗鼓, 重新开业; （商品等的）重新投放市场; 重新推向公众, 重新开张
-relaunched	9		v. 重新发动, 重新发射( relaunch的过去式和过去分词 )
+relaunched	7		v. 重新发动, 重新发射( relaunch的过去式和过去分词 )
 relaunder	10	ri:'lɔ:ndә(r),-lɑ:-	v. 重新洗涤, 重洗熨
 relax	3	ri'læks	vi. 放松, 松懈, 松弛, 变从容, 休息, 休养	vt. 使松弛, 缓和, 使松懈, 使休息
 relax into	3		轻松地进入
@@ -4129,43 +4129,43 @@ relax restriction for	3		放松对….的限制
 relaxant	8	ri'læksәnt	a. 弛缓的	n. 弛缓药
 relaxation	4	.ri:læk'seiʃәn	n. 松弛, 放松, 减轻, 缓和, 休息, 休养	[化] 松弛; 驰豫
 relaxation behavior	4	ˌri:lækˈseɪʃən bɪˈheɪvjə	弛豫特性
-relaxations	10	ˌri:lækˈseɪʃənz	n. 消遣( relaxation的复数形式 ); 松懈; 松弛; 放松
+relaxations	4	ˌri:lækˈseɪʃənz	n. 消遣( relaxation的复数形式 ); 松懈; 松弛; 放松
 relaxative	10	ri'læksәtiv	a. 缓和的, 有缓和作用的
-relaxed	4	ri'lækst	a. 松懈的, 不严密的, 不严格的, 放松的, 得到休息的, 随意的, 不拘束的, 自在的
-relaxed throat	4		亚急性咽炎
+relaxed	3	ri'lækst	a. 松懈的, 不严密的, 不严格的, 放松的, 得到休息的, 随意的, 不拘束的, 自在的
+relaxed throat	3		亚急性咽炎
 relaxedly	10	ri'læksidli	adv. 松弛地, 缓慢地, 宽心地
 relaxer	9		n. 松弛机；放松者
-relaxes	10	riˈlæksiz	v. （使）轻松( relax的第三人称单数 ); （使）松弛; 放宽; （使）放松
-relaxing	5		a. 令人轻松的
+relaxes	3	riˈlæksiz	v. （使）轻松( relax的第三人称单数 ); （使）松弛; 放宽; （使）放松
+relaxing	3		a. 令人轻松的
 relaxor	10	ri'læksә	n. <美>鬈发矫直剂
 relay	5	'ri:lei	n. 驿马, 替班, 中继, 接力	vt. 分程传递, 转播, 使接替	vi. 接力传送, 转播
-relayed	10	rɪ'le	a. 转播的, 重播的	v. relay（中继, 转发）的过去分词
-relays	10	ˈri:leiz	v. 转述( relay的第三人称单数 ); 转达
+relayed	5	rɪ'le	a. 转播的, 重播的	v. relay（中继, 转发）的过去分词
+relays	5	ˈri:leiz	v. 转述( relay的第三人称单数 ); 转达
 relearn	7	ri:'l\\\\:n	v. 再学习
-relearned	10	ri:ˈlə:nd	v. 再学习( relearn的过去式和过去分词 )
-relearning	9	rɪ'lɜ:nɪŋ	v. 再学习( relearn的现在分词 )
+relearned	7	ri:ˈlə:nd	v. 再学习( relearn的过去式和过去分词 )
+relearning	7	rɪ'lɜ:nɪŋ	v. 再学习( relearn的现在分词 )	v. 再学习
 releasable	9	ri'li:sәbl	a. 能释放的, 可免除的
 release	2	ri'li:s	n. 释放, 发泄, 豁免, 发行, 释放证书	vt. 释放, 解除, 放松, 豁免, 免除, 发布, 放弃, 让与	n. 发布	[计] 版本, 发布
 release from	2		豁免, 解除
-released	7		v. 已发布；释放（release的过去式）
+released	2		v. 已发布；释放（release的过去式）	n. 释放, 发泄, 豁免, 发行, 释放证书	vt. 释放, 解除, 放松, 豁免, 免除, 发布, 放弃, 让与	n. 发布
 releasee	10	ri.li:'si:	n. 被免除债务者, 受让人	[经] 被解除债务者
 releasement	10	ri'li:s	n. release（释放, 解放）的变形
 releaser	10	ri'li:sә	n. 释放者, 脱扣器释放装置
 releasor	10	ri'li:sә	n. 让予人	[经] 放弃权利者, (权利财产者的)让渡人
 relegate	5	'religeit	vt. 驱逐, 使降低地位, 把...归类, 把...委托给	[法] 流放, 判流放刑, 驱逐
-relegated	8	ˈreliɡeitid	v. 使降级( relegate的过去式和过去分词 ); 使降职; 转移; 把…归类
-relegates	10	ˈreliɡeits	v. 使降级( relegate的第三人称单数 ); 使降职; 转移; 把…归类
-relegating	10	ˈreliɡeitɪŋ	v. 使降级( relegate的现在分词 ); 使降职; 转移; 把…归类
+relegated	5	ˈreliɡeitid	v. 使降级( relegate的过去式和过去分词 ); 使降职; 转移; 把…归类
+relegates	5	ˈreliɡeits	v. 使降级( relegate的第三人称单数 ); 使降职; 转移; 把…归类
+relegating	5	ˈreliɡeitɪŋ	v. 使降级( relegate的现在分词 ); 使降职; 转移; 把…归类
 relegation	5	.reli'geiʃәn	n. 驱逐, 调职, 归属	[法] 放逐, 贬谪
 relend	10	ri:'lend	v. 再借
 relent	6	ri'lent	vi. 变宽厚, 变温和, 动怜悯之心
-relented	10	rɪˈlentid	v. 怜悯, 变温和, 变宽厚( relent的过去式和过去分词 ); 再借( relend的过去式和过去分词 )
-relenting	8	ri'lentiŋ	v. 怜悯, 变温和, 变宽厚( relent的现在分词 ); 堆成垛( rick的过去式和过去分词 )
+relented	6	rɪˈlentid	v. 怜悯, 变温和, 变宽厚( relent的过去式和过去分词 ); 再借( relend的过去式和过去分词 )
+relenting	6	ri'lentiŋ	v. 怜悯, 变温和, 变宽厚( relent的现在分词 ); 堆成垛( rick的过去式和过去分词 )
 relentingly	10	ri'lentiŋli	adv. 温和地, 觉得可怜地, 深感怜悯地
 relentless	5	ri'lentlis	a. 无情的, 冷酷的, 残酷的
 relentlessly	5		adv. 不仁慈, 严酷, 无情, 坚韧, 不懈, 不屈不挠
 relentlessness	9		n. relentless的变形
-relents	10	rɪˈlents	v. 怜悯, 变温和, 变宽厚( relent的第三人称单数 ); 再分区( rezone的过去式和过去分词 )
+relents	6	rɪˈlents	v. 怜悯, 变温和, 变宽厚( relent的第三人称单数 ); 再分区( rezone的过去式和过去分词 )
 relet	10	.ri:'let	vt. 转租, 续租
 relevance	4	'relivәns	n. 中肯；关联；相关性
 relevancy	8	'relәvәnsi	n. 关联, 恰当, 中肯, 贴切	[法] 关职性, 中肯, 恰当
@@ -4181,17 +4181,17 @@ relic	5	'relik	n. 遗物, 遗迹, 纪念物, 遗风, 残留物
 relict	9	'relikt	n. 未亡人, 寡妇, 残余物, 残余	[法] 寡妇, 生存者, 残存者
 relicted	10	'relɪkt	a. [古语]未亡人的；(尤指)寡妇的；【生物学】孑遗的	n. 【生物学、生态学】残余体；孑遗传；【地质学】残缺；残遗地貌
 reliction	10	ri'likʃәn	n. 水位渐消退, 新生地
-relied	10	riˈlaid	v. 信任( rely的过去式和过去分词 ); 信赖; 依赖; 依靠
+relied	2	riˈlaid	v. 信任( rely的过去式和过去分词 ); 信赖; 依赖; 依靠
 relief	2	ri'li:f	n. 减轻, 解除, 救济, 安慰, 调剂, 浮雕, 换班, (地势的)起伏	[医] 缓减, 减轻, 浮雕(绘画中)
 relief map	2		地势图
 relief pitcher	3	riˈli:f ˈpɪtʃə	n. 替补投手
-relief printing	4		凸版印刷
+relief printing	3		凸版印刷
 relief road	2	riˈli:f roʊd	n. （交通高峰时间减缓拥挤的）疏导路
 relief television	2		立体电视
 reliefer	10	ri'li:fә	(棒球)上场替换的投手
-reliefs	10	riˈli:fs	n. 轻松( relief的复数形式 ); （给灾区或交战地区人民提供的）救济; 浮雕; （痛苦等）缓解
+reliefs	2	riˈli:fs	n. 轻松( relief的复数形式 ); （给灾区或交战地区人民提供的）救济; 浮雕; （痛苦等）缓解
 relier	10	ri'laiә	n. 信赖者, 依赖者
-relies	10	riˈlaiz	v. 信任( rely的第三人称单数 ); 信赖; 依赖; 依靠
+relies	2	riˈlaiz	v. 信任( rely的第三人称单数 ); 信赖; 依赖; 依靠
 relievable	10	ri'li:vәbl	a. 可救助的, 可救济的, 可缓解的, 可减轻的
 relieve	3	ri'li:v	vt. 减轻, 救济, 解除, 使免除, 换...的班, 使得到调剂, 使不单调, 衬托, 使显著	vi. 救济, 当替补投手, 呈鲜明突出
 relieve guard	3		换岗,接班
@@ -4199,12 +4199,12 @@ relieve nature	3		大便, 小便
 relieve of	3		解除, 消除
 relieve oneself	5		大小便
 relieve pain	3		减轻痛苦
-relieved	4	ri'li:vd	a. 宽慰的, 解除的, 减轻的
+relieved	3	ri'li:vd	a. 宽慰的, 解除的, 减轻的
 relievedly	10	rɪ'li:vɪdlɪ	adv. 宽慰地
 reliever	6	ri'li:vә	n. 解除痛苦的人, 接替者, 救济者
-relievers	10	rɪ'livɚ	n. 救济者；减压装置
-relieves	10	riˈli:vz	v. 解除( relieve的第三人称单数 ); 缓解; 换班; （去厕所的一种委婉说法）方便
-relieving	7	ri'li:viŋ	a. 救助的；救援的
+relievers	6	rɪ'livɚ	n. 救济者；减压装置
+relieves	3	riˈli:vz	v. 解除( relieve的第三人称单数 ); 缓解; 换班; （去厕所的一种委婉说法）方便
+relieving	3	ri'li:viŋ	a. 救助的；救援的
 relievo	10	ri'li:vәu	n. 浮雕
 relig	10	re'lɪɡ	abbr. religion 宗教, 信仰; religious 宗教的
 relight	9	ri:'lait. 'ri:lait	vt. 重新燃点
@@ -4229,38 +4229,38 @@ religious service	1	riˈlidʒəs ˈsɜːvɪs	礼拜
 religiously	6		adv. 虔诚而经常地, 笃诚地
 religiousness	8		n. 虔敬, 笃信
 reline	9	.ri:'lain	vt. 给...换衬里, 重新划线于	[机] 恢复原线, 换衬
-relined	10	ˈri:ˈlaind	v. 换衬里, 重新划线( reline的过去式和过去分词 )
+relined	9	ˈri:ˈlaind	v. 换衬里, 重新划线( reline的过去式和过去分词 )
 relinquish	5	ri'liŋkwiʃ	vt. 放弃, 撤回, 停止, 松开, 让与	[法] 让与, 把...交给, 放弃
-relinquished	10	rɪˈlɪŋkwɪʃt	v. 交出, 让给( relinquish的过去式和过去分词 ); 放弃
-relinquishes	10	rɪˈlɪŋkwɪʃiz	v. 交出, 让给( relinquish的第三人称单数 ); 放弃
-relinquishing	9	rɪˈlɪŋkwɪʃɪŋ	v. 交出, 让给( relinquish的现在分词 ); 放弃
+relinquished	5	rɪˈlɪŋkwɪʃt	v. 交出, 让给( relinquish的过去式和过去分词 ); 放弃
+relinquishes	5	rɪˈlɪŋkwɪʃiz	v. 交出, 让给( relinquish的第三人称单数 ); 放弃
+relinquishing	5	rɪˈlɪŋkwɪʃɪŋ	v. 交出, 让给( relinquish的现在分词 ); 放弃
 relinquishment	8		[法] 放弃, 放弃权利, 放弃继承权
-reliquaries	10	ˈrelikwəriz	n. 圣骨匣( reliquary的复数形式 ); 遗骨匣; 圣物箱; 遗物箱
+reliquaries	7	ˈrelikwəriz	n. 圣骨匣( reliquary的复数形式 ); 遗骨匣; 圣物箱; 遗物箱
 reliquary	7	'relikwәri	n. 圣骨匣, 遗骨匣, 圣物箱
 relique	10	'relik	n. <古>(=relic)遗物,遗迹,遗俗,遗风,遗体, 纪念品
 reliquiae	10	ri'likwii:	pl. 遗体, 化石, 遗物
 reliquidate	10	ri:'likwideit	v. 再清算, 重新调整
 reliquidation	10	,ri:likwi'deiʃən	n. reliquidate的变形
 relish	5	'reliʃ	n. 滋味, 风味, 美味, 爱好, 食欲, 调味品	vt. 调味, 喜欢, 玩味	vi. 有味道
-relished	10	ˈreliʃt	v. 欣赏( relish的过去式和过去分词 ); 从…获得乐趣; 渴望
-relishes	10	ˈreliʃiz	n. 滋味( relish的名词复数 ); 乐趣; （大量的）享受; 快乐	v. 欣赏( relish的第三人称单数 ); 从…获得乐趣; 渴望
-relishing	10	ˈreliʃɪŋ	v. 欣赏( relish的现在分词 ); 从…获得乐趣; 渴望
+relished	5	ˈreliʃt	v. 欣赏( relish的过去式和过去分词 ); 从…获得乐趣; 渴望
+relishes	5	ˈreliʃiz	n. 滋味( relish的名词复数 ); 乐趣; （大量的）享受; 快乐	v. 欣赏( relish的第三人称单数 ); 从…获得乐趣; 渴望
+relishing	5	ˈreliʃɪŋ	v. 欣赏( relish的现在分词 ); 从…获得乐趣; 渴望
 relisten	10	'ri:'lisn	v. 再倾听, 再静听
 relit	9		v. 重新燃点, 再点火( relight的过去式和过去分词 )
 relive	5	ri:'liv	vi. 再生, 复活	vt. 再体验
-relived	10	ri:ˈlɪvd	v. （在想像中）重新过…的生活, 再经历( relive的过去式和过去分词 )
+relived	5	ri:ˈlɪvd	v. （在想像中）重新过…的生活, 再经历( relive的过去式和过去分词 )
 reliver	10	ri'li:vә	解除苦痛[忧愁]的人, 救济者[物], 接替者, 缓和[减压]装置, 解脱器, 辅助炮眼
-relives	10	ri:ˈlɪvz	v. （在想像中）重新过…的生活, 再经历( relive的第三人称单数 )
-reliving	10	ri:ˈlɪvɪŋ	v. （在想像中）重新过…的生活, 再经历( relive的现在分词 )
+relives	5	ri:ˈlɪvz	v. （在想像中）重新过…的生活, 再经历( relive的第三人称单数 )
+reliving	5	ri:ˈlɪvɪŋ	v. （在想像中）重新过…的生活, 再经历( relive的现在分词 )
 reload	7	ri:'lәud	vt. 再装	vi. 再装填弹药
-reloaded	10	ri:ˈləʊdid	v. 再装, 重新装( reload的过去式和过去分词 )
+reloaded	7	ri:ˈləʊdid	v. 再装, 重新装( reload的过去式和过去分词 )
 reloader	10	.ri:'lәudә	n. 复载机；自动输煤机
-reloads	10	ri:ˈləʊdz	v. 再装, 重新装( reload的第三人称单数 )
+reloads	7	ri:ˈləʊdz	v. 再装, 重新装( reload的第三人称单数 )
 reloan	10	ri:'lәun	v. 再贷款, 再借
 relocate	4	ri:'lәukeit	vt. 重新安置, 再配置, 放在新地方	[计] 再定位; 浮动
-relocated	9	ri:ˈləʊkeɪtid	v. 迁移( relocate的过去式和过去分词 )
+relocated	4	ri:ˈləʊkeɪtid	v. 迁移( relocate的过去式和过去分词 )
 relocatee	10	,ri:lәkei'ti:,-lәjkә-	n. 迁至新址者
-relocates	10	riːlə(ʊ)'keɪt	vt. 重新安置；迁移	vi. 重新安置；迁移新址	n. 浮动
+relocates	4	riːlə(ʊ)'keɪt	vt. 重新安置；迁移	vi. 重新安置；迁移新址	n. 浮动
 relocation	5	.ri:lәu'keiʃәn	n. 再布置, 变换布置	[经] 重新安置
 relomycin	10	relә'maisin	雷洛霉素
 relucent	10	ri'lju:snt	a. 光辉的, 明亮的
@@ -4283,7 +4283,7 @@ reluster	10	ri'lʌstә	无光泽
 rely	2	ri'lai	vi. 信赖, 依赖, 信任
 rely on	2		依赖, 依靠
 rely upon	2	riˈlai əˈpɔn	信赖，依赖
-relying	10	riˈlaiŋ	v. 信任( rely的现在分词 ); 信赖; 依赖; 依靠
+relying	2	riˈlaiŋ	v. 信任( rely的现在分词 ); 信赖; 依赖; 依靠
 rem	6	rem	眼的迅速跳动	[计] 识别存储器; DOS内部命令:可在批处理或CONFIG.SYS文件中加上注释行
 remachine	10	'ri:mә'ʃi:n	再(机械)加工, 重新(机械)加工
 remade	@remake
@@ -4299,20 +4299,20 @@ remain up	1		一直不睡,熬夜
 remain with	1		属于, 取决于
 remainder	3	ri'meindә	n. 剩余物, 其他人, 残余, 余数	v. 削价出售(图书)	a. 剩余的, 出售削价剩书的	[计] 余数
 remainderman	10	ri'meindәmæn	n. 不动产继承人, 剩余土地继承人
-remainders	10	riˈmeindəz	n. 剩余物( remainder的名词复数 ); 其他人员; 差数; 廉价出售的图书
-remained	10	riˈmeind	v. 留下( remain的过去式和过去分词 ); 保持; 留待; 仍然是
-remaining	3		[电] 剩余的
-remains	4	ri'meins	n. 剩余物, 废墟, 残余	[法] 遗体, 尸体, 遗骸
+remainders	3	riˈmeindəz	n. 剩余物( remainder的名词复数 ); 其他人员; 差数; 廉价出售的图书
+remained	1	riˈmeind	v. 留下( remain的过去式和过去分词 ); 保持; 留待; 仍然是
+remaining	1		[电] 剩余的
+remains	1	ri'meins	n. 剩余物, 废墟, 残余	[法] 遗体, 尸体, 遗骸
 remake	5	ri'meik	vt. 再作, 再制, 重作	n. 再制, 改作, 重制物
-remakes	10	ri:ˈmeɪks	n. 重制品, 翻新品( remake的名词复数 )	v. 重制, 改造( remake的第三人称单数 )
-remaking	8	ri:ˈmeɪkɪŋ	v. 重制, 改造( remake的现在分词 )
+remakes	5	ri:ˈmeɪks	n. 重制品, 翻新品( remake的名词复数 )	v. 重制, 改造( remake的第三人称单数 )
+remaking	5	ri:ˈmeɪkɪŋ	v. 重制, 改造( remake的现在分词 )	vt. 再作, 再制, 重作	n. 再制, 改作, 重制物
 remalloy	10	rә'mælɔi	勒马罗伊铁钴钼合金, 磁性合金
 reman	10	ri:'mæn	vt. 重新配备人员, 重新获得勇气
 remand	5	ri'mɑ:nd	n. 遣回, 还押	vt. 遣回, 还押候审
-remanded	10	rɪˈmændid	v. <律>将…还押候审( remand的过去式和过去分词 ); 将…发回重审
-remanding	10	rɪˈmændɪŋ	v. <律>将…还押候审( remand的现在分词 ); 将…发回重审
+remanded	5	rɪˈmændid	v. <律>将…还押候审( remand的过去式和过去分词 ); 将…发回重审
+remanding	5	rɪˈmændɪŋ	v. <律>将…还押候审( remand的现在分词 ); 将…发回重审
 remandment	10	rɪ'mɑːndmənt	n. 遣回; 召回
-remands	10	rɪˈmændz	v. <律>将…还押候审( remand的第三人称单数 ); 将…发回重审
+remands	5	rɪˈmændz	v. <律>将…还押候审( remand的第三人称单数 ); 将…发回重审
 remanence	10	'remәnәns	n. 顽磁, 剩余	[电] 残存
 remanent	10	'remәnәnt	a. 剩余的, 残余的
 remanet	10	'remәnәt	n. 残存, 残余
@@ -4325,14 +4325,14 @@ remark on	3		评论, 议论
 remarkable	3	ri'mɑ:kәbl	a. 不平常的, 值得注意的, 显著的
 remarkableness	10	riˊmaːkәblnis	n. 显着,异常
 remarkably	4	ri'mɑ:kәbli	adv. 显著地, 引人注目地, 非常地
-remarked	10	riˈmɑ:kt	v. 谈论, 评论( remark的过去式和过去分词 ); 注意到…
-remarking	10	riˈmɑ:kɪŋ	v. 谈论, 评论( remark的现在分词 ); 注意到…
+remarked	3	riˈmɑ:kt	v. 谈论, 评论( remark的过去式和过去分词 ); 注意到…
+remarking	3	riˈmɑ:kɪŋ	v. 谈论, 评论( remark的现在分词 ); 注意到…
 remarque	10	ri'mɑ:k	n. (印版边上的)标记
 remarriage	7	.ri:'mæridʒ	n. 再婚	[法] 再婚, 再娶, 再嫁
-remarried	9	ˌri:ˈmærɪd	v. 再婚( remarry的过去式和过去分词 ); 与某人复婚
-remarries	10	ˌri:ˈmærɪz	v. 再婚( remarry的第三人称单数 ); 与某人复婚
+remarried	5	ˌri:ˈmærɪd	v. 再婚( remarry的过去式和过去分词 ); 与某人复婚
+remarries	5	ˌri:ˈmærɪz	v. 再婚( remarry的第三人称单数 ); 与某人复婚
 remarry	5	.ri:'mæri	v. (使)再婚
-remarrying	10	ˌri:ˈmærɪŋ	v. 再婚( remarry的现在分词 ); 与某人复婚
+remarrying	5	ˌri:ˈmærɪŋ	v. 再婚( remarry的现在分词 ); 与某人复婚
 remarshalling	10	ri'mɑ:ʃәliŋ	列车改编
 remast	10	'ri:'mɑ:st	换船桅
 remaster	10	ri:'mɑ:stә(r);-'mæs-	vt.(根据旧唱片或磁带的)重新灌录
@@ -4350,23 +4350,23 @@ remedial	5	ri'mi:diәl	a. 治疗的, 补救的, 矫正的	[医] 治疗的
 remedially	10	rɪ'mi:dɪəlɪ	adv. 治疗地, 矫正地
 remediate	8	rɪ'mi:dɪeɪt	a. (= remedial)补救的; 治疗的; 矫正的
 remediation	6	,ri,midi'eiʃәn	n. 补习, 辅导, 补救, 纠正
-remedied	10	ˈremidid	v. 改正, 纠正, 改进( remedy的过去式和过去分词 )
+remedied	3	ˈremidid	v. 改正, 纠正, 改进( remedy的过去式和过去分词 )
 remediless	10	'remidilis	a. 医治不好的, 不能挽回的
 remedy	3	'remidi	n. 药物, 治疗法, 治疗, 补救, 赔偿	vt. 治疗, 补救, 矫正, 改善, 修补, 修缮
 remedy a situation	3		改善情况,纠正局面
-remedying	10	ˈremidiŋ	v. 改正, 纠正, 改进( remedy的现在分词 )
+remedying	3	ˈremidiŋ	v. 改正, 纠正, 改进( remedy的现在分词 )
 remelt	10	'ri:'melt	v. 再融化, 再熔化
 remember	1	ri'membә	vt. 记得, 回忆起, 记住, 铭记, 纪念	vi. 记得
 remember as	1		记得…是
 remember oneself	5	riˈmembə wʌnˈself	恢复镇定, 仔细地想一想, 反省
 remember to	1		向…问好
-remembered	7	riˈmembəd	v. 记得, 牢记( remember的过去式和过去分词 ); 纪念; 记着; 回想起
+remembered	1	riˈmembəd	v. 记得, 牢记( remember的过去式和过去分词 ); 纪念; 记着; 回想起
 rememberer	9		n. 记得者, 记住者, 记起者
-remembering	8		n. 回忆, 记住
-remembers	10	riˈmembəz	v. 记得, 牢记( remember的第三人称单数 ); 纪念; 记着; 回想起
+remembering	1		n. 回忆, 记住
+remembers	1	riˈmembəz	v. 记得, 牢记( remember的第三人称单数 ); 纪念; 记着; 回想起
 remembrance	5	ri'membrәns	n. 回想, 记忆, 纪念品, 记忆力, 问候, 致意
 remembrancer	10	ri'membrәnsә	n. 纪念品, 提醒者
-remembrances	10	rɪ'membrənsɪz	n. 纪念( remembrance的复数形式 ); 纪念品; 记忆; 回忆
+remembrances	5	rɪ'membrənsɪz	n. 纪念( remembrance的复数形式 ); 纪念品; 记忆; 回忆
 remerge	10	ri:'mә:dʒ	v. 再合并, 再结合
 remetabola	10	'ri:metә'bәulә	再变态
 remethylation	10	ri:,meθi'leiʃәn	再次甲基取代作用
@@ -4383,24 +4383,24 @@ remilitarize	10	.ri:'militәraiz	vt. 再装备, 再武装
 remilking	10	'ri:'milkiŋ	再次提取子体同位素
 remind	2	ri'maind	vt. 提醒, 使想起
 remind of	2		提醒, 使记起
-reminded	10	riˈmaindid	v. 使想起( remind的过去式和过去分词 ); 提醒
+reminded	2	riˈmaindid	v. 使想起( remind的过去式和过去分词 ); 提醒
 reminder	4	ri'maindә	n. 提醒的人, 暗示	[经] 催单
-reminders	10	rɪ'maɪndəz	n. 令人回忆起…的东西( reminder的复数形式 ); 提醒…的东西; （告知该做某事的）通知单; 提示信
+reminders	4	rɪ'maɪndəz	n. 令人回忆起…的东西( reminder的复数形式 ); 提醒…的东西; （告知该做某事的）通知单; 提示信
 remindful	10	ri'maindful	a. 提醒的, 记得的
-reminding	10	riˈmaindɪŋ	v. 使想起( remind的现在分词 ); 提醒
-reminds	10	riˈmaindz	v. 使想起( remind的第三人称单数 ); 提醒
+reminding	2	riˈmaindɪŋ	v. 使想起( remind的现在分词 ); 提醒
+reminds	2	riˈmaindz	v. 使想起( remind的第三人称单数 ); 提醒
 remineralization	9		[医] 补充矿质
 remineralize	10	riː'mɪnərəlaɪz	使重新矿化
 remington	9	'remiŋtәn	n. 雷明顿（男子名）
 reminisce	6	.remi'nis	vt. 追忆说	vi. 追忆往事, 话旧
-reminisced	10	ˌreməˈnɪst	v. 追忆, 回想( reminisce的过去式和过去分词 )
+reminisced	6	ˌreməˈnɪst	v. 追忆, 回想( reminisce的过去式和过去分词 )
 reminiscence	6	.remi'nisns	n. 回想, 回忆, 怀旧, 话旧
-reminiscences	10	remɪ'nɪsnsɪz	n. 回忆录; 旧事, 回忆( reminiscence的复数形式 )
+reminiscences	6	remɪ'nɪsnsɪz	n. 回忆录; 旧事, 回忆( reminiscence的复数形式 )
 reminiscent	5	.remi'nisnt	a. 回忆的, 怀旧的	n. 往事叙述者, 回忆录作者
 reminiscential	10	,remini'senʃәl	a. 回忆往事的
 reminiscently	9	ˌremə'nɪsntlɪ	adv. 回忆地, 怀旧地
-reminisces	10	ˌreməˈnɪsiz	v. 追忆, 回想( reminisce的第三人称单数 )
-reminiscing	10	ˌreməˈnɪsɪŋ	v. 追忆, 回想( reminisce的现在分词 )
+reminisces	6	ˌreməˈnɪsiz	v. 追忆, 回想( reminisce的第三人称单数 )
+reminiscing	6	ˌreməˈnɪsɪŋ	v. 追忆, 回想( reminisce的现在分词 )
 remint	10	ri:'mint	vt. 改铸
 remipeds	10	'remiped	adj. 桨足类的	n. 桨足类动物
 remise	10	ri'mais	n. 再刺, 重刺	vi. 再刺, 重刺	vt. 放弃, 出让
@@ -4412,28 +4412,28 @@ remission	5	ri'miʃәn	n. 宽恕, 豁免, 免罪, 缓和, 减轻	[医] 缓解, �
 remissive	10	ri'misiv	a. 宽恕的, 减轻的	[法] 赦免的, 豁免的, 减免的
 remissly	10	rɪ'mɪslɪ	adv. 玩忽职守地; 怠慢地, 不小心地
 remit	5	ri'mit	vt. 宽恕, 赦免, 免除, 汇出, 缓解, 减轻, 把...提交, 使恢复原状, 推迟	vi. 缓解, 汇款	n. 移交的事物
-remits	10	rɪˈmɪts	n. 职权范围, 控制范围, 影响范围( remit的名词复数 )	v. 免除（债务）, 宽恕( remit的第三人称单数 ); 使某事缓和; 寄回, 传送
+remits	5	rɪˈmɪts	n. 职权范围, 控制范围, 影响范围( remit的名词复数 )	v. 免除（债务）, 宽恕( remit的第三人称单数 ); 使某事缓和; 寄回, 传送
 remittal	10	ri'mitl	n. 赦免, 免除, 减轻	[法] 返还
 remittance	7	ri'mitns	n. 汇款	[经] 汇款, 寄款, 支付(金额)
-remittances	10	rɪˈmɪtnsiz	n. 汇寄( remittance的复数形式 ); 汇款, 汇款额
-remitted	10	rɪˈmɪtid	v. 免除（债务）, 宽恕( remit的过去式和过去分词 ); 使某事缓和; 寄回, 传送
+remittances	7	rɪˈmɪtnsiz	n. 汇寄( remittance的复数形式 ); 汇款, 汇款额
+remitted	5	rɪˈmɪtid	v. 免除（债务）, 宽恕( remit的过去式和过去分词 ); 使某事缓和; 寄回, 传送
 remittee	10	ri.mit'i:	n. 汇款收款人	[经] 汇款领取人, 汇票收款人
 remittent	8	ri'mitәnt	a. 张弛性的, 缓解的	n. 弛张热
 remitter	10	ri'mitә	n. 汇款人, 赦免者, 案件的移送	[经] 汇款人
-remitting	10	rɪˈmɪtɪŋ	v. 免除（债务）, 宽恕( remit的现在分词 ); 使某事缓和; 寄回, 传送
+remitting	5	rɪˈmɪtɪŋ	v. 免除（债务）, 宽恕( remit的现在分词 ); 使某事缓和; 寄回, 传送
 remittor	10	ri'mitә	n. 汇款人, 出票人
 remix	8	ri:'miks	vt. 使再混合；再搅拌；重新合成（乐曲等）
 remixer	10	ˌri:'mɪksə(r)	复拌机
 remnant	4	'remnәnt	n. 剩余, 零料, 遗迹	a. 剩余的, 残余的
-remnants	10	'remnənts	n. 剩余部分( remnant的复数形式 ); 残余; 零料; 零头布
+remnants	4	'remnənts	n. 剩余部分( remnant的复数形式 ); 残余; 零料; 零头布
 remo	9		n. 雷莫（姓氏）
 remobilize	10	ri:'məubilaiz	vt. 再动员；使…重新入伍
 remodel	6	ri:'mɒdl	vt. 改造, 改型, 改变
-remodeled	8	ri:'mɔdld	a. 改造的；改制的	v. 改造（remodel的过去式及过去分词）；重建
-remodeling	8		n. 重塑；改建；重构（remodel进行式）
-remodelled	9	ri:ˈmɔdld	v. 改变…的结构[形状]( remodel的过去式和过去分词 )
-remodelling	8	ri:ˈmɔdlɪŋ	v. 改变…的结构[形状]( remodel的现在分词 )
-remodels	10	ri:ˈmɔdlz	v. 改变…的结构[形状]( remodel的第三人称单数 )
+remodeled	6	ri:'mɔdld	a. 改造的；改制的	v. 改造（remodel的过去式及过去分词）；重建
+remodeling	6		n. 重塑；改建；重构（remodel进行式）
+remodelled	6	ri:ˈmɔdld	v. 改变…的结构[形状]( remodel的过去式和过去分词 )
+remodelling	6	ri:ˈmɔdlɪŋ	v. 改变…的结构[形状]( remodel的现在分词 )
+remodels	6	ri:ˈmɔdlz	v. 改变…的结构[形状]( remodel的第三人称单数 )
 remodification	10	,ri:mɔdifi'keiʃәn	n. 重新修改, 改造
 remodify	10	'ri:'mɔdifai	v. 重新修改, 改造
 remodulation	10	'ri:,mɔdju'leiʃәn	二次调制, 再调制
@@ -4445,9 +4445,9 @@ remonetize	10	ri:'mɒnitaiz	vt. 把...重新定为法偿币
 remonstrance	9	ri'mɒnstrәns	n. 抗议, 忠告, 规劝	[法] 抗议, 抗辩, 规劝
 remonstrant	10	ri'mɒnstrәnt	a. 反对的, 抗议的, 忠告的	n. 抗议者, 忠告者
 remonstrate	7	ri'mɒnstreit	vi. 表示异议, 抗议, 责备	vt. 抗议地说
-remonstrated	10	rɪˈmɔnˌstreɪtid	v. 抗议( remonstrate的过去式和过去分词 ); 告诫
-remonstrates	10	rɪˈmɔnˌstreɪts	v. 抗议( remonstrate的第三人称单数 ); 告诫
-remonstrating	10	rɪˈmɔnˌstreɪtɪŋ	v. 抗议( remonstrate的现在分词 ); 告诫
+remonstrated	7	rɪˈmɔnˌstreɪtid	v. 抗议( remonstrate的过去式和过去分词 ); 告诫
+remonstrates	7	rɪˈmɔnˌstreɪts	v. 抗议( remonstrate的第三人称单数 ); 告诫
+remonstrating	7	rɪˈmɔnˌstreɪtɪŋ	v. 抗议( remonstrate的现在分词 ); 告诫
 remonstration	10	.ri:mɒn'streiʃәn	n. 抗议, 忠告, 规劝
 remonstrative	10	ri'mɒnstrәtiv	a. 抗议的, 忠告的
 remonstrator	10	ri'mɒnstreitә	n. 提出异议的人, 忠告者
@@ -4471,27 +4471,27 @@ remote from	3		远离…
 remote-control	10	rɪ'məʊtkəntr'əʊl	遥控
 remotely	5		adv. 极小地, 极细微地
 remoteness	6	ri'mәutnis	n. 远离, 远隔, 微少	[法] 遥远, 间接, 疏远
-remoter	10	riˈməutə	a. （时间上）遥远的( remote的比较级 ); 远离的; 远程的; 微小的
+remoter	3	riˈməutə	a. （时间上）遥远的( remote的比较级 ); 远离的; 远程的; 微小的
 remotion	10	ri'mәuʃәn	n. 移动；出发；移居
 remotivate	10	ri:'mәjtiveit	v. 重新激发
 remotor	10	ri'mәutә	后动肌
 remotored	10	ri'mәutәd	电动机重新投入的, 换以新电动机的
 remoulade	10	,reimә'lɑ:d	n. 加料的蛋黄酱
 remould	9	'ri:'mәuld	vt. 重新塑造, 改造, 改铸	[经] 改造, 重新塑造
-remoulded	10	ˈri:ˈməuldid	v. 改造, 改铸( remould的过去式和过去分词 )
-remoulding	10	ˈri:ˈməuldɪŋ	v. 改造, 改铸( remould的现在分词 )
-remoulds	10	ˈri:ˈməuldz	n. 改造, 改铸( remould的名词复数 )	v. 改造, 改铸( remould的第三人称单数 )
+remoulded	9	ˈri:ˈməuldid	v. 改造, 改铸( remould的过去式和过去分词 )
+remoulding	9	ˈri:ˈməuldɪŋ	v. 改造, 改铸( remould的现在分词 )
+remoulds	9	ˈri:ˈməuldz	n. 改造, 改铸( remould的名词复数 )	v. 改造, 改铸( remould的第三人称单数 )
 remount	8	ri:'maunt	vi. 再骑上, 回溯	vt. 再登, 重镶上
-remounted	10	ˈri:ˈmauntid	v. 再上, 重登, 重新安装( remount的过去式和过去分词 )
-remounting	10	ˈri:ˈmauntɪŋ	v. 再上, 重登, 重新安装( remount的现在分词 )
-remounts	10	ˈri:ˈmaunts	v. 再上, 重登, 重新安装( remount的第三人称单数 )
+remounted	8	ˈri:ˈmauntid	v. 再上, 重登, 重新安装( remount的过去式和过去分词 )
+remounting	8	ˈri:ˈmauntɪŋ	v. 再上, 重登, 重新安装( remount的现在分词 )
+remounts	8	ˈri:ˈmaunts	v. 再上, 重登, 重新安装( remount的第三人称单数 )
 remous	10	'ri:mәs	涡流, 旋风, 螺旋桨后的洗流
 removability	10	ri.mu:vә'biliti	n. 可移动性, 可解职
 removable	6	ri'mu:vәbl	a. 可移去的, 可免职的, 可移动的	[电] 可移动的
 removal	3	ri'mu:vl	n. 移动, 移居, 迁移, 排除, 切除	[医] 切除, 除去
 removal van	3	riˈmu:vəl væn	n. 搬家卡车
 removalist	10	ri'mu:vәlist	n. <澳>(代客搬家的)搬运工, 搬运商,搬运公司
-removals	10	riˈmu:vəlz	n. 免职( removal的复数形式 ); 除去; 移走; 搬迁
+removals	3	riˈmu:vəlz	n. 免职( removal的复数形式 ); 除去; 移走; 搬迁
 remove	1	ri'mu:v	vt. 移动, 调动, 除去, 迁移, 开除, 移交	vi. 迁移, 移动, 搬家	n. 班级, 升级, 移动, 搬家, 间距	[计] 删除
 remove all	1		全部删除
 remove from	1		从...除去
@@ -4501,19 +4501,19 @@ remove news host	2		删除新闻主
 remove oneself	5		走开
 remove the cloth	3		v. 食后撤席
 remove to	1		搬到...
-removed	8	ri'mu:vd	a. 离开的, 间隔的, 远离的	[化] 拆除的
+removed	1	ri'mu:vd	a. 离开的, 间隔的, 远离的	[化] 拆除的
 remover	7	ri'mu:vә	n. 移转者, 搬家公司, 脱涂剂	[化] 脱膜剂; 脱涂膜剂; 洗净剂
-removers	10	riˈmu:vəz	n. 搬运工, 去除剂( remover的复数形式 )
-removing	10	ri'mu:viŋ	n. 拆迁；消除
+removers	7	riˈmu:vəz	n. 搬运工, 去除剂( remover的复数形式 )
+removing	1	ri'mu:viŋ	n. 拆迁；消除
 remrefine	10	'remrifain	瑞木分(生物碱)
 remtron	10	'remtrɔn	多阴极气体放电管
 remuda	10	ri'mu:dә	n. 加鞍备用马群
 remunerate	8	ri'mju:nәreit	vt. 给与报酬, 赔偿, 酬劳
-remunerated	10	rɪˈmju:nəˌreɪtid	v. 酬劳( remunerate的过去式和过去分词 )
-remunerates	10	rɪˈmju:nəˌreɪts	v. 酬劳( remunerate的第三人称单数 )
-remunerating	10	rɪˈmju:nəˌreɪtɪŋ	v. 酬劳( remunerate的现在分词 )
+remunerated	8	rɪˈmju:nəˌreɪtid	v. 酬劳( remunerate的过去式和过去分词 )
+remunerates	8	rɪˈmju:nəˌreɪts	v. 酬劳( remunerate的第三人称单数 )
+remunerating	8	rɪˈmju:nəˌreɪtɪŋ	v. 酬劳( remunerate的现在分词 )	vt. 给与报酬, 赔偿, 酬劳
 remuneration	5	ri.mju:nә'reiʃәn	n. 报酬	[经] 报酬, 酬劳
-remunerations	10	rɪ,mjuːnə'reɪʃ(ə)n	n. 报酬；酬劳, 赔偿
+remunerations	5	rɪ,mjuːnə'reɪʃ(ə)n	n. 报酬；酬劳, 赔偿
 remunerative	8	ri'mju:nәreitiv	a. 有报酬的, 有利可图的, 合算的
 remunerator	10	ri'mju:nәreitә	n. 酬劳者
 remurmur	10	ri:'m\\\\:mә(r)	<诗>vi.发持续轻声,传出低语声	vt.以持续轻声重复, 以低语声说出
@@ -4526,9 +4526,9 @@ renaissance man	4		n. 文艺复兴人；多才多艺的人
 renaissant	10	ri'neisәnt,rәne'sɔŋ	a. 文艺复兴时期(风格)的
 renal	5	'ri:nl	a. 肾脏的, 肾的	[医] 肾的
 rename	5	.ri:'neim	vt. 重新命名, 再命名, 给...改名	[计] 重命名; DOS内部命令:更改文件名
-renamed	8	ˌri:ˈneɪmd	v. 给…重新取名, 改名( rename的过去式和过去分词 )
-renames	10	ˌri:ˈneɪmz	v. 给…重新取名, 改名( rename的第三人称单数 )
-renaming	8		v. 重命名（rename的ing形式）
+renamed	5	ˌri:ˈneɪmd	v. 给…重新取名, 改名( rename的过去式和过去分词 )
+renames	5	ˌri:ˈneɪmz	v. 给…重新取名, 改名( rename的第三人称单数 )
+renaming	5		v. 重命名（rename的ing形式）
 renamycin	10	,renә'maisin	(=lenamycin) 羊毛霉素
 renard	10	'renəd	n. 狐名；狐狸
 renardine	10	ri'nɑ:din	肾形(千里光)碱
@@ -4567,46 +4567,46 @@ render thanks to	3		感谢…,报答…
 render up	3		放弃, 让与
 render-set	10	'rendəset	vt. 对(墙壁等)二次抹灰
 renderest	10	'rendə	vt. 提出；呈递；汇报；开出(账单等)：；放弃；让与；交出(与 up 连用)：	vi. 给予补偿：；熬油	n. 纳贡；交租(有时用钱，更常用实物或劳役等)；(抹在墙上的)底灰；底层
-rendering	5	'rendәriŋ	n. 翻译, 表现, 描写, 表演, 打底, 透视图
-renderings	10	ˈrendərɪŋz	n. （戏剧或乐曲的）演奏( rendering的复数形式 ); 扮演; 表演; 翻译作品
-renders	10	ˈrendəz	v. 使( render的第三人称单数 ); 放弃; 表达; 提供（帮助等）
+rendering	3	'rendәriŋ	n. 翻译, 表现, 描写, 表演, 打底, 透视图
+renderings	3	ˈrendərɪŋz	n. （戏剧或乐曲的）演奏( rendering的复数形式 ); 扮演; 表演; 翻译作品
+renders	3	ˈrendəz	v. 使( render的第三人称单数 ); 放弃; 表达; 提供（帮助等）
 rendezvous	6	'rɒndivu:	n. 约会, 约会地点	v. 集合, 集结, 在约定场所会面	[计] 会合
 rendezvoused	10	ˈrɑ:ndeɪˌvu:d	v. 约会, 会合( rendezvous的过去式和过去分词 )
-rendezvouses	10	ˈrɑ:ndeɪˌvu:z	v. 约会, 会合( rendezvous的第三人称单数 )
+rendezvouses	6	ˈrɑ:ndeɪˌvu:z	v. 约会, 会合( rendezvous的第三人称单数 )
 rendezvousing	10	'rɒndɪvu:zɪŋ	v. 约会, 会合( rendezvous的现在分词 )
-rending	9	rendɪŋ	v. 撕碎( rend的现在分词 ); 分裂; （因愤怒、痛苦等而）揪扯（衣服或头发等）; （声音等）刺破
+rending	8	rendɪŋ	v. 撕碎( rend的现在分词 ); 分裂; （因愤怒、痛苦等而）揪扯（衣服或头发等）; （声音等）刺破
 rendition	5	ren'diʃәn	n. 译文, 施舍, 表演	[经] 生产量
-renditions	10	renˈdɪʃənz	n. 演唱, 表演( rendition的复数形式 )
+renditions	5	renˈdɪʃənz	n. 演唱, 表演( rendition的复数形式 )
 rendoll	10	'ren,dɔl	黑色石灰软土
 rendrock	10	'ren,drɔk	n. 爆破炸药
-rends	10	rendz	v. 撕碎( rend的第三人称单数 ); 分裂; （因愤怒、痛苦等而）揪扯（衣服或头发等）; （声音等）刺破
+rends	8	rendz	v. 撕碎( rend的第三人称单数 ); 分裂; （因愤怒、痛苦等而）揪扯（衣服或头发等）; （声音等）刺破
 rendu	10	'rɔndu:	a. [商](进口货包括运费、关税等在内的)交货(价格)的,到达目的地(价格)的
 rendzina	10	ren'dʒi:nә	n. [地质]黑色石灰土
 rene	7	'renei	n. 雷内（男子名）；刘若英
 renee	9		n. 蕾妮（人名）
 renegade	6	'renigeid	n. 背教者, 变节者, 脱党者	a. 背弃的, 脱离的, 叛徒的	vi. 背叛, 背弃, 脱离
-renegades	10	ˈrenɪˌgeɪdz	n. 叛徒, 变节者( renegade的复数形式 )
+renegades	6	ˈrenɪˌgeɪdz	n. 叛徒, 变节者( renegade的复数形式 )
 renegado	10	,reni'^eidәu, -'^ɑ:-	n. <古>=renegade
 renege	6	ri'ni:g	vi. 违例出牌, 食言, 毁约	vt. 否认, 放弃, 拒绝	n. 出牌违例
-reneged	10	rɪˈnɪgd	v. 违约, 食言( renege的过去式和过去分词 )
-reneges	10	rɪˈnɪgz	v. 违约, 食言( renege的第三人称单数 )
-reneging	10	rɪˈnɪgɪŋ	v. 违约, 食言( renege的现在分词 )
+reneged	6	rɪˈnɪgd	v. 违约, 食言( renege的过去式和过去分词 )
+reneges	6	rɪˈnɪgz	v. 违约, 食言( renege的第三人称单数 )
+reneging	6	rɪˈnɪgɪŋ	v. 违约, 食言( renege的现在分词 )	vi. 违例出牌, 食言, 毁约	vt. 否认, 放弃, 拒绝	n. 出牌违例
 renegotiable	10	,ri:ni'^әjʃiәbl	a. 重新谈判的, 重新商议的
 renegotiate	6	.ri:ni'gәuʃieit	vt. 重新谈判
-renegotiated	9	ˈri:niˈɡəuʃi:ˌeitid	v. 重新谈判( renegotiate的过去式和过去分词 )
-renegotiating	10	ˈri:niˈɡəuʃi:ˌeitɪŋ	v. 重新谈判( renegotiate的现在分词 )
+renegotiated	6	ˈri:niˈɡəuʃi:ˌeitid	v. 重新谈判( renegotiate的过去式和过去分词 )
+renegotiating	6	ˈri:niˈɡəuʃi:ˌeitɪŋ	v. 重新谈判( renegotiate的现在分词 )
 renegotiation	8		[经] 重议价
 renegue	10	ri'ni:g	vi. 违例出牌, 食言, 毁约	vt. 否认, 放弃, 拒绝	n. 出牌违例
 renerve	10	ri:'nә:v	v. 重新振作, 恢复勇气(精力)
 renette	10	re'net	n. 腺肾管(线虫的单细胞排泄管)
 renew	4	ri'nju:	vt. 使更新, 使恢复, 复兴, 修补, 补充, 继续, 重订, 重申, 续借	vi. 更新, 重新开始
 renewable	5	ri'nju(:)әbl	a. 可更新的, 可恢复的, 可继续的, 可换新的, 可重复的, 可重说的	[计] 可更新, 可再生的
-renewables	7	rɪ'nuəblz	n. 可继续的, 可续订的( renewable的名词复数 )
+renewables	5	rɪ'nuəblz	n. 可继续的, 可续订的( renewable的名词复数 )
 renewal	4	ri'nju:әl	n. 更新, 革新, 复兴, 恢复, 修补, 补充, 继续, 重订, 重申, 续借	[经] 更新, 换新, 重申
-renewals	10	rɪn'ju:əlz	n. 重建( renewal的复数形式 ); 更新; 重生; 合同的续订
+renewals	4	rɪn'ju:əlz	n. 重建( renewal的复数形式 ); 更新; 重生; 合同的续订
 renewed	4	ri'nju:d	a. 复兴的；更新的；重建的
 renewedly	10	- 'nju: idli	adv. 重新,再度
-renews	10	riˈnju:z	v. （使）复原, （使）更新, 赋予新的生命和活力( renew的第三人称单数 ); 重新开始; 继续; 补充
+renews	4	riˈnju:z	v. （使）复原, （使）更新, 赋予新的生命和活力( renew的第三人称单数 ); 重新开始; 继续; 补充
 renfrew	8	'renfru:	n. 伦弗鲁（英国一城市）
 renfrewshire	9	'renfru:ʃiә(r)	伦弗鲁郡[英国苏格兰原郡名]
 rengue	10	'reŋ^ei	菲律宾粗布
@@ -4637,14 +4637,14 @@ renomination	9	.ri:nɒmi'neiʃәn	n. 再提名, 提名...连任
 renormalization	9	'ri:nɔ:mәlai'zeiʃәn	n. [物] 重正化
 renosine	10	'renәsi:n	肾核蛋白
 renounce	5	ri'nauns	vt. 拒绝, 放弃, 否认, 垫牌	vi. 垫牌, 声明放弃权利	n. 垫牌
-renounced	10	riˈnaunst	v. 声明放弃( renounce的过去式和过去分词 ); 宣布放弃; 宣布与…决裂; 宣布摒弃
+renounced	5	riˈnaunst	v. 声明放弃( renounce的过去式和过去分词 ); 宣布放弃; 宣布与…决裂; 宣布摒弃
 renouncement	10	rɪ'naʊnsmənt	n. 否认, 拒绝
-renounces	10	riˈnaunsiz	v. 声明放弃( renounce的第三人称单数 ); 宣布放弃; 宣布与…决裂; 宣布摒弃
-renouncing	10	riˈnaunsɪŋ	v. 声明放弃( renounce的现在分词 ); 宣布放弃; 宣布与…决裂; 宣布摒弃
+renounces	5	riˈnaunsiz	v. 声明放弃( renounce的第三人称单数 ); 宣布放弃; 宣布与…决裂; 宣布摒弃
+renouncing	5	riˈnaunsɪŋ	v. 声明放弃( renounce的现在分词 ); 宣布放弃; 宣布与…决裂; 宣布摒弃
 renovate	5	'renәuveit	vt. 更新, 革新, 刷新, 修复, 使恢复活力
-renovated	7	ˈrenəveitid	v. 翻新, 修复, 整修( renovate的过去式和过去分词 )
-renovates	10	ˈrenəveits	v. 翻新, 修复, 整修( renovate的第三人称单数 )
-renovating	10	'renəveɪtɪŋ	v. 翻新, 修复, 整修( renovate的现在分词 )
+renovated	5	ˈrenəveitid	v. 翻新, 修复, 整修( renovate的过去式和过去分词 )
+renovates	5	ˈrenəveits	v. 翻新, 修复, 整修( renovate的第三人称单数 )
+renovating	5	'renəveɪtɪŋ	v. 翻新, 修复, 整修( renovate的现在分词 )
 renovation	5	.renәu'veiʃәn	n. 革新, 刷新, 修理	[化] 改建
 renovator	9	'renәuveitә	n. 革新者, 刷新者, 修理者
 renown	7	ri'naun	n. 名声, 声望	vt. 使有声望
@@ -4664,13 +4664,13 @@ rental collection	4		（图书馆的）收费出借图书处
 rental library	4	ˈrentl ˈlaibrəri	n. 收费图书馆, 出租店
 rentalsman	10	'rentәlzmæn	n. <加拿大>租金监督官[仿ombudsman]
 rente	10	rɑ:t	n. 每年的收入, 年金, 岁入	[经] 年金, 统一公债券的年息
-rented	5		a. 租用的
+rented	3		a. 租用的
 renter	6	'rentә	n. 承租人, 佃户, 出租人	[经] 租赁人, 租户, 出租人
 rentered	10	'rentə	n. 承租人；租户；佃户；出租人；房东；地主
 renterer	10	'rentə	n. 承租人；租户；佃户；出租人；房东；地主
 rentering	10	'rentə	n. 承租人；租户；佃户；出租人；房东；地主
 rentier	8	'rɔntiei	n. 靠股息生活的人,靠收租生活的人,<贬>食利者
-renting	9		v. 租用；出租（rent的ing形式）
+renting	3		v. 租用；出租（rent的ing形式）
 renton	8		n. (Renton)人名；(英)伦顿
 renumber	9	ri:'nʌmbә	vt. 重编号
 renumerate	10	ri:'nju:mәreit	v. 再数, 再列举
@@ -4685,38 +4685,38 @@ reoccupation	9	ri:ɒkjʊ'peɪʃən	n. 再占领, 收复
 reoccupy	9	.ri:'ɒkjupai	vt. 再占领, 收复, 使再从事	[法] 再占领, 收回, 再用
 reoccur	8		vi. 重新发生, 重新出现
 reoccurrence	9		重现	复发
-reoccurring	9		(reoccur 的现在分词) vi. 重新发生, 重新出现
+reoccurring	8		(reoccur 的现在分词) vi. 重新发生, 重新出现
 reodorant	10	ri:ә'dɔ:rәnt	再香剂, 芳香剂
 reoffer	10	ri:'ɔfә(r);-'ɔ:fә(r)	v. 再提供, 再供应, 再开始, 再讨论
 reopen	4	.ri:'әupәn	v. 重开, 再开始, 再开
-reopened	9	ri:ˈəʊpənd	v. 重新开始( reopen的过去式和过去分词 ); 再开; 揭旧疮疤; 重提伤心事
+reopened	4	ri:ˈəʊpənd	v. 重新开始( reopen的过去式和过去分词 ); 再开; 揭旧疮疤; 重提伤心事
 reopener	10	ri':əʊpənər	n. （合同中的）重新协商条款
-reopening	7	ri:ˈəʊpənɪŋ	v. 重新开始( reopen的现在分词 ); 再开; 揭旧疮疤; 重提伤心事
-reopens	10	ri:ˈəʊpənz	v. 重新开始( reopen的第三人称单数 ); 再开; 揭旧疮疤; 重提伤心事
+reopening	4	ri:ˈəʊpənɪŋ	v. 重新开始( reopen的现在分词 ); 再开; 揭旧疮疤; 重提伤心事
+reopens	4	ri:ˈəʊpənz	v. 重新开始( reopen的第三人称单数 ); 再开; 揭旧疮疤; 重提伤心事
 reoperation	10	repə'reɪʃn	再手术
 reoppose	10	,ri:ә'pәjz	v. 再反对, 再反抗
 reorder	7	.ri:'ɒ:dә	vt. 重新安排, 再定购, 重新排序	vi. 再定购	n. 再定购	[计] 重新排序
-reordered	10	ˈri:ˈɔ:dəd	v. 再订购, 重新安排, 重新排序( reorder的过去式和过去分词 )
-reordering	8	ri':ɔ:dərɪŋ	v. 再订购, 重新安排, 重新排序( reorder的现在分词 )
-reorders	10	ˈri:ˈɔ:dəz	v. 再订购, 重新安排, 重新排序( reorder的第三人称单数 )
+reordered	7	ˈri:ˈɔ:dəd	v. 再订购, 重新安排, 重新排序( reorder的过去式和过去分词 )
+reordering	7	ri':ɔ:dərɪŋ	v. 再订购, 重新安排, 重新排序( reorder的现在分词 )
+reorders	7	ˈri:ˈɔ:dəz	v. 再订购, 重新安排, 重新排序( reorder的第三人称单数 )
 reorganisation	5	'ri:,ɔ:gənai'zeiʃən	n. 重组（等于reorganization）
 reorganise	6		vi.vt. 改组, 改革, 整顿, 整编, 改编
-reorganised	9		vt.,vi. reorganise的变形
+reorganised	6		vt.,vi. reorganise的变形
 reorganization	5	'ri:,ɔ:^әnai'zeiʃәn	n. 改组, 再编制, 改造	[医] 再机化, 组织再生
-reorganizations	10	ri:ˌɔ:gənɪˈzeɪʃənz	n. 改组( reorganization的复数形式 ); 改编; 重新制定; 整顿
+reorganizations	5	ri:ˌɔ:gənɪˈzeɪʃənz	n. 改组( reorganization的复数形式 ); 改编; 重新制定; 整顿
 reorganize	5	.ri:'ɒ:gәnaiz	v. 改组, 再编制, 改造
-reorganized	8	ri:ˈɔ:gəˌnaɪzd	v. 改组, 改编, 整顿( reorganize的过去式和过去分词 )
-reorganizes	10	ri:ˈɔ:gəˌnaɪziz	v. 改组, 改编, 整顿( reorganize的第三人称单数 )
-reorganizing	10	ri:ˈɔ:gəˌnaɪzɪŋ	v. 改组, 改编, 整顿( reorganize的现在分词 )
+reorganized	5	ri:ˈɔ:gəˌnaɪzd	v. 改组, 改编, 整顿( reorganize的过去式和过去分词 )
+reorganizes	5	ri:ˈɔ:gəˌnaɪziz	v. 改组, 改编, 整顿( reorganize的第三人称单数 )
+reorganizing	5	ri:ˈɔ:gəˌnaɪzɪŋ	v. 改组, 改编, 整顿( reorganize的现在分词 )
 reorient	8	.ri:'ɒ:rient	vt. 使适应, 再调整
 reorientate	9	.ri:'ɒ:rienteit	vt. 使重定向
-reorientated	10	,ri:'ɔ:rienteit, -'əu-	vt. 使重定向
-reorientates	10	,ri:'ɔ:rienteit, -'əu-	vt. 使重定向
-reorientating	10	,ri:'ɔ:rienteit, -'əu-	vt. 使重定向
+reorientated	9	,ri:'ɔ:rienteit, -'əu-	vt. 使重定向
+reorientates	9	,ri:'ɔ:rienteit, -'əu-	vt. 使重定向
+reorientating	9	,ri:'ɔ:rienteit, -'əu-	vt. 使重定向
 reorientation	8	'ri:,ɔrien'teiʃәn	n. 再定位
-reoriented	10	ˈri:ˈɔ:rientid	v. 使适应, 再教育( reorient的过去式和过去分词 )
-reorienting	10	ˈri:ˈɔ:rientɪŋ	v. 使适应, 再教育( reorient的现在分词 )
-reorients	10	ˈri:ˈɔ:rients	v. 使适应, 再教育( reorient的第三人称单数 )
+reoriented	8	ˈri:ˈɔ:rientid	v. 使适应, 再教育( reorient的过去式和过去分词 )
+reorienting	8	ˈri:ˈɔ:rientɪŋ	v. 使适应, 再教育( reorient的现在分词 )
+reorients	8	ˈri:ˈɔ:rients	v. 使适应, 再教育( reorient的第三人称单数 )
 reovirion	10	,ri:әu'vaiәriɔn	新病毒颗粒
 reoxidize	10	'ri:'ɔksidaiz	再氧化
 rep	4	rep	n. 棱纹平布, 浪荡子, 名声	[化] 物理伦琴当量
@@ -4725,25 +4725,25 @@ rep.	7		[医] 重复, 再配
 repacify	10	ri:'pæsifai	v. 再平息, 再安抚
 repack	9	re'pæk	n. 重新打包, 重新装箱
 repackage	7	ri:'pækidʒ	vt. 重新包装
-repackaged	9	riˈpækidʒd	v. 重新包装( repackage的过去式和过去分词 )
-repackaging	9	riˈpækidʒɪŋ	v. 重新包装( repackage的现在分词 )
+repackaged	7	riˈpækidʒd	v. 重新包装( repackage的过去式和过去分词 )
+repackaging	7	riˈpækidʒɪŋ	v. 重新包装( repackage的现在分词 )
 repacker	10	ri:'pæk	vt.,vi. 重新装入；重新打包:
-repaid	10	ri:'peid	repay的过去式和过去分词
+repaid	4	ri:'peid	repay的过去式和过去分词	v. 偿还, 报答, 报复
 repaint	7	ri:'peint	v. 重漆, 重画	[计] 重新绘制
-repainted	10	ri:ˈpeɪntid	v. 再次（重新）油漆, 再次（重新）画( repaint的过去式和过去分词 ); 恢复…原来的色彩
-repainting	10	ri:'peɪntɪŋ	v. 再次（重新）油漆, 再次（重新）画( repaint的现在分词 ); 恢复…原来的色彩
+repainted	7	ri:ˈpeɪntid	v. 再次（重新）油漆, 再次（重新）画( repaint的过去式和过去分词 ); 恢复…原来的色彩
+repainting	7	ri:'peɪntɪŋ	v. 再次（重新）油漆, 再次（重新）画( repaint的现在分词 ); 恢复…原来的色彩
 repair	3	ri'pєә	n. 修理, 补救, 修复	vt. 修理, 修补, 补救, 恢复, 补偿	vi. 修理, 修补, 补救, 恢复, 去, 常去, 集合
 repair injury	3		赔偿损害费
 repair shed	4	riˈpɛə ʃed	修理棚，修车棚
 repair to	3		常去…,依靠…,求助于…
 repairable	9	ri'pєәrәbl	a. 可修理的, 可赔偿的, 可挽回的	[机] 可修理的
-repaired	8	riˈpɛəd	v. 纠正( repair的过去式和过去分词 ); 补救
+repaired	3	riˈpɛəd	v. 纠正( repair的过去式和过去分词 ); 补救
 repairer	7		n. 修补者, 修理者
 repairman	7	ri'pєәmæn	n. 修理工
-repairmen	10	men	n. 修补；纠正；修理
+repairmen	7	men	n. 修补；纠正；修理
 repairment	10	re'peəmənt	n. 修理, 修补, 纠正
 repairperson	10	[ri'pεə,pəsən]	n. 修理工
-repairs	8		n. 备件；修理；修理费；修理工作（repair的复数形式）
+repairs	3		n. 备件；修理；修理费；修理工作（repair的复数形式）
 repandinine	10	ri'pændini:n	瑞潘定宁(生物碱)
 repaper	10	'ri:'peipә	v. 重新用纸裱贴, 用纸重新包
 reparable	8	'repәrәbl	a. 可修缮的, 可赔偿的, 可补偿的	[法] 可修补的, 可补救的, 可纠正的
@@ -4761,37 +4761,37 @@ repassage	10	-'pæsidʒ	n. 再经过, 再通过
 repast	8	ri'pɑ:st	n. 餐, 就餐	vi. 享用, 就餐
 repaster	10	rɪ'pɑːst	n. 餐；宴；饮食；[古语]就餐；就餐时间	vi. [罕用语]就餐；设宴
 repasteurization	10	'ri:pæstәrai'zeiʃәn	再消毒, 二次巴氏杀菌
-repasts	10	riˈpɑ:sts	n. 餐( repast的复数形式 )
+repasts	8	riˈpɑ:sts	n. 餐( repast的复数形式 )	n. 餐, 就餐	vi. 享用, 就餐
 repat	10	ri:'pæt	n. <口>被遣返回国者, 遣返回国
 repatriate	7	ri:'pætrieit	vt. 把...遣返	vi. 回国	n. 被遣返回国者
-repatriated	9	ri:ˈpeɪtri:ˌeɪtid	v. 把（某人）遣送回国, 遣返( repatriate的过去式和过去分词 )
-repatriates	10	ri:ˈpeɪtri:ˌeɪts	n. 把（某人）遣送回国, 遣返( repatriate的名词复数 )	v. 把（某人）遣送回国, 遣返( repatriate的第三人称单数 )
-repatriating	10	ri:ˈpeɪtri:ˌeɪtɪŋ	v. 把（某人）遣送回国, 遣返( repatriate的现在分词 )
+repatriated	7	ri:ˈpeɪtri:ˌeɪtid	v. 把（某人）遣送回国, 遣返( repatriate的过去式和过去分词 )
+repatriates	7	ri:ˈpeɪtri:ˌeɪts	n. 把（某人）遣送回国, 遣返( repatriate的名词复数 )	v. 把（某人）遣送回国, 遣返( repatriate的第三人称单数 )
+repatriating	7	ri:ˈpeɪtri:ˌeɪtɪŋ	v. 把（某人）遣送回国, 遣返( repatriate的现在分词 )
 repatriation	5	.ri:pætri'eiʃәn	n. 遣送回国	[经] 汇回本国
 repave	10	ri:'peiv	vt.再铺, 重新铺砌
 repay	4	ri'pei	v. 偿还, 报答, 报复
 repay an obligation	4		报恩
 repayable	8	ri'peiәbl	a. 可偿还的, 该付还的, 可报恩的, 应报复的
-repaying	10	ri:ˈpeiŋ	v. 偿还( repay的现在分词 ); 付还; 报答; 酬报
+repaying	4	ri:ˈpeiŋ	v. 偿还( repay的现在分词 ); 付还; 报答; 酬报
 repayment	4	ri'peimәnt	n. 付还, 偿还, 报复, 付还的钱	[经] 偿还, 付还
 repayment mortgage	4		固定偿还期按揭
-repayments	10	ri:ˈpeimənts	n. 偿还, 报答, 偿付的钱物( repayment的复数形式 )
-repays	10	ri:ˈpeiz	v. 偿还( repay的第三人称单数 ); 付还; 报答; 酬报
+repayments	4	ri:ˈpeimənts	n. 偿还, 报答, 偿付的钱物( repayment的复数形式 )
+repays	4	ri:ˈpeiz	v. 偿还( repay的第三人称单数 ); 付还; 报答; 酬报
 repeal	5	ri'pi:l	n. 废止, 撤消	vt. 废止, 撤消, 放弃
-repealed	10	riˈpi:ld	v. 撤销, 废除( repeal的过去式和过去分词 )
+repealed	5	riˈpi:ld	v. 撤销, 废除( repeal的过去式和过去分词 )
 repealer	10	ri'pi:lә(r)	n. 撤销者, 废除者
-repealing	10	riˈpi:lɪŋ	v. 撤销, 废除( repeal的现在分词 )
-repeals	10	riˈpi:lz	n. 撤销, 废除( repeal的名词复数 )	v. 撤销, 废除( repeal的第三人称单数 )
+repealing	5	riˈpi:lɪŋ	v. 撤销, 废除( repeal的现在分词 )	n. 废止, 撤消	vt. 废止, 撤消, 放弃
+repeals	5	riˈpi:lz	n. 撤销, 废除( repeal的名词复数 )	v. 撤销, 废除( repeal的第三人称单数 )
 repeat	2	ri'pi:t	n. 重复, 反复	vt. 重做, 重复, 复述, 使再现, 复制	vi. 重复	[计] 重复
 repeat after	2		跟朗读
 repeat oneself	5		重说自己说的话
 repeatability	8		[计] 可重复性, 再现性	[化] 实验室内复验性; 重复性
 repeatable	8	ri'pi: tәbl	[计] 可重复的
-repeated	4	ri'pi:tid	a. 重复的, 再三的	[法] 反复的, 再三的, 屡次的
+repeated	2	ri'pi:tid	a. 重复的, 再三的	[法] 反复的, 再三的, 屡次的
 repeatedly	3	ri'pi:tidli	adv. 重复地, 再三地
 repeater	8	ri'pi:tә	n. 重复做的人, 背诵者, 循环小数	[计] 中继器; 增音器
-repeating	6	ri'pi:tiŋ	a. 重复的；循环的；反复的
-repeats	10	riˈpi:ts	n. （节目）重演( repeat的名词复数 )	v. 重做( repeat的第三人称单数 ); 复述; 重说; 重复发生
+repeating	2	ri'pi:tiŋ	a. 重复的；循环的；反复的
+repeats	2	riˈpi:ts	n. （节目）重演( repeat的名词复数 )	v. 重做( repeat的第三人称单数 ); 复述; 重说; 重复发生
 repechage	10	rә,pe'ʃɑ:ʒ	<法> n.(赛艇和击剑等运动的)补充赛
 repeftal	10	,ri'peftәl	邻苯二甲酸二甲酯
 repel	6	ri'pel	vt. 逐退, 抵制, 使厌恶, 抗御	vi. 使厌恶, 相互排斥
@@ -4801,21 +4801,21 @@ repellence	10	ri'pelәns	n. 抵抗性, 排斥性, 反击性
 repellency	9	ri'pelәnsi	n. 抵抗性, 排斥性	[机] 斥水性
 repellent	7	ri'pelәnt	a. 抵抗的, 排斥的, 令人讨厌的, 防水的	n. 防水布, 防护剂
 repellently	10	ri'pelənt	adv. repellent（击退的, 逐回的, 排斥的；具有排斥力者）的变形
-repellents	10	rɪˈpelənts	n. 驱虫剂( repellent的复数形式 ); 防水剂
-repelling	10	riˈpelɪŋ	v. 击退( repel的现在分词 ); 使厌恶; 排斥; 推开
-repels	10	riˈpelz	v. 击退( repel的第三人称单数 ); 使厌恶; 排斥; 推开
+repellents	7	rɪˈpelənts	n. 驱虫剂( repellent的复数形式 ); 防水剂
+repelling	6	riˈpelɪŋ	v. 击退( repel的现在分词 ); 使厌恶; 排斥; 推开
+repels	6	riˈpelz	v. 击退( repel的第三人称单数 ); 使厌恶; 排斥; 推开
 repent	6	ri'pent	vi. 后悔, 懊悔, 忏悔	vt. 后悔	a. 匍匐生根的
 repentance	7	ri'pentәns	n. 后悔, 悔改	[法] 悔改, 悔悟, 后悔
 repentant	8	ri'pentәnt	a. 后悔的, 悔改的
 repentantly	10	rɪ'pentəntlɪ	adv. 后悔地, 悔悟地
-repented	10	rɪˈpentid	v. 对（自己的所为）感到懊悔或忏悔( repent的过去式和过去分词 )
-repenting	10	rɪˈpentɪŋ	v. 对（自己的所为）感到懊悔或忏悔( repent的现在分词 )
+repented	6	rɪˈpentid	v. 对（自己的所为）感到懊悔或忏悔( repent的过去式和过去分词 )
+repenting	6	rɪˈpentɪŋ	v. 对（自己的所为）感到懊悔或忏悔( repent的现在分词 )
 repently	10	riˊpentli	adv. 忏悔地
-repents	10	rɪˈpents	v. 对（自己的所为）感到懊悔或忏悔( repent的第三人称单数 )
+repents	6	rɪˈpents	v. 对（自己的所为）感到懊悔或忏悔( repent的第三人称单数 )
 repeople	10	ri:'pi:pl	vt. 使人重新住入
 repercolation	10	ri:,pә:kә'leiʃәn	再渗滤或重新渗滤
 repercussion	5	.ri:pә'kʌʃәn	n. 弹回, 反响, 反射	[医] 消退[法], 消肿[法], 浮动诊胎法
-repercussions	10	ri:pə(:)'kʌʃəns	n. 后果, 反响( repercussion的复数形式 ); 余波
+repercussions	5	ri:pə(:)'kʌʃəns	n. 后果, 反响( repercussion的复数形式 ); 余波
 repertoire	5	'repәtwɑ:	n. 全部剧目, 全部技能, 全部节目, 全部作品
 repertory	6	'repәtәri	n. 仓库, 库存, 储备, 保留剧目轮演
 reperusal	10	repə'ru:zl	n. 再读, 重新细读
@@ -4826,7 +4826,7 @@ repetition	4	.repi'tiʃәn	n. 重复, 背诵, 循环, 复制品, 副本	[机] �
 repetitional	10	repɪ'tɪʃənl	a. 重复的
 repetitionary	10	repɪ'tɪʃənərɪ	a. 反复的, 重复的
 repetitioner	10	repɪ'tɪʃ(ə)n	n. 重复(如重说、重做等)；反复(如反复说、反复做等)；仿制；复制；复制品；副本
-repetitions	10	repɪ'tɪʃnz	n. 重复( repetition的复数形式 ); 反复; 复制品; 副本
+repetitions	4	repɪ'tɪʃnz	n. 重复( repetition的复数形式 ); 反复; 复制品; 副本
 repetitious	8	.repi'tiʃәs	a. 多次反复的, 重复的, 反复性的
 repetitiously	10	,repi'tiʃəsli	adv. 重复地；多次反复地
 repetitiousness	10	repiˊtiʃәnsnis	n. 反覆;重复
@@ -4835,20 +4835,20 @@ repetitively	9	ri'pitətivli	adv. 重复地
 repetitiveness	9	rɪ'petətɪvnəs	重复性
 rephosphoration	10	,ri:fɔsfә'reiʃәn	回磷
 rephrase	7	ri:'freiz	vt. 改述, 改撰
-rephrased	10	ri:ˈfreizd	v. 改述, 改撰( rephrase的过去式和过去分词 )
-rephrases	10	ri:ˈfreiziz	v. 改述, 改撰( rephrase的第三人称单数 )
-rephrasing	10	ri:ˈfreizɪŋ	v. 改述, 改撰( rephrase的现在分词 )
+rephrased	7	ri:ˈfreizd	v. 改述, 改撰( rephrase的过去式和过去分词 )
+rephrases	7	ri:ˈfreiziz	v. 改述, 改撰( rephrase的第三人称单数 )
+rephrasing	7	ri:ˈfreizɪŋ	v. 改述, 改撰( rephrase的现在分词 )
 repine	8	ri'pain	vi. 抱怨, 发牢骚, 向往
-repined	10	rɪˈpaɪnd	v. 苦恼, 埋怨( repine的过去式和过去分词 )
-repines	10	rɪˈpaɪnz	v. 苦恼, 埋怨( repine的第三人称单数 )
-repining	10	rɪˈpaɪnɪŋ	v. 苦恼, 埋怨( repine的现在分词 )
+repined	8	rɪˈpaɪnd	v. 苦恼, 埋怨( repine的过去式和过去分词 )
+repines	8	rɪˈpaɪnz	v. 苦恼, 埋怨( repine的第三人称单数 )
+repining	8	rɪˈpaɪnɪŋ	v. 苦恼, 埋怨( repine的现在分词 )	vi. 抱怨, 发牢骚, 向往
 repique	10	,ri:'pi:k	[牌]n.(皮克牌戏中)先赢30分的胜局
 replace	1	ri'pleis	vt. 代替, 替换, 放回, 归还	[计] 替换; DOS外部命令:取代或更新文件
 replace all	1		全部替换
 replace by	1		取代, 以...代替
 replaceability	10	rɪpleɪsə'bɪlɪtɪ	更换性, 可代换性, 替换性
 replaceable	7	ri'pleisәbl	a. 可替换的, 可代替的, 可放在原处的	[法] 可归原处的, 可替换的, 可撤换的
-replaced	9		v. 取代；替换；放回（replace的过去分词）
+replaced	1		v. 取代；替换；放回（replace的过去分词）
 replacement	3	ri'pleismәnt	n. 归还, 更换, 代替者	[医] 复位, 置换
 replacement set	3	riˈpleismənt set	替换集
 replacive	10	ri'pleisiv	a. & n.[语](内部)替换的(词素)
@@ -4856,23 +4856,23 @@ replamineform	10	,replә'mi:nfɔ:m	n. (陶瓷、金属或聚合材料的)有机�
 replan	9	ri:'plæn	vt. 再计划, 重新计划
 replant	7	.ri:'plɑ:nt	vt. 改种, 在...再植, 使移居
 replantation	10	-plɑ:n'teiʃәn	n. 重新种植,[医]再植
-replanted	10	ˈri:ˈplɑ:ntid	v. 再植( replant的过去式和过去分词 ); 改种; 移（民）; 使复位
-replanting	9	ri:p'lɑ:ntɪŋ	v. 再植( replant的现在分词 ); 改种; 移（民）; 使复位
+replanted	7	ˈri:ˈplɑ:ntid	v. 再植( replant的过去式和过去分词 ); 改种; 移（民）; 使复位
+replanting	7	ri:p'lɑ:ntɪŋ	v. 再植( replant的现在分词 ); 改种; 移（民）; 使复位
 replants	10	ˈri:ˈplɑ:nts	v. 再植( replant的第三人称单数 ); 改种; 移（民）; 使复位
 replating	10	ri'pleitiŋ	金属堆焊, 金属焊补
 replay	5	.ri:'plei	vt. 重新比赛, 重演	n. 重赛
-replayed	10	ri:ˈpleɪd	v. 重播, 重放( replay的过去式和过去分词 )
-replaying	10	ri:ˈpleɪŋ	v. 重播, 重放( replay的现在分词 )
-replays	10	ri:ˈpleɪz	n. 重播, 重放( replay的名词复数 )	v. 重播, 重放( replay的第三人称单数 )
+replayed	5	ri:ˈpleɪd	v. 重播, 重放( replay的过去式和过去分词 )
+replaying	5	ri:ˈpleɪŋ	v. 重播, 重放( replay的现在分词 )	vt. 重新比赛, 重演	n. 重赛
+replays	5	ri:ˈpleɪz	n. 重播, 重放( replay的名词复数 )	v. 重播, 重放( replay的第三人称单数 )
 replead	10	ri:'pli:d	v. [律](为…)再辩护,(就…)作第二次答辩
 repleader	10	ri:'pli:dә	n. 第二次答辩
 repleading	10	ri:'pli:d	v. 为…再辩护；再申诉
 repled	10	ri:'pled	vbl.replead的过去式和过去分词
 replenish	6	ri'pleniʃ	vt. 把...重新补足, 把...再装满	vi. 被再装满, 充满
-replenished	9	rɪ'plenɪʃt	v. 补充( replenish的过去式和过去分词 ); 重新装满
+replenished	6	rɪ'plenɪʃt	v. 补充( replenish的过去式和过去分词 ); 重新装满
 replenisher	10	ri'pleniʃә(r)	n. 补充者, 补充物, 显象剂, 显影剂	[医] 显影液再生剂
-replenishes	10	rɪˈplenɪʃiz	v. 补充( replenish的第三人称单数 ); 重新装满
-replenishing	10	rɪ'plɛnɪʃ	再充电
+replenishes	6	rɪˈplenɪʃiz	v. 补充( replenish的第三人称单数 ); 重新装满
+replenishing	6	rɪ'plɛnɪʃ	再充电
 replenishment	8	rɪ'plenɪʃmənt	n. 补给, 补充
 replete	6	ri'pli:t	a. 装满的, 充满的, 充实的, 吃饱的
 repletion	10	ri'pli:ʃәn	n. 充满, 塞满, 饱食	[医] 充实, 充满
@@ -4885,11 +4885,11 @@ replicability	10	,replikә'bilәti	n. 可复制性,复现性
 replicable	9	'replikәbl	[化] 能重现的
 replicant	9		[电影]复制杀人魔
 replicar	10	'replikɑ:(r)	n. (配有新式发动机和其他机械零件的)老式汽车复制品
-replicas	10	ˈreplɪkəz	n. 复制品( replica的复数形式 )
+replicas	5	ˈreplɪkəz	n. 复制品( replica的复数形式 )	n. 复制品	[计] 目录分区复制
 replicate	4	'replikeit	vt. 折叠, 折转, 复制	n. 复现试验, 复制品, 高八度音	a. 复现的, 复制的, 折转的, 弯回的
-replicated	9	ˈreplɪˌkeɪtid	v. 复制( replicate的过去式和过去分词 ); 重复; 再造; 再生
-replicates	10	ˈreplɪˌkeɪts	v. 复制( replicate的第三人称单数 ); 重复; 再造; 再生
-replicating	10	ˈreplɪˌkeɪtɪŋ	v. 复制( replicate的现在分词 ); 重复; 再造; 再生
+replicated	4	ˈreplɪˌkeɪtid	v. 复制( replicate的过去式和过去分词 ); 重复; 再造; 再生
+replicates	4	ˈreplɪˌkeɪts	v. 复制( replicate的第三人称单数 ); 重复; 再造; 再生
+replicating	4	ˈreplɪˌkeɪtɪŋ	v. 复制( replicate的现在分词 ); 重复; 再造; 再生
 replication	6	.repli'keiʃәn	n. 回答, 反响, 复制, 第二次答辩, 折转, 弯回	[化] 复制
 replicative	10	'replikeitiv	a. 重复的,复制的
 replicator	8		[计] 重复符	[化] 复制基因
@@ -4903,12 +4903,12 @@ reply to	2		回答
 reply to all	2		全部答复
 reply-paid	10	rɪp'laɪp'eɪd	a. （电报）回报费用已付的, （明信片等）回邮邮资已付的
 replyer	10	rɪ'plaɪ	vi. 回答, 答复(常与 to 连用)：；(以行动)做出反应；报复：	vt. 回答, 答复：	n. 回答, 答复；反应；报复(行动)
-replying	10	riˈplaiŋ	v. [法律]（原告对被告）答辩( reply的现在分词 ); 反响; 作答; （以行动）做出反应
+replying	2	riˈplaiŋ	v. [法律]（原告对被告）答辩( reply的现在分词 ); 反响; 作答; （以行动）做出反应
 repo	8	'ri:pәu	n. 购回债券（等于repurchase agreement）
 repoint	9	.ri:'pɒint	vt. 重新嵌(缝)
-repointed	10	,ri:'pɔint	vt. 重嵌, 重嵌灰缝
-repointing	10	ri:'pɔɪntɪŋ	重勾缝; 重勾灰缝; 重嵌灰缝; 重新勾缝
-repoints	10	,ri:'pɔint	vt. 重嵌, 重嵌灰缝
+repointed	9	,ri:'pɔint	vt. 重嵌, 重嵌灰缝
+repointing	9	ri:'pɔɪntɪŋ	重勾缝; 重勾灰缝; 重嵌灰缝; 重新勾缝
+repoints	9	,ri:'pɔint	vt. 重嵌, 重嵌灰缝
 repolarization	10	'ri:pәulәrai'zeiʃәn	复极化, 恢复极化
 repolarize	10	ri:'pəʊləraɪz	再极化
 repolish	10	ri:'pɔliʃ	v. 再磨光, 再润饰
@@ -4927,54 +4927,54 @@ report sick	2		去医生处治病, 告病不能工作, 装病告假
 report stage	1		报告阶段；（法案等的）审议阶段
 reportable	9	ri'pɒ:tәbl	a. 可报告的, 值得报告的
 reportage	8	.repɒ:'tɑ:ʒ	n. 新闻报道, 报告文学
-reported	4	ri'pɔ:tid	a. 报告的；据报道的
-reported question	4		n. 间接疑问句
-reported speech	4	riˈpɔ:tid spi:tʃ	n. 间接引语
+reported	1	ri'pɔ:tid	a. 报告的；据报道的
+reported question	1		n. 间接疑问句
+reported speech	2	riˈpɔ:tid spi:tʃ	n. 间接引语
 reportedly	4	ri'pɒ:tidli	adv. 根据传说, 根据传闻, 据报道
 reporter	2	ri'pɒ:tә	n. 记者, 报告者	[化] 指示器
 reporterette	10	riˌpɔ:təˈret	n. （年轻的）女记者
-reporters	10	riˈpɔ:təz	n. 记者( reporter的复数形式 )
-reporting	3	ri'pɒ:tiŋ	n. 报道	[经] 报告, 汇报
+reporters	2	riˈpɔ:təz	n. 记者( reporter的复数形式 )	n. 记者, 报告者	[化] 指示器
+reporting	1	ri'pɒ:tiŋ	n. 报道	[经] 报告, 汇报
 reportorial	8	.repә'tɒ:riәl	a. 记者的, 报道的
-reports	8		n. 报表；专题；报告（report的复数）
+reports	1		n. 报表；专题；报告（report的复数）	n. 报告, 报道, 传说, 案情报告, 爆炸声, 成绩单	vt. 报告, 汇报, 转述, 报道, 揭发, 使报到	vi. 报告, 写报道, 报到
 reposal	10	ri'pәuzl	n. 憩息, 寄托, 安放, 信赖, 信用	[化] 双环辛巴比妥
 repose	7	ri'pәuz	n. 休息, 睡眠, 静止	vt. 使休息, 寄托于	vi. 休息, 长眠, 静卧, 座落, 依靠, 信赖
-reposed	10	rɪˈpəʊzd	v. 将（手臂等）靠在某人（某物）上( repose的过去式和过去分词 )
+reposed	7	rɪˈpəʊzd	v. 将（手臂等）靠在某人（某物）上( repose的过去式和过去分词 )
 reposeful	10	ri'pәuzful	a. 平稳的, 恬适的
 reposefully	10	riˊpouzfuli	adv. 平静地
-reposes	10	rɪˈpəʊziz	v. 将（手臂等）靠在某人（某物）上( repose的第三人称单数 )
-reposing	10	rɪˈpəʊzɪŋ	v. 将（手臂等）靠在某人（某物）上( repose的现在分词 )
+reposes	7	rɪˈpəʊziz	v. 将（手臂等）靠在某人（某物）上( repose的第三人称单数 )
+reposing	7	rɪˈpəʊzɪŋ	v. 将（手臂等）靠在某人（某物）上( repose的现在分词 )
 reposit	10	ri'pɒzit	vt. 贮藏, 使复位
 reposited	10	riˈpɔzitid	v. 贮藏, 使复位( reposit的过去式和过去分词 )
 repositing	10	riˈpɔzitɪŋ	v. 贮藏, 使复位( reposit的现在分词 )
 reposition	7	.ripә'ziʃәn	n. 复位, 储藏	vt. 改变...的位置, 使...复位
-repositioned	10	rɪpɒ'zɪtaɪənd	v. 重新配置( reposition的过去式和过去分词 )
-repositioning	8	rɪpə'zɪʃənɪŋ	[医]复位
-repositions	10	ˌri:pəˈziʃənz	v. 重新配置( reposition的第三人称单数 )
-repositories	10	rɪˈpɔzɪˌtɔ:ri:z	n. 存放处( repository的复数形式 ); 仓库; 宝库; 学识渊博的人
+repositioned	7	rɪpɒ'zɪtaɪənd	v. 重新配置( reposition的过去式和过去分词 )
+repositioning	7	rɪpə'zɪʃənɪŋ	[医]复位
+repositions	7	ˌri:pəˈziʃənz	v. 重新配置( reposition的第三人称单数 )
+repositories	5	rɪˈpɔzɪˌtɔ:ri:z	n. 存放处( repository的复数形式 ); 仓库; 宝库; 学识渊博的人
 repositorium	10	ri,pɔzi'tɔ:riәm	n. 放宝物之处
 repository	5	ri'pɔzitәri	n. 贮藏所, 贮物器, 仓库, 博物馆, 店铺, 陈列室, 资源丰富地区, 墓地, 亲信, 知己	[经] 仓库, 栈房, 贮藏所
 repossess	7	.ri:pә'zes	vt. 再拿到手, 取回	[经] 重新获得
-repossessed	9	,ri:pә'zest	a. 被重新占有的, 第二手(旧货)的
-repossesses	10	ˌri:pəˈzesiz	v. 取回, 收回( repossess的第三人称单数 )
-repossessing	10	ˌri:pəˈzesɪŋ	v. 取回, 收回( repossess的现在分词 )
+repossessed	7	,ri:pә'zest	a. 被重新占有的, 第二手(旧货)的
+repossesses	7	ˌri:pəˈzesiz	v. 取回, 收回( repossess的第三人称单数 )
+repossessing	7	ˌri:pəˈzesɪŋ	v. 取回, 收回( repossess的现在分词 )
 repossession	7	.ri:pә'zeʃәn	n. 取回	[经] 重新获得
 repossite	10	'repә,sait	钙磷铁锰矿
 repost	10	ri:'pәust	vt .<主英>重新投寄
 reposting	10	ri'pәjstiŋ	n. 新任命
 repot	9	ri:'pɒt	vt. 把(植物)移植于其他(较大)盆中
-repots	10	ˈri:ˈpɔts	v. 移植( repot的第三人称单数 )
-repotted	10	ˈri:ˈpɔtid	v. 移植( repot的过去式和过去分词 )
-repotting	10	'ri:pɒtɪŋ	v. 移植( repot的现在分词 )
+repots	9	ˈri:ˈpɔts	v. 移植( repot的第三人称单数 )	vt. 把(植物)移植于其他(较大)盆中
+repotted	9	ˈri:ˈpɔtid	v. 移植( repot的过去式和过去分词 )	vt. 把(植物)移植于其他(较大)盆中
+repotting	9	'ri:pɒtɪŋ	v. 移植( repot的现在分词 )	vt. 把(植物)移植于其他(较大)盆中
 repoussage	10	rәpu:'sɑ:ʒ	n. 凸纹饰物
 repousse	10	rə'pu:seɪ	n. 凸纹面, 金属细工的	a. （金属细工）模锻的, 压花（装饰）的
 repower	10	ri:'pauә	vt.再向…提供动力,为(船只、机器)装上新发动机	vi.重新提供动力
 repp	9	rep	n. 一种条花织品
 reprecipitate	10	reprɪ'sɪpɪtət	再沉淀
 reprehend	8	.repri'hend	vt. 申斥, 谴责, 非难
-reprehended	10	ˌreprɪˈhendid	v. <正>斥责, 指摘, 责备( reprehend的过去式和过去分词 )
-reprehending	10	ˌreprɪˈhendɪŋ	v. <正>斥责, 指摘, 责备( reprehend的现在分词 )
-reprehends	10	ˌreprɪˈhendz	v. <正>斥责, 指摘, 责备( reprehend的第三人称单数 )
+reprehended	8	ˌreprɪˈhendid	v. <正>斥责, 指摘, 责备( reprehend的过去式和过去分词 )
+reprehending	8	ˌreprɪˈhendɪŋ	v. <正>斥责, 指摘, 责备( reprehend的现在分词 )
+reprehends	8	ˌreprɪˈhendz	v. <正>斥责, 指摘, 责备( reprehend的第三人称单数 )
 reprehensible	7	.repri'hensәbl	a. 应斥责的, 应该谴责的	[法] 应受严责的, 应受指责的, 应受申斥的
 reprehensibly	10	reprɪ'hensəblɪ	adv. 应受斥责地, 应受责难地
 reprehension	10	.repri'henʃәn	n. 非难, 指责
@@ -4984,24 +4984,24 @@ representability	10	'repri,zentә'bilәti	n. 能被描绘(描述), 可被代表
 representable	9	,repri'zentәbl	a. 能被描绘的, 能上演的, 能被表现的, 能被代表的, 能被描述的
 representation	2	.reprizen'teiʃәn	n. 表示法, 表现, 陈述, 代表	[计] 表示法指定
 representational	6	.reprizen'teiʃәnl	a. 代表的
-representations	10	reprɪzen'teɪʃnz	n. 陈述, 投诉, 抗议; 表现( representation的复数形式 ); 陈述; 表现…的事物; 有代理人
+representations	2	reprɪzen'teɪʃnz	n. 陈述, 投诉, 抗议; 表现( representation的复数形式 ); 陈述; 表现…的事物; 有代理人
 representative	2	.repri'zentәtiv	n. 代表, 众议员, 典型	a. 描写的, 表现的, 代理的, 代表的, 代议制的, 典型的
-representative sampling	4	ˌrepriˈzentətiv ˈsæmplɪŋ	典型抽样
+representative sampling	2	ˌrepriˈzentətiv ˈsæmplɪŋ	典型抽样
 representativeness	8	'reprɪzentətɪvnəs	典型性; 代表性
-representatives	10	reprɪ'zentətɪvz	n. 代表( representative的复数形式 ); 代理人; 典型人物; [常作 R-]（美国）众议院议员
-represented	10	ˌrepriˈzentid	v. 表现( represent的过去式和过去分词 ); 代表; 体现; 作为…的代表
+representatives	2	reprɪ'zentətɪvz	n. 代表( representative的复数形式 ); 代理人; 典型人物; [常作 R-]（美国）众议院议员
+represented	1	ˌrepriˈzentid	v. 表现( represent的过去式和过去分词 ); 代表; 体现; 作为…的代表
 representee	10	,reprizen'ti:	n. [律] 受陈述者
 representer	10	reprɪ'zent	vt. 代表；象征；表示：；描写；描绘；表现：	vi. 代表；代理；提出异议；提出抗议
-representing	8	ˌrepriˈzentɪŋ	v. 表现( represent的现在分词 ); 代表; 体现; 作为…的代表
+representing	1	ˌrepriˈzentɪŋ	v. 表现( represent的现在分词 ); 代表; 体现; 作为…的代表
 representor	10	,repri'zentә(r)	n. [律] 陈述者
-represents	10	ˌrepriˈzents	v. 表现( represent的第三人称单数 ); 代表; 体现; 作为…的代表
+represents	1	ˌrepriˈzents	v. 表现( represent的第三人称单数 ); 代表; 体现; 作为…的代表
 repress	6	ri'pres	vt. 镇压, 抑制, 压制	vi. 压制
 repressed	6	ri'prest	a. 被镇压的, 受约束的, 被抑制的
 represser	10	ri'presə	n. repress的变形；【心理学】忧郁情绪压抑者
-represses	10	rɪˈpresiz	v. 抑制( repress的第三人称单数 ); 约束; 镇压; 制止
+represses	6	rɪˈpresiz	v. 抑制( repress的第三人称单数 ); 约束; 镇压; 制止
 repressible	10	ri'presәbl	a. 可抑制的, 可镇压的
 repression	5	ri'preʃәn	n. 抑制, 压抑, 制止	[医] 压抑, 抑制
-repressions	10	riˈpreʃənz	n. 压抑( repression的复数形式 ); 约束; 抑制; 镇压
+repressions	5	riˈpreʃənz	n. 压抑( repression的复数形式 ); 约束; 抑制; 镇压
 repressive	6	ri'presiv	a. 压抑的, 抑制的, 镇压的
 repressively	9		镇压地	专制地	压抑地
 repressor	8	ri'presә	n. 抑制者, 镇压者	[化] 阻遏物
@@ -5010,23 +5010,23 @@ reprice	10	rɪ'praɪs	重新定价
 repricing	10	,ri:'praisiŋ	n. 重新定价(常指涨价)
 reprieval	10	ri'pri:vәl	n. 缓刑(尤指缓期执行死刑), 缓刑令, (痛苦, 烦恼等的)暂缓
 reprieve	6	ri'pri:v	n. 缓刑, 缓刑令, 暂缓	vt. 暂时解救, 缓期执行
-reprieved	10	rɪˈpri:vd	v. 缓期执行（死刑）( reprieve的过去式和过去分词 )
-reprieves	10	rɪˈpri:vz	n. （死刑）缓期执行令( reprieve的名词复数 ); 暂缓, 暂止	v. 缓期执行（死刑）( reprieve的第三人称单数 )
-reprieving	10	rɪˈpri:vɪŋ	v. 缓期执行（死刑）( reprieve的现在分词 )
+reprieved	6	rɪˈpri:vd	v. 缓期执行（死刑）( reprieve的过去式和过去分词 )
+reprieves	6	rɪˈpri:vz	n. （死刑）缓期执行令( reprieve的名词复数 ); 暂缓, 暂止	v. 缓期执行（死刑）( reprieve的第三人称单数 )
+reprieving	6	rɪˈpri:vɪŋ	v. 缓期执行（死刑）( reprieve的现在分词 )
 reprimand	6	'reprimɑ:nd	n. 谴责, 惩戒, 非难	vt. 谴责, 惩戒, 严责
-reprimanded	10	ˈreprəˌmændid	v. 申斥, 惩戒, 谴责( reprimand的过去式和过去分词 )
-reprimanding	10	ˈreprəˌmændɪŋ	v. 申斥, 惩戒, 谴责( reprimand的现在分词 )
-reprimands	10	ˈreprəˌmændz	v. 申斥, 惩戒, 谴责( reprimand的第三人称单数 )
+reprimanded	6	ˈreprəˌmændid	v. 申斥, 惩戒, 谴责( reprimand的过去式和过去分词 )
+reprimanding	6	ˈreprəˌmændɪŋ	v. 申斥, 惩戒, 谴责( reprimand的现在分词 )
+reprimands	6	ˈreprəˌmændz	v. 申斥, 惩戒, 谴责( reprimand的第三人称单数 )
 reprint	5	'ri:print	n. 再版, 翻版, 重印	vt. 再版, 翻版
-reprinted	9	ˈri:ˌprɪntid	v. 转载( reprint的过去式和过去分词 ); （书籍）重印, 再版
-reprinting	9	ˈri:ˌprɪntɪŋ	v. 转载( reprint的现在分词 ); （书籍）重印, 再版
-reprints	10	ˈri:ˌprɪnts	n. 重印书, 再版书( reprint的名词复数 )	v. 转载( reprint的第三人称单数 ); （书籍）重印, 再版
+reprinted	5	ˈri:ˌprɪntid	v. 转载( reprint的过去式和过去分词 ); （书籍）重印, 再版
+reprinting	5	ˈri:ˌprɪntɪŋ	v. 转载( reprint的现在分词 ); （书籍）重印, 再版
+reprints	5	ˈri:ˌprɪnts	n. 重印书, 再版书( reprint的名词复数 )	v. 转载( reprint的第三人称单数 ); （书籍）重印, 再版
 reprisal	6	ri'praizl	n. 报复, 报仇, 报复性劫掠	[法] 复仇, 报复, 报复性暴力为
-reprisals	10	riˈpraizəlz	n. 报复（行为）( reprisal的复数形式 )
+reprisals	6	riˈpraizəlz	n. 报复（行为）( reprisal的复数形式 )
 reprise	7	ri'praiz	n. 年金, 重演, 重复	vt. 重演, 重奏
-reprised	10	riˈpraizd	v. 重新开始( reprise的过去式和过去分词 )
-reprises	10	riˈpraiziz	n. 重新开始( reprise的名词复数 )	v. 重新开始( reprise的第三人称单数 )
-reprising	10	riˈpraizɪŋ	v. 重新开始( reprise的现在分词 )
+reprised	7	riˈpraizd	v. 重新开始( reprise的过去式和过去分词 )
+reprises	7	riˈpraiziz	n. 重新开始( reprise的名词复数 )	v. 重新开始( reprise的第三人称单数 )
+reprising	7	riˈpraizɪŋ	v. 重新开始( reprise的现在分词 )	n. 年金, 重演, 重复	vt. 重演, 重奏
 repristinate	10	ri'pristineit	vt. 使复原
 repristination	10	ri:,pristi'ne-iʃәn	n. 恢复原状
 reprivatization	10	'ri:,praivətai'zeiʃən	n. 国营改民营，发还私营
@@ -5034,38 +5034,38 @@ reprivatize	10	,ri:'praivәtaiz	v. (使)恢复私营, (使)取消国有化
 repro	9	'ri:prәu	n. [口]复制品；再生产；繁殖
 reproach	6	ri'prәutʃ	n. 责备, 耻辱	vt. 责备, 申斥, 使丢脸
 reproachable	10	ri'prәutʃәbl	a. 应责备的
-reproached	10	riˈprəutʃt	v. 责备( reproach的过去式和过去分词 ); 内疚
+reproached	6	riˈprəutʃt	v. 责备( reproach的过去式和过去分词 ); 内疚
 reproacher	10	rɪp'rəʊtʃər	n. 责难者, 责备者
-reproaches	10	riˈprəutʃiz	n. 批评的话语( reproach的名词复数 ); 带来羞辱的人或事; 羞耻; 丢脸	v. 责备( reproach的第三人称单数 ); 内疚
+reproaches	6	riˈprəutʃiz	n. 批评的话语( reproach的名词复数 ); 带来羞辱的人或事; 羞耻; 丢脸	v. 责备( reproach的第三人称单数 ); 内疚
 reproachful	8	ri'prәutʃful	a. 申斥的, 非难的, 应责备的
 reproachfully	8	rɪ'prəʊtʃfəlɪ	adv. 责备地
-reproaching	10	riˈprəutʃɪŋ	v. 责备( reproach的现在分词 ); 内疚
+reproaching	6	riˈprəutʃɪŋ	v. 责备( reproach的现在分词 ); 内疚
 reproachingly	10	ri'prәutʃiŋli	adv. 以责备态度
 reproachless	10	ri'prәutʃlis	a. 无可非难的, 无可非议的
 reprobacy	10	'reprəbəsɪ	n. reprobate的变形
 reprobance	10	'reprәjbәns,-bæns	n. <古>=reprobation
 reprobate	9	'reprәubeit	n. 堕落的人, 恶棍, 被神遗弃的人	a. 堕落的, 邪恶的	vt. 斥责, 非难, 拒绝
-reprobated	10	'reprəbeɪt	v. 非难；拒绝；斥责	a. 邪恶的；堕落的	n. 恶棍, 无赖
-reprobates	10	ˈreprəˌbeɪts	n. 道德败坏的人, 恶棍( reprobate的名词复数 )
-reprobating	10	'reprəbeɪt	v. 非难；拒绝；斥责	a. 邪恶的；堕落的	n. 恶棍, 无赖
+reprobated	9	'reprəbeɪt	v. 非难；拒绝；斥责	a. 邪恶的；堕落的	n. 恶棍, 无赖
+reprobates	9	ˈreprəˌbeɪts	n. 道德败坏的人, 恶棍( reprobate的名词复数 )
+reprobating	9	'reprəbeɪt	v. 非难；拒绝；斥责	a. 邪恶的；堕落的	n. 恶棍, 无赖
 reprobation	9	.reprә'beiʃәn	n. 非难, 叱责, 排斥	[法] 谴责, 指责, 拒绝
 reprobationer	10	,reprəʊ'beɪʃən	n. 谴责；斥责；指摘；非难
 reprobative	10	reprə'beɪtɪv	a. 指责的, 责备的
 reprocess	8	'ri:'prәuses	[化] 后处理; 再处理
-reprocessed	10	ri:'prәjsest;-'prɔ-	a. 再经过加工的
+reprocessed	8	ri:'prәjsest;-'prɔ-	a. 再经过加工的
 reprocessing	6	'ri:'prәusesiŋ	[化] 再处理; 再加工
 reprod	10	'reprәd	(=receiver protective device) 接收机保护装置, 天线转换开关
 reproduce	4	.ri:prә'dju:s	v. 繁殖, 再生, 复制, 生殖	[计] 复制
 reproduce oneself	5		繁殖,增生
 reproduceable	10	,ri:prә'dju:sәbl	a. 能繁殖的, 能再生长的, 能再生产的, 能复制的, 能再现的, 能复印的
-reproduced	9	ˌri:prəˈdju:st	v. 复制( reproduce的过去式和过去分词 ); 重现; 再版; 生殖
+reproduced	4	ˌri:prəˈdju:st	v. 复制( reproduce的过去式和过去分词 ); 重现; 再版; 生殖
 reproducer	9	,ri:prә'dju:sә	n. 扬声器	[计] 复制程序; 复穿孔机
-reproduces	10	ˌri:prəˈdju:siz	v. 复制( reproduce的第三人称单数 ); 重现; 再版; 生殖
+reproduces	4	ˌri:prəˈdju:siz	v. 复制( reproduce的第三人称单数 ); 重现; 再版; 生殖
 reproducibility	8	riprә,dju:sә'biliti	[计] 再现情, 笪复情	[化] 实验室间重复性; 再现性
 reproducible	8	.ri:prә'dju:sәbl	a. 可再生的, 可复写的, 能繁殖的
 reproduction	4	.ri:prә'dʌkʃәn	n. 再现, 复制, 生殖, 繁殖, 复制品	[医] 生殖, 复现(心理)
 reproduction proof	4	ˌri:prəˈdʌkʃən pru:f	清样
-reproductions	10	ˌri:prəˈdʌkʃənz	n. 繁殖( reproduction的复数形式 ); 生殖; 复制; 复制品
+reproductions	4	ˌri:prəˈdʌkʃənz	n. 繁殖( reproduction的复数形式 ); 生殖; 复制; 复制品
 reproductive	4	.ri:prә'dʌktiv	a. 生殖的, 再生的, 复制的	[医] 生殖的, 复现的
 reproductive cell	4	ˌri:prəˈdʌktɪv sel	生殖细胞
 reproductive isolation	4	ˌri:prəˈdʌktɪv ˌaɪsəˈleɪʃən	生殖隔离
@@ -5074,20 +5074,20 @@ reproductive organ	4	ˌri:prəˈdʌktɪv ˈɔ:ɡən	生殖器
 reproductivity	10	ri:prədʌk'tɪvɪtɪ	生殖力
 reprofile	10	,ri:'prәjfail,-fil	vt.给…新的外表,装修…的外表
 reprogram	7	'ri:prәu^ræm	[计] 可改编程序, 重编程序
-reprogrammed	9	ˈri:prəuɡræmd	v. 改编, 程序重调( reprogram的过去式和过去分词 )
-reprogramming	9		[计] 改编程序, 重编程序
+reprogrammed	7	ˈri:prəuɡræmd	v. 改编, 程序重调( reprogram的过去式和过去分词 )
+reprogramming	7		[计] 改编程序, 重编程序
 reprographic	10	,reprә'^ræfik,,ri:-	a. 复印(术)的,复制(术)的
 reprography	10	ri:'prɔ^ræfi	n. 复印, 复印术, 复制, 复制术
 reproof	8	ri'pru:f	n. 谴责, 非难	[法] 谴责, 申诉, 责备
-reproofs	10	rɪˈpru:fs	n. <正>责备, 责难, 指责( reproof的名词复数 )
+reproofs	8	rɪˈpru:fs	n. <正>责备, 责难, 指责( reproof的名词复数 )
 reprovable	10	ri'pru:vәbl	a. 该责备的
 reproval	10	ri'pru:vәl	n. 非难, 指责
 reprove	7	ri'pru:v	vt. 责备, 责骂, 非难	[法] 共和国, 共和政体, 社团; 责骂, 谴责, 指责
-reproved	10	rɪˈpru:vd	v. <正>责骂, 指摘, 非难( reprove的过去式和过去分词 )
-reproves	10	rɪˈpru:vz	v. <正>责骂, 指摘, 非难( reprove的第三人称单数 )
+reproved	7	rɪˈpru:vd	v. <正>责骂, 指摘, 非难( reprove的过去式和过去分词 )
+reproves	7	rɪˈpru:vz	v. <正>责骂, 指摘, 非难( reprove的第三人称单数 )
 reprovingly	9	ri'pru:viŋli	adv. 责难似地, 申斥似地, 挑剔地
 reprovision	10	'ri:prә'viʒәn	vt. 再给...食品, 再补充粮食给
-reps	10	reps	n. 条花织品之一种
+reps	4	reps	n. 条花织品之一种
 reptant	10	'reptәnt	a. 爬行的
 reptation	10	rep'teɪʃn	表层塌滑
 reptilarium	10	,repti'leәriәm	n. 爬行动物馆, 蛇馆
@@ -5101,14 +5101,14 @@ republicanise	10	ri'pʌblikәnaiz	v. <主英> = republicanize
 republicanism	7	ri'pʌblikәnizm	n. 共和主义
 republicanize	10	ri'pʌblikәnaiz	v. 实行共和政体, 使成共和国
 republication	10	'ri:.pʌbli'keiʃәn	n. 再版, 再发布
-republics	10	riˈpʌbliks	n. 共和国( republic的复数形式 ); 共和政体; 成员具有平等权利的)团体; 界
+republics	2	riˈpʌbliks	n. 共和国( republic的复数形式 ); 共和政体; 成员具有平等权利的)团体; 界
 republish	8	ri:'pʌbliʃ	vt. 再版, 再发布	[法] 再版, 再印刷, 再发行
-republished	10	ri:ˈpʌbliʃt	v. 再版, 重新发表, 重订遗嘱( republish的过去式和过去分词 )
-republishing	10	ri:ˈpʌbliʃɪŋ	v. 再版, 重新发表, 重订遗嘱( republish的现在分词 )
+republished	8	ri:ˈpʌbliʃt	v. 再版, 重新发表, 重订遗嘱( republish的过去式和过去分词 )
+republishing	8	ri:ˈpʌbliʃɪŋ	v. 再版, 重新发表, 重订遗嘱( republish的现在分词 )
 repudiate	6	ri'pju:dieit	vt. 声明离婚, 拒绝, 拒付, 拒绝履行	[经] 拒付(公债,国债等)
-repudiated	10	rɪˈpju:di:ˌeɪtid	v. （正式地）否认( repudiate的过去式和过去分词 ); 拒绝接受; 拒绝与…往来; 拒不履行（法律义务）
-repudiates	10	rɪˈpju:di:ˌeɪts	v. （正式地）否认( repudiate的第三人称单数 ); 拒绝接受; 拒绝与…往来; 拒不履行（法律义务）
-repudiating	10	rɪˈpju:di:ˌeɪtɪŋ	v. （正式地）否认( repudiate的现在分词 ); 拒绝接受; 拒绝与…往来; 拒不履行（法律义务）
+repudiated	6	rɪˈpju:di:ˌeɪtid	v. （正式地）否认( repudiate的过去式和过去分词 ); 拒绝接受; 拒绝与…往来; 拒不履行（法律义务）
+repudiates	6	rɪˈpju:di:ˌeɪts	v. （正式地）否认( repudiate的第三人称单数 ); 拒绝接受; 拒绝与…往来; 拒不履行（法律义务）
+repudiating	6	rɪˈpju:di:ˌeɪtɪŋ	v. （正式地）否认( repudiate的现在分词 ); 拒绝接受; 拒绝与…往来; 拒不履行（法律义务）
 repudiation	7	ri.pju:di'eiʃәn	n. 抛弃, 否认, 拒付	[法] 遗弃, 废弃, 否认
 repudiator	10	ri'pju:dieitә	n. 抛弃者, 拒绝的人, 主张拒付国债论者	[法] 休妻者, 离婚者, 拒付者
 repugn	10	ri'pju:n	v. 反对, 反抗
@@ -5116,16 +5116,16 @@ repugnance	8	ri'pʌgnәns	n. 反感, 厌恶, 不一致, 矛盾, 抵触	[法] 不
 repugnancy	10	ri'pʌ^nәnsi	n. 反对, 矛盾
 repugnant	7	ri'pʌgnәnt	a. 讨厌的, 不愉快的, 厌恶的, 不一致的, 矛盾的, 反对的	[法] 不一致的, 不相当的, 矛盾的
 repulse	7	ri'pʌls	n. 击退, 拒绝	vt. 厌恶, 击退, 拒绝
-repulsed	9	rɪˈpʌlst	v. 击退( repulse的过去式和过去分词 ); 驳斥; 拒绝
-repulses	10	rɪˈpʌlsiz	v. 击退( repulse的第三人称单数 ); 驳斥; 拒绝
-repulsing	10	rɪˈpʌlsɪŋ	v. 击退( repulse的现在分词 ); 驳斥; 拒绝
+repulsed	7	rɪˈpʌlst	v. 击退( repulse的过去式和过去分词 ); 驳斥; 拒绝
+repulses	7	rɪˈpʌlsiz	v. 击退( repulse的第三人称单数 ); 驳斥; 拒绝
+repulsing	7	rɪˈpʌlsɪŋ	v. 击退( repulse的现在分词 ); 驳斥; 拒绝
 repulsion	8	ri'pʌlʃәn	n. 击退, 排斥力, 反感	[医] 排斥, 斥力
 repulsive	6	ri'pʌlsiv	a. 排斥的, 可恶的, 击退的
 repulsively	10	rɪ'pʌlsɪvlɪ	adv. 冷淡地
 repulsiveness	10	ri'pʌlsivnis	n. 排斥；厌恶
 repurchase	8	ri:'pә:tʃәs	vt. 再买, 买回	n. 买回
-repurchased	10	ri:ˈpə:tʃist	v. 重新买( repurchase的过去式和过去分词 )
-repurchasing	10	ri:ˈpə:tʃisɪŋ	v. 重新买( repurchase的现在分词 )
+repurchased	8	ri:ˈpə:tʃist	v. 重新买( repurchase的过去式和过去分词 )
+repurchasing	8	ri:ˈpə:tʃisɪŋ	v. 重新买( repurchase的现在分词 )
 repurify	10	rɪp'jʊərɪfaɪ	再纯化, 再提纯
 repurpose	10	ˌri:ˈpɜ:pəs	vt. 赋予新的用途
 repurposing	10	rɪpɜ:'pəsɪŋ	n. 再利用	v. 为…改变用途（repurpose的ing形式）
@@ -5133,37 +5133,37 @@ reputable	6	'repjutәbl	a. 受好评的, 有声望的, 规范的	[法] 声誉好
 reputably	10	'repjutәbli	adv. 好评地, 卓越地
 reputation	3	.repju'teiʃәn	n. 名誉, 名声, 声望	[法] 名声, 名誉, 公认证据
 reputational	8	,repju'teiʃən	a. reputation（名声, 声誉）的变形
-reputations	10	repjʊ'teɪʃnz	n. 名气( reputation的复数形式 ); 好名声; 信誉; 荣誉
+reputations	3	repjʊ'teɪʃnz	n. 名气( reputation的复数形式 ); 好名声; 信誉; 荣誉
 repute	6	ri'pju:t	n. 名望, 名气, 声望	vt. 认为, 以为
-reputed	7	ri'pju:tid	a. 名誉好的, 被称为...的, 有...名气的	[法] 好名誉的, 驰名的, 号称的
+reputed	6	ri'pju:tid	a. 名誉好的, 被称为...的, 有...名气的	[法] 好名誉的, 驰名的, 号称的
 reputedly	6	ri'pju:tidli	adv. 据说, 根据风评
-reputing	10	rɪˈpju:tɪŋ	v. 把…称为, 认为( repute的现在分词 )
+reputing	6	rɪˈpju:tɪŋ	v. 把…称为, 认为( repute的现在分词 )
 reqd	10	'rekd	abbr. required 要求的, 需要的, 规定的
 requeening	10	'rekwi:nɪŋ	换母蜂
 request	2	ri'kwest	n. 请求, 需要, 申请书	vt. 请求, 要求, 邀请	[计] 请求
 request for	2		要求；对…有请求
 request from	2		向…请求
-requested	7		a. 要求的；被请求的
+requested	2		a. 要求的；被请求的
 requester	9		[计] 请求者, 请求程序
 requestor	10	ri'kwestə	n. 请求者
-requests	10	riˈkwests	n. 要求( request的名词复数 ); 需要; 所请求的事物; 申请书	v. （下级对上级的）请求( request的第三人称单数 ); 请求得到; 索取; 邀请[常接不定式或从句]
+requests	2	riˈkwests	n. 要求( request的名词复数 ); 需要; 所请求的事物; 申请书	v. （下级对上级的）请求( request的第三人称单数 ); 请求得到; 索取; 邀请[常接不定式或从句]
 requicken	10	ri:'kwikәn	vt. 重新振作
 requiem	7	'ri:kwiәm	n. 安魂曲, 安灵曲, 挽歌, 悲歌
-requiems	10	ˈrekwi:əmz	n. （天主教）安魂弥撒仪式, 安魂曲( requiem的复数形式 )
+requiems	7	ˈrekwi:əmz	n. （天主教）安魂弥撒仪式, 安魂曲( requiem的复数形式 )
 requiescat	10	,rekwi'eskæt,-kɑ:t,,rei-	n. 愿死者灵魂安息的祈祷
 require	1	ri'kwaiә	vt. 需要, 命令, 要求	[法] 需要, 要求, 命令
 require of	1		对…的要求
-required	3	ri'kwaiәd	a. 必需的
-required course	3		必修课
+required	1	ri'kwaiәd	a. 必需的
+required course	1		必修课
 requirement	2	ri'kwaiәmәnt	n. 需求, 必要条件, 要求	[化] 要求; 合同要求
-requiring	10	riˈkwaiərɪŋ	v. 要求( require的现在分词 ); 需要; 想要; 命令
+requiring	1	riˈkwaiərɪŋ	v. 要求( require的现在分词 ); 需要; 想要; 命令
 requisite	6	'rekwizit	n. 必需品, 要素, 必要物品	a. 必要的, 需要的
-requisites	10	'rekwɪzɪts	n. 必要的事物( requisite的复数形式 )
+requisites	6	'rekwɪzɪts	n. 必要的事物( requisite的复数形式 )
 requisition	7	.rekwi'ziʃәn	n. 正式请求, 申请, 需要, 征用, 通知单, 申请书, 引渡要求	vt. 征用, 要求
-requisitioned	10	ˌrekwɪˈzɪʃənd	v. 征用, 征发( requisition的过去式和过去分词 )
+requisitioned	7	ˌrekwɪˈzɪʃənd	v. 征用, 征发( requisition的过去式和过去分词 )
 requisitioner	10	rekwɪ'zɪʃnər	看作为
-requisitioning	9		[经] 征用, 要求
-requisitions	10	ˌrekwɪˈzɪʃənz	n. 征用, （财产或材料的正式）征用令( requisition的名词复数 ); 申请书	v. 征用, 征发( requisition的第三人称单数 )
+requisitioning	7		[经] 征用, 要求
+requisitions	7	ˌrekwɪˈzɪʃənz	n. 征用, （财产或材料的正式）征用令( requisition的名词复数 ); 申请书	v. 征用, 征发( requisition的第三人称单数 )
 requitable	10	'rɪkwɪtəbl	a. 有回报的, 可报复的
 requital	8	ri'kwaitl	n. 酬答, 还礼	[法] 报答, 回报, 报复
 requite	8	ri'kwait	vt. 报答, 酬答, 还礼
@@ -5172,12 +5172,12 @@ requiting	10	rɪˈkwaɪtɪŋ	v. 报答( requite的现在分词 ); 酬谢; 回报
 requotation	10	ri:,kwәj'teiʃәn	n. [商](股票的)新牌价,更正牌价
 requote	10	ri:'kwәjt	vt.[商]对(股票)重报牌价
 reradiation	10	.ri:reidi'eiʃәn	n. 再辐射	[电] 再辐射
-reran	10	ˌri:ˈræn	v. 再播放( rerun的过去式 ); 重新开动, 重新进行
+reran	6	ˌri:ˈræn	v. 再播放( rerun的过去式 ); 重新开动, 重新进行
 reread	6	.ri:'ri:d	vt. 重读, 再读
 rerebrace	10	'riәbreis	n. (保护肩至肘的位置)上臂护甲
 rerecord	10	.ri:ri'kɒ:d	vt. 再录音
 reredo	9		壁炉背面
-reredos	10	'riәdɒs	n. (祭坛后的)装饰屏风
+reredos	9	'riәdɒs	n. (祭坛后的)装饰屏风
 rerelease	10	'ri:ri'li:s	vt.再发行(影片、唱片、音像盒带等)
 rereward	10	'riәwɔ:d	n. <废>=rear guard
 reroll	10	ri:'rәjl	vt.再压滚,再轧
@@ -5186,14 +5186,14 @@ rerouted	10	riˈru:tid	v. 变更旅程( reroute的过去式和过去分词 )
 rerouting	9		[计] 重新选择路径, 重新选择布线	[经] 变更原定航线
 rerum	9		再馏
 rerun	6	ri:'rʌn	n. 重新开动, 再度上演	vt. 重新开动, 再度上演	[计] 再运行; 重新运行
-res	7	ri:z	[计] 远程输入服务	[医] 网状内皮系统
+res	3	ri:z	[计] 远程输入服务	[医] 网状内皮系统
 resaddle	10	'ri:'sædl	v. 再装子
 resaid	10	ri:'sed	resay的过去式和过去分词
 resail	10	ri:'seil	vi. 再航行
 resalable	10	ri'seilәbl	a. 可转卖的, 可再卖的
 resale	6	ri:'seil	n. 再贩卖, 转售	[经] 再卖, 转卖
 resaleable	10	ri:'seilәbl	a. 可转卖的, 可再卖的
-resales	10	riː'seɪl	n. 转售；零售；再贩卖
+resales	6	riː'seɪl	n. 转售；零售；再贩卖
 resalgin	10	ri'sældʒin	二羟基苯甲酸安替比林
 resalute	10	,ri:sә'lju:t	v. 再敬礼, 答礼
 resaw	10	re'zɔ:	再锯, 解锯
@@ -5203,13 +5203,13 @@ resbenzophenone	10	res,benzәu'fenәun	[有化]苯酰间苯二酚
 rescale	10	ri:'skeil	v. 重新攀登, 重新调节
 rescaling	10	ri:'skeiliŋ	尺度改变, 改比例
 reschedule	7	ri:ʃedju:l	[计] 重安排, 重调度	[化] 修订计划
-rescheduled	10	riˈskedʒuld	v. 重订时间表( reschedule的过去式和过去分词 )
-reschedules	10	riˈskedʒulz	n. 重订时间表( reschedule的名词复数 )	v. 重订时间表( reschedule的第三人称单数 )
-rescheduling	9	ˌri:'ʃedju:lɪŋ	v. 重订时间表( reschedule的现在分词 )
+rescheduled	7	riˈskedʒuld	v. 重订时间表( reschedule的过去式和过去分词 )
+reschedules	7	riˈskedʒulz	n. 重订时间表( reschedule的名词复数 )	v. 重订时间表( reschedule的第三人称单数 )
+rescheduling	7	ˌri:'ʃedju:lɪŋ	v. 重订时间表( reschedule的现在分词 )
 rescind	6	ri'sind	vt. 废止, 使无效, 取消, 撤消, 解除	[经] 取消, 废除
-rescinded	10	rɪˈsɪndid	v. 废除, 取消( rescind的过去式和过去分词 )
-rescinding	10	rɪˈsɪndɪŋ	v. 废除, 取消( rescind的现在分词 )
-rescinds	10	rɪˈsɪndz	v. 废除, 取消( rescind的第三人称单数 )
+rescinded	6	rɪˈsɪndid	v. 废除, 取消( rescind的过去式和过去分词 )
+rescinding	6	rɪˈsɪndɪŋ	v. 废除, 取消( rescind的现在分词 )
+rescinds	6	rɪˈsɪndz	v. 废除, 取消( rescind的第三人称单数 )
 rescinnamine	10	ri'sinәmi:n	n. 萝芙木碱, 抗高血压剂
 rescissible	10	ri'sisәbl	a. 可废除的, 可取消的
 rescission	8	ri'siʒәn	n. 废止, 取消, 使无效, 撤消	[经] 解除, 取消
@@ -5225,11 +5225,11 @@ rescue mission	3		营救任务, 救助任务; 抢险救援任务
 rescue operation	3	ˈreskju: ˌɔpəˈreiʃən	营救作业
 rescue party	3	ˈreskju: ˈpɑ:ti	营救组
 rescue work	3		济良事业
-rescued	8	ˈreskju:d	v. 营救, 救援, 使免遭损失( rescue的过去式和过去分词 )
+rescued	3	ˈreskju:d	v. 营救, 救援, 使免遭损失( rescue的过去式和过去分词 )
 rescuee	10	,reskjɔ'i:	n. 被营救者
 rescuer	6	'reskjuә	n. 救助者
-rescues	10	ˈreskju:z	n. 营救, 救援( rescue的名词复数 ); 营救[救援]行动	v. 营救, 救援, 使免遭损失( rescue的第三人称单数 )
-rescuing	10	ˈreskju:ɪŋ	v. 营救, 救援, 使免遭损失( rescue的现在分词 )
+rescues	3	ˈreskju:z	n. 营救, 救援( rescue的名词复数 ); 营救[救援]行动	v. 营救, 救援, 使免遭损失( rescue的第三人称单数 )
+rescuing	3	ˈreskju:ɪŋ	v. 营救, 救援, 使免遭损失( rescue的现在分词 )
 reseal	8	ri'si:l	[化] 再封; 再密封
 research	1	ri'sә:tʃ	n. 研究, 调查, 考察	vi. 研究, 调查
 research director	1	riˈsə:tʃ diˈrektə	研究室主任
@@ -5243,19 +5243,19 @@ research rocket	4	riˈsə:tʃ ˈrɔkit	研究用火箭
 research staff	1	riˈsə:tʃ stɑ:f	研发人员
 research worker	1	riˈsə:tʃ ˈwə:kə	研究人员
 research-based	10	rɪ'sɜ:tʃb'eɪst	研究型
-researched	10	riˈsə:tʃt	v. 做研究( research的过去式和过去分词 ); 探究; （从市场调研中）得出所预测的结果; 从事…的研究
+researched	1	riˈsə:tʃt	v. 做研究( research的过去式和过去分词 ); 探究; （从市场调研中）得出所预测的结果; 从事…的研究
 researcher	2	ri:'sә:tʃә	n. 研究人员
-researchers	10	'rɪsɜ:tʃəz	n. 研究员, 调查者( researcher的复数形式 )
+researchers	2	'rɪsɜ:tʃəz	n. 研究员, 调查者( researcher的复数形式 )
 researchful	10	rɪ'sɜ:tʃfəl	a. 研究的, 探讨的
-researching	10	riˈsə:tʃɪŋ	v. 做研究( research的现在分词 ); 探究; （从市场调研中）得出所预测的结果; 从事…的研究, 为…而做研究
+researching	1	riˈsə:tʃɪŋ	v. 做研究( research的现在分词 ); 探究; （从市场调研中）得出所预测的结果; 从事…的研究, 为…而做研究
 reseat	9	.ri:'si:t	vt. 使再坐, 使复位, 换...的底座	[化] 研磨
-reseated	10	ri:ˈsi:tid	v. 使（自己或别人）再次就座( reseat的过去式和过去分词 ); 为…设新座位; （通过重新调整或修理）使（水龙头、钉子等
-reseating	10	ri:'si:tɪŋ	v. 使（自己或别人）再次就座( reseat的现在分词 ); 为…设新座位; （通过重新调整或修理）使（水龙头、钉子等）复位
+reseated	9	ri:ˈsi:tid	v. 使（自己或别人）再次就座( reseat的过去式和过去分词 ); 为…设新座位; （通过重新调整或修理）使（水龙头、钉子等
+reseating	9	ri:'si:tɪŋ	v. 使（自己或别人）再次就座( reseat的现在分词 ); 为…设新座位; （通过重新调整或修理）使（水龙头、钉子等）复位
 reseau	10	rei'zәu	n. 网格, 网状物
 resect	9	ri'sekt	vt. 切除, 割除	[医] 切除
 resectability	10	ri:sektə'bɪlɪtɪ	可切除性
 resected	9	ri(:)ˈsektid	v. 切除, 割除( resect的过去式和过去分词 )
-resecting	10	ri(:)ˈsektɪŋ	v. 切除, 割除( resect的现在分词 )
+resecting	9	ri(:)ˈsektɪŋ	v. 切除, 割除( resect的现在分词 )	vt. 切除, 割除	[医] 切除
 resection	7	ri'sekʃәn	n. 切除术	[医] 切除[术]
 reseda	10	ri'si:dә	n. 木犀草属植物, 浅绿色
 reseed	8	ri:'si:d	v. 再播种于
@@ -5267,24 +5267,24 @@ reseizer	10	ri:'si:z	vt. 再捉住, 再抓住；再夺取；夺回；【法律�
 reseizure	10	ri:'si:ʒә	n. 再取得, 夺回	[法] 再捕获, 再占有, 夺回
 resell	6	ri:'sel	vt. 再卖, 转售	[经] 转卖, 再卖
 reseller	6	'ri:selə	n. 分销商, 代理销售商
-reselling	10	ri:'selɪŋ	v. 再卖, 转售( resell的现在分词 )
-resells	10	ˈri:ˈselz	v. 再卖, 转售( resell的第三人称单数 )
+reselling	6	ri:'selɪŋ	v. 再卖, 转售( resell的现在分词 )	vt. 再卖, 转售	[经] 转卖, 再卖
+resells	6	ˈri:ˈselz	v. 再卖, 转售( resell的第三人称单数 )
 resemblance	4	ri'zemblәns	n. 相似处, 类似, 肖像
 resemblant	10	ri'zemblәnt	a. 相似的, 摹仿的
 resemble	3	ri'zembl	vt. 相似, 类似
-resembled	10	riˈzembld	v. 像…, 类似于( resemble的过去式和过去分词 ); 效仿
-resembles	10	riˈzemblz	v. 像…, 类似于( resemble的第三人称单数 ); 效仿
+resembled	3	riˈzembld	v. 像…, 类似于( resemble的过去式和过去分词 ); 效仿
+resembles	3	riˈzemblz	v. 像…, 类似于( resemble的第三人称单数 ); 效仿
 resend	10	ri:'send	vt. 再差遣；再发, 再送
 resene	10	'resi:n	树脂素, 氧化树脂, 碱不溶树脂
 resensitize	10	,riː'sensɪtaɪz	使再次感光
 resent	4	ri'zent	vt. 愤恨, 憎恶, 怨恨
-resented	9	riˈzentid	v. 对…感到愤怒( resent的过去式和过去分词 ); 关系( regard的过去式和过去分词 ); 再差遣; 再发
+resented	4	riˈzentid	v. 对…感到愤怒( resent的过去式和过去分词 ); 关系( regard的过去式和过去分词 ); 再差遣; 再发
 resentful	6	ri'zentful	a. 岔恨的, 易怨恨的, 不满的, 显然不满的
 resentfully	8		adv. 充满愤恨地
-resenting	10	riˈzentɪŋ	v. 对…感到愤怒( resent的现在分词 )
+resenting	4	riˈzentɪŋ	v. 对…感到愤怒( resent的现在分词 )	vt. 愤恨, 憎恶, 怨恨
 resentment	4	ri'zentmәnt	n. 怨恨, 愤恨
-resentments	10	rɪˈzentmənts	n. （因受虐待而）愤恨, 不满, 怨恨( resentment的复数形式 )
-resents	10	riˈzents	v. 对…感到愤怒( resent的第三人称单数 )
+resentments	4	rɪˈzentmənts	n. （因受虐待而）愤恨, 不满, 怨恨( resentment的复数形式 )
+resents	4	riˈzents	v. 对…感到愤怒( resent的第三人称单数 )
 reserpine	10	ri'sә:pin	n. 利血平	[化] 利血平; 血安平
 reserpinized	10	ri's\\\\:pinaizd,ri:-	a. 用利血平治疗的
 reservation	3	.rezә'veiʃәn	n. 保留, 预定, 保留品, 保留地	[经] 预定, 预约, 权益保留
@@ -5295,44 +5295,44 @@ reserve a seat	3		预定座位
 reserve for	3		替…保留,留作…之用
 reserve oneself for	5		蓄锐以待…
 reserve unit	3		后备部队,预备部队
-reserved	5	ri'zә:vd	a. 保留的, 预备的, 预定的, 腼腆的, 不露感情的, 含蓄的, 缄默的, 冷淡的	[法] 用作储备的, 保留的, 预定的
+reserved	3	ri'zә:vd	a. 保留的, 预备的, 预定的, 腼腆的, 不露感情的, 含蓄的, 缄默的, 冷淡的	[法] 用作储备的, 保留的, 预定的
 reservedly	10	rɪ'zɜ:vɪdlɪ	adv. 预定地; 保留地; 说话不多地; 客气地
-reserving	9		v. 保留；预约；推迟（reserve的ing形式）
+reserving	3		v. 保留；预约；推迟（reserve的ing形式）
 reservior	8		n. 贮水池,贮藏处,贮备
 reservist	6	ri'zә:vist	n. 后备军人
-reservists	10	riˈzə:vists	n. 预备役军人( reservist的复数形式 )
+reservists	6	riˈzə:vists	n. 预备役军人( reservist的复数形式 )
 reservoir	4	'rezәvwɑ:	n. 贮水池, 贮藏处, 贮备, 水库	vt. 储藏
-reservoirs	10	'rezəvwɑ:z	n. 水库( reservoir的复数形式 ); 储藏; 大量的储备; 储液槽
+reservoirs	4	'rezəvwɑ:z	n. 水库( reservoir的复数形式 ); 储藏; 大量的储备; 储液槽
 reset	6	.ri:'set	n. 重新设定, 重新组合, 重排版	vt. 重新设定, 重置, 重新组合	vi. 重置, 清零	[计] 重置, 清零
-resets	10	ˌri:ˈsets	v. 重新安放或安置( reset的第三人称单数 ); 重拨（测量仪器指针）; 为（考试、测试等）出一套新题; 重新安置
+resets	6	ˌri:ˈsets	v. 重新安放或安置( reset的第三人称单数 ); 重拨（测量仪器指针）; 为（考试、测试等）出一套新题; 重新安置
 resetter	10	ri:'settɜ:	恢复元件, 复归机构
-resetting	9		n. 重新设置；重复定位
+resetting	6		n. 重新设置；重复定位
 resettle	7	ri:'setl	v. (使)重新定居
-resettled	10	'ri:'setld	v. 帮助（尤指难民）定居他国( resettle的过去式和过去分词 ); 使（土地、地区等）重新成为定居点
+resettled	7	'ri:'setld	v. 帮助（尤指难民）定居他国( resettle的过去式和过去分词 ); 使（土地、地区等）重新成为定居点
 resettlement	7		[法] 重新定居, 重予安置
-resettles	10	ˌri:ˈsetlz	v. 帮助（尤指难民）定居他国( resettle的第三人称单数 ); 使（土地、地区等）重新成为定居点
-resettling	10	ri:'setlɪŋ	v. 帮助（尤指难民）定居他国( resettle的现在分词 ); 使（土地、地区等）重新成为定居点
+resettles	7	ˌri:ˈsetlz	v. 帮助（尤指难民）定居他国( resettle的第三人称单数 ); 使（土地、地区等）重新成为定居点
+resettling	7	ri:'setlɪŋ	v. 帮助（尤指难民）定居他国( resettle的现在分词 ); 使（土地、地区等）重新成为定居点
 resh	10	reiʃ. reʃ	n. 希伯莱文第廿个字母
 reshape	5	ri:'ʃeip	vt. 改造, 使成新的形状, 打开新局面	vt. 整形	vi. 整形	[计] 整形
-reshaped	9	ˌri:ˈʃeipt	a. [医]整形的	v. 改变…的形状[结构]( reshape的过去式和过去分词 ); 重塑; 改组; 修正, 改编
-reshapes	10	ˌri:ˈʃeips	v. 改变…的形状[结构]( reshape的第三人称单数 ); 重塑; 改组; 修正, 改编
-reshaping	7		[化] 重新修整	[医] 改形, 矫形
+reshaped	5	ˌri:ˈʃeipt	a. [医]整形的	v. 改变…的形状[结构]( reshape的过去式和过去分词 ); 重塑; 改组; 修正, 改编
+reshapes	5	ˌri:ˈʃeips	v. 改变…的形状[结构]( reshape的第三人称单数 ); 重塑; 改组; 修正, 改编
+reshaping	5		[化] 重新修整	[医] 改形, 矫形
 resharpen	10	'ri:'ʃɑ:p(ә)n	再磨锐, 重新磨快, 重新变锋利
 reshear	10	'ri:'ʃiә	(钢板)重剪机, 精剪机
 reship	10	ri:'ʃip	vt. 重装, 转载	vi. 再上船
 reshipment	10	ri:'ʃipmәnt	n. 重装, 转载, 重装货物	[经] 重新装运, 转载
 reshipping	10	ˊriːˊʃipiŋ	ing. 重新运送
 reshuffle	5	ri:'ʃʌfl	vt. 重新洗牌, 改组, 撤换	n. 重新洗牌, 改组, 撤换
-reshuffled	10	ri:ˈʃʌfəld	v. 对（某集体）作岗位或职责的调整, 改组（某集团）( reshuffle的过去式和过去分词 ); 重新洗（牌）
-reshuffles	10	ri:ˈʃʌfəlz	n. 改组（尤指政治组织）( reshuffle的名词复数 )	v. 对（某集体）作岗位或职责的调整, 改组（某集团）( reshuffle的第三人称单数 ); 重新洗（牌）
-reshuffling	9	ri:ˈʃʌfəlɪŋ	v. 对（某集体）作岗位或职责的调整, 改组（某集团）( reshuffle的现在分词 ); 重新洗（牌）
+reshuffled	5	ri:ˈʃʌfəld	v. 对（某集体）作岗位或职责的调整, 改组（某集团）( reshuffle的过去式和过去分词 ); 重新洗（牌）
+reshuffles	5	ri:ˈʃʌfəlz	n. 改组（尤指政治组织）( reshuffle的名词复数 )	v. 对（某集体）作岗位或职责的调整, 改组（某集团）( reshuffle的第三人称单数 ); 重新洗（牌）
+reshuffling	5	ri:ˈʃʌfəlɪŋ	v. 对（某集体）作岗位或职责的调整, 改组（某集团）( reshuffle的现在分词 ); 重新洗（牌）
 resid	10	ri'zid	n. 残油
 reside	4	ri'zaid	vi. 住, 居留, 属于	[法] 居住
 reside in	4		存在
-resided	10	riˈzaidid	v. 居住( reside的过去式和过去分词 ); 定居; 驻扎; 属于
+resided	4	riˈzaidid	v. 居住( reside的过去式和过去分词 ); 定居; 驻扎; 属于
 residence	3	'rezidәns	n. 住宅, 居留, 驻扎, 居住期间	[医] 住房
 residence hall	3	ˈrezidəns hɔ:l	学生宿舍
-residences	10	'rezɪdənsɪz	n. 住处( residence的复数形式 ); 住宅; 公馆; 居住
+residences	3	'rezɪdənsɪz	n. 住处( residence的复数形式 ); 住宅; 公馆; 居住
 residency	5	'rezidәnsi	n. 住处	[法] 住处, 管辖区
 resident	2	'rezidәnt	n. 居民, 常驻程序, 居住者, 留鸟	a. 居留的, 定居的
 resident commissioner	3		(美国准州或属地派驻众议院的)属地居民代表(可发言但无投票权)
@@ -5342,21 +5342,21 @@ residential college	3	ˌreziˈdenʃəl ˈkɔlidʒ	<美>住宿学院
 residential district	3	ˌreziˈdenʃəl ˈdistrikt	居住区; 街道
 residentially	9		居住地
 residentiary	10	,rezi'denʃәri	n. 居住者, 居民
-residents	8		n. 居民；房客；住院医生（resident的复数）
+residents	2		n. 居民；房客；住院医生（resident的复数）
 residentura	10	,reziden'tjәrә	<俄>n.驻外(特工)组
-resides	10	riˈzaidz	v. 居住( reside的第三人称单数 ); 定居; 驻扎; 属于
-residing	10	riˈzaidɪŋ	v. 居住( reside的现在分词 ); 定居; 驻扎; 属于
+resides	4	riˈzaidz	v. 居住( reside的第三人称单数 ); 定居; 驻扎; 属于
+residing	4	riˈzaidɪŋ	v. 居住( reside的现在分词 ); 定居; 驻扎; 属于
 residua	10	ri'zidjjә, - dʒjә	n. 残渣, 残留物
 residual	5	'rezidju:l	a. 残渣的, 剩余的	n. 残渣, 剩余, 余数
 residual clay	5	rɪˈzɪdʒu:əl klei	原生黏土，残留黏土
 residual power	5		剩余动力；剩余功率
 residual soil	5	rɪˈzɪdʒu:əl sɔil	残留污垢
 residually	10	rɪ'zɪdʊəlɪ	adv. 残余地, 剩下地
-residuals	6	rɪ'zɪdʒʊəlz	剩余误差
+residuals	5	rɪ'zɪdʒʊəlz	剩余误差
 residuary	9	'rezidjuri	a. 剩余的, 残余的	[法] 剩余的, 残留的, 接受剩余财产的
 residue	4	'rezidju:	n. 残渣, 剩余, 余数	[化] 残基; 残渣; 残液; 釜液
 residue class	4	ˈrezɪˌdu: klɑ:s	剩余类
-residues	10	'rezɪdjʊ	n. 剩余, 余渣( residue的复数形式 ); <律>剩余财产; 剩数
+residues	4	'rezɪdjʊ	n. 剩余, 余渣( residue的复数形式 ); <律>剩余财产; 剩数
 residuum	9	ri'zidjuәm	n. 残留物, 剩余物, 残数, 余数, 留数, 社会渣滓	[化] 渣油
 resign	3	ri'zain	vt. 辞职, 放弃, 使顺从	vi. 辞职, 屈从
 resign from	3		辞职
@@ -5364,12 +5364,12 @@ resign oneself meditation	5		陷入沉思
 resign oneself to	5		使听从于
 resign to	3		托付给
 resignation	3	.rezig'neiʃәn	n. 辞职, 辞呈, 听从	[经] 辞职
-resignations	10	ˌrezɪgˈneɪʃənz	n. 辞职( resignation的复数形式 ); 辞职书; 顺从; 听从
-resigned	6	ri'zaind	a. 服从的, 听任的, 已辞职的
+resignations	3	ˌrezɪgˈneɪʃənz	n. 辞职( resignation的复数形式 ); 辞职书; 顺从; 听从
+resigned	3	ri'zaind	a. 服从的, 听任的, 已辞职的
 resignedly	8	ri'zaindli	adv. 听从地, 服从地
 resignee	10	ri'zaini:; ,ri:zai'ni:	n. 已辞职者；将辞职者
-resigning	10	riˈzainɪŋ	v. 辞职, 放弃( resign的现在分词 ); (to)使顺从
-resigns	10	riˈzainz	v. 辞职, 放弃( resign的第三人称单数 ); (to)使顺从
+resigning	3	riˈzainɪŋ	v. 辞职, 放弃( resign的现在分词 ); (to)使顺从
+resigns	3	riˈzainz	v. 辞职, 放弃( resign的第三人称单数 ); (to)使顺从
 resile	10	ri'zail	vi. 弹回, 恢复原形, 有弹力
 resiled	10	riˈzaild	v. 弹回, 恢复原状( resile的过去式和过去分词 )
 resilience	5	ri'ziliәns	n. 弹回, 有弹力, 恢复力	[化] 回弹; 弹性; 弹回性; 回能; 弹能
@@ -5395,7 +5395,7 @@ resinlike	10	'rezin	a. resin（树脂, 松香；用树脂处理）的变形
 resinogen	10	re'sinәdʒәn	树脂原
 resinoid	10	'rezinɒid	a. 树脂状的, 树脂质的	n. 树脂状物质
 resinous	9	'rezinәs	a. 树脂的, 树脂质的, 树脂制的	[医] 树脂的, 树脂性的
-resins	10	'rezɪnz	n. 树脂, 松香( resin的复数形式 ); 合成树脂	v. 树脂, 松香( resin的第三人称单数 ); 合成树脂
+resins	5	'rezɪnz	n. 树脂, 松香( resin的复数形式 ); 合成树脂	v. 树脂, 松香( resin的第三人称单数 ); 合成树脂
 resiny	10	'rezini	a. 树脂质的, 含树脂的, 用树脂做的
 resiode	10	'resi,әud	变容二极管
 resipiscence	10	.resi'pisәns	n. 认错, 悔过	[法] 悔改, 认错, 悔过自新
@@ -5405,7 +5405,7 @@ resistable	10	ri'zistәbl	a. 可抵抗的
 resistance	3	ri'zistәns	n. 抵抗力, 反抗, 耐力, 阻力, 电阻	[化] 抵抗; 抗性; 阻力; 抗药性; 电阻
 resistance coil	5		电阻线圈
 resistance unit	3	riˈzistəns ˈju:nit	阻力单位，电阻件
-resistances	10	rɪ'zɪstənsɪz	n. 抵抗( resistance的复数形式 ); 阻力; 抗力; 电阻
+resistances	3	rɪ'zɪstənsɪz	n. 抵抗( resistance的复数形式 ); 阻力; 抗力; 电阻
 resistant	4	ri'zistәnt	n. 抵抗者, 反抗者	a. 抵抗的, 反抗的, 耐...的
 resistate	10	rɪ'zɪsteɪt	抗蚀残积
 resistent	10	ri'zistənt	a. 抵抗的, 有抵抗力的
@@ -5414,21 +5414,21 @@ resistibility	10	ri.zistә'biliti	n. 可抵抗性, 抵抗力
 resistible	9	ri'zistәbl	a. 可抵抗的, 抵抗得住的
 resisticon	10	ri'zistikɔn	高速电视摄象管
 resistin	10	ri'zistin	抵抗素, 一种锰铜电阻合金
-resisting	9		[法] 抗拒
+resisting	3		[法] 抗拒
 resistive	8	ri'zistiv	a. 抗...的, 电阻的
 resistivity	8	ri.zis'tiviti	n. 抵抗力, 电阻系数	[化] 电阻率
 resistless	10	ri'zistlis	a. 不能抵抗的, 无抵抗力的
 resisto	10	ri'zistәu	一种镍铁铬(电阻)合金
 resistojet	10	ri'zistә,dʒet	n. 电阻引擎, 电离式发动机
 resistor	7	ri'zistә	n. 电阻器	[化] 电阻器
-resistors	10	rɪ'zɪstəz	n. 电阻; 电阻器( resistor的复数形式 )
-resists	10	riˈzists	v. 使用武力阻止（某事）发生[取得成功]( resist的第三人称单数 ); 抵抗; 对抗; 阻挡
+resistors	7	rɪ'zɪstəz	n. 电阻; 电阻器( resistor的复数形式 )
+resists	3	riˈzists	v. 使用武力阻止（某事）发生[取得成功]( resist的第三人称单数 ); 抵抗; 对抗; 阻挡
 resit	9	'ri:sit	<英> vt.(尤指考试不及格后)再参加(考试)	vi.(考试不及格后)再考,重考
-resitting	10	ri:'sitiŋ	n. 再次开会, 再次开庭
+resitting	9	ri:'sitiŋ	n. 再次开会, 再次开庭
 resiweld	10	'reziweld	环氧树脂类粘合剂(商品名)
 resize	8		[计] 调整大小
 resizer	10	re'saizә	复装物, 复装整形模, 成形模
-resizing	10	ri'saiziŋ	(工件)恢复到所要求的尺寸
+resizing	8	ri'saiziŋ	(工件)恢复到所要求的尺寸
 reskill	10	ˌri:ˈskɪl	v. （使）学习新技能；（使）进行再培训
 resleeve	10	rez'li:v	换衬套, 换气缸套
 reslush	10	ri'slʌʃ	vt.[纸]再冲洗(干燥或半干燥纸浆)
@@ -5454,25 +5454,25 @@ resolve	3	ri'zɒlv	vi. 决定, 分解, 决心	vt. 使分解, 解析, 解决, 消
 resolve against	3		决定不,决心不,坚决反对…
 resolve into	3		分解成,还原成…
 resolve on	3		决心…,决定…
-resolved	8	ri'zɒlvd	a. 下定决心的, 断然的
+resolved	3	ri'zɒlvd	a. 下定决心的, 断然的
 resolvedly	10	ri'zɒlvidli	adv. 断然地
 resolvent	10	ri'zɒlvәnt	a. 有溶解力的, 使分解的, 消散的	n. 溶剂, 解决方法	[计] 消解式
-resolves	10	riˈzɔlvz	n. 决意, 决定( resolve的名词复数 ); （会议等的）决议	v. 决定, 决心( resolve的第三人称单数 ); 解决（问题、疑问。、困难等）; 分解; （指委员会或集会）表决
-resolving	10	ri'zɔlviŋ	n. 解析；分解
+resolves	3	riˈzɔlvz	n. 决意, 决定( resolve的名词复数 ); （会议等的）决议	v. 决定, 决心( resolve的第三人称单数 ); 解决（问题、疑问。、困难等）; 分解; （指委员会或集会）表决
+resolving	3	ri'zɔlviŋ	n. 解析；分解
 resonance	5	'rezәnәns	n. 共鸣, 回声, 反响, 谐振, 共振	[化] 共振; 共鸣
-resonances	10	'rezənənsɪs	n. 共鸣( resonance的复数形式 ); （声音） 洪亮; （文章、乐曲等） 激发联想的力量; （情感）同感
+resonances	5	'rezənənsɪs	n. 共鸣( resonance的复数形式 ); （声音） 洪亮; （文章、乐曲等） 激发联想的力量; （情感）同感
 resonant	6	'rezәnәnt	a. 共鸣的, 反响的, 洪亮的, 共振的	[医] 反响的, 叩响的, 共鸣的, 共振的
 resonantly	10	'rezənəntlɪ	adv. 共鸣地, 反响地
 resonate	5	'rezәneit	v. (使)共鸣, (使)共振
-resonated	10	ˈrezəneitid	v. 产生回声、共鸣或共振( resonate的过去式和过去分词 )
-resonates	10	ˈrezəneits	v. 产生回声、共鸣或共振( resonate的第三人称单数 )
-resonating	9	ˈrezəneitɪŋ	v. 产生回声、共鸣或共振( resonate的现在分词 )
+resonated	5	ˈrezəneitid	v. 产生回声、共鸣或共振( resonate的过去式和过去分词 )
+resonates	5	ˈrezəneits	v. 产生回声、共鸣或共振( resonate的第三人称单数 )
+resonating	5	ˈrezəneitɪŋ	v. 产生回声、共鸣或共振( resonate的现在分词 )
 resonator	8	'rezәneitә	n. 共鸣器, 共鸣体, 共振器	[化] 共振腔; 共振器; 共振电子排布
 resonatory	10	'rezənәtәri	a. 激起回响的,引起共鸣的
 resorb	10	ri'sɒ:b	v. 再吸收
 resorbed	10	riˈsɔ:bd	v. 再吸收( resorb的过去式和过去分词 )
-resorbing	10	riˈsɔ:bɪŋ	v. 再吸收( resorb的现在分词 )
-resorbs	10	riˈsɔ:bz	v. 再吸收( resorb的第三人称单数 )
+resorbing	10	riˈsɔ:bɪŋ	v. 再吸收( resorb的现在分词 )	v. 再吸收
+resorbs	10	riˈsɔ:bz	v. 再吸收( resorb的第三人称单数 )	v. 再吸收
 resorcin	10	ri'zɒ:sin	n. 间苯二酚	[化] 间苯二酚; 雷琐酚; 雷琐辛
 resorcinism	10	ri'zɔsinizәm	雷琐辛中毒, 间苯二酚中毒
 resorcitol	10	ri'zɔ:sitɔl	1,3-环己二醇
@@ -5483,20 +5483,20 @@ resorption	8	ri'sɔ:pʃәn	n. 再吸收, 再吞, 吸回作用, 再吸收作用, 
 resorptive	10	-tiv	a. 再吸收的, (体内组织的)吸回(作用)的
 resort	3	ri'zɒ:t	n. 度假胜地, 手段, 凭借, 常去之地	vi. 诉诸, 常去
 resort to violence	3		诉诸暴力
-resorted	10	riˈzɔ:tid	v. 求助于或诉诸某事物, 采取某手段或方法应急或作为对策( resort的过去式和过去分词 )
-resorting	10	riˈzɔ:tɪŋ	v. 求助于或诉诸某事物, 采取某手段或方法应急或作为对策( resort的现在分词 )
+resorted	3	riˈzɔ:tid	v. 求助于或诉诸某事物, 采取某手段或方法应急或作为对策( resort的过去式和过去分词 )
+resorting	3	riˈzɔ:tɪŋ	v. 求助于或诉诸某事物, 采取某手段或方法应急或作为对策( resort的现在分词 )
 resound	7	ri'zaund	vi. 回响, 鸣响, 反响, 驰名, 被传遍	vt. 使回响, 传颂
-resounded	10	rɪˈzaʊndid	v. （指声音等）回荡于某处( resound的过去式和过去分词 ); 产生回响; （指某处）回荡着声音
+resounded	7	rɪˈzaʊndid	v. （指声音等）回荡于某处( resound的过去式和过去分词 ); 产生回响; （指某处）回荡着声音
 resounding	6	ri'zaundiŋ	a. 响亮的, 轰动的
 resoundingly	8	rɪ'zaʊndɪŋlɪ	adv. 鸣响地; 回响地; 令人瞩目地; 轰动地
-resounds	10	rɪˈzaʊndz	v. （指声音等）回荡于某处( resound的第三人称单数 ); 产生回响; （指某处）回荡着声音
+resounds	7	rɪˈzaʊndz	v. （指声音等）回荡于某处( resound的第三人称单数 ); 产生回响; （指某处）回荡着声音
 resource	1	ri'sɒ:s	n. 资源, 财力, 办法, 策略, 急智, 消遣	[计] 资源
-resourced	9	rɪ'sɔ:st	a. 资源充足的
+resourced	1	rɪ'sɔ:st	a. 资源充足的
 resourceful	6	ri'sɒ:sful	a. 资源丰富的, 策略的, 机智的	[法] 资源丰富的, 善于遂机应变的, 足智多谋的
 resourcefulness	7		n. 足智多谋
 resourceless	10	rɪ'zɔ:slɪs	a. 无方略的, 无资力的
-resources	8		n. 资源；物力（resource的复数）
-resourcing	9		v. 向…提供资源（resource的ing形式）
+resources	1		n. 资源；物力（resource的复数）	n. 资源, 财力, 办法, 策略, 急智, 消遣	[计] 资源
+resourcing	1		v. 向…提供资源（resource的ing形式）
 respect	2	ri'spekt	n. 尊敬, 尊重, 问候	vt. 尊敬, 注意, 遵守
 respect oneself	5		自重
 respectability	6	rispektә'bilәti	n. 可敬, 有社会地位, 高尚, 体面, 习俗
@@ -5504,12 +5504,12 @@ respectabilize	10	ri'spektәbilaiz	vt.使显得体面, 把…视作体面
 respectable	4	ri'spektәbl	a. 值得尊重的, 人格高尚的, 相当数量的	n. 品格高尚的人
 respectably	8	ri'spektәbli	adv. 高尚地, 可观地, 相当地
 respectant	10	ris'pektәnt	a. 向后看的, 面对面的
-respected	4		a. 受尊敬的
+respected	2		a. 受尊敬的
 respecter	9	ri'spektә	n. 尊敬者, 注重者
-respecters	10	rɪˈspektəz	n. 尊重者, 尊敬者( respecter的复数形式 ); 对任何人一视同仁
+respecters	9	rɪˈspektəz	n. 尊重者, 尊敬者( respecter的复数形式 ); 对任何人一视同仁
 respectful	5	ri'spektful	a. 表示尊敬的, 有礼貌的, 谦恭的
 respectfully	6	ri'spektfuli	adv. 尊敬地
-respecting	6	ri'spektiŋ	prep. 关于, 鉴于
+respecting	2	ri'spektiŋ	prep. 关于, 鉴于
 respective	4	ri'spektiv	a. 分别的, 各自的
 respectively	3	ri'spektivli	adv. 各自地, 独自地, 个别地, 分别地
 respell	10	ri:'spel	vt. 再拼写
@@ -5519,7 +5519,7 @@ respirable	9	'respirәbl	a. 能被吸入的, 可呼吸的	[医] 可呼吸的, �
 respirate	10	'respәreit	vt.对…进行人工呼吸
 respiration	7	.respә'reiʃәn	n. 呼吸, 一口气, 呼吸作用	[化] 呼吸
 respirator	7	'respәreitә	n. 口罩, 防毒面具, 人工呼吸装置	[化] 防尘面罩; 防毒面罩
-respirators	10	'respəreɪtəz	n. 口罩, 防毒面具( respirator的复数形式 ); （人工）呼吸机
+respirators	7	'respəreɪtəz	n. 口罩, 防毒面具( respirator的复数形式 ); （人工）呼吸机
 respiratory	5	ri'spaiәrәtәri	a. 呼吸的	[医] 呼吸的
 respiratory center	5	ˈrespərəˌtɔ:ri: ˈsentə	呼吸中枢
 respiratory disease	5	ˈrespərəˌtɔ:ri: diˈzi:z	呼吸道疾病
@@ -5527,8 +5527,8 @@ respiratory disorder	5	ˈrespərəˌtɔ:ri: disˈɔ:də	呼吸障碍
 respiratory distress syndrome	5	ˈrespərəˌtɔ:ri: disˈtres ˈsindrəum	呼吸窘迫综合征
 respiratory organ	5	ˈrespərəˌtɔ:ri: ˈɔ:ɡən	呼吸器（官）
 respire	9	ri'spaiә	v. 呼吸
-respired	10	rɪˈspaɪəd	v. 呼吸( respire的过去式和过去分词 ); 呼气和吸气; （植物）进行呼吸
-respiring	10	rɪˈspaɪərɪŋ	v. 呼吸( respire的现在分词 ); 呼气和吸气; （植物）进行呼吸
+respired	9	rɪˈspaɪəd	v. 呼吸( respire的过去式和过去分词 ); 呼气和吸气; （植物）进行呼吸
+respiring	9	rɪˈspaɪərɪŋ	v. 呼吸( respire的现在分词 ); 呼气和吸气; （植物）进行呼吸
 respirometric	10	,respirәj'metrik	a. 呼吸运动的, 透气性测定的
 respite	6	'respait	n. 暂缓, 缓期执行	vt. 使暂缓
 resplend	10	ri'splend	vi.灿烂, 发亮
@@ -5539,13 +5539,13 @@ responaut	10	'respәjnɔ:t	n. 靠呼吸器维持呼吸的病人
 respond	1	ri'spɒnd	vt. 以...回答	vi. 回答, 响应, 回报, 有反应, 承担责任
 respond to	1		答复,响应,对…作出反应
 respond with	1		用…回答,报之以…
-responded	10	riˈspɔndid	v. 回答, 回报, 响应( respond的过去式和过去分词 ); 有反应; 有效果; 有影响
+responded	1	riˈspɔndid	v. 回答, 回报, 响应( respond的过去式和过去分词 ); 有反应; 有效果; 有影响
 respondence	10	ri'spɔndәns	n. 作答, 反应, 响应, 符合, 一致
 respondent	3	ri'spɒndәnt	a. 回答的, 应答的, 反射的	n. 应答者, 被告
 respondentia	10	,respɔn'denʃiә	n. [商]（部分货物安全运达后才偿还的）盘货抵押货款
-respondents	8	rɪs'pɒndənts	n. <律>（尤指离婚案的）被告( respondent的名词复数 ); 回答问题的人, （尤指）调查对象
+respondents	3	rɪs'pɒndənts	n. <律>（尤指离婚案的）被告( respondent的名词复数 ); 回答问题的人, （尤指）调查对象
 responder	6	ri'spɔndә(r)	n. 回答者, 响应者, 响应器, 应答机	[计] 响应站, 应答机
-responds	10	riˈspɔndz	v. 回答, 回报, 响应( respond的第三人称单数 ); 有反应; 有效果; 有影响
+responds	1	riˈspɔndz	v. 回答, 回报, 响应( respond的第三人称单数 ); 有反应; 有效果; 有影响
 responsa	10	ri'spɔnsә	responsum的复数
 response	1	ri'spɒns	n. 反应, 回答, 响应	[计] 应答
 responseless	10	rɪs'pɒnsləs	a. 没有反应的
@@ -5583,25 +5583,25 @@ restake	10	'risteik	再次捣杵(皮革)
 restamp	10	ri:'stæmp	再[重新]盖印, 另贴邮票
 restart	6	.ri:'stɑ:t	v. 重新开始, 重新启动	[计] 重新启动
 restartable	10	ri:'stɑ:tәbl	a. 可重新开始的,可重新起动的
-restarted	10	ri:ˈstɑ:tid	v. 重新开始, 重新启动( restart的过去式和过去分词 )
+restarted	6	ri:ˈstɑ:tid	v. 重新开始, 重新启动( restart的过去式和过去分词 )
 restarter	10	riː'stɑːt	vt.,vi. 重新开始；重新起动；再开始	n. 重新开始；重新起动；返聘，重新受雇(计划)
-restarts	10	ri:ˈstɑ:ts	n. 重新开始, 重新启动( restart的名词复数 )	v. 重新开始, 重新启动( restart的第三人称单数 )
+restarts	6	ri:ˈstɑ:ts	n. 重新开始, 重新启动( restart的名词复数 )	v. 重新开始, 重新启动( restart的第三人称单数 )
 restate	6	.ri:'steit	vt. 重新叙述, 重申	[法] 重新陈述, 再申明, 重申
-restated	8	ri:ˈsteɪtid	v. 重述或以另一种方式重申（某事物）( restate的过去式和过去分词 )
+restated	6	ri:ˈsteɪtid	v. 重述或以另一种方式重申（某事物）( restate的过去式和过去分词 )
 restatement	7	.ri:'steitmәnt	n. 再声明, 重述	[经] 重报, 重新陈述, 再声明
-restatements	10	ri:s'teɪtmənts	n. 再声明, 重述( restatement的复数形式 )
-restates	10	ri:ˈsteɪts	v. 重述或以另一种方式重申（某事物）( restate的第三人称单数 )
-restating	10	ri:ˈsteɪtɪŋ	v. 重述或以另一种方式重申（某事物）( restate的现在分词 )
+restatements	7	ri:s'teɪtmənts	n. 再声明, 重述( restatement的复数形式 )
+restates	6	ri:ˈsteɪts	v. 重述或以另一种方式重申（某事物）( restate的第三人称单数 )
+restating	6	ri:ˈsteɪtɪŋ	v. 重述或以另一种方式重申（某事物）( restate的现在分词 )
 restaurant	2	'restәrɒŋ	n. 餐馆, 饭店
 restaurant car	2	ˈrestərənt kɑ:	餐车
 restauranteria	10	,restәrɔn'tiәriә	[美](顾客自行取食的)自助菜馆
 restauranteur	10	-r:ŋ'tә, -rɔn'tә:	n. 餐馆老板
-restaurants	8	ˈrestərənts	n. 饭店( restaurant的名词复数 ); 餐馆; 饭馆; 菜馆
+restaurants	2	ˈrestərənts	n. 饭店( restaurant的名词复数 ); 餐馆; 饭馆; 菜馆
 restaurateur	6	restәrә'tә(r)	n. 餐馆老板
-restaurateurs	10	restərəˈtəz	n. 餐馆老板, 饭店主人( restaurateur的复数形式 )
+restaurateurs	6	restərəˈtəz	n. 餐馆老板, 饭店主人( restaurateur的复数形式 )
 restauration	10	,restә'reiʃәn	n. (建筑物等的)修复,修缮
 restauratrice	10	,restɔrә'tri:s, - tərә-	n. 餐馆女店主, 饭店女老板
-rested	8		a. 精力充沛的；休息得好的
+rested	1		a. 精力充沛的；休息得好的
 restenosis	9	,ri:sti'nәjsis	n. [医](尤指心瓣手术后的) 再狭窄
 resterilize	10	ri:'sterilaiz	vt.把..重新消毒
 restes	10	'resti:z	n. （resris的复数）[解]索状体, 绳状体
@@ -5609,7 +5609,7 @@ restful	7	'restful	a. 给人休息的, 素雅的, 安静的
 restfulness	10	'restfulnis	n. 宁静；安憩
 restharrow	10	'resthærәu	n. 葡萄芒柄花
 restiff	10	'restif	a. <古>=restive
-resting	6	'restiŋ	a. 静止的；休眠的
+resting	1	'restiŋ	a. 静止的；休眠的
 resting-place	10	'restiŋpleis	n. 休息处
 restis	10	'restis	n. （=restiform）[解]索状体, 绳状体
 restitute	10	'restitju:t	v. 复原, 归还
@@ -5626,9 +5626,9 @@ restlessly	7		adv. 不安地；慌张地
 restlessness	7		n. 坐立不安；不安定
 resto	10	'restәu	n. 余额；[加拿大口语]饭馆
 restock	7	.ri:'stɒk	vt. 重新进货, 再储存
-restocked	10	ˈri:ˈstɔkt	v. 重新进货, 再储存( restock的过去式和过去分词 )
-restocking	9		[经] 补进存货
-restocks	10	ˈri:ˈstɔks	v. 重新进货, 再储存( restock的第三人称单数 )
+restocked	7	ˈri:ˈstɔkt	v. 重新进货, 再储存( restock的过去式和过去分词 )
+restocking	7		[经] 补进存货
+restocks	7	ˈri:ˈstɔks	v. 重新进货, 再储存( restock的第三人称单数 )
 restorable	10	ri'stɒ:rәbl	a. 恢复原状的, 可恢复的, 可归还的
 restoral	10	ri'stɔ:rәl	n. 恢复, 归还, 复位, 复职, 赔偿, 修补, 重建, 修复物
 restoration	3	.restә'reiʃәn	n. 恢复, 归还, 复位	[医] 恢复, 康复, 复位, 回复, 修复
@@ -5638,23 +5638,23 @@ restorationist	9	,restə'reiʃənist	n. 众生复位说信徒；(旧建筑物等
 restorative	7	ri'stɒrәtiv	a. 恢复健康的, 滋补的	n. 兴奋药, 补药
 restore	3	ri'stɒ:	vt. 回复, 恢复, 归还, 修补, 修复	vt. 还原	vi. 还原	[计] 还原; DOS外部命令:从备份盘中取回文件
 restore all	3		全部还原
-restored	6		a. 精力充沛的；精力恢复的
+restored	3		a. 精力充沛的；精力恢复的
 restorer	7	ris'tɔ:rә	n. 修补者, 修建者, 修补物, 恢复剂	[计] 恢复设备, 复位器
-restorers	10	risˈtɔ:rəz	n. 修补者, 修建者( restorer的复数形式 )
-restores	10	riˈstɔ:z	v. 归还( restore的第三人称单数 ); 交还; 使恢复; 修复
-restoring	6		a. 恢复的
+restorers	7	risˈtɔ:rəz	n. 修补者, 修建者( restorer的复数形式 )
+restores	3	riˈstɔ:z	v. 归还( restore的第三人称单数 ); 交还; 使恢复; 修复
+restoring	3		a. 恢复的
 restrain	4	ri'strein	vt. 抑制, 阻止, 束缚	[法] 抑制, 遏制, 制止
 restrain from	4		制止, 抑制
 restrain oneself	5		克制自己,克己
-restrained	6	ri'streind	a. 限制的, 拘谨的, 克制的
+restrained	4	ri'streind	a. 限制的, 拘谨的, 克制的
 restrainedly	10	ri'streinidli	adv. 限制地, 谨慎地, 忍耐地
-restraining	6	ri'streiniŋ	a. 抑制的；遏制的；控制的
-restrains	10	risˈtreinz	v. 抑制( restrain的第三人称单数 ); 管制; 制止; 控制
+restraining	4	ri'streiniŋ	a. 抑制的；遏制的；控制的
+restrains	4	risˈtreinz	v. 抑制( restrain的第三人称单数 ); 管制; 制止; 控制
 restraint	4	ri'streint	n. 抑制, 克制, 束缚	[医] 约束, 拘束
-restraints	10	rɪst'reɪnts	n. 抑制( restraint的复数形式 ); 克制; 控制; 约束力
+restraints	4	rɪst'reɪnts	n. 抑制( restraint的复数形式 ); 克制; 控制; 约束力
 restrict	3	ri'strikt	vt. 限制, 限定, 约束	[医] 限制
-restricted	4	ri'striktid	a. 受限制的, 有限的
-restricted area	4		行车速度受到限制的地区
+restricted	3	ri'striktid	a. 受限制的, 有限的
+restricted area	3		行车速度受到限制的地区
 restrictedly	10	ri'striktidli	adv. 限制地
 restrictee	10	,ristrik'ti:	n. (出于政治等方面原因)行动自由受限制者,被管制者
 restriction	3	ri'strikʃәn	n. 限制, 限定, 约束	[计] 限定
@@ -5666,14 +5666,14 @@ restrictive	4	ri'striktiv	a. 限制的, 约束的, 限定的	n. 限制词
 restrictively	9	rɪ'strɪktɪvli	adv. 限制（性）地, 约束（性）地; 限制性地
 restrictiveness	9		n. 限制（性）, 约束（性）
 restrictivist	10	ri'striktivist	a. 限制(性)的
-restricts	10	risˈtrikts	v. （以法规）限制( restrict的第三人称单数 ); 约束; 束缚
+restricts	3	risˈtrikts	v. （以法规）限制( restrict的第三人称单数 ); 约束; 束缚
 restring	10	ri:'striŋ	vt. 为...重新装弦
 restringed	10	ri:'striŋ	v. 为…重新装弦
 restringing	10	rɪst'rɪnɡɪŋ	更换导线
 restroom	6	'restru:m	n. 洗手间；休息室；更衣室；厕所
 restructure	5	ri:'strʌktʃә	vt. 更改结构, 重建, 调整
-restructured	8	ˌri:ˈstrʌktʃəd	v. 重建, 改建, 重组( restructure的过去式和过去分词 )
-restructures	10	ˌri:ˈstrʌktʃəz	n. 重建, 改建, 重组( restructure的名词复数 )	v. 重建, 改建, 重组( restructure的第三人称单数 )
+restructured	5	ˌri:ˈstrʌktʃəd	v. 重建, 改建, 重组( restructure的过去式和过去分词 )
+restructures	5	ˌri:ˈstrʌktʃəz	n. 重建, 改建, 重组( restructure的名词复数 )	v. 重建, 改建, 重组( restructure的第三人称单数 )
 restructuring	4		[计] 重构的
 restrung	10	ˌri:ˈstrʌŋ	v. 重新装弦( restring的过去式和过去分词 )
 reststrahlen	10	'rest,strɑ:lәn	剩余射线
@@ -5689,16 +5689,16 @@ resulphurize	10	'ri:'sʌlfjuraiz	再硫化, 再用硫处理
 result	1	ri'zʌlt	n. 结果, 成绩, 答案	vi. 产生, 结果, 致使	[计] 结果
 resultant	5	ri'zʌltәnt	a. 结果的, 合成的	n. 结果, 合力, 生成物
 resultative	10	ri'zʌltәtiv	a. 表示结果的
-resulted	10	riˈzʌltid	v. 发生( result的过去式和过去分词 ); 导致; 随着发生; 结果发生
+resulted	1	riˈzʌltid	v. 发生( result的过去式和过去分词 ); 导致; 随着发生; 结果发生
 resultful	10	ri'zʌltful	a. 有结果的, 有效果的
-resulting	4	ri'zʌltiŋ	[计] 结果的, 合成的
-resulting trust	4	riˈzʌltiŋ trʌst	推定信托，事实构成的信托
+resulting	1	ri'zʌltiŋ	[计] 结果的, 合成的
+resulting trust	2	riˈzʌltiŋ trʌst	推定信托，事实构成的信托
 resultless	10	ri'zʌltlis	a. 无结果的, 无效果的
-results	8		n. 结果；成绩（result的复数）
+results	1		n. 结果；成绩（result的复数）	n. 结果, 成绩, 答案	vi. 产生, 结果, 致使	[计] 结果
 resumable	10	ri'zju:mәbl	a. 可恢复的, 能取回的, 能再开始的
 resume	3	ri'zju:m	vt. 重新开始, 取回, 恢复	vi. 再开始	n. 摘要, 个人简历	[计] 继续执行
-resumed	10	riˈzju:md	v. 重新开始( resume的过去式和过去分词 ); 重新获得; 重新占用; 恢复
-resuming	10	riˈzju:mɪŋ	v. 重新开始( resume的现在分词 ); 重新获得; 重新占用; 恢复
+resumed	3	riˈzju:md	v. 重新开始( resume的过去式和过去分词 ); 重新获得; 重新占用; 恢复
+resuming	3	riˈzju:mɪŋ	v. 重新开始( resume的现在分词 ); 重新获得; 重新占用; 恢复
 resummon	10	ri:'sʌmәn	vt. 再召唤	[法] 再传唤, 再传讯, 重新召集
 resummonfs	10	'ri:'sʌmәn	再[重新]召集, [律]再传唤
 resummons	10	ri:'sʌmәnz	pl. 再传唤	[法] 再传唤, 重新发出的传票
@@ -5710,28 +5710,28 @@ resupinated	10	rɪ'suːpɪneɪt; -'sjuː-	a. 向后倾斜的；仰卧的；【�
 resupine	10	,risju:'pain	a. 仰卧的
 resupply	8	,ri:sә'plai	v. 再供给, 再补给
 resurface	6	ri:'sә:fis	vi. 重铺路面	vi. 重新露面
-resurfaced	10	ˌri:ˈsə:fist	v. 给（路等）铺设新路面( resurface的过去式和过去分词 ); 重新升至表面, 重新露面
-resurfaces	10	ˌri:ˈsə:fisiz	v. 给（路等）铺设新路面( resurface的第三人称单数 ); 重新升至表面, 重新露面
-resurfacing	9	ri:'sә:fisiŋ	[化] 表面重修
+resurfaced	6	ˌri:ˈsə:fist	v. 给（路等）铺设新路面( resurface的过去式和过去分词 ); 重新升至表面, 重新露面
+resurfaces	6	ˌri:ˈsə:fisiz	v. 给（路等）铺设新路面( resurface的第三人称单数 ); 重新升至表面, 重新露面
+resurfacing	6	ri:'sә:fisiŋ	[化] 表面重修
 resurgam	10	ri'sә:^æm	n. 我将再起
 resurge	8	ri'sә:dʒ	vi. 再起, 复活, 复生
-resurged	10	riˈsə:dʒd	v. 复活( resurge的过去式和过去分词 )
+resurged	8	riˈsə:dʒd	v. 复活( resurge的过去式和过去分词 )
 resurgence	5	ri'sә:dʒәns	n. 再起, 复活, 再现
 resurgent	7	ri'sә:dʒәnt	a. 复生的, 复活的	n. 复活者
-resurging	10	riˈsə:dʒɪŋ	v. 复活( resurge的现在分词 )
+resurging	8	riˈsə:dʒɪŋ	v. 复活( resurge的现在分词 )	vi. 再起, 复活, 复生
 resurrect	5	.rezә'rekt	vi. 复活	vt. 使复活, 复兴, 恢复, 盗掘
-resurrected	8	ˌrezəˈrektid	v. 使复活( resurrect的过去式和过去分词 ); 使复苏; 使再活跃; 使再流行
-resurrecting	10	rezə'rekt	vt. 使复活；复兴；挖出	vi. 复活
+resurrected	5	ˌrezəˈrektid	v. 使复活( resurrect的过去式和过去分词 ); 使复苏; 使再活跃; 使再流行
+resurrecting	5	rezə'rekt	vt. 使复活；复兴；挖出	vi. 复活
 resurrection	5	.rezә'rekʃәn	n. 复活, 复兴, 恢复, 掘墓盗尸	[法] 复活, 恢复, 修复
 resurrectional	10	rezə'rekʃənəl	a. 复活的, 复兴的	复活的, 耶稣复活的, 复活节的
 resurrective	10	,rezә'rektiv	a. 促成复活的, 使死者复活的
-resurrects	10	ˌrezəˈrekts	v. 使复活( resurrect的第三人称单数 ); 使复苏; 使再活跃; 使再流行
+resurrects	5	ˌrezəˈrekts	v. 使复活( resurrect的第三人称单数 ); 使复苏; 使再活跃; 使再流行
 resurvey	9	'ri:sә(:)'vei	n. 再测量, 再勘查
 resuscitable	10	ri'sʌsitәbl	a. 能复活的, 能恢复的
 resuscitate	7	ri'sʌsiteit	v. (使)复苏, (使)复兴
-resuscitated	10	rɪˈsʌsɪˌteɪtid	v. 使（某人或某物）恢复知觉, 苏醒( resuscitate的过去式和过去分词 )
-resuscitates	10	rɪˈsʌsɪˌteɪts	v. 使（某人或某物）恢复知觉, 苏醒( resuscitate的第三人称单数 )
-resuscitating	10	rɪˈsʌsɪˌteɪtɪŋ	v. 使（某人或某物）恢复知觉, 苏醒( resuscitate的现在分词 )
+resuscitated	7	rɪˈsʌsɪˌteɪtid	v. 使（某人或某物）恢复知觉, 苏醒( resuscitate的过去式和过去分词 )
+resuscitates	7	rɪˈsʌsɪˌteɪts	v. 使（某人或某物）恢复知觉, 苏醒( resuscitate的第三人称单数 )
+resuscitating	7	rɪˈsʌsɪˌteɪtɪŋ	v. 使（某人或某物）恢复知觉, 苏醒( resuscitate的现在分词 )
 resuscitation	7	ri.sʌsi'teiʃәn	n. 复生, 复兴	[医] 复苏[术], 回生
 resuscitative	10	ri'sʌsiteitiv	a. 使复生的, 使复兴的
 resuscitator	10	ri'sʌsiteitә	n. 使复活的人, 复苏器	[医] 复苏器
@@ -5746,24 +5746,24 @@ retail gossip	4		传播流言
 retail park	3	ˈri:teil pɑ:k	n. 园林化购物中心; （郊外有停车场的）商业区
 retail therapy	3	ˈri:teil ˈθerəpi	n. 购物疗法
 retailer	4	'ri:teilә	n. 零售商人, 传播的人	[经] 零售商
-retailers	10	'ri:teɪləz	n. 零售商, 零售店( retailer的复数形式 )
-retailing	6	'ri:teiliŋ	n. 零售业
+retailers	4	'ri:teɪləz	n. 零售商, 零售店( retailer的复数形式 )
+retailing	3	'ri:teiliŋ	n. 零售业
 retailoring	10	ri:'teilәriŋ	还原熔炼
-retails	8		v. 零售；转述（retail的第三人称单数）
+retails	3		v. 零售；转述（retail的第三人称单数）	n. 零售	a. 零售的	vt. 零售, 详述, 传播
 retain	2	ri'tein	vt. 保持, 保有, 留住, 记得, 付定金聘请	[经] 保留, 留存
-retained	7	riˈteind	v. 保持( retain的过去式和过去分词 ); 拦住; 保存; 止住
+retained	2	riˈteind	v. 保持( retain的过去式和过去分词 ); 拦住; 保存; 止住
 retainer	6	ri'teinә	n. 家臣, 侍从, 保持者	[化] 保持器; 定位器; 隔栅; 隔环; 护圈; 止动器; 止动装置
-retainers	10	rɪ'teɪnəz	n. （尤指服务多年的）仆人( retainer的复数形式 ); （为保留租房而付的）租房订金; （聘请律师等的）预付费用; 牙
-retaining	7	rɪˈteɪnɪŋ	n. 保留, 保持, 维持防护	v. 保持( retain的现在分词 ); 拦住; 保存; 止住
-retains	10	riˈteinz	v. 保持( retain的第三人称单数 ); 拦住; 保存; 止住
+retainers	6	rɪ'teɪnəz	n. （尤指服务多年的）仆人( retainer的复数形式 ); （为保留租房而付的）租房订金; （聘请律师等的）预付费用; 牙
+retaining	2	rɪˈteɪnɪŋ	n. 保留, 保持, 维持防护	v. 保持( retain的现在分词 ); 拦住; 保存; 止住
+retains	2	riˈteinz	v. 保持( retain的第三人称单数 ); 拦住; 保存; 止住
 retake	7	ri:'teik	vt. 再取, 取回, 重摄	n. 重拍, 取回
 retaken	9	ˌri:ˈteɪkən	vt. 再拿（retake的过去分词形式）
-retakes	10	ri:ˈteɪks	n. 电影镜头的重拍( retake的名词复数 ); 重考; 补考; 参加重考或补考的人	v. 再拿( retake的第三人称单数 ); 再取; 重拍（照片、影片等）; 重新（考试等）
-retaking	10	ri:ˈteɪkɪŋ	v. 再拿( retake的现在分词 ); 再取; 重拍（照片、影片等）; 重新（考试等）
+retakes	7	ri:ˈteɪks	n. 电影镜头的重拍( retake的名词复数 ); 重考; 补考; 参加重考或补考的人	v. 再拿( retake的第三人称单数 ); 再取; 重拍（照片、影片等）; 重新（考试等）
+retaking	7	ri:ˈteɪkɪŋ	v. 再拿( retake的现在分词 ); 再取; 重拍（照片、影片等）; 重新（考试等）
 retaliate	6	ri'tælieit	vt. 报复, 回敬	vi. 报复, 以牙还牙
-retaliated	10	riˈtælieitid	v. 报复, 反击( retaliate的过去式和过去分词 )
-retaliates	10	riˈtælieits	v. 报复, 反击( retaliate的第三人称单数 )
-retaliating	10	riˈtælieitɪŋ	v. 报复, 反击( retaliate的现在分词 )
+retaliated	6	riˈtælieitid	v. 报复, 反击( retaliate的过去式和过去分词 )
+retaliates	6	riˈtælieits	v. 报复, 反击( retaliate的第三人称单数 )
+retaliating	6	riˈtælieitɪŋ	v. 报复, 反击( retaliate的现在分词 )
 retaliation	5	ri.tæli'eiʃәn	n. 报复	[法] 报仇, 报复, 回敬
 retaliative	10	ri'tælieitiv	a. 报复性的
 retaliatory	7	ri'tæliәtәri	a. 报复的	[经] 报复性的
@@ -5779,17 +5779,17 @@ retardee	10	ritɑ:'di:,-'tɑ:di:	n. <美>智力迟钝者
 retarder	10	ri'tɑ:dә	n. 阻滞物	[化] 阻滞剂; 迟延剂; 抑制剂; 阻聚剂
 retardin	10	ri'tɑ:din	阻滞素, 延缓素
 retardment	10	ri'tɑ:dmәnt	n. 减速, 耽误
-retards	10	rɪˈtɑ:dz	v. 使减速( retard的第三人称单数 ); 妨碍; 阻止; 推迟
+retards	7	rɪˈtɑ:dz	v. 使减速( retard的第三人称单数 ); 妨碍; 阻止; 推迟
 retarget	9	ri'tɑ:ɡit	vt. 把…作为新目标（或对象）, 把…指向新目标
 retch	7	retʃ	vi. 作呕, 反胃	vt. 呕吐	n. 反胃, 呕吐声
-retched	10	retʃt	v. 干呕( retch的过去式和过去分词 )
-retches	10	retʃiz	v. 干呕( retch的第三人称单数 )
-retching	9		[医] 干呕
+retched	7	retʃt	v. 干呕( retch的过去式和过去分词 )	vi. 作呕, 反胃	vt. 呕吐	n. 反胃, 呕吐声
+retches	7	retʃiz	v. 干呕( retch的第三人称单数 )	vi. 作呕, 反胃	vt. 呕吐	n. 反胃, 呕吐声
+retching	7		[医] 干呕
 retd	8	'rɪtd	abbr. retained 保持的; retired 退休的; 退却的; returned 已回国的
 retecious	10	ri:'teʃəs	网状的
 retell	7	ri:'tel	vt. 再讲, 重复, 重说
 retelling	7	ri:ˈtelɪŋ	v. （以不同的方式或语言）复述, 重述( retell的现在分词 )
-retells	10	ri:ˈtelz	v. （以不同的方式或语言）复述, 重述( retell的第三人称单数 )
+retells	7	ri:ˈtelz	v. （以不同的方式或语言）复述, 重述( retell的第三人称单数 )
 retentate	10	ri'tenteit	n. ( 在渗析过程中未能通过半透膜而被保留下的) 保留物,滞留物
 retention	4	ri'tenʃәn	n. 保持, 留置, 保留, 保持力, 保留物, 记忆, 停滞, 固位	[计] 保贸, 保持
 retentive	9	ri'tentiv	a. 保持的, 有保持力的, 记性好的
@@ -5799,12 +5799,12 @@ retentivity	10	.ri:ten'tiviti	n. 保持力, 记忆力, 顽磁性	[化] 剩余磁
 retentor	10	ri'tentә	保持肌
 retenue	10	rәtә'nu:	<法>n.克制,节制, 谨慎
 retest	7	ri:'test	[计] 重复测试	[化] 复试; 重新试验
-retesting	9		v. 再试验；再检查（retest的ing形式）	n. 重新检验；重新试验
+retesting	7		v. 再试验；再检查（retest的ing形式）	n. 重新检验；重新试验
 retexture	10	ri:'tekstʃә	vt. 处理...使恢复原有质地
 rethi	10	'reθi	用于雕刻象牙的一种锉刀
 rethink	5	ri:'θiŋk	v. 再想, 重想
-rethinking	7	ri:ˈθɪŋkɪŋ	v. 重新考虑或再想( rethink的现在分词 )
-rethinks	10	ri:ˈθɪŋks	n. 再思考, 反思( rethink的名词复数 )	v. 重新考虑或再想( rethink的第三人称单数 )
+rethinking	5	ri:ˈθɪŋkɪŋ	v. 重新考虑或再想( rethink的现在分词 )
+rethinks	5	ri:ˈθɪŋks	n. 再思考, 反思( rethink的名词复数 )	v. 重新考虑或再想( rethink的第三人称单数 )
 rethought	9	ˌri:ˈθɔ:t	v. 重新考虑或再想( rethink的过去式和过去分词 )
 rethread	10	ri'θred	重新喂料, 重新穿进
 rethreasher	10	ri'θreʃә	二次脱粒装置, 复脱器
@@ -5824,7 +5824,7 @@ reticulates	10	rɪ'tɪkjʊleɪt	a. 网状的	vt. 使成网状	vi. 成网状
 reticulating	10	rɪ'tɪkjʊleɪt	a. 网状的	vt. 使成网状	vi. 成网状
 reticulation	8	ri.tikju'leiʃәn	n. 网眼, 网状, 网状物	[医] 网状形成
 reticule	9	'retikju:l	n. (女用)手提袋, 网袋
-reticules	10	'retɪkjuːl	n. 手提袋, 网袋（女用的）
+reticules	9	'retɪkjuːl	n. 手提袋, 网袋（女用的）
 reticulitis	10	ri,tikjj'laitis	n. [兽医]蜂窝胃炎(反刍动物第二胃的一种炎症)
 reticulocyte	10	ri'tikjulәu,sait	n. 网状细胞	[医] 网状细胞, 网织红细胞
 reticulose	10	ri'tikjulәus	a. 网状的
@@ -5836,7 +5836,7 @@ retime	10	rɪ'ti:m	重新定时
 retina	6	'retinә	n. 视网膜	[医] 视网膜
 retinacula	10	,retɪ'nækjʊlə	n. 支持带( retinaculum的名词复数 ); 韧带; 翅缰钩; 着粉腺
 retinacular	10	-lә(r)	a. 支持带的, 韧带的
-retinae	10	'retini:,-nai	视网膜
+retinae	6	'retini:,-nai	视网膜
 retinal	7	'rentinl	a. 视网膜的	[化] 视黄醛
 retinalite	10	ri'tinәlait	n. (有树脂光泽的)蛇纹石
 retinene	10	'retini:n	n. 视网醛, 维生素A醛
@@ -5855,7 +5855,7 @@ retinoscopy	10	.reti'nɒskәpi	n. 视网膜检影法	[医] 视网膜镜检查, �
 retinotectal	10	,retinәj'tektәl	a. 连接视网膜和中脑顶盖神经纤维的
 retinue	7	'retinju:	n. 随行人员, 侍从们
 retinued	10	'retinju:d	a. 在随员[待从]簇拥下的
-retinues	10	ˈretnˌu:z	n. 一批随员( retinue的复数形式 )
+retinues	7	ˈretnˌu:z	n. 一批随员( retinue的复数形式 )	n. 随行人员, 侍从们
 retinulae	10	rɪtɪn'jʊli:	n. 小网膜（指昆虫复眼中小眼的色素细胞）( retinula的名词复数 ); 网膜细胞
 retiracy	10	ri'taiәrәsi	n. 退隐,遁世, 能保证退休后温饱无虞的财产
 retiral	9	ri'taiәrәl	n. 退休, 退却,撤退
@@ -5871,52 +5871,52 @@ retired list	3		退役官兵名单
 retired person	3	rɪˈtaɪəd ˈpə:sən	退休人员
 retiredness	10	riˊtaiәdnis	n. 隐退;退缩;远隔
 retiree	5	ri.taiә'ri:	n. 退休人员, 退休者	[法] 退休者, 退职者
-retirees	10	rɪˌtaɪərˈi:z	n. 退休者, 退职者, 退役者( retiree的复数形式 )
+retirees	5	rɪˌtaɪərˈi:z	n. 退休者, 退职者, 退役者( retiree的复数形式 )
 retirement	3	ri'taiәmәnt	n. 退休, 隐居, 撤退	[经] 退休, 退股, (固定资产)报废
 retirement home	3	rɪˈtaɪəmənt həum	n. 养老院；敬老院
 retirement pension	3		退休金
 retirement plan	3	rɪˈtaɪəmənt plæn	退休金计划, 养老金计划
-retirements	10	rɪˈtaɪəmənts	n. 退休( retirement的复数形式 ); 退职; 退役; 退休的实例
-retires	10	riˈtaiəz	v. 退职, 退役, （使）退休( retire的第三人称单数 ); 退下; 撤退; 就寝
-retiring	6	ri'tairiŋ	a. 行将隐退的, 行将退休的, 就寝的
+retirements	3	rɪˈtaɪəmənts	n. 退休( retirement的复数形式 ); 退职; 退役; 退休的实例
+retires	3	riˈtaiəz	v. 退职, 退役, （使）退休( retire的第三人称单数 ); 退下; 撤退; 就寝
+retiring	3	ri'tairiŋ	a. 行将隐退的, 行将退休的, 就寝的
 retiuline	10	ri'tikjuli:n	网脉(番荔枝)碱
 retold	9	ri:'tәuld	retell的过去式和过去分词
 retook	9	'ri:'tuk	vbl.retake的过去式
 retool	7	'ri:'tu:l	[化] 重新装备
-retooled	9	ˌri:ˈtu:ld	v. （给…）更换工具, （给…）更换机械设备( retool的过去式和过去分词 ); 改组, 革新
-retooling	9		[经] 给机械装备新工具, 革新机械以生产新产品
-retools	10	ˌri:ˈtu:lz	v. （给…）更换工具, （给…）更换机械设备( retool的第三人称单数 ); 改组, 革新
+retooled	7	ˌri:ˈtu:ld	v. （给…）更换工具, （给…）更换机械设备( retool的过去式和过去分词 ); 改组, 革新
+retooling	7		[经] 给机械装备新工具, 革新机械以生产新产品
+retools	7	ˌri:ˈtu:lz	v. （给…）更换工具, （给…）更换机械设备( retool的第三人称单数 ); 改组, 革新
 retorsion	10	ri'tɔ:ʃәn	n. 报复行为
 retort	5	ri'tɒ:t	n. 反驳, 顶嘴, 蒸馏器, 曲颈甑	vi. 反驳, 回嘴, 反击	vt. 反击, 反驳, 蒸馏
-retorted	10	riˈtɔ:tid	v. 反驳( retort的过去式和过去分词 )
-retorting	10	ri'tɔ:tiŋ	甑馏, 干馏
+retorted	5	riˈtɔ:tid	v. 反驳( retort的过去式和过去分词 )	n. 反驳, 顶嘴, 蒸馏器, 曲颈甑	vi. 反驳, 回嘴, 反击	vt. 反击, 反驳, 蒸馏
+retorting	5	ri'tɔ:tiŋ	甑馏, 干馏
 retortion	10	ri'tɒ:ʃәn	n. 扭曲, 后弯, 报复
-retorts	10	riˈtɔ:ts	n. 反驳, 回嘴( retort的名词复数 ); 反驳的回答	v. 反驳( retort的第三人称单数 )
+retorts	5	riˈtɔ:ts	n. 反驳, 回嘴( retort的名词复数 ); 反驳的回答	v. 反驳( retort的第三人称单数 )
 retouch	8	.ri:'tʌtʃ	v. 润饰, 修整	n. 润饰, 修整, 修整部分
-retouched	10	ˌri:ˈtʌtʃt	v. 润色, 修描（照片）( retouch的过去式和过去分词 )
-retouches	10	ˌri:ˈtʌtʃiz	v. 润色, 修描（照片）( retouch的第三人称单数 )
+retouched	8	ˌri:ˈtʌtʃt	v. 润色, 修描（照片）( retouch的过去式和过去分词 )
+retouches	8	ˌri:ˈtʌtʃiz	v. 润色, 修描（照片）( retouch的第三人称单数 )
 retour	10	ri'tuә	v. 回到原地, 归还
 retrace	6	ri'treis	vt. 追溯, 折回, 绕回	[电] 返驰
-retraced	10	ri:ˈtreɪst	v. 折回( retrace的过去式和过去分词 ); 回忆; 回顾; 追溯
-retraces	10	ri:ˈtreɪsiz	v. 折回( retrace的第三人称单数 ); 回忆; 回顾; 追溯
-retracing	10	ri:ˈtreɪsɪŋ	v. 折回( retrace的现在分词 ); 回忆; 回顾; 追溯
+retraced	6	ri:ˈtreɪst	v. 折回( retrace的过去式和过去分词 ); 回忆; 回顾; 追溯
+retraces	6	ri:ˈtreɪsiz	v. 折回( retrace的第三人称单数 ); 回忆; 回顾; 追溯
+retracing	6	ri:ˈtreɪsɪŋ	v. 折回( retrace的现在分词 ); 回忆; 回顾; 追溯
 retract	6	ri'trækt	v. 缩回, 收回, 取消, 撤消
 retractable	7	ri'træktәbl	a. 可缩回的, 伸缩自如的, 可取消的
 retractation	10	.ri:træk'teiʃәn	n. 撤回, 缩回
-retracted	9		a. 可伸缩的
+retracted	6		a. 可伸缩的
 retractible	10	ri'træktәbl	a. 可收回的
 retractile	10	ri'træktail	a. 伸缩自如的, 缩回的, 收缩的	[医] 可退缩的, 可缩回的
 retractility	10	.ri:træk'tiliti	n. 伸缩性	[医] 退缩性, 缩回性
 retraction	7	ri'trækʃәn	n. 缩进, 撤回	[医] 退缩, 缩回
-retractions	10	rɪ'trækʃən	n. 撤回, 撤销；收回
+retractions	7	rɪ'trækʃən	n. 撤回, 撤销；收回
 retractive	10	ri'træktiv	a. 缩进的
 retractor	9	ri'træktә	n. 食言的人, 牵拉肌, 牵开器	[医] 牵开器, 缩肌
-retracts	10	rɪˈtrækts	v. 撤回或撤消( retract的第三人称单数 ); 拒绝执行或遵守; 缩回; 拉回
+retracts	6	rɪˈtrækts	v. 撤回或撤消( retract的第三人称单数 ); 拒绝执行或遵守; 缩回; 拉回
 retrad	10	'ri:træd	adv. 向后地
 retrain	6	ri:'trein	vt. 重新训练, 再训练
-retrained	10	ri:ˈtreind	v. 重新教育, 再教育( retrain的过去式和过去分词 )
+retrained	6	ri:ˈtreind	v. 重新教育, 再教育( retrain的过去式和过去分词 )
 retrainee	10	ri:,trei'ni:	n. 接受再训练者
-retraining	7		n. 再训练
+retraining	6		n. 再训练
 retrains	10	ri:ˈtreinz	v. 重新教育, 再教育( retrain的第三人称单数 )
 retral	10	'ri:trәl	a. 背部的, 后部的, 倒退的
 retransfer	10	,ri:træns'fә:	n. 重新传送	v. 再转移, 转移到原状
@@ -5928,23 +5928,23 @@ retransmission	9	,ri:trænz'miʃәn	[计] 重发, 重传, 转发
 retransmit	9	,ri:trænz'mit	转播, 转发, 中继站发送
 retransposing	10	,ri:træns'pәuziŋ	重交叉[易位], 再转装置
 retread	8	.ri:'tred	vt. 给...装胎面, 翻新	n. 新胎面
-retreaded	10	ˈri:ˈtredid	v. 翻新( retread的过去式和过去分词 )
-retreads	10	ˈri:ˈtredz	n. 翻新( retread的名词复数 )	v. 翻新( retread的第三人称单数 )
+retreaded	8	ˈri:ˈtredid	v. 翻新( retread的过去式和过去分词 )
+retreads	8	ˈri:ˈtredz	n. 翻新( retread的名词复数 )	v. 翻新( retread的第三人称单数 )
 retreat	4	ri'tri:t	n. 休息寓所, 撤退, 隐居, 退避	vi. 撤退, 隐退, 向后倾	vt. 退(棋)
 retreat from	4		放弃, 退出
 retreatant	10	ri'tri:tənt	n. （深居修道院等处的）静修者
-retreated	10	riˈtri:tid	v. 撤退( retreat的过去式和过去分词 ); 隐退; 离开; 规避
-retreating	7		[化] 再精制; 再处理
+retreated	4	riˈtri:tid	v. 撤退( retreat的过去式和过去分词 ); 隐退; 离开; 规避
+retreating	4		[化] 再精制; 再处理
 retreatism	10	ri'tri:tizəm	n. 退却主义, 逃跑主义
-retreats	10	riˈtri:ts	v. 撤退( retreat的第三人称单数 ); 隐退; 离开; 规避
+retreats	4	riˈtri:ts	v. 撤退( retreat的第三人称单数 ); 隐退; 离开; 规避
 retree	10	ri'tri:	n. 次等纸
 retrench	8	ri'trentʃ	vt. 紧缩, 减少, 删除	vi. 削减费用
-retrenched	10	rɪˈtrentʃt	v. 紧缩开支( retrench的过去式和过去分词 ); 削减（费用）; 节省
-retrenches	10	rɪˈtrentʃiz	v. 紧缩开支( retrench的第三人称单数 ); 削减（费用）; 节省
-retrenching	10	rɪˈtrentʃɪŋ	v. 紧缩开支( retrench的现在分词 ); 削减（费用）; 节省
+retrenched	8	rɪˈtrentʃt	v. 紧缩开支( retrench的过去式和过去分词 ); 削减（费用）; 节省
+retrenches	8	rɪˈtrentʃiz	v. 紧缩开支( retrench的第三人称单数 ); 削减（费用）; 节省
+retrenching	8	rɪˈtrentʃɪŋ	v. 紧缩开支( retrench的现在分词 ); 削减（费用）; 节省
 retrenchment	7	ri'trentʃmәnt,ri:-	n. 紧缩, 节省, 删节	[医] 赘余组织切除术
 retrial	8	ri:'traiәl	n. 再审, 复试, 再试验	[法] 再审, 复审
-retrials	10	ri:ˈtraɪəlz	n. 再审, 复审( retrial的复数形式 )
+retrials	8	ri:ˈtraɪəlz	n. 再审, 复审( retrial的复数形式 )
 retribalization	10	riː,traɪbəlaɪ'zeɪʃən	再度部落化
 retribalize	10	ri:'traibәlaiz	vt.使(人、社会)重新部落化,使复归部落状态
 retribution	6	.retri'bju:ʃәn	n. 报应, 惩罚, 报酬	[法] 惩罚, 报应, 报答
@@ -5952,14 +5952,14 @@ retributive	8	ri'tribjutiv	a. 报应的
 retributivism	10	ri'tribjjtivizəm	n. [律](认为刑罚是对罪犯造成的损害的一种报复行为的)报复主义,惩罚主义
 retributor	10	ri'tribjjtә(r)	n. 惩罚者,报偿者
 retributory	10	ri'tribjutәri	a. 报应的
-retried	10	ri:ˈtraid	v. 再试, 再审( retry的过去式和过去分词 )
+retried	8	ri:ˈtraid	v. 再试, 再审( retry的过去式和过去分词 )
 retrievable	9	ri'tri:vәbl	a. 可取回的, 可恢复的, 可挽回的
 retrieval	5	ri'tri:vl	n. 取回, 恢复, 检索	[计] 检索
 retrieve	4	ri'tri:v	vt. 取回, 挽回, 弥补, 恢复, 补偿, 回忆, 检索	vi. 找回猎物	n. 取回, 恢复, 救险球	[计] 检索
-retrieved	9		v. 重新取回；恢复；补偿；挽救（retrieved的过去分词）
+retrieved	4		v. 重新取回；恢复；补偿；挽救（retrieved的过去分词）
 retriever	6	ri'tri:vә	n. 取回的人
-retrievers	10	riˈtri:vəz	n. 寻猎物犬( retriever的复数形式 )
-retrieves	10	riˈtri:vz	v. 取回( retrieve的第三人称单数 ); 恢复; 寻回; 检索（储存的信息）
+retrievers	6	riˈtri:vəz	n. 寻猎物犬( retriever的复数形式 )
+retrieves	4	riˈtri:vz	v. 取回( retrieve的第三人称单数 ); 恢复; 寻回; 检索（储存的信息）
 retrim	10	ri:t'rɪm	重新调整; 再调平; 再调整; 再平衡
 retro	6	'retrәu	n. 制动火箭, 减速火箭；（服装式样等）重新流行
 retro-chic	10	'retrəuʃik	adj. (衣着式样、音乐等)流行的，时髦的	n. 近期的时尚，不久前的时尚(或时髦)
@@ -5982,9 +5982,9 @@ retrodiffusion	10	,retrәudi'fju:ʒәn	后向散射, 反散射
 retroengine	10	'retrәu,endʒin	n. [空]制动发动机
 retrofire	10	'retrә,faiә	v. 点火发动	n. [语]卷舌(音质), (火箭)点火发动
 retrofit	7	'retrә,fit	n. 式样翻新	vt.vi. 式样翻新	[计] 更新; 改进
-retrofits	10	ˈretrəˌfits	n. 式样翻新, 花样翻新( retrofit的名词复数 )	v. 给机器设备装配（新部件）, 翻新, 改型( retrofit的第三人称单数 )
-retrofitted	9	'retrəʊfɪtɪd	v. 给机器设备装配（新部件）, 翻新, 改型( retrofit的过去式和过去分词 )
-retrofitting	9		n. 改装
+retrofits	7	ˈretrəˌfits	n. 式样翻新, 花样翻新( retrofit的名词复数 )	v. 给机器设备装配（新部件）, 翻新, 改型( retrofit的第三人称单数 )
+retrofitted	7	'retrəʊfɪtɪd	v. 给机器设备装配（新部件）, 翻新, 改型( retrofit的过去式和过去分词 )
+retrofitting	7		n. 改装
 retroflected	10	,retrә?'flektid	a. 向后弯曲的, 翻转的
 retroflection	10	,retrә?'flekʃәn	n. 反曲, 翻转, 后屈
 retroflex	10	'retrәufleks	a. 反曲的, 翻转的	[医] 后屈
@@ -5992,9 +5992,9 @@ retroflexed	10	'retrәuflekst	a. 反曲的, 翻转的	[医] 后屈的
 retroflexion	10	.retrә'flekʃәn	n. 反折, 翻转, 子宫后屈	[医] 后屈
 retrogradation	10	.retrәgrә'deiʃәn	n. 逆行, 退化, 倒退	[机] 退减作用
 retrograde	7	'retrәgreid	a. 后退的, 倒退的, 退步的	vi. 倒退, 退步, 回顾
-retrograded	10	ˈretrəˌgreɪdid	v. 向后的( retrograde的过去式和过去分词 ); 后退的; 退化的; 恶化的
+retrograded	7	ˈretrəˌgreɪdid	v. 向后的( retrograde的过去式和过去分词 ); 后退的; 退化的; 恶化的
 retrogradely	10	retrəɡ'reɪdlɪ	后退地, 向后地, 颠倒地
-retrograding	10	ˈretrəˌgreɪdɪŋ	v. 向后的( retrograde的现在分词 ); 后退的; 退化的; 恶化的
+retrograding	7	ˈretrəˌgreɪdɪŋ	v. 向后的( retrograde的现在分词 ); 后退的; 退化的; 恶化的
 retrogress	10	.retrә'gres	vi. 倒退, 退化, 退步
 retrogressed	10	ˈretrəˌgrest	v. 倒退, 逆行, 退化( retrogress的过去式和过去分词 )
 retrogressing	10	ˈretrəˌgresɪŋ	v. 倒退, 逆行, 退化( retrogress的现在分词 )
@@ -6016,13 +6016,13 @@ retroreflector	10	,retrәjri'flektә(r)	n. 回射器
 retrorocket	10	'retrәjrɔkit	n. 制动[减速]火箭系统
 retrorse	10	ri'trɒ:s	a. 反弯的, 反向的, 向下弯的
 retrospect	5	'retrәspekt	n. 回顾, 追忆, 回溯	v. 回顾, 追忆
-retrospected	10	ˈretrəspektid	v. 回顾, 回想( retrospect的过去式和过去分词 )
-retrospecting	10	ˈretrəspektɪŋ	v. 回顾, 回想( retrospect的现在分词 )
+retrospected	5	ˈretrəspektid	v. 回顾, 回想( retrospect的过去式和过去分词 )
+retrospecting	5	ˈretrəspektɪŋ	v. 回顾, 回想( retrospect的现在分词 )
 retrospection	9	.retrә'spekʃәn	n. 回顾, 追忆, 反省	[医] 追想, 回忆
 retrospective	5	.retrә'spektiv	a. 回顾的, 怀旧的, 在后面的	n. 回顾展
 retrospectively	6	ˌretrə'spektɪvlɪ	adv. 回顾地
-retrospectives	10	ˌretrəˈspektɪvz	n. 回顾的( retrospective的复数形式 ); （指法律、支付关系等）有追溯效力的
-retrospects	10	ˈretrəspekts	n. 回顾, 回想( retrospect的名词复数 )	v. 回顾, 回想( retrospect的第三人称单数 )
+retrospectives	5	ˌretrəˈspektɪvz	n. 回顾的( retrospective的复数形式 ); （指法律、支付关系等）有追溯效力的
+retrospects	5	ˈretrəspekts	n. 回顾, 回想( retrospect的名词复数 )	v. 回顾, 回想( retrospect的第三人称单数 )
 retrospectus	10	,retrә?'spektәs	n. 回顾性评论,简要回顾
 retroussage	10	rәtru:'sɑ:ʒ	<法>n.[印]油墨移印
 retrousse	10	rә'tru:sei; (?@) retrj'sei	a. 向上翻的
@@ -6038,26 +6038,26 @@ retruded	10	ri'tru:d	vt. 在…造成（牙齿的）后移状态
 retruding	10	ri'tru:d	vt. 在…造成（牙齿的）后移状态
 retrusion	10	ri'tru:ʃәn	n. 牙齿的后移状态
 retry	8	.ri:'trai	vt. 再试, 再审	[计] 重发; 重试
-retrying	10	ri:ˈtraiŋ	v. 再试, 再审( retry的现在分词 )
+retrying	8	ri:ˈtraiŋ	v. 再试, 再审( retry的现在分词 )	vt. 再试, 再审	[计] 重发; 重试
 retsina	10	'retsinә	n. 松香味希腊葡萄酒
-retted	10	retid	v. 浸水使柔软, 受潮湿腐烂( ret的过去式和过去分词 )
+retted	9	retid	v. 浸水使柔软, 受潮湿腐烂( ret的过去式和过去分词 )
 rettery	10	'retәri	n. 浸麻场, 沤麻场
-retting	10	'retiŋ	n. 沤麻	[机] 沤解
+retting	9	'retiŋ	n. 沤麻	[机] 沤解
 retune	9	ri:'thu:n	v. 重新调整(调节)
 returf	10	,ri:'t\\\\:f	v. 再铺绿草
 return	1	ri'tә:n	n. 回来, 返回, 来回票, 归还, 报答, 利润率, 报告书	a. 返回的, 回程的, 报答的, 反向的, 重现的, 复原的	vi. 返回, 归还, 回来	vt. 归还, 还, 回报, 产生, 反射, 报告, 申报, 退回
 return a visit	1		回访
 return game	1		回访比赛
 return rate	1		回报率，回收率
-return thanks	2		答谢,回敬
+return thanks	1		答谢,回敬
 return the compliment	4		投桃报李,回报
 return to	1		回复到...
 return visit	1	riˈtə:n ˈvizit	复诊
 returnable	9	ri'tә:nәbl	a. 可归还的, 应交还的	[化] 可回收使用的
-returned	8	ri'tә:nd	a. 被送回的, 归来的	[法] 已回来的, 已归还的
+returned	1	ri'tә:nd	a. 被送回的, 归来的	[法] 已回来的, 已归还的
 returnee	7	ri.tә:'ni:	n. 回国人员, 返回者
 returner	7	ri'tә:nә	n. 离职生养小孩一段时间后复职的妇女；回击者
-returning	6		v. 归还, 返回, 回复（return的ing形式）
+returning	1		v. 归还, 返回, 回复（return的ing形式）
 returnless	10	ri'tә:nlis	a. 回不来的
 retuse	10	ri'tju:s	a. 浅凹形的
 retype	9	ri:'taip	vt. 重打字
@@ -6066,16 +6066,16 @@ reuben	8		n. 鲁宾（男子名）；流便（圣经人物）
 reune	10	ri:'ju:n	vi. 重新聚会
 reunification	6	,ri:ju:nifi'keiʃәn,ri:,ju:-	n. 使重新统一, 使重新团结
 reunified	8	riː'juːnɪfaɪ	vt. 使重新统一；再统一, 再联合
-reunifies	10	riː'juːnɪfaɪ	vt. 使重新统一；再统一, 再联合
+reunifies	8	riː'juːnɪfaɪ	vt. 使重新统一；再统一, 再联合
 reunify	8	ri:'ju:nifai	vt. 使重新统一
-reunifying	10	riː'juːnɪfaɪ	vt. 使重新统一；再统一, 再联合
+reunifying	8	riː'juːnɪfaɪ	vt. 使重新统一；再统一, 再联合
 reunion	4	ri:'ju:njәn	n. 团圆, 重聚	[医] 再连合, 复连[合]
 reunion dinner	4	ˌri:ˈju:niən ˈdinə	n. 团圆饭
 reunionist	10	ri:'ju:njәnist	n. (英国国教与天主教)再联合论者
-reunions	10	ˌri:ˈju:niənz	n. 相聚( reunion的复数形式 ); 团圆; 重逢; 团聚
+reunions	4	ˌri:ˈju:niənz	n. 相聚( reunion的复数形式 ); 团圆; 重逢; 团聚
 reunite	5	.ri:ju:'nait	v. (使)再联合
-reunited	8		v. 重聚；使再结合（reunite的过去式和过去分词）
-reunites	10	ˌri:ju:ˈnaɪts	v. （使某人或某物）再次联合, 重聚( reunite的第三人称单数 )
+reunited	5		v. 重聚；使再结合（reunite的过去式和过去分词）
+reunites	5	ˌri:ju:ˈnaɪts	v. （使某人或某物）再次联合, 重聚( reunite的第三人称单数 )
 reuniting	10	ˌri:ju:ˈnaɪtɪŋ	v. （使某人或某物）再次联合, 重聚( reunite的现在分词 )
 reupholster	10	ri:ʌp'hәjlstә(r)	vt.为(沙发、软椅等)重装椅面, 给…装新椅面
 reuptake	8	,ri:'ʌpteik	n. (神经细胞对化学物质的)再吸收,再摄取
@@ -6083,11 +6083,11 @@ reurge	10	ri:'\\\\:dʒ	v. 再推动, 再催促, 再强烈要求
 reusable	7	ri:'ju:zәbl	a. 可以再度使用的	[计] 可重复使用的; 可再用的
 reusage	10	,ri:'ju:sidʒ,-zi-	n. 再使用, 重复使用
 reuse	6	ri:'ju:z	vt. 再使用	n. 重新使用
-reused	10	'ri:ju:zd	a. 再生的
-reuses	10	ri:ˈju:ziz	v. 再用, 重新使用( reuse的第三人称单数 )
-reusing	10	ri:ˈju:zɪŋ	v. 再用, 重新使用( reuse的现在分词 ); 重用
+reused	6	'ri:ju:zd	a. 再生的
+reuses	6	ri:ˈju:ziz	v. 再用, 重新使用( reuse的第三人称单数 )
+reusing	6	ri:ˈju:zɪŋ	v. 再用, 重新使用( reuse的现在分词 ); 重用
 reuter	5	'rɔitә	n. 路透社, 路透通讯社
-reuters	7	'rɒitә	n. 路透社
+reuters	5	'rɒitә	n. 路透社
 reutilization	10	ri,ju:tilai'zeiʃәn	再用, 回收利用
 rev	4	rev	n. 一次回转	v. 加快转速	[计] 反转, 周, 转数
 rev down	4		减速,减慢,减缓
@@ -6101,14 +6101,14 @@ revaluate	10	'ri:'væljueit	重新评价[估价], 使升值
 revaluating	10	riː'væljʊeɪt	vt. 重新估价；重新评价；使升值
 revaluation	7	.ri:vælju'eiʃәn	n. 再评价	[经] 再估价, 重新估价
 revalue	7	ri:'vælju:	vt. 再评价
-revalued	10	ri:ˈvælju:d	v. 对某物重新估价( revalue的过去式和过去分词 ); 调高（货币）的兑换价, 使（货币）升值
-revalues	10	ri:ˈvælju:z	v. 对某物重新估价( revalue的第三人称单数 ); 调高（货币）的兑换价, 使（货币）升值
-revaluing	10	ri:ˈvælju:ɪŋ	v. 对某物重新估价( revalue的现在分词 ); 调高（货币）的兑换价, 使（货币）升值
+revalued	7	ri:ˈvælju:d	v. 对某物重新估价( revalue的过去式和过去分词 ); 调高（货币）的兑换价, 使（货币）升值
+revalues	7	ri:ˈvælju:z	v. 对某物重新估价( revalue的第三人称单数 ); 调高（货币）的兑换价, 使（货币）升值
+revaluing	7	ri:ˈvælju:ɪŋ	v. 对某物重新估价( revalue的现在分词 ); 调高（货币）的兑换价, 使（货币）升值
 revalve	10	ri:'vælv	vt.装新阀于
 revamp	6	ri:'væmp	vt. 换新鞋面, 修理, 修补, 修改	[经] 整修, 补, 修改
-revamped	7	ri:ˈvæmpt	v. 将（某物）更新( revamp的过去式和过去分词 ); 翻新; 改变; 修改
-revamping	8		[化] 重新修整
-revamps	10	ri:ˈvæmps	n. 将（某物）更新( revamp的名词复数 ); 翻新; 改变; 修改	v. 将（某物）更新( revamp的第三人称单数 ); 翻新; 改变; 修改
+revamped	6	ri:ˈvæmpt	v. 将（某物）更新( revamp的过去式和过去分词 ); 翻新; 改变; 修改
+revamping	6		[化] 重新修整
+revamps	6	ri:ˈvæmps	n. 将（某物）更新( revamp的名词复数 ); 翻新; 改变; 修改	v. 将（某物）更新( revamp的第三人称单数 ); 翻新; 改变; 修改
 revanchard	10	rәvɔŋ'ʃɑ:r	<法> adj.复仇主义的
 revanche	10	rә'vә:nʃ	n. 报复, 复仇
 revanchism	10	rә'vɒŋʃizm	n. 复仇主义	[法] 复仇主义
@@ -6118,18 +6118,18 @@ revd	7		abbr. 牧师的尊称（Reverend）
 reveal	1	ri'vi:l	vt. 露出, 显示, 透露, 揭露, 泄露, (神)启示	n. 窗侧, 门侧
 reveal a secret	2		洩露秘密
 reveal oneself	5		出现,呈现,被察觉
-revealed	7		v. 透露（reveal的过去式）；显示
-revealing	5	ri'vi:liŋ	a. 暴露的, 显露的, 揭露的
+revealed	1		v. 透露（reveal的过去式）；显示	vt. 露出, 显示, 透露, 揭露, 泄露, (神)启示	n. 窗侧, 门侧
+revealing	1	ri'vi:liŋ	a. 暴露的, 显露的, 揭露的
 revealingly	9	ri'vi:liŋli	adv. 启发人地；袒胸露肩地
 revealment	10	ri'vi:lmәnt	透露, 揭发
-reveals	10	riˈvi:lz	v. 显示( reveal的第三人称单数 ); 揭示; 泄露; [神学]启示
+reveals	1	riˈvi:lz	v. 显示( reveal的第三人称单数 ); 揭示; 泄露; [神学]启示
 revegetation	10	,ri:vedʒi-'teiʃən	n. 再种植；再生长
 reveille	8	ri'væli	n. 起床号, 晨号, 晨号列队
 revel	5	'revl	n. 作乐, 狂欢	vi. 狂欢作乐, 陶醉, 着迷	vt. 耗费
 revelation	4	.revi'leiʃәn	n. 揭露, 泄露, 发觉, 默示, 启示
 revelational	9		a. 展现的, 揭露的, 启示的, 天启的
 revelationist	10	,revә'leiʃənist	n. 相信天启的人, 启示录作者
-revelations	10	ˌrevəˈleiʃənz	n. 显露( revelation的复数形式 ); 被揭露的事; 天启; 出乎意料的事[S][(+to)]
+revelations	4	ˌrevəˈleiʃənz	n. 显露( revelation的复数形式 ); 被揭露的事; 天启; 出乎意料的事[S][(+to)]
 revelator	10	'revәleitә	n. 启示者, 揭发者
 revelatory	7	'revәlәtәri	a. 揭示性的, 启示性的, 启示的
 reveled	10	'rev(ə)l	vi. 狂欢；陶醉	n. 狂欢；闹饮；喜庆狂欢活动	n. (Revel)人名；(意、罗、法)雷韦尔；(英)雷维尔
@@ -6137,39 +6137,39 @@ reveler	7	'revlә	n. 狂欢者, 欢宴者
 revelers	10	ˈrevləz	n. 摆设酒宴者, 饮酒狂欢者( reveler的复数形式 )
 reveling	10	'rev(ə)l	vi. 狂欢；陶醉	n. 狂欢；闹饮；喜庆狂欢活动	n. (Revel)人名；(意、罗、法)雷韦尔；(英)雷维尔
 revell	9		n. (Revell)人名；(英、瑞典)雷维尔
-revelled	10	ˈrevəld	v. 作乐( revel的过去式和过去分词 ); 狂欢; 着迷; 陶醉
+revelled	5	ˈrevəld	v. 作乐( revel的过去式和过去分词 ); 狂欢; 着迷; 陶醉
 reveller	7	'revlә	n. 狂欢者, 欢宴者
-revellers	10	ˈrevləz	n. 摆设酒宴者, 饮酒狂欢者( reveller的复数形式 )
-revelling	10	ˈrevəlɪŋ	v. 作乐( revel的现在分词 ); 狂欢; 着迷; 陶醉
-revelries	10	ˈrevəlri:z	n. 寻欢作乐, 狂欢, （喧闹的）欢宴( revelry的复数形式 )
+revellers	7	ˈrevləz	n. 摆设酒宴者, 饮酒狂欢者( reveller的复数形式 )
+revelling	5	ˈrevəlɪŋ	v. 作乐( revel的现在分词 ); 狂欢; 着迷; 陶醉
+revelries	7	ˈrevəlri:z	n. 寻欢作乐, 狂欢, （喧闹的）欢宴( revelry的复数形式 )
 revelry	7	'revәlri	n. 闹饮, 狂欢
-revels	10	ˈrevəlz	n. 作乐( revel的名词复数 ); 狂欢; 着迷; 陶醉	v. 作乐( revel的第三人称单数 ); 狂欢; 着迷; 陶醉
+revels	5	ˈrevəlz	n. 作乐( revel的名词复数 ); 狂欢; 着迷; 陶醉	v. 作乐( revel的第三人称单数 ); 狂欢; 着迷; 陶醉
 revenant	9	'revәnә:ŋ	n. 亡魂, 鬼	a. 归来的, 亡魂的, 鬼的
 revendication	10	ri.vendi'keiʃәn	n. 收复失地的正式要求
 revenge	4	ri'vendʒ	n. 报仇, 复仇, 报复	vt. 报仇, 报复
 revenge a wrong	4		申冤雪恨
 revenge for	4		为...报复
 revenge oneself on	5		向…报仇
-revenged	10	riˈvendʒd	v. 为…报仇, 报…之仇( revenge的过去式和过去分词 )
+revenged	4	riˈvendʒd	v. 为…报仇, 报…之仇( revenge的过去式和过去分词 )
 revengeful	9	ri'vendʒful	a. 报复的, 一心想报仇的
 revengefully	10	rɪ'vendʒfəlɪ	adv. 燃起报复念头地
-revenges	10	riˈvendʒz	v. 为…报仇, 报…之仇( revenge的第三人称单数 )
-revenging	10	riˈvendʒɪŋ	v. 为…报仇, 报…之仇( revenge的现在分词 )
+revenges	4	riˈvendʒz	v. 为…报仇, 报…之仇( revenge的第三人称单数 )
+revenging	4	riˈvendʒɪŋ	v. 为…报仇, 报…之仇( revenge的现在分词 )
 revenooer	10	'revәnjә(r)	n. <美方> = revenuer
 revenue	2	'revinju:	n. 收入, 岁入, 税收, 税务局	[经] 岁入, 税收, 税务局
 revenue-earning	10	'revənju:'ɜ:nɪŋ	有利可图
 revenuer	10	'revәnju:ә	n. 税务官员	[法] 财政部缉私酒的官员, 税务官员, 缉私船
-revenues	10	'revənju:z	n. 收入( revenue的复数形式 ); [复数]总收入; 收入来源; 税务局
+revenues	2	'revənju:z	n. 收入( revenue的复数形式 ); [复数]总收入; 收入来源; 税务局
 rever	7		n. 作梦（歌名）
 reverb	7	ri'vә:b. 'ri:vә:b	vi. 混响；余响
 reverberant	9	ri'vә:bәrәnt	a. 回响的, 反射的, 洪亮的
 reverberantly	10	rɪ'vɜ:bərəntlɪ	adv. 回响地, 洪亮地
 reverberate	6	ri'vә:bәreit	vi. 回响, 反响, 被反射	vt. 使反响, 使回响, 反射	a. 回响的, 反射的
-reverberated	10	rɪˈvɜ:bəˌreɪtid	v. 回响, 回荡( reverberate的过去式和过去分词 ); 使反响, 使回荡, 使反射
-reverberates	10	rɪˈvɜ:bəˌreɪts	v. 回响, 回荡( reverberate的第三人称单数 ); 使反响, 使回荡, 使反射
-reverberating	9	rɪ'vɜ:bəreɪtɪŋ	v. 回响, 回荡( reverberate的现在分词 ); 使反响, 使回荡, 使反射
+reverberated	6	rɪˈvɜ:bəˌreɪtid	v. 回响, 回荡( reverberate的过去式和过去分词 ); 使反响, 使回荡, 使反射
+reverberates	6	rɪˈvɜ:bəˌreɪts	v. 回响, 回荡( reverberate的第三人称单数 ); 使反响, 使回荡, 使反射
+reverberating	6	rɪ'vɜ:bəreɪtɪŋ	v. 回响, 回荡( reverberate的现在分词 ); 使反响, 使回荡, 使反射
 reverberation	7	ri.vә:bә'reiʃәn	n. 反响, 混响, 反射	[电] 交混回响
-reverberations	10	riˌvə:bəˈreiʃənz	n. 反响( reverberation的复数形式 ); 回响; 反射; 反射物
+reverberations	7	riˌvə:bəˈreiʃənz	n. 反响( reverberation的复数形式 ); 回响; 反射; 反射物
 reverberative	10	ri'v\\\\:bəreitiv,-rә-	a. 反响的, 反射性的, 反射的, 反响性的
 reverberator	10	ri'vә:bәreitә	n. 反射炉, 反射灯, 反射器
 reverberatory	10	ri'vә:bәrәtәri	a. 反射的, 由于反射的, 反响的	n. 反射炉
@@ -6177,22 +6177,22 @@ reverberometer	10	,rivә:bә'rɔmitә	混响计, 混响时间测量计
 revere	5	ri'viә	vt. 崇敬, 敬畏, 尊敬
 revered	7	rɪ'vɪəd	v. 崇敬, 尊崇, 敬畏（ revere的过去式和过去分词 ）	a. 可敬的, 尊敬的
 reverence	5	'revәrәns	n. 尊敬, 敬重, 敬礼, 尊严, 威望	vt. 崇敬, 敬畏, 尊敬
-reverenced	10	ˈrevərənst	v. 尊敬, 崇敬( reverence的过去式和过去分词 ); 敬礼
-reverences	10	ˈrevərənsiz	n. 尊敬, 崇敬( reverence的名词复数 ); 敬礼
-reverencing	10	ˈrevərənsɪŋ	v. 尊敬, 崇敬( reverence的现在分词 ); 敬礼
+reverenced	5	ˈrevərənst	v. 尊敬, 崇敬( reverence的过去式和过去分词 ); 敬礼
+reverences	5	ˈrevərənsiz	n. 尊敬, 崇敬( reverence的名词复数 ); 敬礼
+reverencing	5	ˈrevərənsɪŋ	v. 尊敬, 崇敬( reverence的现在分词 ); 敬礼
 reverend	4	'revәrәnd	n. 教士, 大人(对教士的尊称)	a. 应受尊敬的, 教士的
 reverend mother	4		n. （对女修道院院长的称呼）院长嬷嬷
 reverent	7	'revәrәnt	a. 尊敬的, 虔诚的
 reverential	8	.revә'renʃәl	a. 虔诚的, 表示尊敬的, 充满崇敬心的
 reverentially	9	ˌrevə'renʃəlɪ	adv. 虔诚地, 谨慎地
 reverently	7		adv. 虔诚地, 恭敬地
-reveres	10	'rɪvɪəz	v. 崇敬, 尊崇, 敬畏( revere的第三人称单数 )
+reveres	5	'rɪvɪəz	v. 崇敬, 尊崇, 敬畏( revere的第三人称单数 )
 reverie	6	'revәri	n. 梦想, 沉思, 幻想曲	[医] 出神, 幻想
-reveries	10	ˈrevəriz	n. 想入非非( reverie的名词复数 ); 白日梦, 冥想; 空想, 幻想( revery的名词复数 )
-revering	10	'rɪvɪərɪŋ	v. 崇敬, 尊崇, 敬畏( revere的现在分词 )
-revers	10	ri'viә, ri'veә	n. 翻领
+reveries	6	ˈrevəriz	n. 想入非非( reverie的名词复数 ); 白日梦, 冥想; 空想, 幻想( revery的名词复数 )
+revering	7	'rɪvɪərɪŋ	v. 崇敬, 尊崇, 敬畏( revere的现在分词 )
+revers	7	ri'viә, ri'veә	n. 翻领
 reversal	5	ri'vә:sl	n. 翻转, 颠倒, 反转	[医] 逆转, 颠倒
-reversals	10	rɪ'vɜ:slz	n. 反向( reversal的复数形式 ); 反转; 倒转; 运气不好
+reversals	5	rɪ'vɜ:slz	n. 反向( reversal的复数形式 ); 反转; 倒转; 运气不好
 reverse	3	ri'vә:s	n. 相反, 背面, 倒退, 挫折, 失败	a. 反面的, 相反的, 反向的, 颠倒的	vt. 使颠倒, 使逆转, 使倒退, 使反向	vi. 倒退, 反向, 倒转, 反转
 reverse a conviction	3		翻案,推翻判决
 reverse a verdict	4		推翻裁决,翻案
@@ -6202,27 +6202,27 @@ reverse fault	3	riˈvə:s fɔ:lt	逆向断层
 reverse gear	3		倒车档
 reverse hang	3	riˈvə:s hæŋ	后悬垂，吊臂悬垂
 reverse oneself	5		完全改变主张,改弦易辙,逆转
-reversed	8	ri'vә:sd	a. 反面的, 相反的, 反向的, 颠倒的	[法] 被撤销的, 被推翻的
+reversed	3	ri'vә:sd	a. 反面的, 相反的, 反向的, 颠倒的	[法] 被撤销的, 被推翻的
 reversedly	10	-sidli,-stli	adv. 颠倒地, 反转地
 reversely	10	ri'v\\\\:sli	adv. 相对地, 反对地
 reverser	9	ri'vә:sә	n. 反向器, 换向器；换向开关；倒转机构换向开关
-reverses	10	riˈvə:siz	n. 倒转( reverse的名词复数 ); 失败	v. （使）反转( reverse的第三人称单数 ); （使）颠倒; （使）翻转; 推翻
+reverses	3	riˈvə:siz	n. 倒转( reverse的名词复数 ); 失败	v. （使）反转( reverse的第三人称单数 ); （使）颠倒; （使）翻转; 推翻
 reversi	10	ri'v\\\\:si	n. 翻转棋戏(共64子,每子正反分别为黑白二色,二人对弈)
 reversibility	8	ri,vә:sә'biliti	n. 可逆, 可逆性, 两面可用, 两面可用性, 可撤销, 可撤销性	[计] 可逆性
 reversible	6	ri'vә:sәbl	a. 可逆的, 可撤消的	n. 双面可用织物
-reversing	8	ri'vә:siŋ	a. 回动的	[化] 换向
+reversing	3	ri'vә:siŋ	a. 回动的	[化] 换向
 reversion	6	ri'vә:ʃәn	n. 回复, 复原, 归还, 继承权	[化] 返硫
 reversionary	9	ri'v\\\\:ʃənәri;-ʒən-	a. 复归的, 应继承的	[经] 将来应享有的
 reversioner	10	ri'v\\\\:ʃənә(r);-ʒən-	n. 复归权者, 继承权者
-reversions	10	rɪˈvɜ:ʒənz	n. 恢复( reversion的复数形式 ); 复原; 继承权; 未来所有权
+reversions	6	rɪˈvɜ:ʒənz	n. 恢复( reversion的复数形式 ); 复原; 继承权; 未来所有权
 reversis	10	ri'və:si	n. 翻转棋戏（共64子, 每子正反分别为黑白二色, 二人对弈）	n. (Reversi)人名；(意)雷韦尔西
 reverso	10	ri'vә:sәu	n. 偶数页
 revert	4	ri'vә:t	vi. 恢复, 复归, 回复, 还原	vt. 使回复原状, 使回转	n. 恢复原信仰的人	[计] 还原
 revert to	4		回复, 归还
-reverted	10	rɪˈvɜ:tid	v. 恢复( revert的过去式和过去分词 ); 重提; 回到…上; <律>归还
+reverted	4	rɪˈvɜ:tid	v. 恢复( revert的过去式和过去分词 ); 重提; 回到…上; <律>归还
 revertible	10	ri'vә:tәbl	a. 可回复的, 可归还的	[法] 可恢复原状的, 可复归的, 可归属的
-reverting	10	rɪˈvɜ:tɪŋ	v. 恢复( revert的现在分词 ); 重提; 回到…上; <律>归还
-reverts	10	rɪˈvɜ:ts	v. 恢复( revert的第三人称单数 ); 重提; 回到…上; <律>归还
+reverting	4	rɪˈvɜ:tɪŋ	v. 恢复( revert的现在分词 ); 重提; 回到…上; <律>归还
+reverts	4	rɪˈvɜ:ts	v. 恢复( revert的第三人称单数 ); 重提; 回到…上; <律>归还
 revery	9	'revәri	n. 空想
 revest	10	ri:'vest	vt. 再赋予, 向...再授予	[法] 使恢复原状, 再赋予所有权, 重新投资
 revet	10	ri'vet	vt. 用砖石护(堤等), 用水泥等覆护
@@ -6240,57 +6240,57 @@ review article	2		综述文章
 review copy	2	riˈvju: ˈkɔpi	n. 赠阅本
 reviewable	9	ri'vju:әbl	a. 可回顾的, 可检查的, 应检查的, 可评论的
 reviewal	10	ri'vju:әl	n. 校阅, 评论
-reviewed	9		v. 评估；复习；评论；检讨（review的过去分词形式）
+reviewed	2		v. 评估；复习；评论；检讨（review的过去分词形式）
 reviewer	5	ri'vju:ә(r)	n. 评论者, 书评作者, 评论家, 剧评家, 报刊评论家
-reviewers	10	rɪv'ju:əz	n. 评论家( reviewer的复数形式 )
-reviewing	7	riˈvju:ɪŋ	v. 检验( review的现在分词 ); 复查; 写…的评论文章; 复习功课, 温习功课
+reviewers	5	rɪv'ju:əz	n. 评论家( reviewer的复数形式 )	n. 评论者, 书评作者, 评论家, 剧评家, 报刊评论家
+reviewing	2	riˈvju:ɪŋ	v. 检验( review的现在分词 ); 复查; 写…的评论文章; 复习功课, 温习功课
 revile	7	ri'vail	v. 辱骂, 斥责
-reviled	8	rɪˈvaɪld	v. 辱骂, 痛斥( revile的过去式和过去分词 )
+reviled	7	rɪˈvaɪld	v. 辱骂, 痛斥( revile的过去式和过去分词 )
 revilement	10	rɪ'vaɪlmənt	n. 辱骂, 诽谤
-reviles	10	rɪˈvaɪlz	v. 辱骂, 痛斥( revile的第三人称单数 )
-reviling	10	rɪˈvaɪlɪŋ	v. 辱骂, 痛斥( revile的现在分词 )
+reviles	7	rɪˈvaɪlz	v. 辱骂, 痛斥( revile的第三人称单数 )
+reviling	7	rɪˈvaɪlɪŋ	v. 辱骂, 痛斥( revile的现在分词 )	v. 辱骂, 斥责
 revisal	10	ri'vaizl	n. 校订, 订正, 修正
 revise	4	ri'vaiz	n. 校订, 修正, 改样	vt. 校订, 修正, 校正
 revised	4		a. 改进的
 revised edition	4		修订版
 reviser	10	ri'vaizә(r)	n. 修订者, 修改者, 修正者, 校对员, 再校员
-revising	10	riˈvaizɪŋ	v. 修订( revise的现在分词 ); 改变; 修正; [主英国英语]复习
+revising	4	riˈvaizɪŋ	v. 修订( revise的现在分词 ); 改变; 修正; [主英国英语]复习
 revision	4	ri'viʒәn	n. 校订, 修正, 修订本, 修订版	[计] 修订版
 revisional	10	rɪ'vɪʒənəl	a. 校订的, 修正的
 revisionary	9		a. 修订的, 校订的, 修改的, 修正的
 revisioning	10	rɪ'vɪʒ(ə)n	n. 修订；校订；修改；修订版，修订本
 revisionism	7	ri'viʒәnizm	n. 修正主义	[法] 修正主义
 revisionist	6	ri'viʒәnist	n. 修正主义者	a. 修正主义的
-revisionists	10	ri'viʒənist	n. 修正主义者	a. 修正主义的	持修正主义论的
+revisionists	6	ri'viʒənist	n. 修正主义者	a. 修正主义的	持修正主义论的
 revisit	5	ri:'vizit	vt. 再访, 重游, 重临	n. 再访问
-revisited	8	ˌri:ˈvizitid	v. 再访问, 再参观( revisit的过去式和过去分词 )
-revisiting	10	ˌri:ˈvizitɪŋ	v. 再访问, 再参观( revisit的现在分词 )
-revisits	10	ˌri:ˈvizits	v. 再访问, 再参观( revisit的第三人称单数 )
+revisited	5	ˌri:ˈvizitid	v. 再访问, 再参观( revisit的过去式和过去分词 )
+revisiting	5	ˌri:ˈvizitɪŋ	v. 再访问, 再参观( revisit的现在分词 )
+revisits	5	ˌri:ˈvizits	v. 再访问, 再参观( revisit的第三人称单数 )
 revisor	10	ri'vaizә(r)	n. 修订者, 修改者, 修正者, 校对员, 再校员
 revisory	10	ri'vaizәri	a. 校订的, 修正的, 修订的
 revitalise	6		vt. 使有新的活力, 使新生, 使恢复元气
-revitalised	9		(revitalise 的过去分词) vt. 使有新的活力, 使新生, 使恢复元气
-revitalising	9		(revitalise 的现在分词) vt. 使有新的活力, 使新生, 使恢复元气
+revitalised	6		(revitalise 的过去分词) vt. 使有新的活力, 使新生, 使恢复元气
+revitalising	6		(revitalise 的现在分词) vt. 使有新的活力, 使新生, 使恢复元气
 revitalization	6	ri:,vaitəlai'zeiʃən;-li'z-	[医] 复苏, 回生, 复新
 revitalize	5	.ri:'vaitәlaiz	vt. 使恢复生气, 使复活, 使复兴
-revitalized	8	ri:ˈvaɪtlˌaɪzd	v. 使恢复元气, 使具有新的活力( revitalize的过去式和过去分词 )
-revitalizes	10	ri:ˈvaɪtlˌaɪziz	v. 使恢复元气, 使具有新的活力( revitalize的第三人称单数 )
-revitalizing	9	ri:ˈvaɪtlˌaɪzɪŋ	v. 使恢复元气, 使具有新的活力( revitalize的现在分词 )
+revitalized	5	ri:ˈvaɪtlˌaɪzd	v. 使恢复元气, 使具有新的活力( revitalize的过去式和过去分词 )
+revitalizes	5	ri:ˈvaɪtlˌaɪziz	v. 使恢复元气, 使具有新的活力( revitalize的第三人称单数 )
+revitalizing	5	ri:ˈvaɪtlˌaɪzɪŋ	v. 使恢复元气, 使具有新的活力( revitalize的现在分词 )
 revivable	10	ri'vaivәbl	a. 可复生的, 可复活的, 可复兴的
 revival	4	ri'vaivl	n. 复兴, 复活, 恢复精神, 苏醒	[医] 复苏, 回生, 精神重振
 revivalism	8	rɪˈvaɪvəlɪzəm	n. （尤指宗教的）奋兴运动; 复兴, 复古
 revivalist	8	ri'vaivəlist	n. 信仰复兴运动者, 领导宗教复兴运动者
-revivals	10	rɪˈvaɪvəlz	n. 复活( revival的复数形式 ); 再生; 复兴; （老戏多年后）重新上演
+revivals	4	rɪˈvaɪvəlz	n. 复活( revival的复数形式 ); 再生; 复兴; （老戏多年后）重新上演
 revive	4	ri'vaiv	vt. 使苏醒, 使复兴, 使振奋, 回想起, 重播	vi. 苏醒, 复活, 复兴, 恢复精神
-revived	7		a. 复活的, 再生的
+revived	4		a. 复活的, 再生的
 reviver	10	ri'vaivә	n. 使复活的人, 刺激性饮料, 兴奋剂
-revives	10	riˈvaivz	v. 恢复( revive的第三人称单数 ); 苏醒; 使再生效; 回忆起
+revives	4	riˈvaivz	v. 恢复( revive的第三人称单数 ); 苏醒; 使再生效; 回忆起
 revivification	10	ri:.vivifi'keiʃәn	n. 复活, 恢复, 还原	[医] 复新, 复活(指创口等)
-revivified	10	ri(:)ˈvivifaid	v. （使）再生, （使）复活, （使）振奋精神( revivify的过去式和过去分词 )
-revivifies	10	ri(:)ˈvivifaiz	v. （使）再生, （使）复活, （使）振奋精神( revivify的第三人称单数 )
+revivified	9	ri(:)ˈvivifaid	v. （使）再生, （使）复活, （使）振奋精神( revivify的过去式和过去分词 )
+revivifies	9	ri(:)ˈvivifaiz	v. （使）再生, （使）复活, （使）振奋精神( revivify的第三人称单数 )
 revivify	9	ri:'vivifai	v. (使)再生, (使)复活, (使)振奋精神
-revivifying	10	ri:vɪvɪ'faɪɪŋ	v. （使）再生, （使）复活, （使）振奋精神( revivify的现在分词 )
-reviving	9		返青
+revivifying	9	ri:vɪvɪ'faɪɪŋ	v. （使）再生, （使）复活, （使）振奋精神( revivify的现在分词 )
+reviving	4		返青
 reviviscence	10	.revi'visns	n. 复生, 复活, 恢复精神
 reviviscent	10	.revi'visnt	a. 复生的, 复活的
 revivor	10	ri'vaivә	n. 复诉	[法] 诉讼程序中止后的再恢复, 复诉
@@ -6304,62 +6304,62 @@ revoice	10	ri'vɔis	vt.(用语言)重新表达, 应答
 revoicing	10	riː'vɒɪs	vt. 重新表达；应答
 revokable	10	ri'vәukәbl	a. 可废除的, 可取消的
 revoke	6	ri'vәuk	vt. 撤回, 废除	vi. 藏牌	n. 藏牌	[计] 取消权限程序
-revoked	9	riˈvəukt	a. [法]取消的	v. 撤销, 取消, 废除( revoke的过去式和过去分词 )
-revokes	10	riˈvəuks	v. 撤销, 取消, 废除( revoke的第三人称单数 )
-revoking	10	riˈvəukɪŋ	v. 撤销, 取消, 废除( revoke的现在分词 )
+revoked	6	riˈvəukt	a. [法]取消的	v. 撤销, 取消, 废除( revoke的过去式和过去分词 )
+revokes	6	riˈvəuks	v. 撤销, 取消, 废除( revoke的第三人称单数 )
+revoking	6	riˈvəukɪŋ	v. 撤销, 取消, 废除( revoke的现在分词 )
 revolera	10	,revәj'leirә	<西> n.举斗篷过头顶的挥舞(斗牛士的一种激逗手法)
 revolt	4	ri'vәult	n. 叛乱, 反抗, 反感	vi. 叛乱, 反抗, 起义, 厌恶, 反感	vt. 使反感, 使恶心
 revolt against	4		厌恶, 反感
 revolt at	4		厌恶, 憎恶
 revolt from	4		厌恶,憎恶…,对…反感
 revolt to	4		v. 起义,反叛
-revolted	9	ri'vәjltid,-'vɔ:-	a. 起来反抗的, 起义的, 反叛的
-revolting	6	ri'vәultiŋ	a. 背叛的, 叛乱的, 厌恶的
+revolted	4	ri'vәjltid,-'vɔ:-	a. 起来反抗的, 起义的, 反叛的
+revolting	4	ri'vәultiŋ	a. 背叛的, 叛乱的, 厌恶的
 revoltingly	10	rɪ'vəʊltɪŋlɪ	adv. 背叛地, 叛乱地
 revoltive	10	ri'vɔltiv	a. 厌恶的, 反感的
-revolts	10	riˈvəults	n. 造反, 起义( revolt的名词复数 )	v. （使）厌恶( revolt的第三人称单数 ); 反叛, 背叛
+revolts	4	riˈvəults	n. 造反, 起义( revolt的名词复数 )	v. （使）厌恶( revolt的第三人称单数 ); 反叛, 背叛
 revolu-tionary	10	revə'luːʃ(ə)n(ə)rɪ	a. 革命的；旋转的；大变革的	n. 革命者
 revolute	10	'revәl(j)u:t	a. 外卷的, 后旋的	[医] 绕转的
 revolution	2	.revә'lu:ʃәn	n. 革命, 大变革, 旋转, 转数, 循环	[化] 回转
-revolutionaries	10	ˌrevəˈlu:ʃənəriz	n. 革命者, 革新者( revolutionary的复数形式 )
+revolutionaries	3	ˌrevəˈlu:ʃənəriz	n. 革命者, 革新者( revolutionary的复数形式 )
 revolutionary	3	.revә'lu:ʃәnәri	n. 革命者, 革命党人	a. 革命的, 革命性的
 revolutioner	10	revə'luːʃ(ə)n	n. 革命；革命运动；彻底变革, 剧烈变革
 revolutionise	6	,revә'lju:ʃənaiz	vt. 使革命化, 彻底改革, 彻底改变
 revolutionism	10	,revә'lju:ʃənizəm	n. 鼓吹革命, 从事革命
 revolutionist	9	.revә'lu:ʃәnist	n. 革命家
 revolutionize	6	.revә'lu:ʃәnaiz	vt. 向...鼓吹革命, 使发生革命性剧变
-revolutionized	9		a. 革命化的, 被彻底改革的
-revolutionizes	10	revəˈluʃ(ə)nˌaɪziz	v. 使彻底变革( revolutionize的第三人称单数 )
-revolutionizing	10	revəˈluʃ(ə)nˌaɪzɪŋ	v. 使彻底变革( revolutionize的现在分词 )
+revolutionized	6		a. 革命化的, 被彻底改革的
+revolutionizes	6	revəˈluʃ(ə)nˌaɪziz	v. 使彻底变革( revolutionize的第三人称单数 )
+revolutionizing	6	revəˈluʃ(ə)nˌaɪzɪŋ	v. 使彻底变革( revolutionize的现在分词 )
 revolutionology	10	,revәlju:ʃə'nɔlәdʒi	n. 革命学,革命研究
 revolvable	10	ri'vɔlvәbl,-'vɔ:-	a. 能旋转的, 能被旋转的
 revolve	5	ri'vɒlv	v. (使)旋转, 反复考虑, 循环出现
 revolve about	5		围绕
 revolve around	5	riˈvɔlv əˈraund	旋转, 绕转; 环绕
-revolved	10	riˈvɔlvd	v. （使）旋转( revolve的过去式和过去分词 ); 细想
+revolved	5	riˈvɔlvd	v. （使）旋转( revolve的过去式和过去分词 ); 细想
 revolver	6	ri'vɒlvә	n. 左轮手枪	[化] 旋转炉
-revolvers	10	rɪˈvɔlvəz	n. 左轮手枪( revolver的复数形式 )
-revolves	10	riˈvɔlvz	v. （使）旋转( revolve的第三人称单数 ); 细想
-revolving	6	ri'vɒlviŋ	a. 回转的, 旋转的, 旋转式的	[经] 循环, 周转
+revolvers	6	rɪˈvɔlvəz	n. 左轮手枪( revolver的复数形式 )	n. 左轮手枪	[化] 旋转炉
+revolves	5	riˈvɔlvz	v. （使）旋转( revolve的第三人称单数 ); 细想
+revolving	5	ri'vɒlviŋ	a. 回转的, 旋转的, 旋转式的	[经] 循环, 周转
 revolving-door	10	rɪˈvɔlvɪŋ dɔ:	a. 转门式（行为）的; 周而复始的; 走马灯似的； （公司、机构等）有人员可周转的; 人员高度流动的
 revote	9		vt. 再拨款；重新投票
-revs	10	revz	abbr. revolutions （复数）旋转, 回转, 转数	n. <口>发动机的旋转( rev的名词复数 )	v. <口>（使）加速( rev的第三人称单数 ); （数量、活动等）激增; （使发动机）快速旋转; （使）活跃起来
+revs	4	revz	abbr. revolutions （复数）旋转, 回转, 转数	n. <口>发动机的旋转( rev的名词复数 )	v. <口>（使）加速( rev的第三人称单数 ); （数量、活动等）激增; （使发动机）快速旋转; （使）活跃起来
 revue	7	ri'vju:	n. 时事剧, 活报剧
-revues	10	riˈvju:z	n. <法>轻松表演剧, 时事讽刺剧( revue的复数形式 )
+revues	7	riˈvju:z	n. <法>轻松表演剧, 时事讽刺剧( revue的复数形式 )
 revulcanization	10	'ri:vʌlkәnai'zeiʃәn	再(次)硫化
 revulse	10	ri'vʌls	v. 使极其厌恶, 激起...的强烈反感
 revulsed	10	ri'vʌls	vt. 使极其厌恶；激起…的强烈反感
 revulsion	6	ri'vʌlʃәn	n. 剧变, 厌恶, 强烈反感	[医] 诱导法
 revulsive	10	ri'vʌlsiv	n. 诱导剂	a. 诱导的
-revved	10	revd	v. <口>（使）加速( rev的过去式和过去分词 ); （数量、活动等）激增; （使发动机）快速旋转; （使）活跃起来
-revving	10	revɪŋ	v. <口>（使）加速( rev的现在分词 ); （数量、活动等）激增; （使发动机）快速旋转; （使）活跃起来
+revved	4	revd	v. <口>（使）加速( rev的过去式和过去分词 ); （数量、活动等）激增; （使发动机）快速旋转; （使）活跃起来
+revving	4	revɪŋ	v. <口>（使）加速( rev的现在分词 ); （数量、活动等）激增; （使发动机）快速旋转; （使）活跃起来
 rew	10	'ri:	abbr. reward 奖赏, 报酬; rewind(ing) 倒卷（影片, 磁带）
 rewake	10	ri:'weik	vt.再弄醒,再唤醒	vi.再醒,再觉醒,再次意识
 rewaken	10	ri:'weikən	vt.再弄醒,再唤醒	vi.再醒,再觉醒,再次意识
 reward	3	ri'wɒ:d	n. 报酬, 酬谢, 赏金	vt. 奖赏, 酬谢, 给...应有报应
-rewarded	10	riˈwɔ:did	v. 酬谢, 奖赏( reward的过去式和过去分词 )
+rewarded	3	riˈwɔ:did	v. 酬谢, 奖赏( reward的过去式和过去分词 )
 rewardful	10	ri'wɔ:df?l	a. 有报酬的, 有酬劳的
-rewarding	5	ri'wɒ:diŋ	a. 有益的, 有报酬的, 报答的
+rewarding	3	ri'wɒ:diŋ	a. 有益的, 有报酬的, 报答的
 rewardless	10	ri'wɔ:dlis	a. 无报酬的, 徒劳的
 rewarm	9		复温
 rewash	10	ri:'wɒʃ	再洗
@@ -6369,29 +6369,29 @@ rewetting	10	ri:'wetɪŋ	再湿润
 rewin	10	ri:'win	v. 再赢, 赢回
 rewind	7	ri:'waind	vt. 重绕	n. 重绕	[计] 反绕
 rewinder	10	ri:'waindә(r)	n. 重绕机, 复绕机
-rewinding	10	ri:'waɪndɪŋ	v. 倒回（影片、录音带等）( rewind的现在分词 ); 复卷; 倒带
-rewinds	10	ri:ˈwaɪndz	n. 倒回（影片、录音带等）( rewind的复数形式 )	v. 倒回（影片、录音带等）( rewind的第三人称单数 )
+rewinding	7	ri:'waɪndɪŋ	v. 倒回（影片、录音带等）( rewind的现在分词 ); 复卷; 倒带
+rewinds	7	ri:ˈwaɪndz	n. 倒回（影片、录音带等）( rewind的复数形式 )	v. 倒回（影片、录音带等）( rewind的第三人称单数 )
 rewire	8	ri:'waiә	vt. 换电线, 再打电报
-rewired	10	ri:ˈwaiəd	v. 再接电线, 再打电报( rewire的过去式和过去分词 )
-rewires	10	ri:ˈwaiəz	v. 再接电线, 再打电报( rewire的第三人称单数 )
-rewiring	10	ri:'waɪərɪŋ	v. 再接电线, 再打电报( rewire的现在分词 )
+rewired	8	ri:ˈwaiəd	v. 再接电线, 再打电报( rewire的过去式和过去分词 )
+rewires	8	ri:ˈwaiəz	v. 再接电线, 再打电报( rewire的第三人称单数 )
+rewiring	8	ri:'waɪərɪŋ	v. 再接电线, 再打电报( rewire的现在分词 )
 reword	9	ri:'wә:d	vt. 重述, 改说
-reworded	10	ˈri:ˈwə:did	v. 重述, 改说( reword的过去式和过去分词 )
+reworded	9	ˈri:ˈwə:did	v. 重述, 改说( reword的过去式和过去分词 )
 rewording	10	ˈri:ˈwə:dɪŋ	v. 重述, 改说( reword的现在分词 )
-rewords	10	ˈri:ˈwə:dz	v. 重述, 改说( reword的第三人称单数 )
+rewords	9	ˈri:ˈwə:dz	v. 重述, 改说( reword的第三人称单数 )
 rework	6	ri:'wә:k	vt. 重做, 修订, 修改	[经] 再加工, 再制, 返工
-reworked	9	ri:ˈwɜ:kt	v. 改编, 把…加工成新的形式( rework的过去式和过去分词 )
-reworking	7		[化] 再次加工
-reworks	10	ri:ˈwɜ:ks	v. 改编, 把…加工成新的形式( rework的第三人称单数 )
+reworked	6	ri:ˈwɜ:kt	v. 改编, 把…加工成新的形式( rework的过去式和过去分词 )
+reworking	6		[化] 再次加工
+reworks	6	ri:ˈwɜ:ks	v. 改编, 把…加工成新的形式( rework的第三人称单数 )
 rewound	9	ˌri:ˈwaʊnd	v. 倒回（影片、录音带等）( rewind的过去式和过去分词 ); [医]倒片装置, 反绕
 rewritable	9	ˌri:ˈraɪtəbl	a. 可重写的, 可复写的
 rewrite	5	ri:'rait	vt. 重写, 改写, 改写新闻, 书面答复	vi. 修改旧作	n. 改写的作品	[计] 重写
 rewrite man	5	'ri:rait,mæn	报馆改稿员
 rewrite rule	5	ri:ˈraɪt ru:l	重写规则
-rewrites	10	ri:ˈraɪts	n. 改写( rewrite的名词复数 )	v. 改写( rewrite的第三人称单数 )
+rewrites	5	ri:ˈraɪts	n. 改写( rewrite的名词复数 )	v. 改写( rewrite的第三人称单数 )
 rewriting	8		n. 改写；重写
-rewritten	9		v. 重写；改写（rewrite的过去分词形式）
-rewrote	8	ˌri:ˈrəʊt	v. 改写( rewrite的过去式 ); 重写
+rewritten	5		v. 重写；改写（rewrite的过去分词形式）	vt. 重写, 改写, 改写新闻, 书面答复	vi. 修改旧作	n. 改写的作品
+rewrote	5	ˌri:ˈrəʊt	v. 改写( rewrite的过去式 ); 重写	vt. 重写, 改写, 改写新闻, 书面答复	vi. 修改旧作	n. 改写的作品
 rex	4	reks	n. 雷克斯（男子名）；国王；君主
 rexine	10	'reksi:n	n. 人造皮
 rey	8		n. 雷伊（男子名, 姓氏）
@@ -6454,13 +6454,13 @@ rhapsode	10	'ræpsәjd	n. (古希腊的)史诗吟诵者, 荷马史诗吟诵者
 rhapsoder	10	'ræpsəud	n. (古代希腊的)游唱诗人, 吟诵史诗的人
 rhapsodic	8	ræp'sɔdik	a. 狂文的, 狂喜的, 狂诗的
 rhapsodical	10	ræp'sɔdikәl	a. 狂文的, 狂喜的, 狂诗的
-rhapsodies	10	ˈræpsədi:z	n. 狂热赞词, 狂文( rhapsody的名词复数 ); 狂想曲
+rhapsodies	8	ˈræpsədi:z	n. 狂热赞词, 狂文( rhapsody的名词复数 ); 狂想曲
 rhapsodise	10	'ræpsәdaiz	v. <主英> = rhapsodize
 rhapsodist	10	'ræpsәdist	n. 狂诗, 吟诵者, 狂诗作者, 狂想曲作曲家
 rhapsodize	8	'ræpsәdaiz	vi. 狂热地说, 写狂想文, 作狂想曲	vt. 狂热地说
-rhapsodized	10	ˈræpsəˌdaɪzd	v. 狂热地说, 写作狂想诗文( rhapsodize的过去式和过去分词 )
-rhapsodizes	10	ˈræpsəˌdaɪziz	v. 狂热地说, 写作狂想诗文( rhapsodize的第三人称单数 )
-rhapsodizing	10	ˈræpsəˌdaɪzɪŋ	v. 狂热地说, 写作狂想诗文( rhapsodize的现在分词 )
+rhapsodized	8	ˈræpsəˌdaɪzd	v. 狂热地说, 写作狂想诗文( rhapsodize的过去式和过去分词 )
+rhapsodizes	8	ˈræpsəˌdaɪziz	v. 狂热地说, 写作狂想诗文( rhapsodize的第三人称单数 )
+rhapsodizing	8	ˈræpsəˌdaɪzɪŋ	v. 狂热地说, 写作狂想诗文( rhapsodize的现在分词 )
 rhapsody	8	'ræpsәdi	n. 吟诵史诗, 狂文, 狂喜, 狂想曲
 rhatany	10	'rætәni	n. 秘鲁拉坦尼	[医] 拉坦尼[根]
 rhathymia	10	rә'θaimiә	n. 无忧无虑, 安乐的心理
@@ -6544,7 +6544,7 @@ rheumatic	8	ru:'mætik	a. 风湿病的, 患风湿病的, 风湿病引起的	n. �
 rheumatically	10	ru(ː)ˊmætikәli	adv. 患风湿症
 rheumaticky	10	ru:'mætiki	a. 患风湿病的
 rheumaticosis	10	ru,mæti'kәusis	小儿风湿状态
-rheumatics	10	ru:'mætɪks	n. <口>风湿病; 风湿病患者( rheumatic的复数形式 ); <口>风湿病
+rheumatics	8	ru:'mætɪks	n. <口>风湿病; 风湿病患者( rheumatic的复数形式 ); <口>风湿病
 rheumatism	7	'ru:mәtizm	n. 风湿病	[医] 风湿病
 rheumatiz	10	'ru:mәtiz,'rj-	n. <主方> = rheumatism
 rheumatoid	7	ru:'mætɒid	a. 类风湿病的	[医] 风湿病样的
@@ -6567,7 +6567,7 @@ rhinencephalic	10	-sә'fælik	a. 嗅脑的
 rhinencephalon	10	,rainen'sefә,lɔn	n. 嗅脑
 rhinesthesia	10	,rines'θi:ziә	嗅觉
 rhinestone	7	'rainstәjn	n. 莱茵石
-rhinestones	10	ˈraɪnˌstəʊnz	n. 莱茵石, 人造钻石( rhinestone的复数形式 )
+rhinestones	7	ˈraɪnˌstəʊnz	n. 莱茵石, 人造钻石( rhinestone的复数形式 )
 rhinism	10	'rainizәm	鼻音
 rhinitis	8	rai'naitis	n. 鼻炎	[医] 鼻炎
 rhino	6	'rainәu	n. 钱, 现金, 犀牛
@@ -6764,14 +6764,14 @@ rhythmic	5	'riðmik	a. 有韵律的, 有节奏的
 rhythmical	7	'riðmikəl,'riθ-	a. 有韵律的, 有节奏的	[医] 节律的
 rhythmically	7		adv. 有节奏地
 rhythmicity	10	rið'misiti	n. 节律性	[医] 节律性
-rhythmics	10	'riðmiks	n. 韵律研究, 韵律论
+rhythmics	5	'riðmiks	n. 韵律研究, 韵律论
 rhythming	10	'rɪð(ə)m	n. 节奏；律动；节奏的格调；律动的模式
 rhythmist	10	'riðmist	n. 作曲者, 有节奏感的人
 rhythmization	10	,riðmai'zeiʃən,,riθ-;-mi'z-	n. 节奏化
 rhythmize	10	'riðmaiz, 'riθ-	v. 予以节奏, 使有节奏
 rhythmless	10	'riðәmlis	a. 无旋律的, 不合拍子的, 无韵律的
 rhythmogenesis	10	riðmә'dʒenisis	节律发生
-rhythms	10	ˈriðəmz	n. 节奏( rhythm的复数形式 ); 规则变化; 规律; 节律
+rhythms	3	ˈriðəmz	n. 节奏( rhythm的复数形式 ); 规则变化; 规律; 节律
 rhyton	10	'raitɔn	n. 古希腊的角状环
 ]=])
 B("ri", [=[
@@ -6792,14 +6792,14 @@ ribald	8	'ribɒ:ld	a. 说话猥亵的, 下流的, 粗俗的	n. 说下流话的�
 ribaldry	9	'ribәldri	n. 下流, 猥亵的话	[法] 下流, 猥亵, 猥亵语言
 riband	9	'ribәnd	n. 缎带, 丝带
 ribanded	10	'rɪb(ə)nd	n. ribbon的古体
-ribands	10	'rɪb(ə)nd	n. 缎带
+ribands	9	'rɪb(ə)nd	n. 缎带
 ribavirin	9	,raibә'vaiərin	[化] 利巴韦林; 三氮唑核苷
 ribband	10	'ribænd	n. 木桁
-ribbed	7	ribd	a. 有肋骨的, 有棱纹的
+ribbed	4	ribd	a. 有肋骨的, 有棱纹的
 ribbentrop	9		n. (Ribbentrop)人名；(德)里宾特洛甫
 ribber	7	'rɪbə	罗纹机
 ribbet	10	'ribit	槽口, 企口缝
-ribbing	8	'ribiŋ	n. 肋状组织翅, 肋骨, 田垄, 玩笑
+ribbing	4	'ribiŋ	n. 肋状组织翅, 肋骨, 田垄, 玩笑
 ribble	8		里布尔
 ribbon	4	'ribәn	n. 缎带, 色带, 带状物	vt. 用丝带装饰, 把...撕成条状	vi. 形成带状	[计] 带状条, 格式栏
 ribbon building	4		带状发展
@@ -6810,10 +6810,10 @@ ribboned	9	'rɪbən	n. 带；缎带；（勋章等的）绶带；带状物；勋
 ribboner	10	'ribәnә	打麻机, 碎茎打麻机
 ribbonfil	10	'ribәn,fil	扁丝
 ribbonfish	10	'ribәnfiʃ	n. 皇带鱼
-ribboning	10	'ribәniŋ	叠圈(络筒疵点)
+ribboning	4	'ribәniŋ	叠圈(络筒疵点)
 ribbonlike	10	rɪ'bənlaɪk	a. 如带的, 带状的
 ribbonrail	10	'ribәn,reil	焊接长钢轨
-ribbons	10	ˈribənz	n. 带( ribbon的复数形式 ); （打印机的）色带; 绶带; 带状物
+ribbons	4	ˈribənz	n. 带( ribbon的复数形式 ); （打印机的）色带; 绶带; 带状物
 ribbonwood	10	'ribənwjd	n. (新西兰)锦葵科常绿树木(其木适制家具,树皮用以制绳)
 ribbony	10	'ribən	a. ribbon（缎带, 丝带；用缎带装饰；形成带状）的变形
 ribbonzine	10	'ribәnzain	丝胶带, 丝纱条
@@ -6860,7 +6860,7 @@ ricebird	10	'raisbә:d	n. 禾雀, 食米鸟
 ricer	9	'raisә	n. 使成细条的炊具, 压粒器, <美> 马铃薯捣碎机
 ricercar	10	'raɪsəkɑ:	n. 寻觅曲(16-17世纪一种练习曲的意大利文标题)
 ricercare	10	ˌri:tʃəˈkɑ:rei	n. 寻觅曲(16-17世纪一种练习曲的意大利文标题)
-rices	10	raisiz	n. 稻( rice的名词复数 ); 稻米, 大米
+rices	3	raisiz	n. 稻( rice的名词复数 ); 稻米, 大米
 rich	2	ri:tʃ	a. 富裕的, 富饶的, 浓厚的, 贵重的
 rich in	2	ritʃ in	富有
 rich man	2	ritʃ mæn	阔老；富翁；财主
@@ -6885,7 +6885,7 @@ richter	7	'riktә	n. 里克特（姓氏）
 richter scale	7		里氏震级
 ricin	8	'raisin	n. 篦麻毒	[化] 蓖麻毒; 蓖麻子白蛋白
 ricinelaidate	10	risi'nelaideit	反蓖麻酸盐
-ricing	10	'raisiŋ	(纸张)不均匀度
+ricing	3	'raisiŋ	(纸张)不均匀度
 ricinine	10	'risini:n	蓖麻碱
 ricinoleate	10	,risi'nɔlieit	蓖麻醇酸酯
 ricinoleic	10	,risinəu'li:ik, rai-, -'nəuliik	a. 蓖麻油酸的
@@ -6894,7 +6894,7 @@ rick	5	rik	n. 草堆	vt. 把...堆成垛
 rickamicin	10	,rikә'maisin	禾堆霉素
 rickard	9		n. (Rickard)人名；(法)里卡尔；(英、瑞典)里卡德
 rickardite	10	'rikә,dait	碲铜矿
-ricked	10	rikt	v. 堆成垛( rick的过去式和过去分词 )
+ricked	5	rikt	v. 堆成垛( rick的过去式和过去分词 )	n. 草堆	vt. 把...堆成垛
 rickenbacker	8		里肯巴克（男子名）
 ricker	10	'rikә	脚手架立柱
 ricket	10	'rikit	n. <俚>(黑社会用语)失风,大错
@@ -6906,22 +6906,22 @@ rickettsiae	10	riˊketsiiː	rickettsia的复数形
 rickety	6	'rikәti	a. 患佝偻病的, 虚弱的, 摇摆的	[医] 佝偻病的
 rickey	10	'riki	n. <美> 杜松子酒和柠檬汁、汽水的混合饮料
 rickie	8		瑞奇（人名）	里奇（人名）
-ricking	10	rikɪŋ	v. 堆成垛( rick的现在分词 )
+ricking	5	rikɪŋ	v. 堆成垛( rick的现在分词 )	n. 草堆	vt. 把...堆成垛
 rickle	10	'rikl	n. <苏> 小堆, 散乱放一起之物
 rickmansworth	9		里克曼沃斯（人名）
 rickrack	10	'rikræk	n. 荷叶边
-ricks	10	riks	n. 干草堆( rick的名词复数 )	v. 堆成垛( rick的第三人称单数 )
+ricks	5	riks	n. 干草堆( rick的名词复数 )	v. 堆成垛( rick的第三人称单数 )
 ricksha	10	ˊrikʃә	n. 人力车;黄包车
 rickshaw	7	'rikʃɔ:	n. 人力车, 黄包车
-rickshaws	10	ˈrɪkʃɔ:z	n. 黄包车, 人力车( rickshaw的复数形式 )
+rickshaws	7	ˈrɪkʃɔ:z	n. 黄包车, 人力车( rickshaw的复数形式 )
 rickstand	10	'rɪkstænd	堆料架
 ricky	5	'riki	n. 里基（男子名, 等于Rick, Rickie）
 ricky-ticky	10	'riki'tiki	a. 过时的,陈旧的
 rico	7		abbr. 反诈骗腐败组织集团犯罪法（Racketeer Influenced and Corrupt Organization
 ricochet	7	.rikә'ʃei	n. 跳飞, 跳弹	v. (使)跳飞
-ricocheted	10	ˈrɪkəʃeɪd	v. 反弹, 跳飞( ricochet的过去式和过去分词 )
+ricocheted	7	ˈrɪkəʃeɪd	v. 反弹, 跳飞( ricochet的过去式和过去分词 )
 ricocheting	9	ˈrɪkəʃeɪɪŋ	v. 反弹, 跳飞( ricochet的现在分词 )
-ricochets	10	ˌrɪkəˈʃeɪz	n. （尤指炮弹、子弹接触水面、地面后的）跳飞( ricochet的名词复数 ); 弹跳; 漂飞; 被跳弹击中	v. 反弹, 跳飞( ricochet的第三人称单数 )
+ricochets	7	ˌrɪkəˈʃeɪz	n. （尤指炮弹、子弹接触水面、地面后的）跳飞( ricochet的名词复数 ); 弹跳; 漂飞; 被跳弹击中	v. 反弹, 跳飞( ricochet的第三人称单数 )
 ricota	10	'rikɔtә	(意大利制)乳清干 酪
 ricotta	7	rɪ'kɒtə	n. 意大利乳清干酪
 ricrac	10	'rɪkræk	n. 曲折花边, 波状花边
@@ -6935,13 +6935,13 @@ rid up	3		除去,扫除,收拾干净
 ridable	10	'raidәbl	a. 可以骑的, 可骑马通过的
 riddance	7	'ridns	n. 摆脱, 除去, 驱逐
 riddell	9		里德尔（人名）
-ridden	10	'ridn	ride的过去分词	[法] 受折磨的, 受虐待的, 受支配的
+ridden	2	'ridn	ride的过去分词	[法] 受折磨的, 受虐待的, 受支配的
 riddick	8		n. (Riddick)人名；(英、西)里迪克
-ridding	10	ridɪŋ	v. 使摆脱, 解除…的负担, 从…中清除( rid的现在分词 ); 摆脱, 丢弃, 扔掉
+ridding	3	ridɪŋ	v. 使摆脱, 解除…的负担, 从…中清除( rid的现在分词 ); 摆脱, 丢弃, 扔掉
 riddle	6	'ridl	n. 谜, 谜语, 粗筛	vt. 解谜, 给...出谜, 筛, 寻根究底地检验, 充满于	vi. 出谜
-riddled	9	'rɪdld	a. 布满的; 充斥的; 泛滥的	v. 解谜, 出谜题(riddle的过去分词形式)
+riddled	6	'rɪdld	a. 布满的; 充斥的; 泛滥的	v. 解谜, 出谜题(riddle的过去分词形式)
 riddlemeree	10	,ridlmә'ri:	n. 胡言乱语
-riddling	10	'rɪdlɪŋ	a. 谜一样的, 解谜的	n. 筛选
+riddling	6	'rɪdlɪŋ	a. 谜一样的, 解谜的	n. 筛选
 riddlings	10	'ridliŋz	筛屑, 筛出物
 ride	2	raid	n. 骑马, 乘坐, 乘车, 搭便车	vt. 骑, 乘坐, 压迫, 控制	vi. 骑马, 乘车, 漂游
 ride a hobby	4		沉溺在业余爱好中
@@ -6972,7 +6972,7 @@ rideograph	10	'raidә^rɑ:f	(测量路面行车平稳性能的)测振仪, 平整
 rider	3	'raidә	n. 骑手, (文件后的)附件, 扶手	[化] 游码
 rideress	10	'raidәris	n. 女骑者, 女骑士
 riderless	9	'raɪdələs	a. 没人骑的, 无主的（马）
-riders	8	ˈraɪdəz	n. 骑（马、自行车等）的人( rider的名词复数 ); 乘客; 附文; 附加条款
+riders	3	ˈraɪdəz	n. 骑（马、自行车等）的人( rider的名词复数 ); 乘客; 附文; 附加条款
 ridership	7	'raidәʃip	n. 乘客数
 ridge	4	ridʒ	n. 脊, 山脊, 山脉	[医] 嵴, 脊, 棱线
 ridge tent	4		三角帐篷
@@ -6980,7 +6980,7 @@ ridge tile	4	ridʒ tail	屋脊瓦
 ridgeback	10	'ridʒbæk	n. [口语](南非产的一种)猎犬(= Rhodesian Ridgeback)
 ridgebeam	10	'ridʒbi:m	n. 栋梁
 ridgeboard	10	'ridʒbɔ:d	n. 栋梁
-ridged	8	rɪdʒd	[医]嵴状的, 起皱的
+ridged	4	rɪdʒd	[医]嵴状的, 起皱的
 ridgeling	10	'rɪdʒlɪŋ	n. 单睾丸动物(指一侧或二侧睾丸未降至阴囊的动物)[亦作ridgling, ridgel, ridgil]
 ridgepiece	10	'ridʒpi:s	n. 栋梁
 ridgeplate	10	'ridʒpleit	n. 栋梁
@@ -6990,20 +6990,20 @@ ridgerope	10	'ridʒrәup	沿着帆船首斜桁的一根安全绳
 ridgetop	8		[地名] [美国] 里奇托普
 ridgetree	10	'ridʒtri:	n. 栋木
 ridgeway	8	'ridʒwei	n. 山脊路
-ridging	10	'rɪdʒɪŋ	隆脊; 筑垄
+ridging	4	'rɪdʒɪŋ	隆脊; 筑垄
 ridgway	9		里奇韦（人名）
 ridgy	10	'ridʒi	a. 有脊的, 隆起的
 ridicule	5	'ridikju:l	n. 嘲笑, 愚弄, 笑柄	vt. 嘲笑, 嘲弄, 愚弄
-ridiculed	8	ˈrɪdɪˌkju:ld	v. 嘲笑, 嘲弄, 奚落( ridicule的过去式和过去分词 )
-ridicules	10	ˈrɪdɪˌkju:lz	n. 嘲笑( ridicule的名词复数 ); 奚落; 嘲弄; 戏弄	v. 嘲笑, 嘲弄, 奚落( ridicule的第三人称单数 )
-ridiculing	10	ˈrɪdɪˌkju:lɪŋ	v. 嘲笑, 嘲弄, 奚落( ridicule的现在分词 )
+ridiculed	5	ˈrɪdɪˌkju:ld	v. 嘲笑, 嘲弄, 奚落( ridicule的过去式和过去分词 )
+ridicules	5	ˈrɪdɪˌkju:lz	n. 嘲笑( ridicule的名词复数 ); 奚落; 嘲弄; 戏弄	v. 嘲笑, 嘲弄, 奚落( ridicule的第三人称单数 )
+ridiculing	5	ˈrɪdɪˌkju:lɪŋ	v. 嘲笑, 嘲弄, 奚落( ridicule的现在分词 )
 ridiculous	3	ri'dikjulәs	a. 荒谬的, 可笑的
 ridiculously	6		adv. 可笑, 滑稽, 荒谬
 ridiculousness	9	rɪ'dɪkjələsnəs	n. 滑稽, 荒谬
-riding	5	'raidiŋ	n. 骑, 乘车, 乘, 骑术, 骑马
+riding	2	'raidiŋ	n. 骑, 乘车, 乘, 骑术, 骑马
 ridley	6	'ridli	n. [动] 鳞龟属(=Lepidochelys)动物 (产于墨西哥湾)
 ridotto	10	ri'dɔtәu	n. 化装舞会, 舞蹈会
-rids	10	ridz	v. 使摆脱, 解除…的负担, 从…中清除( rid的第三人称单数 ); 摆脱, 丢弃, 扔掉
+rids	3	ridz	v. 使摆脱, 解除…的负担, 从…中清除( rid的第三人称单数 ); 摆脱, 丢弃, 扔掉
 riel	10	ri'el	n. 瑞尔(柬埔寨货币单位)
 riemann	10	'ri:mɑ:n	n. 黎曼（德国数学家）
 riempie	10	'rimpi	n. <南非>(主要用以制椅座的)皮条
@@ -7018,13 +7018,13 @@ rifely	10	'raɪflɪ	adv. 普遍地
 riff	6	rif	n. 连复段
 riff-raff	10	ˈrɪf ræf	n. <贬>下等社会的为非作歹者, 乌合之众
 riffle	8	'rifl	n. 浅滩, 急流, 涟漪, 弹洗	vt. 使起涟漪, 迅速翻阅, 弹洗洗牌	vi. 成涟漪, 飞快翻书
-riffled	10	ˈrifld	v. 使起涟漪( riffle的过去式和过去分词 ); 迅速洗牌; 流过浅滩; 成涟漪
+riffled	8	ˈrifld	v. 使起涟漪( riffle的过去式和过去分词 ); 迅速洗牌; 流过浅滩; 成涟漪
 riffleman	10	'riflmәn	n. 淘金工人
 riffler	10	'riflә	n. 曲锉(用来雕模)
-riffles	10	'rɪflz	v. 使起涟漪( riffle的第三人称单数 ); 迅速洗牌; 流过浅滩; 成涟漪
-riffling	10	'rifliŋ	用金刚砂水磨
+riffles	8	'rɪflz	v. 使起涟漪( riffle的第三人称单数 ); 迅速洗牌; 流过浅滩; 成涟漪
+riffling	8	'rifliŋ	用金刚砂水磨
 riffraff	8	'rifræf	n. 流氓	[法] 暴徒, 流氓
-riffs	10	rifs	n. 即兴重复段( riff的名词复数 )
+riffs	6	rifs	n. 即兴重复段( riff的名词复数 )
 riffy	10	'rifi	a. (爵士乐曲)多连复段的,连复段过多的
 rifkind	7		n. (Rifkind)人名；(英)里夫金德
 rifl	10	'raɪfl	abbr. random item file locater 土地文件的随机条款
@@ -7034,19 +7034,19 @@ rifle ground	3		n. 步枪射击场
 rifle range	3	ˈraifl reindʒ	气枪打靶
 rifle shot	3	ˈraifl ʃɔt	n. 步枪射击，步枪射程
 rifle-pit	10	'raɪfəlp'ɪt	散兵壕
-rifled	8	'raɪf(ə)l	n. 步枪；来复枪	vt. 用步枪射击；抢夺；偷走
+rifled	3	'raɪf(ə)l	n. 步枪；来复枪	vt. 用步枪射击；抢夺；偷走
 rifleman	8	'raiflmәn	n. 步枪射手, 步兵
-riflemen	10	mən	n. 步枪兵；火枪手；步枪手
+riflemen	8	mən	n. 步枪兵；火枪手；步枪手
 rifler	10	'raɪflə	n. 强盗
 riflery	9	'raiflri	n. 步枪打靶
 riflescope	9	'raiflskәup	n. 步枪瞄准器
 rifleshot	10	'raiflʃɒt	n. 步枪射手
-rifling	9	'raifliŋ	n. 加工膛线, 膛线, 洗劫
+rifling	3	'raifliŋ	n. 加工膛线, 膛线, 洗劫
 rift	5	rift	n. 裂口, 空隙	vi. 裂开	vt. 使分开, 使割开
-rifted	10	rɪft	n. 裂缝；不和；[木] 裂口	vt. 使断裂；使分开	vi. 裂开
+rifted	5	rɪft	n. 裂缝；不和；[木] 裂口	vt. 使断裂；使分开	vi. 裂开
 rifter	10	'riftә	n. 冰山的裂缝
-rifting	8	'rɪftɪŋ	裂开
-rifts	10	rɪfts	n. 裂缝( rift的复数形式 ); 裂隙; 分裂; 不和
+rifting	5	'rɪftɪŋ	裂开
+rifts	5	rɪfts	n. 裂缝( rift的复数形式 ); 裂隙; 分裂; 不和
 rig	5	rig	n. 装备, 帆装	vt. 装配, 装扮, 给船装帆, 垄断, 操纵
 rig-out	10	'ri^'aut	n. 衣服
 rig-outs	10	'riɡaut	n. 衣服, 打扮
@@ -7062,10 +7062,10 @@ rigel	10	'raidʒl, -^l	n. 参宿七（猎户座星名）
 rigescence	10	ri'dʒesns	n. 僵化, 刻板, 生硬
 rigesity	10	ri'dʒesiti	糙度
 rigg	8		里格（人名）
-rigged	8	rigd	a. 作弊的, 非法操纵的
+rigged	5	rigd	a. 作弊的, 非法操纵的
 rigger	8	'ri^ә	n. 装配工
-rigging	7	'rigiŋ	n. 索具, 装备	[经] 提价
-riggs	9		里格斯（人名）
+rigging	5	'rigiŋ	n. 索具, 装备	[经] 提价
+riggs	8		里格斯（人名）
 right	1	rait	n. 权利, 右边, 正义, 右派, 公正	a. 正确的, 对的, 恰当的, 正常的, 正直的, 正面的, 右方的	adv. 正确地, 以有利结果, 一直, 直接, 向右	vt. 扶直, 整理, 纠正, 伸冤, 使昭雪
 right along	1		继续地
 right and left	1		向左右两边, 从左右两边, 到处, 四面八方
@@ -7121,7 +7121,7 @@ right-wing	10	'raitwiŋ	a. 右翼的, 右派的
 rightable	10	'raitәbl	a. 可纠正的, 可补救的
 rightabout	10	'raitә,bajt	n. 相反方向, 向后转, 根本转变	a. 向后转的	adv. 向着反方向
 rightabout-face	10	'raitә,bajt'feis	n. 向后转, 根本转变	interj. 向后转
-righted	10	'raɪtɪd	v. 纠正( right的过去式和过去分词 ); 公正对待; 整理; 补偿
+righted	1	'raɪtɪd	v. 纠正( right的过去式和过去分词 ); 公正对待; 整理; 补偿
 righten	10	'raitn	v. 使恢复正常, 整顿
 righteous	5	'raitʃәs	a. 公正的, 正义的, 正直的	[法] 正直的, 正当的, 正义的
 righteoused	10	'raɪtʃəs	a. 正直的；公正的；正当的；行为正当的	n. [the righteous]正直的人们;善良的人们
@@ -7135,7 +7135,7 @@ rightie	10	'raiti	n. 右派, 保守派	a. 用右手的, 右派的
 rightish	10	'raitiʃ	a. (政治上)右倾的
 rightism	10	'raitiz(ә)m	n. 右派纲领, 右派观点, 右派言论
 rightist	7	'raitist	n. 右派人士, 保守党员	a. 右翼的, 右派的
-rightists	10	'raɪtɪsts	n. 右派( rightist的复数形式 )
+rightists	7	'raɪtɪsts	n. 右派( rightist的复数形式 )	n. 右派人士, 保守党员	a. 右翼的, 右派的
 rightless	10	'raitlis	a. 没有权利的
 rightly	4	'raitli	adv. 合适地, 正当地, 正确地
 rightmost	9		[计] 最右边的
@@ -7162,7 +7162,7 @@ rigidometer	10	ridʒi'dɔmitә	刚度计, 刚性测定计
 rigidulous	10	ri'dʒidjulәs	稍硬质的
 riglet	10	'ri^lit	平条, 扁条
 rigmarole	8	'rigmәrәul	n. 冗长的废话, 繁琐费时的手续	a. 冗长的, 无条理的
-rigmaroles	10	ˈrɪgməˌrəʊlz	n. 繁琐的程序, 费时的手续( rigmarole的复数形式 ); 冗长杂乱的讲述
+rigmaroles	8	ˈrɪgməˌrəʊlz	n. 繁琐的程序, 费时的手续( rigmarole的复数形式 ); 冗长杂乱的讲述
 rigmo	10	'ri^mәj	n. <俚>=rigor mortis[缩合]
 rigolette	10	,ri^ә'let	n. 羊毛头巾
 rigoletto	9		弄臣（歌剧）
@@ -7172,10 +7172,10 @@ rigorist	10	'ri^әrist	n. 作风严肃的人, 要求严格的人
 rigorous	4	'rigәrәs	a. 严厉的, 严酷的, 严格的, 苛刻的, 严密的, 精确的
 rigorously	6		adv. 严厉地；残酷地
 rigorousness	10	ˊrigәrәsnis	n. 严厉;酷烈
-rigors	10	ˈrɪgəz	n. 严格( rigor的名词复数 ); 严酷; 严密; （由惊吓或中毒等导致的身体）僵直
+rigors	5	ˈrɪgəz	n. 严格( rigor的名词复数 ); 严酷; 严密; （由惊吓或中毒等导致的身体）僵直
 rigour	5	'rigә	n. 严格, 严厉, 苛刻, 严酷, 严密, 精确
-rigours	10	ˈrɪgəz	n. 严格( rigour的复数形式 ); 严谨; 严酷; 艰苦
-rigs	10	riɡz	n. 船桅（或船帆等）的装置( rig的名词复数 ); 成套器械	v. 给（船、桅杆）装配帆及索具( rig的第三人称单数 ); 用临时替代材料迅速搭起; （用不正当手段）操纵; 垄断
+rigours	5	ˈrɪgəz	n. 严格( rigour的复数形式 ); 严谨; 严酷; 艰苦
+rigs	5	riɡz	n. 船桅（或船帆等）的装置( rig的名词复数 ); 成套器械	v. 给（船、桅杆）装配帆及索具( rig的第三人称单数 ); 用临时替代材料迅速搭起; （用不正当手段）操纵; 垄断
 rigsdaler	10	'ri^z,dɑ:lә(r)	n. 从前在荷兰, 德国等使用的银币
 rijksdaaler	10	'raiks,dɑ:lә(r)	n. 从前在荷兰, 德国等使用的银币
 rijsttafel	10	'rais,tɑ:fәl	n. 印尼餐(以米饭为主,配有多种菜肴)
@@ -7183,11 +7183,11 @@ rik	9		n. 里克（男名）
 rikisha	10	'rikʃɔ:	n. 人力车, 黄包车
 riksdaler	10	'rɪks,dɑːlə	n. 里克斯(原瑞典银币)
 rile	7	rail	vt. 搅浑, 惹怒, 使焦急
-riled	9	raɪld	v. 惹恼, 激怒( rile的过去式和过去分词 )
-riles	10	raɪlz	v. 惹恼, 激怒( rile的第三人称单数 )
+riled	7	raɪld	v. 惹恼, 激怒( rile的过去式和过去分词 )
+riles	7	raɪlz	v. 惹恼, 激怒( rile的第三人称单数 )	vt. 搅浑, 惹怒, 使焦急
 riley	6	'raili	a. 生气的
 rilievo	10	rili'eivәu	n. 浮雕
-riling	10	raɪlɪŋ	v. 惹恼, 激怒( rile的现在分词 )
+riling	7	raɪlɪŋ	v. 惹恼, 激怒( rile的现在分词 )	vt. 搅浑, 惹怒, 使焦急
 rilke	9		n. (Rilke)人名；(德)里尔克
 rill	8	ril	n. 小河, 细流, 小溪	vi. 潺潺流
 rilla	8		n. (Rilla)人名；(德、意、芬)里拉
@@ -7202,14 +7202,14 @@ rimbaud	9		n. (Rimbaud)人名；(法)兰波
 rime	7	raim	n. 白霜
 rimester	10	'raimstә(r)	n. 作诗者, 打油诗人
 rimfire	10	'rim,faiә	a. (子弹)边缘发火的,(火器)发射边缘发火弹的	n. 边缘发火弹
-riming	10	raimiŋ	n. 淞化过程	v. 淞化（rime的现在分词形式）
+riming	7	raimiŋ	n. 淞化过程	v. 淞化（rime的现在分词形式）
 rimington	9		n. (Rimington)人名；(英)里明顿
 rimini	9	'rimini,'ri:mi:ni:	里米尼[意大利东北部港市](滨亚得里亚海, 著名的海滨休养地)
 rimland	10	'rimlænd	n. 边地, 中心地区之边缘地带
 rimless	8	'rimlis	a. 无边的
-rimmed	8	rimd	a. 有...边缘的
+rimmed	4	rimd	a. 有...边缘的
 rimmer	8		n. 轮辋；沸腾钢；装边器	n. (Rimmer)人名；(英、德)里默；(法)里梅
-rimming	10	'rimiŋ	(沸腾钢)结壳沸腾作用
+rimming	4	'rimiŋ	(沸腾钢)结壳沸腾作用
 rimocidin	10	'raimә,sidin	(龟)裂霉素
 rimose	10	'raimәus	a. 多裂缝的	[医] 有皲裂的
 rimous	10	'raimәs	a. 裂缝的, 裂罅的
@@ -7222,10 +7222,10 @@ rimula	10	'rimjjlә	n. 小裂缝
 rimy	10	'raimi	a. 被霜覆盖的
 rinamycin	10	rainә'maisin	里纳霉素
 rind	6	raind	n. 树皮, 壳, 外表	vt. 削皮, 剥壳
-rinded	10	'raindid	a. 有外皮的
+rinded	6	'raindid	a. 有外皮的
 rinderpest	9	'rindәpest	n. 牛疫	[医] 牛疫, 牛瘟
 rindless	10	'raɪndles	a. 无外皮的, 无外壳的
-rinds	10	raɪndz	n. （瓜、果等的）皮( rind的复数形式 ); 外皮; （干酪等）外皮; 硬皮
+rinds	6	raɪndz	n. （瓜、果等的）皮( rind的复数形式 ); 外皮; （干酪等）外皮; 硬皮
 rindy	10	'raɪndɪ	a. 有外皮的, 有外壳的
 rinforzando	10	,ri:nfɔ:'tsændәj,-'tsɑ:n-	a. 突然增强的, 特别加重的	adv. 突然增强
 ring	2	riŋ	n. 环, 环形物, 拳击场, 戒指, 角逐, 小集团, 铃声, 钟声, 声调	vt. 包围, 套住, 按铃, 敲钟	vi. 成环形, 响, 鸣, 按铃, 敲钟, 回响
@@ -7272,26 +7272,26 @@ ringbolt	10	'riŋbәult	n. 带环螺栓
 ringbone	10	'riŋbәjn	n. [兽医]跗骨赘(一种马的病症), 环骨瘤
 ringdove	10	'riŋdʌv	n. 斑尾林鸽, 斑鸠
 ringe	6		[地名] [德国] 林格; [地名] [丹麦] 灵厄
-ringed	8	riŋd	a. 有环的, 环状的, 戴戒指的	[医] 有环[圈]的, 轮状的
+ringed	6	riŋd	a. 有环的, 环状的, 戴戒指的	[医] 有环[圈]的, 轮状的
 ringent	10	'rindʒәnt	a. 开口的, 张开的
 ringer	7	'riŋә	n. 套环, 投环, 按铃者, 敲钟者
-ringers	10	ˈriŋəz	n. 套环, 投环( ringer的复数形式 )
+ringers	7	ˈriŋəz	n. 套环, 投环( ringer的复数形式 )	n. 套环, 投环, 按铃者, 敲钟者
 ringgit	10	'riŋ^it	[单复同]n.林吉特(马来西亚货币单位)
 ringhals	10	'riŋhæls	n. 粗皮小眼镜蛇	[医] 唾蛇(南非毒蛇)
-ringing	5	'riŋiŋ	a. 响亮的, 明白的, 清脆的, 干脆的	[电] 振铃
+ringing	2	'riŋiŋ	a. 响亮的, 明白的, 清脆的, 干脆的	[电] 振铃
 ringingly	10	'rɪŋɪŋlɪ	adv. 响亮地, 有力地
 ringlead	10	'riŋli:d	v. 当…的头目
 ringleader	7	'riŋli:dә	n. 魁首, 头目	[法] 头目, 魁首, 叛国头子
-ringleaders	10	ˈrɪŋˌli:dəz	n. （违法犯罪团伙的）头目, 首恶, 元凶( ringleader的复数形式 )
+ringleaders	7	ˈrɪŋˌli:dəz	n. （违法犯罪团伙的）头目, 首恶, 元凶( ringleader的复数形式 )
 ringless	9	'rɪŋles	a. 没有戒指的, 无环的
 ringlet	7	'riŋlit	n. 长鬈发, 小圈, 小环
 ringleted	10	'rɪŋlɪtɪd	a. 有小环的, 成小环的
-ringlets	10	ˈrɪŋlɪts	n. 发卷（尤指长发卷）( ringlet的复数形式 )
+ringlets	7	ˈrɪŋlɪts	n. 发卷（尤指长发卷）( ringlet的复数形式 )
 ringlike	10	'rɪŋlaɪk	a. 似环的, 环状的; 环形
 ringman	10	'riŋmәn	n. [赛马] 赌客, 拳击手
 ringmaster	8	'riŋmɑ:stә	n. 马戏演出指挥, 导演
 ringmastering	10	'rɪŋmɑːstə	n. 马戏团领班；[比喻]导演
-ringmasters	10	ˈrɪŋˌmæstəz	n. 马戏表演领班[指挥]( ringmaster的复数形式 )
+ringmasters	8	ˈrɪŋˌmæstəz	n. 马戏表演领班[指挥]( ringmaster的复数形式 )
 ringmen	10	'riŋmən	n. 赌客；拳击手
 ringneck	10	'riŋnek	n. 环颈动物
 ringo	8		n. 张灵康（男子名）
@@ -7307,15 +7307,15 @@ ringwood	9		n. 令伍特 (维多利亚)
 ringworm	9	'riŋw\\\\:m	[医] 癣, 癣菌病
 ringy	10	'riŋi	a. 环状的, 好斗的
 rink	5	riŋk	n. 溜冰场, 室内溜冰场	vi. 溜冰
-rinking	10	rɪŋk	n. 溜冰场, 室内溜冰场；冰球场	vi. 溜冰	n. (Rink)人名；(德)林克
-rinks	10	rɪŋks	n. 溜冰场( rink的复数形式 )
+rinking	5	rɪŋk	n. 溜冰场, 室内溜冰场；冰球场	vi. 溜冰	n. (Rink)人名；(德)林克
+rinks	5	rɪŋks	n. 溜冰场( rink的复数形式 )	n. 溜冰场, 室内溜冰场	vi. 溜冰
 rinky-dink	10	'riŋki'diŋk	a. 毫无价值的, 破旧的	n. 破烂
 rinse	5	rins	n. 清洗, 染发, 染发剂	vt. 以清水冲洗, 漱, 漂清	vi. 被漂净
 rinse down	5		和水吞下
 rinse out	5		冲洗掉
-rinsed	7	rinst	v. 漂洗( rinse的过去式和过去分词 ); 冲洗; 用清水漂洗掉（肥皂泡等）; （用清水）冲掉
-rinses	10	rinsiz	v. 漂洗( rinse的第三人称单数 ); 冲洗; 用清水漂洗掉（肥皂泡等）; （用清水）冲掉
-rinsing	9	'riŋsiŋ	n. 漂净, 残渣
+rinsed	5	rinst	v. 漂洗( rinse的过去式和过去分词 ); 冲洗; 用清水漂洗掉（肥皂泡等）; （用清水）冲掉
+rinses	5	rinsiz	v. 漂洗( rinse的第三人称单数 ); 冲洗; 用清水漂洗掉（肥皂泡等）; （用清水）冲掉
+rinsing	5	'riŋsiŋ	n. 漂净, 残渣
 rio	5		n. 里约（巴西共和国的旧首都）
 rioja	9	ri'әjhɑ:	n. (西班牙)里奥哈(红)葡萄酒
 riot	3	'raiәt	n. 暴动, 喧闹, 放纵	vi. 发动, 暴动, 纵情, 放荡	vt. 浪费, 挥霍
@@ -7324,13 +7324,13 @@ riot gun	3	ˈraiət ɡʌn	短筒防暴枪
 riot in	3		沉溺于
 riot police	3		防暴警察	[法] 防暴警察
 riot shield	4	ˈraiət ʃi:ld	n. 防暴盾牌
-rioted	10	ˈraiətid	v. 暴动, 闹事( riot的过去式和过去分词 )
+rioted	3	ˈraiətid	v. 暴动, 闹事( riot的过去式和过去分词 )
 rioter	7	'raiәtә	n. 暴民, 暴徒, 纵情享乐者	[法] 暴徒, 骚乱者, 暴动者
-rioters	10	'raiətə	n. 暴徒；暴民；骚乱者
-rioting	6	ˈraɪətɪŋ	n. 暴乱, 骚乱	v. 暴动, 闹事( riot的现在分词 )
+rioters	7	'raiətə	n. 暴徒；暴民；骚乱者
+rioting	3	ˈraɪətɪŋ	n. 暴乱, 骚乱	v. 暴动, 闹事( riot的现在分词 )
 riotous	7	'raiәtәs	a. 引起骚扰的, 暴乱的, 放荡的
 riotously	9	ˈraɪətəsli	adv. 骚动地, 暴乱地
-riots	10	ˈraiəts	n. 暴乱( riot的名词复数 ); 骚乱; 极度丰富; 非常有趣的人（或事）	v. 暴动, 闹事( riot的第三人称单数 )
+riots	3	ˈraiəts	n. 暴乱( riot的名词复数 ); 骚乱; 极度丰富; 非常有趣的人（或事）	v. 暴动, 闹事( riot的第三人称单数 )
 rip	3	rip	n. 裂痕, 破绽, 拉裂, 浪子, 巨浪	vi. 被拉开, 裂开, 猛冲	vt. 撕, 扯, 劈
 rip along	3		开足马力,全速前进
 rip and tear	3		狂暴,狂怒,横冲直撞,乱闯乱撞
@@ -7349,40 +7349,40 @@ ripa	8		[医] 缘线(室管膜的翻转处), 丘脑带
 riparial	10	rai'peәriәl,ri-	a. 河边的, 水滨的	n. 河岸拥有人
 riparian	7	ri'pєәriәn	a. 河岸的, 生于河岸的	n. 河岸土地所有人
 ripcord	9	'ripkɒ:d	n. 开伞索
-ripcords	10	ˈripkɔ:dz	n. 开伞索( ripcord的复数形式 )
+ripcords	9	ˈripkɔ:dz	n. 开伞索( ripcord的复数形式 )	n. 开伞索
 ripe	4	raip	a. 成熟的, 熟练的, 成年的	[医] 成熟的
 ripely	10	'raipli	adv. 成熟地, 圆通地
 ripen	6	'raipәn	vt. 使成熟	vi. 成熟
-ripened	9	ˈraɪpənd	v. 成熟, 使熟( ripen的过去式和过去分词 )
+ripened	6	ˈraɪpənd	v. 成熟, 使熟( ripen的过去式和过去分词 )
 ripeness	8	'raipnis	n. 成熟, 圆通, 完成
-ripening	8	'raɪpənɪŋ	v. 成熟, 使熟( ripen的现在分词 ); 熟化; 熟成
-ripens	10	ˈraɪpənz	v. 成熟, 使熟( ripen的第三人称单数 )
-riper	10	raipə	a. 成熟的( ripe的比较级 ); 时机成熟的; 强烈的; 口味浓郁的
+ripening	6	'raɪpənɪŋ	v. 成熟, 使熟( ripen的现在分词 ); 熟化; 熟成
+ripens	6	ˈraɪpənz	v. 成熟, 使熟( ripen的第三人称单数 )
+riper	4	raipə	a. 成熟的( ripe的比较级 ); 时机成熟的; 强烈的; 口味浓郁的
 ripieno	10	rɪ'pɪeɪnəʊ	n. 协奏部, 协奏乐段, 协奏乐器（演奏者）； 全体齐奏（或齐唱）（段落）
 ripley	8		n. 里普利（男子名）；天才雷普利（歌曲名）
 ripoff	10	'ripɒ:f	n. 盗窃
 ripon	7		里彭
 riposte	7	ri'pәust	n. (击剑中)还击, 机敏的回答	vi. 迅速还击, 机敏回答
 riposted	10	riˈpəustid	v. 还刺, 尖锐回答( riposte的过去式和过去分词 )
-ripostes	10	riˈpəusts	n. 还刺, 机敏回答( riposte的复数形式 )	v. 还刺, 尖锐回答( riposte的第三人称单数 )
-riposting	10	riˈpəustɪŋ	v. 还刺, 尖锐回答( riposte的现在分词 )
+ripostes	7	riˈpəusts	n. 还刺, 机敏回答( riposte的复数形式 )	v. 还刺, 尖锐回答( riposte的第三人称单数 )
+riposting	7	riˈpəustɪŋ	v. 还刺, 尖锐回答( riposte的现在分词 )
 riposts	@riposte
-ripped	7	ript	a. [美俚]喝醉的；受毒品麻醉的
+ripped	3	ript	a. [美俚]喝醉的；受毒品麻醉的
 ripped-up	10	ript ʌp	adj. 被撕裂的
 ripper	7	'ripә	n. 撕裂者
-rippers	10	'rɪpə	n. 撕裂者；粗齿锯；裂具	n. (Ripper)人名；(德、匈、葡)里佩尔
-ripping	8	'ripiŋ	a. 撕的, 绝妙的	adv. 极, 非常
+rippers	7	'rɪpə	n. 撕裂者；粗齿锯；裂具	n. (Ripper)人名；(德、匈、葡)里佩尔
+ripping	3	'ripiŋ	a. 撕的, 绝妙的	adv. 极, 非常
 ripple	5	'ripl	n. 涟波, 涟漪, 波纹, 粗钢梳	vt. 使起涟漪	vi. 起微波, 起潺潺声
-rippled	8		vt.& vi. 使泛起涟漪（ripple的过去式与过去分词形式）
+rippled	5		vt.& vi. 使泛起涟漪（ripple的过去式与过去分词形式）
 rippler	10	'riplə	n. 梳麻工；梳麻机
 ripplet	10	'riplit	n. 小涟漪, 小波纹
-rippling	7	'ripliŋ	a. 起涟漪的, 潺潺流水般声音的
+rippling	5	'ripliŋ	a. 起涟漪的, 潺潺流水般声音的
 ripply	10	'ripli	a. 起涟漪的, 有波纹的, 潺潺响的
 rippon	9		n. (Rippon)人名；(英)里彭
 riprap	9	'ripræp	n. 乱石, 乱石基	vt. 用乱石筑基
 riprapping	10	rɪp'ræpɪŋ	抛石
 riproarious	10	'rip'rɔ:riәs	a. 喧闹的,欢闹的
-rips	10	rips	v. 扯破, 撕坏( rip的第三人称单数 ); 撕成; 锯; 猛地扯开
+rips	3	rips	v. 扯破, 撕坏( rip的第三人称单数 ); 撕成; 锯; 猛地扯开
 ripsaw	10	'ripsɒ:	n. 粗齿锯
 ripsnort	10	'ripsnɔ:t	vi.喧闹地行进	vt.喧闹地沿…而去
 ripsnorter	10	'rip'snɒ:tә	n. 非同寻常的人, 了不起的人
@@ -7397,25 +7397,25 @@ rise again	1		死而复生
 rise against	1		起义反抗
 rise from	1		从…站起身来,从…兴起
 rise from grave	3		再生,复活
-rise heading	3	raiz ˈhediŋ	天井巷道
+rise heading	1	raiz ˈhediŋ	天井巷道
 rise in revolt	4		起来反抗, 举行起义
 rise superior to	3		不为所动, 不受影响
 rise to	1	raiz tu:	上升到
 rise up	1		起义
-risen	8	'rizәn	a. 升起的, 复活的	rise的过去分词
+risen	1	'rizәn	a. 升起的, 复活的	rise的过去分词
 riser	7	'raizә	n. 起床者, 叛徒, 起义者, 竖板	[化] 上升管
-risers	10	ˈraizəz	n. 起床者, 起义者, 叛乱者( riser的复数形式 )
+risers	7	ˈraizəz	n. 起床者, 起义者, 叛乱者( riser的复数形式 )
 rish	10	'rɪʃ	急冲
 rishi	10	'riʃi,'ri:-	n. (印度教)哲人,圣人, 富有灵感的诗人
 risibility	10	.rizi'biliti	n. 爱笑, 欢笑
 risible	8	'rizibl	a. 能笑的, 善笑的, 爱笑的
-rising	4	'raiziŋ	n. 上升, 造反, 叛乱	a. 上升的, 高涨的, 新兴的
-rising damp	4	ˈraɪzɪŋ dæmp	n. 渗入墙壁的潮气
-rising main	4	ˈraɪzɪŋ mein	直上干线
-rising rhythm	4		【韵律学】上升韵律(重音落在音步末音节上)
-rising slope	4	ˈraɪzɪŋ sləup	（脉冲）上升斜率
-rising star	4	ˈraɪzɪŋ stɑ:	后起之秀
-rising tide	4	ˈraɪzɪŋ taid	涨潮
+rising	1	'raiziŋ	n. 上升, 造反, 叛乱	a. 上升的, 高涨的, 新兴的
+rising damp	3	ˈraɪzɪŋ dæmp	n. 渗入墙壁的潮气
+rising main	1	ˈraɪzɪŋ mein	直上干线
+rising rhythm	3		【韵律学】上升韵律(重音落在音步末音节上)
+rising slope	3	ˈraɪzɪŋ sləup	（脉冲）上升斜率
+rising star	1	ˈraɪzɪŋ stɑ:	后起之秀
+rising tide	3	ˈraɪzɪŋ taid	涨潮
 risk	1	risk	n. 冒险, 危险, 保险额	vt. 冒...的危险, 冒险干
 risk factor	1	risk ˈfæktə	危险度, 危险因素
 risk it	1		豁出去,孤注一掷
@@ -7430,7 +7430,7 @@ riskful	10	'riskful	a. 危险万分的
 riskily	10	'riskili	adv. 冒险地, 危险万分地
 riskiness	9	'riskinis	n. 富有冒险性的事, 危险
 riskless	8		a. 无危险的
-risks	8		n. 风险, 危险（risk复数）
+risks	1		n. 风险, 危险（risk复数）
 risky	4	'riski	a. 危险的
 risley	8		n. (Risley)人名；(英)里斯利
 risotto	7	ri'sɒtәu	n. 意大利调味饭
@@ -7462,9 +7462,9 @@ rituality	10	,ritjj'ælәti,-tʃj-	n. 墨守仪式, 仪式性
 ritualization	9	,ritjjәlai'zeiʃәn,-tʃj-;-li'z-	n. 仪式化
 ritualize	9	'ritjuәlaiz	vt. 使仪式化
 ritualized	7	ˈritjuəˌlaizd	v. 使仪式化, 奉行仪式主义( ritualize的过去式和过去分词 )
-ritualizing	10	ˈritjuəˌlaizɪŋ	v. 使仪式化, 奉行仪式主义( ritualize的现在分词 )
+ritualizing	9	ˈritjuəˌlaizɪŋ	v. 使仪式化, 奉行仪式主义( ritualize的现在分词 )
 ritually	7		adv. 按照仪式地
-rituals	10	'rɪtʃʊəlz	n. （宗教等的）仪式( ritual的复数形式 ); 例行公事, 老规矩
+rituals	3	'rɪtʃʊəlz	n. （宗教等的）仪式( ritual的复数形式 ); 例行公事, 老规矩
 ritz	6	rits	n. 豪华旅馆
 ritzy	8	'ritsi	a. 豪华的, 时髦的, 讲究的
 riva	8		n. 莉娃（女子名）
@@ -7472,10 +7472,10 @@ rivage	10	'rividʒ	n. 海岸, 海滨
 rival	3	'raivl	n. 对手, 竞争者	a. 竞争的
 rivaling	10	'raɪvl	n. 对手；竞争者	vt. 与…竞争；比得上某人	vi. 竞争	a. 竞争的
 rivalize	10	'raivәlaiz	v. 竞争, 对抗
-rivalries	10	ˈraivəlriz	n. 敌对, 竞争, 对抗( rivalry的名词复数 )
+rivalries	4	ˈraivəlriz	n. 敌对, 竞争, 对抗( rivalry的名词复数 )
 rivalrous	9	'raivәlrәs	a. 有竞争性的, 敌对性的
 rivalry	4	'raivlri	n. 竞争, 对抗	[医] 拮抗
-rivals	10	'raivəlz	n. 竞争对手( rival的名词复数 )
+rivals	3	'raivəlz	n. 竞争对手( rival的名词复数 )
 rivalship	10	'raivlʃip	n. 竞争, 对抗
 rive	8	raiv	vt. 撕开, 使破碎	vi. 裂开, 破裂
 rivel	10	'rivәl	n. 皱纹	v. 弄皱, 皱起
@@ -7503,25 +7503,25 @@ riverlet	10	'rivәlit	n. 小河
 riverlike	10	'rivəlaik	adj. 像河的，如同河一般的
 riverly	10	'rivәli	a. 河的, 河流的, 河边的
 riverman	10	'rivəmən	n. 在河上生活的人；在河上工作的人; 内河船上的水手
-rivers	6		n. 里弗斯（人名）；河流州（尼日利亚州名）；河水钻
+rivers	1		n. 里弗斯（人名）；河流州（尼日利亚州名）；河水钻
 riverscape	10	'rvəskeɪp	n. 河上景色; 江河风景
 riverside	6	'rivәsaid	n. 河边, 河畔
 riverward	10	'rivәwәd	a. 向着河的	adv. 向着河地
 riverway	9	'rivәwei	n. 河道
 rivery	10	'rivәri	a. 多河川的, 多溪流的
-rives	10	raivz	v. 猛地劈开[撕开]( rive的第三人称单数 ); 劈开（木头或石头）
+rives	8	raivz	v. 猛地劈开[撕开]( rive的第三人称单数 ); 劈开（木头或石头）
 rivet	6	'rivit	n. 铆钉	vt. 用铆钉固定, 敲进去, 注目, 吸引住
-riveted	9	'rɪvɪtɪd	v. 铆接( rivet的过去式和过去分词 ); 把…固定住; 吸引; 引起某人的注意
+riveted	6	'rɪvɪtɪd	v. 铆接( rivet的过去式和过去分词 ); 把…固定住; 吸引; 引起某人的注意
 riveter	9	'rivitә	n. 铆工, 铆钉枪	[机] 铆钉器
 riveting	6	'rivitiŋ	a. 非常有趣的, 引人注目的	[机] 铆接
-rivets	10	ˈrɪvɪts	n. 铆钉( rivet的名词复数 )	v. 铆接( rivet的第三人称单数 ); 把…固定住; 吸引; 引起某人的注意
+rivets	6	ˈrɪvɪts	n. 铆钉( rivet的名词复数 )	v. 铆接( rivet的第三人称单数 ); 把…固定住; 吸引; 引起某人的注意
 riviera	8	,rivi'eәrә	n. 海滨游憩胜地
 riviere	10	raɪv'ɪeər	n. （尤指多串的）宝石项链，钻石项链; 起孔效应
-riving	10	'raɪvɪŋ	v. 猛地劈开[撕开]( rive的现在分词 ); 劈开（木头或石头）
+riving	8	'raɪvɪŋ	v. 猛地劈开[撕开]( rive的现在分词 ); 劈开（木头或石头）
 rivoli	9		里沃利（意大利城市）
 rivotite	10	'rivәtait	碳酸铜锑矿
 rivulet	7	'rivjulit	n. 小河
-rivulets	10	rɪvjʊ'lɪts	n. 小河, 小溪( rivulet的复数形式 )
+rivulets	7	rɪvjʊ'lɪts	n. 小河, 小溪( rivulet的复数形式 )
 rivulose	10	'rivjә,lәus	具河道形线纹的
 rivus	10	'rivәs	小溪
 rix	8		n. 里克斯（男子名）；一种音乐形式
@@ -7555,7 +7555,7 @@ rni	10	r'ni:	abbr. recommended nutrient intake 推荐营养素摄取
 B("ro", [=[
 ro	6		[计] 只接收
 roach	6	rәutʃ	n. 斜齿鳊	vt. 使成凹状
-roaches	10	rəʊtʃiz	n. （生活在欧洲江河湖泊中的）拟鲤( roach的名词复数 ); 斜齿鳊; <非正>大麻烟卷的烟蒂; 非常健壮
+roaches	6	rəʊtʃiz	n. （生活在欧洲江河湖泊中的）拟鲤( roach的名词复数 ); 斜齿鳊; <非正>大麻烟卷的烟蒂; 非常健壮
 road	1	rәud	n. 路, 道路, 公路, 途径, 方法	[法] 公路, 道路, 行车道
 road block	2		路障
 road bone	2		乘车时出现的不合时宜的勃起（俚）
@@ -7565,7 +7565,7 @@ road hog	5	roʊd hɔ:g	n. <美口>自私的司机, 鲁莽的驾驶员（因其�
 road map	2		公路交通图
 road metal	2		铺路石
 road movie	1		（基于主角等旅行经历的）公路电影
-road pricing	4		n. 电子公路收费制度
+road pricing	1		n. 电子公路收费制度
 road race	1	roʊd reis	公路赛
 road rage	3	roʊd reidʒ	公路暴力
 road roller	4		压路机
@@ -7585,7 +7585,7 @@ roadability	10	.rәudә'biliti	n. (车辆)行驶稳定性
 roadable	10	'rәudәbl	a. 适于在路面行驶的, 兼用汽车的
 roadbed	8	'rәudbed	n. 路基
 roadblock	6	'rәudblɒk	n. 障碍, 障碍物
-roadblocks	10	ˈrəʊdˌblɔks	n. 路障( roadblock的复数形式 ); <美>障碍
+roadblocks	6	ˈrəʊdˌblɔks	n. 路障( roadblock的复数形式 ); <美>障碍
 roadbook	10	'rәudbuk	n. 道路指南
 roadbuilder	10	'rəʊd,bɪldə	n. 筑路专家；筑路工程技术人员
 roadeo	10	'rәjdiәj	n. <美>卡车司机车技表演比赛会
@@ -7594,7 +7594,7 @@ roadhead	10	'rәjdhed	n. 路的尽头,路端
 roadhog	10	'rəʊdhɒɡ	n. 莽撞的司机；横冲直撞的驾驶员
 roadholding	10	'rәudhәuldiŋ	n. 运行性能
 roadhouse	8	'rәjdhajs	n. 郊外小旅馆, 客栈
-roadhouses	10	ˈrəudhausiz	n. （公路旁的）旅馆, 客栈( roadhouse的复数形式 )
+roadhouses	8	ˈrəudhausiz	n. （公路旁的）旅馆, 客栈( roadhouse的复数形式 )
 roadie	8	'rәudi	n. 巡回乐队管理员
 roading	10	'rәudiŋ	n. 公路建设与保养
 roadkill	8	ˈrəʊdkɪl	路上被轧死的动物
@@ -7605,12 +7605,12 @@ roadmap	8	'rod,mæp	n. 路标
 roadrunner	8	'rәjd,rʌnә(r)	n. [鸟](中美、北美产)走鹃
 roadshow	7	ˈrəʊdʃəʊ	n. （由广播电台、杂志或公司组织的）路演, 巡回演出; 巡回演出; 巡回宣传（或竞选）团队
 roadside	5	'rәudsaid	n. 路旁, 路边	a. 路边的
-roadsides	10	ˈrəʊdˌsaɪdz	n. 路边, 路旁( roadside的复数形式 )
+roadsides	5	ˈrəʊdˌsaɪdz	n. 路边, 路旁( roadside的复数形式 )
 roadsigns	10	rəʊd'saɪnz	道路标志信号
 roadster	7	'rәudstә	n. 敞篷小客车, 流浪者
-roadsters	10	ˈrəudstəz	n. 跑车, 流浪者( roadster的复数形式 )
+roadsters	7	ˈrəudstəz	n. 跑车, 流浪者( roadster的复数形式 )
 roadway	5	'rәudwei	n. 车道, 道路, 轨道	[法] 道路, 路面, 快车道
-roadways	10	'rəʊdweɪz	n. 路面, 道路( roadway的复数形式 ); 车道
+roadways	5	'rəʊdweɪz	n. 路面, 道路( roadway的复数形式 ); 车道
 roadwork	7	'rәjdw\\\\:k	n. 越野长跑训练
 roadworker	10	'rəʊdwɜːk	n. (职业拳击手等的)越野长跑训练；[复数]道路施工(常用于告示牌上)
 roadworthiness	10	'rəʊdwɜ:ðɪnəs	n. 车辆的性能
@@ -7621,20 +7621,20 @@ roald	8		n. (Roald)人名；(俄、瑞典)罗阿尔德；(挪)罗阿尔
 roam	4	rәum	v. 漫游, 闲逛, 徜徉	n. 漫步, 漫游
 roam about	4		漫游
 roam at large	4		自由遨游,逍遥法外
-roamed	10	rəumd	v. 随便走( roam的过去式和过去分词 ); 漫步; 眼睛或手 （缓慢地）扫遍; 摸遍
+roamed	4	rəumd	v. 随便走( roam的过去式和过去分词 ); 漫步; 眼睛或手 （缓慢地）扫遍; 摸遍
 roamer	9		n. 徘徊者, 游历者, 漫游者
-roaming	9		[计] 移动, 移象, 漫游
-roams	10	rəumz	v. 随便走( roam的第三人称单数 ); 漫步; 眼睛或手 （缓慢地）扫遍; 摸遍
+roaming	4		[计] 移动, 移象, 漫游
+roams	4	rəumz	v. 随便走( roam的第三人称单数 ); 漫步; 眼睛或手 （缓慢地）扫遍; 摸遍
 roan	8	rәun	a. 沙毛的	n. 沙毛牲畜, 柔软的羊皮
 roanoke	10	'rəuənəuk	n. 罗诺克（美国弗吉尼亚州城镇名）
-roans	10	rəʊnz	n. 黑白杂色的马, 棕白相间的马( roan的复数形式 )
+roans	8	rəʊnz	n. 黑白杂色的马, 棕白相间的马( roan的复数形式 )
 roar	4	rɒ:	n. 吼, 咆哮, 轰鸣	vi. 吼, 大声说出, 叫喊, 喧闹	vt. 呼喊, 使轰鸣
 roar again	4		v. 回响
 roar down	4		大声喧哗把某人轰下台
 roar with laughter	4		哄笑
-roared	10	rɔ:d	v. 咆哮( roar的过去式和过去分词 ); 大笑; 大哭; 熊熊燃烧
+roared	4	rɔ:d	v. 咆哮( roar的过去式和过去分词 ); 大笑; 大哭; 熊熊燃烧
 roarer	10	'rɒ:rә	n. 吼叫者, 患吼喘症的马
-roaring	6	'rɒ:riŋ	n. 吼声, 咆哮, 怒吼	a. 风哮雨嚎的, 咆哮的, 轰鸣的, 喧哗的, 狂暴的
+roaring	4	'rɒ:riŋ	n. 吼声, 咆哮, 怒吼	a. 风哮雨嚎的, 咆哮的, 轰鸣的, 喧哗的, 狂暴的
 roaringly	10	'rɔ:riŋli	adv. roaring（咆哮的）的副词形式
 roast	5	rәust	n. 烤肉, 烘烤, 嘲笑	a. 烘烤的, 烤过的	vt. 烤, 炙, 烘焙, 嘲笑	vi. 烤, 炙, 烘焙
 roast beef	5	rəust bi:f	烤牛肉，烧牛肉
@@ -7642,31 +7642,31 @@ roast lamb	5	rəust læm	烤羔羊肉
 roast pork	5	rəust pɔ:k	叉烧
 roast turkey	5	rəust ˈtə:ki	烤火鸡
 roasted	5		a. 烤的
-roaster	8	'rәustә	n. 炙烤的人, 烘烤器, 焙烧炉	[化] 焙烧炉; 煅烧炉
-roasting	6	'rәustiŋ	a. 非常热的	adv. 非常热地
+roaster	5	'rәustә	n. 炙烤的人, 烘烤器, 焙烧炉	[化] 焙烧炉; 煅烧炉
+roasting	5	'rәustiŋ	a. 非常热的	adv. 非常热地
 roastings	10	'rostɪŋ	a. 烤肉用的；灼热的	n. 烧烤	adv. 炙热地	v. 烤, 烘；煅烧（roast的ing形式）；使变暖
-roasts	10	rəusts	n. 烤肉( roast的名词复数 ); 户外烧烤野餐; 以取笑方式赞扬某人一生行事的聚会	v. 烤, 烘, 焙( roast的第三人称单数 ); 嘲讽; （对某人）非常生气, 严厉批评
+roasts	5	rəusts	n. 烤肉( roast的名词复数 ); 户外烧烤野餐; 以取笑方式赞扬某人一生行事的聚会	v. 烤, 烘, 焙( roast的第三人称单数 ); 嘲讽; （对某人）非常生气, 严厉批评
 rob	4	rɒb	v. 抢夺, 抢掠, 剥夺
 rob of	4		抢劫
 rob roy	4		罗伯•罗伊（作家）；赤胆豪情（电影名）
 rob the till	4		挪用公款
 robb	8		n. 罗伯（姓氏）
-robbed	8	rɔbd	v. 抢夺( rob的过去式和过去分词 ); 抢劫; 掠夺; 使丧失
+robbed	4	rɔbd	v. 抢夺( rob的过去式和过去分词 ); 抢劫; 掠夺; 使丧失
 robber	5	'rɒbә	n. 强盗, 盗贼
-robberies	10	ˈrɔbəri:z	n. 抢劫案( robbery的名词复数 ); 明抢; 敲竹杠; 明目张胆地索取高价
+robberies	4	ˈrɔbəri:z	n. 抢劫案( robbery的名词复数 ); 明抢; 敲竹杠; 明目张胆地索取高价
 robbery	4	'rɒbәri	n. 抢掠, 抢夺	[法] 强盗, 抢劫, 劫掠
 robbia	10	'rəubiə	＝ Della Robbia
 robbie	4		n. 罗比（男子名）
 robbin	9	'rɔbin	n. 梭心（等于roband）
-robbing	9	'rɔbiŋ	n. 回采矿柱
+robbing	4	'rɔbiŋ	n. 回采矿柱
 robbins	7	'rɔbinz	罗宾斯(①姓氏 ②Frederick Chapman, 1916-, 美国医学家, 曾获1954年诺贝尔生理学-医学奖)
 robe	4	rәub	n. 宽松长袍, 礼服, 披肩, 覆盖物	v. (给)穿长袍
 robe-de-chambre	10	rɔbdә'ʃɑ:mbr	n. 〈法〉妇女穿的一种轻便衣服
-robed	8	rəʊb	n. 长袍, 礼服；制服	vi. 穿长袍	vt. 使穿长袍	n. (Robe)人名；(德、罗、塞)罗贝；(英、法)罗布
+robed	4	rəʊb	n. 长袍, 礼服；制服	vi. 穿长袍	vt. 使穿长袍	n. (Robe)人名；(德、罗、塞)罗贝；(英、法)罗布
 robert	2	'rɔbәt	[法] 警察
 robert adam	3		n. 罗伯特·亚当
 robert bruce	4		罗伯特布鲁斯（加拿大政客）
-robert burns	5		罗伯特·彭斯
+robert burns	2		罗伯特·彭斯
 robert frost	4		罗伯特·弗罗斯特（美国诗人）
 robert owen	3		欧文
 robert peel	3		罗伯特·皮尔
@@ -7680,7 +7680,7 @@ robin	3	'rɒbin	n. 旅鸫	[医] 刺槐毒素
 robin cook	3		n. 罗伯特·库克
 robin hood	4		n. 罗宾汉；（罗宾汉式的）绿林好汉
 robina	8		罗比娜（人名）
-robins	6	'rәubinz, 'rɔbinz	n. 罗宾斯（姓氏）
+robins	3	'rәubinz, 'rɔbinz	n. 罗宾斯（姓氏）
 robinson	4	'rɔbinsn	n. 罗宾逊（男子名）
 robiogocidin	10	rәubiәu'^ɔsidin	锈杀菌素
 robitussin	10	'rɔbә'tʌsin	甲氧苯氧基丙二醇
@@ -7695,7 +7695,7 @@ roboteer	10	,rәjbә'tiә(r)	n. 机器人制造专家
 robotic	5	rәu'bɔtik	a. 自动的；机器人的, 像机器人的
 roboticist	10	rәj'bɔtisist	n. 机器人专家
 roboticized	10	rәj'bɔtisaizd	a. 机器人化的,自动化的
-robotics	7	rәu'bɔtiks	[计] 机器人学, 自动机工程学
+robotics	5	rәu'bɔtiks	[计] 机器人学, 自动机工程学
 robotise	10	'rəubətaiz	vt. [主英国英语] = robotize
 robotism	10	'rәjbәtizәm,'rɔ-	n. 像机械人的行为
 robotistic	10	,rәubә'tistik	a. 像机械人的, 机械式的
@@ -7705,8 +7705,8 @@ robotnik	10	rәj'bɔtnik	n. 盲目从命的人,<喻>机器人
 robotology	10	,rәjbә'tɔlәdʒi	n. 机器人学
 robotomorphic	10	,rәjbәtәj'mɔ:fik	a. （观点）机械的
 robotry	10	'rәjbәtri,'rɔ-	n. 机器人之状态, 机器人(总称)
-robots	8		n. 机器人（robot的复数形式）
-robs	10	rɔbz	v. 抢夺( rob的第三人称单数 ); 抢劫; 掠夺; 使丧失
+robots	4		n. 机器人（robot的复数形式）	n. 机械人, 自动机械, 机械般工作的人	[计] 机器人; 自动机
+robs	4	rɔbz	v. 抢夺( rob的第三人称单数 ); 抢劫; 掠夺; 使丧失
 robson	5		n. 罗布森街（位于温哥华）；罗伯森（姓氏）
 robug	10	'rəubʌɡ	n. 爬虫式遥控攀高机械
 robust	4	rәu'bʌst	a. 健康的, 强健的, 要用力气的, 坚定的, 粗野的	[计] 健壮性
@@ -7738,9 +7738,9 @@ rock bit	1	rɔk bit	牙轮钻头
 rock bottom	2		最低点	[经] 最低的
 rock cake	3	rɔk keik	n. 岩皮饼（一种表面粗硬的糕饼）
 rock climber	4	rɔk ˈklaɪmə	n. 攀岩者；攀岩爱好者；攀岩运动员
-rock climbing	4		攀岩运动
+rock climbing	2		攀岩运动
 rock concert	3		摇滚音乐会
-rock dove	5		原鸽
+rock dove	4		原鸽
 rock drill	4	rɔk dril	n. 凿石器; 凿岩机
 rock garden	1		n. 假山, 有假山的园林
 rock hill	2		罗克希尔（地名）
@@ -7753,7 +7753,7 @@ rock pink	3	rɔk piŋk	岩石竹
 rock plant	1	rɔk plɑ:nt	n. 岩生植物，石生植物
 rock pool	2	rɔk pu:l	n. （海边岩石间的）潮水潭
 rock rabbit	3	rɔk ˈræbit	n. 岩兔, 又称蹄兔
-rock rose	3	rɔk rəuz	沙漠座莲
+rock rose	1	rɔk rəuz	沙漠座莲
 rock salmon	3	rɔk ˈsæmən	<英>石鲑鱼
 rock singer	3		摇摆音乐歌手
 rock solid	3		稳固的；坚实的；可信赖的
@@ -7784,12 +7784,12 @@ rockbolt	10	'rɔk,bәult	锚杆
 rockbottom	10	ˊrɒkˊbɒtәm	a. 最底的
 rockbound	10	rɒk'baʊnd	a. 被岩石包围的; 多岩石的; （性格观点等的）僵硬的; 顽固的
 rockcraft	10	'rɔkkrɑ:ft	n. 攀岩技术, 爬悬崖的技术
-rocked	10	rɔkt	v. （使）来回摆动( rock的过去式和过去分词 ); 使震惊, 使受震动
+rocked	1	rɔkt	v. （使）来回摆动( rock的过去式和过去分词 ); 使震惊, 使受震动
 rockefeller	8	'rɔkifelә	洛克菲勒(姓氏)
 rocker	5	'rɒkә	n. 摇的人, 摇杆	[电] 摇杆
 rockered	10	'rɒkərd	a. 圆底的
-rockeries	10	ˈrɔkəriz	n. 假山, 假山庭园( rockery的复数形式 )
-rockers	9		n. 摇篮；摇摆物（rocker的复数形式）
+rockeries	8	ˈrɔkəriz	n. 假山, 假山庭园( rockery的复数形式 )
+rockers	5		n. 摇篮；摇摆物（rocker的复数形式）	n. 摇的人, 摇杆	[电] 摇杆
 rockery	8	'rɒkәri	n. 假山
 rocket	4	'rɒkit	n. 火箭, 烟火	vi. 急升, 猛涨, 飞驰	vt. 用火箭运载
 rocket base	4		火箭基地
@@ -7823,11 +7823,11 @@ rockfoil	10	'rɒkfɔɪl	虎耳草
 rockford	10	'rɔkfəd	n. 罗克福德（美国一城市）
 rockhole	10	'rɔk,hәul	岩层钻孔
 rockhounding	10	'rɔk,haundiŋ	n. [口语]矿石采集[亦作rock hounding]
-rockier	10	ˈrɔki:ə	a. 多岩石的( rocky的比较级 ); 坚如磐石的; 摇摆的; 摇晃的
+rockier	4	ˈrɔki:ə	a. 多岩石的( rocky的比较级 ); 坚如磐石的; 摇摆的; 摇晃的
 rockies	10	'rɔkiz	n. 落基山脉
 rockily	10	'rɔkili	adv. 颤抖地, 软弱无力地
 rockiness	10	'rɔkinis	n. 坚硬性, 稳固, 坚固, 无情, 冷酷, 困难
-rocking	6	'rɒkiŋ	a. 摇摆的, 摇动的	[电] 摇移
+rocking	1	'rɒkiŋ	a. 摇摆的, 摇动的	[电] 摇移
 rocking-turn	10	'rɔkiŋt\\\\:n	n. 摇转
 rockingham	8	'rɔkiŋәm	罗金厄姆(姓氏)
 rockism	10	'rɔkizəm	n. 摇滚乐
@@ -7839,7 +7839,7 @@ rockman	10	'rɔkmәn	n. 劈石板工人, 气压钻孔机操作者
 rockogenin	10	rɔkә'dʒi:nin	岩配基, 5α, 22α-螺甾烷-3β, 12β-二醇
 rockoon	10	rɒ'ku:n	n. 气球发射高空探测火箭
 rockrose	10	'rɒkrәuz	n. 岩蔷薇
-rocks	8		n. 岩石, 岩礁；岩石礁石（rock复数形式）
+rocks	1		n. 岩石, 岩礁；岩石礁石（rock复数形式）
 rockshaft	10	'rɒkʃæft	n. 摇臂轴
 rocksil	10	'rɔksil	矿石棉
 rockslide	9	'rɔkslaid	n. 岩滑(堆)
@@ -7861,7 +7861,7 @@ rod cell	3	rɔd sel	杆状状胞
 rodder	10	'rɔdә(r)	n. 开快车的人
 roddick	9		n. (Roddick)人名；(英)罗迪克
 roddy	7		n. 罗迪（动画人物）；罗迪（男子名）
-rode	10	rәud	ride的过去式
+rode	2	rәud	ride的过去式	n. 骑马, 乘坐, 乘车, 搭便车	vt. 骑, 乘坐, 压迫, 控制	vi. 骑马, 乘车, 漂游
 roden	9		罗登（人名）
 rodent	5	'rәudәnt	a. 咬的, 啮齿类的	n. 啮齿动物
 rodent-proof	10	'rəʊdəntpr'u:f	防蚀的
@@ -7870,7 +7870,7 @@ rodentian	10	rәj'denʃiәn,-tiәn	a. <罕>啮齿目动物的, 由啮齿目动�
 rodenticide	10	rәu'dentisaid	n. 灭鼠剂	[化] 杀鼠剂
 rodentine	10	rәu'dentain	啮齿动物的
 rodeo	6	rәu'deiәu	n. 竞技表演	[经] 牛市场
-rodeos	10	ˈrəʊdi:ˌəʊz	n. 骑术表演, 放牧人竞技会( rodeo的复数形式 )
+rodeos	6	ˈrəʊdi:ˌəʊz	n. 骑术表演, 放牧人竞技会( rodeo的复数形式 )
 roderick	7	'rɔdәrik	n. 罗德里克(亦作Roderic)(m.)
 rodger	8	'rɔdʒә	n. 罗杰(亦作Roger)(m.)
 rodgers	7	'rɔdʒәz	n. 罗杰斯（人名）
@@ -7930,7 +7930,7 @@ roget	8	'rɔʒei	罗热(姓氏)
 rognon	10	rәun'jɔ:ŋ	圆形冰原石山, 圆形冰原岛峰, 小圆岩块
 rogue	5	rәug	n. 恶棍, 流氓, 小淘气	vt. 欺骗	vi. 游手好闲
 roguery	10	'rәugәri	n. 无赖行为, 恶作剧	[法] 奸诈, 诈骗, 流氓行为
-rogues	10	rəʊgz	n. 流氓( rogue的复数形式 ); 无赖; 调皮捣蛋的人; 离群的野兽
+rogues	5	rəʊgz	n. 流氓( rogue的复数形式 ); 无赖; 调皮捣蛋的人; 离群的野兽
 roguish	8	'rәugiʃ	a. 流氓的, 无赖的, 恶作剧的	[法] 不诚实的, 流氓的, 恶作剧的
 roguishly	10	'rəugiʃli	adv. 恶作剧地；调皮地
 roh	7		n. (Roh)人名；(德、捷)罗；(朝)卢	abbr. 阴离子交换树脂；尊荣之戒（Ring Of Honor）；HTTP的远程过程调用（RPC over HTTP）
@@ -7938,14 +7938,14 @@ rohan	7		n. 罗翰（人名）
 roi	8	rwɑ:	abbr. 投资回收率（return on investment）；利润率（Rate of Interest）
 roid	10	rɔid	n. 甾族化合物，类固醇
 roil	6	rɒil	vt. 搅浑, 使焦急
-roiled	10	rɔɪld	v. 搅混（液体）( roil的过去式和过去分词 ); 使烦恼; 使不安; 使生气
-roiling	8	rɔɪlɪŋ	v. 搅混（液体）( roil的现在分词 ); 使烦恼; 使不安; 使生气
-roils	10	rɔɪlz	v. 搅混（液体）( roil的第三人称单数 ); 使烦恼; 使不安; 使生气
+roiled	6	rɔɪld	v. 搅混（液体）( roil的过去式和过去分词 ); 使烦恼; 使不安; 使生气
+roiling	6	rɔɪlɪŋ	v. 搅混（液体）( roil的现在分词 ); 使烦恼; 使不安; 使生气
+roils	6	rɔɪlz	v. 搅混（液体）( roil的第三人称单数 ); 使烦恼; 使不安; 使生气
 roily	9	'rɒili	a. 搅乱的, 搅浑的, 被激怒的
 roinek	10	'rɔinek	[南非]新来移民, [南非、蔑]英国兵
 roister	8	'rɔistә	vi. 大摇大摆, 摆架子, 喧闹, 闹饮
-roistered	10	ˈrɔistəd	v. 喧闹作乐( roister的过去式和过去分词 )
-roistering	10	ˈrɔɪstərɪŋ	a. 摆架子的, 喝酒喧哗的	v. 喧闹作乐( roister的现在分词 )
+roistered	8	ˈrɔistəd	v. 喧闹作乐( roister的过去式和过去分词 )
+roistering	8	ˈrɔɪstərɪŋ	a. 摆架子的, 喝酒喧哗的	v. 喧闹作乐( roister的现在分词 )
 roisterous	10	'rɒistәrәs	a. 作威作福的, 饮酒取乐的
 roja	9		n. (Roja)人名；(塞、意)罗娅(女名), 罗亚；(西)罗哈
 rojak	10	'rɔdʒɑ:	n. (食时浇辣椒酱的)马来西亚色拉
@@ -7960,12 +7960,12 @@ rolandometer	10	,rәulæn'dɔmitә	大脑皮质沟测定器
 role	1	rәul	n. 角色, 职责, 任务	[医] 作用, 功用
 role model	1	rəul ˈmɔdəl	n. 榜样; 模范
 role modeling	4		角色建模
-role modelling	4		角色造型
+role modelling	1		角色造型
 role play	1	rəul plei	n. 角色扮演
 role-model	10	'rəul-mɔdl	n. 榜样；崇拜对象
 role-play	10	ˈrəʊlˌpleɪ	n. 角色扮演, 角色模仿
 role-playing	10	'rəʊlpl'eɪɪŋ	n. 角色扮演，角色模仿
-roles	9		n. 人物；角色；任务, 作用（role的复数形式）
+roles	1		n. 人物；角色；任务, 作用（role的复数形式）
 rolex	9		n. 劳力士手表（瑞士手表品牌）
 rolf	8	rɔlf	vt. 对…进行罗尔夫氏按摩；把…呕吐出
 rolfe	8		罗尔夫（英格兰人姓氏）
@@ -7994,7 +7994,7 @@ rollaway	10	'rәjlә,wei	a. (因装有脚轮而)可(折叠)滚移的
 rollback	7	'rәulbæk	n. 回降, 卷回, 推回去	[电] 滚返
 rollbacks	10	ˈrəulbæks	n. 反转, 压价( rollback的复数形式 )
 rolle	7		n. 罗尔（姓氏）
-rolled	7	rәuld	a. 辗压的, 辊轧的, 轧制的
+rolled	2	rәuld	a. 辗压的, 辊轧的, 轧制的
 rolled-up	10	'rəʊld'ʌp	adj. 卷起来的；成卷的; （袖子、裤腿）卷起来的
 roller	4	'rәulә	n. 滚筒, 滚轴, 压路机	[化] 滚柱; 托辊
 roller bit	4	ˈrəulə bit	牙轮钻头
@@ -8010,7 +8010,7 @@ rollerblade	10	'rəʊləbleɪd	n. 直排轮滑; 滚轴溜冰; 滑旱冰	vi. 滑�
 rollerblader	9		n. Rollerblade的变形
 rollercoaster	8		n. 过山车
 rollerdrome	10	'rәjlәdrәjm	<美>[体]旱冰溜冰场
-rollered	10	'rәjlәd	a. 具有滑轮的, 装在滑轮上的
+rollered	4	'rәjlәd	a. 具有滑轮的, 装在滑轮上的
 rollformer	10	'rәulfɔ:mә	(黄麻梳麻机)自动卷条装置
 rollgang	10	'rәul,^æŋ	输送辊道
 rollgraph	10	'rәul^rɑ:f	横摇记录图
@@ -8019,13 +8019,13 @@ rollick	10	'rɒlik	vi. 欢闹	n. 欢闹
 rollicking	7	'rɔlikiŋ	a. 欢乐的；喧闹的
 rollicksome	10	'rɔliksәm	a. 嬉戏耍闹作乐的
 rollin	10	'rɔlin	n. 转入（返回）	n. (Rollin)人名；(英、德、西、意、葡、瑞典、芬)罗林；(法)罗兰
-rolling	4	'rәuliŋ	a. 旋转的, 波动的, 起伏的	n. 旋转, 轰响, 动摇
-rolling hospital	4		n. 随军医院
-rolling kitchen	4		随军炊事车
-rolling out	4	ˈrəʊlɪŋ aut	延伸
+rolling	2	'rәuliŋ	a. 旋转的, 波动的, 起伏的	n. 旋转, 轰响, 动摇
+rolling hospital	2		n. 随军医院
+rolling kitchen	2		随军炊事车
+rolling out	2	ˈrəʊlɪŋ aut	延伸
 rolling pin	4	ˈrəʊlɪŋ pin	n. 擀面杖
-rolling press	4		凹版印刷机
-rolling stock	4		(铁路)全部车辆
+rolling press	2		凹版印刷机
+rolling stock	2		(铁路)全部车辆
 rolling-mill	10	'rəʊlɪŋm'ɪl	n. 轧钢厂, 轧钢机
 rolling-pin	10	'rəʊlɪŋp'ɪn	n. 擀面杖
 rollins	8		n. (Rollins)人名；(英、意)罗林斯
@@ -8038,7 +8038,7 @@ rollout	7	'rәulaut	n. 首次展示
 rollover	7	'rәul,әuvә	[机] 翻转, 翻模
 rollpass	10	'rәulpɑ:s	轧辊型缝
 rollpast	10	'rәjlpɑ:st;-pæst	n. 重兵器分列行进
-rolls	5	rәulz	n. 面包卷；捆；卷轴；辊碎机；滚动（roll的复数）
+rolls	2	rәulz	n. 面包卷；捆；卷轴；辊碎机；滚动（roll的复数）
 rollway	10	'rәulwei	n. 滚木坡
 rolly	10	'rɔli	n. 禄来牌照相机（等于Rollei）
 rolodex	8	'rəulə,deks	n. 名片盒
@@ -8060,9 +8060,9 @@ roman nose	3		鹰钩鼻；高鼻梁
 roman type	3	ˈrəʊmən taip	罗马字体，正体活字
 roman-fleuve	10	rɔ,mɔŋ'fl\\\\:v	n. 以家族世系的生活思想为题材而写成的长篇小说
 romance	4	rәu'mæns	n. 冒险故事, 浪漫史, 传奇文学	vi. 写传奇, 作空想, 虚构
-romanced	10	rə(ʊ)'mæns; 'rəʊmæns	n. 传奇；浪漫史；风流韵事；冒险故事	vi. 虚构；渲染；写传奇	n. (Romance)人名；(西)罗曼塞
+romanced	4	rə(ʊ)'mæns; 'rəʊmæns	n. 传奇；浪漫史；风流韵事；冒险故事	vi. 虚构；渲染；写传奇	n. (Romance)人名；(西)罗曼塞
 romancer	10	rәu'mænsә	n. 传奇小说作家, 讲虚构故事的人
-romances	10	rəuˈmænsiz	n. 浪漫史( romance的名词复数 ); 爱情小说; 恋爱; 传奇色彩
+romances	4	rəuˈmænsiz	n. 浪漫史( romance的名词复数 ); 爱情小说; 恋爱; 传奇色彩
 romancist	10	rәj'mænsist	n. 传奇作家
 romanesque	5	,rәumә'nesk	a. 罗马式的, 罗马风格的, 罗曼语的, 拉丁语系的
 romania	4	rәu'meinjә	n. 罗马尼亚
@@ -8073,7 +8073,7 @@ romanium	10	'rәumәniәm	罗曼铝合金
 romanization	10	roumәnaiˊzeiʃәn	n. 罗马化天主教化
 romano	8	rәj'mɑ:nәj	n. 罗马诺干酪（一种意大利浓味硬干酪, 常磨碎作调味品用）
 romanov	6	'rəumənɔf; rɔ'mɑ:nɔf	n. 罗曼诺夫（俄国姓氏, 旧俄的罗门诺夫王朝）
-romans	10	'rәjmәnz	n. 《罗马书》（《圣经·新约》中的一卷）
+romans	3	'rәjmәnz	n. 《罗马书》（《圣经·新约》中的一卷）
 romansh	10	rəu'mænʃ;-'mɑ:nʃ	a. 罗曼什方言的	n. 罗曼什语
 romantic	3	rәu'mæntik	a. 浪漫的, 风流的, 传奇性的, 夸大的, 空想的, 浪漫派的
 romantically	7	rәu'mæntikli	adv. 浪漫地, 小说般地, 空想地
@@ -8083,10 +8083,10 @@ romanticism	6	rәu'mæntisizm	n. 浪漫主义精神, 浪漫主义
 romanticist	9	rәu'mæntisist	n. 浪漫主义者
 romanticization	9	rəu,məntisai'zeiʃən	n. romanticize的变形
 romanticize	7	rәu'mæntisaiz	vi. 有浪漫思想, 以浪漫方式行事, 以浪漫风格描写	vt. 使浪漫化
-romanticized	8	rəʊˈmæntɪˌsaɪzd	v. 使浪漫化( romanticize的过去式和过去分词 ); 使传奇化; 夸张; 以浪漫手法处理
-romanticizes	10	rəʊˈmæntɪˌsaɪziz	v. 使浪漫化( romanticize的第三人称单数 ); 使传奇化; 夸张; 以浪漫手法处理
-romanticizing	10	rəʊˈmæntɪˌsaɪzɪŋ	v. 使浪漫化( romanticize的现在分词 ); 使传奇化; 夸张; 以浪漫手法处理
-romantics	10	rə'mæntɪks	n. 富于浪漫气息的人( romantic的复数形式 ); 浪漫主义作家[画家等]
+romanticized	7	rəʊˈmæntɪˌsaɪzd	v. 使浪漫化( romanticize的过去式和过去分词 ); 使传奇化; 夸张; 以浪漫手法处理
+romanticizes	7	rəʊˈmæntɪˌsaɪziz	v. 使浪漫化( romanticize的第三人称单数 ); 使传奇化; 夸张; 以浪漫手法处理
+romanticizing	7	rəʊˈmæntɪˌsaɪzɪŋ	v. 使浪漫化( romanticize的现在分词 ); 使传奇化; 夸张; 以浪漫手法处理
+romantics	3	rə'mæntɪks	n. 富于浪漫气息的人( romantic的复数形式 ); 浪漫主义作家[画家等]
 romantism	10	rәj'mæntizәm	n. 浪漫精神, 浪漫主义
 romany	9	'rɔmәni	n. 吉普赛人, 吉普赛语	a. 吉普赛人的
 romanza	10	rәu'mænzә	n. 浪漫曲, 叙事短诗, 抒情短诗
@@ -8094,7 +8094,7 @@ romanzovite	10	,rɔmɑ:n'zɔviait	褐钙榴石
 romaunt	10	rәu'mɒ:nt	n. 中世纪传奇故事, 骑士故事
 rome	3	rәum	n. 罗马
 romeo	6	'rәumiәu	n. 一种男式室内便鞋
-romeos	10	'rәumiәu	n. 室内男便鞋
+romeos	6	'rәumiәu	n. 室内男便鞋
 romer	9		n. 纲格测定器；坐标格网尺	n. (Romer)人名；(英、德、俄、西、罗)罗默
 romero	8		罗梅罗（人名）
 romford	7	'rʌmfəd	n. 罗姆福（英国一地区）
@@ -8104,13 +8104,13 @@ rommel	8	'rɔmәl	隆美尔(①姓氏 ②Erwin, 1891-1944, 纳粹德国陆军元
 romney	8	'rɔmni	n. 罗姆尼羊(英国种肉用羊,毛粗长,适应沼泽地区)
 romometer	10	rәu'mɔmitә	顶底板移距计
 romp	7	rɒmp	n. 喧闹游玩, 顽皮女孩	vi. 喧闹玩耍, 轻快奔跑
-romped	10	rɔmpt	v. 嬉笑玩闹( romp的过去式和过去分词 ); （尤指在赛跑或竞选等中）轻易获胜
+romped	7	rɔmpt	v. 嬉笑玩闹( romp的过去式和过去分词 ); （尤指在赛跑或竞选等中）轻易获胜
 romper	9	'rɒmpә	n. 喧闹的嬉戏者, 连衫裤
 rompering	10	'rɒmpə	n. 耍闹者，乱跑乱叫的人；[复数](幼儿穿的)宽松的连衫裤(背心与裤子连在一起)
-romping	10	'rɔmpiŋ	a. 乱蹦乱闹的, 嬉戏喧闹的
+romping	7	'rɔmpiŋ	a. 乱蹦乱闹的, 嬉戏喧闹的
 rompingly	10	'rɒmpɪŋlɪ	adv. 嬉戏喧闹地, 乱蹦乱闹地
 rompish	10	'rɒmpiʃ	a. 乱跳的, 顽皮的
-romps	10	rɔmps	n. 无忧无虑, 快活( romp的名词复数 )	v. 嬉笑玩闹( romp的第三人称单数 ); （尤指在赛跑或竞选等中）轻易获胜
+romps	7	rɔmps	n. 无忧无虑, 快活( romp的名词复数 )	v. 嬉笑玩闹( romp的第三人称单数 ); （尤指在赛跑或竞选等中）轻易获胜
 rompy	10	'rɔmpi	a. 嬉戏喧闹的, 乱蹦乱闹的
 romulan	9		n. 罗慕伦
 romulus	9	'rɔmjulәs	n. 罗穆卢斯（罗马神话中的一个形象）
@@ -8158,7 +8158,7 @@ roof rat	3	ru:f ræt	屋顶鼠
 roof-rack	10	'ru:fr'æk	n. 车顶行李架
 roof-tree	10	'ru:ftr'i:	n. 栋梁, 屋脊大梁
 roofage	10	'ru:fidʒ	n. 盖屋顶的材料
-roofed	10	ru:ft	a. 有顶的, 有屋顶的
+roofed	2	ru:ft	a. 有顶的, 有屋顶的
 roofer	8	'ru:fә	n. 盖屋顶的人, (客人致主人的)道谢函
 roofie	10	'ru:faɪ	n. 迷奸药
 roofies	10	'ru:fi	n. [俚语]魂飞,氟硝安定(催眠镇静药)[亦作date-rape drug, forget drug]
@@ -8167,23 +8167,23 @@ roofless	8	'ru:flis	a. 无屋顶的, 无家的, 无屋可住的
 rooflet	10	'ru:flit	n. 小屋顶
 roofline	8	'ru:flain,'rj-	n. 屋顶(或车顶等)轮廓线
 roofloy	10	'ru:flɔi	耐蚀铅合金
-roofs	10	ru:fs	n. 屋顶( roof的名词复数 ); (1)顶板(2)顶（巷道）; 有…顶的; 洞顶
+roofs	2	ru:fs	n. 屋顶( roof的名词复数 ); (1)顶板(2)顶（巷道）; 有…顶的; 洞顶
 roofscape	10	'ru:fskeip,'rj-	n. 屋顶风景,屋顶景色
 roofscaping	10	'ru:f,skeipiŋ,'rj-	n. 屋顶景观美化
 rooftop	5	'ru:ftɒp	n. 屋顶
-rooftops	10	ˈru:fˌtɔps	n. 屋顶( rooftop的复数形式 )
+rooftops	5	ˈru:fˌtɔps	n. 屋顶( rooftop的复数形式 )	n. 屋顶
 rooftree	10	'ru:ftri:	n. 栋梁, 屋
 rooinek	10	'rәjinek,'rɔi-	n. 红脖子(南非人对英国移民的贬称)
 rook	7	rʌk	n. (象棋)车, 骗子	vt. 骗
 rooke	9		n. (Rooke)人名；(英)鲁克
-rooked	10	rukt	v. 欺骗( rook的过去式和过去分词 )
+rooked	7	rukt	v. 欺骗( rook的过去式和过去分词 )	n. (象棋)车, 骗子	vt. 骗
 rooker	9		n. (Rooker)人名；(英)鲁克
-rookeries	10	ˈrukəriz	n. 白嘴鸦的群居地( rookery的名词复数 ); 海豹等的穴; 破旧而拥挤的住房群; 贫民窟
+rookeries	8	ˈrukəriz	n. 白嘴鸦的群居地( rookery的名词复数 ); 海豹等的穴; 破旧而拥挤的住房群; 贫民窟
 rookery	8	'rukәri	n. 海豹群, 群栖处, 企鹅群, 贫民窟, 同类人的集中处, 同类物的集中处
 rookie	4	'ruki	n. 新手
 rookies	10	ˈrʊki:z	n. 新成员, 新手( rookie的复数形式 )
-rooking	10	rukɪŋ	v. 欺骗( rook的现在分词 )
-rooks	10	ruks	n. （象棋）车( rook的名词复数 ); 赌棍; 骗子; 秃鼻乌鸦	v. 欺骗( rook的第三人称单数 )
+rooking	7	rukɪŋ	v. 欺骗( rook的现在分词 )	n. (象棋)车, 骗子	vt. 骗
+rooks	7	ruks	n. （象棋）车( rook的名词复数 ); 赌棍; 骗子; 秃鼻乌鸦	v. 欺骗( rook的第三人称单数 )
 rooky	10	'ruki	n. 新兵, 新来者, 生手
 room	1	ru:m	n. 房间, 空位, 场所	vi. 住宿, 居住	vt. 留宿
 room and board	1		食宿
@@ -8200,27 +8200,27 @@ roomette	10	ru:m'et	n. 小房间
 roomful	7	'ru:mful	n. 满房间, 满场的人
 roomfuls	10	ˈru:mˌfʊlz	n. 满房间, 全房间的人( roomful的名词复数 )
 roomie	9	'ru:mi	n. 住在同室的人
-roomier	10	ˈru:mi:ə	a. 宽敞的, 宽大的( roomy的比较级 )
+roomier	6	ˈru:mi:ə	a. 宽敞的, 宽大的( roomy的比较级 )	a. 广阔的, 宽敞的, 宽大的
 roomily	10	'ru:mili	adv. 广阔地, 宽敞地
 roominess	8	'ru:minis	n. 广阔
 rooming	8	'ru:miŋ,'rj-	n. 房间出租
 rooming-in	10	'ru:miŋ,in	n. 母婴同室	[医] 新生儿母子同室
 roommate	4		n. 住在同室的人
 roommate chicken	4		合住者互相等着对方先做家务的僵持局面（戏称）
-roommates	10	'ru:mmeɪts	n. <英>室友, 住在同室的人( roommate的复数形式 ); <美>同住一屋（一套公寓等）的人
+roommates	4	'ru:mmeɪts	n. <英>室友, 住在同室的人( roommate的复数形式 ); <美>同住一屋（一套公寓等）的人
 roomy	6	'ru:mi	a. 广阔的, 宽敞的, 宽大的
 rooney	8		n. 鲁尼（男子名）
 roorbach	10	'rɔ:bæk	n. <美>在选举前为中伤敌政而作的诽谤性谣言
 roorback	10	'ruәbæk	n. 中伤性的谣言
-roos	9		n. 鲁斯（姓氏）
+roos	8		n. 鲁斯（姓氏）
 roose	10	ru:z	vi. 自夸
 roosevelt	5	'rәuzәvelt, 'ru:svelt	罗斯福( ①姓氏 ②Franklin Delano, 1882-1945
 roost	7	ru:st	n. 栖木, 休息所, 群栖的禽鸟	vi. 栖息, 安歇	vt. 使栖息
-roosted	9	ru:stid	v. 栖息( roost的过去式和过去分词 ); 过去事情的恶果显现出来; 自食恶果; 得到报应
+roosted	7	ru:stid	v. 栖息( roost的过去式和过去分词 ); 过去事情的恶果显现出来; 自食恶果; 得到报应
 rooster	6	'ru:stә	n. 公鸡, 栖息的鸟	[机] 炉篦
-roosters	10	'ru:stəz	n. 公鸡( rooster的复数形式 ); [美]狂妄自负的人, 好斗者
-roosting	9	ru:stɪŋ	v. 栖息( roost的现在分词 ); 过去事情的恶果显现出来; 自食恶果; 得到报应
-roosts	10	ru:sts	n. 栖息处( roost的名词复数 )	v. 栖息( roost的第三人称单数 ); 过去事情的恶果显现出来; 自食恶果; 得到报应
+roosters	6	'ru:stəz	n. 公鸡( rooster的复数形式 ); [美]狂妄自负的人, 好斗者
+roosting	7	ru:stɪŋ	v. 栖息( roost的现在分词 ); 过去事情的恶果显现出来; 自食恶果; 得到报应
+roosts	7	ru:sts	n. 栖息处( roost的名词复数 )	v. 栖息( roost的第三人称单数 ); 过去事情的恶果显现出来; 自食恶果; 得到报应
 root	2	ru:t	n. 根, 根本, 根源, 基础, 底部	vt. 使扎根, 使固定, 根除, 肃清, 搜出, 用鼻拱	vi. 生根, 固定, 源于, 用鼻拱土, 寻找, 捧场, 支持
 root about	2		翻来拣去,搜索
 root and branch	2		彻底地, 全部地
@@ -8239,12 +8239,12 @@ root vegetable	2	ru:t ˈvedʒitəbl	（马铃薯、胡萝卜等的）根用蔬�
 root-knot	10	'ru:tn'ɒt	根结
 root-mean-square	10	'ru:tm'i:nskw'eər	均方根
 rootage	10	'ru:tidʒ	n. 生根, 根, 根源
-rooted	7	'ru:tid	a. 生根的, 有根的, 根深蒂固的
+rooted	2	'ru:tid	a. 生根的, 有根的, 根深蒂固的
 rootedness	8	'ru:tɪdnəs	n. 根深蒂固, 牢不可破
 rooter	9	'ru:tә	n. 拔根者, 用鼻拱土的动物, 挖土机, 啦啦队员
 rootery	10	'ru:tәri	腐根土
 roothold	10	'ru:thәjld,'rj-	n. 根部固着力, 使根固定之处
-rooting	8	'ru:tiŋ	[计] 求根
+rooting	2	'ru:tiŋ	[计] 求根
 rootkit	10	rʊkɪt	n. 一种特殊类型的恶意软件
 rootle	10	'ru:tl	v. 用鼻拱土, 搜索, 挖掘
 rootled	10	'ru:tl, 'ru-	vt. 挖掘；用鼻尖挖掘	vi. 搜索；用鼻拱土
@@ -8267,7 +8267,7 @@ rope up	3	rəup ʌp	（两个或两个以上的爬山者）用同一条绳索系
 rope yard	3		abbr. (=ropery)
 rope yarn	4		制绳的线, 无足轻重的东西
 ropeable	10	'rәupәbl	a. 可用绳绑的, 野生的, 狂暴的
-roped	9		vt. （用绳子）捆（rope的过去式与过去分词形式）
+roped	3		vt. （用绳子）捆（rope的过去式与过去分词形式）
 ropedancer	10	'rәupdænsә	n. 走钢丝演员
 ropedancing	10	'rәupdænsiŋ	n. 走钢丝
 ropemaking	10	'rәjp,meikiŋ	n. 编绳术, 制绳（技艺）
@@ -8283,7 +8283,7 @@ ropey	9	'rәjpi	a. 破旧的, 蹩脚的, 旧式的
 ropeyarn	10	'rәjpjɑ:n	Sunday <俚>一星期内不工作的一个下午
 ropheocytosis	10	,rәufiәsai'tәusis	细微胞饮作用
 ropiness	10	'rәupinis	n. 成粘性的丝
-roping	9	'rәupiŋ	n. 用绳捆；绳比；条痕
+roping	3	'rәupiŋ	n. 用绳捆；绳比；条痕
 ropperite	10	'rɔpәrait	钙菱锰矿
 ropy	8	'rәupi	a. 绳状的, 可拉成丝的, 粘稠的, 强健的	[医] 粘稠的, 粘的
 roque	10	rәuk	n. 短柄槌球
@@ -8319,25 +8319,25 @@ rosanomycin	10	,rәuzәnә'maisin	(=nanaomycin)七尾霉素
 rosanthrene	10	'rәuzәnθri:n	蔷薇士林
 rosaria	10	rəu'zεəriə	n. 蔷薇花坛	n. (Rosaria)人名；(意)罗萨里亚
 rosarian	10	rәu'zєәriәn	n. 玫瑰花栽培者
-rosaries	10	ˈrəʊzəri:z	n. <宗>玫瑰经( rosary的名词复数 ); （天主教）念珠串, 念珠（祈祷）
+rosaries	6	ˈrəʊzəri:z	n. <宗>玫瑰经( rosary的名词复数 ); （天主教）念珠串, 念珠（祈祷）
 rosario	9	rәu'sɑ:rjәu	罗萨里奥[阿根廷东部港市]
 rosarium	10	rәu'zeәriәm	n. 玫瑰园, 蔷薇花坛
 rosary	6	'rәuzәri	n. 玫瑰园, 玫瑰花坛	[医] 串珠形构造, 串珠
 roscherite	10	'rɔʃә,rait	碱磷钙锰铁矿
 roscid	10	'rɑ:sid	多露的, 打湿了的
 roscoe	8	'rɔskәu	罗斯科(姓氏, 男子名)
-rose	3	rәuz	n. 玫瑰, 蔷薇, 玫瑰色	a. 玫瑰色的, 玫瑰花的	vt. 使成玫瑰色	rise的过去式
+rose	1	rәuz	n. 玫瑰, 蔷薇, 玫瑰色	a. 玫瑰色的, 玫瑰花的	vt. 使成玫瑰色	rise的过去式
 rose apple	3	rəuz ˈæpl	蒲桃
 rose beetle	5	rəuz ˈbi:tl	n. 玫瑰金龟子
 rose bug	4		蔷薇鳃金黾子
 rose chestnut	5	rəuz ˈtʃesˌnʌt	铁木
-rose cut	3		玫瑰式琢型
-rose family	3	rəuz ˈfæmili	蔷薇科
-rose garden	3	rəuz ˈɡɑ:dn	玫瑰园
+rose cut	1		玫瑰式琢型
+rose family	1	rəuz ˈfæmili	蔷薇科
+rose garden	1	rəuz ˈɡɑ:dn	玫瑰园
 rose hip	3	rəuz hip	n. 野玫瑰果
 rose pink	3	rəuz piŋk	n. 淡粉红色
-rose window	3		圆花窗
-rose wine	3	rəuz wain	淡红葡萄酒
+rose window	1		圆花窗
+rose wine	2	rəuz wain	淡红葡萄酒
 rose-bud	10	'rəʊzbʌd	n. 玫瑰花蕾；蔷薇花蕾；妙龄少女
 rose-bush	10	'rəʊzb'ʊʃ	n. 玫瑰花丛, 蔷薇花丛
 rose-cheeked	10	'rәjz'tʃi:kt	a. 脸颊泛红的
@@ -8353,7 +8353,7 @@ rosebay	10	'rәuzbei	n. 夹竹桃, 杜鹃花
 roseberry	10	'rəʊzberɪ	杂色横条子布
 rosebery	8	'rәuzbәri	罗斯伯里(姓氏)
 rosebud	8	'rәuzbʌd	n. 蔷薇花蕾, 妙龄少女
-rosebuds	10	ˈrəuzbʌdz	n. 蔷薇花蕾, 妙龄少女, <美>初入社交界的少女( rosebud的复数形式 )
+rosebuds	8	ˈrəuzbʌdz	n. 蔷薇花蕾, 妙龄少女, <美>初入社交界的少女( rosebud的复数形式 )
 rosebush	8	'rәuzbuʃ	n. 蔷薇丛
 rosecolored	10	rəʊze'kɒlərd	玫瑰色的，玫瑰红的
 rosecran	10	'rәuzkræn	亚麻平布
@@ -8387,7 +8387,7 @@ rosery	10	'rәuzәri	n. 蔷薇园, 玫瑰花坛
 roset	10	'rɔzit	n. & vt.<主苏格兰> = resin [变体]
 rosetta	9	rәu'zetә	n. 罗塞塔（城市名）
 rosette	6	rәu'zet	n. 蔷薇结, 蔷薇花饰, 装饰圆窗	[医] 玫瑰花形, 丝球, 染色质纽
-rosettes	10	rəʊˈzets	n. 玫瑰形标志( rosette的复数形式 ); 石制品等上雕刻的玫瑰形花样
+rosettes	6	rəʊˈzets	n. 玫瑰形标志( rosette的复数形式 ); 石制品等上雕刻的玫瑰形花样
 rosewater	10	'rәuswɒ:tә	a. 有玫瑰香水味的, 感伤的, 做作的
 rosewood	7	'rәuzwud	n. 红木
 roshanara	10	rәuʃә'nɑ:rә	罗纱纳拉绸
@@ -8395,7 +8395,7 @@ rosickyite	10	rәu'ziki,ait	丙硫
 rosicrucian	9	,rәuzikru'ʃәn	n. 蔷薇十字会员, 炼金(占星)术士
 rosie	4	'rəuzi:	n. 罗西（女名）
 rosied	10	'rəuzi:	罗西(女子名)[Rose的指小词, 亦作Rosy]
-rosier	10	ˈrəʊzi:ə	a. 玫瑰色的( rosy的比较级 ); 愉快的; 乐观的; 一切都称心如意
+rosier	5	ˈrəʊzi:ə	a. 玫瑰色的( rosy的比较级 ); 愉快的; 乐观的; 一切都称心如意
 rosieresite	10	,rәuzi'erәsait	磷铝铅铜矿
 rosifoliol	10	,rәuzi'fɔliɔl	八氢四甲基萘甲醇
 rosigenin	10	,rәuzi'dʒenin	二羟基二甲基氧螺癸烯二酮
@@ -8406,12 +8406,12 @@ rosina	9	rәj'zi:nә	n. 罗西娜(f.)
 rosinate	10	'rɔzi,neit	松脂酸盐, 松脂酸酯
 rosindone	10	'rɔzindәun	(=rosindulone)蔷薇引杜(林)酮
 rosinduline	10	rә'zindjulain	蔷薇引杜林, 玫红对氮蒽
-rosined	10	ˈrɔzind	v. 用松香( rosin的过去式和过去分词 )
+rosined	9	ˈrɔzind	v. 用松香( rosin的过去式和过去分词 )	n. 松香, 松脂	vt. 用松香涂
 rosiness	10	'rәuzinis	n. 蔷薇状, 蔷薇色, 淡红色, 美好, 愉快
-rosining	10	ˈrɔzinɪŋ	v. 用松香( rosin的现在分词 )
+rosining	9	ˈrɔzinɪŋ	v. 用松香( rosin的现在分词 )	n. 松香, 松脂	vt. 用松香涂
 rosinol	10	'rɔzinɔl	松香油
 rosinous	10	'rɔzinәs, 'rɔ:-	a. 含有松脂的, 像松脂的
-rosins	10	ˈrɔzinz	v. 用松香( rosin的第三人称单数 )
+rosins	9	ˈrɔzinz	v. 用松香( rosin的第三人称单数 )	n. 松香, 松脂	vt. 用松香涂
 rosiny	10	'rɔzini, 'rɔ:-	a. 多松脂的, 像松脂的
 rosita	10	rəu'zi:tə	n. 罗西塔（女子名, 等于Rose）
 rosite	10	'rәuzait	分解了的钙长石, 硫铜锑矿
@@ -8438,8 +8438,8 @@ rosso	9		[地名] [毛里塔尼亚] 罗索
 rostella	10	rɔ'stelә	rostellum 的复数
 rostellum	10	rɒz'telәm	n. 顶突, 小喙	[医] 顶突
 roster	4	'rɒstә	n. 花名册
-rostering	10	'rәustәriŋ	制定机车、车辆和职工工作班次及时间的方法
-rosters	10	ˈrɔstəz	n. 花名册( roster的复数形式 ); 候选名单	v. 将（姓名）列入值勤名单( roster的第三人称单数 )
+rostering	4	'rәustәriŋ	制定机车、车辆和职工工作班次及时间的方法
+rosters	4	ˈrɔstəz	n. 花名册( roster的复数形式 ); 候选名单	v. 将（姓名）列入值勤名单( roster的第三人称单数 )
 rostock	9	'rɔstɔk	罗斯托克(东德港市)
 rostone	10	'rɔstәun	人造石
 rostov	6	'rɔstɔv	罗斯托夫[苏联西南部港市]
@@ -8473,18 +8473,18 @@ rotapulper	10	,rәutә'pʌlpә	回转式碎浆机
 rotar	10	'rəʊtɑ:r	旋转的
 rotarian	10	rәu'teәriәn	a. 扶轮社的
 rotary	6	'rәutәri	a. 旋转的, 轮流的	n. 旋转式机器
-rotas	10	ˈrəutəz	abbr. rotating and sliding 转动和滑移	n. 值班表( rota的复数形式 )
+rotas	6	ˈrəutəz	abbr. rotating and sliding 转动和滑移	n. 值班表( rota的复数形式 )
 rotascope	10	'rәutәskәup	n. 陀螺仪, 回旋装置, 回转仪, 纵舵调整器
 rotatable	9	'rәuteitәbl	a. 可旋转的, 可转动的, 可循环的, 可轮流的
 rotate	4	'rәuteit	a. 辐状的	vt. 使旋转, 使转动, 使轮流	vi. 旋转, 循环	[计] 旋转
 rotate in office	4		轮流值班
-rotated	9	rəuˈteitid	v. （使某物）旋转[转动]( rotate的过去式和过去分词 ); （使某人或某物）轮流[按顺序循环]
+rotated	4	rəuˈteitid	v. （使某物）旋转[转动]( rotate的过去式和过去分词 ); （使某人或某物）轮流[按顺序循环]
 rotatee	10	,rәjtei'ti:, rәj'teiti:, ,rәjtә'ti:	n. 轮调休假之军人,调防回归军
-rotates	10	rəuˈteits	v. （使某物）旋转[转动]( rotate的第三人称单数 ); （使某人或某物）轮流[按顺序循环]
-rotating	6		[医] 旋转的, 转动的
+rotates	4	rəuˈteits	v. （使某物）旋转[转动]( rotate的第三人称单数 ); （使某人或某物）轮流[按顺序循环]
+rotating	4		[医] 旋转的, 转动的
 rotation	4	rәu'teiʃәn	n. 旋转, 循环, 轮流	[计] 旋转
 rotational	7	rәu'teiʃәnәl	a. 转动的, 轮流的
-rotations	10	rəʊ'teɪʃnz	n. 旋转( rotation的复数形式 ); 转动; 轮流; 轮换
+rotations	4	rəʊ'teɪʃnz	n. 旋转( rotation的复数形式 ); 转动; 轮流; 轮换
 rotative	10	'rәutәtiv	a. 回转的, 循环的
 rotator	7	'rәuteitә	n. 旋转的人, 旋转装置, 回旋肌	[医] 回旋肌
 rotatoria	10	rəu'teitəriə	轮虫
@@ -8540,7 +8540,7 @@ rotopiler	10	'rәutә,pailә	旋转式堆垛机, 旋转式集草机
 rotor	5	'rәutә	n. 转子, 旋筒, 转动体	[化] 转鼓; 转轴
 rotorcraft	9	'rәjtәkrɑ:ft; -kræft	n. 旋翼飞机
 rotorforming	10	'rәutә,fɔ:miŋ	离心造型
-rotors	10	'rəʊtəz	n. 轮子, 旋转器( rotor的复数形式 )
+rotors	5	'rəʊtəz	n. 轮子, 旋转器( rotor的复数形式 )	n. 转子, 旋筒, 转动体	[化] 转鼓; 转轴
 rotorscoop	10	'rәutә,sku:p	旋转戽头式脱水机
 rotoscope	10	rɒ'təskəʊp	速动观察器
 rotospeed	10	'rәutә,spi:d	旋转切碎器, 旋转式茎秆切碎器
@@ -8550,10 +8550,10 @@ rotovate	10	'rəʊtəveɪt	vt. =rotavate
 rotovator	10	'rәjtәveitә(r)	n. 中耕机(美作：cultivator)
 rotox	10	'rәutɔks	溴甲烷混剂
 rotproof	10	'rɔtpru:f	a. 防腐的
-rots	10	rɔts	n. 腐烂, 腐朽( rot的名词复数 )	v. （使）腐烂, （使）腐朽( rot的第三人称单数 )
+rots	5	rɔts	n. 腐烂, 腐朽( rot的名词复数 )	v. （使）腐烂, （使）腐朽( rot的第三人称单数 )
 rotta	10	'rɔtә	n. 死记硬背, 机械的做法, 生搬硬套
 rotte	10	'rɔtә	n. 死记硬背, 机械的做法, 生搬硬套
-rotted	7	rɔtid	v. （使）腐烂, （使）腐朽( rot的过去式和过去分词 )
+rotted	5	rɔtid	v. （使）腐烂, （使）腐朽( rot的过去式和过去分词 )
 rotten	4	'rɒtn	a. 腐烂的, 恶臭的, 堕落的, 风化的, 虚弱的	[经] 腐烂的, 堕落的
 rotten apple	4		坏蛋,害群之马
 rotten borough	4	ˈrɔtən ˈbʌrə	n. 有名无实的选区
@@ -8562,15 +8562,15 @@ rottenness	9	'rɑtnnɪs	[医]腐败, 腐烂, 败坏; 易碎性
 rottenstone	10	'rɒtnstәun	n. 擦光石
 rotter	9	'rɒtә	n. 无赖
 rotterdam	6	'rɔtәdæm	[经] 鹿特丹
-rotters	10	ˈrɔtəz	n. 无赖( rotter的复数形式 )
-rotting	6	'rɔtiŋ	vt. 深蚀刻；腐败, 腐坏之（rot的现在分词形式）
+rotters	9	ˈrɔtəz	n. 无赖( rotter的复数形式 )	n. 无赖
+rotting	5	'rɔtiŋ	vt. 深蚀刻；腐败, 腐坏之（rot的现在分词形式）
 rottisite	10	'rɔti,sait	镍叶绿泥石
 rottle	10	'rɔtl	埃及重量单位(=0.449287公斤)
 rottweiler	5	'rɔtwailә	n. （德国种）罗特韦尔犬
 rotula	10	'rɔtjulә	轮
 rotund	8	rәu'tʌnd	a. 圆的, 圆胖的, 洪亮的, (表现)华丽的
 rotunda	7	rәu'tʌndә	n. 圆形建筑, 圆形大厅
-rotundas	10	rəuˈtʌndəz	n. 圆形建筑, 圆形大厅( rotunda的复数形式 )
+rotundas	7	rəuˈtʌndəz	n. 圆形建筑, 圆形大厅( rotunda的复数形式 )
 rotundate	10	'rәutәndit	圆形的
 rotundifolious	10	rəʊtʌndi:'fəʊljəs	圆叶的
 rotundity	10	rәu'tʌnditi	n. 圆形, 圆形物, 圆润
@@ -8578,21 +8578,21 @@ roturbo	10	rәu'tә:bәu	涡轮泵
 roturier	10	,rɔtju'rjei	n. 平民, 佃农
 rouane	10	'ru:ein	家用漂白亚麻平布
 rouble	5	'ru:bl	n. 卢布
-roubles	10	ˈru:blz	n. 卢布（俄罗斯等国的货币单位）( rouble的复数形式 )
+roubles	5	ˈru:blz	n. 卢布（俄罗斯等国的货币单位）( rouble的复数形式 )
 roubschite	10	'ru:bʃait	菱镁矿
 roue	10	'ru:ei	n. 放荡者, 享乐者
 rouen	7	'ru:әŋ	鲁昂(法国港市)
 rouge	5	ru:ʒ	n. 口红, 胭脂	v. 擦口红
-rouged	9	ru:ʒd	v. 胭脂, 口红( rouge的过去式和过去分词 )
+rouged	5	ru:ʒd	v. 胭脂, 口红( rouge的过去式和过去分词 )
 rougeetnoir	10	ruːʒeiˊnwɑː	n. 纸牌赌博之一种
 rougeing	10	ruːʒ	n. 胭脂；铁丹, 红铁粉	vt. 在…上搽胭脂；涂口红：；使变红；使脸红	vi. 搽胭脂；涂口红；脸红：
 rougemontite	10	'ru:ʒmәn,tait	橄钛辉长岩
 rougeot	10	ru:'ʒәu	n. 葡萄藤红叶病
-rouges	10	ru:ʒz	n. 胭脂, 口红( rouge的名词复数 )	v. 胭脂, 口红( rouge的第三人称单数 )
+rouges	5	ru:ʒz	n. 胭脂, 口红( rouge的名词复数 )	v. 胭脂, 口红( rouge的第三人称单数 )
 rough	3	rʌf	n. 粗糙的东西, 毛坯, 未加工品, 梗概, 草图, 暴徒, 艰难	a. 粗糙的, 粗暴的, 蓬乱的, 草率的, 大致的, 简陋的, 暴风雨的, 艰难的	vt. 使粗糙, 使不平, 使蓬乱, 粗制, 草拟, 粗暴对待, 对...动粗	vi. 变粗糙
 rough and ready	3		简单而不舒适的, 简陋的
 rough and tumble	4		混乱,混战,激烈的竞争
-rough breathing	4		【希腊语法】；(置于起首元音或字母P上的)送气音符(‘)
+rough breathing	3		【希腊语法】；(置于起首元音或字母P上的)送气音符(‘)
 rough coat	3		粗灰的底层
 rough cut	3	rʌf kʌt	粗切削, （锉的）粗纹
 rough diamond	3		未加工的钻石
@@ -8623,30 +8623,30 @@ roughcasts	10	ˈrʌfkɑ:sts	v. 涂粗灰泥于( roughcast的第三人称单数 )
 roughdraw	10	'rʌfdrɔ:	v. 画草图, 写大纲
 roughdried	10	'rʌf,drai	vt. 晾干但不烫平
 roughdry	10	'rʌfdrai	vt. 晾干而不烫平
-roughed	10	rʌft	v. 使粗糙( rough的过去式和过去分词 ); 过艰苦生活; 渡过暂时的难关; [体育]（橄榄球、足球等比赛中）粗暴对待(常
+roughed	3	rʌft	v. 使粗糙( rough的过去式和过去分词 ); 过艰苦生活; 渡过暂时的难关; [体育]（橄榄球、足球等比赛中）粗暴对待(常
 roughen	8	'rʌfәn	v. (使)变粗糙
-roughened	9	'rʌfənd	v. （使）变得粗糙, （使）变得不平( roughen的过去式和过去分词 )
-roughening	10	'rʌfәniŋ	粗加工, 粗糙法
-roughens	10	ˈrʌfənz	v. （使）变得粗糙, （使）变得不平( roughen的第三人称单数 )
-rougher	10	'rʌfә	n. 粗切机；粗选槽
+roughened	8	'rʌfənd	v. （使）变得粗糙, （使）变得不平( roughen的过去式和过去分词 )
+roughening	8	'rʌfәniŋ	粗加工, 粗糙法
+roughens	8	ˈrʌfənz	v. （使）变得粗糙, （使）变得不平( roughen的第三人称单数 )
+rougher	3	'rʌfә	n. 粗切机；粗选槽
 roughhearted	10	'rʌf'hɑ:tid	a. 硬心肠的,缺乏同情心的
 roughhew	10	'rʌfhju:	vt. 粗凿, 粗制, 起草
 roughhewn	10	'rʌfhju:n	a. 粗削的, 粗制的, 粗野的
 roughhouse	9	'rʌfhaus	n. 大吵大闹, 骚乱, 大打出手	vt. 粗暴对待
 roughhoused	10	ˈrʌfhaust	v. 参与打闹( roughhouse的过去式和过去分词 ); 打闹, 殴斗
-roughhouses	10	ˈrʌfhausiz	n. 喧闹的游戏或打斗( roughhouse的名词复数 )	v. 参与打闹( roughhouse的第三人称单数 ); 打闹, 殴斗
-roughhousing	10	ˈrʌfhausɪŋ	v. 参与打闹( roughhouse的现在分词 ); 打闹, 殴斗
+roughhouses	9	ˈrʌfhausiz	n. 喧闹的游戏或打斗( roughhouse的名词复数 )	v. 参与打闹( roughhouse的第三人称单数 ); 打闹, 殴斗
+roughhousing	9	ˈrʌfhausɪŋ	v. 参与打闹( roughhouse的现在分词 ); 打闹, 殴斗
 roughings	10	'rʌfiŋ	n. 初步加工（粗选）	v. 殴打；草拟（rough的现在分词）
 roughish	10	'rʌfiʃ	a. 略粗糙的, 略粗暴的, 稍有风浪的
 roughly	3	'rʌfli	adv. 概略地, 粗糙地, 粗暴地
 roughneck	8	'rʌfnek	n. 粗暴的人, 横蛮的人, 无赖
-roughnecks	10	ˈrʌfˌneks	n. 粗鲁的人, 无赖( roughneck的复数形式 ); 钻工（石油）
+roughnecks	8	ˈrʌfˌneks	n. 粗鲁的人, 无赖( roughneck的复数形式 ); 钻工（石油）
 roughness	7	'rʌfnis	n. 粗糙, 凹凸不平, 粗糙度, 篷乱毛发	[化] 粗糙度; 不平度
 roughometer	10	rә'fɔmitә	不平度(测定)仪, 粗糙度仪
 roughout	10	'rʌfajt	n. [考古]人造品原型
 roughride	10	'rʌf,raid	v. 当驯马师, 驯马
 roughrider	10	'rʌfraidә	n. 驯马师, 非正式骑兵
-roughs	10	rʌfs	v. 使粗糙( rough的第三人称单数 ); 过艰苦生活; 渡过暂时的难关; [体育]（橄榄球、足球等比赛中）粗暴对待(常与u
+roughs	3	rʌfs	v. 使粗糙( rough的第三人称单数 ); 过艰苦生活; 渡过暂时的难关; [体育]（橄榄球、足球等比赛中）粗暴对待(常与u
 roughscuff	10	'rʌfskʌf	n. 下层人民, 大众
 roughsetting	10	'rʌf,setiŋ	雕刻的初步程序(即将石头切割成便于雕刻的片段)
 roughshod	8	'rʌfʃɒd	a. 马蹄上装有防滑钉的
@@ -8655,7 +8655,7 @@ roughtailed	10	'rʌfteild	a. 尾巴粗糙的
 roughwrought	10	rʌf'rɔ:t	a. 经粗加工的, 粗制的
 roughy	10	'rʌfi	n. =roughie
 rougier	9		n. (Rougier)人名；(法)鲁吉耶
-rouging	10	ru:ʒɪŋ	v. 胭脂, 口红( rouge的现在分词 )
+rouging	5	ru:ʒɪŋ	v. 胭脂, 口红( rouge的现在分词 )	n. 口红, 胭脂	v. 擦口红
 rouille	9	'ru:i:, 'ru:jә	<法> n.胡椒味大蒜酱[字面意义 rust,指其色]
 roulade	9	ru:'lɑ:d	n. [音]颤音
 rouleau	10	ru:'lәu	n. 卷轴, 卷封的硬币	[医] 红细胞钱串
@@ -8694,18 +8694,18 @@ round-faced	10	'rajnd'feist	a. 圆脸的
 round-out	10	raund aut	拉平
 round-trip	10	'rajnd'trip	a. 往返旅程的
 roundabout	5	'raundә.baut	a. 迂回的, 委婉的	n. 迂回路线
-roundabouts	10	ˈraundəbauts	n. roundabout的复数; 绕行路线, 绕道, 环状交叉路( roundabout的复数形式 )
-rounded	5	'raundid	a. 圆形的, 滚圆的, 完整的, 圆润的
+roundabouts	5	ˈraundəbauts	n. roundabout的复数; 绕行路线, 绕道, 环状交叉路( roundabout的复数形式 )
+rounded	1	'raundid	a. 圆形的, 滚圆的, 完整的, 圆润的
 roundel	8	'raundl	n. 圆形饰物, 小圆盘
 roundelay	10	'raundilei	n. 回旋歌, 圆圈舞, 小鸟的鸣啭
-rounder	9	'raundә	n. 巡行者, 看夜人, 巡官, (美)(非正式)浪荡子, 惯犯, 酒鬼
+rounder	1	'raundә	n. 巡行者, 看夜人, 巡官, (美)(非正式)浪荡子, 惯犯, 酒鬼
 rounders	8		n. 圆场棒球
 roundeye	10	'rajndai	n. <俚>欧洲人(有别于有蒙古人种血统的东方人)
 roundhead	9	'rajndhed	n. 圆颅党（英国1642-1652内战期间的议会派分子）；圆颅党人
 roundheaded	10	'rajnd'hedid	a. 圆头颅的, 圆顶的
 roundheel	10	'rajndhi:l	n. <美俚>容易被说服的人, <俚> 易上钩的女人, 性行为随便的女人
 roundhouse	8	'raundhaus	n. 圆形机车库, 拘留所, 大抡拳
-rounding	8	'raundiŋ	[计] 舍入	[化] 倒圆
+rounding	1	'raundiŋ	[计] 舍入	[化] 倒圆
 roundish	9	'raundiʃ	a. 略圆的
 roundlet	10	'raundlit	n. 小圆, 小圈, 小环
 roundline	10	'rajndlain	n. 细圆绳
@@ -8715,7 +8715,7 @@ roundsman	10	'raundzmәn	n. 推销员, 巡逻员	[经] 商业推销员
 roundtable	6		a. 圆桌的, 圆台
 roundtop	10	'raundtɒp	n. 下桅盘
 roundup	6	'raundʌp	n. 驱集, 集拢, 综述
-roundups	10	ˈraʊndˌʌps	n. 聚拢( roundup的复数形式 ); 赶拢; 搜捕; 综述
+roundups	6	ˈraʊndˌʌps	n. 聚拢( roundup的复数形式 ); 赶拢; 搜捕; 综述
 roundure	10	'raʊndʒə	n. 圆；圆形的空间
 roundwood	10	'rajndwjd	n. (用作电线杆等的)圆材
 roundworm	8	'raundwә:m	n. 蛔虫
@@ -8728,10 +8728,10 @@ rous	10	rajs	n. 劳斯（姓氏）
 rousant	10	'rajzәnt	a. 鸟振翅欲飞的, 鸟作起飞状的
 rouse	5	rauz	n. 觉醒, 奋起, 干杯	vt. 唤醒, 鼓舞, 激动, 使振奋, 惊起	vi. 醒来, 奋起
 rouseabout	10	'rauzә.baut	n. (牧羊场的)打杂工
-roused	10	rauzd	v. 醒来, 唤醒( rouse的过去式和过去分词 ); 使…活跃起来[产生兴趣]; 激昂
+roused	5	rauzd	v. 醒来, 唤醒( rouse的过去式和过去分词 ); 使…活跃起来[产生兴趣]; 激昂
 rouser	9	'rauzә	n. 唤醒者, 搅拌器, 弥天大谎
-rouses	10	rauziz	v. 醒来, 唤醒( rouse的第三人称单数 ); 使…活跃起来[产生兴趣]
-rousing	7	'rauziŋ	a. 使觉醒的, 使奋起的, 使感动的
+rouses	5	rauziz	v. 醒来, 唤醒( rouse的第三人称单数 ); 使…活跃起来[产生兴趣]
+rousing	5	'rauziŋ	a. 使觉醒的, 使奋起的, 使感动的
 rousings	10	'raʊzɪŋ	adj. 活泼的；使奋起的；使感动的	v. 唤醒；激怒；唤起（rouse的ing形式）
 rousseau	6	'ru:sәu	Hanri 卢梭(1844-1910), 法国原始派风格画家, Jean Jacques 卢梭(1712-1778)
 rousseauism	10	ru:'sәjizәm	n. (法国思想家, 文学家)卢梭主义, 卢梭的思想(学说或风格)
@@ -8744,7 +8744,7 @@ rout	6	raut	n. 溃败, 大败, 乌合之众, 盛大晚会	vt. 使溃败, 使败�
 route	2	ru:t	n. 路径, 途径, 路线	vt. 确定路线, 按规定路线发送	[计] 传递, 路由设定程序
 route man	2	ru:t mæn	按指定路线售货的推销员
 route march	2	ru:t mɑ:tʃ	n. 便步行军
-routed	9		n. 已选择路径
+routed	6		n. 已选择路径
 routemarch	10	dj:'ru:tmɑ:tʃ; 'rau-	n. [军事]便步行军
 router	6	'ru:tә(r), 'raj-	[计] 路由器
 routeway	10	'ru:twei, 'raj-	n. 通道, 通路
@@ -8752,7 +8752,7 @@ routh	10	rajθ, ru:θ	n. <主苏格兰>丰盛,丰富,大量
 routine	3	ru:'ti:n	n. 常规, 日常工作, 惯例, 例行公事	a. 日常的, 常规的	[计] 例程
 routineer	10	.ru:ti'niә	n. 墨守成规者
 routinely	4		adv. 日常, 乏味, 常规, 例行
-routing	7	'ru:tiŋ	[计] 路由选择; 布线
+routing	6	'ru:tiŋ	[计] 路由选择; 布线
 routinier	10	,ru:ti'njei	n. (呆板而无独创性的) 正统派乐队指挥
 routinise	10	ru:'ti:naiz	vt. [英国英语] =routinize
 routinism	10	ru:'ti:nizm	n. 墨守成规	[医] 墨守成规
@@ -8761,14 +8761,14 @@ routinization	9	ru:,ti:nai'zeiʃәn; -ni'z-	n. 常规化, 惯例化
 routinize	10	ru:'ti:naiz	vt. 使惯例化, 使成常规	[经] 例行化, 程序化, 使惯例化
 routinized	9	ru:ˈtinaizd	v. 使惯例化, 使成常规( routinize的过去式和过去分词 )
 routledge	8		n. 劳特利奇（姓氏, 出版社名称）
-routs	10	raʊts	n. 打垮, 赶跑( rout的名词复数 ); （体育）打败对方	v. 打垮, 赶跑( rout的第三人称单数 ); （体育）打败对方
+routs	6	raʊts	n. 打垮, 赶跑( rout的名词复数 ); （体育）打败对方	v. 打垮, 赶跑( rout的第三人称单数 ); （体育）打败对方
 roux	7	ru:	n. roux (Fr.)掺油面粉糊（用于做浓羹汤）
 rov	10	'rəʊv	abbr. remotely-operated vehicle 远程遥控车
 rove	5	rәuv	n. 徘徊, 粗纺, 流浪	vt. 漂泊于, 漫游于	vi. 流浪, 飘忽不定	reeve的过去式和过去分词
-roved	10	rəʊvd	v. 流浪( rove的过去式和过去分词 ); 漂泊; 徘徊; （指眼睛）环顾
+roved	5	rəʊvd	v. 流浪( rove的过去式和过去分词 ); 漂泊; 徘徊; （指眼睛）环顾
 roven	10	'rәuvn	reeve的过去分词
 rover	4	'rәuvә	n. 漂泊者, 流浪者, 海盗	[法] 流浪者, 海盗, 海盗船
-roves	10	rəʊvz	v. 流浪( rove的第三人称单数 ); 漂泊; 徘徊; （指眼睛）环顾
+roves	5	rəʊvz	v. 流浪( rove的第三人称单数 ); 漂泊; 徘徊; （指眼睛）环顾
 roving	7	'rәuviŋ	a. 徘徊的, 流动的	n. 流浪, 漫游, 粗纱
 row	2	rәu. rau	n. 排, 行, 街道, 划船, 吵闹	vt. 使成排, 划, 划船, 参加(赛船), 痛骂	vi. 划船, 划动, 争吵	[计] 行
 row about	2		为…而发生争吵
@@ -8783,11 +8783,11 @@ row-boat	10	'raʊb'əʊt	n. 划艇
 rowan	7	'rәuәn	n. 花楸树
 rowanberry	10	'rajәnbәri, 'rәj-	n. 花楸浆果
 rowboat	7	'rәubәut	n. 划艇
-rowboats	10	ˈrəʊˌbəʊts	n. 划艇( rowboat的复数形式 ); 有桨的船; 小船; 小舟
+rowboats	7	ˈrəʊˌbəʊts	n. 划艇( rowboat的复数形式 ); 有桨的船; 小船; 小舟
 rowdedow	10	,rajdi'daj	n. 吵闹, 吵嚷, 喧嚣
 rowdedowdy	10	'rajdi'dajdi	a. 吵闹的, 喧嚷的
-rowdier	10	ˈraʊdi:ə	a. 好争吵的, 吵闹的( rowdy的比较级 )
-rowdies	8		n. rowdy的变形
+rowdier	6	ˈraʊdi:ə	a. 好争吵的, 吵闹的( rowdy的比较级 )
+rowdies	6		n. rowdy的变形
 rowdily	10	'raudili	adv. 吵吵闹闹地
 rowdiness	9		n. 吵闹；粗暴
 rowdy	6	'raudi	n. 好吵闹的人	a. 吵闹的
@@ -8796,7 +8796,7 @@ rowdydowdy	10	'rajdi'dajdi	a. 喧嚷的, 吵闹的
 rowdyish	10	'rajdiiʃ	a. 有点吵闹的, 有点粗暴的
 rowdyism	10	'rajdiizәm	n. 粗暴的行为, 吵闹的行为, 流氓作风
 rowe	7	rәu	n. 罗（姓氏）
-rowed	10	rəud	v. 划船( row的过去式和过去分词 ); （用船）划运; 用…支桨划; 充当划手
+rowed	2	rəud	v. 划船( row的过去式和过去分词 ); （用船）划运; 用…支桨划; 充当划手
 rowel	10	'rauәl	n. (马刺上的)小齿轮, 排脓条	vt. 用马刺轮踢, 将排脓条插入
 rowell	9		罗威尔（人名）
 rowelled	10	'raʊ(ə)l	n. (马剌上的)小齿轮；【兽医学】(给牲畜排脓用的)排脓条	vt. 用靴刺轮刺(马)；【兽医学】(给牲畜等)插排脓条排脓
@@ -8804,8 +8804,8 @@ rowelling	10	'raʊ(ə)l	n. (马剌上的)小齿轮；【兽医学】(给牲畜�
 rowen	10	'rәuәn	n. 一季中牧草之第二度收割, 割除后再生之草
 rowena	9	rәu'i:nә	n. 罗威娜(f.)
 rower	7	'rәuә	n. 桨手
-rowers	10	'rəʊəz	n. 划船者, 划手( rower的复数形式 )
-rowing	5	'rәuiŋ	n. 划船
+rowers	7	'rəʊəz	n. 划船者, 划手( rower的复数形式 )	n. 桨手
+rowing	2	'rәuiŋ	n. 划船
 rowing-boat	10	'raʊɪŋb'əʊt	n. 划艇
 rowland	6	'rәulәnd	n. 罗兰（男子名）
 rowlandite	10	'rәulәndait	硅氟铁钇矿
@@ -8814,7 +8814,7 @@ rowley	8	'rәuli	n. 罗利（姓氏）
 rowlock	10	'rɔlәk	n. 桨架
 rowntree	7		n. (Rowntree)人名；(英)朗特里
 rowover	10	'rәj,әjvә(r)	n. (划船比赛中的)一路领先,轻易取胜
-rows	8		n. 返回引用中的行数；行（row的复数形式）
+rows	2		n. 返回引用中的行数；行（row的复数形式）	n. 排, 行, 街道, 划船, 吵闹	vt. 使成排, 划, 划船, 参加(赛船), 痛骂	vi. 划船, 划动, 争吵
 roxanne	9	rɔk'sæn	n. 洛葛仙妮（女子名）
 roxano	10	'rɔksәnәu	梭纹绉布, 梭纹绉绸
 roxburgh	6	'rɔksbәrә	罗克斯巴勒郡[英国苏格兰原郡名]
@@ -8833,7 +8833,7 @@ royal engineer	2		皇家陆军工兵
 royal family	1	ˈrɔiəl ˈfæmili	n. 王室
 royal flush	4	ˈrɔiəl flʌʃ	同花大顺
 royal highness	6		英皇族亲属间的称呼
-royal icing	4	ˈrɔiəl ˈaɪsɪŋ	n. （糕点的）糖霜酥皮
+royal icing	2	ˈrɔiəl ˈaɪsɪŋ	n. （糕点的）糖霜酥皮
 royal mail	3		英国皇家邮政
 royal mail service	3		英国邮政
 royal military academy	4		(英国)皇家陆军军官学校
@@ -8848,9 +8848,9 @@ royalette	10	rɔiә'let	五(页)综棉毛缎纹呢
 royalism	10	'rɒiәlizm	n. 君主主义, 保皇主义, 保皇, 忠君
 royalist	7	'rɒiәlist	n. 保皇党员, 顽固分子	a. 保皇党的
 royalistic	10	.rɒiә'listik	a. 保皇党派的, 君主主义的
-royalists	10	ˈrɔɪəlɪsts	n. 保皇主义者, 保皇党成员( royalist的复数形式 )
+royalists	7	ˈrɔɪəlɪsts	n. 保皇主义者, 保皇党成员( royalist的复数形式 )
 royally	8	'rɒiәli	adv. 帝王似地, 庄严地
-royals	10	ˈrɔiəlz	n. 王室成员( royal的复数形式 )
+royals	1	ˈrɔiəlz	n. 王室成员( royal的复数形式 )	n. 王室, 皇族	a. 王室的, 皇家的, 盛大的, 庄严的
 royalty	4	'rɒiәlti	n. 皇室, 王族成员, 王权, 特权阶层, 庄严	[经] 特许权, 使用费, 使用税
 royce	6	rɔis	n. 罗伊斯（姓氏）
 royle	8		罗伊尔（人名）
@@ -8951,14 +8951,14 @@ rubberware	10	'rʌbәweә(r)	n. [总称] = rubber goods
 rubberwear	10	'rʌbәweә(r)	n. [总称]橡胶衣物
 rubbery	7	'rʌbәri	a. 橡胶似的, 有弹力的
 rubbidy	10	'rʌbәdi	n. <澳俚>旅馆
-rubbing	8	'rʌbiŋ	n. 摩擦, 研磨, 摹拓	[化] 打磨
-rubbings	10	'rʌbɪŋz	n. 拓片; 拓本, 拓印( rubbing的复数形式 )
+rubbing	3	'rʌbiŋ	n. 摩擦, 研磨, 摹拓	[化] 打磨
+rubbings	3	'rʌbɪŋz	n. 拓片; 拓本, 拓印( rubbing的复数形式 )
 rubbish	3	'rʌbiʃ	n. 废物, 垃圾, 胡说
 rubbish bin	4		废物箱,垃圾箱
 rubbish dump	3	ˈrʌbiʃ dʌmp	垃圾堆
 rubbish heap	4	ˈrʌbiʃ hi:p	垃圾堆
-rubbished	10	ˈrʌbiʃt	v. <英澳·非正>把…说得一钱不值, 贬损…( rubbish的过去式和过去分词 )
-rubbishes	10	ˈrʌbiʃiz	n. 垃圾( rubbish的名词复数 ); 无意义的东西; 废话; 劣质的东西	v. <英澳·非正>把…说得一钱不值, 贬损…( rubbish的第三人称单数 )
+rubbished	3	ˈrʌbiʃt	v. <英澳·非正>把…说得一钱不值, 贬损…( rubbish的过去式和过去分词 )
+rubbishes	3	ˈrʌbiʃiz	n. 垃圾( rubbish的名词复数 ); 无意义的东西; 废话; 劣质的东西	v. <英澳·非正>把…说得一钱不值, 贬损…( rubbish的第三人称单数 )
 rubbishy	9	'rʌbiʃi	a. 碎屑的, 破烂的
 rubble	5	'rʌbl	n. 粗石, 碎砖, 粗石堆
 rubblework	10	'rʌblw\\\\:k	n. 毛石工, 乱石工程, 乱石工, 毛石工程
@@ -8990,7 +8990,7 @@ rubidiol	10	'ru:bidiɔl	鲁比迪奥耳(含铷、碘化汞钾的油溶液)
 rubidium	9	ru:'bidiәm	n. 铷	[化] 铷Rb
 rubidomycin	10	,ru:bidә'maisin	红比霉素
 rubied	10	'ru:bi:d	a. 红玉色的, 深红的
-rubies	10	ˈru:biz	n. 红宝石( ruby的名词复数 ); 红宝石色, 深红色
+rubies	6	ˈru:biz	n. 红宝石( ruby的名词复数 ); 红宝石色, 深红色
 rubiesite	10	'ru:bisait	杂硫碲铋矿
 rubification	10	rʌbɪfɪ'keɪʃən	红化[作用]
 rubiflavin	10	,ru:bi'fleivin	红玉黄菌素
@@ -9018,9 +9018,9 @@ rubrication	10	.ru:bri'keiʃәn	n. 红字, 红色印刷, 红字标题
 rubricator	10	'ru:brɪkeɪtə	n. 加红字标题的人
 rubrician	10	ru:'briʃәn	n. 墨守教仪者, 精于宗教仪式者
 rubricity	10	ru:b'risiti	n. 红色, 变红, 遵守教仪
-rubrics	10	'ru:brɪks	n. （用红字印刷的）题目（或句子等）( rubric的复数形式 ); 注释; 写在礼拜规程里的礼仪指示; 习俗
+rubrics	6	'ru:brɪks	n. （用红字印刷的）题目（或句子等）( rubric的复数形式 ); 注释; 写在礼拜规程里的礼仪指示; 习俗
 rubrum	9		[医] 红核, 红[色]
-rubs	10	rʌbz	v. 擦( rub的第三人称单数 ); 擦掉; 涂; （使）相互磨擦
+rubs	3	rʌbz	v. 擦( rub的第三人称单数 ); 擦掉; 涂; （使）相互磨擦
 rubstone	10	'rʌbstәun	n. 磨刀石
 rubus	10	'ru:bәs	[单复同] n.悬钩子属植物
 ruby	6	'ru:bi	n. 红宝石, 深红色	a. 红宝石色的, 深红色的	vt. 使带红宝石色
@@ -9034,18 +9034,18 @@ ruche	10	ru:ʃ	n. 褶带, 褶饰
 ruched	9	ru:ʃt	a. （窗帘、衣服等）有褶子的, 带褶边的, 有褶饰的
 ruching	10	'ru:ʃiŋ	n. 褶饰
 ruck	8	rʌk	vt. 弄皱	vi. 变皱	n. 皱, 一群
-rucked	10	rʌkt	v. （橄榄球）自由密集争球( ruck的过去式和过去分词 ); 普通人; 寻常事物; （使）起皱褶
-rucking	10	rʌkɪŋ	v. （橄榄球）自由密集争球( ruck的现在分词 ); 普通人; 寻常事物; （使）起皱褶
+rucked	8	rʌkt	v. （橄榄球）自由密集争球( ruck的过去式和过去分词 ); 普通人; 寻常事物; （使）起皱褶
+rucking	8	rʌkɪŋ	v. （橄榄球）自由密集争球( ruck的现在分词 ); 普通人; 寻常事物; （使）起皱褶
 ruckle	10	'rʌkl	vi. 发喉鸣声
 ruckled	10	'rʌk(ə)l	vt. 将……弄皱	n. 皱
 ruckles	10	'rʌk(ə)l	vt. 将……弄皱	n. 皱
-rucks	10	rʌks	n. （橄榄球）自由密集争球( ruck的名词复数 ); 普通人; 寻常事物; （使）起皱褶	v. （橄榄球）自由密集争球( ruck的第三人称单数 ); 普通人; 寻常事物; （使）起皱褶
+rucks	8	rʌks	n. （橄榄球）自由密集争球( ruck的名词复数 ); 普通人; 寻常事物; （使）起皱褶	v. （橄榄球）自由密集争球( ruck的第三人称单数 ); 普通人; 寻常事物; （使）起皱褶
 rucksack	6	'rʌksæk	n. 帆布背包
 rucksackful	10	'rʌksækfjl, 'rjk-	n. 一帆布背包的容量
-rucksacks	10	ˈrʌkˌsæks	n. 帆布背包( rucksack的复数形式 )
+rucksacks	6	ˈrʌkˌsæks	n. 帆布背包( rucksack的复数形式 )	n. 帆布背包
 ruckus	7	'rʌkәs	n. 喧闹, 骚动
 ruction	9	'rʌkʃәn	n. 吵闹, 骚动
-ructions	10	ˈrʌkʃnz	n. <口>愤怒的抗议, 争吵; 吵闹, 骚动( ruction的复数形式 )
+ructions	9	ˈrʌkʃnz	n. <口>愤怒的抗议, 争吵; 吵闹, 骚动( ruction的复数形式 )
 rucus	10	'rʌkәs	n. <美俚> = ruckus
 rudaceous	10	'ru:deiʃәs	a. (岩石)砾状的,砾质的
 rudbeckia	8	rʌd'bekiә	n. 金光菊属植物	[医] 金花菊属原基
@@ -9058,10 +9058,10 @@ rudderfish	10	'rʌdәfiʃ	n. 追船鱼
 rudderhead	10	'rʌdәhed	n. 舵轴的顶端
 rudderless	8	'rʌdәlis	a. 无指导的, 无舵的
 rudderpost	10	'rʌdәpәust	n. 舵杆, 承舵柱
-rudders	10	ˈrʌdəz	n. 舵( rudder的复数形式 )
+rudders	6	ˈrʌdəz	n. 舵( rudder的复数形式 )	n. 舵, 方向舵, 指导原则
 ruddervator	10	'rʌdəveɪtə	方向升降舵
-ruddied	10	'rʌdɪ	a. 血色好的, 红润的；发红的；微红的, 浅红色的	adv. [英国口语]极, 非常	vt.,vi. (使)变红；(使)带红色
-ruddier	10	ˈrʌdi:ə	a. 红润的( ruddy的比较级 )
+ruddied	7	'rʌdɪ	a. 血色好的, 红润的；发红的；微红的, 浅红色的	adv. [英国口语]极, 非常	vt.,vi. (使)变红；(使)带红色
+ruddier	7	ˈrʌdi:ə	a. 红润的( ruddy的比较级 )	a. 红的, 红润的	v. (使)变红
 ruddily	10	'rʌdili	adv. 红, 红润地
 ruddiness	10	'rʌdinis	n. 红色, 带红色
 ruddle	10	'rʌdl	n. 代赭石, 赭色颜料	vt. 用红土做记号, 涂红土
@@ -9077,7 +9077,7 @@ rudeness	7		n. 无礼；粗蛮
 rudenture	10	'ru:dntʃə	卷绳饰; 卷绳状雕饰
 ruderal	10	'ru:dәrәl	n. 杂草
 rudesby	10	'ru:dzbi	n. , <古>粗人
-rudest	10	'ru:dɪst	a. 无礼的, 粗糙的; 粗鲁的( rude的最高级 ); 简陋的; 狂暴的; 近乎下流的
+rudest	4	'ru:dɪst	a. 无礼的, 粗糙的; 粗鲁的( rude的最高级 ); 简陋的; 狂暴的; 近乎下流的
 rudge	8		n. (Rudge)人名；(英、葡)拉奇
 rudi	8		鲁迪（男子名）
 rudiment	7	'ru:dimәnt	n. 基础, 入门, 雏形, 退化器官	[医] 原基, 始基, 残遗器官, 痕迹器官, 遗迹
@@ -9090,30 +9090,30 @@ rudolph	7	'ru:dɔlf	n. 鲁道夫（男子名）
 rudy	8	'ru:di	n. 鲁迪（男子名, Rudolf的昵称）
 rudyard	8		拉迪亚德
 rue	7	ru:	n. 懊悔, 后悔, 芸香	v. 后悔, 悲伤, 懊悔
-rued	10	ru:d	v. 对…感到后悔( rue的过去式和过去分词 )
+rued	7	ru:d	v. 对…感到后悔( rue的过去式和过去分词 )
 rueful	7	'ru:ful	a. 悲伤的, 后悔的, 可怜的
 ruefully	6		adv. 可怜地；悲伤地
 ruefulness	10	ˊruːfulnis	n. 悲伤;怜悯;可怜
 ruelle	10	ru:'el	n. 窄小的街道, 小巷
-rues	10	ru:z	v. 对…感到后悔( rue的第三人称单数 )
+rues	7	ru:z	v. 对…感到后悔( rue的第三人称单数 )	n. 懊悔, 后悔, 芸香	v. 后悔, 悲伤, 懊悔
 rufescent	10	ru:'fesnt	a. 带红色的
 ruff	7	rʌf	n. 出王牌, 轮状皱领, 梅花鲈	v. 出王牌(胜过)
-ruffed	8	rʌft	a. 有翎领的
+ruffed	7	rʌft	a. 有翎领的
 ruffian	7	'rʌfiәn	n. 恶棍, 无赖	a. 凶恶的, 残忍的, 残暴的
 ruffianish	10	'rʌfiəniʃ	a. =ruffianly
 ruffianism	10	'rʌfiәnizәm	n. 流氓习气, 暴徒行为	[法] 流氓习气, 暴徒行为
 ruffianize	10	'rʌfiәnaiz	v. 行为残暴, 使变得残暴
 ruffianlike	10	'rʌfiәnlaik	a. 像无赖的, 像恶汉的
 ruffianly	10	'rʌfiәnli	a. 流氓般的, 暴徒似的, 残暴的, 凶恶的
-ruffians	10	ˈrʌfi:ənz	n. 暴徒, 恶棍( ruffian的复数形式 ); 恶叉白赖
-ruffing	10	'rʌfɪŋ	亚麻除籽工艺
+ruffians	7	ˈrʌfi:ənz	n. 暴徒, 恶棍( ruffian的复数形式 ); 恶叉白赖
+ruffing	7	'rʌfɪŋ	亚麻除籽工艺
 ruffle	6	'rʌfl	n. 皱褶, 波纹, 生气, 混乱	vt. 弄皱, 触怒, 洗(牌), 连续轻擂(鼓)	vi. 起皱, 发脾气, 连续轻擂
-ruffled	7	'rʌfld	a. 有褶饰边的；气恼的
+ruffled	6	'rʌfld	a. 有褶饰边的；气恼的
 ruffler	10	'rʌflә	n. 傲慢的家伙
-ruffles	10	ˈrʌflz	n. 褶裥花边( ruffle的名词复数 )	v. 弄皱( ruffle的第三人称单数 ); 弄乱; 激怒; 扰乱
-ruffling	10	'rʌflɪŋ	v. 弄皱( ruffle的现在分词 ); 弄乱; 激怒; 扰乱
+ruffles	6	ˈrʌflz	n. 褶裥花边( ruffle的名词复数 )	v. 弄皱( ruffle的第三人称单数 ); 弄乱; 激怒; 扰乱
+ruffling	6	'rʌflɪŋ	v. 弄皱( ruffle的现在分词 ); 弄乱; 激怒; 扰乱
 ruffly	9	'rʌfli	a. 有褶裥饰边的
-ruffs	10	rʌfs	n. 飞边（ ruff的名词复数 ）; 翎颌
+ruffs	7	rʌfs	n. 飞边（ ruff的名词复数 ）; 翎颌
 rufin	10	'ru:fin	绛脂
 rufiyaa	10	ru:fɪ'jɑ:	n. 卢非耶（马尔代夫货币单位）
 rufomycin	10	,rufә'maisin	绛霉素
@@ -9152,12 +9152,12 @@ ruin a career	4		断送前程
 ruinate	10	'ru(:)i,neit	a. 破坏了的, 倾塌的
 ruination	8	ru(:)i'neiʃәn	n. 毁灭, 祸因, 毁坏
 ruine	4	'ru:ɪn	[医]路因碱
-ruined	5	'ruind	a. 毁灭的, 没落的, 荒废的
-ruing	10	ru:ɪŋ	v. 对…感到后悔( rue的现在分词 ); 活羊拔毛
-ruining	10	ˈruinɪŋ	v. 破坏( ruin的现在分词 ); 毁掉; 使破产; 使沦落
+ruined	4	'ruind	a. 毁灭的, 没落的, 荒废的
+ruing	7	ru:ɪŋ	v. 对…感到后悔( rue的现在分词 ); 活羊拔毛
+ruining	4	ˈruinɪŋ	v. 破坏( ruin的现在分词 ); 毁掉; 使破产; 使沦落
 ruinous	7	'ruinәs	a. 破坏性的, 招致毁灭的
 ruinously	9	'ru:ɪnəslɪ	adv. 毁灭地, 败坏地
-ruins	8		n. 虚墟, 遗迹
+ruins	4		n. 虚墟, 遗迹
 ruiz	9		鲁伊斯（人名）
 rulable	10	'ru:lәbl	a. 规章所许可的
 rule	1	ru:l	n. 规则, 统治, 控制, 支配, 规律, 标准, 章程, 破折号, 铅线	vt. 规定, 统治, 管理, 控制, 支配, 裁决	vi. 统治, 管辖, 裁定	[计] 规则, 水线
@@ -9167,18 +9167,18 @@ rule over	1		统治, 支配
 rule the roast	5		当家
 rule-of-thumb	10	'ru:l'əvθ'ʌm	经验法则，经验法则
 rulebook	8	'ru:lbjk	n. 规则手册[说明]
-ruled	8		a. 有横隔线的；有直线行的；受统治的
+ruled	1		a. 有横隔线的；有直线行的；受统治的
 ruleg	10	'ru:leg	规一例式 (程序教学用语)
 ruleless	10	'ru:llis	a. 无规则的, 无规律的, 不受支配的
 ruler	4	'ru:lә	n. 统治者, 管理者, 尺, 直尺	n. 划线板	[计] 标尺
 ruler on	4		运行
-rulers	10	'ru:ləz	n. 尺( ruler的复数形式 ); 直尺; 统治者; 支配者
+rulers	4	'ru:ləz	n. 尺( ruler的复数形式 ); 直尺; 统治者; 支配者
 rulership	9	'ru:lәʃip	n. 统治地位, 统治权	[法] 统治权, 统治地位及职权
-rules	8		n. 规则；条例（rule的复数形式）
+rules	1		n. 规则；条例（rule的复数形式）	n. 规则, 统治, 控制, 支配, 规律, 标准, 章程, 破折号, 铅线	vt. 规定, 统治, 管理, 控制, 支配, 裁决	vi. 统治, 管辖, 裁定
 rules-based	10	'ru:lzb'eɪst	规则导向; 基于规则
-ruling	3	'ru:liŋ	n. 判决, 裁定, 统治	a. 统治的, 支配的, 普遍的
+ruling	1	'ru:liŋ	n. 判决, 裁定, 统治	a. 统治的, 支配的, 普遍的
 ruling pen	3		直线笔
-rulings	10	ˈru:lɪŋz	n. 裁定, 规定( ruling的复数形式 )
+rulings	1	ˈru:lɪŋz	n. 裁定, 规定( ruling的复数形式 )	n. 判决, 裁定, 统治	a. 统治的, 支配的, 普遍的
 rulley	10	'rʌli	[英]四轮卡车
 ruly	10	'ru:li	a. 有条不紊的, 有秩序的
 rum	5	rʌm	n. 朗姆酒	a. 古怪的, 奇特的
@@ -9190,11 +9190,11 @@ rumba	8	'rʌmbә	n. 伦巴舞	vi. 跳伦巴舞
 rumbatron	10	'rumbәtrɔn	电子加速
 rumble	5	'rʌmbl	n. 隆隆声, 辘辘声	vi. 发隆隆声, 辘辘响	vt. 使隆隆响, 低沉地说
 rumble-tumble	10	'rʌmbl,tʌmbl	n. 剧烈的摇动
-rumbled	10	ˈrʌmbld	v. 发出隆隆声, 发出辘辘声( rumble的过去式和过去分词 ); 轰鸣着缓慢行进; 发现…的真相; 看穿（阴谋）
+rumbled	5	ˈrʌmbld	v. 发出隆隆声, 发出辘辘声( rumble的过去式和过去分词 ); 轰鸣着缓慢行进; 发现…的真相; 看穿（阴谋）
 rumbler	10	'rʌmblә	n. 清理滚筒
-rumbles	10	ˈrʌmblz	n. 隆隆声, 辘辘声( rumble的名词复数 )	v. 发出隆隆声, 发出辘辘声( rumble的第三人称单数 ); 轰鸣着缓慢行进; 发现…的真相; 看穿（阴谋）
-rumbling	7	'rʌmb(ә)liŋ	n. 隆隆声, 辘辘声
-rumblings	10	ˈrʌmbliŋz	n. 流言; 传言; 闲言碎语; 风言风语; 隆隆声, 辘辘声( rumbling的复数形式 )
+rumbles	5	ˈrʌmblz	n. 隆隆声, 辘辘声( rumble的名词复数 )	v. 发出隆隆声, 发出辘辘声( rumble的第三人称单数 ); 轰鸣着缓慢行进; 发现…的真相; 看穿（阴谋）
+rumbling	5	'rʌmb(ә)liŋ	n. 隆隆声, 辘辘声
+rumblings	5	ˈrʌmbliŋz	n. 流言; 传言; 闲言碎语; 风言风语; 隆隆声, 辘辘声( rumbling的复数形式 )
 rumbly	10	'rʌmbli	a. 发隆隆声的, 道路崎岖的
 rumbold	8		n. (Rumbold)人名；(英)朗博尔德
 rumbullion	10	'rʌm,bjljәn	n. 一杯朗姆酒
@@ -9205,21 +9205,21 @@ rumford	10	'rʌmfәd	n. 拉姆福德
 rumina	10	'ru:minә	rumen 的复数
 ruminant	9	'ru:minәnt	a. 反刍类的, 沉思的, 默想的	n. 反刍动物
 ruminate	7	'ru:mineit	v. 反刍, 沉思
-ruminated	10	ˈru:məˌneɪtid	v. 沉思( ruminate的过去式和过去分词 ); 反复考虑; 反刍; 倒嚼
-ruminates	10	ˈru:məˌneɪts	v. 沉思( ruminate的第三人称单数 ); 反复考虑; 反刍; 倒嚼
-ruminating	10	ˈru:məˌneɪtɪŋ	v. 沉思( ruminate的现在分词 ); 反复考虑; 反刍; 倒嚼
+ruminated	7	ˈru:məˌneɪtid	v. 沉思( ruminate的过去式和过去分词 ); 反复考虑; 反刍; 倒嚼
+ruminates	7	ˈru:məˌneɪts	v. 沉思( ruminate的第三人称单数 ); 反复考虑; 反刍; 倒嚼
+ruminating	7	ˈru:məˌneɪtɪŋ	v. 沉思( ruminate的现在分词 ); 反复考虑; 反刍; 倒嚼
 rumination	7	.ru:mi'neiʃәn	n. 反刍, 沉思, 默想	[医] 反刍, 反嚼, 沉思
-ruminations	10	ˌru:məˈneɪʃənz	n. 反刍, 沉思( rumination的复数形式 )
+ruminations	7	ˌru:məˈneɪʃənz	n. 反刍, 沉思( rumination的复数形式 )
 ruminative	9	'ru:minәtiv	a. 默想的, 沉思的	[医] 沉思的, 持续思考的
 ruminatively	10	ˊruːminәtivli	adv. 默想地;沉思地
 ruminator	10	'ru:mineitә(r)	n. 沉思默想者, 好思索者
 rumly	10	'rʌmli	adv. 奇妙地, 古怪地
 rummage	6	'rʌmidʒ	v. 仔细翻寻, 仔细搜查, 检查出	n. 仔细翻找, 查出的物件
-rummaged	10	ˈrʌmidʒd	v. 翻找, 搜寻( rummage的过去式和过去分词 ); 已经海关检查
+rummaged	6	ˈrʌmidʒd	v. 翻找, 搜寻( rummage的过去式和过去分词 ); 已经海关检查
 rummager	10	'rʌmidʒә(r)	n. 搜查者, 检查者	[经] 搜查人, 检查人
-rummages	10	ˈrʌmidʒz	n. 翻找, 搜寻( rummage的名词复数 )	v. 翻找, 搜寻( rummage的第三人称单数 )
-rummaging	10	ˈrʌmidʒɪŋ	v. 翻找, 搜寻( rummage的现在分词 ); 海关检查
-rummer	10	'rʌmә	n. 大酒杯
+rummages	6	ˈrʌmidʒz	n. 翻找, 搜寻( rummage的名词复数 )	v. 翻找, 搜寻( rummage的第三人称单数 )
+rummaging	6	ˈrʌmidʒɪŋ	v. 翻找, 搜寻( rummage的现在分词 ); 海关检查
+rummer	5	'rʌmә	n. 大酒杯
 rummery	10	'rʌmәri	n. 酒店
 rummies	10	ˈrʌmiz	n. 酒鬼, 拉米纸牌戏（基本玩法是组成三四张同点的套牌或不少于三张的同花顺）( rummy的名词复数 )
 rummily	10	ˊrʌmili	adv. 奇异地;古怪地
@@ -9230,29 +9230,29 @@ rumorer	10	ˈruːmə	n. ,vt. [美国英语] =rumour
 rumoring	10	ˈru:mərɪŋ	v. <美>传闻( rumor的现在分词 ); [古]名誉; 咕哝; [古]喧嚷
 rumormonger	10	'ru:mәmʌŋgә	n. 造谣者, 散布谣言者
 rumorous	10	'ru:mәrәs	a. 传说的, 谣传的
-rumors	10	ˈru:məz	n. <美>传闻( rumor的名词复数 ); [古]名誉; 咕哝; [古]喧嚷	v. <美>传闻( rumor的第三人称单数 ); [古]名誉; 咕哝; [古]喧嚷
+rumors	3	ˈru:məz	n. <美>传闻( rumor的名词复数 ); [古]名誉; 咕哝; [古]喧嚷	v. <美>传闻( rumor的第三人称单数 ); [古]名誉; 咕哝; [古]喧嚷
 rumour	3	'ru:mә	n. 谣言, 传闻	vt. 谣传
 rumour-monger	10	ˈruːməmʌŋɡə(r)	n. 散布谣言者；造谣者
-rumoured	9		a. 传闻的, 谣传的
+rumoured	3		a. 传闻的, 谣传的
 rumourmonger	10	'ru:mә'mʌŋ^ә, -mɔŋ	传布谣言者, 造谣者
-rumours	10	ˈru:məz	n. 传闻( rumour的名词复数 ); 风闻; 谣言; 谣传
+rumours	3	ˈru:məz	n. 传闻( rumour的名词复数 ); 风闻; 谣言; 谣传
 rump	6	rʌmp	n. 尾部, 臀部	[医] 臀部, 臀
 rumper	10	rʌmp	n. (兽的)臀部；(鸟的)尾部；牛臀肉	a. (政治团体等)小的；不重要的；次等的
 rumple	7	'rʌmpl	v. 弄皱, 弄得乱七八糟	n. 皱纹, 皱褶
 rumpled	7	ˈrʌmpəld	v. 弄皱, 使凌乱( rumple的过去式和过去分词 )
 rumpler	10	'rʌmp(ə)l	vt. 弄皱；起皱：；弄乱：	vi. 起皱；变凌乱：	n. 皱纹；皱褶
-rumples	10	ˈrʌmpəlz	v. 弄皱, 使凌乱( rumple的第三人称单数 )
+rumples	7	ˈrʌmpəlz	v. 弄皱, 使凌乱( rumple的第三人称单数 )
 rumpless	10	'rʌmplis	a. （家禽）无尾的, 无尾椎的
-rumpling	10	ˈrʌmpəlɪŋ	v. 弄皱, 使凌乱( rumple的现在分词 )
+rumpling	7	ˈrʌmpəlɪŋ	v. 弄皱, 使凌乱( rumple的现在分词 )
 rumply	10	'rʌmpli	a. 弄皱的, 弄乱的, 压皱的
 rumpole	9		[人名] 朗波尔
 rumpot	10	'rʌmpɔt	n. 酒徒, 醉汉
-rumps	10	rʌmps	n. （兽的）臀部( rump的复数形式 ); 残余部分; 牛臀肉; 余党
+rumps	6	rʌmps	n. （兽的）臀部( rump的复数形式 ); 残余部分; 牛臀肉; 余党
 rumpty	10	'rʌmpti	a. & n.<废><澳新俚>极好的(东西)(亦作 rumptydooler)
 rumpus	8	'rʌmpәs	n. 喧闹, 吵闹
 rumrunner	10	'rʌmrʌnә	n. 酒类走私贩
 rumrunning	10	'rʌm,rʌniŋ	n. & adj.<美>酒类走私(的)
-rums	10	rʌmz	n. （用甘蔗酿造的）酒, 朗姆酒( rum的复数形式 )
+rums	5	rʌmz	n. （用甘蔗酿造的）酒, 朗姆酒( rum的复数形式 )
 rumshop	10	'rʌmʃɔp	n. <美口>酒店, 酒吧间
 run	1	rʌn	n. 跑, 赛跑, 奔跑, 奔跑的路程, 趋向, 流出, 运转时间, 连续	vi. 跑, 奔跑, 跑步, 赛跑, 竞赛, 行驶, 运转, 进行, 蔓延	vt. 使跑, 参赛, 追究, 驾驶, 开动, 管理, 经营, 使流出, 运行	a. 熔化的, 融化的, 浇铸的
 run a business	1		管理企业
@@ -9300,7 +9300,7 @@ run out of	1		用完
 run out on	1		抛弃,遗弃,不再支持
 run over with	1		充满,洋溢着
 run parallel to	3		与…平行,和…同时
-run ragged	5		使极疲惫
+run ragged	4		使极疲惫
 run riot	3		跟错踪迹, 胡闹, 肆无忌惮, 茂盛
 run short of	1		缺少
 run the hazard	4		冒险,冒风险
@@ -9327,11 +9327,11 @@ run-of-the-mine	10	'rʌnәvðә'main	a. 未精选的, 不分质量等级的
 run-on	10	'rʌnɔn, -ɔ:n	n. 不分段的编排	a. 意义连贯的
 run-up	7		n. 前夕, 酝酿期, 准备活动, 涨价
 runabout	8	'rʌnә.baut	n. 敞篷小轿车, 流浪者	a. 流浪的
-runabouts	10	ˈrʌnəˌbaʊts	n. 轻便汽车, 小型单座敞篷车, 流浪者( runabout的复数形式 )
+runabouts	8	ˈrʌnəˌbaʊts	n. 轻便汽车, 小型单座敞篷车, 流浪者( runabout的复数形式 )
 runagate	10	'rʌnә.geit	n. 背叛者, 游荡者, 逃亡者
 runaround	8	'rʌnә.raund	n. 逃避, 回避, 闪避	[医] 浅甲沟炎
 runaway	5	'rʌnә.wei	n. 逃跑, 逃走的人, 逃亡, 压倒性的优胜	a. 逃亡的, 逃走的
-runaways	10	ˈrʌnəˌweɪz	n. （轻而易举的）胜利( runaway的复数形式 )
+runaways	5	ˈrʌnəˌweɪz	n. （轻而易举的）胜利( runaway的复数形式 )
 runcible	10	ˊrʌnsәbl	a. 有三个尖头的[叉子]
 runciman	9		n. (Runciman)人名；(英)朗西曼
 runcinate	10	'rʌnsinit	a. 倒齿状的
@@ -9344,7 +9344,7 @@ rune	6	ru:n	n. 诗歌；古代北欧文字；神秘的记号
 runed	10	ru:nd	a. 刻有北欧古文字的
 runelike	10	'ru:nlaik	a. 像北欧古文字的
 runesmith	10	'ru:n,smiθ	n. 如尼文的学生、作者、译者或破译者
-rung	6	rʌŋ	n. (梯子)踏步, 横档, 轮辐, 粗棍	ring的过去分词
+rung	2	rʌŋ	n. (梯子)踏步, 横档, 轮辐, 粗棍	ring的过去分词
 runic	9	'ru:nik	a. 如尼文字的
 runless	10	'rʌnlis	a. 无得分的
 runlet	10	'rʌnlit	n. 小桶, 小河
@@ -9354,28 +9354,28 @@ runner	4	'rʌnә	n. 跑步者, 赛跑者, 送信人, 走私船, 操作者, 滑�
 runner bean	4	ˈrʌnə bi:n	n. 红花菜豆
 runner-up	7		n. 亚军, 亚军队	[经] (拍卖时)高喊货价的人
 runnerless	10	'rʌnәlis	a. (尤指高山草莓等)无长匐茎的
-runnier	10	ˈrʌni:ə	a. 流鼻涕的, 流泪的, 流水的( runny的比较级 )
-running	3	'rʌniŋ	n. 赛跑, 流出, 运转	a. 流动的, 跑着的, 连续的
-running away	3	ˈrʌnɪŋ əˈwei	跑火
-running back	3	ˈrʌnɪŋ bæk	（美式足球）跑卫
-running board	3	ˈrʌnɪŋ bɔ:d	外走廊
+runnier	7	ˈrʌni:ə	a. 流鼻涕的, 流泪的, 流水的( runny的比较级 )
+running	1	'rʌniŋ	n. 赛跑, 流出, 运转	a. 流动的, 跑着的, 连续的
+running away	1	ˈrʌnɪŋ əˈwei	跑火
+running back	1	ˈrʌnɪŋ bæk	（美式足球）跑卫
+running board	1	ˈrʌnɪŋ bɔ:d	外走廊
 running commentary	4	ˈrʌnɪŋ ˈkɔmentəri	n. 当场连续评述
-running dog	3	ˈrʌnɪŋ dɔɡ	波形卷涡饰; 走狗
-running game	3	ˈrʌnɪŋ ɡeim	快攻打法
-running hand	3	ˈrʌnɪŋ hænd	草书; 草写; 草体
+running dog	1	ˈrʌnɪŋ dɔɡ	波形卷涡饰; 走狗
+running game	1	ˈrʌnɪŋ ɡeim	快攻打法
+running hand	1	ˈrʌnɪŋ hænd	草书; 草写; 草体
 running headline	3		=running head
-running in	3	ˈrʌnɪŋ in	磨合，试转
+running in	1	ˈrʌnɪŋ in	磨合，试转
 running knot	4	ˈrʌnɪŋ nɔt	n. 活结
 running mate	3	ˈrʌnɪŋ meit	n. <美>（竞选副总统的）竞选伙伴, 竞选搭档; 领跑马
-running order	3	ˈrʌnɪŋ ˈɔ:də	动作次序
-running out	3	ˈrʌnɪŋ aut	漏炉，超差
-running shoe	3	ˈrʌnɪŋ ʃu:	架模靴
+running order	1	ˈrʌnɪŋ ˈɔ:də	动作次序
+running out	1	ˈrʌnɪŋ aut	漏炉，超差
+running shoe	2	ˈrʌnɪŋ ʃu:	架模靴
 running sore	4	ˈrʌnɪŋ sɔ:	n. 化脓处
-running start	3	ˈrʌnɪŋ stɑ:t	良好的开端
+running start	1	ˈrʌnɪŋ stɑ:t	良好的开端
 running stitch	4		平伏针迹
-running title	3	ˈrʌnɪŋ ˈtaitl	栏外标题, 页头书名（出现于每页顶端的书名）
-running total	3		流水式总计；流水账总数
-running water	3		自来水
+running title	1	ˈrʌnɪŋ ˈtaitl	栏外标题, 页头书名（出现于每页顶端的书名）
+running total	1		流水式总计；流水账总数
+running water	1		自来水
 running-board	10	'rʌnɪŋb'ɔ:d	n. （汽车等车辆的）脚踏板
 runny	7	'rʌni	a. 松软的, 水分过多的, 流鼻涕的
 runnymede	9	'rʌnimi:d	n. 兰尼米德（英国地名）
@@ -9389,12 +9389,12 @@ runproof	10	'rʌnpru:f	a. 防抽丝的, 不会渗化的
 runrig	10	'rʌnri^	n. <苏格兰> =rundale
 runt	8	rʌnt	n. 小种牛, 小家畜, 大种家鸽
 runtish	10	'rʌntiʃ	a. 发育不良的, 矮小的
-runts	10	rʌnts	n. 发育不全的矮小动物, 矮子( runt的复数形式 )
+runts	8	rʌnts	n. 发育不全的矮小动物, 矮子( runt的复数形式 )
 runty	9	'rʌnti	a. 身材短小的, 矮小的
 runway	4	'rʌnwei	n. 跑道, 河床, 过道	[化] 单轨架空道; 吊车道
-runways	10	ˈrʌnweiz	n. （机场的）跑道( runway的复数形式 )
+runways	4	ˈrʌnweiz	n. （机场的）跑道( runway的复数形式 )
 rupee	8	ru:'pi:	n. 卢比(印、巴等国货币单位)
-rupees	10	ru:ˈpi:z	n. （印度、巴基斯坦、斯里兰卡等国的货币单位）卢比( rupee的复数形式 )
+rupees	8	ru:ˈpi:z	n. （印度、巴基斯坦、斯里兰卡等国的货币单位）卢比( rupee的复数形式 )
 rupert	5	'ru:pət	n. 鲁珀特（男子名）
 rupestrian	10	ru:'pestriәn	a. 由石头构成的, 在岩石上发现的
 rupestrine	10	ru:'pestrin	a. 生长在岩石上的, 生长(居住)在岩石丛中的
@@ -9403,9 +9403,9 @@ rupicoline	10	ru:'pikәlain,-lin	a. 生长在岩石上的, 生长(居住)在岩�
 rupicolous	10	ru:'pikәlәs	a. 生长在岩石丛中的
 rupp	10	ru:p	n. (Rupp)人名；(英、德、意、匈、瑞典)鲁普	abbr. 柬埔寨皇家金边大学（Royal University of Phnom Penh in Cambodia）
 rupture	6	'rʌptʃә	n. 破裂, 断裂, 裂开, 决裂, 不和	v. (使)破裂
-ruptured	7		a. 破裂的
-ruptures	10	ˈrʌptʃəz	n. （体内组织等的）断裂( rupture的名词复数 ); 爆裂; 疝气	v. （使）破裂( rupture的第三人称单数 ); （使体内组织等）断裂; 使（友好关系）破裂; 使绝交
-rupturing	10	ˈrʌptʃərɪŋ	v. （使）破裂( rupture的现在分词 ); （使体内组织等）断裂; 使（友好关系）破裂; 使绝交
+ruptured	6		a. 破裂的
+ruptures	6	ˈrʌptʃəz	n. （体内组织等的）断裂( rupture的名词复数 ); 爆裂; 疝气	v. （使）破裂( rupture的第三人称单数 ); （使体内组织等）断裂; 使（友好关系）破裂; 使绝交
+rupturing	6	ˈrʌptʃərɪŋ	v. （使）破裂( rupture的现在分词 ); （使体内组织等）断裂; 使（友好关系）破裂; 使绝交
 rural	2	'ruәrәl	a. 乡下的, 田园的, 乡村风味的	[法] 农村的, 乡村的, 有关农业的
 rural area	2	ˈruərəl ˈɛəriə	n. 农村（地区）
 rural dean	3	ˈruərəl di:n	n. 乡村教区司铎
@@ -9427,7 +9427,7 @@ rurik	10	'ruərik	留里克(?～879)，诺夫哥罗德城主(862)和俄国留里
 rurp	10	r\\\\:p	n. (登山用的)钩状小钢锥
 rusalka	10	ru:'sɑ:lkә	n. (俄国神话)水泽仙女
 ruse	7	ru:z	n. 计策, 谋略, 诡计	[法] 诡计, 计策
-ruses	10	ru:siz	n. 诡计, 计策( ruse的复数形式 )
+ruses	7	ru:siz	n. 诡计, 计策( ruse的复数形式 )	n. 计策, 谋略, 诡计	[法] 诡计, 计策
 rush	2	rʌʃ	n. 匆促, 冲进, 急流, 灯心草	vi. 冲, 奔, 闯, 赶紧, 匆促行事, 涌现	vt. 使冲, 匆忙地做, 突袭, 飞跃, 用灯心草做	a. 紧急的
 rush at	2		冲向
 rush candle	3		灯芯草蜡烛, 微光, 无足轻重的人
@@ -9448,10 +9448,10 @@ rush transport	2		抢运,赶运
 rush upon	2		朝…扑过去,袭击…
 rushbearing	10	'rʌʃ,beәriθ	n. 灯草节(旧时英格兰北部地区每年纪念教堂落成的节日)
 rushdie	6		拉什迪
-rushed	8		a. 匆忙的；贸然的
+rushed	2		a. 匆忙的；贸然的
 rushee	10	rʌ'ʃi:	n. (用开舞会等方式)准备被拉进大学生联谊会的对象
 rusher	7	'rʌʃə	[体]猛攻运动员
-rushing	6	'rʌʃiŋ	a. 急流的；旺盛的
+rushing	2	'rʌʃiŋ	a. 急流的；旺盛的
 rushingly	10	'rʌʃɪŋlɪ	adv. 急流地, 旺盛地
 rushlight	10	'rʌʃlait	n. 灯芯草蜡烛, 微不足道的人物
 rushlike	10	'rʌʃlaik	a. 像灯心草的
@@ -9461,7 +9461,7 @@ rushy	10	'rʌʃi	a. 长满灯心草的
 rusine	10	'ru:sain, -sin	antler 似黑鹿角的鹿角
 rusk	8	rʌsk	n. 面包干
 ruskin	6		n. 罗斯金（姓氏）
-rusks	10	rʌsks	n. 甜面包干, 一片甜面包干( rusk的复数形式 )
+rusks	8	rʌsks	n. 甜面包干, 一片甜面包干( rusk的复数形式 )
 russ	7	rʌs, ru:s, rjs	a. 俄国的；俄国人的；俄国语的
 russel	8		拉塞尔（男子名）
 russell	3	'rʌsәl	n. 拉塞尔（英国工程师, 整流器发明人）
@@ -9475,12 +9475,12 @@ russety	10	'rʌsiti	a. 枯叶色的, 红褐色的
 russia	3	'rʌʃә	n. 俄国, 俄罗斯	[法] 俄罗斯, 苏联
 russian	2	'rʌʃәn	n. 俄国人, 俄语	a. 俄国的, 俄语的
 russian blue	2		淡蓝色；浅蓝色
-russian dressing	4		俄式调味酱
+russian dressing	2		俄式调味酱
 russian federation	3		n. 俄罗斯联邦/俄罗斯
 russian olive	4		沙枣
 russian orthodox	4		俄罗斯东正教
 russian salad	3		n. 俄罗斯蔬菜沙拉
-russians	10	ˈrʌʃənz	n. 俄国人, 俄罗斯人, 俄语( Russian的复数形式 )
+russians	2	ˈrʌʃənz	n. 俄国人, 俄罗斯人, 俄语( Russian的复数形式 )
 russification	10	,rʌsifi'keiʃən	n. 俄罗斯化
 russo	9		拉索（人名）
 russo-japanese	10	'rʌsəu,dʒæpə'ni:z	adj. 与俄国和日本有关系的；俄日之间的
@@ -9490,7 +9490,7 @@ rust-eaten	10	'rʌst'i:tn	锈蚀
 rust-proof	10	'rʌstpr'u:f	adj. 经防锈处理的，不锈的
 rust-proofing	10	'rʌstpr'u:fɪŋ	抗锈
 rust-resistant	10	'rʌstri'zistənt	a. [植物病理学]抗锈病的; （金属）抗锈的, 不锈的
-rusted	6	rʌstid	v. （使）生锈( rust的过去式和过去分词 )
+rusted	5	rʌstid	v. （使）生锈( rust的过去式和过去分词 )
 rustic	5	'rʌstik	n. 乡下人, 乡巴佬	a. 乡村的, 纯朴的, 手工粗糙的
 rustical	10	'rʌstikәl	a. & n.<古> =rustic
 rustically	10	'rʌstikli	adv. 乡土气地, 朴素地, 不事修饰地
@@ -9502,17 +9502,17 @@ rustication	10	.rʌsti'keiʃәn	n. 乡村生活, 驱逐到乡下, 暂时停学
 rusticism	10	'rʌstisizәm	n. 乡土用语, 乡土行为
 rusticity	9	rʌs'tisiti	n. 乡村式, 田园生活, 质朴
 rusticize	10	'rʌstisaiz	v. 使乡下化, 使乡土化
-rustier	10	ˈrʌsti:ə	a. 生锈的( rusty的比较级 ); 荒疏的
+rustier	5	ˈrʌsti:ə	a. 生锈的( rusty的比较级 ); 荒疏的	a. 生锈的, 腐蚀的, 生疏的, 顽固的, 腐烂的	[医] 锈色的
 rustily	10	'rʌstili	adv. 锈蚀地, 声音沙哑地
 rustiness	10	'rʌstinis	n. 生锈, 声音沙哑
-rusting	8	'rʌstiŋ	n. 生锈；锈蚀
+rusting	5	'rʌstiŋ	n. 生锈；锈蚀
 rustle	6	'rʌsl	n. 沙沙声, 瑟瑟声, 飒飒声, 急忙	vi. 发出沙沙声	vt. 使飒飒作响
-rustled	10	ˈrʌsld	v. 发出沙沙的声音( rustle的过去式和过去分词 )
+rustled	6	ˈrʌsld	v. 发出沙沙的声音( rustle的过去式和过去分词 )
 rustler	8	'rʌslә	n. 活跃分子, 偷家畜贼
-rustlers	10	ˈrʌsləz	n. <美><口>积极分子( rustler的复数形式 ); 活跃的人; 偷牛贼; 盗马贼
-rustles	10	ˈrʌslz	n. 发出沙沙的声音( rustle的名词复数 )	v. 发出沙沙的声音( rustle的第三人称单数 )
+rustlers	8	ˈrʌsləz	n. <美><口>积极分子( rustler的复数形式 ); 活跃的人; 偷牛贼; 盗马贼
+rustles	6	ˈrʌslz	n. 发出沙沙的声音( rustle的名词复数 )	v. 发出沙沙的声音( rustle的第三人称单数 )
 rustless	10	'rʌstlis	a. 无锈的, 不生锈的	[机] 不锈的, 无锈的
-rustling	7	'rʌsliθ	n. 沙沙声, 瑟瑟声
+rustling	6	'rʌsliθ	n. 沙沙声, 瑟瑟声
 ruston	9		n. (Ruston)人名；(英)拉斯顿
 rustproof	9	'rʌstpru:f	a. 不锈的	[机] 不锈, 防锈的
 rustproofed	10	'rʌs(t)pruːf	a. 防锈的；不锈的	vt. 使抗锈
@@ -9536,11 +9536,11 @@ ruthven	8		n. (Ruthven)人名；(英)鲁思文
 rutilant	10	'ru:tilәnt	a. 发红色火光的,闪光的,发亮的
 rutile	10	'ru:ti:l	n. 金红石	[化] 金红石
 rutland	7	'rʌtlәnd(ʃiә(r))	拉特兰郡[英国英格兰原郡名]
-ruts	10	rʌts	n. 车辙( rut的名词复数 ); 犁沟; 常规; 老规矩
-rutted	7	'rʌtid	a. 有车辙的
+ruts	6	rʌts	n. 车辙( rut的名词复数 ); 犁沟; 常规; 老规矩
+rutted	6	'rʌtid	a. 有车辙的
 rutter	8	'rʌtә(r)	n. <美><加拿大>开辙犁
 ruttier	10	'rʌti	a. rutty（有车辙的；多车辙的）的变形
-rutting	9		[医] 动物动情, 动物交尾欲
+rutting	6		[医] 动物动情, 动物交尾欲
 ruttish	10	'rʌtiʃ	a. 春情的, 好色的	[法] 淫乱的, 好色的
 rutty	10	'rʌti	a. 遍地车辙的
 ruud	9		n. (Ruud)人名；(荷)吕德；(英、瑞典)鲁德

@@ -222,7 +222,7 @@ xerospore	10	'ziәrәspɔ:	干孢子
 xerothermic	10	,ziәrә'θә:mik	a. 干热的, 适于干热环境的
 xerotic	10	zi'rɔtik	a. 干燥病的, 有干燥特征的
 xerox	7	'ziәrɒks	v. 静电复印
-xeroxed	8		v. 复印, 影印( Xerox的过去式和过去分词 )
+xeroxed	7		v. 复印, 影印( Xerox的过去式和过去分词 )
 xerxes	8		n. 薛西斯；赛瑟斯（波斯王）
 ]=])
 B("xh", [=[
@@ -241,7 +241,7 @@ xiphiplastron	10	,zifi'plæstrәn	剑腹甲
 xiphisterna	10	,zifi'stə:nə	n. 剑胸骨( xiphisternum的名词复数 ); [医]剑突, 剑胸骨
 xiphoid	10	'zifɒid	n. 剑突	a. 剑状的
 xiphosuran	10	,zifә'sjjәrәn,,zai-	n. 剑尾目动物	a. 剑尾目动物的
-xis	10	'zɪs	abbr. xenon infrared searchlight 氙红外探照灯
+xis	5	'zɪs	abbr. xenon infrared searchlight 氙红外探照灯
 xiv	6		num. 罗马数字 14
 xix	9		num. 罗马数字 19
 ]=])
@@ -318,7 +318,7 @@ xylophage	10	'zailәfeidʒ	[罕]食木虫
 xylophagous	10	zai'lɒfәgәs	a. 食木的, 蚀木的, 蛀木的
 xylophilous	10	zai'lɔfilәs	a. 喜木的,适木的,木生的
 xylophone	8	'zailәfәun	n. 木琴
-xylophones	10	ˈzaɪləˌfəʊnz	n. 木琴( xylophone的复数形式 )
+xylophones	8	ˈzaɪləˌfəʊnz	n. 木琴( xylophone的复数形式 )	n. 木琴
 xylophonist	10	'zailәfәunist	n. 木琴演奏员
 xylopine	10	'zailәpain	木番荔枝碱
 xylopinine	10	,zai'lɔpini:n	(=l-norcoralydine)番荔枝宁
