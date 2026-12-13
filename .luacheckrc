@@ -66,5 +66,5 @@ files["ci/wow_stubs.lua"] = { allow_defined_top = true, globals = {
 } }
 files["tests/**"] = {
     globals = { "issecretvalue", "C_NamePlate", "InputUtil", "SmartNavigation", "GameTooltip", "Minimap" },
-    read_globals = { "Stub", "WowDictOptionsWindow", "WowDictMinimapButton" },
+    read_globals = { "Stub", "WowDictOptionsWindow", "WowDictMinimapButton", "WowDictLookupFrame" },
 }

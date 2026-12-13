@@ -188,3 +188,20 @@ for _, kind in ipairs({ "Normal", "Pushed", "Highlight" }) do
     Object["Set" .. kind .. "Texture"] = function(self) self["_" .. kind] = self["_" .. kind] or self:CreateTexture() end
     Object["Get" .. kind .. "Texture"] = function(self) return self["_" .. kind] end
 end
+function Object:SetAtlas(a) self._atlas = a end
+function Object:GetAtlas() return self._atlas end
+function Object:SetNormalAtlas(a) self:SetNormalTexture(); self._Normal._atlas = a end
+function Object:SetPushedAtlas(a) self:SetPushedTexture(); self._Pushed._atlas = a end
+function Object:GetSize() return self._w or 0, self._h or 0 end
+-- Red-button clients: the close button template carries the 128-redbutton-exit atlas.
+local createFrame = CreateFrame
+function CreateFrame(kind, name, parent, template)
+    local o = createFrame(kind, name, parent, template)
+    if template == "UIPanelCloseButton" and Stub.closeAtlas then
+        o:SetSize(24, 24)
+        o:SetNormalAtlas(Stub.closeAtlas)
+        o:SetPushedAtlas(Stub.closeAtlas .. "-pressed")
+    end
+    return o
+end
+Stub.closeAtlas = "128-RedButton-Exit"

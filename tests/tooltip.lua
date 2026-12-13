@@ -96,6 +96,9 @@ T.test("lookup window: prefix suggestions, details and reverse search", function
     T.eq(#results, 0)
     T.contains(detail, ns.T.NO_RESULTS)
     T.ok(ns.Lookup.IsShown())
+    local gear = WowDictLookupFrame.settingsButton
+    T.eq(gear:GetNormalTexture():GetAtlas(), "128-RedButton-Exit", "same art as the close button")
+    T.eq(gear:GetWidth(), 24, "same size as the close button")
     ns.Lookup.Toggle()
     T.ok(not ns.Lookup.IsShown())
 end)

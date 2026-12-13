@@ -89,22 +89,49 @@ local function create()
     local close = CreateFrame("Button", nil, f, "UIPanelCloseButton")
     close:SetPoint("TOPRIGHT", 0, 0)
 
-    -- A square standard red button (same style as the close button) with the
-    -- quest log's yellow settings gear on it; the atlas exists on every client.
+    -- Settings button that looks like the close button with a yellow gear.
+    -- Red-button clients (Retail, Forever, recent Classic) have no blank square
+    -- red button atlas, so reuse the close button's art at its exact size and
+    -- hide the X under the red button's center slice (same height and gold
+    -- top/bottom edges). Other clients get a square standard button.
     local GEAR_ATLAS = "questlog-icon-setting"
-    local settings = CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
-    local size = 22
-    settings:SetSize(size, size)
-    settings:SetPoint("RIGHT", close, "LEFT", -2, 0)
-    settings:SetText("")
-    local gear = settings:CreateTexture(nil, "OVERLAY")
+    local closeTex = close.GetNormalTexture and close:GetNormalTexture()
+    local closeAtlas = closeTex and closeTex.GetAtlas and closeTex:GetAtlas()
+    local redStyle = type(closeAtlas) == "string" and closeAtlas:lower():find("redbutton%-exit") ~= nil
+    local settings
+    if redStyle then
+        settings = CreateFrame("Button", nil, f)
+        settings:SetSize(close:GetSize())
+        settings:SetNormalAtlas(closeAtlas)
+        local pushedTex = close:GetPushedTexture()
+        settings:SetPushedAtlas(pushedTex and pushedTex:GetAtlas() or closeAtlas)
+        -- Soft highlight: the close button's own highlight art may include the X.
+        local hl = settings:CreateTexture(nil, "HIGHLIGHT")
+        hl:SetPoint("TOPLEFT", 3, -3)
+        hl:SetPoint("BOTTOMRIGHT", -3, 3)
+        hl:SetColorTexture(1, 1, 1, 0.15)
+        local cover = settings:CreateTexture(nil, "OVERLAY", nil, 1)
+        cover:SetAtlas("_128-redbutton-center")
+        local w = settings:GetWidth()
+        cover:SetPoint("TOPLEFT", w * 0.2, 0)
+        cover:SetPoint("BOTTOMRIGHT", -w * 0.2, 0)
+        settings:HookScript("OnMouseDown", function() cover:SetAtlas("_128-redbutton-center-pressed") end)
+        settings:HookScript("OnMouseUp", function() cover:SetAtlas("_128-redbutton-center") end)
+    else
+        settings = CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
+        settings:SetSize(22, 22)
+        settings:SetText("")
+    end
+    settings:SetPoint("RIGHT", close, "LEFT", redStyle and 0 or -2, 0)
+    local size = settings:GetHeight()
+    local gear = settings:CreateTexture(nil, "OVERLAY", nil, 2)
     if C_Texture and C_Texture.GetAtlasInfo and C_Texture.GetAtlasInfo(GEAR_ATLAS) then
         gear:SetAtlas(GEAR_ATLAS)
     else
         gear:SetTexture("Interface\\Icons\\INV_Misc_Gear_01")
         gear:SetTexCoord(0.08, 0.92, 0.08, 0.92)
     end
-    gear:SetSize(size * 0.55, size * 0.55)
+    gear:SetSize(size * 0.5, size * 0.5)
     gear:SetPoint("CENTER")
     settings:HookScript("OnMouseDown", function() gear:SetPoint("CENTER", 1, -1) end)
     settings:HookScript("OnMouseUp", function() gear:SetPoint("CENTER") end)
