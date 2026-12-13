@@ -60,19 +60,29 @@ local function cursorIn(obj, cx, cy)
     return contains(obj, cx / s, cy / s)
 end
 
+-- How many frame levels below a frame that does not contain the cursor are
+-- still searched: text often overflows its parent (quest tracker lines).
+local MAX_OUTSIDE = 2
+
 -- Collects visible FontStrings under the cursor below frame (depth-first,
 -- topmost children first) into out.
-local function collect(frame, cx, cy, out, depth, budget)
+local function collect(frame, cx, cy, out, depth, budget, outside)
     if budget.n <= 0 or depth > MAX_DEPTH then return end
     budget.n = budget.n - 1
     if forbidden(frame) or not frame:IsVisible() then return end
+    outside = outside or 0
     local w = frame:GetWidth()
     if w and not Hit.IsSecret(w) and w > 0 and not cursorIn(frame, cx, cy) then
-        return
+        -- Children of clipping frames cannot show outside them.
+        if outside >= MAX_OUTSIDE or (frame.DoesClipChildren and frame:DoesClipChildren())
+            or frame:GetObjectType() == "ScrollFrame" then
+            return
+        end
+        outside = outside + 1
     end
     local children = { frame:GetChildren() }
     for i = #children, 1, -1 do
-        collect(children[i], cx, cy, out, depth + 1, budget)
+        collect(children[i], cx, cy, out, depth + 1, budget, outside)
     end
     local regions = { frame:GetRegions() }
     for i = #regions, 1, -1 do
@@ -82,6 +92,26 @@ local function collect(frame, cx, cy, out, depth, budget)
             out[#out + 1] = r
         end
     end
+end
+
+-- Every visible FontString under the cursor below UIParent, ignoring frame
+-- bounds. Slow; only for /wd debug.
+function Sources.AllFontStringsAt(cx, cy)
+    local out = {}
+    local budget = 20000
+    local function walk(f)
+        budget = budget - 1
+        if budget <= 0 or forbidden(f) or not f:IsVisible() then return end
+        for _, c in ipairs({ f:GetChildren() }) do walk(c) end
+        for _, r in ipairs({ f:GetRegions() }) do
+            if r.GetObjectType and r:GetObjectType() == "FontString" and not forbidden(r)
+                and r:IsVisible() and cursorIn(r, cx, cy) then
+                out[#out + 1] = r
+            end
+        end
+    end
+    walk(UIParent)
+    return out
 end
 
 local function mouseFoci()
@@ -177,17 +207,19 @@ local SKIP = { WowDictPopup = true, WowDictHighlight = true }
 function Sources.ScanTopLevel(cx, cy, enabled, seen)
     local top = {}
     for _, f in ipairs({ UIParent:GetChildren() }) do
-        if not (seen and seen[f]) and not forbidden(f) and f:IsVisible() and cursorIn(f, cx, cy) then
+        if not (seen and seen[f]) and not forbidden(f) and f:IsVisible() then
             local name = safeName(f)
             if not (name and SKIP[name]) then
                 top[#top + 1] = f
             end
         end
     end
+    -- Frames containing the cursor first, then by strata and level; the
+    -- others are still searched because their text may overflow them.
     local function rank(f)
         local s = f.GetFrameStrata and STRATA[f:GetFrameStrata()] or 3
         local l = f.GetFrameLevel and f:GetFrameLevel() or 0
-        return s * 100000 + (tonumber(l) or 0)
+        return (cursorIn(f, cx, cy) and 1e7 or 0) + s * 100000 + (tonumber(l) or 0)
     end
     table.sort(top, function(a, b) return rank(a) > rank(b) end)
     for _, f in ipairs(top) do

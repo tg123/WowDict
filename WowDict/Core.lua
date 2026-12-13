@@ -291,6 +291,22 @@ local function debugReport()
     else
         ns.Print("hit=nil")
     end
+    -- Every text under the cursor, regardless of frame bounds, and whether the
+    -- word engine finds a word in it.
+    local okAll, all = pcall(Sources.AllFontStringsAt, cx, cy)
+    if okAll then
+        for i = 1, math.min(#all, 5) do
+            local fs = all[i]
+            local parent = fs:GetParent()
+            local pname = parent and parent.GetName and parent:GetName() or "?"
+            local t = fs:GetText()
+            local okHit, h = pcall(ns.Hit.FromFontString, fs, cx, cy)
+            ns.Print(("text[%d] parent=%s word=%s text=%s"):format(i, tostring(pname),
+                okHit and h and h.tokens[h.index].text or (okHit and "nil" or tostring(h)),
+                type(t) == "string" and t:sub(1, 40) or tostring(t)))
+        end
+        ns.Print(("texts under cursor: %d"):format(#all))
+    end
 end
 
 function ns.Debug()

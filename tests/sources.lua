@@ -56,6 +56,27 @@ T.test("sources: text is found by geometry when there is no mouse focus", functi
     f:Hide()
 end)
 
+T.test("sources: text overflowing its frame is still found", function()
+    -- Quest tracker style: the line frame is narrower than its text.
+    local tracker = Stub.Place(Stub.New("Frame", "TrackerTest", UIParent), 1200, 700, 300, 100)
+    local line = Stub.Place(Stub.New("Frame", nil, tracker), 1200, 690, 40, 12)
+    local fs = line:CreateFontString()
+    fs:SetFont("x", 10, "")
+    fs:SetJustifyH("LEFT")
+    fs:SetJustifyV("TOP")
+    fs:SetText("Young Nightsaber slain")
+    Stub.Place(fs, 1200, 690, 200, 12)
+    Stub.foci = { tracker }
+    local hit = Sources.FindAt(1240, 685, {}) -- x 40..85 = "Nightsaber", outside the line frame
+    T.ok(hit, "found")
+    T.eq(hit.tokens[hit.index].text, "Nightsaber")
+    Stub.foci = {}
+    hit = Sources.FindAt(1240, 685, {})
+    T.ok(hit, "found without focus too")
+    T.eq(#Sources.AllFontStringsAt(1240, 685) >= 1, true)
+    tracker:Hide()
+end)
+
 T.test("sources: forbidden frames are skipped", function()
     local f = textFrame(nil, nil, "hidden words", 0, 300, 200, 20)
     f._forbidden = true
