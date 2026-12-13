@@ -71,6 +71,36 @@ local function build(panel)
     place(checkbox(panel, T.OPT_PHONETIC, function() return db().phonetic end, function(v) db().phonetic = v end))
     place(checkbox(panel, T.OPT_PRELOAD, function() return db().preload end, function(v) db().preload = v end))
 
+    heading(T.OPT_PACKS)
+    for _, p in ipairs(ns.Packs.ForSource(ns.SourceLanguage())) do
+        local text = (T.PACK_KINDS[p.kind] or p.id) .. "  (" .. ns.Locale.LanguageName(p.source) .. " → "
+            .. ns.Locale.LanguageName(p.target) .. ")"
+        place(checkbox(panel, text, function() return not db().disabledPacks[p.id] end,
+            function(v) ns.SetPackEnabled(p.id, v) end), 32)
+    end
+
+    -- Difficulty: - / + buttons work on every client (slider templates differ).
+    local levelLabel = label(panel, "")
+    local function refreshLevel() levelLabel:SetText(T.OPT_LEVEL:format(db().minLevel)) end
+    for idx, delta in ipairs({ -1, 1 }) do
+        local b = CreateFrame("Button", nil, panel, "UIPanelButtonTemplate")
+        b:SetSize(24, 20)
+        b:SetText(delta < 0 and "-" or "+")
+        b:SetPoint("TOPLEFT", 32 + (idx - 1) * 28, y)
+        b:SetScript("OnClick", function()
+            ns.SetMinLevel(db().minLevel + delta)
+            refreshLevel()
+        end)
+    end
+    levelLabel:SetPoint("TOPLEFT", 92, y - 3)
+    panel:HookScript("OnShow", refreshLevel)
+    refreshLevel()
+    y = y - 24
+    local note = label(panel, T.OPT_LEVEL_NOTE)
+    note:SetTextColor(0.7, 0.7, 0.7)
+    note:SetWidth(520)
+    place(note, 32)
+
     heading(T.OPT_MODIFIER)
     local mods = {}
     for _, m in ipairs(ns.MODIFIERS) do

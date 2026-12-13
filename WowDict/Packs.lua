@@ -88,14 +88,14 @@ function Packs.Targets(source)
     return out
 end
 
--- Loads every pack for source -> target. Returns the active list and a table
--- of id -> failure reason.
-function Packs.Activate(source, target)
+-- Loads every enabled pack for source -> target. disabled: id -> true.
+-- Returns the active list and a table of id -> failure reason.
+function Packs.Activate(source, target, disabled)
     local load = api("LoadAddOn")
     local failed = {}
     active = {}
     for _, p in ipairs(Packs.All()) do
-        if p.source == source and p.target == target then
+        if p.source == source and p.target == target and not (disabled and disabled[p.id]) then
             if not p.loaded and p.installed and load then
                 local ok, reason = load(p.id)
                 if not ok and not p.loaded then failed[p.id] = reason or "UNKNOWN" end
@@ -105,6 +105,15 @@ function Packs.Activate(source, target)
     end
     if ns.Dict then ns.Dict.ClearCache() end
     return active, failed
+end
+
+-- Packs for a source language (enabled or not), for the settings list.
+function Packs.ForSource(source)
+    local out = {}
+    for _, p in ipairs(Packs.All()) do
+        if p.source == source then out[#out + 1] = p end
+    end
+    return out
 end
 
 function Packs.Active()

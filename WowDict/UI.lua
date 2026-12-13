@@ -84,6 +84,9 @@ function UI.FormatEntry(entry, headword, db)
     if db.phonetic ~= false and entry.phonetic then
         head = head .. "  " .. GREY .. "[" .. escape(entry.phonetic) .. "]|r"
     end
+    if entry.level and not entry.coined then
+        head = head .. "  " .. GREY .. T.LEVEL:format(entry.level) .. "|r"
+    end
     lines[1] = head
     if entry.official then
         local kind = T.KINDS[entry.officialKind] or T.KINDS.w
@@ -276,16 +279,22 @@ function UI.StepReader(delta, db)
     local f = reader
     if not (f and f:IsShown() and f.tokens and #f.tokens > 0) then return false end
     local n = #f.tokens
-    if f.pos < 1 then
-        f.pos = delta > 0 and 1 or n
-    else
-        f.pos = ((f.pos - 1 + delta) % n) + 1
+    local minLevel = db and db.minLevel
+    -- Step, skipping words below the difficulty setting (at most one lap).
+    local entry, i, j, tok
+    for _ = 1, n do
+        if f.pos < 1 then
+            f.pos = delta > 0 and 1 or n
+        else
+            f.pos = ((f.pos - 1 + delta) % n) + 1
+        end
+        tok = f.tokens[f.pos]
+        entry, i, j = Dict.LookupAt(tok.words, tok.index)
+        if not entry or Dict.PassesLevel(entry, minLevel) then break end
     end
     renderReader(f)
-    local tok = f.tokens[f.pos]
-    local entry, i, j = Dict.LookupAt(tok.words, tok.index)
     local text
-    if entry then
+    if entry and Dict.PassesLevel(entry, minLevel) then
         text = UI.FormatEntry(entry, table.concat(tok.words, " ", i, j), db)
     else
         text = UI.FormatNotFound(tok.text)

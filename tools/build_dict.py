@@ -8,7 +8,8 @@ Usage:
 Without --csv the script downloads ecdict.csv into tools/.cache/.
 See tools/pack.py for the pack format. Lines:
 
-    key \t phonetic \t definition line 1 \t definition line 2 ...
+    key \t level \t phonetic \t definition line 1 \t definition line 2 ...
+    (level: 1 = most common .. 10 = rarest)
     key \t @lemma                       (irregular inflection redirect)
 
 Keys are lowercase.
@@ -156,6 +157,25 @@ def score(row):
     return (collins + oxford * 3, -min(frq, bnc))
 
 
+# Difficulty level 1 (most common) .. 10 (rarest), from the best of the
+# COCA (frq) and BNC frequency ranks. Upper rank bound for levels 1..9.
+LEVEL_RANKS = [1000, 2000, 4000, 7000, 11000, 16000, 24000, 35000, 60000]
+
+
+def word_level(row):
+    rank = min(to_int(row["frq"]) or 10 ** 7, to_int(row["bnc"]) or 10 ** 7)
+    for level, bound in enumerate(LEVEL_RANKS, 1):
+        if rank <= bound:
+            return level
+    if to_int(row["oxford"]) or to_int(row["collins"]) >= 3:
+        return 5
+    if to_int(row["collins"]):
+        return 7
+    if row["tag"].strip():
+        return 8  # exam vocabulary lists only
+    return 10
+
+
 def clean_line(line):
     line = line.strip().replace("\t", " ").replace("\r", "")
     # Private-use code points in ECDICT are lost glyphs from old sources.
@@ -225,7 +245,7 @@ def build(csv_path, out_dir):
         old = entries.get(key)
         if old and old[0] >= rank:
             return
-        entries[key] = (rank, word, clean_phonetic(row["phonetic"]), defs, row["exchange"])
+        entries[key] = (rank, word, clean_phonetic(row["phonetic"]), defs, row["exchange"], word_level(row))
 
     with open(csv_path, encoding="utf-8", newline="") as f:
         for row in csv.DictReader(f):
@@ -250,7 +270,7 @@ def build(csv_path, out_dir):
     print("phrases added: %d" % (len(entries) - before), file=sys.stderr)
 
     redirects = {}
-    for key, (_, _, _, _, exchange) in entries.items():
+    for key, (_, _, _, _, exchange, _) in entries.items():
         if " " in key:
             continue
         for form in parse_exchange(exchange):
@@ -261,9 +281,17 @@ def build(csv_path, out_dir):
                 continue
             redirects[f] = key
 
+    def level_of(key, own):
+        # Phrases have no frequency of their own: use their hardest word.
+        if " " not in key:
+            return own
+        parts = [entries[p][5] for p in key.replace("'", " ").split() if p in entries]
+        return max(parts) if parts else own
+
+    # Line: key \t level \t phonetic \t definitions...
     lines = {}
-    for key, (_, _, phon, defs, _) in entries.items():
-        lines[key] = phon + "\t" + "\t".join(defs)
+    for key, (_, _, phon, defs, _, level) in entries.items():
+        lines[key] = "%d\t%s\t%s" % (level_of(key, level), phon, "\t".join(defs))
     for form, lemma in redirects.items():
         lines[form] = "@" + lemma
 

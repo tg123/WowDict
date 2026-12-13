@@ -65,8 +65,14 @@ local function mergeGeneral(entry, pack, key)
     end
     if not line then return end
     local parts = split(line)
-    entry.phonetic = entry.phonetic or (parts[1] ~= "" and parts[1] or nil)
-    for i = 2, #parts do
+    local first = 1
+    -- Optional difficulty level before the phonetic (1 common .. 10 rare).
+    if parts[1] and parts[1]:find("^%d+$") then
+        entry.level = entry.level or tonumber(parts[1])
+        first = 2
+    end
+    entry.phonetic = entry.phonetic or (parts[first] ~= "" and parts[first] or nil)
+    for i = first + 1, #parts do
         if parts[i] ~= "" then entry.defs[#entry.defs + 1] = parts[i] end
     end
 end
@@ -194,6 +200,15 @@ function Dict.LookupPhrase(text)
     if #words < 2 or #words > 10 then return nil end
     local key = phraseKey(words, 1, #words)
     return key and Dict.Get(key)
+end
+
+-- True when the entry should be shown with the user's difficulty setting:
+-- WoW names/words always pass; general words need level >= minLevel.
+function Dict.PassesLevel(entry, minLevel)
+    if not entry then return false end
+    if not minLevel or minLevel <= 1 then return true end
+    if entry.compound or entry.official or entry.wowWord or entry.wow or entry.coined then return true end
+    return (entry.level or 10) >= minLevel
 end
 
 -- True when any pack is active.

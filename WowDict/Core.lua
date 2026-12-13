@@ -26,7 +26,9 @@ local L = {
         "/wd panel on | off - WoW names next to tooltips",
         "/wd lookup <word> - look up a word (shown in the popup)",
         "/wd pin - copy the current tooltip into the reader window",
+        "/wd level 1-10 - hide English words easier than this (WoW words always shown)",
         "/wd packs - list installed dictionaries",
+        "/wd pack <name> on|off - enable/disable a dictionary",
         "/wd debug - report what is under the mouse after 3 seconds",
     },
 }
@@ -38,6 +40,8 @@ ns.DEFAULTS = {
     phonetic = true,
     preload = true,
     tooltipPanel = true,
+    minLevel = 1, -- general words below this difficulty (1 common .. 10 rare) are not shown
+    disabledPacks = {}, -- pack id -> true
     maxLines = 4,
     source = "AUTO", -- language of the game text; AUTO = client locale
     target = "AUTO", -- translation language; AUTO = zhCN if installed, else first available
@@ -104,7 +108,7 @@ function ns.EnsureDict()
     if activated then return Dict.IsLoaded() end
     activated = true
     local source, target = ns.SourceLanguage(), ns.TargetLanguage()
-    local active, failed = ns.Packs.Activate(source, target)
+    local active, failed = ns.Packs.Activate(source, target, ns.db and ns.db.disabledPacks)
     if not warned then
         warned = true
         for id, reason in pairs(failed) do ns.Print(L.LOAD_FAILED:format(id, tostring(reason))) end
@@ -120,16 +124,35 @@ function ns.ResetDict()
     activated, warned = false, false
 end
 
+-- Turns a dictionary pack on or off right away. A disabled pack is not
+-- loaded at all; turning a loaded pack off frees its memory after /reload.
+function ns.SetPackEnabled(id, on)
+    ns.db.disabledPacks[id] = (not on) or nil
+    ns.ResetDict()
+    ns.EnsureDict()
+end
+
+function ns.SetMinLevel(level)
+    level = math.floor(tonumber(level) or 1)
+    ns.db.minLevel = math.max(1, math.min(10, level))
+    return ns.db.minLevel
+end
+
 -- Lookup for a hit from Sources.FindAt. Returns popup text or nil.
 function ns.DescribeHit(hit, db)
     local words = {}
     for i, t in ipairs(hit.tokens) do words[i] = t.text end
     local entry, i, j = Dict.LookupAt(words, hit.index)
+    local minLevel = db and db.minLevel
+    local filtered = false
+    if entry and not Dict.PassesLevel(entry, minLevel) then
+        entry, filtered = nil, true
+    end
     local parts = {}
     -- Item, spell, zone and NPC names: try the whole line first.
     if hit.source == "tooltip" or hit.source == "nameplate" or (entry == nil) then
         local whole = Dict.LookupPhrase(hit.line)
-        if whole and (not entry or whole.key ~= entry.key) then
+        if whole and Dict.PassesLevel(whole, minLevel) and (not entry or whole.key ~= entry.key) then
             parts[#parts + 1] = UI.FormatEntry(whole, hit.line, db)
         end
     end
@@ -137,6 +160,8 @@ function ns.DescribeHit(hit, db)
         parts[#parts + 1] = UI.FormatEntry(entry, table.concat(words, " ", i, j), db)
     end
     if #parts == 0 then
+        -- Too easy for the user's difficulty setting: stay quiet.
+        if filtered then return nil end
         -- Still answer, so the user can tell lookup works but the word is unknown.
         return UI.FormatNotFound(words[hit.index])
     end
@@ -351,11 +376,21 @@ local function slash(msg)
     elseif cmd == "panel" then
         if rest == "on" or rest == "off" then db.tooltipPanel = rest == "on" else db.tooltipPanel = not db.tooltipPanel end
         ns.Print("tooltip panel: " .. (db.tooltipPanel and "on" or "off"))
+    elseif cmd == "level" then
+        if rest ~= "" then ns.SetMinLevel(rest) end
+        ns.Print(("difficulty: show English words of level %d and above (1 = all, 10 = rarest)"):format(db.minLevel))
+    elseif cmd == "pack" then
+        local id, state = rest:match("^(%S+)%s*(%S*)$")
+        if id then
+            local on = state == "on" or (state ~= "off" and db.disabledPacks[id] ~= nil)
+            ns.SetPackEnabled(id, on)
+            ns.Print(id .. ": " .. (on and "on" or "off"))
+        end
     elseif cmd == "packs" then
         ns.Print(("language: %s -> %s"):format(ns.SourceLanguage(), ns.TargetLanguage()))
         for _, p in ipairs(ns.Packs.All()) do
-            ns.Print(("%s [%s %s->%s]%s"):format(p.id, p.kind, tostring(p.source), tostring(p.target),
-                p.loaded and " loaded" or ""))
+            ns.Print(("%s [%s %s->%s]%s%s"):format(p.id, p.kind, tostring(p.source), tostring(p.target),
+                p.loaded and " loaded" or "", db.disabledPacks[p.id] and " disabled" or ""))
         end
     elseif cmd == "pin" then
         ns.Pin()
