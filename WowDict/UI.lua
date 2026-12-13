@@ -54,6 +54,29 @@ end
 
 local ORANGE = "|cffff9f40"
 
+-- Gold variant of the display font for button labels. Buttons re-apply
+-- their normal/highlight/disabled font objects on every state change, so a
+-- label font must be set through those, not on the FontString.
+local buttonFont
+function UI.GetButtonFont()
+    if buttonFont then return buttonFont end
+    buttonFont = CreateFont("WowDictButtonFont")
+    buttonFont:CopyFontObject(UI.GetFont())
+    local path = ns.Locale.FontPath()
+    if path then buttonFont:SetFont(path, 12, "") end
+    buttonFont:SetTextColor(1, 0.82, 0)
+    return buttonFont
+end
+
+function UI.StyleButton(button)
+    local f = UI.GetButtonFont()
+    if button.SetNormalFontObject then button:SetNormalFontObject(f) end
+    if button.SetHighlightFontObject then button:SetHighlightFontObject(f) end
+    if button.SetDisabledFontObject then button:SetDisabledFontObject(f) end
+    local fs = button.GetFontString and button:GetFontString()
+    if fs then fs:SetFontObject(f) end
+end
+
 -- Short translation of an entry, for compound parts and the tooltip panel.
 function UI.ShortText(entry)
     return entry.official or entry.wowWord or entry.wow or entry.defs[1] or ""

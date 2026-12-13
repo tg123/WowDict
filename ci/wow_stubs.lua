@@ -161,6 +161,7 @@ function FontObject:GetFont() return self.path, self.size, self.flags end
 function FontObject:CopyFontObject() end
 function FontObject:SetShadowColor() end
 function FontObject:SetShadowOffset() end
+function FontObject:SetTextColor() end
 function CreateFont(name)
     local f = setmetatable({}, FontObject)
     if name then _G[name] = f end
