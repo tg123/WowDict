@@ -14,7 +14,7 @@ Sources.TOOLTIPS = {
 
 local QUEST_NAMES = { "^Quest", "^Gossip", "^ItemText", "^Greeting", "^OpenMail", "^Immersion", "^Storyline" }
 
-local MAX_DEPTH = 10
+local MAX_DEPTH = 14
 local MAX_NODES = 600
 
 local function forbidden(obj)
@@ -65,24 +65,37 @@ end
 local MAX_OUTSIDE = 2
 
 -- Collects visible FontStrings under the cursor below frame (depth-first,
--- topmost children first) into out.
-local function collect(frame, cx, cy, out, depth, budget, outside)
+-- topmost children first) into out. Inside a scroll frame that contains the
+-- cursor nothing is pruned: scroll children rarely have their content's size,
+-- so after scrolling the text lies outside its own parents.
+local function collect(frame, cx, cy, out, depth, budget, outside, inScroll)
     if budget.n <= 0 or depth > MAX_DEPTH then return end
     budget.n = budget.n - 1
     if forbidden(frame) or not frame:IsVisible() then return end
     outside = outside or 0
+    local isScroll = frame:GetObjectType() == "ScrollFrame"
     local w = frame:GetWidth()
+    local skipChildren = false
     if w and not Hit.IsSecret(w) and w > 0 and not cursorIn(frame, cx, cy) then
         -- Children of clipping frames cannot show outside them.
-        if outside >= MAX_OUTSIDE or (frame.DoesClipChildren and frame:DoesClipChildren())
-            or frame:GetObjectType() == "ScrollFrame" then
+        if isScroll or (frame.DoesClipChildren and frame:DoesClipChildren()) then
             return
         end
-        outside = outside + 1
+        if not inScroll then
+            if outside >= MAX_OUTSIDE then
+                skipChildren = true
+            else
+                outside = outside + 1
+            end
+        end
+    elseif isScroll then
+        inScroll = true
     end
-    local children = { frame:GetChildren() }
-    for i = #children, 1, -1 do
-        collect(children[i], cx, cy, out, depth + 1, budget, outside)
+    if not skipChildren then
+        local children = { frame:GetChildren() }
+        for i = #children, 1, -1 do
+            collect(children[i], cx, cy, out, depth + 1, budget, outside, inScroll)
+        end
     end
     local regions = { frame:GetRegions() }
     for i = #regions, 1, -1 do

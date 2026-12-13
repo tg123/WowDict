@@ -77,6 +77,28 @@ T.test("sources: text overflowing its frame is still found", function()
     tracker:Hide()
 end)
 
+T.test("sources: scrolled text is found inside a scroll frame", function()
+    -- After scrolling, the scroll child and its frames keep their small size
+    -- and sit above the visible area, while the text is under the cursor.
+    local quest = Stub.Place(Stub.New("Frame", "QuestScrollTest", UIParent), 1500, 900, 400, 600)
+    local scroll = Stub.Place(Stub.New("ScrollFrame", nil, quest), 1500, 600, 300, 300)
+    local child = Stub.Place(Stub.New("Frame", nil, scroll), 1500, 900, 300, 100)
+    local info = Stub.Place(Stub.New("Frame", nil, child), 1500, 900, 300, 100)
+    local desc = Stub.Place(Stub.New("Frame", nil, info), 1500, 880, 300, 50)
+    local fs = desc:CreateFontString()
+    fs:SetFont("x", 10, "")
+    fs:SetJustifyH("LEFT")
+    fs:SetJustifyV("TOP")
+    fs:SetText("thin the boar and saber populations")
+    Stub.Place(fs, 1500, 460, 280, 20)
+    Stub.foci = { scroll }
+    local hit = Sources.FindAt(1505, 455, {})
+    T.ok(hit, "found after scrolling")
+    T.eq(hit.tokens[hit.index].text, "thin")
+    T.eq(hit.source, "quest")
+    quest:Hide()
+end)
+
 T.test("sources: forbidden frames are skipped", function()
     local f = textFrame(nil, nil, "hidden words", 0, 300, 200, 20)
     f._forbidden = true
