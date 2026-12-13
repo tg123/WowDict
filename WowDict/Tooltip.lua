@@ -12,7 +12,6 @@ TooltipPanel.WATCH = { "GameTooltip", "ItemRefTooltip" }
 local MAX_ITEMS = 10
 local INTERVAL = 0.1
 local PANEL_WIDTH = 240
-local NAME_KINDS = { n = true, i = true, z = true, f = true }
 
 local function isWowName(e)
     return e and (e.official or e.wow) and true or false
@@ -33,11 +32,14 @@ function TooltipPanel.Collect(lines)
         local n = #words
         local covered = {}
         if n >= 1 then
-            -- The whole line is a name (tooltip titles: items, spells, NPCs, zones).
+            -- The whole line is a name (tooltip titles: items, spells, NPCs, zones, UI terms).
             local key = Dict.PhraseKey(words, 1, n)
             local e = key and Dict.Get(key)
-            if e and (n > 1 or e.coined or e.wow or NAME_KINDS[e.officialKind]) and isWowName(e) then
-                add(table.concat(words, " "), key, e.official or e.wow)
+            local zh = e and (e.official or e.wowWord or e.wow)
+            -- Multi-word names always; single words when WoW-only, in the
+            -- glossary, or real English not hidden by the difficulty setting.
+            if zh and (n > 1 or e.coined or e.wow or not e.generalFiltered) then
+                add(table.concat(words, " "), key, zh)
                 for i = 1, n do covered[i] = true end
             end
         end

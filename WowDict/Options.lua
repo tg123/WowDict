@@ -147,6 +147,8 @@ local function build(panel)
         function(v) db().tooltipPanel = v end))
     place(checkbox(panel, T.OPT_PHONETIC, function() return db().phonetic end, function(v) db().phonetic = v end))
     place(checkbox(panel, T.OPT_PRELOAD, function() return db().preload end, function(v) db().preload = v end))
+    place(checkbox(panel, T.OPT_MINIMAP, function() return not db().minimap.hide end,
+        function(v) ns.MinimapButton.SetShown(v) end))
 
     heading(T.OPT_PACKS)
     for _, p in ipairs(ns.Packs.ForSource(ns.SourceLanguage())) do

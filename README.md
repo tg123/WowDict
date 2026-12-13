@@ -8,6 +8,7 @@ Works on every current client from one package: Retail, WoW Forever (including t
 
 - Word under the cursor in tooltips, quest and gossip text, chat, nameplates and the rest of the UI.
 - **WoW words vs. English words**: official Chinese names for ~280k items, spells, NPCs, zones and factions (taken from the game's own enUS/zhCN data), translations of WoW-only words learned from those names (Nightsaber → 夜刃豹), and a "WoW 造词" tag on words that are not real English.
+- **Dictionary window** (minimap button or `/wd dict`): suggestions as you type, the full entry beside the list, and reverse search from Chinese (夜刃豹 → Nightsaber).
 - **Tooltip panel**: a small panel beside tooltips lists the WoW names and WoW-only words they contain, with no hovering needed (works with the gamepad too).
 - Phrases ("look forward to") and whole names ("Thunder Bluff") are matched before single words; inflections are reduced (wolves → wolf, went → go); unknown glued words are split (Thistlefur → thistle + fur).
 - ~210k-entry general English–Chinese dictionary from [ECDICT](https://github.com/skywind3000/ECDICT), each word rated 1 (most common) to 10 (rarest) by corpus frequency.
@@ -24,7 +25,8 @@ Works on every current client from one package: Retail, WoW Forever (including t
 | `/wd mod alt\|ctrl\|shift\|none` | Lookup key (`none` = hover only) |
 | `/wd panel on\|off` | WoW names beside tooltips |
 | `/wd source tooltip\|quest\|chat\|nameplate\|ui\|reader on\|off` | Toggle text sources |
-| `/wd lookup <word>` | Look up a word (shown in the popup) |
+| `/wd dict [word]` | Open the dictionary window |
+| `/wd minimap` | Show/hide the minimap button |
 | `/wd pin` | Copy the current tooltip into the reader window |
 | `/wd level 1-10 [dictionary]` | Only show words of this difficulty and above |
 | `/wd packs` | List installed dictionaries |

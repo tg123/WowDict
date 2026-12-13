@@ -17,6 +17,7 @@ globals = {
     "BINDING_NAME_WOWDICT_PIN",
     "BINDING_NAME_WOWDICT_NEXT",
     "BINDING_NAME_WOWDICT_PREV",
+    "BINDING_NAME_WOWDICT_LOOKUP",
     SlashCmdList = { fields = { "WOWDICT" } },
 }
 
@@ -29,7 +30,9 @@ read_globals = {
     "CreateFrame",
     "GetTime",
     "DEFAULT_CHAT_FRAME",
+    "GameTooltip",
     "GetCursorPosition",
+    "Minimap",
     "GetLocale",
     "GetMouseFoci",
     "GetMouseFocus",
@@ -61,6 +64,6 @@ files["ci/wow_stubs.lua"] = { allow_defined_top = true, globals = {
     "C_AddOns", "DEFAULT_CHAT_FRAME", "CreateFont", "GetTime", "UIParent", "WorldFrame", "UISpecialFrames",
 } }
 files["tests/**"] = {
-    globals = { "issecretvalue", "C_NamePlate", "InputUtil", "SmartNavigation", "GameTooltip" },
-    read_globals = { "Stub", "WowDictOptionsWindow" },
+    globals = { "issecretvalue", "C_NamePlate", "InputUtil", "SmartNavigation", "GameTooltip", "Minimap" },
+    read_globals = { "Stub", "WowDictOptionsWindow", "WowDictMinimapButton" },
 }

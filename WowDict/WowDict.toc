@@ -15,5 +15,7 @@ Sources.lua
 UI.lua
 Tooltip.lua
 Gamepad.lua
+Lookup.lua
+Minimap.lua
 Options.lua
 Core.lua

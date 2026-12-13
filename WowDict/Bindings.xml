@@ -3,4 +3,5 @@
     <Binding name="WOWDICT_PIN" category="ADDONS">WowDict.Pin()</Binding>
     <Binding name="WOWDICT_NEXT" category="ADDONS">WowDict.NextWord()</Binding>
     <Binding name="WOWDICT_PREV" category="ADDONS">WowDict.PrevWord()</Binding>
+    <Binding name="WOWDICT_LOOKUP" category="ADDONS">WowDict.Lookup.Toggle()</Binding>
 </Bindings>

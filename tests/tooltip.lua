@@ -3,33 +3,49 @@ local ns, Stub = T.ns, T.Stub
 local Panel = ns.TooltipPanel
 
 local GENERAL = {
-    yo = "young\t\tadj. 年轻的\n",
-    sl = "slay\t\tv. 杀\n",
-    st = "strength\t\tn. 力量\n",
+    yo = "young\t1\t\tadj. 年轻的\n",
+    sl = "slay\t6\t\tv. 杀\n",
+    st = "strength\t2\t\tn. 力量\n",
+    sk = "skills\t1\t\tn. 技能\n",
+    re = "reputation\t3\t\tn. 名声\n",
 }
 local NAMES = {
     ni = "nightsaber\t夜刃豹\tn\tw\n",
     sh = "shadowglen\t幽影谷\tz\tw\n",
     th = "thunder bluff\t雷霆崖\tz\t\nthunderfury\t雷霆之怒\ti\tw\n",
     st = "strength\t力量\ts\t\n",
+    sk = "skills\t技能\tw\t\n",
+    re = "reputation\t声望\ti\t\n",
 }
 
-T.test("tooltip panel: collects WoW names and coined words only", function()
-    T.fixture(GENERAL, NAMES)
-    local items = Panel.Collect({
-        "Thunderfury",
-        "Slay young Nightsabers in Shadowglen",
-        "Strength",
-        "Travel to Thunder Bluff",
-    })
+local function collect(lines)
     local got = {}
-    for i, it in ipairs(items) do got[i] = it.en .. "=" .. it.zh end
-    T.eq(table.concat(got, "|"),
+    for i, it in ipairs(Panel.Collect(lines)) do got[i] = it.en .. "=" .. it.zh end
+    return table.concat(got, "|")
+end
+
+T.test("tooltip panel: WoW names and coined words inside lines", function()
+    T.fixture(GENERAL, NAMES)
+    T.eq(collect({ "Thunderfury", "Slay young Nightsabers in Shadowglen", "Travel to Thunder Bluff" }),
         "Thunderfury=雷霆之怒|Nightsabers=夜刃豹|Shadowglen=幽影谷|Thunder Bluff=雷霆崖")
+    T.eq(collect({ "Gain strength and skills" }), "", "English words inside lines are left out")
+end)
+
+T.test("tooltip panel: one-word titles follow the dictionary difficulty", function()
+    T.fixture(GENERAL, NAMES)
+    ns.SetPackLevel("T_general", 1)
+    T.eq(collect({ "Skills" }), "Skills=技能")
+    T.eq(collect({ "Reputation" }), "Reputation=声望")
+    ns.SetPackLevel("T_general", 3)
+    T.eq(collect({ "Skills" }), "", "level 1 word hidden")
+    T.eq(collect({ "Reputation" }), "Reputation=声望", "level 3 word kept")
+    T.eq(collect({ "Nightsaber" }), "Nightsaber=夜刃豹", "coined words always")
+    ns.SetPackLevel("T_general", 1)
 end)
 
 T.test("tooltip panel: shown next to a visible tooltip and hidden with it", function()
     T.fixture(GENERAL, NAMES)
+    ns.SetPackLevel("T_general", 5)
     local tip = Stub.Place(Stub.New("GameTooltip", "GameTooltip", UIParent), 100, 500, 200, 60)
     tip.NumLines = function() return 2 end
     tip:CreateFontString("GameTooltipTextLeft1"):SetText("|cffa335eeThunderfury|r")
@@ -42,7 +58,7 @@ T.test("tooltip panel: shown next to a visible tooltip and hidden with it", func
     end
     T.ok(p and p:IsShown(), "panel shown")
     T.contains(p.text:GetText(), "雷霆之怒")
-    T.ok(not p.text:GetText():find("力量", 1, true), "plain English words are left out")
+    T.ok(not p.text:GetText():find("力量", 1, true), "easy English word left out")
     tip:Hide()
     Panel.Update(tip)
     T.ok(not p:IsShown(), "hidden with the tooltip")
@@ -51,6 +67,45 @@ T.test("tooltip panel: shown next to a visible tooltip and hidden with it", func
     Panel.Update(tip)
     T.ok(not p:IsShown(), "disabled")
     ns.db.tooltipPanel = true
+    ns.SetPackLevel("T_general", 1)
     tip:Hide()
     _G.GameTooltip = nil
+end)
+
+T.test("lookup window: prefix suggestions, details and reverse search", function()
+    T.fixture(GENERAL, NAMES)
+    ns.ResetDict()
+    ns.Lookup.Open("sk")
+    local results, detail = ns.Lookup.State()
+    T.eq(results[1], "skills")
+    T.contains(detail, "技能")
+    ns.Lookup.Open("nightsabers")
+    results, detail = ns.Lookup.State()
+    T.eq(results[1], "nightsabers", "inflected word resolves")
+    T.contains(detail, "夜刃豹")
+    ns.Lookup.Open("夜刃豹")
+    results = ns.Lookup.State()
+    T.eq(results[1], "nightsaber", "Chinese searches backwards")
+    ns.Lookup.Open("zzzz")
+    results, detail = ns.Lookup.State()
+    T.eq(#results, 0)
+    T.contains(detail, ns.T.NO_RESULTS)
+    T.ok(ns.Lookup.IsShown())
+    ns.Lookup.Toggle()
+    T.ok(not ns.Lookup.IsShown())
+end)
+
+T.test("minimap button: toggles and opens the dictionary", function()
+    _G.Minimap = Stub.Place(Stub.New("Frame", "Minimap", UIParent), 1800, 1000, 140, 140)
+    Minimap.GetCenter = function() return 1870, 930 end
+    ns.MinimapButton.SetShown(true)
+    T.ok(WowDictMinimapButton:IsShown())
+    WowDictMinimapButton:GetScript("OnClick")(WowDictMinimapButton, "LeftButton")
+    T.ok(ns.Lookup.IsShown(), "left-click opens the dictionary")
+    ns.Lookup.Toggle()
+    ns.MinimapButton.SetShown(false)
+    T.ok(not WowDictMinimapButton:IsShown())
+    T.eq(ns.db.minimap.hide, true)
+    ns.MinimapButton.SetShown(true)
+    _G.Minimap = nil
 end)

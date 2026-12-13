@@ -122,7 +122,11 @@ local function getUncached(key)
             filtered = true
         end
     end
-    if hasContent(entry) then return entry end
+    if hasContent(entry) then
+        -- Remember that the general dictionary hid this word (difficulty).
+        if filtered then entry.generalFiltered = true end
+        return entry
+    end
     return filtered and FILTERED or nil
 end
 
@@ -234,6 +238,98 @@ function Dict.LookupPhrase(text)
     local key = phraseKey(words, 1, #words)
     return key and Dict.Get(key)
 end
+-- Keys starting with prefix across the active packs, sorted, at most limit.
+-- Buckets are sorted by key, so matches are contiguous within a bucket.
+function Dict.Suggest(prefix, limit)
+    limit = limit or 30
+    local L = lemma()
+    local p = prefix and L.Normalize(prefix)
+    if not p then return {} end
+    local seen, out = {}, {}
+    for _, pack in ipairs(Packs.Active()) do
+        local buckets = {}
+        if #p >= 2 then
+            buckets[1] = pack.buckets[p:sub(1, 2)]
+        else
+            for name, b in pairs(pack.buckets) do
+                if name:sub(1, 1) == p then buckets[#buckets + 1] = b end
+            end
+        end
+        for _, bucket in ipairs(buckets) do
+            local pos = bucket:find("\n" .. p, 1, true)
+            local n = 0
+            while pos and n < limit do
+                local tab = bucket:find("\t", pos + 1, true)
+                if not tab then break end
+                local key = bucket:sub(pos + 1, tab - 1)
+                if key:sub(1, #p) ~= p then break end
+                if not seen[key] then
+                    seen[key] = true
+                    out[#out + 1] = key
+                    n = n + 1
+                end
+                pos = bucket:find("\n", tab, true)
+            end
+        end
+        for key in pairs(pack.glossary) do
+            if key:sub(1, #p) == p and not seen[key] then
+                seen[key] = true
+                out[#out + 1] = key
+            end
+        end
+    end
+    table.sort(out, function(a, b)
+        if #a ~= #b and (a:sub(1, #b) == b or b:sub(1, #a) == a) then return #a < #b end
+        return a < b
+    end)
+    while #out > limit do out[#out] = nil end
+    return out
+end
+
+-- Keys whose translation contains text (e.g. Chinese 夜刃豹 -> nightsaber),
+-- names packs first. Exact translations come first.
+function Dict.ReverseSearch(text, limit)
+    limit = limit or 30
+    if type(text) ~= "string" or #text < 2 then return {} end
+    local seen, exact, partial = {}, {}, {}
+    local function add(key, line)
+        if seen[key] then return end
+        seen[key] = true
+        local first = line:match("^[^\t]*\t([^\t]*)")
+        if first == text then exact[#exact + 1] = key else partial[#partial + 1] = key end
+    end
+    for _, pack in ipairs(Packs.Active()) do
+        for key, v in pairs(pack.glossary) do
+            if v:find(text, 1, true) then add(key, key .. "\t" .. v) end
+        end
+        for _, bucket in pairs(pack.buckets) do
+            local init = 1
+            while #exact + #partial < limit * 4 do
+                local pos = bucket:find(text, init, true)
+                if not pos then break end
+                local ls = pos
+                while ls > 1 and bucket:byte(ls - 1) ~= 10 do ls = ls - 1 end
+                local le = bucket:find("\n", pos, true) or (#bucket + 1)
+                local line = bucket:sub(ls, le - 1)
+                local key = line:match("^[^\t]*")
+                if key and key ~= "" then add(key, line) end
+                init = le
+            end
+        end
+    end
+    local out = {}
+    for _, list in ipairs({ exact, partial }) do
+        table.sort(list, function(a, b)
+            if #a ~= #b then return #a < #b end
+            return a < b
+        end)
+        for _, k in ipairs(list) do
+            if #out < limit then out[#out + 1] = k end
+        end
+    end
+    return out
+end
+
 -- True when any pack is active.
 function Dict.IsLoaded()
     return #Packs.Active() > 0

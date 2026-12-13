@@ -24,7 +24,8 @@ local L = {
         "/wd mod alt | ctrl | shift | none - lookup key (none = hover only)",
         "/wd source tooltip|quest|chat|nameplate|ui|reader on|off",
         "/wd panel on | off - WoW names next to tooltips",
-        "/wd lookup <word> - look up a word (shown in the popup)",
+        "/wd dict [word] - open the dictionary window",
+        "/wd minimap - show/hide the minimap button",
         "/wd pin - copy the current tooltip into the reader window",
         "/wd level 1-10 [dictionary] - only show words of this difficulty and up",
         "/wd packs - list installed dictionaries",
@@ -41,6 +42,7 @@ ns.DEFAULTS = {
     preload = true,
     tooltipPanel = true,
     packLevels = {}, -- pack id -> lowest difficulty shown (packs with X-WowDict-Levels)
+    minimap = { hide = false, angle = 210 },
     disabledPacks = {}, -- pack id -> true
     maxLines = 4,
     source = "AUTO", -- language of the game text; AUTO = client locale
@@ -377,8 +379,10 @@ local function slash(msg)
         else
             ns.Print(table.concat(ns.SOURCE_NAMES, ", "))
         end
-    elseif cmd == "lookup" or cmd == "l" then
-        ns.ShowLookup(rest)
+    elseif cmd == "lookup" or cmd == "l" or cmd == "dict" then
+        ns.Lookup.Open(rest)
+    elseif cmd == "minimap" then
+        ns.MinimapButton.SetShown(db.minimap.hide)
     elseif cmd == "panel" then
         if rest == "on" or rest == "off" then db.tooltipPanel = rest == "on" else db.tooltipPanel = not db.tooltipPanel end
         ns.Print("tooltip panel: " .. (db.tooltipPanel and "on" or "off"))
@@ -423,6 +427,7 @@ BINDING_NAME_WOWDICT_TOGGLE = "Toggle word lookup"
 BINDING_NAME_WOWDICT_PIN = "Pin tooltip / selected text to the reader"
 BINDING_NAME_WOWDICT_NEXT = "Reader: next word"
 BINDING_NAME_WOWDICT_PREV = "Reader: previous word"
+BINDING_NAME_WOWDICT_LOOKUP = "Open dictionary window"
 
 -- Startup -------------------------------------------------------------------
 
@@ -439,6 +444,7 @@ events:SetScript("OnEvent", function(self, event, arg1)
         local ok, err = pcall(ns.Options.Register)
         if not ok then ns.Print("options: " .. tostring(err)) end
     elseif event == "PLAYER_LOGIN" or event == "PLAYER_REGEN_ENABLED" then
+        if event == "PLAYER_LOGIN" then ns.MinimapButton.Update() end
         if not (ns.db and ns.db.preload) or Dict.IsLoaded() then return end
         if InCombatLockdown() then
             self:RegisterEvent("PLAYER_REGEN_ENABLED")

@@ -180,3 +180,6 @@ C_AddOns = {
     end,
 }
 DEFAULT_CHAT_FRAME = { AddMessage = function(_, msg) table.insert(Stub.chat, msg) end }
+
+function Object:GetCenter() if not self._l then return nil end return self._l + self._w / 2, self._t - self._h / 2 end
+
