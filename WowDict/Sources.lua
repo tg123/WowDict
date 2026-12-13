@@ -158,6 +158,45 @@ function Sources.FindAt(cx, cy, enabled)
             end
         end
     end
+
+    -- 4. Nothing found through the mouse focus (the gamepad UI may not report
+    -- one, and frames without mouse input have none): scan by geometry.
+    do
+        local hit = Sources.ScanTopLevel(cx, cy, enabled, seen)
+        if hit then return hit end
+    end
+    return nil
+end
+
+local STRATA = {
+    BACKGROUND = 1, LOW = 2, MEDIUM = 3, HIGH = 4, DIALOG = 5,
+    FULLSCREEN = 6, FULLSCREEN_DIALOG = 7, TOOLTIP = 8,
+}
+local SKIP = { WowDictPopup = true, WowDictHighlight = true }
+
+function Sources.ScanTopLevel(cx, cy, enabled, seen)
+    local top = {}
+    for _, f in ipairs({ UIParent:GetChildren() }) do
+        if not (seen and seen[f]) and not forbidden(f) and f:IsVisible() and cursorIn(f, cx, cy) then
+            local name = safeName(f)
+            if not (name and SKIP[name]) then
+                top[#top + 1] = f
+            end
+        end
+    end
+    local function rank(f)
+        local s = f.GetFrameStrata and STRATA[f:GetFrameStrata()] or 3
+        local l = f.GetFrameLevel and f:GetFrameLevel() or 0
+        return s * 100000 + (tonumber(l) or 0)
+    end
+    table.sort(top, function(a, b) return rank(a) > rank(b) end)
+    for _, f in ipairs(top) do
+        local kind = Sources.Classify(f)
+        if enabled[kind] ~= false then
+            local hit = hitFrame(f, cx, cy, kind)
+            if hit then return hit end
+        end
+    end
     return nil
 end
 

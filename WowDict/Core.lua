@@ -14,6 +14,7 @@ local L = {
     DISABLED = "屏幕取词已关闭",
     MODIFIER = "取词按键：%s",
     SOURCE = "取词来源 %s：%s",
+    DEBUG = "3 秒内把鼠标移到单词上并按住取词键……",
     NO_PIN = "没有可固定的文字（请先显示提示框或选中一个界面元素）",
     HELP = {
         "/wd - 打开设置",
@@ -22,6 +23,7 @@ local L = {
         "/wd source tooltip|quest|chat|nameplate|ui|reader on|off",
         "/wd lookup <word> - 查词",
         "/wd pin - 把当前提示框文字固定到阅读窗口",
+        "/wd debug - 诊断：3 秒后报告鼠标下的取词结果",
     },
 }
 ns.L = L
@@ -202,6 +204,37 @@ function ns.LookupText(text)
     return UI.FormatEntry(entry, text, ns.db)
 end
 
+-- Prints what the hover driver sees, for diagnosing clients/UI modes.
+-- Reports 3 seconds after /wd debug so the mouse can be moved onto a word
+-- and the lookup key held first.
+local function debugReport()
+    local db = ns.db or {}
+    local cx, cy = GetCursorPosition()
+    local foci = Sources.MouseFoci()
+    local names = {}
+    for i, f in ipairs(foci) do
+        names[i] = (f.GetName and f:GetName()) or tostring(f)
+    end
+    ns.Print(("enabled=%s modifier=%s altDown=%s gamepadUI=%s dictLoaded=%s"):format(
+        tostring(db.enabled), tostring(db.modifier), tostring(IsAltKeyDown()),
+        tostring(Gamepad.IsGamepadUI()), tostring(Dict.IsLoaded())))
+    ns.Print(("cursor=%.0f,%.0f foci=%d [%s] GetMouseFoci=%s"):format(
+        cx or -1, cy or -1, #foci, table.concat(names, ", "), tostring(GetMouseFoci ~= nil)))
+    local ok, hit = pcall(Sources.FindAt, cx, cy, db.sources)
+    if not ok then
+        ns.Print("FindAt error: " .. tostring(hit))
+    elseif hit then
+        ns.Print(("hit source=%s word=%s line=%s"):format(hit.source, hit.tokens[hit.index].text, hit.line))
+    else
+        ns.Print("hit=nil")
+    end
+end
+
+function ns.Debug()
+    ns.Print(L.DEBUG)
+    C_Timer.After(3, debugReport)
+end
+
 local function slash(msg)
     msg = (msg or ""):gsub("^%s+", ""):gsub("%s+$", "")
     local cmd, rest = msg:match("^(%S*)%s*(.-)$")
@@ -238,6 +271,8 @@ local function slash(msg)
         ns.Print(ns.LookupText(rest) or (rest .. ": " .. L.NOT_FOUND))
     elseif cmd == "pin" then
         ns.Pin()
+    elseif cmd == "debug" then
+        ns.Debug()
     else
         for _, line in ipairs(L.HELP) do ns.Print(line) end
     end
@@ -263,7 +298,8 @@ events:SetScript("OnEvent", function(self, event, arg1)
     if event == "ADDON_LOADED" and arg1 == ADDON then
         WowDictDB = copyDefaults(type(WowDictDB) == "table" and WowDictDB or {}, ns.DEFAULTS)
         ns.db = WowDictDB
-        ns.Options.Register()
+        local ok, err = pcall(ns.Options.Register)
+        if not ok then ns.Print("options: " .. tostring(err)) end
     elseif event == "PLAYER_LOGIN" or event == "PLAYER_REGEN_ENABLED" then
         if not (ns.db and ns.db.preload) or Dict.IsLoaded() then return end
         if InCombatLockdown() then

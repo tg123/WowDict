@@ -45,6 +45,17 @@ T.test("sources: tooltips are hit-tested by geometry", function()
     _G.GameTooltip = nil
 end)
 
+T.test("sources: text is found by geometry when there is no mouse focus", function()
+    local f = textFrame("CharacterFrameTest", nil, "Strength Agility", 900, 300, 200, 20)
+    Stub.foci = {}
+    local hit = Sources.FindAt(905, 295, {})
+    T.ok(hit, "found without focus (gamepad UI)")
+    T.eq(hit.tokens[hit.index].text, "Strength")
+    T.eq(hit.source, "ui")
+    T.eq(Sources.FindAt(905, 295, { ui = false }), nil)
+    f:Hide()
+end)
+
 T.test("sources: forbidden frames are skipped", function()
     local f = textFrame(nil, nil, "hidden words", 0, 300, 200, 20)
     f._forbidden = true
