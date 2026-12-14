@@ -2,7 +2,7 @@ name: Lint
 
 on:
   push:
-    branches: [master]
+    branches: [main]
   pull_request:
 
 permissions:
@@ -12,7 +12,14 @@ jobs:
   luacheck:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # actions/checkout cannot handle SHA-256 repositories (this one is):
+      # it creates a SHA-1 repository and the fetch fails.
+      - name: Checkout
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git fetch -q --depth=1 origin "+${{ github.ref }}:refs/remotes/origin/checkout"
+          git checkout -q --detach refs/remotes/origin/checkout
 
       - name: Install luacheck
         run: |

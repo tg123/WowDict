@@ -127,9 +127,24 @@ uv run tools/textnorm.py        # after changing normalisation: regenerates WowD
 
 Results go to chat and to a log window you can copy from.
 
-### Releases
+### Building your own copy
 
-WowDict is published as 11 projects: the main addon and one **WowDict: Any → <language>** project per translation language, which requires the main one. A player installs WowDict plus the project for the language they want to read. `v*` tags build everything and upload each project; see [release/README.md](release/README.md) for the setup.
+Every release attaches one zip per language project to its [GitHub release](https://github.com/tg123/WowDict/releases). To build from source instead, you need Python with [uv](https://docs.astral.sh/uv/) and git 2.29 or newer (the repository uses SHA-256 object IDs):
+
+```sh
+git clone https://github.com/tg123/WowDict.git && cd WowDict
+uv run tools/build_dict.py      # ECDICT
+uv run tools/build_wow.py       # WoW names for all locales
+uv run tools/build_general.py   # CC-CEDICT, HanDeDict, Wiktionary
+```
+
+Then build the font from the Noto fonts on [Google Fonts](https://github.com/google/fonts/tree/main/ofl) (Noto Sans SC, TC, KR and Noto Sans), as in `.github/workflows/release.yml`:
+
+```sh
+uv run --with fonttools tools/build_font.py --font NotoSansSC.ttf --latin NotoSans.ttf --extra NotoSansTC.ttf --extra NotoSansKR.ttf
+```
+
+Copy `WowDict`, `WowDict_Glossary`, `WowDict_WoW_<your client language>` and the packs for the language you want to read (`WowDict_*_<target>` and `WowDict_WoWNames_<target>`) into `World of Warcraft/<flavor>/Interface/AddOns`, then restart the game. `uv run tools/release_stage.py --out .stage` shows which packs belong to each language.
 
 ## License
 

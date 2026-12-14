@@ -12,26 +12,59 @@ permissions:
 jobs:
   package:
     runs-on: ubuntu-latest
+    env:
+      SOURCES_VERSION: "1"  # bump to download fresh dictionary sources
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
+      # actions/checkout cannot handle SHA-256 repositories (this one is):
+      # it creates a SHA-1 repository and the fetch fails.
+      - name: Checkout
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git fetch -q --tags origin "+${{ github.ref }}:refs/remotes/origin/checkout"
+          git checkout -q --detach refs/remotes/origin/checkout
 
       - uses: astral-sh/setup-uv@v5
 
+      # Building the dictionary packs takes ~13 minutes, so the built packs are
+      # cached. They only depend on the build scripts and the downloaded
+      # sources; the scripts reuse downloads that already exist, so the sources
+      # change only when SOURCES_VERSION below is bumped (to pick up new game
+      # data, Wiktionary or ECDICT). Releases that only change the addon reuse
+      # the cached packs and skip the downloads entirely.
+      - name: Restore built dictionary packs
+        id: packs
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            WowDict_*/
+            !WowDict_Glossary/
+            tools/.cache/fonts
+          key: dict-packs-${{ env.SOURCES_VERSION }}-${{ hashFiles('tools/**/*.py') }}
+
       # Downloads (ECDICT, game data from wago.tools, CC-CEDICT, HanDeDict,
-      # Wiktionary, Noto fonts) are large; reuse them between runs.
-      - uses: actions/cache@v4
+      # Wiktionary) are large; kept until SOURCES_VERSION changes.
+      - name: Restore dictionary sources
+        if: steps.packs.outputs.cache-hit != 'true'
+        id: sources
+        uses: actions/cache/restore@v4
         with:
           path: tools/.cache
-          key: dict-sources-${{ github.run_id }}
-          restore-keys: dict-sources-
+          key: dict-sources-${{ env.SOURCES_VERSION }}
 
       - name: Build dictionary packs
+        if: steps.packs.outputs.cache-hit != 'true'
         run: |
           uv run --python 3.13 tools/build_dict.py
           uv run --python 3.13 tools/build_wow.py
           uv run --python 3.13 tools/build_general.py
+
+      - name: Save dictionary sources
+        if: steps.packs.outputs.cache-hit != 'true' && steps.sources.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: tools/.cache
+          key: dict-sources-${{ env.SOURCES_VERSION }}
 
       - name: Build font
         run: |
@@ -45,10 +78,22 @@ jobs:
             --latin tools/.cache/fonts/NotoSans.ttf --extra tools/.cache/fonts/NotoSansTC.ttf \
             --extra tools/.cache/fonts/NotoSansKR.ttf
 
+      - name: Save built dictionary packs
+        if: steps.packs.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            WowDict_*/
+            !WowDict_Glossary/
+            tools/.cache/fonts
+          key: dict-packs-${{ env.SOURCES_VERSION }}-${{ hashFiles('tools/**/*.py') }}
+
       # One package per project in release/projects.json: the main addon and
       # one project per translation language (tools/release_stage.py decides
-      # which pack goes where). Projects with a CurseForge/WowAce or Wago ID
-      # are uploaded there; every zip is attached to the GitHub release.
+      # which pack goes where). All projects share the tag's version, but a
+      # project whose files are unchanged since the previous release (same
+      # content hash, kept in project-hashes.tsv on each GitHub release) is not
+      # packaged or uploaded again, so players only re-download what changed.
       - name: Stage release projects
         run: |
           version="${GITHUB_REF_NAME}"
@@ -64,28 +109,47 @@ jobs:
             --origin "https://github.com/$GITHUB_REPOSITORY" > "$RUNNER_TEMP/projects.tsv"
           cat "$RUNNER_TEMP/projects.tsv"
 
+      - name: Previous release hashes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # The latest published release; this tag's release is created later.
+          gh release download --repo "$GITHUB_REPOSITORY" --pattern project-hashes.tsv \
+            --output "$RUNNER_TEMP/previous-hashes.tsv" \
+            || { echo "No previous hashes: packaging every project."; : > "$RUNNER_TEMP/previous-hashes.tsv"; }
+          cat "$RUNNER_TEMP/previous-hashes.tsv"
+
       - name: Package and upload
         env:
           CF_API_KEY: ${{ secrets.CF_API_KEY }}
-          WAGO_API_TOKEN: ${{ secrets.WAGO_API_TOKEN }}
         run: |
           curl -sSL -o "$RUNNER_TEMP/release.sh" https://raw.githubusercontent.com/BigWigsMods/packager/v2/release.sh
           mkdir -p .release
-          while IFS=$'\t' read -r slug dir curse wago; do
+          : > .release/project-hashes.tsv
+          while IFS=$'\t' read -r -u 3 slug dir curse hash; do
+            printf '%s\t%s\n' "$slug" "$hash" >> .release/project-hashes.tsv
+            if [ "$(awk -F'\t' -v s="$slug" '$1 == s { print $2 }' "$RUNNER_TEMP/previous-hashes.tsv")" = "$hash" ]; then
+              echo "::notice::$slug unchanged since the previous release, skipped"
+              continue
+            fi
             args=(-t "$dir" -r "$GITHUB_WORKSPACE/.release" -m "$dir/.pkgmeta" -n "$slug-{project-version}")
             [ -n "$curse" ] && args+=(-p "$curse")
-            [ -n "$wago" ] && args+=(-a "$wago")
             [[ "$GITHUB_REF" == refs/tags/* ]] || args+=(-d)  # no uploads for manual runs
             bash "$RUNNER_TEMP/release.sh" "${args[@]}"
-          done < "$RUNNER_TEMP/projects.tsv"
-          ls -la .release/*.zip
+          done 3< "$RUNNER_TEMP/projects.tsv"
+          ls -la .release/
 
       - uses: actions/upload-artifact@v4
         with:
           name: packages
-          path: .release/*.zip
+          include-hidden-files: true  # .release is a dot folder
+          path: |
+            .release/*.zip
+            .release/project-hashes.tsv
 
       - uses: softprops/action-gh-release@v2
         if: startsWith(github.ref, 'refs/tags/')
         with:
-          files: .release/*.zip
+          files: |
+            .release/*.zip
+            .release/project-hashes.tsv
