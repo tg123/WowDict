@@ -112,10 +112,16 @@ test("languages resolve", function()
 end)
 
 test("bundled font loads and renders Chinese", function()
-    local fs = fontString("屏幕取词 词典", 300, "LEFT", "wowdict")
+    -- A fresh FontString each time, so earlier font use in the session cannot hide a failure.
+    local fs = UIParent:CreateFontString(nil, "OVERLAY")
+    local ret = fs:SetFont(ns.Locale.FONT, 14, "")
     local path = fs:GetFont()
-    contains(path, "WowDict", "font path")
+    note(("SetFont returned %s; GetFont: %s"):format(tostring(ret), tostring(path)))
+    fs:SetText("屏幕取词 词典")
+    note(("GetFont after SetText: %s, width %.1f"):format(tostring(fs:GetFont()), fs:GetStringWidth()))
+    contains(path or fs:GetFont(), "WowDict", "font path")
     ok(fs:GetStringWidth() > 40, "Chinese text has width " .. fs:GetStringWidth())
+    fs:SetText("")
 end)
 
 -- Dictionaries --------------------------------------------------------------
@@ -149,10 +155,26 @@ test("general dictionary finds a common word", function()
 end)
 
 test("inflected forms resolve to their base word", function()
-    if ns.SourceLanguage() ~= "enUS" or not hasKind("general") then skip("English general dictionary only") end
+    local p = hasKind("general")
+    if ns.SourceLanguage() ~= "enUS" or not p then skip("English general dictionary only") end
+    -- grew is level 1: show every word for this test, whatever the difficulty setting.
+    local saved = ns.db.packLevels[p.id]
+    ns.db.packLevels[p.id] = nil
+    ns.Dict.ClearCache()
     local e = ns.Dict.LookupWord("grew")
+    ns.db.packLevels[p.id] = saved
+    ns.Dict.ClearCache()
     ok(e and #e.defs > 0, "grew has no meaning")
     note("grew -> " .. e.defs[1])
+end)
+
+test("WoW coinage tag is only on words that are not English", function()
+    if ns.SourceLanguage() ~= "enUS" or not hasKind("wow-index") then skip("English index only") end
+    for _, w in ipairs({ "dragons", "wolves", "murlocs" }) do
+        local e = ns.Dict.Get(w)
+        local coined = e and e.coined or false
+        eq(coined, w == "murlocs", w)
+    end
 end)
 
 test("glossary slang", function()

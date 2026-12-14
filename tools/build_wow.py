@@ -202,6 +202,31 @@ def english_words(ecdict_csv):
     return words
 
 
+def is_english(word, english):
+    """True if word or a regular inflection of it is a real English word (dragons, wolves, fished)."""
+    if word in english:
+        return True
+    w = word[:-2] if word.endswith("'s") else word
+    stems = [w]
+    if w.endswith("ies"):
+        stems.append(w[:-3] + "y")
+    if w.endswith("ves"):
+        stems += [w[:-3] + "f", w[:-3] + "fe"]
+    if w.endswith("es"):
+        stems.append(w[:-2])
+    if w.endswith("s") and not w.endswith("ss"):
+        stems.append(w[:-1])
+    for suffix in ("ed", "ing", "er", "est"):
+        if w.endswith(suffix) and len(w) > len(suffix) + 2:
+            base = w[:-len(suffix)]
+            stems += [base, base + "e"]
+            if len(base) > 2 and base[-1] == base[-2]:
+                stems.append(base[:-1])
+            if base.endswith("i"):
+                stems.append(base[:-1] + "y")
+    return any(s in english for s in stems)
+
+
 def write_index(loc, names, rank, learned, english, out_dir, referenced):
     ids_by_key = defaultdict(list)
     for id_, name in names[loc].items():
@@ -212,7 +237,7 @@ def write_index(loc, names, rank, learned, english, out_dir, referenced):
     for key, ids in ids_by_key.items():
         ids = sorted(set(ids), key=lambda i: rank.get(i, (99, 9, 0)))[:MAX_IDS]
         referenced.update(ids)
-        coined = english is not None and " " not in key and key not in english
+        coined = english is not None and " " not in key and not is_english(key, english)
         cols = [",".join(ids), "w" if coined else ""]
         cols += [learned.get(t, {}).get(key, "") for t in LEARN_TARGETS]
         lines[key] = "\t".join(cols).rstrip("\t")
@@ -220,7 +245,7 @@ def write_index(loc, names, rank, learned, english, out_dir, referenced):
     for t in LEARN_TARGETS:
         for tok in learned.get(t, {}):
             if tok not in lines:
-                coined = english is not None and tok not in english
+                coined = english is not None and not is_english(tok, english)
                 cols = ["", "w" if coined else ""] + [learned.get(x, {}).get(tok, "") for x in LEARN_TARGETS]
                 lines[tok] = "\t".join(cols).rstrip("\t")
     size = pack.write_pack(out_dir, lines, {
