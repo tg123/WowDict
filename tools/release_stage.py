@@ -76,7 +76,7 @@ def content_hash(root, folders):
     return h.hexdigest()
 
 
-def pkgmeta(folders, changelog, requires=None):
+def pkgmeta(folders, changelog):
     # The packager copies the project directory into .release/<package-as>
     # and moves every addon folder up to the top level of the zip;
     # package-as must name one of them (the one whose TOC it reads).
@@ -84,9 +84,6 @@ def pkgmeta(folders, changelog, requires=None):
     lines = ["package-as: %s" % first, "enable-nolib-creation: no"]
     if changelog:
         lines += ["manual-changelog: CHANGELOG.md"]
-    if requires:
-        # CurseForge relation: the app installs the main addon with this one.
-        lines += ["", "required-dependencies:", "  - %s" % requires]
     lines += ["", "move-folders:"]
     lines += ["  %s/%s: %s" % (first, f, f) for f in folders]
     lines += ["", "ignore:", "  - CHANGELOG.md",
@@ -124,7 +121,6 @@ def main():
     packs = sorted(d for d in os.listdir(ROOT)
                    if d.startswith("WowDict_") and os.path.isfile(os.path.join(ROOT, d, d + ".toc")))
     plan = assign(projects, packs)
-    main_slug = next(p["slug"] for p in projects if p["targets"] is None)
     if os.path.exists(args.out):
         # git marks its object files read-only, which Windows refuses to delete.
         shutil.rmtree(args.out, onerror=lambda fn, p, _: (os.chmod(p, stat.S_IWRITE), fn(p)))
@@ -145,7 +141,7 @@ def main():
         if args.changelog:
             shutil.copy(args.changelog, os.path.join(d, "CHANGELOG.md"))
         with open(os.path.join(d, ".pkgmeta"), "w", encoding="utf-8", newline="\n") as f:
-            f.write(pkgmeta(folders, args.changelog, None if p["targets"] is None else main_slug))
+            f.write(pkgmeta(folders, args.changelog))
         if args.version:
             commit(d, args.version, args.origin)
         print("%s: %d folders" % (p["slug"], len(folders)), file=sys.stderr)

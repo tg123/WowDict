@@ -4,6 +4,10 @@ on:
   push:
     tags:
       - 'v*'
+    # Pushes to main only build and cache the dictionary packs (no packaging):
+    # tag runs can restore caches from the default branch, but not from other
+    # tags or branches.
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -95,6 +99,7 @@ jobs:
       # content hash, kept in project-hashes.tsv on each GitHub release) is not
       # packaged or uploaded again, so players only re-download what changed.
       - name: Stage release projects
+        if: github.event_name != 'push' || startsWith(github.ref, 'refs/tags/')
         run: |
           version="${GITHUB_REF_NAME}"
           [[ "$GITHUB_REF" == refs/tags/* ]] || version="$(git describe --tags --always)"
@@ -110,6 +115,7 @@ jobs:
           cat "$RUNNER_TEMP/projects.tsv"
 
       - name: Previous release hashes
+        if: github.event_name != 'push' || startsWith(github.ref, 'refs/tags/')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -120,26 +126,39 @@ jobs:
           cat "$RUNNER_TEMP/previous-hashes.tsv"
 
       - name: Package and upload
+        id: package
+        if: github.event_name != 'push' || startsWith(github.ref, 'refs/tags/')
         env:
           CF_API_KEY: ${{ secrets.CF_API_KEY }}
         run: |
           curl -sSL -o "$RUNNER_TEMP/release.sh" https://raw.githubusercontent.com/BigWigsMods/packager/v2/release.sh
           mkdir -p .release
           : > .release/project-hashes.tsv
+          failed=""
           while IFS=$'\t' read -r -u 3 slug dir curse hash; do
-            printf '%s\t%s\n' "$slug" "$hash" >> .release/project-hashes.tsv
             if [ "$(awk -F'\t' -v s="$slug" '$1 == s { print $2 }' "$RUNNER_TEMP/previous-hashes.tsv")" = "$hash" ]; then
               echo "::notice::$slug unchanged since the previous release, skipped"
+              printf '%s\t%s\n' "$slug" "$hash" >> .release/project-hashes.tsv
               continue
             fi
             args=(-t "$dir" -r "$GITHUB_WORKSPACE/.release" -m "$dir/.pkgmeta" -n "$slug-{project-version}")
             [ -n "$curse" ] && args+=(-p "$curse")
             [[ "$GITHUB_REF" == refs/tags/* ]] || args+=(-d)  # no uploads for manual runs
-            bash "$RUNNER_TEMP/release.sh" "${args[@]}"
+            # Keep going if one project fails; a failed project gets no hash,
+            # so the next release tries it again.
+            if bash "$RUNNER_TEMP/release.sh" "${args[@]}"; then
+              printf '%s\t%s\n' "$slug" "$hash" >> .release/project-hashes.tsv
+            else
+              echo "::error::$slug failed to package or upload"
+              failed="$failed $slug"
+            fi
           done 3< "$RUNNER_TEMP/projects.tsv"
           ls -la .release/
+          [ -z "$failed" ] || { echo "Failed:$failed"; exit 1; }
 
+      # Also after a failed project: keep what was published, and its hashes.
       - uses: actions/upload-artifact@v4
+        if: !cancelled() && (steps.package.outcome == 'success' || steps.package.outcome == 'failure')
         with:
           name: packages
           include-hidden-files: true  # .release is a dot folder
@@ -148,7 +167,7 @@ jobs:
             .release/project-hashes.tsv
 
       - uses: softprops/action-gh-release@v2
-        if: startsWith(github.ref, 'refs/tags/')
+        if: !cancelled() && (steps.package.outcome == 'success' || steps.package.outcome == 'failure') && startsWith(github.ref, 'refs/tags/')
         with:
           files: |
             .release/*.zip
