@@ -21,3 +21,7 @@ Lookup.lua
 Minimap.lua
 Options.lua
 Core.lua
+
+#@debug@
+InGameTests.lua
+#@end-debug@

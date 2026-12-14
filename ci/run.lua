@@ -7,10 +7,13 @@ package.path = root .. "/?.lua;" .. package.path
 dofile(root .. "/ci/wow_stubs.lua")
 
 local function tocFiles(path)
-    local files = {}
+    -- Files in the #@debug@ block (in-game tests) are skipped, as in release builds.
+    local files, debug = {}, false
     for line in io.lines(path) do
         line = line:gsub("\r", "")
-        if line ~= "" and not line:find("^#") then files[#files + 1] = line end
+        if line:find("^#@debug@") then debug = true
+        elseif line:find("^#@end%-debug@") then debug = false
+        elseif line ~= "" and not debug and not line:find("^#") then files[#files + 1] = line end
     end
     return files
 end

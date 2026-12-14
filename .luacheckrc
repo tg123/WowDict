@@ -51,6 +51,10 @@ read_globals = {
     "issecretvalue",
 }
 
+files["WowDict/InGameTests.lua"] = {
+    globals = { "SLASH_WOWDICTTEST1", "SLASH_WOWDICTTEST2" },
+    read_globals = { "GetBuildInfo", "debugstack" },
+}
 files["ci/**"] = { globals = { "Stub" }, allow_defined_top = true, ignore = { "212" } }
 files["ci/wow_stubs.lua"] = { allow_defined_top = true, globals = {
     "CreateFrame", "GetCursorPosition", "GetMouseFoci", "IsAltKeyDown", "IsControlKeyDown",
