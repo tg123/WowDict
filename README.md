@@ -1,0 +1,141 @@
+# WowDict
+
+**English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
+
+Hover-to-translate for World of Warcraft: hold **Alt** and point at any word in the game's UI to see its translation, in the style of the classic desktop "screen word lookup" dictionaries. It works between all eleven WoW client languages, with a plug-in dictionary system.
+
+One package runs on every current client: Retail, WoW Forever (including its gamepad UI), Classic Era / Anniversary and the Classic progression realms.
+
+## Features
+
+- Translates the word under the cursor in tooltips, quest and gossip text, chat, nameplates and the rest of the UI. Chinese text, which has no spaces, is segmented around the character under the cursor.
+- **WoW names**: official names of items, spells, NPCs, zones and factions in every client language, taken from the game's own data. For example, Stormwind City → 暴风城 / Sturmwind / Ventormenta. Words that only exist in WoW are learned from those names (Nightsaber → 夜刃豹) and tagged as WoW coinages.
+- **WoW slang**: a hand-written glossary of player jargon in every client language. It covers roles, pulls, loot rules, boosting, gold raids and PvP. For example, boost → 代练 / 쩔 / буст, and pug → 野团 / 공팟 / рандом.
+- **Dictionary window** (minimap button or `/wd`): suggestions as you type, the full entry beside the list, and reverse search from the translation language back to the game's language.
+- **Tooltip panel**: a small panel beside tooltips lists the WoW names and WoW-only words they contain, with no hovering needed. It also works with the gamepad.
+- Lookup order and word forms:
+  - Phrases ("look forward to") and whole names ("Thunder Bluff") are matched before single words.
+  - Inflections are reduced (wolves → wolf, went → go).
+  - Unknown words glued from two known words are split (Thistlefur → thistle + fur).
+- Difficulty levels: dictionaries that rate their words (1 = most common, 10 = rarest) get a slider in settings that hides words below your level.
+- Each dictionary can be turned off in settings; a disabled pack is never loaded.
+- The interface follows the translation language, or can be set separately. All eleven client languages are translated, and one bundled font covers every script.
+- Read-only and taint-free: WowDict uses its own popup and panels and never changes Blizzard or secure frames. It defines no globals except those WoW requires.
+
+## Usage
+
+| | |
+|---|---|
+| Hold Alt + hover | Show the translation of the word under the cursor |
+| `/wd [word]` | Open the dictionary window (and look the word up) |
+
+Everything else is in the settings window: the gear in the dictionary window, or right-click the minimap button. Settings cover the lookup key, text sources, tooltip panel, languages, dictionaries and their difficulty, and the minimap button.
+
+Tooltips disappear when the mouse leaves their owner. To read one at leisure, bind **Pin** (Key Bindings → AddOns → WowDict); it copies the tooltip into the reader, where every word can be hovered.
+
+### Gamepad (WoW Forever)
+
+Bind **Pin**, **Next word** and **Previous word** to controller buttons (Key Bindings → AddOns → WowDict):
+- **Pin** copies the visible tooltip, or the selected element's text, into the reader.
+- **Next word** and **Previous word** step through its words.
+
+## Languages and dictionaries
+
+WowDict reads the game's language from the client. You choose the translation language in settings, from any language with installed packs. Only the packs for that pair are loaded.
+
+| Packs | Source | License |
+|---|---|---|
+| `WowDict_ECDICT_enUS_zhCN`, `WowDict_ECDICT_Reverse_enUS_zhCN` | [ECDICT](https://github.com/skywind3000/ECDICT): English ↔ Chinese, with difficulty levels | MIT |
+| `WowDict_CEDICT_zhCN_enUS`, `..._zhTW_enUS` | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict): Chinese → English | CC BY-SA 4.0 |
+| `WowDict_HanDeDict_{zhCN,zhTW}_deDE`, `..._deDE_{zhCN,zhTW}` | [HanDeDict](https://github.com/zydeo/HanDeDict): Chinese ↔ German | CC BY-SA |
+| `WowDict_Wiktionary_<source>_<target>` | [Wiktionary](https://www.wiktionary.org/) via [kaikki.org](https://kaikki.org/), in three groups: German, French, Spanish, Italian, Portuguese, Russian and Korean → English; English → all; other pairs linked through English translation tables | CC BY-SA |
+| `WowDict_WoW_<lang>`, `WowDict_WoWNames_<lang>` | Official names of items, spells, NPCs, zones and factions from the game data of every product, in all 11 client languages | Blizzard Entertainment |
+| `WowDict_Glossary` | Hand-written WoW slang and player jargon in all 11 client languages | MIT |
+
+### Coverage
+
+General dictionaries per language pair. Rows are the game's language and columns the translation language.
+
+Codes: E = ECDICT, C = CC-CEDICT, H = HanDeDict, W = Wiktionary, w = Wiktionary linked through English translation tables, WoW = official WoW names. The WoW slang glossary covers every pair. Regenerate with `uv run tools/coverage.py`.
+
+| source \ target | enUS | deDE | esES | esMX | frFR | itIT | koKR | ptBR | ruRU | zhCN | zhTW |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **enUS** | — | W WoW | W WoW | W WoW | W WoW | W WoW | W WoW | W WoW | W WoW | E WoW | W WoW |
+| **deDE** | W WoW | — | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | H WoW | H WoW |
+| **esES** | W WoW | w WoW | — | WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW |
+| **esMX** | W WoW | w WoW | WoW | — | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW |
+| **frFR** | W WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW |
+| **itIT** | W WoW | w WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW | w WoW | w WoW | w WoW |
+| **koKR** | W WoW | w WoW | w WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW | w WoW | w WoW |
+| **ptBR** | W WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW | w WoW |
+| **ruRU** | W WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW |
+| **zhCN** | C WoW | H WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | — | WoW |
+| **zhTW** | C WoW | H WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | WoW | — |
+
+WoW names are matched through game IDs:
+- `WowDict_WoW_<source>` maps names to IDs.
+- `WowDict_WoWNames_<target>` maps IDs to names.
+
+So any of the 110 language pairs needs just two packs. Words learned from names are included for Chinese and Korean targets.
+
+### Pack format
+
+Dictionaries are separate load-on-demand addons named after their data source. Each declares its role and languages in its TOC:
+
+```
+## X-WowDict-Pack: general | reverse | glossary | wow-index | wow-names
+## X-WowDict-Source: enUS      (game text language; comma list or * allowed)
+## X-WowDict-Target: zhCN      (translation language; comma list or * allowed)
+## X-WowDict-Credit: ECDICT    (data source, shown in settings)
+## X-WowDict-License: MIT
+## X-WowDict-Levels: 10        (optional: entries carry difficulty 1..N)
+## X-WowDict-Priority: 20      (lower is consulted and shown first)
+```
+
+Pack data reaches WowDict through Blizzard's `EventRegistry`, so WowDict needs no globals of its own:
+- Dictionary buckets: `EventRegistry:TriggerEvent("WowDict.Pack", addonName, bucket, text)`.
+- Glossaries: `"WowDict.Glossary"`. `WowDict_Glossary/Glossary.lua` holds a list of concepts, each mapping a locale to `"terms | explanation"`. WowDict turns it into source term → target terms and explanation for the active pair.
+- Key bindings: `Bindings.xml` triggers `"WowDict.Binding"`.
+
+The only globals are those WoW requires: `WowDictDB` (saved variables), `SLASH_WOWDICT1/2` and `BINDING_*`.
+
+## Development
+
+Generated packs and the font are not in git; the release workflow builds them.
+
+```sh
+luajit ci/run.lua               # offline tests (or lua5.1); data tests run when packs are built
+luacheck .
+uv run tools/build_dict.py      # ECDICT
+uv run tools/build_wow.py       # game data for all locales (wago.tools, ~1 GB of downloads)
+uv run tools/build_general.py   # CC-CEDICT, HanDeDict, Wiktionary
+uv run --with fonttools tools/build_font.py --font NotoSansSC.ttf --latin NotoSans.ttf --extra NotoSansTC.ttf --extra NotoSansKR.ttf
+uv run tools/textnorm.py        # after changing normalisation: regenerates WowDict/TextData.lua and test cases
+```
+
+### In-game tests
+
+`WowDict/InGameTests.lua` is listed in the `#@debug@` block of `WowDict.toc`. The packager strips it from releases, so it only exists in a git checkout copied into `Interface/AddOns`. There, `/wowdicttest [filter]` (or `/wdt`) runs the tests inside the real client, without stubs:
+- the no-globals check;
+- the bundled font;
+- pack loading for the current language pair;
+- dictionary, glossary and WoW-name lookups;
+- the cursor sweeping every word of wrapped text in each justification;
+- wrapping checked against the client's own line count;
+- Chinese character hits;
+- tooltips, windows and key bindings.
+
+Results go to chat and to a log window you can copy from.
+
+### Releases
+
+WowDict is published as 11 projects: the main addon and one **WowDict: Any → <language>** project per translation language, which requires the main one. A player installs WowDict plus the project for the language they want to read. `v*` tags build everything and upload each project; see [release/README.md](release/README.md) for the setup.
+
+## License
+
+MIT.
+- Dictionary data:
+  - ECDICT is MIT.
+  - CC-CEDICT, HanDeDict and Wiktionary are CC BY-SA, so packs built from them are CC BY-SA too; see LICENSE.
+- WoW names are Blizzard Entertainment's game data.
+- The bundled font is derived from Noto Sans SC, TC, KR and Noto Sans, under the SIL Open Font License 1.1; see `WowDict/Fonts/OFL.txt`.

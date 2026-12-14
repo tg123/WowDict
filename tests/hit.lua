@@ -1,0 +1,126 @@
+local T = ...
+local Hit, Stub = T.ns.Hit, T.Stub
+
+-- Fixed-width measure: one unit per byte.
+local function mono(s) return #s end
+
+T.test("hit: strip escapes keeps visible text", function()
+    T.eq(Hit.StripEscapes("|cffff0000Red|r text"), "Red text")
+    T.eq(Hit.StripEscapes("Loot |cffa335ee|Hitem:19019::|h[Thunderfury]|h|r now"), "Loot [Thunderfury] now")
+    T.eq(Hit.StripEscapes("a |TInterface\\Icons\\x:0|t b"), "a \2 b")
+    T.eq(Hit.StripEscapes("pipe || here|nnext"), "pipe | here\nnext")
+end)
+
+T.test("hit: tokenize finds words with apostrophes and hyphens", function()
+    local toks = Hit.Tokenize("Kill 10 Murloc\226\128\153s, frost-touched (ogres).")
+    local words = {}
+    for i, t in ipairs(toks) do words[i] = t.text end
+    T.eq(table.concat(words, "|"), "Kill|Murloc's|frost-touched|ogres")
+    T.eq(toks[1].s, 1)
+    T.eq(toks[1].e, 4)
+    local line = "Kill 10 Murloc\226\128\153s, frost-touched (ogres)."
+    T.eq(line:sub(toks[4].s, toks[4].e), "ogres")
+    T.eq(line:sub(toks[2].s, toks[2].e), "Murloc\226\128\153s", "offsets stay on original bytes")
+end)
+
+T.test("hit: non-space wrap splits overlong words between characters", function()
+    local text = "abcdefghij k"
+    local lines = Hit.Layout(text, 4, mono, true, true)
+    local got = {}
+    for i, l in ipairs(lines) do got[i] = text:sub(l.s, l.e) end
+    T.eq(table.concat(got, "|"), "abcd|efgh|ij k")
+    local utf = "\228\189\160\228\189\160" -- two 3-byte characters, width 3 each
+    local u = Hit.Layout(utf, 4, mono, true, true)
+    T.eq(#u, 2)
+    T.eq(u[1].e, 3, "never splits inside a UTF-8 character")
+end)
+
+T.test("hit: layout wraps greedily at spaces and honours newlines", function()
+    local text = "aaa bbb ccc\ndd"
+    local lines = Hit.Layout(text, 7, mono, true)
+    T.eq(#lines, 3)
+    T.eq(text:sub(lines[1].s, lines[1].e), "aaa bbb")
+    T.eq(text:sub(lines[2].s, lines[2].e), "ccc")
+    T.eq(text:sub(lines[3].s, lines[3].e), "dd")
+    local long = Hit.Layout("abcdefghij k", 4, mono, true)
+    T.eq(#long, 2, "an overlong word gets its own line")
+    T.eq(#Hit.Layout("aaa bbb ccc", 7, mono, false), 1)
+end)
+
+local function params(text, over)
+    local p = {
+        text = text, width = 20, height = nil, lineHeight = 10, spacing = 0,
+        justifyH = "LEFT", justifyV = "TOP", wrap = true, measure = mono,
+    }
+    for k, v in pairs(over or {}) do p[k] = v end
+    return p
+end
+
+T.test("hit: locate picks the word under the cursor", function()
+    local p = params("the quick brown fox jumps over")
+    -- line 1 "the quick brown fox" (19), line 2 "jumps over"
+    local h = Hit.Locate(p, 5, 5)
+    T.eq(h.tokens[h.index].text, "quick")
+    T.eq(h.x1, 4)
+    T.eq(h.x2, 9)
+    h = Hit.Locate(p, 7, 15)
+    T.eq(h.tokens[h.index].text, "over")
+    T.eq(h.y1, 10)
+    T.eq(Hit.Locate(p, 3.5, 5), nil, "space between words")
+    T.eq(Hit.Locate(p, 1, 25), nil, "below the text")
+end)
+
+T.test("hit: locate respects justification", function()
+    local h = Hit.Locate(params("abc def", { justifyH = "CENTER" }), 7, 5)
+    -- width 20, line 7 -> left 6.5; "abc" spans 6.5..9.5
+    T.eq(h.tokens[h.index].text, "abc")
+    h = Hit.Locate(params("abc def", { justifyH = "RIGHT" }), 18, 5)
+    T.eq(h.tokens[h.index].text, "def")
+    h = Hit.Locate(params("abc", { justifyV = "MIDDLE", height = 30 }), 1, 15)
+    T.eq(h.tokens[h.index].text, "abc")
+    T.eq(Hit.Locate(params("abc", { justifyV = "MIDDLE", height = 30 }), 1, 5), nil)
+end)
+
+T.test("hit: FromFontString maps screen coordinates through the font", function()
+    local parent = Stub.Place(Stub.New("Frame", nil, UIParent), 100, 500, 300, 100)
+    local fs = parent:CreateFontString()
+    fs:SetFont("Fonts\\FRIZQT__.TTF", 10, "")
+    fs:SetJustifyH("LEFT")
+    fs:SetJustifyV("TOP")
+    fs:SetText("|cffffffffSlay the|r murlocs")
+    Stub.Place(fs, 100, 500, 50, 20) -- 5 units per char, 10 chars per line
+    -- line 1 "Slay the", line 2 "murlocs"; cursor at x=110 (char 3 of line 2), y=485
+    local hit = Hit.FromFontString(fs, 110, 485)
+    T.eq(hit.tokens[hit.index].text, "murlocs")
+    T.eq(hit.line, "murlocs")
+    T.eq(hit.fullText, "Slay the murlocs")
+    T.eq(hit.rect.left, 100)
+    T.eq(hit.rect.top, 490)
+    T.eq(Hit.FromFontString(fs, 90, 485), nil, "outside")
+    fs._forbidden = true
+    T.eq(Hit.FromFontString(fs, 110, 485), nil, "forbidden")
+end)
+
+T.test("hit: FromFontString uses the effective scale", function()
+    local parent = Stub.Place(Stub.New("Frame", nil, UIParent), 0, 100, 100, 100)
+    local fs = parent:CreateFontString()
+    fs:SetFont("x", 10, "")
+    fs:SetJustifyH("LEFT")
+    fs:SetJustifyV("TOP")
+    fs:SetText("alpha beta")
+    Stub.Place(fs, 0, 100, 100, 10)
+    fs._scale = 2
+    local hit = Hit.FromFontString(fs, 2 * 32, 2 * 95)
+    T.eq(hit.tokens[hit.index].text, "beta")
+end)
+
+T.test("hit: secret values are ignored", function()
+    local parent = Stub.Place(Stub.New("Frame", nil, UIParent), 0, 100, 100, 100)
+    local fs = parent:CreateFontString()
+    fs:SetText("secret")
+    Stub.Place(fs, 0, 100, 100, 10)
+    issecretvalue = function(v) return v == "secret" end
+    local hit = Hit.FromFontString(fs, 5, 95)
+    issecretvalue = nil
+    T.eq(hit, nil)
+end)
