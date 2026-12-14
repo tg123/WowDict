@@ -129,7 +129,7 @@ Results go to chat and to a log window you can copy from.
 
 ### Releases
 
-WowDict is published as 11 projects: the main addon and one **WowDict: Any → <language>** project per translation language, which requires the main one. A player installs WowDict plus the project for the language they want to read. `v*` tags build everything and upload each project; see [release/README.md](release/README.md) for the setup.
+WowDict is published as 11 projects: the main addon and one **WowDict: Any → <language>** project per translation language, which requires the main one. A player installs WowDict plus the project for the language they want to read. `v*` tags build everything and upload each project. Uploading needs the `CF_API_KEY` repository secret (a CurseForge API token).
 
 ## License
 

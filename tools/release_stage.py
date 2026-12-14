@@ -6,7 +6,7 @@ Each pack folder (WowDict_*) goes to exactly one project, decided by its TOC:
 wow-index and glossary packs ship with the main addon, every other pack with
 the project of its translation language (X-WowDict-Target). Every project
 directory gets its own .pkgmeta for the BigWigs packager and a copy of LICENSE.
-Prints "slug<TAB>dir<TAB>curse<TAB>wago" per project for the release workflow.
+Prints "slug<TAB>dir<TAB>curse" per project for the release workflow.
 """
 import argparse
 import json
@@ -125,7 +125,7 @@ def main():
         if args.version:
             commit(d, args.version, args.origin)
         print("%s: %d folders" % (p["slug"], len(folders)), file=sys.stderr)
-        print("\t".join([p["slug"], d, p["curse"], p["wago"]]))
+        print("\t".join([p["slug"], d, p["curse"]]))
 
 
 if __name__ == "__main__":

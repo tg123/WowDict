@@ -47,7 +47,7 @@ jobs:
 
       # One package per project in release/projects.json: the main addon and
       # one project per translation language (tools/release_stage.py decides
-      # which pack goes where). Projects with a CurseForge/WowAce or Wago ID
+      # which pack goes where). Projects with a CurseForge/WowAce ID
       # are uploaded there; every zip is attached to the GitHub release.
       - name: Stage release projects
         run: |
@@ -67,14 +67,12 @@ jobs:
       - name: Package and upload
         env:
           CF_API_KEY: ${{ secrets.CF_API_KEY }}
-          WAGO_API_TOKEN: ${{ secrets.WAGO_API_TOKEN }}
         run: |
           curl -sSL -o "$RUNNER_TEMP/release.sh" https://raw.githubusercontent.com/BigWigsMods/packager/v2/release.sh
           mkdir -p .release
-          while IFS=$'\t' read -r slug dir curse wago; do
+          while IFS=$'\t' read -r slug dir curse; do
             args=(-t "$dir" -r "$GITHUB_WORKSPACE/.release" -m "$dir/.pkgmeta" -n "$slug-{project-version}")
             [ -n "$curse" ] && args+=(-p "$curse")
-            [ -n "$wago" ] && args+=(-a "$wago")
             [[ "$GITHUB_REF" == refs/tags/* ]] || args+=(-d)  # no uploads for manual runs
             bash "$RUNNER_TEMP/release.sh" "${args[@]}"
           done < "$RUNNER_TEMP/projects.tsv"
