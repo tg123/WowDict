@@ -1,13 +1,13 @@
 ## Interface: 120200, 120107, 16001, 50504, 40402, 38002, 30405, 20506, 11509
-## Title: WowDict WoW glossary enUS-zhCN
-## Notes: Hand-written WoW terms and slang (English -> Chinese) for WowDict. Loaded on demand.
+## Title: WowDict WoW glossary
+## Notes: Hand-written WoW slang and player jargon in every client language, for WowDict. Loaded on demand.
 ## Author: Boshi Lian
 ## Version: @project-version@
 ## Dependencies: WowDict
 ## LoadOnDemand: 1
 ## X-WowDict-Pack: glossary
-## X-WowDict-Source: enUS
-## X-WowDict-Target: zhCN
+## X-WowDict-Source: *
+## X-WowDict-Target: *
 ## X-WowDict-Credit: WowDict glossary
 ## X-WowDict-License: MIT
 ## X-WowDict-Priority: 5

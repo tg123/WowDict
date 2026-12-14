@@ -7,7 +7,7 @@ move-folders:
   WowDict/WowDict: WowDict
   WowDict/WowDict_ECDICT_enUS_zhCN: WowDict_ECDICT_enUS_zhCN
   WowDict/WowDict_ECDICT_Reverse_enUS_zhCN: WowDict_ECDICT_Reverse_enUS_zhCN
-  WowDict/WowDict_Glossary_enUS_zhCN: WowDict_Glossary_enUS_zhCN
+  WowDict/WowDict_Glossary: WowDict_Glossary
   WowDict/WowDict_WoW_enUS: WowDict_WoW_enUS
   WowDict/WowDict_WoWNames_zhCN: WowDict_WoWNames_zhCN
 

@@ -106,6 +106,29 @@ T.test("dict: glossary entries", function()
     T.eq(Dict.LookupPhrase("Molten"), nil, "single words are not phrases")
 end)
 
+T.test("dict: multilingual glossary works for every language pair", function()
+    fixture()
+    local Packs = T.ns.Packs
+    Packs.Register({ id = "T_gloss", kind = "glossary", source = "*", target = "*", priority = 5 })
+    assert(loadfile(T.root .. "/WowDict_Glossary/Glossary.lua"))("T_gloss")
+    Packs.Activate("enUS", "zhCN")
+    T.contains(Dict.LookupWord("boost").wow, "代练")
+    T.contains(Dict.LookupWord("Adds").wow, "增援")
+    Packs.Activate("enUS", "koKR")
+    T.contains(Dict.LookupWord("boost").wow, "쩔")
+    Packs.Activate("zhCN", "enUS")
+    T.contains(Dict.Get("代练").wow, "boost")
+    Packs.Activate("deDE", "ruRU")
+    T.contains(Dict.Get("twink").wow, "твинк")
+    Packs.Activate("esMX", "frFR") -- esMX falls back to esES
+    T.contains(Dict.Get("tanque").wow, "tank —")
+    Packs.Activate("ruRU", "zhTW")
+    T.contains(Dict.Get("вайп").wow, "團滅")
+    local entries = 0
+    for _ in pairs(Packs.ProjectGlossary({ { enUS = "x | y" }, { deDE = "z | w" } }, "enUS", "deDE")) do entries = entries + 1 end
+    T.eq(entries, 0, "concepts without a target explanation are skipped")
+end)
+
 T.test("dict: only packs for the active language pair are used", function()
     fixture()
     T.ns.Packs.Register({ id = "T_de", kind = "general", source = "deDE", target = "zhCN", priority = 1 })

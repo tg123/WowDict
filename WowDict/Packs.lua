@@ -54,11 +54,57 @@ function ns.Pack(id)
     end
 end
 
+-- terms is either { key = text } for one language pair, or a multilingual
+-- concept list { { enUS = "aggro | explanation", zhCN = "仇恨, OT | 解释" }, ... }
+-- that is projected onto the active source -> target pair.
 function ns.AddGlossary(id, terms)
     local p = newPack(id)
-    for k, v in pairs(terms) do p.glossary[k] = v end
+    if terms[1] then
+        p.concepts = terms
+    else
+        for k, v in pairs(terms) do p.glossary[k] = v end
+    end
     p.loaded = true
     if ns.Dict then ns.Dict.ClearCache() end
+end
+
+-- Regional variants share a language's text when they have none of their own.
+local GLOSSARY_FALLBACK = { esMX = "esES", esES = "esMX" }
+
+local function conceptSide(c, locale)
+    local s = c[locale] or c[GLOSSARY_FALLBACK[locale] or ""]
+    if not s then return nil end
+    local terms, gloss = s:match("^(.-)%s*|%s*(.-)%s*$")
+    if not terms then terms, gloss = s, "" end
+    local list = {}
+    for t in terms:gmatch("[^,]+") do
+        t = t:match("^%s*(.-)%s*$")
+        if t ~= "" then list[#list + 1] = t end
+    end
+    return list, gloss
+end
+
+-- Source-language term -> "target terms — explanation".
+function Packs.ProjectGlossary(concepts, source, target)
+    local out = {}
+    local lower = ns.Text and ns.Text.Lower or string.lower
+    for _, c in ipairs(concepts) do
+        local keys = conceptSide(c, source)
+        local words, gloss = conceptSide(c, target)
+        if keys and gloss then
+            local text = gloss
+            if source ~= target and #words > 0 then
+                text = table.concat(words, " / ") .. (gloss ~= "" and (" — " .. gloss) or "")
+            end
+            if text ~= "" then
+                for _, k in ipairs(keys) do
+                    k = lower(k):gsub("%s+", " ")
+                    if out[k] == nil then out[k] = text end
+                end
+            end
+        end
+    end
+    return out
 end
 
 -- Finds installed packs from addon metadata.
@@ -132,7 +178,10 @@ function Packs.Activate(source, target, disabled)
                 local ok, reason = load(p.id)
                 if not ok and not p.loaded then failed[p.id] = reason or "UNKNOWN" end
             end
-            if p.loaded then active[#active + 1] = p end
+            if p.loaded then
+                if p.concepts then p.glossary = Packs.ProjectGlossary(p.concepts, source, target) end
+                active[#active + 1] = p
+            end
         end
     end
     if ns.Dict then ns.Dict.ClearCache() end

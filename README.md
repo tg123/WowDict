@@ -52,7 +52,7 @@ WowDict picks the source language from the game client, the target in settings (
 | `WowDict_HanDeDict_{zhCN,zhTW}_deDE`, `..._deDE_{zhCN,zhTW}` | [HanDeDict](https://github.com/zydeo/HanDeDict) Chinese ↔ German | CC BY-SA |
 | `WowDict_Wiktionary_<source>_<target>` | [Wiktionary](https://www.wiktionary.org/) via [kaikki.org](https://kaikki.org/): German, French, Spanish, Italian, Portuguese, Russian, Korean → English; English → all; other pairs linked through English translation tables | CC BY-SA |
 | `WowDict_WoW_<lang>`, `WowDict_WoWNames_<lang>` | Official names of items, spells, NPCs, zones and factions from the game data of every product, for all 11 client languages | Blizzard Entertainment |
-| `WowDict_Glossary_enUS_zhCN` | Hand-written WoW terms | MIT |
+| `WowDict_Glossary` | Hand-written WoW slang and player jargon in all 11 client languages (e.g. boost → 代练 / 쩔 / буст) | MIT |
 
 ### Coverage
 
