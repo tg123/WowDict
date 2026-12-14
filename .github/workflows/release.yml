@@ -12,6 +12,8 @@ permissions:
 jobs:
   package:
     runs-on: ubuntu-latest
+    env:
+      SOURCES_VERSION: "1"  # bump to download fresh dictionary sources
     steps:
       # actions/checkout cannot handle SHA-256 repositories (this one is):
       # it creates a SHA-1 repository and the fetch fails.
@@ -24,19 +26,45 @@ jobs:
 
       - uses: astral-sh/setup-uv@v5
 
+      # Building the dictionary packs takes ~13 minutes, so the built packs are
+      # cached. They only depend on the build scripts and the downloaded
+      # sources; the scripts reuse downloads that already exist, so the sources
+      # change only when SOURCES_VERSION below is bumped (to pick up new game
+      # data, Wiktionary or ECDICT). Releases that only change the addon reuse
+      # the cached packs and skip the downloads entirely.
+      - name: Restore built dictionary packs
+        id: packs
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            WowDict_*/
+            !WowDict_Glossary/
+            tools/.cache/fonts
+          key: dict-packs-${{ env.SOURCES_VERSION }}-${{ hashFiles('tools/**/*.py') }}
+
       # Downloads (ECDICT, game data from wago.tools, CC-CEDICT, HanDeDict,
-      # Wiktionary, Noto fonts) are large; reuse them between runs.
-      - uses: actions/cache@v4
+      # Wiktionary) are large; kept until SOURCES_VERSION changes.
+      - name: Restore dictionary sources
+        if: steps.packs.outputs.cache-hit != 'true'
+        id: sources
+        uses: actions/cache/restore@v4
         with:
           path: tools/.cache
-          key: dict-sources-${{ github.run_id }}
-          restore-keys: dict-sources-
+          key: dict-sources-${{ env.SOURCES_VERSION }}
 
       - name: Build dictionary packs
+        if: steps.packs.outputs.cache-hit != 'true'
         run: |
           uv run --python 3.13 tools/build_dict.py
           uv run --python 3.13 tools/build_wow.py
           uv run --python 3.13 tools/build_general.py
+
+      - name: Save dictionary sources
+        if: steps.packs.outputs.cache-hit != 'true' && steps.sources.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: tools/.cache
+          key: dict-sources-${{ env.SOURCES_VERSION }}
 
       - name: Build font
         run: |
@@ -49,6 +77,16 @@ jobs:
           uv run --python 3.13 --with fonttools tools/build_font.py --font tools/.cache/fonts/NotoSansSC.ttf \
             --latin tools/.cache/fonts/NotoSans.ttf --extra tools/.cache/fonts/NotoSansTC.ttf \
             --extra tools/.cache/fonts/NotoSansKR.ttf
+
+      - name: Save built dictionary packs
+        if: steps.packs.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            WowDict_*/
+            !WowDict_Glossary/
+            tools/.cache/fonts
+          key: dict-packs-${{ env.SOURCES_VERSION }}-${{ hashFiles('tools/**/*.py') }}
 
       # One package per project in release/projects.json: the main addon and
       # one project per translation language (tools/release_stage.py decides
