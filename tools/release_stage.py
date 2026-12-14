@@ -6,9 +6,12 @@ Each pack folder (WowDict_*) goes to exactly one project, decided by its TOC:
 wow-index and glossary packs ship with the main addon, every other pack with
 the project of its translation language (X-WowDict-Target). Every project
 directory gets its own .pkgmeta for the BigWigs packager and a copy of LICENSE.
-Prints "slug<TAB>dir<TAB>curse" per project for the release workflow.
+Prints "slug<TAB>dir<TAB>curse<TAB>hash" per project for the release workflow;
+hash covers the project's addon files, so a project whose files did not change
+since the last release can be skipped.
 """
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -50,6 +53,27 @@ def assign(projects, packs):
     for slug in out:
         out[slug].sort(key=lambda f: (f != "WowDict", f))
     return out
+
+
+def content_hash(root, folders):
+    """SHA-256 over the relative paths and bytes of every file in folders.
+    TOCs still read @project-version@ here, so the release version does not
+    change the hash."""
+    h = hashlib.sha256()
+    for folder in folders:
+        base = os.path.join(root, folder)
+        for dirpath, dirnames, filenames in os.walk(base):
+            dirnames.sort()
+            for name in sorted(filenames):
+                path = os.path.join(dirpath, name)
+                rel = os.path.relpath(path, root).replace(os.sep, "/")
+                if rel == "WowDict/InGameTests.lua":
+                    continue
+                h.update(rel.encode("utf-8") + b"\0")
+                with open(path, "rb") as f:
+                    h.update(f.read())
+                h.update(b"\0")
+    return h.hexdigest()
 
 
 def pkgmeta(folders, changelog, requires=None):
@@ -125,7 +149,7 @@ def main():
         if args.version:
             commit(d, args.version, args.origin)
         print("%s: %d folders" % (p["slug"], len(folders)), file=sys.stderr)
-        print("\t".join([p["slug"], d, p["curse"]]))
+        print("\t".join([p["slug"], d, p["curse"], content_hash(d, folders)]))
 
 
 if __name__ == "__main__":

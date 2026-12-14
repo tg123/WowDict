@@ -89,7 +89,8 @@ def main():
     ap.add_argument("--out", default=OUT)
     args = ap.parse_args()
 
-    font = TTFont(args.font)
+    # Keep the source's timestamp so rebuilding the same font gives the same bytes.
+    font = TTFont(args.font, recalcTimestamp=False)
     if "fvar" in font:
         font = instancer.instantiateVariableFont(font, {"wght": 400})
     chars = used_characters()
