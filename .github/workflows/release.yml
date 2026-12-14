@@ -104,6 +104,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: packages
+          include-hidden-files: true  # .release is a dot folder
           path: |
             .release/*.zip
             .release/project-hashes.tsv
