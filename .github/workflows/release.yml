@@ -45,40 +45,47 @@ jobs:
             --latin tools/.cache/fonts/NotoSans.ttf --extra tools/.cache/fonts/NotoSansTC.ttf \
             --extra tools/.cache/fonts/NotoSansKR.ttf
 
-      # Main package: WowDict with the English -> Chinese dictionaries listed
-      # in .pkgmeta. Every other pack moves out of the checkout first and is
-      # attached to the GitHub release as its own download.
-      - name: Set aside the other dictionary packs
+      # One package per project in release/projects.json: the main addon and
+      # one project per translation language (tools/release_stage.py decides
+      # which pack goes where). Projects with a CurseForge/WowAce or Wago ID
+      # are uploaded there; every zip is attached to the GitHub release.
+      - name: Stage release projects
         run: |
-          mkdir -p "$RUNNER_TEMP/packs"
-          for d in WowDict_*/; do
-            d=${d%/}
-            grep -q "WowDict/$d:" .pkgmeta || mv "$d" "$RUNNER_TEMP/packs/"
-          done
+          version="${GITHUB_REF_NAME}"
+          [[ "$GITHUB_REF" == refs/tags/* ]] || version="$(git describe --tags --always)"
+          prev="$(git describe --tags --abbrev=0 HEAD^ 2>/dev/null || true)"
+          {
+            echo "# WowDict $version"
+            echo
+            git log --no-merges --format='- %s' ${prev:+$prev..}HEAD
+          } > "$RUNNER_TEMP/CHANGELOG.md"
+          uv run --python 3.13 tools/release_stage.py --out "$RUNNER_TEMP/stage" --move \
+            --version "$version" --changelog "$RUNNER_TEMP/CHANGELOG.md" \
+            --origin "https://github.com/$GITHUB_REPOSITORY" > "$RUNNER_TEMP/projects.tsv"
+          cat "$RUNNER_TEMP/projects.tsv"
 
-      - name: Package and release
-        uses: BigWigsMods/packager@v2
-        with:
-          args: -o
+      - name: Package and upload
         env:
-          GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}
           CF_API_KEY: ${{ secrets.CF_API_KEY }}
           WAGO_API_TOKEN: ${{ secrets.WAGO_API_TOKEN }}
-
-      # Every other dictionary pack as its own download on the GitHub release.
-      - name: Zip the other dictionary packs
-        if: startsWith(github.ref, 'refs/tags/')
         run: |
-          mkdir -p .release/packs
-          cd "$RUNNER_TEMP/packs"
-          for d in WowDict_*/; do
-            d=${d%/}
-            sed -i "s/@project-version@/${GITHUB_REF_NAME}/" "$d/$d.toc"
-            zip -qr "$GITHUB_WORKSPACE/.release/packs/$d-${GITHUB_REF_NAME}.zip" "$d"
-          done
-          ls -la "$GITHUB_WORKSPACE/.release/packs"
+          curl -sSL -o "$RUNNER_TEMP/release.sh" https://raw.githubusercontent.com/BigWigsMods/packager/v2/release.sh
+          mkdir -p .release
+          while IFS=$'\t' read -r slug dir curse wago; do
+            args=(-t "$dir" -r "$GITHUB_WORKSPACE/.release" -m "$dir/.pkgmeta" -n "$slug-{project-version}")
+            [ -n "$curse" ] && args+=(-p "$curse")
+            [ -n "$wago" ] && args+=(-a "$wago")
+            [[ "$GITHUB_REF" == refs/tags/* ]] || args+=(-d)  # no uploads for manual runs
+            bash "$RUNNER_TEMP/release.sh" "${args[@]}"
+          done < "$RUNNER_TEMP/projects.tsv"
+          ls -la .release/*.zip
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: packages
+          path: .release/*.zip
 
       - uses: softprops/action-gh-release@v2
         if: startsWith(github.ref, 'refs/tags/')
         with:
-          files: .release/packs/*.zip
+          files: .release/*.zip

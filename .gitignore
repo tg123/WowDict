@@ -6,3 +6,4 @@ __pycache__/
 !/WowDict_Glossary/
 # The bundled font is generated from the packs' characters.
 /WowDict/Fonts/WowDict.ttf
+/.stage/
