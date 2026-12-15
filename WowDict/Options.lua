@@ -158,16 +158,14 @@ local function build(panel)
     -- The glossary comes with WowDict and is not listed.
     local rows, wowRow = {}, nil
     for _, p in ipairs(target and ns.Packs.ForPair(source, target) or {}) do
-        if p.kind == "glossary" then
-            -- built in
-        elseif p.kind == "wow-index" or p.kind == "wow-names" then
+        if p.kind == "wow-index" or p.kind == "wow-names" then
             if not wowRow then
                 wowRow = { ids = {}, from = source, to = target, credit = T.WOW_DATA }
                 rows[#rows + 1] = wowRow
             end
             wowRow.ids[#wowRow.ids + 1] = p.id
             wowRow.hasNames = wowRow.hasNames or p.kind == "wow-names"
-        else
+        elseif p.kind ~= "glossary" then
             local reverse = p.kind == "reverse"
             rows[#rows + 1] = {
                 ids = { p.id }, pack = p, from = reverse and target or source, to = reverse and source or target,
