@@ -9,6 +9,9 @@ T.test("hit: strip escapes keeps visible text", function()
     T.eq(Hit.StripEscapes("Loot |cffa335ee|Hitem:19019::|h[Thunderfury]|h|r now"), "Loot [Thunderfury] now")
     T.eq(Hit.StripEscapes("a |TInterface\\Icons\\x:0|t b"), "a \2 b")
     T.eq(Hit.StripEscapes("pipe || here|nnext"), "pipe | here\nnext")
+    T.eq(Hit.StripEscapes("|Haction:SWING_DAMAGE:1|h|Hunit:Player-1:Me|hYour|h Melee hit "
+        .. "|Hunit:Creature-2:Boar|h|cffff0000Thistle Boar|r|h 5 Physical.|h"),
+        "Your Melee hit Thistle Boar 5 Physical.", "nested combat log links")
 end)
 
 T.test("hit: tokenize finds words with apostrophes and hyphens", function()

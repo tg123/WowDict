@@ -13,7 +13,9 @@ function Hit.StripEscapes(text)
     text = text:gsub("|c%x%x%x%x%x%x%x%x", "")
     text = text:gsub("|cn[^:]-:", "")
     text = text:gsub("|r", "")
-    text = text:gsub("|H.-|h(.-)|h", "%1")
+    -- Openers and closers separately: combat log links nest.
+    text = text:gsub("|H.-|h", "")
+    text = text:gsub("|h", "")
     text = text:gsub("|T.-|t", "\2")
     text = text:gsub("|A.-|a", "\2")
     text = text:gsub("|K.-|k", "\2")
@@ -192,8 +194,9 @@ function Hit.FromFontString(fs, cx, cy)
     local text = fs:GetText()
     if type(text) ~= "string" or isSecret(text) or text == "" then return nil end
     local scale = fs:GetEffectiveScale()
-    local left, top, right, bottom = fs:GetLeft(), fs:GetTop(), fs:GetRight(), fs:GetBottom()
-    if not left or isSecret(left) then return nil end
+    local okRect, left, bottom, w, h = pcall(fs.GetRect, fs)
+    if not okRect or not left or isSecret(left) or isSecret(w) then return nil end
+    local right, top = left + w, bottom + h
     local x, y = cx / scale, cy / scale
     if x < left or x > right or y < bottom or y > top then return nil end
 

@@ -48,9 +48,18 @@ function Sources.Classify(frame)
     return "ui"
 end
 
+-- Bounds of a region, or nil when it cannot be measured: restricted regions
+-- (nameplates) raise errors and secret ones return secret values.
+local function bounds(obj)
+    local ok, l, b, w, h = pcall(obj.GetRect, obj)
+    if not ok or not l or Hit.IsSecret(l) or Hit.IsSecret(w) then return nil end
+    return l, l + w, b + h, b
+end
+Sources.Bounds = bounds
+
 local function contains(obj, x, y)
-    local l, r, t, b = obj:GetLeft(), obj:GetRight(), obj:GetTop(), obj:GetBottom()
-    if not l or Hit.IsSecret(l) then return false end
+    local l, r, t, b = bounds(obj)
+    if not l then return false end
     return x >= l and x <= r and y >= b and y <= t
 end
 
@@ -73,9 +82,10 @@ local function collect(frame, cx, cy, out, depth, budget, outside, inScroll)
     if forbidden(frame) or not frame:IsVisible() then return end
     outside = outside or 0
     local isScroll = frame:GetObjectType() == "ScrollFrame"
-    local w = frame:GetWidth()
+    local l, r = bounds(frame)
+    local w = l and (r - l)
     local skipChildren = false
-    if w and not Hit.IsSecret(w) and w > 0 and not cursorIn(frame, cx, cy) then
+    if w and w > 0 and not cursorIn(frame, cx, cy) then
         -- Children of clipping frames cannot show outside them.
         if isScroll or (frame.DoesClipChildren and frame:DoesClipChildren()) then
             return

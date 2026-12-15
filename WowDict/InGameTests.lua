@@ -275,6 +275,70 @@ test("tooltip lines are read", function()
     contains(all, "Right side")
 end)
 
+-- Visible FontString below frame whose text contains needle.
+local function findFontString(frame, needle, depth)
+    depth = depth or 0
+    if depth > 6 or not frame:IsVisible() then return nil end
+    for _, r in ipairs({ frame:GetRegions() }) do
+        if r.GetObjectType and r:GetObjectType() == "FontString" and r:IsVisible() then
+            local t = r:GetText()
+            if type(t) == "string" and not ns.Hit.IsSecret(t) and t:find(needle, 1, true) then return r end
+        end
+    end
+    for _, c in ipairs({ frame:GetChildren() }) do
+        local fs = findFontString(c, needle, depth + 1)
+        if fs then return fs end
+    end
+    return nil
+end
+
+test("chat messages are found under the cursor", function()
+    -- Chat frames take no mouse input, so this goes through the geometry
+    -- scan, which must survive restricted regions such as nameplates.
+    local tried = 0
+    for i = 1, NUM_CHAT_WINDOWS or 10 do
+        local chat = _G["ChatFrame" .. i]
+        if chat and chat:IsVisible() then
+            -- The bottom visible line with readable text, laid out by an earlier frame.
+            -- Combat log lines are protected |K tokens: addons cannot read them.
+            local fs, protected
+            for _, line in ipairs(chat.visibleLines or {}) do
+                local t = line:GetText()
+                if line:IsVisible() and type(t) == "string" and not ns.Hit.IsSecret(t) then
+                    if ns.Hit.StripEscapes(t):find("%a") then
+                        fs = line
+                        break
+                    elseif t:find("|K") then
+                        protected = true
+                    end
+                end
+            end
+            if not fs and protected then note(chat:GetName() .. ": protected text only, unreadable") end
+            if fs then
+                tried = tried + 1
+                local name = chat:GetName()
+                note(("%s: %s"):format(name, ns.Hit.StripEscapes(fs:GetText()):gsub("%c", "?")))
+                -- First word on the bottom row (lines may start with an icon).
+                local scale = fs:GetEffectiveScale()
+                local y = fs:GetBottom() + 3
+                local x
+                for px = fs:GetLeft(), fs:GetRight(), 1 do
+                    if ns.Hit.FromFontString(fs, px * scale, y * scale) then
+                        x = px
+                        break
+                    end
+                end
+                ok(x, name .. ": no word on the line is hit")
+                local hit = ns.Sources.FindAt(x * scale, y * scale, {})
+                ok(hit, name .. ": nothing found over the line")
+                eq(hit.fontString, fs, name .. ": found another FontString")
+                eq(hit.source, "chat", name)
+            end
+        end
+    end
+    if tried == 0 then skip("no chat lines visible") end
+end)
+
 -- Windows and bindings ---------------------------------------------------------
 
 test("popup and highlight show and hide", function()
@@ -358,7 +422,9 @@ local function run(filter)
     local lines, passed, failed, skipped, i = {}, 0, 0, 0, 0
     log = function(line)
         DEFAULT_CHAT_FRAME:AddMessage(line)
-        lines[#lines + 1] = (line:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", ""))
+        -- Plain text for the copy window: an unbalanced escape (a half-stripped
+        -- link) would hide the rest of the log.
+        lines[#lines + 1] = (line:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", ""):gsub("|", "||"):gsub("%c", "?"))
     end
     log("WowDict tests" .. (filter ~= "" and (" matching " .. filter) or "") .. " ("
         .. (select(4, GetBuildInfo()) or "?") .. ")")
