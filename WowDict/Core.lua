@@ -13,7 +13,7 @@ local L = {
     LOAD_FAILED = "Could not load dictionary %s (%s). Enable it in the AddOns list.",
     NO_PACKS = "No dictionary installed for %s. Install a WowDict language pack (\"WowDict: Any -> <language>\").",
     NO_TARGET = "No language pack installed: word lookup is off. Install a WowDict language pack "
-        .. "(search \"WowDict: Any\" in the CurseForge app or on curseforge.com), then reload the UI.",
+        .. "(search \"WowDict: Any\" in the CurseForge app or on curseforge.com), then restart the game.",
     ENABLED = "Word lookup enabled",
     DISABLED = "Word lookup disabled",
     NO_PIN = "Nothing to pin (show a tooltip or select a UI element first)",
