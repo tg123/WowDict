@@ -82,8 +82,8 @@ local function collect(frame, cx, cy, out, depth, budget, outside, inScroll)
     if forbidden(frame) or not frame:IsVisible() then return end
     outside = outside or 0
     local isScroll = frame:GetObjectType() == "ScrollFrame"
-    local l, r = bounds(frame)
-    local w = l and (r - l)
+    local left, right = bounds(frame)
+    local w = left and (right - left)
     local skipChildren = false
     if w and w > 0 and not cursorIn(frame, cx, cy) then
         -- Children of clipping frames cannot show outside them.

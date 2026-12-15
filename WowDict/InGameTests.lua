@@ -275,23 +275,6 @@ test("tooltip lines are read", function()
     contains(all, "Right side")
 end)
 
--- Visible FontString below frame whose text contains needle.
-local function findFontString(frame, needle, depth)
-    depth = depth or 0
-    if depth > 6 or not frame:IsVisible() then return nil end
-    for _, r in ipairs({ frame:GetRegions() }) do
-        if r.GetObjectType and r:GetObjectType() == "FontString" and r:IsVisible() then
-            local t = r:GetText()
-            if type(t) == "string" and not ns.Hit.IsSecret(t) and t:find(needle, 1, true) then return r end
-        end
-    end
-    for _, c in ipairs({ frame:GetChildren() }) do
-        local fs = findFontString(c, needle, depth + 1)
-        if fs then return fs end
-    end
-    return nil
-end
-
 test("chat messages are found under the cursor", function()
     -- Chat frames take no mouse input, so this goes through the geometry
     -- scan, which must survive restricted regions such as nameplates.
