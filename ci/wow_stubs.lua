@@ -67,11 +67,19 @@ function Object:RegisterEvent(e) self._events[e] = true end
 function Object:UnregisterEvent(e) self._events[e] = nil end
 function Object:GetChildren() return unpack(self._children) end
 function Object:GetRegions() return unpack(self._regions) end
-function Object:GetLeft() return self._l end
-function Object:GetTop() return self._t end
-function Object:GetRight() return self._l and self._l + self._w end
-function Object:GetBottom() return self._t and self._t - self._h end
-function Object:GetWidth() return self._w or 0 end
+local function measurable(self)
+    if self._restricted then error("Can't measure restricted regions") end
+end
+function Object:GetLeft() measurable(self) return self._l end
+function Object:GetTop() measurable(self) return self._t end
+function Object:GetRight() measurable(self) return self._l and self._l + self._w end
+function Object:GetBottom() measurable(self) return self._t and self._t - self._h end
+function Object:GetRect()
+    measurable(self)
+    if not self._l then return nil end
+    return self._l, self._t - self._h, self._w, self._h
+end
+function Object:GetWidth() measurable(self) return self._w or 0 end
 function Object:GetHeight() return self._h or 0 end
 function Object:SetWidth(w) self._w = w end
 function Object:SetHeight(h) self._h = h end

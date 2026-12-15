@@ -116,6 +116,23 @@ T.test("sources: nameplates are scanned when over the world", function()
     C_NamePlate = nil
 end)
 
+T.test("sources: a restricted nameplate does not break the geometry scan", function()
+    -- Chat frames take no mouse input, so chat is found by the geometry scan,
+    -- which must survive regions that raise errors when measured.
+    local plate = textFrame("NamePlate1", nil, "Hogger", 300, 600, 100, 20)
+    plate._restricted = true
+    local chat, fs = textFrame("ChatFrame1", nil, "anyone see duskstalker", 0, 100, 300, 20,
+        "ScrollingMessageFrame")
+    T.ok(fs)
+    Stub.foci = { WorldFrame }
+    local hit = Sources.FindAt(5, 95, {})
+    T.ok(hit, "chat found")
+    T.eq(hit.source, "chat")
+    T.eq(hit.tokens[hit.index].text, "anyone")
+    plate:Hide()
+    chat:Hide()
+end)
+
 T.test("sources: tooltip text joins left and right columns", function()
     local tip = Stub.New("GameTooltip", "TestTip", UIParent)
     tip.NumLines = function() return 2 end
