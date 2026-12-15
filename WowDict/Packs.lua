@@ -114,16 +114,20 @@ function Packs.Discover()
     for i = 1, num() do
         local kind = meta(i, "X-WowDict-Pack")
         if kind and kind ~= "" then
-            local name = info(i)
-            Packs.Register({
-                id = name, kind = kind,
-                source = meta(i, "X-WowDict-Source"), target = meta(i, "X-WowDict-Target"),
-                priority = tonumber(meta(i, "X-WowDict-Priority")) or 50,
-                levels = tonumber(meta(i, "X-WowDict-Levels")),
-                credit = meta(i, "X-WowDict-Credit"),
-                license = meta(i, "X-WowDict-License"),
-                installed = true,
-            })
+            -- Packs disabled in the AddOns list (or missing a dependency) are
+            -- not offered: they could not be loaded.
+            local name, _, _, loadable, reason = info(i)
+            if loadable or reason == "DEMAND_LOADED" then
+                Packs.Register({
+                    id = name, kind = kind,
+                    source = meta(i, "X-WowDict-Source"), target = meta(i, "X-WowDict-Target"),
+                    priority = tonumber(meta(i, "X-WowDict-Priority")) or 50,
+                    levels = tonumber(meta(i, "X-WowDict-Levels")),
+                    credit = meta(i, "X-WowDict-Credit"),
+                    license = meta(i, "X-WowDict-License"),
+                    installed = true,
+                })
+            end
         end
     end
 end

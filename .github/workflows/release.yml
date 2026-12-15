@@ -96,8 +96,9 @@ jobs:
       # one project per translation language (tools/release_stage.py decides
       # which pack goes where). All projects share the tag's version, but a
       # project whose files are unchanged since the previous release (same
-      # content hash, kept in project-hashes.tsv on each GitHub release) is not
-      # packaged or uploaded again, so players only re-download what changed.
+      # content hash, kept as a git note on each release tag's commit in
+      # refs/notes/release-hashes) is not packaged or uploaded again, so
+      # players only re-download what changed.
       - name: Stage release projects
         if: github.event_name != 'push' || startsWith(github.ref, 'refs/tags/')
         run: |
@@ -116,13 +117,18 @@ jobs:
 
       - name: Previous release hashes
         if: github.event_name != 'push' || startsWith(github.ref, 'refs/tags/')
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
-          # The latest published release; this tag's release is created later.
-          gh release download --repo "$GITHUB_REPOSITORY" --pattern project-hashes.tsv \
-            --output "$RUNNER_TEMP/previous-hashes.tsv" \
-            || { echo "No previous hashes: packaging every project."; : > "$RUNNER_TEMP/previous-hashes.tsv"; }
+          git fetch -q origin "+refs/notes/release-hashes:refs/notes/release-hashes" || true
+          : > "$RUNNER_TEMP/previous-hashes.tsv"
+          # The newest other release tag that has hashes recorded.
+          for t in $(git tag -l 'v*' --sort=-creatordate); do
+            [ "$t" = "$GITHUB_REF_NAME" ] && continue
+            if git notes --ref=release-hashes show "$t^{commit}" > "$RUNNER_TEMP/previous-hashes.tsv" 2>/dev/null; then
+              echo "Hashes from $t"
+              break
+            fi
+          done
+          [ -s "$RUNNER_TEMP/previous-hashes.tsv" ] || echo "No previous hashes: packaging every project."
           cat "$RUNNER_TEMP/previous-hashes.tsv"
 
       - name: Package and upload
@@ -166,9 +172,10 @@ jobs:
             .release/*.zip
             .release/project-hashes.tsv
 
-      - uses: softprops/action-gh-release@v2
+      - name: Record release hashes
         if: ${{ !cancelled() && (steps.package.outcome == 'success' || steps.package.outcome == 'failure') && startsWith(github.ref, 'refs/tags/') }}
-        with:
-          files: |
-            .release/*.zip
-            .release/project-hashes.tsv
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git notes --ref=release-hashes add -f -F .release/project-hashes.tsv HEAD
+          git push origin refs/notes/release-hashes

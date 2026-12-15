@@ -67,6 +67,9 @@ S.enUS = {
                      nameplate = "Nameplates", ui = "Other UI text", reader = "Reader window" },
     LOOKUP_TITLE = "WowDict dictionary", LOOKUP_HINT = "Type a word, or a translation to search backwards",
     NO_RESULTS = "No results",
+    OPT_MORE_PACKS = "More languages: search \"WowDict: Any\" in the CurseForge app or on "
+        .. "curseforge.com, install the pack for your language, then restart the game.",
+    NO_TARGET = "No language pack installed. Install a \"WowDict: Any → <language>\" pack to turn on word lookup.",
     OPT_GAMEPAD = "Gamepad: bind \"Pin\" and \"Reader: next/previous word\" under Key Bindings > AddOns > WowDict.",
 }
 
@@ -88,6 +91,8 @@ S.zhCN = {
                      nameplate = "姓名板", ui = "其他界面文字", reader = "阅读窗口" },
     LOOKUP_TITLE = "WowDict 查词", LOOKUP_HINT = "输入单词，或输入译文反查",
     NO_RESULTS = "没有结果",
+    OPT_MORE_PACKS = "更多语言：在 CurseForge 客户端或 curseforge.com 搜索“WowDict: Any”，安装所需语言的语言包，然后重启游戏。",
+    NO_TARGET = "未安装语言包。请安装“WowDict: Any → <语言>”语言包以开启取词。",
     OPT_GAMEPAD = "手柄：在 按键设置 > 插件 > WowDict 中绑定“固定文字”和“下一个/上一个单词”。",
 }
 
@@ -109,6 +114,8 @@ S.zhTW = {
                      nameplate = "名條", ui = "其他介面文字", reader = "閱讀視窗" },
     LOOKUP_TITLE = "WowDict 查詞", LOOKUP_HINT = "輸入單字，或輸入譯文反查",
     NO_RESULTS = "沒有結果",
+    OPT_MORE_PACKS = "更多語言：在 CurseForge 用戶端或 curseforge.com 搜尋「WowDict: Any」，安裝所需語言的語言包，然後重新啟動遊戲。",
+    NO_TARGET = "未安裝語言包。請安裝「WowDict: Any → <語言>」語言包以開啟取詞。",
     OPT_GAMEPAD = "手把：在 按鍵設定 > 插件 > WowDict 中綁定「固定文字」和「下一個/上一個單字」。",
 }
 
@@ -130,6 +137,9 @@ S.deDE = {
                      nameplate = "Namensplaketten", ui = "Andere Oberflächentexte", reader = "Lesefenster" },
     LOOKUP_TITLE = "WowDict-Wörterbuch", LOOKUP_HINT = "Wort eingeben oder Übersetzung rückwärts suchen",
     NO_RESULTS = "Keine Treffer",
+    OPT_MORE_PACKS = "Weitere Sprachen: Suche in der CurseForge-App oder auf curseforge.com nach „WowDict: "
+        .. "Any“, installiere das Paket deiner Sprache und starte das Spiel neu.",
+    NO_TARGET = "Kein Sprachpaket installiert. Installiere ein „WowDict: Any → <Sprache>“-Paket, um die Wortsuche zu aktivieren.",
     OPT_GAMEPAD = "Gamepad: \"Anheften\" und \"Lesefenster: nächstes/vorheriges Wort\" unter Tastenbelegung > AddOns > WowDict belegen.",
 }
 
@@ -151,6 +161,9 @@ S.frFR = {
                      nameplate = "Barres de nom", ui = "Autres textes de l'interface", reader = "Fenêtre de lecture" },
     LOOKUP_TITLE = "Dictionnaire WowDict", LOOKUP_HINT = "Saisissez un mot, ou une traduction pour chercher à l'envers",
     NO_RESULTS = "Aucun résultat",
+    OPT_MORE_PACKS = "Plus de langues : cherchez « WowDict: Any » dans l'application CurseForge ou sur "
+        .. "curseforge.com, installez le pack de votre langue, puis redémarrez le jeu.",
+    NO_TARGET = "Aucun pack de langue installé. Installez un pack « WowDict: Any → <langue> » pour activer la recherche de mots.",
     OPT_GAMEPAD = "Manette : associez « Épingler » et « Lecture : mot suivant/précédent » dans Raccourcis > AddOns > WowDict.",
 }
 
@@ -172,6 +185,10 @@ S.esES = {
                      nameplate = "Placas de nombre", ui = "Otros textos de la interfaz", reader = "Ventana de lectura" },
     LOOKUP_TITLE = "Diccionario WowDict", LOOKUP_HINT = "Escribe una palabra, o una traducción para buscar al revés",
     NO_RESULTS = "Sin resultados",
+    OPT_MORE_PACKS = "Más idiomas: busca «WowDict: Any» en la aplicación de CurseForge o en "
+        .. "curseforge.com, instala el paquete de tu idioma y reinicia el juego.",
+    NO_TARGET = "No hay ningún paquete de idioma instalado. Instala un paquete «WowDict: "
+        .. "Any → <idioma>» para activar la búsqueda de palabras.",
     OPT_GAMEPAD = "Mando: asigna \"Fijar\" y \"Lectura: palabra siguiente/anterior\" en Asignación de teclas > Accesorios > WowDict.",
 }
 S.esMX = S.esES
@@ -194,6 +211,9 @@ S.itIT = {
                      nameplate = "Barre del nome", ui = "Altri testi dell'interfaccia", reader = "Finestra di lettura" },
     LOOKUP_TITLE = "Dizionario WowDict", LOOKUP_HINT = "Scrivi una parola, o una traduzione per cercare al contrario",
     NO_RESULTS = "Nessun risultato",
+    OPT_MORE_PACKS = "Altre lingue: cerca «WowDict: Any» nell'app CurseForge o su curseforge.com, "
+        .. "installa il pacchetto della tua lingua e riavvia il gioco.",
+    NO_TARGET = "Nessun pacchetto lingua installato. Installa un pacchetto «WowDict: Any → <lingua>» per attivare la ricerca delle parole.",
     OPT_GAMEPAD = "Controller: assegna \"Fissa\" e \"Lettura: parola successiva/precedente\" in Comandi > AddOn > WowDict.",
 }
 
@@ -215,6 +235,9 @@ S.ptBR = {
                      nameplate = "Placas de nome", ui = "Outros textos da interface", reader = "Janela de leitura" },
     LOOKUP_TITLE = "Dicionário WowDict", LOOKUP_HINT = "Digite uma palavra, ou uma tradução para buscar ao contrário",
     NO_RESULTS = "Nenhum resultado",
+    OPT_MORE_PACKS = "Mais idiomas: procure \"WowDict: Any\" no app do CurseForge ou em "
+        .. "curseforge.com, instale o pacote do seu idioma e reinicie o jogo.",
+    NO_TARGET = "Nenhum pacote de idioma instalado. Instale um pacote \"WowDict: Any → <idioma>\" para ativar a consulta de palavras.",
     OPT_GAMEPAD = "Controle: atribua \"Fixar\" e \"Leitura: próxima/anterior palavra\" em Teclas de atalho > AddOns > WowDict.",
 }
 
@@ -236,6 +259,9 @@ S.ruRU = {
                      nameplate = "Индикаторы здоровья", ui = "Прочий текст интерфейса", reader = "Окно чтения" },
     LOOKUP_TITLE = "Словарь WowDict", LOOKUP_HINT = "Введите слово или перевод для обратного поиска",
     NO_RESULTS = "Ничего не найдено",
+    OPT_MORE_PACKS = "Другие языки: найдите «WowDict: Any» в приложении CurseForge или на "
+        .. "curseforge.com, установите пакет нужного языка и перезапустите игру.",
+    NO_TARGET = "Языковой пакет не установлен. Установите пакет «WowDict: Any → <язык>», чтобы включить поиск слов.",
     OPT_GAMEPAD = "Геймпад: назначьте «Закрепить» и «Чтение: следующее/предыдущее слово» в Назначении клавиш > Модификации > WowDict.",
 }
 
@@ -257,6 +283,8 @@ S.koKR = {
                      nameplate = "이름표", ui = "기타 인터페이스 텍스트", reader = "읽기 창" },
     LOOKUP_TITLE = "WowDict 사전", LOOKUP_HINT = "단어를 입력하거나, 번역어로 역검색",
     NO_RESULTS = "결과 없음",
+    OPT_MORE_PACKS = "다른 언어: CurseForge 앱이나 curseforge.com에서 \"WowDict: Any\"를 검색해 원하는 언어 팩을 설치한 뒤 게임을 다시 시작하세요.",
+    NO_TARGET = "설치된 언어 팩이 없습니다. 단어 조회를 켜려면 \"WowDict: Any → <언어>\" 팩을 설치하세요.",
     OPT_GAMEPAD = "게임패드: 단축키 설정 > 애드온 > WowDict에서 \"고정\"과 \"읽기: 다음/이전 단어\"를 지정하세요.",
 }
 

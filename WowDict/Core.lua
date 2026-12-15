@@ -11,7 +11,9 @@ local Dict, Sources, UI, Gamepad = ns.Dict, ns.Sources, ns.UI, ns.Gamepad
 -- translations and the settings use the display language (Locale.lua).
 local L = {
     LOAD_FAILED = "Could not load dictionary %s (%s). Enable it in the AddOns list.",
-    NO_PACKS = "No dictionary installed for %s. Install a WowDict dictionary pack (e.g. WowDict_enUS_zhCN).",
+    NO_PACKS = "No dictionary installed for %s. Install a WowDict language pack (\"WowDict: Any -> <language>\").",
+    NO_TARGET = "No language pack installed: word lookup is off. Install a WowDict language pack "
+        .. "(search \"WowDict: Any\" in the CurseForge app or on curseforge.com), then restart the game.",
     ENABLED = "Word lookup enabled",
     DISABLED = "Word lookup disabled",
     NO_PIN = "Nothing to pin (show a tooltip or select a UI element first)",
@@ -29,14 +31,13 @@ ns.DEFAULTS = {
     disabledPacks = {}, -- pack id -> true
     maxLines = 4,
     source = "AUTO", -- language of the game text; AUTO = client locale
-    target = "AUTO", -- translation language; AUTO = zhCN if installed, else first available
-    uiLanguage = "AUTO", -- interface language; AUTO = same as target
+    target = "AUTO", -- translation language; AUTO = the installed language pack's (none: lookup off)
+    uiLanguage = "AUTO", -- interface language; AUTO = same as target, else the client's
     sources = { tooltip = true, quest = true, chat = true, nameplate = true, ui = true, reader = true },
 }
 
 ns.SOURCE_NAMES = { "tooltip", "quest", "chat", "nameplate", "ui", "reader" }
 ns.MODIFIERS = { "ALT", "CTRL", "SHIFT", "NONE" }
-ns.PREFERRED_TARGET = "zhCN"
 
 local function copyDefaults(dst, src)
     for k, v in pairs(src) do
@@ -72,21 +73,19 @@ function ns.SourceLanguage()
     return s
 end
 
+-- Translation language: the chosen one, else the one an installed language
+-- pack provides. nil when no language pack is installed.
 function ns.TargetLanguage()
     local t = ns.db and ns.db.target
-    local targets = ns.Packs.Targets(ns.SourceLanguage())
     if t and t ~= "AUTO" then return t end
-    for _, x in ipairs(targets) do
-        if x == ns.PREFERRED_TARGET then return x end
-    end
-    return targets[1] or ns.PREFERRED_TARGET
+    return ns.Packs.Targets(ns.SourceLanguage())[1]
 end
 
 -- Interface language: follows the translation language unless set.
 function ns.UILanguage()
     local ui = ns.db and ns.db.uiLanguage
     if ui and ui ~= "AUTO" then return ui end
-    return ns.TargetLanguage()
+    return ns.TargetLanguage() or ns.SourceLanguage()
 end
 
 -- Applies the languages right away; packs load in EnsureDict.
@@ -103,6 +102,13 @@ function ns.EnsureDict()
     if activated then return Dict.IsLoaded() end
     activated = true
     local source, target = ns.SourceLanguage(), ns.TargetLanguage()
+    if not target then
+        if not warned then
+            warned = true
+            ns.Print(L.NO_TARGET)
+        end
+        return false
+    end
     local active, failed = ns.Packs.Activate(source, target, ns.db and ns.db.disabledPacks)
     if not warned then
         warned = true
@@ -256,7 +262,7 @@ local function openReader()
         ns.Print(L.NO_PIN)
         return false
     end
-    ns.EnsureDict()
+    if not ns.EnsureDict() then return false end
     return UI.ShowReader(text, title)
 end
 
@@ -280,7 +286,7 @@ function ns.NextWord() step(1) end
 function ns.PrevWord() step(-1) end
 
 function ns.LookupText(text)
-    ns.EnsureDict()
+    if not ns.EnsureDict() then return nil end
     local words = {}
     for _, t in ipairs(ns.Hit.Tokenize(text or "")) do words[#words + 1] = t.text end
     if #words == 0 then return nil end

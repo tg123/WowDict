@@ -36,7 +36,7 @@ Assegna **Fissa**, **Parola successiva** e **Parola precedente** ai pulsanti del
 
 ## Lingue e dizionari
 
-WowDict legge la lingua del gioco dal client; la lingua di traduzione si sceglie nelle opzioni (qualsiasi lingua con moduli installati). Vengono caricati solo i moduli di quella coppia.
+WowDict legge la lingua del gioco dal client; la lingua di traduzione si sceglie nelle opzioni (qualsiasi lingua con moduli installati). Vengono caricati solo i moduli di quella coppia. Installa WowDict e un pacchetto lingua («WowDict: Any → <lingua>» su CurseForge); una lingua installata viene scelta automaticamente. Senza pacchetto lingua la ricerca delle parole resta disattivata finché non ne installi uno.
 
 | Moduli | Fonte | Licenza |
 |---|---|---|

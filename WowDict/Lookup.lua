@@ -34,8 +34,7 @@ end
 local function search(query)
     query = (query or ""):gsub("^%s+", ""):gsub("%s+$", "")
     frame.results = {}
-    if query ~= "" then
-        ns.EnsureDict()
+    if query ~= "" and ns.EnsureDict() then
         if isLatin(query) then
             frame.results = Dict.Suggest(query, ROWS * 4)
             -- Show the word as typed first when it resolves through a lemma or compound.
@@ -52,7 +51,7 @@ local function search(query)
     Lookup.Refresh()
     selectKey(frame.results[1])
     if #frame.results == 0 and query ~= "" then
-        frame.detail:SetText(UI.COLORS.GREY .. ns.T.NO_RESULTS .. "|r")
+        frame.detail:SetText(UI.COLORS.GREY .. (ns.TargetLanguage() and ns.T.NO_RESULTS or ns.T.NO_TARGET) .. "|r")
     end
 end
 

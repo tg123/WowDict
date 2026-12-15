@@ -41,7 +41,7 @@ Bind **Pin**, **Next word** and **Previous word** to controller buttons (Key Bin
 
 ## Languages and dictionaries
 
-WowDict reads the game's language from the client. You choose the translation language in settings, from any language with installed packs. Only the packs for that pair are loaded.
+WowDict reads the game's language from the client. You choose the translation language in settings, from any language with installed packs. Only the packs for that pair are loaded. Install WowDict and a language pack ("WowDict: Any → <language>" on CurseForge); an installed language is chosen automatically. Without a language pack, word lookup stays off until you install one.
 
 | Packs | Source | License |
 |---|---|---|
@@ -129,7 +129,7 @@ Results go to chat and to a log window you can copy from.
 
 ### Building your own copy
 
-Every release attaches one zip per language project to its [GitHub release](https://github.com/tg123/WowDict/releases). To build from source instead, you need Python with [uv](https://docs.astral.sh/uv/) and git 2.29 or newer (the repository uses SHA-256 object IDs):
+Releases are published on [CurseForge](https://www.curseforge.com/wow/addons/wowdict), with one project per translation language. To build from source instead, you need Python with [uv](https://docs.astral.sh/uv/) and git 2.29 or newer (the repository uses SHA-256 object IDs):
 
 ```sh
 git clone https://github.com/tg123/WowDict.git && cd WowDict
