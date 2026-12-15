@@ -62,6 +62,11 @@ LOADER = ("local id = ...\n"
           "local function B(k, v) EventRegistry:TriggerEvent(\"WowDict.Pack\", id, k, v) end\n")
 
 
+# Target locale -> icon in WowDict/Icons (esMX shares the Spanish icon).
+ICONS = {loc: loc for loc in ("enUS", "deDE", "esES", "frFR", "itIT", "ptBR", "ruRU", "koKR", "zhCN", "zhTW")}
+ICONS["esMX"] = "esES"
+
+
 def write_pack(out_dir, lines, meta, generator, extra_files=()):
     """lines: key -> rest of the line (without "key\\t"). meta: dict with title,
     notes, kind, source, target, priority. extra_files are listed first in the TOC.
@@ -93,11 +98,15 @@ def write_pack(out_dir, lines, meta, generator, extra_files=()):
         files.append(name)
 
     toc_name = os.path.basename(os.path.normpath(out_dir)) + ".toc"
+    # Packs show the icon of the language they translate into (WowDict/Icons);
+    # packs for every language show WowDict's own icon.
+    icon = ICONS.get(meta["target"], "WowDict")
     with open(os.path.join(out_dir, toc_name), "w", encoding="utf-8", newline="\n") as f:
         f.write("## Interface: %s\n" % INTERFACE)
         f.write("## Title: %s\n" % meta["title"])
         f.write("## Notes: %s\n" % meta["notes"])
         f.write("## Author: %s\n" % AUTHOR)
+        f.write("## IconTexture: Interface\\AddOns\\WowDict\\Icons\\%s\n" % icon)
         f.write("## Version: @project-version@\n")
         f.write("## Dependencies: WowDict\n")
         f.write("## LoadOnDemand: 1\n")

@@ -2,6 +2,7 @@
 ## Title: WowDict WoW glossary
 ## Notes: Hand-written WoW slang and player jargon in every client language, for WowDict. Loaded on demand.
 ## Author: Boshi Lian
+## IconTexture: Interface\AddOns\WowDict\Icons\WowDict
 ## Version: @project-version@
 ## Dependencies: WowDict
 ## LoadOnDemand: 1
