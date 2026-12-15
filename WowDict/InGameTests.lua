@@ -300,20 +300,16 @@ test("chat messages are found under the cursor", function()
         local chat = _G["ChatFrame" .. i]
         if chat and chat:IsVisible() then
             -- The bottom visible line with readable text, laid out by an earlier frame.
-            -- Combat log lines are protected |K tokens: addons cannot read them.
-            local fs, protected
+            -- Protected |K text (the combat log) is unreadable and ignored.
+            local fs
             for _, line in ipairs(chat.visibleLines or {}) do
                 local t = line:GetText()
-                if line:IsVisible() and type(t) == "string" and not ns.Hit.IsSecret(t) then
-                    if ns.Hit.StripEscapes(t):find("%a") then
-                        fs = line
-                        break
-                    elseif t:find("|K") then
-                        protected = true
-                    end
+                if line:IsVisible() and type(t) == "string" and not ns.Hit.IsSecret(t)
+                    and ns.Hit.StripEscapes(t):find("%a") then
+                    fs = line
+                    break
                 end
             end
-            if not fs and protected then note(chat:GetName() .. ": protected text only, unreadable") end
             if fs then
                 tried = tried + 1
                 local name = chat:GetName()
