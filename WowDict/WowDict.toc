@@ -3,6 +3,7 @@
 ## Notes: Screen word lookup: hold Alt and hover English text to see Chinese definitions.
 ## Notes-zhCN: 屏幕取词：按住 Alt 将鼠标移到英文上即可显示中文释义。
 ## Author: Boshi Lian
+## IconTexture: Interface\AddOns\WowDict\Icons\WowDict
 ## Version: @project-version@
 ## SavedVariables: WowDictDB
 
