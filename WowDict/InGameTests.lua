@@ -336,7 +336,7 @@ test("chat messages are found under the cursor", function()
             end
         end
     end
-    if tried == 0 then skip("no chat lines visible") end
+    if tried == 0 then skip("no readable chat lines visible") end
 end)
 
 -- Windows and bindings ---------------------------------------------------------
