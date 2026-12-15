@@ -195,6 +195,55 @@ T.test("core: settings build with dropdowns and per-dictionary sliders", functio
     ns.Options.Window():Hide()
 end)
 
+local function textsSince(before)
+    local out = {}
+    for i = before + 1, #Stub.frames do
+        local f = Stub.frames[i]
+        if f._type == "FontString" and f._text then out[#out + 1] = f._text end
+    end
+    return table.concat(out, "\n")
+end
+
+T.test("core: without a language pack no language is chosen and lookup stays off", function()
+    ns.Packs.Reset()
+    ns.Packs.Register({ id = "T_index", kind = "wow-index", source = "enUS", target = "*", priority = 10 })
+    ns.Packs.Register({ id = "T_gloss", kind = "glossary", source = "*", target = "*", priority = 5 })
+    ns.ResetDict()
+    T.eq(ns.TargetLanguage(), nil, "no zhCN fallback")
+    T.eq(ns.UILanguage(), "enUS", "interface follows the client")
+    T.eq(ns.EnsureDict(), false)
+    T.contains(table.concat(Stub.chat, "\n"), "No language pack installed")
+    T.eq(ns.LookupText("wolf"), nil)
+    local before = #Stub.frames
+    ns.Options.Register()
+    local texts = textsSince(before)
+    T.contains(texts, ns.T.NO_TARGET, "settings explain how to get a language")
+    T.contains(texts, ns.T.OPT_MORE_PACKS)
+
+    ns.Packs.Register({ id = "T_names_de", kind = "wow-names", source = "*", target = "deDE", priority = 10 })
+    T.eq(ns.TargetLanguage(), "deDE", "an installed language pack is chosen")
+    ns.ResetDict()
+end)
+
+T.test("core: dictionary list shows only loadable dictionaries, not the glossary", function()
+    T.fixture({ wo = "wolf\t3\twʊlf\tn. 狼\n" })
+    ns.Packs.Register({ id = "T_gloss", kind = "glossary", source = "*", target = "*", priority = 5,
+        credit = "GLOSSARY_ROW" })
+    ns.Packs.Register({ id = "T_index", kind = "wow-index", source = "enUS", target = "*", priority = 10 })
+    local before = #Stub.frames
+    ns.Options.Register()
+    local texts = textsSince(before)
+    T.ok(not texts:find("GLOSSARY_ROW", 1, true), "glossary is built in")
+    T.ok(not texts:find(ns.T.WOW_DATA, 1, true), "WoW row needs the target's names pack")
+
+    local info = C_AddOns.GetAddOnInfo
+    C_AddOns.GetAddOnInfo = function(i) return info(i), nil, nil, false, "DISABLED" end
+    ns.Packs.Reset()
+    ns.Packs.Discover()
+    C_AddOns.GetAddOnInfo = info
+    T.eq(#ns.Packs.All(), 0, "packs disabled in the AddOns list are not offered")
+end)
+
 T.test("core: whole-line names are looked up for tooltips", function()
     fixture()
     local text = ns.DescribeHit({

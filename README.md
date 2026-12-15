@@ -41,7 +41,7 @@ Bind **Pin**, **Next word** and **Previous word** to controller buttons (Key Bin
 
 ## Languages and dictionaries
 
-WowDict reads the game's language from the client. You choose the translation language in settings, from any language with installed packs. Only the packs for that pair are loaded.
+WowDict reads the game's language from the client. You choose the translation language in settings, from any language with installed packs. Only the packs for that pair are loaded. Install WowDict and a language pack ("WowDict: Any → <language>" on CurseForge); an installed language is chosen automatically. Without a language pack, word lookup stays off until you install one.
 
 | Packs | Source | License |
 |---|---|---|

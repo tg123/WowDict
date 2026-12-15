@@ -152,17 +152,21 @@ local function build(panel)
 
     heading(T.OPT_PACKS)
     local source, target = ns.SourceLanguage(), ns.TargetLanguage()
-    -- One row per dictionary: "英 → 汉（ECDICT）". The two WoW name packs
-    -- (source index + target names) form one row; reverse packs show their
-    -- real direction.
+    -- One row per dictionary that can be loaded: "英 → 汉（ECDICT）". The two
+    -- WoW name packs (source index + target names) form one row, shown only
+    -- with the target's names pack; reverse packs show their real direction.
+    -- The glossary comes with WowDict and is not listed.
     local rows, wowRow = {}, nil
-    for _, p in ipairs(ns.Packs.ForPair(source, target)) do
-        if p.kind == "wow-index" or p.kind == "wow-names" then
+    for _, p in ipairs(target and ns.Packs.ForPair(source, target) or {}) do
+        if p.kind == "glossary" then
+            -- built in
+        elseif p.kind == "wow-index" or p.kind == "wow-names" then
             if not wowRow then
                 wowRow = { ids = {}, from = source, to = target, credit = T.WOW_DATA }
                 rows[#rows + 1] = wowRow
             end
             wowRow.ids[#wowRow.ids + 1] = p.id
+            wowRow.hasNames = wowRow.hasNames or p.kind == "wow-names"
         else
             local reverse = p.kind == "reverse"
             rows[#rows + 1] = {
@@ -172,19 +176,26 @@ local function build(panel)
         end
     end
     for _, row in ipairs(rows) do
-        local text = T.PACK_ROW:format(ns.Locale.ShortName(row.from), ns.Locale.ShortName(row.to), row.credit)
-        place(checkbox(panel, text, function() return not db().disabledPacks[row.ids[1]] end,
-            function(v)
-                for _, id in ipairs(row.ids) do ns.SetPackEnabled(id, v) end
-            end), 32)
-        local p = row.pack
-        if p and p.levels then
-            local s = slider(panel, 1, p.levels, function() return ns.PackLevel(p.id) end,
-                function(v) ns.SetPackLevel(p.id, v) end, function(v) return T.OPT_LEVEL:format(v) end)
-            s:SetPoint("TOPLEFT", 62, y - 4)
-            y = y - 30
+        if row ~= wowRow or row.hasNames then
+            local text = T.PACK_ROW:format(ns.Locale.ShortName(row.from), ns.Locale.ShortName(row.to), row.credit)
+            place(checkbox(panel, text, function() return not db().disabledPacks[row.ids[1]] end,
+                function(v)
+                    for _, id in ipairs(row.ids) do ns.SetPackEnabled(id, v) end
+                end), 32)
+            local p = row.pack
+            if p and p.levels then
+                local s = slider(panel, 1, p.levels, function() return ns.PackLevel(p.id) end,
+                    function(v) ns.SetPackLevel(p.id, v) end, function(v) return T.OPT_LEVEL:format(v) end)
+                s:SetPoint("TOPLEFT", 62, y - 4)
+                y = y - 30
+            end
         end
     end
+    local more = label(panel, T.OPT_MORE_PACKS)
+    more:SetWidth(560)
+    more:SetTextColor(0.7, 0.7, 0.7)
+    place(more)
+    y = y - 14
 
     heading(T.OPT_MODIFIER)
     local mods = {}
@@ -213,8 +224,15 @@ local function build(panel)
     reload:Hide()
     local function changed() reload:Show() end
 
-    place(dropdown(panel, 220, langs, function() return ns.TargetLanguage() end,
-        function(v) db().target = v; changed() end), 32)
+    if #langs == 0 then
+        local none = label(panel, T.NO_TARGET)
+        none:SetWidth(560)
+        place(none)
+        y = y - 14
+    else
+        place(dropdown(panel, 220, langs, function() return ns.TargetLanguage() end,
+            function(v) db().target = v; changed() end), 32)
+    end
     reload:SetPoint("TOPLEFT", 262, y + 26)
     y = y - 6
 

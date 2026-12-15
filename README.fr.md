@@ -36,7 +36,7 @@ Associez **Épingler**, **Mot suivant** et **Mot précédent** à des boutons de
 
 ## Langues et dictionnaires
 
-WowDict lit la langue du jeu depuis le client ; la langue de traduction se choisit dans les options (toute langue dont des modules sont installés). Seuls les modules de cette paire sont chargés.
+WowDict lit la langue du jeu depuis le client ; la langue de traduction se choisit dans les options (toute langue dont des modules sont installés). Seuls les modules de cette paire sont chargés. Installez WowDict et un pack de langue (« WowDict: Any → <langue> » sur CurseForge) ; une langue installée est choisie automatiquement. Sans pack de langue, la recherche de mots reste désactivée jusqu'à ce que vous en installiez un.
 
 | Modules | Source | Licence |
 |---|---|---|

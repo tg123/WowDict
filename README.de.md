@@ -36,7 +36,7 @@ Belege **Anheften**, **Nächstes Wort** und **Vorheriges Wort** mit Controller-T
 
 ## Sprachen und Wörterbücher
 
-WowDict liest die Spielsprache aus dem Client; die Übersetzungssprache wählst du in den Einstellungen (jede Sprache mit installierten Paketen). Geladen werden nur die Pakete für dieses Sprachpaar.
+WowDict liest die Spielsprache aus dem Client; die Übersetzungssprache wählst du in den Einstellungen (jede Sprache mit installierten Paketen). Geladen werden nur die Pakete für dieses Sprachpaar. Installiere WowDict und ein Sprachpaket („WowDict: Any → <Sprache>“ auf CurseForge); eine installierte Sprache wird automatisch gewählt. Ohne Sprachpaket bleibt die Wortsuche aus, bis du eines installierst.
 
 | Pakete | Quelle | Lizenz |
 |---|---|---|

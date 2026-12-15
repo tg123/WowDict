@@ -67,7 +67,8 @@ Stub.packs = PACKS
 local packMeta = {}
 for i, id in ipairs(PACKS) do packMeta[i] = tocMeta(root .. "/" .. id .. "/" .. id .. ".toc") end
 C_AddOns.GetNumAddOns = function() return Stub.installPacks and #PACKS or 0 end
-C_AddOns.GetAddOnInfo = function(i) return PACKS[i] end
+-- Like the game for load-on-demand addons that are not loaded yet.
+C_AddOns.GetAddOnInfo = function(i) return PACKS[i], PACKS[i], "", false, "DEMAND_LOADED" end
 C_AddOns.GetAddOnMetadata = function(i, field) return packMeta[i] and packMeta[i][field] end
 Stub.installPacks = true
 

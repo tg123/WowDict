@@ -36,7 +36,7 @@ Associe **Fixar**, **Próxima palavra** e **Palavra anterior** a botões do cont
 
 ## Idiomas e dicionários
 
-O WowDict lê o idioma do jogo no cliente; o idioma de tradução é escolhido nas opções (qualquer idioma com módulos instalados). Só os módulos desse par são carregados.
+O WowDict lê o idioma do jogo no cliente; o idioma de tradução é escolhido nas opções (qualquer idioma com módulos instalados). Só os módulos desse par são carregados. Instale o WowDict e um pacote de idioma ("WowDict: Any → <idioma>" no CurseForge); um idioma instalado é escolhido automaticamente. Sem pacote de idioma, a consulta de palavras fica desligada até você instalar um.
 
 | Módulos | Fonte | Licença |
 |---|---|---|
