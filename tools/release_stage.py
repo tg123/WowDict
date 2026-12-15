@@ -55,11 +55,14 @@ def assign(projects, packs):
     return out
 
 
-def content_hash(root, folders):
-    """SHA-256 over the relative paths and bytes of every file in folders.
+def content_hash(root, folders, requires=()):
+    """SHA-256 over the relative paths and bytes of every file in folders,
+    plus the project's CurseForge dependencies (so changing them re-uploads).
     TOCs still read @project-version@ here, so the release version does not
     change the hash."""
     h = hashlib.sha256()
+    if requires:
+        h.update(("requires:" + ",".join(requires)).encode("utf-8") + b"\0")
     for folder in folders:
         base = os.path.join(root, folder)
         for dirpath, dirnames, filenames in os.walk(base):
@@ -76,7 +79,7 @@ def content_hash(root, folders):
     return h.hexdigest()
 
 
-def pkgmeta(folders, changelog):
+def pkgmeta(folders, changelog, requires=()):
     # The packager copies the project directory into .release/<package-as>
     # and moves every addon folder up to the top level of the zip;
     # package-as must name one of them (the one whose TOC it reads).
@@ -84,6 +87,9 @@ def pkgmeta(folders, changelog):
     lines = ["package-as: %s" % first, "enable-nolib-creation: no"]
     if changelog:
         lines += ["manual-changelog: CHANGELOG.md"]
+    if requires:
+        # CurseForge project relations (by slug), set on upload.
+        lines += ["", "required-dependencies:"] + ["  - %s" % s for s in requires]
     lines += ["", "move-folders:"]
     lines += ["  %s/%s: %s" % (first, f, f) for f in folders]
     lines += ["", "ignore:", "  - CHANGELOG.md",
@@ -121,6 +127,7 @@ def main():
     packs = sorted(d for d in os.listdir(ROOT)
                    if d.startswith("WowDict_") and os.path.isfile(os.path.join(ROOT, d, d + ".toc")))
     plan = assign(projects, packs)
+    main_slug = next(p["slug"] for p in projects if p["targets"] is None)
     if os.path.exists(args.out):
         # git marks its object files read-only, which Windows refuses to delete.
         shutil.rmtree(args.out, onerror=lambda fn, p, _: (os.chmod(p, stat.S_IWRITE), fn(p)))
@@ -140,12 +147,13 @@ def main():
         shutil.copy(os.path.join(ROOT, "LICENSE"), d)
         if args.changelog:
             shutil.copy(args.changelog, os.path.join(d, "CHANGELOG.md"))
+        requires = [] if p["targets"] is None else [main_slug]
         with open(os.path.join(d, ".pkgmeta"), "w", encoding="utf-8", newline="\n") as f:
-            f.write(pkgmeta(folders, args.changelog))
+            f.write(pkgmeta(folders, args.changelog, requires))
         if args.version:
             commit(d, args.version, args.origin)
         print("%s: %d folders" % (p["slug"], len(folders)), file=sys.stderr)
-        print("\t".join([p["slug"], d, p["curse"], content_hash(d, folders)]))
+        print("\t".join([p["slug"], d, p["curse"], content_hash(d, folders, requires)]))
 
 
 if __name__ == "__main__":
