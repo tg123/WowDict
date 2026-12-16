@@ -152,6 +152,7 @@ uv run tools/textnorm.py        # after changing normalisation: regenerates WowD
 - the no-globals check;
 - the bundled font;
 - pack loading for the current language pair;
+- every installed dictionary: its metadata, then loading each pack, its difficulty levels and a common word. Packs outside the current pair are dropped again to save memory, so `/reload` before changing languages;
 - dictionary, glossary and WoW-name lookups;
 - the cursor sweeping every word of wrapped text in each justification;
 - wrapping checked against the client's own line count;

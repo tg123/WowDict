@@ -49,7 +49,8 @@ def main():
                 if not (matches(p.get("X-WowDict-Source"), s) and matches(p.get("X-WowDict-Target"), t)):
                     continue
                 if kind == "general":
-                    letter = LETTER.get(p.get("X-WowDict-Credit"), "?")
+                    credit = re.sub(r" \+ wordfreq$", "", p.get("X-WowDict-Credit", ""))
+                    letter = LETTER.get(credit, "?")
                     if letter == "W" and "via English" in p.get("Notes", ""):
                         letter = "w"
                     letters.add(letter)

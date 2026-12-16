@@ -191,6 +191,13 @@ def pack_meta(source, target, pivot):
 # Pairs that have a direct dictionary are not pivoted.
 DIRECT_PAIRS = {("deDE", "zhCN"), ("deDE", "zhTW"), ("zhCN", "deDE"), ("zhTW", "deDE"),
                 ("zhCN", "zhTW"), ("zhTW", "zhCN")}
+# Russian translations carry stress marks (драко́н) that game text never has.
+STRESS_RE = re.compile("[\u0300\u0301]")
+
+
+def source_word(word, locale):
+    """A translation word as it appears in game text, for keys and levels."""
+    return STRESS_RE.sub("", word) if locale == "ruRU" else word
 
 
 def build_wiktionary_en():
@@ -199,6 +206,9 @@ def build_wiktionary_en():
     path = fetch(KAIKKI_URL.format("English", "English"), "kaikki-English.jsonl.gz")
     out = defaultdict(dict)    # target locale -> english key -> [ipa, [lines]]
     pivot = defaultdict(dict)  # (source, target) -> key -> [lines]
+    # English keys drop non-ASCII ("café" -> "caf"), so the level is taken from
+    # the source spellings; spellings sharing a key take the easiest level.
+    key_levels = {}
     with gzip.open(path, "rt", encoding="utf-8") as f:
         for raw in f:
             try:
@@ -233,6 +243,7 @@ def build_wiktionary_en():
                     if loc == "zhCN":
                         continue  # English -> Simplified Chinese comes from ECDICT
                     _, lines = out[loc].setdefault(key, [ipa, []])
+                    key_levels[key] = min(key_levels.get(key, 10), word_level(word, "enUS"))
                     line = clean((label + ": " if label else "") + ", ".join(words))
                     if len(lines) < MAX_DEFS and line not in lines:
                         lines.append(line)
@@ -245,7 +256,7 @@ def build_wiktionary_en():
                             continue
                         line = clean(gloss + ": " + ", ".join(b_words))
                         for aw in a_words:
-                            ak = textnorm.name_key(aw, a_main)
+                            ak = textnorm.name_key(source_word(aw, a_main), a_main)
                             if not ak:
                                 continue
                             lines = pivot[(a, b)].setdefault(ak, [])
@@ -254,8 +265,7 @@ def build_wiktionary_en():
     for loc, entries in out.items():
         lines = {}
         for k, (ipa, defs) in entries.items():
-            lv = word_level(k, "enUS")
-            lines[k] = "%d\t%s\t%s" % (lv, ipa.strip("/[]"), "\t".join(defs))
+            lines[k] = "%d\t%s\t%s" % (key_levels[k], ipa.strip("/[]"), "\t".join(defs))
         meta = pack_meta("enUS", loc, False)
         size = pack.write_pack(os.path.join(ROOT, "WowDict_Wiktionary_enUS_%s" % loc.split(",")[0]), lines, meta,
                                "tools/build_general.py from Wiktionary via kaikki.org (%s)" % CC)

@@ -6,6 +6,9 @@ local _, ns = ...
 
 local tests = {}
 local function test(name, fn) tests[#tests + 1] = { name = name, fn = fn } end
+-- A test that runs over several frames: fn may call wait() to yield one frame.
+local function slowTest(name, fn) tests[#tests + 1] = { name = name, fn = fn, slow = true } end
+local wait = coroutine.yield
 
 local SKIP = {}
 local function skip(reason) error({ [SKIP] = true, reason = reason }, 0) end
@@ -192,6 +195,93 @@ test("WoW names from game data", function()
     local e = ns.Dict.LookupPhrase("Elwynn Forest")
     ok(e and (e.official or e.wowWord), "Elwynn Forest")
     note("Elwynn Forest -> " .. ns.UI.ShortText(e))
+end)
+
+-- Every installed dictionary ---------------------------------------------------
+
+-- Common words per game language; every general pack must know one of them.
+local COMMON = {
+    enUS = { "dragon", "water", "fire" }, deDE = { "drache", "wasser", "feuer" },
+    frFR = { "dragon", "eau", "feu" }, esES = { "dragón", "agua", "fuego" }, esMX = { "dragón", "agua", "fuego" },
+    itIT = { "drago", "acqua", "fuoco" }, ptBR = { "dragão", "água", "fogo" },
+    ruRU = { "дракон", "вода", "огонь" }, koKR = { "용", "물", "불" },
+    zhCN = { "龙", "水", "火" }, zhTW = { "龍", "水", "火" },
+}
+local KINDS = { general = true, reverse = true, glossary = true, ["wow-index"] = true, ["wow-names"] = true }
+
+local function installedPacks()
+    local list = {}
+    for _, p in ipairs(ns.Packs.All()) do
+        if p.installed then list[#list + 1] = p end
+    end
+    table.sort(list, function(a, b) return a.id < b.id end)
+    return list
+end
+
+local function rawLine(p, key)
+    local b = p.buckets[#key >= 2 and key:sub(1, 2) or key .. " "]
+    if not b then return nil end
+    local s, e = b:find("\n" .. key .. "\t", 1, true)
+    return s and b:match("^[^\n]*", e + 1)
+end
+
+test("every installed dictionary declares its kind, languages and levels", function()
+    local list, kinds, bad = installedPacks(), {}, {}
+    ok(#list > 0, "no dictionary packs installed")
+    for _, p in ipairs(list) do
+        kinds[p.kind] = (kinds[p.kind] or 0) + 1
+        if not KINDS[p.kind] then bad[#bad + 1] = p.id .. ": kind " .. tostring(p.kind) end
+        if (p.source or "") == "" or (p.target or "") == "" then bad[#bad + 1] = p.id .. ": languages" end
+        if p.kind == "general" and p.levels ~= 10 then bad[#bad + 1] = p.id .. ": no difficulty levels" end
+    end
+    local parts = {}
+    for k, n in pairs(kinds) do parts[#parts + 1] = k .. " " .. n end
+    table.sort(parts)
+    note(#list .. " packs: " .. table.concat(parts, ", "))
+    eq(#bad, 0, table.concat(bad, "; "))
+end)
+
+slowTest("every installed dictionary loads, is graded and finds a common word", function()
+    local list, bad, dropped = installedPacks(), {}, 0
+    if #list == 0 then skip("no dictionary packs installed") end
+    ns.EnsureDict() -- the current pair stays loaded; only other packs are dropped
+    local load = C_AddOns and C_AddOns.LoadAddOn or LoadAddOn
+    for _, p in ipairs(list) do
+        local wasLoaded = p.loaded
+        if not wasLoaded then
+            local loaded, reason = load(p.id)
+            if not (loaded and p.loaded) then bad[#bad + 1] = p.id .. ": not loaded (" .. tostring(reason) .. ")" end
+        end
+        if p.loaded then
+            if not (next(p.buckets) or next(p.glossary) or p.concepts) then bad[#bad + 1] = p.id .. ": empty" end
+            if p.kind == "general" then
+                local source = p.source:match("^[^,]+")
+                local found
+                for _, w in ipairs(COMMON[source] or {}) do
+                    local line = rawLine(p, w)
+                    if line and line:sub(1, 1) == "@" then line = rawLine(p, line:sub(2)) end
+                    if line then
+                        found = w
+                        local level = tonumber(line:match("^(%d+)\t"))
+                        if not (level and level >= 1 and level <= 10) then bad[#bad + 1] = p.id .. ": " .. w .. " has no level" end
+                        break
+                    end
+                end
+                if not found then bad[#bad + 1] = p.id .. ": none of " .. table.concat(COMMON[source] or {}, ", ") end
+            end
+            if not wasLoaded then
+                -- Packs outside the current language pair are dropped again to
+                -- free memory; WoW cannot unload them, so they return after /reload.
+                p.buckets, p.glossary, p.concepts, p.loaded = {}, {}, nil, false
+                dropped = dropped + 1
+                collectgarbage("collect")
+            end
+        end
+        wait()
+    end
+    ns.Dict.ClearCache()
+    note(("%d packs checked, %d loaded for this test and dropped: /reload before changing languages"):format(#list, dropped))
+    eq(#bad, 0, table.concat(bad, "; "))
 end)
 
 -- Screen word lookup ----------------------------------------------------------
@@ -407,6 +497,19 @@ local function run(filter)
     end
     log("WowDict tests" .. (filter ~= "" and (" matching " .. filter) or "") .. " ("
         .. (select(4, GetBuildInfo()) or "?") .. ")")
+    local function finish(t, good, err)
+        if good then
+            passed = passed + 1
+            log("  |cff60ff60ok|r   " .. t.name)
+        elseif type(err) == "table" and err[SKIP] then
+            skipped = skipped + 1
+            log("  |cffffd100skip|r " .. t.name .. " (" .. err.reason .. ")")
+        else
+            failed = failed + 1
+            log("  |cffff6060FAIL|r " .. t.name)
+            for l in tostring(err):gmatch("[^\n]+") do log("        " .. l) end
+        end
+    end
     local function step()
         i = i + 1
         local t = tests[i]
@@ -418,21 +521,27 @@ local function run(filter)
             return
         end
         if filter == "" or t.name:lower():find(filter, 1, true) then
+            if t.slow then
+                -- Resumed once per frame; errors cannot carry a stack across
+                -- coroutine.yield, but ok/eq messages include the line.
+                local co = coroutine.create(t.fn)
+                local function resume()
+                    local good, err = coroutine.resume(co)
+                    if good and coroutine.status(co) ~= "dead" then
+                        C_Timer.After(0, resume)
+                        return
+                    end
+                    finish(t, good, err)
+                    C_Timer.After(0, step)
+                end
+                resume()
+                return
+            end
             local good, err = xpcall(t.fn, function(e)
                 if type(e) == "table" and e[SKIP] then return e end
                 return tostring(e) .. "\n" .. debugstack(2, 3, 0)
             end)
-            if good then
-                passed = passed + 1
-                log("  |cff60ff60ok|r   " .. t.name)
-            elseif type(err) == "table" and err[SKIP] then
-                skipped = skipped + 1
-                log("  |cffffd100skip|r " .. t.name .. " (" .. err.reason .. ")")
-            else
-                failed = failed + 1
-                log("  |cffff6060FAIL|r " .. t.name)
-                for l in tostring(err):gmatch("[^\n]+") do log("        " .. l) end
-            end
+            finish(t, good, err)
         end
         C_Timer.After(0, step) -- one test per frame keeps the script watchdog happy
     end
