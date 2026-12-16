@@ -53,7 +53,7 @@ read_globals = {
 
 files["WowDict/InGameTests.lua"] = {
     globals = { "SLASH_WOWDICTTEST1", "SLASH_WOWDICTTEST2" },
-    read_globals = { "GetBuildInfo", "debugstack", "NUM_CHAT_WINDOWS" },
+    read_globals = { "GetBuildInfo", "debugstack", "NUM_CHAT_WINDOWS", "IsAddOnLoaded" },
 }
 files["ci/**"] = { globals = { "Stub" }, allow_defined_top = true, ignore = { "212" } }
 files["ci/wow_stubs.lua"] = { allow_defined_top = true, globals = {

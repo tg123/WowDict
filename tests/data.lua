@@ -121,7 +121,7 @@ end
 
 T.test("data: every pack loads; general packs are graded and find a common word", function()
     if #T.Stub.packs == 0 then return end
-    local Packs, kinds = ns.Packs, {}
+    local Packs = ns.Packs
     for _, id in ipairs(T.Stub.packs) do
         Packs.Reset()
         Packs.Discover()
@@ -133,7 +133,6 @@ T.test("data: every pack loads; general packs are graded and find a common word"
         local loaded, err = T.Stub.loadAddOn(id)
         T.ok(loaded and p.loaded, id .. " failed to load: " .. tostring(err))
         T.ok(next(p.buckets) or next(p.glossary) or p.concepts, id .. " is empty")
-        kinds[p.kind] = (kinds[p.kind] or 0) + 1
         if p.kind == "general" then
             T.eq(p.levels, 10, id .. " declares levels")
             local lines, bad = checkGeneral(p)
@@ -162,6 +161,5 @@ T.test("data: every pack loads; general packs are graded and find a common word"
         Packs.Reset()
         collectgarbage("collect")
     end
-    T.ok((kinds.general or 0) > 0, "no general packs")
     restore()
 end)

@@ -244,6 +244,11 @@ end)
 slowTest("every installed dictionary loads, is graded and finds a common word", function()
     local list, bad, dropped = installedPacks(), {}, 0
     if #list == 0 then skip("no dictionary packs installed") end
+    -- WoW cannot unload addons: packs dropped by an earlier run stay "loaded" but empty.
+    local isLoaded = C_AddOns and C_AddOns.IsAddOnLoaded or IsAddOnLoaded
+    for _, p in ipairs(list) do
+        if not p.loaded and isLoaded and isLoaded(p.id) then skip("packs dropped by an earlier run; /reload first") end
+    end
     ns.EnsureDict() -- the current pair stays loaded; only other packs are dropped
     local load = C_AddOns and C_AddOns.LoadAddOn or LoadAddOn
     for _, p in ipairs(list) do
