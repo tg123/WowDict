@@ -157,7 +157,7 @@ end)
 test("inflected forms resolve to their base word", function()
     local p = hasKind("general")
     if ns.SourceLanguage() ~= "enUS" or not p then skip("English general dictionary only") end
-    -- grew is level 1: show every word for this test, whatever the difficulty setting.
+    -- Show every word for this test, whatever the difficulty setting.
     local saved = ns.db.packLevels[p.id]
     ns.db.packLevels[p.id] = nil
     ns.Dict.ClearCache()

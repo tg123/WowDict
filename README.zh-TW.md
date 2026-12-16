@@ -14,7 +14,7 @@
 - **字典視窗**（小地圖按鈕或 `/wd`）：輸入時給出候選詞，右側顯示完整釋義，還能從翻譯語言反查遊戲語言。
 - **滑鼠提示面板**：在滑鼠提示旁列出其中的 WoW 名稱與魔獸專有詞，不用逐一懸停；搖桿也能用。
 - 先比對片語（look forward to）與完整名稱（Thunder Bluff），再比對單字；詞形會還原（wolves → wolf，went → go）；由兩個已知詞拼成的生詞會被拆開（Thistlefur → thistle + fur）。
-- 難度分級：替單字標了等級的字典（1 = 最常見，10 = 最罕見）會在設定裡有一個滑桿，可以隱藏低於你程度的詞。
+- 難度分級：所有通用字典以相同方法，依原文語言的常見程度將各語言的詞分為 1–10 級（1 = 最常見，10 = 最罕見），可在設定裡用滑桿隱藏低於你程度的詞。WoW 名稱、WoW 造詞與玩家術語不分級。詳見下方「難度分級是怎麼做的」。
 - 每個字典都可以在設定裡關閉，關閉後不會載入。
 - 介面語言預設跟隨翻譯語言，也可以另外設定。已翻譯全部 11 種用戶端語言，內建字型涵蓋所有文字。
 - 唯讀、不汙染（taint-free）：WowDict 使用自己的彈窗與面板，從不修改暴雪框架或安全框架，除 WoW 必需的之外不定義任何全域變數。
@@ -40,7 +40,7 @@ WowDict 從用戶端讀取遊戲語言，翻譯語言在設定裡選擇（可選
 
 | 字典包 | 來源 | 授權 |
 |---|---|---|
-| `WowDict_ECDICT_enUS_zhCN`、`WowDict_ECDICT_Reverse_enUS_zhCN` | [ECDICT](https://github.com/skywind3000/ECDICT)：英 ↔ 中，含難度分級 | MIT |
+| `WowDict_ECDICT_enUS_zhCN`、`WowDict_ECDICT_Reverse_enUS_zhCN` | [ECDICT](https://github.com/skywind3000/ECDICT)：英 ↔ 中，含難度分級 | 釋義 MIT；詞頻分級及排序 CC BY-SA 4.0 |
 | `WowDict_CEDICT_zhCN_enUS`、`..._zhTW_enUS` | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict)：中 → 英 | CC BY-SA 4.0 |
 | `WowDict_HanDeDict_*` | [HanDeDict](https://github.com/zydeo/HanDeDict)：中 ↔ 德 | CC BY-SA |
 | `WowDict_Wiktionary_<來源>_<目標>` | [維基詞典](https://www.wiktionary.org/)（經 [kaikki.org](https://kaikki.org/)）：各語言 → 英、英 → 各語言，其他語言組合透過英語翻譯表連接 | CC BY-SA |
@@ -49,6 +49,38 @@ WowDict 從用戶端讀取遊戲語言，翻譯語言在設定裡選擇（可選
 
 各語言組合的涵蓋情況、字典包格式與開發說明請見[英文 README](README.md)。
 
+### 難度分級是怎麼做的
+
+等級衡量的是一個詞在**本身語言裡有多常見**，依據語料詞頻估算，不等同於 CEFR、HSK 等學習或考試等級。建置時由 `tools/difficulty.py` 以相同方法為所有語言、所有通用字典計算：
+
+1. **依原詞評級，不看翻譯。** 詞依它本身所屬的語言（即遊戲文字的語言）評級。同一個德語詞在德 → 中、德 → 法字典裡等級相同；透過英語連接的字典也不會用中間的英語詞評級。
+2. **詞頻資料：** 使用 [wordfreq 3.1.1](https://github.com/rspeer/wordfreq)，依語言結合維基百科、字幕、新聞、網頁文字等多種語料。每種語言查自己的詞表；esES 與 esMX 共用西班牙語詞表，簡體與繁體中文共用中文詞表（wordfreq 會把繁體字轉成簡體再查）。
+3. **Zipf 值：** wordfreq 以 Zipf 值表示詞頻，即每十億詞中出現次數的常用對數。Zipf 6 約為每千詞出現一次，Zipf 3 約為每百萬詞出現一次；每差 1，頻率相差 10 倍。
+4. **等級：** 所有語言使用同一組分界：
+
+   | 等級 | Zipf | 至少每多少詞出現一次 |
+   |---|---|---|
+   | 1 | ≥ 5.5 | 3200 |
+   | 2 | 5.0–5.5 | 1 萬 |
+   | 3 | 4.7–5.0 | 2 萬 |
+   | 4 | 4.4–4.7 | 4 萬 |
+   | 5 | 4.1–4.4 | 8 萬 |
+   | 6 | 3.8–4.1 | 16 萬 |
+   | 7 | 3.5–3.8 | 32 萬 |
+   | 8 | 3.2–3.5 | 64 萬 |
+   | 9 | 3.0–3.2 | 100 萬 |
+   | 10 | < 3.0 或詞表未收錄 | 更少 |
+
+5. **片語與詞形：** 片語（如 look forward to）使用 wordfreq 對各組成詞的合併估算；中文先用 jieba 斷詞，韓語先用 MeCab 斷詞。跳轉到原形的變化形（went → go）顯示原形的詞條和等級；英漢字典裡有獨立詞條的變化形，取自身與原形中較容易的等級。
+6. **反查：** 漢 → 英反查字典用同樣的英語等級排序候選詞，並排除 10 級詞。
+
+WoW 術語、WoW 官方名稱與 WoW 造詞沒有等級，滑桿不會隱藏它們。
+
+已知限制：
+- 分界是絕對值，不是各語言內部的排名。德語、俄語、韓語等變化形或複合詞多的語言，頻率會分散到各個詞形上，同樣基礎的詞可能比英語評得更難；等級最好只在同一語言內比較。
+- 詞頻表未收錄的詞一律為 10 級，即使只是詞表缺漏。
+- 詞頻反映的是一般文字：在魔獸裡常見、在別處少見的詞仍依一般詞頻評級。
+
 ## 授權
 
-MIT。字典資料：ECDICT（MIT）；CC-CEDICT、HanDeDict 與維基詞典為 CC BY-SA，由它們產生的字典包同樣為 CC BY-SA。WoW 名稱屬於暴雪娛樂的遊戲資料。內建字型衍生自 Noto Sans SC / TC / KR 與 Noto Sans，採用 SIL 開放字型授權 1.1。
+MIT。字典資料：ECDICT 釋義（MIT）；CC-CEDICT、HanDeDict 與維基詞典為 CC BY-SA，由它們產生的字典包同樣為 CC BY-SA。難度分級（及英漢反查排序）使用 wordfreq 的 CC BY-SA 4.0 詞頻資料，署名見 LICENSE。WoW 名稱屬於暴雪娛樂的遊戲資料。內建字型衍生自 Noto Sans SC / TC / KR 與 Noto Sans，採用 SIL 開放字型授權 1.1。

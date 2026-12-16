@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# /// script
+# dependencies = ["wordfreq[cjk]==3.1.1"]
+# ///
 """Build general dictionary packs from open dictionaries (all CC BY-SA):
 
   CC-CEDICT  (mdbg.net)        Chinese -> English:  WowDict_CEDICT_zhCN_enUS, WowDict_CEDICT_zhTW_enUS
@@ -9,9 +12,9 @@
                                for German, French, Spanish, Italian, Portuguese, Russian, Korean
 
 Lines follow the general pack format (tools/pack.py):
-  key \t phonetic \t definition ...        or   key \t @lemma (inflected form)
+  key \t level \t phonetic \t definition ...   or   key \t @lemma (inflected form)
 
-Usage: python tools/build_general.py [--only cedict,handedict,wiktionary] [--langs deDE,frFR]
+Usage: uv run tools/build_general.py [--only cedict,handedict,wiktionary] [--langs deDE,frFR]
 Downloads are cached in tools/.cache/general/.
 """
 
@@ -27,6 +30,7 @@ from collections import defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pack  # noqa: E402
 import textnorm  # noqa: E402
+from difficulty import word_level  # noqa: E402
 
 ROOT = textnorm.ROOT
 CACHE = os.path.join(ROOT, "tools", ".cache", "general")
@@ -92,13 +96,14 @@ def chinese_packs(entries, target, credit, folder):
                 d = clean(d)
                 if d and d not in defs and len(defs) < MAX_DEFS * 2:
                     defs.append(d)
-        lines = {k: "%s\t%s" % (phon, "\t".join(defs[:MAX_DEFS * 2])) for k, (phon, defs) in merged.items()}
+        lines = {k: "%d\t%s\t%s" % (word_level(k, locale), phon, "\t".join(defs[:MAX_DEFS * 2]))
+                 for k, (phon, defs) in merged.items()}
         out = os.path.join(ROOT, "WowDict_%s_%s_%s" % (folder, locale, target))
         size = pack.write_pack(out, lines, {
             "title": "WowDict %s %s-%s" % (credit, locale, target),
             "notes": "%s dictionary (%s -> %s) for WowDict. Loaded on demand." % (credit, locale, target),
             "kind": "general", "source": locale, "target": target, "priority": 20,
-            "credit": credit, "license": CC,
+            "credit": credit + " + wordfreq", "license": CC, "levels": 10,
         }, "tools/build_general.py from %s (%s)" % (credit, CC))
         print("%s %s->%s: %d entries, %d bytes" % (credit, locale, target, len(lines), size), file=sys.stderr)
 
@@ -134,13 +139,14 @@ def build_handedict():
                     score = (term != d, len(terms), len(e[idx]))
                     if head not in index[key] or score < index[key][head]:
                         index[key][head] = score
-        lines = {k: "\t" + "\t".join(sorted(v, key=v.get)[:MAX_DEFS * 2]) for k, v in index.items()}
+        lines = {k: "%d\t\t%s" % (word_level(k, "deDE"), "\t".join(sorted(v, key=v.get)[:MAX_DEFS * 2]))
+                 for k, v in index.items()}
         out = os.path.join(ROOT, "WowDict_HanDeDict_deDE_%s" % locale)
         size = pack.write_pack(out, lines, {
             "title": "WowDict HanDeDict deDE-%s" % locale,
             "notes": "German -> Chinese from HanDeDict for WowDict. Loaded on demand.",
             "kind": "general", "source": "deDE", "target": locale, "priority": 20,
-            "credit": "HanDeDict", "license": CC,
+            "credit": "HanDeDict + wordfreq", "license": CC, "levels": 10,
         }, "tools/build_general.py from HanDeDict (%s)" % CC)
         print("HanDeDict deDE->%s: %d entries, %d bytes" % (locale, len(lines), size), file=sys.stderr)
 
@@ -155,25 +161,6 @@ EN_TRANSLATIONS = {
     "de": "deDE", "fr": "frFR", "es": "esES,esMX", "it": "itIT", "pt": "ptBR", "ru": "ruRU", "ko": "koKR",
 }
 MAX_WORDS_PER_SENSE = 5
-
-
-def english_levels():
-    """English word -> ECDICT difficulty level, for the difficulty slider."""
-    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    import build_dict
-    path = os.path.join(ROOT, "tools", ".cache", "ecdict.csv")
-    if not os.path.exists(path):
-        build_dict.download(path)
-    import csv
-    levels = {}
-    with open(path, encoding="utf-8", newline="") as f:
-        for row in csv.DictReader(f):
-            w = row["word"].strip().lower()
-            if w and " " not in w:
-                lv = build_dict.word_level(row)
-                if lv < levels.get(w, 99):
-                    levels[w] = lv
-    return levels
 
 
 def translation_targets(t):
@@ -197,7 +184,7 @@ def pack_meta(source, target, pivot):
         "title": "WowDict Wiktionary %s-%s" % (source.split(",")[0], target.split(",")[0]),
         "notes": "%s -> %s from Wiktionary%s (kaikki.org) for WowDict." % (source, target, via),
         "kind": "general", "source": source, "target": target, "priority": 30 if pivot else 25,
-        "credit": "Wiktionary (kaikki.org)", "license": CC,
+        "credit": "Wiktionary (kaikki.org) + wordfreq", "license": CC, "levels": 10,
     }
 
 
@@ -210,7 +197,6 @@ def build_wiktionary_en():
     """English -> each language from the translation tables, plus every other
     pair linked through the same English sense (German Wolf <-> French loup)."""
     path = fetch(KAIKKI_URL.format("English", "English"), "kaikki-English.jsonl.gz")
-    levels = english_levels()
     out = defaultdict(dict)    # target locale -> english key -> [ipa, [lines]]
     pivot = defaultdict(dict)  # (source, target) -> key -> [lines]
     with gzip.open(path, "rt", encoding="utf-8") as f:
@@ -268,15 +254,14 @@ def build_wiktionary_en():
     for loc, entries in out.items():
         lines = {}
         for k, (ipa, defs) in entries.items():
-            lv = max((levels.get(p, 10) for p in k.split()), default=10)
+            lv = word_level(k, "enUS")
             lines[k] = "%d\t%s\t%s" % (lv, ipa.strip("/[]"), "\t".join(defs))
         meta = pack_meta("enUS", loc, False)
-        meta["levels"] = 10
         size = pack.write_pack(os.path.join(ROOT, "WowDict_Wiktionary_enUS_%s" % loc.split(",")[0]), lines, meta,
                                "tools/build_general.py from Wiktionary via kaikki.org (%s)" % CC)
         print("Wiktionary enUS->%s: %d entries, %d bytes" % (loc, len(lines), size), file=sys.stderr)
     for (a, b), entries in sorted(pivot.items()):
-        lines = {k: "\t" + "\t".join(v) for k, v in entries.items()}
+        lines = {k: "%d\t\t%s" % (word_level(k, a), "\t".join(v)) for k, v in entries.items()}
         dest = os.path.join(ROOT, "WowDict_Wiktionary_%s_%s" % (a.split(",")[0], b.split(",")[0]))
         size = pack.write_pack(dest, lines, pack_meta(a, b, True),
                                "tools/build_general.py from Wiktionary via kaikki.org (%s)" % CC)
@@ -325,7 +310,8 @@ def build_wiktionary(locales):
                     line = (pos + " " + g).strip()
                     if len(defs) < MAX_DEFS and line not in defs:
                         defs.append(line)
-        lines = {k: "%s\t%s" % (phon.strip("/[]"), "\t".join(defs)) for k, (phon, defs) in entries.items()}
+        lines = {k: "%d\t%s\t%s" % (word_level(k, main), phon.strip("/[]"), "\t".join(defs))
+                 for k, (phon, defs) in entries.items()}
         for k, lk in redirects.items():
             if k not in lines and lk in lines:
                 lines[k] = "@" + lk
@@ -334,7 +320,7 @@ def build_wiktionary(locales):
             "title": "WowDict Wiktionary %s-enUS" % main,
             "notes": "%s -> English from Wiktionary (kaikki.org) for WowDict. Loaded on demand." % language,
             "kind": "general", "source": locs, "target": "enUS", "priority": 20,
-            "credit": "Wiktionary (kaikki.org)", "license": CC,
+            "credit": "Wiktionary (kaikki.org) + wordfreq", "license": CC, "levels": 10,
         }, "tools/build_general.py from Wiktionary via kaikki.org (%s)" % CC)
         print("Wiktionary %s->enUS: %d entries, %d bytes" % (locs, len(lines), size), file=sys.stderr)
 
