@@ -17,7 +17,7 @@ One package runs on every current client: Retail, WoW Forever (including its gam
   - Phrases ("look forward to") and whole names ("Thunder Bluff") are matched before single words.
   - Inflections are reduced (wolves → wolf, went → go).
   - Unknown words glued from two known words are split (Thistlefur → thistle + fur).
-- Difficulty levels: dictionaries that rate their words (1 = most common, 10 = rarest) get a slider in settings that hides words below your level.
+- Difficulty levels: all general dictionaries rate the words of every language from 1 (most common) to 10 (rarest), with the same method. Each dictionary has a slider in settings that hides words below your level. WoW names, coinages and player jargon have no level. See "How difficulty levels are made" below.
 - Each dictionary can be turned off in settings; a disabled pack is never loaded.
 - The interface follows the translation language, or can be set separately. All eleven client languages are translated, and one bundled font covers every script.
 - Read-only and taint-free: WowDict uses its own popup and panels and never changes Blizzard or secure frames. It defines no globals except those WoW requires.
@@ -45,7 +45,7 @@ WowDict reads the game's language from the client. You choose the translation la
 
 | Packs | Source | License |
 |---|---|---|
-| `WowDict_ECDICT_enUS_zhCN`, `WowDict_ECDICT_Reverse_enUS_zhCN` | [ECDICT](https://github.com/skywind3000/ECDICT): English ↔ Chinese, with difficulty levels | MIT |
+| `WowDict_ECDICT_enUS_zhCN`, `WowDict_ECDICT_Reverse_enUS_zhCN` | [ECDICT](https://github.com/skywind3000/ECDICT): English ↔ Chinese, with difficulty levels | MIT definitions; CC BY-SA 4.0 frequency levels/ranking |
 | `WowDict_CEDICT_zhCN_enUS`, `..._zhTW_enUS` | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict): Chinese → English | CC BY-SA 4.0 |
 | `WowDict_HanDeDict_{zhCN,zhTW}_deDE`, `..._deDE_{zhCN,zhTW}` | [HanDeDict](https://github.com/zydeo/HanDeDict): Chinese ↔ German | CC BY-SA |
 | `WowDict_Wiktionary_<source>_<target>` | [Wiktionary](https://www.wiktionary.org/) via [kaikki.org](https://kaikki.org/), in three groups: German, French, Spanish, Italian, Portuguese, Russian and Korean → English; English → all; other pairs linked through English translation tables | CC BY-SA |
@@ -78,6 +78,38 @@ WoW names are matched through game IDs:
 
 So any of the 110 language pairs needs just two packs. Words learned from names are included for Chinese and Korean targets.
 
+### How difficulty levels are made
+
+Levels measure how **common** a word is in its own language, estimated from corpus word frequency. They are not learner or exam levels such as CEFR or HSK. `tools/difficulty.py` computes them at build time, with the same method for every language and every general dictionary:
+
+1. **The source word is rated, not its translation.** A word is rated in the language it is written in (the game text's language). A German word has the same level in German → Chinese and German → French dictionaries; dictionaries linked through English never use the English word between them.
+2. **Frequency data:** [wordfreq 3.1.1](https://github.com/rspeer/wordfreq), which combines several corpora (Wikipedia, subtitles, news, web text and more, depending on the language). Each language uses its own list. Spanish (esES/esMX) shares one list, as do Simplified and Traditional Chinese (wordfreq maps Traditional characters to Simplified ones).
+3. **Zipf scale:** wordfreq gives frequency as a Zipf value, the base-10 logarithm of occurrences per billion words. Zipf 6 is about once per thousand words and Zipf 3 once per million; each step of 1 is a factor of ten.
+4. **Levels:** the same bounds apply to every language:
+
+   | Level | Zipf | At least once per |
+   |---|---|---|
+   | 1 | ≥ 5.5 | 3,200 words |
+   | 2 | 5.0–5.5 | 10,000 words |
+   | 3 | 4.7–5.0 | 20,000 words |
+   | 4 | 4.4–4.7 | 40,000 words |
+   | 5 | 4.1–4.4 | 80,000 words |
+   | 6 | 3.8–4.1 | 160,000 words |
+   | 7 | 3.5–3.8 | 320,000 words |
+   | 8 | 3.2–3.5 | 640,000 words |
+   | 9 | 3.0–3.2 | 1,000,000 words |
+   | 10 | < 3.0, or not in the list | rarer |
+
+5. **Phrases and word forms:** phrases ("look forward to") use wordfreq's combined estimate for their words; Chinese is first segmented with jieba and Korean with MeCab. Inflected forms that redirect to a base word ("went" → "go") show the base word's entry and level. In the English–Chinese dictionary, inflected forms with their own entry take the easier of their own level and the base word's.
+6. **Reverse lookup:** the Chinese → English reverse dictionary ranks English candidates by the same levels and leaves out level 10 words.
+
+WoW slang, official WoW names and WoW coinages have no level, so the slider never hides them.
+
+Known limits:
+- The bounds are absolute, not ranks within each language. Languages with many inflected or compound forms (German, Russian, Korean) spread a word's frequency over its forms, so their words can rate harder than equally basic English words. Compare levels within one language.
+- Words missing from the frequency list are level 10, even when the list merely lacks them.
+- Frequency reflects general text: words that are everyday in WoW but rare elsewhere are rated by their general frequency.
+
 ### Pack format
 
 Dictionaries are separate load-on-demand addons named after their data source. Each declares its role and languages in its TOC:
@@ -105,10 +137,11 @@ Generated packs and the font are not in git; the release workflow builds them.
 
 ```sh
 luajit ci/run.lua               # offline tests (or lua5.1); data tests run when packs are built
+uv run --with 'wordfreq[cjk]==3.1.1' python -m unittest discover -s tests -p 'test_*.py'
 luacheck .
 uv run tools/build_dict.py      # ECDICT
 uv run tools/build_wow.py       # game data for all locales (wago.tools, ~1 GB of downloads)
-uv run tools/build_general.py   # CC-CEDICT, HanDeDict, Wiktionary
+uv run tools/build_general.py   # CC-CEDICT, HanDeDict, Wiktionary; installs wordfreq + CJK dependencies
 uv run --with fonttools tools/build_font.py --font NotoSansSC.ttf --latin NotoSans.ttf --extra NotoSansTC.ttf --extra NotoSansKR.ttf
 uv run tools/textnorm.py        # after changing normalisation: regenerates WowDict/TextData.lua and test cases
 ```
@@ -150,7 +183,8 @@ Copy `WowDict`, `WowDict_Glossary`, `WowDict_WoW_<your client language>` and the
 
 MIT.
 - Dictionary data:
-  - ECDICT is MIT.
+  - ECDICT definitions are MIT.
   - CC-CEDICT, HanDeDict and Wiktionary are CC BY-SA, so packs built from them are CC BY-SA too; see LICENSE.
+  - Frequency levels and reverse-lookup rankings derive from wordfreq's CC BY-SA 4.0 data (also in the ECDICT packs); see LICENSE for attribution.
 - WoW names are Blizzard Entertainment's game data.
 - The bundled font is derived from Noto Sans SC, TC, KR and Noto Sans, under the SIL Open Font License 1.1; see `WowDict/Fonts/OFL.txt`.

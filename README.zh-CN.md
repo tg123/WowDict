@@ -14,7 +14,7 @@
 - **词典窗口**（小地图按钮或 `/wd`）：输入时给出候选词，右侧显示完整释义，还能从翻译语言反查游戏语言。
 - **鼠标提示面板**：在鼠标提示旁列出其中的 WoW 名称和魔兽专有词，不用逐个悬停；手柄也能用。
 - 先匹配短语（look forward to）和完整名称（Thunder Bluff），再匹配单词；词形会还原（wolves → wolf，went → go）；由两个已知词拼成的生词会被拆开（Thistlefur → thistle + fur）。
-- 难度分级：给单词标了等级的词典（1 = 最常见，10 = 最生僻）会在设置里有一个滑块，可以隐藏低于你水平的词。
+- 难度分级：所有通用词典以相同方法，按原文语言的常见程度把各语言的词分为 1–10 级（1 = 最常见，10 = 最生僻），可在设置里用滑块隐藏低于你水平的词。WoW 名称、WoW 造词和玩家黑话不分级。详见下方“难度分级是怎么做的”。
 - 每个词典都可以在设置里关闭，关闭后不会加载。
 - 界面语言默认跟随翻译语言，也可以单独设置。已翻译全部 11 种客户端语言，自带字体覆盖所有文字。
 - 只读、不污染（taint-free）：WowDict 使用自己的弹窗和面板，从不修改暴雪框体或安全框体，除 WoW 必需的之外不定义任何全局变量。
@@ -40,7 +40,7 @@ WowDict 从客户端读取游戏语言，翻译语言在设置里选择（可选
 
 | 词典包 | 来源 | 许可 |
 |---|---|---|
-| `WowDict_ECDICT_enUS_zhCN`、`WowDict_ECDICT_Reverse_enUS_zhCN` | [ECDICT](https://github.com/skywind3000/ECDICT)：英 ↔ 汉，带难度分级 | MIT |
+| `WowDict_ECDICT_enUS_zhCN`、`WowDict_ECDICT_Reverse_enUS_zhCN` | [ECDICT](https://github.com/skywind3000/ECDICT)：英 ↔ 汉，带难度分级 | 释义 MIT；词频分级及排序 CC BY-SA 4.0 |
 | `WowDict_CEDICT_zhCN_enUS`、`..._zhTW_enUS` | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict)：汉 → 英 | CC BY-SA 4.0 |
 | `WowDict_HanDeDict_*` | [HanDeDict](https://github.com/zydeo/HanDeDict)：汉 ↔ 德 | CC BY-SA |
 | `WowDict_Wiktionary_<源>_<目标>` | [维基词典](https://www.wiktionary.org/)（经 [kaikki.org](https://kaikki.org/)）：各语言 → 英、英 → 各语言，其他语言对通过英语翻译表连接 | CC BY-SA |
@@ -49,6 +49,38 @@ WowDict 从客户端读取游戏语言，翻译语言在设置里选择（可选
 
 各语言对的覆盖情况、词典包格式和开发说明见[英文 README](README.md)。
 
+### 难度分级是怎么做的
+
+等级衡量的是一个词在**本语言里有多常见**，依据语料词频估算，不等同于 CEFR、HSK 等学习或考试等级。构建时由 `tools/difficulty.py` 以相同方法为所有语言、所有通用词典计算：
+
+1. **按原词评级，不看翻译。** 词按它本身所属的语言（即游戏文本的语言）评级。同一个德语词在德 → 中、德 → 法词典里等级相同；通过英语连接的词典也不会用中间的英语词评级。
+2. **词频数据：** 使用 [wordfreq 3.1.1](https://github.com/rspeer/wordfreq)，按语言结合维基百科、字幕、新闻、网页文本等多种语料。每种语言查自己的词表；esES 与 esMX 共用西班牙语词表，简体与繁体中文共用中文词表（wordfreq 会把繁体字转成简体再查）。
+3. **Zipf 值：** wordfreq 以 Zipf 值表示词频，即每十亿词中出现次数的常用对数。Zipf 6 约为每千词出现一次，Zipf 3 约为每百万词出现一次；每差 1，频率相差 10 倍。
+4. **等级：** 所有语言使用同一组分界：
+
+   | 等级 | Zipf | 至少每多少词出现一次 |
+   |---|---|---|
+   | 1 | ≥ 5.5 | 3200 |
+   | 2 | 5.0–5.5 | 1 万 |
+   | 3 | 4.7–5.0 | 2 万 |
+   | 4 | 4.4–4.7 | 4 万 |
+   | 5 | 4.1–4.4 | 8 万 |
+   | 6 | 3.8–4.1 | 16 万 |
+   | 7 | 3.5–3.8 | 32 万 |
+   | 8 | 3.2–3.5 | 64 万 |
+   | 9 | 3.0–3.2 | 100 万 |
+   | 10 | < 3.0 或词表未收录 | 更少 |
+
+5. **短语和词形：** 短语（如 look forward to）使用 wordfreq 对各组成词的合并估算；中文先用 jieba 分词，韩语先用 MeCab 分词。跳转到原形的变形词（went → go）显示原形的词条和等级；英汉词典里有独立词条的变形词，取自身与原形中较容易的等级。
+6. **反查：** 汉 → 英反查词典用同样的英语等级给候选词排序，并去掉 10 级词。
+
+WoW 黑话、WoW 官方名称和 WoW 造词没有等级，滑块不会隐藏它们。
+
+已知局限：
+- 分界是绝对值，不是各语言内部的排名。德语、俄语、韩语等变形或复合词多的语言，频率会分散到各个词形上，同样基础的词可能比英语评得更难；等级最好只在同一语言内比较。
+- 词频表未收录的词一律为 10 级，即使只是词表缺失。
+- 词频反映的是通用文本：在魔兽里常见、在别处少见的词仍按通用词频评级。
+
 ## 许可
 
-MIT。词典数据：ECDICT（MIT）；CC-CEDICT、HanDeDict 和维基词典为 CC BY-SA，由它们生成的词典包同样为 CC BY-SA。WoW 名称属于暴雪娱乐的游戏数据。自带字体派生自 Noto Sans SC / TC / KR 和 Noto Sans，采用 SIL 开放字体许可证 1.1。
+MIT。词典数据：ECDICT 释义为 MIT；CC-CEDICT、HanDeDict 和维基词典为 CC BY-SA，由它们生成的词典包同样为 CC BY-SA。所有通用词典（包括 ECDICT）的分级及反查排序使用 wordfreq 的 CC BY-SA 4.0 词频数据，署名见 LICENSE。WoW 名称属于暴雪娱乐的游戏数据。自带字体派生自 Noto Sans SC / TC / KR 和 Noto Sans，采用 SIL 开放字体许可证 1.1。

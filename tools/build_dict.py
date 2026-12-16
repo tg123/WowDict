@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
+# /// script
+# dependencies = ["wordfreq[cjk]==3.1.1"]
+# ///
 """Build the WowDict_ECDICT_enUS_zhCN dictionary pack from ECDICT
-(https://github.com/skywind3000/ECDICT, MIT).
+(https://github.com/skywind3000/ECDICT, MIT), with wordfreq commonness levels
+(CC BY-SA 4.0).
 
 Usage:
-    python tools/build_dict.py [--csv path/to/ecdict.csv] [--out WowDict_enUS_zhCN]
+    uv run tools/build_dict.py [--csv path/to/ecdict.csv] [--out WowDict_enUS_zhCN]
 
 Without --csv the script downloads ecdict.csv into tools/.cache/.
 See tools/pack.py for the pack format. Lines:
@@ -24,6 +28,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pack  # noqa: E402
+from difficulty import word_level as frequency_level  # noqa: E402
 
 ECDICT_URL = "https://raw.githubusercontent.com/skywind3000/ECDICT/master/ecdict.csv"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -157,23 +162,8 @@ def score(row):
     return (collins + oxford * 3, -min(frq, bnc))
 
 
-# Difficulty level 1 (most common) .. 10 (rarest), from the best of the
-# COCA (frq) and BNC frequency ranks. Upper rank bound for levels 1..9.
-LEVEL_RANKS = [1000, 2000, 4000, 7000, 11000, 16000, 24000, 35000, 60000]
-
-
 def word_level(row):
-    rank = min(to_int(row["frq"]) or 10 ** 7, to_int(row["bnc"]) or 10 ** 7)
-    for level, bound in enumerate(LEVEL_RANKS, 1):
-        if rank <= bound:
-            return level
-    if to_int(row["oxford"]) or to_int(row["collins"]) >= 3:
-        return 5
-    if to_int(row["collins"]):
-        return 7
-    if row["tag"].strip():
-        return 8  # exam vocabulary lists only
-    return 10
+    return frequency_level(row["word"].strip().lower(), "enUS")
 
 
 def clean_line(line):
@@ -293,17 +283,10 @@ def build(csv_path, out_dir, reverse_dir=None):
                 continue
             redirects[f] = key
 
-    def level_of(key, own):
-        # Phrases have no frequency of their own: use their hardest word.
-        if " " not in key:
-            return own
-        parts = [entries[p][5] for p in key.replace("'", " ").split() if p in entries]
-        return max(parts) if parts else own
-
     # Line: key \t level \t phonetic \t definitions...
     lines = {}
     for key, (_, _, phon, defs, _, level) in entries.items():
-        lines[key] = "%d\t%s\t%s" % (level_of(key, level), phon, "\t".join(defs))
+        lines[key] = "%d\t%s\t%s" % (level, phon, "\t".join(defs))
     for form, lemma in redirects.items():
         lines[form] = "@" + lemma
 
@@ -311,8 +294,8 @@ def build(csv_path, out_dir, reverse_dir=None):
         "title": "WowDict English-Chinese",
         "notes": "English-Chinese dictionary for WowDict (ECDICT, MIT). Loaded on demand.",
         "kind": "general", "source": "enUS", "target": "zhCN", "priority": 20, "levels": 10,
-        "credit": "ECDICT", "license": "MIT",
-    }, "tools/build_dict.py from ECDICT (MIT)")
+        "credit": "ECDICT + wordfreq", "license": "MIT; CC BY-SA 4.0 (frequency levels)",
+    }, "tools/build_dict.py from ECDICT (MIT) + wordfreq (CC BY-SA 4.0)")
 
     print("rows read: %d, entries: %d, redirects: %d, bytes: %d"
           % (total, len(entries), len(redirects), size), file=sys.stderr)
@@ -321,7 +304,7 @@ def build(csv_path, out_dir, reverse_dir=None):
         def is_form(key, exchange):
             base = next((p[2:].strip().lower() for p in exchange.split("/") if p.startswith("0:")), None)
             return bool(base and base != key and base in entries)
-        write_reverse({k: (v[3], level_of(k, v[5]), is_form(k, v[4])) for k, v in entries.items()}, reverse_dir)
+        write_reverse({k: (v[3], v[5], is_form(k, v[4])) for k, v in entries.items()}, reverse_dir)
 
 
 # Chinese -> English: every Chinese term in a definition points back to its
@@ -367,8 +350,8 @@ def write_reverse(words, out_dir):
         "title": "WowDict Chinese-English (reverse)",
         "notes": "Chinese to English reverse lookup for the WowDict dictionary window (ECDICT, MIT).",
         "kind": "reverse", "source": "enUS", "target": "zhCN", "priority": 30,
-        "credit": "ECDICT", "license": "MIT",
-    }, "tools/build_dict.py from ECDICT (MIT)")
+        "credit": "ECDICT + wordfreq", "license": "MIT; CC BY-SA 4.0 (frequency ranking)",
+    }, "tools/build_dict.py from ECDICT (MIT) + wordfreq (CC BY-SA 4.0)")
     print("reverse terms: %d, bytes: %d" % (len(lines), size), file=sys.stderr)
 
 

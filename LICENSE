@@ -52,3 +52,22 @@ WowDict/Fonts/WowDict.ttf is a subset of Noto Sans SC and Noto Sans (Copyright 2
 ---
 
 Dictionary packs built from CC-CEDICT (https://www.mdbg.net/chinese/dictionary?page=cc-cedict, CC BY-SA 4.0), HanDeDict (https://github.com/zydeo/HanDeDict, CC BY-SA) and Wiktionary via kaikki.org (https://kaikki.org/, CC BY-SA) are derived works distributed under the same license (CC BY-SA). The bundled font is also derived from Noto Sans TC and Noto Sans KR (SIL Open Font License 1.1).
+
+Difficulty levels and reverse-lookup frequency rankings in all general
+dictionary packs (including ECDICT) are derived
+from wordfreq 3.1.1 by Robyn Speer (https://github.com/rspeer/wordfreq).
+wordfreq's frequency data is licensed under Creative Commons
+Attribution-ShareAlike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+The frequencies are transformed into integer commonness levels from 1 to 10;
+the wordfreq library itself is a build-time dependency, not bundled code.
+
+wordfreq includes data from Google Books Ngrams
+(http://books.google.com/ngrams), Wikipedia (https://www.wikipedia.org/),
+the Leeds Internet Corpus (http://corpus.leeds.ac.uk/list.html), ParaCrawl
+(https://paracrawl.eu/), and OPUS OpenSubtitles 2018
+(http://opus.nlpl.eu/OpenSubtitles.php), originating from OpenSubtitles
+(https://www.opensubtitles.org/).
+It also uses the freely available SUBTLEX data by Marc Brysbaert and
+collaborators (http://crr.ugent.be/programs-data/subtitle-frequencies):
+Brysbaert & New (2009), Brysbaert et al. (2011), Cai & Brysbaert (2010),
+and Keuleers, Brysbaert & New (2010).

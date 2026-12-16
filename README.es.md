@@ -14,7 +14,7 @@ Un solo paquete funciona en todos los clientes actuales: Retail, WoW Forever (in
 - **Ventana de diccionario** (botón del minimapa o `/wd`): sugerencias mientras escribes, la entrada completa junto a la lista y búsqueda inversa desde el idioma de traducción.
 - **Panel de descripción**: un pequeño panel junto a las descripciones emergentes enumera los nombres y palabras propias de WoW que contienen, sin pasar el ratón; también funciona con mando.
 - Las expresiones («look forward to») y los nombres completos («Thunder Bluff») se buscan antes que las palabras sueltas; las formas flexionadas se reducen (wolves → wolf, went → go); las palabras desconocidas formadas por dos conocidas se separan (Thistlefur → thistle + fur).
-- Niveles de dificultad: los diccionarios que puntúan sus palabras (1 = más común, 10 = más rara) tienen un control deslizante que oculta las palabras por debajo de tu nivel.
+- Niveles de dificultad: todos los diccionarios generales puntúan las palabras de cada idioma de 1 (más común) a 10 (más rara) con el mismo método. Un control deslizante en las opciones oculta las palabras por debajo de tu nivel. Los nombres de WoW, las palabras inventadas de WoW y la jerga de jugadores no tienen nivel. Consulta «Cómo se calculan los niveles de dificultad» más abajo.
 - Cada diccionario se puede desactivar en las opciones; un módulo desactivado nunca se carga.
 - La interfaz sigue el idioma de traducción o se configura aparte. Los once idiomas del cliente están traducidos y una fuente incluida cubre todas las escrituras.
 - Solo lectura y sin «taint»: WowDict usa sus propias ventanas y nunca modifica marcos de Blizzard ni marcos seguros. No define variables globales salvo las que exige WoW.
@@ -40,7 +40,7 @@ WowDict toma el idioma del juego del cliente; el idioma de traducción se elige 
 
 | Módulos | Fuente | Licencia |
 |---|---|---|
-| `WowDict_ECDICT_enUS_zhCN`, `WowDict_ECDICT_Reverse_enUS_zhCN` | [ECDICT](https://github.com/skywind3000/ECDICT): inglés ↔ chino, con niveles de dificultad | MIT |
+| `WowDict_ECDICT_enUS_zhCN`, `WowDict_ECDICT_Reverse_enUS_zhCN` | [ECDICT](https://github.com/skywind3000/ECDICT): inglés ↔ chino, con niveles de dificultad | Definiciones MIT; niveles y orden por frecuencia CC BY-SA 4.0 |
 | `WowDict_CEDICT_zhCN_enUS`, `..._zhTW_enUS` | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict): chino → inglés | CC BY-SA 4.0 |
 | `WowDict_HanDeDict_*` | [HanDeDict](https://github.com/zydeo/HanDeDict): chino ↔ alemán | CC BY-SA |
 | `WowDict_Wiktionary_<origen>_<destino>` | [Wikcionario](https://www.wiktionary.org/) vía [kaikki.org](https://kaikki.org/): cada idioma → inglés, inglés → todos, otros pares enlazados por las tablas de traducción inglesas | CC BY-SA |
@@ -49,6 +49,38 @@ WowDict toma el idioma del juego del cliente; el idioma de traducción se elige 
 
 Cobertura por par de idiomas, formato de los módulos y desarrollo: consulta el [README en inglés](README.md).
 
+### Cómo se calculan los niveles de dificultad
+
+Los niveles indican lo **común** que es una palabra en su propio idioma, según su frecuencia en corpus de textos. No son niveles de aprendizaje ni de examen como el MCER o el HSK. `tools/difficulty.py` los calcula al construir los módulos, con el mismo método para cada idioma y cada diccionario general:
+
+1. **Se puntúa la palabra original, no su traducción.** Una palabra se puntúa en el idioma en que está escrita (el del texto del juego). Una palabra alemana tiene el mismo nivel en los diccionarios alemán → chino y alemán → francés; los diccionarios enlazados a través del inglés nunca usan la palabra inglesa intermedia.
+2. **Datos de frecuencia:** [wordfreq 3.1.1](https://github.com/rspeer/wordfreq), que combina varios corpus (Wikipedia, subtítulos, noticias, texto web y más, según el idioma). Cada idioma usa su propia lista. El español (esES/esMX) comparte una lista, igual que el chino simplificado y el tradicional (wordfreq convierte los caracteres tradicionales en simplificados).
+3. **Escala Zipf:** wordfreq expresa la frecuencia como valor Zipf, el logaritmo decimal de las apariciones por cada mil millones de palabras. Zipf 6 equivale a una vez cada mil palabras y Zipf 3 a una vez por millón; cada paso de 1 es un factor de diez.
+4. **Niveles:** todos los idiomas usan los mismos límites:
+
+   | Nivel | Zipf | Al menos una vez cada |
+   |---|---|---|
+   | 1 | ≥ 5.5 | 3200 palabras |
+   | 2 | 5.0–5.5 | 10 000 palabras |
+   | 3 | 4.7–5.0 | 20 000 palabras |
+   | 4 | 4.4–4.7 | 40 000 palabras |
+   | 5 | 4.1–4.4 | 80 000 palabras |
+   | 6 | 3.8–4.1 | 160 000 palabras |
+   | 7 | 3.5–3.8 | 320 000 palabras |
+   | 8 | 3.2–3.5 | 640 000 palabras |
+   | 9 | 3.0–3.2 | 1 000 000 palabras |
+   | 10 | < 3.0 o fuera de la lista | más rara |
+
+5. **Expresiones y formas flexionadas:** las expresiones («look forward to») usan la estimación combinada de wordfreq para sus palabras; antes, el chino se segmenta con jieba y el coreano con MeCab. Las formas flexionadas que remiten a una forma base («went» → «go») muestran la entrada y el nivel de la forma base. En el diccionario inglés-chino, las formas flexionadas con entrada propia toman el más fácil entre su nivel y el de la forma base.
+6. **Búsqueda inversa:** el diccionario inverso chino → inglés ordena las palabras inglesas candidatas por los mismos niveles y omite las de nivel 10.
+
+La jerga de WoW, los nombres oficiales de WoW y las palabras inventadas de WoW no tienen nivel, así que el control deslizante nunca los oculta.
+
+Limitaciones conocidas:
+- Los límites son absolutos, no posiciones dentro de cada idioma. Los idiomas con muchas formas flexionadas o compuestas (alemán, ruso, coreano) reparten la frecuencia de una palabra entre sus formas, por lo que sus palabras pueden puntuarse como más difíciles que palabras inglesas igual de básicas. Es mejor comparar niveles dentro de un mismo idioma.
+- Las palabras que faltan en la lista de frecuencias tienen nivel 10, aunque solo falten en la lista.
+- La frecuencia refleja textos generales: las palabras habituales en WoW pero raras en otros contextos se puntúan por su frecuencia general.
+
 ## Licencia
 
-MIT. Datos de diccionario: ECDICT (MIT); CC-CEDICT, HanDeDict y Wikcionario son CC BY-SA, igual que los módulos creados a partir de ellos. Los nombres de WoW son datos de juego de Blizzard Entertainment. La fuente incluida deriva de Noto Sans SC / TC / KR y Noto Sans (SIL Open Font License 1.1).
+MIT. Datos de diccionario: definiciones de ECDICT (MIT); CC-CEDICT, HanDeDict y Wikcionario son CC BY-SA, igual que los módulos creados a partir de ellos. Los niveles de dificultad (y el orden de la búsqueda inversa inglés-chino) proceden de datos de wordfreq bajo CC BY-SA 4.0; consulta LICENSE. Los nombres de WoW son datos de juego de Blizzard Entertainment. La fuente incluida deriva de Noto Sans SC / TC / KR y Noto Sans (SIL Open Font License 1.1).
