@@ -269,6 +269,9 @@ end
 -- Chinese segmentation at hover time: the longest dictionary word (up to 8
 -- characters) containing character index of chars ({ {ch=}, ... }).
 -- Returns entry, first, last (character indexes); or nil, nil, nil, filtered.
+-- A word hidden by difficulty still counts as the longest match: shorter
+-- spans inside it (often rarer single characters) only show WoW names or
+-- slang, never plain dictionary meanings.
 function Dict.LookupCJK(chars, index)
     local n = #chars
     local filtered = false
@@ -279,7 +282,7 @@ function Dict.LookupCJK(chars, index)
             local key = lemma().Normalize(table.concat(parts))
             if key then
                 local e, f = Dict.Get(key)
-                if e then return e, i, i + len - 1 end
+                if e and (not filtered or e.official or e.wowWord or e.wow) then return e, i, i + len - 1 end
                 filtered = filtered or f
             end
         end

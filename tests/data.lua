@@ -81,3 +81,85 @@ T.test("data: every bucket entry is well formed", function()
     end
     T.eq(bad, 0)
 end)
+
+-- Common words per game language; every general pack must know one of them.
+local COMMON = {
+    enUS = { "dragon", "water", "fire" }, deDE = { "drache", "wasser", "feuer" },
+    frFR = { "dragon", "eau", "feu" }, esES = { "dragón", "agua", "fuego" }, esMX = { "dragón", "agua", "fuego" },
+    itIT = { "drago", "acqua", "fuoco" }, ptBR = { "dragão", "água", "fogo" },
+    ruRU = { "дракон", "вода", "огонь" }, koKR = { "용", "물", "불" },
+    zhCN = { "龙", "水", "火" }, zhTW = { "龍", "水", "火" },
+}
+
+local function bucketOf(key)
+    return #key >= 2 and key:sub(1, 2) or key .. " "
+end
+
+-- Problems in a general pack's lines: bad levels and dangling @redirects.
+local function checkGeneral(p)
+    local lines, bad = 0, {}
+    for _, text in pairs(p.buckets) do
+        for line in text:gmatch("[^\n]+") do
+            lines = lines + 1
+            local key, rest = line:match("^([^\t]+)\t(.*)$")
+            local problem
+            if not key then
+                problem = "no key"
+            elseif rest:sub(1, 1) == "@" then
+                local lemma = rest:sub(2)
+                local b = p.buckets[bucketOf(lemma)]
+                if not (b and b:find("\n" .. lemma .. "\t", 1, true)) then problem = "dangling redirect" end
+            else
+                local level = tonumber(rest:match("^(%d+)\t"))
+                if not (level and level >= 1 and level <= 10) then problem = "level" end
+            end
+            if problem and #bad < 3 then bad[#bad + 1] = problem .. ": " .. line:sub(1, 60) end
+        end
+    end
+    return lines, bad
+end
+
+T.test("data: every pack loads; general packs are graded and find a common word", function()
+    if #T.Stub.packs == 0 then return end
+    local Packs = ns.Packs
+    for _, id in ipairs(T.Stub.packs) do
+        Packs.Reset()
+        Packs.Discover()
+        local p
+        for _, x in ipairs(Packs.All()) do
+            if x.id == id then p = x end
+        end
+        T.ok(p, id .. " not discovered")
+        local loaded, err = T.Stub.loadAddOn(id)
+        T.ok(loaded and p.loaded, id .. " failed to load: " .. tostring(err))
+        T.ok(next(p.buckets) or next(p.glossary) or p.concepts, id .. " is empty")
+        if p.kind == "general" then
+            T.eq(p.levels, 10, id .. " declares levels")
+            local lines, bad = checkGeneral(p)
+            T.ok(lines > 0, id .. " has no entries")
+            T.eq(#bad, 0, id .. ": " .. table.concat(bad, "; "))
+            -- Look up through Dict with only this pack active.
+            local source, target = p.source:match("^[^,]+"), p.target:match("^[^,]+")
+            local others = {}
+            for _, x in ipairs(Packs.All()) do
+                if x.id ~= id then others[x.id] = true end
+            end
+            Dict.SetSource(source)
+            Dict.SetTarget(target)
+            Packs.Activate(source, target, others)
+            local found
+            for _, w in ipairs(COMMON[source]) do
+                local e = Dict.LookupWord(w)
+                if e and #e.defs > 0 then
+                    found = e
+                    break
+                end
+            end
+            T.ok(found, id .. " knows none of " .. table.concat(COMMON[source], ", "))
+            T.ok(found.level and found.level >= 1 and found.level <= 10, id .. " entry has no level")
+        end
+        Packs.Reset()
+        collectgarbage("collect")
+    end
+    restore()
+end)

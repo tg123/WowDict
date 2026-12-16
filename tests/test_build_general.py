@@ -145,6 +145,48 @@ class BuilderTests(unittest.TestCase):
         self.assertEqual(german.split("\t")[0], "1")
         self.assertIn("sesquipedalian: bonjour", german)
 
+    def test_english_levels_use_source_spelling_not_lossy_key(self):
+        # English keys drop non-ASCII: café and caf share the key "caf".
+        cafe = difficulty.word_level("caf\u00e9", "enUS")
+        self.assertLess(cafe, difficulty.word_level("caf", "enUS"))
+        fr = [{"code": "fr", "word": "caf\u00e9"}]
+        for items, expected in (([{"word": "caf\u00e9", "translations": fr}], cafe),
+                                ([{"word": "caf", "translations": fr}, {"word": "caf\u00e9", "translations": fr}], cafe)):
+            with self.subTest(words=[i["word"] for i in items]):
+                path = self.json_fixture("English.gz", items)
+                with patch.object(general, "fetch", return_value=path):
+                    general.build_wiktionary_en()
+                entry = self.read_pack("WowDict_Wiktionary_enUS_frFR")["caf"]
+                self.assertEqual(int(entry.split("\t")[0]), expected)
+
+    def test_russian_pivot_keys_drop_stress_marks(self):
+        stressed, plain = "\u0434\u0440\u0430\u043a\u043e\u0301\u043d", "\u0434\u0440\u0430\u043a\u043e\u043d"
+        path = self.json_fixture("English.gz", [{"word": "dragon", "translations": [
+            {"code": "ru", "word": stressed}, {"code": "fr", "word": "dragon"}]}])
+        with patch.object(general, "fetch", return_value=path):
+            general.build_wiktionary_en()
+        entries = self.read_pack("WowDict_Wiktionary_ruRU_frFR")
+        self.assertEqual(list(entries), [plain])
+        self.assertEqual(int(entries[plain].split("\t")[0]), difficulty.word_level(plain, "ruRU"))
+        self.assertLess(difficulty.word_level(plain, "ruRU"), 10)
+        # Translations into Russian keep the stress marks for learners.
+        self.assertIn(stressed, self.read_pack("WowDict_Wiktionary_frFR_ruRU")["dragon"])
+
+    def test_coverage_matrix_recognizes_wordfreq_credits(self):
+        import coverage
+        path = self.json_fixture("English.gz", [
+            {"word": "dragon", "translations": [{"code": "de", "word": "Drache"}, {"code": "fr", "word": "dragon"}]}])
+        with patch.object(general, "fetch", return_value=path):
+            general.build_wiktionary_en()
+        out = io.StringIO()
+        with patch.object(coverage, "ROOT", str(self.root)), patch("sys.stdout", out):
+            coverage.main()
+        rows = {line.split(" | ")[0].strip("| *"): line.split(" | ")[1:] for line in out.getvalue().splitlines()[2:]}
+        locales = coverage.LOCALES
+        self.assertNotIn("?", out.getvalue())
+        self.assertEqual(rows["enUS"][locales.index("frFR")].strip(" |"), "W")
+        self.assertEqual(rows["deDE"][locales.index("frFR")].strip(" |"), "w")
+
     def test_ecdict_regrades_english_and_preserves_inflections_and_phrases(self):
         path = self.root / "ecdict.csv"
         fields = ["word", "phonetic", "translation", "exchange", "collins", "oxford", "tag", "bnc", "frq"]
