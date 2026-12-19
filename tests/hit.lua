@@ -148,17 +148,70 @@ T.test("hit: long text uses the client's line pitch", function()
     end
     T.eq(table.concat(words, " "), "w01a w02a w03a w04a w05a w06a w07a w08a w09a w10a")
     for row = 1, 10 do T.ok(tops[row], "highlight on row " .. row) end
+    -- The last line is 10 tall although lines advance by 9: its bottom stays selectable.
+    local hit = Hit.FromFontString(fs, 2, 500 - 90.5)
+    T.eq(hit and hit.tokens[hit.index].text, "w10a", "bottom of the last line")
+    T.eq(Hit.FromFontString(fs, 2, 500 - 91.5), nil, "below the text")
 end)
 
 T.test("hit: layout follows the client's line breaks", function()
     -- Four words (95 units) fit our measured width of 97, but the client
     -- wraps at 94 and keeps three words per line.
-    local fs = paragraph({ _wrapWidth = 94 }, 97)
+    Stub.wrapSlack = 3
+    local fs = paragraph(nil, 97)
     T.eq(fs:GetNumLines(), 14, "client line count")
     local hit = Hit.FromFontString(fs, 2, 500 - 13 * 10 - 1)
     T.eq(hit and hit.tokens[hit.index].text, "w10d", "last line starts where the client wrapped it")
     hit = Hit.FromFontString(fs, 2, 500 - 3 * 10 - 1)
     T.eq(hit and hit.tokens[hit.index].text, "w03b")
+end)
+
+-- Unit-width font (size 2): lines are 2 tall; the client wraps at width - slack.
+local function unitText(text, width, slack)
+    Stub.wrapSlack = slack
+    local parent = Stub.Place(Stub.New("Frame", nil, UIParent), 0, 100, 100, 100)
+    local fs = parent:CreateFontString()
+    fs:SetFont("x", 2, "")
+    fs:SetJustifyH("LEFT")
+    fs:SetJustifyV("TOP")
+    fs:SetText(text)
+    Stub.Place(fs, 0, 100, width, 0)
+    fs._h = fs:GetStringHeight()
+    local function word(row, x)
+        local hit = Hit.FromFontString(fs, x, 100 - (row - 1) * 2 - 1)
+        return hit and hit.tokens[hit.index].text
+    end
+    return fs, word
+end
+
+T.test("hit: same line count at another width is not the client's layout", function()
+    -- Client (width 7): aaaa | bbbb cc | ddd | eeee f. A narrower guess of
+    -- ours also yields four lines but ends with "ddd eeee | f".
+    local fs, word = unitText("aaaa bbbb cc ddd eeee f", 10, 3)
+    T.eq(fs:GetNumLines(), 4)
+    T.eq(word(3, 1), "ddd")
+    T.eq(word(4, 1), "eeee", "client's last line starts with eeee")
+    T.eq(word(4, 5.5), "f")
+end)
+
+T.test("hit: matching line counts can still break differently", function()
+    -- Ours (width 12): aaaa bbbbbbb | cc ddddddddd | e
+    -- Client (width 11): aaaa | bbbbbbb cc | ddddddddd e
+    local fs, word = unitText("aaaa bbbbbbb cc ddddddddd e", 12, 1)
+    T.eq(fs:GetNumLines(), 3)
+    T.eq(word(1, 6), nil, "nothing after aaaa on the first line")
+    T.eq(word(2, 1), "bbbbbbb")
+    T.eq(word(3, 1), "ddddddddd")
+    T.eq(word(3, 10.5), "e")
+end)
+
+T.test("hit: client breaks honour newlines and blank lines", function()
+    local _, word = unitText("aaaa bbbb\n\ncc dd ee", 8, 2)
+    -- aaaa | bbbb | (blank) | cc dd | ee
+    T.eq(word(2, 1), "bbbb")
+    T.eq(word(3, 1), nil)
+    T.eq(word(4, 4), "dd")
+    T.eq(word(5, 1), "ee")
 end)
 
 T.test("hit: secret values are ignored", function()

@@ -126,10 +126,11 @@ function Object:GetStringWidth()
     end
     return widest
 end
--- Client wrapping: greedy at spaces within _wrapWidth (defaults to the width).
+-- Client wrapping: greedy at spaces within the width less Stub.wrapSlack, so
+-- every wrapping FontString can break earlier than the unwrapped measurer predicts.
 function Object:GetNumLines()
     local t = (self._text or ""):gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
-    local width = self._wrap and (self._wrapWidth or self._w)
+    local width = self._wrap and self._w and self._w - Stub.wrapSlack
     local per = (self._size or 12) / 2
     local n = 0
     for para in (t .. "\n"):gmatch("(.-)\n") do
@@ -167,6 +168,7 @@ function Stub.Reset()
     Stub.foci = {}
     Stub.keys = {}
     Stub.chat = {}
+    Stub.wrapSlack = 0
 end
 Stub.Reset()
 
