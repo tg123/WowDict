@@ -1,6 +1,6 @@
 # WowDict
 
-[English](README.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [한국어](README.ko.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
 
 魔獸世界裡的螢幕取詞：按住 **Alt**，把滑鼠移到介面上的任意單字，就能看到它的翻譯，就像經典的螢幕取詞字典。支援魔獸世界全部 11 種用戶端語言之間互譯，也可以翻譯成日語，字典以插件包形式提供。
 

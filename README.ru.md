@@ -1,6 +1,6 @@
 # WowDict
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · **Русский**
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · **Русский**
 
 Перевод по наведению для World of Warcraft: удерживайте **Alt** и наведите курсор на любое слово в интерфейсе, чтобы увидеть перевод, — как в классических экранных словарях. Поддерживаются все одиннадцать языков клиентов WoW в любых сочетаниях, словари подключаются отдельными модулями.
 

@@ -1,6 +1,6 @@
 # WowDict
 
-**English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
+**English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
 
 Hover-to-translate for World of Warcraft: hold **Alt** and point at any word in the game's UI to see its translation, in the style of the classic desktop "screen word lookup" dictionaries. It works between all eleven WoW client languages, with Japanese available as an additional translation target.
 

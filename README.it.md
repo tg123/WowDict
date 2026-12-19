@@ -1,6 +1,6 @@
 # WowDict
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · **Italiano** · [Português](README.pt-BR.md) · [Русский](README.ru.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · **Italiano** · [Português](README.pt-BR.md) · [Русский](README.ru.md)
 
 Traduzione al passaggio del mouse per World of Warcraft: tieni premuto **Alt** e punta qualsiasi parola dell'interfaccia per vederne la traduzione, come nei classici dizionari «a schermo». Funziona tra tutte le undici lingue dei client di WoW, con dizionari sotto forma di moduli.
 

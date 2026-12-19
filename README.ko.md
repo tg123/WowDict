@@ -1,6 +1,6 @@
 # WowDict
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **한국어** · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **한국어** · [日本語](README.ja.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
 
 월드 오브 워크래프트용 마우스 오버 번역기입니다. **Alt** 키를 누른 채 게임 화면의 단어에 마우스를 올리면 번역이 표시됩니다. 예전 PC용 "화면 단어 검색" 사전처럼 동작하며, 와우의 11개 클라이언트 언어 사이를 모두 지원하며, 일본어로도 번역할 수 있습니다. 사전은 플러그인 팩으로 제공됩니다.
 

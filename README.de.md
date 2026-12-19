@@ -1,6 +1,6 @@
 # WowDict
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · **Deutsch** · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · **Deutsch** · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
 
 Übersetzen per Mauszeiger für World of Warcraft: **Alt** gedrückt halten und auf ein beliebiges Wort in der Oberfläche zeigen, schon erscheint die Übersetzung – wie bei den klassischen Bildschirm-Wörterbüchern. Unterstützt werden alle elf WoW-Clientsprachen untereinander, die Wörterbücher kommen als Plug-in-Pakete.
 

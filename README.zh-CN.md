@@ -1,6 +1,6 @@
 # WowDict
 
-[English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
+[English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
 
 魔兽世界里的屏幕取词：按住 **Alt**，把鼠标移到界面上的任意单词，就能看到它的翻译，就像当年的金山词霸。支持魔兽世界全部 11 种客户端语言之间互译，也可以翻译成日语，词典以插件包形式提供。
 
