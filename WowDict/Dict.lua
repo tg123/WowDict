@@ -256,20 +256,27 @@ end
 -- words: tokens on the line; index: token under the cursor.
 -- Returns entry, firstIndex, lastIndex of the matched span; or nil, nil, nil,
 -- filtered when the word is known but below the difficulty setting.
+-- Japanese: a WoW name without a Japanese translation is only a fallback, so
+-- the dictionary meaning of the hovered word wins over the untranslated label.
 function Dict.LookupAt(words, index)
     local n = #words
-    local filtered = false
+    local filtered, untranslated = false, nil
     for len = math.min(MAX_PHRASE, n), 2, -1 do
         for i = math.max(1, index - len + 1), math.min(index, n - len + 1) do
             local key = phraseKey(words, i, i + len - 1)
             if key then
                 local e, f = Dict.Get(key)
-                if e then return e, i, i + len - 1 end
+                if e then
+                    if not e.untranslatedWow then return e, i, i + len - 1 end
+                    untranslated = untranslated or { e, i, i + len - 1 }
+                end
                 filtered = filtered or f
             end
         end
     end
     local e, f = Dict.LookupWord(words[index])
+    if e and not e.untranslatedWow then return e, index, index end
+    if untranslated then return untranslated[1], untranslated[2], untranslated[3] end
     if e then return e, index, index end
     if f then return nil, nil, nil, true end
     e = Dict.LookupCompound(words[index])
@@ -285,7 +292,7 @@ end
 -- slang, never plain dictionary meanings.
 function Dict.LookupCJK(chars, index)
     local n = #chars
-    local filtered = false
+    local filtered, untranslated = false, nil
     for len = math.min(8, n), 1, -1 do
         for i = math.max(1, index - len + 1), math.min(index, n - len + 1) do
             local parts = {}
@@ -293,11 +300,16 @@ function Dict.LookupCJK(chars, index)
             local key = lemma().Normalize(table.concat(parts))
             if key then
                 local e, f = Dict.Get(key)
-                if e and (not filtered or e.official or e.wowWord or e.wow) then return e, i, i + len - 1 end
+                if e and (not filtered or e.official or e.wowWord or e.wow) then
+                    -- Japanese: untranslated WoW names yield to dictionary words (see LookupAt).
+                    if not e.untranslatedWow then return e, i, i + len - 1 end
+                    untranslated = untranslated or { e, i, i + len - 1 }
+                end
                 filtered = filtered or f
             end
         end
     end
+    if untranslated then return untranslated[1], untranslated[2], untranslated[3] end
     return nil, nil, nil, filtered
 end
 

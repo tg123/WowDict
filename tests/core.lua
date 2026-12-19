@@ -237,7 +237,9 @@ T.test("core: Japanese translates general words and labels untranslated WoW term
     ns.AddGlossary("T_gloss", { { enUS = "pug | A pickup group" } })
     ns.Packs.Register({ id = "T_japanese", kind = "general", source = "enUS", target = "jaJP", levels = 10 })
     ns.Pack("T_japanese")("wo", "wolf\t3\twʊlf\tn. オオカミ\nwork\t1\t\tn. 仕事\nworg\t5\t\tn. ウォーグ\n")
-        ns.Pack("T_japanese")("mu", "murloc\t5\t\tn. マーロック\n")
+    ns.Pack("T_japanese")("mu", "murloc\t5\t\tn. マーロック\n")
+    ns.Pack("T_japanese")("em", "emerald\t7\t\tn. エメラルド\n")
+    ns.Pack("T_index")("th", "the emerald dreamcatcher\ti137062\n")
     Stub.installPacks = false
     ns.ApplyLanguage()
     Stub.installPacks = installed
@@ -255,6 +257,14 @@ T.test("core: Japanese translates general words and labels untranslated WoW term
     T.contains(ns.UI.FormatEntry(stormwind), ns.T.WOW_UNTRANSLATED)
     T.contains(ns.UI.FormatEntry(ns.Dict.Get("pug")), ns.T.WOW_UNTRANSLATED)
     T.eq(ns.TooltipPanel.Collect({ "Travel to Stormwind City" })[1].zh, ns.T.WOW_UNTRANSLATED)
+    -- A WoW name without a Japanese translation yields to the hovered word's meaning.
+    local function describe(text, index)
+        return ns.DescribeHit({ tokens = ns.Hit.Tokenize(text), index = index, line = text, source = "tooltip" }, ns.db)
+    end
+    local emerald = describe("The Emerald Dreamcatcher", 2)
+    T.contains(emerald, "n. エメラルド", "dictionary meaning wins over the untranslated WoW name")
+    T.ok(not emerald:find(ns.T.WOW_UNTRANSLATED, 1, true), "no untranslated label next to a real meaning")
+    T.contains(describe("The Emerald Dreamcatcher", 3), ns.T.WOW_UNTRANSLATED, "label when no word has a meaning")
     T.eq(ns.TooltipPanel.Collect({ "Wolves" })[1].zh, "n. オオカミ", "a translated WoW term keeps its definition")
     T.eq(ns.TooltipPanel.Collect({ "Worgs" })[1].zh, "n. ウォーグ", "recognition survives lemma resolution")
     T.eq(#ns.TooltipPanel.Collect({ "Work" }), 0, "plain general words are not WoW terms")
