@@ -4,7 +4,8 @@ local _, ns = ...
 -- result merges every pack:
 --   { key, lemma, phonetic, defs = {..},          -- general packs
 --     official, officialKind, wowWord, coined,     -- names packs
---     wow, untranslatedWow }                      -- glossaries and untranslated WoW terms
+--     wow, untranslatedWow, knownWow }            -- glossaries and untranslated WoW terms
+-- knownWow (Japanese only): a recognized WoW term, even when it has general defs.
 local Lemma, Packs = ns.Lemma, ns.Packs
 local Dict = {}
 ns.Dict = Dict
@@ -166,6 +167,7 @@ local function getUncached(key)
         if target ~= "jaJP" or not knownWow then return nil end
         entry.untranslatedWow = true
     end
+    if target == "jaJP" and knownWow then entry.knownWow = true end
     if filtered then entry.generalFiltered = true end
     return entry
 end
@@ -195,7 +197,10 @@ function Dict.LookupWord(token)
     for _, c in ipairs(L.Candidates(w)) do
         local e, f = Dict.Get(c)
         if e then
-            if c ~= w then e = setmetatable({ form = w }, { __index = e }) end
+            if c ~= w then
+                -- A marked inflection (wolves) keeps WoW recognition on its translated lemma.
+                e = setmetatable({ form = w, knownWow = untranslated and true or nil }, { __index = e })
+            end
             if not e.untranslatedWow then return e end
             untranslated = untranslated or e
         end
@@ -340,10 +345,13 @@ function Dict.Suggest(prefix, limit)
                 pos = bucket:find("\n", tab, true)
             end
         end
-        for key in pairs(pack.glossary) do
-            if key:sub(1, #p) == p and not seen[key] then
-                seen[key] = true
-                out[#out + 1] = key
+        -- Source glossary keys are suggested but never reverse-searched.
+        for _, gloss in ipairs({ pack.glossary, pack.sourceGlossary or {} }) do
+            for key in pairs(gloss) do
+                if key:sub(1, #p) == p and not seen[key] then
+                    seen[key] = true
+                    out[#out + 1] = key
+                end
             end
         end
     end

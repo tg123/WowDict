@@ -13,8 +13,11 @@ local MAX_ITEMS = 10
 local INTERVAL = 0.1
 local PANEL_WIDTH = 240
 
+-- Japanese has no official names: recognized WoW terms fall back to their
+-- general definition, then to the untranslated label.
 local function wowText(e, learned)
-    return e and (e.official or (learned and e.wowWord) or e.wow or (e.untranslatedWow and ns.T.WOW_UNTRANSLATED))
+    return e and (e.official or (learned and e.wowWord) or e.wow or (e.knownWow and e.defs[1])
+        or (e.untranslatedWow and ns.T.WOW_UNTRANSLATED))
 end
 
 -- lines: array of plain strings. Returns { {en=, zh=}, ... }.
