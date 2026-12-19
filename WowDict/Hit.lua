@@ -170,7 +170,8 @@ function Hit.Locate(p, x, y)
             local y1 = top + (row - 1) * pitch
             local hit = {
                 line = lineText, tokens = tokens, index = idx,
-                x1 = x1, x2 = x2, y1 = y1, y2 = y1 + math.min(lineH, pitch),
+                x1 = x1, x2 = x2, y1 = y1,
+                y2 = y1 + (row == #lines and lineH or math.min(lineH, pitch)),
             }
             -- Chinese has no spaces: keep per-character positions so the
             -- lookup can segment around the character under the cursor.

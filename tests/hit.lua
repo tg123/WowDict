@@ -151,6 +151,7 @@ T.test("hit: long text uses the client's line pitch", function()
     -- The last line is 10 tall although lines advance by 9: its bottom stays selectable.
     local hit = Hit.FromFontString(fs, 2, 500 - 90.5)
     T.eq(hit and hit.tokens[hit.index].text, "w10a", "bottom of the last line")
+    T.ok(hit and hit.rect.bottom <= 500 - 90.5, "last line highlight covers the cursor")
     T.eq(Hit.FromFontString(fs, 2, 500 - 91.5), nil, "below the text")
 end)
 
