@@ -126,10 +126,35 @@ function Object:GetStringWidth()
     end
     return widest
 end
+-- Client wrapping: greedy at spaces within the width less Stub.wrapSlack, so
+-- every wrapping FontString can break earlier than the unwrapped measurer predicts.
+function Object:GetNumLines()
+    local t = (self._text or ""):gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
+    local width = self._wrap and self._w and self._w - Stub.wrapSlack
+    local per = (self._size or 12) / 2
+    local n = 0
+    for para in (t .. "\n"):gmatch("(.-)\n") do
+        n = n + 1
+        if width then
+            local len = 0
+            for word in para:gmatch("%S+") do
+                local wl = #word * per
+                if len == 0 then
+                    len = wl
+                elseif len + per + wl <= width + 0.5 then
+                    len = len + per + wl
+                else
+                    n, len = n + 1, wl
+                end
+            end
+        end
+    end
+    return n
+end
+-- Lines advance by size + spacing + _lineGap; a single line is size tall.
 function Object:GetStringHeight()
-    local n = 1
-    for _ in (self._text or ""):gmatch("\n") do n = n + 1 end
-    return n * (self._size or 12)
+    local n = self:GetNumLines()
+    return n * (self._size or 12) + (n - 1) * ((self._spacing or 0) + (self._lineGap or 0))
 end
 
 -- Places obj at screen-space left/top with width/height (UI units, scale 1).
@@ -143,6 +168,7 @@ function Stub.Reset()
     Stub.foci = {}
     Stub.keys = {}
     Stub.chat = {}
+    Stub.wrapSlack = 0
 end
 Stub.Reset()
 

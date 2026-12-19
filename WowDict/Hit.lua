@@ -89,15 +89,56 @@ function Hit.Layout(text, width, measure, wrap, nonSpaceWrap)
     return lines
 end
 
+-- The client's own breaks, in Layout's format. count(s) returns the client's
+-- line count for s; greedy wrapping of a prefix breaks its words exactly as
+-- the full text does, so a binary search over word ends finds each break.
+function Hit.ClientLayout(text, count)
+    local lines = {}
+    local pos = 1
+    local n = #text
+    while pos <= n + 1 do
+        local nl = text:find("\n", pos, true)
+        local pEnd = (nl or (n + 1)) - 1
+        local starts, ends, rows = {}, {}, {}
+        for s, e in text:sub(pos, pEnd):gmatch("()%S+()") do
+            starts[#starts + 1], ends[#ends + 1] = pos + s - 1, pos + e - 2
+        end
+        local function rowOf(j)
+            rows[j] = rows[j] or count(text:sub(pos, ends[j]))
+            return rows[j]
+        end
+        local i, lineStart = 1, pos
+        while i <= #starts do
+            local row = rowOf(i)
+            local lo, hi = i, #starts
+            while lo < hi do
+                local mid = math.floor((lo + hi + 1) / 2)
+                if rowOf(mid) <= row then lo = mid else hi = mid - 1 end
+            end
+            if lo == #starts then break end
+            lines[#lines + 1] = { s = lineStart, e = ends[lo] }
+            i = lo + 1
+            lineStart = starts[i]
+        end
+        lines[#lines + 1] = { s = lineStart, e = pEnd }
+        if not nl then break end
+        pos = nl + 1
+    end
+    return lines
+end
+
 -- params: text, width, height, lineHeight, spacing, justifyH, justifyV, wrap, nonSpaceWrap, measure
+-- Optional: lines (precomputed Layout), linePitch (distance between line
+-- tops; defaults to lineHeight + spacing), textHeight (height of all lines).
 -- x, y: cursor offset from the text box's top-left (y grows downward).
 -- Returns { line = plain line text, tokens = {...}, index = n, x1, x2, y1, y2 } or nil.
 function Hit.Locate(p, x, y)
     local measure = p.measure
-    local lines = Hit.Layout(p.text, p.width, measure, p.wrap, p.nonSpaceWrap)
+    local lines = p.lines or Hit.Layout(p.text, p.width, measure, p.wrap, p.nonSpaceWrap)
     local lineH = p.lineHeight
     local spacing = p.spacing or 0
-    local textH = #lines * (lineH + spacing) - spacing
+    local pitch = p.linePitch or (lineH + spacing)
+    local textH = p.textHeight or (#lines * pitch - spacing)
     local top = 0
     local boxH = p.height or textH
     if boxH > textH then
@@ -107,7 +148,9 @@ function Hit.Locate(p, x, y)
             top = boxH - textH
         end
     end
-    local row = math.floor((y - top) / (lineH + spacing)) + 1
+    local row = math.floor((y - top) / pitch) + 1
+    -- The last line is lineH tall even when lines advance by less.
+    if row > #lines and y - top < (#lines - 1) * pitch + lineH then row = #lines end
     if y < top or row < 1 or row > #lines then return nil end
     local ln = lines[row]
     local lineText = p.text:sub(ln.s, ln.e)
@@ -124,10 +167,11 @@ function Hit.Locate(p, x, y)
         local x1 = left + measure(lineText:sub(1, t.s - 1))
         local x2 = left + measure(lineText:sub(1, t.e))
         if x >= x1 and x <= x2 then
-            local y1 = top + (row - 1) * (lineH + spacing)
+            local y1 = top + (row - 1) * pitch
             local hit = {
                 line = lineText, tokens = tokens, index = idx,
-                x1 = x1, x2 = x2, y1 = y1, y2 = y1 + lineH,
+                x1 = x1, x2 = x2, y1 = y1,
+                y2 = y1 + (row == #lines and lineH or math.min(lineH, pitch)),
             }
             -- Chinese has no spaces: keep per-character positions so the
             -- lookup can segment around the character under the cursor.
@@ -162,7 +206,7 @@ end
 
 -- In-game adapter ---------------------------------------------------------
 
-local measurer, measureFS
+local measurer, measureFS, probeFS
 
 local function getMeasurer()
     if not measurer then
@@ -183,8 +227,35 @@ local function isSecret(v)
 end
 Hit.IsSecret = isSecret
 
+-- Asks a wrapping twin of the hovered FontString where the client breaks
+-- lines (the hovered one is never touched). nil when it can't tell.
+local function clientLayout(plain, width, font, size, flags, textScale, spacing)
+    getMeasurer()
+    if not probeFS then
+        probeFS = measurer:CreateFontString(nil, "ARTWORK")
+        probeFS:SetPoint("TOPLEFT")
+        if probeFS.SetWordWrap then probeFS:SetWordWrap(true) end
+        if probeFS.SetNonSpaceWrap then probeFS:SetNonSpaceWrap(false) end
+    end
+    local p = probeFS
+    if not p.GetNumLines then return nil end
+    p:SetFont(font, size, flags)
+    if p.SetTextScale then p:SetTextScale(textScale) end
+    if p.SetSpacing then p:SetSpacing(spacing) end
+    p:SetWidth(width)
+    local ok = true
+    local lines = Hit.ClientLayout(plain, function(s)
+        p:SetText((s:gsub("\2", "W")))
+        local c = p:GetNumLines()
+        if type(c) ~= "number" or isSecret(c) or c < 1 then ok = false return 1 end
+        return c
+    end)
+    p:SetText("")
+    return ok and lines or nil
+end
+
 -- Lightweight per-FontString cache: re-layout only when text/size/font change.
-local lastKey, lastPlain
+local lastKey, lastPlain, lastLayoutKey, lastLines
 
 -- Returns hit (see Hit.Locate) plus screen rect info, or nil.
 -- cx, cy: cursor in absolute screen pixels (GetCursorPosition()).
@@ -225,12 +296,41 @@ function Hit.FromFontString(fs, cx, cy)
     local wrap = true
     if fs.CanWordWrap then wrap = fs:CanWordWrap() end
     local width = right - left
+    local spacing = fs.GetSpacing and fs:GetSpacing() or 0
+    local nonSpaceWrap = fs.CanNonSpaceWrap and fs:CanNonSpaceWrap() or false
+
+    -- The client's own layout: re-deriving the line pitch from one measured
+    -- line drifts on long text, picking words from a neighbouring line.
+    local clientLines = fs.GetNumLines and fs:GetNumLines()
+    if type(clientLines) ~= "number" or isSecret(clientLines) or clientLines < 1 then clientLines = nil end
+    local clientH = fs:GetStringHeight()
+    if type(clientH) ~= "number" or isSecret(clientH) or clientH <= 0 then clientH = nil end
+
+    local layoutKey = key .. "\0" .. textScale .. "\0" .. width .. "\0" .. tostring(wrap) .. tostring(nonSpaceWrap)
+        .. "\0" .. tostring(clientLines)
+    local lines
+    if layoutKey == lastLayoutKey then
+        lines = lastLines
+    else
+        -- Our measured wrap can disagree with the client's by rounding, so
+        -- take the client's breaks; chat's character splits keep our layout.
+        if wrap and not nonSpaceWrap and width > 0 then
+            lines = clientLayout(plain, width, font, size, flags, textScale, spacing)
+        end
+        lines = lines or Hit.Layout(plain, width, measure, wrap, nonSpaceWrap)
+        lastLayoutKey, lastLines = layoutKey, lines
+    end
+    local n = clientLines or #lines
+    -- The first line is lineH tall; each further one adds a pitch.
+    local pitch = clientH and n >= 2 and (clientH - lineH) / (n - 1) or nil
+    if pitch and pitch <= 0 then pitch = nil end
+
     local hit = Hit.Locate({
         text = plain, width = width, height = top - bottom,
-        lineHeight = lineH, spacing = fs.GetSpacing and fs:GetSpacing() or 0,
+        lineHeight = lineH, spacing = spacing,
         justifyH = fs:GetJustifyH(), justifyV = fs:GetJustifyV(),
-        wrap = wrap, measure = measure,
-        nonSpaceWrap = fs.CanNonSpaceWrap and fs:CanNonSpaceWrap() or false,
+        wrap = wrap, measure = measure, nonSpaceWrap = nonSpaceWrap,
+        lines = lines, linePitch = pitch, textHeight = pitch and clientH or nil,
     }, x - left, top - y)
     if not hit then return nil end
     hit.fontString = fs
