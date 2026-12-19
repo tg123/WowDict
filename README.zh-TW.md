@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
 
-魔獸世界裡的螢幕取詞：按住 **Alt**，把滑鼠移到介面上的任意單字，就能看到它的翻譯，就像經典的螢幕取詞字典。支援魔獸世界全部 11 種用戶端語言之間互譯，字典以插件包形式提供。
+魔獸世界裡的螢幕取詞：按住 **Alt**，把滑鼠移到介面上的任意單字，就能看到它的翻譯，就像經典的螢幕取詞字典。支援魔獸世界全部 11 種用戶端語言之間互譯，也可以翻譯成日語，字典以插件包形式提供。
 
 一個插件包適用於所有現行用戶端：正式服、WoW Forever（包括搖桿介面）、經典舊世 / 週年服以及經典懷舊進度伺服器。
 
@@ -16,7 +16,7 @@
 - 先比對片語（look forward to）與完整名稱（Thunder Bluff），再比對單字；詞形會還原（wolves → wolf，went → go）；由兩個已知詞拼成的生詞會被拆開（Thistlefur → thistle + fur）。
 - 難度分級：所有通用字典以相同方法，依原文語言的常見程度將各語言的詞分為 1–10 級（1 = 最常見，10 = 最罕見），可在設定裡用滑桿隱藏低於你程度的詞。WoW 名稱、WoW 造詞與玩家術語不分級。詳見下方「難度分級是怎麼做的」。
 - 每個字典都可以在設定裡關閉，關閉後不會載入。
-- 介面語言預設跟隨翻譯語言，也可以另外設定。已翻譯全部 11 種用戶端語言，內建字型涵蓋所有文字。
+- 介面語言預設跟隨翻譯語言，也可以另外設定。支援全部 11 種用戶端語言和日語，內建字型涵蓋所有文字。
 - 唯讀、不汙染（taint-free）：WowDict 使用自己的彈窗與面板，從不修改暴雪框架或安全框架，除 WoW 必需的之外不定義任何全域變數。
 
 ## 使用
@@ -37,6 +37,8 @@
 ## 語言與字典
 
 WowDict 從用戶端讀取遊戲語言，翻譯語言在設定裡選擇（可選任何已安裝字典的語言），只載入該語言組合需要的字典。安裝 WowDict 和一個語言包（CurseForge 上的「WowDict: Any → <語言>」），會自動選擇已安裝的語言；沒有語言包時取詞保持關閉，直到安裝語言包。
+
+日語（`jaJP`）是獨立的通用字典包，不是 WoW 用戶端語言。釋義來自維基詞典（經 kaikki.org），也能在 `/wd` 輸入日語反查。暴雪在其他作品中有部分日語譯名，例如[《爐石戰記》](https://hearthstone.blizzard.com/ja-jp/news/23706628)把 Stormwind 譯為「ストームウィンド」，但這不是 WoW 用戶端譯名，字典不會匯入。透過遊戲名稱索引或術語表辨識出 WoW 專用詞、但字典沒有日語釋義時，會特別標註。在 CurseForge 上安裝「WowDict: Any → 日本語」即可。
 
 | 字典包 | 來源 | 授權 |
 |---|---|---|
@@ -83,4 +85,4 @@ WoW 術語、WoW 官方名稱與 WoW 造詞沒有等級，滑桿不會隱藏它�
 
 ## 授權
 
-MIT。字典資料：ECDICT 釋義（MIT）；CC-CEDICT、HanDeDict 與維基詞典為 CC BY-SA，由它們產生的字典包同樣為 CC BY-SA。難度分級（及英漢反查排序）使用 wordfreq 的 CC BY-SA 4.0 詞頻資料，署名見 LICENSE。WoW 名稱屬於暴雪娛樂的遊戲資料。內建字型衍生自 Noto Sans SC / TC / KR 與 Noto Sans，採用 SIL 開放字型授權 1.1。
+MIT。字典資料：ECDICT 釋義（MIT）；CC-CEDICT、HanDeDict 與維基詞典為 CC BY-SA，由它們產生的字典包同樣為 CC BY-SA。難度分級（及英漢反查排序）使用 wordfreq 的 CC BY-SA 4.0 詞頻資料，署名見 LICENSE。WoW 名稱屬於暴雪娛樂的遊戲資料。內建字型衍生自 Noto Sans SC / TC / KR / JP 與 Noto Sans，採用 SIL 開放字型授權 1.1。

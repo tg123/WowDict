@@ -38,6 +38,8 @@ Belege **Anheften**, **Nächstes Wort** und **Vorheriges Wort** mit Controller-T
 
 WowDict liest die Spielsprache aus dem Client; die Übersetzungssprache wählst du in den Einstellungen (jede Sprache mit installierten Paketen). Geladen werden nur die Pakete für dieses Sprachpaar. Installiere WowDict und ein Sprachpaket („WowDict: Any → <Sprache>“ auf CurseForge); eine installierte Sprache wird automatisch gewählt. Ohne Sprachpaket bleibt die Wortsuche aus, bis du eines installierst.
 
+Japanisch (`jaJP`) ist ein eigenes allgemeines Wörterbuchpaket, keine WoW-Clientsprache. Die Übersetzungen stammen aus Wiktionary (über kaikki.org), und `/wd` akzeptiert japanische Eingaben für die Rückwärtssuche. Blizzard verwendet in anderen Spielen einige japanische Namen (etwa „ストームウィンド“ für Stormwind in [Hearthstone](https://hearthstone.blizzard.com/ja-jp/news/23706628)); das sind keine Übersetzungen des WoW-Clients und werden nicht übernommen. Erkennt der Namensindex oder das Slang-Glossar einen WoW-Begriff ohne japanische Übersetzung, wird er eigens gekennzeichnet. Installiere dazu „WowDict: Any → 日本語“ von CurseForge.
+
 | Pakete | Quelle | Lizenz |
 |---|---|---|
 | `WowDict_ECDICT_enUS_zhCN`, `WowDict_ECDICT_Reverse_enUS_zhCN` | [ECDICT](https://github.com/skywind3000/ECDICT): Englisch ↔ Chinesisch, mit Schwierigkeitsstufen | Definitionen MIT; Häufigkeitsstufen und -rangfolge CC BY-SA 4.0 |
@@ -83,4 +85,4 @@ Bekannte Grenzen:
 
 ## Lizenz
 
-MIT. Wörterbuchdaten: ECDICT-Definitionen (MIT); CC-CEDICT, HanDeDict und Wiktionary stehen unter CC BY-SA, daraus erstellte Pakete ebenso. Die Schwierigkeitsstufen (und die Rangfolge der Rückwärtssuche Englisch–Chinesisch) beruhen auf wordfreq-Daten unter CC BY-SA 4.0; siehe LICENSE. WoW-Namen sind Spieldaten von Blizzard Entertainment. Die mitgelieferte Schrift basiert auf Noto Sans SC / TC / KR und Noto Sans (SIL Open Font License 1.1).
+MIT. Wörterbuchdaten: ECDICT-Definitionen (MIT); CC-CEDICT, HanDeDict und Wiktionary stehen unter CC BY-SA, daraus erstellte Pakete ebenso. Die Schwierigkeitsstufen (und die Rangfolge der Rückwärtssuche Englisch–Chinesisch) beruhen auf wordfreq-Daten unter CC BY-SA 4.0; siehe LICENSE. WoW-Namen sind Spieldaten von Blizzard Entertainment. Die mitgelieferte Schrift basiert auf Noto Sans SC / TC / KR / JP und Noto Sans (SIL Open Font License 1.1).

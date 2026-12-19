@@ -38,6 +38,8 @@ Associez **Épingler**, **Mot suivant** et **Mot précédent** à des boutons de
 
 WowDict lit la langue du jeu depuis le client ; la langue de traduction se choisit dans les options (toute langue dont des modules sont installés). Seuls les modules de cette paire sont chargés. Installez WowDict et un pack de langue (« WowDict: Any → <langue> » sur CurseForge) ; une langue installée est choisie automatiquement. Sans pack de langue, la recherche de mots reste désactivée jusqu'à ce que vous en installiez un.
 
+Le japonais (`jaJP`) est un pack de dictionnaire général à part, pas une langue du client WoW. Les traductions viennent du Wiktionnaire (via kaikki.org), et `/wd` accepte le japonais pour la recherche inverse. Blizzard utilise certains noms japonais dans d'autres jeux (par exemple « ストームウィンド » pour Stormwind dans [Hearthstone](https://hearthstone.blizzard.com/ja-jp/news/23706628)) ; ce ne sont pas des traductions du client WoW et ils ne sont pas importés. Quand l'index des noms ou le glossaire d'argot reconnaît un terme de WoW sans traduction japonaise, il est signalé comme tel. Installez « WowDict: Any → 日本語 » depuis CurseForge.
+
 | Modules | Source | Licence |
 |---|---|---|
 | `WowDict_ECDICT_enUS_zhCN`, `WowDict_ECDICT_Reverse_enUS_zhCN` | [ECDICT](https://github.com/skywind3000/ECDICT) : anglais ↔ chinois, avec niveaux de difficulté | Définitions MIT ; niveaux et classement par fréquence CC BY-SA 4.0 |
@@ -83,4 +85,4 @@ Limites connues :
 
 ## Licence
 
-MIT. Données des dictionnaires : définitions ECDICT (MIT) ; CC-CEDICT, HanDeDict et le Wiktionnaire sont sous CC BY-SA, de même que les modules qui en sont issus. Les niveaux de difficulté (et le classement de la recherche inverse anglais-chinois) proviennent des données de wordfreq sous CC BY-SA 4.0 ; voir LICENSE. Les noms de WoW sont des données de jeu de Blizzard Entertainment. La police intégrée dérive de Noto Sans SC / TC / KR et Noto Sans (SIL Open Font License 1.1).
+MIT. Données des dictionnaires : définitions ECDICT (MIT) ; CC-CEDICT, HanDeDict et le Wiktionnaire sont sous CC BY-SA, de même que les modules qui en sont issus. Les niveaux de difficulté (et le classement de la recherche inverse anglais-chinois) proviennent des données de wordfreq sous CC BY-SA 4.0 ; voir LICENSE. Les noms de WoW sont des données de jeu de Blizzard Entertainment. La police intégrée dérive de Noto Sans SC / TC / KR / JP et Noto Sans (SIL Open Font License 1.1).

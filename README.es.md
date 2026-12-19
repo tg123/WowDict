@@ -38,6 +38,8 @@ Asigna **Fijar**, **Palabra siguiente** y **Palabra anterior** a botones del man
 
 WowDict toma el idioma del juego del cliente; el idioma de traducción se elige en las opciones (cualquier idioma con módulos instalados). Solo se cargan los módulos de ese par. Instala WowDict y un paquete de idioma («WowDict: Any → <idioma>» en CurseForge); se elige automáticamente un idioma instalado. Sin paquete de idioma, la búsqueda de palabras queda desactivada hasta que instales uno.
 
+El japonés (`jaJP`) es un paquete de diccionario general aparte, no un idioma del cliente de WoW. Las traducciones vienen del Wikcionario (vía kaikki.org), y `/wd` acepta japonés para la búsqueda inversa. Blizzard usa algunos nombres japoneses en otros juegos (por ejemplo, «ストームウィンド» para Stormwind en [Hearthstone](https://hearthstone.blizzard.com/ja-jp/news/23706628)); no son traducciones del cliente de WoW y no se importan. Cuando el índice de nombres o el glosario de jerga reconoce un término de WoW sin traducción al japonés, se marca como tal. Instala «WowDict: Any → 日本語» desde CurseForge.
+
 | Módulos | Fuente | Licencia |
 |---|---|---|
 | `WowDict_ECDICT_enUS_zhCN`, `WowDict_ECDICT_Reverse_enUS_zhCN` | [ECDICT](https://github.com/skywind3000/ECDICT): inglés ↔ chino, con niveles de dificultad | Definiciones MIT; niveles y orden por frecuencia CC BY-SA 4.0 |
@@ -83,4 +85,4 @@ Limitaciones conocidas:
 
 ## Licencia
 
-MIT. Datos de diccionario: definiciones de ECDICT (MIT); CC-CEDICT, HanDeDict y Wikcionario son CC BY-SA, igual que los módulos creados a partir de ellos. Los niveles de dificultad (y el orden de la búsqueda inversa inglés-chino) proceden de datos de wordfreq bajo CC BY-SA 4.0; consulta LICENSE. Los nombres de WoW son datos de juego de Blizzard Entertainment. La fuente incluida deriva de Noto Sans SC / TC / KR y Noto Sans (SIL Open Font License 1.1).
+MIT. Datos de diccionario: definiciones de ECDICT (MIT); CC-CEDICT, HanDeDict y Wikcionario son CC BY-SA, igual que los módulos creados a partir de ellos. Los niveles de dificultad (y el orden de la búsqueda inversa inglés-chino) proceden de datos de wordfreq bajo CC BY-SA 4.0; consulta LICENSE. Los nombres de WoW son datos de juego de Blizzard Entertainment. La fuente incluida deriva de Noto Sans SC / TC / KR / JP y Noto Sans (SIL Open Font License 1.1).
