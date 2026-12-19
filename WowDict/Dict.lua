@@ -4,7 +4,8 @@ local _, ns = ...
 -- result merges every pack:
 --   { key, lemma, phonetic, defs = {..},          -- general packs
 --     official, officialKind, wowWord, coined,     -- names packs
---     wow }                                        -- glossaries
+--     wow, untranslatedWow, knownWow }            -- glossaries and untranslated WoW terms
+-- knownWow (Japanese only): a recognized WoW term, even when it has general defs.
 local Lemma, Packs = ns.Lemma, ns.Packs
 local Dict = {}
 ns.Dict = Dict
@@ -124,6 +125,7 @@ local function mergeIndex(entry, pack, key)
     local learned = p[LEARN_COL[target] or 0]
     if learned and learned ~= "" and learned ~= entry.official then entry.wowWord = learned end
     if p[2] == "w" then entry.coined = true end
+    return true
 end
 
 local function mergeNames(entry, pack, key)
@@ -146,25 +148,28 @@ end
 
 local function getUncached(key)
     local entry = { key = key, defs = {} }
-    local filtered = false
+    local filtered, knownWow = false, false
     for _, pack in ipairs(Packs.Active()) do
         if not entry.wow and pack.glossary[key] then entry.wow = pack.glossary[key] end
+        if pack.sourceGlossary and pack.sourceGlossary[key] then knownWow = true end
         local kind = pack.kind
         if kind == "names" then
             mergeNames(entry, pack, key)
         elseif kind == "wow-index" then
-            mergeIndex(entry, pack, key)
+            if mergeIndex(entry, pack, key) then knownWow = true end
         elseif kind == "general" then
             if mergeGeneral(entry, pack, key) then filtered = true end
         end
         -- reverse, wow-names and glossary packs are not keyed by source words.
     end
-    if hasContent(entry) then
-        -- Remember that the general dictionary hid this word (difficulty).
-        if filtered then entry.generalFiltered = true end
-        return entry
+    if not hasContent(entry) then
+        if filtered then return FILTERED end
+        if target ~= "jaJP" or not knownWow then return nil end
+        entry.untranslatedWow = true
     end
-    return filtered and FILTERED or nil
+    if target == "jaJP" and knownWow then entry.knownWow = true end
+    if filtered then entry.generalFiltered = true end
+    return entry
 end
 
 -- Merged entry for an exact normalized key. Returns nil, true when the word
@@ -188,16 +193,22 @@ function Dict.LookupWord(token)
     local L = lemma()
     local w = L.Normalize(token)
     if not w then return nil end
-    local filtered = false
+    local filtered, untranslated = false, nil
     for _, c in ipairs(L.Candidates(w)) do
         local e, f = Dict.Get(c)
         if e then
-            if c ~= w then e = setmetatable({ form = w }, { __index = e }) end
-            return e
+            if c ~= w then
+                -- A marked inflection (wolves) keeps WoW recognition and its coinage flag on its translated lemma.
+                e = setmetatable({ form = w, knownWow = untranslated and true or nil,
+                    coined = untranslated and untranslated.coined or nil }, { __index = e })
+            end
+            if not e.untranslatedWow then return e end
+            untranslated = untranslated or e
         end
         filtered = filtered or f
     end
     if filtered then return nil, true end
+    if untranslated then return untranslated end
     if w:find("-", 1, true) then
         for part in w:gmatch("[^%-]+") do
             local e, f = Dict.LookupWord(part)
@@ -245,20 +256,27 @@ end
 -- words: tokens on the line; index: token under the cursor.
 -- Returns entry, firstIndex, lastIndex of the matched span; or nil, nil, nil,
 -- filtered when the word is known but below the difficulty setting.
+-- Japanese: a WoW name without a Japanese translation is only a fallback, so
+-- the dictionary meaning of the hovered word wins over the untranslated label.
 function Dict.LookupAt(words, index)
     local n = #words
-    local filtered = false
+    local filtered, untranslated = false, nil
     for len = math.min(MAX_PHRASE, n), 2, -1 do
         for i = math.max(1, index - len + 1), math.min(index, n - len + 1) do
             local key = phraseKey(words, i, i + len - 1)
             if key then
                 local e, f = Dict.Get(key)
-                if e then return e, i, i + len - 1 end
+                if e then
+                    if not e.untranslatedWow then return e, i, i + len - 1 end
+                    untranslated = untranslated or { e, i, i + len - 1 }
+                end
                 filtered = filtered or f
             end
         end
     end
     local e, f = Dict.LookupWord(words[index])
+    if e and not e.untranslatedWow then return e, index, index end
+    if untranslated then return untranslated[1], untranslated[2], untranslated[3] end
     if e then return e, index, index end
     if f then return nil, nil, nil, true end
     e = Dict.LookupCompound(words[index])
@@ -274,7 +292,7 @@ end
 -- slang, never plain dictionary meanings.
 function Dict.LookupCJK(chars, index)
     local n = #chars
-    local filtered = false
+    local filtered, untranslated = false, nil
     for len = math.min(8, n), 1, -1 do
         for i = math.max(1, index - len + 1), math.min(index, n - len + 1) do
             local parts = {}
@@ -282,11 +300,16 @@ function Dict.LookupCJK(chars, index)
             local key = lemma().Normalize(table.concat(parts))
             if key then
                 local e, f = Dict.Get(key)
-                if e and (not filtered or e.official or e.wowWord or e.wow) then return e, i, i + len - 1 end
+                if e and (not filtered or e.official or e.wowWord or e.wow) then
+                    -- Japanese: untranslated WoW names yield to dictionary words (see LookupAt).
+                    if not e.untranslatedWow then return e, i, i + len - 1 end
+                    untranslated = untranslated or { e, i, i + len - 1 }
+                end
                 filtered = filtered or f
             end
         end
     end
+    if untranslated then return untranslated[1], untranslated[2], untranslated[3] end
     return nil, nil, nil, filtered
 end
 
@@ -335,10 +358,13 @@ function Dict.Suggest(prefix, limit)
                 pos = bucket:find("\n", tab, true)
             end
         end
-        for key in pairs(pack.glossary) do
-            if key:sub(1, #p) == p and not seen[key] then
-                seen[key] = true
-                out[#out + 1] = key
+        -- Source glossary keys are suggested but never reverse-searched.
+        for _, gloss in ipairs({ pack.glossary, pack.sourceGlossary or {} }) do
+            for key in pairs(gloss) do
+                if key:sub(1, #p) == p and not seen[key] then
+                    seen[key] = true
+                    out[#out + 1] = key
+                end
             end
         end
     end
@@ -388,7 +414,8 @@ function Dict.ReverseSearch(text, limit)
         if first == text then exact[#exact + 1] = key else partial[#partial + 1] = key end
     end
     for _, pack in ipairs(Packs.Active()) do
-        if pack.kind ~= "reverse" then
+        -- The WoW index is only an identifier for Japanese, not a translation source.
+        if pack.kind ~= "reverse" and not (target == "jaJP" and pack.kind == "wow-index") then
             for key, v in pairs(pack.glossary) do
                 if v:find(text, 1, true) then add(key, key .. "\t" .. v) end
             end

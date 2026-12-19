@@ -73,14 +73,14 @@ jobs:
       - name: Build font
         run: |
           mkdir -p tools/.cache/fonts && cd tools/.cache/fonts
-          for f in notosanssc/NotoSansSC notosanstc/NotoSansTC notosanskr/NotoSansKR; do
-            [ -f "$(basename $f).ttf" ] || curl -sSL -o "$(basename $f).ttf" "https://github.com/google/fonts/raw/main/ofl/$f%5Bwght%5D.ttf"
+          for f in notosanssc/NotoSansSC notosanstc/NotoSansTC notosanskr/NotoSansKR notosansjp/NotoSansJP; do
+            [ -f "$(basename $f).ttf" ] || curl -fsSL -o "$(basename $f).ttf" "https://github.com/google/fonts/raw/main/ofl/$f%5Bwght%5D.ttf"
           done
           [ -f NotoSans.ttf ] || curl -sSL -o NotoSans.ttf "https://github.com/google/fonts/raw/main/ofl/notosans/NotoSans%5Bwdth,wght%5D.ttf"
           cd ../../..
           uv run --python 3.13 --with fonttools tools/build_font.py --font tools/.cache/fonts/NotoSansSC.ttf \
             --latin tools/.cache/fonts/NotoSans.ttf --extra tools/.cache/fonts/NotoSansTC.ttf \
-            --extra tools/.cache/fonts/NotoSansKR.ttf
+            --extra tools/.cache/fonts/NotoSansKR.ttf --extra tools/.cache/fonts/NotoSansJP.ttf
 
       - name: Save built dictionary packs
         if: steps.packs.outputs.cache-hit != 'true'

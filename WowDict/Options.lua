@@ -154,7 +154,8 @@ local function build(panel)
     local source, target = ns.SourceLanguage(), ns.TargetLanguage()
     -- One row per dictionary that can be loaded: "英 → 汉（ECDICT）". The two
     -- WoW name packs (source index + target names) form one row, shown only
-    -- with the target's names pack; reverse packs show their real direction.
+    -- with the target's names pack (Japanese has none but still uses the
+    -- index to recognize WoW terms); reverse packs show their real direction.
     -- The glossary comes with WowDict and is not listed.
     local rows, wowRow = {}, nil
     for _, p in ipairs(target and ns.Packs.ForPair(source, target) or {}) do
@@ -174,7 +175,7 @@ local function build(panel)
         end
     end
     for _, row in ipairs(rows) do
-        if row ~= wowRow or row.hasNames then
+        if row ~= wowRow or row.hasNames or target == "jaJP" then
             local text = T.PACK_ROW:format(ns.Locale.ShortName(row.from), ns.Locale.ShortName(row.to), row.credit)
             place(checkbox(panel, text, function() return not db().disabledPacks[row.ids[1]] end,
                 function(v)

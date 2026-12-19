@@ -1,7 +1,7 @@
 local _, ns = ...
 
 -- Side panel next to tooltips listing the WoW-specific terms in them: official
--- Chinese names of items, spells, NPCs, zones and factions, and words that are
+-- names of items, spells, NPCs, zones and factions, and words that are
 -- WoW coinages rather than English. Always on (no hovering needed, so it also
 -- works with the gamepad UI). Tooltips are only read, never modified.
 local Hit, Dict, UI, Sources = ns.Hit, ns.Dict, ns.UI, ns.Sources
@@ -13,8 +13,11 @@ local MAX_ITEMS = 10
 local INTERVAL = 0.1
 local PANEL_WIDTH = 240
 
-local function isWowName(e)
-    return e and (e.official or e.wow) and true or false
+-- Japanese has no official names: recognized WoW terms fall back to their
+-- general definition, then to the untranslated label.
+local function wowText(e, learned)
+    return e and (e.official or (learned and e.wowWord) or e.wow or (e.knownWow and e.defs[1])
+        or (e.untranslatedWow and ns.T.WOW_UNTRANSLATED))
 end
 
 -- lines: array of plain strings. Returns { {en=, zh=}, ... }.
@@ -35,7 +38,8 @@ function TooltipPanel.Collect(lines)
             -- The whole line is a name (tooltip titles: items, spells, NPCs, zones, UI terms).
             local key = Dict.PhraseKey(words, 1, n)
             local e = key and Dict.Get(key)
-            local zh = e and (e.official or e.wowWord or e.wow)
+            if e and e.untranslatedWow and n == 1 then e = Dict.LookupWord(words[1]) end
+            local zh = wowText(e, true)
             -- Multi-word names always; single words when WoW-only, in the
             -- glossary, or real English not hidden by the difficulty setting.
             if zh and (n > 1 or e.coined or e.wow or not e.generalFiltered) then
@@ -51,8 +55,9 @@ function TooltipPanel.Collect(lines)
                 if not covered[i] then
                     local key = Dict.PhraseKey(words, i, i + len - 1)
                     local e = key and Dict.Get(key)
-                    if isWowName(e) then
-                        add(table.concat(words, " ", i, i + len - 1), key, e.official or e.wow)
+                    local zh = wowText(e)
+                    if zh then
+                        add(table.concat(words, " ", i, i + len - 1), key, zh)
                         for k = i, i + len - 1 do covered[k] = true end
                         i = i + len
                         matched = true
@@ -63,8 +68,8 @@ function TooltipPanel.Collect(lines)
             if not matched then
                 if not covered[i] then
                     local e = Dict.LookupWord(words[i])
-                    if e and (e.coined or (e.wow and #e.defs == 0)) then
-                        add(words[i], e.lemma or e.key, e.official or e.wowWord or e.wow)
+                    if e and (e.coined or e.untranslatedWow or (e.wow and #e.defs == 0)) then
+                        add(words[i], e.lemma or e.key, wowText(e, true))
                     end
                 end
                 i = i + 1

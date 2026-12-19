@@ -75,7 +75,8 @@ local ORANGE = "|cffff9f40"
 
 -- Short translation of an entry, for compound parts and the tooltip panel.
 function UI.ShortText(entry)
-    return entry.official or entry.wowWord or entry.wow or entry.defs[1] or ""
+    return entry.official or entry.wowWord or entry.wow or entry.defs[1]
+        or (entry.untranslatedWow and ns.T.WOW_UNTRANSLATED) or ""
 end
 
 -- Text block for an entry, used by the popup, the reader and the dictionary window.
@@ -116,6 +117,9 @@ function UI.FormatEntry(entry, headword, db)
     end
     if entry.wow then
         lines[#lines + 1] = GREEN .. "[" .. T.GLOSSARY .. "] " .. escape(entry.wow) .. "|r"
+    end
+    if entry.untranslatedWow then
+        lines[#lines + 1] = GREY .. T.WOW_UNTRANSLATED .. "|r"
     end
     local max = db.maxLines or 4
     for i = 1, math.min(#entry.defs, max) do

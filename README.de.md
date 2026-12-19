@@ -1,6 +1,6 @@
 # WowDict
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · **Deutsch** · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · **Deutsch** · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
 
 Übersetzen per Mauszeiger für World of Warcraft: **Alt** gedrückt halten und auf ein beliebiges Wort in der Oberfläche zeigen, schon erscheint die Übersetzung – wie bei den klassischen Bildschirm-Wörterbüchern. Unterstützt werden alle elf WoW-Clientsprachen untereinander, die Wörterbücher kommen als Plug-in-Pakete.
 
@@ -37,6 +37,8 @@ Belege **Anheften**, **Nächstes Wort** und **Vorheriges Wort** mit Controller-T
 ## Sprachen und Wörterbücher
 
 WowDict liest die Spielsprache aus dem Client; die Übersetzungssprache wählst du in den Einstellungen (jede Sprache mit installierten Paketen). Geladen werden nur die Pakete für dieses Sprachpaar. Installiere WowDict und ein Sprachpaket („WowDict: Any → <Sprache>“ auf CurseForge); eine installierte Sprache wird automatisch gewählt. Ohne Sprachpaket bleibt die Wortsuche aus, bis du eines installierst.
+
+Japanisch (`jaJP`) ist ein eigenes allgemeines Wörterbuchpaket, keine WoW-Clientsprache. Die Übersetzungen stammen aus Wiktionary (über kaikki.org), und `/wd` akzeptiert japanische Eingaben für die Rückwärtssuche. Blizzard verwendet in anderen Spielen einige japanische Namen (etwa „ストームウィンド“ für Stormwind in [Hearthstone](https://hearthstone.blizzard.com/ja-jp/news/23706628)); das sind keine Übersetzungen des WoW-Clients und werden nicht übernommen. Erkennt der Namensindex oder das Slang-Glossar einen WoW-Begriff ohne japanische Übersetzung, wird er eigens gekennzeichnet. Installiere dazu „WowDict: Any → 日本語“ von CurseForge.
 
 | Pakete | Quelle | Lizenz |
 |---|---|---|
@@ -83,4 +85,4 @@ Bekannte Grenzen:
 
 ## Lizenz
 
-MIT. Wörterbuchdaten: ECDICT-Definitionen (MIT); CC-CEDICT, HanDeDict und Wiktionary stehen unter CC BY-SA, daraus erstellte Pakete ebenso. Die Schwierigkeitsstufen (und die Rangfolge der Rückwärtssuche Englisch–Chinesisch) beruhen auf wordfreq-Daten unter CC BY-SA 4.0; siehe LICENSE. WoW-Namen sind Spieldaten von Blizzard Entertainment. Die mitgelieferte Schrift basiert auf Noto Sans SC / TC / KR und Noto Sans (SIL Open Font License 1.1).
+MIT. Wörterbuchdaten: ECDICT-Definitionen (MIT); CC-CEDICT, HanDeDict und Wiktionary stehen unter CC BY-SA, daraus erstellte Pakete ebenso. Die Schwierigkeitsstufen (und die Rangfolge der Rückwärtssuche Englisch–Chinesisch) beruhen auf wordfreq-Daten unter CC BY-SA 4.0; siehe LICENSE. WoW-Namen sind Spieldaten von Blizzard Entertainment. Die mitgelieferte Schrift basiert auf Noto Sans SC / TC / KR / JP und Noto Sans (SIL Open Font License 1.1).

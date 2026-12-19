@@ -1,8 +1,8 @@
 # WowDict
 
-[English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
+[English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
 
-魔兽世界里的屏幕取词：按住 **Alt**，把鼠标移到界面上的任意单词，就能看到它的翻译，就像当年的金山词霸。支持魔兽世界全部 11 种客户端语言之间互译，词典以插件包形式提供。
+魔兽世界里的屏幕取词：按住 **Alt**，把鼠标移到界面上的任意单词，就能看到它的翻译，就像当年的金山词霸。支持魔兽世界全部 11 种客户端语言之间互译，也可以翻译成日语，词典以插件包形式提供。
 
 一个插件包适用于所有当前客户端：正式服、WoW Forever（包括手柄界面）、经典旧世 / 周年服以及经典怀旧进度服。
 
@@ -16,7 +16,7 @@
 - 先匹配短语（look forward to）和完整名称（Thunder Bluff），再匹配单词；词形会还原（wolves → wolf，went → go）；由两个已知词拼成的生词会被拆开（Thistlefur → thistle + fur）。
 - 难度分级：所有通用词典以相同方法，按原文语言的常见程度把各语言的词分为 1–10 级（1 = 最常见，10 = 最生僻），可在设置里用滑块隐藏低于你水平的词。WoW 名称、WoW 造词和玩家黑话不分级。详见下方“难度分级是怎么做的”。
 - 每个词典都可以在设置里关闭，关闭后不会加载。
-- 界面语言默认跟随翻译语言，也可以单独设置。已翻译全部 11 种客户端语言，自带字体覆盖所有文字。
+- 界面语言默认跟随翻译语言，也可以单独设置。支持全部 11 种客户端语言和日语，自带字体覆盖所有文字。
 - 只读、不污染（taint-free）：WowDict 使用自己的弹窗和面板，从不修改暴雪框体或安全框体，除 WoW 必需的之外不定义任何全局变量。
 
 ## 使用
@@ -37,6 +37,8 @@
 ## 语言和词典
 
 WowDict 从客户端读取游戏语言，翻译语言在设置里选择（可选任何已安装词典的语言），只加载该语言对需要的词典。安装 WowDict 和一个语言包（CurseForge 上的“WowDict: Any → <语言>”），会自动选择已安装的语言；没有语言包时取词保持关闭，直到安装语言包。
+
+日语（`jaJP`）是独立的通用词典包，不是 WoW 客户端语言。释义来自维基词典（经 kaikki.org），也能在 `/wd` 输入日语反查。暴雪在其他作品中有部分日语译名，例如[《炉石传说》](https://hearthstone.blizzard.com/ja-jp/news/23706628)把 Stormwind 译为「ストームウィンド」，但这不是 WoW 客户端译名，词典不会导入这类译名。通过游戏名称索引或黑话词表识别出 WoW 专用词、但词典没有日语释义时，会专门标注。在 CurseForge 上安装“WowDict: Any → 日本語”即可。
 
 | 词典包 | 来源 | 许可 |
 |---|---|---|
@@ -83,4 +85,4 @@ WoW 黑话、WoW 官方名称和 WoW 造词没有等级，滑块不会隐藏它�
 
 ## 许可
 
-MIT。词典数据：ECDICT 释义为 MIT；CC-CEDICT、HanDeDict 和维基词典为 CC BY-SA，由它们生成的词典包同样为 CC BY-SA。所有通用词典（包括 ECDICT）的分级及反查排序使用 wordfreq 的 CC BY-SA 4.0 词频数据，署名见 LICENSE。WoW 名称属于暴雪娱乐的游戏数据。自带字体派生自 Noto Sans SC / TC / KR 和 Noto Sans，采用 SIL 开放字体许可证 1.1。
+MIT。词典数据：ECDICT 释义为 MIT；CC-CEDICT、HanDeDict 和维基词典为 CC BY-SA，由它们生成的词典包同样为 CC BY-SA。所有通用词典（包括 ECDICT）的分级及反查排序使用 wordfreq 的 CC BY-SA 4.0 词频数据，署名见 LICENSE。WoW 名称属于暴雪娱乐的游戏数据。自带字体派生自 Noto Sans SC / TC / KR / JP 和 Noto Sans，采用 SIL 开放字体许可证 1.1。

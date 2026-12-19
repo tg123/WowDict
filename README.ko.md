@@ -1,8 +1,8 @@
 # WowDict
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **한국어** · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **한국어** · [日本語](README.ja.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
 
-월드 오브 워크래프트용 마우스 오버 번역기입니다. **Alt** 키를 누른 채 게임 화면의 단어에 마우스를 올리면 번역이 표시됩니다. 예전 PC용 "화면 단어 검색" 사전처럼 동작하며, 와우의 11개 클라이언트 언어 사이를 모두 지원합니다. 사전은 플러그인 팩으로 제공됩니다.
+월드 오브 워크래프트용 마우스 오버 번역기입니다. **Alt** 키를 누른 채 게임 화면의 단어에 마우스를 올리면 번역이 표시됩니다. 예전 PC용 "화면 단어 검색" 사전처럼 동작하며, 와우의 11개 클라이언트 언어 사이를 모두 지원하며, 일본어로도 번역할 수 있습니다. 사전은 플러그인 팩으로 제공됩니다.
 
 하나의 패키지로 현재 모든 클라이언트에서 동작합니다: 본섭, WoW Forever(게임패드 UI 포함), 클래식 / 기념 서버, 클래식 진행 서버.
 
@@ -16,7 +16,7 @@
 - 구("look forward to")와 전체 명칭("Thunder Bluff")을 단어보다 먼저 찾고, 활용형을 원형으로 바꾸며(wolves → wolf, went → go), 알려진 두 단어가 붙은 낯선 단어는 나눕니다(Thistlefur → thistle + fur).
 - 난이도: 모든 일반 사전은 같은 방법으로 각 언어의 단어를 1–10등급(1 = 가장 흔함, 10 = 가장 드묾)으로 나눕니다. 설정의 슬라이더로 내 수준보다 쉬운 단어를 숨길 수 있습니다. 와우 공식 명칭, 와우 조어, 게이머 은어에는 등급이 없습니다. 아래 '난이도 등급을 매기는 방법'을 참고하세요.
 - 각 사전은 설정에서 끌 수 있고, 끈 팩은 불러오지 않습니다.
-- 인터페이스 언어는 번역 언어를 따르며 따로 지정할 수도 있습니다. 11개 클라이언트 언어 모두 번역되어 있고, 내장 글꼴이 모든 문자를 지원합니다.
+- 인터페이스 언어는 번역 언어를 따르며 따로 지정할 수도 있습니다. 11개 클라이언트 언어와 일본어를 지원하고, 내장 글꼴이 모든 문자를 지원합니다.
 - 읽기 전용, 오염(taint) 없음: 자체 팝업과 패널만 사용하며 블리자드 프레임이나 보안 프레임을 건드리지 않습니다. 와우가 요구하는 것 외에는 전역 변수를 만들지 않습니다.
 
 ## 사용법
@@ -37,6 +37,8 @@
 ## 언어와 사전
 
 WowDict는 클라이언트에서 게임 언어를 읽고, 번역 언어는 설정에서 고릅니다(사전이 설치된 언어 중 선택). 해당 언어 쌍에 필요한 팩만 불러옵니다. WowDict와 언어 팩(CurseForge의 "WowDict: Any → <언어>")을 설치하면 설치된 언어가 자동으로 선택됩니다. 언어 팩이 없으면 하나를 설치할 때까지 단어 조회가 꺼져 있습니다.
+
+일본어(`jaJP`)는 별도의 일반 사전 팩이며 와우 클라이언트 언어가 아닙니다. 뜻풀이는 위키낱말사전(kaikki.org 경유)에서 가져오며, `/wd`에서 일본어로 역검색할 수도 있습니다. 블리자드는 다른 게임에서 일부 일본어 명칭을 쓰지만(예: [하스스톤](https://hearthstone.blizzard.com/ja-jp/news/23706628)의 Stormwind → 「ストームウィンド」), 이는 와우 클라이언트 번역이 아니므로 가져오지 않습니다. 게임 명칭 색인이나 은어 사전에서 와우 고유 용어로 인식했지만 일본어 뜻이 없으면 따로 표시합니다. CurseForge에서 "WowDict: Any → 日本語"를 설치하세요.
 
 | 팩 | 출처 | 라이선스 |
 |---|---|---|
@@ -83,4 +85,4 @@ WowDict는 클라이언트에서 게임 언어를 읽고, 번역 언어는 설�
 
 ## 라이선스
 
-MIT. 사전 데이터: ECDICT 뜻풀이(MIT), CC-CEDICT·HanDeDict·위키낱말사전은 CC BY-SA이므로 이를 바탕으로 만든 팩도 CC BY-SA입니다. 난이도 등급(및 영중 역검색 순위)은 CC BY-SA 4.0인 wordfreq 데이터를 바탕으로 하며, 출처 표시는 LICENSE를 참고하세요. 와우 명칭은 Blizzard Entertainment의 게임 데이터입니다. 내장 글꼴은 Noto Sans SC / TC / KR 및 Noto Sans에서 파생되었으며 SIL Open Font License 1.1을 따릅니다.
+MIT. 사전 데이터: ECDICT 뜻풀이(MIT), CC-CEDICT·HanDeDict·위키낱말사전은 CC BY-SA이므로 이를 바탕으로 만든 팩도 CC BY-SA입니다. 난이도 등급(및 영중 역검색 순위)은 CC BY-SA 4.0인 wordfreq 데이터를 바탕으로 하며, 출처 표시는 LICENSE를 참고하세요. 와우 명칭은 Blizzard Entertainment의 게임 데이터입니다. 내장 글꼴은 Noto Sans SC / TC / KR / JP 및 Noto Sans에서 파생되었으며 SIL Open Font License 1.1을 따릅니다.

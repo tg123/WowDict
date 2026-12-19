@@ -1,49 +1,52 @@
 local _, ns = ...
 
--- Interface strings for every client language. The interface language
+-- Interface strings for every translation language. The interface language
 -- follows the translation (target) language unless set separately
 -- (db.uiLanguage). Chat messages stay English: chat fonts cannot render
 -- every script. All WowDict text uses one bundled font covering Latin,
--- Cyrillic, Greek, IPA, Chinese and Korean (tools/build_font.py).
+-- Cyrillic, Greek, IPA, Chinese, Korean and Japanese (tools/build_font.py).
 local Locale = {}
 ns.Locale = Locale
 
 Locale.FONT = "Interface\\AddOns\\WowDict\\Fonts\\WowDict.ttf"
-Locale.ALL = { "enUS", "deDE", "esES", "esMX", "frFR", "itIT", "koKR", "ptBR", "ruRU", "zhCN", "zhTW" }
+Locale.ALL = { "enUS", "deDE", "esES", "esMX", "frFR", "itIT", "koKR", "ptBR", "ruRU", "zhCN", "zhTW", "jaJP" }
 
 -- Language names (keys in Locale.ALL order) in each interface language.
 local NAMES = {
     enUS = { "English", "German", "Spanish (Spain)", "Spanish (Mexico)", "French", "Italian", "Korean",
-             "Portuguese (Brazil)", "Russian", "Simplified Chinese", "Traditional Chinese" },
+             "Portuguese (Brazil)", "Russian", "Simplified Chinese", "Traditional Chinese", "Japanese" },
     deDE = { "Englisch", "Deutsch", "Spanisch (Spanien)", "Spanisch (Mexiko)", "Französisch", "Italienisch",
              "Koreanisch", "Portugiesisch (Brasilien)", "Russisch", "Vereinfachtes Chinesisch",
-             "Traditionelles Chinesisch" },
+             "Traditionelles Chinesisch", "Japanisch" },
     esES = { "Inglés", "Alemán", "Español (España)", "Español (México)", "Francés", "Italiano", "Coreano",
-             "Portugués (Brasil)", "Ruso", "Chino simplificado", "Chino tradicional" },
+             "Portugués (Brasil)", "Ruso", "Chino simplificado", "Chino tradicional", "Japonés" },
     frFR = { "Anglais", "Allemand", "Espagnol (Espagne)", "Espagnol (Mexique)", "Français", "Italien", "Coréen",
-             "Portugais (Brésil)", "Russe", "Chinois simplifié", "Chinois traditionnel" },
+             "Portugais (Brésil)", "Russe", "Chinois simplifié", "Chinois traditionnel", "Japonais" },
     itIT = { "Inglese", "Tedesco", "Spagnolo (Spagna)", "Spagnolo (Messico)", "Francese", "Italiano", "Coreano",
-             "Portoghese (Brasile)", "Russo", "Cinese semplificato", "Cinese tradizionale" },
+             "Portoghese (Brasile)", "Russo", "Cinese semplificato", "Cinese tradizionale", "Giapponese" },
     koKR = { "영어", "독일어", "스페인어(스페인)", "스페인어(멕시코)", "프랑스어", "이탈리아어", "한국어",
-             "포르투갈어(브라질)", "러시아어", "중국어(간체)", "중국어(번체)" },
+             "포르투갈어(브라질)", "러시아어", "중국어(간체)", "중국어(번체)", "일본어" },
     ptBR = { "Inglês", "Alemão", "Espanhol (Espanha)", "Espanhol (México)", "Francês", "Italiano", "Coreano",
-             "Português (Brasil)", "Russo", "Chinês simplificado", "Chinês tradicional" },
+             "Português (Brasil)", "Russo", "Chinês simplificado", "Chinês tradicional", "Japonês" },
     ruRU = { "Английский", "Немецкий", "Испанский (Испания)", "Испанский (Мексика)", "Французский",
              "Итальянский", "Корейский", "Португальский (Бразилия)", "Русский", "Китайский (упрощённый)",
-             "Китайский (традиционный)" },
+             "Китайский (традиционный)", "Японский" },
     zhCN = { "英语", "德语", "西班牙语（西班牙）", "西班牙语（墨西哥）", "法语", "意大利语", "韩语",
-             "葡萄牙语（巴西）", "俄语", "简体中文", "繁体中文" },
+             "葡萄牙语（巴西）", "俄语", "简体中文", "繁体中文", "日语" },
     zhTW = { "英語", "德語", "西班牙語（西班牙）", "西班牙語（墨西哥）", "法語", "義大利語", "韓語",
-             "葡萄牙語（巴西）", "俄語", "簡體中文", "繁體中文" },
+             "葡萄牙語（巴西）", "俄語", "簡體中文", "繁體中文", "日語" },
+    jaJP = { "英語", "ドイツ語", "スペイン語（スペイン）", "スペイン語（メキシコ）", "フランス語", "イタリア語",
+             "韓国語", "ポルトガル語（ブラジル）", "ロシア語", "簡体字中国語", "繁体字中国語", "日本語" },
 }
 NAMES.esMX = NAMES.esES
 
 -- Short language names for dictionary rows ("英 → 汉").
-local SHORT_CODES = { "EN", "DE", "ES", "MX", "FR", "IT", "KO", "PT", "RU", "ZH", "TW" }
+local SHORT_CODES = { "EN", "DE", "ES", "MX", "FR", "IT", "KO", "PT", "RU", "ZH", "TW", "JA" }
 local SHORT = {
-    zhCN = { "英", "德", "西", "西(墨)", "法", "意", "韩", "葡", "俄", "汉", "繁" },
-    zhTW = { "英", "德", "西", "西(墨)", "法", "義", "韓", "葡", "俄", "簡", "繁" },
-    koKR = { "영", "독", "스", "스(멕)", "프", "이", "한", "포", "러", "중(간)", "중(번)" },
+    zhCN = { "英", "德", "西", "西(墨)", "法", "意", "韩", "葡", "俄", "汉", "繁", "日" },
+    zhTW = { "英", "德", "西", "西(墨)", "法", "義", "韓", "葡", "俄", "簡", "繁", "日" },
+    koKR = { "영", "독", "스", "스(멕)", "프", "이", "한", "포", "러", "중(간)", "중(번)", "일" },
+    jaJP = { "英", "独", "西", "西(墨)", "仏", "伊", "韓", "葡", "露", "簡", "繁", "日" },
 }
 
 local S = {}
@@ -53,6 +56,7 @@ S.enUS = {
     RELOAD_NOW = "Reload UI now",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "WoW game data",
     NOT_FOUND = "Not in dictionary", COINED = "WoW word", LEARNED = "WoW", GLOSSARY = "WoW",
+    WOW_UNTRANSLATED = "WoW term (no Japanese translation in this dictionary)",
     KINDS = { n = "NPC", i = "Item", s = "Spell", z = "Zone", f = "Faction", w = "WoW" },
     LEVEL = "Lv%d",
     OPT_SUBTITLE = "Hold the lookup key and hover a word to see its translation.",
@@ -77,6 +81,7 @@ S.zhCN = {
     RELOAD_NOW = "立即重载界面",
     PACK_ROW = "%s → %s（%s）", WOW_DATA = "魔兽游戏数据",
     NOT_FOUND = "词典中未收录", COINED = "WoW 造词", LEARNED = "WoW 译名", GLOSSARY = "WoW",
+    WOW_UNTRANSLATED = "WoW 专用词（词典未收录日语释义）",
     KINDS = { n = "NPC", i = "物品", s = "法术", z = "地区", f = "阵营", w = "WoW" },
     LEVEL = "难度%d",
     OPT_SUBTITLE = "按住取词键并把鼠标移到单词上，即可显示翻译。",
@@ -100,6 +105,7 @@ S.zhTW = {
     RELOAD_NOW = "立即重新載入介面",
     PACK_ROW = "%s → %s（%s）", WOW_DATA = "魔獸遊戲資料",
     NOT_FOUND = "詞典中未收錄", COINED = "WoW 造詞", LEARNED = "WoW 譯名", GLOSSARY = "WoW",
+    WOW_UNTRANSLATED = "WoW 專用詞（詞典未收錄日語釋義）",
     KINDS = { n = "NPC", i = "物品", s = "法術", z = "地區", f = "陣營", w = "WoW" },
     LEVEL = "難度%d",
     OPT_SUBTITLE = "按住取詞鍵並將滑鼠移到單字上，即可顯示翻譯。",
@@ -123,6 +129,7 @@ S.deDE = {
     RELOAD_NOW = "Oberfläche neu laden",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "WoW-Spieldaten",
     NOT_FOUND = "Nicht im Wörterbuch", COINED = "WoW-Wort", LEARNED = "WoW", GLOSSARY = "WoW",
+    WOW_UNTRANSLATED = "WoW-Begriff (keine japanische Übersetzung im Wörterbuch)",
     KINDS = { n = "NPC", i = "Gegenstand", s = "Zauber", z = "Gebiet", f = "Fraktion", w = "WoW" },
     LEVEL = "Stufe %d",
     OPT_SUBTITLE = "Halte die Nachschlagetaste und zeige auf ein Wort, um die Übersetzung zu sehen.",
@@ -147,6 +154,7 @@ S.frFR = {
     RELOAD_NOW = "Recharger l'interface",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "données du jeu WoW",
     NOT_FOUND = "Absent du dictionnaire", COINED = "Mot de WoW", LEARNED = "WoW", GLOSSARY = "WoW",
+    WOW_UNTRANSLATED = "Terme de WoW (pas de traduction japonaise dans le dictionnaire)",
     KINDS = { n = "PNJ", i = "Objet", s = "Sort", z = "Zone", f = "Faction", w = "WoW" },
     LEVEL = "Niv. %d",
     OPT_SUBTITLE = "Maintenez la touche de recherche et survolez un mot pour voir sa traduction.",
@@ -171,6 +179,7 @@ S.esES = {
     RELOAD_NOW = "Recargar interfaz",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "datos del juego WoW",
     NOT_FOUND = "No está en el diccionario", COINED = "Palabra de WoW", LEARNED = "WoW", GLOSSARY = "WoW",
+    WOW_UNTRANSLATED = "Término de WoW (sin traducción al japonés en el diccionario)",
     KINDS = { n = "PNJ", i = "Objeto", s = "Hechizo", z = "Zona", f = "Facción", w = "WoW" },
     LEVEL = "Niv. %d",
     OPT_SUBTITLE = "Mantén la tecla de búsqueda y pasa el ratón por una palabra para ver su traducción.",
@@ -197,6 +206,7 @@ S.itIT = {
     RELOAD_NOW = "Ricarica l'interfaccia",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "dati di gioco WoW",
     NOT_FOUND = "Non presente nel dizionario", COINED = "Parola di WoW", LEARNED = "WoW", GLOSSARY = "WoW",
+    WOW_UNTRANSLATED = "Termine di WoW (nessuna traduzione giapponese nel dizionario)",
     KINDS = { n = "PNG", i = "Oggetto", s = "Incantesimo", z = "Zona", f = "Fazione", w = "WoW" },
     LEVEL = "Liv. %d",
     OPT_SUBTITLE = "Tieni premuto il tasto di ricerca e passa il mouse su una parola per vederne la traduzione.",
@@ -221,6 +231,7 @@ S.ptBR = {
     RELOAD_NOW = "Recarregar interface",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "dados do jogo WoW",
     NOT_FOUND = "Não está no dicionário", COINED = "Palavra de WoW", LEARNED = "WoW", GLOSSARY = "WoW",
+    WOW_UNTRANSLATED = "Termo do WoW (sem tradução para japonês no dicionário)",
     KINDS = { n = "PNJ", i = "Item", s = "Feitiço", z = "Zona", f = "Facção", w = "WoW" },
     LEVEL = "Nív. %d",
     OPT_SUBTITLE = "Segure a tecla de consulta e passe o mouse sobre uma palavra para ver a tradução.",
@@ -245,6 +256,7 @@ S.ruRU = {
     RELOAD_NOW = "Перезагрузить интерфейс",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "игровые данные WoW",
     NOT_FOUND = "Нет в словаре", COINED = "Слово WoW", LEARNED = "WoW", GLOSSARY = "WoW",
+    WOW_UNTRANSLATED = "Термин WoW (в словаре нет японского перевода)",
     KINDS = { n = "НИП", i = "Предмет", s = "Заклинание", z = "Зона", f = "Фракция", w = "WoW" },
     LEVEL = "Ур. %d",
     OPT_SUBTITLE = "Удерживайте клавишу поиска и наведите курсор на слово, чтобы увидеть перевод.",
@@ -269,6 +281,7 @@ S.koKR = {
     RELOAD_NOW = "UI 다시 불러오기",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "WoW 게임 데이터",
     NOT_FOUND = "사전에 없음", COINED = "WoW 고유어", LEARNED = "WoW", GLOSSARY = "WoW",
+    WOW_UNTRANSLATED = "WoW 용어 (사전에 일본어 번역 없음)",
     KINDS = { n = "NPC", i = "아이템", s = "주문", z = "지역", f = "진영", w = "WoW" },
     LEVEL = "난이도 %d",
     OPT_SUBTITLE = "검색 키를 누른 채 단어에 마우스를 올리면 번역이 표시됩니다.",
@@ -286,6 +299,31 @@ S.koKR = {
     OPT_MORE_PACKS = "다른 언어: CurseForge 앱이나 curseforge.com에서 \"WowDict: Any\"를 검색해 원하는 언어 팩을 설치한 뒤 게임을 다시 시작하세요.",
     NO_TARGET = "설치된 언어 팩이 없습니다. 단어 조회를 켜려면 \"WowDict: Any → <언어>\" 팩을 설치하세요.",
     OPT_GAMEPAD = "게임패드: 단축키 설정 > 애드온 > WowDict에서 \"고정\"과 \"읽기: 다음/이전 단어\"를 지정하세요.",
+}
+
+S.jaJP = {
+    RELOAD_NOW = "今すぐUIを再読み込み",
+    PACK_ROW = "%s → %s（%s）", WOW_DATA = "WoWのゲームデータ",
+    NOT_FOUND = "辞書にありません", COINED = "WoW独自の単語", LEARNED = "WoW", GLOSSARY = "WoW",
+    WOW_UNTRANSLATED = "WoW用語（辞書に日本語訳なし）",
+    KINDS = { n = "NPC", i = "アイテム", s = "呪文", z = "地域", f = "勢力", w = "WoW" },
+    LEVEL = "難易度%d",
+    OPT_SUBTITLE = "検索キーを押しながら単語にカーソルを合わせると、訳が表示されます。",
+    OPT_ENABLED = "単語検索を有効にする", OPT_PHONETIC = "発音を表示",
+    OPT_PRELOAD = "ログイン後に辞書を読み込む（初回検索時の待ち時間なし）",
+    OPT_TOOLTIP = "ツールチップの横にWoWの名称を表示", OPT_MINIMAP = "ミニマップボタンを表示",
+    OPT_MODIFIER = "検索キー", MOD_NONE = "なし（カーソルを合わせるだけ）",
+    OPT_LANGUAGE = "翻訳先の言語（再読み込み後に適用）", OPT_UI_LANGUAGE = "表示言語（再読み込み後に適用）",
+    UI_SAME = "翻訳先の言語と同じ",
+    OPT_PACKS = "辞書", OPT_LEVEL = "難易度：レベル%d以上", OPT_SOURCES = "検索対象のテキスト",
+    SOURCE_NAMES = { tooltip = "ツールチップ", quest = "クエストと会話", chat = "チャット",
+                     nameplate = "ネームプレート", ui = "その他のUIテキスト", reader = "リーダーウィンドウ" },
+    LOOKUP_TITLE = "WowDict 辞書", LOOKUP_HINT = "単語を入力、または訳語から逆引き",
+    NO_RESULTS = "該当する単語がありません",
+    OPT_MORE_PACKS = "他の言語：CurseForgeアプリまたはcurseforge.comで「WowDict: Any」を検索し、"
+        .. "必要な言語パックをインストールしてからゲームを再起動してください。",
+    NO_TARGET = "言語パックがありません。単語検索を使うには「WowDict: Any → <言語>」をインストールしてください。",
+    OPT_GAMEPAD = "ゲームパッド：「キー設定 > アドオン > WowDict」で「固定」と「リーダー：次／前の単語」を割り当ててください。",
 }
 
 local current = "enUS"

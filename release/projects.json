@@ -19,6 +19,8 @@
       "summary": "Dictionary pack for WowDict: translates WoW text from any client language into Russian." },
     { "slug": "wowdict-any-korean", "name": "WowDict: Any → 한국어 (Korean)", "targets": ["koKR"], "curse": "1874493",
       "summary": "Dictionary pack for WowDict: translates WoW text from any client language into Korean." },
+    { "slug": "wowdict-any-japanese", "name": "WowDict: Any → 日本語 (Japanese)", "targets": ["jaJP"], "curse": "1886077",
+      "summary": "Dictionary pack for WowDict: translates WoW text from any client language into Japanese." },
     { "slug": "wowdict-any-simplified-chinese", "name": "WowDict: Any → 简体中文 (Simplified Chinese)", "targets": ["zhCN"], "curse": "1874502",
       "summary": "Dictionary pack for WowDict: translates WoW text from any client language into Simplified Chinese." },
     { "slug": "wowdict-any-traditional-chinese", "name": "WowDict: Any → 繁體中文 (Traditional Chinese)", "targets": ["zhTW"], "curse": "1874504",

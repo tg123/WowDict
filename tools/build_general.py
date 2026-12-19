@@ -9,7 +9,7 @@
                                German -> Chinese:   WowDict_HanDeDict_deDE_zhCN, ..._deDE_zhTW
   Wiktionary (kaikki.org)      X -> English:        WowDict_Wiktionary_<loc>_enUS
                                English -> X:        WowDict_Wiktionary_enUS_<loc> (translation tables)
-                               for German, French, Spanish, Italian, Portuguese, Russian, Korean
+                               Japanese is a translation target only, not a WoW client language.
 
 Lines follow the general pack format (tools/pack.py):
   key \t level \t phonetic \t definition ...   or   key \t @lemma (inflected form)
@@ -155,16 +155,17 @@ POS = {"noun": "n.", "verb": "v.", "adj": "adj.", "adv": "adv.", "name": "name",
        "prep": "prep.", "conj": "conj.", "num": "num.", "intj": "int.", "phrase": "phr."}
 
 
-# English Wiktionary translation tables: English -> these client locales.
+# English Wiktionary translation tables: English -> these languages.
 # (English -> Simplified Chinese comes from ECDICT.)
 EN_TRANSLATIONS = {
-    "de": "deDE", "fr": "frFR", "es": "esES,esMX", "it": "itIT", "pt": "ptBR", "ru": "ruRU", "ko": "koKR",
+    "de": "deDE", "fr": "frFR", "es": "esES,esMX", "it": "itIT", "pt": "ptBR", "ru": "ruRU",
+    "ko": "koKR", "ja": "jaJP",
 }
 MAX_WORDS_PER_SENSE = 5
 
 
 def translation_targets(t):
-    """Client locales (each possibly a comma list) for a kaikki translation item."""
+    """Target locales (each possibly a comma list) for a kaikki translation item."""
     code = t.get("code") or t.get("lang_code") or ""
     if code in EN_TRANSLATIONS:
         return [EN_TRANSLATIONS[code]]
@@ -251,6 +252,8 @@ def build_wiktionary_en():
                 gloss = word + (" (" + sense + ")" if sense else "")
                 for a, a_words in by_loc.items():
                     a_main = a.split(",")[0]
+                    if a_main == "jaJP":
+                        continue  # No Japanese game text; Japanese-to-source search uses the forward pack.
                     for b, b_words in by_loc.items():
                         if a == b or (a_main, b.split(",")[0]) in DIRECT_PAIRS:
                             continue

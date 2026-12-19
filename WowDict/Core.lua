@@ -172,7 +172,8 @@ function ns.DescribeHit(hit, db)
     -- Item, spell, zone and NPC names: try the whole line first.
     if hit.source == "tooltip" or hit.source == "nameplate" or (entry == nil) then
         local whole = Dict.LookupPhrase(hit.line)
-        if whole and (not entry or whole.key ~= entry.key) then
+        -- An untranslated WoW name (Japanese) adds nothing next to a real meaning.
+        if whole and (not entry or (whole.key ~= entry.key and not whole.untranslatedWow)) then
             parts[#parts + 1] = UI.FormatEntry(whole, hit.line, db)
         end
     end
