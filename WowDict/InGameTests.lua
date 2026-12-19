@@ -45,7 +45,7 @@ local function fontString(text, width, justifyH, font)
     if font == "wowdict" then
         ns.UI.ApplyFont(fs, 14)
     else
-        fs:SetFontObject(_G.GameFontNormal)
+        fs:SetFontObject(_G[font or "GameFontNormal"])
     end
     fs:SetWidth(width)
     fs:SetJustifyH(justifyH or "LEFT")
@@ -297,6 +297,17 @@ test("every word of wrapped text is reachable by the cursor", function()
         local found, want = sweep(fs), tokens(SAMPLE)
         eq(table.concat(found, " "), table.concat(want, " "), justify)
     end
+end)
+
+-- A quest-length paragraph: line pitch errors add up over many lines.
+local LONG_SAMPLE = SAMPLE .. " " .. SAMPLE .. " Long ago the druid Malfurion Stormrage "
+    .. "was freed from his prison in the Emerald Dream, and the night elves rejoiced. " .. SAMPLE
+
+test("every word of a long quest paragraph is reachable by the cursor", function()
+    if not _G.QuestFont then skip("QuestFont missing") end
+    local fs = fontString(LONG_SAMPLE, 270, "LEFT", "QuestFont")
+    local found, want = sweep(fs), tokens(LONG_SAMPLE)
+    eq(table.concat(found, " "), table.concat(want, " "))
 end)
 
 test("simulated wrapping matches the client's line count", function()

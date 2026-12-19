@@ -117,6 +117,50 @@ T.test("hit: FromFontString uses the effective scale", function()
     T.eq(hit.tokens[hit.index].text, "beta")
 end)
 
+-- Ten numbered lines of four-letter words; 5 units per char, 20 chars per line.
+local PARAGRAPH = {}
+for i = 1, 10 do
+    PARAGRAPH[i] = ("w%02da w%02db w%02dc w%02dd"):format(i, i, i, i)
+end
+
+local function paragraph(over, width)
+    local parent = Stub.Place(Stub.New("Frame", nil, UIParent), 0, 500, 100, 200)
+    local fs = parent:CreateFontString()
+    fs:SetFont("x", 10, "")
+    fs:SetJustifyH("LEFT")
+    fs:SetJustifyV("TOP")
+    fs:SetText(table.concat(PARAGRAPH, " "))
+    for k, v in pairs(over or {}) do fs[k] = v end
+    Stub.Place(fs, 0, 500, width or 100, 0)
+    fs._h = fs:GetStringHeight()
+    return fs
+end
+
+T.test("hit: long text uses the client's line pitch", function()
+    -- Lines advance by 9 while a single line measures 10: re-deriving the
+    -- pitch drifts and returned the line above on long text.
+    local fs = paragraph({ _lineGap = -1 })
+    local words, tops = {}, {}
+    for row = 1, 10 do
+        local hit = Hit.FromFontString(fs, 2, 500 - (row - 1) * 9 - 1)
+        words[row] = hit and hit.tokens[hit.index].text or "-"
+        tops[row] = hit and hit.rect.top == 500 - (row - 1) * 9
+    end
+    T.eq(table.concat(words, " "), "w01a w02a w03a w04a w05a w06a w07a w08a w09a w10a")
+    for row = 1, 10 do T.ok(tops[row], "highlight on row " .. row) end
+end)
+
+T.test("hit: layout follows the client's line breaks", function()
+    -- Four words (95 units) fit our measured width of 97, but the client
+    -- wraps at 94 and keeps three words per line.
+    local fs = paragraph({ _wrapWidth = 94 }, 97)
+    T.eq(fs:GetNumLines(), 14, "client line count")
+    local hit = Hit.FromFontString(fs, 2, 500 - 13 * 10 - 1)
+    T.eq(hit and hit.tokens[hit.index].text, "w10d", "last line starts where the client wrapped it")
+    hit = Hit.FromFontString(fs, 2, 500 - 3 * 10 - 1)
+    T.eq(hit and hit.tokens[hit.index].text, "w03b")
+end)
+
 T.test("hit: secret values are ignored", function()
     local parent = Stub.Place(Stub.New("Frame", nil, UIParent), 0, 100, 100, 100)
     local fs = parent:CreateFontString()

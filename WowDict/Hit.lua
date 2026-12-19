@@ -90,14 +90,17 @@ function Hit.Layout(text, width, measure, wrap, nonSpaceWrap)
 end
 
 -- params: text, width, height, lineHeight, spacing, justifyH, justifyV, wrap, nonSpaceWrap, measure
+-- Optional: lines (precomputed Layout), linePitch (distance between line
+-- tops; defaults to lineHeight + spacing), textHeight (height of all lines).
 -- x, y: cursor offset from the text box's top-left (y grows downward).
 -- Returns { line = plain line text, tokens = {...}, index = n, x1, x2, y1, y2 } or nil.
 function Hit.Locate(p, x, y)
     local measure = p.measure
-    local lines = Hit.Layout(p.text, p.width, measure, p.wrap, p.nonSpaceWrap)
+    local lines = p.lines or Hit.Layout(p.text, p.width, measure, p.wrap, p.nonSpaceWrap)
     local lineH = p.lineHeight
     local spacing = p.spacing or 0
-    local textH = #lines * (lineH + spacing) - spacing
+    local pitch = p.linePitch or (lineH + spacing)
+    local textH = p.textHeight or (#lines * pitch - spacing)
     local top = 0
     local boxH = p.height or textH
     if boxH > textH then
@@ -107,7 +110,7 @@ function Hit.Locate(p, x, y)
             top = boxH - textH
         end
     end
-    local row = math.floor((y - top) / (lineH + spacing)) + 1
+    local row = math.floor((y - top) / pitch) + 1
     if y < top or row < 1 or row > #lines then return nil end
     local ln = lines[row]
     local lineText = p.text:sub(ln.s, ln.e)
@@ -124,10 +127,10 @@ function Hit.Locate(p, x, y)
         local x1 = left + measure(lineText:sub(1, t.s - 1))
         local x2 = left + measure(lineText:sub(1, t.e))
         if x >= x1 and x <= x2 then
-            local y1 = top + (row - 1) * (lineH + spacing)
+            local y1 = top + (row - 1) * pitch
             local hit = {
                 line = lineText, tokens = tokens, index = idx,
-                x1 = x1, x2 = x2, y1 = y1, y2 = y1 + lineH,
+                x1 = x1, x2 = x2, y1 = y1, y2 = y1 + math.min(lineH, pitch),
             }
             -- Chinese has no spaces: keep per-character positions so the
             -- lookup can segment around the character under the cursor.
@@ -184,7 +187,7 @@ end
 Hit.IsSecret = isSecret
 
 -- Lightweight per-FontString cache: re-layout only when text/size/font change.
-local lastKey, lastPlain
+local lastKey, lastPlain, lastLayoutKey, lastLines
 
 -- Returns hit (see Hit.Locate) plus screen rect info, or nil.
 -- cx, cy: cursor in absolute screen pixels (GetCursorPosition()).
@@ -225,12 +228,45 @@ function Hit.FromFontString(fs, cx, cy)
     local wrap = true
     if fs.CanWordWrap then wrap = fs:CanWordWrap() end
     local width = right - left
+    local spacing = fs.GetSpacing and fs:GetSpacing() or 0
+    local nonSpaceWrap = fs.CanNonSpaceWrap and fs:CanNonSpaceWrap() or false
+
+    -- The client's own layout: re-deriving the line pitch from one measured
+    -- line drifts on long text, picking words from a neighbouring line.
+    local clientLines = fs.GetNumLines and fs:GetNumLines()
+    if type(clientLines) ~= "number" or isSecret(clientLines) or clientLines < 1 then clientLines = nil end
+    local clientH = fs:GetStringHeight()
+    if type(clientH) ~= "number" or isSecret(clientH) or clientH <= 0 then clientH = nil end
+
+    local layoutKey = key .. "\0" .. textScale .. "\0" .. width .. "\0" .. tostring(wrap) .. tostring(nonSpaceWrap)
+        .. "\0" .. tostring(clientLines)
+    local lines
+    if layoutKey == lastLayoutKey then
+        lines = lastLines
+    else
+        lines = Hit.Layout(plain, width, measure, wrap, nonSpaceWrap)
+        -- Rounding can make the client break lines elsewhere; nudge the width
+        -- until the line counts agree.
+        if clientLines and wrap and #lines ~= clientLines then
+            local dir = #lines > clientLines and 1 or -1
+            for step = 1, 8 do
+                local tryLines = Hit.Layout(plain, width + dir * step * 0.5, measure, wrap, nonSpaceWrap)
+                if #tryLines == clientLines then lines = tryLines break end
+            end
+        end
+        lastLayoutKey, lastLines = layoutKey, lines
+    end
+    local n = clientLines or #lines
+    -- The first line is lineH tall; each further one adds a pitch.
+    local pitch = clientH and n >= 2 and (clientH - lineH) / (n - 1) or nil
+    if pitch and pitch <= 0 then pitch = nil end
+
     local hit = Hit.Locate({
         text = plain, width = width, height = top - bottom,
-        lineHeight = lineH, spacing = fs.GetSpacing and fs:GetSpacing() or 0,
+        lineHeight = lineH, spacing = spacing,
         justifyH = fs:GetJustifyH(), justifyV = fs:GetJustifyV(),
-        wrap = wrap, measure = measure,
-        nonSpaceWrap = fs.CanNonSpaceWrap and fs:CanNonSpaceWrap() or false,
+        wrap = wrap, measure = measure, nonSpaceWrap = nonSpaceWrap,
+        lines = lines, linePitch = pitch, textHeight = pitch and clientH or nil,
     }, x - left, top - y)
     if not hit then return nil end
     hit.fontString = fs
