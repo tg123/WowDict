@@ -198,8 +198,9 @@ function Dict.LookupWord(token)
         local e, f = Dict.Get(c)
         if e then
             if c ~= w then
-                -- A marked inflection (wolves) keeps WoW recognition on its translated lemma.
-                e = setmetatable({ form = w, knownWow = untranslated and true or nil }, { __index = e })
+                -- A marked inflection (wolves) keeps WoW recognition and its coinage flag on its translated lemma.
+                e = setmetatable({ form = w, knownWow = untranslated and true or nil,
+                    coined = untranslated and untranslated.coined or nil }, { __index = e })
             end
             if not e.untranslatedWow then return e end
             untranslated = untranslated or e

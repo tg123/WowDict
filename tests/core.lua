@@ -232,10 +232,12 @@ T.test("core: Japanese translates general words and labels untranslated WoW term
     ns.Packs.Register({ id = "T_index", kind = "wow-index", source = "enUS", target = "*", priority = 10 })
     ns.Pack("T_index")("wo", "wolf\tn1\t\t狼\nwolves\tn2\nworgs\tn3\n")
     ns.Pack("T_index")("st", "stormwind city\tz1\n")
+    ns.Pack("T_index")("mu", "murlocs\tn4\tw\n")
     ns.Packs.Register({ id = "T_gloss", kind = "glossary", source = "*", target = "*" })
     ns.AddGlossary("T_gloss", { { enUS = "pug | A pickup group" } })
     ns.Packs.Register({ id = "T_japanese", kind = "general", source = "enUS", target = "jaJP", levels = 10 })
     ns.Pack("T_japanese")("wo", "wolf\t3\twʊlf\tn. オオカミ\nwork\t1\t\tn. 仕事\nworg\t5\t\tn. ウォーグ\n")
+        ns.Pack("T_japanese")("mu", "murloc\t5\t\tn. マーロック\n")
     Stub.installPacks = false
     ns.ApplyLanguage()
     Stub.installPacks = installed
@@ -256,6 +258,11 @@ T.test("core: Japanese translates general words and labels untranslated WoW term
     T.eq(ns.TooltipPanel.Collect({ "Wolves" })[1].zh, "n. オオカミ", "a translated WoW term keeps its definition")
     T.eq(ns.TooltipPanel.Collect({ "Worgs" })[1].zh, "n. ウォーグ", "recognition survives lemma resolution")
     T.eq(#ns.TooltipPanel.Collect({ "Work" }), 0, "plain general words are not WoW terms")
+    local slay = ns.TooltipPanel.Collect({ "Slay Murlocs and Worgs at work" })
+    T.eq(#slay, 1, "like zhCN, only coinages are listed inside sentences, not ordinary index words")
+    T.eq(slay[1].en, "Murlocs")
+    T.eq(slay[1].zh, "n. マーロック", "a coined inflection keeps its flag on its translated lemma")
+    T.eq(ns.TooltipPanel.Collect({ "Find a pug" })[1].zh, ns.T.WOW_UNTRANSLATED)
     T.contains(table.concat(ns.Dict.Suggest("pu"), ","), "pug", "source glossary terms are suggested")
     T.eq(#ns.Dict.ReverseSearch("pickup"), 0, "source glossary explanations are not translations")
     ns.SetPackLevel("T_japanese", 5)
@@ -270,6 +277,40 @@ T.test("core: Japanese translates general words and labels untranslated WoW term
     ns.Lookup.Toggle()
     ns.Packs.Reset()
     ns.ResetDict()
+    ns.Dict.SetTarget("zhCN")
+    ns.Locale.Set(oldUI)
+end)
+
+T.test("core: Japanese settings can re-enable the WoW index", function()
+    local oldUI, oldTarget, installed = ns.Locale.Get(), ns.db.target, Stub.installPacks
+    ns.Packs.Reset()
+    ns.ResetDict()
+    ns.Packs.Register({ id = "T_index", kind = "wow-index", source = "enUS", target = "*", priority = 10 })
+    ns.Packs.Register({ id = "T_japanese", kind = "general", source = "enUS", target = "jaJP", levels = 10 })
+    ns.Pack("T_japanese")("wo", "wolf\t3\t\tn. オオカミ\n")
+    ns.SetPackEnabled("T_index", false)
+    ns.db.target = "jaJP"
+    Stub.installPacks = false
+    ns.ApplyLanguage()
+    Stub.installPacks = installed
+    T.eq(ns.TargetLanguage(), "jaJP")
+    local before = #Stub.frames
+    ns.Options.Register()
+    local box
+    for i = before + 1, #Stub.frames do
+        local f = Stub.frames[i]
+        if f._type == "CheckButton" and f.label and f.label._text and f.label._text:find(ns.T.WOW_DATA, 1, true) then
+            box = f
+        end
+    end
+    T.ok(box, "WoW index row is offered without a Japanese names pack")
+    T.ok(not box:GetChecked())
+    box:SetChecked(true)
+    box._scripts.OnClick(box)
+    T.ok(not ns.db.disabledPacks["T_index"], "the index can be re-enabled")
+    ns.Packs.Reset()
+    ns.ResetDict()
+    ns.db.target = oldTarget
     ns.Dict.SetTarget("zhCN")
     ns.Locale.Set(oldUI)
 end)
