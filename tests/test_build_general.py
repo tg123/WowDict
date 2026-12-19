@@ -172,20 +172,41 @@ class BuilderTests(unittest.TestCase):
         # Translations into Russian keep the stress marks for learners.
         self.assertIn(stressed, self.read_pack("WowDict_Wiktionary_frFR_ruRU")["dragon"])
 
+    def test_japanese_dictionary_is_generated_only_as_a_target(self):
+        japanese = "\u30c9\u30e9\u30b4\u30f3"
+        path = self.json_fixture("English.gz", [{"word": "dragon", "pos": "noun", "translations": [
+            {"code": "ja", "word": japanese}, {"code": "es", "word": "drag\u00f3n"}]}])
+        with patch.object(general, "fetch", return_value=path):
+            general.build_wiktionary_en()
+        english = self.read_pack("WowDict_Wiktionary_enUS_jaJP")
+        self.assertIn(japanese, english["dragon"])
+        spanish = "WowDict_Wiktionary_esES_jaJP"
+        entry = self.read_pack(spanish)["drag\u00f3n"]
+        self.assertEqual(entry, "%d\t\tdragon: %s" % (difficulty.word_level("drag\u00f3n", "esES"), japanese))
+        toc = (self.root / spanish / (spanish + ".toc")).read_text(encoding="utf-8")
+        self.assertIn("## X-WowDict-Source: esES,esMX\n", toc)
+        self.assertIn("## X-WowDict-Target: jaJP\n", toc)
+        self.assertFalse(list(self.root.glob("WowDict_*_jaJP_*")))
+
     def test_coverage_matrix_recognizes_wordfreq_credits(self):
         import coverage
         path = self.json_fixture("English.gz", [
-            {"word": "dragon", "translations": [{"code": "de", "word": "Drache"}, {"code": "fr", "word": "dragon"}]}])
+            {"word": "dragon", "translations": [
+                {"code": "de", "word": "Drache"}, {"code": "fr", "word": "dragon"},
+                {"code": "ja", "word": "\u30c9\u30e9\u30b4\u30f3"}]}])
         with patch.object(general, "fetch", return_value=path):
             general.build_wiktionary_en()
         out = io.StringIO()
         with patch.object(coverage, "ROOT", str(self.root)), patch("sys.stdout", out):
             coverage.main()
         rows = {line.split(" | ")[0].strip("| *"): line.split(" | ")[1:] for line in out.getvalue().splitlines()[2:]}
-        locales = coverage.LOCALES
+        locales = coverage.TARGET_LOCALES
         self.assertNotIn("?", out.getvalue())
         self.assertEqual(rows["enUS"][locales.index("frFR")].strip(" |"), "W")
         self.assertEqual(rows["deDE"][locales.index("frFR")].strip(" |"), "w")
+        self.assertEqual(rows["enUS"][locales.index("jaJP")].strip(" |"), "W")
+        self.assertEqual(rows["deDE"][locales.index("jaJP")].strip(" |"), "w")
+        self.assertNotIn("jaJP", rows)
 
     def test_ecdict_regrades_english_and_preserves_inflections_and_phrases(self):
         path = self.root / "ecdict.csv"

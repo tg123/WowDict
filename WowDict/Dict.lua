@@ -4,7 +4,7 @@ local _, ns = ...
 -- result merges every pack:
 --   { key, lemma, phonetic, defs = {..},          -- general packs
 --     official, officialKind, wowWord, coined,     -- names packs
---     wow }                                        -- glossaries
+--     wow, untranslatedWow }                      -- glossaries and untranslated WoW terms
 local Lemma, Packs = ns.Lemma, ns.Packs
 local Dict = {}
 ns.Dict = Dict
@@ -124,6 +124,7 @@ local function mergeIndex(entry, pack, key)
     local learned = p[LEARN_COL[target] or 0]
     if learned and learned ~= "" and learned ~= entry.official then entry.wowWord = learned end
     if p[2] == "w" then entry.coined = true end
+    return true
 end
 
 local function mergeNames(entry, pack, key)
@@ -146,25 +147,27 @@ end
 
 local function getUncached(key)
     local entry = { key = key, defs = {} }
-    local filtered = false
+    local filtered, knownWow = false, false
     for _, pack in ipairs(Packs.Active()) do
         if not entry.wow and pack.glossary[key] then entry.wow = pack.glossary[key] end
+        if pack.sourceGlossary and pack.sourceGlossary[key] then knownWow = true end
         local kind = pack.kind
         if kind == "names" then
             mergeNames(entry, pack, key)
         elseif kind == "wow-index" then
-            mergeIndex(entry, pack, key)
+            if mergeIndex(entry, pack, key) then knownWow = true end
         elseif kind == "general" then
             if mergeGeneral(entry, pack, key) then filtered = true end
         end
         -- reverse, wow-names and glossary packs are not keyed by source words.
     end
-    if hasContent(entry) then
-        -- Remember that the general dictionary hid this word (difficulty).
-        if filtered then entry.generalFiltered = true end
-        return entry
+    if not hasContent(entry) then
+        if filtered then return FILTERED end
+        if target ~= "jaJP" or not knownWow then return nil end
+        entry.untranslatedWow = true
     end
-    return filtered and FILTERED or nil
+    if filtered then entry.generalFiltered = true end
+    return entry
 end
 
 -- Merged entry for an exact normalized key. Returns nil, true when the word
@@ -188,16 +191,18 @@ function Dict.LookupWord(token)
     local L = lemma()
     local w = L.Normalize(token)
     if not w then return nil end
-    local filtered = false
+    local filtered, untranslated = false, nil
     for _, c in ipairs(L.Candidates(w)) do
         local e, f = Dict.Get(c)
         if e then
             if c ~= w then e = setmetatable({ form = w }, { __index = e }) end
-            return e
+            if not e.untranslatedWow then return e end
+            untranslated = untranslated or e
         end
         filtered = filtered or f
     end
     if filtered then return nil, true end
+    if untranslated then return untranslated end
     if w:find("-", 1, true) then
         for part in w:gmatch("[^%-]+") do
             local e, f = Dict.LookupWord(part)
@@ -388,7 +393,8 @@ function Dict.ReverseSearch(text, limit)
         if first == text then exact[#exact + 1] = key else partial[#partial + 1] = key end
     end
     for _, pack in ipairs(Packs.Active()) do
-        if pack.kind ~= "reverse" then
+        -- The WoW index is only an identifier for Japanese, not a translation source.
+        if pack.kind ~= "reverse" and not (target == "jaJP" and pack.kind == "wow-index") then
             for key, v in pairs(pack.glossary) do
                 if v:find(text, 1, true) then add(key, key .. "\t" .. v) end
             end

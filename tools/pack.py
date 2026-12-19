@@ -63,7 +63,7 @@ LOADER = ("local id = ...\n"
 
 
 # Target locale -> icon in WowDict/Icons (esMX shares the Spanish icon).
-ICONS = {loc: loc for loc in ("enUS", "deDE", "esES", "frFR", "itIT", "ptBR", "ruRU", "koKR", "zhCN", "zhTW")}
+ICONS = {loc: loc for loc in ("enUS", "deDE", "esES", "frFR", "itIT", "ptBR", "ruRU", "koKR", "zhCN", "zhTW", "jaJP")}
 ICONS["esMX"] = "esES"
 
 

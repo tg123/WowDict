@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
 
-Hover-to-translate for World of Warcraft: hold **Alt** and point at any word in the game's UI to see its translation, in the style of the classic desktop "screen word lookup" dictionaries. It works between all eleven WoW client languages, with a plug-in dictionary system.
+Hover-to-translate for World of Warcraft: hold **Alt** and point at any word in the game's UI to see its translation, in the style of the classic desktop "screen word lookup" dictionaries. It works between all eleven WoW client languages, with Japanese available as an additional translation target.
 
 One package runs on every current client: Retail, WoW Forever (including its gamepad UI), Classic Era / Anniversary and the Classic progression realms.
 
@@ -19,7 +19,7 @@ One package runs on every current client: Retail, WoW Forever (including its gam
   - Unknown words glued from two known words are split (Thistlefur → thistle + fur).
 - Difficulty levels: all general dictionaries rate the words of every language from 1 (most common) to 10 (rarest), with the same method. Each dictionary has a slider in settings that hides words below your level. WoW names, coinages and player jargon have no level. See "How difficulty levels are made" below.
 - Each dictionary can be turned off in settings; a disabled pack is never loaded.
-- The interface follows the translation language, or can be set separately. All eleven client languages are translated, and one bundled font covers every script.
+- The interface follows the translation language, or can be set separately. It supports all eleven client languages and Japanese, with a bundled font for every script.
 - Read-only and taint-free: WowDict uses its own popup and panels and never changes Blizzard or secure frames. It defines no globals except those WoW requires.
 
 ## Usage
@@ -43,12 +43,14 @@ Bind **Pin**, **Next word** and **Previous word** to controller buttons (Key Bin
 
 WowDict reads the game's language from the client. You choose the translation language in settings, from any language with installed packs. Only the packs for that pair are loaded. Install WowDict and a language pack ("WowDict: Any → <language>" on CurseForge); an installed language is chosen automatically. Without a language pack, word lookup stays off until you install one.
 
+Japanese (`jaJP`) is a separate general dictionary pack, not a WoW client language. Its translations come from Wiktionary via kaikki.org, and `/wd` accepts Japanese for reverse lookup. Blizzard uses some Japanese Warcraft names in other products (for example, Stormwind is 「ストームウィンド」 in [Hearthstone](https://hearthstone.blizzard.com/ja-jp/news/23706628)); those are not WoW client translations and are not imported. When the game-name index or slang glossary recognizes a WoW term but the Japanese dictionary has no translation, WowDict labels it as untranslated. Install it from CurseForge as "WowDict: Any → 日本語".
+
 | Packs | Source | License |
 |---|---|---|
 | `WowDict_ECDICT_enUS_zhCN`, `WowDict_ECDICT_Reverse_enUS_zhCN` | [ECDICT](https://github.com/skywind3000/ECDICT): English ↔ Chinese, with difficulty levels | MIT definitions; CC BY-SA 4.0 frequency levels/ranking |
 | `WowDict_CEDICT_zhCN_enUS`, `..._zhTW_enUS` | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict): Chinese → English | CC BY-SA 4.0 |
 | `WowDict_HanDeDict_{zhCN,zhTW}_deDE`, `..._deDE_{zhCN,zhTW}` | [HanDeDict](https://github.com/zydeo/HanDeDict): Chinese ↔ German | CC BY-SA |
-| `WowDict_Wiktionary_<source>_<target>` | [Wiktionary](https://www.wiktionary.org/) via [kaikki.org](https://kaikki.org/), in three groups: German, French, Spanish, Italian, Portuguese, Russian and Korean → English; English → all; other pairs linked through English translation tables | CC BY-SA |
+| `WowDict_Wiktionary_<source>_<target>` | [Wiktionary](https://www.wiktionary.org/) via [kaikki.org](https://kaikki.org/), in three groups: German, French, Spanish, Italian, Portuguese, Russian and Korean → English; English → other languages; other pairs, including non-English → Japanese, linked through English translation tables | CC BY-SA |
 | `WowDict_WoW_<lang>`, `WowDict_WoWNames_<lang>` | Official names of items, spells, NPCs, zones and factions from the game data of every product, in all 11 client languages | Blizzard Entertainment |
 | `WowDict_Glossary` | Hand-written WoW slang and player jargon in all 11 client languages | MIT |
 
@@ -56,27 +58,27 @@ WowDict reads the game's language from the client. You choose the translation la
 
 General dictionaries per language pair. Rows are the game's language and columns the translation language.
 
-Codes: E = ECDICT, C = CC-CEDICT, H = HanDeDict, W = Wiktionary, w = Wiktionary linked through English translation tables, WoW = official WoW names. The WoW slang glossary covers every pair. Regenerate with `uv run tools/coverage.py`.
+Codes: E = ECDICT, C = CC-CEDICT, H = HanDeDict, W = Wiktionary, w = Wiktionary linked through English translation tables, WoW = official WoW names. The WoW slang glossary covers pairs between client languages. Regenerate with `uv run tools/coverage.py`.
 
-| source \ target | enUS | deDE | esES | esMX | frFR | itIT | koKR | ptBR | ruRU | zhCN | zhTW |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| **enUS** | — | W WoW | W WoW | W WoW | W WoW | W WoW | W WoW | W WoW | W WoW | E WoW | W WoW |
-| **deDE** | W WoW | — | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | H WoW | H WoW |
-| **esES** | W WoW | w WoW | — | WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW |
-| **esMX** | W WoW | w WoW | WoW | — | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW |
-| **frFR** | W WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW |
-| **itIT** | W WoW | w WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW | w WoW | w WoW | w WoW |
-| **koKR** | W WoW | w WoW | w WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW | w WoW | w WoW |
-| **ptBR** | W WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW | w WoW |
-| **ruRU** | W WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW |
-| **zhCN** | C WoW | H WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | — | WoW |
-| **zhTW** | C WoW | H WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | WoW | — |
+| source \ target | enUS | deDE | esES | esMX | frFR | itIT | koKR | ptBR | ruRU | zhCN | zhTW | jaJP |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **enUS** | — | W WoW | W WoW | W WoW | W WoW | W WoW | W WoW | W WoW | W WoW | E WoW | W WoW | W |
+| **deDE** | W WoW | — | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | H WoW | H WoW | w |
+| **esES** | W WoW | w WoW | — | WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w |
+| **esMX** | W WoW | w WoW | WoW | — | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w |
+| **frFR** | W WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w |
+| **itIT** | W WoW | w WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW | w WoW | w WoW | w WoW | w |
+| **koKR** | W WoW | w WoW | w WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW | w WoW | w WoW | w |
+| **ptBR** | W WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW | w WoW | w |
+| **ruRU** | W WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | — | w WoW | w WoW | w |
+| **zhCN** | C WoW | H WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | — | WoW | w |
+| **zhTW** | C WoW | H WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | w WoW | WoW | — | w |
 
 WoW names are matched through game IDs:
 - `WowDict_WoW_<source>` maps names to IDs.
 - `WowDict_WoWNames_<target>` maps IDs to names.
 
-So any of the 110 language pairs needs just two packs. Words learned from names are included for Chinese and Korean targets.
+So any of the 110 pairs between client languages needs just two packs for official names. Words learned from names are included for Chinese and Korean targets.
 
 ### How difficulty levels are made
 
@@ -142,7 +144,7 @@ luacheck .
 uv run tools/build_dict.py      # ECDICT
 uv run tools/build_wow.py       # game data for all locales (wago.tools, ~1 GB of downloads)
 uv run tools/build_general.py   # CC-CEDICT, HanDeDict, Wiktionary; installs wordfreq + CJK dependencies
-uv run --with fonttools tools/build_font.py --font NotoSansSC.ttf --latin NotoSans.ttf --extra NotoSansTC.ttf --extra NotoSansKR.ttf
+uv run --with fonttools tools/build_font.py --font NotoSansSC.ttf --latin NotoSans.ttf --extra NotoSansTC.ttf --extra NotoSansKR.ttf --extra NotoSansJP.ttf
 uv run tools/textnorm.py        # after changing normalisation: regenerates WowDict/TextData.lua and test cases
 ```
 
@@ -172,13 +174,13 @@ uv run tools/build_wow.py       # WoW names for all locales
 uv run tools/build_general.py   # CC-CEDICT, HanDeDict, Wiktionary
 ```
 
-Then build the font from the Noto fonts on [Google Fonts](https://github.com/google/fonts/tree/main/ofl) (Noto Sans SC, TC, KR and Noto Sans), as in `.github/workflows/release.yml`:
+Then build the font from the Noto fonts on [Google Fonts](https://github.com/google/fonts/tree/main/ofl) (Noto Sans SC, TC, KR, JP and Noto Sans), as in `.github/workflows/release.yml`:
 
 ```sh
-uv run --with fonttools tools/build_font.py --font NotoSansSC.ttf --latin NotoSans.ttf --extra NotoSansTC.ttf --extra NotoSansKR.ttf
+uv run --with fonttools tools/build_font.py --font NotoSansSC.ttf --latin NotoSans.ttf --extra NotoSansTC.ttf --extra NotoSansKR.ttf --extra NotoSansJP.ttf
 ```
 
-Copy `WowDict`, `WowDict_Glossary`, `WowDict_WoW_<your client language>` and the packs for the language you want to read (`WowDict_*_<target>` and `WowDict_WoWNames_<target>`) into `World of Warcraft/<flavor>/Interface/AddOns`, then restart the game. `uv run tools/release_stage.py --out .stage` shows which packs belong to each language.
+Copy `WowDict`, `WowDict_Glossary`, `WowDict_WoW_<your client language>` and the dictionary packs for your translation language (`WowDict_*_<target>`) into `World of Warcraft/<flavor>/Interface/AddOns`, then restart the game. Client-language targets also use `WowDict_WoWNames_<target>`; Japanese uses the source index and glossary to recognize untranslated WoW terms, with no Japanese names pack. `uv run tools/release_stage.py --out .stage` shows which packs belong to each language.
 
 ## License
 
@@ -188,4 +190,4 @@ MIT.
   - CC-CEDICT, HanDeDict and Wiktionary are CC BY-SA, so packs built from them are CC BY-SA too; see LICENSE.
   - Frequency levels and reverse-lookup rankings derive from wordfreq's CC BY-SA 4.0 data (also in the ECDICT packs); see LICENSE for attribution.
 - WoW names are Blizzard Entertainment's game data.
-- The bundled font is derived from Noto Sans SC, TC, KR and Noto Sans, under the SIL Open Font License 1.1; see `WowDict/Fonts/OFL.txt`.
+- The bundled font is derived from Noto Sans SC, TC, KR, JP and Noto Sans, under the SIL Open Font License 1.1; see `WowDict/Fonts/OFL.txt`.

@@ -6,14 +6,15 @@ English WoW clients have no Chinese glyphs in their default fonts, so the
 popup and reader use this bundled font.
 
 Usage:
-    uv run --with fonttools tools/build_font.py --font NotoSansSC[wght].ttf --latin NotoSans[wdth,wght].ttf
+    uv run --with fonttools tools/build_font.py --font NotoSansSC.ttf --latin NotoSans.ttf --extra NotoSansJP.ttf
 
-Run after tools/build_dict.py and tools/build_wow.py (the character set comes
-from every *_zhCN pack).
+Run after building the dictionaries (the character set comes from all packs).
 Noto Sans SC has no IPA symbols, so those glyphs are copied from Noto Sans.
-Sources (both SIL OFL 1.1):
+Optional donor fonts cover missing glyphs, including Japanese with Noto Sans JP.
+Sources (SIL OFL 1.1):
     https://github.com/google/fonts/tree/main/ofl/notosanssc
     https://github.com/google/fonts/tree/main/ofl/notosans
+    https://github.com/google/fonts/tree/main/ofl/notosansjp
 """
 
 import argparse
@@ -85,7 +86,7 @@ def main():
     ap.add_argument("--font", required=True, help="Noto Sans SC variable or static TTF")
     ap.add_argument("--latin", help="Noto Sans TTF, supplies IPA phonetic symbols")
     ap.add_argument("--extra", action="append", default=[],
-                    help="more donor fonts for missing characters, in order (Noto Sans TC, Noto Sans KR)")
+                    help="more donor fonts for missing characters (Noto Sans TC, KR, JP)")
     ap.add_argument("--out", default=OUT)
     args = ap.parse_args()
 

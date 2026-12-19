@@ -12,7 +12,8 @@ import os
 import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LOCALES = ["enUS", "deDE", "esES", "esMX", "frFR", "itIT", "koKR", "ptBR", "ruRU", "zhCN", "zhTW"]
+CLIENT_LOCALES = ["enUS", "deDE", "esES", "esMX", "frFR", "itIT", "koKR", "ptBR", "ruRU", "zhCN", "zhTW"]
+TARGET_LOCALES = CLIENT_LOCALES + ["jaJP"]
 LETTER = {"ECDICT": "E", "CC-CEDICT": "C", "HanDeDict": "H", "Wiktionary (kaikki.org)": "W"}
 
 
@@ -34,11 +35,11 @@ def matches(declared, wanted):
 
 def main():
     all_packs = list(packs())
-    print("| source \\ target | " + " | ".join(LOCALES) + " |")
-    print("|---|" + "---|" * len(LOCALES))
-    for s in LOCALES:
+    print("| source \\ target | " + " | ".join(TARGET_LOCALES) + " |")
+    print("|---|" + "---|" * len(TARGET_LOCALES))
+    for s in CLIENT_LOCALES:
         row = []
-        for t in LOCALES:
+        for t in TARGET_LOCALES:
             if s == t:
                 row.append("—")
                 continue

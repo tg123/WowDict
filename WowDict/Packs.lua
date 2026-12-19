@@ -142,7 +142,6 @@ function Packs.All()
     return list
 end
 
--- Target languages available for a source language.
 -- Target languages available for a source language: targets of its own
 -- packs, plus every WoW names language when a WoW index exists for it.
 function Packs.Targets(source)
@@ -183,7 +182,11 @@ function Packs.Activate(source, target, disabled)
                 if not ok and not p.loaded then failed[p.id] = reason or "UNKNOWN" end
             end
             if p.loaded then
-                if p.concepts then p.glossary = Packs.ProjectGlossary(p.concepts, source, target) end
+                if p.concepts then
+                    p.glossary = Packs.ProjectGlossary(p.concepts, source, target)
+                    -- Japanese has no glossary translations, but can label known source terms.
+                    p.sourceGlossary = target == "jaJP" and Packs.ProjectGlossary(p.concepts, source, source) or nil
+                end
                 active[#active + 1] = p
             end
         end

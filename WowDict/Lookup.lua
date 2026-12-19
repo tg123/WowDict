@@ -25,7 +25,8 @@ local function selectKey(key)
     end
     local text
     if key then
-        local e = Dict.Get(key) or Dict.LookupWord(key)
+        local e = Dict.Get(key)
+        if not e or e.untranslatedWow then e = Dict.LookupWord(key) end
         text = e and UI.FormatEntry(e, key, ns.db) or UI.FormatNotFound(key)
     end
     frame.detail:SetText(text or "")
