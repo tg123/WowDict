@@ -147,31 +147,41 @@ local function getPopup()
     popup.text:SetWidth(POPUP_WIDTH - 20)
     popup.text:SetJustifyH("LEFT")
     if popup.text.SetWordWrap then popup.text:SetWordWrap(true) end
-    -- Dwell progress along the bottom edge: fills until the word goes to the history.
-    popup.bar = popup:CreateTexture(nil, "OVERLAY")
-    popup.bar:SetPoint("BOTTOMLEFT", 4, 4)
-    popup.bar:SetHeight(2)
-    popup.bar:Hide()
+    UI.AddDwellBar(popup)
     popup:Hide()
     return popup
 end
 
--- progress: 0..1 of the dwell before the word is recorded (1: recorded), nil hides the bar.
-function UI.SetDwell(progress)
-    local p = popup
-    if not p then return end
+-- Seconds the lookup key must stay on a word (or tooltip) before it goes to the word list.
+UI.DWELL = 2
+
+-- Dwell progress along the bottom edge of frame: fills until the word is added.
+function UI.AddDwellBar(frame)
+    frame.bar = frame:CreateTexture(nil, "OVERLAY")
+    frame.bar:SetPoint("BOTTOMLEFT", 4, 4)
+    frame.bar:SetHeight(2)
+    frame.bar:Hide()
+end
+
+-- progress: 0..1 of the dwell (1: added, green), nil hides the bar.
+function UI.SetDwellBar(frame, progress)
+    if not (frame and frame.bar) then return end
     if not progress then
-        p.bar:Hide()
+        frame.bar:Hide()
         return
     end
     progress = math.max(0, math.min(1, progress))
-    p.bar:SetWidth(math.max(1, (p:GetWidth() - 8) * progress))
+    frame.bar:SetWidth(math.max(1, (frame:GetWidth() - 8) * progress))
     if progress >= 1 then
-        p.bar:SetColorTexture(0.25, 1, 0.25, 0.9)
+        frame.bar:SetColorTexture(0.25, 1, 0.25, 0.9)
     else
-        p.bar:SetColorTexture(1, 0.82, 0, 0.7)
+        frame.bar:SetColorTexture(1, 0.82, 0, 0.7)
     end
-    p.bar:Show()
+    frame.bar:Show()
+end
+
+function UI.SetDwell(progress)
+    UI.SetDwellBar(popup, progress)
 end
 
 local function getHighlight()

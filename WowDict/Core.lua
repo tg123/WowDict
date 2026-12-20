@@ -198,7 +198,7 @@ end
 local INTERVAL = 0.05
 local REFRESH = 0.5
 -- Seconds on one word before it goes to the word list (passing over does not).
-local DWELL = 2
+local DWELL = UI.DWELL
 local driver = CreateFrame("Frame")
 local elapsed, sinceRefresh = 0, 0
 local lastX, lastY, lastSig, lastText, lastSpan

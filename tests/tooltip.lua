@@ -72,6 +72,37 @@ T.test("tooltip panel: shown next to a visible tooltip and hidden with it", func
     _G.GameTooltip = nil
 end)
 
+T.test("tooltip panel: holding the lookup key adds its terms to the word list", function()
+    T.fixture(GENERAL, NAMES)
+    ns.db.wordList = {}
+    local tip = Stub.Place(Stub.New("GameTooltip", "GameTooltip", UIParent), 100, 500, 200, 60)
+    tip.NumLines = function() return 2 end
+    tip:CreateFontString("GameTooltipTextLeft1"):SetText("Thunderfury")
+    tip:CreateFontString("GameTooltipTextLeft2"):SetText("Slay young Nightsabers")
+    Panel.Update(tip, 5)
+    T.eq(ns.Wordbook.Count(), 0, "nothing without the lookup key")
+    Stub.keys.ALT = true
+    Panel.Update(tip, 1)
+    local p
+    for _, f in ipairs(Stub.frames) do
+        if f.bar and f._point and f._point[2] == tip then p = f end
+    end
+    T.ok(p and p.bar:IsShown(), "dwell bar shown")
+    T.eq(ns.Wordbook.Count(), 0, "not before two seconds")
+    Panel.Update(tip, 1.2)
+    T.eq(table.concat(ns.Wordbook.List(), ","), "nightsaber,thunderfury")
+    T.eq(ns.Wordbook.Get("nightsaber").ctx, "Slay young Nightsabers")
+    T.contains(p.text:GetText(), ns.T.ADDED:format("Thunderfury, Nightsabers"))
+    T.contains(Stub.chat[#Stub.chat], "Thunderfury, Nightsabers")
+    local chats = #Stub.chat
+    Panel.Update(tip, 5)
+    T.eq(#Stub.chat, chats, "added once")
+    Stub.keys.ALT = false
+    tip:Hide()
+    Panel.Update(tip)
+    _G.GameTooltip = nil
+end)
+
 T.test("lookup window: prefix suggestions, details and reverse search", function()
     local you = "\228\189\160" -- 你
     T.fixture(GENERAL, NAMES, nil, { ["\228\189"] = you .. "\tyoung\n" .. you .. "\228\187\172\tyoung\n" })
