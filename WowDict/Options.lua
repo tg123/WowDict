@@ -1,10 +1,8 @@
 local _, ns = ...
 
 -- Settings panel, shown in the display language with the display font.
--- Registered with the Settings UI (or legacy Interface Options). On the
--- Forever gamepad UI a standalone window is used instead, because opening
--- Blizzard's Settings from addon code runs its secure-only gamepad navigation
--- in a tainted context.
+-- Registered with the Settings UI (or legacy Interface Options); the gear in
+-- the dictionary window and the minimap button open it there.
 local Options = {}
 ns.Options = Options
 
@@ -261,7 +259,7 @@ local function build(panel)
     panel.contentHeight = -y + 40
 end
 
-local category, legacyPanel, window
+local category, legacyPanel, panelFrame
 
 -- Builds the settings into a scrolling child of frame (they are taller than
 -- small screens and the Settings canvas). inset: { left, top, right, bottom }.
@@ -281,6 +279,7 @@ function Options.Register()
     local panel = CreateFrame("Frame")
     panel.name = "WowDict"
     buildScrolling(panel, { 0, 0, 18, 0 })
+    panelFrame = panel
     if Settings and Settings.RegisterCanvasLayoutCategory and Settings.RegisterAddOnCategory then
         category = Settings.RegisterCanvasLayoutCategory(panel, "WowDict")
         Settings.RegisterAddOnCategory(category)
@@ -290,48 +289,17 @@ function Options.Register()
     end
 end
 
-local function showWindow()
-    if not window then
-        window = CreateFrame("Frame", nil, UIParent, BackdropTemplateMixin and "BackdropTemplate" or nil)
-        window:SetPoint("CENTER")
-        window:SetFrameStrata("DIALOG")
-        window:SetMovable(true)
-        window:EnableMouse(true)
-        window:RegisterForDrag("LeftButton")
-        window:SetScript("OnDragStart", window.StartMoving)
-        window:SetScript("OnDragStop", window.StopMovingOrSizing)
-        if window.SetBackdrop then
-            window:SetBackdrop({
-                bgFile = "Interface\\DialogFrame\\UI-DialogBox-Background",
-                edgeFile = "Interface\\DialogFrame\\UI-DialogBox-Border",
-                tile = true, tileSize = 32, edgeSize = 32,
-                insets = { left = 11, right = 12, top = 12, bottom = 11 },
-            })
-        end
-        local close = CreateFrame("Button", nil, window, "UIPanelCloseButton")
-        close:SetPoint("TOPRIGHT", -4, -4)
-        local content = buildScrolling(window, { 12, 12, 30, 12 })
-        local screen = UIParent:GetHeight() or 0
-        local h = content.contentHeight + 24
-        if screen > 0 then h = math.min(h, screen - 80) end
-        window:SetSize(650, h)
-        window:SetClampedToScreen(true)
-        ns.UI.CloseOnEscape(window)
-    end
-    window:Show()
-end
-
-function Options.Window() return window end
-
+-- Opens WowDict's page in the game's settings (not possible in combat).
 function Options.Open()
-    if ns.Gamepad.IsGamepadUI() or InCombatLockdown() then
-        showWindow()
+    if InCombatLockdown() then
+        ns.Print(ns.L.NO_OPTIONS_COMBAT)
     elseif category and Settings.OpenToCategory then
         Settings.OpenToCategory(category:GetID())
     elseif legacyPanel and InterfaceOptionsFrame_OpenToCategory then
         InterfaceOptionsFrame_OpenToCategory(legacyPanel)
         InterfaceOptionsFrame_OpenToCategory(legacyPanel)
-    else
-        showWindow()
     end
 end
+
+-- The settings page (for tests).
+function Options.Panel() return panelFrame end

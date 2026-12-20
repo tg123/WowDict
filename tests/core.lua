@@ -28,21 +28,18 @@ T.test("core: no globals beyond what WoW requires", function()
     ns.UI.ShowReader("wolf")
     ns.UI.ShowPopup("x")
     ns.UI.ShowHighlight({ left = 0, right = 1, top = 1, bottom = 0 })
-    InputUtil = { IsGamepadUIEnabled = function() return true end }
-    ns.Options.Open()
-    InputUtil = nil
+    ns.Options.Register()
     _G.Minimap = Stub.Place(Stub.New("Frame", nil, UIParent), 1800, 1000, 140, 140)
     ns.MinimapButton.SetShown(true)
     _G.Minimap = nil
     local created = {}
     for k in pairs(_G) do
-        if not before[k] and k ~= "InputUtil" then created[#created + 1] = k end
+        if not before[k] then created[#created + 1] = k end
     end
     T.eq(table.concat(created, " "), "", "UI creates no globals")
     ns.Lookup.Toggle()
     ns.UI.HideReader()
     ns.UI.Hide()
-    ns.Options.Window():Hide()
 end)
 
 T.test("core: Esc closes windows; key bindings arrive through EventRegistry", function()
@@ -184,11 +181,6 @@ T.test("core: settings build with dropdowns and per-dictionary sliders", functio
         if Stub.frames[i]._type == "Slider" and not bars[Stub.frames[i]] then sliders = sliders + 1 end
     end
     T.eq(sliders, 1, "only the pack with levels gets a slider")
-    InputUtil = { IsGamepadUIEnabled = function() return true end }
-    ns.Options.Open()
-    InputUtil = nil
-    T.ok(ns.Options.Window() and ns.Options.Window():IsShown(), "gamepad window")
-    T.ok(ns.Options.Window():GetHeight() <= UIParent:GetHeight() - 80, "window fits the screen (content scrolls)")
     local feedback
     for i = before + 1, #Stub.frames do
         local t = Stub.frames[i]._text
@@ -202,7 +194,27 @@ T.test("core: settings build with dropdowns and per-dictionary sliders", functio
         if f._type == "Button" and f._scripts.OnClick and not f:IsShown() and f._w == 160 then reload = f end
     end
     T.ok(reload, "reload button exists, hidden until a change")
-    ns.Options.Window():Hide()
+end)
+
+T.test("core: the gear opens WowDict's page in the game settings, not in combat", function()
+    local opened
+    Settings = {
+        RegisterCanvasLayoutCategory = function(panel) return { panel = panel, GetID = function() return 7 end } end,
+        RegisterAddOnCategory = function() end,
+        OpenToCategory = function(id) opened = id end,
+    }
+    ns.Options.Register()
+    local combat = InCombatLockdown
+    InCombatLockdown = function() return true end
+    ns.Options.Open()
+    InCombatLockdown = combat
+    T.eq(opened, nil)
+    T.contains(Stub.chat[#Stub.chat], "cannot be opened in combat")
+    ns.Lookup.Open()
+    ns.Lookup.Frame().settingsButton:GetScript("OnClick")()
+    T.eq(opened, 7)
+    T.ok(not ns.Lookup.IsShown(), "dictionary window closes")
+    Settings = nil
 end)
 
 local function textsSince(before)

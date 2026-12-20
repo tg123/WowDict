@@ -18,6 +18,7 @@ local L = {
     DISABLED = "Word lookup disabled",
     NO_PIN = "Nothing to pin (show a tooltip or select a UI element first)",
     ADDED = "Added to the word list: %s",
+    NO_OPTIONS_COMBAT = "Settings cannot be opened in combat.",
 }
 ns.L = L
 
