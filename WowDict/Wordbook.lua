@@ -1,18 +1,24 @@
 local _, ns = ...
 
 -- Word list: words the user dwells on while hovering are counted
--- automatically, and words starred in the dictionary window are the ones to
--- learn. The list exports as CSV: word, translation, context.
+-- automatically (the history), and words starred in the dictionary window
+-- form the word list, which exports as CSV: word, translation, context.
 -- Stored per game-text language: WowDictDB.wordbook[source][key] =
--- { n = times looked up, star = true|nil, ctx = last sentence, t = time }.
+-- { n = times looked up (0: starred only), t = last lookup, ctx = last sentence,
+--   star = true|nil, st = time starred }.
 local Wordbook = {}
 ns.Wordbook = Wordbook
 
 local MAX_WORDS = 1000
 local MAX_CONTEXT = 200
 
+-- Seconds since the epoch, strictly increasing so recent-first order is stable.
+local last = 0
 local function now()
-    return time and time() or 0
+    local t = time and time() or 0
+    if t <= last then t = last + 0.001 end
+    last = t
+    return t
 end
 
 local function words()
@@ -85,12 +91,13 @@ function Wordbook.SetStarred(key, on)
     local w = list[key]
     if on then
         if not w then
-            w = { n = 0, t = now() }
+            w = { n = 0 }
             list[key] = w
         end
-        w.star = true
+        w.star, w.st = true, now()
     elseif w then
-        w.star = nil
+        w.star, w.st = nil, nil
+        if w.n == 0 then list[key] = nil end
     end
 end
 
@@ -100,42 +107,53 @@ function Wordbook.ToggleStar(key)
     return on
 end
 
-function Wordbook.Remove(key)
+-- Removes key from the history; a starred word stays in the word list.
+function Wordbook.RemoveHistory(key)
     local list = words()
-    if list and key then list[key] = nil end
+    local w = list and key and list[key]
+    if not w then return end
+    if w.star then
+        w.n, w.t = 0, nil
+    else
+        list[key] = nil
+    end
 end
 
-function Wordbook.Count()
+local function inView(w, view)
+    if view == "book" then return w.star == true end
+    return w.n > 0
+end
+
+-- Number of words in a view: "history" (looked up) or "book" (starred).
+function Wordbook.Count(view)
     local n = 0
-    for _ in pairs(words() or {}) do n = n + 1 end
+    for _, w in pairs(words() or {}) do
+        if inView(w, view) then n = n + 1 end
+    end
     return n
 end
 
--- Keys containing filter (any case): starred first, then most looked up, then most recent.
-function Wordbook.List(filter)
+-- Keys of a view containing filter (any case), most recent first.
+function Wordbook.List(view, filter)
     local list = words() or {}
     filter = filter and filter ~= "" and filter:lower() or nil
     local out = {}
-    for k in pairs(list) do
-        if not filter or k:lower():find(filter, 1, true) then out[#out + 1] = k end
+    for k, w in pairs(list) do
+        if inView(w, view) and (not filter or k:lower():find(filter, 1, true)) then out[#out + 1] = k end
     end
+    local field = view == "book" and "st" or "t"
     table.sort(out, function(a, b)
-        local x, y = list[a], list[b]
-        if (x.star or false) ~= (y.star or false) then return x.star == true end
-        if x.n ~= y.n then return x.n > y.n end
-        if (x.t or 0) ~= (y.t or 0) then return (x.t or 0) > (y.t or 0) end
+        local x, y = list[a][field] or 0, list[b][field] or 0
+        if x ~= y then return x > y end
+        if list[a].n ~= list[b].n then return list[a].n > list[b].n end
         return a < b
     end)
     return out
 end
 
--- Words to export: the starred ones, or every word when none is starred.
+-- Words to export: the word list (starred words).
 function Wordbook.ExportKeys()
-    local starred, all = {}, Wordbook.List()
-    for _, k in ipairs(all) do
-        if Wordbook.IsStarred(k) then starred[#starred + 1] = k end
-    end
-    return #starred > 0 and starred or all
+    return Wordbook.List("book")
 end
 
 -- One field of a tab-separated line.

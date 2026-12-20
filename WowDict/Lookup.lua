@@ -1,10 +1,12 @@
 local _, ns = ...
 
--- Dictionary window: type English to get matching words as you type, or
--- Chinese (any translation text) to search backwards. The list is on the
--- left, the selected entry on the right, both in the display font.
--- The star on each row adds the word to the word list (Wordbook.lua), which
--- the "Word list" button shows in the same list, with export.
+-- Dictionary window with three tabs sharing one list (left) and detail
+-- pane (right), both in the display font:
+--   search:  type English to get matching words as you type, or Chinese
+--            (any translation text) to search backwards;
+--   history: words looked up by hovering (Wordbook.lua), most recent first;
+--   book:    starred words (the star on any row), with export.
+-- In history and book the search box filters the list.
 local Dict, UI, Wordbook = ns.Dict, ns.UI, ns.Wordbook
 local Lookup = {}
 ns.Lookup = Lookup
@@ -13,6 +15,7 @@ local WIDTH, HEIGHT = 560, 430
 local LIST_WIDTH = 180
 local ROWS = 15
 local ROW_HEIGHT = 20
+local VIEWS = { "search", "history", "book" }
 -- Raid target star: present in every client.
 local STAR = "Interface\\TargetingFrame\\UI-RaidTargetingIcon_1"
 
@@ -52,12 +55,14 @@ local function selectKey(key)
     frame.remove:SetEnabled(key ~= nil)
 end
 
+local EMPTY = { history = "HISTORY_EMPTY", book = "WORDBOOK_EMPTY" }
+
 local function search(query)
     query = (query or ""):gsub("^%s+", ""):gsub("%s+$", "")
     frame.results = {}
-    if frame.book then
+    if frame.view ~= "search" then
         ns.EnsureDict()
-        frame.results = Wordbook.List(query)
+        frame.results = Wordbook.List(frame.view, query)
     elseif query ~= "" and ns.EnsureDict() then
         if isLatin(query) then
             frame.results = Dict.Suggest(query, ROWS * 4)
@@ -74,11 +79,18 @@ local function search(query)
     frame.offset = 0
     Lookup.Refresh()
     selectKey(frame.results[1])
-    if #frame.results == 0 and frame.book then
-        frame.detail:SetText(UI.COLORS.GREY .. ns.T.WORDBOOK_EMPTY .. "|r")
+    if #frame.results == 0 and EMPTY[frame.view] then
+        frame.detail:SetText(UI.COLORS.GREY .. ns.T[EMPTY[frame.view]] .. "|r")
     elseif #frame.results == 0 and query ~= "" then
         frame.detail:SetText(UI.COLORS.GREY .. (ns.TargetLanguage() and ns.T.NO_RESULTS or ns.T.NO_TARGET) .. "|r")
     end
+end
+
+local function tabLabel(view)
+    local T = ns.T
+    if view == "search" then return T.TAB_SEARCH end
+    local n = Wordbook.Count(view)
+    return (view == "history" and T.TAB_HISTORY or T.WORDBOOK) .. (n > 0 and (" (" .. n .. ")") or "")
 end
 
 function Lookup.Refresh()
@@ -86,37 +98,44 @@ function Lookup.Refresh()
         local key = frame.results[frame.offset + i]
         row.key = key
         row.text:SetText(key or "")
-        local w = frame.book and key and Wordbook.Get(key)
+        local w = frame.view == "history" and key and Wordbook.Get(key)
         row.count:SetText(w and w.n > 0 and ("×" .. w.n) or "")
         setStar(row.star.icon, key ~= nil and Wordbook.IsStarred(key))
         row:SetShown(key ~= nil)
         row.sel:SetShown(key ~= nil and key == frame.selected)
     end
-    if frame.book then
-        frame.title:SetText(ns.T.WORDBOOK .. " (" .. Wordbook.Count() .. ")")
-    else
-        frame.title:SetText(ns.T.LOOKUP_TITLE)
+    for _, view in ipairs(VIEWS) do
+        local tab = frame.tabs[view]
+        tab.text:SetText(tabLabel(view))
+        tab:SetWidth(tab.text:GetStringWidth() + 20)
+        local on = view == frame.view
+        if on then tab.text:SetTextColor(1, 0.82, 0) else tab.text:SetTextColor(0.6, 0.6, 0.6) end
+        tab.line:SetShown(on)
     end
-    if frame.book then frame.bookButton:LockHighlight() else frame.bookButton:UnlockHighlight() end
-    frame.remove:SetShown(frame.book)
-    frame.export:SetShown(frame.book)
+    frame.hint:SetText(frame.view == "search" and ns.T.LOOKUP_HINT or ns.T.FILTER_HINT)
+    frame.remove:SetShown(frame.view == "history")
+    frame.export:SetShown(frame.view == "book")
 end
 
--- Switches between dictionary search and the word list.
-function Lookup.ShowWordbook(on)
+-- Switches tab: "search", "history" or "book".
+function Lookup.ShowTab(view)
     frame = frame or create()
-    frame.book = on and true or false
+    frame.view = view
     frame:Show()
-    -- The search box filters the word list; start each view unfiltered.
+    -- Each tab starts with an empty search box.
     frame.settingText = true
     frame.box:SetText("")
     frame.settingText = false
     search("")
+    frame.box:SetFocus()
 end
 
--- Reloads the word list in place (new words while it is open), keeping the selection.
-local function reloadWordbook()
-    if not (frame and frame.book) then return end
+function Lookup.Tab()
+    return frame and frame.view
+end
+
+-- Reloads a history or book tab in place (new words while it is open), keeping the selection.
+local function reload()
     local selected, offset = frame.selected, frame.offset
     search(frame.box:GetText())
     frame.offset = math.min(offset, math.max(0, #frame.results - ROWS))
@@ -132,27 +151,26 @@ end
 -- Wordbook.lua calls this after recording a word.
 function Lookup.OnWordbookChanged()
     if frame and frame:IsShown() then
-        if frame.book then reloadWordbook() else Lookup.Refresh() end
+        if frame.view == "search" then Lookup.Refresh() else reload() end
     end
 end
 
 function Lookup.ToggleStar(key)
     if not key then return end
     Wordbook.ToggleStar(key)
-    Lookup.Refresh()
-    if key == frame.selected then selectKey(key) end
+    if frame.view == "book" then
+        reload()
+    else
+        Lookup.Refresh()
+        if key == frame.selected then selectKey(key) end
+    end
 end
 
 local function removeSelected()
-    local key = frame.selected
-    if not key then return end
-    Wordbook.Remove(key)
-    local offset = frame.offset
-    search(frame.box:GetText())
-    frame.offset = math.min(offset, math.max(0, #frame.results - ROWS))
-    Lookup.Refresh()
+    if not frame.selected then return end
+    Wordbook.RemoveHistory(frame.selected)
+    reload()
 end
-
 local function getExport()
     if export then return export end
     local template = BackdropTemplateMixin and "BackdropTemplate" or nil
@@ -250,11 +268,32 @@ function create()
     f:SetScript("OnDragStop", f.StopMovingOrSizing)
     UI.Backdrop(f, 0.96)
 
-    local title = f:CreateFontString(nil, "ARTWORK")
-    UI.ApplyFont(title)
-    title:SetTextColor(1, 0.82, 0)
-    title:SetPoint("TOPLEFT", 14, -12)
-    title:SetText(ns.T.LOOKUP_TITLE)
+    -- Tabs in the title row: text with a gold underline on the current one.
+    f.tabs = {}
+    local prev
+    for _, view in ipairs(VIEWS) do
+        local tab = CreateFrame("Button", nil, f)
+        tab:SetHeight(24)
+        if prev then
+            tab:SetPoint("LEFT", prev, "RIGHT", 4, 0)
+        else
+            tab:SetPoint("TOPLEFT", 8, -6)
+        end
+        tab.text = tab:CreateFontString(nil, "ARTWORK")
+        UI.ApplyFont(tab.text)
+        tab.text:SetPoint("CENTER")
+        local hl = tab:CreateTexture(nil, "HIGHLIGHT")
+        hl:SetAllPoints()
+        hl:SetColorTexture(1, 1, 1, 0.08)
+        tab.line = tab:CreateTexture(nil, "ARTWORK")
+        tab.line:SetColorTexture(1, 0.82, 0, 0.9)
+        tab.line:SetPoint("BOTTOMLEFT", 6, 1)
+        tab.line:SetPoint("BOTTOMRIGHT", -6, 1)
+        tab.line:SetHeight(2)
+        tab:SetScript("OnClick", function() Lookup.ShowTab(view) end)
+        f.tabs[view] = tab
+        prev = tab
+    end
 
     local close = CreateFrame("Button", nil, f, "UIPanelCloseButton")
     close:SetPoint("TOPRIGHT", 0, 0)
@@ -326,10 +365,6 @@ function create()
         f:Hide()
         ns.Options.Open()
     end)
-    -- Word list: the same star as on the rows.
-    f.bookButton = titleButton(f.settingsButton, function(icon) icon:SetTexture(STAR) end,
-        "Word list", function() Lookup.ShowWordbook(not f.book) end)
-    f.title = title
 
     local box = CreateFrame("EditBox", nil, f, "InputBoxTemplate")
     box:SetSize(WIDTH - 40, 24)
@@ -353,6 +388,7 @@ function create()
     hint:SetTextColor(0.6, 0.6, 0.6)
     hint:SetPoint("LEFT", box, "LEFT", 4, 0)
     hint:SetText(ns.T.LOOKUP_HINT)
+    f.hint = hint
     box:HookScript("OnTextChanged", function(self) hint:SetShown(self:GetText() == "") end)
 
     f.export = button(f, ns.T.EXPORT, 140)
@@ -419,7 +455,7 @@ function create()
     if detail.SetWordWrap then detail:SetWordWrap(true) end
     f.detail = detail
 
-    f.results, f.offset, f.book = {}, 0, false
+    f.results, f.offset, f.view = {}, 0, "search"
     f.export:Hide()
     f.remove:Hide()
     UI.CloseOnEscape(f)
@@ -427,17 +463,18 @@ function create()
     return f
 end
 
+-- Opens the window; a query switches to the search tab and looks it up.
 function Lookup.Open(query)
     frame = frame or create()
     frame:Show()
     if query and query ~= "" then
-        frame.book = false
+        frame.view = "search"
         frame.settingText = true
         frame.box:SetText(query)
         frame.settingText = false
         search(query)
     else
-        if frame.book then reloadWordbook() else Lookup.Refresh() end
+        if frame.view == "search" then Lookup.Refresh() else reload() end
         frame.box:SetFocus()
     end
 end
