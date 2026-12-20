@@ -44,12 +44,24 @@ local function dropdown(parent, width, options, get, set)
     arrow:SetSize(20, 20)
     arrow:SetPoint("RIGHT", -2, 0)
 
-    local list = CreateFrame("Frame", nil, b, template)
+    -- The list lives on UIParent: the settings sit in a scroll area that
+    -- would clip it. It opens upward when there is no room below.
+    local list = CreateFrame("Frame", nil, UIParent, template)
     list:SetFrameStrata("FULLSCREEN_DIALOG")
-    list:SetPoint("TOPLEFT", b, "BOTTOMLEFT", 0, -2)
     list:SetSize(width, #options * 20 + 12)
+    list:SetClampedToScreen(true)
     ns.UI.Backdrop(list, 0.97)
     list:Hide()
+    local function openList()
+        list:SetScale(b:GetEffectiveScale() / UIParent:GetEffectiveScale())
+        list:ClearAllPoints()
+        if (b:GetBottom() or 0) - 2 < list:GetHeight() then
+            list:SetPoint("BOTTOMLEFT", b, "TOPLEFT", 0, 2)
+        else
+            list:SetPoint("TOPLEFT", b, "BOTTOMLEFT", 0, -2)
+        end
+        list:Show()
+    end
 
     local function textOf(v)
         for _, o in ipairs(options) do
@@ -75,7 +87,9 @@ local function dropdown(parent, width, options, get, set)
         end)
     end
 
-    b:SetScript("OnClick", function() list:SetShown(not list:IsShown()) end)
+    b:SetScript("OnClick", function()
+        if list:IsShown() then list:Hide() else openList() end
+    end)
     b:SetScript("OnHide", function() list:Hide() end)
     parent:HookScript("OnShow", refresh)
     refresh()
