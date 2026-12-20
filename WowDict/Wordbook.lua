@@ -2,7 +2,7 @@ local _, ns = ...
 
 -- Word list: words the user dwells on while hovering are counted
 -- automatically, and words starred in the dictionary window are the ones to
--- learn. The list exports as an Anki text file (tab-separated, HTML fields).
+-- learn. The list exports as tab-separated text: word, translation, context.
 -- Stored per game-text language: WowDictDB.wordbook[source][key] =
 -- { n = times looked up, star = true|nil, ctx = last sentence, t = time }.
 local Wordbook = {}
@@ -136,33 +136,33 @@ function Wordbook.ExportKeys()
     return #starred > 0 and starred or all
 end
 
-local function html(s)
-    return (s:gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;"):gsub("[\t\r\n]+", " "))
+-- One field of a tab-separated line.
+local function field(s)
+    return (s:gsub("[\t\r\n]+", " "))
 end
 
--- Translation of key as Anki HTML (one line per meaning).
-function Wordbook.Back(key)
+-- Translation of key on one line (meanings separated by "; ").
+function Wordbook.Translation(key)
     local Dict = ns.Dict
     local e = Dict.Get(key)
     if not e or e.untranslatedWow then e = Dict.LookupWord(key) or e end
     if not e then return "" end
     local lines = {}
-    if e.phonetic then lines[#lines + 1] = "[" .. html(e.phonetic) .. "]" end
+    if e.phonetic then lines[#lines + 1] = "[" .. field(e.phonetic) .. "]" end
     for _, s in ipairs({ e.official, e.wowWord, e.wow }) do
-        if s then lines[#lines + 1] = html(s) end
+        if s then lines[#lines + 1] = field(s) end
     end
-    for _, d in ipairs(e.defs or {}) do lines[#lines + 1] = html(d) end
-    return table.concat(lines, "<br>")
+    for _, d in ipairs(e.defs or {}) do lines[#lines + 1] = field(d) end
+    return table.concat(lines, "; ")
 end
 
--- Anki import text: front (word), back (translation), context sentence.
--- The header lines set the separator, HTML fields and target deck.
+-- Export text: one word per line, tab-separated word, translation and context.
 function Wordbook.Export(keys)
     ns.EnsureDict()
-    local out = { "#separator:tab", "#html:true", "#deck:WowDict", "#columns:Front\tBack\tContext" }
+    local out = {}
     for _, k in ipairs(keys or Wordbook.ExportKeys()) do
         local w = Wordbook.Get(k)
-        out[#out + 1] = html(k) .. "\t" .. Wordbook.Back(k) .. "\t" .. html(w and w.ctx or "")
+        out[#out + 1] = field(k) .. "\t" .. Wordbook.Translation(k) .. "\t" .. field(w and w.ctx or "")
     end
     return table.concat(out, "\n") .. "\n"
 end

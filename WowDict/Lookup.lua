@@ -4,7 +4,7 @@ local _, ns = ...
 -- Chinese (any translation text) to search backwards. The list is on the
 -- left, the selected entry on the right, both in the display font.
 -- The star on each row adds the word to the word list (Wordbook.lua), which
--- the "Word list" button shows in the same list, with Anki export.
+-- the "Word list" button shows in the same list, with export.
 local Dict, UI, Wordbook = ns.Dict, ns.UI, ns.Wordbook
 local Lookup = {}
 ns.Lookup = Lookup
@@ -184,7 +184,7 @@ local function getExport()
     return f
 end
 
--- Opens the export window with the word list as Anki import text, selected for copying.
+-- Opens the export window with the word list as tab-separated text, selected for copying.
 function Lookup.Export()
     local keys = Wordbook.ExportKeys()
     local f = getExport()
