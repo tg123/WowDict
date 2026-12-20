@@ -103,7 +103,7 @@ T.test("tooltip panel: holding the lookup key adds its terms to the word list", 
     _G.GameTooltip = nil
 end)
 
-T.test("tooltip panel: with lookup key None the mouse must stay still", function()
+T.test("tooltip panel: the mouse must stay still (lookup key None too)", function()
     T.fixture(GENERAL, NAMES)
     ns.db.wordList = {}
     ns.db.modifier = "NONE"

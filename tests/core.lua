@@ -452,6 +452,17 @@ T.test("core: hovering a word for two seconds adds it to the word list", functio
     T.eq(#Stub.chat, chats, "no repeat message for listed words")
     Stub.keys.ALT = false
     Stub.Tick(1)
+    Stub.keys.ALT = true
+    Stub.Tick(1)
+    Stub.Tick(1.5)
+    Stub.cursor = { 60, 795 } -- still on "wolves"
+    Stub.Tick(1)
+    Stub.Tick(0.5)
+    T.eq(WB.Get("wolf").n, 2, "moving the mouse restarts the countdown")
+    Stub.Tick(1.6)
+    T.eq(WB.Get("wolf").n, 3)
+    Stub.keys.ALT = false
+    Stub.Tick(1)
     f:Hide()
 end)
 

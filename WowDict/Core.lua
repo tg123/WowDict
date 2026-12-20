@@ -240,7 +240,13 @@ local function onUpdate(_, dt)
         return
     end
     if hovering and lastWord and dwell then
-        dwell = dwell + step
+        -- The mouse must stay still: any movement restarts the countdown.
+        local mx, my = GetCursorPosition()
+        if mx ~= lastX or my ~= lastY then
+            dwell = 0
+        else
+            dwell = dwell + step
+        end
         if dwell >= DWELL then
             dwell = nil
             addHovered()

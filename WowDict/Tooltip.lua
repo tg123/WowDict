@@ -130,16 +130,15 @@ local function setText(p, text)
     p:SetSize(PANEL_WIDTH, p.text:GetStringHeight() + 16)
 end
 
--- Lookup key held on a shown panel: fill the bar, then count a lookup of each
--- term, adding (and announcing) the ones not yet listed. Once per tooltip.
--- With lookup key "None" the mouse must stay still instead (moving restarts),
--- so tooltips merely passed over are not added.
+-- The lookup key held on a shown panel with the mouse still: fill the bar,
+-- then count a lookup of each term, adding (and announcing) the ones not yet
+-- listed. Once per tooltip. Moving the mouse restarts the countdown.
 local function dwellStep(p, st, dt)
     local db = ns.db
     local x, y = GetCursorPosition()
     local moved = x ~= st.cx or y ~= st.cy
     st.cx, st.cy = x, y
-    if not ns.IsModifierDown(db.modifier) or (db.modifier == "NONE" and moved and not st.done) then
+    if not ns.IsModifierDown(db.modifier) or (moved and not st.done) then
         st.dwell = 0
         UI.SetDwellBar(p, nil)
         return
