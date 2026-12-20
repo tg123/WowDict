@@ -176,15 +176,25 @@ T.test("core: settings build with dropdowns and per-dictionary sliders", functio
     T.fixture({ wo = "wolf\t3\twʊlf\tn. 狼\n" })
     local before = #Stub.frames
     ns.Options.Register()
-    local sliders = 0
+    local sliders, bars = 0, {}
     for i = before + 1, #Stub.frames do
-        if Stub.frames[i]._type == "Slider" then sliders = sliders + 1 end
+        if Stub.frames[i].bar then bars[Stub.frames[i].bar] = true end
+    end
+    for i = before + 1, #Stub.frames do
+        if Stub.frames[i]._type == "Slider" and not bars[Stub.frames[i]] then sliders = sliders + 1 end
     end
     T.eq(sliders, 1, "only the pack with levels gets a slider")
     InputUtil = { IsGamepadUIEnabled = function() return true end }
     ns.Options.Open()
     InputUtil = nil
     T.ok(ns.Options.Window() and ns.Options.Window():IsShown(), "gamepad window")
+    T.ok(ns.Options.Window():GetHeight() <= UIParent:GetHeight() - 80, "window fits the screen (content scrolls)")
+    local feedback
+    for i = before + 1, #Stub.frames do
+        local t = Stub.frames[i]._text
+        if type(t) == "string" and t:find("farmer1992@gmail.com", 1, true) then feedback = t end
+    end
+    T.eq(feedback, ns.T.FEEDBACK .. "  farmer1992@gmail.com")
     -- Changing a language offers a reload button.
     local reload
     for i = before + 1, #Stub.frames do

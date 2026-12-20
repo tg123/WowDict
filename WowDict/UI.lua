@@ -184,6 +184,48 @@ function UI.SetDwell(progress)
     UI.SetDwellBar(popup, progress)
 end
 
+-- Scroll area built without templates (unnamed template scroll frames create
+-- globals on some clients): mouse wheel plus a thin draggable bar on the
+-- right. Anchor the returned ScrollFrame; child is its content.
+function UI.ScrollArea(parent, child)
+    local scroll = CreateFrame("ScrollFrame", nil, parent)
+    scroll:SetScrollChild(child)
+    local bar = CreateFrame("Slider", nil, parent)
+    bar:SetOrientation("VERTICAL")
+    bar:SetWidth(10)
+    bar:SetPoint("TOPLEFT", scroll, "TOPRIGHT", 4, 0)
+    bar:SetPoint("BOTTOMLEFT", scroll, "BOTTOMRIGHT", 4, 0)
+    local track = bar:CreateTexture(nil, "BACKGROUND")
+    track:SetAllPoints()
+    track:SetColorTexture(1, 1, 1, 0.08)
+    bar:SetThumbTexture("Interface\\Buttons\\WHITE8X8")
+    local thumb = bar:GetThumbTexture()
+    if thumb then
+        thumb:SetSize(10, 40)
+        thumb:SetVertexColor(1, 0.82, 0, 0.6)
+    end
+    bar:SetValueStep(1)
+    bar:SetMinMaxValues(0, 0)
+    bar:SetValue(0)
+    bar:SetScript("OnValueChanged", function(_, v) scroll:SetVerticalScroll(v) end)
+    local function sync()
+        local max = math.max(0, (child:GetHeight() or 0) - (scroll:GetHeight() or 0))
+        bar:SetMinMaxValues(0, max)
+        if (bar:GetValue() or 0) > max then bar:SetValue(max) end
+        bar:SetShown(max > 0)
+    end
+    scroll:EnableMouseWheel(true)
+    scroll:SetScript("OnMouseWheel", function(_, delta)
+        sync()
+        bar:SetValue((bar:GetValue() or 0) - delta * 40)
+    end)
+    scroll:SetScript("OnSizeChanged", sync)
+    scroll:SetScript("OnShow", sync)
+    child:HookScript("OnSizeChanged", sync)
+    scroll.bar, scroll.Sync = bar, sync
+    return scroll
+end
+
 local function getHighlight()
     if highlight then return highlight end
     highlight = CreateFrame("Frame", nil, UIParent)

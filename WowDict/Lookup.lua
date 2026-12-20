@@ -197,10 +197,7 @@ local function getExport()
     f.hint:SetJustifyH("LEFT")
     if f.hint.SetWordWrap then f.hint:SetWordWrap(true) end
 
-    local scroll = CreateFrame("ScrollFrame", nil, f, "UIPanelScrollFrameTemplate")
-    scroll:SetPoint("TOPLEFT", 14, -72)
-    scroll:SetPoint("BOTTOMRIGHT", -32, 14)
-    local box = CreateFrame("EditBox", nil, scroll)
+    local box = CreateFrame("EditBox", nil, f)
     box:SetMultiLine(true)
     box:SetAutoFocus(false)
     UI.ApplyFont(box, 12)
@@ -213,7 +210,9 @@ local function getExport()
             self:HighlightText()
         end
     end)
-    scroll:SetScrollChild(box)
+    local scroll = UI.ScrollArea(f, box)
+    scroll:SetPoint("TOPLEFT", 14, -72)
+    scroll:SetPoint("BOTTOMRIGHT", -32, 14)
     f.box = box
 
     UI.CloseOnEscape(f)

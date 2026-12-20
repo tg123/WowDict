@@ -138,6 +138,8 @@ local function build(panel)
 
     local title = label(panel, "WowDict", "title")
     place(title)
+    local feedback = label(panel, T.FEEDBACK .. "  farmer1992@gmail.com")
+    place(feedback)
     local sub = label(panel, T.OPT_SUBTITLE)
     sub:SetWidth(560)
     place(sub)
@@ -261,10 +263,24 @@ end
 
 local category, legacyPanel, window
 
+-- Builds the settings into a scrolling child of frame (they are taller than
+-- small screens and the Settings canvas). inset: { left, top, right, bottom }.
+local function buildScrolling(frame, inset)
+    local content = CreateFrame("Frame", nil, frame)
+    content:SetSize(600, 100)
+    build(content)
+    content:SetHeight(content.contentHeight)
+    local scroll = ns.UI.ScrollArea(frame, content)
+    scroll:SetPoint("TOPLEFT", inset[1], -inset[2])
+    scroll:SetPoint("BOTTOMRIGHT", -inset[3], inset[4])
+    frame.content, frame.scroll = content, scroll
+    return content
+end
+
 function Options.Register()
     local panel = CreateFrame("Frame")
     panel.name = "WowDict"
-    build(panel)
+    buildScrolling(panel, { 0, 0, 18, 0 })
     if Settings and Settings.RegisterCanvasLayoutCategory and Settings.RegisterAddOnCategory then
         category = Settings.RegisterCanvasLayoutCategory(panel, "WowDict")
         Settings.RegisterAddOnCategory(category)
@@ -294,8 +310,12 @@ local function showWindow()
         end
         local close = CreateFrame("Button", nil, window, "UIPanelCloseButton")
         close:SetPoint("TOPRIGHT", -4, -4)
-        build(window)
-        window:SetSize(600, window.contentHeight or 640)
+        local content = buildScrolling(window, { 12, 12, 30, 12 })
+        local screen = UIParent:GetHeight() or 0
+        local h = content.contentHeight + 24
+        if screen > 0 then h = math.min(h, screen - 80) end
+        window:SetSize(650, h)
+        window:SetClampedToScreen(true)
         ns.UI.CloseOnEscape(window)
     end
     window:Show()

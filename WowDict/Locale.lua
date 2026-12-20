@@ -53,6 +53,7 @@ local S = {}
 Locale.STRINGS = S
 
 S.enUS = {
+    FEEDBACK = "Feedback",
     RELOAD_NOW = "Reload UI now",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "WoW game data",
     NOT_FOUND = "Not in dictionary", COINED = "WoW word", LEARNED = "WoW", GLOSSARY = "WoW",
@@ -84,6 +85,7 @@ S.enUS = {
 }
 
 S.zhCN = {
+    FEEDBACK = "反馈",
     RELOAD_NOW = "立即重载界面",
     PACK_ROW = "%s → %s（%s）", WOW_DATA = "魔兽游戏数据",
     NOT_FOUND = "词典中未收录", COINED = "WoW 造词", LEARNED = "WoW 译名", GLOSSARY = "WoW",
@@ -114,6 +116,7 @@ S.zhCN = {
 }
 
 S.zhTW = {
+    FEEDBACK = "意見回饋",
     RELOAD_NOW = "立即重新載入介面",
     PACK_ROW = "%s → %s（%s）", WOW_DATA = "魔獸遊戲資料",
     NOT_FOUND = "詞典中未收錄", COINED = "WoW 造詞", LEARNED = "WoW 譯名", GLOSSARY = "WoW",
@@ -144,6 +147,7 @@ S.zhTW = {
 }
 
 S.deDE = {
+    FEEDBACK = "Feedback",
     RELOAD_NOW = "Oberfläche neu laden",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "WoW-Spieldaten",
     NOT_FOUND = "Nicht im Wörterbuch", COINED = "WoW-Wort", LEARNED = "WoW", GLOSSARY = "WoW",
@@ -175,6 +179,7 @@ S.deDE = {
 }
 
 S.frFR = {
+    FEEDBACK = "Commentaires",
     RELOAD_NOW = "Recharger l'interface",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "données du jeu WoW",
     NOT_FOUND = "Absent du dictionnaire", COINED = "Mot de WoW", LEARNED = "WoW", GLOSSARY = "WoW",
@@ -206,6 +211,7 @@ S.frFR = {
 }
 
 S.esES = {
+    FEEDBACK = "Comentarios",
     RELOAD_NOW = "Recargar interfaz",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "datos del juego WoW",
     NOT_FOUND = "No está en el diccionario", COINED = "Palabra de WoW", LEARNED = "WoW", GLOSSARY = "WoW",
@@ -239,6 +245,7 @@ S.esES = {
 S.esMX = S.esES
 
 S.itIT = {
+    FEEDBACK = "Feedback",
     RELOAD_NOW = "Ricarica l'interfaccia",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "dati di gioco WoW",
     NOT_FOUND = "Non presente nel dizionario", COINED = "Parola di WoW", LEARNED = "WoW", GLOSSARY = "WoW",
@@ -270,6 +277,7 @@ S.itIT = {
 }
 
 S.ptBR = {
+    FEEDBACK = "Feedback",
     RELOAD_NOW = "Recarregar interface",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "dados do jogo WoW",
     NOT_FOUND = "Não está no dicionário", COINED = "Palavra de WoW", LEARNED = "WoW", GLOSSARY = "WoW",
@@ -301,6 +309,7 @@ S.ptBR = {
 }
 
 S.ruRU = {
+    FEEDBACK = "Отзывы",
     RELOAD_NOW = "Перезагрузить интерфейс",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "игровые данные WoW",
     NOT_FOUND = "Нет в словаре", COINED = "Слово WoW", LEARNED = "WoW", GLOSSARY = "WoW",
@@ -332,6 +341,7 @@ S.ruRU = {
 }
 
 S.koKR = {
+    FEEDBACK = "피드백",
     RELOAD_NOW = "UI 다시 불러오기",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "WoW 게임 데이터",
     NOT_FOUND = "사전에 없음", COINED = "WoW 고유어", LEARNED = "WoW", GLOSSARY = "WoW",
@@ -362,6 +372,7 @@ S.koKR = {
 }
 
 S.jaJP = {
+    FEEDBACK = "フィードバック",
     RELOAD_NOW = "今すぐUIを再読み込み",
     PACK_ROW = "%s → %s（%s）", WOW_DATA = "WoWのゲームデータ",
     NOT_FOUND = "辞書にありません", COINED = "WoW独自の単語", LEARNED = "WoW", GLOSSARY = "WoW",
