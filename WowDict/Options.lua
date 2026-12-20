@@ -1,10 +1,8 @@
 local _, ns = ...
 
 -- Settings panel, shown in the display language with the display font.
--- Registered with the Settings UI (or legacy Interface Options). On the
--- Forever gamepad UI a standalone window is used instead, because opening
--- Blizzard's Settings from addon code runs its secure-only gamepad navigation
--- in a tainted context.
+-- Registered with the Settings UI (or legacy Interface Options); on the
+-- gamepad UI and in combat it shows in WowDict's own window (Options.Open).
 local Options = {}
 ns.Options = Options
 
@@ -138,6 +136,8 @@ local function build(panel)
 
     local title = label(panel, "WowDict", "title")
     place(title)
+    local feedback = label(panel, T.FEEDBACK .. "  farmer1992@gmail.com")
+    place(feedback)
     local sub = label(panel, T.OPT_SUBTITLE)
     sub:SetWidth(560)
     place(sub)
@@ -193,6 +193,7 @@ local function build(panel)
     local more = label(panel, T.OPT_MORE_PACKS)
     more:SetWidth(560)
     more:SetTextColor(0.7, 0.7, 0.7)
+    y = y - 8
     place(more)
     y = y - 14
 
@@ -260,10 +261,24 @@ end
 
 local category, legacyPanel, window
 
+-- Builds the settings into a scrolling child of frame (they are taller than
+-- small screens and the Settings canvas). inset: { left, top, right, bottom }.
+local function buildScrolling(frame, inset)
+    local content = CreateFrame("Frame", nil, frame)
+    content:SetSize(600, 100)
+    build(content)
+    content:SetHeight(content.contentHeight)
+    local scroll = ns.UI.ScrollArea(frame, content)
+    scroll:SetPoint("TOPLEFT", inset[1], -inset[2])
+    scroll:SetPoint("BOTTOMRIGHT", -inset[3], inset[4])
+    frame.content, frame.scroll = content, scroll
+    return content
+end
+
 function Options.Register()
     local panel = CreateFrame("Frame")
     panel.name = "WowDict"
-    build(panel)
+    buildScrolling(panel, { 0, 0, 18, 0 })
     if Settings and Settings.RegisterCanvasLayoutCategory and Settings.RegisterAddOnCategory then
         category = Settings.RegisterCanvasLayoutCategory(panel, "WowDict")
         Settings.RegisterAddOnCategory(category)
@@ -293,8 +308,12 @@ local function showWindow()
         end
         local close = CreateFrame("Button", nil, window, "UIPanelCloseButton")
         close:SetPoint("TOPRIGHT", -4, -4)
-        build(window)
-        window:SetSize(600, window.contentHeight or 640)
+        local content = buildScrolling(window, { 12, 12, 30, 12 })
+        local screen = UIParent:GetHeight() or 0
+        local h = content.contentHeight + 24
+        if screen > 0 then h = math.min(h, screen - 80) end
+        window:SetSize(650, h)
+        window:SetClampedToScreen(true)
         ns.UI.CloseOnEscape(window)
     end
     window:Show()
@@ -302,11 +321,28 @@ end
 
 function Options.Window() return window end
 
+-- Opens WowDict's settings. On the gamepad UI and in combat they show in
+-- WowDict's own window (as in MySlot): selecting a Settings category from
+-- addon code there runs secure-only SmartNavigation code ("Interface action
+-- failed"), and the Settings panel cannot open in combat. Elsewhere the
+-- panel opens on WowDict's page; it is selected directly rather than with
+-- OpenToCategory, which calls the secure-only SmartNavigation:EnterFocusGroup
+-- where the panel supports gamepad focus groups.
 function Options.Open()
     if ns.Gamepad.IsGamepadUI() or InCombatLockdown() then
         showWindow()
+        return
+    end
+    local panel = _G.SettingsPanel
+    if category and panel and panel.Open and panel.SelectCategory and panel.GetCategoryList then
+        panel:Open()
+        local entry = panel:GetCategoryList():GetCategory(category.ID or category:GetID())
+        if entry then
+            if entry.SetExpanded then entry:SetExpanded(true) end
+            panel:SelectCategory(entry)
+        end
     elseif category and Settings.OpenToCategory then
-        Settings.OpenToCategory(category:GetID())
+        Settings.OpenToCategory(category.ID or category:GetID())
     elseif legacyPanel and InterfaceOptionsFrame_OpenToCategory then
         InterfaceOptionsFrame_OpenToCategory(legacyPanel)
         InterfaceOptionsFrame_OpenToCategory(legacyPanel)

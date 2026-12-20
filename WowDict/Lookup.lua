@@ -1,21 +1,46 @@
 local _, ns = ...
 
--- Dictionary window: type English to get matching words as you type, or
--- Chinese (any translation text) to search backwards. The list is on the
--- left, the selected entry on the right, both in the display font.
-local Dict, UI = ns.Dict, ns.UI
+-- Dictionary window with two tabs sharing one list (left) and detail
+-- pane (right), both in the display font:
+--   search: type English to get matching words as you type, or Chinese
+--           (any translation text) to search backwards;
+--   book:   the word list (Wordbook.lua), most recent first, with export.
+--           The search box filters it.
+-- The star on any row adds the word to the word list or takes it out.
+local Dict, UI, Wordbook = ns.Dict, ns.UI, ns.Wordbook
 local Lookup = {}
 ns.Lookup = Lookup
 
-local WIDTH, HEIGHT = 560, 400
+local WIDTH, HEIGHT = 560, 430
 local LIST_WIDTH = 180
 local ROWS = 15
 local ROW_HEIGHT = 20
+local VIEWS = { "search", "book" }
+-- Raid target star: present in every client.
+local STAR = "Interface\\TargetingFrame\\UI-RaidTargetingIcon_1"
 
-local frame
+local frame, export, create
 
 local function isLatin(text)
     return not text:find("[\128-\255]")
+end
+
+local function setStar(tex, on)
+    if tex.SetDesaturated then tex:SetDesaturated(not on) end
+    tex:SetAlpha(on and 1 or 0.3)
+end
+
+-- How often a listed word was looked up by hovering, and the sentence it
+-- was found in, below its entry under a label.
+local function contextInfo(key)
+    local w = key and Wordbook.Get(key)
+    if not w then return "" end
+    local C, out = UI.COLORS, ""
+    if (w.n or 0) > 0 then out = "\n\n" .. C.GREY .. ns.T.LOOKED_UP:format(w.n) .. "|r" end
+    if w.ctx then
+        out = out .. "\n\n" .. C.GOLD .. ns.T.CONTEXT .. "|r\n" .. C.GREY .. UI.Escape(w.ctx) .. "|r"
+    end
+    return out
 end
 
 local function selectKey(key)
@@ -25,17 +50,22 @@ local function selectKey(key)
     end
     local text
     if key then
-        local e = Dict.Get(key)
-        if not e or e.untranslatedWow then e = Dict.LookupWord(key) end
-        text = e and UI.FormatEntry(e, key, ns.db) or UI.FormatNotFound(key)
+        -- Words hidden by difficulty still show: the user asked for this one.
+        local e = Dict.GetUnfiltered(key)
+        if not e or e.untranslatedWow then e = Dict.LookupWordUnfiltered(key) or e end
+        text = (e and UI.FormatEntry(e, key, ns.db) or UI.FormatNotFound(key)) .. contextInfo(key)
     end
     frame.detail:SetText(text or "")
+    frame.remove:SetEnabled(key ~= nil)
 end
 
 local function search(query)
     query = (query or ""):gsub("^%s+", ""):gsub("%s+$", "")
     frame.results = {}
-    if query ~= "" and ns.EnsureDict() then
+    if frame.view == "book" then
+        ns.EnsureDict()
+        frame.results = Wordbook.List(query)
+    elseif query ~= "" and ns.EnsureDict() then
         if isLatin(query) then
             frame.results = Dict.Suggest(query, ROWS * 4)
             -- Show the word as typed first when it resolves through a lemma or compound.
@@ -51,9 +81,17 @@ local function search(query)
     frame.offset = 0
     Lookup.Refresh()
     selectKey(frame.results[1])
-    if #frame.results == 0 and query ~= "" then
+    if #frame.results == 0 and frame.view == "book" then
+        frame.detail:SetText(UI.COLORS.GREY .. ns.T.WORDBOOK_EMPTY .. "|r")
+    elseif #frame.results == 0 and query ~= "" then
         frame.detail:SetText(UI.COLORS.GREY .. (ns.TargetLanguage() and ns.T.NO_RESULTS or ns.T.NO_TARGET) .. "|r")
     end
+end
+
+local function tabLabel(view)
+    if view == "search" then return ns.T.TAB_SEARCH end
+    local n = Wordbook.Count()
+    return ns.T.WORDBOOK .. (n > 0 and (" (" .. n .. ")") or "")
 end
 
 function Lookup.Refresh()
@@ -61,12 +99,168 @@ function Lookup.Refresh()
         local key = frame.results[frame.offset + i]
         row.key = key
         row.text:SetText(key or "")
+        setStar(row.star.icon, key ~= nil and Wordbook.Has(key))
         row:SetShown(key ~= nil)
         row.sel:SetShown(key ~= nil and key == frame.selected)
     end
+    for _, view in ipairs(VIEWS) do
+        local tab = frame.tabs[view]
+        tab.text:SetText(tabLabel(view))
+        tab:SetWidth(tab.text:GetStringWidth() + 20)
+        local on = view == frame.view
+        if on then tab.text:SetTextColor(1, 0.82, 0) else tab.text:SetTextColor(0.6, 0.6, 0.6) end
+        tab.line:SetShown(on)
+    end
+    frame.hint:SetText(frame.view == "search" and ns.T.LOOKUP_HINT or ns.T.FILTER_HINT)
+    frame.remove:SetShown(frame.view == "book")
+    frame.export:SetShown(frame.view == "book")
 end
 
-local function create()
+-- Switches tab: "search" or "book".
+function Lookup.ShowTab(view)
+    frame = frame or create()
+    frame.view = view
+    frame:Show()
+    -- Each tab starts with an empty search box.
+    frame.settingText = true
+    frame.box:SetText("")
+    frame.settingText = false
+    search("")
+    frame.box:SetFocus()
+end
+
+function Lookup.Tab()
+    return frame and frame.view
+end
+
+-- Reloads the word list tab in place (words added while it is open), keeping the selection.
+local function reload()
+    local function indexOf(list, key)
+        for i, k in ipairs(list) do
+            if k == key then return i end
+        end
+    end
+    local selected, offset = frame.selected, frame.offset
+    local oldIndex = indexOf(frame.results, selected) or (offset + 1)
+    search(frame.box:GetText())
+    frame.offset = math.min(offset, math.max(0, #frame.results - ROWS))
+    local index = indexOf(frame.results, selected)
+    if index then
+        -- Scroll minimally so the surviving selection stays visible.
+        if index <= frame.offset then
+            frame.offset = index - 1
+        elseif index > frame.offset + ROWS then
+            frame.offset = index - ROWS
+        end
+    else
+        -- When the selected word is gone, select the one now at its position, kept within the visible rows.
+        index = math.max(frame.offset + 1, math.min(oldIndex, #frame.results, frame.offset + ROWS))
+    end
+    Lookup.Refresh()
+    if frame.results[index] then selectKey(frame.results[index]) end
+end
+
+-- Wordbook.lua calls this after the word list changes.
+function Lookup.OnWordbookChanged()
+    if not (frame and frame:IsShown()) then return end
+    if frame.view == "book" then
+        reload()
+    else
+        Lookup.Refresh()
+        if frame.selected then selectKey(frame.selected) end
+    end
+end
+
+function Lookup.ToggleStar(key)
+    if key then Wordbook.Toggle(key) end
+end
+
+local function removeSelected()
+    if frame.selected then Wordbook.Remove(frame.selected) end
+end
+local function getExport()
+    if export then return export end
+    local template = BackdropTemplateMixin and "BackdropTemplate" or nil
+    local f = CreateFrame("Frame", nil, UIParent, template)
+    f:SetSize(520, 340)
+    f:SetPoint("CENTER")
+    f:SetFrameStrata("DIALOG")
+    f:SetFrameLevel(50)
+    f:SetClampedToScreen(true)
+    f:SetMovable(true)
+    f:EnableMouse(true)
+    f:RegisterForDrag("LeftButton")
+    f:SetScript("OnDragStart", f.StartMoving)
+    f:SetScript("OnDragStop", f.StopMovingOrSizing)
+    UI.Backdrop(f, 0.98)
+
+    f.title = f:CreateFontString(nil, "ARTWORK")
+    UI.ApplyFont(f.title)
+    f.title:SetTextColor(1, 0.82, 0)
+    f.title:SetPoint("TOPLEFT", 14, -12)
+
+    local close = CreateFrame("Button", nil, f, "UIPanelCloseButton")
+    close:SetPoint("TOPRIGHT", 0, 0)
+
+    f.hint = f:CreateFontString(nil, "ARTWORK")
+    UI.ApplyFont(f.hint)
+    f.hint:SetTextColor(0.6, 0.6, 0.6)
+    f.hint:SetPoint("TOPLEFT", 14, -34)
+    f.hint:SetWidth(492)
+    f.hint:SetJustifyH("LEFT")
+    if f.hint.SetWordWrap then f.hint:SetWordWrap(true) end
+
+    local box = CreateFrame("EditBox", nil, f)
+    box:SetMultiLine(true)
+    box:SetAutoFocus(false)
+    UI.ApplyFont(box, 12)
+    box:SetWidth(470)
+    box:SetScript("OnEscapePressed", function() f:Hide() end)
+    -- Read-only: typing restores the export text.
+    box:SetScript("OnTextChanged", function(self, userInput)
+        if userInput and f.text then
+            self:SetText(f.text)
+            self:HighlightText()
+        end
+    end)
+    local scroll = UI.ScrollArea(f, box)
+    scroll:SetPoint("TOPLEFT", 14, -72)
+    scroll:SetPoint("BOTTOMRIGHT", -32, 14)
+    f.box = box
+
+    UI.CloseOnEscape(f)
+    f:Hide()
+    export = f
+    return f
+end
+
+-- Opens the export window with the word list as CSV, selected for copying.
+function Lookup.Export()
+    local keys = Wordbook.List()
+    local f = getExport()
+    f.text = Wordbook.Export(keys)
+    f.title:SetText(ns.T.EXPORT_TITLE:format(#keys))
+    f.hint:SetText(ns.T.EXPORT_HINT)
+    f.box:SetText(f.text)
+    f:Show()
+    f.box:SetFocus()
+    f.box:HighlightText()
+    return f
+end
+
+function Lookup.ExportFrame() return export end
+
+local function button(parent, text, width)
+    local b = CreateFrame("Button", nil, parent, "UIPanelButtonTemplate")
+    b:SetSize(width, 22)
+    b:SetText(text)
+    -- Button templates use the game font, which may lack the interface language's glyphs.
+    local fs = b.GetFontString and b:GetFontString()
+    if fs then UI.ApplyFont(fs, 12) end
+    return b
+end
+
+function create()
     local template = BackdropTemplateMixin and "BackdropTemplate" or nil
     local f = CreateFrame("Frame", nil, UIParent, template)
     f:SetSize(WIDTH, HEIGHT)
@@ -80,76 +274,103 @@ local function create()
     f:SetScript("OnDragStop", f.StopMovingOrSizing)
     UI.Backdrop(f, 0.96)
 
-    local title = f:CreateFontString(nil, "ARTWORK")
-    UI.ApplyFont(title)
-    title:SetTextColor(1, 0.82, 0)
-    title:SetPoint("TOPLEFT", 14, -12)
-    title:SetText(ns.T.LOOKUP_TITLE)
+    -- Tabs in the title row: text with a gold underline on the current one.
+    f.tabs = {}
+    local prev
+    for _, view in ipairs(VIEWS) do
+        local tab = CreateFrame("Button", nil, f)
+        tab:SetHeight(24)
+        if prev then
+            tab:SetPoint("LEFT", prev, "RIGHT", 4, 0)
+        else
+            tab:SetPoint("TOPLEFT", 8, -6)
+        end
+        tab.text = tab:CreateFontString(nil, "ARTWORK")
+        UI.ApplyFont(tab.text)
+        tab.text:SetPoint("CENTER")
+        local hl = tab:CreateTexture(nil, "HIGHLIGHT")
+        hl:SetAllPoints()
+        hl:SetColorTexture(1, 1, 1, 0.08)
+        tab.line = tab:CreateTexture(nil, "ARTWORK")
+        tab.line:SetColorTexture(1, 0.82, 0, 0.9)
+        tab.line:SetPoint("BOTTOMLEFT", 6, 1)
+        tab.line:SetPoint("BOTTOMRIGHT", -6, 1)
+        tab.line:SetHeight(2)
+        tab:SetScript("OnClick", function() Lookup.ShowTab(view) end)
+        f.tabs[view] = tab
+        prev = tab
+    end
 
     local close = CreateFrame("Button", nil, f, "UIPanelCloseButton")
     close:SetPoint("TOPRIGHT", 0, 0)
 
-    -- Settings button that looks like the close button with a yellow gear.
+    -- Title bar buttons that look like the close button with a yellow icon.
     -- Red-button clients (Retail, Forever, recent Classic) have no blank square
     -- red button atlas, so reuse the close button's art at its exact size and
     -- hide the X under the red button's center slice (same height and gold
     -- top/bottom edges). Other clients get a square standard button.
-    local GEAR_ATLAS = "questlog-icon-setting"
     local closeTex = close.GetNormalTexture and close:GetNormalTexture()
     local closeAtlas = closeTex and closeTex.GetAtlas and closeTex:GetAtlas()
     local redStyle = type(closeAtlas) == "string" and closeAtlas:lower():find("redbutton%-exit") ~= nil
-    local settings
-    if redStyle then
-        settings = CreateFrame("Button", nil, f)
-        settings:SetSize(close:GetSize())
-        settings:SetNormalAtlas(closeAtlas)
-        local pushedTex = close:GetPushedTexture()
-        settings:SetPushedAtlas(pushedTex and pushedTex:GetAtlas() or closeAtlas)
-        -- Soft highlight: the close button's own highlight art may include the X.
-        local hl = settings:CreateTexture(nil, "HIGHLIGHT")
-        hl:SetPoint("TOPLEFT", 3, -3)
-        hl:SetPoint("BOTTOMRIGHT", -3, 3)
-        hl:SetColorTexture(1, 1, 1, 0.15)
-        local cover = settings:CreateTexture(nil, "OVERLAY", nil, 1)
-        cover:SetAtlas("_128-redbutton-center")
-        local w = settings:GetWidth()
-        cover:SetPoint("TOPLEFT", w * 0.2, 0)
-        cover:SetPoint("BOTTOMRIGHT", -w * 0.2, 0)
-        settings:HookScript("OnMouseDown", function() cover:SetAtlas("_128-redbutton-center-pressed") end)
-        settings:HookScript("OnMouseUp", function() cover:SetAtlas("_128-redbutton-center") end)
-    else
-        settings = CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
-        settings:SetSize(22, 22)
-        settings:SetText("")
+    -- setIcon(texture) sets the icon art. tip stays English: GameTooltip's font has no Chinese glyphs.
+    local function titleButton(anchor, setIcon, tip, onClick)
+        local b
+        if redStyle then
+            b = CreateFrame("Button", nil, f)
+            b:SetSize(close:GetSize())
+            b:SetNormalAtlas(closeAtlas)
+            local pushedTex = close:GetPushedTexture()
+            b:SetPushedAtlas(pushedTex and pushedTex:GetAtlas() or closeAtlas)
+            -- Soft highlight: the close button's own highlight art may include the X.
+            local hl = b:CreateTexture(nil, "HIGHLIGHT")
+            hl:SetPoint("TOPLEFT", 3, -3)
+            hl:SetPoint("BOTTOMRIGHT", -3, 3)
+            hl:SetColorTexture(1, 1, 1, 0.15)
+            local cover = b:CreateTexture(nil, "OVERLAY", nil, 1)
+            cover:SetAtlas("_128-redbutton-center")
+            local w = b:GetWidth()
+            cover:SetPoint("TOPLEFT", w * 0.2, 0)
+            cover:SetPoint("BOTTOMRIGHT", -w * 0.2, 0)
+            b:HookScript("OnMouseDown", function() cover:SetAtlas("_128-redbutton-center-pressed") end)
+            b:HookScript("OnMouseUp", function() cover:SetAtlas("_128-redbutton-center") end)
+        else
+            b = CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
+            b:SetSize(22, 22)
+            b:SetText("")
+        end
+        b:SetPoint("RIGHT", anchor, "LEFT", redStyle and 0 or -2, 0)
+        local size = b:GetHeight()
+        local icon = b:CreateTexture(nil, "OVERLAY", nil, 2)
+        setIcon(icon)
+        icon:SetSize(size * 0.5, size * 0.5)
+        icon:SetPoint("CENTER")
+        -- Same gold as the close button's X, whatever the source colours are.
+        if icon.SetDesaturated then icon:SetDesaturated(true) end
+        icon:SetVertexColor(1, 0.82, 0)
+        b:HookScript("OnMouseDown", function() icon:SetPoint("CENTER", 1, -1) end)
+        b:HookScript("OnMouseUp", function() icon:SetPoint("CENTER") end)
+        b:SetScript("OnClick", onClick)
+        b:SetScript("OnEnter", function(self)
+            GameTooltip:SetOwner(self, "ANCHOR_TOP")
+            GameTooltip:SetText(tip)
+            GameTooltip:Show()
+        end)
+        b:SetScript("OnLeave", function() GameTooltip:Hide() end)
+        return b
     end
-    settings:SetPoint("RIGHT", close, "LEFT", redStyle and 0 or -2, 0)
-    local size = settings:GetHeight()
-    local gear = settings:CreateTexture(nil, "OVERLAY", nil, 2)
-    if C_Texture and C_Texture.GetAtlasInfo and C_Texture.GetAtlasInfo(GEAR_ATLAS) then
-        gear:SetAtlas(GEAR_ATLAS)
-    else
-        gear:SetTexture("Interface\\Icons\\INV_Misc_Gear_01")
-        gear:SetTexCoord(0.08, 0.92, 0.08, 0.92)
-    end
-    gear:SetSize(size * 0.5, size * 0.5)
-    gear:SetPoint("CENTER")
-    -- Same gold as the close button's X, whatever the source colours are.
-    if gear.SetDesaturated then gear:SetDesaturated(true) end
-    gear:SetVertexColor(1, 0.82, 0)
-    settings:HookScript("OnMouseDown", function() gear:SetPoint("CENTER", 1, -1) end)
-    settings:HookScript("OnMouseUp", function() gear:SetPoint("CENTER") end)
-    settings:SetScript("OnClick", function()
+
+    local GEAR_ATLAS = "questlog-icon-setting"
+    f.settingsButton = titleButton(close, function(icon)
+        if C_Texture and C_Texture.GetAtlasInfo and C_Texture.GetAtlasInfo(GEAR_ATLAS) then
+            icon:SetAtlas(GEAR_ATLAS)
+        else
+            icon:SetTexture("Interface\\Icons\\INV_Misc_Gear_01")
+            icon:SetTexCoord(0.08, 0.92, 0.08, 0.92)
+        end
+    end, "Settings", function()
         f:Hide()
         ns.Options.Open()
     end)
-    -- GameTooltip text stays English: its font has no Chinese glyphs.
-    settings:SetScript("OnEnter", function(self)
-        GameTooltip:SetOwner(self, "ANCHOR_TOP")
-        GameTooltip:SetText("Settings")
-        GameTooltip:Show()
-    end)
-    settings:SetScript("OnLeave", function() GameTooltip:Hide() end)
-    f.settingsButton = settings
 
     local box = CreateFrame("EditBox", nil, f, "InputBoxTemplate")
     box:SetSize(WIDTH - 40, 24)
@@ -173,7 +394,15 @@ local function create()
     hint:SetTextColor(0.6, 0.6, 0.6)
     hint:SetPoint("LEFT", box, "LEFT", 4, 0)
     hint:SetText(ns.T.LOOKUP_HINT)
+    f.hint = hint
     box:HookScript("OnTextChanged", function(self) hint:SetShown(self:GetText() == "") end)
+
+    f.export = button(f, ns.T.EXPORT, 140)
+    f.export:SetPoint("BOTTOMLEFT", 12, 10)
+    f.export:SetScript("OnClick", function() Lookup.Export() end)
+    f.remove = button(f, ns.T.REMOVE, 80)
+    f.remove:SetPoint("LEFT", f.export, "RIGHT", 6, 0)
+    f.remove:SetScript("OnClick", removeSelected)
 
     -- Result list.
     local list = CreateFrame("Frame", nil, f)
@@ -199,10 +428,19 @@ local function create()
         row.sel:Hide()
         row.text = row:CreateFontString(nil, "ARTWORK", "GameFontHighlight")
         row.text:SetPoint("LEFT", 6, 0)
-        row.text:SetPoint("RIGHT", -4, 0)
+        row.text:SetPoint("RIGHT", -24, 0)
         row.text:SetJustifyH("LEFT")
         if row.text.SetWordWrap then row.text:SetWordWrap(false) end
         row:SetScript("OnClick", function(self) selectKey(self.key) end)
+        -- Star: adds the word to the word list or takes it out.
+        row.star = CreateFrame("Button", nil, row)
+        row.star:SetSize(ROW_HEIGHT, ROW_HEIGHT)
+        row.star:SetPoint("RIGHT", -2, 0)
+        row.star.icon = row.star:CreateTexture(nil, "ARTWORK")
+        row.star.icon:SetTexture(STAR)
+        row.star.icon:SetSize(14, 14)
+        row.star.icon:SetPoint("CENTER")
+        row.star:SetScript("OnClick", function() Lookup.ToggleStar(row.key) end)
         row:Hide()
         f.rows[i] = row
     end
@@ -221,21 +459,26 @@ local function create()
     if detail.SetWordWrap then detail:SetWordWrap(true) end
     f.detail = detail
 
-    f.results, f.offset = {}, 0
+    f.results, f.offset, f.view = {}, 0, "search"
+    f.export:Hide()
+    f.remove:Hide()
     UI.CloseOnEscape(f)
     f:Hide()
     return f
 end
 
+-- Opens the window; a query switches to the search tab and looks it up.
 function Lookup.Open(query)
     frame = frame or create()
     frame:Show()
     if query and query ~= "" then
+        frame.view = "search"
         frame.settingText = true
         frame.box:SetText(query)
         frame.settingText = false
         search(query)
     else
+        if frame.view == "search" then Lookup.Refresh() else reload() end
         frame.box:SetFocus()
     end
 end

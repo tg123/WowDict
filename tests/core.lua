@@ -28,21 +28,18 @@ T.test("core: no globals beyond what WoW requires", function()
     ns.UI.ShowReader("wolf")
     ns.UI.ShowPopup("x")
     ns.UI.ShowHighlight({ left = 0, right = 1, top = 1, bottom = 0 })
-    InputUtil = { IsGamepadUIEnabled = function() return true end }
-    ns.Options.Open()
-    InputUtil = nil
+    ns.Options.Register()
     _G.Minimap = Stub.Place(Stub.New("Frame", nil, UIParent), 1800, 1000, 140, 140)
     ns.MinimapButton.SetShown(true)
     _G.Minimap = nil
     local created = {}
     for k in pairs(_G) do
-        if not before[k] and k ~= "InputUtil" then created[#created + 1] = k end
+        if not before[k] then created[#created + 1] = k end
     end
     T.eq(table.concat(created, " "), "", "UI creates no globals")
     ns.Lookup.Toggle()
     ns.UI.HideReader()
     ns.UI.Hide()
-    ns.Options.Window():Hide()
 end)
 
 T.test("core: Esc closes windows; key bindings arrive through EventRegistry", function()
@@ -176,15 +173,20 @@ T.test("core: settings build with dropdowns and per-dictionary sliders", functio
     T.fixture({ wo = "wolf\t3\twʊlf\tn. 狼\n" })
     local before = #Stub.frames
     ns.Options.Register()
-    local sliders = 0
+    local sliders, bars = 0, {}
     for i = before + 1, #Stub.frames do
-        if Stub.frames[i]._type == "Slider" then sliders = sliders + 1 end
+        if Stub.frames[i].bar then bars[Stub.frames[i].bar] = true end
+    end
+    for i = before + 1, #Stub.frames do
+        if Stub.frames[i]._type == "Slider" and not bars[Stub.frames[i]] then sliders = sliders + 1 end
     end
     T.eq(sliders, 1, "only the pack with levels gets a slider")
-    InputUtil = { IsGamepadUIEnabled = function() return true end }
-    ns.Options.Open()
-    InputUtil = nil
-    T.ok(ns.Options.Window() and ns.Options.Window():IsShown(), "gamepad window")
+    local feedback
+    for i = before + 1, #Stub.frames do
+        local t = Stub.frames[i]._text
+        if type(t) == "string" and t:find("farmer1992@gmail.com", 1, true) then feedback = t end
+    end
+    T.eq(feedback, ns.T.FEEDBACK .. "  farmer1992@gmail.com")
     -- Changing a language offers a reload button.
     local reload
     for i = before + 1, #Stub.frames do
@@ -192,7 +194,42 @@ T.test("core: settings build with dropdowns and per-dictionary sliders", functio
         if f._type == "Button" and f._scripts.OnClick and not f:IsShown() and f._w == 160 then reload = f end
     end
     T.ok(reload, "reload button exists, hidden until a change")
+end)
+
+T.test("core: settings open on WowDict's page; own window on the gamepad UI and in combat", function()
+    local opened, expanded
+    Settings = {
+        RegisterCanvasLayoutCategory = function(panel) return { panel = panel, ID = 7 } end,
+        RegisterAddOnCategory = function() end,
+    }
+    local entry = { SetExpanded = function(_, v) expanded = v end }
+    _G.SettingsPanel = {
+        Open = function() end,
+        GetCategoryList = function() return { GetCategory = function(_, id) return id == 7 and entry or nil end } end,
+        SelectCategory = function(_, e) opened = e end,
+    }
+    ns.Options.Register()
+    ns.Lookup.Open()
+    ns.Lookup.Frame().settingsButton:GetScript("OnClick")()
+    T.eq(opened, entry, "WowDict's category selected")
+    T.ok(expanded)
+    T.ok(not ns.Lookup.IsShown(), "dictionary window closes")
+    opened = nil
+    InputUtil = { IsGamepadUIEnabled = function() return true end }
+    ns.Options.Open()
+    InputUtil = nil
+    T.eq(opened, nil, "not on the gamepad UI")
+    T.ok(ns.Options.Window():IsShown(), "own window there")
+    T.ok(ns.Options.Window():GetHeight() <= UIParent:GetHeight() - 80, "window fits the screen (content scrolls)")
     ns.Options.Window():Hide()
+    local combat = InCombatLockdown
+    InCombatLockdown = function() return true end
+    ns.Options.Open()
+    InCombatLockdown = combat
+    T.eq(opened, nil, "not in combat")
+    T.ok(ns.Options.Window():IsShown())
+    ns.Options.Window():Hide()
+    Settings, _G.SettingsPanel = nil, nil
 end)
 
 local function textsSince(before)
@@ -266,6 +303,7 @@ T.test("core: Japanese translates general words and labels untranslated WoW term
     T.ok(not emerald:find(ns.T.WOW_UNTRANSLATED, 1, true), "no untranslated label next to a real meaning")
     T.contains(describe("The Emerald Dreamcatcher", 3), ns.T.WOW_UNTRANSLATED, "label when no word has a meaning")
     T.eq(ns.TooltipPanel.Collect({ "Wolves" })[1].zh, "n. オオカミ", "a translated WoW term keeps its definition")
+    T.eq(ns.TooltipPanel.Collect({ "Wolves" })[1].key, "wolf", "a resolved title is listed under its lemma")
     T.eq(ns.TooltipPanel.Collect({ "Worgs" })[1].zh, "n. ウォーグ", "recognition survives lemma resolution")
     T.eq(#ns.TooltipPanel.Collect({ "Work" }), 0, "plain general words are not WoW terms")
     local slay = ns.TooltipPanel.Collect({ "Slay Murlocs and Worgs at work" })
@@ -411,4 +449,204 @@ T.test("core: gamepad focus falls back to SmartNavigation selection", function()
     SmartNavigation = nil
     T.eq(text, "Accept quest")
     T.eq(title, "Focus")
+end)
+
+T.test("core: hovering a word for two seconds adds it to the word list", function()
+    fixture()
+    ns.db.wordList = {}
+    local WB = ns.Wordbook
+    local f = questText("Bring me wolves")
+    Stub.foci = { f }
+    Stub.keys.ALT = true
+    Stub.cursor = { 5, 795 } -- "Bring": not in the dictionary
+    Stub.Tick(0.5)
+    Stub.Tick(3)
+    T.eq(WB.Count(), 0, "unknown words are not added")
+    Stub.cursor = { 70, 795 } -- "wolves"
+    Stub.Tick(0.5)
+    Stub.Tick(1)
+    T.eq(WB.Has("wolf"), false, "not before two seconds")
+    local bar = ns.UI.Popup().bar
+    T.ok(bar:IsShown(), "dwell bar shown")
+    local partial = bar:GetWidth()
+    T.ok(partial > 1 and partial < ns.UI.Popup():GetWidth() - 8, "dwell bar fills")
+    Stub.Tick(1.2)
+    T.ok(WB.Has("wolf"), "added under its lemma")
+    T.eq(WB.Get("wolf").ctx, "Bring me wolves")
+    T.contains(Stub.chat[#Stub.chat], "Added to the word list: wolf")
+    T.contains(ns.UI.Popup().text:GetText(), ns.T.ADDED:format("wolf"), "popup says so")
+    T.eq(bar:GetWidth(), ns.UI.Popup():GetWidth() - 8, "full bar once added")
+    T.eq(WB.Get("wolf").n, 1, "first lookup counted")
+    local chats = #Stub.chat
+    Stub.keys.ALT = false
+    Stub.Tick(1)
+    Stub.keys.ALT = true
+    Stub.Tick(1)
+    Stub.Tick(1)
+    Stub.Tick(1.2)
+    T.eq(WB.Get("wolf").n, 2, "listed words count each lookup")
+    Stub.Tick(5)
+    T.eq(WB.Get("wolf").n, 2, "once per visit")
+    T.eq(#Stub.chat, chats, "no repeat message for listed words")
+    Stub.keys.ALT = false
+    Stub.Tick(1)
+    Stub.keys.ALT = true
+    Stub.Tick(1)
+    Stub.Tick(1.5)
+    Stub.cursor = { 60, 795 } -- still on "wolves"
+    Stub.Tick(1)
+    Stub.Tick(0.5)
+    T.eq(WB.Get("wolf").n, 2, "moving the mouse restarts the countdown")
+    Stub.Tick(1.6)
+    T.eq(WB.Get("wolf").n, 3)
+    Stub.keys.ALT = false
+    Stub.Tick(1)
+    f:Hide()
+end)
+
+T.test("core: a word that scrolls away under a still cursor is not added", function()
+    fixture()
+    ns.db.wordList = {}
+    local WB = ns.Wordbook
+    local f = questText("Bring me wolves")
+    local fs = f:GetRegions()
+    Stub.foci = { f }
+    Stub.keys.ALT = true
+    Stub.cursor = { 70, 795 } -- "wolves"
+    Stub.Tick(0.5)
+    -- The text moves before the next refresh; the cursor stays put.
+    fs:SetText("Bring me something else")
+    Stub.Tick(2.5)
+    T.eq(WB.Has("wolf"), false, "the word that left the cursor is not added")
+    fs:SetText("Bring me wolves")
+    Stub.Tick(0.5)
+    Stub.Tick(1)
+    T.eq(WB.Has("wolf"), false, "the countdown restarted")
+    Stub.Tick(1.2)
+    T.ok(WB.Has("wolf"))
+    Stub.keys.ALT = false
+    Stub.Tick(1)
+    f:Hide()
+end)
+
+T.test("core: word list tab, stars, removal and export", function()
+    fixture()
+    ns.db.wordList = {}
+    local WB = ns.Wordbook
+    local function keys() return table.concat((ns.Lookup.State()), ",") end
+    WB.Add("pelt", 'A "fine"\tpelt')
+    ns.Lookup.Open("wolf")
+    local f = ns.Lookup.Frame()
+    T.eq(f.rows[1].key, "wolf")
+    f.rows[1].star:GetScript("OnClick")()
+    T.ok(WB.Has("wolf"), "star adds the word")
+    f.tabs.book:GetScript("OnClick")()
+    T.eq(keys(), "wolf,pelt", "word list, most recent first")
+    WB.Add("thistle")
+    T.eq(keys(), "thistle,wolf,pelt", "open word list follows new words")
+    T.contains(WB.Export({ "pelt" }), '"pelt","[pelt]; n. 毛皮","A ""fine"" pelt"\n', "CSV quoting")
+    f.rows[1].star:GetScript("OnClick")()
+    T.eq(keys(), "wolf,pelt", "unstarring takes the word out")
+    f.remove:GetScript("OnClick")()
+    T.eq(keys(), "pelt", "remove drops the selected word")
+    T.eq(ns.Lookup.Export().text, '"pelt","[pelt]; n. 毛皮","A ""fine"" pelt"\n')
+    ns.Lookup.ExportFrame():Hide()
+    ns.Lookup.ShowTab("search")
+    ns.Lookup.Toggle()
+end)
+
+T.test("core: word list translates words hidden by difficulty", function()
+    T.fixture({ wo = "wolf\t1\twʊlf\tn. 狼\n" })
+    ns.ResetDict()
+    ns.SetPackLevel("T_general", 2)
+    T.eq(ns.Dict.Get("wolf"), nil, "hidden from hover lookups")
+    T.eq(ns.Wordbook.Translation("wolf"), "[wʊlf]; n. 狼")
+    T.eq(ns.Wordbook.Translation("murloc"), "鱼人", "WoW translations without an official name")
+    T.eq(ns.Dict.Get("wolf"), nil, "the filter still applies afterwards")
+    ns.SetPackLevel("T_general", 1)
+end)
+T.test("core: scroll bar hides when content fits; thumb follows size and position", function()
+    local parent = CreateFrame("Frame", nil, UIParent)
+    local child = CreateFrame("Frame", nil, parent)
+    child:SetSize(100, 1000)
+    local s = ns.UI.ScrollArea(parent, child)
+    s:SetSize(100, 400)
+    local track = s.thumb:GetParent()
+    track:SetHeight(400)
+    s.Sync()
+    T.ok(s.bar:IsShown(), "shown when content is taller")
+    T.eq(s.thumb:GetHeight(), 160, "thumb shows the visible share")
+    s.ScrollTo(600)
+    T.eq(s:GetVerticalScroll(), 600)
+    T.eq(s.thumb._point[5], -240, "thumb at the bottom")
+    s.ScrollTo(5000)
+    T.eq(s:GetVerticalScroll(), 600, "clamped")
+    s:GetScript("OnMouseWheel")(s, 1)
+    T.eq(s:GetVerticalScroll(), 560, "wheel scrolls up")
+    child:SetHeight(300)
+    s.Sync()
+    T.ok(not s.bar:IsShown(), "hidden when everything fits")
+    T.eq(s:GetVerticalScroll(), 0)
+end)
+T.test("core: a name found only as a whole line is added to the word list", function()
+    T.fixture({ sh = "shrine of the seven stars\t\tn. 七星殿\n" })
+    ns.ResetDict()
+    ns.db.wordList = {}
+    local f = questText("Shrine of the Seven Stars")
+    Stub.foci = { f }
+    Stub.keys.ALT = true
+    Stub.cursor = { 5, 795 } -- "Shrine"
+    Stub.Tick(0.5)
+    Stub.Tick(2.5)
+    T.ok(ns.Wordbook.Has("shrine of the seven stars"), "whole-line name added")
+    Stub.keys.ALT = false
+    Stub.Tick(1)
+    f:Hide()
+end)
+
+T.test("core: the word list keeps the whole sentence of wrapped text", function()
+    fixture()
+    ns.db.wordList = {}
+    local f = Stub.Place(Stub.New("Frame", "QuestWrapTest", UIParent), 0, 800, 100, 100)
+    local fs = f:CreateFontString()
+    fs:SetFont("x", 10, "")
+    fs:SetJustifyH("LEFT")
+    fs:SetJustifyV("TOP")
+    fs:SetWordWrap(true)
+    fs:SetText("Go now. The grey wolves hunt at night. Be careful!")
+    Stub.Place(fs, 0, 800, 100, 60)
+    Stub.foci = { f }
+    Stub.keys.ALT = true
+    Stub.cursor = { 10, 785 } -- "wolves", first word of the second row
+    Stub.Tick(0.5)
+    Stub.Tick(2.5)
+    T.ok(ns.Wordbook.Has("wolf"))
+    T.eq(ns.Wordbook.Get("wolf").ctx, "The grey wolves hunt at night.")
+    Stub.keys.ALT = false
+    Stub.Tick(1)
+    f:Hide()
+end)
+T.test("core: the word list saves the sentence around the word when it is added", function()
+    fixture()
+    ns.db.wordList = {}
+    local f = Stub.Place(Stub.New("Frame", "QuestWrapTest", UIParent), 0, 800, 100, 100)
+    local fs = f:CreateFontString()
+    fs:SetFont("x", 10, "")
+    fs:SetJustifyH("LEFT")
+    fs:SetJustifyV("TOP")
+    fs:SetWordWrap(true)
+    fs:SetText("Go now. The grey wolves hunt at night. Be careful!")
+    Stub.Place(fs, 0, 800, 100, 60)
+    Stub.foci = { f }
+    Stub.keys.ALT = true
+    Stub.cursor = { 10, 785 } -- "wolves", first word of the second row
+    Stub.Tick(0.5)
+    -- Only the row above changes; the hovered row stays the same.
+    fs:SetText("Go now, the grey wolves hunt at night. Be careful!")
+    Stub.Tick(2.5)
+    T.ok(ns.Wordbook.Has("wolf"))
+    T.eq(ns.Wordbook.Get("wolf").ctx, "Go now, the grey wolves hunt at night.")
+    Stub.keys.ALT = false
+    Stub.Tick(1)
+    f:Hide()
 end)

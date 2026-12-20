@@ -49,6 +49,7 @@ read_globals = {
     "UIParent",
     "WorldFrame",
     "issecretvalue",
+    "time",
 }
 
 files["WowDict/InGameTests.lua"] = {
@@ -62,6 +63,7 @@ files["ci/wow_stubs.lua"] = { allow_defined_top = true, globals = {
     "C_AddOns", "DEFAULT_CHAT_FRAME", "EventRegistry", "GetLocale", "UIParent", "WorldFrame",
 } }
 files["tests/**"] = {
-    globals = { "issecretvalue", "C_NamePlate", "InputUtil", "SmartNavigation", "GameTooltip", "Minimap" },
+    globals = { "issecretvalue", "C_NamePlate", "InputUtil", "SmartNavigation", "GameTooltip", "Minimap",
+        "Settings", "InCombatLockdown" },
     read_globals = { "Stub", "EventRegistry" },
 }

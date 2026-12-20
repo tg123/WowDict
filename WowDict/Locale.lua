@@ -53,6 +53,7 @@ local S = {}
 Locale.STRINGS = S
 
 S.enUS = {
+    FEEDBACK = "Feedback",
     RELOAD_NOW = "Reload UI now",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "WoW game data",
     NOT_FOUND = "Not in dictionary", COINED = "WoW word", LEARNED = "WoW", GLOSSARY = "WoW",
@@ -69,8 +70,14 @@ S.enUS = {
     OPT_PACKS = "Dictionaries", OPT_LEVEL = "Difficulty: level %d and up", OPT_SOURCES = "Text sources",
     SOURCE_NAMES = { tooltip = "Tooltips", quest = "Quest and gossip text", chat = "Chat",
                      nameplate = "Nameplates", ui = "Other UI text", reader = "Reader window" },
-    LOOKUP_TITLE = "WowDict dictionary", LOOKUP_HINT = "Type a word, or a translation to search backwards",
+    LOOKUP_HINT = "Type a word, or a translation to search backwards",
     NO_RESULTS = "No results",
+    WORDBOOK = "Word list", REMOVE = "Remove", LOOKED_UP = "Looked up %d times",
+    EXPORT = "Export", EXPORT_TITLE = "Export %d words",
+    TAB_SEARCH = "Search", FILTER_HINT = "Filter", CONTEXT = "Context",
+    ADDED = "Added to the word list: %s",
+    WORDBOOK_EMPTY = "Hover a word for two seconds, or click the star next to it, to add it here.",
+    EXPORT_HINT = "Press Ctrl+A then Ctrl+C to copy. Each line is word, translation and context as CSV.",
     OPT_MORE_PACKS = "More languages: search \"WowDict: Any\" in the CurseForge app or on "
         .. "curseforge.com, install the pack for your language, then restart the game.",
     NO_TARGET = "No language pack installed. Install a \"WowDict: Any → <language>\" pack to turn on word lookup.",
@@ -78,6 +85,7 @@ S.enUS = {
 }
 
 S.zhCN = {
+    FEEDBACK = "反馈",
     RELOAD_NOW = "立即重载界面",
     PACK_ROW = "%s → %s（%s）", WOW_DATA = "魔兽游戏数据",
     NOT_FOUND = "词典中未收录", COINED = "WoW 造词", LEARNED = "WoW 译名", GLOSSARY = "WoW",
@@ -94,14 +102,21 @@ S.zhCN = {
     OPT_PACKS = "已安装词典", OPT_LEVEL = "难度：%d 级及以上", OPT_SOURCES = "取词来源",
     SOURCE_NAMES = { tooltip = "提示框", quest = "任务与对话", chat = "聊天窗口",
                      nameplate = "姓名板", ui = "其他界面文字", reader = "阅读窗口" },
-    LOOKUP_TITLE = "WowDict 查词", LOOKUP_HINT = "输入单词，或输入译文反查",
+    LOOKUP_HINT = "输入单词，或输入译文反查",
     NO_RESULTS = "没有结果",
+    WORDBOOK = "生词本", REMOVE = "删除", LOOKED_UP = "查过 %d 次",
+    EXPORT = "导出", EXPORT_TITLE = "导出 %d 个单词",
+    TAB_SEARCH = "查词", FILTER_HINT = "筛选", CONTEXT = "上下文",
+    ADDED = "%s 已加入生词本",
+    WORDBOOK_EMPTY = "按住取词键在单词上停留两秒，或点击单词旁的星标，即可加入生词本。",
+    EXPORT_HINT = "按 Ctrl+A 全选、Ctrl+C 复制。每行依次是单词、释义、例句（CSV 格式）。",
     OPT_MORE_PACKS = "更多语言：在 CurseForge 客户端或 curseforge.com 搜索“WowDict: Any”，安装所需语言的语言包，然后重启游戏。",
     NO_TARGET = "未安装语言包。请安装“WowDict: Any → <语言>”语言包以开启取词。",
     OPT_GAMEPAD = "手柄：在 按键设置 > 插件 > WowDict 中绑定“固定文字”和“下一个/上一个单词”。",
 }
 
 S.zhTW = {
+    FEEDBACK = "意見回饋",
     RELOAD_NOW = "立即重新載入介面",
     PACK_ROW = "%s → %s（%s）", WOW_DATA = "魔獸遊戲資料",
     NOT_FOUND = "詞典中未收錄", COINED = "WoW 造詞", LEARNED = "WoW 譯名", GLOSSARY = "WoW",
@@ -118,14 +133,21 @@ S.zhTW = {
     OPT_PACKS = "已安裝詞典", OPT_LEVEL = "難度：%d 級以上", OPT_SOURCES = "取詞來源",
     SOURCE_NAMES = { tooltip = "提示框", quest = "任務與對話", chat = "聊天視窗",
                      nameplate = "名條", ui = "其他介面文字", reader = "閱讀視窗" },
-    LOOKUP_TITLE = "WowDict 查詞", LOOKUP_HINT = "輸入單字，或輸入譯文反查",
+    LOOKUP_HINT = "輸入單字，或輸入譯文反查",
     NO_RESULTS = "沒有結果",
+    WORDBOOK = "生字本", REMOVE = "刪除", LOOKED_UP = "查過 %d 次",
+    EXPORT = "匯出", EXPORT_TITLE = "匯出 %d 個單字",
+    TAB_SEARCH = "查詞", FILTER_HINT = "篩選", CONTEXT = "上下文",
+    ADDED = "%s 已加入生字本",
+    WORDBOOK_EMPTY = "按住取詞鍵在單字上停留兩秒，或點擊單字旁的星號，即可加入生字本。",
+    EXPORT_HINT = "按 Ctrl+A 全選、Ctrl+C 複製。每行依序是單字、釋義、例句（CSV 格式）。",
     OPT_MORE_PACKS = "更多語言：在 CurseForge 用戶端或 curseforge.com 搜尋「WowDict: Any」，安裝所需語言的語言包，然後重新啟動遊戲。",
     NO_TARGET = "未安裝語言包。請安裝「WowDict: Any → <語言>」語言包以開啟取詞。",
     OPT_GAMEPAD = "手把：在 按鍵設定 > 插件 > WowDict 中綁定「固定文字」和「下一個/上一個單字」。",
 }
 
 S.deDE = {
+    FEEDBACK = "Feedback",
     RELOAD_NOW = "Oberfläche neu laden",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "WoW-Spieldaten",
     NOT_FOUND = "Nicht im Wörterbuch", COINED = "WoW-Wort", LEARNED = "WoW", GLOSSARY = "WoW",
@@ -142,8 +164,14 @@ S.deDE = {
     OPT_PACKS = "Wörterbücher", OPT_LEVEL = "Schwierigkeit: ab Stufe %d", OPT_SOURCES = "Textquellen",
     SOURCE_NAMES = { tooltip = "Tooltips", quest = "Quest- und Gesprächstext", chat = "Chat",
                      nameplate = "Namensplaketten", ui = "Andere Oberflächentexte", reader = "Lesefenster" },
-    LOOKUP_TITLE = "WowDict-Wörterbuch", LOOKUP_HINT = "Wort eingeben oder Übersetzung rückwärts suchen",
+    LOOKUP_HINT = "Wort eingeben oder Übersetzung rückwärts suchen",
     NO_RESULTS = "Keine Treffer",
+    WORDBOOK = "Wortliste", REMOVE = "Entfernen", LOOKED_UP = "%d-mal nachgeschlagen",
+    EXPORT = "Exportieren", EXPORT_TITLE = "%d Wörter exportieren",
+    TAB_SEARCH = "Suche", FILTER_HINT = "Filtern", CONTEXT = "Kontext",
+    ADDED = "Zur Wortliste hinzugefügt: %s",
+    WORDBOOK_EMPTY = "Verweile zwei Sekunden auf einem Wort oder klicke auf den Stern daneben, um es hier hinzuzufügen.",
+    EXPORT_HINT = "Strg+A und Strg+C drücken zum Kopieren. Jede Zeile enthält Wort, Übersetzung und Kontext im CSV-Format.",
     OPT_MORE_PACKS = "Weitere Sprachen: Suche in der CurseForge-App oder auf curseforge.com nach „WowDict: "
         .. "Any“, installiere das Paket deiner Sprache und starte das Spiel neu.",
     NO_TARGET = "Kein Sprachpaket installiert. Installiere ein „WowDict: Any → <Sprache>“-Paket, um die Wortsuche zu aktivieren.",
@@ -151,6 +179,7 @@ S.deDE = {
 }
 
 S.frFR = {
+    FEEDBACK = "Commentaires",
     RELOAD_NOW = "Recharger l'interface",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "données du jeu WoW",
     NOT_FOUND = "Absent du dictionnaire", COINED = "Mot de WoW", LEARNED = "WoW", GLOSSARY = "WoW",
@@ -167,8 +196,14 @@ S.frFR = {
     OPT_PACKS = "Dictionnaires", OPT_LEVEL = "Difficulté : niveau %d et plus", OPT_SOURCES = "Sources de texte",
     SOURCE_NAMES = { tooltip = "Infobulles", quest = "Quêtes et dialogues", chat = "Discussion",
                      nameplate = "Barres de nom", ui = "Autres textes de l'interface", reader = "Fenêtre de lecture" },
-    LOOKUP_TITLE = "Dictionnaire WowDict", LOOKUP_HINT = "Saisissez un mot, ou une traduction pour chercher à l'envers",
+    LOOKUP_HINT = "Saisissez un mot, ou une traduction pour chercher à l'envers",
     NO_RESULTS = "Aucun résultat",
+    WORDBOOK = "Liste de mots", REMOVE = "Retirer", LOOKED_UP = "Recherché %d fois",
+    EXPORT = "Exporter", EXPORT_TITLE = "Exporter %d mots",
+    TAB_SEARCH = "Recherche", FILTER_HINT = "Filtrer", CONTEXT = "Contexte",
+    ADDED = "Ajouté à la liste de mots : %s",
+    WORDBOOK_EMPTY = "Survolez un mot pendant deux secondes, ou cliquez sur l'étoile à côté, pour l'ajouter ici.",
+    EXPORT_HINT = "Appuyez sur Ctrl+A puis Ctrl+C pour copier. Chaque ligne contient le mot, la traduction et le contexte au format CSV.",
     OPT_MORE_PACKS = "Plus de langues : cherchez « WowDict: Any » dans l'application CurseForge ou sur "
         .. "curseforge.com, installez le pack de votre langue, puis redémarrez le jeu.",
     NO_TARGET = "Aucun pack de langue installé. Installez un pack « WowDict: Any → <langue> » pour activer la recherche de mots.",
@@ -176,6 +211,7 @@ S.frFR = {
 }
 
 S.esES = {
+    FEEDBACK = "Comentarios",
     RELOAD_NOW = "Recargar interfaz",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "datos del juego WoW",
     NOT_FOUND = "No está en el diccionario", COINED = "Palabra de WoW", LEARNED = "WoW", GLOSSARY = "WoW",
@@ -192,8 +228,14 @@ S.esES = {
     OPT_PACKS = "Diccionarios", OPT_LEVEL = "Dificultad: nivel %d o más", OPT_SOURCES = "Fuentes de texto",
     SOURCE_NAMES = { tooltip = "Tooltips", quest = "Misiones y diálogos", chat = "Chat",
                      nameplate = "Placas de nombre", ui = "Otros textos de la interfaz", reader = "Ventana de lectura" },
-    LOOKUP_TITLE = "Diccionario WowDict", LOOKUP_HINT = "Escribe una palabra, o una traducción para buscar al revés",
+    LOOKUP_HINT = "Escribe una palabra, o una traducción para buscar al revés",
     NO_RESULTS = "Sin resultados",
+    WORDBOOK = "Lista de palabras", REMOVE = "Quitar", LOOKED_UP = "Buscada %d veces",
+    EXPORT = "Exportar", EXPORT_TITLE = "Exportar %d palabras",
+    TAB_SEARCH = "Buscar", FILTER_HINT = "Filtrar", CONTEXT = "Contexto",
+    ADDED = "Añadida a la lista de palabras: %s",
+    WORDBOOK_EMPTY = "Detente dos segundos sobre una palabra, o haz clic en la estrella junto a ella, para añadirla aquí.",
+    EXPORT_HINT = "Pulsa Ctrl+A y luego Ctrl+C para copiar. Cada línea contiene palabra, traducción y contexto en formato CSV.",
     OPT_MORE_PACKS = "Más idiomas: busca «WowDict: Any» en la aplicación de CurseForge o en "
         .. "curseforge.com, instala el paquete de tu idioma y reinicia el juego.",
     NO_TARGET = "No hay ningún paquete de idioma instalado. Instala un paquete «WowDict: "
@@ -203,6 +245,7 @@ S.esES = {
 S.esMX = S.esES
 
 S.itIT = {
+    FEEDBACK = "Feedback",
     RELOAD_NOW = "Ricarica l'interfaccia",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "dati di gioco WoW",
     NOT_FOUND = "Non presente nel dizionario", COINED = "Parola di WoW", LEARNED = "WoW", GLOSSARY = "WoW",
@@ -219,8 +262,14 @@ S.itIT = {
     OPT_PACKS = "Dizionari", OPT_LEVEL = "Difficoltà: livello %d e superiori", OPT_SOURCES = "Fonti di testo",
     SOURCE_NAMES = { tooltip = "Tooltip", quest = "Missioni e dialoghi", chat = "Chat",
                      nameplate = "Barre del nome", ui = "Altri testi dell'interfaccia", reader = "Finestra di lettura" },
-    LOOKUP_TITLE = "Dizionario WowDict", LOOKUP_HINT = "Scrivi una parola, o una traduzione per cercare al contrario",
+    LOOKUP_HINT = "Scrivi una parola, o una traduzione per cercare al contrario",
     NO_RESULTS = "Nessun risultato",
+    WORDBOOK = "Elenco parole", REMOVE = "Rimuovi", LOOKED_UP = "Cercata %d volte",
+    EXPORT = "Esporta", EXPORT_TITLE = "Esporta %d parole",
+    TAB_SEARCH = "Cerca", FILTER_HINT = "Filtra", CONTEXT = "Contesto",
+    ADDED = "Aggiunta all'elenco parole: %s",
+    WORDBOOK_EMPTY = "Soffermati due secondi su una parola, o fai clic sulla stella accanto, per aggiungerla qui.",
+    EXPORT_HINT = "Premi Ctrl+A e poi Ctrl+C per copiare. Ogni riga contiene parola, traduzione e contesto in formato CSV.",
     OPT_MORE_PACKS = "Altre lingue: cerca «WowDict: Any» nell'app CurseForge o su curseforge.com, "
         .. "installa il pacchetto della tua lingua e riavvia il gioco.",
     NO_TARGET = "Nessun pacchetto lingua installato. Installa un pacchetto «WowDict: Any → <lingua>» per attivare la ricerca delle parole.",
@@ -228,6 +277,7 @@ S.itIT = {
 }
 
 S.ptBR = {
+    FEEDBACK = "Feedback",
     RELOAD_NOW = "Recarregar interface",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "dados do jogo WoW",
     NOT_FOUND = "Não está no dicionário", COINED = "Palavra de WoW", LEARNED = "WoW", GLOSSARY = "WoW",
@@ -244,8 +294,14 @@ S.ptBR = {
     OPT_PACKS = "Dicionários", OPT_LEVEL = "Dificuldade: nível %d ou mais", OPT_SOURCES = "Fontes de texto",
     SOURCE_NAMES = { tooltip = "Dicas", quest = "Missões e diálogos", chat = "Bate-papo",
                      nameplate = "Placas de nome", ui = "Outros textos da interface", reader = "Janela de leitura" },
-    LOOKUP_TITLE = "Dicionário WowDict", LOOKUP_HINT = "Digite uma palavra, ou uma tradução para buscar ao contrário",
+    LOOKUP_HINT = "Digite uma palavra, ou uma tradução para buscar ao contrário",
     NO_RESULTS = "Nenhum resultado",
+    WORDBOOK = "Lista de palavras", REMOVE = "Remover", LOOKED_UP = "Consultada %d vezes",
+    EXPORT = "Exportar", EXPORT_TITLE = "Exportar %d palavras",
+    TAB_SEARCH = "Buscar", FILTER_HINT = "Filtrar", CONTEXT = "Contexto",
+    ADDED = "Adicionada à lista de palavras: %s",
+    WORDBOOK_EMPTY = "Pare o cursor sobre uma palavra por dois segundos, ou clique na estrela ao lado, para adicioná-la aqui.",
+    EXPORT_HINT = "Pressione Ctrl+A e depois Ctrl+C para copiar. Cada linha contém palavra, tradução e contexto em formato CSV.",
     OPT_MORE_PACKS = "Mais idiomas: procure \"WowDict: Any\" no app do CurseForge ou em "
         .. "curseforge.com, instale o pacote do seu idioma e reinicie o jogo.",
     NO_TARGET = "Nenhum pacote de idioma instalado. Instale um pacote \"WowDict: Any → <idioma>\" para ativar a consulta de palavras.",
@@ -253,6 +309,7 @@ S.ptBR = {
 }
 
 S.ruRU = {
+    FEEDBACK = "Отзывы",
     RELOAD_NOW = "Перезагрузить интерфейс",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "игровые данные WoW",
     NOT_FOUND = "Нет в словаре", COINED = "Слово WoW", LEARNED = "WoW", GLOSSARY = "WoW",
@@ -269,8 +326,14 @@ S.ruRU = {
     OPT_PACKS = "Словари", OPT_LEVEL = "Сложность: уровень %d и выше", OPT_SOURCES = "Источники текста",
     SOURCE_NAMES = { tooltip = "Подсказки", quest = "Задания и диалоги", chat = "Чат",
                      nameplate = "Индикаторы здоровья", ui = "Прочий текст интерфейса", reader = "Окно чтения" },
-    LOOKUP_TITLE = "Словарь WowDict", LOOKUP_HINT = "Введите слово или перевод для обратного поиска",
+    LOOKUP_HINT = "Введите слово или перевод для обратного поиска",
     NO_RESULTS = "Ничего не найдено",
+    WORDBOOK = "Список слов", REMOVE = "Удалить", LOOKED_UP = "Найдено %d раз",
+    EXPORT = "Экспорт", EXPORT_TITLE = "Экспорт слов: %d",
+    TAB_SEARCH = "Поиск", FILTER_HINT = "Фильтр", CONTEXT = "Контекст",
+    ADDED = "Добавлено в список слов: %s",
+    WORDBOOK_EMPTY = "Задержите курсор на слове две секунды или нажмите на звезду рядом с ним, чтобы добавить его сюда.",
+    EXPORT_HINT = "Нажмите Ctrl+A, затем Ctrl+C, чтобы скопировать. Каждая строка содержит слово, перевод и контекст в формате CSV.",
     OPT_MORE_PACKS = "Другие языки: найдите «WowDict: Any» в приложении CurseForge или на "
         .. "curseforge.com, установите пакет нужного языка и перезапустите игру.",
     NO_TARGET = "Языковой пакет не установлен. Установите пакет «WowDict: Any → <язык>», чтобы включить поиск слов.",
@@ -278,6 +341,7 @@ S.ruRU = {
 }
 
 S.koKR = {
+    FEEDBACK = "피드백",
     RELOAD_NOW = "UI 다시 불러오기",
     PACK_ROW = "%s → %s (%s)", WOW_DATA = "WoW 게임 데이터",
     NOT_FOUND = "사전에 없음", COINED = "WoW 고유어", LEARNED = "WoW", GLOSSARY = "WoW",
@@ -294,14 +358,21 @@ S.koKR = {
     OPT_PACKS = "사전", OPT_LEVEL = "난이도: %d 이상", OPT_SOURCES = "텍스트 출처",
     SOURCE_NAMES = { tooltip = "툴팁", quest = "퀘스트 및 대화", chat = "대화창",
                      nameplate = "이름표", ui = "기타 인터페이스 텍스트", reader = "읽기 창" },
-    LOOKUP_TITLE = "WowDict 사전", LOOKUP_HINT = "단어를 입력하거나, 번역어로 역검색",
+    LOOKUP_HINT = "단어를 입력하거나, 번역어로 역검색",
     NO_RESULTS = "결과 없음",
+    WORDBOOK = "단어장", REMOVE = "삭제", LOOKED_UP = "%d번 찾아봄",
+    EXPORT = "내보내기", EXPORT_TITLE = "단어 %d개 내보내기",
+    TAB_SEARCH = "검색", FILTER_HINT = "필터", CONTEXT = "문맥",
+    ADDED = "단어장에 추가됨: %s",
+    WORDBOOK_EMPTY = "단어 위에 2초 동안 마우스를 올려 두거나 옆의 별을 누르면 여기에 추가됩니다.",
+    EXPORT_HINT = "Ctrl+A, Ctrl+C를 눌러 복사하세요. 각 줄은 단어, 번역, 문맥이 CSV 형식으로 들어 있습니다.",
     OPT_MORE_PACKS = "다른 언어: CurseForge 앱이나 curseforge.com에서 \"WowDict: Any\"를 검색해 원하는 언어 팩을 설치한 뒤 게임을 다시 시작하세요.",
     NO_TARGET = "설치된 언어 팩이 없습니다. 단어 조회를 켜려면 \"WowDict: Any → <언어>\" 팩을 설치하세요.",
     OPT_GAMEPAD = "게임패드: 단축키 설정 > 애드온 > WowDict에서 \"고정\"과 \"읽기: 다음/이전 단어\"를 지정하세요.",
 }
 
 S.jaJP = {
+    FEEDBACK = "フィードバック",
     RELOAD_NOW = "今すぐUIを再読み込み",
     PACK_ROW = "%s → %s（%s）", WOW_DATA = "WoWのゲームデータ",
     NOT_FOUND = "辞書にありません", COINED = "WoW独自の単語", LEARNED = "WoW", GLOSSARY = "WoW",
@@ -318,8 +389,14 @@ S.jaJP = {
     OPT_PACKS = "辞書", OPT_LEVEL = "難易度：レベル%d以上", OPT_SOURCES = "検索対象のテキスト",
     SOURCE_NAMES = { tooltip = "ツールチップ", quest = "クエストと会話", chat = "チャット",
                      nameplate = "ネームプレート", ui = "その他のUIテキスト", reader = "リーダーウィンドウ" },
-    LOOKUP_TITLE = "WowDict 辞書", LOOKUP_HINT = "単語を入力、または訳語から逆引き",
+    LOOKUP_HINT = "単語を入力、または訳語から逆引き",
     NO_RESULTS = "該当する単語がありません",
+    WORDBOOK = "単語帳", REMOVE = "削除", LOOKED_UP = "%d回検索",
+    EXPORT = "エクスポート", EXPORT_TITLE = "%d語をエクスポート",
+    TAB_SEARCH = "検索", FILTER_HINT = "絞り込み", CONTEXT = "文脈",
+    ADDED = "単語帳に追加：%s",
+    WORDBOOK_EMPTY = "単語に2秒カーソルを合わせるか、横の星をクリックするとここに追加されます。",
+    EXPORT_HINT = "Ctrl+A、Ctrl+Cでコピーしてください。各行は単語・訳・例文のCSV形式です。",
     OPT_MORE_PACKS = "他の言語：CurseForgeアプリまたはcurseforge.comで「WowDict: Any」を検索し、"
         .. "必要な言語パックをインストールしてからゲームを再起動してください。",
     NO_TARGET = "言語パックがありません。単語検索を使うには「WowDict: Any → <言語>」をインストールしてください。",
