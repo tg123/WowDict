@@ -12,6 +12,7 @@ One package runs on every current client: Retail, WoW Forever (including its gam
 - **WoW names**: official names of items, spells, NPCs, zones and factions in every client language, taken from the game's own data. For example, Stormwind City → 暴风城 / Sturmwind / Ventormenta. Words that only exist in WoW are learned from those names (Nightsaber → 夜刃豹) and tagged as WoW coinages.
 - **WoW slang**: a hand-written glossary of player jargon in every client language. It covers roles, pulls, loot rules, boosting, gold raids and PvP. For example, boost → 代练 / 쩔 / буст, and pug → 野团 / 공팟 / рандом.
 - **Dictionary window** (minimap button or `/wd`): suggestions as you type, the full entry beside the list, and reverse search from the translation language back to the game's language.
+- **Word list and Anki export**: words you hover for about a second are collected automatically with the sentence they appeared in. Star words in the dictionary window, then export them to Anki as an import file (front, back, context).
 - **Tooltip panel**: a small panel beside tooltips lists the WoW names and WoW-only words they contain, with no hovering needed. It also works with the gamepad.
 - Lookup order and word forms:
   - Phrases ("look forward to") and whole names ("Thunder Bluff") are matched before single words.

@@ -412,3 +412,59 @@ T.test("core: gamepad focus falls back to SmartNavigation selection", function()
     T.eq(text, "Accept quest")
     T.eq(title, "Focus")
 end)
+
+T.test("core: words hovered for a second go to the word list", function()
+    fixture()
+    ns.db.wordbook = {}
+    local WB = ns.Wordbook
+    local f = questText("Bring me wolves")
+    Stub.foci = { f }
+    Stub.keys.ALT = true
+    Stub.cursor = { 5, 795 } -- "Bring": not in the dictionary
+    Stub.Tick(0.5)
+    Stub.Tick(1)
+    T.eq(WB.Count(), 0, "unknown words are not collected")
+    Stub.cursor = { 70, 795 } -- "wolves"
+    Stub.Tick(0.5)
+    Stub.Tick(0.4)
+    T.eq(WB.Get("wolf"), nil, "passing over a word does not count")
+    Stub.Tick(0.7)
+    T.eq(WB.Get("wolf").n, 1, "counted under its lemma")
+    T.eq(WB.Get("wolf").ctx, "Bring me wolves")
+    Stub.Tick(5)
+    T.eq(WB.Get("wolf").n, 1, "counted once per visit")
+    Stub.keys.ALT = false
+    Stub.Tick(1)
+    Stub.keys.ALT = true
+    Stub.Tick(1)
+    Stub.Tick(1)
+    T.eq(WB.Get("wolf").n, 2, "counted again on the next visit")
+    Stub.keys.ALT = false
+    Stub.Tick(1)
+    f:Hide()
+end)
+
+T.test("core: word list stars, view, removal and Anki export", function()
+    fixture()
+    ns.db.wordbook = {}
+    local WB = ns.Wordbook
+    WB.Record("pelt", "A <fine>\tpelt")
+    ns.Lookup.Open("wolf")
+    local f = ns.Lookup.Frame()
+    T.eq(f.rows[1].key, "wolf")
+    f.rows[1].star:GetScript("OnClick")()
+    T.ok(WB.IsStarred("wolf"), "star adds the word")
+    f.bookButton:GetScript("OnClick")()
+    T.eq(table.concat((ns.Lookup.State()), ","), "wolf,pelt", "word list, starred first")
+    local keys = WB.ExportKeys()
+    T.eq(table.concat(keys, ","), "wolf", "only starred words are exported")
+    local text = ns.Lookup.Export().text
+    T.contains(text, "#separator:tab\n#html:true\n")
+    T.contains(text, "\nwolf\t[wʊlf]<br>n. 狼\t\n")
+    WB.SetStarred("wolf", false)
+    T.contains(WB.Export(), "\npelt\t[pelt]<br>n. 毛皮\tA &lt;fine&gt; pelt\n", "all words when none is starred")
+    f.remove:GetScript("OnClick")()
+    T.eq(table.concat((ns.Lookup.State()), ","), "pelt", "remove drops the selected word")
+    ns.Lookup.ExportFrame():Hide()
+    ns.Lookup.Toggle()
+end)

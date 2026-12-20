@@ -49,6 +49,7 @@ read_globals = {
     "UIParent",
     "WorldFrame",
     "issecretvalue",
+    "time",
 }
 
 files["WowDict/InGameTests.lua"] = {

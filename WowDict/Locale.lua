@@ -71,6 +71,11 @@ S.enUS = {
                      nameplate = "Nameplates", ui = "Other UI text", reader = "Reader window" },
     LOOKUP_TITLE = "WowDict dictionary", LOOKUP_HINT = "Type a word, or a translation to search backwards",
     NO_RESULTS = "No results",
+    WORDBOOK = "Word list", REMOVE = "Remove", LOOKED_UP = "Looked up %d times",
+    WORDBOOK_EMPTY = "Words you hover for a second are collected here. Click the star next to a word to mark it for learning.",
+    EXPORT = "Export to Anki", EXPORT_TITLE = "Export %d words to Anki",
+    EXPORT_HINT = "Press Ctrl+A then Ctrl+C, paste into a .txt file, then import it in Anki (File > Import). Starred words are exported, "
+        .. "or all words when none is starred.",
     OPT_MORE_PACKS = "More languages: search \"WowDict: Any\" in the CurseForge app or on "
         .. "curseforge.com, install the pack for your language, then restart the game.",
     NO_TARGET = "No language pack installed. Install a \"WowDict: Any → <language>\" pack to turn on word lookup.",
@@ -96,6 +101,10 @@ S.zhCN = {
                      nameplate = "姓名板", ui = "其他界面文字", reader = "阅读窗口" },
     LOOKUP_TITLE = "WowDict 查词", LOOKUP_HINT = "输入单词，或输入译文反查",
     NO_RESULTS = "没有结果",
+    WORDBOOK = "生词本", REMOVE = "删除", LOOKED_UP = "查过 %d 次",
+    WORDBOOK_EMPTY = "按住取词键停留约一秒的单词会自动收录到这里。点击单词旁的星标，标记要背的词。",
+    EXPORT = "导出到 Anki", EXPORT_TITLE = "导出 %d 个单词到 Anki",
+    EXPORT_HINT = "按 Ctrl+A 全选、Ctrl+C 复制，粘贴到 .txt 文件，再在 Anki 中导入（文件 > 导入）。只导出带星标的单词；没有星标时导出全部。",
     OPT_MORE_PACKS = "更多语言：在 CurseForge 客户端或 curseforge.com 搜索“WowDict: Any”，安装所需语言的语言包，然后重启游戏。",
     NO_TARGET = "未安装语言包。请安装“WowDict: Any → <语言>”语言包以开启取词。",
     OPT_GAMEPAD = "手柄：在 按键设置 > 插件 > WowDict 中绑定“固定文字”和“下一个/上一个单词”。",
@@ -120,6 +129,10 @@ S.zhTW = {
                      nameplate = "名條", ui = "其他介面文字", reader = "閱讀視窗" },
     LOOKUP_TITLE = "WowDict 查詞", LOOKUP_HINT = "輸入單字，或輸入譯文反查",
     NO_RESULTS = "沒有結果",
+    WORDBOOK = "生字本", REMOVE = "刪除", LOOKED_UP = "查過 %d 次",
+    WORDBOOK_EMPTY = "按住取詞鍵停留約一秒的單字會自動收錄到這裡。點擊單字旁的星號，標記要背的字。",
+    EXPORT = "匯出到 Anki", EXPORT_TITLE = "匯出 %d 個單字到 Anki",
+    EXPORT_HINT = "按 Ctrl+A 全選、Ctrl+C 複製，貼到 .txt 檔案，再在 Anki 中匯入（檔案 > 匯入）。只匯出有星號的單字；沒有星號時匯出全部。",
     OPT_MORE_PACKS = "更多語言：在 CurseForge 用戶端或 curseforge.com 搜尋「WowDict: Any」，安裝所需語言的語言包，然後重新啟動遊戲。",
     NO_TARGET = "未安裝語言包。請安裝「WowDict: Any → <語言>」語言包以開啟取詞。",
     OPT_GAMEPAD = "手把：在 按鍵設定 > 插件 > WowDict 中綁定「固定文字」和「下一個/上一個單字」。",
@@ -144,6 +157,12 @@ S.deDE = {
                      nameplate = "Namensplaketten", ui = "Andere Oberflächentexte", reader = "Lesefenster" },
     LOOKUP_TITLE = "WowDict-Wörterbuch", LOOKUP_HINT = "Wort eingeben oder Übersetzung rückwärts suchen",
     NO_RESULTS = "Keine Treffer",
+    WORDBOOK = "Wortliste", REMOVE = "Entfernen", LOOKED_UP = "%d-mal nachgeschlagen",
+    WORDBOOK_EMPTY = "Wörter, über denen du etwa eine Sekunde verweilst, werden hier gesammelt. Klicke auf den Stern neben einem Wort, "
+        .. "um es zum Lernen zu markieren.",
+    EXPORT = "Nach Anki exportieren", EXPORT_TITLE = "%d Wörter nach Anki exportieren",
+    EXPORT_HINT = "Strg+A und Strg+C drücken, in eine .txt-Datei einfügen und in Anki importieren (Datei > Importieren). Exportiert "
+        .. "werden markierte Wörter, ohne Markierung alle.",
     OPT_MORE_PACKS = "Weitere Sprachen: Suche in der CurseForge-App oder auf curseforge.com nach „WowDict: "
         .. "Any“, installiere das Paket deiner Sprache und starte das Spiel neu.",
     NO_TARGET = "Kein Sprachpaket installiert. Installiere ein „WowDict: Any → <Sprache>“-Paket, um die Wortsuche zu aktivieren.",
@@ -169,6 +188,12 @@ S.frFR = {
                      nameplate = "Barres de nom", ui = "Autres textes de l'interface", reader = "Fenêtre de lecture" },
     LOOKUP_TITLE = "Dictionnaire WowDict", LOOKUP_HINT = "Saisissez un mot, ou une traduction pour chercher à l'envers",
     NO_RESULTS = "Aucun résultat",
+    WORDBOOK = "Liste de mots", REMOVE = "Retirer", LOOKED_UP = "Recherché %d fois",
+    WORDBOOK_EMPTY = "Les mots survolés pendant une seconde sont rassemblés ici. Cliquez sur l'étoile à côté d'un mot pour le marquer à "
+        .. "apprendre.",
+    EXPORT = "Exporter vers Anki", EXPORT_TITLE = "Exporter %d mots vers Anki",
+    EXPORT_HINT = "Appuyez sur Ctrl+A puis Ctrl+C, collez dans un fichier .txt, puis importez-le dans Anki (Fichier > Importer). Les "
+        .. "mots marqués d'une étoile sont exportés, ou tous s'il n'y en a aucun.",
     OPT_MORE_PACKS = "Plus de langues : cherchez « WowDict: Any » dans l'application CurseForge ou sur "
         .. "curseforge.com, installez le pack de votre langue, puis redémarrez le jeu.",
     NO_TARGET = "Aucun pack de langue installé. Installez un pack « WowDict: Any → <langue> » pour activer la recherche de mots.",
@@ -194,6 +219,12 @@ S.esES = {
                      nameplate = "Placas de nombre", ui = "Otros textos de la interfaz", reader = "Ventana de lectura" },
     LOOKUP_TITLE = "Diccionario WowDict", LOOKUP_HINT = "Escribe una palabra, o una traducción para buscar al revés",
     NO_RESULTS = "Sin resultados",
+    WORDBOOK = "Lista de palabras", REMOVE = "Quitar", LOOKED_UP = "Buscada %d veces",
+    WORDBOOK_EMPTY = "Las palabras sobre las que te detienes un segundo se guardan aquí. Haz clic en la estrella junto a una palabra "
+        .. "para marcarla para estudiar.",
+    EXPORT = "Exportar a Anki", EXPORT_TITLE = "Exportar %d palabras a Anki",
+    EXPORT_HINT = "Pulsa Ctrl+A y luego Ctrl+C, pega en un archivo .txt e impórtalo en Anki (Archivo > Importar). Se exportan las "
+        .. "palabras con estrella, o todas si no hay ninguna.",
     OPT_MORE_PACKS = "Más idiomas: busca «WowDict: Any» en la aplicación de CurseForge o en "
         .. "curseforge.com, instala el paquete de tu idioma y reinicia el juego.",
     NO_TARGET = "No hay ningún paquete de idioma instalado. Instala un paquete «WowDict: "
@@ -221,6 +252,12 @@ S.itIT = {
                      nameplate = "Barre del nome", ui = "Altri testi dell'interfaccia", reader = "Finestra di lettura" },
     LOOKUP_TITLE = "Dizionario WowDict", LOOKUP_HINT = "Scrivi una parola, o una traduzione per cercare al contrario",
     NO_RESULTS = "Nessun risultato",
+    WORDBOOK = "Elenco parole", REMOVE = "Rimuovi", LOOKED_UP = "Cercata %d volte",
+    WORDBOOK_EMPTY = "Le parole su cui ti soffermi per un secondo vengono raccolte qui. Fai clic sulla stella accanto a una parola per "
+        .. "segnarla da studiare.",
+    EXPORT = "Esporta in Anki", EXPORT_TITLE = "Esporta %d parole in Anki",
+    EXPORT_HINT = "Premi Ctrl+A e poi Ctrl+C, incolla in un file .txt e importalo in Anki (File > Importa). Vengono esportate le parole "
+        .. "con la stella, o tutte se non ce n'è nessuna.",
     OPT_MORE_PACKS = "Altre lingue: cerca «WowDict: Any» nell'app CurseForge o su curseforge.com, "
         .. "installa il pacchetto della tua lingua e riavvia il gioco.",
     NO_TARGET = "Nessun pacchetto lingua installato. Installa un pacchetto «WowDict: Any → <lingua>» per attivare la ricerca delle parole.",
@@ -246,6 +283,12 @@ S.ptBR = {
                      nameplate = "Placas de nome", ui = "Outros textos da interface", reader = "Janela de leitura" },
     LOOKUP_TITLE = "Dicionário WowDict", LOOKUP_HINT = "Digite uma palavra, ou uma tradução para buscar ao contrário",
     NO_RESULTS = "Nenhum resultado",
+    WORDBOOK = "Lista de palavras", REMOVE = "Remover", LOOKED_UP = "Consultada %d vezes",
+    WORDBOOK_EMPTY = "As palavras em que você para o cursor por um segundo são reunidas aqui. Clique na estrela ao lado de uma palavra "
+        .. "para marcá-la para estudar.",
+    EXPORT = "Exportar para o Anki", EXPORT_TITLE = "Exportar %d palavras para o Anki",
+    EXPORT_HINT = "Pressione Ctrl+A e depois Ctrl+C, cole em um arquivo .txt e importe-o no Anki (Arquivo > Importar). São exportadas as "
+        .. "palavras com estrela, ou todas se não houver nenhuma.",
     OPT_MORE_PACKS = "Mais idiomas: procure \"WowDict: Any\" no app do CurseForge ou em "
         .. "curseforge.com, instale o pacote do seu idioma e reinicie o jogo.",
     NO_TARGET = "Nenhum pacote de idioma instalado. Instale um pacote \"WowDict: Any → <idioma>\" para ativar a consulta de palavras.",
@@ -271,6 +314,12 @@ S.ruRU = {
                      nameplate = "Индикаторы здоровья", ui = "Прочий текст интерфейса", reader = "Окно чтения" },
     LOOKUP_TITLE = "Словарь WowDict", LOOKUP_HINT = "Введите слово или перевод для обратного поиска",
     NO_RESULTS = "Ничего не найдено",
+    WORDBOOK = "Список слов", REMOVE = "Удалить", LOOKED_UP = "Найдено %d раз",
+    WORDBOOK_EMPTY = "Сюда попадают слова, на которых курсор задержался примерно на секунду. Нажмите на звезду рядом со словом, чтобы "
+        .. "отметить его для изучения.",
+    EXPORT = "Экспорт в Anki", EXPORT_TITLE = "Экспорт %d слов в Anki",
+    EXPORT_HINT = "Нажмите Ctrl+A, затем Ctrl+C, вставьте в файл .txt и импортируйте его в Anki (Файл > Импорт). Экспортируются "
+        .. "отмеченные звездой слова, а если таких нет, то все.",
     OPT_MORE_PACKS = "Другие языки: найдите «WowDict: Any» в приложении CurseForge или на "
         .. "curseforge.com, установите пакет нужного языка и перезапустите игру.",
     NO_TARGET = "Языковой пакет не установлен. Установите пакет «WowDict: Any → <язык>», чтобы включить поиск слов.",
@@ -296,6 +345,10 @@ S.koKR = {
                      nameplate = "이름표", ui = "기타 인터페이스 텍스트", reader = "읽기 창" },
     LOOKUP_TITLE = "WowDict 사전", LOOKUP_HINT = "단어를 입력하거나, 번역어로 역검색",
     NO_RESULTS = "결과 없음",
+    WORDBOOK = "단어장", REMOVE = "삭제", LOOKED_UP = "%d번 찾아봄",
+    WORDBOOK_EMPTY = "약 1초 동안 마우스를 올려 둔 단어가 여기에 모입니다. 단어 옆의 별을 눌러 외울 단어로 표시하세요.",
+    EXPORT = "Anki로 내보내기", EXPORT_TITLE = "단어 %d개를 Anki로 내보내기",
+    EXPORT_HINT = "Ctrl+A, Ctrl+C를 누른 뒤 .txt 파일에 붙여 넣고 Anki에서 가져오세요(파일 > 가져오기). 별표한 단어만 내보내며, 별표가 없으면 모든 단어를 내보냅니다.",
     OPT_MORE_PACKS = "다른 언어: CurseForge 앱이나 curseforge.com에서 \"WowDict: Any\"를 검색해 원하는 언어 팩을 설치한 뒤 게임을 다시 시작하세요.",
     NO_TARGET = "설치된 언어 팩이 없습니다. 단어 조회를 켜려면 \"WowDict: Any → <언어>\" 팩을 설치하세요.",
     OPT_GAMEPAD = "게임패드: 단축키 설정 > 애드온 > WowDict에서 \"고정\"과 \"읽기: 다음/이전 단어\"를 지정하세요.",
@@ -320,6 +373,10 @@ S.jaJP = {
                      nameplate = "ネームプレート", ui = "その他のUIテキスト", reader = "リーダーウィンドウ" },
     LOOKUP_TITLE = "WowDict 辞書", LOOKUP_HINT = "単語を入力、または訳語から逆引き",
     NO_RESULTS = "該当する単語がありません",
+    WORDBOOK = "単語帳", REMOVE = "削除", LOOKED_UP = "%d回検索",
+    WORDBOOK_EMPTY = "約1秒カーソルを合わせた単語がここに集まります。単語の横の星をクリックすると、覚える単語として印が付きます。",
+    EXPORT = "Ankiにエクスポート", EXPORT_TITLE = "%d語をAnkiにエクスポート",
+    EXPORT_HINT = "Ctrl+A、Ctrl+Cでコピーし、.txtファイルに貼り付けてからAnkiで読み込んでください（ファイル > 読み込む）。星の付いた単語を書き出します。星がない場合はすべて書き出します。",
     OPT_MORE_PACKS = "他の言語：CurseForgeアプリまたはcurseforge.comで「WowDict: Any」を検索し、"
         .. "必要な言語パックをインストールしてからゲームを再起動してください。",
     NO_TARGET = "言語パックがありません。単語検索を使うには「WowDict: Any → <言語>」をインストールしてください。",

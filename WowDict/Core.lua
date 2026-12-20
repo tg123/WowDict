@@ -34,6 +34,7 @@ ns.DEFAULTS = {
     target = "AUTO", -- translation language; AUTO = the installed language pack's (none: lookup off)
     uiLanguage = "AUTO", -- interface language; AUTO = same as target, else the client's
     sources = { tooltip = true, quest = true, chat = true, nameplate = true, ui = true, reader = true },
+    wordbook = {}, -- game-text language -> word -> { n, star, ctx, t } (Wordbook.lua)
 }
 
 ns.SOURCE_NAMES = { "tooltip", "quest", "chat", "nameplate", "ui", "reader" }
@@ -179,6 +180,8 @@ function ns.DescribeHit(hit, db)
     end
     if entry then
         parts[#parts + 1] = UI.FormatEntry(entry, headword, db)
+        -- Word for the word list (compounds are made up, not words to learn).
+        if not entry.compound then hit.word = entry.lemma or entry.key end
     end
     if #parts == 0 then
         -- Too easy for the user's difficulty setting: stay quiet.
@@ -193,15 +196,19 @@ end
 
 local INTERVAL = 0.05
 local REFRESH = 0.5
+-- Seconds on one word before it counts in the word list (passing over does not).
+local DWELL = 1
 local driver = CreateFrame("Frame")
 local elapsed, sinceRefresh = 0, 0
 local lastX, lastY, lastSig, lastText, lastSpan
+local lastWord, lastLine, dwell
 local hovering = false
 
 local function stopHover()
     if hovering then
         hovering = false
         lastSig, lastText, lastX, lastY, lastSpan = nil, nil, nil, nil, nil
+        lastWord, lastLine, dwell = nil, nil, nil
         UI.Hide()
     end
 end
@@ -209,12 +216,20 @@ end
 local function onUpdate(_, dt)
     elapsed = elapsed + dt
     if elapsed < INTERVAL then return end
+    local step = elapsed
     sinceRefresh = sinceRefresh + elapsed
     elapsed = 0
     local db = ns.db
     if not db or not db.enabled or not ns.IsModifierDown(db.modifier) then
         stopHover()
         return
+    end
+    if hovering and lastWord and dwell then
+        dwell = dwell + step
+        if dwell >= DWELL then
+            dwell = nil
+            ns.Wordbook.Record(lastWord, lastLine)
+        end
     end
     local cx, cy = GetCursorPosition()
     if cx == lastX and cy == lastY and sinceRefresh < REFRESH then return end
@@ -235,6 +250,7 @@ local function onUpdate(_, dt)
             return
         end
         text, lastText, lastSig, lastSpan = described, described, sig, hit.span
+        lastWord, lastLine, dwell = hit.word, hit.line, 0
     end
     hovering = true
     -- Re-anchor every time: the window, tooltip or nameplate may have moved.

@@ -18,6 +18,7 @@ Sources.lua
 UI.lua
 Tooltip.lua
 Gamepad.lua
+Wordbook.lua
 Lookup.lua
 Minimap.lua
 Options.lua
