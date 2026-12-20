@@ -113,7 +113,7 @@ function Lookup.Refresh()
         tab.line:SetShown(on)
     end
     frame.hint:SetText(frame.view == "search" and ns.T.LOOKUP_HINT or ns.T.FILTER_HINT)
-    frame.remove:SetShown(frame.view == "history")
+    frame.remove:SetShown(frame.view ~= "search")
     frame.export:SetShown(frame.view == "book")
 end
 
@@ -168,7 +168,11 @@ end
 
 local function removeSelected()
     if not frame.selected then return end
-    Wordbook.RemoveHistory(frame.selected)
+    if frame.view == "book" then
+        Wordbook.SetStarred(frame.selected, false)
+    else
+        Wordbook.RemoveHistory(frame.selected)
+    end
     reload()
 end
 local function getExport()
