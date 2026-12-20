@@ -193,6 +193,7 @@ local function build(panel)
     local more = label(panel, T.OPT_MORE_PACKS)
     more:SetWidth(560)
     more:SetTextColor(0.7, 0.7, 0.7)
+    y = y - 8
     place(more)
     y = y - 14
 
