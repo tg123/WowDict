@@ -1,8 +1,8 @@
 local _, ns = ...
 
 -- Settings panel, shown in the display language with the display font.
--- Registered with the Settings UI (or legacy Interface Options); the gear in
--- the dictionary window and the minimap button open it there.
+-- Registered with the Settings UI (or legacy Interface Options); on the
+-- gamepad UI and in combat it shows in WowDict's own window (Options.Open).
 local Options = {}
 ns.Options = Options
 
@@ -259,7 +259,7 @@ local function build(panel)
     panel.contentHeight = -y + 40
 end
 
-local category, legacyPanel, panelFrame
+local category, legacyPanel, window
 
 -- Builds the settings into a scrolling child of frame (they are taller than
 -- small screens and the Settings canvas). inset: { left, top, right, bottom }.
@@ -279,7 +279,6 @@ function Options.Register()
     local panel = CreateFrame("Frame")
     panel.name = "WowDict"
     buildScrolling(panel, { 0, 0, 18, 0 })
-    panelFrame = panel
     if Settings and Settings.RegisterCanvasLayoutCategory and Settings.RegisterAddOnCategory then
         category = Settings.RegisterCanvasLayoutCategory(panel, "WowDict")
         Settings.RegisterAddOnCategory(category)
@@ -289,17 +288,65 @@ function Options.Register()
     end
 end
 
--- Opens WowDict's page in the game's settings (not possible in combat).
+local function showWindow()
+    if not window then
+        window = CreateFrame("Frame", nil, UIParent, BackdropTemplateMixin and "BackdropTemplate" or nil)
+        window:SetPoint("CENTER")
+        window:SetFrameStrata("DIALOG")
+        window:SetMovable(true)
+        window:EnableMouse(true)
+        window:RegisterForDrag("LeftButton")
+        window:SetScript("OnDragStart", window.StartMoving)
+        window:SetScript("OnDragStop", window.StopMovingOrSizing)
+        if window.SetBackdrop then
+            window:SetBackdrop({
+                bgFile = "Interface\\DialogFrame\\UI-DialogBox-Background",
+                edgeFile = "Interface\\DialogFrame\\UI-DialogBox-Border",
+                tile = true, tileSize = 32, edgeSize = 32,
+                insets = { left = 11, right = 12, top = 12, bottom = 11 },
+            })
+        end
+        local close = CreateFrame("Button", nil, window, "UIPanelCloseButton")
+        close:SetPoint("TOPRIGHT", -4, -4)
+        local content = buildScrolling(window, { 12, 12, 30, 12 })
+        local screen = UIParent:GetHeight() or 0
+        local h = content.contentHeight + 24
+        if screen > 0 then h = math.min(h, screen - 80) end
+        window:SetSize(650, h)
+        window:SetClampedToScreen(true)
+        ns.UI.CloseOnEscape(window)
+    end
+    window:Show()
+end
+
+function Options.Window() return window end
+
+-- Opens WowDict's settings. On the gamepad UI and in combat they show in
+-- WowDict's own window (as in MySlot): selecting a Settings category from
+-- addon code there runs secure-only SmartNavigation code ("Interface action
+-- failed"), and the Settings panel cannot open in combat. Elsewhere the
+-- panel opens on WowDict's page; it is selected directly rather than with
+-- OpenToCategory, which calls the secure-only SmartNavigation:EnterFocusGroup
+-- where the panel supports gamepad focus groups.
 function Options.Open()
-    if InCombatLockdown() then
-        ns.Print(ns.L.NO_OPTIONS_COMBAT)
+    if ns.Gamepad.IsGamepadUI() or InCombatLockdown() then
+        showWindow()
+        return
+    end
+    local panel = _G.SettingsPanel
+    if category and panel and panel.Open and panel.SelectCategory and panel.GetCategoryList then
+        panel:Open()
+        local entry = panel:GetCategoryList():GetCategory(category.ID or category:GetID())
+        if entry then
+            if entry.SetExpanded then entry:SetExpanded(true) end
+            panel:SelectCategory(entry)
+        end
     elseif category and Settings.OpenToCategory then
-        Settings.OpenToCategory(category:GetID())
+        Settings.OpenToCategory(category.ID or category:GetID())
     elseif legacyPanel and InterfaceOptionsFrame_OpenToCategory then
         InterfaceOptionsFrame_OpenToCategory(legacyPanel)
         InterfaceOptionsFrame_OpenToCategory(legacyPanel)
+    else
+        showWindow()
     end
 end
-
--- The settings page (for tests).
-function Options.Panel() return panelFrame end

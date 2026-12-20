@@ -196,25 +196,40 @@ T.test("core: settings build with dropdowns and per-dictionary sliders", functio
     T.ok(reload, "reload button exists, hidden until a change")
 end)
 
-T.test("core: the gear opens WowDict's page in the game settings, not in combat", function()
-    local opened
+T.test("core: settings open on WowDict's page; own window on the gamepad UI and in combat", function()
+    local opened, expanded
     Settings = {
-        RegisterCanvasLayoutCategory = function(panel) return { panel = panel, GetID = function() return 7 end } end,
+        RegisterCanvasLayoutCategory = function(panel) return { panel = panel, ID = 7 } end,
         RegisterAddOnCategory = function() end,
-        OpenToCategory = function(id) opened = id end,
+    }
+    local entry = { SetExpanded = function(_, v) expanded = v end }
+    _G.SettingsPanel = {
+        Open = function() end,
+        GetCategoryList = function() return { GetCategory = function(_, id) return id == 7 and entry or nil end } end,
+        SelectCategory = function(_, e) opened = e end,
     }
     ns.Options.Register()
+    ns.Lookup.Open()
+    ns.Lookup.Frame().settingsButton:GetScript("OnClick")()
+    T.eq(opened, entry, "WowDict's category selected")
+    T.ok(expanded)
+    T.ok(not ns.Lookup.IsShown(), "dictionary window closes")
+    opened = nil
+    InputUtil = { IsGamepadUIEnabled = function() return true end }
+    ns.Options.Open()
+    InputUtil = nil
+    T.eq(opened, nil, "not on the gamepad UI")
+    T.ok(ns.Options.Window():IsShown(), "own window there")
+    T.ok(ns.Options.Window():GetHeight() <= UIParent:GetHeight() - 80, "window fits the screen (content scrolls)")
+    ns.Options.Window():Hide()
     local combat = InCombatLockdown
     InCombatLockdown = function() return true end
     ns.Options.Open()
     InCombatLockdown = combat
-    T.eq(opened, nil)
-    T.contains(Stub.chat[#Stub.chat], "cannot be opened in combat")
-    ns.Lookup.Open()
-    ns.Lookup.Frame().settingsButton:GetScript("OnClick")()
-    T.eq(opened, 7)
-    T.ok(not ns.Lookup.IsShown(), "dictionary window closes")
-    Settings = nil
+    T.eq(opened, nil, "not in combat")
+    T.ok(ns.Options.Window():IsShown())
+    ns.Options.Window():Hide()
+    Settings, _G.SettingsPanel = nil, nil
 end)
 
 local function textsSince(before)
