@@ -17,6 +17,7 @@ local L = {
     ENABLED = "Word lookup enabled",
     DISABLED = "Word lookup disabled",
     NO_PIN = "Nothing to pin (show a tooltip or select a UI element first)",
+    ADDED = "Added to the word list: %s",
 }
 ns.L = L
 
@@ -34,7 +35,7 @@ ns.DEFAULTS = {
     target = "AUTO", -- translation language; AUTO = the installed language pack's (none: lookup off)
     uiLanguage = "AUTO", -- interface language; AUTO = same as target, else the client's
     sources = { tooltip = true, quest = true, chat = true, nameplate = true, ui = true, reader = true },
-    wordbook = {}, -- game-text language -> word -> { n, star, ctx, t } (Wordbook.lua)
+    wordList = {}, -- game-text language -> word -> { t, ctx } (Wordbook.lua)
 }
 
 ns.SOURCE_NAMES = { "tooltip", "quest", "chat", "nameplate", "ui", "reader" }
@@ -196,8 +197,8 @@ end
 
 local INTERVAL = 0.05
 local REFRESH = 0.5
--- Seconds on one word before it counts in the word list (passing over does not).
-local DWELL = 1
+-- Seconds on one word before it goes to the word list (passing over does not).
+local DWELL = 2
 local driver = CreateFrame("Frame")
 local elapsed, sinceRefresh = 0, 0
 local lastX, lastY, lastSig, lastText, lastSpan
@@ -218,6 +219,14 @@ local function dwellProgress()
     return dwell and dwell / DWELL or 1
 end
 
+-- The hovered word stayed long enough: add it and say so in the popup and chat.
+local function addHovered()
+    if not ns.Wordbook.Add(lastWord, lastLine) then return end
+    lastText = lastText .. "\n" .. UI.COLORS.GREEN .. UI.Escape(ns.T.ADDED:format(lastWord)) .. "|r"
+    sinceRefresh = REFRESH -- redraw the popup with the new line
+    ns.Print(L.ADDED:format(lastWord))
+end
+
 local function onUpdate(_, dt)
     elapsed = elapsed + dt
     if elapsed < INTERVAL then return end
@@ -233,7 +242,7 @@ local function onUpdate(_, dt)
         dwell = dwell + step
         if dwell >= DWELL then
             dwell = nil
-            ns.Wordbook.Record(lastWord, lastLine)
+            addHovered()
         end
         UI.SetDwell(dwellProgress())
     end
@@ -256,7 +265,9 @@ local function onUpdate(_, dt)
             return
         end
         text, lastText, lastSig, lastSpan = described, described, sig, hit.span
-        lastWord, lastLine, dwell = hit.word, hit.line, 0
+        -- Words already in the word list get a full bar and no countdown.
+        lastWord, lastLine = hit.word, hit.line
+        dwell = not ns.Wordbook.Has(hit.word) and 0 or nil
     end
     hovering = true
     -- Re-anchor every time: the window, tooltip or nameplate may have moved.

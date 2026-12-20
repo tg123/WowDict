@@ -1,12 +1,12 @@
 local _, ns = ...
 
--- Dictionary window with three tabs sharing one list (left) and detail
+-- Dictionary window with two tabs sharing one list (left) and detail
 -- pane (right), both in the display font:
---   search:  type English to get matching words as you type, or Chinese
---            (any translation text) to search backwards;
---   history: words looked up by hovering (Wordbook.lua), most recent first;
---   book:    starred words (the star on any row), with export.
--- In history and book the search box filters the list.
+--   search: type English to get matching words as you type, or Chinese
+--           (any translation text) to search backwards;
+--   book:   the word list (Wordbook.lua), most recent first, with export.
+--           The search box filters it.
+-- The star on any row adds the word to the word list or takes it out.
 local Dict, UI, Wordbook = ns.Dict, ns.UI, ns.Wordbook
 local Lookup = {}
 ns.Lookup = Lookup
@@ -15,7 +15,7 @@ local WIDTH, HEIGHT = 560, 430
 local LIST_WIDTH = 180
 local ROWS = 15
 local ROW_HEIGHT = 20
-local VIEWS = { "search", "history", "book" }
+local VIEWS = { "search", "book" }
 -- Raid target star: present in every client.
 local STAR = "Interface\\TargetingFrame\\UI-RaidTargetingIcon_1"
 
@@ -30,13 +30,11 @@ local function setStar(tex, on)
     tex:SetAlpha(on and 1 or 0.3)
 end
 
-local function bookInfo(key)
+-- The sentence a listed word was found in, below its entry.
+local function contextInfo(key)
     local w = key and Wordbook.Get(key)
-    if not w then return "" end
-    local parts = {}
-    if w.n > 0 then parts[#parts + 1] = UI.COLORS.GREY .. ns.T.LOOKED_UP:format(w.n) .. "|r" end
-    if w.ctx then parts[#parts + 1] = UI.COLORS.GREY .. UI.Escape(w.ctx) .. "|r" end
-    return #parts > 0 and ("\n\n" .. table.concat(parts, "\n")) or ""
+    if not (w and w.ctx) then return "" end
+    return "\n\n" .. UI.COLORS.GREY .. UI.Escape(w.ctx) .. "|r"
 end
 
 local function selectKey(key)
@@ -49,20 +47,18 @@ local function selectKey(key)
         -- Words hidden by difficulty still show: the user asked for this one.
         local e = Dict.GetUnfiltered(key)
         if not e or e.untranslatedWow then e = Dict.LookupWord(key) or e end
-        text = (e and UI.FormatEntry(e, key, ns.db) or UI.FormatNotFound(key)) .. bookInfo(key)
+        text = (e and UI.FormatEntry(e, key, ns.db) or UI.FormatNotFound(key)) .. contextInfo(key)
     end
     frame.detail:SetText(text or "")
     frame.remove:SetEnabled(key ~= nil)
 end
 
-local EMPTY = { history = "HISTORY_EMPTY", book = "WORDBOOK_EMPTY" }
-
 local function search(query)
     query = (query or ""):gsub("^%s+", ""):gsub("%s+$", "")
     frame.results = {}
-    if frame.view ~= "search" then
+    if frame.view == "book" then
         ns.EnsureDict()
-        frame.results = Wordbook.List(frame.view, query)
+        frame.results = Wordbook.List(query)
     elseif query ~= "" and ns.EnsureDict() then
         if isLatin(query) then
             frame.results = Dict.Suggest(query, ROWS * 4)
@@ -79,18 +75,17 @@ local function search(query)
     frame.offset = 0
     Lookup.Refresh()
     selectKey(frame.results[1])
-    if #frame.results == 0 and EMPTY[frame.view] then
-        frame.detail:SetText(UI.COLORS.GREY .. ns.T[EMPTY[frame.view]] .. "|r")
+    if #frame.results == 0 and frame.view == "book" then
+        frame.detail:SetText(UI.COLORS.GREY .. ns.T.WORDBOOK_EMPTY .. "|r")
     elseif #frame.results == 0 and query ~= "" then
         frame.detail:SetText(UI.COLORS.GREY .. (ns.TargetLanguage() and ns.T.NO_RESULTS or ns.T.NO_TARGET) .. "|r")
     end
 end
 
 local function tabLabel(view)
-    local T = ns.T
-    if view == "search" then return T.TAB_SEARCH end
-    local n = Wordbook.Count(view)
-    return (view == "history" and T.TAB_HISTORY or T.WORDBOOK) .. (n > 0 and (" (" .. n .. ")") or "")
+    if view == "search" then return ns.T.TAB_SEARCH end
+    local n = Wordbook.Count()
+    return ns.T.WORDBOOK .. (n > 0 and (" (" .. n .. ")") or "")
 end
 
 function Lookup.Refresh()
@@ -98,9 +93,7 @@ function Lookup.Refresh()
         local key = frame.results[frame.offset + i]
         row.key = key
         row.text:SetText(key or "")
-        local w = frame.view == "history" and key and Wordbook.Get(key)
-        row.count:SetText(w and w.n > 0 and ("×" .. w.n) or "")
-        setStar(row.star.icon, key ~= nil and Wordbook.IsStarred(key))
+        setStar(row.star.icon, key ~= nil and Wordbook.Has(key))
         row:SetShown(key ~= nil)
         row.sel:SetShown(key ~= nil and key == frame.selected)
     end
@@ -113,11 +106,11 @@ function Lookup.Refresh()
         tab.line:SetShown(on)
     end
     frame.hint:SetText(frame.view == "search" and ns.T.LOOKUP_HINT or ns.T.FILTER_HINT)
-    frame.remove:SetShown(frame.view ~= "search")
+    frame.remove:SetShown(frame.view == "book")
     frame.export:SetShown(frame.view == "book")
 end
 
--- Switches tab: "search", "history" or "book".
+-- Switches tab: "search" or "book".
 function Lookup.ShowTab(view)
     frame = frame or create()
     frame.view = view
@@ -134,7 +127,7 @@ function Lookup.Tab()
     return frame and frame.view
 end
 
--- Reloads a history or book tab in place (new words while it is open), keeping the selection.
+-- Reloads the word list tab in place (words added while it is open), keeping the selection.
 local function reload()
     local selected, offset = frame.selected, frame.offset
     search(frame.box:GetText())
@@ -148,32 +141,23 @@ local function reload()
     end
 end
 
--- Wordbook.lua calls this after recording a word.
+-- Wordbook.lua calls this after the word list changes.
 function Lookup.OnWordbookChanged()
-    if frame and frame:IsShown() then
-        if frame.view == "search" then Lookup.Refresh() else reload() end
-    end
-end
-
-function Lookup.ToggleStar(key)
-    if not key then return end
-    Wordbook.ToggleStar(key)
+    if not (frame and frame:IsShown()) then return end
     if frame.view == "book" then
         reload()
     else
         Lookup.Refresh()
-        if key == frame.selected then selectKey(key) end
+        if frame.selected then selectKey(frame.selected) end
     end
 end
 
+function Lookup.ToggleStar(key)
+    if key then Wordbook.Toggle(key) end
+end
+
 local function removeSelected()
-    if not frame.selected then return end
-    if frame.view == "book" then
-        Wordbook.SetStarred(frame.selected, false)
-    else
-        Wordbook.RemoveHistory(frame.selected)
-    end
-    reload()
+    if frame.selected then Wordbook.Remove(frame.selected) end
 end
 local function getExport()
     if export then return export end
@@ -234,7 +218,7 @@ end
 
 -- Opens the export window with the word list as CSV, selected for copying.
 function Lookup.Export()
-    local keys = Wordbook.ExportKeys()
+    local keys = Wordbook.List()
     local f = getExport()
     f.text = Wordbook.Export(keys)
     f.title:SetText(ns.T.EXPORT_TITLE:format(#keys))
@@ -426,11 +410,11 @@ function create()
         row.sel:Hide()
         row.text = row:CreateFontString(nil, "ARTWORK", "GameFontHighlight")
         row.text:SetPoint("LEFT", 6, 0)
-        row.text:SetPoint("RIGHT", -52, 0)
+        row.text:SetPoint("RIGHT", -24, 0)
         row.text:SetJustifyH("LEFT")
         if row.text.SetWordWrap then row.text:SetWordWrap(false) end
         row:SetScript("OnClick", function(self) selectKey(self.key) end)
-        -- Star: adds the word to the word list (and marks it for export).
+        -- Star: adds the word to the word list or takes it out.
         row.star = CreateFrame("Button", nil, row)
         row.star:SetSize(ROW_HEIGHT, ROW_HEIGHT)
         row.star:SetPoint("RIGHT", -2, 0)
@@ -439,8 +423,6 @@ function create()
         row.star.icon:SetSize(14, 14)
         row.star.icon:SetPoint("CENTER")
         row.star:SetScript("OnClick", function() Lookup.ToggleStar(row.key) end)
-        row.count = row:CreateFontString(nil, "ARTWORK", "GameFontDisableSmall")
-        row.count:SetPoint("RIGHT", row.star, "LEFT", -2, 0)
         row:Hide()
         f.rows[i] = row
     end
