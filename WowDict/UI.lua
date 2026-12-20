@@ -147,8 +147,31 @@ local function getPopup()
     popup.text:SetWidth(POPUP_WIDTH - 20)
     popup.text:SetJustifyH("LEFT")
     if popup.text.SetWordWrap then popup.text:SetWordWrap(true) end
+    -- Dwell progress along the bottom edge: fills until the word goes to the history.
+    popup.bar = popup:CreateTexture(nil, "OVERLAY")
+    popup.bar:SetPoint("BOTTOMLEFT", 4, 4)
+    popup.bar:SetHeight(2)
+    popup.bar:Hide()
     popup:Hide()
     return popup
+end
+
+-- progress: 0..1 of the dwell before the word is recorded (1: recorded), nil hides the bar.
+function UI.SetDwell(progress)
+    local p = popup
+    if not p then return end
+    if not progress then
+        p.bar:Hide()
+        return
+    end
+    progress = math.max(0, math.min(1, progress))
+    p.bar:SetWidth(math.max(1, (p:GetWidth() - 8) * progress))
+    if progress >= 1 then
+        p.bar:SetColorTexture(0.25, 1, 0.25, 0.9)
+    else
+        p.bar:SetColorTexture(1, 0.82, 0, 0.7)
+    end
+    p.bar:Show()
 end
 
 local function getHighlight()
@@ -164,7 +187,8 @@ local function getHighlight()
 end
 
 -- Shows text in the popup. anchor: { rect = {...} } or { frame = f }.
-function UI.ShowPopup(text, anchor)
+-- progress: dwell bar (UI.SetDwell); nil hides it.
+function UI.ShowPopup(text, anchor, progress)
     local p = getPopup()
     p.text:SetText(text)
     local w = math.min(POPUP_WIDTH, math.max(120, p.text:GetStringWidth() + 22))
@@ -180,6 +204,7 @@ function UI.ShowPopup(text, anchor)
         local s = UIParent:GetEffectiveScale()
         p:SetPoint("BOTTOMLEFT", UIParent, "BOTTOMLEFT", x / s + 16, y / s + 16)
     end
+    UI.SetDwell(progress)
     p:Show()
 end
 

@@ -213,6 +213,11 @@ local function stopHover()
     end
 end
 
+local function dwellProgress()
+    if not lastWord then return nil end
+    return dwell and dwell / DWELL or 1
+end
+
 local function onUpdate(_, dt)
     elapsed = elapsed + dt
     if elapsed < INTERVAL then return end
@@ -230,6 +235,7 @@ local function onUpdate(_, dt)
             dwell = nil
             ns.Wordbook.Record(lastWord, lastLine)
         end
+        UI.SetDwell(dwellProgress())
     end
     local cx, cy = GetCursorPosition()
     if cx == lastX and cy == lastY and sinceRefresh < REFRESH then return end
@@ -257,7 +263,7 @@ local function onUpdate(_, dt)
     -- Chinese: highlight just the segmented word (recomputed: the text may move).
     local rect = (hit.chars and lastSpan) and ns.Hit.CharRect(hit, lastSpan[1], lastSpan[2]) or hit.rect
     UI.ShowHighlight(rect)
-    UI.ShowPopup(text, { rect = rect })
+    UI.ShowPopup(text, { rect = rect }, dwellProgress())
 end
 driver:SetScript("OnUpdate", onUpdate)
 
