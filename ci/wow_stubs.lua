@@ -207,6 +207,8 @@ function Object:GetAtlas() return self._atlas end
 function Object:SetNormalAtlas(a) self:SetNormalTexture(); self._Normal._atlas = a end
 function Object:SetPushedAtlas(a) self:SetPushedTexture(); self._Pushed._atlas = a end
 function Object:GetSize() return self._w or 0, self._h or 0 end
+function Object:SetVerticalScroll(v) self._vscroll = v end
+function Object:GetVerticalScroll() return self._vscroll or 0 end
 -- Red-button clients: the close button template carries the 128-redbutton-exit atlas.
 local createFrame = CreateFrame
 function CreateFrame(kind, name, parent, template)
