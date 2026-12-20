@@ -60,6 +60,8 @@ end
 
 -- Minimum difficulty level per pack id (packs with X-WowDict-Levels).
 local levelFor = function() return 1 end
+-- True while Dict.GetUnfiltered/LookupWordUnfiltered run.
+local unfiltered = false
 
 function Dict.SetLevelProvider(fn)
     levelFor = fn
@@ -176,6 +178,12 @@ end
 -- exists only below the difficulty setting of its dictionaries.
 function Dict.Get(key)
     if not key or key == "" then return nil end
+    -- Unfiltered results bypass the cache, which holds filtered ones.
+    if unfiltered then
+        local entry = getUncached(key)
+        if entry == FILTERED then return nil, true end
+        return entry
+    end
     local hit = cache[key]
     if hit == nil then
         hit = getUncached(key) or false
@@ -187,17 +195,23 @@ function Dict.Get(key)
     return hit or nil
 end
 
--- Like Dict.Get, but also returns words hidden by difficulty (for words
--- the user chose: the dictionary window and the word list). Not cached.
+-- Runs fn(arg) with difficulty ignored and the cache bypassed.
+local function withoutDifficulty(fn, arg)
+    local savedLevel, savedFlag = levelFor, unfiltered
+    levelFor = function() return 1 end
+    unfiltered = true
+    local ok, e = pcall(fn, arg)
+    levelFor, unfiltered = savedLevel, savedFlag
+    if ok then return e end
+    return nil
+end
+
+-- Like Dict.Get, but also returns words and meanings hidden by difficulty
+-- (for words the user chose: the dictionary window and the word list).
 function Dict.GetUnfiltered(key)
     local e, filtered = Dict.Get(key)
-    if e or not filtered then return e end
-    local saved = levelFor
-    levelFor = function() return 1 end
-    local ok, entry = pcall(getUncached, key)
-    levelFor = saved
-    if ok and entry ~= FILTERED then return entry end
-    return nil
+    if not filtered and not (e and e.generalFiltered) then return e end
+    return withoutDifficulty(Dict.Get, key)
 end
 
 -- Looks up one word token, trying lemmas and hyphen parts.
@@ -230,6 +244,11 @@ function Dict.LookupWord(token)
         end
     end
     return nil, filtered
+end
+
+-- Like Dict.LookupWord (lemmas and hyphen parts), ignoring difficulty.
+function Dict.LookupWordUnfiltered(token)
+    return withoutDifficulty(Dict.LookupWord, token)
 end
 
 local function phraseKey(words, i, j)

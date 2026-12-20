@@ -52,7 +52,7 @@ local function selectKey(key)
     if key then
         -- Words hidden by difficulty still show: the user asked for this one.
         local e = Dict.GetUnfiltered(key)
-        if not e or e.untranslatedWow then e = Dict.LookupWord(key) or e end
+        if not e or e.untranslatedWow then e = Dict.LookupWordUnfiltered(key) or e end
         text = (e and UI.FormatEntry(e, key, ns.db) or UI.FormatNotFound(key)) .. contextInfo(key)
     end
     frame.detail:SetText(text or "")
@@ -135,16 +135,20 @@ end
 
 -- Reloads the word list tab in place (words added while it is open), keeping the selection.
 local function reload()
+    local function indexOf(list, key)
+        for i, k in ipairs(list) do
+            if k == key then return i end
+        end
+    end
     local selected, offset = frame.selected, frame.offset
+    local oldIndex = indexOf(frame.results, selected) or (offset + 1)
     search(frame.box:GetText())
     frame.offset = math.min(offset, math.max(0, #frame.results - ROWS))
     Lookup.Refresh()
-    for _, k in ipairs(frame.results) do
-        if k == selected then
-            selectKey(k)
-            break
-        end
-    end
+    -- When the selected word is gone, select the one now at its position, kept within the visible rows.
+    local index = indexOf(frame.results, selected)
+        or math.max(frame.offset + 1, math.min(oldIndex, #frame.results, frame.offset + ROWS))
+    if frame.results[index] then selectKey(frame.results[index]) end
 end
 
 -- Wordbook.lua calls this after the word list changes.

@@ -40,7 +40,10 @@ function TooltipPanel.Collect(lines)
             -- The whole line is a name (tooltip titles: items, spells, NPCs, zones, UI terms).
             local key = Dict.PhraseKey(words, 1, n)
             local e = key and Dict.Get(key)
-            if e and e.untranslatedWow and n == 1 then e = Dict.LookupWord(words[1]) end
+            if e and e.untranslatedWow and n == 1 then
+                e = Dict.LookupWord(words[1])
+                key = e and (e.lemma or e.key)
+            end
             local zh = wowText(e, true)
             -- Multi-word names always; single words when WoW-only, in the
             -- glossary, or real English not hidden by the difficulty setting.
@@ -150,9 +153,11 @@ local function dwellStep(p, st, dt)
             return
         end
         st.done = true
+        -- The hover driver counts the word under the cursor itself.
+        local hovered = ns.HoverWord and ns.HoverWord()
         local names = {}
         for _, it in ipairs(st.items) do
-            if ns.Wordbook.Seen(it.key, it.line) then names[#names + 1] = it.en end
+            if it.key ~= hovered and ns.Wordbook.Seen(it.key, it.line) then names[#names + 1] = it.en end
         end
         if #names > 0 then
             names = table.concat(names, ", ")

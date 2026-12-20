@@ -101,10 +101,11 @@ end
 -- Keys containing filter (any case), most recently added first.
 function Wordbook.List(filter)
     local list = words() or {}
-    filter = filter and filter ~= "" and filter:lower() or nil
+    local lower = ns.Text.Lower
+    filter = filter and filter ~= "" and lower(filter) or nil
     local out = {}
     for k in pairs(list) do
-        if not filter or k:lower():find(filter, 1, true) then out[#out + 1] = k end
+        if not filter or lower(k):find(filter, 1, true) then out[#out + 1] = k end
     end
     table.sort(out, function(a, b)
         local x, y = list[a].t or 0, list[b].t or 0
@@ -127,7 +128,7 @@ end
 function Wordbook.Translation(key)
     local Dict = ns.Dict
     local e = Dict.GetUnfiltered(key)
-    if not e or e.untranslatedWow then e = Dict.LookupWord(key) or e end
+    if not e or e.untranslatedWow then e = Dict.LookupWordUnfiltered(key) or e end
     if not e then return "" end
     local lines = {}
     if e.phonetic then lines[#lines + 1] = "[" .. oneLine(e.phonetic) .. "]" end

@@ -219,6 +219,16 @@ local function dwellProgress()
     return dwell and dwell / DWELL or 1
 end
 
+local function hitSig(hit)
+    return tostring(hit.fontString) .. "\0" .. hit.line .. "\0" .. hit.index .. "\0" .. (hit.charIndex or 0)
+end
+
+-- Word the hover driver is on (its lookup is counted here, so the tooltip
+-- panel leaves it out).
+function ns.HoverWord()
+    return hovering and lastWord or nil
+end
+
 -- The hovered word stayed long enough: count the lookup; a new word is
 -- added and announced in the popup and chat.
 local function addHovered()
@@ -248,8 +258,16 @@ local function onUpdate(_, dt)
             dwell = dwell + step
         end
         if dwell >= DWELL then
-            dwell = nil
-            addHovered()
+            -- The text may have scrolled or moved under a still cursor since
+            -- the last refresh: only count the word still under it.
+            local ok, hit = pcall(Sources.FindAt, mx, my, db.sources)
+            if ok and hit and hitSig(hit) == lastSig then
+                dwell = nil
+                addHovered()
+            else
+                dwell = 0
+                sinceRefresh = REFRESH
+            end
         end
         UI.SetDwell(dwellProgress())
     end
@@ -262,7 +280,7 @@ local function onUpdate(_, dt)
         stopHover()
         return
     end
-    local sig = tostring(hit.fontString) .. "\0" .. hit.line .. "\0" .. hit.index .. "\0" .. (hit.charIndex or 0)
+    local sig = hitSig(hit)
     local text = lastText
     if sig ~= lastSig then
         if not ns.EnsureDict() then return end

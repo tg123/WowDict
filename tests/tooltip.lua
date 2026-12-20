@@ -170,3 +170,66 @@ T.test("minimap button: toggles and opens the dictionary", function()
     ns.MinimapButton.SetShown(true)
     _G.Minimap = nil
 end)
+
+T.test("word list: removing a word keeps the selection in view", function()
+    T.fixture(GENERAL, NAMES)
+    ns.ResetDict()
+    ns.db.wordList = {}
+    for i = 1, 20 do ns.Wordbook.Add(string.format("w%02d", i)) end
+    ns.Lookup.ShowTab("book")
+    local f = ns.Lookup.Frame()
+    f.offset = 5
+    ns.Lookup.Refresh()
+    f.rows[5]:GetScript("OnClick")(f.rows[5])
+    local removed = f.selected
+    T.eq(removed, ns.Lookup.State()[10])
+    f.remove:GetScript("OnClick")()
+    local results = ns.Lookup.State()
+    T.eq(#results, 19)
+    T.ok(not ns.Wordbook.Has(removed))
+    T.eq(f.offset, 4, "offset clamped to the shorter list")
+    T.eq(f.selected, results[10], "the word now at the removed position")
+    local shown
+    for _, row in ipairs(f.rows) do
+        if row.key == f.selected and row.sel:IsShown() then shown = true end
+    end
+    T.ok(shown, "selection is a visible row")
+    ns.db.wordList = {}
+    ns.Lookup.ShowTab("search")
+    ns.Lookup.Toggle()
+end)
+
+T.test("word list: filter ignores case of UTF-8 letters", function()
+    ns.db.wordList = {}
+    ns.Wordbook.Add("\208\191\209\128\208\184\208\178\208\181\209\130") -- привет
+    ns.Wordbook.Add("\195\169t\195\169") -- été
+    T.eq(table.concat(ns.Wordbook.List("\208\159\208\160\208\152"), ","), "\208\191\209\128\208\184\208\178\208\181\209\130",
+        "uppercase Cyrillic")
+    T.eq(table.concat(ns.Wordbook.List("\195\137T\195\137"), ","), "\195\169t\195\169", "uppercase accented Latin")
+    ns.db.wordList = {}
+end)
+T.test("tooltip panel: a term also hovered in the tooltip is counted once", function()
+    T.fixture(GENERAL, NAMES)
+    ns.db.wordList = {}
+    local tip = Stub.Place(Stub.New("GameTooltip", "ItemRefTooltip", UIParent), 100, 500, 200, 60)
+    tip.NumLines = function() return 2 end
+    local title = tip:CreateFontString("ItemRefTooltipTextLeft1")
+    title:SetFont("x", 10, "")
+    title:SetJustifyH("LEFT")
+    title:SetJustifyV("TOP")
+    title:SetText("Thunderfury")
+    Stub.Place(title, 100, 500, 200, 20)
+    tip:CreateFontString("ItemRefTooltipTextLeft2"):SetText("Slay young Nightsabers")
+    Stub.cursor = { 105, 495 } -- on "Thunderfury"
+    Stub.keys.ALT = true
+    Stub.Tick(0.5)
+    Stub.Tick(1)
+    Stub.Tick(1.2)
+    T.eq(ns.Wordbook.Get("thunderfury").n, 1, "one lookup for one visit")
+    T.ok(ns.Wordbook.Has("nightsaber"), "the panel still collects its other terms")
+    Stub.keys.ALT = false
+    tip:Hide()
+    Stub.Tick(1)
+    _G.ItemRefTooltip = nil
+    ns.db.wordList = {}
+end)

@@ -303,6 +303,7 @@ T.test("core: Japanese translates general words and labels untranslated WoW term
     T.ok(not emerald:find(ns.T.WOW_UNTRANSLATED, 1, true), "no untranslated label next to a real meaning")
     T.contains(describe("The Emerald Dreamcatcher", 3), ns.T.WOW_UNTRANSLATED, "label when no word has a meaning")
     T.eq(ns.TooltipPanel.Collect({ "Wolves" })[1].zh, "n. オオカミ", "a translated WoW term keeps its definition")
+    T.eq(ns.TooltipPanel.Collect({ "Wolves" })[1].key, "wolf", "a resolved title is listed under its lemma")
     T.eq(ns.TooltipPanel.Collect({ "Worgs" })[1].zh, "n. ウォーグ", "recognition survives lemma resolution")
     T.eq(#ns.TooltipPanel.Collect({ "Work" }), 0, "plain general words are not WoW terms")
     local slay = ns.TooltipPanel.Collect({ "Slay Murlocs and Worgs at work" })
@@ -498,6 +499,31 @@ T.test("core: hovering a word for two seconds adds it to the word list", functio
     T.eq(WB.Get("wolf").n, 2, "moving the mouse restarts the countdown")
     Stub.Tick(1.6)
     T.eq(WB.Get("wolf").n, 3)
+    Stub.keys.ALT = false
+    Stub.Tick(1)
+    f:Hide()
+end)
+
+T.test("core: a word that scrolls away under a still cursor is not added", function()
+    fixture()
+    ns.db.wordList = {}
+    local WB = ns.Wordbook
+    local f = questText("Bring me wolves")
+    local fs = f:GetRegions()
+    Stub.foci = { f }
+    Stub.keys.ALT = true
+    Stub.cursor = { 70, 795 } -- "wolves"
+    Stub.Tick(0.5)
+    -- The text moves before the next refresh; the cursor stays put.
+    fs:SetText("Bring me something else")
+    Stub.Tick(2.5)
+    T.eq(WB.Has("wolf"), false, "the word that left the cursor is not added")
+    fs:SetText("Bring me wolves")
+    Stub.Tick(0.5)
+    Stub.Tick(1)
+    T.eq(WB.Has("wolf"), false, "the countdown restarted")
+    Stub.Tick(1.2)
+    T.ok(WB.Has("wolf"))
     Stub.keys.ALT = false
     Stub.Tick(1)
     f:Hide()
