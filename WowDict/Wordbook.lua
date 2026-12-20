@@ -131,8 +131,10 @@ function Wordbook.Translation(key)
     if not e then return "" end
     local lines = {}
     if e.phonetic then lines[#lines + 1] = "[" .. oneLine(e.phonetic) .. "]" end
-    for _, s in ipairs({ e.official, e.wowWord, e.wow }) do
-        if s then lines[#lines + 1] = oneLine(s) end
+    -- Not ipairs: any of these may be nil.
+    local names = { e.official, e.wowWord, e.wow }
+    for i = 1, 3 do
+        if names[i] then lines[#lines + 1] = oneLine(names[i]) end
     end
     for _, d in ipairs(e.defs or {}) do lines[#lines + 1] = oneLine(d) end
     return table.concat(lines, "; ")
