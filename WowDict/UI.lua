@@ -184,40 +184,104 @@ function UI.SetDwell(progress)
     UI.SetDwellBar(popup, progress)
 end
 
+local function atlas(name)
+    return C_Texture and C_Texture.GetAtlasInfo and C_Texture.GetAtlasInfo(name) and name or nil
+end
+
 -- Scroll area built without templates (unnamed template scroll frames create
--- globals on some clients): mouse wheel plus a thin draggable bar on the
--- right. Anchor the returned ScrollFrame; child is its content.
+-- globals on some clients): mouse wheel plus a bar on the right drawn like
+-- Blizzard's minimal scroll bar (thin track, bronze thumb, arrows) where its
+-- atlases exist, else a plain gold thumb. Anchor the returned ScrollFrame;
+-- child is its content.
+local STEP = 40
 function UI.ScrollArea(parent, child)
     local scroll = CreateFrame("ScrollFrame", nil, parent)
     scroll:SetScrollChild(child)
-    local bar = CreateFrame("Slider", nil, parent)
+    local minimal = atlas("minimal-scrollbar-small-thumb-middle") and atlas("minimal-scrollbar-arrow-top")
+
+    -- Container: arrows at the ends, the slider track between them.
+    local holder = CreateFrame("Frame", nil, parent)
+    holder:SetWidth(minimal and 8 or 10)
+    holder:SetPoint("TOPLEFT", scroll, "TOPRIGHT", minimal and 6 or 4, 0)
+    holder:SetPoint("BOTTOMLEFT", scroll, "BOTTOMRIGHT", minimal and 6 or 4, 0)
+    local bar = CreateFrame("Slider", nil, holder)
     bar:SetOrientation("VERTICAL")
-    bar:SetWidth(10)
-    bar:SetPoint("TOPLEFT", scroll, "TOPRIGHT", 4, 0)
-    bar:SetPoint("BOTTOMLEFT", scroll, "BOTTOMRIGHT", 4, 0)
-    local track = bar:CreateTexture(nil, "BACKGROUND")
-    track:SetAllPoints()
-    track:SetColorTexture(1, 1, 1, 0.08)
-    bar:SetThumbTexture("Interface\\Buttons\\WHITE8X8")
-    local thumb = bar:GetThumbTexture()
-    if thumb then
-        thumb:SetSize(10, 40)
-        thumb:SetVertexColor(1, 0.82, 0, 0.6)
+    bar:SetWidth(holder:GetWidth())
+    bar:SetPoint("TOP", 0, minimal and -19 or 0)
+    bar:SetPoint("BOTTOM", 0, minimal and 19 or 0)
+
+    local thumb
+    if minimal then
+        local function piece(name, layer)
+            local t = bar:CreateTexture(nil, layer or "BACKGROUND")
+            t:SetAtlas(atlas("!" .. name) or name, true)
+            return t
+        end
+        local top, bottom = piece("minimal-scrollbar-track-top"), piece("minimal-scrollbar-track-bottom")
+        top:SetPoint("TOPLEFT")
+        bottom:SetPoint("BOTTOMLEFT")
+        local mid = piece("minimal-scrollbar-track-middle")
+        mid:SetPoint("TOPLEFT", top, "BOTTOMLEFT")
+        mid:SetPoint("BOTTOMRIGHT", bottom, "TOPRIGHT")
+        bar:SetThumbTexture(bar:CreateTexture(nil, "ARTWORK"))
+        thumb = bar:GetThumbTexture()
+        thumb:SetAtlas("minimal-scrollbar-small-thumb-middle")
+        thumb:SetWidth(8)
+        -- Rounded caps around the stretched middle piece.
+        local cap1 = piece("minimal-scrollbar-small-thumb-top", "ARTWORK")
+        cap1:SetPoint("BOTTOMLEFT", thumb, "TOPLEFT")
+        local cap2 = piece("minimal-scrollbar-small-thumb-bottom", "ARTWORK")
+        cap2:SetPoint("TOPLEFT", thumb, "BOTTOMLEFT")
+    else
+        local track = bar:CreateTexture(nil, "BACKGROUND")
+        track:SetAllPoints()
+        track:SetColorTexture(1, 1, 1, 0.08)
+        bar:SetThumbTexture("Interface\\Buttons\\WHITE8X8")
+        thumb = bar:GetThumbTexture()
+        if thumb then thumb:SetVertexColor(1, 0.82, 0, 0.6) end
     end
+    if thumb then thumb:SetSize(holder:GetWidth(), 40) end
+
     bar:SetValueStep(1)
     bar:SetMinMaxValues(0, 0)
     bar:SetValue(0)
     bar:SetScript("OnValueChanged", function(_, v) scroll:SetVerticalScroll(v) end)
+    local function scrollBy(delta)
+        bar:SetValue((bar:GetValue() or 0) + delta)
+    end
+
+    if minimal then
+        local function arrow(dir, point)
+            local b = CreateFrame("Button", nil, holder)
+            b:SetSize(17, 11)
+            b:SetPoint(point)
+            local name = "minimal-scrollbar-arrow-" .. dir
+            b:SetNormalAtlas(name)
+            if atlas(name .. "-over") then b:SetHighlightAtlas(name .. "-over") end
+            if atlas(name .. "-down") then b:SetPushedAtlas(name .. "-down") end
+            b:SetScript("OnClick", function() scrollBy(dir == "top" and -STEP or STEP) end)
+            return b
+        end
+        arrow("top", "TOP")
+        arrow("bottom", "BOTTOM")
+    end
+
     local function sync()
-        local max = math.max(0, (child:GetHeight() or 0) - (scroll:GetHeight() or 0))
+        local total, visible = child:GetHeight() or 0, scroll:GetHeight() or 0
+        local max = math.max(0, total - visible)
         bar:SetMinMaxValues(0, max)
         if (bar:GetValue() or 0) > max then bar:SetValue(max) end
-        bar:SetShown(max > 0)
+        -- Thumb length follows the visible share, like Blizzard's.
+        if thumb and total > 0 then
+            local track = bar:GetHeight() or 0
+            thumb:SetHeight(math.max(23, track * math.min(1, visible / total)))
+        end
+        holder:SetShown(max > 0)
     end
     scroll:EnableMouseWheel(true)
     scroll:SetScript("OnMouseWheel", function(_, delta)
         sync()
-        bar:SetValue((bar:GetValue() or 0) - delta * 40)
+        scrollBy(-delta * STEP)
     end)
     scroll:SetScript("OnSizeChanged", sync)
     scroll:SetScript("OnShow", sync)
@@ -225,7 +289,6 @@ function UI.ScrollArea(parent, child)
     scroll.bar, scroll.Sync = bar, sync
     return scroll
 end
-
 local function getHighlight()
     if highlight then return highlight end
     highlight = CreateFrame("Frame", nil, UIParent)
