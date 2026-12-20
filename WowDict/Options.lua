@@ -224,19 +224,23 @@ local function build(panel)
     for _, t in ipairs(ns.Packs.Targets(ns.SourceLanguage())) do
         langs[#langs + 1] = { value = t, text = ns.Locale.NativeName(t) }
     end
-    -- Language changes apply after a UI reload: offer it right here.
-    local reload = CreateFrame("Button", nil, panel, BackdropTemplateMixin and "BackdropTemplate" or nil)
-    reload:SetSize(160, 24)
-    ns.UI.Backdrop(reload, 0.9)
-    local rl = label(reload, T.RELOAD_NOW)
-    rl:SetTextColor(1, 0.82, 0)
-    rl:SetPoint("CENTER")
-    local hl = reload:CreateTexture(nil, "HIGHLIGHT")
-    hl:SetAllPoints()
-    hl:SetColorTexture(1, 1, 1, 0.12)
-    reload:SetScript("OnClick", function() ReloadUI() end)
-    reload:Hide()
-    local function changed() reload:Show() end
+    -- Language changes apply after a UI reload: offer it right here, next to
+    -- whichever language dropdown was changed.
+    local function reloadButton()
+        local reload = CreateFrame("Button", nil, panel, BackdropTemplateMixin and "BackdropTemplate" or nil)
+        reload:SetSize(160, 24)
+        ns.UI.Backdrop(reload, 0.9)
+        local rl = label(reload, T.RELOAD_NOW)
+        rl:SetTextColor(1, 0.82, 0)
+        rl:SetPoint("CENTER")
+        local hl = reload:CreateTexture(nil, "HIGHLIGHT")
+        hl:SetAllPoints()
+        hl:SetColorTexture(1, 1, 1, 0.12)
+        reload:SetScript("OnClick", function() ReloadUI() end)
+        reload:Hide()
+        reload:SetPoint("TOPLEFT", 262, y + 26)
+        return reload
+    end
 
     if #langs == 0 then
         local none = label(panel, T.NO_TARGET)
@@ -244,10 +248,11 @@ local function build(panel)
         place(none)
         y = y - 14
     else
+        local reload
         place(dropdown(panel, 220, langs, function() return ns.TargetLanguage() end,
-            function(v) db().target = v; changed() end), 32)
+            function(v) db().target = v; reload:Show() end), 32)
+        reload = reloadButton()
     end
-    reload:SetPoint("TOPLEFT", 262, y + 26)
     y = y - 6
 
     heading(T.OPT_UI_LANGUAGE)
@@ -257,8 +262,10 @@ local function build(panel)
             uiLangs[#uiLangs + 1] = { value = l, text = ns.Locale.NativeName(l) }
         end
     end
+    local uiReload
     place(dropdown(panel, 220, uiLangs, function() return db().uiLanguage or "AUTO" end,
-        function(v) db().uiLanguage = v; changed() end), 32)
+        function(v) db().uiLanguage = v; uiReload:Show() end), 32)
+    uiReload = reloadButton()
     y = y - 6
 
     heading(T.OPT_SOURCES)
