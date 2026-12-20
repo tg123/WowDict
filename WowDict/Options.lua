@@ -52,6 +52,9 @@ local function dropdown(parent, width, options, get, set)
     list:SetClampedToScreen(true)
     ns.UI.Backdrop(list, 0.97)
     list:Hide()
+    -- Clipping does not hide the button: buildScrolling closes these on scroll.
+    parent.dropdownLists = parent.dropdownLists or {}
+    table.insert(parent.dropdownLists, list)
     local function openList()
         list:SetScale(b:GetEffectiveScale() / UIParent:GetEffectiveScale())
         list:ClearAllPoints()
@@ -292,6 +295,9 @@ local function buildScrolling(frame, inset)
     local scroll = ns.UI.ScrollArea(frame, content)
     scroll:SetPoint("TOPLEFT", inset[1], -inset[2])
     scroll:SetPoint("BOTTOMRIGHT", -inset[3], inset[4])
+    scroll:HookScript("OnVerticalScroll", function()
+        for _, list in ipairs(content.dropdownLists or {}) do list:Hide() end
+    end)
     frame.content, frame.scroll = content, scroll
     return content
 end
