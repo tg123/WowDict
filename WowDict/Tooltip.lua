@@ -25,7 +25,8 @@ end
 -- lines: array of plain strings. Returns { {en=, zh=, key=, line=}, ... }.
 function TooltipPanel.Collect(lines)
     local items, seen = {}, {}
-    local function add(en, key, zh, line)
+    local function add(en, e, zh, line)
+        local key = e.lemma or e.key
         if #items >= MAX_ITEMS or seen[key] or not zh or zh == "" then return end
         seen[key] = true
         items[#items + 1] = { en = en, zh = zh, key = key, line = line }
@@ -42,13 +43,12 @@ function TooltipPanel.Collect(lines)
             local e = key and Dict.Get(key)
             if e and e.untranslatedWow and n == 1 then
                 e = Dict.LookupWord(words[1])
-                key = e and (e.lemma or e.key)
             end
             local zh = wowText(e, true)
             -- Multi-word names always; single words when WoW-only, in the
             -- glossary, or real English not hidden by the difficulty setting.
             if zh and (n > 1 or e.coined or e.wow or not e.generalFiltered) then
-                add(table.concat(words, " "), key, zh, line)
+                add(table.concat(words, " "), e, zh, line)
                 for i = 1, n do covered[i] = true end
             end
         end
@@ -62,7 +62,7 @@ function TooltipPanel.Collect(lines)
                     local e = key and Dict.Get(key)
                     local zh = wowText(e)
                     if zh then
-                        add(table.concat(words, " ", i, i + len - 1), key, zh, line)
+                        add(table.concat(words, " ", i, i + len - 1), e, zh, line)
                         for k = i, i + len - 1 do covered[k] = true end
                         i = i + len
                         matched = true
@@ -74,7 +74,7 @@ function TooltipPanel.Collect(lines)
                 if not covered[i] then
                     local e = Dict.LookupWord(words[i])
                     if e and (e.coined or e.untranslatedWow or (e.wow and #e.defs == 0)) then
-                        add(words[i], e.lemma or e.key, wowText(e, true), line)
+                        add(words[i], e, wowText(e, true), line)
                     end
                 end
                 i = i + 1

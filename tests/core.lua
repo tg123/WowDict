@@ -626,3 +626,27 @@ T.test("core: the word list keeps the whole sentence of wrapped text", function(
     Stub.Tick(1)
     f:Hide()
 end)
+T.test("core: the word list saves the sentence around the word when it is added", function()
+    fixture()
+    ns.db.wordList = {}
+    local f = Stub.Place(Stub.New("Frame", "QuestWrapTest", UIParent), 0, 800, 100, 100)
+    local fs = f:CreateFontString()
+    fs:SetFont("x", 10, "")
+    fs:SetJustifyH("LEFT")
+    fs:SetJustifyV("TOP")
+    fs:SetWordWrap(true)
+    fs:SetText("Go now. The grey wolves hunt at night. Be careful!")
+    Stub.Place(fs, 0, 800, 100, 60)
+    Stub.foci = { f }
+    Stub.keys.ALT = true
+    Stub.cursor = { 10, 785 } -- "wolves", first word of the second row
+    Stub.Tick(0.5)
+    -- Only the row above changes; the hovered row stays the same.
+    fs:SetText("Go now, the grey wolves hunt at night. Be careful!")
+    Stub.Tick(2.5)
+    T.ok(ns.Wordbook.Has("wolf"))
+    T.eq(ns.Wordbook.Get("wolf").ctx, "Go now, the grey wolves hunt at night.")
+    Stub.keys.ALT = false
+    Stub.Tick(1)
+    f:Hide()
+end)

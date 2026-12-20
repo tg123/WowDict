@@ -293,6 +293,8 @@ local function onUpdate(_, dt)
             local ok, hit = pcall(Sources.FindAt, mx, my, db.sources)
             if ok and hit and hitSig(hit) == lastSig then
                 dwell = nil
+                -- The text around the hovered row may have changed too.
+                lastLine = ns.HitSentence(hit)
                 addHovered()
             else
                 dwell = 0
