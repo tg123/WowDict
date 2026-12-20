@@ -110,7 +110,7 @@ jobs:
             echo
             git log --no-merges --format='- %s' ${prev:+$prev..}HEAD
           } > "$RUNNER_TEMP/CHANGELOG.md"
-          uv run --python 3.13 tools/release_stage.py --out "$RUNNER_TEMP/stage" --move \
+          uv run --python 3.13 --with fonttools tools/release_stage.py --out "$RUNNER_TEMP/stage" --move \
             --version "$version" --changelog "$RUNNER_TEMP/CHANGELOG.md" \
             --origin "https://github.com/$GITHUB_REPOSITORY" > "$RUNNER_TEMP/projects.tsv"
           cat "$RUNNER_TEMP/projects.tsv"

@@ -9,6 +9,9 @@ directory gets its own .pkgmeta for the BigWigs packager and a copy of LICENSE.
 Prints "slug<TAB>dir<TAB>curse<TAB>hash" per project for the release workflow;
 hash covers the project's addon files, so a project whose files did not change
 since the last release can be skipped.
+
+Release gate: the main project must ship WowDict/Fonts/WowDict.ttf covering
+every character of the addon's own text (check_font); staging fails otherwise.
 """
 import argparse
 import hashlib
@@ -98,6 +101,36 @@ def pkgmeta(folders, changelog, requires=()):
     return "\n".join(lines) + "\n"
 
 
+FONT = "WowDict/Fonts/WowDict.ttf"
+
+
+def check_font(d):
+    """Release gate for a staged main project: the bundled font must ship and
+    cover every character of the addon's own text and glossary, or labels
+    in those characters render blank (the font is generated, see
+    tools/build_font.py). Returns a list of problems."""
+    path = os.path.join(d, FONT)
+    if not os.path.isfile(path):
+        return ["%s is missing: run tools/build_font.py" % FONT]
+    from fontTools.ttLib import TTFont
+    cmap = TTFont(path).getBestCmap()
+    problems = []
+    for folder in ("WowDict", "WowDict_Glossary"):
+        base = os.path.join(d, folder)
+        if not os.path.isdir(base):
+            continue
+        for name in sorted(os.listdir(base)):
+            if not name.endswith(".lua"):
+                continue
+            with open(os.path.join(base, name), encoding="utf-8") as f:
+                text = f.read()
+            missing = sorted({c for c in text if 0x20 <= ord(c) <= 0xFFFF and ord(c) not in cmap})
+            if missing:
+                problems.append("%s/%s: %d characters not in %s: %s"
+                                % (folder, name, len(missing), FONT, ascii("".join(missing[:40]))))
+    return problems
+
+
 def commit(d, version, origin):
     # The packager only ships files git tracks, and our packs and font are
     # generated: give each project a throwaway repository with everything
@@ -150,8 +183,17 @@ def main():
         requires = [] if p["targets"] is None else [main_slug]
         with open(os.path.join(d, ".pkgmeta"), "w", encoding="utf-8", newline="\n") as f:
             f.write(pkgmeta(folders, args.changelog, requires))
+        if p["targets"] is None:
+            problems = check_font(d)
+            if problems:
+                sys.exit("release gate failed:\n  " + "\n  ".join(problems))
         if args.version:
             commit(d, args.version, args.origin)
+            if p["targets"] is None:
+                tracked = subprocess.run(["git", "-C", d, "ls-files", "--error-unmatch", FONT],
+                                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                if tracked.returncode != 0:
+                    sys.exit("release gate failed: %s is not committed, the packager would drop it" % FONT)
         print("%s: %d folders" % (p["slug"], len(folders)), file=sys.stderr)
         print("\t".join([p["slug"], d, p["curse"], content_hash(d, folders, requires)]))
 

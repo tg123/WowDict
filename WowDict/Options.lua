@@ -44,12 +44,27 @@ local function dropdown(parent, width, options, get, set)
     arrow:SetSize(20, 20)
     arrow:SetPoint("RIGHT", -2, 0)
 
-    local list = CreateFrame("Frame", nil, b, template)
+    -- The list lives on UIParent: the settings sit in a scroll area that
+    -- would clip it. It opens upward when there is no room below.
+    local list = CreateFrame("Frame", nil, UIParent, template)
     list:SetFrameStrata("FULLSCREEN_DIALOG")
-    list:SetPoint("TOPLEFT", b, "BOTTOMLEFT", 0, -2)
     list:SetSize(width, #options * 20 + 12)
+    list:SetClampedToScreen(true)
     ns.UI.Backdrop(list, 0.97)
     list:Hide()
+    -- Clipping does not hide the button: buildScrolling closes these on scroll.
+    parent.dropdownLists = parent.dropdownLists or {}
+    table.insert(parent.dropdownLists, list)
+    local function openList()
+        list:SetScale(b:GetEffectiveScale() / UIParent:GetEffectiveScale())
+        list:ClearAllPoints()
+        if (b:GetBottom() or 0) - 2 < list:GetHeight() then
+            list:SetPoint("BOTTOMLEFT", b, "TOPLEFT", 0, 2)
+        else
+            list:SetPoint("TOPLEFT", b, "BOTTOMLEFT", 0, -2)
+        end
+        list:Show()
+    end
 
     local function textOf(v)
         for _, o in ipairs(options) do
@@ -75,7 +90,9 @@ local function dropdown(parent, width, options, get, set)
         end)
     end
 
-    b:SetScript("OnClick", function() list:SetShown(not list:IsShown()) end)
+    b:SetScript("OnClick", function()
+        if list:IsShown() then list:Hide() else openList() end
+    end)
     b:SetScript("OnHide", function() list:Hide() end)
     parent:HookScript("OnShow", refresh)
     refresh()
@@ -210,19 +227,23 @@ local function build(panel)
     for _, t in ipairs(ns.Packs.Targets(ns.SourceLanguage())) do
         langs[#langs + 1] = { value = t, text = ns.Locale.NativeName(t) }
     end
-    -- Language changes apply after a UI reload: offer it right here.
-    local reload = CreateFrame("Button", nil, panel, BackdropTemplateMixin and "BackdropTemplate" or nil)
-    reload:SetSize(160, 24)
-    ns.UI.Backdrop(reload, 0.9)
-    local rl = label(reload, T.RELOAD_NOW)
-    rl:SetTextColor(1, 0.82, 0)
-    rl:SetPoint("CENTER")
-    local hl = reload:CreateTexture(nil, "HIGHLIGHT")
-    hl:SetAllPoints()
-    hl:SetColorTexture(1, 1, 1, 0.12)
-    reload:SetScript("OnClick", function() ReloadUI() end)
-    reload:Hide()
-    local function changed() reload:Show() end
+    -- Language changes apply after a UI reload: offer it right here, next to
+    -- whichever language dropdown was changed.
+    local function reloadButton()
+        local reload = CreateFrame("Button", nil, panel, BackdropTemplateMixin and "BackdropTemplate" or nil)
+        reload:SetSize(160, 24)
+        ns.UI.Backdrop(reload, 0.9)
+        local rl = label(reload, T.RELOAD_NOW)
+        rl:SetTextColor(1, 0.82, 0)
+        rl:SetPoint("CENTER")
+        local hl = reload:CreateTexture(nil, "HIGHLIGHT")
+        hl:SetAllPoints()
+        hl:SetColorTexture(1, 1, 1, 0.12)
+        reload:SetScript("OnClick", function() ReloadUI() end)
+        reload:Hide()
+        reload:SetPoint("TOPLEFT", 262, y + 26)
+        return reload
+    end
 
     if #langs == 0 then
         local none = label(panel, T.NO_TARGET)
@@ -230,10 +251,11 @@ local function build(panel)
         place(none)
         y = y - 14
     else
+        local reload
         place(dropdown(panel, 220, langs, function() return ns.TargetLanguage() end,
-            function(v) db().target = v; changed() end), 32)
+            function(v) db().target = v; reload:Show() end), 32)
+        reload = reloadButton()
     end
-    reload:SetPoint("TOPLEFT", 262, y + 26)
     y = y - 6
 
     heading(T.OPT_UI_LANGUAGE)
@@ -243,8 +265,10 @@ local function build(panel)
             uiLangs[#uiLangs + 1] = { value = l, text = ns.Locale.NativeName(l) }
         end
     end
+    local uiReload
     place(dropdown(panel, 220, uiLangs, function() return db().uiLanguage or "AUTO" end,
-        function(v) db().uiLanguage = v; changed() end), 32)
+        function(v) db().uiLanguage = v; uiReload:Show() end), 32)
+    uiReload = reloadButton()
     y = y - 6
 
     heading(T.OPT_SOURCES)
@@ -271,6 +295,9 @@ local function buildScrolling(frame, inset)
     local scroll = ns.UI.ScrollArea(frame, content)
     scroll:SetPoint("TOPLEFT", inset[1], -inset[2])
     scroll:SetPoint("BOTTOMRIGHT", -inset[3], inset[4])
+    scroll:HookScript("OnVerticalScroll", function()
+        for _, list in ipairs(content.dropdownLists or {}) do list:Hide() end
+    end)
     frame.content, frame.scroll = content, scroll
     return content
 end
