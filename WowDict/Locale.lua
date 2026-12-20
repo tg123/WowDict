@@ -74,8 +74,8 @@ S.enUS = {
     WORDBOOK = "Word list", REMOVE = "Remove", LOOKED_UP = "Looked up %d times",
     WORDBOOK_EMPTY = "Words you hover for a second are collected here. Click the star next to a word to mark it for learning.",
     EXPORT = "Export", EXPORT_TITLE = "Export %d words",
-    EXPORT_HINT = "Press Ctrl+A then Ctrl+C to copy. Each line is word, translation and context, separated by tabs. Starred words are "
-        .. "exported, or all words when none is starred.",
+    EXPORT_HINT = "Press Ctrl+A then Ctrl+C to copy. Each line is word, translation and context as CSV. Starred words are exported, or "
+        .. "all words when none is starred.",
     OPT_MORE_PACKS = "More languages: search \"WowDict: Any\" in the CurseForge app or on "
         .. "curseforge.com, install the pack for your language, then restart the game.",
     NO_TARGET = "No language pack installed. Install a \"WowDict: Any → <language>\" pack to turn on word lookup.",
@@ -104,7 +104,7 @@ S.zhCN = {
     WORDBOOK = "生词本", REMOVE = "删除", LOOKED_UP = "查过 %d 次",
     WORDBOOK_EMPTY = "按住取词键停留约一秒的单词会自动收录到这里。点击单词旁的星标，标记要背的词。",
     EXPORT = "导出", EXPORT_TITLE = "导出 %d 个单词",
-    EXPORT_HINT = "按 Ctrl+A 全选、Ctrl+C 复制。每行依次是单词、释义、例句，以制表符分隔。只导出带星标的单词；没有星标时导出全部。",
+    EXPORT_HINT = "按 Ctrl+A 全选、Ctrl+C 复制。每行依次是单词、释义、例句（CSV 格式）。只导出带星标的单词；没有星标时导出全部。",
     OPT_MORE_PACKS = "更多语言：在 CurseForge 客户端或 curseforge.com 搜索“WowDict: Any”，安装所需语言的语言包，然后重启游戏。",
     NO_TARGET = "未安装语言包。请安装“WowDict: Any → <语言>”语言包以开启取词。",
     OPT_GAMEPAD = "手柄：在 按键设置 > 插件 > WowDict 中绑定“固定文字”和“下一个/上一个单词”。",
@@ -132,7 +132,7 @@ S.zhTW = {
     WORDBOOK = "生字本", REMOVE = "刪除", LOOKED_UP = "查過 %d 次",
     WORDBOOK_EMPTY = "按住取詞鍵停留約一秒的單字會自動收錄到這裡。點擊單字旁的星號，標記要背的字。",
     EXPORT = "匯出", EXPORT_TITLE = "匯出 %d 個單字",
-    EXPORT_HINT = "按 Ctrl+A 全選、Ctrl+C 複製。每行依序是單字、釋義、例句，以 Tab 分隔。只匯出有星號的單字；沒有星號時匯出全部。",
+    EXPORT_HINT = "按 Ctrl+A 全選、Ctrl+C 複製。每行依序是單字、釋義、例句（CSV 格式）。只匯出有星號的單字；沒有星號時匯出全部。",
     OPT_MORE_PACKS = "更多語言：在 CurseForge 用戶端或 curseforge.com 搜尋「WowDict: Any」，安裝所需語言的語言包，然後重新啟動遊戲。",
     NO_TARGET = "未安裝語言包。請安裝「WowDict: Any → <語言>」語言包以開啟取詞。",
     OPT_GAMEPAD = "手把：在 按鍵設定 > 插件 > WowDict 中綁定「固定文字」和「下一個/上一個單字」。",
@@ -161,8 +161,8 @@ S.deDE = {
     WORDBOOK_EMPTY = "Wörter, über denen du etwa eine Sekunde verweilst, werden hier gesammelt. Klicke auf den Stern neben einem Wort, "
         .. "um es zum Lernen zu markieren.",
     EXPORT = "Exportieren", EXPORT_TITLE = "%d Wörter exportieren",
-    EXPORT_HINT = "Strg+A und Strg+C drücken zum Kopieren. Jede Zeile enthält Wort, Übersetzung und Kontext, durch Tabs getrennt. "
-        .. "Exportiert werden markierte Wörter, ohne Markierung alle.",
+    EXPORT_HINT = "Strg+A und Strg+C drücken zum Kopieren. Jede Zeile enthält Wort, Übersetzung und Kontext im CSV-Format. Exportiert "
+        .. "werden markierte Wörter, ohne Markierung alle.",
     OPT_MORE_PACKS = "Weitere Sprachen: Suche in der CurseForge-App oder auf curseforge.com nach „WowDict: "
         .. "Any“, installiere das Paket deiner Sprache und starte das Spiel neu.",
     NO_TARGET = "Kein Sprachpaket installiert. Installiere ein „WowDict: Any → <Sprache>“-Paket, um die Wortsuche zu aktivieren.",
@@ -192,8 +192,8 @@ S.frFR = {
     WORDBOOK_EMPTY = "Les mots survolés pendant une seconde sont rassemblés ici. Cliquez sur l'étoile à côté d'un mot pour le marquer à "
         .. "apprendre.",
     EXPORT = "Exporter", EXPORT_TITLE = "Exporter %d mots",
-    EXPORT_HINT = "Appuyez sur Ctrl+A puis Ctrl+C pour copier. Chaque ligne contient le mot, la traduction et le contexte, séparés par "
-        .. "des tabulations. Les mots marqués d'une étoile sont exportés, ou tous s'il n'y en a aucun.",
+    EXPORT_HINT = "Appuyez sur Ctrl+A puis Ctrl+C pour copier. Chaque ligne contient le mot, la traduction et le contexte au format CSV. "
+        .. "Les mots marqués d'une étoile sont exportés, ou tous s'il n'y en a aucun.",
     OPT_MORE_PACKS = "Plus de langues : cherchez « WowDict: Any » dans l'application CurseForge ou sur "
         .. "curseforge.com, installez le pack de votre langue, puis redémarrez le jeu.",
     NO_TARGET = "Aucun pack de langue installé. Installez un pack « WowDict: Any → <langue> » pour activer la recherche de mots.",
@@ -223,8 +223,8 @@ S.esES = {
     WORDBOOK_EMPTY = "Las palabras sobre las que te detienes un segundo se guardan aquí. Haz clic en la estrella junto a una palabra "
         .. "para marcarla para estudiar.",
     EXPORT = "Exportar", EXPORT_TITLE = "Exportar %d palabras",
-    EXPORT_HINT = "Pulsa Ctrl+A y luego Ctrl+C para copiar. Cada línea contiene palabra, traducción y contexto, separados por "
-        .. "tabulaciones. Se exportan las palabras con estrella, o todas si no hay ninguna.",
+    EXPORT_HINT = "Pulsa Ctrl+A y luego Ctrl+C para copiar. Cada línea contiene palabra, traducción y contexto en formato CSV. Se "
+        .. "exportan las palabras con estrella, o todas si no hay ninguna.",
     OPT_MORE_PACKS = "Más idiomas: busca «WowDict: Any» en la aplicación de CurseForge o en "
         .. "curseforge.com, instala el paquete de tu idioma y reinicia el juego.",
     NO_TARGET = "No hay ningún paquete de idioma instalado. Instala un paquete «WowDict: "
@@ -256,8 +256,8 @@ S.itIT = {
     WORDBOOK_EMPTY = "Le parole su cui ti soffermi per un secondo vengono raccolte qui. Fai clic sulla stella accanto a una parola per "
         .. "segnarla da studiare.",
     EXPORT = "Esporta", EXPORT_TITLE = "Esporta %d parole",
-    EXPORT_HINT = "Premi Ctrl+A e poi Ctrl+C per copiare. Ogni riga contiene parola, traduzione e contesto, separati da tabulazioni. "
-        .. "Vengono esportate le parole con la stella, o tutte se non ce n'è nessuna.",
+    EXPORT_HINT = "Premi Ctrl+A e poi Ctrl+C per copiare. Ogni riga contiene parola, traduzione e contesto in formato CSV. Vengono "
+        .. "esportate le parole con la stella, o tutte se non ce n'è nessuna.",
     OPT_MORE_PACKS = "Altre lingue: cerca «WowDict: Any» nell'app CurseForge o su curseforge.com, "
         .. "installa il pacchetto della tua lingua e riavvia il gioco.",
     NO_TARGET = "Nessun pacchetto lingua installato. Installa un pacchetto «WowDict: Any → <lingua>» per attivare la ricerca delle parole.",
@@ -287,8 +287,8 @@ S.ptBR = {
     WORDBOOK_EMPTY = "As palavras em que você para o cursor por um segundo são reunidas aqui. Clique na estrela ao lado de uma palavra "
         .. "para marcá-la para estudar.",
     EXPORT = "Exportar", EXPORT_TITLE = "Exportar %d palavras",
-    EXPORT_HINT = "Pressione Ctrl+A e depois Ctrl+C para copiar. Cada linha contém palavra, tradução e contexto, separados por "
-        .. "tabulações. São exportadas as palavras com estrela, ou todas se não houver nenhuma.",
+    EXPORT_HINT = "Pressione Ctrl+A e depois Ctrl+C para copiar. Cada linha contém palavra, tradução e contexto em formato CSV. São "
+        .. "exportadas as palavras com estrela, ou todas se não houver nenhuma.",
     OPT_MORE_PACKS = "Mais idiomas: procure \"WowDict: Any\" no app do CurseForge ou em "
         .. "curseforge.com, instale o pacote do seu idioma e reinicie o jogo.",
     NO_TARGET = "Nenhum pacote de idioma instalado. Instale um pacote \"WowDict: Any → <idioma>\" para ativar a consulta de palavras.",
@@ -318,7 +318,7 @@ S.ruRU = {
     WORDBOOK_EMPTY = "Сюда попадают слова, на которых курсор задержался примерно на секунду. Нажмите на звезду рядом со словом, чтобы "
         .. "отметить его для изучения.",
     EXPORT = "Экспорт", EXPORT_TITLE = "Экспорт слов: %d",
-    EXPORT_HINT = "Нажмите Ctrl+A, затем Ctrl+C, чтобы скопировать. Каждая строка содержит слово, перевод и контекст через табуляцию. "
+    EXPORT_HINT = "Нажмите Ctrl+A, затем Ctrl+C, чтобы скопировать. Каждая строка содержит слово, перевод и контекст в формате CSV. "
         .. "Экспортируются отмеченные звездой слова, а если таких нет, то все.",
     OPT_MORE_PACKS = "Другие языки: найдите «WowDict: Any» в приложении CurseForge или на "
         .. "curseforge.com, установите пакет нужного языка и перезапустите игру.",
@@ -348,7 +348,7 @@ S.koKR = {
     WORDBOOK = "단어장", REMOVE = "삭제", LOOKED_UP = "%d번 찾아봄",
     WORDBOOK_EMPTY = "약 1초 동안 마우스를 올려 둔 단어가 여기에 모입니다. 단어 옆의 별을 눌러 외울 단어로 표시하세요.",
     EXPORT = "내보내기", EXPORT_TITLE = "단어 %d개 내보내기",
-    EXPORT_HINT = "Ctrl+A, Ctrl+C를 눌러 복사하세요. 각 줄은 단어, 번역, 문맥이 탭으로 구분되어 있습니다. 별표한 단어만 내보내며, 별표가 없으면 모든 단어를 내보냅니다.",
+    EXPORT_HINT = "Ctrl+A, Ctrl+C를 눌러 복사하세요. 각 줄은 단어, 번역, 문맥이 CSV 형식으로 들어 있습니다. 별표한 단어만 내보내며, 별표가 없으면 모든 단어를 내보냅니다.",
     OPT_MORE_PACKS = "다른 언어: CurseForge 앱이나 curseforge.com에서 \"WowDict: Any\"를 검색해 원하는 언어 팩을 설치한 뒤 게임을 다시 시작하세요.",
     NO_TARGET = "설치된 언어 팩이 없습니다. 단어 조회를 켜려면 \"WowDict: Any → <언어>\" 팩을 설치하세요.",
     OPT_GAMEPAD = "게임패드: 단축키 설정 > 애드온 > WowDict에서 \"고정\"과 \"읽기: 다음/이전 단어\"를 지정하세요.",
@@ -376,7 +376,7 @@ S.jaJP = {
     WORDBOOK = "単語帳", REMOVE = "削除", LOOKED_UP = "%d回検索",
     WORDBOOK_EMPTY = "約1秒カーソルを合わせた単語がここに集まります。単語の横の星をクリックすると、覚える単語として印が付きます。",
     EXPORT = "エクスポート", EXPORT_TITLE = "%d語をエクスポート",
-    EXPORT_HINT = "Ctrl+A、Ctrl+Cでコピーしてください。各行は単語・訳・例文をタブで区切っています。星の付いた単語を書き出します。星がない場合はすべて書き出します。",
+    EXPORT_HINT = "Ctrl+A、Ctrl+Cでコピーしてください。各行は単語・訳・例文のCSV形式です。星の付いた単語を書き出します。星がない場合はすべて書き出します。",
     OPT_MORE_PACKS = "他の言語：CurseForgeアプリまたはcurseforge.comで「WowDict: Any」を検索し、"
         .. "必要な言語パックをインストールしてからゲームを再起動してください。",
     NO_TARGET = "言語パックがありません。単語検索を使うには「WowDict: Any → <言語>」をインストールしてください。",

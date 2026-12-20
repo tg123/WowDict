@@ -13,7 +13,6 @@ local WIDTH, HEIGHT = 560, 430
 local LIST_WIDTH = 180
 local ROWS = 15
 local ROW_HEIGHT = 20
-local BOOK_WIDTH = 110
 -- Raid target star: present in every client.
 local STAR = "Interface\\TargetingFrame\\UI-RaidTargetingIcon_1"
 
@@ -44,8 +43,9 @@ local function selectKey(key)
     end
     local text
     if key then
-        local e = Dict.Get(key)
-        if not e or e.untranslatedWow then e = Dict.LookupWord(key) end
+        -- Words hidden by difficulty still show: the user asked for this one.
+        local e = Dict.GetUnfiltered(key)
+        if not e or e.untranslatedWow then e = Dict.LookupWord(key) or e end
         text = (e and UI.FormatEntry(e, key, ns.db) or UI.FormatNotFound(key)) .. bookInfo(key)
     end
     frame.detail:SetText(text or "")
@@ -92,7 +92,11 @@ function Lookup.Refresh()
         row:SetShown(key ~= nil)
         row.sel:SetShown(key ~= nil and key == frame.selected)
     end
-    frame.bookButton:SetText(ns.T.WORDBOOK .. " (" .. Wordbook.Count() .. ")")
+    if frame.book then
+        frame.title:SetText(ns.T.WORDBOOK .. " (" .. Wordbook.Count() .. ")")
+    else
+        frame.title:SetText(ns.T.LOOKUP_TITLE)
+    end
     if frame.book then frame.bookButton:LockHighlight() else frame.bookButton:UnlockHighlight() end
     frame.remove:SetShown(frame.book)
     frame.export:SetShown(frame.book)
@@ -108,6 +112,28 @@ function Lookup.ShowWordbook(on)
     frame.box:SetText("")
     frame.settingText = false
     search("")
+end
+
+-- Reloads the word list in place (new words while it is open), keeping the selection.
+local function reloadWordbook()
+    if not (frame and frame.book) then return end
+    local selected, offset = frame.selected, frame.offset
+    search(frame.box:GetText())
+    frame.offset = math.min(offset, math.max(0, #frame.results - ROWS))
+    Lookup.Refresh()
+    for _, k in ipairs(frame.results) do
+        if k == selected then
+            selectKey(k)
+            break
+        end
+    end
+end
+
+-- Wordbook.lua calls this after recording a word.
+function Lookup.OnWordbookChanged()
+    if frame and frame:IsShown() then
+        if frame.book then reloadWordbook() else Lookup.Refresh() end
+    end
 end
 
 function Lookup.ToggleStar(key)
@@ -184,7 +210,7 @@ local function getExport()
     return f
 end
 
--- Opens the export window with the word list as tab-separated text, selected for copying.
+-- Opens the export window with the word list as CSV, selected for copying.
 function Lookup.Export()
     local keys = Wordbook.ExportKeys()
     local f = getExport()
@@ -233,70 +259,80 @@ function create()
     local close = CreateFrame("Button", nil, f, "UIPanelCloseButton")
     close:SetPoint("TOPRIGHT", 0, 0)
 
-    -- Settings button that looks like the close button with a yellow gear.
+    -- Title bar buttons that look like the close button with a yellow icon.
     -- Red-button clients (Retail, Forever, recent Classic) have no blank square
     -- red button atlas, so reuse the close button's art at its exact size and
     -- hide the X under the red button's center slice (same height and gold
     -- top/bottom edges). Other clients get a square standard button.
-    local GEAR_ATLAS = "questlog-icon-setting"
     local closeTex = close.GetNormalTexture and close:GetNormalTexture()
     local closeAtlas = closeTex and closeTex.GetAtlas and closeTex:GetAtlas()
     local redStyle = type(closeAtlas) == "string" and closeAtlas:lower():find("redbutton%-exit") ~= nil
-    local settings
-    if redStyle then
-        settings = CreateFrame("Button", nil, f)
-        settings:SetSize(close:GetSize())
-        settings:SetNormalAtlas(closeAtlas)
-        local pushedTex = close:GetPushedTexture()
-        settings:SetPushedAtlas(pushedTex and pushedTex:GetAtlas() or closeAtlas)
-        -- Soft highlight: the close button's own highlight art may include the X.
-        local hl = settings:CreateTexture(nil, "HIGHLIGHT")
-        hl:SetPoint("TOPLEFT", 3, -3)
-        hl:SetPoint("BOTTOMRIGHT", -3, 3)
-        hl:SetColorTexture(1, 1, 1, 0.15)
-        local cover = settings:CreateTexture(nil, "OVERLAY", nil, 1)
-        cover:SetAtlas("_128-redbutton-center")
-        local w = settings:GetWidth()
-        cover:SetPoint("TOPLEFT", w * 0.2, 0)
-        cover:SetPoint("BOTTOMRIGHT", -w * 0.2, 0)
-        settings:HookScript("OnMouseDown", function() cover:SetAtlas("_128-redbutton-center-pressed") end)
-        settings:HookScript("OnMouseUp", function() cover:SetAtlas("_128-redbutton-center") end)
-    else
-        settings = CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
-        settings:SetSize(22, 22)
-        settings:SetText("")
+    -- setIcon(texture) sets the icon art. tip stays English: GameTooltip's font has no Chinese glyphs.
+    local function titleButton(anchor, setIcon, tip, onClick)
+        local b
+        if redStyle then
+            b = CreateFrame("Button", nil, f)
+            b:SetSize(close:GetSize())
+            b:SetNormalAtlas(closeAtlas)
+            local pushedTex = close:GetPushedTexture()
+            b:SetPushedAtlas(pushedTex and pushedTex:GetAtlas() or closeAtlas)
+            -- Soft highlight: the close button's own highlight art may include the X.
+            local hl = b:CreateTexture(nil, "HIGHLIGHT")
+            hl:SetPoint("TOPLEFT", 3, -3)
+            hl:SetPoint("BOTTOMRIGHT", -3, 3)
+            hl:SetColorTexture(1, 1, 1, 0.15)
+            local cover = b:CreateTexture(nil, "OVERLAY", nil, 1)
+            cover:SetAtlas("_128-redbutton-center")
+            local w = b:GetWidth()
+            cover:SetPoint("TOPLEFT", w * 0.2, 0)
+            cover:SetPoint("BOTTOMRIGHT", -w * 0.2, 0)
+            b:HookScript("OnMouseDown", function() cover:SetAtlas("_128-redbutton-center-pressed") end)
+            b:HookScript("OnMouseUp", function() cover:SetAtlas("_128-redbutton-center") end)
+        else
+            b = CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
+            b:SetSize(22, 22)
+            b:SetText("")
+        end
+        b:SetPoint("RIGHT", anchor, "LEFT", redStyle and 0 or -2, 0)
+        local size = b:GetHeight()
+        local icon = b:CreateTexture(nil, "OVERLAY", nil, 2)
+        setIcon(icon)
+        icon:SetSize(size * 0.5, size * 0.5)
+        icon:SetPoint("CENTER")
+        -- Same gold as the close button's X, whatever the source colours are.
+        if icon.SetDesaturated then icon:SetDesaturated(true) end
+        icon:SetVertexColor(1, 0.82, 0)
+        b:HookScript("OnMouseDown", function() icon:SetPoint("CENTER", 1, -1) end)
+        b:HookScript("OnMouseUp", function() icon:SetPoint("CENTER") end)
+        b:SetScript("OnClick", onClick)
+        b:SetScript("OnEnter", function(self)
+            GameTooltip:SetOwner(self, "ANCHOR_TOP")
+            GameTooltip:SetText(tip)
+            GameTooltip:Show()
+        end)
+        b:SetScript("OnLeave", function() GameTooltip:Hide() end)
+        return b
     end
-    settings:SetPoint("RIGHT", close, "LEFT", redStyle and 0 or -2, 0)
-    local size = settings:GetHeight()
-    local gear = settings:CreateTexture(nil, "OVERLAY", nil, 2)
-    if C_Texture and C_Texture.GetAtlasInfo and C_Texture.GetAtlasInfo(GEAR_ATLAS) then
-        gear:SetAtlas(GEAR_ATLAS)
-    else
-        gear:SetTexture("Interface\\Icons\\INV_Misc_Gear_01")
-        gear:SetTexCoord(0.08, 0.92, 0.08, 0.92)
-    end
-    gear:SetSize(size * 0.5, size * 0.5)
-    gear:SetPoint("CENTER")
-    -- Same gold as the close button's X, whatever the source colours are.
-    if gear.SetDesaturated then gear:SetDesaturated(true) end
-    gear:SetVertexColor(1, 0.82, 0)
-    settings:HookScript("OnMouseDown", function() gear:SetPoint("CENTER", 1, -1) end)
-    settings:HookScript("OnMouseUp", function() gear:SetPoint("CENTER") end)
-    settings:SetScript("OnClick", function()
+
+    local GEAR_ATLAS = "questlog-icon-setting"
+    f.settingsButton = titleButton(close, function(icon)
+        if C_Texture and C_Texture.GetAtlasInfo and C_Texture.GetAtlasInfo(GEAR_ATLAS) then
+            icon:SetAtlas(GEAR_ATLAS)
+        else
+            icon:SetTexture("Interface\\Icons\\INV_Misc_Gear_01")
+            icon:SetTexCoord(0.08, 0.92, 0.08, 0.92)
+        end
+    end, "Settings", function()
         f:Hide()
         ns.Options.Open()
     end)
-    -- GameTooltip text stays English: its font has no Chinese glyphs.
-    settings:SetScript("OnEnter", function(self)
-        GameTooltip:SetOwner(self, "ANCHOR_TOP")
-        GameTooltip:SetText("Settings")
-        GameTooltip:Show()
-    end)
-    settings:SetScript("OnLeave", function() GameTooltip:Hide() end)
-    f.settingsButton = settings
+    -- Word list: the same star as on the rows.
+    f.bookButton = titleButton(f.settingsButton, function(icon) icon:SetTexture(STAR) end,
+        "Word list", function() Lookup.ShowWordbook(not f.book) end)
+    f.title = title
 
     local box = CreateFrame("EditBox", nil, f, "InputBoxTemplate")
-    box:SetSize(WIDTH - 50 - BOOK_WIDTH, 24)
+    box:SetSize(WIDTH - 40, 24)
     box:SetPoint("TOPLEFT", 20, -34)
     box:SetAutoFocus(false)
     UI.ApplyFont(box)
@@ -318,11 +354,6 @@ function create()
     hint:SetPoint("LEFT", box, "LEFT", 4, 0)
     hint:SetText(ns.T.LOOKUP_HINT)
     box:HookScript("OnTextChanged", function(self) hint:SetShown(self:GetText() == "") end)
-
-    local book = button(f, ns.T.WORDBOOK, BOOK_WIDTH)
-    book:SetPoint("LEFT", box, "RIGHT", 8, 0)
-    book:SetScript("OnClick", function() Lookup.ShowWordbook(not f.book) end)
-    f.bookButton = book
 
     f.export = button(f, ns.T.EXPORT, 140)
     f.export:SetPoint("BOTTOMLEFT", 12, 10)
@@ -406,7 +437,7 @@ function Lookup.Open(query)
         frame.settingText = false
         search(query)
     else
-        Lookup.Refresh()
+        if frame.book then reloadWordbook() else Lookup.Refresh() end
         frame.box:SetFocus()
     end
 end

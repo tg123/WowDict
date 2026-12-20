@@ -187,6 +187,19 @@ function Dict.Get(key)
     return hit or nil
 end
 
+-- Like Dict.Get, but also returns words hidden by difficulty (for words
+-- the user chose: the dictionary window and the word list). Not cached.
+function Dict.GetUnfiltered(key)
+    local e, filtered = Dict.Get(key)
+    if e or not filtered then return e end
+    local saved = levelFor
+    levelFor = function() return 1 end
+    local ok, entry = pcall(getUncached, key)
+    levelFor = saved
+    if ok and entry ~= FILTERED then return entry end
+    return nil
+end
+
 -- Looks up one word token, trying lemmas and hyphen parts.
 -- Returns entry, or nil and whether a match was hidden by difficulty.
 function Dict.LookupWord(token)

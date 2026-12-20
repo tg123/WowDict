@@ -2,7 +2,7 @@ local _, ns = ...
 
 -- Word list: words the user dwells on while hovering are counted
 -- automatically, and words starred in the dictionary window are the ones to
--- learn. The list exports as tab-separated text: word, translation, context.
+-- learn. The list exports as CSV: word, translation, context.
 -- Stored per game-text language: WowDictDB.wordbook[source][key] =
 -- { n = times looked up, star = true|nil, ctx = last sentence, t = time }.
 local Wordbook = {}
@@ -65,6 +65,8 @@ function Wordbook.Record(key, context)
     w.t = now()
     w.ctx = cleanContext(context) or w.ctx
     if w.n == 1 then prune(list) end
+    -- Lookup.lua loads after this file.
+    if ns.Lookup then ns.Lookup.OnWordbookChanged() end
 end
 
 function Wordbook.Get(key)
@@ -137,32 +139,39 @@ function Wordbook.ExportKeys()
 end
 
 -- One field of a tab-separated line.
+-- One CSV field: quoted, quotes doubled, on one line.
 local function field(s)
+    return '"' .. s:gsub("[\t\r\n]+", " "):gsub('"', '""') .. '"'
+end
+
+local function oneLine(s)
     return (s:gsub("[\t\r\n]+", " "))
 end
 
--- Translation of key on one line (meanings separated by "; ").
+-- Translation of key on one line (meanings separated by "; "), ignoring
+-- difficulty: the user chose this word.
 function Wordbook.Translation(key)
     local Dict = ns.Dict
-    local e = Dict.Get(key)
+    local e = Dict.GetUnfiltered(key)
     if not e or e.untranslatedWow then e = Dict.LookupWord(key) or e end
     if not e then return "" end
     local lines = {}
-    if e.phonetic then lines[#lines + 1] = "[" .. field(e.phonetic) .. "]" end
+    if e.phonetic then lines[#lines + 1] = "[" .. oneLine(e.phonetic) .. "]" end
     for _, s in ipairs({ e.official, e.wowWord, e.wow }) do
-        if s then lines[#lines + 1] = field(s) end
+        if s then lines[#lines + 1] = oneLine(s) end
     end
-    for _, d in ipairs(e.defs or {}) do lines[#lines + 1] = field(d) end
+    for _, d in ipairs(e.defs or {}) do lines[#lines + 1] = oneLine(d) end
     return table.concat(lines, "; ")
 end
 
--- Export text: one word per line, tab-separated word, translation and context.
+-- Export text: CSV, one word per line: word, translation, context.
+-- (Not tab-separated: WoW's edit box cannot display tabs.)
 function Wordbook.Export(keys)
     ns.EnsureDict()
     local out = {}
     for _, k in ipairs(keys or Wordbook.ExportKeys()) do
         local w = Wordbook.Get(k)
-        out[#out + 1] = field(k) .. "\t" .. Wordbook.Translation(k) .. "\t" .. field(w and w.ctx or "")
+        out[#out + 1] = field(k) .. "," .. field(Wordbook.Translation(k)) .. "," .. field(w and w.ctx or "")
     end
     return table.concat(out, "\n") .. "\n"
 end
