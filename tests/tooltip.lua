@@ -103,6 +103,28 @@ T.test("tooltip panel: holding the lookup key adds its terms to the word list", 
     _G.GameTooltip = nil
 end)
 
+T.test("tooltip panel: with lookup key None the mouse must stay still", function()
+    T.fixture(GENERAL, NAMES)
+    ns.db.wordList = {}
+    ns.db.modifier = "NONE"
+    local tip = Stub.Place(Stub.New("GameTooltip", "GameTooltip", UIParent), 100, 500, 200, 60)
+    tip.NumLines = function() return 1 end
+    tip:CreateFontString("GameTooltipTextLeft1"):SetText("Thunderfury")
+    Stub.cursor = { 10, 10 }
+    Panel.Update(tip, 1)
+    Panel.Update(tip, 1.5)
+    Stub.cursor = { 20, 10 }
+    Panel.Update(tip, 1)
+    T.eq(ns.Wordbook.Count(), 0, "moving restarts the countdown")
+    Panel.Update(tip, 1)
+    Panel.Update(tip, 1.2)
+    T.ok(ns.Wordbook.Has("thunderfury"), "added after two still seconds")
+    ns.db.modifier = "ALT"
+    tip:Hide()
+    Panel.Update(tip)
+    _G.GameTooltip = nil
+end)
+
 T.test("lookup window: prefix suggestions, details and reverse search", function()
     local you = "\228\189\160" -- 你
     T.fixture(GENERAL, NAMES, nil, { ["\228\189"] = you .. "\tyoung\n" .. you .. "\228\187\172\tyoung\n" })
