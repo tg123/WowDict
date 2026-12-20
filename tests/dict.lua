@@ -176,3 +176,13 @@ T.test("dict: unfiltered lookups ignore difficulty for lemmas and general meanin
     T.eq(Dict.LookupWord("wolves"), nil, "the filter still applies afterwards")
     ns.SetPackLevel("T_general", 1)
 end)
+
+T.test("dict: wordbook export neutralizes spreadsheet formulas", function()
+    local ns = T.ns
+    ns.db.wordList = {}
+    T.fixture({ wo = "wolf\t1\twʊlf\tn. 狼\n" })
+    ns.ResetDict()
+    ns.Wordbook.Add("wolf", "=HYPERLINK(\"x\")")
+    T.contains(ns.Wordbook.Export({ "wolf" }), "\"'=HYPERLINK(\"\"x\"\")\"")
+    ns.db.wordList = {}
+end)

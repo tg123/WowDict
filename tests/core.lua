@@ -588,3 +588,41 @@ T.test("core: scroll bar hides when content fits; thumb follows size and positio
     T.ok(not s.bar:IsShown(), "hidden when everything fits")
     T.eq(s:GetVerticalScroll(), 0)
 end)
+T.test("core: a name found only as a whole line is added to the word list", function()
+    T.fixture({ sh = "shrine of the seven stars\t\tn. 七星殿\n" })
+    ns.ResetDict()
+    ns.db.wordList = {}
+    local f = questText("Shrine of the Seven Stars")
+    Stub.foci = { f }
+    Stub.keys.ALT = true
+    Stub.cursor = { 5, 795 } -- "Shrine"
+    Stub.Tick(0.5)
+    Stub.Tick(2.5)
+    T.ok(ns.Wordbook.Has("shrine of the seven stars"), "whole-line name added")
+    Stub.keys.ALT = false
+    Stub.Tick(1)
+    f:Hide()
+end)
+
+T.test("core: the word list keeps the whole sentence of wrapped text", function()
+    fixture()
+    ns.db.wordList = {}
+    local f = Stub.Place(Stub.New("Frame", "QuestWrapTest", UIParent), 0, 800, 100, 100)
+    local fs = f:CreateFontString()
+    fs:SetFont("x", 10, "")
+    fs:SetJustifyH("LEFT")
+    fs:SetJustifyV("TOP")
+    fs:SetWordWrap(true)
+    fs:SetText("Go now. The grey wolves hunt at night. Be careful!")
+    Stub.Place(fs, 0, 800, 100, 60)
+    Stub.foci = { f }
+    Stub.keys.ALT = true
+    Stub.cursor = { 10, 785 } -- "wolves", first word of the second row
+    Stub.Tick(0.5)
+    Stub.Tick(2.5)
+    T.ok(ns.Wordbook.Has("wolf"))
+    T.eq(ns.Wordbook.Get("wolf").ctx, "The grey wolves hunt at night.")
+    Stub.keys.ALT = false
+    Stub.Tick(1)
+    f:Hide()
+end)

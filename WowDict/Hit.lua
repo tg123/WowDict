@@ -170,6 +170,8 @@ function Hit.Locate(p, x, y)
             local y1 = top + (row - 1) * pitch
             local hit = {
                 line = lineText, tokens = tokens, index = idx,
+                -- Whole plain text and the hovered byte in it (wrapped rows are fragments).
+                text = p.text, pos = ln.s + t.s - 1,
                 x1 = x1, x2 = x2, y1 = y1,
                 y2 = y1 + (row == #lines and lineH or math.min(lineH, pitch)),
             }
@@ -183,7 +185,7 @@ function Hit.Locate(p, x, y)
                     local cx1 = left + measure(lineText:sub(1, b - 1))
                     local cx2 = left + measure(lineText:sub(1, b + #ch - 1))
                     chars[#chars + 1] = { ch = ch, x1 = cx1, x2 = cx2 }
-                    if not pos and x <= cx2 then pos = #chars end
+                    if not pos and x <= cx2 then pos, hit.pos = #chars, ln.s + b - 1 end
                 end
                 hit.chars, hit.charIndex = chars, pos or #chars
             end

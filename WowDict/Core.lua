@@ -177,6 +177,8 @@ function ns.DescribeHit(hit, db)
         -- An untranslated WoW name (Japanese) adds nothing next to a real meaning.
         if whole and (not entry or (whole.key ~= entry.key and not whole.untranslatedWow)) then
             parts[#parts + 1] = UI.FormatEntry(whole, hit.line, db)
+            -- A name found only as a whole line is the word to learn.
+            if not entry and not whole.compound then hit.word = whole.lemma or whole.key end
         end
     end
     if entry then
@@ -191,6 +193,34 @@ function ns.DescribeHit(hit, db)
         return UI.FormatNotFound(words[hit.index])
     end
     return table.concat(parts, "\n\n")
+end
+
+-- Sentence around the hovered word, from the whole text (a wrapped row is
+-- only a fragment). Falls back to the hovered row.
+function ns.HitSentence(hit)
+    local text, pos = hit.text, hit.pos
+    if type(text) ~= "string" or not pos or pos < 1 or pos > #text then return hit.line end
+    local first, last = 1, #text + 1
+    local function cut(c)
+        if c <= pos then
+            if c > first then first = c end
+        elseif c < last then
+            last = c
+        end
+    end
+    for c in text:gmatch("[%.!?]+[\"')%]]*()%s") do cut(c) end
+    for c in text:gmatch("\n()") do cut(c) end
+    for _, mark in ipairs({ "\227\128\130", "\239\188\129", "\239\188\159" }) do -- 。！？
+        local init = 1
+        while true do
+            local _, e = text:find(mark, init, true)
+            if not e then break end
+            cut(e + 1)
+            init = e + 1
+        end
+    end
+    local s = text:sub(first, last - 1):gsub("[%s%c]+", " "):gsub("^ ", ""):gsub(" $", "")
+    return s ~= "" and s or hit.line
 end
 
 -- Hover driver ----------------------------------------------------------------
@@ -290,7 +320,7 @@ local function onUpdate(_, dt)
             return
         end
         text, lastText, lastSig, lastSpan = described, described, sig, hit.span
-        lastWord, lastLine, dwell = hit.word, hit.line, 0
+        lastWord, lastLine, dwell = hit.word, ns.HitSentence(hit), 0
     end
     hovering = true
     -- Re-anchor every time: the window, tooltip or nameplate may have moved.

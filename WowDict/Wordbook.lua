@@ -114,9 +114,13 @@ function Wordbook.List(filter)
     end)
     return out
 end
--- One CSV field: quoted, quotes doubled, on one line.
+-- One CSV field: quoted, quotes doubled, on one line. Cells that a
+-- spreadsheet would read as a formula (context can come from other
+-- players' chat) get a leading ' so they stay literal text.
 local function field(s)
-    return '"' .. s:gsub("[\t\r\n]+", " "):gsub('"', '""') .. '"'
+    s = s:gsub("[\t\r\n]+", " ")
+    if s:find("^%s*[=+@%-]") then s = "'" .. s end
+    return '"' .. s:gsub('"', '""') .. '"'
 end
 
 local function oneLine(s)

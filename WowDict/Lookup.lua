@@ -144,10 +144,19 @@ local function reload()
     local oldIndex = indexOf(frame.results, selected) or (offset + 1)
     search(frame.box:GetText())
     frame.offset = math.min(offset, math.max(0, #frame.results - ROWS))
-    Lookup.Refresh()
-    -- When the selected word is gone, select the one now at its position, kept within the visible rows.
     local index = indexOf(frame.results, selected)
-        or math.max(frame.offset + 1, math.min(oldIndex, #frame.results, frame.offset + ROWS))
+    if index then
+        -- Scroll minimally so the surviving selection stays visible.
+        if index <= frame.offset then
+            frame.offset = index - 1
+        elseif index > frame.offset + ROWS then
+            frame.offset = index - ROWS
+        end
+    else
+        -- When the selected word is gone, select the one now at its position, kept within the visible rows.
+        index = math.max(frame.offset + 1, math.min(oldIndex, #frame.results, frame.offset + ROWS))
+    end
+    Lookup.Refresh()
     if frame.results[index] then selectKey(frame.results[index]) end
 end
 

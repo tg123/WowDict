@@ -233,3 +233,24 @@ T.test("tooltip panel: a term also hovered in the tooltip is counted once", func
     _G.ItemRefTooltip = nil
     ns.db.wordList = {}
 end)
+T.test("word list: adding a word keeps the selection in view", function()
+    T.fixture(GENERAL, NAMES)
+    ns.ResetDict()
+    ns.db.wordList = {}
+    for i = 1, 20 do ns.Wordbook.Add(string.format("w%02d", i)) end
+    ns.Lookup.ShowTab("book")
+    local f = ns.Lookup.Frame()
+    f.rows[15]:GetScript("OnClick")(f.rows[15])
+    local selected = f.selected
+    T.eq(selected, ns.Lookup.State()[15])
+    ns.Wordbook.Add("w21")
+    T.eq(f.selected, selected, "selection unchanged")
+    local shown
+    for _, row in ipairs(f.rows) do
+        if row.key == f.selected and row.sel:IsShown() then shown = true end
+    end
+    T.ok(shown, "selection is a visible row")
+    ns.db.wordList = {}
+    ns.Lookup.ShowTab("search")
+    ns.Lookup.Toggle()
+end)
