@@ -30,11 +30,11 @@ local function setStar(tex, on)
     tex:SetAlpha(on and 1 or 0.3)
 end
 
--- The sentence a listed word was found in, below its entry.
+-- The sentence a listed word was found in, below its entry under a label.
 local function contextInfo(key)
     local w = key and Wordbook.Get(key)
     if not (w and w.ctx) then return "" end
-    return "\n\n" .. UI.COLORS.GREY .. UI.Escape(w.ctx) .. "|r"
+    return "\n\n" .. UI.COLORS.GOLD .. ns.T.CONTEXT .. "|r\n" .. UI.COLORS.GREY .. UI.Escape(w.ctx) .. "|r"
 end
 
 local function selectKey(key)
