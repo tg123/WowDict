@@ -3,7 +3,7 @@ local _, ns = ...
 -- Word list: hovering a word for a couple of seconds adds it, and so does
 -- the star next to a word in the dictionary window. Exports as CSV: word,
 -- translation, context. Stored per game-text language:
--- WowDictDB.wordList[source][key] = { t = time added, ctx = sentence it was found in }.
+-- WowDictDB.wordList[source][key] = { t = time added, n = hover lookups, ctx = sentence it was found in }.
 local Wordbook = {}
 ns.Wordbook = Wordbook
 
@@ -45,11 +45,25 @@ function Wordbook.Add(key, context)
     local w = list[key]
     local added = w == nil
     if added then
-        w = { t = now() }
+        w = { t = now(), n = 0 }
         list[key] = w
     end
     w.ctx = cleanContext(context) or w.ctx
     -- Lookup.lua loads after this file.
+    if ns.Lookup then ns.Lookup.OnWordbookChanged() end
+    return added
+end
+
+-- A hover lookup of key (dwell): adds it if needed and counts the lookup.
+-- Returns true when it was not in the list yet.
+function Wordbook.Seen(key, context)
+    local list = words()
+    if not list or type(key) ~= "string" or key == "" then return false end
+    local added = list[key] == nil
+    if added then list[key] = { t = now(), n = 0 } end
+    local w = list[key]
+    w.n = (w.n or 0) + 1
+    w.ctx = cleanContext(context) or w.ctx
     if ns.Lookup then ns.Lookup.OnWordbookChanged() end
     return added
 end

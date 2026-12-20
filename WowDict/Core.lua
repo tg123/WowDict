@@ -35,7 +35,7 @@ ns.DEFAULTS = {
     target = "AUTO", -- translation language; AUTO = the installed language pack's (none: lookup off)
     uiLanguage = "AUTO", -- interface language; AUTO = same as target, else the client's
     sources = { tooltip = true, quest = true, chat = true, nameplate = true, ui = true, reader = true },
-    wordList = {}, -- game-text language -> word -> { t, ctx } (Wordbook.lua)
+    wordList = {}, -- game-text language -> word -> { t, n, ctx } (Wordbook.lua)
 }
 
 ns.SOURCE_NAMES = { "tooltip", "quest", "chat", "nameplate", "ui", "reader" }
@@ -219,9 +219,10 @@ local function dwellProgress()
     return dwell and dwell / DWELL or 1
 end
 
--- The hovered word stayed long enough: add it and say so in the popup and chat.
+-- The hovered word stayed long enough: count the lookup; a new word is
+-- added and announced in the popup and chat.
 local function addHovered()
-    if not ns.Wordbook.Add(lastWord, lastLine) then return end
+    if not ns.Wordbook.Seen(lastWord, lastLine) then return end
     lastText = lastText .. "\n" .. UI.COLORS.GREEN .. UI.Escape(ns.T.ADDED:format(lastWord)) .. "|r"
     sinceRefresh = REFRESH -- redraw the popup with the new line
     ns.Print(L.ADDED:format(lastWord))
@@ -265,9 +266,7 @@ local function onUpdate(_, dt)
             return
         end
         text, lastText, lastSig, lastSpan = described, described, sig, hit.span
-        -- Words already in the word list get a full bar and no countdown.
-        lastWord, lastLine = hit.word, hit.line
-        dwell = not ns.Wordbook.Has(hit.word) and 0 or nil
+        lastWord, lastLine, dwell = hit.word, hit.line, 0
     end
     hovering = true
     -- Re-anchor every time: the window, tooltip or nameplate may have moved.

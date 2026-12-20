@@ -438,13 +438,17 @@ T.test("core: hovering a word for two seconds adds it to the word list", functio
     T.contains(Stub.chat[#Stub.chat], "Added to the word list: wolf")
     T.contains(ns.UI.Popup().text:GetText(), ns.T.ADDED:format("wolf"), "popup says so")
     T.eq(bar:GetWidth(), ns.UI.Popup():GetWidth() - 8, "full bar once added")
+    T.eq(WB.Get("wolf").n, 1, "first lookup counted")
     local chats = #Stub.chat
     Stub.keys.ALT = false
     Stub.Tick(1)
     Stub.keys.ALT = true
     Stub.Tick(1)
-    T.eq(bar:GetWidth(), ns.UI.Popup():GetWidth() - 8, "listed words show a full bar")
+    Stub.Tick(1)
+    Stub.Tick(1.2)
+    T.eq(WB.Get("wolf").n, 2, "listed words count each lookup")
     Stub.Tick(5)
+    T.eq(WB.Get("wolf").n, 2, "once per visit")
     T.eq(#Stub.chat, chats, "no repeat message for listed words")
     Stub.keys.ALT = false
     Stub.Tick(1)

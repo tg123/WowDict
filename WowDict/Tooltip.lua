@@ -130,7 +130,8 @@ local function setText(p, text)
     p:SetSize(PANEL_WIDTH, p.text:GetStringHeight() + 16)
 end
 
--- Lookup key held on a shown panel: fill the bar, then add the terms not yet listed.
+-- Lookup key held on a shown panel: fill the bar, then count a lookup of each
+-- term, adding (and announcing) the ones not yet listed. Once per tooltip.
 -- Not with lookup key "None": every tooltip would fill the word list.
 local function dwellStep(p, st, dt)
     local db = ns.db
@@ -140,24 +141,17 @@ local function dwellStep(p, st, dt)
         return
     end
     if not st.done then
-        local missing = {}
-        for _, it in ipairs(st.items) do
-            if not ns.Wordbook.Has(it.key) then missing[#missing + 1] = it end
+        st.dwell = st.dwell + (dt or 0)
+        if st.dwell < UI.DWELL then
+            UI.SetDwellBar(p, st.dwell / UI.DWELL)
+            return
         end
-        if #missing == 0 then
-            st.done = true
-        else
-            st.dwell = st.dwell + (dt or 0)
-            if st.dwell < UI.DWELL then
-                UI.SetDwellBar(p, st.dwell / UI.DWELL)
-                return
-            end
-            st.done = true
-            local names = {}
-            for _, it in ipairs(missing) do
-                ns.Wordbook.Add(it.key, it.line)
-                names[#names + 1] = it.en
-            end
+        st.done = true
+        local names = {}
+        for _, it in ipairs(st.items) do
+            if ns.Wordbook.Seen(it.key, it.line) then names[#names + 1] = it.en end
+        end
+        if #names > 0 then
             names = table.concat(names, ", ")
             setText(p, TooltipPanel.Render(st.items) .. "\n" .. UI.COLORS.GREEN
                 .. UI.Escape(ns.T.ADDED:format(names)) .. "|r")

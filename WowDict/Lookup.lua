@@ -30,11 +30,17 @@ local function setStar(tex, on)
     tex:SetAlpha(on and 1 or 0.3)
 end
 
--- The sentence a listed word was found in, below its entry under a label.
+-- How often a listed word was looked up by hovering, and the sentence it
+-- was found in, below its entry under a label.
 local function contextInfo(key)
     local w = key and Wordbook.Get(key)
-    if not (w and w.ctx) then return "" end
-    return "\n\n" .. UI.COLORS.GOLD .. ns.T.CONTEXT .. "|r\n" .. UI.COLORS.GREY .. UI.Escape(w.ctx) .. "|r"
+    if not w then return "" end
+    local C, out = UI.COLORS, ""
+    if (w.n or 0) > 0 then out = "\n\n" .. C.GREY .. ns.T.LOOKED_UP:format(w.n) .. "|r" end
+    if w.ctx then
+        out = out .. "\n\n" .. C.GOLD .. ns.T.CONTEXT .. "|r\n" .. C.GREY .. UI.Escape(w.ctx) .. "|r"
+    end
+    return out
 end
 
 local function selectKey(key)
