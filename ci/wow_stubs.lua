@@ -47,7 +47,11 @@ function Object:GetObjectType() return self._type end
 function Object:GetName() return self._name end
 function Object:GetParent() return self._parent end
 function Object:IsForbidden() return self._forbidden or false end
-function Object:Show() self._shown = true end
+function Object:Show()
+    local was = self._shown
+    self._shown = true
+    if not was and self._scripts.OnShow then self._scripts.OnShow(self) end
+end
 function Object:Hide()
     local was = self._shown
     self._shown = false
@@ -109,6 +113,7 @@ end
 function Object:SetText(t) self._text = t end
 function Object:GetText() return self._text end
 function Object:SetFont(f, s, fl) self._font, self._size, self._flags = f, s, fl return true end
+function Object:SetAlpha(a) self._alpha = a end
 function Object:GetFont() return self._font, self._size, self._flags end
 function Object:SetJustifyH(j) self._justifyH = j end
 function Object:SetJustifyV(j) self._justifyV = j end

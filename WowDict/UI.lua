@@ -34,6 +34,53 @@ UI.COLORS = { GOLD = GOLD, GREY = GREY, GREEN = GREEN, WHITE = WHITE }
 -- Chinese glyphs, so zhCN uses a bundled subset of Noto Sans SC
 -- (tools/build_font.py). Other languages use the game's tooltip font.
 -- Fonts are set directly on each FontString/EditBox (no named font objects).
+--
+-- The client loads the bundled font (several MB) in the background: text set
+-- before it is ready is laid out with the fallback glyphs (no CJK on Western
+-- clients) and stays blank until set again. FontStrings set up before a probe
+-- renders a CJK glyph with the font are re-applied once it does.
+local pendingFont = setmetatable({}, { __mode = "k" })
+local fontReady, fontWatch = false, nil
+local FONT_PROBE, FONT_WATCH_SECONDS = "中", 30
+
+local function reapplyFont()
+    for obj in pairs(pendingFont) do
+        local font, size, flags = obj:GetFont()
+        if font then obj:SetFont(font, size, flags) end
+        local text = obj:GetText()
+        if text then
+            obj:SetText("")
+            obj:SetText(text)
+        end
+    end
+    pendingFont = setmetatable({}, { __mode = "k" })
+end
+
+local function watchFont(path)
+    if fontWatch or not CreateFrame then return end
+    fontWatch = CreateFrame("Frame", nil, UIParent)
+    local probe = fontWatch:CreateFontString(nil, "BACKGROUND")
+    probe:SetFont(path, 13, "")
+    probe:SetAlpha(0)
+    local elapsed = 0
+    fontWatch:SetScript("OnUpdate", function(self, dt)
+        elapsed = elapsed + (dt or 0)
+        probe:SetText("")
+        probe:SetText(FONT_PROBE)
+        if (probe:GetStringWidth() or 0) > 1 or elapsed > FONT_WATCH_SECONDS then
+            fontReady = true
+            self:SetScript("OnUpdate", nil)
+            reapplyFont()
+        end
+    end)
+end
+
+-- Starts loading the bundled font, so that it is ready when a window is first opened.
+function UI.PreloadFont()
+    local path = ns.Locale.FontPath()
+    if path then watchFont(path) end
+end
+
 function UI.ApplyFont(obj, size)
     local path = ns.Locale.FontPath()
     if path then
@@ -42,6 +89,9 @@ function UI.ApplyFont(obj, size)
     -- SetFont's return value differs between clients; check the result instead.
     if not (path and obj:GetFont()) and _G.GameTooltipText then
         obj:SetFontObject(_G.GameTooltipText)
+    elseif path and not fontReady and obj:GetObjectType() == "FontString" then
+        pendingFont[obj] = true
+        watchFont(path)
     end
     if obj.SetShadowOffset then
         obj:SetShadowColor(0, 0, 0, 1)

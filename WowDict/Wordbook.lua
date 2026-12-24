@@ -3,11 +3,13 @@ local _, ns = ...
 -- Word list: hovering a word for a couple of seconds adds it, and so does
 -- the star next to a word in the dictionary window. Exports as CSV: word,
 -- translation, context. Stored per game-text language:
--- WowDictDB.wordList[source][key] = { t = time added, n = hover lookups, ctx = sentence it was found in }.
+-- WowDictDB.wordList[source][key] = { t = time added, n = hover lookups, ctx = sentence it was found in,
+--   s = time last shown on a flashcard, b = how well it is known (0..MAX_KNOWN, nil = 0) } (Cards.lua).
 local Wordbook = {}
 ns.Wordbook = Wordbook
 
 local MAX_CONTEXT = 200
+local MAX_KNOWN = 5
 
 -- Seconds since the epoch, strictly increasing so recent-first order is stable.
 local last = 0
@@ -38,6 +40,18 @@ local function cleanContext(text)
     return text ~= "" and text or nil
 end
 
+-- A word looked up on its own (on its flashcard, in a list) keeps the sentence it already has.
+local function setContext(w, key, context)
+    context = cleanContext(context)
+    if context and not (w.ctx and ns.Text.Lower(context) == key) then w.ctx = context end
+end
+
+-- Lookup.lua and Cards.lua load after this file.
+local function changed()
+    if ns.Lookup then ns.Lookup.OnWordbookChanged() end
+    if ns.Cards then ns.Cards.OnWordbookChanged() end
+end
+
 -- Adds key with the text it was found in. Returns true when it was not in the list yet.
 function Wordbook.Add(key, context)
     local list = words()
@@ -48,9 +62,8 @@ function Wordbook.Add(key, context)
         w = { t = now(), n = 0 }
         list[key] = w
     end
-    w.ctx = cleanContext(context) or w.ctx
-    -- Lookup.lua loads after this file.
-    if ns.Lookup then ns.Lookup.OnWordbookChanged() end
+    setContext(w, key, context)
+    changed()
     return added
 end
 
@@ -63,15 +76,17 @@ function Wordbook.Seen(key, context)
     if added then list[key] = { t = now(), n = 0 } end
     local w = list[key]
     w.n = (w.n or 0) + 1
-    w.ctx = cleanContext(context) or w.ctx
-    if ns.Lookup then ns.Lookup.OnWordbookChanged() end
+    -- Looked up again: not that well known after all.
+    if (w.b or 0) > 0 then w.b = w.b - 1 end
+    setContext(w, key, context)
+    changed()
     return added
 end
 
 function Wordbook.Remove(key)
     local list = words()
     if list and key then list[key] = nil end
-    if ns.Lookup then ns.Lookup.OnWordbookChanged() end
+    changed()
 end
 
 function Wordbook.Get(key)
@@ -114,6 +129,41 @@ function Wordbook.List(filter)
     end)
     return out
 end
+
+-- Flashcards ------------------------------------------------------------------
+
+-- Next word to review, never current unless it is the only one. Words not
+-- shown yet come first, newest first; then the one waiting longest, where
+-- each step of knowing a word makes its wait count half as much.
+function Wordbook.NextReview(current)
+    local list = words() or {}
+    local clock = math.max(time and time() or 0, last)
+    local best, bestWait
+    for k, w in pairs(list) do
+        if k ~= current then
+            local wait = w.s and math.max(0, clock - w.s) / 2 ^ (w.b or 0) or math.huge
+            local better = not best or wait > bestWait
+            if best and wait == bestWait then
+                local a, b = w.t or 0, list[best].t or 0
+                better = a > b or (a == b and k < best)
+            end
+            if better then best, bestWait = k, wait end
+        end
+    end
+    return best or (current and list[current] and current) or nil
+end
+
+function Wordbook.MarkShown(key)
+    local w = Wordbook.Get(key)
+    if w then w.s = now() end
+end
+
+-- The user's answer: known words come up less and less, others as often as new ones.
+function Wordbook.Answer(key, known)
+    local w = Wordbook.Get(key)
+    if w then w.b = known and math.min(MAX_KNOWN, (w.b or 0) + 1) or nil end
+end
+
 -- One CSV field: quoted, quotes doubled, on one line. Cells that a
 -- spreadsheet would read as a formula (context can come from other
 -- players' chat) get a leading ' so they stay literal text.
@@ -127,21 +177,27 @@ local function oneLine(s)
     return (s:gsub("[\t\r\n]+", " "))
 end
 
--- Translation of key on one line (meanings separated by "; "), ignoring
--- difficulty: the user chose this word.
-function Wordbook.Translation(key)
+-- Meanings of key (a list, WoW names first) and its pronunciation or nil,
+-- ignoring difficulty: the user chose this word.
+function Wordbook.Meanings(key)
     local Dict = ns.Dict
     local e = Dict.GetUnfiltered(key)
     if not e or e.untranslatedWow then e = Dict.LookupWordUnfiltered(key) or e end
-    if not e then return "" end
     local lines = {}
-    if e.phonetic then lines[#lines + 1] = "[" .. oneLine(e.phonetic) .. "]" end
+    if not e then return lines end
     -- Not ipairs: any of these may be nil.
     local names = { e.official, e.wowWord, e.wow }
     for i = 1, 3 do
         if names[i] then lines[#lines + 1] = oneLine(names[i]) end
     end
     for _, d in ipairs(e.defs or {}) do lines[#lines + 1] = oneLine(d) end
+    return lines, e.phonetic and oneLine(e.phonetic)
+end
+
+-- Pronunciation and meanings on one line, separated by "; ".
+function Wordbook.Translation(key)
+    local lines, phonetic = Wordbook.Meanings(key)
+    if phonetic then table.insert(lines, 1, "[" .. phonetic .. "]") end
     return table.concat(lines, "; ")
 end
 

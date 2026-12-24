@@ -137,6 +137,24 @@ local function slider(parent, min, max, get, set, text)
     return s
 end
 
+-- Slider over a list of values: the entry for the current value, or the first one not below it.
+local function choiceSlider(parent, values, get, set, text)
+    return slider(parent, 1, #values, function()
+        for i, v in ipairs(values) do
+            if v == get() then return i end
+        end
+        for i, v in ipairs(values) do
+            if v > get() then return i end
+        end
+        return #values
+    end, function(i) set(values[i]) end, function(i) return text(values[i]) end)
+end
+
+local function duration(seconds)
+    if seconds >= 60 and seconds % 60 == 0 then return ns.T.MINUTES:format(seconds / 60) end
+    return ns.T.SECONDS:format(seconds)
+end
+
 local function build(panel)
     local T = ns.T
     local db = function() return ns.db end
@@ -222,6 +240,29 @@ local function build(panel)
     place(dropdown(panel, 220, mods, function() return db().modifier end, function(v) db().modifier = v end), 32)
     y = y - 6
 
+    heading(T.CARDS)
+    local cards = function() return ns.db.cards end
+    place(checkbox(panel, T.CARDS_ENABLED, function() return cards().enabled end,
+        function(v) ns.Cards.SetEnabled(v) end), 32)
+    local function cardTime(values, field, text)
+        local s = choiceSlider(panel, values, function() return cards()[field] end,
+            function(v) cards()[field] = v end, text)
+        s:SetPoint("TOPLEFT", 36, y - 4)
+        y = y - 28
+    end
+    cardTime(ns.Cards.INTERVALS, "interval", function(v) return T.CARDS_INTERVAL:format(duration(v)) end)
+    cardTime(ns.Cards.SHOW, "show", function(v)
+        return v == 0 and T.CARDS_SHOW_ALWAYS or T.CARDS_SHOW:format(duration(v))
+    end)
+    cardTime(ns.Cards.REVEAL, "reveal", function(v)
+        return v == 0 and T.CARDS_REVEAL_NOW or T.CARDS_REVEAL:format(duration(v))
+    end)
+    place(checkbox(panel, T.CARDS_CONTEXT, function() return cards().context end,
+        function(v) cards().context = v end), 32)
+    place(checkbox(panel, T.CARDS_COMBAT, function() return cards().hideInCombat end,
+        function(v) cards().hideInCombat = v end), 32)
+    y = y - 6
+
     heading(T.OPT_LANGUAGE)
     local langs = {}
     for _, t in ipairs(ns.Packs.Targets(ns.SourceLanguage())) do
@@ -283,7 +324,10 @@ local function build(panel)
     panel.contentHeight = -y + 40
 end
 
-local category, legacyPanel, window
+-- Tallest WowDict's own settings window gets; the rest scrolls.
+local WINDOW_HEIGHT = 520
+
+local category, settingsPanel, legacyPanel, window
 
 -- Builds the settings into a scrolling child of frame (they are taller than
 -- small screens and the Settings canvas). inset: { left, top, right, bottom }.
@@ -298,14 +342,24 @@ local function buildScrolling(frame, inset)
     scroll:HookScript("OnVerticalScroll", function()
         for _, list in ipairs(content.dropdownLists or {}) do list:Hide() end
     end)
+    -- Created while frame is visible, so the scroll area gets no OnShow of its own.
+    C_Timer.After(0, scroll.Sync)
     frame.content, frame.scroll = content, scroll
     return content
 end
 
+-- The page is built when it is first shown, like WowDict's own window: texts
+-- created while the game loads, before the bundled font is ready, can stay
+-- blank in this hidden panel.
 function Options.Register()
     local panel = CreateFrame("Frame")
     panel.name = "WowDict"
-    buildScrolling(panel, { 0, 0, 18, 0 })
+    panel:Hide()
+    panel:SetScript("OnShow", function(self)
+        if self.content then return end
+        buildScrolling(self, { 0, 0, 18, 0 })
+    end)
+    settingsPanel = panel
     if Settings and Settings.RegisterCanvasLayoutCategory and Settings.RegisterAddOnCategory then
         category = Settings.RegisterCanvasLayoutCategory(panel, "WowDict")
         Settings.RegisterAddOnCategory(category)
@@ -313,7 +367,10 @@ function Options.Register()
         InterfaceOptions_AddCategory(panel)
         legacyPanel = panel
     end
+    ns.UI.PreloadFont()
 end
+
+function Options.Panel() return settingsPanel end
 
 local function showWindow()
     if not window then
@@ -335,9 +392,10 @@ local function showWindow()
         end
         local close = CreateFrame("Button", nil, window, "UIPanelCloseButton")
         close:SetPoint("TOPRIGHT", -4, -4)
-        local content = buildScrolling(window, { 12, 12, 30, 12 })
+        -- The scroll bar starts below the close button.
+        local content = buildScrolling(window, { 12, 34, 30, 12 })
         local screen = UIParent:GetHeight() or 0
-        local h = content.contentHeight + 24
+        local h = math.min(content.contentHeight + 46, WINDOW_HEIGHT)
         if screen > 0 then h = math.min(h, screen - 80) end
         window:SetSize(650, h)
         window:SetClampedToScreen(true)

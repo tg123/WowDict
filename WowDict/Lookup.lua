@@ -4,7 +4,8 @@ local _, ns = ...
 -- pane (right), both in the display font:
 --   search: type English to get matching words as you type, or Chinese
 --           (any translation text) to search backwards;
---   book:   the word list (Wordbook.lua), most recent first, with export.
+--   book:   the word list (Wordbook.lua), most recent first, with export
+--           and the flashcards switch (Cards.lua).
 --           The search box filters it.
 -- The star on any row adds the word to the word list or takes it out.
 local Dict, UI, Wordbook = ns.Dict, ns.UI, ns.Wordbook
@@ -114,6 +115,7 @@ function Lookup.Refresh()
     frame.hint:SetText(frame.view == "search" and ns.T.LOOKUP_HINT or ns.T.FILTER_HINT)
     frame.remove:SetShown(frame.view == "book")
     frame.export:SetShown(frame.view == "book")
+    frame.cards:SetShown(frame.view == "book")
 end
 
 -- Switches tab: "search" or "book".
@@ -403,6 +405,9 @@ function create()
     f.remove = button(f, ns.T.REMOVE, 80)
     f.remove:SetPoint("LEFT", f.export, "RIGHT", 6, 0)
     f.remove:SetScript("OnClick", removeSelected)
+    f.cards = button(f, ns.T.CARDS, 160)
+    f.cards:SetPoint("BOTTOMRIGHT", -12, 10)
+    f.cards:SetScript("OnClick", function() ns.Cards.Toggle() end)
 
     -- Result list.
     local list = CreateFrame("Frame", nil, f)
@@ -462,6 +467,7 @@ function create()
     f.results, f.offset, f.view = {}, 0, "search"
     f.export:Hide()
     f.remove:Hide()
+    f.cards:Hide()
     UI.CloseOnEscape(f)
     f:Hide()
     return f

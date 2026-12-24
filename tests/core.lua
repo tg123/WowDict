@@ -19,7 +19,7 @@ end
 
 T.test("core: no globals beyond what WoW requires", function()
     T.eq(table.concat(Stub.addonGlobals, " "),
-        "BINDING_HEADER_WOWDICT BINDING_NAME_WOWDICT_LOOKUP BINDING_NAME_WOWDICT_NEXT BINDING_NAME_WOWDICT_PIN "
+        "BINDING_HEADER_WOWDICT BINDING_NAME_WOWDICT_CARDS BINDING_NAME_WOWDICT_LOOKUP BINDING_NAME_WOWDICT_NEXT BINDING_NAME_WOWDICT_PIN "
         .. "BINDING_NAME_WOWDICT_PREV BINDING_NAME_WOWDICT_TOGGLE SLASH_WOWDICT1 SLASH_WOWDICT2 WowDictDB")
     T.fixture({ wo = "wolf\t3\twʊlf\tn. 狼\n" })
     local before = {}
@@ -29,6 +29,7 @@ T.test("core: no globals beyond what WoW requires", function()
     ns.UI.ShowPopup("x")
     ns.UI.ShowHighlight({ left = 0, right = 1, top = 1, bottom = 0 })
     ns.Options.Register()
+    ns.Options.Panel():Show()
     _G.Minimap = Stub.Place(Stub.New("Frame", nil, UIParent), 1800, 1000, 140, 140)
     ns.MinimapButton.SetShown(true)
     _G.Minimap = nil
@@ -169,10 +170,24 @@ T.test("core: dictionaries can be turned off", function()
     T.eq(ns.db.disabledPacks.T_names, nil)
 end)
 
+T.test("core: the settings page is built when first shown, not while the game loads", function()
+    T.fixture({ wo = "wolf\t3\twʊlf\tn. 狼\n" })
+    ns.Options.Register()
+    local panel = ns.Options.Panel()
+    T.ok(not panel:IsShown())
+    T.eq(panel.content, nil, "nothing built before the font is ready")
+    panel:Show()
+    local content = T.ok(panel.content, "built on first show")
+    panel:Hide()
+    panel:Show()
+    T.eq(panel.content, content, "built once")
+end)
+
 T.test("core: settings build with dropdowns and per-dictionary sliders", function()
     T.fixture({ wo = "wolf\t3\twʊlf\tn. 狼\n" })
     local before = #Stub.frames
     ns.Options.Register()
+    ns.Options.Panel():Show()
     local sliders, bars = 0, {}
     for i = before + 1, #Stub.frames do
         if Stub.frames[i].bar then bars[Stub.frames[i].bar] = true end
@@ -180,7 +195,7 @@ T.test("core: settings build with dropdowns and per-dictionary sliders", functio
     for i = before + 1, #Stub.frames do
         if Stub.frames[i]._type == "Slider" and not bars[Stub.frames[i]] then sliders = sliders + 1 end
     end
-    T.eq(sliders, 1, "only the pack with levels gets a slider")
+    T.eq(sliders, 4, "one for the pack with levels, three for the flashcard times")
     local feedback
     for i = before + 1, #Stub.frames do
         local t = Stub.frames[i]._text
@@ -209,6 +224,7 @@ T.test("core: settings open on WowDict's page; own window on the gamepad UI and 
         SelectCategory = function(_, e) opened = e end,
     }
     ns.Options.Register()
+    ns.Options.Panel():Show()
     ns.Lookup.Open()
     ns.Lookup.Frame().settingsButton:GetScript("OnClick")()
     T.eq(opened, entry, "WowDict's category selected")
@@ -220,7 +236,9 @@ T.test("core: settings open on WowDict's page; own window on the gamepad UI and 
     InputUtil = nil
     T.eq(opened, nil, "not on the gamepad UI")
     T.ok(ns.Options.Window():IsShown(), "own window there")
-    T.ok(ns.Options.Window():GetHeight() <= UIParent:GetHeight() - 80, "window fits the screen (content scrolls)")
+    local window = ns.Options.Window()
+    T.eq(window:GetHeight(), 520, "compact window")
+    T.ok(window.content:GetHeight() > window:GetHeight(), "the rest scrolls")
     ns.Options.Window():Hide()
     local combat = InCombatLockdown
     InCombatLockdown = function() return true end
@@ -253,6 +271,7 @@ T.test("core: without a language pack no language is chosen and lookup stays off
     T.eq(ns.LookupText("wolf"), nil)
     local before = #Stub.frames
     ns.Options.Register()
+    ns.Options.Panel():Show()
     local texts = textsSince(before)
     T.contains(texts, ns.T.NO_TARGET, "settings explain how to get a language")
     T.contains(texts, ns.T.OPT_MORE_PACKS)
@@ -260,6 +279,20 @@ T.test("core: without a language pack no language is chosen and lookup stays off
     ns.Packs.Register({ id = "T_names_de", kind = "wow-names", source = "*", target = "deDE", priority = 10 })
     T.eq(ns.TargetLanguage(), "deDE", "an installed language pack is chosen")
     ns.ResetDict()
+end)
+
+T.test("core: chat messages follow the interface language where chat can show it", function()
+    local oldUI, oldSetting, oldLocale = ns.Locale.Get(), ns.db.uiLanguage, Stub.locale
+    ns.db.uiLanguage = "deDE"
+    ns.Locale.Set("deDE")
+    T.contains(ns.ChatString("ADDED"), "Wortliste")
+    ns.db.uiLanguage = "zhCN"
+    ns.Locale.Set("zhCN")
+    T.eq(ns.ChatString("ADDED"), ns.L.ADDED, "no CJK in chat on a Western client")
+    Stub.locale = "zhCN"
+    T.eq(ns.ChatString("ADDED"), ns.T.ADDED, "Chinese client")
+    Stub.locale, ns.db.uiLanguage = oldLocale, oldSetting
+    ns.Locale.Set(oldUI)
 end)
 
 T.test("core: Japanese translates general words and labels untranslated WoW terms", function()
@@ -344,6 +377,7 @@ T.test("core: Japanese settings can re-enable the WoW index", function()
     T.eq(ns.TargetLanguage(), "jaJP")
     local before = #Stub.frames
     ns.Options.Register()
+    ns.Options.Panel():Show()
     local box
     for i = before + 1, #Stub.frames do
         local f = Stub.frames[i]
@@ -370,6 +404,7 @@ T.test("core: dictionary list shows only loadable dictionaries, not the glossary
     ns.Packs.Register({ id = "T_index", kind = "wow-index", source = "enUS", target = "*", priority = 10 })
     local before = #Stub.frames
     ns.Options.Register()
+    ns.Options.Panel():Show()
     local texts = textsSince(before)
     T.ok(not texts:find("GLOSSARY_ROW", 1, true), "glossary is built in")
     T.ok(not texts:find(ns.T.WOW_DATA, 1, true), "WoW row needs the target's names pack")

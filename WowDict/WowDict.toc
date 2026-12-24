@@ -20,6 +20,7 @@ Tooltip.lua
 Gamepad.lua
 Wordbook.lua
 Lookup.lua
+Cards.lua
 Minimap.lua
 Options.lua
 Core.lua
