@@ -463,8 +463,8 @@ test("flashcard fits its texts and shows every string", function()
     local db, cards = ns.db, ns.db.cards
     local list = db.wordList
     local word = SAMPLE_WORD[ns.SourceLanguage()] or "dragon"
-    ns.Cards.SetEnabled(false)
     db.cards = ns.CopyDefaults({ x = cards.x, y = cards.y }, ns.DEFAULTS.cards)
+    ns.Cards.SetEnabled(false)
     db.wordList = { [ns.SourceLanguage()] = { [word] = { t = 1, n = 0, ctx = SAMPLE } } }
     local good, err = pcall(function()
         ns.Cards.Next()
@@ -486,7 +486,6 @@ test("flashcard fits its texts and shows every string", function()
     end)
     db.cards, db.wordList = cards, list
     ns.Cards.Update()
-    if cards.enabled then ns.Cards.Next() end
     if not good then error(err, 0) end
 end)
 

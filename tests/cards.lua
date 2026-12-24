@@ -146,6 +146,41 @@ T.test("cards: hidden and paused in combat", function()
     end)
 end)
 
+T.test("cards: the next card fades in under a pointer that stays after answering", function()
+    withCards({ interval = 60, reveal = 0 }, TWO, function(card)
+        Stub.Tick(1)
+        card.IsMouseOver = function() return true end
+        Stub.Tick(0.1)
+        card.known:GetScript("OnClick")(card.known)
+        T.eq(Cards.Word(), "pelt")
+        for _ = 1, 5 do Stub.Tick(0.1) end
+        T.eq(card.content._alpha, 1, "word visible")
+        T.eq(card.meaning._alpha, 1, "translation visible")
+    end)
+end)
+
+T.test("cards: a word removed while combat hides the card does not come back", function()
+    withCards({ interval = 60, show = 10 }, { { "a" }, { "b" }, { "c" } }, function(card)
+        Stub.Tick(1)
+        T.eq(Cards.Word(), "c")
+        local combat = InCombatLockdown
+        InCombatLockdown = function() return true end
+        Stub.Tick(1)
+        WB.Remove("c")
+        local shown = card:IsShown()
+        InCombatLockdown = combat
+        T.ok(not shown, "still hidden in combat")
+        Stub.Tick(0.1)
+        T.ok(card:IsShown())
+        T.eq(Cards.Word(), "b")
+        Stub.Tick(10)
+        T.ok(not card:IsShown(), "display time over")
+        WB.Remove("b")
+        Stub.Tick(1)
+        T.ok(not card:IsShown(), "a change between two cards does not bring the next one early")
+    end)
+end)
+
 T.test("cards: closing, key binding and moving", function()
     withCards({ interval = 10 }, TWO, function(card)
         Stub.Tick(1)

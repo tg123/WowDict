@@ -198,8 +198,9 @@ local function onUpdate(_, dt)
     local visible, delay = timing()
     local hovered = card:IsShown() and (card:IsMouseOver() or (card.controls:IsShown() and card.controls:IsMouseOver()))
     if hovered then
-        -- Held: time only runs until the translation is out.
-        if clock < delay then clock = math.min(delay, clock + dt) end
+        -- Held: time only runs until the card has faded in and the translation is out.
+        local hold = math.max(delay, FADE)
+        if clock < hold then clock = math.min(hold, clock + dt) end
     else
         clock = clock + dt
         if clock >= ns.db.cards.interval then
@@ -258,9 +259,12 @@ function Cards.Toggle()
 end
 
 -- Wordbook.lua calls this after the word list changes: the word on the card
--- may be gone, or the list no longer empty.
+-- may be gone, or the list no longer empty. Also while combat hides the card;
+-- once its display time is over, the next word comes at the interval anyway.
 function Cards.OnWordbookChanged()
-    if running and card and card:IsShown() and not Wordbook.Has(key) and (key or Wordbook.Count() > 0) then
+    if not (running and card) or Wordbook.Has(key) then return end
+    local visible = timing()
+    if (card:IsShown() or clock < visible) and (key or Wordbook.Count() > 0) then
         Cards.Next()
     end
 end
