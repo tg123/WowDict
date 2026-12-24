@@ -265,7 +265,7 @@ Dict.PhraseKey = phraseKey
 
 -- WoW names are often two words glued together (Nightsaber, Thistlefur).
 -- Splits an unknown word into two known parts, preferring the most balanced
--- split. Returns { key = "thistle + fur", compound = true, parts = {{w, e}, {w, e}} }.
+-- split. The form is the normalized original word, not the displayed split.
 function Dict.LookupCompound(token)
     local w = lemma().Normalize(token)
     if not w or #w < MIN_PART * 2 or not w:find("^%a+$") then return nil end
@@ -282,7 +282,14 @@ function Dict.LookupCompound(token)
         end
     end
     if not best then return nil end
-    return { key = best[1][1] .. " + " .. best[2][1], compound = true, defs = {}, parts = best }
+    return { key = best[1][1] .. " + " .. best[2][1], form = w, compound = true, defs = {}, parts = best }
+end
+
+-- Resolves a word the user selected, including saved compounds.
+function Dict.LookupEntryUnfiltered(key)
+    local e = Dict.GetUnfiltered(key)
+    if not e or e.untranslatedWow then e = Dict.LookupWordUnfiltered(key) or e end
+    return e or withoutDifficulty(Dict.LookupCompound, key)
 end
 
 -- words: tokens on the line; index: token under the cursor.

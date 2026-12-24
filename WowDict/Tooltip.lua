@@ -6,6 +6,7 @@ local _, ns = ...
 -- works with the gamepad UI). Tooltips are only read, never modified.
 -- Holding the lookup key while the panel is up adds its terms to the word list
 -- after UI.DWELL seconds (progress bar along the panel's bottom edge).
+-- A word under the mouse comes first: the panel then adds nothing.
 local Hit, Dict, UI, Sources = ns.Hit, ns.Dict, ns.UI, ns.Sources
 local TooltipPanel = {}
 ns.TooltipPanel = TooltipPanel
@@ -135,13 +136,14 @@ end
 
 -- The lookup key held on a shown panel with the mouse still: fill the bar,
 -- then count a lookup of each term, adding (and announcing) the ones not yet
--- listed. Once per tooltip. Moving the mouse restarts the countdown.
+-- listed. Once per tooltip. Moving the mouse restarts the countdown, and so
+-- does a word under it: the hover driver counts that one alone.
 local function dwellStep(p, st, dt)
     local db = ns.db
     local x, y = GetCursorPosition()
     local moved = x ~= st.cx or y ~= st.cy
     st.cx, st.cy = x, y
-    if not ns.IsModifierDown(db.modifier) or (moved and not st.done) then
+    if not ns.IsModifierDown(db.modifier) or ns.HoverWord() or (moved and not st.done) then
         st.dwell = 0
         UI.SetDwellBar(p, nil)
         return
@@ -153,11 +155,9 @@ local function dwellStep(p, st, dt)
             return
         end
         st.done = true
-        -- The hover driver counts the word under the cursor itself.
-        local hovered = ns.HoverWord and ns.HoverWord()
         local names = {}
         for _, it in ipairs(st.items) do
-            if it.key ~= hovered and ns.Wordbook.Seen(it.key, it.line) then names[#names + 1] = it.en end
+            if ns.Wordbook.Seen(it.key, it.line) then names[#names + 1] = it.en end
         end
         if #names > 0 then
             names = table.concat(names, ", ")

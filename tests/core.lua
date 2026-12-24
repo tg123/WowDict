@@ -539,6 +539,34 @@ T.test("core: hovering a word for two seconds adds it to the word list", functio
     f:Hide()
 end)
 
+T.test("core: hovering a compound saves the original word and its split meanings", function()
+    T.fixture({ oa = "oaken\t2\t\tadj. 橡木的\n", sc = "scowl\t2\t\tn. 愁容\n" })
+    ns.ResetDict()
+    ns.db.wordList = {}
+    local f = questText("Oakenscowl lives here")
+    Stub.foci = { f }
+    Stub.cursor = { 5, 795 }
+    Stub.keys.ALT = true
+    Stub.Tick(0.5)
+    Stub.Tick(1)
+    T.eq(ns.Wordbook.Count(), 0, "not before two seconds")
+    Stub.Tick(1.2)
+    T.eq(ns.Wordbook.Count(), 1)
+    T.eq(ns.Wordbook.Get("oakenscowl").ctx, "Oakenscowl lives here")
+    ns.SetPackLevel("T_general", 3)
+    ns.Lookup.ShowTab("book")
+    local detail = select(2, ns.Lookup.State())
+    T.contains(detail, "oaken + scowl")
+    T.contains(detail, "scowl: n. 愁容")
+    T.eq(ns.Wordbook.Export(), '"oakenscowl","oaken: adj. 橡木的; scowl: n. 愁容","Oakenscowl lives here"\n')
+    ns.SetPackLevel("T_general", 1)
+    ns.Lookup.ShowTab("search")
+    ns.Lookup.Toggle()
+    Stub.keys.ALT = false
+    Stub.Tick(1)
+    f:Hide()
+end)
+
 T.test("core: a word that scrolls away under a still cursor is not added", function()
     fixture()
     ns.db.wordList = {}

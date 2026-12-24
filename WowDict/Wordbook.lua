@@ -180,11 +180,15 @@ end
 -- Meanings of key (a list, WoW names first) and its pronunciation or nil,
 -- ignoring difficulty: the user chose this word.
 function Wordbook.Meanings(key)
-    local Dict = ns.Dict
-    local e = Dict.GetUnfiltered(key)
-    if not e or e.untranslatedWow then e = Dict.LookupWordUnfiltered(key) or e end
+    local e = ns.Dict.LookupEntryUnfiltered(key)
     local lines = {}
     if not e then return lines end
+    if e.compound then
+        for _, part in ipairs(e.parts) do
+            lines[#lines + 1] = oneLine(part[1] .. ": " .. ns.UI.ShortText(part[2]))
+        end
+        return lines
+    end
     -- Not ipairs: any of these may be nil.
     local names = { e.official, e.wowWord, e.wow }
     for i = 1, 3 do

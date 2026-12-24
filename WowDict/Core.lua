@@ -200,8 +200,7 @@ function ns.DescribeHit(hit, db)
     end
     if entry then
         parts[#parts + 1] = UI.FormatEntry(entry, headword, db)
-        -- Word for the word list (compounds are made up, not words to learn).
-        if not entry.compound then hit.word = entry.lemma or entry.key end
+        hit.word = entry.compound and entry.form or entry.lemma or entry.key
     end
     if #parts == 0 then
         -- Too easy for the user's difficulty setting: stay quiet.
@@ -270,8 +269,8 @@ local function hitSig(hit)
     return tostring(hit.fontString) .. "\0" .. hit.line .. "\0" .. hit.index .. "\0" .. (hit.charIndex or 0)
 end
 
--- Word the hover driver is on (its lookup is counted here, so the tooltip
--- panel leaves it out).
+-- Word the hover driver is on, nil over unknown words (while there is one,
+-- the tooltip panel adds nothing to the word list).
 function ns.HoverWord()
     return hovering and lastWord or nil
 end
