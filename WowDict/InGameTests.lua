@@ -458,6 +458,37 @@ test("minimap button follows the setting", function()
     eq(b:IsShown(), not ns.db.minimap.hide)
 end)
 
+-- Swaps in its own word list and settings, so the player's words are not touched.
+test("flashcard fits its texts and shows every string", function()
+    local db, cards = ns.db, ns.db.cards
+    local list = db.wordList
+    local word = SAMPLE_WORD[ns.SourceLanguage()] or "dragon"
+    db.cards = ns.CopyDefaults({ x = cards.x, y = cards.y }, ns.DEFAULTS.cards)
+    ns.Cards.SetEnabled(false)
+    db.wordList = { [ns.SourceLanguage()] = { [word] = { t = 1, n = 0, ctx = SAMPLE } } }
+    local good, err = pcall(function()
+        ns.Cards.Next()
+        local card = ns.Cards.Card()
+        eq(ns.Cards.Word(), word)
+        contains(card.word:GetText(), word)
+        note(("translation: %s"):format((card.meaning:GetText():gsub("%c", "; "))))
+        ok(card.meaning:GetText() ~= ns.T.NOT_FOUND, "translation found")
+        local height = 0
+        for _, fs in ipairs(card.texts) do
+            if (fs:GetText() or "") ~= "" then height = height + fs:GetStringHeight() end
+        end
+        note(("card %.0f x %.0f, texts %.0f"):format(card:GetWidth(), card:GetHeight(), height))
+        ok(card:GetHeight() > height, "texts fit the card")
+        for _, b in ipairs({ card.again, card.known }) do
+            ok(b.label:GetStringWidth() > 0 and b.label:GetStringWidth() < b:GetWidth() - 8, "button label fits")
+        end
+        ok(type(card:IsMouseOver()) == "boolean", "IsMouseOver")
+    end)
+    db.cards, db.wordList = cards, list
+    ns.Cards.Update()
+    if not good then error(err, 0) end
+end)
+
 -- Runner ----------------------------------------------------------------------
 
 local logFrame

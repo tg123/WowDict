@@ -7,8 +7,9 @@ local ADDON, ns = ...
 
 local Dict, Sources, UI, Gamepad = ns.Dict, ns.Sources, ns.UI, ns.Gamepad
 
--- Chat fonts cannot render every script, so chat messages are English;
--- translations and the settings use the display language (Locale.lua).
+-- Chat fonts cannot render every script, so chat messages are English unless
+-- the interface language's text can show there (ns.ChatString); translations
+-- and the settings use the display language (Locale.lua).
 local L = {
     LOAD_FAILED = "Could not load dictionary %s (%s). Enable it in the AddOns list.",
     NO_PACKS = "No dictionary installed for %s. Install a WowDict language pack (\"WowDict: Any -> <language>\").",
@@ -35,10 +36,12 @@ ns.DEFAULTS = {
     target = "AUTO", -- translation language; AUTO = the installed language pack's (none: lookup off)
     uiLanguage = "AUTO", -- interface language; AUTO = same as target, else the client's
     sources = { tooltip = true, quest = true, chat = true, nameplate = true, ui = true, reader = true },
-    wordList = {}, -- game-text language -> word -> { t, n, ctx } (Wordbook.lua)
+    wordList = {}, -- game-text language -> word -> { t, n, ctx, s, b } (Wordbook.lua)
+    -- Flashcards (Cards.lua); times in seconds, show 0 = until the next word.
+    cards = { enabled = false, interval = 20, show = 0, reveal = 5, context = true, hideInCombat = true },
 }
 
-ns.SOURCE_NAMES = { "tooltip", "quest", "chat", "nameplate", "ui", "reader" }
+ns.SOURCE_NAMES = { "tooltip", "quest", "chat", "nameplate", "reader", "ui" }
 ns.MODIFIERS = { "ALT", "CTRL", "SHIFT", "NONE" }
 
 local function copyDefaults(dst, src)
@@ -57,6 +60,20 @@ ns.CopyDefaults = copyDefaults
 function ns.Print(msg)
     local frame = DEFAULT_CHAT_FRAME
     if frame then frame:AddMessage("|cff33ff99WowDict|r: " .. tostring(msg)) end
+end
+
+-- Chinese and Japanese only render in chat on Chinese clients.
+local CJK_UI = { zhCN = true, zhTW = true, jaJP = true }
+local CJK_CLIENT = { zhCN = true, zhTW = true }
+
+-- Chat text for key in the interface language when the chat font can show
+-- it, else English (L).
+function ns.ChatString(key)
+    local ui = ns.UILanguage()
+    if ns.T and ns.T[key] and (not CJK_UI[ui] or CJK_CLIENT[GetLocale and GetLocale() or "enUS"]) then
+        return ns.T[key]
+    end
+    return L[key]
 end
 
 function ns.IsModifierDown(mod)
@@ -265,7 +282,7 @@ local function addHovered()
     if not ns.Wordbook.Seen(lastWord, lastLine) then return end
     lastText = lastText .. "\n" .. UI.COLORS.GREEN .. UI.Escape(ns.T.ADDED:format(lastWord)) .. "|r"
     sinceRefresh = REFRESH -- redraw the popup with the new line
-    ns.Print(L.ADDED:format(lastWord))
+    ns.Print(ns.ChatString("ADDED"):format(lastWord))
 end
 
 local function onUpdate(_, dt)
@@ -405,6 +422,7 @@ BINDING_NAME_WOWDICT_PIN = "Pin tooltip / selected text to the reader"
 BINDING_NAME_WOWDICT_NEXT = "Reader: next word"
 BINDING_NAME_WOWDICT_PREV = "Reader: previous word"
 BINDING_NAME_WOWDICT_LOOKUP = "Open dictionary window"
+BINDING_NAME_WOWDICT_CARDS = "Show or hide flashcards"
 
 -- Bindings.xml: EventRegistry:TriggerEvent("WowDict.Binding", action)
 local BINDINGS = {
@@ -413,6 +431,7 @@ local BINDINGS = {
     NEXT = function() ns.NextWord() end,
     PREV = function() ns.PrevWord() end,
     LOOKUP = function() ns.Lookup.Toggle() end,
+    CARDS = function() ns.Cards.Toggle() end,
 }
 function ns.RunBinding(action)
     local f = BINDINGS[action]
@@ -437,7 +456,11 @@ events:SetScript("OnEvent", function(self, event, arg1)
         local ok, err = pcall(ns.Options.Register)
         if not ok then ns.Print("options: " .. tostring(err)) end
     elseif event == "PLAYER_LOGIN" or event == "PLAYER_REGEN_ENABLED" then
-        if event == "PLAYER_LOGIN" then ns.MinimapButton.Update() end
+        if event == "PLAYER_LOGIN" then
+            ns.MinimapButton.Update()
+            -- After the preload below: the first flashcard needs the dictionary.
+            C_Timer.After(5, ns.Cards.Update)
+        end
         if not (ns.db and ns.db.preload) or Dict.IsLoaded() then return end
         if InCombatLockdown() then
             self:RegisterEvent("PLAYER_REGEN_ENABLED")

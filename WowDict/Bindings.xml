@@ -4,4 +4,5 @@
     <Binding name="WOWDICT_NEXT" category="ADDONS">EventRegistry:TriggerEvent("WowDict.Binding", "NEXT")</Binding>
     <Binding name="WOWDICT_PREV" category="ADDONS">EventRegistry:TriggerEvent("WowDict.Binding", "PREV")</Binding>
     <Binding name="WOWDICT_LOOKUP" category="ADDONS">EventRegistry:TriggerEvent("WowDict.Binding", "LOOKUP")</Binding>
+    <Binding name="WOWDICT_CARDS" category="ADDONS">EventRegistry:TriggerEvent("WowDict.Binding", "CARDS")</Binding>
 </Bindings>

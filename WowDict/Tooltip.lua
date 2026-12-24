@@ -163,7 +163,7 @@ local function dwellStep(p, st, dt)
             names = table.concat(names, ", ")
             setText(p, TooltipPanel.Render(st.items) .. "\n" .. UI.COLORS.GREEN
                 .. UI.Escape(ns.T.ADDED:format(names)) .. "|r")
-            ns.Print(ns.L.ADDED:format(names))
+            ns.Print(ns.ChatString("ADDED"):format(names))
         end
     end
     UI.SetDwellBar(p, 1)

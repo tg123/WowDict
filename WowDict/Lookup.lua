@@ -4,7 +4,8 @@ local _, ns = ...
 -- pane (right), both in the display font:
 --   search: type English to get matching words as you type, or Chinese
 --           (any translation text) to search backwards;
---   book:   the word list (Wordbook.lua), most recent first, with export.
+--   book:   the word list (Wordbook.lua), most recent first, with export
+--           and the flashcards switch (Cards.lua).
 --           The search box filters it.
 -- The star on any row adds the word to the word list or takes it out.
 local Dict, UI, Wordbook = ns.Dict, ns.UI, ns.Wordbook
@@ -62,11 +63,23 @@ end
 local function search(query)
     query = (query or ""):gsub("^%s+", ""):gsub("%s+$", "")
     frame.results = {}
+    -- Another text, or none, ends what Lookup.OpenWord asked for.
+    if query ~= frame.word then frame.word = nil end
     if frame.view == "book" then
         ns.EnsureDict()
         frame.results = Wordbook.List(query)
     elseif query ~= "" and ns.EnsureDict() then
-        if isLatin(query) then
+        if query == frame.word then
+            -- Opened for this word (Lookup.OpenWord): any script, never a reverse search.
+            frame.results = Dict.Suggest(query, ROWS * 4)
+            for i, k in ipairs(frame.results) do
+                if k == query then
+                    table.remove(frame.results, i)
+                    break
+                end
+            end
+            table.insert(frame.results, 1, query)
+        elseif isLatin(query) then
             frame.results = Dict.Suggest(query, ROWS * 4)
             -- Show the word as typed first when it resolves through a lemma or compound.
             local norm = ns.Lemma.For(ns.SourceLanguage()).Normalize(query)
@@ -114,6 +127,7 @@ function Lookup.Refresh()
     frame.hint:SetText(frame.view == "search" and ns.T.LOOKUP_HINT or ns.T.FILTER_HINT)
     frame.remove:SetShown(frame.view == "book")
     frame.export:SetShown(frame.view == "book")
+    frame.cards:SetShown(frame.view == "book")
 end
 
 -- Switches tab: "search" or "book".
@@ -403,6 +417,9 @@ function create()
     f.remove = button(f, ns.T.REMOVE, 80)
     f.remove:SetPoint("LEFT", f.export, "RIGHT", 6, 0)
     f.remove:SetScript("OnClick", removeSelected)
+    f.cards = button(f, ns.T.CARDS, 160)
+    f.cards:SetPoint("BOTTOMRIGHT", -12, 10)
+    f.cards:SetScript("OnClick", function() ns.Cards.Toggle() end)
 
     -- Result list.
     local list = CreateFrame("Frame", nil, f)
@@ -462,17 +479,20 @@ function create()
     f.results, f.offset, f.view = {}, 0, "search"
     f.export:Hide()
     f.remove:Hide()
+    f.cards:Hide()
     UI.CloseOnEscape(f)
     f:Hide()
     return f
 end
 
 -- Opens the window; a query switches to the search tab and looks it up.
-function Lookup.Open(query)
+-- isWord: the query is a word of the game's language, not free text.
+function Lookup.Open(query, isWord)
     frame = frame or create()
     frame:Show()
     if query and query ~= "" then
         frame.view = "search"
+        frame.word = isWord and query or nil
         frame.settingText = true
         frame.box:SetText(query)
         frame.settingText = false
@@ -481,6 +501,11 @@ function Lookup.Open(query)
         if frame.view == "search" then Lookup.Refresh() else reload() end
         frame.box:SetFocus()
     end
+end
+
+-- Opens the window on a word of the game's language (a word list key).
+function Lookup.OpenWord(key)
+    Lookup.Open(key, true)
 end
 
 function Lookup.Toggle()
