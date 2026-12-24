@@ -208,7 +208,7 @@ T.test("word list: filter ignores case of UTF-8 letters", function()
     T.eq(table.concat(ns.Wordbook.List("\195\137T\195\137"), ","), "\195\169t\195\169", "uppercase accented Latin")
     ns.db.wordList = {}
 end)
-T.test("tooltip panel: a term also hovered in the tooltip is counted once", function()
+T.test("tooltip panel: adds its terms only when no known word is under the mouse", function()
     T.fixture(GENERAL, NAMES)
     ns.db.wordList = {}
     local tip = Stub.Place(Stub.New("GameTooltip", "ItemRefTooltip", UIParent), 100, 500, 200, 60)
@@ -217,7 +217,7 @@ T.test("tooltip panel: a term also hovered in the tooltip is counted once", func
     title:SetFont("x", 10, "")
     title:SetJustifyH("LEFT")
     title:SetJustifyV("TOP")
-    title:SetText("Thunderfury")
+    title:SetText("Thunderfury zzzz")
     Stub.Place(title, 100, 500, 200, 20)
     tip:CreateFontString("ItemRefTooltipTextLeft2"):SetText("Slay young Nightsabers")
     Stub.cursor = { 105, 495 } -- on "Thunderfury"
@@ -225,8 +225,16 @@ T.test("tooltip panel: a term also hovered in the tooltip is counted once", func
     Stub.Tick(0.5)
     Stub.Tick(1)
     Stub.Tick(1.2)
+    Stub.Tick(3)
     T.eq(ns.Wordbook.Get("thunderfury").n, 1, "one lookup for one visit")
-    T.ok(ns.Wordbook.Has("nightsaber"), "the panel still collects its other terms")
+    T.eq(ns.Wordbook.Count(), 1, "only the hovered word")
+    Stub.cursor = { 165, 495 } -- on "zzzz": nothing to look up there
+    Stub.Tick(0.5)
+    T.eq(ns.HoverWord(), nil)
+    Stub.Tick(1)
+    T.eq(ns.Wordbook.Has("nightsaber"), false, "the countdown starts after leaving the word")
+    Stub.Tick(1.2)
+    T.ok(ns.Wordbook.Has("nightsaber"), "only the tooltip has a translation")
     Stub.keys.ALT = false
     tip:Hide()
     Stub.Tick(1)

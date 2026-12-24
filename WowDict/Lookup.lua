@@ -52,8 +52,7 @@ local function selectKey(key)
     local text
     if key then
         -- Words hidden by difficulty still show: the user asked for this one.
-        local e = Dict.GetUnfiltered(key)
-        if not e or e.untranslatedWow then e = Dict.LookupWordUnfiltered(key) or e end
+        local e = Dict.LookupEntryUnfiltered(key)
         text = (e and UI.FormatEntry(e, key, ns.db) or UI.FormatNotFound(key)) .. contextInfo(key)
     end
     frame.detail:SetText(text or "")
