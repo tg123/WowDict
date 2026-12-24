@@ -199,6 +199,40 @@ T.test("cards: a word that is not ASCII opens its own entry", function()
     end)
 end)
 
+T.test("cards: a search after opening a word that is not ASCII is a reverse search again", function()
+    withCards({}, {}, function()
+        local word = "\195\169t\195\169" -- été
+        ns.Pack("T_general")("\195\169", word .. "\t\tn. 夏天\n")
+        ns.Pack("T_names")("su", "summer\t" .. word .. "\tw\t\n")
+        local function first() return ns.Lookup.State()[1] end
+        local function typeText(text)
+            local box = ns.Lookup.Frame().box
+            box:SetText(text)
+            box:GetScript("OnTextChanged")(box)
+        end
+        local others = {
+            ["another word"] = function() typeText("summer") end,
+            ["an empty box"] = function() typeText("") end,
+            ["the other tab"] = function()
+                ns.Lookup.ShowTab("book")
+                ns.Lookup.ShowTab("search")
+            end,
+        }
+        for name, other in pairs(others) do
+            ns.Lookup.OpenWord(word)
+            T.eq(first(), word)
+            other()
+            typeText(word)
+            T.eq(first(), "summer", "after " .. name)
+        end
+        ns.Lookup.OpenWord(word)
+        T.eq(first(), word)
+        ns.Slash(word)
+        T.eq(first(), "summer", "slash command")
+        ns.Lookup.Toggle()
+    end)
+end)
+
 T.test("cards: settings show the times that apply", function()
     withCards({ interval = 20, show = 0, reveal = 15 }, TWO, function()
         local before = #Stub.frames

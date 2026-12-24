@@ -63,6 +63,8 @@ end
 local function search(query)
     query = (query or ""):gsub("^%s+", ""):gsub("%s+$", "")
     frame.results = {}
+    -- Another text, or none, ends what Lookup.OpenWord asked for.
+    if query ~= frame.word then frame.word = nil end
     if frame.view == "book" then
         ns.EnsureDict()
         frame.results = Wordbook.List(query)
@@ -484,11 +486,13 @@ function create()
 end
 
 -- Opens the window; a query switches to the search tab and looks it up.
-function Lookup.Open(query)
+-- isWord: the query is a word of the game's language, not free text.
+function Lookup.Open(query, isWord)
     frame = frame or create()
     frame:Show()
     if query and query ~= "" then
         frame.view = "search"
+        frame.word = isWord and query or nil
         frame.settingText = true
         frame.box:SetText(query)
         frame.settingText = false
@@ -501,9 +505,7 @@ end
 
 -- Opens the window on a word of the game's language (a word list key).
 function Lookup.OpenWord(key)
-    frame = frame or create()
-    frame.word = key
-    Lookup.Open(key)
+    Lookup.Open(key, true)
 end
 
 function Lookup.Toggle()
