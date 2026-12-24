@@ -33,7 +33,7 @@ local sinceLayout = 0
 
 -- Seconds the word is visible, and seconds before its translation appears:
 -- at the latest halfway, so it can always be read.
-local function timing()
+function Cards.Timing()
     local db = ns.db.cards
     local visible = db.interval
     if db.show > 0 and db.show < visible then visible = db.show end
@@ -104,7 +104,7 @@ local function create()
         elseif key and not revealed then
             revealed = true
         else
-            ns.Lookup.Open(key)
+            ns.Lookup.OpenWord(key)
         end
     end)
     UI.Backdrop(f, 0.88)
@@ -195,7 +195,7 @@ local function onUpdate(_, dt)
         return
     end
     if not card then Cards.Next() end
-    local visible, delay = timing()
+    local visible, delay = Cards.Timing()
     local hovered = card:IsShown() and (card:IsMouseOver() or (card.controls:IsShown() and card.controls:IsMouseOver()))
     if hovered then
         -- Held: time only runs until the card has faded in and the translation is out.
@@ -263,7 +263,7 @@ end
 -- once its display time is over, the next word comes at the interval anyway.
 function Cards.OnWordbookChanged()
     if not (running and card) or Wordbook.Has(key) then return end
-    local visible = timing()
+    local visible = Cards.Timing()
     if (card:IsShown() or clock < visible) and (key or Wordbook.Count() > 0) then
         Cards.Next()
     end

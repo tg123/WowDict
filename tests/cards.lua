@@ -181,6 +181,55 @@ T.test("cards: a word removed while combat hides the card does not come back", f
     end)
 end)
 
+T.test("cards: a word that is not ASCII opens its own entry", function()
+    withCards({ reveal = 0 }, { { "\195\169t\195\169" } }, function(card) -- été
+        ns.Pack("T_general")("\195\169", "\195\169t\195\169\t\tn. 夏天\n")
+        -- Also the translation of another word, which a reverse search would open.
+        ns.Pack("T_names")("su", "summer\t\195\169t\195\169\tw\t\n")
+        Stub.Tick(1)
+        card:GetScript("OnClick")(card, "LeftButton")
+        local results, detail = ns.Lookup.State()
+        T.eq(results[1], "\195\169t\195\169")
+        T.contains(detail, "夏天")
+        -- The client may report the text change after the window has opened.
+        local box = ns.Lookup.Frame().box
+        box:GetScript("OnTextChanged")(box)
+        T.eq(ns.Lookup.State()[1], "\195\169t\195\169", "still the word, not a reverse search")
+        ns.Lookup.Toggle()
+    end)
+end)
+
+T.test("cards: settings show the times that apply", function()
+    withCards({ interval = 20, show = 0, reveal = 15 }, TWO, function()
+        local before = #Stub.frames
+        ns.Options.Register()
+        ns.Options.Panel():Show()
+        local sliders = {}
+        for i = before + 1, #Stub.frames do
+            local f = Stub.frames[i]
+            if f._type == "Slider" and f.label then sliders[#sliders + 1] = f end
+        end
+        local n = #sliders
+        local interval, show, reveal = sliders[n - 2], sliders[n - 1], sliders[n]
+        local function set(slider, values, value)
+            for i, v in ipairs(values) do
+                if v == value then slider:GetScript("OnValueChanged")(slider, i) end
+            end
+        end
+        local function delay(s) return ns.T.CARDS_REVEAL:format(ns.T.SECONDS:format(s)) end
+        T.eq(reveal.label:GetText(), delay(10), "at the latest halfway")
+        set(show, Cards.SHOW, 5)
+        T.eq(reveal.label:GetText(), delay(2.5), "follows the display time")
+        T.eq(show.label:GetText(), ns.T.CARDS_SHOW:format(ns.T.SECONDS:format(5)))
+        set(show, Cards.SHOW, 30)
+        T.eq(show.label:GetText(), ns.T.CARDS_SHOW_ALWAYS, "longer than the interval")
+        set(interval, Cards.INTERVALS, 60)
+        T.eq(show.label:GetText(), ns.T.CARDS_SHOW:format(ns.T.SECONDS:format(30)), "follows the interval")
+        T.eq(reveal.label:GetText(), delay(15))
+        T.eq(ns.db.cards.reveal, 15, "the chosen delay is kept")
+    end)
+end)
+
 T.test("cards: closing, key binding and moving", function()
     withCards({ interval = 10 }, TWO, function(card)
         Stub.Tick(1)

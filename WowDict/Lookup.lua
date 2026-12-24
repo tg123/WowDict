@@ -67,7 +67,17 @@ local function search(query)
         ns.EnsureDict()
         frame.results = Wordbook.List(query)
     elseif query ~= "" and ns.EnsureDict() then
-        if isLatin(query) then
+        if query == frame.word then
+            -- Opened for this word (Lookup.OpenWord): any script, never a reverse search.
+            frame.results = Dict.Suggest(query, ROWS * 4)
+            for i, k in ipairs(frame.results) do
+                if k == query then
+                    table.remove(frame.results, i)
+                    break
+                end
+            end
+            table.insert(frame.results, 1, query)
+        elseif isLatin(query) then
             frame.results = Dict.Suggest(query, ROWS * 4)
             -- Show the word as typed first when it resolves through a lemma or compound.
             local norm = ns.Lemma.For(ns.SourceLanguage()).Normalize(query)
@@ -487,6 +497,13 @@ function Lookup.Open(query)
         if frame.view == "search" then Lookup.Refresh() else reload() end
         frame.box:SetFocus()
     end
+end
+
+-- Opens the window on a word of the game's language (a word list key).
+function Lookup.OpenWord(key)
+    frame = frame or create()
+    frame.word = key
+    Lookup.Open(key)
 end
 
 function Lookup.Toggle()

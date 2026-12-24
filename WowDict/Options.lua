@@ -133,7 +133,7 @@ local function slider(parent, min, max, get, set, text)
     end)
     parent:HookScript("OnShow", refresh)
     refresh()
-    s.label = value
+    s.label, s.Refresh = value, refresh
     return s
 end
 
@@ -244,18 +244,27 @@ local function build(panel)
     local cards = function() return ns.db.cards end
     place(checkbox(panel, T.CARDS_ENABLED, function() return cards().enabled end,
         function(v) ns.Cards.SetEnabled(v) end), 32)
+    -- The times limit each other (Cards.Timing): the labels show what applies.
+    local times = {}
     local function cardTime(values, field, text)
-        local s = choiceSlider(panel, values, function() return cards()[field] end,
-            function(v) cards()[field] = v end, text)
+        local s
+        s = choiceSlider(panel, values, function() return cards()[field] end, function(v)
+            cards()[field] = v
+            for _, other in ipairs(times) do
+                if other ~= s then other.Refresh() end
+            end
+        end, text)
         s:SetPoint("TOPLEFT", 36, y - 4)
         y = y - 28
+        times[#times + 1] = s
     end
     cardTime(ns.Cards.INTERVALS, "interval", function(v) return T.CARDS_INTERVAL:format(duration(v)) end)
     cardTime(ns.Cards.SHOW, "show", function(v)
-        return v == 0 and T.CARDS_SHOW_ALWAYS or T.CARDS_SHOW:format(duration(v))
+        return (v == 0 or v >= cards().interval) and T.CARDS_SHOW_ALWAYS or T.CARDS_SHOW:format(duration(v))
     end)
     cardTime(ns.Cards.REVEAL, "reveal", function(v)
-        return v == 0 and T.CARDS_REVEAL_NOW or T.CARDS_REVEAL:format(duration(v))
+        local _, delay = ns.Cards.Timing()
+        return v == 0 and T.CARDS_REVEAL_NOW or T.CARDS_REVEAL:format(duration(delay))
     end)
     place(checkbox(panel, T.CARDS_CONTEXT, function() return cards().context end,
         function(v) cards().context = v end), 32)
