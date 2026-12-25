@@ -29,3 +29,21 @@ jobs:
 
       - name: Run luacheck
         run: luacheck .
+
+      - name: Install wowlua-ls
+        run: |
+          binary="$RUNNER_TEMP/wowlua_ls"
+          curl --fail --silent --show-error --location --retry 3 \
+            --output "$binary" \
+            https://github.com/TradeSkillMaster/wowlua-ls/releases/download/v1.1.1/wowlua_ls-x86_64-unknown-linux-gnu
+          echo "791ff790e08c0f873b3686ccfc34b26a1b6f6e9a39ec5898d4e4bd0696080fef  $binary" | sha256sum --check
+          chmod +x "$binary"
+
+      # wowlua-ls v1.1.1 exits nonzero on warnings, including existing addon warnings.
+      - name: Check WowDict with wowlua-ls (advisory)
+        continue-on-error: true
+        run: '"$RUNNER_TEMP/wowlua_ls" check WowDict --severity warning'
+
+      - name: Check WowDict glossary with wowlua-ls (advisory)
+        continue-on-error: true
+        run: '"$RUNNER_TEMP/wowlua_ls" check WowDict_Glossary --severity warning'
