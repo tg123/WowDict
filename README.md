@@ -167,6 +167,8 @@ Results go to chat and to a log window you can copy from.
 
 ### Building your own copy
 
+On pull requests, the required `test` check includes a dry-run build of the main release ZIP. It checks that the files listed in the `WowDict` and `WowDict_Glossary` manifests ship in the ZIP and runs `wowlua-ls` on both extracted addons. Missing files and lint errors block merges; lint warnings don't. Release runs still report lint warnings without blocking uploads. Pull requests also run `luacheck` on source.
+
 Releases are published on [CurseForge](https://www.curseforge.com/wow/addons/wowdict), with one project per translation language. To build from source instead, you need Python with [uv](https://docs.astral.sh/uv/) and git 2.29 or newer (the repository uses SHA-256 object IDs):
 
 ```sh
