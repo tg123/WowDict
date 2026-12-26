@@ -167,6 +167,8 @@ Results go to chat and to a log window you can copy from.
 
 ### Building your own copy
 
+The release workflow runs advisory `wowlua-ls` checks on `WowDict` and `WowDict_Glossary` extracted from the main release ZIP. Pull requests still run `luacheck` on the source.
+
 Releases are published on [CurseForge](https://www.curseforge.com/wow/addons/wowdict), with one project per translation language. To build from source instead, you need Python with [uv](https://docs.astral.sh/uv/) and git 2.29 or newer (the repository uses SHA-256 object IDs):
 
 ```sh

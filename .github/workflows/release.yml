@@ -162,6 +162,38 @@ jobs:
           ls -la .release/
           [ -z "$failed" ] || { echo "Failed:$failed"; exit 1; }
 
+      # wowlua-ls v1.1.1 exits nonzero on warnings, including existing addon warnings.
+      - name: Check packaged WowDict with wowlua-ls (advisory)
+        if: ${{ !cancelled() && (steps.package.outcome == 'success' || steps.package.outcome == 'failure') }}
+        continue-on-error: true
+        run: |
+          shopt -s nullglob
+          archives=()
+          for archive in .release/wowdict-*.zip; do
+            [[ "$archive" == .release/wowdict-any-* ]] || archives+=("$archive")
+          done
+          if [ "${#archives[@]}" -eq 0 ]; then
+            echo "::notice::No main WowDict ZIP produced; skipping wowlua-ls"
+            exit 0
+          fi
+
+          binary="$RUNNER_TEMP/wowlua_ls"
+          curl --fail --silent --show-error --location --retry 3 \
+            --output "$binary" \
+            https://github.com/TradeSkillMaster/wowlua-ls/releases/download/v1.1.1/wowlua_ls-x86_64-unknown-linux-gnu
+          echo "791ff790e08c0f873b3686ccfc34b26a1b6f6e9a39ec5898d4e4bd0696080fef  $binary" | sha256sum --check
+          chmod +x "$binary"
+
+          failed=0
+          for archive in "${archives[@]}"; do
+            extracted="$(mktemp -d "$RUNNER_TEMP/wowlua-package.XXXXXX")"
+            unzip -q "$archive" 'WowDict/*' 'WowDict_Glossary/*' -d "$extracted"
+            for addon in WowDict WowDict_Glossary; do
+              "$binary" check "$extracted/$addon" --severity warning || failed=1
+            done
+          done
+          exit "$failed"
+
       # Also after a failed project: keep what was published, and its hashes.
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() && (steps.package.outcome == 'success' || steps.package.outcome == 'failure') }}
