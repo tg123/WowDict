@@ -187,8 +187,13 @@ jobs:
           failed=0
           for archive in "${archives[@]}"; do
             extracted="$(mktemp -d "$RUNNER_TEMP/wowlua-package.XXXXXX")"
-            unzip -q "$archive" 'WowDict/*' 'WowDict_Glossary/*' -d "$extracted"
+            unzip -q "$archive" 'WowDict/*' 'WowDict_Glossary/*' -d "$extracted" || failed=1
             for addon in WowDict WowDict_Glossary; do
+              if [ ! -d "$extracted/$addon" ]; then
+                echo "::warning::$archive is missing the $addon directory"
+                failed=1
+                continue
+              fi
               "$binary" check "$extracted/$addon" --severity warning || failed=1
             done
           done
