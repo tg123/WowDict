@@ -9,7 +9,7 @@ permissions:
   contents: read
 
 jobs:
-  test:
+  unit-tests:
     runs-on: ubuntu-latest
     steps:
       # actions/checkout cannot handle SHA-256 repositories (this one is):
@@ -33,3 +33,29 @@ jobs:
 
       - name: Test dictionary builders
         run: uv run --python 3.13 --with 'wordfreq[cjk]==3.1.1' --with fonttools python -m unittest discover -s tests -p 'test_*.py'
+
+  package-check:
+    name: Validate release ZIP
+    if: github.event_name == 'pull_request'
+    uses: ./.github/workflows/build-package.yml
+
+  test:
+    needs: [unit-tests, package-check]
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    env:
+      UNIT_TEST_RESULT: ${{ needs.unit-tests.result }}
+      PACKAGE_CHECK_RESULT: ${{ needs.package-check.result }}
+    steps:
+      - name: Enforce the required test check
+        run: |
+          failed=0
+          if [[ "$UNIT_TEST_RESULT" != success ]]; then
+            echo "::error::Unit tests did not pass ($UNIT_TEST_RESULT)"
+            failed=1
+          fi
+          if [[ "$GITHUB_EVENT_NAME" == pull_request && "$PACKAGE_CHECK_RESULT" != success ]]; then
+            echo "::error::Release ZIP validation did not pass ($PACKAGE_CHECK_RESULT)"
+            failed=1
+          fi
+          exit "$failed"
