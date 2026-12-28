@@ -414,11 +414,7 @@ function create()
     f.cards:SetScript("OnClick", function() ns.Cards.Toggle() end)
     f.quiz = button(f, ns.T.QUIZ, 110)
     f.quiz:SetPoint("RIGHT", f.cards, "LEFT", -6, 0)
-    f.quiz:SetScript("OnClick", function()
-        -- The list shows the answers.
-        f:Hide()
-        ns.Quiz.Open()
-    end)
+    f.quiz:SetScript("OnClick", function() ns.Quiz.Open() end)
 
     -- Result list.
     local list = CreateFrame("Frame", nil, f)

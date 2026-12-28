@@ -53,13 +53,21 @@ end
 
 -- Adds the meanings in text (split at commas and semicolons) to set.
 local function addSenses(set, text)
-    text = ns.Text.Lower(text):gsub("^%a+%. ", ""):gsub("%b()", ""):gsub("%b[]", "")
+    text = ns.Text.Lower(text):gsub("%b()", ""):gsub("%b[]", "")
     text = text:gsub("；", ";"):gsub("，", ";"):gsub("、", ";"):gsub(" %+ ", ";")
     for sense in text:gmatch("[^,;]+") do
-        sense = sense:gsub("^%s+", ""):gsub("%s+$", "")
+        sense = sense:gsub("^%s+", ""):gsub("^%a+%. ", ""):gsub("%s+$", "")
         if sense ~= "" then set[sense] = true end
     end
     return set
+end
+
+-- Whether text has one of the meanings in set.
+local function clashes(set, text)
+    for sense in pairs(addSenses({}, text)) do
+        if set[sense] then return true end
+    end
+    return false
 end
 
 -- Translations without a letter of these languages are names left in English.
@@ -103,13 +111,15 @@ local function describe(word, entry)
     return { text = text, kind = "names", pos = e.official and e.officialKind, entry = e }
 end
 
--- Descriptions of random dictionary words that could stand next to answer.
-local function randomAnswers(answer)
+-- Descriptions of random dictionary words (or WoW names) that could stand next
+-- to answer, without the meanings in senses.
+local function randomAnswers(answer, names, senses)
     local out = {}
     local compound = answer.kind == "compound"
-    local keys = Dict.Random(compound and RANDOM * 2 or RANDOM, answer.kind == "names", answer.entry.level)
-    if #keys == 0 then keys = Dict.Random(RANDOM) end
-    for _, k in ipairs(keys) do out[#out + 1] = describe(k) end
+    for _, k in ipairs(Dict.Random(compound and RANDOM * 2 or RANDOM, names, answer.entry.level)) do
+        local d = describe(k)
+        if d and not clashes(senses, d.text) then out[#out + 1] = d end
+    end
     if not compound then return out end
     local joined = {}
     for i = 1, #out - 1, 2 do
@@ -129,7 +139,28 @@ end
 
 -- The answers to choose from for word, in random order: { { text, right } }.
 local function buildOptions(word, answer)
-    local candidates = randomAnswers(answer)
+    -- No answer may share a meaning with the word or with another answer.
+    local senses, e = addSenses({}, answer.text), answer.entry
+    for _, def in ipairs(e.defs) do addSenses(senses, answerText(def)) end
+    for _, name in pairs({ e.official, e.wowWord, e.wow }) do addSenses(senses, name) end
+    local options = { { text = answer.text, right = true } }
+    -- Fills options up with the candidates most like the right answer.
+    local function add(candidates)
+        for _, c in ipairs(candidates) do
+            c.score = (c.kind == answer.kind and 4 or 0) + (c.pos == answer.pos and 2 or 0)
+                + (c.listed and 0.5 or 0) + math.random() * 1.5
+        end
+        table.sort(candidates, function(a, b) return a.score > b.score end)
+        for _, c in ipairs(candidates) do
+            if #options == OPTIONS then break end
+            if not clashes(senses, c.text) then
+                addSenses(senses, c.text)
+                options[#options + 1] = { text = c.text, right = false }
+            end
+        end
+    end
+
+    local candidates = randomAnswers(answer, answer.kind == "names", senses)
     local listed = shuffle(Wordbook.List())
     for i = 1, math.min(#listed, LISTED) do
         local d = listed[i] ~= word and describe(listed[i])
@@ -138,26 +169,9 @@ local function buildOptions(word, answer)
             candidates[#candidates + 1] = d
         end
     end
-    for _, c in ipairs(candidates) do
-        c.score = (c.kind == answer.kind and 4 or 0) + (c.pos == answer.pos and 2 or 0)
-            + (c.listed and 0.5 or 0) + math.random() * 1.5
-    end
-    table.sort(candidates, function(a, b) return a.score > b.score end)
-
-    -- No answer may share a meaning with the word or with another answer.
-    local senses, e = addSenses({}, answer.text), answer.entry
-    for _, def in ipairs(e.defs) do addSenses(senses, answerText(def)) end
-    for _, name in pairs({ e.official, e.wowWord, e.wow }) do addSenses(senses, name) end
-    local options = { { text = answer.text, right = true } }
-    for _, c in ipairs(candidates) do
-        if #options == OPTIONS then break end
-        local own, clash = addSenses({}, c.text), false
-        for sense in pairs(own) do clash = clash or senses[sense] end
-        if not clash then
-            for sense in pairs(own) do senses[sense] = true end
-            options[#options + 1] = { text = c.text, right = false }
-        end
-    end
+    add(candidates)
+    -- Too few were usable: any dictionary word is better than no answer.
+    if #options < OPTIONS then add(randomAnswers(answer, false, senses)) end
     return shuffle(options)
 end
 
@@ -325,7 +339,7 @@ local function show(title, word, phonetic, context, options)
     frame.context:SetText(context)
     for i, b in ipairs(frame.options) do
         local o = options[i]
-        b.right = o and o.right or false
+        b.right, b.answer = o and o.right or false, o and o.text
         b.label:SetText(o and UI.Escape(o.text) or "")
         b:SetShown(o ~= nil)
     end
@@ -366,7 +380,10 @@ function Quiz.Answer(index)
     if correct then
         right = right + 1
     else
-        missed[#missed + 1] = { word = key, text = describe(key).text }
+        -- Not looked up again: its dictionary may have been turned off since.
+        for _, b in ipairs(frame.options) do
+            if b.right then missed[#missed + 1] = { word = key, text = b.answer } end
+        end
     end
     Wordbook.MarkShown(key)
     Wordbook.Answer(key, correct)
@@ -379,9 +396,9 @@ function Quiz.Start(count)
     Quiz.Next()
 end
 
--- Opens the window on a new round. Asks how many words it should have, unless
--- the list has no more than the shortest round.
-function Quiz.Open()
+-- Begins a new round. Asks how many words it should have, unless the list has
+-- no more than the shortest round.
+local function newRound()
     ns.EnsureDict()
     frame = frame or create()
     done, asked, right, missed, finished = {}, 0, 0, {}, false
@@ -401,8 +418,16 @@ function Quiz.Open()
     else
         Quiz.Start(total)
     end
+end
+
+-- Opens the window on a new round.
+function Quiz.Open()
+    -- The dictionary shows the answers.
+    if ns.Lookup.IsShown() then ns.Lookup.Frame():Hide() end
+    newRound()
     frame:Show()
 end
+
 function Quiz.Toggle()
     if frame and frame:IsShown() then
         frame:Hide()
@@ -417,7 +442,7 @@ end
 function Quiz.OnWordbookChanged()
     if not (frame and frame:IsShown()) or finished then return end
     if not key then
-        Quiz.Open()
+        newRound()
         return
     end
     length = math.min(length, asked + countLeft())
