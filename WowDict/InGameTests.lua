@@ -489,6 +489,44 @@ test("flashcard fits its texts and shows every string", function()
     if not good then error(err, 0) end
 end)
 
+test("quiz asks a word and its texts fit", function()
+    local db = ns.db
+    local list = db.wordList
+    local word = SAMPLE_WORD[ns.SourceLanguage()] or "dragon"
+    local wasShown = ns.Quiz.Frame() and ns.Quiz.Frame():IsShown()
+    db.wordList = { [ns.SourceLanguage()] = { [word] = { t = 1, n = 0, ctx = SAMPLE } } }
+    local good, err = pcall(function()
+        ns.Quiz.Open()
+        local f = ns.Quiz.Frame()
+        eq(ns.Quiz.Word(), word)
+        contains(f.word:GetText(), word)
+        local right
+        for i, b in ipairs(f.options) do
+            ok(b:IsShown(), "answer " .. i)
+            note((b.right and "* " or "  ") .. b.label:GetText())
+            ok(b.label:GetStringWidth() > 0, "answer " .. i .. " has a width")
+            if b.right then right = i end
+        end
+        ok(f.context:GetBottom() >= f.options[1]:GetTop(), "question above the answers")
+        ns.Quiz.Answer(right)
+        eq(f.score:GetText(), ns.T.QUIZ_SCORE:format(1, 1))
+        ok(f.options[right].icon:IsShown(), "marked right")
+        ok(f.score:GetRight() <= f.lookup:GetLeft(), "score clear of the buttons")
+        ok(f.options[#f.options]:GetBottom() >= f.next:GetTop(), "answers above the buttons")
+        for _, b in ipairs({ f.next, f.lookup }) do
+            ok(b:GetFontString():GetStringWidth() < b:GetWidth() - 8, "button label fits")
+        end
+        ns.Quiz.Next()
+        eq(ns.Quiz.Word(), nil, "one word, one question")
+        eq(f.word:GetText(), ns.T.QUIZ_DONE)
+        ok(f.context:GetBottom() >= f.scroll:GetTop(), "score above the wrong words")
+        ok(f.next:GetFontString():GetStringWidth() < f.next:GetWidth() - 8, "button label fits")
+    end)
+    db.wordList = list
+    if wasShown then ns.Quiz.Open() elseif ns.Quiz.Frame() then ns.Quiz.Frame():Hide() end
+    if not good then error(err, 0) end
+end)
+
 -- Runner ----------------------------------------------------------------------
 
 local logFrame

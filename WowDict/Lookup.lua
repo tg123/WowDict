@@ -5,10 +5,11 @@ local _, ns = ...
 --   search: type English to get matching words as you type, or Chinese
 --           (any translation text) to search backwards;
 --   book:   the word list (Wordbook.lua), most recent first, with export
---           and the flashcards switch (Cards.lua).
+--           the flashcards switch (Cards.lua) and the quiz (Quiz.lua).
 --           The search box filters it.
 -- The star on any row adds the word to the word list or takes it out.
 local Dict, UI, Wordbook = ns.Dict, ns.UI, ns.Wordbook
+local button = UI.Button
 local Lookup = {}
 ns.Lookup = Lookup
 
@@ -127,6 +128,7 @@ function Lookup.Refresh()
     frame.remove:SetShown(frame.view == "book")
     frame.export:SetShown(frame.view == "book")
     frame.cards:SetShown(frame.view == "book")
+    frame.quiz:SetShown(frame.view == "book")
 end
 
 -- Switches tab: "search" or "book".
@@ -263,15 +265,6 @@ end
 
 function Lookup.ExportFrame() return export end
 
-local function button(parent, text, width)
-    local b = CreateFrame("Button", nil, parent, "UIPanelButtonTemplate")
-    b:SetSize(width, 22)
-    b:SetText(text)
-    -- Button templates use the game font, which may lack the interface language's glyphs.
-    local fs = b.GetFontString and b:GetFontString()
-    if fs then UI.ApplyFont(fs, 12) end
-    return b
-end
 
 function create()
     local template = BackdropTemplateMixin and "BackdropTemplate" or nil
@@ -419,6 +412,13 @@ function create()
     f.cards = button(f, ns.T.CARDS, 160)
     f.cards:SetPoint("BOTTOMRIGHT", -12, 10)
     f.cards:SetScript("OnClick", function() ns.Cards.Toggle() end)
+    f.quiz = button(f, ns.T.QUIZ, 110)
+    f.quiz:SetPoint("RIGHT", f.cards, "LEFT", -6, 0)
+    f.quiz:SetScript("OnClick", function()
+        -- The list shows the answers.
+        f:Hide()
+        ns.Quiz.Open()
+    end)
 
     -- Result list.
     local list = CreateFrame("Frame", nil, f)
@@ -479,6 +479,7 @@ function create()
     f.export:Hide()
     f.remove:Hide()
     f.cards:Hide()
+    f.quiz:Hide()
     UI.CloseOnEscape(f)
     f:Hide()
     return f

@@ -415,6 +415,50 @@ function Dict.Suggest(prefix, limit)
     return out
 end
 
+-- Up to count random keys from the general packs, or from the WoW name packs
+-- when names is set. Keys at most two difficulty levels away from level come
+-- first; inflected forms that only point to another entry are left out.
+function Dict.Random(count, names, level)
+    local buckets, ends, total = {}, {}, 0
+    for _, pack in ipairs(Packs.Active()) do
+        local isNames = pack.kind == "names" or pack.kind == "wow-index"
+        if (names and isNames) or (not names and pack.kind == "general") then
+            for _, bucket in pairs(pack.buckets) do
+                total = total + #bucket
+                buckets[#buckets + 1], ends[#ends + 1] = bucket, total
+            end
+        end
+    end
+    local near, far, seen = {}, {}, {}
+    if total == 0 then return near end
+    for _ = 1, count * 10 do
+        if #near >= count then break end
+        -- Bucket holding a random position in all the text, so every bucket
+        -- counts by its size.
+        local pos, lo, hi = math.random(total), 1, #buckets
+        while lo < hi do
+            local mid = math.floor((lo + hi) / 2)
+            if ends[mid] < pos then lo = mid + 1 else hi = mid end
+        end
+        local bucket = buckets[lo]
+        local s = bucket:find("\n", pos - (ends[lo] - #bucket), true)
+        -- Past the start of the last line: take the first one.
+        if not s or s == #bucket then s = 1 end
+        local key, line = bucket:match("^\n?([^\t\n]+)\t([^\n]*)", s)
+        if key and not seen[key] and line:sub(1, 1) ~= "@" then
+            seen[key] = true
+            local l = tonumber(line:match("^(%d+)\t"))
+            local list = (not level or not l or math.abs(l - level) <= 2) and near or far
+            list[#list + 1] = key
+        end
+    end
+    for _, key in ipairs(far) do
+        if #near >= count then break end
+        near[#near + 1] = key
+    end
+    return near
+end
+
 -- Source key of a WoW ID (e.g. n2671 -> "mechanical squirrel"), from the
 -- active wow-index packs. Linear scan; used by reverse lookups only.
 local function keyForId(id)

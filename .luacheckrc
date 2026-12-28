@@ -18,6 +18,7 @@ globals = {
     "BINDING_NAME_WOWDICT_PREV",
     "BINDING_NAME_WOWDICT_LOOKUP",
     "BINDING_NAME_WOWDICT_CARDS",
+    "BINDING_NAME_WOWDICT_QUIZ",
     SlashCmdList = { fields = { "WOWDICT" } },
 }
 

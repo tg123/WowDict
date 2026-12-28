@@ -21,6 +21,7 @@ Gamepad.lua
 Wordbook.lua
 Lookup.lua
 Cards.lua
+Quiz.lua
 Minimap.lua
 Options.lua
 Core.lua

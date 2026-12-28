@@ -99,6 +99,16 @@ function UI.ApplyFont(obj, size)
     end
 end
 
+-- Standard red button.
+function UI.Button(parent, text, width)
+    local b = CreateFrame("Button", nil, parent, "UIPanelButtonTemplate")
+    b:SetSize(width, 22)
+    b:SetText(text)
+    -- Button templates use the game font, which may lack the interface language's glyphs.
+    local fs = b.GetFontString and b:GetFontString()
+    if fs then UI.ApplyFont(fs, 12) end
+    return b
+end
 -- Esc closes the frame without UISpecialFrames (which needs a global name).
 -- Esc is only consumed out of combat: SetPropagateKeyboardInput is
 -- restricted in combat, where the frame just hides.

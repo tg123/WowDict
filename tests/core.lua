@@ -20,7 +20,7 @@ end
 T.test("core: no globals beyond what WoW requires", function()
     T.eq(table.concat(Stub.addonGlobals, " "),
         "BINDING_HEADER_WOWDICT BINDING_NAME_WOWDICT_CARDS BINDING_NAME_WOWDICT_LOOKUP BINDING_NAME_WOWDICT_NEXT BINDING_NAME_WOWDICT_PIN "
-        .. "BINDING_NAME_WOWDICT_PREV BINDING_NAME_WOWDICT_TOGGLE SLASH_WOWDICT1 SLASH_WOWDICT2 WowDictDB")
+        .. "BINDING_NAME_WOWDICT_PREV BINDING_NAME_WOWDICT_QUIZ BINDING_NAME_WOWDICT_TOGGLE SLASH_WOWDICT1 SLASH_WOWDICT2 WowDictDB")
     T.fixture({ wo = "wolf\t3\twʊlf\tn. 狼\n" })
     local before = {}
     for k in pairs(_G) do before[k] = true end
