@@ -151,7 +151,7 @@ function T.realPacks()
     return ns.Packs.Activate("enUS", "zhCN")
 end
 
-local files = { "text", "lemma", "dict", "hit", "sources", "core", "tooltip", "cards", "data" }
+local files = { "text", "lemma", "dict", "hit", "sources", "core", "tooltip", "cards", "quiz", "data" }
 for _, f in ipairs(files) do
     local chunk = assert(loadfile(root .. "/tests/" .. f .. ".lua"))
     chunk(T)

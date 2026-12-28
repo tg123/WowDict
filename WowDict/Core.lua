@@ -422,6 +422,7 @@ BINDING_NAME_WOWDICT_NEXT = "Reader: next word"
 BINDING_NAME_WOWDICT_PREV = "Reader: previous word"
 BINDING_NAME_WOWDICT_LOOKUP = "Open dictionary window"
 BINDING_NAME_WOWDICT_CARDS = "Show or hide flashcards"
+BINDING_NAME_WOWDICT_QUIZ = "Open or close the word list quiz"
 
 -- Bindings.xml: EventRegistry:TriggerEvent("WowDict.Binding", action)
 local BINDINGS = {
@@ -431,6 +432,7 @@ local BINDINGS = {
     PREV = function() ns.PrevWord() end,
     LOOKUP = function() ns.Lookup.Toggle() end,
     CARDS = function() ns.Cards.Toggle() end,
+    QUIZ = function() ns.Quiz.Toggle() end,
 }
 function ns.RunBinding(action)
     local f = BINDINGS[action]

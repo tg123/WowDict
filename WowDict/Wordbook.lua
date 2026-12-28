@@ -4,7 +4,7 @@ local _, ns = ...
 -- the star next to a word in the dictionary window. Exports as CSV: word,
 -- translation, context. Stored per game-text language:
 -- WowDictDB.wordList[source][key] = { t = time added, n = hover lookups, ctx = sentence it was found in,
---   s = time last shown on a flashcard, b = how well it is known (0..MAX_KNOWN, nil = 0) } (Cards.lua).
+--   s = time last reviewed, b = how well it is known (0..MAX_KNOWN, nil = 0) } (Cards.lua, Quiz.lua).
 local Wordbook = {}
 ns.Wordbook = Wordbook
 
@@ -46,10 +46,11 @@ local function setContext(w, key, context)
     if context and not (w.ctx and ns.Text.Lower(context) == key) then w.ctx = context end
 end
 
--- Lookup.lua and Cards.lua load after this file.
+-- Lookup.lua, Cards.lua and Quiz.lua load after this file.
 local function changed()
     if ns.Lookup then ns.Lookup.OnWordbookChanged() end
     if ns.Cards then ns.Cards.OnWordbookChanged() end
+    if ns.Quiz then ns.Quiz.OnWordbookChanged() end
 end
 
 -- Adds key with the text it was found in. Returns true when it was not in the list yet.
@@ -130,12 +131,13 @@ function Wordbook.List(filter)
     return out
 end
 
--- Flashcards ------------------------------------------------------------------
+-- Review (flashcards and quiz) --------------------------------------------------
 
 -- Next word to review, never current unless it is the only one. Words not
 -- shown yet come first, newest first; then the one waiting longest, where
 -- each step of knowing a word makes its wait count half as much.
-function Wordbook.NextReview(current)
+-- accept(key), when given, says whether a word can be reviewed.
+function Wordbook.NextReview(current, accept)
     local list = words() or {}
     local clock = math.max(time and time() or 0, last)
     local best, bestWait
@@ -147,10 +149,11 @@ function Wordbook.NextReview(current)
                 local a, b = w.t or 0, list[best].t or 0
                 better = a > b or (a == b and k < best)
             end
-            if better then best, bestWait = k, wait end
+            if better and (not accept or accept(k)) then best, bestWait = k, wait end
         end
     end
-    return best or (current and list[current] and current) or nil
+    if not best and current and list[current] and (not accept or accept(current)) then best = current end
+    return best
 end
 
 function Wordbook.MarkShown(key)
