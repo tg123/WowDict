@@ -4,8 +4,8 @@ local _, ns = ...
 -- pane (right), both in the display font:
 --   search: type English to get matching words as you type, or Chinese
 --           (any translation text) to search backwards;
---   book:   the word list (Wordbook.lua), most recent first, with export
---           the flashcards switch (Cards.lua) and the quiz (Quiz.lua).
+--   book:   the word list (Wordbook.lua), most recent first, with export,
+--           import, the flashcards switch (Cards.lua) and the quiz (Quiz.lua).
 --           The search box filters it.
 -- The star on any row adds the word to the word list or takes it out.
 local Dict, UI, Wordbook = ns.Dict, ns.UI, ns.Wordbook
@@ -21,7 +21,7 @@ local VIEWS = { "search", "book" }
 -- Raid target star: present in every client.
 local STAR = "Interface\\TargetingFrame\\UI-RaidTargetingIcon_1"
 
-local frame, export, create
+local frame, export, import, create
 
 local function isLatin(text)
     return not text:find("[\128-\255]")
@@ -127,6 +127,7 @@ function Lookup.Refresh()
     frame.hint:SetText(frame.view == "search" and ns.T.LOOKUP_HINT or ns.T.FILTER_HINT)
     frame.remove:SetShown(frame.view == "book")
     frame.export:SetShown(frame.view == "book")
+    frame.import:SetShown(frame.view == "book")
     frame.cards:SetShown(frame.view == "book")
     frame.quiz:SetShown(frame.view == "book")
 end
@@ -193,8 +194,9 @@ end
 local function removeSelected()
     if frame.selected then Wordbook.Remove(frame.selected) end
 end
-local function getExport()
-    if export then return export end
+
+-- Window with a title, a hint and a large text box, for export and import.
+local function textWindow()
     local template = BackdropTemplateMixin and "BackdropTemplate" or nil
     local f = CreateFrame("Frame", nil, UIParent, template)
     f:SetSize(520, 340)
@@ -231,28 +233,34 @@ local function getExport()
     UI.ApplyFont(box, 12)
     box:SetWidth(470)
     box:SetScript("OnEscapePressed", function() f:Hide() end)
-    -- Read-only: typing restores the export text.
-    box:SetScript("OnTextChanged", function(self, userInput)
-        if userInput and f.text then
-            self:SetText(f.text)
-            self:HighlightText()
-        end
-    end)
     local scroll = UI.ScrollArea(f, box)
     scroll:SetPoint("TOPLEFT", 14, -72)
     scroll:SetPoint("BOTTOMRIGHT", -32, 14)
-    f.box = box
+    f.box, f.scroll = box, scroll
 
     UI.CloseOnEscape(f)
     f:Hide()
-    export = f
     return f
+end
+
+local function getExport()
+    if export then return export end
+    export = textWindow()
+    -- Read-only: typing restores the export text.
+    export.box:SetScript("OnTextChanged", function(self, userInput)
+        if userInput and export.text then
+            self:SetText(export.text)
+            self:HighlightText()
+        end
+    end)
+    return export
 end
 
 -- Opens the export window with the word list as CSV, selected for copying.
 function Lookup.Export()
     local keys = Wordbook.List()
     local f = getExport()
+    if import then import:Hide() end
     f.text = Wordbook.Export(keys)
     f.title:SetText(ns.T.EXPORT_TITLE:format(#keys))
     f.hint:SetText(ns.T.EXPORT_HINT)
@@ -265,6 +273,59 @@ end
 
 function Lookup.ExportFrame() return export end
 
+-- Imports the text in the box. Lines whose word is not in the dictionaries
+-- stay there to be corrected.
+local function runImport()
+    -- The edit box gives every | as ||.
+    local added, listed, unknown = Wordbook.Import((import.box:GetText() or ""):gsub("||", "|"))
+    if not added then
+        import.hint:SetText(ns.T.NO_TARGET)
+        return
+    end
+    if added + listed + #unknown == 0 then return end
+    local status = ns.T.IMPORT_DONE:format(added, listed)
+    if #unknown > 0 then status = status .. "\n" .. ns.T.IMPORT_LEFT:format(#unknown) end
+    import.hint:SetText(status)
+    import.box:SetText(UI.Escape(table.concat(unknown, "\n")))
+    import.scroll.ScrollTo(0)
+end
+
+local function getImport()
+    if import then return import end
+    import = textWindow()
+    import.title:SetText(ns.T.IMPORT_TITLE)
+    local box, scroll = import.box, import.scroll
+    scroll:SetPoint("BOTTOMRIGHT", -32, 42)
+    -- The box is only as tall as its text: click anywhere below it to type.
+    scroll:EnableMouse(true)
+    scroll:SetScript("OnMouseDown", function() box:SetFocus() end)
+    -- Keeps the cursor in view.
+    box:SetScript("OnCursorChanged", function(_, _, y, _, height)
+        local top, view = scroll:GetVerticalScroll() or 0, scroll:GetHeight() or 0
+        if -y < top then
+            scroll.ScrollTo(-y)
+        elseif -y + height > top + view then
+            scroll.ScrollTo(-y + height - view)
+        end
+    end)
+    import.run = button(import, ns.T.IMPORT, 140)
+    import.run:SetPoint("BOTTOMRIGHT", -12, 12)
+    import.run:SetScript("OnClick", runImport)
+    return import
+end
+
+-- Opens the import window, empty, to paste words into.
+function Lookup.Import()
+    local f = getImport()
+    if export then export:Hide() end
+    f.hint:SetText(ns.T.IMPORT_HINT)
+    f.box:SetText("")
+    f:Show()
+    f.box:SetFocus()
+    return f
+end
+
+function Lookup.ImportFrame() return import end
 
 function create()
     local template = BackdropTemplateMixin and "BackdropTemplate" or nil
@@ -403,13 +464,16 @@ function create()
     f.hint = hint
     box:HookScript("OnTextChanged", function(self) hint:SetShown(self:GetText() == "") end)
 
-    f.export = button(f, ns.T.EXPORT, 140)
+    f.export = button(f, ns.T.EXPORT, 92)
     f.export:SetPoint("BOTTOMLEFT", 12, 10)
     f.export:SetScript("OnClick", function() Lookup.Export() end)
-    f.remove = button(f, ns.T.REMOVE, 80)
-    f.remove:SetPoint("LEFT", f.export, "RIGHT", 6, 0)
+    f.import = button(f, ns.T.IMPORT, 92)
+    f.import:SetPoint("LEFT", f.export, "RIGHT", 6, 0)
+    f.import:SetScript("OnClick", function() Lookup.Import() end)
+    f.remove = button(f, ns.T.REMOVE, 88)
+    f.remove:SetPoint("LEFT", f.import, "RIGHT", 6, 0)
     f.remove:SetScript("OnClick", removeSelected)
-    f.cards = button(f, ns.T.CARDS, 160)
+    f.cards = button(f, ns.T.CARDS, 124)
     f.cards:SetPoint("BOTTOMRIGHT", -12, 10)
     f.cards:SetScript("OnClick", function() ns.Cards.Toggle() end)
     f.quiz = button(f, ns.T.QUIZ, 110)
@@ -473,6 +537,7 @@ function create()
 
     f.results, f.offset, f.view = {}, 0, "search"
     f.export:Hide()
+    f.import:Hide()
     f.remove:Hide()
     f.cards:Hide()
     f.quiz:Hide()

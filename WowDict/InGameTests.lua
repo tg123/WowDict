@@ -527,6 +527,46 @@ test("quiz asks a word and its texts fit", function()
     if not good then error(err, 0) end
 end)
 
+test("word list import fits its window and reads the text box", function()
+    local db = ns.db
+    local list = db.wordList
+    local word = SAMPLE_WORD[ns.SourceLanguage()] or "dragon"
+    local wasShown = ns.Lookup.IsShown()
+    db.wordList = {}
+    local good, err = pcall(function()
+        ns.Lookup.ShowTab("book")
+        local f = ns.Lookup.Frame()
+        local left = f:GetLeft()
+        for i, b in ipairs({ f.export, f.import, f.remove, f.quiz, f.cards }) do
+            note(("%s %.0f / %.0f"):format(b:GetText(), b:GetFontString():GetStringWidth(), b:GetWidth()))
+            ok(b:GetFontString():GetStringWidth() < b:GetWidth() - 8, "button label fits " .. i)
+            ok(b:GetLeft() >= left, "button clear of the one before " .. i)
+            left = b:GetRight()
+        end
+        ok(left <= f:GetRight(), "buttons inside the window")
+        f.import:Click()
+        local import = ns.Lookup.ImportFrame()
+        ok(import.box:HasFocus(), "ready to paste")
+        ok(import.hint:GetBottom() >= import.scroll:GetTop(), "hint above the text")
+        ok(import.scroll:GetBottom() >= import.run:GetTop(), "text above the button")
+        import.box:SetText(word .. ",,The " .. word .. "\nqqqqqq,1")
+        import.run:Click()
+        note(import.hint:GetText())
+        note("left: " .. import.box:GetText())
+        ok(import.hint:GetBottom() >= import.scroll:GetTop(), "result above the text")
+        eq(ns.Wordbook.Count(), 1)
+        eq(ns.Wordbook.Get(word).ctx, "The " .. word)
+        contains(import.box:GetText(), "qqqqqq")
+    end)
+    db.wordList = list
+    if ns.Lookup.ImportFrame() then ns.Lookup.ImportFrame():Hide() end
+    if ns.Lookup.Frame() then
+        ns.Lookup.ShowTab("search")
+        ns.Lookup.Frame():SetShown(wasShown)
+    end
+    if not good then error(err, 0) end
+end)
+
 -- Runner ----------------------------------------------------------------------
 
 local logFrame

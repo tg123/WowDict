@@ -1,8 +1,8 @@
 local _, ns = ...
 
 -- Word list: hovering a word for a couple of seconds adds it, and so does
--- the star next to a word in the dictionary window. Exports as CSV: word,
--- translation, context. Stored per game-text language:
+-- the star next to a word in the dictionary window. Exports as CSV (word,
+-- translation, context) and imports the same or a plain list of words. Stored per game-text language:
 -- WowDictDB.wordList[source][key] = { t = time added, n = hover lookups, ctx = sentence it was found in,
 --   s = time last reviewed, b = how well it is known (0..MAX_KNOWN, nil = 0) } (Cards.lua, Quiz.lua).
 local Wordbook = {}
@@ -218,4 +218,102 @@ function Wordbook.Export(keys)
         out[#out + 1] = field(k) .. "," .. field(Wordbook.Translation(k)) .. "," .. field(w and w.ctx or "")
     end
     return table.concat(out, "\n") .. "\n"
+end
+
+-- Splits CSV text into { word =, context =, raw = } per line that is not
+-- blank. Quoted fields may span lines. The first separator after the word
+-- (comma, semicolon or tab) counts for the whole line.
+local function parse(text)
+    local rows, pos = {}, 1
+    while pos <= #text do
+        local fields, start, sep = {}, pos, nil
+        repeat
+            local value
+            local open = text:match("^[ \t]*\"()", pos)
+            if open then
+                local init = open
+                while true do
+                    local q = text:find('"', init, true)
+                    if not q then
+                        -- Never closed: a stray quote, not a quoted field.
+                        open = nil
+                        break
+                    elseif text:sub(q + 1, q + 1) == '"' then
+                        init = q + 2
+                    else
+                        value, pos = text:sub(open, q - 1):gsub('""', '"'), q + 1
+                        break
+                    end
+                end
+            end
+            local rest = text:match("^[^\n" .. (sep or ",;\t") .. "]*", pos)
+            fields[#fields + 1] = open and value or rest
+            pos = pos + #rest
+            local c = text:sub(pos, pos)
+            pos = pos + 1
+            if c ~= "" and c ~= "\n" then sep = c end
+        until c == "" or c == "\n"
+        local raw = text:sub(start, pos - 1):gsub("\n$", "")
+        if raw:find("%S") then rows[#rows + 1] = { word = fields[1], context = fields[3], raw = raw } end
+    end
+    return rows
+end
+
+-- Word list key of a word or phrase: as listed, else the one hovering it
+-- gives; nil when the dictionaries do not have it.
+local function keyFor(word)
+    local norm = ns.Lemma.For(ns.SourceLanguage()).Normalize(word)
+    if not norm then return nil end
+    if Wordbook.Has(norm) then return norm end
+    local e
+    if norm:find("%s") then
+        e = ns.Dict.GetUnfiltered(norm)
+        if not e then
+            local tokens = {}
+            for i, t in ipairs(ns.Text.Tokenize(word)) do tokens[i] = t.text end
+            e = ns.Dict.GetUnfiltered(ns.Dict.PhraseKey(tokens, 1, #tokens))
+        end
+    else
+        e = ns.Dict.LookupEntryUnfiltered(norm)
+    end
+    return e and (e.compound and e.form or e.lemma or e.key)
+end
+
+-- Adds the words of text: what Export gives, or one word per line. Meanings
+-- come from the dictionaries, so the translation column is ignored. Words
+-- already listed keep their sentence and review progress. Returns how many
+-- were added, how many were already listed, and the lines whose word is not
+-- in the dictionaries; nil without a dictionary.
+function Wordbook.Import(text)
+    local list = words()
+    if not list or not ns.EnsureDict() then return nil end
+    text = text:gsub("^\239\187\191", ""):gsub("\r\n?", "\n")
+    local found, seen, unknown = {}, {}, {}
+    for _, row in ipairs(parse(text)) do
+        local key = keyFor(row.word)
+        if not key then
+            unknown[#unknown + 1] = row.raw
+        else
+            -- Without the ' that Export puts before what looks like a formula.
+            local context = cleanContext(row.context and row.context:gsub("^'(%s*[=+@%-])", "%1"))
+            if not seen[key] then
+                seen[key] = { key = key }
+                found[#found + 1] = seen[key]
+            end
+            seen[key].context = seen[key].context or context
+        end
+    end
+    local added = 0
+    -- The first line is the most recent word, as in Export.
+    for i = #found, 1, -1 do
+        local key, w = found[i].key, list[found[i].key]
+        if not w then
+            w = { t = now(), n = 0 }
+            list[key] = w
+            added = added + 1
+        end
+        w.ctx = w.ctx or found[i].context
+    end
+    if #found > 0 then changed() end
+    return added, #found - added, unknown
 end
