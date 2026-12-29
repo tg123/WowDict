@@ -607,7 +607,7 @@ local function showLog(text)
     logFrame.edit:SetFocus()
 end
 
-local function run(filter)
+local function run(filter, fontLoaded)
     if InCombatLockdown() then
         ns.Print("|cffff6060tests cannot run in combat|r")
         return
@@ -622,6 +622,7 @@ local function run(filter)
     end
     log("WowDict tests" .. (filter ~= "" and (" matching " .. filter) or "") .. " ("
         .. (select(4, GetBuildInfo()) or "?") .. ")")
+    if not fontLoaded then log("  |cffff6060the bundled font did not load: texts may be blank and widths wrong|r") end
     local function finish(t, good, err)
         if good then
             passed = passed + 1
@@ -673,6 +674,21 @@ local function run(filter)
     step()
 end
 
+-- Right after login the bundled font may still be loading: texts would be
+-- blank, here and in the log window, and measure too narrow.
+local waiting
+local function start(filter)
+    local queued = waiting ~= nil
+    waiting = filter or ""
+    if queued then return end
+    ns.UI.OnFontReady(function(loaded)
+        local f = waiting
+        waiting = nil
+        run(f, loaded)
+    end)
+    if waiting then ns.Print("tests start once the font has loaded") end
+end
+
 SLASH_WOWDICTTEST1 = "/wowdicttest"
 SLASH_WOWDICTTEST2 = "/wdt"
-SlashCmdList.WOWDICTTEST = run
+SlashCmdList.WOWDICTTEST = start

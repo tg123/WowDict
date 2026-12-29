@@ -164,7 +164,7 @@ uv run tools/textnorm.py        # after changing normalisation: regenerates WowD
 - Chinese character hits;
 - tooltips, windows and key bindings.
 
-Results go to chat and to a log window you can copy from.
+The tests start once the bundled font has loaded, which can take a moment after login. Results go to chat and to a log window you can copy from.
 
 ### Building your own copy
 

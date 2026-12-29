@@ -122,6 +122,33 @@ T.test("core: popup uses the bundled font", function()
     T.eq((fs:GetFont()), "Interface\\AddOns\\WowDict\\Fonts\\WowDict.ttf")
 end)
 
+T.test("core: OnFontReady waits for the bundled font and gives up in the end", function()
+    -- A fresh copy: the shared one may have its font already.
+    local function load()
+        local copy = { Locale = ns.Locale, Hit = ns.Hit, Dict = ns.Dict }
+        assert(loadfile(T.root .. "/WowDict/UI.lua"))("WowDict", copy)
+        local calls = {}
+        copy.UI.OnFontReady(function(loaded) calls[#calls + 1] = loaded end)
+        local probe = Stub.frames[#Stub.frames]
+        probe.GetStringWidth = function() return 0 end
+        return copy.UI, calls, probe
+    end
+    local UI, calls, probe = load()
+    Stub.Tick(1)
+    T.eq(#calls, 0, "still loading")
+    probe.GetStringWidth = function() return 13 end
+    Stub.Tick(1)
+    Stub.Tick(1)
+    T.eq(#calls, 1, "called once")
+    T.eq(calls[1], true)
+    local late
+    UI.OnFontReady(function(loaded) late = loaded end)
+    T.eq(late, true, "at once when loaded")
+    calls = select(2, load())
+    Stub.Tick(31)
+    T.eq(calls[1], false, "never loaded")
+end)
+
 T.test("core: difficulty is set per dictionary; packs without levels are unaffected", function()
     T.fixture({ th = "the\t1\tðə\tart. 那\n", sl = "slay\t6\t\tv. 杀\n" },
         { ni = "nightsaber\t夜刃豹\tn\tw\n" })

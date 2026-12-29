@@ -42,6 +42,7 @@ UI.COLORS = { GOLD = GOLD, GREY = GREY, GREEN = GREEN, WHITE = WHITE }
 local pendingFont = setmetatable({}, { __mode = "k" })
 local fontReady, fontWatch = false, nil
 local FONT_PROBE, FONT_WATCH_SECONDS = "中", 30
+local fontCallbacks, fontLoaded = {}, false
 
 local function reapplyFont()
     for obj in pairs(pendingFont) do
@@ -67,10 +68,12 @@ local function watchFont(path)
         elapsed = elapsed + (dt or 0)
         probe:SetText("")
         probe:SetText(FONT_PROBE)
-        if (probe:GetStringWidth() or 0) > 1 or elapsed > FONT_WATCH_SECONDS then
+        fontLoaded = (probe:GetStringWidth() or 0) > 1
+        if fontLoaded or elapsed > FONT_WATCH_SECONDS then
             fontReady = true
             self:SetScript("OnUpdate", nil)
             reapplyFont()
+            for _, fn in ipairs(fontCallbacks) do fn(fontLoaded) end
         end
     end)
 end
@@ -79,6 +82,17 @@ end
 function UI.PreloadFont()
     local path = ns.Locale.FontPath()
     if path then watchFont(path) end
+end
+
+-- Calls fn(loaded) once the bundled font renders, or with false when it does
+-- not in time. At once when that is already known.
+function UI.OnFontReady(fn)
+    if fontReady then
+        fn(fontLoaded)
+        return
+    end
+    fontCallbacks[#fontCallbacks + 1] = fn
+    UI.PreloadFont()
 end
 
 function UI.ApplyFont(obj, size)
