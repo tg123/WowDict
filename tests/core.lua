@@ -122,6 +122,33 @@ T.test("core: popup uses the bundled font", function()
     T.eq((fs:GetFont()), "Interface\\AddOns\\WowDict\\Fonts\\WowDict.ttf")
 end)
 
+T.test("core: OnFontReady waits for the bundled font and gives up in the end", function()
+    -- A fresh copy: the shared one may have its font already.
+    local function load()
+        local copy = { Locale = ns.Locale, Hit = ns.Hit, Dict = ns.Dict }
+        assert(loadfile(T.root .. "/WowDict/UI.lua"))("WowDict", copy)
+        local calls = {}
+        copy.UI.OnFontReady(function(loaded) calls[#calls + 1] = loaded end)
+        local probe = Stub.frames[#Stub.frames]
+        probe.GetStringWidth = function() return 0 end
+        return copy.UI, calls, probe
+    end
+    local UI, calls, probe = load()
+    Stub.Tick(1)
+    T.eq(#calls, 0, "still loading")
+    probe.GetStringWidth = function() return 13 end
+    Stub.Tick(1)
+    Stub.Tick(1)
+    T.eq(#calls, 1, "called once")
+    T.eq(calls[1], true)
+    local late
+    UI.OnFontReady(function(loaded) late = loaded end)
+    T.eq(late, true, "at once when loaded")
+    calls = select(2, load())
+    Stub.Tick(31)
+    T.eq(calls[1], false, "never loaded")
+end)
+
 T.test("core: difficulty is set per dictionary; packs without levels are unaffected", function()
     T.fixture({ th = "the\t1\tðə\tart. 那\n", sl = "slay\t6\t\tv. 杀\n" },
         { ni = "nightsaber\t夜刃豹\tn\tw\n" })
@@ -615,6 +642,88 @@ T.test("core: word list tab, stars, removal and export", function()
     T.eq(ns.Lookup.Export().text, '"pelt","[pelt]; n. 毛皮","A ""fine"" pelt"\n')
     ns.Lookup.ExportFrame():Hide()
     ns.Lookup.ShowTab("search")
+    ns.Lookup.Toggle()
+end)
+
+T.test("core: word list import restores an export", function()
+    fixture()
+    ns.db.wordList = {}
+    local WB = ns.Wordbook
+    WB.Add("molten core", "=1+1, \"quoted\"")
+    WB.Add("wolves", "Bring me wolves") -- starred as typed in the search tab
+    WB.Add("pelt")
+    local text = WB.Export()
+    local added, listed, unknown = WB.Import(text)
+    T.eq(added, 0, "nothing new")
+    T.eq(listed, 3)
+    T.eq(#unknown, 0)
+    ns.db.wordList = {}
+    added = WB.Import("\239\187\191" .. text:gsub("\n", "\r\n"))
+    T.eq(added, 3)
+    T.eq(table.concat(WB.List(), ","), "pelt,wolf,molten core", "same order")
+    T.eq(WB.Get("molten core").ctx, "=1+1, \"quoted\"", "without the formula guard")
+    T.eq(WB.Get("wolf").ctx, "Bring me wolves")
+    T.eq(WB.Get("pelt").ctx, nil)
+    for _, ctx in ipairs({ "'=1+1", "'-quoted text", "''@x", "' +1", "- x", "'tis a wolf", "' '=1" }) do
+        ns.db.wordList = {}
+        WB.Add("wolf", ctx)
+        text = WB.Export()
+        T.ok(not text:find(',"%s*[=+@%-]'), "no formula: " .. ctx)
+        ns.db.wordList = {}
+        WB.Import(text)
+        T.eq(WB.Get("wolf").ctx, ctx, "same sentence")
+    end
+end)
+
+T.test("core: word list import reads plain lists and keeps listed words", function()
+    fixture()
+    ns.db.wordList = {}
+    local WB = ns.Wordbook
+    WB.Seen("pelt", "A fine pelt")
+    WB.Answer("pelt", true)
+    local added, listed, unknown = WB.Import(
+        'Wolves\n\n  \nwolf,,A wolf\npelt;n.;Other, pelt\n"Molten\nCore"\tx\tIn, the; core\n"qqqq",x,y\nMurloc!')
+    T.eq(added, 3)
+    T.eq(listed, 1)
+    T.eq(table.concat(unknown, "\n"), '"qqqq",x,y')
+    T.eq(table.concat(WB.List(), ","), "wolf,molten core,murloc,pelt")
+    T.eq(WB.Get("wolf").ctx, "A wolf", "repeated words are merged")
+    T.eq(WB.Get("molten core").ctx, "In, the; core", "only the first separator counts")
+    local w = WB.Get("pelt")
+    T.eq(w.ctx, "A fine pelt")
+    T.eq(w.n, 1)
+    T.eq(w.b, 1)
+    ns.db.wordList = {}
+    added, listed, unknown = WB.Import('wolf\t\t"A ""big"" wolf"\n"pelt"\t "n."\t "A\tpelt"\n\t\t"No word"\nmurloc, "n.", "A, b"')
+    T.eq(added, 3)
+    T.eq(listed, 0)
+    T.eq(WB.Get("wolf").ctx, 'A "big" wolf', "an empty column between tabs")
+    T.eq(WB.Get("pelt").ctx, "A pelt", "spaces before a quoted field")
+    T.eq(WB.Get("murloc").ctx, "A, b")
+    T.eq(table.concat(unknown, "\n"), '\t\t"No word"', "an empty word column")
+    added, listed, unknown = WB.Import('"never closed')
+    T.eq(added + listed, 0)
+    T.eq(unknown[1], '"never closed')
+end)
+
+T.test("core: import window reports the result and keeps unknown lines", function()
+    fixture()
+    ns.db.wordList = {}
+    ns.Lookup.ShowTab("book")
+    local f = ns.Lookup.Frame()
+    T.ok(f.import:IsShown())
+    f.import:GetScript("OnClick")()
+    local import = ns.Lookup.ImportFrame()
+    import.box:SetText("wolf,,a || b\nqqqq || x\npelt")
+    import.run:GetScript("OnClick")()
+    T.eq(table.concat((ns.Lookup.State()), ","), "wolf,pelt", "the open list follows")
+    T.eq(ns.Wordbook.Get("wolf").ctx, "a | b")
+    T.eq(import.box:GetText(), "qqqq || x")
+    T.contains(import.hint:GetText(), ns.T.IMPORT_DONE:format(2, 0))
+    T.contains(import.hint:GetText(), ns.T.IMPORT_LEFT:format(1))
+    import:Hide()
+    ns.Lookup.ShowTab("search")
+    T.ok(not f.import:IsShown())
     ns.Lookup.Toggle()
 end)
 

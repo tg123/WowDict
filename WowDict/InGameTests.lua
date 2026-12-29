@@ -527,6 +527,46 @@ test("quiz asks a word and its texts fit", function()
     if not good then error(err, 0) end
 end)
 
+test("word list import fits its window and reads the text box", function()
+    local db = ns.db
+    local list = db.wordList
+    local word = SAMPLE_WORD[ns.SourceLanguage()] or "dragon"
+    local wasShown = ns.Lookup.IsShown()
+    db.wordList = {}
+    local good, err = pcall(function()
+        ns.Lookup.ShowTab("book")
+        local f = ns.Lookup.Frame()
+        local left = f:GetLeft()
+        for i, b in ipairs({ f.export, f.import, f.remove, f.quiz, f.cards }) do
+            note(("%s %.0f / %.0f"):format(b:GetText(), b:GetFontString():GetStringWidth(), b:GetWidth()))
+            ok(b:GetFontString():GetStringWidth() < b:GetWidth() - 8, "button label fits " .. i)
+            ok(b:GetLeft() >= left, "button clear of the one before " .. i)
+            left = b:GetRight()
+        end
+        ok(left <= f:GetRight(), "buttons inside the window")
+        f.import:Click()
+        local import = ns.Lookup.ImportFrame()
+        ok(import.box:HasFocus(), "ready to paste")
+        ok(import.hint:GetBottom() >= import.scroll:GetTop(), "hint above the text")
+        ok(import.scroll:GetBottom() >= import.run:GetTop(), "text above the button")
+        import.box:SetText(word .. ",,The " .. word .. "\nqqqqqq,1")
+        import.run:Click()
+        note(import.hint:GetText())
+        note("left: " .. import.box:GetText())
+        ok(import.hint:GetBottom() >= import.scroll:GetTop(), "result above the text")
+        eq(ns.Wordbook.Count(), 1)
+        eq(ns.Wordbook.Get(ns.Wordbook.List()[1]).ctx, "The " .. word)
+        contains(import.box:GetText(), "qqqqqq")
+    end)
+    db.wordList = list
+    if ns.Lookup.ImportFrame() then ns.Lookup.ImportFrame():Hide() end
+    if ns.Lookup.Frame() then
+        ns.Lookup.ShowTab("search")
+        ns.Lookup.Frame():SetShown(wasShown)
+    end
+    if not good then error(err, 0) end
+end)
+
 -- Runner ----------------------------------------------------------------------
 
 local logFrame
@@ -567,7 +607,7 @@ local function showLog(text)
     logFrame.edit:SetFocus()
 end
 
-local function run(filter)
+local function run(filter, fontLoaded)
     if InCombatLockdown() then
         ns.Print("|cffff6060tests cannot run in combat|r")
         return
@@ -582,6 +622,7 @@ local function run(filter)
     end
     log("WowDict tests" .. (filter ~= "" and (" matching " .. filter) or "") .. " ("
         .. (select(4, GetBuildInfo()) or "?") .. ")")
+    if not fontLoaded then log("  |cffff6060the bundled font did not load: texts may be blank and widths wrong|r") end
     local function finish(t, good, err)
         if good then
             passed = passed + 1
@@ -633,6 +674,21 @@ local function run(filter)
     step()
 end
 
+-- Right after login the bundled font may still be loading: texts would be
+-- blank, here and in the log window, and measure too narrow.
+local waiting
+local function start(filter)
+    local queued = waiting ~= nil
+    waiting = filter or ""
+    if queued then return end
+    ns.UI.OnFontReady(function(loaded)
+        local f = waiting
+        waiting = nil
+        run(f, loaded)
+    end)
+    if waiting then ns.Print("tests start once the font has loaded") end
+end
+
 SLASH_WOWDICTTEST1 = "/wowdicttest"
 SLASH_WOWDICTTEST2 = "/wdt"
-SlashCmdList.WOWDICTTEST = run
+SlashCmdList.WOWDICTTEST = start
