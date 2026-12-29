@@ -167,12 +167,16 @@ function Wordbook.Answer(key, known)
     if w then w.b = known and math.min(MAX_KNOWN, (w.b or 0) + 1) or nil end
 end
 
+-- What gets a leading ' in an export. Text that already has one before a
+-- formula gets another, so that Import can take exactly one away.
+local FORMULA = "^'*%s*[=+@%-]"
+
 -- One CSV field: quoted, quotes doubled, on one line. Cells that a
 -- spreadsheet would read as a formula (context can come from other
 -- players' chat) get a leading ' so they stay literal text.
 local function field(s)
     s = s:gsub("[\t\r\n]+", " ")
-    if s:find("^%s*[=+@%-]") then s = "'" .. s end
+    if s:find(FORMULA) then s = "'" .. s end
     return '"' .. s:gsub('"', '""') .. '"'
 end
 
@@ -229,7 +233,8 @@ local function parse(text)
         local fields, start, sep = {}, pos, nil
         repeat
             local value
-            local open = text:match("^[ \t]*\"()", pos)
+            -- Spaces only: a tab here is the separator after an empty field.
+            local open = text:match("^ *\"()", pos)
             if open then
                 local init = open
                 while true do
@@ -294,8 +299,10 @@ function Wordbook.Import(text)
         if not key then
             unknown[#unknown + 1] = row.raw
         else
-            -- Without the ' that Export puts before what looks like a formula.
-            local context = cleanContext(row.context and row.context:gsub("^'(%s*[=+@%-])", "%1"))
+            local context = row.context
+            -- Without the ' that Export added.
+            if context and context:sub(1, 1) == "'" and context:find(FORMULA, 2) then context = context:sub(2) end
+            context = cleanContext(context)
             if not seen[key] then
                 seen[key] = { key = key }
                 found[#found + 1] = seen[key]

@@ -637,6 +637,15 @@ T.test("core: word list import restores an export", function()
     T.eq(WB.Get("molten core").ctx, "=1+1, \"quoted\"", "without the formula guard")
     T.eq(WB.Get("wolf").ctx, "Bring me wolves")
     T.eq(WB.Get("pelt").ctx, nil)
+    for _, ctx in ipairs({ "'=1+1", "'-quoted text", "''@x", "' +1", "- x", "'tis a wolf", "' '=1" }) do
+        ns.db.wordList = {}
+        WB.Add("wolf", ctx)
+        text = WB.Export()
+        T.ok(not text:find(',"%s*[=+@%-]'), "no formula: " .. ctx)
+        ns.db.wordList = {}
+        WB.Import(text)
+        T.eq(WB.Get("wolf").ctx, ctx, "same sentence")
+    end
 end)
 
 T.test("core: word list import reads plain lists and keeps listed words", function()
@@ -657,6 +666,14 @@ T.test("core: word list import reads plain lists and keeps listed words", functi
     T.eq(w.ctx, "A fine pelt")
     T.eq(w.n, 1)
     T.eq(w.b, 1)
+    ns.db.wordList = {}
+    added, listed, unknown = WB.Import('wolf\t\t"A ""big"" wolf"\n"pelt"\t "n."\t "A\tpelt"\n\t\t"No word"\nmurloc, "n.", "A, b"')
+    T.eq(added, 3)
+    T.eq(listed, 0)
+    T.eq(WB.Get("wolf").ctx, 'A "big" wolf', "an empty column between tabs")
+    T.eq(WB.Get("pelt").ctx, "A pelt", "spaces before a quoted field")
+    T.eq(WB.Get("murloc").ctx, "A, b")
+    T.eq(table.concat(unknown, "\n"), '\t\t"No word"', "an empty word column")
     added, listed, unknown = WB.Import('"never closed')
     T.eq(added + listed, 0)
     T.eq(unknown[1], '"never closed')

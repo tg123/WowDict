@@ -555,7 +555,7 @@ test("word list import fits its window and reads the text box", function()
         note("left: " .. import.box:GetText())
         ok(import.hint:GetBottom() >= import.scroll:GetTop(), "result above the text")
         eq(ns.Wordbook.Count(), 1)
-        eq(ns.Wordbook.Get(word).ctx, "The " .. word)
+        eq(ns.Wordbook.Get(ns.Wordbook.List()[1]).ctx, "The " .. word)
         contains(import.box:GetText(), "qqqqqq")
     end)
     db.wordList = list
