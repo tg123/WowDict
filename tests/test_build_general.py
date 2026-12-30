@@ -208,6 +208,56 @@ class BuilderTests(unittest.TestCase):
         self.assertEqual(rows["deDE"][locales.index("jaJP")].strip(" |"), "w")
         self.assertNotIn("jaJP", rows)
 
+    def test_pinyin_and_ipa_drop_source_notation(self):
+        for raw, expected in (("yi1 lu:4", "yi1 lü4"), ("Lu:3 shun4", "Lü3 shun4"), ("xx5 xx5", "")):
+            with self.subTest(raw=raw):
+                self.assertEqual(general.clean_pinyin(raw), expected)
+        for raw, expected in (
+            ("/ˈlɛŋən /", "ˈlɛŋən"),
+            ("/ɹʌt/ [ɹʌʔ]", "ɹʌt"),
+            ("/ˈɡɹoɪ̯n/ ~ /ˈɡɹɔɪ̯n/", "ˈɡɹoɪ̯n ~ ˈɡɹɔɪ̯n"),
+            ("[ˈaːbən(t)s]", "ˈaːbən(t)s"),
+        ):
+            with self.subTest(raw=raw):
+                self.assertEqual(general.clean_ipa(raw), expected)
+
+    def test_ecdict_phonetics_restore_lost_glyphs(self):
+        for word, raw, expected in (
+            ("discerning", r"di's\\\\:niŋ", "di'sә:niŋ"),
+            ("verbalizable", r"'v\\\\ : bәlaizәbl", "'vә:bәlaizәbl"),
+            ("wigmaker", "'wi^,meikә(r)", "'wig,meikә(r)"),
+            ("faired", "f?әd", "fєәd"),
+            ("skimobile", "'ski:mә?bi:l", "'ski:mәubi:l"),
+            ("washday", "'wɔʃdei; (?@) 'wɔ:-", "'wɔʃdei; (US) 'wɔ:-"),
+            ("hask", "dj:hæsk", "hæsk"),
+            ("pinned", "['pind]", "'pind"),
+        ):
+            with self.subTest(word=word):
+                self.assertEqual(build_dict.clean_phonetic(raw, word), expected)
+
+    def test_ecdict_phonetics_tell_short_u_from_j(self):
+        for word, raw, expected in (
+            ("snowplow", "'snәjplaj", "'snәuplau"),
+            ("goodwood", "'gjdwjd", "'gudwud"),
+            ("eurocurrency", "'jjәrәj,kʌrәnsi", "'juәrәu,kʌrәnsi"),
+            ("nobeing", "'nәj'bi:iŋ", "'nәu'bi:iŋ"),
+            ("festivalgoer", "'festәvəl,gәjә(r)", "'festәvəl,gәuә(r)"),
+            ("flowerbed", "'flajәbed", "'flauәbed"),
+            ("dirt-poor", r"'d\\\\:t'pjә(r)", "'dә:t'puә(r)"),
+            ("plurally", "'pljәrәli", "'pluәrәli"),
+            ("visualist", "'vizjjәlist, -ʒjә-", "'vizjuәlist, -ʒuә-"),
+            ("shoyu", "'ʃәjju:", "'ʃәuju:"),
+        ):
+            with self.subTest(word=word):
+                self.assertEqual(build_dict.clean_phonetic(raw, word), expected)
+        for word, raw in (
+            ("yes", "jes"), ("puritan", "'pjuәritn"), ("georgia", "'dʒɔ:dʒjә"), ("billionth", "'biljәnθ"),
+            ("monsieur", "mә'sjә:"), ("adios", "ɑ:'djәus"), ("lumberyard", "'lʌmbәjɑ:d"),
+            ("himalayan", "hi'mɒlәjәn"), ("oil-soluble", "'ɔɪlsɒlj'ʊbl"), ("eluted", "ɪ'l(j)uːt"),
+        ):
+            with self.subTest(word=word):
+                self.assertEqual(build_dict.clean_phonetic(raw, word), raw)
+
     def test_ecdict_regrades_english_and_preserves_inflections_and_phrases(self):
         path = self.root / "ecdict.csv"
         fields = ["word", "phonetic", "translation", "exchange", "collins", "oxford", "tag", "bnc", "frq"]

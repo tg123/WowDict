@@ -192,8 +192,59 @@ def clean_defs(translation):
     return out
 
 
-def clean_phonetic(p):
-    p = re.sub("[\ue000-\uf8ff]", "", p.strip().replace("\t", " "))
+# Part of ECDICT's phonetics comes from an old dictionary with its own font.
+# Glyphs that font drew differently were imported as the wrong characters:
+# "\\\\:" is the long schwa, "^" is g, "?" is several lost vowels and "j" is
+# both the real /j/ and the short u ("'snәjplaj" = snowplow, "'pjә(r)" = poor).
+VOWELS = "aeiouyæɑɔɒʌәəɛεєɜɪʊɚɝ"
+PHONETIC_FIXES = [(re.compile(rx), to) for rx, to in (
+    (r"^dj:\s*", ""),  # "DJ:" label (Daniel Jones notation)
+    ("\ue143", "ɪ"),
+    ("[\ue000-\uf8ff]", ""),
+    (r"\\+\s*:\s*", "ә:"),
+    (r"\^", "g"),
+    (r"\(\?@\)", "(US)"),
+    (r"ә\?", "әu"),
+    (r"\?ә", "єә"),
+    (r"f\?l", "ful"),
+    (r"\(璻\)", "(r)"),
+    ("й:", "ә:"),
+    (r"[\[\]/=]", ""),  # the UI adds its own brackets
+)]
+# Phonetics containing one of these come from other sources, where j is only /j/.
+INTACT_U_RE = re.compile(r"[ʊɒɪɜˈ]|[әə]u")
+SHORT_U_FIXES = [(re.compile(rx), to) for rx, to in (
+    (r"(?<=[әa])j(?=j)", "u"),
+    (r"(?<=j)j", "u"),
+    # The real /j/ needs a vowel after it. Exceptions: an optional "(j)", a
+    # stress mark inside the syllable ("d'ju:" as "dj'u:") and a final French /j/.
+    (r"(?<![:'(])j(?![j" + VOWELS + r"]|'(?:[uʊ]|ɑ:d))", "u"),
+    (r"(?<=')j(?![j" + VOWELS + "-])", "u"),
+    # Second half of the diphthongs әu and au; "-yard", "-year" and "-jack" keep their j.
+    (r"(?<=ә)j(?=[" + VOWELS + r"])(?![uʊ]|ɑ:d|ә:|æk$)", "u"),
+    (r"(?<=[aɑ])j(?=[әia])", "u"),
+    (r"(?<=[bn])j(?=i$)|(?<=l)j(?=ai$)", "u"),  # shibui, luluai
+    (r"(?<=f)ji$", "ul"),  # fingerful
+    # uә in a stressed syllable: poor, plural, sure.
+    (r"(^|[',])((?!l?j)[^\W" + VOWELS + r"jnv]*)j(?=ә(?![:uj]))", r"\1\2u"),
+    (r"(?<=[',]l)j(?=ә\(?r)", "u"),
+)]
+# uә in an unstressed syllable, told from /jә/ by spelling: casual, not Georgia.
+WEAK_UA_RE = re.compile(r"(?<=[ʃʒr])j(?=ә)")
+WEAK_UA_SPELLING_RE = re.compile(r"[dtsxr]u[aor]")
+
+
+def clean_phonetic(p, word=""):
+    p = p.strip().replace("\t", " ")
+    intact = INTACT_U_RE.search(p)
+    for rx, to in PHONETIC_FIXES:
+        p = rx.sub(to, p)
+    if not intact:
+        for rx, to in SHORT_U_FIXES:
+            p = rx.sub(to, p)
+        if WEAK_UA_SPELLING_RE.search(word.lower()):
+            p = WEAK_UA_RE.sub("u", p)
+    p = p.strip()
     return p if len(p) <= 40 else ""
 
 
@@ -235,7 +286,7 @@ def build(csv_path, out_dir, reverse_dir=None):
         old = entries.get(key)
         if old and old[0] >= rank:
             return
-        entries[key] = (rank, word, clean_phonetic(row["phonetic"]), defs, row["exchange"], word_level(row))
+        entries[key] = (rank, word, clean_phonetic(row["phonetic"], word), defs, row["exchange"], word_level(row))
 
     with open(csv_path, encoding="utf-8", newline="") as f:
         for row in csv.DictReader(f):

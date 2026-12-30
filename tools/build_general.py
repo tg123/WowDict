@@ -71,6 +71,18 @@ def clean(text):
     return text if len(text) <= MAX_DEF_CHARS else text[:MAX_DEF_CHARS - 1].rstrip() + "…"
 
 
+def clean_pinyin(pinyin):
+    """CC-CEDICT writes ü as "u:" and an unknown reading as "xx5"."""
+    pinyin = pinyin.replace("u:", "ü").replace("U:", "Ü")
+    return "" if "xx5" in pinyin.split() else pinyin
+
+
+def clean_ipa(ipa):
+    """Drops the delimiters. "/a/ ~ /b/" keeps both variants, "/a/ [b]" only the first."""
+    ipa = re.sub(r"[/\]]\s*~\s*[/\[]", " ~ ", ipa.strip().strip("/[]"))
+    return re.sub(r"[/\[\]]", "", re.split(r"[/\]]\s*\[", ipa)[0]).strip()
+
+
 def read_cedict_format(path, opener=open):
     """Yields (traditional, simplified, pinyin, [definitions])."""
     with opener(path, "rt", encoding="utf-8") as f:
@@ -80,7 +92,7 @@ def read_cedict_format(path, opener=open):
             m = CEDICT_RE.match(line.strip())
             if m:
                 trad, simp, pinyin, defs = m.groups()
-                yield trad, simp, pinyin, [d for d in defs.split("/") if d.strip()]
+                yield trad, simp, clean_pinyin(pinyin), [d for d in defs.split("/") if d.strip()]
 
 
 def chinese_packs(entries, target, credit, folder):
@@ -268,7 +280,7 @@ def build_wiktionary_en():
     for loc, entries in out.items():
         lines = {}
         for k, (ipa, defs) in entries.items():
-            lines[k] = "%d\t%s\t%s" % (key_levels[k], ipa.strip("/[]"), "\t".join(defs))
+            lines[k] = "%d\t%s\t%s" % (key_levels[k], clean_ipa(ipa), "\t".join(defs))
         meta = pack_meta("enUS", loc, False)
         size = pack.write_pack(os.path.join(ROOT, "WowDict_Wiktionary_enUS_%s" % loc.split(",")[0]), lines, meta,
                                "tools/build_general.py from Wiktionary via kaikki.org (%s)" % CC)
@@ -323,7 +335,7 @@ def build_wiktionary(locales):
                     line = (pos + " " + g).strip()
                     if len(defs) < MAX_DEFS and line not in defs:
                         defs.append(line)
-        lines = {k: "%d\t%s\t%s" % (word_level(k, main), phon.strip("/[]"), "\t".join(defs))
+        lines = {k: "%d\t%s\t%s" % (word_level(k, main), clean_ipa(phon), "\t".join(defs))
                  for k, (phon, defs) in entries.items()}
         for k, lk in redirects.items():
             if k not in lines and lk in lines:
